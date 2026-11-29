@@ -1,0 +1,263 @@
+<#
+.SYNOPSIS
+  Installs one batch of free Quixel Megascans picks into the throwaway UE 5.8 project MegascansSample,
+  measures each asset on disk, uploads it to the bucket (Nearline), checks the upload, then deletes the
+  local copy. Run by sai from PowerShell; each run does one batch.
+
+.EXAMPLE
+  powershell -ExecutionPolicy Bypass -File C:\Users\dharm\MahabharatBuild\scratch\MegascansSample\install_megascans_batch.ps1
+  powershell -ExecutionPolicy Bypass -File ...\install_megascans_batch.ps1 -Batch 3 -Size 50
+  powershell -ExecutionPolicy Bypass -File ...\install_megascans_batch.ps1 -DryRun     # list the picks only
+
+.NOTES
+  Uses Epic's own Fab plugin tools (FabToolset.InstallFabListing) through ToolsetRegistry in UE 5.8,
+  at High (4K) quality. Never touches MahabharataWorld or the UE 5.9 project.
+  State (batches_done.txt, sizes.csv) lives in C:\Users\dharm\MahabharatBuild\megascans_state so it
+  survives deleting the scratch project. Stops on the first failed upload without deleting anything.
+#>
+param(
+    [int]$Batch = 0,
+    [int]$Size = 50,
+    [switch]$DryRun,
+    [string]$Picks = 'C:\Users\dharm\MahabharatBuild\asset_pages\repo\studio\refs\asset-catalogue\megascans_picks.csv',
+    [string]$Bucket = 'gs://mahabharat-ue-render-07zg/asset-catalogue/megascans',
+    [int]$MinFreeGB = 15,
+    [int]$AssetTimeoutMin = 25
+)
+$ErrorActionPreference = 'Stop'
+$Root    = 'C:\Users\dharm\MahabharatBuild\scratch'
+$Proj    = Join-Path $Root 'MegascansSample'
+$Uproj   = Join-Path $Proj 'MegascansSample.uproject'
+$Content = Join-Path $Proj 'Content'
+$Bridge  = Join-Path $Root 'bridge'
+$Cache   = Join-Path $Root 'FabCache'
+$Stage   = Join-Path $Root 'stage'
+$State   = 'C:\Users\dharm\MahabharatBuild\megascans_state'
+$DoneTxt = Join-Path $State 'batches_done.txt'
+$SizesCsv= Join-Path $State 'sizes.csv'
+$Flag    = Join-Path $Bridge 'install_enabled.flag'
+$Editor  = 'C:\Program Files\Epic Games\UE_5.8\Engine\Binaries\Win64\UnrealEditor.exe'
+
+function Write-Step($m) { Write-Host ("[{0}] {1}" -f (Get-Date -Format 'HH:mm:ss'), $m) }
+function Get-FreeGB { [math]::Round((Get-PSDrive C).Free / 1GB, 1) }
+
+# ---------- picks and progress ----------
+if (-not (Test-Path $Picks)) { throw "Pick list not found: $Picks" }
+$all = @(Import-Csv $Picks)
+foreach ($d in @($State, $Bridge, (Join-Path $Bridge 'cmd'), (Join-Path $Bridge 'out'), $Cache, $Stage)) {
+    if (-not (Test-Path $d)) { New-Item -ItemType Directory -Path $d | Out-Null }
+}
+$done = @{}
+if (Test-Path $DoneTxt) {
+    foreach ($l in Get-Content $DoneTxt) { $p = $l -split "`t"; if ($p.Count -ge 3 -and $p[2] -eq 'uploaded') { $done[$p[0]] = $true } }
+}
+$nBatches = [math]::Ceiling($all.Count / $Size)
+if ($Batch -le 0) {
+    for ($b = 1; $b -le $nBatches; $b++) {
+        $slice = $all[(($b - 1) * $Size)..([math]::Min($b * $Size, $all.Count) - 1)]
+        if (@($slice | Where-Object { -not $done[$_.listing_id] }).Count -gt 0) { $Batch = $b; break }
+    }
+    if ($Batch -le 0) { Write-Step "All $($all.Count) picks are done."; exit 0 }
+}
+$rows = @($all[(($Batch - 1) * $Size)..([math]::Min($Batch * $Size, $all.Count) - 1)])
+$todo = @($rows | Where-Object { -not $done[$_.listing_id] })
+Write-Step ("Batch {0} of {1}: {2} picks, {3} not done yet. Free disk {4} GB." -f $Batch, $nBatches, $rows.Count, $todo.Count, (Get-FreeGB))
+
+if ($DryRun) {
+    $todo | Select-Object row, type, listing_id, title | Format-Table -AutoSize | Out-String -Width 200 | Write-Host
+    $todo | Group-Object type | ForEach-Object { Write-Host ("  {0}: {1}" -f $_.Name, $_.Count) }
+    Write-Step 'Dry run only: nothing installed, uploaded or deleted.'
+    exit 0
+}
+
+# ---------- editor bridge ----------
+function Invoke-Bridge($cmd, [int]$TimeoutSec = 200) {
+    $id = 'b' + [guid]::NewGuid().ToString('N')
+    $tmp = Join-Path $Bridge "cmd\$id.tmp"; $out = Join-Path $Bridge "out\$id.json"
+    [IO.File]::WriteAllText($tmp, ($cmd | ConvertTo-Json -Depth 6 -Compress))
+    Move-Item $tmp (Join-Path $Bridge "cmd\$id.json")
+    $t0 = Get-Date
+    while (-not (Test-Path $out)) {
+        if (((Get-Date) - $t0).TotalSeconds -gt $TimeoutSec) { return @{ ok = $false; error = 'no reply from editor' } }
+        Start-Sleep -Milliseconds 500
+    }
+    $r = Get-Content $out -Raw | ConvertFrom-Json; Remove-Item $out
+    if ($r.ok -and $r.value -is [string] -and $r.value.Length -gt 0) {
+        try { $r | Add-Member -Force -NotePropertyName data -NotePropertyValue ((($r.value | ConvertFrom-Json).returnValue) | ConvertFrom-Json) } catch {}
+    }
+    return $r
+}
+function Start-ScratchEditor {
+    $running = Get-CimInstance Win32_Process -Filter "Name='UnrealEditor.exe'" | Where-Object { $_.CommandLine -like '*MegascansSample.uproject*' }
+    $ready = Join-Path $Bridge 'out\ready.json'
+    if ($running) {
+        $r = Invoke-Bridge @{ tool = 'SearchFabSellers'; args = @{ sellerName = 'Quixel Megascans'; count = 1 } } 30
+        if ($r.ok) { return }
+        throw 'The scratch editor is open but not answering. Close it and run again.'
+    }
+    if (Test-Path $ready) { Remove-Item $ready }
+    Write-Step 'Starting the scratch UE 5.8 editor (about 1-2 minutes)...'
+    Start-Process -FilePath $Editor -ArgumentList "`"$Uproj`"", '-nosplash', '-NoLiveCoding' | Out-Null
+    $t0 = Get-Date
+    while (-not (Test-Path $ready)) {
+        if (((Get-Date) - $t0).TotalMinutes -gt 12) { throw 'Editor did not become ready in 12 minutes.' }
+        Start-Sleep 5
+    }
+    Start-Sleep 10
+}
+
+# ---------- file snapshots ----------
+function Get-Snapshot($dir, [string[]]$Skip = @()) {
+    $h = @{}
+    if (Test-Path $dir) {
+        Get-ChildItem $dir -Recurse -File -Force -ErrorAction SilentlyContinue | ForEach-Object {
+            $rel = $_.FullName.Substring($dir.Length).TrimStart('\')
+            $skipIt = $false; foreach ($s in $Skip) { if ($rel -like "$s*") { $skipIt = $true } }
+            if (-not $skipIt) { $h[$rel] = $_.Length }
+        }
+    }
+    return $h
+}
+function Get-NewFiles($before, $after) { @($after.Keys | Where-Object { -not $before.ContainsKey($_) -or $before[$_] -ne $after[$_] }) }
+function Get-Bytes($snap, $keys) { $s = [int64]0; foreach ($k in $keys) { $s += [int64]$snap[$k] }; return $s }
+
+function Wait-Import($cBefore, $rBefore) {
+    $t0 = Get-Date; $lastSig = ''; $stableSince = $null
+    while ($true) {
+        Start-Sleep 5
+        $c = Get-Snapshot $Content @('Python\'); $r = Get-Snapshot $Cache
+        $newC = Get-NewFiles $cBefore $c
+        $sig = '{0}|{1}|{2}' -f $newC.Count, (Get-Bytes $c $newC), ($r.Values | Measure-Object -Sum).Sum
+        $partial = @($r.Keys | Where-Object { $_ -match '\.(tmp|part|download)$' }).Count
+        if ($newC.Count -gt 0 -and $partial -eq 0 -and $sig -eq $lastSig) {
+            if (-not $stableSince) { $stableSince = Get-Date }
+            if (((Get-Date) - $stableSince).TotalSeconds -ge 45) { return @{ c = $c; r = $r } }
+        } else { $stableSince = $null }
+        $lastSig = $sig
+        if (((Get-Date) - $t0).TotalMinutes -gt $AssetTimeoutMin) { return $null }
+    }
+}
+
+function Install-One($pick) {
+    $args0 = @{ listingId = $pick.listing_id; assetFormat = 'gltf'; title = $pick.title }
+    $r = Invoke-Bridge @{ tool = 'InstallFabListing'; args = $args0 }
+    if ($r.ok -and $r.data.status -eq 'choose-file') {
+        $files = @($r.data.files)
+        $pickFile = $files | Where-Object { $_.fileName -match '(?i)high|4k' -and $_.fileName -notmatch '(?i)raw|8k' } | Select-Object -First 1
+        if (-not $pickFile) { $pickFile = $files | Where-Object { $_.fileName -notmatch '(?i)raw|8k' } | Select-Object -Last 1 }
+        if (-not $pickFile) { return @{ ok = $false; error = 'choose-file without a High/4K file: ' + (($files | ForEach-Object fileName) -join ', ') } }
+        $args0.fileId = $pickFile.fileId
+        $r = Invoke-Bridge @{ tool = 'InstallFabListing'; args = $args0 }
+        if ($r.ok) { $r | Add-Member -Force -NotePropertyName file -NotePropertyValue $pickFile.fileName }
+    }
+    if (-not $r.ok) { return @{ ok = $false; error = [string]$r.error } }
+    if ($r.data.status -notin @('handed-to-editor', 'already-in-progress')) { return @{ ok = $false; error = 'status ' + $r.data.status } }
+    return @{ ok = $true; file = $r.file }
+}
+
+function Copy-ToStage($srcRoot, $keys, $dest) {
+    foreach ($k in $keys) {
+        $to = Join-Path $dest $k
+        $dir = Split-Path $to -Parent; if (-not (Test-Path $dir)) { New-Item -ItemType Directory -Path $dir -Force | Out-Null }
+        Copy-Item -LiteralPath (Join-Path $srcRoot $k) -Destination $to -Force
+    }
+}
+
+function Invoke-Gsutil([string[]]$GsArgs) {
+    # native tool: keep its stderr from turning into a terminating error under PowerShell 5.1
+    $old = $ErrorActionPreference; $ErrorActionPreference = 'Continue'
+    try { $o = & gsutil @GsArgs 2>&1 | ForEach-Object { "$_" }; return @{ code = $LASTEXITCODE; out = $o } }
+    finally { $ErrorActionPreference = $old }
+}
+function Get-GcsBytes($url) {
+    $r = Invoke-Gsutil @('du', '-s', $url)
+    if ($r.code -ne 0 -or -not $r.out) { return -1 }
+    return [int64](($r.out | Select-Object -Last 1).Trim() -split '\s+')[0]
+}
+function Get-NewRoots($cBefore, $newKeys) {
+    # top-most folders that held no files before this install: safe to delete as a whole
+    $oldDirs = @{}
+    foreach ($k in $cBefore.Keys) { $s = $k -split '\\'; for ($j = 1; $j -lt $s.Count; $j++) { $oldDirs[($s[0..($j - 1)] -join '\')] = $true } }
+    $roots = @{}
+    foreach ($k in $newKeys) {
+        $s = $k -split '\\'
+        for ($j = 1; $j -lt $s.Count; $j++) { $d = $s[0..($j - 1)] -join '\'; if (-not $oldDirs[$d]) { $roots[$d] = $true; break } }
+    }
+    return @($roots.Keys)
+}
+
+# ---------- main ----------
+if (-not (Test-Path $SizesCsv)) { 'listing_id,row,type,title,file,raw_bytes,raw_files,uasset_bytes,uasset_files,gcs_path,batch,finished' | Set-Content $SizesCsv -Encoding UTF8 }
+$batchBytes = [int64]0; $nOk = 0; $nFail = 0; $stopReason = ''
+try {
+    Start-ScratchEditor
+    New-Item -ItemType File -Path $Flag -Force | Out-Null
+    $i = 0
+    foreach ($p in $todo) {
+        $i++
+        if ((Get-FreeGB) -lt $MinFreeGB) { $stopReason = "free disk below $MinFreeGB GB"; break }
+        Write-Step ("[{0}/{1}] {2} ({3}) {4}" -f $i, $todo.Count, $p.title, $p.type, $p.listing_id)
+        $cBefore = Get-Snapshot $Content @('Python\'); $rBefore = Get-Snapshot $Cache
+        $ins = Install-One $p
+        if (-not $ins.ok) {
+            Write-Step "   install did not start: $($ins.error)"; $nFail++
+            Add-Content $DoneTxt ("{0}`t{1}`tinstall-failed`t{2}" -f $p.listing_id, $Batch, ($ins.error -replace "[`r`n`t]", ' '))
+            continue
+        }
+        $w = Wait-Import $cBefore $rBefore
+        if (-not $w) {
+            Write-Step "   import did not finish in $AssetTimeoutMin min; skipped (files left for the next run's cleanup)"; $nFail++
+            Add-Content $DoneTxt ("{0}`t{1}`ttimeout" -f $p.listing_id, $Batch); continue
+        }
+        $newC = Get-NewFiles $cBefore $w.c; $newR = Get-NewFiles $rBefore $w.r
+        $cB = Get-Bytes $w.c $newC; $rB = Get-Bytes $w.r $newR
+        $dest = "$Bucket/$($p.type)/$($p.listing_id)"
+        $stg = Join-Path $Stage $p.listing_id
+        if (Test-Path $stg) { Remove-Item $stg -Recurse -Force }
+        Copy-ToStage $Content $newC (Join-Path $stg 'uasset')
+        if ($newR.Count) { Copy-ToStage $Cache $newR (Join-Path $stg 'raw') }
+        $upCode = 0
+        foreach ($sub in @('uasset', 'raw')) {
+            $sp = Join-Path $stg $sub
+            if (Test-Path $sp) { $u = Invoke-Gsutil @('-m', '-q', 'cp', '-s', 'nearline', '-r', $sp, "$dest/"); if ($u.code -ne 0) { $upCode = $u.code } }
+        }
+        $gcs = Get-GcsBytes $dest
+        if ($upCode -ne 0 -or $gcs -ne ($cB + $rB)) {
+            $stopReason = "upload check failed for $($p.listing_id): local $($cB + $rB) bytes, bucket $gcs bytes. Nothing deleted."
+            break
+        }
+        # uploaded and checked: delete the local copy (imported folders via the editor, raw cache files, stage)
+        $roots = Get-NewRoots $cBefore $newC
+        foreach ($d in $roots) { [void](Invoke-Bridge @{ kind = 'delete'; path = '/Game/' + ($d -replace '\\', '/') } 120) }
+        foreach ($k in $newR) { Remove-Item -LiteralPath (Join-Path $Cache $k) -Force -ErrorAction SilentlyContinue }
+        Remove-Item $stg -Recurse -Force
+        $line = '{0},{1},{2},"{3}","{4}",{5},{6},{7},{8},{9},{10},{11}' -f $p.listing_id, $p.row, $p.type, ($p.title -replace '"', "'"), $ins.file, $rB, $newR.Count, $cB, $newC.Count, $dest, $Batch, (Get-Date -Format s)
+        Add-Content $SizesCsv $line
+        Add-Content $DoneTxt ("{0}`t{1}`tuploaded" -f $p.listing_id, $Batch)
+        $batchBytes += $cB + $rB; $nOk++
+        Write-Step ("   raw {0:N1} MB, uasset {1:N1} MB, uploaded and deleted locally. Free disk {2} GB" -f ($rB / 1MB), ($cB / 1MB), (Get-FreeGB))
+    }
+}
+finally {
+    if (Test-Path $Flag) { Remove-Item $Flag -Force }
+    try { [void](Invoke-Bridge @{ kind = 'quit' } 30) } catch {}
+    if (Test-Path $SizesCsv) { [void](Invoke-Gsutil @('-q', 'cp', $SizesCsv, "$Bucket/sizes.csv")) }
+}
+
+# ---------- summary ----------
+$sz = @(Import-Csv $SizesCsv)
+$totBytes = [int64]0; foreach ($s in $sz) { $totBytes += [int64]$s.raw_bytes + [int64]$s.uasset_bytes }
+$est = 0.0
+foreach ($g in ($all | Group-Object type)) {
+    $m = @($sz | Where-Object { $_.type -eq $g.Name })
+    if ($m.Count) { $avg = ($m | ForEach-Object { [double]$_.raw_bytes + [double]$_.uasset_bytes } | Measure-Object -Average).Average }
+    elseif ($sz.Count) { $avg = $totBytes / $sz.Count } else { $avg = 0 }
+    $est += $avg * $g.Count
+}
+Write-Host ''
+Write-Step ("Batch {0}: {1} assets done, {2} failed or skipped." -f $Batch, $nOk, $nFail)
+Write-Host ("  GB this batch: {0:N2}" -f ($batchBytes / 1GB))
+Write-Host ("  GB total so far ({0} assets): {1:N2}" -f $sz.Count, ($totBytes / 1GB))
+Write-Host ("  Estimated GB for all {0} picks: {1:N0}" -f $all.Count, ($est / 1GB))
+Write-Host ("  Free disk now: {0} GB" -f (Get-FreeGB))
+if ($stopReason) { Write-Host "  STOPPED: $stopReason" -ForegroundColor Yellow; exit 1 }

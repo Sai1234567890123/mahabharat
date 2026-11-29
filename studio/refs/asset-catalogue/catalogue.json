@@ -337,7 +337,7 @@
    "count": 25,
    "type": "scan",
    "src": "MS",
-   "search": "",
+   "search": "cave, river rocks, moss",
    "parvas": "1"
   },
   {
@@ -347,7 +347,7 @@
    "count": 15,
    "type": "scan",
    "src": "MS",
-   "search": "",
+   "search": "forest clearing, stone altar, firewood",
    "parvas": "1"
   },
   {
@@ -357,7 +357,7 @@
    "count": 20,
    "type": "plant",
    "src": "MS",
-   "search": "",
+   "search": "riverbank, reeds, grass",
    "parvas": "1"
   },
   {
@@ -387,7 +387,7 @@
    "count": 25,
    "type": "scan",
    "src": "MS",
-   "search": "",
+   "search": "wooden beams, burnt wood, tunnel rock",
    "parvas": "1"
   },
   {
@@ -397,7 +397,7 @@
    "count": 20,
    "type": "scan",
    "src": "MS",
-   "search": "",
+   "search": "forest, cave entrance, roots",
    "parvas": "1"
   },
   {
@@ -467,7 +467,7 @@
    "count": 30,
    "type": "scan",
    "src": "MS",
-   "search": "",
+   "search": "stone altar, clay pots, baskets",
    "parvas": "2"
   },
   {
@@ -477,7 +477,7 @@
    "count": 15,
    "type": "scan",
    "src": "MS",
-   "search": "",
+   "search": "hill rocks, packed earth",
    "parvas": "2"
   },
   {
@@ -497,7 +497,7 @@
    "count": 40,
    "type": "plant",
    "src": "MS",
-   "search": "",
+   "search": "forest, thatch hut, bamboo",
    "parvas": "3"
   },
   {
@@ -507,7 +507,7 @@
    "count": 40,
    "type": "scan",
    "src": "MS",
-   "search": "",
+   "search": "mountain cliff, glacier rock, alpine boulder",
    "parvas": "3"
   },
   {
@@ -517,7 +517,7 @@
    "count": 15,
    "type": "plant",
    "src": "MS",
-   "search": "",
+   "search": "lotus, water lily, pond",
    "parvas": "3"
   },
   {
@@ -527,7 +527,7 @@
    "count": 10,
    "type": "scan",
    "src": "MS",
-   "search": "",
+   "search": "mountain rocks, scree",
    "parvas": "3"
   },
   {
@@ -537,7 +537,7 @@
    "count": 35,
    "type": "scan",
    "src": "MS",
-   "search": "",
+   "search": "sandstone ruins, carved pillar, garden",
    "parvas": "3"
   },
   {
@@ -557,7 +557,7 @@
    "count": 10,
    "type": "plant",
    "src": "MS",
-   "search": "",
+   "search": "lake shore, reeds",
    "parvas": "3"
   },
   {
@@ -567,7 +567,7 @@
    "count": 30,
    "type": "scan",
    "src": "MS",
-   "search": "",
+   "search": "river steps, stone ghat, temple stone",
    "parvas": "3"
   },
   {
@@ -587,7 +587,7 @@
    "count": 40,
    "type": "scan",
    "src": "MS",
-   "search": "",
+   "search": "stone pillar, wooden door, clay pot",
    "parvas": "4"
   },
   {
@@ -597,7 +597,7 @@
    "count": 10,
    "type": "plant",
    "src": "MS",
-   "search": "",
+   "search": "tree, dead tree, roots",
    "parvas": "4"
   },
   {
@@ -647,7 +647,7 @@
    "count": 40,
    "type": "scan",
    "src": "MS",
-   "search": "",
+   "search": "tent, wooden crate, rope",
    "parvas": "5"
   },
   {
@@ -657,7 +657,7 @@
    "count": 15,
    "type": "scan",
    "src": "MS",
-   "search": "",
+   "search": "riverbank rocks, sand",
    "parvas": "5"
   },
   {
@@ -757,7 +757,7 @@
    "count": 10,
    "type": "surface",
    "src": "MS",
-   "search": "",
+   "search": "mud, wet soil",
    "parvas": "8"
   },
   {
@@ -777,7 +777,7 @@
    "count": 20,
    "type": "scan",
    "src": "MS",
-   "search": "",
+   "search": "lake shore rocks, reeds",
    "parvas": "9"
   },
   {
@@ -787,7 +787,7 @@
    "count": 25,
    "type": "scan",
    "src": "MS",
-   "search": "",
+   "search": "dry ground, river rocks",
    "parvas": "9"
   },
   {
@@ -807,7 +807,7 @@
    "count": 30,
    "type": "scan",
    "src": "MS",
-   "search": "",
+   "search": "tent, campfire, wooden logs",
    "parvas": "10"
   },
   {
@@ -817,7 +817,7 @@
    "count": 8,
    "type": "plant",
    "src": "MS",
-   "search": "",
+   "search": "banyan, large tree, roots",
    "parvas": "10"
   },
   {
@@ -847,7 +847,7 @@
    "count": 60,
    "type": "scan",
    "src": "MS",
-   "search": "",
+   "search": "broken wood, burnt debris, scorched ground",
    "parvas": "11"
   },
   {
@@ -857,7 +857,7 @@
    "count": 20,
    "type": "scan",
    "src": "MS",
-   "search": "",
+   "search": "firewood, ash, charred wood",
    "parvas": "11"
   },
   {
@@ -877,7 +877,7 @@
    "count": 20,
    "type": "scan",
    "src": "MS",
-   "search": "",
+   "search": "river rocks, forest clearing",
    "parvas": "12"
   },
   {
@@ -907,7 +907,7 @@
    "count": 20,
    "type": "scan",
    "src": "MS",
-   "search": "",
+   "search": "sesame, grain sack, metal bowl",
    "parvas": "13"
   },
   {
@@ -927,7 +927,7 @@
    "count": 10,
    "type": "scan",
    "src": "MS",
-   "search": "",
+   "search": "river rocks, sand bank",
    "parvas": "13"
   },
   {
@@ -947,7 +947,7 @@
    "count": 30,
    "type": "scan",
    "src": "MS",
-   "search": "",
+   "search": "wooden post, stone altar, gold",
    "parvas": "14"
   },
   {
@@ -967,7 +967,7 @@
    "count": 30,
    "type": "plant",
    "src": "MS",
-   "search": "",
+   "search": "forest, burnt tree, ash",
    "parvas": "15"
   },
   {
@@ -997,7 +997,7 @@
    "count": 20,
    "type": "plant",
    "src": "MS",
-   "search": "",
+   "search": "reeds, beach rocks, coastal",
    "parvas": "16"
   },
   {
@@ -1027,7 +1027,7 @@
    "count": 30,
    "type": "scan",
    "src": "MS",
-   "search": "",
+   "search": "snow rock, snow ground, alpine",
    "parvas": "17"
   },
   {

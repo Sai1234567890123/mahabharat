@@ -31,7 +31,9 @@ param(
     [string]$Picks = 'C:\Users\dharm\MahabharatBuild\asset_pages\repo\studio\refs\asset-catalogue\megascans_picks.csv',
     [string]$Bucket = 'gs://mahabharat-ue-render-07zg/asset-catalogue/megascans',
     [int]$MinFreeGB = 15,
-    [int]$AssetTimeoutMin = 30
+    [int]$AssetTimeoutMin = 30,
+    [int]$MinFreeCommitGB = 6,
+    [switch]$TestStart      # start the editor, check Fab answers, close it; installs nothing
 )
 $ErrorActionPreference = 'Stop'
 $Root    = 'C:\Users\dharm\MahabharatBuild\scratch'
@@ -128,8 +130,12 @@ function Invoke-Bridge($cmd, [int]$TimeoutSec = 200) {
     return $r
 }
 function Get-ScratchEditor {
-    Get-CimInstance Win32_Process -Filter "Name='UnrealEditor.exe'" | Where-Object { $_.CommandLine -like '*MegascansSample.uproject*' }
+    # the UE 5.8 editor is only ever the scratch one (MahabharataWorld runs on 5.9); by path, since
+    # CommandLine can read empty across elevation levels
+    Get-Process UnrealEditor -ErrorAction SilentlyContinue | Where-Object { $_.Path -like '*\UE_5.8\*' }
 }
+function Get-FreeCommitGB { [math]::Round((Get-CimInstance Win32_OperatingSystem).FreeVirtualMemory / 1MB, 1) }
+$script:Restarts = 0
 function Set-ShaderWorkersOne {
     # 8 GB RAM: one ShaderCompileWorker only (v1 crashed with out-of-memory)
     $ini = Join-Path $Proj 'Config\DefaultEngine.ini'
@@ -145,18 +151,32 @@ function Start-ScratchEditor {
         if ($r.ok) { return }
         throw 'The scratch editor is open but not answering. Close it and run again.'
     }
+    $script:Restarts++
+    if ($script:Restarts -gt 3) { throw 'The scratch editor has died 3 times; stopping. See its log in MegascansSample\Saved\Logs.' }
+    $big = Get-Process UnrealEditor -ErrorAction SilentlyContinue | Where-Object { $_.Path -like '*\UE_5.9\*' }
+    $fc = Get-FreeCommitGB
+    if ($fc -lt $MinFreeCommitGB) {
+        $msg = "Only $fc GB of memory (RAM + page file) is free; the editor needs about $MinFreeCommitGB GB."
+        if ($big) { $msg += (' The UE 5.9 editor (MahabharataWorld) is using {0:N1} GB: save and close it, then run again.' -f (($big | Measure-Object PagedMemorySize64 -Sum).Sum / 1GB)) }
+        else { $msg += ' Close other big programs (browsers, IDEs), then run again.' }
+        throw $msg
+    }
     Get-ChildItem (Join-Path $Bridge 'cmd') -File -ErrorAction SilentlyContinue | Remove-Item -Force
     $ready = Join-Path $Bridge 'out\ready.json'
     if (Test-Path $ready) { Remove-Item $ready }
     Set-ShaderWorkersOne
-    Write-Step 'Starting the scratch UE 5.8 editor (about 1-2 minutes)...'
-    Start-Process -FilePath $Editor -ArgumentList "`"$Uproj`"", '-nosplash', '-NoLiveCoding' | Out-Null
+    Write-Step "Starting the scratch UE 5.8 editor, no rendering (about 1-2 minutes; $fc GB memory free)..."
+    # -nullrhi: no GPU rendering and almost no shader compiling (the OOM cause); imports and saves still work
+    $p = Start-Process -FilePath $Editor -ArgumentList "`"$Uproj`"", '-nullrhi', '-nosplash', '-NoLiveCoding', '-unattended', '-NoSound' -PassThru
     $t0 = Get-Date
     while (-not (Test-Path $ready)) {
-        if (((Get-Date) - $t0).TotalMinutes -gt 12) { throw 'Editor did not become ready in 12 minutes.' }
+        if ($p.HasExited) { throw "The scratch editor exited during startup (code $($p.ExitCode)). See MegascansSample\Saved\Logs\MegascansSample.log." }
+        if (((Get-Date) - $t0).TotalMinutes -gt 15) { throw 'Editor did not become ready in 15 minutes.' }
         Start-Sleep 5
     }
     Start-Sleep 10
+    $r = Invoke-Bridge @{ tool = 'SearchFabSellers'; args = @{ sellerName = 'Quixel Megascans'; count = 1 } } 90
+    if (-not $r.ok) { throw "The scratch editor started but Fab did not answer: $($r.error)" }
 }
 
 # ---------- file snapshots ----------
@@ -252,6 +272,11 @@ function Get-NewRoots($fullBefore, $newKeys) {
 if (-not (Test-Path $SizesCsv)) { 'listing_id,row,type,title,file,raw_bytes,raw_files,uasset_bytes,uasset_files,gcs_path,batch,finished' | Set-Content $SizesCsv -Encoding UTF8 }
 $batchBytes = [int64]0; $nOk = 0; $nFail = 0; $stopReason = ''
 Disable-QuickEdit
+if ($TestStart) {
+    try { Start-ScratchEditor; Write-Step 'Test start OK: the editor answered and Fab responded. Nothing installed.' }
+    finally { try { [void](Invoke-Bridge @{ kind = 'quit' } 30) } catch {} }
+    exit 0
+}
 Set-KeepAwake $true
 try {
     Start-ScratchEditor

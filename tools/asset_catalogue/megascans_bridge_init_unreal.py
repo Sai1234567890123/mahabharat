@@ -3,6 +3,7 @@
 #   {"tool": "<FabToolset tool>", "args": {...}}   read tools always; InstallFabListing only while
 #                                                  bridge/install_enabled.flag exists (the batch script,
 #                                                  run by sai, creates it and removes it when done)
+#   {"kind": "save"}                               save dirty assets under /Game
 #   {"kind": "delete", "path": "/Game/..."}        delete an imported folder (never /Game/Python)
 #   {"kind": "quit"}
 import json, os, time, traceback
@@ -39,6 +40,9 @@ def tick(dt):
             kind = c.get("kind", "tool")
             if kind == "quit":
                 write(cid, {"ok": True}); unreal.SystemLibrary.quit_editor(); return
+            if kind == "save":
+                ok = unreal.EditorAssetLibrary.save_directory("/Game", only_if_is_dirty=True, recursive=True)
+                write(cid, {"ok": bool(ok)}); continue
             if kind == "delete":
                 path = c.get("path", "")
                 if not path.startswith("/Game/") or path.rstrip("/") in ("/Game", "/Game/Python"):

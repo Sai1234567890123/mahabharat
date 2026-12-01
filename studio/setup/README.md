@@ -29,3 +29,15 @@ Before any EEVEE render in the cloud, run `export EGL_PLATFORM=surfaceless`.
 ```
 powershell -ExecutionPolicy Bypass -File studio\setup\install_pc.ps1
 ```
+
+**GPU workstation setup (Windows 11, RTX 5090).** One script installs the free tools, clones the repo outside OneDrive,
+creates the Python 3.13 venv and runs an EEVEE benchmark. It touches no cloud account or key. On a new machine, download
+just this file from GitHub, then run it in PowerShell:
+
+```
+powershell -ExecutionPolicy Bypass -File install_workstation.ps1            # repo goes to C:\dev\mahabharat
+powershell -ExecutionPolicy Bypass -File install_workstation.ps1 -CheckOnly # only report what is installed
+```
+
+Unreal Engine 5.8, the `MahabharataWorld` project, ComfyUI and TRELLIS.2 stay manual steps. TRELLIS.2 runs in WSL2 on the
+local GPU with `studio/tools/trellis/run_local.sh`, which, unlike the cloud batch scripts, never shuts the machine down.

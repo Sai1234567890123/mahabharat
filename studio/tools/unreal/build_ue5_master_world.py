@@ -321,6 +321,7 @@ def build_and_save_master_world() -> None:
 
     dress_district_hero_plaza("Kurukshetra", unreal.Vector(*DISTRICTS["Kurukshetra"]["plaza"]))
 
+    # Link all 9 Districts; show only Kurukshetra in Editor by default so worlds never stack at (0,0,0)
     for dname, info in DISTRICTS.items():
         if not unreal.EditorAssetLibrary.does_asset_exist(info["map"]):
             continue
@@ -331,7 +332,20 @@ def build_and_save_master_world() -> None:
             show = dname == "Kurukshetra"
             sl.set_editor_property("should_be_loaded", show)
             sl.set_editor_property("should_be_visible", show)
-            unreal.log(f"MasterWorld linked sublevel {dname}")
+            loaded_lvl = sl.get_loaded_level() if hasattr(sl, "get_loaded_level") else None
+            if loaded_lvl is not None and hasattr(unreal.EditorLevelUtils, "set_level_visibility"):
+                unreal.EditorLevelUtils.set_level_visibility(loaded_lvl, show, True)
+            elif hasattr(sl, "set_is_initially_visible"):
+                sl.set_is_initially_visible(show)
+            unreal.log(f"MasterWorld linked sublevel {dname} visible={show}")
+
+    # Keep only a single Movable DirectionalLight & SkyLight so sublevel lighting doesn't double-expose
+    suns = [a for a in eas.get_all_level_actors() if a.get_component_by_class(unreal.DirectionalLightComponent)]
+    for extra_sun in suns[1:]:
+        eas.destroy_actor(extra_sun)
+    skies = [a for a in eas.get_all_level_actors() if a.get_component_by_class(unreal.SkyLightComponent)]
+    for extra_sky in skies[1:]:
+        eas.destroy_actor(extra_sky)
 
     unreal.EditorAssetLibrary.make_directory("/Game/MasterUniverse")
     unreal.EditorLoadingAndSavingUtils.save_map(world, MASTER_MAP)
@@ -459,7 +473,9 @@ MODE = os.environ.get("MAHABHARAT_UE5_MODE", "SMOKE10")
 OUT_DIR.mkdir(parents=True, exist_ok=True)
 cons_all, cmap_all = load_concepts()
 
-if MODE == "SMOKE4":
+if MODE == "SAVE_MASTER_ONLY":
+    TARGETS = []
+elif MODE == "SMOKE4":
     TARGETS = [c for c in cons_all if c["concept_id"] in {"CON-0001", "CON-0003", "CON-0022", "CON-0075"}]
 elif MODE == "SMOKE10":
     TARGETS = [c for c in cons_all if c["concept_id"] in {
@@ -493,8 +509,9 @@ state = {
 
 
 def finish_and_exit():
-    MANIFEST_JSON.parent.mkdir(parents=True, exist_ok=True)
-    MANIFEST_JSON.write_text(json.dumps(state["manifest"], indent=2), encoding="utf-8")
+    if MODE != "SAVE_MASTER_ONLY":
+        MANIFEST_JSON.parent.mkdir(parents=True, exist_ok=True)
+        MANIFEST_JSON.write_text(json.dumps(state["manifest"], indent=2), encoding="utf-8")
     unreal.log(f"UE5 RENDER DONE ({MODE}): captured={len(state['manifest'])} in {time.time() - state['t0']:.1f}s")
     if INIT_PY.exists():
         INIT_PY.unlink()

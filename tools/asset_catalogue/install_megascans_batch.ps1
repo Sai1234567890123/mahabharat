@@ -238,8 +238,8 @@ function Install-One($pick) {
     $fileName = ''
     if ($r.ok -and $r.data.status -eq 'choose-file') {
         $files = @($r.data.files)
-        $pickFile = $files | Where-Object { $_.fileName -match '(?i)high|4k' -and $_.fileName -notmatch '(?i)raw|8k' } | Select-Object -First 1
-        if (-not $pickFile) { $pickFile = $files | Where-Object { $_.fileName -notmatch '(?i)raw|8k' } | Select-Object -Last 1 }
+        $pickFile = $files | Where-Object { $_.fileName -match '(?i)high|4k' -and $_.fileName -notmatch '(?i)(^|_)(raw|8k)(_|\.)' } | Select-Object -First 1
+        if (-not $pickFile) { $pickFile = $files | Where-Object { $_.fileName -notmatch '(?i)(^|_)(raw|8k)(_|\.)' } | Select-Object -Last 1 }
         if (-not $pickFile) { return @{ ok = $false; error = 'choose-file without a High/4K file: ' + (($files | ForEach-Object fileName) -join ', ') } }
         $args0.fileId = $pickFile.fileId; $fileName = $pickFile.fileName
         $r = Invoke-Bridge @{ tool = 'InstallFabListing'; args = $args0 }

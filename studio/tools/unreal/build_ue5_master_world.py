@@ -125,7 +125,23 @@ FAB_AND_MEGASCANS_PROPS = {
     "ApeBanner": "/Game/Kurukshetra/Hero/SM_krk_ape_banner",
     "Conch": "/Game/Kurukshetra/Hero/SM_krk_conch",
     "Gada": "/Game/Kurukshetra/Hero/SM_krk_gada",
+    "KadambaSculpture": "/Game/Fab/Kadamba_Style_Sculptures/templesculptures/StaticMeshes/tripo_node_c32ef795_02_-_Default_0",
+    "LordShiva": "/Game/Fab/Lord_Shiva/bholenath",
 }
+
+SENSES_CHARIOT_PARTS = (
+    "/Game/Fab/The_Senses_Bhagavad_Gita/the_senses_scene_inspired_by_the_bhagavad_gita/StaticMeshes/Carruaje_1_default_0",
+    "/Game/Fab/The_Senses_Bhagavad_Gita/the_senses_scene_inspired_by_the_bhagavad_gita/StaticMeshes/L_LLanta_Mat_0",
+    "/Game/Fab/The_Senses_Bhagavad_Gita/the_senses_scene_inspired_by_the_bhagavad_gita/StaticMeshes/L_LLanta_Mat_1_0",
+    "/Game/Fab/The_Senses_Bhagavad_Gita/the_senses_scene_inspired_by_the_bhagavad_gita/StaticMeshes/L_LLanta_Mat_2_0",
+    "/Game/Fab/The_Senses_Bhagavad_Gita/the_senses_scene_inspired_by_the_bhagavad_gita/StaticMeshes/R_RLanta_Mat_0",
+    "/Game/Fab/The_Senses_Bhagavad_Gita/the_senses_scene_inspired_by_the_bhagavad_gita/StaticMeshes/R_RLanta_Mat_1_0",
+    "/Game/Fab/The_Senses_Bhagavad_Gita/the_senses_scene_inspired_by_the_bhagavad_gita/StaticMeshes/R_RLanta_Mat_2_0",
+    "/Game/Fab/The_Senses_Bhagavad_Gita/the_senses_scene_inspired_by_the_bhagavad_gita/StaticMeshes/Cilindro_Mat_3_0",
+    "/Game/Fab/The_Senses_Bhagavad_Gita/the_senses_scene_inspired_by_the_bhagavad_gita/StaticMeshes/CiRindro_Mat_3_0",
+    "/Game/Fab/The_Senses_Bhagavad_Gita/the_senses_scene_inspired_by_the_bhagavad_gita/StaticMeshes/Esfera_Mat_3_0",
+    "/Game/Fab/The_Senses_Bhagavad_Gita/the_senses_scene_inspired_by_the_bhagavad_gita/StaticMeshes/Esfera_2_Mat_3_0",
+)
 
 VFX_SYSTEMS = {
     "FireAura": "/Game/Free_Spells/VFX_Niagara/NS_Free_Spells_Aura_Fire",
@@ -150,6 +166,43 @@ def spawn_mesh(asset_path: str, label: str, loc: unreal.Vector, rot: unreal.Rota
         act.set_actor_scale3d(unreal.Vector(scale, scale, scale))
         act.set_actor_label(label)
     return act
+
+
+def spawn_grounded_static_mesh(asset_path: str, label: str, floor_loc: unreal.Vector, yaw_deg: float = 0.0, target_height_cm: float = 340.0):
+    """Spawn a StaticMesh centered on floor_loc.(x,y), scaled to target_height_cm, with its bottom flush on floor_loc.z."""
+    sm = unreal.EditorAssetLibrary.load_asset(asset_path)
+    if sm is None:
+        return None
+    b = sm.get_bounds()
+    raw_h = max(1.0, float(b.box_extent.z) * 2.0)
+    scale = target_height_cm / raw_h
+    eas = unreal.get_editor_subsystem(unreal.EditorActorSubsystem)
+    act = eas.spawn_actor_from_object(sm, floor_loc, unreal.Rotator(0.0, 0.0, yaw_deg))
+    if act:
+        act.set_actor_scale3d(unreal.Vector(scale, scale, scale))
+        org, ext = act.get_actor_bounds(only_colliding_components=False)
+        act.set_actor_location(
+            unreal.Vector(
+                floor_loc.x + (floor_loc.x - org.x),
+                floor_loc.y + (floor_loc.y - org.y),
+                floor_loc.z + (floor_loc.z - (org.z - ext.z)),
+            ),
+            False,
+            False,
+        )
+        act.set_actor_label(label)
+    return act
+
+
+def spawn_senses_chariot(label_prefix: str, floor_loc: unreal.Vector, yaw_deg: float = 0.0, scale: float = 1.0) -> list[unreal.Actor]:
+    """Spawn the aligned Bhagavad Gita 'The Senses' chariot + wheels assembly on floor_loc."""
+    parts = []
+    rot = unreal.Rotator(0.0, 0.0, yaw_deg)
+    for idx, apath in enumerate(SENSES_CHARIOT_PARTS):
+        a = spawn_mesh(apath, f"{label_prefix}_Part{idx}", floor_loc, rot, scale)
+        if a:
+            parts.append(a)
+    return parts
 
 
 def spawn_vfx(vfx_path: str, label: str, loc: unreal.Vector, scale: float = 0.8):
@@ -246,6 +299,40 @@ def dress_district_hero_plaza(district: str, plaza_vec: unreal.Vector) -> list[u
         a = spawn_mesh(apath, lbl, loc, rot, sc)
         if a:
             spawned.append(a)
+
+    # Place newly imported Fab packs: Kadamba Style Sculptures, Lord Shiva shrine, and Bhagavad Gita Senses Chariot
+    if district in ("Kurukshetra", "Hastinapur", "Indraprastha", "Dwaraka", "ForestRuins", "Vrindavan"):
+        for side, sx, syaw in (("L", -440.0, -25.0), ("R", 440.0, 25.0)):
+            ka = spawn_grounded_static_mesh(
+                FAB_AND_MEGASCANS_PROPS["KadambaSculpture"],
+                f"PLZ_{district}_Kadamba_{side}",
+                unreal.Vector(px + sx, py + 430.0, pz),
+                yaw_deg=syaw,
+                target_height_cm=320.0,
+            )
+            if ka:
+                spawned.append(ka)
+    if district in ("ForestRuins", "Kurukshetra", "Dwaraka", "Vrindavan", "Hastinapur"):
+        shiva_loc = unreal.Vector(px + 250.0, py + 390.0, pz) if district == "ForestRuins" else unreal.Vector(px - 880.0, py + 440.0, pz)
+        shiva_yaw = -90.0 if district == "ForestRuins" else -50.0
+        sh = spawn_grounded_static_mesh(
+            FAB_AND_MEGASCANS_PROPS["LordShiva"],
+            f"PLZ_{district}_LordShiva",
+            shiva_loc,
+            yaw_deg=shiva_yaw,
+            target_height_cm=380.0,
+        )
+        if sh:
+            spawned.append(sh)
+    if district in ("Kurukshetra", "Indraprastha", "Hastinapur"):
+        spawned.extend(
+            spawn_senses_chariot(
+                f"PLZ_{district}_SensesChariot",
+                unreal.Vector(px + 940.0, py + 140.0, pz),
+                yaw_deg=-130.0,
+                scale=1.0,
+            )
+        )
 
     # Reserve explosive combat Niagara VFX for battles/armories; keep forest/vrindavan serene without cyan glare
     if district in ("Kurukshetra", "FantasyArmory"):

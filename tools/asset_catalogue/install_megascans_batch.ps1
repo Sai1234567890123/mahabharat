@@ -378,6 +378,24 @@ finally {
     try { [void](Invoke-Bridge @{ kind = 'quit' } 30) } catch {}
     Set-KeepAwake $false
     if (Test-Path $SizesCsv) { [void](Invoke-Gsutil @('-q', 'cp', $SizesCsv, "$Bucket/sizes.csv")) }
+    # end-of-batch cleanup: only what this script creates. Never the shared Zen/DDC cache in
+    # %LOCALAPPDATA%\UnrealEngine, never other projects, never Saved\Config (Fab quality/cache settings).
+    try {
+        for ($w = 0; $w -lt 24 -and (Get-ScratchEditor); $w++) { Start-Sleep 5 }   # let the scratch editor exit first
+        if (-not (Get-ScratchEditor)) {
+            $freeBefore = Get-FreeGB
+            $up = @{}; foreach ($d in (Get-Content $DoneTxt -ErrorAction SilentlyContinue)) { $q = $d -split "`t"; if ($q.Count -ge 3 -and $q[2] -eq $DoneTag) { $up[$q[0]] = $true } }
+            Get-ChildItem $Cache -Directory -ErrorAction SilentlyContinue | Where-Object { $up[$_.Name] } | Remove-Item -Recurse -Force -ErrorAction SilentlyContinue
+            foreach ($sub in @('Intermediate', 'DerivedDataCache', 'Saved\Crashes', 'Saved\Autosaves', 'Saved\Temp')) {
+                $pth = Join-Path $Proj $sub; if (Test-Path $pth) { Remove-Item $pth -Recurse -Force -ErrorAction SilentlyContinue }
+            }
+            Get-ChildItem (Join-Path $Proj 'Saved\Logs') -File -Filter '*-backup-*.log' -ErrorAction SilentlyContinue | Remove-Item -Force -ErrorAction SilentlyContinue
+            if (Test-Path $Stage) { Get-ChildItem $Stage -Force -ErrorAction SilentlyContinue | Remove-Item -Recurse -Force -ErrorAction SilentlyContinue }
+            $trk = Join-Path $env:USERPROFILE '.gsutil\tracker-files'
+            if (Test-Path $trk) { Get-ChildItem $trk -Force -ErrorAction SilentlyContinue | Remove-Item -Recurse -Force -ErrorAction SilentlyContinue }
+            Write-Step ("Cleanup: freed {0:N1} GB of script leftovers (scratch caches, uploaded Fab downloads)." -f ((Get-FreeGB) - $freeBefore))
+        } else { Write-Step 'Cleanup skipped: the scratch editor is still running.' }
+    } catch { Write-Step "Cleanup warning: $($_.Exception.Message)" }
 }
 
 # ---------- summary (v2 rows only; last row per asset wins) ----------

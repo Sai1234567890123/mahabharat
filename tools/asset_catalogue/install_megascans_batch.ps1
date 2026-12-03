@@ -287,16 +287,35 @@ try {
         if ((Get-FreeGB) -lt $MinFreeGB) { $stopReason = "free disk below $MinFreeGB GB"; break }
         if (-not (Get-ScratchEditor)) { Write-Step 'The scratch editor is not running; restarting it.'; Start-ScratchEditor }
         Write-Step ("[{0}/{1}] {2} ({3}) {4}" -f $i, $todo.Count, $p.title, $p.type, $p.listing_id)
-        $fullBefore = Get-Snapshot $Content
-        $cBefore = Get-Snapshot $Content $Shared; $rBefore = Get-Snapshot $Cache
-        $logStart = Get-LogLength
-        $ins = Install-One $p
+        for ($attempt = 1; $attempt -le 2; $attempt++) {
+            $fullBefore = Get-Snapshot $Content
+            $cBefore = Get-Snapshot $Content $Shared; $rBefore = Get-Snapshot $Cache
+            $logStart = Get-LogLength
+            $ins = Install-One $p
+            if (-not $ins.ok) { break }
+            $res = Wait-Import $p.listing_id $logStart
+            if ($res -ne 'cancelled' -or $attempt -eq 2) { break }
+            # a half-finished import left by an interrupted run (reboot, crash) makes Fab cancel the retry:
+            # remove that asset's leftover imported folder and download cache, then try once more
+            $tail = Get-LogTail $logStart
+            $slug = if ($tail -match ('Failed to import Megascan asset: (\w+) \[' + [regex]::Escape($p.listing_id))) { $Matches[1] } else { '' }
+            $left = @()
+            if ($slug) { $left = @(Get-ChildItem (Join-Path $Content 'Fab\Megascans') -Directory -ErrorAction SilentlyContinue | ForEach-Object { Get-ChildItem $_.FullName -Directory -Filter "*_$slug" -ErrorAction SilentlyContinue }) }
+            if (-not $left.Count -and -not (Test-Path (Join-Path $Cache $p.listing_id))) { break }
+            Write-Step "   import cancelled; clearing leftovers of an earlier interrupted import and retrying once"
+            foreach ($d in $left) {
+                $rel = $d.FullName.Substring($Content.Length).TrimStart('\') -replace '\\', '/'
+                $dr = Invoke-Bridge @{ kind = 'delete'; path = "/Game/$rel" } 180
+                if (-not $dr.ok) { Write-Step "   delete warning for /Game/${rel}: $($dr.error)" }
+            }
+            Remove-Item -LiteralPath (Join-Path $Cache $p.listing_id) -Recurse -Force -ErrorAction SilentlyContinue
+            Start-Sleep 3
+        }
         if (-not $ins.ok) {
             Write-Step "   install did not start: $($ins.error)"; $nFail++
             Add-Content $DoneTxt ("{0}`t{1}`tinstall-failed`t{2}" -f $p.listing_id, $Batch, ($ins.error -replace "[`r`n`t]", ' '))
             continue
         }
-        $res = Wait-Import $p.listing_id $logStart
         if ($res -ne 'completed') {
             Write-Step "   import $res; skipped (local files kept; it is retried on the next run)"; $nFail++
             Add-Content $DoneTxt ("{0}`t{1}`t{2}" -f $p.listing_id, $Batch, $res)

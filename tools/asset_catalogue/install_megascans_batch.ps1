@@ -32,7 +32,7 @@ param(
     [string]$Bucket = 'gs://mahabharat-ue-render-07zg/asset-catalogue/megascans',
     [int]$MinFreeGB = 15,
     [int]$AssetTimeoutMin = 30,
-    [int]$MinFreeCommitGB = 6,
+    [double]$MinFreeCommitGB = 4.5,
     [switch]$TestStart      # start the editor, check Fab answers, close it; installs nothing
 )
 $ErrorActionPreference = 'Stop'

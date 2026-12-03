@@ -151,12 +151,14 @@ def main():
             if src == "QK":
                 if have: continue
                 for pack, page in QK_PACKS.items():
+                    if pack in done: print("  pack", pack, "already copied (shared with an earlier row)"); continue
                     html = get(page).decode("utf-8", "replace"); time.sleep(3)
                     m = re.search(r"https://drive\.google\.com/drive/folders/[\w-]+", html)
                     if not m: print("  no Drive link on", page); continue
                     d = os.path.join(a.work, pack); shutil.rmtree(d, ignore_errors=True)
                     g = sh("gdown", "--folder", "--quiet", m.group(0), "-O", d)
-                    if g.returncode: print("  gdown failed:", g.stderr[-400:]); continue
+                    if not os.path.isdir(d) or not local_bytes(d): print("  gdown failed:", g.stderr[-400:]); continue
+                    if g.returncode: print("  gdown warning (kept what downloaded):", g.stderr[-200:])
                     lb = local_bytes(d); dest = f"{a.bucket}/{srcname[src]}/pack/{pack}"
                     gb = upload(d, dest)
                     if gb != lb: print(f"  upload check failed {pack}: {lb} vs {gb}"); continue

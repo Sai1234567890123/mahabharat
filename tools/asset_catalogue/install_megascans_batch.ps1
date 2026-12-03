@@ -1,4 +1,4 @@
-<#
+﻿<#
 .SYNOPSIS
   Installs one batch of free Quixel Megascans picks into the throwaway UE 5.8 project MegascansSample,
   measures each asset on disk, uploads it to the bucket (Nearline), checks the upload, then deletes the
@@ -59,7 +59,22 @@ foreach ($d in @($State, $Bridge, (Join-Path $Bridge 'cmd'), (Join-Path $Bridge 
 }
 function Write-Step($m) {
     $line = "[{0}] {1}" -f (Get-Date -Format 'HH:mm:ss'), $m
-    Write-Host $line; Add-Content -Path $RunLog -Value ((Get-Date -Format 'yyyy-MM-dd ') + $line)
+    Write-Host $line
+    [void](Add-Line $RunLog ((Get-Date -Format 'yyyy-MM-dd ') + $line))
+}
+function Add-Line([string]$path, [string]$text) {
+    # state files may be open in a reader (tail, an editor): append with ReadWrite sharing, retry,
+    # and never let a failed write stop the run. Returns $true when written.
+    $b = (New-Object Text.UTF8Encoding($false)).GetBytes($text + "`r`n")
+    for ($k = 0; $k -lt 10; $k++) {
+        try {
+            $fs = [IO.File]::Open($path, 'Append', 'Write', 'ReadWrite,Delete')
+            try { $fs.Write($b, 0, $b.Length) } finally { $fs.Dispose() }
+            return $true
+        } catch { Start-Sleep -Milliseconds 200 }
+    }
+    Write-Host "   warning: could not write to $path (file locked); continuing" -ForegroundColor Yellow
+    return $false
 }
 function Get-FreeGB { [math]::Round((Get-PSDrive C).Free / 1GB, 1) }
 
@@ -313,12 +328,12 @@ try {
         }
         if (-not $ins.ok) {
             Write-Step "   install did not start: $($ins.error)"; $nFail++
-            Add-Content $DoneTxt ("{0}`t{1}`tinstall-failed`t{2}" -f $p.listing_id, $Batch, ($ins.error -replace "[`r`n`t]", ' '))
+            [void](Add-Line $DoneTxt ("{0}`t{1}`tinstall-failed`t{2}" -f $p.listing_id, $Batch, ($ins.error -replace "[`r`n`t]", ' ')))
             continue
         }
         if ($res -ne 'completed') {
             Write-Step "   import $res; skipped (local files kept; it is retried on the next run)"; $nFail++
-            Add-Content $DoneTxt ("{0}`t{1}`t{2}" -f $p.listing_id, $Batch, $res)
+            [void](Add-Line $DoneTxt ("{0}`t{1}`t{2}" -f $p.listing_id, $Batch, $res))
             continue
         }
         $sv = Invoke-Bridge @{ kind = 'save' } 600
@@ -352,8 +367,8 @@ try {
         Get-ChildItem $Cache -Directory -ErrorAction SilentlyContinue | Where-Object { -not (Get-ChildItem $_.FullName -Recurse -File -ErrorAction SilentlyContinue) } | Remove-Item -Recurse -Force -ErrorAction SilentlyContinue
         Remove-Item $stg -Recurse -Force
         $line = '{0},{1},{2},"{3}","{4}",{5},{6},{7},{8},{9},{10},{11}' -f $p.listing_id, $p.row, $p.type, ($p.title -replace '"', "'"), $ins.file, $rB, $newR.Count, $cB, $newC.Count, $dest, $Batch, (Get-Date -Format s)
-        Add-Content $SizesCsv $line
-        Add-Content $DoneTxt ("{0}`t{1}`t{2}" -f $p.listing_id, $Batch, $DoneTag)
+        [void](Add-Line $SizesCsv $line)
+        [void](Add-Line $DoneTxt ("{0}`t{1}`t{2}" -f $p.listing_id, $Batch, $DoneTag))
         $batchBytes += $cB + $rB; $nOk++
         Write-Step ("   raw {0:N1} MB, uasset {1:N1} MB, uploaded and deleted locally. Free disk {2} GB" -f ($rB / 1MB), ($cB / 1MB), (Get-FreeGB))
     }

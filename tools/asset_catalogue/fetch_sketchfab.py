@@ -7,7 +7,8 @@ For each pick: GET /v3/models/<uid>/download (official download API) -> glTF arc
 (zip) -> uploaded as Nearline to <bucket>/sketchfab/scan/<uid>/. Archives over 400 MB skipped.
 Writes picks/sketchfab_picks.csv and picks/sketchfab_credits_ccby.csv. 3 s between API calls.
 """
-import argparse, csv, json, os, re, subprocess, time, urllib.parse, urllib.request
+import argparse, csv, json, os, re, shutil, subprocess, time, urllib.parse, urllib.request
+GCLOUD = shutil.which("gcloud") or "gcloud"
 
 TERMS = ["Hampi", "Konark", "stepwell", "Indian temple", "Hindu temple", "Ellora", "Ajanta", "Khajuraho", "Mahabalipuram",
          "Mamallapuram", "Pattadakal", "Badami", "Sanchi", "Indian sculpture", "Shiva", "Vishnu", "Ganesha", "Nandi", "Durga",
@@ -101,7 +102,7 @@ def main():
                     except Exception as e:
                         print(f"  file download failed {uid}: {type(e).__name__}", flush=True); done.add(uid); continue
                     b = os.path.getsize(fn); dest = f"{a.bucket}/sketchfab/{a.folder}/{uid}"
-                    up = subprocess.run(["gcloud", "storage", "cp", "--storage-class=NEARLINE", "--no-user-output-enabled", fn, dest + "/"], capture_output=True, text=True)
+                    up = subprocess.run([GCLOUD, "storage", "cp", "--storage-class=NEARLINE", "--no-user-output-enabled", fn, dest + "/"], capture_output=True, text=True)
                     os.remove(fn)
                     if up.returncode: print(f"  upload failed {uid}", flush=True); continue
                     url = m.get("viewerUrl") or f"https://sketchfab.com/3d-models/{uid}"

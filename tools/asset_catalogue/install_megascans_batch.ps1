@@ -103,7 +103,14 @@ if (-not (Test-Path $Picks)) { throw "Pick list not found: $Picks" }
 $all = @(Import-Csv $Picks)
 $done = @{}
 if (Test-Path $DoneTxt) {
-    foreach ($l in Get-Content $DoneTxt) { $p = $l -split "`t"; if ($p.Count -ge 3 -and $p[2] -eq $DoneTag) { $done[$p[0]] = $true } }
+    $nf = @{}
+    foreach ($l in Get-Content $DoneTxt) {
+        $p = $l -split "`t"
+        if ($p.Count -ge 3 -and $p[2] -eq $DoneTag) { $done[$p[0]] = $true }
+        # v2.5: a listing Fab answered "Not found" for twice can't be installed; skip it for good
+        if ($p.Count -ge 4 -and $p[2] -eq 'install-failed' -and $p[3] -match 'Not found') { $nf[$p[0]] = 1 + [int]$nf[$p[0]] }
+    }
+    foreach ($k in $nf.Keys) { if ($nf[$k] -ge 2 -and -not $done[$k]) { $done[$k] = $true; $script:Unavailable += ,$k } }
 }
 $nBatches = [math]::Ceiling($all.Count / $Size)
 if ($Batch -le 0) {
@@ -116,6 +123,7 @@ if ($Batch -le 0) {
 $rows = @($all[(($Batch - 1) * $Size)..([math]::Min($Batch * $Size, $all.Count) - 1)])
 $todo = @($rows | Where-Object { -not $done[$_.listing_id] })
 Write-Step ("Batch {0} of {1}: {2} picks, {3} not done yet. Free disk {4} GB." -f $Batch, $nBatches, $rows.Count, $todo.Count, (Get-FreeGB))
+if ($script:Unavailable) { Write-Step ("{0} listings skipped for good because Fab says Not found for them." -f @($script:Unavailable).Count) }
 
 if ($DryRun) {
     $todo | Select-Object row, type, listing_id, title | Format-Table -AutoSize | Out-String -Width 200 | Write-Host

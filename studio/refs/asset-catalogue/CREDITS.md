@@ -695,4 +695,5 @@ Suggested general line:
 | Adobe Mixamo animations | 434 clips | Mixamo terms: free for personal and commercial projects, royalty-free; not for resale as raw files |
 | Epic Game Animation Sample (retargeted) | 1,879 animations | Epic Content License; for use in Unreal Engine projects |
 
+The licence notes here are short summaries, not legal advice: read each licence's current text before release.
 Raw asset files are kept in the project bucket for production only and are never redistributed.

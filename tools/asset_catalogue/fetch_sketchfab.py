@@ -45,7 +45,11 @@ def main():
     ap.add_argument("--folder", default="scan", help="bucket sub-folder under sketchfab/")
     ap.add_argument("--terms", default="", help="comma-separated search terms (default: heritage list)")
     ap.add_argument("--skip", default="", help="file of ids never to take (e.g. prune_ids.txt)")
+    ap.add_argument("--name-words", default="", help="comma-separated words; the model NAME must contain one (search alone matches tags too loosely)")
+    ap.add_argument("--exclude", default="", help="extra regex; a name or tag matching it is skipped")
     a = ap.parse_args()
+    need_words = [w.strip().lower() for w in a.name_words.split(",") if w.strip()]
+    extra_ex = re.compile(a.exclude, re.I) if a.exclude else None
     terms = [t.strip() for t in a.terms.split(",") if t.strip()] or TERMS
     tok = os.environ.get("SKETCHFAB_TOKEN", "").strip()
     if not tok: raise SystemExit("SKETCHFAB_TOKEN not set")
@@ -86,6 +90,8 @@ def main():
                     if uid in done: continue
                     text = m.get("name", "") + " " + " ".join(t.get("name", "") for t in m.get("tags", []))
                     if MODERN.search(text): continue
+                    if extra_ex and extra_ex.search(text): continue
+                    if need_words and not any(re.search(r"\b" + re.escape(w), m.get("name", "").lower()) for w in need_words): continue
                     size = ((m.get("archives") or {}).get("gltf") or {}).get("size") or 0
                     if size > 400e6: continue
                     try: dl = call(f"https://api.sketchfab.com/v3/models/{uid}/download", tok)

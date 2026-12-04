@@ -12,24 +12,44 @@ Suggested general line:
 
 > Environment scans: Quixel Megascans via Fab. Materials: ambientCG and Poly Haven (CC0). Museum references: Smithsonian Open Access (CC0). Animal models: Quaternius (CC0). Motion: Adobe Mixamo and Epic Games Game Animation Sample. Sound effects: Freesound contributors (see list).
 
-## CC-BY 3D models (Sketchfab), 42
+## CC-BY 3D models (Sketchfab), 114
 
 | Title | Author | Source | Licence |
 |---|---|---|---|
 | ellora_caves__india | 202301040213 | https://sketchfab.com/models/262d0cacb6654773983aee939c578908 | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Swing with Garland | 350rdlc.sl | https://sketchfab.com/models/654c90258da64823b4c209aa45f71524 | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | Ruin Ancient Temple - Khmer Architecture A 05 | 3dlandscape | https://sketchfab.com/models/26378463180d4dc1848dc0d758850d66 | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | Ancient Hindu temple tower, gopuram | abhisheksoni14 | https://sketchfab.com/models/1449065e882445b188f08ca033d25218 | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Chest_ Box_ Wooden_26_MB | ahmagh2e | https://sketchfab.com/models/0a863f5790a44303b2d78d7d8b8b3646 | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | Untitled Scan | Ajanta | https://sketchfab.com/models/5f6439c78c6d43e8bf8da1b9eb164bf4 | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Crow | alexanders823 | https://sketchfab.com/models/d5a9b0df4da3493688b63ce42c8a83e2 | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Antique chest with scrolls | andre.arq.89 | https://sketchfab.com/models/c29275e617e046d08fa813ac18d8f0a3 | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Boar | anru97580 | https://sketchfab.com/models/30e7851e9ab14d51aff4bcd7d93836bb | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | Harihara Carving | artfletch | https://sketchfab.com/models/c59d57d280de458f9603e2730aa5c00d | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | The Buddha statue in a mountain | AshSkag | https://sketchfab.com/models/53d144d6c081439f9aa5dc1b753ce1ce | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Collection of Terracotta Pots | Atlasmodels | https://sketchfab.com/models/6366839b2e404e8bb0ed1be80f740388 | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | 512463-174308-ELLORA CUSTOM | backbonesteel | https://sketchfab.com/models/74e95a5b49744d5bb6d39ff290059fe5 | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Fancy Wooden Chest | BenDelamore | https://sketchfab.com/models/2746670e557b4241ae394957f913b668 | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Simple Short Stool | Blender3D | https://sketchfab.com/models/ac99cf4745a742f5b0148823a957b1a3 | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | Ashapura Mata Stepwell, Ahmedabad, India | bryanwhitney | https://sketchfab.com/models/9b14eba8f0ef46a6b714be262141ad7a | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | Adalaj stepwell | bryanwhitney | https://sketchfab.com/models/84c06a4c9a7b4258bb673bc87c19f310 | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | Adalaj / Rudabai Vav | bryanwhitney | https://sketchfab.com/models/b3f75c779c3c48e799d48ee8a5eb95b9 | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Standing Barbary macaque | Buitrago_k | https://sketchfab.com/models/58ec1f237d2c4f25a119270f90ff6d53 | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Langur | butchnpasta | https://sketchfab.com/models/baf0ea762ba74b20bdefabd08c7931c8 | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Old chair | choppar | https://sketchfab.com/models/657c79a880a34c2a8383e35bda110ca7 | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | Kali - Hindu goddess | CMBC | https://sketchfab.com/models/884e66620d094d5897bd916cb04013cc | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Dwarf Lulu cow | CMBC | https://sketchfab.com/models/214f00c2ba9a4e048ec5d1239e93d165 | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Black Vulture | cmp_innovation_studio | https://sketchfab.com/models/e08e8ccef02f4c99948c8f4a3132c8fa | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | VAJRA (Free) | cybermysticvr | https://sketchfab.com/models/690d77a551834e99a23d8c743eb3369f | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Charpai, 4 Post Bed | Daneyal23 | https://sketchfab.com/models/96d99459a4e94787b0aeb9b09de6657c | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | Rahu | danielpett | https://sketchfab.com/models/5d5cceed7ca441bfac062e0ed50ce3fe | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | Nandi Bull | danielpett | https://sketchfab.com/models/af7fa7bb03dc46cd87ecf6633fc50700 | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Павлин яванский самка / Green peafowl female | darwinmuseum.ru | https://sketchfab.com/models/96132a1208674c6998791cf102abda4d | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Малый лебедь / Small swan | darwinmuseum.ru | https://sketchfab.com/models/b856c4f123694de3814645223fa3147a | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Asian Elephant | Dhruvin743 | https://sketchfab.com/models/005e3725b8d9484e94a71aeb9495aea6 | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| wooden stool | diana_ver | https://sketchfab.com/models/79847abac75a4211a4f072c45516fbea | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Deer | directorador | https://sketchfab.com/models/c1f3b6c6ba8844138c293b419ac0aa16 | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Camel | E.A.Cornell | https://sketchfab.com/models/99af7daa5baf450ea7b809937937e6d5 | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | Hampi Chariot - Momento of Honor | enormous | https://sketchfab.com/models/1e8e9212dc874323af8d21c14d553f85 | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | Buddhist Ceremonial Gateway (Torana) | EqualizerX | https://sketchfab.com/models/1d3908a8b30a4932b5df17e1276e5f1a | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | Mauryan Period Silver Punchmarked Karshapana | frankmcmains | https://sketchfab.com/models/217c559f70424a648fe775caca9ffd11 | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
@@ -40,24 +60,76 @@ Suggested general line:
 | Free - 3D Scan of 9th Century Temple Outer Wall | gputhige | https://sketchfab.com/models/7ad2f66af45544deaa9465b678bc9f56 | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | Free 3DScan 9th Century Pillar | gputhige | https://sketchfab.com/models/f16d9708a3d84c0d8c36376dc176a9af | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | Ellora Caves / India | hermes3 | https://sketchfab.com/models/1a5ec1e212f9451e80dc051e97164d17 | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Owl | Horton | https://sketchfab.com/models/f54db6b8e26f427b9ba93ca993dc234a | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Horse | icenvain | https://sketchfab.com/models/791844e912d0460d8e8951891158c696 | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | Lord Surya on Divine Chariot | ItsKrish7 | https://sketchfab.com/models/8e27691fb628439796199a378bec694c | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Indian Elephant | karanamniha | https://sketchfab.com/models/4757c14fecf14720999524b5443835f4 | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | Durga Maa Idol | kartikbhamodkar9 | https://sketchfab.com/models/3c02a386d2ea4083a5cb755075d3e902 | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Water Buffalo | kenchoo | https://sketchfab.com/models/52704a4f28eb437694affaed27dec3cb | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Water Buffalo | kenchoo | https://sketchfab.com/models/124c4dec50a144489158eda878017f8c | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Baby Lion | kenchoo | https://sketchfab.com/models/c9599625dc474262aab754d7b63841f5 | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Stone Chariot in Hampi | kordeshrushti | https://sketchfab.com/models/cb01a9df8996485692d238c64a2509df | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Old Oil Lamp | LACooper | https://sketchfab.com/models/6952fe3768324ed4843a4a3c9a6888ad | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Black Swan | M1stri | https://sketchfab.com/models/07b87591f20c477098bccac03328bdca | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | Magar | manascet2011 | https://sketchfab.com/models/96325b6734ef4d7eac75d9754ede2baa | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Door | maria_stashko | https://sketchfab.com/models/b037e932fd774dd9b355ba0a403f5c79 | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Wooden Stool Low-poly | MaX3Dd | https://sketchfab.com/models/c668b80bc4b34ca691c0d335442f07aa | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Diya in Blender | meenuchan | https://sketchfab.com/models/2edfab057e5b4d3b86c63c48ca09525d | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Zebu Bull | MilySonaManohar | https://sketchfab.com/models/8de29dda35fb4b4296a60908c9ff97c4 | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Swing (jhula) | Mohit.Lodhi | https://sketchfab.com/models/eaa20819643e42508a5a32383a9799dc | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| White Tiger (RIGGED ANIMATED) | MotionStreamStudios | https://sketchfab.com/models/9dd099d283e54f99b7cbd40b531b1a29 | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | Mahanavami Dibba - Hampi 3D Scan from drone | nagaraj.bhat | https://sketchfab.com/models/9f2a30594cfc4141b8bd8ec94f6c85f5 | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Deepam 3D scan | nagaraj.bhat | https://sketchfab.com/models/a4525afe88d54fa2a2609d0161c9065c | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Another pot | naira001 | https://sketchfab.com/models/de7b429669e34b2ca5a04e18c5d9e55d | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| The Indian Charpai  Khat (Bed) | nayanpachori19 | https://sketchfab.com/models/1081bf071a904d4f9feb24912bf8a9ca | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | Dancing Ganesha, Brit. Mus. / North India | nebulousflynn | https://sketchfab.com/models/408ac4696cdf4a4d9aec6257f568872b | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| camel | omarme37 | https://sketchfab.com/models/44ef2ea4b50a49e395e5e3ebbdc99f98 | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Wooden Box | patroo | https://sketchfab.com/models/285515458d534fc6b7eb08e9900cbb0a | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Free strong lioness - 4k | Pebegou | https://sketchfab.com/models/84d56e6cfcf247cb8fe468312f371677 | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Asian elephant | planeta-elefante | https://sketchfab.com/models/b84c5473df474f30b9637404ae42be61 | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Female Asian Elephant | planeta-elefante | https://sketchfab.com/models/6ebed0f636dd4aafb7792b7d95518402 | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Boi Zebu/ bull Zebu | plinioranhel | https://sketchfab.com/models/edcd0d2bd8ba4294b49cb9092c21a30e | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | Narasimha Statue Hampi | pradeep_t_v | https://sketchfab.com/models/93626639ff5f4e6a80ae1aa710c5c89c | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Hampi_broken | Prasen_023 | https://sketchfab.com/models/ea96e54d7bc2478d92e203fe7427719d | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| "Tree of Heaven" hanging oil lamp | princetonuniversityartmuseum | https://sketchfab.com/models/fcf2c29732344185be88e08dfff0a3cc | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Mixamo goat | prizrakh | https://sketchfab.com/models/4612712f1ac64e8791fcf39e5397e68b | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Animated Dog, Shiba Inu | quander | https://sketchfab.com/models/9abfce885a834399b2c3ccaed51cd474 | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | Chaturanga Chess Set | ReginaCachoa | https://sketchfab.com/models/4c2b53c1aaeb40b5bf94148743d02e08 | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Hazara Rama temple wall at Hampi | renderman47 | https://sketchfab.com/models/b81a410d1f52428485da4136bf21eaf1 | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Midnight Stallion Horse | restore50 | https://sketchfab.com/models/7c6cc0edbf0044d5bb48367f33029557 | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | Ganesha wooden mask | rigsters | https://sketchfab.com/models/2beef44155d9435a8a71f5bfcdc21a9b | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | Gopuram Majesty | RishiramV | https://sketchfab.com/models/46143ff532564d0f9bb3c9107ccecf03 | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Throne Chair | ronchoqa | https://sketchfab.com/models/7c37befafbed42058935870e71018232 | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Silent Giant Elephant | rt699448 | https://sketchfab.com/models/7cec3bda1a8549b7b7537e35c78c64ba | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Chital Deer Animal 3d model free | rt699448 | https://sketchfab.com/models/12c72c7048c44a428092442b2f8b0713 | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Old oil lamp | rudavin | https://sketchfab.com/models/aaa99a374e0c4a98868383c42ff6ae0d | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | gopuram | rupasmiley018 | https://sketchfab.com/models/c7577eeaf44f4deaa0adb24d64ddae42 | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | Hindu Temple Pillar | rushatgames | https://sketchfab.com/models/3603511f971e4379aa5ef9ec5b3b1052 | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Realistic Barn Owl 3D Model | s8819296 | https://sketchfab.com/models/3d5760660cd54ed59ca9fd107f9c1a9b | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Elephant | sdpm | https://sketchfab.com/models/e0755e38063b4de0b152be78c6da99b5 | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Japanese Monkey | seirogan | https://sketchfab.com/models/6805de96391f4ad7b1933c041d756d27 | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | Huchhmalli Temple | senstechnology | https://sketchfab.com/models/4a3169995ed94be09d32149dab6e9fd3 | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Temple Oil Lamp | srinuartabcd | https://sketchfab.com/models/0ef9fc0fa2284412aa0a96fbd88ec036 | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | Statue of Vishnu - Art2907 | TerryVallery | https://sketchfab.com/models/8d61f9c8a7b14ab893edecaf835ce485 | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| King Cobra | theamazingdonovan207 | https://sketchfab.com/models/c1d8363fbda34438b7876c66b57e6401 | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| india elephantf | tnikita | https://sketchfab.com/models/6d0158b65c2b4788b629746ba4ad6a11 | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Goat | tolibjon | https://sketchfab.com/models/15692d6248564a19bf2514ce2344ce70 | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | Tiger Mandir | topfrank2013 | https://sketchfab.com/models/aecdae3d17e74256a3536510d58b30d2 | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | Ivy Ganesh Stone | topfrank2013 | https://sketchfab.com/models/652ac7c467144d52b25dc5a44b8d1db9 | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | Shri Ganesha | topfrank2013 | https://sketchfab.com/models/bf5014eaa2e9465a87284edbc0ae35d4 | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Lamp Brass | topfrank2013 | https://sketchfab.com/models/df34c1d864444ccca49b4f1d42843b1e | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| elephant | toro_ardido_modelos_3d | https://sketchfab.com/models/ede84e2c3ae849348f1048cc18d91409 | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | Thai Monkey Mask | toytrovert | https://sketchfab.com/models/cbdc5fe616f946e0950ad6f01cba5e53 | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Traditional Hanging Oil Lamp 3D Model | venkatgurdge | https://sketchfab.com/models/4be8c0578edd4fe099a09cf973cac6c6 | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Diya / Divli / Lamp | verlekarshaunak | https://sketchfab.com/models/c1b7a1dc96194b73b9c9af5ac0015add | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| доберман dog | victory_ | https://sketchfab.com/models/2f9986e6ba4345fdabf71ed43c1086dd | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Door for God of Omkaranand | virtualcurationlab | https://sketchfab.com/models/a62cf4cd66ec406ca9b9a254a474ecba | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Feathers Peacock 3d free - plumas pavo real | vmmaniac | https://sketchfab.com/models/450090ede2f0420f9f178e5c7c0eccec | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Barn Owl (Tyto alba) | wattinstitution | https://sketchfab.com/models/608a7502cf2643d9ab4c89294199a8d1 | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Dowry chest | WirtualneMuzeaMalopolski | https://sketchfab.com/models/c6e0db8ff3644c7aac1ebf0b28499916 | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| himalayan mountain goat | Xfdfgd | https://sketchfab.com/models/a99b96b33ce144ce83d5bafbbe6f1819 | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | Ashapura Well Bottom | yatharth13091997 | https://sketchfab.com/models/f414323754d04345bc4a71eb27920151 | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Crow | zixisun51 | https://sketchfab.com/models/45a169ef98804f06a9b7a4af1a04d6f9 | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 
 ## CC-BY sounds (Freesound), 617
 
@@ -688,7 +760,7 @@ Suggested general line:
 | ambientCG materials | 235 | CC0 1.0 |
 | Poly Haven models and HDRIs | 177 | CC0 1.0 |
 | Smithsonian Open Access 3D | 4 | CC0 1.0 |
-| Sketchfab CC0 models | 24 | CC0 1.0 |
+| Sketchfab CC0 models | 29 | CC0 1.0 |
 | Freesound CC0 sounds | 1022 | CC0 1.0 |
 | Quaternius Ultimate Animated Animals | 12 animals | CC0 1.0 |
 | Quixel Megascans (via Fab) | see megascans_picks.csv | Fab Standard License; free Megascans for use in Unreal Engine projects |

@@ -47,6 +47,7 @@ def main():
     ap.add_argument("--skip", default="", help="file of ids never to take (e.g. prune_ids.txt)")
     ap.add_argument("--name-words", default="", help="comma-separated words; the model NAME must contain one (search alone matches tags too loosely)")
     ap.add_argument("--exclude", default="", help="extra regex; a name or tag matching it is skipped")
+    ap.add_argument("--category", default="", help="Sketchfab category slug to search within, e.g. animals-pets, furniture-home")
     a = ap.parse_args()
     need_words = [w.strip().lower() for w in a.name_words.split(",") if w.strip()]
     extra_ex = re.compile(a.exclude, re.I) if a.exclude else None
@@ -81,7 +82,9 @@ def main():
             took = 0
             for lic in ("cc0", "by"):
                 if have >= a.want or took >= per: break
-                q = urllib.parse.urlencode({"type": "models", "q": term, "downloadable": "true", "license": lic, "count": 24, "sort_by": "-likeCount"})
+                params = {"type": "models", "q": term, "downloadable": "true", "license": lic, "count": 24, "sort_by": "-likeCount"}
+                if a.category: params["categories"] = a.category
+                q = urllib.parse.urlencode(params)
                 try: res = call("https://api.sketchfab.com/v3/search?" + q)
                 except Exception as e: print(f"  search failed '{term}': {type(e).__name__}", flush=True); continue
                 for m in res.get("results", []):
@@ -91,7 +94,7 @@ def main():
                     text = m.get("name", "") + " " + " ".join(t.get("name", "") for t in m.get("tags", []))
                     if MODERN.search(text): continue
                     if extra_ex and extra_ex.search(text): continue
-                    if need_words and not any(re.search(r"\b" + re.escape(w), m.get("name", "").lower()) for w in need_words): continue
+                    if need_words and not any(re.search(r"\b" + re.escape(w) + r"(s|es)?\b", m.get("name", "").lower()) for w in need_words): continue
                     size = ((m.get("archives") or {}).get("gltf") or {}).get("size") or 0
                     if size > 400e6: continue
                     try: dl = call(f"https://api.sketchfab.com/v3/models/{uid}/download", tok)

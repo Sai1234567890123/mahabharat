@@ -1,0 +1,1109 @@
+{
+ "rows": [
+  {
+   "scope": "shared",
+   "group": "Terrain & ground",
+   "item": "Dust, dry earth, trampled grass, chariot-rut ground surfaces",
+   "count": 60,
+   "type": "surface",
+   "src": "MS",
+   "search": "dry ground, cracked earth, trampled grass",
+   "parvas": "6-9,1,3,5"
+  },
+  {
+   "scope": "shared",
+   "group": "Terrain & ground",
+   "item": "Riverbank mud, sand, pebbles, wet stone",
+   "count": 40,
+   "type": "surface",
+   "src": "MS",
+   "search": "riverbed, wet sand, mud",
+   "parvas": "1,3,9,12,13"
+  },
+  {
+   "scope": "shared",
+   "group": "Terrain & ground",
+   "item": "Forest floor, leaf litter, moss, roots",
+   "count": 45,
+   "type": "surface",
+   "src": "MS",
+   "search": "forest floor, leaves, moss",
+   "parvas": "1,3,4,15"
+  },
+  {
+   "scope": "shared",
+   "group": "Terrain & ground",
+   "item": "Himalayan rock, snow, scree, cliff faces",
+   "count": 60,
+   "type": "scan",
+   "src": "MS",
+   "search": "cliff, granite, snow, scree",
+   "parvas": "3,17,18"
+  },
+  {
+   "scope": "shared",
+   "group": "Rocks",
+   "item": "Boulders, rock formations, river stones",
+   "count": 180,
+   "type": "scan",
+   "src": "MS",
+   "search": "boulder, rock formation, Indian rock",
+   "parvas": "all"
+  },
+  {
+   "scope": "shared",
+   "group": "Flora",
+   "item": "Banyan / ficus, peepal, mango, sal, neem-like broadleaf trees",
+   "count": 60,
+   "type": "plant",
+   "src": "MS",
+   "search": "ficus, tropical tree, broadleaf",
+   "parvas": "all"
+  },
+  {
+   "scope": "shared",
+   "group": "Flora",
+   "item": "Palms (palmyra for Bhishma's standard), bamboo, plantain",
+   "count": 30,
+   "type": "plant",
+   "src": "MS",
+   "search": "palm, bamboo, banana",
+   "parvas": "1,3,6"
+  },
+  {
+   "scope": "shared",
+   "group": "Flora",
+   "item": "Lotus, lilies, reeds, kusa grass, ferns, shrubs",
+   "count": 120,
+   "type": "plant",
+   "src": "MS",
+   "search": "water lily, reeds, grass, fern, shrub",
+   "parvas": "all"
+  },
+  {
+   "scope": "shared",
+   "group": "Flora",
+   "item": "Flowers and garland flowers (marigold, jasmine, ashoka)",
+   "count": 60,
+   "type": "plant",
+   "src": "MS",
+   "search": "flower, marigold, jasmine",
+   "parvas": "1,2,5,12,13"
+  },
+  {
+   "scope": "shared",
+   "group": "Flora",
+   "item": "Hero trees and giant forests (cloud only)",
+   "count": 40,
+   "type": "plant",
+   "src": "MP",
+   "search": "megaplants broadleaf",
+   "parvas": "1,3,8"
+  },
+  {
+   "scope": "shared",
+   "group": "Architecture",
+   "item": "Sandstone, marble, laterite blocks, carved plinths, steps",
+   "count": 220,
+   "type": "scan",
+   "src": "MS",
+   "search": "stone stairs, carved stone, temple ruin, sandstone wall",
+   "parvas": "1,2,3,5,12,13,14"
+  },
+  {
+   "scope": "shared",
+   "group": "Architecture",
+   "item": "Marble, sandstone, gold-leaf, malachite, plaster, painted stucco",
+   "count": 140,
+   "type": "surface",
+   "src": "ACG",
+   "search": "marble, sandstone, gold, plaster",
+   "parvas": "1,2,5,14,15"
+  },
+  {
+   "scope": "shared",
+   "group": "Architecture",
+   "item": "Wooden beams, thatch, mud walls, bamboo huts (hermitages, villages)",
+   "count": 90,
+   "type": "scan",
+   "src": "MS",
+   "search": "thatch roof, wooden hut, mud wall",
+   "parvas": "1,3,4,12,15"
+  },
+  {
+   "scope": "shared",
+   "group": "Architecture",
+   "item": "Ancient Indian heritage scans for reference and kitbash",
+   "count": 80,
+   "type": "scan",
+   "src": "SK",
+   "search": "Indian temple, Hampi, Konark wheel, stepwell",
+   "parvas": "1,2,5,14"
+  },
+  {
+   "scope": "shared",
+   "group": "Props",
+   "item": "Clay pots, water jars, kamandalu, brass vessels, baskets",
+   "count": 120,
+   "type": "scan",
+   "src": "MS",
+   "search": "clay pot, jar, basket, brass",
+   "parvas": "all"
+  },
+  {
+   "scope": "shared",
+   "group": "Props",
+   "item": "Wooden furniture: low thrones, stools, beds, chests, lamps",
+   "count": 90,
+   "type": "scan",
+   "src": "PH",
+   "search": "wooden chest, stool, oil lamp",
+   "parvas": "1,2,4,5,12"
+  },
+  {
+   "scope": "shared",
+   "group": "Props",
+   "item": "Fire altars, sacrificial ladles, firewood, kusa mats",
+   "count": 40,
+   "type": "scan",
+   "src": "MS",
+   "search": "firewood, campfire, burnt logs",
+   "parvas": "1,2,12,13,14"
+  },
+  {
+   "scope": "shared",
+   "group": "Props",
+   "item": "Cloth, rugs, cushions, banners (fabric surfaces)",
+   "count": 80,
+   "type": "surface",
+   "src": "ACG",
+   "search": "fabric, silk, carpet",
+   "parvas": "all"
+  },
+  {
+   "scope": "shared",
+   "group": "Props",
+   "item": "Museum scans: bronzes, ornaments, conch shells, vessels (reference)",
+   "count": 60,
+   "type": "scan",
+   "src": "SI",
+   "search": "India, conch, bronze, ornament",
+   "parvas": "all"
+  },
+  {
+   "scope": "shared",
+   "group": "War",
+   "item": "Kit chariot parts, wheels, harness, poles, yokes",
+   "count": 0,
+   "type": "own",
+   "src": "OWN",
+   "search": "(built: chariot_v1)",
+   "parvas": "4-9"
+  },
+  {
+   "scope": "shared",
+   "group": "War",
+   "item": "Weapons: bows, arrows, quivers, maces, swords, shields, spears, discus",
+   "count": 60,
+   "type": "own",
+   "src": "OWN",
+   "search": "(our designs; Megascans metals for surfaces)",
+   "parvas": "1,3,4,5-10"
+  },
+  {
+   "scope": "shared",
+   "group": "War",
+   "item": "Metal surfaces: bronze, gold, iron, rusted iron, leather",
+   "count": 60,
+   "type": "surface",
+   "src": "MS",
+   "search": "bronze, gold, leather, rusted metal",
+   "parvas": "4-10"
+  },
+  {
+   "scope": "shared",
+   "group": "War",
+   "item": "Battle debris: broken wheels, shafts, scattered arrows, burnt wood",
+   "count": 50,
+   "type": "scan",
+   "src": "MS",
+   "search": "debris, broken wood, burnt wood",
+   "parvas": "6-11"
+  },
+  {
+   "scope": "shared",
+   "group": "Creatures",
+   "item": "Horse, elephant, deer, cow, bull, dog, monkey, snake, birds (base meshes)",
+   "count": 40,
+   "type": "lowpoly",
+   "src": "QK",
+   "search": "animal pack",
+   "parvas": "all"
+  },
+  {
+   "scope": "shared",
+   "group": "Creatures",
+   "item": "Hero animals rigged (horse, elephant): build on our rigs",
+   "count": 4,
+   "type": "own",
+   "src": "OWN",
+   "search": "(Karna's 4 horses exist)",
+   "parvas": "4-9"
+  },
+  {
+   "scope": "shared",
+   "group": "Characters",
+   "item": "Crowd body bases and clothing variations",
+   "count": 60,
+   "type": "own",
+   "src": "OWN",
+   "search": "(MetaHuman bases + our costumes)",
+   "parvas": "all"
+  },
+  {
+   "scope": "shared",
+   "group": "Animation",
+   "item": "Mocap clips: walk, run, fight, fall, sit, bow, pray, mourn",
+   "count": 900,
+   "type": "anim",
+   "src": "MX",
+   "search": "Mixamo + Game Animation Sample",
+   "parvas": "all"
+  },
+  {
+   "scope": "shared",
+   "group": "Animation",
+   "item": "Game Animation Sample (Epic), locomotion set",
+   "count": 1,
+   "type": "kit",
+   "src": "FAB",
+   "search": "Game Animation Sample",
+   "parvas": "all"
+  },
+  {
+   "scope": "shared",
+   "group": "Sky & light",
+   "item": "HDRI skies: dawn, dusk, overcast, night, storm, desert sun",
+   "count": 120,
+   "type": "hdri",
+   "src": "PH",
+   "search": "HDRI sunrise, overcast, night",
+   "parvas": "all"
+  },
+  {
+   "scope": "shared",
+   "group": "FX",
+   "item": "Smoke, dust, fire, explosion volumes",
+   "count": 30,
+   "type": "vdb",
+   "src": "JG",
+   "search": "free VDB",
+   "parvas": "1,3,6-10,16"
+  },
+  {
+   "scope": "shared",
+   "group": "FX",
+   "item": "Niagara fire, embers, dust, rain packs",
+   "count": 15,
+   "type": "kit",
+   "src": "FAB",
+   "search": "free Niagara fire",
+   "parvas": "1,6-10"
+  },
+  {
+   "scope": "shared",
+   "group": "FX",
+   "item": "Decals: blood, scorch, footprints, wheel ruts, leaves, cracks",
+   "count": 120,
+   "type": "decal",
+   "src": "MS",
+   "search": "decal blood, scorch, footprint",
+   "parvas": "6-11,16"
+  },
+  {
+   "scope": "shared",
+   "group": "Audio",
+   "item": "Battle, horses, elephants, conches, drums, forest, river, fire, crowds",
+   "count": 1500,
+   "type": "sound",
+   "src": "FS",
+   "search": "CC0 battle, horse, conch",
+   "parvas": "all"
+  },
+  {
+   "scope": "P01",
+   "group": "1. Adi",
+   "item": "Vyasa's cave hermitage on a river (Ganesha scene)",
+   "count": 25,
+   "type": "scan",
+   "src": "MS",
+   "search": "cave, river rocks, moss",
+   "parvas": "1"
+  },
+  {
+   "scope": "P01",
+   "group": "1. Adi",
+   "item": "Naimisha forest sacrifice ground",
+   "count": 15,
+   "type": "scan",
+   "src": "MS",
+   "search": "forest clearing, stone altar, firewood",
+   "parvas": "1"
+  },
+  {
+   "scope": "P01",
+   "group": "1. Adi",
+   "item": "Ganga riverbank and Shantanu's hunting forest",
+   "count": 20,
+   "type": "plant",
+   "src": "MS",
+   "search": "riverbank, reeds, grass",
+   "parvas": "1"
+  },
+  {
+   "scope": "P01",
+   "group": "1. Adi",
+   "item": "Hastinapura palace (white marble) kit, exists in part",
+   "count": 40,
+   "type": "own",
+   "src": "OWN",
+   "search": "",
+   "parvas": "1"
+  },
+  {
+   "scope": "P01",
+   "group": "1. Adi",
+   "item": "Tournament arena, stands, targets, the wooden bird",
+   "count": 20,
+   "type": "own",
+   "src": "OWN",
+   "search": "",
+   "parvas": "1"
+  },
+  {
+   "scope": "P01",
+   "group": "1. Adi",
+   "item": "Varanavata house of lac, tunnel, fire",
+   "count": 25,
+   "type": "scan",
+   "src": "MS",
+   "search": "wooden beams, burnt wood, tunnel rock",
+   "parvas": "1"
+  },
+  {
+   "scope": "P01",
+   "group": "1. Adi",
+   "item": "Hidimba's and Vaka's forests, cave",
+   "count": 20,
+   "type": "scan",
+   "src": "MS",
+   "search": "forest, cave entrance, roots",
+   "parvas": "1"
+  },
+  {
+   "scope": "P01",
+   "group": "1. Adi",
+   "item": "Drupada's swayamvara hall, revolving fish target, bow",
+   "count": 25,
+   "type": "own",
+   "src": "OWN",
+   "search": "",
+   "parvas": "1"
+  },
+  {
+   "scope": "P01",
+   "group": "1. Adi",
+   "item": "Khandava forest burning (trees, fire, smoke)",
+   "count": 30,
+   "type": "plant",
+   "src": "MP",
+   "search": "",
+   "parvas": "1"
+  },
+  {
+   "scope": "P01",
+   "group": "1. Adi",
+   "item": "Snakes, nagas, Garuda for Astika frame",
+   "count": 8,
+   "type": "own",
+   "src": "OWN",
+   "search": "",
+   "parvas": "1"
+  },
+  {
+   "scope": "P02",
+   "group": "2. Sabha",
+   "item": "Maya Sabha: green malachite pillars, crystal water floor, gold capitals",
+   "count": 45,
+   "type": "own",
+   "src": "OWN",
+   "search": "",
+   "parvas": "2"
+  },
+  {
+   "scope": "P02",
+   "group": "2. Sabha",
+   "item": "Water-mirror pool and illusion floors",
+   "count": 15,
+   "type": "surface",
+   "src": "ACG",
+   "search": "",
+   "parvas": "2"
+  },
+  {
+   "scope": "P02",
+   "group": "2. Sabha",
+   "item": "Dice hall: dice, board, cushions, courtiers' seats",
+   "count": 20,
+   "type": "own",
+   "src": "OWN",
+   "search": "",
+   "parvas": "2"
+  },
+  {
+   "scope": "P02",
+   "group": "2. Sabha",
+   "item": "Rajasuya sacrifice ground, gifts, tribute props",
+   "count": 30,
+   "type": "scan",
+   "src": "MS",
+   "search": "stone altar, clay pots, baskets",
+   "parvas": "2"
+  },
+  {
+   "scope": "P02",
+   "group": "2. Sabha",
+   "item": "Jarasandha's wrestling ground (Girivraja hills)",
+   "count": 15,
+   "type": "scan",
+   "src": "MS",
+   "search": "hill rocks, packed earth",
+   "parvas": "2"
+  },
+  {
+   "scope": "P02",
+   "group": "2. Sabha",
+   "item": "Indraprastha city kit (exists in part)",
+   "count": 30,
+   "type": "own",
+   "src": "OWN",
+   "search": "",
+   "parvas": "2"
+  },
+  {
+   "scope": "P03",
+   "group": "3. Vana",
+   "item": "Kamyaka and Dvaita forests, forest huts",
+   "count": 40,
+   "type": "plant",
+   "src": "MS",
+   "search": "forest, thatch hut, bamboo",
+   "parvas": "3"
+  },
+  {
+   "scope": "P03",
+   "group": "3. Vana",
+   "item": "Himalayan peaks, Gandhamadana, Badari hermitage",
+   "count": 40,
+   "type": "scan",
+   "src": "MS",
+   "search": "mountain cliff, glacier rock, alpine boulder",
+   "parvas": "3"
+  },
+  {
+   "scope": "P03",
+   "group": "3. Vana",
+   "item": "Saugandhika lotus lake",
+   "count": 15,
+   "type": "plant",
+   "src": "MS",
+   "search": "lotus, water lily, pond",
+   "parvas": "3"
+  },
+  {
+   "scope": "P03",
+   "group": "3. Vana",
+   "item": "Kirata hunter's mountain, boar",
+   "count": 10,
+   "type": "scan",
+   "src": "MS",
+   "search": "mountain rocks, scree",
+   "parvas": "3"
+  },
+  {
+   "scope": "P03",
+   "group": "3. Vana",
+   "item": "Nala-Damayanti: Vidarbha palace, swans, forest, chariot race",
+   "count": 35,
+   "type": "scan",
+   "src": "MS",
+   "search": "sandstone ruins, carved pillar, garden",
+   "parvas": "3"
+  },
+  {
+   "scope": "P03",
+   "group": "3. Vana",
+   "item": "Savitri: forest at dusk, Yama's noose, buffalo",
+   "count": 15,
+   "type": "own",
+   "src": "OWN",
+   "search": "",
+   "parvas": "3"
+  },
+  {
+   "scope": "P03",
+   "group": "3. Vana",
+   "item": "Yaksha's lake and crane",
+   "count": 10,
+   "type": "plant",
+   "src": "MS",
+   "search": "lake shore, reeds",
+   "parvas": "3"
+  },
+  {
+   "scope": "P03",
+   "group": "3. Vana",
+   "item": "Tirtha pilgrimage river ghats",
+   "count": 30,
+   "type": "scan",
+   "src": "MS",
+   "search": "river steps, stone ghat, temple stone",
+   "parvas": "3"
+  },
+  {
+   "scope": "P03",
+   "group": "3. Vana",
+   "item": "Indra's heaven (Amaravati) for Arjuna's visit",
+   "count": 25,
+   "type": "own",
+   "src": "OWN",
+   "search": "",
+   "parvas": "3"
+  },
+  {
+   "scope": "P04",
+   "group": "4. Virata",
+   "item": "Virata's palace, kitchen (Bhima), dance hall (Kichaka)",
+   "count": 40,
+   "type": "scan",
+   "src": "MS",
+   "search": "stone pillar, wooden door, clay pot",
+   "parvas": "4"
+  },
+  {
+   "scope": "P04",
+   "group": "4. Virata",
+   "item": "Shami tree with hidden weapons, cremation-ground feel",
+   "count": 10,
+   "type": "plant",
+   "src": "MS",
+   "search": "tree, dead tree, roots",
+   "parvas": "4"
+  },
+  {
+   "scope": "P04",
+   "group": "4. Virata",
+   "item": "Cattle herds and pasture (cattle raid)",
+   "count": 15,
+   "type": "lowpoly",
+   "src": "QK",
+   "search": "",
+   "parvas": "4"
+  },
+  {
+   "scope": "P04",
+   "group": "4. Virata",
+   "item": "Uttara's chariot, Brihannala costume",
+   "count": 8,
+   "type": "own",
+   "src": "OWN",
+   "search": "",
+   "parvas": "4"
+  },
+  {
+   "scope": "P05",
+   "group": "5. Udyoga",
+   "item": "Dhritarashtra's court and assembly for Krishna's embassy",
+   "count": 30,
+   "type": "own",
+   "src": "OWN",
+   "search": "",
+   "parvas": "5"
+  },
+  {
+   "scope": "P05",
+   "group": "5. Udyoga",
+   "item": "Vishvarupa effect elements",
+   "count": 10,
+   "type": "own",
+   "src": "OWN",
+   "search": "",
+   "parvas": "5"
+  },
+  {
+   "scope": "P05",
+   "group": "5. Udyoga",
+   "item": "Upaplavya camp, army mustering, war camp tents",
+   "count": 40,
+   "type": "scan",
+   "src": "MS",
+   "search": "tent, wooden crate, rope",
+   "parvas": "5"
+  },
+  {
+   "scope": "P05",
+   "group": "5. Udyoga",
+   "item": "Riverside where Kunti meets Karna",
+   "count": 15,
+   "type": "scan",
+   "src": "MS",
+   "search": "riverbank rocks, sand",
+   "parvas": "5"
+  },
+  {
+   "scope": "P06",
+   "group": "6. Bhishma",
+   "item": "Kurukshetra plain kit (exists: kurukshetra/)",
+   "count": 30,
+   "type": "own",
+   "src": "OWN",
+   "search": "",
+   "parvas": "6"
+  },
+  {
+   "scope": "P06",
+   "group": "6. Bhishma",
+   "item": "Army formations (instanced crowds), standards, umbrellas",
+   "count": 40,
+   "type": "own",
+   "src": "OWN",
+   "search": "",
+   "parvas": "6"
+  },
+  {
+   "scope": "P06",
+   "group": "6. Bhishma",
+   "item": "Bhishma's bed of arrows, Arjuna's arrow-spring",
+   "count": 10,
+   "type": "own",
+   "src": "OWN",
+   "search": "",
+   "parvas": "6"
+  },
+  {
+   "scope": "P06",
+   "group": "6. Bhishma",
+   "item": "Conches (6 named)",
+   "count": 6,
+   "type": "own",
+   "src": "OWN",
+   "search": "",
+   "parvas": "6"
+  },
+  {
+   "scope": "P07",
+   "group": "7. Drona",
+   "item": "Chakravyuha formation layout",
+   "count": 10,
+   "type": "own",
+   "src": "OWN",
+   "search": "",
+   "parvas": "7"
+  },
+  {
+   "scope": "P07",
+   "group": "7. Drona",
+   "item": "Night battle torches, lamps on elephants",
+   "count": 20,
+   "type": "kit",
+   "src": "FAB",
+   "search": "",
+   "parvas": "7"
+  },
+  {
+   "scope": "P07",
+   "group": "7. Drona",
+   "item": "Ghatotkacha (rakshasa) and his chariot",
+   "count": 6,
+   "type": "own",
+   "src": "OWN",
+   "search": "",
+   "parvas": "7"
+  },
+  {
+   "scope": "P07",
+   "group": "7. Drona",
+   "item": "Sunset sky set for Jayadratha",
+   "count": 10,
+   "type": "hdri",
+   "src": "PH",
+   "search": "",
+   "parvas": "7"
+  },
+  {
+   "scope": "P08",
+   "group": "8. Karna",
+   "item": "Karna's chariot, Shalya, horses (exists)",
+   "count": 0,
+   "type": "own",
+   "src": "OWN",
+   "search": "",
+   "parvas": "8"
+  },
+  {
+   "scope": "P08",
+   "group": "8. Karna",
+   "item": "Sinking wheel mud, Karna's fall",
+   "count": 10,
+   "type": "surface",
+   "src": "MS",
+   "search": "mud, wet soil",
+   "parvas": "8"
+  },
+  {
+   "scope": "P08",
+   "group": "8. Karna",
+   "item": "Elephant-rope standard, Hanuman standard (exist)",
+   "count": 0,
+   "type": "own",
+   "src": "OWN",
+   "search": "",
+   "parvas": "8"
+  },
+  {
+   "scope": "P09",
+   "group": "9. Shalya",
+   "item": "Dvaipayana lake, Duryodhana hiding in the water",
+   "count": 20,
+   "type": "scan",
+   "src": "MS",
+   "search": "lake shore rocks, reeds",
+   "parvas": "9"
+  },
+  {
+   "scope": "P09",
+   "group": "9. Shalya",
+   "item": "Samantapanchaka duel ground, Sarasvati tirthas",
+   "count": 25,
+   "type": "scan",
+   "src": "MS",
+   "search": "dry ground, river rocks",
+   "parvas": "9"
+  },
+  {
+   "scope": "P09",
+   "group": "9. Shalya",
+   "item": "Maces (Bhima's and Duryodhana's)",
+   "count": 2,
+   "type": "own",
+   "src": "OWN",
+   "search": "",
+   "parvas": "9"
+  },
+  {
+   "scope": "P10",
+   "group": "10. Sauptika",
+   "item": "Pandava camp at night, tents, sleeping warriors",
+   "count": 30,
+   "type": "scan",
+   "src": "MS",
+   "search": "tent, campfire, wooden logs",
+   "parvas": "10"
+  },
+  {
+   "scope": "P10",
+   "group": "10. Sauptika",
+   "item": "Banyan tree with owl and crows (Ashvatthama's omen)",
+   "count": 8,
+   "type": "plant",
+   "src": "MS",
+   "search": "banyan, large tree, roots",
+   "parvas": "10"
+  },
+  {
+   "scope": "P10",
+   "group": "10. Sauptika",
+   "item": "Fire, smoke, Shiva-gate figure",
+   "count": 10,
+   "type": "own",
+   "src": "OWN",
+   "search": "",
+   "parvas": "10"
+  },
+  {
+   "scope": "P10",
+   "group": "10. Sauptika",
+   "item": "Brahmashira weapon FX",
+   "count": 5,
+   "type": "own",
+   "src": "OWN",
+   "search": "",
+   "parvas": "10"
+  },
+  {
+   "scope": "P11",
+   "group": "11. Stri",
+   "item": "Field of the dead: bodies, vultures, jackals, broken arms",
+   "count": 60,
+   "type": "scan",
+   "src": "MS",
+   "search": "broken wood, burnt debris, scorched ground",
+   "parvas": "11"
+  },
+  {
+   "scope": "P11",
+   "group": "11. Stri",
+   "item": "Funeral pyres on the Ganga",
+   "count": 20,
+   "type": "scan",
+   "src": "MS",
+   "search": "firewood, ash, charred wood",
+   "parvas": "11"
+  },
+  {
+   "scope": "P11",
+   "group": "11. Stri",
+   "item": "Mourning costumes (white)",
+   "count": 10,
+   "type": "own",
+   "src": "OWN",
+   "search": "",
+   "parvas": "11"
+  },
+  {
+   "scope": "P12",
+   "group": "12. Shanti",
+   "item": "Arrow-bed camp by the Oghavati river, sages gathered",
+   "count": 20,
+   "type": "scan",
+   "src": "MS",
+   "search": "river rocks, forest clearing",
+   "parvas": "12"
+  },
+  {
+   "scope": "P12",
+   "group": "12. Shanti",
+   "item": "Story vignettes as painted cards (didactic tales)",
+   "count": 40,
+   "type": "own",
+   "src": "OWN",
+   "search": "",
+   "parvas": "12"
+  },
+  {
+   "scope": "P12",
+   "group": "12. Shanti",
+   "item": "Yudhishthira's coronation, Hastinapura re-entry",
+   "count": 20,
+   "type": "own",
+   "src": "OWN",
+   "search": "",
+   "parvas": "12"
+  },
+  {
+   "scope": "P13",
+   "group": "13. Anushasana",
+   "item": "Cow-gift and charity props (cows, gold, sesame)",
+   "count": 20,
+   "type": "scan",
+   "src": "MS",
+   "search": "sesame, grain sack, metal bowl",
+   "parvas": "13"
+  },
+  {
+   "scope": "P13",
+   "group": "13. Anushasana",
+   "item": "Story vignettes as painted cards",
+   "count": 40,
+   "type": "own",
+   "src": "OWN",
+   "search": "",
+   "parvas": "13"
+  },
+  {
+   "scope": "P13",
+   "group": "13. Anushasana",
+   "item": "Bhishma's departure, Ganga's lament",
+   "count": 10,
+   "type": "scan",
+   "src": "MS",
+   "search": "river rocks, sand bank",
+   "parvas": "13"
+  },
+  {
+   "scope": "P14",
+   "group": "14. Aswamedhika",
+   "item": "Sacrificial horse, its wandering route, Manipura city (Babhruvahana)",
+   "count": 30,
+   "type": "own",
+   "src": "OWN",
+   "search": "",
+   "parvas": "14"
+  },
+  {
+   "scope": "P14",
+   "group": "14. Aswamedhika",
+   "item": "Ashvamedha altar, yupa posts, gold treasure from the Himalaya",
+   "count": 30,
+   "type": "scan",
+   "src": "MS",
+   "search": "wooden post, stone altar, gold",
+   "parvas": "14"
+  },
+  {
+   "scope": "P14",
+   "group": "14. Aswamedhika",
+   "item": "Anugita: Krishna and Arjuna in the Maya hall",
+   "count": 10,
+   "type": "own",
+   "src": "OWN",
+   "search": "",
+   "parvas": "14"
+  },
+  {
+   "scope": "P15",
+   "group": "15. Asramavasika",
+   "item": "Forest hermitage, the fire that kills them",
+   "count": 30,
+   "type": "plant",
+   "src": "MS",
+   "search": "forest, burnt tree, ash",
+   "parvas": "15"
+  },
+  {
+   "scope": "P15",
+   "group": "15. Asramavasika",
+   "item": "Vyasa raises the dead warriors from the Ganga (night)",
+   "count": 15,
+   "type": "own",
+   "src": "OWN",
+   "search": "",
+   "parvas": "15"
+  },
+  {
+   "scope": "P16",
+   "group": "16. Mausala",
+   "item": "Dwaraka city kit (exists in part)",
+   "count": 30,
+   "type": "own",
+   "src": "OWN",
+   "search": "",
+   "parvas": "16"
+  },
+  {
+   "scope": "P16",
+   "group": "16. Mausala",
+   "item": "Prabhasa shore, eraka reeds that become clubs",
+   "count": 20,
+   "type": "plant",
+   "src": "MS",
+   "search": "reeds, beach rocks, coastal",
+   "parvas": "16"
+  },
+  {
+   "scope": "P16",
+   "group": "16. Mausala",
+   "item": "Krishna under the tree, the hunter Jara",
+   "count": 8,
+   "type": "own",
+   "src": "OWN",
+   "search": "",
+   "parvas": "16"
+  },
+  {
+   "scope": "P16",
+   "group": "16. Mausala",
+   "item": "Dwaraka sinking into the sea (water FX)",
+   "count": 15,
+   "type": "kit",
+   "src": "FAB",
+   "search": "",
+   "parvas": "16"
+  },
+  {
+   "scope": "P17",
+   "group": "17. Mahaprasthanika",
+   "item": "Snow Himalaya trail, the dog",
+   "count": 30,
+   "type": "scan",
+   "src": "MS",
+   "search": "snow rock, snow ground, alpine",
+   "parvas": "17"
+  },
+  {
+   "scope": "P17",
+   "group": "17. Mahaprasthanika",
+   "item": "Mount Meru approach",
+   "count": 10,
+   "type": "own",
+   "src": "OWN",
+   "search": "",
+   "parvas": "17"
+  },
+  {
+   "scope": "P18",
+   "group": "18. Svargarohana",
+   "item": "Indra's heaven (reuse Vana set) and the illusory hell",
+   "count": 25,
+   "type": "own",
+   "src": "OWN",
+   "search": "",
+   "parvas": "18"
+  },
+  {
+   "scope": "P18",
+   "group": "18. Svargarohana",
+   "item": "Celestial river, divine chariot",
+   "count": 10,
+   "type": "own",
+   "src": "OWN",
+   "search": "",
+   "parvas": "18"
+  }
+ ],
+ "summary": {
+  "total": 6091,
+  "free": 5324,
+  "own": 767,
+  "by_src": {
+   "MS": 2123,
+   "MP": 70,
+   "ACG": 235,
+   "SK": 80,
+   "PH": 220,
+   "SI": 60,
+   "OWN": 767,
+   "QK": 55,
+   "MX": 900,
+   "FAB": 51,
+   "JG": 30,
+   "FS": 1500
+  },
+  "by_parva": {
+   "1. Adi": 228,
+   "2. Sabha": 155,
+   "3. Vana": 220,
+   "4. Virata": 73,
+   "5. Udyoga": 95,
+   "6. Bhishma": 86,
+   "7. Drona": 46,
+   "8. Karna": 10,
+   "9. Shalya": 47,
+   "10. Sauptika": 53,
+   "11. Stri": 90,
+   "12. Shanti": 80,
+   "13. Anushasana": 70,
+   "14. Aswamedhika": 70,
+   "15. Asramavasika": 45,
+   "16. Mausala": 73,
+   "17. Mahaprasthanika": 40,
+   "18. Svargarohana": 35
+  },
+  "gb_lite": 182.12890625,
+  "gb_mix": 265.1875,
+  "gb_hero": 597.421875,
+  "gb_own": 205.9814453125,
+  "ms_mirror_lite": 854.4921875,
+  "ms_mirror_hero": 2900.390625
+ }
+}

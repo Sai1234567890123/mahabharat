@@ -39,23 +39,39 @@ def main():
     ap.add_argument("--bucket", required=True)
     ap.add_argument("--out", default="picks")
     ap.add_argument("--work", default="/tmp/sketchfab")
-    ap.add_argument("--want", type=int, default=80)
+    ap.add_argument("--want", type=int, default=80, help="picks wanted for this row, counting ones already taken for it")
+    ap.add_argument("--row", type=int, default=14, help="catalogue row these picks fill")
+    ap.add_argument("--folder", default="scan", help="bucket sub-folder under sketchfab/")
+    ap.add_argument("--terms", default="", help="comma-separated search terms (default: heritage list)")
+    ap.add_argument("--skip", default="", help="file of ids never to take (e.g. prune_ids.txt)")
     a = ap.parse_args()
+    terms = [t.strip() for t in a.terms.split(",") if t.strip()] or TERMS
     tok = os.environ.get("SKETCHFAB_TOKEN", "").strip()
     if not tok: raise SystemExit("SKETCHFAB_TOKEN not set")
     os.makedirs(a.out, exist_ok=True); os.makedirs(a.work, exist_ok=True)
     pp = os.path.join(a.out, "sketchfab_picks.csv"); cp = os.path.join(a.out, "sketchfab_credits_ccby.csv")
     done = set()
-    if os.path.exists(pp): done = {r["id"] for r in csv.DictReader(open(pp, encoding="utf-8"))}
+    have = 0
+    if os.path.exists(pp):
+        for r in csv.DictReader(open(pp, encoding="utf-8")):
+            done.add(r["id"])
+            if str(r.get("row")) == str(a.row): have += 1
+    pruned = set()
+    if a.skip and os.path.exists(a.skip):
+        for l in open(a.skip, encoding="utf-8"):
+            q = l.rstrip("\n").split("\t")
+            if len(q) >= 2 and q[0] == "sketchfab": pruned.add(q[1])
+    have -= len(pruned & {r["id"] for r in csv.DictReader(open(pp, encoding="utf-8")) if str(r.get("row")) == str(a.row)}) if os.path.exists(pp) else 0
+    done |= pruned
     newp, newc = not os.path.exists(pp), not os.path.exists(cp)
     pf = open(pp, "a", encoding="utf-8", newline=""); pw = csv.writer(pf)
     cf = open(cp, "a", encoding="utf-8", newline=""); cw = csv.writer(cf)
     if newp: pw.writerow(["source", "row", "id", "title", "author", "licence", "url", "bytes", "gcs_path", "search_term"])
     if newc: cw.writerow(["id", "title", "author", "licence", "url"])
-    have = len(done)
-    per = max(3, a.want // len(TERMS) + 2)
+    print(f"row {a.row}: have {have}, want {a.want}", flush=True)
+    per = max(3, (a.want - have) // len(terms) + 2)
     for rnd in range(2):
-        for term in TERMS:
+        for term in terms:
             if have >= a.want: break
             took = 0
             for lic in ("cc0", "by"):
@@ -84,13 +100,13 @@ def main():
                                 f.write(b)
                     except Exception as e:
                         print(f"  file download failed {uid}: {type(e).__name__}", flush=True); done.add(uid); continue
-                    b = os.path.getsize(fn); dest = f"{a.bucket}/sketchfab/scan/{uid}"
+                    b = os.path.getsize(fn); dest = f"{a.bucket}/sketchfab/{a.folder}/{uid}"
                     up = subprocess.run(["gcloud", "storage", "cp", "--storage-class=NEARLINE", "--no-user-output-enabled", fn, dest + "/"], capture_output=True, text=True)
                     os.remove(fn)
                     if up.returncode: print(f"  upload failed {uid}", flush=True); continue
                     url = m.get("viewerUrl") or f"https://sketchfab.com/3d-models/{uid}"
                     author = (m.get("user") or {}).get("username", "")
-                    pw.writerow(["SK", 14, uid, m.get("name", ""), author, LIC_OK[lic], url, b, dest, term]); pf.flush()
+                    pw.writerow(["SK", a.row, uid, m.get("name", ""), author, LIC_OK[lic], url, b, dest, term]); pf.flush()
                     if lic == "by": cw.writerow([uid, m.get("name", ""), author, "CC-BY", url]); cf.flush()
                     done.add(uid); have += 1; took += 1
                     print(f"  {have}/{a.want} {m.get('name','')[:50]} {b/1e6:.1f} MB [{LIC_OK[lic]}] ({term})", flush=True)

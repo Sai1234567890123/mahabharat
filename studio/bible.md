@@ -66,7 +66,7 @@ sai: "i want this type of style in our web series". The reels are for study only
 
 ## Never
 
-- No real faces or actor likeness. Never attach a film or TV frame to a model; the trailer frames in `shots/` and `trailer-analysis/` are for timing study only.
+- No real faces or actor likeness. Never attach a film or TV frame to a model; the trailer frames in `archive/ai-trailer-2026-10/shots/` and `trailer-analysis/` are for timing study only.
 - No text on screen inside generated frames (titles are added in the edit).
 - No gore. Karna's death is shown by the sun, a silhouette and the rising light, never a wound or a head.
 - No crowds in close shots, no mirrors, no small objects picked up by hands in close-up.

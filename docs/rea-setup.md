@@ -57,7 +57,7 @@ It writes screenshots and raw Evidence JSON to `qa/rea/`, which git ignores.
 
 | Check | REA tool | What it catches |
 |---|---|---|
-| `pages` | `capture-browser-scenario` | Broken image or video paths, 404s and JS errors on `index.html` and `motion_preview.html`, plus a screenshot of each page |
+| `pages` | `capture-browser-scenario` | Broken image or video paths, 404s and JS errors on the archived `index.html` and `motion_preview.html` (now in `archive/ai-trailer-2026-10/`), plus a screenshot of each page |
 | `pipeline` | `capture-process` | Hand edits to `data/shots.json`, `05` or `06` that the next `render_all.sh` would silently overwrite |
 | `handoff` | `inspect-artifact` + `compare_artifacts` | `video_handoff_pilot.zip` drifting from `video_handoff/` before it goes to Veo |
 

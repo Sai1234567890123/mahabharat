@@ -3,7 +3,11 @@
 | Document | Read it to |
 |---|---|
 | [`../README.md`](../README.md) | See what the project is and where each folder is. |
-| [`repo-map.md`](repo-map.md) | Find a file: every folder, its purpose, its status and what depends on it. |
+| [`PROJECT_MAP.md`](PROJECT_MAP.md) | Find where everything lives beyond the repo: sai's PC, OneDrive, the cloud bucket and the Unreal projects. |
+| [`PIPELINES.md`](PIPELINES.md) | See how each kind of thing is made, step by step. |
+| [`STATUS.md`](STATUS.md) | See what is done, in progress, missing and waiting on sai. |
+| [`RULES.md`](RULES.md) | Read the house rules in one place (money, licences, canon, secrets, files, git). [`conventions.md`](conventions.md) adds naming, branch and large-file habits. |
+| [`repo-map.md`](repo-map.md) | Find a file: every folder in the repo, its purpose, its status and what depends on it. |
 | [`history.md`](history.md) | Understand how the project got here: the four eras and the pull requests. |
 | [`conventions.md`](conventions.md) | Follow the house rules, naming, branch and large-file habits. |
 | [`asset-catalogue.md`](asset-catalogue.md) | Use or extend the free-asset library (Megascans, Sketchfab, sounds, clips) and its credits. |

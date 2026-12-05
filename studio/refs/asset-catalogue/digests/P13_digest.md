@@ -301,7 +301,7 @@
 - •    It contains .BLEND File, and scene is created in Blender and rendered in Cycles.
 - •    All the Textures are packed in .Blend File, Just open the file and hit Render....
 - •    PBR Based Texturing, and High Quality Texture maps.PNG Format.
-- If you have any questions feel free to contact me.Mail id:- red.rust.s@gmail.com
+- If you have any questions feel free to contact me.Mail id:- [email removed]
 
 ## Vfx shashwat - Realistic Sheesham Tree 3D Model | Dalbergia Sissoo | Indian Rosewood  - Product Discussion - Epic Develo
 <https://forums.unrealengine.com/t/vfx-shashwat-realistic-sheesham-tree-3d-model-dalbergia-sissoo-indian-rosewood/2834429>

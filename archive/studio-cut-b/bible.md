@@ -51,7 +51,7 @@ Impact frames use three flat colors only: black, white and the energy color of w
 
 ## Never
 
-- No real person's face or likeness. Every face is original. The TV-serial frames in `shots/` and the Baahubali teaser frames are **never** model input and never a style reference. They may be read only to understand which story beat is meant.
+- No real person's face or likeness. Every face is original. The TV-serial frames in `archive/ai-trailer-2026-10/shots/` and the Baahubali teaser frames are **never** model input and never a style reference. They may be read only to understand which story beat is meant.
 - No text, logos or watermarks inside any frame.
 - No gore. Karna's death is shown as light, not as a wound.
 - No crowds in the foreground, no mirrors, no hands picking up or tying small objects (video models break on these). Armies stay as distant silhouette bands.
@@ -76,7 +76,7 @@ Impact frames use three flat colors only: black, white and the energy color of w
 ## Folder map
 
 ```
-studio-cut-b/
+archive/studio-cut-b/
   bible.md      this file
   cast/         one passport per character (text + locked reference images)
   episodes/     one folder per episode: script, shot cards, prompts, animatic

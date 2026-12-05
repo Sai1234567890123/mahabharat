@@ -352,9 +352,9 @@
         <span class="badge gold">animatic_v01.mp4</span>
       </div>
       <div class="video-wrapper">
-        <video id="masterVideo" controls poster="preproduction/art/selected/SH010_v07.png">
-          <source src="preproduction/art/motion/animatic_v01.mp4" type="video/mp4">
-          <source src="preproduction/art/motion/SH010_take1.mp4" type="video/mp4">
+        <video id="masterVideo" controls poster="../../preproduction/art/selected/SH010_v07.png">
+          <source src="../../preproduction/art/motion/animatic_v01.mp4" type="video/mp4">
+          <source src="../../preproduction/art/motion/SH010_take1.mp4" type="video/mp4">
           Your browser does not support HTML5 video.
         </video>
       </div>
@@ -424,10 +424,10 @@
           <div class="shot-media">
             <span class="act-tag">Act ${s.act}</span>
             ${s.hero ? '<span class="hero-tag">HERO</span>' : ''}
-            <video id="vid_${s.id}" loop playsinline controls preload="metadata" poster="preproduction/art/selected/${s.still}">
-              <source src="preproduction/art/motion/${s.id}_take1.mp4" type="video/mp4">
+            <video id="vid_${s.id}" loop playsinline controls preload="metadata" poster="../../preproduction/art/selected/${s.still}">
+              <source src="../../preproduction/art/motion/${s.id}_take1.mp4" type="video/mp4">
             </video>
-            <img class="still-overlay" id="still_${s.id}" src="preproduction/art/selected/${s.still}" alt="${s.title}">
+            <img class="still-overlay" id="still_${s.id}" src="../../preproduction/art/selected/${s.still}" alt="${s.title}">
           </div>
           <div class="shot-body">
             <div>
@@ -463,14 +463,14 @@
 
     function playInMaster(id) {
       const mv = document.getElementById('masterVideo');
-      mv.src = `preproduction/art/motion/${id}_take1.mp4`;
+      mv.src = `../../preproduction/art/motion/${id}_take1.mp4`;
       mv.play();
       window.scrollTo({ top: 0, behavior: 'smooth' });
     }
 
     function playMaster() {
       const mv = document.getElementById('masterVideo');
-      mv.src = `preproduction/art/motion/animatic_v01.mp4`;
+      mv.src = `../../preproduction/art/motion/animatic_v01.mp4`;
       mv.play();
     }
 

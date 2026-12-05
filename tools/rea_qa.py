@@ -1,7 +1,7 @@
 """Project QA with REA (https://github.com/morluto/rea). No cloud calls, no credits.
 
 Checks:
-  1. pages    Loads index.html and motion_preview.html in headless Chromium through
+  1. pages    Loads the archived pilot pages (index.html, motion_preview.html) in headless Chromium through
               `rea capture-browser-scenario` and fails on any local 404 or page error.
   2. pipeline Re-runs make_shots.py + docs_from_shots.py in a temp copy under
               `rea capture-process` and fails if shots.json, 05 or 06 differ from the repo
@@ -31,6 +31,8 @@ from functools import partial
 ROOT = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
 OUT = os.path.join(ROOT, "qa", "rea")
 PRE = os.path.join(ROOT, "preproduction")
+# The pilot web pages moved to archive/ on 2026-12-05; paths are relative to ROOT.
+PAGES = ["archive/ai-trailer-2026-10/index.html", "archive/ai-trailer-2026-10/motion_preview.html"]
 
 
 def rea(*args):
@@ -96,9 +98,10 @@ def check_pages():
     threading.Thread(target=srv.serve_forever, daemon=True).start()
     base = f"http://127.0.0.1:{srv.server_address[1]}"
     chrome, problems = find_chrome(), []
-    for page in ["index.html", "motion_preview.html"]:
+    for page_path in PAGES:
+        page = os.path.basename(page_path)
         scen = {"browser": {"mode": "launch", "executable_path": chrome},
-                "start_url": {"url": f"{base}/{page}"},
+                "start_url": {"url": f"{base}/{page_path}"},
                 "actions": [{"step_id": "settle", "action": "wait_for_timeout", "duration_ms": 3000}],
                 "capture": {"at_end": ["screenshot", "url"], "events": ["console", "page-errors", "network"]},
                 "environment": {"viewport": {"width": 1280, "height": 900, "device_scale_factor": 1}}}

@@ -49,3 +49,11 @@ stop the VM and confirm TERMINATED, log minutes and cost. Estimate: about 45 min
    so the VM stops by the deadline even if the PC sleeps. Six models at 1536, about 8 to 15 min each: 50 to 90 min,
    about $0.45 on spot or about $1.30 on-demand. Copy back each GLB and `batch_web.log` into
    `studio/cast/<hero>/model/trellis_out/`, confirm the VM is TERMINATED, log minutes and cost. Never delete the VM or disk.
+
+## Local GPU (RTX 5090 workstation, WSL2), free
+
+`run_local.sh` runs every `~/trellis_in/*.png` on the local GPU, one model at a time: `bash run_local.sh 1536_cascade 1 4096 1000000`.
+It never shuts the machine down. Do not run `run_chariot.sh` or `run_web.sh` locally: their first line is `sudo shutdown -h`.
+Setup fixes from the cloud runs still apply: build-essential, pin transformers 4.57.x, einops, BiRefNet in float32, and the gated
+DINOv3 licence accepted on your own Hugging Face account with `hf auth login` in your own terminal. The RTX 5090 needs a PyTorch
+build for CUDA 12.8 or newer. Log each GLB in `studio/log.md` at $0.

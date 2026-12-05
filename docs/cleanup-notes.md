@@ -13,6 +13,8 @@ Findings from the 5 Dec 2026 review of every folder. Each item says what was fou
 
 ### 1. The repository is public and holds film and TV frames
 
+**Decided 5 Dec 2026 (sai): keep the frames for now; consider making the repository private later.** The text below is the original analysis.
+
 `archive/ai-trailer-2026-10/shots/` has 170 frames from existing film and TV material, used only for side-by-side timing study in the old web studio. The `manga_sketches/` next to them are our own derivatives. Public hosting of third-party frames is a copyright risk. Options:
 
 - Delete `shots/` from the repo (and, if wanted, from history with `git filter-repo`), or

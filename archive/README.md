@@ -13,4 +13,4 @@ Open `ai-trailer-2026-10/index.html` or `motion_preview.html` in a browser from 
 
 ## Rules for the frames in `shots/`
 
-`ai-trailer-2026-10/shots/` holds frames from existing film and TV material that the old web studio used for side-by-side timing study. They are never input to any model and never a style reference. See [`../docs/cleanup-notes.md`](../docs/cleanup-notes.md) item 1 for the open question about keeping them in a public repository.
+`ai-trailer-2026-10/shots/` holds frames from existing film and TV material that the old web studio used for side-by-side timing study. They are never input to any model and never a style reference. See [`../docs/cleanup-notes.md`](../docs/cleanup-notes.md) item 1 for the decision on keeping them (kept for now; making the repo private is planned for later).

@@ -4,6 +4,8 @@
 |---|---|
 | [`../README.md`](../README.md) | See what the project is and where each folder is. |
 | [`PROJECT_MAP.md`](PROJECT_MAP.md) | Find where everything lives beyond the repo: sai's PC, OneDrive, the cloud bucket and the Unreal projects. |
+| [`WORKFLOW.md`](WORKFLOW.md) | Follow the repeatable loop from story to released Short: stages, who, which tool, which machine, and the gates. |
+| [`NEXT_TASKS.md`](NEXT_TASKS.md) | See the prioritised next tasks and the decisions waiting on sai. |
 | [`PIPELINES.md`](PIPELINES.md) | See how each kind of thing is made, step by step. |
 | [`STATUS.md`](STATUS.md) | See what is done, in progress, missing and waiting on sai. |
 | [`RULES.md`](RULES.md) | Read the house rules in one place (money, licences, canon, secrets, files, git). [`conventions.md`](conventions.md) adds naming, branch and large-file habits. |

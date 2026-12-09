@@ -25,7 +25,9 @@ EP = "episodes/ep01_arjuna_vs_karna"
 PROJECT = "cs-project-07zg2j2c"
 PAINT_MODEL = "gemini-nano-banana-3"
 JUDGE_MODEL = "gemini-4-neon"
-JUDGE_FALLBACK = "gemini-3.1-pro-preview"        # Neon often answers 403 on this billing account; priced at Neon rates (conservative)
+# Gemini 4 judges only, in sai's order. Neon and Carbon answer 403 on this billing account most of the time, Argon works,
+# Hydrogen is often rate-limited (429). gemini-3.1-pro-preview is the last resort only if all four refuse. All priced at Neon rates.
+JUDGE_CHAIN = [JUDGE_MODEL, "gemini-4-argon", "gemini-4-carbon", "gemini-4-hydrogen", "gemini-3.1-pro-preview"]
 USD_INR = 90.0                                   # conservative rate for the cap
 PAINT_USD = {"1K": 0.0336, "2K": 0.0504, "4K": 0.113}
 NEON_IN_USD, NEON_OUT_USD = 3.0 / 1e6, 15.0 / 1e6
@@ -195,13 +197,15 @@ def judge(card, frame_png):
     parts += [img_part((STUDIO / SHEETS[c]).read_bytes(), mime(SHEETS[c])) for c in cast] + [{"text": text}]
     body = {"contents": [{"role": "user", "parts": parts}],
             "generationConfig": {"responseMimeType": "application/json", "maxOutputTokens": 4096}}
-    try:
-        res, used = post(JUDGE_MODEL, body, tries=2), JUDGE_MODEL
-    except RuntimeError as e:
-        if "HTTP 403" not in str(e) and "HTTP 404" not in str(e):
-            raise
-        print(f"  {JUDGE_MODEL} refused, judging with {JUDGE_FALLBACK}")
-        res, used = post(JUDGE_FALLBACK, body), JUDGE_FALLBACK
+    res = used = None
+    for i, m in enumerate(JUDGE_CHAIN):
+        try:
+            res, used = post(m, body, tries=1 if i == 0 else 3), m
+            break
+        except RuntimeError as e:
+            if not any(f"HTTP {c}" in str(e) for c in (403, 404, 429)) or i == len(JUDGE_CHAIN) - 1:
+                raise
+            print(f"  {m} refused ({str(e)[len(m) + 1:len(m) + 10].strip()}), trying {JUDGE_CHAIN[i + 1]}")
     u = res.get("usageMetadata", {})
     txt = "".join(p.get("text", "") for c in res.get("candidates", []) for p in c.get("content", {}).get("parts", []))
     m = re.search(r"\{.*\}", txt, re.S)

@@ -61,5 +61,5 @@ build for CUDA 12.8 or newer. Log each GLB in `studio/log.md` at $0.
 ## Resolution test on the RTX 5090 (9 Dec 2026)
 
 Why the heads failed at 1536 on the L4, whether anything can go to "2K", the model pick (stay on TRELLIS.2) and Naveen's
-steps: `RES_TEST_5090.md`. Install: `install_trellis2_wsl.sh` (CUDA 12.8 torch, extensions built for sm_120).
+steps: `RES_TEST_5090.md`. Step-by-step for Naveen: `NAVEEN_RUN_GUIDE.md`. Install: `install_trellis2_wsl.sh` (CUDA 12.8 torch, extensions built for sm_120).
 Test: `run_res_test.sh` (4 images x tiers 1024 / 1536 / 1536full / 2048x, remesh-off fallback, VRAM and grid logged).

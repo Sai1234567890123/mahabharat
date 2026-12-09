@@ -57,3 +57,9 @@ It never shuts the machine down. Do not run `run_chariot.sh` or `run_web.sh` loc
 Setup fixes from the cloud runs still apply: build-essential, pin transformers 4.57.x, einops, BiRefNet in float32, and the gated
 DINOv3 licence accepted on your own Hugging Face account with `hf auth login` in your own terminal. The RTX 5090 needs a PyTorch
 build for CUDA 12.8 or newer. Log each GLB in `studio/log.md` at $0.
+
+## Resolution test on the RTX 5090 (9 Dec 2026)
+
+Why the heads failed at 1536 on the L4, whether anything can go to "2K", the model pick (stay on TRELLIS.2) and Naveen's
+steps: `RES_TEST_5090.md`. Install: `install_trellis2_wsl.sh` (CUDA 12.8 torch, extensions built for sm_120).
+Test: `run_res_test.sh` (4 images x tiers 1024 / 1536 / 1536full / 2048x, remesh-off fallback, VRAM and grid logged).

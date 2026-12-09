@@ -49,7 +49,7 @@ The teaser "The Anjalika" (Arjuna vs Karna, 22 shots) is the first scene to go t
 | 3 | Lip-sync and release Scene 01 "Suryaputra" as the **first Short** (already rendered) | Claude, then sai posts | 2 |
 | 4 | Teaser key frames and colour script (dawn gold, battle haze, darkening sun, cold aftermath) | Claude drafts, sai picks | 1 |
 | 5 | Mark each teaser shot `route: 3d` or `route: ai` in `shots.json`. Proposed 9 Dec: `ai` for A02 (armies wide), A08 (arrow sky plate), A21 (light into the sun); the other 19 `3d` | sai approves | — |
-| 6a | FX library (arrow streak, sun-fire, lightning, shockwave, dust) | Claude | — |
+| 6a | FX library (arrow streak, sun-fire, lightning, shockwave, dust, sacred ring, impact cards): first version in [`studio/fx/`](../studio/fx/README.md) with an FX-only draft of A01; next, track FX positions from each shot's camera | Claude | — |
 | 6b | Assemble the 22 shots from the moves library | Claude | 1, the 10 filmed moves |
 | 7 | Render finals in EEVEE on the 5090, grade, mix, release the teaser | renderer/editor agents, sai posts | 5, 6, 5090 online |
 

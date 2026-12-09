@@ -97,6 +97,245 @@
    "note_used": "@arjuna on his chariot facing screen right at full draw, the bow Gandiva upright in his left hand, one arrow nocked, warm gold late-afternoon sky. Medium close-up as in the layout, the mirror of Karna's shot: Arjuna fills the centre of the frame from the waist up, seen from slightly behind his right shoulder, his face in clear profile to screen right, eyes fixed on his target. His left arm is straight out and holds Gandiva upright at the right of the frame; the bow's black limbs wrapped in spiral gold bands curve from the top edge of the frame to the bottom edge. His right hand has drawn the taut bowstring back to his cheek, the string clearly visible; one steel-tipped arrow lies across the bow and points to screen right. He wears his tall gold crown, the sleeveless carved gold cuirass with black enamel inlay, wide gold bracers and the deep green silk sash at his waist over a white dhoti. A bright gold lion figure of his own chariot sits at the left, a gold banner pole rises at the far left. Behind him the Pandava host stands in ranks in saffron and gold with tall pennants and a war tower, soft in pale gold dust. Krishna is NOT in this frame and no other person is close. No lightning, no sparks and no glow on the bow: that effect is added later. No shield.",
    "judge": "gemini-3.1-pro-preview",
    "time": "2026-12-09T12:50:23"
+  },
+  {
+   "shot": "A05",
+   "take": 1,
+   "file": "takes/A05_t01.png",
+   "overall": 60,
+   "scores": {
+    "composition": 85,
+    "fidelity": 55,
+    "rules": 40,
+    "beauty": 80
+   },
+   "problems": [
+    "The warrior in the back (Arjuna) is wearing a crown and earrings, violating the 'crownless Arjuna' house rule.",
+    "Krishna's crown lacks the required curled flame tiers and the peacock feather.",
+    "Krishna is missing the specific gold chest piece with a round medallion from his passport.",
+    "The legs of the horses on the far side are tangled and anatomically confusing."
+   ],
+   "keep": [
+    "The golden sunset lighting and dusty atmospheric perspective.",
+    "The classical painterly rendering style and canvas texture.",
+    "The dynamic movement and positioning of the chariot matching the layout."
+   ],
+   "note_used": "Low angle close to the ground in front of the gold chariot: the four white horses fill the right half, @krishna at the reins and @arjuna standing behind him are small on the chariot at the left. Low wide view from near the ground, as in the layout. The four white horses, harnessed side by side with gold collars, gold tassels and maroon saddle cloths, are large at the right with their heads high, caught at the instant they begin to surge forward: muscles bunched, front hooves lifting, manes and tassels thrown back, red dust kicking up at their hooves. Exactly four horses, all white. Behind them at the left is Arjuna's gold chariot with tall spoked wheels and gold lion figures; a green banner with a gold ape flies from its pole. Krishna, blue-skinned, sits at the front of the chariot holding black reins that have just snapped taut; Arjuna in his tall gold crown stands behind him holding Gandiva. Both men are small in the frame, as in the layout. The Pandava host stands along the horizon in pale dust, the ground is open trampled red-brown earth, the sky is clear late afternoon. No parasol and no canopy on the chariot.",
+   "judge": "gemini-3.1-pro-preview",
+   "time": "2026-12-09T12:57:38"
+  },
+  {
+   "shot": "A06",
+   "take": 1,
+   "file": "takes/A06_t01.png",
+   "overall": 60,
+   "scores": {
+    "composition": 95,
+    "fidelity": 80,
+    "rules": 50,
+    "beauty": 90
+   },
+   "problems": [
+    "Giant golden lion statues are functioning as the draft animals instead of the required four dun horses.",
+    "Karna's cuirass has short cap sleeves instead of being strictly sleeveless.",
+    "Karna's bow lacks the specific winged gold ornaments near the grip from the character sheet."
+   ],
+   "keep": [
+    "The excellent sunset lighting and painterly atmosphere.",
+    "The fan of flaming arrows aligned perfectly with the sun.",
+    "Karna's facial features and bare earlobes matching the rules.",
+    "The placement of the characters matching the 3D layout."
+   ],
+   "note_used": "Karna stands on his chariot at full draw facing screen left, bare-eared. Seven arrows are nocked on one bowstring and fan out from the bow hand, each shaft visibly angled apart from the others, not parallel. A thin orange-gold sun-fire runs along every shaft. The low sun is directly behind his bow hand. Shalya, a grey-bearded older charioteer, sits low in front of him with the reins. The Kaurava host stands far behind in pale gold dust. No arrow has been released yet. No parasol above the chariot.",
+   "judge": "gemini-3.1-pro-preview",
+   "time": "2026-12-09T13:00:00"
+  },
+  {
+   "shot": "A07",
+   "take": 1,
+   "file": "takes/A07_t01.png",
+   "overall": 60,
+   "scores": {
+    "composition": 90,
+    "fidelity": 80,
+    "rules": 40,
+    "beauty": 85
+   },
+   "problems": [
+    "Background chariots have canopies, violating the strict no-canopy rule.",
+    "Arjuna's chariot has only two visible white horses instead of four.",
+    "The front horses have too many legs, an anatomy error.",
+    "There are four blue arrows in the air instead of the requested three.",
+    "Gandiva lacks the distinct spiral gold banding from the character sheet."
+   ],
+   "keep": [
+    "The excellent classical oil painting style and canvas texture.",
+    "The warm golden lighting and pale battlefield dust.",
+    "Arjuna's pose and accurate black-and-gold cuirass."
+   ],
+   "note_used": "",
+   "judge": "gemini-3.1-pro-preview",
+   "time": "2026-12-09T13:02:26"
+  },
+  {
+   "shot": "A08",
+   "take": 1,
+   "file": "takes/A08_t01.png",
+   "overall": 81,
+   "scores": {
+    "composition": 70,
+    "fidelity": 90,
+    "rules": 90,
+    "beauty": 80
+   },
+   "problems": [
+    "Arrows form a circular vortex pattern instead of crossing straight lines as in the layout.",
+    "Arrows look like glowing magical streaks rather than physical objects.",
+    "Armies at the edges are not clearly raising shields."
+   ],
+   "keep": [
+    "Top-down perspective and framing.",
+    "Chariot designs, banners, and horse colors.",
+    "Atmospheric dust effects and lighting."
+   ],
+   "note_used": "",
+   "judge": "gemini-3.1-pro-preview",
+   "time": "2026-12-09T13:05:28"
+  },
+  {
+   "shot": "A09",
+   "take": 1,
+   "file": "takes/A09_t01.png",
+   "overall": 35,
+   "scores": {
+    "composition": 10,
+    "fidelity": 40,
+    "rules": 10,
+    "beauty": 70
+   },
+   "problems": [
+    "Missing the requested vertical split-screen framing.",
+    "Missing the 85mm close-up camera angle.",
+    "Missing the specific blue and orange lighting for each character.",
+    "Karna has a shield strapped to his back, violating the passport.",
+    "Karna is wearing earrings, violating the passport.",
+    "There is a parasol/canopy on the chariot in the background, breaking a house rule."
+   ],
+   "keep": [
+    "The classical oil painting style and visible brushwork.",
+    "The deeply carved gold armor with black enamel inlay.",
+    "The design of the bows with spiral gold bands."
+   ],
+   "note_used": "",
+   "judge": "gemini-3.1-pro-preview",
+   "time": "2026-12-09T13:09:12"
+  },
+  {
+   "shot": "A10",
+   "take": 1,
+   "file": "takes/A10_t01.png",
+   "overall": 60,
+   "scores": {
+    "composition": 90,
+    "fidelity": 80,
+    "rules": 40,
+    "beauty": 85
+   },
+   "problems": [
+    "Hard rule break: Canopies/parasols visible on the chariots and elephant in the background.",
+    "Quiver is full of regular feathered arrows instead of being packed with sandal dust as specified in the frame description."
+   ],
+   "keep": [
+    "The macro composition matching the layout.",
+    "The detailed golden ornate quiver and Karna's carved gold bracer.",
+    "The dark serpent-shaped arrowhead and the hand gripping the shaft.",
+    "The warm, classical oil painting style and battlefield lighting."
+   ],
+   "note_used": "",
+   "judge": "gemini-3.1-pro-preview",
+   "time": "2026-12-09T13:12:05"
+  },
+  {
+   "shot": "A11",
+   "take": 1,
+   "file": "takes/A11_t01.png",
+   "overall": 60,
+   "scores": {
+    "composition": 60,
+    "fidelity": 50,
+    "rules": 40,
+    "beauty": 85
+   },
+   "problems": [
+    "Karna has a shield strapped to his back, violating the negative prompt.",
+    "The arrow is a standard point, not a serpent-headed arrow.",
+    "Shalya is completely missing from the shot.",
+    "The arrow is not drawn fully to Karna's ear.",
+    "The crown lacks the distinct sun disc on the front."
+   ],
+   "keep": [
+    "The dramatic red sky with falling meteors.",
+    "The low-angle camera and chariot details matching the layout.",
+    "The painterly oil style and Karna's sun-face cuirass."
+   ],
+   "note_used": "",
+   "judge": "gemini-3.1-pro-preview",
+   "time": "2026-12-09T13:14:42"
+  },
+  {
+   "shot": "A12",
+   "take": 1,
+   "file": "takes/A12_t01.png",
+   "overall": 60,
+   "scores": {
+    "composition": 95,
+    "fidelity": 80,
+    "rules": 40,
+    "beauty": 90
+   },
+   "problems": [
+    "Background chariots and elephants feature canopies and parasols, breaking a strict house rule.",
+    "Karna's chariot on the right appears to have only two horses instead of the required four.",
+    "The image is static and lacks the horizontal motion blur required for a whip-pan shot.",
+    "The gold emblem on Arjuna's green banner looks more like a lion than an ape."
+   ],
+   "keep": [
+    "Classical academic oil painting style with visible brushwork and canvas texture.",
+    "Beautiful, luminous sunset sky and warm atmospheric lighting.",
+    "Accurate composition matching the 3D layout.",
+    "Effective rendering of the blazing fire trail behind the arrow."
+   ],
+   "note_used": "",
+   "judge": "gemini-3.1-pro-preview",
+   "time": "2026-12-09T13:17:07"
+  },
+  {
+   "shot": "A13",
+   "take": 1,
+   "file": "takes/A13_t01.png",
+   "overall": 45,
+   "scores": {
+    "composition": 30,
+    "fidelity": 50,
+    "rules": 30,
+    "beauty": 85
+   },
+   "problems": [
+    "Completely misses the shot card's requested frame: should be an 18mm low-angle focusing on Krishna's foot pressing the floor.",
+    "Breaks house rules: Arjuna wears a large crown and earrings, violating 'crownless Arjuna has bare ears'.",
+    "Misses action: horses are not kneeling and there is no white-gold light at Krishna's heel.",
+    "Krishna's chest armor is missing the crimson inlay and round gold medallion specified in the passport.",
+    "Krishna wears a yellow dhoti instead of the passport-accurate crimson and gold dhoti."
+   ],
+   "keep": [
+    "Classical academic oil painting style with visible brushwork.",
+    "Green banner with the gold ape motif.",
+    "Warm golden sunlight and dusty battlefield atmosphere.",
+    "Golden chariot details and four white horses."
+   ],
+   "note_used": "",
+   "judge": "gemini-3.1-pro-preview",
+   "time": "2026-12-09T13:20:40"
   }
  ],
  "best": {
@@ -201,6 +440,254 @@
    "judge": "gemini-3.1-pro-preview",
    "time": "2026-12-09T12:50:23",
    "take_file": "takes/A04_t01.png"
+  },
+  "A05": {
+   "shot": "A05",
+   "take": 1,
+   "file": "best/A05.jpg",
+   "overall": 60,
+   "scores": {
+    "composition": 85,
+    "fidelity": 55,
+    "rules": 40,
+    "beauty": 80
+   },
+   "problems": [
+    "The warrior in the back (Arjuna) is wearing a crown and earrings, violating the 'crownless Arjuna' house rule.",
+    "Krishna's crown lacks the required curled flame tiers and the peacock feather.",
+    "Krishna is missing the specific gold chest piece with a round medallion from his passport.",
+    "The legs of the horses on the far side are tangled and anatomically confusing."
+   ],
+   "keep": [
+    "The golden sunset lighting and dusty atmospheric perspective.",
+    "The classical painterly rendering style and canvas texture.",
+    "The dynamic movement and positioning of the chariot matching the layout."
+   ],
+   "note_used": "Low angle close to the ground in front of the gold chariot: the four white horses fill the right half, @krishna at the reins and @arjuna standing behind him are small on the chariot at the left. Low wide view from near the ground, as in the layout. The four white horses, harnessed side by side with gold collars, gold tassels and maroon saddle cloths, are large at the right with their heads high, caught at the instant they begin to surge forward: muscles bunched, front hooves lifting, manes and tassels thrown back, red dust kicking up at their hooves. Exactly four horses, all white. Behind them at the left is Arjuna's gold chariot with tall spoked wheels and gold lion figures; a green banner with a gold ape flies from its pole. Krishna, blue-skinned, sits at the front of the chariot holding black reins that have just snapped taut; Arjuna in his tall gold crown stands behind him holding Gandiva. Both men are small in the frame, as in the layout. The Pandava host stands along the horizon in pale dust, the ground is open trampled red-brown earth, the sky is clear late afternoon. No parasol and no canopy on the chariot.",
+   "judge": "gemini-3.1-pro-preview",
+   "time": "2026-12-09T12:57:38",
+   "take_file": "takes/A05_t01.png"
+  },
+  "A06": {
+   "shot": "A06",
+   "take": 1,
+   "file": "best/A06.jpg",
+   "overall": 60,
+   "scores": {
+    "composition": 95,
+    "fidelity": 80,
+    "rules": 50,
+    "beauty": 90
+   },
+   "problems": [
+    "Giant golden lion statues are functioning as the draft animals instead of the required four dun horses.",
+    "Karna's cuirass has short cap sleeves instead of being strictly sleeveless.",
+    "Karna's bow lacks the specific winged gold ornaments near the grip from the character sheet."
+   ],
+   "keep": [
+    "The excellent sunset lighting and painterly atmosphere.",
+    "The fan of flaming arrows aligned perfectly with the sun.",
+    "Karna's facial features and bare earlobes matching the rules.",
+    "The placement of the characters matching the 3D layout."
+   ],
+   "note_used": "Karna stands on his chariot at full draw facing screen left, bare-eared. Seven arrows are nocked on one bowstring and fan out from the bow hand, each shaft visibly angled apart from the others, not parallel. A thin orange-gold sun-fire runs along every shaft. The low sun is directly behind his bow hand. Shalya, a grey-bearded older charioteer, sits low in front of him with the reins. The Kaurava host stands far behind in pale gold dust. No arrow has been released yet. No parasol above the chariot.",
+   "judge": "gemini-3.1-pro-preview",
+   "time": "2026-12-09T13:00:00",
+   "take_file": "takes/A06_t01.png"
+  },
+  "A07": {
+   "shot": "A07",
+   "take": 1,
+   "file": "best/A07.jpg",
+   "overall": 60,
+   "scores": {
+    "composition": 90,
+    "fidelity": 80,
+    "rules": 40,
+    "beauty": 85
+   },
+   "problems": [
+    "Background chariots have canopies, violating the strict no-canopy rule.",
+    "Arjuna's chariot has only two visible white horses instead of four.",
+    "The front horses have too many legs, an anatomy error.",
+    "There are four blue arrows in the air instead of the requested three.",
+    "Gandiva lacks the distinct spiral gold banding from the character sheet."
+   ],
+   "keep": [
+    "The excellent classical oil painting style and canvas texture.",
+    "The warm golden lighting and pale battlefield dust.",
+    "Arjuna's pose and accurate black-and-gold cuirass."
+   ],
+   "note_used": "",
+   "judge": "gemini-3.1-pro-preview",
+   "time": "2026-12-09T13:02:26",
+   "take_file": "takes/A07_t01.png"
+  },
+  "A08": {
+   "shot": "A08",
+   "take": 1,
+   "file": "best/A08.jpg",
+   "overall": 81,
+   "scores": {
+    "composition": 70,
+    "fidelity": 90,
+    "rules": 90,
+    "beauty": 80
+   },
+   "problems": [
+    "Arrows form a circular vortex pattern instead of crossing straight lines as in the layout.",
+    "Arrows look like glowing magical streaks rather than physical objects.",
+    "Armies at the edges are not clearly raising shields."
+   ],
+   "keep": [
+    "Top-down perspective and framing.",
+    "Chariot designs, banners, and horse colors.",
+    "Atmospheric dust effects and lighting."
+   ],
+   "note_used": "",
+   "judge": "gemini-3.1-pro-preview",
+   "time": "2026-12-09T13:05:28",
+   "take_file": "takes/A08_t01.png"
+  },
+  "A09": {
+   "shot": "A09",
+   "take": 1,
+   "file": "best/A09.jpg",
+   "overall": 35,
+   "scores": {
+    "composition": 10,
+    "fidelity": 40,
+    "rules": 10,
+    "beauty": 70
+   },
+   "problems": [
+    "Missing the requested vertical split-screen framing.",
+    "Missing the 85mm close-up camera angle.",
+    "Missing the specific blue and orange lighting for each character.",
+    "Karna has a shield strapped to his back, violating the passport.",
+    "Karna is wearing earrings, violating the passport.",
+    "There is a parasol/canopy on the chariot in the background, breaking a house rule."
+   ],
+   "keep": [
+    "The classical oil painting style and visible brushwork.",
+    "The deeply carved gold armor with black enamel inlay.",
+    "The design of the bows with spiral gold bands."
+   ],
+   "note_used": "",
+   "judge": "gemini-3.1-pro-preview",
+   "time": "2026-12-09T13:09:12",
+   "take_file": "takes/A09_t01.png"
+  },
+  "A10": {
+   "shot": "A10",
+   "take": 1,
+   "file": "best/A10.jpg",
+   "overall": 60,
+   "scores": {
+    "composition": 90,
+    "fidelity": 80,
+    "rules": 40,
+    "beauty": 85
+   },
+   "problems": [
+    "Hard rule break: Canopies/parasols visible on the chariots and elephant in the background.",
+    "Quiver is full of regular feathered arrows instead of being packed with sandal dust as specified in the frame description."
+   ],
+   "keep": [
+    "The macro composition matching the layout.",
+    "The detailed golden ornate quiver and Karna's carved gold bracer.",
+    "The dark serpent-shaped arrowhead and the hand gripping the shaft.",
+    "The warm, classical oil painting style and battlefield lighting."
+   ],
+   "note_used": "",
+   "judge": "gemini-3.1-pro-preview",
+   "time": "2026-12-09T13:12:05",
+   "take_file": "takes/A10_t01.png"
+  },
+  "A11": {
+   "shot": "A11",
+   "take": 1,
+   "file": "best/A11.jpg",
+   "overall": 60,
+   "scores": {
+    "composition": 60,
+    "fidelity": 50,
+    "rules": 40,
+    "beauty": 85
+   },
+   "problems": [
+    "Karna has a shield strapped to his back, violating the negative prompt.",
+    "The arrow is a standard point, not a serpent-headed arrow.",
+    "Shalya is completely missing from the shot.",
+    "The arrow is not drawn fully to Karna's ear.",
+    "The crown lacks the distinct sun disc on the front."
+   ],
+   "keep": [
+    "The dramatic red sky with falling meteors.",
+    "The low-angle camera and chariot details matching the layout.",
+    "The painterly oil style and Karna's sun-face cuirass."
+   ],
+   "note_used": "",
+   "judge": "gemini-3.1-pro-preview",
+   "time": "2026-12-09T13:14:42",
+   "take_file": "takes/A11_t01.png"
+  },
+  "A12": {
+   "shot": "A12",
+   "take": 1,
+   "file": "best/A12.jpg",
+   "overall": 60,
+   "scores": {
+    "composition": 95,
+    "fidelity": 80,
+    "rules": 40,
+    "beauty": 90
+   },
+   "problems": [
+    "Background chariots and elephants feature canopies and parasols, breaking a strict house rule.",
+    "Karna's chariot on the right appears to have only two horses instead of the required four.",
+    "The image is static and lacks the horizontal motion blur required for a whip-pan shot.",
+    "The gold emblem on Arjuna's green banner looks more like a lion than an ape."
+   ],
+   "keep": [
+    "Classical academic oil painting style with visible brushwork and canvas texture.",
+    "Beautiful, luminous sunset sky and warm atmospheric lighting.",
+    "Accurate composition matching the 3D layout.",
+    "Effective rendering of the blazing fire trail behind the arrow."
+   ],
+   "note_used": "",
+   "judge": "gemini-3.1-pro-preview",
+   "time": "2026-12-09T13:17:07",
+   "take_file": "takes/A12_t01.png"
+  },
+  "A13": {
+   "shot": "A13",
+   "take": 1,
+   "file": "best/A13.jpg",
+   "overall": 45,
+   "scores": {
+    "composition": 30,
+    "fidelity": 50,
+    "rules": 30,
+    "beauty": 85
+   },
+   "problems": [
+    "Completely misses the shot card's requested frame: should be an 18mm low-angle focusing on Krishna's foot pressing the floor.",
+    "Breaks house rules: Arjuna wears a large crown and earrings, violating 'crownless Arjuna has bare ears'.",
+    "Misses action: horses are not kneeling and there is no white-gold light at Krishna's heel.",
+    "Krishna's chest armor is missing the crimson inlay and round gold medallion specified in the passport.",
+    "Krishna wears a yellow dhoti instead of the passport-accurate crimson and gold dhoti."
+   ],
+   "keep": [
+    "Classical academic oil painting style with visible brushwork.",
+    "Green banner with the gold ape motif.",
+    "Warm golden sunlight and dusty battlefield atmosphere.",
+    "Golden chariot details and four white horses."
+   ],
+   "note_used": "",
+   "judge": "gemini-3.1-pro-preview",
+   "time": "2026-12-09T13:20:40",
+   "take_file": "takes/A13_t01.png"
   }
  },
  "notes": {
@@ -208,15 +695,15 @@
   "A02": "Maintain the wide dusty battlefield, luminous low sun, and classical oil brushwork. Paint a crisp elephant-rope emblem onto Karna's gold banner. Separate the four dun horse heads cleanly so each horse reads distinctly. Paint Krishna in yellow silk with blue skin while preserving Arjuna's green ape banner.",
   "A03": "Keep Karna's faithful face, crown, bare ears, sun cuirass, and clean back, along with the warm oil brushwork and glowing sun halo. Paint open, canopy-free chariots and simple fluttering banners across the dusty background. Place grey-bearded Shalya softly blurred at the reins in the foreground and break up the distant spearmen with varied stances. Render Vijaya with symmetrical curved limbs and a taut string held upright before his brow.",
   "A04": "Paint Krishna soft in the foreground from behind, holding black leather reins. Remove all parasols and canopies from the background chariots. Paint Arjuna's banners deep green with a gold ape. Add crackling blue static electricity crawling up the black and gold limbs of Gandiva. Ensure Arjuna's gold quiver has green enamel details.",
-  "A05": "Low angle close to the ground in front of the gold chariot: the four white horses fill the right half, @krishna at the reins and @arjuna standing behind him are small on the chariot at the left. Low wide view from near the ground, as in the layout. The four white horses, harnessed side by side with gold collars, gold tassels and maroon saddle cloths, are large at the right with their heads high, caught at the instant they begin to surge forward: muscles bunched, front hooves lifting, manes and tassels thrown back, red dust kicking up at their hooves. Exactly four horses, all white. Behind them at the left is Arjuna's gold chariot with tall spoked wheels and gold lion figures; a green banner with a gold ape flies from its pole. Krishna, blue-skinned, sits at the front of the chariot holding black reins that have just snapped taut; Arjuna in his tall gold crown stands behind him holding Gandiva. Both men are small in the frame, as in the layout. The Pandava host stands along the horizon in pale dust, the ground is open trampled red-brown earth, the sky is clear late afternoon. No parasol and no canopy on the chariot.",
-  "A06": "Karna stands on his chariot at full draw facing screen left, bare-eared. Seven arrows are nocked on one bowstring and fan out from the bow hand, each shaft visibly angled apart from the others, not parallel. A thin orange-gold sun-fire runs along every shaft. The low sun is directly behind his bow hand. Shalya, a grey-bearded older charioteer, sits low in front of him with the reins. The Kaurava host stands far behind in pale gold dust. No arrow has been released yet. No parasol above the chariot.",
-  "A07": "",
-  "A08": "",
-  "A09": "",
-  "A10": "",
-  "A11": "",
-  "A12": "",
-  "A13": "",
+  "A05": "Keep the golden sunset lighting, dusty atmosphere, and painterly rendering. Remove the crown and earrings from the warrior in the back, ensuring he has a plain forehead and bare ears. Update the charioteer's crown to feature tall curled flame tiers and a single peacock feather at the front left. Ensure the charioteer wears a gold chest piece with a large round medallion as per the passport. Clarify the drawing of the horses' legs on the far side so that four distinct animals are clearly visible.",
+  "A06": "Paint four living dun horses pulling the chariot, keeping the golden lion statues mounted as decoration on the chariot box behind them. Ensure Karna's gold cuirass is completely sleeveless, showing bare shoulders above his wide gold bracers. Paint the specific gold winged ornaments above and below the grip of Karna's black and gold bow Vijaya. Ensure exactly seven distinct arrowheads are clearly visible in the fanned draw. Maintain the stunning sunset lighting and the flaming effect along the arrow shafts.",
+  "A07": "Maintain the beautiful classical oil painting style, golden lighting, and dynamic pose. Remove all canopies, parasols, and awnings from every chariot in the background. Paint exactly four white horses for Arjuna's chariot, ensuring accurate leg anatomy. Wrap the black limbs of the Gandiva bow with distinct spiral gold bands. Show exactly three blue-tipped arrows in mid-air from Arjuna. Paint the charioteer with blue skin and yellow silk.",
+  "A08": "Paint the arrows flying in straight, crossing trajectories from left to right and right to left, forming a dense, chaotic dome over the chariots. Remove the circular, vortex-like pattern of the arrows to match the layout. Render the arrows as physical wooden shafts with blue and orange fletching, avoiding glowing magical streaks. Increase the density of the armies at the corners of the frame, clearly showing the soldiers raising their shields against the falling arrows. Maintain the excellent top-down perspective, chariot details, and atmospheric dust.",
+  "A09": "Paint a vertical split-screen with two 85mm close-ups. On the left half, paint Arjuna facing right, illuminated entirely by blue light. On the right half, paint Karna facing left, illuminated entirely by orange light. Ensure both warriors look exhausted, with sweat and dust on their faces. Remove the shield from Karna's back, leaving it completely bare, and ensure his earlobes are bare with no earrings. Remove the red parasol from the chariot in the background. Keep the highly detailed, deeply carved gold armor and the classical oil painting texture.",
+  "A10": "Remove all canopies, awnings, and parasols from the chariots and the elephant in the background to strictly obey house rules. Empty the golden quiver of the regular feathered arrows and fill it with pale sandal dust instead. Emphasize that the dark, serpent-headed arrow is the only one being drawn from this dust. Maintain the rich oil brushwork, the intricate gold detailing on the quiver and bracer, and the warm, luminous sky.",
+  "A11": "Remove the shield from Karna's back completely to ensure nothing is strapped there. Change the arrow point to a distinct, menacing serpent head. Adjust Karna's pose so he is drawing the arrow fully back to his ear. Add the silhouetted or softly painted shape of Shalya behind him, shaking his head. Refine Karna's crown to include the distinct sun disc on the front, maintaining the rich, classical oil painting look.",
+  "A12": "Remove all canopies, parasols, and awnings from the background chariots and elephants. Ensure Karna's chariot on the right is pulled by exactly four dun horses. Refine the gold emblem on the green banner to clearly read as an ape. Add strong horizontal motion blur to the background armies, sky, and ground to convey the fast whip-pan camera movement following the arrow.",
+  "A13": "Frame a severe extreme low-angle shot resting directly on the chariot floor using an 18mm lens. Focus entirely on Krishna's bare blue foot pressing down heavily into the gold floorboard, emitting a stark white-gold light from his heel. Paint the white horses ahead beginning to kneel under the immense weight. Ensure Arjuna is painted strictly crownless with bare ears. Detail Krishna with his passport-accurate crimson and gold dhoti, and his specific gold chest armor featuring crimson inlay and a central round medallion.",
   "A14": "",
   "A15": "",
   "A16": "Do NOT mirror or re-stage the layout: the four dun horses are at screen LEFT pulling toward the left, the chariot is in the middle, Karna is at the right of centre, the armies are far away at the right edge. Karna has leapt down and stands on the ground with his back to the camera, bent forward, both hands on the rim of the chariot's OWN left wheel, which is still on its axle. That wheel has sunk into cracked red earth up to its hub and the whole chariot leans toward it. He still wears his rounded gold crown and his full gold cuirass; nothing is strapped on his back (no disc, no shield). Shalya, a grey-bearded older charioteer, sits at the front holding the reins. A plain gold banner on a pole stands on the chariot. Open empty battlefield around them: NO other chariot, NO elephant close by, NO building, NO city, NO palace. No loose wheel and no broken pieces on the ground. The low sun glows behind the chariot at the right. The horizon is tilted a few degrees as in the layout. Dust pours off the wheel rim.",
@@ -227,11 +714,15 @@
   "A21": "",
   "A22": ""
  },
- "spent_usd": 0.43362000000000006,
+ "spent_usd": 1.3489410000000002,
  "errors": [
   {
    "shot": "A03",
    "err": "gemini-4-neon HTTP 403: {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Access requires an eligible paid billing account in a supported region, subject to our terms and policies.\",\n    \"status\": \"PERMISSION_DENIED\"\n  }\n}\n"
+  },
+  {
+   "shot": "A14",
+   "err": "<urlopen error EOF occurred in violation of protocol (_ssl.c:2427)>"
   }
  ]
 }

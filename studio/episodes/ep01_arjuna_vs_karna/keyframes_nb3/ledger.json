@@ -1617,6 +1617,84 @@
    "note_used": "Keep the exact composition, the four white horses in golden bell harnesses, the golden lion chariot, the warm dusty lighting, and the classical oil painting finish. Paint a clear gold ape emblem on the green banner above the chariot instead of a lion. Keep Krishna's lavender-blue skin, calm expression, gold flame-tiered crown with the single peacock feather, and crimson-inlaid gold chest armour, ensuring the black leather reins run cleanly from his hands to the horses' bits without clipping through the lead horse's neck.",
    "judge": "gemini-4-argon",
    "time": "2026-12-09T15:34:55"
+  },
+  {
+   "shot": "A15",
+   "take": 3,
+   "file": "takes/A15_t03.png",
+   "overall": 74,
+   "scores": {
+    "composition": 74,
+    "fidelity": 72,
+    "rules": 75,
+    "beauty": 74
+   },
+   "problems": [
+    "Slight deviation in head angle compared to the 3D layout",
+    "Scorch mark on right shoulder guard is minimal",
+    "Aspect ratio is 16:9 without 2.39:1 letterbox framing"
+   ],
+   "keep": [
+    "Strong alignment with chariot, elephants, and army layout",
+    "Accurate cuirass, green ape banner, and Gandiva bow",
+    "Painterly lighting, dust atmosphere, and bare-headed Arjuna details"
+   ],
+   "note_used": "Keep the classical oil-painted brushwork, warm golden light, background war elephants, chariot wheel, and Arjuna's profile face, bare head, and hair-pushing gesture. Paint the scorch mark across the gold right shoulder guard of his cuirass rather than on his bare skin. Retain the exact black-enamel and gold chest armour, green embroidered sash, and spiral gold bands on Gandiva.",
+   "judge": "gemini-4-hydrogen",
+   "time": "2026-12-09T15:41:53"
+  },
+  {
+   "shot": "A19",
+   "take": 3,
+   "file": "takes/A19_t03.png",
+   "overall": 91,
+   "scores": {
+    "composition": 93,
+    "fidelity": 91,
+    "rules": 84,
+    "beauty": 92
+   },
+   "problems": [
+    "Arjuna's bowstring is slack and runs in front of his left arm instead of being pulled taut in a V to his right ear",
+    "A stray chariot canopy appears in the right background under the banner",
+    "The crescent arrowhead is split by a central pike instead of a clean crescent blade",
+    "The right shoulder scorch mark on Arjuna's cuirass is not visible"
+   ],
+   "keep": [
+    "Exact camera match to the 3D layout",
+    "Arjuna's bare-headed likeness, black-and-gold cuirass, green sash and Gandiva bow",
+    "Three concentric rings of blue lightning rippling out from the bow",
+    "Krishna in blue skin and yellow silk holding the reins below",
+    "Green ape banner waving against the darkening storm sky"
+   ],
+   "note_used": "Keep the exact composition, chariot placement, concentric blue lightning rings, and the dramatic darkening sky with the green Hanuman banner. Maintain Arjuna's bare-headed likeness, costume, and the huge crescent-headed Anjalika arrow. Remove the small round canopy over the background chariot on the right so that no chariot in the frame has any parasol, canopy, or awning. Add a visible dark scorch mark across Arjuna's right shoulder guard as shown on his character sheet.",
+   "judge": "gemini-4-argon",
+   "time": "2026-12-09T15:46:11"
+  },
+  {
+   "shot": "A01",
+   "take": 3,
+   "file": "takes/A01_t03.png",
+   "overall": 95,
+   "scores": {
+    "composition": 95,
+    "fidelity": 95,
+    "rules": 98,
+    "beauty": 92
+   },
+   "problems": [
+    "Background has too much grey smoke instead of a stark black frame",
+    "The arrowheads are slightly larger than the layout guide"
+   ],
+   "keep": [
+    "Exquisite carved steel and gold arrowheads",
+    "Dynamic blue lightning and orange sun-fire effects",
+    "Strong central spark at the point of contact",
+    "Visible oil brushwork and canvas weave"
+   ],
+   "note_used": "Keep this exact composition, brushwork, and arrowhead designs. Ensure the 2.39:1 letterbox bars at top and bottom are solid, pure black with a clean, razor-sharp edge separating them from the painted canvas area. Maintain the intricate silver steel carvings with electric blue lightning on the left and the ornate gold scrollwork with warm orange flames on the right, meeting in a bright white-hot spark at the dead center of the frame.",
+   "judge": "gemini-4-argon",
+   "time": "2026-12-09T15:47:50"
   }
  ],
  "best": {
@@ -2205,7 +2283,7 @@
   }
  },
  "notes": {
-  "A01": "Keep this exact composition, brushwork, and arrowhead designs. Ensure the 2.39:1 letterbox bars at top and bottom are solid, pure black with a clean, razor-sharp edge separating them from the painted canvas area. Maintain the intricate silver steel carvings with electric blue lightning on the left and the ornate gold scrollwork with warm orange flames on the right, meeting in a bright white-hot spark at the dead center of the frame.",
+  "A01": "Paint sleeker, narrower carved steel and gold arrowheads meeting point to point at the exact center. Maintain the rich oil brushwork, luminous blue lightning, and fiery orange sun-fire bursting at impact. Deepen the surrounding background into a pure black void for crisp contrast. Keep the intricately carved steel arrowhead wrapped in blue lightning on the left and the ornate gold arrowhead wrapped in orange sun-fire on the right. Maintain the brilliant white-gold spark where the two points almost touch at the exact center. Darken the surrounding background into a stark, deep black void so the elemental fire and lightning pop with maximum contrast against pure darkness. Scale the arrowheads down slightly so the long shafts read clearly across the horizontal axis.",
   "A02": "Maintain the wide dusty battlefield, luminous low sun, and classical oil brushwork. Paint a crisp elephant-rope emblem onto Karna's gold banner. Separate the four dun horse heads cleanly so each horse reads distinctly. Paint Krishna in yellow silk with blue skin while preserving Arjuna's green ape banner. Maintain the wide symmetrical composition, warm dusty oil brushwork, low sun, and open gold chariots. Paint the four right-side horses in lighter sandy-dun tones with distinct, clean legs. Render a crisp elephant-rope motif across Karna's fluttering gold banner. Clarify Arjuna's green-and-white garments, Krishna's blue skin, and Karna's saffron dhoti within the small-scale figures.",
   "A03": "Push the camera in closer to a medium close-up on Karna from the chest up, keeping the slight low angle and the low sun glowing directly behind his head like a halo. Paint Karna holding the bow Vijaya vertically upright in front of his face, touching the grip to his forehead as his stern eyes look to screen left. Keep his exact facial features, bare earlobes, gold crown, and carved sun-face cuirass. Keep grey-bearded Shalya soft in the lower left foreground holding the reins, and the carved gold lion on the right. Remove the red chariot canopy behind the lion so only open sky, battlefield dust, and the gold banner remain.",
   "A04": "s carved gold cuirass with black enamel inlay, wide gold bracers and the deep green silk sash at his waist over a white dhoti. A bright gold lion figure of his own chariot sits at the left, a gold banner pole rises at the far left. Behind him the Pandava host stands in ranks in saffron and gold with tall pennants and a war tower, soft in pale gold dust. Krishna is NOT in this frame and no other person is close. No lightning, no sparks and no glow on the bow: that effect is added later. No shield. Keep Arjuna's pose, costume, and the warm oil-painted battlefield aesthetic. Add Krishna softly out of focus in the foreground seen from behind, holding black leather reins. Paint crackling blue static crawling up the limbs of the Gandiva bow. Change the tall chariot banners to deep green silk beneath the gold ape finials. Remove the canopy roof from the background chariot structure on the left.",
@@ -2219,16 +2297,16 @@
   "A12": "Keep the exact wide battlefield composition, the blazing fire trail cutting across the sky from right to left, the luminous oil brushwork, and the open canopy-free chariots. Paint four distinct dun horses pulling Karna's chariot on the right, clearly showing four heads and sixteen legs. Clarify the legs of Arjuna's four white horses on the left so all four animals are cleanly separated. Ensure the gold emblem on Arjuna's green banner clearly reads as a roaring gold ape.",
   "A13": "Keep the rich oil painting style, warm golden lighting, and exact chariot angle. Paint Krishna matches his character sheet, pressing his bare foot onto the chariot floor with bright white-gold light radiating directly beneath his heel. Show the chariot wheels sinking a cubit into the dusty earth. Paint all four white horses kneeling in the foreground. Remove Arjuna's crown and earrings so he has bare ears, a plain forehead, and uncovered hair.",
   "A14": "ng fire. Remove all canopies and parasols from the chariots in the background. Paint the banners deep green with a gold ape emblem. Dress Arjuna in a white dhoti with a deep green silk sash. Update his gold cuirass to match the exact black enamel pattern from the character sheet, and add the red gem and winged ear-guards to his crown. Keep the exact composition, the golden lion chariot, the green Hanuman banner, and Arjuna's pose and carved gold-and-black cuirass. Remove all round parasols and canopies from the background chariots so every chariot is open-topped. Paint Arjuna's exposed ear completely bare with no hoop earring, and add the gold quiver with green enamel strapped to his back. Transform the oversized black arrow into a slender, blazing snake arrow shaped like a fiery serpent with a glowing trail of fire streaking in from the right to knock the tiered gold crown off his head.",
-  "A15": "Keep the classical oil-painted brushwork, warm golden light, background war elephants, chariot wheel, and Arjuna's profile face, bare head, and hair-pushing gesture. Paint the scorch mark across the gold right shoulder guard of his cuirass rather than on his bare skin. Retain the exact black-enamel and gold chest armour, green embroidered sash, and spiral gold bands on Gandiva.",
+  "A15": "Remove all roofs, canopies, and awnings from every chariot in the background, making them open-topped. Add the specified dark scorch mark across Arjuna's right shoulder guard. Paint the bowstring so it passes cleanly and logically without clipping through his left wrist or forearm. Keep the stunning academic oil rendering, the warm cinematic lighting, and Arjuna's excellent facial likeness and pose. Maintain the exact chariot framing, green ape banner, and painterly sunlit battlefield atmosphere. Keep Arjuna's bare head, plain forehead, bare ears, carved gold-and-black cuirass, and spiral gold-banded Gandiva bow. Add a clearer scorch mark across his right shoulder guard and slightly adjust his head angle to match the layout. Frame the composition within a 2.39:1 cinematic crop inside the 16:9 canvas.",
   "A16": "at the front holding the reins. A plain gold banner on a pole stands on the chariot. Open empty battlefield around them: NO other chariot, NO elephant close by, NO building, NO city, NO palace. No loose wheel and no broken pieces on the ground. The low sun glows behind the chariot at the right. The horizon is tilted a few degrees as in the layout. Dust pours off the wheel rim. Paint Karna's cuirass with a plain carved gold back plate and black enamel inlay, moving the radiant sun-face relief strictly to his front chest. Remove all canopies, parasols, and awnings from the background chariots on the right so every chariot is open-topped. Clearly show all four of Karna's dun horses in the harness at the left edge of the frame. Maintain the dynamic low-angle tilted horizon, the deeply carved gold chariot with lion figures, Shalya holding the reins, and the warm, dusty oil-painted atmosphere.",
   "A17": "Keep the exact over-the-shoulder composition from crownless Arjuna in the left foreground past Krishna and the four white horses facing Karna's four dun horses. Paint Karna on the right standing beside the sunken chariot wheel with his right palm raised and his left hand holding the bow Vijaya lowered, showing black limbs wrapped in spiral gold bands and winged gold grip ornaments. Remove the extra smaller warrior standing between Karna and the horses so only Karna stands on the right. Give Krishna his full carved gold shoulder and back armour over his lavender-blue skin.",
   "A18": " howdahs in the background to strictly follow house rules. Redesign the central gold banner to clearly display Karna's emblem, the elephant-rope (Kakshya), rather than a plain cloth flag. Ensure the blue streak of the razor arrow remains sharp and distinct as it enters from the left. Maintain the excellent golden hour lighting, the visible brushwork, and the epic scale of the distant army. Keep the richly embroidered gold elephant-rope banner, the glowing blue razor arrow slicing the pole with sparks, the low sun, and the classical oil-painted sky and dusty battlefield. Remove the large golden arch structure at the bottom foreground so only the flagpole base and the small chariot finial from the layout appear at the bottom edge. Remove all red circular canopies, parasols, and awnings from the background chariots on the left and right, leaving the chariots open-topped beneath their flags.",
-  "A19": "Keep the exact composition, chariot placement, concentric blue lightning rings, and the dramatic darkening sky with the green Hanuman banner. Maintain Arjuna's bare-headed likeness, costume, and the huge crescent-headed Anjalika arrow. Remove the small round canopy over the background chariot on the right so that no chariot in the frame has any parasol, canopy, or awning. Add a visible dark scorch mark across Arjuna's right shoulder guard as shown on his character sheet.",
+  "A19": "e. Change the arrowhead on Arjuna's drawn arrow to a huge, gleaming crescent-shaped blade (the Anjalika). Darken the sky behind the lightning rings with dramatic storm clouds to heighten the contrast of the blue lightning. Remove the floating brown lines in front of Krishna's face so only the lower reins held in his hands remain. Keep the exact composition, lighting, carved gold chariot, green ape banner, Krishna at the reins, and the three concentric rings of blue lightning around Arjuna. Pull the bowstring taut in a sharp V from both bow tips back to Arjuna's right fingers at his cheek so Gandiva bends under full draw. Give the Anjalika arrow a wide, razor-edged open crescent blade without a central spike. Add the dark scorch mark across Arjuna's right shoulder guard. Remove the small domed canopy beneath the right-hand background banner pole so only open battlefield and troops remain.",
   "A20": "Keep the exact wide composition, the lion-carved chariot with its wheel sunk in the dust, Karna's exact armour, crown, and bow, and the dark eclipsed sun in the dusty sky. Cast Karna and his chariot into a deep, dramatic backlit silhouette against the blinding corona of the darkening sun, with only a fierce gold rim light tracing his crown, shoulders, cuirass relief, and bow. Remove all canopy roofs from the distant background chariots on the right so only open war-carts and banners remain.",
   "A21": "Keep the rich classical oil brushwork, canvas texture, and luminous dusk sky gradient. Lower the dim red sun to the lower-middle sky to match the 3D layout, shortening the rising beam of gold light so it connects from Karna's fallen form beside the sunken chariot wheel into the lower sun. Paint Karna's horses as four dun horses with sandy tan coats and dark manes. Remove all parasols and canopies from the background chariots in the army formations, leaving only open war chariots and elephant howdahs.",
   "A22": " Keep the exact medium-wide composition, warm golden oil painting style, and the four white horses pulling the lion chariot. Lower Arjuna's Gandiva bow to his side in a non-celebratory pose, ensuring its black limbs are wrapped in spiral gold bands. Add black enamel inlay to Arjuna's carved gold cuirass and a scorch mark across his right shoulder guard. Reshape Krishna's gold crown to feature the fan of curled flame-shaped tiers with the peacock feather at the front left, and include crimson inlay on his gold chest and back armor."
  },
- "spent_usd": 4.937069999999997,
+ "spent_usd": 5.148092999999996,
  "errors": [
   {
    "shot": "A03",

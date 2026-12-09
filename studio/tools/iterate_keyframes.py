@@ -25,6 +25,7 @@ EP = "episodes/ep01_arjuna_vs_karna"
 PROJECT = "cs-project-07zg2j2c"
 PAINT_MODEL = "gemini-nano-banana-3"
 JUDGE_MODEL = "gemini-4-neon"
+JUDGE_FALLBACK = "gemini-3.1-pro-preview"        # Neon often answers 403 on this billing account; priced at Neon rates (conservative)
 USD_INR = 90.0                                   # conservative rate for the cap
 PAINT_USD = {"1K": 0.0336, "2K": 0.0504, "4K": 0.113}
 NEON_IN_USD, NEON_OUT_USD = 3.0 / 1e6, 15.0 / 1e6
@@ -100,7 +101,8 @@ def post(model, body, tries=5):
                 return json.loads(r.read())
         except urllib.error.HTTPError as e:
             msg = e.read().decode()[:800]
-            if e.code in (429, 500, 502, 503, 504) and i < tries - 1:
+            # 403 "eligible paid billing account" from gemini-4-neon is intermittent on this account: retry it too
+            if e.code in (403, 429, 500, 502, 503, 504) and i < tries - 1:
                 wait = 20 * (2 ** i); print(f"  {model} HTTP {e.code}, waiting {wait}s"); time.sleep(wait); continue
             if e.code == 401 and i < tries - 1:
                 _tok.update(t=token(), at=time.time()); continue
@@ -193,12 +195,19 @@ def judge(card, frame_png):
     parts += [img_part((STUDIO / SHEETS[c]).read_bytes(), mime(SHEETS[c])) for c in cast] + [{"text": text}]
     body = {"contents": [{"role": "user", "parts": parts}],
             "generationConfig": {"responseMimeType": "application/json", "maxOutputTokens": 4096}}
-    res = post(JUDGE_MODEL, body)
+    try:
+        res, used = post(JUDGE_MODEL, body, tries=2), JUDGE_MODEL
+    except RuntimeError as e:
+        if "HTTP 403" not in str(e) and "HTTP 404" not in str(e):
+            raise
+        print(f"  {JUDGE_MODEL} refused, judging with {JUDGE_FALLBACK}")
+        res, used = post(JUDGE_FALLBACK, body), JUDGE_FALLBACK
     u = res.get("usageMetadata", {})
     txt = "".join(p.get("text", "") for c in res.get("candidates", []) for p in c.get("content", {}).get("parts", []))
     m = re.search(r"\{.*\}", txt, re.S)
     v = json.loads(m.group(0)) if m else {"overall": 0, "problems": ["judge gave no JSON"], "fix_note": ""}
     usd = u.get("promptTokenCount", 0) * NEON_IN_USD + (u.get("candidatesTokenCount", 0) + u.get("thoughtsTokenCount", 0)) * NEON_OUT_USD
+    v["judge_model"] = used
     return v, usd
 
 # ------------------------------------------------------------------------------------------------------------------- sheets
@@ -302,6 +311,7 @@ def main():
         rec = {"shot": sid, "take": take, "file": name, "overall": v.get("overall", 0),
                "scores": {k: v.get(k) for k in ("composition", "fidelity", "rules", "beauty")},
                "problems": v.get("problems", []), "keep": v.get("keep", []), "note_used": led["notes"][sid],
+               "judge": v.get("judge_model", JUDGE_MODEL),
                "time": datetime.datetime.now().isoformat(timespec="seconds")}
         led["takes"].append(rec)
         print(f"  overall {rec['overall']}  {rec['scores']}  problems: {'; '.join(rec['problems'])[:200]}")

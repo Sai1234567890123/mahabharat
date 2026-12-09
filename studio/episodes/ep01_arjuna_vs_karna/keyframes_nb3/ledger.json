@@ -567,6 +567,31 @@
    "note_used": "",
    "judge": "gemini-4-argon",
    "time": "2026-12-09T13:49:57"
+  },
+  {
+   "shot": "A09",
+   "take": 2,
+   "file": "takes/A09_t02.png",
+   "overall": 58,
+   "scores": {
+    "composition": 78,
+    "fidelity": 85,
+    "rules": 30,
+    "beauty": 92
+   },
+   "problems": [
+    "Chariots in Karna's background have canopies/parasols, breaking the house rule",
+    "Arjuna has a Vaishnava tilak on his forehead, breaking the house rule (only Krishna wears a tilak)",
+    "Bows held upright in the foreground of the 3D layout are missing from both halves"
+   ],
+   "keep": [
+    "Strong vertical split-screen composition with blue and orange colour contrast",
+    "Excellent classical oil brushwork, canvas texture, and sweaty, dusty facial expressions",
+    "Accurate crown, armour, and jewellery details for both Arjuna and Karna"
+   ],
+   "note_used": "Paint a vertical split-screen with two 85mm close-ups. On the left half, paint Arjuna facing right, illuminated entirely by blue light. On the right half, paint Karna facing left, illuminated entirely by orange light. Ensure both warriors look exhausted, with sweat and dust on their faces. Remove the shield from Karna's back, leaving it completely bare, and ensure his earlobes are bare with no earrings. Remove the red parasol from the chariot in the background. Keep the highly detailed, deeply carved gold armor and the classical oil painting texture.",
+   "judge": "gemini-4-argon",
+   "time": "2026-12-09T13:54:13"
   }
  ],
  "best": {
@@ -782,32 +807,29 @@
   },
   "A09": {
    "shot": "A09",
-   "take": 1,
+   "take": 2,
    "file": "best/A09.jpg",
-   "overall": 35,
+   "overall": 58,
    "scores": {
-    "composition": 10,
-    "fidelity": 40,
-    "rules": 10,
-    "beauty": 70
+    "composition": 78,
+    "fidelity": 85,
+    "rules": 30,
+    "beauty": 92
    },
    "problems": [
-    "Missing the requested vertical split-screen framing.",
-    "Missing the 85mm close-up camera angle.",
-    "Missing the specific blue and orange lighting for each character.",
-    "Karna has a shield strapped to his back, violating the passport.",
-    "Karna is wearing earrings, violating the passport.",
-    "There is a parasol/canopy on the chariot in the background, breaking a house rule."
+    "Chariots in Karna's background have canopies/parasols, breaking the house rule",
+    "Arjuna has a Vaishnava tilak on his forehead, breaking the house rule (only Krishna wears a tilak)",
+    "Bows held upright in the foreground of the 3D layout are missing from both halves"
    ],
    "keep": [
-    "The classical oil painting style and visible brushwork.",
-    "The deeply carved gold armor with black enamel inlay.",
-    "The design of the bows with spiral gold bands."
+    "Strong vertical split-screen composition with blue and orange colour contrast",
+    "Excellent classical oil brushwork, canvas texture, and sweaty, dusty facial expressions",
+    "Accurate crown, armour, and jewellery details for both Arjuna and Karna"
    ],
-   "note_used": "",
-   "judge": "gemini-3.1-pro-preview",
-   "time": "2026-12-09T13:09:12",
-   "take_file": "takes/A09_t01.png"
+   "note_used": "Paint a vertical split-screen with two 85mm close-ups. On the left half, paint Arjuna facing right, illuminated entirely by blue light. On the right half, paint Karna facing left, illuminated entirely by orange light. Ensure both warriors look exhausted, with sweat and dust on their faces. Remove the shield from Karna's back, leaving it completely bare, and ensure his earlobes are bare with no earrings. Remove the red parasol from the chariot in the background. Keep the highly detailed, deeply carved gold armor and the classical oil painting texture.",
+   "judge": "gemini-4-argon",
+   "time": "2026-12-09T13:54:13",
+   "take_file": "takes/A09_t02.png"
   },
   "A10": {
    "shot": "A10",
@@ -1170,7 +1192,7 @@
   "A06": "Paint four living dun horses pulling the chariot, keeping the golden lion statues mounted as decoration on the chariot box behind them. Ensure Karna's gold cuirass is completely sleeveless, showing bare shoulders above his wide gold bracers. Paint the specific gold winged ornaments above and below the grip of Karna's black and gold bow Vijaya. Ensure exactly seven distinct arrowheads are clearly visible in the fanned draw. Maintain the stunning sunset lighting and the flaming effect along the arrow shafts.",
   "A07": "Maintain the beautiful classical oil painting style, golden lighting, and dynamic pose. Remove all canopies, parasols, and awnings from every chariot in the background. Paint exactly four white horses for Arjuna's chariot, ensuring accurate leg anatomy. Wrap the black limbs of the Gandiva bow with distinct spiral gold bands. Show exactly three blue-tipped arrows in mid-air from Arjuna. Paint the charioteer with blue skin and yellow silk.",
   "A08": "Paint the arrows flying in straight, crossing trajectories from left to right and right to left, forming a dense, chaotic dome over the chariots. Remove the circular, vortex-like pattern of the arrows to match the layout. Render the arrows as physical wooden shafts with blue and orange fletching, avoiding glowing magical streaks. Increase the density of the armies at the corners of the frame, clearly showing the soldiers raising their shields against the falling arrows. Maintain the excellent top-down perspective, chariot details, and atmospheric dust.",
-  "A09": "Paint a vertical split-screen with two 85mm close-ups. On the left half, paint Arjuna facing right, illuminated entirely by blue light. On the right half, paint Karna facing left, illuminated entirely by orange light. Ensure both warriors look exhausted, with sweat and dust on their faces. Remove the shield from Karna's back, leaving it completely bare, and ensure his earlobes are bare with no earrings. Remove the red parasol from the chariot in the background. Keep the highly detailed, deeply carved gold armor and the classical oil painting texture.",
+  "A09": "Paint a vertical split-screen two-shot of Arjuna on the left in cool blue light facing right, and Karna on the right in fiery orange light facing left. Include the vertical black-and-gold bows held upright in the foreground of both halves, matching the layout. Keep Arjuna's forehead completely bare and plain with no tilak mark. In the background battlefield, paint open war chariots with bare flagpoles and banners only, ensuring every chariot is completely free of parasols, canopies, or awnings. Preserve the rich oil brushwork, sweat, dust, and faithful gold crowns and cuirasses.",
   "A10": "Remove all canopies, awnings, and parasols from the chariots and the elephant in the background to strictly obey house rules. Empty the golden quiver of the regular feathered arrows and fill it with pale sandal dust instead. Emphasize that the dark, serpent-headed arrow is the only one being drawn from this dust. Maintain the rich oil brushwork, the intricate gold detailing on the quiver and bracer, and the warm, luminous sky.",
   "A11": "Remove the shield from Karna's back completely to ensure nothing is strapped there. Change the arrow point to a distinct, menacing serpent head. Adjust Karna's pose so he is drawing the arrow fully back to his ear. Add the silhouetted or softly painted shape of Shalya behind him, shaking his head. Refine Karna's crown to include the distinct sun disc on the front, maintaining the rich, classical oil painting look.",
   "A12": "Remove all canopies, parasols, and awnings from the background chariots and elephants. Ensure Karna's chariot on the right is pulled by exactly four dun horses. Refine the gold emblem on the green banner to clearly read as an ape. Add strong horizontal motion blur to the background armies, sky, and ground to convey the fast whip-pan camera movement following the arrow.",
@@ -1185,7 +1207,7 @@
   "A21": "Crop the bottom of the frame higher so the foreground chariots sit right along the lower edge, matching the layout's high sky ratio. Paint exactly four dun horses harnessed to Karna's sunken chariot and remove the extra dark horses behind it. Paint the ground beneath Karna's fallen body as clean, dry battlefield dust with no blood. Remove all red parasols and canopies from the background chariots, leaving only simple flagstaffs and elephant howdahs.",
   "A22": "Keep the rich oil brushwork, warm golden atmospheric lighting, and detailed chariot with four white horses. Have Arjuna lower the bow Gandiva down to his side in a solemn, uncelebratory posture. Angle both Arjuna and Krishna's heads slightly upward to watch the beam of light in the sky. Add the gold quiver to Arjuna's back and a dark scorch mark on his right shoulder guard. Remove the canopies from the background war elephants."
  },
- "spent_usd": 2.0925000000000007,
+ "spent_usd": 2.213622000000001,
  "errors": [
   {
    "shot": "A03",
@@ -1193,6 +1215,10 @@
   },
   {
    "shot": "A14",
+   "err": "<urlopen error EOF occurred in violation of protocol (_ssl.c:2427)>"
+  },
+  {
+   "shot": "A17",
    "err": "<urlopen error EOF occurred in violation of protocol (_ssl.c:2427)>"
   }
  ]

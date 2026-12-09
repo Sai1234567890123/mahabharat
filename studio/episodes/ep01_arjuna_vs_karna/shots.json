@@ -47,7 +47,9 @@
    "canon": {
     "lines": "-",
     "verdict": "added"
-   }
+   },
+   "route": "3d",
+   "route_note": "Hero on screen or hero action: 3D rig (decision A, 9 Dec 2026)."
   },
   {
    "id": "A02",
@@ -71,7 +73,9 @@
    "canon": {
     "lines": "11598-11606, 11640-11644",
     "verdict": "dramatised"
-   }
+   },
+   "route": "ai",
+   "route_note": "Wide of two halted armies and the red-earth ring: crowd and land. Drive from our Blender/Unreal layout render (depth + first frame); the two chariots stay 3D and are composited on top."
   },
   {
    "id": "A03",
@@ -94,7 +98,9 @@
    "canon": {
     "lines": "-",
     "verdict": "added"
-   }
+   },
+   "route": "3d",
+   "route_note": "Hero on screen or hero action: 3D rig (decision A, 9 Dec 2026)."
   },
   {
    "id": "A04",
@@ -118,7 +124,9 @@
    "canon": {
     "lines": "11627-11633",
     "verdict": "dramatised"
-   }
+   },
+   "route": "3d",
+   "route_note": "Hero on screen or hero action: 3D rig (decision A, 9 Dec 2026)."
   },
   {
    "id": "A05",
@@ -141,7 +149,9 @@
    "canon": {
     "lines": "11697-11698 (white steeds)",
     "verdict": "dramatised"
-   }
+   },
+   "route": "3d",
+   "route_note": "Hero on screen or hero action: 3D rig (decision A, 9 Dec 2026)."
   },
   {
    "id": "A06",
@@ -165,7 +175,9 @@
    "canon": {
     "lines": "11898-11899",
     "verdict": "dramatised"
-   }
+   },
+   "route": "3d",
+   "route_note": "Hero on screen or hero action: 3D rig (decision A, 9 Dec 2026)."
   },
   {
    "id": "A07",
@@ -187,7 +199,9 @@
    "canon": {
     "lines": "11604-11616, 11898-11904",
     "verdict": "dramatised"
-   }
+   },
+   "route": "3d",
+   "route_note": "Hero on screen or hero action: 3D rig (decision A, 9 Dec 2026)."
   },
   {
    "id": "A08",
@@ -207,7 +221,9 @@
    "canon": {
     "lines": "11627-11633",
     "verdict": "canon"
-   }
+   },
+   "route": "ai",
+   "route_note": "Sky plate only: the arrow-filled sky darkening the sun, driven from our render. Foreground warriors and the hero arrows stay 3D plus the FX library."
   },
   {
    "id": "A09",
@@ -230,7 +246,9 @@
    "canon": {
     "lines": "11636-11641",
     "verdict": "added"
-   }
+   },
+   "route": "3d",
+   "route_note": "Hero on screen or hero action: 3D rig (decision A, 9 Dec 2026)."
   },
   {
    "id": "A10",
@@ -253,7 +271,9 @@
    "canon": {
     "lines": "11669-11677, 11681",
     "verdict": "dramatised"
-   }
+   },
+   "route": "3d",
+   "route_note": "Hero on screen or hero action: 3D rig (decision A, 9 Dec 2026)."
   },
   {
    "id": "A11",
@@ -275,7 +295,9 @@
    "canon": {
     "lines": "11673-11680",
     "verdict": "canon"
-   }
+   },
+   "route": "3d",
+   "route_note": "Hero on screen or hero action: 3D rig (decision A, 9 Dec 2026)."
   },
   {
    "id": "A12",
@@ -295,7 +317,9 @@
    "canon": {
     "lines": "11692-11695",
     "verdict": "canon"
-   }
+   },
+   "route": "3d",
+   "route_note": "Hero on screen or hero action: 3D rig (decision A, 9 Dec 2026)."
   },
   {
    "id": "A13",
@@ -321,7 +345,9 @@
    "canon": {
     "lines": "11695-11699",
     "verdict": "canon"
-   }
+   },
+   "route": "3d",
+   "route_note": "Hero on screen or hero action: 3D rig (decision A, 9 Dec 2026)."
   },
   {
    "id": "A14",
@@ -345,7 +371,9 @@
    "canon": {
     "lines": "11700-11756",
     "verdict": "canon"
-   }
+   },
+   "route": "3d",
+   "route_note": "Hero on screen or hero action: 3D rig (decision A, 9 Dec 2026)."
   },
   {
    "id": "A15",
@@ -368,7 +396,9 @@
    "canon": {
     "lines": "11743",
     "verdict": "dramatised"
-   }
+   },
+   "route": "3d",
+   "route_note": "Hero on screen or hero action: 3D rig (decision A, 9 Dec 2026)."
   },
   {
    "id": "A16",
@@ -391,7 +421,9 @@
    "canon": {
     "lines": "11876-11881, 11936-11941",
     "verdict": "canon"
-   }
+   },
+   "route": "3d",
+   "route_note": "Hero on screen or hero action: 3D rig (decision A, 9 Dec 2026)."
   },
   {
    "id": "A17",
@@ -417,7 +449,9 @@
    "canon": {
     "lines": "11942-11999",
     "verdict": "dramatised"
-   }
+   },
+   "route": "3d",
+   "route_note": "Hero on screen or hero action: 3D rig (decision A, 9 Dec 2026)."
   },
   {
    "id": "A18",
@@ -440,7 +474,9 @@
    "canon": {
     "lines": "12056-12075",
     "verdict": "canon"
-   }
+   },
+   "route": "3d",
+   "route_note": "Hero on screen or hero action: 3D rig (decision A, 9 Dec 2026)."
   },
   {
    "id": "A19",
@@ -463,7 +499,9 @@
    "canon": {
     "lines": "12078-12107",
     "verdict": "canon"
-   }
+   },
+   "route": "3d",
+   "route_note": "Hero on screen or hero action: 3D rig (decision A, 9 Dec 2026)."
   },
   {
    "id": "A20",
@@ -486,7 +524,9 @@
    "canon": {
     "lines": "12108-12125",
     "verdict": "dramatised"
-   }
+   },
+   "route": "3d",
+   "route_note": "Hero on screen or hero action: 3D rig (decision A, 9 Dec 2026)."
   },
   {
    "id": "A21",
@@ -506,7 +546,9 @@
    "canon": {
     "lines": "12130-12133",
     "verdict": "canon"
-   }
+   },
+   "route": "ai",
+   "route_note": "Sky and light: the column of light rising into the sun, from our locked key frame. No hero on screen."
   },
   {
    "id": "A22",
@@ -530,7 +572,10 @@
    "canon": {
     "lines": "12133-12136",
     "verdict": "changed"
-   }
+   },
+   "route": "3d",
+   "route_note": "Hero on screen or hero action: 3D rig (decision A, 9 Dec 2026)."
   }
- ]
+ ],
+ "route_status": "proposed 2026-12-09 by Claude; sai approves (decision A: AI only for wides, crowds, sky, water)"
 }

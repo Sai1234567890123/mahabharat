@@ -34,6 +34,11 @@ Every person and agent working on the project follows these. Where a folder has 
 - Run only one Megascans batch at a time, and don't stop someone else's running script without saying so.
 - Edit the repo copy of a file, not an old copy on OneDrive.
 
+## Tool versions (season 1)
+
+- Blender **5.3** and Unreal Engine **5.8** are locked for season 1 (decided 9 December 2026). Don't save season-1 files from a newer Blender or Unreal; Unreal 5.9 is for experiments only.
+- No paid tools until sai says so (no Cascadeur, no Move One). Motion capture uses free FreeMoCap.
+
 ## Git
 
 - One branch and one draft PR per piece of work. sai merges.

@@ -1,0 +1,521 @@
+{
+ "note": "anchors: 0..1 screen positions (x right, y down) on the layout camera's first frame",
+ "shots": {
+  "A01": {
+   "camera": {
+    "pos": [
+     0,
+     -1.6,
+     1.6
+    ],
+    "look_at": [
+     0,
+     0,
+     1.6
+    ],
+    "lens_mm": 100,
+    "roll_deg": 0.0
+   },
+   "anchors": {},
+   "recipe": true
+  },
+  "A02": {
+   "camera": {
+    "pos": [
+     0,
+     -27,
+     1.7
+    ],
+    "look_at": [
+     0,
+     0,
+     4.2
+    ],
+    "lens_mm": 24,
+    "roll_deg": 0.0
+   },
+   "anchors": {
+    "dust0": [
+     0.3316,
+     0.6849
+    ],
+    "dust1": [
+     0.4439,
+     0.6849
+    ],
+    "dust2": [
+     0.5561,
+     0.6849
+    ],
+    "dust3": [
+     0.6684,
+     0.6849
+    ]
+   },
+   "recipe": true
+  },
+  "A03": {
+   "camera": {
+    "pos": [
+     9.05,
+     -4.5,
+     2.22
+    ],
+    "look_at": [
+     12.35,
+     0.0,
+     2.57
+    ],
+    "lens_mm": 85,
+    "roll_deg": 0.0
+   },
+   "anchors": {},
+   "recipe": false
+  },
+  "A04": {
+   "camera": {
+    "pos": [
+     -9.05,
+     -4.5,
+     2.22
+    ],
+    "look_at": [
+     -12.35,
+     0.0,
+     2.57
+    ],
+    "lens_mm": 85,
+    "roll_deg": 0.0
+   },
+   "anchors": {
+    "bow_grip": [
+     0.7544,
+     0.5142
+    ],
+    "bow_tip": [
+     0.7717,
+     -0.2279
+    ]
+   },
+   "recipe": true
+  },
+  "A05": {
+   "camera": {
+    "pos": [
+     -5.2,
+     -2.9,
+     0.55
+    ],
+    "look_at": [
+     -9.4,
+     0.0,
+     1.45
+    ],
+    "lens_mm": 18,
+    "roll_deg": 0.0
+   },
+   "anchors": {
+    "wheel": [
+     0.3404,
+     0.6976
+    ]
+   },
+   "recipe": true
+  },
+  "A06": {
+   "camera": {
+    "pos": [
+     9.05,
+     -3.4,
+     2.12
+    ],
+    "look_at": [
+     11.8,
+     0.0,
+     2.57
+    ],
+    "lens_mm": 35,
+    "roll_deg": 0.0
+   },
+   "anchors": {
+    "draw_hand": [
+     0.5768,
+     0.4967
+    ]
+   },
+   "recipe": true
+  },
+  "A07": {
+   "camera": {
+    "pos": [
+     -5.6,
+     -10.5,
+     2.1
+    ],
+    "look_at": [
+     -7.8,
+     0,
+     2.9
+    ],
+    "lens_mm": 35,
+    "roll_deg": 0.0
+   },
+   "anchors": {
+    "hit0": [
+     0.3627,
+     0.489
+    ],
+    "hit1": [
+     0.4132,
+     0.5051
+    ],
+    "hit2": [
+     0.4649,
+     0.515
+    ],
+    "hit3": [
+     0.5178,
+     0.5146
+    ],
+    "hit4": [
+     0.5719,
+     0.5031
+    ],
+    "hit5": [
+     0.6272,
+     0.4839
+    ]
+   },
+   "recipe": true
+  },
+  "A08": {
+   "camera": {
+    "pos": [
+     0,
+     -9,
+     44
+    ],
+    "look_at": [
+     0,
+     1.5,
+     0
+    ],
+    "lens_mm": 24,
+    "roll_deg": 0.0
+   },
+   "anchors": {},
+   "recipe": true
+  },
+  "A09": {
+   "camera": {
+    "pos": [
+     -8.75,
+     -1.9,
+     2.57
+    ],
+    "look_at": [
+     -12.35,
+     0.0,
+     2.69
+    ],
+    "lens_mm": 85,
+    "roll_deg": 0.0
+   },
+   "anchors": {},
+   "recipe": true
+  },
+  "A10": {
+   "camera": {
+    "pos": [
+     13.6,
+     -1.15,
+     3.17
+    ],
+    "look_at": [
+     12.53,
+     0.1,
+     3.01
+    ],
+    "lens_mm": 100,
+    "roll_deg": 0.0
+   },
+   "anchors": {
+    "serpent_eye": [
+     0.428,
+     -0.041
+    ]
+   },
+   "recipe": true
+  },
+  "A11": {
+   "camera": {
+    "pos": [
+     10.85,
+     -2.5,
+     0.87
+    ],
+    "look_at": [
+     12.15,
+     0.0,
+     2.79
+    ],
+    "lens_mm": 24,
+    "roll_deg": 0.0
+   },
+   "anchors": {
+    "draw_hand": [
+     0.5314,
+     0.5908
+    ]
+   },
+   "recipe": true
+  },
+  "A12": {
+   "camera": {
+    "pos": [
+     1.5,
+     -30,
+     1.6
+    ],
+    "look_at": [
+     0,
+     0,
+     6.0
+    ],
+    "lens_mm": 24,
+    "roll_deg": 0.0
+   },
+   "anchors": {
+    "snake_start": [
+     0.7624,
+     0.6299
+    ]
+   },
+   "recipe": true
+  },
+  "A13": {
+   "camera": {
+    "pos": [
+     -3.5,
+     -2.1,
+     1.85
+    ],
+    "look_at": [
+     -5.75,
+     0.0,
+     1.15
+    ],
+    "lens_mm": 18,
+    "roll_deg": 0.0
+   },
+   "anchors": {
+    "krishna_foot": [
+     0.5264,
+     0.8194
+    ]
+   },
+   "recipe": true
+  },
+  "A14": {
+   "camera": {
+    "pos": [
+     -4.25,
+     -3.3,
+     2.37
+    ],
+    "look_at": [
+     -7.05,
+     0.0,
+     2.34
+    ],
+    "lens_mm": 50,
+    "roll_deg": 0.0
+   },
+   "anchors": {
+    "crown": [
+     0.5351,
+     0.2818
+    ]
+   },
+   "recipe": true
+  },
+  "A15": {
+   "camera": {
+    "pos": [
+     -2.65,
+     -2.8,
+     2.12
+    ],
+    "look_at": [
+     -6.85,
+     0.0,
+     2.14
+    ],
+    "lens_mm": 85,
+    "roll_deg": 0.0
+   },
+   "anchors": {
+    "shoulder": [
+     0.5,
+     0.5598
+    ]
+   },
+   "recipe": true
+  },
+  "A16": {
+   "camera": {
+    "pos": [
+     5.35,
+     -5.39,
+     0.45
+    ],
+    "look_at": [
+     6.45,
+     -1.14,
+     0.81
+    ],
+    "lens_mm": 18,
+    "roll_deg": 7.0
+   },
+   "anchors": {
+    "sunk_wheel": [
+     0.6531,
+     0.5749
+    ]
+   },
+   "recipe": true
+  },
+  "A17": {
+   "camera": {
+    "pos": [
+     -8.15,
+     -0.62,
+     2.48
+    ],
+    "look_at": [
+     1.85,
+     0.61,
+     1.3
+    ],
+    "lens_mm": 50,
+    "roll_deg": 0.0
+   },
+   "anchors": {},
+   "recipe": true
+  },
+  "A18": {
+   "camera": {
+    "pos": [
+     2.02,
+     -8.16,
+     4.19
+    ],
+    "look_at": [
+     7.5,
+     0.05,
+     5.18
+    ],
+    "lens_mm": 35,
+    "roll_deg": 0.0
+   },
+   "anchors": {
+    "banner_pole": [
+     0.358,
+     0.4615
+    ]
+   },
+   "recipe": true
+  },
+  "A19": {
+   "camera": {
+    "pos": [
+     -1.25,
+     -4.4,
+     1.82
+    ],
+    "look_at": [
+     -6.55,
+     0.0,
+     2.14
+    ],
+    "lens_mm": 50,
+    "roll_deg": 0.0
+   },
+   "anchors": {
+    "arrowhead": [
+     0.5694,
+     0.5181
+    ]
+   },
+   "recipe": true
+  },
+  "A20": {
+   "camera": {
+    "pos": [
+     0.65,
+     -11.24,
+     0.35
+    ],
+    "look_at": [
+     6.75,
+     -2.09,
+     1.35
+    ],
+    "lens_mm": 50,
+    "roll_deg": 0.0
+   },
+   "anchors": {
+    "sun": [
+     0.4845,
+     0.3371
+    ]
+   },
+   "recipe": true
+  },
+  "A21": {
+   "camera": {
+    "pos": [
+     -7.5,
+     -30,
+     5.5
+    ],
+    "look_at": [
+     5.0,
+     0,
+     13.5
+    ],
+    "lens_mm": 24,
+    "roll_deg": 0.0
+   },
+   "anchors": {
+    "sun": [
+     0.6182,
+     0.6137
+    ],
+    "column_base": [
+     0.5369,
+     1.0203
+    ]
+   },
+   "recipe": true
+  },
+  "A22": {
+   "camera": {
+    "pos": [
+     -9.05,
+     -6.6,
+     1.87
+    ],
+    "look_at": [
+     -4.95,
+     0.0,
+     2.07
+    ],
+    "lens_mm": 50,
+    "roll_deg": 0.0
+   },
+   "anchors": {},
+   "recipe": false
+  }
+ }
+}

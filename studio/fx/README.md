@@ -31,6 +31,14 @@ frame = lay.over(plate)      # plate: float32 HxWx3 in 0..1 (a Blender render fr
 `fx_library_reel.mp4` (each effect for about 2 s), `A01_fx_draft.mp4` (the whole 4 s "clash" shot, which is FX only)
 and `fx_contact.jpg`. About 2 minutes on 4 CPU cores at 960x540.
 
-**Not done yet.** Screen positions still have to be tracked from each shot's Blender camera (as `fx.json` does for A06).
+**Teaser FX layout pass.** `python studio/fx/teaser_fx.py OUT_DIR [--only A06,A12]` places every effect of the 22
+shot cards in its shot's layout camera. Each effect is anchored to a world point of the layout scene and projected
+through the camera in `layout/cameras.json` (`camproj.py`, checked against the stills), so the recipes line up again
+when a shot is re-rendered from the same camera with the real rigs. The plate is the layout still held for the card
+length, so the output (`teaser_fx_layout.mp4`, about 90 s) is a timing and placement draft. The anchors per shot are
+saved in `episodes/ep01_arjuna_vs_karna/layout/fx_tracks.json`. About 8 minutes on 4 CPU cores at 960x540.
+
+**Not done yet.** Anchors follow the first frame of each camera; camera moves from the cards (whip-pans, orbits,
+cranes) need the animated cameras from the real shot files.
 Bespoke FX on S shots (A06, A12, A14, A19) are sai's to draw over these. A Grease Pencil port is optional; it only
 matters if sai wants to redraw frames by hand inside Blender.

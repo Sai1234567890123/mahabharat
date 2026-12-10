@@ -64,3 +64,7 @@ Never pass keys on a command line or commit them. If a key was shared in chat, r
 - Nine reed plants for the hermitage (Megaplants), which need the Fab step in Unreal.
 - Sketchfab: heritage scans stopped at 69 of 80, furniture has 30 Sketchfab models (the furniture row is at 77 of 90 across all sources), animals have 44 (the row is complete). No usable jackal, parrot or palanquin; brass kalash and matka pots are thin.
 - Refresh `CREDITS.md` and the inventory after each new batch of picks.
+
+## Asset sheet (one page for everything)
+
+`tools/asset_catalogue/build_sheet.py OUT [--thumbs DIR]` merges our own work (every image, video, .blend and .glb in the repo and project files, with the real image or the preview saved in the .blend), the FX library, every pick list above, the Unreal packs and the planned slots (catalogue gaps plus the main cast) into `data.json`, thumbnail atlases and `asset_sheet.csv`. `--thumbs` takes the folder written by `fetch_thumbs.py` on the PC (library previews, Megascans `sizes.csv`, `ue_inventory.csv`). The page is in `/mnt/project-files/asset-sheet/`.

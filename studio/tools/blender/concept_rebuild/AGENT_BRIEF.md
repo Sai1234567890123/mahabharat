@@ -1,0 +1,65 @@
+# Concept rebuild: brief for each builder agent
+
+Goal: rebuild every style-research target in cloud Blender (Cycles CPU, free) as close as possible to its
+research text and its original, then score it. 722 targets: 392 concepts (CON-xxxx, 16:9) and 330 reels
+(REF-xxxx, 9:16). `python3 targets.py` lists who owns what (agent 1..5).
+
+## Hard rules
+- Reel contact sheets and cells are third-party frames. You MAY look at them to compare (sai allowed this on
+  2026-12-11). NEVER copy them into the repo, /mnt/project-files or any page. Crops go to /home/user/scratch/cells/ only.
+- Reel rebuilds are Mahabharata scenes that match the reel's framing, light, palette and motion beat. Do not
+  recreate another film's or artist's characters, logos, text or recognisable designs. Use our heroes and kit.
+- Do not edit kit.py, check.py, similarity.py, build.py or targets.py (5 agents share them). Put helpers in your
+  own spec, or in `specs/_agentN.py` (N = your number) and import it. Report kit bugs in your final message.
+- Do not git commit or push. The lead commits.
+- Spend no money. Cloud CPU only. Never start VMs.
+
+## Loop for one target (budget: about 3 preview renders, then move on)
+1. `python3 targets.py --show CON-0007`: research text, art style, ref sheet path, old frame path.
+2. Look at the originals with Read: the old frame (`old_frame`, concepts only: our own earlier EEVEE render,
+   generic, usually a weak match to its text) and the reel contact sheet (`ref_sheet`, 10 columns x ~10 rows of the
+   reel's frames in order). Pick the cell that best shows what the target describes:
+   `python3 -c "import similarity as s; s.save_cell(SHEET, (row, col), '/home/user/scratch/cells/ID.png')"` and Read it.
+3. Write `specs/ID.py` (copy the shape of specs/CON-0001.py):
+   - `TITLE`, `TARGET_CELL = (row, col)`
+   - `CHECKLIST`: 5 to 8 items, each one thing the research asks for, with `src` naming the field
+     (description, camera, lighting, vfx, animation, assets, style, palette). Use `tags` + `min` (+ `where`) for
+     things that must be visible, `cam` for lens / height / pitch / dof, `visual=True` for looks (light, palette, mood).
+   - `VISUAL = {index: "pass|partial|fail: short reason"}` for every visual item, filled in after you look at the render.
+   - `build(k)`: render_setup, world, lights, set, heroes, VFX, camera, post. Tag every element the checklist names.
+4. `python3 build.py ID --preview` (half size, 8 samples; waits for a free render slot). Read the PNG at
+   `/mnt/project-files/concept-rebuild/renders/preview/ID.png` and the JSON next to it: checklist auto results,
+   `vs_target_cell` / `vs_reel` closeness (0-100; unrelated images score ~15-45), `old_vs_reel` (the old frame's score).
+5. Fix what fails, re-run (max ~3 previews). Aim: all auto checks pass, visuals honest, and `vs_target_cell` above the
+   old frame's `old_vs_reel` where the reel and concept agree. Do not chase the number at the cost of the research text:
+   the concept text wins over the reel when they disagree (say so in VISUAL).
+6. Leave the spec in place. The lead runs final renders (full size, 20 samples).
+
+## Kit cheat sheet (kit.py; `k` in build)
+- Setup: `k.render_setup(samples=20, style="3d"|"anime"|"painterly"|"photoreal", exposure=0)`;
+  `k.post(mist=(start, depth, rgb, amount), bloom=0.6, posterize=10, kuwahara=6, ink=1.0, vignette=0.3,
+  tint=(r,g,b,amount), saturation=1.1, contrast=10)`. Anime = style "anime" + post(posterize=8-12, ink=0.8-1).
+  Painterly = post(kuwahara=4-8). Freestyle is NOT available (needs a GPU).
+- World/light: `k.world_sky(zenith, horizon, ground, strength, sun_dir, sun_color, sun_glow, glow_size, stars)`,
+  `k.sun(azimuth, elevation, color, strength)` (azimuth 180 = backlight toward a camera at -Y),
+  `k.light("AREA"|"POINT"|"SPOT", loc, color, energy, size, target, spot)`,
+  `k.volume_box(size, center, density, color)` (real god rays, slow), `k.cloud_blobs(...)`, `k.dust_kick(...)`.
+- Set: `k.ground(...)`, `k.pillar`, `k.arch`, `k.hall(...)` (pillared hall along +Y), `k.guardian_statue`,
+  `k.spire`, `k.stepwell`, `k.city_blocks`, `k.tree(...)` (banyan with roots=40), `k.fern_card`, `k.grass`,
+  `k.mountains`, `k.box/cyl/sphere/torus/disc/plane/ribbon/join`.
+- Kit assets: `k.kit("krk_rank_chariot", loc, face)` and the other SM_krk_* names in
+  /mnt/project-files/kurukshetra/hero/blend (chariots, horse teams, elephants, soldiers, cavalry, tents, banners,
+  gada, conch, great_bow, arrow_cluster). `k.instance(root, loc, face)` for cheap copies,
+  `k.soldier_line(x0, x1, y, n, kind, m=k.silhouette_mat())` for crowds.
+  Full dressed chariot (Shalya driving, Karna with Vijaya, rigged team): `import karna_chariot; karna_chariot.build(...)`,
+  then `horse_gaits.pose(rig, "gallop", t)`.
+- Heroes: `k.hero("arjuna"|"karna"|"krishna", loc, face_deg, pose, scale, silhouette=mat)`; poses: stand,
+  bow_full_draw, arms_raised, braced, kneel, mudra, sword_draw, levitate (add your own with anim_lib/moves calls).
+  Heroes face -Y. Each hero ~3 GB RAM: at most 3 per scene, use kit soldiers or silhouettes for crowds.
+- Props/VFX: `k.wheel`, `k.sword`, `k.arrow`, `k.bow`, `k.halo(center, r, color, face_to=cam_loc, rays=12)`,
+  `k.shock_rings`, `k.motes`, `k.light_rays` (cheap fake shafts), `k.smear` (anime blade arc).
+- Materials: `k.mat`, `k.mat_noise`, `k.emission`, `k.glow_falloff`, `k.silhouette_mat`, `k.set_mat`.
+- Camera: `k.camera(loc, look_at, lens, roll, dof_target, fstop, shift)`. Tag with `k.tag(obj, "name")`.
+
+## Final message to the lead (short)
+Per target: id, auto pass x/y, vs_target_cell (and old_vs_reel), one line on what still differs. Then kit bugs.

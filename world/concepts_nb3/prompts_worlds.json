@@ -1,31 +1,83 @@
 {
-  "style": "Concept painting for an Indian epic animated series, the Mahabharata. Classical oil-painting finish with visible brushwork on a painted 3D world: broad soft value shapes, crisp silhouettes, soft interiors. Warm low-sun key light (#FFC27A) against cool blue shadow and fill (#3E5A86); shadows lean blue, not brown. Saturated but controlled colour: white and cream marble (#EFE6D2), polished gold leaf (#D9A532), deep green malachite (#2E6B3F), saffron (#E8871E). Layered depth: a framed foreground, a detailed mid ground, far layers fading into pastel haze. Wide cinematic lens, 2.39:1 composition inside a 16:9 frame.",
-  "rules": "Original design. No text, letters, logos, watermarks or signatures. No real people or actor likeness. No gore. No Western fantasy castles, no Mughal minarets, no glass, no electric lights, no concrete. No flat cartoon, no cel shading, no vector look, no plastic 3D look.",
+  "style": "Finished studio concept art for a major animated epic series, matte-painting quality. Painted as a single edge-to-edge image: no border, no frame, no vignette, no paper edge, no white margin. Composition built like a film frame: one clear focal point placed on a third, a strong foreground silhouette, a mid ground with clear value steps, and far layers dissolving into atmospheric haze with depth. Virtual 35mm anamorphic lens, shallow atmospheric perspective, soft god rays through dust and mist. Light: a low warm key (#FFC27A) from one side with rim light on edges, cool blue shadow fill (#3E5A86), shadows lean blue, never flat. Painterly finish: visible but controlled brushwork, layered glazes on surfaces, crisp silhouettes, soft interiors. Colour: warm earth and deep greens, cream marble (#EFE6D2), gold leaf (#D9A532) catching the highlights only, saffron (#E8871E) accents. Ancient India, 16:9.",
+  "rules": "Original design. No text, letters, logos, watermarks, signatures or captions. No real people or actor likeness. No gore. No border, frame, vignette or margin. No Western fantasy castles, no Mughal minarets, no glass, no electric lights, no concrete. No flat cartoon, no cel shading, no vector look, no plastic 3D look, no HDR glow, no lens flare, no oversaturated neon.",
   "worlds": {
     "VYC": {
-      "refs": ["world/hermitage/checks/S01_hermitage_dawn.png"],
+      "refs": [
+        "world/hermitage/checks/S01_hermitage_dawn.png"
+      ],
       "prompts": [
-        {"code": "W1", "text": "Keep the layout and camera of the attached render. A Vedic forest hermitage on a misty riverbank at dawn: an ancient banyan with buttress and hanging aerial roots over a stepped earthen fire altar with curling smoke, an open-doorway thatched hut of kusa grass, two spotted deer grazing, two grass mats facing each other across the altar with palm-leaf manuscript bundles beside them, the wide river fading into mist, far hills in blue haze. Keep the sky above the altar clear and luminous. No figures."},
-        {"code": "W2", "text": "Top-down painted production map of the same hermitage, following the attached render. Number each zone with a small clean numeral inside a white circle and a short label: 1 Fire altar, 2 Vyasa's mat, 3 Ganesha's mat, 4 Banyan, 5 Kusa hut, 6 Deer meadow, 7 River bank, 8 Path to the forest. Painted, not a diagram."},
-        {"code": "W3", "text": "Eye level at the edge of the clearing looking past the banyan roots toward the altar: dew on the grass, smoke curling in the first sunbeams, the hut on the left, river mist behind, a soft golden glow arriving from the right edge of frame. No figures."},
-        {"code": "W4", "text": "Close view of the writing place: a kusa-grass mat, palm-leaf manuscript strips with fine incised lines (no readable letters), curled birch-bark sheets, a cast bronze stylus, a small brass oil lamp with a tapered flame, and a broken ivory tusk laid across fresh leaves. Morning light raking across the surfaces. No figures."},
-        {"code": "W5", "text": "The sky above the hermitage opening into a vision: a vast four-faced creator figure of soft gold light seated on a lotus of light above the banyan, rings of sacred geometry, stars in the dawn sky, the hermitage tiny below. No detailed face, an empty silhouette of light."},
-        {"code": "W6", "text": "Keep the composition and every object of the attached render exactly. Change only the light to night: full moon, oil lamps lit in every niche and in the fire altar, deep blue (#0E2347) shadows, warm lamp pools (#F2A23A). No figures."},
-        {"code": "W7", "text": "A production kit sheet for 3D modellers on a plain warm-grey background (#B9B4AA). Show each piece whole in a neat grid, three-quarter view from slightly above, same light from the upper left, a small human silhouette 1.8 m tall beside each piece for scale. Pieces: sacred banyan, banyan root cluster, homa kunda fire altar, kusa hut, kusa mat, palm-leaf manuscript bundle, birch-bark sheet, bronze stylus, brass diya, broken tusk, river-bank stone set, water pot set. Small numbered labels only."},
-        {"code": "W8", "text": "The far painted background only, for use as a matte plate behind a 3D set: the misty river, far hills in blue haze and the pale dawn sky, with no foreground trees, huts or altar. Soft painted brushwork, no figures."}
+        {
+          "code": "W1",
+          "text": "Use the attached render only for the layout: the banyan on the left, the altar in the centre, the hut to the left of the banyan, the river on the right. Repaint it as a finished film-frame painting with deep foreground framing from the banyan roots, a clear focal point of the altar smoke lit by the rising sun, and the far hills dissolving into dawn haze. No figures. Edge to edge."
+        },
+        {
+          "code": "W2",
+          "text": "Top-down painted production map of the same hermitage, following the attached render. Number each zone with a small clean numeral inside a white circle and a short label: 1 Fire altar, 2 Vyasa's mat, 3 Ganesha's mat, 4 Banyan, 5 Kusa hut, 6 Deer meadow, 7 River bank, 8 Path to the forest. Painted, not a diagram."
+        },
+        {
+          "code": "W3",
+          "text": "Eye level at the edge of the clearing looking past the banyan roots toward the altar: dew on the grass, smoke curling in the first sunbeams, the hut on the left, river mist behind, a soft golden glow arriving from the right edge of frame. No figures."
+        },
+        {
+          "code": "W4",
+          "text": "Close view of the writing place: a kusa-grass mat, palm-leaf manuscript strips with fine incised lines (no readable letters), curled birch-bark sheets, a cast bronze stylus, a small brass oil lamp with a tapered flame, and a broken ivory tusk laid across fresh leaves. Morning light raking across the surfaces. No figures."
+        },
+        {
+          "code": "W5",
+          "text": "The sky above the hermitage opening into a vision: a vast four-faced creator figure of soft gold light seated on a lotus of light above the banyan, rings of sacred geometry, stars in the dawn sky, the hermitage tiny below. No detailed face, an empty silhouette of light."
+        },
+        {
+          "code": "W6",
+          "text": "Keep the composition and every object of the attached render exactly. Change only the light to night: full moon, oil lamps lit in every niche and in the fire altar, deep blue (#0E2347) shadows, warm lamp pools (#F2A23A). No figures."
+        },
+        {
+          "code": "W7",
+          "text": "A production kit sheet for 3D modellers on a plain warm-grey background (#B9B4AA). Show each piece whole in a neat grid, three-quarter view from slightly above, same light from the upper left, a small human silhouette 1.8 m tall beside each piece for scale. Pieces: sacred banyan, banyan root cluster, homa kunda fire altar, kusa hut, kusa mat, palm-leaf manuscript bundle, birch-bark sheet, bronze stylus, brass diya, broken tusk, river-bank stone set, water pot set. Small numbered labels only."
+        },
+        {
+          "code": "W8",
+          "text": "The far painted background only, for use as a matte plate behind a 3D set: the misty river, far hills in blue haze and the pale dawn sky, with no foreground trees, huts or altar. Soft painted brushwork, no figures."
+        }
       ]
     },
     "KNV": {
-      "refs": [],
+      "refs": [
+        "studio/refs/concept/concept_47.jpeg"
+      ],
       "prompts": [
-        {"code": "W1", "text": "A peaceful forest hermitage on the bank of the clear Malini river in spring. Thatched huts on low clay plinths among flowering ashoka, kadamba and mango trees in blossom, deer grazing, peacocks on the roofs, a sacred fire altar smoking gently, morning sun through the canopy in long rays, petals in the air, far hills in blue haze. Different from a winter hermitage: lush spring green and pink blossom. No figures."},
-        {"code": "W2", "text": "Top-down painted production map of the hermitage as a painted map, not a diagram. Number each zone with a clean numeral inside a white circle and a short label: 1 Kanva's hut, 2 Shakuntala's hut and garden, 3 Fire altar, 4 River steps, 5 Deer meadow, 6 Hunting trail entrance, 7 Lotus pond, 8 Orchard."},
-        {"code": "W3", "text": "Eye level on the forest trail where a royal hunter would enter: tall trees, hanging vines, a small stream with stepping stones, the hermitage huts glimpsed ahead through flowering branches, a fawn looking back. No figures."},
-        {"code": "W4", "text": "Shakuntala's garden close: a bower of jasmine and madhavi creepers over a carved wooden swing, clay water pots, a young mango tree being watered, flower garlands drying on a line. No figures."},
-        {"code": "W5", "text": "Inside Kanva's hut: earthen floor, palm-leaf manuscripts on a low shelf, kusha-grass mats, a small fire altar, a water pot, light through the woven bamboo walls. No figures."},
-        {"code": "W6", "text": "Same composition as the spring hermitage wide. Change only the light to late evening: long orange sunset light through the trees, cool blue shadows, cranes flying over the river. No figures."},
-        {"code": "W7", "text": "A production kit sheet for 3D modellers on a plain warm-grey background (#B9B4AA). Show each piece whole in a neat grid, three-quarter view from slightly above, same light from the upper left, a small human silhouette 1.8 m tall beside each piece for scale. Pieces: thatched hut, clay plinth, fire altar, wooden swing and bower, kusha-grass mat, clay water pot set, kadamba tree, ashoka tree, mango tree in blossom, bamboo fence. Small numbered labels only."},
-        {"code": "W8", "text": "The far painted background only, for use as a matte plate behind a 3D set: the river, far hills in blue haze and the pale spring sky, with no foreground trees, huts or altar. Soft painted brushwork, no figures."}
+        {
+          "code": "W1",
+          "text": "A spring forest hermitage on the bank of the clear Malini river at sunrise, edge to edge. Foreground: flowering ashoka branches framing the scene. Mid ground: thatched huts on low clay plinths, a sacred fire altar with a thin ribbon of smoke, deer grazing, mango and kadamba trees in pink and white blossom. Far ground: the river catching the first gold light, blue hills in haze. Morning sun through the canopy in long shafts, petals drifting. No figures."
+        },
+        {
+          "code": "W2",
+          "text": "Top-down painted production map of the hermitage as a painted map, not a diagram. Number each zone with a clean numeral inside a white circle and a short label: 1 Kanva's hut, 2 Shakuntala's hut and garden, 3 Fire altar, 4 River steps, 5 Deer meadow, 6 Hunting trail entrance, 7 Lotus pond, 8 Orchard."
+        },
+        {
+          "code": "W3",
+          "text": "Eye level on the forest trail where a royal hunter would enter: tall trees, hanging vines, a small stream with stepping stones, the hermitage huts glimpsed ahead through flowering branches, a fawn looking back. No figures."
+        },
+        {
+          "code": "W4",
+          "text": "Shakuntala's garden close: a bower of jasmine and madhavi creepers over a carved wooden swing, clay water pots, a young mango tree being watered, flower garlands drying on a line. No figures."
+        },
+        {
+          "code": "W5",
+          "text": "Inside Kanva's hut: earthen floor, palm-leaf manuscripts on a low shelf, kusha-grass mats, a small fire altar, a water pot, light through the woven bamboo walls. No figures."
+        },
+        {
+          "code": "W6",
+          "text": "Same composition as the spring hermitage wide. Change only the light to late evening: long orange sunset light through the trees, cool blue shadows, cranes flying over the river. No figures."
+        },
+        {
+          "code": "W7",
+          "text": "A production kit sheet for 3D modellers on a plain warm-grey background (#B9B4AA). Show each piece whole in a neat grid, three-quarter view from slightly above, same light from the upper left, a small human silhouette 1.8 m tall beside each piece for scale. Pieces: thatched hut, clay plinth, fire altar, wooden swing and bower, kusha-grass mat, clay water pot set, kadamba tree, ashoka tree, mango tree in blossom, bamboo fence. Small numbered labels only."
+        },
+        {
+          "code": "W8",
+          "text": "The far painted background only, for use as a matte plate behind a 3D set: the river, far hills in blue haze and the pale spring sky, with no foreground trees, huts or altar. Soft painted brushwork, no figures."
+        }
       ]
     }
   }

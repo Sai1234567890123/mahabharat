@@ -107,7 +107,8 @@ if (Test-Path $DoneTxt) {
     $nf = @{}
     foreach ($l in Get-Content $DoneTxt) {
         $p = $l -split "`t"
-        if ($p.Count -ge 3 -and $p[2] -eq $DoneTag) { $done[$p[0]] = $true }
+        # 'skipped-manual' sets a listing aside (e.g. an import that keeps hanging); delete that line to retry it
+        if ($p.Count -ge 3 -and ($p[2] -eq $DoneTag -or $p[2] -eq 'skipped-manual')) { $done[$p[0]] = $true }
         # v2.5: a listing Fab answered "Not found" for twice can't be installed; skip it for good
         if ($p.Count -ge 4 -and $p[2] -eq 'install-failed' -and $p[3] -match 'Not found') { $nf[$p[0]] = 1 + [int]$nf[$p[0]] }
     }

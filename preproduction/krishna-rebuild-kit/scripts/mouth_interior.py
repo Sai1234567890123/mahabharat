@@ -47,6 +47,7 @@ def make(name, kind, loc, scale, color, drop, roll=0.0):
     ob.shape_key_add(name="Basis", from_mix=False)
     key = ob.shape_key_add(name="open", from_mix=False)
     import numpy as np
+    n = len(m.vertices)
     co = np.empty(n * 3, dtype=np.float32)
     m.vertices.foreach_get("co", co)
     co = co.reshape(n, 3)

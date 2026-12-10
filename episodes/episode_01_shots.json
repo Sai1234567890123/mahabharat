@@ -1,0 +1,46 @@
+{
+  "series": "Mahabharat: The Eternal War",
+  "episode": "01",
+  "title": "The Conch of Kurukshetra",
+  "stage": "Preproduction / 3D Shot Breakdown",
+  "characters": [
+    {
+      "id": "krishna",
+      "name": "Shri Krishna",
+      "model_ref": "preproduction/krishna-rebuild-kit/work/krishna_argon_perfect_master.glb",
+      "costume": "Pitambari silk, golden Mukut, Mayura-Pankha, pearl necklace",
+      "complexion_hex": "#9E6B4B"
+    },
+    {
+      "id": "arjuna",
+      "name": "Arjuna",
+      "costume": "Segmented brass armor, white silk dhoti, Gandiva bow",
+      "complexion_hex": "#A07048"
+    }
+  ],
+  "shots": [
+    {
+      "shot_id": "ep01_shot_01",
+      "duration_sec": 4.5,
+      "environment": "Kurukshetra battlefield, dusty golden twilight, dust devils, silhouetted chariots",
+      "characters_present": ["krishna", "arjuna"],
+      "camera": {
+        "type": "Low-angle tracking dolly",
+        "lens_mm": 50,
+        "movement": "Slow upward push from chariot wheel to Krishna holding the golden reins"
+      },
+      "lighting": "Backlit dramatic golden hour sunset, rim light on crown and armor, soft fill",
+      "dialogue": {
+        "character": "krishna",
+        "language": "Hindi",
+        "audio_cue": "Dharmakshetre Kurukshetre...",
+        "expression_key": "KRISHNA_expr_smile_serene"
+      },
+      "3d_assets_required": [
+        "chariot_nandighosha.glb",
+        "krishna_master.glb",
+        "four_white_horses.glb"
+      ]
+    }
+  ]
+}

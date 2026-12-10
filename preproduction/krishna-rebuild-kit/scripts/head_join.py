@@ -109,7 +109,9 @@ scale *= float(os.environ.get("HEAD_SCALE_MULT", "1.0"))
 print("SCALE head by %.4f" % scale, flush=True)
 head.scale = (scale, scale, scale)
 bpy.ops.object.transform_apply(location=False, rotation=False, scale=True)
-head.location = Vector((b_cx - h_cx * scale, b_cy - h_cy * scale, b_neck - h_neck * scale))
+dz_shift = float(os.environ.get("HEAD_Z_SHIFT", "0.0"))
+dy_shift = float(os.environ.get("HEAD_Y_SHIFT", "0.0"))
+head.location = Vector((b_cx - h_cx * scale, b_cy - h_cy * scale + dy_shift, b_neck - h_neck * scale + dz_shift))
 bpy.ops.object.transform_apply(location=True, rotation=False, scale=False)
 
 
@@ -184,8 +186,8 @@ def clip_below_cut(obj, z_cut, chin_z, hw_top, hw_bottom, hair_drop):
 
 centre_x_for_clip = b_cx
 Kh = float(os.environ.get("HEAD_SCALE_MULT", "1.0"))
-hw_top = float(os.environ.get("NECK_HALF_WIDTH", "0.075"))
-hw_bot = float(os.environ.get("NECK_HALF_WIDTH_BOTTOM", "0.058"))
+hw_top = float(os.environ.get("NECK_HALF_WIDTH", "0.088"))
+hw_bot = float(os.environ.get("NECK_HALF_WIDTH_BOTTOM", "0.082"))
 clip_below_cut(head, z_cut=b_neck - cut_below_chin - overlap, chin_z=b_neck - 0.005, hw_top=hw_top, hw_bottom=hw_bot, hair_drop=0.14 * Kh)
 body.name = "KRISHNA_body"
 print("BODY verts after cut:", len(body.data.vertices), " HEAD verts after cut:", len(head.data.vertices), flush=True)

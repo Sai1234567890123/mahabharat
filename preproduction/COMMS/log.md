@@ -67,3 +67,5 @@
 2026-10-10 23:02 | T-015 | antigravity | doing | picked up task to write metadata and upload checklist
 2026-10-10 23:02 | T-015 | antigravity | review | shorts_metadata_v01.md and upload_checklist.md written, see R-015
 2026-10-10 23:02 | T-014 | claude | done | mixed review file art/shorts/mahabharat_shorts_1080x1920_mixed_v01.mp4 (silent master + audio_v01.wav at -1 dB peak, 97.0 s); silent master unchanged; black-frame and freeze scan clean apart from the title and end fades
+2026-10-10 23:17 | T-014 | claude | done | cut 1:23-1:26 (83-86 s) from master: silent_cut_v02 (94.0 s) and mixed_cut_v02 (94.0 s, audio cut at the same points); originals kept
+2026-10-10 23:23 | T-014 | claude | review | dialogue and shloka draft v01 written (art/shorts/dialogue_draft_v01.md), awaiting Sai and a Hindi/Sanskrit reader

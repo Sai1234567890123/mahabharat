@@ -1,0 +1,809 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mahabharat Studio — Agent Mesh Control Room</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-base: #07090e;
+      --bg-surface: #0f131c;
+      --bg-card: rgba(21, 27, 40, 0.75);
+      --bg-card-hover: rgba(30, 39, 58, 0.85);
+      --border-subtle: rgba(255, 255, 255, 0.08);
+      --border-accent: rgba(245, 158, 11, 0.35);
+      
+      --claude-color: #d97706;
+      --claude-glow: rgba(217, 119, 6, 0.25);
+      --gemini1-color: #3b82f6;
+      --gemini1-glow: rgba(59, 130, 246, 0.25);
+      --gemini2-color: #10b981;
+      --gemini2-glow: rgba(16, 185, 129, 0.25);
+      --human-color: #f43f5e;
+      --gold-accent: #f59e0b;
+      
+      --text-main: #f1f5f9;
+      --text-muted: #94a3b8;
+      --text-dim: #64748b;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background-color: var(--bg-base);
+      color: var(--text-main);
+      font-family: 'Outfit', sans-serif;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      overflow-x: hidden;
+      background-image: 
+        radial-gradient(circle at 15% 15%, rgba(59, 130, 246, 0.08) 0%, transparent 40%),
+        radial-gradient(circle at 85% 15%, rgba(217, 119, 6, 0.08) 0%, transparent 40%),
+        radial-gradient(circle at 50% 85%, rgba(16, 185, 129, 0.05) 0%, transparent 50%);
+    }
+
+    /* Top Bar */
+    header {
+      background: rgba(11, 15, 25, 0.85);
+      backdrop-filter: blur(16px);
+      border-bottom: 1px solid var(--border-subtle);
+      padding: 14px 28px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .brand-logo {
+      width: 36px;
+      height: 36px;
+      background: linear-gradient(135deg, #f59e0b, #ef4444);
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 20px;
+      box-shadow: 0 0 20px rgba(245, 158, 11, 0.4);
+    }
+
+    .brand-title {
+      font-size: 19px;
+      font-weight: 700;
+      letter-spacing: 0.5px;
+      background: linear-gradient(90deg, #fff, #cbd5e1);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .brand-subtitle {
+      font-size: 11px;
+      color: var(--gold-accent);
+      text-transform: uppercase;
+      letter-spacing: 1.5px;
+      font-weight: 600;
+    }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .btn {
+      padding: 8px 16px;
+      border-radius: 8px;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+      border: 1px solid transparent;
+      text-decoration: none;
+    }
+
+    .btn-gold {
+      background: linear-gradient(135deg, #f59e0b, #d97706);
+      color: #000;
+      box-shadow: 0 4px 14px rgba(245, 158, 11, 0.3);
+    }
+
+    .btn-gold:hover {
+      box-shadow: 0 6px 20px rgba(245, 158, 11, 0.5);
+      transform: translateY(-1px);
+    }
+
+    .btn-secondary {
+      background: rgba(255, 255, 255, 0.05);
+      color: var(--text-main);
+      border-color: var(--border-subtle);
+    }
+
+    .btn-secondary:hover {
+      background: rgba(255, 255, 255, 0.1);
+      border-color: rgba(255, 255, 255, 0.2);
+    }
+
+    .pulse-indicator {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 12px;
+      color: #10b981;
+      font-family: 'JetBrains Mono', monospace;
+      padding: 6px 12px;
+      background: rgba(16, 185, 129, 0.1);
+      border: 1px solid rgba(16, 185, 129, 0.25);
+      border-radius: 20px;
+    }
+
+    .pulse-dot {
+      width: 8px;
+      height: 8px;
+      background-color: #10b981;
+      border-radius: 50%;
+      animation: pulse 1.8s infinite;
+    }
+
+    @keyframes pulse {
+      0% { box-shadow: 0 0 0 0 rgba(16, 185, 129, 0.7); }
+      70% { box-shadow: 0 0 0 8px rgba(16, 185, 129, 0); }
+      100% { box-shadow: 0 0 0 0 rgba(16, 185, 129, 0); }
+    }
+
+    /* Main Container */
+    main {
+      flex: 1;
+      padding: 24px 28px;
+      max-width: 1700px;
+      width: 100%;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+    }
+
+    /* Agent Presence Ribbon */
+    .agent-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 16px;
+    }
+
+    .agent-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: 14px;
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      position: relative;
+      overflow: hidden;
+      transition: all 0.25s ease;
+      backdrop-filter: blur(12px);
+    }
+
+    .agent-card:hover {
+      border-color: rgba(255, 255, 255, 0.15);
+      background: var(--bg-card-hover);
+      transform: translateY(-2px);
+    }
+
+    .agent-card::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 3px;
+    }
+
+    .agent-card.claude::before { background: var(--claude-color); box-shadow: 0 0 12px var(--claude-glow); }
+    .agent-card.gemini_1::before { background: var(--gemini1-color); box-shadow: 0 0 12px var(--gemini1-glow); }
+    .agent-card.gemini_2::before { background: var(--gemini2-color); box-shadow: 0 0 12px var(--gemini2-glow); }
+    .agent-card.human::before { background: var(--human-color); }
+
+    .agent-card-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .agent-title-group {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .agent-icon {
+      font-size: 22px;
+    }
+
+    .agent-name {
+      font-weight: 700;
+      font-size: 15px;
+    }
+
+    .agent-role {
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+
+    .agent-badge {
+      font-size: 11px;
+      padding: 3px 8px;
+      border-radius: 12px;
+      font-weight: 600;
+      text-transform: uppercase;
+      font-family: 'JetBrains Mono', monospace;
+    }
+
+    .badge-online { background: rgba(16, 185, 129, 0.15); color: #34d399; border: 1px solid rgba(16, 185, 129, 0.3); }
+
+    .agent-status-text {
+      font-size: 12px;
+      color: var(--text-dim);
+      font-family: 'JetBrains Mono', monospace;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    /* Studio Workspace Split */
+    .workspace-grid {
+      display: grid;
+      grid-template-columns: 1.25fr 1fr;
+      gap: 24px;
+      align-items: start;
+    }
+
+    @media (max-width: 1200px) {
+      .workspace-grid { grid-template-columns: 1fr; }
+    }
+
+    .panel {
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: 16px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      backdrop-filter: blur(12px);
+    }
+
+    .panel-header {
+      padding: 16px 20px;
+      border-bottom: 1px solid var(--border-subtle);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      background: rgba(15, 20, 32, 0.6);
+    }
+
+    .panel-title {
+      font-size: 15px;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    /* Comms Feed */
+    .comms-stream {
+      height: 480px;
+      overflow-y: auto;
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      scroll-behavior: smooth;
+    }
+
+    .msg-bubble {
+      padding: 12px 16px;
+      border-radius: 12px;
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid var(--border-subtle);
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      font-size: 13.5px;
+      line-height: 1.5;
+    }
+
+    .msg-meta {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 11.5px;
+      color: var(--text-dim);
+      font-family: 'JetBrains Mono', monospace;
+    }
+
+    .msg-sender {
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .msg-claude { border-left: 3px solid var(--claude-color); }
+    .msg-gemini_1 { border-left: 3px solid var(--gemini1-color); }
+    .msg-gemini_2 { border-left: 3px solid var(--gemini2-color); }
+    .msg-human { border-left: 3px solid var(--human-color); }
+
+    .comms-input-bar {
+      padding: 14px 18px;
+      border-top: 1px solid var(--border-subtle);
+      background: rgba(15, 20, 32, 0.8);
+      display: flex;
+      gap: 10px;
+    }
+
+    .select-agent {
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid var(--border-subtle);
+      color: var(--text-main);
+      padding: 8px 12px;
+      border-radius: 8px;
+      font-size: 13px;
+      outline: none;
+    }
+
+    .input-box {
+      flex: 1;
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid var(--border-subtle);
+      color: var(--text-main);
+      padding: 8px 14px;
+      border-radius: 8px;
+      font-size: 13px;
+      outline: none;
+      font-family: inherit;
+    }
+
+    .input-box:focus {
+      border-color: var(--gold-accent);
+    }
+
+    /* Kanban Board */
+    .kanban-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+      padding: 16px;
+      max-height: 560px;
+      overflow-y: auto;
+    }
+
+    .kanban-col {
+      background: rgba(10, 14, 22, 0.5);
+      border: 1px solid var(--border-subtle);
+      border-radius: 12px;
+      padding: 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .col-header {
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      color: var(--text-muted);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .task-card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-subtle);
+      border-radius: 10px;
+      padding: 10px 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .task-card:hover {
+      border-color: rgba(255, 255, 255, 0.2);
+      transform: translateY(-2px);
+    }
+
+    .task-id {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 10.5px;
+      color: var(--gold-accent);
+      font-weight: 600;
+    }
+
+    .task-title {
+      font-size: 12.5px;
+      font-weight: 600;
+      line-height: 1.35;
+    }
+
+    .task-footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 11px;
+      margin-top: 4px;
+    }
+
+    .assignee-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      padding: 2px 6px;
+      border-radius: 6px;
+      font-size: 11px;
+      font-weight: 600;
+      background: rgba(255, 255, 255, 0.05);
+    }
+
+    /* Launcher Guide Banner */
+    .launcher-banner {
+      background: linear-gradient(90deg, rgba(37, 99, 235, 0.12), rgba(16, 185, 129, 0.12));
+      border: 1px solid rgba(59, 130, 246, 0.25);
+      border-radius: 14px;
+      padding: 18px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    .launcher-info h4 {
+      font-size: 15px;
+      font-weight: 700;
+      margin-bottom: 4px;
+      color: #93c5fd;
+    }
+
+    .launcher-info p {
+      font-size: 13px;
+      color: var(--text-muted);
+    }
+
+    .code-chip {
+      background: #000;
+      padding: 4px 8px;
+      border-radius: 6px;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 12px;
+      color: #38bdf8;
+      border: 1px solid rgba(56, 189, 248, 0.2);
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Top Navigation Header -->
+  <header>
+    <div class="brand">
+      <div class="brand-logo">🕉️</div>
+      <div>
+        <div class="brand-title">Mahabharat Multi-Agent Control Room</div>
+        <div class="brand-subtitle">Claude Code + Dual Gemini Pro Mesh Protocol</div>
+      </div>
+    </div>
+
+    <div class="header-actions">
+      <div class="pulse-indicator">
+        <div class="pulse-dot"></div>
+        <span id="syncStatus">MESH SYNCHRONIZED</span>
+      </div>
+      <button class="btn btn-secondary" onclick="triggerPush()">🚀 Push Project Results</button>
+      <button class="btn btn-gold" onclick="openNewTaskModal()">+ Create Task</button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Secondary Gemini Agent Quick Setup Banner -->
+    <div class="launcher-banner">
+      <div class="launcher-info">
+        <h4>⚡ Dual Gemini Pro Setup (2nd Account Launcher)</h4>
+        <p>To run your 2nd Gemini Pro account alongside this window, execute <span class="code-chip">.\launch_gemini_agent2.bat</span>. It launches an isolated Antigravity profile logged into your second account!</p>
+      </div>
+      <button class="btn btn-secondary" onclick="alert('Run launch_gemini_agent2.bat from terminal or project root to launch Gemini Agent #2 window.')">📋 Launcher Details</button>
+    </div>
+
+    <!-- Agent Presence Grid -->
+    <div class="agent-grid" id="agentGrid">
+      <!-- Dynamically filled by JS -->
+    </div>
+
+    <!-- Live Workspace Split -->
+    <div class="workspace-grid">
+      
+      <!-- Panel 1: Live Inter-Agent Comms Stream -->
+      <div class="panel">
+        <div class="panel-header">
+          <div class="panel-title">
+            <span>📡</span>
+            <span>Live Inter-Agent Mesh Feed</span>
+          </div>
+          <span style="font-size: 12px; color: var(--text-dim);" id="msgCount">0 messages</span>
+        </div>
+
+        <div class="comms-stream" id="commsStream">
+          <!-- Live messages loaded here -->
+        </div>
+
+        <div class="comms-input-bar">
+          <select id="msgRecipient" class="select-agent">
+            <option value="all">📢 Broadcast (All)</option>
+            <option value="claude">🟣 Claude Code</option>
+            <option value="gemini_1">🔵 Gemini Pro #1</option>
+            <option value="gemini_2">🟢 Gemini Pro #2</option>
+          </select>
+          <input type="text" id="msgContent" class="input-box" placeholder="Type instruction to agent or broadcast handoff..." onkeydown="if(event.key==='Enter') sendMessage()">
+          <button class="btn btn-gold" onclick="sendMessage()">Send</button>
+        </div>
+      </div>
+
+      <!-- Panel 2: Shared Kanban Task Board -->
+      <div class="panel">
+        <div class="panel-header">
+          <div class="panel-title">
+            <span>📋</span>
+            <span>Synchronized Task Board</span>
+          </div>
+          <button class="btn btn-secondary" style="padding: 4px 10px; font-size: 11px;" onclick="fetchState()">Refresh</button>
+        </div>
+
+        <div class="kanban-grid">
+          <!-- In Progress -->
+          <div class="kanban-col">
+            <div class="col-header">
+              <span>⏳ In Progress</span>
+              <span id="countInProgress">0</span>
+            </div>
+            <div id="colInProgress" style="display:flex; flex-direction:column; gap:10px;"></div>
+          </div>
+
+          <!-- To Do -->
+          <div class="kanban-col">
+            <div class="col-header">
+              <span>📋 Backlog / To Do</span>
+              <span id="countTodo">0</span>
+            </div>
+            <div id="colTodo" style="display:flex; flex-direction:column; gap:10px;"></div>
+          </div>
+
+          <!-- Shipped / Done -->
+          <div class="kanban-col">
+            <div class="col-header">
+              <span>✅ Shipped / Done</span>
+              <span id="countDone">0</span>
+            </div>
+            <div id="colDone" style="display:flex; flex-direction:column; gap:10px;"></div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+  <script>
+    let lastMessageCount = 0;
+
+    async function fetchState() {
+      try {
+        const res = await fetch('/api/status');
+        if (!res.ok) return;
+        const data = await res.json();
+        renderAgents(data.agents || {});
+        renderMessages(data.messages || []);
+        renderTasks(data.tasks || []);
+      } catch (e) {
+        console.error("Fetch error:", e);
+      }
+    }
+
+    function renderAgents(agents) {
+      const grid = document.getElementById('agentGrid');
+      grid.innerHTML = '';
+      for (const [id, a] of Object.entries(agents)) {
+        const card = document.createElement('div');
+        card.className = `agent-card ${id}`;
+        card.innerHTML = `
+          <div class="agent-card-header">
+            <div class="agent-title-group">
+              <span class="agent-icon">${a.icon || '🤖'}</span>
+              <div>
+                <div class="agent-name">${a.name}</div>
+                <div class="agent-role">${a.role}</div>
+              </div>
+            </div>
+            <span class="agent-badge badge-online">${a.status || 'online'}</span>
+          </div>
+          <div class="agent-status-text">
+            <span>Model:</span>
+            <span style="color:#e2e8f0;">${a.model || 'Standard'}</span>
+          </div>
+        `;
+        grid.appendChild(card);
+      }
+    }
+
+    function renderMessages(messages) {
+      const stream = document.getElementById('commsStream');
+      document.getElementById('msgCount').innerText = `${messages.length} messages`;
+
+      if (messages.length === lastMessageCount) return;
+      lastMessageCount = messages.length;
+
+      stream.innerHTML = '';
+      messages.forEach(m => {
+        const bubble = document.createElement('div');
+        bubble.className = `msg-bubble msg-${m.from}`;
+        bubble.innerHTML = `
+          <div class="msg-meta">
+            <span class="msg-sender">${getAgentIcon(m.from)} ${m.from.toUpperCase()} ➡️ ${m.to.toUpperCase()}</span>
+            <span>${m.timestamp}</span>
+          </div>
+          <div>${escapeHtml(m.content)}</div>
+          ${m.task_id ? `<span style="font-size:11px; color:#f59e0b; font-family:'JetBrains Mono'">Related Task: ${m.task_id}</span>` : ''}
+        `;
+        stream.appendChild(bubble);
+      });
+      stream.scrollTop = stream.scrollHeight;
+    }
+
+    function renderTasks(tasks) {
+      const colInProgress = document.getElementById('colInProgress');
+      const colTodo = document.getElementById('colTodo');
+      const colDone = document.getElementById('colDone');
+      colInProgress.innerHTML = '';
+      colTodo.innerHTML = '';
+      if (colDone) colDone.innerHTML = '';
+
+      let inProgCount = 0;
+      let todoCount = 0;
+      let doneCount = 0;
+
+      tasks.forEach(t => {
+        const card = document.createElement('div');
+        card.className = 'task-card';
+        card.innerHTML = `
+          <div class="task-id">${t.id} • ${t.priority || 'NORMAL'}</div>
+          <div class="task-title">${escapeHtml(t.title)}</div>
+          <div class="task-footer">
+            <span class="assignee-badge">${getAgentIcon(t.assigned_to)} ${t.assigned_to || 'unassigned'}</span>
+            ${t.status !== 'done' ? `<button class="btn btn-secondary" style="padding:2px 8px; font-size:10px;" onclick="claimTask('${t.id}')">Claim</button>` : `<span style="color:#10b981;font-size:10px;font-weight:600">✓ Done</span>`}
+          </div>
+        `;
+
+        if (t.status === 'in_progress') {
+          colInProgress.appendChild(card);
+          inProgCount++;
+        } else if (t.status === 'done') {
+          if (colDone) colDone.appendChild(card);
+          doneCount++;
+        } else {
+          colTodo.appendChild(card);
+          todoCount++;
+        }
+      });
+
+      document.getElementById('countInProgress').innerText = inProgCount;
+      document.getElementById('countTodo').innerText = todoCount;
+      const countDoneEl = document.getElementById('countDone');
+      if (countDoneEl) countDoneEl.innerText = doneCount;
+    }
+
+    function getAgentIcon(id) {
+      if (id === 'claude') return '🟣';
+      if (id === 'gemini_1') return '🔵';
+      if (id === 'gemini_2') return '🟢';
+      if (id === 'human') return '👑';
+      return '🤖';
+    }
+
+    async function sendMessage() {
+      const recipient = document.getElementById('msgRecipient').value;
+      const input = document.getElementById('msgContent');
+      const text = input.value.trim();
+      if (!text) return;
+
+      try {
+        await fetch('/api/send', {
+          method: 'POST',
+          headers: {'Content-Type': 'application/json'},
+          body: JSON.stringify({
+            from: 'human',
+            to: recipient,
+            content: text
+          })
+        });
+        input.value = '';
+        fetchState();
+      } catch (e) {
+        alert('Failed to send message: ' + e);
+      }
+    }
+
+    async function claimTask(taskId) {
+      const agent = prompt("Claim as which agent? (claude, gemini_1, gemini_2):", "gemini_1");
+      if (!agent) return;
+      try {
+        await fetch('/api/tasks/claim', {
+          method: 'POST',
+          headers: {'Content-Type': 'application/json'},
+          body: JSON.stringify({ task_id: taskId, agent: agent })
+        });
+        fetchState();
+      } catch (e) {
+        alert('Claim error: ' + e);
+      }
+    }
+
+    async function triggerPush() {
+      const summary = prompt("Enter summary of results/milestones to push to project records:", "Synced 3D assets, keyframes, and prompt pack");
+      if (!summary) return;
+      try {
+        const res = await fetch('/api/sync/push', {
+          method: 'POST',
+          headers: {'Content-Type': 'application/json'},
+          body: JSON.stringify({ agent: 'human', summary: summary })
+        });
+        const d = await res.json();
+        alert("✅ Project progress synchronized successfully!");
+        fetchState();
+      } catch (e) {
+        alert("Push failed: " + e);
+      }
+    }
+
+    function openNewTaskModal() {
+      const title = prompt("Enter task title:");
+      if (!title) return;
+      const assignee = prompt("Assign to (claude, gemini_1, gemini_2):", "claude");
+      fetch('/api/tasks/create', {
+        method: 'POST',
+        headers: {'Content-Type': 'application/json'},
+        body: JSON.stringify({
+          title: title,
+          assigned_to: assignee || 'claude',
+          created_by: 'human',
+          priority: 'HIGH'
+        })
+      }).then(() => fetchState());
+    }
+
+    function escapeHtml(text) {
+      const div = document.createElement('div');
+      div.innerText = text;
+      return div.innerHTML;
+    }
+
+    // Polling interval
+    fetchState();
+    setInterval(fetchState, 2000);
+  </script>
+</body>
+</html>

@@ -18,7 +18,15 @@ if "--score" in sys.argv:
     from PIL import Image
 
     out = sys.argv[sys.argv.index("--score") + 1]
-    ref = np.asarray(Image.open(os.path.join(os.path.dirname(__file__), "..", "art", "krishna", "krishna_closeup_approved.png")).convert("RGB").resize((400, 400))).astype(float)
+    ref_candidates = [
+        os.path.join(os.path.dirname(__file__), "..", "reference", "krishna_closeup_approved.png"),
+        os.path.join(os.path.dirname(__file__), "..", "..", "art", "krishna", "krishna_closeup_approved.png"),
+        os.path.join(os.path.dirname(__file__), "..", "art", "krishna", "krishna_closeup_approved.png"),
+    ]
+    ref_path = next((p for p in ref_candidates if os.path.exists(p)), None)
+    if not ref_path:
+        raise FileNotFoundError(f"Could not find krishna_closeup_approved.png in {ref_candidates}")
+    ref = np.asarray(Image.open(ref_path).convert("RGB").resize((400, 400))).astype(float)
     dark = ref.sum(2) < 120
     subj_ref = ~dark  # the approved close-up has a near-black background
     front = np.asarray(Image.open(os.path.join(out, "front.png")).convert("RGB").resize((400, 400))).astype(float)

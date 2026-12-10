@@ -3,6 +3,10 @@
     "rea": {
       "command": "npx",
       "args": ["-y", "rea-agents@6.4.0", "mcp"]
+    },
+    "agent_mesh": {
+      "command": "python",
+      "args": ["tools/agent_hub/agent_mcp.py"]
     }
   }
 }

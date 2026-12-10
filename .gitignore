@@ -14,3 +14,18 @@ __pycache__/
 .DS_Store
 Thumbs.db
 qa/
+
+# 3D Binaries & Work Directories (Strictly local)
+*.blend
+*.blend1
+*.glb
+*.gltf
+*.fbx
+*.obj
+preproduction/krishna-rebuild-kit/work/
+.agent_bus/temp/
+
+# Large Video Binaries (>20MB)
+*.mp4
+*.mov
+*.mkv

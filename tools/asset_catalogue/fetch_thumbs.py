@@ -17,7 +17,7 @@ Sources and how each thumbnail is found (public preview images only, nothing is 
                         read with byte ranges when it sits inside a zip. Fab pages are NOT scraped (Fab terms).
 Polite: one request at a time per host, 0.5 s apart (1 s for Freesound), robots-respecting user agent.
 """
-import csv, io, json, os, re, ssl, subprocess, sys, time, urllib.parse, urllib.request, zipfile, struct, zlib
+import csv, io, json, os, re, ssl, subprocess, sys, time, urllib.error, urllib.parse, urllib.request, zipfile, struct, zlib
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -127,8 +127,59 @@ def _gcloud(args, binary=False):
     return p.stdout if binary else p.stdout.decode("utf-8", "ignore")
 
 
+_TOK = [None, 0]
+
+
+def _token():
+    if time.time() - _TOK[1] > 1800:
+        p = subprocess.run(["gcloud", "auth", "print-access-token"], capture_output=True, shell=(os.name == "nt"))
+        _TOK[0] = p.stdout.decode().strip(); _TOK[1] = time.time()
+    return _TOK[0]
+
+
+def _gs_get(url, headers=None):
+    for attempt in range(4):
+        req = urllib.request.Request(url, headers={"Authorization": "Bearer " + _token(), **(headers or {})})
+        try:
+            with urllib.request.urlopen(req, timeout=60, context=_CTX) as r: return r.read()
+        except urllib.error.HTTPError as e:
+            if e.code == 401: _TOK[1] = 0
+            elif e.code < 500 and e.code != 429: raise
+            if attempt == 3: raise
+        except OSError:
+            if attempt == 3: raise
+        time.sleep(2 * (attempt + 1))
+
+
+def _obj_url(gs):
+    b, o = gs[5:].split("/", 1)
+    return f"https://storage.googleapis.com/{b}/{urllib.parse.quote(o)}"
+
+
 def _range(url, start, end):  # inclusive byte range of a bucket object
-    return _gcloud(["cat", "-r", f"{start}-{end}", url], binary=True)
+    return _gs_get(_obj_url(url), {"Range": f"bytes={start}-{end}"})
+
+
+def _cat(url): return _gs_get(_obj_url(url))
+
+
+_LIST = {}
+
+
+def _bucket_index():
+    """one paged listing of the whole megascans prefix: listing_id -> [(size, gs_url)]."""
+    if _LIST: return _LIST
+    b, pre = BUCKET[5:].split("/", 1); tok = ""
+    while True:
+        q = f"https://storage.googleapis.com/storage/v1/b/{b}/o?prefix={urllib.parse.quote(pre + '/')}&fields=nextPageToken,items(name,size)&maxResults=1000"
+        j = json.loads(_gs_get(q + (f"&pageToken={urllib.parse.quote(tok)}" if tok else "")))
+        for it in j.get("items", []):
+            parts = it["name"][len(pre) + 1:].split("/")
+            if len(parts) > 2: _LIST.setdefault(parts[1], []).append((int(it["size"]), f"gs://{b}/{it['name']}"))
+        tok = j.get("nextPageToken")
+        if not tok: break
+    print("bucket index:", len(_LIST), "listings", flush=True)
+    return _LIST
 
 
 def _zip_member(url, size, want):
@@ -173,33 +224,37 @@ def _swatch(hexcol, label):
     out = io.BytesIO(); im.save(out, "JPEG", quality=90); return out.getvalue()
 
 
+def _avg(j):
+    """the scan's average colour; the top-level value is #000000 on many scans, the basecolor map's is not."""
+    c = j.get("averageColor") or "#000000"
+    if c.lower() in ("#000000", "#ffffff"):
+        c = next((m.get("averageColor") for m in j.get("maps", []) if m.get("type") in ("albedo", "basecolor")
+                  and m.get("averageColor")), c)
+    return c if c.lower() != "#000000" else "#777777"
+
+
 SWATCH = set()  # ids whose image is only a colour swatch (no thumbnail stored for them)
 
 
 def ms(r):
     """Megascans: the colour-texture thumbnail UE saved in our bucket copy (uasset/), read with a byte range.
     Surfaces and decals carry none, so they get a swatch of the scan's average colour from its json."""
-    base = f"{BUCKET}/{r['type']}/{r['listing_id']}/"
-    try: listing = _gcloud(["ls", "-l", "-r", base])
-    except RuntimeError: return None  # not installed yet
-    objs = []
-    for line in listing.splitlines():
-        m = re.match(r"\s*(\d+)\s+\S+\s+(gs://\S+)$", line)
-        if m: objs.append((int(m.group(1)), m.group(2)))
+    objs = _bucket_index().get(r["listing_id"], [])
+    if not objs: return None  # not installed yet
     tex = sorted((u for sz, u in objs if re.search(r"/T_[^/]*_B\.uasset$", u)), key=len)
     for u in tex[:2]:
         d = _ue_thumb(_range(u, 0, 99999))
         if d: return d
     for sz, u in objs:
         if re.search(r"/raw/.*/[^/_]+\.json$", u) and sz < 200000:
-            j = json.loads(_gcloud(["cat", u], binary=True)); SWATCH.add(r["listing_id"])
-            return _swatch(j.get("averageColor", "#777777"), r.get("title", ""))
+            j = json.loads(_cat(u)); SWATCH.add(r["listing_id"])
+            return _swatch(_avg(j), r.get("title", ""))
     for sz, u in objs:
         if u.lower().endswith(".zip"):
             d = _zip_member(u, sz, lambda n: n.endswith(".json") and "/" not in n)
             if d:
                 SWATCH.add(r["listing_id"])
-                return _swatch(json.loads(d).get("averageColor", "#777777"), r.get("title", ""))
+                return _swatch(_avg(json.loads(d)), r.get("title", ""))
     return None
 
 
@@ -219,6 +274,30 @@ def main():
     for code, (fn, key, finder) in SOURCES.items():
         if only and code not in only: continue
         done = ok = miss = 0
+        if code in ("MS", "MP"):  # bucket reads: no host to be polite to, run 8 at a time
+            from concurrent.futures import ThreadPoolExecutor
+            todo = [r for r in rows(fn) if not (out / code / f"{r[key]}.jpg").exists() and not (out / code / f"{r[key]}.miss").exists()]
+            if limit: todo = todo[:limit]
+            _bucket_index()
+
+            def one(r):
+                dest = out / code / f"{r[key]}.jpg"
+                try:
+                    data = finder(r)
+                    if not data: raise RuntimeError("not in bucket" if not _LIST.get(r[key]) else "no thumbnail or json found")
+                    save_thumb(data, dest)
+                    if r[key] in SWATCH: (out / code / f"{r[key]}.swatch").write_text("", encoding="utf-8")
+                    return True
+                except Exception as e:
+                    (out / code).mkdir(parents=True, exist_ok=True)
+                    (out / code / f"{r[key]}.miss").write_text(str(e)[:300], encoding="utf-8")
+                    log.write(f"{code}\t{r[key]}\t{str(e)[:200]}\n"); log.flush(); return False
+            with ThreadPoolExecutor(8) as ex:
+                for k, good in enumerate(ex.map(one, todo), 1):
+                    ok += good; miss += not good
+                    if k % 50 == 0: print(code, k, "tried", ok, "ok", miss, "missing", flush=True)
+            print(code, "finished:", ok, "new thumbs,", miss, "missing", flush=True)
+            continue
         for r in rows(fn):
             dest = out / code / f"{r[key]}.jpg"
             if dest.exists() or (out / code / f"{r[key]}.miss").exists(): continue

@@ -64,3 +64,10 @@ Never pass keys on a command line or commit them. If a key was shared in chat, r
 - Nine reed plants for the hermitage (Megaplants), which need the Fab step in Unreal.
 - Sketchfab: heritage scans stopped at 69 of 80, furniture has 30 Sketchfab models (the furniture row is at 77 of 90 across all sources), animals have 44 (the row is complete). No usable jackal, parrot or palanquin; brass kalash and matka pots are thin.
 - Refresh `CREDITS.md` and the inventory after each new batch of picks.
+
+## Master asset register (10 Dec 2026)
+
+One table of everything: library picks, Unreal packs, our built models, cast, FX and the assets still to build, with
+the world and episodes each serves. `python tools/asset_register/build_register.py` writes
+`studio/refs/asset-catalogue/master_register/master_register.csv` and `SUMMARY.md`. World ids match
+`world/concepts_nb3/NB3_WORLD_CONCEPT_PROMPTS.md`, which also has the Nano Banana 3 prompts for asset picture sheets.

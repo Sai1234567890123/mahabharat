@@ -1,0 +1,462 @@
+[
+  {
+    "name": "01_serene",
+    "description": "Serene (calm, meditative, eyes softly closed, level brows)",
+    "aligned_frame": "C:\\Users\\dharm\\.gemini\\antigravity-ide\\scratch\\mahabharat\\preproduction\\art\\krishna\\turnaround_v2\\aligned_expressions\\01_serene_aligned.png",
+    "scale_factor": 2.5414,
+    "roll_degrees": 0.0,
+    "target_eye_y": 550.0,
+    "computed_crown_y": 69.9,
+    "computed_chin_y": 854.5,
+    "crown_margin_percent": 6.82,
+    "chin_bottom_margin_percent": 16.55,
+    "argon4_audit": {
+      "eye_line_y": 536,
+      "chin_apex_y": 838,
+      "crown_top_y": 68,
+      "temple_to_temple_width": 388,
+      "crown_base_width": 444
+    },
+    "raw_landmarks": {
+      "crown_top": [
+        0,
+        520
+      ],
+      "left_pupil": [
+        492,
+        665
+      ],
+      "right_pupil": [
+        492,
+        396
+      ],
+      "nose_tip": [
+        595,
+        531
+      ],
+      "mouth_center": [
+        669,
+        531
+      ],
+      "chin_apex": [
+        804,
+        531
+      ],
+      "expression_eval": "Eyelids fully closed, lips gently sealed in a calm, serene meditative expression."
+    }
+  },
+  {
+    "name": "02_flute_smile",
+    "description": "Flute smile (playful, closed mouth, cheeks lifted)",
+    "aligned_frame": "C:\\Users\\dharm\\.gemini\\antigravity-ide\\scratch\\mahabharat\\preproduction\\art\\krishna\\turnaround_v2\\aligned_expressions\\02_flute_smile_aligned.png",
+    "scale_factor": 2.6191,
+    "roll_degrees": -0.61,
+    "target_eye_y": 550.0,
+    "computed_crown_y": 68.2,
+    "computed_chin_y": 876.9,
+    "crown_margin_percent": 6.66,
+    "chin_bottom_margin_percent": 14.37,
+    "argon4_audit": {
+      "eye_line_y": 537,
+      "chin_apex_y": 861,
+      "crown_top_y": 65,
+      "temple_to_temple_width": 412,
+      "crown_base_width": 445
+    },
+    "raw_landmarks": {
+      "crown_top": [
+        0,
+        526
+      ],
+      "left_pupil": [
+        478,
+        665
+      ],
+      "right_pupil": [
+        480,
+        404
+      ],
+      "nose_tip": [
+        595,
+        535
+      ],
+      "mouth_center": [
+        664,
+        535
+      ],
+      "chin_apex": [
+        804,
+        535
+      ],
+      "expression_eval": "Closed-mouth warm smile; lips sealed with elevated oral commissures; zero dental or tongue visibility; slight lower eyelid squint and subtle cheek elevation."
+    }
+  },
+  {
+    "name": "03_mischievous_grin",
+    "description": "Mischievous grin (natkhat, lopsided, upper teeth showing)",
+    "aligned_frame": "C:\\Users\\dharm\\.gemini\\antigravity-ide\\scratch\\mahabharat\\preproduction\\art\\krishna\\turnaround_v2\\aligned_expressions\\03_mischievous_grin_aligned.png",
+    "scale_factor": 2.5704,
+    "roll_degrees": 0.0,
+    "target_eye_y": 550.0,
+    "computed_crown_y": 78.2,
+    "computed_chin_y": 879.7,
+    "crown_margin_percent": 7.64,
+    "chin_bottom_margin_percent": 14.09,
+    "argon4_audit": {
+      "eye_line_y": 549,
+      "chin_apex_y": 864,
+      "crown_top_y": 78,
+      "temple_to_temple_width": 391,
+      "crown_base_width": 465
+    },
+    "raw_landmarks": {
+      "crown_top": [
+        0,
+        520
+      ],
+      "left_pupil": [
+        478,
+        663
+      ],
+      "right_pupil": [
+        478,
+        398
+      ],
+      "nose_tip": [
+        592,
+        530
+      ],
+      "mouth_center": [
+        668,
+        536
+      ],
+      "chin_apex": [
+        812,
+        532
+      ],
+      "expression_eval": "Asymmetrical mischievous grin (higher on viewer's right), upper teeth clearly visible, lower lids slightly tensed."
+    }
+  },
+  {
+    "name": "04_big_laugh",
+    "description": "Big laugh (open mouth, upper & lower teeth, tongue visible)",
+    "aligned_frame": "C:\\Users\\dharm\\.gemini\\antigravity-ide\\scratch\\mahabharat\\preproduction\\art\\krishna\\turnaround_v2\\aligned_expressions\\04_big_laugh_aligned.png",
+    "scale_factor": 2.48,
+    "roll_degrees": 0.0,
+    "target_eye_y": 550.0,
+    "computed_crown_y": 92.9,
+    "computed_chin_y": 907.1,
+    "crown_margin_percent": 9.07,
+    "chin_bottom_margin_percent": 11.41,
+    "argon4_audit": {
+      "eye_line_y": 537,
+      "chin_apex_y": 891,
+      "crown_top_y": 91,
+      "temple_to_temple_width": 369,
+      "crown_base_width": 440
+    },
+    "raw_landmarks": {
+      "crown_top": [
+        0,
+        520
+      ],
+      "left_pupil": [
+        480,
+        661
+      ],
+      "right_pupil": [
+        480,
+        392
+      ],
+      "nose_tip": [
+        593,
+        523
+      ],
+      "mouth_center": [
+        694,
+        523
+      ],
+      "chin_apex": [
+        855,
+        523
+      ],
+      "expression_eval": "wide open mouth laugh, upper teeth row fully visible, tongue clearly visible inside oral cavity, elevated cheeks with strong nasolabial folds, slightly narrowed lower eyelids"
+    }
+  },
+  {
+    "name": "05_teeth_smile",
+    "description": "Teeth smile (warm open smile, ~6 upper and 6 lower teeth)",
+    "aligned_frame": "C:\\Users\\dharm\\.gemini\\antigravity-ide\\scratch\\mahabharat\\preproduction\\art\\krishna\\turnaround_v2\\aligned_expressions\\05_teeth_smile_aligned.png",
+    "scale_factor": 2.5798,
+    "roll_degrees": 0.0,
+    "target_eye_y": 550.0,
+    "computed_crown_y": 79.5,
+    "computed_chin_y": 880.9,
+    "crown_margin_percent": 7.76,
+    "chin_bottom_margin_percent": 13.98,
+    "argon4_audit": {
+      "eye_line_y": 538,
+      "chin_apex_y": 864,
+      "crown_top_y": 74,
+      "temple_to_temple_width": 388,
+      "crown_base_width": 456
+    },
+    "raw_landmarks": {
+      "crown_top": [
+        3,
+        523
+      ],
+      "left_pupil": [
+        478,
+        661
+      ],
+      "right_pupil": [
+        478,
+        396
+      ],
+      "nose_tip": [
+        595,
+        527
+      ],
+      "mouth_center": [
+        668,
+        527
+      ],
+      "chin_apex": [
+        812,
+        530
+      ],
+      "expression_eval": "Broad toothy smile with clean aligned upper teeth visible, cheeks elevated, warm eye crinkle."
+    }
+  },
+  {
+    "name": "06_tongue_tip",
+    "description": "Tongue tip (teasing, parted lips, tongue tip showing)",
+    "aligned_frame": "C:\\Users\\dharm\\.gemini\\antigravity-ide\\scratch\\mahabharat\\preproduction\\art\\krishna\\turnaround_v2\\aligned_expressions\\06_tongue_tip_aligned.png",
+    "scale_factor": 2.42,
+    "roll_degrees": 0.0,
+    "target_eye_y": 550.0,
+    "computed_crown_y": 103.9,
+    "computed_chin_y": 868.7,
+    "crown_margin_percent": 10.15,
+    "chin_bottom_margin_percent": 15.16,
+    "argon4_audit": {
+      "eye_line_y": 536,
+      "chin_apex_y": 856,
+      "crown_top_y": 100,
+      "temple_to_temple_width": 362,
+      "crown_base_width": 440
+    },
+    "raw_landmarks": {
+      "crown_top": [
+        2,
+        513
+      ],
+      "left_pupil": [
+        482,
+        654
+      ],
+      "right_pupil": [
+        482,
+        396
+      ],
+      "nose_tip": [
+        595,
+        524
+      ],
+      "mouth_center": [
+        692,
+        524
+      ],
+      "chin_apex": [
+        825,
+        524
+      ],
+      "expression_eval": "Playful, slight tongue tip visible between lips, relaxed eyes."
+    }
+  },
+  {
+    "name": "07_awe_surprise",
+    "description": "Awe and surprise (wide eyes, raised brows, open mouth, dropped jaw)",
+    "aligned_frame": "C:\\Users\\dharm\\.gemini\\antigravity-ide\\scratch\\mahabharat\\preproduction\\art\\krishna\\turnaround_v2\\aligned_expressions\\07_awe_surprise_aligned.png",
+    "scale_factor": 2.5797,
+    "roll_degrees": 0.3,
+    "target_eye_y": 550.0,
+    "computed_crown_y": 75.0,
+    "computed_chin_y": 906.1,
+    "crown_margin_percent": 7.32,
+    "chin_bottom_margin_percent": 11.51,
+    "argon4_audit": {
+      "eye_line_y": 537,
+      "chin_apex_y": 891,
+      "crown_top_y": 70,
+      "temple_to_temple_width": 390,
+      "crown_base_width": 445
+    },
+    "raw_landmarks": {
+      "crown_top": [
+        2,
+        520
+      ],
+      "left_pupil": [
+        482,
+        661
+      ],
+      "right_pupil": [
+        481,
+        396
+      ],
+      "nose_tip": [
+        595,
+        527
+      ],
+      "mouth_center": [
+        702,
+        531
+      ],
+      "chin_apex": [
+        841,
+        527
+      ],
+      "expression_eval": "Awe/surprise expression: raised eyebrows with forehead wrinkles, wide upper lids exposing sclera above iris, relaxed dropped jaw forming oval open mouth, subtle lower teeth/tongue visible."
+    }
+  },
+  {
+    "name": "08_sorrow",
+    "description": "Sorrow (inner brows raised, trembling lower lip, glistening eyes)",
+    "aligned_frame": "C:\\Users\\dharm\\.gemini\\antigravity-ide\\scratch\\mahabharat\\preproduction\\art\\krishna\\turnaround_v2\\aligned_expressions\\08_sorrow_aligned.png",
+    "scale_factor": 2.5606,
+    "roll_degrees": -0.6,
+    "target_eye_y": 550.0,
+    "computed_crown_y": 75.1,
+    "computed_chin_y": 878.4,
+    "crown_margin_percent": 7.33,
+    "chin_bottom_margin_percent": 14.22,
+    "argon4_audit": {
+      "eye_line_y": 538,
+      "chin_apex_y": 861,
+      "crown_top_y": 72,
+      "temple_to_temple_width": 385,
+      "crown_base_width": 456
+    },
+    "raw_landmarks": {
+      "crown_top": [
+        0,
+        514
+      ],
+      "left_pupil": [
+        482,
+        652
+      ],
+      "right_pupil": [
+        484,
+        386
+      ],
+      "nose_tip": [
+        595,
+        521
+      ],
+      "mouth_center": [
+        682,
+        521
+      ],
+      "chin_apex": [
+        817,
+        521
+      ],
+      "expression_eval": "inner eyebrows raised in sorrow, lips slightly parted in a mournful expression, no teeth visible, watery mournful eyes."
+    }
+  },
+  {
+    "name": "09_resolve",
+    "description": "Resolve (stern warrior, brows down & together, teeth clenched behind lips)",
+    "aligned_frame": "C:\\Users\\dharm\\.gemini\\antigravity-ide\\scratch\\mahabharat\\preproduction\\art\\krishna\\turnaround_v2\\aligned_expressions\\09_resolve_aligned.png",
+    "scale_factor": 2.5134,
+    "roll_degrees": 0.0,
+    "target_eye_y": 550.0,
+    "computed_crown_y": 78.0,
+    "computed_chin_y": 867.5,
+    "crown_margin_percent": 7.62,
+    "chin_bottom_margin_percent": 15.28,
+    "argon4_audit": {
+      "eye_line_y": 537,
+      "chin_apex_y": 850,
+      "crown_top_y": 77,
+      "temple_to_temple_width": 388,
+      "crown_base_width": 451
+    },
+    "raw_landmarks": {
+      "crown_top": [
+        0,
+        513
+      ],
+      "left_pupil": [
+        489,
+        653
+      ],
+      "right_pupil": [
+        489,
+        381
+      ],
+      "nose_tip": [
+        602,
+        518
+      ],
+      "mouth_center": [
+        685,
+        521
+      ],
+      "chin_apex": [
+        818,
+        518
+      ],
+      "expression_eval": "furrowed brows, narrowed eyes, closed firm lips, resolute expression, no teeth or tongue visible"
+    }
+  },
+  {
+    "name": "10_conch_blow",
+    "description": "Conch-blow (puckered lips forward, puffed cheeks for shankhanaad)",
+    "aligned_frame": "C:\\Users\\dharm\\.gemini\\antigravity-ide\\scratch\\mahabharat\\preproduction\\art\\krishna\\turnaround_v2\\aligned_expressions\\10_conch_blow_aligned.png",
+    "scale_factor": 2.5796,
+    "roll_degrees": -0.6,
+    "target_eye_y": 550.0,
+    "computed_crown_y": 71.6,
+    "computed_chin_y": 877.9,
+    "crown_margin_percent": 6.99,
+    "chin_bottom_margin_percent": 14.27,
+    "argon4_audit": {
+      "eye_line_y": 537,
+      "chin_apex_y": 866,
+      "crown_top_y": 65,
+      "temple_to_temple_width": 388,
+      "crown_base_width": 442
+    },
+    "raw_landmarks": {
+      "crown_top": [
+        3,
+        516
+      ],
+      "left_pupil": [
+        485,
+        654
+      ],
+      "right_pupil": [
+        487,
+        389
+      ],
+      "nose_tip": [
+        602,
+        520
+      ],
+      "mouth_center": [
+        691,
+        520
+      ],
+      "chin_apex": [
+        817,
+        524
+      ],
+      "expression_eval": "Conch blowing expression: cheeks puffed out with air, lips tightly pursed together in center, eyes alert and forward-looking."
+    }
+  }
+]

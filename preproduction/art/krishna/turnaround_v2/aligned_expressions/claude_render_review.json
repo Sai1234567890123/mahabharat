@@ -1,0 +1,14 @@
+{
+  "lip_seam_parted": false,
+  "lip_seam_description": "The lip seam has not parted cleanly into an open oral cavity. Instead, the lower lip mesh is pulled downward by the jaw deformation while still remaining connected across the mouth opening, causing severe vertical texture stretching (pink/red vertical streaks) across a solid bridged surface rather than revealing an interior mouth bag.",
+  "upper_teeth_visible": false,
+  "lower_teeth_visible": false,
+  "teeth_description": "No actual upper or lower dental arches are visible. At the top center of the mouth area, there is a small, jagged, rectangular dark-brown/olive-yellow texture patch (which is also identically present in the closed-jaw frame), and below it are vertically stretched pink/red lip texture streaks that superficially resemble jagged spikes, not 3D teeth.",
+  "tongue_visible": false,
+  "tongue_description": "No tongue geometry is visible because the mouth interior is completely occluded by the stretched, unparted lip polygons bridging the gap between the upper and lower lips.",
+  "grey_slab_location": "Located directly across the bottom of the chin/upper neck boundary, centered horizontally in the lower portion of the frame.",
+  "grey_slab_dimensions": "A wide, flat, light-grey horizontal polygonal cutout/slab with jagged stepped left and right edges. It spans roughly 80-85% of the frame's width (wider than the jaw/chin itself) and sits in the bottom fifth of the image, occupying roughly 10-12% of the total vertical frame height (about half the vertical height of the chin area).",
+  "slab_in_closed_frame": true,
+  "slab_in_closed_frame_details": "Yes, the exact same light-grey horizontal polygonal slab appears in Panel 2 ('2. Jaw closed (mouth_fix_v5b)') in the exact same position, size, and shape across the lower chin/neck boundary.",
+  "texture_and_mesh_notes": "Beyond the unsplit lip seam and the grey slab artifact, the entire facial texture in the close-ups is extremely low-resolution and blocky with severe UV distortion/tearing around the eyes, nose bridge, and philtrum. When the jaw opens in Panel 3, the neck geometry directly beneath the grey slab also exhibits severe vertical UV stretching (a stretched checkerboard/woven pattern)."
+}

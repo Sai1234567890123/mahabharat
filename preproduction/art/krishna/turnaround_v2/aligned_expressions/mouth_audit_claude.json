@@ -1,0 +1,10 @@
+{
+  "check_1_jaw_closed_pass": false,
+  "check_1_notes": "Severe rigging, mesh, and UV/texture misalignment is present. There are two sets of facial features visible (sculpted eyes/lips higher up, and texture-mapped eyes/mouth shifted much lower onto the cheeks and chin). In the closed state, there is a jagged hole tearing open in the lower chin area above a large, flat grey untextured disc-like object protruding horizontally through the chin/neck.",
+  "check_2_jaw_open_pass": false,
+  "check_2_notes": "When the jaw opens (1.0), the sculpted mouth in the middle of the face does not open at all. Instead, the mesh tear/hole at the bottom of the chin stretches wider, exposing internal teeth/gum textures inside the chin, and a second row of dark tooth-like artifacts clips through the bottom of the chin underneath the grey disc.",
+  "check_3_clean_render_pass": false,
+  "check_3_notes": "There is a prominent, unshaded grey double-disc object (likely misplaced placeholder eye/mouth geometry or a solid widget mesh) sticking straight out of the lower chin/upper neck in both renders. Additionally, there is a semi-transparent grey smoky smudge artifact floating over the right cheek/nose.",
+  "overall_verdict": "FAIL",
+  "recommendations_for_claude": "1. Fix the UV projection or mesh alignment: the facial texture is shifted downwards by several inches compared to the actual 3D facial topology (sculpted eyes are at the forehead level while textured eyes sit on the cheeks; sculpted lips are under the nose while the textured mouth is on the chin).\n2. Re-center and re-weight the oral cavity (teeth, gums, tongue) and jaw bone/shape keys so they align with the actual sculpted mouth rather than tearing open the bottom of the chin.\n3. Identify and hide/delete the flat grey disc geometry protruding from the chin/neck area, and clean up the floating grey transparency artifact on the character's right cheek."
+}

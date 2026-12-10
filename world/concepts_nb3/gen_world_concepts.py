@@ -17,9 +17,11 @@ HERE = pathlib.Path(__file__).resolve().parent
 ROOT = HERE.parents[1]
 PROJECT = "cs-project-07zg2j2c"
 MODEL = "gemini-nano-banana-3"
-PAINT_USD_2K = 0.0504
+PAINT_USD = {"1K": 0.0336, "2K": 0.0504, "4K": 0.113}  # list prices as in studio/tools/iterate_keyframes.py; check the bill
 USD_INR = 90.0
-REFS = ["studio/refs/concept/concept_26.jpeg", "studio/refs/concept/concept_34.jpeg", "studio/refs/concept/concept_42.jpeg"]
+REFS = ["studio/refs/concept/concept_26.jpeg", "studio/refs/concept/concept_34.jpeg", "studio/refs/concept/concept_42.jpeg",
+        "studio/refs/concept/concept_50.jpeg", "studio/refs/concept/concept_53.jpeg", "studio/refs/concept/concept_46.jpeg"]
+MAX_REFS = 14  # Nano Banana 3 accepts up to 14 reference images per request
 
 
 def token():
@@ -31,14 +33,17 @@ def mime(p):
     return "image/png" if p.lower().endswith(".png") else "image/jpeg"
 
 
-def paint(prompt, refs, tok):
+def paint(prompt, refs, tok, size, thinking):
     parts = []
     for r in refs:
         parts.append({"inline_data": {"mime_type": mime(r), "data": base64.b64encode((ROOT / r).read_bytes()).decode()}})
     parts.append({"text": prompt})
     body = {"contents": [{"role": "user", "parts": parts}],
             "generationConfig": {"responseModalities": ["IMAGE"],
-                                 "imageConfig": {"aspectRatio": "16:9", "imageSize": "2K"}}}
+                                 "imageConfig": {"aspectRatio": "16:9", "imageSize": size}}}
+    if thinking:
+        # field name to confirm on the one-image test; the run stops if the API rejects it
+        body["generationConfig"]["thinkingConfig"] = {"thinkingLevel": thinking}
     url = (f"https://aiplatform.googleapis.com/v1/projects/{PROJECT}/locations/global/publishers/google/models/"
            f"{MODEL}:generateContent")
     for i in range(4):
@@ -66,6 +71,9 @@ def main():
     ap.add_argument("--cap-inr", type=float, default=1600.0)
     ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("--project", default=PROJECT)
+    ap.add_argument("--size", default="2K", choices=list(PAINT_USD))
+    ap.add_argument("--thinking", default="", help="e.g. HIGH; empty = off")
+    ap.add_argument("--test-one", action="store_true", help="paint only the first image, to check fields and cost")
     a = ap.parse_args()
     if a.project != PROJECT:
         sys.exit(f"refused: only {PROJECT} is allowed")
@@ -74,11 +82,13 @@ def main():
     out = pathlib.Path(a.out)
     led_p = out / "ledger.json"
     led = json.loads(led_p.read_text()) if led_p.exists() and not a.dry_run else {"images": [], "spent_inr": 0.0}
-    per = PAINT_USD_2K * USD_INR
+    per = PAINT_USD[a.size] * USD_INR
     todo = [(w, p) for w in a.worlds.split(",") for p in data["worlds"][w]["prompts"]]
     print(f"{len(todo)} images, about Rs {per:.1f} each, estimate Rs {len(todo) * per:.0f}, cap Rs {a.cap_inr:.0f}")
     if a.dry_run:
         return
+    if a.test_one:
+        todo = todo[:1]
     tok = token()
     out.mkdir(parents=True, exist_ok=True)
     for w, p in todo:
@@ -88,12 +98,13 @@ def main():
             continue
         if led["spent_inr"] + per > a.cap_inr:
             print(f"cap reached at Rs {led['spent_inr']:.0f}; stopping before {name}"); break
-        refs = REFS + [r for r in data["worlds"][w].get("refs", [])]
-        png = paint(f"{style}\n\n{p['text']}\n\n{rules}", refs, tok)
+        refs = (data["worlds"][w].get("refs", []) + REFS)[:MAX_REFS]
+        png = paint(f"{style}\n\n{p['text']}\n\n{rules}", refs, tok, a.size, a.thinking)
         dest.parent.mkdir(parents=True, exist_ok=True)
         dest.write_bytes(png)
         led["spent_inr"] += per
-        led["images"].append({"file": str(dest), "world": w, "code": p["code"], "cost_inr": round(per, 2)})
+        led["images"].append({"file": str(dest), "world": w, "code": p["code"], "size": a.size, "refs": len(refs),
+                              "thinking": a.thinking, "cost_inr": round(per, 2)})
         led_p.write_text(json.dumps(led, indent=2))
         print(f"{name} done. Running cost about Rs {led['spent_inr']:.0f}")
     print(f"done: {len(led['images'])} images, about Rs {led['spent_inr']:.0f}")

@@ -1,4 +1,4 @@
-﻿<#
+<#
 .SYNOPSIS
   Installs one batch of free Quixel Megascans picks into the throwaway UE 5.8 project MegascansSample,
   measures each asset on disk, uploads it to the bucket (Nearline), checks the upload, then deletes the
@@ -30,6 +30,7 @@ param(
     [switch]$DryRun,
     [string]$Picks = 'C:\Users\dharm\MahabharatBuild\asset_pages\repo\studio\refs\asset-catalogue\megascans_picks.csv',
     [string]$Bucket = 'gs://mahabharat-ue-render-07zg/asset-catalogue/megascans',
+    [string]$ThumbDir = 'C:\Users\dharm\OneDrive\Desktop\claude projects\asset-thumbs\MS',
     [int]$MinFreeGB = 15,
     [int]$AssetTimeoutMin = 30,
     [double]$MinFreeCommitGB = 4.5,
@@ -357,15 +358,32 @@ try {
         if ($newR.Count) { Copy-ToStage $Cache $newR (Join-Path $stg 'raw') }
         $old = Invoke-Gsutil @('-m', '-q', 'rm', '-r', "$dest/")   # clear a v1 attempt, if any (ignore 'no URLs matched')
         $upCode = 0
-        foreach ($sub in @('uasset', 'raw')) {
-            $sp = Join-Path $stg $sub
-            if (Test-Path $sp) { $u = Invoke-Gsutil @('-m', '-q', 'cp', '-s', 'nearline', '-r', $sp, "$dest/"); if ($u.code -ne 0) { $upCode = $u.code } }
+        $subPaths = @(@('uasset', 'raw') | ForEach-Object { Join-Path $stg $_ } | Where-Object { Test-Path $_ })
+        if ($subPaths.Count) {
+            $u = Invoke-Gsutil (@('-m', '-q', 'cp', '-s', 'nearline', '-r') + $subPaths + @("$dest/"))
+            if ($u.code -ne 0) { $upCode = $u.code }
         }
         $gcs = Get-GcsBytes $dest
         if ($upCode -ne 0 -or $gcs -ne ($cB + $rB)) {
             $stopReason = "upload check failed for $($p.listing_id): local $($cB + $rB) bytes, bucket $gcs bytes. Nothing deleted."
             break
         }
+        # thumbnail for the asset sheet, from the colour texture of the raw download (the headless editor saves none).
+        # Uploaded after the size check so the check is unchanged; a failure here never stops the batch.
+        try {
+            $thumb = Join-Path $stg 'thumb.jpg'
+            $py = Join-Path $PSScriptRoot 'ms_thumb.py'
+            if ((Test-Path $py) -and (Test-Path (Join-Path $stg 'raw'))) {
+                & python $py (Join-Path $stg 'raw') $thumb *> $null
+                if (Test-Path $thumb) {
+                    [void](Invoke-Gsutil @('-q', 'cp', $thumb, "$dest/thumb.jpg"))
+                    if (Test-Path $ThumbDir) {
+                        Copy-Item $thumb (Join-Path $ThumbDir "$($p.listing_id).jpg") -Force
+                        Remove-Item (Join-Path $ThumbDir "$($p.listing_id).swatch"), (Join-Path $ThumbDir "$($p.listing_id).miss") -Force -ErrorAction SilentlyContinue
+                    }
+                } else { Write-Step '   no thumbnail (no colour texture found)' }
+            }
+        } catch { Write-Step "   thumbnail warning: $($_.Exception.Message)" }
         # uploaded and checked: delete the local copy (imported folders via the editor, raw cache files, stage)
         foreach ($d in (Get-NewRoots $fullBefore $newC)) {
             $dr = Invoke-Bridge @{ kind = 'delete'; path = '/Game/' + ($d -replace '\\', '/') } 180

@@ -93,6 +93,8 @@ research text and its original, then score it. 722 targets: 392 concepts (CON-xx
 - Props/VFX: `k.wheel`, `k.sword`, `k.arrow`, `k.bow`, `k.halo(center, r, color, face_to=cam_loc, rays=12)`,
   `k.shock_rings`, `k.motes`, `k.light_rays` (cheap fake shafts), `k.smear` (anime blade arc).
 - Materials: `k.mat`, `k.mat_noise`, `k.emission`, `k.glow_falloff`, `k.silhouette_mat`, `k.set_mat`.
+- Gotchas: `k.cyl` puts its BASE at loc (not the centre). `k.tag` keeps one tag per object (last call wins).
+  Sheets cut into 9:16 cells; for 16:9 or sideways reels pick the cell by eye and treat its score as rough.
 - Camera: `k.camera(loc, look_at, lens, roll, dof_target, fstop, shift)`. Tag with `k.tag(obj, "name")`.
 
 ## Final message to the lead (short)

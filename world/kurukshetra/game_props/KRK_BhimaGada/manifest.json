@@ -1,0 +1,25 @@
+{
+  "title": "Bhima's gada (mace)",
+  "pivot": "grip centre; head along +Z",
+  "length_m": 1.45,
+  "use": "hand prop: attach to a hand socket; Z is the shaft axis",
+  "textures": {
+    "BC": "T_KRK_BhimaGada_BC.png",
+    "ORM": "T_KRK_BhimaGada_ORM.png",
+    "N": "T_KRK_BhimaGada_N.png"
+  },
+  "texture_size": 2048,
+  "name": "KRK_BhimaGada",
+  "fbx": "SM_KRK_BhimaGada.fbx",
+  "size_m": [
+    0.366,
+    0.366,
+    1.45
+  ],
+  "tris": 5200,
+  "collision": [
+    "UCX_SM_KRK_BhimaGada_00",
+    "UCX_SM_KRK_BhimaGada_01"
+  ],
+  "material": "M_KRK_BhimaGada"
+}

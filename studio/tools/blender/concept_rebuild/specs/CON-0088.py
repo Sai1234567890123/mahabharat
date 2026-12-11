@@ -19,7 +19,7 @@ CHECKLIST = [
     dict(item="Pure 2-colour graphic override: gold on crimson-black, no mid-tones", src="lighting", visual=True),
     dict(item="Explosive transformation rush reads at thumbnail size", src="vfx", visual=True),
 ]
-VISUAL = {6: "pending", 7: "pending"}
+VISUAL = {6: "pass: flat gold silhouette and burst on pure black, no mid-tones", 7: "partial: transformation flash reads at thumbnail, but the black foreground debris fell out of frame after the camera move (gate fail)"}
 
 
 def build(k):
@@ -81,5 +81,5 @@ def build(k):
     D.append(k.box("rubble_l", (2.4, 1.2, 0.9), (-1.7, 1.0, 0.1), black, rot=(10, 20, 30)))
     D.append(k.box("rubble_r", (2.0, 1.4, 1.1), (1.9, 1.3, 0.05), black, rot=(-15, 5, -25)))
     do = k.join(D, "debris"); k.tag(do, "debris")
-    k.camera((0.2, -1.6, 0.6), (0, 6, 1.35), lens=38)
+    k.camera((0.2, -0.2, 0.6), (0, 6, 1.3), lens=38)
     k.post(bloom=0.15, bloom_threshold=3.0, posterize=5, contrast=14, saturation=1.3, vignette=0.35)

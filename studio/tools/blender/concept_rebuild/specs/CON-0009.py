@@ -20,7 +20,7 @@ CHECKLIST = [
     dict(item="Mortal-vs-divine scale gap: commander dominates the watchers", src="story", visual=True),
 ]
 TARGET_CELL = None
-VISUAL = {6: "pass: amber backlit sky, sun glow and open god-ray cones behind a black chariot silhouette, sepia-umber cel palette", 7: "fail: the commander stands inside the chariot body and is hidden by its rails/canopy (drona 0.002), so no towering figure reads; chariot, team, dust and watching soldiers do read (gate fail)"}
+VISUAL = {6: "pass: amber backlit sky, sun glow and open god-ray cones behind a black chariot silhouette, sepia-umber cel palette", 7: "fail: the commander stands inside the chariot body and is hidden by its rails/canopy (drona 0.002; wave-3 retry raised him onto a deck at 2.3 m, still 0.002, so the occluder is likely the canopy/dust card, not the rail), so no towering figure reads; chariot, team, dust and watching soldiers do read (gate fail)"}
 
 
 def build(k):
@@ -41,7 +41,7 @@ def build(k):
     # commander standing on the chariot platform, bow held upright, as a pure backlit silhouette
     from mathutils import Matrix
     R = Matrix.Rotation(math.radians(F), 3, "Z")
-    hp = cpos + R @ (Vector((0.0, 1.2, 1.55)) * S)
+    hp = cpos + R @ (Vector((0.0, 1.6, 2.3)) * S)   # raised fighting deck behind the rail so he towers over it
     h = k.hero("karna", tuple(hp), face=F, pose_name="stand", scale=S, tag_name="drona", silhouette=sil)
     bw = k.bow(tuple(hp + R @ Vector((0.75, -0.2, 1.3 * S))), h=2.2, m=sil, rot=(0, 0, 90 + F), name="drona_bow")
     k.tag(bw, "drona")

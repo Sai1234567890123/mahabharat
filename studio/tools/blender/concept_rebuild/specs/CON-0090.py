@@ -19,7 +19,7 @@ CHECKLIST = [
     dict(item="Dark crimson-black lit by gold + cyan flare (directional glare)", src="lighting / palette", visual=True),
     dict(item="Charged, the-frame-before-release tension", src="animation", visual=True),
 ]
-VISUAL = {6: "pending", 7: "pending"}
+VISUAL = {6: "partial: gold + cyan anamorphic streak and embers on dark crimson-teal read", 7: "fail: the bow itself never renders in frame (bow covers 0 %), so the hand reads as an arm in a flare, not a grip at full draw"}
 
 
 def build(k):

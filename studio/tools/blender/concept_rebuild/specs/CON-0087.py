@@ -18,7 +18,7 @@ CHECKLIST = [
     dict(item="Bright flat anime daylight, crisp crevice shadows, lavender-slate rock, cool mountain haze", src="lighting / palette", visual=True),
     dict(item="Dizzying vertical altitude", src="vfx", visual=True),
 ]
-VISUAL = {5: "pending", 6: "pending"}
+VISUAL = {5: "fail: lavender-slate rock and white haze dominate but the wall fills the frame at a skewed angle; river is a thin pale line, no crisp crevice read", 6: "fail: frame reads as abstract rock facets; the tiny braking warrior is not visible (needs a re-framed camera, not a tweak)"}
 
 
 def build(k):

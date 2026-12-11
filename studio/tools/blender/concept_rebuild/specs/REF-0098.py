@@ -23,7 +23,7 @@ CHECKLIST = [
          visual=True),
     dict(item="Heavy bloom/glare, high-voltage escalation", src="blender_tasks / atmosphere", visual=True),
 ]
-VISUAL = {6: "pending", 7: "pending"}
+VISUAL = {6: "partial: pitch-black night lit only by green and crimson glows", 7: "fail: the clash glare and its wet-ground reflection swamp the frame; Karna is tiny at left and the giant is black on black, red beam foreshortened behind the core"}
 
 
 def build(k):

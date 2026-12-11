@@ -20,7 +20,7 @@ CHECKLIST = [
     dict(item="Low reverent camera looking across the rings toward the beam", src="camera_angle", cam=dict(z_max=2.5, pitch_min=4)),
     dict(item="Dual-temperature light: cool blue-teal skylight vs warm amber torchlight; slate-teal, ice white, moss, ochre, amber", src="lighting / palette", visual=True),
 ]
-VISUAL = {7: "pending"}
+VISUAL = {7: "partial: cool teal water and pale skylight beam vs small warm torch glows; beam reads as a broad milky blob, pillars and palms barely read, torchlight too weak on stone"}
 
 
 def build(k):
@@ -105,5 +105,5 @@ def build(k):
     for o in pal:
         k.tag(o, "palms")
     k.light("AREA", (0, 4, 15), color=(0.45, 0.75, 0.9), energy=3000, size=8, target=(0, 4, 0))
-    k.camera((1.5, -16.5, 1.3), (0, 4, 6.5), lens=24, dof_target=(0, 4, 1), fstop=11)
+    k.camera((0.8, -7.5, 1.6), (0, 4, 3.6), lens=17, dof_target=(0, 4, 1), fstop=11)
     k.post(mist=(8, 40, (0.55, 0.72, 0.8), 0.35), bloom=0.7, bloom_threshold=0.9, vignette=0.3, contrast=8, saturation=1.1)

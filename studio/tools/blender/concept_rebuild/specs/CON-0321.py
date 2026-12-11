@@ -17,8 +17,6 @@ CHECKLIST = [
 ]
 VISUAL = {6: "partial: warm directional sun, colonnade shadows and gold motes read; no real dust shafts (fake rays dropped: they crossed the lens)",
           7: "pass: sandstone ochre, crimson/ivory banners, bronze-gold lions, cooler shadowed walkway"}
-# FAILED after 3 previews: the foreground warrior sits too low (cut at the frame bottom, 1.1 % < 3 %).
-# Next fix: put him at about (-6.5, -3.5, 0) and raise the look-at / add camera shift so he stands in the lower-left third.
 
 
 def build(k):
@@ -69,9 +67,12 @@ def build(k):
     k.soldier_line(-1.0, 1.5, 7.0, 2, "krk_kaurava_soldier", seed=7, face=10, jitter=0.3, tag_name="guards")
     k.soldier_line(-3.0, 1.0, 30.0, 3, "krk_kaurava_soldier_b", seed=4, face=0, jitter=0.2, tag_name="guards")
     # foreground armoured warrior (Arjuna) seen three-quarter from behind, facing the court
-    ar = k.hero("arjuna", (-5.8, -5.4, 0), 200, "stand", scale=1.0)
+    # he stands on a raised sandstone terrace in the foreground, overlooking the court
+    k.tag(k.box("terrace", (5.0, 3.6, 2.0), (-7.6, -5.4, 1.0), sand), "colonnade")
+    k.tag(k.box("terrace_rail", (5.0, 0.25, 0.5), (-7.6, -3.7, 2.25), sand), "colonnade")
+    ar = k.hero("arjuna", (-7.0, -5.5, 2.0), 200, "stand", scale=1.0)
     A.slim(ar, 1)
-    k.light("AREA", (-10, -9, 4), (1.0, 0.85, 0.65), 700, 4.0, target=(-5.8, -5.4, 1.3))
+    k.light("AREA", (-10, -9, 5.5), (1.0, 0.85, 0.65), 600, 4.0, target=(-7.0, -5.5, 3.2))
     # dust shafts slanting through the colonnade, motes, a torch ember accent
     k.motes((1, 8, 3), (8, 12, 3), 220, (0.008, 0.02), (1.0, 0.85, 0.55), 5.0, seed=4)
     cam = (-7.0, -10.5, 3.6)

@@ -57,6 +57,18 @@ research text and its original, then score it. 722 targets: 392 concepts (CON-xx
   target, 3 at most. Avoid volume_box / cloud_blobs unless the shot needs them (they triple render time).
 - Heroes cost ~3 GB RAM and ~15 s to load: use at most 2 per scene, silhouettes or kit soldiers for the rest.
 
+## Checker fixes after wave 3 (11 Dec)
+- The ID pass now follows the frame's aspect (reels: 180x320), so tags near the top/bottom of a 9:16 frame count.
+- See-through glows (glow_falloff halos, anything with a Transparent BSDF) are scored in the second pass like volumes:
+  they no longer hide a hero standing inside or behind them. Solid emission objects (sun discs, embers) still occlude.
+- Each build writes its own ID-pass file (no more cross-agent overwrites).
+- `python3 build.py ID --preview --check-only` rebuilds the scene and re-scores the existing PNG without rendering.
+- Known traps: `k.wheel` faces along X (use face=90 to face a camera looking along -Y); `k.displace` moves its modifier
+  to index 0, so call it before adding a Subdivision and then move the Subdivision to index 0. No female or Hanuman
+  rig exists: build those figures from primitives and say so in VISUAL.
+- Memory: the box OOM-killed builds with 2 rigged heroes while 5 agents rendered. Use ONE rigged hero per scene; extra
+  figures are kit soldiers, silhouettes or primitives.
+
 ## Kit cheat sheet (kit.py; `k` in build)
 - Setup: `k.render_setup(samples=20, style="3d"|"anime"|"painterly"|"photoreal", exposure=0)`;
   `k.post(mist=(start, depth, rgb, amount), bloom=0.6, posterize=10, kuwahara=6, ink=1.0, vignette=0.3,

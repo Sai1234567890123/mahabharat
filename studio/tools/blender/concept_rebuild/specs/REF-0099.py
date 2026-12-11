@@ -22,7 +22,7 @@ CHECKLIST = [
     dict(item="Locked-off low-to-eye-level wide", src="camera_angle", cam=dict(z_max=1.8, lens_max=35)),
     dict(item="Warm sunlit olive/ochre ambient vs charcoal smoke, crimson eyes, gold-white flashes", src="lighting / palette", visual=True),
 ]
-VISUAL = {7: "pending"}
+VISUAL = {7: "partial: sunlit olive/ochre gorge, charcoal elephant mass with crimson eyes, gold-white smears; elephant just under its 6 % share and the floor dust thinned too far (gate fail 5/7)"}
 
 
 def build(k):
@@ -42,7 +42,7 @@ def build(k):
         k.tag(o, "canyon")
     # the colossal war elephant rearing out of the dust, mid-lunge
     dark = k.mat("ele_dark", (0.11, 0.095, 0.09), rough=0.7)
-    ele = k.kit("krk_war_elephant", (0.5, 24, 0), 0, 2.2, dark)
+    ele = k.kit("krk_war_elephant", (0.5, 17, 0), 0, 2.4, dark)
     ele.rotation_euler = (math.radians(-10), 0, math.radians(8))
     k.tag(ele, "elephant")
     import bpy
@@ -63,7 +63,7 @@ def build(k):
     # dust: charcoal smoke wrapping the beast, ochre dust billows rolling forward along the floor
     k.tag(A.solid_clouds((0, 38, 6), (16, 4, 4), n=18, r=(3, 6), c1=(0.07, 0.065, 0.07), c2=(0.16, 0.15, 0.15), seed=4, emit=0.15,
                          name="smoke"), "smoke")
-    k.tag(A.solid_clouds((0, 14, 0.6), (14, 3, 0.4), n=16, r=(1.5, 3), c1=(0.6, 0.48, 0.3), c2=(0.78, 0.66, 0.45), seed=7, emit=0.25,
+    k.tag(A.solid_clouds((0, 9, 0.3), (14, 2, 0.2), n=16, r=(1.0, 1.8), c1=(0.6, 0.48, 0.3), c2=(0.78, 0.66, 0.45), seed=7, emit=0.25,
                          name="dust"), "dust")
     k.tag(A.solid_clouds((-10, 26, 7), (4, 6, 5), n=8, r=(3, 5), c1=(0.08, 0.075, 0.08), c2=(0.2, 0.18, 0.18), seed=9, emit=0.1,
                          name="smoke_hi"), "smoke")
@@ -81,7 +81,7 @@ def build(k):
                    scale=(1, 0.8, 0.7)) for i in range(14)]
     k.tag(k.join(rk, "debris"), "dust")
     # the calm hero: small, centred low, back half to camera, feet planted wide
-    h = k.hero("arjuna", (0.6, 2.2, 0), face=200, pose_name="calm_stance", scale=1.0)
+    h = k.hero("arjuna", (0.6, 0.6, 0), face=200, pose_name="calm_stance", scale=1.0)
     k.light("SPOT", (14, 6, 14), color=(1.0, 0.85, 0.6), energy=40000, size=1.0, target=(0.5, 20, 6), spot=40)
     k.camera((0.2, -6.5, 1.25), (0.5, 12, 6.2), lens=24)
     k.post(posterize=10, ink=0.8, saturation=1.1, contrast=6, vignette=0.2, bloom=0.4, bloom_threshold=1.2)

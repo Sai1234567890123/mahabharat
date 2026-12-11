@@ -20,7 +20,7 @@ CHECKLIST = [
     dict(item="Dense cross-hatching and graphic high-contrast ink-and-paper lighting", src="art_style / lighting", visual=True),
     dict(item="Tragic, stoic mythological gravity", src="atmosphere", visual=True),
 ]
-VISUAL = {4: "pending", 5: "pending", 6: "pending"}
+VISUAL = {4: "pass: pure black ink on grey-white paper, zero colour", 5: "partial: hatch texture on ground and body reads as ink, but contrast is muddy grey rather than graphic", 6: "partial: bed of arrows and white hair/beard read from above, but Bhishma's body is still swallowed by the dark shaft bundle, so the solemn figure is weak"}
 
 
 def build(k):
@@ -31,7 +31,7 @@ def build(k):
     k.render_setup(samples=16, style="3d", exposure=0.0, look="None")
     k.world_sky(zenith=(0.9, 0.9, 0.88), horizon=(0.9, 0.9, 0.88), strength=1.0)
     Ld = (-0.55, 0.35, 0.75)
-    body_m = a4.ink_hatch_mat("ink_body", Ld, tone=0.08, scale=40)
+    body_m = a4.ink_hatch_mat("ink_body", Ld, tone=0.35, scale=40)
     ground_m = a4.ink_hatch_mat("ink_ground", Ld, tone=0.38, scale=34, ao=0.9, ao_dist=1.2)
     shaft_m = a4.ink_hatch_mat("ink_shaft", Ld, tone=0.55, scale=40)
     white = k.emission("paper_white", (0.93, 0.92, 0.88), 1.0)
@@ -57,14 +57,14 @@ def build(k):
     k.tag(beard, "bhishma"); k.tag(hair, "bhishma")
     # the bed: arrows driven into the ground at angles, tips through and past the body
     bed = []
-    for i in range(150):
+    for i in range(80):
         x = rnd.uniform(-0.45, 0.45)
         y = rnd.uniform(-1.0, 0.95)
         base = Vector((x * 1.8 + rnd.uniform(-0.2, 0.2), y + rnd.uniform(-0.2, 0.2), 0))
-        top = Vector((x + rnd.uniform(-0.15, 0.15), y + rnd.uniform(-0.1, 0.1), rnd.uniform(1.0, 1.6)))
+        top = Vector((x + rnd.uniform(-0.15, 0.15), y + rnd.uniform(-0.1, 0.1), rnd.uniform(0.6, 1.08)))
         bed.append(k.arrow(base, top, r=0.013, m=shaft_m, head_m=shaft_m, name=f"bed{i}"))
     # arrows standing out of his chest and limbs (the 'pierced' read from above)
-    for i in range(40):
+    for i in range(12):
         p = Vector((rnd.uniform(-0.3, 0.3), rnd.uniform(-0.9, 0.6), 1.0))
         bed.append(k.arrow(p - Vector((0, 0, 0.1)), p + Vector((rnd.uniform(-0.25, 0.25), rnd.uniform(-0.25, 0.25), rnd.uniform(0.5, 0.9))),
                            r=0.012, m=shaft_m, head_m=body_m, name=f"pierce{i}"))
@@ -91,5 +91,5 @@ def build(k):
     for o in field:
         k.tag(o, "field")
     # solemn high angle, slightly off the vertical, panel framing his full length
-    k.camera((0.9, -3.4, 5.6), (0, 0.1, 0.9), lens=32)
+    k.camera((0.7, -2.6, 4.6), (0, 0.1, 0.9), lens=32)
     k.post(ink=1.0, ink_color=(0.0, 0.0, 0.0), saturation=0.0, contrast=18, vignette=0.15)

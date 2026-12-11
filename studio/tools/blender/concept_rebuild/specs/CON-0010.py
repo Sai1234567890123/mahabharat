@@ -21,7 +21,7 @@ CHECKLIST = [
     dict(item="Tense, lethal nocturnal ambush in cel-shaded anime style", src="vfx / style", visual=True),
 ]
 TARGET_CELL = None
-VISUAL = {7: "pass: indigo moonlit sky through open arches vs orange diya pools on the pillars", 8: "partial: symmetrical hall, sentries with cyan smear arcs read; the falling intruder is a dark, small shape under his smear and does not read at thumbnail size (gate fail: intruder 0.005 < 0.006)"}
+VISUAL = {7: "pass: indigo moonlit sky through open arches vs orange diya pools on the pillars", 8: "partial: symmetrical hall, sentries with cyan smear arcs read; intruder moved closer now passes (0.006) but is still a dark shape at the top under its smear and red ribbon, only just readable at thumbnail size"}
 
 
 def build(k):
@@ -71,7 +71,7 @@ def build(k):
                      color=(0.7, 0.85, 1.0), strength=7, plane_rot=(75, 0, rnd.uniform(-20, 20)), name=f"smear{i}")
         k.tag(sm, "blades")
     # intruder dropping from the arches, body tilted head-down in a twisting fall
-    O = Vector((0.4, 8.6, 4.4))
+    O = Vector((0.4, 7.4, 4.0))
     h = k.hero("arjuna", tuple(O), face=10, pose_name="sword_draw", tag_name="intruder")
     h.rig.rotation_euler = (math.radians(-30), math.radians(25), math.radians(10))
     bpy.context.view_layer.update()

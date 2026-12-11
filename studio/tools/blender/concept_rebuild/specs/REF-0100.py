@@ -20,7 +20,7 @@ CHECKLIST = [
     dict(item="Golden-hour sun flooding sandstone, crisp rim on bronze skin, emissive gold bloom", src="lighting / palette", visual=True),
     dict(item="Royal defiance / public triumph", src="atmosphere", visual=True),
 ]
-VISUAL = {7: "pending", 8: "pending"}
+VISUAL = {7: "partial: Karna at full draw with blazing kavach and emerald arrow line in a sandstone arena; light is flat overcast grey rather than golden hour", 8: "partial: reads as a public feat, but the crowd tiers are tiny distant figures and the target flare is missing"}
 
 
 def build(k):

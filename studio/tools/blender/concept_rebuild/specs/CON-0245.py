@@ -19,7 +19,7 @@ CHECKLIST = [
     dict(item="Low river-level extreme-wide perspective looking up into the vault", src="camera", cam=dict(z_max=1.5, pitch_min=4, lens_max=28)),
     dict(item="Near-total darkness lit by cool cyan pinpoints, violet bounce and one warm amber core", src="lighting / palette", visual=True),
 ]
-VISUAL = {7: "pending"}
+VISUAL = {7: "partial: near-black cavern with a dense cyan glowworm vault and one amber torch alcove; violet bounce barely reads, the silhouette is small and partly lost against the alcove glow"}
 
 
 def build(k):
@@ -76,19 +76,19 @@ def build(k):
         k.tag(o, "torch")
     k.light("POINT", (0, 40.6, 5.6), color=(1.0, 0.5, 0.15), energy=900, size=0.3)
     # glowworm vault: thousands of cyan pinpoints on the ceiling, some violet/emerald
-    pts = a4.dome_points(C, R, 7000, zmin=0.2, ymin=-0.6, inset=0.93, seed=2)
-    k.tag(a4.point_glows(k, pts, r=(0.04, 0.1), color=(0.05, 0.85, 1.0), strength=14, seed=1, name="glowworms"), "glowworms")
+    pts = a4.dome_points(C, R, 4500, zmin=0.2, ymin=-0.6, inset=0.93, seed=2)
+    k.tag(a4.point_glows(k, pts, r=(0.04, 0.1), color=(0.05, 0.85, 1.0), strength=5, seed=1, name="glowworms"), "glowworms")
     pts2 = a4.dome_points(C, R, 900, zmin=0.15, ymin=-0.4, inset=0.92, seed=7)
-    k.tag(a4.point_glows(k, pts2, r=(0.04, 0.1), color=(0.2, 1.0, 0.6), strength=10, seed=3, name="glowworms_em"), "glowworms")
+    k.tag(a4.point_glows(k, pts2, r=(0.04, 0.1), color=(0.2, 1.0, 0.6), strength=4, seed=3, name="glowworms_em"), "glowworms")
     # dangling glowworm threads near the camera
     thr = []
     for i in range(60):
         x, y = rnd.uniform(-12, 12), rnd.uniform(6, 30)
         z1 = 24 - abs(x) * 0.6
         thr.append((x, y, z1 - rnd.uniform(0.5, 3)))
-    k.tag(a4.point_glows(k, thr, r=(0.06, 0.12), color=(0.1, 0.9, 1.0), strength=40, seed=4, name="glowworm_drops"), "glowworms")
+    k.tag(a4.point_glows(k, thr, r=(0.06, 0.12), color=(0.1, 0.9, 1.0), strength=12, seed=4, name="glowworm_drops"), "glowworms")
     # cool cyan bounce from the vault and soft violet fill
-    k.light("AREA", (0, 30, 22), color=(0.2, 0.8, 1.0), energy=500, size=30, target=(0, 30, 0))
-    k.light("AREA", (-10, 10, 6), color=(0.5, 0.35, 1.0), energy=600, size=10, target=(0, 36, 3))
-    k.camera((0.3, -2.0, 0.6), (0, 36, 9.5), lens=18, dof_target=(0, 36, 5), fstop=11)
-    k.post(mist=(20, 60, (0.02, 0.08, 0.11), 0.25), bloom=0.6, bloom_threshold=1.0, vignette=0.35, contrast=8, saturation=1.1)
+    k.light("AREA", (0, 30, 22), color=(0.2, 0.8, 1.0), energy=90, size=30, target=(0, 30, 0))
+    k.light("AREA", (-10, 10, 6), color=(0.5, 0.35, 1.0), energy=150, size=10, target=(0, 36, 3))
+    k.camera((0.3, 11.0, 0.7), (0, 36, 7.5), lens=24, dof_target=(0, 36, 5), fstop=11)
+    k.post(mist=(20, 60, (0.02, 0.08, 0.11), 0.25), bloom=0.45, bloom_threshold=1.2, vignette=0.35, contrast=8, saturation=1.1)

@@ -158,3 +158,40 @@ def rocks(k, center, spread, n, r=(0.6, 1.6), m=None, seed=0, name="rock", flat=
         k.displace(o, rr * 0.35, rr * 0.8, seed + i)
         out.append(o)
     return out
+
+
+def figures(k, x0, x1, y0, y1, n, m, seed=0, h=(1.55, 1.8), name="pilgrim"):
+    """cheap robed standing people (tapered robe + shoulders + head) scattered in a box: crowd silhouettes"""
+    import random
+    rnd = random.Random(seed)
+    P = []
+    for i in range(n):
+        x, y, hh = rnd.uniform(x0, x1), rnd.uniform(y0, y1), rnd.uniform(*h)
+        P.append(k.cyl(f"{name}{i}_robe", 0.26 * hh / 1.7, hh * 0.82, (x, y, 0), m, seg=8, r2=0.17 * hh / 1.7))
+        P.append(k.sphere(f"{name}{i}_head", 0.11 * hh / 1.7, (x, y, hh * 0.9), m, seg=8))
+    return k.join(P, name)
+
+
+def lattice(k, p0, p1, h, m, cell=0.28, bar=0.06, depth=0.12, base=0.0, name="jaali"):
+    """carved jaali screen: a grid of square bars between p0 and p1 (x/y floor points), height h, on a solid plinth"""
+    from mathutils import Vector
+    p0, p1 = Vector(p0), Vector(p1)
+    L = (p1 - p0).length
+    ang = math.atan2(p1.y - p0.y, p1.x - p0.x)
+    P = []
+    nx, nz = max(1, int(L / cell)), max(1, int(h / cell))
+    for i in range(nx + 1):
+        P.append(k.box(f"{name}_v{i}", (bar, depth, h), (i * L / nx, 0, base + h / 2), m))
+    for j in range(nz + 1):
+        P.append(k.box(f"{name}_h{j}", (L, depth, bar), (L / 2, 0, base + j * h / nz), m))
+    for i in range(nx):                                  # diagonal cross in every other cell (carved look)
+        for j in range(nz):
+            if (i + j) % 2 == 0:
+                P.append(k.box(f"{name}_d{i}_{j}", (cell * 1.2, depth * 0.8, bar * 0.6),
+                               ((i + 0.5) * L / nx, 0, base + (j + 0.5) * h / nz), m, rot=(0, 45, 0)))
+    if base > 0:
+        P.append(k.box(f"{name}_plinth", (L, depth * 2.5, base), (L / 2, 0, base / 2), m))
+    o = k.join(P, name)
+    o.location = (p0.x, p0.y, 0)
+    o.rotation_euler = (0, 0, ang)
+    return o

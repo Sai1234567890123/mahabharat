@@ -340,3 +340,48 @@ def stripe_mat(name, c1, c2, n=3, axis="X", lo=-0.5, hi=0.5):
     nt.links.new(gt.outputs[0], mx.inputs["Factor"])
     nt.links.new(mx.outputs["Result"], b.inputs["Base Color"])
     return m
+
+
+# ----------------------------------------------------------------------------------------------- wave 3 helpers
+def bamboo_grove(k, center, extent, n=120, h=(7, 12), r=(0.05, 0.11), m=None, node_m=None, avoid=(), seed=0, name="bamboo",
+                 leaves=None, leaf_scale=(1.4, 1.0, 0.45)):
+    """instanced-looking bamboo grove: tall thin segmented culms with node rings (+ optional leaf tufts), joined"""
+    import random as _r
+    rnd = _r.Random(seed)
+    P = []
+    cx, cy = center
+    ex, ey = extent
+    i = 0
+    tries = 0
+    while i < n and tries < n * 10:
+        tries += 1
+        x = cx + rnd.uniform(-ex, ex); y = cy + rnd.uniform(-ey, ey)
+        if any((x - ax) ** 2 + (y - ay) ** 2 < ar ** 2 for ax, ay, ar in avoid):
+            continue
+        hh = rnd.uniform(*h); rr = rnd.uniform(*r)
+        lean = (rnd.uniform(-4, 4), rnd.uniform(-4, 4), 0)
+        P.append(k.cyl(f"{name}{i}", rr, hh, (x, y, 0), m, seg=8, r2=rr * 0.8, rot=lean))
+        seg = rnd.uniform(0.6, 0.9)
+        z = seg
+        while z < hh * 0.9:
+            dx = math.tan(math.radians(lean[1])) * z; dy = -math.tan(math.radians(lean[0])) * z
+            P.append(k.torus(f"{name}{i}_n{int(z*10)}", rr * 1.02, rr * 0.18, (x + dx, y + dy, z), node_m or m, seg=10, minor=4))
+            z += seg
+        if leaves is not None:
+            for j in range(3):
+                zz = hh * rnd.uniform(0.55, 0.95)
+                dx = math.tan(math.radians(lean[1])) * zz; dy = -math.tan(math.radians(lean[0])) * zz
+                P.append(k.sphere(f"{name}{i}_lf{j}", rnd.uniform(0.6, 1.1), (x + dx + rnd.uniform(-0.4, 0.4), y + dy, zz), leaves,
+                                  seg=8, scale=leaf_scale))
+        i += 1
+    return k.join(P, name)
+
+
+def flat_panel(k, name, w, h, center, cam_loc, m):
+    """upright flat graphic panel facing cam_loc (alias of facing_plane with plane rotated upright)"""
+    o = k.plane(name, w, h, (0, 0, 0), m)
+    c = Vector(center)
+    o.location = c
+    d = Vector(cam_loc) - c
+    o.rotation_euler = d.to_track_quat("Z", "Y").to_euler()
+    return o

@@ -61,7 +61,7 @@ def load_spec(cid):
     return mod
 
 
-def run(cid, samples=None, scale=100, out=OUT, skip_check=False):
+def run(cid, samples=None, scale=100, out=OUT, skip_check=False, check_only=False):
     out.mkdir(parents=True, exist_ok=True)
     mod = load_spec(cid)
     kit.reset()
@@ -84,8 +84,12 @@ def run(cid, samples=None, scale=100, out=OUT, skip_check=False):
     sc.render.filepath = str(out / f"{cid}.png")
     sc.render.image_settings.file_format = "PNG"
     t2 = time.time()
-    bpy.ops.render.render(write_still=True)
-    result["render_s"] = round(time.time() - t2, 1)
+    if check_only and (out / f"{cid}.png").exists():     # re-score an existing render (checker changed), no beauty pass
+        prev = out / f"{cid}.json"
+        result["render_s"] = json.loads(prev.read_text()).get("render_s") if prev.exists() else None
+    else:
+        bpy.ops.render.render(write_still=True)
+        result["render_s"] = round(time.time() - t2, 1)
     result["samples"], result["scale"] = sc.cycles.samples, scale
     t = targets.load().get(cid, {})
     png = out / f"{cid}.png"
@@ -127,6 +131,7 @@ def main():
     ap.add_argument("--out", default=str(OUT))
     ap.add_argument("--skip-existing", action="store_true")
     ap.add_argument("--preview", action="store_true", help="half size, 8 samples, written to OUT/preview")
+    ap.add_argument("--check-only", action="store_true", help="rebuild the scene and re-score the existing PNG, no render")
     a = ap.parse_args(argv)
     ids = list(a.ids)
     if a.all or a.range:
@@ -141,7 +146,7 @@ def main():
             continue
         try:
             with render_slot():
-                run(cid, a.samples, a.scale, out)
+                run(cid, a.samples, a.scale, out, check_only=a.check_only)
         except Exception as e:  # keep the batch going; the failure is recorded
             import traceback
             traceback.print_exc()

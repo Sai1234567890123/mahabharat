@@ -19,7 +19,7 @@ CHECKLIST = [
     dict(item="High-altitude three-quarter aerial looking slightly down", src="camera / style camera_angle", cam=dict(z_min=150, pitch_max=-5, pitch_min=-35)),
     dict(item="Slate-blue valley mist vs warm amber-gold sun, charcoal cliff, cream cloud, white temple accents", src="lighting / palette", visual=True),
 ]
-VISUAL = {7: "pending"}
+VISUAL = {7: "partial: charcoal crag, white shrine, green valley with slate mist and warm sun present; clouds read as flat pale puffs and the god-ray cards as a beige wedge top-left, valley terrain faceted"}
 
 
 def build(k):
@@ -65,29 +65,27 @@ def build(k):
         k.tag(o, "shrine")
     k.tag(k.cyl("flagpole", 0.2, 8, (4, 0, 226), k.mat("pole", (0.2, 0.1, 0.05))), "shrine")
     # cloud deck below the summit, lit warm on top
-    cloud = k.mat("cloud_cream", (0.85, 0.78, 0.7), rough=1.0)
+    cloud = k.mat_noise("cloud_cream", (0.42, 0.4, 0.42), (0.75, 0.66, 0.55), scale=0.02, rough=1.0, bump=0.3)
     cl = []
-    for i in range(46):
-        x, y = rnd.uniform(-1500, 1500), rnd.uniform(-200, 2600)
-        if abs(x) < 120 and abs(y) < 120:
-            continue
-        r = rnd.uniform(60, 160)
-        o = k.sphere(f"cloud{i}", r, (x, y, rnd.uniform(110, 170)), cloud, seg=16, scale=(1.6, 1.2, 0.35))
+    for i in range(40):
+        x, y = rnd.uniform(-1600, 1600), rnd.uniform(250, 2800)
+        r = rnd.uniform(40, 110)
+        o = k.sphere(f"cloud{i}", r, (x, y, rnd.uniform(60, 110)), cloud, seg=16, scale=(1.5, 1.1, 0.3))
         k.displace(o, strength=r * 0.3, size=r * 0.4, seed=i)
         cl.append(o)
     for o in cl:
         k.tag(o, "clouds")
     # crepuscular rays from the low sun through the cloud breaks
     sun_far = Vector((-0.85, 0.5, 0.12)) * 3000
-    for o in k.light_rays(sun_far, (300, 600, 60), n=10, length=2800, spread=4.0, width=(20, 80), color=(1.0, 0.72, 0.35),
-                          strength=0.35, seed=3, name="rays"):
+    for o in k.light_rays(sun_far, (150, 700, 0), n=12, length=3200, spread=6.0, width=(40, 160), color=(1.0, 0.72, 0.35),
+                          strength=0.6, seed=3, name="rays"):
         k.tag(o, "rays")
     # birds: small dark chevrons soaring off the cliff
     bird_m = k.mat("bird", (0.02, 0.02, 0.02), 0.9)
     for i in range(9):
-        p = Vector((rnd.uniform(-160, -40), rnd.uniform(-260, -120), rnd.uniform(220, 260)))
+        p = Vector((rnd.uniform(-120, -20), rnd.uniform(-180, -80), rnd.uniform(215, 250)))
         sz = rnd.uniform(2.5, 4)
         k.tag(k.ribbon(f"bird{i}", [p + Vector((-sz, 0, sz * 0.35)), p, p + Vector((sz, 0, sz * 0.35))], [sz * 0.25, sz * 0.35, sz * 0.25],
                        bird_m, up=(0, 1, 0)), "birds")
-    k.camera((-330, -470, 360), (0, 0, 175), lens=32, clip_end=12000)
+    k.camera((-190, -300, 300), (10, 60, 140), lens=30, clip_end=12000)
     k.post(mist=(250, 1800, (0.42, 0.5, 0.62), 0.75), bloom=0.5, bloom_threshold=1.0, vignette=0.25, contrast=8, saturation=1.05)

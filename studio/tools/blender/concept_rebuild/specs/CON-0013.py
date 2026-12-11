@@ -20,7 +20,7 @@ CHECKLIST = [
     dict(item="Grandiose, vertiginous, triumphant mood; cel-shaded anime look", src="vfx / style", visual=True),
 ]
 TARGET_CELL = None
-VISUAL = {6: "pending", 7: "pending"}
+VISUAL = {6: "partial: warm torch up-light on sandstone, chakra and hero reads strongly; sky is purple/violet with flat posterized bands rather than a clean cool indigo, warm side over-dominates", 7: "partial: giant chakra lattice + hero at rail + torch army below reads grand and high; hero lift pose reads weakly (arms not clearly overhead), torch army is a glowing carpet, cel look ok"}
 
 
 def build(k):
@@ -28,7 +28,7 @@ def build(k):
     from mathutils import Vector
     k.render_setup(samples=20, style="anime", exposure=0.0)
     k.world_sky(zenith=(0.02, 0.025, 0.09), horizon=(0.18, 0.16, 0.32), ground=(0.03, 0.02, 0.03), strength=0.9, stars=0.5,
-                sun_dir=Vector((0.4, -1.0, 0.12)).normalized(), sun_color=(0.8, 0.7, 1.0), sun_glow=2.0, glow_size=0.2)
+                sun_dir=Vector((0.4, -1.0, 0.12)).normalized(), sun_color=(0.8, 0.7, 1.0), sun_glow=0.4, glow_size=0.04)
     k.sun(azimuth=20, elevation=25, color=(0.45, 0.5, 1.0), strength=1.0)
     k.ground(c1=(0.06, 0.045, 0.035), c2=(0.11, 0.08, 0.06), scale=0.4)
     sand = k.mat_noise("sandstone", (0.45, 0.27, 0.14), (0.65, 0.42, 0.24), scale=3, rough=0.8, bump=0.4)
@@ -44,10 +44,11 @@ def build(k):
     for o in B:
         k.tag(o, "balcony")
     # giant Surya-chakra lattice window in the wall beside the hero (stone wheel with 24 spokes)
-    wheel = k.wheel((-6.0, -1.0, Z + 4.4), r=4.2, spokes=24, m=sand, rim_m=sand, face=0, name="surya_chakra")
+    wheel = k.wheel((7.0, -8.0, Z + 3.0), r=5.0, spokes=24, m=sand, rim_m=sand, face=90, name="surya_chakra")
     k.tag(wheel, "chakra")
-    glow = k.disc("chakra_glow", 4.0, (-6.6, -1.0, Z + 4.4), k.emission("chakra_glow_m", (1.0, 0.6, 0.25), 2.5), rot=(0, 90, 0))
-    k.tag(glow, "chakra")
+    pier = k.box("chakra_pier", (3.0, 3.0, Z - 2.0), (7.0, -8.0, (Z - 2.0) / 2), sand)
+    k.tag(pier, "balcony")
+    k.light("POINT", (7.0, -6.5, Z + 3.0), color=(1.0, 0.55, 0.2), energy=3000, size=2)
     # hero: overhead lift at the rail
     k.hero("arjuna", (0.6, -1.2, Z), face=-10, pose_name="arms_raised", tag_name="hero")
     # torches on the balustrade posts (warm up-light)
@@ -61,9 +62,9 @@ def build(k):
     rnd = random.Random(2)
     flames = k.emission("army_flame", (1.0, 0.5, 0.12), 40)
     A = []
-    for i in range(420):
+    for i in range(650):
         x, y = rnd.uniform(-40, 40), rnd.uniform(-90, -22)
-        A.append(k.sphere(f"army_t{i}", 0.35, (x, y, 2.2), flames, seg=6))
+        A.append(k.sphere(f"army_t{i}", 0.6, (x, y, 2.2), flames, seg=6))
     army = k.join(A, "army_torches")
     army.visible_shadow = False
     k.tag(army, "army")
@@ -77,6 +78,6 @@ def build(k):
     G = [k.spire((-38, -60, 0), h=48, r=7, m=sand, name="gopuram_l"), k.spire((40, -75, 0), h=42, r=6, m=sand, name="gopuram_r")]
     for o in G:
         k.tag(o, "gopuram")
-    k.camera((2.5, 2.4, Z + 3.2), (-1.5, -24.0, Z - 2.5), lens=20, roll=-6)
+    k.camera((2.5, 2.4, Z + 3.2), (0.0, -24.0, Z - 8.0), lens=20, roll=-6, shift=(0, 0.07))
     k.post(mist=(30, 110, (0.12, 0.1, 0.25), 0.45), bloom=0.9, bloom_threshold=0.8, posterize=9, ink=0.9, vignette=0.35,
            saturation=1.15)

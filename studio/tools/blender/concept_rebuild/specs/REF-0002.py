@@ -21,7 +21,7 @@ CHECKLIST = [
     dict(item="Violent thermal turbulence, plunging energy", src="atmosphere / motion", visual=True),
 ]
 TARGET_CELL = None
-VISUAL = {6: "pending", 7: "pending"}
+VISUAL = {6: "partial: obsidian black frame vs orange trail and cyan head reads; storm clouds almost invisible (pure black), blue rim on warriors too faint", 7: "partial: diagonal plunge and spark spray read; GATE FAIL after 3 previews: astra head mostly hidden behind cyan spark cloud (0.001), trail 0.035 < 0.04; warriors read as dark leg-columns, not clearly shielding eyes"}
 
 
 def build(k):
@@ -31,27 +31,27 @@ def build(k):
     k.world_sky(zenith=(0.004, 0.004, 0.01), horizon=(0.05, 0.03, 0.05), ground=(0.01, 0.01, 0.01), strength=0.6)
     k.ground(c1=(0.05, 0.035, 0.025), c2=(0.1, 0.07, 0.05), scale=0.6)
     # astra: plunging from upper right toward the field far ahead-left
-    tip = Vector((-2.0, 40.0, 26.0))
+    tip = Vector((-1.0, 24.0, 15.0))
     d = Vector((-0.55, 0.15, -0.82)).normalized()          # travel direction
     gold = k.mat("astra_gold", (1.0, 0.7, 0.3), 0.25, metal=1.0, emit=(1.0, 0.6, 0.2), emit_strength=6)
-    shaft = k.cyl("astra_shaft", 0.12, 7.0, (0, 0, 0), gold, seg=10)
+    shaft = k.cyl("astra_shaft", 0.22, 7.0, (0, 0, 0), gold, seg=10)
     shaft.location = tip - d * 7.6
     shaft.rotation_euler = d.to_track_quat("Z", "Y").to_euler()
-    head = k.cyl("astra_head", 0.35, 1.2, (0, 0, 0), k.emission("astra_head_m", (1.0, 0.9, 0.6), 30), seg=10, r2=0.0)
-    head.location = tip - d * 0.8
+    head = k.cyl("astra_head", 0.7, 2.4, (0, 0, 0), k.emission("astra_head_m", (1.0, 0.9, 0.6), 30), seg=10, r2=0.0)
+    head.location = tip - d * 1.6
     head.rotation_euler = shaft.rotation_euler
     for o in (shaft, head):
         k.tag(o, "astra")
     # cyan plasma sheath around the head + electric sparks
-    sheath = k.cyl("plasma_sheath", 1.3, 3.5, (0, 0, 0), k.glow_falloff("plasma_m", (0.35, 0.85, 1.0), 8, 1.5), seg=24, r2=0.1)
-    sheath.location = tip - d * 2.8
+    sheath = k.cyl("plasma_sheath", 1.6, 4.0, (0, 0, 0), k.glow_falloff("plasma_m", (0.35, 0.85, 1.0), 8, 1.5), seg=24, r2=0.1)
+    sheath.location = tip - d * 7.0
     sheath.rotation_euler = shaft.rotation_euler
     sheath.visible_shadow = False
     k.tag(sheath, "plasma")
-    k.tag(a1.embers(k, tuple(tip - d * 3), (3, 3, 3), n=60, color=(0.4, 0.9, 1.0), strength=25, seed=5, name="cyan_sparks",
+    k.tag(a1.embers(k, tuple(tip - d * 3), (3, 3, 3), n=110, color=(0.4, 0.9, 1.0), strength=25, seed=5, name="cyan_sparks",
                     length=(0.4, 1.4), width=(0.03, 0.07), dir=tuple(-d)), "plasma")
     # thermal trail: nested glowing cones widening back up the path
-    for i, (r0, L, c, s) in enumerate(((2.2, 40, (1.0, 0.45, 0.08), 6), (4.5, 55, (1.0, 0.3, 0.05), 3.0), (8.0, 70, (0.7, 0.12, 0.03), 1.4))):
+    for i, (r0, L, c, s) in enumerate(((3.2, 40, (1.0, 0.45, 0.08), 6), (6.5, 55, (1.0, 0.3, 0.05), 3.0), (11.0, 70, (0.7, 0.12, 0.03), 1.4))):
         cone = k.cyl(f"trail{i}", r0, L, (0, 0, 0), k.glow_falloff(f"trail_m{i}", c, s, 1.6), seg=32, r2=0.3)
         cone.location = tip - d * (1.5 + L)
         cone.rotation_euler = d.to_track_quat("Z", "Y").to_euler()
@@ -60,15 +60,15 @@ def build(k):
     k.tag(a1.embers(k, tuple(tip - d * 20), (8, 8, 12), n=120, color=(1.0, 0.5, 0.12), strength=18, seed=6, name="trail_embers",
                     length=(0.5, 1.6), width=(0.05, 0.12), dir=tuple(d)), "trail")
     for j, t in enumerate((4, 18, 36)):
-        k.light("POINT", tuple(tip - d * t), color=(1.0, 0.45, 0.12), energy=4e5 / (1 + j), size=3)
+        k.light("POINT", tuple(tip - d * t), color=(1.0, 0.45, 0.12), energy=5e4 / (1 + j), size=3)
     # storm clouds: black-violet masses, under-lit by the fire
-    cm = k.mat_noise("storm", (0.02, 0.015, 0.03), (0.09, 0.06, 0.1), scale=0.5, rough=1.0, bump=0.3)
+    cm = k.mat_noise("storm", (0.04, 0.03, 0.055), (0.16, 0.1, 0.17), scale=0.5, rough=1.0, bump=0.3)
     rnd = random.Random(4)
     C = []
-    for i in range(16):
-        p = (rnd.uniform(-40, 40), rnd.uniform(45, 110), rnd.uniform(30, 90))
-        c = k.sphere(f"cloud{i}", 1.0, p, cm, seg=20, scale=(rnd.uniform(14, 26), rnd.uniform(8, 14), rnd.uniform(6, 10)))
-        k.displace(c, 3.0, 4.0, seed=i)
+    for i in range(40):
+        p = (rnd.uniform(-60, 60), rnd.uniform(60, 130), rnd.uniform(30, 110))
+        c = k.sphere(f"cloud{i}", 1.0, p, cm, seg=24, scale=(rnd.uniform(9, 18), rnd.uniform(7, 12), rnd.uniform(6, 10)))
+        k.displace(c, 6.0, 2.0, seed=i)
         C.append(c)
     for o in C:
         o.visible_shadow = False
@@ -76,12 +76,12 @@ def build(k):
     # warriors below, bracing / shielding eyes, rim-lit
     wm = k.mat("warrior_m", (0.05, 0.035, 0.03), 0.7)
     for i, (x, y) in enumerate(((-1.6, 1.0), (0.9, 1.6), (2.4, 0.6), (-3.0, 2.4), (0.0, 3.5))):
-        k.tag(a1.raised_hands_figure(k, (x, y, 0), wm, face=180 + rnd.uniform(-20, 20), h=rnd.uniform(1.7, 1.85), seed=i,
+        k.tag(a1.raised_hands_figure(k, (x, y + 2.5, 0), wm, face=180 + rnd.uniform(-20, 20), h=rnd.uniform(1.7, 1.85), seed=i,
                                      name=f"brace{i}"), "warriors")
     ch = k.kit("krk_rank_chariot", (5.5, 9, 0), face=150, m=wm)
     k.tag(ch, "warriors")
     k.soldier_line(-14, 12, 16, 12, kind="krk_kaurava_soldier", m=k.silhouette_mat("far_sil"), seed=2, face=180, jitter=1.2,
                    tag_name="warriors")
     k.light("AREA", (0, 30, 4), color=(0.3, 0.6, 1.0), energy=3000, size=10, target=(0, 1, 1.5))   # blue plasma rim
-    k.camera((0.5, -4.5, 1.2), (-1.0, 40.0, 18.0), lens=22, roll=14)
+    k.camera((0.5, -4.5, 1.2), (-1.0, 40.0, 19.0), lens=22, roll=14)
     k.post(mist=(40, 120, (0.1, 0.05, 0.06), 0.3), bloom=1.0, bloom_threshold=0.8, vignette=0.4, contrast=12, saturation=1.15)

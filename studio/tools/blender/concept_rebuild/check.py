@@ -51,10 +51,21 @@ def is_volume(o):
     return False
 
 
+def is_see_through(o):
+    """soft glows (glow_falloff, alpha cards): a Transparent BSDF anywhere in the surface tree. They render see-through,
+    so like volumes they are scored in the second pass and never hide a hero standing inside or behind them."""
+    for ms in getattr(o, "material_slots", []):
+        m = ms.material
+        if m and m.node_tree and any(n.type == "BSDF_TRANSPARENT" for n in m.node_tree.nodes):
+            return True
+    return False
+
+
 def coverage():
-    """surface tags in one ID pass; volume tags (dust, cloud, fog) in a second pass so they don't hide what is behind"""
+    """surface tags in one ID pass; volume and see-through glow tags (dust, cloud, fog, halos) in a second pass so
+    they don't hide what is behind"""
     sc = bpy.context.scene
-    vols = {o for o in sc.objects if "tag" in o.keys() and is_volume(o)}
+    vols = {o for o in sc.objects if "tag" in o.keys() and (is_volume(o) or is_see_through(o))}
     by_index, (w, h) = _id_pass(lambda o: o not in vols)
     if vols:
         vb, _ = _id_pass(lambda o: o in vols)
@@ -85,7 +96,10 @@ def _id_pass(keep):
             o.hide_render = True
             hidden.append(o)
     vl.material_override = _id_material()
-    r.resolution_x, r.resolution_y, r.resolution_percentage = ID_W, ID_H, 100
+    # follow the frame's aspect: 9:16 reels get a 180x320 pass (a fixed 320x180 pass only saw their middle band)
+    portrait = saved["y"] > saved["x"]
+    r.resolution_x, r.resolution_y = (ID_H, ID_W) if portrait else (ID_W, ID_H)
+    r.resolution_percentage = 100
     r.use_freestyle = False
     r.use_compositing = False
     sc.view_settings.view_transform = "Standard"
@@ -97,7 +111,7 @@ def _id_pass(keep):
     r.filter_size = 0.01
     sc.camera.data.dof.use_dof = False
     sc.world = None
-    tmp = os.path.join(tempfile.gettempdir(), "concept_id_pass.png")
+    tmp = os.path.join(tempfile.gettempdir(), f"concept_id_pass_{os.getpid()}.png")   # per build: agents share /tmp
     r.image_settings.file_format = "PNG"
     r.image_settings.color_mode = "RGB"
     r.image_settings.color_depth = "8"

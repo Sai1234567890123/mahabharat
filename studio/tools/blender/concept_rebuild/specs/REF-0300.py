@@ -18,7 +18,7 @@ CHECKLIST = [
     dict(item="Flat frontal 2D card framing", src="camera_angle", cam=dict(pitch_min=-3, pitch_max=3)),
     dict(item="Pure black with warm gold emissive serif lettering, no 3D environment", src="lighting / palette / atmosphere", visual=True),
 ]
-VISUAL = {5: "pending"}
+VISUAL = {5: "pass: pitch-black card, warm emissive gold serif lettering stacked on the left with a faint chakra emblem and sparse flecks; no environment"}
 
 FONT = "/usr/share/fonts/truetype/liberation/LiberationSerif-Regular.ttf"
 FONT_B = "/usr/share/fonts/truetype/liberation/LiberationSerif-Bold.ttf"
@@ -67,5 +67,5 @@ def build(k):
                   name="emblem_flecks"), "emblem")
     k.light("AREA", (-3.0, -4, 3.5), color=(1.0, 0.85, 0.6), energy=600, size=3, target=(-1, 0, 0.5))
     k.light("AREA", (2.5, -3, -1), color=(1.0, 0.6, 0.3), energy=200, size=2, target=(-1, 0, 0.5))
-    k.camera((0, -14, 0.9), (0, 0, 0.9), lens=55)
+    k.camera((-0.5, -12, 1.0), (-0.5, 0, 1.0), lens=55)
     k.post(bloom=0.5, bloom_threshold=0.7, vignette=0.2, contrast=6)

@@ -1303,11 +1303,11 @@
    "lens_mm": 35,
    "camera_move": "locked",
    "action": "Mahadeva appears, smiling: none is dearer to him than Krishna, for whom he protected the Panchalas; but time has afflicted them. He gives Ashvatthama a polished sword and enters his body; Ashvatthama blazes with energy, unseen beings at his right and left.",
-   "frame": "Locked centre frame: Mahadeva standing in the fire, calm, smiling, ash-pale, crescent moon in his hair, trident at his side; Ashvatthama before him, then alone, glowing, a sword in his hand.",
+   "frame": "Locked centre frame: Mahadeva standing in the fire, calm, smiling, ash-pale, crescent moon in his hair, trident at his side; Ashvatthama before him, then alone, a sword in his hand, a 2D energy aura flickering behind him (never on his skin).",
    "motion": [
     "0-12s: Mahadeva speaks",
     "12-17s: he hands down a sword and dissolves into Ashvatthama as light",
-    "17-22s: Ashvatthama turns toward the gate, a glow on his skin, faint shapes at his flanks"
+    "17-22s: Ashvatthama turns toward the gate, a 2D energy aura around him, never on his skin, faint shapes at his flanks"
    ],
    "sound": "Fire drops to a hush; Mahadeva's voice with a soft natural reverb; a low bell when he enters.",
    "dialogue": [
@@ -1363,7 +1363,7 @@
    "lens_mm": 50,
    "camera_move": "locked",
    "action": "At the gate Ashvatthama whispers to Kripa and Kritavarma: he will go through the camp like Yama; let no man escape them.",
-   "frame": "Three heads close together in torchlight at the gate, Ashvatthama's face lit by his own faint glow, the two older men grim.",
+   "frame": "Three heads close together in torchlight at the gate, Ashvatthama's face rim-lit by the faint 2D aura behind him, the two older men grim.",
    "motion": [
     "0-15s: locked; he whispers, they nod"
    ],
@@ -2449,7 +2449,7 @@
    "lens_mm": 35,
    "camera_move": "slow crane up",
    "action": "He gives up his life content; the light lifts from his face. The three embrace him again, gaze at him, and mount their cars.",
-   "frame": "The dawn sun rising behind the group, a column of pale gold light lifting from the king's still face; the three standing, then turning to their chariots.",
+   "frame": "The dawn sun rising behind the group, a column of pale gold light rising above the king's still form; the three standing, then turning to their chariots.",
    "motion": [
     "0-8s: the light leaves his face (death shown by light only)",
     "8-16s: crane up as the three mount and go"
@@ -3553,7 +3553,7 @@
    "lens_mm": 50,
    "camera_move": "locked",
    "action": "Ashvatthama answers that with Vyasa alone among men he shall live. He lifts his face; the gem leaves his brow as a slow bead of white light, no wound: only a small smooth pale mark is left (passport lock). The light drifts into Bhima's open hands. He walks alone into the forest.",
-   "frame": "Medium frame, never a close-up of hands: Ashvatthama RIGHT facing left, head raised, a bead of light rising off his forehead and floating across to Bhima LEFT, whose palms are open; Vyasa CENTRE back. Where the gem was, a small smooth pale mark; no wound. His skin loses its glow.",
+   "frame": "Medium frame, never a close-up of hands: Ashvatthama RIGHT facing left, head raised, a bead of light rising off his forehead and floating across to Bhima LEFT, whose palms are open; Vyasa CENTRE back. Where the gem was, a small smooth pale mark; no wound. The faint aura behind him fades.",
    "motion": [
     "0-6s: he speaks to Vyasa",
     "6-12s: the light leaves his brow and floats across",

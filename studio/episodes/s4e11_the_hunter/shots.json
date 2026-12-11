@@ -1091,7 +1091,7 @@
    "lens_mm": 85,
    "camera_move": "slow push-in",
    "action": "Arjuna sees an ascetic blazing with brilliance under the tree.",
-   "frame": "@indra disguised as an ascetic: thin, tawny-skinned, matted locks, blazing with a brahmin's brilliance, seated on a rock under a great tree. Soft halo of light around him in the tree's shade, leaves drifting.",
+   "frame": "@indra disguised as an ascetic: thin, tawny-skinned, matted locks, a brahmin's brilliance shown as a white-gold rim light, seated on a rock under a great tree. Soft halo of light around him in the tree's shade, leaves drifting.",
    "motion": [
     "0-12s: slow push-in; the ascetic smiles."
    ],
@@ -1787,7 +1787,7 @@
    "lens_mm": 50,
    "camera_move": "slow pull-back",
    "action": "The god of gods walks down in the form of a Kirata hunter.",
-   "frame": "@kirata_shiva as the Kirata hunter: a huge stalwart form, skin glowing gold like a golden tree, a hunter's dress of hide and leaves, hair bound with a forest vine, a long dark bow and arrows like snakes; no third eye, no trident, no blue throat while disguised. Front three-quarter, walking toward camera between pines, sunlight catching his gold skin.",
+   "frame": "@kirata_shiva as the Kirata hunter: a huge stalwart form, weathered bronze-gold skin like a golden tree in low sun, with a satin sheen and no glow, a hunter's dress of hide and leaves, hair bound with a forest vine, a long dark bow and arrows like snakes; no third eye, no trident, no blue throat while disguised. Front three-quarter, walking toward camera between pines, sunlight catching his gold skin.",
    "motion": [
     "0-6s: close on the face, calm and amused.",
     "6-16s: pull back to reveal the huge figure and the long bow."
@@ -2328,7 +2328,7 @@
    "lens_mm": 85,
    "camera_move": "locked off",
    "action": "The Kirata smiles and answers softly: what is a prince brought up in luxury doing alone in this forest?",
-   "frame": "@kirata_shiva as the Kirata hunter: a huge stalwart form, skin glowing gold like a golden tree, a hunter's dress of hide and leaves, hair bound with a forest vine, a long dark bow and arrows like snakes; no third eye, no trident, no blue throat while disguised. Close-up, amused eyes, gold skin glowing, sun flare at the edge of his head.",
+   "frame": "@kirata_shiva as the Kirata hunter: a huge stalwart form, weathered bronze-gold skin like a golden tree in low sun, with a satin sheen and no glow, a hunter's dress of hide and leaves, hair bound with a forest vine, a long dark bow and arrows like snakes; no third eye, no trident, no blue throat while disguised. Close-up, amused eyes, warm rim light and a satin sheen on his gold skin, sun flare at the edge of his head.",
    "motion": [
     "0-14s: he speaks gently, smiling."
    ],
@@ -3027,7 +3027,7 @@
    "lens_mm": 50,
    "camera_move": "slow orbit",
    "action": "They grapple chest to chest; the pressure is so great their bodies smoke like charcoal in fire.",
-   "frame": "Arjuna LEFT and the Kirata RIGHT locked in a clinch, arms around each other; thin smoke rising off their shoulders, ember glow at the edges of the skin (2D), cool dusk light.",
+   "frame": "Arjuna LEFT and the Kirata RIGHT locked in a clinch, arms around each other; thin smoke rising off their shoulders, 2D ember sparks drifting in the air around them (smoke and embers in the air, never glowing skin), cool dusk light.",
    "motion": [
     "0-16s: slow orbit; smoke thickens; Arjuna's feet slide back in the snow."
    ],
@@ -3265,7 +3265,7 @@
    "lens_mm": 85,
    "camera_move": "slow push-in",
    "action": "Arjuna sees the same garland he offered now hanging from the Kirata's head.",
-   "frame": "@kirata_shiva as the Kirata hunter: a huge stalwart form, skin glowing gold like a golden tree, a hunter's dress of hide and leaves, hair bound with a forest vine, a long dark bow and arrows like snakes; no third eye, no trident, no blue throat while disguised. Close-up on his calm face and crown of hair, with the same white and yellow flower garland now resting on it; dusk gold light.",
+   "frame": "@kirata_shiva as the Kirata hunter: a huge stalwart form, weathered bronze-gold skin like a golden tree in low sun, with a satin sheen and no glow, a hunter's dress of hide and leaves, hair bound with a forest vine, a long dark bow and arrows like snakes; no third eye, no trident, no blue throat while disguised. Close-up on his calm face and crown of hair, with the same white and yellow flower garland now resting on it; dusk gold light.",
    "motion": [
     "0-6s: rack from Arjuna's blurred foreground to the Kirata.",
     "6-18s: slow push-in on the garland; the god smiles."
@@ -3358,7 +3358,7 @@
    "lens_mm": 50,
    "camera_move": "locked off",
    "action": "Hara speaks in a voice like rolling clouds: he is pleased, and will grant Arjuna eyes to see his true form.",
-   "frame": "@kirata_shiva as the Kirata hunter: a huge stalwart form, skin glowing gold like a golden tree, a hunter's dress of hide and leaves, hair bound with a forest vine, a long dark bow and arrows like snakes; no third eye, no trident, no blue throat while disguised, garland on his head, standing centred; light beginning to pour from his skin; Arjuna small, kneeling LEFT foreground.",
+   "frame": "@kirata_shiva as the Kirata hunter: a huge stalwart form, weathered bronze-gold skin like a golden tree in low sun, with a satin sheen and no glow, a hunter's dress of hide and leaves, hair bound with a forest vine, a long dark bow and arrows like snakes; no third eye, no trident, no blue throat while disguised, garland on his head, standing centred; 2D rings of white-gold light beginning to rise behind him (light around him, never out of his skin); Arjuna small, kneeling LEFT foreground.",
    "motion": [
     "0-16s: the god speaks; light pulses with the words."
    ],
@@ -3412,7 +3412,7 @@
    "lens_mm": 35,
    "camera_move": "slow push-in",
    "action": "Arjuna beholds Mahadeva in blazing splendour, the wielder of the Pinaka, with Uma.",
-   "frame": "@kirata_shiva in his true form: matted locks, a blue throat, a third eye on the forehead, the Pinaka bow, the trident planted beside him, a white bull emblem, blazing white-gold splendour; @uma in her own form at his left side: plain silk, a single lotus, calm light. Centred on the snow meadow, concentric rings of white-gold light (2D) behind them; Arjuna LEFT foreground on one knee, head bowed.",
+   "frame": "@kirata_shiva in his true form: matted locks, a blue throat, a third eye on the forehead, the Pinaka bow, the trident planted beside him, a white bull emblem, his splendour shown as a white-gold 2D aura behind him, never a glow on his skin; @uma in her own form at his left side: plain silk, a single lotus, calm light. Centred on the snow meadow, concentric rings of white-gold light (2D) behind them; Arjuna LEFT foreground on one knee, head bowed.",
    "motion": [
     "0-6s: the hunter's form dissolves upward in light.",
     "6-14s: Mahadeva and Uma stand revealed.",
@@ -3784,7 +3784,7 @@
    "lens_mm": 50,
    "camera_move": "slow push-in",
    "action": "Varuna, blue as the clouds, gives him the Varuna nooses.",
-   "frame": "@varuna, lapis-blue skin, river-white robes, holding coiled water-light nooses (2D); Arjuna RIGHT foreground, palms open to receive.",
+   "frame": "@varuna, dark rain-cloud slate-teal skin (never Krishna's blue), river-white robes, holding coiled water-light nooses (2D); Arjuna RIGHT foreground, palms open to receive.",
    "motion": [
     "0-14s: the nooses uncoil like water and wrap Arjuna's wrists, then fade."
    ],

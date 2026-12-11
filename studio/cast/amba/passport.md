@@ -4,7 +4,7 @@ Amba, eldest daughter of the king of Kasi. Bhishma carries her off with her sist
 
 ## Descriptor (paste verbatim, never shorten)
 
-Amba, eldest princess of Kasi, about eighteen, tall and straight-backed, smooth skin of a warm molten-gold brown, an oval face with a firm small chin and a high forehead, large steady dark eyes under straight dark brows, a soft closed-lip smile that does not reach the eyes, thick black curling hair parted in the middle and worn in one long loose plait wound with a string of white jasmine, a thin gold forehead chain with a single red stone, gold ear drops, a gold collar of small leaves, gold bangles on both wrists, high red-tinted fingernails, a draped sari of deep safflower-red silk with a narrow gold border, the end drawn over the left shoulder as a veil she can lift over her hair, bare feet; painted 3D animated-series character, crisp silhouette, soft painted shading, warm gold key light and cool blue shadow.
+Amba, eldest princess of Kasi, about eighteen, tall and straight-backed, smooth fair skin, a shade lighter than her sisters' molten gold, an oval face with a firm small chin and a high forehead, large steady dark eyes under straight dark brows, a soft closed-lip smile that does not reach the eyes, thick black curling hair parted in the middle and worn in one long loose plait wound with a string of white jasmine, a thin gold forehead chain with a single red stone, gold ear drops, a gold collar of small leaves, gold bangles on both wrists, high red-tinted fingernails, a draped sari of deep safflower-red silk with a narrow gold border, the end drawn over the left shoulder as a veil she can lift over her hair, bare feet; painted 3D animated-series character, crisp silhouette, soft painted shading, warm gold key light and cool blue shadow.
 
 ## Signature items
 
@@ -61,7 +61,7 @@ Ganguli, `mahabharat-research/source/`:
 
 - B01-adi.txt 12474-12485: the three daughters of the king of Kasi "all equal in beauty to the Apsaras", at a self-choice; Bhishma takes them on his chariot.
 - B01-adi.txt 12595-12605: "the eldest daughter of the king of Kasi, with a soft smile" tells Bhishma she had chosen the king of Saubha; he consults the Brahmanas and lets "Amba ... do as she liked".
-- B01-adi.txt 12609-12611: the sisters' looks, stated for Ambika and Ambalika: "of tall stature, and of the complexion of molten gold ... black curly hair ... finger-nails were high and red". Applied to Amba as a design choice (shot E03-02-03 already does this).
+- B01-adi.txt 12609-12611: the sisters' looks, stated for Ambika and Ambalika: "of tall stature, and of the complexion of molten gold ... black curly hair ... finger-nails were high and red". Not applied to Amba: she is "of the fairest complexion" (B05 22269-22270), and shot E03-02-03 now shows her fair.
 - B05-udyoga.txt 20728-20779 (Salwa refuses her), 20808-20830 ("Bhishma ... is the cause of my woe"; "that lady of sweet smiles"), 20831-20850 (the asylum, Saikhavatya).
 - B05-udyoga.txt 22152-22160: "Without food, emaciated, dry, with matted-locks and begrimed with filth, for six months she lived on air only, and stood unmoved like a street-post"; a year in the Yamuna; a year on her toes.
 - B05-udyoga.txt 22236-22274: Shiva's boon; "that faultless maiden of the fairest complexion" (22265-22266); the pyre on the Yamuna; "for Bhishma's destruction!" (22273-22274).
@@ -72,7 +72,7 @@ Ganguli, `mahabharat-research/source/`:
 - **The garland of ever-fresh lotuses** (from Kartikeya, hung on Drupada's gate) is a later telling: no garland or Kartikeya appears in Ganguli's Amba chapters (B05 20600-22500; the only "garland" there, 21436, is the gods' flowers at the Bhishma-Rama duel).
 - **She did not garland Salwa at the self-choice.** She had chosen him "at heart" (B01 12596-12599); the ceremony never reached the choosing.
 - **Bhishma and Parashurama** fight over her (B05, between 20850 and 22150); not staged in S1E03. If shown later, she is a witness, not a fighter.
-- **Molten-gold complexion** is stated for Ambika and Ambalika (12609-12610); Amba is "of the fairest complexion" (B05 22265-22266). Keep all three sisters' skin consistent.
+- **Molten-gold complexion** is stated for Ambika and Ambalika (12609-12610); Amba is "of the fairest complexion" (B05 22269-22270). Amba is fair, her sisters molten gold.
 
 ## Period rules
 

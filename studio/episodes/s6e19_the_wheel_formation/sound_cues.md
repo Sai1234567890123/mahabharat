@@ -31,7 +31,7 @@ Global rules for this episode:
 
 | Shot | Who | Line (subtitle) | ~s | Ganguli | Lip-sync |
 |---|---|---|---|---|---|
-| E19-02-02 | @susharman | Dhananjaya! We are sworn. Come and fight us! | 3 | 5222-5223 | sync |
+| E19-02-02 | @susarman | Dhananjaya! We are sworn. Come and fight us! | 3 | 5222-5223 | sync |
 
 ## 03. The Circle (70 s, lines 5226-5228, 5328-5353, 5376-5400)
 

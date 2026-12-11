@@ -53,6 +53,7 @@ Subtitles normalise two spellings (Vrihadaswa to Brihadashwa, Vahuka to Bahuka);
 
 ## Notes on things people expect but Ganguli does not have
 
+- **Rain at Kamyaka (dramatised).** The frame scenes put the Kamyaka camp in steady rain, with Brihadashwa walking "out of the rain" (E12-01-01 to E12-01-05, and the return to the frame in E12-15-04 to E12-15-06). Ganguli has no rain: Vrihadaswa simply "came before them" and is given madhuparka (5654-5660), and nothing in 5554-5714 or 8059-8130 names rain, cloud or season. The rain is our staging for mood and is marked **dramatised**, not canon.
 - **Nala the dwarf or hunchback.** Ganguli says only "of unsightly appearance and possessed of short arms" (7326-7327). Our Bahuka keeps the same height and has no hump. His look is a design choice and goes to sai (open question 2).
 - **A dark or black Nala after the bite.** Ganguli says "his form speedily underwent a change" (7008-7009) and nothing about colour. We do not change his skin tone.
 - **Kali's appearance.** No description in Ganguli. Smoke-edged figure is a design choice.

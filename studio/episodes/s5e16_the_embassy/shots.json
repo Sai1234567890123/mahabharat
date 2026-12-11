@@ -904,7 +904,7 @@
    "lens_mm": 50,
    "camera_move": "slow push-in",
    "action": "Krishna alights to greet the rishis standing on both sides of the road; Jamadagni's son Rama embraces him and says they will come to watch the assembly.",
-   "frame": "Roadside under a banyan. Krishna LEFT, palms joined, having stepped down; Parashurama RIGHT, ascetic with matted hair and axe, embracing him; other rishis blazing softly in two lines along the road.",
+   "frame": "Roadside under a banyan. Krishna LEFT, palms joined, having stepped down; Parashurama RIGHT, ascetic with matted hair and axe, embracing him; other rishis in two lines along the road, each softly rim-lit with a faint 2D aura behind.",
    "motion": [
     "0-6s: Krishna steps down and bows",
     "6-12s: Parashurama embraces him",
@@ -2375,7 +2375,7 @@
    "lens_mm": 50,
    "camera_move": "tilt up",
    "action": "Krishna sees the rishis led by Narada standing in the sky and asks Bhishma to bring them seats; no one can sit till they do.",
-   "frame": "Krishna LEFT, looking up and pointing gently; Bhishma RIGHT turning to servants; through the high gate the rishis glow faintly in the sky, Narada with his vina at their head.",
+   "frame": "Krishna LEFT, looking up and pointing gently; Bhishma RIGHT turning to servants; through the high gate the rishis stand in the sky, each backed by a faint 2D aura, Narada with his vina at their head.",
    "motion": [
     "0-6s: Krishna looks up and speaks",
     "6-14s: servants run in with gold seats; the rishis descend and sit"
@@ -3444,10 +3444,10 @@
    "lens_mm": 85,
    "camera_move": "locked",
    "action": "Krishna tells Duryodhana he is not alone: all the Pandavas, Vrishnis, Adityas, Rudras, Vasus and great rishis are here. Then he bursts out laughing.",
-   "frame": "Dead-centre close-up of Krishna on the gold seat, perfectly symmetrical, yellow silk, the hall's pillars receding behind him in strict perspective; light begins to rise from his skin at the last beat.",
+   "frame": "Dead-centre close-up of Krishna on the gold seat, perfectly symmetrical, yellow silk, the hall's pillars receding behind him in strict perspective; a white-gold 2D aura begins to rise behind him at the last beat (never from his skin).",
    "motion": [
     "0-10s: he speaks, calm",
-    "10-14s: he laughs; the first glow rises off him"
+    "10-14s: he laughs; the first aura light rises behind him"
    ],
    "sound": "Silence, his voice, then his laugh echoing too long in the hall.",
    "dialogue": [
@@ -3499,9 +3499,9 @@
    "lens_mm": 24,
    "camera_move": "slow crane up",
    "action": "From his blazing body issue myriads of gods, each bright as lightning and no bigger than a thumb; Brahma appears on his forehead, Rudra on his breast, the world-guardians on his arms; Agni, the Adityas, Sadhyas, Vasus, Ashvins and Maruts with Indra from his mouth.",
-   "frame": "Locked, symmetrical frame on L_Vishvarupa: Krishna centre, grown to fill the hall's height, a fire-gold body; tiny luminous figures streaming outward from him in rings; a small seated four-faced figure glowing on his brow, a pale ascetic figure on his breast. Painted night-gold void beyond the pillars.",
+   "frame": "Locked, symmetrical frame on L_Vishvarupa: Krishna centre, grown to fill the hall's height, his blue skin with a warm sheen, a fire-gold 2D aura filling the hall behind him; tiny luminous figures streaming outward from him in rings; a small seated four-faced figure drawn in 2D light at his brow, a pale ascetic figure on his breast. Painted night-gold void beyond the pillars.",
    "motion": [
-    "0-8s: light pours from him; thumb-sized gods spill outward",
+    "0-8s: 2D light pours out around him; thumb-sized gods spill outward",
     "8-16s: Brahma and Rudra resolve on brow and breast",
     "16-22s: crane up as the form fills the frame"
    ],
@@ -4167,7 +4167,7 @@
    "lens_mm": 28,
    "camera_move": "slow drift",
    "action": "Karna's vision: Yudhishthira and his brothers in white climbing a palace of a thousand columns; Yudhishthira on a pale mound of bones eating buttered rice from a golden cup; Bhima on a summit with his mace as if devouring the earth; Arjuna on a white elephant with Krishna, blazing.",
-   "frame": "Painted, desaturated dream on our 3D layout: a white thousand-columned palace on a hill under a bleached sky, five figures in white on its steps; a pale silhouette mound (no detail, no gore) with a seated figure holding a gold cup; on the far summit a figure with a mace; a white elephant with two riders glowing.",
+   "frame": "Painted, desaturated dream on our 3D layout: a white thousand-columned palace on a hill under a bleached sky, five figures in white on its steps; a pale silhouette mound (no detail, no gore) with a seated figure holding a gold cup; on the far summit a figure with a mace; a white elephant with two riders, rim-lit against a 2D white-gold aura.",
    "motion": [
     "0-6s: drift past the white palace",
     "6-12s: the mound and the gold cup",

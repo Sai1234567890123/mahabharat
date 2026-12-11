@@ -51,13 +51,13 @@ Total: 1200 s.
 
 ## Cast (tags)
 
-`@bhima`, `@draupadi`, `@hanuman`, `@yudhishthira`, `@arjuna` (LOCKED, sc13-sc14 only; he is in Indra's heaven during the Hanuman half, line 15300), `@nakula`, `@sahadeva`, `@jayadratha`, `@kotika` (new), `@dhaumya` (new), `@dhatreyika` (new, Draupadi's maid), `@kuvera` (new, one distant shot), `@shiva` (new; not `@kirata_shiva`, this is his own form), `@uma` (new, silent, beside Shiva).
+`@bhima`, `@draupadi`, `@hanuman`, `@yudhishthira`, `@arjuna` (LOCKED, sc13-sc14 only; he is in Indra's heaven during the Hanuman half, line 15300), `@nakula`, `@sahadeva`, `@jayadratha`, `@kotika` (new), `@dhaumya` (new), `@dhatreyika` (new, Draupadi's maid), `@kubera` (new, one distant shot), `@shiva` (new; not `@kirata_shiva`, this is his own form), `@uma` (new, silent, beside Shiva).
 
 Not tagged: Krodhavasha guards (crowd), Sindhu and Sauvira host (crowd), Markandeya and the sages (background in sc14, no lines), Indrasena the charioteer (background), Rama, Sita, Ravana and Sugriva (painted-card silhouettes only in sc06).
 
 ## Passports needed
 
-The validator (06:02 UTC, 2026-12-11) reports no passport yet for: `@hanuman`, `@jayadratha`, `@dhaumya`, `@dhatreyika`, `@kotika`, `@kuvera`, `@shiva`, `@uma`. (`studio/cast/hanuman/model/` exists but has no `passport.md`.) Passports for `@bhima`, `@draupadi`, `@nakula`, `@sahadeva` and `@yudhishthira` appeared while this spec was written; the shots were checked against their exile variants:
+The validator (06:02 UTC, 2026-12-11) reports no passport yet for: `@hanuman`, `@jayadratha`, `@dhaumya`, `@dhatreyika`, `@kotika`, `@kubera`, `@shiva`, `@uma`. (`studio/cast/hanuman/model/` exists but has no `passport.md`.) Passports for `@bhima`, `@draupadi`, `@nakula`, `@sahadeva` and `@yudhishthira` appeared while this spec was written; the shots were checked against their exile variants:
 
 - `@bhima` exile variant (deer-skin, gold armlets, matted locks, mace) matches sc02-sc14. Ganguli calls the mace here "inlaid with golden plates" (16450) and "entirely of Saikya iron and embossed with gold" (28476); the passport's "eight-sided steel mace" should carry the gold inlay.
 - `@draupadi` exile variant is bark cloth and deer-skin (B03 25846-25848). In sc11 Ganguli has her "arranging her silken apparel" at the Kamyaka (28082-28083). The shots keep the canon silk detail as a single silk uttariya over the exile dress; flag for the passport's drift check.

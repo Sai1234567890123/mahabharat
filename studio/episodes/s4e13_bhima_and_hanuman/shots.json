@@ -701,7 +701,7 @@
    "lens_mm": 35,
    "camera_move": "locked off",
    "action": "@hanuman, knowing Bhima is his brother, lies down across the narrow path to keep him from the road of the gods; he yawns and lashes his tail.",
-   "frame": "@hanuman reclining across the path among golden plantains, coppery body glowing like a fire, tail raised like Indra's banner pole; red ears, white teeth, a mane like a heap of asoka flowers.",
+   "frame": "@hanuman reclining across the path among golden plantains, coppery fur lit like a fire by warm rim light and the plantains' reflected gold (no glow on fur or skin), tail raised like Indra's banner pole; red ears, white teeth, a mane like a heap of asoka flowers.",
    "motion": [
     "0-6s: he settles across the path.",
     "6-12s: a huge yawn.",
@@ -2502,7 +2502,7 @@
    "dur": 17,
    "chars": [
     "@bhima",
-    "@kuvera"
+    "@kubera"
    ],
    "beat": "resolution",
    "shot_type": "wide_action",
@@ -2511,7 +2511,7 @@
    "lens_mm": 35,
    "camera_move": "slow push-in",
    "action": "On the Kailasa cliff the guards report to Kuvera, who smiles and lets Bhima take as many lotuses as he likes for Krishna (Draupadi). Below, @bhima gathers the flowers alone, delighted.",
-   "frame": "Split depth: far up on the white cliff, a small seated figure of @kuvera in jewelled light with kneeling guards; below, @bhima chest-deep in gold lotuses, arms full.",
+   "frame": "Split depth: far up on the white cliff, a small seated figure of @kubera in jewelled light with kneeling guards; below, @bhima chest-deep in gold lotuses, arms full.",
    "motion": [
     "0-8s: Kuvera smiles (small in frame).",
     "8-17s: Bhima gathers lotuses, laughing, in warm afternoon light."
@@ -2519,7 +2519,7 @@
    "sound": "Kuvera VO soft and amused; water, swans, his laugh.",
    "dialogue": [
     {
-     "who": "@kuvera",
+     "who": "@kubera",
      "line": "Let Bhima take for Draupadi as many lotuses as he likes. This is already known to me.",
      "lang": "hi",
      "lines": "16482-16483"

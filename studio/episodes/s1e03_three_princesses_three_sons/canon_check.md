@@ -103,7 +103,7 @@ The checklists in `episodes/ep01_arjuna_vs_karna/canon_check.md` and `s1e01_the_
 
 Each needs a passport in `cast/` (the lead assigns them):
 
-- Amba (`amba`), Ambika (`ambika`), Ambalika (`ambalika`): sisters, "tall stature ... complexion of molten gold ... black curly hair" (12608-12610), each told apart by colour and bearing.
+- Amba (`amba`), Ambika (`ambika`), Ambalika (`ambalika`): sisters. Ganguli gives "tall stature ... complexion of molten gold ... black curly hair" to **Ambika and Ambalika only** (12609-12610). Amba is "that faultless maiden of the fairest complexion, the eldest daughter of the king of Kasi" (B05 22269-22270), so she is fair, not molten gold. E03-02-03 fixed to match (2026-12-11); note that `cast/amba/passport.md` still says "molten-gold brown" and needs the same fix by its owner. Each sister is told apart by colour and bearing.
 - Vichitravirya (`vichitravirya`): "the beauty of the twin Aswins" (12615-12616).
 - The king of Saubha (`salwa`).
 - Satyavati (`satyavati`): dowager variant; ferry-girl variant for the sc10 flashback (shared with S1E02).

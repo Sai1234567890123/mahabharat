@@ -798,10 +798,10 @@
    "lens_mm": 50,
    "camera_move": "locked",
    "action": "Kunti holds her newborn son: he shines, born with a natural golden armour and earrings, like a child of the gods. The birth itself is not shown.",
-   "frame": "Symmetrical frame: @kunti at centre holding @karna (infant variant) wrapped in white cotton; a soft golden mail on the baby's chest and two small bright earrings; his light lifts the shadows off her face.",
+   "frame": "Symmetrical frame: @kunti at centre holding @karna (infant variant) wrapped in white cotton; a soft golden mail on the baby's chest and two small bright earrings; a soft 2D sun-gold aura around him (never a glow on his skin) lifts the shadows off her face.",
    "motion": [
-    "0-6s: start on the glow alone filling the dark room.",
-    "6-12s: the glow resolves into the baby in her arms.",
+    "0-6s: start on the 2D sun-gold aura alone filling the dark room.",
+    "6-12s: the aura settles around the baby in her arms.",
     "12-18s: her face, astonished and lit, looks down at him."
    ],
    "sound": "A single high bell tone, then silence and the baby's soft breathing.",
@@ -854,7 +854,7 @@
    "lens_mm": 85,
    "camera_move": "locked off",
    "action": "Kunti weeps: from fear of her relatives she decides she must hide the child.",
-   "frame": "Close-up of @kunti, the baby's gold glow from below, cool blue night from the window, tears unshed, then falling.",
+   "frame": "Close-up of @kunti, gold light from the baby's 2D aura below, cool blue night from the window, tears unshed, then falling.",
    "motion": [
     "0-7s: she looks toward the door and the house beyond it.",
     "7-14s: her face breaks; she presses her lips to the child's head."
@@ -906,7 +906,7 @@
    "frame": "Medium frame at waist height: an open wicker box on the bed with white sheets and a red pillow, @kunti_nurse holding a lamp, @kunti lowering the baby in; hands stay mid-frame, not close.",
    "motion": [
     "0-8s: the nurse smooths the sheets and pillow.",
-    "8-16s: Kunti lays the shining baby in; the glow fills the box.",
+    "8-16s: Kunti lays the baby in, his 2D sun-gold aura with him; its light fills the box.",
     "16-24s: the waxed cover is drawn over; the room goes dark but for the lamp."
    ],
    "sound": "Wicker creak, cloth on cloth, the lamp flame.",
@@ -1004,7 +1004,7 @@
    "lens_mm": 50,
    "camera_move": "very slow push-in",
    "action": "Kneeling in the shallows, Kunti prays over her son before she lets him go.",
-   "frame": "@kunti kneeling at the water's edge at frame left, the open box before her, @karna (infant variant) glowing faintly inside, moon on the water behind.",
+   "frame": "@kunti kneeling at the water's edge at frame left, the open box before her, @karna (infant variant) inside in a faint 2D sun-gold aura, moon on the water behind.",
    "motion": [
     "0-11s: she speaks the first blessing, touching the box's rim.",
     "11-22s: she says she will know him anywhere by his armour; her voice breaks."
@@ -1381,7 +1381,7 @@
    "frame": "Close-up of @radha_suta holding @karna (infant variant) to her cheek, the armour's gold on her skin, the river bright behind.",
    "motion": [
     "0-9s: she takes him and holds him close.",
-    "9-18s: she whispers his name; the child's glow settles to a calm warmth."
+    "9-18s: she whispers his name; the 2D aura around the child settles to a calm warmth."
    ],
    "sound": "River, a lullaby hum under the drone, then quiet.",
    "dialogue": [
@@ -3786,7 +3786,7 @@
    "lens_mm": 35,
    "camera_move": "locked",
    "action": "Madri thinks of the twin Ashvins, who come in the dawn light; twin sons are born, and a voice says they will surpass the Ashvins in beauty.",
-   "frame": "Strictly symmetrical frame: the twin @ashvins, two radiant young physicians in dawn colours, mirror-placed at left and right; @madri at centre holding @nakula and @sahadeva (infant variants).",
+   "frame": "Strictly symmetrical frame: the twin @ashvins, two young physicians in dawn colours, rim-lit, a 2D dawn aura behind each, mirror-placed at left and right; @madri at centre holding @nakula and @sahadeva (infant variants).",
    "motion": [
     "0-8s: two lights rise like twin morning stars.",
     "8-12s: the twins take form and fade.",

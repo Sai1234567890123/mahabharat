@@ -23,18 +23,18 @@ Where the whole production stands. The % column is the done share of each measur
 
 | Stream | Where it stands | % | Source |
 |---|---|---|---|
-| Episodes (canon) | 2 of 25 canon-locked (24 episodes plus the teaser); 24 episode folder(s) so far. | 8% | canon_check.md, series_plan.md |
+| Episodes (canon) | 2 of 25 canon-locked (24 episodes plus the teaser); 1 episode folder(s) so far. | 8% | canon_check.md, series_plan.md |
 | Teaser pipeline | 1 of 12 steps done, 9 in progress, 2 not started. | 8% | studio/pipeline.md |
-| Shots drafted | 1838 shots in shots.json files (3d 1557, ai 269, unset 12). | - | studio/episodes/*/shots.json |
-| Cast | 4 locked passports of 162 folders (1 more approved for limited use); 5 rigged. | 2% | studio/cast/ |
+| Shots drafted | 62 shots in shots.json files (3d 19, ai 3, unset 40). | - | studio/episodes/*/shots.json |
+| Cast | 4 locked passports of 20 folders (1 more approved for limited use); 5 rigged. | 20% | studio/cast/ |
 | Worlds | 5 of 11 built; NB3 list: 12 of 22 still new. | 45% | docs/STATUS.md, NB3 prompts |
-| Concept rebuild | 145 of 722 specs (110 CON, 35 REF); wave 1 reported 29 done, median 43/100. | 20% | concept_rebuild/specs/; reported |
+| Concept rebuild | 30 of 722 specs (29 CON, 1 REF); wave 1 reported 29 done, median 43/100. | 4% | concept_rebuild/specs/; reported |
 | Megascans archive | 1,206 of 2,114 megascans_picks.csv rows (batch 26 running); repo files still say 400. | 57% | reported 11 Dec; docs/STATUS.md |
 | Other asset sources | 2,633 stored for 2,633 pick rows (Sketchfab, Freesound, ambientCG, Poly Haven, Smithsonian, Quaternius, Mixamo) per STATUS.md; the bucket file count for Sketchfab disagrees (INVENTORY.md; see Contradictions). | 100% | pick CSVs, STATUS.md |
 | CC-BY credits | 731 pick-list items listed; pick lists and CREDITS.md agree; Mobile Trees Pack 44 (CC-BY 4.0, installed in the forest level) is not credited yet. | check (731 of 732) | CREDITS.md, credits CSVs, world/forest/fab_asset_licences.md |
 | Gates on sai | 4 open of 5. | 20% | docs/NEXT_TASKS.md |
 | Open PRs | 1 open of 38. | - | tools/studio_hub/data/prs_progress_snapshot.json |
-| QA | 9445 pass, 261 fail, 2783 warn, 67 skip in 7 suites | - | tools/studio_hub/qa_results.json |
+| QA | 1735 pass, 55 fail, 44 warn, 16 skip in 7 suites | - | tools/studio_hub/qa_results.json |
 
 Source dates: docs/STATUS.md 5 December 2026; docs/NEXT_TASKS.md 9 December 2026; INVENTORY.md 4 Dec 2026; PR snapshot 2026-12-11T05:56:33Z. Reported numbers: Megascans per sai's 11:10 IST status on 11 Dec 2026 (not yet in a repo file); wave 1 per the lead's 11 Dec 2026 brief for today's streams (not in PR #37's description or any repo file; the score JSONs are kept outside git).
 
@@ -46,30 +46,30 @@ Planned: 24 episodes in 7 seasons (`studio/series_plan.md`), plus the teaser and
 |---|---|---|---|---|---|---|---|---|---|---|
 | Pilot | The First Conch (Oct 2026) | finished as a concept pilot, kept for reference (docs/STATUS.md) | 18 | n/a (AI-video era) | n/a | n/a | pilot trailer in archive/ai-trailer-2026-10 | none (reference only) | - | preproduction/data/shots.json |
 | Teaser | The Anjalika (returns in ep 21) | locked (2026-11-26) | 22 | 3d 19, ai 3 | 22/22 shots carry a canon field | 1 | animatic.html, animatic.mp4, animatic_layout.mp4 | Task 1: Freeze the teaser animatic timing and approve the S/A/B/C grades | sai (about 30 min) | studio/episodes/ep01_arjuna_vs_karna |
-| S1E01 | The Scribe | locked for opening arc (2026-11-26) | 60 in 3 scene file(s) | 3d 40, ai 8, unset 12 | 60/60 shots carry a canon field | 3 | none in folder | Task 12: Approve the series plan and S1E01 sc01-sc03 grades | sai | studio/episodes/s1e01_the_scribe |
-| S1E02 | The River and the Vow | draft (Claude, 2026-12-11) | 79 in 1 scene file(s) | 3d 64, ai 15 | 79/79 shots carry a canon field | 0 | none in folder | Canon lock for the next scenes | Claude drafts, sai signs off | studio/episodes/s1e02_the_river_and_the_vow |
-| S1E03 | Three Princesses, Three Sons | draft for sai (Claude, 2026-12-11) | 70 in 1 scene file(s) | 3d 60, ai 10 | 70/70 shots carry a canon field | 0 | none in folder | Canon lock for the next scenes | Claude drafts, sai signs off | studio/episodes/s1e03_three_princesses_three_sons |
-| S1E04 | Born of Gods | draft (Claude, 2026-12-11) | 71 in 1 scene file(s) | 3d 56, ai 15 | 71/71 shots carry a canon field | 0 | none in folder | Canon lock for the next scenes | Claude drafts, sai signs off | studio/episodes/s1e04_born_of_gods |
-| S1E05 | The Tournament | draft for sai's review (Claude, 2026-12-11) | 75 in 1 scene file(s) | 3d 64, ai 11 | 75/75 shots carry a canon field | 0 | none in folder | Canon lock for the next scenes | Claude drafts, sai signs off | studio/episodes/s1e05_the_tournament |
-| S2E06 | The House of Lac | v1 draft (Claude, 2026-12-11) | 69 in 1 scene file(s) | 3d 53, ai 16 | 69/69 shots carry a canon field | 0 | none in folder | Canon lock for the next scenes | Claude drafts, sai signs off | studio/episodes/s2e06_the_house_of_lac |
-| S2E07 | The Swayamvara | draft for sai's review (Claude, 2026-12-11). | 76 in 1 scene file(s) | 3d 63, ai 13 | 76/76 shots carry a canon field | 0 | none in folder | Canon lock for the next scenes | Claude drafts, sai signs off | studio/episodes/s2e07_the_swayamvara |
-| S2E08 | Khandava | v1 draft (Claude, 2026-12-11) | 78 in 1 scene file(s) | 3d 58, ai 20 | 78/78 shots carry a canon field | 0 | none in folder | Canon lock for the next scenes | Claude drafts, sai signs off | studio/episodes/s2e08_khandava |
-| S3E09 | The Hall of Illusions | draft for sai's review (Claude, 2026-12-11) | 75 in 1 scene file(s) | 3d 60, ai 15 | 75/75 shots carry a canon field | 0 | none in folder | Canon lock for the next scenes | Claude drafts, sai signs off | studio/episodes/s3e09_the_hall_of_illusions |
-| S3E10 | The Dice | draft v1 (Claude, 2026-12-11) | 78 in 1 scene file(s) | 3d 71, ai 7 | 78/78 shots carry a canon field | 0 | none in folder | Canon lock for the next scenes | Claude drafts, sai signs off | studio/episodes/s3e10_the_dice |
-| S4E11 | The Hunter | draft for sai's review | 82 in 1 scene file(s) | 3d 68, ai 14 | 82/82 shots carry a canon field | 0 | none in folder | Canon lock for the next scenes | Claude drafts, sai signs off | studio/episodes/s4e11_the_hunter |
-| S4E12 | Nala and Damayanti | draft for sai's review (Claude, 2026-12-11) | 77 in 1 scene file(s) | 3d 62, ai 15 | 77/77 shots carry a canon field | 0 | none in folder | Canon lock for the next scenes | Claude drafts, sai signs off | studio/episodes/s4e12_nala_and_damayanti |
-| S4E13 | Bhima and Hanuman | draft for sai's review (Claude, 2026-12-11) | 75 in 1 scene file(s) | 3d 64, ai 11 | 75/75 shots carry a canon field | 0 | none in folder | Canon lock for the next scenes | Claude drafts, sai signs off | studio/episodes/s4e13_bhima_and_hanuman |
-| S4E14 | Savitri | draft for sai's review (Claude, 2026-12-11) | 78 in 1 scene file(s) | 3d 70, ai 8 | 78/78 shots carry a canon field | 0 | none in folder | Canon lock for the next scenes | Claude drafts, sai signs off | studio/episodes/s4e14_savitri |
-| S4E15 | The Year in Disguise | draft for sai's review (Claude, 2026-12-11) | 76 in 1 scene file(s) | 3d 71, ai 5 | 76/76 shots carry a canon field | 0 | none in folder | Canon lock for the next scenes | Claude drafts, sai signs off | studio/episodes/s4e15_the_year_in_disguise |
-| S5E16 | The Embassy | draft v1 (Claude, 2026-12-11) | 79 in 1 scene file(s) | 3d 67, ai 12 | 79/79 shots carry a canon field | 0 | none in folder | Canon lock for the next scenes | Claude drafts, sai signs off | studio/episodes/s5e16_the_embassy |
-| S5E17 | The Gita | draft v1 (Claude, 2026-12-11) | 76 in 1 scene file(s) | 3d 69, ai 7 | 76/76 shots carry a canon field | 0 | none in folder | Canon lock for the next scenes | Claude drafts, sai signs off | studio/episodes/s5e17_the_gita |
-| S5E18 | Bed of Arrows | spec draft v1 (Claude, 2026-12-11). Nothing here is signed off by sai. | 75 in 1 scene file(s) | 3d 65, ai 10 | 75/75 shots carry a canon field | 0 | none in folder | Canon lock for the next scenes | Claude drafts, sai signs off | studio/episodes/s5e18_bed_of_arrows |
-| S6E19 | The Wheel Formation | draft v1 (Claude, 2026-12-11) | 75 in 1 scene file(s) | 3d 67, ai 8 | 75/75 shots carry a canon field | 0 | none in folder | Canon lock for the next scenes | Claude drafts, sai signs off | studio/episodes/s6e19_the_wheel_formation |
-| S6E20 | Night Battle | draft v1 (Claude, 2026-12-11) | 84 in 1 scene file(s) | 3d 71, ai 13 | 84/84 shots carry a canon field | 0 | none in folder | Canon lock for the next scenes | Claude drafts, sai signs off | studio/episodes/s6e20_night_battle |
-| S6E21 | The Anjalika | draft v1 (Claude, 2026-12-11) | 77 in 1 scene file(s) | 3d 69, ai 8 | 77/77 shots carry a canon field | 0 | none in folder | Canon lock for the next scenes | Claude drafts, sai signs off | studio/episodes/s6e21_the_anjalika |
-| S6E22 | The Mace | draft v1 (Claude, 2026-12-11) | 78 in 1 scene file(s) | 3d 69, ai 9 | 78/78 shots carry a canon field | 0 | none in folder | Canon lock for the next scenes | Claude drafts, sai signs off | studio/episodes/s6e22_the_mace |
-| S7E23 | The Night Raid | draft v1 (Claude, 2026-12-11) | 77 in 1 scene file(s) | 3d 70, ai 7 | 77/77 shots carry a canon field | 0 | none in folder | Canon lock for the next scenes | Claude drafts, sai signs off | studio/episodes/s7e23_the_night_raid |
-| S7E24 | Gandhari's Curse | spec draft v1 (Claude, 2026-12-11) | 76 in 1 scene file(s) | 3d 67, ai 9 | 76/76 shots carry a canon field | 0 | none in folder | Canon lock for the next scenes | Claude drafts, sai signs off | studio/episodes/s7e24_gandharis_curse |
+| S1E01 | The Scribe | locked for opening arc (2026-11-26) | 40 in 3 scene file(s) | unset 40 | 40/40 shots carry a canon field | 3 | none in folder | Task 12: Approve the series plan and S1E01 sc01-sc03 grades | sai | studio/episodes/s1e01_the_scribe |
+| S1E02 | The River and the Vow | planned (series_plan.md, draft for sai's review) | 0 | none | not started | 0 | none | Pipeline step 1: Canon lock | Claude drafts, sai signs off | no folder yet |
+| S1E03 | Three Princesses, Three Sons | planned (series_plan.md, draft for sai's review) | 0 | none | not started | 0 | none | Pipeline step 1: Canon lock | Claude drafts, sai signs off | no folder yet |
+| S1E04 | Born of Gods | planned (series_plan.md, draft for sai's review) | 0 | none | not started | 0 | none | Pipeline step 1: Canon lock | Claude drafts, sai signs off | no folder yet |
+| S1E05 | The Tournament | planned (series_plan.md, draft for sai's review) | 0 | none | not started | 0 | none | Pipeline step 1: Canon lock | Claude drafts, sai signs off | no folder yet |
+| S2E06 | The House of Lac | planned (series_plan.md, draft for sai's review) | 0 | none | not started | 0 | none | Pipeline step 1: Canon lock | Claude drafts, sai signs off | no folder yet |
+| S2E07 | The Swayamvara | planned (series_plan.md, draft for sai's review) | 0 | none | not started | 0 | none | Pipeline step 1: Canon lock | Claude drafts, sai signs off | no folder yet |
+| S2E08 | Khandava | planned (series_plan.md, draft for sai's review) | 0 | none | not started | 0 | none | Pipeline step 1: Canon lock | Claude drafts, sai signs off | no folder yet |
+| S3E09 | The Hall of Illusions | planned (series_plan.md, draft for sai's review) | 0 | none | not started | 0 | none | Pipeline step 1: Canon lock | Claude drafts, sai signs off | no folder yet |
+| S3E10 | The Dice | planned (series_plan.md, draft for sai's review) | 0 | none | not started | 0 | none | Pipeline step 1: Canon lock | Claude drafts, sai signs off | no folder yet |
+| S4E11 | The Hunter | planned (series_plan.md, draft for sai's review) | 0 | none | not started | 0 | none | Pipeline step 1: Canon lock | Claude drafts, sai signs off | no folder yet |
+| S4E12 | Nala and Damayanti | planned (series_plan.md, draft for sai's review) | 0 | none | not started | 0 | none | Pipeline step 1: Canon lock | Claude drafts, sai signs off | no folder yet |
+| S4E13 | Bhima and Hanuman | planned (series_plan.md, draft for sai's review) | 0 | none | not started | 0 | none | Pipeline step 1: Canon lock | Claude drafts, sai signs off | no folder yet |
+| S4E14 | Savitri | planned (series_plan.md, draft for sai's review) | 0 | none | not started | 0 | none | Pipeline step 1: Canon lock | Claude drafts, sai signs off | no folder yet |
+| S4E15 | The Year in Disguise | planned (series_plan.md, draft for sai's review) | 0 | none | not started | 0 | none | Pipeline step 1: Canon lock | Claude drafts, sai signs off | no folder yet |
+| S5E16 | The Embassy | planned (series_plan.md, draft for sai's review) | 0 | none | not started | 0 | none | Pipeline step 1: Canon lock | Claude drafts, sai signs off | no folder yet |
+| S5E17 | The Gita | planned (series_plan.md, draft for sai's review) | 0 | none | not started | 0 | none | Pipeline step 1: Canon lock | Claude drafts, sai signs off | no folder yet |
+| S5E18 | Bed of Arrows | planned (series_plan.md, draft for sai's review) | 0 | none | not started | 0 | none | Pipeline step 1: Canon lock | Claude drafts, sai signs off | no folder yet |
+| S6E19 | The Wheel Formation | planned (series_plan.md, draft for sai's review) | 0 | none | not started | 0 | none | Pipeline step 1: Canon lock | Claude drafts, sai signs off | no folder yet |
+| S6E20 | Night Battle | planned (series_plan.md, draft for sai's review) | 0 | none | not started | 0 | none | Pipeline step 1: Canon lock | Claude drafts, sai signs off | no folder yet |
+| S6E21 | The Anjalika (the teaser duel is its core) | planned (series_plan.md, draft for sai's review) | 0 | none | not started | 0 | none | Pipeline step 1: Canon lock | Claude drafts, sai signs off | no folder yet |
+| S6E22 | The Mace | planned (series_plan.md, draft for sai's review) | 0 | none | not started | 0 | none | Pipeline step 1: Canon lock | Claude drafts, sai signs off | no folder yet |
+| S7E23 | The Night Raid | planned (series_plan.md, draft for sai's review) | 0 | none | not started | 0 | none | Pipeline step 1: Canon lock | Claude drafts, sai signs off | no folder yet |
+| S7E24 | Gandhari's Curse | planned (series_plan.md, draft for sai's review) | 0 | none | not started | 0 | none | Pipeline step 1: Canon lock | Claude drafts, sai signs off | no folder yet |
 
 Scene files in detail (`shots.json`):
 
@@ -77,31 +77,8 @@ Scene files in detail (`shots.json`):
 |---|---|---|---|---|---|
 | studio/episodes/ep01_arjuna_vs_karna | 22 | 90 | 90.0 | 3d 19, ai 3 | 22/22 |
 | studio/episodes/s1e01_the_scribe/sc01 | 12 | 72 | 72.0 | unset 12 | 12/12 |
-| studio/episodes/s1e01_the_scribe/sc02 | 13 | 85 | 85.0 | 3d 9, ai 4 | 13/13 |
-| studio/episodes/s1e01_the_scribe/sc03 | 35 | 228 | 228.0 | 3d 31, ai 4 | 35/35 |
-| studio/episodes/s1e02_the_river_and_the_vow | 79 | 1200 | 1200.0 | 3d 64, ai 15 | 79/79 |
-| studio/episodes/s1e03_three_princesses_three_sons | 70 | 1200 | 1200.0 | 3d 60, ai 10 | 70/70 |
-| studio/episodes/s1e04_born_of_gods | 71 | 1200 | 1200.0 | 3d 56, ai 15 | 71/71 |
-| studio/episodes/s1e05_the_tournament | 75 | 1200 | 1200.0 | 3d 64, ai 11 | 75/75 |
-| studio/episodes/s2e06_the_house_of_lac | 69 | 1200 | 1200.0 | 3d 53, ai 16 | 69/69 |
-| studio/episodes/s2e07_the_swayamvara | 76 | 1200 | 1200.0 | 3d 63, ai 13 | 76/76 |
-| studio/episodes/s2e08_khandava | 78 | 1200 | 1200.0 | 3d 58, ai 20 | 78/78 |
-| studio/episodes/s3e09_the_hall_of_illusions | 75 | 1200 | 1200.0 | 3d 60, ai 15 | 75/75 |
-| studio/episodes/s3e10_the_dice | 78 | 1200 | 1200.0 | 3d 71, ai 7 | 78/78 |
-| studio/episodes/s4e11_the_hunter | 82 | 1200 | 1200.0 | 3d 68, ai 14 | 82/82 |
-| studio/episodes/s4e12_nala_and_damayanti | 77 | 1200 | 1200.0 | 3d 62, ai 15 | 77/77 |
-| studio/episodes/s4e13_bhima_and_hanuman | 75 | 1200 | 1200.0 | 3d 64, ai 11 | 75/75 |
-| studio/episodes/s4e14_savitri | 78 | 1200 | 1200.0 | 3d 70, ai 8 | 78/78 |
-| studio/episodes/s4e15_the_year_in_disguise | 76 | 1200 | 1200.0 | 3d 71, ai 5 | 76/76 |
-| studio/episodes/s5e16_the_embassy | 79 | 1200 | 1200.0 | 3d 67, ai 12 | 79/79 |
-| studio/episodes/s5e17_the_gita | 76 | 1200 | 1200.0 | 3d 69, ai 7 | 76/76 |
-| studio/episodes/s5e18_bed_of_arrows | 75 | 1200 | 1200.0 | 3d 65, ai 10 | 75/75 |
-| studio/episodes/s6e19_the_wheel_formation | 75 | 1200 | 1200.0 | 3d 67, ai 8 | 75/75 |
-| studio/episodes/s6e20_night_battle | 84 | 1200 | 1200.0 | 3d 71, ai 13 | 84/84 |
-| studio/episodes/s6e21_the_anjalika | 77 | 1200 | 1200.0 | 3d 69, ai 8 | 77/77 |
-| studio/episodes/s6e22_the_mace | 78 | 1200 | 1200.0 | 3d 69, ai 9 | 78/78 |
-| studio/episodes/s7e23_the_night_raid | 77 | 1200 | 1200.0 | 3d 70, ai 7 | 77/77 |
-| studio/episodes/s7e24_gandharis_curse | 76 | 1200 | 1200.0 | 3d 67, ai 9 | 76/76 |
+| studio/episodes/s1e01_the_scribe/sc02 | 10 | 72 | 60.0 | unset 10 | 10/10 |
+| studio/episodes/s1e01_the_scribe/sc03 | 18 | 108 | 110.0 | unset 18 | 18/18 |
 
 Twelve-step pipeline, teaser and S1E01 (`studio/pipeline.md`; a cell starting "Locked" counts as done, "Not started" as not started, anything else as in progress):
 
@@ -126,172 +103,30 @@ One row per folder in `studio/cast/` (except `checks/`). Passport is "locked" wh
 
 | Character | Passport | Sheets | Model sheets | 3D files | Newest rig | Shots that use them | Folder |
 |---|---|---|---|---|---|---|---|
-| @abhimanyu | draft | 0 | 0 | none | none | 32 | studio/cast/abhimanyu |
-| @adhiratha | draft | 0 | 0 | none | none | 3 | studio/cast/adhiratha |
-| @agni | draft | 0 | 0 | none | none | 19 | studio/cast/agni |
-| @amba | draft | 0 | 0 | none | none | 11 | studio/cast/amba |
-| @ambalika | draft | 0 | 0 | none | none | 11 | studio/cast/ambalika |
-| @ambika | draft | 0 | 0 | none | none | 12 | studio/cast/ambika |
-| @ambika_maid | draft | 0 | 0 | none | none | 4 | studio/cast/ambika_maid |
-| @arjuna | locked (sheet approved 2026-11-15) | 2 | 3 | 2 .glb, 4 .blend | arjuna_hero_v4.blend | 354 | studio/cast/arjuna |
-| @arjuna_bare | locked (sheet approved 2026-11-16) | 4 | 0 | 1 .blend | arjuna_bare_hero_v1.blend | 14 | studio/cast/arjuna_bare |
-| @ashvatthama | draft | 0 | 0 | none | none | 60 | studio/cast/ashvatthama |
-| @ashvins | draft | 0 | 0 | none | none | 1 | studio/cast/ashvins |
-| @ashwapati | draft | 0 | 0 | none | none | 10 | studio/cast/ashwapati |
-| @aswasena | draft | 0 | 0 | none | none | 2 | studio/cast/aswasena |
-| @balarama | draft | 0 | 0 | none | none | 22 | studio/cast/balarama |
-| @bharata_boy | draft | 0 | 0 | none | none | 9 | studio/cast/bharata_boy |
-| @bhima | draft | 0 | 1 | none | none | 236 | studio/cast/bhima |
-| @bhishma | draft | 0 | 1 | none | none | 92 | studio/cast/bhishma |
-| @brahma | draft | 0 | 0 | none | none | 6 | studio/cast/brahma |
-| @brahmana_daughter | draft | 0 | 0 | none | none | 1 | studio/cast/brahmana_daughter |
-| @brahmana_son | draft | 0 | 0 | none | none | 1 | studio/cast/brahmana_son |
-| @brahmana_wife | draft | 0 | 0 | none | none | 1 | studio/cast/brahmana_wife |
-| @brihadashwa | draft | 0 | 0 | none | none | 3 | studio/cast/brihadashwa |
-| @brihadbala | draft | 0 | 0 | none | none | 2 | studio/cast/brihadbala |
-| @chedi_queen | draft | 0 | 0 | none | none | 2 | studio/cast/chedi_queen |
-| @chedi_queen_mother | draft | 0 | 0 | none | none | 2 | studio/cast/chedi_queen_mother |
-| @chitrangada | draft | 0 | 0 | none | none | 1 | studio/cast/chitrangada |
-| @chitravahana | draft | 0 | 0 | none | none | 1 | studio/cast/chitravahana |
-| @damayanti | draft | 0 | 0 | none | none | 28 | studio/cast/damayanti |
-| @daruka | draft | 0 | 0 | none | none | 3 | studio/cast/daruka |
-| @devavrata | draft | 0 | 0 | none | none | 21 | studio/cast/devavrata |
-| @dharma | draft | 0 | 0 | none | none | 3 | studio/cast/dharma |
-| @dhatreyika | draft | 0 | 0 | none | none | 1 | studio/cast/dhatreyika |
-| @dhaumya | draft | 0 | 0 | none | none | 6 | studio/cast/dhaumya |
-| @dhrishtadyumna | draft | 0 | 0 | none | none | 12 | studio/cast/dhrishtadyumna |
-| @dhritarashtra | draft | 0 | 0 | none | none | 55 | studio/cast/dhritarashtra |
-| @draupadi | draft | 0 | 0 | none | none | 90 | studio/cast/draupadi |
-| @drona | draft | 0 | 0 | none | none | 79 | studio/cast/drona |
-| @drupada | draft | 0 | 0 | none | none | 19 | studio/cast/drupada |
-| @duhshala | draft | 0 | 0 | none | none | 1 | studio/cast/duhshala |
-| @duhshasana | draft | 0 | 0 | none | none | 20 | studio/cast/duhshasana |
-| @duhshasana_son | draft | 0 | 0 | none | none | 3 | studio/cast/duhshasana_son |
-| @durvasa | draft | 0 | 0 | none | none | 3 | studio/cast/durvasa |
-| @duryodhana | draft | 0 | 1 | none | none | 122 | studio/cast/duryodhana |
-| @dushmanta | draft | 0 | 0 | none | none | 21 | studio/cast/dushmanta |
-| @dvapara | draft | 0 | 0 | none | none | 2 | studio/cast/dvapara |
-| @dwaitavana_brahmana | draft | 0 | 0 | none | none | 1 | studio/cast/dwaitavana_brahmana |
-| @dyu | draft | 0 | 0 | none | none | 5 | studio/cast/dyu |
-| @dyu_wife | draft | 0 | 0 | none | none | 1 | studio/cast/dyu_wife |
-| @dyumatsena | draft | 0 | 0 | none | none | 7 | studio/cast/dyumatsena |
-| @ekachakra_brahmana | draft | 0 | 0 | none | none | 3 | studio/cast/ekachakra_brahmana |
-| @ekalavya | draft | 0 | 0 | none | none | 11 | studio/cast/ekalavya |
-| @fisher_chief | draft | 0 | 0 | none | none | 4 | studio/cast/fisher_chief |
-| @forest_hunter | draft | 0 | 0 | none | none | 1 | studio/cast/forest_hunter |
-| @gandhari | draft | 0 | 0 | none | none | 36 | studio/cast/gandhari |
-| @ganesha | draft | 0 | 0 | none | none | 11 | studio/cast/ganesha |
-| @ganga | draft | 0 | 0 | none | none | 25 | studio/cast/ganga |
-| @gate_guardian | draft | 0 | 0 | none | none | 2 | studio/cast/gate_guardian |
-| @ghatotkacha | draft | 0 | 0 | none | none | 10 | studio/cast/ghatotkacha |
-| @hanuman | draft | 0 | 1 | none | none | 22 | studio/cast/hanuman |
-| @hidimba | draft | 0 | 0 | none | none | 3 | studio/cast/hidimba |
-| @hidimbi | draft | 0 | 0 | none | none | 8 | studio/cast/hidimbi |
-| @indra | draft | 0 | 0 | none | none | 28 | studio/cast/indra |
-| @indrasena_boy | draft | 0 | 0 | none | none | 4 | studio/cast/indrasena_boy |
-| @indrasena_girl | draft | 0 | 0 | none | none | 4 | studio/cast/indrasena_girl |
-| @jara | draft | 0 | 0 | none | none | 1 | studio/cast/jara |
-| @jarasandha | draft | 0 | 0 | none | none | 10 | studio/cast/jarasandha |
-| @jayadratha | draft | 0 | 0 | none | none | 23 | studio/cast/jayadratha |
-| @jimuta | draft | 0 | 0 | none | none | 1 | studio/cast/jimuta |
-| @jivala | draft | 0 | 0 | none | none | 1 | studio/cast/jivala |
-| @kali | draft | 0 | 0 | none | none | 5 | studio/cast/kali |
-| @kanwa | draft | 0 | 0 | none | none | 7 | studio/cast/kanwa |
-| @karkotaka | draft | 0 | 0 | none | none | 3 | studio/cast/karkotaka |
-| @karna | locked (sheet approved 2026-11-15) | 2 | 12 | 5 .glb, 25 .blend | karna_hero_v4.blend | 134 | studio/cast/karna |
-| @kesini | draft | 0 | 0 | none | none | 3 | studio/cast/kesini |
-| @kichaka | draft | 0 | 0 | none | none | 9 | studio/cast/kichaka |
-| @kindama | draft | 0 | 0 | none | none | 1 | studio/cast/kindama |
-| @kirata_shiva | draft | 0 | 0 | none | none | 26 | studio/cast/kirata_shiva |
-| @kotika | draft | 0 | 0 | none | none | 1 | studio/cast/kotika |
-| @kripa | draft | 0 | 0 | none | none | 39 | studio/cast/kripa |
-| @kripi | draft | 0 | 0 | none | none | 3 | studio/cast/kripi |
-| @krishna | locked (sheet approved 2026-11-15) | 1 | 2 | 2 .glb, 3 .blend | krishna_hero_v3.blend | 222 | studio/cast/krishna |
-| @kritavarma | draft | 0 | 0 | none | none | 23 | studio/cast/kritavarma |
-| @kubera | draft | 0 | 0 | none | none | 2 | studio/cast/kubera |
-| @kunti | draft | 0 | 0 | none | none | 88 | studio/cast/kunti |
-| @kunti_nurse | draft | 0 | 0 | none | none | 4 | studio/cast/kunti_nurse |
-| @kuru_minister | draft | 0 | 0 | none | none | 1 | studio/cast/kuru_minister |
-| @lakshmana_kumara | draft | 0 | 0 | none | none | 2 | studio/cast/lakshmana_kumara |
-| @madri | draft | 0 | 0 | none | none | 16 | studio/cast/madri |
-| @mahabhisha | draft | 0 | 0 | none | none | 3 | studio/cast/mahabhisha |
-| @malavi | draft | 0 | 0 | none | none | 1 | studio/cast/malavi |
-| @mandavya | draft | 0 | 0 | none | none | 3 | studio/cast/mandavya |
-| @markandeya | draft | 0 | 0 | none | none | 3 | studio/cast/markandeya |
-| @matali | draft | 0 | 0 | none | none | 2 | studio/cast/matali |
-| @maya | draft | 0 | 0 | none | none | 8 | studio/cast/maya |
-| @menaka | draft | 0 | 0 | none | none | 2 | studio/cast/menaka |
-| @nakula | draft | 0 | 1 | none | none | 80 | studio/cast/nakula |
-| @nala | draft | 0 | 0 | none | none | 31 | studio/cast/nala |
-| @nala_bahuka | draft | 0 | 0 | none | none | 13 | studio/cast/nala_bahuka |
-| @narada | draft | 0 | 0 | none | none | 19 | studio/cast/narada |
-| @nishada_woman | draft | 0 | 0 | none | none | 1 | studio/cast/nishada_woman |
-| @panchala_charioteer | draft | 0 | 0 | none | none | 1 | studio/cast/panchala_charioteer |
-| @pandu | draft | 0 | 0 | none | none | 26 | studio/cast/pandu |
-| @parashara | draft | 0 | 0 | none | none | 1 | studio/cast/parashara |
-| @parashurama | draft | 0 | 0 | none | none | 4 | studio/cast/parashurama |
-| @parnada | draft | 0 | 0 | none | none | 1 | studio/cast/parnada |
-| @pratikamin | draft | 0 | 0 | none | none | 2 | studio/cast/pratikamin |
-| @pratipa | draft | 0 | 0 | none | none | 7 | studio/cast/pratipa |
-| @prishati | draft | 0 | 0 | none | none | 2 | studio/cast/prishati |
-| @purochana | draft | 0 | 0 | none | none | 7 | studio/cast/purochana |
-| @pushkara | draft | 0 | 0 | none | none | 4 | studio/cast/pushkara |
-| @radha_suta | draft | 0 | 0 | none | none | 3 | studio/cast/radha_suta |
-| @rituparna | draft | 0 | 0 | none | none | 5 | studio/cast/rituparna |
-| @sahadeva | draft | 0 | 1 | none | none | 78 | studio/cast/sahadeva |
-| @saivya | draft | 0 | 0 | none | none | 4 | studio/cast/saivya |
-| @salwa | draft | 0 | 0 | none | none | 5 | studio/cast/salwa |
-| @sanjaya | draft | 0 | 0 | none | none | 13 | studio/cast/sanjaya |
-| @satyaki | draft | 0 | 0 | none | none | 10 | studio/cast/satyaki |
-| @satyavan | draft | 0 | 0 | none | none | 12 | studio/cast/satyavan |
-| @satyavati | draft | 0 | 0 | none | none | 21 | studio/cast/satyavati |
-| @savitri | draft | 0 | 0 | none | none | 30 | studio/cast/savitri |
-| @savitri_devi | draft | 0 | 0 | none | none | 1 | studio/cast/savitri_devi |
-| @shakuni | draft | 0 | 1 | none | none | 28 | studio/cast/shakuni |
-| @shakuntala | draft | 0 | 0 | none | none | 19 | studio/cast/shakuntala |
-| @shalya | approved (build approved 2026-11-26, limited use) | 0 | 0 | 1 .blend | shalya_hero_v1.blend | 20 | studio/cast/shalya |
-| @shantanu | draft | 0 | 0 | none | none | 32 | studio/cast/shantanu |
-| @shikhandi | draft | 0 | 0 | none | none | 7 | studio/cast/shikhandi |
-| @shishupala | draft | 0 | 0 | none | none | 9 | studio/cast/shishupala |
-| @shiva | draft | 0 | 0 | none | none | 3 | studio/cast/shiva |
-| @sri | draft | 0 | 0 | none | none | 1 | studio/cast/sri |
-| @subhadra | draft | 0 | 0 | none | none | 10 | studio/cast/subhadra |
-| @sudeshna | draft | 0 | 0 | none | none | 5 | studio/cast/sudeshna |
-| @sudeva | draft | 0 | 0 | none | none | 3 | studio/cast/sudeva |
-| @sumitra | draft | 0 | 0 | none | none | 4 | studio/cast/sumitra |
-| @sunanda | draft | 0 | 0 | none | none | 2 | studio/cast/sunanda |
-| @surya | draft | 0 | 0 | none | none | 6 | studio/cast/surya |
-| @susarman | draft | 0 | 0 | none | none | 3 | studio/cast/susarman |
-| @suvala | draft | 0 | 0 | none | none | 1 | studio/cast/suvala |
-| @ulupi | draft | 0 | 0 | none | none | 2 | studio/cast/ulupi |
-| @uma | draft | 0 | 0 | none | none | 6 | studio/cast/uma |
-| @uttara | draft | 0 | 0 | none | none | 10 | studio/cast/uttara |
-| @uttara_kumara | draft | 0 | 0 | none | none | 15 | studio/cast/uttara_kumara |
-| @vaka | draft | 0 | 0 | none | none | 3 | studio/cast/vaka |
-| @varga | draft | 0 | 0 | none | none | 1 | studio/cast/varga |
-| @varshneya | draft | 0 | 0 | none | none | 2 | studio/cast/varshneya |
-| @varuna | draft | 0 | 0 | none | none | 11 | studio/cast/varuna |
-| @vasishtha | draft | 0 | 0 | none | none | 3 | studio/cast/vasishtha |
-| @vayu | draft | 0 | 0 | none | none | 1 | studio/cast/vayu |
-| @vichitravirya | draft | 0 | 0 | none | none | 4 | studio/cast/vichitravirya |
-| @vidarbha_queen | draft | 0 | 0 | none | none | 1 | studio/cast/vidarbha_queen |
-| @vidura | draft | 0 | 0 | none | none | 31 | studio/cast/vidura |
-| @vidura_boatman | draft | 0 | 0 | none | none | 3 | studio/cast/vidura_boatman |
-| @vidura_miner | draft | 0 | 0 | none | none | 4 | studio/cast/vidura_miner |
-| @vikarna | draft | 0 | 0 | none | none | 2 | studio/cast/vikarna |
-| @virata | draft | 0 | 0 | none | none | 14 | studio/cast/virata |
-| @viswamitra | draft | 0 | 0 | none | none | 3 | studio/cast/viswamitra |
-| @vriddhakshatra | draft | 0 | 0 | none | none | 4 | studio/cast/vriddhakshatra |
-| @vyasa | draft | 0 | 0 | none | none | 52 | studio/cast/vyasa |
-| @yaja | draft | 0 | 0 | none | none | 2 | studio/cast/yaja |
-| @yaksha | draft | 0 | 0 | none | none | 5 | studio/cast/yaksha |
-| @yama | draft | 0 | 0 | none | none | 20 | studio/cast/yama |
-| @yudhishthira | draft | 0 | 1 | none | none | 230 | studio/cast/yudhishthira |
-| @yuyutsu | draft | 0 | 0 | none | none | 1 | studio/cast/yuyutsu |
+| @arjuna | locked (sheet approved 2026-11-15) | 2 | 3 | 2 .glb, 4 .blend | arjuna_hero_v4.blend | 5 | studio/cast/arjuna |
+| @arjuna_bare | locked (sheet approved 2026-11-16) | 4 | 0 | 1 .blend | arjuna_bare_hero_v1.blend | 4 | studio/cast/arjuna_bare |
+| @bharata_boy | draft | 0 | 0 | none | none | 8 | studio/cast/bharata_boy |
+| @bhima | none | 0 | 1 | none | none | 0 | studio/cast/bhima |
+| @bhishma | none | 0 | 1 | none | none | 0 | studio/cast/bhishma |
+| @brahma | draft | 0 | 0 | none | none | 3 | studio/cast/brahma |
+| @duryodhana | none | 0 | 1 | none | none | 0 | studio/cast/duryodhana |
+| @dushmanta | draft | 0 | 0 | none | none | 16 | studio/cast/dushmanta |
+| @ganesha | draft | 0 | 0 | none | none | 7 | studio/cast/ganesha |
+| @hanuman | none | 0 | 1 | none | none | 0 | studio/cast/hanuman |
+| @kanwa | draft | 0 | 0 | none | none | 4 | studio/cast/kanwa |
+| @karna | locked (sheet approved 2026-11-15) | 2 | 12 | 5 .glb, 25 .blend | karna_hero_v4.blend | 9 | studio/cast/karna |
+| @krishna | locked (sheet approved 2026-11-15) | 1 | 2 | 2 .glb, 3 .blend | krishna_hero_v3.blend | 6 | studio/cast/krishna |
+| @nakula | none | 0 | 1 | none | none | 0 | studio/cast/nakula |
+| @sahadeva | none | 0 | 1 | none | none | 0 | studio/cast/sahadeva |
+| @shakuni | none | 0 | 1 | none | none | 0 | studio/cast/shakuni |
+| @shakuntala | draft | 0 | 0 | none | none | 14 | studio/cast/shakuntala |
+| @shalya | approved (build approved 2026-11-26, limited use) | 0 | 0 | 1 .blend | shalya_hero_v1.blend | 0 | studio/cast/shalya |
+| @vyasa | draft | 0 | 0 | none | none | 10 | studio/cast/vyasa |
+| @yudhishthira | none | 0 | 1 | none | none | 0 | studio/cast/yudhishthira |
 
-"Shots that use them" counts the `chars` field of every `studio/episodes/**/shots.json`. Characters named in shots with no cast folder: @arjuna_boy (1).
+"Shots that use them" counts the `chars` field of every `studio/episodes/**/shots.json`. Every character named in a shot has a cast folder.
 
-Totals: 162 folders, 4 locked passports, 1 approved for limited use, 157 drafts, 0 with no passport, 5 rigged (files present), 5 with any 3D file.
+Totals: 20 folders, 4 locked passports, 1 approved for limited use, 7 drafts, 8 with no passport, 5 rigged (files present), 5 with any 3D file.
 
 ## Worlds
 
@@ -299,17 +134,17 @@ Built and missing as `docs/STATUS.md` lists them (snapshot 5 December 2026). Has
 
 | World | State (docs/STATUS.md) | Main build in repo | Other files whose path names it (world/, studio/assets/, studio/fx/) |
 |---|---|---|---|
-| Kurukshetra battlefield | built | `world/kurukshetra` (97 files) | 2 file(s) in `studio/assets/india_pack/props_weapons/glb`, `studio/assets/india_pack/props_weapons/previews` |
+| Kurukshetra battlefield | built | `world/kurukshetra` (79 files) | none |
 | Vedic hermitage (Vyasa) | built | `world/hermitage` (17 files) | none |
-| Dwaraka | built | `world/cities` (9 files) | 16 file(s) in `studio/fx/dwaraka_water`, `studio/fx/dwaraka_water/frames` |
+| Dwaraka | built | `world/cities` (9 files) | none |
 | Indraprastha | built | `world/cities` (9 files) | none |
-| Vrindavan | built | `world/cities` (9 files) | 2 file(s) in `studio/assets/india_pack/architecture/glb`, `studio/assets/india_pack/architecture/previews` |
-| Hastinapur (full city) | missing (full city) | `studio/assets/hastinapur` (3 files) | 95 file(s) in `world/unbuilt_worlds/hastinapur`, `world/unbuilt_worlds/hastinapur/kit` |
-| Mathura | missing | none | 8 file(s) in `world/unbuilt_worlds/mathura`, `world/unbuilt_worlds/mathura/renders` |
-| Panchala | missing | none | 9 file(s) in `studio/assets/india_pack/architecture/glb`, `studio/assets/india_pack/architecture/previews`, `world/unbuilt_worlds/panchala` ... |
-| Hill kingdoms | missing | none | 8 file(s) in `world/unbuilt_worlds/hill_kingdoms`, `world/unbuilt_worlds/hill_kingdoms/renders` |
-| Exile camps | missing | none | 7 file(s) in `world/unbuilt_worlds/exile_camps`, `world/unbuilt_worlds/exile_camps/renders` |
-| Vishvarupa | missing | none | 8 file(s) in `world/unbuilt_worlds/vishvarupa`, `world/unbuilt_worlds/vishvarupa/renders` |
+| Vrindavan | built | `world/cities` (9 files) | none |
+| Hastinapur (full city) | missing (full city) | `studio/assets/hastinapur` (3 files) | none |
+| Mathura | missing | none | none |
+| Panchala | missing | none | none |
+| Hill kingdoms | missing | none | none |
+| Exile camps | missing | none | none |
+| Vishvarupa | missing | none | none |
 
 Built 5 of 11; missing 6.
 
@@ -348,14 +183,11 @@ Build folders (files counted under each; large outputs live on sai's PC, not in 
 | `world/concepts_nb3` | 1 |
 | `world/forest` | 4 |
 | `world/hermitage` | 17 |
-| `world/kurukshetra` | 97 |
+| `world/kurukshetra` | 79 |
 | `world/showcase` | 2 |
-| `world/unbuilt_worlds` | 134 |
 | `studio/assets/hastinapur` | 3 |
-| `studio/assets/india_pack` | 629 |
-| `studio/fx/dwaraka_water` | 16 |
 
-FX library: 7 effects in `studio/fx/README.md`. Dwaraka water FX: 16 file(s) under `studio/fx/` name Dwaraka; docs/STATUS.md still lists it as a known gap.
+FX library: 7 effects in `studio/fx/README.md`. Dwaraka water FX: no file under `studio/fx/` names Dwaraka; docs/STATUS.md still lists it as a known gap.
 
 ## Concept rebuild
 
@@ -363,12 +195,12 @@ Targets: 722 = 392 concepts (`studio/refs/library/03_concepts.csv` rows) + 330 r
 
 | Measure | Value | Source |
 |---|---|---|
-| Specs written (targets with a scene) | 145 of 722 (20%) | `studio/tools/blender/concept_rebuild/specs/*.py` (helper files `_agentN.py` not counted) |
-| Concept specs (CON) | 110 of 392 | file names CON-*.py |
-| Reel specs (REF) | 35 of 330 | file names REF-*.py |
-| Specs per builder agent | agent 1: 28, agent 2: 33, agent 3: 28, agent 4: 30, agent 5: 26 | agent split formula in targets.py |
-| Checklist items per spec (median) | 8 | CHECKLIST entries in each spec |
-| Visual verdicts written in specs | pass 80, partial 168, fail 6 | VISUAL dicts in each spec |
+| Specs written (targets with a scene) | 30 of 722 (4%) | `studio/tools/blender/concept_rebuild/specs/*.py` (helper files `_agentN.py` not counted) |
+| Concept specs (CON) | 29 of 392 | file names CON-*.py |
+| Reel specs (REF) | 1 of 330 | file names REF-*.py |
+| Specs per builder agent | agent 1: 7, agent 2: 6, agent 3: 7, agent 4: 6, agent 5: 4 | agent split formula in targets.py |
+| Checklist items per spec (median) | 8.0 | CHECKLIST entries in each spec |
+| Visual verdicts written in specs | pass 13, partial 38, fail 1 | VISUAL dicts in each spec |
 | Wave 1 done (reported) | 29 | per the lead's 11 Dec 2026 brief for today's streams (not in PR #37's description or any repo file; the score JSONs are kept outside git) |
 | Wave 1 median closeness (reported) | 43/100 | per the lead's 11 Dec 2026 brief for today's streams (not in PR #37's description or any repo file; the score JSONs are kept outside git) |
 
@@ -493,30 +325,32 @@ Counts per suite from `tools/studio_hub/qa_results.json` (re-run `python3 tools/
 
 | Suite | Pass | Fail | Warn | Skip | Total |
 |---|---|---|---|---|---|
-| a_shots | 7248 | 66 | 2032 | 2 | 9348 |
-| b_passports | 811 | 19 | 255 | 5 | 1090 |
+| a_shots | 297 | 40 | 9 | 2 | 348 |
+| b_passports | 258 | 3 | 13 | 5 | 279 |
 | c_credits | 757 | 1 | 2 | 0 | 760 |
-| d_assets | 234 | 5 | 9 | 6 | 254 |
-| e_library | 65 | 21 | 20 | 3 | 109 |
-| f_prompts | 147 | 33 | 447 | 51 | 678 |
-| g_concept_rebuild | 183 | 116 | 18 | 0 | 317 |
-| all | 9445 | 261 | 2783 | 67 | 12556 |
+| d_assets | 235 | 5 | 8 | 6 | 254 |
+| e_library | 67 | 2 | 0 | 3 | 72 |
+| f_prompts | 53 | 3 | 8 | 0 | 64 |
+| g_concept_rebuild | 68 | 1 | 4 | 0 | 73 |
+| all | 1735 | 55 | 44 | 16 | 1850 |
 
 ## Contradictions between repo files
 
-Automatic cross-checks: 11 of 15 differ. Most are snapshots of different dates; the newer file wins, and the older one should be refreshed.
+Automatic cross-checks: 13 of 17 differ. Most are snapshots of different dates; the newer file wins, and the older one should be refreshed.
 
 | Topic | One file says | Another says | Result |
 |---|---|---|---|
 | Megascans archived | 400 in 8 batches (docs/STATUS.md, 5 December 2026) | 347 through batch 7 (docs/asset-catalogue.md, afternoon of 5 Dec 2026); 1,206 reported live | differ |
 | Sketchfab in the bucket | 143 models (sketchfab_picks.csv; STATUS.md says 143 models: 69 heritage scans, 30 furniture, 44 animals) | 67 files under sketchfab/scan/ (INVENTORY.md, 4 Dec 2026) | differ |
 | Mixamo register ids | 434 clips (mixamo_clips.csv) | 267 distinct MX- ids (master_register.csv; build_register.py cuts each id to 40 characters, QA check d_assets/idscheme/mixamo_clips.csv) | differ |
-| S1E01 sc02 size | 10 shots, 60 s (studio/pipeline.md) | 13 shots, runtime_s 85 (shots.json) | differ |
-| S1E01 sc03 size | 18 shots, 110 s (studio/pipeline.md) | 35 shots, runtime_s 228 (shots.json) | differ |
+| S1E01 sc02 size | 10 shots, 60 s (studio/pipeline.md) | 10 shots, runtime_s 72 (shots.json) | differ |
+| S1E01 sc03 size | 18 shots, 110 s (studio/pipeline.md) | 18 shots, runtime_s 108 (shots.json) | differ |
+| studio/episodes/s1e01_the_scribe/sc02 length | runtime_s 72 (shots.json header) | shot durations add up to 60.0 s (same file) | differ |
+| studio/episodes/s1e01_the_scribe/sc03 length | runtime_s 108 (shots.json header) | shot durations add up to 110.0 s (same file) | differ |
 | PR #26 | listed under "Open PRs to review" (docs/STATUS.md) | closed, merged 2026-12-05 (PR snapshot) | differ |
 | PR count | "all 25 pull requests are merged" (docs/history.md) | 38 PRs, 36 merged, closed unmerged: #36 (PR snapshot) | differ |
-| Concept rebuild wave 1 | 29 done (reported, not in a repo file) | 145 spec files: 110 CON + 35 REF (REF-0001, REF-0002, REF-0003, REF-0004, REF-0005, REF-0006, REF-0098, REF-0099, REF-0100, REF-0101, REF-0102, REF-0103, REF-0108, REF-0109, REF-0218, REF-0221, REF-0222, REF-0223, REF-0225, REF-0226, REF-0227, REF-0298, REF-0299, REF-0300, REF-0301, REF-0302, REF-0303, REF-0304, REF-0364, REF-0365, REF-0366, REF-0367, REF-0368, REF-0369, REF-0370) (concept_rebuild/specs/) | differ |
-| Locked passports | "One locked character passport per hero" (docs/PROJECT_MAP.md) | 4 locked, 1 approved for limited use, 157 draft, 0 none (studio/cast/*/passport.md) | differ |
+| Concept rebuild wave 1 | 29 done (reported, not in a repo file) | 30 spec files: 29 CON + 1 REF (REF-0218) (concept_rebuild/specs/) | differ |
+| Locked passports | "One locked character passport per hero" (docs/PROJECT_MAP.md) | 4 locked, 1 approved for limited use, 7 draft, 8 none (studio/cast/*/passport.md) | differ |
 | Mobile Trees Pack 44 licence | CC-BY 4.0, credit required, installed (world/forest/fab_asset_licences.md line 30) | no row in CREDITS.md; master_register.csv UE-Mobile_Trees_44 says 'Fab / Epic content licence' | differ |
 | Shalya on screen | approved for A02, A06, A16 (studio/cast/shalya/passport.md) | frame text names Shalya in A03, A11; @shalya in chars of no shot (teaser shots.json) | differ |
 | Megascans picks | 2,116 rows (megascans + megaplants pick CSVs) | 2,116 rows (master_register SUMMARY.md) | agree |

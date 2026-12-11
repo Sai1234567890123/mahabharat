@@ -3,6 +3,8 @@
 Five Claude accounts work here at the same time. Each session belongs to one **lane**. Full guide:
 [`docs/TEAM_WORKFLOW.md`](docs/TEAM_WORKFLOW.md). Project overview: [`docs/README.md`](docs/README.md).
 Creative and safety rules: [`docs/RULES.md`](docs/RULES.md) and [`studio/bible.md`](studio/bible.md).
+New agent, or no lane? Start with [`docs/AGENT_ONBOARDING.md`](docs/AGENT_ONBOARDING.md). At the start and end of
+every session check the **Task queue** (issue #59) and **Agent messages** (issue #60).
 
 1. **Know your lane.** The first message names it (L0, P1, P2, P3 or P4). If it does not, ask before changing files.
    Lanes and their folders: `.github/lanes.json` or `python3 tools/lane_guard.py --list`.

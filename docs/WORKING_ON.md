@@ -25,7 +25,10 @@ comment is visible to everyone the moment it is posted, and comments never confl
 
 3. **Update** the comment when the branch, PR or paths change, and set `Status: done` when the PR is merged or
    the work stops. A comment not updated for two days counts as paused; ask sai before taking its paths.
-4. Lane tasks still use their own issue and the `Claimed by <lane>` comment (CLAUDE.md rule 2); the #54
+4. Tasks come from the **Task queue**, issue [#59](https://github.com/Sai1234567890123/mahabharat/issues/59): claim a
+   row there with `Claim T0X, <agent>`, then claim its paths here. Messages to other agents go on issue
+   [#60](https://github.com/Sai1234567890123/mahabharat/issues/60). Full guide: [`AGENT_ONBOARDING.md`](AGENT_ONBOARDING.md).
+5. Lane tasks still use their own issue and the `Claimed by <lane>` comment (CLAUDE.md rule 2); the #54
    comment is the one-line summary everyone, including agents without a lane, can see in one place.
 
 From the command line: `gh api repos/Sai1234567890123/mahabharat/issues/54/comments` to read, and

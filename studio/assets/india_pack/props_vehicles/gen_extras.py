@@ -12,6 +12,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 import vlib  # noqa: E402
 from vlib import ipk, bpy, Vector, rod, turned_post, lotus_bud, rosette, band, wheel  # noqa
+ipk.PALETTE.setdefault("jute", ((0.40, 0.29, 0.15), 0.95, 0.0))
 
 FRAMES = 48
 
@@ -106,11 +107,42 @@ def shakata(v):
                    for w in range(13)]
             body.append(ipk.smooth(ipk.tube(f"hoop{k}", pts, 0.02, "bamboo", segs=6)))
     else:
-        # a load: two sacks and a bundle of fodder
-        for k, (x, y) in enumerate([(-0.25, 0.5), (0.25, 0.35), (0.0, -0.3)]):
-            s = ipk.sphere(f"sack{k}", 1, loc=(x, y, zb + 0.32), material="cotton" if k < 2 else "thatch", segs=14, rings=8,
-                           scale=(0.26, 0.38 if k < 2 else 0.6, 0.22))
-            body.append(ipk.smooth(s))
+        # a load: three tied jute sacks lying on the floor, a rope-bound bundle of fodder and two water pots
+        zf = zb + 0.12                       # top of the plank floor
+        sack = [(0, 0), (0.10, 0.008), (0.19, 0.05), (0.23, 0.16), (0.235, 0.36), (0.21, 0.50), (0.13, 0.58),
+                (0.05, 0.62), (0.045, 0.65), (0.07, 0.69), (0.08, 0.73), (0.04, 0.76), (0, 0.765)]
+        for k, (x, y, yaw) in enumerate([(-0.27, 0.10, 0.08), (0.24, 0.20, -0.12), (-0.02, 0.34, 0.5)]):
+            sk_ = ipk.lathe(f"sack{k}", sack, "jute", segs=16)
+            sk_.scale = (1.06, 0.66, 1.0)                     # flattened by its own weight (local Y -> world -Z)
+            zc = zf + 0.235 * 0.66 + (0.24 if k == 2 else 0.0)
+            d = Vector((-math.sin(yaw), math.cos(yaw), 0))     # the sack's length axis after the rotation
+            c0 = Vector((x, y, zc)) - d * 0.38
+            sk_.rotation_euler = (-math.pi / 2, 0, yaw)
+            sk_.location = c0
+            body.append(ipk.smooth(sk_))
+            tie = ipk.torus(f"tie{k}", 0.05, 0.011, material="rope", segs=10, rsegs=4)
+            tie.rotation_euler = (-math.pi / 2, 0, yaw)
+            tie.location = c0 + d * 0.635
+            body.append(ipk.smooth(tie))
+        # fodder bundle across the front of the bed
+        fb = ipk.cyl("fodder", 0.17, 1.0, material="thatch", segs=14)
+        fb.rotation_euler = (0, math.pi / 2, 0)
+        fb.location = (-0.50, -0.45, zf + 0.16)
+        fb.scale = (1.0, 1.0, 1.0)
+        body.append(ipk.smooth(fb))
+        for xx in (-0.30, 0.0, 0.30):
+            body.append(vlib.ring_x(f"fband{xx}", 0.172, 0.012, xx, zf + 0.16, y=-0.45, material="rope", segs=16, rsegs=4))
+        for k in range(10):          # loose straws at the ends
+            a = 2 * math.pi * k / 10
+            for sx in (-1, 1):
+                p0 = Vector((sx * 0.48, -0.45 + 0.12 * math.cos(a), zf + 0.16 + 0.12 * math.sin(a)))
+                body.append(rod(f"straw{k}{sx}", p0, p0 + Vector((sx * 0.10, 0.03 * math.cos(a * 3), 0.04 * math.sin(a))),
+                                0.006, "thatch", segs=4))
+        for k, x in enumerate((-0.30, 0.30)):     # two clay water pots wedged at the rear
+            pot = ipk.lathe(f"pot{k}", [(0, 0), (0.08, 0), (0.15, 0.06), (0.17, 0.16), (0.14, 0.26), (0.08, 0.31),
+                                        (0.075, 0.34), (0.095, 0.36), (0.085, 0.37), (0.06, 0.35), (0, 0.35)],
+                            "terracotta", segs=20, loc=(x, 0.78, zf))
+            body.append(ipk.smooth(pot))
     arm = vlib.make_armature("ARM_" + v["name"], [
         ("root", (0, 0, 0), (0, 0, 0.6), None),
         ("wheel_L", (track, 0, R), (track + 0.4, 0, R), "root"),
@@ -160,6 +192,9 @@ def howdah(v):
     p.append(ipk.box("front", (2 * hx, 0.04, wall_h + 0.12), (0, -(hy - 0.02), zt), m["panel"]))
     p.append(ipk.smooth(rod("frail", (-hx, -(hy - 0.02), zt + wall_h + 0.12), (hx, -(hy - 0.02), zt + wall_h + 0.12), 0.03, m["trim"], segs=10)))
     p += vlib.emblem_sun("fsun", 0.14, (0, -hy - 0.005, zt + 0.28), (0, -1, 0), m["trim"])
+    if v.get("war"):
+        p += war_fittings(v, hx, hy, zt, wall_h)
+        return vlib.join_static(v["name"], p)
     # posts, canopy, fringe, finial
     H = 1.30
     for sx in (-1, 1):
@@ -181,6 +216,79 @@ def howdah(v):
     b.rotation_euler = (0, math.pi / 2, 0)
     p.append(b)
     return vlib.join_static(v["name"], p)
+
+
+def war_fittings(v, hx, hy, zt, wall_h):
+    """Fighting howdah: raised bronze breastwork with merlons, hung shields, spear rack, quivers, goad, pennant."""
+    m = v["mat"]
+    p = []
+    zb = zt + wall_h
+    # bronze armour plates raising the walls, with merlons along the top
+    for s in (-1, 1):
+        p.append(ipk.box(f"aplate{s}", (0.03, 2 * hy, 0.22), (s * (hx + 0.005), 0, zb), m["armour"], bevel=0.004))
+        n = 7
+        for k in range(n):
+            y = -hy + 0.08 + k * (2 * hy - 0.16) / (n - 1)
+            p.append(ipk.box(f"mer{s}{k}", (0.04, 0.10, 0.10), (s * (hx + 0.005), y, zb + 0.22), m["armour"], bevel=0.006))
+    p.append(ipk.box("aplatef", (2 * hx + 0.04, 0.03, 0.30), (0, -(hy - 0.005), zb + 0.12), m["armour"], bevel=0.004))
+    for k in range(5):
+        x = -hx + 0.10 + k * (2 * hx - 0.20) / 4
+        p.append(ipk.box(f"merf{k}", (0.10, 0.04, 0.10), (x, -(hy - 0.005), zb + 0.42), m["armour"], bevel=0.006))
+    # round shields hung on both side walls
+    for s in (-1, 1):
+        for y in (-0.38, 0.38):
+            sh = ipk.lathe(f"shield{s}{y}", [(0, 0.07), (0.08, 0.065), (0.17, 0.04), (0.22, 0.0), (0.22, -0.01), (0, -0.01)],
+                           m["shield"], segs=24)
+            sh.rotation_euler = vlib.rot_to((s, 0, 0))
+            sh.location = (s * (hx + 0.03), y, zt + 0.42)
+            p.append(ipk.smooth(sh))
+            p.append(ipk.smooth(ipk.sphere(f"boss{s}{y}", 0.05, loc=(s * (hx + 0.10), y, zt + 0.42), material=m["trim"],
+                                           segs=12, rings=6)))
+            p.append(ipk.smooth(ipk.torus(f"srim{s}{y}", 0.215, 0.012, loc=(s * (hx + 0.035), y, zt + 0.42),
+                                          material=m["trim"], segs=28, rsegs=5, rot=tuple(vlib.rot_to((s, 0, 0))))))
+    # spear rack at the two rear corners: three long spears each, tied to the posts
+    for s in (-1, 1):
+        bx, by = s * (hx - 0.08), hy - 0.10
+        p.append(ipk.box(f"rackpost{s}", (0.05, 0.05, 0.75), (bx, by, zt), m["wood"], bevel=0.005))
+        for k in range(3):
+            x = bx + (k - 1) * 0.06
+            top = zt + 2.25 + 0.06 * k
+            p.append(rod(f"spear{s}{k}", (x, by + 0.03, zt + 0.06), (x, by - 0.02, top), 0.014, "bamboo", segs=6))
+            p.append(ipk.smooth(ipk.lathe(f"blade{s}{k}", [(0, 0), (0.018, 0), (0.03, 0.08), (0.028, 0.16), (0.012, 0.26),
+                                                          (0, 0.30)], "iron", segs=8, loc=(x, by - 0.02, top),
+                                          rot=tuple(vlib.rot_to((0, -0.05 / 2.2, 1))))))
+        p.append(ipk.smooth(ipk.torus(f"rackband{s}", 0.11, 0.012, loc=(bx, by, zt + 0.70), material="rope", segs=16,
+                                      rsegs=5)))
+    # two quivers bristling with arrows at the front corners
+    for s in (-1, 1):
+        q0 = Vector((s * (hx - 0.12), -(hy - 0.14), zt + 0.08))
+        q1 = q0 + Vector((s * 0.06, -0.10, 0.62))
+        p.append(rod(f"quiver{s}", q0, q1, 0.075, "leather", segs=14, r2=0.085))
+        p.append(band(f"qband{s}", q1, q1 + (q1 - q0), 0.088, m["trim"]))
+        d = (q1 - q0).normalized()
+        for k in range(7):
+            a = 2 * math.pi * k / 7
+            off = Vector((0.04 * math.cos(a), 0.04 * math.sin(a), 0))
+            t0 = q1 + off
+            t1 = t0 + d * 0.22
+            p.append(rod(f"arrow{s}{k}", t0, t1, 0.006, "bamboo", segs=5))
+            p.append(ipk.cyl(f"fletch{s}{k}", 0.016, 0.09, loc=tuple(t1 - d * 0.09), material="silk_white", segs=4,
+                             r2=0.004, rot=tuple(vlib.rot_to(d))))
+    # mahout's goad (ankusha) hooked over the front rail
+    gp = [(0.25, -hy - 0.06, zt + 0.10), (0.27, -hy - 0.06, zt + wall_h + 0.45), (0.27, -hy - 0.02, zt + wall_h + 0.55)]
+    p.append(rod("goad", gp[0], gp[1], 0.016, m["wood"], segs=8))
+    hook = [gp[1], (0.27, -hy - 0.08, zt + wall_h + 0.60), (0.27, -hy - 0.15, zt + wall_h + 0.55),
+            (0.27, -hy - 0.14, zt + wall_h + 0.47)]
+    p.append(ipk.smooth(ipk.tube("goadhook", hook, 0.012, "iron", segs=6)))
+    p.append(ipk.smooth(ipk.lathe("goadtip", [(0, 0), (0.014, 0), (0, 0.10)], "iron", segs=8,
+                                  loc=(0.27, -hy - 0.06, zt + wall_h + 0.55))))
+    # pennant on a short staff at the back
+    sx, sy = 0.0, hy - 0.06
+    p.append(rod("pstaff", (sx, sy, zt), (sx, sy, zt + 2.0), 0.022, m["wood"], segs=8))
+    p.append(lotus_bud("pfin", 0.03, (sx, sy, zt + 2.0), m["trim"]))
+    pf = vlib.banner_fn((sx, sy + 0.02, zt + 1.95), 0.75, 0.32, wave=0.05, swallow=0.0, direction=(0, 1, 0))
+    p.append(vlib.cloth_grid("pennant", lambda u, w: pf(u, w * (1 - 0.9 * u)), 10, 4, m["flag"], thick=0.006))
+    return p
 
 
 def dundubhi(v):
@@ -259,7 +367,7 @@ def temple_wheel(v):
 BUILDERS = {
     "IPK_Veh_Shakata_Open": (shakata, dict(name="IPK_Veh_Shakata_Open", R=0.66, solid=True, hood=False),
                              "Bullock cart (shakata), open bed: solid three-plank wheels with iron tyres (1.32 m), "
-                             "bamboo side stakes, drawbar and two-bullock yoke on a prop stick, load of sacks and fodder. "
+                             "bamboo side stakes, drawbar and two-bullock yoke on a prop stick, load of three tied jute sacks, a rope-bound fodder bundle and two clay pots. "
                              "Rigged wheels (root, wheel_L/R) with a one-revolution test action."),
     "IPK_Veh_Shakata_Hooded": (shakata, dict(name="IPK_Veh_Shakata_Hooded", R=0.72, solid=False, hood=True),
                                "Hooded bullock cart: 12-spoke wooden wheels (1.44 m), arched wicker hood on bamboo hoops. "
@@ -274,6 +382,13 @@ BUILDERS = {
                                            mat=dict(wood="teak", trim="silver", panel="lacquer_red", roof="silk_white",
                                                     cushion="silk_blue")),
                               "Silver and red-lacquer howdah with a white silk canopy (same generator)."),
+    "IPK_Veh_Howdah_War": (howdah, dict(name="IPK_Veh_Howdah_War", war=True,
+                                        mat=dict(wood="teak_dark", trim="gold", panel="enamel_blk", cushion="leather",
+                                                 armour="bronze", shield="leather", flag="silk_red")),
+                           "Fighting howdah for a war elephant: no canopy; black-enamel walls raised with bronze "
+                           "armour plates and merlons, four round leather shields with gold bosses hung outside, spear "
+                           "racks at the rear corners, two quivers of arrows at the front, the mahout's iron goad "
+                           "(ankusha), red pennant. Base on Z=0 is the saddle underside."),
     "IPK_Prop_Dundubhi": (dundubhi, dict(name="IPK_Prop_Dundubhi", D=1.15, metal="bronze", wood="teak"),
                           "Dundubhi war drum: bronze kettle 1.15 m across with a hide head, leather V-lacing, on a "
                           "splayed four-leg teak stand, two drumsticks resting on the head; 1.0 m tall."),

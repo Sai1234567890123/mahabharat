@@ -12,6 +12,9 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 import vlib  # noqa: E402
 from vlib import ipk, bpy, Vector, rod, turned_post, lotus_bud, rosette, band  # noqa
+ipk.PALETTE.setdefault("kite_chestnut", ((0.30, 0.09, 0.025), 0.55, 0.0))   # painted chestnut (Brahminy kite)
+ipk.PALETTE.setdefault("horn_ochre", ((0.55, 0.36, 0.08), 0.45, 0.0))
+ipk.PALETTE.setdefault("leaf_olive", ((0.10, 0.17, 0.035), 0.65, 0.0))
 
 FRAMES = 48
 
@@ -24,30 +27,56 @@ def wooden_fish(prefix, L, loc, heading=0.0, mat="fish_paint"):
     body = ipk.lathe(prefix + "_body", prof, mat, segs=16)
     for v in body.data.vertices:          # flatten sideways
         v.co.y *= 0.55
-    body.rotation_euler = (0, math.pi / 2, 0)   # lathe axis Z -> X; z = -L/2 is the tail end -> becomes -X? (rot +90 about Y maps z to -x)
+    body.rotation_euler = (0, math.pi / 2, 0)   # lathe axis Z -> X (+90 deg about Y maps z onto +x)
     parts.append(ipk.smooth(body))
-    # after the rotation, the profile's +z end (head, rounder) lies at -X; so the tail is at +X
+    # the rounder end of the profile (z < 0) is the head at -X; the tail fin goes at +X
     tl = ipk.extrude_profile(prefix + "_tail", [(L * 0.44, 0), (L * 0.72, L * 0.20), (L * 0.64, 0), (L * 0.72, -L * 0.20)],
-                             0.012, mat)
+                             0.012, "gold_dark" if mat == "gold" else mat)
     parts.append(tl)
     dor = ipk.extrude_profile(prefix + "_dorsal", [(-L * 0.12, L * 0.11), (L * 0.05, L * 0.24), (L * 0.18, L * 0.10)],
-                              0.01, mat)
+                              0.01, "gold_dark" if mat == "gold" else mat)
     parts.append(dor)
+    gilded = mat == "gold"
+
+    def rad_at(x):      # body half-height at X (rotating +90 deg about Y maps the profile's z onto +X)
+        z = x
+        for (r0, z0), (r1, z1) in zip(prof, prof[1:]):
+            if z0 <= z <= z1:
+                return r0 + (r1 - r0) * (z - z0) / max(z1 - z0, 1e-6)
+        return 0.0
     for s in (-1, 1):
-        eye = ipk.smooth(ipk.sphere(prefix + f"_eyew{s}", L * 0.035, loc=(-L * 0.36, s * L * 0.045, L * 0.03),
-                                    material="shell", segs=10, rings=6))
-        pup = ipk.smooth(ipk.sphere(prefix + f"_eye{s}", L * 0.02, loc=(-L * 0.37, s * L * 0.07, L * 0.03),
-                                    material="lacquer_blk", segs=8, rings=5))
-        parts += [eye, pup]
-        gill = ipk.torus(prefix + f"_gill{s}", L * 0.09, L * 0.006, loc=(-L * 0.25, s * L * 0.05, 0), material="lacquer_red",
-                         segs=16, rsegs=4, rot=(math.pi / 2, 0, 0))
-        parts.append(gill)
-    # scale rings painted as thin bands
+        ex, ez = -L * 0.36, L * 0.035
+        ey = s * rad_at(ex) * 0.55 * math.sqrt(max(0.0, 1 - (ez / rad_at(ex)) ** 2))
+        if gilded:
+            parts.append(ipk.smooth(ipk.torus(prefix + f"_eyering{s}", L * 0.028, L * 0.006, loc=(ex, ey, ez),
+                                              material="gold_dark", segs=14, rsegs=4, rot=(math.pi / 2, 0, 0))))
+            parts.append(ipk.smooth(ipk.sphere(prefix + f"_eye{s}", L * 0.024, loc=(ex, ey, ez), material="enamel_blk",
+                                               segs=10, rings=6, scale=(1, 0.6, 1))))
+        else:
+            eye = ipk.smooth(ipk.sphere(prefix + f"_eyew{s}", L * 0.035, loc=(-L * 0.36, s * L * 0.045, L * 0.03),
+                                        material="shell", segs=10, rings=6))
+            pup = ipk.smooth(ipk.sphere(prefix + f"_eye{s}", L * 0.02, loc=(-L * 0.37, s * L * 0.07, L * 0.03),
+                                        material="lacquer_blk", segs=8, rings=5))
+            parts += [eye, pup]
+        # gill line: a crescent behind the eye lying on the body surface, bowing toward the tail
+        gp = []
+        for k in range(9):
+            t = k / 8 * 2 - 1
+            gx = -L * 0.25 + L * 0.035 * (1 - t * t)
+            rr = rad_at(gx)
+            gz = t * rr * 0.75
+            gy = s * (rr * 0.55 * math.sqrt(max(0.0, 1 - (gz / rr) ** 2)) + L * 0.002)
+            gp.append((gx, gy, gz))
+        parts.append(ipk.smooth(ipk.tube(prefix + f"_gill{s}", gp, L * 0.006, "gold_dark" if gilded else "lacquer_red",
+                                         segs=5)))
+    # scale bands (enamel inlay on the gilded fish), sized to sit just proud of the body
     for k in range(4):
-        x = -L * 0.1 + k * L * 0.1
-        parts.append(ipk.torus(prefix + f"_band{k}", L * 0.118, L * 0.005, loc=(x, 0, 0), material="gold", segs=16, rsegs=4,
-                               rot=(0, math.pi / 2, 0)))
-        parts[-1].scale = (1, 0.58, 1)
+        x = -L * 0.12 + k * L * 0.1
+        rr = rad_at(x)
+        bd = ipk.torus(prefix + f"_band{k}", rr + L * 0.002, L * 0.005, loc=(x, 0, 0),
+                       material="enamel_blk" if gilded else "gold", segs=20, rsegs=4, rot=(0, math.pi / 2, 0))
+        bd.scale = (1, 0.56, 1)
+        parts.append(bd)
     # mount everything
     import mathutils
     M = mathutils.Matrix.Translation(Vector(loc)) @ mathutils.Matrix.Rotation(heading, 4, "Z")
@@ -98,7 +127,7 @@ def fish_target(v):
     fish.append(rod("spindle", (0, 0, zw + 0.06), (0, 0, zf), 0.018, "bronze", segs=8))
     fish.append(ipk.smooth(ipk.lathe("fishseat", [(0, 0), (0.05, 0), (0.06, 0.02), (0.03, 0.04), (0, 0.04)], "gold",
                                      segs=12, loc=(0, 0, zf))))
-    fish += wooden_fish("fish", v["fishL"], (0, 0, zf + 0.085), heading=0.0)
+    fish += wooden_fish("fish", v["fishL"], (0, 0, zf + 0.085), heading=0.0, mat=v.get("fish_mat", "gold"))
     # bones
     arm = vlib.make_armature("ARM_" + v["name"], [
         ("root", (0, 0, 0), (0, 0, 0.6), None),
@@ -141,43 +170,94 @@ def bird_on_branch(v):
     for k, (a, b, r) in enumerate([((0.02, 0.04, 2.8), (0.7, 0.3, 3.5), 0.07), ((0.03, 0.04, 3.0), (-0.3, -0.5, 3.7), 0.06),
                                    ((0.0, 0.05, 1.9), (0.8, -0.3, 2.4), 0.07)]):
         p.append(ipk.smooth(rod(f"limb{k}", a, b, r, "bark", segs=8, r2=r * 0.5)))
-    # foliage clusters (kept away from the target branch so the bird reads)
+    # foliage: clusters of small, lumpy leaf masses (kept away from the target branch so the bird reads)
+    import bmesh
     for k, c in enumerate([(0.7, 0.3, 3.6), (-0.3, -0.5, 3.8), (0.1, 0.1, 3.3), (0.85, -0.3, 2.55), (0.4, 0.5, 3.1),
                            (-0.5, 0.3, 3.5)]):
-        for j in range(3):
-            off = Vector((rnd.uniform(-0.3, 0.3), rnd.uniform(-0.3, 0.3), rnd.uniform(-0.15, 0.2)))
-            s = rnd.uniform(0.35, 0.55)
-            o = ipk.sphere(f"leaf{k}{j}", s, loc=tuple(Vector(c) + off), material="foliage", segs=10, rings=6,
-                           scale=(1, 1, 0.75))
-            for vt in o.data.vertices:
-                vt.co *= 1 + 0.15 * math.sin(vt.co.x * 23 + vt.co.y * 17 + vt.co.z * 11)
+        for j in range(7):
+            off = Vector((rnd.uniform(-0.38, 0.38), rnd.uniform(-0.38, 0.38), rnd.uniform(-0.18, 0.25)))
+            r = rnd.uniform(0.20, 0.34)
+            bm = bmesh.new()
+            bmesh.ops.create_icosphere(bm, subdivisions=3, radius=r)
+            ph = rnd.uniform(0, 6.28)
+            for vt in bm.verts:
+                q = vt.co
+                n = (math.sin(q.x * 19 + ph) * math.sin(q.y * 23 - ph) + 0.6 * math.sin(q.z * 31 + 2 * ph))
+                vt.co = q * (1 + 0.09 * n)
+                vt.co.z *= 0.78
+            o = ipk.obj_from_bm(f"leaf{k}{j}", bm, "foliage" if (j + k) % 3 else "leaf_olive")
+            o.location = Vector(c) + off
             p.append(ipk.smooth(o, 80))
-    # the wooden bird (a carved, painted kite/vulture-like bird) perched on the branch, facing -Y (toward the archers)
+    # the target: a carved, painted wooden kite (Brahminy-kite colouring: cream head and breast, chestnut body and
+    # wings with black tips) clamped to the branch with a brass band, facing -Y toward the archers
     bx, by, bz = -1.25, -0.02, 2.62 + 0.06
-    L = 0.42
-    body = ipk.sphere("birdbody", 1, loc=(bx, by, bz + 0.13), material="teak", segs=16, rings=10, scale=(0.09, 0.17, 0.11))
-    body.rotation_euler = (math.radians(-20), 0, 0)
-    p.append(ipk.smooth(body))
-    p.append(ipk.smooth(ipk.sphere("birdhead", 0.07, loc=(bx, by - 0.15, bz + 0.27), material="teak", segs=14, rings=8)))
-    beak = ipk.cyl("beak", 0.025, 0.08, loc=(bx, by - 0.20, bz + 0.27), material="brass", segs=8, r2=0.002,
-                   rot=(math.radians(100), 0, 0))
-    p.append(beak)
-    for s in (-1, 1):
-        hc = Vector((bx, by - 0.15, bz + 0.27))
-        dv = Vector((s * 0.75, -0.6, 0.25)).normalized()
-        p.append(ipk.smooth(ipk.sphere(f"beye{s}", 0.016, loc=tuple(hc + dv * 0.062), material="shell", segs=8, rings=5)))
-        p.append(ipk.smooth(ipk.sphere(f"bpup{s}", 0.008, loc=tuple(hc + dv * 0.075), material="lacquer_blk", segs=8,
-                                       rings=4)))
-        wing = ipk.extrude_profile(f"wing{s}", [(-0.10, 0.05), (0.20, 0.02), (0.32, -0.05), (-0.06, -0.06)], 0.018,
-                                   "lacquer_red")
-        wing.location = (bx + s * 0.085, by + 0.02, bz + 0.15)
-        wing.rotation_euler = (0, math.radians(-8 * s), math.pi / 2)
-        p.append(wing)
-        p.append(rod(f"leg{s}", (bx + s * 0.04, by, bz + 0.06), (bx + s * 0.04, by, bz - 0.04), 0.012, "brass", segs=6))
-    tail = ipk.extrude_profile("btail", [(-0.05, 0), (0.05, 0), (0.08, 0.16), (-0.08, 0.16)], 0.015, "teak")
-    tail.location = (bx, by + 0.15, bz + 0.07)
-    tail.rotation_euler = (math.radians(-80), 0, 0)
-    p.append(tail)
+    from mathutils import Matrix
+    bird = []
+    tilt = math.radians(22)                      # body axis rises toward the head (-Y)
+    ax = Vector((0, -math.cos(tilt), math.sin(tilt)))
+    c0 = Vector((bx, by + 0.02, bz + 0.13))
+    prof = [(0, -0.17), (0.035, -0.15), (0.065, -0.09), (0.085, 0.0), (0.082, 0.06), (0.065, 0.11), (0.04, 0.15), (0, 0.17)]
+    body = ipk.lathe("birdbody", prof, "kite_chestnut", segs=18)
+    body.scale = (0.82, 1.0, 1.0)
+    body.rotation_euler = Vector((0, 0, 1)).rotation_difference(ax).to_euler()
+    body.location = c0
+    bird.append(ipk.smooth(body))
+    breast = ipk.sphere("birdbreast", 1, loc=tuple(c0 + ax * 0.085 - Vector((0, 0.022, 0.028))), material="ivory", segs=16,
+                        rings=8, scale=(0.055, 0.05, 0.07))
+    bird.append(ipk.smooth(breast))
+    hc = c0 + ax * 0.19 + Vector((0, -0.005, 0.015))
+    bird.append(ipk.smooth(ipk.sphere("birdhead", 1, loc=tuple(hc), material="ivory", segs=16, rings=10,
+                                      scale=(0.040, 0.050, 0.042))))
+    bird.append(ipk.smooth(ipk.sphere("birdneck", 1, loc=tuple((hc + c0 + ax * 0.12) / 2), material="ivory", segs=12,
+                                      rings=6, scale=(0.042, 0.045, 0.045))))
+    # hooked beak: horn-coloured cone forward, tip curving down
+    bk0 = hc + Vector((0, -0.040, -0.004))
+    beak = ipk.cyl("beak", 0.016, 0.045, material="horn_ochre", segs=10, r2=0.006)
+    beak.rotation_euler = vlib.rot_to((0, -1, -0.15))
+    beak.location = bk0
+    bird.append(ipk.smooth(beak))
+    hook = ipk.cyl("beakhook", 0.007, 0.022, material="horn_ochre", segs=8, r2=0.001)
+    hook.rotation_euler = vlib.rot_to((0, -0.5, -1))
+    hook.location = bk0 + Vector((0, -0.043, -0.006))
+    bird.append(ipk.smooth(hook))
+    for sd in (-1, 1):
+        ec = hc + Vector((sd * 0.031, -0.024, 0.010))
+        bird.append(ipk.smooth(ipk.sphere(f"beye{sd}", 0.0095, loc=tuple(ec), material="enamel_blk", segs=10, rings=5)))
+        bird.append(ipk.smooth(ipk.torus(f"bring{sd}", 0.011, 0.0025, loc=tuple(ec), material="gold", segs=12, rsegs=4,
+                                         rot=(0, math.pi / 2 * sd, 0))))
+        # folded wing: a long tapered plate along the flank, scalloped primaries at the rear, black tips
+        wing_pts = [(0.10, 0.03), (0.04, 0.045), (-0.06, 0.035), (-0.16, 0.012), (-0.22, -0.005), (-0.205, -0.02),
+                    (-0.17, -0.018), (-0.155, -0.032), (-0.12, -0.03), (-0.10, -0.045), (-0.04, -0.05), (0.06, -0.035)]
+        wg = ipk.extrude_profile(f"wing{sd}", wing_pts, 0.014, "kite_chestnut")
+        tip = ipk.extrude_profile(f"wtip{sd}", [(-0.15, 0.016), (-0.22, -0.004), (-0.205, -0.02), (-0.17, -0.018),
+                                                (-0.155, -0.032), (-0.14, -0.02)], 0.016, "enamel_blk")
+        band_ = ipk.extrude_profile(f"wband{sd}", [(0.07, 0.04), (0.055, 0.042), (0.045, -0.042), (0.06, -0.04)],
+                                    0.017, "gold")
+        wrot = (Matrix.Rotation(-tilt, 4, "X") @ Matrix.Rotation(-math.pi / 2, 4, "Z")).to_euler()
+        for o in (wg, tip, band_):
+            # profile x runs along the body axis (head +), z up; turn x onto the rising body axis, thickness sideways
+            o.rotation_euler = wrot
+            o.location = c0 + Vector((sd * 0.068, 0.0, 0.012))
+            bird.append(o)
+        # legs with talons gripping the branch
+        lg0 = c0 + Vector((sd * 0.03, 0.01, -0.06))
+        lg1 = Vector((bx + sd * 0.03, by, 2.62 + 0.055))
+        bird.append(rod(f"leg{sd}", lg0, lg1, 0.008, "horn_ochre", segs=6))
+        for t in range(3):
+            a = math.radians(-35 + 35 * t)
+            bird.append(ipk.smooth(ipk.tube(f"talon{sd}{t}", [tuple(lg1), tuple(lg1 + Vector((0.02 * math.sin(a), -0.035 * math.cos(a), -0.012))),
+                                                             tuple(lg1 + Vector((0.025 * math.sin(a), -0.045 * math.cos(a), -0.04)))],
+                                            0.0045, "horn_ochre", segs=5)))
+    # fanned tail
+    tl = ipk.extrude_profile("btail", [(-0.03, 0), (0.03, 0), (0.055, 0.15), (0.03, 0.16), (0.0, 0.15), (-0.03, 0.16),
+                                       (-0.055, 0.15)], 0.012, "kite_chestnut")
+    tl.rotation_euler = (math.radians(-90 - 25), 0, 0)
+    tl.location = c0 - ax * 0.15 + Vector((0, 0, 0.0))
+    bird.append(tl)
+    # brass clamp band round the branch under the perch: the bird is a made target
+    bird.append(ipk.smooth(ipk.torus("clamp", 0.066, 0.012, loc=(bx + 0.06, by, 2.62 - 0.005), material="brass",
+                                     segs=18, rsegs=5, rot=(0, math.pi / 2, 0))))
+    p += bird
     p = [o for o in p if o.name in bpy.context.scene.objects]
     return vlib.join_static(v["name"], p)
 
@@ -205,12 +285,12 @@ def archery_butt(v):
 
 BUILDERS = {
     "IPK_Tgt_Swayamvara_Fish": (fish_target, dict(name="IPK_Tgt_Swayamvara_Fish", H=6.0, Rw=0.62, fishL=0.55),
-                                "Draupadi's swayamvara target: wooden fish (painted, gold bands, eyes) on a spindle above "
+                                "Draupadi's swayamvara target: carved gilded fish (black-enamel scale bands, enamel eyes) on a spindle above "
                                 "a horizontal 12-spoke revolving wheel with brass bells, on a 6 m teak pole rising from a "
                                 "sandstone water basin (archer aims by the reflection). Rigged: root, wheel, fish; "
                                 "action _Spin 48 f (wheel one turn, fish one turn the other way)."),
     "IPK_Tgt_Bird_Branch": (bird_on_branch, dict(name="IPK_Tgt_Bird_Branch"),
-                            "Drona's tournament test: carved, painted wooden bird perched on a bare branch of a tree "
+                            "Drona's tournament test: carved wooden kite painted cream and chestnut with black wing tips, enamel eyes and a hooked beak, clamped with a brass band to a bare branch of a tree "
                             "(trunk with root flare and foliage clumps), bird about 3 m above ground, facing -Y."),
     "IPK_Tgt_ArcheryButt": (archery_butt, dict(name="IPK_Tgt_ArcheryButt"),
                             "Practice butt for the Kuru tournament grounds: straw bale target with an earth-red and black painted eye on a "

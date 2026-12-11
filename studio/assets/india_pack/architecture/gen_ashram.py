@@ -63,9 +63,28 @@ def thatch_cone(name, r0, z0, z_apex, layers=4, thick=0.22, droop=0.12, mat="tha
         prof += [(ra, za - 0.03 if k == 0 else za), (ra + 0.06, za + thick * 0.45), (rb + (ra - rb) * 0.2, zb - thick * 0.1),
                  (rb + 0.06, zb - thick * 0.02)]
     prof.append((0.0, z_apex + 0.05))
-    ob = A.rlathe(name, prof, mat, segs=40, angle=50)
+    ob = A.rlathe(name, prof, mat, segs=96, angle=50)
+    combed(ob, seed=layers)
     jitter(ob, 0.05, seed=layers)
     return ob
+
+
+def combed(ob, amp=0.03, ridges=56, seed=1):
+    """Fine radial ridges (combed straw bundles) on a lathed thatch: push the outer surface in and out with
+    angle, with the phase wandering by height so bundles do not line up like a gear."""
+    import random
+    rng = random.Random(seed)
+    ph = [rng.uniform(0, 6.28) for _ in range(8)]
+    for vtx in ob.data.vertices:
+        co = vtx.co
+        r = math.hypot(co.x, co.y)
+        if r < 0.15:
+            continue
+        th = math.atan2(co.y, co.x)
+        f = 1 + amp * (math.sin(ridges * th + 2.5 * co.z + ph[0]) * 0.7 + math.sin(ridges * 1.7 * th + ph[1]) * 0.3) \
+            * min(1.0, r / 0.8)
+        co.x *= f
+        co.y *= f
 
 
 def round_hut(v):
@@ -170,8 +189,8 @@ def rect_hut(v):
     ipk.smooth(ipk.cyl("ridge", 0.1, L + 1.6, (-(L + 1.6) / 2, 0, ridge_z - 0.05), "sal_wood", segs=10, rot=(0, math.pi / 2, 0)), 50)
     # front veranda posts carrying the extended front slope
     for sx in (-1, 1):
-        ipk.smooth(ipk.cyl(f"vpost{sx}", 0.08, 2.1, (sx * (L / 2 - 0.4), -(Wd / 2 + ver - 0.1), z0), "bamboo", segs=10), 60)
-    ipk.box("vbeam", (L + 0.4, 0.16, 0.14), (0, -(Wd / 2 + ver - 0.1), z0 + 2.08), "sal_wood")
+        ipk.smooth(ipk.cyl(f"vpost{sx}", 0.08, 1.8, (sx * (L / 2 - 0.4), -(Wd / 2 + ver - 0.1), z0), "bamboo", segs=10), 60)
+    ipk.box("vbeam", (L + 0.4, 0.16, 0.14), (0, -(Wd / 2 + ver - 0.1), z0 + 1.76), "sal_wood")
     # rafters (bamboo) from ridge to eaves, both slopes, visible in the overhang
     over = 0.8
     run_b = Wd / 2 + over
@@ -179,9 +198,9 @@ def rect_hut(v):
     for i in range(9):
         x = -L / 2 - 0.3 + i * (L + 0.6) / 8
         for sy, run in ((1, run_b), (-1, run_f)):
-            p0 = (x, 0, ridge_z - 0.08)
+            p0 = (x, 0, ridge_z - 0.3)
             drop = (ridge_z - zt) * run / (Wd / 2) if sy > 0 else (ridge_z - (z0 + 2.08)) * run / (Wd / 2 + ver - 0.1)
-            p1 = (x, sy * run, ridge_z - 0.08 - drop)
+            p1 = (x, sy * run * 0.97, ridge_z - 0.3 - drop)
             ipk.smooth(ipk.tube(f"raft{i}{sy}", [p0, p1], 0.04, "bamboo", segs=6), 60)
     # thatch: two layered slopes (profile in Y-Z, extruded along X), ridge bundle
     for sy, run in ((1, run_b), (-1, run_f)):
@@ -196,7 +215,29 @@ def rect_hut(v):
         pts = [(sy * y, z) for y, z in pts]
         if sy < 0:
             pts = list(reversed(pts))
-        ob = ipk.extrude_profile(f"thatch{sy}", pts, L + 1.6, "thatch", loc=(0, 0, 0), rot=(0, 0, math.pi / 2))
+        # one extrusion, cut into 0.08 m slices along the ridge so the surface can be combed into straw bundles
+        import bmesh
+        Lr = L + 1.6
+        nz = math.cos(math.atan(slope))
+        ny = sy * math.sin(math.atan(slope))
+        sl = ipk.extrude_profile(f"thatch{sy}", pts, Lr, "thatch", loc=(0, 0, 0), rot=(0, 0, math.pi / 2))
+        bm = bmesh.new()
+        bm.from_mesh(sl.data)
+        nsl = 96
+        for q in range(1, nsl):
+            yc = -Lr / 2 + Lr * q / nsl
+            bmesh.ops.bisect_plane(bm, geom=bm.verts[:] + bm.edges[:] + bm.faces[:], plane_co=(0, yc, 0),
+                                   plane_no=(0, 1, 0))
+        for vtx in bm.verts:
+            xw = -vtx.co.y                      # local y -> world -x after the +90 deg turn
+            d = 0.02 * (0.5 * math.sin(2 * math.pi * xw / 0.47 + 0.3) + 0.3 * math.sin(2 * math.pi * xw / 0.29 + 1.1)
+                        + 0.2 * math.sin(2 * math.pi * xw / 0.19 + 2.0))
+            vtx.co.z += d * nz
+            vtx.co.x += d * ny
+        bm.to_mesh(sl.data)
+        bm.free()
+        ipk.smooth(sl, 40)
+        ob = None
         # straw tufts hanging along the eave line
         import random
         rng = random.Random(7 + sy)
@@ -222,7 +263,7 @@ def rect_hut(v):
 
 B = {
     "IPK_Arch_AshramHut_Round": (round_hut, {"name": "IPK_Arch_AshramHut_Round"},
-                                 "Round gurukul hut: 2.6 m radius mud-plaster wall on a raised mud plinth, lime-wash dado and terracotta band, sal door frame and half-open plank door, bamboo rafters on a wall plate, four-layer conical thatch with 0.95 m overhang, rope bands and bound top-knot."),
+                                 "Round gurukul hut: 2.6 m radius mud-plaster wall on a raised mud plinth, lime-wash dado and terracotta band, sal door frame and half-open plank door, bamboo rafters on a wall plate, four-layer conical thatch with combed straw ridges and 0.95 m overhang, rope bands and bound top-knot."),
     "IPK_Arch_AshramHut_Rect": (rect_hut, {"name": "IPK_Arch_AshramHut_Rect"},
                                 "Rectangular ashram hut 6.0 x 4.2 m: mud walls with door and barred side windows, sal post-and-plate frame, ridge on king posts, bamboo rafters, layered gable thatch extended over a front veranda on bamboo posts, ridge bundle with rope ties, wattle gables."),
     "IPK_Arch_AshramHut_RoundSmall": (round_hut, {"name": "IPK_Arch_AshramHut_RoundSmall", "r": 1.7, "wall_h": 1.8,

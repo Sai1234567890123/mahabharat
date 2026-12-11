@@ -166,7 +166,7 @@ B = {
                                           "Same pavilion in white marble with gold finials, kudu arches and ceiling lotus, black-enamel coffers."),
     "IPK_Arch_MandapaRoof_Module_Sand": (pavilion, {"scheme": "sandstone", "name": "IPK_Arch_MandapaRoof_Module_Sand",
                                                     "roof_only": True},
-                                         "Roof-only module of the pavilion (ring beam, ceiling, tiered roof), base at z=0: set it on any 4 x 4-bay ring of 4.5 m kit pillars (pillar centres at +-6 m)."),
+                                         "Roof-only module of the pavilion (ring beam, ceiling, tiered roof); bearing face of the ring beam at z=0 (the ceiling lotus hangs 0.56 m below): set it on any 4 x 4-bay ring of 4.5 m kit pillars (pillar centres at +-6 m)."),
 }
 
 if __name__ == "__main__":

@@ -78,6 +78,23 @@ def chhatra(v):
     return vlib.join_static(v["name"], p)
 
 
+def flat_poly(name, pts, centre, X_, Z_, n, thick, material):
+    """Flat badge from a 2D outline (u along X_, w along Z_) centred on `centre`, thickness along n."""
+    import bmesh
+    bm = bmesh.new()
+    c = Vector(centre)
+    f = [bm.verts.new(c + X_ * u + Z_ * w - n * thick / 2) for u, w in pts]
+    b = [bm.verts.new(c + X_ * u + Z_ * w + n * thick / 2) for u, w in pts]
+    bm.faces.new(f)
+    bm.faces.new(list(reversed(b)))
+    k = len(pts)
+    for i in range(k):
+        j = (i + 1) % k
+        bm.faces.new((f[i], f[j], b[j], b[i]))
+    bmesh.ops.recalc_face_normals(bm, faces=bm.faces)
+    return ipk.obj_from_bm(name, bm, material)
+
+
 def dhvaja(v):
     p = []
     H = v["H"]
@@ -149,6 +166,58 @@ def dhvaja(v):
                                     material="ruby", segs=8, rings=4))
             p.append(ipk.smooth(ipk.torus(f"nagaring{s}", 0.44 * D, 0.012, loc=tuple(loc), material="gold", segs=40,
                                           rsegs=5, rot=tuple(vlib.rot_to(n)))))
+        elif v["emblem"] == "moon":
+            # Yudhishthira: gold crescent moon ringed by the nine grahas (silver studs)
+            D = v["D"]
+            X_ = Vector((1, 0, 0))
+            Z_ = Vector((0, 0, 1))
+            Ro, Ri, off = 0.24 * D, 0.20 * D, 0.09 * D     # crescent with horns up: outer disc minus a raised disc
+            yi = (Ro * Ro - Ri * Ri + off * off) / (2 * off)
+            xi = math.sqrt(Ro * Ro - yi * yi)
+            a0, a1 = math.atan2(yi, -xi), math.atan2(yi, xi) + 2 * math.pi       # outer: left horn -> bottom -> right
+            b0, b1 = math.atan2(yi - off, xi), math.atan2(yi - off, -xi) - 2 * math.pi   # inner: right -> bottom -> left
+            pts = [(Ro * math.cos(a0 + (a1 - a0) * i / 28), Ro * math.sin(a0 + (a1 - a0) * i / 28)) for i in range(29)]
+            pts += [(Ri * math.cos(b0 + (b1 - b0) * i / 24), off + Ri * math.sin(b0 + (b1 - b0) * i / 24))
+                    for i in range(1, 24)]
+            p.append(flat_poly(f"moon{s}", pts, loc + n * 0.004, X_, Z_, n, 0.014, "gold"))
+            for k in range(9):
+                a = 2 * math.pi * k / 9 + math.pi / 2
+                sp = loc + X_ * (0.40 * D * math.cos(a)) + Z_ * (0.36 * D * math.sin(a))
+                p.append(vlib.disc(f"graha{s}{k}", 0.034 if k else 0.05, tuple(sp), tuple(n), "silver" if k else "gold",
+                                   depth=0.012, segs=12))
+        elif v["emblem"] == "kamandalu":
+            # Drona: gold water-pot (kamandalu) on a stepped altar (vedi), in low relief
+            D = v["D"]
+            ang = math.atan2(n.y, n.x) - math.pi / 2
+            base_z = loc.z - 0.30 * D
+            for k, (w_, h_) in enumerate(((0.42, 0.05), (0.32, 0.05), (0.22, 0.04))):
+                st = ipk.box(f"vedi{s}{k}", (w_ * D, 0.016 + 0.008 * k, h_ * D), material="gold_dark")
+                st.location = loc + n * (0.006 + 0.004 * k) + Vector((0, 0, base_z - loc.z + sum(
+                    hh for _, hh in ((0.42, 0.05), (0.32, 0.05), (0.22, 0.04))[:k]) * D))
+                st.rotation_euler = (0, 0, ang)
+                p.append(st)
+            z0 = base_z + 0.14 * D
+            pot = ipk.lathe(f"kam{s}", [(0, 0), (0.06 * D, 0), (0.12 * D, 0.05 * D), (0.15 * D, 0.13 * D),
+                                        (0.13 * D, 0.22 * D), (0.07 * D, 0.28 * D), (0.05 * D, 0.32 * D),
+                                        (0.07 * D, 0.36 * D), (0, 0.36 * D)], "gold", segs=20)
+            pot.location = loc + n * 0.006 + Vector((0, 0, z0 - loc.z))
+            pot.rotation_euler = (0, 0, ang)
+            pot.scale = (1, 0.35, 1)
+            p.append(ipk.smooth(pot))
+            # spout and the arched handle over the mouth
+            sp0 = Vector(pot.location) + Vector((0, 0, 0.16 * D))
+            p.append(ipk.smooth(ipk.tube(f"spout{s}", [tuple(sp0 + Vector((0.12 * D, 0, 0))),
+                                                       tuple(sp0 + Vector((0.20 * D, 0, 0.05 * D))),
+                                                       tuple(sp0 + Vector((0.25 * D, 0, 0.12 * D)))], 0.018 * D, "gold",
+                                         segs=8)))
+            hp = []
+            for i in range(11):
+                a = math.pi * i / 10
+                hp.append(tuple(Vector(pot.location) + Vector((-0.11 * D * math.cos(a), 0, 0.36 * D + 0.14 * D * math.sin(a)))))
+            p.append(ipk.smooth(ipk.tube(f"handle{s}", hp, 0.014 * D, "gold", segs=6)))
+            # flame rays above (the sacrificial fire behind the pot)
+            p += vlib.emblem_sun(f"agni{s}", 0.11 * D, tuple(loc + n * 0.003 + Vector((0, 0, 0.40 * D))), tuple(n),
+                                 "gold_dark", rays=10)
         elif v["emblem"] == "palm":
             pl = vlib.emblem_palm(f"palm{s}", v["D"] * 0.75, (0, 0, 0), "gold")
             for o in pl:
@@ -267,19 +336,28 @@ BUILDERS = {
                                   "Smaller saffron attendant's parasol on a teak staff with brass fittings, 2.7 m."),
     "IPK_Reg_Dhvaja_Arjuna": (dhvaja, dict(name="IPK_Reg_Dhvaja_Arjuna", H=5.6, L=1.7, D=1.0, cloth="silk_green_deep",
                                            pole="enamel_blk", emblem="ape", streamers=True, stream="gold"),
-                              "Arjuna's standard: deep green silk (#1F5A3C) with a simple geometric gold ape-head badge "
-                              "(Kapidhvaja) on both faces, gold border and streamers, 5.6 m pole on a sandstone plinth."),
+                              "Arjuna's standard: deep green silk (#1F5A3C) with a crowned geometric gold ape-head badge "
+                              "(Kapidhvaja) on both faces, gold border and streamers, 5.6 m pole on a sandstone plinth. Rigged flag: root, flag + flag_1..3 cloth bones; action _Wave (48 f)."),
     "IPK_Reg_Dhvaja_Karna": (dhvaja, dict(name="IPK_Reg_Dhvaja_Karna", H=5.6, L=1.7, D=1.0, cloth="silk_saffron_deep",
                                           pole="enamel_blk", emblem="sun", streamers=True, stream="silk_red"),
-                             "Karna's standard: saffron silk (#E9982A) with a gold sun disc and rays on both faces."),
+                             "Karna's standard: saffron silk (#E9982A) with a gold sun disc and rays on both faces. Rigged flag: root, flag + flag_1..3 cloth bones; action _Wave (48 f)."),
     "IPK_Reg_Dhvaja_Bhishma": (dhvaja, dict(name="IPK_Reg_Dhvaja_Bhishma", H=6.0, L=1.8, D=1.1, cloth="silk_white",
                                             pole="silver", emblem="palm", swallow=0.0, streamers=False),
                                "Bhishma's standard: white silk with a gold palmyra palm and five silver stars, "
-                               "silver pole, 6 m."),
+                               "silver pole, 6 m. Rigged flag: root, flag + flag_1..3 cloth bones; action _Wave (48 f)."),
     "IPK_Reg_Dhvaja_Duryodhana": (dhvaja, dict(name="IPK_Reg_Dhvaja_Duryodhana", H=5.6, L=1.7, D=1.0, cloth="silk_red",
                                                pole="bronze", emblem="serpent", streamers=True, stream="gold"),
                                   "Duryodhana's standard: crimson silk with a gold cobra (flat coil, rising neck, spread "
-                                  "hood, ruby eyes) in a gold ring on both faces, bronze pole."),
+                                  "hood, ruby eyes) in a gold ring on both faces, bronze pole. Rigged flag: root, flag + flag_1..3 cloth bones; action _Wave (48 f)."),
+    "IPK_Reg_Dhvaja_Yudhishthira": (dhvaja, dict(name="IPK_Reg_Dhvaja_Yudhishthira", H=5.8, L=1.7, D=1.0,
+                                                 cloth="silk_white", pole="gold", emblem="moon", streamers=True,
+                                                 stream="silk_blue"),
+                                    "Yudhishthira's standard: white silk with a gold crescent moon ringed by nine "
+                                    "graha studs (silver, gold centre), gold pole, blue streamers. Rigged flag: root, flag + flag_1..3 cloth bones; action _Wave (48 f)."),
+    "IPK_Reg_Dhvaja_Drona": (dhvaja, dict(name="IPK_Reg_Dhvaja_Drona", H=5.6, L=1.6, D=1.0, cloth="silk_saffron_deep",
+                                          pole="teak", emblem="kamandalu", swallow=0.0, streamers=False),
+                             "Drona's standard: deep saffron silk with a gold kamandalu (water pot) on a stepped altar "
+                             "before a flame disc, in low relief on both faces; teak pole. Rigged flag: root, flag + flag_1..3 cloth bones; action _Wave (48 f)."),
     "IPK_Reg_Chamara": (chamara, dict(name="IPK_Reg_Chamara", trim="gold", jewel=True),
                         "Chamara fly-whisk: white yak-tail plume on a turned gold handle with ruby bands, 1.2 m, "
                         "stands upright on the handle end."),

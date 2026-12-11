@@ -29,7 +29,11 @@ def hole_star(t):
     return 0.86 if k % 2 == 0 else 0.4
 
 
-PATTERNS = {"geometric": (hole_diamond, 0.12, 16), "lotus": (hole_lotus, 0.15, 32), "star": (hole_star, 0.13, 16)}
+def hole_rosette(t):
+    return 0.5 + 0.4 * abs(math.cos(3 * t))
+
+
+PATTERNS = {"rosette": (hole_rosette, 0.2, 36), "geometric": (hole_diamond, 0.12, 16), "lotus": (hole_lotus, 0.15, 32), "star": (hole_star, 0.13, 16)}
 
 
 def jali(v):
@@ -152,6 +156,9 @@ B = {
                                 "Teak jali screen with a lotus grid (four-lobed piercings leaving rosette bars)."),
     "IPK_Arch_Jali_Star": (jali, {"name": "IPK_Arch_Jali_Star", "pattern": "star", "wood": "sal_wood"},
                            "Sal-wood jali screen with eight-point star piercings."),
+    "IPK_Arch_Jali_Rosette_Marble": (jali, {"name": "IPK_Arch_Jali_Rosette_Marble", "pattern": "rosette", "wood": "marble",
+                                             "trim": "gold"},
+                                     "White marble stone jali screen for Hastinapur palace windows and terraces: six-lobed rosette piercings on a 0.2 m grid, gold fillets, boss and finial. Same 1.2 x 2.1 m frame as the teak screens."),
     "IPK_Arch_DoorFrame_Teak": (door_frame, {"name": "IPK_Arch_DoorFrame_Teak", "scheme": "teak", "leaves": True},
                                 "Carved teak door frame (dvara): four stepped bands with bead and rosette courses, lintel medallion, projecting cornice with volute ends and kalash crest, pot bases, threshold and half-moon step; two plank leaves standing open. Opening 1.2 x 2.25 m."),
     "IPK_Arch_DoorFrame_Sand": (door_frame, {"name": "IPK_Arch_DoorFrame_Sand", "scheme": "sand"},

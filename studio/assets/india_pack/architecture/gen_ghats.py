@@ -103,6 +103,21 @@ def corner(v):
     return ipk.finish(v["name"])
 
 
+def inner_corner(v):
+    """Inner (concave) corner, for tanks: course i is an L-shaped band whose height follows max(x, y), so the
+    steps descend toward -X and -Y into the corner. The -X edge matches a Straight module (rotated 0) and the
+    -Y edge a Straight module turned 90 degrees (descending toward -X)."""
+    rng = random.Random(v.get("seed", 6))
+    for i in range(NR):
+        c0 = -W / 2 + i * RUN
+        c1 = c0 + RUN
+        h = RISE * (i + 1)
+        course(f"ix{i}", c0, c1, -D / 2, c1, h, i, rng, along="Y", offset=i % 2)
+        if c0 > -W / 2 + 1e-6:
+            course(f"iy{i}", -W / 2, c0, c0, c1, h, i, rng, along="X", offset=(i + 1) % 2)
+    return ipk.finish(v["name"])
+
+
 def landing(v):
     rng = random.Random(v.get("seed", 9))
     top = RISE * NR
@@ -140,6 +155,8 @@ B = {
                                "Ghat flight module 6 x 6 m, 10 risers x 0.3 m (top 3.0 m), 0.6 m treads; staggered dressed sandstone blocks with bevelled arrises, water-stained lowest two courses. Tiles along X."),
     "IPK_Arch_Ghat_Corner": (corner, {"name": "IPK_Arch_Ghat_Corner"},
                              "Outer-corner ghat module 6 x 6 m: steps wrap round the -X and -Y sides, matching Straight modules on +X/+Y."),
+    "IPK_Arch_Ghat_InnerCorner": (inner_corner, {"name": "IPK_Arch_Ghat_InnerCorner"},
+                                  "Inner (concave) corner for ghats round a tank: 6 x 6 m, the same 10 courses as Straight but L-shaped so the steps fall toward -X and -Y into the corner; joins a Straight run on its -X side and a 90-degree turned run on its -Y side."),
     "IPK_Arch_Ghat_Landing": (landing, {"name": "IPK_Arch_Ghat_Landing"},
                               "Paved ghat landing 6 x 6 m at 3.0 m with running-bond slabs, moulded water-side edge and two bollards; fits behind or between flights."),
     "IPK_Arch_Ghat_EndCheek": (straight, {"name": "IPK_Arch_Ghat_EndCheek", "cheek": True, "seed": 4},

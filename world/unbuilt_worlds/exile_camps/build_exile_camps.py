@@ -153,6 +153,63 @@ def kit_round_hut(k, r=2.3, wall_h=1.6, roof_h=2.8):
     k.cyl((0, 0, z + roof_h + 0.3), 0.05, 0.03, 0.7, S["BAMBOO"], 6)
 
 
+def flame(k, base, h, r, lean=(0.0, 0.0), seg=10, rings=9, m=None):
+    """One flame tongue: bulb near the base tapering to a curling tip that leans by `lean` (m at the tip)."""
+    m = S["FIRE"] if m is None else m
+    bx, by, bz = base
+    prev = None
+    for j in range(rings + 1):
+        t = j / rings
+        rad = r * (math.sin(math.pi * (0.18 + 0.82 * t)) ** 0.8) * (1 - t) ** 0.35 + 0.004
+        cx = bx + lean[0] * t * t
+        cy = by + lean[1] * t * t
+        ring = [k.bm.verts.new((cx + rad * math.cos(2 * math.pi * i / seg), cy + rad * math.sin(2 * math.pi * i / seg), bz + h * t))
+                for i in range(seg)]
+        if prev:
+            for i in range(seg):
+                ii = (i + 1) % seg
+                k.bm.faces.new((prev[i], prev[ii], ring[ii], ring[i])).material_index = m
+        else:
+            k.bm.faces.new(list(reversed(ring))).material_index = m
+        prev = ring
+    k.bm.faces.new(prev).material_index = m
+
+
+def flame_material(strength=7.0):
+    """MAT_Fire as soft flame: hot yellow core fading to deep orange and transparent toward the tips
+    (object height) and at grazing edges (layer weight), additive so it never darkens."""
+    bpy = U.bpy
+    mat = bpy.data.materials["MAT_Fire"]
+    nt = mat.node_tree
+    nt.nodes.clear()
+    N, L = nt.nodes, nt.links
+    o = N.new("ShaderNodeOutputMaterial")
+    tc = N.new("ShaderNodeTexCoord")
+    sep = N.new("ShaderNodeSeparateXYZ"); L.new(tc.outputs["Object"], sep.inputs[0])
+    mr = N.new("ShaderNodeMapRange"); mr.inputs["From Min"].default_value = 0.25; mr.inputs["From Max"].default_value = 2.0
+    L.new(sep.outputs["Z"], mr.inputs["Value"])
+    ramp = N.new("ShaderNodeValToRGB")
+    e = ramp.color_ramp.elements
+    e[0].position = 0.0; e[0].color = (1.0, 0.62, 0.16, 1)
+    e[1].position = 1.0; e[1].color = (0.9, 0.12, 0.01, 1)
+    L.new(mr.outputs["Result"], ramp.inputs["Fac"])
+    inv = N.new("ShaderNodeMath"); inv.operation = "SUBTRACT"; inv.inputs[0].default_value = 1.0
+    L.new(mr.outputs["Result"], inv.inputs[1])
+    lw = N.new("ShaderNodeLayerWeight"); lw.inputs["Blend"].default_value = 0.4
+    f1 = N.new("ShaderNodeMath"); f1.operation = "SUBTRACT"; f1.inputs[0].default_value = 1.0
+    L.new(lw.outputs["Facing"], f1.inputs[1])
+    a = N.new("ShaderNodeMath"); a.operation = "MULTIPLY"
+    L.new(inv.outputs[0], a.inputs[0]); L.new(f1.outputs[0], a.inputs[1])
+    st = N.new("ShaderNodeMath"); st.operation = "MULTIPLY"; st.inputs[1].default_value = strength
+    L.new(a.outputs[0], st.inputs[0])
+    em = N.new("ShaderNodeEmission")
+    L.new(ramp.outputs["Color"], em.inputs["Color"]); L.new(st.outputs[0], em.inputs["Strength"])
+    tr = N.new("ShaderNodeBsdfTransparent")
+    ad = N.new("ShaderNodeAddShader")
+    L.new(tr.outputs[0], ad.inputs[0]); L.new(em.outputs[0], ad.inputs[1])
+    L.new(ad.outputs[0], o.inputs["Surface"])
+
+
 def kit_fire_pit(k):
     """Stone ring, ash bed, teepee logs, flames (emissive) and embers."""
     rng = U.random.Random(3)
@@ -164,11 +221,12 @@ def kit_fire_pit(k):
         a = 2 * math.pi * i / 7 + 0.3
         k.limb((0.95 * math.cos(a), 0.95 * math.sin(a), 0.05), (0.12 * math.cos(a), 0.12 * math.sin(a), 0.95), 0.07, 0.05, S["BARK"], 6)
     k.blob((0, 0, 0.12), 0.55, S["EMBER"], 1, 0.3, 0.35, rng)
-    for i in range(6):
-        a = 2 * math.pi * i / 6
-        rr = 0.25 if i else 0.0
-        h = rng.uniform(0.8, 1.4) if i else 1.7
-        k.cyl((rr * math.cos(a), rr * math.sin(a), 0.2 + h / 2), 0.22 if i else 0.32, 0.01, h, S["FIRE"], 8)
+    for i in range(9):
+        a = 2 * math.pi * i / 8 + rng.uniform(-0.2, 0.2)
+        rr = rng.uniform(0.18, 0.4) if i else 0.0
+        h = rng.uniform(0.7, 1.3) if i else 1.75
+        lean = (rng.uniform(-0.25, 0.25) + 0.15 * math.cos(a), rng.uniform(-0.25, 0.25) + 0.15 * math.sin(a))
+        flame(k, (rr * math.cos(a), rr * math.sin(a), 0.18), h, 0.24 if i else 0.36, lean)
 
 
 def kit_vedi(k):
@@ -183,7 +241,7 @@ def kit_vedi(k):
     k.blob((0, 0, z - 0.02), 0.3, S["EMBER"], 1, 0.3, 0.3)
     for i in range(4):
         a = 2 * math.pi * i / 4
-        k.cyl((0.12 * math.cos(a), 0.12 * math.sin(a), z + 0.25), 0.12, 0.01, 0.5, S["FIRE"], 6)
+        flame(k, (0.12 * math.cos(a), 0.12 * math.sin(a), z), 0.55 + 0.1 * (i % 2), 0.12, (0.05 * math.cos(a), 0.05 * math.sin(a)), 8, 6)
     # clay pots at the corners of the lowest step
     for sx in (-1, 1):
         for sy in (-1, 1):
@@ -508,6 +566,8 @@ def shot_dusk(W):
     }, haze=((0.30, 0.20, 0.26), 160.0, 0.7, 0.45))
     W.sky(2.0, -8.0, zenith=(0.012, 0.025, 0.09), horizon=(0.50, 0.18, 0.09), glow=(1.0, 0.40, 0.10),
           glow_power=30.0, glow_strength=1.2, ground=(0.03, 0.025, 0.025), sun_strength=1.5, sun_rgb=(1.0, 0.45, 0.2), curve=0.35)
+    flame_material(7.0)
+    U.add_bloom(threshold=1.0, strength=0.5, size=0.55)
     W.light("POINT", (0, 0, 1.4), 1800, (1.0, 0.5, 0.18), 0.6, name="L_Fire")
     W.light("POINT", (8.0, -3.5, 1.6), 350, (1.0, 0.55, 0.2), 0.3, name="L_Vedi")
     W.light("AREA", (0, -30, 30), 1500, U.hexrgb("#3E5A86"), 40, rot=(45, 0, 0), name="L_BlueFill")
@@ -526,6 +586,8 @@ def shot_morning(W):
     W.sky(7.0, 122.0, disc=True, disc_strength=25.0, zenith=(0.30, 0.45, 0.75), horizon=(0.98, 0.86, 0.66), glow=(1.0, 0.78, 0.45),
           glow_power=14.0, glow_strength=1.4, ground=(0.3, 0.28, 0.24), sun_strength=4.0, sun_rgb=U.hexrgb("#FFC27A"), curve=0.55)
     W.light("AREA", (0, 60, 40), 2500, U.hexrgb("#7F93B8"), 60, rot=(0, 0, 0), name="L_SkyFill")
+    flame_material(4.0)
+    U.bpy.context.scene.render.use_compositing = False
     W.exposure = 0.0
     W.clear_cameras()
     W.camera((-19.0, 63.0, 1.4), (11.0, 23.0, 5.0), lens=30)
@@ -554,6 +616,11 @@ def main():
             renders.append({"shot": key, "file": "renders/" + fn, "seconds": sec, "samples": cli["samples"],
                             "res": [1280 * cli["pct"] // 100, 720 * cli["pct"] // 100]})
             print("rendered", key, sec, "s")
+    prev = os.path.join(out, "world_index.json")
+    if cli["shots"] and os.path.exists(prev):  # partial re-render: keep the other shots' records
+        import json
+        done = {r["shot"] for r in renders}
+        renders = [r for r in json.load(open(prev)).get("renders", []) if r["shot"] not in done] + renders
     idx = W.write_index(out, renders, {"build_s": build_s, "notes": "Kamyaka / Dvaita forest exile camp blockout"})
     print("pieces", idx["piece_count"], "placements", idx["placement_count"], "placed tris", idx["placed_tris"])
 

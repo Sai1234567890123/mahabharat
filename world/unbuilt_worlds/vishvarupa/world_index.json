@@ -1,0 +1,214 @@
+{
+ "world": "Vishvarupa",
+ "piece_count": 11,
+ "placement_count": 38,
+ "unique_tris": 98632,
+ "placed_tris": 170996,
+ "pieces": [
+  {
+   "name": "SM_Vish_Core",
+   "tris": 1920,
+   "placed": 1,
+   "size_m": [
+    32.0,
+    32.0,
+    32.0
+   ],
+   "materials": [
+    "MAT_GlowCore",
+    "MAT_Halo"
+   ],
+   "build_s": 0.0
+  },
+  {
+   "name": "SM_Vish_Mandala",
+   "tris": 50736,
+   "placed": 2,
+   "size_m": [
+    248.5,
+    1.95,
+    248.5
+   ],
+   "materials": [
+    "MAT_Enamel",
+    "MAT_GlowBlue",
+    "MAT_GlowCore",
+    "MAT_GlowGold",
+    "MAT_Gold",
+    "MAT_Lotus"
+   ],
+   "build_s": 0.39
+  },
+  {
+   "name": "SM_Vish_Rays",
+   "tris": 1056,
+   "placed": 1,
+   "size_m": [
+    485.52,
+    13.0,
+    485.52
+   ],
+   "materials": [
+    "MAT_RayBeam"
+   ],
+   "build_s": 0.0
+  },
+  {
+   "name": "SM_Vish_HaloStack",
+   "tris": 25660,
+   "placed": 1,
+   "size_m": [
+    164.6,
+    164.6,
+    420.0
+   ],
+   "materials": [
+    "MAT_Beam",
+    "MAT_GlowBlue",
+    "MAT_GlowGold",
+    "MAT_Gold"
+   ],
+   "build_s": 0.02
+  },
+  {
+   "name": "SM_Vish_Pillar",
+   "tris": 828,
+   "placed": 10,
+   "size_m": [
+    9.0,
+    9.0,
+    360.0
+   ],
+   "materials": [
+    "MAT_Beam",
+    "MAT_GlowGold"
+   ],
+   "build_s": 0.0
+  },
+  {
+   "name": "SM_Vish_Planet_A",
+   "tris": 320,
+   "placed": 4,
+   "size_m": [
+    14.0,
+    14.0,
+    14.0
+   ],
+   "materials": [
+    "MAT_PlanetA"
+   ],
+   "build_s": 0.0
+  },
+  {
+   "name": "SM_Vish_Planet_B",
+   "tris": 1344,
+   "placed": 4,
+   "size_m": [
+    24.16,
+    22.7,
+    10.0
+   ],
+   "materials": [
+    "MAT_GlowBlue",
+    "MAT_PlanetB",
+    "MAT_PlanetC"
+   ],
+   "build_s": 0.0
+  },
+  {
+   "name": "SM_Vish_Planet_C",
+   "tris": 320,
+   "placed": 3,
+   "size_m": [
+    20.0,
+    20.0,
+    20.0
+   ],
+   "materials": [
+    "MAT_PlanetC"
+   ],
+   "build_s": 0.0
+  },
+  {
+   "name": "SM_Vish_Sun",
+   "tris": 400,
+   "placed": 7,
+   "size_m": [
+    14.84,
+    15.6,
+    15.6
+   ],
+   "materials": [
+    "MAT_GlowGold",
+    "MAT_Halo"
+   ],
+   "build_s": 0.0
+  },
+  {
+   "name": "SM_Vish_Orbit",
+   "tris": 2048,
+   "placed": 4,
+   "size_m": [
+    300.24,
+    300.24,
+    0.24
+   ],
+   "materials": [
+    "MAT_GlowBlue"
+   ],
+   "build_s": 0.0
+  },
+  {
+   "name": "SM_Vish_StarDust",
+   "tris": 14000,
+   "placed": 1,
+   "size_m": [
+    353.66,
+    210.05,
+    354.56
+   ],
+   "materials": [
+    "MAT_GlowBlue",
+    "MAT_GlowGold"
+   ],
+   "build_s": 0.77
+  }
+ ],
+ "counts": {
+  "SM_Vish_Core": 1,
+  "SM_Vish_Mandala": 2,
+  "SM_Vish_Rays": 1,
+  "SM_Vish_HaloStack": 1,
+  "SM_Vish_StarDust": 1,
+  "SM_Vish_Pillar": 10,
+  "SM_Vish_Orbit": 4,
+  "SM_Vish_Planet_A": 4,
+  "SM_Vish_Planet_B": 4,
+  "SM_Vish_Planet_C": 3,
+  "SM_Vish_Sun": 7
+ },
+ "renders": [
+  {
+   "shot": "wide",
+   "file": "renders/Vishvarupa_wide_symmetric.jpg",
+   "seconds": 118.1,
+   "samples": 40,
+   "res": [
+    1280,
+    720
+   ]
+  },
+  {
+   "shot": "up",
+   "file": "renders/Vishvarupa_upward.jpg",
+   "seconds": 128.2,
+   "samples": 40,
+   "res": [
+    1280,
+    720
+   ]
+  }
+ ],
+ "build_s": 1.2,
+ "notes": "Vishvarupa cosmic chamber (abstract, no figure)"
+}

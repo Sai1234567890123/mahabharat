@@ -72,10 +72,10 @@ BLEND = _opt("--blend", "/home/user/work/hastinapur/hastinapur.blend", str)
 RES = (1280, 720)
 
 SX, SY = 6000.0, 0.0
-SHAFT_DENSITY = 0.03  # the Sabha interior lives far from the city
+SHAFT_DENSITY = 0.022  # the Sabha interior lives far from the city
 
 # terraces: (name, top z)
-L0, L1, L2, L3 = 0.0, 9.0, 19.0, 32.0
+L0, L1, L2, L3 = 0.0, 10.0, 22.0, 44.0
 Y1, Y2, Y3, Y3B = 230.0, 470.0, 650.0, 920.0
 X3 = 270.0
 WALL_X, WALL_S, WALL_N = 660.0, -70.0, 1030.0
@@ -237,6 +237,20 @@ def k_ground_south():
     return k
 
 
+def k_far_range(y0, depth, height, seed, nx=120):
+    """Distant hill/mountain ridge layer (reads as a flat pastel silhouette through the aerial haze)."""
+    k = Kit()
+
+    def f(x, y):
+        t = (y - y0) / depth
+        ridge = (0.55 + 0.25 * math.sin(x * 0.0007 + seed) + 0.15 * math.sin(x * 0.0023 + seed * 2.1)
+                 + 0.08 * math.sin(x * 0.0061 - seed))
+        return max(0.0, height * ridge * math.sin(min(1.0, t * 1.4) * math.pi / 2)) - 2.0
+
+    grid(k, -14000, 14000, y0, y0 + depth, nx, 6, f, MOSS)
+    return k
+
+
 def k_embankment():
     """River front of the city: stone quay face along the bank, 100 m segment."""
     k = Kit()
@@ -315,11 +329,16 @@ def k_gate_torana():
 
 
 def k_terrace_wall():
-    """20 m retaining-wall segment of the city terraces (top at z=0, 14 m deep) with marble coping and balustrade."""
+    """20 m retaining-wall segment of the city terraces (top at z=0, 28 m deep) with marble coping, balustrade,
+    buttresses and a blind-arcade band so the tall acropolis face reads at distance."""
     k = Kit()
-    k.box((0, 1.2, -7), (20, 2.4, 14), SAND)
+    k.box((0, 1.2, -14), (20, 2.4, 28), SAND)
     for sx in (-7.5, 0, 7.5):
-        k.box((sx, -0.25, -7), (1.6, 1.0, 14), SAND)
+        k.box((sx, -0.25, -14), (1.6, 1.0, 28), SAND)
+    for sx in (-3.75, 3.75):
+        k.box((sx, -0.02, -8.0), (3.2, 0.3, 4.2), RED)       # shaded niches
+        k.box((sx, -0.08, -5.75), (3.8, 0.4, 0.3), MARBLE)
+    k.box((0, -0.3, -11.0), (20.0, 0.6, 0.5), MARBLE)
     k.box((0, 1.0, -0.4), (20.2, 2.9, 0.8), MARBLE)
     k.box((0, -0.5, -3.0), (20.0, 0.25, 0.4), GOLD)
     k.balustrade((-10, 0.4), (10, 0.4), 0.0, 1.1, MARBLE, 0.55)
@@ -328,7 +347,7 @@ def k_terrace_wall():
 
 def k_fill(x0, x1, y0, y1, top, m=GROUND):
     k = Kit()
-    k.box(((x0 + x1) / 2, (y0 + y1) / 2, top - 7), (x1 - x0, y1 - y0, 14), m)
+    k.box(((x0 + x1) / 2, (y0 + y1) / 2, top - 15), (x1 - x0, y1 - y0, 30), m)
     return k
 
 
@@ -670,9 +689,10 @@ def k_barge():
     return k
 
 
-def k_fg_parapet():
+def k_fg_parapet(mirror=False):
     """Foreground carved parapet corner with a terracotta pot of marigolds (frames the bottom of the river view)."""
     k = Kit()
+    sgn = -1 if mirror else 1
     r = random.Random(11)
     k.box((0, 0, 0.1), (3.2, 0.9, 0.2), MARBLE)
     k.box((0, 0, 0.75), (3.0, 0.7, 1.1), MARBLE)
@@ -682,11 +702,11 @@ def k_fg_parapet():
         k.lathe([(0.12, 0), (0.18, 0.25), (0.1, 0.5)], (x, -0.4, 0.45), MARBLE, 8)
     k.box((0, 0, 1.36), (3.3, 0.95, 0.14), MARBLE)
     k.box((0, -0.48, 1.3), (3.3, 0.03, 0.05), GOLD)
-    k.lathe([(0.28, 0), (0.42, 0.22), (0.36, 0.5), (0.44, 0.58)], (0.6, 0, 1.43), TERRA, 14)
+    k.lathe([(0.28, 0), (0.42, 0.22), (0.36, 0.5), (0.44, 0.58)], (0.6 * sgn, 0, 1.43), TERRA, 14)
     for _ in range(8):
-        k.blob((0.6 + r.uniform(-0.3, 0.3), r.uniform(-0.25, 0.25), 2.05 + r.uniform(0, 0.25)), r.uniform(0.14, 0.22), FOLIAGE, 1, 0.3, 0.9, r)
+        k.blob((0.6 * sgn + r.uniform(-0.3, 0.3), r.uniform(-0.25, 0.25), 2.05 + r.uniform(0, 0.25)), r.uniform(0.14, 0.22), FOLIAGE, 1, 0.3, 0.9, r)
     for _ in range(9):
-        k.blob((0.6 + r.uniform(-0.38, 0.38), r.uniform(-0.3, 0.3), 2.2 + r.uniform(0, 0.25)), 0.09, SAFF, 1, 0.2, 1.0, r)
+        k.blob((0.6 * sgn + r.uniform(-0.38, 0.38), r.uniform(-0.3, 0.3), 2.2 + r.uniform(0, 0.25)), 0.09, SAFF, 1, 0.2, 1.0, r)
     return k
 
 
@@ -1008,7 +1028,8 @@ class Hastinapur(World):
         me = self.piece(name, kit)
         # smooth curved parts (lathes, domes, foliage) but keep box edges crisp
         me.shade_smooth()
-        me.set_sharp_from_angle(angle=math.radians(50))
+        organic = name.startswith(("tree", "palm", "bush", "fg_branch"))
+        me.set_sharp_from_angle(angle=math.radians(89 if organic else 50))
         return me
 
     def put(self, name, x=0.0, y=0.0, z=0.0, yaw=0.0, s=1.0):
@@ -1024,6 +1045,8 @@ def build_city(w):
     w.add("river", k_river()); w.put("river")
     w.add("ground_north", k_ground_north()); w.put("ground_north")
     w.add("ground_south", k_ground_south()); w.put("ground_south")
+    w.add("far_range_a", k_far_range(5200, 1800, 260, 1.0)); w.put("far_range_a")
+    w.add("far_range_b", k_far_range(8500, 2500, 620, 2.7)); w.put("far_range_b")
 
     # terraces
     w.add("terrace_L1", k_fill(-1400, 1400, Y1, 1500, L1)); w.put("terrace_L1")
@@ -1112,10 +1135,11 @@ def build_city(w):
     for y0, y1, z in ((-60, Y1 - 15, L0), (Y1, Y2 - 18, L1), (Y2, Y3 - 22, L2)):
         y = y0 + 50
         while y - 50 < y1:
-            w.put("street", 0, min(y, y1 - 50), z)
+            # the clamped last strip overlaps its neighbour: sink it 3 cm so the coplanar tops do not shadow each other
+            w.put("street", 0, min(y, y1 - 50), z - (0.03 if y > y1 - 50 else 0.0))
             y += 100
     w.add("street_torana", k_street_torana())
-    for y in (20, 175, 300, 400, 520, 600):
+    for y in (20, 175, 300, 400, 520):
         w.put("street_torana", 0, y, level(0, y))
     w.add("lamp_pillar", k_lamp_pillar())
     for y in range(-30, 640, 30):
@@ -1243,6 +1267,12 @@ def build_city(w):
     for i in range(2):
         w.add(f"bush_{i}", k_bush(500 + i))
     trees = [f"tree_{i}" for i in range(4)] + ["tree_flower_0", "tree_flower_1"]
+    for y in range(15, 640, 60):          # avenue trees between lamps and banner poles
+        if any(abs(y - e) < 22 for e in (Y1, Y2, Y3)) or 520 < y < 610:   # keep the street camera's view open
+            continue
+        for sx in (-1, 1):
+            w.put(("tree_flower_0", "tree_1", "tree_flower_1", "palm_1")[(y // 60 + (sx > 0)) % 4], sx * 10.4, y,
+                  level(0, y), (y * 37) % 360, 0.85)
     # palace gardens (formal rows flanking the forecourt, groves behind the wings)
     for y in range(int(Y3) + 22, 760, 16):
         for sx in (-1, 1):
@@ -1341,7 +1371,7 @@ def cam_point(c, u, v, d):
 
 def place_city_cameras(w):
     # establishing wide: from a riverside burj on the south bank, across the Ganga to the terraced city
-    cam = dict(loc=(-110.0, -455.0, 46.0), target=(0.0, 818.0, 34.0), lens=55, shift_y=0.0, group="city",
+    cam = dict(loc=(-110.0, -455.0, 46.0), target=(0.0, 818.0, 22.0), lens=55, shift_y=0.0, group="city",
                sun=(16, 266), exposure=0.35)
     CAMS["city_wide"] = cam
     k = Kit()
@@ -1350,22 +1380,29 @@ def place_city_cameras(w):
     w.add("fg_burj", k)
     w.put("fg_burj", cam["loc"][0], cam["loc"][1] + 2, cam["loc"][2] - 1.7)
     w.add("fg_parapet", k_fg_parapet())
+    w.add("fg_parapet_r", k_fg_parapet(True))
     w.add("fg_chhatri", k_fg_chhatri())
     w.add("fg_branch", k_fg_branch())
     yaw = math.degrees(math.atan2(-(cam["target"][0] - cam["loc"][0]), cam["target"][1] - cam["loc"][1]))
     floor = cam["loc"][2] - 1.7
     for u in (-0.9, 0.9):
         p = cam_point(cam, u * 1.05, -0.95, 13.0)
-        w.put("fg_parapet", p.x, p.y, floor, yaw + (180 if u > 0 else 0), 0.62)
+        w.put("fg_parapet_r" if u > 0 else "fg_parapet", p.x, p.y, floor, yaw, 0.62)
+    for u, d, yb in ((-0.25, 330, 10), (0.18, 280, -14), (0.42, 360, 4), (-0.5, 250, 170), (0.7, 300, -8)):
+        p = cam_point(cam, u, 0, d)           # boats on the Ganga inside the river band of the frame
+        w.put("boat_small", p.x, p.y, -1.9, yaw + yb, 1.1)
+    p = cam_point(cam, 0.05, 0, 400)
+    w.put("barge", p.x, p.y, -2.4, yaw + 4)
     p = cam_point(cam, -0.62, 0, 300)   # jal-mandir pavilion standing in the river, left third
     w.put("fg_chhatri", p.x, p.y, -0.5, yaw + 12, 1.3)
     p = cam_point(cam, 1.06, 1.12, 13.0)
     w.put("fg_branch", p.x, p.y, p.z, yaw, 0.5)
     # street level, on the avenue toward the palace
-    CAMS["city_street"] = dict(loc=(-4.0, 318, L1 + 1.7), target=(0, 818, 62), lens=36, shift_y=0.12, group="city",
-                               sun=(18, 240), exposure=0.6)
-    for x, y in ((-2, 352), (3, 368), (6.5, 384), (-6, 396), (1, 418), (-3, 436), (2.5, 447)):
-        w.put("mannequin", x, y, L1, w.rng.uniform(0, 360))
+    # street level on the upper (L2) avenue: houses and toranas lead to the acropolis stair, gate and palace
+    CAMS["city_street"] = dict(loc=(-3.5, 534, L2 + 1.7), target=(0, 818, 60), lens=24, shift_y=0.1, group="city",
+                               sun=(24, 254), exposure=0.4)
+    for x, y in ((-2, 556), (3, 562), (6.0, 571), (-5.5, 580), (1, 589), (-3, 598), (2.5, 607)):
+        w.put("mannequin", x, y, L2, w.rng.uniform(0, 360))
 
 
 def build_sabha(w):
@@ -1423,6 +1460,30 @@ def build_sabha(w):
 
 
 # ================================================================= materials, lights, render
+def haze_gradient(near=(0.95, 0.82, 0.70), far=(0.62, 0.72, 0.90), dist=7000.0):
+    """Aerial haze colour drifts from warm cream (mid ground) to pastel lapis (far ranges): painted depth layers."""
+    for name in wl.SLOTS:
+        mat = bpy.data.materials.get(name)
+        if not mat or not mat.use_nodes:
+            continue
+        N, L = mat.node_tree.nodes, mat.node_tree.links
+        em = next((n for n in N if n.type == "EMISSION"), None)
+        cam = next((n for n in N if n.type == "CAMERA"), None)
+        if not em or not cam:
+            continue
+        d = N.new("ShaderNodeMath"); d.operation = "DIVIDE"; d.inputs[1].default_value = -dist
+        L.new(cam.outputs["View Distance"], d.inputs[0])
+        e = N.new("ShaderNodeMath"); e.operation = "EXPONENT"
+        L.new(d.outputs[0], e.inputs[0])
+        inv = N.new("ShaderNodeMath"); inv.operation = "SUBTRACT"; inv.inputs[0].default_value = 1.0
+        L.new(e.outputs[0], inv.inputs[1])
+        mx = N.new("ShaderNodeMix"); mx.data_type = "RGBA"
+        mx.inputs[6].default_value = (*near, 1)
+        mx.inputs[7].default_value = (*far, 1)
+        L.new(inv.outputs[0], mx.inputs[0])
+        L.new(mx.outputs[2], em.inputs["Color"])
+
+
 def patch_materials():
     for name, mat in ((n, bpy.data.materials.get(n)) for n in ("MAT_Crystal", "MAT_Flame", "MAT_Water")):
         if not mat:
@@ -1460,6 +1521,17 @@ def sabha_lights(w):
         o = bpy.data.objects.new("SabhaDeepa", ld)
         o.location = (SX + x, SY + y, z)
         col.objects.link(o)
+    # warm key on the throne dais so the eye travels down the nave to Dhritarashtra's seat
+    ld = bpy.data.lights.new("SabhaThroneKey", "SPOT")
+    ld.energy = 9000
+    ld.color = (1.0, 0.72, 0.40)
+    ld.spot_size = math.radians(38)
+    ld.spot_blend = 0.6
+    ld.shadow_soft_size = 1.5
+    o = bpy.data.objects.new("SabhaThroneKey", ld)
+    o.location = (SX, SY + HY - 16.0, HH - 1.5)
+    o.rotation_euler = (Vector((0, 12.0, -(HH - 2.0)))).to_track_quat("-Z", "Y").to_euler()
+    col.objects.link(o)
     # cool sky bounce from above (blue shadow side)
     ld = bpy.data.lights.new("SabhaSkyFill", "AREA")
     ld.energy = 500
@@ -1522,7 +1594,7 @@ def paint_sky():
     # clouds: stretched noise on the view direction, only in a band above the horizon
     tc = next(n for n in N if n.type == "TEX_COORD")
     mp = N.new("ShaderNodeMapping")
-    mp.inputs["Scale"].default_value = (1.2, 1.2, 9.0)
+    mp.inputs["Scale"].default_value = (1.2, 1.2, 6.0)
     L.new(tc.outputs["Generated"], mp.inputs["Vector"])
     nz = N.new("ShaderNodeTexNoise")
     nz.inputs["Scale"].default_value = 2.2
@@ -1530,13 +1602,13 @@ def paint_sky():
     nz.inputs["Roughness"].default_value = 0.55
     L.new(mp.outputs["Vector"], nz.inputs["Vector"])
     cm = N.new("ShaderNodeMapRange")
-    cm.inputs["From Min"].default_value = 0.47
-    cm.inputs["From Max"].default_value = 0.66
+    cm.inputs["From Min"].default_value = 0.44
+    cm.inputs["From Max"].default_value = 0.62
     L.new(nz.outputs["Fac"], cm.inputs["Value"])
     band = N.new("ShaderNodeMapRange")   # fade in above the horizon, out toward the zenith
     band.interpolation_type = "SMOOTHSTEP"
     band.inputs["From Min"].default_value = 0.0
-    band.inputs["From Max"].default_value = 0.5
+    band.inputs["From Max"].default_value = 0.32
     band.inputs["To Min"].default_value = 0.0
     band.inputs["To Max"].default_value = 1.0
     L.new(src, band.inputs["Value"])
@@ -1544,7 +1616,7 @@ def paint_sky():
     L.new(band.outputs["Result"], bell.inputs[0])
     amt = N.new("ShaderNodeMath"); amt.operation = "MULTIPLY"
     L.new(cm.outputs["Result"], amt.inputs[0]); L.new(bell.outputs[0], amt.inputs[1])
-    amt2 = N.new("ShaderNodeMath"); amt2.operation = "MULTIPLY"; amt2.inputs[1].default_value = 1.8
+    amt2 = N.new("ShaderNodeMath"); amt2.operation = "MULTIPLY"; amt2.inputs[1].default_value = 2.4
     L.new(amt.outputs[0], amt2.inputs[0])
     cmix = N.new("ShaderNodeMix"); cmix.data_type = "RGBA"; cmix.clamp_factor = True
     L.new(amt2.outputs[0], cmix.inputs[0])
@@ -1604,6 +1676,7 @@ def render(path, samples, pct):
     sc.render.threads = 2
     sc.cycles.samples = samples
     sc.cycles.use_adaptive_sampling = True
+    sc.cycles.adaptive_threshold = 0.03
     sc.cycles.use_denoising = True
     try:
         sc.cycles.denoiser = "OPENIMAGEDENOISE"
@@ -1638,6 +1711,7 @@ def main():
     # pastel aerial haze: cream-peach near the horizon, soft blue far
     w.mats = wl.materials(haze_rgb=(0.92, 0.80, 0.70), haze_dist=3500, haze_max=0.8, haze_strength=1.0)
     patch_materials()
+    haze_gradient()
     build_city(w)
     place_city_cameras(w)
     build_sabha(w)
@@ -1646,7 +1720,7 @@ def main():
     w.sky(11, 255, zenith=(0.22, 0.42, 0.82), horizon=(1.0, 0.82, 0.66), glow=(1.0, 0.62, 0.32), glow_power=3,
           glow_strength=0.7, disc=False, sun_strength=5.5, sun_rgb=(1.0, 0.76, 0.48), ground=(0.3, 0.26, 0.22), curve=0.85)
     paint_sky()
-    dim_sky_lighting(0.45)
+    dim_sky_lighting(0.6)
     w.camera((0, 0, 10), (0, 100, 10), lens=30)
     build_s = round(time.time() - t0, 1)
 

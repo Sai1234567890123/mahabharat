@@ -553,3 +553,27 @@ def split_world_light(factor=0.35):
     nt.links.new(src, mx.inputs[2])
     nt.links.new(mx.outputs[0], out.inputs["Surface"])
     nt.nodes.remove(dim)
+
+
+def add_bloom(threshold=1.0, strength=0.6, size=0.5, kind="Bloom"):
+    """Compositor bloom (Glare node) on the render, for emissive cores/fires (Blender 5.x node-group compositor)."""
+    sc = bpy.context.scene
+    ng = bpy.data.node_groups.new("UW_Comp", "CompositorNodeTree")
+    ng.interface.new_socket("Image", in_out="OUTPUT", socket_type="NodeSocketColor")
+    rl = ng.nodes.new("CompositorNodeRLayers")
+    g = ng.nodes.new("CompositorNodeGlare")
+    for key, val in (("Type", kind), ("Threshold", threshold), ("Strength", strength), ("Size", size), ("Quality", "High")):
+        try:
+            g.inputs[key].default_value = val
+        except (KeyError, TypeError, ValueError) as e:
+            print("bloom: could not set", key, e)
+    out = ng.nodes.new("NodeGroupOutput")
+    ng.links.new(rl.outputs["Image"], g.inputs["Image"])
+    ng.links.new(g.outputs["Image"], out.inputs[0])
+    sc.compositing_node_group = ng
+    sc.render.use_compositing = True
+    try:
+        sc.render.compositor_device = "CPU"
+    except (AttributeError, TypeError):
+        pass
+    return ng

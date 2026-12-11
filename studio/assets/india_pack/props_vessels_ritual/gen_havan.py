@@ -254,6 +254,94 @@ def kusha_bundle(v):
     return ipk.finish(v["name"])
 
 
+def yupa(v):
+    """Yupa: Vedic sacrificial post (Ashvamedha / soma yajna). Octagonal tapering wooden shaft on a square
+    earthen footing, a ring-shaped chashala capital near the top, a kusha-grass girdle (rashana) at navel height
+    and a red cloth band."""
+    H = v.get("H", 3.2)
+    m = v.get("wood", "sal_wood")
+    ipk.box("footing", (0.6, 0.6, 0.12), (0, 0, 0), "mud", bevel=0.02)
+    ipk.box("footing2", (0.44, 0.44, 0.06), (0, 0, 0.12), "mud", bevel=0.015)
+    z0 = 0.18
+    shaft = ipk.cyl("shaft", 0.11, H - 0.45, (0, 0, z0), m, segs=8, r2=0.085)
+    shaft.rotation_euler = (0, 0, math.pi / 8)
+    zt = z0 + H - 0.45
+    # chashala: thick ring capital, then a short tapered tip above it
+    V.solid("chashala", [(0, zt - 0.02), (0.12, zt - 0.02), (0.16, zt + 0.04), (0.16, zt + 0.1), (0.12, zt + 0.15),
+                         (0, zt + 0.15)], m, segs=24, angle=35)
+    V.solid("tip", [(0, zt + 0.15), (0.07, zt + 0.15), (0.05, zt + 0.25), (0, zt + 0.27)], m, segs=8, angle=20)
+    # kusha girdle: three twisted turns at ~1.1 m (navel height of the sacrificer)
+    zg = 1.1
+    rg = 0.11 - (0.11 - 0.085) * (zg - z0) / (H - 0.45) + 0.008
+    for k in range(3):
+        ipk.torus(f"girdle{k}", rg, 0.011, (0, 0, zg + k * 0.022), "kusha", segs=32, rsegs=6)
+    pts = bez = None
+    del pts, bez
+    for k, a in enumerate((-0.4, 0.3)):
+        ipk.tube(f"tail{k}", [(rg * math.cos(a - 1.6), rg * math.sin(a - 1.6), zg),
+                              (0.16 * math.cos(a - 1.6), 0.16 * math.sin(a - 1.6), zg - 0.15),
+                              (0.2 * math.cos(a - 1.6), 0.2 * math.sin(a - 1.6), zg - 0.42)], 0.008, "kusha", segs=6)
+    # red cloth band below the capital
+    zr = zt - 0.25
+    rr = 0.11 - (0.11 - 0.085) * (zr - z0) / (H - 0.45) + 0.004
+    ipk.cyl("cloth", rr, 0.09, (0, 0, zr), "silk_red", segs=16)
+    return ipk.finish(v["name"])
+
+
+def vedi(v):
+    """Vedi: low raised earthen yajna altar, waisted (broad at both ends, narrow middle), edged with a clay kerb,
+    strewn with kusha grass, with a small square havan pit at the east end."""
+    rnd = random.Random(8)
+    L, Wb, Wn, h = v.get("L", 2.4), 1.4, 0.9, 0.16
+    # outline in plan (x along length): waisted shape
+    pts = []
+    N = 24
+    for i in range(N + 1):
+        t = i / N
+        x = -L / 2 + L * t
+        w = Wn / 2 + (Wb - Wn) / 2 * (2 * t - 1) ** 2
+        pts.append((x, w))
+    outline = [(x, -w) for x, w in pts] + [(x, w) for x, w in reversed(pts)]
+    import bmesh as bm_
+    bm = bm_.new()
+    bot = [bm.verts.new((x, y, 0)) for x, y in outline]
+    top = [bm.verts.new((x * 0.985, y * 0.96, h)) for x, y in outline]
+    n = len(outline)
+    bm.faces.new(list(reversed(bot)))
+    bm.faces.new(top)
+    for i in range(n):
+        j = (i + 1) % n
+        bm.faces.new((bot[i], bot[j], top[j], top[i]))
+    bm_.ops.recalc_face_normals(bm, faces=bm.faces)
+    plat = ipk.obj_from_bm("platform", bm, V.mat("mud"))
+    md = plat.modifiers.new("bev", "BEVEL")
+    md.width = 0.025
+    md.segments = 2
+    md.limit_method = "ANGLE"
+    # clay kerb round the edge
+    kerb = [(x * 0.99, y * 0.97, h + 0.012) for x, y in outline] + [(outline[0][0] * 0.99, outline[0][1] * 0.97, h + 0.012)]
+    ipk.tube("kerb", kerb, 0.022, "clay_buff", segs=6)
+    # kusha strewn on top (laid roughly along the length, eastward tips)
+    for i in range(240):
+        x = rnd.uniform(-L * 0.42, L * 0.28)
+        tw = Wn / 2 + (Wb - Wn) / 2 * (2 * ((x + L / 2) / L) - 1) ** 2
+        y = rnd.uniform(-tw * 0.8, tw * 0.8)
+        a = rnd.uniform(-0.25, 0.25)
+        l = rnd.uniform(0.25, 0.45)
+        p0 = (x, y, h + 0.004)
+        p1 = (x + l * math.cos(a), y + l * math.sin(a), h + 0.004)
+        o = ipk.tube(f"k{i}", [p0, ((p0[0] + p1[0]) / 2, (p0[1] + p1[1]) / 2, h + 0.008 + 0.006 * rnd.random()), p1],
+                     0.005, "kusha", segs=4)
+        o.scale = (1, 1, 1)
+    # square fire pit at the east (+X) end, small lit fire
+    px = L / 2 - 0.36
+    ipk.box("pitrim", (0.4, 0.4, 0.05), (px, 0, h), "brick", bevel=0.008)
+    ipk.box("pitin", (0.3, 0.3, 0.052), (px, 0, h + 0.001), "ash")
+    if v.get("fire", True):
+        fire_core(px, 0, h + 0.05, 0.26, lit=True, scale=0.6, seed=21, fh=1.2)
+    return ipk.finish(v["name"])
+
+
 B = {}
 
 
@@ -282,6 +370,13 @@ add("IPK_Rit_SamidhBundle", samidh_bundle, {},
     "Bundle of samidh twigs (fire sticks) tied with red thread.")
 add("IPK_Rit_KushaBundle", kusha_bundle, {},
     "Darbha / kusha grass bundle tied in the middle, ends splayed.")
+
+add("IPK_Rit_Yupa_Post", yupa, {},
+    "Yupa sacrificial post (3.3 m): octagonal tapering sal shaft on an earthen footing, chashala ring capital, "
+    "kusha girdle, red cloth band (Ashvamedha / yajna grounds).")
+add("IPK_Rit_Vedi_Altar", vedi, {},
+    "Vedi: waisted raised earthen yajna altar (2.4 x 1.4 m) with clay kerb, strewn kusha and a lit brick fire pit "
+    "at the east end.")
 
 if __name__ == "__main__":
     ipk.run_cli(B, HERE)

@@ -148,23 +148,27 @@ def k_wheel():
         a = 2 * math.pi * i / 12
         k.limb((math.cos(a) * 0.35, math.sin(a) * 0.35, 0), (math.cos(a) * (R - 0.15), math.sin(a) * (R - 0.15), 0), 0.05, 0.035, RED, 6)
         k.blob((math.cos(a) * (R + 0.18), math.sin(a) * (R + 0.18), 0), 0.1, GOLD, 1, 0.0)
-    k.lathe([(0.1, 0.2), (0.08, 1.7), (0.16, 1.75), (0.05, 1.86)], (0, 0, 0), GOLD, 12)   # spindle for the fish
+    k.lathe([(0.12, 0.2), (0.09, 3.0), (0.18, 3.06), (0.06, 3.2)], (0, 0, 0), GOLD, 12)   # spindle lifting the fish clear of the rim
     return k
 
 
 def k_fish():
-    """The mark: a gilded fish, body along X, pivot under its belly."""
+    """The mark: a gilded fish with black-enamel scale bands and red fins; body along X, pivot under its belly."""
     k = Kit()
-    ellip(k, (0, 0, 0.32), (0.62, 0.12, 0.26), GOLD, 2)
-    ellip(k, (0.55, 0, 0.33), (0.16, 0.1, 0.16), GOLD, 2)
-    ellip(k, (0.66, 0.08, 0.38), (0.04, 0.03, 0.04), ENAMEL, 1)
-    ellip(k, (0.66, -0.08, 0.38), (0.04, 0.03, 0.04), ENAMEL, 1)
-    # tail fin: two flat wedges
+    ellip(k, (0, 0, 0.36), (0.66, 0.13, 0.27), GOLD, 2)
+    ellip(k, (0.58, 0, 0.37), (0.17, 0.11, 0.17), GOLD, 2)
+    for j, x in enumerate((-0.3, -0.05, 0.2, 0.42)):              # enamel scale bands
+        f = 1 - (abs(x) / 0.7) ** 2
+        ellip(k, (x, 0, 0.36), (0.035, 0.135 * f ** 0.5 + 0.004, 0.275 * f ** 0.5 + 0.004), ENAMEL, 1)
+    for sy in (-1, 1):
+        ellip(k, (0.68, sy * 0.085, 0.42), (0.045, 0.03, 0.045), ENAMEL, 1)
+    # forked tail and fins in red lacquer
     for s in (-1, 1):
-        k.box((-0.78, 0, 0.32 + s * 0.17), (0.34, 0.02, 0.26), GOLD, 0.0)
-    k.box((-0.6, 0, 0.32), (0.18, 0.03, 0.18), GOLD)
-    k.box((0.05, 0, 0.62), (0.5, 0.015, 0.14), RED)            # dorsal fin
-    k.box((0.0, 0, 0.08), (0.04, 0.04, 0.2), GOLD)             # mount
+        k.box((-0.86, 0, 0.36 + s * 0.2), (0.42, 0.025, 0.3), RED, 0.0)
+    k.box((-0.64, 0, 0.36), (0.2, 0.035, 0.2), GOLD)
+    k.box((0.05, 0, 0.68), (0.6, 0.02, 0.18), RED)               # dorsal fin
+    k.box((0.1, 0, 0.1), (0.3, 0.02, 0.1), RED)                 # belly fin
+    k.box((0.0, 0, 0.05), (0.05, 0.05, 0.14), GOLD)              # mount
     return k
 
 
@@ -477,6 +481,32 @@ def k_city_gate():
     return k
 
 
+def k_city_moat_seg():
+    """40 m of the city moat: still water between dressed sandstone kerbs (local -Y faces the wall)."""
+    k = Kit()
+    k.box((0, -7.0, 0.2), (40.4, 1.2, 0.8), SAND)
+    k.box((0, 7.0, 0.2), (40.4, 1.2, 0.8), SAND)
+    k.plane((0, 0, 0.3), 40.4, 12.9, WATER)
+    return k
+
+
+def k_field(rng, variant):
+    """A 60 x 36 m cultivated plot: crop strips (young green, ripening gold, fallow earth) with raised bunds."""
+    k = Kit()
+    W, D = 60.0, 36.0
+    cols = ((REED, THATCH, REED, GRASS), (THATCH, REED, THATCH, EARTH), (EARTH, REED, GRASS, REED))[variant % 3]
+    n = 6
+    for i in range(n):
+        y = -D / 2 + (i + 0.5) * D / n
+        k.box((0, y, 0.12), (W - 1.0, D / n - 0.7, 0.3 + 0.1 * (i % 2)), cols[i % len(cols)])
+    for i in range(n + 1):
+        y = -D / 2 + i * D / n
+        k.box((0, y, 0.18), (W, 0.6, 0.36), EARTH)
+    for sx in (-1, 1):
+        k.box((sx * W / 2, 0, 0.18), (0.6, D, 0.36), EARTH)
+    return k
+
+
 def k_mansion(rng, variant):
     """White mansion 'like the peaks of Kailasa': stepped storeys, golden lattice windows, balconies,
     and a crown of white curvilinear towers or gold domes."""
@@ -574,6 +604,7 @@ def k_palace():
 def build():
     w = WB("Panchala", 214)
     r = w.rng
+    mlib.LOOK["MAT_Water"] = ((0.03, 0.12, 0.12), 0.05, 0.0, 0.0, 0.0)     # muted green-grey river and moat water
     mlib.materials(haze_rgb=(0.88, 0.86, 0.84), haze_dist=1100, haze_max=0.7, haze_strength=1.0)
 
     w.piece("land", k_land(), "4 km plain with the Ganga to the north and hills beyond")
@@ -591,7 +622,7 @@ def build():
     w.piece("target_wheel", k_wheel(), "revolving wheel (pivot at hub; rotate about Z)")
     w.put("target_wheel", 0, 0, POLE_H + 1.15, 15)
     w.piece("target_fish", k_fish(), "golden fish mark (pivot under belly)")
-    w.put("target_fish", 0, 0, POLE_H + 3.0, 20, 2.4)
+    w.put("target_fish", 0, 0, POLE_H + 1.15 + 3.2, 20, 2.0)
     w.piece("bow_stand", k_bow_stand(), "the great bow on its stand, dais and quiver")
     w.put("bow_stand", 0, -19.5, 0.0, 0)
     w.piece("garland_ring", k_garland_ring(), "posts, garlands and flags round the pool")
@@ -709,6 +740,48 @@ def build():
                     w.put(nm, x, y, ground(x, y) - 0.2, eyaw, sc)
             if r.random() < 0.8:
                 w.put(f"kadamba_{r.randrange(3)}" if r.random() < 0.5 else f"tree_{r.randrange(3)}", bx + r.uniform(-4, 4), by + r.uniform(-4, 4), 0, r.uniform(0, 360), r.uniform(0.9, 1.2))
+    # city moat, fields and groves outside the walls
+    w.piece("city_moat_seg", k_city_moat_seg(), "40 m of city moat with sandstone kerbs")
+    MO = H + 22.0
+    nm_ = int(round(2 * MO / 40))
+    for side in range(4):
+        yaw = (0, -90, 180, 90)[side]
+        a = math.radians(yaw)
+        ux, uy = math.cos(a), math.sin(a)
+        vx, vy = -math.sin(a), math.cos(a)
+        for j in range(nm_):
+            off = -MO + (j + 0.5) * 2 * MO / nm_
+            w.put("city_moat_seg", CITY[0] + vx * MO + ux * off, CITY[1] + vy * MO + uy * off, -0.2, yaw, 2 * MO / nm_ / 40.4)
+    for i in range(3):
+        w.piece(f"field_{i}", k_field(r, i), "cultivated plot: crop strips and bunds")
+    for gi in range(-14, 9):
+        for gj in range(-20, 13):
+            gx, gy = CITY[0] + gi * 64.0, CITY[1] + gj * 40.0
+            if abs(gx - CITY[0]) < H + 64 and abs(gy - CITY[1]) < H + 52:
+                continue
+            if math.hypot(gx, gy) < WALL + 230 or gy > RIVER_Y0 - 60:
+                continue
+            if abs(gx - CITY[0]) < 40 or abs(gy - CITY[1]) < 40 or r.random() < 0.35:
+                continue                                   # roads to the gates, scattered fallow and groves
+            w.put(f"field_{r.randrange(3)}", gx, gy, ground(gx, gy) - 0.05, 0)
+    # village houses and groves along the south and west approach roads
+    for _ in range(70):
+        along = r.uniform(H + 60, H + 520)
+        off = r.choice((-1, 1)) * r.uniform(22, 45)
+        if r.random() < 0.5:
+            x, y = CITY[0] + off, CITY[1] - along
+        else:
+            x, y = CITY[0] - along, CITY[1] + off
+        w.put(f"house_{r.randrange(6)}", x, y, ground(x, y) - 0.2, r.choice((0, 90, 180, 270)), r.uniform(0.75, 0.95))
+    tnames = ["kadamba_0", "kadamba_1", "kadamba_2", "tree_0", "tree_1", "tree_2"]
+    for _ in range(260):
+        x = CITY[0] + r.uniform(-H - 520, H + 300)
+        y = CITY[1] + r.uniform(-H - 520, H + 300)
+        if abs(x - CITY[0]) < H + 40 and abs(y - CITY[1]) < H + 40:
+            continue
+        if math.hypot(x, y) < WALL + 140:
+            continue
+        w.put(r.choice(tnames), x, y, ground(x, y) - 0.3, r.uniform(0, 360), r.uniform(0.9, 1.4))
     # avenue trees along the royal avenues
     for side in range(4):
         for j in range(14):
@@ -786,7 +859,7 @@ SHOTS = {
                        post=dict(bloom=0.2, haze=(0.0, (1.0, 0.95, 0.88)), warm=0.05, vignette=0.25,
                                  sky=dict(top=(0.20, 0.42, 0.80), bottom=(0.78, 0.86, 0.94), horizon=1.0, gamma=1.2, clouds=0.6,
                                           cloud_col=(1.0, 0.98, 0.94), cloud_shade=(0.70, 0.72, 0.82), band=(0.0, 0.9), seed=8))),
-    "city": dict(cam=((-930.0, -900.0, 62.0), (-380.0, -360.0, 0.0), 30, 0.08, 0.0),
+    "city": dict(cam=((-930.0, -900.0, 62.0), (-380.0, -360.0, 0.0), 30, -0.02, 0.0),
                  sun=dict(sun_elev=30, sun_azim=200, zenith=(0.12, 0.30, 0.68), horizon=(0.85, 0.84, 0.82), glow=(1.0, 0.85, 0.6),
                           glow_power=6.0, glow_strength=0.5, sun_strength=5.0, sun_rgb=(1.0, 0.76, 0.50), sky_strength=1.0, curve=0.6),
                  haze=((0.95, 0.88, 0.80), 1400, 0.65, 1.0), exposure=-0.2,

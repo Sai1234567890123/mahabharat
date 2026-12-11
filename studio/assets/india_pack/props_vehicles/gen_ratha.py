@@ -136,6 +136,19 @@ def ratha(v):
     for sx in (-1, 1):
         body.append(rod(P + f"seatleg{sx}", (sx * bw * 0.35, ys + 0.05, fz), (sx * bw * 0.35, ys + 0.05, fz + 0.30),
                         0.025, m["post"], segs=8))
+    if v.get("rug"):
+        # silk rug with a gold border on the standing floor, and a cushion on the charioteer's seat-board
+        cx_, cy_ = 0.0, (yr + yf) / 2
+        for nm, k, zz, mt in (("rugedge", 0.90, 0.006, "fringe_gold"), ("rug", 0.84, 0.010, v["rug"])):
+            pts = [(cx_ + (x - cx_) * k, cy_ + (y - cy_) * k) for x, y in outline]
+            pts = list(reversed(pts)) if sum(pts[i][0] * pts[(i + 1) % len(pts)][1] - pts[(i + 1) % len(pts)][0] *
+                                             pts[i][1] for i in range(len(pts))) < 0 else pts
+            body.append(slab(P + nm, pts, fz, zz, mt))
+        body.append(ipk.box(P + "seatcushion", (bw * 0.84, 0.26, 0.07), (0, ys + 0.05, fz + 0.36), v["rug"], bevel=0.025))
+        for sx in (-1, 1):
+            body.append(ipk.smooth(ipk.lathe(P + f"tassel{sx}", [(0, 0), (0.018, 0.012), (0.02, 0.06), (0.008, 0.075),
+                                                                (0, 0.08)], "fringe_gold", segs=8,
+                                             loc=(sx * bw * 0.42, ys + 0.05 - 0.13, fz + 0.31))))
     # rear step
     body.append(ipk.box(P + "step", (0.46, 0.20, 0.04), (0, yr + 0.08, fz - 0.42), m["floor"], bevel=0.006))
     for sx in (-1, 1):
@@ -231,6 +244,7 @@ def ratha(v):
             pp = vlib.emblem_palm(P + f"bpalm{sgn}", h, tuple(c - Vector((0, 0, h * 0.52))), "gold")
             M = (Matrix.Translation(c + side * sgn * 0.012) @ Matrix.Rotation(math.atan2(tang.y, tang.x), 4, "Z") @
                  Matrix.Translation(-c))
+            bpy.context.view_layer.update()     # make matrix_world reflect the new objects' loc/rot first
             for o in pp:
                 o.matrix_world = M @ o.matrix_world
             banner_parts += pp
@@ -252,6 +266,31 @@ def ratha(v):
     body.append(rod(P + "umbbrace", (ux, uy, fz + 0.75), (ux + 0.02, uy - 0.12, fz + H(ux, uy - 0.12) - 0.01), 0.012,
                     m["trim"], segs=6))
 
+    if v.get("canopy"):
+        # processional canopy: four slender posts from the car to a silk dome with gold fringe and marigold swags
+        CH = v["canopy"]
+        zc = fz + CH
+        cps = [path[1], path[nside + 2], path[nside + narc - 2], path[-2]]
+        for k, (x, y) in enumerate(cps):
+            body.append(turned_post(P + f"cpost{k}", CH, 0.026, m["trim"], segs=10, loc=(x, y, fz), style="vase"))
+        cy = (yr + yf) / 2 + 0.05
+        chx, chy = bw + 0.14, (yr - yf) / 2 + 0.10
+        ring = [(x, y + cy, zc) for x, y, _ in vlib.superellipse_pts(chx, chy, 48, 3.2)]
+        body.append(ipk.smooth(ipk.tube(P + "cring", ring + [ring[0]], 0.035, m["trim"], segs=8)))
+        dome = vlib.rect_dome(P + "cdome", chx + 0.04, chy + 0.04, 0.62, zc + 0.02,
+                              [(1.0, 0.0), (1.03, 0.07), (0.96, 0.28), (0.78, 0.55), (0.48, 0.80), (0.16, 0.96),
+                               (0.0, 1.0)], v.get("canopy_mat", "silk_red"), segs=48, power=3.2)
+        dome.location = (0, cy, 0)
+        body.append(dome)
+        fr = vlib.fringe(P + "cfringe", [(x, y + cy, zc + 0.03) for x, y, _ in
+                                         vlib.superellipse_pts(chx + 0.045, chy + 0.045, 64, 3.2)], 0.12, "fringe_gold",
+                         tooth=0.045)
+        body.append(fr)
+        body.append(ipk.smooth(ipk.lathe(P + "cfin", [(0, 0), (0.10, 0), (0.07, 0.06), (0.10, 0.13), (0.05, 0.20),
+                                                      (0.02, 0.23), (0.01, 0.42), (0, 0.45)], m["trim"], segs=14,
+                                         loc=(0, cy, zc + 0.62))))
+        sw = [(x, y + cy, zc - 0.02) for x, y, _ in vlib.superellipse_pts(chx, chy, 12, 3.2)]
+        body += vlib.garland(P + "swag", sw + [sw[0]], r=0.03, sag=0.16, n=9)
     # ---------------- armature + skin
     bones = [
         ("root", (0, 0, 0), (0, 0, 0.6), None),
@@ -303,8 +342,53 @@ def ratha(v):
         pb["yoke"].rotation_euler = (0.025 * math.sin(2 * math.pi * 2 * t), 0, 0)
         pb["yoke"].keyframe_insert("rotation_euler", index=0, frame=f)
     arm.animation_data.action.name = name + "_Test"
+    if v.get("sink"):
+        wheel_sink_action(arm, name, track, axle_y)
     sc.frame_set(1)
     return sk
+
+
+def wheel_sink_action(arm, name, track, axle_y, frames=72):
+    """Second action <name>_WheelSink (frames 1-73, 3 s): the chariot's left wheel sinks into the earth (the car rolls
+    about the right wheel's ground contact by 7 degrees and settles 5 cm), then the wheels rock as if being heaved
+    free; the banner keeps a slow sway. Stored on an NLA track so the glTF exporter writes both actions."""
+    from mathutils import Matrix
+    test = arm.animation_data.action
+    sink = bpy.data.actions.new(name + "_WheelSink")
+    arm.animation_data.action = sink
+    pb = arm.pose.bones
+    rest = {b.name: b.matrix_local.copy() for b in arm.data.bones}
+    pivot = Vector((-track, axle_y, 0.0))
+
+    def basis(bone, D):
+        R = rest[bone]
+        return R.inverted() @ D @ R
+
+    for f in range(1, frames + 2, 3):
+        t = (f - 1) / frames
+        s = min(1.0, t / 0.55)
+        s = s * s * (3 - 2 * s)                       # smoothstep into the sunk pose
+        th = math.radians(7.0) * s
+        D = Matrix.Translation(Vector((0, 0, -0.05 * s))) @ Matrix.Translation(pivot) @ \
+            Matrix.Rotation(th, 4, "Y") @ Matrix.Translation(-pivot)
+        pb["root"].matrix_basis = basis("root", D)
+        pb["root"].keyframe_insert("location", frame=f)
+        pb["root"].keyframe_insert("rotation_euler", frame=f)
+        rock = 0.0 if t < 0.55 else math.radians(12) * math.sin(2 * math.pi * 2 * (t - 0.55) / 0.45) * \
+            min(1.0, (t - 0.55) / 0.1)
+        for wb, k in (("wheel_L", 1.0), ("wheel_R", 0.6)):
+            pb[wb].rotation_euler = (0, rock * k + 0.15 * s, 0)
+            pb[wb].keyframe_insert("rotation_euler", index=1, frame=f)
+        for i in range(3):
+            a = (0.05 + 0.04 * i) * math.sin(2 * math.pi * t - 0.9 * i)
+            pb[f"banner_{i + 1}"].rotation_euler = (0, 0, a)
+            pb[f"banner_{i + 1}"].keyframe_insert("rotation_euler", index=2, frame=f)
+    tr = arm.animation_data.nla_tracks.new()
+    tr.name = "WheelSink"
+    tr.strips.new(sink.name, 1, sink)
+    arm.animation_data.action = test
+    for b in pb:
+        b.matrix_basis = Matrix.Identity(4)
 
 
 def loose_wheel(v):
@@ -387,16 +471,17 @@ BASE = dict(R=0.86, spokes=16, wwidth=0.12, track=1.08, bw=0.74, h_rear=0.55, h_
             sun_boss=True)
 
 VARIANTS = {
-    "IPK_Veh_Ratha_Royal": (dict(BASE, name="IPK_Veh_Ratha_Royal", mat=MAT_ROYAL, banner_mat="silk_red"),
+    "IPK_Veh_Ratha_Royal": (dict(BASE, name="IPK_Veh_Ratha_Royal", mat=MAT_ROYAL, banner_mat="silk_red", rug="silk_red"),
                             "Royal war ratha: carved gold with black enamel, 16-spoke wheels (1.72 m) with iron tyres "
                             "and bronze naves, sun boss on the breastwork, quivers, dhvaja with red banner, umbrella "
-                            "socket. Rigged: root, wheel_L/R, yoke, banner + 3 cloth bones; action _Test (48 f)."),
+                            "socket, red silk rug with gold border and seat cushion (every variant but Plain has a rug in its "
+                            "colours). Rigged: root, wheel_L/R, yoke, banner + 3 cloth bones; action _Test (48 f)."),
     "IPK_Veh_Ratha_Plain": (dict(BASE, name="IPK_Veh_Ratha_Plain", mat=MAT_PLAIN, banner_mat="cotton", R=0.80,
                                  spokes=12, track=1.0, bw=0.68, post_style="plain", rosettes=False, quivers=False,
                                  sun_boss=False, staff_h=4.3, banner_L=1.0, banner_D=0.5, h_front=0.95),
                             "Plain wooden ratha for rank-and-file warriors: sal wood, wicker side panels, 12-spoke "
                             "wheels, iron fittings, short staff with a cotton pennant. Same rig and test action."),
-    "IPK_Veh_Ratha_Uttara": (dict(BASE, name="IPK_Veh_Ratha_Uttara", mat=MAT_UTTARA, banner_mat="silk_blue", R=0.72,
+    "IPK_Veh_Ratha_Uttara": (dict(BASE, name="IPK_Veh_Ratha_Uttara", mat=MAT_UTTARA, banner_mat="silk_blue", rug="silk_blue", R=0.72,
                                   spokes=12, wwidth=0.10, track=0.95, bw=0.60, panels=False, rosettes=False,
                                   quivers=False, sun_boss=False, post_r=0.026, rail_r=0.026, pole_r=0.058,
                                   h_front=0.95, h_side=0.75, staff_h=5.0, banner_L=1.3, banner_D=0.62, yoke_y=-3.35),
@@ -404,15 +489,17 @@ VARIANTS = {
                              "slimmer pole, blue banner (swap for the ape standard in the Gograhana scenes). Same rig."),
     "IPK_Veh_Ratha_Karna": (dict(BASE, name="IPK_Veh_Ratha_Karna", mat=dict(MAT_ROYAL, panel="lacquer_red",
                                                                          spoke="gold_dark", felloe="teak_dark"),
-                                 banner_mat="silk_saffron_deep", banner_emblem="sun", wave=0.03, umbrella=2.45),
+                                 banner_mat="silk_saffron_deep", banner_emblem="sun", wave=0.03, umbrella=2.45,
+                                 sink=True, rug="silk_saffron_deep"),
                             "Karna's ratha (Jaitra-style): gold with red-lacquer panels, gold-dark spokes, saffron banner "
                             "with a gold sun on both faces, white royal chhatra in the umbrella socket. Same rig: the "
-                            "wheels are separate bones, so the sinking-wheel beat can tilt and sink wheel_L/root."),
+                            "wheels are separate bones. Second action _WheelSink (72 f): the left wheel sinks as the car rolls 7 "
+                            "degrees about the right wheel, then the wheels rock (the curse beat)."),
     "IPK_Veh_Ratha_Arjuna": (dict(BASE, name="IPK_Veh_Ratha_Arjuna",
                                   mat=dict(MAT_ROYAL, felloe="silver_steel", spoke="silver_steel", clad="gold",
                                            post="silver_steel", panel="lacquer_green", pole="silver_steel",
                                            staff="silver_steel", hub="gold"),
-                                  banner_mat="silk_green_deep", banner_emblem="ape", wave=0.03, banner_L=1.8,
+                                  banner_mat="silk_green_deep", banner_emblem="ape", wave=0.03, banner_L=1.8, rug="silk_green_deep",
                                   banner_D=0.92, staff_h=6.6),
                              "Arjuna's ratha (Kapidhvaja, Nandighosha): silver-steel wheels, posts and pole with gold "
                              "rails, cladding and naves, deep green lacquer panels with gold rosettes, tall silver staff "
@@ -422,11 +509,18 @@ VARIANTS = {
                                    mat=dict(MAT_ROYAL, felloe="silver", spoke="ivory", clad="silver", hub="silver",
                                             post="silver", rail="gold", panel="ivory", trim="gold", pole="ivory",
                                             staff="silver", floor="teak"),
-                                   banner_mat="silk_white", banner_emblem="palm", wave=0.03, umbrella=2.45,
+                                   banner_mat="silk_white", banner_emblem="palm", wave=0.03, umbrella=2.45, rug="silk_blue",
                                    staff_h=6.8, banner_L=1.8, banner_D=0.92),
                               "Bhishma's ratha: silver and ivory with gold rails and rosettes, ivory pole and spokes, "
                               "white silk banner with a gold palmyra palm on both faces (Taladhvaja), white royal "
                               "chhatra. Same rig and test action."),
+    "IPK_Veh_Ratha_Processional": (dict(BASE, name="IPK_Veh_Ratha_Processional", mat=dict(MAT_ROYAL, panel="lacquer_red"),
+                                        banner_mat="silk_white", quivers=False, canopy=2.05, canopy_mat="silk_red", rug="silk_red",
+                                        staff_h=6.4),
+                                   "Processional / coronation ratha (Yudhishthira's abhisheka, Krishna's peace mission): "
+                                   "the royal gold-and-enamel car with red-lacquer panels, no quivers, four gold posts "
+                                   "carrying a red silk dome with gold fringe, kalash finial and marigold swags; white "
+                                   "banner. Same rig and test action (the canopy is on the root bone)."),
 }
 
 WHEELS = {

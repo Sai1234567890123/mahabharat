@@ -87,7 +87,7 @@ def sphere(k, c, r, m, sub=3):
 # ------------------------------------------------------------------ kit pieces
 def kit_core(k):
     """The blazing core: white-gold sphere inside nested halo shells."""
-    sphere(k, (0, 0, 0), 4.5, S["GLOWCORE"], 4)
+    sphere(k, (0, 0, 0), 5.5, S["GLOWCORE"], 4)
     sphere(k, (0, 0, 0), 9.0, S["HALO"], 3)
     sphere(k, (0, 0, 0), 16.0, S["HALO"], 3)
 
@@ -218,10 +218,11 @@ def cosmos_world(strength=1.0):
     L.new(tc.outputs["Generated"], nz.inputs["Vector"])
     ramp = N.new("ShaderNodeValToRGB")
     els = ramp.color_ramp.elements
-    els[0].position = 0.38; els[0].color = (*[c * 0.6 for c in base], 1)
-    els[1].position = 0.78; els[1].color = (0.55, 0.12, 0.38, 1)
-    e = els.new(0.55); e.color = (0.03, 0.30, 0.32, 1)
-    e = els.new(0.68); e.color = (0.12, 0.06, 0.30, 1)
+    els[0].position = 0.36; els[0].color = (*[c * 0.5 for c in base], 1)
+    els[1].position = 0.80; els[1].color = (0.50, 0.16, 0.36, 1)
+    e = els.new(0.52); e.color = (0.04, 0.06, 0.26, 1)
+    e = els.new(0.64); e.color = (0.16, 0.06, 0.34, 1)
+    e = els.new(0.72); e.color = (0.26, 0.10, 0.40, 1)
     L.new(nz.outputs["Fac"], ramp.inputs["Fac"])
     nz2 = N.new("ShaderNodeTexNoise"); nz2.inputs["Scale"].default_value = 4.0; nz2.inputs["Detail"].default_value = 6
     L.new(tc.outputs["Generated"], nz2.inputs["Vector"])
@@ -302,17 +303,24 @@ def build(W):
     n = 16
     for i in range(n):
         a = 2 * math.pi * (i + 0.5) / n
-        W.put("Vish_Pillar", 150 * math.cos(a), 150 * math.sin(a) + 30, cz - 180)
+        if math.sin(a) < -0.3:  # keep the front arc open so the mandala reads unobstructed
+            continue
+        W.put("Vish_Pillar", 175 * math.cos(a), 175 * math.sin(a) + 40, cz - 180)
     # orbits (tilted rings around the core) and bodies riding them
-    orbits = [(150.0, 18.0, 0.0), (190.0, -12.0, 40.0), (235.0, 8.0, -25.0)]
+    # orbits (tilted rings around the core) and bodies riding them -- mirror-symmetric about the
+    # vertical axis plane x = 0 so the locked wide shot stays symmetrical
+    orbits = [(150.0, 18.0, 0.0), (205.0, -14.0, 32.0), (205.0, -14.0, -32.0), (250.0, 8.0, 0.0)]
     for R, tilt, yaw in orbits:
         W.put("Vish_Orbit", 0, 0, cz, yaw, R / 150.0, rx=tilt)
-    bodies = [("Vish_Planet_A", -118, -40, 32), ("Vish_Planet_B", 104, -60, 96), ("Vish_Planet_C", 150, 60, 10),
-              ("Vish_Planet_A", -170, 70, 120), ("Vish_Planet_B", -60, -120, -10), ("Vish_Sun", 70, -90, 140),
-              ("Vish_Sun", -96, -70, -18), ("Vish_Sun", 190, 30, 95), ("Vish_Sun", -200, 40, 20),
-              ("Vish_Planet_C", -30, 120, 170), ("Vish_Planet_B", 40, 160, -40)]
-    for name, x, y, z in bodies:
-        W.put(name, x, y, z, rng.uniform(0, 360), rng.uniform(0.8, 1.3))
+    bodies = [("Vish_Planet_A", 118, -40, 32, 1.0), ("Vish_Planet_B", 104, -60, 96, 1.1), ("Vish_Planet_C", 160, 60, 10, 0.9),
+              ("Vish_Sun", 70, -90, 140, 1.0), ("Vish_Sun", 96, -70, -18, 1.2), ("Vish_Sun", 200, 30, 70, 1.3),
+              ("Vish_Planet_B", 40, 160, -40, 1.2), ("Vish_Planet_A", 190, 80, 130, 1.25)]
+    for name, x, y, z, sc in bodies:
+        yaw = rng.uniform(0, 60)
+        W.put(name, x, y, z, yaw, sc)
+        W.put(name, -x, y, z, -yaw, sc)
+    W.put("Vish_Planet_C", 0, 150, 175, 0, 1.3)
+    W.put("Vish_Sun", 0, 120, -70, 0, 1.4)
 
 
 def shot_common(W):
@@ -323,13 +331,13 @@ def shot_common(W):
     U.build_materials({
         "MAT_Gold": ("pbr", U.hexrgb("#D9A21B"), 0.3, 1.0, 0.08, 0.05, {"no_haze": True}),
         "MAT_Enamel": ("pbr", U.hexrgb("#14110E"), 0.25, 0.0, 0.0, 0.0, {"no_haze": True}),
-        "MAT_GlowCore": ("emit", U.hexrgb("#FFE9A8"), 0, 0, 0, 0, {"strength": 40.0}),
+        "MAT_GlowCore": ("emit", U.hexrgb("#FFE9A8"), 0, 0, 0, 0, {"strength": 80.0}),
         "MAT_GlowBlue": ("emit", U.hexrgb("#8C96C8"), 0, 0, 0, 0, {"strength": 9.0}),
         "MAT_GlowGold": ("emit", U.hexrgb("#FFC96B"), 0, 0, 0, 0, {"strength": 10.0}),
-        "MAT_Lotus": ("emit", U.hexrgb("#FFE2C4"), 0, 0, 0, 0, {"strength": 5.0}),
-        "MAT_Halo": ("beam", U.hexrgb("#FFE9A8"), 0, 0, 0, 0, {"strength": 2.2, "power": 3.0, "end_fade": False}),
-        "MAT_Beam": ("beam", U.hexrgb("#FFE9A8"), 0, 0, 0, 0, {"strength": 0.9, "power": 2.0, "end_fade": True}),
-        "MAT_RayBeam": ("beam", U.hexrgb("#FFE9A8"), 0, 0, 0, 0, {"strength": 1.2, "power": 2.0, "radial_fade": 250.0}),
+        "MAT_Lotus": ("emit", U.hexrgb("#FFD49A"), 0, 0, 0, 0, {"strength": 3.2}),
+        "MAT_Halo": ("beam", U.hexrgb("#FFE9A8"), 0, 0, 0, 0, {"strength": 5.0, "power": 2.0, "end_fade": False}),
+        "MAT_Beam": ("beam", U.hexrgb("#FFE9A8"), 0, 0, 0, 0, {"strength": 0.22, "power": 3.0, "end_fade": True}),
+        "MAT_RayBeam": ("beam", U.hexrgb("#FFE9A8"), 0, 0, 0, 0, {"strength": 0.7, "power": 2.5, "radial_fade": 250.0}),
         "MAT_PlanetA": ("pbr", (0.45, 0.20, 0.10), 0.8, 0.0, 0.5, 0.4, {"no_haze": True, "var_scale": 0.3}),
         "MAT_PlanetB": ("pbr", (0.10, 0.18, 0.42), 0.6, 0.0, 0.5, 0.3, {"no_haze": True, "var_scale": 0.3}),
         "MAT_PlanetC": ("pbr", (0.55, 0.47, 0.36), 0.8, 0.0, 0.5, 0.3, {"no_haze": True, "var_scale": 0.3}),
@@ -337,6 +345,7 @@ def shot_common(W):
     cosmos_world(1.0)
     W.light("POINT", (0, -2, CORE_Z), 4.0e6, U.hexrgb("#FFE9A8"), 6.0, name="L_Core")
     W.light("POINT", (0, -160, CORE_Z + 40), 3.0e5, U.hexrgb("#8C96C8"), 20.0, name="L_BlueRim")
+    U.add_bloom(threshold=1.2, strength=0.55, size=0.6)
 
 
 def shot_wide(W):
@@ -376,6 +385,11 @@ def main():
             renders.append({"shot": key, "file": "renders/" + fn, "seconds": sec, "samples": cli["samples"],
                             "res": [1280 * cli["pct"] // 100, 720 * cli["pct"] // 100]})
             print("rendered", key, sec, "s")
+    prev = os.path.join(out, "world_index.json")
+    if cli["shots"] and os.path.exists(prev):  # partial re-render: keep the other shots' records
+        import json
+        done = {r["shot"] for r in renders}
+        renders = [r for r in json.load(open(prev)).get("renders", []) if r["shot"] not in done] + renders
     idx = W.write_index(out, renders, {"build_s": build_s, "notes": "Vishvarupa cosmic chamber (abstract, no figure)"})
     print("pieces", idx["piece_count"], "placements", idx["placement_count"], "placed tris", idx["placed_tris"])
 

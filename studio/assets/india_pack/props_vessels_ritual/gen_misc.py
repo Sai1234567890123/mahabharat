@@ -49,15 +49,20 @@ def conch_parts(tag, L=0.2):
     w = ipk.tube(tag + "_whorl", pts, 0.0028 * L / 0.2, "shell", segs=6)
     ipk.smooth(w, 70)
     parts.append(w)
-    # aperture lip: flattened elongated ellipsoid on the -Y side along the body
-    lip = ipk.sphere(tag + "_lip", 1.0, (0.0, -0.034 * L / 0.2, 0.085 * L / 0.2), "shell", segs=20, rings=12,
-                     scale=(0.018 * L / 0.2, 0.012 * L / 0.2, 0.07 * L / 0.2))
-    ipk.smooth(lip, 70)
-    parts.append(lip)
-    # inner mouth shading (pinkish), slightly inset
+    # aperture: flare the body wall outward on the -Y side into a lip wing along the body (no separate part),
+    # then lay a pink inner mouth just inside it
+    z0, z1 = 0.03 * L / 0.2, 0.15 * L / 0.2
+    for vv in body.data.vertices:
+        if z0 < vv.co.z < z1:
+            a = math.atan2(vv.co.y, vv.co.x)
+            g = max(0.0, math.cos(a + math.pi / 2)) ** 3          # 1 at -Y, falls off to the sides
+            t = (vv.co.z - z0) / (z1 - z0)
+            f = math.sin(math.pi * t ** 0.8) * 0.45 * g
+            vv.co.y *= 1 + f
+            vv.co.x *= 1 + 0.25 * f
     ipk.PALETTE.setdefault("shell_pink", ((0.85, 0.55, 0.45), 0.3, 0.0))
-    mouth = ipk.sphere(tag + "_mouth", 1.0, (0.0, -0.041 * L / 0.2, 0.085 * L / 0.2), "shell_pink", segs=16, rings=10,
-                       scale=(0.011 * L / 0.2, 0.005 * L / 0.2, 0.058 * L / 0.2))
+    mouth = ipk.sphere(tag + "_mouth", 1.0, (0.0, -0.05 * L / 0.2, 0.1 * L / 0.2), "shell_pink", segs=16,
+                       rings=10, scale=(0.012 * L / 0.2, 0.0055 * L / 0.2, 0.036 * L / 0.2))
     parts.append(mouth)
     # lay it along X
     place(parts, Matrix.Rotation(math.pi / 2, 4, "Y") @ Matrix.Translation((0, 0, -L / 2)))

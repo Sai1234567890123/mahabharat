@@ -1,0 +1,1051 @@
+{
+ "world": "Hastinapur",
+ "built_utc": "2026-12-11T07:05:29Z",
+ "build_seconds": 1.3,
+ "groups": {
+  "city": "Kuru capital on the Ganga (origin = river gate)",
+  "sabha": "assembly hall interior at x=6000.0"
+ },
+ "piece_count": 86,
+ "instance_count": 4514,
+ "instances_by_group": {
+  "city": 4209,
+  "sabha": 305
+ },
+ "triangles_unique": 165412,
+ "triangles_instanced": {
+  "city": 5727526,
+  "sabha": 67708
+ },
+ "cameras": {
+  "city_wide": {
+   "loc": [
+    -110.0,
+    -455.0,
+    46.0
+   ],
+   "target": [
+    0.0,
+    818.0,
+    22.0
+   ],
+   "lens": 55,
+   "shift_y": 0.0,
+   "group": "city",
+   "sun": [
+    16,
+    266
+   ],
+   "exposure": 0.35
+  },
+  "city_street": {
+   "loc": [
+    -3.5,
+    534,
+    23.7
+   ],
+   "target": [
+    0,
+    818,
+    60
+   ],
+   "lens": 24,
+   "shift_y": 0.1,
+   "group": "city",
+   "sun": [
+    24,
+    254
+   ],
+   "exposure": 0.4
+  },
+  "sabha": {
+   "loc": [
+    5998.0,
+    -31.0,
+    3.2
+   ],
+   "target": [
+    6000.5,
+    30.0,
+    4.2
+   ],
+   "lens": 22,
+   "shift_y": 0.06,
+   "group": "sabha",
+   "sun": [
+    24,
+    272
+   ],
+   "exposure": 0.3
+  }
+ },
+ "renders": {
+  "city_wide": {
+   "file": "hastinapur_city_wide.jpg",
+   "seconds": 274.6,
+   "samples": 32,
+   "res": [
+    1280,
+    720
+   ]
+  },
+  "city_street": {
+   "file": "hastinapur_city_street.jpg",
+   "seconds": 326.4,
+   "samples": 32,
+   "res": [
+    1280,
+    720
+   ]
+  }
+ },
+ "blend": "/home/user/work/hastinapur/hastinapur.blend",
+ "pieces": [
+  {
+   "name": "river",
+   "group": "city",
+   "tris": 2,
+   "instances": 1,
+   "size_m": [
+    14000.0,
+    14000.0,
+    0.0
+   ]
+  },
+  {
+   "name": "ground_north",
+   "group": "city",
+   "tris": 16800,
+   "instances": 1,
+   "size_m": [
+    8000.0,
+    5250.0,
+    123.5
+   ]
+  },
+  {
+   "name": "ground_south",
+   "group": "city",
+   "tris": 7440,
+   "instances": 1,
+   "size_m": [
+    8000.0,
+    5600.0,
+    107.9
+   ]
+  },
+  {
+   "name": "far_range_a",
+   "group": "city",
+   "tris": 1440,
+   "instances": 1,
+   "size_m": [
+    28000.0,
+    1800.0,
+    254.0
+   ]
+  },
+  {
+   "name": "far_range_b",
+   "group": "city",
+   "tris": 1440,
+   "instances": 1,
+   "size_m": [
+    28000.0,
+    2500.0,
+    601.7
+   ]
+  },
+  {
+   "name": "terrace_L1",
+   "group": "city",
+   "tris": 12,
+   "instances": 1,
+   "size_m": [
+    2800.0,
+    1270.0,
+    30.0
+   ]
+  },
+  {
+   "name": "terrace_L2",
+   "group": "city",
+   "tris": 12,
+   "instances": 1,
+   "size_m": [
+    2800.0,
+    1030.0,
+    30.0
+   ]
+  },
+  {
+   "name": "terrace_L3",
+   "group": "city",
+   "tris": 12,
+   "instances": 1,
+   "size_m": [
+    540.0,
+    270.0,
+    30.0
+   ]
+  },
+  {
+   "name": "terrace_wall",
+   "group": "city",
+   "tris": 2892,
+   "instances": 213,
+   "size_m": [
+    20.2,
+    3.2,
+    29.2
+   ]
+  },
+  {
+   "name": "stair_L1",
+   "group": "city",
+   "tris": 1976,
+   "instances": 3,
+   "size_m": [
+    17.6,
+    20.1,
+    17.4
+   ]
+  },
+  {
+   "name": "stair_L2",
+   "group": "city",
+   "tris": 2228,
+   "instances": 3,
+   "size_m": [
+    17.6,
+    23.6,
+    19.4
+   ]
+  },
+  {
+   "name": "stair_L3",
+   "group": "city",
+   "tris": 3416,
+   "instances": 1,
+   "size_m": [
+    17.6,
+    40.1,
+    29.4
+   ]
+  },
+  {
+   "name": "embankment",
+   "group": "city",
+   "tris": 144,
+   "instances": 29,
+   "size_m": [
+    100.0,
+    40.3,
+    2.7
+   ]
+  },
+  {
+   "name": "ghat",
+   "group": "city",
+   "tris": 312,
+   "instances": 15,
+   "size_m": [
+    45.2,
+    18.2,
+    11.6
+   ]
+  },
+  {
+   "name": "ghat_chhatri",
+   "group": "city",
+   "tris": 952,
+   "instances": 8,
+   "size_m": [
+    7.0,
+    7.0,
+    11.5
+   ]
+  },
+  {
+   "name": "fort_wall",
+   "group": "city",
+   "tris": 204,
+   "instances": 116,
+   "size_m": [
+    40.0,
+    8.2,
+    30.0
+   ]
+  },
+  {
+   "name": "bastion",
+   "group": "city",
+   "tris": 1412,
+   "instances": 28,
+   "size_m": [
+    27.0,
+    27.0,
+    44.5
+   ]
+  },
+  {
+   "name": "gate_gopura",
+   "group": "city",
+   "tris": 4576,
+   "instances": 1,
+   "size_m": [
+    50.0,
+    21.2,
+    61.2
+   ]
+  },
+  {
+   "name": "gate_torana",
+   "group": "city",
+   "tris": 2276,
+   "instances": 3,
+   "size_m": [
+    32.0,
+    10.0,
+    32.3
+   ]
+  },
+  {
+   "name": "street",
+   "group": "city",
+   "tris": 36,
+   "instances": 8,
+   "size_m": [
+    17.6,
+    100.0,
+    0.3
+   ]
+  },
+  {
+   "name": "street_torana",
+   "group": "city",
+   "tris": 928,
+   "instances": 5,
+   "size_m": [
+    24.8,
+    1.7,
+    15.2
+   ]
+  },
+  {
+   "name": "lamp_pillar",
+   "group": "city",
+   "tris": 248,
+   "instances": 36,
+   "size_m": [
+    1.4,
+    1.4,
+    7.8
+   ]
+  },
+  {
+   "name": "stall_0",
+   "group": "city",
+   "tris": 932,
+   "instances": 6,
+   "size_m": [
+    4.4,
+    2.9,
+    2.8
+   ]
+  },
+  {
+   "name": "awning_0",
+   "group": "city",
+   "tris": 172,
+   "instances": 11,
+   "size_m": [
+    5.0,
+    2.2,
+    3.5
+   ]
+  },
+  {
+   "name": "stall_1",
+   "group": "city",
+   "tris": 912,
+   "instances": 6,
+   "size_m": [
+    4.4,
+    2.9,
+    2.8
+   ]
+  },
+  {
+   "name": "awning_1",
+   "group": "city",
+   "tris": 172,
+   "instances": 10,
+   "size_m": [
+    5.0,
+    2.2,
+    3.5
+   ]
+  },
+  {
+   "name": "stall_2",
+   "group": "city",
+   "tris": 912,
+   "instances": 6,
+   "size_m": [
+    4.4,
+    2.9,
+    2.8
+   ]
+  },
+  {
+   "name": "awning_2",
+   "group": "city",
+   "tris": 172,
+   "instances": 12,
+   "size_m": [
+    5.0,
+    2.2,
+    3.5
+   ]
+  },
+  {
+   "name": "stall_3",
+   "group": "city",
+   "tris": 912,
+   "instances": 8,
+   "size_m": [
+    4.4,
+    2.9,
+    2.8
+   ]
+  },
+  {
+   "name": "awning_3",
+   "group": "city",
+   "tris": 172,
+   "instances": 19,
+   "size_m": [
+    5.0,
+    2.2,
+    3.5
+   ]
+  },
+  {
+   "name": "banner_pole_0",
+   "group": "city",
+   "tris": 384,
+   "instances": 9,
+   "size_m": [
+    1.6,
+    0.8,
+    11.8
+   ]
+  },
+  {
+   "name": "banner_pole_1",
+   "group": "city",
+   "tris": 384,
+   "instances": 9,
+   "size_m": [
+    1.6,
+    0.8,
+    11.8
+   ]
+  },
+  {
+   "name": "palace_main",
+   "group": "city",
+   "tris": 42980,
+   "instances": 1,
+   "size_m": [
+    156.0,
+    108.0,
+    97.9
+   ]
+  },
+  {
+   "name": "palace_wing",
+   "group": "city",
+   "tris": 12084,
+   "instances": 2,
+   "size_m": [
+    74.0,
+    44.5,
+    39.3
+   ]
+  },
+  {
+   "name": "palace_gate",
+   "group": "city",
+   "tris": 2572,
+   "instances": 1,
+   "size_m": [
+    37.0,
+    9.0,
+    24.1
+   ]
+  },
+  {
+   "name": "court_tank",
+   "group": "city",
+   "tris": 1522,
+   "instances": 1,
+   "size_m": [
+    46.0,
+    27.6,
+    13.2
+   ]
+  },
+  {
+   "name": "garden_pavilion",
+   "group": "city",
+   "tris": 2624,
+   "instances": 4,
+   "size_m": [
+    13.0,
+    13.0,
+    16.9
+   ]
+  },
+  {
+   "name": "chhatri_terrace",
+   "group": "city",
+   "tris": 940,
+   "instances": 18,
+   "size_m": [
+    11.0,
+    11.0,
+    17.1
+   ]
+  },
+  {
+   "name": "temple_marble_L",
+   "group": "city",
+   "tris": 2516,
+   "instances": 2,
+   "size_m": [
+    38.4,
+    52.8,
+    69.8
+   ]
+  },
+  {
+   "name": "temple_sand_M",
+   "group": "city",
+   "tris": 2516,
+   "instances": 4,
+   "size_m": [
+    28.8,
+    40.6,
+    54.8
+   ]
+  },
+  {
+   "name": "temple_marble_S",
+   "group": "city",
+   "tris": 2516,
+   "instances": 4,
+   "size_m": [
+    21.6,
+    31.5,
+    43.1
+   ]
+  },
+  {
+   "name": "house_0",
+   "group": "city",
+   "tris": 928,
+   "instances": 185,
+   "size_m": [
+    16.2,
+    11.8,
+    9.8
+   ]
+  },
+  {
+   "name": "house_1",
+   "group": "city",
+   "tris": 880,
+   "instances": 156,
+   "size_m": [
+    10.0,
+    11.7,
+    16.9
+   ]
+  },
+  {
+   "name": "house_2",
+   "group": "city",
+   "tris": 1952,
+   "instances": 168,
+   "size_m": [
+    15.6,
+    12.4,
+    21.0
+   ]
+  },
+  {
+   "name": "house_3",
+   "group": "city",
+   "tris": 1000,
+   "instances": 166,
+   "size_m": [
+    13.3,
+    16.6,
+    18.1
+   ]
+  },
+  {
+   "name": "house_4",
+   "group": "city",
+   "tris": 1036,
+   "instances": 171,
+   "size_m": [
+    14.2,
+    11.3,
+    15.2
+   ]
+  },
+  {
+   "name": "house_5",
+   "group": "city",
+   "tris": 988,
+   "instances": 188,
+   "size_m": [
+    11.0,
+    12.1,
+    15.0
+   ]
+  },
+  {
+   "name": "house_6",
+   "group": "city",
+   "tris": 988,
+   "instances": 165,
+   "size_m": [
+    16.0,
+    15.6,
+    21.1
+   ]
+  },
+  {
+   "name": "house_7",
+   "group": "city",
+   "tris": 1892,
+   "instances": 192,
+   "size_m": [
+    14.1,
+    14.6,
+    15.8
+   ]
+  },
+  {
+   "name": "house_8",
+   "group": "city",
+   "tris": 964,
+   "instances": 176,
+   "size_m": [
+    11.0,
+    15.7,
+    20.2
+   ]
+  },
+  {
+   "name": "house_9",
+   "group": "city",
+   "tris": 940,
+   "instances": 169,
+   "size_m": [
+    9.6,
+    15.9,
+    13.6
+   ]
+  },
+  {
+   "name": "tree_0",
+   "group": "city",
+   "tris": 1500,
+   "instances": 227,
+   "size_m": [
+    14.2,
+    16.4,
+    12.5
+   ]
+  },
+  {
+   "name": "tree_1",
+   "group": "city",
+   "tris": 1500,
+   "instances": 221,
+   "size_m": [
+    16.5,
+    14.3,
+    15.6
+   ]
+  },
+  {
+   "name": "tree_2",
+   "group": "city",
+   "tris": 1500,
+   "instances": 204,
+   "size_m": [
+    15.4,
+    15.0,
+    12.6
+   ]
+  },
+  {
+   "name": "tree_3",
+   "group": "city",
+   "tris": 1500,
+   "instances": 224,
+   "size_m": [
+    23.6,
+    20.3,
+    18.8
+   ]
+  },
+  {
+   "name": "tree_banyan",
+   "group": "city",
+   "tris": 2484,
+   "instances": 180,
+   "size_m": [
+    20.3,
+    21.7,
+    20.0
+   ]
+  },
+  {
+   "name": "tree_flower_0",
+   "group": "city",
+   "tris": 1940,
+   "instances": 236,
+   "size_m": [
+    13.2,
+    14.9,
+    12.7
+   ]
+  },
+  {
+   "name": "tree_flower_1",
+   "group": "city",
+   "tris": 1940,
+   "instances": 228,
+   "size_m": [
+    18.0,
+    16.4,
+    13.3
+   ]
+  },
+  {
+   "name": "palm_0",
+   "group": "city",
+   "tris": 380,
+   "instances": 95,
+   "size_m": [
+    9.5,
+    9.6,
+    15.8
+   ]
+  },
+  {
+   "name": "palm_1",
+   "group": "city",
+   "tris": 380,
+   "instances": 99,
+   "size_m": [
+    9.5,
+    9.6,
+    16.8
+   ]
+  },
+  {
+   "name": "palm_2",
+   "group": "city",
+   "tris": 380,
+   "instances": 49,
+   "size_m": [
+    9.5,
+    9.6,
+    18.4
+   ]
+  },
+  {
+   "name": "bush_0",
+   "group": "city",
+   "tris": 220,
+   "instances": 22,
+   "size_m": [
+    6.0,
+    6.6,
+    2.2
+   ]
+  },
+  {
+   "name": "bush_1",
+   "group": "city",
+   "tris": 220,
+   "instances": 29,
+   "size_m": [
+    4.8,
+    6.1,
+    2.1
+   ]
+  },
+  {
+   "name": "boat_small",
+   "group": "city",
+   "tris": 138,
+   "instances": 31,
+   "size_m": [
+    11.0,
+    2.6,
+    2.4
+   ]
+  },
+  {
+   "name": "barge",
+   "group": "city",
+   "tris": 174,
+   "instances": 6,
+   "size_m": [
+    26.0,
+    6.0,
+    16.0
+   ]
+  },
+  {
+   "name": "mannequin",
+   "group": "city",
+   "tris": 172,
+   "instances": 7,
+   "size_m": [
+    0.5,
+    0.5,
+    1.8
+   ]
+  },
+  {
+   "name": "mannequin_seated",
+   "group": "city",
+   "tris": 148,
+   "instances": 103,
+   "size_m": [
+    0.6,
+    0.7,
+    1.1
+   ]
+  },
+  {
+   "name": "fg_burj",
+   "group": "city",
+   "tris": 24,
+   "instances": 1,
+   "size_m": [
+    15.0,
+    15.0,
+    46.0
+   ]
+  },
+  {
+   "name": "fg_parapet",
+   "group": "city",
+   "tris": 776,
+   "instances": 1,
+   "size_m": [
+    3.3,
+    1.1,
+    2.5
+   ]
+  },
+  {
+   "name": "fg_parapet_r",
+   "group": "city",
+   "tris": 776,
+   "instances": 1,
+   "size_m": [
+    3.3,
+    1.1,
+    2.5
+   ]
+  },
+  {
+   "name": "fg_chhatri",
+   "group": "city",
+   "tris": 3420,
+   "instances": 1,
+   "size_m": [
+    16.0,
+    16.0,
+    25.2
+   ]
+  },
+  {
+   "name": "fg_branch",
+   "group": "city",
+   "tris": 2940,
+   "instances": 1,
+   "size_m": [
+    7.0,
+    2.3,
+    3.7
+   ]
+  },
+  {
+   "name": "sabha_shell",
+   "group": "sabha",
+   "tris": 1348,
+   "instances": 1,
+   "size_m": [
+    46.0,
+    74.0,
+    19.0
+   ]
+  },
+  {
+   "name": "sabha_jali",
+   "group": "sabha",
+   "tris": 324,
+   "instances": 12,
+   "size_m": [
+    0.8,
+    5.0,
+    5.8
+   ]
+  },
+  {
+   "name": "sabha_column",
+   "group": "sabha",
+   "tris": 384,
+   "instances": 36,
+   "size_m": [
+    2.7,
+    2.7,
+    15.4
+   ]
+  },
+  {
+   "name": "sabha_arch",
+   "group": "sabha",
+   "tris": 320,
+   "instances": 32,
+   "size_m": [
+    0.7,
+    6.2,
+    4.0
+   ]
+  },
+  {
+   "name": "sabha_dais",
+   "group": "sabha",
+   "tris": 120,
+   "instances": 1,
+   "size_m": [
+    26.0,
+    13.1,
+    1.8
+   ]
+  },
+  {
+   "name": "sabha_throne",
+   "group": "sabha",
+   "tris": 928,
+   "instances": 1,
+   "size_m": [
+    3.7,
+    3.4,
+    6.4
+   ]
+  },
+  {
+   "name": "sabha_canopy",
+   "group": "sabha",
+   "tris": 1536,
+   "instances": 1,
+   "size_m": [
+    7.2,
+    7.2,
+    10.2
+   ]
+  },
+  {
+   "name": "sabha_tier",
+   "group": "sabha",
+   "tris": 72,
+   "instances": 16,
+   "size_m": [
+    9.0,
+    6.0,
+    1.8
+   ]
+  },
+  {
+   "name": "sabha_seat",
+   "group": "sabha",
+   "tris": 168,
+   "instances": 48,
+   "size_m": [
+    1.6,
+    4.5,
+    1.0
+   ]
+  },
+  {
+   "name": "sabha_chair",
+   "group": "sabha",
+   "tris": 72,
+   "instances": 32,
+   "size_m": [
+    1.2,
+    1.2,
+    2.1
+   ]
+  },
+  {
+   "name": "sabha_carpet",
+   "group": "sabha",
+   "tris": 252,
+   "instances": 1,
+   "size_m": [
+    7.0,
+    54.0,
+    0.1
+   ]
+  },
+  {
+   "name": "dice_board",
+   "group": "sabha",
+   "tris": 408,
+   "instances": 1,
+   "size_m": [
+    9.1,
+    5.2,
+    0.8
+   ]
+  },
+  {
+   "name": "sabha_lamp",
+   "group": "sabha",
+   "tris": 284,
+   "instances": 16,
+   "size_m": [
+    1.9,
+    1.9,
+    5.4
+   ]
+  },
+  {
+   "name": "sabha_deepa",
+   "group": "sabha",
+   "tris": 964,
+   "instances": 4,
+   "size_m": [
+    1.5,
+    1.5,
+    5.0
+   ]
+  }
+ ]
+}

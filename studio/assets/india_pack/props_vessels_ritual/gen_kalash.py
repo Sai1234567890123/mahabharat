@@ -43,6 +43,13 @@ def leaves_and_coconut(lip_r, lip_z, s=1.0, n_leaves=5, coconut_r=0.05):
         base = Vector((math.cos(a) * lip_r * 0.45, math.sin(a) * lip_r * 0.45, lip_z + 0.004 * s))
         parts.append(V.leaf(f"leaf{i}", base, d, 0.17 * s, 0.048 * s, droop=0.95, n=9, fold=0.2,
                             twist=0.25 * (1 if i % 2 else -1)))
+    # inner ring: shorter, more upright leaves between the outer ones for a fuller crown
+    for i in range(n_leaves):
+        a = 2 * math.pi * (i + 0.5) / n_leaves + 0.3
+        d = Vector((math.cos(a), math.sin(a), 1.1))
+        base = Vector((math.cos(a) * lip_r * 0.3, math.sin(a) * lip_r * 0.3, lip_z + 0.006 * s))
+        parts.append(V.leaf(f"leafin{i}", base, d, 0.13 * s, 0.042 * s, droop=0.8, n=9, fold=0.22,
+                            twist=0.3 * (1 if i % 2 else -1)))
     parts += V.coconut("coconut", (0, 0, lip_z + coconut_r * 0.95), r=coconut_r)
     return parts
 
@@ -97,9 +104,9 @@ add("IPK_Ves_Kalash_Plain_Brass", kalash, {"metal": "brass"},
 add("IPK_Ves_Kalash_Plain_Copper", kalash, {"metal": "copper"},
     "Plain kalash, copper (tamra) variant.")
 add("IPK_Ves_Kalash_Purna_Brass", kalash, {"metal": "brass", "purna": True, "tilak": True},
-    "Purna-kalash: brass kalash, five mango leaves, husked coconut, red mauli thread, kumkum/turmeric dots.")
+    "Purna-kalash: brass kalash, ten mango leaves (two rings), husked coconut, red mauli thread, kumkum/turmeric dots.")
 add("IPK_Ves_Kalash_Purna_Copper", kalash, {"metal": "copper", "purna": True},
-    "Purna-kalash in copper with coconut, five mango leaves and mauli thread.")
+    "Purna-kalash in copper with coconut, ten mango leaves and mauli thread.")
 add("IPK_Ves_Kalash_Abhisheka_Brass", kalash, {"metal": "brass", "scale": 2.4, "flute": 16, "bands": True,
                                               "purna": True, "leaf_s": 2.0, "tilak": True},
     "Large abhisheka (coronation) kalash, ~0.56 m: fluted belly, beaded repousse bands, coconut and mango leaves.")

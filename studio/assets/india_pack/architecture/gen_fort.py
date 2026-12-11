@@ -289,10 +289,23 @@ def plinth_corner(v):
         for sy in (-1, 1):
             k = (a + 0.2)
             ipk.box(f"cp{sx}{sy}", (0.14, 0.14, 0.26), (sx * k, sy * k, 0.84), st)
-    for sx in (-1, 1):
-        for sy in (-1, 1):
-            s = ipk.sphere(f"bd{sx}{sy}", 0.05, (sx * (a + 0.36), sy * (a + 0.36), 1.15), tr, segs=8, rings=5)
-            ipk.smooth(s, 80)
+    # lotus-petal course on the jagati and bead course under the pattika, on all four faces
+    for side in range(4):
+        rz = side * math.pi / 2
+        c, s_ = math.cos(rz - math.pi / 2), math.sin(rz - math.pi / 2)
+        tx, ty = -s_, c
+        for i in range(8):
+            u = -a - 0.3 + (i + 0.5) * (2 * a + 0.6) / 8
+            ap = a + 0.40
+            p = ipk.sphere(f"lp{side}_{i}", 1.0, (ap * c + u * tx, ap * s_ + u * ty, 0.26), st, segs=8, rings=5,
+                           scale=(0.065, 0.025, 0.07))
+            p.rotation_euler = (0, 0, rz)
+            ipk.smooth(p, 80)
+        for i in range(12):
+            u = -a - 0.2 + (i + 0.5) * (2 * a + 0.4) / 12
+            ap = a + 0.355
+            b = ipk.sphere(f"bd{side}_{i}", 0.022, (ap * c + u * tx, ap * s_ + u * ty, 1.15), tr, segs=6, rings=4)
+            ipk.smooth(b, 80)
     return ipk.finish(v["name"])
 
 

@@ -288,21 +288,39 @@ def reeds(k, x, y, z, rng, n=14, h=1.6, m=REED):
 
 
 def boat(k, x=0.0, y=0.0, z=0.0, L=9.0, canopy=True, rng=None, cm=SRED):
-    """Narrow river boat (pointed ends rising) with optional cloth canopy on four posts."""
+    """Narrow river boat: a lofted plank hull (U sections, both ends sweeping up into tall stems), thwarts,
+    a gold-tipped prow, and an optional cloth canopy on four posts."""
     w = L * 0.17
-    n = 9
-    for i in range(n):
-        t = (i + 0.5) / n
-        u = t * 2 - 1
-        ww = w * (1 - abs(u) ** 2.2) + 0.08
-        zz = z + 0.25 + 0.6 * abs(u) ** 3
-        k.box((x + u * L / 2, y, zz), (L / n * 1.05, ww, 0.5 + 0.4 * abs(u) ** 3), WOOD)
-    k.box((x, y, z + 0.52), (L * 0.75, w * 0.8, 0.06), WOOD)
+    n = 16
+    sec = [(-1.0, 1.0), (-0.92, 0.35), (-0.6, 0.0), (0.0, -0.08), (0.6, 0.0), (0.92, 0.35), (1.0, 1.0)]
+    rings = []
+    for i in range(n + 1):
+        u = i / n * 2 - 1
+        half = w / 2 * max(0.04, (1 - abs(u) ** 2.4)) ** 0.8
+        rise = 0.9 * abs(u) ** 3.2
+        depth = 0.75 * (1 - 0.6 * abs(u) ** 2)
+        ring = []
+        for sy, sz in sec:
+            zz = z + 0.15 + rise + (sz * 0.5 + 0.5) * depth - 0.04
+            ring.append(k.bm.verts.new((x + u * L / 2, y + sy * half, zz)))
+        rings.append(ring)
+    for ra, rb in zip(rings, rings[1:]):
+        for j in range(len(sec) - 1):
+            k.bm.faces.new((ra[j], ra[j + 1], rb[j + 1], rb[j])).material_index = WOOD
+    for ring in (rings[0], rings[-1]):
+        f = k.bm.faces.new(ring)
+        f.material_index = WOOD
+    k.box((x, y, z + 0.62), (L * 0.7, w * 0.08, 0.04), WOOD)
+    for t in (-0.3, 0.0, 0.3):                                   # thwarts
+        k.box((x + t * L / 2, y, z + 0.78), (0.18, w * 0.9, 0.06), WOOD)
+    for sx in (-1, 1):                                           # gunwale trim and gold stem tips
+        k.box((x, y + sx * w * 0.46, z + 0.9), (L * 0.6, 0.05, 0.06), GOLD)
+        k.cyl((x + sx * L / 2, y, z + 1.55), 0.07, 0.0, 0.35, GOLD, 6)
     if canopy:
         for dx in (-1, 1):
             for dy in (-1, 1):
-                k.box((x + dx * L * 0.12, y + dy * w * 0.38, z + 1.25), (0.08, 0.08, 1.5), WOOD)
-        barrel(k, (x, y, z + 1.95), L * 0.3, w * 0.48, cm, "X", 12)
+                k.box((x + dx * L * 0.12, y + dy * w * 0.38, z + 1.35), (0.07, 0.07, 1.3), WOOD)
+        barrel(k, (x, y, z + 2.0), L * 0.3, w * 0.45, cm, "X", 14)
 
 
 # ---------------------------------------------------------------- world builder

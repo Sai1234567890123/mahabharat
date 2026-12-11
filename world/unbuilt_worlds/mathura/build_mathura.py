@@ -12,7 +12,7 @@ import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import mlib  # noqa: E402
-from mlib import (BARK, EARTH, ENAMEL, FOLIAGE, GOLD, GRASS, GROUND, KADAMBA, MARBLE, MARI, PLASTER, REED, RED,  # noqa: E402,F401
+from mlib import (BARK, BRONZE, EARTH, ENAMEL, FOLIAGE, GOLD, GRASS, GROUND, KADAMBA, MARBLE, MARI, PLASTER, REED, RED,  # noqa: E402,F401
                   SAND, SAFF, SBLUE, SGREEN, SHADOW, SPINK, SRED, SSAFF, SWHITE, TERRA, THATCH, WATER, WOOD,
                   Kit, WB, arch_void, barrel, boat, chhatri, ellip, flag, garland, kadamba, pyramid, reeds, revolve, tree)
 
@@ -390,6 +390,57 @@ def k_arena(rng):
             k.box((x, y, 7.9), (0.2, 0.2, 8.6), WOOD)
         x, y = math.cos(a) * (R_OUT - 6), math.sin(a) * (R_OUT - 6)
         k.box((x, y, 12.25), (9, 14, 0.12), (SRED, SSAFF, SGREEN, SSAFF)[int(a * 3) % 4], a)
+    # inner face of the crown wall: red and gold string courses, arched niches between pilasters
+    zt = rise * TIERS
+    for q in range(4):
+        a0 = q * math.pi / 2 + gap
+        a1 = (q + 1) * math.pi / 2 - gap
+        revolve(k, [(R_OUT - 0.05, zt + 0.35), (R_OUT - 0.05, zt + 0.75)], (0, 0, 0), RED, 22, a0, a1, False)
+        revolve(k, [(R_OUT - 0.06, H - 0.55), (R_OUT - 0.06, H - 0.3)], (0, 0, 0), GOLD, 22, a0, a1, False)
+        n = 10
+        for i in range(n):
+            a = a0 + (a1 - a0) * (i + 0.5) / n
+            x, y = math.cos(a) * (R_OUT - 0.02), math.sin(a) * (R_OUT - 0.02)
+            m = mlib.Matrix.Translation((x, y, 0)) @ mlib.Matrix.Rotation(a, 4, "Z")
+            k.box((x, y, zt + 1.75), (0.12, 1.1, 1.3), SHADOW, a)
+            k.cyl((x, y, zt + 2.4), 0.55, 0.55, 0.12, SHADOW, 10, mlib.Matrix.Rotation(a, 4, "Z") @ mlib.Matrix.Rotation(math.pi / 2, 4, "Y"))
+            aa = a + (a1 - a0) / n / 2
+            k.box((math.cos(aa) * (R_OUT - 0.15), math.sin(aa) * (R_OUT - 0.15), zt + 1.6), (0.3, 0.5, 3.2), SAND, aa)
+    # marigold rope round the pit on short posts, lamp pillars at the four pit stairs
+    n = 16
+    pts = []
+    for i in range(n):
+        a = 2 * math.pi * (i + 0.5) / n
+        x, y = math.cos(a) * (R_PIT + 0.35), math.sin(a) * (R_PIT + 0.35)
+        k.cyl((x, y, 1.0), 0.09, 0.07, 0.9, WOOD, 8)
+        k.kalash(x, y, 1.45, 0.14, GOLD)
+        pts.append((x, y, 1.35))
+    for i in range(n):
+        if i in (3, 4, 11, 12):        # leave the N and S stair openings free
+            continue
+        garland(k, pts[i], pts[(i + 1) % n], 0.35, MARI, 14, 0.08, alt=SRED)
+    for a in (0.0, math.pi / 2, math.pi, -math.pi / 2):
+        for s in (-1, 1):
+            aa = a + s * 0.16
+            x, y = math.cos(aa) * (R_PIT + 2.0), math.sin(aa) * (R_PIT + 2.0)
+            k.lathe([(0.35, 0), (0.3, 0.3), (0.16, 0.5), (0.13, 2.6), (0.42, 2.8), (0.38, 2.95), (0.1, 3.05)], (x, y, 0.0), SAND, 12)
+            k.lathe([(0.3, 0), (0.18, 0.12), (0.06, 0.3)], (x, y, 3.0), GOLD, 10)
+    # racks of wrestling maces (gada) and clubs at the east and west of the pit
+    for a in (0.18, math.pi - 0.18):
+        cx, cy = math.cos(a) * (R_PIT + 2.2), math.sin(a) * (R_PIT + 2.2)
+        yaw = a + math.pi / 2
+        ca, sa = math.cos(yaw), math.sin(yaw)
+        for sgn in (-1, 1):
+            k.box((cx + ca * sgn * 1.3, cy + sa * sgn * 1.3, 0.8), (0.12, 0.12, 1.6), WOOD)
+        k.box((cx, cy, 1.45), (2.8, 0.12, 0.1), WOOD, yaw)
+        for j in range(5):
+            t = -1.0 + 0.5 * j
+            px, py = cx + ca * t, cy + sa * t
+            k.limb((px, py, 0.05), (px + math.cos(a) * 0.25, py + math.sin(a) * 0.25, 1.45), 0.035, 0.03, WOOD, 6)
+            k.blob((px + math.cos(a) * 0.3, py + math.sin(a) * 0.3, 1.62), 0.2 if j % 2 else 0.15, GOLD if j % 2 else BARK, 1, 0.0)
+    # pair of kettle drums (nagara) on the musicians' stage
+    for sx in (-1.6, 1.6):
+        k.lathe([(0.05, 0), (0.55, 0.15), (0.7, 0.55), (0.68, 0.85), (0.0, 0.86)], (sx, sy - 2, 2.4), BRONZE, 16)
     return k
 
 
@@ -405,7 +456,7 @@ def k_fg_pavilion(rng):
     for i in range(3):
         arch_void(k, (-2.4 + 2.4 * i, 5.35, fz - 6.0), 1.4, 3.6, 0.2, "Y")
     # one carved pillar entering the left edge of frame, a lintel corner above it, a garland down the pillar
-    PX, PY, LZ = -1.5, 3.4, 3.6
+    PX, PY, LZ = -1.72, 3.4, 3.6
     k.box((PX, PY, fz + 0.45), (0.8, 0.8, 0.7), SAND)
     k.lathe([(0.3, 0), (0.28, 0.25), (0.22, 0.4), (0.26, 0.6), (0.2, 0.8), (0.21, 2.0), (0.27, 2.15), (0.18, 2.3),
              (0.31, 2.5), (0.4, LZ - 0.8 - 0.25)], (PX, PY, fz + 0.8), SAND, 16, 0.05, 8)
@@ -515,6 +566,7 @@ def k_cow():
 def build():
     w = WB("Mathura", 108)
     r = w.rng
+    mlib.LOOK["MAT_Water"] = ((0.012, 0.045, 0.06), 0.04, 0.0, 0.0, 0.0)   # the dark Yamuna (Kalindi) mirrors the dawn sky
     mlib.materials(haze_rgb=(0.95, 0.80, 0.65), haze_dist=900, haze_max=0.75, haze_strength=1.0)
 
     w.piece("land", k_land(), "3.2 km river plain, palace height and far hills")
@@ -723,8 +775,8 @@ def build():
 SHOTS = {
     # name: camera, sky/sun, haze, post
     "dawn": dict(cam=((FG_CAM[0], FG_CAM[1], None), (-20.0, 330.0, 14.0), 38, -0.05, 0.0),
-                 sun=dict(sun_elev=8, sun_azim=86, zenith=(0.16, 0.32, 0.62), horizon=(1.0, 0.70, 0.40), glow=(1.0, 0.60, 0.28),
-                          glow_power=2.5, glow_strength=1.0, sun_strength=6.0, sun_rgb=(1.0, 0.58, 0.26), sky_strength=0.8, curve=0.9),
+                 sun=dict(sun_elev=6, sun_azim=84, zenith=(0.16, 0.32, 0.62), horizon=(1.0, 0.68, 0.38), glow=(1.0, 0.58, 0.26),
+                          glow_power=2.5, glow_strength=1.1, sun_strength=6.5, sun_rgb=(1.0, 0.54, 0.22), sky_strength=0.75, curve=0.9),
                  haze=((1.0, 0.76, 0.55), 1000, 0.55, 1.0), exposure=0.0,
                  post=dict(bloom=0.22, haze=(0.04, (1.0, 0.86, 0.70)), warm=0.05, vignette=0.25,
                            sky=dict(top=(0.42, 0.55, 0.74), bottom=(1.0, 0.80, 0.56), horizon=0.5, gamma=0.8, clouds=0.55,

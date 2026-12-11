@@ -38,28 +38,28 @@ FORT_C = Vector((0.0, 520.0, 0.0))   # Dwaraka island / fort centre (from build_
 FORT_R = 300.0                       # fort ring radius
 WALL_H = 18.0                        # wall height (merlons to ~19.6 m)
 
-CAM_LOC = (-110.0, 330.0, 72.0)     # on a tower inside the fort, looking west over the wall to the open sea
-CAM_TARGET = (-900.0, 640.0, -70.0)
+CAM_LOC = (-110.0, 330.0, 50.0)     # on a tower inside the fort, looking west over the wall to the open sea
+CAM_TARGET = (-900.0, 640.0, -55.0)
 CAM_LENS = 24.0
 
 SUN_ELEV, SUN_AZIM = 6.5, -88.0       # degrees; azimuth from +Y (north) toward +X (east)
 SUN_RGB = (1.0, 0.76, 0.48)          # #FFC27A
-SKY_GLOW_RGB = (1.0, 0.6, 0.26)      # saturated gold for the cloud break
+SKY_GLOW_RGB = (1.0, 0.42, 0.10)      # saturated gold for the cloud break
 SHADOW_RGB = (0.24, 0.35, 0.53)      # #3E5A86
 
 # Timeline for a 240-frame (10 s) shot; keys are (frame, value). Rescaled for other --frames.
 TIMELINE = {
     # sea level outside the walls (m above the old shore line)
-    "Sea Level": [(1, 0.0), (100, 3.0), (150, 6.0), (240, 16.0)],
+    "Sea Level": [(1, 0.0), (100, 3.0), (150, 8.0), (240, 26.0)],
     # surge front position along the travel direction (+X, from the open sea in the west) in metres
     "Front": [(1, -1700.0), (20, -1500.0), (140, -300.0), (240, 700.0)],
     # bore = the raised water body behind the front (stays behind it)
-    "Bore Height": [(1, 0.0), (40, 4.0), (120, 12.0), (160, 14.0), (240, 15.0)],
+    "Bore Height": [(1, 0.0), (40, 5.0), (120, 15.0), (158, 17.0), (185, 8.0), (240, 4.0)],
     # crest = the breaking hump riding on the front
-    "Crest Height": [(1, 0.0), (40, 6.0), (110, 16.0), (140, 22.0), (175, 10.0), (240, 4.0)],
-    "Lean": [(1, 0.0), (90, 6.0), (140, 12.0), (200, 4.0)],
+    "Crest Height": [(1, 0.0), (40, 8.0), (110, 26.0), (140, 34.0), (175, 15.0), (240, 5.0)],
+    "Lean": [(1, 0.0), (90, 9.0), (140, 18.0), (200, 5.0)],
     # flood water inside the walls (absolute Z; the island ground is ~5 m, walls 18 m, palaces 14-36 m)
-    "Flood Level": [(1, -2.0), (138, 2.0), (150, 8.0), (185, 20.0), (240, 33.0)],
+    "Flood Level": [(1, -2.0), (138, 2.0), (150, 9.0), (165, 19.0), (200, 25.0), (240, 31.0)],
     # wave of spilled water travelling through the streets after overtopping
     "Spill": [(1, 0.0), (138, 0.0), (150, 9.0), (190, 5.0), (240, 2.0)],
     "Debris Density": [(1, 0.0), (140, 0.0), (165, 0.0005), (240, 0.0011)],
@@ -82,6 +82,10 @@ def parse():
     ap.add_argument("--preview-step", type=int, default=2)
     ap.add_argument("--preview-samples", type=int, default=8)
     ap.add_argument("--threads", type=int, default=2)
+    ap.add_argument("--sheet-only", action="store_true",
+                    help="only (re)build the contact sheet / MP4 from frames already in the work folder")
+    ap.add_argument("--volume-mist", action="store_true",
+                    help="true volumetric mist puffs (much nicer, ~10x slower on CPU; use on a GPU box)")
     ap.add_argument("--grid", default="760x620", help="ocean grid columns x rows")
     return ap.parse_args(sys.argv[1:])
 
@@ -188,7 +192,7 @@ SURGE_INPUTS = [
     ("Front", "NodeSocketFloat", -1500.0),
     ("Bore Height", "NodeSocketFloat", 10.0),
     ("Crest Height", "NodeSocketFloat", 16.0),
-    ("Front Width", "NodeSocketFloat", 70.0),
+    ("Front Width", "NodeSocketFloat", 85.0),
     ("Lean", "NodeSocketFloat", 8.0),
     ("Direction", "NodeSocketVector", (1.0, 0.0, 0.0)),
     ("Fort Center", "NodeSocketVector", tuple(FORT_C)),
@@ -196,7 +200,7 @@ SURGE_INPUTS = [
     ("Breakup", "NodeSocketFloat", 0.35),
     ("Time", "NodeSocketFloat", 0.0),
     ("Spray Density", "NodeSocketFloat", 0.08),
-    ("Spray Height", "NodeSocketFloat", 26.0),
+    ("Spray Height", "NodeSocketFloat", 38.0),
     ("Flood Level", "NodeSocketFloat", -2.0),
     ("Spray Material", "NodeSocketMaterial", None),
     ("Mist Material", "NodeSocketMaterial", None),
@@ -215,7 +219,7 @@ PROX = {"col": None}   # collection of drowning city geometry (walls, palaces, t
 def contact_foam(nb, geo, scale_m=6.0):
     """Distance from each water vertex to the city geometry -> 1 at contact, 0 beyond scale_m (foam ring where
     the water slaps against walls and buildings). Returns a float socket, or 0.0 if no collection."""
-    if PROX["col"] is None:
+    if PROX["col"] is None or PROX.get("off"):
         return 0.0
     ci = nb.node("GeometryNodeCollectionInfo", transform_space="RELATIVE")
     ci.inputs["Collection"].default_value = PROX["col"]
@@ -268,7 +272,9 @@ def build_surge_group():
     chop = pz                                      # ocean modifier displacement (base grid is at z=0)
     z_out = nb.add(nb.add(I["Sea Level"], chop), nb.add(bore, crest))
     # inside the ring the ocean is kept just under the flood surface (no curtain at the wall once it is drowned)
-    z = nb.mix(inside, z_out, nb.mn(z_out, nb.sub(I["Flood Level"], 0.6)))
+    # ... except the breaking crest, which rolls on over the wall and through the streets as a wall of whitewater
+    z_in = nb.mn(z_out, nb.add(nb.sub(I["Flood Level"], 0.6), nb.mul(crest, 0.8)))
+    z = nb.mix(inside, z_out, z_in)
     lipm = nb.vmath("SCALE", lipv)
     nb.link(nb.sub(1.0, inside), lipm.node.inputs["Scale"])
     off = nb.vmath("ADD", lipm, nb.comb(0.0, 0.0, nb.sub(z, pz)))
@@ -281,6 +287,10 @@ def build_surge_group():
     stream = nb.noise(nb.comb(nb.mul(d, 0.02), nb.mul(along, 0.004), nb.mul(I["Time"], 0.2)), 3.0, detail=5.0)
     churn = nb.mul(bore01, nb.mul(nb.maprange(s, nb.mul(fw, -6.0), 0.0, 0.25, 1.0), stream))
     foam = nb.math("MAXIMUM", nb.mul(nb.math("POWER", crest01, 1.4), nb.math("MINIMUM", brk, 1.0)), churn, clamp=True)
+    foam = nb.math("MAXIMUM", foam, nb.mul(inside, nb.maprange(crest01, 0.05, 0.4, 0.0, 1.0)), clamp=True)
+    # cascade: water pouring over the fort ring is all whitewater
+    ring = nb.maprange(nb.math("ABSOLUTE", nb.sub(rdist, I["Fort Radius"])), 14.0, 2.0, 0.0, 1.0)
+    foam = nb.math("MAXIMUM", foam, nb.mul(ring, nb.math("GREATER_THAN", I["Flood Level"], 4.0)), clamp=True)
     cf = contact_foam(nb, geo, 14.0)
     foam = nb.math("MAXIMUM", foam, nb.mul(cf, nb.maprange(stream, 0.3, 0.6, 0.3, 1.0)), clamp=True)
     for nm, val in (("surge_foam", foam), ("surge_crest", crest01),
@@ -301,12 +311,12 @@ def build_surge_group():
     crest_peak = nb.math("POWER", crest_on, 8.0)
     for label, dens_field, seed, rmin, rmax, hmul, spread, mat in (
             # fine droplets off the breaking lip
-            ("drops", nb.mul(crest_peak, nb.mul(I["Spray Density"], 1.2)), 3, 0.10, 0.30, 0.5, 4.0, "Spray Material"),
+            ("drops", nb.mul(crest_peak, nb.mul(I["Spray Density"], 0.35)), 3, 0.10, 0.30, 0.5, 4.0, "Spray Material"),
             # big soft mist puffs riding the crest
-            ("mist", nb.mul(crest_top, nb.mul(I["Spray Density"], 0.03)), 5, 10.0, 22.0, 0.3, 10.0, "Mist Material"),
+            ("mist", nb.mul(crest_top, nb.mul(I["Spray Density"], 0.07)), 5, 10.0, 22.0, 0.3, 10.0, "Mist Material"),
             # wall impact: a tall burst of droplets and mist where the front meets the fort ring
-            ("wall_drops", nb.mul(wall_hit, nb.mul(I["Spray Density"], 4.0)), 7, 0.12, 0.4, 1.7, 14.0, "Spray Material"),
-            ("wall_mist", nb.mul(wall_hit, nb.mul(I["Spray Density"], 0.12)), 9, 12.0, 28.0, 1.0, 24.0, "Mist Material")):
+            ("wall_drops", nb.mul(wall_hit, nb.mul(I["Spray Density"], 0.9)), 7, 0.08, 0.25, 1.7, 14.0, "Spray Material"),
+            ("wall_mist", nb.mul(wall_hit, nb.mul(I["Spray Density"], 0.2)), 9, 12.0, 28.0, 1.0, 24.0, "Mist Material")):
         dist = nb.node("GeometryNodeDistributePointsOnFaces", distribute_method="RANDOM")
         nb.link(geo, dist.inputs["Mesh"])
         nb.link(dens_field, dist.inputs["Density"])
@@ -359,7 +369,7 @@ FLOOD_INPUTS = [
     ("Front", "NodeSocketFloat", 0.0),
     ("Direction", "NodeSocketVector", (1.0, 0.0, 0.0)),
     ("Time", "NodeSocketFloat", 0.0),
-    ("Ripple", "NodeSocketFloat", 1.1),
+    ("Ripple", "NodeSocketFloat", 1.6),
     ("Debris Density", "NodeSocketFloat", 0.0008),
     ("Debris Material", "NodeSocketMaterial", None),
 ]
@@ -489,8 +499,8 @@ def water_material():
     nb.link(obj, cells.inputs["Vector"])
     lace = nb.maprange(cells.outputs["Distance"], 0.15, 0.55, 0.0, 1.0)     # foam lace: bubbles bunch at cell edges
     raw = nb.add(nb.add(nb.mul(ofoam, 0.8), nb.mul(sfoam, 1.25)), nb.mul(curv, 0.15))
-    broken = nb.mul(raw, nb.add(nb.mul(streak, 1.3), nb.mul(lace, 0.5)))
-    fmask = nb.maprange(broken, 0.55, 1.0, 0.0, 1.0)
+    broken = nb.mul(raw, nb.add(0.5, nb.add(nb.mul(streak, 0.65), nb.mul(lace, 0.25))))
+    fmask = nb.maprange(broken, 0.42, 0.9, 0.0, 1.0)
     # --- water BSDF
     w = nb.node("ShaderNodeBsdfPrincipled")
     nb.link(dramp.outputs[0], w.inputs["Base Color"])
@@ -536,7 +546,7 @@ def water_material():
     return m
 
 
-def spray_material(name="M_DW_Spray", opacity=0.6, softness=0.5, glow=0.35):
+def spray_material(name="M_DW_Spray", opacity=0.6, softness=0.5, glow=0.35, glow_rgb=(0.70, 0.71, 0.70)):
     m = bpy.data.materials.new(name)
     if not m.node_tree:
         m.use_nodes = True
@@ -560,7 +570,7 @@ def spray_material(name="M_DW_Spray", opacity=0.6, softness=0.5, glow=0.35):
     nb.link(p.outputs[0], body.inputs[1]); nb.link(tr.outputs[0], body.inputs[2])
     # multiple scattering inside a cloud of droplets never goes dark: self-light, painted flat like a brush mass
     em = nb.node("ShaderNodeEmission")
-    em.inputs["Color"].default_value = (0.70, 0.71, 0.70, 1)
+    em.inputs["Color"].default_value = (*glow_rgb, 1)
     em.inputs["Strength"].default_value = glow
     lit = nb.node("ShaderNodeAddShader")
     nb.link(body.outputs[0], lit.inputs[0]); nb.link(em.outputs[0], lit.inputs[1])
@@ -645,16 +655,17 @@ def storm_world():
     nb.link(g.outputs[0], dark.inputs[6])
     dark.inputs[7].default_value = (0.30, 0.36, 0.48, 1)
     # gold sun break: glow through a gap in the cloud
-    glow = nb.add(nb.add(nb.mul(nb.math("POWER", sd, 60.0), 7.0), nb.mul(nb.math("POWER", sd, 12.0), 1.1)),
-                  nb.mul(nb.math("POWER", sd, 4.0), nb.mul(0.22, nb.maprange(z, 0.25, 0.0, 0.2, 1.0))))
-    gap = nb.sub(1.0, nb.mul(cl, 0.75))
+    glow = nb.add(nb.add(nb.mul(nb.math("POWER", sd, 80.0), 5.0), nb.mul(nb.math("POWER", sd, 14.0), 0.32)),
+                  nb.mul(nb.math("POWER", sd, 4.0), nb.mul(0.12, nb.maprange(z, 0.2, 0.0, 0.1, 1.0))))
+    gap = nb.sub(1.0, nb.mul(cl, 0.95))
     gl = nb.mul(glow, gap)
-    add = nb.node("ShaderNodeMix", data_type="RGBA", blend_type="ADD")
-    add.inputs[0].default_value = 1.0
+    add = nb.node("ShaderNodeMix", data_type="RGBA", blend_type="MIX")
+    nb.link(nb.math("MINIMUM", nb.mul(gl, 1.8), 1.0), add.inputs[0])
     nb.link(dark.outputs[2], add.inputs[6])
     gc = nb.node("ShaderNodeMix", data_type="RGBA", blend_type="MULTIPLY")
     gc.inputs[0].default_value = 1.0
-    nb.link(nb.comb(gl, gl, gl), gc.inputs[6])
+    gl2 = nb.add(gl, 0.22)
+    nb.link(nb.comb(gl2, gl2, gl2), gc.inputs[6])
     gc.inputs[7].default_value = (*SKY_GLOW_RGB, 1)
     nb.link(gc.outputs[2], add.inputs[7])
     # below the horizon: dark sea colour (only seen through gaps)
@@ -817,7 +828,8 @@ def build_scene(args):
     sc.frame_start, sc.frame_end = 1, N
     sc.render.fps = 24
 
-    wmat, smat, mmat = water_material(), spray_material("M_DW_Spray", 0.55, 0.45, 0.55), mist_volume_material("M_DW_Mist")
+    wmat, smat, mmat = water_material(), spray_material("M_DW_Spray", 0.55, 0.45, 0.55), (mist_volume_material("M_DW_Mist") if args.volume_mist
+                                                                                 else spray_material("M_DW_Mist", 0.075, 1.0, 2.4, (1.0, 0.80, 0.58)))
     # clear the houses right around the camera tower so the view is open
     for o in list(bpy.data.objects):
         if o.name.startswith("palace_") and math.hypot(o.location.x - CAM_LOC[0], o.location.y - CAM_LOC[1]) < 70:
@@ -832,7 +844,7 @@ def build_scene(args):
     if not dmat.node_tree:
         dmat.use_nodes = True
     pb = dmat.node_tree.nodes.get("Principled BSDF")
-    pb.inputs["Base Color"].default_value = (0.09, 0.055, 0.035, 1)   # wet teak / sal timber
+    pb.inputs["Base Color"].default_value = (0.20, 0.13, 0.08, 1)   # wet teak / sal timber
     pb.inputs["Roughness"].default_value = 0.35
     # seabed far below
     bed = bpy.data.meshes.new("SM_Seabed")
@@ -965,7 +977,7 @@ def setup_render(sc, w, h, samples, threads):
         pass
     sc.cycles.max_bounces = 8
     sc.cycles.transmission_bounces = 6
-    sc.cycles.transparent_max_bounces = 8
+    sc.cycles.transparent_max_bounces = 32
     sc.cycles.volume_bounces = 0
     for attr, v in (("volume_step_rate", 4.0), ("volume_max_steps", 96)):
         try:
@@ -1027,6 +1039,13 @@ def main():
     os.makedirs(args.out_dir, exist_ok=True)
     work = "/home/user/work/dwaraka_water"
     os.makedirs(work, exist_ok=True)
+    if args.sheet_only:
+        keys = [int(k) for k in args.keys.split(",")] if args.keys else DEFAULT_KEYS_240
+        paths = [(f, os.path.join(work, "frames", f"key_{f:04d}.png")) for f in keys]
+        paths = [(f, p) for f, p in paths if os.path.exists(p)]
+        contact_sheet(paths, os.path.join(args.out_dir, "dwaraka_water_contact_sheet.jpg"))
+        print("sheet from", len(paths), "frames")
+        return
     sc = build_scene(args)
     if args.blend:
         os.makedirs(os.path.dirname(args.blend), exist_ok=True)

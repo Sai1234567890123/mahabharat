@@ -56,7 +56,7 @@ def ground_z0(x, y):
     # village lane: a flat contour shelf
     if LANE_Y[0] - 20 < y < LANE_Y[1] + 25:
         d = abs(x - LANE_X)
-        w = smooth01((9.0 - d) / 4.0) * smooth01((y - LANE_Y[0] + 20) / 15) * smooth01((LANE_Y[1] + 25 - y) / 10)
+        w = smooth01((13.0 - d) / 3.5) * smooth01((y - LANE_Y[0] + 20) / 15) * smooth01((LANE_Y[1] + 25 - y) / 10)
         z = z * (1 - w) + lane_z(y) * w
     # fort plateau
     d = math.hypot(x - 175, y - 190)
@@ -107,6 +107,7 @@ def kit_terrain(k):
         for i in range(nx):
             bm.faces.new((grid[j][i], grid[j][i + 1], grid[j + 1][i + 1], grid[j + 1][i])).material_index = S["GRASS"]
     k.open_surface = True
+    k.bm.normal_update()
     for f in k.bm.faces:
         n = f.normal
         c = f.calc_center_median()
@@ -155,23 +156,61 @@ def kit_far_range(k, seed=3):
             z = 250 + 0.25 * y
             for px, py, ph, pr in peaks:
                 d = math.hypot(x - px, (y - py) * 1.2)
-                z = max(z, ph * math.exp(-(d / pr) ** 1.15) + 0.25 * y)
+                z = max(z, ph * math.exp(-(d / pr) ** 1.05) + 0.25 * y)
             p = Vector((x / 900.0, y / 900.0, 0.3))
             rid = 0.0
             amp = 1.0
             for o in range(4):
                 rid += amp * (1.0 - abs(noise.noise(p * (2 ** o))))
                 amp *= 0.5
-            z += (z - 200) * 0.16 * (rid - 0.9)
+            z += (z - 200) * 0.26 * (rid - 0.9)
             row.append(bm.verts.new((x, y, z)))
         grid.append(row)
     for j in range(ny):
         for i in range(nx):
             f = bm.faces.new((grid[j][i], grid[j][i + 1], grid[j + 1][i + 1], grid[j + 1][i]))
+            f.normal_update()
             c = f.calc_center_median()
-            line = 1350 + 140 * math.sin(c.x / 310.0) + 80 * math.sin(c.x / 97.0)
-            f.material_index = S["SNOW"] if (c.z > line and f.normal.z > 0.35) or (c.z > line - 350 and f.normal.z > 0.8) else S["ASH"]
+            f.material_index = S["SNOW"]  # snow/rock split is done smoothly in the shader (snow_material)
     k.open_surface = True
+
+
+def snow_material():
+    """MAT_Snow (used only by the far range): smooth painted snow/rock split from local height, slope and
+    noise, pre-tinted with aerial blue (no scene haze) so the range reads as a painted far layer."""
+    bpy = U.bpy
+    mat = bpy.data.materials["MAT_Snow"]
+    nt = mat.node_tree
+    nt.nodes.clear()
+    N, L = nt.nodes, nt.links
+    o = N.new("ShaderNodeOutputMaterial")
+    tc = N.new("ShaderNodeTexCoord")
+    geo = N.new("ShaderNodeNewGeometry")
+    sep = N.new("ShaderNodeSeparateXYZ"); L.new(tc.outputs["Object"], sep.inputs[0])
+    nz = N.new("ShaderNodeTexNoise"); nz.inputs["Scale"].default_value = 0.004; nz.inputs["Detail"].default_value = 8
+    nz.inputs["Roughness"].default_value = 0.65
+    L.new(tc.outputs["Object"], nz.inputs["Vector"])
+    nm = N.new("ShaderNodeMath"); nm.operation = "MULTIPLY_ADD"; nm.inputs[1].default_value = 1000.0; nm.inputs[2].default_value = -500.0
+    L.new(nz.outputs["Fac"], nm.inputs[0])
+    hz = N.new("ShaderNodeMath"); hz.operation = "ADD"; L.new(sep.outputs["Z"], hz.inputs[0]); L.new(nm.outputs[0], hz.inputs[1])
+    hmr = N.new("ShaderNodeMapRange"); hmr.inputs["From Min"].default_value = 1750; hmr.inputs["From Max"].default_value = 2000
+    L.new(hz.outputs[0], hmr.inputs["Value"])
+    nsep = N.new("ShaderNodeSeparateXYZ"); L.new(geo.outputs["Normal"], nsep.inputs[0])
+    smr = N.new("ShaderNodeMapRange"); smr.inputs["From Min"].default_value = 0.5; smr.inputs["From Max"].default_value = 0.68
+    L.new(nsep.outputs["Z"], smr.inputs["Value"])
+    fac = N.new("ShaderNodeMath"); fac.operation = "MULTIPLY"
+    L.new(hmr.outputs["Result"], fac.inputs[0]); L.new(smr.outputs["Result"], fac.inputs[1])
+    col = N.new("ShaderNodeMix"); col.data_type = "RGBA"
+    col.inputs[6].default_value = (0.10, 0.13, 0.19, 1); col.inputs[7].default_value = (0.70, 0.75, 0.84, 1)
+    L.new(fac.outputs[0], col.inputs[0])
+    em = N.new("ShaderNodeMix"); em.data_type = "RGBA"
+    em.inputs[6].default_value = (0.14, 0.17, 0.23, 1); em.inputs[7].default_value = (0.12, 0.145, 0.185, 1)
+    L.new(fac.outputs[0], em.inputs[0])
+    p = N.new("ShaderNodeBsdfPrincipled")
+    p.inputs["Roughness"].default_value = 0.6
+    L.new(col.outputs[2], p.inputs["Base Color"])
+    L.new(em.outputs[2], p.inputs["Emission Color"]); p.inputs["Emission Strength"].default_value = 1.0
+    L.new(p.outputs[0], o.inputs["Surface"])
 
 
 def kit_mid_ridges(k):
@@ -540,8 +579,8 @@ def build(W):
 
     W.put("Hill_Terrain")
     W.put("Hill_River")
-    W.put("Hill_FarRange", 0, 4300, -60, sz=0.5)
-    W.put("Hill_MidRidges", 0, 1500, -10)
+    W.put("Hill_FarRange", 0, 4600, -260, sz=0.68)
+    W.put("Hill_MidRidges", 0, 1500, -10, sz=0.6)
 
     # village: two rows of houses along the contour lane (uphill row on the west, downhill row on the east)
     houses = ["Hill_House_A", "Hill_House_B", "Hill_House_C", "Hill_House_D"]
@@ -554,18 +593,17 @@ def build(W):
             w, d = dims[n]
             x = LANE_X + side * (3.4 + d / 2 + rng.uniform(0.0, 0.8))
             yaw = 90 if side < 0 else -90  # fronts (local -Y) face the lane
-            zmin, zmax = footprint_min(x, y, d, w, 0)
-            z = min(lane_z(y) + 0.35, zmax) if side < 0 else min(zmin + 0.1, lane_z(y) - 0.2)
+            z = lane_z(y) + (1.1 if side < 0 else -0.5)  # uphill row on a raised stone plinth
             W.put(n, x, y, z, yaw + rng.uniform(-3, 3))
         bunting_y.append(y + 5.5)
         y += max(w, 6.0) + rng.uniform(4.0, 6.5)
     for by_ in bunting_y[::2]:
         W.put("Hill_Bunting", LANE_X, by_, lane_z(by_) + 5.6, rng.uniform(-6, 6))
     # more houses stepping up and down the terraces around the lane
-    for _ in range(46):
-        x = rng.uniform(-200, -40)
+    for _ in range(130):
+        x = rng.uniform(-220, -40)
         y2 = rng.uniform(40, 420)
-        if abs(x - LANE_X) < 22 and LANE_Y[0] - 25 < y2 < LANE_Y[1] + 35:
+        if abs(x - LANE_X) < 25 and LANE_Y[0] - 25 < y2 < LANE_Y[1] + 40:
             continue
         z0 = base_z(x, y2)
         if not (8 < z0 < 92):
@@ -638,11 +676,11 @@ def clear_lights():
             U.bpy.data.objects.remove(o)
 
 
-def light_morning(W, haze_dist=900.0, haze_max=0.8, sun_el=14.0, sun_az=70.0):
+def light_morning(W, haze_dist=900.0, haze_max=0.8, sun_el=14.0, sun_az=70.0, sun_rgb=(1.0, 0.80, 0.58), sky_light=0.3):
     clear_lights()
     W.lights = []
     U.build_materials({
-        "MAT_Grass": ("pbr", (0.055, 0.15, 0.022), 0.9, 0.0, 0.35, 0.3, {"var_scale": 0.08}),
+        "MAT_Grass": ("pbr", (0.08, 0.19, 0.03), 0.9, 0.0, 0.35, 0.3, {"var_scale": 0.08}),
         "MAT_Moss": ("pbr", (0.10, 0.15, 0.05), 0.9, 0.0, 0.3, 0.3, {"var_scale": 0.05}),
         "MAT_Wood": ("pbr", (0.15, 0.075, 0.032), 0.75, 0.0, 0.2, 0.2, None),
         "MAT_Lichen": ("pbr", (0.42, 0.33, 0.11), 0.9, 0.0, 0.25, 0.3, None),
@@ -650,13 +688,14 @@ def light_morning(W, haze_dist=900.0, haze_max=0.8, sun_el=14.0, sun_az=70.0):
         "MAT_Slate": ("pbr", (0.11, 0.115, 0.13), 0.55, 0.0, 0.25, 0.3, None),
         "MAT_Plaster": ("pbr", (0.62, 0.55, 0.43), 0.9, 0.0, 0.12, 0.15, None),
         "MAT_Ground": ("pbr", (0.30, 0.24, 0.16), 0.95, 0.0, 0.25, 0.3, None),
-        "MAT_Snow": ("pbr", (0.80, 0.84, 0.92), 0.5, 0.0, 0.05, 0.2, {"no_haze": True, "emit": 0.12, "emit_rgb": (0.55, 0.66, 0.84)}),
+        "MAT_Snow": ("pbr", (0.70, 0.75, 0.84), 0.5, 0.0, 0.05, 0.2, {"no_haze": True, "emit": 0.22, "emit_rgb": (0.55, 0.66, 0.84)}),
         "MAT_Ash": ("pbr", (0.10, 0.13, 0.19), 0.8, 0.0, 0.1, 0.2, {"no_haze": True, "emit": 0.28, "emit_rgb": (0.50, 0.60, 0.78)}),
         "MAT_Water": ("pbr", (0.05, 0.20, 0.22), 0.05, 0.0, 0.0, 0.0, {"ripple": 0.3}),
     }, haze=((0.55, 0.66, 0.84), haze_dist, haze_max, 0.75))
     W.sky(sun_el, sun_az, zenith=(0.10, 0.24, 0.58), horizon=(0.70, 0.76, 0.84), glow=(1.0, 0.78, 0.50),
-          glow_power=10.0, glow_strength=0.8, ground=(0.25, 0.27, 0.3), sun_strength=5.5, sun_rgb=U.hexrgb("#FFC27A"), curve=0.5)
-    U.split_world_light(0.3)
+          glow_power=10.0, glow_strength=0.8, ground=(0.25, 0.27, 0.3), sun_strength=5.0, sun_rgb=sun_rgb, curve=0.5)
+    snow_material()
+    U.split_world_light(sky_light)
     W.light("AREA", (0, 0, 900), 0.9e6, U.hexrgb("#3E5A86"), 1500, name="L_SkyFill")
     W.look = "Medium High Contrast"
 
@@ -669,7 +708,7 @@ def shot_valley(W):
 
 
 def shot_lane(W):
-    light_morning(W, 500.0, 0.85)
+    light_morning(W, 500.0, 0.85, 26.0, 125.0, sky_light=0.45)
     W.exposure = 0.0
     W.clear_cameras()
     y0 = 238.0
@@ -699,6 +738,11 @@ def main():
             renders.append({"shot": key, "file": "renders/" + fn, "seconds": sec, "samples": cli["samples"],
                             "res": [1280 * cli["pct"] // 100, 720 * cli["pct"] // 100]})
             print("rendered", key, sec, "s")
+    prev = os.path.join(out, "world_index.json")
+    if cli["shots"] and os.path.exists(prev):  # partial re-render: keep the other shots' records
+        import json
+        done = {r["shot"] for r in renders}
+        renders = [r for r in json.load(open(prev)).get("renders", []) if r["shot"] not in done] + renders
     idx = W.write_index(out, renders, {"build_s": build_s, "notes": "Himalayan foothill realm (Trigarta) blockout"})
     print("pieces", idx["piece_count"], "placements", idx["placement_count"], "placed tris", idx["placed_tris"])
 

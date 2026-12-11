@@ -26,7 +26,7 @@ class Shell:
         self.R0, self.H0 = v.get("R0", 0.30), v.get("H0", 0.80)
         self.a, self.c = v.get("a", 0.33), v.get("c", 0.42)
         self.canal = v.get("canal", 1.5)
-        self.hand = -1 if v.get("sinistral") else 1
+        self.hand = 1  # sinistral shells are built dextral and mirrored at the end (see conch())
 
     def k(self, th):
         return math.exp(self.b * th)
@@ -53,7 +53,8 @@ class Shell:
             t = (th + span) / span
             mod += v.get("flare", 0.0) * t * t * max(0.0, cs + 0.2)
         down = max(0.0, -sn)
-        dr = self.a * k * cs * mod - self.R0 * k * down ** 3 * v.get("canal_in", 1.0)
+        pinch = 1.0 - v.get("pinch", 0.75) * down ** 2      # narrows the section into a slim canal
+        dr = self.a * k * cs * mod * pinch - self.R0 * k * down ** 3 * v.get("canal_in", 1.0)
         # the siphonal canal grows slower than the whorl (k**p), so successive canals stack into one
         # tapering spout along the axis instead of leaving the last half-whorl as a thin fin
         kc = k ** self.v.get("canal_p", 0.0)
@@ -245,12 +246,16 @@ def conch(v):
     # scale to length, lay on its back with the aperture up and the apex toward +X
     L = v["L"]
     sc = L / H
-    M = W.rotm("Y", math.pi / 2) @ W.rotm("Z", math.pi / 2 * (1 if not v.get("sinistral") else -1))
+    M = W.rotm("Y", math.pi / 2) @ W.rotm("Z", math.pi / 2)
     M = W.rotm("X", math.radians(v.get("roll", 0.0))) @ M
     M = W.Matrix.Diagonal((sc, sc, sc, 1.0)) @ M @ W.tr(0, 0, -(ztop + zbot) / 2)
     objs = [o for o in ipk.bpy.context.scene.objects if o.type == "MESH"]
     for o in objs:
         W.xform(o, M)
+    if v.get("sinistral"):
+        for o in objs:
+            W.xform(o, W.Matrix.Diagonal((1.0, -1.0, 1.0, 1.0)))
+            o.data.flip_normals()
     lo, hi = ipk.bounds(objs)
     for o in objs:
         W.xform(o, W.tr(-(lo.x + hi.x) / 2, -(lo.y + hi.y) / 2, -lo.z))
@@ -309,7 +314,7 @@ CONCHES = {
         mouth_len=0.08),
         "Plain temple / household conch, 0.22 m, with a brass mouthpiece. Puja and court dressing."),
     "IPK_Shankha_Dakshinavarti": (conch, dict(
-        name="IPK_Shankha_Dakshinavarti", L=0.24, shell="shell_cream", sinistral=True, roll=-90, knob=0.09, knob_n=10,
+        name="IPK_Shankha_Dakshinavarti", L=0.24, shell="shell_cream", sinistral=True, roll=35, knob=0.09, knob_n=10,
         cord=0.008, fit="gold", canal_cap=True, lip="gold",
         bands=[(0.1, -T * 1.0, -0.3, 0.05, "gold")], gems=[(0.1, -T * 0.9, -0.5, 5, 0.06, "ruby")],
         gem_setting="gold"),

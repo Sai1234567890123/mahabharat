@@ -65,8 +65,44 @@ def nav_html() -> str:
             f'<main id="main" tabindex="-1">\n{panels}\n</main>')
 
 
+PACKED_TABLES = ("qa", "assets")  # sections whose {columns, rows} tables are big enough to need packing
+
+
+def pack_table(t: dict) -> dict:
+    """A copy of a {columns, rows} table with repeated string columns moved to a lookup list.
+
+    A column whose values are all strings, with fewer distinct values than half the rows, is stored as indexes
+    into dict[i] (sorted, so the build stays deterministic); other columns stay as they are (dict[i] is null).
+    The page's unpackTable() restores the original rows before anything reads them. This keeps the dashboard under
+    the 3 MB test limit without dropping a single QA check or asset row.
+    """
+    cols, rows = t.get("columns") or [], t.get("rows") or []
+    if not rows:
+        return t
+    lookup, maps = [], []
+    for i in range(len(cols)):
+        vals = [r[i] for r in rows]
+        uniq = sorted(set(vals)) if all(isinstance(v, str) for v in vals) else []
+        if uniq and len(uniq) < len(vals) / 2:
+            lookup.append(uniq)
+            maps.append({v: k for k, v in enumerate(uniq)})
+        else:
+            lookup.append(None)
+            maps.append(None)
+    packed = [[maps[i][v] if maps[i] is not None else v for i, v in enumerate(r)] for r in rows]
+    return dict(t, rows=packed, dict=lookup)
+
+
+def pack(data: dict) -> dict:
+    out = dict(data)
+    for k in PACKED_TABLES:
+        if isinstance(out.get(k), dict) and "columns" in out[k] and "rows" in out[k]:
+            out[k] = pack_table(out[k])
+    return out
+
+
 def render(data: dict, stamp: str = "") -> str:
-    payload = embed_json(data)
+    payload = embed_json(pack(data))
     fp = hashlib.sha256(payload.encode("utf-8")).hexdigest()[:12]
     git = f"<!--git--><span class=\"stamp\">{html.escape(stamp)}</span><!--/git-->" if stamp else "<!--git--><!--/git-->"
     return (TEMPLATE.replace("%%NAV%%", nav_html()).replace("%%CSS%%", CSS).replace("%%JS%%", JS).replace("%%GIT%%", git)
@@ -232,6 +268,9 @@ pre.patch{white-space:pre-wrap;word-break:break-word;max-height:420px;overflow:a
 JS = r"""
 "use strict";
 const D = JSON.parse(document.getElementById("hub-data").textContent);
+// build_hub.pack_table() stores repeated strings of big tables once; put the rows back as they were
+function unpackTable(t) { if (!t || !t.dict) return; const d = t.dict; t.rows = t.rows.map(r => r.map((v, i) => d[i] ? d[i][v] : v)); delete t.dict; }
+unpackTable(D.qa); unpackTable(D.assets);
 const $ = (s, r) => (r || document).querySelector(s);
 const fmt = n => (typeof n === "number" ? n.toLocaleString("en-US") : n);
 const esc = s => String(s == null ? "" : s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;","'":"&#39;"}[c]));

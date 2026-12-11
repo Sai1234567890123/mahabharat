@@ -41,10 +41,12 @@ PRUNE_DIRS = {".git", "node_modules", "__pycache__", ".venv", "venv"}
 LEGACY_PREFIXES = ("archive/", "preproduction/")
 
 TOP_REQUIRED = ("episode", "title", "runtime_s", "aspect", "source", "acts", "shots")
-TOP_OPTIONAL = ("location", "route_status")
+TOP_OPTIONAL = ("location", "route_status", "layout_status", "scenes", "screen_direction")
 SHOT_REQUIRED = ("id", "dur", "chars", "beat", "panel", "camera", "action", "sound", "frame",
                  "motion", "ref", "grade", "canon")
-SHOT_OPTIONAL = ("route_note", "neg", "drain")
+# layout keys added by the scene layout passes (S1E01 sc01, PR #58): scene, shot type, lens, move, dialogue, blockout
+SHOT_LAYOUT = ("scene", "shot_type", "lens_mm", "camera_move", "dialogue", "blockout")
+SHOT_OPTIONAL = ("route_note", "neg", "drain") + SHOT_LAYOUT
 STR_KEYS = ("id", "beat", "panel", "camera", "action", "sound", "frame", "ref", "grade")
 
 GRADES = ("S", "A", "B", "C")          # studio/pipeline.md "Shot grades (step 4)"
@@ -322,6 +324,16 @@ def _check_shot_schema(key, relpath, shot, n) -> list[Check]:
         c = shot["canon"]
         if not (isinstance(c, dict) and "lines" in c and "verdict" in c):
             problems.append("canon should be {lines, verdict}")
+    for k in ("scene", "shot_type", "camera_move"):
+        if k in shot and not isinstance(shot[k], str):
+            problems.append(f"{k} should be a string")
+    if "lens_mm" in shot and not (isinstance(shot["lens_mm"], (int, float)) and not isinstance(shot["lens_mm"], bool)
+                                  and shot["lens_mm"] > 0):
+        problems.append("lens_mm should be a number > 0")
+    if "dialogue" in shot and shot["dialogue"] is not None and not isinstance(shot["dialogue"], (str, list, dict)):
+        problems.append("dialogue should be null, text, a list or an object")
+    if "blockout" in shot and not isinstance(shot["blockout"], dict):
+        problems.append("blockout should be an object")
     unknown = sorted(k for k in shot if k not in SHOT_REQUIRED + SHOT_OPTIONAL + ("route",))
     if problems:
         return [Check(SUITE, cid, f"{relpath}#{sid}", "shot has required keys and types", FAIL, "; ".join(problems))]

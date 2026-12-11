@@ -304,7 +304,7 @@ tabs[0].dispatchEvent(new w.KeyboardEvent("keydown", {key: "ArrowDown", bubbles:
 out.arrow = d.querySelector('[aria-selected="true"]').dataset.tab;
 out.cards = d.querySelectorAll("#tab-teaser .shot").length;
 out.moves = d.querySelectorAll("#mv-table tbody tr[data-i]").length;
-const row = d.querySelector("#qa-rows tbody tr[data-i]");
+const row = d.querySelector("#qa-rows tbody tr.haspatch") || d.querySelector("#qa-rows tbody tr[data-i]");
 if (row) row.click();
 out.patch = !!d.querySelector("#qa-patch pre.patch");
 out.bars = d.querySelectorAll("#tab-story .tl .it").length;
@@ -333,3 +333,23 @@ def test_browser_smoke(html_text, tmp_path, degraded):
     assert out["arrow"] == "story" and out["deeplink"] == "teaser" and out["bars"] == 26
     if not degraded:
         assert out["cards"] == 22 and out["moves"] == 10 and out["patch"] is True
+
+
+def test_packed_tables_round_trip(data):
+    """pack() shrinks big tables losslessly: unpacking the embedded rows gives back exactly the collected rows."""
+    packed = build_hub.pack(data)
+    for k in build_hub.PACKED_TABLES:
+        t, p = data[k], packed[k]
+        if not t.get("rows"):
+            continue
+        assert "dict" in p and len(p["dict"]) == len(t["columns"])
+        assert any(d is not None for d in p["dict"])
+        back = [[p["dict"][i][v] if p["dict"][i] is not None else v for i, v in enumerate(r)] for r in p["rows"]]
+        assert back == t["rows"], k
+        assert "dict" not in t  # the collected data is not changed
+    assert build_hub.pack_table({"columns": ["a"], "rows": []}) == {"columns": ["a"], "rows": []}
+
+
+def test_dashboard_size_headroom(html_text):
+    # the limit is 3 MB; keep a margin so the next wave of QA checks or assets does not turn CI red again
+    assert len(html_text.encode("utf-8")) < int(2.5 * 1024 * 1024)

@@ -19,7 +19,8 @@ What it builds (proxy geometry only, metres, same scale and naming habits as wor
 
 Screen direction: cameras look along +Y by default, so -X is frame LEFT. Kanwa's hut and Shakuntala sit on +X (RIGHT),
 Dushmanta enters from -X (LEFT); in the court Shakuntala stands at -X (LEFT) and the throne is at +X (RIGHT).
-No Blender is installed where this was written: checked with `python3 -m py_compile` only.
+Layout v1 (2026-12-11) ran it in the `bpy` 5.3.1 wheel: it builds; its EEVEE `--render` needs a GPU, so layout_sc03.py
+renders the same scene with Cycles on the CPU and moves a few marks and props (see layout.md).
 """
 import json
 import math
@@ -232,9 +233,19 @@ SETS = {
                         "extras": [(-7.2, -2.6, 0.0, 1.72), (-7.2, -1.4, 0.0, 1.70), (-3.0, 1.5, -90.0, 1.2),
                                    (-2.0, 1.8, -90.0, 1.2)]},
         "kanwa_hut": {"target": (0.6, 0.0, 1.3), "az": -90,
-                      "chars": {"@dushmanta": (-0.9, 0.0, 0.0), "@shakuntala": (1.0, 0.0, 180.0),
-                                "@kanwa": (2.2, 0.6, 180.0),
-                                "@bharata_boy": (1.6, -0.6, 180.0)}, "extras": []},
+                      # layout v1: Dushmanta 0.9 m closer to her (was -0.9); Kanwa out of the hut wall (was 2.2, 0.6)
+                      "chars": {"@dushmanta": (0.0, 0.0, 0.0), "@shakuntala": (1.0, 0.0, 180.0),
+                                "@kanwa": (2.2, -0.5, 180.0),
+                                "@bharata_boy": (1.6, -0.9, 180.0)}, "extras": []},
+        # layout v1 anchors: V15 (Kanwa at the hut door, Shakuntala in the doorway), V19 (Kanwa LEFT, Shakuntala
+        # RIGHT as the card asks, the boy at the right edge, two disciples behind), V17 (the boy rides the lion)
+        "hut_door": {"target": (2.8, -0.4, 1.3), "az": -100,
+                     "chars": {"@kanwa": (2.3, -0.9, 30.0), "@shakuntala": (3.4, -0.15, -110.0)}, "extras": []},
+        "hut_yard": {"target": (0.9, -0.6, 1.3), "az": -90,
+                     "chars": {"@kanwa": (0.2, -0.6, 0.0), "@shakuntala": (1.4, -0.6, 180.0),
+                               "@bharata_boy": (2.0, -0.9, 180.0)},
+                     "extras": [(0.4, 1.0, -90.0, 1.72), (1.2, 1.2, -90.0, 1.70)]},
+        "lion_ride": {"target": (-4.0, 4.0, 1.2), "az": -90, "chars": {"@bharata_boy": (-4.0, 4.0, 0.0)}, "extras": []},
         "clearing": {"target": (-4.0, 4.0, 1.0), "az": -90,
                      "chars": {"@bharata_boy": (-4.0, 4.0, 0.0), "@kanwa": (-1.6, 3.4, 180.0)},
                      "extras": [(-6.0, 6.0, -60.0, 1.70), (-2.4, 6.2, -120.0, 1.70)]},
@@ -242,9 +253,9 @@ SETS = {
     "court_hall": {"origin": (1200.0, 0.0, 0.0), "anchors": {
         "aisle": {"target": (-3.0, 0.0, 1.5), "az": -60,
                   "chars": {"@shakuntala": (-3.0, 0.0, 0.0), "@bharata_boy": (-2.6, -0.5, 0.0),
-                            "@dushmanta": (7.5, 0.0, 180.0)}, "extras": []},
-        "throne": {"target": (7.5, 0.0, 2.2), "az": -120,
-                   "chars": {"@dushmanta": (7.5, 0.0, 180.0), "@bharata_boy": (6.6, 0.0, 180.0)}, "extras": []},
+                            "@dushmanta": (8.0, 0.0, 180.0)}, "extras": []},  # layout v1: seated on the throne
+        "throne": {"target": (8.0, 0.0, 1.6), "az": -120,
+                   "chars": {"@dushmanta": (8.0, 0.0, 180.0), "@bharata_boy": (6.4, 0.0, 180.0)}, "extras": []},
         "doors": {"target": (-6.0, 0.0, 1.4), "az": -90,
                   "chars": {"@shakuntala": (-6.6, 0.0, 0.0), "@bharata_boy": (-6.0, -0.2, 180.0),
                             "@dushmanta": (-5.2, 0.0, 180.0)}, "extras": []},
@@ -259,7 +270,18 @@ SETS = {
 }
 
 # Seated figures (sc01 scribes, Viswamitra in tapas) are shortened so the head sits at about 0.9-1.0 m.
-SEATED = {("vyasa_hermitage", "@vyasa"), ("vyasa_hermitage", "@ganesha"), ("river_bank", "@viswamitra")}
+SEATED = {("vyasa_hermitage", "@vyasa"), ("vyasa_hermitage", "@ganesha"), ("river_bank", "@viswamitra"),
+          ("court_hall", "@dushmanta")}
+# Layout v1: seat height (m) under a seated figure, per (set, anchor, tag). Viswamitra sits on the tapas rock;
+# Dushmanta sits on the throne (dais 0.6 m) in the court shots that put him on it. Others stand on the ground.
+SEAT_Z = {("river_bank", "tapas_rock", "@viswamitra"): 0.6, ("court_hall", "aisle", "@dushmanta"): 0.6,
+          ("court_hall", "throne", "@dushmanta"): 0.6, ("hermitage", "lion_ride", "@bharata_boy"): 0.75}
+# Layout v1: in the doors anchor Dushmanta has come down from the throne and stands.
+STANDING = {("court_hall", "doors", "@dushmanta")}
+
+
+def seated(bset, at, tag):
+    return (bset, tag) in SEATED and (bset, at, tag) not in STANDING
 
 # Story props and animals that must appear only in some shots (object-name prefix -> shot panels).
 SHOW_ONLY = {
@@ -268,7 +290,7 @@ SHOW_ONLY = {
     "Lioness_InShadow": {"ring_of_birds"},
     "Baby_Bundle": {"left_on_the_bank", "ring_of_birds", "kanwa_finds_her"},
     "Tapas_HeatRing": {"blazing_tapas", "the_wind_takes_the_veil", "the_sage_opens_his_eyes"},
-    "Lion_Ridden": {"subduer_of_all", "named_sarvadamana"},
+    "Lion_Ridden": {"subduer_of_all"},  # layout v1: in V18 the boy stands where the lion was
     "Tiger_Tethered": {"subduer_of_all", "named_sarvadamana"},
     "Buffalo_Tethered": {"subduer_of_all"},
     "YoungElephant_Tethered": {"subduer_of_all"},
@@ -315,7 +337,9 @@ def build_river_bank(col, o):
     box("Himavat_Ridge_L", col, (o[0] - 40, o[1] + 60, 20), (30, 20, 40), mat("mountain", "6A6E7A"))
     box("Himavat_Ridge_R", col, (o[0] + 40, o[1] + 60, 24), (30, 20, 48), mat("mountain", "6A6E7A"))
     box("Tapas_Rock", col, (o[0], o[1] + 2.0, 0.3), (2.0, 1.6, 0.6), mat("stone", "8C8272"))
-    ball("Tapas_HeatRing", col, (o[0], o[1] + 2.0, 1.2), 1.1, mat("tapas_fire", "FFB02E", emit=3.0), sub=2)
+    # layout v1: a ring of heat round the sage (was a solid 1.1 m ball that hid him in V02 and filled V04's frame)
+    bpy.ops.mesh.primitive_torus_add(major_radius=1.25, minor_radius=0.05, location=(o[0], o[1] + 2.0, 0.75))
+    _finish(bpy.context.active_object, "Tapas_HeatRing", col, mat("tapas_fire", "FFB02E", emit=3.0))
     box("Baby_Bundle", col, (o[0], o[1], 0.08), (0.45, 0.25, 0.16), mat("white_cloth", "F2F0EA"))
     for i in range(7):
         a = math.radians(i * 360 / 7)
@@ -335,8 +359,8 @@ def build_hermitage(col, o):
     hut("Kanwa_Hut", col, (o[0] + 3.4, o[1] + 1.6, 0))
     hut("Hut_West", col, (o[0] - 9.0, o[1] + 4.0, 0), 15)
     hut("Hut_FireChamber", col, (o[0] - 3.0, o[1] + 7.0, 0), -10)
-    fire_altar("Kanwa_HomaAltar", col, (o[0] + 1.6, o[1] - 1.2, 0))
-    fire_altar("Asylum_HomaAltar", col, (o[0] - 3.4, o[1] + 1.2, 0))
+    fire_altar("Kanwa_HomaAltar", col, (o[0] + 3.2, o[1] - 2.4, 0))  # layout v1: was (1.6, -1.2), on the boy's mark
+    fire_altar("Asylum_HomaAltar", col, (o[0] - 8.0, o[1] + 0.5, 0))  # layout v1: was (-3.4, 1.2), in V17's sightline
     box("Grass_Seat", col, (o[0] - 0.9, o[1] + 0.3, 0.03), (0.8, 0.6, 0.06), mat("kusa_mat", "C8B074"))
     box("Low_Stool", col, (o[0] + 1.0, o[1] + 0.3, 0.2), (0.5, 0.4, 0.4), mat("timber", "6E4B2E"))
     for i, (x, y) in enumerate(((-12, -6), (-16, -2), (-12, 10), (8, 8), (12, -4), (-20, 6), (6, -9), (16, 6))):
@@ -551,8 +575,9 @@ def add_shot_camera(col, shot, frame_start, frame_end):
     focus = chars[0] if chars and chars[0] in anchor["chars"] else None
     if focus and st in ("hero_closeup", "medium", "over_shoulder", "insert"):
         x, y, facing = anchor["chars"][focus]
-        h = CHAR_LOOK.get(focus, (1.75, ""))[0] * (0.55 if (bset, focus) in SEATED else 1.0)
-        target = o + Vector((x, y, h * (0.93 if st == "hero_closeup" else 0.75)))
+        h = CHAR_LOOK.get(focus, (1.75, ""))[0] * (0.55 if seated(bset, shot["blockout"]["at"], focus) else 1.0)
+        z0 = SEAT_Z.get((bset, shot["blockout"]["at"], focus), 0.0)
+        target = o + Vector((x, y, z0 + h * (0.93 if st == "hero_closeup" else 0.75)))
         az = -60 if math.cos(math.radians(facing)) > 0.3 else (-120 if math.cos(math.radians(facing)) < -0.3 else -90)
     elif len([c for c in chars if c in anchor["chars"]]) >= 2 and st in ("two_shot",):
         pts = [Vector(anchor["chars"][c][:2]) for c in chars if c in anchor["chars"]][:2]
@@ -637,9 +662,10 @@ def main():
         x, y, facing = SETS[bset]["anchors"][at]["chars"][tag]
         o = SETS[bset]["origin"]
         h, colr = CHAR_LOOK.get(tag, (1.75, "9A9A9A"))
-        if (bset, tag) in SEATED:
+        if seated(bset, at, tag):
             h *= 0.55
-        body = person(f"PROXY_{bset}_{at}_{tag.lstrip('@')}", c_cast, (o[0] + x, o[1] + y, 0.0), h, facing, colr)
+        body = person(f"PROXY_{bset}_{at}_{tag.lstrip('@')}", c_cast, (o[0] + x, o[1] + y, SEAT_Z.get((bset, at, tag), 0.0)), h,
+                      facing, colr)
         set_visibility(body, ranges, total)
     for (bset, at), ranges in extras_vis.items():
         o = SETS[bset]["origin"]

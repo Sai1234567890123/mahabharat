@@ -4,6 +4,7 @@
 |---|---|
 | [`../README.md`](../README.md) | See what the project is and where each folder is. |
 | [`OVERVIEW.md`](OVERVIEW.md) | Understand the whole project in one read: the idea, the rules, the pipeline, every folder, the state on 11 Dec 2026 and what is waiting. |
+| [`CODE_GUIDE.md`](CODE_GUIDE.md) | Work on the code: the tech stack, how to run each tool, the `shots.json` and canon-id data model, and how each flow moves through the scripts. |
 | [`PROJECT_MAP.md`](PROJECT_MAP.md) | Find where everything lives beyond the repo: sai's PC, OneDrive, the cloud bucket and the Unreal projects. |
 | [`WORKFLOW.md`](WORKFLOW.md) | Follow the repeatable loop from story to released Short: stages, who, which tool, which machine, and the gates. |
 | [`NEXT_TASKS.md`](NEXT_TASKS.md) | See the prioritised next tasks and the decisions waiting on sai. |

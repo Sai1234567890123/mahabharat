@@ -65,8 +65,11 @@ again: each step skips what is already there, and it never deletes anything.
    ```
 
    It installs Git, Python 3.13, Node.js, the GitHub CLI, Blender and the Epic Games Launcher with `winget`, clones the repo to
-   `C:\dev\mahabharat`, makes a Python 3.13 environment (`.venv`) with the studio packages, installs Krita, FFmpeg, Java 21
-   and Rhubarb, and renders one EEVEE test frame. Git may open a browser once to sign you in to GitHub with your own account.
+   `C:\dev\mahabharat`, makes a Python 3.13 environment (`.venv`) with the studio packages (bpy 5.3.0, numpy, Pillow,
+   scipy, soundfile, OpenTimelineIO), installs Krita, FFmpeg, Java 21 and Rhubarb (`studio\setup\install_pc.ps1`) and
+   Playwright with Chromium (only for recording animatics), and renders an EEVEE test picture three times. Git may open a
+   browser once to sign you in to GitHub with your own account. Each part starts with a line beginning `==`, so you can
+   see where it is.
 3. When it ends, it prints a report under **"== What is installed"**. To print only that report again later:
 
    ```powershell
@@ -81,13 +84,18 @@ again: each step skips what is already there, and it never deletes anything.
 | first line (from `nvidia-smi`) | `NVIDIA GeForce RTX 5090, <driver version>, 32607 MiB` (or close) | `nvidia-smi MISSING`: install the NVIDIA Studio or Game Ready driver from the NVIDIA App, restart, run `-CheckOnly` again |
 | `Windows long paths` | `on` | `OFF`: see "Long paths" below |
 | `git`, `py`, `node`, `npm`, `gh`, `ffmpeg`, `wsl` | `ok` | `MISSING`: open a **new** PowerShell window (the new PATH only shows there) and run `-CheckOnly` again; if still missing, run the install again |
-| `blender` | `5.3.x (path)` and no warning | a yellow `WARNING: ... use 5.3`: see part 2 |
-| `Unreal` | `UE_5.8` | not needed for these jobs |
+| `blender` | `BLENDER_VERSION 5.3.x` and its path, and no warning under it | a yellow `WARNING: the repo's .blend files are saved in Blender 5.3; use 5.3.`: see part 2 |
+| `Unreal` | `UE_5.8` | `not found (...)`: not needed for these jobs |
 | `rhubarb` | `ok` | not needed for these jobs |
-| `bpy`, `numpy`, `PIL`, `scipy`, `soundfile`, `opentimelineio` | `ok` with a version | `MISSING` or `repo venv not found`: see the table below |
+| `bpy`, `numpy`, `PIL`, `scipy`, `soundfile`, `opentimelineio` | `ok` with a version | `MISSING (...)` or `repo venv not found at ...`: see the table below |
 
-The EEVEE test frame prints lines like `EEVEE frame 1: 0.9 s` (the numbers are yours to report; there is no target yet)
-and writes `C:\dev\mahabharat\eevee_test.png`. Open the picture: it should show Blender's default grey cube.
+The EEVEE test (960x540, 8 samples) prints three lines like `EEVEE frame 1: 0.9 s` (the numbers are yours to report;
+there is no target yet) and writes `C:\dev\mahabharat\eevee_test.png`. Open the picture: it should show Blender's default
+grey cube. If no `EEVEE frame` lines appear, Blender was not found: run `-CheckOnly` and look at the `blender` line.
+
+At the very end it prints **"Next, by hand"**: five things the script does not do (long paths, Unreal in the Epic Games
+Launcher, the MahabharataWorld project, ticking OptiX in Blender, your own git branch). Only long paths and OptiX matter
+for the jobs in this runbook.
 
 `studio/setup/check_stack.sh` is the same check for Linux (the cloud machines, or WSL). On Windows, `-CheckOnly` is the check.
 
@@ -162,12 +170,16 @@ TRELLIS.2 turns a picture into a 3D model. It runs inside WSL (Ubuntu) on your G
 
    The first run downloads the models (many GB) and can take a while. It is finished when it prints `ALL_DONE`.
 3. **Good:** a new `.glb` file in `~/trellis_out/` whose name starts with `karna_bow_`. Copy it to Windows to look at it:
-   `cp ~/trellis_out/*.glb /mnt/c/dev/` and drag it into Blender (File > Import > glTF 2.0).
+   `mkdir -p /mnt/c/dev && cp ~/trellis_out/*.glb /mnt/c/dev/` and drag it into Blender (File > Import > glTF 2.0).
+   **If not:** if it stops with `TRELLIS.2 not found`, the install (step 1) did not finish; with `no PNGs in ~/trellis_in/`,
+   repeat the `cp` line. For anything else send the last 30 lines of the log (`tail -n 30 ~/trellis_out/batch_local.log`).
 4. **Send back:** `~/trellis_out/batch_local.log`, the minutes it took (the `START` and `END` lines in the log) and the
    `.glb` (through a shared folder or sai; it is too big for chat).
 
-Never run `run_batch.sh`, `run_chariot.sh`, `run_web.sh` or `run_karna_v3.sh` on your PC: those are for the cloud machine
-and their first line **shuts the computer down**. The full resolution test is part G of the TRELLIS guide, when sai asks.
+Never run `run_batch.sh`, `run_chariot.sh`, `run_web.sh` or `run_karna_v3.sh` on your PC: they were written for the cloud
+machine, and `run_chariot.sh` and `run_web.sh` start by scheduling a **shutdown of the computer**. On your PC use only
+`run_local.sh` (this part) and the scripts the TRELLIS guide names. The full resolution test is part G of the TRELLIS
+guide, when sai asks.
 
 ---
 
@@ -194,6 +206,9 @@ CPU); it is skipped once the models exist.
 5.4 s a frame" (made-up numbers). The frames are in
 `%USERPROFILE%\MahabharatRenders\ep01_teaser\jobs\A06_eevee\frames\` (`0000.png` to `0023.png`); open a few.
 Close games, ComfyUI and other GPU programs during the benchmark: they spoil the numbers.
+
+**If not:** if `run` prints `BLOCKED:` or `blocked:` with a reason, find the reason in part 10. If the job ends `failed`,
+`status` and `report.md` name its log: send the last 30 lines of that log.
 
 ### Cloud CPU baseline (so your number has something to beat)
 
@@ -276,9 +291,12 @@ review.
    ```
 
 4. **LTX as well.** Rebuild the queue with both models (`py -3.13 $rq build --ai-models wan2.2,ltx`) and fill
-   `ai > models > ltx > command` the same way.
-5. Try one shot first: `py -3.13 $rq run --only A02_ai_wan22`. The video lands in
-   `%USERPROFILE%\MahabharatRenders\ep01_teaser\jobs\A02_ai_wan22\`.
+   `ai > models > ltx > command` the same way. The LTX jobs end in `_ai_ltx` (for example `A02_ai_ltx`). Run them with
+   the `py -3.13 $rq run ...` commands: `run_overnight.ps1` builds its own queue with Wan 2.2 only.
+5. Try one shot first: `py -3.13 $rq run --only A02_ai_wan22`. **Good:** the job ends `done` and a video is in
+   `%USERPROFILE%\MahabharatRenders\ep01_teaser\jobs\A02_ai_wan22\` next to `prompt.txt`. **If not:** a job whose
+   command wrote nothing into that folder counts as failed (`the command ended without writing anything into ...`); the
+   ComfyUI messages are in part 10. Send the job's log (`report.md` names it).
 
 ---
 
@@ -313,16 +331,21 @@ py -3.13 $rq init-settings
 notepad "$env:USERPROFILE\.mahabharat\render_queue_settings.json"
 ```
 
+`init-settings` prints `wrote ...render_queue_settings.json` the first time. If the file is already there it prints
+`... exists already; edit it (nothing was changed)`: that is fine, it never overwrites your file.
+
 Empty values (`""`) mean "find it automatically". The ones you may want to change:
 
 | Setting | Default | Change it when |
 |---|---|---|
-| `blender` | found automatically (prefers a 5.3 folder) | you have more than one Blender: put the full path of 5.3's `blender.exe` |
+| `blender` | found automatically: `BLENDER_EXE`, then `blender` on PATH, then a 5.3 folder under `C:\Program Files\Blender Foundation` | you have more than one Blender: put the full path of 5.3's `blender.exe` |
 | `out_root` | `%USERPROFILE%\MahabharatRenders\ep01_teaser` | you want renders on another drive, e.g. `D:\MahabharatRenders\ep01_teaser` (never inside OneDrive) |
 | `width`, `height` | 1920, 1080 | sai asks for another size (use a new `out_root` then, so old and new frames don't mix) |
 | `eevee_samples` | 64 | sai asks |
 | `min_free_disk_gb` | 40 | no new job starts below this much free space |
 | `gpu > pause_above_c` / `resume_below_c` / `kill_above_c` | 83 / 75 / 92 °C | see part 9 |
+| `gpu > min_free_vram_mb` / `vram_wait_min` | 6000 MB / 20 min | see part 9 |
+| `max_attempts` | 2 | sai asks for more tries per job |
 | `ai > models > ...` | not set | part 6 |
 | `captures_dir` | `<out_root>\_captures` | sai's captured moves are somewhere else (step 6) |
 | `capture_accept` | `["pass", "warn"]` | sai asks you to also try takes whose report says `fail` |
@@ -340,21 +363,32 @@ py -3.13 $rq run --dry-run
 This starts nothing and writes nothing. It prints, in order, every job that would run with its exact commands, and every
 blocked job with its reason. Check that the Blender path is your 5.3 and the output folder is where you want it.
 
+**Good:** the top lines show `blender:` with your 5.3 path and `output folder:` where you want it, and it ends with
+`... job(s) would run.` (today about three: the battle models, the A06 benchmark and the full A06 render).
+**If not:** `blender: NOT FOUND`: set `blender` in your settings (step 2) or `BLENDER_EXE` (part 2). The dry run does
+not check the Blender version (the real run does, before the first Blender job). Any `BLOCKED:` reason: see part 10.
+
 ### 4. Run it overnight: one command
 
 ```powershell
 powershell -NoProfile -ExecutionPolicy Bypass -File studio\tools\moves_automation\run_overnight.ps1
 ```
 
-It does the whole night in five steps and logs each one to
-`%USERPROFILE%\MahabharatRenders\ep01_teaser\overnight\<date_time>\` (`1_build.log` ... `5_report.log`, and
-`overnight.log` with the times):
+It first checks that no other queue is running, then does the night in five logged steps. The logs go to
+`%USERPROFILE%\MahabharatRenders\ep01_teaser\overnight\<date_time>\` (`1_build.log`, `2_dry_run.log`, `3_run.log`,
+`4_verify.log`, `5_report.log`, and `overnight.log` with the times):
 
-1. **Checks that no other queue is running.** If one is, it says `Not starting: another render run is going` and stops.
-2. **Builds the queue** into the output folder (`render_queue_overnight.json`), so your git checkout stays unchanged.
-3. **Dry run**: prints what would run, what waits on filmed moves and what is blocked.
-4. **Runs until 07:00.** Same rules as below.
-5. **Checks the renders** (`verify.md`, see step 5) and writes `report.md`.
+0. **Checks that no other queue is running.** If one is, it says `Not starting: another render run is going` and stops.
+1. **Builds the queue** into the output folder (`render_queue_overnight.json`), so your git checkout stays unchanged.
+2. **Dry run**: prints what would run, what waits on filmed moves and what is blocked.
+3. **Runs until 07:00.** Same rules as below.
+4. **Checks the renders** and writes `verify.md` (see step 5).
+5. **Writes `report.md`**, with those checks in it.
+
+**Good:** the last lines say `overnight run finished.` and `send sai: ...report.md, ...verify.md and the folder ...`.
+**If not:** the last line says what ended it (for example `run ended with exit code 1`, or `some renders FAILED the checks
+(verify.md)`); send `report.md`, `verify.md` and the `overnight\<date_time>` folder (part 8). If you stop it with Ctrl+C,
+steps 4 and 5 don't run: run `verify` and `report` by hand (step 5).
 
 It finds Blender by itself (your `BLENDER_EXE`, then `blender` on PATH, then a `Blender 5.3` folder under
 `C:\Program Files\Blender Foundation`) and Python (the repo's `.venv`, then `py -3`, then `python`). Useful options:
@@ -368,6 +402,10 @@ It finds Blender by itself (your `BLENDER_EXE`, then `blender` on PATH, then a `
 | `-Blender "D:\Blender 5.3\blender.exe"` | use this Blender |
 | `-DryRunOnly` | stop after the dry run (nothing starts) |
 | `-OutRoot D:\MahabharatRenders\ep01_teaser` | another output folder (or set `out_root` in your settings) |
+| `-CapturesDir D:\captures` | where sai's captured moves are (step 6) |
+| `-Settings D:\my_settings.json` | another settings file than yours in `%USERPROFILE%\.mahabharat` |
+| `-Python C:\path\to\python.exe` | use this Python (3.10 or newer) |
+| `-NoBuild` | reuse last night's `render_queue_overnight.json` instead of building it again |
 
 If Windows says "running scripts is disabled on this system", use exactly the `powershell -NoProfile -ExecutionPolicy
 Bypass -File ...` line above: it allows this one script for this one run and changes no setting.
@@ -405,6 +443,15 @@ py -3.13 $rq verify
 py -3.13 $rq report
 ```
 
+If the night ran through `run_overnight.ps1` with any option such as `-Aspect both`, `-Engine cycles` or `-Only`, point
+these at the queue it built (it is in the output folder), so the jobs listed are the ones that ran. Put `--queue` before
+the command word:
+
+```powershell
+$q = "$env:USERPROFILE\MahabharatRenders\ep01_teaser\render_queue_overnight.json"
+py -3.13 $rq --queue $q status
+```
+
 `status` prints one line per job (done, failed, waiting_on_capture, blocked, pending). `verify` checks every finished job
 and writes `verify.md` (run_overnight.ps1 does this for you):
 
@@ -412,16 +459,18 @@ and writes `verify.md` (run_overnight.ps1 does this for you):
   is the first 24), none empty or cut off;
 - **the right size and shape**: 1920x1080 (16:9) for finals, 1080x1920 (9:16) for the vertical versions;
 - **no broken pictures**: no frame fully black, fully white or one flat colour, and a frame that is mostly pink (Blender's
-  "texture missing" colour) is flagged. This needs Pillow: `py -3.13 -m pip install pillow`. Without it this check is
-  skipped and `verify.md` says so;
-- **videos** (the A06 web preview, the AI takes): the right length and shape, if `ffprobe` (part of ffmpeg) is installed.
+  "texture missing" colour) is flagged. This needs Pillow. The repo's `.venv` has it (the `PIL ok` line in part 1), and
+  run_overnight.ps1 uses that Python; for the `py -3.13` commands above, install it once with
+  `py -3.13 -m pip install pillow`. Without it this check is skipped and `verify.md` says so;
+- **videos** (the A06 web preview, the AI takes): the right length and shape, if `ffprobe` (part of ffmpeg) is installed;
+  without it the length is not checked and `verify.md` says so.
 
 Each job gets **OK**, **WARN** (have a look), **FAIL** (send `verify.md` to sai), **PARTIAL** (not finished yet) or
 **SKIP** (nothing to check yet). `verify` changes and deletes nothing. `report` writes
 `%USERPROFILE%\MahabharatRenders\ep01_teaser\report.md` with the checks in it.
 
-Other useful options: `--only A06_eevee` (one job), `--max-jobs 1`, `--retry-failed` (give failed jobs fresh tries after
-you fixed something).
+Other useful options for `run`: `--only A06_eevee` (one job; shot ids such as `A06` work too), `--max-jobs 1`,
+`--retry-failed` (give failed jobs fresh tries after you fixed something). `verify --only A06` checks one shot.
 
 ### 6. When sai's filmed moves arrive
 
@@ -452,6 +501,12 @@ py -3.13 $rq build                    # back to 16:9 only (what is in the repo)
 
 or `run_overnight.ps1 -Aspect both`. The vertical jobs render into their own folders (`jobs\A06_eevee_916\...`), so
 nothing mixes with the 16:9 frames. Change the vertical size with `vertical > width/height` in your settings.
+
+`build` (here and in part 6) rewrites `studio\tools\moves_automation\render_queue.json` in your checkout. If a later
+`git pull` says your local changes to that file would be overwritten, run
+`git checkout -- studio/tools/moves_automation/render_queue.json` and pull again: it only resets the job list. Your
+renders, `state.json` and your settings live outside the repo and are not touched. (`run_overnight.ps1` never changes
+this file: it builds its queue in the output folder.)
 
 ### What has not been tried yet (so you know where surprises may come from)
 
@@ -515,6 +570,7 @@ Never send passwords, tokens or keys (for example your Hugging Face token). None
 | What you see | What it means | What to do |
 |---|---|---|
 | `queue not found` | you are not in `C:\dev\mahabharat`, or the file was moved | `cd C:\dev\mahabharat`, then run again; or `py -3.13 $rq build` |
+| `git pull` says local changes to `render_queue.json` would be overwritten | you ran `build` by hand (part 7, step 7) | `git checkout -- studio/tools/moves_automation/render_queue.json`, then `git pull` |
 | `Blender not found` | no `blender` on PATH and none under `C:\Program Files\Blender Foundation` | set `blender` in your settings (part 7, step 2) |
 | `blocked: Blender is 5.x, season 1 is locked to 5.3` | the queue found the wrong Blender | install 5.3 and set `blender` to its path (part 2) |
 | `waiting_on_capture: waiting on the filmed move07 ...` | expected: sai hasn't filmed or sent that move yet | nothing; it starts by itself once the move is in the captures folder (part 7, step 6) |

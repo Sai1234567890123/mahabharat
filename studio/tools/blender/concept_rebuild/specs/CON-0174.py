@@ -1,118 +1,85 @@
-"""CON-0174 Look: a virtual-set look-dev "editor viewport" capture: bare sculpted grid-textured terrain by a pale sea,
-a tiered cobalt-slate Hastinapur watchtower prop (the pagoda-like tower of the text), a directional sun disc and soft
-horizon scatter, framed by dark generic editor panels (no real UI / logos)."""
-import math
+"""CON-0174 Hastinapura virtual-set blockout (LOOK): wide editor-style establishing view of freshly sculpted grid-textured
+terrain with a tiered cobalt-slate stone-and-timber Hastinapura watchtower on a rise, a directional sun disc low in a
+cool blue sky dome with pale-cyan horizon scatter (real-time virtual-production look-dev)."""
 import pathlib
-import random
 import sys
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
-TITLE = "Virtual Set Blockout: Grid Terrain and Tiered Tower"
-TARGET_CELL = (1, 6)
+TITLE = "Hastinapura Virtual-Set Blockout"
+TARGET_CELL = None
 CHECKLIST = [
-    dict(item="Sculpted landscape with a seafoam/slate grid texture", src="description / palette", tags=["terrain"], min=0.2),
-    dict(item="Tiered tower / pagoda prop in cobalt-slate stone and timber", src="description", tags=["tower"], min=0.05),
-    dict(item="Directional sky-sun disc with soft horizon scatter over pale water", src="description / lighting", tags=["sun", "sea"], min=0.0005),
-    dict(item="Dark editor-viewport framing panels", src="description / palette", tags=["ui"], min=0.08),
-    dict(item="Wide free-fly viewport framing", src="camera", cam=dict(lens_max=35)),
-    dict(item="Cool-blue sky dome bounce, pale-cyan horizon mist, warm pinpoint solar highlight", src="lighting / palette", visual=True),
+    dict(item="Sculpted terrain with seafoam/slate grid blockout texture", src="description / palette", tags=["terrain"], min=0.3),
+    dict(item="Tiered stone-and-timber tower prop on the terrain", src="description", tags=["tower"], min=0.03),
+    dict(item="Directional sun disc in the sky", src="lighting_plan", tags=["sun_disc"], min=0.0005),
+    dict(item="Cool blue sky dome with pale-cyan horizon mist", src="lighting_plan / palette", tags=["sky"], min=0.15),
+    dict(item="Wide elevated free-fly viewport framing", src="camera_plan", cam=dict(z_min=6, lens_max=35)),
+    dict(item="Soft Lumen-like sun with cool sky bounce; warm pinpoint solar highlight", src="lighting_plan", visual=True),
+    dict(item="Seafoam/slate-grey grid, cobalt-slate tower stone and timber, pale-cyan mist", src="palette", visual=True),
 ]
-VISUAL = {5: "pass: cool sky dome and pale-cyan horizon haze, warm sun disc with glow, seafoam/slate checker grid terrain, dark generic editor panels (no real UI or logos)"}
+VISUAL = {5: "partial: low directional sun disc with soft pale-cyan horizon scatter and cool sky bounce; the sun gives little modelling on the terrain and the sky card edge shows as a faint seam at right",
+          6: "pass: slate-teal grid blockout over sculpted rolling terrain, cobalt-slate tiered tower with warm timber galleries, pale-cyan mist (tower is a generic tiered watchtower, not a pagoda copy)"}
+CAM = (-38.0, -52.0, 16.0)
 
 
-def grid_mat(name, c1, c2, scale):
+def grid_mat(k, name, c1, c2, line, scale=40.0):
+    """editor 'world grid' material: two-tone checker with thin darker grid lines"""
     import bpy
     m = bpy.data.materials.new(name)
+    m.use_nodes = True
     nt = m.node_tree
-    b = nt.nodes.get("Principled BSDF")
+    bsdf = nt.nodes["Principled BSDF"]
     tc = nt.nodes.new("ShaderNodeTexCoord")
-    ch = nt.nodes.new("ShaderNodeTexChecker")
-    ch.inputs["Scale"].default_value = scale
-    ch.inputs["Color1"].default_value = (*c1, 1)
-    ch.inputs["Color2"].default_value = (*c2, 1)
-    br = nt.nodes.new("ShaderNodeTexBrick")       # thin grid lines over the checker
-    br.inputs["Scale"].default_value = scale * 2
-    br.inputs["Mortar Size"].default_value = 0.01
+    br = nt.nodes.new("ShaderNodeTexBrick")
     br.offset = 0.0
-    br.inputs["Color1"].default_value = (1, 1, 1, 1)
-    br.inputs["Color2"].default_value = (1, 1, 1, 1)
-    br.inputs["Mortar"].default_value = (0.5, 0.5, 0.5, 1)
-    mix = nt.nodes.new("ShaderNodeMix")
-    mix.data_type = "RGBA"; mix.blend_type = "MULTIPLY"
-    mix.inputs["Factor"].default_value = 1.0
-    nt.links.new(tc.outputs["Object"], ch.inputs["Vector"])
+    br.inputs["Scale"].default_value = scale
+    br.inputs["Mortar Size"].default_value = 0.015
+    br.inputs["Brick Width"].default_value = 0.5
+    br.inputs["Row Height"].default_value = 0.5
+    br.inputs["Color1"].default_value = (*c1, 1)
+    br.inputs["Color2"].default_value = (*c2, 1)
+    br.inputs["Mortar"].default_value = (*line, 1)
     nt.links.new(tc.outputs["Object"], br.inputs["Vector"])
-    nt.links.new(ch.outputs["Color"], mix.inputs[6])
-    nt.links.new(br.outputs["Color"], mix.inputs[7])
-    nt.links.new(mix.outputs[2], b.inputs["Base Color"])
-    b.inputs["Roughness"].default_value = 0.8
+    nt.links.new(br.outputs["Color"], bsdf.inputs["Base Color"])
+    bsdf.inputs["Roughness"].default_value = 0.85
     return m
 
 
 def build(k):
     import bpy
-    rnd = random.Random(6)
-    k.render_setup(samples=20, style="3d", exposure=0.0)
-    k.world_sky(zenith=(0.25, 0.45, 0.75), horizon=(0.75, 0.88, 0.95), ground=(0.4, 0.45, 0.5), strength=1.0,
-                sun_dir=(-0.53, 0.84, 0.08), sun_color=(1.0, 0.85, 0.6), sun_glow=4, glow_size=0.03)
-    k.sun(200, 22, color=(1.0, 0.92, 0.8), strength=4.0)
-    # sea
-    sea = k.mat("sea", (0.35, 0.6, 0.65), 0.1)
-    k.tag(k.plane("sea", 3000, 3000, (0, 0, -0.5), sea), "sea")
-    # terrain: subdivided grid plane with a sculpted rise + a ridge, grid material
-    bpy.ops.mesh.primitive_grid_add(x_subdivisions=120, y_subdivisions=120, size=160, location=(0, 40, 0))
-    t = bpy.context.active_object
-    t.name = "terrain"
-    for v in t.data.vertices:
-        x, y = v.co.x, v.co.y
-        h = 10 * math.exp(-((x + 30) ** 2 + (y - 10) ** 2) / 900) + 7 * math.exp(-((x - 40) ** 2 + (y - 40) ** 2) / 500)
-        h -= max(0.0, (y - 40) / 8) ** 1.5           # slopes down into the sea at the back
-        v.co.z = h
-    t.data.materials.append(grid_mat("worldgrid", (0.42, 0.55, 0.52), (0.3, 0.38, 0.4), 0.25))
+    k.render_setup(samples=20, style="3d", exposure=0.2)
+    k.world_sky(zenith=(0.22, 0.38, 0.62), horizon=(0.72, 0.86, 0.9), ground=(0.3, 0.35, 0.38), strength=1.1,
+                sun_dir=(0.55, 0.8, 0.22), sun_color=(1.0, 0.85, 0.6), sun_glow=4.0, glow_size=0.02)
+    k.sun(azimuth=145, elevation=13, color=(1.0, 0.88, 0.7), strength=5.0, angle=1.0)
+    # sculpted terrain: subdivided plane, displaced into rolling hills with one rise for the tower
+    g = grid_mat(k, "world_grid", (0.4, 0.46, 0.4), (0.32, 0.37, 0.34), (0.14, 0.16, 0.16), scale=0.12)
+    t = k.plane("terrain", 400, 400, (0, 60, 0), g)
+    k.displace(t, 18.0, 70.0, 4)
+    sd = t.modifiers.new("dense", "SUBSURF"); sd.subdivision_type = "SIMPLE"; sd.levels = sd.render_levels = 7
+    t.modifiers.move(len(t.modifiers) - 1, 0)        # subdivide BEFORE the displace so the hills actually form
     k.tag(t, "terrain")
-    # the tiered tower prop: stone plinth, five shrinking timber/stone storeys each with a flared roof skirt
-    slate = k.mat_noise("slate", (0.05, 0.08, 0.15), (0.14, 0.2, 0.32), scale=2, rough=0.7, bump=0.4)
-    timber = k.mat("timber", (0.18, 0.1, 0.05), 0.6)
-    tx, ty = -6, 26
-    import bmesh
-    z0 = 10 * math.exp(-((tx + 30) ** 2 + (ty - 40 - 10) ** 2) / 900)
-    P = [k.box("plinth", (14, 14, 2.5), (tx, ty, z0 + 1.0), slate)]
-    z = z0 + 2.25
-    w = 9.5
+    hill = k.sphere("tower_rise", 30, (0, 20, -16), g, seg=32, scale=(1, 1, 0.75))
+    k.tag(hill, "terrain")
+    # tiered Hastinapura watchtower: stone base, timber galleries, flared slate roofs, finial
+    stone = k.mat_noise("cobalt_slate", (0.1, 0.13, 0.2), (0.2, 0.24, 0.32), scale=3, rough=0.85, bump=0.3)
+    timber = k.mat_noise("dark_timber", (0.12, 0.07, 0.04), (0.25, 0.15, 0.08), scale=8, rough=0.7, bump=0.2)
+    roof = k.mat("slate_roof", (0.08, 0.12, 0.2), 0.6)
+    T = [k.box("tower_base", (10, 10, 5), (0, 20, 8.5), stone)]
+    z = 11
     for i in range(5):
-        hh = 5.0 - i * 0.5
-        P.append(k.box(f"storey{i}", (w, w, hh), (tx, ty, z + hh / 2), timber if i % 2 else slate))
-        P.append(k.cyl(f"roof{i}", w * 0.95, 1.6, (tx, ty, z + hh - 0.3), slate, seg=4, r2=w * 0.45, rot=(0, 0, 45), smooth=False))
-        z += hh + 0.6
-        w *= 0.8
-    P.append(k.cyl("finial", 0.4, 6, (tx, ty, z), timber, seg=8, r2=0.05))
-    tw = k.join(P, "tower")
-    k.tag(tw, "tower")
-    # a few blockout props (grey primitives) like a set dresser's first pass
-    grey = k.mat("blockout", (0.6, 0.6, 0.6), 0.6)
-    for i in range(5):
-        k.box(f"prop{i}", (2, 2, 2), (rnd.uniform(5, 25), rnd.uniform(5, 25), 1), grey)
-    # visible sun disc pinpoint (warm)
+        w = 8 - i * 1.2
+        T.append(k.box(f"tower_body{i}", (w, w, 3.2), (0, 20, z + 1.6), timber if i % 2 else stone))
+        T.append(k.cyl(f"tower_roof{i}", (w + 3.0) * 0.72, 1.3, (0, 20, z + 3.2), roof, seg=4, r2=w * 0.45,
+                       rot=(0, 0, 45)))
+        z += 4.5
+    T.append(k.cyl("tower_finial", 0.4, 5, (0, 20, z), k.mat("gilt", (0.8, 0.6, 0.25), 0.3, metal=0.9), seg=8, r2=0.05))
+    for o in T:
+        k.tag(o, "tower")
+    # sun disc and sky dome
     from mathutils import Vector
-    cl, la = Vector((22, -30, 14)), Vector((-4, 30, 6))
-    sd = ((la - cl).normalized() + Vector((-0.18, 0, 0.2))).normalized()
-    k.tag(k.sphere("sundisc", 22, cl + sd * 900, k.emission("sun_e", (1.0, 0.85, 0.6), 25), seg=16), "sun")
-    cam = k.camera((22, -30, 14), (-4, 30, 6), lens=24)
-    # dark generic editor panels parented to the camera (frame edges only)
-    ui = k.emission("ui_dark", (0.03, 0.035, 0.04), 1.0)
-    ui2 = k.emission("ui_mid", (0.09, 0.1, 0.11), 1.0)
-    acc = k.emission("ui_acc", (0.15, 0.45, 1.0), 1.5)
-    d, hw, hh = 1.0, 0.75, 0.422
-    panels = [("ui_top", 2 * hw, 0.07, (0, hh - 0.035), ui), ("ui_bot", 2 * hw, 0.05, (0, -hh + 0.025), ui),
-              ("ui_left", 0.1, 2 * hh, (-hw + 0.05, 0), ui2), ("ui_right", 0.22, 2 * hh, (hw - 0.11, 0), ui2)]
-    for n, sx, sy, (x, y), m in panels:
-        p = k.plane(n, sx, sy, (0, 0, 0), m)
-        p.parent = cam
-        p.location = (x, y, -d)
-        p.rotation_euler = (0, 0, 0)
-        k.tag(p, "ui")
-    for i in range(14):   # slider rows / icons in the side panels
-        p = k.plane(f"row{i}", 0.16, 0.008, (0, 0, 0), ui if i % 3 else acc)
-        p.parent = cam
-        p.location = (hw - 0.11, hh - 0.12 - i * 0.045, -d + 0.001)
-        k.tag(p, "ui")
-    k.post(bloom=0.5, contrast=4, vignette=0.0)
+    d = Vector((0.55, 0.8, 0.22)).normalized()
+    k.tag(k.sphere("sun_disc", 14, tuple(Vector(CAM) + d * 900), k.emission("sun_disc_m", (1.0, 0.9, 0.7), 40), seg=16),
+          "sun_disc")
+    k.tag(k.plane("sky_card", 3000, 1200, (0, 1400, 500), k.emission("sky_card_m", (0.5, 0.66, 0.85), 0.9),
+                  rot=(90, 0, 0)), "sky")
+    k.camera(CAM, (4.0, 40.0, 14.0), lens=28)
+    k.post(mist=(60, 300, (0.7, 0.86, 0.92), 0.5), bloom=0.6, bloom_threshold=0.9, vignette=0.15, saturation=1.0,
+           contrast=6)

@@ -19,9 +19,11 @@ phones (60 fps, clap, ChArUco)  ->  FreeMoCap  ->  output_data/mediapipe_body_3d
 | `freemocap_io.py` | Finds and loads FreeMoCap output (`.npy` or `.csv`, old and new namings), converts mm and any up axis to the hero frame, finds the sync clap, measures the offset between cameras. |
 | `retarget_core.py` | Pure numpy: gap filling, outlier rejection, Butterworth smoothing (scipy if installed, else the same filter in numpy; Savitzky-Golay and One-Euro as options), bone-length normalisation, floor alignment, foot contacts and foot lock (two-bone IK), hand anchors, Rigify FK bone rotations, mirroring, quality metrics. |
 | `retarget_freemocap_10moves.py` | The command line and Blender layer: processes each move folder, bakes the action, writes the reports, the captured data and `moves_captured.py`. |
-| `export_validator.py` | Exports FBX and GLB with UE 5.8 settings, imports the FBX back into an empty scene and parses the GLB in pure python; checks bones, frames, fps, scale, NaN keys and root motion. |
+| `export_validator.py` | Exports FBX and GLB with UE 5.8 settings, imports the FBX back into an empty scene and parses the GLB in pure python; checks bones, frames, fps, scale, NaN keys and root motion. On its own it checks one GLB without Blender: `python3 export_validator.py MOV_move02_full_draw.glb [--fps 24] [--height 1.85] [--tol 0.15]` (exit 1 when a check fails). |
 | `CHARUCO_CHECKLIST.md` | sai's checklist for the shoot: board, phones, calibration clip, per-take routine, post-shoot thresholds and the take log for the 10 moves. |
-| `tests/` | Synthetic takes with known joint angles (`synth_mocap.py`) and the tests (below). |
+| `assemble_shot.py` | Task 6b: `layout.blend` plus the captured move(s) become one shot file, `<shot>_scene.blend`, for the render queue's `ASM_<shot>` jobs (run inside Blender 5.3, or with bpy as a module). Details: [`ASSEMBLE.md`](ASSEMBLE.md). |
+| `render_queue_dispatcher.py`, `render_queue.json`, `run_overnight.ps1`, `verify_renders.py` | The render queue for Naveen's RTX 5090 (see [Render queue](#render-queue) below). |
+| `tests/` | Synthetic takes with known joint angles (`synth_mocap.py`), a whole synthetic session (`synth_session.py`) and the tests (below). |
 
 ## Run it
 
@@ -78,7 +80,7 @@ A `take.json` in a move folder fixes a take by hand: `{"start_s": 1.2, "end_s": 
 
 1. **Hero frame.** FreeMoCap writes millimetres in the ChArUco board's frame. Up is found from the body (ankles to shoulders) and snapped to the nearest axis, the performer is turned to face -Y at the start (turns later in the take are kept), and the hips start over the origin. Hero frame: metres, Z up, front -Y, his left +X.
 2. **Sync and trim.** The clap is where the two wrists meet after their fastest closing; the take starts once the hands have left the clap and slowed down. `camera_offsets()` checks two cameras against each other (clap for 3-D tracks, wrist-speed cross-correlation for 2-D pixel tracks) and prints `ffmpeg` trims.
-3. **Clean.** Hampel outlier rejection (a single-frame teleport goes, a fast clap or release stays), cubic gap fill up to 12 frames (0.2 s), longer gaps bridged linearly and flagged, a landmark missing in over 80% of the take (lost heels, for example) rebuilt rigidly from its parent and flagged (status warn), then a zero-phase 2nd-order Butterworth low-pass (cutoff per move: 5 Hz for the slow bow lowering, 8 to 10 Hz to keep the snap of a release), and on top of it the per-phase cutoffs (`moves_map.filter_schedule()`, `retarget_core.smooth_phased()`: the take is filtered once per cutoff and the frames are blended between them with 0.08 s ramps, so there is no edge or lag at a phase change). The take is cleaned with up to 0.5 s of capture either side of the trim, so the filter has real data at the cut, and the take's start (hands settled after the clap) is judged on cleaned, smoothed wrists, not on raw phone jitter.
+3. **Clean.** Hampel outlier rejection (a single-frame teleport goes, a fast clap or release stays), cubic gap fill up to 12 frames (0.2 s), longer gaps bridged linearly and flagged, a landmark missing in over 80% of the take (lost heels, for example) rebuilt rigidly from its parent and flagged (status warn), then a zero-phase 2nd-order Butterworth low-pass (cutoff per move: 5 Hz for the slow bow lowering, 6 Hz for the salute, the rise and the open palm, 8 to 10 Hz to keep the snap of a release), and on top of it the per-phase cutoffs (`moves_map.filter_schedule()`, `retarget_core.smooth_phased()`: the take is filtered once per cutoff and the frames are blended between them with 0.08 s ramps, so there is no edge or lag at a phase change). The take is cleaned with up to 0.5 s of capture either side of the trim, so the filter has real data at the cut, and the take's start (hands settled after the clap) is judged on cleaned, smoothed wrists, not on raw phone jitter.
 4. **Handedness.** Archery takes drawn with the left hand are mirrored (bow in the LEFT hand, draw with the RIGHT, as in `moves.py`).
 5. **Hero proportions.** Every segment keeps its captured direction and gets the hero's length; the hips' path is scaled by leg length. Hand-to-body contacts (string hand at the cheek, bow at the forehead, palm in the hair) are re-solved with two-bone IK so they survive the change of arm length. The lowest foot point goes to the floor.
 6. **Feet.** A foot is planted when it is near the floor and slower than 0.25 m/s; planted feet are held where they landed and the leg is re-solved with IK. With `--foot-ik`, the same contacts (at 24 fps) decide where Rigify's IK foot controls are held still.
@@ -94,7 +96,8 @@ The skeleton-size check sums only the bones connected to their parent (an unconn
 ## Tests
 
 ```
-python3 -m pytest studio/tools/moves_automation/tests -q -k "not render_queue"
+python3 -m pytest studio/tools/moves_automation/tests -q -k "not render_queue and not verify_renders"   # the capture side
+python3 -m pytest studio/tools/moves_automation/tests -q                                                # everything, render queue too
 ```
 
 The takes in `tests/synth_mocap.py` are built by two-bone IK on a 1.74 m performer with other proportions than the hero: a bow draw (raise, draw to the cheek, 2 s hold, release) and a kneel-and-rise (right knee down, rise, hand through the hair, bow up), with a sync clap before each. `corrupt()` adds 8 mm jitter, three single-frame 25 cm spikes, three NaN dropouts (5 to 10 frames); `to_freemocap_frame()` turns them into millimetres, Y up, turned 35 degrees and moved off centre; `project()` and `delay()` make two 2-D cameras 90 degrees apart with a time offset.
@@ -144,4 +147,14 @@ The Blender tests (`test_retarget_bpy.py`, `test_export_validator.py` second hal
 
 ## Render queue
 
-`render_queue_dispatcher.py` and `render_queue.json` (with `tests/test_render_queue.py`) are the render-queue side of this folder, kept by another worker: they send finished shots to Naveen's RTX 5090. See [`docs/NAVEEN_5090_RUNBOOK.md`](../../../docs/NAVEEN_5090_RUNBOOK.md) for setting up and running it on that machine.
+The render-queue side of this folder sends finished shots to Naveen's RTX 5090. See [`docs/NAVEEN_5090_RUNBOOK.md`](../../../docs/NAVEEN_5090_RUNBOOK.md) (part 7) for setting it up and running it on that machine.
+
+| File | What it does |
+|---|---|
+| `render_queue_dispatcher.py` | `build` (writes the queue from `shots.json`), `init-settings`, `run`, `status`, `verify`, `report`, `lock-check`. Global options go before the command: `--queue`, `--settings`, `--out-root`, `--captures-dir`. Standard library only. |
+| `render_queue.json` | The queue as built in the repo: 16:9, EEVEE, Wan 2.2 for the AI shots (39 jobs). |
+| `run_overnight.ps1` | Windows: lock-check, build, dry run, run until 07:00, verify and report in one go. |
+| `verify_renders.py` | The checks behind `verify` and `report`: every frame there, the right size, no black/white/flat/pink frames (needs Pillow), video lengths (needs ffprobe). Writes `verify.md` and `verify.json`. |
+| `tests/test_render_queue.py`, `tests/test_verify_renders.py` | Their tests. |
+
+How a filmed move reaches the queue: run the retarget with `--out` pointing at the queue's captures folder (default `<out_root>/_captures`; the dispatcher's `--captures-dir` or the `captures_dir` setting point elsewhere). The queue then finds `captured/<folder>.json` and `reports/<folder>.json` there; a report whose `status` is `pass` or `warn` counts as captured (setting `capture_accept`), and the shots that use that move leave `waiting_on_capture` on the next run.

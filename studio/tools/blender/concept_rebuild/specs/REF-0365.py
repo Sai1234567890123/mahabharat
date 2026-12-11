@@ -1,62 +1,67 @@
-"""REF-0365 Karna on a sea cliff drawing his bow toward a giant setting sun: molten gold-orange sky, sun flare upper
-right, hazy sea far below, low angle from below the cliff lip (the destiny / Surya beat)."""
+"""REF-0365 Surya-Kavach reveal: crowned Karna on a cliff edge at golden hour, low angle, drawing his bow before a giant
+setting sun, golden sun-emblem chest armour throwing solar beams, fire-orange sky, river valley below (vertical reel)."""
 import math
-TITLE = "Karna draws his bow on a sea cliff before the giant sun"
+TITLE = "Karna draws his bow on the cliff before the giant sun"
+TARGET_CELL = None
 CHECKLIST = [
-    dict(item="Karna at full draw on the cliff edge", src="end_beats", tags=["karna"], min=0.03),
-    dict(item="Giant blazing sun in the sky", src="end_beats / vfx_elements", tags=["sun"], min=0.01, where="top"),
-    dict(item="Rocky cliff with a sheer edge", src="end_beats / camera_angle", tags=["cliff"], min=0.12),
-    dict(item="Hazy sea far below", src="camera_angle", tags=["sea"], min=0.02),
-    dict(item="Low-angle cliff view against the sun", src="camera_angle", cam=dict(pitch_min=0)),
-    dict(item="Golden-hour sunset flare: molten gold, fiery orange-yellow sky, warm rim on the hero", src="lighting / palette", visual=True),
+    dict(item="Crowned Karna drawing his bow, heroic centre", src="end_beats / mahabharata_application", tags=["karna"], min=0.05, where="center"),
+    dict(item="Giant setting sun behind him", src="end_beats / lighting", tags=["sun"], min=0.04),
+    dict(item="Rocky cliff edge he stands on", src="end_beats / camera_angle", tags=["cliff"], min=0.08),
+    dict(item="Solar energy beams shooting from the Kavach chest armour", src="vfx_elements", tags=["beams"], min=0.01),
+    dict(item="River valley / distant land below", src="shot_scale", tags=["valley"], min=0.03),
+    dict(item="Low-angle silhouette framing against the sun", src="camera_angle", cam=dict(pitch_min=3)),
+    dict(item="Rich golden-hour sunset flare", src="lighting", visual=True),
+    dict(item="Palette: molten gold, fiery orange-yellow, warm skin, dark silhouette", src="palette", visual=True),
 ]
-TARGET_CELL = (7, 2)
-VISUAL = {5: "partial: orange-gold sunset sky, big sun glow upper right, warm rim on Karna at full draw on the cliff lip; cliff lip is a flat untextured slab, sea hidden behind the cliff at this angle; target cell is ~45% white social-template bands (title + bottom strip) which we do not recreate, so vs_target_cell stays low"}
+VISUAL = {6: "pass: rich golden-hour glow, huge low sun haloing the horizon, warm flare",
+          7: "partial: molten gold / fiery orange / warm skin read; Karna is lit rather than a dark silhouette, Kavach burst reads as a white starburst; bow now in his left hand but its string is not on his draw hand"}
+# Retry (wave 4): the old cliff was subsurf-rounded ~1 m below his feet and fell under the frame; now a flat-topped
+# spur at z=0 under a lower camera, plus a bow in his left hand. Result: cliff 23.8 % passes, but the low camera now
+# hides the valley (0.7 % < 3 %): GATE FAIL. Next fix: lower the ledge's back edge (box y extent 5 m, top at z=-0.2 beyond
+# y=1.5) or raise the camera to z ~0.8 so the river valley shows between the rock edge and the sun.
+# Wave 5: applied both (ledge 5 m deep, cliff column pulled forward, back boulders moved in, camera z 0.85).
 
 
 def build(k):
-    import sys, pathlib, random
+    import sys, pathlib
     sys.path.insert(0, str(pathlib.Path(__file__).parent))
-    import bpy, moves
-    from bows import Bow
-    from mathutils import Vector
     import _agent5 as A
-    rnd = random.Random(365)
-    k.render_setup(samples=20, style="3d", exposure=-0.3)
-    sun_dir = Vector((0.42, 1.0, 0.62)).normalized()
-    k.world_sky(zenith=(0.22, 0.06, 0.02), horizon=(1.0, 0.5, 0.1), ground=(0.25, 0.2, 0.18), strength=0.9,
-                sun_dir=tuple(sun_dir), sun_color=(1.0, 0.8, 0.35), sun_glow=2.0, glow_size=0.18)
-    k.sun(azimuth=160, elevation=18, color=(1.0, 0.7, 0.35), strength=4.0)
-    k.light("AREA", (-3, -5, 3), (1.0, 0.75, 0.5), 300, 4.0, target=(0, 0, 1.2))
-    # giant sun disc
-    sp = Vector((0, 0, 1.5)) + sun_dir * 300
-    sun = k.sphere("sun_disc", 30, tuple(sp), k.emission("sun_m", (1.0, 0.9, 0.6), 12), seg=32)
+    k.render_setup(samples=20, style="3d", exposure=-1.0)
+    cam = (0.6, -3.1, 0.85)
+    k.world_sky(zenith=(0.25, 0.08, 0.04), horizon=(1.0, 0.55, 0.15), ground=(0.3, 0.12, 0.05), strength=1.2,
+                sun_dir=(0, 1, 0.12), sun_color=(1.0, 0.7, 0.3), sun_glow=4.0, glow_size=0.25)
+    k.sun(azimuth=180, elevation=8, color=(1.0, 0.6, 0.25), strength=3.0, angle=2.0)
+    # the cliff: a rough rock spur he stands on, the valley floor far below
+    rock = k.mat_noise("rock", (0.08, 0.05, 0.035), (0.22, 0.13, 0.07), scale=2.5, rough=0.9, bump=0.8)
+    # retry fix: no subsurf-displace (it rounded the rock top ~1 m below his feet, out of frame); flat-topped spur
+    # whose top is at z=0 under his feet, running from just under the camera to a broken edge 3.5 m behind him
+    cl = k.cyl("cliff", 4.5, 40, (0, -0.8, -40.2), rock, seg=9, r2=3.6, smooth=False)
+    k.tag(cl, "cliff")
+    led = k.box("ledge", (6.0, 5.0, 4.0), (0.3, 0.3, -2.0), rock, rot=(0, 0, 6))
+    k.tag(led, "cliff")
+    for i, (x, y, r) in enumerate(((-2.6, 1.6, 0.6), (2.4, 2.2, 0.4), (-1.6, 2.4, 0.3), (2.8, 0.6, 0.6), (-2.9, -0.5, 0.5))):
+        b = k.sphere(f"boulder{i}", r, (x, y, 0.0), rock, seg=7, scale=(1.3, 1.0, 0.7), smooth=False)
+        k.tag(b, "cliff")
+    val = k.plane("valley", 2000, 2000, (0, 600, -60), k.mat_noise("valley_m", (0.18, 0.1, 0.04), (0.35, 0.2, 0.08), scale=0.01))
+    k.tag(val, "valley")
+    riv = k.plane("river", 30, 900, (20, 500, -59.8), k.mat("river_m", (1.0, 0.7, 0.35), 0.05, metal=0.6), rot=(0, 0, 8))
+    k.tag(riv, "valley")
+    k.tag(k.mountains((0, 900, -60), 1600, 120, m=k.mat("far_ridge", (0.35, 0.16, 0.06), 0.9), seed=4), "valley")
+    # giant sun behind him
+    sun = k.sphere("sun_disc", 75, (20, 320, 45), k.emission("sun_m", (1.0, 0.72, 0.3), 4.0), seg=32)
     k.tag(sun, "sun")
-    # cloud streaks
-    cm = k.mat("cloud", (0.2, 0.08, 0.04), 0.9, emit=(0.5, 0.16, 0.04), emit_strength=0.6)
-    C = [k.sphere(f"cl{i}", rnd.uniform(15, 35), (rnd.uniform(-200, 250), rnd.uniform(380, 450), rnd.uniform(120, 260)), cm, seg=12,
-                  scale=(3.5, 1, 0.35)) for i in range(10)]
-    k.join(C, "clouds")
-    # cliff: displaced rock mass with the lip at x ~ 1.5
-    rock = k.mat_noise("cliff_rock", (0.25, 0.15, 0.08), (0.45, 0.3, 0.17), scale=1.2, rough=0.9, bump=0.8)
-    R = [k.box("cliff", (12, 14, 60), (-6.5, 2, -30), rock), k.box("cliff_lip", (3.2, 4, 0.9), (0.4, 1.0, -0.45), rock, rot=(0, 3, 6))]
-    for i in range(14):
-        R.append(k.box(f"crag{i}", (rnd.uniform(1.5, 4), rnd.uniform(2, 5), rnd.uniform(3, 9)),
-                       (rnd.uniform(-1.6, 0.2), rnd.uniform(-4, 7), rnd.uniform(-14, -1.5)), rock,
-                       rot=(rnd.uniform(-12, 12), rnd.uniform(-12, 12), rnd.uniform(0, 40))))
-    for o in R:
-        k.tag(o, "cliff")
-    # sea far below
-    sea = k.mat("sea", (0.08, 0.12, 0.15), 0.08, metal=0.0)
-    k.tag(k.plane("sea", 6000, 6000, (0, 1500, -30), sea), "sea")
-    k.mountains((300, 1400, -30), 1000, 60, depth=60, m=k.mat("far_hills", (0.25, 0.18, 0.14), 0.9), seed=2)
-    # Karna at full draw facing the sun
-    h = k.hero("karna", (0.9, 1.0, 0.0), face=150, pose_name="stand", scale=1.0)
-    h.reset(); moves.bow_draw(h, 1.6); h.key_all(bpy.context.scene.frame_current)
-    bow = Bow.gandiva(); bow.attach(h); bow.draw_to(moves.bow_string_point(h), bpy.context.scene.frame_current)
-    k.tag(h.rig, "karna")
-    for o in bpy.data.objects:
-        if "bow" in o.name.lower() or "gandiva" in o.name.lower():
-            k.tag(o, "karna")
-    k.camera((2.2, -3.6, -0.7), (0.9, 2.0, 1.5), lens=28)
-    k.post(bloom=0.8, bloom_threshold=0.9, vignette=0.25, contrast=10, saturation=1.2, mist=(80, 900, (0.9, 0.5, 0.2), 0.3))
+    ka = k.hero("karna", (0, 0, 0), 15, "bow_full_draw")
+    A.slim(ka, 1)
+    hb = A.bone_world(ka, "chest")
+    import bpy
+    bpy.context.view_layer.update()
+    pb = ka.pb["hand_fk.L"]
+    hp = (ka.rig.matrix_world @ pb.matrix).translation
+    k.tag(k.bow(tuple(hp), h=1.9, m=k.mat("bow_wood", (0.3, 0.15, 0.05), 0.4, metal=0.3), rot=(0, 0, 15), name="vijaya"), "karna")
+    # solar beams from the Kavach
+    k.tag(k.halo((hb.x, hb.y - 0.2, hb.z + 0.05), 0.2, (1.0, 0.85, 0.4), 6, face_to=cam, rings=2, rays=16, name="kavach"), "beams")
+    k.light("AREA", (0, 3, 3), (1.0, 0.65, 0.3), 700, 2.0, target=(0, 0, 1.5))
+    k.light("AREA", (2.0, -3.0, 2.0), (1.0, 0.75, 0.5), 90, 2.0, target=(0, 0, 1.5))
+    k.motes((0, 2, 2), (4, 4, 2.5), 80, (0.01, 0.025), (1.0, 0.75, 0.3), 8.0, seed=2)
+    k.camera(cam, (0.0, 3.0, 2.3), lens=26)
+    k.post(mist=(60, 700, (1.0, 0.55, 0.2), 0.35), bloom=0.7, bloom_threshold=0.9, contrast=12, saturation=1.15, vignette=0.3)

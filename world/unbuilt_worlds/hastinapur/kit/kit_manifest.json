@@ -1,0 +1,948 @@
+[
+ {
+  "piece": "river",
+  "glb": "SM_HST_river.glb",
+  "group": "city",
+  "tris": 2,
+  "size_m": [
+   14000.0,
+   14000.0,
+   0.0
+  ]
+ },
+ {
+  "piece": "ground_north",
+  "glb": "SM_HST_ground_north.glb",
+  "group": "city",
+  "tris": 16800,
+  "size_m": [
+   8000.0,
+   5250.0,
+   123.5
+  ]
+ },
+ {
+  "piece": "ground_south",
+  "glb": "SM_HST_ground_south.glb",
+  "group": "city",
+  "tris": 7440,
+  "size_m": [
+   8000.0,
+   5600.0,
+   107.9
+  ]
+ },
+ {
+  "piece": "far_range_a",
+  "glb": "SM_HST_far_range_a.glb",
+  "group": "city",
+  "tris": 1440,
+  "size_m": [
+   28000.0,
+   1800.0,
+   254.0
+  ]
+ },
+ {
+  "piece": "far_range_b",
+  "glb": "SM_HST_far_range_b.glb",
+  "group": "city",
+  "tris": 1440,
+  "size_m": [
+   28000.0,
+   2500.0,
+   601.7
+  ]
+ },
+ {
+  "piece": "terrace_L1",
+  "glb": "SM_HST_terrace_L1.glb",
+  "group": "city",
+  "tris": 12,
+  "size_m": [
+   2800.0,
+   1270.0,
+   30.0
+  ]
+ },
+ {
+  "piece": "terrace_L2",
+  "glb": "SM_HST_terrace_L2.glb",
+  "group": "city",
+  "tris": 12,
+  "size_m": [
+   2800.0,
+   1030.0,
+   30.0
+  ]
+ },
+ {
+  "piece": "terrace_L3",
+  "glb": "SM_HST_terrace_L3.glb",
+  "group": "city",
+  "tris": 12,
+  "size_m": [
+   540.0,
+   270.0,
+   30.0
+  ]
+ },
+ {
+  "piece": "terrace_wall",
+  "glb": "SM_HST_terrace_wall.glb",
+  "group": "city",
+  "tris": 2892,
+  "size_m": [
+   20.2,
+   3.2,
+   29.2
+  ]
+ },
+ {
+  "piece": "stair_L1",
+  "glb": "SM_HST_stair_L1.glb",
+  "group": "city",
+  "tris": 1976,
+  "size_m": [
+   17.6,
+   20.1,
+   17.4
+  ]
+ },
+ {
+  "piece": "stair_L2",
+  "glb": "SM_HST_stair_L2.glb",
+  "group": "city",
+  "tris": 2228,
+  "size_m": [
+   17.6,
+   23.6,
+   19.4
+  ]
+ },
+ {
+  "piece": "stair_L3",
+  "glb": "SM_HST_stair_L3.glb",
+  "group": "city",
+  "tris": 3416,
+  "size_m": [
+   17.6,
+   40.1,
+   29.4
+  ]
+ },
+ {
+  "piece": "embankment",
+  "glb": "SM_HST_embankment.glb",
+  "group": "city",
+  "tris": 144,
+  "size_m": [
+   100.0,
+   40.3,
+   2.7
+  ]
+ },
+ {
+  "piece": "ghat",
+  "glb": "SM_HST_ghat.glb",
+  "group": "city",
+  "tris": 312,
+  "size_m": [
+   45.2,
+   18.2,
+   11.6
+  ]
+ },
+ {
+  "piece": "ghat_chhatri",
+  "glb": "SM_HST_ghat_chhatri.glb",
+  "group": "city",
+  "tris": 952,
+  "size_m": [
+   7.0,
+   7.0,
+   11.5
+  ]
+ },
+ {
+  "piece": "fort_wall",
+  "glb": "SM_HST_fort_wall.glb",
+  "group": "city",
+  "tris": 204,
+  "size_m": [
+   40.0,
+   8.2,
+   30.0
+  ]
+ },
+ {
+  "piece": "bastion",
+  "glb": "SM_HST_bastion.glb",
+  "group": "city",
+  "tris": 1412,
+  "size_m": [
+   27.0,
+   27.0,
+   44.5
+  ]
+ },
+ {
+  "piece": "gate_gopura",
+  "glb": "SM_HST_gate_gopura.glb",
+  "group": "city",
+  "tris": 4576,
+  "size_m": [
+   50.0,
+   21.2,
+   61.2
+  ]
+ },
+ {
+  "piece": "gate_torana",
+  "glb": "SM_HST_gate_torana.glb",
+  "group": "city",
+  "tris": 2276,
+  "size_m": [
+   32.0,
+   10.0,
+   32.3
+  ]
+ },
+ {
+  "piece": "street",
+  "glb": "SM_HST_street.glb",
+  "group": "city",
+  "tris": 36,
+  "size_m": [
+   17.6,
+   100.0,
+   0.3
+  ]
+ },
+ {
+  "piece": "street_torana",
+  "glb": "SM_HST_street_torana.glb",
+  "group": "city",
+  "tris": 928,
+  "size_m": [
+   24.8,
+   1.7,
+   15.2
+  ]
+ },
+ {
+  "piece": "lamp_pillar",
+  "glb": "SM_HST_lamp_pillar.glb",
+  "group": "city",
+  "tris": 248,
+  "size_m": [
+   1.4,
+   1.4,
+   7.9
+  ]
+ },
+ {
+  "piece": "stall_0",
+  "glb": "SM_HST_stall_0.glb",
+  "group": "city",
+  "tris": 932,
+  "size_m": [
+   4.4,
+   2.9,
+   2.8
+  ]
+ },
+ {
+  "piece": "awning_0",
+  "glb": "SM_HST_awning_0.glb",
+  "group": "city",
+  "tris": 172,
+  "size_m": [
+   5.0,
+   2.2,
+   3.5
+  ]
+ },
+ {
+  "piece": "stall_1",
+  "glb": "SM_HST_stall_1.glb",
+  "group": "city",
+  "tris": 912,
+  "size_m": [
+   4.4,
+   2.9,
+   2.8
+  ]
+ },
+ {
+  "piece": "awning_1",
+  "glb": "SM_HST_awning_1.glb",
+  "group": "city",
+  "tris": 172,
+  "size_m": [
+   5.0,
+   2.2,
+   3.5
+  ]
+ },
+ {
+  "piece": "stall_2",
+  "glb": "SM_HST_stall_2.glb",
+  "group": "city",
+  "tris": 912,
+  "size_m": [
+   4.4,
+   2.9,
+   2.8
+  ]
+ },
+ {
+  "piece": "awning_2",
+  "glb": "SM_HST_awning_2.glb",
+  "group": "city",
+  "tris": 172,
+  "size_m": [
+   5.0,
+   2.2,
+   3.5
+  ]
+ },
+ {
+  "piece": "stall_3",
+  "glb": "SM_HST_stall_3.glb",
+  "group": "city",
+  "tris": 912,
+  "size_m": [
+   4.4,
+   2.9,
+   2.8
+  ]
+ },
+ {
+  "piece": "awning_3",
+  "glb": "SM_HST_awning_3.glb",
+  "group": "city",
+  "tris": 172,
+  "size_m": [
+   5.0,
+   2.2,
+   3.5
+  ]
+ },
+ {
+  "piece": "banner_pole_0",
+  "glb": "SM_HST_banner_pole_0.glb",
+  "group": "city",
+  "tris": 384,
+  "size_m": [
+   1.6,
+   0.8,
+   11.8
+  ]
+ },
+ {
+  "piece": "banner_pole_1",
+  "glb": "SM_HST_banner_pole_1.glb",
+  "group": "city",
+  "tris": 384,
+  "size_m": [
+   1.6,
+   0.8,
+   11.8
+  ]
+ },
+ {
+  "piece": "palace_main",
+  "glb": "SM_HST_palace_main.glb",
+  "group": "city",
+  "tris": 42980,
+  "size_m": [
+   156.0,
+   108.0,
+   97.9
+  ]
+ },
+ {
+  "piece": "palace_wing",
+  "glb": "SM_HST_palace_wing.glb",
+  "group": "city",
+  "tris": 12084,
+  "size_m": [
+   74.0,
+   44.5,
+   39.3
+  ]
+ },
+ {
+  "piece": "palace_gate",
+  "glb": "SM_HST_palace_gate.glb",
+  "group": "city",
+  "tris": 2572,
+  "size_m": [
+   37.0,
+   9.0,
+   24.1
+  ]
+ },
+ {
+  "piece": "court_tank",
+  "glb": "SM_HST_court_tank.glb",
+  "group": "city",
+  "tris": 1522,
+  "size_m": [
+   46.0,
+   27.6,
+   13.2
+  ]
+ },
+ {
+  "piece": "garden_pavilion",
+  "glb": "SM_HST_garden_pavilion.glb",
+  "group": "city",
+  "tris": 2624,
+  "size_m": [
+   13.0,
+   13.0,
+   16.9
+  ]
+ },
+ {
+  "piece": "chhatri_terrace",
+  "glb": "SM_HST_chhatri_terrace.glb",
+  "group": "city",
+  "tris": 940,
+  "size_m": [
+   11.0,
+   11.0,
+   17.1
+  ]
+ },
+ {
+  "piece": "temple_marble_L",
+  "glb": "SM_HST_temple_marble_L.glb",
+  "group": "city",
+  "tris": 2516,
+  "size_m": [
+   38.4,
+   52.8,
+   69.8
+  ]
+ },
+ {
+  "piece": "temple_sand_M",
+  "glb": "SM_HST_temple_sand_M.glb",
+  "group": "city",
+  "tris": 2516,
+  "size_m": [
+   28.8,
+   40.6,
+   54.8
+  ]
+ },
+ {
+  "piece": "temple_marble_S",
+  "glb": "SM_HST_temple_marble_S.glb",
+  "group": "city",
+  "tris": 2516,
+  "size_m": [
+   21.6,
+   31.5,
+   43.1
+  ]
+ },
+ {
+  "piece": "house_0",
+  "glb": "SM_HST_house_0.glb",
+  "group": "city",
+  "tris": 928,
+  "size_m": [
+   16.2,
+   11.8,
+   9.8
+  ]
+ },
+ {
+  "piece": "house_1",
+  "glb": "SM_HST_house_1.glb",
+  "group": "city",
+  "tris": 880,
+  "size_m": [
+   10.0,
+   11.7,
+   16.9
+  ]
+ },
+ {
+  "piece": "house_2",
+  "glb": "SM_HST_house_2.glb",
+  "group": "city",
+  "tris": 1952,
+  "size_m": [
+   15.6,
+   12.4,
+   21.0
+  ]
+ },
+ {
+  "piece": "house_3",
+  "glb": "SM_HST_house_3.glb",
+  "group": "city",
+  "tris": 1000,
+  "size_m": [
+   13.3,
+   16.6,
+   18.1
+  ]
+ },
+ {
+  "piece": "house_4",
+  "glb": "SM_HST_house_4.glb",
+  "group": "city",
+  "tris": 1036,
+  "size_m": [
+   14.2,
+   11.3,
+   15.2
+  ]
+ },
+ {
+  "piece": "house_5",
+  "glb": "SM_HST_house_5.glb",
+  "group": "city",
+  "tris": 988,
+  "size_m": [
+   11.0,
+   12.1,
+   15.0
+  ]
+ },
+ {
+  "piece": "house_6",
+  "glb": "SM_HST_house_6.glb",
+  "group": "city",
+  "tris": 988,
+  "size_m": [
+   16.0,
+   15.6,
+   21.1
+  ]
+ },
+ {
+  "piece": "house_7",
+  "glb": "SM_HST_house_7.glb",
+  "group": "city",
+  "tris": 1892,
+  "size_m": [
+   14.1,
+   14.6,
+   15.8
+  ]
+ },
+ {
+  "piece": "house_8",
+  "glb": "SM_HST_house_8.glb",
+  "group": "city",
+  "tris": 964,
+  "size_m": [
+   11.0,
+   15.7,
+   20.2
+  ]
+ },
+ {
+  "piece": "house_9",
+  "glb": "SM_HST_house_9.glb",
+  "group": "city",
+  "tris": 940,
+  "size_m": [
+   9.6,
+   15.9,
+   13.6
+  ]
+ },
+ {
+  "piece": "tree_0",
+  "glb": "SM_HST_tree_0.glb",
+  "group": "city",
+  "tris": 1500,
+  "size_m": [
+   14.2,
+   16.4,
+   12.5
+  ]
+ },
+ {
+  "piece": "tree_1",
+  "glb": "SM_HST_tree_1.glb",
+  "group": "city",
+  "tris": 1500,
+  "size_m": [
+   16.5,
+   14.3,
+   15.6
+  ]
+ },
+ {
+  "piece": "tree_2",
+  "glb": "SM_HST_tree_2.glb",
+  "group": "city",
+  "tris": 1500,
+  "size_m": [
+   15.4,
+   15.0,
+   12.6
+  ]
+ },
+ {
+  "piece": "tree_3",
+  "glb": "SM_HST_tree_3.glb",
+  "group": "city",
+  "tris": 1500,
+  "size_m": [
+   23.6,
+   20.3,
+   18.8
+  ]
+ },
+ {
+  "piece": "tree_banyan",
+  "glb": "SM_HST_tree_banyan.glb",
+  "group": "city",
+  "tris": 2484,
+  "size_m": [
+   20.3,
+   21.7,
+   20.0
+  ]
+ },
+ {
+  "piece": "tree_flower_0",
+  "glb": "SM_HST_tree_flower_0.glb",
+  "group": "city",
+  "tris": 1940,
+  "size_m": [
+   13.2,
+   14.9,
+   12.7
+  ]
+ },
+ {
+  "piece": "tree_flower_1",
+  "glb": "SM_HST_tree_flower_1.glb",
+  "group": "city",
+  "tris": 1940,
+  "size_m": [
+   18.0,
+   16.4,
+   13.3
+  ]
+ },
+ {
+  "piece": "palm_0",
+  "glb": "SM_HST_palm_0.glb",
+  "group": "city",
+  "tris": 380,
+  "size_m": [
+   9.5,
+   9.6,
+   15.8
+  ]
+ },
+ {
+  "piece": "palm_1",
+  "glb": "SM_HST_palm_1.glb",
+  "group": "city",
+  "tris": 380,
+  "size_m": [
+   9.5,
+   9.6,
+   16.8
+  ]
+ },
+ {
+  "piece": "palm_2",
+  "glb": "SM_HST_palm_2.glb",
+  "group": "city",
+  "tris": 380,
+  "size_m": [
+   9.5,
+   9.6,
+   18.4
+  ]
+ },
+ {
+  "piece": "bush_0",
+  "glb": "SM_HST_bush_0.glb",
+  "group": "city",
+  "tris": 220,
+  "size_m": [
+   6.0,
+   6.6,
+   2.2
+  ]
+ },
+ {
+  "piece": "bush_1",
+  "glb": "SM_HST_bush_1.glb",
+  "group": "city",
+  "tris": 220,
+  "size_m": [
+   4.8,
+   6.1,
+   2.1
+  ]
+ },
+ {
+  "piece": "boat_small",
+  "glb": "SM_HST_boat_small.glb",
+  "group": "city",
+  "tris": 138,
+  "size_m": [
+   11.0,
+   2.6,
+   2.4
+  ]
+ },
+ {
+  "piece": "barge",
+  "glb": "SM_HST_barge.glb",
+  "group": "city",
+  "tris": 174,
+  "size_m": [
+   26.0,
+   6.0,
+   16.0
+  ]
+ },
+ {
+  "piece": "mannequin",
+  "glb": "SM_HST_mannequin.glb",
+  "group": "city",
+  "tris": 172,
+  "size_m": [
+   0.5,
+   0.5,
+   1.8
+  ]
+ },
+ {
+  "piece": "mannequin_seated",
+  "glb": "SM_HST_mannequin_seated.glb",
+  "group": "city",
+  "tris": 148,
+  "size_m": [
+   0.6,
+   0.7,
+   1.1
+  ]
+ },
+ {
+  "piece": "fg_burj",
+  "glb": "SM_HST_fg_burj.glb",
+  "group": "city",
+  "tris": 24,
+  "size_m": [
+   15.0,
+   15.0,
+   46.0
+  ]
+ },
+ {
+  "piece": "fg_parapet",
+  "glb": "SM_HST_fg_parapet.glb",
+  "group": "city",
+  "tris": 776,
+  "size_m": [
+   3.3,
+   1.1,
+   2.5
+  ]
+ },
+ {
+  "piece": "fg_parapet_r",
+  "glb": "SM_HST_fg_parapet_r.glb",
+  "group": "city",
+  "tris": 776,
+  "size_m": [
+   3.3,
+   1.1,
+   2.5
+  ]
+ },
+ {
+  "piece": "fg_chhatri",
+  "glb": "SM_HST_fg_chhatri.glb",
+  "group": "city",
+  "tris": 3420,
+  "size_m": [
+   16.0,
+   16.0,
+   25.2
+  ]
+ },
+ {
+  "piece": "fg_branch",
+  "glb": "SM_HST_fg_branch.glb",
+  "group": "city",
+  "tris": 2940,
+  "size_m": [
+   7.0,
+   2.3,
+   3.7
+  ]
+ },
+ {
+  "piece": "sabha_shell",
+  "glb": "SM_HST_sabha_shell.glb",
+  "group": "sabha",
+  "tris": 1348,
+  "size_m": [
+   46.0,
+   74.0,
+   19.0
+  ]
+ },
+ {
+  "piece": "sabha_jali",
+  "glb": "SM_HST_sabha_jali.glb",
+  "group": "sabha",
+  "tris": 324,
+  "size_m": [
+   0.8,
+   5.0,
+   5.8
+  ]
+ },
+ {
+  "piece": "sabha_column",
+  "glb": "SM_HST_sabha_column.glb",
+  "group": "sabha",
+  "tris": 384,
+  "size_m": [
+   2.7,
+   2.7,
+   15.4
+  ]
+ },
+ {
+  "piece": "sabha_arch",
+  "glb": "SM_HST_sabha_arch.glb",
+  "group": "sabha",
+  "tris": 320,
+  "size_m": [
+   0.7,
+   6.2,
+   4.0
+  ]
+ },
+ {
+  "piece": "sabha_dais",
+  "glb": "SM_HST_sabha_dais.glb",
+  "group": "sabha",
+  "tris": 120,
+  "size_m": [
+   26.0,
+   13.1,
+   1.8
+  ]
+ },
+ {
+  "piece": "sabha_throne",
+  "glb": "SM_HST_sabha_throne.glb",
+  "group": "sabha",
+  "tris": 928,
+  "size_m": [
+   3.7,
+   3.4,
+   6.4
+  ]
+ },
+ {
+  "piece": "sabha_canopy",
+  "glb": "SM_HST_sabha_canopy.glb",
+  "group": "sabha",
+  "tris": 1536,
+  "size_m": [
+   7.2,
+   7.2,
+   10.2
+  ]
+ },
+ {
+  "piece": "sabha_tier",
+  "glb": "SM_HST_sabha_tier.glb",
+  "group": "sabha",
+  "tris": 72,
+  "size_m": [
+   9.0,
+   6.0,
+   1.8
+  ]
+ },
+ {
+  "piece": "sabha_seat",
+  "glb": "SM_HST_sabha_seat.glb",
+  "group": "sabha",
+  "tris": 168,
+  "size_m": [
+   1.6,
+   4.5,
+   1.0
+  ]
+ },
+ {
+  "piece": "sabha_chair",
+  "glb": "SM_HST_sabha_chair.glb",
+  "group": "sabha",
+  "tris": 72,
+  "size_m": [
+   1.2,
+   1.2,
+   2.1
+  ]
+ },
+ {
+  "piece": "sabha_carpet",
+  "glb": "SM_HST_sabha_carpet.glb",
+  "group": "sabha",
+  "tris": 252,
+  "size_m": [
+   7.0,
+   54.0,
+   0.1
+  ]
+ },
+ {
+  "piece": "dice_board",
+  "glb": "SM_HST_dice_board.glb",
+  "group": "sabha",
+  "tris": 408,
+  "size_m": [
+   9.1,
+   5.2,
+   0.8
+  ]
+ },
+ {
+  "piece": "sabha_lamp",
+  "glb": "SM_HST_sabha_lamp.glb",
+  "group": "sabha",
+  "tris": 284,
+  "size_m": [
+   1.9,
+   1.9,
+   5.4
+  ]
+ },
+ {
+  "piece": "sabha_deepa",
+  "glb": "SM_HST_sabha_deepa.glb",
+  "group": "sabha",
+  "tris": 964,
+  "size_m": [
+   1.5,
+   1.5,
+   5.1
+  ]
+ }
+]

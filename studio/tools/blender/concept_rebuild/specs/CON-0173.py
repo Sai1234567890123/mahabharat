@@ -1,105 +1,86 @@
-"""CON-0173 Staging: extreme close-up of Hanuman's face turned 90 degrees in frame, eyes closed in meditative calm,
-vermilion tilak flanked by ash-white vibhuti, breath vapour drifting from the nostrils, rudraksha beads crisp in the
-foreground; warm ember rim light grazing fur and brow against a plum smoke void. Built from primitives + particle fur
-(no Hanuman hero in the kit)."""
+"""CON-0173 Hanuman before the storm (cinematography ref): extreme close-up of Hanuman's upturned, tilted face, eyes closed
+in meditative calm, a vermilion tilak flanked by ash-white vibhuti lines, breath vapour drifting from the nostrils,
+rudraksha beads soft in the foreground; warm ember-amber side/rim light against a dusty plum-smoke void; 90-degree
+canted framing, shallow depth of field. Hanuman is built from primitives here (no kit head)."""
 import math
 import pathlib
 import random
 import sys
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
-TITLE = "Hanuman, Breath Before the Storm"
-TARGET_CELL = (6, 4)
+TITLE = "Hanuman Before the Storm"
+TARGET_CELL = None
 CHECKLIST = [
-    dict(item="Hanuman's face filling the frame, eyes closed", src="description", tags=["face", "fur"], min=0.15),
-    dict(item="Vermilion tilak stripe flanked by ash-white vibhuti lines", src="description / palette", tags=["tilak"], min=0.006),
-    dict(item="Rudraksha beads in the foreground", src="description", tags=["beads"], min=0.004),
-    dict(item="Subtle breath vapour drifting from the nostrils", src="vfx", tags=["breath"], min=0.002),
-    dict(item="ECU, 90-degree rotated/canted framing, shallow DOF", src="camera", cam=dict(lens_min=70)),
-    dict(item="Warm ember-amber side/rim light grazing fur and brow against a dusty smoky void", src="lighting", visual=True),
-    dict(item="Bronze/terracotta skin, charcoal-umber fur, vermilion tilak, plum-smoke background", src="palette", visual=True),
+    dict(item="Hanuman's upturned face filling the frame (ECU)", src="description", tags=["hanuman"], min=0.2),
+    dict(item="Eyes closed in meditative calm", src="description", tags=["eyes"], min=0.002),
+    dict(item="Vermilion tilak stripe flanked by ash-white vibhuti lines", src="description / palette", tags=["tilak"], min=0.002),
+    dict(item="Rudraksha beads in the foreground", src="description", tags=["beads"], min=0.005),
+    dict(item="Fine exhaled breath vapour from the nostrils", src="vfx_requirements", tags=["breath"], min=0.0005),
+    dict(item="Intimate canted close-up with shallow DOF", src="camera_plan / vfx", cam=dict(lens_min=60, dof=True)),
+    dict(item="Warm ember-amber side/rim light grazing brow and fur against a dusty plum-smoke void", src="lighting_plan", visual=True),
+    dict(item="Bronze/terracotta skin, charcoal-umber fur, vermilion tilak, ash-white lines, muted plum background; hyper-real micro-detail", src="palette / style", visual=True),
 ]
-VISUAL = {5: "partial: ember rim and warm key grazing the fur and brow, dark plum void; skin reads as smooth plastic, no pore or bristle detail",
-          6: "partial: terracotta skin, umber particle fur, vermilion tilak with white vibhuti, plum background; the face is built from primitive blobs (no Hanuman asset), far from hyper-real"}
+VISUAL = {6: "partial: warm ember-amber key grazing the face and fur ruff against a muted plum void; the rim is more of a frontal glow than a grazing side rim",
+          7: "fail: palette is right (bronze skin, charcoal fur, vermilion tilak with ash lines, plum ground) but the primitive head reads as a round orange mask with a spiky ruff, not a hyper-real Hanuman face; needs a sculpted head asset"}
+HEAD = (0.0, 0.0, 1.6)
+CAM = (0.08, -0.78, 1.52)
 
 
 def build(k):
-    import bpy
-    from mathutils import Vector
-    rnd = random.Random(2)
+    rnd = random.Random(5)
     k.render_setup(samples=20, style="photoreal", exposure=0.0)
-    k.world_sky(zenith=(0.12, 0.05, 0.06), horizon=(0.3, 0.14, 0.15), ground=(0.08, 0.04, 0.04), strength=0.3)
-    smoke = k.mat_noise("smoke", (0.1, 0.04, 0.05), (0.45, 0.22, 0.24), scale=3, rough=1.0, bump=0.0)
-    k.plane("void", 4, 4, (0, 0.8, 0), smoke, rot=(90, 0, 0))
-    skin = k.mat_noise("skin", (0.16, 0.06, 0.035), (0.4, 0.2, 0.11), scale=60, rough=0.55, bump=0.6)
-    fur_m = k.mat_noise("fur", (0.03, 0.018, 0.012), (0.2, 0.11, 0.06), scale=20, rough=0.6)
-    # head: furred skull, bare face mask, protruding muzzle, heavy brow, closed lids
-    head = k.sphere("skull", 0.125, (0, 0.04, 0.02), fur_m, seg=48, scale=(1.0, 1.0, 1.1))
-    F = [k.sphere("mask", 0.105, (0, -0.035, 0.02), skin, seg=48, scale=(0.95, 0.7, 1.05)),
-         k.sphere("muzzle", 0.07, (0, -0.1, -0.05), skin, seg=32, scale=(1.15, 0.85, 0.8)),
-         k.sphere("brow", 0.05, (0, -0.095, 0.045), skin, seg=32, scale=(2.0, 0.6, 0.5)),
-         k.sphere("chin", 0.045, (0, -0.07, -0.1), skin, seg=24, scale=(1.3, 0.9, 0.7))]
-    lid = k.mat("lid", (0.18, 0.08, 0.04), 0.5)
+    k.world_sky(zenith=(0.05, 0.03, 0.05), horizon=(0.12, 0.07, 0.1), ground=(0.04, 0.03, 0.04), strength=1.0)
+    fur = k.mat_noise("fur", (0.04, 0.025, 0.018), (0.14, 0.08, 0.05), scale=90, rough=0.8, bump=1.0, detail=10)
+    skin = k.mat_noise("bronze_skin", (0.2, 0.09, 0.05), (0.34, 0.17, 0.09), scale=60, rough=0.45, bump=0.25, detail=8)
+    dark = k.mat("crease", (0.02, 0.01, 0.01), 0.6)
+    P = [k.sphere("skull", 0.12, (0, 0, 0), fur, seg=32, scale=(1, 1, 1.05)),
+         k.sphere("face_mask", 0.1, (0, -0.045, -0.005), skin, seg=32, scale=(0.95, 0.7, 1.0)),
+         k.sphere("muzzle", 0.07, (0, -0.11, -0.06), skin, seg=24, scale=(1.05, 1.0, 0.85)),
+         k.sphere("brow", 0.1, (0, -0.088, 0.032), skin, seg=24, scale=(0.85, 0.2, 0.13))]
     for sx in (-1, 1):
-        F.append(k.sphere(f"lid{sx}", 0.022, (sx * 0.038, -0.11, 0.022), lid, seg=16, scale=(1.3, 0.55, 0.6)))
-        F.append(k.box(f"lash{sx}", (0.04, 0.004, 0.003), (sx * 0.038, -0.123, 0.016), k.mat("lash", (0.02, 0.01, 0.01), 0.6)))
-        F.append(k.sphere(f"nostril{sx}", 0.008, (sx * 0.016, -0.165, -0.04), k.mat("nos", (0.04, 0.02, 0.015), 0.7), seg=10))
-    face = k.join(F, "face")
-    k.displace(face, 0.004, 0.02, 3)
-    k.tag(face, "face")
-    # particle fur on the skull + beard ruff
-    def furify(o, n, length, seed):
-        ps = o.modifiers.new("fur", "PARTICLE_SYSTEM").particle_system
-        st = ps.settings
-        st.type = "HAIR"; st.count = n; st.hair_length = length; st.use_advanced_hair = True
-        st.radius_scale = 0.0012; st.root_radius = 1.0; st.tip_radius = 0.15
-        st.child_type = "INTERPOLATED"; st.rendered_child_count = 8; st.child_percent = 4; st.child_radius = 0.02
-        st.roughness_2 = 0.03; st.kink = "CURL"; st.kink_amplitude = 0.004
-        st.material = 1
-        ps.seed = seed
-        vg = o.vertex_groups.new(name="furmask")       # no fur on the face side (normals toward camera, -Y)
-        for v in o.data.vertices:
-            w = max(0.0, min(1.0, (v.normal.y + 0.35) / 0.4))
-            if w > 0:
-                vg.add([v.index], w, "REPLACE")
-        ps.vertex_group_density = "furmask"
-        ps.vertex_group_length = "furmask"
-    head.data.materials.append(fur_m)
-    furify(head, 5000, 0.05, 1)
-    ruff = k.torus("ruff", 0.12, 0.05, (0, -0.01, -0.06), fur_m, seg=48, minor=16, scale=(1.05, 0.9, 1.0))
-    ruff.data.materials.append(fur_m)
-    furify(ruff, 4000, 0.06, 2)
-    k.tag(head, "fur"); k.tag(ruff, "fur")
-    # tilak: vermilion stripe up the forehead, white vibhuti lines either side (laid on the brow/mask curve)
-    red = k.mat("tilak", (0.75, 0.04, 0.02), 0.4)
-    ash = k.mat("vibhuti", (0.9, 0.88, 0.82), 0.8)
-    T = []
-    for i in range(8):
-        z = 0.06 + i * 0.011
-        y = -0.098 + (z - 0.06) ** 2 * 3.0 + i * 0.002
-        T.append(k.box(f"tr{i}", (0.012, 0.004, 0.012), (0, y - 0.004, z), red))
-        for sx in (-1, 1):
-            T.append(k.box(f"tw{i}{sx}", (0.005, 0.004, 0.012), (sx * 0.013, y - 0.002, z), ash))
-    k.tag(k.join(T, "tilak"), "tilak")
-    # rudraksha beads, crisp, slung across the foreground
-    bead = k.mat_noise("rudraksha", (0.12, 0.04, 0.02), (0.35, 0.15, 0.06), scale=120, rough=0.5, bump=1.0)
+        P.append(k.sphere(f"nostril{sx}", 0.008, (sx * 0.013, -0.152, -0.042), dark, seg=8))
+    P.append(k.cyl("mouth", 0.003, 0.06, (-0.03, -0.142, -0.088), dark, seg=6, rot=(0, 90, 0)))
+    for i in range(130):                                 # fur ruff framing the face
+        a = 2 * math.pi * i / 130 + rnd.uniform(-0.03, 0.03)
+        L = rnd.uniform(0.02, 0.045)
+        t = k.cyl(f"tuft{i}", 0.005, L, (0, 0, 0), fur, seg=6, r2=0.001)
+        d = (math.cos(a), -0.25, math.sin(a))
+        from mathutils import Vector
+        dv = Vector(d).normalized()
+        t.rotation_euler = dv.to_track_quat("Z", "Y").to_euler()
+        t.location = (math.cos(a) * rnd.uniform(0.09, 0.105), -0.04, math.sin(a) * rnd.uniform(0.1, 0.115) - 0.01)
+        P.append(t)
+    head = k.join(P, "hanuman_head")
+    E = []
+    for sx in (-1, 1):
+        E.append(k.sphere(f"lid{sx}", 0.022, (sx * 0.036, -0.116, 0.008), skin, seg=16, scale=(1.2, 0.5, 0.6)))
+        E.append(k.box(f"lash{sx}", (0.036, 0.004, 0.003), (sx * 0.036, -0.127, 0.002), dark))
+    eyes = k.join(E, "closed_eyes")
+    T = [k.box("tilak", (0.011, 0.012, 0.06), (0, -0.103, 0.078), k.mat("vermilion", (0.85, 0.05, 0.02), 0.4), rot=(-28, 0, 0))]
+    ash = k.mat("vibhuti", (0.85, 0.83, 0.78), 0.9)
+    for sx in (-1, 1):
+        T.append(k.box(f"vibhuti{sx}", (0.004, 0.012, 0.055), (sx * 0.015, -0.1, 0.076), ash, rot=(-28, 0, 0)))
+    tilak = k.join(T, "tilak")
+    for o in (head, eyes, tilak):
+        o.location = HEAD
+        o.rotation_euler = (math.radians(-25), math.radians(12), 0)
+    k.tag(head, "hanuman")
+    k.tag(eyes, "eyes")
+    k.tag(tilak, "tilak")
+    # rudraksha beads strung across the foreground (soft in DOF)
+    bead = k.mat_noise("rudraksha", (0.12, 0.05, 0.02), (0.28, 0.12, 0.05), scale=200, rough=0.6, bump=1.0)
     B = []
-    for i in range(16):
-        t = i / 15
-        x = -0.16 + 0.32 * t
-        B.append(k.sphere(f"bead{i}", 0.011, (x, -0.2, -0.13 + 0.06 * (2 * t - 1) ** 2), bead, seg=12))
-    k.tag(k.join(B, "beads"), "beads")
-    # breath vapour wisps from the nostrils
-    wm = k.glow_falloff("breath_m", (0.95, 0.85, 0.8), 0.35, 2.0)
-    for i in range(4):
-        sx = (-1, 1)[i % 2]
-        p0 = Vector((sx * 0.016, -0.17, -0.045))
-        pts = [p0 + Vector((sx * 0.01 * j + rnd.uniform(-0.004, 0.004), -0.025 * j, -0.012 * j)) for j in range(5)]
-        w = k.ribbon(f"breath{i}", pts, [0.002, 0.006, 0.01, 0.013, 0.015], wm, up=(1, 0, 0))
-        w.visible_shadow = False
-        k.tag(w, "breath")
-    # light: ember rim from the side/behind + low warm key + faint plum fill
-    k.light("AREA", (0.35, 0.25, 0.1), color=(1.0, 0.45, 0.15), energy=45, size=0.3, target=(0, 0, 0))
-    k.light("AREA", (-0.3, -0.35, 0.05), color=(1.0, 0.6, 0.35), energy=9, size=0.4, target=(0, -0.1, 0))
-    k.light("AREA", (0.0, -0.6, -0.3), color=(0.6, 0.35, 0.45), energy=3, size=1.0, target=(0, 0, 0))
-    k.camera((0.02, -1.05, 0.0), (0, 0, -0.005), lens=85, roll=90, dof_target=(0, -0.12, 0.02), fstop=2.0)
-    k.post(bloom=0.4, vignette=0.45, contrast=10, saturation=1.05, tint=(1.0, 0.82, 0.8, 0.08))
+    for i in range(14):
+        t = i / 13
+        B.append(k.sphere(f"bead{i}", 0.006, (-0.035 + 0.07 * t, -0.56, 1.512 + 0.01 * math.sin(math.pi * t)),
+                          bead, seg=12))
+    for o in B:
+        k.tag(o, "beads")
+    # breath vapour drifting from the nostrils
+    k.tag(k.motes((0.0, -0.21, 1.6), (0.025, 0.05, 0.025), n=120, r=(0.0007, 0.0018), color=(0.8, 0.75, 0.75), strength=0.4,
+                  seed=3, name="breath"), "breath")
+    # ember-amber side/rim key and a dim plum fill
+    k.light("AREA", (0.45, 0.15, 1.75), color=(1.0, 0.45, 0.12), energy=14, size=0.25, target=HEAD)
+    k.light("AREA", (0.3, -0.35, 1.55), color=(1.0, 0.6, 0.3), energy=4, size=0.2, target=HEAD)
+    k.light("AREA", (-0.5, -0.3, 1.6), color=(0.35, 0.22, 0.35), energy=3, size=0.6, target=HEAD)
+    k.camera(CAM, (0.0, -0.07, 1.63), lens=70, roll=90, dof_target=(0.0, -0.13, 1.63), fstop=2.8)
+    k.post(mist=(0.5, 2.0, (0.16, 0.1, 0.14), 0.3), bloom=0.4, bloom_threshold=0.9, vignette=0.4, contrast=10, grain=0.04)

@@ -1,0 +1,1063 @@
+{
+ "world": "Panchala",
+ "built_utc": "2026-12-11T07:40:37Z",
+ "build_s": 159.6,
+ "kit_pieces": 53,
+ "instances": 2267,
+ "unique_tris": 208782,
+ "scene_tris": 2685158,
+ "pieces": [
+  {
+   "tris": 96800,
+   "size_m": [
+    10000.0,
+    10000.0,
+    336.9
+   ],
+   "materials": [
+    "MAT_Grass"
+   ],
+   "notes": "4 km plain with the Ganga to the north and hills beyond",
+   "name": "land",
+   "mesh": "SM_land",
+   "instances": 1
+  },
+  {
+   "tris": 2,
+   "size_m": [
+    9000.0,
+    9000.0,
+    0.0
+   ],
+   "materials": [
+    "MAT_Water"
+   ],
+   "notes": "river / moat water plane",
+   "name": "water",
+   "mesh": "SM_water",
+   "instances": 1
+  },
+  {
+   "tris": 1744,
+   "size_m": [
+    112.0,
+    112.0,
+    0.96
+   ],
+   "materials": [
+    "MAT_Gold",
+    "MAT_Marble",
+    "MAT_Sandstone"
+   ],
+   "notes": "paved court 110 m, marble chequer",
+   "name": "court",
+   "mesh": "SM_court",
+   "instances": 1
+  },
+  {
+   "tris": 2164,
+   "size_m": [
+    24.1,
+    24.1,
+    1.35
+   ],
+   "materials": [
+    "MAT_Foliage",
+    "MAT_Gold",
+    "MAT_Marble",
+    "MAT_Pool",
+    "MAT_SilkPink"
+   ],
+   "notes": "stepped marble pool with mirror water, lotus pedestal",
+   "name": "mirror_pool",
+   "mesh": "SM_mirror_pool",
+   "instances": 1
+  },
+  {
+   "tris": 2136,
+   "size_m": [
+    0.98,
+    0.98,
+    26.5
+   ],
+   "materials": [
+    "MAT_Gold",
+    "MAT_Marigold",
+    "MAT_Red"
+   ],
+   "notes": "26 m mast of the machine",
+   "name": "target_pole",
+   "mesh": "SM_target_pole",
+   "instances": 1
+  },
+  {
+   "tris": 1412,
+   "size_m": [
+    5.74,
+    5.73,
+    1.42
+   ],
+   "materials": [
+    "MAT_Gold",
+    "MAT_Red"
+   ],
+   "notes": "revolving wheel (pivot at hub; rotate about Z), fish post on the rim at local +X",
+   "name": "target_wheel",
+   "mesh": "SM_target_wheel",
+   "instances": 1
+  },
+  {
+   "tris": 352,
+   "size_m": [
+    1.81,
+    0.26,
+    0.79
+   ],
+   "materials": [
+    "MAT_Enamel",
+    "MAT_Gold",
+    "MAT_Red"
+   ],
+   "notes": "golden fish mark (pivot under belly), mounted on the wheel rim so it circles as the wheel turns",
+   "name": "target_fish",
+   "mesh": "SM_target_fish",
+   "instances": 1
+  },
+  {
+   "tris": 876,
+   "size_m": [
+    7.2,
+    5.6,
+    2.76
+   ],
+   "materials": [
+    "MAT_Enamel",
+    "MAT_Gold",
+    "MAT_Marble",
+    "MAT_Red",
+    "MAT_SilkWhite",
+    "MAT_Wood"
+   ],
+   "notes": "the great bow on its stand, dais and quiver",
+   "name": "bow_stand",
+   "mesh": "SM_bow_stand",
+   "instances": 1
+  },
+  {
+   "tris": 11768,
+   "size_m": [
+    26.79,
+    26.79,
+    6.26
+   ],
+   "materials": [
+    "MAT_Gold",
+    "MAT_Marble",
+    "MAT_Marigold",
+    "MAT_SilkGreen",
+    "MAT_SilkPink",
+    "MAT_SilkRed",
+    "MAT_SilkSaffron",
+    "MAT_SilkWhite"
+   ],
+   "notes": "posts, garlands and flags round the pool",
+   "name": "garland_ring",
+   "mesh": "SM_garland_ring",
+   "instances": 1
+  },
+  {
+   "tris": 12032,
+   "size_m": [
+    48.48,
+    19.31,
+    17.18
+   ],
+   "materials": [
+    "MAT_Gold",
+    "MAT_Marble",
+    "MAT_Marigold",
+    "MAT_Plaster",
+    "MAT_Sandstone",
+    "MAT_Shadow",
+    "MAT_SilkBlue",
+    "MAT_SilkGreen",
+    "MAT_SilkPink",
+    "MAT_SilkRed",
+    "MAT_SilkSaffron",
+    "MAT_SilkWhite",
+    "MAT_Wood"
+   ],
+   "notes": "tiered stands + roofed royal gallery + striped canopy (half side)",
+   "name": "gallery_half",
+   "mesh": "SM_gallery_half",
+   "instances": 8
+  },
+  {
+   "tris": 1512,
+   "size_m": [
+    19.4,
+    19.4,
+    27.16
+   ],
+   "materials": [
+    "MAT_Gold",
+    "MAT_Marble",
+    "MAT_Plaster"
+   ],
+   "notes": "corner tower with gold dome",
+   "name": "gallery_corner",
+   "mesh": "SM_gallery_corner",
+   "instances": 4
+  },
+  {
+   "tris": 2424,
+   "size_m": [
+    17.0,
+    19.82,
+    24.09
+   ],
+   "materials": [
+    "MAT_Gold",
+    "MAT_Marble",
+    "MAT_Marigold",
+    "MAT_Plaster",
+    "MAT_Sandstone",
+    "MAT_Shadow",
+    "MAT_SilkRed"
+   ],
+   "notes": "arched gateway through the stands",
+   "name": "gate_arch",
+   "mesh": "SM_gate_arch",
+   "instances": 4
+  },
+  {
+   "tris": 7636,
+   "size_m": [
+    18.6,
+    17.9,
+    23.11
+   ],
+   "materials": [
+    "MAT_Gold",
+    "MAT_Marble",
+    "MAT_Marigold",
+    "MAT_Plaster",
+    "MAT_Red",
+    "MAT_SilkPink",
+    "MAT_SilkRed",
+    "MAT_SilkSaffron",
+    "MAT_SilkWhite"
+   ],
+   "notes": "Drupada's royal pavilion, north gap",
+   "name": "drupada_pavilion",
+   "mesh": "SM_drupada_pavilion",
+   "instances": 1
+  },
+  {
+   "tris": 726,
+   "size_m": [
+    6.4,
+    7.2,
+    8.18
+   ],
+   "materials": [
+    "MAT_Gold",
+    "MAT_Marble",
+    "MAT_Red",
+    "MAT_SilkRed",
+    "MAT_SilkSaffron"
+   ],
+   "notes": "visiting king's pavilion with silk canopy",
+   "name": "king_pavilion_0",
+   "mesh": "SM_king_pavilion_0",
+   "instances": 6
+  },
+  {
+   "tris": 1292,
+   "size_m": [
+    5.8,
+    6.9,
+    9.45
+   ],
+   "materials": [
+    "MAT_Gold",
+    "MAT_Marble",
+    "MAT_Red",
+    "MAT_SilkSaffron"
+   ],
+   "notes": "visiting king's pavilion with silk canopy",
+   "name": "king_pavilion_1",
+   "mesh": "SM_king_pavilion_1",
+   "instances": 6
+  },
+  {
+   "tris": 1348,
+   "size_m": [
+    6.0,
+    6.9,
+    7.95
+   ],
+   "materials": [
+    "MAT_Gold",
+    "MAT_Marble",
+    "MAT_Red",
+    "MAT_SilkGreen",
+    "MAT_SilkSaffron"
+   ],
+   "notes": "visiting king's pavilion with silk canopy",
+   "name": "king_pavilion_2",
+   "mesh": "SM_king_pavilion_2",
+   "instances": 4
+  },
+  {
+   "tris": 1348,
+   "size_m": [
+    6.0,
+    6.9,
+    7.95
+   ],
+   "materials": [
+    "MAT_Gold",
+    "MAT_Marble",
+    "MAT_Red",
+    "MAT_SilkRed",
+    "MAT_SilkSaffron"
+   ],
+   "notes": "visiting king's pavilion with silk canopy",
+   "name": "king_pavilion_5",
+   "mesh": "SM_king_pavilion_5",
+   "instances": 4
+  },
+  {
+   "tris": 726,
+   "size_m": [
+    6.4,
+    7.2,
+    8.18
+   ],
+   "materials": [
+    "MAT_Gold",
+    "MAT_Marble",
+    "MAT_Red",
+    "MAT_SilkBlue",
+    "MAT_SilkSaffron"
+   ],
+   "notes": "visiting king's pavilion with silk canopy",
+   "name": "king_pavilion_3",
+   "mesh": "SM_king_pavilion_3",
+   "instances": 5
+  },
+  {
+   "tris": 1292,
+   "size_m": [
+    5.8,
+    6.9,
+    9.45
+   ],
+   "materials": [
+    "MAT_Gold",
+    "MAT_Marble",
+    "MAT_Red",
+    "MAT_SilkPink",
+    "MAT_SilkSaffron"
+   ],
+   "notes": "visiting king's pavilion with silk canopy",
+   "name": "king_pavilion_4",
+   "mesh": "SM_king_pavilion_4",
+   "instances": 5
+  },
+  {
+   "tris": 342,
+   "size_m": [
+    40.6,
+    18.3,
+    11.1
+   ],
+   "materials": [
+    "MAT_Gold",
+    "MAT_Marble",
+    "MAT_Plaster",
+    "MAT_Sandstone",
+    "MAT_Shadow",
+    "MAT_Water"
+   ],
+   "notes": "40 m high wall + moat with an arched doorway",
+   "name": "enclosure_seg",
+   "mesh": "SM_enclosure_seg",
+   "instances": 16
+  },
+  {
+   "tris": 736,
+   "size_m": [
+    10.0,
+    10.0,
+    21.32
+   ],
+   "materials": [
+    "MAT_Gold",
+    "MAT_Marble",
+    "MAT_Plaster",
+    "MAT_Sandstone"
+   ],
+   "notes": "enclosure corner tower",
+   "name": "enclosure_corner",
+   "mesh": "SM_enclosure_corner",
+   "instances": 4
+  },
+  {
+   "tris": 2078,
+   "size_m": [
+    16.8,
+    18.85,
+    33.84
+   ],
+   "materials": [
+    "MAT_Gold",
+    "MAT_Sandstone",
+    "MAT_Shadow",
+    "MAT_SilkSaffron",
+    "MAT_Wood"
+   ],
+   "notes": "nagara temple (shared Mathura generator)",
+   "name": "temple",
+   "mesh": "SM_temple",
+   "instances": 9
+  },
+  {
+   "tris": 1300,
+   "size_m": [
+    9.13,
+    8.41,
+    12.13
+   ],
+   "materials": [
+    "MAT_Bark",
+    "MAT_Kadamba",
+    "MAT_Marigold"
+   ],
+   "notes": "kadamba",
+   "name": "kadamba_0",
+   "mesh": "SM_kadamba_0",
+   "instances": 138
+  },
+  {
+   "tris": 1500,
+   "size_m": [
+    21.53,
+    19.22,
+    15.97
+   ],
+   "materials": [
+    "MAT_Bark",
+    "MAT_Foliage"
+   ],
+   "notes": "broadleaf",
+   "name": "tree_0",
+   "mesh": "SM_tree_0",
+   "instances": 99
+  },
+  {
+   "tris": 1300,
+   "size_m": [
+    10.7,
+    9.46,
+    13.18
+   ],
+   "materials": [
+    "MAT_Bark",
+    "MAT_Kadamba",
+    "MAT_Marigold"
+   ],
+   "notes": "kadamba",
+   "name": "kadamba_1",
+   "mesh": "SM_kadamba_1",
+   "instances": 144
+  },
+  {
+   "tris": 1500,
+   "size_m": [
+    15.11,
+    15.88,
+    14.21
+   ],
+   "materials": [
+    "MAT_Bark",
+    "MAT_Foliage"
+   ],
+   "notes": "broadleaf",
+   "name": "tree_1",
+   "mesh": "SM_tree_1",
+   "instances": 104
+  },
+  {
+   "tris": 1300,
+   "size_m": [
+    10.84,
+    10.44,
+    13.11
+   ],
+   "materials": [
+    "MAT_Bark",
+    "MAT_Kadamba",
+    "MAT_Marigold"
+   ],
+   "notes": "kadamba",
+   "name": "kadamba_2",
+   "mesh": "SM_kadamba_2",
+   "instances": 129
+  },
+  {
+   "tris": 1500,
+   "size_m": [
+    16.24,
+    12.94,
+    13.93
+   ],
+   "materials": [
+    "MAT_Bark",
+    "MAT_Foliage"
+   ],
+   "notes": "broadleaf",
+   "name": "tree_2",
+   "mesh": "SM_tree_2",
+   "instances": 95
+  },
+  {
+   "tris": 1718,
+   "size_m": [
+    16.44,
+    18.52,
+    30.0
+   ],
+   "materials": [
+    "MAT_Gold",
+    "MAT_Marble",
+    "MAT_Plaster",
+    "MAT_Sandstone",
+    "MAT_Shadow",
+    "MAT_SilkSaffron",
+    "MAT_Wood"
+   ],
+   "notes": "white mansion variant",
+   "name": "mansion_0",
+   "mesh": "SM_mansion_0",
+   "instances": 22
+  },
+  {
+   "tris": 2242,
+   "size_m": [
+    19.85,
+    16.28,
+    20.82
+   ],
+   "materials": [
+    "MAT_Gold",
+    "MAT_Marble",
+    "MAT_Plaster",
+    "MAT_Sandstone",
+    "MAT_Shadow",
+    "MAT_SilkSaffron",
+    "MAT_Wood"
+   ],
+   "notes": "white mansion variant",
+   "name": "mansion_1",
+   "mesh": "SM_mansion_1",
+   "instances": 13
+  },
+  {
+   "tris": 2254,
+   "size_m": [
+    15.59,
+    14.14,
+    24.82
+   ],
+   "materials": [
+    "MAT_Gold",
+    "MAT_Marble",
+    "MAT_Plaster",
+    "MAT_Sandstone",
+    "MAT_Shadow",
+    "MAT_SilkSaffron",
+    "MAT_Wood"
+   ],
+   "notes": "white mansion variant",
+   "name": "mansion_2",
+   "mesh": "SM_mansion_2",
+   "instances": 16
+  },
+  {
+   "tris": 1814,
+   "size_m": [
+    17.53,
+    17.48,
+    31.4
+   ],
+   "materials": [
+    "MAT_Gold",
+    "MAT_Marble",
+    "MAT_Plaster",
+    "MAT_Sandstone",
+    "MAT_Shadow",
+    "MAT_SilkSaffron",
+    "MAT_Wood"
+   ],
+   "notes": "white mansion variant",
+   "name": "mansion_3",
+   "mesh": "SM_mansion_3",
+   "instances": 34
+  },
+  {
+   "tris": 2146,
+   "size_m": [
+    16.11,
+    17.27,
+    20.82
+   ],
+   "materials": [
+    "MAT_Gold",
+    "MAT_Marble",
+    "MAT_Plaster",
+    "MAT_Sandstone",
+    "MAT_Shadow",
+    "MAT_SilkSaffron",
+    "MAT_Wood"
+   ],
+   "notes": "white mansion variant",
+   "name": "mansion_4",
+   "mesh": "SM_mansion_4",
+   "instances": 19
+  },
+  {
+   "tris": 2542,
+   "size_m": [
+    21.44,
+    17.32,
+    24.82
+   ],
+   "materials": [
+    "MAT_Gold",
+    "MAT_Marble",
+    "MAT_Plaster",
+    "MAT_Sandstone",
+    "MAT_Shadow",
+    "MAT_SilkSaffron",
+    "MAT_Wood"
+   ],
+   "notes": "white mansion variant",
+   "name": "mansion_5",
+   "mesh": "SM_mansion_5",
+   "instances": 26
+  },
+  {
+   "tris": 19368,
+   "size_m": [
+    163.44,
+    163.44,
+    47.42
+   ],
+   "materials": [
+    "MAT_Gold",
+    "MAT_Marble",
+    "MAT_Plaster",
+    "MAT_Sandstone",
+    "MAT_Shadow"
+   ],
+   "notes": "Drupada's palace complex",
+   "name": "palace",
+   "mesh": "SM_palace",
+   "instances": 1
+  },
+  {
+   "tris": 192,
+   "size_m": [
+    40.6,
+    9.0,
+    13.6
+   ],
+   "materials": [
+    "MAT_Gold",
+    "MAT_Plaster",
+    "MAT_Sandstone",
+    "MAT_Shadow"
+   ],
+   "notes": "40 m white rampart on a sandstone base, merlons, gold band",
+   "name": "city_wall_seg",
+   "mesh": "SM_city_wall_seg",
+   "instances": 56
+  },
+  {
+   "tris": 1072,
+   "size_m": [
+    15.68,
+    15.68,
+    20.48
+   ],
+   "materials": [
+    "MAT_Gold",
+    "MAT_Marble",
+    "MAT_Plaster",
+    "MAT_Sandstone"
+   ],
+   "notes": "round rampart bastion with a chhatri",
+   "name": "city_bastion",
+   "mesh": "SM_city_bastion",
+   "instances": 20
+  },
+  {
+   "tris": 4768,
+   "size_m": [
+    36.0,
+    14.0,
+    35.05
+   ],
+   "materials": [
+    "MAT_Gold",
+    "MAT_Marble",
+    "MAT_Marigold",
+    "MAT_Plaster",
+    "MAT_Sandstone",
+    "MAT_Shadow",
+    "MAT_SilkRed",
+    "MAT_SilkSaffron"
+   ],
+   "notes": "Kampilya city gate: twin towers, arch, gold-vaulted upper hall",
+   "name": "city_gate",
+   "mesh": "SM_city_gate",
+   "instances": 4
+  },
+  {
+   "tris": 1276,
+   "size_m": [
+    13.03,
+    11.88,
+    12.16
+   ],
+   "materials": [
+    "MAT_Gold",
+    "MAT_Plaster",
+    "MAT_Sandstone",
+    "MAT_Shadow",
+    "MAT_Terracotta"
+   ],
+   "notes": "town house variant (shared Mathura generator)",
+   "name": "house_0",
+   "mesh": "SM_house_0",
+   "instances": 101
+  },
+  {
+   "tris": 724,
+   "size_m": [
+    11.46,
+    12.75,
+    15.61
+   ],
+   "materials": [
+    "MAT_Sandstone",
+    "MAT_Shadow",
+    "MAT_Terracotta",
+    "MAT_Wood"
+   ],
+   "notes": "town house variant (shared Mathura generator)",
+   "name": "house_1",
+   "mesh": "SM_house_1",
+   "instances": 111
+  },
+  {
+   "tris": 1654,
+   "size_m": [
+    15.57,
+    10.38,
+    17.56
+   ],
+   "materials": [
+    "MAT_Gold",
+    "MAT_Plaster",
+    "MAT_Sandstone",
+    "MAT_Shadow",
+    "MAT_Thatch",
+    "MAT_Wood"
+   ],
+   "notes": "town house variant (shared Mathura generator)",
+   "name": "house_2",
+   "mesh": "SM_house_2",
+   "instances": 113
+  },
+  {
+   "tris": 1276,
+   "size_m": [
+    12.74,
+    11.53,
+    12.02
+   ],
+   "materials": [
+    "MAT_Gold",
+    "MAT_Sandstone",
+    "MAT_Shadow",
+    "MAT_Terracotta",
+    "MAT_Thatch"
+   ],
+   "notes": "town house variant (shared Mathura generator)",
+   "name": "house_3",
+   "mesh": "SM_house_3",
+   "instances": 119
+  },
+  {
+   "tris": 836,
+   "size_m": [
+    12.72,
+    11.68,
+    15.36
+   ],
+   "materials": [
+    "MAT_Plaster",
+    "MAT_Sandstone",
+    "MAT_Shadow",
+    "MAT_Terracotta",
+    "MAT_Wood"
+   ],
+   "notes": "town house variant (shared Mathura generator)",
+   "name": "house_4",
+   "mesh": "SM_house_4",
+   "instances": 103
+  },
+  {
+   "tris": 1206,
+   "size_m": [
+    10.76,
+    9.59,
+    17.29
+   ],
+   "materials": [
+    "MAT_Gold",
+    "MAT_Sandstone",
+    "MAT_Shadow",
+    "MAT_Terracotta",
+    "MAT_Wood"
+   ],
+   "notes": "town house variant (shared Mathura generator)",
+   "name": "house_5",
+   "mesh": "SM_house_5",
+   "instances": 111
+  },
+  {
+   "tris": 26,
+   "size_m": [
+    40.4,
+    15.2,
+    0.8
+   ],
+   "materials": [
+    "MAT_Sandstone",
+    "MAT_Water"
+   ],
+   "notes": "40 m of city moat with sandstone kerbs",
+   "name": "city_moat_seg",
+   "mesh": "SM_city_moat_seg",
+   "instances": 64
+  },
+  {
+   "tris": 26,
+   "size_m": [
+    15.4,
+    15.4,
+    0.8
+   ],
+   "materials": [
+    "MAT_Sandstone",
+    "MAT_Water"
+   ],
+   "notes": "moat corner square",
+   "name": "city_moat_corner",
+   "mesh": "SM_city_moat_corner",
+   "instances": 4
+  },
+  {
+   "tris": 180,
+   "size_m": [
+    60.6,
+    36.6,
+    0.44
+   ],
+   "materials": [
+    "MAT_Earth",
+    "MAT_Grass",
+    "MAT_Reed",
+    "MAT_Thatch"
+   ],
+   "notes": "cultivated plot: crop strips and bunds",
+   "name": "field_0",
+   "mesh": "SM_field_0",
+   "instances": 97
+  },
+  {
+   "tris": 180,
+   "size_m": [
+    60.6,
+    36.6,
+    0.44
+   ],
+   "materials": [
+    "MAT_Earth",
+    "MAT_Reed",
+    "MAT_Thatch"
+   ],
+   "notes": "cultivated plot: crop strips and bunds",
+   "name": "field_1",
+   "mesh": "SM_field_1",
+   "instances": 105
+  },
+  {
+   "tris": 180,
+   "size_m": [
+    60.6,
+    36.6,
+    0.44
+   ],
+   "materials": [
+    "MAT_Earth",
+    "MAT_Grass",
+    "MAT_Reed"
+   ],
+   "notes": "cultivated plot: crop strips and bunds",
+   "name": "field_2",
+   "mesh": "SM_field_2",
+   "instances": 122
+  },
+  {
+   "tris": 404,
+   "size_m": [
+    6.68,
+    6.74,
+    14.29
+   ],
+   "materials": [
+    "MAT_Bark",
+    "MAT_Foliage"
+   ],
+   "notes": "tal palm",
+   "name": "palm",
+   "mesh": "SM_palm",
+   "instances": 60
+  },
+  {
+   "tris": 2484,
+   "size_m": [
+    30.55,
+    30.34,
+    23.75
+   ],
+   "materials": [
+    "MAT_Bark",
+    "MAT_Foliage"
+   ],
+   "notes": "banyan",
+   "name": "banyan",
+   "mesh": "SM_banyan",
+   "instances": 59
+  },
+  {
+   "tris": 720,
+   "size_m": [
+    8.07,
+    4.74,
+    2.2
+   ],
+   "materials": [
+    "MAT_Reed"
+   ],
+   "notes": "reeds",
+   "name": "reeds",
+   "mesh": "SM_reeds",
+   "instances": 90
+  },
+  {
+   "tris": 348,
+   "size_m": [
+    0.99,
+    0.62,
+    1.82
+   ],
+   "materials": [
+    "MAT_SilkRed",
+    "MAT_Terracotta"
+   ],
+   "notes": "faceless scale figure",
+   "name": "mannequin",
+   "mesh": "SM_mannequin",
+   "instances": 3
+  }
+ ],
+ "renders": [
+  {
+   "name": "wide",
+   "file": "renders/Panchala_wide.jpg",
+   "seconds": 233.0,
+   "samples": 24,
+   "res": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "under_fish",
+   "file": "renders/Panchala_under_fish.jpg",
+   "seconds": 50.8,
+   "samples": 24,
+   "res": [
+    1280,
+    720
+   ]
+  },
+  {
+   "name": "city",
+   "file": "renders/Panchala_city.jpg",
+   "seconds": 157.4,
+   "samples": 24,
+   "res": [
+    1280,
+    720
+   ]
+  }
+ ],
+ "cameras": {
+  "wide": {
+   "loc": [
+    78.0,
+    -152.0,
+    44.0
+   ],
+   "target": [
+    -4.0,
+    -2.0,
+    4.0
+   ],
+   "lens": 26
+  },
+  "under_fish": {
+   "loc": [
+    1.6,
+    -22.8,
+    1.5
+   ],
+   "target": [
+    0.0,
+    0.0,
+    16.0
+   ],
+   "lens": 20
+  },
+  "city": {
+   "loc": [
+    -930.0,
+    -900.0,
+    62.0
+   ],
+   "target": [
+    -380.0,
+    -360.0,
+    0.0
+   ],
+   "lens": 30
+  }
+ }
+}

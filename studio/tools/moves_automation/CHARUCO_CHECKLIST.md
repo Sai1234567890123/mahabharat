@@ -47,14 +47,14 @@ What this list does not know for sure: the exact board FreeMoCap expects in the 
 | Check | Good | Redo if | Where it shows |
 |---|---|---|---|
 | Both clips 60 fps and constant frame rate | 60.00 fps, same on both | any 59.94/variable, or a 30 fps clip | `ffprobe` per clip |
-| Sync clap found in both phones | offset found, confidence over 0.6 | no clap, or the two methods disagree by over 2 frames | `freemocap_io.camera_offsets` |
-| Cameras in sync after trimming (or FreeMoCap's audio sync) | 0 +- 1 frame | more than 1 frame | same, re-run on the synced 2-D data |
+| Sync clap found | `sync.clap_s` set in the report (it stays empty when a `take.json` sets the start by hand), and each phone's offset found with confidence over 0.6 *our rule* | no clap found, or a phone's confidence under 0.6 | report `sync`, `cameras.offsets` (`freemocap_io.camera_offsets`) |
+| Cameras in sync after trimming (or FreeMoCap's audio sync) | every `offset_frames` 0 +- 1 | more than 1 frame: trim with the report's `cameras.ffmpeg_trim` lines, then re-run FreeMoCap | report `cameras` (only when FreeMoCap wrote its 2-D file) |
 | Calibration reprojection error (FreeMoCap prints it) | under 1 px *our rule* | over 3 px *our rule* (1 to 3 px: usable, check the bone lengths) | FreeMoCap calibration log |
 | Board square size in 3-D matches the ruler | within 2 % *our rule* | over 5 % | spot check in the FreeMoCap 3-D view |
-| Body tracked in both views | under 5 % of frames with a lost point | over 15 % lost, or one gap over 0.2 s on a hand | report `clean.gap_pct`, `long_gaps` |
+| Body tracked in both views | `clean.gap_pct` under 5 % *our rule* | over 15 %, or any entry in `clean.long_gaps` (a gap over 0.2 s, which also makes the status `warn`) | report `clean.gap_pct`, `clean.long_gaps` |
 | Rigid bones stay rigid | upper arm, forearm, thigh, shin length varies under 5 % | over 10 % | report `bone_length_cv_pct` |
-| Feet planted where they should be | slide under 2 cm before the foot lock | over 5 cm (a camera moved, or bad sync) | report `feet` |
-| The move itself | all checks pass | any fail: look at which one | report `checks` |
+| Feet planted where they should be | `slide_max_cm_before` under 2 cm | over 5 cm (a camera moved, or bad sync) | report `feet` |
+| The move itself | `status` is `pass` (all checks pass) | `fail`, or a `warn` you don't like: look at which check failed | report `status`, `checks` (one line per move in `session_report.md`) |
 
 The acceptance checks for each move (in `moves_map.py`) include, for example: draw hand within 12 cm of the cheek at the hold of move 2, a hold of at least 1.5 s, bow arm straight (elbow at least 155 degrees) and pointing at the target, a knee on the floor at the end of move 5.
 
@@ -77,4 +77,4 @@ Copy this table into a `takes.md` next to the clips. One row per take; mark the 
 
 ## 7. Folders on the PC
 
-One folder per move, named as in the table (only `move01_salute/` is spelled out in NEXT_TASKS; the others follow it, and the pipeline also accepts any folder starting with `move02`, `move03`...). Inside each: the two phone clips of the take you keep (`A.mp4`, `B.mp4`), and after FreeMoCap has run, its session output (`output_data/mediapipe_body_3d_xyz.npy`). The calibration clips go in a `calibration/` folder next to them. If you want to fix the start or end of a take by hand, add a `take.json` in the move folder: `{"start_s": 1.2, "end_s": 6.0, "mirror": false, "notes": "take 2"}`.
+One folder per move, named as in the table (only `move01_salute/` is spelled out in NEXT_TASKS; the others follow it, and the pipeline also accepts any folder starting with `move02`, `move03`...). Inside each: the two phone clips of the take you keep (`A.mp4`, `B.mp4`), and after FreeMoCap has run, its session output (`output_data/mediapipe_body_3d_xyz.npy`; the retarget looks for it anywhere inside the move folder, so FreeMoCap's own session subfolder is fine). Keep only the session of the take you keep in each move folder: if there are several, the retarget takes the first one in name order. The calibration clips go in a `calibration/` folder next to them. If you want to fix the start or end of a take by hand, add a `take.json` in the move folder: `{"start_s": 1.2, "end_s": 6.0, "mirror": false, "notes": "take 2"}`.

@@ -1,0 +1,30 @@
+name: Task
+description: One piece of work for one lane. A Claude session claims it, does it on one branch and opens one PR.
+title: "[P?] "
+labels: ["task"]
+body:
+  - type: dropdown
+    id: lane
+    attributes:
+      label: Lane
+      description: Which account does this. Folders per lane are in .github/lanes.json.
+      options:
+        - L0 Lead and integrator (Claude Duet)
+        - P1 Concept rebuild (Pro 1)
+        - P2 Worlds and assets (Pro 2)
+        - P3 Series episodes and cast (Pro 3)
+        - P4 Production hub and QA (Pro 4)
+    validations:
+      required: true
+  - type: textarea
+    id: goal
+    attributes:
+      label: Goal and done-when
+      description: What to make, and how we know it is finished.
+    validations:
+      required: true
+  - type: textarea
+    id: refs
+    attributes:
+      label: Files and references
+      description: Paths to start from, and anything it waits on.

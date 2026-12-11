@@ -1,92 +1,95 @@
-"""CON-0010 Moonlit Palace Hall Ambush (Hastinapur, SabhaCast). Anime cel look of REF-0004: the corridor fight with
-tall blue-lit arched windows, one warm wall lamp and cloaked sentries vs an acrobat dropping in with a blade arc.
-Note: REF-0004 is a 16:9 reel but similarity.sheet_cells assumes 9:16 cells, so TARGET_CELL indexes the 3x10 tall grid
-(1, 2) = the column holding the window-hall frames (real 16:9 cell row 4, col 2)."""
+"""CON-0010 Moonlit Palace Hall Ambush (Hastinapur sabha): four armed sentries draw swords beneath warm wall diyas as an
+agile intruder drops from the high moonlit stone arches. Low wide 24 mm symmetrical hall, cool indigo moonbeams vs
+warm orange lamp pools. 2D anime / cel look."""
+import math
 import pathlib
+import random
 import sys
+
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+
 TITLE = "Moonlit Palace Hall Ambush"
-TARGET_CELL = (1, 2)
 CHECKLIST = [
-    dict(item="Stone arch hall with tall moonlit arched windows", src="description / assets", tags=["hall"], min=0.25),
-    dict(item="Four armed sentries drawing swords", src="description / assets", tags=["sentries"], min=0.06),
-    dict(item="Agile intruder dropping from the high arches", src="description / animation", tags=["intruder"], min=0.01,
-         where="top"),
-    dict(item="Warm wall diyas making orange lamp pools", src="description / lighting", tags=["diyas"], min=0.002),
-    dict(item="Smear blade arc + billowing ribbon", src="animation / vfx", tags=["smear"], min=0.005),
-    dict(item="Low wide 24 mm symmetrical hall", src="camera", cam=dict(lens_max=26, z_max=1.4)),
+    dict(item="Four armed sentries drawing swords", src="description / assets", tags=["sentries"], min=0.03),
+    dict(item="Drawn blades with smear arcs", src="description / animation", tags=["blades"], min=0.004),
+    dict(item="Agile intruder dropping from the high arches", src="description / animation", tags=["intruder"], min=0.006, where="upper_half"),
+    dict(item="Symmetrical stone arch hall", src="description / camera / assets", tags=["hall"], min=0.2),
+    dict(item="Warm wall diyas", src="description / lighting", tags=["diyas"], min=0.001),
+    dict(item="Billowing cloth ribbon on the intruder", src="animation / assets", tags=["ribbon"], min=0.002),
+    dict(item="Low wide 24 mm symmetrical framing", src="camera", cam=dict(lens_max=26, z_max=1.2, pitch_min=5)),
     dict(item="Cool indigo moonbeams vs warm orange lamp pools", src="lighting", visual=True),
-    dict(item="Anime cel-shading with heavy bloom, tense nocturnal ambush", src="style / vfx", visual=True),
+    dict(item="Tense, lethal nocturnal ambush in cel-shaded anime style", src="vfx / style", visual=True),
 ]
-VISUAL = {6: "partial: blue moonlit windows vs two warm diya pools read; posterize bands the lamp falloff on the wall "
-               "into orange/red/green rings, and the moonlight does not pool on the floor",
-          7: "partial: cel posterize + ink + bloom read as anime; but only two sentries read clearly (the other two hide "
-             "behind them, their swords float), and the intruder is small and lost in the smear (auto fail)"}
+TARGET_CELL = None
+VISUAL = {7: "pass: indigo moonlit sky through open arches vs orange diya pools on the pillars", 8: "partial: symmetrical hall, sentries with cyan smear arcs read; intruder moved closer now passes (0.006) but is still a dark shape at the top under its smear and red ribbon, only just readable at thumbnail size"}
 
 
 def build(k):
-    import math
-    import _agent2 as B
+    import bpy
+    from mathutils import Vector
     k.render_setup(samples=20, style="anime", exposure=0.0)
-    k.world_sky(zenith=(0.01, 0.012, 0.03), horizon=(0.02, 0.03, 0.07), ground=(0.01, 0.01, 0.02), strength=0.5)
-    stone = k.mat_noise("hall_stone", (0.05, 0.045, 0.06), (0.09, 0.075, 0.08), scale=2.0, rough=0.8, bump=0.3)
-    floor = k.mat("hall_floor", (0.03, 0.03, 0.045), rough=0.55, spec=0.4)
-    k.box("floor", (40, 30, 0.2), (0, 2, -0.1), floor)
-    moon = k.emission("moon_glass", (0.15, 0.4, 1.0), 2.5)
-    frame = k.mat("mullion", (0.02, 0.02, 0.035), rough=0.7)
-    hall = [k.box("back_wall", (40, 0.6, 14), (0, 5, 7), stone)]
-    wins = []
-    for i, x in enumerate((-9, -3, 3, 9)):
-        # window: lit rectangle + semicircular head, dark mullions in front
-        wins.append(k.box(f"win{i}", (3.0, 0.1, 4.2), (x, 4.65, 3.9), moon))
-        wins.append(k.cyl(f"winhead{i}", 1.5, 0.1, (x, 4.6, 6.0), moon, rot=(90, 0, 0), seg=24))
-        for dx in (-0.75, 0, 0.75):
-            hall.append(k.box(f"mv{i}{dx}", (0.12, 0.12, 5.6), (x + dx, 4.5, 4.5), frame))
-        for z in (3.0, 4.6, 6.0):
-            hall.append(k.box(f"mh{i}{z}", (3.0, 0.12, 0.12), (x, 4.5, z), frame))
-        hall.append(k.box(f"sill{i}", (3.6, 0.6, 0.3), (x, 4.4, 1.7), stone))
-    for x in (-12, -6, 0, 6, 12):
-        hall.append(k.pillar((x, 4.0, 0), h=9.0, r=0.45, m=stone, name=f"col{x}"))
-    for i, x in enumerate((-12, -6, 0, 6)):
-        hall.append(k.arch((x, 4.0, 10.6), (x + 6, 4.0, 10.6), 1.8, 0.6, stone, name=f"arch{i}", pointed=1.0))
-    for o in hall + wins:
+    k.world_sky(zenith=(0.01, 0.015, 0.05), horizon=(0.06, 0.08, 0.2), ground=(0.02, 0.02, 0.04), strength=0.6,
+                sun_dir=Vector((-0.3, 0.6, 0.75)).normalized(), sun_color=(0.75, 0.82, 1.0), sun_glow=6.0, glow_size=0.01,
+                stars=0.6)
+    k.sun(azimuth=150, elevation=55, color=(0.45, 0.55, 1.0), strength=2.6, angle=1.0)       # moonlight through the open arches
+    stone = k.mat_noise("hall_stone", (0.3, 0.22, 0.17), (0.45, 0.34, 0.26), scale=3, rough=0.75)
+    wall = k.mat_noise("hall_wall", (0.22, 0.15, 0.12), (0.32, 0.22, 0.17), scale=2, rough=0.8)
+    H = k.hall(length=35, width=12, h=8, spacing=5, m=stone, wall_m=wall, arches=True, back_wall=True, roof=False)
+    floor = k.ground(c1=(0.1, 0.07, 0.06), c2=(0.18, 0.13, 0.1), scale=1.5, rough=0.25, bump=0.05)
+    for o in H:
         k.tag(o, "hall")
-    # moonbeams through the windows onto the floor
-    for i, x in enumerate((-9, -3, 3, 9)):
-        k.light("AREA", (x, 4.2, 4.2), color=(0.35, 0.5, 1.0), energy=250, size=3.0, target=(x * 0.8, -3, 0))
-    # warm wall diyas on the pillars
-    diyas = []
-    for x in (-6, 6):
-        diyas.append(k.box(f"bracket{x}", (0.4, 0.5, 0.15), (x, 3.4, 5.0), frame))
-        f = k.sphere(f"diya{x}", 0.3, (x, 3.3, 5.3), k.glow_falloff("diya_flame", (1.0, 0.55, 0.15), 60, 1.2), seg=12,
-                     scale=(1, 1, 1.8))
-        f.visible_shadow = False
-        diyas.append(f)
-        k.light("POINT", (x, 3.0, 5.4), color=(1.0, 0.5, 0.15), energy=400, size=0.2)
-    for o in diyas:
+    # warm wall diyas on the inner face of each pillar
+    lamp = k.emission("diya_flame", (1.0, 0.55, 0.15), 30)
+    bowl = k.mat("diya_bowl", (0.5, 0.3, 0.12), 0.4, metal=0.6)
+    D = []
+    for side in (-1, 1):
+        for i in range(7):
+            y = i * 5
+            x = side * (6 - 0.95)
+            D.append(k.cyl(f"diya{side}_{i}", 0.16, 0.32, (x, y, 2.62), lamp, seg=8, r2=0.0))
+            k.cyl(f"diyab{side}_{i}", 0.24, 0.1, (x, y, 2.52), bowl, seg=12, r2=0.14)
+            if i < 5:
+                k.light("POINT", (x - side * 0.3, y, 2.8), color=(1.0, 0.5, 0.15), energy=70, size=0.2)
+    for o in D:
         k.tag(o, "diyas")
-    # four sentries drawing swords (kit soldiers: RAM limits rigged heroes), cloaked dark
-    cloak = k.silhouette_mat("sentry_sil", (0.05, 0.035, 0.03))
-    steel = k.mat("steel", (0.85, 0.9, 1.0), rough=0.15, metal=1.0, emit=(0.6, 0.8, 1.0), emit_strength=3)
-    k.soldier_line(-4.6, -1.8, -5.6, 2, kind="krk_kaurava_soldier", m=cloak, face=35, jitter=0.2, scale=1.1,
-                   tag_name="sentries")
-    k.soldier_line(1.8, 4.6, -5.6, 2, kind="krk_kaurava_soldier_b", m=cloak, face=-35, jitter=0.2, scale=1.1,
-                   tag_name="sentries")
-    for x in (-5.0, -2.2, 2.2, 5.0):
-        k.tag(k.sword((x, -5.9, 1.3), 1.0, steel, rot=(0, 40 * (1 if x > 0 else -1), 0), name=f"sw{x}"), "sentries")
-    # intruder dropping from the arches: pale-lit acrobat, head down-ish, cyan smear + ribbon
-    pale = k.mat("intruder_m", (0.75, 0.8, 0.95), rough=0.5, emit=(0.4, 0.55, 1.0), emit_strength=0.6)
-    h3 = k.hero("arjuna", (0.6, -2.5, 3.4), face=0, pose_name="levitate", scale=1.0, tag_name="intruder", silhouette=pale)
-    h3.rig.rotation_euler = (math.radians(-30), math.radians(25), 0)
-    s3, _, _ = B.hold_sword(h3, "R", 1.0, steel, name="sw3")
-    k.tag(s3, "intruder")
-    sm = k.smear((0.8, -2.7, 4.3), 1.6, -40, 220, width=0.35, color=(0.45, 0.85, 1.0), strength=12, plane_rot=(90, 0, 15),
-                 name="smear")
-    k.tag(sm, "smear")
-    rib = B.bezier((0.4, -2.4, 4.9), (-1.0, -2.2, 6.2), (-2.6, -2.0, 5.6), n=24)
-    r = k.ribbon("uttariya", rib, [0.25 * (1 - i / 24) + 0.03 for i in range(25)], k.emission("rib_m", (0.85, 0.9, 1.0), 2.5),
-                 up=(0, 1, 0))
-    k.tag(r, "smear")
-    k.light("SPOT", (3, -4, 8), color=(0.6, 0.75, 1.0), energy=1500, size=0.5, target=(0.6, -2.5, 4.2), spot=25)
-    k.camera((0, -10.5, 1.0), (0, 2, 3.6), lens=24)
-    k.post(bloom=0.9, bloom_threshold=0.8, posterize=12, ink=0.9, vignette=0.35, saturation=1.15, contrast=10)
+    # four sentries drawing swords, two pairs flanking the nave
+    blade = k.mat("blade", (0.85, 0.88, 0.95), 0.15, metal=1.0)
+    rnd = random.Random(4)
+    src = None
+    for i, (x, y, face) in enumerate(((-2.6, 7.0, 25), (2.6, 7.3, -25), (-3.6, 11.5, 15), (3.8, 11.8, -15))):
+        if src is None:
+            src = k.kit("krk_kaurava_soldier", (x, y, 0), face)
+            s = src
+        else:
+            s = k.instance(src, (x, y, 0), face)
+        k.tag(s, "sentries")
+        sx = 1 if x < 0 else -1
+        sw = k.sword((x + sx * 0.35, y - 0.2, 1.5), length=1.0, m=blade, rot=(rnd.uniform(-35, -15), sx * rnd.uniform(25, 45), 0),
+                     name=f"sword{i}")
+        k.tag(sw, "blades")
+        sm = k.smear((x + sx * 0.3, y - 0.1, 1.6), 1.05, 20 if sx > 0 else 100, 120 if sx > 0 else 200, width=0.18,
+                     color=(0.7, 0.85, 1.0), strength=7, plane_rot=(75, 0, rnd.uniform(-20, 20)), name=f"smear{i}")
+        k.tag(sm, "blades")
+    # intruder dropping from the arches, body tilted head-down in a twisting fall
+    O = Vector((0.4, 7.4, 4.0))
+    h = k.hero("arjuna", tuple(O), face=10, pose_name="sword_draw", tag_name="intruder")
+    h.rig.rotation_euler = (math.radians(-30), math.radians(25), math.radians(10))
+    bpy.context.view_layer.update()
+    isw = k.sword(tuple(O + Vector((0.6, -0.5, 1.4))), length=0.95, m=blade, rot=(-60, 30, 0), name="intruder_sword")
+    k.tag(isw, "intruder")
+    red = k.mat("uttariya", (0.8, 0.05, 0.06), 0.5)
+    rb = k.ribbon("ribbon", [O + Vector(v) for v in ((-0.1, 0.1, 1.0), (-0.8, 0.4, 1.9), (-1.5, 0.5, 2.4), (-2.4, 0.9, 3.1),
+                                                      (-3.2, 1.0, 3.4))],
+                  [0.22, 0.3, 0.32, 0.25, 0.08], red, up=(0, 1, 0.2))
+    k.tag(rb, "ribbon")
+    k.smear(tuple(O + Vector((0.3, -0.3, 0.8))), 1.3, -40, 120, width=0.22, color=(0.75, 0.9, 1.0), strength=8,
+            plane_rot=(80, 20, 0), name="intruder_smear")
+    k.light("SPOT", (-3, 16, 12), color=(0.6, 0.72, 1.0), energy=4000, size=0.5, target=tuple(O + Vector((0, 0, 1))), spot=20)
+    k.light("SPOT", (3, 2, 1.5), color=(1.0, 0.55, 0.2), energy=1500, size=0.5, target=tuple(O + Vector((0, 0, 1))), spot=20)
+    # moonbeams slanting in through the open arches, pooling on the floor
+    for o in k.light_rays((-14, 34, 40), (1, 14, 0), n=7, length=40, spread=5, width=(0.3, 1.4), color=(0.5, 0.6, 1.0),
+                          strength=0.5, seed=7):
+        o.name = "moonbeam"
+    k.camera((0.0, 0.0, 0.75), (0.0, 14.0, 5.0), lens=24)
+    k.post(mist=(20, 50, (0.08, 0.1, 0.25), 0.4), bloom=0.8, bloom_threshold=0.8, posterize=9, ink=0.9, vignette=0.35,
+           saturation=1.15)

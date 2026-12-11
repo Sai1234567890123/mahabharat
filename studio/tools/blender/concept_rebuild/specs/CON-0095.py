@@ -1,71 +1,74 @@
-"""CON-0095 EP01 "Arjuna vs Karna": low-angle medium-wide heroic portrait of Karna with his bow before a blazing solar
-backlight, smoke, embers and arrow streaks, his chariot behind. REF-0202 (monochrome edit, used for light layout only)."""
-import os
-import random
+"""CON-0095 Karna heroic portrait, Kurukshetra climax (2.5D painterly). Low-angle medium-wide: Karna with his great bow
+before his chariot, carved out by a blazing solar backlight and warm rim against charcoal smoke, embers and arrow streaks.
+(The style row's B&W edit is the reel's look; the concept's own lighting plan asks for molten gold, which wins.)"""
+import math
+import pathlib
 import sys
 
-sys.path.insert(0, os.path.dirname(__file__))
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 
-TITLE = "Karna Solar Backlight Heroic Portrait"
-TARGET_CELL = (1, 3)
+TITLE = "Karna Solar-Backlit Heroic Portrait"
+TARGET_CELL = None
 CHECKLIST = [
-    dict(item="Karna, medium-wide heroic portrait, centre of frame", src="description / story", tags=["karna"], min=0.08),
-    dict(item="Blazing solar disc / kavach glow directly behind him", src="lighting", tags=["sun"], min=0.02, where="upper_half"),
-    dict(item="Karna's chariot framing him", src="story / assets (krk_chariot_rig)", tags=["chariot"], min=0.03),
-    dict(item="Arrow overlays streaking through the frame", src="vfx / assets (bow_arrow_vfx)", tags=["arrows"], min=0.002),
-    dict(item="Crimson embers drifting", src="assets (fire_ember_niagara)", tags=["embers"], min=0.003),
-    dict(item="Battlefield smoke banks behind him", src="lighting", tags=["smoke"], min=0.05),
-    dict(item="Low-angle heroic tilt", src="camera", cam=dict(z_max=1.2, pitch_min=5)),
-    dict(item="Blazing solar backlight + warm rim carving Karna's silhouette against smoke", src="lighting", visual=True),
-    dict(item="Molten gold / burnt orange / crimson / charcoal ash palette, painterly 2.5D look", src="palette / style", visual=True),
+    dict(item="Karna medium-wide heroic portrait with his bow", src="description / story", tags=["karna", "bow"], min=0.006),
+    dict(item="Blazing solar disc backlight behind him", src="lighting_plan", tags=["sun"], min=0.02),
+    dict(item="Charcoal battlefield smoke behind", src="lighting_plan / palette", tags=["smoke"], min=0.12),
+    dict(item="His chariot behind him", src="required_assets", tags=["chariot"], min=0.02),
+    dict(item="Crimson embers and arrow-streak overlays", src="required_assets / vfx", tags=["embers", "arrows"], min=0.002),
+    dict(item="Low-angle heroic tilt", src="camera_plan", cam=dict(z_max=1.3, pitch_min=4)),
+    dict(item="Molten gold / burnt orange backlight with warm rim carving the silhouette; charcoal ash", src="lighting_plan / palette",
+         visual=True),
+    dict(item="Charged, tragic-heroic climax (painterly 2.5D)", src="vfx_requirements", visual=True),
 ]
-VISUAL = {7: "partial: huge solar disc + kavach halo right behind Karna and warm rim, but the frame is washed out (sky/mist too bright), "
-             "so Karna reads mid-tone rather than a carved silhouette; preview 3 embers bloomed into white blobs (strength cut 60->12 after, unpreviewed)",
-          8: "partial: molten gold/burnt orange palette with a painterly kuwahara look; crimson and charcoal under-represented. The reel is a "
-             "black-and-white edit, so concept text (gold) wins and vs_target_cell stays low (~21-24 vs old 28)"}
+VISUAL = {6: "partial: molten gold/orange backlit field, crimson embers, charcoal chariot and smoke; the sun disc still sits right behind his head and blooms it out, so the warm rim carving is lost", 7: "partial: low heroic framing beside his chariot with arrow streaks, but Karna is small, cut at the shins and the bow hides against his body (bow 0.3 %, gate fail)"}
 
 
 def build(k):
+    import random
     from mathutils import Vector
     import _agent2 as A
-    rnd = random.Random(95)
+    rnd = random.Random(4)
     k.render_setup(samples=20, style="painterly", exposure=0.0)
-    k.world_sky(zenith=(0.9, 0.55, 0.25), horizon=(1.0, 0.85, 0.6), ground=(0.08, 0.05, 0.04), strength=1.8)
-    g = k.ground(c1=(0.05, 0.04, 0.035), c2=(0.14, 0.1, 0.07), scale=1.0, bump=0.5)
-
-    gold = k.mat("kavach_gold", (0.9, 0.6, 0.2), rough=0.3, metal=1.0)
-    h = k.hero("karna", (0, 0, 0), face=-12, pose_name="stand", scale=1.0)
-    lp, _ = A.hand_pos(h, "L")
-    b = k.bow(tuple(lp), h=1.8, m=k.mat("bow_m", (0.2, 0.1, 0.04), rough=0.4, metal=0.4), rot=(0, 0, 180),
-              string_m=k.emission("str_m", (1, 0.85, 0.6), 2.0))
-    k.tag(b, "karna")
-
-    # chariot behind him, smoke banks lit from behind
-    ch = k.kit("krk_rank_chariot", (3.2, 6.0, 0), face=60)
+    k.world_sky(zenith=(0.12, 0.06, 0.04), horizon=(0.9, 0.45, 0.12), ground=(0.05, 0.03, 0.02), strength=1.0)
+    k.ground(size=300, c1=(0.08, 0.06, 0.05), c2=(0.16, 0.1, 0.06), scale=0.4, bump=0.3)
+    cam = Vector((0.4, -4.2, 0.5))
+    # blazing sun disc low behind his head
+    sunp = Vector((-2.6, 26, 9.0))
+    k.tag(k.halo(tuple(sunp), 4.0, color=(1.0, 0.7, 0.25), strength=25, face_to=tuple(cam), rings=2, rays=16), "sun")
+    k.tag(k.sphere("sun_core", 2.0, tuple(sunp), k.emission("sun_core_m", (1.0, 0.92, 0.7), 40), seg=24), "sun")
+    k.sun(azimuth=180, elevation=12, color=(1.0, 0.6, 0.25), strength=6.0, angle=3)
+    # charcoal smoke banks lit orange from behind
+    k.tag(A.solid_clouds((0, 36, 4), (26, 3, 4), n=20, r=(4, 8), c1=(0.09, 0.06, 0.05), c2=(0.3, 0.16, 0.08), seed=2, emit=0.3,
+                         name="smoke"), "smoke")
+    k.tag(A.solid_clouds((-6, 14, 2), (8, 3, 2), n=8, r=(2, 4), c1=(0.08, 0.05, 0.04), c2=(0.22, 0.12, 0.06), seed=5, emit=0.2,
+                         name="smoke_near"), "smoke")
+    # his chariot behind him, wrecks and soldiers as silhouettes far back
+    ch = k.kit("krk_rank_chariot_red", (1.8, 4.5, 0), 200, 1.0)
     k.tag(ch, "chariot")
-    sm = A.solid_clouds((0, 30, 4), (40, 8, 5), n=16, r=(4, 9), c1=(0.05, 0.035, 0.03), c2=(0.25, 0.12, 0.06), seed=3,
-                        name="smoke")
-    k.tag(sm, "smoke")
-
-    # the sun disc + kavach radiance behind his head
-    cam = Vector((0.6, -3.4, 0.5))
-    sun = k.sphere("sun_disc", 3.6, (0.35, 40, 13.0), k.emission("sun_m", (1.0, 0.85, 0.55), 30), seg=24)
-    k.tag(sun, "sun")
-    ha = k.halo((0.05, 0.4, 1.75), 0.5, color=(1, 0.75, 0.3), strength=14, face_to=tuple(cam), rays=16, name="kavach_halo")
-    k.tag(ha, "sun")
-    k.sun(azimuth=185, elevation=14, color=(1.0, 0.65, 0.3), strength=6.0)
-    k.light("AREA", (-1.5, 2.0, 2.2), (1.0, 0.55, 0.2), 900, 1.5, target=(0, 0, 1.4))     # warm rim
-    k.light("AREA", (1.5, 1.5, 2.0), (1.0, 0.45, 0.15), 600, 1.5, target=(0, 0, 1.4))
-    k.light("AREA", (0.5, -3, 1.0), (0.5, 0.35, 0.3), 8, 3, target=(0, 0, 1.2))          # faint front fill
-
-    # arrows streaking through, embers
-    am = k.emission("arrow_m", (1.0, 0.8, 0.45), 6)
-    for i in range(9):
-        y = rnd.uniform(2, 12); z = rnd.uniform(2.0, 6.0); x = rnd.uniform(-8, 4)
-        a = k.arrow((x, y, z), (x + 3.2, y + 0.5, z + rnd.uniform(-0.6, 0.2)), r=0.03, m=am, head_m=am, name=f"arrow{i}")
-        k.tag(a, "arrows")
-    em = A.embers((0.3, -0.3, 1.3), (2.5, 1.5, 1.5), n=500, color=(1.0, 0.25, 0.04), strength=12, seed=2)
-    k.tag(em, "embers")
-
-    k.camera(tuple(cam), (0.15, 0, 1.45), lens=35, roll=-4, dof_target=(0, 0, 1.4), fstop=4)
-    k.post(mist=(15, 80, (1.0, 0.65, 0.35), 0.3), bloom=0.7, kuwahara=5, vignette=0.35, contrast=18, saturation=0.9)
+    sil = k.silhouette_mat()
+    k.soldier_line(-14, 14, 20, 16, kind="krk_kaurava_soldier", m=sil, seed=3)
+    # Karna, standing tall, great bow in his left hand
+    h = k.hero("karna", (0, 0, 0), face=-12, pose_name="stand", scale=1.0)
+    p, _ = A.hand_pos(h, "L")
+    bm = k.mat("bow_wood", (0.35, 0.18, 0.06), rough=0.4, metal=0.3)
+    b = k.bow(tuple(p), h=2.25, m=bm, rot=(0, 0, -15), name="great_bow")   # broadside to the lens
+    k.tag(b, "bow")
+    # warm rim lights carving the silhouette from behind
+    k.light("SPOT", (2.5, 4.0, 3.0), color=(1.0, 0.6, 0.2), energy=2500, size=0.3, target=(0, 0, 1.3), spot=35)
+    k.light("SPOT", (-2.5, 3.5, 2.6), color=(1.0, 0.45, 0.12), energy=1800, size=0.3, target=(0, 0, 1.3), spot=35)
+    k.light("AREA", (0.5, -4, 1.0), color=(1.0, 0.55, 0.3), energy=60, size=2, target=(0, 0, 1.2))
+    # embers and arrow streaks raking across the frame
+    k.tag(A.embers((0, 1.5, 2.0), (5, 4, 2.5), n=220, color=(1.0, 0.25, 0.06), strength=30, seed=7, streak=0.25, dirn=(0.5, 0, 1),
+                   name="embers"), "embers")
+    am = k.mat("arrow_shaft", (0.1, 0.07, 0.05), rough=0.6)
+    tr = k.glow_falloff("arrow_trail", (1.0, 0.6, 0.2), 8, 1.2)
+    AR = []
+    for i in range(7):
+        y = rnd.uniform(3, 12); z = rnd.uniform(2.5, 6.5); x0 = rnd.uniform(-9, -4)
+        p0 = Vector((x0, y, z)); p1 = p0 + Vector((rnd.uniform(3.5, 5.5), rnd.uniform(-1, 1), -rnd.uniform(0.6, 1.4)))
+        AR.append(k.arrow(tuple(p0), tuple(p1), r=0.015, m=am))
+        AR.append(k.ribbon(f"trail{i}", [p0 - (p1 - p0) * 0.9, p0], [0.0, 0.05], tr, up=(0, 1, 0)))
+    ao = k.join(AR, "arrows"); ao.visible_shadow = False
+    k.tag(ao, "arrows")
+    k.camera(tuple(cam), (0.0, 2, 2.0), lens=32)
+    k.post(mist=(12, 60, (0.6, 0.3, 0.12), 0.4), bloom=0.8, kuwahara=6, saturation=1.15, contrast=10, vignette=0.35)

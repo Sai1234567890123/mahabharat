@@ -1,0 +1,1734 @@
+[
+ {
+  "name": "IPK_Dice_Bolster_Blue",
+  "tris": 2280,
+  "size_m": [
+   0.898,
+   0.231,
+   0.231
+  ],
+  "glb": "glb/IPK_Dice_Bolster_Blue.glb",
+  "preview": "previews/IPK_Dice_Bolster_Blue.jpg",
+  "materials": [
+   "M_gold",
+   "M_silk_blue"
+  ],
+  "notes": "Long blue silk bolster (0.8 m) with gold bands.",
+  "build_s": 6.0
+ },
+ {
+  "name": "IPK_Dice_Bolster_Red",
+  "tris": 2280,
+  "size_m": [
+   0.718,
+   0.211,
+   0.211
+  ],
+  "glb": "glb/IPK_Dice_Bolster_Red.glb",
+  "preview": "previews/IPK_Dice_Bolster_Red.jpg",
+  "materials": [
+   "M_gold",
+   "M_silk_red"
+  ],
+  "notes": "Masnad bolster (0.62 m), red silk, gathered ends, gold bands and tassels.",
+  "build_s": 6.3
+ },
+ {
+  "name": "IPK_Dice_Chaupar_Cloth",
+  "tris": 1932,
+  "size_m": [
+   0.932,
+   0.932,
+   0.008
+  ],
+  "glb": "glb/IPK_Dice_Chaupar_Cloth.glb",
+  "preview": "previews/IPK_Dice_Chaupar_Cloth.jpg",
+  "materials": [
+   "M_cotton",
+   "M_gold",
+   "M_lacquer_blk",
+   "M_silk_blue",
+   "M_silk_green",
+   "M_silk_red",
+   "M_silk_saffron"
+  ],
+  "notes": "Chaupar cloth board (0.89 m cross): red silk, 3 x 8 squares per arm in saffron/green/cotton, blue castle squares with gold crosses, black-and-gold home, gold hem and tassels. Thin geometry, lies flat.",
+  "build_s": 9.8
+ },
+ {
+  "name": "IPK_Dice_Chaupar_WithPieces",
+  "tris": 6924,
+  "size_m": [
+   0.932,
+   0.932,
+   0.043
+  ],
+  "glb": "glb/IPK_Dice_Chaupar_WithPieces.glb",
+  "preview": "previews/IPK_Dice_Chaupar_WithPieces.jpg",
+  "materials": [
+   "M_cotton",
+   "M_gold",
+   "M_lacquer_blk",
+   "M_lacquer_red",
+   "M_lapis",
+   "M_malachite",
+   "M_silk_blue",
+   "M_silk_green",
+   "M_silk_red",
+   "M_silk_saffron"
+  ],
+  "notes": "Chaupar cloth with sixteen turned gotis (red, green, blue, saffron) mid-game.",
+  "build_s": 8.8
+ },
+ {
+  "name": "IPK_Dice_Cushion_Green",
+  "tris": 1928,
+  "size_m": [
+   0.732,
+   0.732,
+   0.11
+  ],
+  "glb": "glb/IPK_Dice_Cushion_Green.glb",
+  "preview": "previews/IPK_Dice_Cushion_Green.jpg",
+  "materials": [
+   "M_gold",
+   "M_silk_green"
+  ],
+  "notes": "Square floor cushion, deep green silk (Pandava side), gold piping.",
+  "build_s": 9.8
+ },
+ {
+  "name": "IPK_Dice_Cushion_Red",
+  "tris": 1928,
+  "size_m": [
+   0.732,
+   0.732,
+   0.11
+  ],
+  "glb": "glb/IPK_Dice_Cushion_Red.glb",
+  "preview": "previews/IPK_Dice_Cushion_Red.jpg",
+  "materials": [
+   "M_gold",
+   "M_silk_red"
+  ],
+  "notes": "Square floor cushion (0.72 m), red silk with gold piping and corner tassels.",
+  "build_s": 10.1
+ },
+ {
+  "name": "IPK_Dice_Cushion_Saffron",
+  "tris": 1928,
+  "size_m": [
+   0.732,
+   0.732,
+   0.11
+  ],
+  "glb": "glb/IPK_Dice_Cushion_Saffron.glb",
+  "preview": "previews/IPK_Dice_Cushion_Saffron.jpg",
+  "materials": [
+   "M_silk_red",
+   "M_silk_saffron"
+  ],
+  "notes": "Square floor cushion, saffron silk with red piping.",
+  "build_s": 8.6
+ },
+ {
+  "name": "IPK_Dice_GameTable_Dressed",
+  "tris": 14800,
+  "size_m": [
+   1.016,
+   1.016,
+   0.289
+  ],
+  "glb": "glb/IPK_Dice_GameTable_Dressed.glb",
+  "preview": "previews/IPK_Dice_GameTable_Dressed.jpg",
+  "materials": [
+   "M_cotton",
+   "M_gold",
+   "M_ivory",
+   "M_lacquer_blk",
+   "M_lacquer_red",
+   "M_lapis",
+   "M_malachite",
+   "M_silk_blue",
+   "M_silk_green",
+   "M_silk_red",
+   "M_silk_saffron",
+   "M_teak_dark"
+  ],
+  "notes": "Gaming table set for the dice game: chaupar cloth, sixteen pieces and three pasa dice.",
+  "build_s": 10.2
+ },
+ {
+  "name": "IPK_Dice_GameTable_Low",
+  "tris": 5440,
+  "size_m": [
+   1.016,
+   1.016,
+   0.247
+  ],
+  "glb": "glb/IPK_Dice_GameTable_Low.glb",
+  "preview": "previews/IPK_Dice_GameTable_Low.jpg",
+  "materials": [
+   "M_gold",
+   "M_lacquer_blk",
+   "M_teak_dark"
+  ],
+  "notes": "Low gaming table (1.0 x 1.0 x 0.26 m): black enamel top, gold rim, gold inlay and studs, gold turned legs.",
+  "build_s": 8.6
+ },
+ {
+  "name": "IPK_Dice_Pasa_Set3",
+  "tris": 2844,
+  "size_m": [
+   0.159,
+   0.096,
+   0.015
+  ],
+  "glb": "glb/IPK_Dice_Pasa_Set3.glb",
+  "preview": "previews/IPK_Dice_Pasa_Set3.jpg",
+  "materials": [
+   "M_ivory",
+   "M_lacquer_blk"
+  ],
+  "notes": "Three ivory pasa dice as thrown (different faces up).",
+  "build_s": 8.0
+ },
+ {
+  "name": "IPK_Dice_Pasa_Shakuni",
+  "tris": 3612,
+  "size_m": [
+   0.159,
+   0.097,
+   0.016
+  ],
+  "glb": "glb/IPK_Dice_Pasa_Shakuni.glb",
+  "preview": "previews/IPK_Dice_Pasa_Shakuni.jpg",
+  "materials": [
+   "M_bone",
+   "M_gold",
+   "M_lacquer_blk"
+  ],
+  "notes": "Shakuni's dice: three bone pasa with gold end caps and rings.",
+  "build_s": 9.2
+ },
+ {
+  "name": "IPK_Dice_Pasa_Single",
+  "tris": 948,
+  "size_m": [
+   0.073,
+   0.021,
+   0.015
+  ],
+  "glb": "glb/IPK_Dice_Pasa_Single.glb",
+  "preview": "previews/IPK_Dice_Pasa_Single.jpg",
+  "materials": [
+   "M_ivory",
+   "M_lacquer_blk"
+  ],
+  "notes": "One pasa die: elongated four-sided ivory/bone bar (72 x 14.5 mm), domed ends, black pips 1-2-5-6.",
+  "build_s": 7.8
+ },
+ {
+  "name": "IPK_Dice_Seat_Gaddi",
+  "tris": 8760,
+  "size_m": [
+   1.16,
+   0.86,
+   0.346
+  ],
+  "glb": "glb/IPK_Dice_Seat_Gaddi.glb",
+  "preview": "previews/IPK_Dice_Seat_Gaddi.jpg",
+  "materials": [
+   "M_gold",
+   "M_silk_red",
+   "M_silk_saffron",
+   "M_silk_white"
+  ],
+  "notes": "Royal floor seat: 1.1 x 0.8 m red gaddi on a white sheet, saffron back bolster and two side bolsters.",
+  "build_s": 6.4
+ },
+ {
+  "name": "IPK_Dice_Seat_Gaddi_Green",
+  "tris": 8760,
+  "size_m": [
+   1.16,
+   0.86,
+   0.346
+  ],
+  "glb": "glb/IPK_Dice_Seat_Gaddi_Green.glb",
+  "preview": "previews/IPK_Dice_Seat_Gaddi_Green.jpg",
+  "materials": [
+   "M_gold",
+   "M_silk_green",
+   "M_silk_white"
+  ],
+  "notes": "Floor seat in green with white bolsters (Pandava side of the dice hall).",
+  "build_s": 7.8
+ },
+ {
+  "name": "IPK_Hh_ButterChurn",
+  "tris": 12848,
+  "size_m": [
+   0.376,
+   0.574,
+   1.29
+  ],
+  "glb": "glb/IPK_Hh_ButterChurn.glb",
+  "preview": "previews/IPK_Hh_ButterChurn.jpg",
+  "materials": [
+   "M_curd",
+   "M_rope",
+   "M_teak",
+   "M_terracotta",
+   "M_wood_pale"
+  ],
+  "notes": "Vrindavan butter churn: terracotta dahi pot of curd, mathani staff with star head, churning rope, rope loop to a wooden post (1.29 m).",
+  "build_s": 6.4
+ },
+ {
+  "name": "IPK_Hh_Chheenka_ButterPot",
+  "tris": 9580,
+  "size_m": [
+   0.262,
+   0.261,
+   1.005
+  ],
+  "glb": "glb/IPK_Hh_Chheenka_ButterPot.glb",
+  "preview": "previews/IPK_Hh_Chheenka_ButterPot.jpg",
+  "materials": [
+   "M_butter",
+   "M_cotton",
+   "M_iron",
+   "M_rope",
+   "M_terracotta"
+  ],
+  "notes": "Chheenka rope sling from a ceiling hook cradling a cloth-covered butter pot (makhan matki), ~1 m drop.",
+  "build_s": 6.4
+ },
+ {
+  "name": "IPK_Hh_GrainBasket_Empty",
+  "tris": 17796,
+  "size_m": [
+   0.548,
+   0.549,
+   0.315
+  ],
+  "glb": "glb/IPK_Hh_GrainBasket_Empty.glb",
+  "preview": "previews/IPK_Hh_GrainBasket_Empty.jpg",
+  "materials": [
+   "M_cane",
+   "M_cane_dk"
+  ],
+  "notes": "Large empty woven cane basket (0.52 m dia, 0.31 m tall).",
+  "build_s": 16.9
+ },
+ {
+  "name": "IPK_Hh_GrainBasket_Lentil",
+  "tris": 20628,
+  "size_m": [
+   0.328,
+   0.329,
+   0.137
+  ],
+  "glb": "glb/IPK_Hh_GrainBasket_Lentil.glb",
+  "preview": "previews/IPK_Hh_GrainBasket_Lentil.jpg",
+  "materials": [
+   "M_cane",
+   "M_cane_dk",
+   "M_lentil"
+  ],
+  "notes": "Small shallow woven basket of red lentils (masoor).",
+  "build_s": 10.7
+ },
+ {
+  "name": "IPK_Hh_GrainBasket_Rice",
+  "tris": 20628,
+  "size_m": [
+   0.468,
+   0.469,
+   0.222
+  ],
+  "glb": "glb/IPK_Hh_GrainBasket_Rice.glb",
+  "preview": "previews/IPK_Hh_GrainBasket_Rice.jpg",
+  "materials": [
+   "M_cane",
+   "M_cane_dk",
+   "M_rice"
+  ],
+  "notes": "Round woven cane basket (0.45 m) heaped with rice; checker-weave relief, bound rim.",
+  "build_s": 14.2
+ },
+ {
+  "name": "IPK_Hh_GrainBasket_Wheat",
+  "tris": 20628,
+  "size_m": [
+   0.388,
+   0.389,
+   0.253
+  ],
+  "glb": "glb/IPK_Hh_GrainBasket_Wheat.glb",
+  "preview": "previews/IPK_Hh_GrainBasket_Wheat.jpg",
+  "materials": [
+   "M_cane",
+   "M_cane_dk",
+   "M_wheat"
+  ],
+  "notes": "Taller woven basket heaped with wheat grain.",
+  "build_s": 13.0
+ },
+ {
+  "name": "IPK_Hh_KhalBatta_Stone",
+  "tris": 2420,
+  "size_m": [
+   0.201,
+   0.199,
+   0.186
+  ],
+  "glb": "glb/IPK_Hh_KhalBatta_Stone.glb",
+  "preview": "previews/IPK_Hh_KhalBatta_Stone.jpg",
+  "materials": [
+   "M_stone_grey",
+   "M_turmeric"
+  ],
+  "notes": "Stone khal-batta mortar and pestle (0.2 m dia) with ground turmeric inside.",
+  "build_s": 8.6
+ },
+ {
+  "name": "IPK_Hh_Ulukhal_Damodara",
+  "tris": 4724,
+  "size_m": [
+   0.472,
+   0.825,
+   0.49
+  ],
+  "glb": "glb/IPK_Hh_Ulukhal_Damodara.glb",
+  "preview": "previews/IPK_Hh_Ulukhal_Damodara.jpg",
+  "materials": [
+   "M_iron",
+   "M_rope",
+   "M_sal_wood"
+  ],
+  "notes": "Ulukhal mortar with a rope tied round its waist and trailing (Yashoda binds Krishna, Damodara lila).",
+  "build_s": 6.6
+ },
+ {
+  "name": "IPK_Hh_Ulukhal_Musal",
+  "tris": 4560,
+  "size_m": [
+   0.435,
+   0.598,
+   1.687
+  ],
+  "glb": "glb/IPK_Hh_Ulukhal_Musal.glb",
+  "preview": "previews/IPK_Hh_Ulukhal_Musal.jpg",
+  "materials": [
+   "M_iron",
+   "M_sal_wood"
+  ],
+  "notes": "Ulukhal wooden mortar (0.46 m, iron bands) with a 1.45 m musal pestle leaning in it.",
+  "build_s": 7.8
+ },
+ {
+  "name": "IPK_Hh_Winnow_Soop",
+  "tris": 6700,
+  "size_m": [
+   0.514,
+   0.466,
+   0.154
+  ],
+  "glb": "glb/IPK_Hh_Winnow_Soop.glb",
+  "preview": "previews/IPK_Hh_Winnow_Soop.jpg",
+  "materials": [
+   "M_cane",
+   "M_cane_dk"
+  ],
+  "notes": "Soop winnowing tray: woven cane scoop with a raised back wall, open front lip, bound rim (0.5 m).",
+  "build_s": 11.4
+ },
+ {
+  "name": "IPK_Hh_Winnow_Soop_Rice",
+  "tris": 8212,
+  "size_m": [
+   0.514,
+   0.466,
+   0.16
+  ],
+  "glb": "glb/IPK_Hh_Winnow_Soop_Rice.glb",
+  "preview": "previews/IPK_Hh_Winnow_Soop_Rice.jpg",
+  "materials": [
+   "M_cane",
+   "M_cane_dk",
+   "M_rice"
+  ],
+  "notes": "Soop winnowing tray with a heap of rice.",
+  "build_s": 12.0
+ },
+ {
+  "name": "IPK_Rit_AartiThali",
+  "tris": 10520,
+  "size_m": [
+   0.372,
+   0.372,
+   0.151
+  ],
+  "glb": "glb/IPK_Rit_AartiThali.glb",
+  "preview": "previews/IPK_Rit_AartiThali.jpg",
+  "materials": [
+   "M_brass",
+   "M_coir",
+   "M_flower_mari",
+   "M_ghee",
+   "M_lamp_flame",
+   "M_mango_leaf",
+   "M_rice",
+   "M_terracotta",
+   "M_turmeric",
+   "M_vermilion",
+   "M_wick"
+  ],
+  "notes": "Brass aarti thali (0.37 m): two lit diyas, small purna-kalash, marigold heaps, kumkum and turmeric bowls, rice.",
+  "build_s": 11.8
+ },
+ {
+  "name": "IPK_Rit_Bansuri",
+  "tris": 3484,
+  "size_m": [
+   0.5,
+   0.029,
+   0.028
+  ],
+  "glb": "glb/IPK_Rit_Bansuri.glb",
+  "preview": "previews/IPK_Rit_Bansuri.jpg",
+  "materials": [
+   "M_bamboo",
+   "M_gold",
+   "M_silk_red",
+   "M_teak_dark"
+  ],
+  "notes": "Bamboo bansuri flute (0.5 m): embouchure + 6 finger holes, red silk and gold thread bindings.",
+  "build_s": 6.9
+ },
+ {
+  "name": "IPK_Rit_Bansuri_Tassel",
+  "tris": 3752,
+  "size_m": [
+   0.55,
+   0.129,
+   0.028
+  ],
+  "glb": "glb/IPK_Rit_Bansuri_Tassel.glb",
+  "preview": "previews/IPK_Rit_Bansuri_Tassel.jpg",
+  "materials": [
+   "M_bamboo",
+   "M_gold",
+   "M_silk_saffron",
+   "M_teak_dark"
+  ],
+  "notes": "Krishna's bansuri: 0.55 m, saffron silk bindings and a hanging silk tassel with a gold bead.",
+  "build_s": 9.9
+ },
+ {
+  "name": "IPK_Rit_Conch_OnStand",
+  "tris": 5844,
+  "size_m": [
+   0.2,
+   0.131,
+   0.171
+  ],
+  "glb": "glb/IPK_Rit_Conch_OnStand.glb",
+  "preview": "previews/IPK_Rit_Conch_OnStand.jpg",
+  "materials": [
+   "M_brass",
+   "M_shell",
+   "M_shell_pink"
+  ],
+  "notes": "Water shankha (0.2 m conch, whorled spire, flared aperture lip) resting on a brass cradle stand.",
+  "build_s": 12.5
+ },
+ {
+  "name": "IPK_Rit_DhoopDani",
+  "tris": 2156,
+  "size_m": [
+   0.136,
+   0.306,
+   0.158
+  ],
+  "glb": "glb/IPK_Rit_DhoopDani.glb",
+  "preview": "previews/IPK_Rit_DhoopDani.jpg",
+  "materials": [
+   "M_ash",
+   "M_brass",
+   "M_ember",
+   "M_teak_dark"
+  ],
+  "notes": "Dhoop dani censer: footed brass bowl with a scrolled strap handle, ash and glowing coals.",
+  "build_s": 12.6
+ },
+ {
+  "name": "IPK_Rit_DiyaRow7",
+  "tris": 5936,
+  "size_m": [
+   0.732,
+   0.108,
+   0.05
+  ],
+  "glb": "glb/IPK_Rit_DiyaRow7.glb",
+  "preview": "previews/IPK_Rit_DiyaRow7.jpg",
+  "materials": [
+   "M_ghee",
+   "M_lamp_flame",
+   "M_terracotta",
+   "M_wick"
+  ],
+  "notes": "Row of seven lit clay diyas (~0.75 m) for ledges, steps and ghats.",
+  "build_s": 11.5
+ },
+ {
+  "name": "IPK_Rit_Diya_Clay",
+  "tris": 848,
+  "size_m": [
+   0.092,
+   0.073,
+   0.05
+  ],
+  "glb": "glb/IPK_Rit_Diya_Clay.glb",
+  "preview": "previews/IPK_Rit_Diya_Clay.jpg",
+  "materials": [
+   "M_ghee",
+   "M_lamp_flame",
+   "M_terracotta",
+   "M_wick"
+  ],
+  "notes": "Hand-pinched terracotta diya with oil, cotton wick and emissive flame (~9 cm long).",
+  "build_s": 8.3
+ },
+ {
+  "name": "IPK_Rit_Diya_Clay_Unlit",
+  "tris": 528,
+  "size_m": [
+   0.087,
+   0.073,
+   0.025
+  ],
+  "glb": "glb/IPK_Rit_Diya_Clay_Unlit.glb",
+  "preview": "previews/IPK_Rit_Diya_Clay_Unlit.jpg",
+  "materials": [
+   "M_ghee",
+   "M_terracotta"
+  ],
+  "notes": "Clay diya, unlit, with oil.",
+  "build_s": 8.4
+ },
+ {
+  "name": "IPK_Rit_Garland_Hanging",
+  "tris": 18116,
+  "size_m": [
+   0.485,
+   0.05,
+   1.025
+  ],
+  "glb": "glb/IPK_Rit_Garland_Hanging.glb",
+  "preview": "previews/IPK_Rit_Garland_Hanging.jpg",
+  "materials": [
+   "M_flower_mari",
+   "M_flower_yellow",
+   "M_mango_leaf",
+   "M_string_red"
+  ],
+  "notes": "Hanging marigold garland (~1 m drop): orange and yellow marigolds with mango leaves, red tassel.",
+  "build_s": 10.7
+ },
+ {
+  "name": "IPK_Rit_Garland_Offering",
+  "tris": 12536,
+  "size_m": [
+   0.521,
+   0.436,
+   0.053
+  ],
+  "glb": "glb/IPK_Rit_Garland_Offering.glb",
+  "preview": "previews/IPK_Rit_Garland_Offering.jpg",
+  "materials": [
+   "M_flower_mari",
+   "M_jasmine",
+   "M_mango_leaf",
+   "M_rose"
+  ],
+  "notes": "Closed offering garland lying flat: marigold, rose and jasmine with leaves (~0.42 m).",
+  "build_s": 9.3
+ },
+ {
+  "name": "IPK_Rit_Ghanta_Hand",
+  "tris": 3668,
+  "size_m": [
+   0.095,
+   0.095,
+   0.223
+  ],
+  "glb": "glb/IPK_Rit_Ghanta_Hand.glb",
+  "preview": "previews/IPK_Rit_Ghanta_Hand.jpg",
+  "materials": [
+   "M_brass",
+   "M_iron"
+  ],
+  "notes": "Puja hand bell (ghanta), brass, 0.22 m: flared bell, knopped handle, wheel finial, clapper.",
+  "build_s": 9.9
+ },
+ {
+  "name": "IPK_Rit_Ghanta_Temple",
+  "tris": 4716,
+  "size_m": [
+   0.332,
+   0.332,
+   0.949
+  ],
+  "glb": "glb/IPK_Rit_Ghanta_Temple.glb",
+  "preview": "previews/IPK_Rit_Ghanta_Temple.jpg",
+  "materials": [
+   "M_bronze",
+   "M_iron"
+  ],
+  "notes": "Large bronze temple bell (0.32 m dia) hung on an iron chain, iron clapper rod.",
+  "build_s": 11.0
+ },
+ {
+  "name": "IPK_Rit_GheePot",
+  "tris": 3952,
+  "size_m": [
+   0.344,
+   0.224,
+   0.147
+  ],
+  "glb": "glb/IPK_Rit_GheePot.glb",
+  "preview": "previews/IPK_Rit_GheePot.jpg",
+  "materials": [
+   "M_brass",
+   "M_ghee",
+   "M_teak"
+  ],
+  "notes": "Ajyasthali: brass ghee pot filled with ghee, a sruva resting across the rim.",
+  "build_s": 7.8
+ },
+ {
+  "name": "IPK_Rit_HangingLamp",
+  "tris": 11656,
+  "size_m": [
+   0.236,
+   0.247,
+   0.989
+  ],
+  "glb": "glb/IPK_Rit_HangingLamp.glb",
+  "preview": "previews/IPK_Rit_HangingLamp.jpg",
+  "materials": [
+   "M_brass",
+   "M_ghee",
+   "M_lamp_flame",
+   "M_wick"
+  ],
+  "notes": "Hanging lamp: five-spout brass dish on three chains joined at a hub, hook chain to a ceiling hook (~1 m drop).",
+  "build_s": 5.9
+ },
+ {
+  "name": "IPK_Rit_HavanKund_Brick_Lit",
+  "tris": 16664,
+  "size_m": [
+   0.996,
+   0.996,
+   0.605
+  ],
+  "glb": "glb/IPK_Rit_HavanKund_Brick_Lit.glb",
+  "preview": "previews/IPK_Rit_HavanKund_Brick_Lit.jpg",
+  "materials": [
+   "M_ash",
+   "M_brick",
+   "M_ember",
+   "M_fire",
+   "M_fire_core",
+   "M_mud",
+   "M_teak_dark"
+  ],
+  "notes": "Vedic havan kund, 1.0 m square: three stepped brick tiers (mekhala) round a 0.44 m pit; ash bed, samidh crib, emissive embers and flame tongues.",
+  "build_s": 10.2
+ },
+ {
+  "name": "IPK_Rit_HavanKund_Copper",
+  "tris": 7768,
+  "size_m": [
+   0.32,
+   0.32,
+   0.251
+  ],
+  "glb": "glb/IPK_Rit_HavanKund_Copper.glb",
+  "preview": "previews/IPK_Rit_HavanKund_Copper.jpg",
+  "materials": [
+   "M_ash",
+   "M_copper",
+   "M_ember",
+   "M_fire",
+   "M_fire_core",
+   "M_teak_dark"
+  ],
+  "notes": "Portable copper havan kund: inverted stepped pyramid on four feet, small lit fire (~0.36 m incl. flames).",
+  "build_s": 9.1
+ },
+ {
+  "name": "IPK_Rit_HavanKund_Large_Lit",
+  "tris": 26784,
+  "size_m": [
+   1.596,
+   1.596,
+   0.863
+  ],
+  "glb": "glb/IPK_Rit_HavanKund_Large_Lit.glb",
+  "preview": "previews/IPK_Rit_HavanKund_Large_Lit.jpg",
+  "materials": [
+   "M_ash",
+   "M_brick",
+   "M_ember",
+   "M_fire",
+   "M_fire_core",
+   "M_mud",
+   "M_teak_dark"
+  ],
+  "notes": "Large royal yajna altar (1.6 m, 0.36 m tall), brick, lit: for Rajasuya / Ashvamedha scenes.",
+  "build_s": 13.0
+ },
+ {
+  "name": "IPK_Rit_HavanKund_Stone_Unlit",
+  "tris": 1908,
+  "size_m": [
+   1.0,
+   1.0,
+   0.27
+  ],
+  "glb": "glb/IPK_Rit_HavanKund_Stone_Unlit.glb",
+  "preview": "previews/IPK_Rit_HavanKund_Stone_Unlit.jpg",
+  "materials": [
+   "M_ash",
+   "M_mud",
+   "M_sandstone",
+   "M_wood_pale"
+  ],
+  "notes": "Havan kund in dressed Kuru sandstone, three tiers, unlit: ash bed and laid samidh sticks.",
+  "build_s": 6.7
+ },
+ {
+  "name": "IPK_Rit_IncenseStand",
+  "tris": 992,
+  "size_m": [
+   0.14,
+   0.14,
+   0.237
+  ],
+  "glb": "glb/IPK_Rit_IncenseStand.glb",
+  "preview": "previews/IPK_Rit_IncenseStand.jpg",
+  "materials": [
+   "M_ash",
+   "M_bamboo",
+   "M_brass",
+   "M_ember",
+   "M_incense"
+  ],
+  "notes": "Agarbatti stand: lotus-edged brass dish, central holder, five incense sticks with glowing tips.",
+  "build_s": 10.9
+ },
+ {
+  "name": "IPK_Rit_IronStylus",
+  "tris": 264,
+  "size_m": [
+   0.208,
+   0.012,
+   0.012
+  ],
+  "glb": "glb/IPK_Rit_IronStylus.glb",
+  "preview": "previews/IPK_Rit_IronStylus.jpg",
+  "materials": [
+   "M_brass",
+   "M_iron"
+  ],
+  "notes": "Iron writing stylus (lekhani), 0.21 m, needle nib, brass ferrule, knob end.",
+  "build_s": 9.1
+ },
+ {
+  "name": "IPK_Rit_Kamandalu_Brass",
+  "tris": 4526,
+  "size_m": [
+   0.184,
+   0.231,
+   0.277
+  ],
+  "glb": "glb/IPK_Rit_Kamandalu_Brass.glb",
+  "preview": "previews/IPK_Rit_Kamandalu_Brass.jpg",
+  "materials": [
+   "M_brass"
+  ],
+  "notes": "Brass kamandalu with spout and arched brass handle.",
+  "build_s": 11.4
+ },
+ {
+  "name": "IPK_Rit_Kamandalu_Gourd",
+  "tris": 4726,
+  "size_m": [
+   0.185,
+   0.231,
+   0.277
+  ],
+  "glb": "glb/IPK_Rit_Kamandalu_Gourd.glb",
+  "preview": "previews/IPK_Rit_Kamandalu_Gourd.jpg",
+  "materials": [
+   "M_gourd",
+   "M_rope"
+  ],
+  "notes": "Rishi's kamandalu of dried gourd: round body, forward spout, rope handle arching over the mouth.",
+  "build_s": 10.7
+ },
+ {
+  "name": "IPK_Rit_KushaBundle",
+  "tris": 908,
+  "size_m": [
+   0.501,
+   0.107,
+   0.036
+  ],
+  "glb": "glb/IPK_Rit_KushaBundle.glb",
+  "preview": "previews/IPK_Rit_KushaBundle.jpg",
+  "materials": [
+   "M_kusha"
+  ],
+  "notes": "Darbha / kusha grass bundle tied in the middle, ends splayed.",
+  "build_s": 9.2
+ },
+ {
+  "name": "IPK_Rit_KushaMat",
+  "tris": 1460,
+  "size_m": [
+   0.632,
+   0.68,
+   0.011
+  ],
+  "glb": "glb/IPK_Rit_KushaMat.glb",
+  "preview": "previews/IPK_Rit_KushaMat.jpg",
+  "materials": [
+   "M_kusha",
+   "M_rope"
+  ],
+  "notes": "Kushasana: square seat mat of laid kusha grass stalks bound by five rope ties.",
+  "build_s": 7.3
+ },
+ {
+  "name": "IPK_Rit_KuthuVilakku",
+  "tris": 5728,
+  "size_m": [
+   0.211,
+   0.216,
+   0.461
+  ],
+  "glb": "glb/IPK_Rit_KuthuVilakku.glb",
+  "preview": "previews/IPK_Rit_KuthuVilakku.jpg",
+  "materials": [
+   "M_brass",
+   "M_ghee",
+   "M_lamp_flame",
+   "M_wick"
+  ],
+  "notes": "Kuthu vilakku table lamp (0.46 m), five-spout dish, five lit wicks, lotus finial.",
+  "build_s": 6.3
+ },
+ {
+  "name": "IPK_Rit_Mukut_Morpankh",
+  "tris": 2924,
+  "size_m": [
+   0.244,
+   0.22,
+   0.425
+  ],
+  "glb": "glb/IPK_Rit_Mukut_Morpankh.glb",
+  "preview": "previews/IPK_Rit_Mukut_Morpankh.jpg",
+  "materials": [
+   "M_gold",
+   "M_malachite",
+   "M_peacock_blue",
+   "M_peacock_bronze",
+   "M_peacock_gold",
+   "M_peacock_green",
+   "M_peacock_teal",
+   "M_quill",
+   "M_ruby"
+  ],
+  "notes": "Krishna's small gold head band with gems and a lotus plaque, a peacock feather tucked in at the front.",
+  "build_s": 10.3
+ },
+ {
+  "name": "IPK_Rit_Paduka_Royal",
+  "tris": 1872,
+  "size_m": [
+   0.242,
+   0.27,
+   0.076
+  ],
+  "glb": "glb/IPK_Rit_Paduka_Royal.glb",
+  "preview": "previews/IPK_Rit_Paduka_Royal.jpg",
+  "materials": [
+   "M_gold",
+   "M_silver"
+  ],
+  "notes": "Royal paduka pair in silver with gold toe knobs.",
+  "build_s": 9.9
+ },
+ {
+  "name": "IPK_Rit_Paduka_Wood",
+  "tris": 1872,
+  "size_m": [
+   0.242,
+   0.27,
+   0.076
+  ],
+  "glb": "glb/IPK_Rit_Paduka_Wood.glb",
+  "preview": "previews/IPK_Rit_Paduka_Wood.jpg",
+  "materials": [
+   "M_brass",
+   "M_teak"
+  ],
+  "notes": "Pair of wooden paduka (toe-post sandals), teak with brass toe knobs (0.27 m).",
+  "build_s": 10.7
+ },
+ {
+  "name": "IPK_Rit_PalmLeaf_Bundle",
+  "tris": 3744,
+  "size_m": [
+   0.569,
+   0.122,
+   0.087
+  ],
+  "glb": "glb/IPK_Rit_PalmLeaf_Bundle.glb",
+  "preview": "previews/IPK_Rit_PalmLeaf_Bundle.jpg",
+  "materials": [
+   "M_bone",
+   "M_lacquer_red",
+   "M_palm_leaf_ms",
+   "M_palm_leaf_old",
+   "M_string_red",
+   "M_teak"
+  ],
+  "notes": "Pothi: 60 palm leaves (0.46 x 0.045 m) between two teak boards, red cord through two holes, wound round, tail with a bone peg.",
+  "build_s": 11.3
+ },
+ {
+  "name": "IPK_Rit_PalmLeaf_Bundle_Thin",
+  "tris": 2376,
+  "size_m": [
+   0.569,
+   0.122,
+   0.053
+  ],
+  "glb": "glb/IPK_Rit_PalmLeaf_Bundle_Thin.glb",
+  "preview": "previews/IPK_Rit_PalmLeaf_Bundle_Thin.jpg",
+  "materials": [
+   "M_bone",
+   "M_lacquer_red",
+   "M_palm_leaf_ms",
+   "M_palm_leaf_old",
+   "M_string_red",
+   "M_teak"
+  ],
+  "notes": "Thin pothi, 22 leaves, same boards and cord.",
+  "build_s": 11.0
+ },
+ {
+  "name": "IPK_Rit_PalmLeaf_Loose",
+  "tris": 360,
+  "size_m": [
+   0.46,
+   0.045,
+   0.013
+  ],
+  "glb": "glb/IPK_Rit_PalmLeaf_Loose.glb",
+  "preview": "previews/IPK_Rit_PalmLeaf_Loose.jpg",
+  "materials": [
+   "M_palm_leaf_ms",
+   "M_soot_ink"
+  ],
+  "notes": "Single loose palm leaf with a gentle curl and three faint ruling lines (no letters).",
+  "build_s": 7.7
+ },
+ {
+  "name": "IPK_Rit_PalmLeaf_Open",
+  "tris": 3880,
+  "size_m": [
+   0.533,
+   0.383,
+   0.058
+  ],
+  "glb": "glb/IPK_Rit_PalmLeaf_Open.glb",
+  "preview": "previews/IPK_Rit_PalmLeaf_Open.jpg",
+  "materials": [
+   "M_palm_leaf_ms",
+   "M_palm_leaf_old",
+   "M_string_red",
+   "M_teak"
+  ],
+  "notes": "Untied manuscript: leaves on the bottom board, top board set aside, five leaves fanned out, cord coiled.",
+  "build_s": 9.1
+ },
+ {
+  "name": "IPK_Rit_PeacockFeather",
+  "tris": 1060,
+  "size_m": [
+   0.178,
+   0.931,
+   0.016
+  ],
+  "glb": "glb/IPK_Rit_PeacockFeather.glb",
+  "preview": "previews/IPK_Rit_PeacockFeather.jpg",
+  "materials": [
+   "M_peacock_blue",
+   "M_peacock_bronze",
+   "M_peacock_gold",
+   "M_peacock_green",
+   "M_peacock_teal",
+   "M_quill"
+  ],
+  "notes": "Single peacock tail feather (0.9 m): tapering quill, fringed green vane, gold/bronze/teal/blue eye.",
+  "build_s": 7.9
+ },
+ {
+  "name": "IPK_Rit_PeacockFeather_Vase",
+  "tris": 9596,
+  "size_m": [
+   1.133,
+   0.111,
+   1.066
+  ],
+  "glb": "glb/IPK_Rit_PeacockFeather_Vase.glb",
+  "preview": "previews/IPK_Rit_PeacockFeather_Vase.jpg",
+  "materials": [
+   "M_brass",
+   "M_peacock_blue",
+   "M_peacock_bronze",
+   "M_peacock_gold",
+   "M_peacock_green",
+   "M_peacock_teal",
+   "M_quill"
+  ],
+  "notes": "Fan of seven peacock feathers standing in a small brass vase (~1 m).",
+  "build_s": 8.1
+ },
+ {
+  "name": "IPK_Rit_Samai_Bronze_Five",
+  "tris": 21112,
+  "size_m": [
+   0.505,
+   0.48,
+   1.474
+  ],
+  "glb": "glb/IPK_Rit_Samai_Bronze_Five.glb",
+  "preview": "previews/IPK_Rit_Samai_Bronze_Five.jpg",
+  "materials": [
+   "M_bronze",
+   "M_ghee",
+   "M_lamp_flame",
+   "M_wick"
+  ],
+  "notes": "Temple samai in dark bronze, 1.45 m, four tiers (10/8/6/5 wicks), lit.",
+  "build_s": 6.3
+ },
+ {
+  "name": "IPK_Rit_Samai_Tall_Brass",
+  "tris": 16344,
+  "size_m": [
+   0.369,
+   0.369,
+   1.211
+  ],
+  "glb": "glb/IPK_Rit_Samai_Tall_Brass.glb",
+  "preview": "previews/IPK_Rit_Samai_Tall_Brass.jpg",
+  "materials": [
+   "M_brass",
+   "M_ghee",
+   "M_lamp_flame",
+   "M_wick"
+  ],
+  "notes": "Tall floor samai lamp (1.2 m), brass: domed foot, knopped stem, three petal dishes with 8/6/5 lit wicks (emissive teardrop flames), lotus-bud finial.",
+  "build_s": 6.3
+ },
+ {
+  "name": "IPK_Rit_Samai_Tall_Unlit",
+  "tris": 10264,
+  "size_m": [
+   0.289,
+   0.289,
+   0.948
+  ],
+  "glb": "glb/IPK_Rit_Samai_Tall_Unlit.glb",
+  "preview": "previews/IPK_Rit_Samai_Tall_Unlit.jpg",
+  "materials": [
+   "M_brass",
+   "M_ghee"
+  ],
+  "notes": "Smaller 0.95 m samai, wicks out: oil dishes only.",
+  "build_s": 5.6
+ },
+ {
+  "name": "IPK_Rit_SamidhBundle",
+  "tris": 1544,
+  "size_m": [
+   0.399,
+   0.072,
+   0.072
+  ],
+  "glb": "glb/IPK_Rit_SamidhBundle.glb",
+  "preview": "previews/IPK_Rit_SamidhBundle.jpg",
+  "materials": [
+   "M_sal_wood",
+   "M_string_red",
+   "M_wood_pale"
+  ],
+  "notes": "Bundle of samidh twigs (fire sticks) tied with red thread.",
+  "build_s": 8.3
+ },
+ {
+  "name": "IPK_Rit_Sruk",
+  "tris": 704,
+  "size_m": [
+   0.744,
+   0.09,
+   0.059
+  ],
+  "glb": "glb/IPK_Rit_Sruk.glb",
+  "preview": "previews/IPK_Rit_Sruk.jpg",
+  "materials": [
+   "M_teak"
+  ],
+  "notes": "Sruk (juhu) offering ladle: 0.7 m carved wooden handle, beak-spouted bowl for pouring ghee into the fire.",
+  "build_s": 8.0
+ },
+ {
+  "name": "IPK_Rit_Sruva",
+  "tris": 568,
+  "size_m": [
+   0.472,
+   0.056,
+   0.023
+  ],
+  "glb": "glb/IPK_Rit_Sruva.glb",
+  "preview": "previews/IPK_Rit_Sruva.jpg",
+  "materials": [
+   "M_ghee",
+   "M_teak"
+  ],
+  "notes": "Sruva: smaller wooden ladle with a round cup (ghee in it), used to take ghee from the pot.",
+  "build_s": 8.0
+ },
+ {
+  "name": "IPK_Rit_Vedi_Altar",
+  "tris": 13732,
+  "size_m": [
+   2.42,
+   1.386,
+   0.447
+  ],
+  "glb": "glb/IPK_Rit_Vedi_Altar.glb",
+  "preview": "previews/IPK_Rit_Vedi_Altar.jpg",
+  "materials": [
+   "M_ash",
+   "M_brick",
+   "M_clay_buff",
+   "M_ember",
+   "M_fire",
+   "M_fire_core",
+   "M_kusha",
+   "M_mud",
+   "M_teak_dark"
+  ],
+  "notes": "Vedi: waisted raised earthen yajna altar (2.4 x 1.4 m) with clay kerb, strewn kusha and a lit brick fire pit at the east end.",
+  "build_s": 11.7
+ },
+ {
+  "name": "IPK_Rit_WritingDesk_Dressed",
+  "tris": 5908,
+  "size_m": [
+   0.625,
+   0.38,
+   0.256
+  ],
+  "glb": "glb/IPK_Rit_WritingDesk_Dressed.glb",
+  "preview": "previews/IPK_Rit_WritingDesk_Dressed.jpg",
+  "materials": [
+   "M_clay_black",
+   "M_gold",
+   "M_iron",
+   "M_lacquer_red",
+   "M_palm_leaf_ms",
+   "M_teak",
+   "M_teak_dark"
+  ],
+  "notes": "Writing desk dressed for Vyasa / Ganesha: tied pothi, three open leaves, iron stylus, black clay ink pot.",
+  "build_s": 9.4
+ },
+ {
+  "name": "IPK_Rit_WritingDesk_Low",
+  "tris": 3336,
+  "size_m": [
+   0.62,
+   0.38,
+   0.222
+  ],
+  "glb": "glb/IPK_Rit_WritingDesk_Low.glb",
+  "preview": "previews/IPK_Rit_WritingDesk_Low.jpg",
+  "materials": [
+   "M_gold",
+   "M_lacquer_red",
+   "M_teak"
+  ],
+  "notes": "Low chowki writing desk (0.62 x 0.38 x 0.22 m), turned legs, raised lip, lacquer-red apron with gold studs.",
+  "build_s": 12.1
+ },
+ {
+  "name": "IPK_Rit_WritingDesk_Slant",
+  "tris": 468,
+  "size_m": [
+   0.56,
+   0.375,
+   0.209
+  ],
+  "glb": "glb/IPK_Rit_WritingDesk_Slant.glb",
+  "preview": "previews/IPK_Rit_WritingDesk_Slant.jpg",
+  "materials": [
+   "M_lacquer_red",
+   "M_teak"
+  ],
+  "notes": "Slanted writing board on a low base with a front ledge (0.56 x 0.38 x 0.2 m).",
+  "build_s": 8.0
+ },
+ {
+  "name": "IPK_Rit_Yupa_Post",
+  "tris": 1744,
+  "size_m": [
+   0.6,
+   0.6,
+   3.2
+  ],
+  "glb": "glb/IPK_Rit_Yupa_Post.glb",
+  "preview": "previews/IPK_Rit_Yupa_Post.jpg",
+  "materials": [
+   "M_kusha",
+   "M_mud",
+   "M_sal_wood",
+   "M_silk_red"
+  ],
+  "notes": "Yupa sacrificial post (3.3 m): octagonal tapering sal shaft on an earthen footing, chashala ring capital, kusha girdle, red cloth band (Ashvamedha / yajna grounds).",
+  "build_s": 8.8
+ },
+ {
+  "name": "IPK_Ves_Ghada_Brass",
+  "tris": 10752,
+  "size_m": [
+   0.316,
+   0.316,
+   0.32
+  ],
+  "glb": "glb/IPK_Ves_Ghada_Brass.glb",
+  "preview": "previews/IPK_Ves_Ghada_Brass.jpg",
+  "materials": [
+   "M_brass"
+  ],
+  "notes": "Brass water ghada (gagar) for carrying water; polished.",
+  "build_s": 7.1
+ },
+ {
+  "name": "IPK_Ves_Ghada_Copper",
+  "tris": 11328,
+  "size_m": [
+   0.316,
+   0.316,
+   0.32
+  ],
+  "glb": "glb/IPK_Ves_Ghada_Copper.glb",
+  "preview": "previews/IPK_Ves_Ghada_Copper.jpg",
+  "materials": [
+   "M_copper"
+  ],
+  "notes": "Copper water ghada: flat foot, broad shoulder, tall flared neck; hammered surface, two applied rings.",
+  "build_s": 6.9
+ },
+ {
+  "name": "IPK_Ves_Jhari_Brass",
+  "tris": 11196,
+  "size_m": [
+   0.181,
+   0.319,
+   0.314
+  ],
+  "glb": "glb/IPK_Ves_Jhari_Brass.glb",
+  "preview": "previews/IPK_Ves_Jhari_Brass.jpg",
+  "materials": [
+   "M_brass"
+  ],
+  "notes": "Jhari / gindi spouted water pitcher, brass, 0.31 m: footed round body, S-curved spout, bud lid, loop handle.",
+  "build_s": 10.9
+ },
+ {
+  "name": "IPK_Ves_Jhari_Copper",
+  "tris": 11196,
+  "size_m": [
+   0.181,
+   0.319,
+   0.314
+  ],
+  "glb": "glb/IPK_Ves_Jhari_Copper.glb",
+  "preview": "previews/IPK_Ves_Jhari_Copper.jpg",
+  "materials": [
+   "M_copper"
+  ],
+  "notes": "Copper jhari spouted pitcher (same form).",
+  "build_s": 11.6
+ },
+ {
+  "name": "IPK_Ves_Kalash_Abhisheka_Brass",
+  "tris": 12874,
+  "size_m": [
+   0.71,
+   0.679,
+   0.783
+  ],
+  "glb": "glb/IPK_Ves_Kalash_Abhisheka_Brass.glb",
+  "preview": "previews/IPK_Ves_Kalash_Abhisheka_Brass.jpg",
+  "materials": [
+   "M_brass",
+   "M_coir",
+   "M_mango_leaf",
+   "M_string_red",
+   "M_turmeric",
+   "M_vermilion"
+  ],
+  "notes": "Large abhisheka (coronation) kalash, ~0.56 m: fluted belly, beaded repousse bands, coconut and mango leaves.",
+  "build_s": 9.8
+ },
+ {
+  "name": "IPK_Ves_Kalash_Abhisheka_Copper",
+  "tris": 10560,
+  "size_m": [
+   0.524,
+   0.524,
+   0.557
+  ],
+  "glb": "glb/IPK_Ves_Kalash_Abhisheka_Copper.glb",
+  "preview": "previews/IPK_Ves_Kalash_Abhisheka_Copper.jpg",
+  "materials": [
+   "M_copper"
+  ],
+  "notes": "Large fluted copper abhisheka kalash with beaded bands, open (for pouring scenes).",
+  "build_s": 6.9
+ },
+ {
+  "name": "IPK_Ves_Kalash_Abhisheka_Gold",
+  "tris": 12574,
+  "size_m": [
+   0.71,
+   0.679,
+   0.783
+  ],
+  "glb": "glb/IPK_Ves_Kalash_Abhisheka_Gold.glb",
+  "preview": "previews/IPK_Ves_Kalash_Abhisheka_Gold.jpg",
+  "materials": [
+   "M_coir",
+   "M_gold",
+   "M_mango_leaf",
+   "M_string_red"
+  ],
+  "notes": "Royal gold abhisheka kalash for Yudhishthira's coronation, 12 lobes, coconut and leaves.",
+  "build_s": 8.6
+ },
+ {
+  "name": "IPK_Ves_Kalash_Plain_Brass",
+  "tris": 4800,
+  "size_m": [
+   0.21,
+   0.21,
+   0.232
+  ],
+  "glb": "glb/IPK_Ves_Kalash_Plain_Brass.glb",
+  "preview": "previews/IPK_Ves_Kalash_Plain_Brass.jpg",
+  "materials": [
+   "M_brass"
+  ],
+  "notes": "Plain puja kalash, polished brass: round belly, narrow neck, flared lip. Hollow.",
+  "build_s": 6.7
+ },
+ {
+  "name": "IPK_Ves_Kalash_Plain_Copper",
+  "tris": 4800,
+  "size_m": [
+   0.21,
+   0.21,
+   0.232
+  ],
+  "glb": "glb/IPK_Ves_Kalash_Plain_Copper.glb",
+  "preview": "previews/IPK_Ves_Kalash_Plain_Copper.jpg",
+  "materials": [
+   "M_copper"
+  ],
+  "notes": "Plain kalash, copper (tamra) variant.",
+  "build_s": 6.6
+ },
+ {
+  "name": "IPK_Ves_Kalash_Purna_Brass",
+  "tris": 7114,
+  "size_m": [
+   0.344,
+   0.329,
+   0.346
+  ],
+  "glb": "glb/IPK_Ves_Kalash_Purna_Brass.glb",
+  "preview": "previews/IPK_Ves_Kalash_Purna_Brass.jpg",
+  "materials": [
+   "M_brass",
+   "M_coir",
+   "M_mango_leaf",
+   "M_string_red",
+   "M_turmeric",
+   "M_vermilion"
+  ],
+  "notes": "Purna-kalash: brass kalash, ten mango leaves (two rings), husked coconut, red mauli thread, kumkum/turmeric dots.",
+  "build_s": 10.6
+ },
+ {
+  "name": "IPK_Ves_Kalash_Purna_Copper",
+  "tris": 6814,
+  "size_m": [
+   0.344,
+   0.329,
+   0.346
+  ],
+  "glb": "glb/IPK_Ves_Kalash_Purna_Copper.glb",
+  "preview": "previews/IPK_Ves_Kalash_Purna_Copper.jpg",
+  "materials": [
+   "M_coir",
+   "M_copper",
+   "M_mango_leaf",
+   "M_string_red"
+  ],
+  "notes": "Purna-kalash in copper with coconut, ten mango leaves and mauli thread.",
+  "build_s": 10.3
+ },
+ {
+  "name": "IPK_Ves_Lota_Brass",
+  "tris": 5328,
+  "size_m": [
+   0.126,
+   0.126,
+   0.116
+  ],
+  "glb": "glb/IPK_Ves_Lota_Brass.glb",
+  "preview": "previews/IPK_Ves_Lota_Brass.jpg",
+  "materials": [
+   "M_brass"
+  ],
+  "notes": "Small brass lota (~0.115 m) for achamana and offerings.",
+  "build_s": 7.1
+ },
+ {
+  "name": "IPK_Ves_Lota_Copper",
+  "tris": 4752,
+  "size_m": [
+   0.122,
+   0.122,
+   0.116
+  ],
+  "glb": "glb/IPK_Ves_Lota_Copper.glb",
+  "preview": "previews/IPK_Ves_Lota_Copper.jpg",
+  "materials": [
+   "M_copper"
+  ],
+  "notes": "Small copper lota.",
+  "build_s": 7.0
+ },
+ {
+  "name": "IPK_Ves_Matka_BlackClay",
+  "tris": 9504,
+  "size_m": [
+   0.326,
+   0.328,
+   0.231
+  ],
+  "glb": "glb/IPK_Ves_Matka_BlackClay.glb",
+  "preview": "previews/IPK_Ves_Matka_BlackClay.jpg",
+  "materials": [
+   "M_clay_black"
+  ],
+  "notes": "Black burnished clay pot (handi form, wide mouth) with two incised shoulder lines.",
+  "build_s": 7.0
+ },
+ {
+  "name": "IPK_Ves_Matka_Terracotta_A",
+  "tris": 13344,
+  "size_m": [
+   0.344,
+   0.346,
+   0.346
+  ],
+  "glb": "glb/IPK_Ves_Matka_Terracotta_A.glb",
+  "preview": "previews/IPK_Ves_Matka_Terracotta_A.jpg",
+  "materials": [
+   "M_terracotta"
+  ],
+  "notes": "Terracotta water matka (~0.34 m), round body, rolled rim, incised bands on the shoulder; hollow.",
+  "build_s": 7.4
+ },
+ {
+  "name": "IPK_Ves_Matka_Terracotta_Painted",
+  "tris": 11952,
+  "size_m": [
+   0.348,
+   0.348,
+   0.387
+  ],
+  "glb": "glb/IPK_Ves_Matka_Terracotta_Painted.glb",
+  "preview": "previews/IPK_Ves_Matka_Terracotta_Painted.jpg",
+  "materials": [
+   "M_plaster",
+   "M_terracotta"
+  ],
+  "notes": "Terracotta matka with white lime-painted bands and a clay lid.",
+  "build_s": 6.5
+ },
+ {
+  "name": "IPK_Ves_PotRing_Clay",
+  "tris": 800,
+  "size_m": [
+   0.217,
+   0.215,
+   0.058
+  ],
+  "glb": "glb/IPK_Ves_PotRing_Clay.glb",
+  "preview": "previews/IPK_Ves_PotRing_Clay.jpg",
+  "materials": [
+   "M_terracotta"
+  ],
+  "notes": "Turned terracotta ring stand for round-bottomed pots.",
+  "build_s": 6.4
+ },
+ {
+  "name": "IPK_Ves_PotRing_Rope",
+  "tris": 3840,
+  "size_m": [
+   0.216,
+   0.216,
+   0.037
+  ],
+  "glb": "glb/IPK_Ves_PotRing_Rope.glb",
+  "preview": "previews/IPK_Ves_PotRing_Rope.jpg",
+  "materials": [
+   "M_kusha"
+  ],
+  "notes": "Coiled grass pot ring (indhoni) wound with rope, ~0.21 m: seats a round-bottomed matka.",
+  "build_s": 9.7
+ },
+ {
+  "name": "IPK_Ves_PotTripod",
+  "tris": 2292,
+  "size_m": [
+   0.38,
+   0.4,
+   0.525
+  ],
+  "glb": "glb/IPK_Ves_PotTripod.glb",
+  "preview": "previews/IPK_Ves_PotTripod.jpg",
+  "materials": [
+   "M_rope",
+   "M_sal_wood"
+  ],
+  "notes": "Wooden tripod water-pot stand: three splayed sal-wood legs, top ring, brace ring, rope lashings (~0.53 m).",
+  "build_s": 5.7
+ },
+ {
+  "name": "IPK_Ves_PotTripod_WithMatka",
+  "tris": 15396,
+  "size_m": [
+   0.38,
+   0.4,
+   0.868
+  ],
+  "glb": "glb/IPK_Ves_PotTripod_WithMatka.glb",
+  "preview": "previews/IPK_Ves_PotTripod_WithMatka.jpg",
+  "materials": [
+   "M_rope",
+   "M_sal_wood",
+   "M_terracotta"
+  ],
+  "notes": "Tripod stand with a lidded terracotta matka seated in its ring (set-dressing composite).",
+  "build_s": 5.8
+ },
+ {
+  "name": "IPK_Ves_StorageJar_Large",
+  "tris": 20696,
+  "size_m": [
+   0.636,
+   0.637,
+   0.931
+  ],
+  "glb": "glb/IPK_Ves_StorageJar_Large.glb",
+  "preview": "previews/IPK_Ves_StorageJar_Large.jpg",
+  "materials": [
+   "M_terracotta"
+  ],
+  "notes": "Large terracotta storage jar (~0.92 m) for grain/water, applied twisted-rope bands, thick rolled rim.",
+  "build_s": 6.6
+ },
+ {
+  "name": "IPK_Ves_StorageJar_Lidded",
+  "tris": 16092,
+  "size_m": [
+   0.509,
+   0.509,
+   0.784
+  ],
+  "glb": "glb/IPK_Ves_StorageJar_Lidded.glb",
+  "preview": "previews/IPK_Ves_StorageJar_Lidded.jpg",
+  "materials": [
+   "M_terracotta",
+   "M_vermilion"
+  ],
+  "notes": "Medium storage jar (~0.75 m) with a clay lid, one rope band and red ochre painted lines.",
+  "build_s": 6.7
+ },
+ {
+  "name": "IPK_Ves_Thali_Dining",
+  "tris": 3504,
+  "size_m": [
+   0.471,
+   0.366,
+   0.106
+  ],
+  "glb": "glb/IPK_Ves_Thali_Dining.glb",
+  "preview": "previews/IPK_Ves_Thali_Dining.jpg",
+  "materials": [
+   "M_brass"
+  ],
+  "notes": "Brass bhojan thali (0.36 m) with three katori bowls and a tumbler, empty.",
+  "build_s": 8.5
+ },
+ {
+  "name": "IPK_Ves_Thali_Dining_Served",
+  "tris": 4820,
+  "size_m": [
+   0.471,
+   0.366,
+   0.106
+  ],
+  "glb": "glb/IPK_Ves_Thali_Dining_Served.glb",
+  "preview": "previews/IPK_Ves_Thali_Dining_Served.jpg",
+  "materials": [
+   "M_banana_leaf",
+   "M_brass",
+   "M_curd",
+   "M_ghee",
+   "M_lentil",
+   "M_rice",
+   "M_turmeric",
+   "M_wheat"
+  ],
+  "notes": "Served brass thali: rice mound, rotis, laddus, dal, curd and ghee katoris, tumbler (feast scenes).",
+  "build_s": 11.0
+ }
+]

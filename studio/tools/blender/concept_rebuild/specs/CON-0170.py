@@ -1,107 +1,101 @@
-"""CON-0170 Look: night, a lone seated figure (Arjuna) beside an open ground bonfire inside a carved jaali stone
-enclosure; pilgrim silhouettes and multi-storey ghat buildings with lit windows behind; cyan streetlamp vs amber fire."""
-import math
+"""CON-0170 Night hearth by the ghats (LOOK): wide night shot of a lone seated Arjuna beside an open ground bonfire inside
+a carved jaali-lattice stone enclosure; pilgrim crowd silhouettes and multi-storey ghat buildings recede behind under
+cyan streetlamps; woodsmoke haze, amber-vs-teal live-action night grade."""
 import pathlib
-import random
 import sys
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
-TITLE = "Lone Vigil at the Jaali Bonfire, Night Ghat"
-TARGET_CELL = (3, 3)   # 9:16 grid on a 16:9 sheet: lower half of real row 7 col 3 (ghat bonfire) + row 8
+TITLE = "Night Hearth by the Ghats"
+TARGET_CELL = None
 CHECKLIST = [
-    dict(item="Lone seated figure beside the fire", src="description", tags=["arjuna"], min=0.004),
-    dict(item="Open ground bonfire, blazing amber core", src="description / lighting", tags=["fire"], min=0.004),
+    dict(item="Lone seated figure beside the fire", src="description", tags=["arjuna"], min=0.01),
+    dict(item="Open ground bonfire with blazing amber core", src="description / palette", tags=["fire"], min=0.005),
     dict(item="Carved jaali-lattice stone enclosure", src="description", tags=["jaali"], min=0.05),
-    dict(item="Pilgrim crowd silhouettes behind", src="description", tags=["crowd"], min=0.005),
-    dict(item="Multi-storey ghat buildings receding behind", src="description", tags=["buildings"], min=0.1),
-    dict(item="Slightly low eye-level wide framing", src="camera", cam=dict(z_max=2.0, lens_max=35)),
-    dict(item="Warm fire key from below vs cool cyan-teal streetlamps and indigo shadow", src="lighting", visual=True),
-    dict(item="Rising woodsmoke haze catching lamp beams; cyan-orange night grade", src="vfx / palette", visual=True),
+    dict(item="Pilgrim crowd silhouettes behind", src="description / vfx", tags=["crowd"], min=0.01),
+    dict(item="Multi-storey ghat buildings and stone steps receding behind", src="description", tags=["ghat"], min=0.08),
+    dict(item="Cool cyan-teal streetlamp practicals", src="lighting_plan", tags=["lamps"], min=0.0005),
+    dict(item="Slightly low eye-level camera", src="camera_plan", cam=dict(z_max=1.6, lens_max=35)),
+    dict(item="Warm fire key from below vs cyan-teal streetlamps and indigo shadows; smoke haze catching lamp beams", src="lighting_plan / vfx", visual=True),
+    dict(item="Midnight indigo/charcoal shadows, amber-gold fire, terracotta stone glow, cyan-emerald accents", src="palette", visual=True),
 ]
-VISUAL = {6: "pass: amber bonfire key on the jaali and figure vs cyan streetlamps and indigo haze",
-          7: "partial: smoke haze catches the cyan lamps and sparks rise; figure small and soft beside the fire, windows too regular. TARGET_CELL is a 9:16 strip of a 16:9 sheet (bonfire frame + unrelated rows), so the cell score is only indicative"}
+VISUAL = {7: "partial: strong amber fire key from below on the seated figure and jaali vs cyan streetlamps and teal-lit ghat towers; smoke is only a speckle of warm haze motes over the fire (no true volumetric smoke catching the lamp beams), lamp beams faint",
+          8: "pass: indigo/charcoal night, blazing amber-gold fire, terracotta-lit stone jaali, cyan practical accents"}
+CAM = (-0.6, -6.5, 0.9)
 
 
 def build(k):
-    import bpy
-    from mathutils import Vector
-    rnd = random.Random(4)
-    k.render_setup(samples=20, style="photoreal", exposure=0.0)
-    k.world_sky(zenith=(0.01, 0.02, 0.05), horizon=(0.03, 0.06, 0.1), ground=(0.01, 0.01, 0.02), strength=0.4)
-    stone = k.mat_noise("ghat_stone", (0.12, 0.08, 0.06), (0.35, 0.25, 0.18), scale=4, rough=0.85, bump=0.8)
-    k.ground(size=200, c1=(0.08, 0.06, 0.05), c2=(0.2, 0.15, 0.1), scale=2)
-    # stone steps in front
-    for i in range(3):
-        k.box(f"step{i}", (12, 0.6, 0.18), (0, -3.2 - i * 0.6, 0.09 - i * 0.18 + 0.36), stone)
-    # jaali enclosure: low wall + posts + lattice on three sides
-    J = []
-    lat = k.mat_noise("jaali", (0.2, 0.12, 0.07), (0.45, 0.3, 0.18), scale=6, rough=0.8)
-    for side, (x0, y0, x1, y1) in enumerate([(-3, -2, -3, 3), (3, -2, 3, 3), (-3, 3, 3, 3)]):
-        p0, p1 = Vector((x0, y0, 0)), Vector((x1, y1, 0))
-        d = p1 - p0
-        L = d.length
-        ax = d.normalized()
-        for j in range(int(L / 1.5) + 1):
-            p = p0 + ax * j * 1.5
-            J.append(k.box(f"post{side}_{j}", (0.3, 0.3, 1.8), (p.x, p.y, 0.9), stone))
-        n = int(L / 0.25)
-        for j in range(n):
-            p = p0 + ax * (j + 0.5) * 0.25
-            for sgn in (-1, 1):   # crossed diagonal lattice bars
-                b = k.box(f"lat{side}_{j}_{sgn}", (0.05, 0.05, 1.5), (p.x, p.y, 0.85), lat)
-                b.rotation_euler = (0, math.radians(30 * sgn), 0) if side == 2 else (math.radians(30 * sgn), 0, 0)
-                J.append(b)
-        J.append(k.box(f"rail{side}", (abs(d.x) + 0.3, abs(d.y) + 0.3, 0.15), ((p0 + p1).x / 2, (p0 + p1).y / 2, 1.65), stone))
-        J.append(k.box(f"sill{side}", (abs(d.x) + 0.3, abs(d.y) + 0.3, 0.2), ((p0 + p1).x / 2, (p0 + p1).y / 2, 0.1), stone))
-    jaali = k.join(J, "jaali")
-    k.tag(jaali, "jaali")
-    # bonfire: log pile + flame cones + embers
-    logm = k.mat("logs", (0.06, 0.03, 0.02), 0.9)
-    for i in range(7):
-        a = 2 * math.pi * i / 7
-        k.cyl(f"log{i}", 0.08, 1.2, (0.4 + math.cos(a) * 0.3, 0.6 + math.sin(a) * 0.3, 0.15), logm, seg=8,
-              rot=(math.degrees(math.sin(a)) * 1.2, 70, math.degrees(a)))
-    fm = k.glow_falloff("flame", (1.0, 0.45, 0.1), 10, 1.5)
+    import _agent3
+    k.render_setup(samples=20, style="photoreal", exposure=0.4)
+    k.world_sky(zenith=(0.004, 0.006, 0.02), horizon=(0.06, 0.12, 0.2), ground=(0.01, 0.01, 0.02), strength=1.0)
+    stone = k.mat_noise("ghat_stone", (0.12, 0.07, 0.04), (0.3, 0.18, 0.1), scale=3, rough=0.85, bump=0.5)
+    k.tag(k.ground(200, c1=(0.08, 0.05, 0.035), c2=(0.18, 0.11, 0.07), scale=2, bump=0.5), "ground")
+    # jaali enclosure: back screen with a doorway gap, two side screens, all on plinths
+    J = [_agent3.lattice(k, (-4.0, 3.2), (-0.8, 3.2), 1.6, stone, base=0.35, name="jaali_bl"),
+         _agent3.lattice(k, (0.8, 3.2), (4.0, 3.2), 1.6, stone, base=0.35, name="jaali_br"),
+         _agent3.lattice(k, (-4.0, -2.5), (-4.0, 3.2), 1.6, stone, base=0.35, name="jaali_l"),
+         _agent3.lattice(k, (4.0, -2.5), (4.0, 3.2), 1.6, stone, base=0.35, name="jaali_r")]
+    for x in (-4.0, -0.8, 0.8, 4.0):
+        J.append(k.box(f"jaali_post{x}", (0.3, 0.3, 2.4), (x, 3.2, 1.2), stone))
+    for o in J:
+        k.tag(o, "jaali")
+    # bonfire: log stack, flame tongues, embers
+    logm = k.mat("charred", (0.05, 0.03, 0.02), 0.9)
     F = []
-    for i in range(9):
-        F.append(k.cyl(f"fl{i}", rnd.uniform(0.15, 0.3), rnd.uniform(0.4, 0.9),
-                       (0.4 + rnd.uniform(-0.25, 0.25), 0.6 + rnd.uniform(-0.25, 0.25), 0.5), fm, seg=10, r2=0.01))
-    fire = k.join(F, "fire")
-    fire.visible_shadow = False
-    k.tag(fire, "fire")
-    k.light("POINT", (0.4, 0.6, 0.7), color=(1.0, 0.5, 0.15), energy=500, size=0.5)
-    k.motes((0.4, 0.6, 2.5), (0.8, 0.8, 1.8), n=60, r=(0.008, 0.02), color=(1.0, 0.55, 0.2), strength=20, seed=2)
-    # the seated figure, three-quarter to camera, warmed by the fire
-    k.hero("arjuna", (-1.5, -0.3, 0), 125, "kneel")
-    k.light("AREA", (-2.5, -1.5, 1.6), color=(1.0, 0.55, 0.25), energy=250, size=1.5, target=(-1.5, -0.3, 0.8))
-    import _agent3; _agent3.no_hero_subsurf()
-    # ghat buildings behind with warm/cyan lit windows
-    bm = k.mat_noise("bldg", (0.03, 0.03, 0.04), (0.09, 0.08, 0.08), scale=3, rough=0.9)
-    win = k.emission("win", (1.0, 0.6, 0.3), 1.5)
-    winc = k.emission("winc", (0.4, 1.0, 0.85), 1.5)
-    for i in range(7):
-        x = -16 + i * 5.5
-        h = rnd.uniform(10, 18)
-        y = rnd.uniform(16, 22)
-        b = k.box(f"bldg{i}", (5, 4, h), (x, y, h / 2 - 0.5), bm)
-        k.tag(b, "buildings")
-        for fl in range(int(h / 2)):
-            for w in range(3):
-                if rnd.random() < 0.3:
-                    o = k.box(f"w{i}_{fl}_{w}", (0.45, 0.1, 0.7), (x - 1.5 + w * 1.5, y - 2.05, 1.5 + fl * 2), rnd.choice([win, win, winc]))
-                    k.tag(o, "buildings")
-    # pilgrim silhouettes between enclosure and buildings
-    sil = k.silhouette_mat()
-    for i in range(22):
-        x, y = rnd.uniform(-12, 12), rnd.uniform(7, 13)
-        P = [k.cyl(f"pb{i}", 0.25, 1.4, (x, y, 0.7), sil, seg=8, r2=0.18), k.sphere(f"ph{i}", 0.13, (x, y, 1.55), sil, seg=8)]
-        k.tag(k.join(P, f"pilgrim{i}"), "crowd")
-    # cyan streetlamps
-    for x in (7.5, -9):
-        k.cyl(f"pole{x}", 0.07, 5, (x, 9, 2.5), sil, seg=8)
-        k.sphere(f"lamp{x}", 0.25, (x, 9, 5.1), k.emission("lampc", (0.5, 1.0, 0.85), 40), seg=12)
-        k.light("POINT", (x, 9, 5.0), color=(0.4, 1.0, 0.85), energy=1500, size=0.4)
-    k.light("AREA", (0, 25, 12), color=(0.2, 0.4, 0.7), energy=3000, size=20, target=(0, 0, 0))
-    # smoke haze rising
-    k.volume_box((30, 30, 12), (0, 10, 6), density=0.03, color=(0.7, 0.75, 0.8))
-    k.camera((1.0, -8.5, 1.3), (-0.2, 3.0, 1.6), lens=26)
-    k.post(bloom=0.8, bloom_threshold=0.8, vignette=0.45, contrast=12, saturation=1.1, tint=(0.85, 0.95, 1.0, 0.1))
+    import math
+    for i in range(6):
+        a = math.radians(i * 60)
+        F.append(k.cyl(f"log{i}", 0.07, 0.9, (0.9 + math.cos(a) * 0.25, 0.6 + math.sin(a) * 0.25, 0.15), logm, seg=8,
+                       rot=(math.degrees(math.sin(a)) * 0.9, -math.degrees(math.cos(a)) * 0.9, 0)))
+    flame = k.glow_falloff("flame", (1.0, 0.5, 0.12), 14, 1.6)
+    core = k.emission("flame_core", (1.0, 0.8, 0.35), 30)
+    F.append(k.cyl("flame_outer", 0.38, 1.1, (0.9, 0.6, 0.15), flame, seg=16, r2=0.02))
+    F.append(k.cyl("flame_core", 0.2, 0.7, (0.9, 0.6, 0.15), core, seg=12, r2=0.02))
+    for i, (dx, dy, h) in enumerate(((0.18, 0.05, 0.8), (-0.15, 0.1, 0.9), (0.05, -0.15, 0.7))):
+        F.append(k.cyl(f"tongue{i}", 0.12, h, (0.9 + dx, 0.6 + dy, 0.3), flame, seg=10, r2=0.01))
+    F.append(k.motes((0.9, 0.6, 1.9), (0.6, 0.6, 1.4), n=90, r=(0.008, 0.02), color=(1.0, 0.55, 0.15), strength=25,
+                     seed=4, name="sparks"))
+    for o in F:
+        k.tag(o, "fire")
+    k.light("POINT", (0.9, 0.6, 0.7), color=(1.0, 0.5, 0.15), energy=1400, size=0.4)
+    k.light("POINT", (0.9, 0.3, 0.25), color=(1.0, 0.4, 0.1), energy=300, size=0.3)
+    # lone seated figure beside the fire
+    k.hero("arjuna", (-0.4, 0.8, 0), face=60, pose_name="kneel")
+    _agent3.no_hero_subsurf()
+    # ghat steps rising behind + multi-storey buildings
+    G = []
+    for i in range(8):
+        G.append(k.box(f"ghat_step{i}", (60, 1.2, 0.45), (0, 9 + i * 1.2, 0.225 + i * 0.45), stone))
+    bld = k.mat_noise("ghat_bld", (0.08, 0.06, 0.06), (0.2, 0.14, 0.1), scale=1, rough=0.9, bump=0.3)
+    G.append(k.city_blocks((0, 30), (40, 8), n=60, h=(9, 22), m=bld, seed=3, name="ghat_buildings"))
+    for i, x in enumerate((-16, -9, 6, 14)):
+        G.append(k.spire((x, 24, 3.6), h=16, r=2.5, m=bld, name=f"ghat_shikhara{i}"))
+    for o in G:
+        k.tag(o, "ghat")
+    win = k.emission("windows", (1.0, 0.55, 0.2), 6)
+    W = [k.box(f"win{i}", (0.5, 0.05, 0.8), (x, 21.6, z), win) for i, (x, z) in
+         enumerate(((-12, 8), (-7, 11), (-3, 9), (3, 12), (8, 9), (11, 13), (17, 10), (-18, 12)))]
+    for o in W:
+        k.tag(o, "ghat")
+    # pilgrim crowd silhouettes on the steps
+    sil = k.silhouette_mat("pilgrim_sil", (0.01, 0.012, 0.018))
+    C = [_agent3.figures(k, -14, 14, 5.5, 8.5, 38, sil, seed=1, name="crowd_a"),
+         _agent3.figures(k, -16, 16, 10, 13, 40, sil, seed=2, name="crowd_b")]
+    C[1].location.z = 1.5
+    for o in C:
+        k.tag(o, "crowd")
+    # cyan streetlamps with beams
+    lampm = k.emission("lamp_cyan", (0.3, 1.0, 0.9), 40)
+    pole = k.mat("iron", (0.02, 0.02, 0.02), 0.5, metal=0.8)
+    for i, (x, y) in enumerate(((-7, 7), (6.5, 6), (-2, 12))):
+        k.cyl(f"lamp_pole{i}", 0.06, 4.2, (x, y, 0), pole, seg=8)
+        k.tag(k.sphere(f"lamp{i}", 0.18, (x, y, 4.3), lampm, seg=12), "lamps")
+        k.light("SPOT", (x, y, 4.2), color=(0.25, 0.85, 0.9), energy=900, size=0.3, target=(x, y - 1, 0), spot=70)
+        k.light_rays((x, y, 4.2), (x, y - 1.5, 0), n=4, length=4.5, spread=18, width=(0.4, 1.0), color=(0.3, 0.9, 0.9),
+                     strength=0.06, seed=i, name=f"beam{i}")
+    # rising woodsmoke: thin warm haze motes above the fire (the ribbon version read as a solid wedge)
+    k.motes((0.9, 0.9, 2.8), (0.9, 0.6, 1.6), n=220, r=(0.03, 0.08), color=(0.45, 0.3, 0.22), strength=0.25, seed=9,
+            name="smoke_haze")
+    k.light("AREA", (3, 16, 6), color=(0.15, 0.4, 0.6), energy=600, size=10, target=(0, 2, 1))     # teal rim from behind
+    k.light("AREA", (0, 4, 14), color=(0.2, 0.45, 0.6), energy=9000, size=30, target=(0, 20, 6))  # cyan wash on ghats
+    k.camera(CAM, (0.2, 3.0, 1.4), lens=26)
+    k.post(mist=(10, 40, (0.03, 0.08, 0.12), 0.5), bloom=0.9, bloom_threshold=0.8, vignette=0.35, saturation=1.15,
+           contrast=12, grain=0.03)

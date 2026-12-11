@@ -1,75 +1,59 @@
-"""CON-0017 Shattered Sky Omen Before War (Kurukshetra). REF-0006's opening wide: jagged black spires on the right
-against a crimson-pink sky with a glowing magenta rift in the upper left. Rebuilt as a low 24 mm establish of
-Kurukshetra sandstone ridges under a storm-torn crimson/violet horizon tear."""
+"""CON-0017 Shattered Sky Omen Before War (Kurukshetra): jagged dark sandstone ridges silhouetted under a storm-torn
+crimson and violet horizon tear, a lone cloaked sentinel on the crest for scale. Low 24 mm wide establish. 3D lookdev."""
+import math
 import pathlib
+import random
 import sys
+
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+
 TITLE = "Shattered Sky Omen Before War"
-TARGET_CELL = (1, 3)
 CHECKLIST = [
-    dict(item="Jagged dark sandstone ridges silhouetted in the foreground", src="description / assets", tags=["ridges"],
-         min=0.2),
-    dict(item="Storm-torn crimson/violet horizon tear glowing in the sky", src="description / vfx", tags=["tear"],
-         min=0.01, where="upper_half"),
-    dict(item="Volumetric storm dome of dark cloud", src="assets", tags=["storm"], min=0.05),
-    dict(item="Low 24 mm wide establish", src="camera", cam=dict(lens_max=26, z_max=3, pitch_min=0)),
+    dict(item="Jagged dark sandstone ridges in foreground silhouette", src="description / assets", tags=["ridges"], min=0.2),
+    dict(item="Storm clouds torn open across the sky", src="description / assets", tags=["storm"], min=0.15),
+    dict(item="Crimson-violet horizon tear glowing through the storm", src="description / lighting", tags=["tear"], min=0.02),
+    dict(item="Lone sentinel on the crest for scale", src="animation", tags=["sentinel"], min=0.001),
+    dict(item="Low 24 mm wide establishing camera", src="camera", cam=dict(lens_max=28, z_max=3.0)),
     dict(item="Deep foreground silhouette vs glowing storm sky", src="lighting", visual=True),
-    dict(item="Abyssal black, neon magenta-purple, crimson red; ominous dark-mythic omen", src="palette / vfx",
-         visual=True),
+    dict(item="Ominous dark-mythic dread, clean polish", src="vfx / story", visual=True),
 ]
-VISUAL = {4: "pass: black spire mass and ridge line fully silhouetted against a glowing crimson-magenta sky",
-          5: "partial: black/magenta/crimson omen palette reads; the rift is a clean neon zigzag rather than a torn cloud "
-             "edge, no cyan accents, and the far ridges read as smooth domes rather than sandstone; cell is a 9:16 cut "
-             "of a 16:9 strip so the score is rough (39 vs old 36)"}
+TARGET_CELL = None
+VISUAL = {5: "pass: black jagged ridges hard against a glowing crimson/magenta sky with a white-hot violet tear; strong silhouette contrast", 6: "partial: gate pass (preview 4); dread and colour read, but the storm clouds are still smooth lozenge blobs (displacement too weak to show) and the tear is two flat glowing strips; the lone sentinel is too small to see at preview size"}
 
 
 def build(k):
-    import math
-    import random
+    from mathutils import Vector
     k.render_setup(samples=20, style="3d", exposure=0.0)
-    k.world_sky(zenith=(0.015, 0.0, 0.02), horizon=(0.9, 0.3, 0.42), ground=(0.05, 0.0, 0.02), strength=1.0)
-    rock = k.mat_noise("ridge_rock", (0.02, 0.008, 0.012), (0.05, 0.02, 0.025), scale=2.0, rough=0.9, bump=0.6)
-    k.ground(c1=(0.03, 0.01, 0.015), c2=(0.06, 0.02, 0.025), scale=0.3)
-    rnd = random.Random(3)
-    R = []
-    # leaning shard spires on the right, rising toward the upper right; lower jagged teeth along the left horizon
-    for i in range(14):
-        t = i / 13
-        x = 8 + t * 34 + rnd.uniform(-2, 2)
-        y = 40 + rnd.uniform(-8, 12) + t * 10
-        h = 10 + t * 38 + rnd.uniform(-5, 6)
-        o = k.cyl(f"spire{i}", rnd.uniform(3, 6) + t * 3, h, (x, y, -1), rock, seg=5, r2=rnd.uniform(0.2, 0.8),
-                  smooth=False, rot=(rnd.uniform(-8, 8), rnd.uniform(-22, -6), rnd.uniform(0, 70)))
-        R.append(o)
-    for i in range(22):
-        x = -60 + i * 3.4 + rnd.uniform(-1, 1)
-        h = rnd.uniform(2, 7)
-        R.append(k.cyl(f"tooth{i}", rnd.uniform(0.8, 1.8), h, (x, 70 + rnd.uniform(-6, 6), -0.5), rock, seg=5, r2=0.1,
-                       smooth=False, rot=(0, rnd.uniform(-15, 15), rnd.uniform(0, 60))))
-    R.append(k.mountains((-20, 140, -6), 220, 26, depth=15, m=k.silhouette_mat("ridge_far", (0.03, 0.005, 0.015)), seed=5, peaks=11))
+    k.world_sky(zenith=(0.03, 0.01, 0.05), horizon=(0.5, 0.06, 0.12), ground=(0.02, 0.01, 0.01), strength=1.0,
+                sun_dir=Vector((0.0, 1.0, 0.04)).normalized(), sun_color=(1.0, 0.2, 0.3), sun_glow=4.0, glow_size=0.08)
+    k.sun(azimuth=180, elevation=4, color=(1.0, 0.25, 0.3), strength=2.0)
+    k.ground(c1=(0.02, 0.012, 0.01), c2=(0.05, 0.03, 0.02), scale=0.5)
+    rock = k.mat_noise("ridge_rock", (0.03, 0.018, 0.015), (0.09, 0.05, 0.035), scale=1.5, rough=0.9, bump=0.8)
+    R = [k.mountains((0, 60, 0), 260, 30, depth=30, m=rock, seed=2, name="ridge_far", peaks=11),
+         k.mountains((-30, 25, 0), 120, 14, depth=15, m=rock, seed=5, name="ridge_mid", peaks=8),
+         k.mountains((25, 12, 0), 80, 7, depth=10, m=rock, seed=8, name="ridge_near", peaks=6)]
     for o in R:
         k.tag(o, "ridges")
-    # the tear: jagged magenta rift in the upper left sky, bright core + wide glow
-    pts = [(-70, 170, 60), (-52, 170, 70), (-40, 170, 64), (-24, 170, 78), (-12, 170, 72), (2, 170, 86)]
-    tear = [k.ribbon("tear_glow", pts, [9, 12, 10, 12, 8, 3], k.glow_falloff("tear_glow_m", (0.85, 0.08, 0.7), 4, 1.5),
-                     up=(0, 1, 0)),
-            k.ribbon("tear_core", [(x, y - 1, z) for x, y, z in pts], [1.5, 2.2, 1.6, 2.4, 1.4, 0.3],
-                     k.emission("tear_core_m", (1.0, 0.6, 1.0), 12), up=(0, 1, 0))]
-    for i in range(10):   # crackle spikes off the rift
-        x, y, z = pts[rnd.randint(0, 4)]
-        tear.append(k.ribbon(f"spike{i}", [(x, y - 2, z), (x + rnd.uniform(-12, 12), y - 2, z + rnd.uniform(-14, 10))],
-                             [0.8, 0.0], k.emission("spike_m", (0.9, 0.3, 1.0), 8), up=(0, 1, 0)))
-    for o in tear:
-        o.visible_shadow = False
-        k.tag(o, "tear")
-    # storm dome: dark cloud masses framing the rift
-    storm = k.cloud_blobs((-20, 190, 75), (90, 15, 25), 18, r=(12, 26), color=(0.12, 0.02, 0.08), density=0.6, seed=2,
-                          name="storm")
-    for o in (storm if isinstance(storm, (list, tuple)) else [storm]):
-        k.tag(o, "storm")
-    k.light("AREA", (-30, 150, 70), color=(1.0, 0.15, 0.6), energy=1.5e5, size=60, target=(0, 40, 10))   # rift glow
-    
-    k.motes((-10, 20, 4), (25, 8, 4), n=50, r=(0.04, 0.1), color=(1.0, 0.3, 0.2), strength=6, seed=4, name="embers")
-    k.camera((0, -10, 1.6), (6, 60, 22), lens=24, roll=-4)
-    k.post(mist=(60, 250, (0.5, 0.08, 0.18), 0.25), bloom=0.8, bloom_threshold=0.8, vignette=0.45, contrast=12,
-           saturation=1.15)
+    # horizon tear: glowing crimson/violet band low in the sky between cloud decks
+    tear = k.ribbon("horizon_tear", [(-300, 400, 175), (-100, 400, 200), (0, 400, 190), (120, 400, 210), (300, 400, 180)],
+                    [14, 40, 52, 34, 10], k.glow_falloff("tear_m", (1.0, 0.22, 0.35), 8, 1.5), up=(0, 1, 0))
+    k.tag(tear, "tear")
+    tear2 = k.ribbon("violet_tear", [(-250, 395, 235), (0, 395, 250), (250, 395, 240)], [8, 18, 6],
+                     k.glow_falloff("tear2_m", (0.55, 0.2, 1.0), 6, 1.5), up=(0, 1, 0))
+    k.tag(tear2, "tear")
+    # storm decks above and below the tear
+    cm = k.mat_noise("storm_m", (0.08, 0.025, 0.06), (0.3, 0.09, 0.18), scale=0.4, rough=1.0, bump=0.3)
+    rnd = random.Random(6)
+    for i in range(64):
+        upper = i < 44
+        p = (rnd.uniform(-380, 380), rnd.uniform(300, 380), rnd.uniform(270, 360) if upper else rnd.uniform(110, 150))
+        c = k.sphere(f"storm{i}", 1.0, p, cm, seg=40, scale=(rnd.uniform(90, 160), 30, rnd.uniform(26, 44)) if upper else (rnd.uniform(70, 120), 25, rnd.uniform(14, 24)))
+        k.displace(c, 10.0, 25.0, seed=i)
+        c.visible_shadow = False
+        k.tag(c, "storm")
+    sil = k.silhouette_mat("sentinel_sil", (0.01, 0.005, 0.005))
+    k.tag(k.box("outcrop", (4, 4, 4), (-3.5, 3.5, 2), rock), "ridges")
+    peak = k.kit("krk_kaurava_soldier", (-3.5, 3.3, 4.0), face=170, scale=1.0, m=sil)
+    k.tag(peak, "sentinel")
+    k.camera((0, -12, 1.6), (0, 100, 40), lens=24)
+    k.post(mist=(60, 400, (0.25, 0.05, 0.1), 0.25), bloom=0.8, bloom_threshold=0.85, vignette=0.4, contrast=12, saturation=1.1)

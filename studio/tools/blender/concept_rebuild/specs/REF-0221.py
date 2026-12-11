@@ -1,81 +1,87 @@
-"""REF-0221 Reel rebuild: the guard-lined hall reveal: Hastinapura Sabha's white marble nave with a sapphire carpet, blue
-and gold banners, armoured guards lining both sides, tall doors at the far end open to cool daylight that pours down
-the hall; Arjuna returns, walking up the carpet. Symmetric wide, slow push-in beat."""
-import math
+"""REF-0221 Hastinapura Sabha homecoming: high wide look down an enormous guard-lined marble hall, sapphire carpet and
+banners with antique-gold trim, the great doors at the far end parted to cool daylight shafts; Krishna and Arjuna meet in
+an embrace midway down the carpet (original Mahabharata scene; reel's framing / light / palette only)."""
 import pathlib
-import random
 import sys
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
-TITLE = "Homecoming Down the Sabha Nave"
-TARGET_CELL = (1, 4)
+TITLE = "Homecoming in the Hastinapura Sabha: the Guard-Lined Hall"
+TARGET_CELL = None
 CHECKLIST = [
-    dict(item="Grand pillared marble hall (Hastinapura Sabha)", src="blender_tasks / shot_scale", tags=["hall"], min=0.2),
-    dict(item="Royal sapphire-blue carpet down the nave", src="palette / middle_beats", tags=["carpet"], min=0.04),
-    dict(item="Banner array of sapphire and gold", src="blender_tasks", tags=["banners"], min=0.03),
-    dict(item="Guards lining both sides of the hall", src="start/middle beats", tags=["guards"], min=0.02),
-    dict(item="Returning hero on the carpet", src="mahabharata_application", tags=["arjuna"], min=0.002),
-    dict(item="Tall doors open to cool daylight with volumetric beams", src="lighting / vfx", tags=["doors"], min=0.01),
-    dict(item="Wide symmetric eye-level establishing framing", src="camera_angle", cam=dict(lens_max=28)),
-    dict(item="Cool slate/marble white, sapphire blue, obsidian, warm antique gold trim; solemn cool light", src="palette / lighting", visual=True),
+    dict(item="Two leads meeting in an embrace on the carpet", src="middle_beats", tags=["krishna", "arjuna"], min=0.0015),
+    dict(item="Guard formation lining the hall", src="start/middle beats", tags=["guards"], min=0.02),
+    dict(item="Grand pillared marble hall with banner array", src="blender_tasks / art_style", tags=["hall", "banners"], min=0.04),
+    dict(item="Royal sapphire carpet down the nave", src="middle_beats / palette", tags=["carpet"], min=0.02),
+    dict(item="Massive doors parted to light with volumetric shafts", src="start_beats / vfx", tags=["doors", "rays"], min=0.005),
+    dict(item="Wide high establishing angle", src="camera_angle", cam=dict(z_min=4, pitch_max=-5)),
+    dict(item="Cool daylight shafts through doors + warm gold rims; slate/sapphire/marble/gold palette", src="lighting / palette", visual=True),
+    dict(item="Painterly 3D (Arcane-like) monumentality", src="art_style", visual=True),
 ]
-VISUAL = {7: "pass: cool marble nave, sapphire carpet and banners, obsidian-steel guards, gold carpet trim, cool daylight pouring from the doors; Arjuna small at mid-hall; no close-up emotional beat (wide establishing beat chosen)"}
+VISUAL = {6: "partial: cool daylight pours through the parted doors with shafts down a slate/marble nave and sapphire carpet with gold trim; guards keep their kit orange livery (off-palette) and the sapphire banners are lost in shadow behind the pillars",
+          7: "partial: monumental symmetric vista reads; painterly only via kuwahara, no hand-painted texture"}
 
 
 def build(k):
-    import bpy
-    rnd = random.Random(1)
-    k.render_setup(samples=20, style="painterly", exposure=0.0)
-    k.world_sky(zenith=(0.5, 0.6, 0.8), horizon=(0.85, 0.9, 1.0), ground=(0.5, 0.55, 0.6), strength=0.5)
-    marble = k.mat_noise("marble", (0.62, 0.64, 0.68), (0.9, 0.9, 0.92), scale=3, rough=0.3, bump=0.1)
-    slate = k.mat_noise("slate", (0.15, 0.17, 0.2), (0.35, 0.37, 0.42), scale=2, rough=0.6, bump=0.2)
-    gold = k.mat("gold", (0.79, 0.6, 0.25), 0.3, metal=1.0)
-    L, W, H = 60, 16, 13
-    for o in k.hall(length=L, width=W, h=H, spacing=6, m=marble, wall_m=slate, back_wall=True, roof=True):
+    import _agent3
+    k.render_setup(samples=20, style="painterly", exposure=-1.3)
+    k.world_sky(zenith=(0.35, 0.42, 0.55), horizon=(0.7, 0.75, 0.82), strength=0.25)
+    marble = k.mat_noise("marble", (0.45, 0.47, 0.5), (0.68, 0.69, 0.72), scale=2.0, rough=0.25, bump=0.05)
+    slate = k.mat_noise("slate_wall", (0.16, 0.18, 0.22), (0.28, 0.3, 0.34), scale=1.5, rough=0.8, bump=0.2)
+    H = k.hall(length=40, width=16, h=10, spacing=5, m=marble, wall_m=slate, arches=True, back_wall=True, roof=True, name="hall")
+    for o in H:
+        if o.name.startswith("hall_end"):
+            o.scale.x = 0.0001             # replaced by the door wall below
         k.tag(o, "hall")
-    # remove the closed end wall: replace it with a wall that has a tall open doorway
-    end = bpy.data.objects.get("hall_end")
-    if end:
-        bpy.data.objects.remove(end)
-    ny = (L // 6) * 6 + 1
-    for sx in (-1, 1):
-        k.tag(k.box(f"endwall{sx}", (W / 2 + 1, 0.8, H + 8), (sx * (W / 4 + 2.75), ny, (H + 8) / 2), slate), "hall")
-    k.tag(k.box("endtop", (6, 0.8, H + 8 - 14), (0, ny, 14 + (H + 8 - 14) / 2), slate), "hall")
-    # floor
-    k.plane("floor", W + 8, L + 10, (0, L / 2, 0), k.mat_noise("floor", (0.5, 0.52, 0.56), (0.8, 0.8, 0.82), scale=1, rough=0.25))
-    k.tag(k.plane("carpet", 4.5, L + 2, (0, L / 2, 0.02), k.mat_noise("carpet", (0.06, 0.1, 0.3), (0.14, 0.24, 0.48), scale=8, rough=0.9)), "carpet")
-    for sx in (-1, 1):
-        k.tag(k.plane(f"ctrim{sx}", 0.25, L + 2, (sx * 2.35, L / 2, 0.025), gold), "carpet")
-    # doors open outward + blazing daylight beyond
-    dm = k.mat_noise("doorwood", (0.02, 0.02, 0.03), (0.08, 0.08, 0.1), scale=2, rough=0.5)
-    for sx in (-1, 1):
-        d = k.box(f"door{sx}", (3.0, 0.4, 13.5), (sx * 4.3, ny + 1.5, 6.75), dm)
-        d.rotation_euler = (0, 0, math.radians(sx * 60))
-        k.tag(d, "doors")
-    k.tag(k.plane("daylight", 8, 16, (0, ny + 4, 7), k.emission("day", (0.85, 0.92, 1.0), 6), rot=(90, 0, 0)), "doors")
-    k.light("SPOT", (0, ny + 3, 12), color=(0.8, 0.9, 1.0), energy=60000, spot=40, target=(0, 20, 0))
-    k.volume_box((W, L, H + 4), (0, L / 2, (H + 4) / 2), density=0.004, color=(0.85, 0.9, 1.0))
-    # banner array between the pillars: sapphire cloth with gold edge and emblem
-    blue = k.mat("banner", (0.08, 0.16, 0.5), 0.8)
-    for i in range(1, L // 6):
+    fl = k.plane("floor", 80, 120, (0, 20, 0), k.mat_noise("floor_marble", (0.3, 0.32, 0.36), (0.5, 0.52, 0.56), scale=0.8,
+                                                         rough=0.15, bump=0.02))
+    k.tag(fl, "hall")
+    # door wall with the great doors parted on cool daylight
+    W = [k.box("doorwall_l", (9, 1.2, 24), (-8.5, 41, 12), slate), k.box("doorwall_r", (9, 1.2, 24), (8.5, 41, 12), slate),
+         k.box("doorwall_top", (8, 1.2, 9), (0, 41, 19.5), slate)]
+    for o in W:
+        k.tag(o, "hall")
+    day = k.plane("door_light", 8, 15, (0, 41.7, 7.5), k.emission("daylight", (0.85, 0.92, 1.0), 14), rot=(90, 0, 0))
+    obs = k.mat("door_obsidian", (0.02, 0.02, 0.025), 0.35, metal=0.3)
+    D = [day, k.box("door_leaf_l", (0.4, 4.2, 15), (-4.2, 39.3, 7.5), obs, rot=(0, 0, 25)),
+         k.box("door_leaf_r", (0.4, 4.2, 15), (4.2, 39.3, 7.5), obs, rot=(0, 0, -25))]
+    for o in D:
+        k.tag(o, "doors")
+    k.light("AREA", (0, 40, 7.5), color=(0.8, 0.88, 1.0), energy=25000, size=8, target=(0, 8, 0))
+    for o in k.light_rays((0, 41, 12), (0, 8, 0), n=9, length=34, spread=10, width=(0.6, 2.4), color=(0.8, 0.88, 1.0),
+                          strength=0.25, seed=3, name="rays"):
+        k.tag(o, "rays")
+    # high clerestory windows
+    for i, y in enumerate(range(4, 36, 8)):
         for sx in (-1, 1):
-            y = i * 6 - 3
-            k.tag(k.box(f"ban{i}{sx}", (0.05, 1.6, 7), (sx * (W / 2 - 0.2), y, H - 3.5), blue), "banners")
-            k.tag(k.box(f"bant{i}{sx}", (0.06, 1.7, 0.25), (sx * (W / 2 - 0.2), y, H - 0.1), gold), "banners")
-            k.tag(k.sphere(f"bane{i}{sx}", 0.4, (sx * (W / 2 - 0.25), y, H - 3), gold, seg=12, scale=(0.2, 1, 1)), "banners")
-    # guards lining both sides of the carpet, facing inward
-    src = k.kit("krk_kaurava_soldier", (-3.6, 6, 0), 90, scale=1.15, m=k.mat("guard_steel", (0.05, 0.06, 0.09), 0.35, metal=0.7))
+            k.tag(k.plane(f"win{i}{sx}", 2, 5, (sx * 10.65, y, 14), k.emission("win_m", (0.75, 0.85, 1.0), 6), rot=(0, 90, 0)), "hall")
+    # sapphire carpet with gold border
+    gold = k.mat("antique_gold", (0.79, 0.6, 0.3), 0.3, metal=1.0)
+    C = [k.plane("carpet", 3.4, 42, (0, 19, 0.01), k.mat_noise("sapphire", (0.07, 0.12, 0.35), (0.12, 0.18, 0.45), scale=6,
+                                                               rough=0.9, bump=0.1)),
+         k.plane("carpet_trim_l", 0.18, 42, (-1.8, 19, 0.012), gold), k.plane("carpet_trim_r", 0.18, 42, (1.8, 19, 0.012), gold)]
+    for o in C:
+        k.tag(o, "carpet")
+    # sapphire banners with gold hems hanging between pillars
+    blue = k.mat("banner_sapphire", (0.08, 0.14, 0.42), 0.8)
+    for i in range(7):
+        y = 2.5 + i * 5
+        for sx in (-1, 1):
+            k.tag(k.plane(f"banner{i}{sx}", 1.8, 6.5, (sx * 7.4, y, 7.6), blue, rot=(90, 0, 90)), "banners")
+            k.tag(k.plane(f"hem{i}{sx}", 1.8, 0.3, (sx * 7.38, y, 4.25), gold, rot=(90, 0, 90)), "banners")
+    # guards lining the carpet, facing inward
+    src = k.kit("krk_pandava_archer", (-2.7, 4, 0), face=90)
     G = [src]
-    for i in range(16):
-        for sx in (-1, 1):
-            if i == 0 and sx == -1:
-                continue
-            G.append(k.instance(src, (sx * 3.6, 6 + i * 3.0, 0), -90 * sx, scale=1.15))
-    for g in G:
-        k.tag(g, "guards")
-    # Arjuna walking up the carpet toward camera, backlit by the doorway
-    k.hero("arjuna", (0, 11, 0), 0, "stand")
-    import _agent3; _agent3.no_hero_subsurf()
-    k.light("AREA", (2, 5, 4), color=(1.0, 0.8, 0.5), energy=300, size=2, target=(0, 11, 1.5))
-    k.camera((0, -4, 3.2), (0, 40, 5.5), lens=24)
-    k.post(mist=(25, 70, (0.7, 0.76, 0.88), 0.15), bloom=0.7, bloom_threshold=0.9, kuwahara=4, vignette=0.3, contrast=8,
-           tint=(0.9, 0.95, 1.05, 0.08))
+    for sx, f in ((-1, 90), (1, -90)):
+        for j, y in enumerate(range(4, 38, 3)):
+            if (sx, y) != (-1, 4):
+                G.append(k.instance(src, (sx * 2.7, y, 0), face=f))
+            G.append(k.instance(src, (sx * 4.3, y + 1.5, 0), face=f))
+    for o in G:
+        k.tag(o, "guards")
+    # the meeting: two leads embracing mid-carpet
+    ar = k.hero("arjuna", (-0.32, 11.0, 0), face=90, pose_name="arms_raised")
+    kr = k.hero("krishna", (0.32, 11.0, 0), face=-90, pose_name="arms_raised")
+    _agent3.no_hero_subsurf()
+    k.light("AREA", (6, 6, 5), color=(1.0, 0.75, 0.4), energy=1500, size=3, target=(0, 11, 1.4))   # warm gold rim
+    k.camera((0, 0.5, 5.2), (0, 20.0, 2.6), lens=22)
+    k.post(mist=(15, 70, (0.4, 0.46, 0.56), 0.3), bloom=0.7, bloom_threshold=0.9, kuwahara=4, vignette=0.3, saturation=1.0,
+           contrast=8)

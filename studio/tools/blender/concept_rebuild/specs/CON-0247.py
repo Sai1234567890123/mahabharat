@@ -1,106 +1,76 @@
-"""CON-0247 carved temple facade sweep: niches, jali screens, deep eaves, low Dutch angle, golden raking sun."""
+"""CON-0247 Hastinapura palace exterior establishing angle: low Dutch tilt up a tiered sandstone facade of niches,
+pierced jali screens and deep overhanging eaves, golden-hour sun raking horizontally, a wedge of azure sky."""
 import math
 import os
 import random
 import sys
 
 sys.path.insert(0, os.path.dirname(__file__))
-import _agent4 as a4
 
-TITLE = "103 Years of Patience: Carved Facade Sweep at Golden Hour"
-TARGET_CELL = (1, 1)
+TITLE = "Tiered Palace Facade of Hastinapura in Raking Golden Light"
+TARGET_CELL = None
 CHECKLIST = [
-    dict(item="Row of niches housing carved deity figures", src="description", tags=["niches"], min=0.06),
-    dict(item="Pierced jali screens on the upper storey", src="description", tags=["jali"], min=0.04),
-    dict(item="Deep overhanging eaves (chajja) casting shadow", src="description", tags=["eaves"], min=0.03),
-    dict(item="Ornate tiered wall fills the frame, rising diagonally", src="camera", tags=["facade"], min=0.15),
-    dict(item="Dramatic low angle tilted upward, wide lens", src="camera", cam=dict(pitch_min=10, lens_max=35, z_max=2.0)),
-    dict(item="Golden-hour sun raking across carvings, cool slate eave shadows", src="lighting", visual=True),
-    dict(item="Burnished sandstone, slate-charcoal shadows, pale azure sky wedge", src="palette", visual=True),
+    dict(item="Ornate tiered sandstone palace wall rising out of frame", src="description / camera", tags=["facade"], min=0.06),  # wall core between deep eaves/niches/balconies; whole facade ~0.68 of frame
+    dict(item="Deep overhanging eaves (chhajjas) on brackets casting shadow bands", src="description", tags=["eaves"], min=0.04),
+    dict(item="Pierced jali screens", src="description", tags=["jali"], min=0.015),
+    dict(item="Carved deity pavilions / niches with figures", src="description / lighting", tags=["niches"], min=0.02),
+    dict(item="Multi-storey royal balconies", src="story", tags=["balconies"], min=0.01),
+    dict(item="Dramatic low-angle Dutch/diagonal tilt looking up the wall", src="camera", cam=dict(z_max=3.0, pitch_min=20)),
+    dict(item="Golden-hour sun raking horizontally across carvings; warm stone vs cool slate eave shadows; pale azure sky wedge", src="lighting / palette", visual=True),
 ]
-VISUAL = {
-    5: "pass: low warm sun rakes the pilasters and jali bars, deep slate shadow under both chajjas",
-    6: "partial: burnished sandstone + charcoal recesses + azure sky, but the sky wedge is larger than the reel cell (set-back tiers hide behind the parapet)",
-}
+VISUAL = {6: "partial: warm low raking light on tiered sandstone with eave shadow bands and an azure sky wedge; shadows read warm-grey not cool slate, stone is fairly flat beige"}
 
 
 def build(k):
-    rnd = random.Random(247)
-    k.render_setup(samples=20, style="photoreal", exposure=0.0)
-    k.world_sky(zenith=(0.18, 0.38, 0.8), horizon=(0.6, 0.72, 0.88), strength=1.0)
-    stone = k.mat_noise("sandstone", (0.16, 0.11, 0.07), (0.42, 0.3, 0.17), scale=9, rough=0.8, bump=1.0, detail=10)
-    dark = k.mat("recess", (0.02, 0.018, 0.016), rough=0.9)
-    L = 46.0
-    x0 = -6.0
-    xc = x0 + L / 2
-    fac, nic, jal, eav = [], [], [], []
-    # back wall
-    fac.append(k.box("wall", (L, 1.0, 12), (xc, 0.5, 6), stone))
-    # plinth bands with figure frieze
-    for i, (z, d, h) in enumerate([(0.15, 1.6, 0.3), (0.45, 1.4, 0.3), (0.8, 1.25, 0.25), (1.1, 1.15, 0.2)]):
-        fac.append(k.box(f"plinth{i}", (L, d, h), (xc, -d / 2, z), stone))
-    P = []
-    x = x0 + 0.3
-    while x < x0 + L:
-        P += a4.figurine(k, (x, -1.2, 0.3), 0.45, stone, rnd, name=f"frz{int(x * 10)}")
-        x += 0.42
-    fac.append(k.join(P, "frieze"))
-    # niche storey: pilasters + niche pavilions with deities
-    sp = 2.2
-    n = int(L / sp)
-    for i in range(n):
-        x = x0 + 0.6 + i * sp
-        fac.append(k.box(f"pil{i}", (0.45, 0.9, 3.1), (x, -0.45, 2.75), stone))
-        fac.append(k.box(f"pilcap{i}", (0.7, 1.0, 0.2), (x, -0.5, 4.3), stone))
-        nx = x + sp / 2
-        q = [k.box(f"nrec{i}", (1.2, 0.3, 1.9), (nx, -0.1, 2.35), dark),
-             k.box(f"nbase{i}", (1.4, 0.8, 0.25), (nx, -0.4, 1.32), stone),
-             k.box(f"ncan{i}", (1.5, 0.8, 0.3), (nx, -0.4, 3.45), stone),
-             k.cyl(f"nspire{i}", 0.5, 0.6, (nx, -0.4, 3.6), stone, seg=4, r2=0.05)]
-        for sx in (-1, 1):
-            q.append(k.cyl(f"ncol{i}{sx}", 0.08, 2.0, (nx + sx * 0.62, -0.6, 1.45), stone, seg=8))
-        q += a4.figurine(k, (nx, -0.35, 1.45), 1.7, stone, rnd, name=f"deity{i}")
-        nic.append(k.join(q, f"niche{i}"))
-    # deep eave (chajja) with beaded fringe
-    e = [k.box("chajja", (L, 2.0, 0.25), (xc, -0.9, 4.55), stone),
-         k.box("chajja_lip", (L, 0.25, 0.5), (xc, -1.9, 4.35), stone)]
-    x = x0
-    while x < x0 + L:
-        e.append(k.sphere(f"bead{int(x * 10)}", 0.09, (x, -1.95, 4.0), stone, seg=8))
-        x += 0.3
-    eav.append(k.join(e, "eave1"))
-    # upper storey: jali screens between piers
-    for i in range(n):
-        x = x0 + 0.6 + i * sp
-        fac.append(k.box(f"upier{i}", (0.4, 0.7, 3.4), (x, -0.35, 6.4), stone))
-        jx = x + sp / 2
-        bars = [k.box(f"jrec{i}", (1.7, 0.2, 3.0), (jx, -0.05, 6.4), dark)]
-        for r in range(9):
-            bars.append(k.box(f"jh{i}_{r}", (1.75, 0.18, 0.12), (jx, -0.25, 5.0 + r * 0.35), stone))
-        for c in range(7):
-            bars.append(k.box(f"jv{i}_{c}", (0.1, 0.18, 3.0), (jx - 0.8 + c * 0.267, -0.25, 6.4), stone))
-        jal.append(k.join(bars, f"jali{i}"))
-    e2 = [k.box("chajja2", (L, 1.8, 0.22), (xc, -0.8, 8.3), stone),
-          k.box("parapet", (L, 0.8, 1.0), (xc, -0.2, 8.9), stone)]
-    for i in range(n):
-        e2.append(k.cyl(f"kuta{i}", 0.45, 0.9, (x0 + 1.7 + i * sp, -0.4, 9.4), stone, seg=4, r2=0.05))
-    eav.append(k.join(e2, "eave2"))
-    # third tier: set-back storey with sculpted bands and a final cornice (vertical height)
-    for j, (z, h, yb) in enumerate([(10.4, 2.0, 1.2), (12.6, 1.8, 2.2), (14.6, 1.6, 3.2)]):
-        fac.append(k.box(f"tier{j}", (L, 1.0, h), (xc, yb, z), stone))
-        fac.append(k.box(f"tierc{j}", (L, 1.6, 0.25), (xc, yb - 0.5, z + h / 2 + 0.1), stone))
-        for i in range(int(L / 1.1)):
-            fac.append(k.box(f"tb{j}_{i}", (0.5, 0.3, h * 0.7), (x0 + 0.5 + i * 1.1, yb - 0.6, z), dark if i % 2 else stone))
-    for o in fac + nic + jal + eav:
-        k.tag(o, "facade")
-    for o in nic:
-        k.tag(o, "niches")
-    for o in jal:
-        k.tag(o, "jali")
-    for o in eav:
-        k.tag(o, "eaves")
-    k.ground(size=200, c1=(0.25, 0.2, 0.15), c2=(0.38, 0.3, 0.22))
-    k.sun(azimuth=-62, elevation=14, color=(1.0, 0.7, 0.4), strength=5.0, angle=1.0)
-    k.motes((4, -3, 3), (6, 2, 3), n=40, r=(0.006, 0.012), color=(1, 0.8, 0.5), strength=1.5)
-    k.camera((0.0, -7.0, 0.8), (11, 0, 7.5), lens=20, roll=-12)
-    k.post(vignette=0.3, contrast=12, saturation=1.05, bloom=0.2)
+    import _agent4 as a4
+    rnd = random.Random(3)
+    k.render_setup(samples=20, style="photoreal", exposure=0.2)
+    k.world_sky(zenith=(0.12, 0.35, 0.8), horizon=(0.55, 0.7, 0.9), strength=1.3)
+    k.sun(azimuth=-78, elevation=14, color=(1.0, 0.72, 0.42), strength=6.0, angle=1.5)
+    k.ground(c1=(0.4, 0.3, 0.18), c2=(0.55, 0.42, 0.26), scale=1.0)
+    sand = k.mat_noise("gold_sandstone", (0.5, 0.32, 0.14), (0.72, 0.5, 0.26), scale=1.5, rough=0.85, bump=0.6)
+    terra = k.mat_noise("terracotta", (0.38, 0.17, 0.08), (0.5, 0.26, 0.12), scale=2.0, rough=0.9, bump=0.4)
+    jali = a4.jali_mat("jali", (0.68, 0.47, 0.24), scale=5.0, hole=0.3)
+    dark = k.mat("niche_dark", (0.05, 0.035, 0.025), 0.9)
+    facade, eaves, jalis, niches, balc = [], [], [], [], []
+    facade.append(k.box("core_wall", (30, 1.0, 34), (0, 1.1, 17), terra))
+    W = 2.6
+    for t in range(7):
+        z0 = t * 4.4
+        facade.append(k.box(f"plinth_band{t}", (30, 0.9, 0.5), (0, 0.15, z0 + 0.25), sand))
+        facade.append(k.box(f"mould{t}", (30, 0.7, 0.25), (0, 0.05, z0 + 0.65), sand))
+        for i in range(-6, 7):
+            x = i * W
+            facade.append(k.box(f"pil{t}_{i}", (0.55, 0.6, 3.3), (x, 0.1, z0 + 2.3), sand))
+            mid = x + W / 2
+            if (i + t) % 3 == 0:
+                jalis.append(k.plane(f"jali{t}_{i}", W - 0.6, 2.8, (mid, 0.3, z0 + 2.3), jali, rot=(90, 0, 0)))
+                jalis.append(k.box(f"jali_back{t}_{i}", (W - 0.6, 0.05, 2.8), (mid, 0.6, z0 + 2.3), dark))
+            elif (i + t) % 3 == 1:
+                niches.append(k.box(f"niche_back{t}_{i}", (W - 0.7, 0.05, 2.6), (mid, 0.55, z0 + 2.2), dark))
+                fig = a4.figurine(k, (mid, 0.35, z0 + 1.0), 1.9, sand, rnd, name=f"deity{t}_{i}")
+                niches.append(k.join(fig, f"deity{t}_{i}"))
+                niches.append(k.box(f"canopy{t}_{i}", (W - 0.4, 0.8, 0.25), (mid, 0.0, z0 + 3.6), sand))
+                niches.append(k.spire((mid, 0.0, z0 + 3.7), h=0.7, r=0.35, m=sand, tiers=4, name=f"canopy_sp{t}_{i}"))
+            else:
+                # projecting balcony (jharokha): ledge, short pillars, little domed roof
+                balc.append(k.box(f"bal_floor{t}_{i}", (W - 0.5, 1.4, 0.25), (mid, -0.5, z0 + 1.2), sand))
+                for sx in (-1, 1):
+                    balc.append(k.cyl(f"bal_col{t}_{i}{sx}", 0.09, 1.6, (mid + sx * (W / 2 - 0.45), -1.0, z0 + 1.3), sand, seg=10))
+                balc.append(k.box(f"bal_roof{t}_{i}", (W - 0.3, 1.6, 0.18), (mid, -0.55, z0 + 2.7), sand))
+                balc.append(k.sphere(f"bal_dome{t}_{i}", 0.55, (mid, -0.55, z0 + 2.8), sand, seg=16, scale=(1, 1, 0.8)))
+                balc.append(k.cyl(f"bal_fin{t}_{i}", 0.05, 0.45, (mid, -0.55, z0 + 3.2), sand, seg=8))
+                balc.append(k.box(f"bal_back{t}_{i}", (W - 0.6, 0.05, 2.2), (mid, 0.55, z0 + 2.2), dark))
+        # chhajja: deep sloping eave on brackets
+        e = k.box(f"eave{t}", (30, 1.8, 0.22), (0, -0.7, z0 + 4.1), sand, rot=(-12, 0, 0))
+        eaves.append(e)
+        for i in range(-12, 13):
+            eaves.append(k.box(f"bracket{t}_{i}", (0.18, 0.9, 0.35), (i * 1.25, -0.35, z0 + 3.75), sand, rot=(35, 0, 0)))
+    facade.append(k.spire((0, 4, 30.8), h=10, r=6, m=sand, tiers=8, name="crown_spire"))
+    for lst, tg in ((facade, "facade"), (eaves, "eaves"), (jalis, "jali"), (niches, "niches"), (balc, "balconies")):
+        for o in lst:
+            k.tag(o, tg)
+    # cool skylight fill for the slate-blue eave shadows
+    k.light("AREA", (4, -14, 6), color=(0.55, 0.65, 1.0), energy=1800, size=12, target=(0, 0, 10))
+    k.camera((-7.5, -5.5, 1.6), (1.5, 0.0, 13.0), lens=22, roll=-16)
+    k.post(bloom=0.25, bloom_threshold=1.2, vignette=0.3, contrast=12, saturation=1.1)

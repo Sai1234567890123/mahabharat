@@ -1,78 +1,91 @@
-"""CON-0249 river gorge: sheer mossy limestone wall rising straight from dark emerald water, thin plunging waterfall."""
+"""CON-0249 Vanaparva river gorge: boat-level view up sheer limestone walls rising straight out of a dark emerald
+river, a slender waterfall plunging from the rim, moss and ferns on the strata, soft even overcast sky."""
 import math
 import os
 import random
 import sys
 
 sys.path.insert(0, os.path.dirname(__file__))
-import _agent4 as a4
 
-TITLE = "Vanaparva Gorge: Sheer Walls over Emerald Water"
-TARGET_CELL = (8, 4)
+TITLE = "River Gorge of the Vanaparva: Boat-Level View up the Cliffs"
+TARGET_CELL = None
 CHECKLIST = [
-    dict(item="Towering vertical rock wall rising straight out of the water", src="description", tags=["cliff"], min=0.35),
-    dict(item="Dark mirror-emerald river water with ripples", src="description", tags=["water"], min=0.2, where="bottom"),
-    dict(item="Slender plunging waterfall ribbon down the cliff", src="vfx", tags=["waterfall"], min=0.0005),
-    dict(item="Distant gorge walls fading into haze", src="description", tags=["far_cliffs"], min=0.02),
-    dict(item="Water-level camera tilted up, wide lens", src="camera", cam=dict(z_max=3.0, pitch_min=3, lens_max=35)),
-    dict(item="Soft even overcast light revealing moss and strata", src="lighting", visual=True),
-    dict(item="Emerald water, moss green, limestone tan-grey, overcast white sky", src="palette", visual=True),
+    dict(item="Towering vertical limestone rock walls rising straight out of the water", src="description / animation", tags=["cliffs"], min=0.3),
+    dict(item="Dark mirror-emerald river water at the bottom of the frame", src="description / palette", tags=["water"], min=0.04),
+    dict(item="Slender plunging waterfall from the cliff edge", src="camera_plan", tags=["waterfall"], min=0.004),
+    dict(item="Moss, ferns and jungle green clinging to the strata and the rim", src="lighting / assets (ancient_forest_biome)", tags=["moss"], min=0.01),
+    dict(item="Prow of the gliding boat (water-level POV)", src="camera_plan", tags=["boat"], min=0.01),
+    dict(item="Water-level camera tilted up toward the sky-scraping rim", src="camera_plan", cam=dict(z_max=2.0, pitch_min=12)),
+    dict(item="Soft even overcast skylight: dark emerald water, mossy green, tan-grey limestone, pale blue-white sky", src="lighting / palette", visual=True),
 ]
-VISUAL = {
-    5: "pass: soft overcast skylight, no hard shadows, moss patches and strata read up the wall",
-    6: "partial: moss green / limestone tan / pale sky / dark teal water all present; water is more teal than emerald, sky has no cloud texture; waterfall is a slender line (foreshortened along the wall)",
-}
-
-
-def rock_wall(k, name, w, h, m, seg=(90, 70), amp=6.0, seed=0):
-    """vertical grid in the XZ plane (face -Y), pushed along Y by layered noise with horizontal strata"""
-    import bmesh
-    from mathutils import noise, Vector
-    bm = bmesh.new()
-    nx, nz = seg
-    vs = []
-    for j in range(nz + 1):
-        row = []
-        for i in range(nx + 1):
-            x, z = (i / nx - 0.5) * w, j / nz * h
-            p = Vector((x / 110.0 + seed, z / 70.0, seed * 0.3))
-            d = noise.fractal(p, 1.0, 2.0, 5) * amp + math.sin(z * 0.25 + noise.noise(p) * 2) * amp * 0.1 + noise.noise(p * 8) * amp * 0.15
-            row.append(bm.verts.new((x, d, z)))
-        vs.append(row)
-    for j in range(nz):
-        for i in range(nx):
-            bm.faces.new((vs[j][i], vs[j][i + 1], vs[j + 1][i + 1], vs[j + 1][i]))
-    return k.mesh_obj(name, bm, m, smooth=True)
+VISUAL = {6: "partial: soft even overcast skylight, dark emerald water, tan-grey strata and pale sky slot; strata striping is too fine and regular, ferns read as dark tufts, the rim and sky are mostly cropped"}
 
 
 def build(k):
-    rnd = random.Random(249)
-    k.render_setup(samples=20, style="photoreal", exposure=0.3)
-    k.world_sky(zenith=(0.55, 0.6, 0.66), horizon=(0.82, 0.85, 0.86), strength=1.6)
-    lime = k.mat_noise("limestone", (0.012, 0.05, 0.012), (0.3, 0.25, 0.2), scale=0.02, rough=0.85, bump=1.5, detail=12)
-    rp = [n for n in lime.node_tree.nodes if n.type == "VALTORGB"][0].color_ramp
-    rp.elements[0].position, rp.elements[1].position = 0.42, 0.58   # crisp moss vs bare limestone patches
-    far = k.mat("far_rock", (0.12, 0.17, 0.15), rough=0.9)
-    # main cliff: right side, running away from camera along +Y
-    c = rock_wall(k, "cliff", 900, 320, lime, amp=10, seed=1)
-    c.rotation_euler = (0, 0, math.radians(-78))
-    c.location = (40, 300, -5)
-    k.tag(c, "cliff")
-    # opposite wall, far left, hazy
-    for j, (x, y, rz) in enumerate([(-260, 700, 70), (-120, 1300, 20)]):
-        f = rock_wall(k, f"far{j}", 900, 260 - j * 40, far, amp=20, seed=5 + j, seg=(60, 40))
-        f.rotation_euler = (0, 0, math.radians(rz))
-        f.location = (x, y, -5)
-        k.tag(f, "far_cliffs")
-    # river: dark emerald mirror with ripple bump
-    water = k.mat_noise("river", (0.004, 0.02, 0.012), (0.01, 0.035, 0.02), scale=0.6, rough=0.04, bump=0.08, detail=4)
-    k.tag(k.plane("water", 4000, 4000, (0, 1000, 0), water), "water")
-    # waterfall: thin white ribbon from the cliff lip, mist at the base
-    fall = k.ribbon("waterfall", [(12, 355, 230), (11.5, 355, 150), (11, 355, 70), (10.5, 355, 1)], [4.0, 5.0, 6.0, 7.0],
-                    k.mat("fall", (0.85, 0.88, 0.88), rough=0.3, emit=(0.8, 0.85, 0.85), emit_strength=0.6), up=(1, 0, 0))
-    k.tag(fall, "waterfall")
-    mist = k.sphere("fall_mist", 10, (9, 353, 2), a4.soft_glow("mist_m", (0.8, 0.85, 0.85), 0.6), seg=16, scale=(1.5, 1.0, 0.6))
-    k.tag(mist, "waterfall")
-    k.sun(azimuth=200, elevation=60, color=(0.9, 0.93, 1.0), strength=0.6, angle=20)
-    k.camera((-40, -160, 1.6), (25, 150, 70), lens=24)
-    k.post(mist=(150, 1200, (0.7, 0.75, 0.76), 0.6), contrast=8, saturation=1.05, vignette=0.15)
+    import _agent4 as a4
+    rnd = random.Random(49)
+    k.render_setup(samples=20, style="photoreal", exposure=0.9)
+    k.world_sky(zenith=(0.62, 0.7, 0.8), horizon=(0.85, 0.88, 0.9), strength=2.6)
+    k.sun(azimuth=20, elevation=78, color=(0.9, 0.93, 1.0), strength=2.2, angle=35)
+    lime = a4.palette_mat("strata", [(0.42, 0.39, 0.33), (0.5, 0.46, 0.38), (0.36, 0.35, 0.32), (0.2, 0.26, 0.12),
+                                     (0.46, 0.43, 0.36), (0.3, 0.33, 0.2)], scale=0.9, kind="stripes", direction="Z",
+                          rough=0.85, bump=0.5, grime=0.45)
+    moss_m = k.mat_noise("moss", (0.03, 0.08, 0.02), (0.1, 0.2, 0.05), scale=3.0, rough=0.9, bump=0.4)
+    # the two walls: segments along the river, each a finely subdivided, displaced slab
+    cl = []
+    for side in (-1, 1):
+        for i in range(9):
+            y = -6 + i * 11
+            w = 11.0 + rnd.uniform(-1.0, 2.0)
+            hgt = rnd.uniform(95, 135)
+            sx = 14
+            o = k.box(f"cliff{side}_{i}", (sx, 12.5, hgt), (side * (w + sx / 2), y, hgt / 2 - 3), lime)
+            k.displace(o, strength=2.2, size=3.0, seed=i * 7 + side)
+            o.modifiers["sub"].levels = o.modifiers["sub"].render_levels = 5
+            o.modifiers["sub"].subdivision_type = "SIMPLE"
+            cl.append(o)
+    # far end wall closing the bend
+    fe = k.box("cliff_end", (40, 12, 120), (3, 98, 57), lime)
+    k.displace(fe, strength=2.5, size=4.0, seed=99)
+    fe.modifiers["sub"].levels = fe.modifiers["sub"].render_levels = 5
+    fe.modifiers["sub"].subdivision_type = "SIMPLE"
+    cl.append(fe)
+    for o in cl:
+        k.tag(o, "cliffs")
+    # river: dark glossy emerald, gently rippled
+    water = k.mat_noise("river", (0.003, 0.02, 0.014), (0.01, 0.05, 0.035), scale=6.0, rough=0.04, bump=0.08)
+    k.tag(k.plane("water", 40, 220, (0, 60, 0), water), "water")
+    # waterfall: slender pale ribbon down the right wall at the bend, mist at its foot
+    fall_m = k.mat_noise("fall", (0.55, 0.6, 0.62), (0.9, 0.93, 0.95), scale=12, rough=0.3, bump=0.1)
+    x0 = 3.5
+    pts = [(x0, 91.0, 116 - t * 118 / 8) for t in range(9)]
+    wf = [k.ribbon("waterfall", pts, [1.4 + 0.35 * t for t in range(9)], fall_m, up=(0, 1, 0))]
+    wf.append(k.motes((x0, 89, 2.0), (3.5, 3.0, 2.0), n=300, r=(0.03, 0.09), color=(0.85, 0.9, 0.95), strength=1.2, seed=2,
+                      name="fall_mist"))
+    for o in wf:
+        k.tag(o, "waterfall")
+    # moss: ferns and hanging tufts on the lower walls, shrub crowns along the rim
+    mo = []
+    for i in range(70):
+        side = rnd.choice((-1, 1))
+        y = rnd.uniform(4, 90)
+        z = rnd.uniform(0.5, 30) if i < 50 else rnd.uniform(30, 90)
+        rot = (90 + rnd.uniform(-20, 20), 0, 90 if side < 0 else -90)
+        mo.append(k.fern_card((side * 10.3, y, z), size=rnd.uniform(1.5, 4.0), m=moss_m, rot=rot, seed=i, name=f"fern{i}"))
+    for i in range(36):
+        side = rnd.choice((-1, 1))
+        y = rnd.uniform(0, 95)
+        mo.append(k.sphere(f"rimbush{i}", rnd.uniform(2.0, 4.0), (side * rnd.uniform(11, 16), y, rnd.uniform(100, 128)), moss_m,
+                           seg=12, scale=(1.0, 1.3, 0.6)))
+    for o in mo:
+        k.tag(o, "moss")
+    # boat prow in the lower foreground (teak planks, rope)
+    teak = k.mat_noise("teak", (0.12, 0.06, 0.03), (0.25, 0.14, 0.07), scale=8, rough=0.6, bump=0.2)
+    bo = [k.box("prow_deck", (1.3, 3.6, 0.12), (0, 1.4, 0.5), teak),
+          k.box("prow_l", (0.1, 3.8, 0.55), (-0.45, 1.5, 0.35), teak, rot=(0, 0, -9)),
+          k.box("prow_r", (0.1, 3.8, 0.55), (0.45, 1.5, 0.35), teak, rot=(0, 0, 9)),
+          k.cyl("prow_post", 0.08, 1.0, (0, 3.4, 0.35), teak, r2=0.04, rot=(-25, 0, 0))]
+    for o in bo:
+        k.tag(o, "boat")
+    k.camera((0.0, -2.5, 1.4), (0.8, 40, 13), lens=16, dof_target=(0, 40, 20), fstop=11)
+    k.post(mist=(25, 160, (0.72, 0.78, 0.82), 0.35), bloom=0.2, bloom_threshold=1.3, vignette=0.2, contrast=6, saturation=1.0)

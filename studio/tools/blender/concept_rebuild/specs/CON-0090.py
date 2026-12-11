@@ -1,90 +1,95 @@
-"""CON-0090 Anamorphic Flare Hand-Charge Beat (Dwaraka, Krishna). Bow-hand flare at the instant before release, REF-0030."""
+"""CON-0090 Anamorphic Flare Hand-Charge Beat (Kurukshetra, Karna_Vs_Arjuna). REF-0030 look: tight close-up on
+Arjuna's bow hand at full draw, a thin horizontal + vertical anamorphic streak flare igniting from the Gandiva grip the
+frame before release; golden aura licks round the fist, crimson-black arena melts into bokeh behind."""
+import math
 import pathlib
 import sys
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 
 TITLE = "Anamorphic Flare Hand-Charge Beat"
-TARGET_CELL = (2, 8)
+TARGET_CELL = None
 CHECKLIST = [
-    dict(item="Krishna at full draw, the frame before release", src="description", tags=["krishna"], min=0.05),
-    dict(item="Bow and gripping bow-hand in a tight CU", src="description / camera", tags=["bow"], min=0.003),
-    dict(item="Thin horizontal + vertical anamorphic streak flare from the bow grip", src="description / lighting",
-         tags=["flare"], min=0.004),
-    dict(item="Cyan / magenta energy rings charging around him", src="style vfx", tags=["rings"], min=0.003),
-    dict(item="Rising golden aura embers", src="animation / vfx", tags=["embers"], min=0.0005),
-    dict(item="Tight hand/weapon CU, medium-low", src="camera", cam=dict(lens_min=45, pitch_min=-15)),
-    dict(item="Dark crimson arena lit by cyan/magenta/white flare and golden aura", src="lighting / palette", visual=True),
-    dict(item="Dark-shaded stylised 3D with additive 2D flares (glare compositor)", src="style / assets", visual=True),
+    dict(item="Bow hand gripping the bow at full draw, close up", src="description / camera", tags=["arjuna", "bow"], min=0.02),
+    dict(item="Thin horizontal + vertical anamorphic streak flare from the grip", src="description / lighting", tags=["flare"], min=0.004),
+    dict(item="Nocked arrow shaft along the bow", src="description", tags=["arrow"], min=0.002),
+    dict(item="Golden aura flames and rising embers round the hand", src="vfx_elements", tags=["aura"], min=0.005),
+    dict(item="Dark crimson arena out of focus behind", src="palette / atmosphere", tags=["arena"], min=0.1),
+    dict(item="Tight hand/weapon CU with shallow focus", src="camera", cam=dict(lens_min=70, dof=True)),
+    dict(item="Dark crimson-black lit by gold + cyan flare (directional glare)", src="lighting / palette", visual=True),
+    dict(item="Charged, the-frame-before-release tension", src="animation", visual=True),
 ]
-VISUAL = {6: "partial: flare + cyan/magenta rings over a dark crimson arena; Krishna's blue skin reads purple and the frame "
-               "is busier/more magenta than the dark red-brown target cell (vs_target_cell ~30)",
-          7: "pass: dark cel-shaded hero with posterized ink look, additive starburst/anamorphic streaks and bloom"}
+VISUAL = {6: "partial: gold + cyan anamorphic streak and embers on dark crimson-teal read", 7: "fail: the bow itself never renders in frame (bow covers 0 %), so the hand reads as an arm in a flare, not a grip at full draw"}
 
 
 def build(k):
-    import math
+    import bpy
+    import random
+    import moves
+    from bows import Bow
     from mathutils import Vector
     import _agent2 as A
-    k.render_setup(samples=20, style="anime", exposure=0.0)
-    k.world_sky(zenith=(0.05, 0.008, 0.012), horizon=(0.16, 0.025, 0.03), ground=(0.04, 0.006, 0.008), strength=1.0)
-
-    # dark crimson enclosed arena: tiered ring wall + floor
-    wall = k.mat_noise("arena_wall", (0.10, 0.015, 0.02), (0.22, 0.04, 0.035), scale=3.0, rough=0.7) \
-        if hasattr(k, "mat_noise") else k.mat("arena_wall", (0.15, 0.03, 0.03), rough=0.7)
-    seats = []
-    for i in range(5):
-        R, H = 7 + i * 1.6, 0.8 + i * 1.1
-        for j in range(48):
-            a = 2 * math.pi * j / 48
-            seats.append(k.box(f"tier{i}_{j}", (1.0, 1.7, H), (R * math.cos(a), R * math.sin(a), H / 2), wall,
-                               rot=(0, 0, math.degrees(a))))
-    k.join(seats, "arena")
-    k.ground(c1=(0.07, 0.01, 0.012), c2=(0.12, 0.02, 0.02), scale=0.4, bump=0.03)
-
-    h = k.hero("krishna", (0, 0, 0), face=0, pose_name="bow_full_draw", scale=1.0)
-    lp, ld = A.hand_pos(h, "L")
-    rp, _ = A.hand_pos(h, "R")
-    grip = lp + Vector((0.0, 0.0, 0.0))
-    bow_m = k.mat("bow_m", (0.25, 0.12, 0.05), rough=0.4, metal=0.3)
-    b = k.bow(tuple(grip), h=1.5, m=bow_m, rot=(0, 0, 180), string_m=k.emission("str_m", (1, 0.9, 0.7), 3.0),
-              draw=(grip - rp).length - 0.09)
-    k.tag(b, "bow")
-
-    # anamorphic flare at the grip: long thin horizontal streak + shorter vertical + hot core + starburst
-    cam_loc = grip + Vector((1.2, 2.1, -0.35))
-    fl = []
-    fl.append(k.ribbon("streak_h", [grip + Vector((-3.0, 0, 0)), grip, grip + Vector((3.0, 0, 0))], [0.0, 0.012, 0.0],
-                       k.glow_falloff("streak_h_m", (1.0, 0.92, 1.0), 8, 0.6), up=(0, 1, 0)))
-    fl.append(k.ribbon("streak_v", [grip + Vector((0, 0, -1.4)), grip, grip + Vector((0, 0, 1.4))], [0.0, 0.01, 0.0],
-                       k.glow_falloff("streak_v_m", (1.0, 0.95, 0.95), 6, 0.6), up=(0, 1, 0)))
-    core = k.halo(tuple(grip), 0.14, color=(1.0, 0.85, 0.95), strength=16, face_to=tuple(cam_loc), rings=1, rays=10)
-    for o in fl + [core]:
+    k.render_setup(samples=20, style="3d", exposure=0.0)
+    k.world_sky(zenith=(0.03, 0.0, 0.006), horizon=(0.1, 0.008, 0.015), ground=(0.02, 0.0, 0.0), strength=1.0)
+    # arena behind: crimson pillars + tiers, lit warm from torches (bokeh)
+    crim = k.mat("arena_wall", (0.2, 0.015, 0.025), rough=0.8)
+    P = []
+    for i in range(18):
+        a = math.radians(-80 + i * 160 / 17)
+        P.append(k.cyl(f"col{i}", 0.8, 14, (math.sin(a) * 22, math.cos(a) * 22, 7), crim, seg=10))
+    P.append(k.cyl("tiers", 26, 4, (0, 0, -0.5), crim, seg=64))
+    arena = k.join(P, "arena")
+    k.tag(arena, "arena")
+    k.ground(size=200, c1=(0.08, 0.01, 0.01), c2=(0.12, 0.02, 0.015), scale=0.3, bump=0.0)
+    tm = k.emission("torch", (1.0, 0.45, 0.12), 30)
+    rnd = random.Random(3)
+    for i in range(14):
+        a = math.radians(rnd.uniform(-70, 70))
+        k.tag(k.sphere(f"torch{i}", 0.25, (math.sin(a) * 20, math.cos(a) * 20 + rnd.uniform(-1, 1), rnd.uniform(2, 9)), tm, seg=8), "arena")
+    # Arjuna at full draw, arrow pointing to his left (+X)
+    f = bpy.context.scene.frame_current
+    h = k.hero("arjuna", (0, 0, 0), face=0, pose_name="bow_full_draw")
+    bow = Bow.gandiva(); bow.attach(h); bow.draw_to(moves.bow_string_point(h), f)
+    k.tag(bow.obj, "bow")
+    bpy.context.view_layer.update()
+    grip = bow.grip_world()
+    sp = moves.bow_string_point(h)
+    d = (grip - sp).normalized()
+    shaft = k.mat("shaft", (0.45, 0.3, 0.15), rough=0.5)
+    head = k.mat("arrowhead", (1.0, 0.8, 0.4), rough=0.2, metal=1.0, emit=(1.0, 0.7, 0.2), emit_strength=4)
+    k.tag(k.arrow(tuple(sp), tuple(grip + d * 0.35), r=0.006, m=shaft, head_m=head), "arrow")
+    # anamorphic flare at the grip: long thin horizontal streak, shorter vertical, starburst core
+    cam = grip + Vector((-0.5, -2.0, 0.12))
+    fc = grip + d * 0.02 + Vector((0, -0.06, 0.02))
+    to_cam = (cam - fc).normalized()
+    right = to_cam.cross(Vector((0, 0, 1))).normalized()
+    up = right.cross(to_cam).normalized()
+    hot = k.glow_falloff("flare_core", (1.0, 0.95, 0.85), 14, 0.7)
+    cyan = k.glow_falloff("flare_cyan", (0.3, 0.85, 1.0), 8, 1.2)
+    gold = k.glow_falloff("flare_gold", (1.0, 0.7, 0.2), 8, 1.2)
+    F = [k.ribbon("streak_h", [fc - right * 3.0, fc, fc + right * 3.0], [0.0, 0.007, 0.0], cyan, up=tuple(to_cam)),
+         k.ribbon("streak_h2", [fc - right * 1.0, fc, fc + right * 1.0], [0.0, 0.004, 0.0], hot, up=tuple(to_cam)),
+         k.ribbon("streak_v", [fc - up * 0.35, fc, fc + up * 0.35], [0.0, 0.004, 0.0], gold, up=tuple(to_cam)),
+         k.sphere("flare_dot", 0.012, tuple(fc), k.emission("flare_dot_m", (1, 1, 0.95), 60), seg=12)]
+    for i in range(8):
+        a = math.pi * i / 4 + 0.2
+        dd = right * math.cos(a) + up * math.sin(a)
+        F.append(k.ribbon(f"star{i}", [fc, fc + dd * (0.05 if i % 2 else 0.09)], [0.003, 0.0], gold, up=tuple(to_cam)))
+    for o in F:
         o.visible_shadow = False
         k.tag(o, "flare")
-    # orient streaks to face the camera
-    for o in fl:
-        o.location = grip
-        for v in o.data.vertices:
-            v.co -= grip
-        q = (cam_loc - grip).to_track_quat("-Y", "Z")
-        o.rotation_euler = q.to_euler()
-    k.light("POINT", tuple(grip + Vector((0.1, 0.2, 0.05))), (1, 0.8, 0.95), 15, 0.05)
-
-    # cyan / magenta charge rings around the hero
-    rings = [k.torus("ring_c", 1.05, 0.012, (0, 0, 1.0), k.emission("ring_c_m", (0.2, 0.9, 1.0), 12), rot=(14, 0, 0), seg=128, minor=6),
-             k.torus("ring_m", 1.25, 0.015, (0, 0, 1.45), k.emission("ring_m_m", (1.0, 0.25, 0.75), 12), rot=(-10, 6, 0), seg=128, minor=6)]
-    for o in rings:
-        o.visible_shadow = False
-        k.tag(o, "rings")
-    k.light("POINT", (-1.5, 1.0, 2.0), (1.0, 0.15, 0.3), 60, 0.5)
-    k.light("POINT", (1.5, -1.0, 0.5), (0.2, 0.9, 1.0), 30, 0.5)
-
-    em = k.motes((0.2, 0.0, 1.4), (0.9, 0.6, 0.9), n=45, r=(0.004, 0.01), color=(1, 0.75, 0.25), strength=14, seed=5,
-                 name="embers")
-    k.tag(em, "embers")
-    k.light("POINT", (-0.4, -0.6, 1.0), (1.0, 0.6, 0.15), 60, 0.3)
-
-    k.light("AREA", tuple(grip + Vector((1.5, 0.5, 1.2))), (1, 0.35, 0.3), 25, 1.0, target=tuple(grip))
-    k.camera(tuple(cam_loc), tuple(grip + Vector((-0.55, 0.0, -0.12))), lens=50, dof_target=tuple(grip), fstop=2.8)
-    k.post(bloom=0.5, posterize=10, ink=0.7, saturation=1.2, contrast=10, vignette=0.45, tint=(0.85, 0.2, 0.15, 0.25))
+    # golden aura licks + rising embers round the fist
+    for i in range(5):
+        a = 2 * math.pi * i / 5
+        base = grip + Vector((math.cos(a) * 0.07, math.sin(a) * 0.07, -0.04))
+        pts = [base + Vector((0.02 * math.sin(t * 1.7 + i), 0.0, 0.07 * t)) for t in range(6)]
+        for o in A.flame_ribbon(pts, 0.05, name=f"aura{i}", up=tuple(to_cam)):
+            k.tag(o, "aura")
+    k.tag(A.embers(tuple(grip + Vector((0, 0, 0.2))), (0.35, 0.25, 0.3), n=50, color=(1.0, 0.6, 0.15), strength=25, seed=2, streak=0.05,
+                   dirn=(0.1, 0, 1), name="aura_embers"), "aura")
+    # light: warm gold key from the flare, cyan kicker, crimson rim
+    k.light("POINT", tuple(fc + Vector((0, -0.15, 0.05))), color=(1.0, 0.7, 0.3), energy=25, size=0.05)
+    k.light("AREA", tuple(grip + Vector((-1.2, -1.0, 0.8))), color=(0.3, 0.8, 1.0), energy=60, size=1.0, target=tuple(grip))
+    k.light("AREA", tuple(grip + Vector((0.5, 2.0, 1.0))), color=(1.0, 0.1, 0.08), energy=150, size=1.5, target=tuple(grip))
+    k.camera(tuple(cam), tuple(grip + Vector((-0.12, 0, 0.0))), lens=85, dof_target=tuple(grip), fstop=2.8)
+    k.post(bloom=0.7, bloom_threshold=1.0, contrast=10, saturation=1.2, vignette=0.4)

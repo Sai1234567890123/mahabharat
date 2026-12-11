@@ -1,100 +1,89 @@
-"""CON-0169 Look: high-angle wide over a jade lily-pad lagoon; a wooden rowboat glides past a sunken mossy guardian
-statue and a ruined stone arch, tree trunks in morning mist behind, dappled gold sun from upper right."""
+"""CON-0169 Dwaitavana lotus lagoon (LOOK): high-angle wide establishing shot of a wooden rowboat with Krishna gliding
+past a sunken moss-covered guardian statue and a ruined stone arch over a lily-pad lagoon; dappled golden morning
+light from upper right through the canopy, emerald/jade water, morning mist among tree trunks (3D lookdev)."""
 import math
 import pathlib
 import random
 import sys
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
-TITLE = "Rowboat Past the Sunken Guardian, Lily Lagoon"
-TARGET_CELL = (3, 1)
+TITLE = "Dwaitavana Lotus Lagoon: Rowboat Past the Sunken Guardian"
+TARGET_CELL = None
 CHECKLIST = [
     dict(item="Wooden rowboat gliding on the lagoon", src="description", tags=["boat"], min=0.01),
+    dict(item="Krishna (hero focus) seated in the boat", src="hero_focus", tags=["krishna"], min=0.001),
     dict(item="Sunken moss-covered stone guardian statue", src="description", tags=["statue"], min=0.02),
-    dict(item="Ruined stone arch over the lagoon", src="description", tags=["arch"], min=0.01),
-    dict(item="Jade lagoon water with floating lily pads", src="description / palette", tags=["water", "lily"], min=0.05),
-    dict(item="Foreground foliage framing and background tree trunks", src="style / vfx", tags=["foliage", "trunks"], min=0.03),
-    dict(item="Elevated ~45-degree crane angle looking down across the water", src="camera", cam=dict(pitch_max=-25)),
-    dict(item="Dappled golden morning sun from upper right with volumetric mist and god rays", src="lighting", visual=True),
-    dict(item="Jade/emerald water, chartreuse foliage, weathered stone, umber boat wood, pink-white lotus accents", src="palette", visual=True),
+    dict(item="Ruined stone arch over the water", src="description", tags=["arch"], min=0.02),
+    dict(item="Jade/emerald lagoon water filling the frame", src="lighting_plan / palette", tags=["water"], min=0.2),
+    dict(item="Floating lily pads with pink-white lotus accents", src="vfx_requirements / palette", tags=["lilies"], min=0.01),
+    dict(item="Background tree trunks and overhanging canopy / foreground foliage", src="vfx / shot_scale", tags=["trees"], min=0.05),
+    dict(item="Elevated ~45-degree crane perspective looking down across the water", src="camera_plan", cam=dict(z_min=8, pitch_max=-25)),
+    dict(item="Dappled golden morning light from upper right with god rays and drifting mist", src="lighting / vfx", visual=True),
+    dict(item="Emerald moss, chartreuse algae, weathered stone, warm oak boat, misty gold palette", src="palette", visual=True),
 ]
-VISUAL = {6: "partial: warm sun from upper right with visible mist and motes, but no canopy dappling and the far lagoon goes to a flat grey-green haze; reel cell is darker and moodier",
-          7: "partial: jade water, chartreuse lily pads, mossy statue, umber boat and pink lotus dots all present; foliage reads as blobby mounds, boat as a simple hull"}
+VISUAL = {8: "partial: warm light from upper right and green haze among hanging roots, but the fake god-ray shafts read as pale smoky sticks rather than dappled beams; no true leaf dapple",
+          9: "pass: deep jade water, chartreuse/emerald pads, mossy grey-green stone arch and guardian, warm orange oak boat, a few pink-white lotus"}
+CAM = (-3.0, -1.5, 13.5)
 
 
 def build(k):
-    import bpy
-    from mathutils import Vector
-    rnd = random.Random(9)
-    k.render_setup(samples=20, style="photoreal", exposure=0.0)
-    k.world_sky(zenith=(0.45, 0.55, 0.45), horizon=(0.75, 0.8, 0.6), ground=(0.2, 0.3, 0.15), strength=0.6)
-    k.sun(215, 35, color=(1.0, 0.85, 0.55), strength=3.5)
-    # lagoon: dark jade bed + glossy translucent-looking water sheet
-    bed = k.mat_noise("bed", (0.01, 0.08, 0.05), (0.05, 0.25, 0.15), scale=1.5, rough=0.8)
-    k.plane("bed", 120, 120, (0, 20, -0.6), bed)
-    wm = k.mat_noise("water", (0.005, 0.06, 0.04), (0.04, 0.26, 0.17), scale=0.5, rough=0.05, bump=0.1)
-    k.tag(k.plane("water", 120, 120, (0, 20, 0), wm), "water")
-    # lily pads + algae flecks + lotus
-    lm = k.mat_noise("lily", (0.15, 0.3, 0.03), (0.5, 0.6, 0.1), scale=6, rough=0.5)
+    import _agent3
+    rnd = random.Random(7)
+    k.render_setup(samples=20, style="3d", exposure=0.2)
+    k.world_sky(zenith=(0.35, 0.5, 0.35), horizon=(0.85, 0.85, 0.55), ground=(0.2, 0.3, 0.15), strength=1.0)
+    k.sun(azimuth=-130, elevation=48, color=(1.0, 0.85, 0.55), strength=4.5, angle=3)   # from upper right, behind-right
+    water = k.mat_noise("lagoon", (0.005, 0.06, 0.05), (0.02, 0.15, 0.1), scale=0.35, rough=0.03, bump=0.08, detail=4)
+    k.tag(k.plane("lagoon", 160, 160, (0, 20, 0), water), "water")
+    # lily pads + lotus flowers
+    pad = k.mat_noise("lilypad", (0.12, 0.3, 0.05), (0.3, 0.5, 0.1), scale=6, rough=0.5, bump=0.1)
+    lotus = k.mat("lotus", (1.0, 0.7, 0.78), 0.5)
     L = []
-    for i in range(1100):
-        x, y = rnd.uniform(-16, 16), rnd.uniform(-8, 30)
-        L.append(k.disc(f"lp{i}", rnd.uniform(0.12, 0.35), (x, y, 0.02), lm, seg=10))
-    k.tag(k.join(L, "lily"), "lily")
-    pk = k.mat("lotus", (1.0, 0.75, 0.8), 0.5)
-    for i in range(14):
-        k.tag(k.sphere(f"lotus{i}", 0.13, (rnd.uniform(-10, 10), rnd.uniform(-2, 20), 0.08), pk, seg=8, scale=(1, 1, 0.6)), "lily")
-    # rowboat: tapered hull (scaled sphere sunk to the waterline), dark inner, thwarts and a fishing net heap
-    wood = k.mat_noise("boatwood", (0.2, 0.1, 0.05), (0.5, 0.33, 0.18), scale=8, rough=0.6, bump=0.6)
-    inner = k.mat_noise("inner", (0.12, 0.06, 0.03), (0.35, 0.2, 0.1), scale=8, rough=0.7)
-    B = [k.sphere("hull", 1.0, (0, 0, 0.0), wood, seg=24, scale=(1.0, 3.0, 0.5)),
-         k.sphere("hull_in", 0.95, (0, 0, 0.12), inner, seg=24, scale=(0.78, 2.8, 0.45))]
-    for j in range(3):
-        B.append(k.box(f"thwart{j}", (1.6, 0.22, 0.08), (0, -1.4 + j * 1.4, 0.4), wood))
-    B.append(k.sphere("cargo", 0.5, (0.1, 0.5, 0.35), k.mat("cargo", (0.6, 0.5, 0.35), 0.9), seg=10, scale=(1, 1.4, 0.6)))
-    boat = k.join(B, "boat")
-    boat.location = (-0.5, 3.0, 0.05)
-    boat.scale = (1.4, 1.4, 1.4)
-    boat.rotation_euler = (0, 0, math.radians(-55))
-    k.tag(boat, "boat")
-    k.light("POINT", (-1.2, 2.2, 1.2), color=(1.0, 0.6, 0.3), energy=15, size=0.3)
-    # sunken guardian statue (mossy), leaning, half under water, and the ruined arch behind
-    moss = k.mat_noise("moss_stone", (0.18, 0.22, 0.12), (0.45, 0.55, 0.25), scale=3, rough=0.9, bump=1.0)
-    st = k.guardian_statue((1.0, 13.0, -5.0), h=16, m=moss, face=200, name="statue")
-    st.rotation_euler = (math.radians(-15), math.radians(18), math.radians(200))
-    k.tag(st, "statue")
-    stone = k.mat_noise("arch_stone", (0.3, 0.3, 0.27), (0.55, 0.55, 0.48), scale=4, rough=0.9, bump=1.0)
-    A = [k.cyl("acol0", 0.8, 10, (4.0, 17, -1.0), stone, seg=12), k.cyl("acol1", 0.8, 10, (10.0, 17, -1.0), stone, seg=12),
-         k.arch((4.0, 17, 9), (10.0, 17, 9), 2.8, 1.2, stone, name="arch_top", pointed=1.0)]
+    algae = k.mat_noise("algae", (0.35, 0.5, 0.06), (0.6, 0.72, 0.12), scale=6, rough=0.6, bump=0.1)
+    clumps = ((-11, 9), (12, 17), (-4, 29), (-14, 20))
+    for i in range(220):
+        cx, cy = clumps[i % 4] if i % 2 else (rnd.uniform(-18, 18), rnd.uniform(-2, 40))
+        x, y = (cx + rnd.gauss(0, 2.2), cy + rnd.gauss(0, 1.6)) if i % 2 else (cx, cy)
+        if abs(x - 0.5) < 2.6 and abs(y - 12) < 3.5:
+            continue
+        L.append(k.disc(f"pad{i}", rnd.uniform(0.3, 0.7), (x, y, 0.03 + 0.0007 * i), algae if i % 2 else pad, seg=16))
+        if i % 9 == 0:
+            L.append(k.sphere(f"lotus{i}", 0.22, (x + 0.1, y, 0.18), lotus, seg=10, scale=(1, 1, 0.8)))
+    for o in L:
+        k.tag(o, "lilies")
+    # boat with Krishna
+    wood = k.mat_noise("boat_oak", (0.2, 0.08, 0.03), (0.42, 0.2, 0.08), scale=6, rough=0.6, bump=0.25)
+    k.tag(_agent3.boat(k, (0.5, 12, -0.05), length=5.0, beam=1.5, face=25, wood=wood), "boat")
+    k.hero("krishna", (0.5, 12, 0.1), face=-150, pose_name="kneel")
+    _agent3.no_hero_subsurf()
+    # sunken mossy guardian statue, tilted, half under water
+    moss = k.mat_noise("mossy_stone", (0.12, 0.2, 0.06), (0.42, 0.42, 0.3), scale=2.5, rough=0.9, bump=0.7)
+    g = k.guardian_statue((8.5, 20, -5.5), h=14, m=moss, face=-20)
+    g.rotation_euler = (math.radians(-8), math.radians(10), math.radians(-20))
+    k.tag(g, "statue")
+    # ruined stone arch on two broken pillars, standing in the water behind the boat
+    stone = k.mat_noise("weathered_stone", (0.3, 0.3, 0.22), (0.5, 0.48, 0.36), scale=2, rough=0.9, bump=0.6)
+    A = [k.pillar((-6.5, 23, -0.5), h=5.5, r=0.7, m=moss, name="arch_pl"),
+         k.pillar((1.5, 23, -0.5), h=5.5, r=0.7, m=moss, name="arch_pr"),
+         k.arch((-6.5, 23, 4.9), (1.5, 23, 4.9), 3.2, 0.9, m=stone, name="arch_span"),
+         k.box("arch_rubble", (2.2, 1.6, 1.0), (3.6, 21.5, 0.1), stone)]
     for o in A:
         k.tag(o, "arch")
-    # misty background trunks
-    bark = k.mat_noise("bark", (0.12, 0.11, 0.08), (0.35, 0.32, 0.25), scale=3, rough=0.9, bump=1.0)
-    for i in range(9):
-        k.tag(k.cyl(f"trunk{i}", rnd.uniform(1.0, 2.0), 40, (rnd.uniform(-16, 16), rnd.uniform(19, 27), -2), bark, seg=12), "trunks")
-    # foliage framing: chartreuse bush mounds on banks + grass + ferns at the near edge and the right bank
-    fol = k.mat_noise("foliage", (0.03, 0.07, 0.01), (0.4, 0.5, 0.06), scale=5, rough=0.7, bump=0.8)
-    F = []
-    for i in range(60):
-        side = rnd.choice([-1, 1])
-        x = side * rnd.uniform(9, 18)
-        y = rnd.uniform(-8, 28)
-        F.append(k.sphere(f"bush{i}", rnd.uniform(0.8, 1.6), (x, y, rnd.uniform(-0.6, 0.4)), fol, seg=12, scale=(1, 1, 0.7)))
-    for i in range(30):
-        F.append(k.sphere(f"nb{i}", rnd.uniform(1.0, 2.2), (rnd.uniform(-14, 6), rnd.uniform(-9, -5), rnd.uniform(-0.5, 0.8)), fol, seg=12))
-    dark = k.mat_noise("darkfol", (0.01, 0.03, 0.01), (0.12, 0.2, 0.04), scale=5, rough=0.8, bump=0.8)
-    for i in range(14):
-        F.append(k.sphere(f"fg{i}", rnd.uniform(1.0, 1.8), (rnd.choice([-1, 1]) * rnd.uniform(6, 13), rnd.uniform(-4, 1), rnd.uniform(0, 1.0)), dark, seg=12))
-    for o in F:
-        k.displace(o, 0.4, 0.6, 1)
-    k.tag(k.join(F, "bushes"), "foliage")
-    gm = k.mat("grass", (0.35, 0.5, 0.06), 0.7)
-    k.tag(k.grass((13, 8), (4, 16), n=4000, h=(0.5, 1.5), m=gm, seed=2), "foliage")
-    k.tag(k.grass((-12, 8), (3, 16), n=3000, h=(0.5, 1.5), m=gm, seed=3), "foliage")
-    fm = k.mat("fern", (0.08, 0.2, 0.04), 0.7)
-    for i in range(6):
-        k.tag(k.fern_card((rnd.uniform(-10, 8), rnd.uniform(-7, -5), 0), 2.5, fm, rot=(60, 0, rnd.uniform(-30, 30)), seed=i), "foliage")
-    # mist + god rays from upper right
-    k.volume_box((60, 40, 14), (0, 30, 6), density=0.006, color=(0.85, 0.9, 0.75))
-    k.motes((0, 8, 2), (10, 10, 3), n=200, r=(0.02, 0.05), color=(1.0, 0.9, 0.6), strength=4, seed=4)
-    k.camera((-3.0, -15.0, 15.0), (1.5, 12.0, 1.0), lens=26)
-    k.post(mist=(25, 60, (0.7, 0.78, 0.6), 0.35), bloom=0.6, vignette=0.35, contrast=8, saturation=1.1)
+    # mossy tree trunks behind, overhanging canopy, foreground foliage
+    bark = k.mat_noise("moss_bark", (0.1, 0.09, 0.05), (0.25, 0.28, 0.12), scale=3, rough=0.9, bump=0.5)
+    leaf = k.mat_noise("canopy", (0.08, 0.2, 0.04), (0.35, 0.5, 0.1), scale=2, rough=0.8, bump=0.4)
+    T = []
+    for i, (x, y, h) in enumerate(((-16, 38, 22), (-10, 33, 18), (12, 31, 18), (-6, 46, 26), (6, 44, 24), (16, 36, 22), (24, 22, 20), (-22, 22, 20),
+                                    (14, 52, 26), (-14, 54, 26))):
+        T.extend(k.tree((x, y, 0), h=h, trunk_r=1.2, canopy_r=8, bark=bark, leaf=leaf, seed=i, roots=12, name=f"tree{i}"))
+    fern = k.mat("fern", (0.08, 0.22, 0.04), 0.7)
+    for i, (x, y, r) in enumerate(((-9, -1, 20), (-6.5, -2, -10), (8, 0, -20), (11, 2, 15))):
+        T.append(k.fern_card((x, y, -0.2), size=3.2, m=fern, rot=(70, 0, r), seed=i, name=f"fern{i}"))
+    for o in T:
+        k.tag(o, "trees")
+    # dappled god rays from upper right, mist and drifting petals
+    k.light_rays((26, 40, 34), (0, 14, 0), n=9, length=50, spread=12, width=(0.4, 1.4), color=(1.0, 0.85, 0.5),
+                 strength=0.25, seed=3)
+    k.motes((0, 16, 0.08), (14, 14, 0.04), n=35, r=(0.03, 0.05), color=(1.0, 0.75, 0.8), strength=1.5, seed=2, name="petals")
+    k.light("AREA", (6, 8, 12), color=(1.0, 0.85, 0.6), energy=900, size=6, target=(0.5, 12, 0.5))   # dapple on boat
+    k.camera(CAM, (1.5, 22.0, 1.0), lens=26)
+    k.post(mist=(22, 50, (0.7, 0.72, 0.5), 0.4), bloom=0.5, bloom_threshold=0.9, vignette=0.25, saturation=1.1,
+           contrast=6)

@@ -1,75 +1,63 @@
-"""CON-0096 EP01 "Arjuna vs Karna": Day 17, Karna heaving at his sunken chariot wheel, low angle, crimson-amber dusk haze,
-Arjuna's white-horsed chariot silhouetted on the horizon. REF-0208."""
-import os
-import random
+"""CON-0096 Day 17, Karna's chariot wheel sinks (Kurukshetra). Low-angle medium-wide: the great wheel swallowed to the hub in
+ochre mud, Karna braced against it, his tilted chariot behind, heavy dust under an overcast sky pierced by golden shafts."""
+import math
+import pathlib
 import sys
 
-sys.path.insert(0, os.path.dirname(__file__))
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 
-TITLE = "Day 17: Karna at the Sunken Wheel"
-TARGET_CELL = (0, 6)
+TITLE = "Sunken Chariot Wheel, Day 17"
+TARGET_CELL = None
 CHECKLIST = [
-    dict(item="Karna straining at the wheel, his final stand", src="story", tags=["karna"], min=0.05),
-    dict(item="Sunken chariot wheel half-buried in the mud, foreground", src="description / camera", tags=["wheel"], min=0.04),
-    dict(item="Karna's tilted, mired chariot", src="assets (krk_chariot_rig)", tags=["chariot"], min=0.03),
-    dict(item="Arjuna's chariot with white horses silhouetted on the horizon (impending doom)", src="style shot scale / palette",
-         tags=["arjuna_chariot"], min=0.008),
-    dict(item="Heavy battlefield dust and red-lit smoke plumes", src="vfx (battlefield_dust_sim)", tags=["smoke"], min=0.05),
-    dict(item="Low-angle dramatic framing", src="camera", cam=dict(z_max=0.9, pitch_min=2)),
-    dict(item="Dusky haze pierced by golden-amber shafts, crimson sunset backlight rims", src="lighting", visual=True),
-    dict(item="Ash-grey / ochre / bronze / muted crimson palette, fatalistic stillness", src="palette / atmosphere", visual=True),
+    dict(item="Chariot wheel sunk deep in the mud, framed large (impending doom)", src="camera_plan / description", tags=["wheel"], min=0.04),
+    dict(item="Karna braced at the wheel", src="description", tags=["karna"], min=0.02),
+    dict(item="His tilted war chariot behind", src="required_assets", tags=["chariot"], min=0.05),
+    dict(item="Heavy battlefield dust banks", src="required_assets / vfx_requirements", tags=["dust"], min=0.08),
+    dict(item="Dusty golden-amber light shafts piercing the overcast", src="lighting_plan", tags=["shafts"], min=0.01),
+    dict(item="Low-angle dramatic framing", src="camera_plan", cam=dict(z_max=1.0, pitch_min=3)),
+    dict(item="Overcast diffuse light; desaturated ash-grey, dusty ochre, weathered bronze, muted crimson", src="lighting_plan / palette",
+         visual=True),
+    dict(item="Exhaustion and fatalistic stillness", src="vfx_requirements", visual=True),
 ]
-VISUAL = {}
+VISUAL = {6: "pass: flat overcast ash-grey sky with amber shafts, ochre mud and dust, bronze chariot, muted crimson banner", 7: "partial: wheel buried to the hub with Karna braced against it reads as stillness; the wheel stands slightly apart from the kit chariot's own wheels rather than being one of them"}
 
 
 def build(k):
-    import math
+    import random
+    from mathutils import Vector
     import _agent2 as A
-    rnd = random.Random(96)
-    k.render_setup(samples=20, style="photoreal", exposure=0.0)
-    k.world_sky(zenith=(0.25, 0.04, 0.03), horizon=(1.0, 0.35, 0.18), ground=(0.04, 0.02, 0.02), strength=1.4,
-                sun_dir=(0.2, 1, 0.06), sun_color=(1.0, 0.55, 0.25), sun_glow=3.0, glow_size=0.12)
-    g = k.ground(c1=(0.03, 0.022, 0.02), c2=(0.11, 0.08, 0.06), scale=1.5, bump=0.8)
-    mud = k.mat_noise("mud", (0.02, 0.014, 0.01), (0.07, 0.05, 0.035), scale=5, rough=0.4, bump=1.0)
-    bronze = k.mat("bronze", (0.35, 0.2, 0.08), rough=0.35, metal=1.0)
-    wood = k.mat("wheel_wood", (0.12, 0.06, 0.03), rough=0.7)
-
-    # Karna heaving at the wheel (low wide stance, fists down at the rim)
-    h = k.hero("karna", (0.2, 0.2, 0), face=-35, pose_name="mace_slam", scale=1.0)
-    # the sunken wheel: tilted, a third of it below the mud, mud ring around it
-    w = k.wheel((-0.9, -0.5, 0.75), r=1.3, m=wood, rim_m=bronze, face=-60)
-    w.rotation_euler = (math.radians(8), math.radians(-14), math.radians(-60))
+    rnd = random.Random(17)
+    k.render_setup(samples=20, style="painterly", exposure=0.0)
+    k.world_sky(zenith=(0.36, 0.36, 0.36), horizon=(0.62, 0.56, 0.46), ground=(0.2, 0.17, 0.13), strength=1.1)
+    k.sun(azimuth=150, elevation=25, color=(1.0, 0.75, 0.42), strength=2.0, angle=6)
+    mud = k.mat_noise("mud", (0.2, 0.15, 0.09), (0.34, 0.26, 0.15), scale=1.4, rough=0.85, bump=0.6)
+    k.tag(k.plane("ground", 400, 400, (0, 100, 0), mud), "ground")
+    # the sinking wheel: big spoked bronze-bound wheel, buried to above the hub, mud heaped round it
+    wood = k.mat_noise("wheel_wood", (0.22, 0.13, 0.07), (0.32, 0.2, 0.1), scale=3, rough=0.7, bump=0.3)
+    bronze = k.mat("bronze", (0.45, 0.3, 0.14), rough=0.35, metal=0.9)
+    w = k.wheel((-0.6, 2.0, 0.45), r=1.45, spokes=12, m=wood, rim_m=bronze, face=115, name="sunk_wheel")
+    w.rotation_euler.y = math.radians(-9)
     k.tag(w, "wheel")
-    mr = k.sphere("mud_ring", 1.2, (-0.9, -0.5, -0.05), mud, seg=20, scale=(1.4, 1.0, 0.12))
-    k.displace(mr, 0.08, 0.4, seed=2)
-    # Karna's chariot behind, listing to one side
-    ch = k.kit("krk_rank_chariot", (-2.4, 2.8, -0.35), face=-60)
-    ch.rotation_euler = (math.radians(-6), math.radians(9), math.radians(-60))
+    lip = [k.sphere(f"mudlip{i}", rnd.uniform(0.25, 0.5), (-0.6 + math.cos(a) * 1.2, 2.0 + math.sin(a) * 0.45, 0.05), mud, seg=10,
+                    scale=(1.4, 1.0, 0.45)) for i, a in enumerate([j * 0.55 for j in range(12)])]
+    k.tag(k.join(lip, "mud_lip"), "ground")
+    # the chariot, listing toward the sunk side
+    ch = k.kit("krk_rank_chariot", (0.6, 5.2, -0.3), 75, 1.0)
+    ch.rotation_euler.y = math.radians(7)
     k.tag(ch, "chariot")
-
-    # Arjuna's chariot and white horses on the horizon against the sun
-    sil = k.silhouette_mat("far_sil", (0.03, 0.012, 0.01))
-    ac = k.kit("krk_arjuna_chariot", (9, 42, 0), face=95, m=sil)
-    hw = k.kit("krk_horse_white", (4.5, 42, 0), face=95)
-    hw2 = k.kit("krk_horse_white", (4.8, 43.2, 0), face=95)
-    for o in (ac, hw, hw2):
-        k.tag(o, "arjuna_chariot")
-    # broken spears / banners on the field
-    for i in range(7):
-        x, y = rnd.uniform(-14, 18), rnd.uniform(10, 34)
-        k.cyl(f"spear{i}", 0.04, rnd.uniform(2, 4), (x, y, 0), sil, seg=6, rot=(rnd.uniform(-25, 25), rnd.uniform(-25, 25), 0))
-
-    # smoke plumes and dust
-    sm = A.solid_clouds((0, 70, 8), (60, 10, 8), n=18, r=(6, 12), c1=(0.08, 0.025, 0.02), c2=(0.5, 0.15, 0.08), seed=4,
-                        name="smoke", emit=0.8)
-    k.tag(sm, "smoke")
-    rays = k.light_rays((14, 80, 16), (0, 0, 0), n=8, length=80, spread=10, width=(1.0, 4.0), color=(1.0, 0.6, 0.25),
-                        strength=0.6, seed=3)
-    k.motes((0, 2, 1.5), (6, 6, 2), n=250, r=(0.008, 0.02), color=(1, 0.6, 0.3), strength=4, seed=5, name="ash")
-
-    k.sun(azimuth=175, elevation=6, color=(1.0, 0.45, 0.2), strength=5.0)
-    k.light("AREA", (2.5, 3.0, 2.5), (1.0, 0.45, 0.18), 500, 2.0, target=(0, 0, 1.0))     # crimson-amber rim
-    k.light("AREA", (-1.5, -5, 1.5), (0.5, 0.35, 0.3), 40, 4.0, target=(0, 0, 0.8))       # dusty fill
-
-    k.camera((1.4, -5.2, 0.45), (-0.2, 0.5, 1.35), lens=30, dof_target=(0, 0, 1.0), fstop=4)
-    k.post(mist=(12, 120, (0.75, 0.25, 0.14), 0.55), bloom=0.5, vignette=0.35, contrast=14, saturation=0.9, grain=0.02)
+    # Karna braced, shoulder to the wheel
+    k.hero("karna", (0.95, 1.2, 0), face=-80, pose_name="braced", scale=1.0)
+    # dust banks and wrecked field behind
+    k.tag(A.solid_clouds((0, 22, 2), (26, 5, 2.5), n=22, r=(3, 6), c1=(0.42, 0.36, 0.28), c2=(0.6, 0.52, 0.4), seed=3, emit=0.35,
+                         name="dust"), "dust")
+    k.tag(A.solid_clouds((-6, 9, 0.6), (5, 2, 0.4), n=8, r=(1.2, 2.2), c1=(0.38, 0.3, 0.22), c2=(0.52, 0.42, 0.3), seed=6, emit=0.3,
+                         name="dust_low"), "dust")
+    sil = k.silhouette_mat(color=(0.08, 0.06, 0.05))
+    k.instance(k.kit("krk_chariot_wreck", (-7, 14, 0), 40, 1.0, sil), (6, 16, 0), 200)
+    for o in k.light_rays((6, 30, 22), (-1, 2, 0), n=7, length=34, spread=7, width=(0.3, 1.4), color=(1.0, 0.72, 0.35), strength=0.35,
+                          seed=4, name="shafts"):
+        k.tag(o, "shafts")
+    k.tag(k.motes((0, 3, 1.5), (5, 4, 1.5), n=200, r=(0.006, 0.015), color=(1.0, 0.8, 0.5), strength=6, seed=2, name="motes"), "dust")
+    k.camera((2.8, -3.4, 0.35), (-0.2, 2.5, 1.5), lens=28)
+    k.post(mist=(8, 50, (0.55, 0.48, 0.38), 0.5), kuwahara=5, saturation=0.75, contrast=8, vignette=0.35,
+           tint=(1.0, 0.85, 0.75, 0.1))

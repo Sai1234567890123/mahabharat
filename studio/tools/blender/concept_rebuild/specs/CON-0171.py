@@ -1,102 +1,103 @@
-"""CON-0171 Staging: a pipeline triptych of one insert shot (tie-down pencil / flat colour / final composite): a clawed,
-crimson-tipped rakshasa hand reaches in from the right across forest bark, a black rift torn in the bark behind it.
-Built as three stacked 2.5D dioramas seen by one orthographic camera (flat emission in the top two bands, lit and
-hazed emerald composite in the bottom band)."""
+"""CON-0171 Rakshasa claw insert (STAGING): extreme close-up of a pale clawed hand with crimson-tipped talons tearing
+across forest bark, a black ink-crack rift splitting the bark behind it, lime-gold bioluminescent motes, emerald
+forest haze; flat graphic 2D fills with atmospheric compositing (Hidimba / rakshasa transformation reference)."""
 import math
 import pathlib
-import random
 import sys
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
-TITLE = "Rakshasa Claw Across the Bark, Pipeline Triptych"
-TARGET_CELL = (2, 3)
+TITLE = "Rakshasa Claw Across the Bark"
+TARGET_CELL = None
 CHECKLIST = [
-    dict(item="Clawed hand, white forearm grading into blood-crimson claws, reaching across the frame", src="description / palette", tags=["hand"], min=0.06),
-    dict(item="Dark obsidian rift / gash torn in the bark behind the hand", src="description", tags=["rift"], min=0.01),
-    dict(item="Forest bark and trunks filling the background", src="description / assets", tags=["bark"], min=0.2),
-    dict(item="Three synchronized passes: tie-down pencil, flat colour, final composite", src="camera", tags=["band_tie", "band_color", "band_comp"], min=0.03),
-    dict(item="Scattering petal/shard burst and green-gold glow particles", src="style vfx", tags=["shards"], min=0.002),
-    dict(item="Final composite: sage/emerald forest haze wrapping the arm, claws in dark crimson shadow", src="lighting", visual=True),
-    dict(item="Palette: parchment grey; flat icy blue, crimson; deep emerald with lime glow", src="palette", visual=True),
+    dict(item="Clawed pale hand reaching across frame (extreme close-up insert)", src="description / shot_scale", tags=["hand"], min=0.08),
+    dict(item="Blood-crimson claw tips", src="palette", tags=["claws"], min=0.004),
+    dict(item="Forest bark surface filling the background", src="description", tags=["bark"], min=0.3),
+    dict(item="Dark obsidian rift / black ink-crack gash behind the hand", src="description / vfx", tags=["rift"], min=0.02),
+    dict(item="Luminous green-gold particles / petal shards", src="vfx_elements / atmosphere", tags=["particles"], min=0.002),
+    dict(item="Tight eye-level slightly Dutch insert framing", src="camera_plan", cam=dict(z_min=0.8, z_max=2.2, lens_min=35)),
+    dict(item="Sage-green bounce wrapping the forearm, claws into moody dark-crimson shadow, emerald rim", src="lighting", visual=True),
+    dict(item="Flat graphic 2D fills with ink lines and misty atmospheric composite; sage/celadon, pine charcoal, off-white, crimson", src="art_style / palette", visual=True),
 ]
-VISUAL = {5: "partial: emerald composite band with haze, green light and lime glow motes; it reads close to the flat colour band, and the claws are not in deep crimson shadow",
-          6: "pass: parchment-grey tie-down band, flat teal/crimson colour band, emerald composite band with lime glow; hand is primitive (comb-like fingers), not hand-drawn"}
+VISUAL = {6: "partial: sage-green wash on the forearm and crimson talons hooked down into shadow, emerald rim; the talons read stiff, more mannequin than expressive tie-down anatomy",
+          7: "partial: flat posterized fills, ink edges and green haze give a graphic 2D read in sage/pine/off-white/crimson, but the bark posterizes into abstract green islands rather than readable bark grain"}
+CAM = (0.05, -1.7, 1.5)
 
-BAND_H = 2.8
 
-
-def band(k, zc, mode, rnd):
-    """one pass of the same insert shot centred at height zc. mode: tie | color | comp"""
-    def M(name, flat, lit=None, rough=0.7):
-        if mode == "tie":
-            g = sum(flat) / 3
-            return k.emission(f"{mode}_{name}", (0.62 + g * 0.3,) * 3, 1.0)
-        if mode == "color":
-            return k.emission(f"{mode}_{name}", flat, 1.0)
-        c = lit or flat
-        return k.mat(f"{mode}_{name}", c, rough, emit=flat, emit_strength=0.45)
-    hw = 8.0
-    # backdrop bark wall + trunks
-    bg = M("bg", (0.04, 0.22, 0.2), (0.03, 0.12, 0.09))
-    k.tag(k.box(f"{mode}_bg", (2 * hw, 0.2, BAND_H), (0, 8, zc), bg), f"band_{mode}")
-    for i in range(9):
-        x = -hw + 0.6 + i * 1.9 + rnd.uniform(-0.4, 0.4)
-        w = rnd.uniform(0.6, 1.4)
-        c = rnd.choice([(0.03, 0.16, 0.15), (0.06, 0.28, 0.25), (0.02, 0.1, 0.1)])
-        t = k.box(f"{mode}_trunk{i}", (w, 0.2, BAND_H), (x, 6 - i * 0.1, zc), M(f"trunk{i}", c, (c[0] * 0.8, c[1] * 0.7, c[2] * 0.6)))
-        k.tag(t, "bark")
-    # the rift: jagged black gash running diagonally across the bark (upper left)
-    pts = [(-4.5 + 0.9 * i, 4.5, zc + 1.0 - 0.45 * i + (0.12 if i % 2 else -0.08)) for i in range(7)]
-    rf = k.ribbon(f"{mode}_rift", pts, [0.02, 0.18, 0.32, 0.4, 0.3, 0.15, 0.02], M("rift", (0.0, 0.0, 0.0), (0.0, 0.0, 0.0)), up=(0, -1, 0))
-    k.tag(rf, "rift")
-    # the hand: forearm from the right edge, palm, four clawed fingers curling down-left, thumb
-    skin = M("skin", (0.95, 0.95, 0.97), (0.3, 0.4, 0.36), 0.5)
-    wrist = M("wrist", (0.85, 0.35, 0.4), (0.55, 0.2, 0.2), 0.5)
-    red = M("red", (0.7, 0.02, 0.03), (0.35, 0.01, 0.02), 0.45)
-    claw = M("claw", (0.25, 0.0, 0.01), (0.05, 0.0, 0.0), 0.3)
-    def seg(name, p, q, r, r2, m):
-        dx, dz = q[0] - p[0], q[1] - p[1]
-        L = math.hypot(dx, dz)
-        return k.cyl(f"{mode}_{name}", r, L, (p[0], 1, zc + p[1]), m, seg=12, r2=r2, rot=(0, math.degrees(math.atan2(dx, dz)), 0))
-    H = [seg("arm", (8.8, 1.05), (3.0, 0.45), 0.42, 0.3, skin),
-         seg("wrist", (3.1, 0.46), (2.0, 0.3), 0.31, 0.3, wrist),
-         k.sphere(f"{mode}_palm", 0.62, (1.5, 1, zc + 0.15), red, seg=16, scale=(1.2, 0.4, 0.85))]
-    for f in range(4):
-        z0 = 0.6 - f * 0.32
-        base, mid, tip = (1.0, z0), (0.05 - f * 0.05, z0 - 0.05), (-0.45 - f * 0.05, z0 - 0.5)
-        H.append(seg(f"f{f}a", base, mid, 0.12, 0.1, red))
-        H.append(seg(f"f{f}b", mid, tip, 0.1, 0.08, red))
-        H.append(seg(f"c{f}", tip, (tip[0] + 0.05, tip[1] - 0.45), 0.08, 0.0, claw))
-    H.append(seg("thumb", (1.3, -0.35), (0.7, -0.8), 0.13, 0.1, red))
-    H.append(seg("tclaw", (0.7, -0.8), (0.35, -1.1), 0.08, 0.0, claw))
-    hand = k.join(H, f"{mode}_hand")
-    k.tag(hand, "hand")
-    # petal / shard burst off the claws (colour + comp passes)
-    if mode != "tie":
-        sm = M("shard", (0.95, 0.85, 0.88), (0.9, 0.8, 0.85))
-        for i in range(14):
-            s = k.disc(f"{mode}_shard{i}", rnd.uniform(0.05, 0.12), (rnd.uniform(-2.5, 0.5), 0.5, zc + rnd.uniform(-1.0, 1.1)), sm,
-                       rot=(90, rnd.uniform(0, 180), 0), seg=5)
-            k.tag(s, "shards")
-    if mode == "comp":
-        k.tag(k.motes((-1.5, 0.3, zc), (2.5, 0.3, 1.0), n=40, r=(0.02, 0.05), color=(0.7, 1.0, 0.3), strength=6, seed=5), "shards")
-        k.light("AREA", (-4, -4, zc + 2), color=(0.5, 1.0, 0.7), energy=500, size=8, target=(1, 1, zc))
-        k.light("AREA", (6, 4, zc + 2), color=(0.3, 0.9, 0.6), energy=150, size=3, target=(3, 1, zc))
-        k.volume_box((2 * hw, 6, BAND_H), (0, 3, zc), density=0.025, color=(0.6, 0.9, 0.75))
+def hand(k, skin, claw, s=1.0, blush=None):
+    """pale hand + forearm reaching toward -X, fingers curled toward +Y (into the bark); returns (hand parts, claws)"""
+    H = [k.cyl("forearm", 0.075 * s, 1.0 * s, (0, 0, 0), skin, seg=16, r2=0.06 * s, rot=(0, -90, 0)),
+         k.sphere("palm", 0.1 * s, (-1.05 * s, 0, 0), skin, seg=16, scale=(1.1, 0.55, 1.0))]
+    C = []
+    for i, (dz, spread, L) in enumerate(((0.075, 12, 1.0), (0.025, 4, 1.1), (-0.025, -4, 1.05), (-0.07, -12, 0.85))):
+        a = math.radians(180 + spread)
+        p = [-1.12 * s, 0.0, dz * s]
+        for j, (seg, curl) in enumerate(((0.07, 18), (0.055, 50), (0.05, 72))):
+            d = (math.cos(a), 0.15, -math.sin(math.radians(curl)) * 0.9 + math.sin(a) * 0.3)
+            n = math.sqrt(sum(c * c for c in d))
+            d = tuple(c / n for c in d)
+            q = [p[t] + d[t] * seg * L * s for t in range(3)]
+            mid = [(p[t] + q[t]) / 2 for t in range(3)]
+            o = k.cyl(f"finger{i}_{j}", (0.02 - j * 0.003) * s, seg * L * s, (0, 0, 0), (skin, blush or skin, claw)[j], seg=8)
+            o.location = mid
+            o.location.z -= seg * L * s / 2 * 0
+            from mathutils import Vector
+            o.rotation_euler = Vector(d).to_track_quat("Z", "Y").to_euler()
+            o.location = [mid[t] - d[t] * seg * L * s / 2 for t in range(3)]
+            (H if j < 2 else C).append(o)
+            p = q
+        tip = k.cyl(f"claw{i}", 0.02 * s, 0.12 * s, (0, 0, 0), claw, seg=8, r2=0.001)
+        from mathutils import Vector
+        dd = Vector((math.cos(a) * 0.4, 0.2, -0.9)).normalized()
+        tip.rotation_euler = dd.to_track_quat("Z", "Y").to_euler()
+        tip.location = p
+        C.append(tip)
+    th = k.cyl("thumb", 0.024 * s, 0.13 * s, (-1.0 * s, -0.02 * s, -0.08 * s), skin, seg=8, rot=(30, -120, 0))
+    H.append(th)
+    C.append(k.cyl("thumb_claw", 0.014 * s, 0.06 * s, (-1.08 * s, 0.0, -0.14 * s), claw, seg=8, r2=0.001, rot=(40, -140, 0)))
+    return H, C
 
 
 def build(k):
-    import bpy
-    rnd = random.Random(7)
-    k.render_setup(samples=20, style="anime", exposure=0.0)
-    k.world_sky(zenith=(0, 0, 0), horizon=(0, 0, 0), ground=(0, 0, 0), strength=0.0)
-    gap = 3.0
-    for zc, mode in ((gap, "tie"), (0.0, "color"), (-gap, "comp")):
-        band(k, zc, mode, random.Random(7))
-    # black separators between the strips
-    blk = k.emission("sep", (0, 0, 0), 0.0)
-    for z in (gap / 2, -gap / 2):
-        k.box(f"sep{z}", (20, 0.1, gap - BAND_H), (0, -3, z), blk)
-    cam = k.camera((0, -30, 0), (0, 0, 0), lens=50, roll=0)
-    cam.data.type = "ORTHO"
-    cam.data.ortho_scale = 16.0
-    k.post(posterize=10, ink=0.8, vignette=0.15, contrast=6)
+    import _agent3
+    k.render_setup(samples=20, style="anime", exposure=0.1)
+    k.world_sky(zenith=(0.04, 0.12, 0.08), horizon=(0.25, 0.4, 0.3), ground=(0.04, 0.08, 0.05), strength=1.0)
+    k.sun(azimuth=150, elevation=40, color=(0.6, 0.85, 0.65), strength=3.5, angle=8)        # overcast sage wash
+    bark = k.mat_noise("pine_bark", (0.1, 0.13, 0.09), (0.24, 0.29, 0.2), scale=1.2, rough=0.9, bump=1.0, detail=3)
+    trunk = k.cyl("trunk", 2.0, 8.0, (0, 2.35, -2), bark, seg=48)
+    k.tag(trunk, "bark")
+    k.tag(k.cyl("trunk_b", 1.4, 8.0, (-3.6, 7.0, -2), bark, seg=32), "bark")
+    k.tag(k.cyl("trunk_c", 1.2, 8.0, (3.4, 9.0, -2), bark, seg=32), "bark")
+    # black ink-crack rift splitting the bark (jagged ribbon just above the surface)
+    ink = k.emission("obsidian_ink", (0.0, 0.0, 0.0), 0.0)
+    rift = k.mat("rift", (0.005, 0.004, 0.006), 0.4)
+    R = [k.ribbon("rift_main", [(-0.55, 0.32, 2.15), (-0.3, 0.32, 1.85), (-0.38, 0.32, 1.6), (-0.1, 0.32, 1.35),
+                                (-0.2, 0.32, 1.05), (0.05, 0.32, 0.8)], [0.02, 0.09, 0.14, 0.12, 0.08, 0.02], rift, up=(0, -1, 0))]
+    for i, pts in enumerate(([(-0.38, 0.33, 1.6), (-0.6, 0.33, 1.5), (-0.75, 0.33, 1.55)],
+                             [(-0.1, 0.33, 1.35), (0.15, 0.33, 1.42), (0.3, 0.33, 1.38)],
+                             [(-0.2, 0.33, 1.05), (-0.45, 0.33, 0.95)])):
+        R.append(k.ribbon(f"rift_branch{i}", pts, [0.04, 0.02, 0.004], rift, up=(0, -1, 0)))
+    for o in R:
+        k.tag(o, "rift")
+    # the clawed hand, reaching from right to left across the bark, claws hooked into it
+    skin = k.mat("pale_skin", (0.85, 0.82, 0.76), 0.55)
+    claw = k.mat("crimson_claw", (0.45, 0.01, 0.02), 0.3, spec=0.7)
+    H, C = hand(k, skin, claw, s=1.05, blush=k.mat("blush", (0.75, 0.32, 0.3), 0.5))
+    hr = k.join(H, "hand")
+    cr = k.join(C, "claws")
+    for o in (hr, cr):
+        o.location = (1.2, 0.12, 1.55)
+        o.rotation_euler = (0, math.radians(-12), math.radians(-8))
+    k.tag(hr, "hand")
+    k.tag(cr, "claws")
+    # lime-gold bioluminescent motes and crimson petal shards bursting off the tear
+    P = [k.motes((-0.25, 0.1, 1.5), (0.6, 0.15, 0.6), n=50, r=(0.003, 0.008), color=(0.7, 1.0, 0.25), strength=14, seed=2,
+                 name="biolum"),
+         k.motes((-0.3, 0.05, 1.6), (0.35, 0.1, 0.35), n=10, r=(0.006, 0.01), color=(0.9, 0.08, 0.06), strength=3, seed=7,
+                 name="shards")]
+    for o in P:
+        k.tag(o, "particles")
+    k.light("AREA", (-0.6, -0.8, 0.6), color=(0.55, 0.8, 0.6), energy=40, size=1.5, target=(0.3, 0.1, 1.4))    # sage bounce
+    k.light("AREA", (0.8, 1.0, 2.6), color=(0.2, 1.0, 0.5), energy=60, size=0.6, target=(0.2, 0.1, 1.5))      # emerald rim
+    k.light("POINT", (-0.25, 0.25, 1.5), color=(0.6, 1.0, 0.3), energy=4, size=0.1)                          # rift glow
+    k.camera(CAM, (0.05, 0.3, 1.5), lens=40, roll=8)
+    k.post(mist=(3, 12, (0.25, 0.42, 0.32), 0.5), bloom=0.7, bloom_threshold=0.8, posterize=12, ink=0.8,
+           ink_color=(0.02, 0.04, 0.03), vignette=0.35, saturation=1.1, contrast=8)

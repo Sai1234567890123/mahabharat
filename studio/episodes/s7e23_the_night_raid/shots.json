@@ -1,0 +1,3785 @@
+{
+ "episode": "s7e23_the_night_raid",
+ "season": 7,
+ "ep": 23,
+ "title": "The Night Raid",
+ "runtime_s": 1200,
+ "aspect": "16:9 with 9:16 safe centre band",
+ "source": "Ganguli, Sauptika Parva (mahabharat-research/source/B10-sauptika.txt) lines 27-2169 (B10C001-B10C016); one cite to B09-shalya.txt 8366-8375 (the Pandavas sleep outside the camp)",
+ "location": "Kurukshetra after the war: a banyan forest south-east of the field, the sleeping Pandava and Panchala camp of cloth tents and timber stockade at night, the field at dawn, and the bank of the Ganga where Vyasa sits with the rishis. Vedic era: cloth tents, clay oil lamps, torches, no metal lanterns, no stirrups, no Western armour.",
+ "scenes": [
+  {
+   "id": "sc01",
+   "title": "The Banyan",
+   "dur_s": 70,
+   "lines": "35-115",
+   "verdict": "canon",
+   "matched_ue5_world": "/Game/Kurukshetra/L_Kurukshetra",
+   "world_code": "KRK",
+   "location": "Forest south-east of the Kaurava camp at sunset, then night under a giant banyan; blue-lotus pools",
+   "screen_direction": "The three ride LEFT to RIGHT, away from the camp (camp stays screen LEFT all episode). Under the banyan: Ashvatthama LEFT facing right, the sleepers RIGHT"
+  },
+  {
+   "id": "sc02",
+   "title": "The Owl and the Crows",
+   "dur_s": 75,
+   "lines": "115-176",
+   "verdict": "canon + changed",
+   "matched_ue5_world": "/Game/Kurukshetra/L_Kurukshetra",
+   "world_code": "KRK",
+   "location": "Under the banyan at night; a second banyan full of roosting crows against the stars",
+   "screen_direction": "Ashvatthama LEFT facing right; the crow-banyan RIGHT; the owl enters from frame right top"
+  },
+  {
+   "id": "sc03",
+   "title": "Kripa's Objection",
+   "dur_s": 85,
+   "lines": "212-613",
+   "verdict": "canon",
+   "matched_ue5_world": "/Game/Kurukshetra/L_Kurukshetra",
+   "world_code": "KRK",
+   "location": "Under the banyan, deep night, a low fire of dry branches",
+   "screen_direction": "Ashvatthama LEFT facing right; Kripa RIGHT facing left, Kritavarma RIGHT behind Kripa's shoulder"
+  },
+  {
+   "id": "sc04",
+   "title": "The Guardian at the Gate",
+   "dur_s": 80,
+   "lines": "607-711",
+   "verdict": "canon + changed",
+   "matched_ue5_world": "/Game/Kurukshetra/L_Kurukshetra",
+   "world_code": "CMP",
+   "location": "The gate of the sleeping Pandava camp at Kurukshetra, night, a timber and cloth stockade",
+   "screen_direction": "Ashvatthama LEFT facing right; the guardian RIGHT, filling the gate, facing left. Kripa and Kritavarma behind Ashvatthama, LEFT"
+  },
+  {
+   "id": "sc05",
+   "title": "The Self-Offering",
+   "dur_s": 90,
+   "lines": "713-916",
+   "verdict": "canon",
+   "matched_ue5_world": "/Game/Kurukshetra/L_Kurukshetra",
+   "world_code": "CMP",
+   "location": "Before the camp gate, night: a golden altar and fire appear on bare earth",
+   "screen_direction": "Ashvatthama LEFT facing right toward the altar (CENTRE); Mahadeva CENTRE in a locked symmetrical frame"
+  },
+  {
+   "id": "sc06",
+   "title": "No Door",
+   "dur_s": 95,
+   "lines": "926-986",
+   "verdict": "canon + dramatised",
+   "matched_ue5_world": "/Game/Kurukshetra/L_Kurukshetra",
+   "world_code": "CMP",
+   "location": "Inside the sleeping Pandava and Panchala camp: tent rows, low fires; Dhrishtadyumna's tent lit from within",
+   "screen_direction": "The raid moves RIGHT to LEFT (into Pandava screen territory). Ashvatthama enters frame RIGHT; Dhrishtadyumna's tent LEFT. Kripa and Kritavarma RIGHT at the gate"
+  },
+  {
+   "id": "sc07",
+   "title": "The Sons of Draupadi",
+   "dur_s": 85,
+   "lines": "990-1070",
+   "verdict": "canon + changed",
+   "matched_ue5_world": "/Game/Kurukshetra/L_Kurukshetra",
+   "world_code": "CMP",
+   "location": "The tents of Draupadi's sons and of Shikhandi's Prabhadrakas, lamps inside, night",
+   "screen_direction": "Ashvatthama RIGHT facing left; the sons' five tents and Shikhandi LEFT facing right"
+  },
+  {
+   "id": "sc08",
+   "title": "The Night of Death",
+   "dur_s": 80,
+   "lines": "1072-1180",
+   "verdict": "canon + changed",
+   "matched_ue5_world": "/Game/Kurukshetra/L_Kurukshetra",
+   "world_code": "CMP",
+   "location": "The camp in panic, smoke and loose animals; the camp gate held by two chariots; the camp fired in three places",
+   "screen_direction": "Fugitives run RIGHT toward the gate; Kripa and Kritavarma RIGHT at the gate facing left into the camp"
+  },
+  {
+   "id": "sc09",
+   "title": "Good Luck",
+   "dur_s": 60,
+   "lines": "1268-1317",
+   "verdict": "canon + changed",
+   "matched_ue5_world": "/Game/Kurukshetra/L_Kurukshetra",
+   "world_code": "CMP",
+   "location": "Outside the camp gate at first light, smoke behind",
+   "screen_direction": "The camp LEFT behind; the three meet screen RIGHT, Ashvatthama walks LEFT to RIGHT out of the smoke"
+  },
+  {
+   "id": "sc10",
+   "title": "The King Dies Content",
+   "dur_s": 85,
+   "lines": "1321-1482",
+   "verdict": "canon + changed",
+   "matched_ue5_world": "/Game/Kurukshetra/L_Kurukshetra",
+   "world_code": "KRK",
+   "location": "The field by the lake where Duryodhana fell, first light, trampled earth, his mace beside him",
+   "screen_direction": "Duryodhana lies CENTRE, head frame LEFT; Ashvatthama LEFT, Kripa RIGHT, Kritavarma at his head (back)"
+  },
+  {
+   "id": "sc11",
+   "title": "The Empty Mats",
+   "dur_s": 75,
+   "lines": "1492-1606, B09 8366-8375",
+   "verdict": "canon + changed",
+   "matched_ue5_world": "/Game/Kurukshetra/L_Kurukshetra",
+   "world_code": "CMP",
+   "location": "The Pandavas' night halt on the Oghavati bank, then the burned camp at morning",
+   "screen_direction": "Messenger RIGHT facing left; Yudhishthira LEFT facing right. In the camp, Yudhishthira walks LEFT to RIGHT along the rows"
+  },
+  {
+   "id": "sc12",
+   "title": "Draupadi's Fast",
+   "dur_s": 80,
+   "lines": "1611-1701",
+   "verdict": "canon",
+   "matched_ue5_world": "/Game/Kurukshetra/L_Kurukshetra",
+   "world_code": "CMP",
+   "location": "The edge of the burned camp, morning; Nakula's chariot arrives from Upaplavya",
+   "screen_direction": "Draupadi RIGHT facing left; Yudhishthira LEFT facing right; Bhima crosses to her. Bhima's chariot exits LEFT to RIGHT"
+  },
+  {
+   "id": "sc13",
+   "title": "Two Fires on the Ganga",
+   "dur_s": 95,
+   "lines": "1703-1944",
+   "verdict": "canon",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "world_code": "GNG",
+   "location": "The bank of the Ganga: Vyasa among rishis at the water's edge, reeds, sandbars, morning haze",
+   "screen_direction": "Krishna, Arjuna, Bhima, Yudhishthira LEFT facing right; Ashvatthama RIGHT facing left; Vyasa and Narada CENTRE between the weapons. Arjuna's weapon white core with lightning-blue rim from LEFT, Ashvatthama's pale gold-white core with deep tawny rim from RIGHT (passport design)"
+  },
+  {
+   "id": "sc14",
+   "title": "The Curse",
+   "dur_s": 95,
+   "lines": "1946-2116",
+   "verdict": "canon + dramatised",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "world_code": "GNG",
+   "location": "The Ganga bank after the weapons; one cutaway to Upaplavya (Uttara asleep)",
+   "screen_direction": "Krishna LEFT facing right; Ashvatthama RIGHT facing left; Vyasa CENTRE. Ashvatthama exits RIGHT into the forest"
+  },
+  {
+   "id": "sc15",
+   "title": "The Gem on the King's Head",
+   "dur_s": 50,
+   "lines": "2116-2167",
+   "verdict": "canon",
+   "matched_ue5_world": "/Game/Kurukshetra/L_Kurukshetra",
+   "world_code": "CMP",
+   "location": "Draupadi's seat at the edge of the camp where she keeps her fast, late day",
+   "screen_direction": "Draupadi CENTRE seated; Bhima LEFT facing right; Yudhishthira RIGHT facing left; Krishna, Vyasa, Narada back LEFT"
+  }
+ ],
+ "shots": [
+  {
+   "id": "E23-01-01",
+   "scene": "sc01",
+   "dur": 14,
+   "chars": [],
+   "beat": "hook",
+   "shot_type": "establishing_wide",
+   "panel": "kurukshetra_sunset_flight",
+   "camera": "Extreme wide, 24mm, slow drift right",
+   "lens_mm": 24,
+   "camera_move": "slow drift right",
+   "action": "Three small chariots leave the edge of the field at sunset and run south, then east, away from the victory noise of the Pandava camp.",
+   "frame": "Painted wide of Kurukshetra at sunset: red earth, broken standards, a far camp glowing on the left, three tiny chariots raising a thin line of dust toward a dark forest on the right. Figures under 4 percent of frame.",
+   "motion": [
+    "0-8s: drift right with the dust line, the sun touches the horizon",
+    "8-14s: the far camp's cheering swells, the chariots reach the forest edge"
+   ],
+   "sound": "Far victory shouts and conches from the camp, wind, three sets of wheels.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Establishing wide: drive Wan 2.2 from our Unreal L_Kurukshetra sunset layout render (depth + first frame). The three chariots are a 3D layer (SM_krk_rank_chariot) composited on top; no faces in this shot.",
+   "matched_ue5_world": "/Game/Kurukshetra/L_Kurukshetra",
+   "assets": {
+    "megascans": [
+     "MS-229dfc91",
+     "MS-08b448e0"
+    ],
+    "built": [
+     "SM_krk_rank_chariot",
+     "SM_krk_horse_team_dark",
+     "PLAN-066"
+    ],
+    "freesound": [
+     "FS-764265",
+     "FS-528597",
+     "FS-437081"
+    ],
+    "india_pack": [
+     "ratha"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "35-49",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E23-01-02",
+   "scene": "sc01",
+   "dur": 12,
+   "chars": [
+    "@ashvatthama",
+    "@kripa",
+    "@kritavarma"
+   ],
+   "beat": "setup",
+   "shot_type": "wide_action",
+   "panel": "forest_entry_lotus_pools",
+   "camera": "Wide, 35mm, tracking left to right",
+   "lens_mm": 35,
+   "camera_move": "tracking",
+   "action": "The three chariots slow and enter a dense forest of creepers and lakes of blue lotus; the horses are drinking.",
+   "frame": "Painted 3D forest at dusk: blue-lotus pools in the foreground, three chariots between dark trunks, horses lowering their heads to water.",
+   "motion": [
+    "0-6s: track with the lead chariot past the lotus pool",
+    "6-12s: chariots stop; horses drink, steam off their flanks"
+   ],
+   "sound": "Horses blowing, wheels on leaf litter, frogs and night birds starting.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Kurukshetra/L_Kurukshetra",
+   "assets": {
+    "megascans": [
+     "MS-bac1254c",
+     "MS-7df9d5b8"
+    ],
+    "built": [
+     "SM_krk_horse_team",
+     "SM_krk_rank_chariot"
+    ],
+    "freesound": [
+     "FS-524287",
+     "FS-479726",
+     "FS-572768"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "66-80",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E23-01-03",
+   "scene": "sc01",
+   "dur": 14,
+   "chars": [
+    "@ashvatthama",
+    "@kripa",
+    "@kritavarma"
+   ],
+   "beat": "setup",
+   "shot_type": "medium",
+   "panel": "banyan_evening_prayers",
+   "camera": "Medium wide, 35mm, slow crane down",
+   "lens_mm": 35,
+   "camera_move": "slow crane down",
+   "action": "Under the biggest banyan in the forest they alight, loose the horses, wash, and say the evening prayers as the sun goes down.",
+   "frame": "A colossal banyan of a thousand branches and hanging roots, three small armoured figures standing with joined hands in its shade, last sun through the roots, gold key, blue shadow.",
+   "motion": [
+    "0-7s: crane down the aerial roots to the three",
+    "7-14s: the light leaves; first stars through the branches"
+   ],
+   "sound": "Water poured from a pot, low murmured prayer, birds settling.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Kurukshetra/L_Kurukshetra",
+   "assets": {
+    "megascans": [
+     "MS-bac1254c",
+     "MS-af48796f",
+     "MS-4da7a4fb"
+    ],
+    "built": [
+     "UE-Free_Mega_Tree"
+    ],
+    "mixamo": [
+     "MX-Praying_fbx_Praying"
+    ],
+    "freesound": [
+     "FS-524287"
+    ],
+    "india_pack": [
+     "kalash"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "84-88",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E23-01-04",
+   "scene": "sc01",
+   "dur": 14,
+   "chars": [
+    "@kripa",
+    "@kritavarma"
+   ],
+   "beat": "setup",
+   "shot_type": "two_shot",
+   "panel": "sleepers_on_bare_earth",
+   "camera": "Medium, 50mm, locked",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "Kripa and Kritavarma, wounded and spent, lie down on the bare ground and fall asleep, armour beside them.",
+   "frame": "Two older warriors asleep on bare earth between banyan roots, bandaged arms, armour and bows set down beside them, moonlight.",
+   "motion": [
+    "0-8s: Kripa lowers himself, sighs, closes his eyes",
+    "8-14s: both still; a night creature calls far off"
+   ],
+   "sound": "Night forest, a howl far off, slow breathing.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Kurukshetra/L_Kurukshetra",
+   "assets": {
+    "megascans": [
+     "MS-229dfc91",
+     "MS-4da7a4fb"
+    ],
+    "mixamo": [
+     "MX-Sitting_Idle_fbx_Sitting_Idle"
+    ],
+    "freesound": [
+     "FS-594558",
+     "FS-737477"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "99-110",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E23-01-05",
+   "scene": "sc01",
+   "dur": 16,
+   "chars": [
+    "@ashvatthama"
+   ],
+   "beat": "twist",
+   "shot_type": "hero_closeup",
+   "panel": "ashvatthama_cannot_sleep",
+   "camera": "Close-up, 85mm, very slow push-in",
+   "lens_mm": 85,
+   "camera_move": "slow push-in",
+   "action": "Ashvatthama cannot sleep; he breathes like a snake and stares into the dark forest.",
+   "frame": "Ashvatthama's face in moonlight, eyes open, jaw set, the small jewel on his brow giving a faint cold glint, banyan roots behind him out of focus.",
+   "motion": [
+    "0-8s: slow push; his breath is audible, hard and slow",
+    "8-16s: his eyes move up to the branches above"
+   ],
+   "sound": "His breathing close, cicadas, an owl far off (first hint).",
+   "dialogue": [],
+   "grade": "S",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Kurukshetra/L_Kurukshetra",
+   "assets": {
+    "megascans": [
+     "MS-bac1254c"
+    ],
+    "built": [
+     "PLAN-020"
+    ],
+    "freesound": [
+     "FS-735744",
+     "FS-594558"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "111-120",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E23-02-01",
+   "scene": "sc02",
+   "dur": 12,
+   "chars": [],
+   "beat": "setup",
+   "shot_type": "sky",
+   "panel": "banyan_of_crows_stars",
+   "camera": "Wide, 28mm, slow tilt up",
+   "lens_mm": 28,
+   "camera_move": "slow tilt up",
+   "action": "The night sky like brocade over a second banyan where thousands of crows sleep, each on its own perch.",
+   "frame": "Painted night sky spangled with stars and planets, a black banyan silhouette full of small sleeping crow shapes, no moon in frame, cold blue.",
+   "motion": [
+    "0-12s: tilt up from the roots to the crown and the stars"
+   ],
+   "sound": "Soft night wind, a few crow mutters, crickets.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Sky plate: drive from our Blender night-sky matte and banyan silhouette render (first frame); the crow silhouettes are instanced 3D (SK-d5a9b0df4d) on a layer above. No characters.",
+   "matched_ue5_world": "/Game/Kurukshetra/L_Kurukshetra",
+   "assets": {
+    "sketchfab": [
+     "SK-d5a9b0df4d"
+    ],
+    "built": [
+     "UE-Free_Mega_Tree"
+    ],
+    "freesound": [
+     "FS-593126",
+     "FS-661261"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "88-91, 115-120",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E23-02-02",
+   "scene": "sc02",
+   "dur": 15,
+   "chars": [],
+   "beat": "accident",
+   "shot_type": "action",
+   "panel": "owl_arrives",
+   "camera": "Medium wide, 50mm, whip pan then hold",
+   "lens_mm": 50,
+   "camera_move": "whip pan",
+   "action": "A huge owl with green eyes and tawny plumage comes in as fast as Garuda, crying softly, and settles on a branch among the sleeping crows.",
+   "frame": "Silhouette of a gigantic owl against the stars, wings fully spread, green eyes catching light, crows asleep below it.",
+   "motion": [
+    "0-5s: whip pan with the owl's glide",
+    "5-15s: it settles, folds its wings, turns its head toward the crows"
+   ],
+   "sound": "Soft owl cries, the hush of great wings.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Kurukshetra/L_Kurukshetra",
+   "assets": {
+    "sketchfab": [
+     "SK-3d5760660c",
+     "SK-0e65de5934"
+    ],
+    "freesound": [
+     "FS-735744",
+     "FS-843855"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "121-127",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E23-02-03",
+   "scene": "sc02",
+   "dur": 14,
+   "chars": [],
+   "beat": "action",
+   "shot_type": "insert",
+   "panel": "owl_shadow_attack",
+   "camera": "Insert, 50mm, locked against the moon",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "The owl strikes the sleeping crows. We see only branches shaking against the moon, wings bursting out of frame and black feathers drifting down; no bird is shown hurt.",
+   "frame": "A moonlit gap in the banyan crown, leaves trembling, black feathers in the air, the owl's shape a dark blur at frame edge.",
+   "motion": [
+    "0-6s: branches jerk, a storm of wings leaves frame",
+    "6-14s: feathers drift slowly down through the light; silence returns"
+   ],
+   "sound": "Wing flurry and crow alarm cut short; then only falling feathers and wind.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Kurukshetra/L_Kurukshetra",
+   "assets": {
+    "sketchfab": [
+     "SK-45a169ef98",
+     "SK-3d5760660c"
+    ],
+    "freesound": [
+     "FS-676456",
+     "FS-661261"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "127-135",
+    "verdict": "changed"
+   }
+  },
+  {
+   "id": "E23-02-04",
+   "scene": "sc02",
+   "dur": 18,
+   "chars": [
+    "@ashvatthama"
+   ],
+   "beat": "twist",
+   "shot_type": "hero_closeup",
+   "panel": "this_owl_teaches_me",
+   "camera": "Close-up, 85mm, locked, rack focus",
+   "lens_mm": 85,
+   "camera_move": "rack focus",
+   "action": "Ashvatthama watches the owl and takes its lesson: the sleeping enemy can be struck by guile.",
+   "frame": "Ashvatthama's face half in moonlight, a feather drifting through the foreground, his eyes hard and certain.",
+   "motion": [
+    "0-8s: rack from the falling feather to his eyes",
+    "8-18s: he speaks under his breath; the decision lands"
+   ],
+   "sound": "Feathers settling, his low voice.",
+   "dialogue": [
+    {
+     "who": "@ashvatthama",
+     "line": "This owl teaches me a lesson in battle. The time for the deed has come.",
+     "lang": "hi",
+     "lines": "141-143"
+    },
+    {
+     "who": "@ashvatthama",
+     "line": "By guile, success may yet be mine.",
+     "lang": "hi",
+     "lines": "149-150"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Kurukshetra/L_Kurukshetra",
+   "assets": {
+    "built": [
+     "PLAN-020"
+    ],
+    "freesound": [
+     "FS-735744",
+     "FS-266414"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "138-168",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E23-02-05",
+   "scene": "sc02",
+   "dur": 16,
+   "chars": [
+    "@ashvatthama",
+    "@kripa",
+    "@kritavarma"
+   ],
+   "beat": "resolution",
+   "shot_type": "medium",
+   "panel": "waking_the_two",
+   "camera": "Medium, 40mm, handheld slight",
+   "lens_mm": 40,
+   "camera_move": "handheld",
+   "action": "He wakes his maternal uncle Kripa and Kritavarma; they sit up, still heavy with sleep.",
+   "frame": "Ashvatthama crouched between the two sleepers under the roots, one hand on Kripa's shoulder, Kritavarma rising on an elbow, moonlight.",
+   "motion": [
+    "0-8s: he shakes Kripa awake",
+    "8-16s: both sit up and look at him"
+   ],
+   "sound": "Armour clink, rustle of leaves, a sharp breath.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Kurukshetra/L_Kurukshetra",
+   "assets": {
+    "mixamo": [
+     "MX-Kneeling_Down_fbx_Kneeling_Down"
+    ],
+    "megascans": [
+     "MS-4da7a4fb"
+    ],
+    "freesound": [
+     "FS-594558"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "169-176",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E23-03-01",
+   "scene": "sc03",
+   "dur": 16,
+   "chars": [
+    "@kripa",
+    "@ashvatthama"
+   ],
+   "beat": "setup",
+   "shot_type": "two_shot",
+   "panel": "destiny_and_exertion",
+   "camera": "Medium two-shot, 50mm, slow arc",
+   "lens_mm": 50,
+   "camera_move": "slow arc",
+   "action": "Kripa answers: success needs both destiny and exertion; first they should ask Dhritarashtra, Gandhari and Vidura.",
+   "frame": "Kripa seated against a root, open hand raised, Ashvatthama standing LEFT, a small fire of dry branches between them.",
+   "motion": [
+    "0-8s: arc slowly around the fire",
+    "8-16s: Kripa leans in, Ashvatthama turns away"
+   ],
+   "sound": "Fire crackle, night insects.",
+   "dialogue": [
+    {
+     "who": "@kripa",
+     "line": "All men are governed by two forces, destiny and exertion.",
+     "lang": "hi",
+     "lines": "215-218"
+    },
+    {
+     "who": "@kripa",
+     "line": "Let us go to Dhritarashtra, Gandhari and Vidura, and ask them what to do.",
+     "lang": "hi",
+     "lines": "300-302"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Kurukshetra/L_Kurukshetra",
+   "assets": {
+    "built": [
+     "PLAN-020"
+    ],
+    "megascans": [
+     "MS-dc84b63d"
+    ],
+    "freesound": [
+     "FS-410736",
+     "FS-594558"
+    ],
+    "india_pack": [
+     "deepam"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "212-306",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E23-03-02",
+   "scene": "sc03",
+   "dur": 16,
+   "chars": [
+    "@ashvatthama"
+   ],
+   "beat": "reaction",
+   "shot_type": "hero_closeup",
+   "panel": "brahmana_by_birth",
+   "camera": "Close-up, 85mm, locked",
+   "lens_mm": 85,
+   "camera_move": "locked",
+   "action": "Ashvatthama: born a Brahmana, wedded to Kshatriya duty; if he does not avenge his father he cannot face men.",
+   "frame": "Ashvatthama in firelight, the brow jewel catching the flame, eyes wet but hard.",
+   "motion": [
+    "0-16s: locked; the firelight trembles on his face as he speaks"
+   ],
+   "sound": "Fire, his voice close.",
+   "dialogue": [
+    {
+     "who": "@ashvatthama",
+     "line": "I was born a Brahmana, yet I am wedded to Kshatriya practices.",
+     "lang": "hi",
+     "lines": "374-375"
+    },
+    {
+     "who": "@ashvatthama",
+     "line": "If I do not avenge my father, how shall I open my mouth among men?",
+     "lang": "hi",
+     "lines": "379-380"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Kurukshetra/L_Kurukshetra",
+   "assets": {
+    "built": [
+     "PLAN-020"
+    ],
+    "freesound": [
+     "FS-410736"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "373-382",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E23-03-03",
+   "scene": "sc03",
+   "dur": 15,
+   "chars": [
+    "@ashvatthama",
+    "@kripa",
+    "@kritavarma"
+   ],
+   "beat": "setup",
+   "shot_type": "over_shoulder",
+   "panel": "rest_tonight",
+   "camera": "Over Kripa's shoulder, 50mm, slow push",
+   "lens_mm": 50,
+   "camera_move": "slow push-in",
+   "action": "Kripa and Kritavarma beg him to take off his armour and rest; they will ride with him at dawn. He refuses: no sleep until his enemies are slain asleep.",
+   "frame": "Over Kripa's shoulder to Ashvatthama standing in his armour, Kritavarma at the edge of frame nodding, the fire low.",
+   "motion": [
+    "0-8s: Kripa speaks, gentle",
+    "8-15s: Ashvatthama answers, eyes red with rage"
+   ],
+   "sound": "Fire, wind in the banyan.",
+   "dialogue": [
+    {
+     "who": "@kripa",
+     "line": "Take off your armour and rest tonight. We ride beside you in the morning.",
+     "lang": "hi",
+     "lines": "417-428"
+    },
+    {
+     "who": "@ashvatthama",
+     "line": "When I have slain my enemies in their sleep, then I shall rest.",
+     "lang": "hi",
+     "lines": "494-498"
+    }
+   ],
+   "grade": "B",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Kurukshetra/L_Kurukshetra",
+   "assets": {
+    "megascans": [
+     "MS-dc84b63d"
+    ],
+    "freesound": [
+     "FS-809834",
+     "FS-593126"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "414-498",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E23-03-04",
+   "scene": "sc03",
+   "dur": 18,
+   "chars": [
+    "@kripa"
+   ],
+   "beat": "twist",
+   "shot_type": "hero_closeup",
+   "panel": "red_spot_on_white_cloth",
+   "camera": "Close-up, 85mm, very slow push-in",
+   "lens_mm": 85,
+   "camera_move": "slow push-in",
+   "action": "Kripa's warning: killing sleeping, unarmed men is never applauded; in one like him it will look like a red spot on a white sheet.",
+   "frame": "Kripa's lined face, grey at the temples, lit from below by embers, speaking softly and directly.",
+   "motion": [
+    "0-18s: slow push as he speaks; at the last word an ember pops"
+   ],
+   "sound": "Embers ticking, his voice low; drone enters under him.",
+   "dialogue": [
+    {
+     "who": "@kripa",
+     "line": "The slaughter of sleeping men is not applauded. Trusting in sleep, they will be like dead men.",
+     "lang": "hi",
+     "lines": "534-541"
+    },
+    {
+     "who": "@kripa",
+     "line": "In one like you, this deed will look like a red spot on a white sheet.",
+     "lang": "hi",
+     "lines": "547-549"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Kurukshetra/L_Kurukshetra",
+   "assets": {
+    "freesound": [
+     "FS-473854",
+     "FS-410736"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "526-549",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E23-03-05",
+   "scene": "sc03",
+   "dur": 20,
+   "chars": [
+    "@ashvatthama",
+    "@kripa",
+    "@kritavarma"
+   ],
+   "beat": "resolution",
+   "shot_type": "medium",
+   "panel": "the_bridge_broken",
+   "camera": "Medium wide, 35mm, tracking with him",
+   "lens_mm": 35,
+   "camera_move": "tracking",
+   "action": "Ashvatthama lists the unfair deaths (his father, Karna, Bhishma, Bhurishrava, Duryodhana), yokes his horses and rides; the two follow, three blazing fires.",
+   "frame": "Ashvatthama throwing the yoke over his dark horses, the two older warriors arming behind him, the fire kicked out, then three chariots moving out of the banyan's shade.",
+   "motion": [
+    "0-10s: he speaks while yoking",
+    "10-20s: he mounts; Kripa and Kritavarma follow; the three go out RIGHT to LEFT toward the camp"
+   ],
+   "sound": "Harness, hooves, wheels; a single low drum on the departure.",
+   "dialogue": [
+    {
+     "who": "@ashvatthama",
+     "line": "The Pandavas have broken the bridge of righteousness into a hundred pieces.",
+     "lang": "hi",
+     "lines": "553-555"
+    },
+    {
+     "who": "@ashvatthama",
+     "line": "My father laid down his weapons and was slain. Tonight I slay his slayer, his armour laid aside.",
+     "lang": "hi",
+     "lines": "591-595"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Kurukshetra/L_Kurukshetra",
+   "assets": {
+    "built": [
+     "SM_krk_horse_team_dark",
+     "SM_krk_rank_chariot"
+    ],
+    "freesound": [
+     "FS-675421",
+     "FS-679720"
+    ],
+    "india_pack": [
+     "ratha"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "552-608",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E23-04-01",
+   "scene": "sc04",
+   "dur": 14,
+   "chars": [
+    "@ashvatthama",
+    "@kripa",
+    "@kritavarma"
+   ],
+   "beat": "setup",
+   "shot_type": "wide_action",
+   "panel": "three_cars_at_the_gate",
+   "camera": "Wide, 28mm, slow push-in",
+   "lens_mm": 28,
+   "camera_move": "slow push-in",
+   "action": "The three chariots reach the gate of the sleeping camp; Ashvatthama stops.",
+   "frame": "Painted 3D night: a timber and cloth stockade, a dark gate arch, two torches burning low, three chariots halting in the foreground.",
+   "motion": [
+    "0-8s: push in behind the chariots",
+    "8-14s: Ashvatthama's car stops; the horses shy"
+   ],
+   "sound": "Horses snort and stamp, torches hiss.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Kurukshetra/L_Kurukshetra",
+   "assets": {
+    "megascans": [
+     "MS-9c32351a",
+     "MS-81c6cba2"
+    ],
+    "built": [
+     "SM_krk_rank_chariot",
+     "UE-TorchFire"
+    ],
+    "freesound": [
+     "FS-848457",
+     "FS-675421"
+    ],
+    "india_pack": [
+     "torana"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "607-611",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E23-04-02",
+   "scene": "sc04",
+   "dur": 18,
+   "chars": [
+    "@gate_guardian"
+   ],
+   "beat": "twist",
+   "shot_type": "sacred",
+   "panel": "the_being_at_the_gate",
+   "camera": "Low angle wide, 24mm, locked",
+   "lens_mm": 24,
+   "camera_move": "locked",
+   "action": "A gigantic being guards the gate: the light of sun or moon, a tiger-skin round his loins and a black deer-skin above, a snake for a sacred thread, a thousand eyes, flames from mouth and eyes; out of the flames come hundreds of small Hrishikeshas with conch, disc and mace.",
+   "frame": "Locked low-angle frame: the guardian fills the gate, tiger-skin (plain hide, no blood), black deer-skin, a great snake across the chest and round the arm, a face set with many eyes, flame issuing from the mouth; tiny four-armed blue figures spill from the flames like sparks.",
+   "motion": [
+    "0-8s: the shape resolves out of the dark as its eyes open one by one",
+    "8-18s: flames breathe out; small blue figures with conch and disc drift up from them"
+   ],
+   "sound": "A deep sub-drone, fire breath, a choir of distant conches very low.",
+   "dialogue": [],
+   "grade": "S",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Kurukshetra/L_Kurukshetra",
+   "assets": {
+    "built": [
+     "PLAN-082",
+     "UE-Fab_Lord_Shiva",
+     "FX-sacred_ring"
+    ],
+    "freesound": [
+     "FS-266414",
+     "FS-528598"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "620-641",
+    "verdict": "changed"
+   }
+  },
+  {
+   "id": "E23-04-03",
+   "scene": "sc04",
+   "dur": 18,
+   "chars": [
+    "@ashvatthama",
+    "@gate_guardian"
+   ],
+   "beat": "action",
+   "shot_type": "action",
+   "panel": "weapons_swallowed",
+   "camera": "Wide to medium, 35mm, fast push-ins",
+   "lens_mm": 35,
+   "camera_move": "fast push-in",
+   "action": "Unshaken, Ashvatthama looses showers of celestial arrows; the being devours them like the undersea fire drinking the ocean. His dart shatters like a meteor; his sky-coloured sword with its golden hilt vanishes into the body like a mongoose into its hole; his great mace is swallowed too.",
+   "frame": "Ashvatthama LEFT on his car, drawing; the guardian RIGHT, arrows streaking into its open mouth and dissolving in flame.",
+   "motion": [
+    "0-6s: arrow shower drawn in 2D, swallowed in fire",
+    "6-12s: the dart breaks into falling sparks",
+    "12-18s: sword and mace thrown and gone; his hands empty"
+   ],
+   "sound": "Bowstring, arrow whoosh, fire swallowing; one meteor-crack for the dart; then quiet.",
+   "dialogue": [],
+   "grade": "S",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Kurukshetra/L_Kurukshetra",
+   "assets": {
+    "built": [
+     "FX-arrow_streak",
+     "UE-AbsorbtionFX",
+     "PLAN-020"
+    ],
+    "mixamo": [
+     "MX-Pro_Longbow_Pack_zip_standing_draw_arrow"
+    ],
+    "freesound": [
+     "FS-725074",
+     "FS-636081"
+    ],
+    "india_pack": [
+     "quiver"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "643-662",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E23-04-04",
+   "scene": "sc04",
+   "dur": 12,
+   "chars": [
+    "@krishna"
+   ],
+   "beat": "twist",
+   "shot_type": "sacred",
+   "panel": "sky_full_of_janardana",
+   "camera": "Extreme wide, 20mm, slow tilt up",
+   "lens_mm": 20,
+   "camera_move": "slow tilt up",
+   "action": "Weaponless, Ashvatthama looks up: the whole sky is crowded with images of Janardana.",
+   "frame": "Night sky over the gate filled edge to edge with small blue-gold figures of Krishna, all still, all facing down, lit softly from within; the gate black below.",
+   "motion": [
+    "0-12s: tilt up from his empty hands to the filled sky"
+   ],
+   "sound": "Silence, then a single high sustained tone.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Kurukshetra/L_Kurukshetra",
+   "assets": {
+    "built": [
+     "FX-sacred_ring",
+     "CAST-krishna"
+    ],
+    "freesound": [
+     "FS-868929"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "663-666",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E23-04-05",
+   "scene": "sc04",
+   "dur": 18,
+   "chars": [
+    "@ashvatthama"
+   ],
+   "beat": "resolution",
+   "shot_type": "hero_closeup",
+   "panel": "i_should_have_listened",
+   "camera": "Close-up, 85mm, slow push-in",
+   "lens_mm": 85,
+   "camera_move": "slow push-in",
+   "action": "Pale with grief, he recalls Kripa's words, reads the being as the fruit of his own sinful resolve, and decides to seek the protection of Mahadeva.",
+   "frame": "Ashvatthama's face drained of colour in the guardian's firelight, empty hands lifting slowly toward his chest.",
+   "motion": [
+    "0-10s: he speaks, shaken",
+    "10-18s: his hands come together; he looks up"
+   ],
+   "sound": "Low drone, fire breath behind him.",
+   "dialogue": [
+    {
+     "who": "@ashvatthama",
+     "line": "He that does not listen to friends who advise him must repent.",
+     "lang": "hi",
+     "lines": "667-670"
+    },
+    {
+     "who": "@ashvatthama",
+     "line": "I shall seek the protection of Mahadeva, the lord of Uma.",
+     "lang": "hi",
+     "lines": "701-705"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Kurukshetra/L_Kurukshetra",
+   "assets": {
+    "built": [
+     "PLAN-082"
+    ],
+    "freesound": [
+     "FS-473854"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "666-711",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E23-05-01",
+   "scene": "sc05",
+   "dur": 16,
+   "chars": [
+    "@ashvatthama"
+   ],
+   "beat": "setup",
+   "shot_type": "medium",
+   "panel": "hymn_to_shiva",
+   "camera": "Medium, 50mm, slow arc around him",
+   "lens_mm": 50,
+   "camera_move": "slow arc",
+   "action": "He alights from his car, joins his hands and praises Shiva under many names, offering the five elements of his body.",
+   "frame": "Ashvatthama kneeling on bare earth before the gate, hands joined, head bowed, the guardian's light behind him dimming.",
+   "motion": [
+    "0-8s: arc around him as he begins",
+    "8-16s: his voice rises; the ground in front of him begins to glow"
+   ],
+   "sound": "Murmured hymn under, fire breath fading.",
+   "dialogue": [
+    {
+     "who": "@ashvatthama",
+     "line": "I seek your protection, O god. I offer you the five elements of which my body is made.",
+     "lang": "hi",
+     "lines": "761-766"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Kurukshetra/L_Kurukshetra",
+   "assets": {
+    "mixamo": [
+     "MX-Kneeling_Idle_fbx_Kneeling_Idle"
+    ],
+    "freesound": [
+     "FS-454666"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "713-766",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E23-05-02",
+   "scene": "sc05",
+   "dur": 16,
+   "chars": [],
+   "beat": "twist",
+   "shot_type": "sacred",
+   "panel": "golden_altar_appears",
+   "camera": "Wide, 28mm, locked symmetrical",
+   "lens_mm": 28,
+   "camera_move": "locked",
+   "action": "A golden altar appears before him with a fire that fills every direction.",
+   "frame": "Locked symmetrical frame: a square golden altar on bare earth, a tall fire rising from it, light flooding the whole frame gold-white, the camp gate silhouetted behind.",
+   "motion": [
+    "0-6s: the altar rises out of light",
+    "6-16s: the fire climbs and spreads its glow to the edges of frame"
+   ],
+   "sound": "Fire ignition swell, then a steady deep roar.",
+   "dialogue": [],
+   "grade": "S",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Kurukshetra/L_Kurukshetra",
+   "assets": {
+    "built": [
+     "PLAN-082",
+     "UE-TorchFire"
+    ],
+    "freesound": [
+     "FS-534343",
+     "FS-636081"
+    ],
+    "india_pack": [
+     "havan_kund"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "768-772",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E23-05-03",
+   "scene": "sc05",
+   "dur": 16,
+   "chars": [],
+   "beat": "action",
+   "shot_type": "crowd",
+   "panel": "the_host_of_ganas",
+   "camera": "Wide, 24mm, slow lateral track",
+   "lens_mm": 24,
+   "camera_move": "slow lateral track",
+   "action": "Round the altar a host of strange beings gathers, faces of boars, jackals, horses, parrots and elephants, many-armed, playing drums, horns and cymbals, dancing and leaping.",
+   "frame": "A ring of tall and short beings in white robes with animal faces, drums and cymbals raised, dancing around the fire; kept wide, no faces in close-up.",
+   "motion": [
+    "0-8s: track along the dancing ring",
+    "8-16s: drums peak; they fall silent and turn toward Ashvatthama"
+   ],
+   "sound": "Drums, horns, cymbals, laughter and roars, then sudden silence.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Kurukshetra/L_Kurukshetra",
+   "assets": {
+    "built": [
+     "PLAN-082",
+     "PLAN-025"
+    ],
+    "freesound": [
+     "FS-609034",
+     "FS-679720"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "772-866",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E23-05-04",
+   "scene": "sc05",
+   "dur": 20,
+   "chars": [
+    "@ashvatthama"
+   ],
+   "beat": "twist",
+   "shot_type": "sacred",
+   "panel": "self_offering",
+   "camera": "Medium to wide, 50mm, slow push-in",
+   "lens_mm": 50,
+   "camera_move": "slow push-in",
+   "action": "With bows for fuel and arrows for ladles, he offers himself; he climbs the altar with raised hands and enters the fire.",
+   "frame": "Ashvatthama on the altar steps, bow laid on the fire, arms raised; then his figure as a black silhouette standing upright inside white-gold flame, unburnt.",
+   "motion": [
+    "0-10s: he lays his bow on the fire and speaks",
+    "10-20s: he climbs and steps into the flame; it closes white around his silhouette"
+   ],
+   "sound": "Fire roar, his voice, then only the fire.",
+   "dialogue": [
+    {
+     "who": "@ashvatthama",
+     "line": "I am about to pour my soul as an offering on this fire. Accept this victim, O lord.",
+     "lang": "hi",
+     "lines": "880-884"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Kurukshetra/L_Kurukshetra",
+   "assets": {
+    "built": [
+     "PLAN-082",
+     "FX-sun_fire"
+    ],
+    "freesound": [
+     "FS-534343"
+    ],
+    "india_pack": [
+     "havan_kund"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "868-891",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E23-05-05",
+   "scene": "sc05",
+   "dur": 22,
+   "chars": [
+    "@shiva",
+    "@ashvatthama"
+   ],
+   "beat": "resolution",
+   "shot_type": "sacred",
+   "panel": "mahadeva_enters_him",
+   "camera": "Locked symmetrical, 35mm, no move",
+   "lens_mm": 35,
+   "camera_move": "locked",
+   "action": "Mahadeva appears, smiling: none is dearer to him than Krishna, for whom he protected the Panchalas; but time has afflicted them. He gives Ashvatthama a polished sword and enters his body; Ashvatthama blazes with energy, unseen beings at his right and left.",
+   "frame": "Locked centre frame: Mahadeva standing in the fire, calm, smiling, ash-pale, crescent moon in his hair, trident at his side; Ashvatthama before him, then alone, glowing, a sword in his hand.",
+   "motion": [
+    "0-12s: Mahadeva speaks",
+    "12-17s: he hands down a sword and dissolves into Ashvatthama as light",
+    "17-22s: Ashvatthama turns toward the gate, a glow on his skin, faint shapes at his flanks"
+   ],
+   "sound": "Fire drops to a hush; Mahadeva's voice with a soft natural reverb; a low bell when he enters.",
+   "dialogue": [
+    {
+     "who": "@shiva",
+     "line": "None is dearer to me than Krishna. For him I protected the Panchalas.",
+     "lang": "hi",
+     "lines": "897-901"
+    },
+    {
+     "who": "@shiva",
+     "line": "But they have been afflicted by time. Their lives have run out.",
+     "lang": "hi",
+     "lines": "902-903"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Kurukshetra/L_Kurukshetra",
+   "assets": {
+    "built": [
+     "UE-Fab_Lord_Shiva",
+     "FX-sacred_ring",
+     "PLAN-020"
+    ],
+    "freesound": [
+     "FS-206041",
+     "FS-473854"
+    ],
+    "india_pack": [
+     "trishul"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "896-916",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E23-06-01",
+   "scene": "sc06",
+   "dur": 15,
+   "chars": [
+    "@ashvatthama",
+    "@kripa",
+    "@kritavarma"
+   ],
+   "beat": "setup",
+   "shot_type": "two_shot",
+   "panel": "career_like_yama",
+   "camera": "Medium, 50mm, locked",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "At the gate Ashvatthama whispers to Kripa and Kritavarma: he will go through the camp like Yama; let no man escape them.",
+   "frame": "Three heads close together in torchlight at the gate, Ashvatthama's face lit by his own faint glow, the two older men grim.",
+   "motion": [
+    "0-15s: locked; he whispers, they nod"
+   ],
+   "sound": "Whisper, torches, a horse shifting.",
+   "dialogue": [
+    {
+     "who": "@ashvatthama",
+     "line": "I shall enter the camp and go through it like Yama. See that no man escapes you.",
+     "lang": "hi",
+     "lines": "937-941"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Kurukshetra/L_Kurukshetra",
+   "assets": {
+    "built": [
+     "UE-TorchFire"
+    ],
+    "megascans": [
+     "MS-81c6cba2"
+    ],
+    "freesound": [
+     "FS-848457"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "932-941",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E23-06-02",
+   "scene": "sc06",
+   "dur": 14,
+   "chars": [],
+   "beat": "setup",
+   "shot_type": "establishing_wide",
+   "panel": "the_sleeping_camp",
+   "camera": "Extreme wide, 24mm, slow descending crane",
+   "lens_mm": 24,
+   "camera_move": "slow crane down",
+   "action": "The great camp asleep: rows of cloth tents, dying fires, sentries slumped at their posts.",
+   "frame": "Painted high wide of the Pandava and Panchala camp at night, hundreds of tents, a few low red fires, a river glint beyond, no figures readable.",
+   "motion": [
+    "0-14s: slow descending crane toward the near rows"
+   ],
+   "sound": "Sleepers' breathing, a horse, embers, a dog stirring.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Establishing wide: drive from our Unreal L_Kurukshetra camp (CMP) layout render, first frame and depth. Tents are instanced SM_krk_war_tent in 3D; nothing moves but smoke and fire, so no figures are generated.",
+   "matched_ue5_world": "/Game/Kurukshetra/L_Kurukshetra",
+   "assets": {
+    "built": [
+     "SM_krk_war_tent",
+     "SM_krk_war_tent_red",
+     "PLAN-066"
+    ],
+    "polyhaven": [
+     "PO-sabie_tent"
+    ],
+    "freesound": [
+     "FS-450573"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "946-949",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E23-06-03",
+   "scene": "sc06",
+   "dur": 14,
+   "chars": [
+    "@ashvatthama"
+   ],
+   "beat": "action",
+   "shot_type": "medium",
+   "panel": "where_there_was_no_door",
+   "camera": "Medium, 40mm, follow from behind",
+   "lens_mm": 40,
+   "camera_move": "follow",
+   "action": "He slips into the camp by a place where there is no door and moves very softly between the tents, guided by signs.",
+   "frame": "Ashvatthama's back sliding through a gap between two tent walls, sword low, firelight on the cloth, sleepers' feet visible under a flap.",
+   "motion": [
+    "0-7s: he slips through the gap",
+    "7-14s: he pauses, reads a standard, turns left"
+   ],
+   "sound": "Soft footfalls on earth, cloth brushing, breathing all around.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Kurukshetra/L_Kurukshetra",
+   "assets": {
+    "built": [
+     "SM_krk_war_tent"
+    ],
+    "megascans": [
+     "MS-fa9afaf9",
+     "MS-be894417"
+    ],
+    "freesound": [
+     "FS-556789"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "944-946",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E23-06-04",
+   "scene": "sc06",
+   "dur": 16,
+   "chars": [
+    "@ashvatthama",
+    "@dhrishtadyumna"
+   ],
+   "beat": "twist",
+   "shot_type": "insert",
+   "panel": "shadow_on_the_tent",
+   "camera": "Wide on the tent wall, 35mm, locked",
+   "lens_mm": 35,
+   "camera_move": "locked",
+   "action": "Outside Dhrishtadyumna's tent we see only the cloth: a lamp within throws the shadow of a man asleep on a bed strewn with flowers; a second, standing shadow enters and the sleeper rises.",
+   "frame": "A pale cloth tent wall lit gold from inside, the shadow of a bed with flower wreaths and incense smoke, a tall shadow entering from the right.",
+   "motion": [
+    "0-8s: the sleeping shadow; incense smoke curls across",
+    "8-16s: the tall shadow enters; the sleeper starts up; the two shapes close and the lamp shakes"
+   ],
+   "sound": "Incense hiss, a lamp chain tick, a sharp intake of breath.",
+   "dialogue": [],
+   "grade": "S",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Kurukshetra/L_Kurukshetra",
+   "assets": {
+    "built": [
+     "SM_krk_war_tent"
+    ],
+    "polyhaven": [
+     "PO-vintage_oil_lamp"
+    ],
+    "freesound": [
+     "FS-166555"
+    ],
+    "india_pack": [
+     "deepam"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "949-958",
+    "verdict": "dramatised"
+   }
+  },
+  {
+   "id": "E23-06-05",
+   "scene": "sc06",
+   "dur": 20,
+   "chars": [
+    "@dhrishtadyumna",
+    "@ashvatthama"
+   ],
+   "beat": "accident",
+   "shot_type": "insert",
+   "panel": "the_lamp_goes_out",
+   "camera": "Insert, 85mm, locked on the lamp",
+   "lens_mm": 85,
+   "camera_move": "locked",
+   "action": "We stay on the lamp flame inside the tent. Off screen, Dhrishtadyumna asks to die by a weapon; Ashvatthama refuses. The lamp tips and goes out. Nothing of the killing is shown.",
+   "frame": "Close on a clay oil lamp on a low stand, flame shuddering, cloth wall beyond; a silk sheet edge in soft focus.",
+   "motion": [
+    "0-12s: the two voices off screen over the trembling flame",
+    "12-16s: the stand tips; the flame gutters",
+    "16-20s: black; silence"
+   ],
+   "sound": "Breath and struggle muffled, two voices, the lamp falling, then total silence.",
+   "dialogue": [
+    {
+     "who": "@dhrishtadyumna",
+     "line": "Teacher's son, slay me with a weapon. Do not delay. Let me go to the worlds of the righteous.",
+     "lang": "hi",
+     "lines": "964-966"
+    },
+    {
+     "who": "@ashvatthama",
+     "line": "There are no worlds for those who slay their teachers. You do not deserve a weapon.",
+     "lang": "hi",
+     "lines": "973-975"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Kurukshetra/L_Kurukshetra",
+   "assets": {
+    "polyhaven": [
+     "PO-vintage_oil_lamp"
+    ],
+    "freesound": [
+     "FS-491178"
+    ],
+    "india_pack": [
+     "deepam"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "958-976",
+    "verdict": "dramatised"
+   }
+  },
+  {
+   "id": "E23-06-06",
+   "scene": "sc06",
+   "dur": 16,
+   "chars": [
+    "@ashvatthama"
+   ],
+   "beat": "reaction",
+   "shot_type": "medium",
+   "panel": "the_women_utter_no_cry",
+   "camera": "Medium, 50mm, locked then cut",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "His wives and guards, awake in the tent's far corner, think the attacker is no human and cannot cry out. Outside, Ashvatthama mounts his car and roars to every quarter.",
+   "frame": "Faces of two women and a guard in the faint light of a second lamp, frozen, looking off screen at something we never see; cut to Ashvatthama's silhouette on his chariot outside, head thrown back.",
+   "motion": [
+    "0-9s: the frozen faces, eyes wide, mouths closed",
+    "9-16s: exterior: his roar; his car rolls on into the dark"
+   ],
+   "sound": "Silence inside; then the roar outside, wheels.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Kurukshetra/L_Kurukshetra",
+   "assets": {
+    "built": [
+     "SM_krk_rank_chariot",
+     "PLAN-025"
+    ],
+    "freesound": [
+     "FS-265554"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "977-986",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E23-07-01",
+   "scene": "sc07",
+   "dur": 14,
+   "chars": [
+    "@ashvatthama"
+   ],
+   "beat": "action",
+   "shot_type": "wide_action",
+   "panel": "the_wail_and_the_rudrastra",
+   "camera": "Wide, 28mm, locked",
+   "lens_mm": 28,
+   "camera_move": "locked",
+   "action": "The women's wail rises; warriors wake and arm and surround him; a red flare of the Rudra weapon washes over the tent walls and their shadows drop away below frame.",
+   "frame": "A row of tents in the dark, armed shadows running across the cloth toward one point; then a red-violet light flooding the cloth from behind.",
+   "motion": [
+    "0-7s: the wail; running shadows on the cloth",
+    "7-14s: red flare; the shadows sink out of frame; dark again"
+   ],
+   "sound": "Wail, shouts, armour, one sustained red-light hum, then quiet.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Kurukshetra/L_Kurukshetra",
+   "assets": {
+    "built": [
+     "SM_krk_war_tent",
+     "FX-flash",
+     "PLAN-025"
+    ],
+    "freesound": [
+     "FS-743129",
+     "FS-764265"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "988-999",
+    "verdict": "changed"
+   }
+  },
+  {
+   "id": "E23-07-02",
+   "scene": "sc07",
+   "dur": 16,
+   "chars": [],
+   "beat": "setup",
+   "shot_type": "medium",
+   "panel": "five_tents_five_lamps",
+   "camera": "Medium wide, 35mm, slow lateral track",
+   "lens_mm": 35,
+   "camera_move": "slow lateral track",
+   "action": "In five tents side by side, the five sons of Draupadi wake at the noise, take their bows and shoot at Drona's son without fear.",
+   "frame": "Five pale tents in a row, each lit by one lamp, five young silhouettes springing up with bows and drawing; arrows drawn as thin 2D streaks out to frame right.",
+   "motion": [
+    "0-8s: track along the five lit tents as they wake",
+    "8-16s: five bows drawn and loosed together"
+   ],
+   "sound": "Five bowstrings, arrow whoosh, young voices shouting a name.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Kurukshetra/L_Kurukshetra",
+   "assets": {
+    "built": [
+     "SM_krk_war_tent",
+     "FX-arrow_streak"
+    ],
+    "mixamo": [
+     "MX-Longbow_Aiming_Pack_zip_standing_idle_01"
+    ],
+    "freesound": [
+     "FS-725074"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "1028-1034",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E23-07-03",
+   "scene": "sc07",
+   "dur": 16,
+   "chars": [
+    "@ashvatthama"
+   ],
+   "beat": "accident",
+   "shot_type": "action",
+   "panel": "shield_of_a_thousand_moons",
+   "camera": "Medium, 50mm, tracking right to left",
+   "lens_mm": 50,
+   "camera_move": "tracking",
+   "action": "He leaps from the terrace of his car with his shield of a thousand moons and his gold sword. His shadow passes along the five tents and, one by one, the five lamps go out.",
+   "frame": "The shield's thousand small moons flashing in torchlight, then the row of five lit tents seen from outside, a single tall shadow moving along them.",
+   "motion": [
+    "0-5s: the shield flashes, he lands",
+    "5-16s: track right to left along the row; one lamp after another goes dark, each with a cut of sound"
+   ],
+   "sound": "Sword whoosh and shield ring, then five separate silences after five lamps.",
+   "dialogue": [],
+   "grade": "S",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Kurukshetra/L_Kurukshetra",
+   "assets": {
+    "built": [
+     "PLAN-020",
+     "SM_krk_war_tent"
+    ],
+    "mixamo": [
+     "MX-Sword_and_Shield_Pack_zip_sheath_sword_1"
+    ],
+    "freesound": [
+     "FS-611766",
+     "FS-491178"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "1035-1061",
+    "verdict": "changed"
+   }
+  },
+  {
+   "id": "E23-07-04",
+   "scene": "sc07",
+   "dur": 15,
+   "chars": [
+    "@shikhandi",
+    "@ashvatthama"
+   ],
+   "beat": "action",
+   "shot_type": "action",
+   "panel": "shikhandi_last_arrow",
+   "camera": "Medium, 50mm, locked on cloth then whip",
+   "lens_mm": 50,
+   "camera_move": "whip pan",
+   "action": "Shikhandi leads the Prabhadrakas against him and puts an arrow between his brows; in rage Ashvatthama closes on him. On the tent cloth we see Shikhandi's shadow draw and loose; the tall shadow comes on; the cloth goes dark.",
+   "frame": "Shikhandi's shadow LEFT on a broad tent wall at full draw, the tall shadow RIGHT staggering back from the arrow, then lunging.",
+   "motion": [
+    "0-6s: Shikhandi draws and looses; the tall shadow's head snaps back",
+    "6-11s: whip to the cloth's far end as the tall shadow comes on",
+    "11-15s: the lamp behind the cloth dies; dark"
+   ],
+   "sound": "Bowstring, a hard ring as the arrow strikes, a roar, then silence.",
+   "dialogue": [],
+   "grade": "S",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Kurukshetra/L_Kurukshetra",
+   "assets": {
+    "built": [
+     "FX-arrow_streak",
+     "SM_krk_war_tent_red"
+    ],
+    "freesound": [
+     "FS-323079",
+     "FS-725074"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "1061-1068",
+    "verdict": "changed"
+   }
+  },
+  {
+   "id": "E23-07-05",
+   "scene": "sc07",
+   "dur": 12,
+   "chars": [],
+   "beat": "reaction",
+   "shot_type": "insert",
+   "panel": "bows_on_the_earth",
+   "camera": "Insert, 85mm, slow push",
+   "lens_mm": 85,
+   "camera_move": "slow push-in",
+   "action": "Silence: bows lie on the earth with their strings slack, moonlight on the wood.",
+   "frame": "Low insert on trampled earth: two unstrung bows and a quiver on their sides, a single white flower fallen beside them, moonlight; no bodies, no blood.",
+   "motion": [
+    "0-12s: slow push along the bows"
+   ],
+   "sound": "Nothing but wind and a distant horse.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Kurukshetra/L_Kurukshetra",
+   "assets": {
+    "built": [
+     "PLAN-020"
+    ],
+    "megascans": [
+     "MS-229dfc91"
+    ],
+    "freesound": [
+     "FS-593126"
+    ],
+    "india_pack": [
+     "quiver"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "1066-1068",
+    "verdict": "dramatised"
+   }
+  },
+  {
+   "id": "E23-07-06",
+   "scene": "sc07",
+   "dur": 12,
+   "chars": [
+    "@ashvatthama"
+   ],
+   "beat": "reaction",
+   "shot_type": "hero_closeup",
+   "panel": "like_yama",
+   "camera": "Close-up, 85mm, locked, firelight",
+   "lens_mm": 85,
+   "camera_move": "locked",
+   "action": "Ashvatthama in the firelight, filled with Shiva's energy, going on through the camp like Yama himself.",
+   "frame": "Ashvatthama's face side-lit by a tent fire, eyes blank and burning, sweat and soot, the brow jewel a cold point.",
+   "motion": [
+    "0-12s: locked; he turns his head toward the next row"
+   ],
+   "sound": "Low drone, his breathing, fire.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Kurukshetra/L_Kurukshetra",
+   "assets": {
+    "built": [
+     "PLAN-020"
+    ],
+    "freesound": [
+     "FS-266414"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "1028-1031",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E23-08-01",
+   "scene": "sc08",
+   "dur": 18,
+   "chars": [],
+   "beat": "twist",
+   "shot_type": "insert",
+   "panel": "kalaratri_on_the_cloth",
+   "camera": "Wide on a long tent wall, 35mm, slow track with her",
+   "lens_mm": 35,
+   "camera_move": "slow track",
+   "action": "The warriors see the Night of Death: the shadow of an elderly woman in a single cloth, noose in hand, singing low, leading men, horses and elephants tied on one long cord. They know her from their dreams.",
+   "frame": "A long cloth wall lit red from behind; on it the silhouette of an old woman with a noose, a cord trailing back to a line of tied shadow figures of men, horses, an elephant.",
+   "motion": [
+    "0-10s: track with her shadow along the wall",
+    "10-18s: the cord of shadows passes; a soldier's face in the foreground, recognising her"
+   ],
+   "sound": "A low female chant, the cord dragging, a soldier's breath.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Kurukshetra/L_Kurukshetra",
+   "assets": {
+    "built": [
+     "PLAN-082",
+     "SM_krk_war_tent_red"
+    ],
+    "freesound": [
+     "FS-743129",
+     "FS-545718"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "1076-1092",
+    "verdict": "changed"
+   }
+  },
+  {
+   "id": "E23-08-02",
+   "scene": "sc08",
+   "dur": 16,
+   "chars": [],
+   "beat": "accident",
+   "shot_type": "wide_action",
+   "panel": "the_blind_panic",
+   "camera": "Wide, 24mm, handheld",
+   "lens_mm": 24,
+   "camera_move": "handheld",
+   "action": "Panic in the dark: elephants and horses break loose, men wake into smoke and strike at one another without knowing, calling the names of fathers and sons.",
+   "frame": "Smoke between tent rows, running silhouettes, a loose horse crossing frame, an elephant's dark mass, no faces readable.",
+   "motion": [
+    "0-8s: handheld into the smoke",
+    "8-16s: a loose horse rears through; voices calling names"
+   ],
+   "sound": "Commotion, horses, an elephant trumpet, names called in the dark.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Kurukshetra/L_Kurukshetra",
+   "assets": {
+    "built": [
+     "SM_krk_horse_white",
+     "SM_krk_war_elephant",
+     "PLAN-025"
+    ],
+    "freesound": [
+     "FS-764265",
+     "FS-818986",
+     "FS-435530"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "1130-1160",
+    "verdict": "dramatised"
+   }
+  },
+  {
+   "id": "E23-08-03",
+   "scene": "sc08",
+   "dur": 16,
+   "chars": [
+    "@kripa",
+    "@kritavarma"
+   ],
+   "beat": "twist",
+   "shot_type": "medium",
+   "panel": "the_gate_holds",
+   "camera": "Medium wide, 35mm, locked from inside the gate",
+   "lens_mm": 35,
+   "camera_move": "locked",
+   "action": "At the gate Kripa and Kritavarma stand on their cars. Men escaping without weapons, hair loose, come with joined hands; the two give no quarter. We cut on their raised bows.",
+   "frame": "From inside the camp, looking out: the gate arch, two torches, two chariot silhouettes beyond it with bows raised; in the foreground the backs of men with joined hands.",
+   "motion": [
+    "0-8s: the fugitives' shadows reach the gate",
+    "8-14s: two bows come up",
+    "14-16s: cut on the draw, to black"
+   ],
+   "sound": "Running feet stop; pleading breath; two bows creak; cut to silence.",
+   "dialogue": [],
+   "grade": "S",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Kurukshetra/L_Kurukshetra",
+   "assets": {
+    "built": [
+     "SM_krk_rank_chariot",
+     "UE-TorchFire",
+     "PLAN-025"
+    ],
+    "freesound": [
+     "FS-124369",
+     "FS-764102"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "1166-1172",
+    "verdict": "changed"
+   }
+  },
+  {
+   "id": "E23-08-04",
+   "scene": "sc08",
+   "dur": 12,
+   "chars": [
+    "@kripa"
+   ],
+   "beat": "reaction",
+   "shot_type": "hero_closeup",
+   "panel": "the_teacher_at_the_gate",
+   "camera": "Close-up, 85mm, locked",
+   "lens_mm": 85,
+   "camera_move": "locked",
+   "action": "Kripa, who argued that killing sleeping men is a sin, holds the gate.",
+   "frame": "Kripa's face in torchlight, eyes fixed on something below frame, no expression he will allow.",
+   "motion": [
+    "0-12s: locked; one long blink"
+   ],
+   "sound": "Torch hiss, his breathing; the drone holds one note.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Kurukshetra/L_Kurukshetra",
+   "assets": {
+    "built": [
+     "UE-TorchFire"
+    ],
+    "freesound": [
+     "FS-473854"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "1166-1172",
+    "verdict": "dramatised"
+   }
+  },
+  {
+   "id": "E23-08-05",
+   "scene": "sc08",
+   "dur": 18,
+   "chars": [],
+   "beat": "resolution",
+   "shot_type": "establishing_wide",
+   "panel": "fire_in_three_places",
+   "camera": "Extreme wide, 20mm, locked",
+   "lens_mm": 20,
+   "camera_move": "locked",
+   "action": "To please Drona's son, the two set fire to the camp in three places.",
+   "frame": "Painted extreme wide from a low rise outside: the dark camp with three great columns of fire and smoke rising into a starless sky; tiny gate torches.",
+   "motion": [
+    "0-18s: locked; the three fires grow and lean in the wind"
+   ],
+   "sound": "Distant roar of fire, far cries, wind.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Establishing wide: drive from our Unreal L_Kurukshetra camp render with the three Niagara fire columns (PLAN-082) baked into the first frame; AI adds only smoke and flicker motion. No figures.",
+   "matched_ue5_world": "/Game/Kurukshetra/L_Kurukshetra",
+   "assets": {
+    "built": [
+     "PLAN-082",
+     "PLAN-066"
+    ],
+    "megascans": [
+     "MS-06a51e44"
+    ],
+    "freesound": [
+     "FS-534343",
+     "FS-809834"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "1173-1174",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E23-09-01",
+   "scene": "sc09",
+   "dur": 12,
+   "chars": [],
+   "beat": "transition",
+   "shot_type": "sky",
+   "panel": "dawn_over_the_smoke",
+   "camera": "Wide, 28mm, slow tilt down",
+   "lens_mm": 28,
+   "camera_move": "slow tilt down",
+   "action": "Dawn: pale gold light through flattened smoke over the camp.",
+   "frame": "Painted dawn sky of pale gold and grey, smoke columns bent by wind, the first birds crossing high.",
+   "motion": [
+    "0-12s: tilt down from the sky to the smoke line"
+   ],
+   "sound": "Morning birds, a far crackle, wind.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Sky plate: drive from our Blender painted dawn matte (first frame); smoke columns are our Unreal sim render underneath. No characters.",
+   "matched_ue5_world": "/Game/Kurukshetra/L_Kurukshetra",
+   "assets": {
+    "polyhaven": [
+     "PO-sabie_tent"
+    ],
+    "built": [
+     "PLAN-082"
+    ],
+    "freesound": [
+     "FS-801117",
+     "FS-593126"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "1268, 1287-1290",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E23-09-02",
+   "scene": "sc09",
+   "dur": 16,
+   "chars": [
+    "@ashvatthama"
+   ],
+   "beat": "setup",
+   "shot_type": "medium",
+   "panel": "hand_and_sword_as_one",
+   "camera": "Medium, 50mm, walking backward with him",
+   "lens_mm": 50,
+   "camera_move": "tracking",
+   "action": "Ashvatthama walks out of the camp; his hand and sword seem grown into one. He has forgotten his grief for his father.",
+   "frame": "Ashvatthama emerging from smoke, his sword hand blackened with soot and ash to the elbow, the hilt fixed in his grip, his face calm and empty.",
+   "motion": [
+    "0-8s: he walks out of the smoke toward camera",
+    "8-16s: he stops; tries to open his hand; it will not"
+   ],
+   "sound": "Footsteps on ash, the sword scraping his armour, birds.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Kurukshetra/L_Kurukshetra",
+   "assets": {
+    "built": [
+     "PLAN-020"
+    ],
+    "megascans": [
+     "MS-dc84b63d"
+    ],
+    "freesound": [
+     "FS-705738"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "1268-1276",
+    "verdict": "changed"
+   }
+  },
+  {
+   "id": "E23-09-03",
+   "scene": "sc09",
+   "dur": 16,
+   "chars": [
+    "@ashvatthama",
+    "@kripa",
+    "@kritavarma"
+   ],
+   "beat": "resolution",
+   "shot_type": "medium",
+   "panel": "good_luck",
+   "camera": "Medium wide, 35mm, slow arc",
+   "lens_mm": 35,
+   "camera_move": "slow arc",
+   "action": "The three meet outside the gate, say 'Good luck!' and embrace; the two tell him of the men they killed at the gate.",
+   "frame": "Three soot-darkened figures embracing beside two chariots, smoke behind them, dawn light on their shoulders.",
+   "motion": [
+    "0-8s: Kripa and Kritavarma come to him",
+    "8-16s: they embrace; arc around the three"
+   ],
+   "sound": "Armour against armour, the three voices together.",
+   "dialogue": [
+    {
+     "who": "@kripa",
+     "line": "Good luck!",
+     "lang": "hi",
+     "lines": "1310"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Kurukshetra/L_Kurukshetra",
+   "assets": {
+    "built": [
+     "SM_krk_rank_chariot",
+     "SM_krk_horse_team_dark"
+    ],
+    "freesound": [
+     "FS-681489"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "1282-1311",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E23-09-04",
+   "scene": "sc09",
+   "dur": 16,
+   "chars": [
+    "@ashvatthama"
+   ],
+   "beat": "twist",
+   "shot_type": "hero_closeup",
+   "panel": "all_the_panchalas_slain",
+   "camera": "Close-up, 85mm, locked",
+   "lens_mm": 85,
+   "camera_move": "locked",
+   "action": "He tells them all the Panchalas and all the sons of Draupadi are slain, and urges them to the king, if he still lives.",
+   "frame": "Ashvatthama's face in low dawn light, soot on the cheek, a bright almost happy look that is worse than rage.",
+   "motion": [
+    "0-16s: locked; he speaks, then looks off toward the field"
+   ],
+   "sound": "Wind, horses stamping.",
+   "dialogue": [
+    {
+     "who": "@ashvatthama",
+     "line": "All the Panchalas are slain, and all the sons of Draupadi.",
+     "lang": "hi",
+     "lines": "1312-1313"
+    },
+    {
+     "who": "@ashvatthama",
+     "line": "Let us go to the king. If he still lives, we will give him this news.",
+     "lang": "hi",
+     "lines": "1315-1316"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Kurukshetra/L_Kurukshetra",
+   "assets": {
+    "freesound": [
+     "FS-593126"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "1312-1316",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E23-10-01",
+   "scene": "sc10",
+   "dur": 15,
+   "chars": [
+    "@duryodhana"
+   ],
+   "beat": "setup",
+   "shot_type": "wide_action",
+   "panel": "beasts_at_the_edge",
+   "camera": "Wide, 28mm, slow push-in",
+   "lens_mm": 28,
+   "camera_move": "slow push-in",
+   "action": "Duryodhana lies where he fell, his thighs broken, keeping off the wolves and hyenas that wait at the edge of the light.",
+   "frame": "Painted 3D wide at first light: the king on trampled earth near a lake, his lower body covered by his fallen red cloth, his mace beside him; at the frame edges, eyes glinting low in the grass. No wound, no blood.",
+   "motion": [
+    "0-8s: slow push toward him",
+    "8-15s: he lifts an arm; the eyes draw back"
+   ],
+   "sound": "Low growls off screen, his laboured breath, wind on water.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Kurukshetra/L_Kurukshetra",
+   "assets": {
+    "built": [
+     "CAST-duryodhana",
+     "SM_krk_gada",
+     "PLAN-079"
+    ],
+    "megascans": [
+     "MS-08b448e0"
+    ],
+    "freesound": [
+     "FS-730209",
+     "FS-593126"
+    ],
+    "india_pack": [
+     "gada"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "1323-1332",
+    "verdict": "changed"
+   }
+  },
+  {
+   "id": "E23-10-02",
+   "scene": "sc10",
+   "dur": 16,
+   "chars": [
+    "@ashvatthama",
+    "@kripa",
+    "@kritavarma",
+    "@duryodhana"
+   ],
+   "beat": "reaction",
+   "shot_type": "medium",
+   "panel": "altar_with_three_fires",
+   "camera": "Top-down to medium, 35mm, crane down",
+   "lens_mm": 35,
+   "camera_move": "crane down",
+   "action": "The three leap down and sit around him like three fires around an altar, weeping, and wipe his face with their hands.",
+   "frame": "From above: the king lying, the three seated around him in a triangle, dawn light on them; crane down to their faces.",
+   "motion": [
+    "0-8s: top-down, the triangle forms",
+    "8-16s: crane down; Kripa wipes the king's face"
+   ],
+   "sound": "Weeping held back, breath, birds.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Kurukshetra/L_Kurukshetra",
+   "assets": {
+    "built": [
+     "CAST-duryodhana"
+    ],
+    "mixamo": [
+     "MX-Kneeling_Idle_fbx_Kneeling_Idle",
+     "MX-Crying_fbx_Crying"
+    ],
+    "freesound": [
+     "FS-801117"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "1333-1343",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E23-10-03",
+   "scene": "sc10",
+   "dur": 18,
+   "chars": [
+    "@ashvatthama",
+    "@duryodhana"
+   ],
+   "beat": "twist",
+   "shot_type": "two_shot",
+   "panel": "only_seven_alive",
+   "camera": "Two-shot, 50mm, locked",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "Ashvatthama bends to the king's ear: only seven live on the Pandava side and three on theirs; the sons of Draupadi are slain; the Pandavas are childless.",
+   "frame": "Ashvatthama leaning over Duryodhana's face, lips near his ear, the king's eyes closed, dawn rim light.",
+   "motion": [
+    "0-18s: locked; he speaks; on 'childless' the king's eyes open"
+   ],
+   "sound": "His whisper close, wind.",
+   "dialogue": [
+    {
+     "who": "@ashvatthama",
+     "line": "On their side only seven are alive: the five brothers, Vasudeva and Satyaki. On ours, only we three.",
+     "lang": "hi",
+     "lines": "1447-1450"
+    },
+    {
+     "who": "@ashvatthama",
+     "line": "All the sons of Draupadi are slain. The Pandavas are childless.",
+     "lang": "hi",
+     "lines": "1451-1455"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Kurukshetra/L_Kurukshetra",
+   "assets": {
+    "built": [
+     "CAST-duryodhana"
+    ],
+    "freesound": [
+     "FS-593126"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "1444-1460",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E23-10-04",
+   "scene": "sc10",
+   "dur": 20,
+   "chars": [
+    "@duryodhana"
+   ],
+   "beat": "twist",
+   "shot_type": "hero_closeup",
+   "panel": "equal_to_indra",
+   "camera": "Close-up, 85mm, very slow push-in",
+   "lens_mm": 85,
+   "camera_move": "slow push-in",
+   "action": "Duryodhana, pleased, regains his senses: what Bhishma, Karna and Drona could not do, they have done; he counts himself equal to Indra; they will all meet in heaven.",
+   "frame": "Duryodhana's face on the earth, grey with pain, crown gone, the moustache and proud eyes still his, a small smile forming.",
+   "motion": [
+    "0-14s: he speaks with effort, the smile growing",
+    "14-20s: he falls silent, eyes on the sky"
+   ],
+   "sound": "His voice thin and close; a drone enters very low.",
+   "dialogue": [
+    {
+     "who": "@duryodhana",
+     "line": "What Ganga's son, Karna and your father could not do, you have done.",
+     "lang": "hi",
+     "lines": "1461-1463"
+    },
+    {
+     "who": "@duryodhana",
+     "line": "I count myself equal to Indra. We shall all meet again in heaven.",
+     "lang": "hi",
+     "lines": "1465-1467"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Kurukshetra/L_Kurukshetra",
+   "assets": {
+    "built": [
+     "CAST-duryodhana"
+    ],
+    "freesound": [
+     "FS-473854"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "1461-1467",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E23-10-05",
+   "scene": "sc10",
+   "dur": 16,
+   "chars": [
+    "@ashvatthama",
+    "@kripa",
+    "@kritavarma",
+    "@duryodhana"
+   ],
+   "beat": "resolution",
+   "shot_type": "medium",
+   "panel": "the_king_dies_content",
+   "camera": "Medium wide, 35mm, slow crane up",
+   "lens_mm": 35,
+   "camera_move": "slow crane up",
+   "action": "He gives up his life content; the light lifts from his face. The three embrace him again, gaze at him, and mount their cars.",
+   "frame": "The dawn sun rising behind the group, a column of pale gold light lifting from the king's still face; the three standing, then turning to their chariots.",
+   "motion": [
+    "0-8s: the light leaves his face (death shown by light only)",
+    "8-16s: crane up as the three mount and go"
+   ],
+   "sound": "A single soft bell, then wheels moving off.",
+   "dialogue": [],
+   "grade": "S",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Kurukshetra/L_Kurukshetra",
+   "assets": {
+    "built": [
+     "CAST-duryodhana",
+     "FX-sacred_ring",
+     "SM_krk_rank_chariot"
+    ],
+    "freesound": [
+     "FS-206041",
+     "FS-681489"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "1470-1477",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E23-11-01",
+   "scene": "sc11",
+   "dur": 16,
+   "chars": [
+    "@panchala_charioteer",
+    "@yudhishthira"
+   ],
+   "beat": "hook",
+   "shot_type": "two_shot",
+   "panel": "the_charioteers_news",
+   "camera": "Two-shot, 50mm, locked",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "On the Oghavati bank, where the Pandavas spent the night outside the camp, Dhrishtadyumna's charioteer, ash on his face, brings the news.",
+   "frame": "Riverbank at dawn, a few small tents and horses; the charioteer RIGHT, kneeling, soot-streaked; Yudhishthira LEFT, standing, still.",
+   "motion": [
+    "0-16s: locked; the charioteer speaks; Yudhishthira does not move"
+   ],
+   "sound": "River, a horse, the messenger's ragged breath.",
+   "dialogue": [
+    {
+     "who": "@panchala_charioteer",
+     "line": "The sons of Draupadi are slain, with all the children of Drupada, while they slept.",
+     "lang": "hi",
+     "lines": "1501-1503"
+    },
+    {
+     "who": "@panchala_charioteer",
+     "line": "I alone have escaped, O king.",
+     "lang": "hi",
+     "lines": "1508-1509"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Kurukshetra/L_Kurukshetra",
+   "assets": {
+    "built": [
+     "CAST-yudhishthira"
+    ],
+    "megascans": [
+     "MS-7be376a0"
+    ],
+    "freesound": [
+     "FS-622686",
+     "FS-479726"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "B09 8366-8375, 1492-1504",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E23-11-02",
+   "scene": "sc11",
+   "dur": 14,
+   "chars": [
+    "@yudhishthira",
+    "@satyaki",
+    "@bhima",
+    "@arjuna",
+    "@nakula",
+    "@sahadeva"
+   ],
+   "beat": "reaction",
+   "shot_type": "medium",
+   "panel": "the_king_falls",
+   "camera": "Medium, 35mm, handheld",
+   "lens_mm": 35,
+   "camera_move": "handheld",
+   "action": "Yudhishthira falls to the earth; Satyaki holds him; Bhima, Arjuna and the twins reach for him.",
+   "frame": "Yudhishthira crumpling, Satyaki catching him under the arms, four brothers' hands reaching in from frame edges.",
+   "motion": [
+    "0-6s: he falls",
+    "6-14s: Satyaki holds him; the brothers kneel around"
+   ],
+   "sound": "A body falling onto earth, armour, sharp breaths.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Kurukshetra/L_Kurukshetra",
+   "assets": {
+    "built": [
+     "CAST-yudhishthira",
+     "CAST-bhima",
+     "CAST-arjuna",
+     "CAST-nakula",
+     "CAST-sahadeva"
+    ],
+    "mixamo": [
+     "MX-Falling_Down_fbx_Falling_Down"
+    ],
+    "freesound": [
+     "FS-764102"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "1505-1509",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E23-11-03",
+   "scene": "sc11",
+   "dur": 14,
+   "chars": [
+    "@yudhishthira",
+    "@nakula"
+   ],
+   "beat": "twist",
+   "shot_type": "hero_closeup",
+   "panel": "vanquished_in_victory",
+   "camera": "Close-up, 85mm, locked",
+   "lens_mm": 85,
+   "camera_move": "locked",
+   "action": "Yudhishthira: having vanquished the foe, we ourselves are vanquished. He sends Nakula for Draupadi.",
+   "frame": "Yudhishthira's face against Satyaki's shoulder, eyes open and wet, the gold crown askew.",
+   "motion": [
+    "0-14s: locked; he speaks; Nakula's shoulder passes out of frame"
+   ],
+   "sound": "River, a held breath.",
+   "dialogue": [
+    {
+     "who": "@yudhishthira",
+     "line": "Having vanquished the foe, we ourselves have been vanquished.",
+     "lang": "hi",
+     "lines": "1520"
+    },
+    {
+     "who": "@yudhishthira",
+     "line": "Nakula, go and bring Draupadi here.",
+     "lang": "hi",
+     "lines": "1592-1593"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Kurukshetra/L_Kurukshetra",
+   "assets": {
+    "built": [
+     "CAST-yudhishthira"
+    ],
+    "freesound": [
+     "FS-622686"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "1519-1593",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E23-11-04",
+   "scene": "sc11",
+   "dur": 14,
+   "chars": [],
+   "beat": "transition",
+   "shot_type": "establishing_wide",
+   "panel": "the_burned_camp",
+   "camera": "Extreme wide, 24mm, slow push-in",
+   "lens_mm": 24,
+   "camera_move": "slow push-in",
+   "action": "The camp in morning light: rows of burned tent frames, smoke lying low, crows circling far above.",
+   "frame": "Painted high wide of the burned camp, blackened tent frames in rows, low smoke, a grey sky, a small group of figures entering at the far gate.",
+   "motion": [
+    "0-14s: slow push toward the gate"
+   ],
+   "sound": "Wind, crows very high, embers ticking.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Establishing wide: drive from our Unreal L_Kurukshetra burned-camp variant render (depth + first frame). The small group at the gate is a 3D layer; no faces; no bodies anywhere in frame.",
+   "matched_ue5_world": "/Game/Kurukshetra/L_Kurukshetra",
+   "assets": {
+    "built": [
+     "SM_krk_war_tent",
+     "PLAN-066"
+    ],
+    "megascans": [
+     "MS-06a51e44",
+     "MS-dc84b63d"
+    ],
+    "freesound": [
+     "FS-661261",
+     "FS-593126"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "1594-1600",
+    "verdict": "changed"
+   }
+  },
+  {
+   "id": "E23-11-05",
+   "scene": "sc11",
+   "dur": 17,
+   "chars": [
+    "@yudhishthira"
+   ],
+   "beat": "resolution",
+   "shot_type": "medium",
+   "panel": "empty_sleeping_mats",
+   "camera": "Medium, 50mm, slow track left to right",
+   "lens_mm": 50,
+   "camera_move": "slow track",
+   "action": "Yudhishthira walks between rows of empty sleeping mats: a folded cloth, a wilted flower wreath, an unstrung bow on each; five mats lie side by side with five bows. He falls to his knees.",
+   "frame": "Morning light under burned canopies: rows of reed sleeping mats, empty, each with a bow laid across it; five mats together, five bows, five withered garlands; Yudhishthira's legs entering frame.",
+   "motion": [
+    "0-10s: track along the mats with him",
+    "10-17s: he reaches the five; he goes down to his knees"
+   ],
+   "sound": "Footsteps on ash, cloth flapping on a burned frame, then nothing.",
+   "dialogue": [],
+   "grade": "S",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Kurukshetra/L_Kurukshetra",
+   "assets": {
+    "built": [
+     "CAST-yudhishthira",
+     "PLAN-020"
+    ],
+    "megascans": [
+     "MS-7bee0a25",
+     "MS-dc84b63d"
+    ],
+    "mixamo": [
+     "MX-Kneeling_Down_fbx_Kneeling_Down"
+    ],
+    "freesound": [
+     "FS-705738",
+     "FS-450827"
+    ],
+    "india_pack": [
+     "bow_gandiva"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "1594-1606",
+    "verdict": "changed"
+   }
+  },
+  {
+   "id": "E23-12-01",
+   "scene": "sc12",
+   "dur": 12,
+   "chars": [
+    "@nakula",
+    "@draupadi"
+   ],
+   "beat": "setup",
+   "shot_type": "wide_action",
+   "panel": "chariot_of_solar_effulgence",
+   "camera": "Wide, 35mm, tracking",
+   "lens_mm": 35,
+   "camera_move": "tracking",
+   "action": "Nakula's bright chariot comes fast from Upaplavya bringing Draupadi.",
+   "frame": "A gold-bright chariot crossing the ash edge of the camp, Nakula driving, Draupadi standing behind him holding the rail, her braid loose.",
+   "motion": [
+    "0-12s: track with the chariot as it pulls up"
+   ],
+   "sound": "Hooves, wheels, the horses pulled up hard.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Kurukshetra/L_Kurukshetra",
+   "assets": {
+    "built": [
+     "CAST-nakula",
+     "SM_krk_horse_white",
+     "SM_krk_rank_chariot"
+    ],
+    "freesound": [
+     "FS-675421"
+    ],
+    "india_pack": [
+     "ratha"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "1617-1625",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E23-12-02",
+   "scene": "sc12",
+   "dur": 14,
+   "chars": [
+    "@draupadi",
+    "@bhima"
+   ],
+   "beat": "reaction",
+   "shot_type": "medium",
+   "panel": "plantain_in_the_wind",
+   "camera": "Medium, 50mm, handheld slight",
+   "lens_mm": 50,
+   "camera_move": "handheld",
+   "action": "Trembling like a plantain tree in the wind, she falls before Yudhishthira; Bhima hurries and raises her in his arms.",
+   "frame": "Draupadi going down onto the ash, Bhima's huge arms catching her up, her face hidden in his shoulder.",
+   "motion": [
+    "0-6s: she sways and falls",
+    "6-14s: Bhima lifts her; she begins to weep"
+   ],
+   "sound": "Her breath breaking, cloth, Bhima's armour.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Kurukshetra/L_Kurukshetra",
+   "assets": {
+    "built": [
+     "CAST-bhima"
+    ],
+    "mixamo": [
+     "MX-Crying_fbx_Crying"
+    ],
+    "freesound": [
+     "FS-450827"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "1626-1637",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E23-12-03",
+   "scene": "sc12",
+   "dur": 18,
+   "chars": [
+    "@draupadi"
+   ],
+   "beat": "twist",
+   "shot_type": "hero_closeup",
+   "panel": "by_good_luck",
+   "camera": "Close-up, 85mm, locked",
+   "lens_mm": 85,
+   "camera_move": "locked",
+   "action": "Her bitter grief: by good luck the king has won the earth; if Drona's son does not reap his sin, she will sit here in praya, fasting to death.",
+   "frame": "Draupadi's face, tear tracks on dark skin, the lotus eyes fixed on Yudhishthira off screen LEFT, the jasmine gone from her hair.",
+   "motion": [
+    "0-12s: she speaks, voice cracking then steadying",
+    "12-18s: she lowers herself to sit on the earth beside him"
+   ],
+   "sound": "Her voice close; wind; a far crow.",
+   "dialogue": [
+    {
+     "who": "@draupadi",
+     "line": "By good luck, king, you have won the whole earth.",
+     "lang": "hi",
+     "lines": "1638-1640"
+    },
+    {
+     "who": "@draupadi",
+     "line": "If Drona's son does not reap the fruit of his sin, I shall sit here in praya.",
+     "lang": "hi",
+     "lines": "1646-1651"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Kurukshetra/L_Kurukshetra",
+   "assets": {
+    "mixamo": [
+     "MX-Sitting_Idle_fbx_Sitting_Idle"
+    ],
+    "freesound": [
+     "FS-593126"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "1638-1653",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E23-12-04",
+   "scene": "sc12",
+   "dur": 18,
+   "chars": [
+    "@yudhishthira",
+    "@draupadi"
+   ],
+   "beat": "setup",
+   "shot_type": "two_shot",
+   "panel": "the_gem_on_his_head",
+   "camera": "Two-shot, 50mm, locked",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "Yudhishthira asks how she can be sure of his fall in a far forest; she names the gem born with him: bring it, place it on the king's head, and she will live.",
+   "frame": "Draupadi seated RIGHT on the bare earth, Yudhishthira kneeling LEFT facing her, the burned camp soft behind.",
+   "motion": [
+    "0-8s: he speaks",
+    "8-18s: she answers, eyes on his brow"
+   ],
+   "sound": "Wind, their voices.",
+   "dialogue": [
+    {
+     "who": "@yudhishthira",
+     "line": "He has gone to a distant forest. How will you be sure of his fall?",
+     "lang": "hi",
+     "lines": "1662-1664"
+    },
+    {
+     "who": "@draupadi",
+     "line": "He has a gem on his head, born with him. Place that gem on your head, king, and I shall endure to live.",
+     "lang": "hi",
+     "lines": "1667-1670"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Kurukshetra/L_Kurukshetra",
+   "assets": {
+    "built": [
+     "CAST-yudhishthira"
+    ],
+    "freesound": [
+     "FS-593126"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "1654-1670",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E23-12-05",
+   "scene": "sc12",
+   "dur": 18,
+   "chars": [
+    "@draupadi",
+    "@bhima",
+    "@nakula"
+   ],
+   "beat": "resolution",
+   "shot_type": "medium",
+   "panel": "bhima_sets_out",
+   "camera": "Medium to wide, 35mm, pull back",
+   "lens_mm": 35,
+   "camera_move": "pull back",
+   "action": "She turns to Bhima: slay that man of sinful deeds. He mounts his gold chariot, strings an arrow, makes Nakula his charioteer, and races after Ashvatthama's tracks.",
+   "frame": "Draupadi looking up at Bhima LEFT of her; Bhima climbing into a gold-trimmed chariot, bow already strung, Nakula on the driver's step; the car tears out LEFT to RIGHT.",
+   "motion": [
+    "0-8s: she speaks to Bhima",
+    "8-18s: pull back as the chariot leaves in a dust plume"
+   ],
+   "sound": "Bowstring tension, reins, hooves, wheels into distance.",
+   "dialogue": [
+    {
+     "who": "@draupadi",
+     "line": "Remember a Kshatriya's duty, Bhima. Slay that man of sinful deeds.",
+     "lang": "hi",
+     "lines": "1676-1678"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Kurukshetra/L_Kurukshetra",
+   "assets": {
+    "built": [
+     "CAST-bhima",
+     "CAST-nakula",
+     "SM_krk_horse_team",
+     "SM_krk_rank_chariot"
+    ],
+    "freesound": [
+     "FS-675421",
+     "FS-479726"
+    ],
+    "india_pack": [
+     "ratha"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "1671-1701",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E23-13-01",
+   "scene": "sc13",
+   "dur": 14,
+   "chars": [
+    "@krishna",
+    "@yudhishthira"
+   ],
+   "beat": "setup",
+   "shot_type": "two_shot",
+   "panel": "the_brahmashira_warning",
+   "camera": "Two-shot, 50mm, slow push",
+   "lens_mm": 50,
+   "camera_move": "slow push-in",
+   "action": "Krishna warns Yudhishthira: Bhima rides alone; Drona's son holds the brahmashira, which can consume the world, and his father told him never to use it on men.",
+   "frame": "Krishna LEFT, blue-skinned, urgent, a hand on Yudhishthira's arm; Bhima's dust still hanging in the background.",
+   "motion": [
+    "0-14s: slow push; Krishna speaks; Yudhishthira turns to the dust"
+   ],
+   "sound": "Wind, far wheels.",
+   "dialogue": [
+    {
+     "who": "@krishna",
+     "line": "Drona's son holds the brahmashira. It can consume the whole world.",
+     "lang": "hi",
+     "lines": "1713-1715"
+    },
+    {
+     "who": "@krishna",
+     "line": "His father told him never to use it, least of all against men.",
+     "lang": "hi",
+     "lines": "1720-1722"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "assets": {
+    "built": [
+     "CAST-krishna",
+     "CAST-yudhishthira"
+    ],
+    "freesound": [
+     "FS-593126"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "1703-1722",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E23-13-02",
+   "scene": "sc13",
+   "dur": 14,
+   "chars": [
+    "@krishna",
+    "@arjuna",
+    "@yudhishthira"
+   ],
+   "beat": "action",
+   "shot_type": "wide_action",
+   "panel": "garuda_standard",
+   "camera": "Wide, 28mm, fast tracking",
+   "lens_mm": 28,
+   "camera_move": "fast tracking",
+   "action": "Krishna's own car with the four horses Shaibya, Sugriva, Meghapushpa and Balahaka and Garuda on the standard flies after Bhima with Arjuna and Yudhishthira aboard.",
+   "frame": "Krishna's chariot at speed, four horses (two pale, two dark), a gold Garuda on the tall standard, Arjuna and Yudhishthira beside Krishna.",
+   "motion": [
+    "0-14s: fast track alongside; the standard whips past camera"
+   ],
+   "sound": "Rush of wind like birds in flight, hooves, wheels.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "assets": {
+    "built": [
+     "CAST-krishna",
+     "CAST-arjuna",
+     "SM_krk_horse_team",
+     "SM_krk_rank_chariot"
+    ],
+    "freesound": [
+     "FS-336701",
+     "FS-262498"
+    ],
+    "india_pack": [
+     "ratha"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "1826-1856",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E23-13-03",
+   "scene": "sc13",
+   "dur": 12,
+   "chars": [],
+   "beat": "setup",
+   "shot_type": "water",
+   "panel": "ganga_bank_rishis",
+   "camera": "Extreme wide, 24mm, slow push-in",
+   "lens_mm": 24,
+   "camera_move": "slow push-in",
+   "action": "The bank of the Ganga: Vyasa sits at the water's edge among many rishis; Drona's son sits beside them in a kusha-grass cloth, covered with dust and smeared with ghee.",
+   "frame": "Painted wide of the Ganga at morning, broad pale water, reeds and sandbars, a small group of seated sages at the edge; figures under 4 percent of frame.",
+   "motion": [
+    "0-12s: slow push over the water toward the seated group"
+   ],
+   "sound": "Wide river, reeds in wind, a far chant.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Water plate: drive from our Unreal L_Ganga bank render (first frame + depth). The seated sages are a 3D layer (CAST-vyasa and crowd bases), too small for faces; all character shots at the bank are 3D.",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "assets": {
+    "polyhaven": [
+     "PO-river_walk_1",
+     "PO-near_the_river_02"
+    ],
+    "megascans": [
+     "MS-7df9d5b8",
+     "MS-66f241e5"
+    ],
+    "freesound": [
+     "FS-622686",
+     "FS-742617"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "1859-1869",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E23-13-04",
+   "scene": "sc13",
+   "dur": 16,
+   "chars": [
+    "@bhima",
+    "@ashvatthama",
+    "@vyasa"
+   ],
+   "beat": "twist",
+   "shot_type": "medium",
+   "panel": "blade_of_grass",
+   "camera": "Medium, 50mm, push-in on Ashvatthama",
+   "lens_mm": 50,
+   "camera_move": "push-in",
+   "action": "Bhima charges with bow drawn: 'Wait, wait!' Ashvatthama sees the brothers on Janardana's car, takes a blade of grass in his left hand, breathes mantras into it, and lets it fly for the destruction of the Pandavas; fire is born in the grass.",
+   "frame": "Ashvatthama RIGHT, seated in a grass cloth, dust on his skin, half-rising; Vyasa beside him; Bhima LEFT out of focus with drawn bow; a single blade of grass lifting in Ashvatthama's left hand and catching a pale gold-white flame with a deep tawny rim at its tip.",
+   "motion": [
+    "0-5s: Bhima's shout; Ashvatthama turns",
+    "5-11s: he lifts the grass and whispers",
+    "11-16s: he speaks the words; the flame is born and leaves his hand"
+   ],
+   "sound": "Bhima's shout, Ashvatthama's whisper, then a rising roar.",
+   "dialogue": [
+    {
+     "who": "@bhima",
+     "line": "Wait, wait!",
+     "lang": "hi",
+     "lines": "1870"
+    },
+    {
+     "who": "@ashvatthama",
+     "line": "For the destruction of the Pandavas!",
+     "lang": "hi",
+     "lines": "1882-1883"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "assets": {
+    "built": [
+     "PLAN-083",
+     "CAST-bhima",
+     "CAST-vyasa"
+    ],
+    "megascans": [
+     "MS-7be376a0"
+    ],
+    "freesound": [
+     "FS-636081",
+     "FS-266414"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "1869-1887",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E23-13-05",
+   "scene": "sc13",
+   "dur": 18,
+   "chars": [
+    "@krishna",
+    "@arjuna"
+   ],
+   "beat": "action",
+   "shot_type": "sacred",
+   "panel": "arjuna_answers",
+   "camera": "Locked medium, 50mm, then slow push",
+   "lens_mm": 50,
+   "camera_move": "slow push-in",
+   "action": "Krishna tells Arjuna the time has come for the weapon that neutralises all weapons. Arjuna alights, wishes good to his teacher's son, to himself and his brothers, bows to the gods and elders, and releases: 'Let Ashvatthama's weapon be neutralised by this weapon!'",
+   "frame": "Arjuna LEFT on the sand, head bowed over his bow, palms touching the string, then drawing: white core, lightning-blue rim at the arrowhead, a halo-ring behind his crown; Krishna on the car behind him.",
+   "motion": [
+    "0-6s: Krishna speaks",
+    "6-12s: Arjuna bows to the four quarters",
+    "12-18s: he draws and releases; the white-blue weapon leaves"
+   ],
+   "sound": "Krishna's voice; a held silence; then the release, clean and high.",
+   "dialogue": [
+    {
+     "who": "@krishna",
+     "line": "Arjuna, the time has come. Shoot the weapon that neutralises all weapons.",
+     "lang": "hi",
+     "lines": "1897-1902"
+    },
+    {
+     "who": "@arjuna",
+     "line": "Let Ashvatthama's weapon be neutralised by this weapon!",
+     "lang": "hi",
+     "lines": "1910-1911"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "assets": {
+    "built": [
+     "CAST-arjuna",
+     "CAST-krishna",
+     "PLAN-083",
+     "FX-lightning_wrap"
+    ],
+    "mixamo": [
+     "MX-Pro_Longbow_Pack_zip_standing_draw_arrow"
+    ],
+    "freesound": [
+     "FS-679720"
+    ],
+    "india_pack": [
+     "bow_gandiva"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "1895-1911",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E23-13-06",
+   "scene": "sc13",
+   "dur": 21,
+   "chars": [
+    "@narada",
+    "@vyasa",
+    "@arjuna",
+    "@ashvatthama"
+   ],
+   "beat": "twist",
+   "shot_type": "sacred",
+   "panel": "two_rishis_between",
+   "camera": "Extreme wide to locked centre, 20mm then 35mm",
+   "lens_mm": 20,
+   "camera_move": "push-in then lock",
+   "action": "The two weapons blaze like the fire at the end of the age: thunder, meteors, the earth with its mountains trembling. Narada and Vyasa appear and stand between them like two blazing fires, and ask why they used such weapons on men.",
+   "frame": "Wide: a white-blue sphere LEFT and a gold-white sphere with a tawny rim RIGHT over the river, meteors streaking, the water shaking; then locked centre frame: Narada and Vyasa standing upright between the two lights, hands raised, robes still.",
+   "motion": [
+    "0-9s: wide; the two lights swell, thunder and meteors",
+    "9-15s: two pillars of calm light appear between them",
+    "15-21s: locked on the sages; they speak"
+   ],
+   "sound": "Thunder layers, meteor whistles, ground rumble; cut to near silence under the sages' voices.",
+   "dialogue": [
+    {
+     "who": "@narada",
+     "line": "The heroes who fell in this war knew many weapons, yet never shot such a weapon at men.",
+     "lang": "hi",
+     "lines": "1938-1940"
+    },
+    {
+     "who": "@vyasa",
+     "line": "What act of rashness is this?",
+     "lang": "hi",
+     "lines": "1940"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "assets": {
+    "built": [
+     "PLAN-083",
+     "FX-shockwave",
+     "FX-flash",
+     "CAST-vyasa"
+    ],
+    "freesound": [
+     "FS-242015",
+     "FS-441836",
+     "FS-653664"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "1913-1944",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E23-14-01",
+   "scene": "sc14",
+   "dur": 15,
+   "chars": [
+    "@arjuna"
+   ],
+   "beat": "twist",
+   "shot_type": "hero_closeup",
+   "panel": "arjuna_withdraws",
+   "camera": "Close-up, 85mm, locked",
+   "lens_mm": 85,
+   "camera_move": "locked",
+   "action": "Arjuna joins his hands to the sages and withdraws his weapon, which only a truthful brahmachari can do; the white-blue light folds back into his arrow.",
+   "frame": "Arjuna's face and joined hands, white-blue light reflected in his eyes, then fading as the energy streams back to the bow at frame edge.",
+   "motion": [
+    "0-7s: he speaks to the sages",
+    "7-15s: the light folds back; his face goes into normal daylight"
+   ],
+   "sound": "Reverse whoosh of energy, then river and wind.",
+   "dialogue": [
+    {
+     "who": "@arjuna",
+     "line": "You two are like gods. Find some way to save us and the three worlds.",
+     "lang": "hi",
+     "lines": "1955-1956"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "assets": {
+    "built": [
+     "CAST-arjuna",
+     "PLAN-083",
+     "FX-lightning"
+    ],
+    "freesound": [
+     "FS-875778"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "1946-1971",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E23-14-02",
+   "scene": "sc14",
+   "dur": 16,
+   "chars": [
+    "@ashvatthama",
+    "@vyasa"
+   ],
+   "beat": "reaction",
+   "shot_type": "medium",
+   "panel": "cannot_withdraw",
+   "camera": "Medium, 50mm, slow push-in",
+   "lens_mm": 50,
+   "camera_move": "slow push-in",
+   "action": "Ashvatthama strains and cannot recall his weapon; with a cheerless heart he tells Vyasa he let it go in fear of Bhima and cannot bring it back.",
+   "frame": "Ashvatthama RIGHT, arm out toward the gold-white and tawny light still hanging over the water, his face sweating; Vyasa CENTRE turned to him.",
+   "motion": [
+    "0-8s: he pulls; the tawny light does not move",
+    "8-16s: his arm drops; he speaks"
+   ],
+   "sound": "A dull pulsing roar from the weapon, his voice.",
+   "dialogue": [
+    {
+     "who": "@ashvatthama",
+     "line": "I let it off in fear of Bhima. I dare not, I cannot, withdraw it now.",
+     "lang": "hi",
+     "lines": "1982-1990"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "assets": {
+    "built": [
+     "PLAN-083",
+     "CAST-vyasa"
+    ],
+    "freesound": [
+     "FS-266414"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "1973-1990",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E23-14-03",
+   "scene": "sc14",
+   "dur": 16,
+   "chars": [
+    "@vyasa",
+    "@ashvatthama"
+   ],
+   "beat": "setup",
+   "shot_type": "two_shot",
+   "panel": "give_them_the_gem",
+   "camera": "Two-shot, 50mm, locked",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "Vyasa: where one brahmashira is baffled by another no rain falls for twelve years; withdraw it, give the gem on your head, and they will give you your life. Ashvatthama: here is the gem, here am I; but the grass will fall on the wombs of the Pandava women.",
+   "frame": "Vyasa LEFT of centre, ancient and calm; Ashvatthama RIGHT, the gem on his brow catching the tawny light.",
+   "motion": [
+    "0-9s: Vyasa speaks",
+    "9-16s: Ashvatthama answers, eyes down"
+   ],
+   "sound": "River, the weapon's pulse.",
+   "dialogue": [
+    {
+     "who": "@vyasa",
+     "line": "Give them the gem that is on your head. In return they will grant you your life.",
+     "lang": "hi",
+     "lines": "2012-2013"
+    },
+    {
+     "who": "@ashvatthama",
+     "line": "Here is this gem. Here is myself. But this blade of grass will fall upon the wombs of the Pandava women.",
+     "lang": "hi",
+     "lines": "2025-2029"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "assets": {
+    "built": [
+     "CAST-vyasa"
+    ],
+    "freesound": [
+     "FS-622686"
+    ],
+    "megascans": [
+     "MS-a34eb47f"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "1999-2041",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E23-14-04",
+   "scene": "sc14",
+   "dur": 12,
+   "chars": [
+    "@uttara"
+   ],
+   "beat": "accident",
+   "shot_type": "insert",
+   "panel": "the_lamp_at_upaplavya",
+   "camera": "Insert, 85mm, locked",
+   "lens_mm": 85,
+   "camera_move": "locked",
+   "action": "He throws the weapon; a thin tawny thread of fire arcs away over the horizon. Far away at Upaplavya, the lamp beside the sleeping Uttara gutters and holds.",
+   "frame": "Two halves cut together: a tawny thread of fire crossing a pale sky toward the horizon; then a small clay lamp beside the sleeping young princess in plain white (widowed since Abhimanyu's death; costume a design choice), her hand resting on her belly under a cloth, the flame bending low.",
+   "motion": [
+    "0-5s: the tawny thread crosses the sky and is gone",
+    "5-12s: Upaplavya: the lamp gutters almost out, then steadies"
+   ],
+   "sound": "A thin hiss across the sky; then a quiet room and a flame sound.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Virata",
+   "assets": {
+    "polyhaven": [
+     "PO-vintage_oil_lamp"
+    ],
+    "built": [
+     "PLAN-083"
+    ],
+    "freesound": [
+     "FS-845462"
+    ],
+    "india_pack": [
+     "deepam"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "2042-2056",
+    "verdict": "dramatised"
+   }
+  },
+  {
+   "id": "E23-14-05",
+   "scene": "sc14",
+   "dur": 18,
+   "chars": [
+    "@krishna"
+   ],
+   "beat": "twist",
+   "shot_type": "hero_closeup",
+   "panel": "krishnas_curse",
+   "camera": "Close-up, 85mm, locked",
+   "lens_mm": 85,
+   "camera_move": "locked",
+   "action": "Krishna, calm: the child will die and, being dead, live again with a long life. For three thousand years Ashvatthama will wander the earth alone, speaking with no one. Krishna will revive the child, Parikshit.",
+   "frame": "Krishna's face in the clear light after the weapons, utterly still, eyes on Ashvatthama off screen RIGHT, white-gold catchlight.",
+   "motion": [
+    "0-18s: locked; he speaks; one slow blink before the curse"
+   ],
+   "sound": "No music; river only; his voice dry and near.",
+   "dialogue": [
+    {
+     "who": "@krishna",
+     "line": "The child will die. But being dead, it will live again and have a long life.",
+     "lang": "hi",
+     "lines": "2069-2070"
+    },
+    {
+     "who": "@krishna",
+     "line": "For three thousand years you shall wander this earth, alone, speaking with no one.",
+     "lang": "hi",
+     "lines": "2074-2075"
+    },
+    {
+     "who": "@krishna",
+     "line": "Though burnt by your weapon's fire, I shall revive him.",
+     "lang": "hi",
+     "lines": "2090-2091"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "assets": {
+    "built": [
+     "CAST-krishna"
+    ],
+    "freesound": [
+     "FS-622686"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "2057-2092",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E23-14-06",
+   "scene": "sc14",
+   "dur": 18,
+   "chars": [
+    "@ashvatthama",
+    "@bhima",
+    "@vyasa"
+   ],
+   "beat": "resolution",
+   "shot_type": "sacred",
+   "panel": "the_gem_lifted_as_light",
+   "camera": "Medium, 50mm, locked then slow pull back",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "Ashvatthama answers that with Vyasa alone among men he shall live. He lifts his face; the gem leaves his brow as a slow bead of white light, no wound: only a small smooth pale mark is left (passport lock). The light drifts into Bhima's open hands. He walks alone into the forest.",
+   "frame": "Medium frame, never a close-up of hands: Ashvatthama RIGHT facing left, head raised, a bead of light rising off his forehead and floating across to Bhima LEFT, whose palms are open; Vyasa CENTRE back. Where the gem was, a small smooth pale mark; no wound. His skin loses its glow.",
+   "motion": [
+    "0-6s: he speaks to Vyasa",
+    "6-12s: the light leaves his brow and floats across",
+    "12-18s: pull back; he turns and walks off RIGHT into the trees, alone"
+   ],
+   "sound": "A single bell tone as the light leaves; river; his footsteps fading.",
+   "dialogue": [
+    {
+     "who": "@ashvatthama",
+     "line": "With you alone among men, holy one, I shall live.",
+     "lang": "hi",
+     "lines": "2104-2105"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "assets": {
+    "built": [
+     "FX-sacred_ring",
+     "CAST-bhima",
+     "CAST-vyasa"
+    ],
+    "freesound": [
+     "FS-206041",
+     "FS-705738"
+    ],
+    "megascans": [
+     "MS-a34eb47f"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "2104-2116",
+    "verdict": "dramatised"
+   }
+  },
+  {
+   "id": "E23-15-01",
+   "scene": "sc15",
+   "dur": 12,
+   "chars": [
+    "@draupadi",
+    "@yudhishthira",
+    "@krishna",
+    "@bhima",
+    "@vyasa",
+    "@narada"
+   ],
+   "beat": "setup",
+   "shot_type": "medium",
+   "panel": "return_to_her",
+   "camera": "Medium wide, 35mm, slow push-in",
+   "lens_mm": 35,
+   "camera_move": "slow push-in",
+   "action": "The Pandavas come back with Krishna, Vyasa and Narada at their head and sit around Draupadi in her fast.",
+   "frame": "Late-day light at the camp's edge: Draupadi seated alone on the earth, still; the brothers and the two sages coming in and sitting around her in a ring.",
+   "motion": [
+    "0-12s: push in as they sit around her"
+   ],
+   "sound": "Footsteps, cloth, a breath.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Kurukshetra/L_Kurukshetra",
+   "assets": {
+    "built": [
+     "CAST-yudhishthira",
+     "CAST-krishna",
+     "CAST-bhima",
+     "CAST-vyasa"
+    ],
+    "mixamo": [
+     "MX-Sitting_fbx_Sitting"
+    ],
+    "freesound": [
+     "FS-593126"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "2116-2131",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E23-15-02",
+   "scene": "sc15",
+   "dur": 14,
+   "chars": [
+    "@bhima",
+    "@draupadi"
+   ],
+   "beat": "reaction",
+   "shot_type": "two_shot",
+   "panel": "this_gem_is_yours",
+   "camera": "Two-shot, 50mm, locked",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "Bhima gives her the gem: the slayer of her sons is vanquished, set free for his being a Brahmana and for their teacher's sake. Rise.",
+   "frame": "Bhima LEFT, kneeling, holding out both open hands with the white point of light in them at chest height; Draupadi RIGHT, looking at it. Medium framing, no hand close-up.",
+   "motion": [
+    "0-14s: locked; he speaks; the light glows between them"
+   ],
+   "sound": "His deep voice, soft; a faint bell under the light.",
+   "dialogue": [
+    {
+     "who": "@bhima",
+     "line": "This gem is yours. The slayer of your sons is vanquished. Rise, and cast off your sorrow.",
+     "lang": "hi",
+     "lines": "2133-2134"
+    },
+    {
+     "who": "@bhima",
+     "line": "We set him free because he is a Brahmana, and for our teacher's sake.",
+     "lang": "hi",
+     "lines": "2149-2151"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Kurukshetra/L_Kurukshetra",
+   "assets": {
+    "built": [
+     "CAST-bhima",
+     "FX-sacred_ring"
+    ],
+    "freesound": [
+     "FS-206041"
+    ],
+    "megascans": [
+     "MS-a34eb47f"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "2132-2154",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E23-15-03",
+   "scene": "sc15",
+   "dur": 12,
+   "chars": [
+    "@draupadi"
+   ],
+   "beat": "twist",
+   "shot_type": "hero_closeup",
+   "panel": "worthy_of_my_reverence",
+   "camera": "Close-up, 85mm, locked",
+   "lens_mm": 85,
+   "camera_move": "locked",
+   "action": "Draupadi: she wanted only the debt paid. The teacher's son is worthy of her reverence as the teacher himself. Let the king bind the gem on his head.",
+   "frame": "Draupadi's face, still wet, calm now, eyes moving from the light to Yudhishthira off screen RIGHT.",
+   "motion": [
+    "0-12s: locked; she speaks"
+   ],
+   "sound": "Wind drops; her voice.",
+   "dialogue": [
+    {
+     "who": "@draupadi",
+     "line": "The teacher's son is worthy of my reverence as the teacher himself.",
+     "lang": "hi",
+     "lines": "2157-2158"
+    },
+    {
+     "who": "@draupadi",
+     "line": "Let the king bind this gem on his head.",
+     "lang": "hi",
+     "lines": "2158-2159"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Kurukshetra/L_Kurukshetra",
+   "assets": {
+    "freesound": [
+     "FS-875778"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "2155-2159",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E23-15-04",
+   "scene": "sc15",
+   "dur": 12,
+   "chars": [
+    "@yudhishthira",
+    "@draupadi"
+   ],
+   "beat": "resolution",
+   "shot_type": "medium",
+   "panel": "mountain_with_the_moon",
+   "camera": "Medium to wide silhouette, 35mm, slow pull back",
+   "lens_mm": 35,
+   "camera_move": "slow pull back",
+   "action": "Yudhishthira places the gem on his head, like a mountain with the moon above it, and Draupadi gives up her fast.",
+   "frame": "Yudhishthira seated, the white light now resting at his crown; pull back to a silhouette against the dusk sky, the small moon-like point above his head; Draupadi beside him, her hand lowering from her face.",
+   "motion": [
+    "0-6s: the gem settles at his crown",
+    "6-12s: pull back to the silhouette; hold"
+   ],
+   "sound": "One low drone resolves to silence.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Kurukshetra/L_Kurukshetra",
+   "assets": {
+    "built": [
+     "CAST-yudhishthira",
+     "FX-sacred_ring"
+    ],
+    "freesound": [
+     "FS-473854"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "2160-2167",
+    "verdict": "canon"
+   }
+  }
+ ]
+}

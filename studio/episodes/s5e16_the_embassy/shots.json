@@ -1,0 +1,4688 @@
+{
+ "episode": "s5e16_the_embassy",
+ "season": 5,
+ "ep": 16,
+ "title": "The Embassy",
+ "runtime_s": 1200,
+ "aspect": "16:9 with 9:16 safe centre band",
+ "source": "Ganguli, Udyoga Parva (mahabharat-research/source/B05-udyoga.txt) lines 10863-17503 (B05C082-B05C146; B05C096-B05C123 reduced to three painted cards)",
+ "location": "Hastinapura during Krishna's embassy: the white palace city on terraces above the Ganga, the Kuru assembly hall with its gold seats and pillared aisles (PLAN-062), Vidura's plain house, the road to Upaplavya. Late autumn, month of Kartika. Vedic era: no glass, no paper, no stone idols, no stirrups.",
+ "scenes": [
+  {
+   "id": "sc01",
+   "title": "The Braid",
+   "dur_s": 80,
+   "lines": "10863-10975",
+   "verdict": "canon",
+   "matched_ue5_world": "/Game/Unbuilt/L_Virata",
+   "world_code": "VRT",
+   "location": "Pandava council hall at Upaplavya (Matsya country), lamplit evening",
+   "screen_direction": "Krishna LEFT facing right; Draupadi enters from RIGHT and stays RIGHT facing left"
+  },
+  {
+   "id": "sc02",
+   "title": "The Chariot Is Yoked",
+   "dur_s": 75,
+   "lines": "11018-11144",
+   "verdict": "canon",
+   "matched_ue5_world": "/Game/Unbuilt/L_Virata",
+   "world_code": "VRT",
+   "location": "Upaplavya: Krishna's courtyard and the road outside the gate, dawn in Kartika",
+   "screen_direction": "Krishna and his car RIGHT facing left toward the Pandavas LEFT; the car exits frame right on departure"
+  },
+  {
+   "id": "sc03",
+   "title": "Omens on the Road",
+   "dur_s": 75,
+   "lines": "11145-11270, 11292-11333",
+   "verdict": "canon",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "world_code": "HST",
+   "location": "The road from Upaplavya to Vrikasthala; Duryodhana's pavilion at Vrikasthala at sunset",
+   "screen_direction": "The car always travels LEFT to RIGHT toward Hastinapura; rishis RIGHT"
+  },
+  {
+   "id": "sc04",
+   "title": "Hastinapura Comes Out",
+   "dur_s": 70,
+   "lines": "11577-11655",
+   "verdict": "canon",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "world_code": "HST",
+   "location": "Hastinapura streets, Dhritarashtra's ash-coloured palace, Vidura's house",
+   "screen_direction": "Krishna enters LEFT moving right; the Kurus RIGHT facing left"
+  },
+  {
+   "id": "sc05",
+   "title": "Kunti",
+   "dur_s": 70,
+   "lines": "11657-11952",
+   "verdict": "canon",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "world_code": "HST",
+   "location": "Kunti's room in Vidura's house, afternoon",
+   "screen_direction": "Kunti LEFT facing right; Krishna RIGHT facing left"
+  },
+  {
+   "id": "sc06",
+   "title": "The Feast Refused",
+   "dur_s": 75,
+   "lines": "11954-12043",
+   "verdict": "canon",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "world_code": "HST",
+   "location": "Duryodhana's palace hall",
+   "screen_direction": "Krishna LEFT facing right; Duryodhana, Karna, Duhshasana, Shakuni RIGHT facing left"
+  },
+  {
+   "id": "sc07",
+   "title": "Vidura's Table",
+   "dur_s": 70,
+   "lines": "12043-12285",
+   "verdict": "canon",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "world_code": "HST",
+   "location": "Vidura's house, dusk to dawn",
+   "screen_direction": "Krishna LEFT facing right; Vidura and the elders RIGHT (sc07-02 reverses: Kunti LEFT, Brahmanas RIGHT)"
+  },
+  {
+   "id": "sc08",
+   "title": "Into the Assembly",
+   "dur_s": 80,
+   "lines": "12286-12396",
+   "verdict": "canon",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "world_code": "HST",
+   "location": "Dawn at Vidura's house; the avenue; the Kuru assembly hall (PLAN-062)",
+   "screen_direction": "Krishna LEFT facing right; Karna and Duryodhana RIGHT facing left on one seat; the king at the head (back centre)"
+  },
+  {
+   "id": "sc09",
+   "title": "The Speech and the Sages",
+   "dur_s": 85,
+   "lines": "12418-12591, 12593-14924",
+   "verdict": "canon + dramatised",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "world_code": "HST",
+   "location": "The Kuru assembly hall; three painted story cards",
+   "screen_direction": "Krishna LEFT facing right; Dhritarashtra and Duryodhana RIGHT"
+  },
+  {
+   "id": "sc10",
+   "title": "Not a Needle's Point",
+   "dur_s": 85,
+   "lines": "15105-15500",
+   "verdict": "canon + dramatised",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "world_code": "HST",
+   "location": "The Kuru assembly hall",
+   "screen_direction": "Krishna LEFT facing right; Duryodhana RIGHT facing left; he exits frame RIGHT"
+  },
+  {
+   "id": "sc11",
+   "title": "The Plot",
+   "dur_s": 75,
+   "lines": "15665-15816",
+   "verdict": "canon",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "world_code": "HST",
+   "location": "Antechamber and colonnade off the assembly hall; the hall",
+   "screen_direction": "Conspirators RIGHT; Satyaki and Krishna LEFT; the king at the head"
+  },
+  {
+   "id": "sc12",
+   "title": "The Universal Form",
+   "dur_s": 100,
+   "lines": "15818-15866",
+   "verdict": "canon",
+   "matched_ue5_world": "/Game/Unbuilt/L_Vishvarupa",
+   "world_code": "VSH",
+   "location": "The assembly hall transformed: locked symmetrical sacred set L_Vishvarupa",
+   "screen_direction": "Krishna dead CENTRE, strict symmetry; Arjuna screen LEFT (Krishna's right), Balarama screen RIGHT (Krishna's left)"
+  },
+  {
+   "id": "sc13",
+   "title": "Karna in the Chariot",
+   "dur_s": 85,
+   "lines": "15866-15921, 16566-16588, 16788-16936",
+   "verdict": "canon",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "world_code": "HST",
+   "location": "Kunti's door at the city edge; the open road out of Hastinapura",
+   "screen_direction": "Krishna LEFT facing right; Karna RIGHT facing left (series lock); the car moves LEFT to RIGHT"
+  },
+  {
+   "id": "sc14",
+   "title": "The Dream of the War",
+   "dur_s": 75,
+   "lines": "16926-17036, 17038-17107, 17109-17249",
+   "verdict": "canon",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "world_code": "HST",
+   "location": "The stopped chariot on the road; Karna's dream (painted, desaturated)",
+   "screen_direction": "Krishna LEFT facing right; Karna RIGHT facing left; the car leaves frame LEFT toward Upaplavya"
+  },
+  {
+   "id": "sc15",
+   "title": "Kunti at the Ganga",
+   "dur_s": 100,
+   "lines": "17251-17503",
+   "verdict": "canon",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "world_code": "GNG",
+   "location": "The bank of the Ganga near Hastinapura, high sun to afternoon",
+   "screen_direction": "Karna RIGHT, first facing screen right (east) in prayer, then turning to face left; Kunti LEFT facing right"
+  }
+ ],
+ "shots": [
+  {
+   "id": "E16-01-01",
+   "scene": "sc01",
+   "dur": 14,
+   "chars": [],
+   "beat": "hook",
+   "shot_type": "establishing_wide",
+   "panel": "upaplavya_council_dusk",
+   "camera": "Extreme wide, 24mm, slow push-in",
+   "lens_mm": 24,
+   "camera_move": "slow push-in",
+   "action": "Upaplavya in the Matsya country at the close of the council: the Pandava allies' hall lit against a dusk sky.",
+   "frame": "Painted wide of Upaplavya: a low walled town of pale sandstone and thatch on a plain, army tents and banners beyond the walls, one long council hall with lamps lit in its pillared porch. Framed foreground of kadamba leaves. Figures under 4 percent of frame.",
+   "motion": [
+    "0-8s: slow push toward the lit porch, smoke of evening fires drifts left",
+    "8-14s: lamps flare along the porch; hold"
+   ],
+   "sound": "Evening wind, far camp murmur, a single temple bell.",
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Establishing wide: drive from our Unreal L_Virata layout render (depth + first frame) of the Upaplavya hall exterior. No faces; tents and banners are 3D instanced (PLAN-025) under the AI pass.",
+   "matched_ue5_world": "/Game/Unbuilt/L_Virata",
+   "assets": {
+    "megascans": [
+     "MS-ef9d1118",
+     "MS-133c3d6b"
+    ],
+    "ambientcg": [
+     "AM-Marble016"
+    ],
+    "india_pack": [
+     "carved_screen",
+     "deepam",
+     "sandstone_pillar"
+    ],
+    "freesound": [
+     "FS-726317",
+     "FS-671260"
+    ],
+    "polyhaven": [
+     "PO-qwantani_dusk_2"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "10863-10870",
+    "verdict": "dramatised"
+   }
+  },
+  {
+   "id": "E16-01-02",
+   "scene": "sc01",
+   "dur": 18,
+   "chars": [
+    "@draupadi",
+    "@krishna",
+    "@bhima",
+    "@arjuna"
+   ],
+   "beat": "setup",
+   "shot_type": "medium",
+   "panel": "draupadi_crosses_hall",
+   "camera": "Medium wide, 35mm, slow dolly right to left",
+   "lens_mm": 35,
+   "camera_move": "slow dolly",
+   "action": "Draupadi, in tears, leaves the women's side of the council hall and walks slowly across to Krishna; Bhima and Arjuna look down.",
+   "frame": "Lamplit pillared hall. Krishna seated LEFT facing right on a carved seat. Draupadi enters from RIGHT, crossing toward him, face wet, head high; Bhima and Arjuna seated deep background, eyes lowered.",
+   "motion": [
+    "0-8s: she rises from the far side and walks",
+    "8-14s: she stops before Krishna",
+    "14-18s: she speaks, voice breaking"
+   ],
+   "sound": "Lamp hiss, silk rustle, bare feet on stone, low drone.",
+   "dialogue": [
+    {
+     "who": "@draupadi",
+     "line": "Fie on Partha's bowmanship, fie on Bhima's strength, while Duryodhana lives even a moment.",
+     "lang": "hi",
+     "lines": "10930-10932"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Virata",
+   "assets": {
+    "megascans": [
+     "MS-ef9d1118",
+     "MS-133c3d6b"
+    ],
+    "ambientcg": [
+     "AM-Marble016"
+    ],
+    "india_pack": [
+     "carved_screen",
+     "deepam",
+     "sandstone_pillar"
+    ],
+    "built": [
+     "CAST-krishna",
+     "CAST-bhima",
+     "CAST-arjuna"
+    ],
+    "mixamo": [
+     "MX-Pro_Melee_Axe_Pack_zip_unarmed_walk_forw"
+    ],
+    "freesound": [
+     "FS-473854",
+     "FS-680476"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "10914-10935",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E16-01-03",
+   "scene": "sc01",
+   "dur": 18,
+   "chars": [
+    "@draupadi",
+    "@krishna"
+   ],
+   "beat": "twist",
+   "shot_type": "hero_closeup",
+   "panel": "the_braid",
+   "camera": "Close-up, 85mm, locked, Draupadi RIGHT",
+   "lens_mm": 85,
+   "camera_move": "locked",
+   "action": "She takes her own long braid in her left hand and holds it out toward Krishna.",
+   "frame": "Close-up of Draupadi, RIGHT third, the thick blue-black braid gathered in her left hand and lifted toward frame left where Krishna sits; jasmine in the braid, lamp warm on her cheek, tears on her face.",
+   "motion": [
+    "0-6s: her hand closes on the braid",
+    "6-18s: she lifts it toward him and speaks, never looking away"
+   ],
+   "sound": "Room silent; one tanpura-like drone note; her breath.",
+   "dialogue": [
+    {
+     "who": "@draupadi",
+     "line": "Lotus-eyed one, you who long for peace: in all you do, remember these tresses, seized by Duhshasana's rude hands.",
+     "lang": "hi",
+     "lines": "10943-10946"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Virata",
+   "assets": {
+    "megascans": [
+     "MS-ef9d1118",
+     "MS-133c3d6b"
+    ],
+    "ambientcg": [
+     "AM-Marble016"
+    ],
+    "india_pack": [
+     "carved_screen",
+     "deepam",
+     "sandstone_pillar"
+    ],
+    "freesound": [
+     "FS-532428"
+    ],
+    "mixamo": [
+     "MX-Talking_fbx_Talking"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "10937-10946",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E16-01-04",
+   "scene": "sc01",
+   "dur": 16,
+   "chars": [
+    "@draupadi"
+   ],
+   "beat": "reaction",
+   "shot_type": "hero_closeup",
+   "panel": "thirteen_years_fire",
+   "camera": "Close-up, 85mm, slow push-in",
+   "lens_mm": 85,
+   "camera_move": "slow push-in",
+   "action": "Draupadi weeps aloud as she speaks of thirteen years of hidden wrath.",
+   "frame": "Tight close-up, centre band, Draupadi's face in three-quarter, lamp light flickering, the braid still in her hand at the bottom of frame, eyes shining.",
+   "motion": [
+    "0-10s: she speaks, voice choked",
+    "10-16s: she breaks into sobs and lowers her head"
+   ],
+   "sound": "Her sobs, lamp flicker, drone falls away to silence.",
+   "dialogue": [
+    {
+     "who": "@draupadi",
+     "line": "Thirteen long years I have waited, hiding my wrath in my heart like a smouldering fire.",
+     "lang": "hi",
+     "lines": "10951-10952"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Virata",
+   "assets": {
+    "megascans": [
+     "MS-ef9d1118",
+     "MS-133c3d6b"
+    ],
+    "ambientcg": [
+     "AM-Marble016"
+    ],
+    "india_pack": [
+     "carved_screen",
+     "deepam",
+     "sandstone_pillar"
+    ],
+    "freesound": [
+     "FS-680476"
+    ],
+    "mixamo": [
+     "MX-Crying_fbx_Crying"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "10950-10958",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E16-01-05",
+   "scene": "sc01",
+   "dur": 14,
+   "chars": [
+    "@krishna"
+   ],
+   "beat": "resolution",
+   "shot_type": "hero_closeup",
+   "panel": "krishna_vow_to_draupadi",
+   "camera": "Close-up, 85mm, locked, Krishna LEFT facing right",
+   "lens_mm": 85,
+   "camera_move": "locked",
+   "action": "Krishna answers her with a vow: the women of the Kurus will weep as she weeps, and his words cannot fail.",
+   "frame": "Close-up of Krishna, LEFT third facing right, calm, dark eyes steady on her, warm lamp key, cool blue shadow behind him.",
+   "motion": [
+    "0-14s: he speaks quietly, one hand lifting to steady her"
+   ],
+   "sound": "Drone returns low under his voice; a single soft conch breath at the end.",
+   "dialogue": [
+    {
+     "who": "@krishna",
+     "line": "Soon you will see the women of Bharata's race weep as you weep. The mountains may move and the earth split, but my words will not be in vain.",
+     "lang": "hi",
+     "lines": "10959-10970"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Virata",
+   "assets": {
+    "megascans": [
+     "MS-ef9d1118",
+     "MS-133c3d6b"
+    ],
+    "ambientcg": [
+     "AM-Marble016"
+    ],
+    "india_pack": [
+     "carved_screen",
+     "deepam",
+     "sandstone_pillar"
+    ],
+    "built": [
+     "CAST-krishna"
+    ],
+    "freesound": [
+     "FS-78974"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "10958-10975",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E16-02-01",
+   "scene": "sc02",
+   "dur": 12,
+   "chars": [],
+   "beat": "setup",
+   "shot_type": "sky",
+   "panel": "kartika_dawn",
+   "camera": "Extreme wide, 24mm, slow tilt down",
+   "lens_mm": 24,
+   "camera_move": "slow tilt down",
+   "action": "A mild dawn in the month of Kartika under Revati: dew on ripe fields around Upaplavya.",
+   "frame": "Painted sky of cream and peach over fields of ripe grain with dew, the sun just above the horizon, mild rays; the town a low line far right. No figures.",
+   "motion": [
+    "0-6s: tilt from sky to fields",
+    "6-12s: dew glints as the light grows"
+   ],
+   "sound": "Dawn birds, soft wind, a far conch from the town.",
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Sky and fields only: drive from a matte-painted dawn plate over our L_Virata terrain render (depth + first frame). No characters in frame.",
+   "matched_ue5_world": "/Game/Unbuilt/L_Virata",
+   "assets": {
+    "polyhaven": [
+     "PO-qwantani_dawn_puresky"
+    ],
+    "megascans": [
+     "MS-4da7a4fb",
+     "MS-229dfc91"
+    ],
+    "freesound": [
+     "FS-614404",
+     "FS-422581"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "11018-11023",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E16-02-02",
+   "scene": "sc02",
+   "dur": 16,
+   "chars": [
+    "@krishna",
+    "@satyaki"
+   ],
+   "beat": "setup",
+   "shot_type": "medium",
+   "panel": "rites_and_orders",
+   "camera": "Medium, 50mm, slow arc around the fire",
+   "lens_mm": 50,
+   "camera_move": "slow arc",
+   "action": "After bathing and worshipping the sun and fire, Krishna walks round the sacred fire and tells Satyaki to load the car with his conch, discus, mace and weapons.",
+   "frame": "Courtyard at dawn: Krishna LEFT in fresh yellow silk, palms joined before a small fire altar; Satyaki RIGHT, armed, waiting. Brahmanas blurred in the background.",
+   "motion": [
+    "0-6s: Krishna circles the fire",
+    "6-16s: he turns to Satyaki and gives the order"
+   ],
+   "sound": "Fire crackle, mantra murmur, birds.",
+   "dialogue": [
+    {
+     "who": "@krishna",
+     "line": "Let my car be made ready, with my conch, discus and mace. Foes, however small, must never be disregarded.",
+     "lang": "hi",
+     "lines": "11032-11037"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Virata",
+   "assets": {
+    "megascans": [
+     "MS-ef9d1118",
+     "MS-133c3d6b"
+    ],
+    "ambientcg": [
+     "AM-Marble016"
+    ],
+    "india_pack": [
+     "carved_screen",
+     "deepam",
+     "sandstone_pillar",
+     "havan_kund",
+     "shankha",
+     "chakra",
+     "gada"
+    ],
+    "built": [
+     "CAST-krishna"
+    ],
+    "freesound": [
+     "FS-626261",
+     "FS-553453"
+    ],
+    "mixamo": [
+     "MX-Praying_fbx_Praying"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "11024-11037",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E16-02-03",
+   "scene": "sc02",
+   "dur": 15,
+   "chars": [
+    "@daruka"
+   ],
+   "beat": "reveal",
+   "shot_type": "wide_action",
+   "panel": "garuda_on_the_flagstaff",
+   "camera": "Wide, 28mm, crane up from wheel to flag",
+   "lens_mm": 28,
+   "camera_move": "crane up",
+   "action": "Daruka yokes the four steeds to the gold car, its wheels like sun and moon; Garuda swoops down and perches on the flagstaff with a rattle.",
+   "frame": "Krishna's car in the courtyard: two great gold wheels, one sun-bright, one moon-pale, tiger-skin covers, crescent and fish emblems, four white steeds being yoked by Daruka. A great bird lands on the tall flagstaff against the dawn.",
+   "motion": [
+    "0-6s: crane from the sun wheel up the car",
+    "6-11s: the steeds stamp as the yoke settles",
+    "11-15s: Garuda lands on the flagstaff, wings folding"
+   ],
+   "sound": "Harness jingle, hooves on stone, a huge wingbeat and a rattling cry.",
+   "grade": "S",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Virata",
+   "assets": {
+    "megascans": [
+     "MS-229dfc91",
+     "MS-4da7a4fb"
+    ],
+    "built": [
+     "HST-royal_chariot",
+     "SM_krk_horse_white",
+     "FX-sacred_ring"
+    ],
+    "planned": [
+     "PLAN-024"
+    ],
+    "india_pack": [
+     "ratha"
+    ],
+    "sketchfab": [
+     "SK-791844e912"
+    ],
+    "freesound": [
+     "FS-675421",
+     "FS-437081"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "11039-11057",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E16-02-04",
+   "scene": "sc02",
+   "dur": 16,
+   "chars": [
+    "@yudhishthira",
+    "@krishna"
+   ],
+   "beat": "setup",
+   "shot_type": "two_shot",
+   "panel": "yudhishthira_embrace",
+   "camera": "Two-shot, 50mm, slow push-in",
+   "lens_mm": 50,
+   "camera_move": "slow push-in",
+   "action": "Yudhishthira follows the car a little way, embraces Krishna and asks him to embrace and comfort their mother.",
+   "frame": "Road outside the gate. Yudhishthira LEFT, Krishna RIGHT beside the car, the allies (Drupada, Virata, the Kekayas) small in the background. Yudhishthira holds Krishna's shoulders.",
+   "motion": [
+    "0-8s: the embrace",
+    "8-16s: Yudhishthira speaks, eyes wet"
+   ],
+   "sound": "Wind, horses blowing, distant drums.",
+   "dialogue": [
+    {
+     "who": "@yudhishthira",
+     "line": "Ask our mother how she fares. Salute her, embrace her, and comfort her over and over.",
+     "lang": "hi",
+     "lines": "11093-11103"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Virata",
+   "assets": {
+    "megascans": [
+     "MS-229dfc91",
+     "MS-4da7a4fb"
+    ],
+    "built": [
+     "HST-royal_chariot",
+     "SM_krk_horse_white",
+     "CAST-yudhishthira",
+     "CAST-krishna"
+    ],
+    "planned": [
+     "PLAN-024"
+    ],
+    "india_pack": [
+     "ratha"
+    ],
+    "freesound": [
+     "FS-726317",
+     "FS-389631"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "11079-11107",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E16-02-05",
+   "scene": "sc02",
+   "dur": 16,
+   "chars": [
+    "@arjuna",
+    "@bhima",
+    "@krishna"
+   ],
+   "beat": "action",
+   "shot_type": "medium",
+   "panel": "arjuna_words_bhima_shout",
+   "camera": "Medium, 35mm, handheld drift then locked",
+   "lens_mm": 35,
+   "camera_move": "handheld drift",
+   "action": "Arjuna: if they will not give back the kingdom honestly, he will annihilate the Kshatriyas. Bhima, shaking with rage and joy, gives a terrible shout; then the car rolls away.",
+   "frame": "Arjuna LEFT facing right toward Krishna on the car RIGHT; Bhima behind Arjuna, chest heaving. Horses and elephants of the escort shy in the background.",
+   "motion": [
+    "0-8s: Arjuna speaks",
+    "8-12s: Bhima throws back his head and roars",
+    "12-16s: the car pulls away, dust rises"
+   ],
+   "sound": "Bhima's roar (designed), horses whinny, elephant trumpet, wheels rolling out.",
+   "dialogue": [
+    {
+     "who": "@arjuna",
+     "line": "If they act otherwise, Janardana, I shall surely destroy the Kshatriya race.",
+     "lang": "hi",
+     "lines": "11127-11131"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Virata",
+   "assets": {
+    "megascans": [
+     "MS-229dfc91",
+     "MS-4da7a4fb"
+    ],
+    "built": [
+     "HST-royal_chariot",
+     "SM_krk_horse_white",
+     "CAST-arjuna",
+     "CAST-bhima"
+    ],
+    "planned": [
+     "PLAN-024"
+    ],
+    "india_pack": [
+     "ratha"
+    ],
+    "freesound": [
+     "FS-675419",
+     "FS-52249",
+     "FS-480042"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "11120-11144",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E16-03-01",
+   "scene": "sc03",
+   "dur": 14,
+   "chars": [],
+   "beat": "twist",
+   "shot_type": "sky",
+   "panel": "thunder_cloudless_sky",
+   "camera": "Extreme wide, 18mm, locked",
+   "lens_mm": 18,
+   "camera_move": "locked",
+   "action": "Thunder and lightning out of a cloudless sky; dust darkens the horizon; a south-west wind tears up trees around far Hastinapura.",
+   "frame": "Painted sky: clear pale blue turning dusty bronze from the south-west, forked lightning with no cloud, a far white city on its terraces with trees bending and ripping loose before it.",
+   "motion": [
+    "0-5s: a crack of lightning from clear sky",
+    "5-14s: a dust wall rolls in, trees tear loose far off"
+   ],
+   "sound": "Dry thunder, rising wind, roar with no source.",
+   "grade": "A",
+   "route": "ai",
+   "route_note": "Sky and far city: drive from a matte sky plate over our L_Hastinapur far-layer render (depth + first frame). The lightning is our 2D FX-lightning layer, composited after the AI pass. No figures.",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "assets": {
+    "polyhaven": [
+     "PO-wasteland_clouds"
+    ],
+    "built": [
+     "HST-palace",
+     "HST-wall_section",
+     "FX-lightning"
+    ],
+    "freesound": [
+     "FS-732989",
+     "FS-796529",
+     "FS-518090"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "11214-11230",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E16-03-02",
+   "scene": "sc03",
+   "dur": 12,
+   "chars": [],
+   "beat": "twist",
+   "shot_type": "water",
+   "panel": "rivers_flow_backward",
+   "camera": "Wide, 24mm, slow pan left",
+   "lens_mm": 24,
+   "camera_move": "slow pan",
+   "action": "A great eastward-flowing river turns and runs against its course; water swells out of wells.",
+   "frame": "A broad river between sandbanks under a dusty sky, its current visibly reversing, ripples running upstream; a village well overflowing on the bank in the foreground.",
+   "motion": [
+    "0-6s: current slows and stills",
+    "6-12s: water runs upstream; the well brims over"
+   ],
+   "sound": "Water churn, low rumble, a temple bell knocked by wind.",
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Water shot: drive from our L_Ganga river-bend render (depth + first frame) with a reversed flow map; the well and pots are 3D props in the first frame. No figures.",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "assets": {
+    "megascans": [
+     "MS-891ec864",
+     "MS-7df9d5b8"
+    ],
+    "polyhaven": [
+     "PO-river_walk_1"
+    ],
+    "india_pack": [
+     "matka"
+    ],
+    "freesound": [
+     "FS-251655",
+     "FS-653664"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "11216-11222",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E16-03-03",
+   "scene": "sc03",
+   "dur": 16,
+   "chars": [
+    "@krishna",
+    "@satyaki",
+    "@daruka"
+   ],
+   "beat": "action",
+   "shot_type": "wide_action",
+   "panel": "flowers_on_his_road",
+   "camera": "Tracking wide, 35mm, alongside the car",
+   "lens_mm": 35,
+   "camera_move": "tracking",
+   "action": "Where Krishna's car passes the air is sweet: lotus petals fall, village women strew wild flowers, cranes, peacocks and swans wheel to his right.",
+   "frame": "Krishna's car LEFT moving right along a clean road between green fields, Daruka driving, Satyaki beside Krishna; petals in the air; a line of village women at the roadside throwing flowers; cranes and swans passing on the right.",
+   "motion": [
+    "0-8s: track alongside, petals falling",
+    "8-16s: birds cross right in front of the steeds"
+   ],
+   "sound": "Wheels, hooves, birdsong, peacock call, women's ululation far.",
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "assets": {
+    "megascans": [
+     "MS-229dfc91",
+     "MS-4da7a4fb"
+    ],
+    "built": [
+     "HST-royal_chariot",
+     "SM_krk_horse_white"
+    ],
+    "planned": [
+     "PLAN-024",
+     "PLAN-025"
+    ],
+    "india_pack": [
+     "ratha"
+    ],
+    "freesound": [
+     "FS-688203",
+     "FS-261010",
+     "FS-437081"
+    ],
+    "sketchfab": [
+     "SK-b856c4f123"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "11061-11064, 11229-11240",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E16-03-04",
+   "scene": "sc03",
+   "dur": 18,
+   "chars": [
+    "@krishna",
+    "@parashurama"
+   ],
+   "beat": "setup",
+   "shot_type": "two_shot",
+   "panel": "rishis_by_the_road",
+   "camera": "Two-shot, 50mm, slow push-in",
+   "lens_mm": 50,
+   "camera_move": "slow push-in",
+   "action": "Krishna alights to greet the rishis standing on both sides of the road; Jamadagni's son Rama embraces him and says they will come to watch the assembly.",
+   "frame": "Roadside under a banyan. Krishna LEFT, palms joined, having stepped down; Parashurama RIGHT, ascetic with matted hair and axe, embracing him; other rishis blazing softly in two lines along the road.",
+   "motion": [
+    "0-6s: Krishna steps down and bows",
+    "6-12s: Parashurama embraces him",
+    "12-18s: he speaks"
+   ],
+   "sound": "Wind in the banyan, soft drone, rishis' chant far.",
+   "dialogue": [
+    {
+     "who": "@parashurama",
+     "line": "We will go there to see that grand sight, and to hear the words you will speak to the Kurus. Go safely, hero; we will meet you again.",
+     "lang": "hi",
+     "lines": "11160-11172"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "assets": {
+    "megascans": [
+     "MS-229dfc91",
+     "MS-4da7a4fb"
+    ],
+    "built": [
+     "HST-royal_chariot",
+     "SM_krk_horse_white",
+     "CAST-krishna"
+    ],
+    "planned": [
+     "PLAN-024"
+    ],
+    "india_pack": [
+     "ratha"
+    ],
+    "freesound": [
+     "FS-553453",
+     "FS-436421"
+    ],
+    "mixamo": [
+     "MX-Quick_Formal_Bow_fbx_Quick_Formal_Bow"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "11145-11172",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E16-03-05",
+   "scene": "sc03",
+   "dur": 15,
+   "chars": [],
+   "beat": "transition",
+   "shot_type": "establishing_wide",
+   "panel": "vrikasthala_pavilions",
+   "camera": "Extreme wide, 24mm, slow pan right",
+   "lens_mm": 24,
+   "camera_move": "slow pan",
+   "action": "Sunset at Vrikasthala: Duryodhana's jewelled pavilion stands untouched while Krishna's people set up their own tents and he says his evening prayers.",
+   "frame": "Painted wide: a gem-studded pavilion with silk canopies LEFT, empty, lamps unlit; RIGHT a modest camp of tents, horses unharnessed, a tiny figure in yellow at prayer facing the red sun.",
+   "motion": [
+    "0-8s: pan from the empty pavilion",
+    "8-15s: settle on the camp and the praying figure"
+   ],
+   "sound": "Evening birds, horses watered, low wind; silence from the pavilion.",
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Establishing wide: drive from our L_Hastinapur outskirts layout render (pavilion and tents in 3D, depth + first frame). Krishna is a 3D figure under 3 percent of frame, composited on top; no face visible.",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "assets": {
+    "built": [
+     "HST-chhatri",
+     "HST-royal_chariot"
+    ],
+    "planned": [
+     "PLAN-024",
+     "PLAN-062"
+    ],
+    "polyhaven": [
+     "PO-qwantani_sunset_puresky"
+    ],
+    "freesound": [
+     "FS-422581",
+     "FS-389631"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "11250-11270, 11314-11333",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E16-04-01",
+   "scene": "sc04",
+   "dur": 14,
+   "chars": [],
+   "beat": "setup",
+   "shot_type": "crowd",
+   "panel": "citizens_line_streets",
+   "camera": "Wide, 28mm, slow crane down",
+   "lens_mm": 28,
+   "camera_move": "slow crane down",
+   "action": "No one stays indoors: citizens line the jewelled streets and bow their heads to the ground; balconies sag with high-born women.",
+   "frame": "Painted street of Hastinapura decorated with garlands and gems, packed balconies of women above, men and children below bowing, the gold car small in the far distance.",
+   "motion": [
+    "0-8s: crane down past the crowded balconies",
+    "8-14s: the crowd bows as one"
+   ],
+   "sound": "Huge crowd murmur rising to chanting praise, conch far.",
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Crowd wide: drive from our L_Hastinapur street render with PLAN-025 crowd bases (depth + first frame). The car stays a 3D layer (HST-royal_chariot); no hero faces in this shot.",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "assets": {
+    "built": [
+     "HST-palace",
+     "HST-gate_arch",
+     "HST-mansion",
+     "HST-royal_chariot"
+    ],
+    "planned": [
+     "PLAN-025",
+     "PLAN-024"
+    ],
+    "polyhaven": [
+     "PO-qwantani_dawn_puresky"
+    ],
+    "freesound": [
+     "FS-353704",
+     "FS-703642"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "11590-11600",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E16-04-02",
+   "scene": "sc04",
+   "dur": 14,
+   "chars": [
+    "@krishna",
+    "@bhishma",
+    "@drona",
+    "@kripa"
+   ],
+   "beat": "setup",
+   "shot_type": "wide_action",
+   "panel": "elders_meet_him",
+   "camera": "Wide, 35mm, slow dolly back",
+   "lens_mm": 35,
+   "camera_move": "slow dolly",
+   "action": "Bhishma, Drona, Kripa and Dhritarashtra's sons, all but Duryodhana, meet Krishna on the road and walk him in; the steeds move slowly through the press.",
+   "frame": "Krishna's car centre, slowed in the crowd; Bhishma LEFT in white, Drona and Kripa beside him walking; the Kaurava princes behind in fine robes; no Duryodhana.",
+   "motion": [
+    "0-8s: the elders reach the car and greet him",
+    "8-14s: the car inches forward behind them"
+   ],
+   "sound": "Crowd, hooves at a walk, bells on harness.",
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "assets": {
+    "built": [
+     "HST-palace",
+     "HST-gate_arch",
+     "HST-mansion",
+     "HST-royal_chariot",
+     "CAST-bhishma",
+     "CAST-krishna"
+    ],
+    "planned": [
+     "PLAN-025",
+     "PLAN-024"
+    ],
+    "polyhaven": [
+     "PO-qwantani_dawn_puresky"
+    ],
+    "freesound": [
+     "FS-479701",
+     "FS-353704"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "11583-11598",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E16-04-03",
+   "scene": "sc04",
+   "dur": 14,
+   "chars": [
+    "@dhritarashtra",
+    "@krishna",
+    "@bhishma",
+    "@drona"
+   ],
+   "beat": "setup",
+   "shot_type": "medium",
+   "panel": "the_blind_king_rises",
+   "camera": "Medium, 35mm, locked",
+   "lens_mm": 35,
+   "camera_move": "locked",
+   "action": "In the ash-coloured palace the blind king rises with Drona and Bhishma to honour Krishna, who worships him and Bhishma.",
+   "frame": "Grey-white palace chamber, third inner court. Dhritarashtra CENTRE rising from his throne, clouded eyes level; Bhishma and Drona rising either side; Krishna entering from LEFT, bowing.",
+   "motion": [
+    "0-6s: the king stands",
+    "6-14s: Krishna bows before him and Bhishma"
+   ],
+   "sound": "Room tone, silk, the creak of the throne.",
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "assets": {
+    "megascans": [
+     "MS-e937396d",
+     "MS-133c3d6b"
+    ],
+    "ambientcg": [
+     "AM-Marble016"
+    ],
+    "built": [
+     "HST-throne_hall",
+     "HST-lamp_pillar",
+     "CAST-krishna",
+     "CAST-bhishma"
+    ],
+    "planned": [
+     "PLAN-062"
+    ],
+    "india_pack": [
+     "sabha_throne",
+     "sandstone_pillar",
+     "deepam"
+    ],
+    "mixamo": [
+     "MX-Quick_Formal_Bow_fbx_Quick_Formal_Bow"
+    ],
+    "freesound": [
+     "FS-675054"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "11602-11614",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E16-04-04",
+   "scene": "sc04",
+   "dur": 14,
+   "chars": [
+    "@krishna",
+    "@dhritarashtra"
+   ],
+   "beat": "setup",
+   "shot_type": "medium",
+   "panel": "guest_rites_and_jests",
+   "camera": "Medium, 50mm, slow arc",
+   "lens_mm": 50,
+   "camera_move": "slow arc",
+   "action": "Krishna takes the gold seat; the king's priests offer a cow, honey, curds and water; he laughs and jests with the Kurus as kinsmen.",
+   "frame": "Krishna seated on a jewelled gold seat, a priest offering a bowl of curds and honey, a white cow led at frame edge; Kuru princes laughing round him.",
+   "motion": [
+    "0-8s: the offering",
+    "8-14s: Krishna laughs with the princes"
+   ],
+   "sound": "Light laughter, bells, the cow lowing softly.",
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "assets": {
+    "megascans": [
+     "MS-e937396d",
+     "MS-133c3d6b"
+    ],
+    "ambientcg": [
+     "AM-Marble016"
+    ],
+    "built": [
+     "HST-throne_hall",
+     "HST-lamp_pillar"
+    ],
+    "planned": [
+     "PLAN-062"
+    ],
+    "india_pack": [
+     "sabha_throne",
+     "sandstone_pillar",
+     "deepam",
+     "kalash"
+    ],
+    "freesound": [
+     "FS-678668",
+     "FS-514734"
+    ],
+    "mixamo": [
+     "MX-Sitting_Talking_fbx_Sitting_Talking"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "11614-11621",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E16-04-05",
+   "scene": "sc04",
+   "dur": 14,
+   "chars": [
+    "@vidura",
+    "@krishna"
+   ],
+   "beat": "resolution",
+   "shot_type": "two_shot",
+   "panel": "vidura_welcomes",
+   "camera": "Two-shot, 50mm, locked",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "At his own house Vidura worships Krishna and asks after the Pandavas.",
+   "frame": "Vidura's plain house: a lamplit inner room with clay pots and a reed mat. Vidura LEFT, bowing with an offering; Krishna RIGHT, smiling, seated.",
+   "motion": [
+    "0-6s: Vidura bows and offers",
+    "6-14s: he speaks and sits close to listen"
+   ],
+   "sound": "Quiet house, birds in the courtyard, lamp.",
+   "dialogue": [
+    {
+     "who": "@vidura",
+     "line": "What use is telling you my joy at your coming, lotus-eyed one? You are the inner soul of every creature.",
+     "lang": "hi",
+     "lines": "11625-11627"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "assets": {
+    "megascans": [
+     "MS-ef9d1118",
+     "MS-031c9f53"
+    ],
+    "built": [
+     "HST-mansion",
+     "HST-lamp_pillar",
+     "CAST-krishna"
+    ],
+    "india_pack": [
+     "deepam",
+     "matka",
+     "kalash"
+    ],
+    "freesound": [
+     "FS-680476",
+     "FS-614404"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "11621-11636",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E16-05-01",
+   "scene": "sc05",
+   "dur": 14,
+   "chars": [
+    "@kunti",
+    "@krishna"
+   ],
+   "beat": "hook",
+   "shot_type": "two_shot",
+   "panel": "kunti_embraces",
+   "camera": "Two-shot, 50mm, slow push-in",
+   "lens_mm": 50,
+   "camera_move": "slow push-in",
+   "action": "In the afternoon Krishna comes to his aunt Pritha; she throws her arms round his neck and weeps for her sons.",
+   "frame": "Kunti's plain room in Vidura's house, afternoon light through a carved screen. Kunti LEFT in undyed cotton, arms round Krishna's neck; Krishna RIGHT, holding her.",
+   "motion": [
+    "0-8s: she reaches him and clings",
+    "8-14s: she weeps; he holds still"
+   ],
+   "sound": "Her weeping, afternoon birds outside, drone.",
+   "grade": "S",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "assets": {
+    "megascans": [
+     "MS-ef9d1118",
+     "MS-031c9f53"
+    ],
+    "built": [
+     "HST-mansion",
+     "HST-lamp_pillar",
+     "CAST-krishna"
+    ],
+    "india_pack": [
+     "deepam",
+     "matka",
+     "kalash",
+     "carved_screen"
+    ],
+    "freesound": [
+     "FS-473854"
+    ],
+    "mixamo": [
+     "MX-Crying_fbx_Crying"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "11662-11668",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E16-05-02",
+   "scene": "sc05",
+   "dur": 16,
+   "chars": [
+    "@kunti"
+   ],
+   "beat": "setup",
+   "shot_type": "hero_closeup",
+   "panel": "woken_by_conchs",
+   "camera": "Close-up, 85mm, locked",
+   "lens_mm": 85,
+   "camera_move": "locked",
+   "action": "Kunti asks how her sons, who were woken by conchs and flutes, could sleep in the forest among the cries of beasts.",
+   "frame": "Close-up of Kunti, LEFT third, grey at the temples, sari end held at her chest, eyes on Krishna off frame right.",
+   "motion": [
+    "0-16s: she speaks, voice choked, one hand lifting"
+   ],
+   "sound": "Room tone; a faint conch-and-flute memory under her words (designed).",
+   "dialogue": [
+    {
+     "who": "@kunti",
+     "line": "They were woken by conchs and flutes and drums. How could they wake in the deep woods to the howls of beasts?",
+     "lang": "hi",
+     "lines": "11684-11696"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "assets": {
+    "megascans": [
+     "MS-ef9d1118",
+     "MS-031c9f53"
+    ],
+    "built": [
+     "HST-mansion",
+     "HST-lamp_pillar"
+    ],
+    "india_pack": [
+     "deepam",
+     "matka",
+     "kalash"
+    ],
+    "freesound": [
+     "FS-711031"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "11679-11700",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E16-05-03",
+   "scene": "sc05",
+   "dur": 16,
+   "chars": [
+    "@kunti"
+   ],
+   "beat": "twist",
+   "shot_type": "hero_closeup",
+   "panel": "given_away_with_a_ball",
+   "camera": "Close-up, 85mm, slow push-in",
+   "lens_mm": 85,
+   "camera_move": "slow push-in",
+   "action": "Kunti blames her own father, who gave her away to Kuntibhoja while she was a child playing with a ball.",
+   "frame": "Tighter close-up of Kunti, light dimming as a cloud passes the screen, her gaze drops to the floor.",
+   "motion": [
+    "0-10s: she speaks",
+    "10-16s: she falls silent, lips pressed"
+   ],
+   "sound": "Silence under the line; a single sarangi note after.",
+   "dialogue": [
+    {
+     "who": "@kunti",
+     "line": "I blame neither myself nor Suyodhana, but my father alone. While I was a child playing with a ball, he gave me away to his friend Kuntibhoja.",
+     "lang": "hi",
+     "lines": "11815-11819"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "assets": {
+    "megascans": [
+     "MS-ef9d1118",
+     "MS-031c9f53"
+    ],
+    "built": [
+     "HST-mansion",
+     "HST-lamp_pillar"
+    ],
+    "india_pack": [
+     "deepam",
+     "matka",
+     "kalash"
+    ],
+    "freesound": [
+     "FS-532428"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "11815-11821",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E16-05-04",
+   "scene": "sc05",
+   "dur": 12,
+   "chars": [
+    "@kunti"
+   ],
+   "beat": "twist",
+   "shot_type": "hero_closeup",
+   "panel": "the_kshatriya_mother",
+   "camera": "Close-up, 85mm, locked",
+   "lens_mm": 85,
+   "camera_move": "locked",
+   "action": "Kunti lifts her head and sends a message to Arjuna and Bhima.",
+   "frame": "Close-up of Kunti, chin raised, eyes dry now, hard light from the screen.",
+   "motion": [
+    "0-12s: she speaks firmly"
+   ],
+   "sound": "Drone rises; one low drum stroke.",
+   "dialogue": [
+    {
+     "who": "@kunti",
+     "line": "Tell Arjuna and Bhima: the time has come for which a Kshatriya woman bears a son.",
+     "lang": "hi",
+     "lines": "11846-11848"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "assets": {
+    "megascans": [
+     "MS-ef9d1118",
+     "MS-031c9f53"
+    ],
+    "built": [
+     "HST-mansion",
+     "HST-lamp_pillar"
+    ],
+    "india_pack": [
+     "deepam",
+     "matka",
+     "kalash"
+    ],
+    "freesound": [
+     "FS-632099"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "11842-11850",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E16-05-05",
+   "scene": "sc05",
+   "dur": 12,
+   "chars": [
+    "@krishna",
+    "@kunti"
+   ],
+   "beat": "resolution",
+   "shot_type": "medium",
+   "panel": "the_wise_delight_in_extremes",
+   "camera": "Medium, 50mm, slow arc",
+   "lens_mm": 50,
+   "camera_move": "slow arc",
+   "action": "Krishna consoles her: the wise choose the extremes; she will soon see her sons lords of the earth. He walks round her and leaves.",
+   "frame": "Krishna RIGHT seated close to Kunti LEFT, speaking gently; at the end he rises and walks round her.",
+   "motion": [
+    "0-8s: he speaks",
+    "8-12s: he rises and circles her respectfully"
+   ],
+   "sound": "Soft drone, footsteps on the mat.",
+   "dialogue": [
+    {
+     "who": "@krishna",
+     "line": "The wise delight in extremes. You will soon see your sons lords of the whole earth, their foes slain.",
+     "lang": "hi",
+     "lines": "11905-11910"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "assets": {
+    "megascans": [
+     "MS-ef9d1118",
+     "MS-031c9f53"
+    ],
+    "built": [
+     "HST-mansion",
+     "HST-lamp_pillar",
+     "CAST-krishna"
+    ],
+    "india_pack": [
+     "deepam",
+     "matka",
+     "kalash"
+    ],
+    "freesound": [
+     "FS-637550"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "11903-11952",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E16-06-01",
+   "scene": "sc06",
+   "dur": 12,
+   "chars": [],
+   "beat": "setup",
+   "shot_type": "establishing_wide",
+   "panel": "duryodhana_palace",
+   "camera": "Extreme wide, 24mm, slow push-in",
+   "lens_mm": 24,
+   "camera_move": "slow push-in",
+   "action": "Duryodhana's palace, high as a hilltop and white as a mass of clouds; Krishna crosses three great yards unchecked.",
+   "frame": "Painted wide of a towering white palace on a terrace, three successive courtyards with gates, a tiny figure in yellow crossing the second yard, guards stepping aside.",
+   "motion": [
+    "0-12s: push in over the yards as the figure crosses"
+   ],
+   "sound": "Wind, guards' spears grounded, a far gong.",
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Establishing wide: drive from our L_Hastinapur palace render (PLAN-036 kit, depth + first frame). Krishna is a 3D figure under 3 percent of frame composited on top.",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "assets": {
+    "built": [
+     "HST-palace",
+     "HST-gate_arch",
+     "HST-mansion",
+     "HST-royal_chariot",
+     "HST-throne_hall"
+    ],
+    "planned": [
+     "PLAN-025",
+     "PLAN-024",
+     "PLAN-036"
+    ],
+    "polyhaven": [
+     "PO-qwantani_dawn_puresky"
+    ],
+    "freesound": [
+     "FS-726317",
+     "FS-440600"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "11958-11966",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E16-06-02",
+   "scene": "sc06",
+   "dur": 15,
+   "chars": [
+    "@duryodhana",
+    "@karna",
+    "@duhshasana",
+    "@shakuni",
+    "@krishna"
+   ],
+   "beat": "setup",
+   "shot_type": "medium",
+   "panel": "throne_among_kings",
+   "camera": "Medium wide, 35mm, slow dolly in",
+   "lens_mm": 35,
+   "camera_move": "slow dolly",
+   "action": "Duryodhana on his throne among a thousand kings, Karna, Duhshasana and Shakuni beside him; all rise as Krishna enters and takes a gold seat.",
+   "frame": "Duryodhana's hall. Throne RIGHT with Duryodhana, Karna at his right hand, Duhshasana and Shakuni beside; kings in rows behind. Krishna LEFT entering, facing right.",
+   "motion": [
+    "0-8s: they rise",
+    "8-15s: Krishna greets them by age and sits"
+   ],
+   "sound": "Hall murmur, silk, seats creaking as the kings rise.",
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "assets": {
+    "megascans": [
+     "MS-e937396d",
+     "MS-133c3d6b"
+    ],
+    "ambientcg": [
+     "AM-Marble016"
+    ],
+    "built": [
+     "HST-throne_hall",
+     "HST-lamp_pillar",
+     "CAST-duryodhana",
+     "CAST-karna",
+     "CAST-shakuni"
+    ],
+    "planned": [
+     "PLAN-062"
+    ],
+    "india_pack": [
+     "sabha_throne",
+     "sandstone_pillar",
+     "deepam"
+    ],
+    "freesound": [
+     "FS-675054"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "11962-11979",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E16-06-03",
+   "scene": "sc06",
+   "dur": 16,
+   "chars": [
+    "@duryodhana",
+    "@karna"
+   ],
+   "beat": "twist",
+   "shot_type": "over_shoulder",
+   "panel": "why_not_eat",
+   "camera": "Over-the-shoulder from Krishna, 50mm, locked",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "Duryodhana, glancing at Karna, asks gently, with deceit behind it, why Krishna will not take the food and beds prepared for him.",
+   "frame": "Over Krishna's shoulder (LEFT foreground, soft). Duryodhana RIGHT facing left, smiling, eyes flicking to Karna beside him; tables of dishes and silver vessels behind.",
+   "motion": [
+    "0-4s: Duryodhana glances at Karna",
+    "4-16s: he speaks in a soft voice"
+   ],
+   "sound": "Room hush; a cup set down.",
+   "dialogue": [
+    {
+     "who": "@duryodhana",
+     "line": "Why, Janardana, do you not accept the food and drink, the robes and beds we have made ready for you?",
+     "lang": "hi",
+     "lines": "11983-11986"
+    },
+    {
+     "who": "@duryodhana",
+     "line": "With you, Govinda, we have no quarrel and no war.",
+     "lang": "hi",
+     "lines": "12008-12009"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "assets": {
+    "megascans": [
+     "MS-e937396d",
+     "MS-133c3d6b"
+    ],
+    "ambientcg": [
+     "AM-Marble016"
+    ],
+    "built": [
+     "HST-throne_hall",
+     "HST-lamp_pillar",
+     "CAST-duryodhana"
+    ],
+    "planned": [
+     "PLAN-062"
+    ],
+    "india_pack": [
+     "sabha_throne",
+     "sandstone_pillar",
+     "deepam",
+     "kalash"
+    ],
+    "mixamo": [
+     "MX-Sitting_Talking_fbx_Sitting_Talking"
+    ],
+    "freesound": [
+     "FS-675054"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "11980-11990, 12000-12011",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E16-06-04",
+   "scene": "sc06",
+   "dur": 16,
+   "chars": [
+    "@krishna"
+   ],
+   "beat": "reveal",
+   "shot_type": "hero_closeup",
+   "panel": "envoys_eat_after",
+   "camera": "Close-up, 85mm, locked, Krishna LEFT facing right",
+   "lens_mm": 85,
+   "camera_move": "locked",
+   "action": "Krishna raises his right arm and answers in a voice like thunder-clouds.",
+   "frame": "Close-up of Krishna, LEFT third, right arm lifting out of frame bottom, gaze level at Duryodhana off right; warm key, cool shadow.",
+   "motion": [
+    "0-4s: the arm lifts",
+    "4-16s: he speaks clearly, not a syllable dropped"
+   ],
+   "sound": "Silence; his voice only; one low drum on the last word.",
+   "dialogue": [
+    {
+     "who": "@krishna",
+     "line": "Envoys eat and accept worship only after their mission succeeds. When mine succeeds, you may feast me and my men.",
+     "lang": "hi",
+     "lines": "11998-12001"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "assets": {
+    "megascans": [
+     "MS-e937396d",
+     "MS-133c3d6b"
+    ],
+    "ambientcg": [
+     "AM-Marble016"
+    ],
+    "built": [
+     "HST-throne_hall",
+     "HST-lamp_pillar",
+     "CAST-krishna"
+    ],
+    "planned": [
+     "PLAN-062"
+    ],
+    "india_pack": [
+     "sabha_throne",
+     "sandstone_pillar",
+     "deepam"
+    ],
+    "freesound": [
+     "FS-679720"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "11993-12000",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E16-06-05",
+   "scene": "sc06",
+   "dur": 16,
+   "chars": [
+    "@krishna"
+   ],
+   "beat": "resolution",
+   "shot_type": "hero_closeup",
+   "panel": "food_of_vidura",
+   "camera": "Close-up to medium, 85mm, slow pull-back",
+   "lens_mm": 85,
+   "camera_move": "slow pull-back",
+   "action": "Krishna: he who hates the Pandavas hates him; this food is defiled; he will eat only what Vidura gives. He rises and walks out of the blazing palace.",
+   "frame": "Close-up of Krishna, then pull back as he rises, the laid feast in soft focus between him and the throne, the kings frozen.",
+   "motion": [
+    "0-10s: he speaks",
+    "10-16s: he rises and turns to go; pull back"
+   ],
+   "sound": "Kings' stunned hush, his footsteps, door far.",
+   "dialogue": [
+    {
+     "who": "@krishna",
+     "line": "He who hates them hates me; he who loves them loves me. The Pandavas and I have one soul.",
+     "lang": "hi",
+     "lines": "12025-12027"
+    },
+    {
+     "who": "@krishna",
+     "line": "Defiled by wickedness, this food is not fit for me. I will eat only what Vidura gives.",
+     "lang": "hi",
+     "lines": "12035-12037"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "assets": {
+    "megascans": [
+     "MS-e937396d",
+     "MS-133c3d6b"
+    ],
+    "ambientcg": [
+     "AM-Marble016"
+    ],
+    "built": [
+     "HST-throne_hall",
+     "HST-lamp_pillar",
+     "CAST-krishna"
+    ],
+    "planned": [
+     "PLAN-062"
+    ],
+    "india_pack": [
+     "sabha_throne",
+     "sandstone_pillar",
+     "deepam"
+    ],
+    "freesound": [
+     "FS-637550"
+    ],
+    "mixamo": [
+     "MX-Gestures_Pack_Basic_zip_shaking_head_no"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "12015-12045",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E16-07-01",
+   "scene": "sc07",
+   "dur": 12,
+   "chars": [
+    "@bhishma",
+    "@drona",
+    "@kripa",
+    "@krishna"
+   ],
+   "beat": "setup",
+   "shot_type": "medium",
+   "panel": "houses_offered",
+   "camera": "Medium, 35mm, locked",
+   "lens_mm": 35,
+   "camera_move": "locked",
+   "action": "Bhishma, Drona, Kripa and Vahlika come to Vidura's house and offer Krishna their own houses and all their wealth; he sends them away courteously.",
+   "frame": "Vidura's courtyard at dusk: the elders LEFT, palms open; Krishna RIGHT on a plain seat, bowing his head in thanks.",
+   "motion": [
+    "0-8s: they make the offer",
+    "8-12s: he answers, they withdraw"
+   ],
+   "sound": "Courtyard evening, birds settling.",
+   "dialogue": [
+    {
+     "who": "@krishna",
+     "line": "You may go. I am much honoured by your offers.",
+     "lang": "hi",
+     "lines": "12056-12057"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "assets": {
+    "megascans": [
+     "MS-ef9d1118",
+     "MS-031c9f53"
+    ],
+    "built": [
+     "HST-mansion",
+     "HST-lamp_pillar",
+     "CAST-bhishma",
+     "CAST-krishna"
+    ],
+    "india_pack": [
+     "deepam",
+     "matka",
+     "kalash"
+    ],
+    "freesound": [
+     "FS-422581"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "12046-12057",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E16-07-02",
+   "scene": "sc07",
+   "dur": 16,
+   "chars": [
+    "@kunti",
+    "@krishna",
+    "@vidura"
+   ],
+   "beat": "reveal",
+   "shot_type": "medium",
+   "panel": "the_clean_food",
+   "camera": "Medium, 50mm, slow dolly",
+   "lens_mm": 50,
+   "camera_move": "slow dolly",
+   "action": "Kunti sets clean savoury food before Krishna; he first gives a portion, with gifts, to the Brahmanas, then eats what remains with his attendants. Vidura watches, content.",
+   "frame": "Lamplit inner room. Kunti LEFT kneeling, setting leaf-plates of food on a low mat; Krishna centre handing portions to two Brahmanas RIGHT; Vidura behind, smiling.",
+   "motion": [
+    "0-6s: Kunti sets down the food",
+    "6-12s: Krishna serves the Brahmanas",
+    "12-16s: he eats with his men"
+   ],
+   "sound": "Leaf plates, water poured from a clay pot, quiet voices.",
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "assets": {
+    "megascans": [
+     "MS-ef9d1118",
+     "MS-031c9f53"
+    ],
+    "built": [
+     "HST-mansion",
+     "HST-lamp_pillar"
+    ],
+    "india_pack": [
+     "deepam",
+     "matka",
+     "kalash",
+     "thatched_hut"
+    ],
+    "mixamo": [
+     "MX-Kneeling_Down_fbx_Kneeling_Down"
+    ],
+    "freesound": [
+     "FS-680476"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "12057-12065",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E16-07-03",
+   "scene": "sc07",
+   "dur": 14,
+   "chars": [
+    "@vidura"
+   ],
+   "beat": "twist",
+   "shot_type": "hero_closeup",
+   "panel": "not_well_judged",
+   "camera": "Close-up, 85mm, locked",
+   "lens_mm": 85,
+   "camera_move": "locked",
+   "action": "In the night Vidura warns Krishna that coming here was ill-judged: Duryodhana is proud, wicked and sure of victory.",
+   "frame": "Close-up of Vidura by a single lamp, night, face deeply lined, eyes on Krishna off frame right.",
+   "motion": [
+    "0-14s: he speaks low, glancing once toward the door"
+   ],
+   "sound": "Night insects, lamp, far watchman's call.",
+   "dialogue": [
+    {
+     "who": "@vidura",
+     "line": "This coming of yours, Keshava, was not well judged. Dhritarashtra's son is wicked and wrathful, and disobeys the commands of the aged.",
+     "lang": "hi",
+     "lines": "12093-12096"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "assets": {
+    "megascans": [
+     "MS-ef9d1118",
+     "MS-031c9f53"
+    ],
+    "built": [
+     "HST-mansion",
+     "HST-lamp_pillar"
+    ],
+    "india_pack": [
+     "deepam",
+     "matka",
+     "kalash"
+    ],
+    "freesound": [
+     "FS-268962",
+     "FS-680476"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "12088-12100",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E16-07-04",
+   "scene": "sc07",
+   "dur": 16,
+   "chars": [
+    "@krishna",
+    "@vidura"
+   ],
+   "beat": "resolution",
+   "shot_type": "two_shot",
+   "panel": "merit_even_in_failure",
+   "camera": "Two-shot, 50mm, slow push-in",
+   "lens_mm": 50,
+   "camera_move": "slow push-in",
+   "action": "Krishna answers that he knows Duryodhana's wickedness, but one who strives to free the earth from death earns merit even if he fails.",
+   "frame": "Two-shot by lamplight: Krishna LEFT, Vidura RIGHT, both seated on a mat, the lamp between them.",
+   "motion": [
+    "0-16s: Krishna speaks; Vidura slowly nods"
+   ],
+   "sound": "Night, lamp, a soft flute far off.",
+   "dialogue": [
+    {
+     "who": "@krishna",
+     "line": "If a man strives with all his strength to do a good act and fails, the merit of it is still his. I will sincerely try for peace.",
+     "lang": "hi",
+     "lines": "12205-12211"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "assets": {
+    "megascans": [
+     "MS-ef9d1118",
+     "MS-031c9f53"
+    ],
+    "built": [
+     "HST-mansion",
+     "HST-lamp_pillar",
+     "CAST-krishna"
+    ],
+    "india_pack": [
+     "deepam",
+     "matka",
+     "kalash"
+    ],
+    "freesound": [
+     "FS-711031"
+    ],
+    "mixamo": [
+     "MX-Sitting_Talking_fbx_Sitting_Talking"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "12193-12212",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E16-07-05",
+   "scene": "sc07",
+   "dur": 12,
+   "chars": [],
+   "beat": "transition",
+   "shot_type": "sky",
+   "panel": "stars_over_vidura",
+   "camera": "Wide, 24mm, slow tilt up",
+   "lens_mm": 24,
+   "camera_move": "slow tilt up",
+   "action": "The night, lit with bright stars, passes against Vidura's wishes.",
+   "frame": "Painted night sky thick with stars over the low roof of Vidura's house and the dark palace towers; the first grey of dawn at the edge.",
+   "motion": [
+    "0-12s: tilt up into the stars as the east greys"
+   ],
+   "sound": "Night insects thinning into the first birds.",
+   "grade": "C",
+   "route": "ai",
+   "route_note": "Sky shot: drive from a matte star plate over our L_Hastinapur rooftop render (depth + first frame). No figures.",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "assets": {
+    "built": [
+     "HST-mansion",
+     "HST-palace"
+    ],
+    "polyhaven": [
+     "PO-kloppenheim_06_puresky"
+    ],
+    "freesound": [
+     "FS-268962",
+     "FS-614404"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "12280-12285",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E16-08-01",
+   "scene": "sc08",
+   "dur": 12,
+   "chars": [
+    "@krishna",
+    "@duryodhana",
+    "@shakuni"
+   ],
+   "beat": "setup",
+   "shot_type": "medium",
+   "panel": "dawn_summons",
+   "camera": "Medium, 35mm, locked",
+   "lens_mm": 35,
+   "camera_move": "locked",
+   "action": "At dawn bards wake Krishna with conchs and cymbals; he bathes, offers ghee to the fire and worships the rising sun; Duryodhana and Shakuni come to summon him.",
+   "frame": "Vidura's courtyard at sunrise: Krishna LEFT at a small fire altar, palms joined to the sun; Duryodhana and Shakuni RIGHT at the gate, bowing slightly.",
+   "motion": [
+    "0-6s: Krishna pours ghee into the fire",
+    "6-12s: the two arrive and speak"
+   ],
+   "sound": "Conch and cymbals of the bards, fire hiss, dawn birds.",
+   "dialogue": [
+    {
+     "who": "@shakuni",
+     "line": "Dhritarashtra sits in his court with all the Kurus and all the kings. They wait for you, Govinda.",
+     "lang": "hi",
+     "lines": "12295-12299"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "assets": {
+    "megascans": [
+     "MS-ef9d1118",
+     "MS-031c9f53"
+    ],
+    "built": [
+     "HST-mansion",
+     "HST-lamp_pillar",
+     "CAST-krishna",
+     "CAST-duryodhana",
+     "CAST-shakuni"
+    ],
+    "india_pack": [
+     "deepam",
+     "matka",
+     "kalash",
+     "havan_kund",
+     "shankha"
+    ],
+    "freesound": [
+     "FS-78974",
+     "FS-626261"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "12286-12301",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E16-08-02",
+   "scene": "sc08",
+   "dur": 14,
+   "chars": [],
+   "beat": "setup",
+   "shot_type": "crowd",
+   "panel": "procession_to_court",
+   "camera": "Wide, 28mm, slow crane up",
+   "lens_mm": 28,
+   "camera_move": "slow crane up",
+   "action": "The procession to the court: thousands of soldiers with swords and lances march ahead, five hundred elephants and a thousand cars follow; terraces are packed with women.",
+   "frame": "Painted avenue of Hastinapura in morning light: ranks of soldiers in many-coloured dress, elephants with painted heads, the gold car in the middle distance, crowded terraces on both sides.",
+   "motion": [
+    "0-14s: crane up over the marching ranks to the car"
+   ],
+   "sound": "Marching feet, elephants, crowd roar, drums.",
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Crowd wide: drive from our L_Hastinapur avenue render with instanced PLAN-025 soldiers and HST-royal_elephant (depth + first frame). The car stays a 3D layer; no hero faces.",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "assets": {
+    "built": [
+     "HST-palace",
+     "HST-gate_arch",
+     "HST-mansion",
+     "HST-royal_chariot",
+     "HST-royal_elephant"
+    ],
+    "planned": [
+     "PLAN-025",
+     "PLAN-024"
+    ],
+    "polyhaven": [
+     "PO-qwantani_dawn_puresky"
+    ],
+    "freesound": [
+     "FS-353704",
+     "FS-209546"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "12325-12340",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E16-08-03",
+   "scene": "sc08",
+   "dur": 14,
+   "chars": [
+    "@krishna",
+    "@vidura",
+    "@satyaki"
+   ],
+   "beat": "action",
+   "shot_type": "wide_action",
+   "panel": "arm_in_arm",
+   "camera": "Wide, 28mm, slow dolly back before them",
+   "lens_mm": 28,
+   "camera_move": "slow dolly",
+   "action": "At the court gate his men blow conchs; the kings' hair stands on end at the rumble of his car; Krishna alights and enters arm in arm with Vidura and Satyaki.",
+   "frame": "The great doors of the assembly hall, conch-bearers either side; Krishna CENTRE walking in, Vidura LEFT and Satyaki RIGHT holding his arms; light pouring in behind them.",
+   "motion": [
+    "0-4s: conchs blown",
+    "4-14s: the three walk in toward camera"
+   ],
+   "sound": "Massed conchs, a deep car rumble, then the hall's reverb.",
+   "grade": "S",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "assets": {
+    "megascans": [
+     "MS-e937396d",
+     "MS-133c3d6b"
+    ],
+    "ambientcg": [
+     "AM-Marble016"
+    ],
+    "built": [
+     "HST-throne_hall",
+     "HST-lamp_pillar",
+     "CAST-krishna"
+    ],
+    "planned": [
+     "PLAN-062"
+    ],
+    "india_pack": [
+     "sabha_throne",
+     "sandstone_pillar",
+     "deepam",
+     "shankha",
+     "torana"
+    ],
+    "freesound": [
+     "FS-78974",
+     "FS-693727"
+    ],
+    "mixamo": [
+     "MX-Pro_Melee_Axe_Pack_zip_unarmed_walk_forw"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "12340-12356",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E16-08-04",
+   "scene": "sc08",
+   "dur": 14,
+   "chars": [
+    "@dhritarashtra",
+    "@bhishma",
+    "@drona"
+   ],
+   "beat": "reaction",
+   "shot_type": "wide_action",
+   "panel": "the_hall_rises",
+   "camera": "Wide, 24mm, locked symmetrical",
+   "lens_mm": 24,
+   "camera_move": "locked",
+   "action": "The blind king rises, and with him Bhishma, Drona and a thousand kings; a gold seat waits for Krishna.",
+   "frame": "Symmetrical wide of the assembly (PLAN-062): the king's throne at the head, elders either side, rows of kings rising in a wave from front to back; an empty gold seat in the centre.",
+   "motion": [
+    "0-6s: Dhritarashtra stands",
+    "6-14s: the wave of kings rises"
+   ],
+   "sound": "Thousands of seats and silks moving, then held breath.",
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "assets": {
+    "megascans": [
+     "MS-e937396d",
+     "MS-133c3d6b"
+    ],
+    "ambientcg": [
+     "AM-Marble016"
+    ],
+    "built": [
+     "HST-throne_hall",
+     "HST-lamp_pillar",
+     "CAST-bhishma"
+    ],
+    "planned": [
+     "PLAN-062",
+     "PLAN-025"
+    ],
+    "india_pack": [
+     "sabha_throne",
+     "sandstone_pillar",
+     "deepam"
+    ],
+    "freesound": [
+     "FS-675054"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "12356-12366",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E16-08-05",
+   "scene": "sc08",
+   "dur": 14,
+   "chars": [
+    "@krishna",
+    "@bhishma",
+    "@narada"
+   ],
+   "beat": "twist",
+   "shot_type": "medium",
+   "panel": "rishis_in_the_sky",
+   "camera": "Medium, 50mm, tilt up to the gate",
+   "lens_mm": 50,
+   "camera_move": "tilt up",
+   "action": "Krishna sees the rishis led by Narada standing in the sky and asks Bhishma to bring them seats; no one can sit till they do.",
+   "frame": "Krishna LEFT, looking up and pointing gently; Bhishma RIGHT turning to servants; through the high gate the rishis glow faintly in the sky, Narada with his vina at their head.",
+   "motion": [
+    "0-6s: Krishna looks up and speaks",
+    "6-14s: servants run in with gold seats; the rishis descend and sit"
+   ],
+   "sound": "A shimmer (designed), servants' feet, seats set down.",
+   "dialogue": [
+    {
+     "who": "@krishna",
+     "line": "The rishis have come to see this conclave. Offer them seats; if they are not seated, no one here can sit.",
+     "lang": "hi",
+     "lines": "12371-12376"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "assets": {
+    "megascans": [
+     "MS-e937396d",
+     "MS-133c3d6b"
+    ],
+    "ambientcg": [
+     "AM-Marble016"
+    ],
+    "built": [
+     "HST-throne_hall",
+     "HST-lamp_pillar",
+     "CAST-krishna",
+     "CAST-bhishma",
+     "FX-sacred_ring"
+    ],
+    "planned": [
+     "PLAN-062"
+    ],
+    "india_pack": [
+     "sabha_throne",
+     "sandstone_pillar",
+     "deepam"
+    ],
+    "freesound": [
+     "FS-868929"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "12368-12382",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E16-08-06",
+   "scene": "sc08",
+   "dur": 12,
+   "chars": [
+    "@krishna",
+    "@karna",
+    "@duryodhana",
+    "@vidura"
+   ],
+   "beat": "setup",
+   "shot_type": "hero_closeup",
+   "panel": "sapphire_on_gold",
+   "camera": "Close-up, 85mm, locked symmetrical",
+   "lens_mm": 85,
+   "camera_move": "locked",
+   "action": "Krishna in yellow silk on the gold seat, like a sapphire set in gold; Karna and Duryodhana share one seat across from him; Vidura beside him on a white deer-skin. Silence falls.",
+   "frame": "Centred close-up of Krishna, blue skin, yellow silk, gold seat; at frame edges soft: Vidura's deer-skin LEFT, the shared seat of Karna and Duryodhana far RIGHT.",
+   "motion": [
+    "0-12s: hold; the hall's sound drains to silence"
+   ],
+   "sound": "Total silence, then one breath.",
+   "grade": "S",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "assets": {
+    "megascans": [
+     "MS-e937396d",
+     "MS-133c3d6b"
+    ],
+    "ambientcg": [
+     "AM-Marble016"
+    ],
+    "built": [
+     "HST-throne_hall",
+     "HST-lamp_pillar",
+     "CAST-krishna",
+     "CAST-karna",
+     "CAST-duryodhana"
+    ],
+    "planned": [
+     "PLAN-062"
+    ],
+    "india_pack": [
+     "sabha_throne",
+     "sandstone_pillar",
+     "deepam"
+    ],
+    "freesound": [
+     "FS-436421"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "12380-12396",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E16-09-01",
+   "scene": "sc09",
+   "dur": 18,
+   "chars": [
+    "@krishna"
+   ],
+   "beat": "climax",
+   "shot_type": "hero_closeup",
+   "panel": "peace_without_slaughter",
+   "camera": "Close-up, 85mm, slow push-in",
+   "lens_mm": 85,
+   "camera_move": "slow push-in",
+   "action": "Krishna stands and speaks to Dhritarashtra in a voice like rain-clouds so the whole assembly hears.",
+   "frame": "Close-up of Krishna, LEFT third facing right toward the throne, standing, hand open; the hall's lamps beyond.",
+   "motion": [
+    "0-18s: he speaks, steady and grave"
+   ],
+   "sound": "Hall silence, his voice with long reverb, low drone.",
+   "dialogue": [
+    {
+     "who": "@krishna",
+     "line": "I have come so that peace may be made between the Kurus and the Pandavas without the slaughter of heroes. I have no other word to say.",
+     "lang": "hi",
+     "lines": "12426-12430"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "assets": {
+    "megascans": [
+     "MS-e937396d",
+     "MS-133c3d6b"
+    ],
+    "ambientcg": [
+     "AM-Marble016"
+    ],
+    "built": [
+     "HST-throne_hall",
+     "HST-lamp_pillar",
+     "CAST-krishna"
+    ],
+    "planned": [
+     "PLAN-062"
+    ],
+    "india_pack": [
+     "sabha_throne",
+     "sandstone_pillar",
+     "deepam"
+    ],
+    "freesound": [
+     "FS-473854"
+    ],
+    "mixamo": [
+     "MX-Talking_fbx_Talking"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "12422-12430",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E16-09-02",
+   "scene": "sc09",
+   "dur": 16,
+   "chars": [
+    "@dhritarashtra",
+    "@krishna"
+   ],
+   "beat": "setup",
+   "shot_type": "over_shoulder",
+   "panel": "set_right_thy_sons",
+   "camera": "Over-the-shoulder from Krishna, 50mm, locked",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "Krishna asks the king to restrain his sons; he will restrain the Pandavas.",
+   "frame": "Over Krishna's shoulder LEFT, Dhritarashtra RIGHT on the throne, clouded eyes on the middle distance, hands gripping the armrests.",
+   "motion": [
+    "0-16s: Krishna speaks; the king's head turns slightly toward his voice"
+   ],
+   "sound": "Throne creak, the king's breath.",
+   "dialogue": [
+    {
+     "who": "@krishna",
+     "line": "Peace depends on you and on me, king. Set your sons right, and I will set the Pandavas right.",
+     "lang": "hi",
+     "lines": "12449-12451"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "assets": {
+    "megascans": [
+     "MS-e937396d",
+     "MS-133c3d6b"
+    ],
+    "ambientcg": [
+     "AM-Marble016"
+    ],
+    "built": [
+     "HST-throne_hall",
+     "HST-lamp_pillar",
+     "CAST-krishna"
+    ],
+    "planned": [
+     "PLAN-062"
+    ],
+    "india_pack": [
+     "sabha_throne",
+     "sandstone_pillar",
+     "deepam"
+    ],
+    "freesound": [
+     "FS-675054"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "12445-12455",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E16-09-03",
+   "scene": "sc09",
+   "dur": 12,
+   "chars": [
+    "@duryodhana"
+   ],
+   "beat": "reaction",
+   "shot_type": "crowd",
+   "panel": "none_dare_speak",
+   "camera": "Wide, 35mm, slow pan",
+   "lens_mm": 35,
+   "camera_move": "slow pan",
+   "action": "All the kings applaud in their hearts, but none dares speak in front of Duryodhana.",
+   "frame": "Wide of the rows of kings, faces moved but mouths shut, many glancing toward Duryodhana, who sits unmoving on the shared seat at frame right.",
+   "motion": [
+    "0-12s: pan along the silent rows to Duryodhana"
+   ],
+   "sound": "Silence; a cough; a bangle against a seat.",
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Crowd wide: drive from our L_Hastinapur assembly render with PLAN-025 crowd bases (depth + first frame). Duryodhana is a 3D layer composited on top; kings' faces stay small (under 5 percent).",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "assets": {
+    "megascans": [
+     "MS-e937396d",
+     "MS-133c3d6b"
+    ],
+    "ambientcg": [
+     "AM-Marble016"
+    ],
+    "built": [
+     "HST-throne_hall",
+     "HST-lamp_pillar"
+    ],
+    "planned": [
+     "PLAN-062",
+     "PLAN-025"
+    ],
+    "india_pack": [
+     "sabha_throne",
+     "sandstone_pillar",
+     "deepam"
+    ],
+    "freesound": [
+     "FS-725706"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "12569-12571",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E16-09-04",
+   "scene": "sc09",
+   "dur": 14,
+   "chars": [
+    "@parashurama"
+   ],
+   "beat": "setup",
+   "shot_type": "insert",
+   "panel": "card_dambhodbhava",
+   "camera": "Insert, painted card, slow push",
+   "lens_mm": 50,
+   "camera_move": "slow push",
+   "action": "Painted card: Rama, son of Jamadagni, tells of King Dambhodbhava, who boasted of his might and was humbled by the sage Nara with a handful of grass.",
+   "frame": "A painted vignette in the series oil style: a crowned king and his army in disarray before two calm ascetics on a mountain, blades of grass flying like arrows. Parashurama's figure small at the card's edge, telling.",
+   "motion": [
+    "0-14s: slow push across the painted card"
+   ],
+   "sound": "Parashurama's voice under a sarangi; wind.",
+   "dialogue": [
+    {
+     "who": "@parashurama",
+     "line": "Those who were Nara and Narayana in days of old are now Arjuna and Keshava. Make peace with the sons of Pandu.",
+     "lang": "hi",
+     "lines": "12708-12712"
+    }
+   ],
+   "grade": "B",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "assets": {
+    "planned": [
+     "PLAN-088",
+     "PLAN-062"
+    ],
+    "freesound": [
+     "FS-532428"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "12593-12738",
+    "verdict": "dramatised"
+   }
+  },
+  {
+   "id": "E16-09-05",
+   "scene": "sc09",
+   "dur": 13,
+   "chars": [
+    "@kanwa"
+   ],
+   "beat": "setup",
+   "shot_type": "insert",
+   "panel": "card_matali_garuda",
+   "camera": "Insert, painted card, slow push",
+   "lens_mm": 50,
+   "camera_move": "slow push",
+   "action": "Painted card: the sage Kanwa tells of Matali's search for a husband for his daughter, and of proud Garuda humbled when Vishnu laid one arm on him.",
+   "frame": "Painted vignette: a great golden bird bowed under the weight of a single blue arm; serpent cities glimmering below. Kanwa small at the edge.",
+   "motion": [
+    "0-13s: slow push across the card"
+   ],
+   "sound": "Kanwa's voice, singing bowl.",
+   "grade": "B",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "assets": {
+    "planned": [
+     "PLAN-088"
+    ],
+    "freesound": [
+     "FS-436421"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "12740-13508",
+    "verdict": "dramatised"
+   }
+  },
+  {
+   "id": "E16-09-06",
+   "scene": "sc09",
+   "dur": 12,
+   "chars": [
+    "@narada"
+   ],
+   "beat": "setup",
+   "shot_type": "insert",
+   "panel": "card_galava_yayati",
+   "camera": "Insert, painted card, slow push",
+   "lens_mm": 50,
+   "camera_move": "slow push",
+   "action": "Painted card: Narada tells of Galava's obstinacy and of King Yayati falling from heaven for his pride.",
+   "frame": "Painted vignette: a king falling headlong from a cloud-palace toward a sacrificial fire on earth, four kings below looking up. Narada with his vina at the edge.",
+   "motion": [
+    "0-12s: slow push; the card darkens to black"
+   ],
+   "sound": "Narada's voice, vina phrase, fade to silence.",
+   "grade": "B",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "assets": {
+    "planned": [
+     "PLAN-088"
+    ],
+    "freesound": [
+     "FS-711031"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "13510-14924",
+    "verdict": "dramatised"
+   }
+  },
+  {
+   "id": "E16-10-01",
+   "scene": "sc10",
+   "dur": 14,
+   "chars": [
+    "@bhishma",
+    "@drona",
+    "@duryodhana"
+   ],
+   "beat": "setup",
+   "shot_type": "medium",
+   "panel": "elders_plead",
+   "camera": "Medium, 35mm, locked",
+   "lens_mm": 35,
+   "camera_move": "locked",
+   "action": "Bhishma and Drona urge Duryodhana to heed Krishna and make peace; he sits with his face set.",
+   "frame": "Bhishma LEFT and Drona beside him leaning toward Duryodhana RIGHT, who sits beside Karna, arms folded.",
+   "motion": [
+    "0-14s: the two old men speak in turn; Duryodhana does not look at them"
+   ],
+   "sound": "Hall room tone, old voices.",
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "assets": {
+    "megascans": [
+     "MS-e937396d",
+     "MS-133c3d6b"
+    ],
+    "ambientcg": [
+     "AM-Marble016"
+    ],
+    "built": [
+     "HST-throne_hall",
+     "HST-lamp_pillar",
+     "CAST-bhishma",
+     "CAST-duryodhana"
+    ],
+    "planned": [
+     "PLAN-062"
+    ],
+    "india_pack": [
+     "sabha_throne",
+     "sandstone_pillar",
+     "deepam"
+    ],
+    "mixamo": [
+     "MX-Standing_Arguing_fbx_Standing_Arguing"
+    ],
+    "freesound": [
+     "FS-675054"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "15109-15140, 15200-15215",
+    "verdict": "dramatised"
+   }
+  },
+  {
+   "id": "E16-10-02",
+   "scene": "sc10",
+   "dur": 18,
+   "chars": [
+    "@duryodhana"
+   ],
+   "beat": "twist",
+   "shot_type": "hero_closeup",
+   "panel": "needle_point",
+   "camera": "Close-up, 85mm, slow push-in, Duryodhana RIGHT facing left",
+   "lens_mm": 85,
+   "camera_move": "slow push-in",
+   "action": "Duryodhana refuses: as long as he lives, not even a needle's point of land goes to the Pandavas.",
+   "frame": "Close-up of Duryodhana RIGHT third facing left, jaw set, eyes hard, the red-gold crown catching lamp light.",
+   "motion": [
+    "0-18s: he speaks slowly, each word bitten off"
+   ],
+   "sound": "Silence; one drum stroke on 'needle'.",
+   "dialogue": [
+    {
+     "who": "@duryodhana",
+     "line": "As long as I live, Keshava, not even as much land as the point of a sharp needle can cover shall be given to the Pandavas.",
+     "lang": "hi",
+     "lines": "15318-15320"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "assets": {
+    "megascans": [
+     "MS-e937396d",
+     "MS-133c3d6b"
+    ],
+    "ambientcg": [
+     "AM-Marble016"
+    ],
+    "built": [
+     "HST-throne_hall",
+     "HST-lamp_pillar",
+     "CAST-duryodhana"
+    ],
+    "planned": [
+     "PLAN-062"
+    ],
+    "india_pack": [
+     "sabha_throne",
+     "sandstone_pillar",
+     "deepam"
+    ],
+    "freesound": [
+     "FS-632099"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "15310-15320",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E16-10-03",
+   "scene": "sc10",
+   "dur": 16,
+   "chars": [
+    "@krishna"
+   ],
+   "beat": "climax",
+   "shot_type": "hero_closeup",
+   "panel": "bed_of_heroes",
+   "camera": "Close-up, 85mm, locked, Krishna LEFT facing right",
+   "lens_mm": 85,
+   "camera_move": "locked",
+   "action": "Krishna, eyes red with anger, answers: he wants a bed of heroes, and he will have it.",
+   "frame": "Close-up of Krishna LEFT facing right, the calm gone from his face, eyes reddened, light hardening.",
+   "motion": [
+    "0-16s: he speaks low and cold"
+   ],
+   "sound": "Drone swells; distant thunder (designed) under the last line.",
+   "dialogue": [
+    {
+     "who": "@krishna",
+     "line": "You wish for a bed of heroes? You shall have it, with your counsellors. Wait a little; a great slaughter will follow.",
+     "lang": "hi",
+     "lines": "15349-15351"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "assets": {
+    "megascans": [
+     "MS-e937396d",
+     "MS-133c3d6b"
+    ],
+    "ambientcg": [
+     "AM-Marble016"
+    ],
+    "built": [
+     "HST-throne_hall",
+     "HST-lamp_pillar",
+     "CAST-krishna"
+    ],
+    "planned": [
+     "PLAN-062"
+    ],
+    "india_pack": [
+     "sabha_throne",
+     "sandstone_pillar",
+     "deepam"
+    ],
+    "freesound": [
+     "FS-653664"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "15347-15352",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E16-10-04",
+   "scene": "sc10",
+   "dur": 15,
+   "chars": [
+    "@duhshasana",
+    "@duryodhana",
+    "@karna",
+    "@shakuni"
+   ],
+   "beat": "action",
+   "shot_type": "medium",
+   "panel": "duryodhana_walks_out",
+   "camera": "Medium wide, 35mm, pan with Duryodhana",
+   "lens_mm": 35,
+   "camera_move": "pan",
+   "action": "Duhshasana warns that the elders will bind them and hand them to the Pandavas; Duryodhana rises hissing like a snake and walks out, his brothers and kings following.",
+   "frame": "Duhshasana RIGHT leaning to Duryodhana; Duryodhana rises and strides out frame right past the elders; Karna and Shakuni follow; rows of kings stand and trail after them.",
+   "motion": [
+    "0-6s: Duhshasana speaks",
+    "6-15s: Duryodhana rises and leaves; the others follow"
+   ],
+   "sound": "Hard breathing, footsteps, seats scraping, the hall half-emptying.",
+   "dialogue": [
+    {
+     "who": "@duhshasana",
+     "line": "If you do not make peace, the Kurus will bind you hand and foot and hand you over to Kunti's son.",
+     "lang": "hi",
+     "lines": "15400-15402"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "assets": {
+    "megascans": [
+     "MS-e937396d",
+     "MS-133c3d6b"
+    ],
+    "ambientcg": [
+     "AM-Marble016"
+    ],
+    "built": [
+     "HST-throne_hall",
+     "HST-lamp_pillar",
+     "CAST-duryodhana",
+     "CAST-shakuni"
+    ],
+    "planned": [
+     "PLAN-062"
+    ],
+    "india_pack": [
+     "sabha_throne",
+     "sandstone_pillar",
+     "deepam"
+    ],
+    "mixamo": [
+     "MX-Gestures_Pack_Basic_zip_angry_gesture"
+    ],
+    "freesound": [
+     "FS-637550",
+     "FS-725703"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "15398-15416",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E16-10-05",
+   "scene": "sc10",
+   "dur": 22,
+   "chars": [
+    "@krishna",
+    "@bhishma",
+    "@dhritarashtra",
+    "@gandhari"
+   ],
+   "beat": "resolution",
+   "shot_type": "two_shot",
+   "panel": "bind_him",
+   "camera": "Two-shot, 50mm, slow push-in; insert of Gandhari",
+   "lens_mm": 50,
+   "camera_move": "slow push-in",
+   "action": "Krishna tells the elders they should seize and bind Duryodhana and his three counsellors and give them to the Pandavas; Dhritarashtra sends Vidura for Gandhari, who pleads with her son in vain.",
+   "frame": "Krishna LEFT facing right toward Bhishma and the blind king RIGHT; then Gandhari, eyes bound with cloth, led in by the hand, standing before the throne.",
+   "motion": [
+    "0-12s: Krishna speaks",
+    "12-18s: the king turns his head and calls for Gandhari",
+    "18-22s: Gandhari is led in"
+   ],
+   "sound": "Low drone, Gandhari's anklets, the hall quiet.",
+   "dialogue": [
+    {
+     "who": "@krishna",
+     "line": "For the sake of a family one man may be given up. Bind Duryodhana, Karna, Shakuni and Duhshasana, and make peace with the Pandavas.",
+     "lang": "hi",
+     "lines": "15458-15464"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "assets": {
+    "megascans": [
+     "MS-e937396d",
+     "MS-133c3d6b"
+    ],
+    "ambientcg": [
+     "AM-Marble016"
+    ],
+    "built": [
+     "HST-throne_hall",
+     "HST-lamp_pillar",
+     "CAST-krishna",
+     "CAST-bhishma"
+    ],
+    "planned": [
+     "PLAN-062"
+    ],
+    "india_pack": [
+     "sabha_throne",
+     "sandstone_pillar",
+     "deepam"
+    ],
+    "freesound": [
+     "FS-473854",
+     "FS-637550"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "15426-15500",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E16-11-01",
+   "scene": "sc11",
+   "dur": 15,
+   "chars": [
+    "@duryodhana",
+    "@karna",
+    "@shakuni",
+    "@duhshasana"
+   ],
+   "beat": "twist",
+   "shot_type": "medium",
+   "panel": "four_conspire",
+   "camera": "Medium, 35mm, slow push-in, low lamp",
+   "lens_mm": 35,
+   "camera_move": "slow push-in",
+   "action": "Outside the court, Duryodhana, Karna, Shakuni and Duhshasana resolve to seize Krishna before he can seize them.",
+   "frame": "A dim antechamber off the hall: four men close together round one lamp, Duryodhana RIGHT, Shakuni whispering at his ear, Karna LEFT with arms folded, Duhshasana behind.",
+   "motion": [
+    "0-15s: push in as Duryodhana speaks low"
+   ],
+   "sound": "Whispers, lamp hiss, far murmur of the hall.",
+   "dialogue": [
+    {
+     "who": "@duryodhana",
+     "line": "We will seize Hrishikesha first. With him bound, the Pandavas will be like snakes whose fangs are broken.",
+     "lang": "hi",
+     "lines": "15676-15681"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "assets": {
+    "megascans": [
+     "MS-e937396d",
+     "MS-133c3d6b"
+    ],
+    "ambientcg": [
+     "AM-Marble016"
+    ],
+    "built": [
+     "HST-throne_hall",
+     "HST-lamp_pillar",
+     "CAST-duryodhana",
+     "CAST-karna",
+     "CAST-shakuni"
+    ],
+    "planned": [
+     "PLAN-062"
+    ],
+    "india_pack": [
+     "sabha_throne",
+     "sandstone_pillar",
+     "deepam"
+    ],
+    "freesound": [
+     "FS-680476"
+    ],
+    "mixamo": [
+     "MX-Sitting_Talking_fbx_Sitting_Talking"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "15669-15682",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E16-11-02",
+   "scene": "sc11",
+   "dur": 14,
+   "chars": [
+    "@satyaki",
+    "@kritavarma"
+   ],
+   "beat": "action",
+   "shot_type": "medium",
+   "panel": "satyaki_reads_signs",
+   "camera": "Medium, 35mm, handheld follow",
+   "lens_mm": 35,
+   "camera_move": "handheld follow",
+   "action": "Satyaki reads their faces, slips out of the court and tells Kritavarma to array the troops in mail at the gate.",
+   "frame": "Colonnade outside the hall: Satyaki LEFT striding, Kritavarma RIGHT already reaching for his armour; soldiers forming up beyond.",
+   "motion": [
+    "0-6s: Satyaki strides out",
+    "6-14s: he gives the order; Kritavarma signals the troops"
+   ],
+   "sound": "Quick footsteps, armour buckles, a short horn.",
+   "dialogue": [
+    {
+     "who": "@satyaki",
+     "line": "Array the troops. Wait in mail at the gate of the court till I tell Krishna this.",
+     "lang": "hi",
+     "lines": "15689-15692"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "assets": {
+    "megascans": [
+     "MS-e937396d",
+     "MS-133c3d6b"
+    ],
+    "ambientcg": [
+     "AM-Marble016"
+    ],
+    "built": [
+     "HST-throne_hall",
+     "HST-lamp_pillar"
+    ],
+    "planned": [
+     "PLAN-062",
+     "PLAN-020"
+    ],
+    "india_pack": [
+     "sabha_throne",
+     "sandstone_pillar",
+     "deepam",
+     "quiver"
+    ],
+    "freesound": [
+     "FS-637550",
+     "FS-337868"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "15684-15692",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E16-11-03",
+   "scene": "sc11",
+   "dur": 14,
+   "chars": [
+    "@satyaki",
+    "@krishna"
+   ],
+   "beat": "reaction",
+   "shot_type": "two_shot",
+   "panel": "fire_in_their_garments",
+   "camera": "Two-shot, 50mm, locked",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "Satyaki re-enters like a lion into a cave and, laughing, tells Krishna, then Dhritarashtra and Vidura, of the plot.",
+   "frame": "Satyaki LEFT bending to speak at Krishna's ear; Krishna RIGHT, still, a faint smile.",
+   "motion": [
+    "0-14s: Satyaki speaks and laughs; Krishna does not move"
+   ],
+   "sound": "Satyaki's short laugh; hall murmur.",
+   "dialogue": [
+    {
+     "who": "@satyaki",
+     "line": "They are like fools and children trying to seize a blazing fire in their garments.",
+     "lang": "hi",
+     "lines": "15702-15703"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "assets": {
+    "megascans": [
+     "MS-e937396d",
+     "MS-133c3d6b"
+    ],
+    "ambientcg": [
+     "AM-Marble016"
+    ],
+    "built": [
+     "HST-throne_hall",
+     "HST-lamp_pillar",
+     "CAST-krishna"
+    ],
+    "planned": [
+     "PLAN-062"
+    ],
+    "india_pack": [
+     "sabha_throne",
+     "sandstone_pillar",
+     "deepam"
+    ],
+    "freesound": [
+     "FS-678668"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "15692-15703",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E16-11-04",
+   "scene": "sc11",
+   "dur": 16,
+   "chars": [
+    "@krishna",
+    "@dhritarashtra"
+   ],
+   "beat": "twist",
+   "shot_type": "hero_closeup",
+   "panel": "let_them_try",
+   "camera": "Close-up, 85mm, locked, Krishna LEFT facing right",
+   "lens_mm": 85,
+   "camera_move": "locked",
+   "action": "Krishna tells the king: if they want to seize him by force, let them try; he will not do a sinful thing.",
+   "frame": "Close-up of Krishna LEFT facing right, composed, almost amused; the blind king soft in the background RIGHT.",
+   "motion": [
+    "0-16s: he speaks evenly"
+   ],
+   "sound": "Silence, drone low.",
+   "dialogue": [
+    {
+     "who": "@krishna",
+     "line": "If they wish to seize me by force, king, let them. I give them leave. I will not do any sinful or censurable act.",
+     "lang": "hi",
+     "lines": "15718-15730"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "assets": {
+    "megascans": [
+     "MS-e937396d",
+     "MS-133c3d6b"
+    ],
+    "ambientcg": [
+     "AM-Marble016"
+    ],
+    "built": [
+     "HST-throne_hall",
+     "HST-lamp_pillar",
+     "CAST-krishna"
+    ],
+    "planned": [
+     "PLAN-062"
+    ],
+    "india_pack": [
+     "sabha_throne",
+     "sandstone_pillar",
+     "deepam"
+    ],
+    "freesound": [
+     "FS-473854"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "15716-15731",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E16-11-05",
+   "scene": "sc11",
+   "dur": 16,
+   "chars": [
+    "@dhritarashtra",
+    "@duryodhana",
+    "@vidura"
+   ],
+   "beat": "setup",
+   "shot_type": "medium",
+   "panel": "child_wishing_for_the_moon",
+   "camera": "Medium wide, 35mm, slow dolly",
+   "lens_mm": 35,
+   "camera_move": "slow dolly",
+   "action": "Vidura brings Duryodhana back in; the blind king rebukes him: like a child wishing for the moon, he seeks what even the gods cannot do. Vidura names those who tried to seize Krishna and failed.",
+   "frame": "Throne at the head: Dhritarashtra half-risen, finger toward the sound of his son; Duryodhana CENTRE RIGHT, sullen, Karna and Duhshasana behind; Vidura LEFT.",
+   "motion": [
+    "0-10s: the king speaks",
+    "10-16s: Vidura turns to Duryodhana"
+   ],
+   "sound": "The king's voice booming in the hall.",
+   "dialogue": [
+    {
+     "who": "@dhritarashtra",
+     "line": "Like a child wishing to have the moon, you seek to do what the gods themselves cannot do.",
+     "lang": "hi",
+     "lines": "15754-15756"
+    },
+    {
+     "who": "@vidura",
+     "line": "Seek you to seize Keshava by force? You will perish like an insect falling into fire.",
+     "lang": "hi",
+     "lines": "15773, 15795-15796"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "assets": {
+    "megascans": [
+     "MS-e937396d",
+     "MS-133c3d6b"
+    ],
+    "ambientcg": [
+     "AM-Marble016"
+    ],
+    "built": [
+     "HST-throne_hall",
+     "HST-lamp_pillar",
+     "CAST-duryodhana"
+    ],
+    "planned": [
+     "PLAN-062"
+    ],
+    "india_pack": [
+     "sabha_throne",
+     "sandstone_pillar",
+     "deepam"
+    ],
+    "mixamo": [
+     "MX-Yelling_fbx_Yelling"
+    ],
+    "freesound": [
+     "FS-675054"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "15740-15796",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E16-12-01",
+   "scene": "sc12",
+   "dur": 14,
+   "chars": [
+    "@krishna"
+   ],
+   "beat": "climax",
+   "shot_type": "sacred",
+   "panel": "krishna_laughs",
+   "camera": "Close-up, 85mm, locked symmetrical",
+   "lens_mm": 85,
+   "camera_move": "locked",
+   "action": "Krishna tells Duryodhana he is not alone: all the Pandavas, Vrishnis, Adityas, Rudras, Vasus and great rishis are here. Then he bursts out laughing.",
+   "frame": "Dead-centre close-up of Krishna on the gold seat, perfectly symmetrical, yellow silk, the hall's pillars receding behind him in strict perspective; light begins to rise from his skin at the last beat.",
+   "motion": [
+    "0-10s: he speaks, calm",
+    "10-14s: he laughs; the first glow rises off him"
+   ],
+   "sound": "Silence, his voice, then his laugh echoing too long in the hall.",
+   "dialogue": [
+    {
+     "who": "@krishna",
+     "line": "In your folly you think me alone, Suyodhana. Here are all the Pandavas and the Vrishnis, here the Adityas, the Rudras, the Vasus and the great rishis.",
+     "lang": "hi",
+     "lines": "15824-15829"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Vishvarupa",
+   "assets": {
+    "planned": [
+     "PLAN-063",
+     "PLAN-062"
+    ],
+    "built": [
+     "FX-sacred_ring",
+     "FX-sun_fire",
+     "UE-M5VFXVOL2",
+     "CAST-krishna"
+    ],
+    "ambientcg": [
+     "AM-Marble016"
+    ],
+    "freesound": [
+     "FS-436421"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "15824-15830",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E16-12-02",
+   "scene": "sc12",
+   "dur": 22,
+   "chars": [
+    "@krishna"
+   ],
+   "beat": "reveal",
+   "shot_type": "sacred",
+   "panel": "myriad_gods",
+   "camera": "Extreme wide to wide, 24mm, locked symmetrical, slow crane up",
+   "lens_mm": 24,
+   "camera_move": "slow crane up",
+   "action": "From his blazing body issue myriads of gods, each bright as lightning and no bigger than a thumb; Brahma appears on his forehead, Rudra on his breast, the world-guardians on his arms; Agni, the Adityas, Sadhyas, Vasus, Ashvins and Maruts with Indra from his mouth.",
+   "frame": "Locked, symmetrical frame on L_Vishvarupa: Krishna centre, grown to fill the hall's height, a fire-gold body; tiny luminous figures streaming outward from him in rings; a small seated four-faced figure glowing on his brow, a pale ascetic figure on his breast. Painted night-gold void beyond the pillars.",
+   "motion": [
+    "0-8s: light pours from him; thumb-sized gods spill outward",
+    "8-16s: Brahma and Rudra resolve on brow and breast",
+    "16-22s: crane up as the form fills the frame"
+   ],
+   "sound": "Rising choir-drone, celestial bells, a pressure swell; no music beat.",
+   "grade": "S",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Vishvarupa",
+   "assets": {
+    "planned": [
+     "PLAN-063",
+     "PLAN-062"
+    ],
+    "built": [
+     "FX-sacred_ring",
+     "FX-sun_fire",
+     "UE-M5VFXVOL2",
+     "CAST-krishna",
+     "FX-flash",
+     "CAST-brahma"
+    ],
+    "freesound": [
+     "FS-553453",
+     "FS-868929",
+     "FS-875778"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "15829-15837",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E16-12-03",
+   "scene": "sc12",
+   "dur": 18,
+   "chars": [
+    "@krishna",
+    "@arjuna",
+    "@balarama",
+    "@bhima",
+    "@yudhishthira"
+   ],
+   "beat": "reveal",
+   "shot_type": "sacred",
+   "panel": "arjuna_right_rama_left",
+   "camera": "Wide, 35mm, locked symmetrical",
+   "lens_mm": 35,
+   "camera_move": "locked",
+   "action": "From his two arms come Sankarshana and Dhananjaya: Arjuna stands on his right with his bow, Balarama on his left with the plough; Bhima, Yudhishthira and the twins behind; the Vrishni chiefs before him; on his many arms the conch, discus, mace, the bow Saranga, the plough, the javelin and the sword Nandaka, raised; fire and smoke from every pore.",
+   "frame": "Strict mirror symmetry: Krishna centre, many arms fanned, each holding a glowing weapon; Arjuna screen LEFT (Krishna's right) with Gandiva, Balarama screen RIGHT (Krishna's left) with the plough; four brothers behind in silhouette; sparks rising from his skin like sun rays.",
+   "motion": [
+    "0-8s: the two figures step out of his arms",
+    "8-18s: the arms fan open, weapons lighting one by one"
+   ],
+   "sound": "Each weapon lights with a different tone (designed); drone thickens.",
+   "grade": "S",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Vishvarupa",
+   "assets": {
+    "planned": [
+     "PLAN-063",
+     "PLAN-062"
+    ],
+    "built": [
+     "FX-sacred_ring",
+     "FX-sun_fire",
+     "UE-M5VFXVOL2",
+     "CAST-krishna",
+     "CAST-arjuna",
+     "CAST-bhima",
+     "CAST-yudhishthira"
+    ],
+    "india_pack": [
+     "shankha",
+     "chakra",
+     "gada",
+     "bow_gandiva"
+    ],
+    "freesound": [
+     "FS-436421",
+     "FS-679720"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "15837-15847",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E16-12-04",
+   "scene": "sc12",
+   "dur": 16,
+   "chars": [
+    "@bhishma",
+    "@drona",
+    "@vidura",
+    "@sanjaya",
+    "@dhritarashtra"
+   ],
+   "beat": "reaction",
+   "shot_type": "medium",
+   "panel": "who_could_see",
+   "camera": "Medium wide, 35mm, slow pan along the elders",
+   "lens_mm": 35,
+   "camera_move": "slow pan",
+   "action": "All the kings shut their eyes in terror; only Drona, Bhishma, Vidura, Sanjaya and the rishis can look, for Krishna has given them divine sight. The blind king sits in the light, his clouded eyes unchanged.",
+   "frame": "Gold light raking across the assembly from frame left. Kings in the background with hands over their eyes (small, soft). Foreground: Bhishma, Drona, Vidura and Sanjaya looking up, faces lit, still. At the end of the pan, Dhritarashtra on his throne, the light on his face, eyes clouded and unmoving.",
+   "motion": [
+    "0-10s: pan across the four who can see",
+    "10-16s: settle on the blind king in the light"
+   ],
+   "sound": "Kings' frightened breath, the drone, a single bell.",
+   "grade": "S",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "assets": {
+    "megascans": [
+     "MS-e937396d",
+     "MS-133c3d6b"
+    ],
+    "ambientcg": [
+     "AM-Marble016"
+    ],
+    "built": [
+     "HST-throne_hall",
+     "HST-lamp_pillar",
+     "CAST-bhishma"
+    ],
+    "planned": [
+     "PLAN-062",
+     "PLAN-063"
+    ],
+    "india_pack": [
+     "sabha_throne",
+     "sandstone_pillar",
+     "deepam"
+    ],
+    "freesound": [
+     "FS-725700",
+     "FS-436421"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "15847-15852",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E16-12-05",
+   "scene": "sc12",
+   "dur": 14,
+   "chars": [],
+   "beat": "reaction",
+   "shot_type": "sky",
+   "panel": "drums_and_flowers",
+   "camera": "Extreme wide, 18mm, locked",
+   "lens_mm": 18,
+   "camera_move": "locked",
+   "action": "Celestial drums sound in the sky, flowers rain down, the earth trembles and the oceans heave.",
+   "frame": "Painted sky over Hastinapura: gold-lit clouds, a slow rain of pale flowers drifting over the palace roofs, far sea-line heaving at the horizon. No figures.",
+   "motion": [
+    "0-14s: flowers fall; the city shivers; the far sea swells"
+   ],
+   "sound": "Celestial drums (designed from FS-679720), rumble of earth, surf far.",
+   "grade": "A",
+   "route": "ai",
+   "route_note": "Sky shot: drive from a matte gold-cloud plate over our L_Hastinapur rooftop render (depth + first frame). Flower rain is our particle layer (PLAN-063) composited after the AI pass. No figures.",
+   "matched_ue5_world": "/Game/Unbuilt/L_Vishvarupa",
+   "assets": {
+    "built": [
+     "HST-palace",
+     "FX-sacred_ring"
+    ],
+    "polyhaven": [
+     "PO-qwantani_dusk_2_puresky"
+    ],
+    "planned": [
+     "PLAN-063"
+    ],
+    "freesound": [
+     "FS-679720",
+     "FS-867645"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "15852-15856",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E16-12-06",
+   "scene": "sc12",
+   "dur": 16,
+   "chars": [
+    "@krishna",
+    "@satyaki",
+    "@kritavarma"
+   ],
+   "beat": "resolution",
+   "shot_type": "sacred",
+   "panel": "form_withdrawn",
+   "camera": "Wide, 28mm, locked symmetrical, then slow dolly back",
+   "lens_mm": 28,
+   "camera_move": "locked then dolly",
+   "action": "Krishna withdraws the form and is one man again; arm in arm with Satyaki and Kritavarma he walks out; the rishis vanish; the Kauravas and kings follow him like gods after Indra.",
+   "frame": "Symmetrical wide: the light folds back into Krishna centre; Satyaki LEFT and Kritavarma RIGHT take his arms; the three walk toward camera down the aisle, the hall rising behind them.",
+   "motion": [
+    "0-6s: the light folds in",
+    "6-16s: they walk out; dolly back before them"
+   ],
+   "sound": "Drone resolves to silence; their footsteps; the hall exhales.",
+   "grade": "S",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Vishvarupa",
+   "assets": {
+    "planned": [
+     "PLAN-063",
+     "PLAN-062"
+    ],
+    "built": [
+     "FX-sacred_ring",
+     "FX-sun_fire",
+     "UE-M5VFXVOL2",
+     "CAST-krishna"
+    ],
+    "freesound": [
+     "FS-637550",
+     "FS-436421"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "15856-15866",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E16-13-01",
+   "scene": "sc13",
+   "dur": 14,
+   "chars": [
+    "@krishna",
+    "@karna",
+    "@bhishma"
+   ],
+   "beat": "setup",
+   "shot_type": "medium",
+   "panel": "karna_mounts",
+   "camera": "Medium, 35mm, locked",
+   "lens_mm": 35,
+   "camera_move": "locked",
+   "action": "After taking leave of Kunti, Krishna dismisses Bhishma and the Kuru chiefs who followed him, and takes Karna up into his chariot.",
+   "frame": "Outside Kunti's door at the city's edge: the white car with tinkling bells; Bhishma and the chiefs LEFT stepping back; Krishna in the car RIGHT holding out a hand; Karna stepping up beside him.",
+   "motion": [
+    "0-6s: the chiefs bow and withdraw",
+    "6-14s: Karna takes the hand and mounts"
+   ],
+   "sound": "Bells on the car, horses, the chiefs' footsteps fading.",
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "assets": {
+    "megascans": [
+     "MS-229dfc91",
+     "MS-4da7a4fb"
+    ],
+    "built": [
+     "HST-royal_chariot",
+     "SM_krk_horse_white",
+     "CAST-krishna",
+     "CAST-karna",
+     "CAST-bhishma"
+    ],
+    "planned": [
+     "PLAN-024"
+    ],
+    "india_pack": [
+     "ratha"
+    ],
+    "freesound": [
+     "FS-127350",
+     "FS-389631"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "16566-16575",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E16-13-02",
+   "scene": "sc13",
+   "dur": 15,
+   "chars": [
+    "@krishna",
+    "@karna",
+    "@daruka",
+    "@satyaki"
+   ],
+   "beat": "action",
+   "shot_type": "wide_action",
+   "panel": "out_of_the_city",
+   "camera": "Tracking wide, 28mm, alongside",
+   "lens_mm": 28,
+   "camera_move": "tracking",
+   "action": "The white car leaves Hastinapura, Daruka driving, Krishna and Karna side by side, Satyaki riding near.",
+   "frame": "The car on the open road beyond the gate, white tiger-skin covers, bells flashing; Krishna LEFT and Karna RIGHT standing together behind Daruka; dust low and gold.",
+   "motion": [
+    "0-15s: track alongside; the city falls behind"
+   ],
+   "sound": "Wheels, bells, hooves at a canter, wind.",
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "assets": {
+    "megascans": [
+     "MS-229dfc91",
+     "MS-4da7a4fb"
+    ],
+    "built": [
+     "HST-royal_chariot",
+     "SM_krk_horse_white",
+     "CAST-krishna",
+     "CAST-karna"
+    ],
+    "planned": [
+     "PLAN-024"
+    ],
+    "india_pack": [
+     "ratha"
+    ],
+    "freesound": [
+     "FS-437081",
+     "FS-675421"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "15866-15875, 16571-16588",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E16-13-03",
+   "scene": "sc13",
+   "dur": 18,
+   "chars": [
+    "@krishna",
+    "@karna"
+   ],
+   "beat": "reveal",
+   "shot_type": "two_shot",
+   "panel": "kanina_son",
+   "camera": "Two-shot, 50mm, locked inside the car, Krishna LEFT, Karna RIGHT",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "Krishna tells Karna the law: a son born to a maiden is the son of the man who weds her; Karna is therefore the son of Pandu. Come and be king.",
+   "frame": "Inside the moving car: Krishna LEFT facing right, speaking; Karna RIGHT facing left, very still; the landscape streaming past behind.",
+   "motion": [
+    "0-18s: Krishna speaks; Karna's face does not change"
+   ],
+   "sound": "Wheels muffled, wind; drone enters under 'son of Pandu'.",
+   "dialogue": [
+    {
+     "who": "@krishna",
+     "line": "Sons born of a maiden are the sons of the man who weds her. You were born so, Karna. By the law you are the son of Pandu. Come, be king.",
+     "lang": "hi",
+     "lines": "16817-16820"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "assets": {
+    "megascans": [
+     "MS-229dfc91",
+     "MS-4da7a4fb"
+    ],
+    "built": [
+     "HST-royal_chariot",
+     "SM_krk_horse_white",
+     "CAST-krishna",
+     "CAST-karna"
+    ],
+    "planned": [
+     "PLAN-024"
+    ],
+    "india_pack": [
+     "ratha"
+    ],
+    "freesound": [
+     "FS-473854"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "16810-16821",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E16-13-04",
+   "scene": "sc13",
+   "dur": 18,
+   "chars": [
+    "@krishna"
+   ],
+   "beat": "twist",
+   "shot_type": "hero_closeup",
+   "panel": "victory_to_vasushena",
+   "camera": "Close-up, 85mm, slow push-in, Krishna LEFT facing right",
+   "lens_mm": 85,
+   "camera_move": "slow push-in",
+   "action": "Krishna offers him everything: the five brothers will clasp his feet; Yudhishthira will hold the white fan behind him, Bhima the white umbrella, Arjuna will drive his car; the Pandavas will cry Victory to Vasushena.",
+   "frame": "Close-up of Krishna in the car, wind in his hair, sunlight flickering through roadside trees.",
+   "motion": [
+    "0-18s: he speaks, warm and certain"
+   ],
+   "sound": "Wind, bells, a faint swell of distant coronation music (designed).",
+   "dialogue": [
+    {
+     "who": "@krishna",
+     "line": "The five Pandavas will clasp your feet. Yudhishthira will hold the white fan behind you, Bhima the white umbrella, and Arjuna will drive your car.",
+     "lang": "hi",
+     "lines": "16824-16846"
+    },
+    {
+     "who": "@krishna",
+     "line": "Let the Pandavas proclaim: Victory to Vasushena.",
+     "lang": "hi",
+     "lines": "16856-16857"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "assets": {
+    "megascans": [
+     "MS-229dfc91",
+     "MS-4da7a4fb"
+    ],
+    "built": [
+     "HST-royal_chariot",
+     "SM_krk_horse_white",
+     "CAST-krishna"
+    ],
+    "planned": [
+     "PLAN-024"
+    ],
+    "india_pack": [
+     "ratha"
+    ],
+    "freesound": [
+     "FS-711031"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "16824-16857",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E16-13-05",
+   "scene": "sc13",
+   "dur": 20,
+   "chars": [
+    "@karna"
+   ],
+   "beat": "climax",
+   "shot_type": "hero_closeup",
+   "panel": "radhas_milk",
+   "camera": "Close-up, 85mm, locked, Karna RIGHT facing left",
+   "lens_mm": 85,
+   "camera_move": "locked",
+   "action": "Karna refuses: Kunti cast him away; Radha's breasts filled with milk for him the day he came; Adhiratha named him and married him; he will not break those bonds for the earth or heaps of gold, nor betray Duryodhana.",
+   "frame": "Close-up of Karna RIGHT facing left, no earrings (given to Indra), stern brows, eyes wet but steady; road light passing over his face.",
+   "motion": [
+    "0-12s: he speaks of Radha and Adhiratha",
+    "12-20s: he speaks of Duryodhana, voice hardening"
+   ],
+   "sound": "Wind, wheels; drone drops out; silence on the last line.",
+   "dialogue": [
+    {
+     "who": "@karna",
+     "line": "Kunti abandoned me without a thought for my welfare. Radha's breasts filled with milk for me the very day I came.",
+     "lang": "hi",
+     "lines": "16895-16898"
+    },
+    {
+     "who": "@karna",
+     "line": "For the whole earth or heaps of gold I cannot break those bonds, nor be false to Duryodhana.",
+     "lang": "hi",
+     "lines": "16911-16912, 16922-16923"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "assets": {
+    "megascans": [
+     "MS-229dfc91",
+     "MS-4da7a4fb"
+    ],
+    "built": [
+     "HST-royal_chariot",
+     "SM_krk_horse_white",
+     "CAST-karna"
+    ],
+    "planned": [
+     "PLAN-024"
+    ],
+    "india_pack": [
+     "ratha"
+    ],
+    "freesound": [
+     "FS-532428"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "16885-16925",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E16-14-01",
+   "scene": "sc14",
+   "dur": 16,
+   "chars": [
+    "@karna"
+   ],
+   "beat": "twist",
+   "shot_type": "hero_closeup",
+   "panel": "keep_it_secret",
+   "camera": "Close-up, 85mm, locked, Karna RIGHT facing left",
+   "lens_mm": 85,
+   "camera_move": "locked",
+   "action": "Karna asks Krishna to keep the secret: if Yudhishthira knows Karna is Kunti's firstborn he will refuse the throne, and Karna would give it to Duryodhana. Let Yudhishthira be king for ever.",
+   "frame": "Close-up of Karna, the light lowering toward afternoon, his eyes on the road ahead now, not on Krishna.",
+   "motion": [
+    "0-16s: he speaks quietly, almost gently"
+   ],
+   "sound": "Wheels slow to a walk; birds.",
+   "dialogue": [
+    {
+     "who": "@karna",
+     "line": "Hide this talk of ours for now. If Yudhishthira knows me as Kunti's firstborn, he will never take the kingdom; and if it becomes mine, I will give it to Duryodhana. Let Yudhishthira be king for ever.",
+     "lang": "hi",
+     "lines": "16927-16935"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "assets": {
+    "megascans": [
+     "MS-229dfc91",
+     "MS-4da7a4fb"
+    ],
+    "built": [
+     "HST-royal_chariot",
+     "SM_krk_horse_white",
+     "CAST-karna"
+    ],
+    "planned": [
+     "PLAN-024"
+    ],
+    "india_pack": [
+     "ratha"
+    ],
+    "freesound": [
+     "FS-422581"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "16926-16936",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E16-14-02",
+   "scene": "sc14",
+   "dur": 14,
+   "chars": [
+    "@krishna"
+   ],
+   "beat": "reaction",
+   "shot_type": "hero_closeup",
+   "panel": "seven_days_new_moon",
+   "camera": "Close-up, 85mm, locked, Krishna LEFT facing right",
+   "lens_mm": 85,
+   "camera_move": "locked",
+   "action": "Krishna smiles: then the Pandavas' victory is certain. Tell Bhishma, Drona and Kripa: in seven days is the new moon; let the battle begin then.",
+   "frame": "Close-up of Krishna, a slight smile that does not reach his eyes, the ape banner's shadow (imagined) passing over him as he speaks of it.",
+   "motion": [
+    "0-14s: he speaks; the smile fades"
+   ],
+   "sound": "Soft drone, a far war drum, single.",
+   "dialogue": [
+    {
+     "who": "@krishna",
+     "line": "Does the way to an empire not tempt you, Karna? Then the Pandavas' victory is certain.",
+     "lang": "hi",
+     "lines": "17043-17047"
+    },
+    {
+     "who": "@krishna",
+     "line": "Seven days from now is the new moon. Let the battle begin then.",
+     "lang": "hi",
+     "lines": "17080-17082"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "assets": {
+    "megascans": [
+     "MS-229dfc91",
+     "MS-4da7a4fb"
+    ],
+    "built": [
+     "HST-royal_chariot",
+     "SM_krk_horse_white",
+     "CAST-krishna"
+    ],
+    "planned": [
+     "PLAN-024"
+    ],
+    "india_pack": [
+     "ratha"
+    ],
+    "freesound": [
+     "FS-632099"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "17043-17047, 17078-17083",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E16-14-03",
+   "scene": "sc14",
+   "dur": 18,
+   "chars": [
+    "@yudhishthira",
+    "@bhima",
+    "@arjuna",
+    "@krishna"
+   ],
+   "beat": "reveal",
+   "shot_type": "insert",
+   "panel": "karnas_dream",
+   "camera": "Wide, 28mm, slow drift, desaturated dream grade",
+   "lens_mm": 28,
+   "camera_move": "slow drift",
+   "action": "Karna's vision: Yudhishthira and his brothers in white climbing a palace of a thousand columns; Yudhishthira on a pale mound of bones eating buttered rice from a golden cup; Bhima on a summit with his mace as if devouring the earth; Arjuna on a white elephant with Krishna, blazing.",
+   "frame": "Painted, desaturated dream on our 3D layout: a white thousand-columned palace on a hill under a bleached sky, five figures in white on its steps; a pale silhouette mound (no detail, no gore) with a seated figure holding a gold cup; on the far summit a figure with a mace; a white elephant with two riders glowing.",
+   "motion": [
+    "0-6s: drift past the white palace",
+    "6-12s: the mound and the gold cup",
+    "12-18s: Bhima on the summit, Arjuna and Krishna on the elephant"
+   ],
+   "sound": "Karna's voice over, a dissonant bowed drone, wind with no source.",
+   "dialogue": [
+    {
+     "who": "@karna",
+     "line": "I saw Yudhishthira climbing a palace of a thousand columns, his brothers in white. I saw him on a heap of bones, eating buttered rice from a golden cup.",
+     "lang": "hi",
+     "lines": "17175-17183"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "assets": {
+    "built": [
+     "HST-palace",
+     "CAST-yudhishthira",
+     "CAST-bhima",
+     "CAST-arjuna",
+     "CAST-krishna"
+    ],
+    "planned": [
+     "PLAN-088",
+     "PLAN-024"
+    ],
+    "sketchfab": [
+     "SK-4757c14fec"
+    ],
+    "freesound": [
+     "FS-266414",
+     "FS-216496"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "17175-17191",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E16-14-04",
+   "scene": "sc14",
+   "dur": 13,
+   "chars": [
+    "@bhishma",
+    "@drona",
+    "@karna",
+    "@duryodhana"
+   ],
+   "beat": "reveal",
+   "shot_type": "insert",
+   "panel": "camel_car_south",
+   "camera": "Insert, 50mm, locked, dream grade",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "In the same vision Bhishma, Drona, Karna himself and Duryodhana ride a car drawn by camels toward the south, the quarter of Agastya.",
+   "frame": "Dream-grade painted insert: a car drawn by camels crossing a red plain toward a dark southern horizon; four figures seen from behind, small.",
+   "motion": [
+    "0-13s: the car recedes into the dark south"
+   ],
+   "sound": "Drone sinks; a camel's bell, slowed.",
+   "dialogue": [
+    {
+     "who": "@karna",
+     "line": "Bhishma and Drona, Duryodhana and I rode a car drawn by camels toward the south. We shall soon go to Yama's abode.",
+     "lang": "hi",
+     "lines": "17200-17203"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "assets": {
+    "planned": [
+     "PLAN-088"
+    ],
+    "megascans": [
+     "MS-229dfc91"
+    ],
+    "freesound": [
+     "FS-266414",
+     "FS-206004"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "17199-17205",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E16-14-05",
+   "scene": "sc14",
+   "dur": 14,
+   "chars": [
+    "@karna",
+    "@krishna"
+   ],
+   "beat": "resolution",
+   "shot_type": "two_shot",
+   "panel": "meet_in_heaven",
+   "camera": "Two-shot, 50mm, locked, then the car pulls away",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "Karna: if they live they will meet here again; otherwise surely in heaven. He presses Krishna to his chest, steps down, and Krishna's car speeds on toward Upaplavya.",
+   "frame": "Two-shot in the stopped car, Krishna LEFT, Karna RIGHT embracing him; then Karna on the road alone RIGHT as the white car pulls away LEFT into dust.",
+   "motion": [
+    "0-8s: he speaks and embraces Krishna",
+    "8-14s: he steps down; the car pulls away"
+   ],
+   "sound": "Bells, hooves breaking into a gallop, then wind alone.",
+   "dialogue": [
+    {
+     "who": "@karna",
+     "line": "If we come out of this battle alive, we may meet here again. Otherwise, Krishna, we shall surely meet in heaven.",
+     "lang": "hi",
+     "lines": "17217-17221"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "assets": {
+    "megascans": [
+     "MS-229dfc91",
+     "MS-4da7a4fb"
+    ],
+    "built": [
+     "HST-royal_chariot",
+     "SM_krk_horse_white",
+     "CAST-karna",
+     "CAST-krishna"
+    ],
+    "planned": [
+     "PLAN-024"
+    ],
+    "india_pack": [
+     "ratha"
+    ],
+    "freesound": [
+     "FS-675421",
+     "FS-726317"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "17216-17227, 16584-16588",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E16-15-01",
+   "scene": "sc15",
+   "dur": 12,
+   "chars": [
+    "@karna"
+   ],
+   "beat": "setup",
+   "shot_type": "water",
+   "panel": "karna_at_the_ganga",
+   "camera": "Extreme wide, 24mm, slow push-in",
+   "lens_mm": 24,
+   "camera_move": "slow push-in",
+   "action": "On the bank of the Ganga, Karna stands chanting the Vedic hymns, facing east with his arms raised to the sun.",
+   "frame": "The broad Ganga in high sun, pale sand bank and reeds, one small figure at the water's edge with arms raised, facing the sun; a lone woman's figure far back on the bank.",
+   "motion": [
+    "0-12s: slow push over the water toward the bank"
+   ],
+   "sound": "River, Karna's chant far and clear, kites overhead.",
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Water wide: drive from our L_Ganga bank render (depth + first frame). Karna and Kunti are 3D figures under 4 percent of frame composited on top; no faces.",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "assets": {
+    "megascans": [
+     "MS-891ec864",
+     "MS-7df9d5b8",
+     "MS-c156acca"
+    ],
+    "polyhaven": [
+     "PO-near_the_river_02"
+    ],
+    "built": [
+     "HST-ghat_steps"
+    ],
+    "india_pack": [
+     "ghat_steps",
+     "kalash"
+    ],
+    "freesound": [
+     "FS-251655",
+     "FS-553453"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "17316-17321",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E16-15-02",
+   "scene": "sc15",
+   "dur": 16,
+   "chars": [
+    "@kunti",
+    "@karna"
+   ],
+   "beat": "setup",
+   "shot_type": "medium",
+   "panel": "in_the_shade_of_his_cloth",
+   "camera": "Medium, 50mm, locked, Karna RIGHT facing right (east), Kunti LEFT behind",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "Kunti waits behind him in the heat, wilting like a faded garland of lotuses, and at last stands in the shade of his upper cloth; he prays until his back burns, then turns, surprised, and bows with joined palms.",
+   "frame": "Karna RIGHT facing screen right toward the sun, bare-armed in a plain saffron dhoti and white upper cloth, arms raised; Kunti LEFT behind him, small and pale, stepping into his shadow.",
+   "motion": [
+    "0-10s: Kunti waits, then steps into his shade",
+    "10-16s: Karna lowers his arms, turns, and bows"
+   ],
+   "sound": "River, his chant ending, cicadas in the heat.",
+   "grade": "S",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "assets": {
+    "megascans": [
+     "MS-891ec864",
+     "MS-7df9d5b8",
+     "MS-c156acca"
+    ],
+    "polyhaven": [
+     "PO-near_the_river_02"
+    ],
+    "built": [
+     "HST-ghat_steps",
+     "CAST-karna"
+    ],
+    "india_pack": [
+     "ghat_steps",
+     "kalash"
+    ],
+    "mixamo": [
+     "MX-Praying_fbx_Praying",
+     "MX-Quick_Formal_Bow_fbx_Quick_Formal_Bow"
+    ],
+    "freesound": [
+     "FS-268962",
+     "FS-251655"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "17319-17330",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E16-15-03",
+   "scene": "sc15",
+   "dur": 16,
+   "chars": [
+    "@karna",
+    "@kunti"
+   ],
+   "beat": "reveal",
+   "shot_type": "two_shot",
+   "panel": "not_radhas_son",
+   "camera": "Two-shot, 50mm, slow push-in, Kunti LEFT facing right, Karna RIGHT facing left",
+   "lens_mm": 50,
+   "camera_move": "slow push-in",
+   "action": "Karna names himself son of Radha and Adhiratha; Kunti tells him he is her son, born to her as a maiden by Surya.",
+   "frame": "Kunti LEFT looking up at him, hand at her chest; Karna RIGHT, palms still joined, the river bright behind them.",
+   "motion": [
+    "0-6s: Karna speaks",
+    "6-16s: Kunti speaks; his hands slowly drop"
+   ],
+   "sound": "River, then silence under Kunti's line.",
+   "dialogue": [
+    {
+     "who": "@karna",
+     "line": "I am Karna, son of Radha and Adhiratha. Why have you come, lady? What shall I do for you?",
+     "lang": "hi",
+     "lines": "17357-17358"
+    },
+    {
+     "who": "@kunti",
+     "line": "You are Kunti's son, not Radha's. You were born of me while I was a maiden. Surya himself begot you upon me.",
+     "lang": "hi",
+     "lines": "17363-17368"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "assets": {
+    "megascans": [
+     "MS-891ec864",
+     "MS-7df9d5b8",
+     "MS-c156acca"
+    ],
+    "polyhaven": [
+     "PO-near_the_river_02"
+    ],
+    "built": [
+     "HST-ghat_steps",
+     "CAST-karna"
+    ],
+    "india_pack": [
+     "ghat_steps",
+     "kalash"
+    ],
+    "freesound": [
+     "FS-251655"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "17355-17372",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E16-15-04",
+   "scene": "sc15",
+   "dur": 14,
+   "chars": [
+    "@karna"
+   ],
+   "beat": "twist",
+   "shot_type": "sacred",
+   "panel": "voice_from_the_sun",
+   "camera": "Close-up, 85mm, locked symmetrical, looking up",
+   "lens_mm": 85,
+   "camera_move": "locked",
+   "action": "A voice comes from the disc of the sun: Pritha's words are true; obey your mother. Karna looks up into the light; his heart does not move.",
+   "frame": "Symmetrical close-up from below: Karna centre, face tipped up into the white-gold sun, which flares behind his head; no figure in the sun, only light.",
+   "motion": [
+    "0-8s: the light pulses as the voice speaks",
+    "8-14s: Karna lowers his gaze, unmoved"
+   ],
+   "sound": "Surya's voice (distant, warm, low, heavy reverb), a single gong swell.",
+   "dialogue": [
+    {
+     "who": "@surya",
+     "line": "Pritha's words are true. Karna, do as your mother says.",
+     "lang": "hi",
+     "lines": "17417-17419"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "assets": {
+    "megascans": [
+     "MS-891ec864",
+     "MS-7df9d5b8",
+     "MS-c156acca"
+    ],
+    "polyhaven": [
+     "PO-near_the_river_02"
+    ],
+    "built": [
+     "HST-ghat_steps",
+     "FX-sun_fire",
+     "CAST-karna"
+    ],
+    "india_pack": [
+     "ghat_steps",
+     "kalash"
+    ],
+    "freesound": [
+     "FS-436421",
+     "FS-440600"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "17413-17425",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E16-15-05",
+   "scene": "sc15",
+   "dur": 22,
+   "chars": [
+    "@karna"
+   ],
+   "beat": "climax",
+   "shot_type": "hero_closeup",
+   "panel": "five_will_remain",
+   "camera": "Close-up, 85mm, locked, Karna RIGHT facing left",
+   "lens_mm": 85,
+   "camera_move": "locked",
+   "action": "Karna refuses: she abandoned him at birth and robbed him of his rites; she seeks his good only now. He will not leave those who made him their boat. But he will not slay her other sons, only Arjuna; five sons she will always have.",
+   "frame": "Close-up of Karna RIGHT facing left toward Kunti off frame, the river light under his chin, eyes wet and hard.",
+   "motion": [
+    "0-10s: the reproach",
+    "10-22s: the promise, softer"
+   ],
+   "sound": "River only; no music until the last line, then a low drone.",
+   "dialogue": [
+    {
+     "who": "@karna",
+     "line": "I was abandoned by you as soon as I was born. You never sought my good as a mother should, and today you lay a command on me.",
+     "lang": "hi",
+     "lines": "17427-17436"
+    },
+    {
+     "who": "@karna",
+     "line": "Except Arjuna, your other sons I shall not slay. The number of your sons will never be less than five: with me, or with Arjuna.",
+     "lang": "hi",
+     "lines": "17461-17468"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "assets": {
+    "megascans": [
+     "MS-891ec864",
+     "MS-7df9d5b8",
+     "MS-c156acca"
+    ],
+    "polyhaven": [
+     "PO-near_the_river_02"
+    ],
+    "built": [
+     "HST-ghat_steps",
+     "CAST-karna"
+    ],
+    "india_pack": [
+     "ghat_steps",
+     "kalash"
+    ],
+    "freesound": [
+     "FS-473854"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "17424-17468",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E16-15-06",
+   "scene": "sc15",
+   "dur": 20,
+   "chars": [
+    "@kunti",
+    "@karna"
+   ],
+   "beat": "resolution",
+   "shot_type": "two_shot",
+   "panel": "be_it_so",
+   "camera": "Two-shot, 50mm, locked, then slow crane up and away",
+   "lens_mm": 50,
+   "camera_move": "locked then crane up",
+   "action": "Kunti, trembling, embraces her unmoved son: destiny is all; let him remember the pledge to four brothers. She blesses him; he says Be it so; they walk away in different directions.",
+   "frame": "Kunti LEFT embracing Karna RIGHT on the sand; then they part, she walking LEFT up the bank, he RIGHT along the water, the crane rising to show the empty sand and the river between them.",
+   "motion": [
+    "0-12s: the embrace and her words",
+    "12-20s: they part; crane up and away"
+   ],
+   "sound": "River, her breath, then wind over water.",
+   "dialogue": [
+    {
+     "who": "@kunti",
+     "line": "Destiny is all. You have given four of your brothers the pledge of safety; remember it when the weapons fly. Blessed be you.",
+     "lang": "hi",
+     "lines": "17476-17480"
+    },
+    {
+     "who": "@karna",
+     "line": "Be it so.",
+     "lang": "hi",
+     "lines": "17481"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "assets": {
+    "megascans": [
+     "MS-891ec864",
+     "MS-7df9d5b8",
+     "MS-c156acca"
+    ],
+    "polyhaven": [
+     "PO-near_the_river_02",
+     "PO-river_walk_1"
+    ],
+    "built": [
+     "HST-ghat_steps",
+     "CAST-karna"
+    ],
+    "india_pack": [
+     "ghat_steps",
+     "kalash"
+    ],
+    "freesound": [
+     "FS-251655",
+     "FS-742617"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "17473-17482",
+    "verdict": "canon"
+   }
+  }
+ ]
+}

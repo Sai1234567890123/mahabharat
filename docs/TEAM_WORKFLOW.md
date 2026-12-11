@@ -29,6 +29,9 @@ Pro lane tasks sized for one sitting: one task, one branch, one PR.
 1. **Pick a task.** Tasks are GitHub issues made from the *Task* template, labelled `task`, with the lane in the
    title, like `[P2] First build of Kampilya palace`. A session takes the oldest open task for its lane and comments
    `Claimed by P2` on it so nobody else starts it.
+   It also edits its own comment on the **Working on now** issue
+   [#54](https://github.com/Sai1234567890123/mahabharat/issues/54) (agent, task, paths, branch/PR, status), which
+   Antigravity and threads without a lane use too. See [`WORKING_ON.md`](WORKING_ON.md).
 2. **Branch from the latest `main`.** One task per branch. Claude Code on the web names the branch itself, which is
    fine: the lane is declared in the PR, not in the branch name.
 3. **Work only inside the lane's folders.** Before pushing, run

@@ -8,6 +8,8 @@ Creative and safety rules: [`docs/RULES.md`](docs/RULES.md) and [`studio/bible.m
    Lanes and their folders: `.github/lanes.json` or `python3 tools/lane_guard.py --list`.
 2. **One task, one branch, one draft PR.** Tasks are GitHub issues titled `[P2] ...`. Comment `Claimed by <lane>`
    on the issue before starting. Branch from the latest `main`.
+   Also read issue #54 and keep one comment there saying what you work on and which paths
+   ([`docs/WORKING_ON.md`](docs/WORKING_ON.md)); never change a path another agent claims as active.
 3. **Change only your lane's files.** Check with `python3 tools/lane_guard.py --lane <lane>` before every push.
    Who owns a path: `python3 tools/lane_guard.py --owner <path>`.
 4. **Need a change elsewhere?** Add a new file `studio/handoffs/YYYY-MM-DD_<from>-to-<to>_<topic>.md`. Never edit or

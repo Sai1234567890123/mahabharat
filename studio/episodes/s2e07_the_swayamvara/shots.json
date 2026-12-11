@@ -1,0 +1,4601 @@
+{
+ "episode": "s2e07_the_swayamvara",
+ "season": 2,
+ "ep": 7,
+ "title": "The Swayamvara",
+ "runtime_s": 1200,
+ "aspect": "16:9 with 9:16 safe centre band",
+ "source": "Ganguli, Adi Parva (mahabharat-research/source/B01-adi.txt) lines 18839-19205 (prologue: Drupada's sacrifice, Vyasa at Ekachakra) and 20555-21905 (B01C186-B01C200: the Swayamvara and the wedding)",
+ "location": "Panchala, Vedic era about 1000 BCE: Drupada's capital (Kampilya) with white plaster and sandstone mansions, a great amphitheatre on a level plain north-east of the city with tiered wooden platforms, a striped canopy, walls and a moat; a potter's house of mud, thatch and red clay pots in the suburbs. Plain cotton, deer-skins for the Brahmanas, silks and gold for kings. No stirrups, no Western armour, no text in frame.",
+ "scenes": [
+  {
+   "id": "sc01",
+   "title": "The Fire Gives Twins",
+   "dur_s": 90,
+   "lines": "18839-18873, 19050-19135",
+   "verdict": "canon",
+   "matched_ue5_world": "/Game/Unbuilt/L_Panchala",
+   "world_code": "PAN",
+   "location": "Drupada's sacrificial yard at night, told by a Brahmana guest at Ekachakra",
+   "screen_direction": "Yaja and the fire altar CENTRE; Drupada and the queen LEFT facing right; Panchala crowd RIGHT and behind"
+  },
+  {
+   "id": "sc02",
+   "title": "Five Husbands, Foretold",
+   "dur_s": 55,
+   "lines": "19166-19205",
+   "verdict": "canon",
+   "matched_ue5_world": "/Game/Unbuilt/L_Varanavata",
+   "world_code": "VNV",
+   "location": "The Brahmana's house at Ekachakra, courtyard at dusk",
+   "screen_direction": "Vyasa RIGHT facing left; Kunti and the five LEFT facing right"
+  },
+  {
+   "id": "sc03",
+   "title": "The Road to Panchala",
+   "dur_s": 65,
+   "lines": "20562-20633",
+   "verdict": "canon",
+   "matched_ue5_world": "/Game/Unbuilt/L_Panchala",
+   "world_code": "PAN",
+   "location": "Forest road, lakes, then the potter's house in the suburbs of Drupada's capital",
+   "screen_direction": "Travellers move LEFT to RIGHT toward Panchala"
+  },
+  {
+   "id": "sc04",
+   "title": "Drupada's Bow",
+   "dur_s": 80,
+   "lines": "20637-20693",
+   "verdict": "canon + dramatised",
+   "matched_ue5_world": "/Game/Unbuilt/L_Panchala",
+   "world_code": "PAN",
+   "location": "Drupada's palace and the amphitheatre on the plain north-east of the capital",
+   "screen_direction": "Brahmanas' platform and the Pandavas LEFT facing right; the bow on its dais and the yantra mast CENTRE; the kings' seats RIGHT facing left; Draupadi's dais upstage LEFT-of-centre facing right"
+  },
+  {
+   "id": "sc05",
+   "title": "Draupadi Enters",
+   "dur_s": 85,
+   "lines": "20693-20760",
+   "verdict": "canon",
+   "matched_ue5_world": "/Game/Unbuilt/L_Panchala",
+   "world_code": "PAN",
+   "location": "The amphitheatre, sixteenth day",
+   "screen_direction": "Brahmanas' platform and the Pandavas LEFT facing right; the bow on its dais and the yantra mast CENTRE; the kings' seats RIGHT facing left; Draupadi's dais upstage LEFT-of-centre facing right"
+  },
+  {
+   "id": "sc06",
+   "title": "Fire Under Ash",
+   "dur_s": 65,
+   "lines": "20772-20809",
+   "verdict": "canon",
+   "matched_ue5_world": "/Game/Unbuilt/L_Panchala",
+   "world_code": "PAN",
+   "location": "The amphitheatre; the sky above it full of celestial cars",
+   "screen_direction": "Brahmanas' platform and the Pandavas LEFT facing right; the bow on its dais and the yantra mast CENTRE; the kings' seats RIGHT facing left; Draupadi's dais upstage LEFT-of-centre facing right; Krishna and Balarama in the Yadava seats RIGHT-of-centre, looking LEFT toward the Brahmanas"
+  },
+  {
+   "id": "sc07",
+   "title": "The Bow Throws Kings",
+   "dur_s": 75,
+   "lines": "20810-20831, 20903-20905",
+   "verdict": "canon + dramatised",
+   "matched_ue5_world": "/Game/Unbuilt/L_Panchala",
+   "world_code": "PAN",
+   "location": "The amphitheatre floor around the bow",
+   "screen_direction": "Brahmanas' platform and the Pandavas LEFT facing right; the bow on its dais and the yantra mast CENTRE; the kings' seats RIGHT facing left; Draupadi's dais upstage LEFT-of-centre facing right; each king enters from RIGHT"
+  },
+  {
+   "id": "sc08",
+   "title": "Karna and the Sun",
+   "dur_s": 85,
+   "lines": "20831-20839",
+   "verdict": "canon",
+   "matched_ue5_world": "/Game/Unbuilt/L_Panchala",
+   "world_code": "PAN",
+   "location": "The bow dais, late afternoon sun behind the kings' side",
+   "screen_direction": "Karna RIGHT facing left (series lock); Draupadi LEFT on her dais facing right; the sun behind Karna; Pandavas far LEFT"
+  },
+  {
+   "id": "sc09",
+   "title": "A Brahmana Stands Up",
+   "dur_s": 80,
+   "lines": "20843-20899",
+   "verdict": "canon",
+   "matched_ue5_world": "/Game/Unbuilt/L_Panchala",
+   "world_code": "PAN",
+   "location": "The amphitheatre",
+   "screen_direction": "Brahmanas' platform and the Pandavas LEFT facing right; the bow on its dais and the yantra mast CENTRE; the kings' seats RIGHT facing left; Draupadi's dais upstage LEFT-of-centre facing right"
+  },
+  {
+   "id": "sc10",
+   "title": "The Mark Falls",
+   "dur_s": 90,
+   "lines": "20900-20929",
+   "verdict": "canon",
+   "matched_ue5_world": "/Game/Unbuilt/L_Panchala",
+   "world_code": "PAN",
+   "location": "The bow dais under the yantra mast",
+   "screen_direction": "Arjuna LEFT of the bow facing right toward the mast; Draupadi upstage LEFT; kings RIGHT"
+  },
+  {
+   "id": "sc11",
+   "title": "The Kings' Fury",
+   "dur_s": 85,
+   "lines": "20941-21005",
+   "verdict": "canon",
+   "matched_ue5_world": "/Game/Unbuilt/L_Panchala",
+   "world_code": "PAN",
+   "location": "The amphitheatre floor",
+   "screen_direction": "Kings charge from RIGHT to LEFT; Drupada and the Brahmanas LEFT; Bhima and Arjuna step out LEFT facing right; Krishna and Balarama RIGHT-of-centre"
+  },
+  {
+   "id": "sc12",
+   "title": "Brahmanas Against Kings",
+   "dur_s": 95,
+   "lines": "21017-21111",
+   "verdict": "canon",
+   "matched_ue5_world": "/Game/Unbuilt/L_Panchala",
+   "world_code": "PAN",
+   "location": "The amphitheatre floor, dust and late light",
+   "screen_direction": "Arjuna LEFT facing right, Karna RIGHT facing left (series lock); Bhima LEFT facing right, Shalya RIGHT facing left; Krishna enters between them from RIGHT"
+  },
+  {
+   "id": "sc13",
+   "title": "Enjoy Ye All",
+   "dur_s": 95,
+   "lines": "21115-21221",
+   "verdict": "canon",
+   "matched_ue5_world": "/Game/Unbuilt/L_Panchala",
+   "world_code": "PAN",
+   "location": "The potter's house, late afternoon into dusk",
+   "screen_direction": "Door and the arriving sons LEFT facing right; Kunti RIGHT in the inner room facing left; Draupadi between them"
+  },
+  {
+   "id": "sc14",
+   "title": "The Spy and the Feast",
+   "dur_s": 75,
+   "lines": "21233-21499",
+   "verdict": "canon",
+   "matched_ue5_world": "/Game/Unbuilt/L_Panchala",
+   "world_code": "PAN",
+   "location": "The potter's house at night; Drupada's palace next morning",
+   "screen_direction": "Night: Dhrishtadyumna hidden RIGHT, watching left; Palace: Drupada RIGHT facing left, Pandavas LEFT facing right"
+  },
+  {
+   "id": "sc15",
+   "title": "Five Indras and the Wedding",
+   "dur_s": 80,
+   "lines": "21512-21902",
+   "verdict": "canon + dramatised",
+   "matched_ue5_world": "/Game/Unbuilt/L_Panchala",
+   "world_code": "PAN",
+   "location": "Drupada's palace hall and wedding yard",
+   "screen_direction": "Drupada RIGHT facing left; Yudhishthira and Kunti LEFT facing right; Vyasa CENTRE on a gold carpet"
+  }
+ ],
+ "shots": [
+  {
+   "id": "E07-01-01",
+   "scene": "sc01",
+   "dur": 16,
+   "chars": [
+    "@drupada",
+    "@yaja"
+   ],
+   "beat": "hook",
+   "shot_type": "crowd",
+   "panel": "sacrifice_yard_night",
+   "camera": "Extreme wide, 24mm, high angle, slow push-in",
+   "lens_mm": 24,
+   "camera_move": "slow push-in",
+   "action": "A Brahmana's voice begins the tale; we see Drupada's great sacrifice: the Panchala people ring a raised fire platform at night.",
+   "frame": "Night. A square raised brick sacrificial platform with a tall fire at its centre, ringed by hundreds of Panchala men and women in plain cotton, torches on poles, smoke rising straight up. Drupada stands LEFT in white with a gold band, small in frame. Figures under 5 percent of frame height.",
+   "motion": [
+    "0-8s: push-in over heads toward the fire; sparks rise.",
+    "8-16s: the crowd settles; the flame leans as Yaja lifts the ladle."
+   ],
+   "sound": "Fire roar, crowd murmur, one low drone; VO of the Ekachakra Brahmana begins.",
+   "dialogue": [
+    {
+     "who": "@ekachakra_brahmana",
+     "line": "Drupada wanted a son who would slay Drona. Yaja kindled the fire.",
+     "lang": "hi",
+     "lines": "19050-19052"
+    }
+   ],
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Drive from our Blender 5.3 / UE 5.8 layout render of the set (depth pass + first frame, then Wan 2.2 or LTX image-to-video for crowd, smoke and cloth motion only). Drupada and Yaja are 3D characters composited on top; the fire is a UE Niagara sim, not generated.",
+   "matched_ue5_world": "/Game/Unbuilt/L_Panchala",
+   "assets": {
+    "megascans": [
+     "MS-9bf89b93",
+     "MS-dc84b63d"
+    ],
+    "freesound": [
+     "FS-779877",
+     "FS-766658",
+     "FS-678542"
+    ],
+    "india_pack": [
+     "havan_kund",
+     "deepam",
+     "carved_screen",
+     "sandstone_pillar"
+    ],
+    "planned": [
+     "PLAN-025",
+     "PLAN-036"
+    ],
+    "built": [
+     "HST-throne_hall",
+     "HST-lamp_pillar"
+    ],
+    "sketchfab": [
+     "SK-df34c1d864"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "18839-18873, 19050-19054",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E07-01-02",
+   "scene": "sc01",
+   "dur": 16,
+   "chars": [
+    "@yaja",
+    "@prishati"
+   ],
+   "beat": "setup",
+   "shot_type": "medium",
+   "panel": "yaja_calls_queen",
+   "camera": "Medium two-shot, 50mm, locked off",
+   "lens_mm": 50,
+   "camera_move": "locked off",
+   "action": "Yaja holds the sanctified ghee and calls the queen; she asks him to wait, her mouth still full of saffron; he pours anyway.",
+   "frame": "Firelit medium: Yaja LEFT, lean, bare-chested with sacred thread, holding a wooden ladle of ghee over the altar; the queen RIGHT under a canopy, hand raised to ask for a moment.",
+   "motion": [
+    "0-7s: Yaja calls; the queen half-rises.",
+    "7-12s: her plea; he shakes his head once.",
+    "12-16s: he tips the ladle; ghee meets flame."
+   ],
+   "sound": "Fire crackle, ladle on brass, her anklets.",
+   "dialogue": [
+    {
+     "who": "@yaja",
+     "line": "Come hither, O queen! A son and a daughter have arrived for thee!",
+     "lang": "hi",
+     "lines": "19054-19055"
+    },
+    {
+     "who": "@prishati",
+     "line": "Wait for me a little, O Yaja!",
+     "lang": "hi",
+     "lines": "19060-19061"
+    },
+    {
+     "who": "@yaja",
+     "line": "Whether thou comest or waitest, why should not the object of this sacrifice be accomplished?",
+     "lang": "hi",
+     "lines": "19062-19064"
+    }
+   ],
+   "grade": "B",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Panchala",
+   "assets": {
+    "megascans": [
+     "MS-9bf89b93",
+     "MS-dc84b63d"
+    ],
+    "freesound": [
+     "FS-779877"
+    ],
+    "india_pack": [
+     "havan_kund",
+     "deepam"
+    ],
+    "mixamo": [
+     "MX-Talking_fbx_Talking",
+     "MX-Sitting_Talking_fbx_Sitting_Talking"
+    ],
+    "built": []
+   },
+   "ref": "",
+   "canon": {
+    "lines": "19052-19066",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E07-01-03",
+   "scene": "sc01",
+   "dur": 18,
+   "chars": [
+    "@dhrishtadyumna"
+   ],
+   "beat": "twist",
+   "shot_type": "sacred",
+   "panel": "dhrishtadyumna_from_fire",
+   "camera": "Locked symmetrical frame, 35mm, low angle, then slow tilt up",
+   "lens_mm": 35,
+   "camera_move": "slow tilt up",
+   "action": "From the flames rises a youth like fire itself: crowned, in armour, sword in hand, bow and arrows on his back; he roars and mounts a chariot.",
+   "frame": "Symmetrical low frame on the fire. A figure stands inside the flame: crowned, gold-bronze scale cuirass, sword raised, bow on the shoulder, skin lit orange from within. No gore, no burns: the fire parts around him.",
+   "motion": [
+    "0-6s: the flame swells into a column.",
+    "6-12s: the youth steps out, sword up, a roar.",
+    "12-18s: he leaps to a chariot behind the platform; the crowd surges."
+   ],
+   "sound": "Fire whoosh into silence, then his roar, then the crowd: 'Excellent, Excellent!'",
+   "dialogue": [],
+   "grade": "S",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Panchala",
+   "assets": {
+    "megascans": [
+     "MS-9bf89b93",
+     "MS-dc84b63d"
+    ],
+    "freesound": [
+     "FS-779877"
+    ],
+    "india_pack": [
+     "havan_kund",
+     "deepam"
+    ],
+    "built": [
+     "FX-sacred_ring",
+     "FX-flash",
+     "HST-royal_chariot"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "19066-19073",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E07-01-04",
+   "scene": "sc01",
+   "dur": 18,
+   "chars": [
+    "@draupadi"
+   ],
+   "beat": "reveal",
+   "shot_type": "sacred",
+   "panel": "draupadi_from_altar",
+   "camera": "Locked symmetrical frame, 50mm, slow push-in",
+   "lens_mm": 50,
+   "camera_move": "slow push-in",
+   "action": "From the centre of the sacrificial platform a daughter rises: dark, lotus-eyed, blue-black curling hair; blue lotus petals drift as her fragrance spreads.",
+   "frame": "Symmetrical frame, the fire now low embers. At the platform's centre a young woman stands, dark skin, large black lotus-petal eyes, blue-black curly hair, copper-bright nails, plain unbleached cotton, no crown. Blue lotus petals hang in the smoke.",
+   "motion": [
+    "0-8s: she rises from the embers, eyes closed.",
+    "8-14s: she opens her eyes; petals drift outward.",
+    "14-18s: hold on her face as the sky-voice speaks."
+   ],
+   "sound": "Ember tick, a single held flute note, then the bodiless voice (reverb) and the crowd's leonine roar.",
+   "dialogue": [
+    {
+     "who": "@ekachakra_brahmana",
+     "line": "This dark-complexioned girl will be the first of all women, and the cause of the destruction of many Kshatriyas.",
+     "lang": "hi",
+     "lines": "19088-19091"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Panchala",
+   "assets": {
+    "megascans": [
+     "MS-9bf89b93",
+     "MS-dc84b63d"
+    ],
+    "freesound": [
+     "FS-779877",
+     "FS-680167"
+    ],
+    "india_pack": [
+     "havan_kund",
+     "deepam"
+    ],
+    "built": [
+     "FX-sacred_ring",
+     "FX-flash"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "19078-19092",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E07-01-05",
+   "scene": "sc01",
+   "dur": 12,
+   "chars": [
+    "@drupada"
+   ],
+   "beat": "reaction",
+   "shot_type": "hero_closeup",
+   "panel": "drupada_hears_voice",
+   "camera": "Close-up, 85mm, locked off",
+   "lens_mm": 85,
+   "camera_move": "locked off",
+   "action": "Drupada hears the voice: the son is born for the destruction of Drona. His grief and his hunger for revenge meet in one look.",
+   "frame": "Close-up of Drupada, fifties, grey at the temples, gold band, firelight from below, eyes wet and hard at once.",
+   "motion": [
+    "0-6s: he looks up toward the voice.",
+    "6-12s: his jaw sets; a breath out."
+   ],
+   "sound": "Low drone; the voice's last words echo.",
+   "dialogue": [
+    {
+     "who": "@ekachakra_brahmana",
+     "line": "This prince hath been born for the destruction of Drona.",
+     "lang": "hi",
+     "lines": "19075-19076"
+    }
+   ],
+   "grade": "B",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Panchala",
+   "assets": {
+    "megascans": [
+     "MS-9bf89b93",
+     "MS-dc84b63d"
+    ],
+    "freesound": [
+     "FS-779877"
+    ],
+    "india_pack": [
+     "havan_kund",
+     "deepam"
+    ],
+    "built": []
+   },
+   "ref": "",
+   "canon": {
+    "lines": "19075-19078",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E07-01-06",
+   "scene": "sc01",
+   "dur": 10,
+   "chars": [
+    "@prishati",
+    "@yudhishthira",
+    "@kunti"
+   ],
+   "beat": "transition",
+   "shot_type": "medium",
+   "panel": "names_then_ekachakra",
+   "camera": "Medium, 40mm, match-cut from fire to oil lamp",
+   "lens_mm": 40,
+   "camera_move": "match cut",
+   "action": "The queen asks that the twins know no mother but her; the Brahmanas name them Dhrishtadyumna and Krishna. Match-cut to the lamp at Ekachakra: the Pandavas listen, 'as if pierced with darts'.",
+   "frame": "First half: the queen holds the two by the hand before Yaja. Second half: a small clay oil lamp in a Brahmana's house; Kunti and Yudhishthira in its light, faces troubled.",
+   "motion": [
+    "0-5s: the queen's request; Yaja nods.",
+    "5-10s: match-cut flame to lamp; Kunti watches her sons."
+   ],
+   "sound": "Fire becomes a small lamp flame; night insects.",
+   "dialogue": [
+    {
+     "who": "@prishati",
+     "line": "Let not these know any one else except myself as their mother.",
+     "lang": "hi",
+     "lines": "19096"
+    },
+    {
+     "who": "@ekachakra_brahmana",
+     "line": "Because this daughter is so dark, she should be called Krishna.",
+     "lang": "hi",
+     "lines": "19102-19103"
+    }
+   ],
+   "grade": "B",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Panchala",
+   "assets": {
+    "megascans": [
+     "MS-9bf89b93",
+     "MS-dc84b63d"
+    ],
+    "freesound": [
+     "FS-779877",
+     "FS-384239"
+    ],
+    "india_pack": [
+     "havan_kund",
+     "deepam"
+    ],
+    "sketchfab": [
+     "SK-4be8c0578e"
+    ],
+    "mixamo": [
+     "MX-Sitting_Idle_fbx_Sitting_Idle"
+    ],
+    "built": [
+     "CAST-yudhishthira"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "19094-19103, 19121-19124",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E07-02-01",
+   "scene": "sc02",
+   "dur": 12,
+   "chars": [
+    "@vyasa"
+   ],
+   "beat": "setup",
+   "shot_type": "establishing_wide",
+   "panel": "ekachakra_courtyard",
+   "camera": "Extreme wide, 24mm, slow crane down",
+   "lens_mm": 24,
+   "camera_move": "slow crane down",
+   "action": "Dusk at the Brahmana's house in Ekachakra: Vyasa comes through the gate.",
+   "frame": "Wide of a thatched mud-walled Brahmana house and courtyard at dusk, a tulsi platform, a well, smoke from a cooking fire; a tall ascetic with matted hair enters the gate, small in frame.",
+   "motion": [
+    "0-12s: crane down from palm tops to the courtyard as he enters."
+   ],
+   "sound": "Evening birds, a distant cow, wind.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Drive from our Blender 5.3 / UE 5.8 layout render of the set (depth pass + first frame, then Wan 2.2 or LTX image-to-video for crowd, smoke and cloth motion only). Vyasa is the 3D CAST-vyasa rig walking on top; the house is the thatched_hut kit.",
+   "matched_ue5_world": "/Game/Unbuilt/L_Varanavata",
+   "assets": {
+    "built": [
+     "SET-hermitage",
+     "CAST-vyasa"
+    ],
+    "sketchfab": [
+     "SK-4be8c0578e"
+    ],
+    "megascans": [
+     "MS-fe82e705"
+    ],
+    "india_pack": [
+     "thatched_hut",
+     "palm_leaf_manuscript"
+    ],
+    "freesound": [
+     "FS-614404",
+     "FS-514734"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "19166-19168",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E07-02-02",
+   "scene": "sc02",
+   "dur": 13,
+   "chars": [
+    "@vyasa",
+    "@kunti",
+    "@yudhishthira",
+    "@bhima",
+    "@arjuna",
+    "@nakula",
+    "@sahadeva"
+   ],
+   "beat": "setup",
+   "shot_type": "medium",
+   "panel": "pandavas_receive_vyasa",
+   "camera": "Medium wide, 35mm, slow lateral track",
+   "lens_mm": 35,
+   "camera_move": "slow track right",
+   "action": "The Pandavas rise, step forward, salute him and stand with joined hands; he sits and asks after their virtue.",
+   "frame": "Courtyard: the five brothers and Kunti LEFT with joined palms in plain Brahmana cotton and deer-skins; Vyasa RIGHT seated on a kusa mat.",
+   "motion": [
+    "0-6s: they rise together.",
+    "6-13s: Vyasa sits and gestures; they sit."
+   ],
+   "sound": "Footsteps on packed earth; Vyasa's low voice.",
+   "dialogue": [
+    {
+     "who": "@vyasa",
+     "line": "Are ye living in the path of virtue and according to the scriptures?",
+     "lang": "hi",
+     "lines": "19172-19173"
+    }
+   ],
+   "grade": "B",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Varanavata",
+   "assets": {
+    "built": [
+     "SET-hermitage",
+     "CAST-vyasa",
+     "CAST-yudhishthira",
+     "CAST-bhima",
+     "CAST-arjuna",
+     "CAST-nakula",
+     "CAST-sahadeva"
+    ],
+    "sketchfab": [
+     "SK-4be8c0578e"
+    ],
+    "megascans": [
+     "MS-fe82e705"
+    ],
+    "india_pack": [
+     "thatched_hut",
+     "palm_leaf_manuscript"
+    ],
+    "mixamo": [
+     "MX-Praying_fbx_Praying",
+     "MX-Quick_Formal_Bow_fbx_Quick_Formal_Bow",
+     "MX-Sitting_Idle_fbx_Sitting_Idle"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "19168-19175",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E07-02-03",
+   "scene": "sc02",
+   "dur": 18,
+   "chars": [
+    "@draupadi"
+   ],
+   "beat": "twist",
+   "shot_type": "sacred",
+   "panel": "maiden_asks_five_times",
+   "camera": "Painted vignette card, locked symmetrical, slow push-in",
+   "lens_mm": 35,
+   "camera_move": "slow push-in",
+   "action": "Vyasa's tale as a painted card: a hermit's daughter does penance; Sankara appears as a column of light; she asks for 'a husband' five times, and five lamps light one by one.",
+   "frame": "Painted vignette (flat Indian miniature style, our palette): a young woman in bark-cloth kneels before a column of white light; five clay lamps in a row before her, unlit. Mahadeva is light only, no figure.",
+   "motion": [
+    "0-6s: she bows; the light column appears.",
+    "6-15s: each time she asks, one lamp lights: one, two, three, four, five.",
+    "15-18s: the light says 'five'; dissolve to Vyasa."
+   ],
+   "sound": "Singing bowl; five soft bell strikes, one per lamp.",
+   "dialogue": [
+    {
+     "who": "@vyasa",
+     "line": "Thou hast, O girl, said full five times, 'Give me a husband.' Thou shalt in another life have five husbands.",
+     "lang": "hi",
+     "lines": "19193-19194"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Varanavata",
+   "assets": {
+    "planned": [
+     "PLAN-088"
+    ],
+    "built": [
+     "FX-sacred_ring",
+     "FX-flash"
+    ],
+    "freesound": [
+     "FS-436421"
+    ],
+    "india_pack": [
+     "deepam"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "19177-19194",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E07-02-04",
+   "scene": "sc02",
+   "dur": 12,
+   "chars": [
+    "@vyasa"
+   ],
+   "beat": "resolution",
+   "shot_type": "hero_closeup",
+   "panel": "vyasa_sends_them",
+   "camera": "Close-up, 85mm, locked off",
+   "lens_mm": 85,
+   "camera_move": "locked off",
+   "action": "Vyasa tells them she is born in Drupada's line and sends them to Panchala; then he is gone.",
+   "frame": "Close-up of Vyasa by lamplight, white matted hair, calm dark eyes looking toward the brothers off LEFT.",
+   "motion": [
+    "0-8s: he speaks.",
+    "8-12s: he rises out of frame; the lamp flame bends after him."
+   ],
+   "sound": "Lamp flame, crickets.",
+   "dialogue": [
+    {
+     "who": "@vyasa",
+     "line": "The faultless Krishna of Prishata's line hath been appointed to be the wife of you all. Go to the capital of the Panchalas.",
+     "lang": "hi",
+     "lines": "19196-19198"
+    }
+   ],
+   "grade": "B",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Varanavata",
+   "assets": {
+    "built": [
+     "SET-hermitage",
+     "CAST-vyasa"
+    ],
+    "sketchfab": [
+     "SK-4be8c0578e"
+    ],
+    "megascans": [
+     "MS-fe82e705"
+    ],
+    "india_pack": [
+     "thatched_hut",
+     "palm_leaf_manuscript"
+    ],
+    "freesound": [
+     "FS-384239"
+    ],
+    "mixamo": [
+     "MX-Talking_fbx_Talking",
+     "MX-Sitting_Talking_fbx_Sitting_Talking"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "19195-19205",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E07-03-01",
+   "scene": "sc03",
+   "dur": 16,
+   "chars": [
+    "@kunti",
+    "@yudhishthira",
+    "@bhima",
+    "@arjuna",
+    "@nakula",
+    "@sahadeva"
+   ],
+   "beat": "setup",
+   "shot_type": "establishing_wide",
+   "panel": "road_with_brahmacharis",
+   "camera": "Extreme wide, 28mm, slow lateral track",
+   "lens_mm": 28,
+   "camera_move": "slow track left to right",
+   "action": "The Pandavas and their mother walk the forest road and meet a band of Brahmacharis bound for the Swayamvara.",
+   "frame": "Wide of a red-earth road through sal woods beside a lake, morning haze; six travellers LEFT walking right, a group of twelve young Brahmacharis with staffs and water-pots coming toward them. Figures about 8 percent of frame height.",
+   "motion": [
+    "0-16s: track with the travellers as the two groups meet in the middle of the frame."
+   ],
+   "sound": "Forest birds, footsteps on dirt, a lake lapping.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Drive from our Blender 5.3 / UE 5.8 layout render of the set (depth pass + first frame, then Wan 2.2 or LTX image-to-video for crowd, smoke and cloth motion only). The six Pandava figures are 3D (Mixamo walk on our rigs) composited on top; only foliage, water and the Brahmachari band are generated motion.",
+   "matched_ue5_world": "/Game/Unbuilt/L_Panchala",
+   "assets": {
+    "megascans": [
+     "MS-229dfc91",
+     "MS-20c1bdef"
+    ],
+    "polyhaven": [
+     "PO-grasslands_sunset",
+     "PO-wildflower_field"
+    ],
+    "freesound": [
+     "FS-637550",
+     "FS-614404"
+    ],
+    "built": [
+     "CAST-yudhishthira",
+     "CAST-bhima",
+     "CAST-arjuna",
+     "CAST-nakula",
+     "CAST-sahadeva"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "20562-20570",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E07-03-02",
+   "scene": "sc03",
+   "dur": 20,
+   "chars": [
+    "@yudhishthira",
+    "@bhima"
+   ],
+   "beat": "setup",
+   "shot_type": "two_shot",
+   "panel": "brahmanas_tell_of_draupadi",
+   "camera": "Medium two-shot, 50mm, gentle handheld",
+   "lens_mm": 50,
+   "camera_move": "gentle handheld",
+   "action": "The Brahmanas ask where they go and describe Drupada's daughter born from the altar, and the great gifts; one eyes Bhima's size and says he may win wealth in the wrestling.",
+   "frame": "Roadside: Yudhishthira LEFT, calm, deer-skin over one shoulder, Bhima beside him, huge; an eager young Brahmachari RIGHT talking with his hands.",
+   "motion": [
+    "0-8s: question and answer.",
+    "8-16s: the Brahmachari's excited description.",
+    "16-20s: he grins up at Bhima; Bhima half-smiles."
+   ],
+   "sound": "Birds, wind in grass, light laughter.",
+   "dialogue": [
+    {
+     "who": "@yudhishthira",
+     "line": "We are uterine brothers proceeding together with our mother. We are coming from Ekachakra.",
+     "lang": "hi",
+     "lines": "20569-20570"
+    },
+    {
+     "who": "VO young Brahmachari (crowd)",
+     "line": "Her body emitteth a fragrance like the blue lotus for two full miles around.",
+     "lang": "hi",
+     "lines": "20579-20580"
+    },
+    {
+     "who": "@yudhishthira",
+     "line": "We will all go with you to witness that maiden's Swayamvara.",
+     "lang": "hi",
+     "lines": "20606-20608"
+    }
+   ],
+   "grade": "B",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Panchala",
+   "assets": {
+    "megascans": [
+     "MS-229dfc91",
+     "MS-20c1bdef"
+    ],
+    "polyhaven": [
+     "PO-grasslands_sunset",
+     "PO-wildflower_field"
+    ],
+    "mixamo": [
+     "MX-Talking_fbx_Talking",
+     "MX-Sitting_Talking_fbx_Sitting_Talking"
+    ],
+    "built": [
+     "CAST-yudhishthira",
+     "CAST-bhima"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "20567-20608",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E07-03-03",
+   "scene": "sc03",
+   "dur": 12,
+   "chars": [
+    "@vyasa",
+    "@yudhishthira",
+    "@kunti"
+   ],
+   "beat": "transition",
+   "shot_type": "medium",
+   "panel": "vyasa_on_road",
+   "camera": "Medium, 40mm, locked off",
+   "lens_mm": 40,
+   "camera_move": "locked off",
+   "action": "On the way they meet Vyasa again; they salute him, and at his word go on toward Drupada's city.",
+   "frame": "A bend in the road under a banyan; Vyasa RIGHT, the Pandavas LEFT bowing with joined palms.",
+   "motion": [
+    "0-6s: they bow.",
+    "6-12s: he raises a hand in blessing and points on down the road."
+   ],
+   "sound": "Banyan leaves, a distant cuckoo.",
+   "dialogue": [],
+   "grade": "C",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Panchala",
+   "assets": {
+    "megascans": [
+     "MS-229dfc91",
+     "MS-20c1bdef"
+    ],
+    "polyhaven": [
+     "PO-grasslands_sunset",
+     "PO-wildflower_field"
+    ],
+    "mixamo": [
+     "MX-Praying_fbx_Praying",
+     "MX-Quick_Formal_Bow_fbx_Quick_Formal_Bow"
+    ],
+    "built": [
+     "CAST-vyasa",
+     "CAST-yudhishthira"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "20620-20629",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E07-03-04",
+   "scene": "sc03",
+   "dur": 17,
+   "chars": [
+    "@kunti"
+   ],
+   "beat": "setup",
+   "shot_type": "establishing_wide",
+   "panel": "potter_house_kampilya",
+   "camera": "Extreme wide, 24mm, slow push-in",
+   "lens_mm": 24,
+   "camera_move": "slow push-in",
+   "action": "They take lodging in a potter's house in the suburbs of Drupada's capital and live as mendicant Brahmanas; no one knows them.",
+   "frame": "Wide at late afternoon: a potter's yard of beaten earth, a kick-wheel, stacks of drying red pots, a low thatched house; beyond, the fort wall and white mansions of the Panchala capital on the skyline. Kunti at the doorway, small.",
+   "motion": [
+    "0-17s: push-in toward the doorway as a potter's wheel turns and smoke rises from a kiln."
+   ],
+   "sound": "Potter's wheel hum, a kiln crackle, a far city hum.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Drive from our Blender 5.3 / UE 5.8 layout render of the set (depth pass + first frame, then Wan 2.2 or LTX image-to-video for crowd, smoke and cloth motion only). Kunti is a 3D figure on top; the potter's wheel and pots are kit props in the layout; only smoke and distant city movement are generated.",
+   "matched_ue5_world": "/Game/Unbuilt/L_Panchala",
+   "assets": {
+    "sketchfab": [
+     "SK-6366839b2e"
+    ],
+    "megascans": [
+     "MS-031c9f53",
+     "MS-7e4c10dc",
+     "MS-4da7a4fb"
+    ],
+    "india_pack": [
+     "matka",
+     "thatched_hut"
+    ],
+    "freesound": [
+     "FS-430589",
+     "FS-410736"
+    ],
+    "built": []
+   },
+   "ref": "",
+   "canon": {
+    "lines": "20629-20633",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E07-04-01",
+   "scene": "sc04",
+   "dur": 14,
+   "chars": [
+    "@drupada"
+   ],
+   "beat": "setup",
+   "shot_type": "hero_closeup",
+   "panel": "drupada_secret_wish",
+   "camera": "Close-up, 85mm, slow push-in",
+   "lens_mm": 85,
+   "camera_move": "slow push-in",
+   "action": "Alone in his hall, Drupada thinks of Arjuna; he has always wanted him for his daughter and has told no one.",
+   "frame": "Close-up of Drupada at a carved window lattice at dusk, light in bars across his face, eyes far away.",
+   "motion": [
+    "0-14s: slow push-in; his fingers tighten on the lattice."
+   ],
+   "sound": "Hall silence, a single tanpura drone.",
+   "dialogue": [
+    {
+     "who": "VO Vaisampayana (narrator)",
+     "line": "Yajnasena always cherished the desire of bestowing his daughter on Arjuna. But he never spoke of it to anybody.",
+     "lang": "hi",
+     "lines": "20637-20639"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Panchala",
+   "assets": {
+    "built": [
+     "HST-throne_hall",
+     "HST-lamp_pillar"
+    ],
+    "planned": [
+     "PLAN-036"
+    ],
+    "sketchfab": [
+     "SK-df34c1d864"
+    ],
+    "india_pack": [
+     "carved_screen",
+     "sandstone_pillar"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "20637-20640",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E07-04-02",
+   "scene": "sc04",
+   "dur": 18,
+   "chars": [
+    "@drupada"
+   ],
+   "beat": "setup",
+   "shot_type": "insert",
+   "panel": "bow_and_yantra_built",
+   "camera": "Insert sequence, 50mm, slow tilt up",
+   "lens_mm": 50,
+   "camera_move": "slow tilt up",
+   "action": "Craftsmen finish a very stiff great bow; on the plain a tall wooden machine is raised in the sky with the mark set above it.",
+   "frame": "Insert: a huge laminated horn-and-wood bow lying on a cloth, two strong men unable to bend it. Then: a tall timber mast with a wooden yantra wheel near the top, one opening cut through it, and a small gilded target disc set above the wheel. No fish, no water bowl.",
+   "motion": [
+    "0-8s: two craftsmen strain at the bow; it does not move.",
+    "8-18s: tilt up the mast to the yantra and the mark against the sky."
+   ],
+   "sound": "Wood creak, rope strain, a mallet on timber.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Panchala",
+   "assets": {
+    "planned": [
+     "PLAN-020",
+     "PLAN-040",
+     "PLAN-025"
+    ],
+    "built": [
+     "UE-Fab_Wooden_Bow_and_Arrow"
+    ],
+    "mixamo": [
+     "MX-Pro_Longbow_Pack_zip_standing_draw_arrow",
+     "MX-Pro_Longbow_Pack_zip_standing_aim_recoil"
+    ],
+    "india_pack": [
+     "quiver",
+     "swayamvara_pavilion",
+     "sandstone_pillar",
+     "torana"
+    ],
+    "ambientcg": [
+     "AM-Marble016",
+     "AM-Travertine009"
+    ],
+    "sketchfab": [
+     "SK-3603511f97"
+    ],
+    "megascans": [
+     "MS-6b7559aa"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "20639-20642",
+    "verdict": "dramatised"
+   }
+  },
+  {
+   "id": "E07-04-03",
+   "scene": "sc04",
+   "dur": 14,
+   "chars": [
+    "@drupada"
+   ],
+   "beat": "setup",
+   "shot_type": "medium",
+   "panel": "drupada_proclaims",
+   "camera": "Medium, 40mm, slow push-in",
+   "lens_mm": 40,
+   "camera_move": "slow push-in",
+   "action": "Drupada proclaims the terms of the Swayamvara before his court.",
+   "frame": "Drupada RIGHT on a raised seat in a pillared hall of white plaster and sandstone, ministers LEFT; heralds with conches at the door.",
+   "motion": [
+    "0-10s: he speaks.",
+    "10-14s: heralds raise conches; cut on the first blast."
+   ],
+   "sound": "Hall echo, then conch.",
+   "dialogue": [
+    {
+     "who": "@drupada",
+     "line": "He that will string this bow and with these arrows shoot the mark above the machine shall obtain my daughter.",
+     "lang": "hi",
+     "lines": "20642-20644"
+    }
+   ],
+   "grade": "B",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Panchala",
+   "assets": {
+    "built": [
+     "HST-throne_hall",
+     "HST-lamp_pillar"
+    ],
+    "planned": [
+     "PLAN-036"
+    ],
+    "sketchfab": [
+     "SK-df34c1d864"
+    ],
+    "india_pack": [
+     "carved_screen",
+     "sandstone_pillar",
+     "shankha"
+    ],
+    "mixamo": [
+     "MX-Talking_fbx_Talking",
+     "MX-Sitting_Talking_fbx_Sitting_Talking"
+    ],
+    "freesound": [
+     "FS-78974"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "20642-20649",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E07-04-04",
+   "scene": "sc04",
+   "dur": 20,
+   "chars": [],
+   "beat": "setup",
+   "shot_type": "establishing_wide",
+   "panel": "amphitheatre_wide",
+   "camera": "Extreme wide, 21mm, high crane, slow descend",
+   "lens_mm": 21,
+   "camera_move": "slow crane down",
+   "action": "The amphitheatre on a level plain north-east of the city: walls, moat, arched doors, a many-coloured canopy, and white seven-storied mansions for the kings.",
+   "frame": "Aerial wide: an oval enclosure on a level plain, high white walls and a moat with arched doorways, a vast striped canopy of saffron, red and indigo, tiered wooden platforms packed with citizens, white mansions with gold lattice windows around it, garlands everywhere. The yantra mast stands at the centre.",
+   "motion": [
+    "0-20s: crane down from sky height to canopy level; pennants and garlands move in wind."
+   ],
+   "sound": "Thousands of trumpets far off, a crowd like the sea.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "ai",
+   "route_note": "Drive from our Blender 5.3 / UE 5.8 layout render of the set (depth pass + first frame, then Wan 2.2 or LTX image-to-video for crowd, smoke and cloth motion only). The amphitheatre, mast and mansions are our PLAN-040 layout; only crowd, cloth and smoke motion are generated. No hero is visible at this scale.",
+   "matched_ue5_world": "/Game/Unbuilt/L_Panchala",
+   "assets": {
+    "planned": [
+     "PLAN-040",
+     "PLAN-025"
+    ],
+    "ambientcg": [
+     "AM-Marble016",
+     "AM-Travertine009"
+    ],
+    "sketchfab": [
+     "SK-3603511f97"
+    ],
+    "india_pack": [
+     "swayamvara_pavilion",
+     "sandstone_pillar",
+     "torana"
+    ],
+    "freesound": [
+     "FS-766658",
+     "FS-678542",
+     "FS-703642"
+    ],
+    "built": []
+   },
+   "ref": "",
+   "canon": {
+    "lines": "20648-20675",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E07-04-05",
+   "scene": "sc04",
+   "dur": 14,
+   "chars": [
+    "@yudhishthira",
+    "@bhima",
+    "@arjuna",
+    "@nakula",
+    "@sahadeva"
+   ],
+   "beat": "setup",
+   "shot_type": "crowd",
+   "panel": "pandavas_among_brahmanas",
+   "camera": "Wide, 35mm, slow push-in",
+   "lens_mm": 35,
+   "camera_move": "slow push-in",
+   "action": "Day after day of dancers, actors and gifts; the Pandavas sit unnoticed among the Brahmanas on the LEFT platform.",
+   "frame": "Wide of the Brahmanas' tiered platform LEFT: rows of men in deer-skins and white cotton; the five brothers in one row, plain, faces calm. Dancers on the floor below, blurred.",
+   "motion": [
+    "0-14s: push-in from the dancers to the row of five brothers."
+   ],
+   "sound": "Drums and bells of the festival, crowd swell.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Drive from our Blender 5.3 / UE 5.8 layout render of the set (depth pass + first frame, then Wan 2.2 or LTX image-to-video for crowd, smoke and cloth motion only). The five Pandavas are 3D rigs seated on top (sit idle); the generated layer is the Brahmana crowd and the dancers only.",
+   "matched_ue5_world": "/Game/Unbuilt/L_Panchala",
+   "assets": {
+    "planned": [
+     "PLAN-040",
+     "PLAN-025"
+    ],
+    "ambientcg": [
+     "AM-Marble016",
+     "AM-Travertine009"
+    ],
+    "sketchfab": [
+     "SK-3603511f97"
+    ],
+    "india_pack": [
+     "swayamvara_pavilion",
+     "sandstone_pillar",
+     "torana"
+    ],
+    "freesound": [
+     "FS-766658",
+     "FS-678542",
+     "FS-754070"
+    ],
+    "built": [
+     "CAST-yudhishthira",
+     "CAST-bhima",
+     "CAST-arjuna",
+     "CAST-nakula",
+     "CAST-sahadeva"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "20688-20693",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E07-05-01",
+   "scene": "sc05",
+   "dur": 20,
+   "chars": [
+    "@draupadi"
+   ],
+   "beat": "hook",
+   "shot_type": "wide",
+   "panel": "draupadi_enters",
+   "camera": "Wide, 35mm, slow dolly back ahead of her",
+   "lens_mm": 35,
+   "camera_move": "slow dolly back",
+   "action": "On the sixteenth day Draupadi, bathed and richly dressed, walks into the amphitheatre carrying a golden dish of arghya and a flower garland.",
+   "frame": "Wide down the central aisle: Draupadi walking toward camera in deep red-and-gold silk, gold ornaments, a gold dish with water, rice and flowers in her hands, a white-and-red flower garland over her wrist; Brahmanas LEFT, kings' seats RIGHT, both soft in depth.",
+   "motion": [
+    "0-10s: she walks; the crowd noise drops section by section.",
+    "10-20s: she stops at her dais; the dish catches the sun."
+   ],
+   "sound": "Crowd hush rolling across the stands; anklet bells; a shehnai-like reed phrase (score).",
+   "dialogue": [],
+   "grade": "S",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Panchala",
+   "assets": {
+    "planned": [
+     "PLAN-040",
+     "PLAN-025"
+    ],
+    "ambientcg": [
+     "AM-Marble016",
+     "AM-Travertine009"
+    ],
+    "sketchfab": [
+     "SK-3603511f97"
+    ],
+    "india_pack": [
+     "swayamvara_pavilion",
+     "sandstone_pillar",
+     "torana"
+    ],
+    "mixamo": [
+     "MX-Pro_Longbow_Pack_zip_unarmed_idle_01"
+    ],
+    "freesound": [
+     "FS-766658"
+    ],
+    "built": []
+   },
+   "ref": "",
+   "canon": {
+    "lines": "20693-20697",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E07-05-02",
+   "scene": "sc05",
+   "dur": 15,
+   "chars": [],
+   "beat": "setup",
+   "shot_type": "insert",
+   "panel": "priest_fire_silence",
+   "camera": "Insert, 50mm, locked off",
+   "lens_mm": 50,
+   "camera_move": "locked off",
+   "action": "The family priest kindles the fire, pours ghee, the Brahmanas say the blessing, and the music stops; the whole amphitheatre goes still.",
+   "frame": "Insert on a square fire altar beside the dais: a priest's hand pours ghee from a wooden ladle; flames leap; behind, out of focus, a drummer lifts his hands off the drum.",
+   "motion": [
+    "0-8s: ghee hits flame.",
+    "8-15s: the drummer stops; silence spreads."
+   ],
+   "sound": "Mantra murmur, ghee hiss, then sudden silence.",
+   "dialogue": [],
+   "grade": "C",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Panchala",
+   "assets": {
+    "megascans": [
+     "MS-9bf89b93",
+     "MS-dc84b63d"
+    ],
+    "freesound": [
+     "FS-779877",
+     "FS-553453"
+    ],
+    "india_pack": [
+     "havan_kund",
+     "deepam"
+    ],
+    "built": []
+   },
+   "ref": "",
+   "canon": {
+    "lines": "20697-20703",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E07-05-03",
+   "scene": "sc05",
+   "dur": 20,
+   "chars": [
+    "@dhrishtadyumna",
+    "@draupadi"
+   ],
+   "beat": "setup",
+   "shot_type": "medium",
+   "panel": "dhrishtadyumna_announces",
+   "camera": "Medium, 40mm, slow push-in",
+   "lens_mm": 40,
+   "camera_move": "slow push-in",
+   "action": "Dhrishtadyumna takes his sister's arm and, in a voice like thunder-clouds, names the bow, the mark, the arrows and the prize.",
+   "frame": "Medium: Dhrishtadyumna, armoured, broad, crowned, holding Draupadi's forearm, standing on the dais facing RIGHT toward the kings; behind them the bow on its stand and the yantra mast.",
+   "motion": [
+    "0-6s: he raises his free hand to the bow.",
+    "6-14s: points up to the mark.",
+    "14-20s: turns to his sister."
+   ],
+   "sound": "His voice with a natural hall echo; no music.",
+   "dialogue": [
+    {
+     "who": "@dhrishtadyumna",
+     "line": "Hear ye assembled kings: this is the bow, that is the mark, and these are the arrows. Shoot the mark through the opening of the machine with these five arrows.",
+     "lang": "hi",
+     "lines": "20707-20709"
+    },
+    {
+     "who": "@dhrishtadyumna",
+     "line": "Whoever achieveth this great feat shall obtain today my sister Krishna for his wife.",
+     "lang": "hi",
+     "lines": "20710-20711"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Panchala",
+   "assets": {
+    "planned": [
+     "PLAN-040",
+     "PLAN-025",
+     "PLAN-020"
+    ],
+    "ambientcg": [
+     "AM-Marble016",
+     "AM-Travertine009"
+    ],
+    "sketchfab": [
+     "SK-3603511f97"
+    ],
+    "india_pack": [
+     "swayamvara_pavilion",
+     "sandstone_pillar",
+     "torana",
+     "quiver"
+    ],
+    "built": [
+     "UE-Fab_Wooden_Bow_and_Arrow"
+    ],
+    "mixamo": [
+     "MX-Pro_Longbow_Pack_zip_standing_draw_arrow",
+     "MX-Pro_Longbow_Pack_zip_standing_aim_recoil",
+     "MX-Talking_fbx_Talking",
+     "MX-Sitting_Talking_fbx_Sitting_Talking"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "20703-20711",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E07-05-04",
+   "scene": "sc05",
+   "dur": 15,
+   "chars": [
+    "@duryodhana",
+    "@karna",
+    "@shakuni",
+    "@shishupala",
+    "@jarasandha",
+    "@shalya",
+    "@krishna",
+    "@balarama"
+   ],
+   "beat": "setup",
+   "shot_type": "crowd",
+   "panel": "roll_of_kings",
+   "camera": "Wide, 50mm, slow lateral track across the kings' seats",
+   "lens_mm": 50,
+   "camera_move": "slow track right to left",
+   "action": "As Dhrishtadyumna recites the names and lineages to his sister, the camera passes the kings' seats: the Kurus with Karna, Gandhara's sons, Madra, Chedi, Magadha, the Yadavas.",
+   "frame": "Track along the RIGHT stands: rows of crowned kings in silks and gold, each group under its own standard colour (no text, no emblems with letters). Heroes are 3D at mid-ground; background rows are crowd.",
+   "motion": [
+    "0-15s: track from the Kuru group past the Madra and Chedi seats to the Yadavas."
+   ],
+   "sound": "Dhrishtadyumna's voice listing names under, a low drum pulse.",
+   "dialogue": [
+    {
+     "who": "@dhrishtadyumna",
+     "line": "Duryodhana and his brothers, accompanied by Karna... Shakuni... Jarasandha... Shalya... Sisupala... and Vasudeva of the Vrishnis have come for thee.",
+     "lang": "hi",
+     "lines": "20726-20756"
+    }
+   ],
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Drive from our Blender 5.3 / UE 5.8 layout render of the set (depth pass + first frame, then Wan 2.2 or LTX image-to-video for crowd, smoke and cloth motion only). Named kings (Duryodhana, Karna, Shakuni, Shishupala, Jarasandha, Shalya, Krishna, Balarama) are 3D rigs placed in the layout; the generated layer is the unnamed kings and attendants behind them.",
+   "matched_ue5_world": "/Game/Unbuilt/L_Panchala",
+   "assets": {
+    "planned": [
+     "PLAN-040",
+     "PLAN-025"
+    ],
+    "ambientcg": [
+     "AM-Marble016",
+     "AM-Travertine009"
+    ],
+    "sketchfab": [
+     "SK-3603511f97"
+    ],
+    "india_pack": [
+     "swayamvara_pavilion",
+     "sandstone_pillar",
+     "torana"
+    ],
+    "freesound": [
+     "FS-766658",
+     "FS-678542"
+    ],
+    "built": [
+     "CAST-duryodhana",
+     "CAST-karna",
+     "CAST-shakuni",
+     "CAST-shalya",
+     "CAST-krishna"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "20726-20757",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E07-05-05",
+   "scene": "sc05",
+   "dur": 15,
+   "chars": [
+    "@draupadi"
+   ],
+   "beat": "reaction",
+   "shot_type": "hero_closeup",
+   "panel": "draupadi_listens",
+   "camera": "Close-up, 85mm, locked off",
+   "lens_mm": 85,
+   "camera_move": "locked off",
+   "action": "Draupadi listens to the last words: she shall choose the man who shoots the mark. Her face gives nothing away.",
+   "frame": "Close-up of Draupadi: dark skin, large black eyes, blue-black curly hair dressed with jasmine, a small gold forehead ornament; eyes moving slowly across the stands.",
+   "motion": [
+    "0-10s: her eyes travel RIGHT to LEFT across the hall.",
+    "10-15s: they stop, just past the Brahmanas' bench."
+   ],
+   "sound": "Silence, a faint wind in the canopy.",
+   "dialogue": [
+    {
+     "who": "@dhrishtadyumna",
+     "line": "Thou shalt choose him for thy husband who amongst these will shoot the mark.",
+     "lang": "hi",
+     "lines": "20758-20760"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Panchala",
+   "assets": {
+    "planned": [
+     "PLAN-040",
+     "PLAN-025"
+    ],
+    "ambientcg": [
+     "AM-Marble016",
+     "AM-Travertine009"
+    ],
+    "sketchfab": [
+     "SK-3603511f97"
+    ],
+    "india_pack": [
+     "swayamvara_pavilion",
+     "sandstone_pillar",
+     "torana"
+    ],
+    "built": []
+   },
+   "ref": "",
+   "canon": {
+    "lines": "20758-20760",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E07-06-01",
+   "scene": "sc06",
+   "dur": 15,
+   "chars": [],
+   "beat": "action",
+   "shot_type": "crowd",
+   "panel": "kings_rise",
+   "camera": "Wide, 28mm, low angle, slow push-in",
+   "lens_mm": 28,
+   "camera_move": "slow push-in",
+   "action": "The young kings, drunk on pride, leap up brandishing weapons, each crying 'Krishna shall be mine!', and come down into the arena.",
+   "frame": "Low wide from the arena floor: rows of crowned kings rising at once on the RIGHT stands, raising bows and swords, garlands swinging, some already stepping down onto the floor.",
+   "motion": [
+    "0-8s: the stands rise as one.",
+    "8-15s: kings pour down the steps toward the bow."
+   ],
+   "sound": "A roar of voices, weapons clatter, drums kick in.",
+   "dialogue": [
+    {
+     "who": "VO kings (crowd)",
+     "line": "Krishna shall be mine!",
+     "lang": "hi",
+     "lines": "20779"
+    }
+   ],
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Drive from our Blender 5.3 / UE 5.8 layout render of the set (depth pass + first frame, then Wan 2.2 or LTX image-to-video for crowd, smoke and cloth motion only). Unnamed kings only; no hero faces in this shot. The bow and mast are layout props.",
+   "matched_ue5_world": "/Game/Unbuilt/L_Panchala",
+   "assets": {
+    "planned": [
+     "PLAN-040",
+     "PLAN-025"
+    ],
+    "ambientcg": [
+     "AM-Marble016",
+     "AM-Travertine009"
+    ],
+    "sketchfab": [
+     "SK-3603511f97"
+    ],
+    "india_pack": [
+     "swayamvara_pavilion",
+     "sandstone_pillar",
+     "torana"
+    ],
+    "freesound": [
+     "FS-766658",
+     "FS-678542",
+     "FS-764158"
+    ],
+    "built": []
+   },
+   "ref": "",
+   "canon": {
+    "lines": "20772-20785",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E07-06-02",
+   "scene": "sc06",
+   "dur": 15,
+   "chars": [],
+   "beat": "transition",
+   "shot_type": "sky",
+   "panel": "celestial_cars",
+   "camera": "Extreme wide, 24mm, tilt up from canopy to sky",
+   "lens_mm": 24,
+   "camera_move": "tilt up",
+   "action": "Above the amphitheatre the gods come in their cars, with Gandharvas, Nagas and sages; the sky is so crowded the cars can barely pass.",
+   "frame": "Sky above the striped canopy at gold hour: many small radiant flying cars (gold lotus-shaped vimanas) at different depths, trails of light, flower petals drifting down. No faces visible.",
+   "motion": [
+    "0-15s: tilt up through the canopy edge into the crowded sky; petals fall toward camera."
+   ],
+   "sound": "Kettle-drum, flute and vina far above, a deep hum of voices.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Drive from our Blender 5.3 / UE 5.8 layout render of the set (depth pass + first frame, then Wan 2.2 or LTX image-to-video for crowd, smoke and cloth motion only). Vimana models are our UE layout (gold lotus cars, low detail at distance); generated motion is cloud, light trails and petals only. Divine light glow on light and fire only, per bible.",
+   "matched_ue5_world": "/Game/Unbuilt/L_Panchala",
+   "assets": {
+    "built": [
+     "UE-Free_Magic",
+     "FX-sacred_ring"
+    ],
+    "polyhaven": [
+     "PO-grasslands_sunset"
+    ],
+    "freesound": [
+     "FS-680167",
+     "FS-875778"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "20785-20809",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E07-06-03",
+   "scene": "sc06",
+   "dur": 20,
+   "chars": [
+    "@krishna",
+    "@balarama"
+   ],
+   "beat": "twist",
+   "shot_type": "two_shot",
+   "panel": "krishna_points_out_pandavas",
+   "camera": "Medium two-shot, 50mm, slow push-in",
+   "lens_mm": 50,
+   "camera_move": "slow push-in",
+   "action": "In the Yadava seats Krishna watches five men among the Brahmanas and quietly names them to Balarama; Balarama looks, slowly, and is glad.",
+   "frame": "Krishna (locked hero sheet: dark blue-black skin, peacock feather, yellow silk) LEFT of frame and Balarama, fair, in blue, RIGHT, seated; Krishna leaning, eyes on the Brahmanas off LEFT.",
+   "motion": [
+    "0-12s: Krishna names each brother with a small movement of his hand.",
+    "12-20s: Balarama turns his head slowly; a look of satisfaction."
+   ],
+   "sound": "Crowd bed dropped low; a soft flute phrase.",
+   "dialogue": [
+    {
+     "who": "@krishna",
+     "line": "That is Yudhishthira; that is Bhima with Jishnu; and those are the twin heroes.",
+     "lang": "hi",
+     "lines": "20797-20798"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Panchala",
+   "assets": {
+    "planned": [
+     "PLAN-040",
+     "PLAN-025"
+    ],
+    "ambientcg": [
+     "AM-Marble016",
+     "AM-Travertine009"
+    ],
+    "sketchfab": [
+     "SK-3603511f97"
+    ],
+    "india_pack": [
+     "swayamvara_pavilion",
+     "sandstone_pillar",
+     "torana"
+    ],
+    "mixamo": [
+     "MX-Talking_fbx_Talking",
+     "MX-Sitting_Talking_fbx_Sitting_Talking"
+    ],
+    "built": [
+     "CAST-krishna"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "20796-20799",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E07-06-04",
+   "scene": "sc06",
+   "dur": 15,
+   "chars": [
+    "@yudhishthira",
+    "@bhima",
+    "@arjuna",
+    "@nakula",
+    "@sahadeva",
+    "@draupadi"
+   ],
+   "beat": "reaction",
+   "shot_type": "over_shoulder",
+   "panel": "pandavas_see_draupadi",
+   "camera": "Over-the-shoulder, 85mm, rack focus",
+   "lens_mm": 85,
+   "camera_move": "rack focus",
+   "action": "The other kings stare only at Draupadi and never notice the five; the five, too, are struck as they look at her: fire covered with ash.",
+   "frame": "Over Arjuna's shoulder (deer-skin, bare arm) toward Draupadi on her dais far off; rack to the brothers' faces in a row, still and burning.",
+   "motion": [
+    "0-8s: focus on Draupadi.",
+    "8-15s: rack to the five faces."
+   ],
+   "sound": "Heartbeat drum, very low.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Panchala",
+   "assets": {
+    "planned": [
+     "PLAN-040",
+     "PLAN-025"
+    ],
+    "ambientcg": [
+     "AM-Marble016",
+     "AM-Travertine009"
+    ],
+    "sketchfab": [
+     "SK-3603511f97"
+    ],
+    "india_pack": [
+     "swayamvara_pavilion",
+     "sandstone_pillar",
+     "torana"
+    ],
+    "built": [
+     "CAST-yudhishthira",
+     "CAST-bhima",
+     "CAST-arjuna",
+     "CAST-nakula",
+     "CAST-sahadeva"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "20793-20804",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E07-07-01",
+   "scene": "sc07",
+   "dur": 16,
+   "chars": [],
+   "beat": "action",
+   "shot_type": "wide_action",
+   "panel": "king_tossed",
+   "camera": "Wide, 28mm, locked off",
+   "lens_mm": 28,
+   "camera_move": "locked off",
+   "action": "A crowned king grips the great bow and strains to bend it; the bow springs back and throws him to the ground.",
+   "frame": "Wide of the bow dais: a heavy-built crowned king from the RIGHT braces the bow's foot against his own and hauls on the tip; the bow is taller than him.",
+   "motion": [
+    "0-10s: he strains, lips pressed, veins showing.",
+    "10-16s: the bow whips straight and tosses him flat; his crown rolls."
+   ],
+   "sound": "Wood groan, a crack of release, a body hits the floor, a gasp from the stands.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Panchala",
+   "assets": {
+    "planned": [
+     "PLAN-020",
+     "PLAN-040",
+     "PLAN-025"
+    ],
+    "built": [
+     "UE-Fab_Wooden_Bow_and_Arrow"
+    ],
+    "mixamo": [
+     "MX-Pro_Longbow_Pack_zip_standing_draw_arrow",
+     "MX-Pro_Longbow_Pack_zip_standing_aim_recoil",
+     "MX-Falling_Down_fbx_Falling_Down"
+    ],
+    "india_pack": [
+     "quiver",
+     "swayamvara_pavilion",
+     "sandstone_pillar",
+     "torana"
+    ],
+    "ambientcg": [
+     "AM-Marble016",
+     "AM-Travertine009"
+    ],
+    "sketchfab": [
+     "SK-3603511f97"
+    ],
+    "freesound": [
+     "FS-764102"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "20815-20825",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E07-07-02",
+   "scene": "sc07",
+   "dur": 18,
+   "chars": [],
+   "beat": "action",
+   "shot_type": "action",
+   "panel": "kings_fail_montage",
+   "camera": "Montage of mediums, 50mm, handheld",
+   "lens_mm": 50,
+   "camera_move": "handheld",
+   "action": "One king after another is tossed: crowns and garlands loosened, bracelets scattered, they pant on the ground.",
+   "frame": "Medium: three quick failures in a row against the same dais, each king in different regional dress (no Western armour), garlands snapping, a bracelet bouncing on stone.",
+   "motion": [
+    "0-6s: first king thrown sideways.",
+    "6-12s: second, on his back, panting.",
+    "12-18s: third sits up, crown askew, staring at the bow."
+   ],
+   "sound": "Three bow-snaps, jewellery scatter, breath.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Panchala",
+   "assets": {
+    "planned": [
+     "PLAN-020"
+    ],
+    "built": [
+     "UE-Fab_Wooden_Bow_and_Arrow"
+    ],
+    "mixamo": [
+     "MX-Pro_Longbow_Pack_zip_standing_draw_arrow",
+     "MX-Pro_Longbow_Pack_zip_standing_aim_recoil",
+     "MX-Falling_Down_fbx_Falling_Down"
+    ],
+    "india_pack": [
+     "quiver"
+    ],
+    "freesound": [
+     "FS-542559"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "20823-20830",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E07-07-03",
+   "scene": "sc07",
+   "dur": 14,
+   "chars": [
+    "@duryodhana"
+   ],
+   "beat": "action",
+   "shot_type": "medium",
+   "panel": "duryodhana_fails",
+   "camera": "Medium, 50mm, locked off",
+   "lens_mm": 50,
+   "camera_move": "locked off",
+   "action": "Duryodhana, among those who could not string it, pulls with all his weight and cannot bend it.",
+   "frame": "Medium: Duryodhana in gold-trimmed armour, strong-shouldered, both hands on the bow; it does not move; he lets go in fury.",
+   "motion": [
+    "0-9s: he strains.",
+    "9-14s: he releases it and turns away, jaw tight."
+   ],
+   "sound": "Wood creak, his breath, a muttered curse unheard under crowd noise.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Panchala",
+   "assets": {
+    "planned": [
+     "PLAN-020"
+    ],
+    "built": [
+     "UE-Fab_Wooden_Bow_and_Arrow",
+     "CAST-duryodhana"
+    ],
+    "mixamo": [
+     "MX-Pro_Longbow_Pack_zip_standing_draw_arrow",
+     "MX-Pro_Longbow_Pack_zip_standing_aim_recoil",
+     "MX-Gestures_Pack_Basic_zip_angry_gesture"
+    ],
+    "india_pack": [
+     "quiver"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "20903-20905",
+    "verdict": "dramatised"
+   }
+  },
+  {
+   "id": "E07-07-04",
+   "scene": "sc07",
+   "dur": 12,
+   "chars": [],
+   "beat": "reaction",
+   "shot_type": "crowd",
+   "panel": "kings_woeful",
+   "camera": "Wide, 35mm, slow push-in",
+   "lens_mm": 35,
+   "camera_move": "slow push-in",
+   "action": "The assembly of kings, their hope gone, sit sad and woeful.",
+   "frame": "Wide on the RIGHT stands: kings slumped back in their seats, garlands disordered, attendants fanning them.",
+   "motion": [
+    "0-12s: slow push-in across the beaten faces."
+   ],
+   "sound": "Murmur turned sour.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Drive from our Blender 5.3 / UE 5.8 layout render of the set (depth pass + first frame, then Wan 2.2 or LTX image-to-video for crowd, smoke and cloth motion only). Unnamed kings only; generated motion is fans, cloth and breathing.",
+   "matched_ue5_world": "/Game/Unbuilt/L_Panchala",
+   "assets": {
+    "planned": [
+     "PLAN-040",
+     "PLAN-025"
+    ],
+    "ambientcg": [
+     "AM-Marble016",
+     "AM-Travertine009"
+    ],
+    "sketchfab": [
+     "SK-3603511f97"
+    ],
+    "india_pack": [
+     "swayamvara_pavilion",
+     "sandstone_pillar",
+     "torana"
+    ],
+    "freesound": [
+     "FS-766658",
+     "FS-678542"
+    ],
+    "built": []
+   },
+   "ref": "",
+   "canon": {
+    "lines": "20828-20831",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E07-07-05",
+   "scene": "sc07",
+   "dur": 15,
+   "chars": [
+    "@yudhishthira",
+    "@bhima",
+    "@arjuna",
+    "@nakula",
+    "@sahadeva"
+   ],
+   "beat": "reaction",
+   "shot_type": "medium",
+   "panel": "pandavas_wait",
+   "camera": "Medium, 50mm, locked off",
+   "lens_mm": 50,
+   "camera_move": "locked off",
+   "action": "On the Brahmanas' bench the five brothers sit still and watch; Arjuna's eyes never leave the mark.",
+   "frame": "Medium of the five in a row on the LEFT platform, plain cotton and deer-skins; Arjuna second from right, eyes up toward the mark.",
+   "motion": [
+    "0-15s: almost still; Bhima's hand closes slowly on his knee."
+   ],
+   "sound": "Crowd bed low; wind in the canopy.",
+   "dialogue": [],
+   "grade": "C",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Panchala",
+   "assets": {
+    "planned": [
+     "PLAN-040",
+     "PLAN-025"
+    ],
+    "ambientcg": [
+     "AM-Marble016",
+     "AM-Travertine009"
+    ],
+    "sketchfab": [
+     "SK-3603511f97"
+    ],
+    "india_pack": [
+     "swayamvara_pavilion",
+     "sandstone_pillar",
+     "torana"
+    ],
+    "mixamo": [
+     "MX-Sitting_Idle_fbx_Sitting_Idle"
+    ],
+    "built": [
+     "CAST-yudhishthira",
+     "CAST-bhima",
+     "CAST-arjuna",
+     "CAST-nakula",
+     "CAST-sahadeva"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "20828-20831",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E07-08-01",
+   "scene": "sc08",
+   "dur": 14,
+   "chars": [
+    "@karna"
+   ],
+   "beat": "hook",
+   "shot_type": "wide",
+   "panel": "karna_walks_to_bow",
+   "camera": "Wide, 35mm, slow dolly in",
+   "lens_mm": 35,
+   "camera_move": "slow dolly in",
+   "action": "Seeing the kings' plight, Karna, foremost of bowmen, walks to the bow through the fallen.",
+   "frame": "Wide: Karna (locked hero sheet: gold kavacha, gold earrings, tall) enters from the RIGHT and crosses toward the dais, a fallen crown on the floor in the foreground; the low sun behind him.",
+   "motion": [
+    "0-14s: he walks; the hall goes quiet section by section."
+   ],
+   "sound": "Footsteps on stone, a hush, low brass-like drone (score).",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Panchala",
+   "assets": {
+    "planned": [
+     "PLAN-040",
+     "PLAN-025",
+     "PLAN-020"
+    ],
+    "ambientcg": [
+     "AM-Marble016",
+     "AM-Travertine009"
+    ],
+    "sketchfab": [
+     "SK-3603511f97"
+    ],
+    "india_pack": [
+     "swayamvara_pavilion",
+     "sandstone_pillar",
+     "torana",
+     "quiver"
+    ],
+    "built": [
+     "UE-Fab_Wooden_Bow_and_Arrow",
+     "FX-sun_fire",
+     "CAST-karna"
+    ],
+    "mixamo": [
+     "MX-Pro_Longbow_Pack_zip_standing_draw_arrow",
+     "MX-Pro_Longbow_Pack_zip_standing_aim_recoil"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "20831-20833",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E07-08-02",
+   "scene": "sc08",
+   "dur": 16,
+   "chars": [
+    "@karna"
+   ],
+   "beat": "action",
+   "shot_type": "hero_closeup",
+   "panel": "karna_strings_bow",
+   "camera": "Close-up to medium, 50mm, slow push-in",
+   "lens_mm": 50,
+   "camera_move": "slow push-in",
+   "action": "Karna raises the bow and strings it quickly, as no one else could, and sets the arrows on the string.",
+   "frame": "Medium-close on Karna's hands and face: he plants the bow, bends it in one motion, loops the string, and nocks the arrows; sun rim-light on his earrings.",
+   "motion": [
+    "0-8s: lift, bend, string, in one movement.",
+    "8-16s: arrows on the string; he looks up at the mark."
+   ],
+   "sound": "Bowstring creak and snap-taut, arrows drawn from quiver.",
+   "dialogue": [],
+   "grade": "S",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Panchala",
+   "assets": {
+    "planned": [
+     "PLAN-020"
+    ],
+    "built": [
+     "UE-Fab_Wooden_Bow_and_Arrow",
+     "CAST-karna"
+    ],
+    "mixamo": [
+     "MX-Pro_Longbow_Pack_zip_standing_draw_arrow",
+     "MX-Pro_Longbow_Pack_zip_standing_aim_recoil"
+    ],
+    "india_pack": [
+     "quiver"
+    ],
+    "freesound": [
+     "FS-542559",
+     "FS-709597"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "20832-20833",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E07-08-03",
+   "scene": "sc08",
+   "dur": 12,
+   "chars": [
+    "@arjuna",
+    "@bhima",
+    "@yudhishthira"
+   ],
+   "beat": "reaction",
+   "shot_type": "medium",
+   "panel": "pandavas_think_it_done",
+   "camera": "Medium, 85mm, locked off",
+   "lens_mm": 85,
+   "camera_move": "locked off",
+   "action": "Seeing Karna like fire, Soma or the Sun himself, the Pandavas take the mark as already shot and fallen.",
+   "frame": "Medium on the Brahmanas' bench: Arjuna and Bhima in profile looking RIGHT, Yudhishthira behind; Arjuna's face goes very still.",
+   "motion": [
+    "0-12s: hold; a breath leaves Bhima."
+   ],
+   "sound": "Silence except wind.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Panchala",
+   "assets": {
+    "planned": [
+     "PLAN-040",
+     "PLAN-025"
+    ],
+    "ambientcg": [
+     "AM-Marble016",
+     "AM-Travertine009"
+    ],
+    "sketchfab": [
+     "SK-3603511f97"
+    ],
+    "india_pack": [
+     "swayamvara_pavilion",
+     "sandstone_pillar",
+     "torana"
+    ],
+    "built": [
+     "CAST-arjuna",
+     "CAST-bhima",
+     "CAST-yudhishthira"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "20834-20837",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E07-08-04",
+   "scene": "sc08",
+   "dur": 14,
+   "chars": [
+    "@draupadi",
+    "@karna"
+   ],
+   "beat": "twist",
+   "shot_type": "hero_closeup",
+   "panel": "draupadi_refuses_suta",
+   "camera": "Close-up, 85mm, locked off",
+   "lens_mm": 85,
+   "camera_move": "locked off",
+   "action": "Draupadi speaks loudly before the whole hall: she will not choose a Suta for her lord.",
+   "frame": "Close-up of Draupadi on her dais, facing RIGHT toward Karna, chin up, voice carrying; Karna soft and gold in the background RIGHT.",
+   "motion": [
+    "0-6s: she draws breath.",
+    "6-14s: she speaks; the hall freezes."
+   ],
+   "sound": "Her voice dry, no reverb tail; everything else cut out.",
+   "dialogue": [
+    {
+     "who": "@draupadi",
+     "line": "I will not select a Suta for my lord.",
+     "lang": "hi",
+     "lines": "20837-20838"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Panchala",
+   "assets": {
+    "planned": [
+     "PLAN-040",
+     "PLAN-025"
+    ],
+    "ambientcg": [
+     "AM-Marble016",
+     "AM-Travertine009"
+    ],
+    "sketchfab": [
+     "SK-3603511f97"
+    ],
+    "india_pack": [
+     "swayamvara_pavilion",
+     "sandstone_pillar",
+     "torana"
+    ],
+    "built": [
+     "CAST-karna"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "20837-20838",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E07-08-05",
+   "scene": "sc08",
+   "dur": 15,
+   "chars": [
+    "@karna"
+   ],
+   "beat": "reaction",
+   "shot_type": "hero_closeup",
+   "panel": "karna_laughs_at_sun",
+   "camera": "Close-up, 85mm, slow push-in",
+   "lens_mm": 85,
+   "camera_move": "slow push-in",
+   "action": "Karna laughs in vexation and casts a glance at the Sun.",
+   "frame": "Close-up of Karna: a short hard laugh, then his eyes lift to the low sun behind and above him; gold light fills his face.",
+   "motion": [
+    "0-6s: the laugh.",
+    "6-15s: he looks up at the sun; hold."
+   ],
+   "sound": "A single dry laugh; a low sun-tone swells (score).",
+   "dialogue": [],
+   "grade": "S",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Panchala",
+   "assets": {
+    "planned": [
+     "PLAN-040",
+     "PLAN-025"
+    ],
+    "ambientcg": [
+     "AM-Marble016",
+     "AM-Travertine009"
+    ],
+    "sketchfab": [
+     "SK-3603511f97"
+    ],
+    "india_pack": [
+     "swayamvara_pavilion",
+     "sandstone_pillar",
+     "torana"
+    ],
+    "built": [
+     "FX-sun_fire",
+     "CAST-karna"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "20838-20839",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E07-08-06",
+   "scene": "sc08",
+   "dur": 14,
+   "chars": [
+    "@karna"
+   ],
+   "beat": "resolution",
+   "shot_type": "insert",
+   "panel": "bow_thrown_aside",
+   "camera": "Insert, 35mm, low angle on the floor",
+   "lens_mm": 35,
+   "camera_move": "locked off",
+   "action": "He throws aside the bow already drawn to a circle; it rolls on the stone and lies still.",
+   "frame": "Low angle on the stone floor: the strung bow, still bent in a circle, lands and slides into frame; Karna's feet walk away RIGHT.",
+   "motion": [
+    "0-6s: the bow lands and rolls.",
+    "6-14s: it stops; his footsteps recede; sun flare across the lens."
+   ],
+   "sound": "Wood clatter, string hum dying away, footsteps.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Panchala",
+   "assets": {
+    "planned": [
+     "PLAN-020"
+    ],
+    "built": [
+     "UE-Fab_Wooden_Bow_and_Arrow",
+     "FX-sun_fire",
+     "CAST-karna"
+    ],
+    "mixamo": [
+     "MX-Pro_Longbow_Pack_zip_standing_draw_arrow",
+     "MX-Pro_Longbow_Pack_zip_standing_aim_recoil"
+    ],
+    "india_pack": [
+     "quiver"
+    ],
+    "freesound": [
+     "FS-534956"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "20838-20839",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E07-09-01",
+   "scene": "sc09",
+   "dur": 14,
+   "chars": [
+    "@shishupala"
+   ],
+   "beat": "action",
+   "shot_type": "action",
+   "panel": "shishupala_falls",
+   "camera": "Medium-wide, 40mm, locked off",
+   "lens_mm": 40,
+   "camera_move": "locked off",
+   "action": "Shishupala of Chedi, mighty as Yama, tries to string the bow and is thrown to his knees.",
+   "frame": "Medium-wide at the dais: Shishupala, lean and fierce, dark red silks, hauls on the bow; it bucks; he drops to one knee.",
+   "motion": [
+    "0-8s: the effort.",
+    "8-14s: down on his knees, glaring at the bow."
+   ],
+   "sound": "Bow groan, knee on stone, the stands' murmur.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Panchala",
+   "assets": {
+    "planned": [
+     "PLAN-020"
+    ],
+    "built": [
+     "UE-Fab_Wooden_Bow_and_Arrow"
+    ],
+    "mixamo": [
+     "MX-Pro_Longbow_Pack_zip_standing_draw_arrow",
+     "MX-Pro_Longbow_Pack_zip_standing_aim_recoil",
+     "MX-Falling_Down_fbx_Falling_Down"
+    ],
+    "india_pack": [
+     "quiver"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "20843-20846",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E07-09-02",
+   "scene": "sc09",
+   "dur": 16,
+   "chars": [
+    "@jarasandha"
+   ],
+   "beat": "action",
+   "shot_type": "action",
+   "panel": "jarasandha_leaves",
+   "camera": "Medium-wide, 35mm, slow push-in",
+   "lens_mm": 35,
+   "camera_move": "slow push-in",
+   "action": "Jarasandha stands at the bow, fixed like a mountain; it throws him to his knees too; he rises and walks out of the amphitheatre for his kingdom.",
+   "frame": "Jarasandha, massive, bull-necked, plain iron-dark armour, motionless over the bow; then on his knees; then walking out through an arched door RIGHT.",
+   "motion": [
+    "0-7s: frozen effort.",
+    "7-10s: thrown to his knees.",
+    "10-16s: he rises and walks out without a word."
+   ],
+   "sound": "Bow groan, a heavy fall, footsteps fading under the arch.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Panchala",
+   "assets": {
+    "planned": [
+     "PLAN-020",
+     "PLAN-040",
+     "PLAN-025"
+    ],
+    "built": [
+     "UE-Fab_Wooden_Bow_and_Arrow"
+    ],
+    "mixamo": [
+     "MX-Pro_Longbow_Pack_zip_standing_draw_arrow",
+     "MX-Pro_Longbow_Pack_zip_standing_aim_recoil",
+     "MX-Falling_Down_fbx_Falling_Down"
+    ],
+    "india_pack": [
+     "quiver",
+     "swayamvara_pavilion",
+     "sandstone_pillar",
+     "torana"
+    ],
+    "ambientcg": [
+     "AM-Marble016",
+     "AM-Travertine009"
+    ],
+    "sketchfab": [
+     "SK-3603511f97"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "20846-20850",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E07-09-03",
+   "scene": "sc09",
+   "dur": 12,
+   "chars": [
+    "@shalya"
+   ],
+   "beat": "action",
+   "shot_type": "action",
+   "panel": "shalya_falls",
+   "camera": "Medium, 50mm, locked off",
+   "lens_mm": 50,
+   "camera_move": "locked off",
+   "action": "Shalya, king of Madra, falls to his knees as well; now every king is the talk and laughter of the hall.",
+   "frame": "Shalya (locked hero sheet) at the bow, one knee down, face red; in the soft background the stands laugh behind their hands.",
+   "motion": [
+    "0-6s: his fall.",
+    "6-12s: laughter ripples across the stands."
+   ],
+   "sound": "Knee on stone, then a wave of derisive laughter.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Panchala",
+   "assets": {
+    "planned": [
+     "PLAN-020"
+    ],
+    "built": [
+     "UE-Fab_Wooden_Bow_and_Arrow",
+     "CAST-shalya"
+    ],
+    "mixamo": [
+     "MX-Pro_Longbow_Pack_zip_standing_draw_arrow",
+     "MX-Pro_Longbow_Pack_zip_standing_aim_recoil",
+     "MX-Falling_Down_fbx_Falling_Down"
+    ],
+    "india_pack": [
+     "quiver"
+    ],
+    "freesound": [
+     "FS-675058"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "20850-20854",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E07-09-04",
+   "scene": "sc09",
+   "dur": 18,
+   "chars": [
+    "@arjuna"
+   ],
+   "beat": "twist",
+   "shot_type": "wide",
+   "panel": "arjuna_rises",
+   "camera": "Wide, 35mm, slow crane up as he stands",
+   "lens_mm": 35,
+   "camera_move": "slow crane up",
+   "action": "From among the Brahmanas Arjuna rises, with the bright colour of Indra's banner, and walks down toward the bow; the Brahmanas shake their deer-skins and raise a clamour.",
+   "frame": "Wide on the LEFT platform: one young man stands among the seated Brahmanas, deer-skin over his shoulder, white cotton, hair tied simply, no crown, no armour (Brahmana disguise of the locked Arjuna face); around him deer-skins wave.",
+   "motion": [
+    "0-8s: he stands.",
+    "8-18s: he steps down the tiers; the crowd parts."
+   ],
+   "sound": "Rising clamour from the Brahmanas, deer-skins flapping, then a hush from the kings' side.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Panchala",
+   "assets": {
+    "planned": [
+     "PLAN-040",
+     "PLAN-025"
+    ],
+    "ambientcg": [
+     "AM-Marble016",
+     "AM-Travertine009"
+    ],
+    "sketchfab": [
+     "SK-3603511f97"
+    ],
+    "india_pack": [
+     "swayamvara_pavilion",
+     "sandstone_pillar",
+     "torana"
+    ],
+    "freesound": [
+     "FS-766658",
+     "FS-678542"
+    ],
+    "mixamo": [
+     "MX-Pro_Longbow_Pack_zip_standing_walk_forwa"
+    ],
+    "built": [
+     "CAST-arjuna"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "20867-20872",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E07-09-05",
+   "scene": "sc09",
+   "dur": 20,
+   "chars": [],
+   "beat": "reaction",
+   "shot_type": "medium",
+   "panel": "brahmanas_argue",
+   "camera": "Medium, 50mm, slow lateral track",
+   "lens_mm": 50,
+   "camera_move": "slow track",
+   "action": "The Brahmanas argue: some fear the stripling will make them ridiculous; others say he walks like a lion and Brahmanas can do anything. 'So be it.'",
+   "frame": "Medium of two elder Brahmanas in the foreground row, one anxious, one smiling, gesturing toward the floor; younger Brahmanas lean in behind them, soft.",
+   "motion": [
+    "0-10s: the anxious elder.",
+    "10-20s: the smiling elder answers; heads nod around him."
+   ],
+   "sound": "Overlapping murmur, two voices forward.",
+   "dialogue": [
+    {
+     "who": "VO elder Brahmana (crowd)",
+     "line": "How can a Brahmana stripling, unpractised in arms, string that bow which Salya and the others could not?",
+     "lang": "hi",
+     "lines": "20874-20877"
+    },
+    {
+     "who": "VO second Brahmana (crowd)",
+     "line": "He has strength and resolution. Let this youth bend the bow and string it with ease.",
+     "lang": "hi",
+     "lines": "20889-20899"
+    }
+   ],
+   "grade": "C",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Panchala",
+   "assets": {
+    "planned": [
+     "PLAN-040",
+     "PLAN-025"
+    ],
+    "ambientcg": [
+     "AM-Marble016",
+     "AM-Travertine009"
+    ],
+    "sketchfab": [
+     "SK-3603511f97"
+    ],
+    "india_pack": [
+     "swayamvara_pavilion",
+     "sandstone_pillar",
+     "torana"
+    ],
+    "mixamo": [
+     "MX-Talking_fbx_Talking",
+     "MX-Sitting_Talking_fbx_Sitting_Talking"
+    ],
+    "built": []
+   },
+   "ref": "",
+   "canon": {
+    "lines": "20873-20899",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E07-10-01",
+   "scene": "sc10",
+   "dur": 16,
+   "chars": [
+    "@arjuna"
+   ],
+   "beat": "setup",
+   "shot_type": "sacred",
+   "panel": "arjuna_circles_bow",
+   "camera": "Locked symmetrical frame, 35mm, high angle",
+   "lens_mm": 35,
+   "camera_move": "locked off",
+   "action": "Arjuna stands at the bow like a mountain, walks round it, bows his head to Isana, the giver of boons, remembers Krishna, and takes it up.",
+   "frame": "High symmetrical frame on the dais: the bow lying on its stand at centre, Arjuna in deer-skin walking a slow circle round it, then standing with head bowed, palms joined.",
+   "motion": [
+    "0-10s: one full circle round the bow.",
+    "10-16s: head bowed, eyes closed; he reaches down for it."
+   ],
+   "sound": "Silence, then a single temple bell.",
+   "dialogue": [],
+   "grade": "S",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Panchala",
+   "assets": {
+    "planned": [
+     "PLAN-020"
+    ],
+    "built": [
+     "UE-Fab_Wooden_Bow_and_Arrow",
+     "FX-sacred_ring",
+     "FX-flash",
+     "CAST-arjuna"
+    ],
+    "mixamo": [
+     "MX-Pro_Longbow_Pack_zip_standing_draw_arrow",
+     "MX-Pro_Longbow_Pack_zip_standing_aim_recoil",
+     "MX-Praying_fbx_Praying",
+     "MX-Quick_Formal_Bow_fbx_Quick_Formal_Bow"
+    ],
+    "india_pack": [
+     "quiver"
+    ],
+    "freesound": [
+     "FS-271626"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "20900-20903",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E07-10-02",
+   "scene": "sc10",
+   "dur": 12,
+   "chars": [
+    "@arjuna"
+   ],
+   "beat": "action",
+   "shot_type": "hero_closeup",
+   "panel": "arjuna_strings_bow",
+   "camera": "Close-up, 85mm, locked off",
+   "lens_mm": 85,
+   "camera_move": "locked off",
+   "action": "The bow that Rukma, Sunitha, Vakra, Radha's son, Duryodhana and Shalya could not string, Arjuna strings in the twinkling of an eye.",
+   "frame": "Close-up of Arjuna's face and hands: one movement, the string is on; his face calm, almost bored.",
+   "motion": [
+    "0-4s: grip.",
+    "4-6s: strung, one movement.",
+    "6-12s: hold on his calm eyes."
+   ],
+   "sound": "One clean string-snap; the hall gasps a beat late.",
+   "dialogue": [],
+   "grade": "S",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Panchala",
+   "assets": {
+    "planned": [
+     "PLAN-020"
+    ],
+    "built": [
+     "UE-Fab_Wooden_Bow_and_Arrow",
+     "CAST-arjuna"
+    ],
+    "mixamo": [
+     "MX-Pro_Longbow_Pack_zip_standing_draw_arrow",
+     "MX-Pro_Longbow_Pack_zip_standing_aim_recoil",
+     "MX-Pro_Longbow_Pack_zip_standing_equip_bow"
+    ],
+    "india_pack": [
+     "quiver"
+    ],
+    "freesound": [
+     "FS-542559",
+     "FS-764102"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "20903-20908",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E07-10-03",
+   "scene": "sc10",
+   "dur": 16,
+   "chars": [
+    "@arjuna"
+   ],
+   "beat": "climax",
+   "shot_type": "action",
+   "panel": "mark_falls",
+   "camera": "Low angle, 35mm, tilt up with the arrows then down with the mark",
+   "lens_mm": 35,
+   "camera_move": "tilt up then down",
+   "action": "He takes the five arrows and shoots the mark; it falls to the ground through the hole in the machine.",
+   "frame": "Low angle from behind Arjuna's right shoulder up the mast: the yantra wheel high above, the gilded mark above it, five arrows in his hand.",
+   "motion": [
+    "0-6s: draw and release.",
+    "6-10s: arrows streak up through the opening; the mark is struck.",
+    "10-16s: the mark drops through the hole in the machine and hits the ground at his feet."
+   ],
+   "sound": "Five rapid releases, arrow whistle, a metallic strike high up, the mark's fall, impact; one beat of silence.",
+   "dialogue": [],
+   "grade": "S",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Panchala",
+   "assets": {
+    "planned": [
+     "PLAN-020"
+    ],
+    "built": [
+     "UE-Fab_Wooden_Bow_and_Arrow",
+     "FX-arrow_streak",
+     "CAST-arjuna"
+    ],
+    "mixamo": [
+     "MX-Pro_Longbow_Pack_zip_standing_draw_arrow",
+     "MX-Pro_Longbow_Pack_zip_standing_aim_recoil"
+    ],
+    "india_pack": [
+     "quiver"
+    ],
+    "freesound": [
+     "FS-789389",
+     "FS-841529",
+     "FS-321552",
+     "FS-534952"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "20908-20910",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E07-10-04",
+   "scene": "sc10",
+   "dur": 12,
+   "chars": [],
+   "beat": "resolution",
+   "shot_type": "sky",
+   "panel": "flowers_rain",
+   "camera": "Extreme wide, 24mm, tilt down from sky",
+   "lens_mm": 24,
+   "camera_move": "tilt down",
+   "action": "An uproar in the sky; the gods shower celestial flowers over the amphitheatre.",
+   "frame": "Sky over the canopy: a cloud of red and white petals pouring down out of a gold sky toward the arena.",
+   "motion": [
+    "0-12s: tilt down with the falling petals into the amphitheatre."
+   ],
+   "sound": "Sky roar, conches, bells, then the crowd erupts.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Drive from our Blender 5.3 / UE 5.8 layout render of the set (depth pass + first frame, then Wan 2.2 or LTX image-to-video for crowd, smoke and cloth motion only). Petal particles and clouds only are generated; the canopy edge and mast come from our render.",
+   "matched_ue5_world": "/Game/Unbuilt/L_Panchala",
+   "assets": {
+    "built": [
+     "UE-Free_Magic",
+     "FX-sacred_ring"
+    ],
+    "polyhaven": [
+     "PO-grasslands_sunset"
+    ],
+    "freesound": [
+     "FS-680167",
+     "FS-78974",
+     "FS-678541"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "20910-20916",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E07-10-05",
+   "scene": "sc10",
+   "dur": 14,
+   "chars": [
+    "@drupada",
+    "@yudhishthira",
+    "@nakula",
+    "@sahadeva"
+   ],
+   "beat": "reaction",
+   "shot_type": "crowd",
+   "panel": "joy_and_grief",
+   "camera": "Wide, 28mm, slow lateral track",
+   "lens_mm": 28,
+   "camera_move": "slow track",
+   "action": "Thousands of Brahmanas wave their upper garments; the beaten kings cry out; bards chant; Drupada glows with joy; in the uproar Yudhishthira and the twins slip out.",
+   "frame": "Wide across the arena: LEFT, Brahmanas waving white cloths; RIGHT, kings on their feet shouting; Drupada on his platform beaming; at frame edge three figures leaving by an arch.",
+   "motion": [
+    "0-14s: track LEFT to RIGHT across joy to anger; end on the arch as the three go out."
+   ],
+   "sound": "Cheer and protest at once, bards' chant, drums.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Drive from our Blender 5.3 / UE 5.8 layout render of the set (depth pass + first frame, then Wan 2.2 or LTX image-to-video for crowd, smoke and cloth motion only). Drupada, Yudhishthira and the twins are 3D figures in the layout; the generated layer is the cloth-waving crowd and protesting kings.",
+   "matched_ue5_world": "/Game/Unbuilt/L_Panchala",
+   "assets": {
+    "planned": [
+     "PLAN-040",
+     "PLAN-025"
+    ],
+    "ambientcg": [
+     "AM-Marble016",
+     "AM-Travertine009"
+    ],
+    "sketchfab": [
+     "SK-3603511f97"
+    ],
+    "india_pack": [
+     "swayamvara_pavilion",
+     "sandstone_pillar",
+     "torana"
+    ],
+    "freesound": [
+     "FS-766658",
+     "FS-678542",
+     "FS-742714",
+     "FS-675169"
+    ],
+    "built": [
+     "CAST-yudhishthira",
+     "CAST-nakula",
+     "CAST-sahadeva"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "20912-20923",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E07-10-06",
+   "scene": "sc10",
+   "dur": 20,
+   "chars": [
+    "@draupadi",
+    "@arjuna"
+   ],
+   "beat": "resolution",
+   "shot_type": "two_shot",
+   "panel": "white_robe_and_garland",
+   "camera": "Medium two-shot, 50mm, slow arc",
+   "lens_mm": 50,
+   "camera_move": "slow arc",
+   "action": "Draupadi comes to Arjuna with a white robe and a garland of flowers; the Brahmanas honour him; he leaves the lists and she follows, his wife.",
+   "frame": "Two-shot on the dais: Draupadi LEFT stepping toward Arjuna RIGHT, holding out a folded white robe and the garland; she lays the garland on him. Petals still falling.",
+   "motion": [
+    "0-10s: she approaches and places the garland.",
+    "10-20s: he turns to go; she follows holding the edge of his deer-skin."
+   ],
+   "sound": "Crowd held low under a warm reed melody (score).",
+   "dialogue": [],
+   "grade": "S",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Panchala",
+   "assets": {
+    "planned": [
+     "PLAN-040",
+     "PLAN-025"
+    ],
+    "ambientcg": [
+     "AM-Marble016",
+     "AM-Travertine009"
+    ],
+    "sketchfab": [
+     "SK-3603511f97"
+    ],
+    "india_pack": [
+     "swayamvara_pavilion",
+     "sandstone_pillar",
+     "torana"
+    ],
+    "freesound": [
+     "FS-680167"
+    ],
+    "built": [
+     "FX-sacred_ring",
+     "CAST-arjuna"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "20923-20929, 21305-21306",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E07-11-01",
+   "scene": "sc11",
+   "dur": 12,
+   "chars": [],
+   "beat": "twist",
+   "shot_type": "crowd",
+   "panel": "kings_look_at_each_other",
+   "camera": "Wide, 35mm, slow push-in",
+   "lens_mm": 35,
+   "camera_move": "slow push-in",
+   "action": "As Drupada moves to give his daughter to the Brahmana, the kings look at one another and are filled with wrath.",
+   "frame": "Wide on the RIGHT stands: crowned heads turning to each other, hands going to sword hilts and bows.",
+   "motion": [
+    "0-12s: push-in as anger spreads from seat to seat."
+   ],
+   "sound": "Low angry murmur rising.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Drive from our Blender 5.3 / UE 5.8 layout render of the set (depth pass + first frame, then Wan 2.2 or LTX image-to-video for crowd, smoke and cloth motion only). Unnamed kings only.",
+   "matched_ue5_world": "/Game/Unbuilt/L_Panchala",
+   "assets": {
+    "planned": [
+     "PLAN-040",
+     "PLAN-025"
+    ],
+    "ambientcg": [
+     "AM-Marble016",
+     "AM-Travertine009"
+    ],
+    "sketchfab": [
+     "SK-3603511f97"
+    ],
+    "india_pack": [
+     "swayamvara_pavilion",
+     "sandstone_pillar",
+     "torana"
+    ],
+    "freesound": [
+     "FS-766658",
+     "FS-678542",
+     "FS-725706"
+    ],
+    "built": []
+   },
+   "ref": "",
+   "canon": {
+    "lines": "20941-20944",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E07-11-02",
+   "scene": "sc11",
+   "dur": 18,
+   "chars": [],
+   "beat": "setup",
+   "shot_type": "medium",
+   "panel": "kings_rage",
+   "camera": "Medium, 50mm, handheld",
+   "lens_mm": 50,
+   "camera_move": "handheld",
+   "action": "The kings rage: Drupada has passed them by for a Brahmana; the Swayamvara is for Kshatriyas; let him be slain, or the maiden cast into the fire.",
+   "frame": "Medium on a knot of unnamed kings, faces red, one pointing toward Drupada off LEFT, another with a half-drawn sword.",
+   "motion": [
+    "0-9s: first speaker.",
+    "9-18s: second speaker; the group moves."
+   ],
+   "sound": "Overlapping angry voices.",
+   "dialogue": [
+    {
+     "who": "VO kings (crowd)",
+     "line": "Passing us by, this Drupada desireth to bestow his daughter on a Brahmana! The Swayamvara is for the Kshatriyas.",
+     "lang": "hi",
+     "lines": "20944-20955"
+    },
+    {
+     "who": "VO kings (crowd)",
+     "line": "If this damsel desireth not one of us, let us cast her into the fire.",
+     "lang": "hi",
+     "lines": "20956-20958"
+    }
+   ],
+   "grade": "B",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Panchala",
+   "assets": {
+    "planned": [
+     "PLAN-040",
+     "PLAN-025"
+    ],
+    "ambientcg": [
+     "AM-Marble016",
+     "AM-Travertine009"
+    ],
+    "sketchfab": [
+     "SK-3603511f97"
+    ],
+    "india_pack": [
+     "swayamvara_pavilion",
+     "sandstone_pillar",
+     "torana"
+    ],
+    "mixamo": [
+     "MX-Gestures_Pack_Basic_zip_angry_gesture"
+    ],
+    "built": []
+   },
+   "ref": "",
+   "canon": {
+    "lines": "20944-20964",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E07-11-03",
+   "scene": "sc11",
+   "dur": 16,
+   "chars": [
+    "@drupada",
+    "@bhima",
+    "@arjuna"
+   ],
+   "beat": "action",
+   "shot_type": "wide_action",
+   "panel": "kings_charge_drupada",
+   "camera": "Wide, 28mm, low angle",
+   "lens_mm": 28,
+   "camera_move": "locked off",
+   "action": "They take up weapons and rush at Drupada; he takes shelter among the Brahmanas; Bhima and Arjuna step out to meet them.",
+   "frame": "Wide low: kings with bows and swords charging from RIGHT to LEFT across the floor; Drupada LEFT backing into the Brahmanas; Bhima and Arjuna step out in front, facing right.",
+   "motion": [
+    "0-8s: the charge.",
+    "8-16s: the two brothers plant themselves."
+   ],
+   "sound": "Charge yell, running feet, weapons.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Panchala",
+   "assets": {
+    "planned": [
+     "PLAN-040",
+     "PLAN-025"
+    ],
+    "ambientcg": [
+     "AM-Marble016",
+     "AM-Travertine009"
+    ],
+    "sketchfab": [
+     "SK-3603511f97"
+    ],
+    "india_pack": [
+     "swayamvara_pavilion",
+     "sandstone_pillar",
+     "torana"
+    ],
+    "freesound": [
+     "FS-764158",
+     "FS-637550"
+    ],
+    "built": [
+     "CAST-bhima",
+     "CAST-arjuna"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "20968-20977",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E07-11-04",
+   "scene": "sc11",
+   "dur": 20,
+   "chars": [
+    "@bhima",
+    "@arjuna"
+   ],
+   "beat": "action",
+   "shot_type": "action",
+   "panel": "bhima_tears_tree",
+   "camera": "Medium-wide, 35mm, low angle, slow push-in",
+   "lens_mm": 35,
+   "camera_move": "slow push-in",
+   "action": "Bhima tears up a large tree like an elephant, strips it of leaves, and stands with it beside Arjuna like Yama with his mace; Arjuna marvels, then readies his bow.",
+   "frame": "Medium-wide at the arena edge: a young sal tree; Bhima, huge, bare-chested, deer-skin at the waist, wrenches it out roots and all, then strips the branches with his hands; Arjuna LEFT-of-him, bow ready.",
+   "motion": [
+    "0-8s: the pull; earth breaks; roots tear free.",
+    "8-14s: leaves stripped in two sweeps.",
+    "14-20s: he shoulders the trunk; Arjuna glances at him and smiles."
+   ],
+   "sound": "Root crack, earth tearing, leaves thrashing, a grunt.",
+   "dialogue": [],
+   "grade": "S",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Panchala",
+   "assets": {
+    "megascans": [
+     "MS-42b08ba3",
+     "MS-7c698a80"
+    ],
+    "freesound": [
+     "FS-734609"
+    ],
+    "built": [
+     "FX-dust_burst",
+     "CAST-bhima",
+     "CAST-arjuna"
+    ],
+    "mixamo": [
+     "MX-Farming_Pack_zip_plant_tree"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "20977-20985",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E07-11-05",
+   "scene": "sc11",
+   "dur": 19,
+   "chars": [
+    "@krishna",
+    "@balarama"
+   ],
+   "beat": "reveal",
+   "shot_type": "two_shot",
+   "panel": "krishna_names_arjuna",
+   "camera": "Medium two-shot, 50mm, locked off",
+   "lens_mm": 50,
+   "camera_move": "locked off",
+   "action": "Krishna tells Balarama: the one with the four-cubit bow is Arjuna, as surely as I am Vasudeva; the tree-tearer is Vrikodara; the one who left is Yudhishthira. Balarama is glad Pritha escaped the fire.",
+   "frame": "Krishna LEFT and Balarama RIGHT, standing now in the Yadava seats, watching the floor off LEFT; Krishna's smile, Balarama's relief.",
+   "motion": [
+    "0-12s: Krishna speaks, eyes on the floor.",
+    "12-19s: Balarama answers, hand on his brother's shoulder."
+   ],
+   "sound": "Crowd and weapon noise ducked under their voices.",
+   "dialogue": [
+    {
+     "who": "@krishna",
+     "line": "That hero who draweth the large bow is Arjuna! There is no doubt about this, if I am Vasudeva.",
+     "lang": "hi",
+     "lines": "20988-20991"
+    },
+    {
+     "who": "@krishna",
+     "line": "That other who hath torn up the tree is Vrikodara.",
+     "lang": "hi",
+     "lines": "20991-20993"
+    },
+    {
+     "who": "@balarama",
+     "line": "I am happy to hear that our father's sister Pritha and the Kaurava princes have all escaped!",
+     "lang": "hi",
+     "lines": "21002-21005"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Panchala",
+   "assets": {
+    "planned": [
+     "PLAN-040",
+     "PLAN-025"
+    ],
+    "ambientcg": [
+     "AM-Marble016",
+     "AM-Travertine009"
+    ],
+    "sketchfab": [
+     "SK-3603511f97"
+    ],
+    "india_pack": [
+     "swayamvara_pavilion",
+     "sandstone_pillar",
+     "torana"
+    ],
+    "mixamo": [
+     "MX-Talking_fbx_Talking",
+     "MX-Sitting_Talking_fbx_Sitting_Talking"
+    ],
+    "built": [
+     "CAST-krishna"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "20986-21005",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E07-12-01",
+   "scene": "sc12",
+   "dur": 14,
+   "chars": [
+    "@arjuna"
+   ],
+   "beat": "setup",
+   "shot_type": "medium",
+   "panel": "arjuna_stand_aside",
+   "camera": "Medium, 40mm, locked off",
+   "lens_mm": 40,
+   "camera_move": "locked off",
+   "action": "The Brahmanas shake their deer-skins and coconut water-pots: 'Fear not, we will fight!' Arjuna, smiling, tells them to stand aside and watch.",
+   "frame": "Medium: Arjuna LEFT with the bow he has won, facing right; a cluster of excited Brahmanas behind him brandishing deer-skins and coconut-shell water-pots.",
+   "motion": [
+    "0-6s: the Brahmanas' cry.",
+    "6-14s: Arjuna turns, smiles, waves them back."
+   ],
+   "sound": "Brahmana shouts, then Arjuna's calm voice.",
+   "dialogue": [
+    {
+     "who": "VO Brahmanas (crowd)",
+     "line": "Fear not, we will fight the foe!",
+     "lang": "hi",
+     "lines": "21018-21019"
+    },
+    {
+     "who": "@arjuna",
+     "line": "Stand ye aside as spectators. Even I shall check all those angry monarchs, like snakes with mantras.",
+     "lang": "hi",
+     "lines": "21020-21022"
+    }
+   ],
+   "grade": "B",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Panchala",
+   "assets": {
+    "planned": [
+     "PLAN-040",
+     "PLAN-025"
+    ],
+    "ambientcg": [
+     "AM-Marble016",
+     "AM-Travertine009"
+    ],
+    "sketchfab": [
+     "SK-3603511f97"
+    ],
+    "india_pack": [
+     "swayamvara_pavilion",
+     "sandstone_pillar",
+     "torana"
+    ],
+    "mixamo": [
+     "MX-Talking_fbx_Talking",
+     "MX-Sitting_Talking_fbx_Sitting_Talking"
+    ],
+    "built": [
+     "CAST-arjuna"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "21017-21024",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E07-12-02",
+   "scene": "sc12",
+   "dur": 18,
+   "chars": [
+    "@arjuna",
+    "@karna"
+   ],
+   "beat": "action",
+   "shot_type": "action",
+   "panel": "karna_charges_arjuna",
+   "camera": "Wide action, 35mm, tracking",
+   "lens_mm": 35,
+   "camera_move": "tracking right to left",
+   "action": "With Karna at their head the kings come on; Karna rushes at Arjuna; Arjuna's arrows strike so hard that Karna faints, recovers, and attacks again with more care.",
+   "frame": "Wide action: Karna RIGHT charging on foot with his bow, facing left; Arjuna LEFT facing right, loosing arrows. Hits read as sparks off the kavacha and a stagger, never wounds.",
+   "motion": [
+    "0-8s: Karna's charge, arrows exchanged.",
+    "8-12s: Karna staggers to one knee, dazed.",
+    "12-18s: he rises and comes again, slower, careful."
+   ],
+   "sound": "Arrow volleys, metal sparks on the kavacha, a sharp breath.",
+   "dialogue": [],
+   "grade": "S",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Panchala",
+   "assets": {
+    "planned": [
+     "PLAN-020"
+    ],
+    "built": [
+     "UE-Fab_Wooden_Bow_and_Arrow",
+     "FX-arrow_streak",
+     "FX-sun_fire",
+     "FX-lightning",
+     "CAST-arjuna",
+     "CAST-karna"
+    ],
+    "mixamo": [
+     "MX-Pro_Longbow_Pack_zip_standing_draw_arrow",
+     "MX-Pro_Longbow_Pack_zip_standing_aim_recoil"
+    ],
+    "india_pack": [
+     "quiver"
+    ],
+    "freesound": [
+     "FS-789389",
+     "FS-841529"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "21024-21039",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E07-12-03",
+   "scene": "sc12",
+   "dur": 16,
+   "chars": [
+    "@arjuna",
+    "@karna"
+   ],
+   "beat": "action",
+   "shot_type": "action",
+   "panel": "arrow_storm",
+   "camera": "Wide, 28mm, slow orbit",
+   "lens_mm": 28,
+   "camera_move": "slow orbit",
+   "action": "Each is hidden by the other's shower of arrows; they call out in the language only heroes understand; Karna parries everything and shouts, and the warriors applaud.",
+   "frame": "Wide orbit around two figures nearly lost in crossing streams of arrows (gold from Karna's side RIGHT, white-blue from Arjuna's side LEFT), dust lifting off the arena floor.",
+   "motion": [
+    "0-8s: arrows thicken until both vanish.",
+    "8-16s: the storm thins; Karna shouts; the stands roar."
+   ],
+   "sound": "Continuous arrow whistle, two voices cutting through.",
+   "dialogue": [
+    {
+     "who": "@karna",
+     "line": "Behold the strength of my arms!",
+     "lang": "hi",
+     "lines": "21043"
+    },
+    {
+     "who": "@arjuna",
+     "line": "Mark how I have counteracted that feat!",
+     "lang": "hi",
+     "lines": "21044"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Panchala",
+   "assets": {
+    "built": [
+     "FX-arrow_streak",
+     "FX-dust_burst",
+     "CAST-arjuna",
+     "CAST-karna"
+    ],
+    "freesound": [
+     "FS-789389",
+     "FS-841529",
+     "FS-438618"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "21039-21049",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E07-12-04",
+   "scene": "sc12",
+   "dur": 20,
+   "chars": [
+    "@karna",
+    "@arjuna"
+   ],
+   "beat": "twist",
+   "shot_type": "two_shot",
+   "panel": "karna_asks_who",
+   "camera": "Two-shot across the gap, 85mm, locked off",
+   "lens_mm": 85,
+   "camera_move": "locked off",
+   "action": "Karna asks if this Brahmana is Parashurama, Indra or Vishnu in disguise; none but Indra or Arjuna could fight him so. Arjuna answers he is only a Brahmana taught by his preceptor. Karna, believing Brahma-energy invincible, stops.",
+   "frame": "Long-lens two-shot: Karna RIGHT facing left, bow lowered; Arjuna LEFT facing right, deer-skin over the shoulder; dust between them in the low sun.",
+   "motion": [
+    "0-10s: Karna speaks.",
+    "10-16s: Arjuna answers.",
+    "16-20s: Karna lowers his bow and steps back."
+   ],
+   "sound": "Wind, dust, no music under the dialogue.",
+   "dialogue": [
+    {
+     "who": "@karna",
+     "line": "Art thou Rama, or Indra himself, or Vishnu, who for disguise hath assumed the form of a Brahmana?",
+     "lang": "hi",
+     "lines": "21052-21056"
+    },
+    {
+     "who": "@arjuna",
+     "line": "O Karna, I am neither. I am only a Brahmana, by the grace of my preceptor accomplished in the Brahma and the Paurandara weapons.",
+     "lang": "hi",
+     "lines": "21059-21063"
+    },
+    {
+     "who": "@arjuna",
+     "line": "I am here to vanquish thee in battle. Therefore, O hero, wait a little.",
+     "lang": "hi",
+     "lines": "21063-21064"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Panchala",
+   "assets": {
+    "planned": [
+     "PLAN-040",
+     "PLAN-025"
+    ],
+    "ambientcg": [
+     "AM-Marble016",
+     "AM-Travertine009"
+    ],
+    "sketchfab": [
+     "SK-3603511f97"
+    ],
+    "india_pack": [
+     "swayamvara_pavilion",
+     "sandstone_pillar",
+     "torana"
+    ],
+    "mixamo": [
+     "MX-Talking_fbx_Talking",
+     "MX-Sitting_Talking_fbx_Sitting_Talking"
+    ],
+    "built": [
+     "CAST-karna",
+     "CAST-arjuna"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "21050-21070",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E07-12-05",
+   "scene": "sc12",
+   "dur": 15,
+   "chars": [
+    "@bhima",
+    "@shalya"
+   ],
+   "beat": "action",
+   "shot_type": "action",
+   "panel": "bhima_throws_shalya",
+   "camera": "Medium-wide, 35mm, handheld",
+   "lens_mm": 35,
+   "camera_move": "handheld",
+   "action": "Elsewhere Shalya and Bhima wrestle with fists and knees like two rutting elephants; Bhima lifts Shalya in his arms and hurls him away, without hurting him much.",
+   "frame": "Medium-wide: Bhima LEFT and Shalya RIGHT locked together, pushing and dragging; Bhima lifts Shalya overhead and throws him; Shalya lands rolling, unhurt.",
+   "motion": [
+    "0-9s: grappling, fists and knees.",
+    "9-15s: the lift and throw; Shalya rolls and sits up stunned."
+   ],
+   "sound": "Grunts, heavy body impacts, dust.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Panchala",
+   "assets": {
+    "freesound": [
+     "FS-784476",
+     "FS-792414"
+    ],
+    "mixamo": [
+     "MX-Fall_Flat_fbx_Fall_Flat"
+    ],
+    "built": [
+     "FX-dust_burst",
+     "CAST-bhima",
+     "CAST-shalya"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "21070-21084",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E07-12-06",
+   "scene": "sc12",
+   "dur": 12,
+   "chars": [
+    "@krishna",
+    "@bhima",
+    "@arjuna"
+   ],
+   "beat": "resolution",
+   "shot_type": "medium",
+   "panel": "krishna_ends_fight",
+   "camera": "Medium-wide, 40mm, slow push-in",
+   "lens_mm": 40,
+   "camera_move": "slow push-in",
+   "action": "The kings surround Bhima but hold back, asking who these Brahmanas are. Krishna gently tells them the maiden was justly won; they withdraw, and Bhima and Arjuna push out of the throng like the sun and moon from cloud.",
+   "frame": "Krishna stepping into the ring of kings from the RIGHT, one hand raised, smiling; behind, Bhima with his tree-trunk and Arjuna with the bow LEFT.",
+   "motion": [
+    "0-6s: Krishna speaks.",
+    "6-12s: the kings lower weapons; the brothers walk out LEFT through Brahmanas."
+   ],
+   "sound": "Crowd settling, a soft flute phrase.",
+   "dialogue": [
+    {
+     "who": "@krishna",
+     "line": "This maiden hath been justly acquired by the Brahmana.",
+     "lang": "hi",
+     "lines": "21101-21102"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Panchala",
+   "assets": {
+    "planned": [
+     "PLAN-040",
+     "PLAN-025"
+    ],
+    "ambientcg": [
+     "AM-Marble016",
+     "AM-Travertine009"
+    ],
+    "sketchfab": [
+     "SK-3603511f97"
+    ],
+    "india_pack": [
+     "swayamvara_pavilion",
+     "sandstone_pillar",
+     "torana"
+    ],
+    "mixamo": [
+     "MX-Talking_fbx_Talking",
+     "MX-Sitting_Talking_fbx_Sitting_Talking"
+    ],
+    "built": [
+     "CAST-krishna",
+     "CAST-bhima",
+     "CAST-arjuna"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "21084-21111",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E07-13-01",
+   "scene": "sc13",
+   "dur": 14,
+   "chars": [
+    "@kunti"
+   ],
+   "beat": "setup",
+   "shot_type": "medium",
+   "panel": "kunti_waits",
+   "camera": "Medium, 50mm, locked off",
+   "lens_mm": 50,
+   "camera_move": "locked off",
+   "action": "In the potter's house Kunti waits for her sons, who are late from their alms-round; she fears the Kurus or Rakshasas have killed them, and doubts even Vyasa.",
+   "frame": "Medium: Kunti seated alone RIGHT in the dim inner room, a clay lamp unlit beside her, late afternoon light from the door LEFT; her hands twisting her upper cloth.",
+   "motion": [
+    "0-14s: hold; she looks at the door twice."
+   ],
+   "sound": "Late-afternoon quiet, a potter's wheel slowing outside, crows.",
+   "dialogue": [
+    {
+     "who": "@kunti",
+     "line": "Could the illustrious Vyasa himself have been guided by perverse intelligence?",
+     "lang": "hi",
+     "lines": "21120-21122"
+    }
+   ],
+   "grade": "B",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Panchala",
+   "assets": {
+    "sketchfab": [
+     "SK-6366839b2e"
+    ],
+    "megascans": [
+     "MS-031c9f53",
+     "MS-7e4c10dc",
+     "MS-4da7a4fb"
+    ],
+    "india_pack": [
+     "matka",
+     "thatched_hut"
+    ],
+    "mixamo": [
+     "MX-Sitting_Idle_fbx_Sitting_Idle"
+    ],
+    "freesound": [
+     "FS-635920"
+    ],
+    "built": []
+   },
+   "ref": "",
+   "canon": {
+    "lines": "21115-21123",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E07-13-02",
+   "scene": "sc13",
+   "dur": 14,
+   "chars": [
+    "@arjuna",
+    "@bhima",
+    "@draupadi"
+   ],
+   "beat": "setup",
+   "shot_type": "wide",
+   "panel": "arrive_with_alms",
+   "camera": "Wide, 28mm, from inside looking out",
+   "lens_mm": 28,
+   "camera_move": "locked off",
+   "action": "In the stillness of late afternoon Arjuna comes into the potter's yard with Bhima and Draupadi, like the sun from behind cloud, and they call that they have brought the day's alms.",
+   "frame": "Wide from inside the house through the open door: the bright yard, Arjuna and Bhima entering LEFT with Draupadi between them, a few Brahmanas trailing; dust in the light.",
+   "motion": [
+    "0-14s: they cross the yard toward the door and stop on the threshold."
+   ],
+   "sound": "Footsteps, a few Brahmanas' voices fading.",
+   "dialogue": [
+    {
+     "who": "@arjuna",
+     "line": "Mother, see the alms we have brought today.",
+     "lang": "hi",
+     "lines": "21138-21140"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Panchala",
+   "assets": {
+    "sketchfab": [
+     "SK-6366839b2e"
+    ],
+    "megascans": [
+     "MS-031c9f53",
+     "MS-7e4c10dc",
+     "MS-4da7a4fb"
+    ],
+    "india_pack": [
+     "matka",
+     "thatched_hut"
+    ],
+    "built": [
+     "CAST-arjuna",
+     "CAST-bhima"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "21123-21140",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E07-13-03",
+   "scene": "sc13",
+   "dur": 16,
+   "chars": [
+    "@kunti",
+    "@draupadi"
+   ],
+   "beat": "twist",
+   "shot_type": "over_shoulder",
+   "panel": "enjoy_ye_all",
+   "camera": "Over-the-shoulder from inside, 50mm, rack focus",
+   "lens_mm": 50,
+   "camera_move": "rack focus",
+   "action": "Kunti, inside and not looking, answers 'Enjoy ye all what ye have obtained'; then she sees the princess, and says 'Oh, what have I said?'",
+   "frame": "Over Kunti's shoulder, her back to the door, busy with a pot; rack focus to the doorway where Draupadi stands between the brothers; Kunti turns.",
+   "motion": [
+    "0-6s: Kunti speaks without turning.",
+    "6-10s: rack focus to Draupadi.",
+    "10-16s: Kunti turns, sees her, hand to mouth."
+   ],
+   "sound": "Her voice warm, then a sudden stop; a pot set down hard.",
+   "dialogue": [
+    {
+     "who": "@kunti",
+     "line": "Enjoy ye all what ye have obtained.",
+     "lang": "hi",
+     "lines": "21140-21141"
+    },
+    {
+     "who": "@kunti",
+     "line": "Oh, what have I said?",
+     "lang": "hi",
+     "lines": "21142"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Panchala",
+   "assets": {
+    "sketchfab": [
+     "SK-6366839b2e"
+    ],
+    "megascans": [
+     "MS-031c9f53",
+     "MS-7e4c10dc",
+     "MS-4da7a4fb"
+    ],
+    "india_pack": [
+     "matka",
+     "thatched_hut"
+    ],
+    "built": []
+   },
+   "ref": "",
+   "canon": {
+    "lines": "21140-21142",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E07-13-04",
+   "scene": "sc13",
+   "dur": 18,
+   "chars": [
+    "@yudhishthira",
+    "@arjuna",
+    "@kunti"
+   ],
+   "beat": "setup",
+   "shot_type": "two_shot",
+   "panel": "arjuna_refuses",
+   "camera": "Medium two-shot, 50mm, locked off",
+   "lens_mm": 50,
+   "camera_move": "locked off",
+   "action": "Kunti takes Draupadi's hand to Yudhishthira and asks how her word can stay true. Yudhishthira tells Arjuna to wed her; Arjuna refuses: the eldest must marry first, then Bhima, then himself.",
+   "frame": "Two-shot: Yudhishthira LEFT seated, Arjuna RIGHT standing, Kunti and Draupadi soft in the background between them.",
+   "motion": [
+    "0-8s: Yudhishthira speaks.",
+    "8-18s: Arjuna answers, palms joined."
+   ],
+   "sound": "Room tone, the lamp now lit.",
+   "dialogue": [
+    {
+     "who": "@kunti",
+     "line": "Tell me how my speech may not become untrue, and how sin may not touch the daughter of the king of Panchala.",
+     "lang": "hi",
+     "lines": "21148-21150"
+    },
+    {
+     "who": "@yudhishthira",
+     "line": "By thee, O Phalguna, hath Yajnaseni been won. It is proper that thou shouldst wed her.",
+     "lang": "hi",
+     "lines": "21157-21158"
+    },
+    {
+     "who": "@arjuna",
+     "line": "Do not make me a participator in sin. Thou shouldst wed first, then Bhima, then myself.",
+     "lang": "hi",
+     "lines": "21163-21166"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Panchala",
+   "assets": {
+    "sketchfab": [
+     "SK-6366839b2e"
+    ],
+    "megascans": [
+     "MS-031c9f53",
+     "MS-7e4c10dc",
+     "MS-4da7a4fb"
+    ],
+    "india_pack": [
+     "matka",
+     "thatched_hut"
+    ],
+    "mixamo": [
+     "MX-Talking_fbx_Talking",
+     "MX-Sitting_Talking_fbx_Sitting_Talking"
+    ],
+    "built": [
+     "CAST-yudhishthira",
+     "CAST-arjuna"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "21142-21172",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E07-13-05",
+   "scene": "sc13",
+   "dur": 18,
+   "chars": [
+    "@yudhishthira",
+    "@bhima",
+    "@arjuna",
+    "@nakula",
+    "@sahadeva",
+    "@draupadi"
+   ],
+   "beat": "climax",
+   "shot_type": "medium",
+   "panel": "common_wife",
+   "camera": "Medium wide, 35mm, slow circular track",
+   "lens_mm": 35,
+   "camera_move": "slow circular track",
+   "action": "All five look at Draupadi and she looks at them all; Yudhishthira sees what is in his brothers' hearts, remembers Vyasa's words, and, fearing a division among them, decides.",
+   "frame": "Medium wide: the five brothers seated in a half-circle on the floor, Draupadi standing at its open side, lamplight; each face in turn as the camera circles.",
+   "motion": [
+    "0-10s: circle past each brother's face to Draupadi's.",
+    "10-18s: settle on Yudhishthira as he speaks."
+   ],
+   "sound": "Lamp, a held breath, one low drone note.",
+   "dialogue": [
+    {
+     "who": "@yudhishthira",
+     "line": "The auspicious Draupadi shall be the common wife of us all.",
+     "lang": "hi",
+     "lines": "21189-21190"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Panchala",
+   "assets": {
+    "sketchfab": [
+     "SK-6366839b2e"
+    ],
+    "megascans": [
+     "MS-031c9f53",
+     "MS-7e4c10dc",
+     "MS-4da7a4fb"
+    ],
+    "india_pack": [
+     "matka",
+     "thatched_hut"
+    ],
+    "mixamo": [
+     "MX-Sitting_Idle_fbx_Sitting_Idle"
+    ],
+    "built": [
+     "CAST-yudhishthira",
+     "CAST-bhima",
+     "CAST-arjuna",
+     "CAST-nakula",
+     "CAST-sahadeva"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "21176-21190",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E07-13-06",
+   "scene": "sc13",
+   "dur": 15,
+   "chars": [
+    "@krishna",
+    "@balarama",
+    "@yudhishthira",
+    "@kunti"
+   ],
+   "beat": "resolution",
+   "shot_type": "two_shot",
+   "panel": "krishna_visits",
+   "camera": "Medium two-shot, 50mm, slow push-in",
+   "lens_mm": 50,
+   "camera_move": "slow push-in",
+   "action": "Krishna and Balarama come to the potter's house, touch Yudhishthira's feet and Kunti's; 'I am Krishna.' Fire, even covered, can be known. Then they slip away so no king follows.",
+   "frame": "Krishna RIGHT, kneeling to touch Yudhishthira's feet, Balarama behind him; Yudhishthira LEFT raising him; Kunti in the background smiling for the first time.",
+   "motion": [
+    "0-6s: the greeting.",
+    "6-15s: Krishna's answer; he rises and turns to go."
+   ],
+   "sound": "Warm room tone, a short flute figure.",
+   "dialogue": [
+    {
+     "who": "@krishna",
+     "line": "I am Krishna.",
+     "lang": "hi",
+     "lines": "21204-21205"
+    },
+    {
+     "who": "@yudhishthira",
+     "line": "How, O Vasudeva, hast thou been able to trace us, living in disguise?",
+     "lang": "hi",
+     "lines": "21210-21211"
+    },
+    {
+     "who": "@krishna",
+     "line": "O king, fire, even if it is covered, can be known.",
+     "lang": "hi",
+     "lines": "21212"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Panchala",
+   "assets": {
+    "sketchfab": [
+     "SK-6366839b2e"
+    ],
+    "megascans": [
+     "MS-031c9f53",
+     "MS-7e4c10dc",
+     "MS-4da7a4fb"
+    ],
+    "india_pack": [
+     "matka",
+     "thatched_hut"
+    ],
+    "mixamo": [
+     "MX-Praying_fbx_Praying",
+     "MX-Quick_Formal_Bow_fbx_Quick_Formal_Bow"
+    ],
+    "built": [
+     "CAST-krishna",
+     "CAST-yudhishthira"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "21194-21221",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E07-14-01",
+   "scene": "sc14",
+   "dur": 18,
+   "chars": [
+    "@dhrishtadyumna",
+    "@kunti",
+    "@draupadi",
+    "@bhima"
+   ],
+   "beat": "setup",
+   "shot_type": "medium",
+   "panel": "spy_and_alms",
+   "camera": "Medium, 40mm, locked off, from behind a stack of pots",
+   "lens_mm": 40,
+   "camera_move": "locked off",
+   "action": "Dhrishtadyumna, sending his men away, hides in the potter's house. He watches Kunti tell Draupadi how to divide the alms: an offering, a gift, then half for Bhima, the rest in six.",
+   "frame": "Foreground RIGHT: Dhrishtadyumna in a dark cloak behind stacked pots, one eye visible. Background LEFT: Draupadi dividing food into leaf plates while Kunti directs; Bhima's huge portion.",
+   "motion": [
+    "0-8s: Dhrishtadyumna settles into hiding.",
+    "8-18s: the division of food; Bhima grins at his half."
+   ],
+   "sound": "Ladle on clay, quiet voices.",
+   "dialogue": [
+    {
+     "who": "@kunti",
+     "line": "Divide the rest into two halves. Give one unto Bhima, for this strong youth always eateth much.",
+     "lang": "hi",
+     "lines": "21243-21245"
+    }
+   ],
+   "grade": "B",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Panchala",
+   "assets": {
+    "sketchfab": [
+     "SK-6366839b2e"
+    ],
+    "megascans": [
+     "MS-031c9f53",
+     "MS-7e4c10dc",
+     "MS-4da7a4fb"
+    ],
+    "india_pack": [
+     "matka",
+     "thatched_hut"
+    ],
+    "mixamo": [
+     "MX-Talking_fbx_Talking",
+     "MX-Sitting_Talking_fbx_Sitting_Talking"
+    ],
+    "built": [
+     "CAST-bhima"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "21233-21249",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E07-14-02",
+   "scene": "sc14",
+   "dur": 18,
+   "chars": [
+    "@yudhishthira",
+    "@bhima",
+    "@arjuna",
+    "@nakula",
+    "@sahadeva",
+    "@kunti",
+    "@draupadi",
+    "@dhrishtadyumna"
+   ],
+   "beat": "setup",
+   "shot_type": "wide",
+   "panel": "kusa_bed_night",
+   "camera": "Wide top-down, 24mm, very slow rotate",
+   "lens_mm": 24,
+   "camera_move": "slow rotate",
+   "action": "Sahadeva spreads kusa grass; the five lie on their deer-skins, heads to the south, Kunti along their heads, Draupadi along their feet; they talk of celestial cars, weapons and elephants while the hidden prince listens.",
+   "frame": "Top-down wide at night: a row of five men on a bed of kusa grass and deer-skins, Kunti lying crosswise at their heads, Draupadi crosswise at their feet; one oil lamp; the hidden Dhrishtadyumna in shadow at frame edge.",
+   "motion": [
+    "0-18s: very slow rotation over the sleepers as their low voices talk of war."
+   ],
+   "sound": "Crickets, low male voices discussing chariots and weapons (indistinct), lamp.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Panchala",
+   "assets": {
+    "sketchfab": [
+     "SK-6366839b2e",
+     "SK-4be8c0578e"
+    ],
+    "megascans": [
+     "MS-031c9f53",
+     "MS-7e4c10dc",
+     "MS-4da7a4fb"
+    ],
+    "india_pack": [
+     "matka",
+     "thatched_hut"
+    ],
+    "freesound": [
+     "FS-384239"
+    ],
+    "built": [
+     "CAST-yudhishthira",
+     "CAST-bhima",
+     "CAST-arjuna",
+     "CAST-nakula",
+     "CAST-sahadeva"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "21249-21263",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E07-14-03",
+   "scene": "sc14",
+   "dur": 20,
+   "chars": [
+    "@drupada",
+    "@dhrishtadyumna"
+   ],
+   "beat": "twist",
+   "shot_type": "two_shot",
+   "panel": "drupada_questions_son",
+   "camera": "Medium two-shot, 50mm, locked off",
+   "lens_mm": 50,
+   "camera_move": "locked off",
+   "action": "At dawn Dhrishtadyumna hurries to his father; Drupada asks in anguish who took his daughter, a Sudra or a Vaisya, or was it Partha. Dhrishtadyumna tells him: they talk like Kshatriyas, they must be the sons of Pritha.",
+   "frame": "Palace at dawn: Drupada RIGHT pacing, unslept; Dhrishtadyumna LEFT entering fast, dust on his feet.",
+   "motion": [
+    "0-10s: Drupada's questions.",
+    "10-20s: the son's answer; Drupada stops still."
+   ],
+   "sound": "Dawn birds through lattice, footsteps on stone.",
+   "dialogue": [
+    {
+     "who": "@drupada",
+     "line": "Hath any one of mean descent, by having won Krishna, placed his left foot on my head? Was it Partha who took up the bow?",
+     "lang": "hi",
+     "lines": "21278-21283"
+    },
+    {
+     "who": "@dhrishtadyumna",
+     "line": "Their discourse was on military subjects. They are the sons of Pritha wandering in disguise.",
+     "lang": "hi",
+     "lines": "21330-21337"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Panchala",
+   "assets": {
+    "built": [
+     "HST-throne_hall",
+     "HST-lamp_pillar"
+    ],
+    "planned": [
+     "PLAN-036"
+    ],
+    "sketchfab": [
+     "SK-df34c1d864"
+    ],
+    "india_pack": [
+     "carved_screen",
+     "sandstone_pillar"
+    ],
+    "mixamo": [
+     "MX-Talking_fbx_Talking",
+     "MX-Sitting_Talking_fbx_Sitting_Talking"
+    ],
+    "freesound": [
+     "FS-614404"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "21267-21337",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E07-14-04",
+   "scene": "sc14",
+   "dur": 19,
+   "chars": [
+    "@drupada",
+    "@yudhishthira",
+    "@bhima",
+    "@arjuna",
+    "@nakula",
+    "@sahadeva"
+   ],
+   "beat": "reveal",
+   "shot_type": "medium",
+   "panel": "feast_and_weapons",
+   "camera": "Medium wide, 35mm, slow lateral track",
+   "lens_mm": 35,
+   "camera_move": "slow track",
+   "action": "After the priest's visit they ride to the palace in cars with golden lotuses. Drupada has laid out goods of every order, farm tools to armour; after the feast the brothers pass everything by and go to the weapons. Asked plainly, Yudhishthira tells the truth.",
+   "frame": "Palace hall: long rows of goods on carpets, ploughs and seed, cattle tethers, then bows, swords, shields and mail at the far end; the five brothers in deer-skins handling the bows; Drupada RIGHT watching; Yudhishthira LEFT turning to him.",
+   "motion": [
+    "0-10s: track along the goods to the weapons where the brothers stand.",
+    "10-19s: Yudhishthira faces Drupada and speaks."
+   ],
+   "sound": "Hall murmur, the soft ring of a sword drawn a hand's width.",
+   "dialogue": [
+    {
+     "who": "@yudhishthira",
+     "line": "We are Kshatriyas, O king, and sons of the illustrious Pandu. Thy daughter hath like a lotus been transferred only from one lake into another.",
+     "lang": "hi",
+     "lines": "21478-21484"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Panchala",
+   "assets": {
+    "built": [
+     "HST-throne_hall",
+     "HST-lamp_pillar",
+     "HST-royal_chariot",
+     "CAST-yudhishthira",
+     "CAST-bhima",
+     "CAST-arjuna",
+     "CAST-nakula",
+     "CAST-sahadeva"
+    ],
+    "planned": [
+     "PLAN-036",
+     "PLAN-020"
+    ],
+    "sketchfab": [
+     "SK-df34c1d864"
+    ],
+    "india_pack": [
+     "carved_screen",
+     "sandstone_pillar"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "21404-21485",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E07-15-01",
+   "scene": "sc15",
+   "dur": 16,
+   "chars": [
+    "@drupada",
+    "@yudhishthira"
+   ],
+   "beat": "setup",
+   "shot_type": "two_shot",
+   "panel": "drupada_objects",
+   "camera": "Medium two-shot, 50mm, locked off",
+   "lens_mm": 50,
+   "camera_move": "locked off",
+   "action": "Drupada asks Arjuna to take his daughter's hand; Yudhishthira says she shall be the wife of all five, by their mother's word. Drupada: one man may have many wives, never one woman many husbands. Yudhishthira: morality is subtle.",
+   "frame": "Two-shot in Drupada's hall: Drupada RIGHT, troubled; Yudhishthira LEFT, calm.",
+   "motion": [
+    "0-8s: Drupada's objection.",
+    "8-16s: Yudhishthira's reply."
+   ],
+   "sound": "Hall tone, no score.",
+   "dialogue": [
+    {
+     "who": "@drupada",
+     "line": "It hath been directed that one man may have many wives. But it hath never been heard that one woman may have many husbands!",
+     "lang": "hi",
+     "lines": "21528-21530"
+    },
+    {
+     "who": "@yudhishthira",
+     "line": "O monarch, morality is subtle. We do not know its course.",
+     "lang": "hi",
+     "lines": "21533-21534"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Panchala",
+   "assets": {
+    "built": [
+     "HST-throne_hall",
+     "HST-lamp_pillar",
+     "CAST-yudhishthira"
+    ],
+    "planned": [
+     "PLAN-036"
+    ],
+    "sketchfab": [
+     "SK-df34c1d864"
+    ],
+    "india_pack": [
+     "carved_screen",
+     "sandstone_pillar"
+    ],
+    "mixamo": [
+     "MX-Talking_fbx_Talking",
+     "MX-Sitting_Talking_fbx_Sitting_Talking"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "21505-21539",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E07-15-02",
+   "scene": "sc15",
+   "dur": 16,
+   "chars": [
+    "@vyasa",
+    "@kunti",
+    "@drupada",
+    "@dhrishtadyumna"
+   ],
+   "beat": "setup",
+   "shot_type": "medium",
+   "panel": "vyasa_hears_all",
+   "camera": "Medium wide, 35mm, slow push-in",
+   "lens_mm": 35,
+   "camera_move": "slow push-in",
+   "action": "Vyasa arrives and sits on a carpet of gold; he asks each for his view. Drupada and Dhrishtadyumna object; Kunti fears her word will become untrue. Vyasa takes Drupada's hand and leads him to a private room.",
+   "frame": "Vyasa CENTRE on a gold-bordered carpet; Drupada and Dhrishtadyumna RIGHT, Yudhishthira and Kunti LEFT; at the end Vyasa rises and walks out with Drupada by the hand.",
+   "motion": [
+    "0-10s: Kunti speaks.",
+    "10-16s: Vyasa rises and leads Drupada out."
+   ],
+   "sound": "Hall tone; Vyasa's quiet voice.",
+   "dialogue": [
+    {
+     "who": "@kunti",
+     "line": "I greatly fear lest my speech should become untrue. How shall I be saved from untruth?",
+     "lang": "hi",
+     "lines": "21617-21619"
+    },
+    {
+     "who": "@vyasa",
+     "line": "There is no doubt that what Yudhishthira hath said is quite conformable to virtue.",
+     "lang": "hi",
+     "lines": "21628-21629"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Panchala",
+   "assets": {
+    "built": [
+     "HST-throne_hall",
+     "HST-lamp_pillar",
+     "CAST-vyasa"
+    ],
+    "planned": [
+     "PLAN-036"
+    ],
+    "sketchfab": [
+     "SK-df34c1d864"
+    ],
+    "india_pack": [
+     "carved_screen",
+     "sandstone_pillar"
+    ],
+    "mixamo": [
+     "MX-Sitting_Idle_fbx_Sitting_Idle"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "21564-21638",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E07-15-03",
+   "scene": "sc15",
+   "dur": 16,
+   "chars": [
+    "@indra",
+    "@sri"
+   ],
+   "beat": "twist",
+   "shot_type": "insert",
+   "panel": "golden_lotus_tears",
+   "camera": "Painted vignette card, 50mm, slow pan up-river",
+   "lens_mm": 50,
+   "camera_move": "slow pan",
+   "action": "Vyasa's story as a painted card: Indra follows golden lotuses up the Ganga to a weeping woman whose tears become lotuses; in a cave on the Himavat lie four Indras of old, humbled; they will be born as men, with Sri as their wife.",
+   "frame": "Painted vignette (flat miniature style, our palette): a river with golden lotuses floating down; upstream a woman of fire-like splendour weeping into the water; a dark cave mouth in a snow peak with four faint figures inside, each backed by a 2D light aura.",
+   "motion": [
+    "0-8s: pan up-river with the lotuses to the weeping woman.",
+    "8-16s: pan on to the cave; four lights glow, then a fifth joins them."
+   ],
+   "sound": "River, a sustained choir-like drone, a single bell at the fifth light.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Panchala",
+   "assets": {
+    "planned": [
+     "PLAN-088"
+    ],
+    "freesound": [
+     "FS-588179",
+     "FS-436421"
+    ],
+    "built": []
+   },
+   "ref": "",
+   "canon": {
+    "lines": "21676-21767",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E07-15-04",
+   "scene": "sc15",
+   "dur": 16,
+   "chars": [
+    "@drupada",
+    "@yudhishthira",
+    "@bhima",
+    "@arjuna",
+    "@nakula",
+    "@sahadeva",
+    "@draupadi",
+    "@vyasa"
+   ],
+   "beat": "reveal",
+   "shot_type": "sacred",
+   "panel": "drupada_divine_sight",
+   "camera": "Locked symmetrical frame, 35mm, slow push-in",
+   "lens_mm": 35,
+   "camera_move": "slow push-in",
+   "action": "Vyasa grants Drupada celestial sight: he sees the Pandavas in their former bodies, five radiant Indras with golden crowns and garlands, Arjuna as Indra himself, and his daughter as Sri.",
+   "frame": "Symmetrical frame: the five brothers standing in a row in plain cotton; as Drupada's sight opens, each gains a soft gold glow, gold crowns and celestial garlands as light (glow on light only, not on skin); Draupadi at centre with a lotus-light halo. Drupada RIGHT in the foreground, back to camera.",
+   "motion": [
+    "0-6s: Vyasa touches Drupada's eyes.",
+    "6-16s: the five transform in light, left to right; Drupada sinks to his knees."
+   ],
+   "sound": "Bells, conch swell, then silence.",
+   "dialogue": [],
+   "grade": "S",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Panchala",
+   "assets": {
+    "built": [
+     "HST-throne_hall",
+     "HST-lamp_pillar",
+     "FX-sacred_ring",
+     "FX-flash",
+     "CAST-yudhishthira",
+     "CAST-bhima",
+     "CAST-arjuna",
+     "CAST-nakula",
+     "CAST-sahadeva",
+     "CAST-vyasa"
+    ],
+    "planned": [
+     "PLAN-036"
+    ],
+    "sketchfab": [
+     "SK-df34c1d864"
+    ],
+    "india_pack": [
+     "carved_screen",
+     "sandstone_pillar"
+    ],
+    "freesound": [
+     "FS-78974",
+     "FS-271626"
+    ],
+    "mixamo": [
+     "MX-Kneeling_Down_fbx_Kneeling_Down"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "21771-21800",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E07-15-05",
+   "scene": "sc15",
+   "dur": 16,
+   "chars": [
+    "@yudhishthira",
+    "@draupadi",
+    "@dhaumya",
+    "@drupada"
+   ],
+   "beat": "resolution",
+   "shot_type": "wide",
+   "panel": "wedding_round_fire",
+   "camera": "Wide, 28mm, slow crane up and out",
+   "lens_mm": 28,
+   "camera_move": "slow crane up",
+   "action": "On the day the moon enters Pushya, Dhaumya kindles the fire and unites Yudhishthira with Krishna; they walk round the fire hand in hand; the brothers take her hand day by day in turn. Cut to black.",
+   "frame": "Wide of the palace wedding yard strewn with lotuses and lilies, lines of guards, guests seated by rank; at centre Dhaumya at a square fire altar; Yudhishthira and Draupadi walking round it, her hand in his.",
+   "motion": [
+    "0-10s: the circuit of the fire.",
+    "10-16s: crane up and out; the fire becomes a point of light; black."
+   ],
+   "sound": "Mantras, conches, the fire; then silence on black.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Panchala",
+   "assets": {
+    "megascans": [
+     "MS-9bf89b93",
+     "MS-dc84b63d"
+    ],
+    "freesound": [
+     "FS-779877",
+     "FS-553453",
+     "FS-78974"
+    ],
+    "india_pack": [
+     "havan_kund",
+     "deepam",
+     "carved_screen",
+     "sandstone_pillar"
+    ],
+    "built": [
+     "HST-throne_hall",
+     "HST-lamp_pillar",
+     "CAST-yudhishthira"
+    ],
+    "planned": [
+     "PLAN-036"
+    ],
+    "sketchfab": [
+     "SK-df34c1d864"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "21857-21885",
+    "verdict": "canon"
+   }
+  }
+ ]
+}

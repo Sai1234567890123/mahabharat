@@ -1,10 +1,43 @@
 {
  "episode": "s1e01_the_scribe_sc02",
- "title": "The Scribe: The Hunter King (Scenes 07\u201309)",
- "runtime_s": 72,
+ "title": "The Scribe: The Hunter King, Kanwa's Hermitage & the Maiden (Scenes 07-09)",
+ "runtime_s": 85,
  "aspect": "16:9 with 2.39:1 letterbox",
- "source": "Ganguli, Adi Parva (mahabharat-research/source/B01-adi.txt) lines 8463-8800",
- "location": "Dense Vedic forest. Scene 07: open forest road churned by chariot wheels, dust, herds fleeing. Scene 08: river Malini bank, shallow clear water over white stones, ancient trees, a low thatched hermitage gate. Scene 09: sunlit hermitage interior, sacred fire altar, tall trees with flowers and fruit, deer, calm river sound.",
+ "source": "Ganguli, Adi Parva (mahabharat-research/source/B01-adi.txt) lines 8463-8805",
+ "location": "Vedic India. Scene 07: Dushmanta's city gate, then a waterless forest of vilwa, arka and khadira trees with loose stone below cliffs. Scenes 08-09: a forest in full bloom on the sacred river Malini, Kanwa's asylum of thatched kusa huts with fire-chambers, Brahmanas chanting, deer, a carpet of fallen flowers. Wood, thatch, clay and copper only: no carved stone temples, no paper, no stirrups or horned saddles.",
+ "route_status": "proposed 2026-12-11 by Claude; sai approves (decision A: AI only for establishing_wide, crowd, sky, water)",
+ "scenes": [
+  {
+   "id": "07",
+   "title": "The Hunter King",
+   "lines": "8463-8598",
+   "verdict": "canon",
+   "dur_s": 25,
+   "matched_ue5_world": "/Game/ForestRuins/L_ForestRuins",
+   "world_code": "KMY",
+   "screen_direction": "The army and the chariot move LEFT to RIGHT, into the forest."
+  },
+  {
+   "id": "08",
+   "title": "Kanwa's Hermitage",
+   "lines": "8600-8743",
+   "verdict": "canon",
+   "dur_s": 26,
+   "matched_ue5_world": "/Game/Unbuilt/L_Hermitage",
+   "world_code": "VYC",
+   "screen_direction": "Dushmanta enters the hermitage moving LEFT to RIGHT."
+  },
+  {
+   "id": "09",
+   "title": "The Maiden",
+   "lines": "8745-8805",
+   "verdict": "canon",
+   "dur_s": 34,
+   "matched_ue5_world": "/Game/Unbuilt/L_Hermitage",
+   "world_code": "VYC",
+   "screen_direction": "Dushmanta LEFT facing right; Shakuntala RIGHT facing left (she comes out of Kanwa's hut on the right)."
+  }
+ ],
  "acts": [
   {
    "name": "IV. The Hunter King",
@@ -14,222 +47,746 @@
   {
    "name": "V. Kanwa's Hermitage",
    "from": "H05",
-   "to": "H07"
+   "to": "H08"
   },
   {
    "name": "VI. The Maiden",
-   "from": "H08",
-   "to": "H10"
+   "from": "H09",
+   "to": "H13"
   }
  ],
  "shots": [
   {
    "id": "H01",
+   "scene": "07",
    "dur": 7,
-   "chars": ["@dushmanta"],
-   "beat": "hook",
-   "panel": "royal_hunt_wide",
-   "camera": "Extreme wide, 24mm, low angle, slow pull-back as army flows past",
-   "action": "King @dushmanta rides at the head of a vast royal army — chariots, elephants, horses, foot soldiers — sweeping into a dense forest.",
-   "sound": "Thunder of hooves, chariot wheels on packed earth, distant elephant calls, war drums.",
-   "frame": "Low wide frame: forest silhouettes against bright sky. @dushmanta stands in a golden chariot at center, bow in hand. Dust clouds rise behind ranks of chariots and elephants stretching to the horizon. No stirrups, no saddles with horns.",
-   "motion": [
-    "0-4s: slow pull-back as the vast army streams past the camera.",
-    "4-7s: @dushmanta turns to scan the forest ahead, one hand raised to signal the hunt."
+   "chars": [
+    "@dushmanta"
    ],
+   "beat": "hook",
+   "shot_type": "establishing_wide",
+   "panel": "city_sends_off_king",
+   "camera": "Extreme wide, 24mm, slow crane down from terrace height to the road",
+   "lens_mm": 24,
+   "camera_move": "slow crane down",
+   "action": "Dushmanta's four-fold force (foot, chariots, horse, elephants) pours out of the city gate; women on the terraces shower flowers on the king riding a great elephant.",
+   "frame": "Extreme wide from terrace height: a timber-and-lime city gate, flat-roofed mansions with terraces on both sides, petals in the air. Below, a long column of foot soldiers with lances, chariots, horsemen riding bareback on cloth pads (no stirrups, no saddles with horns) and elephants. Small at the centre, @dushmanta seated on a tall elephant. Figures under 6 percent of frame height. Brahmanas at the roadside with raised palms.",
+   "motion": [
+    "0-4s: slow crane down past a terrace rail as petals fall toward the road.",
+    "4-7s: the column moves left to right; the king's elephant passes the gate; conchs and drums rise."
+   ],
+   "sound": "Conchs, drums, chariot wheels, elephant calls, horses, a far cheer from the terraces.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Crowd and city wide. Drive Wan 2.2/LTX from our Unreal L_Hastinapur layout render (depth + first frame); the king's elephant and the front rank stay 3D and are composited on top. Petals are 2D FX.",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "assets": {
+    "built": [
+     "HST-gate_arch",
+     "HST-mansion",
+     "HST-royal_elephant",
+     "HST-royal_chariot"
+    ],
+    "planned": [
+     "PLAN-036",
+     "PLAN-025"
+    ],
+    "freesound": [
+     "FS-678542",
+     "FS-681489"
+    ]
+   },
    "ref": "",
-   "grade": "A",
    "canon": {
-    "lines": "8463-8530",
-    "verdict": "canon"
+    "lines": "8529-8555",
+    "verdict": "canon",
+    "note": "Ladies on the terraces shower flowers (8540-8548); the king like Sakra on a proud elephant (8551-8553); citizens turned back at his command (8553-8555)."
+   },
+   "blockout": {
+    "set": "city_gate",
+    "at": "column"
    }
   },
   {
    "id": "H02",
-   "dur": 6,
-   "chars": ["@dushmanta"],
-   "beat": "setup",
-   "panel": "forest_emptied",
-   "camera": "Medium wide, 50mm, handheld energy, quick pan left-to-right",
-   "action": "The hunt empties the forest: deer scatter in all directions, birds burst from the canopy, the earth trembles under a thousand chariots.",
-   "sound": "Rushing wind, animal cries, sudden silence after the stampede.",
-   "frame": "Forest in chaos: deer leaping right, birds erupting from treetops, dust and broken branches. @dushmanta's chariot visible at left, wheels raising a golden dust trail.",
-   "motion": [
-    "0-3s: quick pan tracks fleeing deer; army edge visible at screen-left.",
-    "3-6s: birds scatter upward; dust settles to eerie quiet."
+   "scene": "07",
+   "dur": 5,
+   "chars": [
+    "@dushmanta"
    ],
+   "beat": "setup",
+   "shot_type": "medium",
+   "panel": "king_takes_chariot",
+   "camera": "Medium, 50mm, tracking alongside the chariot at wheel height",
+   "lens_mm": 50,
+   "camera_move": "tracking alongside",
+   "action": "@dushmanta mounts his chariot 'of winged speed' and drives into the forest, bow in hand, the rattle of the wheels filling the air.",
+   "frame": "Medium side view: @dushmanta standing in a light two-wheeled chariot of wood with copper fittings, bow held upright, quiver on his back, a driver at the reins, two horses in breast-band harness. Dust lifts from spoked wheels. Trees of vilwa and khadira blur behind.",
+   "motion": [
+    "0-2s: he steps up onto the chariot floor, one hand on the rail.",
+    "2-5s: the horses surge; camera tracks alongside, wheels and dust filling the lower frame."
+   ],
+   "sound": "Chariot wheels on stony earth, hooves, the king's short breath, wind.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/ForestRuins/L_ForestRuins",
+   "assets": {
+    "built": [
+     "HST-royal_chariot",
+     "CAST-dushmanta"
+    ],
+    "planned": [
+     "PLAN-020",
+     "PLAN-024"
+    ],
+    "sketchfab": [
+     "SK-791844e912"
+    ],
+    "freesound": [
+     "FS-681489",
+     "FS-342329"
+    ]
+   },
    "ref": "",
-   "grade": "B",
    "canon": {
-    "lines": "8530-8598",
+    "lines": "8555-8557",
     "verdict": "canon"
+   },
+   "blockout": {
+    "set": "forest_road",
+    "at": "chariot"
    }
   },
   {
    "id": "H03",
+   "scene": "07",
    "dur": 6,
-   "chars": ["@dushmanta"],
+   "chars": [],
    "beat": "setup",
-   "panel": "malini_river",
-   "camera": "Wide, 35mm, slow push toward river bank",
-   "action": "Alone with only his minister and priest, @dushmanta reaches the river Malini: clear water over white stones, forest flowers on the bank, the sound of the hermitage's sacred fire.",
-   "sound": "River water over stones, birdsong, distant sacred fire crackle. Army sounds fade behind.",
-   "frame": "Wide shot of the Malini river: white stones in clear shallow water, tall trees with flowers and vines arching over the bank. @dushmanta and two attendants dismount at the edge of the frame.",
+   "shot_type": "establishing_wide",
+   "panel": "waterless_forest",
+   "camera": "Extreme wide, 24mm, high angle, slow push-in",
+   "lens_mm": 24,
+   "camera_move": "slow push-in",
+   "action": "The chariot crosses a vast waterless forest of vilwa, arka, khadira, wood-apple and dhava trees, its ground strewn with stone blocks fallen from the cliffs.",
+   "frame": "High extreme wide: an uneven forest floor of dry earth and loose stone blocks below broken cliffs, scattered vilwa, arka and khadira trees, a dry river-bed. One small chariot raises a line of gold dust across the middle ground; the army is a far haze behind it. Gold key from a high sun, blue shadow in the cliffs.",
    "motion": [
-    "0-4s: slow push toward the river as @dushmanta steps down from the chariot.",
-    "4-6s: he pauses, hearing the hermitage's sacred fire and sensing the sanctity of the place."
+    "0-6s: slow push-in; the dust line advances right; heat shimmer over the dry river-bed."
    ],
+   "sound": "Wind over dry stone, far hooves, cicadas.",
+   "dialogue": [],
+   "grade": "C",
+   "route": "ai",
+   "route_note": "Landscape wide. Drive from our L_ForestRuins plate render (first frame + depth); the chariot is a 3D proxy render composited in, AI adds dust and shimmer only.",
+   "matched_ue5_world": "/Game/ForestRuins/L_ForestRuins",
+   "assets": {
+    "megascans": [
+     "MS-5aa6b87c",
+     "MS-400c09de",
+     "MS-976486ee",
+     "MS-982d2144"
+    ],
+    "built": [
+     "SET-forest_ruins",
+     "HST-royal_chariot"
+    ],
+    "freesound": [
+     "FS-342329",
+     "FS-711106"
+    ]
+   },
    "ref": "",
-   "grade": "B",
    "canon": {
-    "lines": "8600-8660",
+    "lines": "8557-8563",
     "verdict": "canon"
+   },
+   "blockout": {
+    "set": "forest_road",
+    "at": "far_road"
    }
   },
   {
    "id": "H04",
-   "dur": 5,
-   "chars": ["@dushmanta"],
-   "beat": "setup",
-   "panel": "hermitage_gate",
-   "camera": "Medium, 50mm, locked, then slow push through the gate",
-   "action": "@dushmanta walks through the hermitage gate into Kanwa's forest retreat, leaving his weapons at the threshold.",
-   "sound": "Gentle wind in sacred grove, bees on flowers, the fire altar's soft crackle inside.",
-   "frame": "Low thatched gate of the hermitage framed by flowering trees. @dushmanta leans his bow against the gate post and walks in. His minister and priest follow.",
-   "motion": [
-    "0-2s: @dushmanta sets his bow at the gate with respect.",
-    "2-5s: slow push through the gate into the sunlit grove."
+   "scene": "07",
+   "dur": 7,
+   "chars": [
+    "@dushmanta"
    ],
+   "beat": "action",
+   "shot_type": "action",
+   "panel": "the_hunt",
+   "camera": "Wide action, 35mm, whip pan from the king's bow to the fleeing herds",
+   "lens_mm": 35,
+   "camera_move": "whip pan",
+   "action": "@dushmanta and his warriors 'agitate the forest': arrows fly, lions desert it, herds without leaders flee crying in all directions, wild elephants run with trunks raised.",
+   "frame": "Wide action: @dushmanta at full draw in his chariot at frame left, arrows leaving the bow toward the right edge. Beyond, through dust, a lion and lionesses bound away, a herd of deer scatters, two wild elephants run with trunks raised. No wound, no blood, no animal falls in frame.",
+   "motion": [
+    "0-2s: full draw and release on ones; arrow streak exits frame right.",
+    "2-5s: whip pan right with the arrow: herds and lions burst away through dust.",
+    "5-7s: settle on the empty, dust-filled forest; the cries fade."
+   ],
+   "sound": "Bowstring snaps, arrows hiss, animal cries, elephant trumpet, hooves, then wind. No impact sounds.",
+   "dialogue": [],
+   "grade": "S",
+   "route": "3d",
+   "matched_ue5_world": "/Game/ForestRuins/L_ForestRuins",
+   "assets": {
+    "built": [
+     "CAST-dushmanta",
+     "SET-forest_ruins",
+     "FX-arrow_streak",
+     "FX-dust_burst"
+    ],
+    "sketchfab": [
+     "SK-84d56e6cfc",
+     "SK-c1f3b6c6ba",
+     "SK-4757c14fec"
+    ],
+    "mixamo": [
+     "MX-Pro_Longbow_Pack_zip_standing_draw_arrow"
+    ],
+    "planned": [
+     "PLAN-020"
+    ],
+    "freesound": [
+     "FS-342329",
+     "FS-730209"
+    ]
+   },
    "ref": "",
-   "grade": "C",
    "canon": {
-    "lines": "8660-8744",
-    "verdict": "canon"
+    "lines": "8567-8595",
+    "verdict": "dramatised",
+    "note": "Ganguli shows killing by arrow, sword, dart and mace and the warriors eating the fallen game (8567-8595). Bible: no gore, so the killing stays off screen and the forest is shown emptied."
+   },
+   "blockout": {
+    "set": "forest_road",
+    "at": "hunt"
    }
   },
   {
    "id": "H05",
+   "scene": "08",
    "dur": 6,
-   "chars": ["@dushmanta"],
-   "beat": "accident",
-   "panel": "hermitage_empty",
-   "camera": "Slow wide pan, 35mm, left to right across the empty hermitage",
-   "action": "@dushmanta looks around Kanwa's hermitage and finds it empty: fire burning, palm leaves set out, but no sage.",
-   "sound": "Sacred fire crackle, wind through banana leaves, bees, the river. No human voice.",
-   "frame": "Wide interior of the hermitage: a burning altar, stacks of bark-cloth and palm leaves, simple water pots. No people. Sunlight dapples through the forest canopy overhead.",
+   "chars": [],
+   "beat": "transition",
+   "shot_type": "establishing_wide",
+   "panel": "flower_forest",
+   "camera": "Extreme wide, 24mm, eye level, slow push-in",
+   "lens_mm": 24,
+   "camera_move": "slow push-in",
+   "action": "Past a herbless desert, hungry and thirsty, the king comes on another forest: every tree in bloom, soft green grass, bees, kokila song, flowers raining down in the breeze.",
+   "frame": "Extreme wide: behind, the edge of a bare yellow plain; ahead, a wall of tall flowering trees with branches meeting overhead, creepers in bloom, soft green grass. A single small chariot with two riders at the boundary, frame left. Petals falling in the gold light.",
    "motion": [
-    "0-4s: slow pan reveals the whole hermitage — fire, altar, huts — but no inhabitants.",
-    "4-6s: @dushmanta turns slowly, puzzled, then calls out."
+    "0-6s: slow push-in from the dry plain into the green shade; petals drift down across frame."
    ],
+   "sound": "Wind drops; kokila and bees rise; leaves stir.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Landscape wide with tiny figures. Drive from our L_Hermitage forest-edge layout render; the chariot and riders stay 3D proxies composited on top. Petals are 2D FX.",
+   "matched_ue5_world": "/Game/Unbuilt/L_Hermitage",
+   "assets": {
+    "megascans": [
+     "MS-dae56d09",
+     "MS-981de672",
+     "MS-e71671ff",
+     "MS-20172125"
+    ],
+    "built": [
+     "SET-hermitage"
+    ],
+    "freesound": [
+     "FS-427769",
+     "FS-614404"
+    ]
+   },
    "ref": "",
-   "grade": "C",
    "canon": {
-    "lines": "8745-8760",
-    "verdict": "canon"
+    "lines": "8607-8646",
+    "verdict": "canon",
+    "note": "'attended by a single follower' (8609) when he crosses the desert; his army is still with him at the forest entrance (8686)."
+   },
+   "blockout": {
+    "set": "hermitage",
+    "at": "forest_edge"
    }
   },
   {
    "id": "H06",
-   "dur": 7,
-   "chars": ["@shakuntala", "@dushmanta"],
-   "beat": "twist",
-   "panel": "shakuntala_appears",
-   "camera": "Medium, 50mm, locked two-shot; she enters frame from behind a flowering tree",
-   "action": "@shakuntala comes out from behind a flowering tree, greets @dushmanta with the proper hermitage welcome, and says her father Kanwa has gone to gather fruit.",
-   "sound": "Soft footsteps on forest floor, gentle voice, river in background.",
-   "frame": "@shakuntala in bark-cloth and simple cotton with forest flowers in her hair, emerging from dappled shade into warm sunlight. She holds a water pot and greets the king with joined palms, calm and unafraid. No jewellery beyond what a hermitage gives.",
+   "scene": "08",
+   "dur": 6,
+   "chars": [],
+   "beat": "setup",
+   "shot_type": "water",
+   "panel": "malini_river",
+   "camera": "Wide, 35mm, low over the water, slow lateral track",
+   "lens_mm": 35,
+   "camera_move": "slow lateral track",
+   "action": "The sacred, transparent Malini flows past the hermitage: water-fowl and chakravaka on its bosom, deer on its banks, the sacred fire burning among the trees.",
+   "frame": "Wide low over clear shallow water: a river with islands and white foam, ruddy shelducks (chakravaka) and water-fowl, chital deer drinking on the far bank, thatched huts and a thin rising line of homa smoke among tall trees. Gold key, blue shadow on the water.",
    "motion": [
-    "0-3s: @shakuntala steps from behind a flowering tree; she pauses, sees the guest, and greets him calmly.",
-    "3-7s: she speaks, gesturing toward the absent guru's hut, then offers water."
+    "0-6s: slow lateral track right along the water; birds paddle; one deer lifts its head; smoke rises straight."
    ],
+   "sound": "River over stones, water-fowl, a far Saman chant, fire crackle.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "ai",
+   "route_note": "River plate. Drive from our L_Hermitage river render (first frame + depth); the huts and homa smoke column come from the render, AI animates water, birds and mist only.",
+   "matched_ue5_world": "/Game/Unbuilt/L_Hermitage",
+   "assets": {
+    "megascans": [
+     "MS-ecca0e0f",
+     "MS-9be30f80",
+     "MS-7df9d5b8",
+     "MS-8eed0e35"
+    ],
+    "sketchfab": [
+     "SK-12c72c7048",
+     "SK-b856c4f123"
+    ],
+    "freesound": [
+     "FS-251655",
+     "FS-826884"
+    ]
+   },
    "ref": "",
-   "grade": "A",
    "canon": {
-    "lines": "8760-8800",
+    "lines": "8650-8680",
     "verdict": "canon"
+   },
+   "blockout": {
+    "set": "river_bank",
+    "at": "malini"
    }
   },
   {
    "id": "H07",
-   "dur": 5,
-   "chars": ["@dushmanta", "@shakuntala"],
-   "beat": "reaction",
-   "panel": "king_struck",
-   "camera": "Close-up on @dushmanta, 85mm, locked",
-   "action": "@dushmanta is struck by @shakuntala's beauty and composure; he looks at her with quiet wonder.",
-   "sound": "Silence except for the river; the tanpura drone returns softly.",
-   "frame": "Close-up of @dushmanta's face: surprised admiration, not lust. His hand tightens slightly on his quiver strap. Warm dappled forest light on his face.",
-   "motion": [
-    "0-5s: his gaze stays on @shakuntala as she looks away modestly; a faint breeze moves the flowers in her hair."
+   "scene": "08",
+   "dur": 7,
+   "chars": [
+    "@dushmanta"
    ],
-   "ref": "",
+   "beat": "setup",
+   "shot_type": "medium",
+   "panel": "stay_ye_here",
+   "camera": "Medium, 50mm, locked; army out of focus behind",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "At the entrance of the forest @dushmanta halts his army and says: 'Stay ye here until my return.' He lays aside the signs of royalty: circlet, bow and quiver go to an attendant.",
+   "frame": "Medium: @dushmanta faces camera at the edge of the flowering forest; behind him, soft and out of focus, flags, horses and elephants halted on the plain. He lifts the copper circlet from his head; an attendant at frame edge takes his bow and quiver. Screen direction: the king enters the hermitage moving LEFT to RIGHT.",
+   "motion": [
+    "0-3s: he turns back to the army and speaks the order.",
+    "3-7s: he takes off the circlet and hands it, with bow and quiver, to the attendant; turns to the forest."
+   ],
+   "sound": "Horses shifting, a banner snapping, then birdsong as he turns away.",
+   "dialogue": [
+    {
+     "who": "@dushmanta",
+     "line": "I shall go to behold the mighty ascetic of Kasyapa's race. Stay ye here until my return!",
+     "lang": "hi",
+     "lines": "8687-8689"
+    }
+   ],
    "grade": "B",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Hermitage",
+   "assets": {
+    "built": [
+     "SET-hermitage",
+     "CAST-dushmanta"
+    ],
+    "megascans": [
+     "MS-b67b7520",
+     "MS-dae56d09"
+    ],
+    "planned": [
+     "PLAN-025",
+     "PLAN-020"
+    ],
+    "mixamo": [
+     "MX-Talking_fbx_Talking"
+    ],
+    "freesound": [
+     "FS-427769"
+    ]
+   },
+   "ref": "",
    "canon": {
-    "lines": "8798-8800",
-    "verdict": "dramatised"
+    "lines": "8686-8697",
+    "verdict": "canon",
+    "note": "'laying aside all signs of royalty' (8695) is staged as circlet, bow and quiver left behind."
+   },
+   "blockout": {
+    "set": "hermitage",
+    "at": "forest_gate"
    }
   },
   {
    "id": "H08",
-   "dur": 6,
-   "chars": ["@dushmanta", "@shakuntala"],
-   "beat": "setup",
-   "panel": "who_are_you",
-   "camera": "Medium two-shot, 50mm, slight push-in",
-   "action": "@dushmanta asks @shakuntala who she is and whose daughter. She answers openly: Kanwa the sage is her father, though she was born of Viswamitra and the apsara Menaka.",
-   "sound": "Her clear voice, the fire behind them, light river sound.",
-   "frame": "Medium two-shot by the fire altar: @dushmanta kneeling on the ground as a respectful guest, @shakuntala standing with her water pot, speaking plainly and without shame.",
-   "motion": [
-    "0-3s: @dushmanta asks; she meets his gaze steadily.",
-    "3-6s: she answers, gesturing first toward the guru's hut, then toward the river."
+   "scene": "08",
+   "dur": 7,
+   "chars": [
+    "@dushmanta"
    ],
-   "ref": "",
+   "beat": "setup",
+   "shot_type": "wide",
+   "panel": "region_of_brahman",
+   "camera": "Wide, 35mm, steadicam follow behind the king's shoulder",
+   "lens_mm": 35,
+   "camera_move": "steadicam follow",
+   "action": "With only his minister and priest, @dushmanta walks through the asylum: Rik hymns, Saman songs, Brahmanas at japa and homa; they offer him seats of grass with respect, and he feels he is in the region of Brahman.",
+   "frame": "Wide over @dushmanta's shoulder walking into the asylum: thatched huts with fire-chambers, groups of seated Brahmanas chanting at small fire altars, one rising to offer a kusa-grass seat, palm-leaf bundles, a carpet of fallen flowers. Two plain attendants (minister and priest) a step behind him. No crowd in close: Brahmanas stay in the mid ground.",
+   "motion": [
+    "0-4s: follow behind him through the flower carpet past chanting groups.",
+    "4-7s: an old Brahmana rises and offers a grass seat; the king bows his head and walks on."
+   ],
+   "sound": "Layered Vedic chant (Rik, Saman) as a soft bed, fire crackle, bees.",
+   "dialogue": [],
    "grade": "B",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Hermitage",
+   "assets": {
+    "built": [
+     "SET-hermitage",
+     "CAST-dushmanta"
+    ],
+    "megascans": [
+     "MS-0311f445",
+     "MS-77252591"
+    ],
+    "sketchfab": [
+     "SK-2edfab057e"
+    ],
+    "planned": [
+     "PLAN-025"
+    ],
+    "freesound": [
+     "FS-553453",
+     "FS-450573"
+    ]
+   },
+   "ref": "",
    "canon": {
-    "lines": "8800-8820",
+    "lines": "8693-8740",
     "verdict": "canon"
+   },
+   "blockout": {
+    "set": "hermitage",
+    "at": "asylum_path"
    }
   },
   {
    "id": "H09",
-   "dur": 7,
-   "chars": [],
-   "beat": "setup",
-   "panel": "menaka_flashback",
-   "camera": "Painterly flash series: three painted panels, 2.4s each",
-   "action": "Painted flashback: Viswamitra's blazing tapas on a mountain peak; Indra watches in fear from his throne and sends the apsara Menaka to break the penance; Menaka is born into the air above a river bank and lays her baby daughter on the warm grass before vanishing.",
-   "sound": "Ethereal shimmer, wind on a mountain peak, then silence as the baby is left alone.",
-   "frame": "Three separate painted still panels dissolving between: (1) Viswamitra seated on a Himalayan peak, body radiating gold tapas-fire against a violet sky; (2) Menaka dancing before Viswamitra in soft dawn mist, an apsara draped in white silk; (3) tiny baby on riverbank grass, Menaka's silk trailing away into air. Never a love scene — keep it chaste and stylized as a painted memory, not live action.",
-   "motion": [
-    "0-2.4s: first painted panel holds with slow colour bloom.",
-    "2.4-4.8s: dissolve to second panel; Menaka's silk moves gently.",
-    "4.8-7s: dissolve to third panel; the river flows past the sleeping child."
+   "scene": "09",
+   "dur": 5,
+   "chars": [
+    "@dushmanta"
    ],
+   "beat": "accident",
+   "shot_type": "wide",
+   "panel": "what_ho",
+   "camera": "Wide, 28mm, locked on Kanwa's empty hut",
+   "lens_mm": 28,
+   "camera_move": "locked",
+   "action": "Leaving even his minister and priest at the entrance, @dushmanta enters Kanwa's own abode alone, finds it empty and calls out: 'What ho, who is here?' His voice echoes back.",
+   "frame": "Wide on Kanwa's hut: a low thatched kusa hut with an open doorway, a cold-ash fire altar in front, water pots, a deer skin seat, nobody present. @dushmanta stands at frame left facing right, hands empty, calling toward the doorway.",
+   "motion": [
+    "0-2s: he steps in from frame left and looks round.",
+    "2-5s: he calls out; the echo answers; a deer lifts its head."
+   ],
+   "sound": "His call and its echo, then birds and the river.",
+   "dialogue": [
+    {
+     "who": "@dushmanta",
+     "line": "What ho! Who is here?",
+     "lang": "hi",
+     "lines": "8755-8756"
+    }
+   ],
+   "grade": "C",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Hermitage",
+   "assets": {
+    "built": [
+     "SET-hermitage"
+    ],
+    "megascans": [
+     "MS-0311f445",
+     "MS-77252591",
+     "MS-031c9f53",
+     "MS-11e09273"
+    ],
+    "sketchfab": [
+     "SK-12c72c7048"
+    ],
+    "freesound": [
+     "FS-450573",
+     "FS-614404"
+    ]
+   },
    "ref": "",
-   "grade": "A",
    "canon": {
-    "lines": "8830-8900",
+    "lines": "8752-8756",
     "verdict": "canon"
+   },
+   "blockout": {
+    "set": "hermitage",
+    "at": "kanwa_hut"
    }
   },
   {
    "id": "H10",
-   "dur": 5,
-   "chars": ["@shakuntala", "@dushmanta"],
-   "beat": "reaction",
-   "panel": "shakuntala_resolute",
-   "camera": "Medium close-up on @shakuntala, 85mm, locked",
-   "action": "@shakuntala finishes her story calmly, unashamed of her parentage — a great sage's daughter and an apsara's child, raised in the hermitage.",
-   "sound": "Her voice quiet and steady; river; end of flashback shimmer fades.",
-   "frame": "Medium close-up of @shakuntala's face in warm afternoon forest light: direct gaze, composure, no apology in her expression. Her bark-cloth robe and flower-decorated hair in sharp focus against soft green.",
-   "motion": [
-    "0-5s: she holds eye contact with @dushmanta as she finishes her last word; a slight proud lift of her chin."
+   "scene": "09",
+   "dur": 6,
+   "chars": [
+    "@shakuntala",
+    "@dushmanta"
    ],
+   "beat": "twist",
+   "shot_type": "medium",
+   "panel": "maiden_comes_out",
+   "camera": "Medium, 50mm, slow push-in on the hut doorway",
+   "lens_mm": 50,
+   "camera_move": "slow push-in",
+   "action": "From the Rishi's abode comes a maiden 'beautiful as Sri, dressed as an ascetic's daughter'. @shakuntala welcomes the guest: a seat, water for his feet, arghya; she asks after his health and says: 'What must be done, O king? I await your commands.'",
+   "frame": "Medium on the hut doorway: @shakuntala steps out of the dark doorway into dappled gold light, bark-cloth over cream cotton, flowers in her hair, a clay water pot on her hip. Foreground left, out of focus, @dushmanta's shoulder. She sets down a grass mat and the water pot with joined palms. Screen direction: @dushmanta LEFT facing right, @shakuntala RIGHT facing left.",
+   "motion": [
+    "0-2s: she steps out of the doorway and sees the guest.",
+    "2-4s: she lays the grass seat and pours water into a bowl for his feet.",
+    "4-6s: she straightens, palms joined, and speaks."
+   ],
+   "sound": "Her bare feet on packed earth, water poured into a wooden bowl, her calm voice.",
+   "dialogue": [
+    {
+     "who": "@shakuntala",
+     "line": "What must be done, O king? I await your commands.",
+     "lang": "hi",
+     "lines": "8763-8764"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Hermitage",
+   "assets": {
+    "built": [
+     "SET-hermitage",
+     "CAST-dushmanta",
+     "CAST-shakuntala"
+    ],
+    "megascans": [
+     "MS-031c9f53"
+    ],
+    "mixamo": [
+     "MX-Talking_fbx_Talking",
+     "MX-Gestures_Pack_Basic_zip_thoughtful_head_"
+    ],
+    "freesound": [
+     "FS-450573",
+     "FS-614404"
+    ]
+   },
    "ref": "",
-   "grade": "B",
    "canon": {
-    "lines": "8900-8919",
+    "lines": "8756-8764",
     "verdict": "canon"
+   },
+   "blockout": {
+    "set": "hermitage",
+    "at": "kanwa_hut"
+   }
+  },
+  {
+   "id": "H11",
+   "scene": "09",
+   "dur": 9,
+   "chars": [
+    "@dushmanta",
+    "@shakuntala"
+   ],
+   "beat": "setup",
+   "shot_type": "two_shot",
+   "panel": "father_gone_for_fruit",
+   "camera": "Two-shot, 40mm, locked profile",
+   "lens_mm": 40,
+   "camera_move": "locked",
+   "action": "@dushmanta asks where the Rishi Kanwa has gone; @shakuntala answers that her father has gone to fetch fruit and will return in a moment.",
+   "frame": "Profile two-shot by the hut: @dushmanta LEFT, seated on the grass mat she gave him, facing right; @shakuntala RIGHT, standing, facing left, gesturing toward the forest path. Gold key from frame right, blue fill.",
+   "motion": [
+    "0-4s: he asks, looking toward the hut.",
+    "4-9s: she points to the forest path and answers, smiling."
+   ],
+   "sound": "Birdsong, the river, both voices.",
+   "dialogue": [
+    {
+     "who": "@dushmanta",
+     "line": "I have come to worship the highly-blessed Rishi Kanwa. Where has the illustrious Rishi gone?",
+     "lang": "hi",
+     "lines": "8765-8767"
+    },
+    {
+     "who": "@shakuntala",
+     "line": "My illustrious father hath gone away from the asylum to fetch fruit. Wait but a moment and thou wilt see him.",
+     "lang": "hi",
+     "lines": "8771-8773"
+    }
+   ],
+   "grade": "B",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Hermitage",
+   "assets": {
+    "built": [
+     "SET-hermitage",
+     "CAST-dushmanta",
+     "CAST-shakuntala"
+    ],
+    "megascans": [
+     "MS-031c9f53"
+    ],
+    "mixamo": [
+     "MX-Talking_fbx_Talking",
+     "MX-Gestures_Pack_Basic_zip_thoughtful_head_"
+    ],
+    "freesound": [
+     "FS-450573",
+     "FS-614404"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "8765-8773",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "hermitage",
+    "at": "kanwa_hut"
+   }
+  },
+  {
+   "id": "H12",
+   "scene": "09",
+   "dur": 5,
+   "chars": [
+    "@dushmanta"
+   ],
+   "beat": "reaction",
+   "shot_type": "hero_closeup",
+   "panel": "who_art_thou",
+   "camera": "Close-up, 85mm, locked",
+   "lens_mm": 85,
+   "camera_move": "locked",
+   "action": "@dushmanta, seeing her beauty and humility, asks who she is and whose daughter, and tells her that at the first glance she has stolen his heart.",
+   "frame": "Close-up of @dushmanta in dappled forest light, bare-headed now, face open with wonder, not lust. Soft green and gold background.",
+   "motion": [
+    "0-5s: his eyes stay on her; he speaks quietly, almost surprised at himself."
+   ],
+   "sound": "River, a kokila call, his voice low.",
+   "dialogue": [
+    {
+     "who": "@dushmanta",
+     "line": "Who art thou, and whose daughter? At the very first glance thou hast stolen my heart.",
+     "lang": "hi",
+     "lines": "8782-8786"
+    }
+   ],
+   "grade": "B",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Hermitage",
+   "assets": {
+    "built": [
+     "SET-hermitage",
+     "CAST-dushmanta"
+    ],
+    "mixamo": [
+     "MX-Gestures_Pack_Basic_zip_head_nod_yes"
+    ],
+    "freesound": [
+     "FS-614404"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "8777-8786",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "hermitage",
+    "at": "kanwa_hut"
+   }
+  },
+  {
+   "id": "H13",
+   "scene": "09",
+   "dur": 9,
+   "chars": [
+    "@shakuntala",
+    "@dushmanta"
+   ],
+   "beat": "twist",
+   "shot_type": "two_shot",
+   "panel": "kanwas_daughter",
+   "camera": "Two-shot, 50mm, slow push-in toward her",
+   "lens_mm": 50,
+   "camera_move": "slow push-in",
+   "action": "@shakuntala smiles: she is the daughter of Kanwa. @dushmanta doubts it, for Kanwa keeps a vow of celibacy. She begins: 'Hear, O king, how I became the daughter of the Muni.'",
+   "frame": "Two-shot: @dushmanta LEFT, seated, brow lifting in doubt; @shakuntala RIGHT, sitting down on a low wooden stool opposite him, unhurried, ready to tell a story. The hut and the cold altar behind; the light warming toward afternoon.",
+   "motion": [
+    "0-3s: she answers with a smile.",
+    "3-6s: he leans forward, doubtful, and asks.",
+    "6-9s: she sits and begins her story; push-in ends on her face (cue for the flashback in sc03)."
+   ],
+   "sound": "Both voices; the river; a held drone enters on her last words.",
+   "dialogue": [
+    {
+     "who": "@shakuntala",
+     "line": "O Dushmanta, I am the daughter of the illustrious ascetic Kanwa.",
+     "lang": "hi",
+     "lines": "8787-8789"
+    },
+    {
+     "who": "@dushmanta",
+     "line": "An ascetic of rigid vows can never fall off. How hast thou been born as his daughter?",
+     "lang": "hi",
+     "lines": "8793-8798"
+    },
+    {
+     "who": "@shakuntala",
+     "line": "Hear, O king, how I became the daughter of the Muni.",
+     "lang": "hi",
+     "lines": "8802-8803"
+    }
+   ],
+   "grade": "B",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Hermitage",
+   "assets": {
+    "built": [
+     "SET-hermitage",
+     "CAST-dushmanta",
+     "CAST-shakuntala"
+    ],
+    "megascans": [
+     "MS-031c9f53"
+    ],
+    "mixamo": [
+     "MX-Talking_fbx_Talking",
+     "MX-Gestures_Pack_Basic_zip_thoughtful_head_"
+    ],
+    "freesound": [
+     "FS-450573",
+     "FS-614404"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "8786-8805",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "hermitage",
+    "at": "kanwa_hut"
    }
   }
  ]

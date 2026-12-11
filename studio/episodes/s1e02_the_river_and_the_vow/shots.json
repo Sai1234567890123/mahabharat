@@ -1,0 +1,4189 @@
+{
+ "episode": "s1e02_the_river_and_the_vow",
+ "season": 1,
+ "ep": 2,
+ "title": "The River and the Vow",
+ "runtime_s": 1200,
+ "aspect": "16:9 with 9:16 safe centre band",
+ "source": "Ganguli, Adi Parva (mahabharat-research/source/B01-adi.txt) lines 11808-12420",
+ "location": "The Ganga riverbank by the Kuru royal forest (white sand, kasha grass, a great banyan, a deep pool), the Himalayan source of the river, the Yamuna fisher landing, and Hastinapura in white marble. Strictly Vedic-era material culture: thatch, timber, bark cloth, cotton, clay pots, palm-leaf; no stone temples or idols, no paper, no stirrups.",
+ "status": "draft spec (Claude, 2026-12-11); sai's sign-off pending",
+ "scenes": [
+  {
+   "id": "sc01",
+   "title": "The Court of the Grandsire",
+   "dur_s": 70,
+   "lines": "11808-11827",
+   "verdict": "dramatised",
+   "matched_ue5_world": "/Game/Unbuilt/L_Vishvarupa",
+   "world_code": "CSM",
+   "location": "Painted prologue. Brahma's assembly in the sky: celestials and royal sages seated on cloud terraces around Brahma's lotus seat; soft gold and silver light, no architecture beyond lotus and cloud.",
+   "screen_direction": "Brahma CENTRE (locked symmetrical); Mahabhisha LEFT among the sages facing right; Ganga enters from RIGHT facing left"
+  },
+  {
+   "id": "sc02",
+   "title": "The Vasus on the Road",
+   "dur_s": 65,
+   "lines": "11831-11871",
+   "verdict": "canon",
+   "matched_ue5_world": "/Game/Unbuilt/L_Vishvarupa",
+   "world_code": "CSM",
+   "location": "Painted prologue. A sky road of cloud and pale gold light below Brahma's court, the earth faint and blue far beneath.",
+   "screen_direction": "Ganga LEFT facing right; the eight Vasus RIGHT facing left"
+  },
+  {
+   "id": "sc03",
+   "title": "The Right Thigh",
+   "dur_s": 75,
+   "lines": "11883-11925",
+   "verdict": "canon",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "world_code": "HIM",
+   "location": "The source of the Ganga in the high Himalaya: a cold clear pool under snow peaks, a bark-roofed ascetic's seat on a boulder, prayer fire, Pratipa in penance.",
+   "screen_direction": "Pratipa LEFT facing right; Ganga rises from the pool RIGHT facing left"
+  },
+  {
+   "id": "sc04",
+   "title": "A Son Called Santanu",
+   "dur_s": 55,
+   "lines": "11929-11946",
+   "verdict": "canon",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "world_code": "HST",
+   "location": "Hastinapura palace court in white marble, morning; Pratipa old, his son Santanu grown; then the forest road out of the city.",
+   "screen_direction": "Pratipa LEFT facing right; Santanu RIGHT facing left"
+  },
+  {
+   "id": "sc05",
+   "title": "The Hunter by the Ganges",
+   "dur_s": 80,
+   "lines": "11943-11961",
+   "verdict": "canon",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "world_code": "GNG",
+   "location": "Ganga riverbank by a royal forest: white sand, kasha grass in silver bloom, a great banyan with roots in the water, the deep pool. Late afternoon gold.",
+   "screen_direction": "Santanu LEFT facing right (forest side); the maiden RIGHT facing left with the river behind her"
+  },
+  {
+   "id": "sc06",
+   "title": "Never Ask, Never Judge",
+   "dur_s": 75,
+   "lines": "11973-11997",
+   "verdict": "canon",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "world_code": "GNG",
+   "location": "Same riverbank under the banyan, then a montage of the years in the palace gardens and on the river steps.",
+   "screen_direction": "Santanu LEFT facing right; Ganga RIGHT facing left (she always keeps the river side)"
+  },
+  {
+   "id": "sc07",
+   "title": "Seven Sons to the River",
+   "dur_s": 95,
+   "lines": "11997-12003",
+   "verdict": "canon",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "world_code": "GNG",
+   "location": "The deep pool below the banyan, at seven different times of year (seven skies, seven seasons). The palace far on the bank.",
+   "screen_direction": "Ganga RIGHT at the water facing the river (away from camera); Santanu LEFT on the bank behind her"
+  },
+  {
+   "id": "sc08",
+   "title": "Kill It Not",
+   "dur_s": 90,
+   "lines": "12003-12025",
+   "verdict": "canon",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "world_code": "GNG",
+   "location": "The deep pool at dusk, river mist at knee height; the eighth birth.",
+   "screen_direction": "Santanu LEFT facing right; Ganga RIGHT facing left, river behind her"
+  },
+  {
+   "id": "sc09",
+   "title": "Why the Vasus Fell",
+   "dur_s": 90,
+   "lines": "12037-12146",
+   "verdict": "canon",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "world_code": "GNG",
+   "location": "Ganga's telling: painted flashback of Vasishtha's (Apava's) asylum on the slopes of Meru with the cow Nandini; then back to the dusk riverbank as Ganga goes into the water with the child.",
+   "screen_direction": "Santanu LEFT facing right; Ganga RIGHT. In the flashback: Vasus enter from RIGHT, Apava's asylum on the LEFT"
+  },
+  {
+   "id": "sc10",
+   "title": "The River Runs Shallow",
+   "dur_s": 85,
+   "lines": "12161-12232",
+   "verdict": "dramatised",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "world_code": "GNG",
+   "location": "Years later: a narrower stretch of the Ganga in the royal forest, midday, the river suddenly low over pale stones; a young archer on a rock upstream.",
+   "screen_direction": "Santanu LEFT downstream facing right; Devavrata RIGHT upstream facing left; the river flows right to left"
+  },
+  {
+   "id": "sc11",
+   "title": "The Son Returned",
+   "dur_s": 90,
+   "lines": "12236-12264",
+   "verdict": "canon",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "world_code": "GNG",
+   "location": "The deep pool by the banyan in bright light; then Hastinapura's court for the installation as heir.",
+   "screen_direction": "Santanu LEFT facing right; Ganga RIGHT holding Devavrata on her right arm"
+  },
+  {
+   "id": "sc12",
+   "title": "Scent on the Yamuna",
+   "dur_s": 80,
+   "lines": "12268-12305",
+   "verdict": "canon",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "world_code": "GNG",
+   "location": "Four years on: the Yamuna (L_Ganga re-dressed darker, slower water, a ferry landing, fisherfolk huts of reed and thatch, drying nets).",
+   "screen_direction": "Santanu LEFT facing right; Satyavati RIGHT in her boat; later the chief of the fishermen RIGHT facing left"
+  },
+  {
+   "id": "sc13",
+   "title": "One Son Is No Son",
+   "dur_s": 70,
+   "lines": "12305-12344",
+   "verdict": "canon",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "world_code": "HST",
+   "location": "Santanu's private chamber in the Hastinapura palace, dim, lamps; a marble colonnade where Devavrata finds the old minister.",
+   "screen_direction": "Santanu LEFT facing right; Devavrata RIGHT facing left; the minister RIGHT in the colonnade"
+  },
+  {
+   "id": "sc14",
+   "title": "The Terrible Vow",
+   "dur_s": 105,
+   "lines": "12344-12406",
+   "verdict": "canon",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "world_code": "GNG",
+   "location": "The court of the chief of the fishermen on the Yamuna bank: a raised reed-and-timber hall, nets and boats, the elder Kshatriya chiefs seated behind Devavrata; the open sky over the river.",
+   "screen_direction": "Devavrata LEFT facing right with the chiefs behind him; the chief of the fishermen RIGHT facing left; Satyavati RIGHT behind her father"
+  },
+  {
+   "id": "sc15",
+   "title": "Death at His Command",
+   "dur_s": 75,
+   "lines": "12407-12440",
+   "verdict": "canon",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "world_code": "HST",
+   "location": "Devavrata's chariot on the river road, then the Hastinapura court at sunset where Santanu receives them.",
+   "screen_direction": "Bhishma LEFT facing right; Santanu RIGHT on the throne facing left; Satyavati beside Bhishma"
+  }
+ ],
+ "shots": [
+  {
+   "id": "E02-01-01",
+   "scene": "sc01",
+   "dur": 14,
+   "chars": [
+    "@brahma"
+   ],
+   "beat": "hook",
+   "shot_type": "sky",
+   "panel": "assembly_of_the_grandsire",
+   "camera": "Extreme wide, 24mm, slow crane down through cloud",
+   "lens_mm": 24,
+   "camera_move": "slow crane down",
+   "action": "Through layers of painted cloud, the assembly of the celestials gathers round the Grandsire to worship him.",
+   "frame": "Painted sky of cream, peach and soft blue; cloud terraces stepping down to a vast open lotus of light at centre where four-faced @brahma sits, tiny at 4 percent of frame. Rows of seated celestials and royal sages as small gold silhouettes on the cloud terraces.",
+   "motion": [
+    "0-8s: crane down through two cloud layers, parallax on the painted plates.",
+    "8-14s: settle on the lotus at centre, light pulses once softly."
+   ],
+   "sound": "Low drone enters under wind; a single far bell.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "ai",
+   "route_note": "Sky and cloud plate only: Wan 2.2 image-to-video driven by our own painted key frame (Kloppenheim HDRI base + paint-over). Brahma, the lotus and all seated figures are 3D renders composited on top.",
+   "matched_ue5_world": "/Game/Unbuilt/L_Vishvarupa",
+   "assets": {
+    "polyhaven": [
+     "PO-kloppenheim_06_puresky"
+    ],
+    "freesound": [
+     "FS-711106",
+     "FS-436421"
+    ],
+    "built": [
+     "FX-sacred_ring",
+     "CAST-brahma"
+    ],
+    "planned": [
+     "PLAN-105"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "11816-11818",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E02-01-02",
+   "scene": "sc01",
+   "dur": 14,
+   "chars": [
+    "@mahabhisha"
+   ],
+   "beat": "setup",
+   "shot_type": "medium",
+   "panel": "mahabhisha_in_heaven",
+   "camera": "Medium, 50mm, slow push-in along the row of royal sages",
+   "lens_mm": 50,
+   "camera_move": "slow push-in",
+   "action": "King @mahabhisha sits among the royal sages, won to heaven by a thousand horse-sacrifices, palms joined toward Brahma.",
+   "frame": "Row of seated royal sages in white and gold on a cloud terrace, LEFT third, all facing right toward the light. @mahabhisha nearest camera, crowned, middle-aged, calm. Gold rim light from the lotus off-frame right.",
+   "motion": [
+    "0-7s: slow push-in along the row.",
+    "7-14s: hold on @mahabhisha, palms joined, eyes on the Grandsire."
+   ],
+   "sound": "Soft chanting under the drone.",
+   "dialogue": [
+    {
+     "who": "@vyasa",
+     "line": "There was a king named Mahabhisha. By a thousand horse-sacrifices he had won heaven.",
+     "lang": "hi",
+     "lines": "11808-11812"
+    }
+   ],
+   "grade": "B",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Vishvarupa",
+   "assets": {
+    "polyhaven": [
+     "PO-kloppenheim_06_puresky"
+    ],
+    "freesound": [
+     "FS-553453"
+    ],
+    "mixamo": [
+     "MX-Pro_Longbow_Pack_zip_unarmed_idle_01"
+    ],
+    "built": [
+     "FX-sacred_ring"
+    ],
+    "planned": [
+     "PLAN-105"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "11808-11812, 11816-11818",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E02-01-03",
+   "scene": "sc01",
+   "dur": 14,
+   "chars": [
+    "@ganga"
+   ],
+   "beat": "accident",
+   "shot_type": "sacred",
+   "panel": "ganga_wind",
+   "camera": "Locked wide, 35mm, zero camera movement",
+   "lens_mm": 35,
+   "camera_move": "locked",
+   "action": "@ganga, queen of rivers, comes to worship the Grandsire; a wind lifts her moon-white garment and the celestials bow their heads.",
+   "frame": "Locked frame: @ganga enters from RIGHT on a ribbon of silver water-light, robed in moon-white. Wind lifts the long end of her upper cloth upward and away behind her like a banner (her body is never exposed in frame). Across the terraces the celestials bow their heads in a wave.",
+   "motion": [
+    "0-5s: @ganga glides in from right, water-light trailing.",
+    "5-9s: wind gust: her upper cloth lifts and streams behind her, filling the frame with white silk.",
+    "9-14s: the seated celestials lower their heads in a slow ripple, right to left."
+   ],
+   "sound": "Wind rush; silk flutter; the drone dips.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Vishvarupa",
+   "assets": {
+    "polyhaven": [
+     "PO-kloppenheim_06_puresky"
+    ],
+    "freesound": [
+     "FS-711106"
+    ],
+    "built": [
+     "FX-sacred_ring",
+     "FX-flash"
+    ],
+    "planned": [
+     "PLAN-105"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "11818-11821",
+    "verdict": "dramatised"
+   }
+  },
+  {
+   "id": "E02-01-04",
+   "scene": "sc01",
+   "dur": 12,
+   "chars": [
+    "@mahabhisha",
+    "@ganga"
+   ],
+   "beat": "twist",
+   "shot_type": "hero_closeup",
+   "panel": "the_stare",
+   "camera": "Close-up, 85mm, locked; then reverse on Ganga",
+   "lens_mm": 85,
+   "camera_move": "locked",
+   "action": "Every head is bowed but one: @mahabhisha keeps staring at Ganga, and she notices him.",
+   "frame": "Close-up of @mahabhisha, the only head still raised in a row of bowed heads, gaze fixed off-frame right. Reverse: @ganga turning her head, holding his look for a breath.",
+   "motion": [
+    "0-6s: @mahabhisha's eyes do not lower; the sage beside him is bowed.",
+    "6-12s: reverse on @ganga meeting his gaze, then looking away."
+   ],
+   "sound": "Silence except wind.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Vishvarupa",
+   "assets": {
+    "polyhaven": [
+     "PO-kloppenheim_06_puresky"
+    ],
+    "freesound": [
+     "FS-711106"
+    ],
+    "built": [
+     "FX-sacred_ring"
+    ],
+    "planned": [
+     "PLAN-105"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "11821-11822, 11831-11834",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E02-01-05",
+   "scene": "sc01",
+   "dur": 16,
+   "chars": [
+    "@brahma",
+    "@mahabhisha"
+   ],
+   "beat": "reveal",
+   "shot_type": "sacred",
+   "panel": "brahmas_curse",
+   "camera": "Locked symmetrical medium on Brahma, 35mm",
+   "lens_mm": 35,
+   "camera_move": "locked",
+   "action": "@brahma curses @mahabhisha: he will be born on earth, Ganga too, and she will wound him; when his wrath is roused he will be free.",
+   "frame": "Strictly symmetrical frame: four-faced @brahma on the lotus, one palm raised, light dimming to cool blue round @mahabhisha who kneels LEFT foreground, his gold light draining downward like falling water.",
+   "motion": [
+    "0-9s: @brahma speaks; no gesture beyond the raised palm.",
+    "9-16s: @mahabhisha's figure turns to falling gold motes that pour down through the clouds toward the earth (2D FX)."
+   ],
+   "sound": "Single deep bell; downward whoosh of falling light.",
+   "dialogue": [
+    {
+     "who": "@brahma",
+     "line": "You forgot yourself at the sight of Ganga. You shall be born on earth.",
+     "lang": "hi",
+     "lines": "11823-11824"
+    },
+    {
+     "who": "@brahma",
+     "line": "She too shall be born among men and wound you. When your wrath is roused, you are free.",
+     "lang": "hi",
+     "lines": "11825-11827"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Vishvarupa",
+   "assets": {
+    "polyhaven": [
+     "PO-kloppenheim_06_puresky"
+    ],
+    "freesound": [
+     "FS-671260"
+    ],
+    "built": [
+     "FX-sacred_ring",
+     "FX-sacred_ring",
+     "CAST-brahma"
+    ],
+    "planned": [
+     "PLAN-105"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "11822-11827",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E02-02-01",
+   "scene": "sc02",
+   "dur": 14,
+   "chars": [
+    "@ganga"
+   ],
+   "beat": "transition",
+   "shot_type": "sky",
+   "panel": "sky_road",
+   "camera": "Wide, 28mm, slow lateral drift with Ganga",
+   "lens_mm": 28,
+   "camera_move": "lateral drift",
+   "action": "Leaving the court, @ganga travels the sky road thinking of the king, and sees the eight Vasus on the same path.",
+   "frame": "Painted sky road of pale gold cloud, the earth blue and tiny far below. @ganga small on the LEFT, moving right; eight dim figures ahead on the RIGHT, heads bowed.",
+   "motion": [
+    "0-8s: drift with @ganga along the cloud road.",
+    "8-14s: the eight figures come into view, dull grey-gold, unlike their usual glow."
+   ],
+   "sound": "Wind, a soft low drone.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Cloud road plate only (sky): image-to-video from our painted key frame. Ganga and the eight Vasus are 3D renders composited on top.",
+   "matched_ue5_world": "/Game/Unbuilt/L_Vishvarupa",
+   "assets": {
+    "polyhaven": [
+     "PO-kloppenheim_06_puresky"
+    ],
+    "freesound": [
+     "FS-711106"
+    ],
+    "built": [
+     "FX-sacred_ring"
+    ],
+    "planned": [
+     "PLAN-105"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "11833-11836",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E02-02-02",
+   "scene": "sc02",
+   "dur": 17,
+   "chars": [
+    "@ganga",
+    "@dyu"
+   ],
+   "beat": "setup",
+   "shot_type": "two_shot",
+   "panel": "vasus_plea",
+   "camera": "Two-shot, 50mm, slow push-in",
+   "lens_mm": 50,
+   "camera_move": "slow push-in",
+   "action": "Ganga asks why they look so dejected; the Vasus say Vasishtha has cursed them to be born among men.",
+   "frame": "@ganga LEFT facing right; the eight Vasus RIGHT in a loose group, @dyu nearest camera, all with dimmed haloes, palms joined in appeal.",
+   "motion": [
+    "0-8s: @ganga asks, head tilted in concern.",
+    "8-17s: @dyu answers for them, glancing down toward the earth."
+   ],
+   "sound": "Drone; a faint chant under the Vasus' line.",
+   "dialogue": [
+    {
+     "who": "@ganga",
+     "line": "Why do you look so dejected, dwellers in heaven?",
+     "lang": "hi",
+     "lines": "11836-11837"
+    },
+    {
+     "who": "@dyu",
+     "line": "Vasishtha has cursed us: Be born among men. Become a woman on earth, O river, and be our mother.",
+     "lang": "hi",
+     "lines": "11838-11846"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Vishvarupa",
+   "assets": {
+    "polyhaven": [
+     "PO-kloppenheim_06_puresky"
+    ],
+    "freesound": [
+     "FS-553453"
+    ],
+    "built": [
+     "FX-sacred_ring"
+    ],
+    "planned": [
+     "PLAN-105"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "11836-11846",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E02-02-03",
+   "scene": "sc02",
+   "dur": 18,
+   "chars": [
+    "@ganga",
+    "@dyu"
+   ],
+   "beat": "twist",
+   "shot_type": "medium",
+   "panel": "the_pact",
+   "camera": "Medium on Ganga, 50mm, locked; insert of the Vasus",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "The pact: Santanu, son of Pratipa, will be their father; Ganga will throw each child into the water at birth so they return at once.",
+   "frame": "@ganga in medium, silver water-light rising round her; behind her a painted vision layer shows a river and a palace far below on earth.",
+   "motion": [
+    "0-9s: @ganga agrees and names Santanu.",
+    "9-18s: the Vasus ask to be thrown into the water at birth; she nods once."
+   ],
+   "sound": "Drone swells slightly; water trickle.",
+   "dialogue": [
+    {
+     "who": "@dyu",
+     "line": "Unto Pratipa shall be born a son, Santanu. Throw us into the water as soon as we are born.",
+     "lang": "hi",
+     "lines": "11852-11859"
+    },
+    {
+     "who": "@ganga",
+     "line": "I shall do what you desire. But let one son at least live.",
+     "lang": "hi",
+     "lines": "11859-11861"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Vishvarupa",
+   "assets": {
+    "polyhaven": [
+     "PO-kloppenheim_06_puresky"
+    ],
+    "freesound": [
+     "FS-826884"
+    ],
+    "built": [
+     "FX-sacred_ring"
+    ],
+    "planned": [
+     "PLAN-105"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "11846-11861",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E02-02-04",
+   "scene": "sc02",
+   "dur": 16,
+   "chars": [
+    "@dyu"
+   ],
+   "beat": "resolution",
+   "shot_type": "sacred",
+   "panel": "eighth_part_flame",
+   "camera": "Locked symmetrical wide, 35mm",
+   "lens_mm": 35,
+   "camera_move": "locked",
+   "action": "Each Vasu gives an eighth part of his energy; the eight lights merge into one, the son who will live but never have children.",
+   "frame": "Symmetrical frame: eight Vasus in a ring, each touching his chest; eight small lights drift to the centre and fuse into one steady white-gold flame.",
+   "motion": [
+    "0-8s: eight lights leave the eight chests.",
+    "8-16s: they merge into one flame, which drops away toward the earth like a falling star."
+   ],
+   "sound": "Eight soft bell tones, then one deeper tone.",
+   "dialogue": [
+    {
+     "who": "@dyu",
+     "line": "We each give an eighth of our energy. That son shall live, but he shall be childless.",
+     "lang": "hi",
+     "lines": "11862-11866"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Vishvarupa",
+   "assets": {
+    "polyhaven": [
+     "PO-kloppenheim_06_puresky"
+    ],
+    "freesound": [
+     "FS-436421"
+    ],
+    "built": [
+     "FX-sacred_ring",
+     "FX-sacred_ring"
+    ],
+    "planned": [
+     "PLAN-105"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "11861-11871",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E02-03-01",
+   "scene": "sc03",
+   "dur": 15,
+   "chars": [
+    "@pratipa"
+   ],
+   "beat": "setup",
+   "shot_type": "establishing_wide",
+   "panel": "source_of_ganga",
+   "camera": "Extreme wide, 24mm, slow push-in",
+   "lens_mm": 24,
+   "camera_move": "slow push-in",
+   "action": "King @pratipa sits in long penance at the source of the Ganga.",
+   "frame": "High Himalayan source: snow peaks, a clear cold pool feeding a thin bright stream, a flat boulder seat with a small fire altar. @pratipa tiny on the LEFT, seated still in bark cloth.",
+   "motion": [
+    "0-15s: slow push-in across the pool; mist on the water; the stream glitters."
+   ],
+   "sound": "Mountain wind, a thin stream, a crow far off.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Mountain and pool establishing plate: image-to-video from our Unreal L_Himalaya layout render (depth + first frame). Pratipa is a 3D render composited on top.",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "assets": {
+    "megascans": [
+     "MS-366026f1",
+     "MS-08ad30f4",
+     "MS-710d5a75"
+    ],
+    "polyhaven": [
+     "PO-table_mountain_2_puresky"
+    ],
+    "freesound": [
+     "FS-588179",
+     "FS-711106"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "11883-11885",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E02-03-02",
+   "scene": "sc03",
+   "dur": 15,
+   "chars": [
+    "@ganga",
+    "@pratipa"
+   ],
+   "beat": "accident",
+   "shot_type": "sacred",
+   "panel": "ganga_rises_to_pratipa",
+   "camera": "Locked wide, 35mm",
+   "lens_mm": 35,
+   "camera_move": "locked",
+   "action": "@ganga rises from the water as a beautiful woman and sits upon the king's right thigh.",
+   "frame": "Locked frame: the pool on the RIGHT, @pratipa on his boulder LEFT. @ganga rises from the water in moon-white silk, dry as she leaves it, walks to him and sits on his right knee, decorous and upright.",
+   "motion": [
+    "0-6s: silver rings spread on the pool; @ganga rises.",
+    "6-15s: she crosses the stones and sits on his right thigh; he opens his eyes."
+   ],
+   "sound": "Water rising, a harmonic tone.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "assets": {
+    "megascans": [
+     "MS-366026f1",
+     "MS-08ad30f4",
+     "MS-710d5a75"
+    ],
+    "polyhaven": [
+     "PO-table_mountain_2_puresky"
+    ],
+    "freesound": [
+     "FS-387912",
+     "FS-436421"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "11885-11891",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E02-03-03",
+   "scene": "sc03",
+   "dur": 16,
+   "chars": [
+    "@ganga",
+    "@pratipa"
+   ],
+   "beat": "setup",
+   "shot_type": "over_shoulder",
+   "panel": "pratipa_refuses",
+   "camera": "Over-the-shoulder pair, 50mm, locked",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "She asks him to be her husband; he refuses: it is his vow never to go to women not his own.",
+   "frame": "OTS from behind @ganga onto @pratipa's calm, lined face; then the reverse onto @ganga.",
+   "motion": [
+    "0-8s: @ganga speaks, confident.",
+    "8-16s: @pratipa answers, unmoved, hands resting on his knees."
+   ],
+   "sound": "Wind; quiet fire crackle.",
+   "dialogue": [
+    {
+     "who": "@ganga",
+     "line": "I desire you, O king, for my husband. Be mine.",
+     "lang": "hi",
+     "lines": "11892-11893"
+    },
+    {
+     "who": "@pratipa",
+     "line": "I never go in unto women not my own. This is my vow.",
+     "lang": "hi",
+     "lines": "11894-11896"
+    }
+   ],
+   "grade": "B",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "assets": {
+    "megascans": [
+     "MS-366026f1",
+     "MS-08ad30f4",
+     "MS-710d5a75"
+    ],
+    "polyhaven": [
+     "PO-table_mountain_2_puresky"
+    ],
+    "freesound": [
+     "FS-510767"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "11891-11901",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E02-03-04",
+   "scene": "sc03",
+   "dur": 15,
+   "chars": [
+    "@pratipa",
+    "@ganga"
+   ],
+   "beat": "twist",
+   "shot_type": "two_shot",
+   "panel": "daughter_in_law",
+   "camera": "Two-shot, 50mm, slow push-in",
+   "lens_mm": 50,
+   "camera_move": "slow push-in",
+   "action": "The right lap is for daughters and daughters-in-law, he says: be my son's wife.",
+   "frame": "Two-shot: @pratipa gestures to his right thigh where she sits; @ganga looks down at it, then back at him, a slow smile.",
+   "motion": [
+    "0-8s: @pratipa explains the right and the left lap.",
+    "8-15s: @ganga accepts with a small bow of the head."
+   ],
+   "sound": "Drone holds.",
+   "dialogue": [
+    {
+     "who": "@pratipa",
+     "line": "The right thigh is the seat of daughters and daughters-in-law. Be my son's wife.",
+     "lang": "hi",
+     "lines": "11902-11905"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "assets": {
+    "megascans": [
+     "MS-366026f1",
+     "MS-08ad30f4",
+     "MS-710d5a75"
+    ],
+    "polyhaven": [
+     "PO-table_mountain_2_puresky"
+    ],
+    "freesound": [
+     "FS-711106"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "11901-11910",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E02-03-05",
+   "scene": "sc03",
+   "dur": 14,
+   "chars": [
+    "@ganga"
+   ],
+   "beat": "resolution",
+   "shot_type": "hero_closeup",
+   "panel": "the_first_condition",
+   "camera": "Close-up, 85mm, locked",
+   "lens_mm": 85,
+   "camera_move": "locked",
+   "action": "Her one condition: the son must never judge what she does. Then she is gone.",
+   "frame": "Close-up of @ganga, silver light on her face from the water below; she speaks; then the frame holds on the empty boulder as ripples fade.",
+   "motion": [
+    "0-9s: @ganga states her condition.",
+    "9-14s: she dissolves into water-light; empty boulder, ripples."
+   ],
+   "sound": "A single bell; water settles.",
+   "dialogue": [
+    {
+     "who": "@ganga",
+     "line": "When I am your son's wife, he shall not judge my acts.",
+     "lang": "hi",
+     "lines": "11915-11916"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "assets": {
+    "megascans": [
+     "MS-366026f1",
+     "MS-08ad30f4",
+     "MS-710d5a75"
+    ],
+    "polyhaven": [
+     "PO-table_mountain_2_puresky"
+    ],
+    "freesound": [
+     "FS-671260",
+     "FS-387912"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "11915-11925",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E02-04-01",
+   "scene": "sc04",
+   "dur": 12,
+   "chars": [
+    "@pratipa"
+   ],
+   "beat": "transition",
+   "shot_type": "establishing_wide",
+   "panel": "hastinapura_dawn",
+   "camera": "Extreme wide, 24mm, slow push-in on the city",
+   "lens_mm": 24,
+   "camera_move": "slow push-in",
+   "action": "Years pass: Hastinapura, where the old king and his wife have at last a son.",
+   "frame": "Hastinapura at dawn: white terraces stacked on a hill above the river, pastel haze, a framed foreground of flowering kadamba branches.",
+   "motion": [
+    "0-12s: slow push-in, birds cross, haze lifts."
+   ],
+   "sound": "Dawn birds, a far conch for the birth.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "ai",
+   "route_note": "City establishing plate: image-to-video from our Unreal L_Hastinapur render (white marble re-skin). No figures in the AI layer.",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "assets": {
+    "ambientcg": [
+     "AM-Marble016"
+    ],
+    "freesound": [
+     "FS-614404",
+     "FS-693727"
+    ],
+    "built": [
+     "HST-palace",
+     "HST-throne_hall"
+    ],
+    "planned": [
+     "PLAN-036"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "11929-11934",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E02-04-02",
+   "scene": "sc04",
+   "dur": 15,
+   "chars": [
+    "@pratipa",
+    "@shantanu"
+   ],
+   "beat": "setup",
+   "shot_type": "two_shot",
+   "panel": "pratipas_command",
+   "camera": "Two-shot, 50mm, locked",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "The grown @shantanu kneels; @pratipa tells him of the celestial woman and commands: accept her, and never ask who she is.",
+   "frame": "Palace court in white marble, morning light through pillars. @pratipa, white-haired, seated LEFT; @shantanu kneeling RIGHT facing him, young, broad-shouldered.",
+   "motion": [
+    "0-15s: @pratipa speaks with one hand on his son's head; @shantanu listens."
+   ],
+   "sound": "Palace hush, a dove.",
+   "dialogue": [
+    {
+     "who": "@pratipa",
+     "line": "If she asks you for children, take her as your wife. Ask not who she is, nor judge her acts.",
+     "lang": "hi",
+     "lines": "11937-11941"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "assets": {
+    "ambientcg": [
+     "AM-Marble016"
+    ],
+    "freesound": [
+     "FS-614404"
+    ],
+    "built": [
+     "HST-palace",
+     "HST-throne_hall"
+    ],
+    "planned": [
+     "PLAN-036"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "11936-11941",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E02-04-03",
+   "scene": "sc04",
+   "dur": 14,
+   "chars": [
+    "@pratipa",
+    "@shantanu"
+   ],
+   "beat": "resolution",
+   "shot_type": "medium",
+   "panel": "pratipa_retires",
+   "camera": "Medium wide, 35mm, slow pull-back",
+   "lens_mm": 35,
+   "camera_move": "slow pull-back",
+   "action": "@pratipa installs @shantanu on the throne and walks out to the woods.",
+   "frame": "Throne hall: @shantanu seated on a low carved throne; @pratipa in bark cloth walking away down the colonnade toward bright daylight.",
+   "motion": [
+    "0-7s: @pratipa lays the crown cloth on his son's shoulders.",
+    "7-14s: he turns and walks into the light; camera pulls back."
+   ],
+   "sound": "Single conch, footsteps on stone fading.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "assets": {
+    "ambientcg": [
+     "AM-Marble016"
+    ],
+    "freesound": [
+     "FS-693727"
+    ],
+    "mixamo": [
+     "MX-Pro_Melee_Axe_Pack_zip_unarmed_walk_forw"
+    ],
+    "built": [
+     "HST-palace",
+     "HST-throne_hall"
+    ],
+    "planned": [
+     "PLAN-036"
+    ],
+    "india_pack": [
+     "sabha_throne",
+     "shankha"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "11941-11943",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E02-04-04",
+   "scene": "sc04",
+   "dur": 14,
+   "chars": [
+    "@shantanu"
+   ],
+   "beat": "transition",
+   "shot_type": "wide_action",
+   "panel": "king_on_the_hunt",
+   "camera": "Wide tracking, 35mm, alongside the chariot",
+   "lens_mm": 35,
+   "camera_move": "tracking",
+   "action": "King @shantanu, splendid as Indra, takes to hunting and spends his days in the woods.",
+   "frame": "@shantanu in a light two-horse hunting chariot on a forest road, bow in hand, deer bounding off-frame; dust in gold shafts of light.",
+   "motion": [
+    "0-14s: track alongside; he draws and looses one arrow off-frame."
+   ],
+   "sound": "Horse hooves, wooden wheels, bowstring.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "assets": {
+    "megascans": [
+     "MS-891ec864",
+     "MS-7df9d5b8"
+    ],
+    "polyhaven": [
+     "PO-river_walk_1"
+    ],
+    "freesound": [
+     "FS-480042",
+     "FS-534940"
+    ],
+    "mixamo": [
+     "MX-Pro_Longbow_Pack_zip_standing_draw_arrow"
+    ],
+    "built": [
+     "HST-ghat_steps",
+     "HST-royal_chariot"
+    ],
+    "india_pack": [
+     "ratha",
+     "quiver"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "11943-11946",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E02-05-01",
+   "scene": "sc05",
+   "dur": 16,
+   "chars": [],
+   "beat": "transition",
+   "shot_type": "water",
+   "panel": "ganga_bank_wide",
+   "camera": "Extreme wide, 24mm, slow push-in over the water",
+   "lens_mm": 24,
+   "camera_move": "slow push-in",
+   "action": "The Ganga at the edge of the royal forest, a place where Siddhas and Charanas come.",
+   "frame": "Broad jade-green river at late afternoon, mist on the water, white sand banks with kasha grass in silver bloom, a great banyan whose roots reach the water. Cranes cross. No figures.",
+   "motion": [
+    "0-16s: slow push-in over the water toward the banyan; mist drifts left to right."
+   ],
+   "sound": "River, cranes, wind in grass.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "ai",
+   "route_note": "River and bank plate (water): image-to-video from our Unreal L_Ganga render (depth + first frame). Banyan hero tree is 3D and composited.",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "assets": {
+    "megascans": [
+     "MS-891ec864",
+     "MS-7df9d5b8"
+    ],
+    "polyhaven": [
+     "PO-river_walk_1"
+    ],
+    "freesound": [
+     "FS-251655",
+     "FS-614404"
+    ],
+    "built": [
+     "HST-ghat_steps"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "11946-11948",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E02-05-02",
+   "scene": "sc05",
+   "dur": 16,
+   "chars": [
+    "@shantanu"
+   ],
+   "beat": "setup",
+   "shot_type": "medium",
+   "panel": "shantanu_sees",
+   "camera": "Medium, 50mm, slow push-in",
+   "lens_mm": 50,
+   "camera_move": "slow push-in",
+   "action": "Walking the bank, @shantanu stops: a maiden of blazing beauty stands at the water.",
+   "frame": "@shantanu LEFT among the banyan roots, bow lowered, turning toward the river; light off the water flickers on his face.",
+   "motion": [
+    "0-8s: he walks, scanning for the deer.",
+    "8-16s: he stops; his breath catches."
+   ],
+   "sound": "River close; his footsteps on wet sand stop.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "assets": {
+    "megascans": [
+     "MS-891ec864",
+     "MS-7df9d5b8"
+    ],
+    "polyhaven": [
+     "PO-river_walk_1"
+    ],
+    "freesound": [
+     "FS-251655",
+     "FS-252802"
+    ],
+    "mixamo": [
+     "MX-Pro_Melee_Axe_Pack_zip_unarmed_walk_forw"
+    ],
+    "built": [
+     "HST-ghat_steps"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "11946-11953",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E02-05-03",
+   "scene": "sc05",
+   "dur": 16,
+   "chars": [
+    "@ganga"
+   ],
+   "beat": "reveal",
+   "shot_type": "hero_closeup",
+   "panel": "ganga_on_the_bank",
+   "camera": "Close-up, 85mm, locked",
+   "lens_mm": 85,
+   "camera_move": "locked",
+   "action": "@ganga in human form: pearl teeth, celestial ornaments, a garment fine as lotus filaments.",
+   "frame": "@ganga RIGHT, river behind her, in a draped sari of fine translucent white silk woven with pale aquamarine threads (the lotus-filament sheen), pearl and gold ornaments, long loose black hair threaded with pearls; she turns her head toward camera-left.",
+   "motion": [
+    "0-16s: she turns slowly; mist passes between them; a faint smile."
+   ],
+   "sound": "Soft harmonic tone, river.",
+   "dialogue": [],
+   "grade": "S",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "assets": {
+    "megascans": [
+     "MS-891ec864",
+     "MS-7df9d5b8"
+    ],
+    "polyhaven": [
+     "PO-river_walk_1"
+    ],
+    "freesound": [
+     "FS-436421"
+    ],
+    "built": [
+     "HST-ghat_steps"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "11948-11951",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E02-05-04",
+   "scene": "sc05",
+   "dur": 16,
+   "chars": [
+    "@shantanu",
+    "@ganga"
+   ],
+   "beat": "reaction",
+   "shot_type": "two_shot",
+   "panel": "the_gaze",
+   "camera": "Two-shot profile, 50mm, locked",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "They gaze and gaze; neither can look away.",
+   "frame": "Profile two-shot across the sand: @shantanu LEFT facing right, @ganga RIGHT facing left, the banyan roots framing them like pillars.",
+   "motion": [
+    "0-16s: both hold the look; the wind moves her cloth and the kasha grass."
+   ],
+   "sound": "Only wind and water.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "assets": {
+    "megascans": [
+     "MS-891ec864",
+     "MS-7df9d5b8"
+    ],
+    "polyhaven": [
+     "PO-river_walk_1"
+    ],
+    "freesound": [
+     "FS-711106"
+    ],
+    "built": [
+     "HST-ghat_steps"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "11952-11957",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E02-05-05",
+   "scene": "sc05",
+   "dur": 16,
+   "chars": [
+    "@shantanu"
+   ],
+   "beat": "twist",
+   "shot_type": "hero_closeup",
+   "panel": "shantanu_asks",
+   "camera": "Close-up, 85mm, slow push-in",
+   "lens_mm": 85,
+   "camera_move": "slow push-in",
+   "action": "Goddess, Danava, Gandharva, Apsara, Yaksha or Naga, or human, he asks her to be his wife.",
+   "frame": "@shantanu in close-up, gold sun on one side, cool river light on the other.",
+   "motion": [
+    "0-16s: he speaks, softly and in a rush; push-in."
+   ],
+   "sound": "Drone low under the line.",
+   "dialogue": [
+    {
+     "who": "@shantanu",
+     "line": "Be you goddess or Gandharva, Apsara or human, I ask you to be my wife.",
+     "lang": "hi",
+     "lines": "11958-11961"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "assets": {
+    "megascans": [
+     "MS-891ec864",
+     "MS-7df9d5b8"
+    ],
+    "polyhaven": [
+     "PO-river_walk_1"
+    ],
+    "freesound": [
+     "FS-251655"
+    ],
+    "built": [
+     "HST-ghat_steps"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "11957-11961",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E02-06-01",
+   "scene": "sc06",
+   "dur": 18,
+   "chars": [
+    "@ganga"
+   ],
+   "beat": "setup",
+   "shot_type": "hero_closeup",
+   "panel": "gangas_condition",
+   "camera": "Close-up, 85mm, locked",
+   "lens_mm": 85,
+   "camera_move": "locked",
+   "action": "Remembering her promise to the Vasus, @ganga gives her condition.",
+   "frame": "@ganga in close-up RIGHT, silver light from the river beneath her chin; her eyes serious now.",
+   "motion": [
+    "0-18s: she speaks the condition slowly, one clause at a time."
+   ],
+   "sound": "River hushes; a single sustained note.",
+   "dialogue": [
+    {
+     "who": "@ganga",
+     "line": "I shall be your wife. But you must not interfere with anything I do, pleasing or not.",
+     "lang": "hi",
+     "lines": "11977-11979"
+    },
+    {
+     "who": "@ganga",
+     "line": "Nor ever speak to me unkindly. The moment you do, I leave you.",
+     "lang": "hi",
+     "lines": "11979-11981"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "assets": {
+    "megascans": [
+     "MS-891ec864",
+     "MS-7df9d5b8"
+    ],
+    "polyhaven": [
+     "PO-river_walk_1"
+    ],
+    "freesound": [
+     "FS-436421"
+    ],
+    "built": [
+     "HST-ghat_steps"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "11973-11981",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E02-06-02",
+   "scene": "sc06",
+   "dur": 12,
+   "chars": [
+    "@shantanu"
+   ],
+   "beat": "twist",
+   "shot_type": "hero_closeup",
+   "panel": "be_it_so",
+   "camera": "Close-up, 85mm, locked",
+   "lens_mm": 85,
+   "camera_move": "locked",
+   "action": "@shantanu: 'Be it so.'",
+   "frame": "@shantanu in close-up LEFT, a beat of thought, then a nod.",
+   "motion": [
+    "0-6s: he considers.",
+    "6-12s: he answers and smiles."
+   ],
+   "sound": "Silence, then birds return.",
+   "dialogue": [
+    {
+     "who": "@shantanu",
+     "line": "Be it so.",
+     "lang": "hi",
+     "lines": "11982"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "assets": {
+    "megascans": [
+     "MS-891ec864",
+     "MS-7df9d5b8"
+    ],
+    "polyhaven": [
+     "PO-river_walk_1"
+    ],
+    "freesound": [
+     "FS-614404"
+    ],
+    "built": [
+     "HST-ghat_steps"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "11981-11982",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E02-06-03",
+   "scene": "sc06",
+   "dur": 16,
+   "chars": [
+    "@shantanu",
+    "@ganga"
+   ],
+   "beat": "resolution",
+   "shot_type": "medium",
+   "panel": "walk_to_the_city",
+   "camera": "Medium wide, 35mm, slow crane up",
+   "lens_mm": 35,
+   "camera_move": "slow crane up",
+   "action": "She walks with him from the bank toward the chariot and the city.",
+   "frame": "@shantanu and @ganga walking up the sand bank away from camera, hand in hand, the chariot on the road above, Hastinapura's white towers faint across the river.",
+   "motion": [
+    "0-16s: crane up as they walk; the river opens below."
+   ],
+   "sound": "River, hooves stamping, soft drone.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "assets": {
+    "megascans": [
+     "MS-891ec864",
+     "MS-7df9d5b8"
+    ],
+    "polyhaven": [
+     "PO-river_walk_1"
+    ],
+    "freesound": [
+     "FS-251655",
+     "FS-389631"
+    ],
+    "built": [
+     "HST-ghat_steps",
+     "HST-royal_chariot"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "11982-11985",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E02-06-04",
+   "scene": "sc06",
+   "dur": 15,
+   "chars": [
+    "@shantanu",
+    "@ganga"
+   ],
+   "beat": "transition",
+   "shot_type": "medium",
+   "panel": "happy_years",
+   "camera": "Medium, 35mm, slow lateral through a painted montage",
+   "lens_mm": 35,
+   "camera_move": "slow lateral",
+   "action": "Years pass like days: her music and dance, his joy; he never asks her anything.",
+   "frame": "Three painted vignettes dissolving: @ganga dancing on the palace river steps at night with lamps; the two on a terrace in monsoon rain; @shantanu laughing as she plays a vina.",
+   "motion": [
+    "0-5s: dance on the steps.",
+    "5-10s: monsoon terrace.",
+    "10-15s: the vina, his laughter."
+   ],
+   "sound": "Vina and tabla motif, light and warm.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "assets": {
+    "ambientcg": [
+     "AM-Marble016"
+    ],
+    "freesound": [
+     "FS-754070"
+    ],
+    "built": [
+     "HST-palace",
+     "HST-throne_hall"
+    ],
+    "planned": [
+     "PLAN-036"
+    ],
+    "india_pack": [
+     "deepam",
+     "ghat_steps"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "11985-11997",
+    "verdict": "dramatised"
+   }
+  },
+  {
+   "id": "E02-06-05",
+   "scene": "sc06",
+   "dur": 14,
+   "chars": [
+    "@shantanu"
+   ],
+   "beat": "transition",
+   "shot_type": "establishing_wide",
+   "panel": "seasons_timelapse",
+   "camera": "Extreme wide, 24mm, locked time-lapse",
+   "lens_mm": 24,
+   "camera_move": "locked",
+   "action": "Months, seasons and years roll on without his knowing.",
+   "frame": "The banyan and the river in one locked frame; sky and season change across it: spring, summer haze, monsoon, autumn clear. A tiny palace on the far bank.",
+   "motion": [
+    "0-14s: time-lapse of light and weather; leaves fall and return."
+   ],
+   "sound": "Seasonal ambience cross-fading: birds, rain, crickets.",
+   "dialogue": [],
+   "grade": "C",
+   "route": "ai",
+   "route_note": "Landscape time-lapse (establishing wide): image-to-video from four of our own Unreal renders of L_Ganga in four seasons, used as key frames. No characters.",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "assets": {
+    "megascans": [
+     "MS-e8afc20b",
+     "MS-c156acca"
+    ],
+    "polyhaven": [
+     "PO-near_the_river_02"
+    ],
+    "freesound": [
+     "FS-614404",
+     "FS-268962"
+    ],
+    "built": [
+     "UE-Fab_Lotus_Swamp"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "11995-11997",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E02-07-01",
+   "scene": "sc07",
+   "dur": 16,
+   "chars": [
+    "@ganga"
+   ],
+   "beat": "hook",
+   "shot_type": "water",
+   "panel": "first_son_dawn",
+   "camera": "Extreme wide, 24mm, locked, dawn",
+   "lens_mm": 24,
+   "camera_move": "locked",
+   "action": "The first son is born. At dawn @ganga carries him to the deep pool.",
+   "frame": "Dawn on the deep pool below the banyan, mist knee-high. @ganga small at the water's edge RIGHT, a bundle of white cloth in her arms, her back to us.",
+   "motion": [
+    "0-16s: she walks into the shallows; the mist parts round her."
+   ],
+   "sound": "River very quiet; one bird; low drone.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "ai",
+   "route_note": "Pool, mist and dawn sky plate (water): image-to-video from our L_Ganga render. Ganga and the bundle are 3D, composited; the release moment is the next 3D shot.",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "assets": {
+    "megascans": [
+     "MS-e8afc20b",
+     "MS-c156acca"
+    ],
+    "polyhaven": [
+     "PO-near_the_river_02"
+    ],
+    "freesound": [
+     "FS-826884",
+     "FS-614404"
+    ],
+    "built": [
+     "UE-Fab_Lotus_Swamp"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "11997-12000",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E02-07-02",
+   "scene": "sc07",
+   "dur": 18,
+   "chars": [
+    "@ganga"
+   ],
+   "beat": "accident",
+   "shot_type": "sacred",
+   "panel": "the_first_release",
+   "camera": "Locked medium on the water, 50mm",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "'This is for your good.' She gives the child to the river; a silver light rises from the water toward the sky.",
+   "frame": "Locked frame on the water surface and @ganga's hands only from the forearms down; she lowers the white bundle to the surface; it sinks as a soft silver light rises in a column and fades upward. No body, no struggle: only cloth, light and rings on the water.",
+   "motion": [
+    "0-6s: her hands lower the bundle.",
+    "6-12s: the water closes; concentric silver rings.",
+    "12-18s: a thin column of light rises out of the frame (2D FX)."
+   ],
+   "sound": "Water closing, then a single high bell as the light rises.",
+   "dialogue": [
+    {
+     "who": "@ganga",
+     "line": "This is for your good.",
+     "lang": "hi",
+     "lines": "12000-12001"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "assets": {
+    "megascans": [
+     "MS-e8afc20b",
+     "MS-c156acca"
+    ],
+    "polyhaven": [
+     "PO-near_the_river_02"
+    ],
+    "freesound": [
+     "FS-387912",
+     "FS-671260"
+    ],
+    "built": [
+     "UE-Fab_Lotus_Swamp",
+     "FX-sacred_ring"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "11999-12001",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E02-07-03",
+   "scene": "sc07",
+   "dur": 14,
+   "chars": [
+    "@shantanu"
+   ],
+   "beat": "reaction",
+   "shot_type": "hero_closeup",
+   "panel": "the_silence",
+   "camera": "Close-up, 85mm, locked",
+   "lens_mm": 85,
+   "camera_move": "locked",
+   "action": "@shantanu on the bank, his mouth opening to speak, and closing. He says nothing, lest she leave him.",
+   "frame": "@shantanu LEFT among banyan roots, half in shadow; jaw tight, fists closing.",
+   "motion": [
+    "0-14s: he starts forward half a step, stops, and lowers his eyes."
+   ],
+   "sound": "His breath; the river.",
+   "dialogue": [],
+   "grade": "S",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "assets": {
+    "megascans": [
+     "MS-891ec864",
+     "MS-7df9d5b8"
+    ],
+    "polyhaven": [
+     "PO-river_walk_1"
+    ],
+    "freesound": [
+     "FS-251655"
+    ],
+    "built": [
+     "HST-ghat_steps"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "12001-12003",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E02-07-04",
+   "scene": "sc07",
+   "dur": 18,
+   "chars": [
+    "@ganga"
+   ],
+   "beat": "transition",
+   "shot_type": "sacred",
+   "panel": "five_more_sons",
+   "camera": "Locked wide, 35mm, same set-up five times",
+   "lens_mm": 35,
+   "camera_move": "locked",
+   "action": "Again and again: the same walk to the water, under different skies, five more times.",
+   "frame": "One locked frame of the pool and banyan, repeated: summer haze, monsoon rain, autumn gold, winter mist, spring blossom. Each time @ganga at the water's edge, each time one rising light.",
+   "motion": [
+    "0-18s: five 3.5 s repeats with a hard cut on each; a light rises at the end of each."
+   ],
+   "sound": "Five bell tones, each a little lower.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "assets": {
+    "megascans": [
+     "MS-e8afc20b",
+     "MS-c156acca"
+    ],
+    "polyhaven": [
+     "PO-near_the_river_02"
+    ],
+    "freesound": [
+     "FS-671260",
+     "FS-376828"
+    ],
+    "built": [
+     "UE-Fab_Lotus_Swamp"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "11999-12003",
+    "verdict": "dramatised"
+   }
+  },
+  {
+   "id": "E02-07-05",
+   "scene": "sc07",
+   "dur": 15,
+   "chars": [],
+   "beat": "transition",
+   "shot_type": "sky",
+   "panel": "seven_lights",
+   "camera": "Wide, 28mm, slow tilt up",
+   "lens_mm": 28,
+   "camera_move": "slow tilt up",
+   "action": "Seven lights in the night sky above the river, the Vasus going home.",
+   "frame": "Night sky over the river: seven calm points of light in a row above the banyan, an eighth place empty.",
+   "motion": [
+    "0-15s: tilt up from the dark water to the seven lights; they pulse once together."
+   ],
+   "sound": "Night insects, a held drone.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Night sky and river plate: image-to-video from our painted key frame; the seven lights are our 2D FX layer on top.",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "assets": {
+    "megascans": [
+     "MS-e8afc20b",
+     "MS-c156acca"
+    ],
+    "polyhaven": [
+     "PO-near_the_river_02"
+    ],
+    "freesound": [
+     "FS-268962"
+    ],
+    "built": [
+     "UE-Fab_Lotus_Swamp"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "12001, 12014-12022",
+    "verdict": "dramatised"
+   }
+  },
+  {
+   "id": "E02-07-06",
+   "scene": "sc07",
+   "dur": 14,
+   "chars": [
+    "@shantanu",
+    "@ganga"
+   ],
+   "beat": "setup",
+   "shot_type": "two_shot",
+   "panel": "the_kept_silence",
+   "camera": "Two-shot, 50mm, locked",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "In the palace, @ganga laughs and plays as before; @shantanu cannot meet her eyes.",
+   "frame": "Palace chamber by lamplight: @ganga RIGHT, bright and easy; @shantanu LEFT turned half away, staring at the lamp.",
+   "motion": [
+    "0-14s: she touches his shoulder; he does not turn."
+   ],
+   "sound": "Lamp flame, a distant vina, silence between them.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "assets": {
+    "ambientcg": [
+     "AM-Marble016"
+    ],
+    "freesound": [
+     "FS-510767"
+    ],
+    "built": [
+     "HST-palace",
+     "HST-throne_hall"
+    ],
+    "planned": [
+     "PLAN-036"
+    ],
+    "india_pack": [
+     "deepam"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "12001-12003",
+    "verdict": "dramatised"
+   }
+  },
+  {
+   "id": "E02-08-01",
+   "scene": "sc08",
+   "dur": 14,
+   "chars": [
+    "@ganga",
+    "@shantanu"
+   ],
+   "beat": "hook",
+   "shot_type": "establishing_wide",
+   "panel": "eighth_child_dusk",
+   "camera": "Extreme wide, 24mm, slow push-in, dusk",
+   "lens_mm": 24,
+   "camera_move": "slow push-in",
+   "action": "The eighth child. At dusk @ganga walks to the water, smiling.",
+   "frame": "Dusk, orange sky behind the banyan, river mist; @ganga RIGHT at the water with the bundle; @shantanu following far behind LEFT.",
+   "motion": [
+    "0-14s: slow push-in; she walks into the shallows."
+   ],
+   "sound": "Low drone, crows going home.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "ai",
+   "route_note": "Dusk sky and river plate: image-to-video from our L_Ganga render. Both figures 3D, composited.",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "assets": {
+    "megascans": [
+     "MS-e8afc20b",
+     "MS-c156acca"
+    ],
+    "polyhaven": [
+     "PO-near_the_river_02"
+    ],
+    "freesound": [
+     "FS-251655",
+     "FS-661261"
+    ],
+    "built": [
+     "UE-Fab_Lotus_Swamp"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "12003-12005",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E02-08-02",
+   "scene": "sc08",
+   "dur": 14,
+   "chars": [
+    "@shantanu"
+   ],
+   "beat": "action",
+   "shot_type": "action",
+   "panel": "shantanu_runs",
+   "camera": "Medium, 35mm, fast push-in as he runs",
+   "lens_mm": 35,
+   "camera_move": "fast push-in",
+   "action": "@shantanu runs into the shallows after her.",
+   "frame": "@shantanu splashing through knee-deep water LEFT to RIGHT, robe darkening with water, one hand reaching.",
+   "motion": [
+    "0-8s: he runs; spray.",
+    "8-14s: he stops an arm's length from her."
+   ],
+   "sound": "Splashing, hard breath, drone rising.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "assets": {
+    "megascans": [
+     "MS-e8afc20b",
+     "MS-c156acca"
+    ],
+    "polyhaven": [
+     "PO-near_the_river_02"
+    ],
+    "freesound": [
+     "FS-826884"
+    ],
+    "mixamo": [
+     "MX-Pro_Melee_Axe_Pack_zip_unarmed_walk_forw"
+    ],
+    "built": [
+     "UE-Fab_Lotus_Swamp"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "12004-12006",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E02-08-03",
+   "scene": "sc08",
+   "dur": 18,
+   "chars": [
+    "@shantanu"
+   ],
+   "beat": "climax",
+   "shot_type": "hero_closeup",
+   "panel": "kill_it_not",
+   "camera": "Close-up, 85mm, locked",
+   "lens_mm": 85,
+   "camera_move": "locked",
+   "action": "He breaks his promise: 'Kill it not! Who are you? Why do you kill your own children?'",
+   "frame": "@shantanu in close-up, wet, sorrowful and fierce at once, dusk orange on his face.",
+   "motion": [
+    "0-18s: he speaks; voice cracking on the last line."
+   ],
+   "sound": "Silence under the voice; one drum hit at the end.",
+   "dialogue": [
+    {
+     "who": "@shantanu",
+     "line": "Kill it not! Who are you, and whose? Why do you kill your own children?",
+     "lang": "hi",
+     "lines": "12006-12007"
+    },
+    {
+     "who": "@shantanu",
+     "line": "Murderess of your sons, the load of your sins is great!",
+     "lang": "hi",
+     "lines": "12007-12008"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "assets": {
+    "megascans": [
+     "MS-e8afc20b",
+     "MS-c156acca"
+    ],
+    "polyhaven": [
+     "PO-near_the_river_02"
+    ],
+    "freesound": [
+     "FS-624844"
+    ],
+    "built": [
+     "UE-Fab_Lotus_Swamp"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "12005-12008",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E02-08-04",
+   "scene": "sc08",
+   "dur": 16,
+   "chars": [
+    "@ganga"
+   ],
+   "beat": "reveal",
+   "shot_type": "sacred",
+   "panel": "i_am_ganga",
+   "camera": "Locked symmetrical medium, 35mm",
+   "lens_mm": 35,
+   "camera_move": "locked",
+   "action": "She turns. The human woman becomes the river goddess: 'I am Ganga, the daughter of Jahnu.'",
+   "frame": "@ganga centred, water rising behind her in a silver arch, her white robe now flowing like water, a crescent of light behind her head; the bundle safe in her arms.",
+   "motion": [
+    "0-6s: she turns to face him.",
+    "6-16s: the river rises behind her in a still arch of light; she speaks."
+   ],
+   "sound": "Water rising, a deep harmonic chord.",
+   "dialogue": [
+    {
+     "who": "@ganga",
+     "line": "I shall not destroy this child. But by our agreement, my stay with you is at an end.",
+     "lang": "hi",
+     "lines": "12010-12011"
+    },
+    {
+     "who": "@ganga",
+     "line": "I am Ganga, the daughter of Jahnu.",
+     "lang": "hi",
+     "lines": "12011-12012"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "assets": {
+    "megascans": [
+     "MS-e8afc20b",
+     "MS-c156acca"
+    ],
+    "polyhaven": [
+     "PO-near_the_river_02"
+    ],
+    "freesound": [
+     "FS-760050",
+     "FS-436421"
+    ],
+    "built": [
+     "UE-Fab_Lotus_Swamp",
+     "FX-sacred_ring"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "12008-12013",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E02-08-05",
+   "scene": "sc08",
+   "dur": 14,
+   "chars": [
+    "@ganga",
+    "@shantanu"
+   ],
+   "beat": "twist",
+   "shot_type": "over_shoulder",
+   "panel": "gangadatta",
+   "camera": "Over-the-shoulder from Shantanu onto Ganga, 50mm",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "The seven were the Vasus under a curse; she set them free. 'Rear this child of rigid vows. Call him Gangadatta.'",
+   "frame": "OTS past @shantanu's wet shoulder (LEFT) onto @ganga (RIGHT) holding the child out a little toward him, then drawing it back to her breast.",
+   "motion": [
+    "0-14s: she speaks; at the name she looks down at the child."
+   ],
+   "sound": "Drone, river.",
+   "dialogue": [
+    {
+     "who": "@ganga",
+     "line": "The eight Vasus were cursed to be born as men. I have freed them.",
+     "lang": "hi",
+     "lines": "12014-12022"
+    },
+    {
+     "who": "@ganga",
+     "line": "Rear this child of rigid vows. Let him be called Gangadatta.",
+     "lang": "hi",
+     "lines": "12023-12025"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "assets": {
+    "megascans": [
+     "MS-e8afc20b",
+     "MS-c156acca"
+    ],
+    "polyhaven": [
+     "PO-near_the_river_02"
+    ],
+    "freesound": [
+     "FS-251655"
+    ],
+    "built": [
+     "UE-Fab_Lotus_Swamp"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "12013-12025",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E02-08-06",
+   "scene": "sc08",
+   "dur": 14,
+   "chars": [
+    "@ganga"
+   ],
+   "beat": "resolution",
+   "shot_type": "insert",
+   "panel": "eighth_hand",
+   "camera": "Insert, 100mm, locked",
+   "lens_mm": 100,
+   "camera_move": "locked",
+   "action": "The eighth child's small hand closes on her finger.",
+   "frame": "Insert: the infant's hand inside white cloth, gripping @ganga's finger; a faint white-gold glow in the palm (the eighth flame from scene 2).",
+   "motion": [
+    "0-14s: the hand grips; the glow pulses once."
+   ],
+   "sound": "One soft bell, held.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "assets": {
+    "megascans": [
+     "MS-e8afc20b",
+     "MS-c156acca"
+    ],
+    "polyhaven": [
+     "PO-near_the_river_02"
+    ],
+    "freesound": [
+     "FS-671260"
+    ],
+    "built": [
+     "UE-Fab_Lotus_Swamp"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "12023-12025",
+    "verdict": "dramatised"
+   }
+  },
+  {
+   "id": "E02-09-01",
+   "scene": "sc09",
+   "dur": 12,
+   "chars": [
+    "@shantanu",
+    "@ganga"
+   ],
+   "beat": "setup",
+   "shot_type": "two_shot",
+   "panel": "santanu_asks_why",
+   "camera": "Two-shot, 50mm, locked",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "@shantanu asks: what was the Vasus' fault, and who is Apava?",
+   "frame": "@shantanu LEFT on the sand, @ganga RIGHT in the shallows with the child; dusk going blue.",
+   "motion": [
+    "0-12s: he asks; she looks toward the north."
+   ],
+   "sound": "River, crickets begin.",
+   "dialogue": [
+    {
+     "who": "@shantanu",
+     "line": "What was the fault of the Vasus? Who was Apava, through whose curse they were born among men?",
+     "lang": "hi",
+     "lines": "12037-12039"
+    }
+   ],
+   "grade": "B",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "assets": {
+    "megascans": [
+     "MS-e8afc20b",
+     "MS-c156acca"
+    ],
+    "polyhaven": [
+     "PO-near_the_river_02"
+    ],
+    "freesound": [
+     "FS-268962"
+    ],
+    "built": [
+     "UE-Fab_Lotus_Swamp"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "12037-12041",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E02-09-02",
+   "scene": "sc09",
+   "dur": 16,
+   "chars": [
+    "@vasishtha"
+   ],
+   "beat": "transition",
+   "shot_type": "establishing_wide",
+   "panel": "meru_asylum",
+   "camera": "Extreme wide, 24mm, slow push-in (painted flashback)",
+   "lens_mm": 24,
+   "camera_move": "slow push-in",
+   "action": "Vasishtha's asylum on the breast of Meru, flowers of every season, and Nandini the cow of plenty grazing with her calf.",
+   "frame": "Painted flashback: a high mountain meadow of flowers on the slope of Meru, a small thatched asylum, @vasishtha tiny at his fire, a white cow and calf grazing in the foreground.",
+   "motion": [
+    "0-16s: slow push-in over the flowers; the painted layers part."
+   ],
+   "sound": "Mountain birds, a cow's bell, Ganga VO.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Painted meadow and mountain plate (establishing wide): image-to-video from our own painted key frame. Vasishtha, the asylum and Nandini are 3D, composited.",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "assets": {
+    "megascans": [
+     "MS-366026f1",
+     "MS-08ad30f4",
+     "MS-710d5a75"
+    ],
+    "polyhaven": [
+     "PO-table_mountain_2_puresky"
+    ],
+    "freesound": [
+     "FS-514734",
+     "FS-614404"
+    ],
+    "india_pack": [
+     "thatched_hut",
+     "havan_kund"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "12045-12063",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E02-09-03",
+   "scene": "sc09",
+   "dur": 16,
+   "chars": [
+    "@dyu",
+    "@dyu_wife"
+   ],
+   "beat": "accident",
+   "shot_type": "two_shot",
+   "panel": "dyus_wife_asks",
+   "camera": "Two-shot, 50mm, slow push-in (painted flashback)",
+   "lens_mm": 50,
+   "camera_move": "slow push-in",
+   "action": "@dyu's wife sees Nandini and asks him to take the cow for her friend Jitavati.",
+   "frame": "@dyu_wife RIGHT pointing at the white cow off-frame LEFT; @dyu beside her, hesitating, then nodding; the other Vasus behind them in a loose group.",
+   "motion": [
+    "0-8s: she points and asks.",
+    "8-16s: @dyu looks at the cow, then gives in."
+   ],
+   "sound": "Birds, a light flute phrase.",
+   "dialogue": [
+    {
+     "who": "@dyu_wife",
+     "line": "Bring me that cow, for my friend Jitavati, so she alone on earth may be free of age and disease.",
+     "lang": "hi",
+     "lines": "12083-12090"
+    }
+   ],
+   "grade": "B",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "assets": {
+    "megascans": [
+     "MS-366026f1",
+     "MS-08ad30f4",
+     "MS-710d5a75"
+    ],
+    "polyhaven": [
+     "PO-table_mountain_2_puresky"
+    ],
+    "freesound": [
+     "FS-614404"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "12067-12091",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E02-09-04",
+   "scene": "sc09",
+   "dur": 16,
+   "chars": [
+    "@dyu"
+   ],
+   "beat": "action",
+   "shot_type": "wide_action",
+   "panel": "the_theft",
+   "camera": "Wide tracking, 35mm (painted flashback)",
+   "lens_mm": 35,
+   "camera_move": "tracking",
+   "action": "The Vasus lead Nandini and her calf away.",
+   "frame": "@dyu leading the white cow by a garland rope down the flowered slope RIGHT to LEFT, the other Vasus following, glancing back at the empty asylum.",
+   "motion": [
+    "0-16s: track with them; the calf trots behind; the asylum recedes."
+   ],
+   "sound": "Cow bell receding, hurried footsteps on grass.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "assets": {
+    "megascans": [
+     "MS-366026f1",
+     "MS-08ad30f4",
+     "MS-710d5a75"
+    ],
+    "polyhaven": [
+     "PO-table_mountain_2_puresky"
+    ],
+    "freesound": [
+     "FS-514734",
+     "FS-252802"
+    ],
+    "mixamo": [
+     "MX-Pro_Melee_Axe_Pack_zip_unarmed_walk_forw"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "12091-12096",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E02-09-05",
+   "scene": "sc09",
+   "dur": 16,
+   "chars": [
+    "@vasishtha"
+   ],
+   "beat": "climax",
+   "shot_type": "hero_closeup",
+   "panel": "apavas_curse",
+   "camera": "Close-up, 85mm, slow push-in (painted flashback)",
+   "lens_mm": 85,
+   "camera_move": "slow push-in",
+   "action": "Returning with fruit, Apava finds the cow gone, sees the theft in his mind, and curses the Vasus; Dyu, who did it, must live long on earth, childless.",
+   "frame": "@vasishtha in close-up, a basket of fruit at his feet, eyes closed in vision, then opening hard; the air darkens around him.",
+   "motion": [
+    "0-8s: he sees in vision; push-in.",
+    "8-16s: he speaks the curse; the painted sky behind him darkens."
+   ],
+   "sound": "Thunder far off, then silence for the curse.",
+   "dialogue": [
+    {
+     "who": "@vasishtha",
+     "line": "Because the Vasus have stolen my cow, they shall be born on earth.",
+     "lang": "hi",
+     "lines": "12105-12107"
+    },
+    {
+     "who": "@vasishtha",
+     "line": "Dyu, for whose deed they are cursed, shall dwell long on earth, and shall not beget children.",
+     "lang": "hi",
+     "lines": "12120-12124"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "assets": {
+    "megascans": [
+     "MS-366026f1",
+     "MS-08ad30f4",
+     "MS-710d5a75"
+    ],
+    "polyhaven": [
+     "PO-table_mountain_2_puresky"
+    ],
+    "freesound": [
+     "FS-376828"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "12100-12126",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E02-09-06",
+   "scene": "sc09",
+   "dur": 14,
+   "chars": [
+    "@ganga",
+    "@shantanu"
+   ],
+   "beat": "resolution",
+   "shot_type": "medium",
+   "panel": "ganga_departs",
+   "camera": "Medium wide, 35mm, slow pull-back",
+   "lens_mm": 35,
+   "camera_move": "slow pull-back",
+   "action": "Back on the bank: @ganga walks into the river with the child and is gone. @shantanu alone on the sand.",
+   "frame": "Blue dusk: @ganga RIGHT stepping into deep water with the child, the river closing over her in a soft glow; @shantanu LEFT, small, alone among the banyan roots.",
+   "motion": [
+    "0-8s: she goes under in a silver glow.",
+    "8-14s: pull back: the empty river, the lone king."
+   ],
+   "sound": "River swallows the sound; one bell; silence.",
+   "dialogue": [
+    {
+     "who": "@vyasa",
+     "line": "The child was named both Gangeya and Devavrata. The king went home with a sorrowful heart.",
+     "lang": "hi",
+     "lines": "12140-12147"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "assets": {
+    "megascans": [
+     "MS-e8afc20b",
+     "MS-c156acca"
+    ],
+    "polyhaven": [
+     "PO-near_the_river_02"
+    ],
+    "freesound": [
+     "FS-251655",
+     "FS-671260"
+    ],
+    "built": [
+     "UE-Fab_Lotus_Swamp"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "12139-12146",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E02-10-01",
+   "scene": "sc10",
+   "dur": 14,
+   "chars": [
+    "@shantanu"
+   ],
+   "beat": "transition",
+   "shot_type": "medium",
+   "panel": "santanu_reign",
+   "camera": "Medium, 35mm, slow lateral through a painted montage",
+   "lens_mm": 35,
+   "camera_move": "slow lateral",
+   "action": "Santanu's long just reign: no creature slain needlessly, kings sleeping in peace.",
+   "frame": "Three painted vignettes: @shantanu at a sacrifice; deer grazing unafraid by a royal road; a river village asleep under stars.",
+   "motion": [
+    "0-14s: three dissolves, slow lateral drift."
+   ],
+   "sound": "Warm drone, distant chant, Narrator VO.",
+   "dialogue": [
+    {
+     "who": "@vyasa",
+     "line": "While Santanu ruled, no deer, boar or bird was needlessly slain.",
+     "lang": "hi",
+     "lines": "12194-12196"
+    }
+   ],
+   "grade": "C",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "assets": {
+    "ambientcg": [
+     "AM-Marble016"
+    ],
+    "freesound": [
+     "FS-553453"
+    ],
+    "built": [
+     "HST-palace",
+     "HST-throne_hall"
+    ],
+    "planned": [
+     "PLAN-036"
+    ],
+    "india_pack": [
+     "havan_kund"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "12161-12205",
+    "verdict": "dramatised"
+   }
+  },
+  {
+   "id": "E02-10-02",
+   "scene": "sc10",
+   "dur": 13,
+   "chars": [
+    "@shantanu"
+   ],
+   "beat": "setup",
+   "shot_type": "wide_action",
+   "panel": "river_shallow",
+   "camera": "Wide tracking, 35mm",
+   "lens_mm": 35,
+   "camera_move": "tracking",
+   "action": "Chasing a deer he has wounded, @shantanu reaches the Ganga and sees it has gone shallow.",
+   "frame": "@shantanu LEFT on foot along a narrow stretch of the river, bow in hand; the water strangely low over pale stones, fish flapping in thin pools.",
+   "motion": [
+    "0-7s: he runs along the bank.",
+    "7-13s: he stops, looking at the low water."
+   ],
+   "sound": "Footsteps, then the river's sound oddly faint.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "assets": {
+    "megascans": [
+     "MS-891ec864",
+     "MS-7df9d5b8"
+    ],
+    "polyhaven": [
+     "PO-river_walk_1"
+    ],
+    "freesound": [
+     "FS-252802",
+     "FS-132048"
+    ],
+    "mixamo": [
+     "MX-Pro_Melee_Axe_Pack_zip_unarmed_walk_forw"
+    ],
+    "built": [
+     "HST-ghat_steps"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "12217-12221",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E02-10-03",
+   "scene": "sc10",
+   "dur": 16,
+   "chars": [
+    "@devavrata"
+   ],
+   "beat": "reveal",
+   "shot_type": "water",
+   "panel": "the_held_river",
+   "camera": "Extreme wide, 24mm, slow push-in upstream",
+   "lens_mm": 24,
+   "camera_move": "slow push-in",
+   "action": "Upstream, the river is held back by a shining barrier where a celestial weapon stands across the flow.",
+   "frame": "Narrow river gorge: a curved wall of light-bound arrows across the water, the river piled up behind it in a glassy bulge, spray in the sun. A young archer tiny on a rock on the RIGHT bank.",
+   "motion": [
+    "0-16s: push-in toward the barrier; spray drifts; light pulses along the arrows."
+   ],
+   "sound": "Roar of held water, a humming tone in the arrows.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "ai",
+   "route_note": "River and spray plate (water): image-to-video from our Unreal render of the W5 arrow-dam set. The arrow barrier glow is our 2D FX and the archer is 3D, both composited on top.",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "assets": {
+    "megascans": [
+     "MS-891ec864",
+     "MS-7df9d5b8"
+    ],
+    "polyhaven": [
+     "PO-river_walk_1"
+    ],
+    "freesound": [
+     "FS-760050"
+    ],
+    "built": [
+     "HST-ghat_steps",
+     "FX-arrow_streak"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "12221-12226",
+    "verdict": "dramatised"
+   }
+  },
+  {
+   "id": "E02-10-04",
+   "scene": "sc10",
+   "dur": 16,
+   "chars": [
+    "@devavrata"
+   ],
+   "beat": "action",
+   "shot_type": "hero_closeup",
+   "panel": "devavrata_holds_the_river",
+   "camera": "Medium close, 50mm, slow quarter orbit",
+   "lens_mm": 50,
+   "camera_move": "slow orbit",
+   "action": "@devavrata holds the river with his weapon, bow drawn, calm.",
+   "frame": "@devavrata on the rock, bow at full draw, a last arrow glowing white-gold; hair and cloth lifted by the spray-wind; the held water towering behind him.",
+   "motion": [
+    "0-8s: quarter orbit round him at full draw.",
+    "8-16s: he looses; the arrow joins the barrier; the light pulses."
+   ],
+   "sound": "Bowstring creak, release, thrum.",
+   "dialogue": [],
+   "grade": "S",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "assets": {
+    "megascans": [
+     "MS-891ec864",
+     "MS-7df9d5b8"
+    ],
+    "polyhaven": [
+     "PO-river_walk_1"
+    ],
+    "freesound": [
+     "FS-141580",
+     "FS-534940"
+    ],
+    "mixamo": [
+     "MX-Pro_Longbow_Pack_zip_standing_draw_arrow"
+    ],
+    "built": [
+     "HST-ghat_steps",
+     "FX-arrow_streak"
+    ],
+    "india_pack": [
+     "quiver"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "12222-12224",
+    "verdict": "dramatised"
+   }
+  },
+  {
+   "id": "E02-10-05",
+   "scene": "sc10",
+   "dur": 12,
+   "chars": [
+    "@devavrata",
+    "@shantanu"
+   ],
+   "beat": "reaction",
+   "shot_type": "over_shoulder",
+   "panel": "son_knows_father",
+   "camera": "Over-the-shoulder from Devavrata onto Shantanu, 85mm",
+   "lens_mm": 85,
+   "camera_move": "locked",
+   "action": "The youth sees his father and knows him; the king does not know his son.",
+   "frame": "OTS past @devavrata's shoulder (RIGHT, upstream) onto @shantanu far down the bank (LEFT), shading his eyes.",
+   "motion": [
+    "0-12s: rack focus from @devavrata's ear to @shantanu's face."
+   ],
+   "sound": "Held-water roar softens.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "assets": {
+    "megascans": [
+     "MS-891ec864",
+     "MS-7df9d5b8"
+    ],
+    "polyhaven": [
+     "PO-river_walk_1"
+    ],
+    "freesound": [
+     "FS-760050"
+    ],
+    "built": [
+     "HST-ghat_steps"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "12226-12230",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E02-10-06",
+   "scene": "sc10",
+   "dur": 14,
+   "chars": [
+    "@devavrata"
+   ],
+   "beat": "twist",
+   "shot_type": "medium",
+   "panel": "the_vanishing",
+   "camera": "Medium, 50mm, locked",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "Instead of showing himself, @devavrata clouds the king's sight with illusion and vanishes.",
+   "frame": "@devavrata on the rock lifts a hand; a veil of shimmering mist rolls over him; when it clears the rock is empty and the river flows again.",
+   "motion": [
+    "0-6s: hand lifts; mist rolls in.",
+    "6-14s: mist clears: empty rock; the river surges back over the stones."
+   ],
+   "sound": "A whisper of wind, then the river's full roar returns.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "assets": {
+    "megascans": [
+     "MS-891ec864",
+     "MS-7df9d5b8"
+    ],
+    "polyhaven": [
+     "PO-river_walk_1"
+    ],
+    "freesound": [
+     "FS-251655",
+     "FS-711106"
+    ],
+    "built": [
+     "HST-ghat_steps"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "12230-12232",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E02-11-01",
+   "scene": "sc11",
+   "dur": 14,
+   "chars": [
+    "@shantanu"
+   ],
+   "beat": "setup",
+   "shot_type": "medium",
+   "panel": "show_me_the_child",
+   "camera": "Medium, 50mm, slow push-in",
+   "lens_mm": 50,
+   "camera_move": "slow push-in",
+   "action": "At the deep pool, @shantanu calls to Ganga: 'Show me that child.'",
+   "frame": "@shantanu LEFT on the sand by the banyan, facing the pool, one hand raised.",
+   "motion": [
+    "0-14s: he calls; the water stirs."
+   ],
+   "sound": "River, his voice, a held breath.",
+   "dialogue": [
+    {
+     "who": "@shantanu",
+     "line": "Show me that child.",
+     "lang": "hi",
+     "lines": "12237"
+    }
+   ],
+   "grade": "B",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "assets": {
+    "megascans": [
+     "MS-891ec864",
+     "MS-7df9d5b8"
+    ],
+    "polyhaven": [
+     "PO-river_walk_1"
+    ],
+    "freesound": [
+     "FS-251655"
+    ],
+    "built": [
+     "HST-ghat_steps"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "12236-12237",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E02-11-02",
+   "scene": "sc11",
+   "dur": 18,
+   "chars": [
+    "@ganga",
+    "@devavrata"
+   ],
+   "beat": "reveal",
+   "shot_type": "sacred",
+   "panel": "ganga_returns_the_son",
+   "camera": "Locked symmetrical wide, 35mm",
+   "lens_mm": 35,
+   "camera_move": "locked",
+   "action": "@ganga rises in white, holding the youth on her right arm, decked in ornaments; the king does not know her.",
+   "frame": "Locked frame: @ganga rising from the pool in white robes, @devavrata held at her right side (shown as a grown youth standing on the water in the crook of her right arm, scaled for grace, not weight), both lit from below.",
+   "motion": [
+    "0-8s: silver rings; they rise.",
+    "8-18s: they stand on the water; she speaks."
+   ],
+   "sound": "Harmonic chord, water.",
+   "dialogue": [
+    {
+     "who": "@ganga",
+     "line": "This is the eighth son you begot upon me. I have reared him with care. Take him home.",
+     "lang": "hi",
+     "lines": "12241-12245"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "assets": {
+    "megascans": [
+     "MS-891ec864",
+     "MS-7df9d5b8"
+    ],
+    "polyhaven": [
+     "PO-river_walk_1"
+    ],
+    "freesound": [
+     "FS-387912",
+     "FS-436421"
+    ],
+    "built": [
+     "HST-ghat_steps",
+     "FX-sacred_ring"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "12237-12244",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E02-11-03",
+   "scene": "sc11",
+   "dur": 18,
+   "chars": [
+    "@devavrata",
+    "@vasishtha"
+   ],
+   "beat": "setup",
+   "shot_type": "medium",
+   "panel": "what_he_knows",
+   "camera": "Medium, 35mm, slow lateral through painted vignettes",
+   "lens_mm": 35,
+   "camera_move": "slow lateral",
+   "action": "What he knows: all the Vedas from Vasishtha, the lore of Usanas and Brihaspati, every weapon Rama son of Jamadagni knows.",
+   "frame": "Painted vignettes over Ganga's voice: young @devavrata reciting before @vasishtha at a fire; him at a palm-leaf manuscript of statecraft; him at archery practice on a mountain field, loosing arrow after arrow (the teacher of arms seen only as a distant figure with an axe, back turned).",
+   "motion": [
+    "0-6s: Vedas with Vasishtha.",
+    "6-12s: statecraft leaves.",
+    "12-18s: weapons practice."
+   ],
+   "sound": "Chanting, then bowstrings, Ganga VO.",
+   "dialogue": [
+    {
+     "who": "@ganga",
+     "line": "He has studied the Vedas with Vasishtha. All the weapons known to Rama, son of Jamadagni, are known to him.",
+     "lang": "hi",
+     "lines": "12246-12253"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "assets": {
+    "megascans": [
+     "MS-366026f1",
+     "MS-08ad30f4",
+     "MS-710d5a75"
+    ],
+    "polyhaven": [
+     "PO-table_mountain_2_puresky"
+    ],
+    "freesound": [
+     "FS-553453",
+     "FS-534940"
+    ],
+    "india_pack": [
+     "palm_leaf_manuscript",
+     "havan_kund"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "12245-12256",
+    "verdict": "dramatised"
+   }
+  },
+  {
+   "id": "E02-11-04",
+   "scene": "sc11",
+   "dur": 14,
+   "chars": [
+    "@shantanu",
+    "@devavrata"
+   ],
+   "beat": "resolution",
+   "shot_type": "two_shot",
+   "panel": "father_and_son",
+   "camera": "Two-shot, 50mm, locked",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "Father and son face each other at last on the sand.",
+   "frame": "@shantanu LEFT facing right, @devavrata RIGHT facing left, @devavrata bowing to touch his father's feet; the river behind, Ganga gone.",
+   "motion": [
+    "0-7s: @devavrata bows.",
+    "7-14s: @shantanu lifts him and holds his shoulders."
+   ],
+   "sound": "River, a warm swell of drone.",
+   "dialogue": [],
+   "grade": "S",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "assets": {
+    "megascans": [
+     "MS-891ec864",
+     "MS-7df9d5b8"
+    ],
+    "polyhaven": [
+     "PO-river_walk_1"
+    ],
+    "freesound": [
+     "FS-251655"
+    ],
+    "mixamo": [
+     "MX-Pro_Melee_Axe_Pack_zip_crouch_idle"
+    ],
+    "built": [
+     "HST-ghat_steps"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "12256-12257",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E02-11-05",
+   "scene": "sc11",
+   "dur": 13,
+   "chars": [
+    "@shantanu",
+    "@devavrata"
+   ],
+   "beat": "transition",
+   "shot_type": "crowd",
+   "panel": "heir_installed",
+   "camera": "Extreme wide, 24mm, slow push-in on the court",
+   "lens_mm": 24,
+   "camera_move": "slow push-in",
+   "action": "In Hastinapura the Pauravas gather and @devavrata is installed as heir-apparent.",
+   "frame": "Throne hall packed with Paurava nobles and citizens at the edges; at centre a tiny @shantanu and @devavrata before the throne; petals falling from the galleries.",
+   "motion": [
+    "0-13s: slow push-in across the crowd; petals."
+   ],
+   "sound": "Crowd murmur, conches, drums.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Crowd plate: image-to-video from our Unreal L_Hastinapur throne-hall render with instanced crowd. Shantanu and Devavrata are 3D hero renders composited at centre.",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "assets": {
+    "ambientcg": [
+     "AM-Marble016"
+    ],
+    "freesound": [
+     "FS-703642",
+     "FS-693727"
+    ],
+    "built": [
+     "HST-palace",
+     "HST-throne_hall"
+    ],
+    "planned": [
+     "PLAN-036",
+     "PLAN-025"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "12257-12262",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E02-11-06",
+   "scene": "sc11",
+   "dur": 13,
+   "chars": [
+    "@devavrata"
+   ],
+   "beat": "resolution",
+   "shot_type": "hero_closeup",
+   "panel": "the_heir",
+   "camera": "Close-up, 85mm, locked",
+   "lens_mm": 85,
+   "camera_move": "locked",
+   "action": "@devavrata, heir, receives the people's welcome with a calm face.",
+   "frame": "@devavrata in close-up, the thin gold band in his high hair knot, petals drifting past; eyes lowered in modesty.",
+   "motion": [
+    "0-13s: he raises his eyes to the court; a small smile."
+   ],
+   "sound": "Crowd muffled, single conch tail.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "assets": {
+    "ambientcg": [
+     "AM-Marble016"
+    ],
+    "freesound": [
+     "FS-693727"
+    ],
+    "built": [
+     "HST-palace",
+     "HST-throne_hall"
+    ],
+    "planned": [
+     "PLAN-036"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "12261-12264",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E02-12-01",
+   "scene": "sc12",
+   "dur": 14,
+   "chars": [
+    "@shantanu"
+   ],
+   "beat": "transition",
+   "shot_type": "water",
+   "panel": "yamuna_bank",
+   "camera": "Extreme wide, 24mm, slow push-in",
+   "lens_mm": 24,
+   "camera_move": "slow push-in",
+   "action": "Four years later, on the bank of the Yamuna, the king catches a sweet scent from nowhere.",
+   "frame": "The Yamuna: darker, slower water, a ferry landing of lashed bamboo, reed huts and drying nets on the far bank; @shantanu tiny on the LEFT bank, turning his head.",
+   "motion": [
+    "0-14s: slow push-in; a drift of tiny pale petals on the air shows the scent (2D FX)."
+   ],
+   "sound": "Slow river, frogs, a boatman's song far off.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "ai",
+   "route_note": "River and far-bank plate (water): image-to-video from our L_Ganga render re-dressed as the Yamuna. Shantanu and the petal drift are 3D/2D on top.",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "assets": {
+    "megascans": [
+     "MS-e8afc20b",
+     "MS-c156acca"
+    ],
+    "polyhaven": [
+     "PO-near_the_river_02"
+    ],
+    "freesound": [
+     "FS-710244",
+     "FS-132048"
+    ],
+    "built": [
+     "UE-Fab_Lotus_Swamp"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "12268-12272",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E02-12-02",
+   "scene": "sc12",
+   "dur": 16,
+   "chars": [
+    "@satyavati"
+   ],
+   "beat": "reveal",
+   "shot_type": "hero_closeup",
+   "panel": "satyavati_boat",
+   "camera": "Close-up, 85mm, slow push-in",
+   "lens_mm": 85,
+   "camera_move": "slow push-in",
+   "action": "@satyavati, black-eyed, at the oar of her ferry boat.",
+   "frame": "@satyavati in her boat RIGHT, plain rose-madder cotton, a single river pearl on a cord at her throat, black eyes, one hand on the oar; river light on her face.",
+   "motion": [
+    "0-16s: push-in as she looks up toward the bank."
+   ],
+   "sound": "Oar in water, a soft flute.",
+   "dialogue": [
+    {
+     "who": "@shantanu",
+     "line": "Who are you, and whose daughter?",
+     "lang": "hi",
+     "lines": "12274"
+    },
+    {
+     "who": "@satyavati",
+     "line": "I am the daughter of the chief of the fishermen. At his command I row travellers across this river.",
+     "lang": "hi",
+     "lines": "12275-12277"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "assets": {
+    "megascans": [
+     "MS-e8afc20b",
+     "MS-c156acca"
+    ],
+    "polyhaven": [
+     "PO-near_the_river_02"
+    ],
+    "freesound": [
+     "FS-387912"
+    ],
+    "built": [
+     "UE-Fab_Lotus_Swamp"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "12272-12277",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E02-12-03",
+   "scene": "sc12",
+   "dur": 18,
+   "chars": [
+    "@shantanu",
+    "@fisher_chief"
+   ],
+   "beat": "setup",
+   "shot_type": "two_shot",
+   "panel": "the_pledge_asked",
+   "camera": "Two-shot, 50mm, locked",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "@shantanu asks her father for her hand; the chief asks a pledge first.",
+   "frame": "Fisher chief's landing: @shantanu LEFT, @fisher_chief RIGHT, broad, grey-bearded, in a simple dhoti with a cord of shells, nets behind him.",
+   "motion": [
+    "0-9s: the king asks.",
+    "9-18s: the chief answers, respectful, unafraid."
+   ],
+   "sound": "Boats knocking, gulls, river.",
+   "dialogue": [
+    {
+     "who": "@fisher_chief",
+     "line": "You are truthful. If you would have her, give me this pledge.",
+     "lang": "hi",
+     "lines": "12284-12286"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "assets": {
+    "megascans": [
+     "MS-e8afc20b",
+     "MS-c156acca"
+    ],
+    "polyhaven": [
+     "PO-near_the_river_02"
+    ],
+    "freesound": [
+     "FS-132048"
+    ],
+    "built": [
+     "UE-Fab_Lotus_Swamp"
+    ],
+    "india_pack": [
+     "matka"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "12279-12288",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E02-12-04",
+   "scene": "sc12",
+   "dur": 16,
+   "chars": [
+    "@fisher_chief"
+   ],
+   "beat": "twist",
+   "shot_type": "hero_closeup",
+   "panel": "the_condition",
+   "camera": "Close-up, 85mm, locked",
+   "lens_mm": 85,
+   "camera_move": "locked",
+   "action": "The pledge: her son must be king after you, and no other.",
+   "frame": "@fisher_chief in close-up, steady eyes, a fisherman's weathered face.",
+   "motion": [
+    "0-16s: he says it plainly."
+   ],
+   "sound": "Drone drops to one note.",
+   "dialogue": [
+    {
+     "who": "@fisher_chief",
+     "line": "The son born of this maiden shall be installed on your throne, and none else.",
+     "lang": "hi",
+     "lines": "12295-12297"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "assets": {
+    "megascans": [
+     "MS-e8afc20b",
+     "MS-c156acca"
+    ],
+    "polyhaven": [
+     "PO-near_the_river_02"
+    ],
+    "freesound": [
+     "FS-132048"
+    ],
+    "built": [
+     "UE-Fab_Lotus_Swamp"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "12295-12297",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E02-12-05",
+   "scene": "sc12",
+   "dur": 16,
+   "chars": [
+    "@shantanu"
+   ],
+   "beat": "resolution",
+   "shot_type": "medium",
+   "panel": "king_turns_away",
+   "camera": "Medium wide, 35mm, slow pull-back",
+   "lens_mm": 35,
+   "camera_move": "slow pull-back",
+   "action": "@shantanu cannot give it. He rides back to Hastinapura burning with desire and sorrow.",
+   "frame": "@shantanu in his chariot on the river road at dusk, looking back once over his shoulder at the Yamuna; the boat a dot on the water.",
+   "motion": [
+    "0-8s: he looks back.",
+    "8-16s: he faces forward; the chariot pulls away."
+   ],
+   "sound": "Wheels on the road, a sad flute phrase.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "assets": {
+    "megascans": [
+     "MS-891ec864",
+     "MS-7df9d5b8"
+    ],
+    "polyhaven": [
+     "PO-river_walk_1"
+    ],
+    "freesound": [
+     "FS-480042"
+    ],
+    "built": [
+     "HST-ghat_steps",
+     "HST-royal_chariot"
+    ],
+    "india_pack": [
+     "ratha"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "12301-12305",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E02-13-01",
+   "scene": "sc13",
+   "dur": 14,
+   "chars": [
+    "@shantanu"
+   ],
+   "beat": "setup",
+   "shot_type": "medium",
+   "panel": "king_wasting",
+   "camera": "Medium, 50mm, slow push-in",
+   "lens_mm": 50,
+   "camera_move": "slow push-in",
+   "action": "@shantanu, pale and thin, sits alone in his dim chamber.",
+   "frame": "Palace chamber, shutters half-closed, one lamp; @shantanu LEFT on a low seat, untouched food beside him.",
+   "motion": [
+    "0-14s: slow push-in; the lamp flame bends in a draught."
+   ],
+   "sound": "Lamp, a far palace bell, silence.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "assets": {
+    "ambientcg": [
+     "AM-Marble016"
+    ],
+    "freesound": [
+     "FS-510767"
+    ],
+    "built": [
+     "HST-palace",
+     "HST-throne_hall"
+    ],
+    "planned": [
+     "PLAN-036"
+    ],
+    "india_pack": [
+     "deepam"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "12304-12305",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E02-13-02",
+   "scene": "sc13",
+   "dur": 14,
+   "chars": [
+    "@devavrata",
+    "@shantanu"
+   ],
+   "beat": "setup",
+   "shot_type": "two_shot",
+   "panel": "son_asks",
+   "camera": "Two-shot, 50mm, locked",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "@devavrata asks his father what sickness this is.",
+   "frame": "@devavrata RIGHT kneeling by the seat, facing left; @shantanu LEFT, not meeting his eyes.",
+   "motion": [
+    "0-14s: @devavrata asks; his father turns his face to the lamp."
+   ],
+   "sound": "Room tone.",
+   "dialogue": [
+    {
+     "who": "@devavrata",
+     "line": "All is well with you, all chiefs obey you. Why do you grieve? Tell me, that I may find a remedy.",
+     "lang": "hi",
+     "lines": "12306-12311"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "assets": {
+    "ambientcg": [
+     "AM-Marble016"
+    ],
+    "freesound": [
+     "FS-510767"
+    ],
+    "built": [
+     "HST-palace",
+     "HST-throne_hall"
+    ],
+    "planned": [
+     "PLAN-036"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "12306-12311",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E02-13-03",
+   "scene": "sc13",
+   "dur": 16,
+   "chars": [
+    "@shantanu"
+   ],
+   "beat": "twist",
+   "shot_type": "hero_closeup",
+   "panel": "one_son_no_son",
+   "camera": "Close-up, 85mm, locked",
+   "lens_mm": 85,
+   "camera_move": "locked",
+   "action": "Santanu speaks only half the truth: you are my only son, and he that has one son has no son.",
+   "frame": "@shantanu in close-up by lamplight, eyes wet, not quite honest and knowing it.",
+   "motion": [
+    "0-16s: he speaks; on 'no son' he looks away."
+   ],
+   "sound": "A single low string note.",
+   "dialogue": [
+    {
+     "who": "@shantanu",
+     "line": "You are the only scion of our race. If danger overtakes you, we are sonless.",
+     "lang": "hi",
+     "lines": "12313-12317"
+    },
+    {
+     "who": "@shantanu",
+     "line": "The wise say: he that has one son has no son.",
+     "lang": "hi",
+     "lines": "12320"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "assets": {
+    "ambientcg": [
+     "AM-Marble016"
+    ],
+    "freesound": [
+     "FS-510767"
+    ],
+    "built": [
+     "HST-palace",
+     "HST-throne_hall"
+    ],
+    "planned": [
+     "PLAN-036"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "12312-12334",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E02-13-04",
+   "scene": "sc13",
+   "dur": 13,
+   "chars": [
+    "@devavrata"
+   ],
+   "beat": "reaction",
+   "shot_type": "hero_closeup",
+   "panel": "devavrata_reflects",
+   "camera": "Close-up, 85mm, locked",
+   "lens_mm": 85,
+   "camera_move": "locked",
+   "action": "@devavrata sees there is more to it, and reflects.",
+   "frame": "@devavrata in close-up, the lamp behind his father throwing his shadow on the wall.",
+   "motion": [
+    "0-13s: he studies his father; a decision forms."
+   ],
+   "sound": "Lamp, a held breath.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "assets": {
+    "ambientcg": [
+     "AM-Marble016"
+    ],
+    "freesound": [
+     "FS-510767"
+    ],
+    "built": [
+     "HST-palace",
+     "HST-throne_hall"
+    ],
+    "planned": [
+     "PLAN-036"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "12338-12340",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E02-13-05",
+   "scene": "sc13",
+   "dur": 13,
+   "chars": [
+    "@devavrata",
+    "@kuru_minister"
+   ],
+   "beat": "reveal",
+   "shot_type": "over_shoulder",
+   "panel": "the_old_minister",
+   "camera": "Over-the-shoulder, 50mm, locked, in the colonnade",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "He goes to the old minister, who tells him of the fisherman's demand for Gandhavati.",
+   "frame": "Marble colonnade at night; @devavrata LEFT, @kuru_minister RIGHT, white-haired, speaking low, glancing toward the king's door.",
+   "motion": [
+    "0-13s: the minister tells; @devavrata's face hardens into resolve."
+   ],
+   "sound": "Night insects, footsteps on marble.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "assets": {
+    "ambientcg": [
+     "AM-Marble016"
+    ],
+    "freesound": [
+     "FS-268962"
+    ],
+    "built": [
+     "HST-palace",
+     "HST-throne_hall",
+     "HST-lamp_pillar"
+    ],
+    "planned": [
+     "PLAN-036"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "12340-12344",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E02-14-01",
+   "scene": "sc14",
+   "dur": 14,
+   "chars": [
+    "@devavrata"
+   ],
+   "beat": "setup",
+   "shot_type": "crowd",
+   "panel": "arrival_at_fisher_court",
+   "camera": "Extreme wide, 24mm, slow push-in",
+   "lens_mm": 24,
+   "camera_move": "slow push-in",
+   "action": "@devavrata arrives at the fisher chief's court with many old Kshatriya chiefs.",
+   "frame": "The fisher chief's reed-and-timber hall on the Yamuna bank, boats drawn up, fisherfolk crowding the edges; a line of chariots; @devavrata small at centre walking in, elder chiefs behind him.",
+   "motion": [
+    "0-14s: slow push-in as the procession reaches the hall."
+   ],
+   "sound": "Crowd murmur, horses, river.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Crowd and riverbank plate: image-to-video from our L_Ganga (Yamuna dressing) render with instanced fisherfolk crowd. Devavrata and the chiefs are 3D, composited.",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "assets": {
+    "megascans": [
+     "MS-e8afc20b",
+     "MS-c156acca"
+    ],
+    "polyhaven": [
+     "PO-near_the_river_02"
+    ],
+    "freesound": [
+     "FS-703642",
+     "FS-389631"
+    ],
+    "built": [
+     "UE-Fab_Lotus_Swamp"
+    ],
+    "planned": [
+     "PLAN-025"
+    ],
+    "india_pack": [
+     "ratha"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "12344-12348",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E02-14-02",
+   "scene": "sc14",
+   "dur": 18,
+   "chars": [
+    "@fisher_chief",
+    "@devavrata"
+   ],
+   "beat": "setup",
+   "shot_type": "two_shot",
+   "panel": "the_objection",
+   "camera": "Two-shot, 50mm, locked",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "The chief honours him, then names his one objection: a rival in the co-wife's son, and that rival is you.",
+   "frame": "@devavrata LEFT seated facing right, chiefs behind; @fisher_chief RIGHT standing facing left, @satyavati behind him in shadow.",
+   "motion": [
+    "0-9s: the chief praises the match.",
+    "9-18s: he names the objection, looking straight at @devavrata."
+   ],
+   "sound": "Hall hush.",
+   "dialogue": [
+    {
+     "who": "@fisher_chief",
+     "line": "There is one objection only: a rival in a co-wife's son. Who has you for a rival has no security.",
+     "lang": "hi",
+     "lines": "12360-12363"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "assets": {
+    "megascans": [
+     "MS-e8afc20b",
+     "MS-c156acca"
+    ],
+    "polyhaven": [
+     "PO-near_the_river_02"
+    ],
+    "freesound": [
+     "FS-132048"
+    ],
+    "built": [
+     "UE-Fab_Lotus_Swamp"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "12348-12365",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E02-14-03",
+   "scene": "sc14",
+   "dur": 18,
+   "chars": [
+    "@devavrata"
+   ],
+   "beat": "climax",
+   "shot_type": "hero_closeup",
+   "panel": "first_vow",
+   "camera": "Close-up, 85mm, slow push-in",
+   "lens_mm": 85,
+   "camera_move": "slow push-in",
+   "action": "The first vow: the son of this maiden shall be our king.",
+   "frame": "@devavrata standing, in close-up, river light on one side, the elder chiefs blurred behind.",
+   "motion": [
+    "0-18s: he speaks in front of all; slow push-in."
+   ],
+   "sound": "Drone rises; one drum beat on 'king'.",
+   "dialogue": [
+    {
+     "who": "@devavrata",
+     "line": "Hear the vow I utter. The man has not been born who would take it.",
+     "lang": "hi",
+     "lines": "12371-12373"
+    },
+    {
+     "who": "@devavrata",
+     "line": "The son born of this maiden shall be our king.",
+     "lang": "hi",
+     "lines": "12374-12375"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "assets": {
+    "megascans": [
+     "MS-e8afc20b",
+     "MS-c156acca"
+    ],
+    "polyhaven": [
+     "PO-near_the_river_02"
+    ],
+    "freesound": [
+     "FS-624844"
+    ],
+    "built": [
+     "UE-Fab_Lotus_Swamp"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "12369-12375",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E02-14-04",
+   "scene": "sc14",
+   "dur": 16,
+   "chars": [
+    "@fisher_chief"
+   ],
+   "beat": "twist",
+   "shot_type": "hero_closeup",
+   "panel": "what_of_your_children",
+   "camera": "Close-up, 85mm, locked",
+   "lens_mm": 85,
+   "camera_move": "locked",
+   "action": "The chief is not yet satisfied: your word I trust, but what of the children you may beget?",
+   "frame": "@fisher_chief in close-up, respectful but unbending.",
+   "motion": [
+    "0-16s: he speaks; a small apologetic gesture of the hands."
+   ],
+   "sound": "Hall hush.",
+   "dialogue": [
+    {
+     "who": "@fisher_chief",
+     "line": "Your promise I do not doubt. But I doubt the children you may beget.",
+     "lang": "hi",
+     "lines": "12385-12387"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "assets": {
+    "megascans": [
+     "MS-e8afc20b",
+     "MS-c156acca"
+    ],
+    "polyhaven": [
+     "PO-near_the_river_02"
+    ],
+    "freesound": [
+     "FS-132048"
+    ],
+    "built": [
+     "UE-Fab_Lotus_Swamp"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "12375-12387",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E02-14-05",
+   "scene": "sc14",
+   "dur": 20,
+   "chars": [
+    "@devavrata"
+   ],
+   "beat": "climax",
+   "shot_type": "sacred",
+   "panel": "second_vow",
+   "camera": "Locked symmetrical medium, 35mm, then 2-frame white-gold flash",
+   "lens_mm": 35,
+   "camera_move": "locked",
+   "action": "The second vow: from this day, celibacy for life.",
+   "frame": "Locked frame: @devavrata centred, standing, one palm raised to the assembled kings; the chiefs to either side frozen. On the last word a 2-frame white-gold flash card.",
+   "motion": [
+    "0-16s: he speaks the vow to the kings, steady.",
+    "16-16.2s: 2-frame white-gold flash (2D FX).",
+    "16.2-20s: total silence, everyone still."
+   ],
+   "sound": "Drone cuts to silence before the last word; silence after.",
+   "dialogue": [
+    {
+     "who": "@devavrata",
+     "line": "Kings, I have already given up the throne. Now I settle the matter of my children.",
+     "lang": "hi",
+     "lines": "12394-12396"
+    },
+    {
+     "who": "@devavrata",
+     "line": "From this day I take the vow of brahmacharya. If I die sonless, I shall still reach heaven.",
+     "lang": "hi",
+     "lines": "12396-12398"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "assets": {
+    "megascans": [
+     "MS-e8afc20b",
+     "MS-c156acca"
+    ],
+    "polyhaven": [
+     "PO-near_the_river_02"
+    ],
+    "freesound": [
+     "FS-436421"
+    ],
+    "built": [
+     "UE-Fab_Lotus_Swamp",
+     "FX-flash"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "12391-12398",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E02-14-06",
+   "scene": "sc14",
+   "dur": 19,
+   "chars": [
+    "@devavrata"
+   ],
+   "beat": "resolution",
+   "shot_type": "sky",
+   "panel": "this_one_is_bhishma",
+   "camera": "Wide, 24mm, slow crane up from Bhishma to the sky",
+   "lens_mm": 24,
+   "camera_move": "slow crane up",
+   "action": "The gods, Apsaras and Rishis rain flowers on his head and cry: this one is Bhishma, the terrible.",
+   "frame": "From @devavrata standing in the open court, crane up into a sky of cream and gold where flowers fall in a slow rain from faint celestial figures in the clouds.",
+   "motion": [
+    "0-6s: the chief, hair on end, says 'I bestow my daughter'.",
+    "6-19s: crane up; flowers fall past camera; the sky fills."
+   ],
+   "sound": "Rushing wind, a choir swell, conches from the sky.",
+   "dialogue": [
+    {
+     "who": "@fisher_chief",
+     "line": "I bestow my daughter!",
+     "lang": "hi",
+     "lines": "12403-12404"
+    },
+    {
+     "who": "@vyasa",
+     "line": "And the gods cried from the sky: This one is Bhishma, the terrible.",
+     "lang": "hi",
+     "lines": "12404-12406"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "assets": {
+    "polyhaven": [
+     "PO-kloppenheim_06_puresky"
+    ],
+    "freesound": [
+     "FS-553453",
+     "FS-693727"
+    ],
+    "built": [
+     "FX-sacred_ring",
+     "FX-sacred_ring"
+    ],
+    "planned": [
+     "PLAN-105"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "12402-12406",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E02-15-01",
+   "scene": "sc15",
+   "dur": 14,
+   "chars": [
+    "@devavrata",
+    "@satyavati"
+   ],
+   "beat": "setup",
+   "shot_type": "two_shot",
+   "panel": "mother_ascend",
+   "camera": "Two-shot, 50mm, locked",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "'Mother, ascend this chariot, and let us go home.'",
+   "frame": "@devavrata LEFT by his chariot, bowing slightly, one hand offered; @satyavati RIGHT, surprised at being called mother by this tall prince.",
+   "motion": [
+    "0-8s: he speaks and offers his hand.",
+    "8-14s: she takes it and steps up."
+   ],
+   "sound": "Horses shifting, river.",
+   "dialogue": [
+    {
+     "who": "@devavrata",
+     "line": "Mother, ascend this chariot, and let us go unto our house.",
+     "lang": "hi",
+     "lines": "12407-12408"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "assets": {
+    "megascans": [
+     "MS-891ec864",
+     "MS-7df9d5b8"
+    ],
+    "polyhaven": [
+     "PO-river_walk_1"
+    ],
+    "freesound": [
+     "FS-389631"
+    ],
+    "built": [
+     "HST-ghat_steps",
+     "HST-royal_chariot"
+    ],
+    "india_pack": [
+     "ratha"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "12407-12412",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E02-15-02",
+   "scene": "sc15",
+   "dur": 14,
+   "chars": [
+    "@devavrata",
+    "@satyavati"
+   ],
+   "beat": "transition",
+   "shot_type": "establishing_wide",
+   "panel": "road_to_hastinapura",
+   "camera": "Extreme wide, 24mm, slow tracking",
+   "lens_mm": 24,
+   "camera_move": "slow tracking",
+   "action": "The chariot crosses the plain toward Hastinapura at sunset.",
+   "frame": "A single chariot small on a long road across golden plains, Hastinapura's white terraces on the hill ahead in pastel haze, sun low behind.",
+   "motion": [
+    "0-14s: slow tracking; dust trail glows."
+   ],
+   "sound": "Wheels, hooves, drone warming.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Landscape and city plate (establishing wide): image-to-video from our L_Hastinapur render; the chariot and horses are 3D, composited.",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "assets": {
+    "ambientcg": [
+     "AM-Marble016"
+    ],
+    "freesound": [
+     "FS-480042"
+    ],
+    "built": [
+     "HST-palace",
+     "HST-throne_hall"
+    ],
+    "planned": [
+     "PLAN-036"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "12412-12413",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E02-15-03",
+   "scene": "sc15",
+   "dur": 16,
+   "chars": [
+    "@shantanu",
+    "@devavrata"
+   ],
+   "beat": "reveal",
+   "shot_type": "two_shot",
+   "panel": "he_is_bhishma",
+   "camera": "Two-shot, 50mm, slow push-in",
+   "lens_mm": 50,
+   "camera_move": "slow push-in",
+   "action": "In the court @devavrata tells his father everything; the kings applaud: he is truly Bhishma.",
+   "frame": "Throne hall at sunset: @devavrata LEFT kneeling, @shantanu RIGHT rising from the throne in shock and pride; kings at the edges, out of focus.",
+   "motion": [
+    "0-8s: @devavrata speaks; @shantanu rises.",
+    "8-16s: the kings' applause swells."
+   ],
+   "sound": "Murmur rising to applause, conches.",
+   "dialogue": [
+    {
+     "who": "@vyasa",
+     "line": "The kings said: He is really Bhishma, the terrible.",
+     "lang": "hi",
+     "lines": "12415-12416"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "assets": {
+    "ambientcg": [
+     "AM-Marble016"
+    ],
+    "freesound": [
+     "FS-703642",
+     "FS-693727"
+    ],
+    "built": [
+     "HST-palace",
+     "HST-throne_hall"
+    ],
+    "planned": [
+     "PLAN-036"
+    ],
+    "india_pack": [
+     "sabha_throne"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "12413-12417",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E02-15-04",
+   "scene": "sc15",
+   "dur": 18,
+   "chars": [
+    "@shantanu"
+   ],
+   "beat": "climax",
+   "shot_type": "sacred",
+   "panel": "the_boon",
+   "camera": "Locked symmetrical medium, 35mm",
+   "lens_mm": 35,
+   "camera_move": "locked",
+   "action": "@shantanu gives the boon: death shall not come to you while you wish to live.",
+   "frame": "Symmetrical frame: @shantanu standing at the throne, both hands on @devavrata's bowed head; a faint white-gold ring of light round them, the sun setting through the doorway behind.",
+   "motion": [
+    "0-18s: he speaks the boon; the ring of light closes and fades."
+   ],
+   "sound": "Single deep bell; held drone.",
+   "dialogue": [
+    {
+     "who": "@shantanu",
+     "line": "Death shall never come to you as long as you wish to live.",
+     "lang": "hi",
+     "lines": "12418-12419"
+    },
+    {
+     "who": "@shantanu",
+     "line": "Truly, death shall approach you only with your command.",
+     "lang": "hi",
+     "lines": "12419-12420"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "assets": {
+    "ambientcg": [
+     "AM-Marble016"
+    ],
+    "freesound": [
+     "FS-671260"
+    ],
+    "built": [
+     "HST-palace",
+     "HST-throne_hall",
+     "FX-sacred_ring"
+    ],
+    "planned": [
+     "PLAN-036"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "12417-12420",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E02-15-05",
+   "scene": "sc15",
+   "dur": 13,
+   "chars": [
+    "@devavrata"
+   ],
+   "beat": "resolution",
+   "shot_type": "hero_closeup",
+   "panel": "bhishma_alone",
+   "camera": "Close-up, 85mm, slow pull-back to black",
+   "lens_mm": 85,
+   "camera_move": "slow pull-back",
+   "action": "@devavrata, now named Bhishma, rises alone in the gold light: a prince with no throne and no sons, who will choose his own death.",
+   "frame": "@devavrata in close-up, sunset gold fading to blue, eyes steady; pull back as the hall darkens round him.",
+   "motion": [
+    "0-9s: he lifts his head; pull back.",
+    "9-13s: fade to black."
+   ],
+   "sound": "Drone resolves; river sound returns faintly under black; Vyasa VO bridges to S1E03.",
+   "dialogue": [
+    {
+     "who": "@vyasa",
+     "line": "Satyavati bore Santanu two sons, Chitrangada and Vichitravirya. Then Santanu went to heaven.",
+     "lang": "hi",
+     "lines": "12432-12440"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "assets": {
+    "ambientcg": [
+     "AM-Marble016"
+    ],
+    "freesound": [
+     "FS-251655"
+    ],
+    "built": [
+     "HST-palace",
+     "HST-throne_hall"
+    ],
+    "planned": [
+     "PLAN-036"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "12417-12420, 12432-12440",
+    "verdict": "dramatised"
+   }
+  }
+ ]
+}

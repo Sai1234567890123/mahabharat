@@ -545,3 +545,149 @@ def paper_card(k, y, x0, x1, z0, top, m, name="paper", seed=0, n=24, rough=0.15)
     if m is not None:
         o.data.materials.append(m)
     return o
+
+
+# ------------------------------------------------------------------ wave 10 helpers (CON-0039..0041, REF-0021..0023)
+def woman(k, loc, face=0.0, h=1.6, pose="kneel", saree=None, border=None, skin=None, hair=None, name="woman",
+          veil=True, hands=None):
+    """woman from primitives (no female rig): saree body, torso, head + bun, optional pallu veil over the head.
+    pose: kneel (folded legs, anjali hands raised) or seat (cross-legged, one hand raised in abhaya, one in lap).
+    Faces -Y before rotation. Returns (obj, world point between the hands)."""
+    import mathutils
+    s = h / 1.6
+    saree = saree or k.mat(name + "_saree", (0.9, 0.85, 0.74), 0.6)
+    border = border or k.mat(name + "_border", (0.85, 0.6, 0.22), 0.35, metal=0.8)
+    skin = skin or k.mat(name + "_skin", (0.55, 0.32, 0.2), 0.5)
+    hair = hair or k.mat(name + "_hair", (0.03, 0.02, 0.02), 0.5)
+    base = 0.0
+    P = []
+    if pose == "kneel":
+        P.append(k.sphere(name + "_legs", 0.3 * s, (0, 0.05 * s, 0.17 * s), saree, seg=20, scale=(1.0, 1.35, 0.6)))
+        P.append(k.torus(name + "_hem", 0.3 * s, 0.02 * s, (0, 0.05 * s, 0.05 * s), border, seg=32, minor=6, scale=(1, 1.35, 1)))
+        base = 0.3 * s
+    else:   # seat: wide crossed-leg drape
+        P.append(k.sphere(name + "_legs", 0.42 * s, (0, -0.05 * s, 0.14 * s), saree, seg=24, scale=(1.0, 0.75, 0.42)))
+        P.append(k.torus(name + "_hem", 0.4 * s, 0.022 * s, (0, -0.05 * s, 0.06 * s), border, seg=40, minor=6, scale=(1, 0.75, 1)))
+        base = 0.22 * s
+    P.append(k.cyl(name + "_waist", 0.15 * s, 0.25 * s, (0, 0, base), saree, seg=16, r2=0.13 * s))
+    P.append(k.cyl(name + "_torso", 0.13 * s, 0.3 * s, (0, 0, base + 0.25 * s), skin, seg=16, r2=0.15 * s))
+    # pallu across the chest
+    P.append(k.ribbon(name + "_pallu", [(-0.14 * s, -0.12 * s, base + 0.22 * s), (0.02 * s, -0.15 * s, base + 0.4 * s),
+                                        (0.15 * s, -0.08 * s, base + 0.56 * s)], [0.12 * s, 0.13 * s, 0.1 * s], saree,
+                      up=(0, 1, 0)))
+    nz = base + 0.55 * s
+    P.append(k.cyl(name + "_neck", 0.045 * s, 0.1 * s, (0, 0, nz), skin, seg=10))
+    hz = nz + 0.17 * s
+    P.append(k.sphere(name + "_head", 0.095 * s, (0, -0.01 * s, hz), skin, seg=16, scale=(0.9, 1.0, 1.15)))
+    P.append(k.sphere(name + "_hair", 0.1 * s, (0, 0.02 * s, hz + 0.02 * s), hair, seg=16, scale=(0.95, 1.0, 1.1)))
+    P.append(k.sphere(name + "_bun", 0.06 * s, (0, 0.11 * s, hz - 0.04 * s), hair, seg=10))
+    if veil:
+        P.append(k.sphere(name + "_veil", 0.115 * s, (0, 0.065 * s, hz + 0.03 * s), saree, seg=16, scale=(0.98, 1.05, 1.1)))
+        P.append(k.ribbon(name + "_veil_tail", [(0, 0.1 * s, hz), (0, 0.16 * s, nz), (0, 0.18 * s, base + 0.2 * s)],
+                          [0.2 * s, 0.26 * s, 0.3 * s], saree, up=(0, 1, 0)))
+    shz = nz - 0.03 * s
+    if pose == "kneel":
+        hands_pt = Vector((0, -0.3 * s, hz - 0.05 * s))
+        for sx in (-1, 1):
+            P.append(limb(k, (sx * 0.15 * s, 0, shz), (sx * 0.17 * s, -0.17 * s, shz - 0.15 * s),
+                          (sx * 0.025 * s, -0.27 * s, hz - 0.12 * s), skin, r=0.035 * s, name=name + f"_arm{sx}"))
+    else:
+        hands_pt = Vector((0.3 * s, -0.2 * s, hz))
+        P.append(limb(k, (0.15 * s, 0, shz), (0.3 * s, -0.08 * s, shz - 0.2 * s), (0.3 * s, -0.18 * s, hz - 0.05 * s), skin,
+                      r=0.035 * s, name=name + "_armR"))
+        P.append(limb(k, (-0.15 * s, 0, shz), (-0.25 * s, -0.08 * s, shz - 0.24 * s), (-0.1 * s, -0.25 * s, base + 0.05 * s),
+                      skin, r=0.035 * s, name=name + "_armL"))
+        for j in range(3):   # bangles on the raised wrist
+            P.append(k.torus(name + f"_bangle{j}", 0.04 * s, 0.008 * s, (0.3 * s, -0.17 * s, hz - 0.15 * s + j * 0.02 * s),
+                             border, seg=16, minor=4))
+    o = k.join(P, name)
+    o.location = loc
+    o.rotation_euler = (0, 0, math.radians(face))
+    R = mathutils.Matrix.Rotation(math.radians(face), 4, "Z")
+    return o, Vector(loc) + R @ hands_pt
+
+
+def fish(k, loc, L=0.4, m=None, face=0.0, name="fish", bend=0.2):
+    """small koi-like fish: ellipsoid body, fan tail, two fins; swims along -Y before rotation"""
+    P = [k.sphere(name + "_b", L * 0.2, (0, 0, 0), m, seg=12, scale=(0.55, 1.6, 0.8))]
+    P.append(k.ribbon(name + "_tail", [(0, L * 0.28, 0), (bend * L * 0.3, L * 0.55, 0)], [L * 0.05, L * 0.3], m, up=(1, 0, 0)))
+    for sx in (-1, 1):
+        P.append(k.ribbon(name + f"_fin{sx}", [(sx * L * 0.08, -L * 0.05, -L * 0.03), (sx * L * 0.2, L * 0.05, -L * 0.08)],
+                          [L * 0.08, L * 0.02], m, up=(0, 0, 1)))
+    o = k.join(P, name)
+    o.location = loc
+    o.rotation_euler = (0, 0, math.radians(face))
+    return o
+
+
+def rakshasa(k, loc, s=1.0, face=0.0, name="rakshasa", reach=(0.6, -1.2, 0.2)):
+    """giant rakshasa bust from primitives: hunched teal-green body, big head with open tusked jaw, magenta hair
+    clumps, one huge clawed hand lunging toward reach (local, multiplied by s). Faces -Y before rotation."""
+    import mathutils
+    skin = k.mat_noise(name + "_skin", (0.07, 0.28, 0.22), (0.16, 0.42, 0.3), scale=3, rough=0.6, bump=0.4)
+    dark = k.mat(name + "_mouth", (0.18, 0.02, 0.03), 0.6)
+    ivory = k.mat(name + "_tusk", (0.85, 0.8, 0.65), 0.4)
+    hair = k.mat(name + "_hair", (0.75, 0.05, 0.45), 0.5)
+    eye = k.emission(name + "_eye", (1.0, 0.75, 0.2), 4.0)
+    P = [k.sphere(name + "_body", 1.6 * s, (0, 0.6 * s, 1.2 * s), skin, seg=24, scale=(1.1, 0.9, 1.0)),
+         k.sphere(name + "_head", 0.95 * s, (0, -0.6 * s, 2.5 * s), skin, seg=24, scale=(1.05, 0.95, 0.9)),
+         k.sphere(name + "_jaw", 0.8 * s, (0, -0.9 * s, 1.8 * s), skin, seg=20, scale=(1.1, 0.9, 0.55)),
+         k.sphere(name + "_mouth", 0.55 * s, (0, -1.35 * s, 2.0 * s), dark, seg=16, scale=(1.1, 0.5, 0.7))]
+    for sx in (-1, 1):
+        P.append(k.cyl(name + f"_tusk{sx}", 0.14 * s, 0.9 * s, (sx * 0.42 * s, -1.6 * s, 1.6 * s), ivory, seg=10, r2=0.0,
+                       rot=(-20, sx * 15, 0)))
+        P.append(k.sphere(name + f"_eye{sx}", 0.12 * s, (sx * 0.35 * s, -1.38 * s, 2.75 * s), eye, seg=10))
+        P.append(k.sphere(name + f"_brow{sx}", 0.22 * s, (sx * 0.38 * s, -1.3 * s, 2.95 * s), skin, seg=12, scale=(1.3, 0.6, 0.5)))
+    rnd = random.Random(3)
+    for j in range(14):   # magenta hair clumps on the crown and shoulders
+        a = rnd.uniform(-2.6, 2.6)
+        p = Vector((math.sin(a) * 0.85 * s, -0.4 * s + math.cos(a) * 0.5 * s, 3.0 * s + rnd.uniform(-0.3, 0.2) * s))
+        q = p + Vector((math.sin(a) * 0.6, 0.6, rnd.uniform(-0.4, 0.5))) * s
+        P.append(k.ribbon(name + f"_hair{j}", [p, p.lerp(q, 0.5) + Vector((0, 0, 0.2 * s)), q], [0.35 * s, 0.28 * s, 0.02],
+                          hair, up=(0, 1, 0)))
+    # lunging arm + clawed hand
+    sh = Vector((1.3 * s, -0.2 * s, 2.0 * s))
+    hand = Vector(reach) * s
+    el = sh.lerp(hand, 0.5) + Vector((0.4 * s, 0, -0.5 * s))
+    P.append(limb(k, sh, el, hand, skin, r=0.35 * s, name=name + "_arm"))
+    d = (hand - el).normalized()
+    for j in range(4):
+        side = Vector((-d.y, d.x, 0)).normalized()
+        base = hand + d * 0.35 * s + side * (j - 1.5) * 0.22 * s
+        P.append(k.cyl(name + f"_claw{j}", 0.07 * s, 0.5 * s, (0, 0, 0), ivory, seg=8, r2=0.0))
+        P[-1].location = base
+        P[-1].rotation_euler = (d + Vector((0, 0, -0.4))).normalized().to_track_quat("Z", "Y").to_euler()
+    o = k.join(P, name)
+    o.location = loc
+    o.rotation_euler = (0, 0, math.radians(face))
+    return o
+
+
+def tint_hero(h, color, fac=0.6, blend="COLOR", skip=("FACE_",)):
+    """re-tint a rigged hero whose skin and costume share one baked texture (Material_0_detail): insert a Mix node
+    (blend COLOR keeps the texture's values, takes the hue/sat of `color`) before every Principled Base Color"""
+    done = set()
+    for o in h.rig.children_recursive:
+        if o.type != "MESH":
+            continue
+        for sl in o.material_slots:
+            m = sl.material
+            if m is None or m.name in done or any(m.name.startswith(s) for s in skip) or not m.use_nodes:
+                continue
+            done.add(m.name)
+            nt = m.node_tree
+            for n in list(nt.nodes):
+                if n.type != "BSDF_PRINCIPLED":
+                    continue
+                inp = n.inputs["Base Color"]
+                mx = nt.nodes.new("ShaderNodeMix")
+                mx.data_type = "RGBA"
+                mx.blend_type = blend
+                mx.inputs["Factor"].default_value = fac
+                mx.inputs["B"].default_value = (*color[:3], 1)
+                if inp.is_linked:
+                    nt.links.new(inp.links[0].from_socket, mx.inputs["A"])
+                else:
+                    mx.inputs["A"].default_value = inp.default_value
+                nt.links.new(mx.outputs["Result"], inp)
+    return sorted(done)

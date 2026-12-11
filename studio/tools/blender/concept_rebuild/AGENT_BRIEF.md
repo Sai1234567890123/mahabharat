@@ -141,3 +141,11 @@ Per target: id, auto pass x/y, vs_target_cell (and old_vs_reel), one line on wha
 - Text: Blender does no Devanagari shaping; pick words without conjuncts or pre-base matras.
 - The sanity check calls a deliberate white canvas a "white void floor"; give the lower third a dark element.
 - Render slots are not first-in-first-out, and `--check-only` waits in the same queue.
+
+## Traps found in wave 10 (12 Dec)
+- Hero rigs have no separate skin material (`Material_0_detail` bakes skin and costume together). Blue Krishna needs a
+  hue shift on the whole texture (HueSaturation node) or `_agent1.tint_hero`; say so in VISUAL.
+- `k.shock_rings` adds a wide soft torus under each ring that reads as a milky band from low or close cameras.
+- `k.torus(rot, scale)` and `k.cyl(rot, scale)` scale on local axes after rotating: bake rotation first.
+- `k.mountains` ignores the z of `center`. `k.mat_noise` paving under a strength-5 sun washes to near white.
+- No `#` comment inside a CHECKLIST `dict(...)` before its trailing comma (syntax error).

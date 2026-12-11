@@ -604,3 +604,61 @@ def _p_lunge_strike(h):
 
 for _f in (_p_dash, _p_seated, _p_lunge_strike):
     k.POSES[_f.__name__[3:]] = _f
+
+
+# ------------------------------------------------------------------------------------------------- wave 10 helpers
+def fluted_pillar(loc, h=6.0, r=0.42, m=None, name="fpillar", sections=((0.0, 1.5, 8), (0.18, 1.0, 16), (0.45, 0.9, 32),
+                  (0.7, 1.15, 64), (0.86, 1.35, 16)), amp=0.12, ring=192, steps=60):
+    """lathe-turned star/gear-fluted column (Hoysala style): profile radius x flute count change up the shaft.
+    sections = (z fraction, radius factor, flutes); the profile is interpolated and bulged into turned rings."""
+    import bmesh
+    bm = bmesh.new()
+    rows = []
+    for s in range(steps + 1):
+        f = s / steps
+        i = max(j for j, sec in enumerate(sections) if sec[0] <= f)
+        z0, k0, n0 = sections[i]
+        z1, k1 = (sections[i + 1][0], sections[i + 1][1]) if i + 1 < len(sections) else (1.0, k0)
+        u = (f - z0) / max(1e-6, z1 - z0)
+        rad = r * (k0 + (k1 - k0) * u) * (1 + 0.08 * math.sin(u * math.pi * 3) ** 2)   # turned bulges
+        row = []
+        for t in range(ring):
+            a = 2 * math.pi * t / ring
+            tri = abs(((a * n0 / (2 * math.pi)) % 1.0) - 0.5) * 2      # 0..1 triangle wave: sharp star points
+            rr = rad * (1 - amp + amp * tri)
+            row.append(bm.verts.new((math.cos(a) * rr, math.sin(a) * rr, f * h)))
+        rows.append(row)
+    for a, b in zip(rows, rows[1:]):
+        for t in range(ring):
+            bm.faces.new((a[t], a[(t + 1) % ring], b[(t + 1) % ring], b[t]))
+    bm.faces.new(rows[-1]); bm.faces.new(list(reversed(rows[0])))
+    o = k.mesh_obj(name, bm, m)
+    base = k.box(name + "_base", (r * 3.2, r * 3.2, 0.5), (0, 0, -0.25), m)
+    cap = k.box(name + "_cap", (r * 3.6, r * 3.6, 0.35), (0, 0, h + 0.17), m)
+    o = k.join([o, base, cap], name)
+    o.location = loc
+    return o
+
+
+def wing_swarm(center, spread, n=40, span=(1.0, 3.0), m=None, seed=0, name="swarm", face_to=(0, -1, 0)):
+    """flat bat/wyvern silhouettes (body + two jagged wings) scattered in a volume, roughly facing the camera"""
+    import bmesh
+    rnd = random.Random(seed)
+    P = []
+    for i in range(n):
+        s = rnd.uniform(*span)
+        up = rnd.uniform(0.1, 0.6)
+        bm = bmesh.new()
+        pts = [(0, 0, 0.12), (0.35, 0, 0.2 + up * 0.3), (0.7, 0, 0.35 + up), (1.0, 0, 0.15 + up * 0.6), (0.78, 0, 0.02),
+               (0.6, 0, 0.12), (0.42, 0, -0.04), (0.2, 0, 0.0), (0, 0, -0.15)]
+        V = [bm.verts.new((x * s, 0, z * s)) for x, _, z in pts] + [bm.verts.new((-x * s, 0, z * s)) for x, _, z in pts[1:-1]]
+        bm.faces.new(V[:9]); bm.faces.new([V[0]] + V[9:] + [V[8]])
+        o = k.mesh_obj(f"{name}{i}", bm, m)
+        o.location = Vector(center) + Vector([rnd.uniform(-q, q) for q in spread])
+        d = (Vector(face_to) - o.location).normalized()
+        o.rotation_euler = (-d).to_track_quat("Y", "Z").to_euler()
+        o.rotation_euler.rotate_axis("Y", math.radians(rnd.uniform(-35, 35)))
+        P.append(o)
+    o = k.join(P, name)
+    o.visible_shadow = False
+    return o

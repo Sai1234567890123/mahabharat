@@ -766,3 +766,46 @@ def flower_meadow(k, center, extent, n, m, r=(0.04, 0.09), seed=0, name="flowers
         p = Vector((cx + rnd.uniform(-extent[0], extent[0]), cy + rnd.uniform(-extent[1], extent[1]), rnd.uniform(0.15, 0.5)))
         bmesh.ops.create_icosphere(bm, subdivisions=1, radius=rnd.uniform(*r), matrix=Matrix.Translation(p))
     return k.mesh_obj(name, bm, m)
+
+
+def figure(k, J, skin, cloth=None, armor=None, name="fig", s=1.0, head_r=0.12, muscle=1.0):
+    """primitive humanoid from a joint dict (local metres, figure ~1.8 m): keys pelvis chest head
+    sL eL hL sR eR hR (shoulder/elbow/hand) pL kL fL pR kR fR (hip/knee/foot). Missing keys are skipped.
+    cloth = dhoti around the pelvis and thighs, armor = breastplate shell. Returns the joined object."""
+    V = {n: Vector(p) * s for n, p in J.items()}
+    cloth = cloth or skin
+    P = []
+    mu = muscle * s
+    if "pelvis" in V and "chest" in V:
+        P.append(tube(k, [V["pelvis"], V["chest"]], 0.16 * mu, 0.2 * mu, armor or skin, name=name + "_torso", seg=14))
+        P.append(k.sphere(name + "_chestb", 0.21 * mu, tuple(V["chest"]), armor or skin, seg=16, scale=(1.25, 0.8, 0.75)))
+        P.append(k.sphere(name + "_hipb", 0.19 * mu, tuple(V["pelvis"]), cloth, seg=16, scale=(1.15, 0.9, 0.8)))
+    if "head" in V:
+        P.append(k.sphere(name + "_head", head_r * s, tuple(V["head"]), skin, seg=16, scale=(0.9, 1.0, 1.1)))
+        if "chest" in V:
+            P.append(tube(k, [V["chest"], V["head"]], 0.07 * mu, 0.06 * mu, skin, name=name + "_neck", seg=10))
+    for a, b, c, r0 in (("sL", "eL", "hL", 0.075), ("sR", "eR", "hR", 0.075), ("pL", "kL", "fL", 0.1), ("pR", "kR", "fR", 0.1)):
+        if a in V and b in V:
+            leg = a.startswith("p")
+            m1 = cloth if leg else skin
+            P.append(tube(k, [V[a], V[b]], r0 * mu, r0 * 0.8 * mu, m1, name=f"{name}_{a}{b}", seg=10))
+            if c in V:
+                P.append(tube(k, [V[b], V[c]], r0 * 0.8 * mu, r0 * 0.55 * mu, skin, name=f"{name}_{b}{c}", seg=10))
+                P.append(k.sphere(f"{name}_{c}x", (0.06 if not leg else 0.07) * mu, tuple(V[c]), skin, seg=10,
+                                  scale=(1, 1.6, 0.7) if leg else (1, 1, 1)))
+            if not leg:
+                P.append(k.sphere(f"{name}_{a}d", 0.1 * mu, tuple(V[a]), armor or skin, seg=12))
+    return k.join(P, name)
+
+
+def zigzag_bolt(k, p0, p1, m, n=10, jitter=0.3, w=0.06, seed=0, name="bolt"):
+    """jagged emissive lightning ribbon from p0 to p1 (seen from any side: two crossed ribbons)"""
+    rnd = random.Random(seed)
+    a, b = Vector(p0), Vector(p1)
+    pts = [a.lerp(b, i / n) + (Vector([rnd.uniform(-jitter, jitter) for _ in range(3)]) if 0 < i < n else Vector()) for i in range(n + 1)]
+    ws = [w * (1 - 0.6 * i / n) for i in range(n + 1)]
+    r1 = k.ribbon(name + "_a", [tuple(p) for p in pts], ws, m, up=(0, 1, 0))
+    r2 = k.ribbon(name + "_b", [tuple(p) for p in pts], ws, m, up=(1, 0, 0))
+    o = k.join([r1, r2], name)
+    o.visible_shadow = False
+    return o

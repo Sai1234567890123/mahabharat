@@ -18,7 +18,9 @@ A check is a dict:
   metric  dist (a, b) | angle (a, b, c, inner angle at b) | height (a, above the floor) | height_rel (a minus b, Z)
           | speed (a, m/s) | vz (a, vertical velocity m/s) | dir (from a to b, dot with `dir`) | phase_len (seconds)
           | peaks (number of speed peaks of a above `value2` m/s) | duration (take seconds)
-Retarget hints: cutoff_hz (smoothing), foot_lock (both | detect | none), root_motion (root | in_place),
+Retarget hints: cutoff_hz (smoothing), phase_cutoffs {phase: Hz} (lower in holds, higher at releases and impacts) and
+  snap [(point, m/s)] (frames where that point moves faster get snap_cutoff_hz, default 15 Hz): see filter_schedule(),
+  foot_lock (both | detect | none), root_motion (root | in_place),
   fingers (curl per hand for anim_lib.Hero.fingers; FreeMoCap's body model has no finger joints),
   anchors [(hand side, landmark)]: hand-to-body contacts kept through the change of proportions (retarget_core.anchor_ik)
   points  landmark names from retarget_core.MP33 or the derived hip_c, sh_c, ear_c, eye_c, mouth_c, hand_l, hand_r;
@@ -28,7 +30,6 @@ Retarget hints: cutoff_hz (smoothing), foot_lock (both | detect | none), root_mo
 """
 from __future__ import annotations
 
-import math
 import pathlib
 import re
 
@@ -55,7 +56,7 @@ MOVES = [
         plants=[("foot_L", 0.0, None), ("foot_R", 0.0, None)],
         contacts={"feet": "both planted the whole take"},
         hints=dict(cutoff_hz=6.0, foot_lock="both", root_motion="in_place", fingers={"L": 80, "R": 20},
-                   anchors=[("L", "eye_c")]),
+                   anchors=[("L", "eye_c")], phase_cutoffs={"look": 3.0}),
         checks=[
             dict(id="bow_to_forehead", metric="dist", points=["hand_l", "eye_c"], phase="touch", agg="min", op="<=",
                  value=0.22, what="bow hand comes within 22 cm of the eyes (the stick touches the forehead)"),
@@ -77,7 +78,8 @@ MOVES = [
         sides=ARCHER, plants=[("foot_L", 0.0, None), ("foot_R", 0.0, None)],
         contacts={"feet": "both planted, side-on stance"},
         hints=dict(cutoff_hz=8.0, foot_lock="both", root_motion="in_place", fingers={"L": 80, "R": 55},
-                   anchors=[("R", "mouth_right")], note="keep the release snap: cutoff 8 Hz, not 6"),
+                   anchors=[("R", "mouth_right")], note="keep the release snap: cutoff 8 Hz, not 6",
+                   phase_cutoffs={"hold": 3.0, "release": 15.0}, snap=[("hand_r", 1.5)]),
         checks=[
             dict(id="anchor_at_cheek", metric="dist", points=["hand_r", "mouth_right"], phase="hold", agg="median",
                  op="<=", value=0.12, what="draw hand within 12 cm of the cheek (mouth corner) at the hold"),
@@ -102,7 +104,7 @@ MOVES = [
         plants=[("foot_L", 0.0, None), ("foot_R", 0.0, None)],
         contacts={"feet": "planted; a small weight shift is fine"},
         hints=dict(cutoff_hz=10.0, foot_lock="both", root_motion="in_place", fingers={"L": 80, "R": 55},
-                   anchors=[("R", "mouth_right")]),
+                   anchors=[("R", "mouth_right")], snap=[("hand_r", 1.5)]),
         checks=[
             dict(id="three_releases", metric="peaks", points=["hand_r"], phase="all", op=">=", value=3, value2=1.2,
                  what="three string-hand speed peaks over 1.2 m/s (three loosings; reaches add peaks too)"),
@@ -124,7 +126,8 @@ MOVES = [
         plants=[("foot_L", 0.0, None), ("foot_R", 0.0, None)],
         contacts={"feet": "both planted, wider stance"},
         hints=dict(cutoff_hz=8.0, foot_lock="both", root_motion="in_place", fingers={"L": 85, "R": 60},
-                   anchors=[("R", "right_ear")]),
+                   anchors=[("R", "right_ear")], phase_cutoffs={"draw": 5.0, "hold": 3.0, "release": 15.0},
+                   snap=[("hand_r", 1.5)]),
         checks=[
             dict(id="anchor_at_ear", metric="dist", points=["hand_r", "right_ear"], phase="hold", agg="median",
                  op="<=", value=0.12, what="draw hand within 12 cm of the right ear at the hold"),
@@ -146,7 +149,8 @@ MOVES = [
         plants=[("foot_L", 0.0, None), ("foot_R", 0.0, 0.5), ("knee_R", 1.2, None)],
         contacts={"feet": "one stagger step, then the right knee and left foot on the ground",
                   "knee": "right knee touches the floor at about 1.2 s"},
-        hints=dict(cutoff_hz=8.0, foot_lock="detect", root_motion="root", fingers={"L": 80, "R": 30}),
+        hints=dict(cutoff_hz=8.0, foot_lock="detect", root_motion="root", fingers={"L": 80, "R": 30},
+                   snap=[("nose", 0.9)], phase_cutoffs={"down": 4.0}),
         checks=[
             dict(id="head_snap", metric="speed", points=["nose"], phase="hit", agg="max", op=">=", value=1.0,
                  what="the head moves fast (>= 1 m/s) in the first second"),
@@ -189,7 +193,7 @@ MOVES = [
         sides={"L": "both hands on the wheel rim (no bow)", "R": "both hands on the wheel rim"},
         plants=[("foot_L", 0.8, None), ("foot_R", 0.8, None)],
         contacts={"feet": "on the step, flight, landing about 0.8 s, then planted wide"},
-        hints=dict(cutoff_hz=8.0, foot_lock="detect", root_motion="root", fingers={"L": 85, "R": 85},
+        hints=dict(cutoff_hz=8.0, foot_lock="detect", root_motion="root", fingers={"L": 85, "R": 85}, snap=[("hip_c", 1.2)],
                    note="the floor is the ground he lands on; the step makes the start feet higher"),
         checks=[
             dict(id="starts_on_step", metric="height", points=["left_ankle|right_ankle"], phase="start", agg="median",
@@ -208,7 +212,8 @@ MOVES = [
         sides={"L": "bow held low, tip down", "R": "open palm raised, fingers up, facing the target"},
         plants=[("foot_L", 0.0, None), ("foot_R", 0.0, None)],
         contacts={"feet": "both planted"},
-        hints=dict(cutoff_hz=6.0, foot_lock="both", root_motion="in_place", fingers={"L": 80, "R": 0}),
+        hints=dict(cutoff_hz=6.0, foot_lock="both", root_motion="in_place", fingers={"L": 80, "R": 0},
+                   phase_cutoffs={"hold": 3.0}),
         checks=[
             dict(id="palm_raised", metric="height_rel", points=["hand_r", "right_shoulder"], phase="hold", agg="median",
                  op=">=", value=-0.15, what="palm at shoulder height or higher"),
@@ -229,6 +234,7 @@ MOVES = [
         plants=[("foot_L", 0.0, None), ("foot_R", 0.0, 2.3), ("foot_R", 2.6, None)],
         contacts={"feet": "planted; the stamp lifts and drives one foot down at about 2.5 s"},
         hints=dict(cutoff_hz=8.0, foot_lock="detect", root_motion="in_place", fingers={"L": 85, "R": 85},
+                   snap=[("hand_r", 1.0), ("right_ankle", 0.6)],
                    note="seated or standing? sai performs standing; the chariot shot can lower the torso"),
         checks=[
             dict(id="hands_together", metric="dist", points=["left_wrist", "right_wrist"], phase="all", agg="median",
@@ -251,7 +257,8 @@ MOVES = [
         sides={"L": "bow lowers slowly to his side", "R": "string hand drops and hangs", "head": "level, looking ahead"},
         plants=[("foot_L", 0.0, None), ("foot_R", 0.0, None)],
         contacts={"feet": "both planted, no step"},
-        hints=dict(cutoff_hz=5.0, foot_lock="both", root_motion="in_place", fingers={"L": 80, "R": 15}),
+        hints=dict(cutoff_hz=5.0, foot_lock="both", root_motion="in_place", fingers={"L": 80, "R": 15},
+                   phase_cutoffs={"still": 2.5}),
         checks=[
             dict(id="starts_up", metric="height_rel", points=["left_wrist", "left_shoulder"], phase="start",
                  agg="median", op=">=", value=-0.20, what="bow starts near shoulder height"),
@@ -437,6 +444,37 @@ def plant_report(move, X, fs, floor_z=0.0):
     return out
 
 
+SNAP_CUTOFF_HZ = 15.0
+NAMED_PHASE_KINDS = ("still", "after", "before", "argmin", "argmax")
+
+
+def filter_schedule(move, X, fs, base=None):
+    """[(start, stop, cutoff_hz)] for retarget_core.smooth_phased, found in this take (X: hero-frame landmarks,
+    already smoothed once at the base cutoff so speeds are not jitter): the move's phase_cutoffs on its named phases
+    (a 'release' segment starts 0.05 s before the hold ends, so the first frames of the loose are sharp), then a snap
+    segment (snap_cutoff_hz) around every frame where a hint point moves faster than its threshold (+-0.1 s).
+    Snap segments come last so they win over a hold that touches them."""
+    h = move.get("hints", {})
+    segs = []
+    pc = h.get("phase_cutoffs", {})
+    if pc:
+        ph = find_phases(move, X, fs)
+        for name, cut in pc.items():
+            if name not in ph:
+                continue
+            s, e = ph[name]
+            if name == "release":
+                s = max(0, s - int(0.05 * fs))
+            segs.append((int(s), int(e), float(cut), name))
+    pad = int(0.1 * fs)
+    for pt, thr in h.get("snap", []):
+        v = rc.speed(X, pt, fs, span_s=0.05)
+        for s, e in rc._runs(v > thr):
+            segs.append((max(0, int(s) - pad), min(len(X), int(e) + pad), float(h.get("snap_cutoff_hz", SNAP_CUTOFF_HZ)),
+                         f"snap:{pt}"))
+    return segs
+
+
 def draw_hand(X):
     """which hand drew in an archery take: 'R' when the right hand came closer to the face than the left. For a
     left-handed take (performer drew with the left), mirror it (retarget_core.mirror) so the hero draws right."""
@@ -446,3 +484,97 @@ def draw_hand(X):
 
 
 ARCHERY = {"move02", "move03", "move04"}
+
+
+# ---- finger poses (FreeMoCap's body model has no finger joints) ------------------------------------------------------------
+# degrees per joint (01, 02, 03) about each finger bone's local X, the convention of anim_lib.Hero.fingers (+ closes)
+FINGERS = ("f_index", "f_middle", "f_ring", "f_pinky", "thumb")
+FINGER_POSES = {
+    "open": dict(f_index=(2, 3, 2), f_middle=(2, 3, 2), f_ring=(3, 4, 3), f_pinky=(4, 5, 4), thumb=(0, 5, 5)),
+    "palm": dict(f_index=(0, 0, 0), f_middle=(0, 0, 0), f_ring=(0, 0, 0), f_pinky=(0, 0, 0), thumb=(0, 0, 0)),
+    "relaxed": dict(f_index=(10, 18, 12), f_middle=(14, 22, 14), f_ring=(16, 24, 16), f_pinky=(18, 26, 18),
+                    thumb=(6, 10, 8)),
+    # bow grip: the whole hand round the grip, index a little looser, thumb across
+    "grip": dict(f_index=(62, 72, 50), f_middle=(76, 86, 62), f_ring=(80, 88, 64), f_pinky=(84, 90, 68),
+                 thumb=(24, 36, 30)),
+    # Mediterranean draw: three fingers hooked on the string at the first joint, knuckles fairly flat, pinky tucked
+    "draw": dict(f_index=(22, 68, 42), f_middle=(24, 72, 44), f_ring=(26, 74, 46), f_pinky=(62, 82, 60),
+                 thumb=(28, 42, 36)),
+    "fist": dict(f_index=(84, 90, 68), f_middle=(86, 92, 70), f_ring=(86, 92, 70), f_pinky=(86, 92, 70),
+                 thumb=(30, 42, 34)),
+}
+BOW_HAND_MOVES = {"move01", "move02", "move03", "move04", "move05", "move06", "move08", "move10"}
+ARCHERY_RELEASE = ("move02", "move03", "move04")
+
+
+def _curl_pose(curl):
+    c = float(curl)
+    return {f: ((c * 0.55,) * 3 if f == "thumb" else (c * 0.8, c, c * 0.75)) for f in FINGERS}
+
+
+def release_frames(X, fs, speed=1.5, near=0.20):
+    """frames where the string hand looses: the start of a fast run (> speed m/s) of hand_r that begins within `near`
+    metres of the face (mouth corner or ear), flies AWAY from the bow hand and leaves the face (a reach back from the
+    quiver also starts near the ear but comes forward; a fast draw goes away from the bow but INTO the face)"""
+    hr = rc.point(X, "hand_r")
+    v = rc.speed(X, "hand_r", fs, span_s=0.05)
+    d = np.minimum(np.linalg.norm(hr - rc.point(X, "mouth_right"), axis=1),
+                   np.linalg.norm(hr - rc.point(X, "right_ear"), axis=1))
+    away = rc._unit(hr - rc.point(X, "hand_l"))
+    out = []
+    for s, e in rc._runs(v > speed):
+        lo = max(0, s - int(0.1 * fs))
+        hi = min(len(X) - 1, s + max(2, int(0.08 * fs)))
+        if np.nanmin(d[lo:s + 1]) <= near and float((hr[hi] - hr[lo]) @ away[lo]) > 0 and d[hi] > d[lo] + 0.03:
+            out.append(int(s))
+    return out
+
+
+def finger_keys(move, X, fs):
+    """{side: [(frame, pose name or curl dict), ...]} keyed from the move: the bow hand holds the grip; the string hand
+    holds the draw until each release, snaps open over two frames, relaxes, and in a volley takes the next arrow
+    (draw pose again) 0.6 s after the loose; an open palm for the 'wait' hold; fists on the reins and the wheel;
+    otherwise the move's curl hint. X: hero-frame landmarks at fs (any fps)."""
+    F = len(X)
+    hints = move.get("hints", {}).get("fingers", {})
+    keys = {}
+    for side in "LR":
+        if move["id"] in ("move07", "move09"):
+            keys[side] = [(0, "fist")]
+        elif side == "L" and move["id"] in BOW_HAND_MOVES:
+            keys[side] = [(0, "grip")]
+        elif side == "R" and move["id"] in ARCHERY_RELEASE:
+            rel = release_frames(X, fs)
+            k = [(0, "draw")]
+            for i, r in enumerate(rel):
+                k += [(r - 1, "draw"), (r + 1, "open"), (r + int(0.25 * fs), "open"), (r + int(0.45 * fs), "relaxed")]
+                if i + 1 < len(rel):
+                    k += [(r + int(0.6 * fs), "draw")]
+            keys[side] = k
+        elif side == "R" and move["id"] == "move08":
+            ph = find_phases(move, X, fs).get("hold")
+            keys[side] = [(0, "relaxed")] + ([(max(1, ph[0] - int(0.3 * fs)), "relaxed"), (ph[0], "palm")] if ph else [])
+        elif side == "R" and move["id"] == "move06":
+            keys[side] = [(0, "open")]
+        else:
+            keys[side] = [(0, _curl_pose(hints.get(side, 15)))]
+        clean, last = [], -1
+        for f, pz in keys[side]:                         # frames in range and strictly increasing
+            f = int(min(max(f, 0), F - 1))
+            if f > last:
+                clean.append((f, pz)); last = f
+        keys[side] = clean
+    return keys
+
+
+def finger_track(keys, F):
+    """per-frame degrees {bone name: (F,)} from finger_keys(), linear between keys, held after the last"""
+    out = {}
+    for side, k in keys.items():
+        poses = [FINGER_POSES[p] if isinstance(p, str) else p for _, p in k]
+        fr = np.array([f for f, _ in k], float)
+        for fn in FINGERS:
+            for j, seg in enumerate(("01", "02", "03")):
+                vals = np.array([p[fn][j] for p in poses], float)
+                out[f"{fn}.{seg}.{side}"] = np.interp(np.arange(F), fr, vals) if len(fr) > 1 else np.full(F, vals[0])
+    return out

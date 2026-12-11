@@ -29,8 +29,10 @@ from pathlib import Path
 
 try:  # imported as tools.studio_hub.qa_shots or with tools/studio_hub on sys.path
     from .qa_common import Check, PASS, FAIL, WARN, SKIP, REPO, rel, counts
+    from .qa_passports import load_passports, _display_names, named_on_screen
 except ImportError:  # pragma: no cover
     from qa_common import Check, PASS, FAIL, WARN, SKIP, REPO, rel, counts
+    from qa_passports import load_passports, _display_names, named_on_screen
 
 SUITE = "a_shots"
 TITLE = "shots.json schema + route compliance (Decision A)"
@@ -48,6 +50,7 @@ STR_KEYS = ("id", "beat", "panel", "camera", "action", "sound", "frame", "ref", 
 GRADES = ("S", "A", "B", "C")          # studio/pipeline.md "Shot grades (step 4)"
 ROUTES = ("3d", "ai")
 RUNTIME_TOL_S = 0.5
+ROUTES_PATCH_REL = "tools/studio_hub/patches/shot_routes.json"
 
 # ---- classifier vocab -------------------------------------------------------------------------
 # Close / medium framings. Abbreviations are matched case-sensitively, words case-insensitively.
@@ -63,6 +66,8 @@ ENV_WORDS = re.compile(
 WIDE_CAMERA = re.compile(r"\b(extreme wide|wide|aerial|establishing|crane up|top[- ]down|"
                          r"high angle|overhead)\b", re.I)
 EXTREME_WIDE = re.compile(r"\bextreme wide\b", re.I)
+CROWD = re.compile(r"\b(crowds?|armies|army|hosts?|ranks|troops|soldiers|cavalry)\b", re.I)
+PAINTED = re.compile(r"\b(painted|painterly)\b.*\bpanels?\b|\bpanels?\b.*\bpainted\b", re.I)
 SKY_WATER = re.compile(r"\b(sky|skies|clouds?|water|river|sea|ocean|lake|waves?)\b", re.I)
 # Action beats: a hero doing something physical. "arrow" counts: arrows are hero props here.
 ACTION_WORDS = re.compile(
@@ -124,10 +129,23 @@ def classify(shot: dict) -> dict:
     act = sorted({m.group(0).lower() for m in ACTION_WORDS.finditer(action)})
     heroes = heroes_on_screen(shot)
     wide_cam = bool(WIDE_CAMERA.search(camera))
+    # An extreme wide whose subject is a crowd or army is Decision A's "crowds" case even when the hero
+    # rides in it: the teaser's A02 (two chariots between two armies) is route ai with the heroes kept 3D
+    # and composited on top. Hero action verbs alone do not make it an action shot at 5 % of frame height.
+    crowd_wide = bool(EXTREME_WIDE.search(camera) and not close and CROWD.search(frame + " " + action))
+    painted = bool(PAINTED.search(camera + " " + frame))
     if close and heroes:
         proposed, reason = "3d", f"hero(es) {', '.join('@'+h for h in heroes)} in a close/medium framing ({', '.join(close)})"
     elif close:
         proposed, reason = "3d", f"close/medium framing ({', '.join(close)})"
+    elif crowd_wide:
+        who = ("hero(es) " + ", ".join("@" + h for h in heroes) + " small in the crowd: keep them 3D and composite on "
+               "top, as the teaser's A02") if heroes else "no hero on screen"
+        crowd = sorted({m.group(0).lower() for m in CROWD.finditer(frame + " " + action)})
+        proposed, reason = "ai", f"extreme wide of a crowd ({', '.join(crowd)}), {who}"
+    elif painted and not heroes:
+        proposed, reason = "3d", ("painted 2D still panels, not image-to-video (decision A's ai route is only for "
+                                  "wides/crowds/sky/water plates); made in our own 2D/3D pipeline")
     elif heroes and act:
         proposed, reason = "3d", f"action beat ({', '.join(act)}) with hero(es) {', '.join('@'+h for h in heroes)}"
     elif env and wide_cam and (not heroes or EXTREME_WIDE.search(camera)):
@@ -140,13 +158,21 @@ def classify(shot: dict) -> dict:
     else:
         proposed, reason = "3d", "no hero, but not clearly a wide/crowd/sky/water establishing shot"
     return {"close": close, "env": env, "action": act, "heroes": heroes, "wide_cam": wide_cam,
-            "proposed": proposed, "reason": reason}
+            "crowd_wide": crowd_wide, "proposed": proposed, "reason": reason}
+
+
+def route_note(route: str, reason: str) -> str:
+    """route_note text in the teaser's style (studio/episodes/ep01_arjuna_vs_karna/shots.json)."""
+    if route == "ai":
+        return (f"Proposed by qa_shots, sai to confirm (decision A, 9 Dec 2026): {reason}. Drive from our own "
+                "Blender/Unreal layout render (depth + first frame) or a locked key frame.")
+    return f"Proposed by qa_shots, sai to confirm (decision A, 9 Dec 2026): {reason}; 3D rig."
 
 
 def _route_patch(relpath: str, shot: dict, route: str, reason: str) -> str:
-    snippet = {"id": shot.get("id"), "route": route,
-               "route_note": f"Classifier proposal (qa_shots): {reason}. Confirm with sai (decision A)."}
-    return f"# {relpath}: add to shot {shot.get('id')}\n" + json.dumps(snippet, indent=1, ensure_ascii=False)
+    snippet = {"route": route, "route_note": route_note(route, reason)}
+    return (f"# {relpath}: add these two keys to shot {shot.get('id')} (all proposals for this file: "
+            f"{ROUTES_PATCH_REL})\n" + json.dumps(snippet, indent=1, ensure_ascii=False))
 
 
 # ---- per-file checks --------------------------------------------------------------------------
@@ -181,7 +207,23 @@ def _check_ids(key, relpath, shots) -> list[Check]:
                   f"{len(ids)} shots")]
 
 
-def _check_runtime(key, relpath, data, shots) -> list[Check]:
+def _shots_md_runtime(md: Path) -> str:
+    """What the sibling shots.md (the human-readable shot cards) says about the runtime, if anything."""
+    if not md.is_file():
+        return ""
+    text = md.read_text(encoding="utf-8")
+    bits = []
+    h1 = re.search(r"^#\s.*\((\d+(?:\.\d+)?)\s*s\b", text, re.M)
+    tot = re.search(r"^Total:\s*(\d+(?:\.\d+)?)\s*s", text, re.M)
+    if h1:
+        bits.append(f"its heading says {h1.group(1)} s")
+    if tot:
+        ln = text[:tot.start()].count("\n") + 1
+        bits.append(f"its 'Total:' line {ln} says {tot.group(1)} s")
+    return (" shots.md: " + ", ".join(bits) + ".") if bits else ""
+
+
+def _check_runtime(key, relpath, data, shots, md: Path | None = None) -> list[Check]:
     durs = [s.get("dur") for s in shots if isinstance(s, dict)]
     if not all(isinstance(d, (int, float)) and not isinstance(d, bool) for d in durs):
         return [Check(SUITE, _cid(key, "_file", "runtime"), relpath, "runtime_s matches sum of dur", SKIP,
@@ -195,9 +237,17 @@ def _check_runtime(key, relpath, data, shots) -> list[Check]:
     if abs(rt - total) <= RUNTIME_TOL_S:
         return [Check(SUITE, _cid(key, "_file", "runtime"), relpath, "runtime_s matches sum of dur", PASS,
                       f"runtime_s {rt:g} s, sum of dur {total:g} s")]
+    md_note = _shots_md_runtime(md) if md is not None else ""
+    patch = f'# {relpath}\n-  "runtime_s": {rt:g},\n+  "runtime_s": {total:g},'
+    if md_note and f"heading says {rt:g} s" in md_note:
+        patch += (f"\n# {relpath.rsplit('/', 1)[0]}/shots.md: change '({rt:g} s,' in the H1 heading to "
+                  f"'({total:g} s,'")
     return [Check(SUITE, _cid(key, "_file", "runtime"), relpath, "runtime_s matches sum of dur", WARN,
-                  f"runtime_s {rt:g} s but shots sum to {total:g} s (diff {total - rt:+g} s, tolerance {RUNTIME_TOL_S} s)",
-                  f'-  "runtime_s": {rt:g},\n+  "runtime_s": {total:g},')]
+                  f"runtime_s {rt:g} s but the {len(shots)} shots' dur values sum to {total:g} s "
+                  f"(diff {total - rt:+g} s, tolerance {RUNTIME_TOL_S} s).{md_note}"
+                  + (" The shot cards' own total agrees with the dur sum, so runtime_s (and the shots.md heading) "
+                     "is the stale number." if f"says {total:g} s" in md_note.split("'Total:'", 1)[-1] and "'Total:'" in md_note else ""),
+                  patch)]
 
 
 def _check_acts(key, relpath, data, shots) -> list[Check]:
@@ -318,7 +368,7 @@ def _check_route(key, relpath, shot, n) -> Check:
             return Check(SUITE, cid, target, name, FAIL,
                          f"route ai but hero(es) {heroes} on screen in a close/medium framing ({', '.join(k['close'])}); decision A keeps hero close-ups on 3d",
                          _route_patch(relpath, shot, "3d", k["reason"]))
-        if k["heroes"] and k["action"]:
+        if k["heroes"] and k["action"] and not k["crowd_wide"]:
             return Check(SUITE, cid, target, name, FAIL,
                          f"route ai but action beat ({', '.join(k['action'])}) with hero(es) {heroes}; decision A keeps action shots on 3d",
                          _route_patch(relpath, shot, "3d", k["reason"]))
@@ -343,23 +393,36 @@ def _check_route(key, relpath, shot, n) -> Check:
     return Check(SUITE, cid, target, name, PASS, "3d")
 
 
-def _check_chars(key, relpath, shot, n) -> Check:
-    """Every @handle the frame text puts on screen should be in chars (the cast list drives the
-    verbatim passport descriptors in frame_prompts.md)."""
+def _check_chars(key, relpath, shot, n, names: dict | None = None) -> Check:
+    """Every character the frame text puts on screen should be in chars (the cast list drives the
+    verbatim passport descriptors in frame_prompts.md). Two readings: an @handle (certain), or a
+    passport's display name such as 'Shalya' or 'Bharata' (not "Karna's chariot", which is a
+    possession; "Shalya's shape" does count). This is the one place a chars gap is reported; suite b
+    refers to this check instead of counting it again."""
     sid = str(shot.get("id") or f"#{n + 1}")
     chars = shot.get("chars") if isinstance(shot.get("chars"), list) else []
     have = {str(c).lstrip("@") for c in chars}
     _, frame, _ = _texts(shot)
-    missing = sorted(set(HANDLE.findall(frame)) - have)
-    name = "frame @handles are listed in chars"
-    if not missing:
+    by_handle = sorted(set(HANDLE.findall(frame)) - have)
+    by_name = [(nm, hs) for nm, hs in named_on_screen(frame, names or {}, have | set(by_handle))]
+    name = "frame characters are listed in chars"
+    if not by_handle and not by_name:
         return Check(SUITE, _cid(key, sid, "chars"), f"{relpath}#{sid}", name, PASS,
                      ", ".join(sorted("@" + h for h in have)) or "no characters")
-    new_chars = list(chars) + ["@" + h for h in missing]
-    return Check(SUITE, _cid(key, sid, "chars"), f"{relpath}#{sid}", name, WARN,
-                 "frame text puts " + ", ".join("@" + h for h in missing) + " on screen but chars omits them",
-                 f"# {relpath}: shot {sid}\n-  \"chars\": {json.dumps(chars, ensure_ascii=False)},\n"
+    add = list(by_handle) + [hs[0] for _, hs in by_name if len(hs) == 1]
+    parts = []
+    if by_handle:
+        parts.append("frame text @-mentions " + ", ".join("@" + h for h in by_handle))
+    if by_name:
+        parts.append("frame text names " + ", ".join(f"{nm} (@{'/@'.join(hs)})" for nm, hs in by_name))
+    detail = ("; ".join(parts) + " on screen, but chars is " + json.dumps(chars, ensure_ascii=False)
+              + "; add them so frame_prompts.md carries their passport descriptor (suite b checks the paste)")
+    patch = ""
+    if add:
+        new_chars = list(chars) + ["@" + h for h in add]
+        patch = (f"# {relpath}: shot {sid}\n-  \"chars\": {json.dumps(chars, ensure_ascii=False)},\n"
                  f"+  \"chars\": {json.dumps(new_chars, ensure_ascii=False)},")
+    return Check(SUITE, _cid(key, sid, "chars"), f"{relpath}#{sid}", name, WARN, detail, patch)
 
 
 def _check_teaser_set(repo, key, relpath, data, shots) -> list[Check]:
@@ -395,7 +458,7 @@ def _check_teaser_set(repo, key, relpath, data, shots) -> list[Check]:
                            f"missing from file: {', '.join(sorted(set(proposed) - set(actual))) or '-'}")]
 
 
-def check_file(repo: Path, path: Path) -> list[Check]:
+def check_file(repo: Path, path: Path, names: dict | None = None) -> list[Check]:
     relpath = rel(repo, path)
     key = file_key(relpath)
     if relpath.startswith(LEGACY_PREFIXES):
@@ -424,14 +487,14 @@ def check_file(repo: Path, path: Path) -> list[Check]:
         out.append(Check(SUITE, _cid(key, "_file", "shots_list"), relpath, "every shot is an object", FAIL,
                          f"{len(shots) - len(shots_d)} non-object entries"))
     out += _check_ids(key, relpath, shots_d)
-    out += _check_runtime(key, relpath, data, shots_d)
+    out += _check_runtime(key, relpath, data, shots_d, path.parent / "shots.md")
     out += _check_acts(key, relpath, data, shots_d)
     for n, shot in enumerate(shots_d):
         out += _check_shot_schema(key, relpath, shot, n)
         out.append(_check_dur(key, relpath, shot, n))
         out.append(_check_grade(key, relpath, shot, n))
         out.append(_check_route(key, relpath, shot, n))
-        out.append(_check_chars(key, relpath, shot, n))
+        out.append(_check_chars(key, relpath, shot, n, names))
     if "ep01_arjuna_vs_karna" in relpath:
         out += _check_teaser_set(repo, key, relpath, data, shots_d)
     return out
@@ -443,8 +506,9 @@ def run(repo: Path = REPO) -> list[Check]:
     out: list[Check] = []
     if not files:
         return [Check(SUITE, _cid("_repo", "found"), ".", "shots.json files exist", SKIP, "no shots.json found")]
+    names = _display_names(load_passports(repo))
     for p in files:
-        out += check_file(repo, p)
+        out += check_file(repo, p, names)
     # de-duplicate ids deterministically (e.g. two shots both missing an id)
     seen: dict[str, int] = {}
     for c in out:
@@ -456,7 +520,48 @@ def run(repo: Path = REPO) -> list[Check]:
     return sorted(out, key=lambda c: c.id)
 
 
+def routes_patch(repo: Path = REPO) -> dict:
+    """{shots.json path: {shot id: {route, route_note}}} for every current shot with no route: the
+    classifier's proposal, to merge into each shot after sai confirms (NEXT_TASKS task 5 style)."""
+    repo = Path(repo)
+    out: dict = {}
+    for p in find_shot_files(repo):
+        relpath = rel(repo, p)
+        if relpath.startswith(LEGACY_PREFIXES):
+            continue
+        try:
+            data = json.loads(p.read_text(encoding="utf-8"))
+        except (OSError, UnicodeDecodeError, json.JSONDecodeError):
+            continue
+        shots = data.get("shots") if isinstance(data, dict) else None
+        if not isinstance(shots, list):
+            continue
+        for sh in shots:
+            if isinstance(sh, dict) and "route" not in sh and "dur" in sh:
+                k = classify(sh)
+                out.setdefault(relpath, {})[str(sh.get("id"))] = {"route": k["proposed"],
+                                                                  "route_note": route_note(k["proposed"], k["reason"])}
+    return out
+
+
+def write_routes_patch(repo: Path = REPO) -> Path:
+    data = routes_patch(repo)
+    summary = {f: {"ai": sorted(i for i, v in d.items() if v["route"] == "ai"),
+                   "3d": len([1 for v in d.values() if v["route"] == "3d"])} for f, d in data.items()}
+    doc = {"_how": ("Proposed route / route_note per shot (qa_shots classifier, decision A of 9 Dec 2026). "
+                    "Nothing here is applied: after sai confirms, merge each entry into the shot with that id "
+                    "in the named shots.json and add \"route_status\" at the top, as the teaser does."),
+           "_summary": summary, "files": data}
+    path = repo / ROUTES_PATCH_REL
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(json.dumps(doc, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
+    return path
+
+
 if __name__ == "__main__":  # pragma: no cover
+    import sys
+    if "--write-patches" in sys.argv:
+        print("wrote", write_routes_patch(REPO))
     res = run(REPO)
     print(counts(res))
     for c in res:

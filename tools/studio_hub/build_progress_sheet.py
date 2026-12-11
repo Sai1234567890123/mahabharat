@@ -469,8 +469,13 @@ def sec_cast(r: Repo) -> tuple[str, dict]:
         if pp.is_file():
             lines = [l for l in pp.read_text(encoding="utf-8", errors="replace").splitlines() if l.strip()]
             first = lines[0] if lines else ""
+            appr = next((l for l in lines[:12] if re.match(r"\s*[-*]\s+\*\*approved:?\*\*", l, re.I)), "")
             if "LOCKED" in first or any(re.match(r"\W*status\W*locked", l, re.I) for l in lines[:12]):
                 passport = "locked"
+            elif appr and "DRAFT" not in first.upper():
+                # same rule as qa_passports: an "**Approved:**" line counts as approved (studio/cast/shalya)
+                dm = re.search(r"(\d{4}-\d{2}-\d{2})", appr)
+                passport = "approved" + (f" (build approved {dm.group(1)}, limited use)" if dm else "")
             else:
                 passport = "draft"
             m = re.search(r"approved by sai ([0-9-]+)", first)
@@ -497,7 +502,8 @@ def sec_cast(r: Repo) -> tuple[str, dict]:
         stats["model3d"] += 1 if (glbs or blends) else 0
     txt = ["## Cast", "",
            "One row per folder in `studio/cast/` (except `checks/`). Passport is \"locked\" when the title line of "
-           "`passport.md` says LOCKED (or a `Status: locked` line near the top), otherwise \"draft\". Sheets are `sheet*.png` and `turnaround*.png` in the "
+           "`passport.md` says LOCKED (or a `Status: locked` line near the top), \"approved\" when it has an "
+           "`**Approved:**` line (sai approved the build for named shots only), otherwise \"draft\". Sheets are `sheet*.png` and `turnaround*.png` in the "
            "folder; model sheets are the `.png` files in `model/`; 3D counts every `.glb` and `.blend` under the "
            "folder; the rig column shows the newest `*_hero_v*.blend` by name. `kit/` holds props, not a character, and is "
            f"left out ({len(r.files('studio/cast/kit', '*.png'))} prop sheets in `studio/cast/kit/model/`).",
@@ -509,7 +515,7 @@ def sec_cast(r: Repo) -> tuple[str, dict]:
               + ", ".join(f"@{c} ({used[c]})" for c in sorted(set(used) - seen)) + "."
               if set(used) - seen else "Every character named in a shot has a cast folder."), "",
            f"Totals: {stats['characters']} folders, {stats['passport_locked']} locked passports, "
-           f"{stats['passport_draft']} drafts, {stats['passport_none']} with no passport, {stats['rigged']} rigged "
+           f"{stats['passport_approved']} approved for limited use, {stats['passport_draft']} drafts, {stats['passport_none']} with no passport, {stats['rigged']} rigged "
            f"(files present), {stats['model3d']} with any 3D file.", ""]
     return "\n".join(txt), stats
 
@@ -673,7 +679,12 @@ def sec_assets(r: Repo, st: dict, inv: dict, reg: dict, cat: dict) -> tuple[str,
         rows.append([name, f"{n(picks) if picks is not None else '-'} rows ({pf})", archived,
                      n(inv_files) if folders else "-", n(reg_assets) if reg_assets is not None else "-"])
     ms_pct = pct(rep["value"], ms_picks)
-    stats = dict(ms_picks=ms_picks, ms_live=rep["value"], ms_pct=ms_pct, ms_repo=st["ms_done"],
+    mxr = r.csv(f"{CAT}/mixamo_clips.csv")
+    disagree = [label for label, ok in (
+        ("Sketchfab", len(r.csv(f"{CAT}/sketchfab_picks.csv")) == inv.get("sketchfab/scan/", 0)),
+        ("Mixamo", sum(1 for x in mxr if x.get("kind") == "clip") == inv.get("mixamo/clip/", 0)
+         and len({x.get("file") for x in mxr if x.get("kind") == "pack"}) == inv.get("mixamo/pack/", 0))) if not ok]
+    stats = dict(bucket_disagree=disagree, ms_picks=ms_picks, ms_live=rep["value"], ms_pct=ms_pct, ms_repo=st["ms_done"],
                  tot_picks=tot_picks, tot_arch=tot_arch)
     txt = ["## Asset archive (per source)", "",
            f"Pick lists are the CSVs in `{CAT}/`. \"Stored\" is the `docs/STATUS.md` table (snapshot {st['date']}). "
@@ -682,7 +693,8 @@ def sec_assets(r: Repo, st: dict, inv: dict, reg: dict, cat: dict) -> tuple[str,
            f"`{CAT}/master_register/SUMMARY.md` (by source, assets).", "",
            table(["Source", "Picks", "Archived / stored", "Bucket files (INVENTORY)", "Master register assets"], rows),
            "",
-           f"Megascans: {n(rep['value'])} of {n(ms_picks)} picks archived = {ms_pct} ({rep['source']}). The newest "
+           f"Megascans: {n(rep['value'])} of {n(ms_picks)} picks archived = {ms_pct} ({rep['source']}; the "
+           f"{n(ms_picks)} are megascans_picks.csv rows, without the {n(mp_picks)} megaplants rows in the table). The newest "
            f"repo number is {n(st['ms_done'])} (`docs/STATUS.md`, {st['date']}), so the repo files are behind.", "",
            f"Master register: {n(reg['rows'])} rows, {n(reg['assets'])} assets "
            f"(`{CAT}/master_register/SUMMARY.md`); {n(reg['by_status'].get('planned', (0, 0))[1])} assets are "
@@ -708,7 +720,10 @@ def sec_credits(r: Repo, st: dict) -> tuple[str, dict]:
                     "complete" if ok else "mismatch"])
     trees = "Mobile Trees" in t
     total = sum(to_int(x[4]) for x in res)
-    stats = dict(listed=total, ok=all(x[5] == "complete" for x in res), trees_listed=trees)
+    log = r.text("world/forest/fab_asset_licences.md")
+    trees_ccby = bool(re.search(r"Mobile Trees Pack 44.*CC-BY", log))
+    stats = dict(listed=total, ok=all(x[5] == "complete" for x in res) and (trees or not trees_ccby),
+                 lists_ok=all(x[5] == "complete" for x in res), trees_listed=trees, trees_ccby=trees_ccby)
     txt = ["## CC-BY credit status", "",
            f"Every CC-BY pick must be listed in `{CAT}/CREDITS.md` (rebuilt by `tools/asset_catalogue/make_credits.py`)."
            " Compared here: CC-BY rows in the pick list, rows in the credits CSV, the count in the CREDITS.md section "
@@ -717,9 +732,12 @@ def sec_credits(r: Repo, st: dict) -> tuple[str, dict]:
                   "State"], res), "",
            f"Total CC-BY items listed: {n(total)}. docs/STATUS.md says {n(st['credits_models'])} Sketchfab models and "
            f"{n(st['credits_sounds'])} sounds.",
-           "The Mobile Trees Pack 44 canopy trees used in the forest ruins are CC-BY (`world/README.md`) and "
-           + ("are listed in CREDITS.md." if trees else "are not listed in CREDITS.md yet; they are recorded in "
-              "`world/forest/fab_asset_licences.md`."), ""]
+           "The Mobile Trees Pack 44 canopy trees used in the forest ruins are CC-BY 4.0 "
+           "(`world/forest/fab_asset_licences.md` line 30, `world/README.md`) and "
+           + ("are listed in CREDITS.md." if trees else "are not listed in CREDITS.md yet: the table above covers "
+              "only the Sketchfab and Freesound pick lists. QA check "
+              "`c_credits/licence_log/fab_asset_licences_md/mobile_trees_pack_44` carries the row to add "
+              "(`tools/studio_hub/patches/credits_missing.md`)."), ""]
     return "\n".join(txt), stats
 
 
@@ -872,13 +890,24 @@ def sec_contradictions(r: Repo, st: dict, inv: dict, reg: dict, cat: dict, pl: d
     add("Sketchfab in the bucket", f"{n(sk)} models (sketchfab_picks.csv; STATUS.md says {st['stored'].get('Sketchfab', '')})",
         f"{n(inv.get('sketchfab/scan/', 0))} files under sketchfab/scan/ (INVENTORY.md, {inv.get('_date')})",
         sk == inv.get("sketchfab/scan/", 0))
-    mx = len(r.csv(f"{CAT}/mixamo_clips.csv"))
-    add("Mixamo", f"{n(mx)} rows in mixamo_clips.csv; STATUS.md says {st['stored'].get('Mixamo', '')}",
+    mxr = r.csv(f"{CAT}/mixamo_clips.csv")
+    mx_clip = sum(1 for x in mxr if x.get("kind") == "clip")
+    mx_packs = len({x.get("file") for x in mxr if x.get("kind") == "pack"})
+    # 434 rows are 19 single clips plus the clips inside 13 pack zips, so compare like with like
+    add("Mixamo", f"{n(len(mxr))} rows in mixamo_clips.csv = {mx_clip} single clips + {n(len(mxr) - mx_clip)} clips "
+        f"inside {mx_packs} pack zips; STATUS.md says {st['stored'].get('Mixamo', '')}",
         f"{inv.get('mixamo/clip/', 0)} clip + {inv.get('mixamo/pack/', 0)} pack files in the bucket (INVENTORY.md)",
-        mx == inv.get("mixamo/clip/", 0) + inv.get("mixamo/pack/", 0))
+        mx_clip == inv.get("mixamo/clip/", 0) and mx_packs == inv.get("mixamo/pack/", 0))
+    mx_ids = {x["id"] for x in r.csv(f"{CAT}/master_register/master_register.csv") if x.get("id", "").startswith("MX-")}
+    if mxr:
+        add("Mixamo register ids", f"{n(len(mxr))} clips (mixamo_clips.csv)",
+            f"{n(len(mx_ids))} distinct MX- ids (master_register.csv; build_register.py cuts each id to 40 "
+            "characters, QA check d_assets/idscheme/mixamo_clips.csv)", len(mx_ids) == len(mxr))
+    qk_files = inv.get("quaternius/", 0)
+    qk_reg = reg["by_source"].get("Quaternius", (0, 0))[1]
     add("Quaternius", f"STATUS.md says {st['stored'].get('Quaternius', '')}",
-        f"{n(reg['by_source'].get('Quaternius', (0, 0))[1])} assets in the register; "
-        f"{inv.get('quaternius/', 0)} files in INVENTORY.md", False)
+        f"{n(qk_reg)} assets in the register; {qk_files} files in INVENTORY.md",
+        "different units (animals vs files)" if qk_reg == qk_files else False)
     planned = reg["by_status"].get("planned", (0, 0))[1]
     add("Assets we must build", f"about {n(st['our_build'])} (docs/STATUS.md)",
         f"{n(planned)} planned assets (master_register SUMMARY.md)",
@@ -922,8 +951,28 @@ def sec_contradictions(r: Repo, st: dict, inv: dict, reg: dict, cat: dict, pl: d
         f"({', '.join(sorted(x for x in specs if not x.startswith('CON-')))}) (concept_rebuild/specs/)",
         w1["done"] == len(specs))
     add("Locked passports", "\"One locked character passport per hero\" (docs/PROJECT_MAP.md)",
-        f"{cast['passport_locked']} locked, {cast['passport_draft']} draft, {cast['passport_none']} none "
-        "(studio/cast/*/passport.md)", cast["passport_draft"] == 0 and cast["passport_none"] == 0)
+        f"{cast['passport_locked']} locked, {cast['passport_approved']} approved for limited use, "
+        f"{cast['passport_draft']} draft, {cast['passport_none']} none (studio/cast/*/passport.md)",
+        cast["passport_draft"] == 0 and cast["passport_none"] == 0 and cast["passport_approved"] == 0)
+    log = r.text("world/forest/fab_asset_licences.md")
+    if re.search(r"Mobile Trees Pack 44.*CC-BY", log):
+        ue = next((x for x in r.csv(f"{CAT}/master_register/master_register.csv") if x.get("id") == "UE-Mobile_Trees_44"), {})
+        add("Mobile Trees Pack 44 licence",
+            "CC-BY 4.0, credit required, installed (world/forest/fab_asset_licences.md line 30)",
+            ("listed in CREDITS.md" if "Mobile Trees" in r.text(f"{CAT}/CREDITS.md") else "no row in CREDITS.md")
+            + (f"; master_register.csv UE-Mobile_Trees_44 says {ue.get('licence')!r}" if ue else ""),
+            "Mobile Trees" in r.text(f"{CAT}/CREDITS.md") and "CC" in (ue.get("licence") or "CC"))
+    sp = r.text("studio/cast/shalya/passport.md")
+    appr = re.search(r"\*\*Approved:\*\*.*?for the teaser's wide shots: ([A-Z0-9, and]+)", sp)
+    tz = load_json_safe(r.p("studio/episodes/ep01_arjuna_vs_karna/shots.json")) or {}
+    tsh = tz.get("shots", []) if isinstance(tz, dict) else []
+    named = sorted(x["id"] for x in tsh if isinstance(x, dict) and re.search(r"\bShalya\b", str(x.get("frame", ""))))
+    listed = sorted(x["id"] for x in tsh if isinstance(x, dict) and "@shalya" in (x.get("chars") or []))
+    if appr:
+        want = sorted(re.findall(r"[A-Z]\d{2}", appr.group(1)))
+        add("Shalya on screen", f"approved for {', '.join(want)} (studio/cast/shalya/passport.md)",
+            f"frame text names Shalya in {', '.join(named) or 'no shot'}; @shalya in chars of "
+            f"{', '.join(listed) or 'no shot'} (teaser shots.json)", want == named == listed)
     differ = sum(1 for x in rows if x[3] == "differ")
     rows.sort(key=lambda x: (x[3] != "differ", 0))
     return "\n".join(["## Contradictions between repo files", "",
@@ -947,7 +996,8 @@ def sec_summary(ep, cast, worlds, con, assets, cred, gates, qa, prs, st, nt, inv
          "studio/pipeline.md"],
         ["Shots drafted", f"{ep['shots']} shots in shots.json files ({route_text(ep['routes'])}).", "-",
          "studio/episodes/*/shots.json"],
-        ["Cast", f"{cast['passport_locked']} locked passports of {cast['characters']} folders; {cast['rigged']} rigged.",
+        ["Cast", f"{cast['passport_locked']} locked passports of {cast['characters']} folders "
+         f"({cast['passport_approved']} more approved for limited use); {cast['rigged']} rigged.",
          pct(cast["passport_locked"], cast["characters"]), "studio/cast/"],
         ["Worlds", f"{worlds['built']} of {worlds['built'] + worlds['missing']} built; NB3 list: "
          f"{worlds.get('nb3_new', 0)} of {worlds.get('nb3_total', 0)} still new.",
@@ -955,16 +1005,20 @@ def sec_summary(ep, cast, worlds, con, assets, cred, gates, qa, prs, st, nt, inv
         ["Concept rebuild", f"{con['specs']} of {n(con['total'])} specs ({con['con']} CON, {con['ref']} REF); "
          f"wave 1 reported {w1['done']} done, median {w1['median']}/100.", pct(con["specs"], con["total"]),
          "concept_rebuild/specs/; reported"],
-        ["Megascans archive", f"{n(rep['value'])} of {n(assets['ms_picks'])} (batch {rep['running']} running); "
+        ["Megascans archive", f"{n(rep['value'])} of {n(assets['ms_picks'])} megascans_picks.csv rows (batch {rep['running']} running); "
          f"repo files still say {n(st['ms_done'])}.", assets["ms_pct"], "reported 11 Dec; docs/STATUS.md"],
         ["Other asset sources", f"{n(assets['tot_arch'] - rep['value'])} stored for "
          f"{n(assets['tot_picks'] - assets['ms_picks'])} pick rows (Sketchfab, Freesound, ambientCG, Poly Haven, "
-         "Smithsonian, Quaternius, Mixamo) per STATUS.md; the bucket file counts for Sketchfab and Mixamo "
-         "disagree (see Contradictions).",
+         "Smithsonian, Quaternius, Mixamo) per STATUS.md"
+         + (f"; the bucket file count for {' and '.join(assets['bucket_disagree'])} disagrees (INVENTORY.md; see "
+            "Contradictions)." if assets["bucket_disagree"] else "; INVENTORY.md bucket counts agree."),
          pct(assets["tot_arch"] - rep["value"], assets["tot_picks"] - assets["ms_picks"]), "pick CSVs, STATUS.md"],
-        ["CC-BY credits", f"{n(cred['listed'])} items listed; " + ("all lists agree." if cred["ok"] else
-                                                                     "lists disagree."),
-         "100%" if cred["ok"] else "check", "CREDITS.md, credits CSVs"],
+        ["CC-BY credits", f"{n(cred['listed'])} pick-list items listed; "
+         + ("pick lists and CREDITS.md agree" if cred["lists_ok"] else "pick lists and CREDITS.md disagree")
+         + ("" if cred["trees_listed"] or not cred["trees_ccby"] else
+            "; Mobile Trees Pack 44 (CC-BY 4.0, installed in the forest level) is not credited yet") + ".",
+         "100%" if cred["ok"] else f"check ({n(cred['listed'])} of {n(cred['listed'] + 1)})",
+         "CREDITS.md, credits CSVs, world/forest/fab_asset_licences.md"],
         ["Gates on sai", f"{gates['open']} open of {gates['total']}.", pct(gates["total"] - gates["open"],
                                                                           gates["total"]), "docs/NEXT_TASKS.md"],
         ["Open PRs", f"{prs['open']} open of {prs['total']}.", "-", PR_SNAPSHOT],

@@ -13,6 +13,8 @@ Per move this writes to --out:
   captured/<folder>.json    per-frame bone rotations (hero frame) + hip offset at the project fps
   moves_captured.py         one function per move, h-and-t style like moves.py, playing captured/<folder>.json
   <hero>_moves_captured.blend   the hero rig with one action per move (MOV_<folder>, e.g. MOV_move02_full_draw)
+  session_report.json / .md     every move's status and acceptance checks in one table
+Options added in round 2: --phase-filter, --root-yaw, --foot-ik off|key|ik, --fingers, --deform-only (see README).
 moves.py itself is never edited: a person copies a passing move into the library by hand.
 
 Without --blend a stand-in armature with the Rigify FK bone names (torso, chest, neck, head, upper_arm_fk.L,
@@ -52,7 +54,11 @@ def trim_after_clap(X, fs, settle_speed=0.35, settle_s=0.2, search_s=5.0):
     c, _ = fio.clap_frame(X, fs, search_s=search_s)
     if c is None:
         return 0, None
-    v = fio.wrist_speed(X, fs)
+    W = X[:, [rc.IDX["left_wrist"], rc.IDX["right_wrist"]]]          # phone jitter alone moves a raw wrist ~0.4 m/s:
+    W, _ = rc.reject_outliers(W, fs=fs)                              # judge the settling on cleaned, smoothed wrists
+    W, _ = rc.fill_gaps(W, max_gap=10 ** 9, method="linear")
+    Ws = np.full_like(X, np.nan); Ws[:, [rc.IDX["left_wrist"], rc.IDX["right_wrist"]]] = rc.smooth(W, fs, cutoff=4.0)
+    v = fio.wrist_speed(Ws, fs)
     i = int(math.ceil(c)) + int(0.1 * fs)
     need = int(settle_s * fs)
     while i + need < len(X):
@@ -63,7 +69,7 @@ def trim_after_clap(X, fs, settle_speed=0.35, settle_s=0.2, search_s=5.0):
 
 
 def process_take(raw, move, skel: rc.HeroSkeleton, fs=CAPTURE_FPS, out_fps=PROJECT_FPS, take=None, max_gap=12,
-                 mirror=None, units="auto", up="auto", cutoff=None, foot_lock=None):
+                 mirror=None, units="auto", up="auto", cutoff=None, foot_lock=None, phase_filter=True):
     """clean and retarget one take in numpy. raw: (F, 33, 3) as FreeMoCap wrote it. Returns a dict with the hero-frame
     landmarks at the capture fps ('X'), at the project fps ('X_out'), the bone rotations at the project fps ('Q'),
     the hip offset ('hip_offset') and the report."""
@@ -83,36 +89,50 @@ def process_take(raw, move, skel: rc.HeroSkeleton, fs=CAPTURE_FPS, out_fps=PROJE
     e0 = int(round(take["end_s"] * fs)) if "end_s" in take else len(X)
     rep["sync"] = {"clap_frame": clap, "clap_s": None if clap is None else round(clap / fs, 3),
                    "trim_start_frame": int(s0), "trim_end_frame": int(e0)}
-    X = X[s0:e0]
-    # 2. clean: outliers, gaps, long gaps bridged, smoothing
+    # 2. clean: outliers, gaps, long gaps bridged, smoothing. The take is cleaned with up to 0.5 s of the capture
+    # around it (the clap side included) so the filters have real data at the cut instead of edge transients.
+    pre = min(s0, int(0.5 * fs)); post = min(len(X) - e0, int(0.5 * fs))
+    X = X[s0 - pre:e0 + post]
+    core = slice(pre, len(X) - post)
     X, substituted = rc.substitute_missing(X, skel)
-    jit_raw = rc.jitter_rms(X)
+    jit_raw = rc.jitter_rms(X[core])
     X, bad = rc.reject_outliers(X, fs=fs)
     nan_before = ~np.isfinite(X).all(-1)
     X, filled = rc.fill_gaps(X, max_gap=max_gap, method="cubic")
     long_left = ~np.isfinite(X).all(-1)
     long_runs = []
     for j in range(33):
-        for s, e in rc._runs(long_left[:, j]):
+        for s, e in rc._runs(long_left[core, j]):
             long_runs.append({"landmark": rc.MP33[j], "start": int(s), "frames": int(e - s)})
     if long_left.any():
         X, _ = rc.fill_gaps(X, max_gap=10 ** 9, method="linear")
     cut = cutoff or hints.get("cutoff_hz", 6.0)
     X_s = rc.smooth(X, fs, cutoff=cut)
-    rep["clean"] = {"outliers_rejected": int(bad.sum()), "gap_frames": int(nan_before.sum()),
-                    "gap_pct": round(100 * float(nan_before.mean()), 3), "gaps_filled_pct":
-                    round(100 * float(filled.sum() / max(nan_before.sum(), 1)), 2), "long_gaps": long_runs[:20],
-                    "long_gap_count": len(long_runs), "substituted_landmarks": substituted, "smoothing": f"butterworth 2nd order {cut} Hz zero-phase"
-                    + (" (scipy)" if rc.HAVE_SCIPY else " (numpy)"),
-                    "jitter_rms_mm_raw": round(jit_raw, 3), "jitter_rms_mm_clean": round(rc.jitter_rms(X_s), 3)}
-    rep["bone_length_cv_pct"] = {k: round(v, 2) for k, v in rc.bone_length_cv(X_s).items()}
-    # 3. handedness
+    # 3. handedness (decided on the take itself, applied to the filled and the smoothed tracks)
     if mirror is None:
         mirror = take.get("mirror")
     if mirror is None and move["id"] in mm.ARCHERY:
-        mirror = mm.draw_hand(X_s) == "L"
+        mirror = mm.draw_hand(X_s[core]) == "L"
     if mirror:
-        X_s = rc.mirror(X_s)
+        X_s = rc.mirror(X_s); X = rc.mirror(X)
+    # per-phase cutoffs: lower in holds, higher around releases and impacts (moves_map.filter_schedule)
+    sched = []
+    if phase_filter and cutoff is None:
+        sched = [(s + pre, e + pre, c, n) for s, e, c, n in mm.filter_schedule(move, X_s[core], fs)]
+        if sched:
+            X_s, cut_curve = rc.smooth_phased(X, fs, cut, [x[:3] for x in sched])
+    X_s = X_s[core]
+    smoothing = f"butterworth 2nd order {cut} Hz zero-phase" + (" (scipy)" if rc.HAVE_SCIPY else " (numpy)")
+    if sched:
+        smoothing += "; per phase: " + ", ".join(f"{n} {c:g} Hz" for _, _, c, n in sched[:12])
+    rep["clean"] = {"outliers_rejected": int(bad[core].sum()), "gap_frames": int(nan_before[core].sum()),
+                    "gap_pct": round(100 * float(nan_before[core].mean()), 3), "gaps_filled_pct":
+                    round(100 * float(filled[core].sum() / max(nan_before[core].sum(), 1)), 2), "long_gaps": long_runs[:20],
+                    "long_gap_count": len(long_runs), "substituted_landmarks": substituted, "smoothing": smoothing,
+                    "filter_phases": [{"what": n, "frames": [int(s - pre), int(e - pre)], "cutoff_hz": c}
+                                      for s, e, c, n in sched],
+                    "jitter_rms_mm_raw": round(jit_raw, 3), "jitter_rms_mm_clean": round(rc.jitter_rms(X_s), 3)}
+    rep["bone_length_cv_pct"] = {k: round(v, 2) for k, v in rc.bone_length_cv(X_s).items()}
     rep["mirrored"] = bool(mirror)
     # 4. hero proportions, floor, contacts, foot lock
     X_s, _ = rc.floor_align(X_s)
@@ -154,11 +174,15 @@ def process_take(raw, move, skel: rc.HeroSkeleton, fs=CAPTURE_FPS, out_fps=PROJE
         got = (Q[b] @ rc._unit(a0))
         err[b] = round(float(np.degrees(np.arccos(np.clip((got * rc._unit(a1)).sum(1), -1, 1))).max()), 4)
     rep["retarget_primary_error_deg_max"] = err
+    fk = mm.finger_keys(move, X_out, out_fps)
+    fingers = mm.finger_track(fk, len(X_out))
+    rep["fingers"] = {side: [[int(f), p if isinstance(p, str) else "curl"] for f, p in k] for side, k in fk.items()}
     rep["frames_out"] = int(len(X_out))
     rep["duration_s"] = round((len(X_out) - 1) / out_fps, 3)
     rep["status"] = "pass" if rep["checks_passed"] == rep["checks_total"] and not long_runs and not substituted else (
         "warn" if rep["checks_passed"] >= rep["checks_total"] - 1 else "fail")
-    return {"X": Xh, "X_out": X_out, "Q": Q, "hip_offset": hip, "report": rep}
+    return {"X": Xh, "X_out": X_out, "Q": Q, "hip_offset": hip, "report": rep, "fingers": fingers,
+            "finger_keys_summary": rep["fingers"]}
 
 
 def captured_payload(result, move, hero, fps):
@@ -169,6 +193,7 @@ def captured_payload(result, move, hero, fps):
             "note": "bones: R_pose(bone) = Q @ R_rest(bone) in the hero frame (front -Y, his left +X, Z up); aim: unit segment directions for anim_lib.Hero.aim (no twist)",
             "fingers": move.get("hints", {}).get("fingers", {}),
             "hip_offset": np.round(result["hip_offset"], 5).tolist(),
+            "finger_deg": {b: np.round(v, 1).tolist() for b, v in result.get("fingers", {}).items()},
             "bones": {b: np.round(rc.mat_to_quat(Q[b]), 5).tolist() for b in rc.BONES},
             "aim": {b: np.round(v, 4).tolist() for b, v in rc.aim_directions(result["X_out"]).items()}}
 
@@ -228,9 +253,18 @@ def play(h, folder, t, bones=None, root=True):
         R = Rm @ q.to_matrix() @ rest
         M = R.to_4x4(); M.translation = M0.translation
         h._set(pb, M)
-    fg = d.get("fingers", {})
-    for side, curl in fg.items():
-        h.fingers(side, curl)
+    fd = d.get("finger_deg")
+    if fd:                                                   # keyed grip / draw / release poses (degrees about X)
+        f = min(max(t * fps, 0.0), d["frames"] - 1.0); i = int(f); j = min(i + 1, d["frames"] - 1); u = f - i
+        for name, v in fd.items():
+            if name in h.pb and (not bones or name in bones):
+                pb = h.pb[name]; pb.rotation_mode = "QUATERNION"
+                pb.rotation_quaternion = Quaternion((1, 0, 0), math.radians(v[i] + (v[j] - v[i]) * u))
+                h.touched.add(name)
+        bpy.context.view_layer.update()
+    else:
+        for side, curl in d.get("fingers", {}).items():
+            h.fingers(side, curl)
     return (d["frames"] - 1) / fps
 '''
 
@@ -301,7 +335,18 @@ def build_standin_rig(skel: rc.HeroSkeleton, name="STANDIN_rig", with_mesh=True)
         add(f"upper_arm_fk.{S}", sh, el, f"shoulder.{S}", True)
         add(f"forearm_fk.{S}", el, wr, f"upper_arm_fk.{S}", True)
         add(f"hand_fk.{S}", wr, hcn, f"forearm_fk.{S}", True)
-        add(f"f_middle.01.{S}", hcn, hcn + (hcn - wr).normalized() * 0.04, f"hand_fk.{S}", True)
+        hn = (hcn - wr).normalized()
+        lat = (P(f"{s}_index") - P(f"{s}_pinky")); lat = lat - hn * lat.dot(hn); lat.normalize()
+        for i, fn in enumerate(("f_index", "f_middle", "f_ring", "f_pinky")):   # Rigify finger names, 3 joints each
+            h0 = hcn + lat * (0.027 - 0.018 * i)
+            for k, ln in zip(("01", "02", "03"), (0.045, 0.028, 0.022)):
+                t0 = h0 + hn * ln
+                add(f"{fn}.{k}.{S}", h0, t0, f"hand_fk.{S}" if k == "01" else f"{fn}.{int(k) - 1:02d}.{S}", k != "01")
+                h0 = t0
+        h0 = wr + hn * 0.025 + lat * 0.025; td = (hn + lat).normalized()
+        for k, ln in zip(("01", "02", "03"), (0.04, 0.032, 0.026)):
+            add(f"thumb.{k}.{S}", h0, h0 + td * ln, f"hand_fk.{S}" if k == "01" else f"thumb.{int(k) - 1:02d}.{S}", k != "01")
+            h0 = h0 + td * ln
         hp, kn, an, toe = P(f"{s}_hip"), P(f"{s}_knee"), P(f"{s}_ankle"), P(f"{s}_foot_index")
         fb = an + (toe - an) * 0.55
         add(f"thigh_fk.{S}", hp, kn, "hips")
@@ -311,7 +356,7 @@ def build_standin_rig(skel: rc.HeroSkeleton, name="STANDIN_rig", with_mesh=True)
         add(f"foot_ik.{S}", an, an + Vector((0, 0.15, 0)), "root")
     bpy.ops.object.mode_set(mode="OBJECT")
     for b in arm.bones:
-        b.use_deform = True
+        b.use_deform = not b.name.startswith("foot_ik")             # IK controls, like Rigify's, are not skin bones
     for pb in rig.pose.bones:
         pb.rotation_mode = "QUATERNION"
     if with_mesh:
@@ -325,7 +370,7 @@ def build_standin_rig(skel: rc.HeroSkeleton, name="STANDIN_rig", with_mesh=True)
                 continue
             y = y / L
             x = y.orthogonal().normalized(); z = y.cross(x)
-            r = 0.025
+            r = 0.008 if b.name.startswith(("f_", "thumb")) else 0.025
             base = len(verts)
             for a in (0, L):
                 for sx, sz in ((-1, -1), (1, -1), (1, 1), (-1, 1)):
@@ -388,10 +433,25 @@ def skeleton_from_rig(rig, hero):
     return sk
 
 
-def bake_action(rig, result, action_name, root_motion="in_place", start_frame=1, verify=True):
-    """key the FK bones of rig from result['Q'] (and torso/root location) into a new action; returns stats"""
-    bpy = _bpy()
+def _m4(R, t=(0.0, 0.0, 0.0)):
     from mathutils import Matrix
+    M = Matrix([list(map(float, r)) + [0.0] for r in R] + [[0.0, 0.0, 0.0, 1.0]])
+    M.translation = tuple(map(float, t))
+    return M
+
+
+def bake_action(rig, result, action_name, root_motion="in_place", start_frame=1, verify=True, root_yaw=False,
+                foot_ik="off", fingers=None):
+    """key the FK bones of rig from result['Q'] (and torso/root location) into a new action; returns stats.
+    root_yaw (with root motion): the hips' heading goes on the root bone's rotation too, the torso keeps the rest
+       (bones are set in armature space, so every FK bone's world rotation is unchanged).
+    foot_ik: off | key | ik. key: after the FK pose of each frame, the Rigify leg IK controls (foot_ik.L/R, and the
+       pole thigh_ik_target.L/R where the rig has one) are keyed onto the FK foot, held still through each planted
+       run (contacts from the take), so switching the leg to IK gives the same legs with locked feet. ik: the same,
+       and the legs are switched to IK (IK_FK 0, pole_vector 1).
+    fingers: {bone: (F,) degrees} from moves_map.finger_track(), keyed as a rotation about each finger bone's X."""
+    bpy = _bpy()
+    from mathutils import Quaternion
     Q, hip = result["Q"], result["hip_offset"]
     F = len(hip)
     pb = rig.pose.bones
@@ -410,30 +470,41 @@ def bake_action(rig, result, action_name, root_motion="in_place", start_frame=1,
     rest = {b: np.array(rig.data.bones[b].matrix_local.to_3x3()) for b in bones}
     torso_rest = np.array(rig.data.bones["torso"].head_local) if "torso" in pb else None
     use_root = root_motion == "root" and "root" in pb
+    yaw = rc.root_yaw(result["X_out"]) if (use_root and root_yaw) else np.zeros(F)
+    root_rest = rig.data.bones["root"].matrix_local.copy() if "root" in pb else None
     for b in bones + (["root"] if use_root else []):
         pb[b].rotation_mode = "QUATERNION"
+    fbones = [n for n in (fingers or {}) if n in pb]
+    for n in fbones:
+        pb[n].rotation_mode = "QUATERNION"
     worst = 0.0
     t0 = time.time()
     for side in "LR":
         for p in (f"upper_arm_parent.{side}", f"thigh_parent.{side}"):
             if p in pb and "IK_FK" in pb[p].keys():
                 pb[p].keyframe_insert('["IK_FK"]', frame=start_frame)
+    ik_sides = [S for S in "LR" if foot_ik != "off" and f"foot_ik.{S}" in pb and f"foot_fk.{S}" in pb]
+    ik_targets = {S: [] for S in ik_sides}
+    pole_pos = {S: [] for S in ik_sides}
     for f in range(F):
         for b in bones:
             pb[b].rotation_quaternion = (1, 0, 0, 0); pb[b].location = (0, 0, 0)
         if use_root:
-            pb["root"].location = (float(hip[f, 0]), float(hip[f, 1]), 0.0)
+            Rz = rc.quat_to_mat(np.array([math.cos(math.radians(yaw[f]) / 2), 0, 0, math.sin(math.radians(yaw[f]) / 2)]))
+            pb["root"].matrix = _m4(Rz, (float(hip[f, 0]), float(hip[f, 1]), 0.0)) @ root_rest
         for lvl in levels:
             bpy.context.view_layer.update()
             for b in lvl:
                 M0 = pb[b].matrix.copy()
                 R = Q[b][f] @ rest[b]
-                M = Matrix([list(r) + [0.0] for r in R] + [[0.0, 0.0, 0.0, 1.0]])
+                M = _m4(R)
                 if b == "torso":
                     M.translation = tuple(torso_rest + hip[f])
                 else:
                     M.translation = M0.translation
                 pb[b].matrix = M
+        for n in fbones:
+            pb[n].rotation_quaternion = Quaternion((1, 0, 0), math.radians(float(fingers[n][f])))
         bpy.context.view_layer.update()
         if verify:
             for b in bones:
@@ -441,15 +512,78 @@ def bake_action(rig, result, action_name, root_motion="in_place", start_frame=1,
                 want = Q[b][f] @ rest[b]
                 ang = float(rc.rot_angle(got.T @ want))
                 worst = max(worst, ang)
+        for S in ik_sides:                                           # where the IK controls must be for this FK pose
+            fk = pb[f"foot_fk.{S}"]
+            ik_targets[S].append(fk.matrix @ rig.data.bones[f"foot_fk.{S}"].matrix_local.inverted()
+                                 @ rig.data.bones[f"foot_ik.{S}"].matrix_local)
+            th, sh = pb.get(f"thigh_fk.{S}"), pb.get(f"shin_fk.{S}")
+            if th is not None and sh is not None:
+                knee = sh.head; mid = (th.head + fk.head) * 0.5
+                d = knee - mid
+                pole_pos[S].append(knee + (d.normalized() if d.length > 1e-6 else d) * 0.45)
         fr = start_frame + f
         for b in bones:
             pb[b].keyframe_insert("rotation_quaternion", frame=fr)
+        for n in fbones:
+            pb[n].keyframe_insert("rotation_quaternion", frame=fr)
         if "torso" in pb:
             pb["torso"].keyframe_insert("location", frame=fr)
         if use_root:
             pb["root"].keyframe_insert("location", frame=fr)
-    return {"action": act.name, "frame_start": start_frame, "frame_end": start_frame + F - 1, "bones_keyed": bones,
-            "bake_fidelity_deg_max": round(worst, 4), "bake_seconds": round(time.time() - t0, 2)}
+            if root_yaw:
+                pb["root"].keyframe_insert("rotation_quaternion", frame=fr)
+    out = {"action": act.name, "frame_start": start_frame, "frame_end": start_frame + F - 1, "bones_keyed": bones,
+           "bake_fidelity_deg_max": round(worst, 4), "bake_seconds": round(time.time() - t0, 2)}
+    if use_root and root_yaw:
+        out["root_yaw_deg_range"] = [round(float(yaw.min()), 2), round(float(yaw.max()), 2)]
+    if fbones:
+        out["fingers"] = {"bones": len(fbones), "keys": result.get("finger_keys_summary")}
+    if ik_sides:
+        out["foot_ik"] = _key_foot_ik(rig, result, ik_targets, pole_pos, start_frame, foot_ik)
+    return out
+
+
+def _key_foot_ik(rig, result, targets, poles, start_frame, mode):
+    """key the leg IK controls onto the FK feet, held through planted runs; returns stats"""
+    bpy = _bpy()
+    pb = rig.pose.bones
+    sc = bpy.context.scene
+    fps = result["report"]["project_fps"]
+    X = result["X_out"]
+    floor = float(np.nanpercentile(rc.foot_heights(X), 2.0))
+    stats = {"mode": mode}
+    held = {}
+    for S, T in targets.items():
+        con = rc.detect_contacts(X, fps, S, floor_z=floor, min_frames=max(2, int(0.1 * fps)))
+        T = [m.copy() for m in T]
+        for s, e in rc._runs(con):
+            anchor = T[s + min(1, e - s - 1)].copy()                   # where the foot settled
+            for i in range(s, e):
+                T[i] = anchor.copy()
+        held[S] = (con, T)
+        stats[S] = {"planted_pct": round(100 * float(con.mean()), 1), "planted_runs": len(rc._runs(con))}
+    for S in targets:
+        pb[f"foot_ik.{S}"].rotation_mode = "QUATERNION"
+        par = pb.get(f"thigh_parent.{S}")
+        if par is not None and mode == "ik":
+            if "IK_FK" in par.keys():
+                par["IK_FK"] = 0.0; par.keyframe_insert('["IK_FK"]', frame=start_frame)
+            if "pole_vector" in par.keys():
+                par["pole_vector"] = type(par["pole_vector"])(1); par.keyframe_insert('["pole_vector"]', frame=start_frame)
+    for f in range(len(X)):
+        fr = start_frame + f
+        sc.frame_set(fr)                                               # the root (and its motion) of this frame
+        for S, (con, T) in held.items():
+            ik = pb[f"foot_ik.{S}"]
+            ik.matrix = T[f]
+            pole = pb.get(f"thigh_ik_target.{S}")
+            if pole is not None and poles[S]:
+                M = pole.matrix.copy(); M.translation = poles[S][f]; pole.matrix = M
+            bpy.context.view_layer.update()
+            ik.keyframe_insert("location", frame=fr); ik.keyframe_insert("rotation_quaternion", frame=fr)
+            if pole is not None and poles[S]:
+                pole.keyframe_insert("location", frame=fr)
+    return stats
 
 
 def action_fcurves(act):
@@ -475,6 +609,83 @@ def setup_scene(fps):
     return sc
 
 
+def _fmt(v):
+    if v is None:
+        return "-"
+    if isinstance(v, float):
+        return f"{v:.3g}" if abs(v) < 100 else f"{v:.0f}"
+    return str(v)
+
+
+def session_report(summary, reports, hero=None, rig_name=None, blend=None):
+    """one dict for the whole session: per move the status, every acceptance check with its value, and the numbers a
+    person looks at first (length, jitter, gaps, foot slide, bake fidelity, export, camera sync)"""
+    by = {r["folder"]: r for r in reports}
+    moves = []
+    for s in summary:
+        r = by.get(s["move"])
+        if r is None:
+            moves.append({"folder": s["move"], "status": s["status"], "note": s.get("note")})
+            continue
+        feet = r.get("feet", {})
+        cams = r.get("cameras", {}).get("offsets") or []
+        moves.append({
+            "folder": r["folder"], "move": r["move"], "status": r["status"],
+            "checks_passed": r["checks_passed"], "checks_total": r["checks_total"],
+            "checks": [{k: c.get(k) for k in ("id", "value", "op", "target", "passed")} for c in r["checks"]],
+            "duration_s": r["duration_s"], "frames_out": r["frames_out"], "mirrored": r["mirrored"],
+            "clap_s": r["sync"]["clap_s"], "gap_pct": r["clean"]["gap_pct"],
+            "outliers": r["clean"]["outliers_rejected"], "jitter_mm": [r["clean"]["jitter_rms_mm_raw"],
+                                                                     r["clean"]["jitter_rms_mm_clean"]],
+            "filter_phases": len(r["clean"].get("filter_phases", [])),
+            "foot_slide_cm_after": max([v.get("slide_max_cm_after", 0.0) for v in feet.values()] or [0.0]),
+            "bake_fidelity_deg": r.get("bake", {}).get("bake_fidelity_deg_max"),
+            "root_motion": r.get("bake", {}).get("root_motion"),
+            "root_yaw_deg": r.get("bake", {}).get("root_yaw_deg_range"),
+            "foot_ik": r.get("bake", {}).get("foot_ik"),
+            "fingers": r.get("bake", {}).get("fingers"),
+            "export_passed": r.get("export", {}).get("passed"),
+            "camera_offsets_frames": [o["offset_frames"] for o in cams[1:]]})
+    counts = {k: sum(m["status"] == k for m in moves) for k in ("pass", "warn", "fail", "missing")}
+    return {"hero": hero, "rig": rig_name, "blend": blend, "moves": moves, "counts": counts,
+            "all_checks_passed": sum(m.get("checks_passed", 0) for m in moves),
+            "all_checks_total": sum(m.get("checks_total", 0) for m in moves)}
+
+
+def session_markdown(sr):
+    c = sr["counts"]
+    L = [f"# Session report: {sr['hero'] or ''} ({sr['rig'] or 'no rig'})", "",
+         f"{c['pass']} pass, {c['warn']} warn, {c['fail']} fail, {c['missing']} missing; "
+         f"acceptance checks {sr['all_checks_passed']}/{sr['all_checks_total']}.", "",
+         "| Move | Status | Checks | Seconds | Jitter mm (raw > clean) | Gaps % | Foot slide cm | Bake deg | Export | Cam offset (frames) |",
+         "|---|---|---|---|---|---|---|---|---|---|"]
+    for m in sr["moves"]:
+        if "checks" not in m:
+            L.append(f"| {m['folder']} | {m['status']} | - | - | - | - | - | - | - | - |")
+            continue
+        exp = {True: "ok", False: "FAIL", None: "-"}[m["export_passed"]]
+        L.append(f"| {m['folder']} | {m['status']} | {m['checks_passed']}/{m['checks_total']} | {_fmt(m['duration_s'])} | "
+                 f"{_fmt(m['jitter_mm'][0])} > {_fmt(m['jitter_mm'][1])} | {_fmt(m['gap_pct'])} | "
+                 f"{_fmt(m['foot_slide_cm_after'])} | {_fmt(m['bake_fidelity_deg'])} | {exp} | "
+                 f"{', '.join(_fmt(o) for o in m['camera_offsets_frames']) or '-'} |")
+    L += ["", "## Acceptance checks", "", "| Move | Check | Value | Want | |", "|---|---|---|---|---|"]
+    for m in sr["moves"]:
+        for ch in m.get("checks", []):
+            t = ch["target"]
+            want = f"{t[0]} to {t[1]}" if isinstance(t, list) else f"{ch['op']} {t}"
+            L.append(f"| {m['folder']} | {ch['id']} | {_fmt(ch['value'])} | {want} | {'ok' if ch['passed'] else 'FAIL'} |")
+    return "\n".join(L) + "\n"
+
+
+def write_session_report(out, summary, reports, **kw):
+    """session_report.json and session_report.md in the output folder"""
+    sr = session_report(summary, reports, **kw)
+    out = pathlib.Path(out)
+    (out / "session_report.json").write_text(json.dumps(sr, indent=1))
+    (out / "session_report.md").write_text(session_markdown(sr))
+    return sr
+
+
 # ============================================================================================================================
 # CLI
 # ============================================================================================================================
@@ -494,9 +705,20 @@ def parse(argv):
                     help="swap left/right (auto: archery takes drawn with the left hand are mirrored)")
     ap.add_argument("--root-motion", default="hint", choices=["hint", "root", "in_place"],
                     help="horizontal travel on the root bone (UE root motion) or on the torso only")
+    ap.add_argument("--root-yaw", default="auto", choices=["auto", "yes", "no"],
+                    help="with root motion, also put the hips' heading on the root bone (auto: yes when root motion is on)")
+    ap.add_argument("--foot-ik", default="off", choices=["off", "key", "ik"],
+                    help="key the leg IK controls onto the FK feet, held on planted frames (key), and switch legs to IK (ik)")
+    ap.add_argument("--fingers", default="on", choices=["on", "off"],
+                    help="key bow-grip / draw / release / palm finger poses from the move's phases")
+    ap.add_argument("--phase-filter", default="on", choices=["on", "off"],
+                    help="per-phase smoothing from moves_map (lower cutoff in holds, higher at releases/impacts)")
     ap.add_argument("--no-blender", action="store_true", help="numpy only: reports and captured JSON, no .blend")
     ap.add_argument("--export", action="store_true",
                     help="also write exports/<action>.fbx and .glb for UE 5.8 and check them (export_validator.py)")
+    ap.add_argument("--deform-only", action="store_true",
+                    help="with --export: export a copy with only the DEF- bones (and the root) re-parented to each other, "
+                         "baked from the rig (clean UE skeleton, no MCH-/ORG- helpers)")
     ap.add_argument("--save-blend", action="store_true", default=True)
     return ap.parse_args(argv)
 
@@ -518,7 +740,7 @@ def main(argv=None):
             skel = skeleton_from_rig(rig, a.hero)
         else:
             rig = build_standin_rig(skel, f"{a.hero.upper()}_rig")
-    summary, payloads = [], []
+    summary, payloads, reports = [], [], []
     for mv in moves:
         folder = mm.find_move_folder(a.clips, mv)
         if folder is None:
@@ -531,24 +753,37 @@ def main(argv=None):
         take = json.loads((folder / "take.json").read_text()) if (folder / "take.json").exists() else {}
         mirror = {"auto": None, "yes": True, "no": False}[a.mirror]
         res = process_take(fio.load_body_3d(f), mv, skel, fs=a.capture_fps, out_fps=a.fps, take=take,
-                           max_gap=a.max_gap, mirror=mirror, units=a.units, up=a.up)
+                           max_gap=a.max_gap, mirror=mirror, units=a.units, up=a.up,
+                           phase_filter=a.phase_filter == "on")
         rep = res["report"]; rep["source"] = str(f); rep["hero"] = a.hero
+        f2 = fio.find_2d_file(folder)
+        if f2 is not None:                                           # per-phone 2-D tracks: are the phones in sync?
+            try:
+                offs = fio.camera_offsets(fio.load_2d(f2), a.capture_fps)
+                rep["cameras"] = {"file": str(f2), "offsets": offs,
+                                  "ffmpeg_trim": fio.ffmpeg_trim_hint(offs, a.capture_fps)}
+            except Exception as e:                                   # a damaged 2-D file never stops the batch
+                rep["cameras"] = {"file": str(f2), "error": str(e)}
         if rig is not None:
             rm = mv["hints"].get("root_motion", "in_place") if a.root_motion == "hint" else a.root_motion
-            rep["bake"] = bake_action(rig, res, f"MOV_{mv['folder']}", root_motion=rm)
+            ry = (rm == "root") if a.root_yaw == "auto" else a.root_yaw == "yes"
+            rep["bake"] = bake_action(rig, res, f"MOV_{mv['folder']}", root_motion=rm, root_yaw=ry, foot_ik=a.foot_ik,
+                                      fingers=res["fingers"] if a.fingers == "on" else None)
             rep["bake"]["root_motion"] = rm
             if a.export:
                 import export_validator as ev
                 hip = res["hip_offset"]
                 travel = float(np.linalg.norm(hip[:, :2].max(0) - hip[:, :2].min(0))) if rm == "root" else None
                 chk = ev.export_and_validate(rig, rep["bake"]["action"], out / "exports", fps=a.fps,
-                                             height=skel.height, root_travel=travel)
+                                             height=skel.height, root_travel=travel, deform_only=a.deform_only)
                 rep["export"] = {"passed": chk["passed"], "fbx": chk["export"]["fbx"], "glb": chk["export"]["glb"],
-                                 "failed": [c["id"] for part in ("fbx", "glb") for c in chk[part]["checks"] if not c["passed"]]}
+                                 "failed": [c["id"] for part in ("fbx", "glb") for c in chk[part]["checks"] if not c["passed"]],
+                                 "bones": len(chk["export"]["bones"]), "deform_only": chk.get("deform_only")}
                 if not chk["passed"] and rep["status"] == "pass":
                     rep["status"] = "warn"
         payloads.append(captured_payload(res, mv, a.hero, a.fps))
         (out / "reports" / f"{mv['folder']}.json").write_text(json.dumps(rep, indent=1))
+        reports.append(rep)
         summary.append({"move": mv["folder"], "status": rep["status"], "checks": f"{rep['checks_passed']}/{rep['checks_total']}",
                         "jitter_mm": [rep["clean"]["jitter_rms_mm_raw"], rep["clean"]["jitter_rms_mm_clean"]],
                         "gap_pct": rep["clean"]["gap_pct"], "seconds": rep["duration_s"]})
@@ -556,6 +791,8 @@ def main(argv=None):
     if payloads:
         write_generated(out, payloads)
     (out / "summary.json").write_text(json.dumps(summary, indent=1))
+    write_session_report(out, summary, reports, hero=a.hero, rig_name=rig.name if rig is not None else None,
+                         blend=a.blend)
     if rig is not None and payloads and a.save_blend:
         bpy = _bpy()
         if rig.animation_data:

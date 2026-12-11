@@ -14,6 +14,13 @@ These are the tasks from [`NEXT_TASKS.md`](NEXT_TASKS.md) that need your PC:
 | 10 | Test image-to-video on the three AI shots A02, A08, A21 | 6 |
 | 7 | Render the teaser finals overnight (as shots become ready) | 7 |
 
+The short version, once parts 1 to 3 are done: one command runs a whole night and checks the results (part 7, step 4):
+
+```powershell
+cd C:\dev\mahabharat
+powershell -NoProfile -ExecutionPolicy Bypass -File studio\tools\moves_automation\run_overnight.ps1
+```
+
 ---
 
 ## Part 0. Before you start
@@ -179,7 +186,7 @@ py -3.13 $rq run --only A06_bench_eevee
 py -3.13 $rq report
 ```
 
-`--only A06_bench_eevee` also runs the job it needs first, `PREP_kurukshetra_models`, which builds the 17 battle models
+`--only A06_bench_eevee` also runs the job it needs first, `PREP_kurukshetra_models`, which builds the 19 battle models
 (armies, chariots, elephants, tents) for the field around Karna. That part is CPU only and short (under a minute on a cloud
 CPU); it is skipped once the models exist.
 
@@ -187,6 +194,36 @@ CPU); it is skipped once the models exist.
 5.4 s a frame" (made-up numbers). The frames are in
 `%USERPROFILE%\MahabharatRenders\ep01_teaser\jobs\A06_eevee\frames\` (`0000.png` to `0023.png`); open a few.
 Close games, ComfyUI and other GPU programs during the benchmark: they spoil the numbers.
+
+### Cloud CPU baseline (so your number has something to beat)
+
+Claude ran the same A06 benchmark steps on the cloud machine on 2026-12-11: Blender 5.3.0 (as a Python module), a
+4-core Intel Xeon at 2.1 GHz, **no GPU at all**. Building the shot file (`build_scene`, the job's step 1) took
+**8 s**. Then the render step, with the same render settings the queue gives Blender (its `blender-setup`), at full
+size and, for EEVEE, also at half size:
+
+| Engine (cloud CPU, no GPU) | Samples | Size | First frame | Next frame | 24 frames would take |
+|---|---|---|---|---|---|
+| Cycles, CPU | 16 | 1920x1080 | 57.5 s | 51.7 s | about 21 min |
+| EEVEE, software OpenGL (no GPU) | 64 | 1920x1080 | 607 s (10 min) | over 290 s (stopped there) | hours |
+| EEVEE, software OpenGL (no GPU) | 16 | 960x540 | 158 s | 160 s | about 64 min |
+| Cycles, CPU, run by the queue itself (`A06_bench_cycles`) | 4 | 1920x1080 | 18.3 s | 18.0 s | 7 min 12 s (measured) |
+| the same, vertical 9:16 (`build --aspect 9:16`, `A06_bench_cycles_916`) | 4 | 1080x1920 | 18.4 s | 18.5 s | 7 min 25 s (measured) |
+
+The last two rows are the whole job run by the dispatcher (`run --only A06_bench_cycles`, then `report` and `verify`: 24/24
+frames, OK each). The cloud has no `blender` program, so a small stand-in passed the queue's exact Blender command line to
+Blender 5.3 loaded as a Python module. That run found one real problem, now fixed: the render command used to end with
+`--cycles-device OPTIX`, which Blender's Cycles also reads by itself and then refuses to render on a PC without OptiX.
+The queue now asks for OptiX, falls back to CUDA, then to the CPU, and the job's log says which it used.
+
+These are a floor, not a target: EEVEE is made for a GPU, and on the cloud it had to draw with the CPU. **The 5090 should
+be much faster** (we expect a few seconds a frame or less for EEVEE at 64 samples; your number will tell). Fill in
+your numbers from `report.md` and send them:
+
+| Engine (your RTX 5090) | Samples | Size | First frame | Seconds a frame | 24 frames took |
+|---|---|---|---|---|---|
+| EEVEE (`A06_bench_eevee`) | 64 | 1920x1080 | | | |
+| Cycles, OptiX (optional: `build --engine cycles`, then `run --only A06_bench_cycles`) | 128 | 1920x1080 | | | |
 
 ---
 
@@ -250,10 +287,16 @@ review.
 The queue script is [`studio/tools/moves_automation/render_queue_dispatcher.py`](../studio/tools/moves_automation/render_queue_dispatcher.py).
 It needs only Python 3.13. The job list is `render_queue.json` next to it, built from the teaser's 22 shots.
 
-**Today only a few jobs can run.** Most 3D shots wait on the 10 battle moves sai is filming (then Claude assembles each
-shot, task 6b); they show as `blocked` with the reason. What can run now: the battle models (`PREP_kurukshetra_models`),
-the A06 benchmark, the full A06 render, and the three AI shots once part 6 is set up. Each time sai or Claude adds a shot
-script, you pull the repo and the next run picks the new jobs up.
+**Today only a few jobs can run.** What can run now: the battle models (`PREP_kurukshetra_models`), the A06 benchmark,
+the full A06 render, and the three AI shots once part 6 is set up.
+
+**14 shots wait on the filmed battle moves** (sai films them; `moves_map.py` says which move goes in which shot). They
+show as `waiting_on_capture` with the move number, for example `ASM_A16 ... waiting on the filmed move07
+(jump_wheel_heave)`. You don't need to do anything for them: each shot has two jobs, an **assemble** job (`ASM_A16`: the
+layout scene plus the captured move become one shot file, `A16_scene.blend`, on the CPU) and right after it the
+**render** job (`A16_eevee`). They start by themselves on the next run once the move's retarget output is in the
+captures folder (part 7, step 6). Four shots (A01, A09, A12, A18) need no filmed move but have no shot script yet; they
+show as `blocked` with the reason. Each time sai or Claude adds a script, you pull the repo and the next run picks it up.
 
 ### 1. Open PowerShell in the repo
 
@@ -281,6 +324,10 @@ Empty values (`""`) mean "find it automatically". The ones you may want to chang
 | `min_free_disk_gb` | 40 | no new job starts below this much free space |
 | `gpu > pause_above_c` / `resume_below_c` / `kill_above_c` | 83 / 75 / 92 °C | see part 9 |
 | `ai > models > ...` | not set | part 6 |
+| `captures_dir` | `<out_root>\_captures` | sai's captured moves are somewhere else (step 6) |
+| `capture_accept` | `["pass", "warn"]` | sai asks you to also try takes whose report says `fail` |
+| `vertical > width`, `height` | 1080, 1920 | sai asks for another vertical size (step 7) |
+| `assemble > command` | runs `assemble_shot.py` in Blender | only if sai asks |
 
 Windows paths in this file need double backslashes: `"D:\\MahabharatRenders\\ep01_teaser"`.
 
@@ -293,7 +340,49 @@ py -3.13 $rq run --dry-run
 This starts nothing and writes nothing. It prints, in order, every job that would run with its exact commands, and every
 blocked job with its reason. Check that the Blender path is your 5.3 and the output folder is where you want it.
 
-### 4. Run it overnight
+### 4. Run it overnight: one command
+
+```powershell
+powershell -NoProfile -ExecutionPolicy Bypass -File studio\tools\moves_automation\run_overnight.ps1
+```
+
+It does the whole night in five steps and logs each one to
+`%USERPROFILE%\MahabharatRenders\ep01_teaser\overnight\<date_time>\` (`1_build.log` ... `5_report.log`, and
+`overnight.log` with the times):
+
+1. **Checks that no other queue is running.** If one is, it says `Not starting: another render run is going` and stops.
+2. **Builds the queue** into the output folder (`render_queue_overnight.json`), so your git checkout stays unchanged.
+3. **Dry run**: prints what would run, what waits on filmed moves and what is blocked.
+4. **Runs until 07:00.** Same rules as below.
+5. **Checks the renders** (`verify.md`, see step 5) and writes `report.md`.
+
+It finds Blender by itself (your `BLENDER_EXE`, then `blender` on PATH, then a `Blender 5.3` folder under
+`C:\Program Files\Blender Foundation`) and Python (the repo's `.venv`, then `py -3`, then `python`). Useful options:
+
+| Option | What it does |
+|---|---|
+| `-Until 06:30` | stop starting new jobs at 6:30 instead of 7:00 |
+| `-Only A06` | only these jobs or shots (and what they need first) |
+| `-Aspect both` | also render the vertical 9:16 versions for Shorts (step 7) |
+| `-Engine cycles` | Cycles instead of EEVEE |
+| `-Blender "D:\Blender 5.3\blender.exe"` | use this Blender |
+| `-DryRunOnly` | stop after the dry run (nothing starts) |
+| `-OutRoot D:\MahabharatRenders\ep01_teaser` | another output folder (or set `out_root` in your settings) |
+
+If Windows says "running scripts is disabled on this system", use exactly the `powershell -NoProfile -ExecutionPolicy
+Bypass -File ...` line above: it allows this one script for this one run and changes no setting.
+
+**Every night by itself (optional).** This prints the lines that register a Windows Scheduled Task; it registers nothing
+itself. Read them, then paste them into PowerShell if you want it:
+
+```powershell
+powershell -NoProfile -ExecutionPolicy Bypass -File studio\tools\moves_automation\run_overnight.ps1 -PrintScheduledTask -TaskTime 23:30
+```
+
+The task runs as you, only while you're logged on (so Blender sees the GPU), and wakes the PC for it. Remove it any time
+with `Unregister-ScheduledTask -TaskName 'Mahabharat overnight renders' -Confirm:$false`.
+
+**The same by hand**, step by step:
 
 ```powershell
 py -3.13 $rq run --until 07:00
@@ -312,20 +401,74 @@ py -3.13 $rq run --until 07:00
 
 ```powershell
 py -3.13 $rq status
+py -3.13 $rq verify
 py -3.13 $rq report
 ```
 
-`status` prints one line per job (done, failed, blocked, pending). `report` writes
-`%USERPROFILE%\MahabharatRenders\ep01_teaser\report.md`.
+`status` prints one line per job (done, failed, waiting_on_capture, blocked, pending). `verify` checks every finished job
+and writes `verify.md` (run_overnight.ps1 does this for you):
+
+- **every frame is there**: frame count = seconds x 24 (A06: 5 s = 120 frames, `0000.png` to `0119.png`; the benchmark
+  is the first 24), none empty or cut off;
+- **the right size and shape**: 1920x1080 (16:9) for finals, 1080x1920 (9:16) for the vertical versions;
+- **no broken pictures**: no frame fully black, fully white or one flat colour, and a frame that is mostly pink (Blender's
+  "texture missing" colour) is flagged. This needs Pillow: `py -3.13 -m pip install pillow`. Without it this check is
+  skipped and `verify.md` says so;
+- **videos** (the A06 web preview, the AI takes): the right length and shape, if `ffprobe` (part of ffmpeg) is installed.
+
+Each job gets **OK**, **WARN** (have a look), **FAIL** (send `verify.md` to sai), **PARTIAL** (not finished yet) or
+**SKIP** (nothing to check yet). `verify` changes and deletes nothing. `report` writes
+`%USERPROFILE%\MahabharatRenders\ep01_teaser\report.md` with the checks in it.
 
 Other useful options: `--only A06_eevee` (one job), `--max-jobs 1`, `--retry-failed` (give failed jobs fresh tries after
 you fixed something).
+
+### 6. When sai's filmed moves arrive
+
+sai (or Claude) turns each filmed move into a "captured" move with the retarget script, and sends you its output folder,
+or asks you to run it. Put that folder at the captures folder, `%USERPROFILE%\MahabharatRenders\ep01_teaser\_captures\`
+(or set `captures_dir` in your settings, or pass `-CapturesDir` to run_overnight.ps1). Inside it the queue looks for:
+
+```
+_captures\captured\move07_jump_wheel_heave.json     the move itself (one file per move)
+_captures\reports\move07_jump_wheel_heave.json      its quality report: "pass" or "warn" counts, "fail" doesn't
+```
+
+(a folder per hero, `_captures\karna\captured\...`, works too). On the next run the shots that use that move leave
+`waiting_on_capture` by themselves: first `PREP_layout` builds the layout scene once (CPU, a few minutes), then each
+shot's `ASM_...` job and its render. `status` shows `captured: starts on the next run` for them.
+
+Until Claude has written the assemble script (task 6b, `studio\tools\blender\assemble_shot.py`), those jobs stop at
+`blocked: input not found: ...assemble_shot.py (the assemble script ... is not written yet)`. That is expected: pull the
+repo when sai says it's in.
+
+### 7. Vertical 9:16 versions for Shorts and Reels
+
+```powershell
+py -3.13 $rq build --aspect 9:16      # only vertical jobs (1080x1920), ids end in _916
+py -3.13 $rq build --aspect both      # 16:9 finals first, then every vertical version
+py -3.13 $rq build                    # back to 16:9 only (what is in the repo)
+```
+
+or `run_overnight.ps1 -Aspect both`. The vertical jobs render into their own folders (`jobs\A06_eevee_916\...`), so
+nothing mixes with the 16:9 frames. Change the vertical size with `vertical > width/height` in your settings.
+
+### What has not been tried yet (so you know where surprises may come from)
+
+- **run_overnight.ps1 has never run on Windows.** The cloud has no PowerShell; it was checked by reading and by a test
+  that the dispatcher accepts every command it sends. If it stops with a PowerShell error, send the error and run the
+  steps by hand (steps 3 to 5).
+- **Blender's own `blender.exe` has not been run by Claude**, only Blender 5.3 as a Python module (part 5). Your first
+  benchmark run is the first real one.
+- The Wan 2.2 / LTX commands in part 6 are examples until you have set yours.
+- The assemble script for the filmed moves (task 6b) is not written yet (step 6).
 
 ---
 
 ## Part 8. What to send back to sai and Claude
 
-1. `report.md` (open it in Notepad and paste it into the thread, or attach it).
+1. `report.md` and `verify.md` (open them in Notepad and paste them into the thread, or attach them). If you used
+   run_overnight.ps1, also zip its folder `overnight\<date_time>` (the five step logs).
 2. The newest log folder, zipped:
 
    ```powershell
@@ -374,7 +517,15 @@ Never send passwords, tokens or keys (for example your Hugging Face token). None
 | `queue not found` | you are not in `C:\dev\mahabharat`, or the file was moved | `cd C:\dev\mahabharat`, then run again; or `py -3.13 $rq build` |
 | `Blender not found` | no `blender` on PATH and none under `C:\Program Files\Blender Foundation` | set `blender` in your settings (part 7, step 2) |
 | `blocked: Blender is 5.x, season 1 is locked to 5.3` | the queue found the wrong Blender | install 5.3 and set `blender` to its path (part 2) |
-| `blocked: no shot build script yet: waiting on the filmed move ...` | expected: that shot isn't built yet | nothing; it runs once its script exists |
+| `waiting_on_capture: waiting on the filmed move07 ...` | expected: sai hasn't filmed or sent that move yet | nothing; it starts by itself once the move is in the captures folder (part 7, step 6) |
+| `waiting_on_capture` on `PREP_layout` | expected: the layout is only built once some move is captured | nothing |
+| `blocked: input not found: ...assemble_shot.py (the assemble script ...)` | the move is captured, but the assemble script (task 6b) isn't in the repo yet | tell sai; pull when it's in |
+| `captured but not accepted: move07 (retarget report says fail)` | that take failed its checks | tell sai; the move needs filming again |
+| `blocked: no shot build script yet` (A01, A09, A12, A18) | expected: that shot isn't built yet | nothing; it runs once its script exists |
+| `verify.md` says **FAIL** | missing, empty, black/white or wrong-size frames, or a wrong-length video | send `verify.md` and that job's log; to re-render, delete only the bad frames and run again |
+| a Cycles job's log says `RENDER_SETUP cycles devices: no OPTIX/CUDA device found: rendering on the CPU` | Blender did not see the card through OptiX or CUDA (it falls back to CUDA, then to the CPU, instead of stopping) | stop the run; check the driver (part 3) and send the log |
+| `Not starting: another render run is going` | run_overnight.ps1 found a running queue | wait for it, or make a `STOP` file (part 9) |
+| `running scripts is disabled on this system` | Windows' script policy | use the `powershell -NoProfile -ExecutionPolicy Bypass -File ...` line (part 7, step 4) |
 | `blocked: the wan2.2 command is not set yet` | expected until part 6 | part 6, or ignore |
 | `blocked: input not found: ...karna_fulldraw...` | the repo clone is missing Karna's rig file | `git pull`, or send the message to the thread |
 | `blocked: waits on PREP_kurukshetra_models, which is failed` | the battle models didn't build | send that job's log (path in `status`/`report`) |

@@ -23,7 +23,7 @@ Rebuild after any change to the files listed below, and after the QA suites writ
 | `build_hub.py` | Renders the dict into `dashboard.html`; CLI above. |
 | `data/pr_snapshot.json` | PR #35, #36 and #37 facts, taken once with `gh api` (GET). Refresh by hand. |
 | `data/progress_snapshot.json` | Progress figures that are not in any repo file yet (the Megascans done count, concept-rebuild wave scores), each with its source. The page labels them *reported*. |
-| `tests/test_build_hub.py` | collect() on the real repo, determinism, `--check`, HTML sanity. |
+| `tests/test_build_hub.py` | collect() on the real repo, determinism, `--check`, HTML sanity (no external `src`/`href`, nothing fetched), the round-2 panels, missing-input fallbacks, `node --check` on the page script, and a jsdom smoke test that clicks every tab, arrows through the tablist, opens a patch and follows a deep link (skipped when node or jsdom is missing; point `HUB_JSDOM` at jsdom's module path if node cannot resolve it). |
 
 ## What each section reads
 
@@ -34,8 +34,15 @@ Rebuild after any change to the files listed below, and after the QA suites writ
 | Concept rebuild | X/722 progress, CON vs REF, per-agent split (same formula as `targets.py`), wave scores (reported), visual verdicts from each spec's `VISUAL`, filterable table of all 722 targets | `studio/tools/blender/concept_rebuild/targets.py` (parsed with `ast`, not run), `studio/refs/library/03_concepts.csv`, `07_deep_style_matrix.csv`, `08_…`, `09_…`, `concept_rebuild/specs/*.py` (parsed with `ast`) |
 | Cloud assets | Per-source rows, assets, CC-BY rows and whether each is in `CREDITS.md`; pick lists against the store figures in STATUS.md; Megascans documented vs reported; every register row (filter by source, kind, licence, status, credit); bucket inventory | `studio/refs/asset-catalogue/master_register/master_register.csv`, `*_picks.csv`, `CREDITS.md`, `INVENTORY.md`, `docs/STATUS.md` |
 | Blockers & hardware | Three lanes (Sai Laptop, Naveen RTX 5090, Claude Cloud CPU) with ready / blocked / done cards, "blocked by" links, gates and the 9 Dec decisions | `docs/NEXT_TASKS.md` tables with Who / Blocked by columns, its gate checklist and background list; concept-rebuild specs per agent; QA results |
-| QA | Pass / fail / warn per suite and a filterable check table (opens on failures). Shows a notice when no results exist. | `tools/studio_hub/qa_results.json` (list of `qa_common.Check` dicts) |
+| Teaser shots | One card per shot of the teaser (22): act, duration, grade, route 3D/AI, characters, the captured move it needs and whether that move is filmed, its render-queue job and state, the QA checks that name it, and a plain list of what blocks it. Filters by state and route, plus a sortable table and the render-queue job list. A shot is *blocked* while its render job is blocked (the job's `blocked_reason` is shown), it has no job, or a QA check on it fails; a missing move on a shot whose job already renders (A06's hand-keyed proof) is shown as a later replacement, not a blocker. | `studio/episodes/ep01_arjuna_vs_karna/shots.json`, `studio/tools/moves_automation/moves_map.py` (`MOVES`, parsed with `ast`, never imported), `render_queue.json` (`jobs`: `state`/`status` if present, else blocked when `blocked_reason` is set, else ready), `qa_results.json` (checks whose id or target names the shot, outside `archive/` and other episodes) |
+| Move capture | The 10 moves: id, folder, description, heroes, teaser shots served (coloured by shot state), expected length, acceptance-check count, capture status, the open/done gate from NEXT_TASKS, and a link to the ChArUco checklist with its ticked/total boxes and sections. A move is *not filmed* until a folder starting `moveNN` or a `reports/` or `captured/<folder>.json` exists in the repo (the footage itself lives on sai's PC). | `moves_map.py` (ast), the repo tree, `CHARUCO_CHECKLIST.md`, `docs/NEXT_TASKS.md` |
+| QA | One stacked pass/warn/fail/skip bar per suite with the suite's `TITLE`; status toggles (opens on fail), suite filter, search, and a patch viewer: select a row (click or Enter) to see its detail and suggested patch in a `<pre>`. Suites are discovered from the results file, so new ones (`e_library`, `f_prompts`, `g_concept_rebuild`) appear on the next build with no code change. Patches are embedded only for checks that do not pass, each cut at 6,000 characters. Shows a notice when no results exist. | `tools/studio_hub/qa_results.json`; `SUITE`/`TITLE` from each `tools/studio_hub/qa_*.py` (ast) |
+| Parva timeline | (Overview and Story tabs) An inline SVG: 18 equal-width parva bands, and below them one bar per episode, Pilot and Teaser from the first to the last chapter it adapts, one block of rows per season, coloured by production state. Each bar is focusable; click or Enter opens the episode. | the Story data above |
 | Sources | The files behind every section | — |
+
+## Keyboard and deep links
+
+The section list is a WAI-ARIA tablist: Tab reaches the selected tab, the arrow keys, Home and End move between tabs, and each panel is labelled by its tab. Every table's first column is a row header (`th scope="row"`), column headers have `scope="col"`, focus is always visible, and a "Skip to content" link comes first. The address keeps the open tab (`dashboard.html#qa`); `#teaser:A06` and `#moves:move02` open a tab and highlight one shot or move.
 
 ## How lanes are assigned
 
@@ -46,3 +53,5 @@ A NEXT_TASKS row goes to **Naveen RTX 5090** when Naveen is in "Who", or the tas
 - The Megascans done count in the repo is the 5 Dec figure in `docs/STATUS.md`. The newer count is only in `data/progress_snapshot.json` until someone writes it into the repo (the live record is `megascans_state/batches_done.txt` on sai's PC).
 - Per-target concept-rebuild scores are not committed (they sit next to the renders), so the page shows the wave median from the snapshot and each spec's own `VISUAL` verdicts.
 - Shots without a `route` field (all of S1E01 for now) count as "No route".
+- The render queue has no per-job result in git (the dispatcher writes those on the render PC), so a teaser shot reads *done* only if a later `render_queue.json` carries `state: done`.
+- Capture status only sees what is committed; filmed clips on sai's PC count once their folder or report is in the repo.

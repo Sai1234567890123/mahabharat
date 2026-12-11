@@ -4,27 +4,40 @@
 Python 3.13, standard library only. Written for Windows first (the 5090 is an Alienware on Windows 11); also runs on
 Linux, which is where the tests run. Plain-language guide for Naveen: docs/NAVEEN_5090_RUNBOOK.md.
 
-  python render_queue_dispatcher.py build   [--engine eevee|cycles] [--ai-models wan2.2,ltx] [--out QUEUE.json]
+  python render_queue_dispatcher.py build   [--engine eevee|cycles] [--aspect 16:9|9:16|both] [--ai-models wan2.2,ltx]
+                                            [--out QUEUE.json]
   python render_queue_dispatcher.py init-settings          (writes your own settings file once; never overwrites)
   python render_queue_dispatcher.py run     [--dry-run] [--until 07:00] [--only A06,A02] [--max-jobs N] [--retry-failed]
   python render_queue_dispatcher.py status
-  python render_queue_dispatcher.py report  [--out report.md]
+  python render_queue_dispatcher.py verify  [--only A06] [--every N]       (verify_renders.py: checks the renders)
+  python render_queue_dispatcher.py report  [--out report.md] [--no-verify | --reuse-verify]
+  python render_queue_dispatcher.py lock-check                             (exit 3 while a run holds the lock)
   python render_queue_dispatcher.py comfy-submit --workflow WF_API.json ...   (used by the ai command template)
+  global options before the command: --queue Q --settings F --out-root DIR --captures-dir DIR
+  run_overnight.ps1 (next to this file) does lock-check, build, dry run, run --until 07:00, verify and report in one go.
 
 build   reads studio/episodes/ep01_arjuna_vs_karna/shots.json and writes render_queue.json: one job per teaser shot.
         route 3d -> a Blender job (EEVEE by default, Cycles with --engine cycles) when a shot build script exists for
-        that shot; otherwise the job is "blocked" with the reason (most shots wait on the 10 filmed moves, task 6b).
-        route ai -> an image-to-video job (Wan 2.2 or LTX) driven by our own key frame and the shot's prompt from
-        motion_prompts.md. The command for the video model is a template in the settings, because only Naveen knows
-        where he installed it. Order: the EEVEE benchmark on A06 first (task 11), then grade S > A > B > C, then teaser
-        order. Frame range = dur x fps.
+        that shot (A06 today). A shot that needs filmed moves (moves_map.py, read with ast) gets two jobs that are
+        "waiting_on_capture" until the retarget output for its moves is in the captures folder
+        (<captures_dir>/captured/<move folder>.json, written by retarget_freemocap_10moves.py --out <captures_dir>,
+        with a reports/<move folder>.json that says pass or warn): ASM_<shot> (assemble: layout.blend + captured
+        moves -> <shot>_scene.blend, command template settings.assemble.command) and right after it the render job.
+        Then they start by themselves on the next run; PREP_layout (layout.blend) runs only once one is captured.
+        Other 3d shots are "blocked" with the reason. route ai -> an image-to-video job (Wan 2.2 or LTX) driven by our
+        own key frame and the shot's prompt from motion_prompts.md. The command for the video model is a template in
+        the settings, because only Naveen knows where it is installed. Order: the EEVEE benchmark on A06 first (task
+        11), then grade S > A > B > C, then teaser order; a job always comes after the jobs it waits on. Frame range =
+        dur x fps. --aspect 9:16 builds vertical jobs (settings.vertical, 1080x1920; ids end in _916) for Shorts;
+        both builds the 16:9 jobs, then the vertical ones.
 run     works through the queue in that order, one GPU job at a time. Resumable: progress lives in state.json in the
         output folder; finished jobs are skipped, failed jobs are retried up to max_attempts, every job has a timeout.
         Before each job: GPU temperature and free memory (nvidia-smi), free disk space, the --until time and a STOP
         file in the output folder. Logs go to <out_root>/runs/<date_time>/. Ctrl-C stops cleanly (the job that was
         running goes back to pending). --dry-run prints the commands and runs nothing.
-status  prints a table of every job.
-report  writes a markdown summary (report.md) to send back to sai.
+status  prints a table of every job (pending, running, done, failed, waiting_on_capture, blocked).
+verify  frames complete (dur x fps), not empty/black/white/flat, the right size and shape, video lengths (verify.md).
+report  writes a markdown summary (report.md, with the verify results) to send back to sai.
 
 What it never does: upload anything anywhere, delete or overwrite a render (Blender is told not to overwrite frames that
 exist), touch a cloud account, or change Windows settings. While it runs it asks Windows not to go to sleep (the screen
@@ -67,7 +80,9 @@ DEFAULT_QUEUE = HERE / "render_queue.json"
 IS_WIN = os.name == "nt"
 FPS = 24                                    # every teaser script renders at 24 fps (shot_a06_*, moves_ep01_demo, teaser_fx)
 GRADE_RANK = {"S": 0, "A": 1, "B": 2, "C": 3}
-STATUSES = ("pending", "running", "done", "failed", "blocked")
+STATUSES = ("pending", "running", "done", "failed", "waiting_on_capture", "blocked")
+MOVES_MAP = HERE / "moves_map.py"
+ASPECTS = ("16:9", "9:16")
 SET_ME = "<SET ME"
 
 # The 10 battle moves sai films (docs/NEXT_TASKS.md, "film the 10 battle moves"). Used only when that table can't be read.
@@ -86,7 +101,9 @@ NO_MOVE_NOTES = {
     "A18": "banner-fall shot; no shot build script yet",
     "A09": "split-screen close-ups (move 'exhausted' in moves_ep01.py); no shot build script yet",
 }
-KURUKSHETRA_MODELS = ["krk_ape_banner", "krk_arjuna_chariot", "krk_arrow_cluster", "krk_chariot_wreck", "krk_horse_team",
+# layout_blender.py (the PREP_layout job) also needs krk_duryodhana_chariot and krk_horse_team_dark.
+KURUKSHETRA_MODELS = ["krk_ape_banner", "krk_arjuna_chariot", "krk_arrow_cluster", "krk_chariot_wreck",
+                      "krk_duryodhana_chariot", "krk_horse_team", "krk_horse_team_dark",
                       "krk_kaurava_soldier", "krk_kaurava_soldier_b", "krk_pandava_archer", "krk_pandava_archer_b",
                       "krk_pandava_cavalry", "krk_rank_chariot", "krk_rank_chariot_red", "krk_war_drum_cart",
                       "krk_war_elephant", "krk_war_elephant_red", "krk_war_tent", "krk_war_tent_red"]
@@ -100,6 +117,21 @@ DEFAULT_SETTINGS = {
     "kurukshetra_models": "",           # empty: <out_root>\_prep\kurukshetra_hero (built by the prep job)
     "karna_fulldraw_blend": "",         # empty: the newest studio\cast\karna\model\rig\karna_fulldraw_v*.blend
     "width": 1920, "height": 1080,
+    "vertical": {"width": 1080, "height": 1920},   # --aspect 9:16 jobs (Shorts / Reels)
+    "captures_dir": "",                 # empty: <out_root>\_captures. The retarget's --out folder (captured\<move>.json)
+    "capture_accept": ["pass", "warn"], # retarget report statuses that count as captured (reports\<move>.json)
+    "layout_blend": "",                 # empty: <out_root>\_prep\layout\layout.blend (built by PREP_layout)
+    "assemble": {
+        "_help": "Task 6b: layout + captured move -> one shot .blend. {assemble_script} is the script below; "
+                 "{capture_files} lists the captured move files, separated by the system's path separator.",
+        "script": "{repo}/studio/tools/blender/assemble_shot.py",
+        "command": ["{blender}", "-b", "--factory-startup", "--python", "{assemble_script}", "--",
+                    "--shot", "{shot}", "--layout", "{layout_blend}", "--captures", "{captures_dir}",
+                    "--moves", "{moves}", "--capture-files", "{capture_files}", "--heroes", "{heroes}",
+                    "--frames", "{frame_start}-{frame_end}", "--fps", "{fps}", "--size", "{width}x{height}",
+                    "--out", "{scene_blend}"],
+        "timeout_min": 45,
+    },
     "eevee_samples": 64, "cycles_samples": 128, "cycles_device": "OPTIX",
     "max_attempts": 2, "retry_wait_s": 60, "default_timeout_min": 240,
     "min_free_disk_gb": 40,
@@ -258,6 +290,11 @@ def load_settings(queue: dict, settings_file: str | None = None, overrides: dict
     s["out_root"] = str(pathlib.Path(os.path.expandvars(s["out_root"])).expanduser())
     if not s.get("kurukshetra_models"):
         s["kurukshetra_models"] = str(pathlib.Path(s["out_root"]) / "_prep" / "kurukshetra_hero")
+    if not s.get("captures_dir"):
+        s["captures_dir"] = str(pathlib.Path(s["out_root"]) / "_captures")
+    s["captures_dir"] = str(pathlib.Path(os.path.expandvars(s["captures_dir"])).expanduser())
+    if not s.get("layout_blend"):
+        s["layout_blend"] = str(pathlib.Path(s["out_root"]) / "_prep" / "layout" / "layout.blend")
     if not s.get("karna_fulldraw_blend"):
         s["karna_fulldraw_blend"] = newest_version(str(REPO / "studio/cast/karna/model/rig/karna_fulldraw*.blend"))
     if not s.get("python"):
@@ -313,6 +350,85 @@ def read_moves_table() -> dict:
         if m:
             moves[int(m.group(1))] = (re.split(r"[,:(]", m.group(2))[0].strip(), re.findall(r"A\d\d", m.group(3)))
     return moves or dict(FALLBACK_MOVES)
+
+
+def read_moves_map(path: pathlib.Path = MOVES_MAP) -> list:
+    """[{id, folder, name, shots, heroes, description}] from the MOVES list of moves_map.py, read with ast (no import:
+    moves_map needs numpy, and this dispatcher stays standard library only). Falls back to the NEXT_TASKS table."""
+    keep = ("id", "folder", "name", "shots", "heroes", "description")
+    try:
+        tree = ast.parse(pathlib.Path(path).read_text(encoding="utf-8"))
+        for node in tree.body:
+            if isinstance(node, ast.Assign) and any(getattr(t, "id", "") == "MOVES" for t in node.targets):
+                out = []
+                for el in node.value.elts:
+                    if not (isinstance(el, ast.Call) and getattr(el.func, "id", "") == "dict"):
+                        continue
+                    kw = {k.arg: k.value for k in el.keywords if k.arg in keep}
+                    m = {}
+                    for k, v in kw.items():
+                        try:
+                            m[k] = ast.literal_eval(v)
+                        except ValueError:
+                            pass
+                    if m.get("id") and m.get("shots"):
+                        m.setdefault("folder", m["id"])
+                        m.setdefault("name", m["folder"])
+                        m.setdefault("heroes", [])
+                        out.append(m)
+                if out:
+                    return out
+    except (OSError, SyntaxError):
+        pass
+    return [{"id": f"move{n:02d}", "folder": f"move{n:02d}", "name": name, "shots": ids, "heroes": [],
+             "description": name} for n, (name, ids) in sorted(read_moves_table().items())]
+
+
+def find_capture(move: dict, captures_dir: str) -> tuple[str, str]:
+    """(path of the captured move file or '', retarget report status or ''). The retarget CLI
+    (retarget_freemocap_10moves.py --out DIR) writes DIR/captured/<folder>.json and DIR/reports/<folder>.json;
+    DIR may also hold one folder per hero (DIR/karna/captured/...), or point straight at a captured folder."""
+    folder = move.get("folder") or move["id"]
+    base = pathlib.Path(captures_dir)
+    bases = [base]
+    if base.is_dir():
+        bases += sorted(p for p in base.iterdir() if p.is_dir() and p.name not in ("captured", "reports"))
+    for b in bases:
+        for cand in (b / "captured" / f"{folder}.json", b / f"{folder}.json"):
+            if cand.is_file():
+                rep = cand.parent.parent / "reports" / f"{folder}.json" if cand.parent.name == "captured" else None
+                status = ""
+                if rep and rep.is_file():
+                    try:
+                        status = str(json.loads(rep.read_text(encoding="utf-8")).get("status", ""))
+                    except (OSError, ValueError):
+                        status = "unreadable"
+                return str(cand), status
+    return "", ""
+
+
+def capture_status(job: dict, s: dict) -> tuple[bool, str, list]:
+    """(all captured, reason when not, captured files) for a job that needs filmed moves"""
+    need = job.get("needs_moves") or []
+    accept = [str(x) for x in s.get("capture_accept", ["pass", "warn"])]
+    files, missing, bad = [], [], []
+    for mv in need:
+        path, status = find_capture(mv, s["captures_dir"])
+        if not path:
+            missing.append(mv)
+        elif status and status not in accept:
+            bad.append((mv, status))
+        else:
+            files.append(path)
+    if missing:
+        names = ", ".join(f"{m['id']} ({m.get('name', '')})" for m in missing)
+        return False, (f"waiting on the filmed {names}: no captured/{missing[0].get('folder', missing[0]['id'])}.json "
+                       f"in {s['captures_dir']} yet (run the retarget with --out pointing there)"), files
+    if bad:
+        names = ", ".join(f"{m['id']} (retarget report says {st})" for m, st in bad)
+        return False, (f"captured but not accepted: {names}; re-film or re-run the retarget, or add the status to "
+                       "settings.capture_accept"), files
+    return True, "", files
 
 
 def read_motion_prompts() -> dict:
@@ -380,14 +496,14 @@ def scan_shot_scripts() -> dict:
     return found
 
 
-def blender_render_steps(engine: str, frame_start: int, frame_end: int) -> list:
+def blender_render_steps(engine: str, frame_start: int, frame_end: int, scene: str = "{out}/a06_scene.blend") -> list:
     return [{
         "name": f"render_{engine.lower()}",
         "gpu": True,
-        "argv": ["{blender}", "-b", "{out}/a06_scene.blend", "--python", "{dispatcher}",
+        "argv": ["{blender}", "-b", scene, "--python", "{dispatcher}",
                  "-o", "{out}/frames/####", "-F", "PNG", "-x", "1", "-s", str(frame_start), "-e", str(frame_end), "-a",
                  "--", "blender-setup", "--engine", engine, "--samples", "{samples}", "--width", "{width}",
-                 "--height", "{height}", "--cycles-device", "{cycles_device}"],
+                 "--height", "{height}", "--compute-device", "{cycles_device}"],
     }]
 
 
@@ -423,41 +539,50 @@ def recipe_a06(engine: str, job_id: str, frame_start: int, frame_end: int, bench
 
 
 SHOT_RECIPES = {"A06": recipe_a06}
+ASSEMBLE_NOTE = ("the assemble script (task 6b: layout + captured move -> shot .blend) is not written yet; write "
+                 "studio/tools/blender/assemble_shot.py, or point settings.assemble.command at your own")
+
+
+def aspect_suffix(aspect: str) -> str:
+    return "" if aspect == "16:9" else "_" + aspect.replace(":", "")
 
 
 def build_queue(engine: str = "eevee", ai_models: list | None = None, old_settings: dict | None = None,
-                shots_path: pathlib.Path = SHOTS_JSON, ai_input: str = "auto") -> dict:
+                shots_path: pathlib.Path = SHOTS_JSON, ai_input: str = "auto", aspect: str = "16:9") -> dict:
     engine = engine.upper()
     if engine not in ("EEVEE", "CYCLES"):
         raise SystemExit("--engine must be eevee or cycles")
+    aspects = list(ASPECTS) if aspect == "both" else [aspect]
+    if any(a_ not in ASPECTS for a_ in aspects):
+        raise SystemExit("--aspect must be 16:9, 9:16 or both")
     ai_models = ai_models or ["wan2.2"]
     data = json.loads(pathlib.Path(shots_path).read_text(encoding="utf-8"))
     shots = data["shots"]
-    moves = read_moves_table()
+    moves = read_moves_map()
     move_of = {}
-    for n, (name, ids) in moves.items():
-        for sid in ids:
-            move_of.setdefault(sid, []).append((n, name))
+    for mv in moves:
+        for sid in mv["shots"]:
+            move_of.setdefault(sid, []).append({k: mv[k] for k in ("id", "folder", "name", "heroes")})
     prompts = read_motion_prompts()
     scripts = scan_shot_scripts()
     sfx = engine.lower()
     jobs = []
 
-    def base(sh, order, job_id, kind):
+    def base(sh, order, job_id, kind, asp="16:9"):
         dur = float(sh["dur"])
         fps = FPS
         n = int(round(dur * fps))
         return {
             "id": job_id, "shot": sh["id"], "kind": kind, "route": sh.get("route", "3d"), "grade": sh.get("grade", "C"),
             "teaser_order": order, "dur_s": dur, "fps": fps, "frames": n, "frame_start": 0, "frame_end": n - 1,
-            "out": "{out_root}/jobs/" + job_id, "timeout_min": None, "depends_on": [], "inputs": [], "steps": [],
-            "blocked_reason": "", "notes": "",
+            "aspect": asp, "out": "{out_root}/jobs/" + job_id, "timeout_min": None, "depends_on": [], "inputs": [],
+            "steps": [], "needs_moves": [], "blocked_reason": "", "notes": "",
         }
 
     # the shared prep job: the Kurukshetra battle models the A06 field is built from (CPU, once)
     jobs.append({
         "id": "PREP_kurukshetra_models", "shot": "", "kind": "blender", "route": "prep", "grade": "",
-        "teaser_order": 0, "dur_s": 0, "fps": FPS, "frames": 0, "frame_start": 0, "frame_end": -1,
+        "teaser_order": 0, "dur_s": 0, "fps": FPS, "frames": 0, "frame_start": 0, "frame_end": -1, "aspect": "",
         "out": "{kurukshetra_models}", "timeout_min": 120, "depends_on": [], "inputs": [
             "{repo}/world/kurukshetra/hero/build_hero.py"],
         "steps": [{"name": "build_models", "gpu": False,
@@ -465,87 +590,159 @@ def build_queue(engine: str = "eevee", ai_models: list | None = None, old_settin
                    "argv": ["{blender}", "-b", "--factory-startup", "--python",
                             "{repo}/world/kurukshetra/hero/build_hero.py", "--", "{kurukshetra_models}"]
                            + KURUKSHETRA_MODELS + ["--no-render"]}],
-        "blocked_reason": "", "priority": -2, "benchmark": False,
+        "needs_moves": [], "blocked_reason": "", "priority": -2, "benchmark": False,
         "notes": "Builds the 17 Kurukshetra battle models (SM_krk_*.blend) that shot_a06_volley_v3_look.py places on "
                  "the field. CPU only, once; skipped when they exist.",
     })
+    capture_shots = [sh["id"] for sh in shots if sh.get("route", "3d") != "ai" and sh["id"] not in SHOT_RECIPES
+                     and sh["id"] not in scripts and move_of.get(sh["id"])]
+    if capture_shots:
+        # the layout scene the assemble jobs start from: one camera and blocking collection per shot (CPU, once)
+        jobs.append({
+            "id": "PREP_layout", "shot": "", "kind": "blender", "route": "prep", "grade": "",
+            "teaser_order": 0, "dur_s": 0, "fps": FPS, "frames": 0, "frame_start": 0, "frame_end": -1, "aspect": "",
+            "out": "{layout_dir}", "timeout_min": 120, "depends_on": ["PREP_kurukshetra_models"],
+            "inputs": ["{repo}/studio/tools/layout_blender.py"],
+            "steps": [{"name": "build_layout", "gpu": False, "skip_if_exists": "{layout_blend}",
+                       "argv": ["{blender}", "-b", "--factory-startup", "--python", "{repo}/studio/tools/layout_blender.py",
+                                "--", "--models", "{kurukshetra_models}", "--out", "{layout_dir}",
+                                "--only", ",".join(capture_shots), "--samples", "8", "--blend"]}],
+            "needs_moves": [], "blocked_reason": "", "priority": -2, "benchmark": False, "only_when_needed": True,
+            "notes": "Builds layout.blend (cameras and blocking for the shots that wait on filmed moves) with "
+                     "studio/tools/layout_blender.py. CPU, once; runs only when some filmed move has been captured.",
+        })
 
-    for order, sh in enumerate(shots, start=1):
-        sid = sh["id"]
-        route = sh.get("route", "3d")
-        if route == "ai":
-            for model in ai_models:
-                j = base(sh, order, f"{sid}_ai_{model.replace('.', '')}", "ai_i2v")
-                frame, frame_note = pick_input_frame(sid, sh.get("route_note", ""), ai_input)
-                j.update({
-                    "model": model, "input_frame": frame, "input_note": frame_note,
-                    "prompt": prompts.get(sid, ""),
-                    "inputs": [frame],
-                    "steps": [{"name": "image_to_video", "gpu": True, "argv": "{ai_command}"}],
-                    "expect_output": True,
-                    "notes": f"Task 10: image-to-video test from our own frame ({frame_note}). Compare with the 3D "
-                             f"version before anything is used. {sh.get('route_note', '')}".strip(),
-                })
-                if not j["prompt"]:
-                    j["blocked_reason"] = f"no prompt for {sid} in motion_prompts.md"
+    for asp in aspects:
+        later = 0 if asp == aspects[0] else 1000            # with --aspect both, the vertical versions come last
+        vs = aspect_suffix(asp)
+        for order, sh in enumerate(shots, start=1):
+            sid = sh["id"]
+            route = sh.get("route", "3d")
+            if route == "ai":
+                for model in ai_models:
+                    j = base(sh, order, f"{sid}_ai_{model.replace('.', '')}{vs}", "ai_i2v", asp)
+                    frame, frame_note = pick_input_frame(sid, sh.get("route_note", ""), ai_input)
+                    j.update({
+                        "model": model, "input_frame": frame, "input_note": frame_note,
+                        "prompt": prompts.get(sid, ""),
+                        "inputs": [frame],
+                        "steps": [{"name": "image_to_video", "gpu": True, "argv": "{ai_command}"}],
+                        "expect_output": True,
+                        "notes": f"Task 10: image-to-video test from our own frame ({frame_note}). Compare with the 3D "
+                                 f"version before anything is used. {sh.get('route_note', '')}".strip(),
+                    })
+                    if not j["prompt"]:
+                        j["blocked_reason"] = f"no prompt for {sid} in motion_prompts.md"
+                    if later:
+                        j["priority"] = later + GRADE_RANK.get(j["grade"], 9) * 100 + order
+                    jobs.append(j)
+                continue
+            recipe = SHOT_RECIPES.get(sid)
+            if recipe:
+                # A06 is also the EEVEE benchmark (task 11): its first second renders first, into the same folder, so
+                # the full job afterwards keeps those frames (Blender does not overwrite frames that exist) and goes on.
+                if sid == "A06" and asp == aspects[0]:
+                    jb = base(sh, order, f"A06_bench_{sfx}{vs}", "blender", asp)
+                    jb["out"] = "{out_root}/jobs/" + f"A06_{sfx}{vs}"
+                    r = recipe(engine, jb["id"], 0, FPS - 1, True)
+                    jb.update({k: r[k] for k in ("steps", "inputs", "depends_on")})
+                    jb.update({"engine": engine, "frame_end": FPS - 1, "frames": FPS, "benchmark": True,
+                               "timeout_min": 90, "script": r["script"],
+                               "notes": f"Task 11: {engine} benchmark on A06, first second (24 frames). The report "
+                                        "shows seconds per frame."})
+                    jobs.append(jb)
+                j = base(sh, order, f"{sid}_{sfx}{vs}", "blender", asp)
+                r = recipe(engine, j["id"], j["frame_start"], j["frame_end"], False)
+                j.update({k: r[k] for k in ("steps", "inputs", "depends_on")})
+                j.update({"engine": engine, "script": r["script"],
+                          "notes": "Task 7: final render. Hand-keyed proof animation (shot_a06_volley_v3_look.py); it "
+                                   "is replaced when the filmed volley (move03) is in the moves library."
+                                   + (" Vertical 9:16 version for Shorts and Reels." if asp == "9:16" else "")})
+                if later:
+                    j["priority"] = later + GRADE_RANK.get(j["grade"], 9) * 100 + order
                 jobs.append(j)
-            continue
-        recipe = SHOT_RECIPES.get(sid)
-        if recipe:
-            # A06 is also the EEVEE benchmark (task 11): its first second renders first, into the same folder, so the
-            # full job afterwards keeps those frames (Blender does not overwrite frames that exist) and goes on.
-            if sid == "A06":
-                jb = base(sh, order, f"A06_bench_{sfx}", "blender")
-                jb["out"] = "{out_root}/jobs/" + f"A06_{sfx}"
-                r = recipe(engine, jb["id"], 0, FPS - 1, True)
-                jb.update({k: r[k] for k in ("steps", "inputs", "depends_on")})
-                jb.update({"engine": engine, "frame_end": FPS - 1, "frames": FPS, "benchmark": True,
-                           "timeout_min": 90, "script": r["script"],
-                           "notes": f"Task 11: {engine} benchmark on A06, first second (24 frames). The report shows "
-                                    "seconds per frame."})
-                jobs.append(jb)
-            j = base(sh, order, f"{sid}_{sfx}", "blender")
-            r = recipe(engine, j["id"], j["frame_start"], j["frame_end"], False)
-            j.update({k: r[k] for k in ("steps", "inputs", "depends_on")})
-            j.update({"engine": engine, "script": r["script"],
-                      "notes": "Task 7: final render. Hand-keyed proof animation (shot_a06_volley_v3_look.py); it is "
-                               "replaced when the filmed volley (move 3) is in the moves library."})
+                continue
+            j = base(sh, order, f"{sid}_{sfx}{vs}", "blender", asp)
+            j["engine"] = engine
+            mv = move_of.get(sid, [])
+            if later:
+                j["priority"] = later + GRADE_RANK.get(j["grade"], 9) * 100 + order
+            if sid in scripts:
+                j["blocked_reason"] = (f"shot script {', '.join(scripts[sid])} exists but the dispatcher has no recipe "
+                                       "for it yet (add one to SHOT_RECIPES)")
+            elif mv:
+                # waits on the filmed move(s); becomes ready by itself once the retarget output is in captures_dir
+                asm_id = f"ASM_{sid}"
+                scene = "{out_root}/jobs/" + asm_id + f"/{sid}_scene.blend"
+                if asp == aspects[0]:
+                    a = base(sh, order, asm_id, "assemble", "")
+                    a.update({
+                        "needs_moves": mv, "depends_on": ["PREP_layout"], "timeout_min": None,
+                        "inputs": ["{layout_blend}", "{assemble_script}"],
+                        "input_notes": {"{assemble_script}": ASSEMBLE_NOTE},
+                        "scene_blend": scene,
+                        "steps": [{"name": "assemble", "gpu": False, "skip_if_exists": scene,
+                                   "argv": "{assemble_command}"}],
+                        "expect_files": [scene],
+                        "notes": "Task 6b: layout.blend + the captured " + ", ".join(m["id"] for m in mv)
+                                 + f" -> {sid}_scene.blend (CPU). Its render job comes right after it.",
+                    })
+                    jobs.append(a)
+                j.update({
+                    "needs_moves": mv, "depends_on": [asm_id], "scene_blend": scene,
+                    "steps": blender_render_steps(engine, j["frame_start"], j["frame_end"], scene),
+                    "notes": "Task 7: final render of the shot assembled from the filmed "
+                             + "; ".join(f"{m['id']} ({m['name']})" for m in mv)
+                             + (". Vertical 9:16 version for Shorts and Reels." if asp == "9:16" else "."),
+                })
+            else:
+                j["blocked_reason"] = (NO_MOVE_NOTES.get(sid, "no shot build script yet")
+                                       + " (task 6b: assemble the 22 shots)")
             jobs.append(j)
-            continue
-        j = base(sh, order, f"{sid}_{sfx}", "blender")
-        j["engine"] = engine
-        mv = move_of.get(sid, [])
-        if sid in scripts:
-            j["blocked_reason"] = (f"shot script {', '.join(scripts[sid])} exists but the dispatcher has no recipe for "
-                                   "it yet (add one to SHOT_RECIPES)")
-        elif mv:
-            names = "; ".join(f"move {n} ({name})" for n, name in mv)
-            j["blocked_reason"] = (f"no shot build script yet: waiting on the filmed {names} and task 6b "
-                                   "(assemble the shot from the moves library)")
-        else:
-            j["blocked_reason"] = (NO_MOVE_NOTES.get(sid, "no shot build script yet")
-                                   + " (task 6b: assemble the 22 shots)")
-        jobs.append(j)
 
     for j in jobs:
         if "priority" not in j:
             j["priority"] = (-1 if j.get("benchmark") else GRADE_RANK.get(j["grade"], 9) * 100 + j["teaser_order"])
         j.setdefault("benchmark", False)
-    jobs.sort(key=lambda j: (j["priority"], j["teaser_order"], j["id"]))
+        j.setdefault("needs_moves", [])
+    jobs = topo_order(jobs)
     settings = deep_merge(DEFAULT_SETTINGS, old_settings or {})
     if not settings["ai"].get("negative"):
         settings["ai"]["negative"] = read_negative()
     counts = {}
     for j in jobs:
-        key = f"{j['kind']}:{'blocked' if j['blocked_reason'] else 'ready'}"
+        st = ("blocked" if j["blocked_reason"] else "waiting_on_capture" if j["needs_moves"] else
+              "when_needed" if j.get("only_when_needed") else "ready")
+        key = f"{j['kind']}:{st}"
         counts[key] = counts.get(key, 0) + 1
     return {
         "_about": "Generated by render_queue_dispatcher.py build from shots.json. Rebuild instead of editing jobs by "
                   "hand; put your own paths in your settings file (init-settings). Guide: docs/NAVEEN_5090_RUNBOOK.md",
         "episode": EPISODE, "title": data.get("title", ""), "source": "studio/episodes/ep01_arjuna_vs_karna/shots.json",
-        "engine": engine, "ai_models": ai_models, "ai_input": ai_input, "fps": FPS, "shots": len(shots), "counts": counts,
+        "engine": engine, "ai_models": ai_models, "ai_input": ai_input, "aspect": aspect, "fps": FPS,
+        "shots": len(shots), "counts": counts,
+        "moves": {m["id"]: {"folder": m["folder"], "name": m["name"], "shots": m["shots"]} for m in moves},
         "settings": settings, "jobs": jobs,
     }
+
+
+def topo_order(jobs: list) -> list:
+    """sorted by (priority, teaser order, id), then every job's dependencies moved in front of it: the runner works
+    through the queue once per run, so a job must never come before the job it waits on"""
+    by_id = {j["id"]: j for j in jobs}
+    out, seen = [], set()
+
+    def visit(j, stack=()):
+        if j["id"] in seen or j["id"] in stack:
+            return
+        for d in j.get("depends_on", []):
+            if d in by_id:
+                visit(by_id[d], stack + (j["id"],))
+        seen.add(j["id"])
+        out.append(j)
+    for j in sorted(jobs, key=lambda j: (j.get("priority", 999), j.get("teaser_order", 0), j["id"])):
+        visit(j)
+    return out
 
 
 # ----------------------------------------------------------------------------------------------------------- templates
@@ -574,19 +771,38 @@ def job_context(job: dict, s: dict) -> dict:
         "fps": job.get("fps", FPS), "frames": job.get("frames", 0), "dur": job.get("dur_s", 0),
         "frame_start": job.get("frame_start", 0), "frame_end": job.get("frame_end", 0),
         "samples": s["cycles_samples"] if job.get("engine") == "CYCLES" else s["eevee_samples"],
+        "aspect": job.get("aspect") or "16:9", "captures_dir": s.get("captures_dir", ""),
+        "layout_blend": s.get("layout_blend", ""),
+        "layout_dir": os.path.dirname(s.get("layout_blend", "")) or "",
+        "moves": ",".join(m.get("folder", m["id"]) for m in job.get("needs_moves") or []),
+        "move_ids": ",".join(m["id"] for m in job.get("needs_moves") or []),
+        "heroes": ",".join(sorted({h for m in job.get("needs_moves") or [] for h in m.get("heroes", [])})),
     }
+    if job.get("aspect") == "9:16":                       # Shorts / Reels: the vertical size from settings
+        v = s.get("vertical") or {}
+        ctx["width"], ctx["height"] = int(v.get("width", s["height"])), int(v.get("height", s["width"]))
     for k, v in (s.get("extra_placeholders") or {}).items():
         ctx.setdefault(k, v)
+    ctx["assemble_script"] = fill((s.get("assemble") or {}).get("script", ""), ctx) \
+        if (s.get("assemble") or {}).get("script") else ""
+    if job.get("needs_moves"):
+        ok, _, files = capture_status(job, s)
+        ctx["capture_files"] = os.pathsep.join(files) if ok else ""
     ctx["out"] = os.path.normpath(fill(job["out"], ctx))
+    if job.get("scene_blend"):
+        ctx["scene_blend"] = os.path.normpath(fill(job["scene_blend"], ctx))
     if job["kind"] == "ai_i2v":
         ai = s["ai"]
         m = ai["models"].get(job.get("model", ""), {})
         fps = int(ai.get("fps", FPS))
         n = int(round(float(job.get("dur_s", 0)) * fps))
         frame = ai.get("input_frames", {}).get(job["shot"]) or job.get("input_frame", "")
+        mw, mh = int(m.get("width", s["width"])), int(m.get("height", s["height"]))
+        if job.get("aspect") == "9:16" and mw > mh:
+            mw, mh = mh, mw
         ctx.update({
             "model": job.get("model", ""), "steps": m.get("steps", 30), "seed": m.get("seed", 1),
-            "width": m.get("width", s["width"]), "height": m.get("height", s["height"]), "fps": fps,
+            "width": mw, "height": mh, "fps": fps,
             "frames": n, "num_frames": frames_rule(n, m.get("frames_rule", "")),
             "prompt": job.get("prompt", ""), "negative": ai.get("negative", ""),
             "prompt_file": os.path.join(ctx["out"], "prompt.txt"),
@@ -615,6 +831,14 @@ def resolve_job(job: dict, s: dict) -> dict:
             if not argv or any(SET_ME in a for a in argv):
                 raise MissingSetting(f"the {job.get('model')} command is not set yet "
                                      f"(settings.ai.models[\"{job.get('model')}\"].command, runbook part 6)")
+        if argv == "{assemble_command}":
+            asm = s.get("assemble") or {}
+            argv = asm.get("command") or []
+            timeout = timeout or asm.get("timeout_min")
+            if isinstance(argv, str):
+                argv = [argv]
+            if not argv or any(SET_ME in a for a in argv):
+                raise MissingSetting("the assemble command is not set (settings.assemble.command)")
         if any("{blender}" in a for a in argv) and not ctx["blender"]:
             raise MissingSetting("Blender not found: set BLENDER_EXE or \"blender\" in your settings file")
         steps.append({
@@ -627,7 +851,8 @@ def resolve_job(job: dict, s: dict) -> dict:
         })
     inputs = [os.path.normpath(fill(p, ctx)) for p in job.get("inputs", [])]
     timeout = job.get("timeout_min") or (s["ai"]["models"].get(job.get("model", ""), {}).get("timeout_min")
-                                         if job["kind"] == "ai_i2v" else None) or s["default_timeout_min"]
+                                         if job["kind"] == "ai_i2v" else (s.get("assemble") or {}).get("timeout_min")
+                                         if job["kind"] == "assemble" else None) or s["default_timeout_min"]
     return {"steps": steps, "inputs": inputs, "out": ctx["out"], "ctx": ctx, "timeout_min": float(timeout)}
 
 
@@ -683,6 +908,7 @@ class Runner:
         self.gpu_warned = False
         self.blender_checked = None
         self.current_job = ""
+        self.wait_kind = "blocked"
 
     # -- logging and state
     def log(self, msg: str) -> None:
@@ -792,12 +1018,24 @@ class Runner:
 
     # -- one job
     def preflight(self, job: dict):
-        """(resolved, reason). reason '' means ready to run."""
+        """(resolved, reason). reason '' means ready to run. self.wait_kind says which status a reason means:
+        waiting_on_capture (a filmed move is not captured yet; it starts by itself once it is) or blocked."""
+        self.wait_kind = "blocked"
         if job.get("blocked_reason"):
             return None, job["blocked_reason"]
+        if job.get("needs_moves"):
+            ok, why, _ = capture_status(job, self.s)
+            if not ok:
+                self.wait_kind = "waiting_on_capture"
+                return None, why
+        if job.get("only_when_needed") and not self.needed(job):
+            self.wait_kind = "waiting_on_capture"
+            return None, "only needed once a filmed move is captured; no job that uses it can start yet"
         for dep in job.get("depends_on", []):
             st = self.js(dep)["status"]
             if st != "done":
+                if st == "waiting_on_capture":
+                    self.wait_kind = st
                 if st in ("failed", "blocked"):
                     return None, f"waits on {dep}, which is {st}"
                 return None, f"waits on {dep} ({st})"
@@ -808,12 +1046,30 @@ class Runner:
         missing = [p for p in r["inputs"] if not os.path.exists(p)]
         if missing:
             more = f" and {len(missing) - 1} more" if len(missing) > 1 else ""
-            return r, f"input not found: {missing[0]}{more}"
-        if job["kind"] == "blender" and not self.args.dry_run:
+            notes = {}
+            for k, v in (job.get("input_notes") or {}).items():
+                try:
+                    notes[os.path.normpath(fill(k, r["ctx"]))] = v
+                except MissingSetting:
+                    pass
+            missing.sort(key=lambda m: m not in notes)        # a missing input with a known cause first
+            note = f" ({notes[missing[0]]})" if missing[0] in notes else ""
+            self.wait_kind = "blocked_note" if note else "blocked"
+            return r, f"input not found: {missing[0]}{more}{note}"
+        uses_blender = any(st["argv"][:1] == [r["ctx"]["blender"]] for st in r["steps"])
+        if (job["kind"] == "blender" or uses_blender) and not self.args.dry_run:
             why = self.check_blender()
             if why:
                 return r, why
         return r, ""
+
+    def needed(self, job: dict) -> bool:
+        """an only_when_needed job (PREP_layout) runs once some job that depends on it has its filmed moves"""
+        for j in self.queue["jobs"]:
+            if job["id"] in j.get("depends_on", []) and self.js(j["id"])["status"] != "done":
+                if not j.get("needs_moves") or capture_status(j, self.s)[0]:
+                    return True
+        return False
 
     def kill_tree(self, p: subprocess.Popen) -> None:
         if p.poll() is not None:
@@ -929,6 +1185,10 @@ class Runner:
                         continue
                     ok, reason = False, f"{step['name']}: {why}"
                     break
+            if ok and job.get("expect_files"):
+                gone = [p for p in job["expect_files"] if not os.path.exists(os.path.normpath(fill(p, r["ctx"])))]
+                if gone:
+                    ok, reason = False, f"the command ended without writing {os.path.normpath(fill(gone[0], r['ctx']))}"
             if ok and job.get("expect_output"):
                 new = set(os.listdir(r["out"])) - before - {"prompt.txt"}
                 if not new:
@@ -953,11 +1213,11 @@ class Runner:
 
     # -- the loop
     def ordered_jobs(self) -> list:
-        jobs = sorted(self.queue["jobs"], key=lambda j: (j.get("priority", 999), j.get("teaser_order", 0), j["id"]))
+        jobs = topo_order(self.queue["jobs"])
         only = [x.strip() for x in (self.args.only or "").split(",") if x.strip()]
         if only:
             keep = {j["id"] for j in jobs if j["id"] in only or j.get("shot") in only}
-            for j in jobs:                       # keep what the picked jobs depend on
+            for j in reversed(jobs):             # keep what the picked jobs depend on (dependencies come first)
                 if j["id"] in keep:
                     keep.update(j.get("depends_on", []))
             jobs = [j for j in jobs if j["id"] in keep]
@@ -1014,9 +1274,10 @@ class Runner:
                     break
                 r, why = self.preflight(job)
                 if why:
-                    if st["status"] != "blocked" or st.get("reason") != why:
-                        self.log(f"BLOCKED {job['id']}: {why}")
-                    st.update({"status": "blocked", "reason": why})
+                    kind = "blocked" if self.wait_kind == "blocked_note" else self.wait_kind
+                    if st["status"] != kind or st.get("reason") != why:
+                        self.log(f"{'WAITING' if kind == 'waiting_on_capture' else 'BLOCKED'} {job['id']}: {why}")
+                    st.update({"status": kind, "reason": why})
                     self.save()
                     continue
                 if self.args.max_jobs and started >= self.args.max_jobs:
@@ -1080,7 +1341,7 @@ class Runner:
             print(f"--until: no new job would start after {self.until.strftime('%Y-%m-%d %H:%M')}")
         g = gpu_query(self.s)
         print(f"GPU: {g if g else 'nvidia-smi did not answer (checks would be off)'}")
-        build_blocked = []
+        build_blocked, waiting = [], []
         sim_done = {jid for jid, st in self.state["jobs"].items() if st.get("status") == "done"}
         n = 0
         for job in self.ordered_jobs():
@@ -1098,7 +1359,11 @@ class Runner:
             r, why = self.preflight(job)
             for d, v in saved.items():
                 self.js(d)["status"] = v
-            if why and not (r and why.startswith("input not found") and job.get("depends_on")):
+            if why and self.wait_kind == "waiting_on_capture":
+                waiting.append(job["id"])
+                continue
+            if why and not (r and why.startswith("input not found") and job.get("depends_on")
+                            and self.wait_kind != "blocked_note"):
                 print(f"\n-- {job['id']}: BLOCKED: {why}")
                 continue
             n += 1
@@ -1113,6 +1378,9 @@ class Runner:
         if build_blocked:
             print(f"\n-- blocked when the queue was built ({len(build_blocked)}; reasons: status): "
                   + ", ".join(build_blocked))
+        if waiting:
+            print(f"\n-- waiting on filmed moves ({len(waiting)}; they start by themselves once the retarget output is "
+                  f"in {self.s['captures_dir']}): " + ", ".join(waiting))
         print(f"\n{n} job(s) would run.")
         return 0
 
@@ -1157,20 +1425,35 @@ def parse_until(s: str) -> dt.datetime:
 
 
 # --------------------------------------------------------------------------------------------------- status / report
+def default_status(j: dict) -> str:
+    return ("blocked" if j.get("blocked_reason") else
+            "waiting_on_capture" if j.get("needs_moves") or j.get("only_when_needed") else "pending")
+
+
 def summary_line(queue: dict, state: dict) -> str:
     c = {k: 0 for k in STATUSES}
     for j in queue["jobs"]:
-        st = state.get("jobs", {}).get(j["id"], {}).get("status") or ("blocked" if j.get("blocked_reason") else "pending")
+        st = state.get("jobs", {}).get(j["id"], {}).get("status") or default_status(j)
         c[st] = c.get(st, 0) + 1
     return ", ".join(f"{v} {k}" for k, v in c.items() if v)
 
 
-def rows(queue: dict, state: dict) -> list:
+def rows(queue: dict, state: dict, s: dict | None = None) -> list:
+    """one row per job. With settings, a job waiting on a filmed move is checked against the captures folder now."""
     out = []
-    for j in sorted(queue["jobs"], key=lambda j: (j.get("priority", 999), j.get("teaser_order", 0), j["id"])):
+    for j in topo_order(queue["jobs"]):
         st = state.get("jobs", {}).get(j["id"], {})
-        status = st.get("status") or ("blocked" if j.get("blocked_reason") else "pending")
+        status = st.get("status") or default_status(j)
         reason = st.get("reason") or (j.get("blocked_reason") if status == "blocked" else "")
+        if status == "waiting_on_capture" and j.get("needs_moves") and s:
+            ok, why, _ = capture_status(j, s)
+            if ok:
+                status, reason = "pending", "captured: starts on the next run"
+            else:
+                reason = why
+        elif status == "waiting_on_capture" and not reason:
+            reason = ("waiting on the filmed " + ", ".join(m["id"] for m in j.get("needs_moves", []))
+                      if j.get("needs_moves") else "runs once a filmed move is captured")
         what = j.get("engine") or j.get("model") or ""
         out.append({"id": j["id"], "shot": j.get("shot", ""), "grade": j.get("grade", ""), "route": j["route"],
                      "what": what, "frames": j.get("frames", 0), "status": status, "attempts": st.get("attempts", 0),
@@ -1179,13 +1462,13 @@ def rows(queue: dict, state: dict) -> list:
     return out
 
 
-def cmd_status(queue: dict, state: dict, out_root: str) -> str:
-    rs = rows(queue, state)
+def cmd_status(queue: dict, state: dict, out_root: str, s: dict | None = None) -> str:
+    rs = rows(queue, state, s)
     lines = [f"Queue: {queue.get('title', '')} ({len(rs)} jobs)   output: {out_root}",
-             f"{'job':26} {'gr':2} {'route':5} {'engine':7} {'frm':>4} {'status':8} {'try':>3} {'time':>8}  reason"]
+             f"{'job':26} {'gr':2} {'route':5} {'engine':7} {'frm':>4} {'status':18} {'try':>3} {'time':>8}  reason"]
     for r in rs:
         lines.append(f"{r['id']:26} {r['grade'] or '-':2} {r['route']:5} {r['what']:7} {r['frames']:>4} "
-                     f"{r['status']:8} {r['attempts']:>3} {r['time']:>8}  {r['reason'][:90]}")
+                     f"{r['status']:18} {r['attempts']:>3} {r['time']:>8}  {r['reason'][:90]}")
     lines.append(summary_line(queue, state))
     run = (state.get("runs") or [{}])[-1]
     if run:
@@ -1194,8 +1477,8 @@ def cmd_status(queue: dict, state: dict, out_root: str) -> str:
     return "\n".join(lines)
 
 
-def cmd_report(queue: dict, state: dict, s: dict) -> str:
-    rs = rows(queue, state)
+def cmd_report(queue: dict, state: dict, s: dict, verify: dict | None = None) -> str:
+    rs = rows(queue, state, s)
     L = [f"# Render queue report: {queue.get('title', '')}", "",
          f"Written {iso(time.time())} on {socket.gethostname()} by render_queue_dispatcher.py. "
          f"Output folder: `{s['out_root']}`.", "",
@@ -1210,14 +1493,16 @@ def cmd_report(queue: dict, state: dict, s: dict) -> str:
     L.append("")
     bench = [r for r in rs if r["job"].get("benchmark")]
     if bench:
-        L += ["## Benchmark (task 11: EEVEE on A06)", ""]
+        L += [f"## Benchmark (task 11: {', '.join(sorted({r['what'] for r in bench if r['what']})) or 'EEVEE'} on A06)", ""]
         for r in bench:
             stp = {k: v for k, v in r["st"].get("steps", {}).items() if k.startswith("render_")}
             for name, v in stp.items():
                 frames = v.get("frames_saved") or r["frames"]
                 per = v.get("s_per_frame") or (round(v["duration_s"] / frames, 2) if v.get("duration_s") and frames else None)
-                L.append(f"- {r['id']}: {name} took {hms(v.get('duration_s'))} for {frames} frames at "
-                         f"{s['width']}x{s['height']}"
+                vert = s.get("vertical") or {}
+                size = (f"{vert.get('width', s['height'])}x{vert.get('height', s['width'])}"
+                        if r["job"].get("aspect") == "9:16" else f"{s['width']}x{s['height']}")
+                L.append(f"- {r['id']}: {name} took {hms(v.get('duration_s'))} for {frames} frames at {size}"
                          + (f", about **{per} s a frame**" if per else "")
                          + (f" (the first frame, with loading the scene, after {v['first_frame_s']} s)"
                             if v.get("first_frame_s") else "")
@@ -1252,6 +1537,27 @@ def cmd_report(queue: dict, state: dict, s: dict) -> str:
         L += ["## Failures (send these logs)", ""]
         for r in failed:
             L.append(f"- {r['id']}: {r['reason']} (log `{r['st'].get('log', '')}`)")
+        L.append("")
+    if verify is not None:
+        L += ["## Render checks (verify_renders.py)", "",
+              f"{verify.get('summary', '')}. Full list: `{verify.get('md', 'verify.md')}`.", ""]
+        for v in verify.get("jobs", []):
+            if v["verdict"] in ("FAIL", "WARN", "OK"):
+                L.append(f"- **{v['verdict']}** {v['id']}: " + "; ".join(v["problems"][:4] or v["facts"][:2]))
+        if verify.get("notes"):
+            L += [""] + [f"Note: {n}" for n in verify["notes"]]
+        L.append("")
+    waiting = {}
+    for r in rs:
+        if r["status"] == "waiting_on_capture":
+            key = ", ".join(m["id"] for m in r["job"].get("needs_moves", [])) or "a filmed move"
+            waiting.setdefault(key, []).append(r["id"])
+    if waiting:
+        L += ["## Waiting on filmed moves", "",
+              f"These start by themselves on a later run once the retarget output is in `{s.get('captures_dir', '')}` "
+              "(captured\\<move folder>.json, and a reports\\<move folder>.json that says pass or warn).", ""]
+        for key, ids in waiting.items():
+            L.append(f"- {key}: {', '.join(ids)}")
         L.append("")
     blocked = {}
     for r in rs:
@@ -1417,8 +1723,12 @@ def blender_setup(argv: list) -> None:
     ap.add_argument("--samples", type=int, default=64)
     ap.add_argument("--width", type=int, default=0)
     ap.add_argument("--height", type=int, default=0)
-    ap.add_argument("--cycles-device", default="OPTIX")
+    # not "--cycles-device": Cycles itself reads that word after "--" on Blender's command line and then insists on
+    # that device, so a PC without it stops with "Found no Cycles device of the specified type" (seen 2026-12-11)
+    ap.add_argument("--compute-device", default="OPTIX")
     a = ap.parse_args(argv)
+    want = a.compute_device.upper()
+    order = [want] + [d for d in (("CUDA",) if want == "OPTIX" else ()) if d != want]
     for sc in bpy.data.scenes:
         r = sc.render
         if a.engine.upper() == "CYCLES":
@@ -1426,15 +1736,24 @@ def blender_setup(argv: list) -> None:
             sc.cycles.samples = a.samples
             try:
                 prefs = bpy.context.preferences.addons["cycles"].preferences
-                prefs.compute_device_type = a.cycles_device
-                getattr(prefs, "refresh_devices", getattr(prefs, "get_devices", lambda: None))()
-                used = []
-                for d in prefs.devices:
-                    d.use = d.type == a.cycles_device
-                    if d.use:
-                        used.append(d.name)
+                used, kind = [], "NONE"
+                for kind in order:                                # OptiX, else CUDA on the same card, else the CPU
+                    try:
+                        prefs.compute_device_type = kind
+                    except (TypeError, ValueError):               # this Blender build has no such backend
+                        continue
+                    getattr(prefs, "refresh_devices", getattr(prefs, "get_devices", lambda: None))()
+                    for d in prefs.devices:
+                        d.use = d.type == kind
+                        if d.use:
+                            used.append(d.name)
+                    if used:
+                        break
+                if not used:
+                    prefs.compute_device_type = "NONE"
                 sc.cycles.device = "GPU" if used else "CPU"
-                print("RENDER_SETUP cycles devices:", used or "none found, CPU", flush=True)
+                print("RENDER_SETUP cycles devices:", f"{kind} {used}" if used else
+                      f"no {'/'.join(order)} device found: rendering on the CPU", flush=True)
             except Exception as e:                                # report it; Cycles then falls back to the CPU
                 print("RENDER_SETUP no GPU device set:", e, flush=True)
         else:
@@ -1460,10 +1779,14 @@ def main(argv: list | None = None) -> int:
     ap.add_argument("--queue", default=str(DEFAULT_QUEUE), help="queue file (default: render_queue.json beside this)")
     ap.add_argument("--settings", default=None, help="your settings file (default ~/.mahabharat/render_queue_settings.json)")
     ap.add_argument("--out-root", default=None, help="output folder for renders, state and logs")
+    ap.add_argument("--captures-dir", default=None,
+                    help="the retarget's --out folder (captured/<move>.json); default <out_root>/_captures")
     sub = ap.add_subparsers(dest="cmd", required=True)
     b = sub.add_parser("build", help="write the queue from shots.json")
     b.add_argument("--engine", default="eevee", choices=["eevee", "cycles"])
     b.add_argument("--ai-models", default="wan2.2", help="comma list: wan2.2, ltx")
+    b.add_argument("--aspect", default="16:9", choices=["16:9", "9:16", "both"],
+                   help="16:9 finals (default), 9:16 vertical for Shorts/Reels, or both (vertical jobs last)")
     b.add_argument("--ai-input", default="auto", choices=["auto", "layout", "keyframe"],
                    help="frame that drives the ai shots: auto follows each shot card's route_note")
     b.add_argument("--shots", default=str(SHOTS_JSON))
@@ -1481,6 +1804,15 @@ def main(argv: list | None = None) -> int:
     sub.add_parser("status", help="table of every job")
     rp = sub.add_parser("report", help="write report.md")
     rp.add_argument("--out", default=None)
+    rp.add_argument("--no-verify", action="store_true", help="do not run the render checks (verify_renders.py)")
+    rp.add_argument("--reuse-verify", action="store_true",
+                    help="use the checks the last verify wrote (verify.json) instead of checking again")
+    rp.add_argument("--every", type=int, default=1, help="pixel-check every Nth frame (1: all)")
+    vf = sub.add_parser("verify", help="check the renders (verify_renders.py): frames, sizes, black/white, videos")
+    vf.add_argument("--only", default="")
+    vf.add_argument("--every", type=int, default=1)
+    vf.add_argument("--out", default=None)
+    sub.add_parser("lock-check", help="exit 3 if a dispatcher run holds the lock (used by run_overnight.ps1)")
     sbs = sub.add_parser("blender-setup", help=argparse.SUPPRESS)
     sbs.add_argument("rest", nargs=argparse.REMAINDER)
     if argv[:1] == ["comfy-submit"]:
@@ -1492,13 +1824,16 @@ def main(argv: list | None = None) -> int:
         out = pathlib.Path(a.out or queue_path)
         old = read_json(out, {}) or {}
         q = build_queue(a.engine, [m.strip() for m in a.ai_models.split(",") if m.strip()],
-                        old.get("settings"), pathlib.Path(a.shots), a.ai_input)
+                        old.get("settings"), pathlib.Path(a.shots), a.ai_input, a.aspect)
         write_json_atomic(out, q)
         print(f"wrote {out}: {len(q['jobs'])} jobs from {q['shots']} shots; " +
               ", ".join(f"{v} {k}" for k, v in sorted(q["counts"].items())))
         for j in q["jobs"]:
             print(f"  {j['id']:26} {j.get('grade') or '-':2} {j['route']:5} "
-                  + ("BLOCKED: " + j["blocked_reason"] if j["blocked_reason"] else f"ready, frames "
+                  + ("BLOCKED: " + j["blocked_reason"] if j["blocked_reason"] else
+                     "WAITING ON CAPTURE: " + ", ".join(m["id"] for m in j["needs_moves"]) + " (starts by itself once "
+                     "captured)" if j.get("needs_moves") else "runs once a filmed move is captured"
+                     if j.get("only_when_needed") else f"ready, frames "
                      f"{j['frame_start']}-{j['frame_end']}" if j["frames"] else "ready"))
         return 0
 
@@ -1519,23 +1854,57 @@ def main(argv: list | None = None) -> int:
     queue = read_json(queue_path, None)
     if queue is None:
         raise SystemExit(f"queue not found: {queue_path}. Run: python {pathlib.Path(__file__).name} build")
-    s = load_settings(queue, a.settings, {"out_root": a.out_root})
+    s = load_settings(queue, a.settings, {"out_root": a.out_root, "captures_dir": a.captures_dir})
     s["_blender"] = find_blender(s.get("blender", ""))
     state = read_json(pathlib.Path(s["out_root"]) / "state.json", {}) or {}
 
     if a.cmd == "run":
         return Runner(queue_path, s, a).run()
     if a.cmd == "status":
-        print(cmd_status(queue, state, s["out_root"]))
+        print(cmd_status(queue, state, s["out_root"], s))
         return 0
+    if a.cmd == "lock-check":
+        print(f"OUT_ROOT={s['out_root']}")
+        print(f"CAPTURES_DIR={s['captures_dir']}")
+        print(f"BLENDER={s.get('_blender', '')}")
+        info = read_json(pathlib.Path(s["out_root"]) / "dispatcher.lock", None)
+        if info and info.get("host") == socket.gethostname() and pid_alive(int(info.get("pid", 0))):
+            print(f"LOCKED: a dispatcher run is going (pid {info['pid']}, started {info.get('started')}); "
+                  f"lock file {pathlib.Path(s['out_root']) / 'dispatcher.lock'}")
+            return 3
+        print(f"free: no dispatcher run holds the lock. Output folder {s['out_root']}")
+        return 0
+    if a.cmd == "verify":
+        verify_renders = _verify_module()
+        v = verify_renders.run_verify(queue, state, s, a.only, a.every, a.out)
+        print(f"{v['summary']}. Wrote {v['md']}")
+        for n in v["notes"]:
+            print("  note:", n)
+        return 1 if v["counts"].get("FAIL") else 0
     if a.cmd == "report":
-        text = cmd_report(queue, state, s)
+        v = None
+        vj = pathlib.Path(s["out_root"]) / "verify.json"
+        if a.reuse_verify and vj.exists():
+            v = read_json(vj, None)
+            print(f"render checks from {vj}: {v.get('summary', '') if v else 'unreadable'}")
+        elif not a.no_verify:
+            verify_renders = _verify_module()
+            v = verify_renders.run_verify(queue, state, s, every=a.every)
+            print(f"render checks: {v['summary']} ({v['md']})")
+        text = cmd_report(queue, state, s, v)
         out = pathlib.Path(a.out) if a.out else pathlib.Path(s["out_root"]) / "report.md"
         out.parent.mkdir(parents=True, exist_ok=True)
         out.write_text(text, encoding="utf-8")
         print(f"wrote {out}")
         return 0
     return 2
+
+
+def _verify_module():
+    if str(HERE) not in sys.path:
+        sys.path.insert(0, str(HERE))
+    import verify_renders
+    return verify_renders
 
 
 def _blender_entry() -> bool:

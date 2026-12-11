@@ -245,3 +245,62 @@ def test_frame_text_drift_warns(tmp_path):
     assert ids["b_passports/ep_t/A01/_frame"].status == PASS
     c = ids["b_passports/ep_t/A02/_frame"]
     assert c.status == WARN and "+Frame for A02 at dusk." in c.patch
+
+
+# ---- round 2 regressions (accuracy audit, 11 Dec 2026) ----------------------------------------
+
+def _set_frames(repo, frames):
+    p = repo / "studio/episodes/ep_t/shots.json"
+    data = json.loads(p.read_text(encoding="utf-8"))
+    for s in data["shots"]:
+        if s["id"] in frames:
+            s["frame"] = frames[s["id"]]
+    p.write_text(json.dumps(data), encoding="utf-8")
+
+
+def test_chars_gap_counted_once_when_shots_frame_has_it(tmp_path):
+    # S1E01 V14: shots.json frame and the prompt both @-mention @krishna (here) without chars listing him.
+    # Round 1 reported it three times (a/chars, b/_cast, b/<handle>). Now: a/chars reports the gap,
+    # b/_cast refers to it as a pass, b/<handle> still fails because the descriptor paste is a separate fix.
+    repo = make_repo(tmp_path, chars={"A01": ["@arjuna"]},
+                     prompts={"A01": [f"@arjuna: {DESC['arjuna']}", "@arjuna draws; @krishna holds the reins."]})
+    _set_frames(repo, {"A01": "@arjuna draws; @krishna holds the reins."})
+    r = by_id(qa_passports.run(repo))
+    cast = r["b_passports/ep_t/A01/_cast"]
+    assert cast.status == PASS and "a_shots/ep_t/A01/chars" in cast.detail and "@krishna" in cast.detail
+    assert r["b_passports/ep_t/A01/krishna"].status == FAIL
+    assert "@krishna: " + DESC["krishna"] in r["b_passports/ep_t/A01/krishna"].patch
+
+
+def test_prompt_only_mention_still_warns_in_b(tmp_path):
+    # when shots.json's frame does not have the character, suite a cannot see it: b keeps the WARN
+    repo = make_repo(tmp_path, chars={"A01": ["@arjuna"]},
+                     prompts={"A01": [f"@arjuna: {DESC['arjuna']}", "@arjuna draws; @krishna holds the reins."]})
+    _set_frames(repo, {"A01": "@arjuna draws."})
+    cast = by_id(qa_passports.run(repo))["b_passports/ep_t/A01/_cast"]
+    assert cast.status == WARN and "@krishna" in cast.detail and '"@arjuna", "@krishna"' in cast.patch
+
+
+def test_named_character_gets_descriptor_warn_with_paste_patch(tmp_path):
+    # teaser A03 ("grey-bearded Shalya soft in the foreground") and A11 ("Shalya's shape behind him"):
+    # on screen by name; round 1 only flagged A03 (as a vague _cast warn, no paste text) and missed A11.
+    for frame in ("@karna aims, Krishna soft in the foreground.", "@karna aims, Krishna's shape behind him."):
+        repo = make_repo(tmp_path, chars={"A02": ["@karna"]}, prompts={"A02": [f"@karna: {DESC['karna']}", frame]})
+        _set_frames(repo, {"A02": frame})
+        c = by_id(qa_passports.run(repo))["b_passports/ep_t/A02/krishna"]
+        assert c.status == WARN and "by name ('Krishna'" in c.detail, c.detail
+        assert "+@krishna: " + DESC["krishna"] in c.patch
+
+
+def test_possessive_object_is_not_on_screen():
+    names = {"Karna": {"karna"}}
+    assert qa_passports.named_on_screen("the banner on Karna's chariot", names, set()) == []
+    assert qa_passports.named_on_screen("Karna's face in shadow", names, set()) == [("Karna", ["karna"])]
+
+
+def test_structure_warn_names_an_example_line(tmp_path):
+    ps = {h: at_passport(h) for h in DESC}
+    ps["krishna"] = at_passport("krishna", tell=False)
+    r = by_id(qa_passports.run(make_repo(tmp_path, passports=ps)))
+    c = r["b_passports/cast/krishna/structure"]
+    assert c.status == WARN and "studio/cast/arjuna/passport.md line" in c.detail

@@ -118,5 +118,5 @@ def test_wrong_fps_scene_is_caught(tmp_path):
     bpy, rig, b, _ = _bake("in_place")
     ex = ev.export_fbx_glb(rig, b["action"], tmp_path, fps=24)
     ok, checks, _ = ev.check_fbx_in_blender(ex["fbx"], fps=60, expect_bones=ex["bones"], frame_range=ex["frame_range"],
-                                            segment_sum=ex["segment_sum_m"])
+                                            segment_sum=ex["segment_sum_m"], connected=ex["connected_bones"])
     assert not ok and {c["id"] for c in checks if not c["passed"]} == {"file_fps"}   # the FBX says 24 fps

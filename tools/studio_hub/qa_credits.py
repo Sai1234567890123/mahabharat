@@ -243,6 +243,135 @@ def licence_cell_ok(cell: str, version: str) -> tuple[bool, str]:
 
 
 # ----------------------------------------------------------------------------------------------
+# licence logs outside the catalogue (e.g. world/forest/fab_asset_licences.md)
+# ----------------------------------------------------------------------------------------------
+LOG_SKIP_DIRS = {".git", "node_modules", "__pycache__", "archive", "preproduction"}
+REG_REL = CAT_REL + "/master_register/master_register.csv"
+FAB_SECTION = "CC-BY Unreal / Fab assets"
+IN_USE = re.compile(r"\b(installed|in use|used in|imported|placed)\b", re.I)
+
+
+@dataclass
+class LogRow:
+    file: str
+    line: int
+    title: str
+    author: str
+    uid: str
+    url: str
+    licence: str
+    version: str
+    in_use: bool
+
+
+def _md_files(repo: Path) -> list[Path]:
+    out = []
+    for p in sorted(repo.rglob("*.md")):
+        parts = p.relative_to(repo).parts
+        if any(x in LOG_SKIP_DIRS for x in parts[:-1]):
+            continue
+        if p.relative_to(repo).as_posix() == CREDITS_REL:
+            continue
+        out.append(p)
+    return out
+
+
+def load_licence_logs(repo: Path) -> list[LogRow]:
+    """CC-BY rows of markdown tables that have a licence column, anywhere in the repo except the
+    catalogue's own CREDITS.md and legacy folders. These are assets that never went through a
+    *_picks.csv (Fab / Unreal packs installed by hand), so the per-entry check above cannot see them."""
+    rows = []
+    for p in _md_files(repo):
+        try:
+            text = p.read_text(encoding="utf-8-sig")
+        except (OSError, UnicodeDecodeError):
+            continue
+        if "|" not in text or not re.search(r"licen[cs]e", text, re.I):
+            continue
+        header = last_header = None
+        relp = p.relative_to(repo).as_posix()
+        lines = text.splitlines()
+        is_sep = lambda ln: ln.lstrip().startswith("|") and all(re.fullmatch(r":?-{2,}:?", c or "--") for c in split_row(ln))
+        for n, line in enumerate(lines, start=1):
+            if not line.lstrip().startswith("|"):
+                header = None
+                continue
+            cells = split_row(line)
+            if is_sep(line):
+                continue
+            if header is None:
+                nxt = lines[n] if n < len(lines) else ""
+                if not is_sep(nxt) and last_header and len(cells) == len(last_header):
+                    header = last_header   # a table row split off from its table by a blank line
+                else:
+                    header = last_header = [c.casefold() for c in cells]
+                    continue
+            lic_i = next((i for i, h in enumerate(header) if "licen" in h), None)
+            if lic_i is None or len(cells) != len(header):
+                continue
+            lic = re.sub(r"[*`]", "", cells[lic_i])
+            cls, ver = classify(lic)
+            if cls != "ccby":
+                continue
+            ti = next((i for i, h in enumerate(header) if any(w in h for w in ("listing", "title", "name", "asset"))
+                       and " id" not in f" {h}" and i != lic_i), 0)
+            raw_title = re.sub(r"[*`]", "", cells[ti]).strip()
+            m = re.match(r"(.+?)\s*\(([^)]+)\)\s*$", raw_title)
+            title, author = (m.group(1), m.group(2)) if m else (raw_title, "")
+            q = re.search(r'credit\s+"([^"]+?)\s+by\s+([^"(]+?)(?:\s*\([^)]*\))?"', lic, re.I)
+            if q:
+                title, author = q.group(1).strip(), q.group(2).strip()
+            uid = next((re.sub(r"[`*]", "", cells[i]).strip() for i, h in enumerate(header) if re.search(r"\bid\b", h)), "")
+            url = next((u for c in cells for u in re.findall(r"https?://[^\s|)]+", c)), "")
+            if not url and re.fullmatch(r"[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}", uid) \
+                    and "fab" in (" ".join(header) + line).lower():
+                url = f"https://www.fab.com/listings/{uid}"
+            rows.append(LogRow(relp, n, title, author, uid, url, lic.strip(), ver, bool(IN_USE.search(line))))
+    return rows
+
+
+def check_licence_logs(repo: Path, cr: Credits, missing: dict) -> list[Check]:
+    checks = []
+    reg = {}
+    rp = repo / REG_REL
+    if rp.exists():
+        with open(rp, encoding="utf-8-sig", newline="") as f:
+            reg = {r.get("id", ""): r for r in csv.DictReader(f)}
+    for e in load_licence_logs(repo):
+        cid = f"{SUITE}/licence_log/{slug(e.file.rsplit('/', 1)[-1])}/{slug(e.title)}"
+        target = f"{e.file}:{e.line}"
+        name = "CC-BY asset in a licence log is credited in CREDITS.md"
+        hit = [r for r in cr.rows if (e.uid and url_has_id(r.url, e.uid)) or norm(r.title) == norm(e.title)
+               or (len(norm(e.title)) > 8 and norm(e.title) in norm(r.title))]
+        if hit:
+            ok, why = licence_cell_ok(hit[0].licence, e.version)
+            checks.append(Check(SUITE, cid, target, name, PASS if ok else FAIL,
+                                f"{CREDITS_REL} line {hit[0].line}" + ("" if ok else f": {why}")))
+            continue
+        row = f"| {esc(e.title)} | {esc(e.author) or '?'} | {e.url or '(link)'} | {lic_text(e.version)} |"
+        missing[FAB_SECTION].append(row)
+        if not e.author:
+            row = row.replace("| ? |", "| (author from the listing page) |")
+            missing[FAB_SECTION][-1] = row
+        detail = (f"{e.title!r} by {e.author or '(author not recorded)'} is {e.licence!r} in {e.file} line {e.line}"
+                  + (" and marked installed/in use there" if e.in_use else " (listed, not marked as installed)")
+                  + f", but {CREDITS_REL} has no row for it (its CC-BY sections cover only the Sketchfab and "
+                    "Freesound pick lists)"
+                  + ("" if e.version else "; the log records no CC-BY version, so the row below assumes 4.0: confirm on the listing"))
+        # the register may carry the pack under a UE-<folder> id with the generic Fab/Epic licence
+        folder = re.search(r"/Game/([A-Za-z0-9_]+)", e.file + " " + (repo / e.file).read_text(encoding="utf-8-sig").splitlines()[e.line - 1])
+        rid = f"UE-{folder.group(1)}" if folder else ""
+        patch = f"# {CREDITS_REL}: add a '## {FAB_SECTION}' table (Title | Author | Source | Licence) with:\n{row}"
+        if rid in reg and classify(reg[rid].get("licence", ""))[0] != "ccby":
+            detail += (f"; {REG_REL} row {rid} gives its licence as {reg[rid].get('licence')!r}, which is wrong for "
+                       "this pack (build_register.py sets that licence for every Unreal folder)")
+            patch += (f"\n# tools/asset_register/build_register.py, section 5 (Unreal project packs): give folder "
+                      f"{folder.group(1)} licence {('CC-BY ' + e.version).strip()!r} instead of 'Fab / Epic content licence'")
+        checks.append(Check(SUITE, cid, target, name, FAIL if e.in_use else WARN, detail, patch=patch))
+    return checks
+
+
+# ----------------------------------------------------------------------------------------------
 # main logic
 # ----------------------------------------------------------------------------------------------
 def _section_for(cr: Credits, source: str) -> str:
@@ -346,8 +475,12 @@ def analyse(repo: Path):
             continue
         checks.append(Check(SUITE, f"{SUITE}/licence/{src}/version_recorded", f"{CAT_REL}/{src}_picks.csv",
                             "CC-BY licence version recorded in the pick list", WARN if n else PASS,
-                            (f"{len(n)} CC-BY entr(ies) say only 'CC-BY'; the version CREDITS.md states for them "
-                             "is not backed by the CSV (re-check on the source page), e.g. " + ", ".join(n[:5])) if n
+                            (f"{len(n)} CC-BY entr(ies) in {src}_picks.csv say only 'CC-BY'; the version CREDITS.md "
+                             "states for them is not backed by the CSV, so re-check it on the source page"
+                             + (" (tools/asset_catalogue/fetch_sketchfab.py writes the bare string 'CC-BY' for every "
+                                "Sketchfab 'by' licence, and tools/asset_catalogue/make_credits.py then prints "
+                                "'CC BY 4.0' for all of them)" if src == "sketchfab" else "")
+                             + ", e.g. " + ", ".join(n[:5])) if n
                             else "every CC-BY entry records its version"))
 
     # ---- restricted / unknown licences (WARN, flagged for sai)
@@ -411,6 +544,9 @@ def analyse(repo: Path):
         if by_url and norm(row.title) != norm(e.title):
             note += f"; title differs ({row.title!r})"
         checks.append(Check(SUITE, cid, target, name, PASS, f"line {row.line}{note}"))
+
+    # ---- CC-BY assets that never went through a pick list (hand-installed Fab / Unreal packs)
+    checks += check_licence_logs(repo, cr, missing)
 
     # ---- duplicates and strays in CREDITS.md
     url_c = Counter(r.url.strip().lower() for r in cr.rows if r.url.strip())
@@ -482,7 +618,13 @@ def patch_text(repo: Path) -> str:
             "count in the heading. Sketchfab rows whose CSV records no licence version are written as "
             "CC BY 4.0; confirm on the model page.", ""]
     for sec in sorted(missing):
-        out += [f"## {sec}", "", *sorted(missing[sec], key=lambda l: (split_row(l)[1].casefold(), l)), ""]
+        out += [f"## {sec}", ""]
+        if sec == FAB_SECTION:
+            out += ["New section (CREDITS.md has none for hand-installed Fab / Unreal packs): add the heading "
+                    f"'## {FAB_SECTION}, <n>' and a `| Title | Author | Source | Licence |` table. Mobile Trees "
+                    "Pack 44 is installed in the forest level and must be credited; a row whose log does not mark "
+                    "it installed is needed only once that asset is used.", ""]
+        out += [*sorted(missing[sec], key=lambda l: (split_row(l)[1].casefold(), l)), ""]
     return "\n".join(out)
 
 

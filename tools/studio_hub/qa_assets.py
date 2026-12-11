@@ -155,6 +155,31 @@ class Ctx:
                         self.native[r[col].lower()] = fnid(r)
         self.patches: list[tuple] = []   # (file, key, field, current, suggested, reason)
         self.referenced_ids: set[str] = set()
+        # register ids that two or more picks map to (reported by the idscheme check)
+        mapped = Counter(PICKS[fn][2](r) for fn, rows in self.picks.items() for r in rows)
+        self.collided = {k for k, v in mapped.items() if v > 1}
+        # world/ docs and the 05/08 generator, for evidence lines in details
+        self.docs: list[tuple[str, list[str]]] = []
+        for d in ("world", "studio/refs/library"):
+            base = repo / d
+            if base.is_dir():
+                for f in sorted(base.rglob("*")):
+                    if f.suffix in (".md", ".py") and f.is_file():
+                        try:
+                            self.docs.append((f.relative_to(repo).as_posix(), f.read_text(encoding="utf-8-sig").splitlines()))
+                        except (OSError, UnicodeDecodeError):
+                            pass
+
+    def find(self, needle: str, skip=()) -> list[str]:
+        """'file line N' for each line of a world/ or library doc that mentions needle."""
+        out = []
+        for f, lines in self.docs:
+            if f in skip:
+                continue
+            for n, ln in enumerate(lines, 1):
+                if needle in ln:
+                    out.append(f"{f} line {n}")
+        return out
 
 
 def parse_inventory(text: str):
@@ -232,8 +257,19 @@ def resolve_game_path(ctx: Ctx, path: str) -> tuple[str, str, str]:
             return PASS, f"register id {rid}", ""
         hst = [i for i in reg if i.startswith("HST-")]
         if rest and rest[0] == "Trellis":
-            return FAIL, (f"Hastinapur TRELLIS mesh {leaf} has no {rid} row (register enumerates TRELLIS builds; "
-                          "add it to HST in build_register.py or fix the path)"), _add_row(rid, closest(rid, hst))
+            base = re.sub(r"^SM_", "", leaf)
+            ev = [e for e in ctx.find(base) if not e.startswith(LIB + "/0") and "build_prod_db.py" not in e]
+            if ev:
+                why = (f"{', '.join(ev[:3])} use(s) {base} as an existing build, but the hard-coded HST list in "
+                       f"tools/asset_register/build_register.py ('HST = (...)') leaves it out: add '{n}' there and "
+                       f"rebuild the register (whether the Unreal path itself exists cannot be checked from the repo)")
+                sug = f"add '{n}' to HST in tools/asset_register/build_register.py -> register row {rid}"
+            else:
+                why = (f"nothing in world/ or the library docs mentions {base} besides this reference, so it may never "
+                       f"have been built: build and register it, or point the reference at an existing mesh"
+                       + (f" (closest register row: {closest(rid, hst)})" if closest(rid, hst) else ""))
+                sug = _add_row(rid, closest(rid, hst)) + " or fix the path"
+            return FAIL, f"TRELLIS mesh {leaf} has no {rid} row in master_register; {why}", sug
         return WARN, f"{leaf} under our Hastinapur world is not individually registered", closest(rid, hst)
     if top == "Cities":
         city = rest[0] if rest else ""
@@ -255,7 +291,8 @@ def resolve_game_path(ctx: Ctx, path: str) -> tuple[str, str, str]:
     if inv_key in ctx.ue_folders:
         return WARN, f"folder {inv_key} is in INVENTORY.md but has no {rid} register row", ""
     pool = [i for i in reg if i.startswith("UE-")] + ["UE-" + f.replace("/", "_") for f in ctx.ue_folders]
-    return FAIL, f"no Unreal pack {rid} in master_register or INVENTORY.md", closest(rid, set(pool))
+    return FAIL, (f"no Content/{inv_key} folder in INVENTORY.md section 2 and no {rid} row in master_register, so "
+                  "nothing in the Unreal project is known at this path"), closest(rid, set(pool))
 
 
 def resolve_local(ctx: Ctx, path: str) -> tuple[str, str, str]:
@@ -313,13 +350,43 @@ def check_duplicates(ctx: Ctx, checks):
         else:
             dup_check(checks, f"{CAT}/{fn}", [(r.get("file", "") + " :: " + r.get("clip", "")) for r in rows], "file+clip")
     if ctx.reg is not None:
-        dup_check(checks, REG, [r["id"] for r in ctx.reg], "id")
+        ids = [r["id"] for r in ctx.reg]
+        c = Counter(i for i in ids if i)
+        d = sorted(k for k, v in c.items() if v > 1)
+        own = [k for k in d if k not in ctx.collided]
+        explained = [k for k in d if k in ctx.collided]
+        srcs = sorted({fn for fn, rows in ctx.picks.items() for r in rows if PICKS[fn][2](r) in set(explained)})
+        ref = ", ".join(f"{SUITE}/idscheme/{slug(fn)}" for fn in srcs)
+        note = (f"; {len(explained)} more duplicated id(s) come from pick-list id truncation and are reported once, by "
+                f"{ref}" if explained else "")
+        checks.append(Check(SUITE, f"{SUITE}/dup/{slug(REG.split('/')[-1])}/id", REG, "no duplicate id within the file",
+                            FAIL if own else PASS,
+                            ((f"{len(own)} duplicated id(s): " + sample(own)) if own else f"{len(ids)} rows; no other duplicate ids")
+                            + note))
     for name, rows, col in (("03_concepts.csv", ctx.concepts, "concept_id"), ("08_concept_to_real_asset_map.csv", ctx.map08, "concept_id"),
                             ("09_ue5_concept_frames_index.csv", ctx.idx09, "concept_id"), ("05_assets.csv", ctx.assets05, "asset_id")):
         if rows is not None:
             dup_check(checks, f"{LIB}/{name}", [r.get(col, "") for r in rows], col)
     if ctx.catalogue is not None:
         dup_check(checks, f"{CAT}/catalogue.json", [norm(r.get("item", "")) for r in ctx.catalogue], "item")
+
+
+def _idscheme_patch(fn: str, rows: list[dict]) -> str:
+    if fn != "mixamo_clips.csv":
+        return (f"tools/asset_register/build_register.py: stop truncating the register id built from {fn} "
+                "(see tools/studio_hub/patches/asset_id_fixes.csv for per-row ids)")
+    full = ["MX-" + re.sub(r"\W+", "_", (r.get("file") or "") + "_" + (r.get("clip") or "")) for r in rows]
+    longer = sum(1 for f in full if len(f) > 43)
+    uniq = len(set(full)) == len(full)
+    return ("--- a/tools/asset_register/build_register.py\n+++ b/tools/asset_register/build_register.py\n"
+            "@@ section 4. Animation clips @@\n"
+            " for r in read_csv(\"mixamo_clips.csv\"):\n"
+            "-    add(id=\"MX-\" + re.sub(r\"\\W+\", \"_\", (r.get(\"file\") or \"\") + \"_\" + (r.get(\"clip\") or \"\"))[:40],\n"
+            "+    add(id=\"MX-\" + re.sub(r\"\\W+\", \"_\", (r.get(\"file\") or \"\") + \"_\" + (r.get(\"clip\") or \"\")),\n"
+            f"# The [:40] slice cuts the file+clip slug, so clips of one pack collide. Without it the ids are "
+            f"{'all unique' if uniq else 'still NOT unique'} ({len(full)} rows, longest {max(map(len, full)) if full else 0} chars); "
+            f"{longer} ids change. Nothing references MX- ids yet (see d_assets/unreferenced/mixamo_clips_csv), so "
+            f"rebuilding the register is safe. Then mirror the change in qa_assets.PICKS['mixamo_clips.csv'].")
 
 
 def check_id_schemes(ctx: Ctx, checks):
@@ -355,8 +422,7 @@ def check_id_schemes(ctx: Ctx, checks):
                                     f"{lost} Mixamo clips share a truncated register id"))
         checks.append(Check(SUITE, f"{SUITE}/idscheme/{slug(fn)}", f"{CAT}/{fn}", "register id scheme is collision-free",
                             FAIL if n else PASS, det,
-                            patch=("tools/asset_register/build_register.py: stop truncating this source's register id "
-                                   "(see patches/asset_id_fixes.csv for per-row ids)") if n else ""))
+                            patch=_idscheme_patch(fn, rows) if n else ""))
 
 
 def check_register_vs_picks(ctx: Ctx, checks):
@@ -446,9 +512,15 @@ def check_register_vs_picks(ctx: Ctx, checks):
         def in_picks(n):
             return n in ctx.ms_titles or norm(re.sub(r"\s+\S+$", "", n)) in ctx.ms_titles
         gone = sorted(n for n in ctx.ms_in_project if not in_picks(n) and not n.startswith("bp "))
+        ev = []
+        for g in gone:
+            hits = [e for e in ctx.find(g.title()) if "licen" in e.lower()]
+            if hits:
+                ev.append(f"{g!r} was installed by hand ({hits[0]})")
         checks.append(Check(SUITE, f"{SUITE}/register/megascans_in_project", f"{CAT}/INVENTORY.md",
                             "Megascans in the UE project are in megascans_picks.csv (so registered)", WARN if gone else PASS,
-                            (f"{len(gone)} project Megascans with no pick/register row: " + sample(gone)) if gone
+                            (f"{len(gone)} project Megascans with no pick/register row: " + sample(gone)
+                             + ("; " + "; ".join(ev) + ": add it to megascans_picks.csv so the register lists it" if ev else "")) if gone
                             else f"{len(ctx.ms_in_project)} project Megascans all picked"))
 
     # Megascans rows whose asset INVENTORY.md says is already inside the UE project but whose status still
@@ -634,6 +706,10 @@ def check_references(ctx: Ctx, checks):
                                     patch=", ".join(filter(None, (closest(b, known_con | a05_ids) for b in bad)))))
     for ref, where in sorted(refs["game"].items()):
         st, det, sug = resolve_game_path(ctx, ref)
+        if st == FAIL and any(w.startswith("05:") for w in where):
+            gen = [e for e in ctx.find(ref) if "build_prod_db.py" in e]
+            if gen:
+                det += f"; 05_assets.csv is generated, so change the path at {gen[0]}, not in the CSV"
         if st == FAIL and sug:
             files = {"05": f"{LIB}/05_assets.csv", "08": f"{LIB}/08_concept_to_real_asset_map.csv"}
             for f in sorted({w.split(':')[0] for w in where}):
@@ -657,9 +733,10 @@ def check_unreferenced(ctx: Ctx, checks):
         fnid = PICKS[fn][2]
         ids = sorted({fnid(r) for r in rows})
         un = [i for i in ids if i not in ctx.referenced_ids]
-        st = WARN if un else PASS
+        # Informational only: a pick list is a library to draw from, and an unused pick is not a defect, so
+        # this never warns (round 1 warned 9 times here; nothing for sai to act on).
         checks.append(Check(SUITE, f"{SUITE}/unreferenced/{slug(fn)}", f"{CAT}/{fn}", "picks referenced by 05/08 maps (informational)",
-                            st, f"{len(ids) - len(un)}/{len(ids)} referenced; {len(un)} not used by any concept or asset map yet"
+                            PASS, f"info: {len(ids) - len(un)}/{len(ids)} referenced; {len(un)} not used by any concept or asset map yet"
                             + (f", e.g. {sample(un, 5)}" if un else "")))
     for fn in ctx.extra_picks:
         checks.append(Check(SUITE, f"{SUITE}/idscheme/{slug(fn)}", f"{CAT}/{fn}", "pick list has a known register id mapping",

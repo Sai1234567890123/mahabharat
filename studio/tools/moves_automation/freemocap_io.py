@@ -22,7 +22,7 @@ import pathlib
 
 import numpy as np
 
-from retarget_core import IDX, MP33, point, _unit, _runs
+from retarget_core import IDX, MP33, point, _unit
 
 BODY_PATTERNS = ["mediapipe_body_3d_xyz.npy", "*_body_3d_xyz.npy", "mediapipe_body_3d_xyz.csv", "*_body_3d_xyz.csv",
                  "mediapipe3dData_numFrames_numTrackedPoints_spatialXYZ.npy"]

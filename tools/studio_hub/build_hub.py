@@ -47,11 +47,29 @@ def embed_json(data: dict) -> str:
     return s.replace("<", "\\u003c").replace(">", "\\u003e").replace("&", "\\u0026")
 
 
+TABS = [("overview", "Overview"), ("story", "Story &amp; episodes"), ("teaser", "Teaser shots"), ("moves", "Move capture"),
+        ("concepts", "Concept rebuild"), ("assets", "Cloud assets"), ("blockers", "Blockers &amp; hardware"), ("qa", "QA"),
+        ("sources", "Sources")]
+
+
+def nav_html() -> str:
+    """WAI-ARIA tabs: a tablist with roving tabindex; each panel is labelled by its tab. Deep link: #<tab>."""
+    tabs = "\n".join(
+        f'  <button type="button" role="tab" id="tabbtn-{k}" data-tab="{k}" aria-controls="tab-{k}" '
+        f'aria-selected="{"true" if i == 0 else "false"}" tabindex="{0 if i == 0 else -1}"{" class=\"on\"" if i == 0 else ""}>{label}</button>'
+        for i, (k, label) in enumerate(TABS))
+    panels = "\n".join(
+        f'  <section id="tab-{k}" class="tab{" on" if i == 0 else ""}" role="tabpanel" aria-labelledby="tabbtn-{k}" tabindex="0"></section>'
+        for i, (k, _) in enumerate(TABS))
+    return (f'<nav class="side" aria-label="Sections">\n<div role="tablist" aria-orientation="vertical" aria-label="Dashboard sections" class="tablist">\n{tabs}\n</div>\n</nav>\n'
+            f'<main id="main" tabindex="-1">\n{panels}\n</main>')
+
+
 def render(data: dict, stamp: str = "") -> str:
     payload = embed_json(data)
     fp = hashlib.sha256(payload.encode("utf-8")).hexdigest()[:12]
     git = f"<!--git--><span class=\"stamp\">{html.escape(stamp)}</span><!--/git-->" if stamp else "<!--git--><!--/git-->"
-    return (TEMPLATE.replace("%%CSS%%", CSS).replace("%%JS%%", JS).replace("%%GIT%%", git)
+    return (TEMPLATE.replace("%%NAV%%", nav_html()).replace("%%CSS%%", CSS).replace("%%JS%%", JS).replace("%%GIT%%", git)
             .replace("%%FP%%", fp).replace("%%DATA%%", payload))
 
 
@@ -98,29 +116,13 @@ TEMPLATE = """<!DOCTYPE html>
 <style>%%CSS%%</style>
 </head>
 <body>
+<a class="skip" href="#main" data-skip="1">Skip to content</a>
 <header class="top">
   <div class="brand"><strong>Mahabharat</strong> · Master Production Control</div>
   <div class="meta">%%GIT%%<span class="stamp" title="sha256 of the embedded data">data %%FP%%</span></div>
 </header>
 <div class="layout">
-<nav class="side" aria-label="Sections">
-  <button data-tab="overview" class="on">Overview</button>
-  <button data-tab="story">Story &amp; episodes</button>
-  <button data-tab="concepts">Concept rebuild</button>
-  <button data-tab="assets">Cloud assets</button>
-  <button data-tab="blockers">Blockers &amp; hardware</button>
-  <button data-tab="qa">QA</button>
-  <button data-tab="sources">Sources</button>
-</nav>
-<main id="main" tabindex="-1">
-  <section id="tab-overview" class="tab on"></section>
-  <section id="tab-story" class="tab"></section>
-  <section id="tab-concepts" class="tab"></section>
-  <section id="tab-assets" class="tab"></section>
-  <section id="tab-blockers" class="tab"></section>
-  <section id="tab-qa" class="tab"></section>
-  <section id="tab-sources" class="tab"></section>
-</main>
+%%NAV%%
 </div>
 <noscript><p class="note">This dashboard needs JavaScript to draw its tables. The data is embedded below as JSON.</p></noscript>
 <script type="application/json" id="hub-data">%%DATA%%</script>
@@ -197,7 +199,34 @@ tr.clk{cursor:pointer}
 .note{background:var(--warn-bg);color:var(--warn);border-radius:8px;padding:10px 12px;margin:10px 0}
 .kv{display:grid;grid-template-columns:max-content 1fr;gap:4px 12px}
 code{font:12px ui-monospace,Menlo,Consolas,monospace;background:var(--neutral-bg);padding:0 4px;border-radius:4px}
-@media (max-width:900px){.layout{display:block}.side{position:static;width:auto;height:auto;flex-direction:row;flex-wrap:wrap;border-right:0;border-bottom:1px solid var(--line)}.lanes{grid-template-columns:1fr}}
+.tablist{display:flex;flex-direction:column;gap:2px}
+.skip{position:absolute;left:-9999px;top:0;z-index:20;background:var(--panel);color:var(--info);padding:8px 12px;border-radius:0 0 6px 0}
+.skip:focus{left:0}
+.tab:focus-visible,tr[tabindex]:focus-visible,[tabindex]:focus-visible,.side button[role=tab]:focus-visible{outline:2px solid var(--info);outline-offset:2px}
+tbody th{position:static;font-weight:400;white-space:normal;background:none;z-index:auto}
+.bar i.warn{background:var(--warn)}.bar i.bad{background:var(--bad)}.bar i.skip{background:var(--muted)}
+.shots{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:10px;margin:6px 0 14px}
+.shot{background:var(--panel);border:1px solid var(--line);border-top:4px solid var(--line);border-radius:8px;padding:9px 11px;font-size:13px}
+.shot.ready{border-top-color:var(--ok)}.shot.blocked{border-top-color:var(--bad)}.shot.done{border-top-color:var(--muted)}
+.shot .h{display:flex;justify-content:space-between;align-items:baseline;gap:6px}.shot .h b{font-size:16px}
+.shot ul{margin:4px 0 0;padding-left:18px}.shot li.bk{color:var(--bad)}.shot li.wt{color:var(--warn)}
+.shot.flash{background:var(--hl)}
+tbody tr.flash{background:var(--hl)}
+.toggles{display:inline-flex;flex-wrap:wrap;gap:4px}
+.toggles button{padding:3px 10px;border:1px solid var(--line);border-radius:12px;background:var(--panel);color:var(--ink);cursor:pointer;font-size:12px}
+.toggles button[aria-pressed=true]{background:var(--accent-bg);color:var(--accent);border-color:var(--accent);font-weight:600}
+.suite{display:grid;grid-template-columns:minmax(150px,260px) 1fr minmax(170px,auto);gap:10px;align-items:center;padding:6px 0;border-bottom:1px solid var(--line)}
+.suite:last-child{border-bottom:0}
+pre.patch{white-space:pre-wrap;word-break:break-word;max-height:420px;overflow:auto;background:var(--neutral-bg);border-radius:6px;padding:10px;font:12px/1.45 ui-monospace,Menlo,Consolas,monospace;margin:6px 0 0}
+.tl{width:100%;height:auto;display:block}
+.tl text{fill:var(--ink);font:11px system-ui,sans-serif}.tl text.m{fill:var(--muted)}
+.tl .band{fill:var(--neutral-bg)}.tl .band.alt{fill:var(--panel)}.tl .band.used{stroke:var(--accent);stroke-width:1}
+.tl .it rect{stroke-width:1.2;rx:4}
+.tl .it.ok rect{fill:var(--ok-bg);stroke:var(--ok)}.tl .it.info rect{fill:var(--info-bg);stroke:var(--info)}
+.tl .it.warn rect{fill:var(--warn-bg);stroke:var(--warn)}.tl .it.none rect{fill:var(--panel);stroke:var(--muted)}
+.tl .it{cursor:pointer}.tl .it:focus{outline:none}.tl .it:focus rect,.tl .it:hover rect{stroke:var(--accent);stroke-width:2.5}
+.tlwrap{overflow-x:auto}
+@media (max-width:900px){.tablist{flex-direction:row;flex-wrap:wrap}.layout{display:block}.side{position:static;width:auto;height:auto;flex-direction:row;flex-wrap:wrap;border-right:0;border-bottom:1px solid var(--line)}.lanes{grid-template-columns:1fr}}
 """
 
 JS = r"""
@@ -233,7 +262,7 @@ function table(host, cfg) {
   const count = el("span", {class: "count"});
   tools.appendChild(count);
   const tw = el("div", {class: "tw"});
-  const t = el("table");
+  const t = el("table", cfg.label ? {"aria-label": cfg.label} : null);
   const thead = el("thead"), tbody = el("tbody");
   const hr = el("tr");
   let sortKey = cfg.initialSort ? cfg.initialSort[0] : null, sortDir = cfg.initialSort ? cfg.initialSort[1] : 1;
@@ -257,6 +286,7 @@ function table(host, cfg) {
       const r = cfg.rows[i];
       let ok = terms.every(tm => text[i].includes(tm));
       for (const k in selects) if (ok && selects[k].value !== "" && String(r[k] == null ? "" : r[k]) !== selects[k].value) ok = false;
+      if (ok && cfg.filter && !cfg.filter(r)) ok = false;
       if (ok) idx.push(i);
     }
     if (sortKey) {
@@ -271,7 +301,8 @@ function table(host, cfg) {
     if (page >= pages) page = pages - 1;
     const slice = idx.slice(page * size, page * size + size);
     tbody.innerHTML = slice.map(i => { const r = cfg.rows[i];
-      return `<tr data-i="${i}"${cfg.onRow ? ' tabindex="0"' : ""} class="${cfg.onRow ? "clk " : ""}${cfg.rowClass ? cfg.rowClass(r) : ""}">` + cfg.columns.map(c => `<td class="${c.num ? "n" : ""}">${c.render ? c.render(r) : esc(r[c.key])}</td>`).join("") + "</tr>"; }).join("")
+      return `<tr data-i="${i}"${cfg.onRow ? ' tabindex="0"' : ""} class="${cfg.onRow ? "clk " : ""}${cfg.rowClass ? cfg.rowClass(r) : ""}">` + cfg.columns.map((c, ci) => { const tag = ci === 0 ? 'th scope="row"' : "td", end = ci === 0 ? "th" : "td";
+        return `<${tag} class="${c.num ? "n" : ""}">${c.render ? c.render(r) : esc(r[c.key])}</${end}>`; }).join("") + "</tr>"; }).join("")
       || `<tr><td colspan="${cfg.columns.length}" class="muted">No rows match.</td></tr>`;
     count.textContent = `${fmt(idx.length)} of ${fmt(cfg.rows.length)} rows`;
     if (idx.length > size) {
@@ -285,7 +316,7 @@ function table(host, cfg) {
   q.addEventListener("input", () => { page = 0; draw(); });
   Object.values(selects).forEach(s => s.addEventListener("change", () => { page = 0; draw(); }));
   draw();
-  return {draw, q};
+  return {draw, q, selects};
 }
 
 /* ---------- derived numbers ---------- */
@@ -298,7 +329,8 @@ function strip() {
   return `<div class="strip" role="list">` + S.episodes.map(e => `<button type="button" role="listitem" class="ep ${esc((STATE_CLS[e.state] || "none"))}" data-ep="${esc(e.key)}" title="${esc(e.code + " " + e.title + " · " + e.state + (e.shots ? " · " + e.shots + " shots" : ""))}"><b>${esc(e.code === "Teaser" ? "T" : e.code === "Pilot" ? "P" : "E" + e.ep)}</b><span>${e.shots ? e.shots : ""}</span></button>`).join("") +
     `</div><div class="small muted">${["finished (concept)", "canon locked", "in progress", "planned"].map(s => chip(s, STATE_CLS[s])).join("")} · number = shots in shots.json</div>`;
 }
-document.addEventListener("click", e => { const b = e.target.closest("button[data-ep]"); if (!b) return; show("story");
+document.addEventListener("keydown", e => { const g = e.target.closest && e.target.closest(".tl [data-ep]"); if (g && (e.key === "Enter" || e.key === " ")) { e.preventDefault(); g.dispatchEvent(new MouseEvent("click", {bubbles: true})); } });
+document.addEventListener("click", e => { const b = e.target.closest("[data-ep]"); if (!b) return; show("story");
   const tr = [...document.querySelectorAll("#st-eps tbody tr[data-i]")].find(r => r.cells[0] && r.cells[0].textContent === (S.episodes.find(x => x.key === b.dataset.ep) || {}).code);
   if (tr) { tr.click(); if (tr.scrollIntoView) tr.scrollIntoView({block: "center"}); } });
 
@@ -317,8 +349,11 @@ function overview() {
    ${tile("CC-BY credits missing", fmt(A.ccby_missing), `${fmt(A.ccby_rows)} CC-BY rows checked against CREDITS.md`, "assets")}
    ${tile("Open tasks", fmt(B.open), `${B.blocked} blocked · ${gatesOpen.length} gates waiting on sai`, "blockers")}
    ${tile("QA", Q.present ? `${fmt(Q.fail)} fail` : "not run", Q.present ? `${fmt(Q.passed)} pass · ${fmt(Q.warn)} warn · ${Q.suites.length} suites` : "qa_results.json not found", "qa")}
+   ${T.present ? tile("Teaser shots blocked", `${T.totals.blocked}/${T.totals.shots}`, `${T.totals.ready} ready to render · ${T.totals.waiting_moves} wait on a filmed move`, "teaser") : ""}
+   ${(T.moves || []).length ? tile("Moves captured", `${T.totals.moves_captured}/${T.totals.moves}`, `ChArUco checklist ${(T.checklist || {}).ticked || 0}/${(T.checklist || {}).boxes || 0} ticked`, "moves") : ""}
   </div>
   <div class="panel"><h3 style="margin-top:0">Series at a glance</h3>${strip()}</div>
+  <div class="panel"><h3 style="margin-top:0">Parva &rarr; episode timeline</h3>${timelinePanel()}</div>
   <div class="grid2">
    <div class="panel"><h3 style="margin-top:0">Gates waiting on sai</h3>${B.gates.map(g => `<div>${g.done ? chip("done", "ok") : chip("open", "warn")} ${esc(g.label)}</div>`).join("")}</div>
    <div class="panel"><h3 style="margin-top:0">Hardware lanes</h3>${B.lanes.map(l => `<div style="margin:4px 0"><strong>${esc(l.lane)}</strong> · ${l.open} open · ${l.blocked ? chip(l.blocked + " blocked", "bad") : chip("none blocked", "ok")}</div>`).join("")}</div>
@@ -338,6 +373,7 @@ function story() {
   h.innerHTML = `<h2>Story &amp; episodes</h2><p class="sub">${S.totals.planned_episodes} episodes in ${S.totals.seasons} seasons from <code>studio/series_plan.md</code>, plus the Pilot and the Teaser. Click a row for its key scenes and status.</p>
   <div class="panel">${strip()}</div><div class="tiles" id="st-seasons"></div><h3>Episodes</h3><div id="st-eps"></div><div class="panel" id="st-detail"><span class="muted">Select an episode.</span></div>
   <h3>Pipeline steps (studio/pipeline.md live table)</h3><div id="st-pipe"></div>
+  <h3>Parva &rarr; episode timeline</h3><div class="panel">${timelinePanel()}</div>
   <h3>The 18 parvas</h3><div id="st-parvas"></div>`;
   $("#st-seasons").innerHTML = S.seasons.map(s => tile(`Season ${s.season}`, esc(s.title), `${esc(s.parvas_label)} · ${s.episodes.join(", ")}`)).join("");
   const rows = S.episodes.map(e => Object.assign({}, e, {parv: e.parvas.join(" "), nch: e.chapters.length,
@@ -474,56 +510,235 @@ function blockers() {
   table($("#bk-dec"), {rows: B.decisions, columns: [{key: "id", label: "#"}, {key: "decision", label: "Decision"}, {key: "meaning", label: "In practice"}]});
 }
 
-/* ---------- QA ---------- */
+/* ---------- parva -> episode timeline (inline SVG) ---------- */
+const TL = D.timeline || {parvas: [], items: []};
+function timelineSVG() {
+  const P = TL.parvas, n = P.length || 18, W = 1080, bw = W / n, top = 46, rowH = 22, gap = 4;
+  // pack items into rows: one block of rows per season (0 = pilot), greedy lanes inside a season
+  const seasons = [...new Set(TL.items.map(i => i.season))].sort((a, b) => a - b);
+  let y = top + 8; const placed = []; const labels = [];
+  seasons.forEach(sn => {
+    const lanes = [];
+    TL.items.filter(i => i.season === sn).slice().sort((a, b) => a.x0 - b.x0 || a.code.localeCompare(b.code)).forEach(it => {
+      let li = lanes.findIndex(end => end <= it.x0 + 1e-6);
+      if (li < 0) { lanes.push(0); li = lanes.length - 1; }
+      lanes[li] = it.x1 + 0.02;
+      placed.push({it, y: y + li * (rowH + gap)});
+    });
+    labels.push({sn, y, h: Math.max(1, lanes.length) * (rowH + gap) - gap});
+    y += Math.max(1, lanes.length) * (rowH + gap) + 6;
+  });
+  const H = y + 4, L = 54;
+  const sx = v => L + v * (W - L) / n, bwx = (W - L) / n;
+  let s = `<svg class="tl" viewBox="0 0 ${W} ${H}" role="group" aria-label="Parva to episode timeline: ${P.length} parvas, ${TL.items.length} episodes placed by the chapters they adapt">`;
+  P.forEach((p, i) => {
+    s += `<rect class="band${i % 2 ? " alt" : ""}${p.episodes ? " used" : ""}" x="${sx(i).toFixed(1)}" y="0" width="${bwx.toFixed(1)}" height="${H}"><title>${esc(p.id + " " + p.name + " · " + p.chapters + " chapters · " + p.episodes + " episodes")}</title></rect>`;
+    s += `<text x="${(sx(i) + bwx / 2).toFixed(1)}" y="16" text-anchor="middle">${p.number}</text>`;
+    s += `<text class="m" x="${(sx(i) + bwx / 2).toFixed(1)}" y="32" text-anchor="middle">${esc(p.name.split(" ")[0].slice(0, 8))}</text>`;
+  });
+  labels.forEach(l => { s += `<text class="m" x="4" y="${(l.y + 15).toFixed(1)}">${l.sn === 0 ? "Pilot" : "S" + l.sn}</text>`; });
+  placed.forEach(({it, y: yy}) => {
+    const x0 = sx(it.x0), w = Math.max(14, sx(it.x1) - x0), cls = STATE_CLS[it.state] || "none";
+    const short = it.code === "Teaser" ? "T" : it.code === "Pilot" ? "P" : it.code.replace(/^S\d+/, "");
+    s += `<g class="it ${cls}" data-ep="${esc(it.key)}" tabindex="0" role="button" aria-label="${esc(it.code + " " + it.title + ", " + it.state + ", parvas " + it.parvas.join(" "))}"><title>${esc(it.code + " " + it.title + " · " + it.state + " · " + it.parvas.join(" "))}</title>` +
+      `<rect x="${x0.toFixed(1)}" y="${yy.toFixed(1)}" width="${w.toFixed(1)}" height="${rowH}" rx="4"></rect>` +
+      `<text x="${(x0 + 4).toFixed(1)}" y="${(yy + 15).toFixed(1)}">${esc(w > 34 ? short : short.replace("E", ""))}</text></g>`;
+  });
+  return s + "</svg>";
+}
+function timelinePanel() {
+  return `<div class="tlwrap">${timelineSVG()}</div><div class="small muted">${["finished (concept)", "canon locked", "in progress", "planned"].map(s => chip(s, STATE_CLS[s])).join("")} · one band per parva (equal width); a bar runs from the first to the last chapter its episode adapts. Click or press Enter on a bar to open the episode.</div>`;
+}
+
+/* ---------- teaser shot board ---------- */
+const T = D.teaser || {present: false, shots: [], moves: [], jobs: [], totals: {}, checklist: {}, missing_inputs: []};
+const CAP_CLS = {"not filmed": "warn", "folder": "info", "report": "ok"};
+const moveById = {}; (T.moves || []).forEach(m => moveById[m.id] = m);
+function teaser() {
+  const h = $("#tab-teaser"), tt = T.totals || {};
+  if (!T.present) {
+    h.innerHTML = `<h2>Teaser shots</h2><div class="note">No teaser shot list found (<code>studio/episodes/ep01_arjuna_vs_karna/shots.json</code>).${T.missing_inputs && T.missing_inputs.length ? " Missing: " + T.missing_inputs.map(x => `<code>${esc(x)}</code>`).join(" ") : ""}</div>`;
+    return;
+  }
+  h.innerHTML = `<h2>Teaser shot board · ${esc(T.title)}</h2><p class="sub">The ${tt.shots} shots of <code>shots.json</code>, each with the captured move it needs (<code>moves_map.py</code>, read with <code>ast</code>), its job in <code>render_queue.json</code> and the QA checks that name it. A shot is <em>blocked</em> while its render job is blocked, it has no job, or a QA check on it fails.</p>
+  ${T.missing_inputs.length ? `<div class="note">Not found, so not shown: ${T.missing_inputs.map(x => `<code>${esc(x)}</code>`).join(" ")}</div>` : ""}
+  <div class="tiles">
+   ${tile("Shots", `${tt.shots}`, `${tt.runtime_s} s · ${tt.route_3d} 3D · ${tt.route_ai} AI`)}
+   ${tile("Blocked", `${tt.blocked}/${tt.shots}`, `${tt.ready} ready to render · ${tt.done} done` + bar([{pct: pct(tt.ready, tt.shots), cls: "ok", label: "ready"}, {pct: pct(tt.blocked, tt.shots), cls: "bad", label: "blocked"}]))}
+   ${tile("Need a filmed move", `${tt.need_moves}`, `${tt.waiting_moves} still waiting · ${tt.moves_captured}/${tt.moves} moves captured`, "moves")}
+   ${tile("Render queue", `${(T.jobs || []).length} jobs`, Object.entries(T.queue_counts || {}).map(([k, v]) => `${v} ${esc(k)}`).join(" · ") + (T.queue_engine ? ` · ${esc(T.queue_engine)}` : ""))}
+   ${tile("QA on teaser shots", `${tt.qa_fail} fail`, `${T.shots.reduce((a, s) => a + s.qa_total, 0)} checks name a teaser shot`, "qa")}
+  </div>
+  <div class="tools"><input type="search" id="ts-q" placeholder="Filter shots (id, character, move, reason)…" aria-label="Filter shots">
+   <select id="ts-state" aria-label="Filter by state"><option value="">State: all</option><option>blocked</option><option>ready</option><option>done</option></select>
+   <select id="ts-route" aria-label="Filter by route"><option value="">Route: all</option>${[...new Set(T.shots.map(s => s.route))].sort().map(r => `<option>${esc(r)}</option>`).join("")}</select>
+   <span class="count" id="ts-c" aria-live="polite"></span></div>
+  <div id="ts-board"></div>
+  <h3>All shots as a table</h3><div id="ts-table"></div>
+  <h3>Render queue jobs (render_queue.json)</h3><div id="ts-jobs"></div>`;
+  const moveChip = id => { const m = moveById[id] || {}; return `<a href="#moves:${esc(id)}" class="chip ${CAP_CLS[m.capture] || ""}" title="${esc((m.description || "") + " · " + (m.capture || "?"))}">${esc(id)} · ${esc(m.capture || "?")}</a>`; };
+  function card(s) {
+    return `<article class="shot ${esc(s.state)}" id="shot-${esc(s.id)}" aria-label="Shot ${esc(s.id)}, ${esc(s.state)}">
+      <div class="h"><b>${esc(s.id)}</b><span>${chip(s.state, STATE_CLS[s.state])}</span></div>
+      <div class="small muted">${esc(s.act)} · ${s.dur} s · ${esc(s.beat)}</div>
+      <div>${chip("grade " + s.grade, s.grade === "S" ? "acc" : "")}${chip(s.route.toUpperCase(), s.route === "ai" ? "info" : "")}${s.chars.map(c => chip(c.replace(/^@/, ""))).join("")}</div>
+      <div class="small" style="margin-top:4px"><span class="muted">Move:</span> ${s.moves.length ? s.moves.map(moveChip).join("") : "none (no hero action to film)"}</div>
+      <div class="small"><span class="muted">Render job:</span> ${s.job ? `<code>${esc(s.job)}</code> ${chip(s.job_state, STATE_CLS[s.job_state])}` : chip("no job")}</div>
+      <div class="small"><span class="muted">QA:</span> ${s.qa_total ? `${chip(s.qa_pass + " pass", "ok")}${s.qa_warn ? chip(s.qa_warn + " warn", "warn") : ""}${s.qa_fail ? chip(s.qa_fail + " fail", "bad") : ""}` : "no checks name this shot"}</div>
+      ${s.blockers.length || s.waits.length ? `<ul class="small">${s.blockers.map(b => `<li class="bk">${esc(b)}</li>`).join("")}${s.waits.map(b => `<li class="wt">${esc(b)}</li>`).join("")}</ul>` : `<div class="small" style="color:var(--ok)">Nothing blocks it.</div>`}
+    </article>`;
+  }
+  function draw() {
+    const q = $("#ts-q").value.toLowerCase(), st = $("#ts-state").value, rt = $("#ts-route").value;
+    const ok = s => (!st || s.state === st) && (!rt || s.route === rt) &&
+      (!q || [s.id, s.act, s.beat, s.chars.join(" "), s.moves.join(" "), s.blockers.join(" "), s.waits.join(" "), s.job, s.grade].join(" ").toLowerCase().includes(q));
+    let n = 0;
+    $("#ts-board").innerHTML = (T.acts.length ? T.acts : [{name: "", first: "", last: "~"}]).map(a => {
+      const mine = T.shots.filter(s => (T.acts.length ? s.act === a.name : true) && ok(s)); n += mine.length;
+      return mine.length ? `<h3>${esc(a.name || "Shots")}${a.first ? ` <span class="muted small">${esc(a.first)}–${esc(a.last)}</span>` : ""}</h3><div class="shots">${mine.map(card).join("")}</div>` : "";
+    }).join("") || `<p class="muted">No shots match.</p>`;
+    $("#ts-c").textContent = `${n} of ${T.shots.length} shots`;
+  }
+  ["#ts-q", "#ts-state", "#ts-route"].forEach(id => $(id).addEventListener(id === "#ts-q" ? "input" : "change", draw));
+  draw();
+  table($("#ts-table"), {label: "Teaser shots", rows: T.shots.map(s => Object.assign({}, s, {mv: s.moves.join(" "), ch: s.chars.join(" "), bk: s.blockers.concat(s.waits).join("; ")})),
+    selects: ["state", "route", "grade"], columns: [
+    {key: "id", label: "Shot"}, {key: "act", label: "Act"}, {key: "dur", label: "Dur s", num: true}, {key: "grade", label: "Grade"},
+    {key: "route", label: "Route", render: r => chip(r.route.toUpperCase(), r.route === "ai" ? "info" : "")},
+    {key: "ch", label: "Characters"}, {key: "mv", label: "Move", render: r => r.moves.map(moveChip).join("")},
+    {key: "job_state", label: "Render job", render: r => r.job ? chip(r.job_state, STATE_CLS[r.job_state]) : chip("none")},
+    {key: "qa_fail", label: "QA fail", num: true}, {key: "state", label: "State", render: r => chip(r.state, STATE_CLS[r.state])},
+    {key: "bk", label: "What blocks it"}]});
+  table($("#ts-jobs"), {label: "Render queue jobs", rows: T.jobs.map(j => Object.assign({}, j, {dep: j.depends_on.join(" ")})), selects: ["state", "kind"], columns: [
+    {key: "id", label: "Job", render: r => `<code>${esc(r.id)}</code>`}, {key: "shot", label: "Shot"}, {key: "kind", label: "Kind"},
+    {key: "state", label: "State", render: r => chip(r.state, STATE_CLS[r.state])}, {key: "priority", label: "Priority", num: true},
+    {key: "frames", label: "Frames", num: true}, {key: "dep", label: "Depends on"}, {key: "blocked_reason", label: "Blocked reason"}, {key: "notes", label: "Notes"}]});
+}
+
+/* ---------- move capture ---------- */
+function moves() {
+  const h = $("#tab-moves"), ck = T.checklist || {}, tt = T.totals || {};
+  if (!(T.moves || []).length) {
+    h.innerHTML = `<h2>Move capture</h2><div class="note">No moves found: <code>studio/tools/moves_automation/moves_map.py</code> is missing or has no <code>MOVES</code> list.</div>`;
+    return;
+  }
+  const shotState = {}; T.shots.forEach(s => shotState[s.id] = s.state);
+  const filmGate = B.gates.find(g => g.task === "moves");
+  h.innerHTML = `<h2>Move capture · the ${T.moves.length} battle moves</h2><p class="sub">From <code>moves_map.py</code> (read with <code>ast</code>). A move counts as captured only when a <code>moveNN…/</code> folder or a <code>reports/&lt;folder&gt;.json</code> exists in the repo; until then it reads <em>not filmed</em>.</p>
+  <div class="tiles">
+   ${tile("Captured", `${tt.moves_captured}/${tt.moves}`, bar([{pct: pct(tt.moves_captured, tt.moves), cls: "ok", label: "captured"}]) + `<div style="margin-top:4px">gate: ${filmGate ? (filmGate.done ? chip("done", "ok") : chip("open, waiting on sai", "warn")) : "not in NEXT_TASKS"}</div>`)}
+   ${tile("Teaser shots served", `${new Set(T.moves.flatMap(m => m.shots)).size}`, `${tt.waiting_moves} shots still wait on a filmed move`, "teaser")}
+   ${tile("Acceptance checks", `${T.moves.reduce((a, m) => a + (m.checks || 0), 0)}`, "per-move checks a retargeted take must pass")}
+   <div class="tile"><div class="k">ChArUco checklist</div><div class="v">${ck.ticked || 0}/${ck.boxes || 0}</div><div class="s">boxes ticked · ${(ck.sections || []).length} sections</div>${ck.path ? `<a class="small" href="../../${esc(ck.path)}">open CHARUCO_CHECKLIST.md &rarr;</a>` : `<span class="small muted">checklist not found</span>`}</div>
+  </div>
+  <div id="mv-table"></div>
+  ${(ck.sections || []).length ? `<div class="panel"><strong>Checklist sections</strong> (<a href="../../${esc(ck.path)}"><code>${esc(ck.path)}</code></a>)<ol class="small">${ck.sections.map(s => `<li>${esc(s.replace(/^\d+\.\s*/, ""))}</li>`).join("")}</ol></div>` : ""}`;
+  table($("#mv-table"), {label: "Battle moves", rows: T.moves.map(m => Object.assign({}, m, {sh: m.shots.join(" "), hr: m.heroes.join(" "), exp: m.expected_s.length ? m.expected_s.join("–") + " s" : ""})), selects: ["capture"], columns: [
+    {key: "id", label: "Move", render: r => `<span id="move-${esc(r.id)}">${esc(r.id)}</span>`}, {key: "folder", label: "Folder", render: r => `<code>${esc(r.folder)}/</code>`},
+    {key: "description", label: "Description"}, {key: "hr", label: "Heroes"},
+    {key: "sh", label: "Shots served", render: r => r.shots.map(s => `<a href="#teaser:${esc(s)}" class="chip ${STATE_CLS[shotState[s]] || ""}" title="${esc(s + " " + (shotState[s] || ""))}">${esc(s)}</a>`).join("")},
+    {key: "exp", label: "Length"}, {key: "checks", label: "Checks", num: true},
+    {key: "capture", label: "Capture", render: r => chip(r.capture, CAP_CLS[r.capture]) + (r.capture_paths.length ? `<div class="small">${r.capture_paths.map(x => `<code>${esc(x)}</code>`).join(" ")}</div>` : "")}]});
+}
+
+/* ---------- QA v2 ---------- */
+const QA_CLS = {pass: "ok", warn: "warn", fail: "bad", skip: "skip"};
 function qa() {
   const h = $("#tab-qa");
   if (!Q.present) {
-    h.innerHTML = `<h2>QA</h2><div class="note">No QA results yet: <code>${esc(Q.file)}</code> was not found${Q.error ? " (" + esc(Q.error) + ")" : ""}. Run the QA suites (each <code>tools/studio_hub/qa_*.py</code> exposes <code>run(repo)</code>; see <code>qa_common.py</code>), write their checks with <code>qa_common.dump()</code> to that file, then rebuild this dashboard.</div>`;
+    h.innerHTML = `<h2>QA</h2><div class="note">No QA results yet: <code>${esc(Q.file)}</code> was not found${Q.error ? " (" + esc(Q.error) + ")" : ""}. Run <code>python3 tools/studio_hub/run_qa.py</code> to write it, then rebuild this dashboard.</div>`;
     return;
   }
-  h.innerHTML = `<h2>QA</h2><p class="sub">${fmt(Q.total)} checks from <code>${esc(Q.file)}</code>: ${fmt(Q.passed)} pass, ${fmt(Q.fail)} fail, ${fmt(Q.warn)} warn.</p><div id="qa-suites"></div><h3>Checks</h3><div id="qa-rows"></div>`;
-  table($("#qa-suites"), {rows: Q.suites.map(s => Object.assign({}, s, {p: pct(s.pass, s.total)})), columns: [
-    {key: "suite", label: "Suite", render: r => `<code>${esc(r.suite)}</code>`}, {key: "total", label: "Checks", num: true},
-    {key: "pass", label: "Pass", num: true}, {key: "fail", label: "Fail", num: true, render: r => r.fail ? chip(r.fail, "bad") : chip("0", "ok")},
-    {key: "warn", label: "Warn", num: true}, {key: "skip", label: "Skip", num: true},
-    {key: "p", label: "Pass rate", num: true, render: r => `${r.p.toFixed(0)}%` + bar([{pct: r.p, cls: "ok", label: "pass"}])}]});
-  const rows = Q.rows.map(r => { const o = {}; Q.columns.forEach((c, i) => o[c] = r[i]); return o; });
-  table($("#qa-rows"), {rows, pageSize: 100, selects: ["suite", "status", "patch"], defaults: {status: rows.some(r => r.status === "fail") ? "fail" : ""}, columns: [
-    {key: "suite", label: "Suite"}, {key: "status", label: "Status", render: r => chip(r.status, STATE_CLS[r.status])},
+  const statuses = Q.statuses && Q.statuses.length ? Q.statuses : ["fail", "warn", "skip", "pass"];
+  const patches = Q.patches || {};
+  h.innerHTML = `<h2>QA</h2><p class="sub">${fmt(Q.total)} checks in ${Q.suites.length} suites from <code>${esc(Q.file)}</code>: ${fmt(Q.passed)} pass, ${fmt(Q.fail)} fail, ${fmt(Q.warn)} warn, ${fmt(Q.skip || 0)} skip. Suites are read from the file, so a new suite appears here on the next build.</p>
+  <div class="panel" id="qa-suites"></div>
+  <h3>Checks</h3>
+  <div class="tools"><span class="small muted" id="qa-st-l">Status:</span><div class="toggles" role="group" aria-labelledby="qa-st-l" id="qa-st">
+    <button type="button" data-st="" aria-pressed="false">all</button>${statuses.map(s => `<button type="button" data-st="${esc(s)}" aria-pressed="false">${esc(s)} ${fmt(Q.rows.filter(r => r[4] === s).length)}</button>`).join("")}</div></div>
+  <div class="grid2" style="grid-template-columns:minmax(0,3fr) minmax(280px,2fr)"><div id="qa-rows"></div>
+   <div class="panel" id="qa-patch" aria-live="polite"><strong>Patch viewer</strong><p class="small muted">Select a check (click, or Enter on a focused row) to see its detail and suggested patch. ${fmt(Object.keys(patches).length)} checks that do not pass carry a patch.</p></div></div>`;
+  $("#qa-suites").innerHTML = Q.suites.map(s => `<div class="suite"><div><code>${esc(s.suite)}</code><div class="small muted">${esc(s.title || "")}</div></div>
+     <div>${bar(["pass", "warn", "fail", "skip"].map(k => ({pct: pct(s[k] || 0, s.total), cls: QA_CLS[k], label: `${s[k] || 0} ${k}`})), true)}</div>
+     <div class="small"><button type="button" class="btn" data-suite="${esc(s.suite)}" aria-label="Show checks of ${esc(s.suite)}">${fmt(s.total)} checks</button> ${s.fail ? chip(s.fail + " fail", "bad") : chip("0 fail", "ok")}${s.warn ? chip(s.warn + " warn", "warn") : ""}${s.skip ? chip(s.skip + " skip") : ""}</div></div>`).join("");
+  const rows = Q.rows.map(r => { const o = {}; Q.columns.forEach((c, i) => o[c] = r[i]); o.has = patches[o.id] ? "yes" : ""; return o; });
+  let want = rows.some(r => r.status === "fail") ? "fail" : "";
+  const setPressed = () => $("#qa-st").querySelectorAll("button").forEach(b => b.setAttribute("aria-pressed", b.dataset.st === want ? "true" : "false"));
+  const tb = table($("#qa-rows"), {label: "QA checks", rows, pageSize: 100, selects: ["suite"], filter: r => !want || r.status === want, onRow: showPatch,
+    rowClass: r => r.has ? "haspatch" : "", columns: [
+    {key: "id", label: "Id", render: r => `<code class="small">${esc(r.id)}</code>`},
+    {key: "status", label: "Status", render: r => chip(r.status, STATE_CLS[r.status])}, {key: "suite", label: "Suite"},
     {key: "name", label: "Rule"}, {key: "target", label: "Target", render: r => `<code>${esc(r.target)}</code>`},
-    {key: "detail", label: "Detail"}, {key: "patch", label: "Patch"}, {key: "id", label: "Id", render: r => `<code class="small">${esc(r.id)}</code>`}]});
+    {key: "detail", label: "Detail"}, {key: "has", label: "Patch", render: r => r.has ? chip("view", "acc") : ""}]});
+  setPressed();
+  $("#qa-st").addEventListener("click", e => { const b = e.target.closest("button[data-st]"); if (!b) return; want = b.dataset.st; setPressed(); tb.draw(); });
+  $("#qa-suites").addEventListener("click", e => { const b = e.target.closest("button[data-suite]"); if (!b) return;
+    tb.selects.suite.value = b.dataset.suite; want = ""; setPressed(); tb.draw(); const t = $("#qa-rows"); if (t.scrollIntoView) t.scrollIntoView({block: "start"}); });
+  function showPatch(r) {
+    const p = patches[r.id];
+    $("#qa-patch").innerHTML = `<strong>${esc(r.name)}</strong> ${chip(r.status, STATE_CLS[r.status])}<div class="small"><code>${esc(r.id)}</code></div>
+      <div class="small muted" style="margin:4px 0">target <code>${esc(r.target)}</code></div><div class="small detail">${esc(r.detail)}</div>
+      ${p ? `<div style="margin-top:8px"><strong class="small">Suggested patch</strong> <button type="button" class="btn small" id="qa-copy">Select text</button><pre class="patch" id="qa-pre" tabindex="0">${esc(p)}</pre></div>` : `<p class="small muted">${r.has === "" && r.patch === "yes" ? "This check passes; its patch is not embedded." : "No patch suggested for this check."}</p>`}`;
+    const c = $("#qa-copy"); if (c) c.addEventListener("click", () => { const pre = $("#qa-pre"); const sel = window.getSelection && window.getSelection();
+      if (sel && document.createRange) { const rg = document.createRange(); rg.selectNodeContents(pre); sel.removeAllRanges(); sel.addRange(rg); } pre.focus(); });
+  }
 }
 
 /* ---------- sources ---------- */
 function sources() {
   const h = $("#tab-sources");
-  const sec = [["Story & episodes", S.totals.sources], ["Concept rebuild", C.sources], ["Cloud assets", A.sources], ["Blockers", B.sources], ["QA", [Q.file]],
+  const sec = [["Story & episodes", S.totals.sources], ["Concept rebuild", C.sources], ["Cloud assets", A.sources], ["Blockers", B.sources], ["QA", [Q.file]], ["Teaser shots & move capture", T.sources || []],
     ["Snapshots", ["tools/studio_hub/data/pr_snapshot.json", "tools/studio_hub/data/progress_snapshot.json"]]];
   h.innerHTML = `<h2>Sources</h2><p class="sub">Every figure on this page comes from these files at build time (<code>python3 tools/studio_hub/build_hub.py</code>).</p>` +
     sec.map(([k, v]) => `<div class="panel"><strong>${esc(k)}</strong><div>${v.map(x => `<code>${esc(x)}</code>`).join(" ")}</div></div>`).join("") +
     (D.snapshot_notes || []).map(n => `<div class="note">${esc(n)}</div>`).join("");
 }
 
-/* ---------- tabs ---------- */
-const drawn = {}, RENDER = {overview, story, concepts, assets, blockers, qa, sources};
-function show(name) {
+/* ---------- tabs (WAI-ARIA tabs, roving tabindex, #hash deep links: #qa, #teaser:A06, #moves:move02) ---------- */
+const drawn = {}, RENDER = {overview, story, teaser, moves, concepts, assets, blockers, qa, sources};
+const TABS = [...document.querySelectorAll('.side [role="tab"]')];
+function show(name, focusTab) {
   if (!RENDER[name]) name = "overview";
-  document.querySelectorAll(".side button").forEach(b => b.classList.toggle("on", b.dataset.tab === name));
+  TABS.forEach(b => { const on = b.dataset.tab === name; b.classList.toggle("on", on); b.setAttribute("aria-selected", on ? "true" : "false"); b.tabIndex = on ? 0 : -1; if (on && focusTab) b.focus(); });
   document.querySelectorAll(".tab").forEach(t => t.classList.toggle("on", t.id === "tab-" + name));
   if (!drawn[name]) { RENDER[name](); drawn[name] = true; }
-  if (location.hash.slice(1) !== name) { try { history.replaceState(null, "", "#" + name); } catch (err) { /* file:// in some browsers */ } }
+  if (location.hash.slice(1).split(":")[0] !== name) { try { history.replaceState(null, "", "#" + name); } catch (err) { /* file:// in some browsers */ } }
+}
+function flashTo(id) {
+  const t = document.getElementById(id); if (!t) return;
+  const box = t.closest("tr") || t;
+  if (box.scrollIntoView) box.scrollIntoView({block: "center"});
+  box.classList.add("flash"); setTimeout(() => box.classList.remove("flash"), 1400);
+}
+function route() {
+  const [name, item] = location.hash.slice(1).split(":");
+  if (!RENDER[name]) return false;
+  show(name);
+  if (item) flashTo((name === "teaser" ? "shot-" : name === "moves" ? "move-" : "") + item);
+  return true;
 }
 (function badges() {
   const add = (tab, txt, cls) => { const b = document.querySelector(`.side button[data-tab=${tab}]`); if (b) b.insertAdjacentHTML("beforeend", ` <span class="chip ${cls || ""}">${esc(txt)}</span>`); };
   add("story", S.totals.planned_episodes);
+  if (T.present) add("teaser", `${T.totals.blocked}/${T.totals.shots} blocked`, T.totals.blocked ? "bad" : "ok");
+  if ((T.moves || []).length) add("moves", `${T.totals.moves_captured}/${T.totals.moves}`, T.totals.moves_captured === T.totals.moves ? "ok" : "warn");
   add("concepts", `${C.done}/${C.total}`);
   add("assets", fmt(A.total_rows));
   add("blockers", B.blocked + " blocked", B.blocked ? "bad" : "ok");
   add("qa", Q.present ? (Q.fail ? Q.fail + " fail" : "pass") : "not run", Q.present ? (Q.fail ? "bad" : "ok") : "");
 })();
-document.querySelector(".side").addEventListener("click", e => { const b = e.target.closest("button[data-tab]"); if (b) { show(b.dataset.tab); $("#main").focus(); } });
-document.addEventListener("click", e => { const b = e.target.closest("button[data-go]"); if (b) show(b.dataset.go); });
-show(location.hash.slice(1) || "overview");
+const tablist = document.querySelector('.side [role="tablist"]');
+tablist.addEventListener("click", e => { const b = e.target.closest("button[data-tab]"); if (b) show(b.dataset.tab, true); });
+tablist.addEventListener("keydown", e => {
+  const i = TABS.indexOf(document.activeElement); if (i < 0) return;
+  const j = {ArrowDown: i + 1, ArrowRight: i + 1, ArrowUp: i - 1, ArrowLeft: i - 1, Home: 0, End: TABS.length - 1}[e.key];
+  if (j == null) return;
+  e.preventDefault(); show(TABS[(j + TABS.length) % TABS.length].dataset.tab, true);
+});
+document.addEventListener("click", e => { const b = e.target.closest("button[data-go]"); if (b) { show(b.dataset.go); const p = document.getElementById("tab-" + b.dataset.go); if (p) p.focus(); } });
+document.addEventListener("click", e => { const a = e.target.closest("a[data-skip]"); if (a) { e.preventDefault(); $("#main").focus(); } });
+window.addEventListener("hashchange", route);
+if (!route()) show("overview");
 """
 
 if __name__ == "__main__":

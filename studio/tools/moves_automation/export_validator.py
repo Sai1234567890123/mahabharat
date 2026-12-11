@@ -31,7 +31,6 @@ from __future__ import annotations
 
 import argparse
 import json
-import math
 import pathlib
 import struct
 import sys
@@ -184,7 +183,7 @@ def inspect_glb(path):
 
 
 def check_glb(path, fps=24, height=1.85, height_tol=0.15, expect_joints=None, frames=None, root=None, root_travel=None,
-              joint_span=None):
+              joint_span=None, forbid_prefixes=()):
     """pass/fail checks on a GLB export. Height is measured on the skinned mesh when the file has one; an armature-only
     file has no top of the head, so then the span of the joint heads is compared with joint_span (from Blender) when
     given. Returns (ok, list of check dicts, facts)."""
@@ -198,6 +197,9 @@ def check_glb(path, fps=24, height=1.85, height_tol=0.15, expect_joints=None, fr
     if expect_joints is not None:
         missing = sorted(set(expect_joints) - set(f["joints"]))
         add("joint_names", not missing, missing[:10], "all expected joints present")
+    if forbid_prefixes:
+        bad = [j for j in f["joints"] if j.startswith(tuple(forbid_prefixes))]
+        add("deform_only", not bad, bad[:8], f"no {'/'.join(forbid_prefixes)} joints")
     add("height", abs(f["height_m"] - height) <= height_tol, f["height_m"], f"{height} +- {height_tol} m")
     add("one_animation", len(f["animations"]) >= 1, len(f["animations"]), ">= 1")
     if f["animations"]:
@@ -248,7 +250,7 @@ def export_fbx_glb(rig, action_name, out_dir, stem=None, fps=24, extra_objects=(
         rig.data.bones["root"].use_deform = True; restore.append("root")
     old_name, old_scene = rig.name, sc.name
     rig.name = "Armature"
-    sc.name = action_name                     # the FBX take (UE's animation name) is "Armature|<scene name>"
+    sc.name = stem                            # the FBX take (UE's animation name) is "Armature|<scene name>"
     # deform bones plus the non-deform parents the FBX exporter keeps to hold the hierarchy together (on a Rigify rig
     # a few MCH-/ORG- bones: harmless in UE, but a clean game skeleton would re-parent DEF bones to each other)
     keep = set()
@@ -260,8 +262,10 @@ def export_fbx_glb(rig, action_name, out_dir, stem=None, fps=24, extra_objects=(
     exported_bones = sorted(keep)
     zs = [(rig.matrix_world @ rig.data.bones[n].head_local).z for n in keep]
     joint_span = float(max(zs) - min(zs)) if zs else 0.0
+    connected = sorted(n for n in keep if rig.data.bones[n].use_connect and rig.data.bones[n].parent is not None
+                       and rig.data.bones[n].parent.name in keep)
     seg_sum = _segment_sum({n: rig.matrix_world @ rig.data.bones[n].head_local for n in keep},
-                           {n: rig.data.bones[n].parent.name for n in keep if rig.data.bones[n].parent})
+                           {n: rig.data.bones[n].parent.name for n in keep if rig.data.bones[n].parent}, only=set(connected))
     notes = {}
     try:
         kw, dropped = _filter_props(bpy.ops.export_scene.fbx, FBX_SETTINGS)
@@ -279,14 +283,18 @@ def export_fbx_glb(rig, action_name, out_dir, stem=None, fps=24, extra_objects=(
             rig.data.bones[n].use_deform = False
     notes["non_deform_parents"] = sorted(n for n in keep if not rig.data.bones[n].use_deform and n not in restore)
     return {"fbx": str(fbx), "glb": str(glb), "frame_range": fr, "bones": exported_bones, "notes": notes,
+            "connected_bones": connected,
             "joint_span_m": round(joint_span, 4), "segment_sum_m": round(seg_sum, 5),
             "deform_bones": sorted(b.name for b in rig.data.bones if b.use_deform or b.name in restore)}
 
 
-def _segment_sum(heads, parent):
+def _segment_sum(heads, parent, only=None):
     """sum of parent-to-child joint distances: the skeleton's size, the same in any pose (FBX re-imports take the
-    exported frame's pose as their rest pose, so spans of joint positions cannot be compared)"""
-    return float(sum((heads[c] - heads[p]).length for c, p in parent.items() if p in heads))
+    exported frame's pose as their rest pose, so spans of joint positions cannot be compared). `only`: the children
+    to count, the bones connected to their parent in the source rig; an unconnected child (the hips under the root
+    with root motion, Rigify's MCH/ORG helpers) can move against its parent, so its distance is no size."""
+    return float(sum((heads[c] - heads[p]).length for c, p in parent.items()
+                     if p in heads and (only is None or c in only)))
 
 
 def _action_fcurves(act):
@@ -305,7 +313,7 @@ def _action_fcurves(act):
 
 
 def check_fbx_in_blender(path, fps=24, height=1.85, height_tol=0.15, expect_bones=None, frame_range=None,
-                         root_bone="root", root_travel=None, segment_sum=None):
+                         root_bone="root", root_travel=None, segment_sum=None, connected=None, forbid_prefixes=()):
     """import the FBX into an empty scene (fps set first) and check bones, frames, scale, NaNs and root motion.
     Leaves the current file untouched: the check runs in a temporary scene that is deleted afterwards."""
     import bpy
@@ -338,7 +346,11 @@ def check_fbx_in_blender(path, fps=24, height=1.85, height_tol=0.15, expect_bone
             # FBX keeps joint positions, not bone tails: compare the span of the bone heads with the exported one
             # (a unit mistake shows up as 100x), and the hero's height on the skinned mesh when one came along
             seg = _segment_sum({b.name: arm.matrix_world @ b.head_local for b in arm.data.bones},
-                               {b.name: b.parent.name for b in arm.data.bones if b.parent})
+                               {b.name: b.parent.name for b in arm.data.bones if b.parent},
+                               only=set(connected) if connected is not None else None)
+            if forbid_prefixes:
+                bad_names = [n for n in names if n.startswith(tuple(forbid_prefixes))]
+                add("deform_only", not bad_names, bad_names[:8], f"no {'/'.join(forbid_prefixes)} bones")
             facts["segment_sum_m"] = round(seg, 5)
             if segment_sum:
                 add("scale", abs(seg / segment_sum - 1) < 0.01, round(seg, 4), f"{segment_sum:.4f} m +- 1 %")
@@ -394,22 +406,163 @@ class _null:
         return False
 
 
+# ============================================================================================================================
+# deform-only skeleton: DEF- bones (and the root) re-parented to each other, baked from the Rigify rig
+# ============================================================================================================================
+DEFORM_FORBID = ("MCH-", "ORG-")
+
+
+def make_deform_copy(rig, name=None, root_bone="root"):
+    """a new armature object with only the deform bones of `rig` (+ the root, for root motion), each parented to its
+    nearest kept ancestor, same rest matrices, no constraints, every bone deforming. Skinned child meshes of `rig` are
+    duplicated (same mesh data) and bound to the copy. Returns the copy; remove it with remove_deform_copy()."""
+    import bpy
+    keep = [b for b in rig.data.bones if b.use_deform or b.name == root_bone]
+    names = {b.name for b in keep}
+    arm = bpy.data.armatures.new((name or rig.name) + "_DEF")
+    cp = bpy.data.objects.new(name or (rig.name + "_DEF"), arm)
+    bpy.context.scene.collection.objects.link(cp)
+    cp.matrix_world = rig.matrix_world.copy()
+    prev_active = bpy.context.view_layer.objects.active
+    for o in bpy.context.view_layer.objects:
+        o.select_set(False)
+    bpy.context.view_layer.objects.active = cp
+    cp.select_set(True)
+    bpy.ops.object.mode_set(mode="EDIT")
+    for b in keep:
+        eb = arm.edit_bones.new(b.name)
+        eb.head = (0.0, 0.0, 0.0); eb.tail = (0.0, max(b.length, 1e-3), 0.0)
+        eb.matrix = b.matrix_local.copy()
+    for b in keep:
+        p = b.parent
+        while p is not None and p.name not in names:
+            p = p.parent
+        if p is not None:
+            arm.edit_bones[b.name].parent = arm.edit_bones[p.name]
+            # connected where the rig's bone is connected to this same parent (its head sits on the parent's tail)
+            arm.edit_bones[b.name].use_connect = bool(b.use_connect and b.parent is not None and b.parent.name == p.name)
+    bpy.ops.object.mode_set(mode="OBJECT")
+    for b in arm.bones:
+        b.use_deform = True
+    for pb in cp.pose.bones:
+        pb.rotation_mode = "QUATERNION"
+    for o in list(rig.children):
+        if o.type == "MESH":
+            m = o.copy()
+            bpy.context.scene.collection.objects.link(m)
+            m.parent = cp; m.matrix_parent_inverse = o.matrix_parent_inverse.copy()
+            for md in m.modifiers:
+                if md.type == "ARMATURE":
+                    md.object = cp
+    bpy.context.view_layer.objects.active = prev_active
+    bpy.context.view_layer.update()
+    return cp
+
+
+def remove_deform_copy(cp):
+    import bpy
+    for o in list(cp.children):
+        bpy.data.objects.remove(o, do_unlink=True)
+    arm = cp.data
+    act = cp.animation_data.action if cp.animation_data else None
+    bpy.data.objects.remove(cp, do_unlink=True)
+    if arm.users == 0:
+        bpy.data.armatures.remove(arm)
+    if act is not None and act.users == 0:
+        bpy.data.actions.remove(act)
+
+
+def bake_deform_copy(rig, cp, action_name, out_action=None):
+    """bake rig's action (all constraints and Rigify drivers evaluated, frame by frame) onto the deform copy: each
+    copy bone gets the armature-space matrix its namesake has in the evaluated rig. Local matrices are solved
+    directly (basis = (rest_p^-1 rest_b)^-1 pose_p^-1 pose_b), so no scene update is needed per bone. Returns the new
+    action and the worst position error of the copy's bone heads against the rig's (m), checked on every frame."""
+    import bpy
+    from mathutils import Quaternion
+    sc = bpy.context.scene
+    act = bpy.data.actions[action_name]
+    rig.animation_data_create(); rig.animation_data.action = act
+    f0, f1 = [int(round(x)) for x in act.frame_range]
+    bones = list(cp.data.bones)
+    order = sorted(bones, key=lambda b: len(b.parent_recursive))
+    rest = {b.name: b.matrix_local.copy() for b in bones}
+    rel_inv = {b.name: (rest[b.parent.name].inverted() @ rest[b.name]).inverted() if b.parent else rest[b.name].inverted()
+               for b in bones}
+    name = out_action or (action_name + ".deform")
+    if name in bpy.data.actions:
+        bpy.data.actions.remove(bpy.data.actions[name])
+    out = bpy.data.actions.new(name)
+    cp.animation_data_create(); cp.animation_data.action = out
+    prev_q = {}
+    frames = list(range(f0, f1 + 1))
+    for f in frames:
+        sc.frame_set(f)
+        P = {b.name: rig.pose.bones[b.name].matrix.copy() for b in bones}
+        for b in order:
+            basis = rel_inv[b.name] @ (P[b.parent.name].inverted() @ P[b.name] if b.parent else P[b.name])
+            pb = cp.pose.bones[b.name]
+            loc, q, scl = basis.decompose()
+            if b.name in prev_q and prev_q[b.name].dot(q) < 0:
+                q = Quaternion((-q.w, -q.x, -q.y, -q.z))
+            prev_q[b.name] = q
+            pb.location = loc; pb.rotation_quaternion = q; pb.scale = scl
+            pb.keyframe_insert("location", frame=f); pb.keyframe_insert("rotation_quaternion", frame=f)
+            pb.keyframe_insert("scale", frame=f)
+    worst = 0.0
+    for f in frames[:: max(1, len(frames) // 12)] + [frames[-1]]:
+        sc.frame_set(f)
+        for b in bones:
+            worst = max(worst, ((cp.matrix_world @ cp.pose.bones[b.name].head) -
+                                (rig.matrix_world @ rig.pose.bones[b.name].head)).length)
+    return out, round(worst, 6)
+
+
 def export_and_validate(rig, action_name, out_dir, fps=24, height=1.85, height_tol=0.15, root_travel=None,
-                        root_bone="root"):
-    """export FBX + GLB and check both. Returns a report dict (also written to <out>/<action>.export_check.json)."""
-    ex = export_fbx_glb(rig, action_name, out_dir, fps=fps)
+                        root_bone="root", deform_only=False):
+    """export FBX + GLB and check both. Returns a report dict (also written to <out>/<action>.export_check.json).
+    deform_only: export a copy of the rig with only its DEF- bones (and the root) re-parented to each other and baked
+    from the rig (make_deform_copy / bake_deform_copy): the clean game skeleton for UE, checked for no MCH-/ORG-."""
+    forbid_prefixes = DEFORM_FORBID if deform_only else ()
+    if deform_only:
+        cp = make_deform_copy(rig, root_bone=root_bone)
+        try:
+            dact, err = bake_deform_copy(rig, cp, action_name)
+            rep = _export_and_check(cp, dact.name, out_dir, fps, height, height_tol, root_travel, root_bone,
+                                    forbid_prefixes, stem=action_name)
+            rep["deform_only"] = {"bones": len(cp.data.bones), "head_error_m_max": err,
+                                  "source_bones": len(rig.data.bones)}
+        finally:
+            if rig.animation_data:
+                rig.animation_data.action = bpy_action(action_name)
+            remove_deform_copy(cp)
+        pathlib.Path(out_dir, f"{action_name}.export_check.json").write_text(json.dumps(rep, indent=1, default=str))
+        return rep
+    return _export_and_check(rig, action_name, out_dir, fps, height, height_tol, root_travel, root_bone, (),
+                             stem=action_name)
+
+
+def bpy_action(name):
+    import bpy
+    return bpy.data.actions.get(name)
+
+
+def _export_and_check(rig, action_name, out_dir, fps, height, height_tol, root_travel, root_bone, forbid_prefixes,
+                      stem=None):
+    ex = export_fbx_glb(rig, action_name, out_dir, fps=fps, stem=stem)
     n = ex["frame_range"][1] - ex["frame_range"][0] + 1
     ok_f, ch_f, facts_f = check_fbx_in_blender(ex["fbx"], fps=fps, height=height, height_tol=height_tol,
                                                expect_bones=ex["bones"], frame_range=ex["frame_range"],
                                                root_bone=root_bone, root_travel=root_travel,
-                                               segment_sum=ex["segment_sum_m"])
+                                               segment_sum=ex["segment_sum_m"], connected=ex["connected_bones"],
+                                               forbid_prefixes=forbid_prefixes)
     ok_g, ch_g, facts_g = check_glb(ex["glb"], fps=fps, height=height, height_tol=height_tol,
                                     expect_joints=ex["deform_bones"], frames=n,
-                                    root=root_bone, root_travel=root_travel, joint_span=ex["joint_span_m"])
-    rep = {"action": action_name, "export": ex, "fbx": {"passed": ok_f, "checks": ch_f, "facts": facts_f},
+                                    root=root_bone, root_travel=root_travel, joint_span=ex["joint_span_m"],
+                                    forbid_prefixes=forbid_prefixes)
+    rep = {"action": stem or action_name, "export": ex, "fbx": {"passed": ok_f, "checks": ch_f, "facts": facts_f},
            "glb": {"passed": ok_g, "checks": ch_g, "facts": {k: v for k, v in facts_g.items() if k != "joints"}},
            "passed": ok_f and ok_g}
-    pathlib.Path(out_dir, f"{action_name}.export_check.json").write_text(json.dumps(rep, indent=1, default=str))
+    pathlib.Path(out_dir, f"{stem or action_name}.export_check.json").write_text(json.dumps(rep, indent=1, default=str))
     return rep
 
 

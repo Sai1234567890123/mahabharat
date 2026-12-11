@@ -26,15 +26,15 @@ Where the whole production stands. The % column is the done share of each measur
 | Episodes (canon) | 2 of 25 canon-locked (24 episodes plus the teaser); 1 episode folder(s) so far. | 8% | canon_check.md, series_plan.md |
 | Teaser pipeline | 1 of 12 steps done, 9 in progress, 2 not started. | 8% | studio/pipeline.md |
 | Shots drafted | 62 shots in shots.json files (3d 19, ai 3, unset 40). | - | studio/episodes/*/shots.json |
-| Cast | 4 locked passports of 20 folders; 5 rigged. | 20% | studio/cast/ |
+| Cast | 4 locked passports of 20 folders (1 more approved for limited use); 5 rigged. | 20% | studio/cast/ |
 | Worlds | 5 of 11 built; NB3 list: 12 of 22 still new. | 45% | docs/STATUS.md, NB3 prompts |
 | Concept rebuild | 30 of 722 specs (29 CON, 1 REF); wave 1 reported 29 done, median 43/100. | 4% | concept_rebuild/specs/; reported |
-| Megascans archive | 1,206 of 2,114 (batch 26 running); repo files still say 400. | 57% | reported 11 Dec; docs/STATUS.md |
-| Other asset sources | 2,633 stored for 2,633 pick rows (Sketchfab, Freesound, ambientCG, Poly Haven, Smithsonian, Quaternius, Mixamo) per STATUS.md; the bucket file counts for Sketchfab and Mixamo disagree (see Contradictions). | 100% | pick CSVs, STATUS.md |
-| CC-BY credits | 731 items listed; all lists agree. | 100% | CREDITS.md, credits CSVs |
+| Megascans archive | 1,206 of 2,114 megascans_picks.csv rows (batch 26 running); repo files still say 400. | 57% | reported 11 Dec; docs/STATUS.md |
+| Other asset sources | 2,633 stored for 2,633 pick rows (Sketchfab, Freesound, ambientCG, Poly Haven, Smithsonian, Quaternius, Mixamo) per STATUS.md; the bucket file count for Sketchfab disagrees (INVENTORY.md; see Contradictions). | 100% | pick CSVs, STATUS.md |
+| CC-BY credits | 731 pick-list items listed; pick lists and CREDITS.md agree; Mobile Trees Pack 44 (CC-BY 4.0, installed in the forest level) is not credited yet. | check (731 of 732) | CREDITS.md, credits CSVs, world/forest/fab_asset_licences.md |
 | Gates on sai | 4 open of 5. | 20% | docs/NEXT_TASKS.md |
 | Open PRs | 1 open of 38. | - | tools/studio_hub/data/prs_progress_snapshot.json |
-| QA | 1535 pass, 49 fail, 39 warn, 13 skip in 4 suites | - | tools/studio_hub/qa_results.json |
+| QA | 1735 pass, 55 fail, 47 warn, 16 skip in 7 suites | - | tools/studio_hub/qa_results.json |
 
 Source dates: docs/STATUS.md 5 December 2026; docs/NEXT_TASKS.md 9 December 2026; INVENTORY.md 4 Dec 2026; PR snapshot 2026-12-11T05:56:33Z. Reported numbers: Megascans per sai's 11:10 IST status on 11 Dec 2026 (not yet in a repo file); wave 1 per the lead's 11 Dec 2026 brief for today's streams (not in PR #37's description or any repo file; the score JSONs are kept outside git).
 
@@ -99,7 +99,7 @@ Twelve-step pipeline, teaser and S1E01 (`studio/pipeline.md`; a cell starting "L
 
 ## Cast
 
-One row per folder in `studio/cast/` (except `checks/`). Passport is "locked" when the title line of `passport.md` says LOCKED (or a `Status: locked` line near the top), otherwise "draft". Sheets are `sheet*.png` and `turnaround*.png` in the folder; model sheets are the `.png` files in `model/`; 3D counts every `.glb` and `.blend` under the folder; the rig column shows the newest `*_hero_v*.blend` by name. `kit/` holds props, not a character, and is left out (3 prop sheets in `studio/cast/kit/model/`).
+One row per folder in `studio/cast/` (except `checks/`). Passport is "locked" when the title line of `passport.md` says LOCKED (or a `Status: locked` line near the top), "approved" when it has an `**Approved:**` line (sai approved the build for named shots only), otherwise "draft". Sheets are `sheet*.png` and `turnaround*.png` in the folder; model sheets are the `.png` files in `model/`; 3D counts every `.glb` and `.blend` under the folder; the rig column shows the newest `*_hero_v*.blend` by name. `kit/` holds props, not a character, and is left out (3 prop sheets in `studio/cast/kit/model/`).
 
 | Character | Passport | Sheets | Model sheets | 3D files | Newest rig | Shots that use them | Folder |
 |---|---|---|---|---|---|---|---|
@@ -120,13 +120,13 @@ One row per folder in `studio/cast/` (except `checks/`). Passport is "locked" wh
 | @sahadeva | none | 0 | 1 | none | none | 0 | studio/cast/sahadeva |
 | @shakuni | none | 0 | 1 | none | none | 0 | studio/cast/shakuni |
 | @shakuntala | draft | 0 | 0 | none | none | 14 | studio/cast/shakuntala |
-| @shalya | draft | 0 | 0 | 1 .blend | shalya_hero_v1.blend | 0 | studio/cast/shalya |
+| @shalya | approved (build approved 2026-11-26, limited use) | 0 | 0 | 1 .blend | shalya_hero_v1.blend | 0 | studio/cast/shalya |
 | @vyasa | draft | 0 | 0 | none | none | 10 | studio/cast/vyasa |
 | @yudhishthira | none | 0 | 1 | none | none | 0 | studio/cast/yudhishthira |
 
 "Shots that use them" counts the `chars` field of every `studio/episodes/**/shots.json`. Every character named in a shot has a cast folder.
 
-Totals: 20 folders, 4 locked passports, 8 drafts, 8 with no passport, 5 rigged (files present), 5 with any 3D file.
+Totals: 20 folders, 4 locked passports, 1 approved for limited use, 7 drafts, 8 with no passport, 5 rigged (files present), 5 with any 3D file.
 
 ## Worlds
 
@@ -222,7 +222,7 @@ Pick lists are the CSVs in `studio/refs/asset-catalogue/`. "Stored" is the `docs
 | Mixamo | 434 rows (mixamo_clips.csv) | 434 (STATUS.md) | 32 | 434 |
 | Epic Game Animation Sample | - rows ((in the Unreal project)) | 1,879 (STATUS.md) | 1 | - |
 
-Megascans: 1,206 of 2,114 picks archived = 57% (per sai's 11:10 IST status on 11 Dec 2026 (not yet in a repo file)). The newest repo number is 400 (`docs/STATUS.md`, 5 December 2026), so the repo files are behind.
+Megascans: 1,206 of 2,114 picks archived = 57% (per sai's 11:10 IST status on 11 Dec 2026 (not yet in a repo file); the 2,114 are megascans_picks.csv rows, without the 2 megaplants rows in the table). The newest repo number is 400 (`docs/STATUS.md`, 5 December 2026), so the repo files are behind.
 
 Master register: 4,892 rows, 11,393 assets (`studio/refs/asset-catalogue/master_register/SUMMARY.md`); 767 assets are planned for us to build.
 
@@ -236,7 +236,7 @@ Every CC-BY pick must be listed in `studio/refs/asset-catalogue/CREDITS.md` (reb
 | Freesound | 617 | 617 | 617 | 617 | complete |
 
 Total CC-BY items listed: 731. docs/STATUS.md says 114 Sketchfab models and 617 sounds.
-The Mobile Trees Pack 44 canopy trees used in the forest ruins are CC-BY (`world/README.md`) and are not listed in CREDITS.md yet; they are recorded in `world/forest/fab_asset_licences.md`.
+The Mobile Trees Pack 44 canopy trees used in the forest ruins are CC-BY 4.0 (`world/forest/fab_asset_licences.md` line 30, `world/README.md`) and are not listed in CREDITS.md yet: the table above covers only the Sketchfab and Freesound pick lists. QA check `c_credits/licence_log/fab_asset_licences_md/mobile_trees_pack_44` carries the row to add (`tools/studio_hub/patches/credits_missing.md`).
 
 ## Hardware and people queue
 
@@ -325,22 +325,24 @@ Counts per suite from `tools/studio_hub/qa_results.json` (re-run `python3 tools/
 
 | Suite | Pass | Fail | Warn | Skip | Total |
 |---|---|---|---|---|---|
-| a_shots | 300 | 40 | 6 | 2 | 348 |
-| b_passports | 253 | 3 | 15 | 5 | 276 |
-| c_credits | 757 | 0 | 1 | 0 | 758 |
-| d_assets | 225 | 6 | 17 | 6 | 254 |
-| all | 1535 | 49 | 39 | 13 | 1636 |
+| a_shots | 297 | 40 | 9 | 2 | 348 |
+| b_passports | 258 | 3 | 13 | 5 | 279 |
+| c_credits | 757 | 1 | 5 | 0 | 763 |
+| d_assets | 235 | 5 | 8 | 6 | 254 |
+| e_library | 67 | 2 | 0 | 3 | 72 |
+| f_prompts | 53 | 3 | 8 | 0 | 64 |
+| g_concept_rebuild | 68 | 1 | 4 | 0 | 73 |
+| all | 1735 | 55 | 47 | 16 | 1853 |
 
 ## Contradictions between repo files
 
-Automatic cross-checks: 12 of 14 differ. Most are snapshots of different dates; the newer file wins, and the older one should be refreshed.
+Automatic cross-checks: 13 of 17 differ. Most are snapshots of different dates; the newer file wins, and the older one should be refreshed.
 
 | Topic | One file says | Another says | Result |
 |---|---|---|---|
 | Megascans archived | 400 in 8 batches (docs/STATUS.md, 5 December 2026) | 347 through batch 7 (docs/asset-catalogue.md, afternoon of 5 Dec 2026); 1,206 reported live | differ |
 | Sketchfab in the bucket | 143 models (sketchfab_picks.csv; STATUS.md says 143 models: 69 heritage scans, 30 furniture, 44 animals) | 67 files under sketchfab/scan/ (INVENTORY.md, 4 Dec 2026) | differ |
-| Mixamo | 434 rows in mixamo_clips.csv; STATUS.md says 434 clips | 19 clip + 13 pack files in the bucket (INVENTORY.md) | differ |
-| Quaternius | STATUS.md says 12 animated animals | 63 assets in the register; 63 files in INVENTORY.md | differ |
+| Mixamo register ids | 434 clips (mixamo_clips.csv) | 267 distinct MX- ids (master_register.csv; build_register.py cuts each id to 40 characters, QA check d_assets/idscheme/mixamo_clips.csv) | differ |
 | S1E01 sc02 size | 10 shots, 60 s (studio/pipeline.md) | 10 shots, runtime_s 72 (shots.json) | differ |
 | S1E01 sc03 size | 18 shots, 110 s (studio/pipeline.md) | 18 shots, runtime_s 108 (shots.json) | differ |
 | studio/episodes/s1e01_the_scribe/sc02 length | runtime_s 72 (shots.json header) | shot durations add up to 60.0 s (same file) | differ |
@@ -348,6 +350,10 @@ Automatic cross-checks: 12 of 14 differ. Most are snapshots of different dates; 
 | PR #26 | listed under "Open PRs to review" (docs/STATUS.md) | closed, merged 2026-12-05 (PR snapshot) | differ |
 | PR count | "all 25 pull requests are merged" (docs/history.md) | 38 PRs, 36 merged, closed unmerged: #36 (PR snapshot) | differ |
 | Concept rebuild wave 1 | 29 done (reported, not in a repo file) | 30 spec files: 29 CON + 1 REF (REF-0218) (concept_rebuild/specs/) | differ |
-| Locked passports | "One locked character passport per hero" (docs/PROJECT_MAP.md) | 4 locked, 8 draft, 8 none (studio/cast/*/passport.md) | differ |
+| Locked passports | "One locked character passport per hero" (docs/PROJECT_MAP.md) | 4 locked, 1 approved for limited use, 7 draft, 8 none (studio/cast/*/passport.md) | differ |
+| Mobile Trees Pack 44 licence | CC-BY 4.0, credit required, installed (world/forest/fab_asset_licences.md line 30) | no row in CREDITS.md; master_register.csv UE-Mobile_Trees_44 says 'Fab / Epic content licence' | differ |
+| Shalya on screen | approved for A02, A06, A16 (studio/cast/shalya/passport.md) | frame text names Shalya in A03, A11; @shalya in chars of no shot (teaser shots.json) | differ |
 | Megascans picks | 2,116 rows (megascans + megaplants pick CSVs) | 2,116 rows (master_register SUMMARY.md) | agree |
+| Mixamo | 434 rows in mixamo_clips.csv = 19 single clips + 415 clips inside 13 pack zips; STATUS.md says 434 clips | 19 clip + 13 pack files in the bucket (INVENTORY.md) | agree |
+| Quaternius | STATUS.md says 12 animated animals | 63 assets in the register; 63 files in INVENTORY.md | different units (animals vs files) |
 | Assets we must build | about 770 (docs/STATUS.md) | 767 planned assets (master_register SUMMARY.md) | close ("about") |

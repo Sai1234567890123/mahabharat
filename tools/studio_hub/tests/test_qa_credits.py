@@ -173,3 +173,55 @@ def test_real_repo_smoke():
     assert all(c.suite == qc.SUITE and c.status in (PASS, FAIL, WARN, SKIP) for c in checks)
     assert len({c.id for c in checks}) == len(checks)
     assert len(checks) < 2000
+
+
+# ---- round 2 regressions (accuracy audit, 11 Dec 2026) ----------------------------------------
+FAB_LOG = (
+    "﻿# Forest: Fab asset log\n\n"
+    "| Scene part | Fab listing | Listing id | Type | Licence | Status |\n"
+    "|---|---|---|---|---|---|\n"
+    "| Rocks | Mossy Rock | c0f1969a-308f-425c-9f2b-d81e59b8178e | 3D model | Fab Standard, free | installed |\n"
+    "\n"
+    "| Canopy trees | Mobile Trees Pack 44 (Tree Master) | ab02fda7-47fe-45bc-8d82-ea9c0570f324 | 10 trees | "
+    "**CC-BY 4.0: credit \"Mobile Trees Pack 44 by Tree Master (Fab)\"** | installed to /Game/Mobile_Trees_44 |\n"
+)
+
+
+def test_cc_by_pack_in_world_licence_log_must_be_credited(repo):
+    # Round 1 reported 0 credit fails while the Mobile Trees Pack 44 (CC-BY 4.0, installed, credit required per
+    # world/forest/fab_asset_licences.md) is missing from CREDITS.md: the suite only read the catalogue CSVs.
+    # The row also sits after a blank line, split off from its table header.
+    write(repo, "world/forest/fab_asset_licences.md", FAB_LOG)
+    write(repo, f"{CAT}/master_register/master_register.csv",
+          "id,name,kind,category,source,licence\nUE-Mobile_Trees_44,Mobile_Trees_44,pack,,Unreal,Fab / Epic content licence\n")
+    checks = {c.id: c for c in qc.run(repo)}
+    c = checks["c_credits/licence_log/fab_asset_licences_md/mobile_trees_pack_44"]
+    assert c.status == FAIL and c.target.endswith(":7") and "UE-Mobile_Trees_44" in c.detail
+    assert ("| Mobile Trees Pack 44 | Tree Master | https://www.fab.com/listings/ab02fda7-47fe-45bc-8d82-ea9c0570f324 | "
+            + LIC4 + " |") in c.patch
+    assert not any("mossy_rock" in k for k in checks)          # Fab Standard: no credit needed
+    assert "Mobile Trees Pack 44" in qc.patch_text(repo)
+
+
+def test_cc_by_pack_credited_passes(repo):
+    write(repo, "world/forest/fab_asset_licences.md", FAB_LOG)
+    cpath = repo / CAT / "CREDITS.md"
+    cpath.write_text(cpath.read_text(encoding="utf-8") +
+                     "\n## CC-BY Unreal / Fab assets, 1\n\n| Title | Author | Source | Licence |\n|---|---|---|---|\n"
+                     f"| Mobile Trees Pack 44 | Tree Master | https://www.fab.com/listings/ab02fda7-47fe-45bc-8d82-ea9c0570f324 | {LIC4} |\n",
+                     encoding="utf-8")
+    c = {c.id: c for c in qc.run(repo)}["c_credits/licence_log/fab_asset_licences_md/mobile_trees_pack_44"]
+    assert c.status == PASS, c.detail
+
+
+def test_listed_not_installed_cc_by_is_warn(repo):
+    write(repo, "studio/refs/library/MATRIX.md",
+          "| Listing | Asset | Price | License | URL |\n|---|---|---|---|---|\n"
+          "| Low Poly Temple | AST-1 | Free | CC-BY (credit required) | https://www.fab.com/listings/fb9e06f5-c921-48c6-baf1-7b83b7edcfda |\n")
+    c = [c for c in qc.run(repo) if "licence_log/matrix_md" in c.id][0]
+    assert c.status == WARN and "assumes 4.0" in c.detail and "(author from the listing page)" in c.patch
+
+
+def test_legacy_folders_not_scanned_for_licence_logs(repo):
+    write(repo, "archive/old/licences.md", FAB_LOG)
+    assert not any("licence_log" in c.id for c in qc.run(repo))

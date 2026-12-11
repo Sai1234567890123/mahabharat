@@ -22,9 +22,10 @@ import qa_assets  # noqa: E402
 import qa_credits  # noqa: E402
 import qa_passports  # noqa: E402
 import qa_shots  # noqa: E402
+import qa_library, qa_prompts, qa_concept_rebuild  # noqa: E402,E401
 from qa_common import FAIL, PASS, REPO, SKIP, WARN, counts  # noqa: E402
 
-SUITES = [qa_shots, qa_passports, qa_credits, qa_assets]
+SUITES = [qa_shots, qa_passports, qa_credits, qa_assets, qa_library, qa_prompts, qa_concept_rebuild]
 RESULTS = HERE / "qa_results.json"
 REPORT_REL = "docs/QA_AUDIT_REPORT.md"
 

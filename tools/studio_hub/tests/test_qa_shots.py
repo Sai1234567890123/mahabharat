@@ -238,3 +238,85 @@ def test_frame_handle_missing_from_chars_warns(tmp_path):
     write_shots(tmp_path, EP, [shot("A01", chars=["@a"], frame="Wide: @a and @b at the door.")])
     c = by_id(qa_shots.run(tmp_path))["a_shots/ep_t/A01/chars"]
     assert c.status == WARN and "@b" in c.detail and '"@a", "@b"' in c.patch
+
+
+# ---- round 2 regressions (accuracy audit, 11 Dec 2026) ----------------------------------------
+
+def _passport(repo, handle, descriptor):
+    p = repo / "studio" / "cast" / handle / "passport.md"
+    p.parent.mkdir(parents=True, exist_ok=True)
+    p.write_text(f"# @{handle} · passport v1 (draft)\n\n## Descriptor\n\n{descriptor}\n", encoding="utf-8")
+
+
+def test_extreme_wide_army_with_riding_hero_proposes_ai():
+    # S1E01 H01: the hero "rides" at the head of an army in an extreme wide. Round 1 read "rides" as an
+    # action beat and proposed 3d; decision A's crowd case (teaser A02 precedent) is ai + 3D hero composite.
+    h01 = shot("H01", chars=["@dushmanta"], camera="Extreme wide, 24mm, low angle, slow pull-back as army flows past",
+               action="King @dushmanta rides at the head of a vast royal army sweeping into a forest.",
+               frame="Low wide frame: @dushmanta stands in a golden chariot at center. Ranks of chariots and elephants.")
+    k = qa_shots.classify(h01)
+    assert k["proposed"] == "ai" and "composite" in k["reason"]
+    # a hero riding in a non-extreme framing stays 3d (S1E01 V08, the boy on the lion)
+    v08 = shot("V08", chars=["@bharata_boy"], camera="Low wide, 24mm, handheld energy tracking shot",
+               action="A fearless boy rides a full-grown lion around the hermitage.", frame="The boy rides a lion.")
+    assert qa_shots.classify(v08)["proposed"] == "3d"
+
+
+def test_route_ai_on_crowd_wide_with_hero_action_is_not_failed(tmp_path):
+    h01 = shot("H01", chars=["@dushmanta"], camera="Extreme wide, 24mm, slow pull-back", route="ai",
+               action="King @dushmanta rides at the head of a vast army.", frame="Ranks of chariots, army to the horizon.",
+               route_note="Driven from our own layout render; hero composited.")
+    write_shots(tmp_path, EP, [h01])
+    c = by_id(qa_shots.run(tmp_path))["a_shots/ep_t/H01/route"]
+    assert c.status == PASS, c.detail
+
+
+def test_missing_route_patch_note_satisfies_decision_a(tmp_path):
+    # the proposed route_note for an ai shot must itself pass the 'driven by our own render' rule once applied
+    s = shot("S01", chars=["@sage"], camera="Extreme wide, 24mm, slow push-in", frame="Wide establishing frame by a river.")
+    del s["route"]
+    write_shots(tmp_path, EP, [s])
+    c = by_id(qa_shots.run(tmp_path))["a_shots/ep_t/S01/route"]
+    assert c.status == FAIL and "'ai'" in c.detail
+    doc = qa_shots.routes_patch(tmp_path)
+    assert doc[EP]["S01"]["route"] == "ai"
+    body = json.loads(c.patch.split("\n", 1)[1])
+    assert body == doc[EP]["S01"]
+    s.update(body)
+    write_shots(tmp_path, EP, [s])
+    assert by_id(qa_shots.run(tmp_path))["a_shots/ep_t/S01/route"].status == PASS
+
+
+def test_painted_panels_reason():
+    h09 = shot("H09", camera="Painterly flash series: three painted panels, 2.4s each",
+               frame="Three separate painted still panels dissolving between.", action="Painted flashback.")
+    k = qa_shots.classify(h09)
+    assert k["proposed"] == "3d" and "painted" in k["reason"]
+
+
+def test_chars_catches_names_not_only_handles(tmp_path):
+    # teaser A03/A11 and S1E01 V12 put Shalya / Bharata on screen by name, not by @handle
+    _passport(tmp_path, "shalya", "Shalya, Karna's charioteer, an older king.")
+    _passport(tmp_path, "karna", "Karna, archer.")
+    write_shots(tmp_path, EP, [
+        shot("A03", chars=["@karna"], frame="@karna on his chariot, grey-bearded Shalya soft in the foreground."),
+        shot("A11", chars=["@karna"], frame="Low angle on @karna, Shalya's shape behind him shaking his head."),
+        shot("A18", chars=[], frame="The gold banner on Karna's chariot against the sun."),
+        shot("A19", chars=["@karna"], frame="@karna alone."),
+    ])
+    r = by_id(qa_shots.run(tmp_path))
+    for sid in ("A03", "A11"):
+        c = r[f"a_shots/ep_t/{sid}/chars"]
+        assert c.status == WARN and "Shalya (@shalya)" in c.detail, c.detail
+        assert '"@karna", "@shalya"' in c.patch
+    assert r["a_shots/ep_t/A18/chars"].status == PASS   # a possession, not the person
+    assert r["a_shots/ep_t/A19/chars"].status == PASS
+
+
+def test_runtime_detail_cites_shots_md(tmp_path):
+    p = write_shots(tmp_path, EP, [shot("A01", dur=4), shot("A02", dur=6)], runtime_s=12)
+    (p.parent / "shots.md").write_text("# T: shot cards (12 s, 2 shots)\n\nTotal: 10 s.\n", encoding="utf-8")
+    c = by_id(qa_shots.run(tmp_path))["a_shots/ep_t/_file/runtime"]
+    assert c.status == WARN
+    assert "heading says 12 s" in c.detail and "'Total:' line 3 says 10 s" in c.detail and "stale" in c.detail
+    assert '+  "runtime_s": 10,' in c.patch and "shots.md" in c.patch

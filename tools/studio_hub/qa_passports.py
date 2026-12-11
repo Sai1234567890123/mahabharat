@@ -92,7 +92,7 @@ def parse_passport(text: str) -> dict:
     lines = text.splitlines()
     h1 = next((ln for ln in lines if ln.startswith("# ")), "")
     info = {"h1": h1, "descriptor": "", "desc_line": None, "verbatim_marked": False,
-            "sections": [], "keys": [], "status": "unmarked", "family": "other", "variant_of": None}
+            "sections": [], "keys": [], "key_lines": {}, "status": "unmarked", "family": "other", "variant_of": None}
     if h1.startswith("# @"):
         info["family"] = "at"
     elif re.match(r"#\s+character passport", h1, re.I):
@@ -109,13 +109,14 @@ def parse_passport(text: str) -> dict:
         info["status"] = "draft"
     elif re.search(r"^\s*[-*]\s+\*\*approved:?\*\*", text, re.I | re.M):
         info["status"] = "approved"
-    for ln in lines:
+    for n_ln, ln in enumerate(lines, 1):
         mh = H2.match(ln)
         if mh and not ln.startswith("###"):
             info["sections"].append(_norm_section(mh.group(1)))
         mk = BOLD_KEY.match(ln)
         if mk:
             info["keys"].append(_norm_key(mk.group(1)))
+            info["key_lines"].setdefault(_norm_key(mk.group(1)), n_ln)
     # descriptor block
     start = None
     for i, ln in enumerate(lines):
@@ -171,16 +172,18 @@ def load_passports(repo: Path) -> dict[str, dict]:
     return out
 
 
-def _pipeline_drafts(repo: Path) -> set[str]:
+def _pipeline_drafts(repo: Path) -> dict[str, int]:
+    """handle -> line of studio/pipeline.md that lists it among the draft passports."""
     p = repo / "studio" / "pipeline.md"
     if not p.is_file():
-        return set()
-    out = set()
-    for ln in p.read_text(encoding="utf-8").splitlines():
+        return {}
+    out = {}
+    for n, ln in enumerate(p.read_text(encoding="utf-8").splitlines(), 1):
         if "draft passport" in ln.lower():
             seg = ln[ln.lower().index("draft passport"):]
             seg = seg.split("|", 1)[0]
-            out.update(re.findall(r"`([a-z][a-z0-9_]*)`", seg))
+            for h in re.findall(r"`([a-z][a-z0-9_]*)`", seg):
+                out.setdefault(h, n)
     return out
 
 
@@ -231,9 +234,17 @@ def check_passports(repo: Path, passports: dict[str, dict]) -> list[Check]:
                 if miss_s:
                     parts.append("missing sections: " + ", ".join(miss_s))
                 if miss_k:
-                    parts.append("missing fields: " + ", ".join(miss_k))
+                    exs = []
+                    for k in miss_k:
+                        have = sorted(m for m in fam_members[info["family"]] if k in passports[m]["key_lines"])
+                        if have:
+                            ex = passports[have[0]]
+                            exs.append(f"'- **{k.capitalize()}:** ...' as in {ex['path']} line {ex['key_lines'][k]}"
+                                       f" ({len(have)} of {len(fam_members[info['family']])} {fam_name} files have it)")
+                    parts.append("missing fields: " + ", ".join(miss_k) + ("; add " + "; ".join(exs) if exs else ""))
                 out.append(Check(SUITE, cid, path, "passport structure matches its format", WARN,
-                                 f"{'; '.join(parts)} (present in most {fam_name} files)"))
+                                 f"{'; '.join(parts)} (most {fam_name} files have these; the text is sai's call, "
+                                 "so no patch)"))
             else:
                 d = f"{fam_name} format"
                 if inherited:
@@ -249,7 +260,8 @@ def check_passports(repo: Path, passports: dict[str, dict]) -> list[Check]:
         elif st == "unused":
             out.append(Check(SUITE, cid, path, "passport status", WARN, "file marks itself NOT USED"))
         else:
-            extra = "; studio/pipeline.md lists it among the draft passports" if h in drafts_in_pipeline else ""
+            extra = (f"; studio/pipeline.md line {drafts_in_pipeline[h]} lists it among the draft passports"
+                     if h in drafts_in_pipeline else "")
             out.append(Check(SUITE, cid, path, "passport status", WARN, "no LOCKED/draft/approved status in the file" + extra))
         # H1 handle matches folder (only the @ format names the handle)
         if info["family"] == "at":
@@ -349,6 +361,26 @@ def _display_names(passports: dict) -> dict[str, set[str]]:
         m = re.match(r"([A-Z][a-z]+)", info["descriptor"])
         if m:
             out[m.group(1)].add(h)
+    return out
+
+
+# A name followed by 's usually means a possession ("Karna's chariot"), not the person on screen; these
+# nouns after the 's do put the person in frame ("Shalya's shape behind him").
+ON_SCREEN_NOUNS = ("shape", "silhouette", "figure", "face", "faces", "hand", "hands", "arm", "arms", "eyes",
+                   "back", "head", "body", "profile", "shadow", "outline", "feet", "shoulder", "shoulders")
+
+
+def named_on_screen(text: str, names: dict[str, set[str]], known: set[str]) -> list[tuple[str, list[str]]]:
+    """Display names (first word of a passport descriptor) that put a character on screen in `text`,
+    skipping names whose handles are already in `known`. Returns [(name, sorted handles)]."""
+    out = []
+    nouns = "|".join(ON_SCREEN_NOUNS)
+    for nm, hs in sorted(names.items()):
+        if hs & known:
+            continue
+        pat = rf"\b{re.escape(nm)}\b(?:(?!['’]s\b)|['’]s\s+(?:{nouns})\b)"
+        if re.search(pat, text):
+            out.append((nm, sorted(hs)))
     return out
 
 
@@ -458,41 +490,54 @@ def check_frame_prompts(repo: Path, passports: dict, shots_by_dir: dict) -> list
             prose = [(n, t) for n, t in sec_paras[s["id"]] if not DESC_LINE.match(t) and t not in shared]
             prose_text = " ".join(t for _, t in prose)
             mentioned = set(HANDLE.findall(prose_text))
-            if shots is not None and s["id"] in shots:
-                expected = {c.lstrip("@") for c in shots[s["id"]].get("chars") or [] if isinstance(c, str)}
+            shot = shots.get(s["id"]) if shots is not None else None
+            if shot is not None:
+                expected = {c.lstrip("@") for c in shot.get("chars") or [] if isinstance(c, str)}
                 source = "shots.json chars"
             else:
                 expected = set(pasted) | mentioned
                 source = "@handles in the prompt"
+            # Characters the shots.json frame text itself puts on screen without listing them in chars are
+            # reported once, by suite a (a_shots/<key>/<shot>/chars, with the chars patch). Here they only
+            # count as a note, so one omission is not counted twice.
+            a_ref = f"a_shots/{key}/{s['id']}/chars"
+            shot_frame = str(shot.get("frame") or "") if shot is not None else ""
+            in_shot_frame = set(HANDLE.findall(shot_frame)) | {
+                hs[0] for _, hs in named_on_screen(shot_frame, names, expected) if len(hs) == 1}
             # cast consistency
-            probs = []
+            probs, notes = [], []
             extra_pasted = sorted(set(pasted) - expected)
             if extra_pasted:
                 probs.append("descriptor pasted but not in " + source + ": " + ", ".join("@" + h for h in extra_pasted))
             unlisted_mentions = sorted(mentioned - expected)
-            if unlisted_mentions:
+            own = [h for h in unlisted_mentions if h not in in_shot_frame]
+            dup = [h for h in unlisted_mentions if h in in_shot_frame]
+            if own:
                 probs.append("@-mentioned in the prompt (so on screen) but not in " + source + ": "
-                             + ", ".join("@" + h for h in unlisted_mentions))
-            named = []
-            for nm, hs in sorted(names.items()):
-                if hs & (set(pasted) | expected):
-                    continue
-                if re.search(rf"\b{nm}\b(?!['’]s)", prose_text):
-                    named.append(f"{nm} (@{'/@'.join(sorted(hs))})")
-            if named:
-                probs.append("named in the prompt without a pasted descriptor: " + ", ".join(named))
+                             + ", ".join("@" + h for h in own))
+            named_hits = named_on_screen(prose_text, names, set(pasted) | expected | mentioned)
+            named_own = [(nm, hs) for nm, hs in named_hits if not (len(hs) == 1 and hs[0] in in_shot_frame)]
+            dup += [hs[0] for nm, hs in named_hits if len(hs) == 1 and hs[0] in in_shot_frame]
+            if named_own:
+                probs.append("named in the prompt without a pasted descriptor: "
+                             + ", ".join(f"{nm} (@{'/@'.join(hs)})" for nm, hs in named_own))
+            if dup:
+                notes.append("on screen but not in shots.json chars: " + ", ".join("@" + h for h in sorted(set(dup)))
+                             + f" (reported once, by {a_ref}; descriptor checked below)")
             cast_patch = ""
-            if shots is not None and s["id"] in shots and unlisted_mentions:
-                cur = [c for c in shots[s["id"]].get("chars") or [] if isinstance(c, str)]
-                new_chars = cur + ["@" + h for h in unlisted_mentions]
+            if shot is not None and own:
+                cur = [c for c in shot.get("chars") or [] if isinstance(c, str)]
+                new_chars = cur + ["@" + h for h in own]
                 cast_patch = (f"# {folder}/shots.json: shot {s['id']}\n"
                               f"-  \"chars\": {json.dumps(cur, ensure_ascii=False)},\n"
                               f"+  \"chars\": {json.dumps(new_chars, ensure_ascii=False)},")
+            ok_text = ", ".join("@" + h for h in sorted(expected)) or "no characters"
             out.append(Check(SUITE, _cid(key, sid, "_cast"), target, "prompt cast matches the shot", WARN if probs else PASS,
-                             "; ".join(probs) if probs else
-                             (", ".join("@" + h for h in sorted(expected)) or "no characters"), cast_patch))
-            # verbatim descriptors: everyone in the cast, everyone @-mentioned (on screen), everyone pasted
-            for h in sorted(expected | mentioned | set(pasted)):
+                             "; ".join(probs + notes) if probs else "; ".join([ok_text] + notes), cast_patch))
+            named_single = {hs[0] for _, hs in named_hits if len(hs) == 1}
+            # verbatim descriptors: everyone in the cast, everyone @-mentioned (on screen), everyone pasted,
+            # and (as WARN, since a plain name is a heuristic) everyone named in the prose
+            for h in sorted(expected | mentioned | set(pasted) | named_single):
                 cid = _cid(key, sid, h)
                 name = "passport descriptor pasted verbatim"
                 info = passports.get(h)
@@ -535,9 +580,18 @@ def check_frame_prompts(repo: Path, passports: dict, shots_by_dir: dict) -> list
                     while k < len(all_lines) and all_lines[k].strip() and not all_lines[k].strip().startswith("```"):
                         k += 1
                     anchor_no = k
-                why = source if h in expected else "the prompt text (@-mentioned, so on screen)"
-                out.append(Check(SUITE, cid, target, name, FAIL,
-                                 f"@{h} is in {why} but its descriptor is not in the prompt",
+                if h in expected:
+                    why, st = source, FAIL
+                elif h in mentioned:
+                    why, st = "the prompt text (@-mentioned, so on screen)", FAIL
+                else:
+                    nm = next(n for n, hs in named_hits if hs == [h])
+                    why, st = f"the prompt text by name ('{nm}', so likely on screen)", WARN
+                where = f"paste the line '@{h}: <descriptor>' after line {anchor_no} of {relpath}, text verbatim from {info['path']}"
+                if info.get("desc_line"):
+                    where += f" line {info['desc_line']}"
+                out.append(Check(SUITE, cid, target, name, st,
+                                 f"@{h} is in {why} but its {len(want.split())}-word descriptor is not in the prompt; {where}",
                                  _file_patch(relpath, all_lines, anchor_no, want_line, insert=True)))
     return out
 

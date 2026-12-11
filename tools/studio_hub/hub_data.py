@@ -576,27 +576,293 @@ def collect_blockers(repo: Path, concepts: dict, qa: dict) -> dict:
 # --------------------------------------------------------------------------------------------- 5. QA
 
 
+PATCH_MAX = 6000      # characters of one suggested patch embedded in the page (longer ones are cut, with a note)
+DETAIL_MAX = 600
+
+
+def _qa_raw(repo: Path) -> list | None:
+    data = _json(repo / "tools/studio_hub/qa_results.json", None)
+    return [x for x in data if isinstance(x, dict)] if isinstance(data, list) else None
+
+
+def _suite_titles(repo: Path) -> dict:
+    """{SUITE: {title, module}} from every tools/studio_hub/qa_*.py, read with ast (a new suite shows up by itself)."""
+    out = {}
+    for p in sorted((repo / "tools/studio_hub").glob("qa_*.py")):
+        try:
+            tree = ast.parse(_read(p))
+        except SyntaxError:
+            continue
+        vals = {}
+        for node in tree.body:
+            if isinstance(node, ast.Assign) and isinstance(node.value, ast.Constant) and isinstance(node.value.value, str):
+                for t in node.targets:
+                    if getattr(t, "id", "") in ("SUITE", "TITLE"):
+                        vals[t.id] = node.value.value
+        if vals.get("SUITE"):
+            out[vals["SUITE"]] = dict(title=vals.get("TITLE", ""), module=_rel(repo, p))
+    return out
+
+
+QA_ORDER = ("fail", "warn", "skip", "pass")
+
+
 def collect_qa(repo: Path) -> dict:
     p = repo / "tools/studio_hub/qa_results.json"
-    data = _json(p, None)
-    if not isinstance(data, list):
-        return dict(present=False, file="tools/studio_hub/qa_results.json", suites=[], rows=[], total=0,
-                    error="" if not p.exists() else "qa_results.json is not a JSON list")
+    data = _qa_raw(repo)
+    if data is None:
+        return dict(present=False, file="tools/studio_hub/qa_results.json", suites=[], rows=[], total=0, patches={},
+                    statuses=[], error="" if not p.exists() else "qa_results.json is not a JSON list")
+    titles = _suite_titles(repo)
     suites: dict = OrderedDict()
-    rows = []
-    for d in sorted((x for x in data if isinstance(x, dict)), key=lambda x: (str(x.get("suite", "")), str(x.get("id", "")))):
+    rows, patches = [], {}
+    for d in sorted(data, key=lambda x: (str(x.get("suite", "")), str(x.get("id", "")))):
         s = str(d.get("suite", "?"))
         st = str(d.get("status", "?")).lower()
-        c = suites.setdefault(s, dict(suite=s, pass_=0, fail=0, warn=0, skip=0, other=0, total=0))
+        c = suites.setdefault(s, dict(suite=s, pass_=0, fail=0, warn=0, skip=0, other=0, total=0,
+                                      title=titles.get(s, {}).get("title", ""), module=titles.get(s, {}).get("module", "")))
         k = {"pass": "pass_", "fail": "fail", "warn": "warn", "skip": "skip"}.get(st, "other")
         c[k] += 1
         c["total"] += 1
-        rows.append([s, str(d.get("id", "")), str(d.get("target", "")), str(d.get("name", "")), st,
-                     str(d.get("detail", ""))[:600], "yes" if d.get("patch") else ""])
+        cid = str(d.get("id", ""))
+        patch = str(d.get("patch") or "")
+        if patch and st != "pass":  # the page shows the suggested fix of every check that does not pass
+            patches[cid] = patch if len(patch) <= PATCH_MAX else (
+                patch[:PATCH_MAX] + f"\n... (cut at {PATCH_MAX} characters; the full patch is in qa_results.json)")
+        rows.append([s, cid, str(d.get("target", "")), str(d.get("name", "")), st,
+                     str(d.get("detail", ""))[:DETAIL_MAX], "yes" if patch else ""])
     out = [dict(v, **{"pass": v.pop("pass_")}) for v in suites.values()]
-    return dict(present=True, file="tools/studio_hub/qa_results.json", suites=out,
+    statuses = sorted({r[4] for r in rows}, key=lambda x: (QA_ORDER.index(x) if x in QA_ORDER else 9, x))
+    return dict(present=True, file="tools/studio_hub/qa_results.json", suites=out, statuses=statuses,
                 columns=["suite", "id", "target", "name", "status", "detail", "patch"], rows=rows, total=len(rows),
-                fail=sum(s["fail"] for s in out), warn=sum(s["warn"] for s in out), passed=sum(s["pass"] for s in out))
+                patches=patches, fail=sum(s["fail"] for s in out), warn=sum(s["warn"] for s in out),
+                passed=sum(s["pass"] for s in out), skip=sum(s["skip"] for s in out))
+
+
+# --------------------------------------------------------------------------------------------- 6. teaser shots + moves
+
+TEASER_DIR = "studio/episodes/ep01_arjuna_vs_karna"
+MOVES_DIR = "studio/tools/moves_automation"
+MOVE_KEYS = ("id", "folder", "name", "description", "shots", "heroes", "expected_s")
+SKIP_DIRS = {".git", "node_modules", "__pycache__", "tests", ".pytest_cache"}
+
+
+def _moves_from_map(src: str) -> list:
+    """MOVES = [dict(id=..., folder=..., shots=[...]), ...] from moves_map.py via ast; nothing is imported or run."""
+    try:
+        tree = ast.parse(src)
+    except SyntaxError:
+        return []
+    out = []
+    for node in tree.body:
+        if not (isinstance(node, ast.Assign) and any(getattr(t, "id", "") == "MOVES" for t in node.targets)):
+            continue
+        if not isinstance(node.value, (ast.List, ast.Tuple)):
+            continue
+        for e in node.value.elts:
+            if isinstance(e, ast.Call):
+                pairs = [(k.arg, k.value) for k in e.keywords]
+            elif isinstance(e, ast.Dict):
+                pairs = [(getattr(k, "value", None), v) for k, v in zip(e.keys, e.values)]
+            else:
+                continue
+            m = {}
+            for k, v in pairs:
+                if k in MOVE_KEYS:
+                    try:
+                        m[k] = ast.literal_eval(v)
+                    except (ValueError, TypeError, SyntaxError):
+                        pass
+                elif k == "checks" and isinstance(v, (ast.List, ast.Tuple)):
+                    m["checks"] = len(v.elts)
+            if m.get("id"):
+                m["id"] = str(m["id"])
+                m["folder"] = str(m.get("folder", ""))
+                m["shots"] = [str(s) for s in m.get("shots", [])]
+                m["heroes"] = [str(s) for s in m.get("heroes", [])]
+                m["expected_s"] = [float(x) for x in m.get("expected_s", []) if isinstance(x, (int, float))]
+                m.setdefault("checks", 0)
+                out.append(m)
+    return out
+
+
+def _capture_hits(repo: Path, moves: list) -> dict:
+    """{move id: [repo paths]}: capture folders (moveNN*/) and reports (reports/ or captured/<folder>.json) in the repo."""
+    hits: dict = {m["id"]: [] for m in moves}
+    stack = [repo]
+    while stack:
+        d = stack.pop()
+        try:
+            kids = sorted(d.iterdir())
+        except OSError:
+            continue
+        for p in kids:
+            if p.name in SKIP_DIRS or p.is_symlink():
+                continue
+            low = p.name.lower()
+            isdir = p.is_dir()
+            for m in moves:
+                if isdir and low.startswith(m["id"]):
+                    hits[m["id"]].append(_rel(repo, p) + "/")
+                elif not isdir and p.suffix == ".json" and p.parent.name in ("reports", "captured") and p.stem == m["folder"]:
+                    hits[m["id"]].append(_rel(repo, p))
+            if isdir:
+                stack.append(p)
+    return {k: sorted(v) for k, v in hits.items()}
+
+
+def _queue_state(job: dict) -> str:
+    st = str(job.get("state") or job.get("status") or "").lower()
+    if st:
+        return st
+    return "blocked" if job.get("blocked_reason") else "ready"
+
+
+def collect_teaser(repo: Path, qa_raw) -> dict:
+    """The 22 teaser shots and what each one waits on: a captured move, its render-queue job, its QA checks."""
+    sj = repo / TEASER_DIR / "shots.json"
+    shots_doc = _json(sj, None)
+    mm = repo / MOVES_DIR / "moves_map.py"
+    rq = repo / MOVES_DIR / "render_queue.json"
+    ck = repo / MOVES_DIR / "CHARUCO_CHECKLIST.md"
+    moves = _moves_from_map(_read(mm))
+    hits = _capture_hits(repo, moves) if moves else {}
+    for m in moves:
+        m["capture_paths"] = hits.get(m["id"], [])
+        m["capture"] = ("report" if any(p.endswith(".json") for p in m["capture_paths"]) else
+                        "folder" if m["capture_paths"] else "not filmed")
+    queue = _json(rq, None)
+    queue = queue if isinstance(queue, dict) else {}
+    job_rows = []
+    for j in queue.get("jobs", []) if isinstance(queue.get("jobs"), list) else []:
+        if not isinstance(j, dict):
+            continue
+        job_rows.append(dict(id=str(j.get("id", "")), shot=str(j.get("shot", "")), kind=str(j.get("kind", "")),
+                             route=str(j.get("route", "")), state=_queue_state(j),
+                             blocked_reason=str(j.get("blocked_reason", "") or ""),
+                             depends_on=[str(x) for x in j.get("depends_on", []) or []], benchmark=bool(j.get("benchmark")),
+                             priority=j.get("priority", 0) if isinstance(j.get("priority", 0), (int, float)) else 0,
+                             frames=j.get("frames", 0) if isinstance(j.get("frames", 0), (int, float)) else 0,
+                             notes=str(j.get("notes", "") or "")[:400], script=str(j.get("script", "") or ""),
+                             model=str(j.get("model", "") or "")))
+    if isinstance(shots_doc, dict):
+        shots_list, acts = shots_doc.get("shots", []), shots_doc.get("acts", [])
+    else:
+        shots_list, acts = (shots_doc if isinstance(shots_doc, list) else []), []
+    acts = [a for a in acts if isinstance(a, dict)]
+
+    def act_of(sid: str) -> str:
+        for a in acts:
+            if str(a.get("from", "")) <= sid <= str(a.get("to", "")):
+                return str(a.get("name", ""))
+        return ""
+
+    qa_rows = [d for d in (qa_raw or []) if "archive/" not in (str(d.get("id", "")) + " " + str(d.get("target", "")))]
+    other_ep = re.compile(r"(?<![A-Za-z0-9])s\d+e\d\d", re.I)
+    moves_by_id = {m["id"]: m for m in moves}
+    moves_by_shot: dict = {}
+    for m in moves:
+        for s in m["shots"]:
+            moves_by_shot.setdefault(s, []).append(m["id"])
+    shots = []
+    for s in shots_list:
+        if not isinstance(s, dict) or not s.get("id"):
+            continue
+        sid = str(s["id"])
+        rx = re.compile(r"(?<![A-Za-z0-9])" + re.escape(sid) + r"(?![0-9])")
+        mine = []
+        for d in qa_rows:
+            text = str(d.get("id", "")) + " " + str(d.get("target", ""))
+            if rx.search(text) and ("ep01_arjuna_vs_karna" in text or not other_ep.search(text)):
+                mine.append(d)
+        qc = Counter(str(d.get("status", "")).lower() for d in mine)
+        qa_fail = sorted(str(d.get("id", "")) for d in mine if str(d.get("status", "")).lower() == "fail")
+        qa_warn = sorted(str(d.get("id", "")) for d in mine if str(d.get("status", "")).lower() == "warn")
+        sjobs = [j for j in job_rows if j["shot"] == sid]
+        main = next((j for j in sjobs if not j["benchmark"]), sjobs[0] if sjobs else None)
+        need = moves_by_shot.get(sid, [])
+        missing = [mid for mid in need if moves_by_id[mid]["capture"] == "not filmed"]
+        blockers, waits = [], []
+        job_ok = bool(main) and main["state"] != "blocked"
+        if missing and not job_ok:
+            blockers.append("needs filmed " + ", ".join(missing))
+        elif missing:  # the job renders today (e.g. a hand-keyed proof); the filmed move replaces it later
+            waits.append("renders now; filmed " + ", ".join(missing) + " replaces the proof animation later")
+        if main and main["state"] == "blocked":
+            blockers.append("render queue: " + (main["blocked_reason"] or "blocked"))
+        elif main is None and job_rows:
+            blockers.append("no render-queue job")
+        if qa_fail:
+            blockers.append(f"{len(qa_fail)} failing QA check" + ("" if len(qa_fail) == 1 else "s"))
+        state = "blocked" if blockers else ("done" if main and main["state"] in ("done", "rendered") else "ready")
+        dur = s.get("dur", 0)
+        shots.append(dict(id=sid, act=act_of(sid), dur=dur if isinstance(dur, (int, float)) else 0,
+                          grade=str(s.get("grade", "") or ""), route=str(s.get("route", "") or "unset").lower(),
+                          chars=[str(c) for c in s.get("chars", []) or []], beat=str(s.get("beat", "") or ""),
+                          action=str(s.get("action", "") or "")[:300], camera=str(s.get("camera", "") or "")[:200],
+                          moves=need, moves_missing=missing, job=main["id"] if main else "",
+                          job_state=main["state"] if main else "none", job_kind=main["kind"] if main else "",
+                          job_reason=main["blocked_reason"] if main else "", jobs=[j["id"] for j in sjobs],
+                          qa_total=len(mine), qa_pass=qc.get("pass", 0), qa_fail=len(qa_fail), qa_warn=len(qa_warn),
+                          qa_skip=qc.get("skip", 0), qa_fail_ids=qa_fail, qa_warn_ids=qa_warn,
+                          blockers=blockers, waits=waits, state=state))
+    for m in moves:
+        m["shot_states"] = {s["id"]: s["state"] for s in shots if s["id"] in m["shots"]}
+    text = _read(ck)
+    checklist = dict(path=MOVES_DIR + "/CHARUCO_CHECKLIST.md" if ck.exists() else "",
+                     boxes=len(re.findall(r"^\s*- \[[ xX]\]", text, re.M)),
+                     ticked=len(re.findall(r"^\s*- \[[xX]\]", text, re.M)),
+                     sections=[_plain(h) for h in re.findall(r"^## (.+)$", text, re.M)])
+    inputs = ((TEASER_DIR + "/shots.json", sj.exists()), (MOVES_DIR + "/moves_map.py", mm.exists()),
+              (MOVES_DIR + "/render_queue.json", rq.exists()), ("tools/studio_hub/qa_results.json", qa_raw is not None),
+              (MOVES_DIR + "/CHARUCO_CHECKLIST.md", ck.exists()))
+    title = str(shots_doc.get("title", "")) if isinstance(shots_doc, dict) else ""
+    return dict(present=bool(shots), title=title, shots=shots,
+                acts=[dict(name=str(a.get("name", "")), first=str(a.get("from", "")), last=str(a.get("to", ""))) for a in acts],
+                moves=moves, jobs=job_rows, queue_counts=dict(sorted(Counter(j["state"] for j in job_rows).items())),
+                queue_engine=str(queue.get("engine", "")), checklist=checklist,
+                missing_inputs=[p for p, ok in inputs if not ok],
+                totals=dict(shots=len(shots), blocked=sum(s["state"] == "blocked" for s in shots),
+                            ready=sum(s["state"] == "ready" for s in shots), done=sum(s["state"] == "done" for s in shots),
+                            route_3d=sum(s["route"] == "3d" for s in shots), route_ai=sum(s["route"] == "ai" for s in shots),
+                            need_moves=sum(bool(s["moves"]) for s in shots),
+                            waiting_moves=sum(bool(s["moves_missing"]) for s in shots),
+                            qa_fail=sum(s["qa_fail"] for s in shots), moves=len(moves),
+                            moves_captured=sum(m["capture"] != "not filmed" for m in moves),
+                            runtime_s=sum(s["dur"] for s in shots)),
+                sources=[TEASER_DIR + "/shots.json", MOVES_DIR + "/moves_map.py (ast only)", MOVES_DIR + "/render_queue.json",
+                         MOVES_DIR + "/CHARUCO_CHECKLIST.md", "tools/studio_hub/qa_results.json"])
+
+
+# --------------------------------------------------------------------------------------------- 7. parva timeline
+
+
+def collect_timeline(story: dict) -> dict:
+    """18 equal-width parva bands; an episode spans its first to last chapter (as a fraction of each parva)."""
+    parvas = story.get("parvas", [])
+    pos = {p["id"]: i for i, p in enumerate(parvas)}
+    size = {p["id"]: max(1, int(p.get("chapters") or 0)) for p in parvas}
+
+    def x(ch: str) -> float:
+        b, n = ch[:3], int(ch[4:])
+        return pos[b] + (min(n, size[b]) - 1) / size[b]
+
+    items = []
+    for e in story.get("episodes", []):
+        chs = sorted(c for c in e.get("chapters", []) if c[:3] in pos and c[4:].isdigit())
+        if chs:
+            x0 = min(x(c) for c in chs)
+            x1 = max(x(c) + 1 / size[c[:3]] for c in chs)
+        else:
+            ps = [pos[p] for p in e.get("parvas", []) if p in pos]
+            if not ps:
+                continue
+            x0, x1 = min(ps) + 0.15, max(ps) + 0.85
+        items.append(dict(key=e["key"], code=e["code"], title=e["title"], state=e["state"], kind=e["kind"],
+                          season=e["season"], x0=round(x0, 4), x1=round(max(x1, x0 + 0.08), 4), parvas=e.get("parvas", [])))
+    return dict(parvas=[dict(id=p["id"], number=p["number"], name=p["name"], chapters=p["chapters"],
+                             episodes=len(p["episodes"])) for p in parvas],
+                items=items, seasons=sorted({i["season"] for i in items}))
 
 
 # --------------------------------------------------------------------------------------------- all
@@ -630,5 +896,7 @@ def collect(repo: Path) -> dict:
     qa = collect_qa(repo)
     blockers = collect_blockers(repo, concepts, qa)
     _link_tasks(story, blockers)
-    return dict(story=story, concepts=concepts, assets=assets, blockers=blockers, qa=qa, prs=prs,
-                snapshot_notes=snap.get("notes", []))
+    teaser = collect_teaser(repo, _qa_raw(repo))
+    timeline = collect_timeline(story)
+    return dict(story=story, concepts=concepts, assets=assets, blockers=blockers, qa=qa, prs=prs, teaser=teaser,
+                timeline=timeline, snapshot_notes=snap.get("notes", []))

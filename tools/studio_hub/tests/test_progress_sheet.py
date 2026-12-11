@@ -75,7 +75,7 @@ def test_counts_match_independent_reads(sheet):
     cat = REPO / "studio/refs/asset-catalogue"
     with open(cat / "megascans_picks.csv", encoding="utf-8-sig", newline="") as f:
         ms = sum(1 for _ in csv.DictReader(f))
-    assert f"of {ms:,} (batch" in sheet
+    assert f"of {ms:,} megascans_picks.csv rows (batch" in sheet
 
     teaser = json.loads((REPO / "studio/episodes/ep01_arjuna_vs_karna/shots.json").read_text())
     n = len(teaser["shots"])

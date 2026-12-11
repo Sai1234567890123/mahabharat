@@ -239,6 +239,39 @@ def smooth(X, fs, cutoff=6.0, method="butter"):
     return out.reshape(shp)
 
 
+def smooth_phased(X, fs, base_cutoff, segments=(), ramp_s=0.08):
+    """zero-phase Butterworth whose cutoff changes along the take: base_cutoff everywhere, `cutoff` inside each
+    segment (start, stop, cutoff) with a smoothstep ramp of ramp_s at both ends (later segments win where they
+    overlap). Holds get a low cutoff (less jitter), releases and impacts a high one (the snap survives). Each distinct
+    cutoff is run over the whole take once (zero phase, no edge lag) and the frames are blended between the two
+    nearest cutoffs, in log frequency. Returns (smoothed copy, per-frame cutoff (F,))."""
+    X = np.asarray(X, float)
+    F = X.shape[0]
+    c = np.full(F, float(base_cutoff))
+    r = max(1, int(round(ramp_s * fs)))
+    idx = np.arange(F)
+    for s, e, cut in segments:
+        s, e = int(max(0, s)), int(min(F, e))
+        if e <= s:
+            continue
+        u = np.clip(np.minimum((idx - (s - r)) / r, ((e - 1 + r) - idx) / r), 0, 1)
+        w = u * u * (3 - 2 * u)
+        c = c + (float(cut) - c) * w
+    levels = sorted(set(np.round(c, 4).tolist()) | {float(base_cutoff)})
+    if len(levels) > 8:                                  # ramps make many levels: keep the corner ones
+        levels = sorted(set([float(base_cutoff)] + [float(cut) for *_, cut in segments]))
+    if len(levels) == 1:
+        return smooth(X, fs, cutoff=levels[0]), c
+    nyq = 0.5 * fs * 0.95
+    versions = np.stack([smooth(X, fs, cutoff=min(L, nyq)) for L in levels])
+    lg = np.log(np.asarray(levels))
+    lc = np.log(np.clip(c, levels[0], levels[-1]))
+    j = np.clip(np.searchsorted(lg, lc) - 1, 0, len(levels) - 2)
+    u = ((lc - lg[j]) / np.maximum(lg[j + 1] - lg[j], 1e-12)).reshape((-1,) + (1,) * (X.ndim - 1))
+    out = versions[j, idx] * (1 - u) + versions[j + 1, idx] * u
+    return out, c
+
+
 def resample(X, src_fps, dst_fps):
     """linear resample along frames (60 fps capture -> 24 fps project). Returns the new array."""
     X = np.asarray(X, float)
@@ -640,6 +673,17 @@ def aim_directions(X):
         out[b] = _unit(point(X, c) - point(X, a))
     out["neck"] = _unit(point(X, "ear_c") - point(X, "sh_c"))
     return out
+
+
+def root_yaw(X, smooth_frames=5):
+    """(F,) heading of the hips about Z in degrees, unwrapped: 0 when the hip line (right hip -> left hip) points along
+    +X, as at the start of a take in the hero frame (facing -Y). A short moving average keeps hip wobble off the root."""
+    v = point(X, "left_hip") - point(X, "right_hip")
+    a = np.unwrap(np.arctan2(v[:, 1], v[:, 0]))
+    if smooth_frames > 1 and len(a) > smooth_frames:
+        k = np.ones(smooth_frames) / smooth_frames
+        a = np.convolve(np.pad(a, smooth_frames // 2, mode="edge"), k, mode="valid")[:len(v)]
+    return np.degrees(a)
 
 
 def local_rotations(Q):

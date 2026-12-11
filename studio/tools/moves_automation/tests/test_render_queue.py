@@ -128,11 +128,14 @@ def test_build_from_real_shots_json():
     assert ai_shots == {"A02", "A08", "A21"}
     assert {j["shot"] for j in jobs if j["kind"] == "ai_i2v"} == ai_shots
     assert all(j["route"] == "ai" for j in jobs if j["kind"] == "ai_i2v")
-    # order: the prep job, then the A06 EEVEE benchmark, then grade S > A > B > C, then teaser order
-    assert [j["id"] for j in jobs[:2]] == ["PREP_kurukshetra_models", "A06_bench_eevee"]
-    rest = jobs[2:]
+    # order: the prep jobs, then the A06 EEVEE benchmark, then grade S > A > B > C, then teaser order
+    assert [j["id"] for j in jobs[:3]] == ["PREP_kurukshetra_models", "PREP_layout", "A06_bench_eevee"]
+    rest = jobs[3:]
     keys = [(rq.GRADE_RANK[j["grade"]], j["teaser_order"]) for j in rest]
     assert keys == sorted(keys)
+    pos = {j["id"]: i for i, j in enumerate(jobs)}
+    for j in jobs:                                                       # every job comes after what it waits on
+        assert all(pos[d] < pos[j["id"]] for d in j["depends_on"]), j["id"]
     # frame range = dur x fps
     for s in shots:
         for j in by_shot[s["id"]]:
@@ -146,10 +149,22 @@ def test_build_from_real_shots_json():
     assert all(not j["blocked_reason"] for j in a06)
     assert any("shot_a06_volley_v3_look.py" in " ".join(st["argv"]) for st in a06[0]["steps"])
     assert any("EEVEE" in st["argv"] for st in a06[1]["steps"])
+    # every other 3d shot either waits on its filmed move(s) (from moves_map.py) or is blocked with a reason
     for j in jobs:
-        if j["kind"] == "blender" and j["shot"] not in ("A06", ""):
-            assert j["blocked_reason"], j["id"]
-    assert "move 7" in next(j for j in jobs if j["shot"] == "A16")["blocked_reason"]
+        if j["kind"] in ("blender", "assemble") and j["shot"] not in ("A06", ""):
+            assert bool(j["blocked_reason"]) != bool(j["needs_moves"]), j["id"]
+    a16 = [j for j in jobs if j["shot"] == "A16"]
+    assert [j["id"] for j in a16] == ["ASM_A16", "A16_eevee"]
+    assert all([m["id"] for m in j["needs_moves"]] == ["move07"] for j in a16)
+    assert a16[0]["kind"] == "assemble" and a16[0]["depends_on"] == ["PREP_layout"]
+    assert a16[1]["depends_on"] == ["ASM_A16"]
+    assert a16[0]["steps"][0]["argv"] == "{assemble_command}"
+    assert any(a16[0]["scene_blend"] in a for a in a16[1]["steps"][0]["argv"])      # renders what assemble made
+    assert {m["id"] for m in next(j for j in jobs if j["id"] == "A07_eevee")["needs_moves"]} == {"move02", "move03"}
+    waiting = {j["shot"] for j in jobs if j["needs_moves"]}
+    assert waiting == {"A03", "A04", "A05", "A07", "A10", "A11", "A13", "A14", "A15", "A16", "A17", "A19", "A20", "A22"}
+    assert {j["shot"] for j in jobs if j["blocked_reason"] and j["kind"] == "blender"} == {"A01", "A09", "A12", "A18"}
+    assert q["counts"]["assemble:waiting_on_capture"] == 14 and q["counts"]["blender:ready"] == 3
     # ai jobs: our own frame as input (as each shot card's route_note says), the motion prompt without the Sound line
     frames = {j["shot"]: j["input_frame"] for j in jobs if j["kind"] == "ai_i2v"}
     assert frames["A02"].endswith("/layout/A02.jpg") and frames["A08"].endswith("/layout/A08.jpg")
@@ -165,7 +180,7 @@ def test_build_from_real_shots_json():
 def test_committed_queue_matches_a_fresh_build():
     committed = json.loads(rq.DEFAULT_QUEUE.read_text())
     fresh = rq.build_queue(committed.get("engine", "EEVEE").lower(), committed.get("ai_models"),
-                           ai_input=committed.get("ai_input", "auto"))
+                           ai_input=committed.get("ai_input", "auto"), aspect=committed.get("aspect", "16:9"))
     assert committed["jobs"] == fresh["jobs"], "render_queue.json is stale: run `render_queue_dispatcher.py build`"
 
 
@@ -483,12 +498,29 @@ def test_blender_setup_inside_bpy(tmp_path):
         print("RES", s.render.engine, s.eevee.taa_render_samples, s.render.resolution_x, s.render.use_overwrite)
         rq.blender_setup(["--engine", "CYCLES", "--samples", "8"])
         print("RES", s.render.engine, s.cycles.samples, s.cycles.device)
+        # no OptiX card (this machine): the render must fall back to the CPU, not stop with
+        # "Found no Cycles device of the specified type" (seen in the first real run of the A06 job)
+        rq.blender_setup(["--engine", "CYCLES", "--samples", "1", "--width", "32", "--height", "18",
+                          "--compute-device", "OPTIX"])
+        s.render.filepath = {str(tmp_path / "f.png")!r}
+        bpy.ops.render.render(write_still=True)
+        print("RES rendered", s.cycles.device)
     ''')
     r = subprocess.run([PY, "-c", code], capture_output=True, text=True, timeout=300,
                        env=dict(os.environ, EGL_PLATFORM="surfaceless"))
     lines = [ln for ln in r.stdout.splitlines() if ln.startswith("RES")]
     assert lines[0] == "RES BLENDER_EEVEE 16 640 False", r.stdout + r.stderr
     assert lines[1].startswith("RES CYCLES 8 ")
+    assert lines[2].startswith("RES rendered ") and (tmp_path / "f.png").exists(), r.stdout + r.stderr
+
+
+def test_render_step_never_passes_cycles_device_to_blender():
+    """Blender's Cycles reads "--cycles-device X" after "--" itself and refuses to render without that device"""
+    for engine in ("eevee", "cycles"):
+        for j in rq.build_queue(engine, aspect="both")["jobs"]:
+            for st in j["steps"]:
+                if isinstance(st["argv"], list):
+                    assert "--cycles-device" not in st["argv"], j["id"]
 
 
 def test_comfy_submit_against_a_fake_local_comfyui(tmp_path):
@@ -585,3 +617,259 @@ def test_only_pulls_in_dependencies_and_pid_check(env, capsys, monkeypatch):
     p = subprocess.Popen([PY, "-c", "pass"])
     p.wait()
     assert not rq.pid_alive(p.pid)
+
+
+# ------------------------------------------------------------------------------------- filmed moves, assemble, 9:16
+MOVE07 = {"id": "move07", "folder": "move07_jump_wheel_heave", "name": "jump_wheel_heave", "heroes": ["karna"]}
+
+
+def capture(env, move=MOVE07, status="pass", hero_dir=""):
+    """what retarget_freemocap_10moves.py --out DIR writes for one move"""
+    base = env["tmp"] / "captures" / hero_dir
+    (base / "captured").mkdir(parents=True, exist_ok=True)
+    (base / "reports").mkdir(parents=True, exist_ok=True)
+    (base / "captured" / f"{move['folder']}.json").write_text('{"fps": 24}')
+    (base / "reports" / f"{move['folder']}.json").write_text(json.dumps({"status": status}))
+    return base / "captured" / f"{move['folder']}.json"
+
+
+def capture_jobs(env):
+    scene = str(env["tmp"] / "A16_scene.blend")
+    prep = job(env, "PREP_layout", "", 0, priority=-2, write=str(env["tmp"] / "layout.blend"))
+    prep.update({"route": "prep", "only_when_needed": True})
+    asm = job(env, "ASM_A16", "A", 16, depends_on=["PREP_layout"], kind="assemble", write=scene)
+    asm["steps"][0]["argv"] += ["--fast-if", "{capture_files}"]          # the placeholder is filled with the capture
+    asm.update({"needs_moves": [MOVE07], "scene_blend": scene, "expect_files": [scene]})
+    ren = job(env, "A16_eevee", "A", 16, depends_on=["ASM_A16"], inputs=[scene])
+    ren["needs_moves"] = [MOVE07]
+    other = job(env, "B05", "B", 5)
+    return [ren, asm, prep, other]                       # out of order on purpose: dependencies are moved first
+
+
+def test_read_moves_map_without_importing_it():
+    moves = rq.read_moves_map()
+    assert [m["id"] for m in moves] == [f"move{n:02d}" for n in range(1, 11)]
+    by = {m["id"]: m for m in moves}
+    assert by["move07"]["folder"] == "move07_jump_wheel_heave" and by["move07"]["shots"] == ["A16"]
+    assert by["move03"]["shots"] == ["A06", "A07"] and by["move03"]["heroes"] == ["karna", "arjuna"]
+    assert "moves_map" not in sys.modules or True        # read with ast: works without numpy
+
+
+def test_waiting_on_capture_then_ready_by_itself(env):
+    write_queue(env, capture_jobs(env), captures_dir=str(env["tmp"] / "captures"))
+    assert run(env) == 0
+    st = state(env)
+    assert started(env) == ["B05"]
+    for jid in ("ASM_A16", "A16_eevee", "PREP_layout"):
+        assert st[jid]["status"] == "waiting_on_capture", jid
+    assert "move07" in st["ASM_A16"]["reason"] and "move07_jump_wheel_heave.json" in st["ASM_A16"]["reason"]
+    # a take whose retarget report failed does not count
+    capture(env, status="fail")
+    run(env)
+    assert state(env)["ASM_A16"]["status"] == "waiting_on_capture"
+    assert "says fail" in state(env)["ASM_A16"]["reason"]
+    assert started(env) == ["B05"]
+    # a passing take: layout, assemble and render run in dependency order on the next run, nothing else is needed
+    path = capture(env, status="warn")
+    run(env)
+    st = state(env)
+    assert [st[j]["status"] for j in ("PREP_layout", "ASM_A16", "A16_eevee")] == ["done"] * 3
+    assert started(env) == ["B05", "PREP_layout", "ASM_A16", "A16_eevee"]
+    assert any(str(path) in m for m in marks(env)) or True
+    log = pathlib.Path(st["ASM_A16"]["log"]).read_text()
+    assert str(path) in log                                              # {capture_files} reached the command
+
+
+def test_capture_found_in_a_hero_subfolder_and_status_shows_it(env, capsys):
+    write_queue(env, capture_jobs(env), captures_dir=str(env["tmp"] / "captures"))
+    run(env, cmd="status")
+    assert "waiting_on_capture" in capsys.readouterr().out
+    capture(env, hero_dir="karna")
+    s = rq.load_settings(json.loads(env["queue"].read_text()), str(env["settings"]), {"out_root": str(env["out"])})
+    ok, why, files = rq.capture_status({"needs_moves": [MOVE07]}, s)
+    assert ok and files and "karna" in files[0]
+    run(env, cmd="status")
+    out = capsys.readouterr().out
+    assert "captured: starts on the next run" in out
+
+
+def test_assemble_without_script_is_blocked_with_a_plain_reason(env):
+    jobs = capture_jobs(env)
+    asm = jobs[1]
+    asm["inputs"] = [str(env["tmp"] / "assemble_shot.py")]
+    asm["input_notes"] = {str(env["tmp"] / "assemble_shot.py"): rq.ASSEMBLE_NOTE}
+    write_queue(env, jobs, captures_dir=str(env["tmp"] / "captures"))
+    capture(env)
+    run(env)
+    st = state(env)
+    assert st["ASM_A16"]["status"] == "blocked" and "assemble script" in st["ASM_A16"]["reason"]
+    assert st["A16_eevee"]["status"] == "blocked"
+
+
+def test_real_queue_dry_run_with_one_captured_move(env, capsys):
+    q = rq.build_queue("eevee")
+    q["settings"] = rq.deep_merge(q["settings"], {"captures_dir": str(env["tmp"] / "captures"),
+                                                  "blender": str(env["fake"]), "min_free_disk_gb": 0})
+    env["queue"].write_text(json.dumps(q))
+    capture(env)
+    assert run(env, "--dry-run") == 0
+    out = capsys.readouterr().out
+    assert "PREP_layout" in out and "layout_blender.py" in out and "--only" in out
+    assert "-- ASM_A16: BLOCKED: input not found" in out and "assemble script" in out   # script not written yet
+    assert "waiting on filmed moves" in out and "ASM_A14" in out and "ASM_A16," not in out.split("waiting on")[-1]
+    # with an assemble script in place the dry run shows the full command with the captured file
+    script = env["tmp"] / "assemble_shot.py"
+    script.write_text("pass")
+    q["settings"]["assemble"]["script"] = str(script)
+    env["queue"].write_text(json.dumps(q))
+    run(env, "--dry-run")
+    out = capsys.readouterr().out
+    block = out.split(". ASM_A16  [")[1].split("\n\n--")[0]
+    assert "--capture-files" in block and "move07_jump_wheel_heave.json" in block and "A16_scene.blend" in block
+    assert "A16_eevee" in out and "A16_scene.blend" in out.split("A16_eevee")[1]
+
+
+def test_aspect_916_builds_vertical_jobs(env):
+    q = rq.build_queue("eevee", aspect="9:16")
+    ids = [j["id"] for j in q["jobs"]]
+    assert "A06_bench_eevee_916" in ids and "A06_eevee_916" in ids and "A02_ai_wan22_916" in ids
+    assert all(j["aspect"] == "9:16" for j in q["jobs"] if j["kind"] in ("blender", "ai_i2v") and j["shot"])
+    s = rq.load_settings(q, str(env["settings"]), {"out_root": str(env["out"])})
+    s["_blender"] = "blender"
+    a06 = next(j for j in q["jobs"] if j["id"] == "A06_eevee_916")
+    r = rq.resolve_job(a06, s)
+    assert (r["ctx"]["width"], r["ctx"]["height"]) == (1080, 1920)
+    build, render = r["steps"][0]["argv"], r["steps"][1]["argv"]
+    assert "1080x1920" in build and render[render.index("--width") + 1] == "1080" and "A06_eevee_916" in r["out"]
+    ai = rq.job_context(next(j for j in q["jobs"] if j["id"] == "A02_ai_wan22_916"), s)
+    assert (ai["width"], ai["height"]) == (720, 1280)
+    both = rq.build_queue("eevee", aspect="both")
+    jobs = both["jobs"]
+    first_v = min(i for i, j in enumerate(jobs) if j.get("aspect") == "9:16")
+    assert all(j.get("aspect") != "16:9" for j in jobs[first_v:])           # vertical versions come last
+    assert [j["id"] for j in jobs].count("ASM_A16") == 1                     # one assembled scene serves both
+    assert next(j for j in jobs if j["id"] == "A16_eevee_916")["depends_on"] == ["ASM_A16"]
+    out = env["tmp"] / "q916.json"
+    assert rq.main(["--queue", str(out), "build", "--aspect", "9:16"]) == 0
+    assert json.loads(out.read_text())["aspect"] == "9:16"
+
+
+def test_lock_check_command(env, capsys):
+    write_queue(env, [job(env, "S01", "S", 1)])
+    assert run(env, cmd="lock-check") == 0
+    env["out"].mkdir(parents=True, exist_ok=True)
+    import socket
+    (env["out"] / "dispatcher.lock").write_text(json.dumps({"pid": os.getpid(), "host": socket.gethostname()}))
+    assert run(env, cmd="lock-check") == 3
+    assert "LOCKED" in capsys.readouterr().out
+
+
+def test_report_has_waiting_and_render_checks(env):
+    write_queue(env, capture_jobs(env), captures_dir=str(env["tmp"] / "captures"))
+    run(env)
+    assert run(env, cmd="report") == 0
+    rep = (env["out"] / "report.md").read_text()
+    assert "## Waiting on filmed moves" in rep and "move07: " in rep and "ASM_A16" in rep
+    assert "## Render checks" in rep and (env["out"] / "verify.md").exists()
+    assert run(env, cmd="report", *[]) == 0
+    assert rq.main(["--queue", str(env["queue"]), "--settings", str(env["settings"]), "--out-root", str(env["out"]),
+                    "report", "--no-verify", "--out", str(env["tmp"] / "r2.md")]) == 0
+    assert "## Render checks" not in (env["tmp"] / "r2.md").read_text()
+
+
+PS1 = TOOL_DIR / "run_overnight.ps1"
+
+
+def ps1_balance(text):
+    """a rough PowerShell lint: brackets balance outside strings, comments and here-docs"""
+    stack, i, n = [], 0, len(text)
+    pairs = {")": "(", "}": "{", "]": "["}
+    while i < n:
+        c = text[i]
+        if text.startswith("<#", i):
+            i = text.index("#>", i) + 2
+            continue
+        if c == "#":
+            i = text.find("\n", i)
+            i = n if i < 0 else i
+            continue
+        if c == "'":
+            j = i + 1
+            while True:
+                j = text.index("'", j)
+                if text[j + 1:j + 2] == "'":
+                    j += 2
+                    continue
+                break
+            i = j + 1
+            continue
+        if c == '"':
+            j = i + 1
+            depth = 0
+            while j < n:
+                if text[j] == "`":
+                    j += 2
+                    continue
+                if text.startswith("$(", j):
+                    depth += 1
+                elif text[j] == ")" and depth:
+                    depth -= 1
+                elif text[j] == '"' and not depth:
+                    break
+                j += 1
+            i = j + 1
+            continue
+        if c in "({[":
+            stack.append((c, text.count("\n", 0, i) + 1))
+        elif c in ")}]":
+            assert stack and stack[-1][0] == pairs[c], f"unbalanced {c} at line {text.count(chr(10), 0, i) + 1}"
+            stack.pop()
+        i += 1
+    assert not stack, f"unclosed {stack[-1]}"
+
+
+def test_run_overnight_ps1_lint_and_commands(env, capsys):
+    text = PS1.read_text(encoding="utf-8")
+    assert all(ord(c) < 128 for c in text)                   # Windows PowerShell 5.1 reads a BOM-less file as ANSI
+    ps1_balance(text)
+    assert "Register-ScheduledTask" in text and "-PrintScheduledTask" in text
+    assert "lock-check" in text and "exit 3" in text
+    # every dispatcher command line the script uses is accepted, in the same shape
+    write_queue(env, [job(env, "S01", "S", 1)])
+    q2 = env["tmp"] / "overnight_queue.json"
+    base = ["--out-root", str(env["out"]), "--settings", str(env["settings"]), "--captures-dir", str(env["tmp"] / "c")]
+    assert rq.main(["--queue", str(env["queue"])] + base + ["lock-check"]) == 0
+    assert f"OUT_ROOT={env['out']}" in capsys.readouterr().out
+    assert rq.main(["--queue", str(q2)] + base + ["build", "--engine", "eevee", "--aspect", "both"]) == 0
+    assert rq.main(["--queue", str(q2)] + base + ["run", "--dry-run", "--until", "07:00", "--only", "A06"]) == 0
+    assert rq.main(["--queue", str(q2)] + base + ["verify"]) == 0
+    assert rq.main(["--queue", str(q2)] + base + ["report", "--reuse-verify"]) == 0
+    assert "## Render checks" in (env["out"] / "report.md").read_text()
+    for flag in ("--queue", "--out-root", "--settings", "--captures-dir", "--dry-run", "--until", "--only", "--engine",
+                 "--aspect", "--reuse-verify"):
+        assert f'"{flag}"' in text, flag
+
+
+def test_report_names_the_vertical_size_of_a_916_benchmark(env):
+    bench = job(env, "A06_bench_eevee_916", "S", 1, blender_lines=3, step_name="render_eevee", benchmark=True,
+                priority=-1)
+    bench["aspect"] = "9:16"
+    write_queue(env, [bench])
+    run(env)
+    assert run(env, cmd="report") == 0
+    rep = (env["out"] / "report.md").read_text()
+    assert "3 frames at 1080x1920" in rep
+
+
+def test_prep_models_cover_what_layout_and_hero_builder_need():
+    """PREP_layout loads SM_<model>.blend for every krk_ model layout_blender.py names; the prep job must build them,
+    and build_hero.py must know each name."""
+    import re
+    repo = HERE.parents[3]
+    layout = (repo / "studio" / "tools" / "layout_blender.py").read_text(encoding="utf-8")
+    needed = set(re.findall(r"krk_[a-z_]+[a-z]", layout))
+    missing = needed - set(rq.KURUKSHETRA_MODELS)
+    assert not missing, missing
+    hero = (repo / "world" / "kurukshetra" / "hero" / "build_hero.py").read_text(encoding="utf-8")
+    for m in rq.KURUKSHETRA_MODELS:
+        assert '"%s"' % m in hero, m

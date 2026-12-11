@@ -101,7 +101,10 @@ def by_id(checks):
 
 def test_duplicates(repo):
     c = by_id(qa.run(repo))
-    assert c["d_assets/dup/master_register.csv/id"].status == FAIL
+    # round 2: the register's duplicate ids all come from the MX- truncation, which d_assets/idscheme reports;
+    # counted once there, referenced here
+    reg = c["d_assets/dup/master_register.csv/id"]
+    assert reg.status == PASS and "d_assets/idscheme/mixamo_clips.csv" in reg.detail
     assert c["d_assets/dup/05_assets.csv/asset_id"].status == FAIL
     assert c["d_assets/dup/megascans_picks.csv/listing_id"].status == PASS
 
@@ -167,7 +170,8 @@ def test_references(repo):
 def test_unreferenced_and_tokens(repo):
     c = by_id(qa.run(repo))
     assert c["d_assets/unreferenced/polyhaven_picks.csv"].status == PASS        # aarfontein_dusk_2k.exr token
-    assert c["d_assets/unreferenced/sketchfab_picks.csv"].status == WARN
+    sk = c["d_assets/unreferenced/sketchfab_picks.csv"]
+    assert sk.status == PASS and sk.detail.startswith("info:") and "not used" in sk.detail   # informational only
 
 
 def test_summary(repo):
@@ -202,3 +206,36 @@ def test_real_repo_smoke():
     assert checks and len(checks) < 2000
     assert all(c.suite == qa.SUITE and c.status in (PASS, FAIL, WARN, SKIP) for c in checks)
     assert len({c.id for c in checks}) == len(checks)
+
+
+# ---- round 2 regressions (accuracy audit, 11 Dec 2026) ----------------------------------------
+
+def test_register_duplicate_not_from_truncation_still_fails(repo):
+    reg = repo / qa.REG
+    lines = reg.read_text(encoding="utf-8").splitlines()
+    hdr, first = lines[0], next(l for l in lines[1:] if l.startswith("MS-"))
+    reg.write_text("\n".join(lines + [first]) + "\n", encoding="utf-8")
+    c = by_id(qa.run(repo))["d_assets/dup/master_register.csv/id"]
+    assert c.status == FAIL and first.split(",")[0] in c.detail
+
+
+def test_mixamo_patch_is_a_real_diff(repo):
+    c = by_id(qa.run(repo))["d_assets/idscheme/mixamo_clips.csv"]
+    assert "-    add(id=\"MX-\"" in c.patch and "[:40]" in c.patch and "all unique" in c.patch
+
+
+def test_trellis_mesh_detail_cites_evidence_and_generator(repo):
+    p = repo / LIB / "05_assets.csv"
+    p.write_text(p.read_text(encoding="utf-8").rstrip("\n") +
+                 "\nAST-0090,Chariot,,/Game/Hastinapur/Trellis/hst_arjuna_chariot/SM_hst_arjuna_chariot,,\n"
+                 "AST-0091,Column,,/Game/Hastinapur/Trellis/hst_column_x/SM_hst_column_x,,\n", encoding="utf-8")
+    (repo / "world/kurukshetra").mkdir(parents=True, exist_ok=True)
+    (repo / "world/kurukshetra/PLAN.md").write_text("| hst_arjuna_chariot | Hero car |\n", encoding="utf-8")
+    (repo / LIB / "build_prod_db.py").write_text(
+        '"unreal_asset_path": "/Game/Hastinapur/Trellis/hst_column_x/SM_hst_column_x",\n', encoding="utf-8")
+    c = by_id(qa.run(repo))
+    built = c["d_assets/refs/game/Game_Hastinapur_Trellis_hst_arjuna_chariot_SM_hst_arjuna_chariot"]
+    assert built.status == FAIL and "world/kurukshetra/PLAN.md line 1" in built.detail and "'arjuna_chariot'" in built.patch
+    unknown = c["d_assets/refs/game/Game_Hastinapur_Trellis_hst_column_x_SM_hst_column_x"]
+    assert unknown.status == FAIL and "may never have been built" in unknown.detail
+    assert "studio/refs/library/build_prod_db.py line 1" in unknown.detail

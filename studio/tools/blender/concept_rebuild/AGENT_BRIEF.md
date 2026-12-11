@@ -122,3 +122,12 @@ Per target: id, auto pass x/y, vs_target_cell (and old_vs_reel), one line on wha
 - Keep glow_falloff strength around 1 to 1.6 (5+ blows out), thin emissive bolts at w >= 0.12 under ink + posterize.
 - QA (`qa_concept_rebuild.py`) fails a spec with more than 8 checklist items or a VISUAL key that is not a
   visual=True item: keep 5 to 8 items, and put notes about lowered mins in a `#` comment, not in VISUAL.
+
+## Traps found in wave 8 (12 Dec)
+- `k.light_rays` returns a list: tag each element. Aimed at the camera it blows out into a blob.
+- `k.fern_card` default rot lays it flat: use `rot=(0, 0, z)` to stand it up. `k.cyl` rims are capped discs (use `k.torus`).
+- `k.cyl` with `rot` then `obj.scale` skews: bake the rotation first. `world_sky(glow_size=...)` above 0.015 gives a huge pale sun.
+- Chariot decks hide heroes: `krk_arjuna_chariot` deck z ~1.07 with panels to 2.2-2.8 m; `krk_rank_chariot` deck z ~2.4
+  under a canopy. Put the hero at the near rail and frame from near-side with a longer lens, or stand him on the ground.
+- `k.hero("krishna")` renders warm skin and a red/saffron costume; re-skin if the shot needs blue skin.
+- `k.hero(..., tag_name=)` tags the rig directly. Ink-hatch materials are emission-only and ignore lights.

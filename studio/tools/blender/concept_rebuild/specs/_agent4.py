@@ -715,3 +715,54 @@ def trishul(k, base, h, m, name="trishul"):
                                               (x + sx * h * 0.07, y, zt + h * 0.15)], [0.05, 0.04, 0.0], m, up=(0, 1, 0)))
     P.append(k.sphere(name + "_knot", 0.05, (x, y, zt - h * 0.08), m, seg=10, scale=(1, 1, 1.4)))
     return k.join(P, name)
+
+
+def lathe_pillar(k, loc, h, m, name="lathe"):
+    """Hoysala lathe-turned bell pillar: square plinth, stacked turned discs/bells, square bracket capital"""
+    x, y, z = loc
+    P = [k.box(name + "_plinth", (0.9, 0.9, 0.4), (x, y, z + 0.2), m)]
+    prof = [(0.36, 0.0), (0.27, 0.15), (0.34, 0.1), (0.22, 0.6), (0.3, 0.15), (0.4, 0.25), (0.3, 0.15), (0.22, 0.9),
+            (0.26, 0.1), (0.36, 0.3), (0.26, 0.1), (0.2, 0.6), (0.42, 0.2), (0.52, 0.25)]
+    zz = z + 0.4
+    sc = (h - 0.4) / sum(p[1] for p in prof)
+    for i, (r, dh) in enumerate(prof):
+        P.append(k.cyl(f"{name}_s{i}", r, dh * sc, (x, y, zz), m, seg=24, r2=prof[min(i + 1, len(prof) - 1)][0]))
+        zz += dh * sc
+    P.append(k.box(name + "_bracket", (1.2, 1.2, 0.25), (x, y, zz + 0.12), m))
+    return k.join(P, name)
+
+
+def gopuram(k, loc, s, m, storeys=8, name="gopuram", face=0.0):
+    """Dravidian gateway tower: base block, receding storeys with cornices and kudu niches, barrel-vault crown,
+    kalasha finials. s = metres per unit (s=1: 24 m wide, ~48 m tall)"""
+    P = [k.box(f"{name}_base", (24 * s, 12 * s, 10 * s), (0, 0, 5 * s), m),
+         k.box(f"{name}_door", (5 * s, 12.4 * s, 8 * s), (0, 0, 4 * s), k.mat(name + "_dark", (0.01, 0.008, 0.006), rough=0.9))]
+    z = 10 * s
+    for i in range(storeys):
+        f = 1 - i / (storeys + 2)
+        hh = 4.2 * s
+        P.append(k.box(f"{name}_t{i}", (22 * s * f, 10 * s * f, hh), (0, 0, z + hh / 2), m))
+        P.append(k.box(f"{name}_c{i}", (23 * s * f, 11 * s * f, 0.5 * s), (0, 0, z + hh), m))
+        for j in range(-2, 3):        # kudu niches / pilasters on the front face
+            P.append(k.box(f"{name}_n{i}_{j}", (1.4 * s * f, 0.6 * s, hh * 0.6), (j * 4.2 * s * f, -5 * s * f - 0.2 * s, z + hh * 0.5), m))
+        z += hh
+    P.append(k.cyl(f"{name}_vault", 2.6 * s, 10 * s, (-5 * s, 0, z + 1.6 * s), m, rot=(0, 90, 0)))
+    for j in range(5):
+        P.append(k.cyl(f"{name}_kal{j}", 0.35 * s, 2.4 * s, (-4 * s + j * 2 * s, 0, z + 3.6 * s), m, r2=0.05))
+    g = k.join(P, name)
+    g.location = loc
+    g.rotation_euler = (0, 0, math.radians(face))
+    return g
+
+
+def flower_meadow(k, center, extent, n, m, r=(0.04, 0.09), seed=0, name="flowers"):
+    """small pale flower heads scattered just above the ground (one mesh)"""
+    import bmesh
+    from mathutils import Matrix
+    rnd = random.Random(seed)
+    bm = bmesh.new()
+    cx, cy = center
+    for _ in range(n):
+        p = Vector((cx + rnd.uniform(-extent[0], extent[0]), cy + rnd.uniform(-extent[1], extent[1]), rnd.uniform(0.15, 0.5)))
+        bmesh.ops.create_icosphere(bm, subdivisions=1, radius=rnd.uniform(*r), matrix=Matrix.Translation(p))
+    return k.mesh_obj(name, bm, m)

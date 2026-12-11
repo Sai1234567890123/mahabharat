@@ -412,3 +412,81 @@ def garuda(k, loc, span=14.0, face=0.0, pitch=20.0, bank=0.0, flap=0.25, name="g
     o.location = loc
     o.rotation_euler = (math.radians(pitch), math.radians(bank), math.radians(face))
     return o
+
+
+# ------------------------------------------------------------------ wave 8 helpers (CON-0033..0035, REF-0015..0017)
+def gopuram(k, loc, w=14.0, d=8.0, h=40.0, tiers=9, m=None, m_dark=None, face=0.0, name="gopuram", seed=0):
+    """Dravidian gateway tower: tall plinth with a dark doorway, stacked shrinking storeys each ringed with small
+    kudu niches, barrel-vault crown (shala) with a row of kalasha finials"""
+    rnd = random.Random(seed)
+    P = []
+    base_h = h * 0.2
+    P.append(k.box(name + "_base", (w, d, base_h), (0, 0, base_h / 2), m))
+    if m_dark is not None:
+        P.append(k.box(name + "_door", (w * 0.22, 0.3, base_h * 0.75), (0, -d / 2 - 0.05, base_h * 0.375), m_dark))
+    z = base_h
+    th = h * 0.68 / tiers
+    for i in range(tiers):
+        f = 1 - 0.55 * i / tiers
+        ww, dd = w * f, d * (1 - 0.35 * i / tiers)
+        P.append(k.box(name + f"_t{i}", (ww, dd, th * 0.7), (0, 0, z + th * 0.35), m))
+        P.append(k.box(name + f"_c{i}", (ww * 1.04, dd * 1.06, th * 0.18), (0, 0, z + th * 0.79), m))
+        n = max(3, int(ww / 2.2))
+        for j in range(n):
+            x = -ww / 2 + ww * (j + 0.5) / n
+            P.append(k.box(name + f"_k{i}_{j}", (ww / n * 0.5, 0.5, th * 0.45), (x, -dd / 2 - 0.2, z + th * 0.35),
+                           m_dark if (m_dark is not None and j % 2) else m))
+        z += th
+    P.append(k.cyl(name + "_shala", d * 0.28, w * 0.5, (-w * 0.25, 0, z + d * 0.12), m, rot=(0, 90, 0), seg=16))
+    for j in range(7):
+        x = -w * 0.21 + w * 0.42 * j / 6
+        P.append(k.sphere(name + f"_kal{j}", 0.35 * w / 14, (x, 0, z + d * 0.42), m, seg=8, scale=(1, 1, 1.4)))
+    o = k.join(P, name)
+    o.location = loc
+    o.rotation_euler = (0, 0, math.radians(face))
+    return o
+
+
+def hip_roof(k, loc, w, d, wall_h, roof_h, m_wall, m_roof, face=0.0, name="roof", eave=1.2):
+    """Kerala-style pavilion: walls + steep hipped tiled roof with a ridge beam along local X"""
+    P = [k.box(name + "_walls", (w, d, wall_h), (0, 0, wall_h / 2), m_wall)]
+    from mathutils import Matrix
+    r = k.cyl(name + "_hip", 1.0, roof_h, (0, 0, wall_h), m_roof, seg=4, r2=0.3, smooth=False)
+    r.data.transform(Matrix.Rotation(math.radians(45), 4, "Z"))
+    r.scale = ((w / 2 + eave) * 1.414, (d / 2 + eave) * 1.414, 1)
+    P.append(r)
+    P.append(k.box(name + "_ridge", (w * 0.55, 0.25, 0.25), (0, 0, wall_h + roof_h), m_roof))
+    o = k.join(P, name)
+    o.location = loc
+    o.rotation_euler = (0, 0, math.radians(face))
+    return o
+
+
+def limb(k, p0, p1, p2, m, r=0.06, name="limb"):
+    """tapered two-segment arm (upper arm p0->p1, forearm p1->p2) with a hand ball"""
+    P = []
+    for j, (a, b, rr) in enumerate(((p0, p1, r), (p1, p2, r * 0.8))):
+        a, b = Vector(a), Vector(b)
+        c = k.cyl(name + f"_s{j}", rr, (b - a).length, (0, 0, 0), m, seg=10, r2=rr * 0.85)
+        c.location = a
+        c.rotation_euler = (b - a).normalized().to_track_quat("Z", "Y").to_euler()
+        P.append(c)
+        P.append(k.sphere(name + f"_j{j}", rr * 0.95, tuple(b), m, seg=10))
+    P.append(k.sphere(name + "_hand", r * 1.2, tuple(Vector(p2) + (Vector(p2) - Vector(p1)).normalized() * r), m, seg=10,
+                      scale=(1, 1, 1.3)))
+    return k.join(P, name)
+
+
+def leaves(k, center, spread, n=80, colors=((0.55, 0.06, 0.03), (0.8, 0.3, 0.05), (0.7, 0.45, 0.08)), size=0.12, seed=0,
+           name="leaves"):
+    """drifting autumn leaves: small tumbling quads in crimson/orange/amber"""
+    rnd = random.Random(seed)
+    mats = [k.mat(f"{name}_m{i}", c, 0.6) for i, c in enumerate(colors)]
+    out = []
+    for i in range(n):
+        p = Vector(center) + Vector([rnd.uniform(-s, s) for s in spread])
+        s = size * rnd.uniform(0.7, 1.3)
+        q = k.plane(f"{name}{i}", s, s * 0.6, tuple(p), rnd.choice(mats),
+                    rot=(rnd.uniform(0, 180), rnd.uniform(0, 180), rnd.uniform(0, 180)))
+        out.append(q)
+    return k.join(out, name)

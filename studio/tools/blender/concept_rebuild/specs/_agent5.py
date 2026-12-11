@@ -504,3 +504,26 @@ def register_poses3(k):
 
     for fn in (namaste,):
         k.POSES[fn.__name__] = fn
+
+
+# ----------------------------------------------------------------------------------------------- wave 8 helpers
+def no_hero_subsurf():
+    """drop the hero bodies' render subsurf (same as _agent3.no_hero_subsurf): keeps a hero scene ~1.4 GB"""
+    for o in bpy.data.objects:
+        for md in getattr(o, "modifiers", []):
+            if md.type == "SUBSURF" and o.name.split("_")[0] in ("ARJUNA", "KARNA", "KRISHNA"):
+                md.render_levels = 0
+
+
+def rocks(k, center, spread, n, r=(0.6, 1.6), m=None, seed=0, name="rock", flat=0.6):
+    """displaced boulders half-buried around center (same as _agent3.rocks)"""
+    import random
+    rnd = random.Random(seed)
+    out = []
+    for i in range(n):
+        rr = rnd.uniform(*r)
+        p = (center[0] + rnd.uniform(-spread[0], spread[0]), center[1] + rnd.uniform(-spread[1], spread[1]), center[2])
+        o = k.sphere(f"{name}{i}", rr, p, m, seg=12, scale=(1, rnd.uniform(0.7, 1.2), flat))
+        k.displace(o, rr * 0.35, rr * 0.8, seed + i)
+        out.append(o)
+    return out

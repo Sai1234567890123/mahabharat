@@ -551,3 +551,17 @@ def reskin_hero(h, m):
         o.data.materials.clear(); o.data.materials.append(m)
         for p in o.data.polygons:
             p.material_index = 0
+
+
+# ------------------------------------------------------------------------------------------------- wave 8 poses
+def _p_arms_wide(h):
+    """defiant open stance: both arms flung wide and a little raised, palms open to the front, chin up"""
+    from moves import arm
+    h.move("foot_ik.L", (0.12, 0, 0)); h.move("foot_ik.R", (-0.12, 0, 0))
+    arm(h, "L", (1.0, -0.15, 0.2), (1.0, -0.25, 0.3), (1.0, -0.3, 0.35))
+    arm(h, "R", (1.0, -0.15, 0.2), (1.0, -0.25, 0.3), (1.0, -0.3, 0.35))
+    h.fingers("L", 5, spread=25); h.fingers("R", 5, spread=25)
+    h.turn("head", "X", 8)
+
+
+k.POSES["arms_wide"] = _p_arms_wide

@@ -297,3 +297,62 @@ def feather_wing(k, root, side, span=3.0, m=None, n=11, seed=0, tatter=0.3, name
         P.append(k.ribbon(f"{name}{side}_{i}", pts, [w * span / 3.0 for w in (0.35, 0.55, 0.45, 0.04)], m, up=(0, 1, 0.2)))
     o = k.join(P, f"{name}{side}")
     return o
+
+
+def strata_mat(name, c1, c2, c3=None, scale=1.2, distort=6.0, rough=0.9, bump=0.4, axis="Z"):
+    """striated sandstone: wave-texture bands along axis, broken up by noise (Badami cliffs)"""
+    import bpy
+    m = bpy.data.materials.new(name)
+    m.use_nodes = True
+    nt = m.node_tree
+    b = nt.nodes["Principled BSDF"]
+    b.inputs["Roughness"].default_value = rough
+    tc = nt.nodes.new("ShaderNodeTexCoord")
+    wv = nt.nodes.new("ShaderNodeTexWave")
+    wv.bands_direction = axis
+    wv.inputs["Scale"].default_value = scale
+    wv.inputs["Distortion"].default_value = distort
+    wv.inputs["Detail"].default_value = 6
+    nt.links.new(tc.outputs["Object"], wv.inputs["Vector"])
+    r = nt.nodes.new("ShaderNodeValToRGB")
+    r.color_ramp.elements[0].color = (*c1, 1)
+    r.color_ramp.elements[1].color = (*c2, 1)
+    if c3 is not None:
+        e = r.color_ramp.elements.new(0.5); e.color = (*c3, 1)
+    nt.links.new(wv.outputs["Fac"], r.inputs["Fac"])
+    nt.links.new(r.outputs["Color"], b.inputs["Base Color"])
+    bp = nt.nodes.new("ShaderNodeBump"); bp.inputs["Strength"].default_value = bump
+    nt.links.new(wv.outputs["Fac"], bp.inputs["Height"])
+    nt.links.new(bp.outputs["Normal"], b.inputs["Normal"])
+    return m
+
+
+def rockcut_pillar(k, loc, h=4.0, w=0.7, m=None, name="rcp"):
+    """Chalukyan rock-cut pillar: square plinth, square shaft with an octagonal mid band, fluted cushion capital,
+    flaring bracket arms under the beam. loc = base centre."""
+    x, y, z = loc
+    P = [k.box(name + "_plinth", (w * 1.25, w * 1.25, h * 0.12), (x, y, z + h * 0.06), m),
+         k.box(name + "_shaft_lo", (w, w, h * 0.3), (x, y, z + h * 0.27), m),
+         k.cyl(name + "_band", w * 0.6, h * 0.16, (x, y, z + h * 0.42), m, seg=8),
+         k.box(name + "_shaft_hi", (w * 0.9, w * 0.9, h * 0.14), (x, y, z + h * 0.65), m),
+         k.sphere(name + "_cushion", w * 0.62, (x, y, z + h * 0.79), m, seg=16, scale=(1, 1, 0.55)),
+         k.box(name + "_abacus", (w * 1.1, w * 1.1, h * 0.05), (x, y, z + h * 0.87), m)]
+    for i in range(8):
+        a = i * math.pi / 4
+        P.append(k.cyl(f"{name}_flute{i}", w * 0.08, h * 0.1, (x + math.cos(a) * w * 0.55, y + math.sin(a) * w * 0.55, z + h * 0.74),
+                       m, seg=6))
+    for sx in (-1, 1):
+        br = k.box(f"{name}_br{sx}", (w * 1.0, w * 0.6, h * 0.08), (x + sx * w * 0.6, y, z + h * 0.92), m)
+        br.rotation_euler = (0, math.radians(sx * -18), 0)
+        P.append(br)
+    return k.join(P, name)
+
+
+def lathe(k, loc, profile, m, seg=32, name="lathe"):
+    """lathe-turned column from a list of (z, r) points: stacked tapered cylinders (Hoysala pillars)"""
+    x, y, z0 = loc
+    P = []
+    for i in range(len(profile) - 1):
+        (za, ra), (zb, rb) = profile[i], profile[i + 1]
+        P.append(k.cyl(f"{name}_{i}", ra, max(zb - za, 0.005), (x, y, z0 + za), m, seg=seg, r2=rb))
+    return k.join(P, name)

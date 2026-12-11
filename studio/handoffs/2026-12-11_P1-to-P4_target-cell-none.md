@@ -9,3 +9,6 @@ originals are not mounted, which is true in every cloud container since 11 Dec. 
 
 Ask: accept `None` as a valid TARGET_CELL (maybe as a warning: "no target cell, originals not mounted"), and add the
 concept-rebuild suite to `qa_baseline.json` once it does. No P1 file needs to change.
+
+Also: the same `shape` check fails specs with 9 or 10 checklist items ("brief: 5 to 8"). Fifteen wave 6-7 specs have
+9-10 items. P1 has told builders to keep to 8 from wave 8 on; a warning instead of a failure for 9-10 would also do.

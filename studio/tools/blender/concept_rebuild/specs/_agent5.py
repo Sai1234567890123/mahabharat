@@ -488,3 +488,19 @@ def bracket(k, name, center, size, cam_loc, m, w=0.04):
     o = k.join(parts, name)
     o.visible_shadow = False
     return o
+
+
+# ----------------------------------------------------------------------------------------------- wave 6 helpers
+def register_poses3(k):
+    """wave-6 poses"""
+
+    def namaste(h):
+        """palms pressed together before the chest (anjali / namaste), head slightly bowed"""
+        from moves import arm
+        for s in "LR":
+            arm(h, s, (0.3, -0.35, -0.88), (-0.62, -0.55, 0.55), (-0.25, -0.3, 0.92))
+        h.fingers("L", 5); h.fingers("R", 5)
+        h.turn("head", "X", 10)
+
+    for fn in (namaste,):
+        k.POSES[fn.__name__] = fn

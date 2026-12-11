@@ -481,3 +481,73 @@ def bolt(p0, p1, n=14, amp=0.6, width=0.12, color=(0.7, 0.9, 1.0), strength=30, 
     o = k.join(P, name)
     o.visible_shadow = False
     return o
+
+
+# ------------------------------------------------------------------------------------------------- wave 7 poses
+def _p_palm_thrust(h):
+    """astra release: right arm driven straight out to his side-front, palm open, left fist drawn back at the hip"""
+    from moves import arm
+    h.move("torso", (0, 0, -0.18))
+    h.move("foot_ik.L", (0.3, 0.25, 0)); h.move("foot_ik.R", (-0.3, -0.25, 0))
+    h.turn("chest", "Z", -20, keep=True)
+    arm(h, "R", (0.75, -0.6, 0.15), (0.75, -0.6, 0.15), (0.8, -0.5, 0.35))
+    arm(h, "L", (0.4, 0.4, -0.75), (0.1, -0.7, -0.3), (0.0, -0.8, -0.2))
+    h.fingers("R", 5, spread=25); h.fingers("L", 85)
+    h.turn("head", "Z", -25)
+
+
+def _p_kneel_bow_aloft(h):
+    """one knee down, torso upright, left arm raising a tall bow high, right hand low at the thigh"""
+    from moves import arm
+    k.POSES["kneel"](h)
+    arm(h, "L", (0.35, -0.55, 0.75), (0.15, -0.75, 0.65), (0.05, -1.0, 0.1))
+    arm(h, "R", (0.3, -0.1, -0.95), (0.2, -0.6, -0.75), (0.1, -0.7, -0.6))
+    h.fingers("L", 85); h.fingers("R", 30)
+    h.turn("head", "X", -15)
+
+
+def _p_uppercut(h):
+    """launch of a rising uppercut: right fist driven straight up overhead, left fist pulled to the ribs, knees bent"""
+    from moves import arm
+    h.move("torso", (0, -0.1, -0.3))
+    h.move("foot_ik.L", (0.3, -0.3, 0)); h.move("foot_ik.R", (-0.3, 0.3, 0))
+    h.turn("chest", "X", -15, keep=True)
+    arm(h, "R", (0.2, -0.3, 0.95), (0.05, -0.2, 1.0), (0.0, -0.2, 1.0))
+    arm(h, "L", (0.4, 0.3, -0.8), (0.2, -0.9, 0.3), (0.1, -0.9, 0.3))
+    h.fingers("R", 90); h.fingers("L", 90)
+    h.turn("head", "X", -25)
+
+
+for _f in (_p_palm_thrust, _p_kneel_bow_aloft, _p_uppercut):
+    k.POSES[_f.__name__[3:]] = _f
+
+
+def ink_splats(center, spread, n=30, r=(0.05, 0.6), m=None, seed=0, name="ink", face_to=(0, -1, 0)):
+    """flat 2D ink-blot splatter: clusters of thin discs facing face_to (from center)"""
+    rnd = random.Random(seed)
+    c = Vector(center)
+    P = []
+    for i in range(n):
+        p = c + Vector([rnd.uniform(-s, s) for s in spread])
+        rr = rnd.uniform(*r)
+        for j in range(rnd.randint(1, 5)):
+            q = p + Vector((rnd.uniform(-1.6, 1.6) * rr, 0, rnd.uniform(-1.6, 1.6) * rr))
+            d = k.disc(f"{name}{i}_{j}", rr * (1.0 if j == 0 else rnd.uniform(0.12, 0.4)), (0, 0, 0), m, seg=20)
+            d.location = q
+            d.rotation_euler = (Vector(face_to) - c).to_track_quat("Z", "Y").to_euler()
+            P.append(d)
+    o = k.join(P, name)
+    o.visible_shadow = False
+    return o
+
+
+def reskin_hero(h, m):
+    """put one material on every mesh the hero rig deforms (skinned meshes are not always its children)"""
+    objs = [o for o in h.rig.children_recursive if o.type == "MESH"]
+    objs += [o for o in bpy.data.objects if o.type == "MESH" and any(md.type == "ARMATURE" and md.object == h.rig for md in o.modifiers)]
+    for o in set(objs):
+        if o.name.startswith("WGT"):
+            continue
+        o.data.materials.clear(); o.data.materials.append(m)
+        for p in o.data.polygons:
+            p.material_index = 0

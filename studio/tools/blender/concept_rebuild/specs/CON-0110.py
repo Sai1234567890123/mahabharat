@@ -19,7 +19,7 @@ CHECKLIST = [
     dict(item="Low heroic angle", src="camera_plan", cam=dict(z_max=1.5, pitch_min=5)),
     dict(item="Obsidian black, molten gold rim, fiery orange, ember red; graphic cel look", src="lighting_plan palette / art_style", visual=True),
 ]
-VISUAL = {7: "partial: obsidian cosmos, molten-gold chariot, gold/silver wheel rings, fiery ember streaks and a blazing arrow tip read as cosmic cel war; GATE FAIL: Arjuna (deck floor z~1.07 behind the near wheel) stays mostly hidden by the wheel and car rail from every low angle tried, so the bow-draw silhouette does not read"}
+VISUAL = {7: "partial: obsidian cosmos, molten-gold chariot, gold/silver wheel rings, fiery ember streaks and a blazing arrow tip read as cosmic cel war; fix: camera swung to the side (still low, z 1.45) and Arjuna moved to the near rear of the deck, so he now reads at full draw under the canopy, but the frame is busy and he stays small against the chariot; red cloud mass reads more ember than slate"}
 
 
 def build(k):
@@ -42,7 +42,7 @@ def build(k):
     k.tag(team, "chariot")
     # Arjuna at full draw on the deck, arrow pointing ahead (+X)
     f = bpy.context.scene.frame_current
-    h = k.hero("arjuna", (0.0, -0.3, 1.07), face=0, pose_name="bow_full_draw", scale=1.1)
+    h = k.hero("arjuna", (-0.75, -0.55, 1.07), face=0, pose_name="bow_full_draw", scale=1.2)
     bow = Bow.gandiva(); bow.attach(h); bow.draw_to(moves.bow_string_point(h), f)
     k.tag(bow.obj, "arjuna")
     bpy.context.view_layer.update()
@@ -50,7 +50,7 @@ def build(k):
     d = (grip - sp).normalized()
     tip = grip + d * 0.35
     k.tag(k.arrow(tuple(sp), tuple(tip), r=0.008, m=k.mat("shaft", (0.4, 0.28, 0.14)), head_m=k.emission("tip_m", (1, 0.7, 0.2), 30)), "arrow_fire")
-    cam = (3.6, -4.6, 1.1)
+    cam = (1.2, -7.0, 1.45)
     k.tag(k.halo(tuple(tip), 0.28, color=(1.0, 0.55, 0.1), strength=14, face_to=cam, rays=10, name="tip_flare"), "arrow_fire")
     for i in range(4):
         pts = [tip + Vector((-0.12 * t, 0, 0.02 * math.sin(t + i))) for t in range(7)]
@@ -62,7 +62,7 @@ def build(k):
         c = (1.0, side * 1.28, 0.9)
         if side > 0:
             k.tag(k.torus(f"wheel_ring{side}", 0.9, 0.05, c, k.emission(f"wr_m{side}", col, 15), rot=(90, 0, 0), seg=96, minor=8), "wheel_glow")
-        k.tag(k.torus(f"wheel_glow{side}", 0.9, 0.16, c, k.glow_falloff(f"wd_m{side}", col, 2.5, 1.6), rot=(90, 0, 0), seg=96, minor=10), "wheel_glow")
+        k.tag(k.torus(f"wheel_glow{side}", 0.9, 0.08, c, k.glow_falloff(f"wd_m{side}", col, 2.5, 1.6), rot=(90, 0, 0), seg=96, minor=6), "wheel_glow")
     k.light("AREA", (1.0, -2.5, 0.2), color=(1.0, 0.45, 0.1), energy=600, size=2, target=(-1.4, 0, 1.5))
     # molten gold rim from behind, cool fill
     k.light("AREA", (-2, 5, 5), color=(1.0, 0.7, 0.3), energy=5000, size=3, target=(0.7, 0, 2.3))
@@ -71,5 +71,5 @@ def build(k):
     k.tag(A.embers((-1, 0, 2.5), (6, 4, 3), n=420, color=(1.0, 0.4, 0.08), strength=25, seed=5, streak=0.5, dirn=(-1, 0, 0.3)), "embers")
     k.tag(A.speed_lines((-8, 0, 3), n=40, spread=(5, 4), length=(3, 7), dirn=(-1, 0, 0.05), color=(1.0, 0.8, 0.5), strength=3, seed=1), "embers")
     k.light("AREA", (0, 40, 2), color=(1.0, 0.35, 0.08), energy=4e4, size=30, target=(0, 70, 30))
-    k.camera(cam, (0.6, 0, 2.5), lens=24)
+    k.camera(cam, (-0.2, 0, 2.3), lens=30)
     k.post(bloom=0.7, posterize=10, ink=0.9, saturation=1.2, contrast=12, vignette=0.35)

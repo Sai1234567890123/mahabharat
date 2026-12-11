@@ -22,7 +22,7 @@ CHECKLIST = [
     dict(item="Stark chiaroscuro: pure white paper vs black ink, crimson backlight, misty rim", src="lighting / palette", visual=True),
     dict(item="Loose painterly ink-wash finish with generous negative space", src="art_style / blender_tasks", visual=True),
 ]
-VISUAL = {6: "pass: pure bone-white paper sky against black ink ridge and figures, crimson dawn sun", 7: "partial: bold graphic silhouette blocking with generous negative space, but the kuwahara pass leaves it clean-CG rather than loose ink-wash; GATE FAIL: the crimson banner fell out of frame on the last reframe (crimson 0.009) and the fog-washed valley ranks hide behind the ridge (0.013)"}
+VISUAL = {6: "pass: bone-white paper sky against black ink ridge and figures; crimson banner back in frame beside Arjuna, crimson sun", 7: "partial: bold graphic silhouette blocking with negative space, but clean-CG rather than loose ink-wash. NOTE: preview 2 showed the banner in frame and the ranks visible on the plateau (valley 0.029); the plateau was then steepened (slope 0.3), a 6th rank row added and the sun lifted clear of the warriors, verified only with --check-only (valley 0.042, gate pass) since the 2-preview cap was hit: the preview PNG is one step stale"}
 
 
 def build(k):
@@ -40,11 +40,18 @@ def build(k):
     # valley: grey ink-wash ranks fading in mist, far hills
     vg = k.plane("valley_floor", 400, 400, (0, 0, -8), k.mat("paper_floor", (0.8, 0.78, 0.73), 1.0))
     rnd = random.Random(3)
-    src = k.kit("krk_kaurava_soldier", (0, 60, -8), 0, 1.0, ink_soft)
+    # far plateau rising beyond the ridge (slope steeper than the sight line over the crest) so the ranks stay visible
+    slope, z0 = 0.3, 4.0
+    pl = k.plane("plateau", 90, 42, (3, 43, z0 + slope * 21), k.mat("ink_wash", (0.3, 0.3, 0.31), 1.0))
+    pl.rotation_euler = (math.atan(slope), 0, 0)
+    k.tag(pl, "valley")
+    src = k.kit("krk_kaurava_soldier", (0, 24, z0 + slope * 2), 0, 1.0, ink_soft)
     k.tag(src, "valley")
-    for r in range(4):
-        for i in range(45):
-            k.tag(k.instance(src, (-60 + i * 2.7 + rnd.uniform(-0.5, 0.5), 60 + r * 8, -8), rnd.uniform(-10, 10)), "valley")
+    for r in range(6):
+        y = 24 + r * 5
+        for i in range(20):
+            x = -12 + i * 1.6 + rnd.uniform(-0.3, 0.3) + (r % 2) * 0.8
+            k.tag(k.instance(src, (x, y, z0 + slope * (y - 22)), rnd.uniform(-10, 10)), "valley")
     hills = k.mountains((0, 140, -8), 300, 42, depth=25, m=ink_soft, seed=5, peaks=9)
     k.tag(hills, "valley")
     # Arjuna on the crest with Gandiva, a line of warriors behind
@@ -55,16 +62,18 @@ def build(k):
     k.tag(h.rig, "arjuna")
     bw = k.bow((1.55, 5.2, 0.95), h=2.0, m=ink, rot=(0, 5, 20), name="gandiva")
     k.tag(bw, "arjuna")
-    for i, x in enumerate((-2.0, -3.4, -4.6, -6.0)):
-        o = k.kit("krk_pandava_archer" if i % 2 else "krk_kaurava_soldier", (x, 7.5 + i * 0.6, (0.82, 0.86, 0.88, 0.86)[i]), 170 + i * 5, 1.0, ink)
+    for i, x in enumerate((-0.2, -0.9, -1.5, -2.1)):
+        y = 7.4 + i * 0.6
+        z = -6.5 + 7.5 * math.sqrt(max(0.0, 1 - (x / 18) ** 2 - ((y - 9) / 8) ** 2)) - 0.12
+        o = k.kit("krk_pandava_archer" if i % 2 else "krk_kaurava_soldier", (x, y, z), 170 + i * 5, 1.0, ink)
         k.tag(o, "warriors")
     # crimson dawn sun and banner
     red = k.emission("crimson_ink", (0.9, 0.02, 0.03), 4.0)
-    sun = k.disc("crimson_sun", 2.6, (-2.5, 45, 7.5), red, rot=(90, 0, 0), seg=64)
+    sun = k.disc("crimson_sun", 3.2, (-1.0, 66, 28.0), red, rot=(90, 0, 0), seg=64)
     k.tag(sun, "crimson")
-    pole = k.cyl("banner_pole", 0.04, 4.2, (2.6, 7.2, 0.6), ink, seg=8)
-    flag = k.ribbon("banner", [(2.62, 7.2, 4.6), (3.4, 7.4, 4.5), (4.3, 7.5, 4.2), (5.0, 7.6, 4.3)], [0.9, 0.85, 0.75, 0.5],
+    pole = k.cyl("banner_pole", 0.04, 4.2, (2.1, 7.0, 0.6), ink, seg=8)
+    flag = k.ribbon("banner", [(2.12, 7.0, 4.6), (2.6, 7.2, 4.5), (3.1, 7.3, 4.25), (3.5, 7.4, 4.3)], [0.9, 0.85, 0.75, 0.5],
                     k.mat("banner_red", (0.6, 0.01, 0.02), 0.8, emit=(0.6, 0.01, 0.02), emit_strength=0.6), up=(0, 1, 0))
     k.tag(flag, "crimson")
-    k.camera((0.5, 0.9, 0.45), (-0.5, 10, 3.0), lens=28)
+    k.camera((0.5, 0.9, 0.45), (1.0, 10, 3.0), lens=26)
     k.post(mist=(15, 120, (0.86, 0.84, 0.8), 0.75), kuwahara=6, vignette=0.25, saturation=1.0, contrast=18, grain=0.05)

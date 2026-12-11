@@ -678,3 +678,40 @@ def jali_mat(name, color=(0.7, 0.5, 0.26), scale=6.0, hole=0.32, rough=0.8):
     nt.links.new(bs.outputs[0], mx.inputs[1]); nt.links.new(tr.outputs[0], mx.inputs[2])
     nt.links.new(mx.outputs[0], out.inputs["Surface"])
     return m
+
+
+def spectral_mat(name, color=(0.0, 0.9, 1.0), strength=6.0, base=0.12, blend=0.25):
+    """translucent astral-projection skin: transparent body with a bright fresnel rim (outline glow)"""
+    import bpy
+    m = bpy.data.materials.new(name)
+    nt = m.node_tree
+    nt.nodes.clear()
+    out = nt.nodes.new("ShaderNodeOutputMaterial")
+    lw = nt.nodes.new("ShaderNodeLayerWeight"); lw.inputs["Blend"].default_value = blend
+    mr = nt.nodes.new("ShaderNodeMapRange"); mr.inputs["To Min"].default_value = base
+    nt.links.new(lw.outputs["Facing"], mr.inputs["Value"])
+    em = nt.nodes.new("ShaderNodeEmission"); em.inputs["Color"].default_value = (*color[:3], 1)
+    em.inputs["Strength"].default_value = strength
+    tr = nt.nodes.new("ShaderNodeBsdfTransparent")
+    mix = nt.nodes.new("ShaderNodeMixShader")
+    nt.links.new(mr.outputs["Result"], mix.inputs[0]); nt.links.new(tr.outputs[0], mix.inputs[1]); nt.links.new(em.outputs[0], mix.inputs[2])
+    nt.links.new(mix.outputs[0], out.inputs["Surface"])
+    try:
+        m.surface_render_method = "BLENDED"
+    except AttributeError:
+        pass
+    return m
+
+
+def trishul(k, base, h, m, name="trishul"):
+    """upright trident: shaft, cross-bar, three prongs (outer ones curving out), damaru knot"""
+    x, y, z = base
+    P = [k.cyl(name + "_shaft", 0.025 * h / 2.6, h * 0.82, (x, y, z), m, seg=8)]
+    zt = z + h * 0.82
+    P.append(k.box(name + "_bar", (h * 0.18, 0.03, 0.04), (x, y, zt), m))
+    P.append(k.cyl(name + "_mid", 0.02, h * 0.18, (x, y, zt), m, seg=6, r2=0.002))
+    for sx in (-1, 1):
+        P.append(k.ribbon(name + f"_p{sx}", [(x + sx * h * 0.09, y, zt), (x + sx * h * 0.11, y, zt + h * 0.07),
+                                              (x + sx * h * 0.07, y, zt + h * 0.15)], [0.05, 0.04, 0.0], m, up=(0, 1, 0)))
+    P.append(k.sphere(name + "_knot", 0.05, (x, y, zt - h * 0.08), m, seg=10, scale=(1, 1, 1.4)))
+    return k.join(P, name)

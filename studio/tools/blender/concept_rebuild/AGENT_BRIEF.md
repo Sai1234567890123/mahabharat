@@ -110,3 +110,15 @@ Per target: id, auto pass x/y, vs_target_cell (and old_vs_reel), one line on wha
 - Bloom + posterize bands big glows into rainbow rings in anime style.
 - Wait on a build by PID (`kill -0`), not `pgrep -f "build.py X"` (it matches itself).
 - The 4-core, 15 GB box OOM-killed builds with 5 agents; keep one rigged hero per scene and 2 render slots.
+
+## Traps found in wave 7 (12 Dec)
+- check.py fix: a tag that mixes solids and see-through glows now keeps whichever pass covers more (it used to
+  keep only the glows). Still best to give glows their own tag.
+- `k.displace` on a scaled object multiplies the push by the scale: bake the scale into the mesh first.
+- `k.arch` adds thickness upward from the arc, so a camera below a bridge deck can't see who stands on it.
+- `k.hero` takes `face=`, not `face_deg`. `k.wheel(face=0)` is vertical; rotate it to lay it flat.
+- `k.hero(..., silhouette=m)` with anime post renders pale grey: use a black emission material instead.
+- `build.py --check-only` re-scores the old PNG without marking it stale: render again before calling a target done.
+- Keep glow_falloff strength around 1 to 1.6 (5+ blows out), thin emissive bolts at w >= 0.12 under ink + posterize.
+- QA (`qa_concept_rebuild.py`) fails a spec with more than 8 checklist items or a VISUAL key that is not a
+  visual=True item: keep 5 to 8 items, and put notes about lowered mins in a `#` comment, not in VISUAL.

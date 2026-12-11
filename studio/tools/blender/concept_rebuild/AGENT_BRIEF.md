@@ -35,6 +35,15 @@ research text and its original, then score it. 722 targets: 392 concepts (CON-xx
    the concept text wins over the reel when they disagree (say so in VISUAL).
 6. Leave the spec in place. The lead runs final renders (full size, 20 samples).
 
+## Quality bar (from wave 1 review)
+- Match the TARGET_CELL's light and colour first: overall brightness, where the bright and dark masses sit, the
+  dominant hues. That is what `vs_target_cell` measures (colour 35 %, light layout 35 %, structure 30 %).
+- Never ship an empty or abstract frame: the subject the research names must read at thumbnail size, with a ground,
+  sky or set behind it. No floating geometry, no giant flat discs, no white void floors.
+- Keep scale believable (people ~1.8 m, chariots ~5 m long, statues as the text says); frame with the lens the text gives.
+- Target: all auto checks pass, `vs_target_cell` >= 45 and above `old_vs_reel`. If you can't, say why in VISUAL.
+- Be economical: read files once, keep notes short, at most 3 previews per target. Shared usage limits apply.
+
 ## Kit cheat sheet (kit.py; `k` in build)
 - Setup: `k.render_setup(samples=20, style="3d"|"anime"|"painterly"|"photoreal", exposure=0)`;
   `k.post(mist=(start, depth, rgb, amount), bloom=0.6, posterize=10, kuwahara=6, ink=1.0, vignette=0.3,

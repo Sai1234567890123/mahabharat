@@ -108,3 +108,53 @@ def boar(k, loc, face=0.0, m=None, s=1.0, name="boar"):
     b.location = loc
     b.rotation_euler = (0, 0, math.radians(face))
     return b
+
+
+def boat(k, loc, length=4.2, beam=1.3, face=0.0, wood=None, rim=None, deck=None, name="boat"):
+    """small open wooden boat along +X (before face): bowl hull (lower half ellipsoid, solidified), floorboard deck at
+    z=0.15, gunwale ring at z=0.55, raised prow and stern posts. Seat people at z=0.15."""
+    import bmesh
+    L, B = length, beam
+    h = k.sphere(name + "_hull", 1.0, (0, 0, 0.55), wood, seg=32, scale=(L / 2, B / 2, 0.75))
+    bm = bmesh.new(); bm.from_mesh(h.data)
+    bmesh.ops.delete(bm, geom=[v for v in bm.verts if v.co.z > 0.001], context="VERTS")
+    bm.to_mesh(h.data); bm.free()
+    sd = h.modifiers.new("solid", "SOLIDIFY"); sd.thickness = 0.06
+    dk = k.disc(name + "_deck", 1.0, (0, 0, 0.15), deck or wood, seg=48)
+    dk.scale = (L / 2 * 0.84, B / 2 * 0.84, 1)
+    P = [h, dk, k.torus(name + "_rim", 1.0, 0.045, (0, 0, 0.55), rim or wood, seg=48, minor=6, scale=(L / 2, B / 2, 1))]
+    for sx in (-1, 1):
+        P.append(k.cyl(f"{name}_post{sx}", 0.07, 0.9, (sx * L * 0.47, 0, 0.85), wood, seg=8, r2=0.03, rot=(0, -sx * 28, 0)))
+    import bpy
+    for o in P:
+        bpy.context.view_layer.objects.active = o
+    out = []
+    for o in P:
+        o.location = (o.location.x, o.location.y, o.location.z)
+    root = bpy.data.objects.new(name, None); k.link(root)
+    for o in P:
+        o.parent = root
+    root.location = loc
+    root.rotation_euler = (0, 0, math.radians(face))
+    return root
+
+
+def streak(k, name, pts, widths, m, cam):
+    """ribbon through pts turned to face the camera (light trails, arrow streaks)"""
+    from mathutils import Vector
+    c = sum((Vector(p) for p in pts), Vector()) / len(pts)
+    return k.ribbon(name, pts, widths, m, up=tuple(Vector(cam) - c))
+
+
+def rocks(k, center, spread, n, r=(0.6, 1.6), m=None, seed=0, name="rock", flat=0.6):
+    """displaced boulders half-buried around center"""
+    import random
+    rnd = random.Random(seed)
+    out = []
+    for i in range(n):
+        rr = rnd.uniform(*r)
+        p = (center[0] + rnd.uniform(-spread[0], spread[0]), center[1] + rnd.uniform(-spread[1], spread[1]), center[2])
+        o = k.sphere(f"{name}{i}", rr, p, m, seg=12, scale=(1, rnd.uniform(0.7, 1.2), flat))
+        k.displace(o, rr * 0.35, rr * 0.8, seed + i)
+        out.append(o)
+    return out

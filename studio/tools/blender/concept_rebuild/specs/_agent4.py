@@ -317,3 +317,364 @@ def figurine(k, loc, s, m, rnd, name="fig"):
         P.append(k.cyl(name + f"_arm2{sx}", 0.03 * s, 0.3 * s, (x + sx * 0.12 * s, y - 0.02 * s, z + 0.78 * s), m, seg=6,
                        rot=(0, sx * (150 + a * 0.4), 0)))
     return P
+
+
+def palette_mat(name, colors, scale=4.0, kind="voronoi", rough=0.7, bump=0.2, grime=0.35, axis_scale=(1, 1, 1),
+                metal=0.0, coords="Object", direction="X"):
+    """dense multicoloured pattern (murals, painted walls, patterned drapes): a scalar pattern -> constant colour ramp
+    over the given palette, darkened by a weathering noise. kind: voronoi (mosaic of pigment patches),
+    stripes (woven bands), checker (block-print motifs)"""
+    import bpy
+    m = bpy.data.materials.new(name)
+    nt = m.node_tree
+    b = nt.nodes["Principled BSDF"]
+    b.inputs["Roughness"].default_value = rough
+    b.inputs["Metallic"].default_value = metal
+    tc = nt.nodes.new("ShaderNodeTexCoord")
+    mp = nt.nodes.new("ShaderNodeMapping"); mp.inputs["Scale"].default_value = axis_scale
+    nt.links.new(tc.outputs[coords], mp.inputs["Vector"])
+    if kind == "voronoi":
+        t = nt.nodes.new("ShaderNodeTexVoronoi"); t.inputs["Scale"].default_value = scale
+        nt.links.new(mp.outputs[0], t.inputs["Vector"])
+        sep = nt.nodes.new("ShaderNodeSeparateColor")
+        nt.links.new(t.outputs["Color"], sep.inputs[0])
+        fac = sep.outputs[0]
+        ed = nt.nodes.new("ShaderNodeTexVoronoi"); ed.feature = "DISTANCE_TO_EDGE"; ed.inputs["Scale"].default_value = scale
+        nt.links.new(mp.outputs[0], ed.inputs["Vector"])
+        edge = ed.outputs["Distance"]
+    elif kind == "stripes":
+        t = nt.nodes.new("ShaderNodeTexWave"); t.inputs["Scale"].default_value = scale
+        t.wave_profile = "SAW"; t.inputs["Distortion"].default_value = 0.0; t.bands_direction = direction
+        nt.links.new(mp.outputs[0], t.inputs["Vector"])
+        fac = t.outputs["Fac"]
+        edge = None
+    else:
+        t = nt.nodes.new("ShaderNodeTexChecker"); t.inputs["Scale"].default_value = scale
+        t.inputs["Color1"].default_value = (0.2, 0.2, 0.2, 1); t.inputs["Color2"].default_value = (0.8, 0.8, 0.8, 1)
+        w = nt.nodes.new("ShaderNodeTexWave"); w.inputs["Scale"].default_value = scale * 0.5
+        nt.links.new(mp.outputs[0], t.inputs["Vector"]); nt.links.new(mp.outputs[0], w.inputs["Vector"])
+        ad = nt.nodes.new("ShaderNodeMath"); ad.operation = "ADD"
+        mu = nt.nodes.new("ShaderNodeMath"); mu.operation = "MULTIPLY"; mu.inputs[1].default_value = 0.5
+        nt.links.new(t.outputs["Fac"], ad.inputs[0]); nt.links.new(w.outputs["Fac"], mu.inputs[0])
+        nt.links.new(mu.outputs[0], ad.inputs[1])
+        fr = nt.nodes.new("ShaderNodeMath"); fr.operation = "FRACT"
+        nt.links.new(ad.outputs[0], fr.inputs[0])
+        fac = fr.outputs[0]
+        edge = None
+    r = nt.nodes.new("ShaderNodeValToRGB")
+    r.color_ramp.interpolation = "CONSTANT"
+    els = r.color_ramp.elements
+    n = len(colors)
+    els[0].position = 0.0; els[0].color = (*colors[0][:3], 1)
+    els[1].position = 1.0 / n; els[1].color = (*colors[1 % n][:3], 1)
+    for i in range(2, n):
+        e = els.new(i / n); e.color = (*colors[i][:3], 1)
+    nt.links.new(fac, r.inputs["Fac"])
+    col = r.outputs["Color"]
+    # weathering / pigment grime
+    nz = nt.nodes.new("ShaderNodeTexNoise"); nz.inputs["Scale"].default_value = scale * 2.5; nz.inputs["Detail"].default_value = 8
+    nt.links.new(mp.outputs[0], nz.inputs["Vector"])
+    gm = nt.nodes.new("ShaderNodeMapRange"); gm.inputs["To Min"].default_value = 1.0 - grime; gm.inputs["To Max"].default_value = 1.0
+    nt.links.new(nz.outputs["Fac"], gm.inputs["Value"])
+    mix = nt.nodes.new("ShaderNodeMix"); mix.data_type = "RGBA"; mix.blend_type = "MULTIPLY"
+    mix.inputs["Factor"].default_value = 1.0
+    nt.links.new(col, mix.inputs["A"])
+    cm = nt.nodes.new("ShaderNodeCombineColor")
+    for i in range(3):
+        nt.links.new(gm.outputs["Result"], cm.inputs[i])
+    nt.links.new(cm.outputs[0], mix.inputs["B"])
+    out_col = mix.outputs["Result"]
+    if edge is not None:     # dark outline between pigment patches (painted line work)
+        er = nt.nodes.new("ShaderNodeMapRange"); er.inputs["From Min"].default_value = 0.0; er.inputs["From Max"].default_value = 0.05
+        er.inputs["To Min"].default_value = 0.15
+        nt.links.new(edge, er.inputs["Value"])
+        m2 = nt.nodes.new("ShaderNodeMix"); m2.data_type = "RGBA"; m2.blend_type = "MULTIPLY"; m2.inputs["Factor"].default_value = 1.0
+        cm2 = nt.nodes.new("ShaderNodeCombineColor")
+        for i in range(3):
+            nt.links.new(er.outputs["Result"], cm2.inputs[i])
+        nt.links.new(out_col, m2.inputs["A"]); nt.links.new(cm2.outputs[0], m2.inputs["B"])
+        out_col = m2.outputs["Result"]
+    nt.links.new(out_col, b.inputs["Base Color"])
+    if bump > 0:
+        bp = nt.nodes.new("ShaderNodeBump"); bp.inputs["Strength"].default_value = bump
+        nt.links.new(nz.outputs["Fac"], bp.inputs["Height"])
+        nt.links.new(bp.outputs["Normal"], b.inputs["Normal"])
+    return m
+
+
+def drape(k, x0, x1, top_z, length, y, m, folds=9, depth=0.12, name="drape", sag=0.0):
+    """hanging cloth panel with vertical folds between x0 and x1 (a subdivided grid, displaced in y by a sine)"""
+    import bmesh
+    bm = bmesh.new()
+    nx, nz = folds * 6, 10
+    V = []
+    for j in range(nz + 1):
+        row = []
+        z = top_z - length * j / nz
+        for i in range(nx + 1):
+            t = i / nx
+            x = x0 + (x1 - x0) * t
+            yy = y + depth * math.sin(t * folds * 2 * math.pi) * (0.4 + 0.6 * j / nz)
+            zz = z - sag * math.sin(t * math.pi) * (1 - j / nz)
+            row.append(bm.verts.new((x, yy, zz)))
+        V.append(row)
+    for j in range(nz):
+        for i in range(nx):
+            bm.faces.new((V[j][i], V[j][i + 1], V[j + 1][i + 1], V[j + 1][i]))
+    return k.mesh_obj(name, bm, m, smooth=True)
+
+
+def schist_mat(name="schist", dark=(0.035, 0.035, 0.04), light=(0.1, 0.098, 0.095), patina=(0.32, 0.2, 0.08), rough=0.28,
+               scale=6.0, patina_amt=0.8, ao_dist=0.25):
+    """polished dark chloritic schist (Hoysala soapstone): near-black grey with silvery sheen, warm ochre patina
+    collecting in the recesses (ambient-occlusion driven)"""
+    import bpy
+    m = bpy.data.materials.new(name)
+    nt = m.node_tree
+    b = nt.nodes["Principled BSDF"]
+    b.inputs["Roughness"].default_value = rough
+    b.inputs["Specular IOR Level"].default_value = 0.7
+    tc = nt.nodes.new("ShaderNodeTexCoord")
+    nz = nt.nodes.new("ShaderNodeTexNoise"); nz.inputs["Scale"].default_value = scale; nz.inputs["Detail"].default_value = 10
+    nt.links.new(tc.outputs["Object"], nz.inputs["Vector"])
+    r = nt.nodes.new("ShaderNodeValToRGB")
+    r.color_ramp.elements[0].color = (*dark, 1); r.color_ramp.elements[1].color = (*light, 1)
+    nt.links.new(nz.outputs["Fac"], r.inputs["Fac"])
+    ao = nt.nodes.new("ShaderNodeAmbientOcclusion"); ao.inputs["Distance"].default_value = ao_dist; ao.samples = 8
+    inv = nt.nodes.new("ShaderNodeMapRange"); inv.inputs["From Min"].default_value = 1.0; inv.inputs["From Max"].default_value = 0.3
+    inv.inputs["To Max"].default_value = patina_amt
+    nt.links.new(ao.outputs["AO"], inv.inputs["Value"])
+    mix = nt.nodes.new("ShaderNodeMix"); mix.data_type = "RGBA"
+    nt.links.new(inv.outputs["Result"], mix.inputs["Factor"])
+    nt.links.new(r.outputs["Color"], mix.inputs["A"])
+    mix.inputs["B"].default_value = (*patina, 1)
+    nt.links.new(mix.outputs["Result"], b.inputs["Base Color"])
+    rr = nt.nodes.new("ShaderNodeMapRange"); rr.inputs["To Min"].default_value = rough; rr.inputs["To Max"].default_value = 0.85
+    nt.links.new(inv.outputs["Result"], rr.inputs["Value"])
+    nt.links.new(rr.outputs["Result"], b.inputs["Roughness"])
+    bp = nt.nodes.new("ShaderNodeBump"); bp.inputs["Strength"].default_value = 0.15
+    nz2 = nt.nodes.new("ShaderNodeTexNoise"); nz2.inputs["Scale"].default_value = scale * 8
+    nt.links.new(tc.outputs["Object"], nz2.inputs["Vector"])
+    nt.links.new(nz2.outputs["Fac"], bp.inputs["Height"])
+    nt.links.new(bp.outputs["Normal"], b.inputs["Normal"])
+    return m
+
+
+def ganesha(k, loc, s, m, name="ganesha", face=0.0):
+    """seated four-armed Ganesha relief figure (~s m tall), facing -Y, with a crown and an arched prabhavali"""
+    P = []
+    P.append(k.box(name + "_pitha", (1.0 * s, 0.45 * s, 0.12 * s), (0, 0, 0.06 * s), m))
+    P.append(k.sphere(name + "_lap", 0.36 * s, (0, -0.05 * s, 0.2 * s), m, scale=(1.3, 0.8, 0.45)))
+    P.append(k.sphere(name + "_belly", 0.27 * s, (0, -0.08 * s, 0.4 * s), m, scale=(1.0, 0.9, 1.0)))
+    P.append(k.sphere(name + "_chest", 0.22 * s, (0, 0, 0.6 * s), m, scale=(1.2, 0.7, 0.8)))
+    P.append(k.sphere(name + "_head", 0.17 * s, (0, -0.04 * s, 0.82 * s), m, scale=(1.0, 0.9, 1.05)))
+    for sx in (-1, 1):
+        P.append(k.sphere(name + f"_ear{sx}", 0.17 * s, (sx * 0.2 * s, 0.02 * s, 0.82 * s), m, scale=(0.9, 0.25, 1.2)))
+        P.append(tusk(k, (sx * 0.06 * s, -0.16 * s, 0.76 * s), 0.12 * s, m, curl=0.2, side=sx, r=0.018 * s, name=name + f"_tusk{sx}"))
+        # four arms: lower pair forward, upper pair raised holding goad / noose
+        P.append(tube(k, [(sx * 0.22 * s, 0, 0.62 * s), (sx * 0.34 * s, -0.08 * s, 0.45 * s), (sx * 0.2 * s, -0.25 * s, 0.38 * s)],
+                      0.05 * s, 0.035 * s, m, name=name + f"_larm{sx}"))
+        P.append(tube(k, [(sx * 0.24 * s, 0.02 * s, 0.66 * s), (sx * 0.42 * s, 0.0, 0.78 * s), (sx * 0.44 * s, -0.04 * s, 0.98 * s)],
+                      0.045 * s, 0.03 * s, m, name=name + f"_uarm{sx}"))
+        P.append(k.sphere(name + f"_hand{sx}", 0.045 * s, (sx * 0.44 * s, -0.04 * s, 1.0 * s), m))
+        P.append(k.cyl(name + f"_goad{sx}", 0.012 * s, 0.25 * s, (sx * 0.44 * s, -0.04 * s, 1.0 * s), m, r2=0.004 * s, rot=(0, sx * 20, 0)))
+    trunk = [(0, -0.2 * s, 0.8 * s), (0, -0.26 * s, 0.66 * s), (0.04 * s, -0.27 * s, 0.52 * s), (0.12 * s, -0.25 * s, 0.44 * s),
+             (0.18 * s, -0.24 * s, 0.48 * s)]
+    P.append(tube(k, trunk, 0.06 * s, 0.025 * s, m, name=name + "_trunk"))
+    P.append(k.cyl(name + "_crown", 0.12 * s, 0.32 * s, (0, -0.02 * s, 0.93 * s), m, seg=12, r2=0.03 * s))
+    for i in range(4):
+        P.append(k.torus(name + f"_crownband{i}", 0.12 * s * (1 - i * 0.18), 0.012 * s, (0, -0.02 * s, (0.96 + i * 0.07) * s), m,
+                         seg=24, minor=6))
+    P.append(k.torus(name + "_necklace", 0.17 * s, 0.018 * s, (0, -0.1 * s, 0.6 * s), m, rot=(70, 0, 0), seg=32, minor=6))
+    # prabhavali: arched frame with beads
+    arcm = []
+    for i in range(25):
+        a = math.pi * i / 24
+        p = (math.cos(a) * 0.62 * s, 0.1 * s, 0.25 * s + math.sin(a) * 0.95 * s)
+        arcm.append(k.sphere(name + f"_bead{i}", 0.05 * s, p, m, seg=10))
+    P += arcm
+    P.append(k.sphere(name + "_kirti", 0.13 * s, (0, 0.06 * s, 1.27 * s), m, scale=(1.3, 0.6, 1.0)))
+    P.append(k.sphere(name + "_rat", 0.07 * s, (0.3 * s, -0.25 * s, 0.07 * s), m, scale=(1.6, 0.8, 0.8)))
+    o = k.join(P, name)
+    o.location = loc
+    o.rotation_euler = (0, 0, math.radians(face))
+    return o
+
+
+def hamsa_frieze(k, x0, x1, y, z, s, m, name="hamsa"):
+    """row of carved swans (hamsa) facing alternately, on a moulding band"""
+    P = [k.box(name + "_band", (x1 - x0, 0.3 * s, 0.5 * s), ((x0 + x1) / 2, y + 0.12 * s, z + 0.25 * s), m)]
+    x = x0 + 0.35 * s
+    i = 0
+    while x < x1 - 0.3 * s:
+        d = 1 if i % 2 else -1
+        P.append(k.sphere(f"{name}_b{i}", 0.16 * s, (x, y, z + 0.22 * s), m, seg=12, scale=(1.4, 0.7, 0.75)))
+        P.append(tube(k, [(x + d * 0.15 * s, y - 0.02 * s, z + 0.25 * s), (x + d * 0.24 * s, y - 0.03 * s, z + 0.4 * s),
+                          (x + d * 0.2 * s, y - 0.03 * s, z + 0.47 * s)], 0.035 * s, 0.025 * s, m, name=f"{name}_n{i}", seg=6))
+        P.append(k.sphere(f"{name}_h{i}", 0.04 * s, (x + d * 0.24 * s, y - 0.03 * s, z + 0.48 * s), m, seg=8))
+        P.append(k.cyl(f"{name}_t{i}", 0.06 * s, 0.18 * s, (x - d * 0.2 * s, y, z + 0.25 * s), m, seg=6, r2=0.005 * s,
+                       rot=(0, -d * 60, 0)))
+        x += 0.55 * s
+        i += 1
+    return k.join(P, name)
+
+
+def scroll_band(k, x0, x1, y, z, s, m, name="scroll"):
+    """running vine-scroll moulding: alternating half-tori"""
+    P = [k.box(name + "_band", (x1 - x0, 0.25 * s, 0.4 * s), ((x0 + x1) / 2, y + 0.1 * s, z + 0.2 * s), m)]
+    x, i = x0 + 0.2 * s, 0
+    while x < x1 - 0.2 * s:
+        P.append(k.torus(f"{name}{i}", 0.14 * s, 0.035 * s, (x, y - 0.02 * s, z + 0.2 * s), m, rot=(90, 0, 0), seg=20, minor=6))
+        P.append(k.sphere(f"{name}c{i}", 0.05 * s, (x, y - 0.04 * s, z + 0.2 * s), m, seg=8))
+        x += 0.3 * s
+        i += 1
+    return k.join(P, name)
+
+
+def point_glows(k, pts, r=(0.03, 0.08), color=(0.0, 0.9, 1.0), strength=20.0, seed=0, name="glows"):
+    """emissive pinpoints at given world points (glowworms, fireflies), one mesh"""
+    import bmesh
+    from mathutils import Matrix
+    rnd = random.Random(seed)
+    bm = bmesh.new()
+    for p in pts:
+        bmesh.ops.create_icosphere(bm, subdivisions=1, radius=rnd.uniform(*r), matrix=Matrix.Translation(Vector(p)))
+    o = k.mesh_obj(name, bm, k.emission(name + "_m", color, strength))
+    o.visible_shadow = False
+    return o
+
+
+def dome_points(center, radii, n, zmin=0.2, ymin=-1.0, inset=0.97, seed=0):
+    """random points on the inside of an ellipsoid dome (upper part)"""
+    rnd = random.Random(seed)
+    out = []
+    while len(out) < n:
+        d = Vector((rnd.gauss(0, 1), rnd.gauss(0, 1), rnd.gauss(0, 1))).normalized()
+        if d.z < zmin or d.y < ymin:
+            continue
+        out.append(Vector(center) + Vector((d.x * radii[0], d.y * radii[1], d.z * radii[2])) * inset)
+    return out
+
+
+def ink_hatch_mat(name, light_dir=(-0.4, -0.5, 0.75), tone=0.0, scale=38.0, ao=0.6, paper=(0.93, 0.92, 0.88),
+                  ink=(0.02, 0.02, 0.02), ao_dist=0.6):
+    """black-and-white comic / woodcut ink shader for Cycles: a fake Lambert term (normal . light_dir) times
+    ambient occlusion picks how many screen-space hatch layers print: light = paper, mid = single diagonal
+    hatch, dark = cross-hatch, darkest = solid ink. Emission only (scene lights do not matter).
+    tone shifts the whole object darker (>0) or lighter (<0)."""
+    import bpy
+    m = bpy.data.materials.new(name)
+    nt = m.node_tree
+    nt.nodes.clear()
+    out = nt.nodes.new("ShaderNodeOutputMaterial")
+    geo = nt.nodes.new("ShaderNodeNewGeometry")
+    L = Vector(light_dir).normalized()
+    dp = nt.nodes.new("ShaderNodeVectorMath"); dp.operation = "DOT_PRODUCT"; dp.inputs[1].default_value = tuple(L)
+    nt.links.new(geo.outputs["Normal"], dp.inputs[0])
+    lam = nt.nodes.new("ShaderNodeMapRange"); lam.inputs["From Min"].default_value = -0.2; lam.inputs["From Max"].default_value = 1.0
+    nt.links.new(dp.outputs["Value"], lam.inputs["Value"])
+    aon = nt.nodes.new("ShaderNodeAmbientOcclusion"); aon.inputs["Distance"].default_value = ao_dist; aon.samples = 8
+    aor = nt.nodes.new("ShaderNodeMapRange"); aor.inputs["To Min"].default_value = 1.0 - ao
+    nt.links.new(aon.outputs["AO"], aor.inputs["Value"])
+    sh = nt.nodes.new("ShaderNodeMath"); sh.operation = "MULTIPLY"
+    nt.links.new(lam.outputs["Result"], sh.inputs[0]); nt.links.new(aor.outputs["Result"], sh.inputs[1])
+    shade = nt.nodes.new("ShaderNodeMath"); shade.operation = "SUBTRACT"; shade.use_clamp = True
+    nt.links.new(sh.outputs[0], shade.inputs[0]); shade.inputs[1].default_value = tone
+    dark = nt.nodes.new("ShaderNodeMath"); dark.operation = "SUBTRACT"; dark.inputs[0].default_value = 1.0
+    nt.links.new(shade.outputs[0], dark.inputs[1])
+    tc = nt.nodes.new("ShaderNodeTexCoord")
+    ink_terms = []
+    for i, (rot, thr0) in enumerate(((0.0, 0.35), (1.5708, 0.62), (0.785, 0.8))):
+        mp = nt.nodes.new("ShaderNodeMapping"); mp.inputs["Rotation"].default_value = (0, 0, rot)
+        mp.inputs["Scale"].default_value = (1.78, 1.0, 1.0)     # undo the 9:16 / 16:9 window stretch a little
+        nt.links.new(tc.outputs["Window"], mp.inputs["Vector"])
+        wv = nt.nodes.new("ShaderNodeTexWave"); wv.bands_direction = "DIAGONAL"; wv.inputs["Scale"].default_value = scale
+        wv.inputs["Distortion"].default_value = 0.6; wv.inputs["Detail"].default_value = 1.0
+        nt.links.new(mp.outputs[0], wv.inputs["Vector"])
+        # line width grows with darkness above this layer's threshold
+        wd = nt.nodes.new("ShaderNodeMapRange"); wd.inputs["From Min"].default_value = thr0; wd.inputs["From Max"].default_value = 1.0
+        wd.inputs["To Min"].default_value = 0.0; wd.inputs["To Max"].default_value = 0.85
+        nt.links.new(dark.outputs[0], wd.inputs["Value"])
+        lt = nt.nodes.new("ShaderNodeMath"); lt.operation = "LESS_THAN"
+        nt.links.new(wv.outputs["Fac"], lt.inputs[0]); nt.links.new(wd.outputs["Result"], lt.inputs[1])
+        ink_terms.append(lt.outputs[0])
+    acc = ink_terms[0]
+    for t in ink_terms[1:]:
+        mx = nt.nodes.new("ShaderNodeMath"); mx.operation = "MAXIMUM"
+        nt.links.new(acc, mx.inputs[0]); nt.links.new(t, mx.inputs[1])
+        acc = mx.outputs[0]
+    solid = nt.nodes.new("ShaderNodeMath"); solid.operation = "GREATER_THAN"; solid.inputs[1].default_value = 0.9
+    nt.links.new(dark.outputs[0], solid.inputs[0])
+    mx = nt.nodes.new("ShaderNodeMath"); mx.operation = "MAXIMUM"
+    nt.links.new(acc, mx.inputs[0]); nt.links.new(solid.outputs[0], mx.inputs[1])
+    col = nt.nodes.new("ShaderNodeMix"); col.data_type = "RGBA"
+    nt.links.new(mx.outputs[0], col.inputs["Factor"])
+    col.inputs["A"].default_value = (*paper, 1); col.inputs["B"].default_value = (*ink, 1)
+    em = nt.nodes.new("ShaderNodeEmission")
+    nt.links.new(col.outputs["Result"], em.inputs["Color"])
+    nt.links.new(em.outputs[0], out.inputs["Surface"])
+    return m
+
+
+def yali(k, loc, s, m, eye_m=None, face=0.0, name="yali"):
+    """rearing Hoysala yali / lion (~2.2*s m tall) on its hind legs, facing -Y (toward the camera side), open jaws,
+    bulging eyes, curled mane, raised fore-paws, curling tail; joined"""
+    eye_m = eye_m or m
+    P = [k.box(name + "_base", (1.2 * s, 0.9 * s, 0.25 * s), (0, 0, 0.125 * s), m)]
+    for sx in (-1, 1):
+        P.append(tube(k, [(sx * 0.22 * s, 0.1 * s, 0.25 * s), (sx * 0.25 * s, -0.1 * s, 0.6 * s), (sx * 0.22 * s, 0.05 * s, 0.95 * s)],
+                      0.11 * s, 0.14 * s, m, name=name + f"_hleg{sx}"))
+        P.append(k.sphere(name + f"_hpaw{sx}", 0.12 * s, (sx * 0.22 * s, -0.1 * s, 0.3 * s), m, scale=(1, 1.4, 0.6)))
+    P.append(k.sphere(name + "_hip", 0.32 * s, (0, 0.05 * s, 1.0 * s), m, scale=(1.1, 0.9, 1.0)))
+    P.append(k.sphere(name + "_chest", 0.36 * s, (0, -0.05 * s, 1.45 * s), m, scale=(1.1, 0.9, 1.1)))
+    # mane: rings of curls around the neck
+    for i in range(14):
+        a = 2 * math.pi * i / 14
+        P.append(k.torus(name + f"_curl{i}", 0.07 * s, 0.025 * s, (math.cos(a) * 0.34 * s, -0.12 * s, 1.85 * s + math.sin(a) * 0.32 * s), m,
+                         rot=(90, 0, 0), seg=16, minor=6))
+    P.append(k.sphere(name + "_mane", 0.36 * s, (0, 0.0, 1.85 * s), m, scale=(1.1, 0.7, 1.0)))
+    # head: muzzle pushed forward, open jaws, bulging eyes, brow ridge, horns/ears
+    P.append(k.sphere(name + "_head", 0.26 * s, (0, -0.2 * s, 1.9 * s), m, scale=(1.0, 1.0, 0.95)))
+    P.append(k.sphere(name + "_upjaw", 0.17 * s, (0, -0.42 * s, 1.92 * s), m, scale=(1.0, 1.4, 0.55)))
+    P.append(k.sphere(name + "_lojaw", 0.14 * s, (0, -0.4 * s, 1.72 * s), m, scale=(0.9, 1.3, 0.45), ))
+    for sx in (-1, 1):
+        P.append(k.sphere(name + f"_eye{sx}", 0.075 * s, (sx * 0.12 * s, -0.38 * s, 2.05 * s), eye_m))
+        P.append(k.torus(name + f"_brow{sx}", 0.09 * s, 0.022 * s, (sx * 0.12 * s, -0.38 * s, 2.07 * s), m, rot=(80, 0, 0), seg=16, minor=6))
+        P.append(k.cyl(name + f"_horn{sx}", 0.05 * s, 0.3 * s, (sx * 0.17 * s, -0.15 * s, 2.1 * s), m, r2=0.005 * s, rot=(-30, sx * 35, 0)))
+        P.append(k.cyl(name + f"_fang{sx}", 0.025 * s, 0.12 * s, (sx * 0.08 * s, -0.55 * s, 1.88 * s), m, r2=0.004 * s, rot=(180, 0, 0)))
+        # raised forelegs clawing forward
+        P.append(tube(k, [(sx * 0.3 * s, -0.1 * s, 1.6 * s), (sx * 0.42 * s, -0.4 * s, 1.55 * s), (sx * 0.35 * s, -0.6 * s, 1.75 * s)],
+                      0.1 * s, 0.08 * s, m, name=name + f"_fleg{sx}"))
+        P.append(k.sphere(name + f"_fpaw{sx}", 0.1 * s, (sx * 0.35 * s, -0.62 * s, 1.78 * s), m, scale=(1, 1.2, 0.8)))
+    P.append(tube(k, [(0, 0.3 * s, 0.9 * s), (0.1 * s, 0.6 * s, 1.1 * s), (0.05 * s, 0.65 * s, 1.5 * s), (-0.1 * s, 0.45 * s, 1.6 * s)],
+                  0.06 * s, 0.03 * s, m, name=name + "_tail"))
+    o = k.join(P, name)
+    o.location = loc
+    o.rotation_euler = (0, 0, math.radians(face))
+    return o
+
+
+def jali_mat(name, color=(0.7, 0.5, 0.26), scale=6.0, hole=0.32, rough=0.8):
+    """pierced stone screen: star/lattice holes cut by transparency (Object coords, screen faces -Y in XZ)"""
+    import bpy
+    m = bpy.data.materials.new(name)
+    nt = m.node_tree
+    nt.nodes.clear()
+    out = nt.nodes.new("ShaderNodeOutputMaterial")
+    bs = nt.nodes.new("ShaderNodeBsdfPrincipled")
+    bs.inputs["Base Color"].default_value = (*color, 1)
+    bs.inputs["Roughness"].default_value = rough
+    tc = nt.nodes.new("ShaderNodeTexCoord")
+    mp = nt.nodes.new("ShaderNodeMapping"); mp.inputs["Rotation"].default_value = (math.radians(90), 0, math.radians(45))
+    nt.links.new(tc.outputs["Object"], mp.inputs["Vector"])
+    vo = nt.nodes.new("ShaderNodeTexVoronoi"); vo.inputs["Scale"].default_value = scale; vo.inputs["Randomness"].default_value = 0.0
+    vo.distance = "MANHATTAN"
+    nt.links.new(mp.outputs[0], vo.inputs["Vector"])
+    lt = nt.nodes.new("ShaderNodeMath"); lt.operation = "LESS_THAN"; lt.inputs[1].default_value = hole
+    nt.links.new(vo.outputs["Distance"], lt.inputs[0])
+    tr = nt.nodes.new("ShaderNodeBsdfTransparent")
+    mx = nt.nodes.new("ShaderNodeMixShader")
+    nt.links.new(lt.outputs[0], mx.inputs[0])
+    nt.links.new(bs.outputs[0], mx.inputs[1]); nt.links.new(tr.outputs[0], mx.inputs[2])
+    nt.links.new(mx.outputs[0], out.inputs["Surface"])
+    return m

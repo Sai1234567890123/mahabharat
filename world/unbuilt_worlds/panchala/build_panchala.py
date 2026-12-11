@@ -33,7 +33,8 @@ OUTER = HALF + D + GAL  # outer face of the galleries
 WALL = OUTER + 14.0     # enclosure wall line
 MOAT = WALL + 10.0      # moat centre line
 POLE_H = 26.0
-CITY = (-330.0, -320.0)  # Drupada's palace (capital lies south-west of the amphitheatre)
+CITY = (-500.0, -480.0)  # Drupada's palace at the centre of Kampilya (the city lies south-west of the swayamvara grounds)
+CITY_HALF = 290.0        # half-size of Kampilya's walled square
 RIVER_Y0, RIVER_Y1 = 560.0, 800.0   # the Ganga, north of the plain
 
 
@@ -43,10 +44,14 @@ def ground(x, y):
         t = min(y - (RIVER_Y0 - 40), (RIVER_Y1 + 40) - y)
         h = -min(3.0, t * 0.12)
     elif y > RIVER_Y1 + 40:
-        h = min(90.0, (y - RIVER_Y1 - 200) * 0.05) if y > RIVER_Y1 + 200 else 0.0
+        h = min(140.0, (y - RIVER_Y1 - 200) * 0.06) if y > RIVER_Y1 + 200 else 0.0
+    rr = math.hypot(x - CITY[0], y - CITY[1])
+    if rr > 1700:                     # low blue hills ringing the plain (far haze layers)
+        h += min(160.0, (rr - 1700) * 0.07) * (0.7 + 0.3 * mlib.noise2(x * 0.4, y * 0.4, 9))
     if y < -1400 or x < -1600 or x > 1600:
         h += 0.0
-    return h + 0.12 * mlib.noise2(x * 2, y * 2, 4)
+    flat = max(0.0, min(1.0, (max(abs(x), abs(y)) - (MOAT + 12.0)) / 40.0))   # amphitheatre precinct is levelled
+    return h + 0.12 * flat * mlib.noise2(x * 2, y * 2, 4) - 0.08 * (1 - flat)
 
 
 def quad(k, p0, p1, p2, p3, m):
@@ -57,7 +62,7 @@ def quad(k, p0, p1, p2, p3, m):
 # ---------------------------------------------------------------- kit
 def k_land():
     k = Kit()
-    k.terrain(4000, 160, ground, GRASS)
+    k.terrain(10000, 220, ground, GRASS)
     return k
 
 
@@ -72,15 +77,18 @@ def k_court():
     """Paved court: sandstone field with a marble chequer, a marble ring around the pool and four axial paths."""
     k = Kit()
     k.box((0, 0, -0.4), (COURT + 2, COURT + 2, 0.9), SAND)
-    n = 11
+    n = 10
     s = COURT / n
+    for i in range(n + 1):        # marble inlay grid on sandstone (a 11 m module)
+        c = -HALF + i * s
+        k.box((c, 0, 0.07), (0.7, COURT, 0.04), MARBLE)
+        k.box((0, c, 0.07), (COURT, 0.7, 0.04), MARBLE)
     for i in range(n):
         for j in range(n):
-            if (i + j) % 2 == 0:
-                x, y = -HALF + (i + 0.5) * s, -HALF + (j + 0.5) * s
-                if math.hypot(x, y) < 16:
-                    continue
-                k.box((x, y, 0.07), (s * 0.94, s * 0.94, 0.04), MARBLE)
+            x, y = -HALF + (i + 0.5) * s, -HALF + (j + 0.5) * s
+            if math.hypot(x, y) < 20:
+                continue
+            k.box((x, y, 0.075), (1.6, 1.6, 0.04), GOLD if (i + j) % 2 else MARBLE, math.pi / 4)   # rosette stones
     for a in range(4):
         rz = a * math.pi / 2
         k.box((math.cos(rz) * HALF * 0.6, math.sin(rz) * HALF * 0.6, 0.08), (HALF * 0.8 if a % 2 == 0 else 4, 4 if a % 2 == 0 else HALF * 0.8, 0.05), SAND)
@@ -140,7 +148,7 @@ def k_wheel():
         a = 2 * math.pi * i / 12
         k.limb((math.cos(a) * 0.35, math.sin(a) * 0.35, 0), (math.cos(a) * (R - 0.15), math.sin(a) * (R - 0.15), 0), 0.05, 0.035, RED, 6)
         k.blob((math.cos(a) * (R + 0.18), math.sin(a) * (R + 0.18), 0), 0.1, GOLD, 1, 0.0)
-    k.lathe([(0.08, 0.2), (0.08, 1.0), (0.14, 1.05), (0.04, 1.2)], (0, 0, 0), GOLD, 12)   # spindle for the fish
+    k.lathe([(0.1, 0.2), (0.08, 1.7), (0.16, 1.75), (0.05, 1.86)], (0, 0, 0), GOLD, 12)   # spindle for the fish
     return k
 
 
@@ -264,7 +272,7 @@ def k_gallery_half(length):
             k.box((x, D + GAL + 0.02, z), (1.4, 0.1, 1.8), GOLD)
             k.box((x, D + GAL + 0.05, z), (1.0, 0.1, 1.4), SHADOW)
     # striped canopy over the tiers on light poles (the "canopy of various colours")
-    cols = (SRED, SSAFF, SWHITE, SGREEN, SSAFF, SBLUE, SPINK)
+    cols = (SRED, SSAFF)      # shamiana silk: saffron and deep red bands under a gold valance
     stripe = 2.0
     ns = int(length / stripe)
     zf, zb = zt + 1.8, zt + gh + 0.05
@@ -423,6 +431,52 @@ def k_enclosure_corner():
     return k
 
 
+def k_city_wall_seg():
+    """40 m of Kampilya's rampart: sandstone footing, white lime-plastered curtain, gold band, merlons."""
+    k = Kit()
+    k.box((0, 0, 1.0), (40.6, 9.0, 2.0), SAND)
+    k.wall((-20.2, 0), (20.2, 0), 12, 6.0, PLASTER, 2.2)
+    k.box((0, -3.08, 9.6), (40.4, 0.15, 0.35), GOLD)
+    for x in (-13, 0, 13):
+        k.box((x, -3.06, 6.0), (0.9, 0.2, 1.8), SHADOW)
+    return k
+
+
+def k_city_bastion():
+    k = Kit()
+    k.box((0, 0, 1.0), (15, 15, 2.0), SAND)
+    k.bastion(0, 0, 7.0, 15, PLASTER)
+    chhatri(k, 0, 0, 15, 0.9, MARBLE, GOLD, GOLD)
+    return k
+
+
+def k_city_gate():
+    """City gate: two tall white towers with gold domes, an arched passage, an upper hall with a gold barrel vault."""
+    k = Kit()
+    for sx in (-1, 1):
+        x = sx * 12
+        k.box((x, 0, 1.0), (12, 14, 2.0), SAND)
+        k.box((x, 0, 10), (10, 12, 20), PLASTER)
+        k.box((x, 0, 20.3), (11, 13, 0.6), MARBLE)
+        k.box((x, 0, 20.7), (11.2, 13.2, 0.2), GOLD)
+        k.box((x, 0, 23.5), (7, 9, 5.4), PLASTER)
+        k.dome(x, 0, 26.2, 3.4, GOLD, 12)
+        for zz in (8, 14):
+            arch_void(k, (x, -6.05, zz), 1.6, 3.0, 0.2, "Y")
+        flag(k, x, 0, 29.4, 5, SSAFF, GOLD, 1.3, math.pi)
+    k.box((0, 0, 8), (14, 12, 16), PLASTER)
+    arch_void(k, (0, -6.05, -0.3), 7.0, 11.5, 0.3, "Y")
+    arch_void(k, (0, 6.05, -0.3), 7.0, 11.5, 0.3, "Y")
+    k.box((0, 0, 5.2), (6.8, 12.2, 11.0), SHADOW)
+    k.box((0, -6.2, 12.0), (8.6, 0.3, 0.5), GOLD)
+    k.box((0, 0, 17.6), (16, 11, 3.2), PLASTER)
+    barrel(k, (0, 0, 19.2), 14, 3.6, GOLD, "X", 18)
+    for j in range(5):
+        k.kalash(-5 + 2.5 * j, 0, 22.7, 0.45, GOLD)
+    garland(k, (-3.4, -6.5, 10.6), (3.4, -6.5, 10.6), 1.4, MARI, 18, 0.18, alt=SRED)
+    return k
+
+
 def k_mansion(rng, variant):
     """White mansion 'like the peaks of Kailasa': stepped storeys, golden lattice windows, balconies,
     and a crown of white curvilinear towers or gold domes."""
@@ -537,7 +591,7 @@ def build():
     w.piece("target_wheel", k_wheel(), "revolving wheel (pivot at hub; rotate about Z)")
     w.put("target_wheel", 0, 0, POLE_H + 1.15, 15)
     w.piece("target_fish", k_fish(), "golden fish mark (pivot under belly)")
-    w.put("target_fish", 0, 0, POLE_H + 2.35, 35)
+    w.put("target_fish", 0, 0, POLE_H + 3.0, 20, 2.4)
     w.piece("bow_stand", k_bow_stand(), "the great bow on its stand, dais and quiver")
     w.put("bow_stand", 0, -19.5, 0.0, 0)
     w.piece("garland_ring", k_garland_ring(), "posts, garlands and flags round the pool")
@@ -584,7 +638,11 @@ def build():
             w.put("enclosure_seg", vx * WALL + ux * off, vy * WALL + uy * off, 0, yaw, 2 * WALL / nseg / 40.2)
         w.put("enclosure_corner", vx * WALL + ux * WALL, vy * WALL + uy * WALL, 0, yaw)
 
-    # ---- white mansions around the amphitheatre, the capital to the south-west
+    w.piece("temple", bm.k_temple(r, True), "nagara temple (shared Mathura generator)")
+    for i in range(3):
+        w.piece(f"kadamba_{i}", bm.k_kadamba(r, r.uniform(10, 14)), "kadamba")
+        w.piece(f"tree_{i}", bm.k_tree(r, r.uniform(10, 15)), "broadleaf")
+    # ---- white mansions of the visiting kings around the swayamvara grounds
     for i in range(6):
         w.piece(f"mansion_{i}", k_mansion(r, i), "white mansion variant")
     placed = 0
@@ -596,27 +654,75 @@ def build():
             continue
         w.put(f"mansion_{r.randrange(6)}", x, y, ground(x, y) - 0.2, math.degrees(a) + 90 + r.choice((0, 180)), r.uniform(0.9, 1.2))
         placed += 1
+    # ---- Kampilya: walled square city, grid of streets, Drupada's palace at the centre
     w.piece("palace", k_palace(), "Drupada's palace complex")
-    w.put("palace", CITY[0], CITY[1], 0, 35)
+    w.put("palace", CITY[0], CITY[1], 0, 0)
+    w.piece("city_wall_seg", k_city_wall_seg(), "40 m white rampart on a sandstone base, merlons, gold band")
+    w.piece("city_bastion", k_city_bastion(), "round rampart bastion with a chhatri")
+    w.piece("city_gate", k_city_gate(), "Kampilya city gate: twin towers, arch, gold-vaulted upper hall")
+    H = CITY_HALF
+    nseg = int(round(2 * H / 40))
+    for side in range(4):
+        yaw = (0, -90, 180, 90)[side]
+        a = math.radians(yaw)
+        ux, uy = math.cos(a), math.sin(a)
+        vx, vy = -math.sin(a), math.cos(a)
+        for j in range(nseg):
+            off = -H + (j + 0.5) * 2 * H / nseg
+            if abs(off) < 20:
+                continue
+            w.put("city_wall_seg", CITY[0] + vx * H + ux * off, CITY[1] + vy * H + uy * off, 0, yaw, 2 * H / nseg / 40.2)
+        for j in range(0, nseg + 1, 3):
+            off = -H + j * 2 * H / nseg
+            if abs(off) < 30:
+                continue
+            w.put("city_bastion", CITY[0] + vx * H + ux * off, CITY[1] + vy * H + uy * off, 0, yaw)
+        w.put("city_gate", CITY[0] + vx * H, CITY[1] + vy * H, 0, yaw)
     for i in range(6):
         w.piece(f"house_{i}", bm.k_house(r, i), "town house variant (shared Mathura generator)")
-    for _ in range(520):
-        x = CITY[0] + r.uniform(-700, 520)
-        y = CITY[1] + r.uniform(-650, 420)
-        if math.hypot(x - CITY[0], y - CITY[1]) < 120 or math.hypot(x, y) < WALL + 175:
-            continue
-        if r.random() < 0.15:
-            w.put(f"mansion_{r.randrange(6)}", x, y, ground(x, y) - 0.2, r.choice((0, 90, 180, 270)) + 35, r.uniform(0.8, 1.0))
-        else:
-            w.put(f"house_{r.randrange(6)}", x, y, ground(x, y) - 0.2, r.choice((0, 90, 180, 270)) + 35 + r.uniform(-4, 4), r.uniform(0.9, 1.2))
-    w.piece("temple", bm.k_temple(r, True), "nagara temple (shared Mathura generator)")
-    for x, y in ((-80, -520), (-560, -180), (-420, -620), (120, -330)):
+    BLK, ST = 52.0, 9.0          # block size and street width
+    nb = int((2 * H - 20) // (BLK + ST))
+    org = -(nb * (BLK + ST) - ST) / 2
+    for bi in range(nb):
+        for bj in range(nb):
+            bx = CITY[0] + org + bi * (BLK + ST) + BLK / 2
+            by = CITY[1] + org + bj * (BLK + ST) + BLK / 2
+            if abs(bx - CITY[0]) < 95 and abs(by - CITY[1]) < 95:
+                continue                                   # palace precinct
+            if abs(bx - CITY[0]) < 16 or abs(by - CITY[1]) < 16:
+                continue                                   # royal avenues to the gates
+            if r.random() < 0.06:
+                w.put("temple", bx, by, 0, r.choice((0, 90, 180, 270)), 1.0)
+                continue
+            # houses round the block edge facing the streets, a garden court in the middle
+            for edge in range(4):
+                eyaw = (0, 90, 180, 270)[edge]
+                ea = math.radians(eyaw)
+                fx, fy = math.sin(ea), -math.cos(ea)       # outward (street) direction of this edge
+                tx, ty = math.cos(ea), math.sin(ea)
+                for q in range(3):
+                    t = (q - 1) * BLK / 3.1
+                    x = bx + fx * (BLK / 2 - 7) + tx * t + r.uniform(-0.8, 0.8)
+                    y = by + fy * (BLK / 2 - 7) + ty * t + r.uniform(-0.8, 0.8)
+                    nm = f"mansion_{r.randrange(6)}" if r.random() < 0.08 else f"house_{r.randrange(6)}"
+                    sc = r.uniform(0.62, 0.72) if nm.startswith("mansion") else r.uniform(0.85, 1.05)
+                    w.put(nm, x, y, ground(x, y) - 0.2, eyaw, sc)
+            if r.random() < 0.8:
+                w.put(f"kadamba_{r.randrange(3)}" if r.random() < 0.5 else f"tree_{r.randrange(3)}", bx + r.uniform(-4, 4), by + r.uniform(-4, 4), 0, r.uniform(0, 360), r.uniform(0.9, 1.2))
+    # avenue trees along the royal avenues
+    for side in range(4):
+        for j in range(14):
+            d = 100 + j * 13.5
+            for sgn in (-1, 1):
+                a = side * math.pi / 2
+                x = CITY[0] + math.cos(a) * d - math.sin(a) * sgn * 11
+                y = CITY[1] + math.sin(a) * d + math.cos(a) * sgn * 11
+                w.put(f"kadamba_{(j + side) % 3}", x, y, 0, r.uniform(0, 360), 0.8)
+    # temples just outside the walls
+    for x, y in ((CITY[0] - H - 60, CITY[1] + 120), (CITY[0] + 80, CITY[1] - H - 70), (CITY[0] + H + 70, CITY[1] - 150)):
         w.put("temple", x, y, 0, r.uniform(0, 30), 1.4)
 
     # ---- trees: groves round the enclosure and along the Ganga
-    for i in range(3):
-        w.piece(f"kadamba_{i}", bm.k_kadamba(r, r.uniform(10, 14)), "kadamba")
-        w.piece(f"tree_{i}", bm.k_tree(r, r.uniform(10, 15)), "broadleaf")
     w.piece("palm", bm.k_palm(r, 13), "tal palm")
     w.piece("banyan", bm.k_banyan(r, 20), "banyan")
     w.piece("reeds", bm.k_reeds(r), "reeds")
@@ -626,7 +732,7 @@ def build():
         dd = max(abs(x), abs(y))
         if dd < MOAT + 12:
             continue
-        if math.hypot(x - CITY[0], y - CITY[1]) < 115:
+        if abs(x - CITY[0]) < CITY_HALF + 12 and abs(y - CITY[1]) < CITY_HALF + 12:
             continue
         w.put(r.choice(names), x, y, ground(x, y) - 0.3, r.uniform(0, 360), r.uniform(0.85, 1.3))
     for _ in range(90):
@@ -646,6 +752,13 @@ def build():
         if abs(t) < 14:
             continue
         w.put(r.choice(names[:6]), x, y, 0, r.uniform(0, 360), r.uniform(0.8, 1.0))
+    # foreground framing trees for the city establishing shot
+    (cx, cy, cz), (tx, ty, _) = SHOTS["city"]["cam"][0], SHOTS["city"]["cam"][1]
+    L = math.hypot(tx - cx, ty - cy)
+    fx, fy = (tx - cx) / L, (ty - cy) / L
+    lx, ly = -fy, fx
+    for fwd, side, nm, sc in ((150, 88, "banyan", 1.7), (175, -92, "kadamba_1", 1.8), (210, 70, "tree_2", 1.6), (230, -60, "palm", 1.4)):
+        w.put(nm, cx + fx * fwd + lx * side, cy + fy * fwd + ly * side, -0.3, r.uniform(0, 360), sc)
     w.piece("mannequin", bm.k_mannequin(), "faceless scale figure")
     for x, y, yaw in ((0.6, -18.6, 180), (-2.5, -24.0, 20), (3.0, -25.0, -30)):
         w.put("mannequin", x, y, 0.7 if y > -21 else 0.05, yaw)
@@ -659,27 +772,27 @@ def _mk_pav(w, v):
 
 
 SHOTS = {
-    "wide": dict(cam=((40.0, -86.0, 25.0), (-8.0, 10.0, 3.0), 22, 0.0, 0.0),
+    "wide": dict(cam=((78.0, -152.0, 44.0), (-4.0, -2.0, 4.0), 26, 0.0, 0.0),
                  sun=dict(sun_elev=42, sun_azim=225, zenith=(0.12, 0.30, 0.68), horizon=(0.80, 0.82, 0.86), glow=(1.0, 0.85, 0.6),
                           glow_power=6.0, glow_strength=0.5, sun_strength=5.0, sun_rgb=(1.0, 0.80, 0.56), sky_strength=1.0, curve=0.6),
                  haze=((0.92, 0.88, 0.82), 900, 0.6, 1.0), exposure=-0.2,
                  post=dict(bloom=0.16, haze=(0.03, (1.0, 0.95, 0.88)), warm=0.05, vignette=0.2,
                            sky=dict(top=(0.30, 0.52, 0.85), bottom=(0.92, 0.92, 0.90), horizon=0.55, gamma=0.8, clouds=0.55,
                                     cloud_col=(1.0, 0.98, 0.94), cloud_shade=(0.72, 0.74, 0.82), band=(0.0, 0.5), seed=21))),
-    "under_fish": dict(cam=((3.2, -14.5, 1.0), (0.0, 0.0, 13.5), 14, 0.0, 0.0),
+    "under_fish": dict(cam=((1.6, -22.8, 1.5), (0.0, 0.0, 16.0), 20, 0.0, 0.0),
                        sun=dict(sun_elev=40, sun_azim=240, zenith=(0.10, 0.28, 0.70), horizon=(0.80, 0.82, 0.86), glow=(1.0, 0.85, 0.6),
                                 glow_power=6.0, glow_strength=0.5, sun_strength=5.0, sun_rgb=(1.0, 0.80, 0.56), sky_strength=1.0, curve=0.6),
                        haze=((0.92, 0.88, 0.82), 900, 0.5, 1.0), exposure=-0.2,
                        post=dict(bloom=0.2, haze=(0.0, (1.0, 0.95, 0.88)), warm=0.05, vignette=0.25,
                                  sky=dict(top=(0.20, 0.42, 0.80), bottom=(0.78, 0.86, 0.94), horizon=1.0, gamma=1.2, clouds=0.6,
                                           cloud_col=(1.0, 0.98, 0.94), cloud_shade=(0.70, 0.72, 0.82), band=(0.0, 0.9), seed=8))),
-    "city": dict(cam=((-760.0, -880.0, 170.0), (-120.0, -110.0, 0.0), 34, 0.0, 0.0),
+    "city": dict(cam=((-930.0, -900.0, 62.0), (-380.0, -360.0, 0.0), 30, 0.08, 0.0),
                  sun=dict(sun_elev=30, sun_azim=200, zenith=(0.12, 0.30, 0.68), horizon=(0.85, 0.84, 0.82), glow=(1.0, 0.85, 0.6),
                           glow_power=6.0, glow_strength=0.5, sun_strength=5.0, sun_rgb=(1.0, 0.76, 0.50), sky_strength=1.0, curve=0.6),
                  haze=((0.95, 0.88, 0.80), 1400, 0.65, 1.0), exposure=-0.2,
                  post=dict(bloom=0.16, haze=(0.04, (1.0, 0.94, 0.86)), warm=0.05, vignette=0.22,
-                           sky=dict(top=(0.34, 0.54, 0.82), bottom=(0.98, 0.90, 0.80), horizon=0.3, gamma=0.8, clouds=0.5,
-                                    cloud_col=(1.0, 0.97, 0.92), cloud_shade=(0.72, 0.72, 0.80), band=(0.0, 0.3), seed=4))),
+                           sky=dict(top=(0.34, 0.54, 0.82), bottom=(0.96, 0.90, 0.82), horizon=0.46, gamma=0.9, clouds=0.45,
+                                    cloud_col=(1.0, 0.97, 0.92), cloud_shade=(0.72, 0.72, 0.80), band=(0.02, 0.36), seed=4))),
 }
 
 

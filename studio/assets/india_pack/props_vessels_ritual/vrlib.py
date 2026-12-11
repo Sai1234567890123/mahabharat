@@ -292,3 +292,30 @@ def handmade(ob, amp=0.006, seed=1):
         k = 1 + amp * (math.sin(2 * a + ph[0] + v.co.z * 9) * 0.6 + math.sin(3 * a + ph[1]) * 0.4)
         v.co.x *= k
         v.co.y *= k
+
+
+# ------------------------------------------------------------------ emissive look fix
+# Fire / flame materials: dark base colour so the sun does not wash them out, and a stronger
+# saturated emission (AgX keeps it orange instead of pale peach). Patched into ipk.mat so every
+# lathe/sphere/tube built with a palette name gets it.
+ipk.PALETTE["fire"] = ((1.00, 0.12, 0.0), 1.0, 0.0)
+ipk.PALETTE["fire_core"] = ((1.00, 0.36, 0.02), 1.0, 0.0)
+ipk.PALETTE["ember"] = ((1.00, 0.12, 0.0), 0.8, 0.0)
+ipk.PALETTE["ghee_flame"] = ((1.00, 0.36, 0.03), 0.5, 0.0)
+EMIT_FIX = {"fire": 1.5, "fire_core": 2.6, "ember": 1.2, "ghee_flame": 2.2}
+_ipk_mat = ipk.mat
+
+
+def _mat_fixed(name):
+    m = _ipk_mat(name)
+    if name in EMIT_FIX and not m.get("vr_fixed"):
+        b = m.node_tree.nodes.get("Principled BSDF")
+        col = ipk.PALETTE[name][0]
+        b.inputs["Base Color"].default_value = (col[0] * 0.25, col[1] * 0.25, col[2] * 0.25, 1)
+        b.inputs["Emission Color"].default_value = (*col, 1)
+        b.inputs["Emission Strength"].default_value = EMIT_FIX[name]
+        m["vr_fixed"] = 1
+    return m
+
+
+ipk.mat = _mat_fixed

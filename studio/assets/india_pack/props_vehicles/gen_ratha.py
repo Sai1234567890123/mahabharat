@@ -209,14 +209,31 @@ def ratha(v):
     bf = vlib.banner_fn((sx_ + 0.0, sy_ + 0.04, btop), bL, bD, wave=v.get("wave", 0.10), swallow=0.22)
     cloth = vlib.cloth_grid(P + "banner", bf, 18, 6, v["banner_mat"], thick=0.008)
     banner_parts.append(cloth)
-    if v.get("banner_emblem") == "sun":
+    if v.get("banner_emblem") in ("sun", "ape"):
         u0, w0 = 0.42, 0.5
         c = Vector(bf(u0, w0))
         tang = Vector(bf(u0 + 0.02, w0)) - Vector(bf(u0 - 0.02, w0))
         side = Vector((0, 0, 1)).cross(tang).normalized()
         for sgn in (-1, 1):
-            banner_parts += vlib.emblem_sun(P + f"bsun{sgn}", bD * 0.30, tuple(c + side * sgn * 0.022),
-                                            tuple(side * sgn), "gold")
+            if v["banner_emblem"] == "sun":
+                banner_parts += vlib.emblem_sun(P + f"bsun{sgn}", bD * 0.30, tuple(c + side * sgn * 0.022),
+                                                tuple(side * sgn), "gold")
+            else:
+                banner_parts += vlib.emblem_ape(P + f"bape{sgn}", bD * 0.27, tuple(c + side * sgn * 0.022),
+                                                tuple(side * sgn), "gold", field=v["banner_mat"])
+    if v.get("banner_emblem") == "palm":
+        from mathutils import Matrix
+        c = Vector(bf(0.40, 0.5))
+        tang = Vector(bf(0.42, 0.5)) - Vector(bf(0.38, 0.5))
+        side = Vector((0, 0, 1)).cross(tang).normalized()
+        h = bD * 0.66
+        for sgn in (-1, 1):
+            pp = vlib.emblem_palm(P + f"bpalm{sgn}", h, tuple(c - Vector((0, 0, h * 0.52))), "gold")
+            M = (Matrix.Translation(c + side * sgn * 0.012) @ Matrix.Rotation(math.atan2(tang.y, tang.x), 4, "Z") @
+                 Matrix.Translation(-c))
+            for o in pp:
+                o.matrix_world = M @ o.matrix_world
+            banner_parts += pp
     body.append(rod(P + "bannerbar", (sx_, sy_ - 0.04, btop + 0.02), (sx_, sy_ + 0.10, btop + 0.02), 0.012, m["trim"], segs=6))
     # umbrella socket
     ux, uy = -(bw - 0.05), yr - 0.07
@@ -387,10 +404,29 @@ VARIANTS = {
                              "slimmer pole, blue banner (swap for the ape standard in the Gograhana scenes). Same rig."),
     "IPK_Veh_Ratha_Karna": (dict(BASE, name="IPK_Veh_Ratha_Karna", mat=dict(MAT_ROYAL, panel="lacquer_red",
                                                                          spoke="gold_dark", felloe="teak_dark"),
-                                 banner_mat="silk_saffron", banner_emblem="sun", wave=0.03, umbrella=2.45),
+                                 banner_mat="silk_saffron_deep", banner_emblem="sun", wave=0.03, umbrella=2.45),
                             "Karna's ratha (Jaitra-style): gold with red-lacquer panels, gold-dark spokes, saffron banner "
                             "with a gold sun on both faces, white royal chhatra in the umbrella socket. Same rig: the "
                             "wheels are separate bones, so the sinking-wheel beat can tilt and sink wheel_L/root."),
+    "IPK_Veh_Ratha_Arjuna": (dict(BASE, name="IPK_Veh_Ratha_Arjuna",
+                                  mat=dict(MAT_ROYAL, felloe="silver_steel", spoke="silver_steel", clad="gold",
+                                           post="silver_steel", panel="lacquer_green", pole="silver_steel",
+                                           staff="silver_steel", hub="gold"),
+                                  banner_mat="silk_green_deep", banner_emblem="ape", wave=0.03, banner_L=1.8,
+                                  banner_D=0.92, staff_h=6.6),
+                             "Arjuna's ratha (Kapidhvaja, Nandighosha): silver-steel wheels, posts and pole with gold "
+                             "rails, cladding and naves, deep green lacquer panels with gold rosettes, tall silver staff "
+                             "with the green ape-badge banner on both faces (no umbrella: Krishna drives). Same rig and "
+                             "test action; matches the series armour colours (silver-steel with gold, green sash)."),
+    "IPK_Veh_Ratha_Bhishma": (dict(BASE, name="IPK_Veh_Ratha_Bhishma",
+                                   mat=dict(MAT_ROYAL, felloe="silver", spoke="ivory", clad="silver", hub="silver",
+                                            post="silver", rail="gold", panel="ivory", trim="gold", pole="ivory",
+                                            staff="silver", floor="teak"),
+                                   banner_mat="silk_white", banner_emblem="palm", wave=0.03, umbrella=2.45,
+                                   staff_h=6.8, banner_L=1.8, banner_D=0.92),
+                              "Bhishma's ratha: silver and ivory with gold rails and rosettes, ivory pole and spokes, "
+                              "white silk banner with a gold palmyra palm on both faces (Taladhvaja), white royal "
+                              "chhatra. Same rig and test action."),
 }
 
 WHEELS = {

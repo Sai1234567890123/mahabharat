@@ -19,6 +19,97 @@
   "build_s": 9.4
  },
  {
+  "name": "IPK_Arch_AshramHut_Rect",
+  "tris": 3728,
+  "size_m": [
+   7.7,
+   7.61,
+   4.755
+  ],
+  "glb": "glb/IPK_Arch_AshramHut_Rect.glb",
+  "preview": "previews/IPK_Arch_AshramHut_Rect.jpg",
+  "materials": [
+   "M_bamboo",
+   "M_mud",
+   "M_mud_wash",
+   "M_rope",
+   "M_sal_wood",
+   "M_thatch",
+   "M_thatch_dk"
+  ],
+  "notes": "Rectangular ashram hut 6.0 x 4.2 m: mud walls with door and barred side windows, sal post-and-plate frame, ridge on king posts, bamboo rafters, layered gable thatch extended over a front veranda on bamboo posts, ridge bundle with rope ties, wattle gables.",
+  "build_s": 7.0
+ },
+ {
+  "name": "IPK_Arch_AshramHut_Round",
+  "tris": 6860,
+  "size_m": [
+   7.267,
+   7.28,
+   5.57
+  ],
+  "glb": "glb/IPK_Arch_AshramHut_Round.glb",
+  "preview": "previews/IPK_Arch_AshramHut_Round.jpg",
+  "materials": [
+   "M_bamboo",
+   "M_mud",
+   "M_mud_wash",
+   "M_rope",
+   "M_sal_wood",
+   "M_teak",
+   "M_teak_dark",
+   "M_terracotta",
+   "M_thatch",
+   "M_thatch_dk"
+  ],
+  "notes": "Round gurukul hut: 2.6 m radius mud-plaster wall on a raised mud plinth, lime-wash dado and terracotta band, sal door frame and half-open plank door, bamboo rafters on a wall plate, four-layer conical thatch with 0.95 m overhang, rope bands and bound top-knot.",
+  "build_s": 7.8
+ },
+ {
+  "name": "IPK_Arch_AshramHut_RoundSmall",
+  "tris": 6378,
+  "size_m": [
+   5.484,
+   5.498,
+   5.77
+  ],
+  "glb": "glb/IPK_Arch_AshramHut_RoundSmall.glb",
+  "preview": "previews/IPK_Arch_AshramHut_RoundSmall.jpg",
+  "materials": [
+   "M_bamboo",
+   "M_mud",
+   "M_mud_wash",
+   "M_rope",
+   "M_sal_wood",
+   "M_teak",
+   "M_teak_dark",
+   "M_terracotta",
+   "M_thatch",
+   "M_thatch_dk"
+  ],
+  "notes": "Small round kutir (1.7 m radius, 1.8 m walls) with a steeper four-layer thatch cone: a student's or hermit's hut.",
+  "build_s": 7.5
+ },
+ {
+  "name": "IPK_Arch_Bastion_Round_Sand",
+  "tris": 10416,
+  "size_m": [
+   7.9,
+   7.9,
+   8.58
+  ],
+  "glb": "glb/IPK_Arch_Bastion_Round_Sand.glb",
+  "preview": "previews/IPK_Arch_Bastion_Round_Sand.jpg",
+  "materials": [
+   "M_lacquer_blk",
+   "M_sandstone",
+   "M_sandstone_lt",
+   "M_sandstone_md"
+  ],
+  "notes": "Round fort bastion (burj), 7.2 m at the foot, battered drum in courses, arrow slits, corbelled ring, merlon parapet ring, walk at 7.0 m. Red-buff sandstone.",
+  "build_s": 13.0
+ },
+ {
   "name": "IPK_Arch_Bhadrasana_Teak",
   "tris": 3056,
   "size_m": [
@@ -35,6 +126,44 @@
   ],
   "notes": "Courtier's bhadrasana: teak frame with turned legs and gold rings, saffron cushion, arm rails with kalash caps, low lattice back with horseshoe crest. Seat 0.42 m.",
   "build_s": 10.8
+ },
+ {
+  "name": "IPK_Arch_DoorFrame_Sand",
+  "tris": 9508,
+  "size_m": [
+   2.755,
+   1.28,
+   3.5
+  ],
+  "glb": "glb/IPK_Arch_DoorFrame_Sand.glb",
+  "preview": "previews/IPK_Arch_DoorFrame_Sand.jpg",
+  "materials": [
+   "M_sandstone",
+   "M_sandstone_dk",
+   "M_sandstone_lt"
+  ],
+  "notes": "Same carved doorway in sandstone (shrine / palace stone doorway), no leaves.",
+  "build_s": 6.3
+ },
+ {
+  "name": "IPK_Arch_DoorFrame_Teak",
+  "tris": 9724,
+  "size_m": [
+   2.755,
+   1.613,
+   3.5
+  ],
+  "glb": "glb/IPK_Arch_DoorFrame_Teak.glb",
+  "preview": "previews/IPK_Arch_DoorFrame_Teak.jpg",
+  "materials": [
+   "M_brass",
+   "M_sandstone",
+   "M_sandstone_lt",
+   "M_teak",
+   "M_teak_dark"
+  ],
+  "notes": "Carved teak door frame (dvara): four stepped bands with bead and rosette courses, lintel medallion, projecting cornice with volute ends and kalash crest, pot bases, threshold and half-moon step; two plank leaves standing open. Opening 1.2 x 2.25 m.",
+  "build_s": 6.3
  },
  {
   "name": "IPK_Arch_Gateway_Palace_Marble",
@@ -75,6 +204,133 @@
   ],
   "notes": "Palace gateway: moulded piers with niches, horseshoe (chaitya) arch 4 m clear, spandrels, dentil frieze, eave, merlon parapet, chaitya gable and kalash finials. Open passage 2 m deep. Sandstone.",
   "build_s": 8.4
+ },
+ {
+  "name": "IPK_Arch_Ghat_Corner",
+  "tris": 4752,
+  "size_m": [
+   5.988,
+   6.0,
+   3.0
+  ],
+  "glb": "glb/IPK_Arch_Ghat_Corner.glb",
+  "preview": "previews/IPK_Arch_Ghat_Corner.jpg",
+  "materials": [
+   "M_sandstone",
+   "M_sandstone_lt",
+   "M_sandstone_md",
+   "M_sandstone_wet"
+  ],
+  "notes": "Outer-corner ghat module 6 x 6 m: steps wrap round the -X and -Y sides, matching Straight modules on +X/+Y.",
+  "build_s": 6.1
+ },
+ {
+  "name": "IPK_Arch_Ghat_EndCheek",
+  "tris": 4324,
+  "size_m": [
+   6.644,
+   6.35,
+   3.72
+  ],
+  "glb": "glb/IPK_Arch_Ghat_EndCheek.glb",
+  "preview": "previews/IPK_Arch_Ghat_EndCheek.jpg",
+  "materials": [
+   "M_brass",
+   "M_sandstone",
+   "M_sandstone_lt",
+   "M_sandstone_md",
+   "M_sandstone_wet"
+  ],
+  "notes": "Straight ghat module with a sloping cheek wall, coping and a brass-cupped lamp pillar on the +X end (end of a run).",
+  "build_s": 6.6
+ },
+ {
+  "name": "IPK_Arch_Ghat_Landing",
+  "tris": 4100,
+  "size_m": [
+   6.0,
+   6.084,
+   3.64
+  ],
+  "glb": "glb/IPK_Arch_Ghat_Landing.glb",
+  "preview": "previews/IPK_Arch_Ghat_Landing.jpg",
+  "materials": [
+   "M_sandstone",
+   "M_sandstone_lt",
+   "M_sandstone_md"
+  ],
+  "notes": "Paved ghat landing 6 x 6 m at 3.0 m with running-bond slabs, moulded water-side edge and two bollards; fits behind or between flights.",
+  "build_s": 6.1
+ },
+ {
+  "name": "IPK_Arch_Ghat_Straight",
+  "tris": 3780,
+  "size_m": [
+   5.988,
+   5.988,
+   3.0
+  ],
+  "glb": "glb/IPK_Arch_Ghat_Straight.glb",
+  "preview": "previews/IPK_Arch_Ghat_Straight.jpg",
+  "materials": [
+   "M_sandstone",
+   "M_sandstone_lt",
+   "M_sandstone_md",
+   "M_sandstone_wet"
+  ],
+  "notes": "Ghat flight module 6 x 6 m, 10 risers x 0.3 m (top 3.0 m), 0.6 m treads; staggered dressed sandstone blocks with bevelled arrises, water-stained lowest two courses. Tiles along X.",
+  "build_s": 6.7
+ },
+ {
+  "name": "IPK_Arch_Jali_Geometric",
+  "tris": 13488,
+  "size_m": [
+   1.2,
+   0.16,
+   2.743
+  ],
+  "glb": "glb/IPK_Arch_Jali_Geometric.glb",
+  "preview": "previews/IPK_Arch_Jali_Geometric.jpg",
+  "materials": [
+   "M_teak",
+   "M_teak_dark"
+  ],
+  "notes": "Carved teak jali screen 1.2 x 2.1 m (+ horseshoe crest): pierced diagonal lattice (diamond piercings), moulded frame with dark fillets, bead course, lotus boss and finial.",
+  "build_s": 6.3
+ },
+ {
+  "name": "IPK_Arch_Jali_LotusGrid",
+  "tris": 18336,
+  "size_m": [
+   1.2,
+   0.16,
+   2.743
+  ],
+  "glb": "glb/IPK_Arch_Jali_LotusGrid.glb",
+  "preview": "previews/IPK_Arch_Jali_LotusGrid.jpg",
+  "materials": [
+   "M_teak",
+   "M_teak_dark"
+  ],
+  "notes": "Teak jali screen with a lotus grid (four-lobed piercings leaving rosette bars).",
+  "build_s": 5.9
+ },
+ {
+  "name": "IPK_Arch_Jali_Star",
+  "tris": 12704,
+  "size_m": [
+   1.2,
+   0.16,
+   2.743
+  ],
+  "glb": "glb/IPK_Arch_Jali_Star.glb",
+  "preview": "previews/IPK_Arch_Jali_Star.jpg",
+  "materials": [
+   "M_sal_wood",
+   "M_teak_dark"
+  ],
+  "notes": "Sal-wood jali screen with eight-point star piercings.",
+  "build_s": 6.2
  },
  {
   "name": "IPK_Arch_Mandapa16_Hastina_Marble",
@@ -129,6 +385,42 @@
   ],
   "notes": "Roof-only module of the pavilion (ring beam, ceiling, tiered roof), base at z=0: set it on any 4 x 4-bay ring of 4.5 m kit pillars (pillar centres at +-6 m).",
   "build_s": 12.4
+ },
+ {
+  "name": "IPK_Arch_Parapet_Run_Marble",
+  "tris": 384,
+  "size_m": [
+   3.0,
+   0.6,
+   1.7
+  ],
+  "glb": "glb/IPK_Arch_Parapet_Run_Marble.glb",
+  "preview": "previews/IPK_Arch_Parapet_Run_Marble.jpg",
+  "materials": [
+   "M_gold",
+   "M_lacquer_blk",
+   "M_marble"
+  ],
+  "notes": "Parapet strip 3.0 m, white marble with gold coping, lotus-bud merlons; back at y=0.",
+  "build_s": 9.5
+ },
+ {
+  "name": "IPK_Arch_Parapet_Run_Sand",
+  "tris": 384,
+  "size_m": [
+   3.0,
+   0.6,
+   1.7
+  ],
+  "glb": "glb/IPK_Arch_Parapet_Run_Sand.glb",
+  "preview": "previews/IPK_Arch_Parapet_Run_Sand.jpg",
+  "materials": [
+   "M_lacquer_blk",
+   "M_sandstone",
+   "M_sandstone_lt"
+  ],
+  "notes": "Parapet strip 3.0 m with coping, lotus-bud merlons and loopholes, for roofs and terraces; back at y=0.",
+  "build_s": 14.6
  },
  {
   "name": "IPK_Arch_PillarBandedKirti_Marble",
@@ -267,6 +559,76 @@
   "build_s": 7.7
  },
  {
+  "name": "IPK_Arch_Plinth_Corner_Marble",
+  "tris": 484,
+  "size_m": [
+   2.0,
+   2.0,
+   1.5
+  ],
+  "glb": "glb/IPK_Arch_Plinth_Corner_Marble.glb",
+  "preview": "previews/IPK_Arch_Plinth_Corner_Marble.jpg",
+  "materials": [
+   "M_gold",
+   "M_marble"
+  ],
+  "notes": "Outer-corner pier for Plinth_Run (same profile on four faces, 2.0 m square). Place at the corner; runs butt into its sides. Hastinapur white marble, carved-gold trim.",
+  "build_s": 12.5
+ },
+ {
+  "name": "IPK_Arch_Plinth_Corner_Sand",
+  "tris": 484,
+  "size_m": [
+   2.0,
+   2.0,
+   1.5
+  ],
+  "glb": "glb/IPK_Arch_Plinth_Corner_Sand.glb",
+  "preview": "previews/IPK_Arch_Plinth_Corner_Sand.jpg",
+  "materials": [
+   "M_sandstone",
+   "M_sandstone_lt"
+  ],
+  "notes": "Outer-corner pier for Plinth_Run (same profile on four faces, 2.0 m square). Place at the corner; runs butt into its sides. Red-buff Kuru sandstone.",
+  "build_s": 10.3
+ },
+ {
+  "name": "IPK_Arch_Plinth_Run_Marble",
+  "tris": 3044,
+  "size_m": [
+   3.0,
+   1.0,
+   1.5
+  ],
+  "glb": "glb/IPK_Arch_Plinth_Run_Marble.glb",
+  "preview": "previews/IPK_Arch_Plinth_Run_Marble.jpg",
+  "materials": [
+   "M_gold",
+   "M_marble",
+   "M_marble_vein"
+  ],
+  "notes": "Adhishthana moulded plinth run, 3.0 m long, 1.5 m high (top = floor level): upana, jagati with lotus-petal course, rounded kumuda, kantha recess with pilasters and inlaid panels, bead course, pattika. Back face at y=0, projects 1.0 m toward -Y. Tiles along X. Hastinapur white marble, carved-gold trim.",
+  "build_s": 10.8
+ },
+ {
+  "name": "IPK_Arch_Plinth_Run_Sand",
+  "tris": 3044,
+  "size_m": [
+   3.0,
+   1.0,
+   1.5
+  ],
+  "glb": "glb/IPK_Arch_Plinth_Run_Sand.glb",
+  "preview": "previews/IPK_Arch_Plinth_Run_Sand.jpg",
+  "materials": [
+   "M_sandstone",
+   "M_sandstone_dk",
+   "M_sandstone_lt"
+  ],
+  "notes": "Adhishthana moulded plinth run, 3.0 m long, 1.5 m high (top = floor level): upana, jagati with lotus-petal course, rounded kumuda, kantha recess with pilasters and inlaid panels, bead course, pattika. Back face at y=0, projects 1.0 m toward -Y. Tiles along X. Red-buff Kuru sandstone.",
+  "build_s": 9.5
+ },
+ {
   "name": "IPK_Arch_SabhaDais_Marble",
   "tris": 2148,
   "size_m": [
@@ -322,6 +684,40 @@
   ],
   "notes": "Lion-legged throne: four turned legs with lion paws, lion-head protomes on the front legs, gold seat frame with black-enamel band and rubies, red silk cushion and bolster, scroll armrests, horseshoe backrest with enamel field and gold sun halo, chhatra parasol on a staff (3.6 m high overall).",
   "build_s": 9.6
+ },
+ {
+  "name": "IPK_Arch_Stair_Balustrade_Marble",
+  "tris": 6696,
+  "size_m": [
+   3.14,
+   3.44,
+   2.978
+  ],
+  "glb": "glb/IPK_Arch_Stair_Balustrade_Marble.glb",
+  "preview": "previews/IPK_Arch_Stair_Balustrade_Marble.jpg",
+  "materials": [
+   "M_gold",
+   "M_marble"
+  ],
+  "notes": "Stairway 3.0 x 3.0 m, 10 risers x 0.15 m (top 1.5 m = Plinth_Run top), climbing toward +Y; sloping balustrades with turned balusters, rail, newel posts with kalash finials. Hastinapur white marble, carved-gold trim.",
+  "build_s": 13.8
+ },
+ {
+  "name": "IPK_Arch_Stair_Balustrade_Sand",
+  "tris": 6696,
+  "size_m": [
+   3.14,
+   3.44,
+   2.978
+  ],
+  "glb": "glb/IPK_Arch_Stair_Balustrade_Sand.glb",
+  "preview": "previews/IPK_Arch_Stair_Balustrade_Sand.jpg",
+  "materials": [
+   "M_sandstone",
+   "M_sandstone_lt"
+  ],
+  "notes": "Stairway 3.0 x 3.0 m, 10 risers x 0.15 m (top 1.5 m = Plinth_Run top), climbing toward +Y; sloping balustrades with turned balusters, rail, newel posts with kalash finials. Red-buff Kuru sandstone.",
+  "build_s": 14.5
  },
  {
   "name": "IPK_Arch_ThroneDais_Assembled",
@@ -395,5 +791,62 @@
   ],
   "notes": "Small shrine / garden torana: two architraves, 2.4 m post centres, ~6.4 m tall. Sandstone.",
   "build_s": 7.9
+ },
+ {
+  "name": "IPK_Arch_Wall_CornerTower_Sand",
+  "tris": 11208,
+  "size_m": [
+   2.84,
+   2.84,
+   7.48
+  ],
+  "glb": "glb/IPK_Arch_Wall_CornerTower_Sand.glb",
+  "preview": "previews/IPK_Arch_Wall_CornerTower_Sand.jpg",
+  "materials": [
+   "M_lacquer_blk",
+   "M_sandstone",
+   "M_sandstone_lt",
+   "M_sandstone_md"
+  ],
+  "notes": "Square corner tower 2.4 x 2.4 m (walk 5.9 m) with merlons on four sides and kalash corner finials; Wall_Straight modules butt into its faces. Red-buff sandstone.",
+  "build_s": 10.8
+ },
+ {
+  "name": "IPK_Arch_Wall_Straight_Marble",
+  "tris": 10512,
+  "size_m": [
+   6.0,
+   1.745,
+   6.58
+  ],
+  "glb": "glb/IPK_Arch_Wall_Straight_Marble.glb",
+  "preview": "previews/IPK_Arch_Wall_Straight_Marble.jpg",
+  "materials": [
+   "M_gold",
+   "M_lacquer_blk",
+   "M_marble",
+   "M_marble_vein"
+  ],
+  "notes": "Curtain wall module 6.0 m long x 1.2 m thick, wall-walk at 5.0 m, ashlar faces with staggered joints, battered footing, string course, parapet with lotus-bud merlons and loophole slots on the outer (-Y) face. Tiles along X; butts into Wall_CornerTower. Hastinapur white marble, carved-gold trim.",
+  "build_s": 11.4
+ },
+ {
+  "name": "IPK_Arch_Wall_Straight_Sand",
+  "tris": 10512,
+  "size_m": [
+   6.0,
+   1.745,
+   6.58
+  ],
+  "glb": "glb/IPK_Arch_Wall_Straight_Sand.glb",
+  "preview": "previews/IPK_Arch_Wall_Straight_Sand.jpg",
+  "materials": [
+   "M_lacquer_blk",
+   "M_sandstone",
+   "M_sandstone_lt",
+   "M_sandstone_md"
+  ],
+  "notes": "Curtain wall module 6.0 m long x 1.2 m thick, wall-walk at 5.0 m, ashlar faces with staggered joints, battered footing, string course, parapet with lotus-bud merlons and loophole slots on the outer (-Y) face. Tiles along X; butts into Wall_CornerTower. Red-buff Kuru sandstone.",
+  "build_s": 12.2
  }
 ]

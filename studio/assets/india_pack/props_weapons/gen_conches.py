@@ -25,7 +25,7 @@ class Shell:
         self.whorls = v.get("whorls", 6.0)
         self.R0, self.H0 = v.get("R0", 0.30), v.get("H0", 0.80)
         self.a, self.c = v.get("a", 0.33), v.get("c", 0.42)
-        self.canal = v.get("canal", 2.0)
+        self.canal = v.get("canal", 1.5)
         self.hand = -1 if v.get("sinistral") else 1
 
     def k(self, th):
@@ -51,10 +51,13 @@ class Shell:
         span = v.get("flare_span", 0.9)
         if th > -span and cs > -0.2:
             t = (th + span) / span
-            mod += v.get("flare", 0.07) * t * t * max(0.0, cs + 0.2)
+            mod += v.get("flare", 0.0) * t * t * max(0.0, cs + 0.2)
         down = max(0.0, -sn)
         dr = self.a * k * cs * mod - self.R0 * k * down ** 3 * v.get("canal_in", 1.0)
-        dz = self.c * k * sn * (1 + self.canal * down ** 3) * (1 + 0.3 * (mod - 1))
+        # the siphonal canal grows slower than the whorl (k**p), so successive canals stack into one
+        # tapering spout along the axis instead of leaving the last half-whorl as a thin fin
+        kc = k ** self.v.get("canal_p", 0.0)
+        dz = self.c * sn * (k + kc * self.canal * down ** 3) * (1 + 0.3 * (mod - 1))
         er = Vector((math.cos(th), self.hand * math.sin(th), 0.0))
         p = self.centre(th) + er * dr + Vector((0, 0, dz))
         if off:
@@ -89,19 +92,46 @@ def build_shell(sh, v):
     S = v.get("segs", 22)
     ths = sh.thetas()
     bm = bmesh.new()
-    rings = []
-    for th in ths:
-        rings.append([bm.verts.new(sh.P(th, 2 * math.pi * i / S)) for i in range(S)])
-    for r0, r1 in zip(rings, rings[1:]):
-        for i in range(S):
-            j = (i + 1) % S
-            bm.faces.new((r0[i], r0[j], r1[j], r1[i]))
-    apex = bm.verts.new(sh.centre(ths[0]))
-    for i in range(S):
-        bm.faces.new((apex, rings[0][(i + 1) % S], rings[0][i]))
-    bmesh.ops.recalc_face_normals(bm, faces=bm.faces)
-    shell = ipk.obj_from_bm("shell", bm, v["shell"])
+    i0 = next(i for i, th in enumerate(ths) if th >= -2 * math.pi * v.get("wall_whorls", 1.15))
+
+    def part(lo, hi, apex_cap):
+        bm = bmesh.new()
+        rings = [[bm.verts.new(sh.P(th, 2 * math.pi * i / S)) for i in range(S)] for th in ths[lo:hi]]
+        for r0, r1 in zip(rings, rings[1:]):
+            for i in range(S):
+                j = (i + 1) % S
+                bm.faces.new((r0[i], r0[j], r1[j], r1[i]))
+        if apex_cap:
+            apex = bm.verts.new(sh.centre(ths[0]))
+            for i in range(S):
+                bm.faces.new((apex, rings[0][(i + 1) % S], rings[0][i]))
+        return bm
+
+    late = part(i0, len(ths), False)
+    # self-intersecting whorls confuse recalc_face_normals: orient by the body whorl instead
+    late.normal_update()
+    score = 0.0
+    for f in late.faces:
+        c = f.calc_center_median()
+        score += f.normal.dot(c - sh.centre(0.0)) if c.z < -sh.H0 * 0.3 else 0.0
+    flip = score < 0
+    early = part(0, i0 + 1, True)
+    for bm in (late, early):
+        if flip:
+            for f in bm.faces:
+                f.normal_flip()
+    shell = ipk.obj_from_bm("shell", late, v["shell"])
     ipk.smooth(shell, 70)
+    spire = ipk.obj_from_bm("spire", early, v["shell"])
+    ipk.smooth(spire, 70)
+    # wall thickness on the body whorl: the lip gets a real edge and the inside shows the inner colour
+    shell.data.materials.append(ipk.mat(v.get("inner", "shell_inner")))
+    so = shell.modifiers.new("wall", "SOLIDIFY")
+    so.thickness = v.get("wall", 0.05) * sh.a
+    so.offset = -1.0
+    so.material_offset = 1
+    so.material_offset_rim = 0
+    so.use_even_offset = False
     # aperture: rolled lip + recessed glossy interior
     bm = bmesh.new()
     last = [sh.P(0.0, 2 * math.pi * i / S) for i in range(S)]
@@ -110,7 +140,8 @@ def build_shell(sh, v):
     depth = sh.a * 0.55
     inner = [c + (p - c) * 0.80 - t * depth * 0.5 for p in last]
     deep = [c + (p - c) * 0.45 - t * depth for p in last]
-    R = [[bm.verts.new(p) for p in ring] for ring in (last, inner, deep)]
+    inner = [c + (p - c) * 0.70 - t * depth * 0.6 for p in last]
+    R = [[bm.verts.new(p) for p in ring] for ring in (inner, deep)]
     for r0, r1 in zip(R, R[1:]):
         for i in range(S):
             j = (i + 1) % S
@@ -135,6 +166,19 @@ def build_shell(sh, v):
     W.sweep("liproll", pts, rr, rr, v["shell"], 8)
     if v.get("lip"):
         W.sweep("lip", pts, [r * 1.12 for r in rr], [r * 0.6 for r in rr], v["lip"], 8)
+    # siphonal spout: a solid tapering cone along the axis under the open canal groove
+    zb = min(vt.co.z for vt in shell.data.vertices)
+
+    zj = -sh.H0 - sh.c * 0.6
+    rj = v.get("spout_r", 0.34) * sh.a
+    prof = []
+    for i in range(9):
+        t = i / 8
+        z = zj + (zb - zj) * t
+        r = rj * (1 - t) ** 0.8 + 0.07 * sh.a * t
+        prof.append((r, z))
+    prof = [(0.0, zj + 0.1 * sh.a)] + prof + [(0.0, zb - 0.01 * sh.a)]
+    W.lathe("spout", prof, v["shell"], 18, loc=(0, 0, 0))
     return shell
 
 
@@ -150,14 +194,14 @@ def max_r(objs, z0, z1):
 def conch(v):
     sh = Shell(v)
     shell = build_shell(sh, v)
-    zs = [vt.co.z for vt in shell.data.vertices]
+    zs = [vt.co.z for o in ("shell", "spire") for vt in ipk.bpy.data.objects[o].data.vertices]
     ztop, zbot = max(zs), min(zs)
     H = ztop - zbot
     fit = v.get("fit")
     if fit:
         # mouthpiece over the apex
         d = H * v.get("mouth_len", 0.06)
-        r = max_r([shell], ztop - d, ztop) + 0.012 * H
+        r = max_r([ipk.bpy.data.objects["spire"]], ztop - d, ztop) + 0.012 * H
         W.lathe("mouth", [(0.0, ztop + 0.05 * H), (r * 0.42, ztop + 0.05 * H), (r * 0.40, ztop + 0.03 * H),
                           (r * 0.55, ztop + 0.015 * H), (r * 0.75, ztop), (r * 0.95, ztop - d * 0.6), (r * 1.04, ztop - d),
                           (r * 1.10, ztop - d * 1.05), (r * 0.95, ztop - d * 1.12)], fit, 24)
@@ -202,6 +246,7 @@ def conch(v):
     L = v["L"]
     sc = L / H
     M = W.rotm("Y", math.pi / 2) @ W.rotm("Z", math.pi / 2 * (1 if not v.get("sinistral") else -1))
+    M = W.rotm("X", math.radians(v.get("roll", 0.0))) @ M
     M = W.Matrix.Diagonal((sc, sc, sc, 1.0)) @ M @ W.tr(0, 0, -(ztop + zbot) / 2)
     objs = [o for o in ipk.bpy.context.scene.objects if o.type == "MESH"]
     for o in objs:
@@ -232,14 +277,14 @@ CONCHES = {
         "Arjuna's Devadatta, 0.33 m: pearl-white conch with silver mouthpiece, lip and bands set with blue "
         "lapis stones."),
     "IPK_Shankha_Paundra": (conch, dict(
-        name="IPK_Shankha_Paundra", L=0.52, shell="shell_rough", knob=0.30, knob_n=8, knob_s=0.8, cord=0.03,
-        cord_n=12, flare=0.1, fit="iron", canal_cap=True, mouth_len=0.12,
+        name="IPK_Shankha_Paundra", L=0.52, shell="shell_rough", knob=0.32, knob_n=8, knob_s=0.8, cord=0.03,
+        cord_n=12, flare=0.03, res_hi=72, fit="iron", canal_cap=True, mouth_len=0.06,
         bands=[(-0.3, -T * 1.05, -0.2, 0.075, "iron"), (-1.1, -T * 0.9, -0.35, 0.07, "iron")]),
         "Bhima's Paundra, 0.52 m: huge, heavy, rough-ribbed conch with big shoulder knobs and plain iron "
         "mouthpiece, canal cap and bands."),
     "IPK_Shankha_Anantavijaya": (conch, dict(
         name="IPK_Shankha_Anantavijaya", L=0.35, shell="shell_white", q=1.75, H0=0.95, a=0.29, c=0.44,
-        canal=2.4, knob=0.06, knob_n=11, cord=0.006, fit="gold", canal_cap=True, lip="gold",
+        canal=1.9, knob=0.06, knob_n=11, cord=0.006, fit="gold", canal_cap=True, lip="gold",
         bands=[(0.15, -T * 1.05, -0.2, 0.04, "gold"), (-0.35, -T * 1.0, -0.25, 0.04, "gold"),
                (-0.85, -T * 0.9, -0.3, 0.04, "gold")]),
         "Yudhishthira's Anantavijaya, 0.35 m: slender, elegant, smooth white conch with three fine gold "
@@ -255,8 +300,8 @@ CONCHES = {
         name="IPK_Shankha_Manipushpaka", L=0.29, shell="shell_rose", inner="shell_white", knob=0.13, knob_n=9,
         cord=0.012, fit="gold", lip="gold",
         bands=[(0.1, -T * 1.0, -0.3, 0.045, "gold")],
-        flowers=[(-0.35, -T * 0.75, 0.05, "ruby", "pearl"), (-0.35, -T * 0.45, 0.05, "ruby", "pearl"),
-                 (-0.35, -T * 0.15, 0.05, "ruby", "pearl")]),
+        flowers=[(-0.35, -T * 0.75, 0.085, "ruby", "pearl"), (-0.35, -T * 0.45, 0.085, "ruby", "pearl"),
+                 (-0.35, -T * 0.15, 0.085, "ruby", "pearl")]),
         "Sahadeva's Manipushpaka ('jewel-flower'), 0.29 m: rose conch with gold mouthpiece, lip and band and "
         "three jewel flowers of rubies and pearls (pairs with Sughosha)."),
     "IPK_Shankha_Temple": (conch, dict(
@@ -264,7 +309,7 @@ CONCHES = {
         mouth_len=0.08),
         "Plain temple / household conch, 0.22 m, with a brass mouthpiece. Puja and court dressing."),
     "IPK_Shankha_Dakshinavarti": (conch, dict(
-        name="IPK_Shankha_Dakshinavarti", L=0.24, shell="shell_cream", sinistral=True, knob=0.09, knob_n=10,
+        name="IPK_Shankha_Dakshinavarti", L=0.24, shell="shell_cream", sinistral=True, roll=-90, knob=0.09, knob_n=10,
         cord=0.008, fit="gold", canal_cap=True, lip="gold",
         bands=[(0.1, -T * 1.0, -0.3, 0.05, "gold")], gems=[(0.1, -T * 0.9, -0.5, 5, 0.06, "ruby")],
         gem_setting="gold"),

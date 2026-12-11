@@ -263,13 +263,13 @@ BUILDERS = {
                                "Three-tiered state umbrella (emperor's coronation / court): white silk tiers with gold "
                                "fringe on a black-enamel staff."),
     "IPK_Reg_Chhatra_Attendant": (chhatra, dict(name="IPK_Reg_Chhatra_Attendant", H=2.3, R=0.72, rise=0.30,
-                                                cloth="silk_saffron", trim="brass", staff="teak", ribs=12, fd=0.08),
+                                                cloth="silk_saffron_deep", trim="brass", staff="teak", ribs=12, fd=0.08),
                                   "Smaller saffron attendant's parasol on a teak staff with brass fittings, 2.7 m."),
     "IPK_Reg_Dhvaja_Arjuna": (dhvaja, dict(name="IPK_Reg_Dhvaja_Arjuna", H=5.6, L=1.7, D=1.0, cloth="silk_green_deep",
                                            pole="enamel_blk", emblem="ape", streamers=True, stream="gold"),
                               "Arjuna's standard: deep green silk (#1F5A3C) with a simple geometric gold ape-head badge "
                               "(Kapidhvaja) on both faces, gold border and streamers, 5.6 m pole on a sandstone plinth."),
-    "IPK_Reg_Dhvaja_Karna": (dhvaja, dict(name="IPK_Reg_Dhvaja_Karna", H=5.6, L=1.7, D=1.0, cloth="silk_saffron",
+    "IPK_Reg_Dhvaja_Karna": (dhvaja, dict(name="IPK_Reg_Dhvaja_Karna", H=5.6, L=1.7, D=1.0, cloth="silk_saffron_deep",
                                           pole="enamel_blk", emblem="sun", streamers=True, stream="silk_red"),
                              "Karna's standard: saffron silk (#E9982A) with a gold sun disc and rays on both faces."),
     "IPK_Reg_Dhvaja_Bhishma": (dhvaja, dict(name="IPK_Reg_Dhvaja_Bhishma", H=6.0, L=1.8, D=1.1, cloth="silk_white",

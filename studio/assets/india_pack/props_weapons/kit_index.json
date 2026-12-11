@@ -1,5 +1,156 @@
 [
  {
+  "name": "IPK_Shankha_Anantavijaya",
+  "tris": 13580,
+  "size_m": [
+   0.378,
+   0.171,
+   0.15
+  ],
+  "glb": "glb/IPK_Shankha_Anantavijaya.glb",
+  "preview": "previews/IPK_Shankha_Anantavijaya.jpg",
+  "materials": [
+   "M_gold",
+   "M_shell_inner",
+   "M_shell_white"
+  ],
+  "notes": "Yudhishthira's Anantavijaya, 0.35 m: slender, elegant, smooth white conch with three fine gold bands, gold mouthpiece and lip.",
+  "build_s": 13.2
+ },
+ {
+  "name": "IPK_Shankha_Dakshinavarti",
+  "tris": 13252,
+  "size_m": [
+   0.259,
+   0.13,
+   0.152
+  ],
+  "glb": "glb/IPK_Shankha_Dakshinavarti.glb",
+  "preview": "previews/IPK_Shankha_Dakshinavarti.jpg",
+  "materials": [
+   "M_gold",
+   "M_ruby",
+   "M_shell_cream",
+   "M_shell_inner"
+  ],
+  "notes": "Dakshinavarti (right-turning, mirror-coiled) sacred conch, 0.24 m, gold-mounted with rubies; for shrine and treasury scenes.",
+  "build_s": 10.6
+ },
+ {
+  "name": "IPK_Shankha_Devadatta",
+  "tris": 14560,
+  "size_m": [
+   0.357,
+   0.207,
+   0.18
+  ],
+  "glb": "glb/IPK_Shankha_Devadatta.glb",
+  "preview": "previews/IPK_Shankha_Devadatta.jpg",
+  "materials": [
+   "M_lapis",
+   "M_shell_inner",
+   "M_shell_pearl",
+   "M_silver"
+  ],
+  "notes": "Arjuna's Devadatta, 0.33 m: pearl-white conch with silver mouthpiece, lip and bands set with blue lapis stones.",
+  "build_s": 13.4
+ },
+ {
+  "name": "IPK_Shankha_Manipushpaka",
+  "tris": 12798,
+  "size_m": [
+   0.306,
+   0.181,
+   0.159
+  ],
+  "glb": "glb/IPK_Shankha_Manipushpaka.glb",
+  "preview": "previews/IPK_Shankha_Manipushpaka.jpg",
+  "materials": [
+   "M_gold",
+   "M_pearl",
+   "M_ruby",
+   "M_shell_rose",
+   "M_shell_white"
+  ],
+  "notes": "Sahadeva's Manipushpaka ('jewel-flower'), 0.29 m: rose conch with gold mouthpiece, lip and band and three jewel flowers of rubies and pearls (pairs with Sughosha).",
+  "build_s": 11.2
+ },
+ {
+  "name": "IPK_Shankha_Panchajanya",
+  "tris": 17056,
+  "size_m": [
+   0.411,
+   0.241,
+   0.21
+  ],
+  "glb": "glb/IPK_Shankha_Panchajanya.glb",
+  "preview": "previews/IPK_Shankha_Panchajanya.jpg",
+  "materials": [
+   "M_emerald",
+   "M_gold",
+   "M_ruby",
+   "M_shell_inner",
+   "M_shell_white"
+  ],
+  "notes": "Krishna's Panchajanya, 0.38 m: large white coiled conch, gold mouthpiece and canal cap, gold lip, two gold bands following the body whorl set with rubies and emeralds.",
+  "build_s": 14.8
+ },
+ {
+  "name": "IPK_Shankha_Paundra",
+  "tris": 15872,
+  "size_m": [
+   0.562,
+   0.327,
+   0.277
+  ],
+  "glb": "glb/IPK_Shankha_Paundra.glb",
+  "preview": "previews/IPK_Shankha_Paundra.jpg",
+  "materials": [
+   "M_iron",
+   "M_shell_inner",
+   "M_shell_rough"
+  ],
+  "notes": "Bhima's Paundra, 0.52 m: huge, heavy, rough-ribbed conch with big shoulder knobs and plain iron mouthpiece, canal cap and bands.",
+  "build_s": 12.4
+ },
+ {
+  "name": "IPK_Shankha_Sughosha",
+  "tris": 13326,
+  "size_m": [
+   0.306,
+   0.181,
+   0.157
+  ],
+  "glb": "glb/IPK_Shankha_Sughosha.glb",
+  "preview": "previews/IPK_Shankha_Sughosha.jpg",
+  "materials": [
+   "M_pearl",
+   "M_shell_cream",
+   "M_shell_inner",
+   "M_silver"
+  ],
+  "notes": "Nakula's Sughosha, 0.29 m: cream conch with silver mouthpiece, lip and a pearl-set silver band (pairs with Manipushpaka).",
+  "build_s": 10.0
+ },
+ {
+  "name": "IPK_Shankha_Temple",
+  "tris": 10598,
+  "size_m": [
+   0.232,
+   0.135,
+   0.114
+  ],
+  "glb": "glb/IPK_Shankha_Temple.glb",
+  "preview": "previews/IPK_Shankha_Temple.jpg",
+  "materials": [
+   "M_brass",
+   "M_shell_inner",
+   "M_shell_white"
+  ],
+  "notes": "Plain temple / household conch, 0.22 m, with a brass mouthpiece. Puja and court dressing.",
+  "build_s": 7.8
+ },
+ {
   "name": "IPK_Wpn_Arrow_Ardhachandra",
   "tris": 1072,
   "size_m": [

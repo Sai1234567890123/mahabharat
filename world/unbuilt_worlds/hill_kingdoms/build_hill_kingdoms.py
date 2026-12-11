@@ -45,7 +45,7 @@ def lane_z(y):
     return 0.04 * y + 150.0 * (1 - math.exp(-(LANE_X / 230.0) ** 2)) + 0.5
 
 
-def ground_z(x, y):
+def ground_z0(x, y):
     z = base_z(x, y)
     # terraces on the west slope (fields) and lower east slope
     if (x < -35 or (35 < x < 140 and y < 120)) and 5 < z < 95:
@@ -70,14 +70,49 @@ def ground_z(x, y):
     return z
 
 
+def valley_head(y):
+    """Valley floor rises toward the head of the valley (meets the forested mid ridges)."""
+    return 230.0 * smooth01((y - 600.0) / 900.0)
+
+
+def terrain_z(x, y):
+    return ground_z0(x, y) + valley_head(y) + 120.0 * smooth01((abs(x) - 650.0) / 250.0)
+
+
+def ground_z(x, y):
+    return terrain_z(x, y)
+
+
+def _axis(spans):
+    """Non-uniform grid axis: spans = [(a, b, step), ...] -> sorted coordinate list."""
+    out = []
+    for a, b, st in spans:
+        n = max(1, int(round((b - a) / st)))
+        out += [a + (b - a) * i / n for i in range(n)]
+    out.append(spans[-1][1])
+    return out
+
+
 def kit_terrain(k):
-    k.terrain(1600, 400, ground_z, S["GRASS"])
+    """Valley heightfield, Y runs up-valley. Fine grid (1.6 m) over the terraces, village, gorge and fort
+    so the terrace steps and the lane shelf resolve; coarse grid on the outer slopes."""
+    bm = k.bm
+    xs = _axis([(-900, -300, 12.0), (-300, 220, 1.6), (220, 900, 10.0)])
+    ys = _axis([(-650, -260, 12.0), (-260, 470, 1.8), (470, 1700, 10.0)])
+    nx, ny = len(xs) - 1, len(ys) - 1
+    grid = []
+    for y in ys:
+        grid.append([bm.verts.new((x, y, terrain_z(x, y))) for x in xs])
+    for j in range(ny):
+        for i in range(nx):
+            bm.faces.new((grid[j][i], grid[j][i + 1], grid[j + 1][i + 1], grid[j + 1][i])).material_index = S["GRASS"]
+    k.open_surface = True
     for f in k.bm.faces:
         n = f.normal
         c = f.calc_center_median()
         if n.z < 0.6:
             f.material_index = S["STONE"]
-        elif c.z > 105:
+        elif c.z > 112 + 6.0 * math.sin(c.x / 23.0 + c.y / 31.0):
             f.material_index = S["MOSS"]
         elif c.z < -15:
             f.material_index = S["STONE"]
@@ -92,10 +127,10 @@ def kit_river(k):
     """River ribbon at the bottom of the gorge."""
     bm = k.bm
     rows = []
-    for i in range(121):
-        y = -800 + i * 1600 / 120
+    for i in range(161):
+        y = -650 + i * 2350 / 160
         x = river_x(y)
-        z = ground_z(x, y) + 1.2
+        z = terrain_z(x, y) + 1.2
         rows.append((bm.verts.new((x - 9, y, z)), bm.verts.new((x + 9, y, z))))
     for a, b in zip(rows, rows[1:]):
         bm.faces.new((a[0], a[1], b[1], b[0])).material_index = S["WATER"]
@@ -103,30 +138,39 @@ def kit_river(k):
 
 
 def kit_far_range(k, seed=3):
-    """Snow peaks: a wide ridged heightfield far up the valley, snow above the line (painted far layer)."""
+    """Painted snow range (far layer): ridged massifs with jagged crests, snow above a wavering line and
+    on gentle faces; far rock uses its own pre-hazed slot (MAT_Ash) so the layer reads like a painted backdrop."""
+    from mathutils import noise
     rng = U.random.Random(seed)
-    peaks = [(rng.uniform(-5000, 5000), rng.uniform(0, 1500), rng.uniform(1400, 2600), rng.uniform(500, 1100)) for _ in range(14)]
-    peaks += [(-300, 600, 3000, 900), (1400, 300, 2500, 700)]
-    nx, ny = 180, 50
+    peaks = [(rng.uniform(-6000, 6000), rng.uniform(200, 1500), rng.uniform(1500, 2500), rng.uniform(700, 1300)) for _ in range(16)]
+    peaks += [(-700, 700, 3100, 1100), (1500, 500, 2700, 900), (300, 1200, 2900, 1000)]
+    nx, ny = 300, 70
     bm = k.bm
     grid = []
     for j in range(ny + 1):
         row = []
         for i in range(nx + 1):
-            x = -6000 + 12000 * i / nx
-            y = 1500 * j / ny
+            x = -7500 + 15000 * i / nx
+            y = 1800 * j / ny
             z = 250 + 0.25 * y
             for px, py, ph, pr in peaks:
-                d = math.hypot(x - px, (y - py) * 1.3)
-                z = max(z, ph * math.exp(-(d / pr) ** 1.4) + 0.25 * y)
-            z += 60 * math.sin(x / 210.0) * math.cos(y / 170.0) + 35 * math.sin(x / 77.0 + y / 51.0)
+                d = math.hypot(x - px, (y - py) * 1.2)
+                z = max(z, ph * math.exp(-(d / pr) ** 1.15) + 0.25 * y)
+            p = Vector((x / 900.0, y / 900.0, 0.3))
+            rid = 0.0
+            amp = 1.0
+            for o in range(4):
+                rid += amp * (1.0 - abs(noise.noise(p * (2 ** o))))
+                amp *= 0.5
+            z += (z - 200) * 0.16 * (rid - 0.9)
             row.append(bm.verts.new((x, y, z)))
         grid.append(row)
     for j in range(ny):
         for i in range(nx):
             f = bm.faces.new((grid[j][i], grid[j][i + 1], grid[j + 1][i + 1], grid[j + 1][i]))
             c = f.calc_center_median()
-            f.material_index = S["SNOW"] if c.z > 1250 + 120 * math.sin(c.x / 300.0) or (c.z > 900 and f.normal.z > 0.75) else S["STONE"]
+            line = 1350 + 140 * math.sin(c.x / 310.0) + 80 * math.sin(c.x / 97.0)
+            f.material_index = S["SNOW"] if (c.z > line and f.normal.z > 0.35) or (c.z > line - 350 and f.normal.z > 0.8) else S["ASH"]
     k.open_surface = True
 
 
@@ -382,19 +426,21 @@ def kit_rope_bridge(k, span=40.0, sag=3.2, width=1.6):
 
 
 def kit_deodar(k, h=24.0, seed=1):
-    """Deodar cedar: straight trunk, drooping tiered skirts tapering to a leaning leader."""
+    """Deodar cedar: straight trunk, many overlapping drooping skirts (jittered, slightly tilted)
+    tapering to a nodding leader; denser and softer than a stack of discs."""
     rng = U.random.Random(seed)
     k.limb((0, 0, -0.5), (0, 0, h), h * 0.022, h * 0.004, S["BARK"], 8)
-    tiers = 9
+    tiers = 15
     for i in range(tiers):
         t = i / (tiers - 1)
-        z = h * (0.16 + 0.78 * t)
-        r = h * (0.27 * (1 - t) ** 0.9 + 0.035)
-        th = h * 0.12
-        ox, oy = rng.uniform(-0.15, 0.15), rng.uniform(-0.15, 0.15)
-        prof = [(r * 0.15, th * 0.55), (r * 0.6, th * 0.25), (r, -th * 0.05), (r * 0.93, -th * 0.22), (r * 0.4, -th * 0.12), (0.01, -th * 0.05)]
-        k.lathe(prof, (ox, oy, z), S["DEODAR"], 14, 0.12, 5)
-    k.limb((0, 0, h * 0.94), (h * 0.02, 0, h * 1.04), h * 0.012, 0.01, S["DEODAR"], 5)
+        z = h * (0.12 + 0.82 * t) + rng.uniform(-0.15, 0.15) * h / tiers
+        r = h * (0.26 * (1 - t) ** 0.85 + 0.03) * rng.uniform(0.85, 1.12)
+        th = h * 0.09
+        ox, oy = rng.uniform(-0.25, 0.25) * r * 0.3, rng.uniform(-0.25, 0.25) * r * 0.3
+        prof = [(r * 0.12, th * 0.6), (r * 0.55, th * 0.3), (r * 0.92, -th * 0.15), (r, -th * 0.45), (r * 0.8, -th * 0.5),
+                (r * 0.35, -th * 0.15), (0.01, 0.0)]
+        k.lathe(prof, (ox, oy, z), S["DEODAR"], 12, 0.22, 6)
+    k.limb((0, 0, h * 0.94), (h * 0.03, 0, h * 1.05), h * 0.012, 0.01, S["DEODAR"], 5)
 
 
 def kit_pine_far(k):
@@ -408,8 +454,8 @@ def kit_lane_dressing(k):
     rng = U.random.Random(4)
     for i in range(8):
         k.box((rng.uniform(-0.2, 0.2), -3.5 + i, 0.06), (4.6, 0.95, 0.12), S["STONE"])
-    for s in (-1, 1):
-        k.box((s * 2.6, 0, 0.35), (0.6, 8.0, 0.7), S["STONE"])
+    for i in range(5):  # loose edge stones on the downhill side
+        k.box((2.55 + rng.uniform(-0.1, 0.1), -3.4 + i * 1.7, 0.18), (0.5, 1.2, 0.36), S["STONE"])
 
 
 def kit_spout(k):
@@ -436,8 +482,24 @@ def kit_woodstack(k):
             k.limb((-0.9, y, 0.12 + layer * 0.21), (0.9, y, 0.12 + layer * 0.21), 0.11, 0.1, S["BARK"], 6)
 
 
-def kit_mist(k, w=600.0, d=200.0):
-    U.card(k, (0, 0, 0), w, d, S["MIST"], rx=0)
+def kit_bunting(k, span=9.0, sag=0.9, n=14):
+    """Festival bunting strung across the lane: sagging rope with small cloth pennants in saffron,
+    red, white and Krishna blue (plain colours, no marks)."""
+    cols = [S["CLOTHSAFFRON"], S["CLOTHRED"], S["CLOTHWHITE"], S["BLUE"]]
+    pts = []
+    for i in range(n + 1):
+        t = i / n
+        pts.append(Vector((-span / 2 + span * t, 0, -sag * 4 * t * (1 - t))))
+    for a, b in zip(pts, pts[1:]):
+        k.limb(a, b, 0.012, 0.012, S["ROPE"], 4)
+    for i in range(n):
+        t = (i + 0.5) / n
+        c = Vector((-span / 2 + span * t, 0, -sag * 4 * t * (1 - t)))
+        hw = span / n * 0.38
+        vs = [k.bm.verts.new(c + Vector((-hw, 0, 0.02))), k.bm.verts.new(c + Vector((0, 0, -0.42))),
+              k.bm.verts.new(c + Vector((hw, 0, 0.02)))]
+        k.bm.faces.new(vs).material_index = cols[i % 4]
+    k.open_surface = True
 
 
 # ------------------------------------------------------------------ layout
@@ -472,29 +534,33 @@ def build(W):
     W.piece("Hill_Haystack", kit_haystack)
     W.piece("Hill_Rock", kit_rock)
     W.piece("Hill_Woodstack", kit_woodstack)
-    W.piece("Hill_Mist", kit_mist)
+    W.piece("Hill_Bunting", kit_bunting)
     rng = W.rng
     g = ground_z
 
     W.put("Hill_Terrain")
     W.put("Hill_River")
-    W.put("Hill_FarRange", 0, 3200, 0)
-    W.put("Hill_MidRidges", 0, 1250, -40)
+    W.put("Hill_FarRange", 0, 4300, -60, sz=0.5)
+    W.put("Hill_MidRidges", 0, 1500, -10)
 
     # village: two rows of houses along the contour lane (uphill row on the west, downhill row on the east)
     houses = ["Hill_House_A", "Hill_House_B", "Hill_House_C", "Hill_House_D"]
     dims = {"Hill_House_A": (7.0, 7.4), "Hill_House_B": (9.0, 8.4), "Hill_House_C": (5.5, 5.0), "Hill_House_D": (8.0, 6.5)}
     y = LANE_Y[0]
+    bunting_y = []
     while y < LANE_Y[1] - 30:
-        for side, xoff in ((-1, -12.5), (1, 12.0)):
+        for side in (-1, 1):
             n = rng.choice(houses)
             w, d = dims[n]
-            x = LANE_X + xoff + rng.uniform(-1.0, 1.0)
-            yaw = -90 if side < 0 else 90  # fronts (-Y local) face the lane
-            zmin, zmax = footprint_min(x, y, w, d, yaw)
-            z = zmin + 0.1 if side > 0 else min(lane_z(y) + 0.4, zmax)
-            W.put(n, x, y, z, yaw + rng.uniform(-4, 4))
-        y += rng.uniform(11.0, 14.0)
+            x = LANE_X + side * (3.4 + d / 2 + rng.uniform(0.0, 0.8))
+            yaw = 90 if side < 0 else -90  # fronts (local -Y) face the lane
+            zmin, zmax = footprint_min(x, y, d, w, 0)
+            z = min(lane_z(y) + 0.35, zmax) if side < 0 else min(zmin + 0.1, lane_z(y) - 0.2)
+            W.put(n, x, y, z, yaw + rng.uniform(-3, 3))
+        bunting_y.append(y + 5.5)
+        y += max(w, 6.0) + rng.uniform(4.0, 6.5)
+    for by_ in bunting_y[::2]:
+        W.put("Hill_Bunting", LANE_X, by_, lane_z(by_) + 5.6, rng.uniform(-6, 6))
     # more houses stepping up and down the terraces around the lane
     for _ in range(46):
         x = rng.uniform(-200, -40)
@@ -534,9 +600,9 @@ def build(W):
     # deodar forests on upper slopes; far conifer carpet higher still
     placed = 0
     tries = 0
-    while placed < 1400 and tries < 20000:
+    while placed < 2600 and tries < 30000:
         tries += 1
-        x, y2 = rng.uniform(-780, 780), rng.uniform(-700, 780)
+        x, y2 = rng.uniform(-760, 760), rng.uniform(-300, 1250)
         z0 = g(x, y2)
         if z0 < 70 and rng.random() < 0.85:
             continue
@@ -563,10 +629,7 @@ def build(W):
         if abs(x - LANE_X) < 14 and 80 < y2 < 360:
             continue
         W.put("Hill_Rock", x, y2, g(x, y2) - 0.3, rng.uniform(0, 360), rng.uniform(0.6, 2.5))
-    # valley mist banks
-    W.put("Hill_Mist", river_x(300), 300, 6.0, 0)
-    W.put("Hill_Mist", 0, 900, 60.0, 0, s=2.0)
-    W.put("Hill_Mist", 0, 1700, 140.0, 0, s=4.0)
+
 
 
 def clear_lights():
@@ -575,33 +638,42 @@ def clear_lights():
             U.bpy.data.objects.remove(o)
 
 
-def light_morning(W, haze_dist=900.0):
+def light_morning(W, haze_dist=900.0, haze_max=0.8, sun_el=14.0, sun_az=70.0):
     clear_lights()
     W.lights = []
     U.build_materials({
-        "MAT_Mist": ("mist", (0.92, 0.88, 0.85), 0, 0, 0, 0, {"density": 0.45, "self_lit": 0.4, "noise_scale": 4.0}),
-        "MAT_Grass": ("pbr", (0.20, 0.28, 0.08), 0.9, 0.0, 0.3, 0.3, None),
-        "MAT_Lichen": ("pbr", (0.55, 0.44, 0.18), 0.9, 0.0, 0.25, 0.3, None),
-        "MAT_Water": ("pbr", (0.12, 0.30, 0.32), 0.05, 0.0, 0.0, 0.0, None),
-    }, haze=((0.62, 0.72, 0.88), haze_dist, 0.88, 0.9))
-    W.sky(16.0, 75.0, zenith=(0.16, 0.32, 0.68), horizon=(0.80, 0.84, 0.88), glow=(1.0, 0.82, 0.55),
-          glow_power=12.0, glow_strength=0.7, ground=(0.3, 0.3, 0.3), sun_strength=4.5, sun_rgb=U.hexrgb("#FFC27A"), curve=0.5)
-    W.light("AREA", (0, 0, 900), 1.5e6, U.hexrgb("#7F93B8"), 1500, name="L_SkyFill")
+        "MAT_Grass": ("pbr", (0.055, 0.15, 0.022), 0.9, 0.0, 0.35, 0.3, {"var_scale": 0.08}),
+        "MAT_Moss": ("pbr", (0.10, 0.15, 0.05), 0.9, 0.0, 0.3, 0.3, {"var_scale": 0.05}),
+        "MAT_Wood": ("pbr", (0.15, 0.075, 0.032), 0.75, 0.0, 0.2, 0.2, None),
+        "MAT_Lichen": ("pbr", (0.42, 0.33, 0.11), 0.9, 0.0, 0.25, 0.3, None),
+        "MAT_Stone": ("pbr", (0.27, 0.27, 0.26), 0.9, 0.0, 0.35, 0.6, {"bump_scale": 6.0}),
+        "MAT_Slate": ("pbr", (0.11, 0.115, 0.13), 0.55, 0.0, 0.25, 0.3, None),
+        "MAT_Plaster": ("pbr", (0.62, 0.55, 0.43), 0.9, 0.0, 0.12, 0.15, None),
+        "MAT_Ground": ("pbr", (0.30, 0.24, 0.16), 0.95, 0.0, 0.25, 0.3, None),
+        "MAT_Snow": ("pbr", (0.80, 0.84, 0.92), 0.5, 0.0, 0.05, 0.2, {"no_haze": True, "emit": 0.12, "emit_rgb": (0.55, 0.66, 0.84)}),
+        "MAT_Ash": ("pbr", (0.10, 0.13, 0.19), 0.8, 0.0, 0.1, 0.2, {"no_haze": True, "emit": 0.28, "emit_rgb": (0.50, 0.60, 0.78)}),
+        "MAT_Water": ("pbr", (0.05, 0.20, 0.22), 0.05, 0.0, 0.0, 0.0, {"ripple": 0.3}),
+    }, haze=((0.55, 0.66, 0.84), haze_dist, haze_max, 0.75))
+    W.sky(sun_el, sun_az, zenith=(0.10, 0.24, 0.58), horizon=(0.70, 0.76, 0.84), glow=(1.0, 0.78, 0.50),
+          glow_power=10.0, glow_strength=0.8, ground=(0.25, 0.27, 0.3), sun_strength=5.5, sun_rgb=U.hexrgb("#FFC27A"), curve=0.5)
+    U.split_world_light(0.3)
+    W.light("AREA", (0, 0, 900), 0.9e6, U.hexrgb("#3E5A86"), 1500, name="L_SkyFill")
+    W.look = "Medium High Contrast"
 
 
 def shot_valley(W):
-    light_morning(W, 1100.0)
-    W.exposure = -0.1
+    light_morning(W, 2000.0, 0.75, 16.0, 100.0)
+    W.exposure = 0.0
     W.clear_cameras()
-    W.camera((60.0, -420.0, 135.0), (-10.0, 330.0, 75.0), lens=30)
+    W.camera((50.0, -260.0, 150.0), (-50.0, 320.0, 118.0), lens=26)
 
 
 def shot_lane(W):
-    light_morning(W, 600.0)
+    light_morning(W, 500.0, 0.85)
     W.exposure = 0.0
     W.clear_cameras()
-    y0 = 150.0
-    W.camera((LANE_X + 1.2, y0, lane_z(y0) + 1.7), (LANE_X - 0.5, LANE_Y[1] + 10, lane_z(LANE_Y[1]) + 6.5), lens=24)
+    y0 = 238.0
+    W.camera((LANE_X + 0.8, y0, lane_z(y0) + 1.65), (LANE_X - 0.3, LANE_Y[1] + 10, lane_z(LANE_Y[1]) + 6.0), lens=26)
 
 
 SHOTS = {"valley": ("Hill_valley_wide.jpg", shot_valley), "lane": ("Hill_village_lane.jpg", shot_lane)}

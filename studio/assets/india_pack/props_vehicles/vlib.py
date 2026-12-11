@@ -18,6 +18,9 @@ ipk.PALETTE.setdefault("enamel_blk", ((0.020, 0.017, 0.014), 0.22, 0.0))   # glo
 ipk.PALETTE.setdefault("gold_dark", ((0.62, 0.38, 0.09), 0.40, 1.0))      # recessed / aged gold
 ipk.PALETTE.setdefault("fringe_gold", ((0.95, 0.66, 0.22), 0.45, 1.0))
 ipk.PALETTE.setdefault("silk_green_deep", ((0.035, 0.16, 0.085), 0.50, 0.0))   # Arjuna green #1F5A3C as rendered
+ipk.PALETTE.setdefault("silk_saffron_deep", ((0.80, 0.29, 0.030), 0.50, 0.0))  # Karna saffron #E9982A as rendered
+ipk.PALETTE.setdefault("lacquer_green", ((0.020, 0.085, 0.045), 0.30, 0.0))    # deep green lacquer panels
+ipk.PALETTE.setdefault("silver_steel", ((0.72, 0.74, 0.76), 0.28, 1.0))      # Arjuna's silver-steel
 ipk.PALETTE.setdefault("silk_cream", ((0.90, 0.82, 0.64), 0.60, 0.0))
 ipk.PALETTE.setdefault("silk_pink", ((0.75, 0.22, 0.30), 0.55, 0.0))
 ipk.PALETTE.setdefault("yak_hair", ((0.93, 0.92, 0.88), 0.85, 0.0))
@@ -285,6 +288,12 @@ def emblem_ape(prefix, r, loc, normal, material="gold", field="silk_green"):
                                            material="lacquer_blk", segs=10, rings=5)))
     parts.append(ipk.smooth(ipk.sphere(prefix + "_muzzle", r * 0.27, loc=tuple(L - up * r * 0.18 + n * r * 0.42),
                                        material=material, segs=14, rings=7)))
+    # small crown (mukuta) on the head: a band and a tapering spire, so the badge reads as the regal Kapi
+    cb = L + up * r * 0.47 + n * r * 0.14
+    q = (up).to_track_quat("Z", "Y").to_euler()
+    parts.append(ipk.smooth(ipk.lathe(prefix + "_crown", [(0, 0), (r * 0.30, 0), (r * 0.30, r * 0.10), (r * 0.22, r * 0.14),
+                                                          (r * 0.17, r * 0.26), (r * 0.10, r * 0.36), (r * 0.04, r * 0.48),
+                                                          (0, r * 0.56)], material, segs=16, loc=tuple(cb), rot=tuple(q))))
     brow = ipk.box(prefix + "_brow", (r * 0.7, r * 0.12, r * 0.08), material=material)
     brow.location = L + up * r * 0.22 + n * r * 0.5
     brow.rotation_euler = n.to_track_quat("-Y", "Z").to_euler()

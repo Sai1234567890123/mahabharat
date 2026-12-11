@@ -415,7 +415,7 @@ def k_fg_pavilion(rng):
     for sx in (-1, 1):
         k.box((sx * 2.9, -3.2, fz + LZ / 2 + 0.2), (0.6, 0.6, LZ), SAND)
     k.box((0, -1.0, fz + LZ + 0.95), (6.6, 6.0, 0.4), SAND)                   # roof slab behind the camera
-    garland(k, (PX + 0.32, PY - 0.3, fz + LZ - 0.1), (PX + 0.32, PY - 0.3, fz + 0.9), 0.0, MARI, 26, 0.045, alt=SRED)
+    garland(k, (PX + 0.3, PY - 0.28, fz + LZ - 0.1), (PX + 0.3, PY - 0.28, fz + 0.9), 0.0, MARI, 64, 0.03, alt=SSAFF, sub=2, alt_every=6)
     # heap of marigolds and a brass lamp at the lower left
     for _ in range(22):
         ellip(k, (-1.9 + rng.uniform(-0.4, 0.4), 3.3 + rng.uniform(-0.35, 0.35), fz + 0.25 + rng.uniform(0, 0.22)),

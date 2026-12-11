@@ -289,7 +289,44 @@
    "M_wick"
   ],
   "notes": "Brass aarti thali (0.37 m): two lit diyas, small purna-kalash, marigold heaps, kumkum and turmeric bowls, rice.",
-  "build_s": 8.2
+  "build_s": 11.8
+ },
+ {
+  "name": "IPK_Rit_Conch_OnStand",
+  "tris": 6284,
+  "size_m": [
+   0.2,
+   0.131,
+   0.171
+  ],
+  "glb": "glb/IPK_Rit_Conch_OnStand.glb",
+  "preview": "previews/IPK_Rit_Conch_OnStand.jpg",
+  "materials": [
+   "M_brass",
+   "M_shell",
+   "M_shell_pink"
+  ],
+  "notes": "Water shankha (0.2 m conch, whorled spire, flared aperture lip) resting on a brass cradle stand.",
+  "build_s": 10.8
+ },
+ {
+  "name": "IPK_Rit_DhoopDani",
+  "tris": 2156,
+  "size_m": [
+   0.136,
+   0.306,
+   0.158
+  ],
+  "glb": "glb/IPK_Rit_DhoopDani.glb",
+  "preview": "previews/IPK_Rit_DhoopDani.jpg",
+  "materials": [
+   "M_ash",
+   "M_brass",
+   "M_ember",
+   "M_teak_dark"
+  ],
+  "notes": "Dhoop dani censer: footed brass bowl with a scrolled strap handle, ash and glowing coals.",
+  "build_s": 12.6
  },
  {
   "name": "IPK_Rit_DiyaRow7",
@@ -308,7 +345,7 @@
    "M_wick"
   ],
   "notes": "Row of seven lit clay diyas (~0.75 m) for ledges, steps and ghats.",
-  "build_s": 5.9
+  "build_s": 11.5
  },
  {
   "name": "IPK_Rit_Diya_Clay",
@@ -327,7 +364,7 @@
    "M_wick"
   ],
   "notes": "Hand-pinched terracotta diya with oil, cotton wick and emissive flame (~9 cm long).",
-  "build_s": 7.2
+  "build_s": 8.3
  },
  {
   "name": "IPK_Rit_Diya_Clay_Unlit",
@@ -344,7 +381,79 @@
    "M_terracotta"
   ],
   "notes": "Clay diya, unlit, with oil.",
-  "build_s": 6.3
+  "build_s": 8.4
+ },
+ {
+  "name": "IPK_Rit_Garland_Hanging",
+  "tris": 18116,
+  "size_m": [
+   0.485,
+   0.05,
+   1.025
+  ],
+  "glb": "glb/IPK_Rit_Garland_Hanging.glb",
+  "preview": "previews/IPK_Rit_Garland_Hanging.jpg",
+  "materials": [
+   "M_flower_mari",
+   "M_flower_yellow",
+   "M_mango_leaf",
+   "M_string_red"
+  ],
+  "notes": "Hanging marigold garland (~1 m drop): orange and yellow marigolds with mango leaves, red tassel.",
+  "build_s": 10.7
+ },
+ {
+  "name": "IPK_Rit_Garland_Offering",
+  "tris": 12536,
+  "size_m": [
+   0.521,
+   0.436,
+   0.053
+  ],
+  "glb": "glb/IPK_Rit_Garland_Offering.glb",
+  "preview": "previews/IPK_Rit_Garland_Offering.jpg",
+  "materials": [
+   "M_flower_mari",
+   "M_jasmine",
+   "M_mango_leaf",
+   "M_rose"
+  ],
+  "notes": "Closed offering garland lying flat: marigold, rose and jasmine with leaves (~0.42 m).",
+  "build_s": 9.3
+ },
+ {
+  "name": "IPK_Rit_Ghanta_Hand",
+  "tris": 3668,
+  "size_m": [
+   0.095,
+   0.095,
+   0.223
+  ],
+  "glb": "glb/IPK_Rit_Ghanta_Hand.glb",
+  "preview": "previews/IPK_Rit_Ghanta_Hand.jpg",
+  "materials": [
+   "M_brass",
+   "M_iron"
+  ],
+  "notes": "Puja hand bell (ghanta), brass, 0.22 m: flared bell, knopped handle, wheel finial, clapper.",
+  "build_s": 9.9
+ },
+ {
+  "name": "IPK_Rit_Ghanta_Temple",
+  "tris": 4716,
+  "size_m": [
+   0.332,
+   0.332,
+   0.949
+  ],
+  "glb": "glb/IPK_Rit_Ghanta_Temple.glb",
+  "preview": "previews/IPK_Rit_Ghanta_Temple.jpg",
+  "materials": [
+   "M_bronze",
+   "M_iron"
+  ],
+  "notes": "Large bronze temple bell (0.32 m dia) hung on an iron chain, iron clapper rod.",
+  "build_s": 11.0
  },
  {
   "name": "IPK_Rit_GheePot",
@@ -381,15 +490,15 @@
    "M_wick"
   ],
   "notes": "Hanging lamp: five-spout brass dish on three chains joined at a hub, hook chain to a ceiling hook (~1 m drop).",
-  "build_s": 6.0
+  "build_s": 5.9
  },
  {
   "name": "IPK_Rit_HavanKund_Brick_Lit",
-  "tris": 14360,
+  "tris": 16664,
   "size_m": [
    0.996,
    0.996,
-   0.67
+   0.605
   ],
   "glb": "glb/IPK_Rit_HavanKund_Brick_Lit.glb",
   "preview": "previews/IPK_Rit_HavanKund_Brick_Lit.jpg",
@@ -403,15 +512,15 @@
    "M_teak_dark"
   ],
   "notes": "Vedic havan kund, 1.0 m square: three stepped brick tiers (mekhala) round a 0.44 m pit; ash bed, samidh crib, emissive embers and flame tongues.",
-  "build_s": 8.9
+  "build_s": 10.2
  },
  {
   "name": "IPK_Rit_HavanKund_Copper",
-  "tris": 5464,
+  "tris": 7768,
   "size_m": [
    0.32,
    0.32,
-   0.271
+   0.251
   ],
   "glb": "glb/IPK_Rit_HavanKund_Copper.glb",
   "preview": "previews/IPK_Rit_HavanKund_Copper.jpg",
@@ -424,15 +533,15 @@
    "M_teak_dark"
   ],
   "notes": "Portable copper havan kund: inverted stepped pyramid on four feet, small lit fire (~0.36 m incl. flames).",
-  "build_s": 13.9
+  "build_s": 9.1
  },
  {
   "name": "IPK_Rit_HavanKund_Large_Lit",
-  "tris": 24480,
+  "tris": 26784,
   "size_m": [
    1.596,
    1.596,
-   0.954
+   0.863
   ],
   "glb": "glb/IPK_Rit_HavanKund_Large_Lit.glb",
   "preview": "previews/IPK_Rit_HavanKund_Large_Lit.jpg",
@@ -446,7 +555,7 @@
    "M_teak_dark"
   ],
   "notes": "Large royal yajna altar (1.6 m, 0.36 m tall), brick, lit: for Rajasuya / Ashvamedha scenes.",
-  "build_s": 13.1
+  "build_s": 13.0
  },
  {
   "name": "IPK_Rit_HavanKund_Stone_Unlit",
@@ -468,6 +577,26 @@
   "build_s": 6.7
  },
  {
+  "name": "IPK_Rit_IncenseStand",
+  "tris": 992,
+  "size_m": [
+   0.14,
+   0.14,
+   0.237
+  ],
+  "glb": "glb/IPK_Rit_IncenseStand.glb",
+  "preview": "previews/IPK_Rit_IncenseStand.jpg",
+  "materials": [
+   "M_ash",
+   "M_bamboo",
+   "M_brass",
+   "M_ember",
+   "M_incense"
+  ],
+  "notes": "Agarbatti stand: lotus-edged brass dish, central holder, five incense sticks with glowing tips.",
+  "build_s": 10.9
+ },
+ {
   "name": "IPK_Rit_IronStylus",
   "tris": 264,
   "size_m": [
@@ -483,6 +612,39 @@
   ],
   "notes": "Iron writing stylus (lekhani), 0.21 m, needle nib, brass ferrule, knob end.",
   "build_s": 9.1
+ },
+ {
+  "name": "IPK_Rit_Kamandalu_Brass",
+  "tris": 4526,
+  "size_m": [
+   0.184,
+   0.231,
+   0.277
+  ],
+  "glb": "glb/IPK_Rit_Kamandalu_Brass.glb",
+  "preview": "previews/IPK_Rit_Kamandalu_Brass.jpg",
+  "materials": [
+   "M_brass"
+  ],
+  "notes": "Brass kamandalu with spout and arched brass handle.",
+  "build_s": 11.4
+ },
+ {
+  "name": "IPK_Rit_Kamandalu_Gourd",
+  "tris": 4726,
+  "size_m": [
+   0.185,
+   0.231,
+   0.277
+  ],
+  "glb": "glb/IPK_Rit_Kamandalu_Gourd.glb",
+  "preview": "previews/IPK_Rit_Kamandalu_Gourd.jpg",
+  "materials": [
+   "M_gourd",
+   "M_rope"
+  ],
+  "notes": "Rishi's kamandalu of dried gourd: round body, forward spout, rope handle arching over the mouth.",
+  "build_s": 10.7
  },
  {
   "name": "IPK_Rit_KushaBundle",
@@ -535,6 +697,40 @@
   ],
   "notes": "Kuthu vilakku table lamp (0.46 m), five-spout dish, five lit wicks, lotus finial.",
   "build_s": 6.3
+ },
+ {
+  "name": "IPK_Rit_Paduka_Royal",
+  "tris": 1872,
+  "size_m": [
+   0.242,
+   0.27,
+   0.076
+  ],
+  "glb": "glb/IPK_Rit_Paduka_Royal.glb",
+  "preview": "previews/IPK_Rit_Paduka_Royal.jpg",
+  "materials": [
+   "M_gold",
+   "M_silver"
+  ],
+  "notes": "Royal paduka pair in silver with gold toe knobs.",
+  "build_s": 9.9
+ },
+ {
+  "name": "IPK_Rit_Paduka_Wood",
+  "tris": 1872,
+  "size_m": [
+   0.242,
+   0.27,
+   0.076
+  ],
+  "glb": "glb/IPK_Rit_Paduka_Wood.glb",
+  "preview": "previews/IPK_Rit_Paduka_Wood.jpg",
+  "materials": [
+   "M_brass",
+   "M_teak"
+  ],
+  "notes": "Pair of wooden paduka (toe-post sandals), teak with brass toe knobs (0.27 m).",
+  "build_s": 10.7
  },
  {
   "name": "IPK_Rit_PalmLeaf_Bundle",
@@ -631,7 +827,7 @@
    "M_wick"
   ],
   "notes": "Temple samai in dark bronze, 1.45 m, four tiers (10/8/6/5 wicks), lit.",
-  "build_s": 6.6
+  "build_s": 6.3
  },
  {
   "name": "IPK_Rit_Samai_Tall_Brass",
@@ -650,7 +846,7 @@
    "M_wick"
   ],
   "notes": "Tall floor samai lamp (1.2 m), brass: domed foot, knopped stem, three petal dishes with 8/6/5 lit wicks (emissive teardrop flames), lotus-bud finial.",
-  "build_s": 7.0
+  "build_s": 6.3
  },
  {
   "name": "IPK_Rit_Samai_Tall_Unlit",
@@ -667,7 +863,7 @@
    "M_ghee"
   ],
   "notes": "Smaller 0.95 m samai, wicks out: oil dishes only.",
-  "build_s": 6.9
+  "build_s": 5.6
  },
  {
   "name": "IPK_Rit_SamidhBundle",

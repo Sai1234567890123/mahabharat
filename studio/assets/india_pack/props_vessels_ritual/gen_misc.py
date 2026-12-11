@@ -155,9 +155,9 @@ def dhoop_dani(v):
     V.vessel("bowl", [(0, 0), (0.03, 0.002), (0.055, 0.02), (0.065, 0.045), (0.068, 0.05)], wall=0.003,
              material=m, segs=36).location = (0, 0, 0.052)
     # handle: flat strap rising out the back, scrolled end
-    pts = [(0, 0.06, 0.09), (0, 0.1, 0.1), (0, 0.15, 0.115), (0, 0.19, 0.13), (0, 0.21, 0.14)]
-    h = ipk.tube("handle", pts, 0.007, m, segs=8)
-    h.scale = (1.4, 1, 0.45)
+    pts = [(0, 0.05, 0.096), (0, 0.1, 0.1), (0, 0.15, 0.115), (0, 0.19, 0.13), (0, 0.21, 0.14)]
+    h = ipk.tube("handle", [(x, y, z / 0.45) for x, y, z in pts], 0.007, m, segs=8)
+    h.scale = (1.4, 1, 0.45)       # flatten the strap; z pre-divided so it stays attached to the rim
     ipk.torus("scroll", 0.012, 0.004, (0, 0.222, 0.142), m, segs=16, rsegs=5, rot=(0, math.pi / 2, 0))
     # coals and resin lumps
     rnd = random.Random(4)
@@ -292,14 +292,15 @@ def kamandalu(v):
 
 
 # ------------------------------------------------------------------ paduka
-def foot_outline(L=0.27, W=0.1, n=28):
+def foot_outline(L=0.27, W=0.1, n=32):
+    """Rounded foot-shaped sole: superellipse, broad ball at the front (-Y), narrower heel."""
     pts = []
     for i in range(n):
         a = 2 * math.pi * i / n
-        x = math.sin(a) * W / 2
-        y = -math.cos(a) * L / 2
-        # wider at the ball (front, -Y), narrower heel
-        k = 1.0 + 0.18 * (-math.cos(a)) - 0.08 * math.cos(2 * a)
+        s, c = math.sin(a), math.cos(a)
+        x = math.copysign(abs(s) ** 0.7, s) * W / 2
+        y = -math.copysign(abs(c) ** 0.8, c) * L / 2
+        k = 1.0 + 0.12 * (-c) + 0.05 * math.sin(a) * (-c)   # wider ball, tiny inward instep
         pts.append((x * k, y))
     return pts
 
@@ -326,8 +327,14 @@ def paduka_one(tag, x, mirror=1, m="teak", knob="brass"):
     # raised toe-post (knob) between big toe and second toe
     V.solid(tag + "_post", [(0, 0), (0.005, 0), (0.004, 0.018), (0.0085, 0.024), (0.009, 0.03), (0.005, 0.035),
                             (0, 0.036)], knob, segs=14, loc=(x - mirror * 0.018, -0.088, H))
-    # carved heel ridge and front lip
-    ipk.torus(tag + "_heel", 0.03, 0.003, (x, 0.09, H), m, segs=20, rsegs=5)
+    # carved heel ring, and two cross teeth (blocks) underneath that lift the sole
+    ipk.torus(tag + "_heel", 0.03, 0.003, (x, 0.085, H), m, segs=20, rsegs=5)
+    sole.location.z = 0.018
+    for k, y in enumerate((-0.07, 0.075)):
+        ipk.box(tag + f"_tooth{k}", (0.075 if k == 0 else 0.06, 0.03, 0.019), (x, y, 0), m, bevel=0.003)
+    for o in ipk.bpy.context.scene.objects:
+        if o.name.startswith(tag + "_post") or o.name.startswith(tag + "_heel"):
+            o.location.z += 0.018
     return sole
 
 
@@ -354,9 +361,9 @@ add("IPK_Rit_DhoopDani", dhoop_dani, {},
     "Dhoop dani censer: footed brass bowl with a scrolled strap handle, ash and glowing coals.")
 add("IPK_Rit_IncenseStand", incense_stand, {},
     "Agarbatti stand: lotus-edged brass dish, central holder, five incense sticks with glowing tips.")
-add("IPK_Rit_Garland_Hanging", garland, {"kind": "hang"},
+add("IPK_Rit_Garland_Hanging", garland, {"kind": "hang", "n": 120},
     "Hanging marigold garland (~1 m drop): orange and yellow marigolds with mango leaves, red tassel.")
-add("IPK_Rit_Garland_Offering", garland, {"kind": "loop", "n": 56, "cols": ("flower_mari", "rose", "jasmine")},
+add("IPK_Rit_Garland_Offering", garland, {"kind": "loop", "n": 84, "cols": ("flower_mari", "rose", "jasmine")},
     "Closed offering garland lying flat: marigold, rose and jasmine with leaves (~0.42 m).")
 add("IPK_Rit_Kamandalu_Gourd", kamandalu, {"mat": "gourd"},
     "Rishi's kamandalu of dried gourd: round body, forward spout, rope handle arching over the mouth.")

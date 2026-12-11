@@ -530,3 +530,26 @@ class UWorld:
         for o in list(bpy.data.objects):
             if o.type == "CAMERA":
                 bpy.data.objects.remove(o)
+
+
+def split_world_light(factor=0.35):
+    """Keep the painted sky as seen by the camera, but scale how much it lights the scene
+    (Light Path 'Is Camera Ray' mix); gives the sun key and cool fill more modelling."""
+    w = bpy.context.scene.world
+    nt = w.node_tree
+    out = [n for n in nt.nodes if n.type == "OUTPUT_WORLD"][0]
+    src = out.inputs["Surface"].links[0].from_socket
+    lp = nt.nodes.new("ShaderNodeLightPath")
+    dim = nt.nodes.new("ShaderNodeAddShader")  # bg * factor via mix with black
+    blk = nt.nodes.new("ShaderNodeBackground")
+    blk.inputs["Color"].default_value = (0, 0, 0, 1)
+    mixd = nt.nodes.new("ShaderNodeMixShader")
+    mixd.inputs["Fac"].default_value = 1.0 - factor
+    nt.links.new(src, mixd.inputs[1])
+    nt.links.new(blk.outputs[0], mixd.inputs[2])
+    mx = nt.nodes.new("ShaderNodeMixShader")
+    nt.links.new(lp.outputs["Is Camera Ray"], mx.inputs["Fac"])
+    nt.links.new(mixd.outputs[0], mx.inputs[1])
+    nt.links.new(src, mx.inputs[2])
+    nt.links.new(mx.outputs[0], out.inputs["Surface"])
+    nt.nodes.remove(dim)

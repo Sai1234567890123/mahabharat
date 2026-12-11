@@ -42,7 +42,7 @@ CAM_LOC = (-110.0, 330.0, 72.0)     # on a tower inside the fort, looking west o
 CAM_TARGET = (-900.0, 640.0, -70.0)
 CAM_LENS = 24.0
 
-SUN_ELEV, SUN_AZIM = 11.0, -115.0      # degrees; azimuth from +Y (north) toward +X (east)
+SUN_ELEV, SUN_AZIM = 6.5, -88.0       # degrees; azimuth from +Y (north) toward +X (east)
 SUN_RGB = (1.0, 0.76, 0.48)          # #FFC27A
 SKY_GLOW_RGB = (1.0, 0.6, 0.26)      # saturated gold for the cloud break
 SHADOW_RGB = (0.24, 0.35, 0.53)      # #3E5A86
@@ -62,6 +62,7 @@ TIMELINE = {
     "Flood Level": [(1, -2.0), (138, 2.0), (150, 8.0), (185, 20.0), (240, 33.0)],
     # wave of spilled water travelling through the streets after overtopping
     "Spill": [(1, 0.0), (138, 0.0), (150, 9.0), (190, 5.0), (240, 2.0)],
+    "Debris Density": [(1, 0.0), (140, 0.0), (165, 0.0005), (240, 0.0011)],
     "Spray Density": [(1, 0.02), (60, 0.04), (130, 0.08), (150, 0.12), (200, 0.05), (240, 0.03)],
 }
 DEFAULT_KEYS_240 = [1, 50, 80, 100, 115, 128, 138, 148, 162, 185, 212, 240]
@@ -208,6 +209,24 @@ def ground_z(nb, pos_xy_dist):
     return nb.mx(-6.0, nb.mul(5.0, nb.sub(1.0, q)))
 
 
+PROX = {"col": None}   # collection of drowning city geometry (walls, palaces, towers) for contact foam
+
+
+def contact_foam(nb, geo, scale_m=6.0):
+    """Distance from each water vertex to the city geometry -> 1 at contact, 0 beyond scale_m (foam ring where
+    the water slaps against walls and buildings). Returns a float socket, or 0.0 if no collection."""
+    if PROX["col"] is None:
+        return 0.0
+    ci = nb.node("GeometryNodeCollectionInfo", transform_space="RELATIVE")
+    ci.inputs["Collection"].default_value = PROX["col"]
+    real = nb.node("GeometryNodeRealizeInstances")
+    nb.link(ci.outputs[0], real.inputs[0])
+    px = nb.node("GeometryNodeProximity", target_element="FACES")
+    nb.link(real.outputs[0], px.inputs["Geometry"])
+    nb.link(nb.node("GeometryNodeInputPosition").outputs[0], px.inputs["Sample Position"])
+    return nb.maprange(px.outputs["Distance"], scale_m, 0.3, 0.0, 1.0)
+
+
 def build_surge_group():
     ng, nb, gi, go = gn_group("DW_Surge", SURGE_INPUTS)
     I = gi.outputs
@@ -262,6 +281,8 @@ def build_surge_group():
     stream = nb.noise(nb.comb(nb.mul(d, 0.02), nb.mul(along, 0.004), nb.mul(I["Time"], 0.2)), 3.0, detail=5.0)
     churn = nb.mul(bore01, nb.mul(nb.maprange(s, nb.mul(fw, -6.0), 0.0, 0.25, 1.0), stream))
     foam = nb.math("MAXIMUM", nb.mul(nb.math("POWER", crest01, 1.4), nb.math("MINIMUM", brk, 1.0)), churn, clamp=True)
+    cf = contact_foam(nb, geo, 14.0)
+    foam = nb.math("MAXIMUM", foam, nb.mul(cf, nb.maprange(stream, 0.3, 0.6, 0.3, 1.0)), clamp=True)
     for nm, val in (("surge_foam", foam), ("surge_crest", crest01),
                     ("depth", nb.sub(z, ground_z(nb, nb.vmath("DISTANCE", flat, nb.comb(0.0, FORT_C.y, 0.0), out=1))))):
         st = nb.node("GeometryNodeStoreNamedAttribute", data_type="FLOAT", domain="POINT")
@@ -280,12 +301,12 @@ def build_surge_group():
     crest_peak = nb.math("POWER", crest_on, 8.0)
     for label, dens_field, seed, rmin, rmax, hmul, spread, mat in (
             # fine droplets off the breaking lip
-            ("drops", nb.mul(crest_peak, nb.mul(I["Spray Density"], 8.0)), 3, 0.12, 0.45, 0.5, 4.0, "Spray Material"),
+            ("drops", nb.mul(crest_peak, nb.mul(I["Spray Density"], 1.2)), 3, 0.10, 0.30, 0.5, 4.0, "Spray Material"),
             # big soft mist puffs riding the crest
-            ("mist", nb.mul(crest_top, nb.mul(I["Spray Density"], 0.06)), 5, 9.0, 20.0, 0.3, 10.0, "Mist Material"),
+            ("mist", nb.mul(crest_top, nb.mul(I["Spray Density"], 0.03)), 5, 10.0, 22.0, 0.3, 10.0, "Mist Material"),
             # wall impact: a tall burst of droplets and mist where the front meets the fort ring
-            ("wall_drops", nb.mul(wall_hit, nb.mul(I["Spray Density"], 18.0)), 7, 0.15, 0.6, 1.7, 14.0, "Spray Material"),
-            ("wall_mist", nb.mul(wall_hit, nb.mul(I["Spray Density"], 0.3)), 9, 10.0, 24.0, 1.0, 24.0, "Mist Material")):
+            ("wall_drops", nb.mul(wall_hit, nb.mul(I["Spray Density"], 4.0)), 7, 0.12, 0.4, 1.7, 14.0, "Spray Material"),
+            ("wall_mist", nb.mul(wall_hit, nb.mul(I["Spray Density"], 0.12)), 9, 12.0, 28.0, 1.0, 24.0, "Mist Material")):
         dist = nb.node("GeometryNodeDistributePointsOnFaces", distribute_method="RANDOM")
         nb.link(geo, dist.inputs["Mesh"])
         nb.link(dens_field, dist.inputs["Density"])
@@ -320,7 +341,7 @@ def build_surge_group():
         nb.link(rid, r3.inputs["ID"]); r3.inputs["Seed"].default_value = seed * 7 + 3
         # higher droplets are smaller and thinner
         scl = nb.mul(r3.outputs[0], nb.maprange(r1.outputs[0], 0.0, 1.0, 1.0, 0.55, "LINEAR"))
-        nb.link(nb.comb(scl, scl, nb.mul(scl, 0.8)), inst.inputs["Scale"])
+        nb.link(nb.comb(scl, scl, nb.mul(scl, 2.6 if "drops" in label else 0.8)), inst.inputs["Scale"])
         smat = nb.node("GeometryNodeSetMaterial")
         nb.link(inst.outputs[0], smat.inputs["Geometry"])
         nb.link(gi.outputs[mat], smat.inputs["Material"])
@@ -339,6 +360,8 @@ FLOOD_INPUTS = [
     ("Direction", "NodeSocketVector", (1.0, 0.0, 0.0)),
     ("Time", "NodeSocketFloat", 0.0),
     ("Ripple", "NodeSocketFloat", 1.1),
+    ("Debris Density", "NodeSocketFloat", 0.0008),
+    ("Debris Material", "NodeSocketMaterial", None),
 ]
 
 
@@ -370,6 +393,8 @@ def build_flood_group():
     streak = nb.noise(nb.comb(nb.mul(d, 0.03), nb.mul(nb.vmath("DOT_PRODUCT", flat, nb.comb(0, 1, 0), out=1), 0.008), nb.mul(t, 0.3)),
                       2.5, detail=6.0, distortion=0.6)
     foam = nb.math("MAXIMUM", nb.mul(hump, 0.9), nb.maprange(streak, 0.45, 0.7, 0.0, 0.85), clamp=True)
+    cf = contact_foam(nb, geo, 7.0)
+    foam = nb.math("MAXIMUM", foam, nb.mul(cf, nb.maprange(streak, 0.2, 0.6, 0.45, 1.0)), clamp=True)
     rdist = nb.vmath("DISTANCE", flat, nb.comb(0.0, FORT_C.y, 0.0), out=1)
     for nm, val in (("surge_foam", foam), ("surge_crest", nb.mul(hump, 0.4)), ("depth", nb.sub(z, ground_z(nb, rdist)))):
         st = nb.node("GeometryNodeStoreNamedAttribute", data_type="FLOAT", domain="POINT")
@@ -377,7 +402,37 @@ def build_flood_group():
         st.inputs["Name"].default_value = nm
         nb.link(val, st.inputs["Value"])
         geo = st.outputs[0]
-    nb.link(geo, go.inputs["Geometry"])
+    # floating debris: beams, planks and roof timbers of the broken city riding the flood
+    na = nb.node("GeometryNodeInputNamedAttribute", data_type="FLOAT")
+    na.inputs["Name"].default_value = "depth"
+    dist = nb.node("GeometryNodeDistributePointsOnFaces", distribute_method="RANDOM")
+    nb.link(geo, dist.inputs["Mesh"])
+    nb.link(nb.math("GREATER_THAN", na.outputs[0], 1.2), dist.inputs["Selection"])
+    nb.link(I["Debris Density"], dist.inputs["Density"])
+    dist.inputs["Seed"].default_value = 11
+    rid = nb.node("GeometryNodeInputID").outputs[0]
+    cube = nb.node("GeometryNodeMeshCube")
+    cube.inputs["Size"].default_value = (1.0, 1.0, 1.0)
+    inst = nb.node("GeometryNodeInstanceOnPoints")
+    nb.link(dist.outputs["Points"], inst.inputs["Points"])
+    nb.link(cube.outputs["Mesh"], inst.inputs["Instance"])
+    rs = nb.node("FunctionNodeRandomValue", data_type="FLOAT_VECTOR")
+    rs.inputs["Min"].default_value = (2.0, 0.25, 0.18); rs.inputs["Max"].default_value = (9.0, 1.4, 0.5)
+    nb.link(rid, rs.inputs["ID"]); rs.inputs["Seed"].default_value = 4
+    nb.link(rs.outputs[0], inst.inputs["Scale"])
+    rr = nb.node("FunctionNodeRandomValue", data_type="FLOAT_VECTOR")
+    rr.inputs["Min"].default_value = (-0.25, -0.2, 0.0); rr.inputs["Max"].default_value = (0.25, 0.2, 6.28)
+    nb.link(rid, rr.inputs["ID"]); rr.inputs["Seed"].default_value = 6
+    e2r = nb.node("FunctionNodeEulerToRotation")
+    nb.link(rr.outputs[0], e2r.inputs[0])
+    nb.link(e2r.outputs[0], inst.inputs["Rotation"])
+    dm = nb.node("GeometryNodeSetMaterial")
+    nb.link(inst.outputs[0], dm.inputs["Geometry"])
+    nb.link(I["Debris Material"], dm.inputs["Material"])
+    j = nb.node("GeometryNodeJoinGeometry")
+    nb.link(dm.outputs[0], j.inputs[0])
+    nb.link(geo, j.inputs[0])
+    nb.link(j.outputs[0], go.inputs["Geometry"])
     return ng
 
 
@@ -430,10 +485,10 @@ def water_material():
     nb.link(obj, mp.inputs["Vector"])
     streak = nb.noise(mp.outputs[0], 1.0, detail=8.0, rough=0.62, distortion=0.4)
     cells = nb.node("ShaderNodeTexVoronoi", feature="F1")
-    cells.inputs["Scale"].default_value = 0.6
+    cells.inputs["Scale"].default_value = 0.18
     nb.link(obj, cells.inputs["Vector"])
     lace = nb.maprange(cells.outputs["Distance"], 0.15, 0.55, 0.0, 1.0)     # foam lace: bubbles bunch at cell edges
-    raw = nb.add(nb.add(nb.mul(ofoam, 0.8), nb.mul(sfoam, 1.2)), nb.mul(curv, 0.35))
+    raw = nb.add(nb.add(nb.mul(ofoam, 0.8), nb.mul(sfoam, 1.25)), nb.mul(curv, 0.15))
     broken = nb.mul(raw, nb.add(nb.mul(streak, 1.3), nb.mul(lace, 0.5)))
     fmask = nb.maprange(broken, 0.55, 1.0, 0.0, 1.0)
     # --- water BSDF
@@ -517,6 +572,31 @@ def spray_material(name="M_DW_Spray", opacity=0.6, softness=0.5, glow=0.35):
     return m
 
 
+def mist_volume_material(name="M_DW_Mist", density=0.09):
+    """Whitewater mist: a soft volume inside each instanced sphere (radial falloff x billowing noise), lit by the
+    gold sun with strong forward scattering so the spray glows where it is backlit."""
+    m = bpy.data.materials.new(name)
+    if not m.node_tree:
+        m.use_nodes = True
+    nt = m.node_tree
+    nt.nodes.clear()
+    nb = NB(nt)
+    out = nb.node("ShaderNodeOutputMaterial")
+    tc = nb.node("ShaderNodeTexCoord")
+    ob = tc.outputs["Object"]
+    r = nb.vmath("LENGTH", ob, out=1)
+    fall = nb.math("POWER", nb.maprange(r, 0.92, 0.1, 0.0, 1.0, "LINEAR"), 1.6)
+    n = nb.noise(nb.vmath("SCALE", ob), 1.0, detail=5.0, rough=0.62, distortion=0.3)
+    n.node.inputs["Vector"].links[0].from_node.inputs["Scale"].default_value = 1.7
+    dens = nb.mul(nb.mul(fall, nb.maprange(n, 0.38, 0.72, 0.0, 1.0)), density)
+    v = nb.node("ShaderNodeVolumePrincipled")
+    v.inputs["Color"].default_value = (0.92, 0.93, 0.92, 1)
+    v.inputs["Anisotropy"].default_value = 0.45
+    nb.link(dens, v.inputs["Density"])
+    nb.link(v.outputs[0], out.inputs["Volume"])
+    return m
+
+
 def seabed_material():
     m = bpy.data.materials.new("M_DW_Seabed")
     if not m.node_tree:
@@ -548,10 +628,10 @@ def storm_world():
     # gradient: warm gold horizon break -> slate -> near-black zenith
     g = nb.node("ShaderNodeValToRGB")
     cr = g.color_ramp
-    cr.elements[0].position = 0.0; cr.elements[0].color = (0.27, 0.30, 0.36, 1)
-    cr.elements[1].position = 1.0; cr.elements[1].color = (0.025, 0.03, 0.045, 1)
-    e = cr.elements.new(0.12); e.color = (0.20, 0.22, 0.27, 1)
-    e = cr.elements.new(0.4); e.color = (0.07, 0.085, 0.11, 1)
+    cr.elements[0].position = 0.0; cr.elements[0].color = (0.20, 0.215, 0.25, 1)
+    cr.elements[1].position = 1.0; cr.elements[1].color = (0.018, 0.022, 0.034, 1)
+    e = cr.elements.new(0.12); e.color = (0.13, 0.145, 0.18, 1)
+    e = cr.elements.new(0.4); e.color = (0.05, 0.06, 0.08, 1)
     nb.link(nb.math("POWER", up, 0.6), g.inputs[0])
     # storm clouds: two noise layers on the view direction, stretched horizontally (painted, broad shapes)
     mp = nb.node("ShaderNodeMapping")
@@ -565,7 +645,8 @@ def storm_world():
     nb.link(g.outputs[0], dark.inputs[6])
     dark.inputs[7].default_value = (0.30, 0.36, 0.48, 1)
     # gold sun break: glow through a gap in the cloud
-    glow = nb.add(nb.mul(nb.math("POWER", sd, 14.0), 3.0), nb.mul(nb.math("POWER", sd, 3.0), 0.35))
+    glow = nb.add(nb.add(nb.mul(nb.math("POWER", sd, 60.0), 7.0), nb.mul(nb.math("POWER", sd, 12.0), 1.1)),
+                  nb.mul(nb.math("POWER", sd, 4.0), nb.mul(0.22, nb.maprange(z, 0.25, 0.0, 0.2, 1.0))))
     gap = nb.sub(1.0, nb.mul(cl, 0.75))
     gl = nb.mul(glow, gap)
     add = nb.node("ShaderNodeMix", data_type="RGBA", blend_type="ADD")
@@ -736,11 +817,23 @@ def build_scene(args):
     sc.frame_start, sc.frame_end = 1, N
     sc.render.fps = 24
 
-    wmat, smat, mmat = water_material(), spray_material("M_DW_Spray", 0.55, 0.45, 0.55), spray_material("M_DW_Mist", 0.11, 1.0, 0.6)
+    wmat, smat, mmat = water_material(), spray_material("M_DW_Spray", 0.55, 0.45, 0.55), mist_volume_material("M_DW_Mist")
     # clear the houses right around the camera tower so the view is open
     for o in list(bpy.data.objects):
         if o.name.startswith("palace_") and math.hypot(o.location.x - CAM_LOC[0], o.location.y - CAM_LOC[1]) < 70:
             bpy.data.objects.remove(o)
+    # city geometry the water touches (contact foam); not linked to the scene, used only by Collection Info
+    pc = bpy.data.collections.new("DW_Prox")
+    for o in bpy.data.objects:
+        if o.type == "MESH" and o.name.startswith(("fort_ring", "palace_", "gopuram_", "gold_shikhara_", "sea_torana")):
+            pc.objects.link(o)
+    PROX["col"] = pc
+    dmat = bpy.data.materials.new("M_DW_Debris")
+    if not dmat.node_tree:
+        dmat.use_nodes = True
+    pb = dmat.node_tree.nodes.get("Principled BSDF")
+    pb.inputs["Base Color"].default_value = (0.09, 0.055, 0.035, 1)   # wet teak / sal timber
+    pb.inputs["Roughness"].default_value = 0.35
     # seabed far below
     bed = bpy.data.meshes.new("SM_Seabed")
     bed.from_pydata([(-9000, -3000, -14), (9000, -3000, -14), (9000, 12000, -14), (-9000, 12000, -14)], [], [(0, 1, 2, 3)])
@@ -823,10 +916,14 @@ def build_scene(args):
     flood.location = (FORT_C.x, FORT_C.y, 0.0)
     sc.collection.objects.link(flood)
     fng = build_flood_group()
+    for it in fng.interface.items_tree:
+        if getattr(it, "in_out", None) == "INPUT" and it.name == "Debris Material":
+            it.default_value = dmat
     fm = flood.modifiers.new("DW_Flood", "NODES")
     fm.node_group = fng
     key_input(flood, fm, fng, "Flood Level", TIMELINE["Flood Level"], scale)
     key_input(flood, fm, fng, "Spill", TIMELINE["Spill"], scale)
+    key_input(flood, fm, fng, "Debris Density", TIMELINE["Debris Density"], scale)
     # the flood's front is the surge front in the disc's local space
     key_input(flood, fm, fng, "Front", [(f, v - FORT_C.x) for f, v in TIMELINE["Front"]], scale)
     time_driver(flood, fm, fng, "Time")
@@ -870,6 +967,11 @@ def setup_render(sc, w, h, samples, threads):
     sc.cycles.transmission_bounces = 6
     sc.cycles.transparent_max_bounces = 8
     sc.cycles.volume_bounces = 0
+    for attr, v in (("volume_step_rate", 4.0), ("volume_max_steps", 96)):
+        try:
+            setattr(sc.cycles, attr, v)
+        except (AttributeError, TypeError):
+            pass
     sc.cycles.caustics_reflective = False
     sc.cycles.caustics_refractive = False
     sc.cycles.blur_glossy = 1.0

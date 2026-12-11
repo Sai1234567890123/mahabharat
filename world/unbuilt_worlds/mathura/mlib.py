@@ -227,16 +227,16 @@ def flag(k, x, y, z, h, m=SSAFF, pole=WOOD, size=1.0, yaw=0.0):
     k.cyl((x, y, z + h + 0.12 * size), 0.12 * size, 0.0, 0.3 * size, GOLD, 6)
 
 
-def garland(k, a, b, sag, m=MARI, beads=18, r=0.16, rng=None, alt=None):
+def garland(k, a, b, sag, m=MARI, beads=18, r=0.16, rng=None, alt=None, sub=1, alt_every=4):
     """Marigold garland swag between two points (catenary-ish)."""
     a, b = Vector(a), Vector(b)
     for i in range(beads + 1):
         t = i / beads
         p = a.lerp(b, t)
         p.z -= sag * 4 * t * (1 - t)
-        mm = alt if (alt is not None and i % 4 == 2) else m
+        mm = alt if (alt is not None and i % alt_every == alt_every // 2) else m
         mat = Matrix.Translation(p) @ Matrix.Diagonal((r, r, r * 1.2, 1))
-        res = bmesh.ops.create_icosphere(k.bm, subdivisions=1, radius=1.0, matrix=mat)
+        res = bmesh.ops.create_icosphere(k.bm, subdivisions=sub, radius=1.0, matrix=mat)
         k._paint(res["verts"], mm)
 
 
@@ -458,7 +458,7 @@ class WB:
                "build_s": round(time.time() - self.t0, 1),
                "kit_pieces": len(pieces), "instances": len(self.layout),
                "unique_tris": sum(p["tris"] for p in pieces), "scene_tris": scene_tris,
-               "pieces": pieces, "renders": renders}
+               "pieces": pieces, "renders": _merge_renders(out_dir, renders)}
         if extra:
             idx.update(extra)
         tmp = os.path.join(out_dir, "world_index.json.tmp")
@@ -469,6 +469,18 @@ class WB:
     def save_blend(self, path):
         os.makedirs(os.path.dirname(path), exist_ok=True)
         bpy.ops.wm.save_as_mainfile(filepath=path, compress=True)
+
+
+def _merge_renders(out_dir, renders):
+    """Keep render rows of shots not re-rendered in this run (so `--only` runs do not drop earlier renders)."""
+    old = []
+    try:
+        old = json.load(open(os.path.join(out_dir, "world_index.json"))).get("renders", [])
+    except Exception:
+        pass
+    new = {r["name"] for r in renders}
+    keep = [r for r in old if r.get("name") not in new and os.path.exists(os.path.join(out_dir, r.get("file", "")))]
+    return keep + list(renders)
 
 
 def paint_sky(H, W, top, bottom, clouds=0.3, cloud_col=(1.0, 0.95, 0.85), cloud_shade=(0.75, 0.70, 0.78),

@@ -14,7 +14,8 @@ from mathutils import Vector  # noqa: E402
 from gen_kalash import KALASH  # noqa: E402
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-ipk.PALETTE["lamp_flame"] = ((1.0, 0.52, 0.10), 0.6, 0.0)
+ipk.PALETTE["lamp_flame"] = ((1.0, 0.40, 0.05), 0.6, 0.0)
+V.EMIT_FIX["lamp_flame"] = 2.2
 ipk.EMISSIVE["lamp_flame"] = 3.0
 
 

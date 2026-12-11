@@ -89,19 +89,21 @@ def fire_core(cx, cy, z, spread, lit=True, seed=7, scale=1.0, fh=1.0):
                        (cx + d * math.cos(a), cy + d * math.sin(a), z + 0.035 * s), "ember", segs=8, rings=5,
                        scale=(1, rnd.uniform(0.6, 1.0), 0.6))
         ipk.smooth(e, 80)
-    # flame tongues, tallest in the middle; outer orange tongues with a yellow core
-    for k in range(9):
-        a = 2 * math.pi * k / 9 + rnd.uniform(-0.2, 0.2)
-        d = 0 if k == 0 else rnd.uniform(spread * 0.12, spread * 0.3)
-        h = (0.34 if k == 0 else rnd.uniform(0.14, 0.24)) * s * fh
-        p = (cx + d * math.cos(a), cy + d * math.sin(a), z + 0.04 * s)
-        f = V.flame(f"flame{k}", p, h=h, material="fire", lean=rnd.uniform(-0.25, 0.25),
-                    wave=0.06, seed=k)
-        f.scale = (1.5, 1.2, 1.0)
+    # flame tongues: a cluster of thin curling tongues, tallest in the middle, yellow cores inside
+    for k in range(15):
+        a = 2 * math.pi * k / 15 + rnd.uniform(-0.25, 0.25)
+        d = 0 if k == 0 else rnd.uniform(spread * 0.06, spread * 0.3)
+        tall = 1.0 - d / (spread * 0.34)
+        h = (0.3 if k == 0 else 0.1 + 0.18 * tall * rnd.uniform(0.7, 1.1)) * s * fh
+        p = (cx + d * math.cos(a), cy + d * math.sin(a), z + 0.035 * s)
+        f = V.flame(f"flame{k}", p, h=h, material="fire", lean=rnd.uniform(-0.35, 0.35),
+                    wave=0.09, seed=k)
+        f.scale = (0.75, 0.6, 1.0)
         f.rotation_euler = (0, 0, a)
-        if k < 4:
-            c = V.flame(f"core{k}", (p[0], p[1], p[2] + 0.005 * s), h=h * 0.55, material="fire_core")
-            c.scale = (1.3, 1.1, 1.0)
+        if k < 6:
+            c = V.flame(f"core{k}", (p[0], p[1], p[2] + 0.004 * s), h=h * 0.5, material="fire_core", seed=k + 3)
+            c.scale = (0.85, 0.7, 1.0)
+            c.rotation_euler = (0, 0, a)
 
 
 def havan_kund(v):

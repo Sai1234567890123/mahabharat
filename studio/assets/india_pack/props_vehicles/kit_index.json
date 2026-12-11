@@ -59,6 +59,31 @@
   "build_s": 7.8
  },
  {
+  "name": "IPK_Prop_TackRack_Harness",
+  "tris": 9930,
+  "size_m": [
+   2.134,
+   0.7,
+   2.09
+  ],
+  "glb": "glb/IPK_Prop_TackRack_Harness.glb",
+  "preview": "previews/IPK_Prop_TackRack_Harness.jpg",
+  "materials": [
+   "M_brass",
+   "M_fringe_gold",
+   "M_gold",
+   "M_iron",
+   "M_leather",
+   "M_rope",
+   "M_ruby",
+   "M_silk_red",
+   "M_teak",
+   "M_yak_hair"
+  ],
+  "notes": "Stable tack rack (teak, 1.9 m wide) holding one chariot horse's harness: bridle with red browband, gold forehead plate and white yak-hair plume (kalgi), bit and reins; red breastband with brass bells and a sun medallion; red-and-gold caparison (jhul) folded over the rail; coil of rope.",
+  "build_s": 9.2
+ },
+ {
   "name": "IPK_Prop_TempleCartWheel",
   "tris": 7552,
   "size_m": [
@@ -108,11 +133,11 @@
   "materials": [
    "M_brass",
    "M_fringe_gold",
-   "M_silk_saffron",
+   "M_silk_saffron_deep",
    "M_teak"
   ],
   "notes": "Smaller saffron attendant's parasol on a teak staff with brass fittings, 2.7 m.",
-  "build_s": 5.7
+  "build_s": 7.4
  },
  {
   "name": "IPK_Reg_Chhatra_Royal",
@@ -154,7 +179,7 @@
  },
  {
   "name": "IPK_Reg_Dhvaja_Arjuna",
-  "tris": 5980,
+  "tris": 6364,
   "size_m": [
    2.065,
    0.7,
@@ -171,7 +196,7 @@
    "M_silk_green_deep"
   ],
   "notes": "Arjuna's standard: deep green silk (#1F5A3C) with a simple geometric gold ape-head badge (Kapidhvaja) on both faces, gold border and streamers, 5.6 m pole on a sandstone plinth.",
-  "build_s": 11.1
+  "build_s": 6.2
  },
  {
   "name": "IPK_Reg_Dhvaja_Bhishma",
@@ -229,10 +254,10 @@
    "M_gold",
    "M_sandstone",
    "M_silk_red",
-   "M_silk_saffron"
+   "M_silk_saffron_deep"
   ],
   "notes": "Karna's standard: saffron silk (#E9982A) with a gold sun disc and rays on both faces.",
-  "build_s": 9.4
+  "build_s": 6.0
  },
  {
   "name": "IPK_Tgt_ArcheryButt",
@@ -409,6 +434,29 @@
   "build_s": 13.1
  },
  {
+  "name": "IPK_Veh_Ratha_Arjuna",
+  "tris": 31412,
+  "size_m": [
+   2.99,
+   6.482,
+   7.124
+  ],
+  "glb": "glb/IPK_Veh_Ratha_Arjuna.glb",
+  "preview": "previews/IPK_Veh_Ratha_Arjuna.jpg",
+  "materials": [
+   "M_gold",
+   "M_iron",
+   "M_lacquer_blk",
+   "M_lacquer_green",
+   "M_rope",
+   "M_silk_green_deep",
+   "M_silver_steel",
+   "M_teak_dark"
+  ],
+  "notes": "Arjuna's ratha (Kapidhvaja, Nandighosha): silver-steel wheels, posts and pole with gold rails, cladding and naves, deep green lacquer panels with gold rosettes, tall silver staff with the green ape-badge banner on both faces (no umbrella: Krishna drives). Same rig and test action; matches the series armour colours (silver-steel with gold, green sash).",
+  "build_s": 16.3
+ },
+ {
   "name": "IPK_Veh_Ratha_Karna",
   "tris": 34556,
   "size_m": [
@@ -428,12 +476,12 @@
    "M_ivory",
    "M_lacquer_red",
    "M_rope",
-   "M_silk_saffron",
+   "M_silk_saffron_deep",
    "M_silk_white",
    "M_teak_dark"
   ],
   "notes": "Karna's ratha (Jaitra-style): gold with red-lacquer panels, gold-dark spokes, saffron banner with a gold sun on both faces, white royal chhatra in the umbrella socket. Same rig: the wheels are separate bones, so the sinking-wheel beat can tilt and sink wheel_L/root.",
-  "build_s": 20.0
+  "build_s": 12.6
  },
  {
   "name": "IPK_Veh_Ratha_Plain",
@@ -544,5 +592,45 @@
   ],
   "notes": "Bullock cart (shakata), open bed: solid three-plank wheels with iron tyres (1.32 m), bamboo side stakes, drawbar and two-bullock yoke on a prop stick, load of sacks and fodder. Rigged wheels (root, wheel_L/R) with a one-revolution test action.",
   "build_s": 10.9
+ },
+ {
+  "name": "IPK_Veh_Yuga_Plain2",
+  "tris": 4112,
+  "size_m": [
+   1.598,
+   0.474,
+   0.499
+  ],
+  "glb": "glb/IPK_Veh_Yuga_Plain2.glb",
+  "preview": "previews/IPK_Veh_Yuga_Plain2.jpg",
+  "materials": [
+   "M_iron",
+   "M_leather",
+   "M_rope",
+   "M_sal_wood"
+  ],
+  "notes": "Plain two-horse yoke for the wooden ratha or a supply chariot: sal-wood beam 1.5 m, two wooden saddle forks, iron rein rings, rope lashings.",
+  "build_s": 9.4
+ },
+ {
+  "name": "IPK_Veh_Yuga_Royal4",
+  "tris": 8432,
+  "size_m": [
+   2.995,
+   0.497,
+   0.544
+  ],
+  "glb": "glb/IPK_Veh_Yuga_Royal4.glb",
+  "preview": "previews/IPK_Veh_Yuga_Royal4.jpg",
+  "materials": [
+   "M_bronze",
+   "M_enamel_blk",
+   "M_gold",
+   "M_iron",
+   "M_leather",
+   "M_rope"
+  ],
+  "notes": "Royal four-horse yoke (yuga) as on the rigged rathas, unhitched and resting on its saddle forks: black-enamel beam 2.9 m with gold bands and lotus finials, four bronze yoke saddles with leather pads, gold terrets (rein rings), brass bells, sun boss, rope-bound pole socket toward +Y.",
+  "build_s": 11.2
  }
 ]

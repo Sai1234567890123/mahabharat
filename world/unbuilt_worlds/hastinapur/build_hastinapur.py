@@ -721,12 +721,12 @@ def k_fg_branch():
     for a, b in zip(pts, pts[1:]):
         k.limb(a, b, 0.14, 0.09, BARK, 6)
     for p in pts[1:]:
-        for _ in range(5):
+        for _ in range(9):
             c = p + Vector((r.uniform(-0.8, 0.8), r.uniform(-0.6, 0.6), r.uniform(-0.6, 0.4)))
-            k.blob(c, r.uniform(0.35, 0.55), FOLIAGE, 1, 0.3, 0.6, r)
+            k.blob(c, r.uniform(0.25, 0.42), FOLIAGE, 2, 0.25, 0.45, r)
         for _ in range(3):
             c = p + Vector((r.uniform(-0.8, 0.8), r.uniform(-0.6, 0.6), r.uniform(-0.8, 0.2)))
-            k.blob(c, 0.16, BLOSSOM, 1, 0.1, 1.0, r)
+            k.blob(c, 0.14, BLOSSOM, 2, 0.08, 1.0, r)
     return k
 
 
@@ -1341,11 +1341,11 @@ def cam_point(c, u, v, d):
 
 def place_city_cameras(w):
     # establishing wide: from a riverside burj on the south bank, across the Ganga to the terraced city
-    cam = dict(loc=(-250.0, -452.0, 30.0), target=(-10.0, 815.0, 30.0), lens=40, shift_y=0.0, group="city",
-               sun=(10, 255), exposure=0.0)
+    cam = dict(loc=(-110.0, -455.0, 46.0), target=(0.0, 818.0, 34.0), lens=55, shift_y=0.0, group="city",
+               sun=(16, 266), exposure=0.35)
     CAMS["city_wide"] = cam
     k = Kit()
-    k.box((0, 0, -15), (14, 14, 30), SAND)
+    k.box((0, 0, -cam["loc"][2] / 2), (14, 14, cam["loc"][2]), SAND)
     k.box((0, 0, -0.2), (15, 15, 0.4), MARBLE)
     w.add("fg_burj", k)
     w.put("fg_burj", cam["loc"][0], cam["loc"][1] + 2, cam["loc"][2] - 1.7)
@@ -1355,17 +1355,17 @@ def place_city_cameras(w):
     yaw = math.degrees(math.atan2(-(cam["target"][0] - cam["loc"][0]), cam["target"][1] - cam["loc"][1]))
     floor = cam["loc"][2] - 1.7
     for u in (-0.9, 0.9):
-        p = cam_point(cam, u, -0.9, 8.0)
-        w.put("fg_parapet", p.x, p.y, floor, yaw + (180 if u > 0 else 0), 0.75)
-    p = cam_point(cam, -0.72, 0, 175)   # jal-mandir pavilion standing in the river, left third
+        p = cam_point(cam, u * 1.05, -0.95, 13.0)
+        w.put("fg_parapet", p.x, p.y, floor, yaw + (180 if u > 0 else 0), 0.62)
+    p = cam_point(cam, -0.62, 0, 300)   # jal-mandir pavilion standing in the river, left third
     w.put("fg_chhatri", p.x, p.y, -0.5, yaw + 12, 1.3)
-    p = cam_point(cam, 1.04, 1.08, 9.0)
-    w.put("fg_branch", p.x, p.y, p.z, yaw, 0.6)
+    p = cam_point(cam, 1.06, 1.12, 13.0)
+    w.put("fg_branch", p.x, p.y, p.z, yaw, 0.5)
     # street level, on the avenue toward the palace
-    CAMS["city_street"] = dict(loc=(-4.0, 70, 1.7), target=(0, 815, 52), lens=30, shift_y=0.1, group="city",
-                               sun=(12, 262), exposure=0.0)
-    for x, y in ((-2, 110), (3, 128), (6.5, 150), (-6, 166), (1, 192), (-3, 213)):
-        w.put("mannequin", x, y, 0, w.rng.uniform(0, 360))
+    CAMS["city_street"] = dict(loc=(-4.0, 318, L1 + 1.7), target=(0, 818, 62), lens=36, shift_y=0.12, group="city",
+                               sun=(18, 240), exposure=0.6)
+    for x, y in ((-2, 352), (3, 368), (6.5, 384), (-6, 396), (1, 418), (-3, 436), (2.5, 447)):
+        w.put("mannequin", x, y, L1, w.rng.uniform(0, 360))
 
 
 def build_sabha(w):
@@ -1500,6 +1500,63 @@ def sabha_lights(w):
     col.objects.link(o)
 
 
+def paint_sky():
+    """Replace worldlib's two-colour sky gradient with a painted ramp (peach horizon, pale gold, aqua, lapis zenith)
+    and add soft horizontal cloud bands, so the sky reads as a pastel painted backdrop instead of grey."""
+    wt = bpy.context.scene.world.node_tree
+    N, L = wt.nodes, wt.links
+    grad = next(n for n in N if n.type == "MIX" and n.inputs[0].is_linked and not n.inputs[6].is_linked
+                and not n.inputs[7].is_linked)
+    src = grad.inputs[0].links[0].from_socket
+    ramp = N.new("ShaderNodeValToRGB")
+    cr = ramp.color_ramp
+    cr.interpolation = "EASE"
+    stops = [(0.0, (1.0, 0.72, 0.50)), (0.05, (1.0, 0.86, 0.66)), (0.14, (0.74, 0.84, 0.93)), (0.30, (0.45, 0.63, 0.92)),
+             (1.0, (0.20, 0.40, 0.84))]
+    cr.elements[0].position, cr.elements[0].color = stops[0][0], (*stops[0][1], 1)
+    cr.elements[1].position, cr.elements[1].color = stops[-1][0], (*stops[-1][1], 1)
+    for p_, c_ in stops[1:-1]:
+        e = cr.elements.new(p_)
+        e.color = (*c_, 1)
+    L.new(src, ramp.inputs["Fac"])
+    # clouds: stretched noise on the view direction, only in a band above the horizon
+    tc = next(n for n in N if n.type == "TEX_COORD")
+    mp = N.new("ShaderNodeMapping")
+    mp.inputs["Scale"].default_value = (1.2, 1.2, 9.0)
+    L.new(tc.outputs["Generated"], mp.inputs["Vector"])
+    nz = N.new("ShaderNodeTexNoise")
+    nz.inputs["Scale"].default_value = 2.2
+    nz.inputs["Detail"].default_value = 5
+    nz.inputs["Roughness"].default_value = 0.55
+    L.new(mp.outputs["Vector"], nz.inputs["Vector"])
+    cm = N.new("ShaderNodeMapRange")
+    cm.inputs["From Min"].default_value = 0.47
+    cm.inputs["From Max"].default_value = 0.66
+    L.new(nz.outputs["Fac"], cm.inputs["Value"])
+    band = N.new("ShaderNodeMapRange")   # fade in above the horizon, out toward the zenith
+    band.interpolation_type = "SMOOTHSTEP"
+    band.inputs["From Min"].default_value = 0.0
+    band.inputs["From Max"].default_value = 0.5
+    band.inputs["To Min"].default_value = 0.0
+    band.inputs["To Max"].default_value = 1.0
+    L.new(src, band.inputs["Value"])
+    bell = N.new("ShaderNodeMath"); bell.operation = "PINGPONG"; bell.inputs[1].default_value = 0.5
+    L.new(band.outputs["Result"], bell.inputs[0])
+    amt = N.new("ShaderNodeMath"); amt.operation = "MULTIPLY"
+    L.new(cm.outputs["Result"], amt.inputs[0]); L.new(bell.outputs[0], amt.inputs[1])
+    amt2 = N.new("ShaderNodeMath"); amt2.operation = "MULTIPLY"; amt2.inputs[1].default_value = 1.8
+    L.new(amt.outputs[0], amt2.inputs[0])
+    cmix = N.new("ShaderNodeMix"); cmix.data_type = "RGBA"; cmix.clamp_factor = True
+    L.new(amt2.outputs[0], cmix.inputs[0])
+    L.new(ramp.outputs["Color"], cmix.inputs[6])
+    cmix.inputs[7].default_value = (1.0, 0.93, 0.84, 1)
+    targets = [lk.to_socket for lk in grad.outputs[2].links]
+    for lk in list(grad.outputs[2].links):
+        L.remove(lk)
+    for t_ in targets:
+        L.new(cmix.outputs[2], t_)
+
+
 def dim_sky_lighting(light_strength):
     """Camera rays see the painted sky at full strength; lighting rays get less, so the gold sun reads against cooler shadow."""
     wn = bpy.context.scene.world.node_tree
@@ -1511,6 +1568,13 @@ def dim_sky_lighting(light_strength):
     m.inputs[2].default_value = light_strength
     wn.links.new(lp.outputs["Is Camera Ray"], m.inputs[0])
     wn.links.new(m.outputs[0], bg.inputs["Strength"])
+    # lighting rays see a cool lapis ambient (bible: blue shadow #3E5A86) instead of the cream painted sky
+    src = bg.inputs["Color"].links[0].from_socket
+    mx = wn.nodes.new("ShaderNodeMix"); mx.data_type = "RGBA"
+    mx.inputs[6].default_value = (0.30, 0.42, 0.68, 1)
+    wn.links.new(lp.outputs["Is Camera Ray"], mx.inputs[0])
+    wn.links.new(src, mx.inputs[7])
+    wn.links.new(mx.outputs[2], bg.inputs["Color"])
 
 
 def set_view(w, view):
@@ -1528,7 +1592,7 @@ def set_view(w, view):
     spos = Vector((math.sin(az) * math.cos(el), math.cos(az) * math.cos(el), math.sin(el)))
     sun = bpy.data.objects["Sun"]
     sun.rotation_euler = (-spos).to_track_quat("-Z", "Y").to_euler()
-    sun.data.energy = 14.0 if c["group"] == "sabha" else 5.5
+    sun.data.energy = 14.0 if c["group"] == "sabha" else 7.0
     sc.view_settings.exposure = c["exposure"]
 
 
@@ -1572,15 +1636,16 @@ def main():
     t0 = time.time()
     w = Hastinapur()
     # pastel aerial haze: cream-peach near the horizon, soft blue far
-    w.mats = wl.materials(haze_rgb=(0.92, 0.80, 0.70), haze_dist=2600, haze_max=0.78, haze_strength=1.0)
+    w.mats = wl.materials(haze_rgb=(0.92, 0.80, 0.70), haze_dist=3500, haze_max=0.8, haze_strength=1.0)
     patch_materials()
     build_city(w)
     place_city_cameras(w)
     build_sabha(w)
     sabha_lights(w)
     # painted sky: cream horizon, soft blue zenith, warm glow around the low sun
-    w.sky(11, 255, zenith=(0.16, 0.36, 0.80), horizon=(1.0, 0.84, 0.64), glow=(1.0, 0.62, 0.32), glow_power=3,
-          glow_strength=0.7, disc=False, sun_strength=5.5, sun_rgb=(1.0, 0.76, 0.48), ground=(0.3, 0.26, 0.22), curve=0.32)
+    w.sky(11, 255, zenith=(0.22, 0.42, 0.82), horizon=(1.0, 0.82, 0.66), glow=(1.0, 0.62, 0.32), glow_power=3,
+          glow_strength=0.7, disc=False, sun_strength=5.5, sun_rgb=(1.0, 0.76, 0.48), ground=(0.3, 0.26, 0.22), curve=0.85)
+    paint_sky()
     dim_sky_lighting(0.45)
     w.camera((0, 0, 10), (0, 100, 10), lens=30)
     build_s = round(time.time() - t0, 1)

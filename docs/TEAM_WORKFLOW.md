@@ -52,6 +52,18 @@ prevents most merge conflicts.
 Generated files belong to the lane that owns their generator. Example: `docs/MASTER_PROGRESS_SHEET.md` is rebuilt
 by P4 only; `studio/episodes/SERIES_PROGRESS_SHEET.md` by P3 only.
 
+Four of P4's generated files are also rebuilt on `main` by the **Regenerate** GitHub Action after every merge:
+`docs/MASTER_PROGRESS_SHEET.md`, `docs/QA_AUDIT_REPORT.md`, `tools/studio_hub/dashboard.html` and
+`tools/studio_hub/qa_results.json`. So no PR needs to commit them. P4 changes their generators, not the outputs, and
+leaves the outputs out of its PRs. Otherwise two open PRs both carrying a rebuilt sheet would conflict.
+
+## 3b. Checks on every PR
+
+- **lane-guard**: the PR stays inside the lane named on its first line.
+- **CI / tests**: the `studio_hub` unit tests and `qa_gate.py --changed-only` (no new QA failure in the files the
+  PR touched). The test that compares the committed progress sheet with a fresh build is skipped there, because
+  the Regenerate Action rebuilds the sheet after the merge.
+
 ## 4. Starting each account
 
 Each account opens [claude.ai/code](https://claude.ai/code), connects GitHub, picks this repo and starts a session
@@ -67,7 +79,8 @@ one task as a new issue, and stops for sai.
 
 ## 5. Settings sai can turn on (optional)
 
-- **Protect `main`** (Settings, Branches): require a pull request and the `lane-guard` check before merging.
+- **Protect `main`** (Settings, Branches): require the `lane-guard` and `tests` checks before merging. Let GitHub
+  Actions bypass the rule, so the Regenerate Action can push the rebuilt files.
 - **Delete head branches after merge** (Settings, General) so finished branches do not pile up.
 - **Labels** `task`, `L0`, `P1`, `P2`, `P3`, `P4` make the issue list easy to filter.
 

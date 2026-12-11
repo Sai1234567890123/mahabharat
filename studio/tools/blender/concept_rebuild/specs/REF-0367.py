@@ -16,8 +16,10 @@ CHECKLIST = [
 ]
 VISUAL = {6: "pass: monochrome cobalt-blue moon wash over river, bank and figure; only the basket glows warm",
           7: "partial: cobalt/sapphire blues, pale sari, gold kavach glow in the basket read; Kunti is a crude primitive draped figure (no female hero rig in the kit), cut at the left edge"}
-# GATE FAIL after 3 previews: moon 0 % although the moon is plainly visible near the top of the frame.
-# Cause is a check.py bug: the ID pass renders reels at 320x180 (16:9), so only the middle band of a 9:16 frame is scored.
+# Retry (wave 4, checker fixed for 9:16): moon now scores; river was 11 % < 20 % because the near bank filled the lower
+# frame. Tried: the bank now ends at x=0.8 (Kunti kneels at its corner). Still GATE FAIL (river 11.3 %): the camera sits
+# right above the bank's corner so its dark top still fills the lower third. Next fix: cut the bank to y -2.2..-1.1 only
+# (or move the camera out over the water to (3.2, -0.8, 0.8) looking back at her) so water fills the lower frame.
 
 
 def build(k):
@@ -28,7 +30,7 @@ def build(k):
     wat = k.mat_noise("water", (0.01, 0.03, 0.08), (0.03, 0.08, 0.18), scale=6, rough=0.08, bump=0.15, metal=0.3)
     riv = k.plane("river", 300, 300, (0, 150, 0), wat)
     k.tag(riv, "river")
-    bank = k.box("near_bank", (12, 3.0, 0.6), (0, -2.6, -0.15), k.mat_noise("mud", (0.01, 0.015, 0.025), (0.04, 0.05, 0.07), scale=3))
+    bank = k.box("near_bank", (6.8, 3.0, 0.6), (-2.6, -2.6, -0.15), k.mat_noise("mud", (0.01, 0.015, 0.025), (0.04, 0.05, 0.07), scale=3))
     k.tag(bank, "bank")
     far = k.mountains((0, 70, 0), 220, 8, depth=4, m=k.mat("far_bank", (0.02, 0.05, 0.12), 0.9), seed=2)
     k.tag(far, "bank")

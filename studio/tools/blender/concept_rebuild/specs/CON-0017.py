@@ -18,7 +18,7 @@ CHECKLIST = [
     dict(item="Ominous dark-mythic dread, clean polish", src="vfx / story", visual=True),
 ]
 TARGET_CELL = None
-VISUAL = {5: "partial: preview 2 had black jagged ridges against a glowing crimson/magenta sky with a violet tear, strong silhouette contrast", 6: "fail: GATE FAIL after 3 previews: storm clouds read as floating dark pill blobs and the tear as flat strips (preview 2); preview 3 over-displaced clouds into a black frame; displacement reverted to preview-2 value, soft-glow tear and crest outcrop kept, not re-rendered"}
+VISUAL = {5: "pass: black jagged ridges hard against a glowing crimson/magenta sky with a white-hot violet tear; strong silhouette contrast", 6: "partial: gate pass (preview 4); dread and colour read, but the storm clouds are still smooth lozenge blobs (displacement too weak to show) and the tear is two flat glowing strips; the lone sentinel is too small to see at preview size"}
 
 
 def build(k):
@@ -44,10 +44,10 @@ def build(k):
     # storm decks above and below the tear
     cm = k.mat_noise("storm_m", (0.08, 0.025, 0.06), (0.3, 0.09, 0.18), scale=0.4, rough=1.0, bump=0.3)
     rnd = random.Random(6)
-    for i in range(44):
-        upper = i < 30
-        p = (rnd.uniform(-300, 300), rnd.uniform(300, 380), rnd.uniform(270, 360) if upper else rnd.uniform(110, 150))
-        c = k.sphere(f"storm{i}", 1.0, p, cm, seg=40, scale=(rnd.uniform(60, 110), 25, rnd.uniform(22, 38)))
+    for i in range(64):
+        upper = i < 44
+        p = (rnd.uniform(-380, 380), rnd.uniform(300, 380), rnd.uniform(270, 360) if upper else rnd.uniform(110, 150))
+        c = k.sphere(f"storm{i}", 1.0, p, cm, seg=40, scale=(rnd.uniform(90, 160), 30, rnd.uniform(26, 44)) if upper else (rnd.uniform(70, 120), 25, rnd.uniform(14, 24)))
         k.displace(c, 10.0, 25.0, seed=i)
         c.visible_shadow = False
         k.tag(c, "storm")

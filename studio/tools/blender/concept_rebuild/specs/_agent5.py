@@ -385,3 +385,48 @@ def flat_panel(k, name, w, h, center, cam_loc, m):
     d = Vector(cam_loc) - c
     o.rotation_euler = d.to_track_quat("Z", "Y").to_euler()
     return o
+
+
+# ----------------------------------------------------------------------------------------------- wave 4 helpers
+def bolt(k, p0, p1, n, jag, m, seed, name, w=0.12, up=(0, 1, 0)):
+    """jagged lightning ribbon from p0 to p1"""
+    import random
+    rnd = random.Random(seed)
+    pts, ws = [], []
+    for i in range(n + 1):
+        t = i / n
+        p = [p0[j] + (p1[j] - p0[j]) * t for j in range(3)]
+        if 0 < i < n:
+            p = [p[0] + rnd.uniform(-jag, jag), p[1] + rnd.uniform(-jag, jag) * 0.3, p[2] + rnd.uniform(-jag, jag)]
+        pts.append(tuple(p)); ws.append(w * (1 - 0.5 * t) + 0.02)
+    o = k.ribbon(name, pts, ws, m, up=up)
+    o.visible_shadow = False
+    return o
+
+
+def blobs(k, name, center, spread, n, r, m, seed=0, squash=(1.3, 1.0, 0.8)):
+    """cheap opaque toon cloud: joined spheres (dust, smoke, foam)"""
+    import random
+    rnd = random.Random(seed)
+    P = []
+    for i in range(n):
+        p = (center[0] + rnd.uniform(-spread[0], spread[0]), center[1] + rnd.uniform(-spread[1], spread[1]),
+             center[2] + rnd.uniform(-spread[2], spread[2]))
+        P.append(k.sphere(f"{name}{i}", rnd.uniform(*r), p, m, seg=12, scale=squash))
+    return k.join(P, name)
+
+
+def hand(h, side="R"):
+    bpy.context.view_layer.update()
+    pb = h.pb[f"hand_fk.{side}"]
+    return (h.rig.matrix_world @ pb.matrix).translation.copy()
+
+
+def beam(k, name, p0, p1, r0, r1, m, seg=16):
+    """tapered cylinder running from p0 to p1"""
+    p0, p1 = Vector(p0), Vector(p1)
+    d = p1 - p0
+    o = k.cyl(name, r0, d.length, tuple(p0), m, seg=seg, r2=r1)
+    o.rotation_euler = d.to_track_quat("Z", "Y").to_euler()
+    o.visible_shadow = False
+    return o

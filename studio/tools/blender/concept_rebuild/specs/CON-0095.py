@@ -20,7 +20,7 @@ CHECKLIST = [
          visual=True),
     dict(item="Charged, tragic-heroic climax (painterly 2.5D)", src="vfx_requirements", visual=True),
 ]
-VISUAL = {6: "partial: molten gold/orange backlit field with crimson embers and charcoal chariot/smoke; the sun disc is now too large and blows out his head and shoulders, so the warm rim carving is lost", 7: "partial: low heroic framing beside his chariot with arrow streaks; bow stays a thin line (just under its 0.6 % share, gate fail)"}
+VISUAL = {6: "partial: molten gold/orange backlit field, crimson embers, charcoal chariot and smoke; the sun disc still sits right behind his head and blooms it out, so the warm rim carving is lost", 7: "partial: low heroic framing beside his chariot with arrow streaks, but Karna is small, cut at the shins and the bow hides against his body (bow 0.3 %, gate fail)"}
 
 
 def build(k):
@@ -34,8 +34,8 @@ def build(k):
     cam = Vector((0.4, -4.2, 0.5))
     # blazing sun disc low behind his head
     sunp = Vector((-2.6, 26, 9.0))
-    k.tag(k.halo(tuple(sunp), 5.5, color=(1.0, 0.7, 0.25), strength=25, face_to=tuple(cam), rings=2, rays=16), "sun")
-    k.tag(k.sphere("sun_core", 2.6, tuple(sunp), k.emission("sun_core_m", (1.0, 0.92, 0.7), 40), seg=24), "sun")
+    k.tag(k.halo(tuple(sunp), 4.0, color=(1.0, 0.7, 0.25), strength=25, face_to=tuple(cam), rings=2, rays=16), "sun")
+    k.tag(k.sphere("sun_core", 2.0, tuple(sunp), k.emission("sun_core_m", (1.0, 0.92, 0.7), 40), seg=24), "sun")
     k.sun(azimuth=180, elevation=12, color=(1.0, 0.6, 0.25), strength=6.0, angle=3)
     # charcoal smoke banks lit orange from behind
     k.tag(A.solid_clouds((0, 36, 4), (26, 3, 4), n=20, r=(4, 8), c1=(0.09, 0.06, 0.05), c2=(0.3, 0.16, 0.08), seed=2, emit=0.3,
@@ -51,7 +51,7 @@ def build(k):
     h = k.hero("karna", (0, 0, 0), face=-12, pose_name="stand", scale=1.0)
     p, _ = A.hand_pos(h, "L")
     bm = k.mat("bow_wood", (0.35, 0.18, 0.06), rough=0.4, metal=0.3)
-    b = k.bow(tuple(p), h=2.25, m=bm, rot=(0, 0, 90), name="great_bow")
+    b = k.bow(tuple(p), h=2.25, m=bm, rot=(0, 0, -15), name="great_bow")   # broadside to the lens
     k.tag(b, "bow")
     # warm rim lights carving the silhouette from behind
     k.light("SPOT", (2.5, 4.0, 3.0), color=(1.0, 0.6, 0.2), energy=2500, size=0.3, target=(0, 0, 1.3), spot=35)

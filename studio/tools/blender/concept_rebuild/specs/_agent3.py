@@ -195,3 +195,29 @@ def lattice(k, p0, p1, h, m, cell=0.28, bar=0.06, depth=0.12, base=0.0, name="ja
     o.location = (p0.x, p0.y, 0)
     o.rotation_euler = (0, 0, ang)
     return o
+
+
+def naga_monolith(k, loc, h=22.0, m=None, face=0.0, seed=0, name="naga"):
+    """colossal carved serpent-head monolith: displaced rock column, rising neck, flared hood, snout jutting toward -Y
+    (before face). Returns (obj, mouth_world_point) so a waterfall can pour from the mouth."""
+    x, y, z = loc
+    P = [k.cyl(name + "_base", h * 0.2, h * 0.55, (0, 0, h * 0.27), m, seg=14, r2=h * 0.14),
+         k.cyl(name + "_neck", h * 0.11, h * 0.35, (0, -h * 0.03, h * 0.7), m, seg=12, r2=h * 0.09, rot=(-12, 0, 0)),
+         k.sphere(name + "_hood", h * 0.2, (0, h * 0.02, h * 0.88), m, seg=16, scale=(1.0, 0.35, 0.8)),
+         k.sphere(name + "_head", h * 0.1, (0, -h * 0.1, h * 0.93), m, seg=14, scale=(0.8, 1.4, 0.6)),
+         k.sphere(name + "_jaw", h * 0.07, (0, -h * 0.17, h * 0.86), m, seg=12, scale=(0.8, 1.3, 0.45))]
+    for sx in (-1, 1):
+        P.append(k.sphere(f"{name}_eye{sx}", h * 0.018, (sx * h * 0.055, -h * 0.2, h * 0.96), m, seg=8))
+    o = k.join(P, name)
+    k.displace(o, h * 0.025, h * 0.08, seed)
+    o.location = loc
+    o.rotation_euler = (0, 0, math.radians(face))
+    a = math.radians(face)
+    mx, my = -math.sin(a) * (-h * 0.24), math.cos(a) * (-h * 0.24)
+    return o, (x + mx, y + my, z + h * 0.84)
+
+
+def mushroom(k, loc, s=1.0, cap=None, stem=None, name="shroom"):
+    x, y, z = loc
+    return [k.cyl(name + "_st", 0.05 * s, 0.28 * s, (x, y, z + 0.14 * s), stem, seg=8),
+            k.sphere(name + "_cap", 0.16 * s, (x, y, z + 0.28 * s), cap, seg=12, scale=(1, 1, 0.55))]

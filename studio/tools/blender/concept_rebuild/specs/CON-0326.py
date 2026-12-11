@@ -16,9 +16,10 @@ CHECKLIST = [
     dict(item="Palette: mustard sky, slate blue, crimson cape, cyan lightning, fiery orange, toxic green", src="palette", visual=True),
 ]
 VISUAL = {6: "pass: flat cel shading, the clash lit by fiery orange, cyan bolts and toxic-green flash, ink outlines",
-          7: "partial: mustard/slate hazy sky, crimson-robed Karna, cyan lightning, orange plume, green glow; the sky posterizes into blotchy bands"}
-# GATE FAIL after 3 previews: Karna 1.99 % (< 2 %), both flyers clipped at the frame edges.
-# Next fix: move the heroes inward to x = -1.9 / +2.0 (or lens 22) so both sit fully inside the frame.
+          7: "partial: mustard/slate hazy sky, crimson-robed Karna, cyan lightning, orange plume, green glow; the sky posterizes into blotchy bands; Arjuna is a kit archer figure (not the rigged hero) and the plume half-covers Karna"}
+# Retry (wave 4): heroes moved inward to x = -1.9 / +2.0; Arjuna is now a kit archer figure (one rigged hero per scene).
+# Both now sit inside the frame but GATE FAIL: Arjuna 1.8 %, Karna 1.9 % (< 2 %); the orange plume now overlaps Karna's
+# upper body. Next fix: camera closer (y -0.6) and plume spheres capped at x <= 1.0 so it stops short of Karna.
 
 
 def bolt(k, p0, p1, n, jag, m, seed, name):
@@ -42,19 +43,22 @@ def build(k):
     k.sun(azimuth=150, elevation=35, color=(1.0, 0.85, 0.6), strength=2.5, angle=1.0)
     k.ground(300, c1=(0.4, 0.3, 0.16), c2=(0.55, 0.42, 0.24), scale=0.5)
     cam = (0.0, -1.6, 2.7)
-    ar = k.hero("arjuna", (-2.6, 2.0, 4.2), -70, "levitate")
-    A.slim(ar, 0)
-    ka = k.hero("karna", (2.8, 2.6, 4.6), 70, "levitate")
+    # wave-4 retry: heroes moved inward; ONE rigged hero per scene (memory), so Arjuna is a kit Pandava archer
+    # figure leaning into the flight, Karna is the rigged hero
+    ar = k.kit("krk_pandava_archer", (-1.9, 2.2, 4.0), -60, scale=1.05)
+    ar.rotation_euler = (math.radians(10), math.radians(-28), math.radians(-60))
+    k.tag(ar, "arjuna")
+    ka = k.hero("karna", (2.0, 2.6, 4.5), 70, "levitate")
     A.slim(ka, 0)
     # cyan lightning from Arjuna's side, orange fire plume from Karna's, green glow where they meet
     cy = k.emission("cyan_m", (0.3, 0.95, 1.0), 14)
     for i in range(4):
-        o = bolt(k, (-1.8, 2.0, 5.3 + i * 0.15), (0.2, 2.2, 5.6 + (i - 1.5) * 0.4), 9, 0.35, cy, i, f"bolt{i}")
+        o = bolt(k, (-1.3, 2.1, 5.3 + i * 0.15), (0.2, 2.2, 5.6 + (i - 1.5) * 0.4), 9, 0.35, cy, i, f"bolt{i}")
         o.visible_shadow = False
         k.tag(o, "lightning")
     fire = k.glow_falloff("fire_m", (1.0, 0.42, 0.06), 9.0, 1.2)
     for i in range(6):
-        s = k.sphere(f"plume{i}", 0.45 + i * 0.08, (2.0 - i * 0.32, 2.4, 5.5 + math.sin(i) * 0.25), fire, seg=12)
+        s = k.sphere(f"plume{i}", 0.45 + i * 0.08, (1.5 - i * 0.26, 2.4, 5.5 + math.sin(i) * 0.25), fire, seg=12)
         s.visible_shadow = False
         k.tag(s, "fire")
     g = k.halo((0.2, 2.2, 5.6), 0.9, (0.45, 1.0, 0.2), 10, face_to=cam, rings=2, rays=14, name="green_flash")

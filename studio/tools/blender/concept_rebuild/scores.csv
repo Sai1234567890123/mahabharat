@@ -7,11 +7,15 @@ CON-0005,concept,1,1,Armor Bracing Under Agneyastra,yes,4/4,ok,pass,0.472,0.278,
 CON-0006,concept,1,1,Divya-Drishti Tactical Storm Reveal,yes,4/4,ok,pass,0.798,0.28,,,67.8,
 CON-0007,concept,1,1,Vishwaroopa Silhouette Crowd Gaze,yes,5/6,ok,fail,0.256,0.296,,,26.6,
 CON-0008,concept,2+,1,Night War-Yajna Torch Line,yes,6/6,ok,pass,0.203,0.205,,,2.1,pending | pending
-CON-0009,concept,2+,1,Drona Emerging Through Chariot Dust,yes,5/6,ok,fail,0.187,0.265,,,26.9,pending | pending
-CON-0010,concept,2+,1,Moonlit Palace Hall Ambush,yes,6/7,ok,fail,0.832,0.131,,,28.5,pending | pending
+CON-0009,concept,2+,1,Drona Emerging Through Chariot Dust,yes,5/6,ok,fail,0.187,0.264,,,28.9,"pass: amber backlit sky, sun glow and open god-ray cones behind a black chariot silhouette, sepia-umber cel palette | fail: the commander stands inside the chariot body and is hidden by its rails/canopy (drona 0.002), so no towering figure reads; chariot, team, dust and watching soldiers do read (gate fail)"
+CON-0010,concept,2+,1,Moonlit Palace Hall Ambush,yes,7/7,ok,pass,0.834,0.135,,,28.9,"pass: indigo moonlit sky through open arches vs orange diya pools on the pillars | partial: symmetrical hall, sentries with cyan smear arcs read; the falling intruder is a dark, small shape under his smear and does not read at thumbnail size (gate fail: intruder 0.005 < 0.006)"
 CON-0011,concept,2+,1,Spinning Uttariya Silk Slash Trail,yes,6/6,ok,pass,0.392,0.297,,,29.6,pending | pending
-CON-0012,concept,2+,1,Fortress Parapet Cliffside Plunge,no,,,,,,,,,
-CON-0013,concept,2+,1,360° Citadel Gopuram Orbit Reveal,no,,,,,,,,,
+CON-0012,concept,2+,1,Fortress Parapet Cliffside Plunge,yes,6/6,ok,pass,0.293,0.171,,,29.6,pending | pending
+CON-0013,concept,2+,1,360° Citadel Gopuram Orbit Reveal,yes,6/6,ok,pass,0.634,0.224,,,31.8,pending | pending
+CON-0014,concept,2+,1,Burning Varanavata Parapet Rescue,yes,4/6,blown-out white frame,fail,0.985,0.107,,,26.6,pending | pending
+CON-0015,concept,2+,1,Night Camp Banner-Raise Crane,yes,6/6,ok,pass,0.477,0.296,,,27.8,pending | pending
+CON-0016,concept,2+,1,Diya-to-Vasavi-Shakti Match Cut,yes,5/5,ok,pass,0.054,0.232,,,1.3,pending | pending
+CON-0017,concept,2+,1,Shattered Sky Omen Before War,yes,4/5,black frame; flat frame: luminance spread 0.012 < 0.045; abstract frame: almost no edges (0.002),fail,0.966,0.012,,,2.5,pending | pending
 CON-0080,concept,1,2,Ground-Spike Radial Knockback Beat,yes,6/6,ok,pass,0.29,0.247,,,25.1,
 CON-0081,concept,1,2,Low-Crouch Roar Over Downed Foe,yes,4/4,ok,pass,0.881,0.188,,,24.8,
 CON-0082,concept,1,2,White-Core Flame Blade Diagonal,yes,5/6,ok,fail,0.235,0.292,,,51.9,
@@ -20,10 +24,16 @@ CON-0084,concept,1,2,Ash-Desaturated Sky Fire Contrast,yes,4/4,ok,pass,0.232,0.2
 CON-0085,concept,1,2,Blade-Brake Cliff Friction Trails,yes,3/5,ok,fail,0.992,0.1,,,25.6,
 CON-0086,concept,2+,2,Aerial Town-to-Farmland Scale Layering,yes,5/5,ok,pass,0.842,0.136,,,27.5,pending | pending
 CON-0087,concept,2+,2,Steep Canyon River Vertigo Tilt,yes,4/5,ok,fail,0.944,0.275,,,3.4,pending | pending
-CON-0088,concept,2+,2,Two-Frame Solid-Gold Impact Silhouette,yes,4/6,ok,fail,0.78,0.225,,,29.2,pending | pending
+CON-0088,concept,2+,2,Two-Frame Solid-Gold Impact Silhouette,yes,5/6,ok,fail,0.669,0.282,,,28.2,pending | pending
 CON-0089,concept,2+,2,Macro Divine Iris Glow Cut,yes,5/5,ok,pass,1.0,0.224,,,2.0,pending | pending
 CON-0090,concept,2+,2,Anamorphic Flare Hand-Charge Beat,yes,5/6,ok,fail,0.698,0.306,,,27.1,pending | pending
 CON-0091,concept,2+,2,Bare-Foot Scorched Gravel Ember Step,yes,6/6,ok,pass,0.694,0.221,,,27.9,pending | pending
+CON-0092,concept,2+,2,Radial Fire-Vortex Hand Reach POV,yes,6/6,ok,pass,0.634,0.282,,,1.4,pending | pending
+CON-0093,concept,2+,2,Monochromatic Crimson Eye-Glow Loom,yes,5/5,ok,pass,0.199,0.088,,,25.5,pending | pending
+CON-0094,concept,2+,2,"S1E01 ""The Scribe""",yes,6/6,ok,pass,0.883,0.254,,,2.6,pending | pending
+CON-0095,concept,2+,2,"EP01 ""Arjuna vs Karna""",yes,5/6,ok,fail,0.38,0.309,,,28.0,pending | pending
+CON-0096,concept,2+,2,"EP01 ""Arjuna vs Karna""",yes,6/6,ok,pass,0.316,0.224,,,28.2,pending | pending
+CON-0097,concept,2+,2,S1E01 hermitage forest lighting + EP01 high-velocity arrow trajectory ,yes,5/6,ok,fail,0.494,0.294,,,27.5,pending | pending
 CON-0158,concept,1,3,Bow-vs-blade close-quarters agility & fraternal archery-duel rhythm (A,yes,6/6,ok,pass,0.999,0.221,,,4.0,
 CON-0159,concept,1,3,Storyboard-to-animatic rhythm & circular plate/mandala transition moti,yes,5/5,ok,pass,0.718,0.137,,,1.4,
 CON-0160,concept,1,3,OTS silhouette over moonlit sea/clouds for Arjuna's journey to Indralo,yes,5/5,ok,pass,0.254,0.144,,,4.0,
@@ -34,7 +44,13 @@ CON-0164,concept,2+,3,Pipeline inspiration for translating 2D hand-drawn charact
 CON-0165,concept,2+,3,`STAGING`,yes,5/5,ok,pass,0.1,0.189,,,2.9,pending | pending
 CON-0166,concept,2+,3,`LOOK`,yes,6/6,ok,pass,0.689,0.192,,,4.0,pending | pending
 CON-0167,concept,2+,3,`STAGING`,yes,6/6,ok,pass,0.711,0.174,,,1.3,pending
-CON-0168,concept,2+,3,`LOOK`,no,,,,,,,,,
+CON-0168,concept,2+,3,`LOOK`,yes,6/6,ok,pass,0.125,0.144,,,2.0,"pass: rayed solar starburst behind the gada head backlights it; whole frame in gold/bronze/ochre/sepia-amber | partial: banded shaft, fluted ribs and frieze rings read as carved metal, but no true figurative temple relief; lotus crown is cropped by the top edge"
+CON-0169,concept,2+,3,`LOOK`,yes,8/8,ok,pass,0.331,0.192,,,4.2,pending | pending
+CON-0170,concept,2+,3,`LOOK`,yes,7/7,ok,pass,0.708,0.205,,,3.3,"partial: strong amber fire key from below on the seated figure and jaali vs cyan streetlamps and teal-lit ghat towers; smoke ribbons read as a dull wedge over the fire rather than soft haze, lamp beams faint | pass: indigo/charcoal night, blazing amber-gold fire, terracotta-lit stone jaali, cyan practical accents"
+CON-0171,concept,2+,3,`STAGING`,yes,6/6,ok,pass,1.0,0.231,,,1.9,pending | pending
+CON-0172,concept,2+,3,`LOOK`,yes,7/7,ok,pass,0.922,0.293,,,1.9,pending | pending
+CON-0173,concept,2+,3,`STAGING`,yes,6/6,ok,pass,0.561,0.196,,,1.4,pending | pending
+CON-0174,concept,2+,3,`LOOK`,yes,5/5,ok,pass,0.043,0.185,,,1.3,"partial: low directional sun disc with soft pale horizon scatter and cool sky bounce; sun disc reads oversized and the terrain gets little sun modelling | partial: blockout grid and cobalt-slate tiered tower with timber galleries read, but the grid renders saturated blue rather than seafoam/slate grey and the terrain stays nearly flat apart from the tower rise"
 CON-0237,concept,1,4,"Opening cosmic prologue (""Narayana on the cosmic ocean"") or Arjuna's a",yes,6/6,ok,pass,0.9,0.326,,,33.1,
 CON-0238,concept,1,4,Reference for Draupadi Swayamvara / Yudhishthira's Rajasuya Yajna asse,yes,5/5,ok,pass,1.0,0.195,,,29.4,
 CON-0239,concept,1,4,Pre-vis inspiration for Rakshasa/Asura cosmic threat sequences (Ghatot,yes,6/6,ok,pass,0.498,0.2,,,33.3,
@@ -43,26 +59,48 @@ CON-0241,concept,1,4,Interior set design reference for Maya Danava's *Mayasabha*
 CON-0242,concept,1,4,"Texture, trim-sheet, and modular relief-carving reference for 3D templ",yes,4/4,ok,pass,1.0,0.292,,,2.1,
 CON-0243,concept,2+,4,Color-script and production-design manifesto: embrace maximalist mural,yes,6/6,ok,pass,0.79,0.225,,,30.3,pending | pending
 CON-0244,concept,2+,4,Hero prop and relief-carving lookdev reference for Hastinapura/Dwaraka,yes,5/5,ok,pass,0.997,0.173,,,4.9,pending | pending
-CON-0245,concept,2+,4,"Lighting & scale reference for *Lakshagriha* escape tunnels, Naga-loka",yes,6/7,ok,fail,0.693,0.255,,,5.1,pending
+CON-0245,concept,2+,4,"Lighting & scale reference for *Lakshagriha* escape tunnels, Naga-loka",yes,7/7,ok,pass,0.846,0.15,,,4.5,pending
 CON-0246,concept,2+,4,"Reference for fierce *Yali*/lion motifs on royal thrones, chariot prow",yes,5/5,ok,pass,0.911,0.197,,,28.0,pending | pending
-CON-0247,concept,2+,4,Exterior palace and temple establishing angles for Hastinapura's grand,no,,,,,,,,,
-CON-0248,concept,2+,4,Establishing aerial reference for *Indrakila* / *Gandhamadana* sacred ,no,,,,,,,,,
+CON-0247,concept,2+,4,Exterior palace and temple establishing angles for Hastinapura's grand,yes,6/6,ok,pass,0.677,0.188,,,1.9,pending
+CON-0248,concept,2+,4,Establishing aerial reference for *Indrakila* / *Gandhamadana* sacred ,yes,7/7,ok,pass,0.684,0.256,,,3.4,pending
+CON-0249,concept,2+,4,"Geography & scale reference for Ganga/Yamuna gorge crossings, *Vanapar",yes,6/6,ok,pass,0.795,0.167,,,3.3,pending
+CON-0250,concept,2+,4,"Visual template for *Swargarohana* mountain ascents, celestial sage as",yes,6/6,ok,pass,0.14,0.239,,,2.6,pending
+CON-0251,concept,2+,4,Direct reference for Krishna's *Vishwaroopam* reveal on the Kurukshetr,yes,6/6,ok,pass,1.0,0.266,,,30.6,pending | pending
+CON-0252,concept,2+,4,"Reference for Rudra/Shiva-aspect awakening beats—Ashwatthama's rage, B",yes,4/5,ok,fail,1.0,0.411,,,26.3,pending | pending
 CON-0315,concept,1,5,Brilliant visual motif for Karna–Arjuna duality: contrasting cool slat,yes,7/7,white void floor in the lower third,fail,1.0,0.201,,,2.4,
 CON-0316,concept,1,5,"Look-dev inspiration for lyrical dream sequences, Ganga–Shantanu roman",yes,6/6,ok,pass,1.0,0.205,,,2.1,
 CON-0317,concept,1,5,Visual shorthand for moral corruption in the Dyut Sabha: dropping half,yes,4/4,ok,pass,0.995,0.224,,,28.8,
 CON-0318,concept,1,5,Extraordinary real-world volumetric lighting reference for pre-dawn Ku,yes,5/5,ok,pass,0.93,0.138,,,2.5,
 CON-0319,concept,2+,5,Costume and set-detail cue showing how perforated sandstone jali scree,yes,5/5,ok,pass,1.0,0.284,,,28.7,pending | pending | pending
 CON-0320,concept,2+,5,Direct two-shot staging & color-coding blueprint for night-tent war co,yes,5/5,ok,pass,1.0,0.135,,,4.0,pending | pending | pending
-CON-0321,concept,2+,5,Hastinapura palace courtyard / Indraprastha ceremonial colonnade estab,yes,5/6,ok,fail,0.606,0.177,,,28.9,pending | pending
+CON-0321,concept,2+,5,Hastinapura palace courtyard / Indraprastha ceremonial colonnade estab,yes,6/6,ok,pass,0.792,0.212,,,27.5,"partial: warm directional sun, colonnade shadows and gold motes read; no real dust shafts (fake rays dropped: they crossed the lens) | pass: sandstone ochre, crimson/ivory banners, bronze-gold lions, cooler shadowed walkway"
+CON-0322,concept,2+,5,"Ekalavya / Arjuna bamboo-forest archery/blade mastery pacing, or Krish",yes,6/6,ok,pass,0.698,0.21,,,31.9,pending | pending
+CON-0323,concept,2+,5,Pacing and shot-progression template for Kurukshetra intro trailers: a,yes,6/6,ok,pass,0.441,0.254,,,29.3,pending | pending
+CON-0324,concept,2+,5,Useful only for stylized character title-card / motion-comic recap int,yes,4/4,ok,pass,0.534,0.146,,,25.5,pending | pending
+CON-0325,concept,2+,5,Top-tier lookdev and staging reference for divine forest episodes (Van,yes,5/6,ok,fail,0.616,0.296,,,3.2,pending | pending
+CON-0326,concept,2+,5,Blocking reference for aerial Astra exchanges (Arjuna vs Karna) and dr,yes,5/6,ok,fail,0.23,0.176,,,3.2,pending | pending
+CON-0327,concept,2+,5,Good format for short-form lore explainers comparing Astra physics (Ag,yes,5/5,ok,pass,0.128,0.324,,,27.2,pending | pending
 REF-0001,reel,2+,1,Architectural landmark reference for royal Hastinapura/Indraprastha ga,yes,5/6,ok,fail,0.447,0.16,,,1.3,pending | pending
-REF-0002,reel,2+,1,Minimal direct fit (sci-fi mecha); only the fiery orange vs cyan storm,no,,,,,,,,,
-REF-0003,reel,2+,1,Low utility (mostly app UI screen recording); warm amber smoke backlig,no,,,,,,,,,
+REF-0002,reel,2+,1,Minimal direct fit (sci-fi mecha); only the fiery orange vs cyan storm,yes,4/6,ok,fail,0.104,0.178,,,2.6,pending | pending
+REF-0003,reel,2+,1,Low utility (mostly app UI screen recording); warm amber smoke backlig,yes,6/6,ok,pass,0.312,0.281,,,28.3,pending | pending
+REF-0004,reel,2+,1,Stylistic combat choreography reference for anime-inspired Arjuna arro,yes,6/6,ok,pass,0.269,0.25,,,25.5,pending | pending
+REF-0005,reel,2+,1,Gold-tier camera staging blueprint for Draupadi Vastraharan or Kunti/G,yes,4/5,ok,fail,0.585,0.133,,,26.6,pending | pending
 REF-0098,reel,2+,2,Reference for Day 14 night-battle Astra beam clashes (Ghatotkacha vs. ,yes,3/6,ok,fail,0.173,0.328,,,28.8,pending | pending
-REF-0099,reel,2+,2,Great staging lesson for an unflinching warrior (Bhishma or Abhimanyu),yes,5/7,ok,fail,0.475,0.219,,,28.9,pending
+REF-0099,reel,2+,2,Great staging lesson for an unflinching warrior (Bhishma or Abhimanyu),yes,5/7,ok,fail,0.621,0.244,,,28.1,pending
 REF-0100,reel,2+,2,Direct EP01 Kurukshetra/Rangabhoomi Karna reference: macro iris reflec,yes,2/6,ok,fail,0.399,0.138,,,28.2,pending | pending
+REF-0101,reel,2+,2,"Fast, high-style pipeline for Mahabharata lore/Sutradhar narration pro",yes,6/6,ok,pass,0.925,0.24,,,25.3,pending | pending
+REF-0102,reel,2+,2,"Divine astra invocation inside Maya Sabha, underground Lakshagriha esc",yes,6/6,ok,pass,0.992,0.272,,,27.7,pending | pending
+REF-0103,reel,2+,2,Minor inspiration only for 2D stylized parallax Vanavas forest mood bo,yes,6/6,ok,pass,0.33,0.287,,,0.5,pending | pending
 REF-0218,reel,1,3,Direct staging & timing reference for EP01 mounted archery: Karna/Arju,yes,7/7,ok,pass,0.765,0.252,,,34.9,
 REF-0221,reel,2+,3,"Great reference for Hastinapura Sabha / palace corridor arrivals, sole",yes,6/6,ok,pass,0.77,0.189,,,4.5,pending | pending
-REF-0298,reel,2+,4,Authentic Mahabharata character-arc rhythm and iconography for Bhishma,yes,3/4,ok,fail,1.0,0.264,,,29.7,pending | pending | pending
-REF-0299,reel,2+,4,"Strong environment lookdev for secret underground temples, Nagaloka/Pa",no,,,,,,,,,
-REF-0300,reel,2+,4,Only usable as typography inspiration for minimalist gold-on-black epi,no,,,,,,,,,
-REF-0364,reel,2+,5,Useful pose and silhouette reference for Karna's final chariot-wheel d,no,,,,,,,,,
+REF-0222,reel,2+,3,Useful camera-tracking and river-spray reference for young Krishna/Bal,yes,6/7,ok,fail,0.57,0.214,,,4.4,pending | pending
+REF-0223,reel,2+,3,Minor prop-modeling reference only (creating stylized Padma/lotus asse,yes,4/4,ok,pass,0.396,0.236,,,1.9,pending | pending
+REF-0225,reel,2+,3,Excellent melee combat blocking and impact-crater reference for night/,yes,5/7,ok,fail,0.665,0.204,,,2.1,pending | pending
+REF-0298,reel,2+,4,Authentic Mahabharata character-arc rhythm and iconography for Bhishma,yes,4/4,ok,pass,1.0,0.264,,,28.4,pending | pending | pending
+REF-0299,reel,2+,4,"Strong environment lookdev for secret underground temples, Nagaloka/Pa",yes,6/7,ok,fail,0.888,0.224,,,4.0,pending
+REF-0300,reel,2+,4,Only usable as typography inspiration for minimalist gold-on-black epi,yes,5/5,ok,pass,0.046,0.207,,,1.3,pending
+REF-0301,reel,2+,4,"Ideal blueprint for Kurukshetra Astra clashes (e.g., Ashwatthama's Bra",yes,5/6,ok,fail,0.489,0.329,,,25.3,pending | pending
+REF-0364,reel,2+,5,Useful pose and silhouette reference for Karna's final chariot-wheel d,yes,6/6,ok,pass,0.611,0.372,,,28.4,pending | pending
+REF-0365,reel,2+,5,Direct costume and VFX reference for Karna's golden Kavach-Kundal ches,yes,5/6,ok,fail,0.482,0.257,,,27.1,pending | pending
+REF-0366,reel,2+,5,"Gold-standard Kurukshetra visual target for chariot cavalry charges, f",yes,6/6,ok,pass,0.178,0.254,,,1.4,pending | pending
+REF-0367,reel,2+,5,Strong color-script reference for Kunti's moonlit Ganges abandonment o,yes,5/6,ok,fail,0.533,0.129,,,1.8,"pass: monochrome cobalt-blue moon wash over river, bank and figure; only the basket glows warm | partial: cobalt/sapphire blues, pale sari, gold kavach glow in the basket read; Kunti is a crude primitive draped figure (no female hero rig in the kit), cut at the left edge"

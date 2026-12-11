@@ -22,7 +22,7 @@ CHECKLIST = [
     dict(item="Locked-off low-to-eye-level wide", src="camera_angle", cam=dict(z_max=1.8, lens_max=35)),
     dict(item="Warm sunlit olive/ochre ambient vs charcoal smoke, crimson eyes, gold-white flashes", src="lighting / palette", visual=True),
 ]
-VISUAL = {7: "partial: sunlit olive/ochre gorge, charcoal elephant mass with crimson eyes, gold-white smears; elephant just under its 6 % share and the floor dust thinned too far (gate fail 5/7)"}
+VISUAL = {7: "partial: sunlit olive/ochre gorge, charcoal elephant mass (now large enough) with crimson eyes, gold-white smears; the elephant reads as a dark block rather than a beast, the eyes hide behind the smears and floor dust/smoke each stay under 12 % (gate fail 5/7)"}
 
 
 def build(k):
@@ -42,7 +42,7 @@ def build(k):
         k.tag(o, "canyon")
     # the colossal war elephant rearing out of the dust, mid-lunge
     dark = k.mat("ele_dark", (0.11, 0.095, 0.09), rough=0.7)
-    ele = k.kit("krk_war_elephant", (0.5, 17, 0), 0, 2.4, dark)
+    ele = k.kit("krk_war_elephant", (0.5, 15.5, 0), 0, 2.75, dark)
     ele.rotation_euler = (math.radians(-10), 0, math.radians(8))
     k.tag(ele, "elephant")
     import bpy
@@ -63,15 +63,15 @@ def build(k):
     # dust: charcoal smoke wrapping the beast, ochre dust billows rolling forward along the floor
     k.tag(A.solid_clouds((0, 38, 6), (16, 4, 4), n=18, r=(3, 6), c1=(0.07, 0.065, 0.07), c2=(0.16, 0.15, 0.15), seed=4, emit=0.15,
                          name="smoke"), "smoke")
-    k.tag(A.solid_clouds((0, 9, 0.3), (14, 2, 0.2), n=16, r=(1.0, 1.8), c1=(0.6, 0.48, 0.3), c2=(0.78, 0.66, 0.45), seed=7, emit=0.25,
+    k.tag(A.solid_clouds((0, 9, 0.4), (15, 2.5, 0.3), n=22, r=(1.4, 2.4), c1=(0.6, 0.48, 0.3), c2=(0.78, 0.66, 0.45), seed=7, emit=0.25,
                          name="dust"), "dust")
     k.tag(A.solid_clouds((-10, 26, 7), (4, 6, 5), n=8, r=(3, 5), c1=(0.08, 0.075, 0.08), c2=(0.2, 0.18, 0.18), seed=9, emit=0.1,
                          name="smoke_hi"), "smoke")
     # gold-white angular slash smears tearing across the frame
     gw = k.glow_falloff("smear_m", (1.0, 0.92, 0.65), 9, 0.8)
-    S = [k.ribbon("smear0", [Vector((-9, 9, 13)), Vector((-1, 9.5, 8.5)), Vector((8, 10, 2.5))], [0.05, 0.6, 0.02], gw, up=(0, 1, 0)),
-         k.ribbon("smear1", [Vector((-7, 8, 6.5)), Vector((1, 8.5, 4.6)), Vector((9, 9, 5.8))], [0.02, 0.35, 0.02], gw, up=(0, 1, 0)),
-         k.ribbon("smear2", [Vector((7, 10, 14)), Vector((3, 10, 10)), Vector((-2, 10, 7))], [0.02, 0.3, 0.02], gw, up=(0, 1, 0))]
+    S = [k.ribbon("smear0", [Vector((-9, 9, 13)), Vector((-1, 9.5, 8.5)), Vector((8, 10, 2.5))], [0.03, 0.32, 0.02], gw, up=(0, 1, 0)),
+         k.ribbon("smear1", [Vector((-7, 8, 6.5)), Vector((1, 8.5, 4.6)), Vector((9, 9, 5.8))], [0.02, 0.2, 0.02], gw, up=(0, 1, 0)),
+         k.ribbon("smear2", [Vector((7, 10, 14)), Vector((3, 10, 10)), Vector((-2, 10, 7))], [0.02, 0.18, 0.02], gw, up=(0, 1, 0))]
     for o in S:
         o.visible_shadow = False
         k.tag(o, "smear")

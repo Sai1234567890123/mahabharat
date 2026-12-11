@@ -20,7 +20,7 @@ CHECKLIST = [
     dict(item="Vertiginous, defiant mood; cel-shaded anime look", src="vfx / style", visual=True),
 ]
 TARGET_CELL = None
-VISUAL = {6: "fail: preview 2 read as fiery orange courtyard bounce under dark terrace; preview 3 blew out white because a rail flame sat in front of the lens (rail flames removed after, not re-rendered)", 7: "fail: GATE FAIL after 3 previews; courtyard ring of firebrand soldiers reads from above (preview 2) but Bhima (arjuna rig stand-in) is a dark back-silhouette, palace flames and smoke weak; needs one more render with the rail flames gone"}
+VISUAL = {6: "partial: fiery orange bounce does light the courtyard and terrace underside, but the courtyard point lights are far too hot: the ground reads blown cream and the flame cones read white, not orange", 7: "partial: gate pass (preview 4); vertiginous look down past braced Bhima (arjuna rig stand-in, dark back-silhouette at the rail) onto a ring of firebrand soldiers reads; overexposed courtyard and cone flames weaken the cel mood (drop the courtyard lights ~4x in the final)"}
 
 
 def build(k):

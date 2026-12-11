@@ -21,14 +21,14 @@ CHECKLIST = [
     dict(item="Dust haze, mythic monumental scale", src="atmosphere / vfx", visual=True),
 ]
 TARGET_CELL = None
-VISUAL = {6: "pending", 7: "pending"}
+VISUAL = {6: "partial: hazy pale high-key sky behind dark bronze horses reads (preview 4); the sun glow disc was shrunk; plinth reads flat white rather than ivory-gold", 7: "partial: preview 4 made the bronze team truly colossal over tiny attendants (gate pass) but the horses sat too far forward and overhung the plinth edge, cropped at the top; moved back onto the plinth and camera pulled back after (check-only: gate pass, monument 0.21), not re-rendered; no visible dust haze"}
 
 
 def build(k):
     from mathutils import Vector
     k.render_setup(samples=20, style="3d", exposure=0.3)
     k.world_sky(zenith=(0.45, 0.55, 0.7), horizon=(0.98, 0.9, 0.75), ground=(0.4, 0.35, 0.28), strength=1.6,
-                sun_dir=Vector((0.25, 1.0, 0.45)).normalized(), sun_color=(1.0, 0.92, 0.75), sun_glow=8.0, glow_size=0.05)
+                sun_dir=Vector((0.25, 1.0, 0.45)).normalized(), sun_color=(1.0, 0.92, 0.75), sun_glow=3.0, glow_size=0.015)
     k.sun(azimuth=170, elevation=28, color=(1.0, 0.9, 0.72), strength=4.0)                 # hazy backlight
     k.light("AREA", (0, -30, 10), color=(0.7, 0.75, 0.85), energy=1.2e4, size=30, target=(0, 20, 15))   # weak sky fill on the front
     k.ground(c1=(0.16, 0.14, 0.11), c2=(0.27, 0.24, 0.19), scale=0.35, bump=0.6)
@@ -44,9 +44,9 @@ def build(k):
     for o in P:
         k.tag(o, "plinth")
     top = 7.5
-    s = 4.2
-    team = k.kit("krk_horse_team", (0, 34, top), face=0, scale=s, m=bronze)
-    ch = k.kit("krk_arjuna_chariot", (0, 34, top), face=0, scale=s, m=bronze)
+    s = 6.5
+    team = k.kit("krk_horse_team", (0, 33, top), face=0, scale=s, m=bronze)
+    ch = k.kit("krk_arjuna_chariot", (0, 33, top), face=0, scale=s, m=bronze)
     for o in (team, ch):
         k.tag(o, "monument")
     # tiny warrior standing on the plinth top before the hooves (human-to-statue scale)
@@ -64,8 +64,8 @@ def build(k):
     # park trees / foliage framing the base
     bark = k.mat_noise("bark", (0.15, 0.1, 0.07), (0.25, 0.17, 0.1), scale=3)
     leaf = k.mat_noise("leaf", (0.07, 0.16, 0.05), (0.15, 0.28, 0.08), scale=6, rough=0.8)
-    T = [*k.tree((-14, 2, 0), h=11, trunk_r=0.5, canopy_r=5.5, bark=bark, leaf=leaf, seed=3, name="tree_l"),
-         *k.tree((14, 5, 0), h=10, trunk_r=0.45, canopy_r=5, bark=bark, leaf=leaf, seed=5, name="tree_r")]
+    T = [*k.tree((-10, -1, 0), h=10, trunk_r=0.5, canopy_r=5.5, bark=bark, leaf=leaf, seed=3, name="tree_l"),
+         *k.tree((10, 0, 0), h=9, trunk_r=0.45, canopy_r=5, bark=bark, leaf=leaf, seed=5, name="tree_r")]
     for o in T:
         k.tag(o, "trees")
     # dust haze: soft glowing banks low across the plaza (cheap, no volume)
@@ -73,5 +73,5 @@ def build(k):
         hz = k.sphere(f"haze{i}", 1.0, (x, y, z), k.glow_falloff(f"haze_m{i}", (0.95, 0.88, 0.72), 0.35, 2.5), seg=24,
                       scale=(sx, 3, 2.5))
         hz.visible_shadow = False
-    k.camera((2.0, -14.0, 1.2), (0.0, 28.0, 16.0), lens=20)
+    k.camera((1.5, -16.0, 1.2), (0.0, 30.0, 17.0), lens=20)
     k.post(mist=(45, 90, (0.92, 0.86, 0.74), 0.3), bloom=0.4, bloom_threshold=1.0, vignette=0.25, contrast=8)

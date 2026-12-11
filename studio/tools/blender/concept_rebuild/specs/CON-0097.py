@@ -18,7 +18,7 @@ CHECKLIST = [
     dict(item="Lush emerald green, warm sunlit gold, earthy bark brown; sun-dappled", src="lighting_plan / palette", visual=True),
     dict(item="Sacred, serene yet immensely powerful", src="vfx_requirements", visual=True),
 ]
-VISUAL = {6: "partial: warm god rays, emerald canopy and brown trunks read, but the lower half falls to a near-black forest floor and the rays are heavy cones", 7: "fail: arrow in clean profile with its streak reads, but Arjuna at the release is lost in the dark floor band (0.1 % vs 0.4 %, gate fail)"}
+VISUAL = {6: "partial: warm god rays, emerald canopy and brown trunks read, but the lower half falls to a near-black forest floor and the rays are heavy cones", 7: "partial: arrow in clean profile with its streak reads and the scale of the trunks is right, but the archer at the release is hard to make out in the dark floor band (passes its share only after the checker fix)"}
 
 
 def build(k):

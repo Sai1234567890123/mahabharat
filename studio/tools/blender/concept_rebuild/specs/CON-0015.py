@@ -20,7 +20,7 @@ CHECKLIST = [
     dict(item="Triumphant, grand scale; cel-shaded anime look", src="vfx / style", visual=True),
 ]
 TARGET_CELL = None
-VISUAL = {6: "partial: warm fire-pot pools on the vedi and glowing tent valley under a deep blue night sky read; moon rim barely visible, tents read red-cream striped (too festive)", 7: "fail: NOT DONE despite gate pass: in preview 3 the hero is cropped to raised hands at the bottom edge and the pavilion is out of frame; preview 2 framed hero+pavilion+camp better but too small. Needs camera ~(4, 6, H+4) look (-2,-30,1), lens 30"}
+VISUAL = {6: "partial: warm fire-pot pools on the vedi and glowing tents under a deep blue night sky read; moon rim barely visible, tents read red-cream striped (too festive)", 7: "fail: GATE FAIL (preview 4, camera from the VISUAL hint): the whole hero now reads holding the pole overhead centre-frame, but he is small (hero 0.013 < 0.02) and the ape banner is cut at the top edge (0.006 < 0.01); the camp reads at eye level, not as a valley below. Next: camera ~4 m closer and higher, pitched to keep the banner in frame"}
 
 
 def build(k):
@@ -80,6 +80,6 @@ def build(k):
     for (x, y) in ((-25, -35), (10, -50), (-40, -70), (20, -80), (-5, -25)):
         k.light("POINT", (x, y, 4), color=(1.0, 0.5, 0.15), energy=1.5e4, size=6)
     k.tag(a1.embers(k, (-10, -50, 6), (40, 30, 5), n=120, seed=2, name="camp_embers", strength=14), "camp")
-    k.camera((3.5, 4.5, H + 5.0), (-2.0, -30.0, 3.0), lens=26, roll=-4)
+    k.camera((5.5, 8.5, H + 3.5), (-2.0, -30.0, 1.0), lens=30, roll=-4)
     k.post(mist=(30, 120, (0.06, 0.08, 0.18), 0.4), bloom=0.9, bloom_threshold=0.8, posterize=9, ink=0.9, vignette=0.35,
            saturation=1.1)

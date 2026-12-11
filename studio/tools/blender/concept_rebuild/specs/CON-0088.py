@@ -19,7 +19,7 @@ CHECKLIST = [
     dict(item="Pure 2-colour graphic override: gold on crimson-black, no mid-tones", src="lighting", visual=True),
     dict(item="Explosive transformation rush reads at thumbnail size", src="vfx", visual=True),
 ]
-VISUAL = {6: "pass: flat gold silhouette and burst on pure black, no mid-tones", 7: "partial: transformation flash reads at thumbnail, but the black foreground debris fell out of frame after the camera move (gate fail)"}
+VISUAL = {6: "pass: flat gold silhouette and burst on near-black (the crimson arena crushes to black in the posterize), no mid-tones", 7: "partial: transformation flash reads at thumbnail, with pitch-black debris chunks framing the edges and rubble across the bottom corners"}
 
 
 def build(k):
@@ -72,14 +72,15 @@ def build(k):
     k.tag(so, "shards")
     # pitch-black foreground debris: jagged chunks hurled past the lens
     D = []
-    for i in range(16):
+    for i in range(18):
         side = -1 if i % 2 else 1
-        p = Vector((side * rnd.uniform(0.9, 2.2), rnd.uniform(0.4, 2.2), rnd.uniform(-0.1, 2.0)))
-        o = k.cyl(f"deb{i}", rnd.uniform(0.12, 0.45), rnd.uniform(0.4, 1.2), tuple(p), black, seg=rnd.choice((3, 4, 5)), r2=0.0,
+        d = rnd.uniform(1.3, 3.2)          # distance in front of the lens (camera at y=-0.2)
+        p = Vector((0.2 + side * rnd.uniform(0.3, 0.5) * d, -0.2 + d, 0.6 + rnd.uniform(-0.28, 0.22) * d))
+        o = k.cyl(f"deb{i}", rnd.uniform(0.03, 0.06) * d, rnd.uniform(0.11, 0.26) * d, tuple(p), black, seg=rnd.choice((3, 4, 5)), r2=0.0,
                   smooth=False, rot=(rnd.uniform(0, 180), rnd.uniform(0, 180), rnd.uniform(0, 180)))
         D.append(o)
-    D.append(k.box("rubble_l", (2.4, 1.2, 0.9), (-1.7, 1.0, 0.1), black, rot=(10, 20, 30)))
-    D.append(k.box("rubble_r", (2.0, 1.4, 1.1), (1.9, 1.3, 0.05), black, rot=(-15, 5, -25)))
+    D.append(k.box("rubble_l", (1.0, 0.7, 0.95), (-0.55, 1.4, 0.0), black, rot=(10, 20, 30)))
+    D.append(k.box("rubble_r", (0.9, 0.8, 1.0), (1.0, 1.5, 0.0), black, rot=(-15, 5, -25)))
     do = k.join(D, "debris"); k.tag(do, "debris")
     k.camera((0.2, -0.2, 0.6), (0, 6, 1.3), lens=38)
     k.post(bloom=0.15, bloom_threshold=3.0, posterize=5, contrast=14, saturation=1.3, vignette=0.35)

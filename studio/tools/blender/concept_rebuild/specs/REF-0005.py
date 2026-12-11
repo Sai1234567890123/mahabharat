@@ -20,7 +20,7 @@ CHECKLIST = [
     dict(item="Sacred vastness that isolates and dwarfs the figure; painted 2D look", src="atmosphere / art_style", visual=True),
 ]
 TARGET_CELL = None
-VISUAL = {5: "partial: burgundy/indigo dark surround with a rose-magenta centre reads, but the light shaft renders as a big pale blob in the top-right corner instead of a soft beam", 6: "fail: GATE FAIL after 3 previews: closer camera made Karna readable but pushed the pillars out of frame (0.000) and the mandala reads as a flat target/bullseye; needs wider lens with taller camera, slimmer shaft and petal/tile detail in the rings"}
+VISUAL = {5: "partial: burgundy/indigo dark surround around a rose-magenta, gold and violet mandala pool reads; the rose shaft still renders as a pale haze blob in the top-right corner rather than a soft beam on the figure", 6: "partial: gate pass (preview 4); overhead view with Karna small and alone at the mandala centre reads as isolation, but the mandala looks like a bold striped target and the ring of pillars is dark and only faintly visible at the frame edges"}
 
 
 def build(k):
@@ -31,12 +31,20 @@ def build(k):
     # mosaic mandala: concentric inlaid rings and petal tiles, flush with the floor
     cols = [(0.55, 0.12, 0.2), (0.75, 0.55, 0.25), (0.2, 0.15, 0.4), (0.8, 0.35, 0.45), (0.6, 0.45, 0.2)]
     M = []
-    for i, R in enumerate((1.6, 2.6, 3.7, 4.9, 6.2, 7.4)):
-        M.append(k.torus(f"inlay{i}", R, 0.22 + 0.04 * i, (0, 0, 0.01), k.mat(f"inlay_m{i}", cols[i % 5], 0.4), scale=(1, 1, 0.08)))
+    for i, R in enumerate((1.0, 1.6, 2.25, 2.95, 3.7, 4.4)):
+        M.append(k.torus(f"inlay{i}", R, 0.13 + 0.025 * i, (0, 0, 0.01), k.mat(f"inlay_m{i}", cols[i % 5], 0.4), scale=(1, 1, 0.08)))
     petal_m = k.mat("petal_m", (0.7, 0.3, 0.4), 0.4)
     for j in range(24):
         a = math.radians(15 * j)
-        p = k.sphere(f"petal{j}", 0.5, (math.cos(a) * 4.3, math.sin(a) * 4.3, 0.01), petal_m, seg=12, scale=(1.4, 0.45, 0.04))
+        p = k.sphere(f"petal{j}", 0.3, (math.cos(a) * 2.6, math.sin(a) * 2.6, 0.01), petal_m, seg=12, scale=(1.4, 0.45, 0.04))
+        p.rotation_euler = (0, 0, a)
+        M.append(p)
+        a2 = math.radians(15 * j + 7.5)
+        t = k.sphere(f"tile{j}", 0.16, (math.cos(a2) * 3.35, math.sin(a2) * 3.35, 0.012), k.mat(f"tile_m{j%3}", cols[(j % 3) + 1], 0.4), seg=8, scale=(1, 1, 0.05))
+        M.append(t)
+    for j in range(12):
+        a = math.radians(30 * j)
+        p = k.sphere(f"lotus{j}", 0.22, (math.cos(a) * 1.3, math.sin(a) * 1.3, 0.012), k.mat("lotus_m", (0.85, 0.6, 0.3), 0.35), seg=10, scale=(1.5, 0.5, 0.04))
         p.rotation_euler = (0, 0, a)
         M.append(p)
     for o in M:
@@ -45,14 +53,14 @@ def build(k):
     stone = k.mat_noise("mandapa_stone", (0.16, 0.08, 0.1), (0.28, 0.16, 0.18), scale=3, rough=0.85, bump=0.3)
     for i in range(12):
         a = math.radians(30 * i + 15)
-        k.tag(k.pillar((math.cos(a) * 9.5, math.sin(a) * 9.5, 0), h=16, r=0.9, m=stone, name=f"pil{i}"), "pillars")
+        k.tag(k.pillar((math.cos(a) * 5.4, math.sin(a) * 5.4, 0), h=9, r=0.6, m=stone, name=f"pil{i}"), "pillars")
     # Karna kneeling, spent, at the centre
     k.hero("karna", (0, 0, 0), face=20, pose_name="kneel", tag_name="karna")
     # rose-pink shaft from an oculus high above
     k.light("SPOT", (10.0, 8.0, 30), color=(1.0, 0.45, 0.6), energy=6e4, size=2, target=(0, 0, 0), spot=12)
-    for o in a1.open_rays(k, (10.0, 8.0, 30), (0, 0, 0), n=6, length=28, spread=3, width=(0.6, 2.2), color=(1.0, 0.5, 0.65),
-                          strength=0.5, seed=4, name="shaft"):
+    for o in a1.open_rays(k, (10.0, 8.0, 30), (0, 0, 0), n=6, length=28, spread=3, width=(0.4, 1.4), color=(1.0, 0.5, 0.65),
+                          strength=0.3, seed=4, name="shaft"):
         k.tag(o, "shaft")
     k.light("AREA", (0, -14, 10), color=(0.25, 0.25, 0.7), energy=1500, size=12, target=(0, 0, 0))   # indigo fill
-    k.camera((0.3, -2.2, 11.0), (0.0, 0.0, 0.0), lens=32)
+    k.camera((0.2, -1.2, 13.0), (0.0, 0.0, 0.0), lens=35)
     k.post(mist=(20, 60, (0.12, 0.04, 0.08), 0.3), bloom=0.7, bloom_threshold=0.85, kuwahara=6, vignette=0.45, saturation=1.1)

@@ -1,6 +1,6 @@
 # Concept rebuild progress sheet
 
-Built (spec + preview render): **57 / 722** targets. Gate passed: **38**.
+Built (spec + preview render): **105 / 722** targets. Gate passed: **75**.
 
 Gate = every auto checklist item passes AND the frame-sanity check is ok (not black, white or flat, no white
 void floor, named subjects cover at least 2 % of the frame, real edges) AND, when originals are mounted,
@@ -9,8 +9,8 @@ closeness to the target cell >= 45.
 | Set | Targets | Rendered | Checklist items passed | Gate pass | Gate rate | Median closeness |
 |---|---|---|---|---|---|---|
 | Wave 1 (re-rendered and re-scored) | 30 | 30 | 158/166 (95%) | 23 | 77% | n/a (originals not mounted) |
-| Wave 2+ | 37 | 27 | 136/155 (88%) | 15 | 56% | n/a (originals not mounted) |
-| All | 67 | 57 | 294/321 (92%) | 38 | 67% | n/a (originals not mounted) |
+| Wave 2+ | 75 | 75 | 407/439 (93%) | 52 | 69% | n/a (originals not mounted) |
+| All | 105 | 105 | 565/605 (93%) | 75 | 71% | n/a (originals not mounted) |
 
 Closeness (vs_target_cell, 0-100) needs the original reel contact sheets and concept frames, which live on
 sai's PC and were not mounted in this container. Wave 1's median closeness was 43/100 (scored in the earlier
@@ -28,10 +28,14 @@ container). Wave 2+ is scored on the checklist and the frame-sanity gate only; r
 | CON-0007 | concept | 1 | 1 | 5/6 | ok | fail | Vishwaroopa Silhouette Crowd Gaze |
 | CON-0008 | concept | 2+ | 1 | 6/6 | ok | pass | Night War-Yajna Torch Line |
 | CON-0009 | concept | 2+ | 1 | 5/6 | ok | fail | Drona Emerging Through Chariot Dust |
-| CON-0010 | concept | 2+ | 1 | 6/7 | ok | fail | Moonlit Palace Hall Ambush |
+| CON-0010 | concept | 2+ | 1 | 7/7 | ok | pass | Moonlit Palace Hall Ambush |
 | CON-0011 | concept | 2+ | 1 | 6/6 | ok | pass | Spinning Uttariya Silk Slash Trail |
-| CON-0012 | concept | 2+ | 1 | - | not rendered | - | Fortress Parapet Cliffside Plunge |
-| CON-0013 | concept | 2+ | 1 | - | not rendered | - | 360° Citadel Gopuram Orbit Reveal |
+| CON-0012 | concept | 2+ | 1 | 6/6 | ok | pass | Fortress Parapet Cliffside Plunge |
+| CON-0013 | concept | 2+ | 1 | 6/6 | ok | pass | 360° Citadel Gopuram Orbit Reveal |
+| CON-0014 | concept | 2+ | 1 | 4/6 | blown-out white frame | fail | Burning Varanavata Parapet Rescue |
+| CON-0015 | concept | 2+ | 1 | 6/6 | ok | pass | Night Camp Banner-Raise Crane |
+| CON-0016 | concept | 2+ | 1 | 5/5 | ok | pass | Diya-to-Vasavi-Shakti Match Cut |
+| CON-0017 | concept | 2+ | 1 | 4/5 | black frame; flat frame: luminance spread 0.012 < 0.045; abstract frame: almost no edges (0.002) | fail | Shattered Sky Omen Before War |
 | CON-0080 | concept | 1 | 2 | 6/6 | ok | pass | Ground-Spike Radial Knockback Beat |
 | CON-0081 | concept | 1 | 2 | 4/4 | ok | pass | Low-Crouch Roar Over Downed Foe |
 | CON-0082 | concept | 1 | 2 | 5/6 | ok | fail | White-Core Flame Blade Diagonal |
@@ -40,10 +44,16 @@ container). Wave 2+ is scored on the checklist and the frame-sanity gate only; r
 | CON-0085 | concept | 1 | 2 | 3/5 | ok | fail | Blade-Brake Cliff Friction Trails |
 | CON-0086 | concept | 2+ | 2 | 5/5 | ok | pass | Aerial Town-to-Farmland Scale Layering |
 | CON-0087 | concept | 2+ | 2 | 4/5 | ok | fail | Steep Canyon River Vertigo Tilt |
-| CON-0088 | concept | 2+ | 2 | 4/6 | ok | fail | Two-Frame Solid-Gold Impact Silhouette |
+| CON-0088 | concept | 2+ | 2 | 5/6 | ok | fail | Two-Frame Solid-Gold Impact Silhouette |
 | CON-0089 | concept | 2+ | 2 | 5/5 | ok | pass | Macro Divine Iris Glow Cut |
 | CON-0090 | concept | 2+ | 2 | 5/6 | ok | fail | Anamorphic Flare Hand-Charge Beat |
 | CON-0091 | concept | 2+ | 2 | 6/6 | ok | pass | Bare-Foot Scorched Gravel Ember Step |
+| CON-0092 | concept | 2+ | 2 | 6/6 | ok | pass | Radial Fire-Vortex Hand Reach POV |
+| CON-0093 | concept | 2+ | 2 | 5/5 | ok | pass | Monochromatic Crimson Eye-Glow Loom |
+| CON-0094 | concept | 2+ | 2 | 6/6 | ok | pass | S1E01 "The Scribe" |
+| CON-0095 | concept | 2+ | 2 | 5/6 | ok | fail | EP01 "Arjuna vs Karna" |
+| CON-0096 | concept | 2+ | 2 | 6/6 | ok | pass | EP01 "Arjuna vs Karna" |
+| CON-0097 | concept | 2+ | 2 | 5/6 | ok | fail | S1E01 hermitage forest lighting + EP01 high-velocity arrow trajectory  |
 | CON-0158 | concept | 1 | 3 | 6/6 | ok | pass | Bow-vs-blade close-quarters agility & fraternal archery-duel rhythm (A |
 | CON-0159 | concept | 1 | 3 | 5/5 | ok | pass | Storyboard-to-animatic rhythm & circular plate/mandala transition moti |
 | CON-0160 | concept | 1 | 3 | 5/5 | ok | pass | OTS silhouette over moonlit sea/clouds for Arjuna's journey to Indralo |
@@ -54,7 +64,13 @@ container). Wave 2+ is scored on the checklist and the frame-sanity gate only; r
 | CON-0165 | concept | 2+ | 3 | 5/5 | ok | pass | `STAGING` |
 | CON-0166 | concept | 2+ | 3 | 6/6 | ok | pass | `LOOK` |
 | CON-0167 | concept | 2+ | 3 | 6/6 | ok | pass | `STAGING` |
-| CON-0168 | concept | 2+ | 3 | - | not rendered | - | `LOOK` |
+| CON-0168 | concept | 2+ | 3 | 6/6 | ok | pass | `LOOK` |
+| CON-0169 | concept | 2+ | 3 | 8/8 | ok | pass | `LOOK` |
+| CON-0170 | concept | 2+ | 3 | 7/7 | ok | pass | `LOOK` |
+| CON-0171 | concept | 2+ | 3 | 6/6 | ok | pass | `STAGING` |
+| CON-0172 | concept | 2+ | 3 | 7/7 | ok | pass | `LOOK` |
+| CON-0173 | concept | 2+ | 3 | 6/6 | ok | pass | `STAGING` |
+| CON-0174 | concept | 2+ | 3 | 5/5 | ok | pass | `LOOK` |
 | CON-0237 | concept | 1 | 4 | 6/6 | ok | pass | Opening cosmic prologue ("Narayana on the cosmic ocean") or Arjuna's a |
 | CON-0238 | concept | 1 | 4 | 5/5 | ok | pass | Reference for Draupadi Swayamvara / Yudhishthira's Rajasuya Yajna asse |
 | CON-0239 | concept | 1 | 4 | 6/6 | ok | pass | Pre-vis inspiration for Rakshasa/Asura cosmic threat sequences (Ghatot |
@@ -63,26 +79,48 @@ container). Wave 2+ is scored on the checklist and the frame-sanity gate only; r
 | CON-0242 | concept | 1 | 4 | 4/4 | ok | pass | Texture, trim-sheet, and modular relief-carving reference for 3D templ |
 | CON-0243 | concept | 2+ | 4 | 6/6 | ok | pass | Color-script and production-design manifesto: embrace maximalist mural |
 | CON-0244 | concept | 2+ | 4 | 5/5 | ok | pass | Hero prop and relief-carving lookdev reference for Hastinapura/Dwaraka |
-| CON-0245 | concept | 2+ | 4 | 6/7 | ok | fail | Lighting & scale reference for *Lakshagriha* escape tunnels, Naga-loka |
+| CON-0245 | concept | 2+ | 4 | 7/7 | ok | pass | Lighting & scale reference for *Lakshagriha* escape tunnels, Naga-loka |
 | CON-0246 | concept | 2+ | 4 | 5/5 | ok | pass | Reference for fierce *Yali*/lion motifs on royal thrones, chariot prow |
-| CON-0247 | concept | 2+ | 4 | - | not rendered | - | Exterior palace and temple establishing angles for Hastinapura's grand |
-| CON-0248 | concept | 2+ | 4 | - | not rendered | - | Establishing aerial reference for *Indrakila* / *Gandhamadana* sacred  |
+| CON-0247 | concept | 2+ | 4 | 6/6 | ok | pass | Exterior palace and temple establishing angles for Hastinapura's grand |
+| CON-0248 | concept | 2+ | 4 | 7/7 | ok | pass | Establishing aerial reference for *Indrakila* / *Gandhamadana* sacred  |
+| CON-0249 | concept | 2+ | 4 | 6/6 | ok | pass | Geography & scale reference for Ganga/Yamuna gorge crossings, *Vanapar |
+| CON-0250 | concept | 2+ | 4 | 6/6 | ok | pass | Visual template for *Swargarohana* mountain ascents, celestial sage as |
+| CON-0251 | concept | 2+ | 4 | 6/6 | ok | pass | Direct reference for Krishna's *Vishwaroopam* reveal on the Kurukshetr |
+| CON-0252 | concept | 2+ | 4 | 4/5 | ok | fail | Reference for Rudra/Shiva-aspect awakening beats—Ashwatthama's rage, B |
 | CON-0315 | concept | 1 | 5 | 7/7 | white void floor in the lower third | fail | Brilliant visual motif for Karna–Arjuna duality: contrasting cool slat |
 | CON-0316 | concept | 1 | 5 | 6/6 | ok | pass | Look-dev inspiration for lyrical dream sequences, Ganga–Shantanu roman |
 | CON-0317 | concept | 1 | 5 | 4/4 | ok | pass | Visual shorthand for moral corruption in the Dyut Sabha: dropping half |
 | CON-0318 | concept | 1 | 5 | 5/5 | ok | pass | Extraordinary real-world volumetric lighting reference for pre-dawn Ku |
 | CON-0319 | concept | 2+ | 5 | 5/5 | ok | pass | Costume and set-detail cue showing how perforated sandstone jali scree |
 | CON-0320 | concept | 2+ | 5 | 5/5 | ok | pass | Direct two-shot staging & color-coding blueprint for night-tent war co |
-| CON-0321 | concept | 2+ | 5 | 5/6 | ok | fail | Hastinapura palace courtyard / Indraprastha ceremonial colonnade estab |
+| CON-0321 | concept | 2+ | 5 | 6/6 | ok | pass | Hastinapura palace courtyard / Indraprastha ceremonial colonnade estab |
+| CON-0322 | concept | 2+ | 5 | 6/6 | ok | pass | Ekalavya / Arjuna bamboo-forest archery/blade mastery pacing, or Krish |
+| CON-0323 | concept | 2+ | 5 | 6/6 | ok | pass | Pacing and shot-progression template for Kurukshetra intro trailers: a |
+| CON-0324 | concept | 2+ | 5 | 4/4 | ok | pass | Useful only for stylized character title-card / motion-comic recap int |
+| CON-0325 | concept | 2+ | 5 | 5/6 | ok | fail | Top-tier lookdev and staging reference for divine forest episodes (Van |
+| CON-0326 | concept | 2+ | 5 | 5/6 | ok | fail | Blocking reference for aerial Astra exchanges (Arjuna vs Karna) and dr |
+| CON-0327 | concept | 2+ | 5 | 5/5 | ok | pass | Good format for short-form lore explainers comparing Astra physics (Ag |
 | REF-0001 | reel | 2+ | 1 | 5/6 | ok | fail | Architectural landmark reference for royal Hastinapura/Indraprastha ga |
-| REF-0002 | reel | 2+ | 1 | - | not rendered | - | Minimal direct fit (sci-fi mecha); only the fiery orange vs cyan storm |
-| REF-0003 | reel | 2+ | 1 | - | not rendered | - | Low utility (mostly app UI screen recording); warm amber smoke backlig |
+| REF-0002 | reel | 2+ | 1 | 4/6 | ok | fail | Minimal direct fit (sci-fi mecha); only the fiery orange vs cyan storm |
+| REF-0003 | reel | 2+ | 1 | 6/6 | ok | pass | Low utility (mostly app UI screen recording); warm amber smoke backlig |
+| REF-0004 | reel | 2+ | 1 | 6/6 | ok | pass | Stylistic combat choreography reference for anime-inspired Arjuna arro |
+| REF-0005 | reel | 2+ | 1 | 4/5 | ok | fail | Gold-tier camera staging blueprint for Draupadi Vastraharan or Kunti/G |
 | REF-0098 | reel | 2+ | 2 | 3/6 | ok | fail | Reference for Day 14 night-battle Astra beam clashes (Ghatotkacha vs.  |
 | REF-0099 | reel | 2+ | 2 | 5/7 | ok | fail | Great staging lesson for an unflinching warrior (Bhishma or Abhimanyu) |
 | REF-0100 | reel | 2+ | 2 | 2/6 | ok | fail | Direct EP01 Kurukshetra/Rangabhoomi Karna reference: macro iris reflec |
+| REF-0101 | reel | 2+ | 2 | 6/6 | ok | pass | Fast, high-style pipeline for Mahabharata lore/Sutradhar narration pro |
+| REF-0102 | reel | 2+ | 2 | 6/6 | ok | pass | Divine astra invocation inside Maya Sabha, underground Lakshagriha esc |
+| REF-0103 | reel | 2+ | 2 | 6/6 | ok | pass | Minor inspiration only for 2D stylized parallax Vanavas forest mood bo |
 | REF-0218 | reel | 1 | 3 | 7/7 | ok | pass | Direct staging & timing reference for EP01 mounted archery: Karna/Arju |
 | REF-0221 | reel | 2+ | 3 | 6/6 | ok | pass | Great reference for Hastinapura Sabha / palace corridor arrivals, sole |
-| REF-0298 | reel | 2+ | 4 | 3/4 | ok | fail | Authentic Mahabharata character-arc rhythm and iconography for Bhishma |
-| REF-0299 | reel | 2+ | 4 | - | not rendered | - | Strong environment lookdev for secret underground temples, Nagaloka/Pa |
-| REF-0300 | reel | 2+ | 4 | - | not rendered | - | Only usable as typography inspiration for minimalist gold-on-black epi |
-| REF-0364 | reel | 2+ | 5 | - | not rendered | - | Useful pose and silhouette reference for Karna's final chariot-wheel d |
+| REF-0222 | reel | 2+ | 3 | 6/7 | ok | fail | Useful camera-tracking and river-spray reference for young Krishna/Bal |
+| REF-0223 | reel | 2+ | 3 | 4/4 | ok | pass | Minor prop-modeling reference only (creating stylized Padma/lotus asse |
+| REF-0225 | reel | 2+ | 3 | 5/7 | ok | fail | Excellent melee combat blocking and impact-crater reference for night/ |
+| REF-0298 | reel | 2+ | 4 | 4/4 | ok | pass | Authentic Mahabharata character-arc rhythm and iconography for Bhishma |
+| REF-0299 | reel | 2+ | 4 | 6/7 | ok | fail | Strong environment lookdev for secret underground temples, Nagaloka/Pa |
+| REF-0300 | reel | 2+ | 4 | 5/5 | ok | pass | Only usable as typography inspiration for minimalist gold-on-black epi |
+| REF-0301 | reel | 2+ | 4 | 5/6 | ok | fail | Ideal blueprint for Kurukshetra Astra clashes (e.g., Ashwatthama's Bra |
+| REF-0364 | reel | 2+ | 5 | 6/6 | ok | pass | Useful pose and silhouette reference for Karna's final chariot-wheel d |
+| REF-0365 | reel | 2+ | 5 | 5/6 | ok | fail | Direct costume and VFX reference for Karna's golden Kavach-Kundal ches |
+| REF-0366 | reel | 2+ | 5 | 6/6 | ok | pass | Gold-standard Kurukshetra visual target for chariot cavalry charges, f |
+| REF-0367 | reel | 2+ | 5 | 5/6 | ok | fail | Strong color-script reference for Kunti's moonlit Ganges abandonment o |

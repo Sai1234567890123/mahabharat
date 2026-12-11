@@ -18,7 +18,7 @@ CHECKLIST = [
     dict(item="Bright midday sun filtering through canopy, misty waterfall rim glow", src="lighting", visual=True),
     dict(item="Moss green, turquoise teal, foam white, cream tunic, deep forest shadow green", src="palette", visual=True),
 ]
-VISUAL = {7: "partial: bright overhead sun and saturated greens, but no visible canopy dapple or waterfall rim glow (waterfall was hidden behind the back cliff in preview 3; cliff moved behind the falls in the spec, not re-rendered)",
+VISUAL = {7: "partial: bright overhead sun and saturated greens, but no visible canopy dapple or waterfall rim glow (preview 4: waterfall now visible at left as a pale cascade with spray beads, but flat and without a misty rim glow)",
           8: "pass: moss green canyon, turquoise teal river, white spray, Krishna in cream-gold and red; foam wake ribbons read as stiff white planks"}
 CAM = (-2.0, -1.0, 1.0)
 

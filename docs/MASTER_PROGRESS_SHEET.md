@@ -25,7 +25,7 @@ Where the whole production stands. The % column is the done share of each measur
 |---|---|---|---|
 | Episodes (canon) | 2 of 25 canon-locked (24 episodes plus the teaser); 24 episode folder(s) so far. | 8% | canon_check.md, series_plan.md |
 | Teaser pipeline | 1 of 12 steps done, 9 in progress, 2 not started. | 8% | studio/pipeline.md |
-| Shots drafted | 1838 shots in shots.json files (3d 1568, ai 270). | - | studio/episodes/*/shots.json |
+| Shots drafted | 1850 shots in shots.json files (3d 1578, ai 272). | - | studio/episodes/*/shots.json |
 | Cast | 4 locked passports of 162 folders (1 more approved for limited use); 5 rigged. | 2% | studio/cast/ |
 | Worlds | 5 of 11 built; NB3 list: 12 of 22 still new. | 45% | docs/STATUS.md, NB3 prompts |
 | Concept rebuild | 145 of 722 specs (110 CON, 35 REF); wave 1 reported 29 done, median 43/100. | 20% | concept_rebuild/specs/; reported |
@@ -34,7 +34,7 @@ Where the whole production stands. The % column is the done share of each measur
 | CC-BY credits | 731 pick-list items listed; pick lists and CREDITS.md agree; Mobile Trees Pack 44 (CC-BY 4.0, installed in the forest level) is not credited yet. | check (731 of 732) | CREDITS.md, credits CSVs, world/forest/fab_asset_licences.md |
 | Gates on sai | 4 open of 5. | 20% | docs/NEXT_TASKS.md |
 | Open PRs | 1 open of 38. | - | tools/studio_hub/data/prs_progress_snapshot.json |
-| QA | 9463 pass, 231 fail, 2797 warn, 67 skip in 7 suites | - | tools/studio_hub/qa_results.json |
+| QA | 9544 pass, 231 fail, 2800 warn, 80 skip in 7 suites | - | tools/studio_hub/qa_results.json |
 
 Source dates: docs/STATUS.md 5 December 2026; docs/NEXT_TASKS.md 9 December 2026; INVENTORY.md 4 Dec 2026; PR snapshot 2026-12-11T05:56:33Z. Reported numbers: Megascans per sai's 11:10 IST status on 11 Dec 2026 (not yet in a repo file); wave 1 per the lead's 11 Dec 2026 brief for today's streams (not in PR #37's description or any repo file; the score JSONs are kept outside git).
 
@@ -47,7 +47,7 @@ Planned: 24 episodes in 7 seasons (`studio/series_plan.md`), plus the teaser and
 | Pilot | The First Conch (Oct 2026) | finished as a concept pilot, kept for reference (docs/STATUS.md) | 18 | n/a (AI-video era) | n/a | n/a | pilot trailer in archive/ai-trailer-2026-10 | none (reference only) | - | preproduction/data/shots.json |
 | Teaser | The Anjalika (returns in ep 21) | locked (2026-11-26) | 22 | 3d 19, ai 3 | 22/22 shots carry a canon field | 1 | animatic.html, animatic.mp4, animatic_layout.mp4 | Task 1: Freeze the teaser animatic timing and approve the S/A/B/C grades | sai (about 30 min) | studio/episodes/ep01_arjuna_vs_karna |
 | S1E01 | The Scribe | locked for opening arc (2026-11-26) | 60 in 3 scene file(s) | 3d 51, ai 9 | 60/60 shots carry a canon field | 3 | none in folder | Task 12: Approve the series plan and S1E01 sc01-sc03 grades | sai | studio/episodes/s1e01_the_scribe |
-| S1E02 | The River and the Vow | draft (Claude, 2026-12-11) | 79 in 1 scene file(s) | 3d 64, ai 15 | 79/79 shots carry a canon field | 0 | none in folder | Canon lock for the next scenes | Claude drafts, sai signs off | studio/episodes/s1e02_the_river_and_the_vow |
+| S1E02 | The River and the Vow | draft (Claude, 2026-12-11) | 91 in 2 scene file(s) | 3d 74, ai 17 | 91/91 shots carry a canon field | 1 | none in folder | Canon lock for the next scenes | Claude drafts, sai signs off | studio/episodes/s1e02_the_river_and_the_vow |
 | S1E03 | Three Princesses, Three Sons | draft for sai (Claude, 2026-12-11) | 70 in 1 scene file(s) | 3d 60, ai 10 | 70/70 shots carry a canon field | 0 | none in folder | Canon lock for the next scenes | Claude drafts, sai signs off | studio/episodes/s1e03_three_princesses_three_sons |
 | S1E04 | Born of Gods | draft (Claude, 2026-12-11) | 71 in 1 scene file(s) | 3d 56, ai 15 | 71/71 shots carry a canon field | 0 | none in folder | Canon lock for the next scenes | Claude drafts, sai signs off | studio/episodes/s1e04_born_of_gods |
 | S1E05 | The Tournament | draft for sai's review (Claude, 2026-12-11) | 75 in 1 scene file(s) | 3d 64, ai 11 | 75/75 shots carry a canon field | 0 | none in folder | Canon lock for the next scenes | Claude drafts, sai signs off | studio/episodes/s1e05_the_tournament |
@@ -79,6 +79,7 @@ Scene files in detail (`shots.json`):
 | studio/episodes/s1e01_the_scribe/sc01 | 12 | 72 | 72.0 | 3d 11, ai 1 | 12/12 |
 | studio/episodes/s1e01_the_scribe/sc02 | 13 | 85 | 85.0 | 3d 9, ai 4 | 13/13 |
 | studio/episodes/s1e01_the_scribe/sc03 | 35 | 228 | 228.0 | 3d 31, ai 4 | 35/35 |
+| studio/episodes/s1e02_the_river_and_the_vow/sc01 | 12 | 70 | 70.0 | 3d 10, ai 2 | 12/12 |
 | studio/episodes/s1e02_the_river_and_the_vow | 79 | 1200 | 1200.0 | 3d 64, ai 15 | 79/79 |
 | studio/episodes/s1e03_three_princesses_three_sons | 70 | 1200 | 1200.0 | 3d 60, ai 10 | 70/70 |
 | studio/episodes/s1e04_born_of_gods | 71 | 1200 | 1200.0 | 3d 56, ai 15 | 71/71 |
@@ -143,7 +144,7 @@ One row per folder in `studio/cast/` (except `checks/`). Passport is "locked" wh
 | @bharata_boy | draft | 0 | 0 | none | none | 9 | studio/cast/bharata_boy |
 | @bhima | draft | 0 | 1 | none | none | 236 | studio/cast/bhima |
 | @bhishma | draft | 0 | 1 | none | none | 92 | studio/cast/bhishma |
-| @brahma | draft | 0 | 0 | none | none | 6 | studio/cast/brahma |
+| @brahma | draft | 0 | 0 | none | none | 9 | studio/cast/brahma |
 | @brahmana_daughter | draft | 0 | 0 | none | none | 1 | studio/cast/brahmana_daughter |
 | @brahmana_son | draft | 0 | 0 | none | none | 1 | studio/cast/brahmana_son |
 | @brahmana_wife | draft | 0 | 0 | none | none | 1 | studio/cast/brahmana_wife |
@@ -181,7 +182,7 @@ One row per folder in `studio/cast/` (except `checks/`). Passport is "locked" wh
 | @forest_hunter | draft | 0 | 0 | none | none | 1 | studio/cast/forest_hunter |
 | @gandhari | draft | 0 | 0 | none | none | 36 | studio/cast/gandhari |
 | @ganesha | draft | 0 | 0 | none | none | 11 | studio/cast/ganesha |
-| @ganga | draft | 0 | 0 | none | none | 25 | studio/cast/ganga |
+| @ganga | draft | 0 | 0 | none | none | 28 | studio/cast/ganga |
 | @gate_guardian | draft | 0 | 0 | none | none | 2 | studio/cast/gate_guardian |
 | @ghatotkacha | draft | 0 | 0 | none | none | 10 | studio/cast/ghatotkacha |
 | @hanuman | draft | 0 | 1 | none | none | 22 | studio/cast/hanuman |
@@ -214,7 +215,7 @@ One row per folder in `studio/cast/` (except `checks/`). Passport is "locked" wh
 | @kuru_minister | draft | 0 | 0 | none | none | 1 | studio/cast/kuru_minister |
 | @lakshmana_kumara | draft | 0 | 0 | none | none | 2 | studio/cast/lakshmana_kumara |
 | @madri | draft | 0 | 0 | none | none | 16 | studio/cast/madri |
-| @mahabhisha | draft | 0 | 0 | none | none | 3 | studio/cast/mahabhisha |
+| @mahabhisha | draft | 0 | 0 | none | none | 9 | studio/cast/mahabhisha |
 | @malavi | draft | 0 | 0 | none | none | 1 | studio/cast/malavi |
 | @mandavya | draft | 0 | 0 | none | none | 3 | studio/cast/mandavya |
 | @markandeya | draft | 0 | 0 | none | none | 3 | studio/cast/markandeya |
@@ -493,14 +494,14 @@ Counts per suite from `tools/studio_hub/qa_results.json` (re-run `python3 tools/
 
 | Suite | Pass | Fail | Warn | Skip | Total |
 |---|---|---|---|---|---|
-| a_shots | 7247 | 54 | 2045 | 2 | 9348 |
-| b_passports | 829 | 1 | 255 | 5 | 1090 |
+| a_shots | 7313 | 54 | 2047 | 2 | 9416 |
+| b_passports | 830 | 1 | 255 | 17 | 1103 |
 | c_credits | 757 | 1 | 2 | 0 | 760 |
 | d_assets | 234 | 5 | 9 | 6 | 254 |
 | e_library | 65 | 21 | 20 | 3 | 109 |
-| f_prompts | 148 | 33 | 448 | 51 | 680 |
+| f_prompts | 162 | 33 | 449 | 52 | 696 |
 | g_concept_rebuild | 183 | 116 | 18 | 0 | 317 |
-| all | 9463 | 231 | 2797 | 67 | 12558 |
+| all | 9544 | 231 | 2800 | 80 | 12655 |
 
 ## Contradictions between repo files
 

@@ -123,6 +123,25 @@ lock, V23 plays silent (closed face, eyes away) and only V27 is voiced.
 - `@menaka`, `@viswamitra` (flashback only). Passports in `studio/cast/menaka/`, `studio/cast/viswamitra/`.
 - Not tagged on purpose: Indra (not shown), the minister and priest, Kanwa's disciples, the ascetics, courtiers (crowd).
 
+## Layout v1 re-check (Varsha Agent, 2026-12-11)
+
+The layout pass ([`layout.md`](layout.md)) moved marks and cameras only; no action, line or card text changed. Checked
+against the shot table above and the period checklist below:
+
+- **Nothing in the layout changes a canon verdict.** The new marks (`hut_door` for V15, `hut_yard` for V19,
+  `lion_ride` for V17) stage what the cards already say: Kanwa at the hut entrance with Shakuntala in the doorway
+  (V15, 8994-9007), the boy riding a lion (V17, 9051, "he rode on some animals"), Kanwa and the boy's mother by the hut for the
+  installation order (V19, 9056-9063).
+- **Screen direction in scenes 14-15 holds in every court camera:** all cameras stay on the -Y side of the aisle;
+  V21, V30 and V34 sit on the aisle axis (symmetrical); V29 looks from behind the throne without crossing.
+- **Dushmanta is seated on the throne** in V21-V31 and V34, and stands by the doors in V32-V33. V31's card says he
+  stands before the throne: staging only, not a canon point (`layout.md` item 5).
+- **V22-V28 singles:** the seated courtier rows show small and far behind Shakuntala's close-ups (V24-V28). Keep them
+  soft (depth of field) so the shots stay singles, as the checklist asks.
+- **V29:** the card's "king's shoulder in the foreground" needs Dushmanta in the shot's `chars` for the proxy to show;
+  left as is, since the card text, not the layout, decides who is tagged.
+- **Sky voice (V30):** the crane ends on bare roof beams, no figure in the light (9281).
+
 ## Sign-off (sai)
 
 - [ ] Scene 10 flashback staging (chaste, painted; V03 and V04 marked dramatised).

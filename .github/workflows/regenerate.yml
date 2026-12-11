@@ -1,0 +1,47 @@
+# After every merge to main, rebuild the shared generated files so no PR has to touch them:
+# QA results and report, the studio hub dashboard, the master progress sheet, and the change log
+# blocks in docs/STATUS.md and docs/history.md (from docs/changes/).
+name: Regenerate
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: regenerate-main
+  cancel-in-progress: false
+
+jobs:
+  regenerate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - name: Rebuild generated files
+        run: |
+          python tools/studio_hub/run_qa.py
+          python tools/studio_hub/build_hub.py
+          python tools/studio_hub/build_progress_sheet.py
+          python tools/workflow/fold_changes.py
+      - name: Commit and push if anything changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/MASTER_PROGRESS_SHEET.md docs/QA_AUDIT_REPORT.md docs/STATUS.md docs/history.md \
+                  tools/studio_hub/dashboard.html tools/studio_hub/qa_results.json
+          if git diff --cached --quiet; then echo "Nothing to regenerate."; exit 0; fi
+          git commit -m "Regenerate progress sheet, dashboard, QA report and change log"
+          if git push origin HEAD:main; then exit 0; fi
+          # main moved while we ran. That push started its own Regenerate run, queued behind
+          # this one, which rebuilds from the newer main, so there is nothing to retry here.
+          echo "::notice::main moved during the run; the queued run will regenerate."

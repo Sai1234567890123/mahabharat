@@ -1,0 +1,38 @@
+name: Task
+description: One piece of work for one Claude session (see CLAUDE.md).
+title: "[task] "
+labels: ["task"]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What to do
+      description: The goal in a few sentences. Link the shot card, script or NEXT_TASKS line.
+    validations:
+      required: true
+  - type: textarea
+    id: folders
+    attributes:
+      label: Folders this task will change
+      description: >
+        One path per line in backticks. End a folder with "/"; anything else is one exact file.
+        The PR may only change these (plus its note in docs/changes/). Never list generated files.
+        Two claimed tasks must not share a folder.
+      placeholder: |
+        - `studio/episodes/s1e01_the_scribe/sc02/`
+        - `docs/NEXT_TASKS.md`
+    validations:
+      required: true
+  - type: textarea
+    id: done
+    attributes:
+      label: Done when
+      description: What sai checks to merge, and any gate (paid run, approval) that waits on sai.
+  - type: dropdown
+    id: machine
+    attributes:
+      label: Runs on
+      options:
+        - Cloud Claude thread
+        - sai's PC
+        - Naveen's RTX 5090

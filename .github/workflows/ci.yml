@@ -1,0 +1,58 @@
+# Checks every pull request. "tests" is the required check for merging to main.
+# "scope" checks the PR stays inside the folders its task issue claims (see CLAUDE.md).
+name: CI
+
+on:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: read
+  pull-requests: read
+
+concurrency:
+  group: ci-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0       # qa_gate --changed-only diffs against origin/main
+          filter: blob:none    # history without old binaries; only the current tree is downloaded
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - run: pip install pytest
+      - name: Unit tests
+        # The "sheet is up to date" test is skipped here: generated files are rebuilt on main
+        # by the Regenerate workflow after each merge, never in a PR.
+        run: >
+          python -m pytest tools/studio_hub/tests tools/workflow/tests -q
+          --deselect tools/studio_hub/tests/test_progress_sheet.py::test_real_sheet_up_to_date
+      - name: QA gate (no new failures in files this PR touches)
+        run: python tools/studio_hub/qa_gate.py --changed-only --base origin/main
+      - name: Change note file names
+        run: python tools/workflow/fold_changes.py --lint
+
+  scope:
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          filter: blob:none
+          sparse-checkout: tools/workflow
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - name: PR stays inside its task
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python tools/workflow/check_pr_scope.py --base origin/main

@@ -9,7 +9,7 @@ A snapshot as of 5 December 2026, with the 11 December update below. The live pe
 - **Worlds.** First builds of Hastinapur, Mathura, Panchala, the hill kingdoms, the exile camps and the Vishvarupa in `world/unbuilt_worlds/`, plus the Dwaraka water FX in `studio/fx/dwaraka_water/`. The "Not built" list below is now "first build done, not yet in Unreal".
 - **Assets.** The India pack: 282 procedural period assets in `studio/assets/india_pack/`. Game-ready chariot, Gandiva and gada in `studio/tools/blender/game_props/`. Megascans: 1,206 of 2,114 picks (reported by sai on 11 Dec).
 - **Concept rebuild.** 145 of 722 style-research targets rebuilt in cloud Blender, 119 pass the gate (`studio/tools/blender/concept_rebuild/PROGRESS_SHEET.md`).
-- **Production hub.** Seven QA suites, an offline dashboard and the master progress sheet in `tools/studio_hub/`; FreeMoCap retargeting, shot assembly and the 5090 render queue in `studio/tools/moves_automation/`. QA on 11 Dec: 12,556 checks, 261 fail ([`QA_AUDIT_REPORT.md`](QA_AUDIT_REPORT.md)).
+- **Production hub.** Seven QA suites, an offline dashboard and the master progress sheet in `tools/studio_hub/`; FreeMoCap retargeting, shot assembly and the 5090 render queue in `studio/tools/moves_automation/`. A fresh QA run on 11 Dec gave 12,556 checks, 261 fail; the committed [`QA_AUDIT_REPORT.md`](QA_AUDIT_REPORT.md) is older until it is regenerated.
 
 ## Story and canon
 

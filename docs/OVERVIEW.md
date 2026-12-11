@@ -118,7 +118,7 @@ Each stream was held to its own folders by `tools/studio_hub/stream_check.py` ([
 | Cast | 162 passports; 4 locked; 5 rigged. | `MASTER_PROGRESS_SHEET.md` |
 | Worlds | Kurukshetra, hermitage, three cities, forest and showcase built; six more have first builds. | `world/README.md`, `india_pack/PROGRESS_SHEET.md` |
 | Asset library | Megascans 1,206 of 2,114 picks (reported by sai, 11 Dec); other sources complete. | `MASTER_PROGRESS_SHEET.md` |
-| QA | 12,556 checks: 9,445 pass, 261 fail, 2,783 warn. Most failures are missing `route` fields in S1E01, missing `acts` in new episode files, and concept-rebuild spec checks. | `QA_AUDIT_REPORT.md` |
+| QA | A fresh run of `run_qa.py` on 11 Dec gave 12,556 checks: 9,445 pass, 261 fail, 2,783 warn. Most failures are missing `route` fields in S1E01, missing `acts` in new episode files, and concept-rebuild spec checks. The committed `QA_AUDIT_REPORT.md`, `dashboard.html` and `MASTER_PROGRESS_SHEET.md` predate the merge of PRs #42 to #46; re-run the commands in section 8 to refresh them. | `run_qa.py` |
 
 ## 7. What is waiting
 

@@ -1,0 +1,6 @@
+# never commit Blender files or work folders (docs/conventions.md, task 2 rules)
+*.blend
+*.blend1
+_work/
+*.tmp*.png
+__pycache__/

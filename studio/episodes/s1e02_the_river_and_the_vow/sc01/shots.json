@@ -1,0 +1,423 @@
+{
+ "episode": "s1e02_the_river_and_the_vow_sc01",
+ "title": "The River and the Vow: The Court of the Grandsire (Scene 01)",
+ "runtime_s": 70,
+ "aspect": "16:9 with 2.39:1 letterbox; subject inside the 9:16 centre band for Shorts",
+ "source": "Ganguli, Adi Parva (mahabharat-research/source/B01-adi.txt) lines 11808-11834",
+ "location": "The court of Brahma in heaven: terraces of painted cloud in cream, peach and soft blue, an open lotus of white-gold light at the centre, rows of seated celestials and royal sages in white and gold. No architecture, no stone, no idols: only cloud, light and silk.",
+ "status": "draft (prasanna agent, 2026-12-11); sai approves the scene list and grades",
+ "route_status": "proposed 2026-12-11 by prasanna agent; sai approves (decision A: AI only for establishing_wide, crowd, sky, water)",
+ "screen_direction": "The Grandsire's light is frame RIGHT of the court rows; the sages face right. Ganga walks LEFT to RIGHT toward him and looks back to the left in M12.",
+ "scenes": [
+  {
+   "id": "01",
+   "title": "The Court of the Grandsire",
+   "lines": "11808-11834",
+   "verdict": "canon + dramatised",
+   "dur_s": 70
+  }
+ ],
+ "acts": [
+  {
+   "name": "I. The court",
+   "from": "M01",
+   "to": "M04"
+  },
+  {
+   "name": "II. The stare",
+   "from": "M05",
+   "to": "M08"
+  },
+  {
+   "name": "III. The curse",
+   "from": "M09",
+   "to": "M12"
+  }
+ ],
+ "shots": [
+  {
+   "id": "M01",
+   "scene": "01",
+   "dur": 6,
+   "chars": [
+    "@brahma"
+   ],
+   "beat": "hook",
+   "shot_type": "sky",
+   "panel": "the_court_of_heaven",
+   "camera": "Extreme wide, 24mm, slow crane down through two cloud layers",
+   "lens_mm": 24,
+   "camera_move": "slow crane down",
+   "action": "Through terraces of painted cloud, the celestials gather round the Grandsire to worship him.",
+   "frame": "Painted sky of cream, peach and soft blue; cloud terraces stepping down to an open lotus of white-gold light at centre where four-faced @brahma sits, small at the centre of frame. Rows of seated celestials and royal sages as small gold silhouettes on the terraces.",
+   "motion": [
+    "0-4s: crane down through two cloud layers, parallax on the painted plates.",
+    "4-6s: settle on the lotus at centre; the light pulses once."
+   ],
+   "sound": "Low drone under high wind; one far bell.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Sky and cloud plate only, image-to-video from our own painted key frame. Brahma and the seated rows are 3D, composited on top.",
+   "matched_ue5_world": "/Game/Unbuilt/L_Vishvarupa",
+   "ref": "",
+   "canon": {
+    "lines": "11816-11817",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "M02",
+   "scene": "01",
+   "dur": 6,
+   "chars": [
+    "@mahabhisha"
+   ],
+   "beat": "setup",
+   "shot_type": "crowd",
+   "panel": "royal_sages_at_worship",
+   "camera": "Wide, 35mm, slow lateral track along the front row",
+   "lens_mm": 35,
+   "camera_move": "slow lateral track",
+   "action": "Royal sages and celestials sit in rows at worship, palms joined; among them sits King @mahabhisha.",
+   "frame": "Wide along a curved row of seated royal sages in white and gold on a cloud terrace, palms joined, heads level, all facing frame right toward the Grandsire's light. @mahabhisha sits in the front row, third from frame left, calm, his crown catching the light.",
+   "motion": [
+    "0-6s: camera tracks slowly right along the row; nobody moves but the cloth in a light breeze."
+   ],
+   "sound": "Soft chanting of many voices, far away; the drone holds.",
+   "dialogue": [
+    {
+     "who": "@vyasa",
+     "line": "There was a king known by the name of Mahabhisha, born in the race of Ikshvaku. By a thousand horse-sacrifices he had attained to heaven.",
+     "lang": "hi",
+     "lines": "11808-11812",
+     "on_screen": false
+    }
+   ],
+   "grade": "B",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Vishvarupa",
+   "ref": "",
+   "canon": {
+    "lines": "11816-11818",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "M03",
+   "scene": "01",
+   "dur": 5,
+   "chars": [
+    "@mahabhisha"
+   ],
+   "beat": "setup",
+   "shot_type": "medium",
+   "panel": "mahabhisha_at_prayer",
+   "camera": "Medium close-up, 50mm, locked",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "@mahabhisha sits in perfect stillness at prayer, eyes lowered toward the Grandsire.",
+   "frame": "Medium close-up of @mahabhisha in three-quarter view facing frame right, palms joined at the chest, eyes lowered, white-gold light from frame right on his face, the next royal sage soft and out of focus behind him.",
+   "motion": [
+    "0-5s: he breathes once; the light on his crown shimmers. Nothing else moves."
+   ],
+   "sound": "The drone; a faint breath.",
+   "dialogue": [],
+   "grade": "C",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Vishvarupa",
+   "ref": "",
+   "canon": {
+    "lines": "11816-11818",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "M04",
+   "scene": "01",
+   "dur": 6,
+   "chars": [
+    "@ganga"
+   ],
+   "beat": "setup",
+   "shot_type": "wide",
+   "panel": "ganga_comes_to_worship",
+   "camera": "Wide, 35mm, slow push-in",
+   "lens_mm": 35,
+   "camera_move": "slow push-in",
+   "action": "@ganga, queen of rivers, comes across the clouds to pay her adorations to the Grandsire.",
+   "frame": "Wide: @ganga walks from frame left along a path of pale water-light laid across the cloud, toward the Grandsire's light at frame right. Her moon-white garment trails behind her like a river. The rows of sages sit in the soft background, heads level.",
+   "motion": [
+    "0-6s: she walks steadily from left to right; her garment trails and ripples like water; camera eases in."
+   ],
+   "sound": "A river's murmur rises under the drone; small bells at her ankles.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Vishvarupa",
+   "ref": "",
+   "canon": {
+    "lines": "11818-11819",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "M05",
+   "scene": "01",
+   "dur": 5,
+   "chars": [
+    "@ganga"
+   ],
+   "beat": "accident",
+   "shot_type": "sacred",
+   "panel": "the_wind",
+   "camera": "Locked wide, 35mm, zero camera movement; the cloth fills the frame",
+   "lens_mm": 35,
+   "camera_move": "locked",
+   "action": "A wind rises; the end of her moon-white garment is lifted and fills the frame.",
+   "frame": "Locked frame filled almost edge to edge by one great sweep of moon-white silk lifting in the wind, lit gold from behind, @ganga herself only a small shape behind the cloth at frame centre. No body is shown: the cloth is the whole image.",
+   "motion": [
+    "0-1s: stillness.",
+    "1-4s: the wind lifts the silk in one slow sweep across the whole frame.",
+    "4-5s: the cloth hangs in the air, glowing."
+   ],
+   "sound": "A single rising gust; the drone thins to silence.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Vishvarupa",
+   "ref": "",
+   "canon": {
+    "lines": "11819-11821",
+    "verdict": "dramatised",
+    "note": "Ganguli: 'her person became exposed' (11820-11821). Bible: shown only as the lifted cloth; her body is never in frame."
+   }
+  },
+  {
+   "id": "M06",
+   "scene": "01",
+   "dur": 5,
+   "chars": [],
+   "beat": "reaction",
+   "shot_type": "crowd",
+   "panel": "every_head_bows",
+   "camera": "Wide, 35mm, locked, the rows of sages front-on",
+   "lens_mm": 35,
+   "camera_move": "locked",
+   "action": "Every celestial and royal sage bends his head at once.",
+   "frame": "Wide, front-on rows of seated sages and celestials on the cloud terraces; in one wave every head bows. In the front row, one head, third from frame left, stays up.",
+   "motion": [
+    "0-3s: a wave of bowing heads passes along the rows from frame right to frame left.",
+    "3-5s: hold; one head remains up."
+   ],
+   "sound": "A soft rustle of many bodies; silence after it.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Vishvarupa",
+   "ref": "",
+   "canon": {
+    "lines": "11820-11822",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "M07",
+   "scene": "01",
+   "dur": 6,
+   "chars": [
+    "@mahabhisha"
+   ],
+   "beat": "twist",
+   "shot_type": "hero_closeup",
+   "panel": "the_stare",
+   "camera": "Close-up, 85mm, locked",
+   "lens_mm": 85,
+   "camera_move": "locked",
+   "action": "@mahabhisha alone does not bow; he stares at the queen of rivers.",
+   "frame": "Close-up of @mahabhisha, face lit gold from frame right, eyes wide and unblinking, looking frame right past camera. Behind him, soft and out of focus, the bowed heads of the row. His expression is wonder, not lust: he has forgotten himself.",
+   "motion": [
+    "0-6s: he does not move; only his eyes widen a little, and the gold light on him brightens."
+   ],
+   "sound": "Silence; a single held note.",
+   "dialogue": [],
+   "grade": "S",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Vishvarupa",
+   "ref": "",
+   "canon": {
+    "lines": "11821-11822",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "M08",
+   "scene": "01",
+   "dur": 4,
+   "chars": [
+    "@brahma"
+   ],
+   "beat": "reaction",
+   "shot_type": "sacred",
+   "panel": "the_grandsire_sees",
+   "camera": "Locked symmetrical medium on Brahma, 35mm",
+   "lens_mm": 35,
+   "camera_move": "locked",
+   "action": "@brahma's four faces turn as one toward @mahabhisha; the light around the lotus hardens.",
+   "frame": "Locked symmetrical medium of four-faced @brahma on the open lotus, centred; his four faces turn together toward frame left; the soft white-gold aura sharpens into a hard ring.",
+   "motion": [
+    "0-2s: the four faces turn together.",
+    "2-4s: the aura hardens into a bright ring."
+   ],
+   "sound": "The drone drops an octave; one deep bell.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Vishvarupa",
+   "ref": "",
+   "canon": {
+    "lines": "11822-11823",
+    "verdict": "dramatised",
+    "note": "Ganguli says only that Brahma cursed him (11822-11823); the turning faces stage how he saw."
+   }
+  },
+  {
+   "id": "M09",
+   "scene": "01",
+   "dur": 9,
+   "chars": [
+    "@brahma",
+    "@mahabhisha"
+   ],
+   "beat": "twist",
+   "shot_type": "sacred",
+   "panel": "the_curse",
+   "camera": "Locked symmetrical medium on Brahma, 35mm, then over Mahabhisha's shoulder",
+   "lens_mm": 35,
+   "camera_move": "locked",
+   "action": "@brahma curses @mahabhisha: he shall be born on earth, she too, and she shall do him injuries; when his wrath is roused, he shall be free.",
+   "frame": "Locked symmetrical frame of @brahma on the lotus, his front face speaking; the back of @mahabhisha's head and crown in soft focus at frame bottom left, the only head still raised in the court.",
+   "motion": [
+    "0-9s: Brahma speaks; the hard ring of light around him pulses on each phrase. @mahabhisha does not move."
+   ],
+   "sound": "Brahma VO, low and calm; the drone under it.",
+   "dialogue": [
+    {
+     "who": "@brahma",
+     "line": "Wretch, as thou hast forgotten thyself at the sight of Ganga, thou shalt be re-born on earth.",
+     "lang": "hi",
+     "lines": "11823-11824",
+     "on_screen": true
+    },
+    {
+     "who": "@brahma",
+     "line": "And she, too, shall be born in the world of men and shall do thee injuries. But when thy wrath shall be provoked, thou shalt then be freed from my curse.",
+     "lang": "hi",
+     "lines": "11825-11827",
+     "on_screen": true
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Vishvarupa",
+   "ref": "",
+   "canon": {
+    "lines": "11822-11827",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "M10",
+   "scene": "01",
+   "dur": 6,
+   "chars": [
+    "@mahabhisha"
+   ],
+   "beat": "reaction",
+   "shot_type": "medium",
+   "panel": "the_light_drains",
+   "camera": "Medium, 50mm, locked",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "The gold light drains from @mahabhisha; at last he bows his head.",
+   "frame": "Medium of @mahabhisha in the row, lit gold from frame right at the start; by the end the gold has drained from him to a cool blue-grey while the sages on either side stay gold. His head lowers.",
+   "motion": [
+    "0-4s: the gold light slides off him, left to right.",
+    "4-6s: his shoulders drop and his head bows."
+   ],
+   "sound": "The drone falls away to a thin breath.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Vishvarupa",
+   "ref": "",
+   "canon": {
+    "lines": "11822-11827",
+    "verdict": "dramatised",
+    "note": "Passport 'tell': the light drains as the curse lands. Our image."
+   }
+  },
+  {
+   "id": "M11",
+   "scene": "01",
+   "dur": 6,
+   "chars": [
+    "@mahabhisha"
+   ],
+   "beat": "setup",
+   "shot_type": "sky",
+   "panel": "choosing_a_father",
+   "camera": "Wide, 24mm, slow tilt down through the cloud to the earth",
+   "lens_mm": 24,
+   "camera_move": "slow tilt down",
+   "action": "@mahabhisha closes his eyes and chooses Pratipa of great prowess for his father on earth.",
+   "frame": "Wide: @mahabhisha small at frame top, eyes closed; the camera looks down past him through a gap in the cloud to the green earth far below, a silver river winding through forest, a far white city on its bank.",
+   "motion": [
+    "0-2s: he closes his eyes.",
+    "2-6s: tilt down through the gap in the cloud to the earth and the river."
+   ],
+   "sound": "Wind; far below, faint river sound.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Cloud gap and earth below as a sky plate from our own key frame; Mahabhisha at frame top is 3D.",
+   "matched_ue5_world": "/Game/Unbuilt/L_Vishvarupa",
+   "ref": "",
+   "canon": {
+    "lines": "11831-11833",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "M12",
+   "scene": "01",
+   "dur": 6,
+   "chars": [
+    "@ganga"
+   ],
+   "beat": "twist",
+   "shot_type": "medium",
+   "panel": "she_looks_back",
+   "camera": "Medium, 50mm, locked, hold to the last frame",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "Leaving the court, @ganga looks back at the fallen king, thinking of him.",
+   "frame": "Medium of @ganga at frame right on the water-light path, turning her head back over her shoulder toward frame left, her moon-white garment settled; her look is thoughtful, not angry. Behind her the cloud opens toward the earth.",
+   "motion": [
+    "0-3s: she walks on, then stops.",
+    "3-6s: she turns her head back over her shoulder and holds the look to the last frame."
+   ],
+   "sound": "The river murmur returns; one soft bell.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Vishvarupa",
+   "ref": "",
+   "canon": {
+    "lines": "11833-11834",
+    "verdict": "canon",
+    "note": "'seeing king Mahabhisha lose his firmness, went away, thinking of him wishfully' (11833-11834). Hands over to scene 02 (the Vasus on the road)."
+   }
+  }
+ ]
+}

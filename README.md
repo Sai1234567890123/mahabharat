@@ -8,10 +8,10 @@ The series may be monetised, so every outside asset must allow commercial use. T
 
 | Folder | What it is | Status |
 |---|---|---|
-| [`studio/`](studio/README.md) | The production: bible, series plan, 12-step pipeline, character passports and 3D rigs, episodes, tools. | **Live** |
-| [`world/`](world/README.md) | Environments built in code: the Kurukshetra battlefield kit and hero models, the Vedic hermitage set, the cities (Dwaraka, Indraprastha, Vrindavan), the forest ruins and the asset showcase. | **Live** |
+| [`studio/`](studio/README.md) | The production: bible, series plan, 12-step pipeline, 162 character passports and the hero rigs, all 24 episode specs plus the teaser, the India asset pack, FX, tools. | **Live** |
+| [`world/`](world/README.md) | Environments built in code: the Kurukshetra battlefield kit and hero models, the Vedic hermitage set, the cities (Dwaraka, Indraprastha, Vrindavan), the forest ruins, the asset showcase, and first builds of the six unbuilt worlds. | **Live** |
 | [`mahabharat-research/`](mahabharat-research/README.md) | The 18 parvas as text, a chapter/scene database, annotations and an offline reader. | **Live** (canon source) |
-| [`tools/`](tools/) | Repo-wide scripts: the asset-catalogue fetchers and the REA QA checker. | **Live** |
+| [`tools/`](tools/) | Repo-wide scripts: the production hub (QA suites, dashboard, progress sheet), the asset-catalogue fetchers, the master asset register and the REA QA checker. | **Live** |
 | [`.claude/agents/`](.claude/agents/) | The seven crew roles (showrunner, designer, storyboarder, reviewer, renderer, editor, publisher). | **Live** |
 | [`preproduction/`](preproduction/README.md) | The October 2026 pilot "The First Conch": treatment, style bible, characters, concept art, the agent hand-off bus. | Reference. Parts are still read by the crew (`02-style-bible.md`, `03-characters.md`) |
 | [`trailer-analysis/`](trailer-analysis/README.md) | Shot-by-shot study of a trailer and the build plan that followed. Timing study only. | Reference |
@@ -21,8 +21,7 @@ The series may be monetised, so every outside asset must allow commercial use. T
 
 ## Start here
 
-- **Quick tour of the code:** [`docs/OVERVIEW.md`](docs/OVERVIEW.md) explains the stack, how to run each tool and how the pieces fit.
-- **New to the project:** read [`studio/bible.md`](studio/bible.md) (the laws and the look), then [`studio/pipeline.md`](studio/pipeline.md) (the twelve steps and where each episode stands), then [`studio/series_plan.md`](studio/series_plan.md).
+- **New to the project:** read [`docs/OVERVIEW.md`](docs/OVERVIEW.md) for the whole picture in one page, then [`studio/bible.md`](studio/bible.md) (the laws and the look), then [`studio/pipeline.md`](studio/pipeline.md) (the twelve steps and where each episode stands), then [`studio/series_plan.md`](studio/series_plan.md).
 - **Looking for a file:** [`docs/repo-map.md`](docs/repo-map.md) lists every folder in the repo and what is in it. [`docs/PROJECT_MAP.md`](docs/PROJECT_MAP.md) covers the other places the project lives: sai's PC, OneDrive, the cloud bucket and the Unreal projects.
 - **How a thing is made** (episodes, worlds, models, assets, renders): [`docs/PIPELINES.md`](docs/PIPELINES.md). **What is done and what is next:** [`docs/STATUS.md`](docs/STATUS.md).
 - **Working on a character:** `studio/cast/<name>/passport.md` is the locked descriptor; the rig is under `studio/cast/<name>/model/rig/`.

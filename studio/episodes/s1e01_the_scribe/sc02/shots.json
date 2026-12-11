@@ -105,7 +105,8 @@
    },
    "blockout": {
     "set": "city_gate",
-    "at": "column"
+    "at": "column",
+    "on": "proxy (blockout_sc02.py builder)"
    }
   },
   {
@@ -156,7 +157,8 @@
    },
    "blockout": {
     "set": "forest_road",
-    "at": "chariot"
+    "at": "chariot",
+    "on": "proxy (blockout_sc02.py builder)"
    }
   },
   {
@@ -204,7 +206,8 @@
    },
    "blockout": {
     "set": "forest_road",
-    "at": "far_road"
+    "at": "far_road",
+    "on": "proxy (blockout_sc02.py builder)"
    }
   },
   {
@@ -263,7 +266,8 @@
    },
    "blockout": {
     "set": "forest_road",
-    "at": "hunt"
+    "at": "hunt",
+    "on": "proxy (blockout_sc02.py builder)"
    }
   },
   {
@@ -311,7 +315,20 @@
    },
    "blockout": {
     "set": "hermitage",
-    "at": "forest_edge"
+    "at": "forest_edge",
+    "on": "world/hermitage/hermitage_set.blend",
+    "cam": [
+     -9.0,
+     -12.0,
+     1.7
+    ],
+    "target": [
+     -2.0,
+     2.0,
+     2.0
+    ],
+    "marks": {},
+    "extras": []
    }
   },
   {
@@ -359,7 +376,20 @@
    },
    "blockout": {
     "set": "river_bank",
-    "at": "malini"
+    "at": "malini",
+    "on": "world/hermitage/hermitage_set.blend",
+    "cam": [
+     -2.0,
+     3.6,
+     0.45
+    ],
+    "target": [
+     3.0,
+     5.5,
+     0.5
+    ],
+    "marks": {},
+    "extras": []
    }
   },
   {
@@ -421,7 +451,104 @@
    },
    "blockout": {
     "set": "hermitage",
-    "at": "forest_gate"
+    "at": "forest_gate",
+    "on": "world/hermitage/hermitage_set.blend",
+    "cam": [
+     -9.0,
+     -3.6,
+     1.55
+    ],
+    "target": [
+     -9.0,
+     -7.0,
+     1.55
+    ],
+    "marks": {
+     "@dushmanta": [
+      -9.0,
+      -7.0,
+      90.0
+     ]
+    },
+    "extras": [
+     [
+      -8.1,
+      -7.5,
+      160.0,
+      1.72,
+      "attendant"
+     ],
+     [
+      -13,
+      -14.0,
+      90.0,
+      1.75,
+      "army"
+     ],
+     [
+      -13,
+      -16.5,
+      90.0,
+      1.75,
+      "army"
+     ],
+     [
+      -11,
+      -14.0,
+      90.0,
+      1.75,
+      "army"
+     ],
+     [
+      -11,
+      -16.5,
+      90.0,
+      1.75,
+      "army"
+     ],
+     [
+      -9,
+      -14.0,
+      90.0,
+      1.75,
+      "army"
+     ],
+     [
+      -9,
+      -16.5,
+      90.0,
+      1.75,
+      "army"
+     ],
+     [
+      -7,
+      -14.0,
+      90.0,
+      1.75,
+      "army"
+     ],
+     [
+      -7,
+      -16.5,
+      90.0,
+      1.75,
+      "army"
+     ],
+     [
+      -5,
+      -14.0,
+      90.0,
+      1.75,
+      "army"
+     ],
+     [
+      -5,
+      -16.5,
+      90.0,
+      1.75,
+      "army"
+     ]
+    ]
    }
   },
   {
@@ -475,7 +602,68 @@
    },
    "blockout": {
     "set": "hermitage",
-    "at": "asylum_path"
+    "at": "asylum_path",
+    "on": "world/hermitage/hermitage_set.blend",
+    "cam": [
+     -6.6,
+     -8.8,
+     1.75
+    ],
+    "target": [
+     -0.5,
+     -2.6,
+     1.2
+    ],
+    "marks": {
+     "@dushmanta": [
+      -4.7,
+      -6.6,
+      45.0,
+      -3.7,
+      -5.6
+     ]
+    },
+    "extras": [
+     [
+      -5.6,
+      -7.2,
+      45.0,
+      1.72,
+      "minister",
+      -4.6,
+      -6.2
+     ],
+     [
+      -5.3,
+      -7.6,
+      45.0,
+      1.7,
+      "priest",
+      -4.3,
+      -6.6
+     ],
+     [
+      -0.7,
+      1.05,
+      -90.0,
+      0.95,
+      "brahmana seated"
+     ],
+     [
+      0.7,
+      1.05,
+      -90.0,
+      0.95,
+      "brahmana seated"
+     ],
+     [
+      -1.7,
+      -0.7,
+      30.0,
+      0.95,
+      "brahmana seated"
+     ]
+    ]
    }
   },
   {
@@ -534,7 +722,28 @@
    },
    "blockout": {
     "set": "hermitage",
-    "at": "kanwa_hut"
+    "at": "kanwa_hut",
+    "on": "world/hermitage/hermitage_set.blend",
+    "cam": [
+     -1.6,
+     -8.2,
+     1.6
+    ],
+    "target": [
+     3.6,
+     -2.6,
+     1.3
+    ],
+    "marks": {
+     "@dushmanta": [
+      -0.4,
+      -5.2,
+      30.0,
+      1.0,
+      -4.4
+     ]
+    },
+    "extras": []
    }
   },
   {
@@ -595,7 +804,33 @@
    },
    "blockout": {
     "set": "hermitage",
-    "at": "kanwa_hut"
+    "at": "kanwa_hut",
+    "on": "world/hermitage/hermitage_set.blend",
+    "cam": [
+     0.2,
+     -6.4,
+     1.55
+    ],
+    "target": [
+     3.1,
+     -3.4,
+     1.45
+    ],
+    "marks": {
+     "@shakuntala": [
+      3.3,
+      -3.3,
+      215.0,
+      3.0,
+      -3.75
+     ],
+     "@dushmanta": [
+      1.5,
+      -3.75,
+      0.0
+     ]
+    },
+    "extras": []
    }
   },
   {
@@ -661,7 +896,31 @@
    },
    "blockout": {
     "set": "hermitage",
-    "at": "kanwa_hut"
+    "at": "kanwa_hut",
+    "on": "world/hermitage/hermitage_set.blend",
+    "cam": [
+     2.25,
+     -8.0,
+     1.5
+    ],
+    "target": [
+     2.25,
+     -3.75,
+     1.45
+    ],
+    "marks": {
+     "@dushmanta": [
+      1.5,
+      -3.75,
+      0.0
+     ],
+     "@shakuntala": [
+      3.0,
+      -3.75,
+      180.0
+     ]
+    },
+    "extras": []
    }
   },
   {
@@ -713,7 +972,31 @@
    },
    "blockout": {
     "set": "hermitage",
-    "at": "kanwa_hut"
+    "at": "kanwa_hut",
+    "on": "world/hermitage/hermitage_set.blend",
+    "cam": [
+     2.85,
+     -4.55,
+     1.72
+    ],
+    "target": [
+     1.5,
+     -3.75,
+     1.7
+    ],
+    "marks": {
+     "@dushmanta": [
+      1.5,
+      -3.75,
+      0.0
+     ],
+     "@shakuntala": [
+      3.0,
+      -3.75,
+      180.0
+     ]
+    },
+    "extras": []
    }
   },
   {
@@ -786,8 +1069,33 @@
    },
    "blockout": {
     "set": "hermitage",
-    "at": "kanwa_hut"
+    "at": "kanwa_hut",
+    "on": "world/hermitage/hermitage_set.blend",
+    "cam": [
+     1.6,
+     -7.6,
+     1.55
+    ],
+    "target": [
+     2.4,
+     -3.75,
+     1.45
+    ],
+    "marks": {
+     "@shakuntala": [
+      3.0,
+      -3.75,
+      180.0
+     ],
+     "@dushmanta": [
+      1.5,
+      -3.75,
+      0.0
+     ]
+    },
+    "extras": []
    }
   }
- ]
+ ],
+ "layout_status": "v1 2026-12-11: layout_sc02.py; scenes 08-09 on world/hermitage/hermitage_set.blend as Kanwa's asylum, scene 07 on proxy sets; see layout.md"
 }

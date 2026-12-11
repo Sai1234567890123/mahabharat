@@ -1,0 +1,43 @@
+{
+  "_doc": "Who may change which paths. Read by tools/lane_guard.py and the lane-guard GitHub Action. Guide: docs/TEAM_WORKFLOW.md. Only the L0 lane edits this file.",
+  "base": "main",
+  "append_only": ["studio/handoffs/"],
+  "lanes": {
+    "L0": {
+      "name": "Lead and integrator",
+      "account": "Claude Duet (API credits)",
+      "rest": true,
+      "allowed": [],
+      "exclude": [],
+      "focus": "Teaser assembly (task 6b), shared docs (STATUS, NEXT_TASKS, pipeline, repo-map, README), CI and lanes, folding handoff notes in, conflict fixes, reviewing the P lanes' PRs before sai merges."
+    },
+    "P1": {
+      "name": "Concept rebuild",
+      "account": "Claude Pro 1",
+      "allowed": ["studio/tools/blender/concept_rebuild/"],
+      "exclude": [],
+      "focus": "Was stream T1. Build and score the remaining concept-rebuild targets."
+    },
+    "P2": {
+      "name": "Worlds and assets",
+      "account": "Claude Pro 2",
+      "allowed": ["world/", "studio/assets/", "studio/fx/"],
+      "exclude": [],
+      "focus": "Was stream T2. Unbuilt worlds, India pack, FX library, Dwaraka water."
+    },
+    "P3": {
+      "name": "Series episodes and cast",
+      "account": "Claude Pro 3",
+      "allowed": ["studio/episodes/", "studio/cast/"],
+      "exclude": ["studio/episodes/ep01_arjuna_vs_karna/"],
+      "focus": "Was stream T3. Episode specs, scenes, passports, canon warnings. The teaser folder belongs to L0."
+    },
+    "P4": {
+      "name": "Production hub and QA",
+      "account": "Claude Pro 4",
+      "allowed": ["tools/", "studio/tools/moves_automation/", "docs/MASTER_PROGRESS_SHEET.md", "docs/QA_AUDIT_REPORT.md", "docs/NAVEEN_5090_RUNBOOK.md"],
+      "exclude": ["tools/lane_guard.py"],
+      "focus": "Was stream T4. QA suites and their failures, dashboard, progress sheets, move capture, 5090 render queue."
+    }
+  }
+}

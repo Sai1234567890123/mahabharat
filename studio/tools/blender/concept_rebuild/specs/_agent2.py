@@ -445,3 +445,39 @@ def haze_card(name, loc, size, color=(0.92, 0.95, 1.0), alpha=0.25, rot=(0, 0, 0
     o = k.plane(name, size[0], size[1], loc, m, rot=rot)
     o.visible_shadow = False
     return o
+
+
+# ------------------------------------------------------------------------------------------------- wave 4 helpers
+def cloud_bank(center, spread, n=14, r=(3, 8), m=None, seed=0, name="clouds", squash=0.6, disp=1.2):
+    """solid painted cloud masses: displaced lumpy spheres (cheap stand-in for volume clouds)"""
+    rnd = random.Random(seed)
+    P = []
+    for i in range(n):
+        p = Vector(center) + Vector([rnd.uniform(-s, s) for s in spread])
+        rr = rnd.uniform(*r)
+        s = k.sphere(f"{name}{i}", rr, p, m, seg=20, scale=(1.0, 0.8, squash))
+        P.append(s)
+    o = k.join(P, name)
+    k.displace(o, strength=disp, size=max(0.5, r[0] * 0.4), seed=seed)
+    return o
+
+
+def bolt(p0, p1, n=14, amp=0.6, width=0.12, color=(0.7, 0.9, 1.0), strength=30, seed=0, name="bolt", branches=3, up=(0, 1, 0)):
+    """jagged lightning bolt (emissive ribbon) with a few forks"""
+    rnd = random.Random(seed)
+    p0, p1 = Vector(p0), Vector(p1)
+    d = p1 - p0
+    side = d.cross(Vector(up)).normalized() if d.cross(Vector(up)).length > 1e-6 else Vector((1, 0, 0))
+    pts = [p0 + d * (i / n) + side * (rnd.uniform(-amp, amp) if 0 < i < n else 0) for i in range(n + 1)]
+    m = k.emission(name + "_m", color, strength)
+    P = [k.ribbon(name, pts, [width * (1 - 0.7 * i / n) + 0.005 for i in range(n + 1)], m, up=up)]
+    for b in range(branches):
+        j = rnd.randint(2, n - 3)
+        q0 = pts[j]
+        L = d.length * rnd.uniform(0.15, 0.35)
+        dd = (d.normalized() + side * rnd.uniform(-1.2, 1.2)).normalized()
+        q = [q0 + dd * (L * t / 5) + side * (rnd.uniform(-amp, amp) * 0.5 if t else 0) for t in range(6)]
+        P.append(k.ribbon(f"{name}_f{b}", q, [width * 0.5 * (1 - t / 6) + 0.003 for t in range(6)], m, up=up))
+    o = k.join(P, name)
+    o.visible_shadow = False
+    return o

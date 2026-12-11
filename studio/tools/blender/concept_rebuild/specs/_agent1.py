@@ -186,3 +186,229 @@ def open_rays(k, apex, target, n=12, length=60, spread=8.0, width=(0.5, 4.0), co
         o.visible_shadow = False
         out.append(o)
     return out
+
+
+# ------------------------------------------------------------------ wave 2 helpers (CON-0023..0029, REF-0007..0011)
+def bone_pt(h, names, end="head"):
+    """world position of the first pose bone found in names (head or tail)"""
+    import bpy
+    bpy.context.view_layer.update()
+    for n in names:
+        pb = h.pb.get(n) if hasattr(h.pb, "get") else None
+        if pb is not None:
+            return h.rig.matrix_world @ (pb.head if end == "head" else pb.tail)
+    return None
+
+
+def bird(k, loc, span, m, face=0.0, flap=0.3, pitch=0.0, bank=0.0, name="bird", feathers=0, tail=True):
+    """bird seen from any side: ellipsoid body, two swept tapered wings (flap = wingtip lift as fraction of span),
+    optional primary feather fingers. Flies along +Y before rotation (back to a camera at -Y)."""
+    s = span
+    P = [k.sphere(name + "_body", s * 0.07, (0, 0, 0), m, seg=12, scale=(0.8, 2.6, 0.8)),
+         k.sphere(name + "_head", s * 0.045, (0, s * 0.2, s * 0.02), m, seg=10)]
+    for sx in (-1, 1):
+        pts = [(sx * s * 0.04, 0.0, 0), (sx * s * 0.2, -s * 0.02, s * flap * 0.25), (sx * s * 0.36, -s * 0.06, s * flap * 0.6),
+               (sx * s * 0.5, -s * 0.14, s * flap)]
+        P.append(k.ribbon(name + f"_w{sx}", pts, [s * 0.26, s * 0.24, s * 0.18, s * 0.06], m, up=(0, 0, 1)))
+        for j in range(feathers):
+            a = j / max(1, feathers - 1)
+            p0 = Vector((sx * s * (0.36 + 0.12 * a), -s * (0.06 + 0.06 * a), s * flap * (0.6 + 0.4 * a)))
+            p1 = p0 + Vector((sx * s * 0.08, -s * (0.06 + 0.08 * a), s * flap * 0.1))
+            P.append(k.ribbon(name + f"_f{sx}{j}", [p0, p1], [s * 0.035, s * 0.008], m, up=(0, 0, 1)))
+    if tail:
+        P.append(k.ribbon(name + "_tail", [(0, -s * 0.15, 0), (0, -s * 0.3, -s * 0.01)], [s * 0.05, s * 0.14], m, up=(0, 0, 1)))
+    o = k.join(P, name)
+    o.location = loc
+    o.rotation_euler = (math.radians(pitch), math.radians(bank), math.radians(face))
+    return o
+
+
+def flock(k, center, spread, n, span=(0.6, 1.4), m=None, seed=0, name="flock", spiral=0.0, face_mode="random"):
+    """many small birds joined into one object; spiral>0 arranges them on a rising helix around center"""
+    rnd = random.Random(seed)
+    c = Vector(center)
+    B = []
+    for i in range(n):
+        if spiral:
+            t = i / n
+            a = t * spiral * 2 * math.pi + rnd.uniform(-0.3, 0.3)
+            r = spread[0] * (0.4 + 0.6 * rnd.random())
+            p = c + Vector((math.cos(a) * r, math.sin(a) * r * spread[1] / spread[0], (t - 0.5) * 2 * spread[2] + rnd.uniform(-1, 1)))
+            f = math.degrees(a) + 180
+        else:
+            p = c + Vector([rnd.uniform(-x, x) for x in spread])
+            f = rnd.uniform(0, 360)
+        B.append(bird(k, tuple(p), rnd.uniform(*span), m, face=f, flap=rnd.uniform(-0.15, 0.4), bank=rnd.uniform(-30, 30),
+                      name=f"{name}{i}", tail=False))
+    return k.join(B, name)
+
+
+def bolt(k, p0, p1, m, width=0.15, jag=0.12, segs=14, seed=0, branches=3, name="bolt", up=(0, 1, 0)):
+    """jagged lightning ribbon from p0 to p1 with a few forks"""
+    rnd = random.Random(seed)
+    p0, p1 = Vector(p0), Vector(p1)
+    L = (p1 - p0).length
+    def path(a, b, n, w):
+        pts = [a]
+        for i in range(1, n):
+            t = i / n
+            pts.append(a.lerp(b, t) + Vector([rnd.uniform(-1, 1) for _ in range(3)]) * (a - b).length * jag)
+        pts.append(b)
+        return pts, [w * (1 - 0.6 * i / n) for i in range(n + 1)]
+    pts, ws = path(p0, p1, segs, width)
+    out = [k.ribbon(name, pts, ws, m, up=up)]
+    for j in range(branches):
+        a = pts[rnd.randint(2, segs - 3)]
+        b = a + ((p1 - p0).normalized() + Vector([rnd.uniform(-1, 1) for _ in range(3)])).normalized() * L * rnd.uniform(0.15, 0.3)
+        bp, bw = path(a, b, 6, width * 0.5)
+        out.append(k.ribbon(name + f"_br{j}", bp, bw, m, up=up))
+    o = k.join(out, name)
+    o.visible_shadow = False
+    return o
+
+
+def cracks(k, center, n=9, r=3.0, m=None, z=0.012, seed=0, name="cracks", width=0.05, gen=3):
+    """spiderweb black-ink fissures: branching random walks out from center, flat on the ground"""
+    rnd = random.Random(seed)
+    c = Vector(center)
+    out = []
+    def walk(p, ang, L, w, g, idx):
+        pts, ws = [p.copy()], [w]
+        steps = 7
+        for i in range(steps):
+            ang += rnd.uniform(-0.45, 0.45)
+            p = p + Vector((math.cos(ang), math.sin(ang), 0)) * L / steps
+            pts.append(Vector((p.x, p.y, z))); ws.append(w * (1 - (i + 1) / (steps + 1)) + 0.004)
+            if g > 0 and rnd.random() < 0.25:
+                walk(p.copy(), ang + rnd.choice((-1, 1)) * rnd.uniform(0.5, 1.1), L * 0.5, ws[-1] * 0.8, g - 1, len(out))
+        out.append(k.ribbon(f"{name}{len(out)}", pts, ws, m, up=(0, 0, 1)))
+    for i in range(n):
+        a = 2 * math.pi * i / n + rnd.uniform(-0.25, 0.25)
+        walk(Vector((c.x, c.y, z)), a, r * rnd.uniform(0.6, 1.2), width, gen, i)
+    return k.join(out, name)
+
+
+def cloud_cards(k, center, spread, n, r=(4, 10), c1=(0.9, 0.6, 0.5), c2=(1.0, 0.85, 0.7), strength=0.6, seed=0,
+                name="clouds", squash=0.35, power=1.6):
+    """cheap cloud banks: flattened soft-glow spheres (no volume)"""
+    rnd = random.Random(seed)
+    out = []
+    for i in range(n):
+        p = Vector(center) + Vector([rnd.uniform(-x, x) for x in spread])
+        rr = rnd.uniform(*r)
+        t = rnd.random()
+        col = tuple(c1[j] * (1 - t) + c2[j] * t for j in range(3))
+        s = k.sphere(f"{name}{i}", rr, tuple(p), k.glow_falloff(f"{name}_m{i}", col, strength, power), seg=20,
+                     scale=(1.0, 1.0, squash))
+        s.visible_shadow = False
+        out.append(s)
+    return out
+
+
+def chakra(k, loc, r, m_gold, m_glow, face_to=None, name="chakra", spokes=12):
+    """Sudarshana discus: glowing rim + toothed blades + spokes, faced to face_to"""
+    P = [k.torus(name + "_rim", r, r * 0.07, (0, 0, 0), m_gold, rot=(90, 0, 0), seg=64, minor=8),
+         k.torus(name + "_glow", r * 1.08, r * 0.035, (0, 0, 0), m_glow, rot=(90, 0, 0), seg=64, minor=6),
+         k.cyl(name + "_hub", r * 0.18, r * 0.1, (0, 0, 0), m_gold, rot=(90, 0, 0), seg=16)]
+    for i in range(spokes):
+        a = 2 * math.pi * i / spokes
+        P.append(k.ribbon(name + f"_s{i}", [(0, 0, 0), (math.cos(a) * r, 0, math.sin(a) * r)], [r * 0.08, r * 0.04], m_gold,
+                          up=(0, 1, 0)))
+        b = a + math.pi / spokes
+        P.append(k.ribbon(name + f"_t{i}", [(math.cos(a) * r, 0, math.sin(a) * r), (math.cos(b) * r * 1.25, 0, math.sin(b) * r * 1.25)],
+                          [r * 0.1, 0.0], m_glow, up=(0, 1, 0)))
+    o = k.join(P, name)
+    o.location = loc
+    if face_to is not None:
+        o.rotation_euler = (Vector(face_to) - Vector(loc)).to_track_quat("-Y", "Z").to_euler()
+    return o
+
+
+def calf(k, loc, face=0.0, scale=1.0, name="calf"):
+    """small cream-and-brown spotted calf from primitives (no calf rig exists)"""
+    cream = k.mat_noise(name + "_cream", (0.85, 0.75, 0.6), (0.4, 0.22, 0.12), scale=3.5, rough=0.8, bump=0.05)
+    s = scale
+    brown = k.mat(name + "_brown", (0.28, 0.14, 0.07), 0.8)
+    P = [k.sphere(name + "_body", 0.26 * s, (0, 0, 0.62 * s), cream, seg=16, scale=(0.7, 1.5, 0.75)),
+         k.sphere(name + "_head", 0.13 * s, (0, -0.5 * s, 0.9 * s), cream, seg=12, scale=(0.8, 1.25, 0.85)),
+         k.cyl(name + "_neck", 0.09 * s, 0.32 * s, (0, -0.28 * s, 0.62 * s), cream, rot=(-50, 0, 0), seg=10)]
+    for j, (x, y, z, r) in enumerate(((0.12, 0.1, 0.7, 0.09), (-0.1, -0.15, 0.66, 0.08), (0.05, 0.3, 0.6, 0.07))):
+        P.append(k.sphere(name + f"_spot{j}", r * s, (x * s, y * s, z * s), brown, seg=10, scale=(0.9, 1.3, 0.9)))
+    for sx in (-1, 1):
+        for sy in (-1, 1):
+            P.append(k.cyl(name + f"_leg{sx}{sy}", 0.032 * s, 0.5 * s, (sx * 0.1 * s, sy * 0.25 * s, 0.0), cream, seg=8,
+                           r2=0.026 * s))
+            P.append(k.cyl(name + f"_hoof{sx}{sy}", 0.034 * s, 0.05 * s, (sx * 0.1 * s, sy * 0.25 * s, 0.0), brown, seg=8))
+        P.append(k.sphere(name + f"_ear{sx}", 0.05 * s, (sx * 0.12 * s, -0.47 * s, 0.98 * s), brown, seg=8, scale=(1.6, 0.4, 0.6)))
+    P.append(k.cyl(name + "_tail", 0.015 * s, 0.35 * s, (0, 0.36 * s, 0.7 * s), cream, rot=(160, 0, 0), seg=6))
+    o = k.join(P, name)
+    o.location = loc
+    o.rotation_euler = (0, 0, math.radians(face))
+    return o
+
+
+def sunset_causeway(k, length=60, width=1.6, seed=0, sun_elev=4.0, clouds=True):
+    """golden-hour Yamuna: mirror-still river, narrow weathered stone causeway along +Y from y=-10, low sun ahead,
+    violet-gold cloud banks. Returns dict of tagged object lists."""
+    import bpy
+    rnd = random.Random(seed)
+    sd = Vector((0.05, 1.0, math.tan(math.radians(sun_elev)))).normalized()
+    k.world_sky(zenith=(0.16, 0.12, 0.3), horizon=(1.0, 0.55, 0.22), ground=(0.3, 0.15, 0.1), strength=1.1, sun_dir=sd,
+                sun_color=(1.0, 0.7, 0.35), sun_glow=5.0, glow_size=0.012)
+    k.sun(azimuth=178, elevation=sun_elev + 2, color=(1.0, 0.62, 0.3), strength=4.0)
+    k.light("AREA", (0, -30, 15), color=(0.55, 0.45, 0.7), energy=6e3, size=25, target=(0, 0, 0))   # soft violet sky fill
+    out = {"water": [], "causeway": [], "clouds": []}
+    water = k.mat("river", (0.05, 0.035, 0.03), 0.015, spec=0.6)
+    out["water"].append(k.plane("river", 800, 800, (0, 100, 0), water))
+    stone = k.mat_noise("causeway_stone", (0.42, 0.33, 0.24), (0.62, 0.5, 0.36), scale=3, rough=0.85, bump=0.5)
+    moss = k.mat_noise("causeway_moss", (0.12, 0.14, 0.06), (0.3, 0.28, 0.14), scale=5, rough=0.9, bump=0.5)
+    y = -10.0
+    i = 0
+    while y < length:
+        L = rnd.uniform(0.7, 1.2)
+        b = k.box(f"slab{i}", (width + rnd.uniform(-0.1, 0.1), L - 0.04, 0.25), (rnd.uniform(-0.03, 0.03), y + L / 2, 0.3),
+                  stone, rot=(rnd.uniform(-1, 1), rnd.uniform(-1.5, 1.5), rnd.uniform(-2, 2)))
+        out["causeway"].append(b)
+        if i % 3 == 0:
+            for sx in (-1, 1):
+                out["causeway"].append(k.box(f"pier{i}{sx}", (0.35, 0.5, 0.6), (sx * (width / 2 - 0.1), y + L / 2, -0.15),
+                                             moss))
+        y += L
+        i += 1
+    if clouds:
+        out["clouds"] += cloud_cards(k, (0, 300, 55), (260, 60, 30), 40, r=(15, 35), c1=(0.45, 0.22, 0.5),
+                                     c2=(1.0, 0.6, 0.3), strength=1.2, seed=seed + 3, squash=0.3, power=3.0)
+    # far tree line on the banks
+    bank = k.mat("far_bank", (0.08, 0.05, 0.06), 0.9)
+    for sx in (-1, 1):
+        for j in range(14):
+            x = sx * rnd.uniform(25, 200)
+            rr = rnd.uniform(4, 9)
+            out["causeway"].append(k.sphere(f"bank_tree{sx}{j}", rr, (x, rnd.uniform(205, 235), rr * 0.6), bank,
+                                            seg=12, scale=(1.6, 1, 0.8)))
+        out["causeway"].append(k.box(f"bank{sx}", (190, 40, 1.2), (sx * 112, 220, 0.3), bank))
+    return out
+
+
+def garuda(k, loc, span=14.0, face=0.0, pitch=20.0, bank=0.0, flap=0.25, name="garuda"):
+    """colossal eagle Garuda from primitives: espresso feathers, layered primaries with backlit amber (fake SSS) edges,
+    gold crown and collar. Flies along +Y (back to a camera at -Y). No Garuda rig exists."""
+    s = span
+    dark = k.mat_noise(name + "_feather", (0.035, 0.022, 0.014), (0.11, 0.07, 0.04), scale=8, rough=0.7, bump=0.4)
+    edge = k.mat(name + "_edge", (0.35, 0.16, 0.05), 0.6, emit=(1.0, 0.45, 0.15), emit_strength=1.2)
+    gold = k.mat(name + "_gold", (0.9, 0.62, 0.2), 0.3, metal=1.0)
+    P = [bird(k, (0, 0, 0), s, dark, flap=flap, name=name + "_core", feathers=0, tail=True)]
+    for sx in (-1, 1):
+        for j in range(9):
+            a = j / 8
+            p0 = Vector((sx * s * (0.18 + 0.32 * a), -s * (0.02 + 0.12 * a ** 2), s * flap * (0.25 + 0.75 * a)))
+            L = s * (0.1 + 0.07 * a)
+            p1 = p0 + Vector((sx * L * (0.3 + 0.6 * a), -L, s * flap * 0.05))
+            P.append(k.ribbon(name + f"_pf{sx}{j}", [p0, p0.lerp(p1, 0.6), p1], [s * 0.045, s * 0.04, s * 0.012],
+                              edge if j % 2 else dark, up=(0, 0, 1)))
+    P.append(k.torus(name + "_collar", s * 0.06, s * 0.008, (0, s * 0.14, s * 0.01), gold, rot=(80, 0, 0), seg=32, minor=6))
+    P.append(k.cyl(name + "_crown", s * 0.022, s * 0.05, (0, s * 0.2, s * 0.05), gold, seg=10, r2=s * 0.004))
+    o = k.join(P, name)
+    o.location = loc
+    o.rotation_euler = (math.radians(pitch), math.radians(bank), math.radians(face))
+    return o

@@ -430,3 +430,61 @@ def beam(k, name, p0, p1, r0, r1, m, seg=16):
     o.rotation_euler = d.to_track_quat("Z", "Y").to_euler()
     o.visible_shadow = False
     return o
+
+
+# ----------------------------------------------------------------------------------------------- wave 5 helpers
+def clay_wipe(k, a=1.0, b=0.6, c=0.8, clay=(0.78, 0.78, 0.76), seam=(1.0, 1.0, 1.0), seam_w=0.004, skip=()):
+    """diagonal before/after wipe in screen space: where a*x + b*y > c (window coords 0..1) every material turns into a
+    matte clay diffuse (Detail-Lighting pass); a thin emissive seam marks the wipe line"""
+    for m in list(bpy.data.materials):
+        if not m.node_tree or m.name in skip:
+            continue
+        nt = m.node_tree
+        outs = [n for n in nt.nodes if n.type == "OUTPUT_MATERIAL"]
+        if not outs or not outs[0].inputs["Surface"].links:
+            continue
+        o = outs[0]
+        src = o.inputs["Surface"].links[0].from_socket
+        tc = nt.nodes.new("ShaderNodeTexCoord")
+        sep = nt.nodes.new("ShaderNodeSeparateXYZ")
+        nt.links.new(tc.outputs["Window"], sep.inputs[0])
+        f = nt.nodes.new("ShaderNodeMath"); f.operation = "MULTIPLY_ADD"
+        nt.links.new(sep.outputs["X"], f.inputs[0]); f.inputs[1].default_value = a
+        f2 = nt.nodes.new("ShaderNodeMath"); f2.operation = "MULTIPLY"
+        nt.links.new(sep.outputs["Y"], f2.inputs[0]); f2.inputs[1].default_value = b
+        nt.links.new(f2.outputs[0], f.inputs[2])
+        gt = nt.nodes.new("ShaderNodeMath"); gt.operation = "GREATER_THAN"
+        nt.links.new(f.outputs[0], gt.inputs[0]); gt.inputs[1].default_value = c
+        cl = nt.nodes.new("ShaderNodeBsdfDiffuse"); cl.inputs["Color"].default_value = (*clay, 1)
+        mix = nt.nodes.new("ShaderNodeMixShader")
+        nt.links.new(gt.outputs[0], mix.inputs[0]); nt.links.new(src, mix.inputs[1]); nt.links.new(cl.outputs[0], mix.inputs[2])
+        sub = nt.nodes.new("ShaderNodeMath"); sub.operation = "SUBTRACT"
+        nt.links.new(f.outputs[0], sub.inputs[0]); sub.inputs[1].default_value = c
+        ab = nt.nodes.new("ShaderNodeMath"); ab.operation = "ABSOLUTE"; nt.links.new(sub.outputs[0], ab.inputs[0])
+        lt = nt.nodes.new("ShaderNodeMath"); lt.operation = "LESS_THAN"; nt.links.new(ab.outputs[0], lt.inputs[0])
+        lt.inputs[1].default_value = seam_w
+        em = nt.nodes.new("ShaderNodeEmission"); em.inputs["Color"].default_value = (*seam, 1); em.inputs["Strength"].default_value = 4
+        mix2 = nt.nodes.new("ShaderNodeMixShader")
+        nt.links.new(lt.outputs[0], mix2.inputs[0]); nt.links.new(mix.outputs[0], mix2.inputs[1]); nt.links.new(em.outputs[0], mix2.inputs[2])
+        nt.links.new(mix2.outputs[0], o.inputs["Surface"])
+
+
+def bracket(k, name, center, size, cam_loc, m, w=0.04):
+    """green tracker gizmo: four corner brackets + a centre cross, facing cam_loc"""
+    c = Vector(center)
+    d = (Vector(cam_loc) - c).normalized()
+    right = d.cross(Vector((0, 0, 1))).normalized()
+    up = right.cross(d).normalized()
+    parts = []
+    s = size / 2
+    L = size * 0.3
+    for sx in (-1, 1):
+        for sz in (-1, 1):
+            p = c + right * sx * s + up * sz * s
+            parts.append(k.ribbon(f"{name}_h{sx}{sz}", [p, p - right * sx * L], [w, w], m, up=d))
+            parts.append(k.ribbon(f"{name}_v{sx}{sz}", [p, p - up * sz * L], [w, w], m, up=d))
+    parts.append(k.ribbon(f"{name}_c1", [c - right * L * 0.4, c + right * L * 0.4], [w, w], m, up=d))
+    parts.append(k.ribbon(f"{name}_c2", [c - up * L * 0.4, c + up * L * 0.4], [w, w], m, up=d))
+    o = k.join(parts, name)
+    o.visible_shadow = False
+    return o

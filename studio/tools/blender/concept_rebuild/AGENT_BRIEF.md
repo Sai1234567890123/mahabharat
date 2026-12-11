@@ -97,3 +97,16 @@ research text and its original, then score it. 722 targets: 392 concepts (CON-xx
 
 ## Final message to the lead (short)
 Per target: id, auto pass x/y, vs_target_cell (and old_vs_reel), one line on what still differs. Then kit bugs.
+
+## Traps found in wave 6 (11 Dec)
+- `k.cyl` puts `loc` at the base, growing up +Z. `k.tree` returns a tuple (tag its first object). `k.grass` and
+  `k.city_blocks` take a 2-tuple centre. `k.bow` puts the grip 0.18*h from `loc` along local X.
+- `k.displace` adds a level-1 Subdivision that shrinks a plain `k.box`: use it on dense meshes only.
+- `kit(..., m=)` re-skins the whole mesh (the war elephant loses its gold howdah).
+- `k.hero` scales after its view-layer update: call `bpy.context.view_layer.update()` before `head_point()`.
+- `moves.arm` mirrors x for the right arm (positive x = outward on both arms).
+- check.py regions: `bottom` and `lower_third` exist, `lower_half` does not. A multi-tag item applies `min` per tag.
+- An AREA light in view renders as a black square; a dome sphere around the scene blocks the world light.
+- Bloom + posterize bands big glows into rainbow rings in anime style.
+- Wait on a build by PID (`kill -0`), not `pgrep -f "build.py X"` (it matches itself).
+- The 4-core, 15 GB box OOM-killed builds with 5 agents; keep one rigged hero per scene and 2 render slots.

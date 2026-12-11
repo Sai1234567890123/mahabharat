@@ -221,3 +221,79 @@ def mushroom(k, loc, s=1.0, cap=None, stem=None, name="shroom"):
     x, y, z = loc
     return [k.cyl(name + "_st", 0.05 * s, 0.28 * s, (x, y, z + 0.14 * s), stem, seg=8),
             k.sphere(name + "_cap", 0.16 * s, (x, y, z + 0.28 * s), cap, seg=12, scale=(1, 1, 0.55))]
+
+
+# ----------------------------------------------------------------------------------------------- wave 5 helpers
+def noise_emission_mat(name, c1, c2, strength=2.0, scale=2.0, alpha=1.0, detail=8.0, lo=0.35, hi=0.75):
+    """emissive cloudy noise (nebula plates, cosmic body): noise -> ramp(c1..c2) -> emission, mixed with transparency
+    by the same noise when alpha < 1"""
+    import bpy
+    m = bpy.data.materials.new(name)
+    m.use_nodes = True
+    nt = m.node_tree
+    nt.nodes.clear()
+    out = nt.nodes.new("ShaderNodeOutputMaterial")
+    nz = nt.nodes.new("ShaderNodeTexNoise")
+    nz.inputs["Scale"].default_value = scale
+    nz.inputs["Detail"].default_value = detail
+    rp = nt.nodes.new("ShaderNodeValToRGB")
+    e = rp.color_ramp.elements
+    e[0].position, e[0].color = lo, (*c1, 1)
+    e[1].position, e[1].color = hi, (*c2, 1)
+    nt.links.new(nz.outputs["Fac"], rp.inputs["Fac"])
+    em = nt.nodes.new("ShaderNodeEmission")
+    em.inputs["Strength"].default_value = strength
+    nt.links.new(rp.outputs["Color"], em.inputs["Color"])
+    if alpha >= 1.0:
+        nt.links.new(em.outputs[0], out.inputs[0])
+        return m
+    tr = nt.nodes.new("ShaderNodeBsdfTransparent")
+    mx = nt.nodes.new("ShaderNodeMixShader")
+    mr = nt.nodes.new("ShaderNodeMapRange")
+    mr.inputs["From Min"].default_value = lo - 0.1
+    mr.inputs["From Max"].default_value = hi + 0.1
+    mr.inputs["To Max"].default_value = alpha
+    nt.links.new(nz.outputs["Fac"], mr.inputs["Value"])
+    nt.links.new(mr.outputs["Result"], mx.inputs["Fac"])
+    nt.links.new(tr.outputs[0], mx.inputs[1])
+    nt.links.new(em.outputs[0], mx.inputs[2])
+    nt.links.new(mx.outputs[0], out.inputs[0])
+    return m
+
+
+def checker_mat(name, c1, c2, scale=10.0, rough=0.8):
+    """flat checkerboard (animation test course)"""
+    import bpy
+    m = bpy.data.materials.new(name)
+    m.use_nodes = True
+    nt = m.node_tree
+    b = nt.nodes["Principled BSDF"]
+    b.inputs["Roughness"].default_value = rough
+    ck = nt.nodes.new("ShaderNodeTexChecker")
+    ck.inputs["Scale"].default_value = scale
+    ck.inputs["Color1"].default_value = (*c1, 1)
+    ck.inputs["Color2"].default_value = (*c2, 1)
+    nt.links.new(ck.outputs["Color"], b.inputs["Base Color"])
+    return m
+
+
+def feather_wing(k, root, side, span=3.0, m=None, n=11, seed=0, tatter=0.3, name="wing", a0=-25, a1=75):
+    """tattered feathered wing: a fan of long tapered feather ribbons from root, spreading outward (side=+1 -> +X) and
+    up/back; random feathers shortened or missing (tatter)"""
+    import random
+    from mathutils import Vector
+    rnd = random.Random(seed)
+    root = Vector(root)
+    P = []
+    for i in range(n):
+        t = i / (n - 1)
+        a = math.radians(a0 + (a1 - a0) * t)             # from drooping outward to raised high
+        L = span * (0.5 + 0.5 * t ** 0.7)
+        if rnd.random() < tatter:
+            L *= rnd.uniform(0.45, 0.8)
+        d = Vector((side * math.cos(a), 0.45, math.sin(a))).normalized()
+        base = root + Vector((side * 0.15 * t, 0.05 * t, 0.25 * t))
+        pts = [base + d * L * s + Vector((0, 0.15 * s * s, -0.12 * s * s)) for s in (0, 0.3, 0.65, 1.0)]
+        P.append(k.ribbon(f"{name}{side}_{i}", pts, [w * span / 3.0 for w in (0.35, 0.55, 0.45, 0.04)], m, up=(0, 1, 0.2)))
+    o = k.join(P, f"{name}{side}")
+    return o

@@ -1,11 +1,11 @@
 {
  "world": "Panchala",
- "built_utc": "2026-12-11T07:06:07Z",
- "build_s": 215.7,
- "kit_pieces": 48,
- "instances": 1619,
- "unique_tris": 208006,
- "scene_tris": 2294498,
+ "built_utc": "2026-12-11T07:40:37Z",
+ "build_s": 159.6,
+ "kit_pieces": 53,
+ "instances": 2267,
+ "unique_tris": 208782,
+ "scene_tris": 2685158,
  "pieces": [
   {
    "tris": 96800,
@@ -38,7 +38,7 @@
    "instances": 1
   },
   {
-   "tris": 1636,
+   "tris": 1744,
    "size_m": [
     112.0,
     112.0,
@@ -91,17 +91,17 @@
    "instances": 1
   },
   {
-   "tris": 1336,
+   "tris": 1412,
    "size_m": [
     5.74,
     5.73,
-    3.42
+    1.42
    ],
    "materials": [
     "MAT_Gold",
     "MAT_Red"
    ],
-   "notes": "revolving wheel (pivot at hub; rotate about Z)",
+   "notes": "revolving wheel (pivot at hub; rotate about Z), fish post on the rim at local +X",
    "name": "target_wheel",
    "mesh": "SM_target_wheel",
    "instances": 1
@@ -118,7 +118,7 @@
     "MAT_Gold",
     "MAT_Red"
    ],
-   "notes": "golden fish mark (pivot under belly)",
+   "notes": "golden fish mark (pivot under belly), mounted on the wheel rim so it circles as the wheel turns",
    "name": "target_fish",
    "mesh": "SM_target_fish",
    "instances": 1
@@ -438,7 +438,7 @@
    "notes": "kadamba",
    "name": "kadamba_0",
    "mesh": "SM_kadamba_0",
-   "instances": 92
+   "instances": 138
   },
   {
    "tris": 1500,
@@ -454,7 +454,7 @@
    "notes": "broadleaf",
    "name": "tree_0",
    "mesh": "SM_tree_0",
-   "instances": 76
+   "instances": 99
   },
   {
    "tris": 1300,
@@ -471,7 +471,7 @@
    "notes": "kadamba",
    "name": "kadamba_1",
    "mesh": "SM_kadamba_1",
-   "instances": 111
+   "instances": 144
   },
   {
    "tris": 1500,
@@ -487,7 +487,7 @@
    "notes": "broadleaf",
    "name": "tree_1",
    "mesh": "SM_tree_1",
-   "instances": 67
+   "instances": 104
   },
   {
    "tris": 1300,
@@ -504,7 +504,7 @@
    "notes": "kadamba",
    "name": "kadamba_2",
    "mesh": "SM_kadamba_2",
-   "instances": 107
+   "instances": 129
   },
   {
    "tris": 1500,
@@ -520,7 +520,7 @@
    "notes": "broadleaf",
    "name": "tree_2",
    "mesh": "SM_tree_2",
-   "instances": 70
+   "instances": 95
   },
   {
    "tris": 1718,
@@ -742,7 +742,7 @@
    "notes": "town house variant (shared Mathura generator)",
    "name": "house_0",
    "mesh": "SM_house_0",
-   "instances": 90
+   "instances": 101
   },
   {
    "tris": 724,
@@ -760,7 +760,7 @@
    "notes": "town house variant (shared Mathura generator)",
    "name": "house_1",
    "mesh": "SM_house_1",
-   "instances": 100
+   "instances": 111
   },
   {
    "tris": 1654,
@@ -780,7 +780,7 @@
    "notes": "town house variant (shared Mathura generator)",
    "name": "house_2",
    "mesh": "SM_house_2",
-   "instances": 98
+   "instances": 113
   },
   {
    "tris": 1276,
@@ -799,7 +799,7 @@
    "notes": "town house variant (shared Mathura generator)",
    "name": "house_3",
    "mesh": "SM_house_3",
-   "instances": 113
+   "instances": 119
   },
   {
    "tris": 836,
@@ -818,7 +818,7 @@
    "notes": "town house variant (shared Mathura generator)",
    "name": "house_4",
    "mesh": "SM_house_4",
-   "instances": 95
+   "instances": 103
   },
   {
    "tris": 1206,
@@ -837,14 +837,98 @@
    "notes": "town house variant (shared Mathura generator)",
    "name": "house_5",
    "mesh": "SM_house_5",
-   "instances": 92
+   "instances": 111
+  },
+  {
+   "tris": 26,
+   "size_m": [
+    40.4,
+    15.2,
+    0.8
+   ],
+   "materials": [
+    "MAT_Sandstone",
+    "MAT_Water"
+   ],
+   "notes": "40 m of city moat with sandstone kerbs",
+   "name": "city_moat_seg",
+   "mesh": "SM_city_moat_seg",
+   "instances": 64
+  },
+  {
+   "tris": 26,
+   "size_m": [
+    15.4,
+    15.4,
+    0.8
+   ],
+   "materials": [
+    "MAT_Sandstone",
+    "MAT_Water"
+   ],
+   "notes": "moat corner square",
+   "name": "city_moat_corner",
+   "mesh": "SM_city_moat_corner",
+   "instances": 4
+  },
+  {
+   "tris": 180,
+   "size_m": [
+    60.6,
+    36.6,
+    0.44
+   ],
+   "materials": [
+    "MAT_Earth",
+    "MAT_Grass",
+    "MAT_Reed",
+    "MAT_Thatch"
+   ],
+   "notes": "cultivated plot: crop strips and bunds",
+   "name": "field_0",
+   "mesh": "SM_field_0",
+   "instances": 97
+  },
+  {
+   "tris": 180,
+   "size_m": [
+    60.6,
+    36.6,
+    0.44
+   ],
+   "materials": [
+    "MAT_Earth",
+    "MAT_Reed",
+    "MAT_Thatch"
+   ],
+   "notes": "cultivated plot: crop strips and bunds",
+   "name": "field_1",
+   "mesh": "SM_field_1",
+   "instances": 105
+  },
+  {
+   "tris": 180,
+   "size_m": [
+    60.6,
+    36.6,
+    0.44
+   ],
+   "materials": [
+    "MAT_Earth",
+    "MAT_Grass",
+    "MAT_Reed"
+   ],
+   "notes": "cultivated plot: crop strips and bunds",
+   "name": "field_2",
+   "mesh": "SM_field_2",
+   "instances": 122
   },
   {
    "tris": 404,
    "size_m": [
     6.68,
-    6.75,
-    14.18
+    6.74,
+    14.29
    ],
    "materials": [
     "MAT_Bark",
@@ -853,14 +937,14 @@
    "notes": "tal palm",
    "name": "palm",
    "mesh": "SM_palm",
-   "instances": 54
+   "instances": 60
   },
   {
    "tris": 2484,
    "size_m": [
-    33.39,
-    30.3,
-    23.18
+    30.55,
+    30.34,
+    23.75
    ],
    "materials": [
     "MAT_Bark",
@@ -869,14 +953,14 @@
    "notes": "banyan",
    "name": "banyan",
    "mesh": "SM_banyan",
-   "instances": 65
+   "instances": 59
   },
   {
    "tris": 720,
    "size_m": [
-    4.58,
-    5.25,
-    2.26
+    8.07,
+    4.74,
+    2.2
    ],
    "materials": [
     "MAT_Reed"
@@ -907,8 +991,8 @@
   {
    "name": "wide",
    "file": "renders/Panchala_wide.jpg",
-   "seconds": 369.7,
-   "samples": 32,
+   "seconds": 233.0,
+   "samples": 24,
    "res": [
     1280,
     720
@@ -917,7 +1001,7 @@
   {
    "name": "under_fish",
    "file": "renders/Panchala_under_fish.jpg",
-   "seconds": 55.2,
+   "seconds": 50.8,
    "samples": 24,
    "res": [
     1280,
@@ -927,7 +1011,7 @@
   {
    "name": "city",
    "file": "renders/Panchala_city.jpg",
-   "seconds": 158.4,
+   "seconds": 157.4,
    "samples": 24,
    "res": [
     1280,

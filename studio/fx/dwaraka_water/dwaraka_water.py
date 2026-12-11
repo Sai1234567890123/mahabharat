@@ -57,7 +57,7 @@ TIMELINE = {
     "Bore Height": [(1, 0.0), (40, 5.0), (120, 15.0), (158, 17.0), (185, 8.0), (240, 4.0)],
     # crest = the breaking hump riding on the front
     "Crest Height": [(1, 0.0), (40, 8.0), (110, 26.0), (140, 34.0), (175, 15.0), (240, 5.0)],
-    "Lean": [(1, 0.0), (90, 9.0), (140, 18.0), (200, 5.0)],
+    "Lean": [(1, 0.0), (90, 8.0), (140, 14.0), (200, 5.0)],
     # flood water inside the walls (absolute Z; the island ground is ~5 m, walls 18 m, palaces 14-36 m)
     "Flood Level": [(1, -2.0), (138, 2.0), (150, 9.0), (165, 19.0), (200, 25.0), (240, 31.0)],
     # wave of spilled water travelling through the streets after overtopping
@@ -81,6 +81,8 @@ def parse():
     ap.add_argument("--preview-res", default="480x270")
     ap.add_argument("--preview-step", type=int, default=2)
     ap.add_argument("--preview-samples", type=int, default=8)
+    ap.add_argument("--preview-range", default="", help="A-B: only render preview frames in this range (chunked runs; "
+                    "frames already in the work folder are skipped, the MP4 is written once all exist)")
     ap.add_argument("--threads", type=int, default=2)
     ap.add_argument("--sheet-only", action="store_true",
                     help="only (re)build the contact sheet / MP4 from frames already in the work folder")
@@ -273,7 +275,9 @@ def build_surge_group():
     z_out = nb.add(nb.add(I["Sea Level"], chop), nb.add(bore, crest))
     # inside the ring the ocean is kept just under the flood surface (no curtain at the wall once it is drowned)
     # ... except the breaking crest, which rolls on over the wall and through the streets as a wall of whitewater
-    z_in = nb.mn(z_out, nb.add(nb.sub(I["Flood Level"], 0.6), nb.mul(crest, 0.8)))
+    # (only the front ~50 m of it: behind that the flood surface takes over)
+    roll = nb.maprange(s, nb.mul(fw, -0.6), nb.mul(fw, -0.1), 0.0, 1.0)
+    z_in = nb.mn(z_out, nb.add(nb.sub(I["Flood Level"], 0.6), nb.mul(nb.mul(crest, 0.8), roll)))
     z = nb.mix(inside, z_out, z_in)
     lipm = nb.vmath("SCALE", lipv)
     nb.link(nb.sub(1.0, inside), lipm.node.inputs["Scale"])
@@ -287,7 +291,9 @@ def build_surge_group():
     stream = nb.noise(nb.comb(nb.mul(d, 0.02), nb.mul(along, 0.004), nb.mul(I["Time"], 0.2)), 3.0, detail=5.0)
     churn = nb.mul(bore01, nb.mul(nb.maprange(s, nb.mul(fw, -6.0), 0.0, 0.25, 1.0), stream))
     foam = nb.math("MAXIMUM", nb.mul(nb.math("POWER", crest01, 1.4), nb.math("MINIMUM", brk, 1.0)), churn, clamp=True)
-    foam = nb.math("MAXIMUM", foam, nb.mul(inside, nb.maprange(crest01, 0.05, 0.4, 0.0, 1.0)), clamp=True)
+    foam = nb.mul(foam, nb.sub(1.0, nb.mul(inside, 0.65)))     # behind the front inside the walls: flood foam rules
+    foam = nb.math("MAXIMUM", foam, nb.mul(nb.mul(inside, nb.maprange(crest01, 0.55, 0.95, 0.0, 1.0)),
+                                           nb.maprange(stream, 0.42, 0.62, 0.0, 1.0)), clamp=True)
     # cascade: water pouring over the fort ring is all whitewater
     ring = nb.maprange(nb.math("ABSOLUTE", nb.sub(rdist, I["Fort Radius"])), 14.0, 2.0, 0.0, 1.0)
     foam = nb.math("MAXIMUM", foam, nb.mul(ring, nb.math("GREATER_THAN", I["Flood Level"], 4.0)), clamp=True)
@@ -311,11 +317,11 @@ def build_surge_group():
     crest_peak = nb.math("POWER", crest_on, 8.0)
     for label, dens_field, seed, rmin, rmax, hmul, spread, mat in (
             # fine droplets off the breaking lip
-            ("drops", nb.mul(crest_peak, nb.mul(I["Spray Density"], 0.35)), 3, 0.10, 0.30, 0.5, 4.0, "Spray Material"),
+            ("drops", nb.mul(crest_peak, nb.mul(I["Spray Density"], 0.2)), 3, 0.10, 0.30, 0.5, 4.0, "Spray Material"),
             # big soft mist puffs riding the crest
             ("mist", nb.mul(crest_top, nb.mul(I["Spray Density"], 0.07)), 5, 10.0, 22.0, 0.3, 10.0, "Mist Material"),
             # wall impact: a tall burst of droplets and mist where the front meets the fort ring
-            ("wall_drops", nb.mul(wall_hit, nb.mul(I["Spray Density"], 0.9)), 7, 0.08, 0.25, 1.7, 14.0, "Spray Material"),
+            ("wall_drops", nb.mul(wall_hit, nb.mul(I["Spray Density"], 0.45)), 7, 0.08, 0.25, 1.7, 14.0, "Spray Material"),
             ("wall_mist", nb.mul(wall_hit, nb.mul(I["Spray Density"], 0.2)), 9, 12.0, 28.0, 1.0, 24.0, "Mist Material")):
         dist = nb.node("GeometryNodeDistributePointsOnFaces", distribute_method="RANDOM")
         nb.link(geo, dist.inputs["Mesh"])
@@ -402,7 +408,8 @@ def build_flood_group():
     geo = setp.outputs[0]
     streak = nb.noise(nb.comb(nb.mul(d, 0.03), nb.mul(nb.vmath("DOT_PRODUCT", flat, nb.comb(0, 1, 0), out=1), 0.008), nb.mul(t, 0.3)),
                       2.5, detail=6.0, distortion=0.6)
-    foam = nb.math("MAXIMUM", nb.mul(hump, 0.9), nb.maprange(streak, 0.45, 0.7, 0.0, 0.85), clamp=True)
+    foam = nb.math("MAXIMUM", nb.mul(nb.mul(hump, 0.85), nb.maprange(streak, 0.32, 0.62, 0.1, 1.0)),
+                   nb.maprange(streak, 0.45, 0.7, 0.0, 0.85), clamp=True)
     cf = contact_foam(nb, geo, 7.0)
     foam = nb.math("MAXIMUM", foam, nb.mul(cf, nb.maprange(streak, 0.2, 0.6, 0.45, 1.0)), clamp=True)
     rdist = nb.vmath("DISTANCE", flat, nb.comb(0.0, FORT_C.y, 0.0), out=1)
@@ -538,10 +545,21 @@ def water_material():
     fb.inputs["Strength"].default_value = 0.6
     nb.link(cells.outputs["Distance"], fb.inputs["Height"])
     nb.link(fb.outputs[0], f.inputs["Normal"])
+    # aerated whitewater scatters light through itself: backlit foam glows warm instead of going grey
+    ftr = nb.node("ShaderNodeBsdfTranslucent")
+    ftr.inputs["Color"].default_value = (0.95, 0.82, 0.62, 1)
+    fem = nb.node("ShaderNodeEmission")
+    fem.inputs["Color"].default_value = (0.78, 0.76, 0.72, 1)
+    fem.inputs["Strength"].default_value = 0.07
+    fmix = nb.node("ShaderNodeMixShader")
+    fmix.inputs[0].default_value = 0.3
+    nb.link(f.outputs[0], fmix.inputs[1]); nb.link(ftr.outputs[0], fmix.inputs[2])
+    fadd = nb.node("ShaderNodeAddShader")
+    nb.link(fmix.outputs[0], fadd.inputs[0]); nb.link(fem.outputs[0], fadd.inputs[1])
     mixf = nb.node("ShaderNodeMixShader")
     nb.link(fmask, mixf.inputs[0])
     nb.link(w.outputs[0], mixf.inputs[1])
-    nb.link(f.outputs[0], mixf.inputs[2])
+    nb.link(fadd.outputs[0], mixf.inputs[2])
     haze_mix(nb, mixf.outputs[0], out)
     return m
 
@@ -1055,10 +1073,12 @@ def main():
         return
     w, h = (int(v) for v in args.res.split("x"))
     N = args.frames
-    if args.keys:
+    if args.keys and args.keys != "none":
         keys = [int(k) for k in args.keys.split(",")]
     else:
         keys = sorted({max(1, min(N, round(k * N / 240.0))) for k in DEFAULT_KEYS_240})
+    if args.keys == "none":
+        keys = []
     setup_render(sc, w, h, args.samples, args.threads)
     frames_dir = os.path.join(work, "frames")
     os.makedirs(frames_dir, exist_ok=True)
@@ -1077,7 +1097,12 @@ def main():
         pdir = os.path.join(work, "preview")
         os.makedirs(pdir, exist_ok=True)
         pf = list(range(1, N + 1, args.preview_step))
-        render_frames(sc, pf, pdir, "pv")
+        lo, hi = (int(v) for v in args.preview_range.split("-")) if args.preview_range else (1, N)
+        todo = [f for f in pf if lo <= f <= hi and not os.path.exists(os.path.join(pdir, f"pv_{f:04d}.png"))]
+        render_frames(sc, todo, pdir, "pv")
+        if not all(os.path.exists(os.path.join(pdir, f"pv_{f:04d}.png")) for f in pf):
+            print("preview: frames still missing, run again with another --preview-range to finish")
+            return
         # renumber for ffmpeg
         lst = os.path.join(pdir, "list.txt")
         with open(lst, "w") as fh:

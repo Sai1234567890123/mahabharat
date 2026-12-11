@@ -51,9 +51,16 @@ def ground(x, y):
 
 
 # ---------------------------------------------------------------- kit pieces
+def terrain_h(x, y):
+    """Terrain surface: ground() with a basin under the malla-ranga so the sunken wrestling pit stays open."""
+    d = math.hypot(x - ARENA[0], y - ARENA[1])
+    dip = 3.0 * max(0.0, min(1.0, (34.0 - d) / 14.0))
+    return ground(x, y) - dip
+
+
 def k_land():
     k = Kit()
-    k.terrain(3200, 150, ground, GROUND)
+    k.terrain(3200, 150, terrain_h, GROUND)
     return k
 
 
@@ -94,11 +101,12 @@ def k_ghat_chhatri():
     return k
 
 
-def k_rampart_seg():
+def k_rampart_seg(length=40.0):
     k = Kit()
-    k.wall((-20.2, 0), (20.2, 0), 14, 6, SAND, 2.2)
-    k.box((0, 0, -2), (40.4, 7.5, 4), SAND)  # footing (sinks into grade)
-    for x in (-12, 0, 12):
+    h = length / 2 + 0.2
+    k.wall((-h, 0), (h, 0), 14, 6, SAND, 2.2)
+    k.box((0, 0, -2), (2 * h, 7.5, 4), SAND)  # footing (sinks into grade)
+    for x in ((-12, 0, 12) if length > 30 else (0,)):
         k.box((x, -3.05, 7.5), (1.2, 0.2, 2.0), SHADOW)  # arrow slits
     return k
 
@@ -152,6 +160,29 @@ def k_great_gate():
     arch_void(k, (0, -4.6, 18.4), 2.4, 3.8, 0.4, "Y")
     for sx in (-1, 1):
         flag(k, sx * 13.5, 0, 30.1, 6, SSAFF, WOOD, 1.6, math.pi)
+    # carving read by mouldings: string courses with black-enamel fillets, corner pilasters, eaves (chhajja)
+    for sx in (-1, 1):
+        x = sx * 13.5
+        for zz in (3.9, 9.2, 14.6):
+            k.box((x, -7.62, zz), (13.3, 0.45, 0.4), SAND)
+            k.box((x, -7.86, zz - 0.28), (13.1, 0.06, 0.1), ENAMEL)
+        for px in (-6.1, 6.1):
+            k.box((x + px, -7.7, 8.5), (0.9, 0.5, 17.0), SAND)
+            k.box((x + px, -7.96, 16.9), (1.1, 0.2, 0.5), GOLD)
+        k.box((x, -6.9, 23.9), (11.4, 2.0, 0.25), SAND)               # eave over the upper arches
+        k.box((x, -7.88, 23.75), (11.4, 0.08, 0.12), GOLD)
+        for j in range(5):                                              # brackets under the eave
+            k.box((x - 4.4 + 2.2 * j, -6.4, 23.3), (0.3, 1.2, 0.6), SAND)
+    k.box((0, -6.75, 15.6), (13.6, 0.3, 0.9), RED)                      # painted frieze under the balcony
+    for j in range(9):
+        k.box((-5.6 + 1.4 * j, -6.95, 15.6), (0.5, 0.1, 0.5), GOLD)
+    for i in range(5):                                                  # gold studs on the great doors
+        for j in range(6):
+            k.box((-2.6 + 1.3 * i, -7.16, 1.4 + 1.5 * j), (0.22, 0.08, 0.22), GOLD)
+    k.torana(0, -13.0, 2.2, 9.5, 9.0, SAND, 3, 0.9)                     # stone torana before the passage
+    for sx in (-1, 1):
+        k.kalash(sx * 4.75, -13.0, 11.3, 0.4, GOLD)
+    garland(k, (-4.3, -13.6, 9.2), (4.3, -13.6, 9.2), 1.2, MARI, 22, 0.15, alt=SRED)
     return k
 
 
@@ -613,6 +644,10 @@ def build():
     wall_line((WALL_X, BACK_Y - 30), (-WALL_X, BACK_Y - 30))
     wall_line((-WALL_X, BACK_Y - 30), (-WALL_X + 30, FRONT_Y))
     w.put("great_gate", GATE_X, FRONT_Y, CITY_Z - 2.0, 0)
+    w.piece("rampart_short", k_rampart_seg(20.0), "20 m curtain wall closing the rampart to the gate towers")
+    for sx in (-1, 1):
+        x = GATE_X + sx * 30.0
+        w.put("rampart_short", x, FRONT_Y, ground(x, FRONT_Y) - 0.3, 0)
     # grand stair in front of the gate (marble landing)
     k = Kit()
     k.box((0, 0, CITY_Z - 2.8), (30, 22, 5.6), SAND)
@@ -622,6 +657,7 @@ def build():
         k.kalash(sx * 13, -10, CITY_Z + 0.2 + 9.6, 0.5, GOLD)
     w.piece("gate_forecourt", k, "marble forecourt with lamp columns before the river gate")
     w.put("gate_forecourt", GATE_X, FRONT_Y - 18, 0)
+    gate_trees = [(-21.0, FRONT_Y - 9.0), (21.0, FRONT_Y - 9.0)]
 
     # Kamsa's palace-fortress on the height
     w.piece("kamsa_palace", k_kamsa_palace(r), "citadel walls, terraced plinths, columned hall, chaitya vaults, twin towers")
@@ -700,6 +736,8 @@ def build():
         if ground(x, y) < 1.0:
             continue
         w.put(r.choice(trees), x, y, ground(x, y) - 0.3, r.uniform(0, 360), r.uniform(0.85, 1.3))
+    for (x, y), nm in zip(gate_trees, ("kadamba_0", "kadamba_2")):
+        w.put(nm, x, y, CITY_Z - 0.2, r.uniform(0, 360), 1.1)
     # banyans and kadambas along the river terrace between ghats and rampart
     for i in range(-8, 9):
         x = i * 46 + r.uniform(-8, 8)
@@ -779,8 +817,23 @@ SHOTS = {
                           glow_power=2.5, glow_strength=1.1, sun_strength=6.5, sun_rgb=(1.0, 0.54, 0.22), sky_strength=0.75, curve=0.9),
                  haze=((1.0, 0.76, 0.55), 1000, 0.55, 1.0), exposure=0.0,
                  post=dict(bloom=0.22, haze=(0.04, (1.0, 0.86, 0.70)), warm=0.05, vignette=0.25,
+                           mist=(0.32, 0.575, 0.06, (1.0, 0.86, 0.70)),
                            sky=dict(top=(0.42, 0.55, 0.74), bottom=(1.0, 0.80, 0.56), horizon=0.5, gamma=0.8, clouds=0.55,
                                     cloud_col=(1.0, 0.86, 0.66), cloud_shade=(0.62, 0.55, 0.66), band=(0.02, 0.42), seed=11))),
+    "pit": dict(cam=((ARENA[0] + 5.5, ARENA[1] - 10.5, None), (ARENA[0] - 1.0, ARENA[1] + 22.0, 6.5), 26, 0.0, 0.0),
+                sun=dict(sun_elev=30, sun_azim=120, zenith=(0.12, 0.26, 0.60), horizon=(0.95, 0.78, 0.60), glow=(1.0, 0.75, 0.45),
+                         glow_power=6.0, glow_strength=0.6, sun_strength=5.0, sun_rgb=(1.0, 0.64, 0.34), sky_strength=1.0),
+                haze=((0.98, 0.82, 0.66), 600, 0.6, 1.0), exposure=-0.1,
+                post=dict(bloom=0.2, haze=(0.03, (1.0, 0.88, 0.74)), warm=0.05, vignette=0.28,
+                          sky=dict(top=(0.30, 0.48, 0.75), bottom=(0.98, 0.86, 0.68), horizon=0.55, gamma=0.9, clouds=0.5,
+                                   cloud_col=(1.0, 0.95, 0.86), cloud_shade=(0.66, 0.66, 0.76), band=(0.0, 0.45), seed=9))),
+    "gate": dict(cam=((10.0, -13.0, 6.9), (-1.0, 42.0, 18.5), 24, 0.0, 0.0),
+                 sun=dict(sun_elev=7, sun_azim=95, zenith=(0.16, 0.32, 0.62), horizon=(1.0, 0.68, 0.38), glow=(1.0, 0.58, 0.26),
+                          glow_power=2.5, glow_strength=1.1, sun_strength=6.5, sun_rgb=(1.0, 0.56, 0.24), sky_strength=0.75, curve=0.9),
+                 haze=((1.0, 0.76, 0.55), 800, 0.55, 1.0), exposure=0.0,
+                 post=dict(bloom=0.22, haze=(0.04, (1.0, 0.86, 0.70)), warm=0.05, vignette=0.25,
+                           sky=dict(top=(0.40, 0.54, 0.74), bottom=(1.0, 0.80, 0.56), horizon=0.75, gamma=0.8, clouds=0.5,
+                                    cloud_col=(1.0, 0.86, 0.66), cloud_shade=(0.62, 0.55, 0.66), band=(0.02, 0.5), seed=17))),
     "arena": dict(cam=((ARENA[0] + 29.1, ARENA[1] - 10.6, None), (ARENA[0] - 30.0, ARENA[1] + 4.0, 5.0), 22, -0.03, 0.0),
                   sun=dict(sun_elev=34, sun_azim=150, zenith=(0.12, 0.26, 0.60), horizon=(0.95, 0.78, 0.60), glow=(1.0, 0.75, 0.45),
                            glow_power=6.0, glow_strength=0.6, sun_strength=5.0, sun_rgb=(1.0, 0.66, 0.36), sky_strength=1.0),
@@ -803,6 +856,9 @@ def main():
             loc, tgt, lens, sy, sx = s["cam"]
             if loc[2] is None and name == "dawn":
                 loc = (loc[0], loc[1], ground(loc[0], loc[1]) + FG_FLOOR + FG_EYE + 0.2)
+            elif loc[2] is None and name == "pit":   # crouched eye height on the pit floor
+                loc = (loc[0], loc[1], ground(*ARENA) - 1.4 + 1.0)
+                tgt = (tgt[0], tgt[1], ground(*ARENA) + tgt[2])
             elif loc[2] is None:   # arena: seated eye height on tier 8
                 loc = (loc[0], loc[1], ground(*ARENA) + 0.6 * 10 + 1.3)
                 tgt = (tgt[0], tgt[1], ground(*ARENA) + tgt[2])

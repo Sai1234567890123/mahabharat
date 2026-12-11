@@ -37,7 +37,7 @@
     "MAT_Gold",
     "MAT_Lotus"
    ],
-   "build_s": 0.39
+   "build_s": 0.46
   },
   {
    "name": "SM_Vish_Rays",
@@ -68,7 +68,7 @@
     "MAT_GlowGold",
     "MAT_Gold"
    ],
-   "build_s": 0.02
+   "build_s": 0.03
   },
   {
    "name": "SM_Vish_Pillar",
@@ -171,7 +171,7 @@
     "MAT_GlowBlue",
     "MAT_GlowGold"
    ],
-   "build_s": 0.77
+   "build_s": 0.85
   }
  ],
  "counts": {
@@ -207,8 +207,18 @@
     1280,
     720
    ]
+  },
+  {
+   "shot": "oblique",
+   "file": "renders/Vishvarupa_oblique.jpg",
+   "seconds": 78.4,
+   "samples": 40,
+   "res": [
+    1280,
+    720
+   ]
   }
  ],
- "build_s": 1.2,
+ "build_s": 1.4,
  "notes": "Vishvarupa cosmic chamber (abstract, no figure)"
 }

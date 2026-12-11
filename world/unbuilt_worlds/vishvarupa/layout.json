@@ -423,7 +423,7 @@
 ],
 "lights": [
 {
-"name": "L_Core.001",
+"name": "L_Core",
 "type": "POINT",
 "loc": [
 0,
@@ -438,7 +438,7 @@
 ]
 },
 {
-"name": "L_BlueRim.001",
+"name": "L_BlueRim",
 "type": "POINT",
 "loc": [
 0,

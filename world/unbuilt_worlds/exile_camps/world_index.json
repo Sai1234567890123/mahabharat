@@ -2,8 +2,8 @@
  "world": "ExileCamps",
  "piece_count": 23,
  "placement_count": 1034,
- "unique_tris": 113534,
- "placed_tris": 2177034,
+ "unique_tris": 115482,
+ "placed_tris": 2178982,
  "pieces": [
   {
    "name": "SM_Exile_Terrain",
@@ -42,7 +42,7 @@
    "size_m": [
     6.2,
     6.23,
-    4.73
+    4.52
    ],
    "materials": [
     "MAT_Bamboo",
@@ -52,7 +52,7 @@
     "MAT_Reed",
     "MAT_Thatch"
    ],
-   "build_s": 0.01
+   "build_s": 0.0
   },
   {
    "name": "SM_Exile_Parnashala_B",
@@ -61,7 +61,7 @@
    "size_m": [
     5.0,
     4.3,
-    4.23
+    4.02
    ],
    "materials": [
     "MAT_Bamboo",
@@ -94,12 +94,12 @@
   },
   {
    "name": "SM_Exile_FirePit",
-   "tris": 664,
+   "tris": 2260,
    "placed": 1,
    "size_m": [
     2.69,
     2.71,
-    1.96
+    1.99
    ],
    "materials": [
     "MAT_Ash",
@@ -112,12 +112,12 @@
   },
   {
    "name": "SM_Exile_Vedi",
-   "tris": 884,
+   "tris": 1236,
    "placed": 1,
    "size_m": [
     3.25,
     4.03,
-    1.25
+    1.4
    ],
    "materials": [
     "MAT_Bamboo",
@@ -197,7 +197,7 @@
     "MAT_Foliage",
     "MAT_Leaf"
    ],
-   "build_s": 0.07
+   "build_s": 0.06
   },
   {
    "name": "SM_Exile_Sal_B",
@@ -213,7 +213,7 @@
     "MAT_Foliage",
     "MAT_Leaf"
    ],
-   "build_s": 0.07
+   "build_s": 0.06
   },
   {
    "name": "SM_Exile_Sal_C",
@@ -229,7 +229,7 @@
     "MAT_Foliage",
     "MAT_Leaf"
    ],
-   "build_s": 0.07
+   "build_s": 0.05
   },
   {
    "name": "SM_Exile_Banyan",
@@ -245,7 +245,7 @@
     "MAT_Foliage",
     "MAT_Leaf"
    ],
-   "build_s": 0.46
+   "build_s": 0.32
   },
   {
    "name": "SM_Exile_Bush_A",
@@ -410,7 +410,7 @@
   {
    "shot": "dusk",
    "file": "renders/Exile_camp_dusk.jpg",
-   "seconds": 325.4,
+   "seconds": 343.3,
    "samples": 40,
    "res": [
     1280,
@@ -420,14 +420,14 @@
   {
    "shot": "morning",
    "file": "renders/Exile_lake_morning.jpg",
-   "seconds": 814.8,
-   "samples": 40,
+   "seconds": 446.3,
+   "samples": 26,
    "res": [
     1280,
     720
    ]
   }
  ],
- "build_s": 0.8,
+ "build_s": 0.6,
  "notes": "Kamyaka / Dvaita forest exile camp blockout"
 }

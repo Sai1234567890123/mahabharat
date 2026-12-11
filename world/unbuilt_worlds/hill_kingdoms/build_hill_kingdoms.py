@@ -7,7 +7,7 @@ temple with tiered pagoda-like slate roofs, a hill fort on a ridge spur, deodar 
 slopes, a rope bridge over the gorge, and a snow range as a hazy painted far layer.
 
 Usage:
-  python3 build_hill_kingdoms.py <out_dir> [--samples N] [--pct P] [--shots valley,lane] [--no-render]
+  python3 build_hill_kingdoms.py <out_dir> [--samples N] [--pct P] [--shots valley,lane,gorge] [--no-render]
   blender -b --factory-startup -P build_hill_kingdoms.py -- <out_dir> [--samples N] [--pct P]
 """
 import math
@@ -23,6 +23,7 @@ import bmesh  # noqa: E402
 HERE = os.path.dirname(os.path.abspath(__file__))
 LANE_X = -114.0
 LANE_Y = (95.0, 335.0)
+BRIDGE_Y = -34.0  # gorge rims are level here (both ends within 0.1 m)
 
 
 def smooth01(t):
@@ -49,8 +50,9 @@ def ground_z0(x, y):
     z = base_z(x, y)
     # terraces on the west slope (fields) and lower east slope
     if (x < -35 or (35 < x < 140 and y < 120)) and 5 < z < 95:
-        step = 3.2
-        q = step * math.floor(z / step) + (z % step) * 0.12
+        step = 4.0
+        f = (z % step) / step  # continuous profile: gentle field (75 % of the run) then a steep riser
+        q = step * math.floor(z / step) + step * (f * 0.2 if f < 0.75 else 0.15 + 0.85 * (f - 0.75) / 0.25)
         w = smooth01((abs(x) - 35) / 15) * smooth01((95 - z) / 8)
         z = z * (1 - w) + q * w
     # village lane: a flat contour shelf
@@ -121,7 +123,7 @@ def kit_terrain(k):
             f.material_index = S["GROUND"]
         elif n.z > 0.97 and abs(c.x) > 40 and c.z < 95:
             # terrace fields: alternate barley-gold and green bands by height
-            f.material_index = S["GRASS"] if int(c.z / 3.2) % 3 else S["LICHEN"]
+            f.material_index = S["GRASS"] if int(c.z / 4.0) % 3 else S["LICHEN"]
 
 
 def kit_river(k):
@@ -632,7 +634,7 @@ def build(W):
     fz, _ = footprint_min(175, 190, 64, 50, 15)
     W.put("Hill_Fort", 175, 190, base_z(175, 190) - 3.0, 195)
     # rope bridge across the gorge
-    by = 40.0
+    by = BRIDGE_Y
     bx = river_x(by)
     W.put("Hill_RopeBridge", bx, by, ground_z(bx - 20.4, by) + 0.2, 0)
     # deodar forests on upper slopes; far conifer carpet higher still
@@ -648,7 +650,7 @@ def build(W):
             continue
         if math.hypot(x - 175, y2 - 190) < 48 or (abs(x - LANE_X) < 30 and 70 < y2 < 360):
             continue
-        if math.hypot(x - 20, y2 + 380) < 60:
+        if math.hypot(x - 20, y2 + 380) < 60 or math.hypot(x - river_x(BRIDGE_Y), y2 - BRIDGE_Y) < 34:
             continue
         name = rng.choice(["Hill_Deodar_A", "Hill_Deodar_B", "Hill_Deodar_C"]) if z0 < 125 else "Hill_PineFar"
         W.put(name, x, y2, z0 - 0.4, rng.uniform(0, 360), rng.uniform(0.8, 1.25))
@@ -658,6 +660,8 @@ def build(W):
         y2 = rng.uniform(-400, 700)
         side = rng.choice((-1, 1))
         x = river_x(y2) + side * rng.uniform(22, 40)
+        if abs(y2 - BRIDGE_Y) < 26:
+            continue
         W.put(rng.choice(["Hill_Deodar_A", "Hill_Deodar_C"]), x, y2, g(x, y2) - 0.4, rng.uniform(0, 360), rng.uniform(0.8, 1.2))
     for dx, dy in ((-11, 6), (11, 10), (-14, 20), (12, 24), (0, 30)):
         x, y2 = LANE_X + dx, ty + dy
@@ -667,6 +671,10 @@ def build(W):
         if abs(x - LANE_X) < 14 and 80 < y2 < 360:
             continue
         W.put("Hill_Rock", x, y2, g(x, y2) - 0.3, rng.uniform(0, 360), rng.uniform(0.6, 2.5))
+    for _ in range(150):  # crags on the gorge walls
+        y2 = rng.uniform(-260, 420)
+        x = river_x(y2) + rng.choice((-1, 1)) * rng.uniform(9.0, 19.0)
+        W.put("Hill_Rock", x, y2, g(x, y2) - 0.8, rng.uniform(0, 360), rng.uniform(2.0, 5.0), rx=rng.uniform(-25, 25), ry=rng.uniform(-25, 25))
 
 
 
@@ -715,7 +723,19 @@ def shot_lane(W):
     W.camera((LANE_X + 0.8, y0, lane_z(y0) + 1.65), (LANE_X - 0.3, LANE_Y[1] + 10, lane_z(LANE_Y[1]) + 6.0), lens=26)
 
 
-SHOTS = {"valley": ("Hill_valley_wide.jpg", shot_valley), "lane": ("Hill_village_lane.jpg", shot_lane)}
+def shot_gorge(W):
+    """Bonus: the rope bridge over the gorge with the fort on its spur behind."""
+    light_morning(W, 900.0, 0.8, 22.0, 120.0, sky_light=0.4)
+    W.exposure = 0.0
+    W.clear_cameras()
+    by = BRIDGE_Y
+    bx = river_x(by)
+    dz = ground_z(bx - 20.4, by) + 0.2
+    W.camera((bx - 25.0, by - 2.2, dz + 1.9), (bx + 40.0, by + 30.0, dz + 12.0), lens=22)
+
+
+SHOTS = {"valley": ("Hill_valley_wide.jpg", shot_valley), "lane": ("Hill_village_lane.jpg", shot_lane),
+         "gorge": ("Hill_gorge_bridge.jpg", shot_gorge)}
 
 
 def main():
@@ -739,7 +759,7 @@ def main():
                             "res": [1280 * cli["pct"] // 100, 720 * cli["pct"] // 100]})
             print("rendered", key, sec, "s")
     prev = os.path.join(out, "world_index.json")
-    if cli["shots"] and os.path.exists(prev):  # partial re-render: keep the other shots' records
+    if (cli["shots"] or cli["no_render"]) and os.path.exists(prev):  # partial re-render: keep the other shots' records
         import json
         done = {r["shot"] for r in renders}
         renders = [r for r in json.load(open(prev)).get("renders", []) if r["shot"] not in done] + renders

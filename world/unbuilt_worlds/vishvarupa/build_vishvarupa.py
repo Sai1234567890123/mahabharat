@@ -8,7 +8,7 @@ rings on the vertical axis, a colonnade of light pillars, orbiting planets and s
 blazing white-gold core (#FFE9A8) with Krishna-blue (#8C96C8) accents. Glow only on energy and light.
 
 Usage:
-  python3 build_vishvarupa.py <out_dir> [--samples N] [--pct P] [--shots wide,up] [--no-render]
+  python3 build_vishvarupa.py <out_dir> [--samples N] [--pct P] [--shots wide,up,oblique] [--no-render]
   blender -b --factory-startup -P build_vishvarupa.py -- <out_dir> [--samples N] [--pct P]
 """
 import math
@@ -362,7 +362,16 @@ def shot_up(W):
     W.camera((0.0, -70.0, -40.0), (0.0, 10.0, CORE_Z + 40), lens=20)
 
 
-SHOTS = {"wide": ("Vishvarupa_wide_symmetric.jpg", shot_wide), "up": ("Vishvarupa_upward.jpg", shot_up)}
+def shot_oblique(W):
+    """Bonus: three-quarter view that shows the depth of the space (mandala, echo, halo stack, colonnade)."""
+    shot_common(W)
+    W.exposure = -0.6
+    W.clear_cameras()
+    W.camera((-230.0, -250.0, CORE_Z + 70.0), (0.0, 20.0, CORE_Z - 5.0), lens=24)
+
+
+SHOTS = {"wide": ("Vishvarupa_wide_symmetric.jpg", shot_wide), "up": ("Vishvarupa_upward.jpg", shot_up),
+         "oblique": ("Vishvarupa_oblique.jpg", shot_oblique)}
 
 
 def main():
@@ -386,7 +395,7 @@ def main():
                             "res": [1280 * cli["pct"] // 100, 720 * cli["pct"] // 100]})
             print("rendered", key, sec, "s")
     prev = os.path.join(out, "world_index.json")
-    if cli["shots"] and os.path.exists(prev):  # partial re-render: keep the other shots' records
+    if (cli["shots"] or cli["no_render"]) and os.path.exists(prev):  # partial re-render: keep the other shots' records
         import json
         done = {r["shot"] for r in renders}
         renders = [r for r in json.load(open(prev)).get("renders", []) if r["shot"] not in done] + renders

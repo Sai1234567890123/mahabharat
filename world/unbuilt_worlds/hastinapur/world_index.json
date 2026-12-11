@@ -1,21 +1,21 @@
 {
  "world": "Hastinapur",
- "built_utc": "2026-12-11T07:05:29Z",
- "build_seconds": 1.3,
+ "built_utc": "2026-12-11T07:45:47Z",
+ "build_seconds": 2.4,
  "groups": {
   "city": "Kuru capital on the Ganga (origin = river gate)",
   "sabha": "assembly hall interior at x=6000.0"
  },
- "piece_count": 86,
- "instance_count": 4514,
+ "piece_count": 87,
+ "instance_count": 4519,
  "instances_by_group": {
-  "city": 4209,
+  "city": 4214,
   "sabha": 305
  },
- "triangles_unique": 165412,
+ "triangles_unique": 172592,
  "triangles_instanced": {
-  "city": 5727526,
-  "sabha": 67708
+  "city": 5764920,
+  "sabha": 70732
  },
  "cameras": {
   "city_wide": {
@@ -35,6 +35,26 @@
    "sun": [
     16,
     266
+   ],
+   "exposure": 0.35
+  },
+  "ghats": {
+   "loc": [
+    20.0,
+    -182.0,
+    -2.6
+   ],
+   "target": [
+    0.0,
+    -70.0,
+    7.0
+   ],
+   "lens": 26,
+   "shift_y": 0.1,
+   "group": "city",
+   "sun": [
+    18,
+    236
    ],
    "exposure": 0.35
   },
@@ -82,7 +102,7 @@
  "renders": {
   "city_wide": {
    "file": "hastinapur_city_wide.jpg",
-   "seconds": 274.6,
+   "seconds": 198.7,
    "samples": 32,
    "res": [
     1280,
@@ -91,7 +111,25 @@
   },
   "city_street": {
    "file": "hastinapur_city_street.jpg",
-   "seconds": 326.4,
+   "seconds": 263.4,
+   "samples": 32,
+   "res": [
+    1280,
+    720
+   ]
+  },
+  "sabha": {
+   "file": "hastinapur_sabha.jpg",
+   "seconds": 364.2,
+   "samples": 24,
+   "res": [
+    1280,
+    720
+   ]
+  },
+  "ghats": {
+   "file": "hastinapur_ghats.jpg",
+   "seconds": 192.2,
    "samples": 32,
    "res": [
     1280,
@@ -131,7 +169,7 @@
    "size_m": [
     8000.0,
     5600.0,
-    107.9
+    112.3
    ]
   },
   {
@@ -236,23 +274,23 @@
   {
    "name": "embankment",
    "group": "city",
-   "tris": 144,
+   "tris": 156,
    "instances": 29,
    "size_m": [
     100.0,
-    40.3,
-    2.7
+    41.1,
+    7.7
    ]
   },
   {
    "name": "ghat",
    "group": "city",
-   "tris": 312,
+   "tris": 2432,
    "instances": 15,
    "size_m": [
-    45.2,
-    18.2,
-    11.6
+    47.5,
+    26.7,
+    19.3
    ]
   },
   {
@@ -291,11 +329,11 @@
   {
    "name": "gate_gopura",
    "group": "city",
-   "tris": 4576,
+   "tris": 9336,
    "instances": 1,
    "size_m": [
     50.0,
-    21.2,
+    21.6,
     61.2
    ]
   },
@@ -340,7 +378,7 @@
    "size_m": [
     1.4,
     1.4,
-    7.8
+    7.9
    ]
   },
   {
@@ -798,7 +836,7 @@
    "name": "boat_small",
    "group": "city",
    "tris": 138,
-   "instances": 31,
+   "instances": 34,
    "size_m": [
     11.0,
     2.6,
@@ -847,6 +885,17 @@
     15.0,
     15.0,
     46.0
+   ]
+  },
+  {
+   "name": "fg_pier",
+   "group": "city",
+   "tris": 36,
+   "instances": 2,
+   "size_m": [
+    2.0,
+    0.7,
+    53.3
    ]
   },
   {
@@ -907,7 +956,7 @@
   {
    "name": "sabha_jali",
    "group": "sabha",
-   "tris": 324,
+   "tris": 576,
    "instances": 12,
    "size_m": [
     0.8,
@@ -1044,7 +1093,7 @@
    "size_m": [
     1.5,
     1.5,
-    5.0
+    5.1
    ]
   }
  ]

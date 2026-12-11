@@ -1,9 +1,9 @@
 {
  "world": "HillKingdoms",
  "piece_count": 21,
- "placement_count": 2946,
+ "placement_count": 3093,
  "unique_tris": 564168,
- "placed_tris": 1963816,
+ "placed_tris": 1965920,
  "pieces": [
   {
    "name": "SM_Hill_Terrain",
@@ -21,7 +21,7 @@
     "MAT_Moss",
     "MAT_Stone"
    ],
-   "build_s": 1.8
+   "build_s": 0.88
   },
   {
    "name": "SM_Hill_River",
@@ -49,7 +49,7 @@
    "materials": [
     "MAT_Snow"
    ],
-   "build_s": 0.18
+   "build_s": 0.12
   },
   {
    "name": "SM_Hill_MidRidges",
@@ -81,7 +81,7 @@
     "MAT_Stone",
     "MAT_Wood"
    ],
-   "build_s": 0.01
+   "build_s": 0.0
   },
   {
    "name": "SM_Hill_House_B",
@@ -187,12 +187,12 @@
     "MAT_Stone",
     "MAT_Wood"
    ],
-   "build_s": 0.09
+   "build_s": 0.06
   },
   {
    "name": "SM_Hill_Deodar_A",
    "tris": 2504,
-   "placed": 166,
+   "placed": 163,
    "size_m": [
     18.32,
     15.87,
@@ -202,7 +202,7 @@
     "MAT_Bark",
     "MAT_Deodar"
    ],
-   "build_s": 0.01
+   "build_s": 0.0
   },
   {
    "name": "SM_Hill_Deodar_B",
@@ -222,7 +222,7 @@
   {
    "name": "SM_Hill_Deodar_C",
    "tris": 2504,
-   "placed": 164,
+   "placed": 163,
    "size_m": [
     11.99,
     10.39,
@@ -237,7 +237,7 @@
   {
    "name": "SM_Hill_PineFar",
    "tris": 40,
-   "placed": 2211,
+   "placed": 2210,
    "size_m": [
     7.02,
     6.84,
@@ -297,7 +297,7 @@
   {
    "name": "SM_Hill_Rock",
    "tris": 80,
-   "placed": 58,
+   "placed": 210,
    "size_m": [
     2.29,
     2.2,
@@ -358,17 +358,27 @@
   "SM_Hill_Haystack": 23,
   "SM_Hill_Fort": 1,
   "SM_Hill_RopeBridge": 1,
-  "SM_Hill_PineFar": 2211,
+  "SM_Hill_PineFar": 2210,
   "SM_Hill_Deodar_B": 154,
-  "SM_Hill_Deodar_A": 166,
-  "SM_Hill_Deodar_C": 164,
-  "SM_Hill_Rock": 58
+  "SM_Hill_Deodar_A": 163,
+  "SM_Hill_Deodar_C": 163,
+  "SM_Hill_Rock": 210
  },
  "renders": [
   {
+   "shot": "gorge",
+   "file": "renders/Hill_gorge_bridge.jpg",
+   "seconds": 268.9,
+   "samples": 28,
+   "res": [
+    1280,
+    720
+   ]
+  },
+  {
    "shot": "valley",
    "file": "renders/Hill_valley_wide.jpg",
-   "seconds": 360.7,
+   "seconds": 211.7,
    "samples": 28,
    "res": [
     1280,
@@ -378,7 +388,7 @@
   {
    "shot": "lane",
    "file": "renders/Hill_village_lane.jpg",
-   "seconds": 524.6,
+   "seconds": 333.2,
    "samples": 28,
    "res": [
     1280,
@@ -386,6 +396,6 @@
    ]
   }
  ],
- "build_s": 2.3,
+ "build_s": 1.2,
  "notes": "Himalayan foothill realm (Trigarta) blockout"
 }

@@ -50,6 +50,8 @@ def ground(x, y):
         h += min(160.0, (rr - 1700) * 0.07) * (0.7 + 0.3 * mlib.noise2(x * 0.4, y * 0.4, 9))
     if y < -1400 or x < -1600 or x > 1600:
         h += 0.0
+    if math.hypot(x, y) < 20:
+        return -1.3                   # ground falls away under the mirror pool basin
     flat = max(0.0, min(1.0, (max(abs(x), abs(y)) - (MOAT + 12.0)) / 40.0))   # amphitheatre precinct is levelled
     return h + 0.12 * flat * mlib.noise2(x * 2, y * 2, 4) - 0.08 * (1 - flat)
 
@@ -74,15 +76,26 @@ def k_water():
 
 
 def k_court():
-    """Paved court: sandstone field with a marble chequer, a marble ring around the pool and four axial paths."""
+    """Paved court: sandstone field with a marble inlay grid and rosettes, an opening for the pool ringed in marble and gold, four axial paths."""
     k = Kit()
-    k.box((0, 0, -0.4), (COURT + 2, COURT + 2, 0.9), SAND)
+    E, Hh = COURT / 2 + 1, 12.2          # slab half-size; square opening for the pool (rings cover its corners)
+    for sx in (-1, 1):
+        k.box((sx * (Hh + E) / 2, 0, -0.4), (E - Hh, 2 * E, 0.9), SAND)
+        k.box((0, sx * (Hh + E) / 2, -0.4), (2 * Hh, E - Hh, 0.9), SAND)
     n = 10
     s = COURT / n
-    for i in range(n + 1):        # marble inlay grid on sandstone (a 11 m module)
+    RC = 17.4
+    for i in range(n + 1):        # marble inlay grid on sandstone (an 11 m module), interrupted by the pool rings
         c = -HALF + i * s
-        k.box((c, 0, 0.07), (0.7, COURT, 0.04), MARBLE)
-        k.box((0, c, 0.07), (COURT, 0.7, 0.04), MARBLE)
+        if abs(c) < RC:
+            g = math.sqrt(RC * RC - c * c)
+            for sg in (-1, 1):
+                L = HALF - g
+                k.box((c, sg * (g + L / 2), 0.07), (0.7, L, 0.04), MARBLE)
+                k.box((sg * (g + L / 2), c, 0.07), (L, 0.7, 0.04), MARBLE)
+        else:
+            k.box((c, 0, 0.07), (0.7, COURT, 0.04), MARBLE)
+            k.box((0, c, 0.07), (COURT, 0.7, 0.04), MARBLE)
     for i in range(n):
         for j in range(n):
             x, y = -HALF + (i + 0.5) * s, -HALF + (j + 0.5) * s
@@ -91,7 +104,8 @@ def k_court():
             k.box((x, y, 0.075), (1.6, 1.6, 0.04), GOLD if (i + j) % 2 else MARBLE, math.pi / 4)   # rosette stones
     for a in range(4):
         rz = a * math.pi / 2
-        k.box((math.cos(rz) * HALF * 0.6, math.sin(rz) * HALF * 0.6, 0.08), (HALF * 0.8 if a % 2 == 0 else 4, 4 if a % 2 == 0 else HALF * 0.8, 0.05), SAND)
+        c0, L0 = (17.4 + HALF) / 2, HALF - 17.4
+        k.box((math.cos(rz) * c0, math.sin(rz) * c0, 0.08), (L0 if a % 2 == 0 else 4, 4 if a % 2 == 0 else L0, 0.05), SAND)
     revolve(k, [(12.0, 0.1), (16.5, 0.1)], (0, 0, 0), MARBLE, 64)
     revolve(k, [(16.5, 0.1), (17.3, 0.1)], (0, 0, 0), GOLD, 64)
     return k
@@ -148,7 +162,8 @@ def k_wheel():
         a = 2 * math.pi * i / 12
         k.limb((math.cos(a) * 0.35, math.sin(a) * 0.35, 0), (math.cos(a) * (R - 0.15), math.sin(a) * (R - 0.15), 0), 0.05, 0.035, RED, 6)
         k.blob((math.cos(a) * (R + 0.18), math.sin(a) * (R + 0.18), 0), 0.1, GOLD, 1, 0.0)
-    k.lathe([(0.12, 0.2), (0.09, 3.0), (0.18, 3.06), (0.06, 3.2)], (0, 0, 0), GOLD, 12)   # spindle lifting the fish clear of the rim
+    k.lathe([(0.12, 0.2), (0.06, 0.9), (0.14, 0.95), (0.03, 1.2)], (0, 0, 0), GOLD, 12)    # hub finial
+    k.lathe([(0.1, 0.0), (0.07, 0.75), (0.16, 0.8), (0.12, 0.9)], (R, 0, 0.05), GOLD, 10)  # post for the fish on the rim (+X)
     return k
 
 
@@ -490,6 +505,15 @@ def k_city_moat_seg():
     return k
 
 
+def k_city_moat_corner():
+    """Moat corner: a square of water with kerbs on its two outer sides (inner corner at local -X/-Y)."""
+    k = Kit()
+    k.plane((0, 0, 0.3), 14.2, 14.2, WATER)
+    k.box((0, 7.0, 0.2), (15.4, 1.2, 0.8), SAND)
+    k.box((7.0, 0, 0.2), (1.2, 15.4, 0.8), SAND)
+    return k
+
+
 def k_field(rng, variant):
     """A 60 x 36 m cultivated plot: crop strips (young green, ripening gold, fallow earth) with raised bunds."""
     k = Kit()
@@ -605,6 +629,7 @@ def build():
     w = WB("Panchala", 214)
     r = w.rng
     mlib.LOOK["MAT_Water"] = ((0.03, 0.12, 0.12), 0.05, 0.0, 0.0, 0.0)     # muted green-grey river and moat water
+    mlib.LOOK["MAT_Pool"] = ((0.30, 0.40, 0.42), 0.0, 0.85, 0.0, 0.0)       # the still mirror pool (stylised: near-perfect reflection)
     mlib.materials(haze_rgb=(0.88, 0.86, 0.84), haze_dist=1100, haze_max=0.7, haze_strength=1.0)
 
     w.piece("land", k_land(), "4 km plain with the Ganga to the north and hills beyond")
@@ -619,10 +644,11 @@ def build():
     w.put("mirror_pool")
     w.piece("target_pole", k_pole(), "26 m mast of the machine")
     w.put("target_pole", 0, 0, 0)
-    w.piece("target_wheel", k_wheel(), "revolving wheel (pivot at hub; rotate about Z)")
-    w.put("target_wheel", 0, 0, POLE_H + 1.15, 15)
-    w.piece("target_fish", k_fish(), "golden fish mark (pivot under belly)")
-    w.put("target_fish", 0, 0, POLE_H + 1.15 + 3.2, 20, 2.0)
+    w.piece("target_wheel", k_wheel(), "revolving wheel (pivot at hub; rotate about Z), fish post on the rim at local +X")
+    WYAW = 20.0
+    w.put("target_wheel", 0, 0, POLE_H + 1.15, WYAW)
+    w.piece("target_fish", k_fish(), "golden fish mark (pivot under belly), mounted on the wheel rim so it circles as the wheel turns")
+    w.put("target_fish", 2.6 * math.cos(math.radians(WYAW)), 2.6 * math.sin(math.radians(WYAW)), POLE_H + 1.15 + 0.92, WYAW, 2.0)   # rides the rim
     w.piece("bow_stand", k_bow_stand(), "the great bow on its stand, dais and quiver")
     w.put("bow_stand", 0, -19.5, 0.0, 0)
     w.piece("garland_ring", k_garland_ring(), "posts, garlands and flags round the pool")
@@ -742,6 +768,7 @@ def build():
                 w.put(f"kadamba_{r.randrange(3)}" if r.random() < 0.5 else f"tree_{r.randrange(3)}", bx + r.uniform(-4, 4), by + r.uniform(-4, 4), 0, r.uniform(0, 360), r.uniform(0.9, 1.2))
     # city moat, fields and groves outside the walls
     w.piece("city_moat_seg", k_city_moat_seg(), "40 m of city moat with sandstone kerbs")
+    w.piece("city_moat_corner", k_city_moat_corner(), "moat corner square")
     MO = H + 22.0
     nm_ = int(round(2 * MO / 40))
     for side in range(4):
@@ -752,6 +779,7 @@ def build():
         for j in range(nm_):
             off = -MO + (j + 0.5) * 2 * MO / nm_
             w.put("city_moat_seg", CITY[0] + vx * MO + ux * off, CITY[1] + vy * MO + uy * off, -0.2, yaw, 2 * MO / nm_ / 40.4)
+        w.put("city_moat_corner", CITY[0] + vx * MO + ux * MO, CITY[1] + vy * MO + uy * MO, -0.2, yaw)
     for i in range(3):
         w.piece(f"field_{i}", k_field(r, i), "cultivated plot: crop strips and bunds")
     for gi in range(-14, 9):

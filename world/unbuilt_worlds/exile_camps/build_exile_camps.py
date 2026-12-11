@@ -6,7 +6,7 @@ earthen vedi (sacrificial altar), a cloth-drying line, a woodpile, tall sal tree
 reeds and lotus pads on the lake, and low mist cards.
 
 Usage:
-  python3 build_exile_camps.py <out_dir> [--samples N] [--pct P] [--shots dusk,morning] [--no-render]
+  python3 build_exile_camps.py <out_dir> [--samples N] [--pct P] [--shots dusk,morning,aerial] [--no-render]
   blender -b --factory-startup -P build_exile_camps.py -- <out_dir> [--samples N] [--pct P]
 
 Writes <out_dir>/layout.json, world_index.json and renders/<shot>.jpg. Every kit piece is one
@@ -593,7 +593,15 @@ def shot_morning(W):
     W.camera((-19.0, 63.0, 1.4), (11.0, 23.0, 5.0), lens=30)
 
 
-SHOTS = {"dusk": ("Exile_camp_dusk.jpg", shot_dusk), "morning": ("Exile_lake_morning.jpg", shot_morning)}
+def shot_aerial(W):
+    """Bonus: high establishing view of the clearing and the lake in morning light (layout review)."""
+    shot_morning(W)
+    W.clear_cameras()
+    W.camera((16.0, 80.0, 24.0), (1.0, 4.0, 0.0), lens=28)
+
+
+SHOTS = {"dusk": ("Exile_camp_dusk.jpg", shot_dusk), "morning": ("Exile_lake_morning.jpg", shot_morning),
+         "aerial": ("Exile_clearing_aerial.jpg", shot_aerial)}
 
 
 def main():
@@ -617,7 +625,7 @@ def main():
                             "res": [1280 * cli["pct"] // 100, 720 * cli["pct"] // 100]})
             print("rendered", key, sec, "s")
     prev = os.path.join(out, "world_index.json")
-    if cli["shots"] and os.path.exists(prev):  # partial re-render: keep the other shots' records
+    if (cli["shots"] or cli["no_render"]) and os.path.exists(prev):  # partial re-render: keep the other shots' records
         import json
         done = {r["shot"] for r in renders}
         renders = [r for r in json.load(open(prev)).get("renders", []) if r["shot"] not in done] + renders

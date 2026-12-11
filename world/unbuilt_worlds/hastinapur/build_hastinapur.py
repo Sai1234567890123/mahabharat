@@ -1,6 +1,7 @@
 """Hastinapur, the Kuru capital on the Ganga: modular Blender world blockout.
 
     python3 build_hastinapur.py <out_dir> [--samples N] [--pct P] [--views a,b] [--no-render] [--blend PATH]
+                                [--export-kit DIR]
     blender -b --factory-startup -P build_hastinapur.py -- <out_dir> [same options]
 
 Two sub-scenes live in one .blend:
@@ -61,13 +62,14 @@ def _opt(flag, default=None, cast=str):
     return default
 
 
-_VALUED = ("--samples", "--pct", "--views", "--blend")
+_VALUED = ("--samples", "--pct", "--views", "--blend", "--export-kit")
 POS = [a for i, a in enumerate(argv) if not a.startswith("--") and (i == 0 or argv[i - 1] not in _VALUED)]
 OUT = os.path.abspath(POS[0]) if POS else HERE
 SAMPLES = min(48, _opt("--samples", 40, int))
 PCT = _opt("--pct", 100, int)
-VIEWS = _opt("--views", "city_wide,city_street,sabha", str).split(",")
+VIEWS = _opt("--views", "city_wide,city_street,sabha,ghats", str).split(",")
 NO_RENDER = "--no-render" in argv
+EXPORT_KIT = _opt("--export-kit", None, str)   # optional dir: one GLB per kit piece (SM_HST_<piece>.glb) for Unreal
 BLEND = _opt("--blend", "/home/user/work/hastinapur/hastinapur.blend", str)
 RES = (1280, 720)
 
@@ -78,6 +80,7 @@ SHAFT_DENSITY = 0.022  # the Sabha interior lives far from the city
 L0, L1, L2, L3 = 0.0, 10.0, 22.0, 44.0
 Y1, Y2, Y3, Y3B = 230.0, 470.0, 650.0, 920.0
 X3 = 270.0
+WATER_Z = -6.0   # Ganga surface: 6 m below the quay so the ghats are tall stepped flights
 WALL_X, WALL_S, WALL_N = 660.0, -70.0, 1030.0
 
 
@@ -218,7 +221,7 @@ def hull(k, L, W, D, m=WOOD, prow=1.6):
 # ================================================================= CITY kit pieces
 def k_river():
     k = Kit()
-    k.plane((0, 0, -1.5), 14000, 14000, WATER)
+    k.plane((0, 0, WATER_Z), 14000, 14000, WATER)
     return k
 
 
@@ -233,7 +236,7 @@ def k_ground_south():
     k = Kit()
     grid(k, -4000, 4000, -6000, -440, 60, 60, lambda x, y: 0.3 * noise2(x * 3, y * 3, 7) + (0.0 if y > -2500 else (-2500 - y) * 0.03), GRASS)
     # sandy bank sloping into the water
-    grid(k, -4000, 4000, -440, -400, 60, 2, lambda x, y: -2.6 + (-400 - y) / 40 * 2.6, SAND)
+    grid(k, -4000, 4000, -440, -400, 60, 2, lambda x, y: (WATER_Z - 1.0) * (-400 - y) / 40, SAND)
     return k
 
 
@@ -252,25 +255,31 @@ def k_far_range(y0, depth, height, seed, nx=120):
 
 
 def k_embankment():
-    """River front of the city: stone quay face along the bank, 100 m segment."""
+    """River front of the city: 6 m stone quay face along the bank, 100 m segment, with buttresses and a marble kerb."""
     k = Kit()
-    k.box((0, -2, -1.2), (100, 40, 2.6), SAND)
+    hq = 0.1 - (WATER_Z - 1.5)
+    k.box((0, -2, 0.1 - hq / 2), (100, 40, hq), SAND)
     k.box((0, -21.6, 0.05), (100, 1.4, 0.3), MARBLE)
+    k.box((0, -22.1, WATER_Z + 2.6), (100, 0.4, 0.5), MARBLE)       # flood-mark string course
     for i in range(10):
-        k.box((-45 + i * 10, -21.7, -1.0), (1.2, 1.0, 2.2), SAND)
+        k.box((-45 + i * 10, -22.4, 0.1 - hq / 2), (1.6, 1.4, hq), SAND)
     return k
 
 
 def k_ghat():
-    """Ghat: 40 m flight of steps into the Ganga with a landing and two lamp posts."""
+    """Ghat: 40 m wide flight of 22 steps from the quay down into the Ganga, landings, side towers and lamp posts."""
     k = Kit()
-    for i in range(12):
-        z = 0.0 - i * 0.3
-        k.box((0, -1.5 - i * 1.4, z - 1.5), (40 - i * 0.6, 1.4, 3.0), SAND if i % 4 else MARBLE)
+    n, rise, run = 22, 0.3, 1.15
+    for i in range(n):
+        top = -i * rise
+        k.box((0, -1.0 - i * run, top - 2.0), (40 - i * 0.5, run, 4.0), MARBLE if i % 5 == 0 else SAND)
+    L = n * run
     for sx in (-1, 1):
-        k.box((sx * 21, -9, -1.0), (3, 18, 2.4), SAND)
-        k.box((sx * 21, -9, 1.35), (3.2, 18.2, 0.3), MARBLE)
-        k.lathe([(0.35, 0), (0.25, 3.0), (0.6, 3.3), (0.1, 3.8)], (sx * 21, -16, 1.5), SAND, 8)
+        k.box((sx * 21.5, -L / 2 - 0.5, (WATER_Z - 1.5) / 2 + 0.6), (4, L + 1, -(WATER_Z - 1.5) + 1.2), SAND)
+        k.box((sx * 21.5, -L / 2 - 0.5, 1.35), (4.4, L + 1.4, 0.3), MARBLE)
+        for yy in (-4.0, -L + 2.0):
+            k.lathe([(0.35, 0), (0.25, 3.0), (0.6, 3.3), (0.1, 3.8)], (sx * 21.5, yy, 1.5), SAND, 8)
+        chhatri(k, sx * 21.5, -L / 2, 1.5, 0.9, MARBLE, GOLD)
     return k
 
 
@@ -310,7 +319,23 @@ def k_bastion():
 def k_gate_gopura():
     """Main river gate: marble gopura with gold kalash crest over a carved passage."""
     k = Kit()
-    k.gopuram(0, 0, 0, 34, 20, 52, MARBLE, tiers=8, trim=GOLD)
+    W, D, H, T = 34.0, 20.0, 52.0, 8
+    k.gopuram(0, 0, 0, W, D, H, MARBLE, tiers=T, trim=GOLD)
+    base_h = H * 0.22
+    th = (H - base_h) / T
+    # gilded door frame with a kirtimukha arch, pilasters on the base, corner kalashas on every tier
+    for sx in (-1, 1):
+        k.box((sx * 4.6, -D / 2 - 0.45, base_h * 0.34), (1.1, 0.9, base_h * 0.68), GOLD)
+        for px in (9.0, 14.5):
+            k.box((sx * px, -D / 2 - 0.35, base_h * 0.5), (1.4, 0.7, base_h), SAND)
+    arch(k, (0, -D / 2 - 0.5, base_h * 0.66), 10.2, 2.6, 0.6, 1.0, GOLD, "X", 16)
+    k.box((0, -D / 2 - 0.4, base_h * 0.66 + 2.9), (3.0, 0.8, 1.8), GOLD)
+    for i in range(T):
+        t = i / T
+        sw, sd = W * (1 - 0.58 * t), D * (1 - 0.45 * t)
+        zz = base_h + i * th + th * 0.97
+        for sx in (-1, 1):
+            k.kalash(sx * sw * 0.5, -sd * 0.5 - 0.3, zz, 0.42, GOLD)
     for sx in (-1, 1):
         k.box((sx * 21, 0, 8), (8, 18, 20), SAND)
         chhatri(k, sx * 21, 0, 18, 1.4, MARBLE, GOLD)
@@ -805,18 +830,50 @@ def k_sabha_shell():
     return k
 
 
+def _bar_yz(k, a, b, t, depth, m):
+    """Square bar between two points in the local Y-Z plane (window lattice), depth along X."""
+    a, b = Vector(a), Vector(b)
+    d = b - a
+    ang = math.atan2(d.z, d.y)
+    c = (a + b) / 2
+    mat = (Matrix.Translation(c) @ Matrix.Rotation(ang, 4, "X") @ Matrix.Diagonal((depth, d.length, t, 1)))
+    k._paint(bmesh.ops.create_cube(k.bm, size=1, matrix=mat)["verts"], m)
+
+
 def k_sabha_jali():
-    """Pierced marble lattice window (fits a 4.4 x 5.5 m opening) with a cusped frame."""
+    """Pierced marble jali (fits a 4.4 x 5.5 m opening): diamond lattice clipped to the opening, gold rosettes at
+    the crossings, a cusped arch head and a marble frame."""
     k = Kit()
     w, h = WIN_W, WIN_Z1 - WIN_Z0
-    for i in range(7):
-        y = -w / 2 + (i + 0.5) * w / 7
-        k.box((0, y, h / 2), (0.14, 0.07, h), MARBLE)
-    for j in range(8):
-        z = (j + 0.5) * h / 8
-        k.box((0, 0, z), (0.14, w, 0.07), MARBLE)
-    for i in range(7):  # diamond pierce accents
-        k.box((0, -w / 2 + (i + 0.5) * w / 7, h * 0.5), (0.16, 0.16, 0.16), GOLD)
+    y0, y1, z0, z1 = -w / 2, w / 2, 0.0, h * 0.82        # lattice field below the arch head
+    step = 0.62
+    for sgn in (1, -1):
+        c = -(w + h)
+        while c < w + h:
+            pts = []
+            # line: z - z0 = sgn * (y - y0) + c ; clip to the field rectangle
+            for y in (y0, y1):
+                z = z0 + sgn * (y - y0) + c
+                if z0 <= z <= z1:
+                    pts.append((0, y, z))
+            for z in (z0, z1):
+                y = y0 + (z - z0 - c) * sgn
+                if y0 < y < y1:
+                    pts.append((0, y, z))
+            if len(pts) >= 2:
+                a, b = pts[0], pts[1]
+                if (Vector(a) - Vector(b)).length > 0.2:
+                    _bar_yz(k, a, b, 0.07, 0.12, MARBLE)
+            c += step
+    for i in range(6):           # rosettes on the centre column of crossings
+        k.box((0, 0, z0 + step * 0.5 * (2 * i + 1)), (0.16, 0.18, 0.18), GOLD)
+    # cusped arch head: stepped corbels closing the top of the opening
+    for j in range(4):
+        r = (w / 2) * (1 - j / 4)
+        zz = z1 + j * (h - z1) / 4
+        for sy in (-1, 1):
+            k.box((0, sy * (w / 2 - (w / 2 - r) / 2 - 0.05), zz + (h - z1) / 8), (0.2, w / 2 - r + 0.3, (h - z1) / 4), MARBLE)
+    k.box((0, 0, z1), (0.2, w, 0.1), GOLD)
     for sy in (-1, 1):
         k.box((0, sy * (w / 2 - 0.12), h / 2), (0.4, 0.24, h), MARBLE)
     k.box((0, 0, 0.12), (0.4, w, 0.24), MARBLE)
@@ -1319,9 +1376,9 @@ def build_city(w):
     w.add("boat_small", k_boat_small())
     w.add("barge", k_barge())
     for _ in range(26):
-        w.put("boat_small", r.uniform(-900, 900), r.uniform(-380, -130), -1.9, r.uniform(-25, 25) + r.choice((0, 180)), r.uniform(0.9, 1.2))
+        w.put("boat_small", r.uniform(-900, 900), r.uniform(-380, -140), WATER_Z - 0.4, r.uniform(-25, 25) + r.choice((0, 180)), r.uniform(0.9, 1.2))
     for x, y, yaw in ((-260, -200, 8), (180, -260, -6), (420, -170, 12), (-520, -300, 0), (40, -330, 175)):
-        w.put("barge", x, y, -2.4, yaw)
+        w.put("barge", x, y, WATER_Z - 0.9, yaw)
     w.add("mannequin", k_mannequin())
     w.add("mannequin_seated", k_mannequin_seated())
     return w
@@ -1379,6 +1436,13 @@ def place_city_cameras(w):
     k.box((0, 0, -0.2), (15, 15, 0.4), MARBLE)
     w.add("fg_burj", k)
     w.put("fg_burj", cam["loc"][0], cam["loc"][1] + 2, cam["loc"][2] - 1.7)
+    floor = cam["loc"][2] - 1.7
+    kp = Kit()   # the burj's balcony arms: solid piers carrying the corner parapets down to the bank
+    ph = floor + 9.0
+    kp.box((0, 0.05, -ph / 2), (1.9, 0.6, ph), SAND)
+    kp.box((0, 0.05, -0.3), (2.05, 0.66, 0.6), MARBLE)
+    kp.box((0, -0.27, -0.8), (2.05, 0.04, 0.1), GOLD)
+    w.add("fg_pier", kp)
     w.add("fg_parapet", k_fg_parapet())
     w.add("fg_parapet_r", k_fg_parapet(True))
     w.add("fg_chhatri", k_fg_chhatri())
@@ -1388,16 +1452,25 @@ def place_city_cameras(w):
     for u in (-0.9, 0.9):
         p = cam_point(cam, u * 1.05, -0.95, 13.0)
         w.put("fg_parapet_r" if u > 0 else "fg_parapet", p.x, p.y, floor, yaw, 0.62)
+        w.put("fg_pier", p.x, p.y + 0.0, floor, yaw)
     for u, d, yb in ((-0.25, 330, 10), (0.18, 280, -14), (0.42, 360, 4), (-0.5, 250, 170), (0.7, 300, -8)):
         p = cam_point(cam, u, 0, d)           # boats on the Ganga inside the river band of the frame
-        w.put("boat_small", p.x, p.y, -1.9, yaw + yb, 1.1)
+        w.put("boat_small", p.x, p.y, WATER_Z - 0.4, yaw + yb, 1.1)
     p = cam_point(cam, 0.05, 0, 400)
-    w.put("barge", p.x, p.y, -2.4, yaw + 4)
-    p = cam_point(cam, -0.62, 0, 300)   # jal-mandir pavilion standing in the river, left third
-    w.put("fg_chhatri", p.x, p.y, -0.5, yaw + 12, 1.3)
+    w.put("barge", p.x, p.y, WATER_Z - 0.9, yaw + 4)
+    p = cam_point(cam, -0.5, 0, 300)   # jal-mandir pavilion standing in the river, left third
+    w.put("fg_chhatri", p.x, p.y, WATER_Z + 3.4, yaw + 12, 1.3)
     p = cam_point(cam, 1.06, 1.12, 13.0)
     w.put("fg_branch", p.x, p.y, p.z, yaw, 0.5)
     # street level, on the avenue toward the palace
+    # river level: from a boat off the ghats, the quay and the river-gate gopura, with the palace above the city
+    gc = dict(loc=(20.0, -182.0, WATER_Z + 3.4), target=(0.0, -70.0, 7.0), lens=26, shift_y=0.1, group="city",
+              sun=(18, 236), exposure=0.35)
+    CAMS["ghats"] = gc
+    yaw_g = math.degrees(math.atan2(-(gc["target"][0] - gc["loc"][0]), gc["target"][1] - gc["loc"][1]))
+    for u, v, d, yb, sc_ in ((-0.62, -0.55, 40.0, 80, 1.0), (0.66, -0.5, 46.0, 100, 1.0), (0.9, -0.6, 28.0, 75, 1.0)):
+        p = cam_point(gc, u, v, d)
+        w.put("boat_small", p.x, p.y, WATER_Z - 0.4, yaw_g + yb, sc_)
     # street level on the upper (L2) avenue: houses and toranas lead to the acropolis stair, gate and palace
     CAMS["city_street"] = dict(loc=(-3.5, 534, L2 + 1.7), target=(0, 818, 60), lens=24, shift_y=0.1, group="city",
                                sun=(24, 254), exposure=0.4)
@@ -1594,21 +1667,21 @@ def paint_sky():
     # clouds: stretched noise on the view direction, only in a band above the horizon
     tc = next(n for n in N if n.type == "TEX_COORD")
     mp = N.new("ShaderNodeMapping")
-    mp.inputs["Scale"].default_value = (1.2, 1.2, 6.0)
+    mp.inputs["Scale"].default_value = (1.0, 1.0, 4.0)
     L.new(tc.outputs["Generated"], mp.inputs["Vector"])
     nz = N.new("ShaderNodeTexNoise")
-    nz.inputs["Scale"].default_value = 2.2
-    nz.inputs["Detail"].default_value = 5
+    nz.inputs["Scale"].default_value = 3.0
+    nz.inputs["Detail"].default_value = 8
     nz.inputs["Roughness"].default_value = 0.55
     L.new(mp.outputs["Vector"], nz.inputs["Vector"])
     cm = N.new("ShaderNodeMapRange")
-    cm.inputs["From Min"].default_value = 0.44
-    cm.inputs["From Max"].default_value = 0.62
+    cm.inputs["From Min"].default_value = 0.45
+    cm.inputs["From Max"].default_value = 0.6
     L.new(nz.outputs["Fac"], cm.inputs["Value"])
     band = N.new("ShaderNodeMapRange")   # fade in above the horizon, out toward the zenith
     band.interpolation_type = "SMOOTHSTEP"
     band.inputs["From Min"].default_value = 0.0
-    band.inputs["From Max"].default_value = 0.32
+    band.inputs["From Max"].default_value = 0.9
     band.inputs["To Min"].default_value = 0.0
     band.inputs["To Max"].default_value = 1.0
     L.new(src, band.inputs["Value"])
@@ -1788,10 +1861,32 @@ def main():
         "summary": {k: v for k, v in sorted(counts.items())},
         "instances": w.layout,
     })
+    if EXPORT_KIT:
+        export_kit(w, EXPORT_KIT)
     os.makedirs(os.path.dirname(BLEND), exist_ok=True)
     bpy.context.preferences.filepaths.save_version = 0
     bpy.ops.wm.save_as_mainfile(filepath=BLEND, compress=True)
     print("DONE pieces", len(pieces), "instances", len(w.layout), "tris unique", tri_unique, "build", build_s, "s", flush=True)
+
+
+def export_kit(w, outdir):
+    """One GLB per kit piece (plain material values, no image textures) plus kit_manifest.json."""
+    os.makedirs(outdir, exist_ok=True)
+    rows = []
+    for name, me in w.meshes.items():
+        ob = bpy.data.objects.new(f"SM_HST_{name}", me)
+        bpy.context.scene.collection.objects.link(ob)
+        path = os.path.join(outdir, f"SM_HST_{name}.glb")
+        with bpy.context.temp_override(selected_objects=[ob], active_object=ob, object=ob):
+            for o in bpy.context.view_layer.objects:
+                o.select_set(o == ob)
+            bpy.ops.export_scene.gltf(filepath=path, use_selection=True, export_format="GLB", export_apply=False,
+                                      export_yup=True, export_materials="EXPORT")
+        rows.append({"piece": name, "glb": os.path.basename(path), "group": w.piece_group.get(name, "city"),
+                     "tris": sum(len(p.vertices) - 2 for p in me.polygons), "size_m": [round(v, 1) for v in _dims(me)]})
+        bpy.data.objects.remove(ob)
+    _write_json(os.path.join(outdir, "kit_manifest.json"), rows)
+    print("EXPORTED", len(rows), "pieces to", outdir, flush=True)
 
 
 def _dims(me):

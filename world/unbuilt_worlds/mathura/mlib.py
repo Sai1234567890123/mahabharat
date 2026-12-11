@@ -527,7 +527,8 @@ def paint_sky(H, W, top, bottom, clouds=0.3, cloud_col=(1.0, 0.95, 0.85), cloud_
     return np.clip(sky, 0, 1)
 
 
-def painted_post(src_png, dst_jpg, bloom=0.18, haze=(0.0, (0.95, 0.85, 0.75)), warm=0.04, vignette=0.22, quality=85, sky=None):
+def painted_post(src_png, dst_jpg, bloom=0.18, haze=(0.0, (0.95, 0.85, 0.75)), warm=0.04, vignette=0.22, quality=85, sky=None,
+                 mist=None):
     """Painterly finish in numpy: optional painted sky plate behind the render's alpha, soft bloom on highlights,
     a lifted haze veil toward the top of frame, split-tone (warm highlights / cool shadows) and a gentle vignette."""
     import numpy as np
@@ -549,6 +550,14 @@ def painted_post(src_png, dst_jpg, bloom=0.18, haze=(0.0, (0.95, 0.85, 0.75)), w
         bl = np.asarray(hi_im.filter(ImageFilter.GaussianBlur(radius=max(4, W // 60)))).astype(np.float32) / 255.0
         bl2 = np.asarray(hi_im.filter(ImageFilter.GaussianBlur(radius=max(8, W // 18)))).astype(np.float32) / 255.0
         a = 1 - (1 - a) * (1 - bloom * (0.6 * bl + 0.6 * bl2))
+    if mist:      # soft horizontal mist band (e.g. river mist at dawn): (strength, centre_row, half_height, rgb)
+        ms, mc, mh, mcol = mist
+        ys = np.linspace(0.0, 1.0, H, dtype=np.float32)
+        band = ms * np.exp(-((ys - mc) / mh) ** 2)
+        xs = np.linspace(0.0, 1.0, W, dtype=np.float32)
+        streak = 0.75 + 0.25 * np.sin(xs * 9.0 + 1.3) * np.sin(xs * 23.0)
+        m = (band[:, None] * streak[None, :])[..., None]
+        a = a * (1 - m) + np.array(mcol, np.float32) * m
     hz, hc = haze
     if hz > 0:
         ys = np.linspace(1.0, 0.0, H, dtype=np.float32)[:, None, None]

@@ -1,0 +1,4749 @@
+{
+ "episode": "s4e14_savitri",
+ "season": 4,
+ "ep": 14,
+ "title": "Savitri",
+ "runtime_s": 1200,
+ "aspect": "16:9 with 9:16 safe centre band",
+ "source": "Ganguli, Vana Parva (mahabharat-research/source/B03-vana.txt) lines 30846-31697 (B03C291-B03C297), 31701-31915 and 32429-32550 (B03C298-B03C300, B03C307 end, B03C308), 32570-33243 (B03C309-B03C312)",
+ "location": "Frame: the Kamyaka forest hermitage of the exiled Pandavas. Nested tale (storybook layer): the Madra palace and its fire hall, forest roads of royal sages' hermitages, Dyumatsena's asylum under a Sala tree, the forest of the death and the dusk path south. Then Hastinapura (Karna's bedchamber, the noon ghat) and the Dwaitavana lake. Vedic-era material culture only: leaf huts, fire altars, wooden chariots without stirrups, bark, deer-skin and cotton; no stone temples with idols, no paper.",
+ "route_status": "proposed 2026-12-11 by Claude; sai approves (Decision A: AI only for wides, crowds, sky, water)",
+ "layers": {
+  "frame": "Frame layer (series look): gold key, blue shadow, painted far plates.",
+  "storybook": "Storybook layer: SVT palette sacrificial saffron #E8A23A, sala green #3F6B3A, bark red #8E3B2A, dusk violet #3B2E5A, moon silver #C9D3E6; softer values, broader brush, warm paper-grain vignette. Transitions in and out of the tale are painted cards (PLAN-091) that dissolve into 3D."
+ },
+ "scenes": [
+  {
+   "id": "sc01",
+   "title": "A More Faithful Lady?",
+   "dur_s": 60,
+   "lines": "30851-30862",
+   "verdict": "canon + dramatised",
+   "matched_ue5_world": "/Game/ForestRuins/L_ForestRuins",
+   "world_code": "KMY",
+   "layer": "frame",
+   "location": "The Kamyaka hermitage at dusk after Jayadratha's defeat: leaf huts, the sacred fire, the old sage Markandeya seated as guest; Draupadi at the fire.",
+   "screen_direction": "Yudhishthira LEFT facing right; Markandeya RIGHT facing left; Draupadi LEFT background by the fire, the brothers behind her"
+  },
+  {
+   "id": "sc02",
+   "title": "The Goddess in the Fire",
+   "dur_s": 80,
+   "lines": "30862-30919",
+   "verdict": "canon",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "world_code": "MDR (re-dress of HST kit)",
+   "layer": "storybook",
+   "location": "The Madra king's palace and its Agnihotra fire hall, re-dressed from the Hastinapur kit in the storybook palette.",
+   "screen_direction": "Ashwapati LEFT facing right at the fire; the goddess rises CENTRE-RIGHT in a locked symmetrical frame"
+  },
+  {
+   "id": "sc03",
+   "title": "Choose for Yourself",
+   "dur_s": 80,
+   "lines": "30922-30993",
+   "verdict": "canon + dramatised",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "world_code": "MDR (re-dress of HST kit)",
+   "layer": "storybook",
+   "location": "The Madra court; then a golden car on forest roads between hermitages of royal sages; then the court again with Narada.",
+   "screen_direction": "Ashwapati CENTRE on the throne; Savitri LEFT facing right; her journey runs LEFT to RIGHT; Narada RIGHT of the king"
+  },
+  {
+   "id": "sc04",
+   "title": "One Year",
+   "dur_s": 85,
+   "lines": "30993-31054",
+   "verdict": "canon",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "world_code": "MDR (re-dress of HST kit)",
+   "layer": "storybook",
+   "location": "The Madra court, a lamp-lit audience: the king, the sage Narada, Savitri standing with joined hands.",
+   "screen_direction": "Savitri LEFT facing right; Ashwapati CENTRE; Narada RIGHT facing left. Hold the line"
+  },
+  {
+   "id": "sc05",
+   "title": "Bark and Red Cloth",
+   "dur_s": 60,
+   "lines": "31060-31117",
+   "verdict": "canon",
+   "matched_ue5_world": "/Game/Unbuilt/L_Hermitage",
+   "world_code": "HRM",
+   "layer": "storybook",
+   "location": "The forest asylum of the blind, exiled Dyumatsena: a Sala tree with a kusa-grass seat, leaf huts, a fire altar.",
+   "screen_direction": "Ashwapati and his Brahmanas arrive from LEFT facing right; Dyumatsena RIGHT under the Sala tree facing left"
+  },
+  {
+   "id": "sc06",
+   "title": "Three Nights",
+   "dur_s": 75,
+   "lines": "31126-31216",
+   "verdict": "canon",
+   "matched_ue5_world": "/Game/Unbuilt/L_Hermitage",
+   "world_code": "HRM",
+   "layer": "storybook",
+   "location": "The asylum on the fated morning; then the forest path into flowering woods with peacocks and sacred streams.",
+   "screen_direction": "Savitri LEFT facing right; Dyumatsena and Saivya RIGHT; the forest lies frame RIGHT, so the couple walk LEFT to RIGHT"
+  },
+  {
+   "id": "sc07",
+   "title": "The Noose",
+   "dur_s": 90,
+   "lines": "31222-31268",
+   "verdict": "canon",
+   "matched_ue5_world": "/Game/Unbuilt/L_Hermitage",
+   "world_code": "HRM",
+   "layer": "storybook",
+   "location": "A forest clearing in late afternoon: felled branches, a wallet of fruits, the axe in the grass.",
+   "screen_direction": "Savitri LEFT, seated, Satyavan's head in her lap; Yama RIGHT facing left. Yama always stays frame RIGHT"
+  },
+  {
+   "id": "sc08",
+   "title": "Seven Paces",
+   "dur_s": 85,
+   "lines": "31268-31343",
+   "verdict": "canon",
+   "matched_ue5_world": "/Game/Unbuilt/L_Hermitage",
+   "world_code": "HRM",
+   "layer": "storybook",
+   "location": "The forest path running south at dusk, deepening into night as they walk; the trees thin and the sky opens; no realm of the dead is shown (Ganguli has her follow on foot, going south).",
+   "screen_direction": "Yama walks south = frame RIGHT, leading; Savitri follows from LEFT, always LEFT of Yama; both move LEFT to RIGHT. Never cross"
+  },
+  {
+   "id": "sc09",
+   "title": "The Incomparable Boon",
+   "dur_s": 75,
+   "lines": "31344-31415",
+   "verdict": "canon",
+   "matched_ue5_world": "/Game/Unbuilt/L_Hermitage",
+   "world_code": "HRM",
+   "layer": "storybook",
+   "location": "The same dusk path; then back in the forest clearing where Satyavan's body lies.",
+   "screen_direction": "Savitri LEFT facing right; Yama RIGHT, now stopped and turned to face left"
+  },
+  {
+   "id": "sc10",
+   "title": "The Night Way Home",
+   "dur_s": 85,
+   "lines": "31416-31697",
+   "verdict": "canon + dramatised",
+   "matched_ue5_world": "/Game/Unbuilt/L_Hermitage",
+   "world_code": "HRM",
+   "layer": "storybook",
+   "location": "The forest at night under a moon between the trees, a burning tree in the distance; the asylum lit by a fire; then the Kamyaka frame again.",
+   "screen_direction": "The way home runs RIGHT to LEFT (the morning path reversed); at the asylum the couple enter from frame RIGHT; Dyumatsena and Saivya LEFT facing right. Frame: Yudhishthira LEFT, Markandeya RIGHT"
+  },
+  {
+   "id": "sc11",
+   "title": "The Dream",
+   "dur_s": 85,
+   "lines": "31712-31915",
+   "verdict": "canon",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "world_code": "HST",
+   "layer": "frame",
+   "location": "Karna's bedchamber in Hastinapura at night: a rich bed with a costly sheet, lamp-light, a window to the dark; then dawn at his prayers.",
+   "screen_direction": "Karna RIGHT (his locked side) facing left; Surya in Brahmana form LEFT facing right"
+  },
+  {
+   "id": "sc12",
+   "title": "The Armour and the Dart",
+   "dur_s": 90,
+   "lines": "32429-32550",
+   "verdict": "canon + changed",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "world_code": "HST",
+   "layer": "frame",
+   "location": "The ghat steps on the Ganga at Hastinapura at mid-day; Karna rising from the water to worship the sun; Brahmanas waiting on the steps.",
+   "screen_direction": "Karna RIGHT facing left; Indra as a Brahmana LEFT facing right; the river behind Karna"
+  },
+  {
+   "id": "sc13",
+   "title": "The Deer and the Lake",
+   "dur_s": 85,
+   "lines": "32580-32760",
+   "verdict": "canon",
+   "matched_ue5_world": "/Game/ForestRuins/L_ForestRuins",
+   "world_code": "DVT (re-dress of KMY kit)",
+   "layer": "frame",
+   "location": "Dwaitavana: a Brahmana's hermitage, the chase through deep forest, a banyan's shade, then a crystal lake with lotuses, canes and cranes.",
+   "screen_direction": "The chase runs LEFT to RIGHT; each brother reaches the lake from LEFT; the lake lies frame RIGHT"
+  },
+  {
+   "id": "sc14",
+   "title": "The Questions",
+   "dur_s": 85,
+   "lines": "32764-33111",
+   "verdict": "canon + dramatised",
+   "matched_ue5_world": "/Game/ForestRuins/L_ForestRuins",
+   "world_code": "DVT (re-dress of KMY kit)",
+   "layer": "frame",
+   "location": "The Dwaitavana lake in late afternoon; the four brothers lying on the bank as if asleep; a tall tree over the water.",
+   "screen_direction": "Yudhishthira LEFT facing right, standing in the shallows; the Yaksha RIGHT on the tree, later standing on one leg in the water; the brothers lie across the foreground"
+  },
+  {
+   "id": "sc15",
+   "title": "Let Nakula Live",
+   "dur_s": 80,
+   "lines": "33111-33243",
+   "verdict": "canon",
+   "matched_ue5_world": "/Game/ForestRuins/L_ForestRuins",
+   "world_code": "DVT (re-dress of KMY kit)",
+   "layer": "frame",
+   "location": "The lake at sunset; then a locked sacred frame as the Yaksha is revealed as Dharma.",
+   "screen_direction": "Yudhishthira LEFT facing right; the Yaksha RIGHT; Dharma appears CENTRE in a locked symmetrical frame"
+  }
+ ],
+ "shots": [
+  {
+   "id": "E14-01-01",
+   "scene": "sc01",
+   "dur": 12,
+   "chars": [],
+   "beat": "hook",
+   "shot_type": "establishing_wide",
+   "panel": "kamyaka_dusk",
+   "camera": "Extreme wide, 24mm, slow push-in",
+   "lens_mm": 24,
+   "camera_move": "slow push-in",
+   "action": "Dusk over the Kamyaka hermitage; smoke from the sacred fire; small figures gathered round it.",
+   "frame": "Painted forest of exile under a violet-gold dusk sky: giant trees, leaf huts, one thin column of fire smoke; seven tiny figures at the fire, one in white sitting a little apart (the guest sage). No figure larger than a thumbnail. Frame layer (series look): gold key, blue shadow, painted far plates.",
+   "motion": [
+    "0-6s: slow push-in over the canopy.",
+    "6-12s: settle on the fire and the small circle of figures."
+   ],
+   "sound": "Evening crickets, fire crackle, a far peacock call.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Establishing wide of land and sky only. Drive from our UE 5.8 render of L_ForestRuins dressed as the Kamyaka hermitage (first and last frames locked); AI (Wan 2.2) adds only smoke drift, leaf motion and sky. The figures are 3D proxies in the render, too small for face work.",
+   "matched_ue5_world": "/Game/ForestRuins/L_ForestRuins",
+   "layer": "frame",
+   "assets": {
+    "megascans": [
+     "MS-8a8981c4",
+     "MS-31b154e8",
+     "MS-c790fa59"
+    ],
+    "polyhaven": [
+     "PO-forest_grove"
+    ],
+    "built": [
+     "SET-forest_ruins"
+    ],
+    "freesound": [
+     "FS-594558",
+     "FS-779877",
+     "FS-688203"
+    ],
+    "india_pack": [
+     "thatched_hut",
+     "havan_kund"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "30846-30851",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E14-01-02",
+   "scene": "sc01",
+   "dur": 14,
+   "chars": [
+    "@yudhishthira",
+    "@markandeya"
+   ],
+   "beat": "setup",
+   "shot_type": "two_shot",
+   "panel": "yudhishthira_asks",
+   "camera": "Two-shot, 50mm, locked",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "Yudhishthira, still raw from Draupadi's abduction, asks the old sage whether any woman has ever been like her.",
+   "frame": "@yudhishthira in his Exile variant LEFT, seated on a deer-skin facing right, hands open in his lap; @markandeya RIGHT on a kusa mat facing left: the deathless sage with the face of a man of twenty-five and long straight silver-grey hair to the waist held by a kusa band, as his passport (B03 19516-19521). Firelight between them. Frame layer (series look): gold key, blue shadow, painted far plates.",
+   "motion": [
+    "0-8s: Yudhishthira speaks, eyes on the fire.",
+    "8-14s: he looks up at the sage."
+   ],
+   "sound": "Fire crackle; a low tanpura-like drone enters.",
+   "dialogue": [
+    {
+     "who": "@yudhishthira",
+     "line": "I grieve not so much for myself, or my brothers, or the lost kingdom, as for this daughter of Drupada.",
+     "lang": "hi",
+     "lines": "30851-30854"
+    },
+    {
+     "who": "@yudhishthira",
+     "line": "Hast thou ever seen or heard of a lady like her?",
+     "lang": "hi",
+     "lines": "30856-30857"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/ForestRuins/L_ForestRuins",
+   "layer": "frame",
+   "assets": {
+    "megascans": [
+     "MS-9bf89b93",
+     "MS-31b154e8"
+    ],
+    "built": [
+     "SET-forest_ruins"
+    ],
+    "mixamo": [
+     "MX-Sitting_Talking_fbx_Sitting_Talking"
+    ],
+    "freesound": [
+     "FS-779877",
+     "FS-473854"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "30851-30857",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E14-01-03",
+   "scene": "sc01",
+   "dur": 10,
+   "chars": [
+    "@draupadi"
+   ],
+   "beat": "reaction",
+   "shot_type": "hero_closeup",
+   "panel": "draupadi_listens",
+   "camera": "Close-up, 85mm, slow push-in",
+   "lens_mm": 85,
+   "camera_move": "slow push-in",
+   "action": "Draupadi, by the fire, hears herself spoken of and does not look up.",
+   "frame": "@draupadi in her Exile variant LEFT third, facing right, firelight on one cheek, unbound hair, a water pot beside her; eyes on the flames, still. Background soft: leaf hut and dark trees. Frame layer (series look): gold key, blue shadow, painted far plates.",
+   "motion": [
+    "0-10s: slow push-in; she lowers her eyes; a spark rises past her face."
+   ],
+   "sound": "Fire; the drone holds.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "3d",
+   "matched_ue5_world": "/Game/ForestRuins/L_ForestRuins",
+   "layer": "frame",
+   "assets": {
+    "megascans": [
+     "MS-9bf89b93",
+     "MS-31b154e8"
+    ],
+    "built": [
+     "SET-forest_ruins"
+    ],
+    "mixamo": [
+     "MX-Sitting_Idle_fbx_Sitting_Idle"
+    ],
+    "freesound": [
+     "FS-779877",
+     "FS-680476"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "30851-30857",
+    "verdict": "dramatised"
+   }
+  },
+  {
+   "id": "E14-01-04",
+   "scene": "sc01",
+   "dur": 14,
+   "chars": [
+    "@markandeya",
+    "@yudhishthira"
+   ],
+   "beat": "setup",
+   "shot_type": "over_shoulder",
+   "panel": "markandeya_begins",
+   "camera": "Over-shoulder, 50mm, slow push",
+   "lens_mm": 50,
+   "camera_move": "slow push-in",
+   "action": "Markandeya begins the story of Savitri.",
+   "frame": "Over @yudhishthira's left shoulder (LEFT, soft) onto @markandeya RIGHT facing left, one hand lifted in the gesture of telling, fire glow under his face. Frame layer (series look): gold key, blue shadow, painted far plates.",
+   "motion": [
+    "0-14s: slow push onto the sage as he begins."
+   ],
+   "sound": "Fire; a single singing-bowl tone under his first word.",
+   "dialogue": [
+    {
+     "who": "@markandeya",
+     "line": "Listen, O king, how a princess named Savitri won all the merit of faithful women.",
+     "lang": "hi",
+     "lines": "30860-30862"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/ForestRuins/L_ForestRuins",
+   "layer": "frame",
+   "assets": {
+    "megascans": [
+     "MS-9bf89b93",
+     "MS-31b154e8"
+    ],
+    "built": [
+     "SET-forest_ruins"
+    ],
+    "mixamo": [
+     "MX-Sitting_Talking_fbx_Sitting_Talking"
+    ],
+    "freesound": [
+     "FS-779877",
+     "FS-436421"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "30860-30862",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E14-01-05",
+   "scene": "sc01",
+   "dur": 10,
+   "chars": [],
+   "beat": "transition",
+   "shot_type": "insert",
+   "panel": "sparks_to_card",
+   "camera": "Insert, 35mm, tilt up",
+   "lens_mm": 35,
+   "camera_move": "tilt up",
+   "action": "Sparks from the fire rise and turn into the first painted card of the tale.",
+   "frame": "Close on the fire's tips; sparks rise into the dark and spread into the brushed edge of a painted card: a palace fire hall in saffron and gold. Frame layer (series look): gold key, blue shadow, painted far plates.",
+   "motion": [
+    "0-5s: tilt up with the sparks.",
+    "5-10s: dissolve through the painted card (PLAN-091) into 3D."
+   ],
+   "sound": "Fire whoosh; one bell; the storybook bansuri theme begins.",
+   "dialogue": [],
+   "grade": "C",
+   "route": "3d",
+   "matched_ue5_world": "/Game/ForestRuins/L_ForestRuins",
+   "layer": "frame",
+   "assets": {
+    "megascans": [
+     "MS-9bf89b93",
+     "MS-31b154e8"
+    ],
+    "built": [
+     "SET-forest_ruins"
+    ],
+    "planned": [
+     "PLAN-091"
+    ],
+    "freesound": [
+     "FS-779877",
+     "FS-563016",
+     "FS-711031"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "30860-30862",
+    "verdict": "dramatised"
+   }
+  },
+  {
+   "id": "E14-02-01",
+   "scene": "sc02",
+   "dur": 12,
+   "chars": [],
+   "beat": "setup",
+   "shot_type": "establishing_wide",
+   "panel": "madra_dawn",
+   "camera": "Extreme wide, 24mm, slow crane down",
+   "lens_mm": 24,
+   "camera_move": "slow crane down",
+   "action": "Dawn over the city of the Madras; smoke rises from the king's fire hall.",
+   "frame": "Storybook city on a river plain at dawn: terraced palace roofs in cream sandstone, banners, a single smoke column from the fire hall at the centre; far plains fading into haze. No figures. Storybook layer: SVT palette sacrificial saffron #E8A23A, sala green #3F6B3A, bark red #8E3B2A, dusk violet #3B2E5A, moon silver #C9D3E6; softer values, broader brush, warm paper-grain vignette.",
+   "motion": [
+    "0-12s: slow crane down from the sky to the smoke column."
+   ],
+   "sound": "Dawn birds, far temple bell, the bansuri theme.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Establishing wide, no characters. Drive from our L_Hastinapur re-dress render (depth + first frame) painted to the storybook palette; AI adds only smoke, birds and haze. The palace stays 3D on top.",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "layer": "storybook",
+   "assets": {
+    "megascans": [
+     "MS-e937396d",
+     "MS-133c3d6b"
+    ],
+    "ambientcg": [
+     "AM-Marble016",
+     "AM-Fabric085"
+    ],
+    "built": [
+     "HST-throne_hall",
+     "HST-lamp_pillar"
+    ],
+    "freesound": [
+     "FS-429048",
+     "FS-671260",
+     "FS-711031"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "30862-30868",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E14-02-02",
+   "scene": "sc02",
+   "dur": 18,
+   "chars": [
+    "@ashwapati"
+   ],
+   "beat": "setup",
+   "shot_type": "medium",
+   "panel": "eighteen_years",
+   "camera": "Medium, 50mm, locked with time-lapse light",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "The childless old king offers oblations at the Agnihotra fire, season after season, for eighteen years.",
+   "frame": "@ashwapati LEFT facing right, an ageing king in plain white with matted grey hair of a vow-keeper, seated at a square fire altar, ladle raised; behind him the hall's pillars; the light outside the pillars cycles through seasons (rain, gold, frost) while he stays still. Storybook layer: SVT palette sacrificial saffron #E8A23A, sala green #3F6B3A, bark red #8E3B2A, dusk violet #3B2E5A, moon silver #C9D3E6; softer values, broader brush, warm paper-grain vignette.",
+   "motion": [
+    "0-6s: ladle to fire, flame lifts.",
+    "6-14s: the light behind the pillars cycles through the seasons.",
+    "14-18s: his beard and hair a shade greyer; the fire still burns."
+   ],
+   "sound": "Fire crackle; chant bed; a soft tabla pulse keeping time with the years.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "layer": "storybook",
+   "assets": {
+    "megascans": [
+     "MS-9bf89b93",
+     "MS-e937396d"
+    ],
+    "built": [
+     "HST-lamp_pillar",
+     "FX-sacred_ring"
+    ],
+    "ambientcg": [
+     "AM-Marble016"
+    ],
+    "mixamo": [
+     "MX-Sitting_Idle_fbx_Sitting_Idle"
+    ],
+    "freesound": [
+     "FS-779877",
+     "FS-553453",
+     "FS-754070"
+    ],
+    "india_pack": [
+     "havan_kund"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "30868-30878",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E14-02-03",
+   "scene": "sc02",
+   "dur": 20,
+   "chars": [
+    "@savitri_devi",
+    "@ashwapati"
+   ],
+   "beat": "reveal",
+   "shot_type": "sacred",
+   "panel": "goddess_from_fire",
+   "camera": "Locked symmetrical, 35mm",
+   "lens_mm": 35,
+   "camera_move": "locked",
+   "action": "The goddess Savitri rises in embodied form from the Agnihotra fire and offers a boon; he asks for sons; she promises a daughter.",
+   "frame": "Strictly symmetrical frame: the fire altar at centre; @savitri_devi rising from the flames as a woman of flame-gold light, calm, her outline crisp and her inner form soft; @ashwapati small at frame left, palms joined. Glow on fire and light only, never on his skin. Storybook layer: SVT palette sacrificial saffron #E8A23A, sala green #3F6B3A, bark red #8E3B2A, dusk violet #3B2E5A, moon silver #C9D3E6; softer values, broader brush, warm paper-grain vignette.",
+   "motion": [
+    "0-6s: the fire lifts into a column of light.",
+    "6-14s: the goddess forms in the column and speaks.",
+    "14-20s: he answers; she gives the promise; the column sinks back into flame."
+   ],
+   "sound": "Fire roar into a held singing-bowl tone; silence under her lines.",
+   "dialogue": [
+    {
+     "who": "@savitri_devi",
+     "line": "Ask for the boon thou desirest, O Aswapati.",
+     "lang": "hi",
+     "lines": "30884-30886"
+    },
+    {
+     "who": "@ashwapati",
+     "line": "May many sons be born unto me, worthy of my race.",
+     "lang": "hi",
+     "lines": "30888"
+    },
+    {
+     "who": "@savitri_devi",
+     "line": "There shall speedily be born unto thee a daughter of great energy.",
+     "lang": "hi",
+     "lines": "30893-30894"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "layer": "storybook",
+   "assets": {
+    "megascans": [
+     "MS-9bf89b93",
+     "MS-e937396d"
+    ],
+    "built": [
+     "HST-lamp_pillar",
+     "FX-sacred_ring"
+    ],
+    "ambientcg": [
+     "AM-Marble016"
+    ],
+    "mixamo": [
+     "MX-Praying_fbx_Praying"
+    ],
+    "freesound": [
+     "FS-436421",
+     "FS-779877",
+     "FS-819733"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "30878-30896",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E14-02-04",
+   "scene": "sc02",
+   "dur": 15,
+   "chars": [
+    "@malavi",
+    "@ashwapati"
+   ],
+   "beat": "resolution",
+   "shot_type": "two_shot",
+   "panel": "lotus_eyed_daughter",
+   "camera": "Two-shot, 50mm, slow push",
+   "lens_mm": 50,
+   "camera_move": "slow push-in",
+   "action": "The queen of Malava gives birth to a daughter with lotus eyes; the king and the Brahmanas name her Savitri.",
+   "frame": "@malavi RIGHT, seated on a low bed, holding a swaddled newborn; @ashwapati LEFT bending toward them, joy on his old face; a lamp and flower offerings; the baby's face just visible, eyes open. Storybook layer: SVT palette sacrificial saffron #E8A23A, sala green #3F6B3A, bark red #8E3B2A, dusk violet #3B2E5A, moon silver #C9D3E6; softer values, broader brush, warm paper-grain vignette.",
+   "motion": [
+    "0-9s: push in as he takes the baby's hand.",
+    "9-15s: he lifts his eyes to the fire hall beyond, and names her."
+   ],
+   "sound": "Soft bells; the bansuri theme returns.",
+   "dialogue": [
+    {
+     "who": "@ashwapati",
+     "line": "She was given by the goddess Savitri. Let her be named Savitri.",
+     "lang": "hi",
+     "lines": "30910-30913"
+    }
+   ],
+   "grade": "B",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "layer": "storybook",
+   "assets": {
+    "megascans": [
+     "MS-e937396d",
+     "MS-133c3d6b"
+    ],
+    "ambientcg": [
+     "AM-Marble016",
+     "AM-Fabric085"
+    ],
+    "built": [
+     "HST-throne_hall",
+     "HST-lamp_pillar"
+    ],
+    "sketchfab": [
+     "SK-c1b7a1dc96"
+    ],
+    "freesound": [
+     "FS-563016",
+     "FS-711031"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "30903-30913",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E14-02-05",
+   "scene": "sc02",
+   "dur": 15,
+   "chars": [
+    "@savitri"
+   ],
+   "beat": "setup",
+   "shot_type": "hero_closeup",
+   "panel": "golden_image",
+   "camera": "Close-up, 85mm, slow arc",
+   "lens_mm": 85,
+   "camera_move": "slow arc",
+   "action": "Savitri grown: like a golden image, of a burning splendour that keeps every suitor away.",
+   "frame": "@savitri in her passport's Princess variant (safflower-red silk with a gold border, gold gauze uttariya, gold ear discs, plait wound with gold beads), lotus-leaf eyes, centre frame facing slightly right; behind her, soft and far, a hall of courtiers who look and look away. One warm rim of fire-light. Storybook layer: SVT palette sacrificial saffron #E8A23A, sala green #3F6B3A, bark red #8E3B2A, dusk violet #3B2E5A, moon silver #C9D3E6; softer values, broader brush, warm paper-grain vignette.",
+   "motion": [
+    "0-8s: slow arc round her face.",
+    "8-15s: a suitor's silhouette in the doorway turns aside."
+   ],
+   "sound": "Court murmur, far; the theme rises and holds.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "layer": "storybook",
+   "assets": {
+    "megascans": [
+     "MS-e937396d",
+     "MS-133c3d6b"
+    ],
+    "ambientcg": [
+     "AM-Marble016",
+     "AM-Fabric085"
+    ],
+    "built": [
+     "HST-throne_hall",
+     "HST-lamp_pillar"
+    ],
+    "freesound": [
+     "FS-675054",
+     "FS-711031"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "30914-30919",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E14-03-01",
+   "scene": "sc03",
+   "dur": 16,
+   "chars": [
+    "@savitri",
+    "@ashwapati"
+   ],
+   "beat": "setup",
+   "shot_type": "two_shot",
+   "panel": "father_charge",
+   "camera": "Two-shot, 50mm, locked",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "After a festival fast, Savitri brings the offered flowers to her father; he tells her that no one asks for her, so she must choose her own husband.",
+   "frame": "@savitri LEFT bowing to touch @ashwapati's feet, a plate of temple flowers in her hands; the king CENTRE-RIGHT on the throne, his face sad and proud. Lamp pillars behind. Storybook layer: SVT palette sacrificial saffron #E8A23A, sala green #3F6B3A, bark red #8E3B2A, dusk violet #3B2E5A, moon silver #C9D3E6; softer values, broader brush, warm paper-grain vignette.",
+   "motion": [
+    "0-6s: she bows and offers the flowers.",
+    "6-16s: he speaks; she listens with joined hands."
+   ],
+   "sound": "Lamp flicker; the theme low.",
+   "dialogue": [
+    {
+     "who": "@ashwapati",
+     "line": "Daughter, the time for bestowing thee is come, yet none asketh thee.",
+     "lang": "hi",
+     "lines": "30932-30933"
+    },
+    {
+     "who": "@ashwapati",
+     "line": "Seek thyself a husband equal to thee in qualities. Choose as thou listest.",
+     "lang": "hi",
+     "lines": "30934-30936"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "layer": "storybook",
+   "assets": {
+    "megascans": [
+     "MS-e937396d",
+     "MS-133c3d6b"
+    ],
+    "ambientcg": [
+     "AM-Marble016",
+     "AM-Fabric085"
+    ],
+    "built": [
+     "HST-throne_hall",
+     "HST-lamp_pillar"
+    ],
+    "mixamo": [
+     "MX-Kneeling_Down_fbx_Kneeling_Down",
+     "MX-Talking_fbx_Talking"
+    ],
+    "freesound": [
+     "FS-680476",
+     "FS-711031"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "30922-30944",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E14-03-02",
+   "scene": "sc03",
+   "dur": 14,
+   "chars": [
+    "@savitri"
+   ],
+   "beat": "transition",
+   "shot_type": "wide_action",
+   "panel": "golden_car_road",
+   "camera": "Wide, 35mm, tracking left to right",
+   "lens_mm": 35,
+   "camera_move": "tracking",
+   "action": "She sets out in a golden car with her father's old counsellors, through forests of royal sages' hermitages.",
+   "frame": "A golden car drawn by two horses (no stirrups, no saddles) moves LEFT to RIGHT along a forest road; @savitri standing in it, veil lifted; two white-haired counsellors on foot beside it; leaf huts in clearings. Storybook layer: SVT palette sacrificial saffron #E8A23A, sala green #3F6B3A, bark red #8E3B2A, dusk violet #3B2E5A, moon silver #C9D3E6; softer values, broader brush, warm paper-grain vignette.",
+   "motion": [
+    "0-14s: track alongside the car; hermitages pass behind."
+   ],
+   "sound": "Wheels on earth, hooves, forest birds.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "layer": "storybook",
+   "assets": {
+    "megascans": [
+     "MS-dae56d09",
+     "MS-fe82e705"
+    ],
+    "built": [
+     "HST-royal_chariot"
+    ],
+    "polyhaven": [
+     "PO-forest_grove"
+    ],
+    "planned": [
+     "PLAN-024"
+    ],
+    "freesound": [
+     "FS-437071",
+     "FS-675421",
+     "FS-427769"
+    ],
+    "india_pack": [
+     "ratha"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "30947-30958",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E14-03-03",
+   "scene": "sc03",
+   "dur": 14,
+   "chars": [
+    "@savitri"
+   ],
+   "beat": "action",
+   "shot_type": "medium",
+   "panel": "giving_wealth",
+   "camera": "Medium, 50mm, slow push",
+   "lens_mm": 50,
+   "camera_move": "slow push-in",
+   "action": "At each hermitage she bows to the elders' feet and gives away wealth.",
+   "frame": "@savitri LEFT, kneeling to an old ascetic at a hut's threshold and offering a cloth bundle; the counsellors behind her with baskets; the forest light green and gold. Storybook layer: SVT palette sacrificial saffron #E8A23A, sala green #3F6B3A, bark red #8E3B2A, dusk violet #3B2E5A, moon silver #C9D3E6; softer values, broader brush, warm paper-grain vignette.",
+   "motion": [
+    "0-7s: she bows.",
+    "7-14s: dissolve to a second hermitage, the same gesture."
+   ],
+   "sound": "Forest ambience; bells at each dissolve.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "layer": "storybook",
+   "assets": {
+    "megascans": [
+     "MS-0311f445",
+     "MS-dae56d09",
+     "MS-bac1254c"
+    ],
+    "built": [
+     "SET-hermitage"
+    ],
+    "mixamo": [
+     "MX-Kneeling_Down_fbx_Kneeling_Down"
+    ],
+    "freesound": [
+     "FS-427769",
+     "FS-563016"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "30953-30958",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E14-03-04",
+   "scene": "sc03",
+   "dur": 14,
+   "chars": [
+    "@satyavan"
+   ],
+   "beat": "setup",
+   "shot_type": "medium",
+   "panel": "clay_horses",
+   "camera": "Medium, 50mm, handheld drift",
+   "lens_mm": 50,
+   "camera_move": "handheld drift",
+   "action": "Glimpse of the youth she will choose: Satyavan, son of a blind king in exile, who as a boy made horses of clay.",
+   "frame": "Painted-memory frame: @satyavan at about twenty, bark cloth and deer-skin, a forest youth with a kind open face, crouched by a hut, shaping a small clay horse; behind him a blind old man at a fire. Edges brushed soft like a memory. Storybook layer: SVT palette sacrificial saffron #E8A23A, sala green #3F6B3A, bark red #8E3B2A, dusk violet #3B2E5A, moon silver #C9D3E6; softer values, broader brush, warm paper-grain vignette.",
+   "motion": [
+    "0-14s: drift past him as he sets the clay horse beside a row of others."
+   ],
+   "sound": "Birds, stream; a lighter phrase of the theme.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "layer": "storybook",
+   "assets": {
+    "megascans": [
+     "MS-0311f445",
+     "MS-dae56d09",
+     "MS-bac1254c"
+    ],
+    "built": [
+     "SET-hermitage"
+    ],
+    "mixamo": [
+     "MX-Farming_Pack_zip_kneeling_idle"
+    ],
+    "freesound": [
+     "FS-441216",
+     "FS-427769"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "30998-31001",
+    "verdict": "dramatised"
+   }
+  },
+  {
+   "id": "E14-03-05",
+   "scene": "sc03",
+   "dur": 22,
+   "chars": [
+    "@savitri",
+    "@ashwapati",
+    "@narada"
+   ],
+   "beat": "twist",
+   "shot_type": "two_shot",
+   "panel": "savitri_names_him",
+   "camera": "Two-shot, 50mm, slow push",
+   "lens_mm": 50,
+   "camera_move": "slow push-in",
+   "action": "Back at court, she finds her father sitting with Narada, bows to both, and names the man she has chosen.",
+   "frame": "@savitri LEFT facing right with joined hands; @ashwapati CENTRE on the throne; @narada RIGHT, white-haired, in bark-coloured cloth with his veena, seated beside the king. Lamp light. Storybook layer: SVT palette sacrificial saffron #E8A23A, sala green #3F6B3A, bark red #8E3B2A, dusk violet #3B2E5A, moon silver #C9D3E6; softer values, broader brush, warm paper-grain vignette.",
+   "motion": [
+    "0-6s: she bows to both.",
+    "6-22s: she tells of Dyumatsena and his son, ending on her choice."
+   ],
+   "sound": "Court hush; one tabla stroke on 'my lord'.",
+   "dialogue": [
+    {
+     "who": "@savitri",
+     "line": "Dyumatsena of the Salwas became blind, and an old enemy took his kingdom. He went into the woods with his wife and infant son.",
+     "lang": "hi",
+     "lines": "30983-30989"
+    },
+    {
+     "who": "@savitri",
+     "line": "That youth, fit to be my husband, I have accepted in my heart for my lord.",
+     "lang": "hi",
+     "lines": "30992-30993"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "layer": "storybook",
+   "assets": {
+    "megascans": [
+     "MS-e937396d",
+     "MS-133c3d6b"
+    ],
+    "ambientcg": [
+     "AM-Marble016",
+     "AM-Fabric085"
+    ],
+    "built": [
+     "HST-throne_hall",
+     "HST-lamp_pillar"
+    ],
+    "mixamo": [
+     "MX-Talking_fbx_Talking"
+    ],
+    "freesound": [
+     "FS-675054",
+     "FS-130422"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "30964-30993",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E14-04-01",
+   "scene": "sc04",
+   "dur": 16,
+   "chars": [
+    "@narada",
+    "@ashwapati"
+   ],
+   "beat": "twist",
+   "shot_type": "two_shot",
+   "panel": "narada_alas",
+   "camera": "Two-shot, 50mm, locked",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "Narada cries out that she has chosen wrong, and then praises Satyavan's every virtue.",
+   "frame": "@ashwapati CENTRE-LEFT turning to @narada RIGHT, who lifts one hand; @narada's face grave over a smile. Storybook layer: SVT palette sacrificial saffron #E8A23A, sala green #3F6B3A, bark red #8E3B2A, dusk violet #3B2E5A, moon silver #C9D3E6; softer values, broader brush, warm paper-grain vignette.",
+   "motion": [
+    "0-6s: Narada's 'Alas'.",
+    "6-16s: he lists the youth's virtues; the king leans in."
+   ],
+   "sound": "Silence, then the veena-like drone.",
+   "dialogue": [
+    {
+     "who": "@narada",
+     "line": "Alas, O king, Savitri hath committed a great wrong in choosing this Satyavan.",
+     "lang": "hi",
+     "lines": "30993-30995"
+    },
+    {
+     "who": "@narada",
+     "line": "In energy he is like the sun, in wisdom like Vrihaspati, forgiving like the Earth.",
+     "lang": "hi",
+     "lines": "31004-31007"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "layer": "storybook",
+   "assets": {
+    "megascans": [
+     "MS-e937396d",
+     "MS-133c3d6b"
+    ],
+    "ambientcg": [
+     "AM-Marble016",
+     "AM-Fabric085"
+    ],
+    "built": [
+     "HST-throne_hall",
+     "HST-lamp_pillar"
+    ],
+    "mixamo": [
+     "MX-Sitting_Talking_fbx_Sitting_Talking"
+    ],
+    "freesound": [
+     "FS-266414",
+     "FS-675054"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "30993-31020",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E14-04-02",
+   "scene": "sc04",
+   "dur": 15,
+   "chars": [
+    "@ashwapati",
+    "@narada"
+   ],
+   "beat": "twist",
+   "shot_type": "over_shoulder",
+   "panel": "one_defect",
+   "camera": "Over-shoulder, 85mm, slow push",
+   "lens_mm": 85,
+   "camera_move": "slow push-in",
+   "action": "The king asks for the defect. Narada names it: within a year Satyavan will die.",
+   "frame": "Over @ashwapati's shoulder (LEFT, soft) onto @narada RIGHT, eyes lowered, the lamp behind him guttering once. Storybook layer: SVT palette sacrificial saffron #E8A23A, sala green #3F6B3A, bark red #8E3B2A, dusk violet #3B2E5A, moon silver #C9D3E6; softer values, broader brush, warm paper-grain vignette.",
+   "motion": [
+    "0-6s: the king's question.",
+    "6-15s: push in on Narada as he says 'within a year'."
+   ],
+   "sound": "The drone drops out; one low gong under 'cast off his body'.",
+   "dialogue": [
+    {
+     "who": "@ashwapati",
+     "line": "Tell me his defects, if indeed he hath any.",
+     "lang": "hi",
+     "lines": "31021-31022"
+    },
+    {
+     "who": "@narada",
+     "line": "He hath one only defect. Within a year from this day, Satyavan will cast off his body.",
+     "lang": "hi",
+     "lines": "31023-31027"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "layer": "storybook",
+   "assets": {
+    "megascans": [
+     "MS-e937396d",
+     "MS-133c3d6b"
+    ],
+    "ambientcg": [
+     "AM-Marble016",
+     "AM-Fabric085"
+    ],
+    "built": [
+     "HST-throne_hall",
+     "HST-lamp_pillar"
+    ],
+    "freesound": [
+     "FS-257199",
+     "FS-680476"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "31020-31027",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E14-04-03",
+   "scene": "sc04",
+   "dur": 12,
+   "chars": [
+    "@ashwapati",
+    "@savitri"
+   ],
+   "beat": "reaction",
+   "shot_type": "two_shot",
+   "panel": "choose_another",
+   "camera": "Two-shot, 50mm, locked",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "The father turns to his daughter: go and choose another.",
+   "frame": "@savitri LEFT facing right, very still; @ashwapati CENTRE reaching a hand toward her. Storybook layer: SVT palette sacrificial saffron #E8A23A, sala green #3F6B3A, bark red #8E3B2A, dusk violet #3B2E5A, moon silver #C9D3E6; softer values, broader brush, warm paper-grain vignette.",
+   "motion": [
+    "0-12s: he speaks; she does not move."
+   ],
+   "sound": "Room tone only.",
+   "dialogue": [
+    {
+     "who": "@ashwapati",
+     "line": "Come, O Savitri, go thou and choose another for thy lord.",
+     "lang": "hi",
+     "lines": "31027-31029"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "layer": "storybook",
+   "assets": {
+    "megascans": [
+     "MS-e937396d",
+     "MS-133c3d6b"
+    ],
+    "ambientcg": [
+     "AM-Marble016",
+     "AM-Fabric085"
+    ],
+    "built": [
+     "HST-throne_hall",
+     "HST-lamp_pillar"
+    ],
+    "freesound": [
+     "FS-680476"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "31027-31032",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E14-04-04",
+   "scene": "sc04",
+   "dur": 24,
+   "chars": [
+    "@savitri"
+   ],
+   "beat": "climax",
+   "shot_type": "hero_closeup",
+   "panel": "twice_i_shall_not",
+   "camera": "Close-up, 85mm, very slow push",
+   "lens_mm": 85,
+   "camera_move": "very slow push-in",
+   "action": "Savitri refuses: death falls once, a daughter is given once, a gift is given once; she has chosen, and she will not choose twice.",
+   "frame": "@savitri LEFT third facing right, eyes level, no tears; lamp-light warm on her face against the blue-violet shadow of the hall. Storybook layer: SVT palette sacrificial saffron #E8A23A, sala green #3F6B3A, bark red #8E3B2A, dusk violet #3B2E5A, moon silver #C9D3E6; softer values, broader brush, warm paper-grain vignette.",
+   "motion": [
+    "0-12s: the first sentence, steady.",
+    "12-24s: push closer on 'Twice I shall not select'; she holds the look."
+   ],
+   "sound": "Silence under her voice; one soft bell when she finishes.",
+   "dialogue": [
+    {
+     "who": "@savitri",
+     "line": "Death can fall but once; a daughter is given away but once; once only can one say, I give.",
+     "lang": "hi",
+     "lines": "31033-31035"
+    },
+    {
+     "who": "@savitri",
+     "line": "Life short or long, with virtues or without, I have chosen my husband once. Twice I shall not choose.",
+     "lang": "hi",
+     "lines": "31035-31037"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "layer": "storybook",
+   "assets": {
+    "megascans": [
+     "MS-e937396d",
+     "MS-133c3d6b"
+    ],
+    "ambientcg": [
+     "AM-Marble016",
+     "AM-Fabric085"
+    ],
+    "built": [
+     "HST-throne_hall",
+     "HST-lamp_pillar"
+    ],
+    "freesound": [
+     "FS-436421",
+     "FS-680476"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "31032-31040",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E14-04-05",
+   "scene": "sc04",
+   "dur": 18,
+   "chars": [
+    "@narada"
+   ],
+   "beat": "resolution",
+   "shot_type": "sacred",
+   "panel": "narada_rises",
+   "camera": "Locked symmetrical, 35mm, then tilt up",
+   "lens_mm": 35,
+   "camera_move": "locked then tilt up",
+   "action": "Narada approves the marriage, blesses them, and rises into the sky.",
+   "frame": "Strictly symmetrical frame down the hall: @narada CENTRE standing, hand raised in blessing; the king and Savitri small at the frame edges; then he lifts into a column of white light through the roof opening. Storybook layer: SVT palette sacrificial saffron #E8A23A, sala green #3F6B3A, bark red #8E3B2A, dusk violet #3B2E5A, moon silver #C9D3E6; softer values, broader brush, warm paper-grain vignette.",
+   "motion": [
+    "0-10s: the blessing.",
+    "10-18s: he rises; tilt up with him into a cream sky."
+   ],
+   "sound": "Veena-like pluck, wind chimes, a rising shimmer.",
+   "dialogue": [
+    {
+     "who": "@narada",
+     "line": "The heart of thy daughter wavereth not. The bestowal is approved by me.",
+     "lang": "hi",
+     "lines": "31040-31044"
+    },
+    {
+     "who": "@narada",
+     "line": "May it be attended with peace. Blessed be all of ye.",
+     "lang": "hi",
+     "lines": "31047-31049"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "layer": "storybook",
+   "assets": {
+    "megascans": [
+     "MS-e937396d",
+     "MS-133c3d6b"
+    ],
+    "ambientcg": [
+     "AM-Marble016",
+     "AM-Fabric085"
+    ],
+    "built": [
+     "HST-throne_hall",
+     "HST-lamp_pillar",
+     "FX-sacred_ring"
+    ],
+    "freesound": [
+     "FS-378429",
+     "FS-819733"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "31040-31054",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E14-05-01",
+   "scene": "sc05",
+   "dur": 14,
+   "chars": [
+    "@ashwapati",
+    "@dyumatsena"
+   ],
+   "beat": "setup",
+   "shot_type": "two_shot",
+   "panel": "under_the_sala",
+   "camera": "Two-shot, 50mm, locked",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "The Madra king arrives on foot at the asylum and finds the blind king on a kusa seat under a Sala tree; he offers his daughter.",
+   "frame": "@ashwapati LEFT, on foot, palms joined, Brahmanas behind him; @dyumatsena RIGHT seated on a kusa-grass cushion under a great Sala tree, old, blind (eyes pale and unfocused), in bark cloth, a water pot and a cow beside him. Storybook layer: SVT palette sacrificial saffron #E8A23A, sala green #3F6B3A, bark red #8E3B2A, dusk violet #3B2E5A, moon silver #C9D3E6; softer values, broader brush, warm paper-grain vignette.",
+   "motion": [
+    "0-6s: the bow and greeting.",
+    "6-14s: the offer; the blind king turns his face toward the voice."
+   ],
+   "sound": "Forest birds, leaves; the theme in a minor turn.",
+   "dialogue": [
+    {
+     "who": "@ashwapati",
+     "line": "This beautiful girl is my daughter Savitri. Take her from me as thy daughter-in-law.",
+     "lang": "hi",
+     "lines": "31074-31077"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Hermitage",
+   "layer": "storybook",
+   "assets": {
+    "megascans": [
+     "MS-0311f445",
+     "MS-dae56d09",
+     "MS-bac1254c"
+    ],
+    "built": [
+     "SET-hermitage"
+    ],
+    "mixamo": [
+     "MX-Talking_fbx_Talking"
+    ],
+    "freesound": [
+     "FS-427769",
+     "FS-711106"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "31060-31077",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E14-05-02",
+   "scene": "sc05",
+   "dur": 12,
+   "chars": [
+    "@dyumatsena",
+    "@ashwapati"
+   ],
+   "beat": "reaction",
+   "shot_type": "over_shoulder",
+   "panel": "how_will_she_bear",
+   "camera": "Over-shoulder, 85mm, locked",
+   "lens_mm": 85,
+   "camera_move": "locked",
+   "action": "The blind king hesitates: how will a princess bear the forest? Ashwapati answers that joy and sorrow come and go.",
+   "frame": "Over @ashwapati's shoulder (LEFT) onto @dyumatsena RIGHT, his hand on the Sala root, face lined. Storybook layer: SVT palette sacrificial saffron #E8A23A, sala green #3F6B3A, bark red #8E3B2A, dusk violet #3B2E5A, moon silver #C9D3E6; softer values, broader brush, warm paper-grain vignette.",
+   "motion": [
+    "0-6s: his doubt.",
+    "6-12s: Ashwapati's answer; Dyumatsena's face eases."
+   ],
+   "sound": "Leaves in wind.",
+   "dialogue": [
+    {
+     "who": "@dyumatsena",
+     "line": "Unworthy of a forest life, how will thy daughter bear this hardship?",
+     "lang": "hi",
+     "lines": "31080-31081"
+    },
+    {
+     "who": "@ashwapati",
+     "line": "Happiness and misery come and go. I have come having made up my mind.",
+     "lang": "hi",
+     "lines": "31082-31085"
+    }
+   ],
+   "grade": "B",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Hermitage",
+   "layer": "storybook",
+   "assets": {
+    "megascans": [
+     "MS-0311f445",
+     "MS-dae56d09",
+     "MS-bac1254c"
+    ],
+    "built": [
+     "SET-hermitage"
+    ],
+    "freesound": [
+     "FS-711106",
+     "FS-844818"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "31077-31095",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E14-05-03",
+   "scene": "sc05",
+   "dur": 10,
+   "chars": [
+    "@savitri",
+    "@satyavan"
+   ],
+   "beat": "resolution",
+   "shot_type": "medium",
+   "panel": "forest_wedding",
+   "camera": "Medium, 35mm, slow orbit",
+   "lens_mm": 35,
+   "camera_move": "slow orbit",
+   "action": "The two kings join their children with due rites among the hermitage Brahmanas.",
+   "frame": "A small fire altar in the clearing; @savitri in red silk and gold and @satyavan in bark cloth walking round it; seated ascetics in a ring; leaf huts behind. Small figures, painted warmth. Storybook layer: SVT palette sacrificial saffron #E8A23A, sala green #3F6B3A, bark red #8E3B2A, dusk violet #3B2E5A, moon silver #C9D3E6; softer values, broader brush, warm paper-grain vignette.",
+   "motion": [
+    "0-10s: slow orbit round the altar as they walk."
+   ],
+   "sound": "Chant bed, fire, bells.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Hermitage",
+   "layer": "storybook",
+   "assets": {
+    "megascans": [
+     "MS-0311f445",
+     "MS-dae56d09",
+     "MS-bac1254c"
+    ],
+    "built": [
+     "SET-hermitage"
+    ],
+    "freesound": [
+     "FS-553453",
+     "FS-779877",
+     "FS-563016"
+    ],
+    "india_pack": [
+     "havan_kund"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "31098-31102",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E14-05-04",
+   "scene": "sc05",
+   "dur": 12,
+   "chars": [
+    "@savitri"
+   ],
+   "beat": "twist",
+   "shot_type": "hero_closeup",
+   "panel": "bark_and_red",
+   "camera": "Close-up, 85mm, locked",
+   "lens_mm": 85,
+   "camera_move": "locked",
+   "action": "When her father has gone, she takes off every ornament and puts on bark and cloth dyed red.",
+   "frame": "@savitri CENTRE facing slightly right, lifting the last gold necklace over her head; behind her, a folded bark garment and a red-dyed cloth on a mat. Her face is calm. Storybook layer: SVT palette sacrificial saffron #E8A23A, sala green #3F6B3A, bark red #8E3B2A, dusk violet #3B2E5A, moon silver #C9D3E6; softer values, broader brush, warm paper-grain vignette.",
+   "motion": [
+    "0-6s: the necklace comes off.",
+    "6-12s: cut on the movement to her in bark and red cloth, hair tied plain."
+   ],
+   "sound": "The theme thins to one bansuri line.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Hermitage",
+   "layer": "storybook",
+   "assets": {
+    "megascans": [
+     "MS-0311f445",
+     "MS-dae56d09",
+     "MS-bac1254c"
+    ],
+    "built": [
+     "SET-hermitage"
+    ],
+    "freesound": [
+     "FS-711031"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "31102-31106",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E14-05-05",
+   "scene": "sc05",
+   "dur": 12,
+   "chars": [
+    "@savitri",
+    "@satyavan",
+    "@dyumatsena",
+    "@saivya"
+   ],
+   "beat": "transition",
+   "shot_type": "medium",
+   "panel": "counting_days",
+   "camera": "Medium, 50mm, locked with time-lapse",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "She serves the household; seasons pass; every night she counts the days Narada named.",
+   "frame": "Montage in one frame: @savitri LEFT tending @saivya, an old mother; @dyumatsena RIGHT at his prayers; @satyavan passing with firewood; at night she alone sits by a lamp counting the days on her fingers (her passport's tell). Light cycles day-night across the hut. Storybook layer: SVT palette sacrificial saffron #E8A23A, sala green #3F6B3A, bark red #8E3B2A, dusk violet #3B2E5A, moon silver #C9D3E6; softer values, broader brush, warm paper-grain vignette.",
+   "motion": [
+    "0-6s: day chores, smiles.",
+    "6-12s: night; the lamp; she counts on her fingers; her face falls."
+   ],
+   "sound": "Day birds into night crickets; a soft tabla count.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Hermitage",
+   "layer": "storybook",
+   "assets": {
+    "megascans": [
+     "MS-0311f445",
+     "MS-dae56d09",
+     "MS-bac1254c"
+    ],
+    "built": [
+     "SET-hermitage"
+    ],
+    "freesound": [
+     "FS-427769",
+     "FS-594558",
+     "FS-130422"
+    ],
+    "india_pack": [
+     "deepam"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "31106-31131",
+    "verdict": "dramatised"
+   }
+  },
+  {
+   "id": "E14-06-01",
+   "scene": "sc06",
+   "dur": 14,
+   "chars": [
+    "@savitri",
+    "@dyumatsena"
+   ],
+   "beat": "setup",
+   "shot_type": "two_shot",
+   "panel": "triratra_vow",
+   "camera": "Two-shot, 50mm, locked",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "Four days before the fated day she begins a three-night fast; the old king worries, then blesses the vow.",
+   "frame": "@savitri LEFT, thin now, seated very upright by the hut post 'like a wooden doll'; @dyumatsena RIGHT standing with his staff, turned toward her voice. Storybook layer: SVT palette sacrificial saffron #E8A23A, sala green #3F6B3A, bark red #8E3B2A, dusk violet #3B2E5A, moon silver #C9D3E6; softer values, broader brush, warm paper-grain vignette.",
+   "motion": [
+    "0-6s: his worry.",
+    "6-14s: her answer; he nods."
+   ],
+   "sound": "Night crickets; a lamp.",
+   "dialogue": [
+    {
+     "who": "@dyumatsena",
+     "line": "This vow is exceedingly hard. It is extremely difficult to fast for three nights together.",
+     "lang": "hi",
+     "lines": "31134-31136"
+    },
+    {
+     "who": "@savitri",
+     "line": "Perseverance is the cause of the successful observance of vows.",
+     "lang": "hi",
+     "lines": "31139-31140"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Hermitage",
+   "layer": "storybook",
+   "assets": {
+    "megascans": [
+     "MS-0311f445",
+     "MS-dae56d09",
+     "MS-bac1254c"
+    ],
+    "built": [
+     "SET-hermitage"
+    ],
+    "freesound": [
+     "FS-594558",
+     "FS-680476"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "31126-31145",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E14-06-02",
+   "scene": "sc06",
+   "dur": 16,
+   "chars": [
+    "@savitri"
+   ],
+   "beat": "setup",
+   "shot_type": "medium",
+   "panel": "the_day",
+   "camera": "Medium, 50mm, slow push",
+   "lens_mm": 50,
+   "camera_move": "slow push-in",
+   "action": "The morning of the day: she offers to the fire, bows to the elders, and the ascetics bless her never to be widowed. She says 'So be it' in her heart.",
+   "frame": "@savitri LEFT at the morning fire, ladle in hand; ascetics RIGHT raising hands in blessing; the sun two hands high above the trees. Storybook layer: SVT palette sacrificial saffron #E8A23A, sala green #3F6B3A, bark red #8E3B2A, dusk violet #3B2E5A, moon silver #C9D3E6; softer values, broader brush, warm paper-grain vignette.",
+   "motion": [
+    "0-8s: oblation; flame lifts.",
+    "8-16s: the blessing; push in on her closed eyes."
+   ],
+   "sound": "Fire, chant, then a hush.",
+   "dialogue": [
+    {
+     "who": "@savitri",
+     "line": "So be it.",
+     "lang": "hi",
+     "lines": "31155-31157"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Hermitage",
+   "layer": "storybook",
+   "assets": {
+    "megascans": [
+     "MS-0311f445",
+     "MS-dae56d09",
+     "MS-bac1254c"
+    ],
+    "built": [
+     "SET-hermitage"
+    ],
+    "freesound": [
+     "FS-779877",
+     "FS-553453"
+    ],
+    "india_pack": [
+     "havan_kund"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "31146-31158",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E14-06-03",
+   "scene": "sc06",
+   "dur": 12,
+   "chars": [
+    "@savitri",
+    "@saivya",
+    "@dyumatsena"
+   ],
+   "beat": "twist",
+   "shot_type": "two_shot",
+   "panel": "eat_at_sunset",
+   "camera": "Two-shot, 50mm, locked",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "The in-laws tell her to eat now that the vow is done; she will eat only when the sun goes down.",
+   "frame": "@saivya and @dyumatsena RIGHT holding out a leaf plate; @savitri LEFT in a corner of the hut, shaking her head gently. Storybook layer: SVT palette sacrificial saffron #E8A23A, sala green #3F6B3A, bark red #8E3B2A, dusk violet #3B2E5A, moon silver #C9D3E6; softer values, broader brush, warm paper-grain vignette.",
+   "motion": [
+    "0-12s: the offer and her answer."
+   ],
+   "sound": "Room tone, birds outside.",
+   "dialogue": [
+    {
+     "who": "@savitri",
+     "line": "I will eat when the Sun goes down. This is my heart's resolve.",
+     "lang": "hi",
+     "lines": "31165-31167"
+    }
+   ],
+   "grade": "B",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Hermitage",
+   "layer": "storybook",
+   "assets": {
+    "megascans": [
+     "MS-0311f445",
+     "MS-dae56d09",
+     "MS-bac1254c"
+    ],
+    "built": [
+     "SET-hermitage"
+    ],
+    "freesound": [
+     "FS-427769"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "31161-31167",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E14-06-04",
+   "scene": "sc06",
+   "dur": 17,
+   "chars": [
+    "@satyavan",
+    "@savitri"
+   ],
+   "beat": "setup",
+   "shot_type": "two_shot",
+   "panel": "let_me_come",
+   "camera": "Two-shot, 50mm, slow push",
+   "lens_mm": 50,
+   "camera_move": "slow push-in",
+   "action": "Satyavan shoulders his axe for the woods. She asks to go with him; he warns her of the hard paths; she insists; he sends her to ask his parents' leave.",
+   "frame": "@savitri LEFT facing right; @satyavan RIGHT at the hut's threshold with an axe on his shoulder and a fruit wallet at his hip; forest light behind him. Storybook layer: SVT palette sacrificial saffron #E8A23A, sala green #3F6B3A, bark red #8E3B2A, dusk violet #3B2E5A, moon silver #C9D3E6; softer values, broader brush, warm paper-grain vignette.",
+   "motion": [
+    "0-8s: her request.",
+    "8-17s: his concern and consent."
+   ],
+   "sound": "Birds; the axe-handle creak.",
+   "dialogue": [
+    {
+     "who": "@savitri",
+     "line": "I will accompany thee. I cannot bear to be separated from thee today.",
+     "lang": "hi",
+     "lines": "31172-31174"
+    },
+    {
+     "who": "@satyavan",
+     "line": "Thou hast never been to the forest, and the fast has worn thee. Take my parents' leave.",
+     "lang": "hi",
+     "lines": "31175-31184"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Hermitage",
+   "layer": "storybook",
+   "assets": {
+    "megascans": [
+     "MS-0311f445",
+     "MS-dae56d09",
+     "MS-bac1254c"
+    ],
+    "built": [
+     "SET-hermitage"
+    ],
+    "polyhaven": [
+     "PO-wooden_axe"
+    ],
+    "freesound": [
+     "FS-427769",
+     "FS-637550"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "31170-31203",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E14-06-05",
+   "scene": "sc06",
+   "dur": 16,
+   "chars": [
+    "@satyavan",
+    "@savitri"
+   ],
+   "beat": "transition",
+   "shot_type": "wide_action",
+   "panel": "blossoming_woods",
+   "camera": "Wide, 35mm, tracking left to right",
+   "lens_mm": 35,
+   "camera_move": "tracking",
+   "action": "They walk into the flowering woods. He points out the sacred streams and peacocks; she smiles, and watches him as if he were already dead.",
+   "frame": "@satyavan ahead RIGHT pointing to a stream and blossoming trees; @savitri a step behind LEFT, smiling, her eyes only on him; peacocks on a branch; both moving LEFT to RIGHT. Storybook layer: SVT palette sacrificial saffron #E8A23A, sala green #3F6B3A, bark red #8E3B2A, dusk violet #3B2E5A, moon silver #C9D3E6; softer values, broader brush, warm paper-grain vignette.",
+   "motion": [
+    "0-10s: track with them.",
+    "10-16s: hold on her face as his voice carries on."
+   ],
+   "sound": "Peacock calls, stream, the bansuri theme with an ache in it.",
+   "dialogue": [
+    {
+     "who": "@satyavan",
+     "line": "Behold these rivers of sacred currents, and these trees decked with flowers!",
+     "lang": "hi",
+     "lines": "31211-31212"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Hermitage",
+   "layer": "storybook",
+   "assets": {
+    "megascans": [
+     "MS-a2051e20",
+     "MS-af48796f",
+     "MS-71866bb1",
+     "MS-ced46ddf"
+    ],
+    "polyhaven": [
+     "PO-wooden_axe"
+    ],
+    "planned": [
+     "PLAN-054"
+    ],
+    "freesound": [
+     "FS-688203",
+     "FS-441216",
+     "FS-711031"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "31206-31216",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E14-07-01",
+   "scene": "sc07",
+   "dur": 14,
+   "chars": [
+    "@satyavan",
+    "@savitri"
+   ],
+   "beat": "setup",
+   "shot_type": "medium",
+   "panel": "felling_branches",
+   "camera": "Medium, 35mm, handheld",
+   "lens_mm": 35,
+   "camera_move": "handheld",
+   "action": "He fills the wallet with fruit, then hews branches; he sweats; his head begins to ache.",
+   "frame": "@satyavan RIGHT swinging the axe at a fallen branch, sweat on his brow; @savitri LEFT gathering fruit into the wallet, watching the light, not him. Storybook layer: SVT palette sacrificial saffron #E8A23A, sala green #3F6B3A, bark red #8E3B2A, dusk violet #3B2E5A, moon silver #C9D3E6; softer values, broader brush, warm paper-grain vignette.",
+   "motion": [
+    "0-8s: three strokes.",
+    "8-14s: he stops, hand to his temple."
+   ],
+   "sound": "Axe on wood, birds falling quiet, wind dropping.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Hermitage",
+   "layer": "storybook",
+   "assets": {
+    "megascans": [
+     "MS-a2051e20",
+     "MS-af48796f",
+     "MS-71866bb1",
+     "MS-ced46ddf"
+    ],
+    "polyhaven": [
+     "PO-wooden_axe"
+    ],
+    "planned": [
+     "PLAN-054"
+    ],
+    "mixamo": [
+     "MX-Pro_Melee_Axe_Pack_zip_standing_melee_at"
+    ],
+    "freesound": [
+     "FS-576964",
+     "FS-767324",
+     "FS-711106"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "31222-31226",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E14-07-02",
+   "scene": "sc07",
+   "dur": 16,
+   "chars": [
+    "@satyavan",
+    "@savitri"
+   ],
+   "beat": "accident",
+   "shot_type": "two_shot",
+   "panel": "head_in_lap",
+   "camera": "Two-shot, 50mm, slow push",
+   "lens_mm": 50,
+   "camera_move": "slow push-in",
+   "action": "He comes to her: his head feels pierced with darts; he must sleep. She sits on the ground and lays his head on her lap, counting the hour.",
+   "frame": "@savitri LEFT seated on the ground, @satyavan's head in her lap, his body stretched toward frame right; her hand on his hair; the axe in the grass. Storybook layer: SVT palette sacrificial saffron #E8A23A, sala green #3F6B3A, bark red #8E3B2A, dusk violet #3B2E5A, moon silver #C9D3E6; softer values, broader brush, warm paper-grain vignette.",
+   "motion": [
+    "0-8s: he sinks down.",
+    "8-16s: push in on her face, counting."
+   ],
+   "sound": "Wind gone; one bird; her breath.",
+   "dialogue": [
+    {
+     "who": "@satyavan",
+     "line": "My head acheth, as if pierced with many darts. I wish to sleep, for I cannot stand.",
+     "lang": "hi",
+     "lines": "31227-31231"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Hermitage",
+   "layer": "storybook",
+   "assets": {
+    "megascans": [
+     "MS-a2051e20",
+     "MS-af48796f",
+     "MS-71866bb1",
+     "MS-ced46ddf"
+    ],
+    "polyhaven": [
+     "PO-wooden_axe"
+    ],
+    "planned": [
+     "PLAN-054"
+    ],
+    "mixamo": [
+     "MX-Sitting_Idle_fbx_Sitting_Idle"
+    ],
+    "freesound": [
+     "FS-711106",
+     "FS-427769"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "31226-31236",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E14-07-03",
+   "scene": "sc07",
+   "dur": 16,
+   "chars": [
+    "@yama"
+   ],
+   "beat": "reveal",
+   "shot_type": "sacred",
+   "panel": "yama_stands",
+   "camera": "Locked symmetrical, 35mm",
+   "lens_mm": 35,
+   "camera_move": "locked",
+   "action": "A figure is standing beside Satyavan: red-clad, crowned, dark, red-eyed, huge and bright as the sun, a noose in his hand, gazing at him.",
+   "frame": "Strictly symmetrical frame: @yama CENTRE-RIGHT, very tall, darkish skin, red eyes, red garments, a tall gold diadem, effulgent as the sun from behind, the coiled noose in his left hand and the short gold-banded mace held low in his right as his passport has it; the forest darkened around him; Savitri and Satyavan small at frame left foreground. No buffalo, no horns, no skulls; his power is the dark light around him, never a glow on his skin. Storybook layer: SVT palette sacrificial saffron #E8A23A, sala green #3F6B3A, bark red #8E3B2A, dusk violet #3B2E5A, moon silver #C9D3E6; softer values, broader brush, warm paper-grain vignette.",
+   "motion": [
+    "0-6s: the light dims; he is already there.",
+    "6-16s: hold; his gaze on Satyavan."
+   ],
+   "sound": "Total silence; then one very low bowed drone.",
+   "dialogue": [],
+   "grade": "S",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Hermitage",
+   "layer": "storybook",
+   "assets": {
+    "megascans": [
+     "MS-a2051e20",
+     "MS-af48796f",
+     "MS-71866bb1",
+     "MS-ced46ddf"
+    ],
+    "polyhaven": [
+     "PO-wooden_axe"
+    ],
+    "planned": [
+     "PLAN-054"
+    ],
+    "built": [
+     "FX-sacred_ring"
+    ],
+    "freesound": [
+     "FS-473854",
+     "FS-266414"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "31236-31242",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E14-07-04",
+   "scene": "sc07",
+   "dur": 16,
+   "chars": [
+    "@savitri",
+    "@yama"
+   ],
+   "beat": "twist",
+   "shot_type": "two_shot",
+   "panel": "who_art_thou",
+   "camera": "Two-shot, 50mm, locked",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "She lays his head gently on the ground, rises trembling, and asks who he is. Yama names himself and his errand, and why he has come in person.",
+   "frame": "@savitri LEFT standing, hands joined, facing right; @yama RIGHT facing left, the noose slack in his hand; Satyavan between them on the ground. Storybook layer: SVT palette sacrificial saffron #E8A23A, sala green #3F6B3A, bark red #8E3B2A, dusk violet #3B2E5A, moon silver #C9D3E6; softer values, broader brush, warm paper-grain vignette.",
+   "motion": [
+    "0-6s: she rises.",
+    "6-16s: the exchange."
+   ],
+   "sound": "Low drone; no forest sound.",
+   "dialogue": [
+    {
+     "who": "@savitri",
+     "line": "Seeing this thy superhuman form, I take thee to be a deity. Who art thou?",
+     "lang": "hi",
+     "lines": "31244-31246"
+    },
+    {
+     "who": "@yama",
+     "line": "Know me for Yama. Thy lord's days have run out. I shall take him away, binding him in this noose.",
+     "lang": "hi",
+     "lines": "31249-31252"
+    },
+    {
+     "who": "@savitri",
+     "line": "Thy emissaries come for mortals. Why hast thou come in person?",
+     "lang": "hi",
+     "lines": "31252-31254"
+    },
+    {
+     "who": "@yama",
+     "line": "He is a sea of virtues. He deserveth not to be borne away by my emissaries.",
+     "lang": "hi",
+     "lines": "31259-31262"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Hermitage",
+   "layer": "storybook",
+   "assets": {
+    "megascans": [
+     "MS-a2051e20",
+     "MS-af48796f",
+     "MS-71866bb1",
+     "MS-ced46ddf"
+    ],
+    "polyhaven": [
+     "PO-wooden_axe"
+    ],
+    "planned": [
+     "PLAN-054"
+    ],
+    "freesound": [
+     "FS-473854"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "31242-31262",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E14-07-05",
+   "scene": "sc07",
+   "dur": 16,
+   "chars": [
+    "@yama",
+    "@satyavan"
+   ],
+   "beat": "climax",
+   "shot_type": "sacred",
+   "panel": "thumb_sized_soul",
+   "camera": "Locked, 50mm, high angle",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "Yama draws out of Satyavan a being the size of a thumb, bound in the noose. The body goes grey and still.",
+   "frame": "High angle on @satyavan on the grass; @yama's hand and noose at frame right; a thumb-sized figure of pale light drawn up out of the chest on the noose; the body's colour drains to ash-grey. No wound, no struggle. Storybook layer: SVT palette sacrificial saffron #E8A23A, sala green #3F6B3A, bark red #8E3B2A, dusk violet #3B2E5A, moon silver #C9D3E6; softer values, broader brush, warm paper-grain vignette.",
+   "motion": [
+    "0-8s: the noose tightens; the small light rises.",
+    "8-16s: the body greys; the light hangs in the noose."
+   ],
+   "sound": "A single breath out; a soft high tone; silence.",
+   "dialogue": [],
+   "grade": "S",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Hermitage",
+   "layer": "storybook",
+   "assets": {
+    "megascans": [
+     "MS-a2051e20",
+     "MS-af48796f",
+     "MS-71866bb1",
+     "MS-ced46ddf"
+    ],
+    "polyhaven": [
+     "PO-wooden_axe"
+    ],
+    "planned": [
+     "PLAN-054"
+    ],
+    "built": [
+     "FX-sacred_ring",
+     "FX-flash"
+    ],
+    "freesound": [
+     "FS-436421"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "31262-31267",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E14-07-06",
+   "scene": "sc07",
+   "dur": 12,
+   "chars": [
+    "@yama",
+    "@savitri"
+   ],
+   "beat": "transition",
+   "shot_type": "wide",
+   "panel": "yama_turns_south",
+   "camera": "Wide, 24mm, locked",
+   "lens_mm": 24,
+   "camera_move": "locked",
+   "action": "Yama turns south with the bound soul. Savitri, looking once at the body, follows.",
+   "frame": "Wide forest clearing: @yama walking out of frame RIGHT, the small light in his noose; @savitri LEFT rising from beside the grey body and stepping after him. Storybook layer: SVT palette sacrificial saffron #E8A23A, sala green #3F6B3A, bark red #8E3B2A, dusk violet #3B2E5A, moon silver #C9D3E6; softer values, broader brush, warm paper-grain vignette.",
+   "motion": [
+    "0-12s: he walks; she follows."
+   ],
+   "sound": "Wind returns, cold; the drone sustains.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Hermitage",
+   "layer": "storybook",
+   "assets": {
+    "megascans": [
+     "MS-a2051e20",
+     "MS-af48796f",
+     "MS-71866bb1",
+     "MS-ced46ddf"
+    ],
+    "polyhaven": [
+     "PO-wooden_axe"
+    ],
+    "planned": [
+     "PLAN-054"
+    ],
+    "freesound": [
+     "FS-726317",
+     "FS-473854"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "31267-31270",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E14-08-01",
+   "scene": "sc08",
+   "dur": 12,
+   "chars": [],
+   "beat": "setup",
+   "shot_type": "sky",
+   "panel": "southern_dusk",
+   "camera": "Extreme wide, 24mm, slow drift right",
+   "lens_mm": 24,
+   "camera_move": "slow drift",
+   "action": "The path south: the forest thins under a violet dusk sky deepening to night.",
+   "frame": "Painted dusk sky, violet to rose and deepening, over a thinning forest canopy; a single faint path running between the last trees to the right horizon; two tiny figures far off, one dark-red with a point of light in its hand. Storybook layer: SVT palette sacrificial saffron #E8A23A, sala green #3F6B3A, bark red #8E3B2A, dusk violet #3B2E5A, moon silver #C9D3E6; softer values, broader brush, warm paper-grain vignette.",
+   "motion": [
+    "0-12s: slow drift right along the path."
+   ],
+   "sound": "Wind over open ground; the drone.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Sky and plain only. Drive from our painted dusk plate and a Blender layout render of the forest path (first and last frames locked); AI adds cloud drift and wind in the canopy. The two figures are 3D proxies composited on top.",
+   "matched_ue5_world": "/Game/Unbuilt/L_Hermitage",
+   "layer": "storybook",
+   "assets": {
+    "polyhaven": [
+     "PO-qwantani_dusk_1_puresky"
+    ],
+    "megascans": [
+     "MS-dae56d09"
+    ],
+    "planned": [
+     "PLAN-054"
+    ],
+    "freesound": [
+     "FS-726317",
+     "FS-473854"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "31267-31270",
+    "verdict": "dramatised"
+   }
+  },
+  {
+   "id": "E14-08-02",
+   "scene": "sc08",
+   "dur": 18,
+   "chars": [
+    "@yama",
+    "@savitri"
+   ],
+   "beat": "twist",
+   "shot_type": "two_shot",
+   "panel": "seven_paces",
+   "camera": "Two-shot tracking, 50mm, left to right",
+   "lens_mm": 50,
+   "camera_move": "tracking",
+   "action": "Yama tells her to go back and perform the rites. She will follow where her husband goes; seven paces walked together make a friendship.",
+   "frame": "@yama RIGHT walking, half turned back toward her; @savitri LEFT a few steps behind, keeping pace; both moving LEFT to RIGHT along the dusk path. Storybook layer: SVT palette sacrificial saffron #E8A23A, sala green #3F6B3A, bark red #8E3B2A, dusk violet #3B2E5A, moon silver #C9D3E6; softer values, broader brush, warm paper-grain vignette.",
+   "motion": [
+    "0-8s: his command.",
+    "8-18s: her answer as they walk."
+   ],
+   "sound": "Footsteps on dust, the drone.",
+   "dialogue": [
+    {
+     "who": "@yama",
+     "line": "Desist, O Savitri! Go back and perform the rites. Thou hast come as far as it is possible to come.",
+     "lang": "hi",
+     "lines": "31271-31274"
+    },
+    {
+     "who": "@savitri",
+     "line": "Whither my husband is carried, thither will I follow. This is the eternal custom.",
+     "lang": "hi",
+     "lines": "31274-31276"
+    },
+    {
+     "who": "@savitri",
+     "line": "By walking only seven paces with another, one contracteth a friendship.",
+     "lang": "hi",
+     "lines": "31279-31282"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Hermitage",
+   "layer": "storybook",
+   "assets": {
+    "polyhaven": [
+     "PO-qwantani_dusk_1_puresky"
+    ],
+    "megascans": [
+     "MS-dae56d09"
+    ],
+    "planned": [
+     "PLAN-054"
+    ],
+    "mixamo": [
+     "MX-Pro_Longbow_Pack_zip_standing_walk_forwa"
+    ],
+    "freesound": [
+     "FS-637550",
+     "FS-473854"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "31270-31295",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E14-08-03",
+   "scene": "sc08",
+   "dur": 17,
+   "chars": [
+    "@yama",
+    "@savitri"
+   ],
+   "beat": "resolution",
+   "shot_type": "over_shoulder",
+   "panel": "boon_sight",
+   "camera": "Over-shoulder, 85mm, walking",
+   "lens_mm": 85,
+   "camera_move": "tracking",
+   "action": "Pleased, Yama grants a boon, anything but her husband's life. She asks sight and strength for her blind father-in-law.",
+   "frame": "Over @savitri's shoulder (LEFT) onto @yama RIGHT, who has stopped and turned; the soul-light in his noose. Storybook layer: SVT palette sacrificial saffron #E8A23A, sala green #3F6B3A, bark red #8E3B2A, dusk violet #3B2E5A, moon silver #C9D3E6; softer values, broader brush, warm paper-grain vignette.",
+   "motion": [
+    "0-8s: his offer.",
+    "8-17s: her first boon; he grants it."
+   ],
+   "sound": "One bell on 'I grant thee this boon'.",
+   "dialogue": [
+    {
+     "who": "@yama",
+     "line": "Except the life of thy husband, I will bestow on thee any boon.",
+     "lang": "hi",
+     "lines": "31298-31300"
+    },
+    {
+     "who": "@savitri",
+     "line": "Let my father-in-law attain his eyesight, and become strong like fire or the Sun.",
+     "lang": "hi",
+     "lines": "31301-31304"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Hermitage",
+   "layer": "storybook",
+   "assets": {
+    "polyhaven": [
+     "PO-qwantani_dusk_1_puresky"
+    ],
+    "megascans": [
+     "MS-dae56d09"
+    ],
+    "planned": [
+     "PLAN-054"
+    ],
+    "freesound": [
+     "FS-563016",
+     "FS-473854"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "31296-31308",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E14-08-04",
+   "scene": "sc08",
+   "dur": 20,
+   "chars": [
+    "@savitri",
+    "@yama"
+   ],
+   "beat": "setup",
+   "shot_type": "hero_closeup",
+   "panel": "boon_kingdom",
+   "camera": "Close-up, 85mm, tracking",
+   "lens_mm": 85,
+   "camera_move": "tracking",
+   "action": "She walks on: what weariness beside her husband? He grants a second boon, the old king's kingdom; she walks on, and speaks of mercy even to foes; he grants a third, a hundred sons for her father.",
+   "frame": "@savitri LEFT third facing right, walking, dust on her feet, the soul-light reflected in her eyes; @yama a soft red shape ahead RIGHT. Storybook layer: SVT palette sacrificial saffron #E8A23A, sala green #3F6B3A, bark red #8E3B2A, dusk violet #3B2E5A, moon silver #C9D3E6; softer values, broader brush, warm paper-grain vignette.",
+   "motion": [
+    "0-7s: second boon.",
+    "7-14s: she speaks of the good.",
+    "14-20s: third boon; he says 'Thou hast come far enough'."
+   ],
+   "sound": "Footsteps; the drone rises one step at each boon; a bell at each grant.",
+   "dialogue": [
+    {
+     "who": "@savitri",
+     "line": "What weariness can I feel in the presence of my husband?",
+     "lang": "hi",
+     "lines": "31308-31310"
+    },
+    {
+     "who": "@savitri",
+     "line": "May my father-in-law regain his kingdom.",
+     "lang": "hi",
+     "lines": "31319-31321"
+    },
+    {
+     "who": "@savitri",
+     "line": "That my father, who has no sons, may have a hundred sons.",
+     "lang": "hi",
+     "lines": "31338-31340"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Hermitage",
+   "layer": "storybook",
+   "assets": {
+    "polyhaven": [
+     "PO-qwantani_dusk_1_puresky"
+    ],
+    "megascans": [
+     "MS-dae56d09"
+    ],
+    "planned": [
+     "PLAN-054"
+    ],
+    "freesound": [
+     "FS-637550",
+     "FS-563016",
+     "FS-473854"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "31308-31344",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E14-08-05",
+   "scene": "sc08",
+   "dur": 18,
+   "chars": [
+    "@yama",
+    "@savitri"
+   ],
+   "beat": "transition",
+   "shot_type": "wide",
+   "panel": "the_long_way",
+   "camera": "Wide, 35mm, locked",
+   "lens_mm": 35,
+   "camera_move": "locked",
+   "action": "Yama walks on toward the south; she follows, smaller and smaller, never stopping.",
+   "frame": "Wide profile: @yama RIGHT, @savitri LEFT, two silhouettes walking LEFT to RIGHT between the last tall trunks against a rose band of sky; her hair beginning to loosen; lit by the cold light ahead of her. Storybook layer: SVT palette sacrificial saffron #E8A23A, sala green #3F6B3A, bark red #8E3B2A, dusk violet #3B2E5A, moon silver #C9D3E6; softer values, broader brush, warm paper-grain vignette.",
+   "motion": [
+    "0-18s: hold as they cross the frame; the light dims a step."
+   ],
+   "sound": "Wind and steps; the drone holds.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Hermitage",
+   "layer": "storybook",
+   "assets": {
+    "polyhaven": [
+     "PO-qwantani_dusk_1_puresky"
+    ],
+    "megascans": [
+     "MS-dae56d09"
+    ],
+    "planned": [
+     "PLAN-054"
+    ],
+    "freesound": [
+     "FS-726317",
+     "FS-637550"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "31343-31346",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E14-09-01",
+   "scene": "sc09",
+   "dur": 15,
+   "chars": [
+    "@savitri",
+    "@yama"
+   ],
+   "beat": "setup",
+   "shot_type": "two_shot",
+   "panel": "the_righteous",
+   "camera": "Two-shot, 50mm, tracking",
+   "lens_mm": 50,
+   "camera_move": "tracking",
+   "action": "She speaks of the righteous who make the sun move; he grants a fourth boon, a hundred sons born of her and Satyavan.",
+   "frame": "@savitri LEFT walking, facing right; @yama RIGHT, slowing. Storybook layer: SVT palette sacrificial saffron #E8A23A, sala green #3F6B3A, bark red #8E3B2A, dusk violet #3B2E5A, moon silver #C9D3E6; softer values, broader brush, warm paper-grain vignette.",
+   "motion": [
+    "0-8s: her words.",
+    "8-15s: the fourth boon."
+   ],
+   "sound": "The drone at its highest step.",
+   "dialogue": [
+    {
+     "who": "@savitri",
+     "line": "Staying by my husband's side, I am not conscious of the length of the way.",
+     "lang": "hi",
+     "lines": "31344-31346"
+    },
+    {
+     "who": "@savitri",
+     "line": "Of me and Satyavan, let there be a century of sons.",
+     "lang": "hi",
+     "lines": "31360-31362"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Hermitage",
+   "layer": "storybook",
+   "assets": {
+    "polyhaven": [
+     "PO-qwantani_dusk_1_puresky"
+    ],
+    "megascans": [
+     "MS-dae56d09"
+    ],
+    "planned": [
+     "PLAN-054"
+    ],
+    "freesound": [
+     "FS-473854",
+     "FS-637550"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "31344-31367",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E14-09-02",
+   "scene": "sc09",
+   "dur": 14,
+   "chars": [
+    "@yama"
+   ],
+   "beat": "reveal",
+   "shot_type": "hero_closeup",
+   "panel": "incomparable_boon",
+   "camera": "Close-up, 85mm, locked",
+   "lens_mm": 85,
+   "camera_move": "locked",
+   "action": "Yama stops. The more she speaks, the more he honours her. He tells her to ask an incomparable boon, and this time he does not say 'except his life'.",
+   "frame": "@yama RIGHT third, facing left, the stern face softening; red eyes calm; the soul-light glowing in the noose at the lower frame edge. Storybook layer: SVT palette sacrificial saffron #E8A23A, sala green #3F6B3A, bark red #8E3B2A, dusk violet #3B2E5A, moon silver #C9D3E6; softer values, broader brush, warm paper-grain vignette.",
+   "motion": [
+    "0-14s: hold; the faintest smile."
+   ],
+   "sound": "The drone drops to silence for his line.",
+   "dialogue": [
+    {
+     "who": "@yama",
+     "line": "O thou that art so devoted to thy lord, ask for some incomparable boon!",
+     "lang": "hi",
+     "lines": "31382-31386"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Hermitage",
+   "layer": "storybook",
+   "assets": {
+    "polyhaven": [
+     "PO-qwantani_dusk_1_puresky"
+    ],
+    "megascans": [
+     "MS-dae56d09"
+    ],
+    "planned": [
+     "PLAN-054"
+    ],
+    "freesound": [
+     "FS-436421"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "31382-31386",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E14-09-03",
+   "scene": "sc09",
+   "dur": 18,
+   "chars": [
+    "@savitri"
+   ],
+   "beat": "climax",
+   "shot_type": "hero_closeup",
+   "panel": "restore_him",
+   "camera": "Close-up, 85mm, slow push",
+   "lens_mm": 85,
+   "camera_move": "slow push-in",
+   "action": "She asks for her husband's life: his own boon of a hundred sons cannot come true without him.",
+   "frame": "@savitri LEFT third facing right, tears now for the first time, voice level. Storybook layer: SVT palette sacrificial saffron #E8A23A, sala green #3F6B3A, bark red #8E3B2A, dusk violet #3B2E5A, moon silver #C9D3E6; softer values, broader brush, warm paper-grain vignette.",
+   "motion": [
+    "0-10s: the reason.",
+    "10-18s: 'May Satyavan be restored to life'."
+   ],
+   "sound": "Silence; one breath before the request.",
+   "dialogue": [
+    {
+     "who": "@savitri",
+     "line": "The boon thou hast given cannot be accomplished without my husband. Without him I wish not for heaven itself.",
+     "lang": "hi",
+     "lines": "31387-31393"
+    },
+    {
+     "who": "@savitri",
+     "line": "I ask this boon: may Satyavan be restored to life, for so thy words will be made true.",
+     "lang": "hi",
+     "lines": "31395-31397"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Hermitage",
+   "layer": "storybook",
+   "assets": {
+    "polyhaven": [
+     "PO-qwantani_dusk_1_puresky"
+    ],
+    "megascans": [
+     "MS-dae56d09"
+    ],
+    "planned": [
+     "PLAN-054"
+    ],
+    "freesound": [
+     "FS-436421"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "31386-31397",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E14-09-04",
+   "scene": "sc09",
+   "dur": 14,
+   "chars": [
+    "@yama",
+    "@savitri"
+   ],
+   "beat": "resolution",
+   "shot_type": "sacred",
+   "panel": "noose_untied",
+   "camera": "Locked symmetrical, 50mm",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "'So be it.' Yama unties the noose and gives the soul back to her, with four hundred years of life.",
+   "frame": "Strictly symmetrical frame: @yama CENTRE-RIGHT opening the noose; the thumb-sized light floating free toward @savitri LEFT, whose open palms receive it; dusk sky behind. Storybook layer: SVT palette sacrificial saffron #E8A23A, sala green #3F6B3A, bark red #8E3B2A, dusk violet #3B2E5A, moon silver #C9D3E6; softer values, broader brush, warm paper-grain vignette.",
+   "motion": [
+    "0-7s: the knot opens.",
+    "7-14s: the light drifts into her hands."
+   ],
+   "sound": "Bells, the bansuri theme returns in full.",
+   "dialogue": [
+    {
+     "who": "@yama",
+     "line": "Thus, O chaste lady, is thy husband freed by me. He will live four hundred years with thee.",
+     "lang": "hi",
+     "lines": "31403-31406"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Hermitage",
+   "layer": "storybook",
+   "assets": {
+    "polyhaven": [
+     "PO-qwantani_dusk_1_puresky"
+    ],
+    "megascans": [
+     "MS-dae56d09"
+    ],
+    "planned": [
+     "PLAN-054"
+    ],
+    "built": [
+     "FX-sacred_ring"
+    ],
+    "freesound": [
+     "FS-563016",
+     "FS-711031"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "31400-31415",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E14-09-05",
+   "scene": "sc09",
+   "dur": 14,
+   "chars": [
+    "@savitri",
+    "@satyavan"
+   ],
+   "beat": "resolution",
+   "shot_type": "medium",
+   "panel": "back_to_the_body",
+   "camera": "Medium, 35mm, slow push",
+   "lens_mm": 35,
+   "camera_move": "slow push-in",
+   "action": "Yama is gone. She runs back to the clearing, lifts the ash-grey head onto her lap, and sits.",
+   "frame": "Clearing at dusk: @savitri LEFT kneeling, lifting @satyavan's grey head into her lap; the axe and wallet beside them. Storybook layer: SVT palette sacrificial saffron #E8A23A, sala green #3F6B3A, bark red #8E3B2A, dusk violet #3B2E5A, moon silver #C9D3E6; softer values, broader brush, warm paper-grain vignette.",
+   "motion": [
+    "0-7s: she arrives.",
+    "7-14s: she settles; colour begins to return to his face."
+   ],
+   "sound": "Evening forest returns softly.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Hermitage",
+   "layer": "storybook",
+   "assets": {
+    "megascans": [
+     "MS-a2051e20",
+     "MS-af48796f",
+     "MS-71866bb1",
+     "MS-ced46ddf"
+    ],
+    "polyhaven": [
+     "PO-wooden_axe"
+    ],
+    "planned": [
+     "PLAN-054"
+    ],
+    "mixamo": [
+     "MX-Kneeling_Idle_fbx_Kneeling_Idle"
+    ],
+    "freesound": [
+     "FS-671340",
+     "FS-711106"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "31415-31419",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E14-10-01",
+   "scene": "sc10",
+   "dur": 16,
+   "chars": [
+    "@satyavan",
+    "@savitri"
+   ],
+   "beat": "resolution",
+   "shot_type": "two_shot",
+   "panel": "slept_long",
+   "camera": "Two-shot, 50mm, locked",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "He wakes like a man come home from a far land: he has slept long; where is the dark person who dragged him? She says she will tell him tomorrow; the night is deep.",
+   "frame": "@savitri LEFT seated; @satyavan RIGHT rising on one elbow from her lap, moonlight on both, deep blue night around. Storybook layer: SVT palette sacrificial saffron #E8A23A, sala green #3F6B3A, bark red #8E3B2A, dusk violet #3B2E5A, moon silver #C9D3E6; softer values, broader brush, warm paper-grain vignette.",
+   "motion": [
+    "0-8s: he wakes.",
+    "8-16s: her answer; jackal cries far off."
+   ],
+   "sound": "Night insects, far jackal howls from the south and east.",
+   "dialogue": [
+    {
+     "who": "@satyavan",
+     "line": "Alas, I have slept long! Where is that sable person that was dragging me away?",
+     "lang": "hi",
+     "lines": "31422-31423"
+    },
+    {
+     "who": "@savitri",
+     "line": "I shall relate everything on the morrow. Arise, and behold thy parents. The night is deep.",
+     "lang": "hi",
+     "lines": "31443-31446"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Hermitage",
+   "layer": "storybook",
+   "assets": {
+    "megascans": [
+     "MS-a2051e20",
+     "MS-bac1254c"
+    ],
+    "polyhaven": [
+     "PO-dark_autumn_forest"
+    ],
+    "planned": [
+     "PLAN-054"
+    ],
+    "freesound": [
+     "FS-737477",
+     "FS-730209"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "31419-31446",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E14-10-02",
+   "scene": "sc10",
+   "dur": 17,
+   "chars": [
+    "@savitri",
+    "@satyavan"
+   ],
+   "beat": "action",
+   "shot_type": "wide_action",
+   "panel": "axe_on_her_shoulder",
+   "camera": "Wide, 35mm, tracking right to left",
+   "lens_mm": 35,
+   "camera_move": "tracking",
+   "action": "She hangs the wallet on a bough, takes the axe, puts his left arm over her left shoulder, and they walk home by moonlight past a burning tree, toward the Palasa grove.",
+   "frame": "Moonlit forest path: @savitri LEFT side of the pair carrying the axe, @satyavan's arm over her shoulder; both moving RIGHT to LEFT; a far withered tree burning orange between the trunks. Storybook layer: SVT palette sacrificial saffron #E8A23A, sala green #3F6B3A, bark red #8E3B2A, dusk violet #3B2E5A, moon silver #C9D3E6; softer values, broader brush, warm paper-grain vignette.",
+   "motion": [
+    "0-6s: the wallet on the bough.",
+    "6-17s: track with them right to left."
+   ],
+   "sound": "Footsteps on leaves, night insects, far fire crackle.",
+   "dialogue": [
+    {
+     "who": "@savitri",
+     "line": "Tomorrow thou mayst gather fruits. I shall carry thy axe for thy ease.",
+     "lang": "hi",
+     "lines": "31513-31514"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Hermitage",
+   "layer": "storybook",
+   "assets": {
+    "megascans": [
+     "MS-a2051e20",
+     "MS-bac1254c"
+    ],
+    "polyhaven": [
+     "PO-dark_autumn_forest",
+     "PO-wooden_axe"
+    ],
+    "planned": [
+     "PLAN-054"
+    ],
+    "freesound": [
+     "FS-437362",
+     "FS-594558",
+     "FS-779877"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "31495-31529",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E14-10-03",
+   "scene": "sc10",
+   "dur": 18,
+   "chars": [
+    "@dyumatsena",
+    "@saivya"
+   ],
+   "beat": "twist",
+   "shot_type": "medium",
+   "panel": "he_can_see",
+   "camera": "Medium, 50mm, handheld",
+   "lens_mm": 50,
+   "camera_move": "handheld",
+   "action": "At the asylum the old king can suddenly see. With Saivya he searches the dark woods for his son, feet torn by thorns, until the ascetics bring them back and assure them Satyavan lives.",
+   "frame": "@dyumatsena RIGHT of centre, eyes clear now, holding a torch high and looking everywhere; @saivya beside him, hair loose; ascetics with lamps closing in from frame edges. Storybook layer: SVT palette sacrificial saffron #E8A23A, sala green #3F6B3A, bark red #8E3B2A, dusk violet #3B2E5A, moon silver #C9D3E6; softer values, broader brush, warm paper-grain vignette.",
+   "motion": [
+    "0-8s: the first look with seeing eyes.",
+    "8-18s: the frantic search, then the sages' calm hands."
+   ],
+   "sound": "Torch flutter, running steps, calls of 'Satyavan!'.",
+   "dialogue": [
+    {
+     "who": "@dyumatsena",
+     "line": "O yonder cometh Satyavan with Savitri!",
+     "lang": "hi",
+     "lines": "31543-31544"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Hermitage",
+   "layer": "storybook",
+   "assets": {
+    "megascans": [
+     "MS-0311f445",
+     "MS-dae56d09",
+     "MS-bac1254c"
+    ],
+    "built": [
+     "SET-hermitage",
+     "UE-TorchFire"
+    ],
+    "freesound": [
+     "FS-426207",
+     "FS-637550",
+     "FS-766658"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "31535-31587",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E14-10-04",
+   "scene": "sc10",
+   "dur": 18,
+   "chars": [
+    "@savitri",
+    "@satyavan",
+    "@dyumatsena",
+    "@saivya"
+   ],
+   "beat": "resolution",
+   "shot_type": "two_shot",
+   "panel": "the_truth",
+   "camera": "Two-shot, 50mm, slow push",
+   "lens_mm": 50,
+   "camera_move": "slow push-in",
+   "action": "They arrive in the night. By the fire Savitri tells the truth: Narada's word, Yama, the five boons. Next morning men of Salwa come: the usurper is dead; the king is called home.",
+   "frame": "Firelit circle: @dyumatsena LEFT and @saivya LEFT behind, seeing their son; @satyavan RIGHT; @savitri standing a little apart RIGHT, speaking; ascetics around. Dissolve to dawn: a chariot and an army in the clearing's edge (crowd soft and far, never in the close frame). Storybook layer: SVT palette sacrificial saffron #E8A23A, sala green #3F6B3A, bark red #8E3B2A, dusk violet #3B2E5A, moon silver #C9D3E6; softer values, broader brush, warm paper-grain vignette.",
+   "motion": [
+    "0-12s: her account.",
+    "12-18s: dissolve to dawn and the messengers."
+   ],
+   "sound": "Fire; chant; then horns and wheels at dawn.",
+   "dialogue": [
+    {
+     "who": "@savitri",
+     "line": "Narada had predicted my husband's death. Today was the day. I praised Yama with truthful words, and he granted me five boons.",
+     "lang": "hi",
+     "lines": "31623-31630"
+    },
+    {
+     "who": "@dyumatsena",
+     "line": "Whether possessed of sight or not, he shall be our king, they say!",
+     "lang": "hi",
+     "lines": "31666-31667"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Hermitage",
+   "layer": "storybook",
+   "assets": {
+    "megascans": [
+     "MS-0311f445",
+     "MS-dae56d09",
+     "MS-bac1254c"
+    ],
+    "built": [
+     "SET-hermitage"
+    ],
+    "planned": [
+     "PLAN-025"
+    ],
+    "freesound": [
+     "FS-779877",
+     "FS-553453",
+     "FS-78974"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "31587-31679",
+    "verdict": "dramatised"
+   }
+  },
+  {
+   "id": "E14-10-05",
+   "scene": "sc10",
+   "dur": 16,
+   "chars": [
+    "@markandeya",
+    "@yudhishthira",
+    "@draupadi"
+   ],
+   "beat": "resolution",
+   "shot_type": "two_shot",
+   "panel": "like_savitri",
+   "camera": "Two-shot, 50mm, slow push",
+   "lens_mm": 50,
+   "camera_move": "slow push-in",
+   "action": "Back at the Kamyaka fire: Markandeya ends the tale: like Savitri, the daughter of Drupada will rescue them all. Yudhishthira looks at Draupadi.",
+   "frame": "Painted card dissolves into 3D: @yudhishthira LEFT facing right, @markandeya RIGHT; then a rack focus to @draupadi in the background LEFT by the fire, who looks up at last. Storybook layer: SVT palette sacrificial saffron #E8A23A, sala green #3F6B3A, bark red #8E3B2A, dusk violet #3B2E5A, moon silver #C9D3E6; softer values, broader brush, warm paper-grain vignette.",
+   "motion": [
+    "0-6s: card dissolves to the fire.",
+    "6-12s: the sage's line.",
+    "12-16s: rack to Draupadi."
+   ],
+   "sound": "The storybook theme resolves into the series drone; fire crackle.",
+   "dialogue": [
+    {
+     "who": "@markandeya",
+     "line": "Like that gentle lady Savitri, the daughter of Drupada will rescue you all.",
+     "lang": "hi",
+     "lines": "31687-31689"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Hermitage",
+   "layer": "storybook",
+   "assets": {
+    "megascans": [
+     "MS-9bf89b93",
+     "MS-31b154e8"
+    ],
+    "built": [
+     "SET-forest_ruins"
+    ],
+    "planned": [
+     "PLAN-091"
+    ],
+    "freesound": [
+     "FS-779877",
+     "FS-473854",
+     "FS-711031"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "31680-31697",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E14-11-01",
+   "scene": "sc11",
+   "dur": 12,
+   "chars": [],
+   "beat": "transition",
+   "shot_type": "establishing_wide",
+   "panel": "hastinapura_night",
+   "camera": "Extreme wide, 24mm, slow push-in",
+   "lens_mm": 24,
+   "camera_move": "slow push-in",
+   "action": "Hastinapura at night in the thirteenth year: one high window still lit.",
+   "frame": "Painted city of terraces under a deep blue sky with stars; lamps along the wall; one window in a palace tower glowing. No figures. Frame layer (series look): gold key, blue shadow, painted far plates.",
+   "motion": [
+    "0-12s: slow push toward the lit window."
+   ],
+   "sound": "Night wind, far watchman's bell, crickets.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Establishing wide of the city only. Drive from our L_Hastinapur render at night (first and last frames locked); AI adds lamp flicker and cloud drift. Palace geometry stays 3D.",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "layer": "frame",
+   "assets": {
+    "built": [
+     "HST-palace",
+     "HST-lamp_pillar"
+    ],
+    "ambientcg": [
+     "AM-Fabric083"
+    ],
+    "sketchfab": [
+     "SK-c1b7a1dc96"
+    ],
+    "polyhaven": [
+     "PO-qwantani_dusk_2_puresky"
+    ],
+    "freesound": [
+     "FS-594558",
+     "FS-671260"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "31712-31718",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E14-11-02",
+   "scene": "sc11",
+   "dur": 18,
+   "chars": [
+    "@karna",
+    "@surya"
+   ],
+   "beat": "setup",
+   "shot_type": "two_shot",
+   "panel": "dream_brahmana",
+   "camera": "Two-shot, 35mm, locked",
+   "lens_mm": 35,
+   "camera_move": "locked",
+   "action": "Karna sleeps on a rich bed. In his dream a handsome Brahmana, bright as the sun, stands at his bedside and warns him: Indra will come disguised as a Brahmana to beg his ear-rings and mail.",
+   "frame": "@karna RIGHT asleep on a rich bed with a costly sheet, head toward frame right; @surya LEFT in his Brahmana-in-the-dream staging (passport): his own face and build in plain white cotton with a sacred thread, no mail, no diadem, no earrings, a warm gold light behind him that has no source; the room's lamp burns blue beside that light. Pre-gift look note: @karna as his locked passport (face, build, saffron dhoti) but before Indra's gift, passport unchanged: he still has his natural armour and ear-rings (B03 32408, 32466-32468), a seamless gold body-mail grown over chest and back like a second skin with no carved war cuirass and no sun-face relief, and two gold ear-rings (kundala) catching the light; no crown at home. The passport's bare earlobes begin at E14-12-05. Frame layer (series look): gold key, blue shadow, painted far plates.",
+   "motion": [
+    "0-6s: the light grows at the bedside.",
+    "6-18s: the warning; Karna's eyes open inside the dream."
+   ],
+   "sound": "Room tone drops away; a warm shimmer; low drone.",
+   "dialogue": [
+    {
+     "who": "@surya",
+     "line": "O Karna, Sakra will come unto thee disguised as a Brahmana, to beg thy ear-rings and thy coat of mail.",
+     "lang": "hi",
+     "lines": "31729-31737"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "layer": "frame",
+   "assets": {
+    "built": [
+     "HST-palace",
+     "HST-lamp_pillar",
+     "FX-sun_fire"
+    ],
+    "ambientcg": [
+     "AM-Fabric083"
+    ],
+    "sketchfab": [
+     "SK-c1b7a1dc96",
+     "SK-27834259e0"
+    ],
+    "freesound": [
+     "FS-819733",
+     "FS-473854"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "31718-31737",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E14-11-03",
+   "scene": "sc11",
+   "dur": 17,
+   "chars": [
+    "@surya",
+    "@karna"
+   ],
+   "beat": "twist",
+   "shot_type": "over_shoulder",
+   "panel": "born_of_amrita",
+   "camera": "Over-shoulder, 85mm, slow push",
+   "lens_mm": 85,
+   "camera_move": "slow push-in",
+   "action": "The Brahmana tells him the ear-rings sprang from amrita; giving them is death. Karna asks who he is. 'I am he of a thousand rays.'",
+   "frame": "Over @karna's shoulder (RIGHT, soft, an ear-ring glinting) onto @surya LEFT, whose face brightens until it is hard to look at. Pre-gift look note: @karna as his locked passport (face, build, saffron dhoti) but before Indra's gift, passport unchanged: he still has his natural armour and ear-rings (B03 32408, 32466-32468), a seamless gold body-mail grown over chest and back like a second skin with no carved war cuirass and no sun-face relief, and two gold ear-rings (kundala) catching the light; no crown at home. The passport's bare earlobes begin at E14-12-05. Frame layer (series look): gold key, blue shadow, painted far plates.",
+   "motion": [
+    "0-8s: the warning.",
+    "8-17s: the question and the name; the light flares once."
+   ],
+   "sound": "Shimmer; a single gong under 'thousand rays'.",
+   "dialogue": [
+    {
+     "who": "@surya",
+     "line": "If thou givest away thy ear-rings, thy life being shortened, thou wilt meet with death.",
+     "lang": "hi",
+     "lines": "31743-31745"
+    },
+    {
+     "who": "@karna",
+     "line": "Who art thou that tellest me so?",
+     "lang": "hi",
+     "lines": "31753-31754"
+    },
+    {
+     "who": "@surya",
+     "line": "O son, I am he of a thousand rays.",
+     "lang": "hi",
+     "lines": "31756-31757"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "layer": "frame",
+   "assets": {
+    "built": [
+     "HST-palace",
+     "HST-lamp_pillar",
+     "FX-sun_fire"
+    ],
+    "ambientcg": [
+     "AM-Fabric083"
+    ],
+    "sketchfab": [
+     "SK-c1b7a1dc96"
+    ],
+    "freesound": [
+     "FS-819733",
+     "FS-257199"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "31737-31758",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E14-11-04",
+   "scene": "sc11",
+   "dur": 20,
+   "chars": [
+    "@karna"
+   ],
+   "beat": "climax",
+   "shot_type": "hero_closeup",
+   "panel": "rather_death_than_untruth",
+   "camera": "Close-up, 85mm, locked",
+   "lens_mm": 85,
+   "camera_move": "locked",
+   "action": "Karna will not break his vow: he gives anything to a Brahmana who asks; fame is worth his life; untruth frightens him more than death.",
+   "frame": "@karna RIGHT third facing left toward the light, propped on one elbow, the sun-light on his natural gold mail and ear-rings, eyes steady. Pre-gift look note: @karna as his locked passport (face, build, saffron dhoti) but before Indra's gift, passport unchanged: he still has his natural armour and ear-rings (B03 32408, 32466-32468), a seamless gold body-mail grown over chest and back like a second skin with no carved war cuirass and no sun-face relief, and two gold ear-rings (kundala) catching the light; no crown at home. The passport's bare earlobes begin at E14-12-05. Frame layer (series look): gold key, blue shadow, painted far plates.",
+   "motion": [
+    "0-10s: his answer, calm.",
+    "10-20s: 'Death itself is not fraught with such terrors for me as untruth'; he does not blink."
+   ],
+   "sound": "Silence under his voice; drone returns after.",
+   "dialogue": [
+    {
+     "who": "@karna",
+     "line": "The whole world knows my vow: I am ready to give life itself to a Brahmana who asks.",
+     "lang": "hi",
+     "lines": "31764-31767"
+    },
+    {
+     "who": "@karna",
+     "line": "Death itself is not fraught with such terrors for me as untruth.",
+     "lang": "hi",
+     "lines": "31873-31874"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "layer": "frame",
+   "assets": {
+    "built": [
+     "HST-palace",
+     "HST-lamp_pillar"
+    ],
+    "ambientcg": [
+     "AM-Fabric083"
+    ],
+    "sketchfab": [
+     "SK-c1b7a1dc96"
+    ],
+    "freesound": [
+     "FS-473854"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "31759-31883",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E14-11-05",
+   "scene": "sc11",
+   "dur": 18,
+   "chars": [
+    "@surya",
+    "@karna"
+   ],
+   "beat": "resolution",
+   "shot_type": "medium",
+   "panel": "the_condition",
+   "camera": "Medium, 50mm, slow push",
+   "lens_mm": 50,
+   "camera_move": "slow push-in",
+   "action": "The god gives way: then give them only on a condition, an infallible dart. He keeps one secret back. He vanishes. At dawn Karna tells his dream to the rising sun, and the sun smiles: 'It is even so.'",
+   "frame": "Two beats: @surya LEFT fading into gold, @karna RIGHT; dissolve to dawn on a terrace, @karna RIGHT with joined hands facing the rising sun LEFT. Pre-gift look note: @karna as his locked passport (face, build, saffron dhoti) but before Indra's gift, passport unchanged: he still has his natural armour and ear-rings (B03 32408, 32466-32468), a seamless gold body-mail grown over chest and back like a second skin with no carved war cuirass and no sun-face relief, and two gold ear-rings (kundala) catching the light; no crown at home. The passport's bare earlobes begin at E14-12-05. Frame layer (series look): gold key, blue shadow, painted far plates.",
+   "motion": [
+    "0-10s: the condition; the light leaves.",
+    "10-18s: dawn; the sun's answer as a warm flare."
+   ],
+   "sound": "Shimmer fades; dawn birds; a conch far off.",
+   "dialogue": [
+    {
+     "who": "@surya",
+     "line": "Say to him: give me an infallible dart that slays all foes, and I will give the ear-rings with the mail.",
+     "lang": "hi",
+     "lines": "31896-31899"
+    },
+    {
+     "who": "@surya",
+     "line": "It is even so.",
+     "lang": "hi",
+     "lines": "31912"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "layer": "frame",
+   "assets": {
+    "built": [
+     "HST-palace",
+     "HST-lamp_pillar",
+     "FX-sun_fire"
+    ],
+    "ambientcg": [
+     "AM-Fabric083"
+    ],
+    "sketchfab": [
+     "SK-c1b7a1dc96"
+    ],
+    "mixamo": [
+     "MX-Praying_fbx_Praying"
+    ],
+    "freesound": [
+     "FS-429048",
+     "FS-570665",
+     "FS-819733"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "31884-31915",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E14-12-01",
+   "scene": "sc12",
+   "dur": 12,
+   "chars": [],
+   "beat": "setup",
+   "shot_type": "water",
+   "panel": "noon_ganga",
+   "camera": "Wide over water, 24mm, slow push",
+   "lens_mm": 24,
+   "camera_move": "slow push-in",
+   "action": "Mid-day on the Ganga below the palace: the river glittering, ghat steps, Brahmanas waiting.",
+   "frame": "The broad river at noon in a white-gold glare; stone ghat steps rising to the palace terraces; tiny figures of Brahmanas on the top step. No close figures. Frame layer (series look): gold key, blue shadow, painted far plates.",
+   "motion": [
+    "0-12s: slow push over the water toward the steps."
+   ],
+   "sound": "River lapping, far chanting, heat hum.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Water and steps plate only. Drive from our UE 5.8 render of the Hastinapur ghat (HST-ghat_steps; first and last frames locked); AI adds water glitter and heat shimmer. Karna's rise from the water in the next shot is full 3D.",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "layer": "frame",
+   "assets": {
+    "built": [
+     "HST-ghat_steps",
+     "HST-palace"
+    ],
+    "megascans": [
+     "MS-78199825",
+     "MS-ecca0e0f"
+    ],
+    "polyhaven": [
+     "PO-table_mountain_1_puresky"
+    ],
+    "freesound": [
+     "FS-588179",
+     "FS-345027"
+    ],
+    "india_pack": [
+     "ghat_steps"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "32429-32433",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E14-12-02",
+   "scene": "sc12",
+   "dur": 14,
+   "chars": [
+    "@karna",
+    "@indra"
+   ],
+   "beat": "setup",
+   "shot_type": "two_shot",
+   "panel": "give_me",
+   "camera": "Two-shot, 50mm, locked",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "Karna rises from the water and worships the sun with joined hands. A Brahmana comes up the steps: 'Give me!' 'Thou art welcome. Gold, women, villages with cattle: which?'",
+   "frame": "@karna RIGHT standing in the shallows at the foot of the steps, wet, palms joined to the sun overhead, natural gold mail and ear-rings flashing; @indra LEFT on the step above in his Brahmana guise (passport staging note: the ascetic-disguise build, thin and tawny, matted locks, bark-cloth wrap, sacred thread, standing with a begging bowl), very still; not revealed until E14-12-04. Pre-gift look note: @karna as his locked passport (face, build, saffron dhoti) but before Indra's gift, passport unchanged: he still has his natural armour and ear-rings (B03 32408, 32466-32468), a seamless gold body-mail grown over chest and back like a second skin with no carved war cuirass and no sun-face relief, and two gold ear-rings (kundala) catching the light; no crown at home. The passport's bare earlobes begin at E14-12-05. Frame layer (series look): gold key, blue shadow, painted far plates.",
+   "motion": [
+    "0-6s: Karna rises and salutes the sun.",
+    "6-14s: the Brahmana's demand; Karna's welcome."
+   ],
+   "sound": "Water drip; chant; then quiet.",
+   "dialogue": [
+    {
+     "who": "@indra",
+     "line": "Give me!",
+     "lang": "hi",
+     "lines": "32435"
+    },
+    {
+     "who": "@karna",
+     "line": "Thou art welcome. A necklace of gold, fair damsels, villages with kine: which shall I give thee?",
+     "lang": "hi",
+     "lines": "32436-32447"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "layer": "frame",
+   "assets": {
+    "built": [
+     "HST-ghat_steps",
+     "HST-palace"
+    ],
+    "megascans": [
+     "MS-78199825",
+     "MS-ecca0e0f"
+    ],
+    "mixamo": [
+     "MX-Praying_fbx_Praying"
+    ],
+    "freesound": [
+     "FS-689893",
+     "FS-345027"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "32429-32447",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E14-12-03",
+   "scene": "sc12",
+   "dur": 16,
+   "chars": [
+    "@indra",
+    "@karna"
+   ],
+   "beat": "twist",
+   "shot_type": "over_shoulder",
+   "panel": "cut_it_off",
+   "camera": "Over-shoulder, 85mm, slow push",
+   "lens_mm": 85,
+   "camera_move": "slow push-in",
+   "action": "The Brahmana wants none of it: cut off the mail born with your body and the ear-rings. Karna offers land, then the whole earth. Then, smiling: he knew him all along.",
+   "frame": "Over @indra's shoulder (LEFT, soft white) onto @karna RIGHT facing left on the step, smiling slightly. Pre-gift look note: @karna as his locked passport (face, build, saffron dhoti) but before Indra's gift, passport unchanged: he still has his natural armour and ear-rings (B03 32408, 32466-32468), a seamless gold body-mail grown over chest and back like a second skin with no carved war cuirass and no sun-face relief, and two gold ear-rings (kundala) catching the light; no crown at home. The passport's bare earlobes begin at E14-12-05. Frame layer (series look): gold key, blue shadow, painted far plates.",
+   "motion": [
+    "0-8s: the demand and the refusals.",
+    "8-16s: Karna's smile: 'I had recognised thee'."
+   ],
+   "sound": "Water; no music until the recognition, then a low gong.",
+   "dialogue": [
+    {
+     "who": "@indra",
+     "line": "Cutting off this coat of mail born with thy body, and these ear-rings, bestow them on me.",
+     "lang": "hi",
+     "lines": "32450-32452"
+    },
+    {
+     "who": "@karna",
+     "line": "O god of gods, even before this I had recognised thee, O Sakra.",
+     "lang": "hi",
+     "lines": "32478-32479"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "layer": "frame",
+   "assets": {
+    "built": [
+     "HST-ghat_steps",
+     "HST-palace"
+    ],
+    "megascans": [
+     "MS-78199825",
+     "MS-ecca0e0f"
+    ],
+    "freesound": [
+     "FS-689893",
+     "FS-257199"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "32447-32486",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E14-12-04",
+   "scene": "sc12",
+   "dur": 16,
+   "chars": [
+    "@indra",
+    "@karna"
+   ],
+   "beat": "twist",
+   "shot_type": "two_shot",
+   "panel": "the_dart_bargain",
+   "camera": "Two-shot, 50mm, locked",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "Indra drops the guise into a glow and names his terms: anything but the thunderbolt. Karna asks the unbaffled dart. It will kill one mighty foe and return; and Karna asks that his body not be left unsightly. 'No scar shall remain.'",
+   "frame": "@indra LEFT, the lean Brahmana's outline now edged with white-gold light as the guise lifts toward his own form (passport reveal: a light bloom, same rig), a blazing dart forming in his raised hand; @karna RIGHT facing him, chin up. Locked frame, the river bright behind Karna. Pre-gift look note: @karna as his locked passport (face, build, saffron dhoti) but before Indra's gift, passport unchanged: he still has his natural armour and ear-rings (B03 32408, 32466-32468), a seamless gold body-mail grown over chest and back like a second skin with no carved war cuirass and no sun-face relief, and two gold ear-rings (kundala) catching the light; no crown at home. The passport's bare earlobes begin at E14-12-05. Frame layer (series look): gold key, blue shadow, painted far plates.",
+   "motion": [
+    "0-6s: the guise lifts into light.",
+    "6-16s: the terms; the dart forms."
+   ],
+   "sound": "A rising shimmer; distant thunder under 'thunderbolt'.",
+   "dialogue": [
+    {
+     "who": "@karna",
+     "line": "In exchange for my mail and ear-rings, give me a dart incapable of being baffled.",
+     "lang": "hi",
+     "lines": "32497-32500"
+    },
+    {
+     "who": "@indra",
+     "line": "In thy hand this dart will slay only one powerful enemy, and then return to me.",
+     "lang": "hi",
+     "lines": "32507-32510"
+    },
+    {
+     "who": "@karna",
+     "line": "Grant that my body may not be unsightly.",
+     "lang": "hi",
+     "lines": "32520-32521"
+    },
+    {
+     "who": "@indra",
+     "line": "Thy person shall not be unsightly, nor shall any scar remain.",
+     "lang": "hi",
+     "lines": "32522-32524"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "layer": "frame",
+   "assets": {
+    "built": [
+     "HST-ghat_steps",
+     "HST-palace",
+     "FX-lightning"
+    ],
+    "megascans": [
+     "MS-78199825",
+     "MS-ecca0e0f"
+    ],
+    "planned": [
+     "PLAN-020"
+    ],
+    "freesound": [
+     "FS-819733",
+     "FS-242015"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "32487-32530",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E14-12-05",
+   "scene": "sc12",
+   "dur": 20,
+   "chars": [
+    "@karna"
+   ],
+   "beat": "climax",
+   "shot_type": "sacred",
+   "panel": "armour_peels_away",
+   "camera": "Locked symmetrical, 50mm, very slow push",
+   "lens_mm": 50,
+   "camera_move": "very slow push-in",
+   "action": "Karna takes the blazing dart and peels off his natural mail, then his ear-rings, smiling, his face never changing. In our staging the mail lifts away as sheets of gold light; nothing bleeds.",
+   "frame": "Strictly symmetrical frame: @karna CENTRE, facing camera, the Shakti dart blazing upright in his left hand; with his right he draws the edge of the gold mail away and it peels off his chest as sheets of light, leaving smooth unmarked skin; his face calm, a small smile. Glow on the light only, never on skin. Pre-gift look note: @karna as his locked passport (face, build, saffron dhoti) but before Indra's gift, passport unchanged: he still has his natural armour and ear-rings (B03 32408, 32466-32468), a seamless gold body-mail grown over chest and back like a second skin with no carved war cuirass and no sun-face relief, and two gold ear-rings (kundala) catching the light; no crown at home. The passport's bare earlobes begin at E14-12-05. Frame layer (series look): gold key, blue shadow, painted far plates.",
+   "motion": [
+    "0-8s: the first edge lifts as light.",
+    "8-14s: the whole mail comes away in one luminous sheet.",
+    "14-20s: he lifts each ear-ring off; his earlobes are bare (now matching the locked passport)."
+   ],
+   "sound": "Silence; one held breath; then celestial drums and a great roar far above.",
+   "dialogue": [],
+   "grade": "S",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "layer": "frame",
+   "assets": {
+    "built": [
+     "HST-ghat_steps",
+     "HST-palace",
+     "FX-sun_fire",
+     "FX-sacred_ring"
+    ],
+    "megascans": [
+     "MS-78199825",
+     "MS-ecca0e0f"
+    ],
+    "sketchfab": [
+     "SK-27834259e0"
+    ],
+    "freesound": [
+     "FS-632099",
+     "FS-436421"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "32533-32543",
+    "verdict": "changed"
+   }
+  },
+  {
+   "id": "E14-12-06",
+   "scene": "sc12",
+   "dur": 12,
+   "chars": [
+    "@indra"
+   ],
+   "beat": "resolution",
+   "shot_type": "sky",
+   "panel": "flowers_fall",
+   "camera": "Wide up into sky, 24mm, tilt down",
+   "lens_mm": 24,
+   "camera_move": "tilt down",
+   "action": "Celestial flowers shower down; Indra, with the mail and ear-rings, rises smiling into the sky.",
+   "frame": "Cream-and-blue noon sky with soft flower petals falling through it; one small figure of white light (@indra) rising with a gold glint in his hands. Far and small. Frame layer (series look): gold key, blue shadow, painted far plates.",
+   "motion": [
+    "0-6s: petals fall through the frame.",
+    "6-12s: tilt down to the empty step where the mail fell, now bare stone."
+   ],
+   "sound": "Celestial drums fading; petals; river.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "ai",
+   "route_note": "Sky and falling petals plate. Drive from our painted noon sky and a Blender particle layout of the petals (first frame locked); AI adds petal drift and cloud. Indra is a 3D light proxy composited on top; the tilt-down to the empty step is a 3D render.",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "layer": "frame",
+   "assets": {
+    "built": [
+     "HST-ghat_steps",
+     "HST-palace"
+    ],
+    "megascans": [
+     "MS-78199825",
+     "MS-ecca0e0f"
+    ],
+    "polyhaven": [
+     "PO-table_mountain_1_puresky"
+    ],
+    "freesound": [
+     "FS-680167",
+     "FS-632099",
+     "FS-588179"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "32539-32550",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E14-13-01",
+   "scene": "sc13",
+   "dur": 16,
+   "chars": [
+    "@dwaitavana_brahmana",
+    "@yudhishthira",
+    "@bhima",
+    "@nakula",
+    "@sahadeva",
+    "@arjuna"
+   ],
+   "beat": "hook",
+   "shot_type": "medium",
+   "panel": "fire_sticks",
+   "camera": "Medium, 35mm, handheld",
+   "lens_mm": 35,
+   "camera_move": "handheld",
+   "action": "At Dwaitavana a Brahmana runs to the brothers: a deer has carried off his fire-sticks and churning staff caught in its antlers. They take their bows and go.",
+   "frame": "@dwaitavana_brahmana RIGHT, out of breath, pointing off frame right; @yudhishthira LEFT rising, the brothers behind him reaching for bows. The Pandavas in their passports' Exile variants (deer-skin over bark, matted hair), with plain corselets for the chase (B03 32613-32614). Exile look note: @arjuna in his exile travel look (frame note; the locked passport stays as is): no crown and no gold cuirass, black hair tied in a top knot, thin moustache, a plain mail coat over the white dhoti with the deep green sash, Gandiva and a quiver, a naked sword in hand (B03 32686-32687). Frame layer (series look): gold key, blue shadow, painted far plates.",
+   "motion": [
+    "0-8s: the plea.",
+    "8-16s: the brothers arm and move out right."
+   ],
+   "sound": "Forest birds, running feet, bow-strings strung.",
+   "dialogue": [
+    {
+     "who": "@dwaitavana_brahmana",
+     "line": "A deer has carried off my fire-sticks in its antlers. Bring them back, so that my Agnihotra may not be stopped!",
+     "lang": "hi",
+     "lines": "32604-32610"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/ForestRuins/L_ForestRuins",
+   "layer": "frame",
+   "assets": {
+    "megascans": [
+     "MS-8a8981c4",
+     "MS-bac1254c",
+     "MS-3eead001"
+    ],
+    "built": [
+     "SET-forest_ruins"
+    ],
+    "sketchfab": [
+     "SK-c1f3b6c6ba"
+    ],
+    "mixamo": [
+     "MX-Talking_fbx_Talking"
+    ],
+    "freesound": [
+     "FS-427769",
+     "FS-637550"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "32580-32615",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E14-13-02",
+   "scene": "sc13",
+   "dur": 16,
+   "chars": [
+    "@yudhishthira",
+    "@bhima",
+    "@nakula",
+    "@sahadeva",
+    "@arjuna"
+   ],
+   "beat": "action",
+   "shot_type": "wide_action",
+   "panel": "the_deer_vanishes",
+   "camera": "Wide, 24mm, tracking left to right",
+   "lens_mm": 24,
+   "camera_move": "tracking",
+   "action": "They chase the deer; their arrows and darts cannot pierce it; it vanishes.",
+   "frame": "Deep forest: a great deer with two fire-sticks caught in its antlers bounding LEFT to RIGHT through light shafts; the brothers behind, loosing arrows that fall short; then the deer is simply gone. The Pandavas in their passports' Exile variants (deer-skin over bark, matted hair), with plain corselets for the chase (B03 32613-32614). Frame layer (series look): gold key, blue shadow, painted far plates.",
+   "motion": [
+    "0-10s: the chase.",
+    "10-16s: the deer turns into a shaft of light; empty forest."
+   ],
+   "sound": "Hooves, arrows, then sudden silence.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/ForestRuins/L_ForestRuins",
+   "layer": "frame",
+   "assets": {
+    "megascans": [
+     "MS-8a8981c4",
+     "MS-bac1254c",
+     "MS-3eead001"
+    ],
+    "built": [
+     "SET-forest_ruins",
+     "FX-arrow_streak"
+    ],
+    "sketchfab": [
+     "SK-12c72c7048"
+    ],
+    "freesound": [
+     "FS-534940",
+     "FS-391444",
+     "FS-413912"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "32615-32620",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E14-13-03",
+   "scene": "sc13",
+   "dur": 17,
+   "chars": [
+    "@yudhishthira",
+    "@bhima",
+    "@nakula",
+    "@sahadeva",
+    "@arjuna"
+   ],
+   "beat": "setup",
+   "shot_type": "medium",
+   "panel": "under_the_banyan",
+   "camera": "Medium, 50mm, slow push",
+   "lens_mm": 50,
+   "camera_move": "slow push-in",
+   "action": "Thirsty and tired under a banyan, each brother blames himself for their troubles. Yudhishthira sends Nakula up the tree to look for water; Nakula sees water trees and hears cranes.",
+   "frame": "Banyan shade: @yudhishthira LEFT seated against the trunk; @bhima, @arjuna and @sahadeva around him; @nakula climbing into the branches frame right, looking out. The Pandavas in their passports' Exile variants (deer-skin over bark, matted hair), with plain corselets for the chase (B03 32613-32614). Exile look note: @arjuna in his exile travel look (frame note; the locked passport stays as is): no crown and no gold cuirass, black hair tied in a top knot, thin moustache, a plain mail coat over the white dhoti with the deep green sash, Gandiva and a quiver, a naked sword in hand (B03 32686-32687). Frame layer (series look): gold key, blue shadow, painted far plates.",
+   "motion": [
+    "0-9s: the brothers' regrets.",
+    "9-17s: Nakula climbs and calls down."
+   ],
+   "sound": "Cicadas, heat; distant cranes.",
+   "dialogue": [
+    {
+     "who": "@nakula",
+     "line": "In our race virtue was never sacrificed. Why then have we met with this disaster?",
+     "lang": "hi",
+     "lines": "32625-32628"
+    },
+    {
+     "who": "@nakula",
+     "line": "I see many trees that grow by the water, and I hear the cries of cranes.",
+     "lang": "hi",
+     "lines": "32653-32655"
+    }
+   ],
+   "grade": "B",
+   "route": "3d",
+   "matched_ue5_world": "/Game/ForestRuins/L_ForestRuins",
+   "layer": "frame",
+   "assets": {
+    "megascans": [
+     "MS-8a8981c4",
+     "MS-bac1254c",
+     "MS-3eead001"
+    ],
+    "built": [
+     "SET-forest_ruins"
+    ],
+    "mixamo": [
+     "MX-Sitting_Talking_fbx_Sitting_Talking"
+    ],
+    "freesound": [
+     "FS-580066",
+     "FS-261010"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "32620-32660",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E14-13-04",
+   "scene": "sc13",
+   "dur": 14,
+   "chars": [],
+   "beat": "setup",
+   "shot_type": "water",
+   "panel": "crystal_lake",
+   "camera": "Wide over water, 24mm, slow crane down",
+   "lens_mm": 24,
+   "camera_move": "slow crane down",
+   "action": "The lake: crystal water, golden flowers, lotuses, canes, cranes. Beautiful, not sinister.",
+   "frame": "A clear jewel-blue lake ringed with golden flowers, lotuses and tall canes; white cranes standing in the shallows; one tall tree leaning over the water at frame right. No figures. Frame layer (series look): gold key, blue shadow, painted far plates.",
+   "motion": [
+    "0-14s: slow crane down to the waterline; a crane lifts off."
+   ],
+   "sound": "Cranes, lapping water, bees.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Water and shore plate only. Drive from our UE 5.8 render of the L_ForestRuins lake re-dress (UE-Fab_Lotus_Swamp base; first and last frames locked); AI adds ripples, reed motion and the crane's lift. The tree and banks stay 3D.",
+   "matched_ue5_world": "/Game/ForestRuins/L_ForestRuins",
+   "layer": "frame",
+   "assets": {
+    "megascans": [
+     "MS-8eed0e35",
+     "MS-96391dd8",
+     "MS-7be376a0",
+     "MS-ecca0e0f"
+    ],
+    "built": [
+     "UE-Fab_Lotus_Swamp"
+    ],
+    "sketchfab": [
+     "SK-b856c4f123"
+    ],
+    "freesound": [
+     "FS-460499",
+     "FS-261010"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "32660-32661, 32754-32760",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E14-13-05",
+   "scene": "sc13",
+   "dur": 22,
+   "chars": [
+    "@nakula",
+    "@sahadeva",
+    "@arjuna",
+    "@bhima"
+   ],
+   "beat": "accident",
+   "shot_type": "wide",
+   "panel": "four_fall",
+   "camera": "Wide, 35mm, locked; four repeated set-ups",
+   "lens_mm": 35,
+   "camera_move": "locked",
+   "action": "One by one the brothers reach the lake. A voice from the sky forbids them to drink before answering. Nakula, Sahadeva, Arjuna (who shoots at the voice) and Bhima drink and drop as if asleep.",
+   "frame": "The same locked frame of the bank, four times: a brother enters from LEFT, kneels, the voice speaks, he drinks, he sinks onto the grass as if asleep, unwounded, colour in his face. @arjuna fires a storm of arrows into the empty sky first. The bodies gather in a row. Exile look note: @arjuna in his exile travel look (frame note; the locked passport stays as is): no crown and no gold cuirass, black hair tied in a top knot, thin moustache, a plain mail coat over the white dhoti with the deep green sash, Gandiva and a quiver, a naked sword in hand (B03 32686-32687). Frame layer (series look): gold key, blue shadow, painted far plates.",
+   "motion": [
+    "0-5s: Nakula.",
+    "5-10s: Sahadeva.",
+    "10-17s: Arjuna's arrows, then he drinks.",
+    "17-22s: Bhima."
+   ],
+   "sound": "Each time: water sip, the sky voice, a soft fall; no impact sound.",
+   "dialogue": [
+    {
+     "who": "@yaksha",
+     "line": "O child, do not commit this rash act! This lake is already in my possession.",
+     "lang": "hi",
+     "lines": "32661-32663"
+    },
+    {
+     "who": "@arjuna",
+     "line": "Forbid me by appearing before me!",
+     "lang": "hi",
+     "lines": "32700-32701"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "matched_ue5_world": "/Game/ForestRuins/L_ForestRuins",
+   "layer": "frame",
+   "assets": {
+    "megascans": [
+     "MS-8eed0e35",
+     "MS-96391dd8",
+     "MS-7be376a0",
+     "MS-ecca0e0f"
+    ],
+    "built": [
+     "UE-Fab_Lotus_Swamp",
+     "FX-arrow_streak"
+    ],
+    "sketchfab": [
+     "SK-b856c4f123"
+    ],
+    "mixamo": [
+     "MX-Falling_Down_fbx_Falling_Down"
+    ],
+    "freesound": [
+     "FS-524516",
+     "FS-534940",
+     "FS-151201"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "32660-32735",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E14-14-01",
+   "scene": "sc14",
+   "dur": 16,
+   "chars": [
+    "@yudhishthira",
+    "@bhima",
+    "@arjuna",
+    "@nakula",
+    "@sahadeva"
+   ],
+   "beat": "reaction",
+   "shot_type": "medium",
+   "panel": "four_brothers_lying",
+   "camera": "Medium, 50mm, slow push",
+   "lens_mm": 50,
+   "camera_move": "slow push-in",
+   "action": "Yudhishthira finds his four brothers lying dead on the bank, bodies unwounded, faces not pale. He weeps, then reasons: no wounds, no footprints, no poison; only Yama could have done this.",
+   "frame": "@yudhishthira LEFT kneeling among his brothers laid on the grass like sleepers on a mountain slope in cool blue light, Arjuna's bow fallen by his hand; no wound, no pallor. Exile look note: @arjuna in his exile travel look (frame note; the locked passport stays as is): no crown and no gold cuirass, black hair tied in a top knot, thin moustache, a plain mail coat over the white dhoti with the deep green sash, Gandiva and a quiver, a naked sword in hand (B03 32686-32687). Frame layer (series look): gold key, blue shadow, painted far plates.",
+   "motion": [
+    "0-8s: grief.",
+    "8-16s: he looks at their faces and grows still, thinking."
+   ],
+   "sound": "Lake lapping; cranes; his breath.",
+   "dialogue": [
+    {
+     "who": "@yudhishthira",
+     "line": "Why lie ye insensible on the earth, with your bodies unwounded?",
+     "lang": "hi",
+     "lines": "32799-32800"
+    },
+    {
+     "who": "@yudhishthira",
+     "line": "The colour on the faces of my brothers hath not faded. This is no poison.",
+     "lang": "hi",
+     "lines": "32821-32824"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "matched_ue5_world": "/Game/ForestRuins/L_ForestRuins",
+   "layer": "frame",
+   "assets": {
+    "megascans": [
+     "MS-8eed0e35",
+     "MS-96391dd8",
+     "MS-7be376a0",
+     "MS-ecca0e0f"
+    ],
+    "built": [
+     "UE-Fab_Lotus_Swamp"
+    ],
+    "sketchfab": [
+     "SK-b856c4f123"
+    ],
+    "mixamo": [
+     "MX-Crying_fbx_Crying"
+    ],
+    "freesound": [
+     "FS-460499",
+     "FS-261010"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "32766-32829",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E14-14-02",
+   "scene": "sc14",
+   "dur": 14,
+   "chars": [
+    "@yudhishthira",
+    "@yaksha"
+   ],
+   "beat": "twist",
+   "shot_type": "two_shot",
+   "panel": "i_am_a_crane",
+   "camera": "Two-shot, 50mm, locked",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "As he steps into the water a crane speaks: it has sent his brothers to the lord of the dead. He knows no bird could do this. The Yaksha shows himself: huge, tall as a palmyra palm, bright as fire, sitting on the tree.",
+   "frame": "@yudhishthira LEFT knee-deep facing right; a white crane on the shallows RIGHT; then on the leaning tree above it, @yaksha appears: gigantic, palm-tall, unusual eyes, standing in the crown of the tree, a dark lake-jade silhouette whose outline burns with a sun-gold and fire-orange rim (energy FX on the edge, never on skin), pale gold unblinking eyes. Frame layer (series look): gold key, blue shadow, painted far plates.",
+   "motion": [
+    "0-6s: the crane speaks.",
+    "6-14s: the Yaksha appears above it; a cloud-deep roar."
+   ],
+   "sound": "Thunder-deep roar; cranes scatter.",
+   "dialogue": [
+    {
+     "who": "@yaksha",
+     "line": "I am a crane, living on tiny fish. By me thy brothers are under the sway of the lord of departed spirits.",
+     "lang": "hi",
+     "lines": "32831-32833"
+    },
+    {
+     "who": "@yudhishthira",
+     "line": "This could not have been done by a bird. Who art thou?",
+     "lang": "hi",
+     "lines": "32839-32840"
+    },
+    {
+     "who": "@yaksha",
+     "line": "I am a Yaksha, and not an amphibious bird.",
+     "lang": "hi",
+     "lines": "32851-32852"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "matched_ue5_world": "/Game/ForestRuins/L_ForestRuins",
+   "layer": "frame",
+   "assets": {
+    "megascans": [
+     "MS-8eed0e35",
+     "MS-96391dd8",
+     "MS-7be376a0",
+     "MS-ecca0e0f"
+    ],
+    "built": [
+     "UE-Fab_Lotus_Swamp",
+     "FX-sun_fire"
+    ],
+    "sketchfab": [
+     "SK-b856c4f123"
+    ],
+    "freesound": [
+     "FS-151201",
+     "FS-843855"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "32829-32864",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E14-14-03",
+   "scene": "sc14",
+   "dur": 14,
+   "chars": [
+    "@yudhishthira"
+   ],
+   "beat": "setup",
+   "shot_type": "hero_closeup",
+   "panel": "ask_me",
+   "camera": "Close-up, 85mm, locked",
+   "lens_mm": 85,
+   "camera_move": "locked",
+   "action": "Yudhishthira does not covet what is the Yaksha's. 'Ask me.'",
+   "frame": "@yudhishthira LEFT third facing right and up, water to his knees, his face calm and grieving at once. Frame layer (series look): gold key, blue shadow, painted far plates.",
+   "motion": [
+    "0-14s: hold; he answers without boasting."
+   ],
+   "sound": "Water; the drone enters low.",
+   "dialogue": [
+    {
+     "who": "@yudhishthira",
+     "line": "I do not covet what is already in thy possession. Do thou ask me!",
+     "lang": "hi",
+     "lines": "32870-32874"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/ForestRuins/L_ForestRuins",
+   "layer": "frame",
+   "assets": {
+    "megascans": [
+     "MS-8eed0e35",
+     "MS-96391dd8",
+     "MS-7be376a0",
+     "MS-ecca0e0f"
+    ],
+    "built": [
+     "UE-Fab_Lotus_Swamp"
+    ],
+    "sketchfab": [
+     "SK-b856c4f123"
+    ],
+    "freesound": [
+     "FS-460499",
+     "FS-473854"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "32864-32874",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E14-14-04",
+   "scene": "sc14",
+   "dur": 15,
+   "chars": [
+    "@yaksha",
+    "@yudhishthira"
+   ],
+   "beat": "action",
+   "shot_type": "over_shoulder",
+   "panel": "questions_one",
+   "camera": "Over-shoulder, 50mm, slow arc",
+   "lens_mm": 50,
+   "camera_move": "slow arc",
+   "action": "The questions begin, fast as a test: weightier than the earth? higher than heaven? the friend of the exile?",
+   "frame": "Over @yudhishthira's shoulder (LEFT) up to @yaksha RIGHT in the tree; the camera arcs slowly as the questions come; the light shifts toward late afternoon. Frame layer (series look): gold key, blue shadow, painted far plates.",
+   "motion": [
+    "0-15s: three exchanges, cut tight."
+   ],
+   "sound": "A soft tabla pulse under the questions.",
+   "dialogue": [
+    {
+     "who": "@yaksha",
+     "line": "What is weightier than the earth? What is higher than the heavens?",
+     "lang": "hi",
+     "lines": "32921-32922"
+    },
+    {
+     "who": "@yudhishthira",
+     "line": "The mother is weightier than the earth; the father is higher than the heaven.",
+     "lang": "hi",
+     "lines": "32924-32925"
+    },
+    {
+     "who": "@yaksha",
+     "line": "Who is the friend of the exile?",
+     "lang": "hi",
+     "lines": "32932-32933"
+    },
+    {
+     "who": "@yudhishthira",
+     "line": "The friend of the exile in a distant land is his companion.",
+     "lang": "hi",
+     "lines": "32935-32936"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/ForestRuins/L_ForestRuins",
+   "layer": "frame",
+   "assets": {
+    "megascans": [
+     "MS-8eed0e35",
+     "MS-96391dd8",
+     "MS-7be376a0",
+     "MS-ecca0e0f"
+    ],
+    "built": [
+     "UE-Fab_Lotus_Swamp"
+    ],
+    "sketchfab": [
+     "SK-b856c4f123"
+    ],
+    "freesound": [
+     "FS-754070",
+     "FS-460499"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "32874-33087",
+    "verdict": "dramatised"
+   }
+  },
+  {
+   "id": "E14-14-05",
+   "scene": "sc14",
+   "dur": 14,
+   "chars": [],
+   "beat": "transition",
+   "shot_type": "sky",
+   "panel": "questions_light",
+   "camera": "Wide up to sky, 24mm, locked time-lapse",
+   "lens_mm": 24,
+   "camera_move": "locked",
+   "action": "The questions go on as the sun crosses the sky over the lake.",
+   "frame": "Sky over the lake: clouds and light moving fast from gold to rose as answers pass; the leaning tree a dark silhouette at frame right. Frame layer (series look): gold key, blue shadow, painted far plates.",
+   "motion": [
+    "0-14s: time-lapse of the sky; voices under."
+   ],
+   "sound": "Overlapping question-and-answer murmur under the tabla.",
+   "dialogue": [
+    {
+     "who": "@yaksha",
+     "line": "What is the highest duty in the world?",
+     "lang": "hi",
+     "lines": "32964-32965"
+    },
+    {
+     "who": "@yudhishthira",
+     "line": "The highest of duties is to refrain from injury.",
+     "lang": "hi",
+     "lines": "32968-32969"
+    }
+   ],
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Sky only. Drive from our painted sky plates (gold and rose key frames locked) over a 3D silhouette of the tree; AI interpolates the cloud time-lapse. No characters in frame.",
+   "matched_ue5_world": "/Game/ForestRuins/L_ForestRuins",
+   "layer": "frame",
+   "assets": {
+    "megascans": [
+     "MS-8eed0e35",
+     "MS-96391dd8",
+     "MS-7be376a0",
+     "MS-ecca0e0f"
+    ],
+    "built": [
+     "UE-Fab_Lotus_Swamp"
+    ],
+    "sketchfab": [
+     "SK-b856c4f123"
+    ],
+    "polyhaven": [
+     "PO-qwantani_dusk_1_puresky"
+    ],
+    "freesound": [
+     "FS-754070",
+     "FS-726317"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "32964-32969",
+    "verdict": "dramatised"
+   }
+  },
+  {
+   "id": "E14-14-06",
+   "scene": "sc14",
+   "dur": 12,
+   "chars": [
+    "@yudhishthira",
+    "@yaksha"
+   ],
+   "beat": "climax",
+   "shot_type": "hero_closeup",
+   "panel": "most_wonderful",
+   "camera": "Close-up, 85mm, very slow push",
+   "lens_mm": 85,
+   "camera_move": "very slow push-in",
+   "action": "'What is most wonderful?' Every day creatures go to Yama's abode, yet those who remain think themselves immortal.",
+   "frame": "@yudhishthira LEFT third, facing right, sunset on his face; the lying brothers soft in the foreground. Frame layer (series look): gold key, blue shadow, painted far plates.",
+   "motion": [
+    "0-4s: the question.",
+    "4-12s: his answer, slowly; his eyes drop to his brothers."
+   ],
+   "sound": "Silence under the answer; the drone resolves.",
+   "dialogue": [
+    {
+     "who": "@yaksha",
+     "line": "What is most wonderful?",
+     "lang": "hi",
+     "lines": "33088"
+    },
+    {
+     "who": "@yudhishthira",
+     "line": "Day after day creatures go to the abode of Yama, yet those who remain believe themselves immortal. What can be more wonderful?",
+     "lang": "hi",
+     "lines": "33093-33096"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "matched_ue5_world": "/Game/ForestRuins/L_ForestRuins",
+   "layer": "frame",
+   "assets": {
+    "megascans": [
+     "MS-8eed0e35",
+     "MS-96391dd8",
+     "MS-7be376a0",
+     "MS-ecca0e0f"
+    ],
+    "built": [
+     "UE-Fab_Lotus_Swamp"
+    ],
+    "sketchfab": [
+     "SK-b856c4f123"
+    ],
+    "freesound": [
+     "FS-473854"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "33087-33104",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E14-15-01",
+   "scene": "sc15",
+   "dur": 16,
+   "chars": [
+    "@yaksha",
+    "@yudhishthira"
+   ],
+   "beat": "twist",
+   "shot_type": "two_shot",
+   "panel": "one_brother",
+   "camera": "Two-shot, 50mm, locked",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "The Yaksha is satisfied: one brother may live, whichever he chooses. Yudhishthira chooses Nakula.",
+   "frame": "@yaksha RIGHT now standing on one leg in the lake, tall and bright; @yudhishthira LEFT in the shallows facing him, one hand toward @nakula on the bank. Frame layer (series look): gold key, blue shadow, painted far plates.",
+   "motion": [
+    "0-8s: the offer.",
+    "8-16s: his choice."
+   ],
+   "sound": "Water; a single bell.",
+   "dialogue": [
+    {
+     "who": "@yaksha",
+     "line": "Let one only amongst thy brothers, whom thou mayst wish, get up with life.",
+     "lang": "hi",
+     "lines": "33111-33114"
+    },
+    {
+     "who": "@yudhishthira",
+     "line": "Let this one, dark of hue, tall as a Sala tree, broad of chest; let Nakula get up with life.",
+     "lang": "hi",
+     "lines": "33114-33117"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "matched_ue5_world": "/Game/ForestRuins/L_ForestRuins",
+   "layer": "frame",
+   "assets": {
+    "megascans": [
+     "MS-8eed0e35",
+     "MS-96391dd8",
+     "MS-7be376a0",
+     "MS-ecca0e0f"
+    ],
+    "built": [
+     "UE-Fab_Lotus_Swamp"
+    ],
+    "sketchfab": [
+     "SK-b856c4f123"
+    ],
+    "freesound": [
+     "FS-563016",
+     "FS-460499"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "33104-33117",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E14-15-02",
+   "scene": "sc15",
+   "dur": 16,
+   "chars": [
+    "@yaksha",
+    "@yudhishthira"
+   ],
+   "beat": "twist",
+   "shot_type": "over_shoulder",
+   "panel": "why_nakula",
+   "camera": "Over-shoulder, 85mm, slow push",
+   "lens_mm": 85,
+   "camera_move": "slow push-in",
+   "action": "Why a step-brother, and not Bhima of ten thousand elephants or Arjuna on whom all depend? Because Kunti and Madri are equal to him; one son of each mother should live.",
+   "frame": "Over @yaksha's shoulder (RIGHT, a dark shape with a fire-gold rim) onto @yudhishthira LEFT, eyes level. Frame layer (series look): gold key, blue shadow, painted far plates.",
+   "motion": [
+    "0-6s: the challenge.",
+    "6-16s: his answer, unhurried."
+   ],
+   "sound": "Silence under the answer.",
+   "dialogue": [
+    {
+     "who": "@yaksha",
+     "line": "Why, forsaking Bhima and Arjuna, dost thou wish a step-brother to revive?",
+     "lang": "hi",
+     "lines": "33118-33125"
+    },
+    {
+     "who": "@yudhishthira",
+     "line": "As Kunti is to me, so also is Madri. I desire to act equally towards my mothers. Let Nakula live.",
+     "lang": "hi",
+     "lines": "33134-33138"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "matched_ue5_world": "/Game/ForestRuins/L_ForestRuins",
+   "layer": "frame",
+   "assets": {
+    "megascans": [
+     "MS-8eed0e35",
+     "MS-96391dd8",
+     "MS-7be376a0",
+     "MS-ecca0e0f"
+    ],
+    "built": [
+     "UE-Fab_Lotus_Swamp"
+    ],
+    "sketchfab": [
+     "SK-b856c4f123"
+    ],
+    "freesound": [
+     "FS-473854"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "33117-33138",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E14-15-03",
+   "scene": "sc15",
+   "dur": 14,
+   "chars": [
+    "@bhima",
+    "@arjuna",
+    "@nakula",
+    "@sahadeva",
+    "@yudhishthira"
+   ],
+   "beat": "resolution",
+   "shot_type": "medium",
+   "panel": "all_rise",
+   "camera": "Medium, 35mm, slow crane up",
+   "lens_mm": 35,
+   "camera_move": "slow crane up",
+   "action": "'Since you hold harmlessness above profit and pleasure, let all your brothers live.' The four rise as from sweet sleep, hunger and thirst gone.",
+   "frame": "The bank: @nakula, @sahadeva, @arjuna and @bhima sitting up one after another, rubbing their eyes, colour full in their faces; @yudhishthira LEFT turning to them. Exile look note: @arjuna in his exile travel look (frame note; the locked passport stays as is): no crown and no gold cuirass, black hair tied in a top knot, thin moustache, a plain mail coat over the white dhoti with the deep green sash, Gandiva and a quiver, a naked sword in hand (B03 32686-32687). Frame layer (series look): gold key, blue shadow, painted far plates.",
+   "motion": [
+    "0-4s: the Yaksha's line.",
+    "4-14s: crane up as they rise."
+   ],
+   "sound": "Birds return; a joyful bansuri phrase.",
+   "dialogue": [
+    {
+     "who": "@yaksha",
+     "line": "Since abstention from injury is higher to thee than profit and pleasure, let all thy brothers live.",
+     "lang": "hi",
+     "lines": "33138-33140"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/ForestRuins/L_ForestRuins",
+   "layer": "frame",
+   "assets": {
+    "megascans": [
+     "MS-8eed0e35",
+     "MS-96391dd8",
+     "MS-7be376a0",
+     "MS-ecca0e0f"
+    ],
+    "built": [
+     "UE-Fab_Lotus_Swamp"
+    ],
+    "sketchfab": [
+     "SK-b856c4f123"
+    ],
+    "mixamo": [
+     "MX-Sitting_Idle_fbx_Sitting_Idle"
+    ],
+    "freesound": [
+     "FS-427769",
+     "FS-711031"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "33138-33161",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E14-15-04",
+   "scene": "sc15",
+   "dur": 18,
+   "chars": [
+    "@dharma",
+    "@yudhishthira"
+   ],
+   "beat": "reveal",
+   "shot_type": "sacred",
+   "panel": "i_am_thy_father",
+   "camera": "Locked symmetrical, 35mm",
+   "lens_mm": 35,
+   "camera_move": "locked",
+   "action": "'What god art thou? Or our father himself?' The Yaksha's fire settles into the calm white-gold form of Dharma: 'O child, I am even thy father, the Lord of justice.' It was he who was the deer.",
+   "frame": "Strictly symmetrical frame over the lake: the Yaksha's fire-glow folds inward and settles into @dharma CENTRE standing on the water, calm and smiling, white and gold, the same design as S1E04; @yudhishthira small at frame left, palms joined; the brothers kneeling behind him. Frame layer (series look): gold key, blue shadow, painted far plates.",
+   "motion": [
+    "0-6s: Yudhishthira's question.",
+    "6-12s: the light settles into Dharma.",
+    "12-18s: 'I am thy father'."
+   ],
+   "sound": "The drone opens into a held chord; bells; water still.",
+   "dialogue": [
+    {
+     "who": "@yudhishthira",
+     "line": "Art thou a friend of ours, or even our father himself?",
+     "lang": "hi",
+     "lines": "33170-33171"
+    },
+    {
+     "who": "@dharma",
+     "line": "O child, I am even thy father, the Lord of justice. I came to test thee.",
+     "lang": "hi",
+     "lines": "33171-33173"
+    },
+    {
+     "who": "@dharma",
+     "line": "It was I who, in the guise of a deer, carried off the Brahmana's fire-sticks.",
+     "lang": "hi",
+     "lines": "33191-33193"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "matched_ue5_world": "/Game/ForestRuins/L_ForestRuins",
+   "layer": "frame",
+   "assets": {
+    "megascans": [
+     "MS-8eed0e35",
+     "MS-96391dd8",
+     "MS-7be376a0",
+     "MS-ecca0e0f"
+    ],
+    "built": [
+     "UE-Fab_Lotus_Swamp",
+     "FX-sacred_ring"
+    ],
+    "sketchfab": [
+     "SK-b856c4f123"
+    ],
+    "freesound": [
+     "FS-436421",
+     "FS-563016",
+     "FS-473854"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "33159-33193",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E14-15-05",
+   "scene": "sc15",
+   "dur": 16,
+   "chars": [
+    "@dharma",
+    "@yudhishthira"
+   ],
+   "beat": "resolution",
+   "shot_type": "two_shot",
+   "panel": "unrecognised",
+   "camera": "Two-shot, 50mm, slow push then hold",
+   "lens_mm": 50,
+   "camera_move": "slow push-in",
+   "action": "The boons: the fire-sticks back; in the thirteenth year no one shall know them, in Virata's kingdom; and a mind always above greed and anger. Dharma vanishes. The S4E15 hook.",
+   "frame": "@dharma CENTRE-RIGHT, fading in white-gold; @yudhishthira LEFT holding the two fire-sticks out in both hands; the four brothers behind. Final beat: the empty lake at dusk, five men walking away LEFT. Frame layer (series look): gold key, blue shadow, painted far plates.",
+   "motion": [
+    "0-10s: the boons.",
+    "10-16s: Dharma fades; the lake empties; they walk off."
+   ],
+   "sound": "Chord fades to lake and crickets; one far conch.",
+   "dialogue": [
+    {
+     "who": "@yudhishthira",
+     "line": "May no one recognise us, as we spend this thirteenth year.",
+     "lang": "hi",
+     "lines": "33199-33201"
+    },
+    {
+     "who": "@dharma",
+     "line": "None in the three worlds shall recognise you. Ye will spend this year in Virata's kingdom.",
+     "lang": "hi",
+     "lines": "33206-33210"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/ForestRuins/L_ForestRuins",
+   "layer": "frame",
+   "assets": {
+    "megascans": [
+     "MS-8eed0e35",
+     "MS-96391dd8",
+     "MS-7be376a0",
+     "MS-ecca0e0f"
+    ],
+    "built": [
+     "UE-Fab_Lotus_Swamp"
+    ],
+    "sketchfab": [
+     "SK-b856c4f123"
+    ],
+    "mixamo": [
+     "MX-Pro_Longbow_Pack_zip_standing_walk_forwa"
+    ],
+    "freesound": [
+     "FS-524287",
+     "FS-78974"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "33196-33235",
+    "verdict": "canon"
+   }
+  }
+ ]
+}

@@ -1,0 +1,4258 @@
+{
+ "episode": "s4e11_the_hunter",
+ "season": 4,
+ "ep": 11,
+ "title": "The Hunter",
+ "runtime_s": 1200,
+ "aspect": "16:9 with 9:16 safe centre band",
+ "source": "Ganguli, Vana Parva (mahabharat-research/source/B03-vana.txt) lines 3925-4870 (B03C036 end to B03C043; Kirata core B03C038-B03C041)",
+ "location": "Kamyaka forest by the Saraswati, then Indrakila on the breast of the Himavat: wooded slopes, lapis-blue rivers, snow peaks behind; last scene in the sky road and Amaravati. Vedic era: bark huts, grass and deerskin, bows and swords, no stone temples or carved idols on the mountain.",
+ "scenes": [
+  {
+   "id": "sc01",
+   "title": "Vyasa Comes to Dvaitavana",
+   "dur_s": 65,
+   "lines": "3925-3995",
+   "verdict": "canon",
+   "matched_ue5_world": "/Game/ForestRuins/L_ForestRuins",
+   "world_code": "KMY",
+   "location": "Dvaitavana, the exiled Pandavas' forest camp: bark-thatched huts under sal trees, a low fire altar, dusk.",
+   "screen_direction": "Yudhishthira LEFT facing right; Bhima RIGHT; Vyasa enters from frame RIGHT. No confrontation."
+  },
+  {
+   "id": "sc02",
+   "title": "The Science Passed to Arjuna",
+   "dur_s": 70,
+   "lines": "3983-4050",
+   "verdict": "canon",
+   "matched_ue5_world": "/Game/ForestRuins/L_ForestRuins",
+   "world_code": "KMY",
+   "location": "Kamyaka forest on the banks of the Saraswati, morning; the Pandavas' huts, Brahmanas chanting by the river.",
+   "screen_direction": "Yudhishthira LEFT facing right; Arjuna RIGHT facing left (brothers, not a confrontation)."
+  },
+  {
+   "id": "sc03",
+   "title": "Draupadi's Blessing",
+   "dur_s": 70,
+   "lines": "4050-4094",
+   "verdict": "canon",
+   "matched_ue5_world": "/Game/ForestRuins/L_ForestRuins",
+   "world_code": "KMY",
+   "location": "The Kamyaka camp at the forest edge, mid-morning; the path north leaves between two sal trees.",
+   "screen_direction": "Arjuna LEFT facing right toward the path north (frame right); family on the RIGHT side of the clearing."
+  },
+  {
+   "id": "sc04",
+   "title": "Stop!",
+   "dur_s": 60,
+   "lines": "4094-4119",
+   "verdict": "canon",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "world_code": "HIM",
+   "location": "Indrakila, a wooded shoulder of the Himalaya: a great tree on a rock shelf, snow peaks behind.",
+   "screen_direction": "Arjuna LEFT facing right; the ascetic (Indra) RIGHT, seated under the tree facing left."
+  },
+  {
+   "id": "sc05",
+   "title": "I Am Sakra",
+   "dur_s": 75,
+   "lines": "4118-4147",
+   "verdict": "canon",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "world_code": "HIM",
+   "location": "Indrakila, the great tree on the rock shelf, late afternoon gold light.",
+   "screen_direction": "Arjuna LEFT facing right; Indra RIGHT facing left (a test, not a fight)."
+  },
+  {
+   "id": "sc06",
+   "title": "The Penance",
+   "dur_s": 90,
+   "lines": "4184-4247",
+   "verdict": "canon + dramatised",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "world_code": "HIM",
+   "location": "The breast of the Himavat: a wooded slope with rivers of lapis-blue water, swans and cranes, a flat rock by a pine; snow peaks above.",
+   "screen_direction": "Arjuna centred (no confrontation). Rishis' scene: the blaze of Shiva top of frame."
+  },
+  {
+   "id": "sc07",
+   "title": "The Hunter Comes Down",
+   "dur_s": 75,
+   "lines": "4253-4267",
+   "verdict": "canon",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "world_code": "HIM",
+   "location": "The pine slopes of Indrakila, afternoon: the procession of the Kirata comes down toward Arjuna's rock.",
+   "screen_direction": "The Kirata procession enters from frame RIGHT moving left; Arjuna will be LEFT."
+  },
+  {
+   "id": "sc08",
+   "title": "Muka",
+   "dur_s": 80,
+   "lines": "4267-4291",
+   "verdict": "canon",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "world_code": "HIM",
+   "location": "A snow-edged meadow among pines below the penance rock, afternoon.",
+   "screen_direction": "Arjuna LEFT facing right; the boar charges from RIGHT; the Kirata enters frame RIGHT behind the boar."
+  },
+  {
+   "id": "sc09",
+   "title": "Whose Boar?",
+   "dur_s": 75,
+   "lines": "4291-4324",
+   "verdict": "canon",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "world_code": "HIM",
+   "location": "The trampled meadow, the boar's ash-mark between them, afternoon gold light behind the Kirata.",
+   "screen_direction": "LOCKED: Arjuna LEFT facing right; Kirata RIGHT facing left. The sun sits behind the Kirata. Never cross the line."
+  },
+  {
+   "id": "sc10",
+   "title": "The Arrows That Vanish",
+   "dur_s": 85,
+   "lines": "4324-4359",
+   "verdict": "canon",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "world_code": "HIM",
+   "location": "The meadow, late afternoon, arrow-light crossing between two archers.",
+   "screen_direction": "LOCKED: Arjuna LEFT facing right; Kirata RIGHT facing left. Arjuna's energy blue-white, the Kirata's gold."
+  },
+  {
+   "id": "sc11",
+   "title": "Bow, Sword, Stone, Fist",
+   "dur_s": 95,
+   "lines": "4357-4392",
+   "verdict": "dramatised",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "world_code": "HIM",
+   "location": "The meadow torn up, pines broken at the edge, dusk coming on.",
+   "screen_direction": "LOCKED: Arjuna LEFT facing right; Kirata RIGHT facing left; in the clinch keep Arjuna on the left of frame."
+  },
+  {
+   "id": "sc12",
+   "title": "The Clay Image",
+   "dur_s": 85,
+   "lines": "4393-4401",
+   "verdict": "canon",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "world_code": "HIM",
+   "location": "The riverbank below the meadow at dusk: wet clay, wildflowers, the Kirata standing apart by a pine.",
+   "screen_direction": "Arjuna LEFT facing right toward the clay image; the Kirata RIGHT and further back, facing left."
+  },
+  {
+   "id": "sc13",
+   "title": "Pashupata",
+   "dur_s": 100,
+   "lines": "4401-4547",
+   "verdict": "canon",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "world_code": "HIM",
+   "location": "The riverbank meadow at night turned to day by the god's own light; snow peaks lit white-gold.",
+   "screen_direction": "Sacred frames are locked and symmetrical: Shiva and Uma centred, Arjuna kneeling LEFT foreground facing right."
+  },
+  {
+   "id": "sc14",
+   "title": "The Guardians of the World",
+   "dur_s": 80,
+   "lines": "4545-4678",
+   "verdict": "canon",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "world_code": "HIM",
+   "location": "The summits around Indrakila at night, each lit by a guardian's own light: south (Yama), west (Varuna), north (Kubera), and Indra alighting.",
+   "screen_direction": "Arjuna centred, turning to each summit: Yama frame LEFT (south), Varuna RIGHT (west), Kubera upper RIGHT, Indra upper centre."
+  },
+  {
+   "id": "sc15",
+   "title": "The Road of Stars",
+   "dur_s": 95,
+   "lines": "4687-4870",
+   "verdict": "canon",
+   "matched_ue5_world": "/Game/Unbuilt/L_Cosmic",
+   "world_code": "CSM",
+   "location": "Indra's car descending through cloud to the Ganges below the mountain, then the sky road of stars to Amaravati and Indra's hall.",
+   "screen_direction": "Matali and the car RIGHT, Arjuna LEFT on the ground; in Amaravati, Indra RIGHT seated, Arjuna approaching from LEFT."
+  }
+ ],
+ "shots": [
+  {
+   "id": "E11-01-01",
+   "scene": "sc01",
+   "dur": 14,
+   "chars": [
+    "@yudhishthira",
+    "@bhima"
+   ],
+   "beat": "hook",
+   "shot_type": "establishing_wide",
+   "panel": "dvaitavana_dusk",
+   "camera": "Extreme wide, 24mm, slow push-in over the treetops",
+   "lens_mm": 24,
+   "camera_move": "slow push-in",
+   "action": "The Pandavas' forest camp settles at dusk while two brothers sit apart by the fire.",
+   "frame": "Extreme wide of a sal forest at dusk: a clearing with three bark-thatched huts, a small fire altar glowing orange, smoke rising straight into a cream and blue sky. Two tiny seated figures by the fire, 4 percent of frame height. Painted far layers of forest fading into haze. No text.",
+   "motion": [
+    "0-8s: slow push-in over the canopy, smoke threads drift right.",
+    "8-14s: the fire flares once; birds settle."
+   ],
+   "sound": "Evening forest, a woodpecker far off, the fire's crackle.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Wide of forest and sky only. Drive Wan 2.2 from our L_ForestRuins layout render (depth + first frame); Yudhishthira, Bhima and the fire altar stay 3D and are composited on top.",
+   "matched_ue5_world": "/Game/ForestRuins/L_ForestRuins",
+   "assets": {
+    "megascans": [
+     "MS-dae56d09",
+     "MS-fe82e705",
+     "MS-710d5a75"
+    ],
+    "polyhaven": [
+     "PO-forest_grove"
+    ],
+    "freesound": [
+     "FS-632005",
+     "FS-779877"
+    ],
+    "india_pack": [
+     "thatched_hut",
+     "havan_kund"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "3925-3934",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E11-01-02",
+   "scene": "sc01",
+   "dur": 14,
+   "chars": [
+    "@yudhishthira",
+    "@bhima"
+   ],
+   "beat": "setup",
+   "shot_type": "medium",
+   "panel": "sleepless_king",
+   "camera": "Medium, 50mm, locked off, firelight from below",
+   "lens_mm": 50,
+   "camera_move": "locked off",
+   "action": "Yudhishthira admits that fear of Karna keeps him awake; Bhima falls silent.",
+   "frame": "@yudhishthira in bark cloth, seated cross-legged by the fire altar, face lit warm from below, eyes on the flames; @bhima beside him, massive shoulders turned toward his brother, jaw set. Cool blue forest dark behind.",
+   "motion": [
+    "0-7s: Yudhishthira speaks without looking up.",
+    "7-14s: Bhima opens his mouth to answer, then looks down."
+   ],
+   "sound": "Fire crackle, a low drone enters under the line.",
+   "dialogue": [
+    {
+     "who": "@yudhishthira",
+     "line": "Vrikodara, I cannot sleep, thinking of the lightness of hand of that Suta's son.",
+     "lang": "hi",
+     "lines": "3928-3930"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero, divine or action content: 3D rig in Blender 5.3 / UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/ForestRuins/L_ForestRuins",
+   "assets": {
+    "built": [
+     "CAST-yudhishthira",
+     "CAST-bhima"
+    ],
+    "mixamo": [
+     "MX-Sitting_Talking_fbx_Sitting_Talking"
+    ],
+    "freesound": [
+     "FS-779877",
+     "FS-473854"
+    ],
+    "india_pack": [
+     "havan_kund"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "3925-3934",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E11-01-03",
+   "scene": "sc01",
+   "dur": 12,
+   "chars": [
+    "@vyasa",
+    "@yudhishthira",
+    "@bhima"
+   ],
+   "beat": "twist",
+   "shot_type": "medium",
+   "panel": "vyasa_arrives",
+   "camera": "Medium wide, 35mm, slow pan right to left",
+   "lens_mm": 35,
+   "camera_move": "slow pan",
+   "action": "Vyasa walks out of the dark trees and the brothers rise to honour him.",
+   "frame": "@vyasa, white-bearded, in plain bark cloth with a staff, steps into the firelight from the right edge; @yudhishthira and @bhima rising from the ground with joined palms. Fire altar between them.",
+   "motion": [
+    "0-6s: Vyasa's figure resolves from the dark trees.",
+    "6-12s: both brothers rise and bow."
+   ],
+   "sound": "Footsteps on dry leaves, the drone warms.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "3d",
+   "route_note": "Hero, divine or action content: 3D rig in Blender 5.3 / UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/ForestRuins/L_ForestRuins",
+   "assets": {
+    "built": [
+     "CAST-vyasa",
+     "CAST-yudhishthira",
+     "CAST-bhima"
+    ],
+    "mixamo": [
+     "MX-Pro_Longbow_Pack_zip_standing_walk_forwa"
+    ],
+    "freesound": [
+     "FS-405136",
+     "FS-473854"
+    ],
+    "megascans": [
+     "MS-dae56d09",
+     "MS-fe82e705",
+     "MS-710d5a75"
+    ],
+    "polyhaven": [
+     "PO-forest_grove"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "3933-3938",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E11-01-04",
+   "scene": "sc01",
+   "dur": 13,
+   "chars": [
+    "@vyasa",
+    "@yudhishthira"
+   ],
+   "beat": "setup",
+   "shot_type": "two_shot",
+   "panel": "vyasa_counsel",
+   "camera": "Two-shot, 50mm, slow push-in",
+   "lens_mm": 50,
+   "camera_move": "slow push-in",
+   "action": "Vyasa takes Yudhishthira aside and tells him Arjuna must go to the gods for weapons.",
+   "frame": "@vyasa and @yudhishthira at the edge of the clearing under a sal tree, Vyasa's hand on the king's shoulder; Vyasa RIGHT, Yudhishthira LEFT, the fire small and warm behind them.",
+   "motion": [
+    "0-7s: Vyasa leans close and speaks.",
+    "7-13s: Yudhishthira's eyes lift, hope replacing fear."
+   ],
+   "sound": "Quiet forest night, crickets.",
+   "dialogue": [
+    {
+     "who": "@vyasa",
+     "line": "The time is come when Dhananjaya will slay all thy foes in battle.",
+     "lang": "hi",
+     "lines": "3952-3954"
+    },
+    {
+     "who": "@vyasa",
+     "line": "Let Arjuna go to Mahendra and Rudra, to Varuna, Kubera and Yama, for weapons.",
+     "lang": "hi",
+     "lines": "3958-3960"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero, divine or action content: 3D rig in Blender 5.3 / UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/ForestRuins/L_ForestRuins",
+   "assets": {
+    "built": [
+     "CAST-vyasa",
+     "CAST-yudhishthira"
+    ],
+    "freesound": [
+     "FS-632005"
+    ],
+    "megascans": [
+     "MS-dae56d09",
+     "MS-fe82e705",
+     "MS-710d5a75"
+    ],
+    "polyhaven": [
+     "PO-forest_grove"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "3950-3960",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E11-01-05",
+   "scene": "sc01",
+   "dur": 12,
+   "chars": [
+    "@vyasa",
+    "@yudhishthira"
+   ],
+   "beat": "transition",
+   "shot_type": "sacred",
+   "panel": "pratismriti",
+   "camera": "Locked symmetrical medium, 50mm",
+   "lens_mm": 50,
+   "camera_move": "locked off",
+   "action": "Vyasa imparts the knowledge called Pratismriti and is gone; the camp moves to Kamyaka on the Saraswati.",
+   "frame": "Locked symmetrical frame: @yudhishthira kneeling, eyes closed, @vyasa's right hand raised over his head, a thin white-gold ring of light (2D) around the king's brow. Night forest dark around them.",
+   "motion": [
+    "0-6s: the ring of light turns once and sinks into his brow.",
+    "6-9s: Vyasa is no longer there.",
+    "9-12s: dissolve to morning light on a river (bridge to sc02)."
+   ],
+   "sound": "Drone, a single soft bell, then river water.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero, divine or action content: 3D rig in Blender 5.3 / UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/ForestRuins/L_ForestRuins",
+   "assets": {
+    "built": [
+     "CAST-vyasa",
+     "CAST-yudhishthira",
+     "FX-sacred_ring"
+    ],
+    "mixamo": [
+     "MX-Kneeling_Idle_fbx_Kneeling_Idle"
+    ],
+    "freesound": [
+     "FS-868929",
+     "FS-588179"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "3950-3958, 3975-3989",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E11-02-01",
+   "scene": "sc02",
+   "dur": 12,
+   "chars": [],
+   "beat": "setup",
+   "shot_type": "water",
+   "panel": "saraswati_morning",
+   "camera": "Extreme wide, 24mm, slow crane down to the bank",
+   "lens_mm": 24,
+   "camera_move": "slow crane down",
+   "action": "Morning on the Saraswati at Kamyaka; Brahmanas chant on the bank.",
+   "frame": "Wide river under morning mist, green forest on both banks, a line of small seated Brahmanas on the near bank (no faces readable), huts beyond. Painted far bank. No text.",
+   "motion": [
+    "0-12s: crane down from mist to the water's surface, ripples catching gold light."
+   ],
+   "sound": "River flow, distant Vedic chanting (VO bed), birds.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "ai",
+   "route_note": "River and mist only: drive LTX from our L_ForestRuins river layout render; the Brahmanas are an instanced PLAN-025 crowd render pass, no hero on screen.",
+   "matched_ue5_world": "/Game/ForestRuins/L_ForestRuins",
+   "assets": {
+    "megascans": [
+     "MS-dae56d09",
+     "MS-fe82e705",
+     "MS-710d5a75",
+     "MS-ecca0e0f"
+    ],
+    "polyhaven": [
+     "PO-forest_grove"
+    ],
+    "freesound": [
+     "FS-588179",
+     "FS-528729"
+    ],
+    "india_pack": [
+     "ghat_steps"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "3983-3995",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E11-02-02",
+   "scene": "sc02",
+   "dur": 16,
+   "chars": [
+    "@yudhishthira",
+    "@arjuna"
+   ],
+   "beat": "setup",
+   "shot_type": "two_shot",
+   "panel": "brothers_hands",
+   "camera": "Two-shot, 50mm, slow push-in",
+   "lens_mm": 50,
+   "camera_move": "slow push-in",
+   "action": "In private, Yudhishthira takes Arjuna's hands and tells him he alone is their refuge.",
+   "frame": "Inside a bark hut, light through the thatch: @yudhishthira holding both hands of @arjuna in his exile travel look (frame note; the locked passport stays as is): no crown and no gold cuirass, black hair tied in a top knot, thin moustache, a plain mail coat over the white dhoti with the deep green sash, guana-skin gauntlets and finger guards (unarmed for now). Gentle smile on Yudhishthira, Arjuna listening.",
+   "motion": [
+    "0-8s: Yudhishthira takes his hands, smiling.",
+    "8-16s: Arjuna's face hardens with resolve."
+   ],
+   "sound": "Muffled chanting outside, cloth rustle.",
+   "dialogue": [
+    {
+     "who": "@yudhishthira",
+     "line": "The whole science of arms dwells in Bhishma, Drona, Kripa, Karna and Drona's son.",
+     "lang": "hi",
+     "lines": "4008-4010"
+    },
+    {
+     "who": "@yudhishthira",
+     "line": "Thou alone art our sole refuge.",
+     "lang": "hi",
+     "lines": "4020"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero, divine or action content: 3D rig in Blender 5.3 / UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/ForestRuins/L_ForestRuins",
+   "assets": {
+    "built": [
+     "CAST-yudhishthira",
+     "CAST-arjuna"
+    ],
+    "freesound": [
+     "FS-528729"
+    ],
+    "india_pack": [
+     "thatched_hut"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "4001-4021",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E11-02-03",
+   "scene": "sc02",
+   "dur": 14,
+   "chars": [
+    "@yudhishthira",
+    "@arjuna"
+   ],
+   "beat": "setup",
+   "shot_type": "over_shoulder",
+   "panel": "go_to_indra",
+   "camera": "Over the shoulder of Arjuna onto Yudhishthira, 85mm",
+   "lens_mm": 85,
+   "camera_move": "locked off",
+   "action": "Yudhishthira sends Arjuna north to Indra, who holds all the celestial weapons.",
+   "frame": "Over Arjuna's shoulder, @yudhishthira in soft focus-to-sharp, one hand pointing north through the hut door to a far blue line of mountains.",
+   "motion": [
+    "0-7s: rack focus from Arjuna's shoulder to Yudhishthira.",
+    "7-14s: Yudhishthira points north."
+   ],
+   "sound": "Low drone, wind through thatch.",
+   "dialogue": [
+    {
+     "who": "@yudhishthira",
+     "line": "All celestial weapons are with Indra. Go thou unto Sakra; he will give thee all his weapons.",
+     "lang": "hi",
+     "lines": "4030-4033"
+    }
+   ],
+   "grade": "B",
+   "route": "3d",
+   "route_note": "Hero, divine or action content: 3D rig in Blender 5.3 / UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/ForestRuins/L_ForestRuins",
+   "assets": {
+    "built": [
+     "CAST-yudhishthira",
+     "CAST-arjuna"
+    ],
+    "freesound": [
+     "FS-473854"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "4029-4034",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E11-02-04",
+   "scene": "sc02",
+   "dur": 14,
+   "chars": [
+    "@yudhishthira",
+    "@arjuna"
+   ],
+   "beat": "setup",
+   "shot_type": "sacred",
+   "panel": "science_given",
+   "camera": "Locked symmetrical medium, 50mm",
+   "lens_mm": 50,
+   "camera_move": "locked off",
+   "action": "With speech, body and mind controlled, Yudhishthira passes Vyasa's science to Arjuna.",
+   "frame": "Locked symmetrical frame: the brothers seated face to face in profile, @yudhishthira LEFT, @arjuna RIGHT, palms joined; the same thin white-gold ring of light from sc01 passes from one brow to the other.",
+   "motion": [
+    "0-7s: both close their eyes; the ring forms at Yudhishthira's brow.",
+    "7-14s: it travels and settles on Arjuna's."
+   ],
+   "sound": "A single soft bell, breath.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero, divine or action content: 3D rig in Blender 5.3 / UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/ForestRuins/L_ForestRuins",
+   "assets": {
+    "built": [
+     "CAST-yudhishthira",
+     "CAST-arjuna",
+     "FX-sacred_ring"
+    ],
+    "mixamo": [
+     "MX-Sitting_Idle_fbx_Sitting_Idle"
+    ],
+    "freesound": [
+     "FS-868929"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "4037-4042",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E11-02-05",
+   "scene": "sc02",
+   "dur": 14,
+   "chars": [
+    "@arjuna"
+   ],
+   "beat": "resolution",
+   "shot_type": "medium",
+   "panel": "arming_for_north",
+   "camera": "Medium, 35mm, slow orbit left",
+   "lens_mm": 35,
+   "camera_move": "slow orbit",
+   "action": "Arjuna arms himself, pours oblations into the fire, sighs and looks upward.",
+   "frame": "@arjuna in his exile travel look (frame note; the locked passport stays as is): no crown and no gold cuirass, black hair tied in a top knot, thin moustache, a plain mail coat over the white dhoti with the deep green sash, guana-skin gauntlets and finger guards, a sword with a golden hilt, Gandiva and two quivers on his back. He stands at the fire altar outside the hut, morning light, Brahmanas as soft shapes behind. Gandiva strung and shouldered.",
+   "motion": [
+    "0-6s: he slings the two quivers and takes up Gandiva.",
+    "6-10s: he pours ghee into the fire; flame rises.",
+    "10-14s: he exhales and looks up to the north."
+   ],
+   "sound": "Fire whoosh, bowstring creak, a breath.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero, divine or action content: 3D rig in Blender 5.3 / UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/ForestRuins/L_ForestRuins",
+   "assets": {
+    "built": [
+     "CAST-arjuna"
+    ],
+    "mixamo": [
+     "MX-Pro_Longbow_Pack_zip_standing_equip_bow"
+    ],
+    "freesound": [
+     "FS-779877",
+     "FS-583725"
+    ],
+    "india_pack": [
+     "havan_kund",
+     "quiver",
+     "bow_gandiva"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "4042-4050",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E11-03-01",
+   "scene": "sc03",
+   "dur": 12,
+   "chars": [],
+   "beat": "setup",
+   "shot_type": "crowd",
+   "panel": "brahmana_blessing",
+   "camera": "Wide, 28mm, slow push-in",
+   "lens_mm": 28,
+   "camera_move": "slow push-in",
+   "action": "Brahmanas and unseen spirits bless Arjuna's going.",
+   "frame": "Wide of the clearing: a half-ring of Brahmanas with raised palms (faces not readable, small in frame), a faint shimmer of unseen spirits in the light shafts between trees. Arjuna as a small back figure at centre.",
+   "motion": [
+    "0-12s: slow push-in; rice grains thrown in the air glint in the light."
+   ],
+   "sound": "Massed murmured blessings, birds.",
+   "dialogue": [
+    {
+     "who": "Brahmanas (crowd VO)",
+     "line": "O son of Kunti, obtain thou soon what thou wishest. Let victory be truly thine.",
+     "lang": "hi",
+     "lines": "4052-4055"
+    }
+   ],
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Crowd wide: drive Wan 2.2 from our crowd render (PLAN-025 bases, depth + first frame); Arjuna stays 3D on top, back to camera.",
+   "matched_ue5_world": "/Game/ForestRuins/L_ForestRuins",
+   "assets": {
+    "megascans": [
+     "MS-dae56d09",
+     "MS-fe82e705",
+     "MS-710d5a75"
+    ],
+    "polyhaven": [
+     "PO-forest_grove"
+    ],
+    "planned": [
+     "PLAN-025"
+    ],
+    "freesound": [
+     "FS-528729"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "4050-4055",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E11-03-02",
+   "scene": "sc03",
+   "dur": 18,
+   "chars": [
+    "@draupadi"
+   ],
+   "beat": "reaction",
+   "shot_type": "hero_closeup",
+   "panel": "draupadi_grief",
+   "camera": "Close-up, 85mm, locked off, soft side light",
+   "lens_mm": 85,
+   "camera_move": "locked off",
+   "action": "Draupadi tells Arjuna the insult in the hall hurt less than this parting.",
+   "frame": "@draupadi in her exile look (bark cloth and a deerskin, no gold), hair loose and unbound since the dice hall, eyes wet but steady, dappled morning light; background soft green.",
+   "motion": [
+    "0-9s: she speaks, holding his gaze.",
+    "9-18s: her voice breaks on 'parting'; she steadies herself."
+   ],
+   "sound": "Near silence, a soft drone, leaves.",
+   "dialogue": [
+    {
+     "who": "@draupadi",
+     "line": "Let all that Kunti desired at thy birth, and all that thou desirest, be accomplished.",
+     "lang": "hi",
+     "lines": "4057-4059"
+    },
+    {
+     "who": "@draupadi",
+     "line": "The grief I feel at parting with thee is far greater than any I felt at those insults.",
+     "lang": "hi",
+     "lines": "4065-4066"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "route_note": "Hero, divine or action content: 3D rig in Blender 5.3 / UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/ForestRuins/L_ForestRuins",
+   "assets": {
+    "freesound": [
+     "FS-473854",
+     "FS-576964"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "4057-4066",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E11-03-03",
+   "scene": "sc03",
+   "dur": 14,
+   "chars": [
+    "@draupadi",
+    "@arjuna"
+   ],
+   "beat": "resolution",
+   "shot_type": "two_shot",
+   "panel": "draupadi_benediction",
+   "camera": "Two-shot, 50mm, slow push-in",
+   "lens_mm": 50,
+   "camera_move": "slow push-in",
+   "action": "Draupadi calls the goddesses to protect him on the road.",
+   "frame": "@draupadi LEFT of frame facing right with palms joined, @arjuna in his exile travel look (frame note; the locked passport stays as is): no crown and no gold cuirass, black hair tied in a top knot, thin moustache, a plain mail coat over the white dhoti with the deep green sash, guana-skin gauntlets and finger guards, a sword with a golden hilt, Gandiva and two quivers on his back RIGHT, head bowed to receive the blessing.",
+   "motion": [
+    "0-14s: slow push-in as she names the goddesses; light warms on both faces."
+   ],
+   "sound": "Soft flute-like drone, birds.",
+   "dialogue": [
+    {
+     "who": "@draupadi",
+     "line": "Let Hri, Sree, Kirti, Dhriti, Pushti, Uma, Lakshmi and Saraswati protect thee on thy way.",
+     "lang": "hi",
+     "lines": "4077-4080"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero, divine or action content: 3D rig in Blender 5.3 / UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/ForestRuins/L_ForestRuins",
+   "assets": {
+    "built": [
+     "CAST-arjuna"
+    ],
+    "freesound": [
+     "FS-528729"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "4076-4085",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E11-03-04",
+   "scene": "sc03",
+   "dur": 14,
+   "chars": [
+    "@arjuna",
+    "@yudhishthira",
+    "@bhima",
+    "@nakula",
+    "@sahadeva",
+    "@dhaumya"
+   ],
+   "beat": "transition",
+   "shot_type": "medium",
+   "panel": "pradakshina",
+   "camera": "Medium wide, 35mm, high angle, slow orbit",
+   "lens_mm": 35,
+   "camera_move": "slow orbit",
+   "action": "Arjuna walks round his brothers and the priest Dhaumya, and takes up his bow.",
+   "frame": "@arjuna in his exile travel look (frame note; the locked passport stays as is): no crown and no gold cuirass, black hair tied in a top knot, thin moustache, a plain mail coat over the white dhoti with the deep green sash, guana-skin gauntlets and finger guards, a sword with a golden hilt, Gandiva and two quivers on his back. He walks a slow circle round @yudhishthira, @bhima, @nakula, @sahadeva and the priest @dhaumya, who stand in a loose ring with joined palms in the clearing.",
+   "motion": [
+    "0-10s: high orbit following his circle.",
+    "10-14s: he lifts Gandiva to his shoulder."
+   ],
+   "sound": "Footsteps on leaves, a single conch far off.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "3d",
+   "route_note": "Hero, divine or action content: 3D rig in Blender 5.3 / UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/ForestRuins/L_ForestRuins",
+   "assets": {
+    "built": [
+     "CAST-arjuna",
+     "CAST-yudhishthira",
+     "CAST-bhima",
+     "CAST-nakula",
+     "CAST-sahadeva"
+    ],
+    "mixamo": [
+     "MX-Pro_Longbow_Pack_zip_standing_walk_forwa"
+    ],
+    "freesound": [
+     "FS-405136",
+     "FS-78974"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "4088-4092",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E11-03-05",
+   "scene": "sc03",
+   "dur": 12,
+   "chars": [
+    "@arjuna"
+   ],
+   "beat": "transition",
+   "shot_type": "wide_action",
+   "panel": "path_north",
+   "camera": "Wide, 35mm, locked off then slow tilt up",
+   "lens_mm": 35,
+   "camera_move": "tilt up",
+   "action": "Arjuna sets out north; the creatures of the forest step off his path.",
+   "frame": "@arjuna in his exile travel look (frame note; the locked passport stays as is): no crown and no gold cuirass, black hair tied in a top knot, thin moustache, a plain mail coat over the white dhoti with the deep green sash, guana-skin gauntlets and finger guards, a sword with a golden hilt, Gandiva and two quivers on his back, small in frame, walking away up a forest path toward far blue mountains; deer and a peacock move aside off the path as he passes.",
+   "motion": [
+    "0-8s: he walks away; deer step off the path.",
+    "8-12s: tilt up to the white peaks above the canopy."
+   ],
+   "sound": "Footsteps fade, a peacock call, wind.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "3d",
+   "route_note": "Hero, divine or action content: 3D rig in Blender 5.3 / UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/ForestRuins/L_ForestRuins",
+   "assets": {
+    "megascans": [
+     "MS-dae56d09",
+     "MS-fe82e705",
+     "MS-710d5a75"
+    ],
+    "polyhaven": [
+     "PO-forest_grove"
+    ],
+    "sketchfab": [
+     "SK-12c72c7048"
+    ],
+    "freesound": [
+     "FS-688203"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "4092-4096",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E11-04-01",
+   "scene": "sc04",
+   "dur": 14,
+   "chars": [
+    "@arjuna"
+   ],
+   "beat": "transition",
+   "shot_type": "sky",
+   "panel": "one_day_crossing",
+   "camera": "Extreme wide aerial, 24mm, fast forward travel",
+   "lens_mm": 24,
+   "camera_move": "fast forward travel",
+   "action": "With the speed of the mind, Arjuna crosses the Himavat and the Gandhamadana in one day.",
+   "frame": "Aerial over ridge after ridge of the Himalaya, painted cloud sea, sun moving across the sky; a tiny striding figure on a ridge line, under 3 percent of frame height.",
+   "motion": [
+    "0-14s: fast aerial travel over three ridges; light shifts from morning to afternoon."
+   ],
+   "sound": "Wind rush, a rising drone.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Sky and mountain plate: drive LTX from our L_Himalaya terrain flythrough render (depth + first frame); the tiny Arjuna figure is a 3D render pass composited on the ridge.",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "assets": {
+    "megascans": [
+     "MS-975dd55b",
+     "MS-6034e934",
+     "MS-aa1f7bd0"
+    ],
+    "polyhaven": [
+     "PO-table_mountain_2_puresky"
+    ],
+    "freesound": [
+     "FS-683845",
+     "FS-819733"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "4094-4101",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E11-04-02",
+   "scene": "sc04",
+   "dur": 12,
+   "chars": [
+    "@arjuna"
+   ],
+   "beat": "setup",
+   "shot_type": "establishing_wide",
+   "panel": "indrakila",
+   "camera": "Extreme wide, 24mm, slow push-in",
+   "lens_mm": 24,
+   "camera_move": "slow push-in",
+   "action": "Arjuna reaches Indrakila and stops for a moment.",
+   "frame": "Extreme wide of a forested rock shoulder below snow peaks: a single great tree on a stone shelf, mist in the valley. Arjuna a tiny figure on the path. No text.",
+   "motion": [
+    "0-12s: slow push-in; mist rolls through the pines."
+   ],
+   "sound": "Mountain wind, a far stream.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Wide land and mist: drive Wan 2.2 from our L_Himalaya layout render; Arjuna and the tree stay 3D.",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "assets": {
+    "megascans": [
+     "MS-975dd55b",
+     "MS-6034e934",
+     "MS-aa1f7bd0"
+    ],
+    "polyhaven": [
+     "PO-table_mountain_2_puresky"
+    ],
+    "freesound": [
+     "FS-683845",
+     "FS-462618"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "4101-4102",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E11-04-03",
+   "scene": "sc04",
+   "dur": 10,
+   "chars": [
+    "@arjuna"
+   ],
+   "beat": "twist",
+   "shot_type": "medium",
+   "panel": "voice_stop",
+   "camera": "Medium, 50mm, whip pan",
+   "lens_mm": 50,
+   "camera_move": "whip pan",
+   "action": "A voice from the sky says 'Stop!' and Arjuna looks all around.",
+   "frame": "@arjuna in his exile travel look (frame note; the locked passport stays as is): no crown and no gold cuirass, black hair tied in a top knot, thin moustache, a plain mail coat over the white dhoti with the deep green sash, guana-skin gauntlets and finger guards, a sword with a golden hilt, Gandiva and two quivers on his back, frozen mid-step on the stone path, hand at the bowstring, eyes searching the sky.",
+   "motion": [
+    "0-3s: the word lands; he freezes.",
+    "3-10s: whip pans following his glances left, up, right."
+   ],
+   "sound": "Silence, then one word, then wind.",
+   "dialogue": [
+    {
+     "who": "@indra",
+     "line": "Stop!",
+     "lang": "hi",
+     "lines": "4103"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero, divine or action content: 3D rig in Blender 5.3 / UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "assets": {
+    "built": [
+     "CAST-arjuna"
+    ],
+    "mixamo": [
+     "MX-Pro_Longbow_Pack_zip_standing_idle_02_lo"
+    ],
+    "megascans": [
+     "MS-ecca0e0f",
+     "MS-aa1f7bd0",
+     "MS-c790fa59"
+    ],
+    "polyhaven": [
+     "PO-pine_tree_01"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "4102-4104",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E11-04-04",
+   "scene": "sc04",
+   "dur": 12,
+   "chars": [
+    "@indra"
+   ],
+   "beat": "reveal",
+   "shot_type": "medium",
+   "panel": "ascetic_under_tree",
+   "camera": "Medium, 85mm, slow push-in",
+   "lens_mm": 85,
+   "camera_move": "slow push-in",
+   "action": "Arjuna sees an ascetic blazing with brilliance under the tree.",
+   "frame": "@indra disguised as an ascetic: thin, tawny-skinned, matted locks, a brahmin's brilliance shown as a white-gold rim light, seated on a rock under a great tree. Soft halo of light around him in the tree's shade, leaves drifting.",
+   "motion": [
+    "0-12s: slow push-in; the ascetic smiles."
+   ],
+   "sound": "Leaves, a faint bell.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero, divine or action content: 3D rig in Blender 5.3 / UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "assets": {
+    "built": [
+     "UE-Free_Mega_Tree"
+    ],
+    "freesound": [
+     "FS-576964",
+     "FS-868929"
+    ],
+    "megascans": [
+     "MS-ecca0e0f",
+     "MS-aa1f7bd0",
+     "MS-c790fa59"
+    ],
+    "polyhaven": [
+     "PO-pine_tree_01"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "4104-4108",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E11-04-05",
+   "scene": "sc04",
+   "dur": 12,
+   "chars": [
+    "@arjuna",
+    "@indra"
+   ],
+   "beat": "setup",
+   "shot_type": "two_shot",
+   "panel": "throw_away_the_bow",
+   "camera": "Two-shot, 35mm, locked off",
+   "lens_mm": 35,
+   "camera_move": "locked off",
+   "action": "The ascetic tells him to throw away his bow; Arjuna does not move.",
+   "frame": "Arjuna LEFT, standing, bow on shoulder; the ascetic RIGHT, seated under the tree; stone shelf between them.",
+   "motion": [
+    "0-8s: the ascetic speaks, smiling.",
+    "8-12s: Arjuna's grip on Gandiva tightens; he does not move."
+   ],
+   "sound": "Wind, bowstring creak.",
+   "dialogue": [
+    {
+     "who": "@indra",
+     "line": "There is no use for the bow here. Throw away, O child, this bow of thine.",
+     "lang": "hi",
+     "lines": "4114-4116"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero, divine or action content: 3D rig in Blender 5.3 / UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "assets": {
+    "built": [
+     "CAST-arjuna"
+    ],
+    "megascans": [
+     "MS-ecca0e0f",
+     "MS-aa1f7bd0",
+     "MS-c790fa59"
+    ],
+    "polyhaven": [
+     "PO-pine_tree_01"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "4108-4119",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E11-05-01",
+   "scene": "sc05",
+   "dur": 14,
+   "chars": [
+    "@indra"
+   ],
+   "beat": "reveal",
+   "shot_type": "sacred",
+   "panel": "i_am_sakra",
+   "camera": "Locked symmetrical medium, 50mm",
+   "lens_mm": 50,
+   "camera_move": "locked off",
+   "action": "The ascetic reveals himself as Indra and offers a boon.",
+   "frame": "@indra in his own form: crowned king of the gods, white and gold, the marks of the thunderbolt on his palms. He rises in the place of the ascetic under the tree, white-gold light filling the shade, leaves lifting.",
+   "motion": [
+    "0-6s: the ascetic's outline brightens.",
+    "6-14s: Indra stands revealed, hand raised in blessing."
+   ],
+   "sound": "A deep cloud-roll of thunder, then a single bright chime.",
+   "dialogue": [
+    {
+     "who": "@indra",
+     "line": "I am Sakra. Ask thou the boon thou desirest.",
+     "lang": "hi",
+     "lines": "4121-4122"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "route_note": "Hero, divine or action content: 3D rig in Blender 5.3 / UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "assets": {
+    "built": [
+     "FX-sacred_ring"
+    ],
+    "freesound": [
+     "FS-653664",
+     "FS-868929"
+    ],
+    "megascans": [
+     "MS-ecca0e0f",
+     "MS-aa1f7bd0",
+     "MS-c790fa59"
+    ],
+    "polyhaven": [
+     "PO-pine_tree_01"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "4120-4122",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E11-05-02",
+   "scene": "sc05",
+   "dur": 15,
+   "chars": [
+    "@arjuna",
+    "@indra"
+   ],
+   "beat": "setup",
+   "shot_type": "two_shot",
+   "panel": "all_the_weapons",
+   "camera": "Two-shot, 50mm, slow push-in",
+   "lens_mm": 50,
+   "camera_move": "slow push-in",
+   "action": "Arjuna bows with joined hands and asks to learn all the weapons.",
+   "frame": "Arjuna LEFT, head bent, palms joined; @indra in his own form: crowned king of the gods, white and gold, the marks of the thunderbolt on his palms RIGHT, smiling.",
+   "motion": [
+    "0-15s: slow push-in as Arjuna asks."
+   ],
+   "sound": "Soft drone.",
+   "dialogue": [
+    {
+     "who": "@arjuna",
+     "line": "I desire to learn from thee all the weapons.",
+     "lang": "hi",
+     "lines": "4126"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero, divine or action content: 3D rig in Blender 5.3 / UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "assets": {
+    "built": [
+     "CAST-arjuna"
+    ],
+    "mixamo": [
+     "MX-Praying_fbx_Praying"
+    ],
+    "megascans": [
+     "MS-ecca0e0f",
+     "MS-aa1f7bd0",
+     "MS-c790fa59"
+    ],
+    "polyhaven": [
+     "PO-pine_tree_01"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "4122-4126",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E11-05-03",
+   "scene": "sc05",
+   "dur": 14,
+   "chars": [
+    "@arjuna",
+    "@indra"
+   ],
+   "beat": "twist",
+   "shot_type": "over_shoulder",
+   "panel": "regions_of_bliss",
+   "camera": "Over the shoulder of Arjuna onto Indra, 85mm",
+   "lens_mm": 85,
+   "camera_move": "locked off",
+   "action": "Indra tests him: why weapons, when he could ask for heaven?",
+   "frame": "Over Arjuna's shoulder: Indra framed by the tree, a glimpse of golden light behind him like an open door to heaven.",
+   "motion": [
+    "0-14s: the light behind Indra brightens as he offers heaven."
+   ],
+   "sound": "Faint celestial choir pad.",
+   "dialogue": [
+    {
+     "who": "@indra",
+     "line": "What need is there of weapons? Ask thou for the regions of bliss.",
+     "lang": "hi",
+     "lines": "4128-4131"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero, divine or action content: 3D rig in Blender 5.3 / UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "assets": {
+    "built": [
+     "CAST-arjuna"
+    ],
+    "freesound": [
+     "FS-553453"
+    ],
+    "megascans": [
+     "MS-ecca0e0f",
+     "MS-aa1f7bd0",
+     "MS-c790fa59"
+    ],
+    "polyhaven": [
+     "PO-pine_tree_01"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "4127-4131",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E11-05-04",
+   "scene": "sc05",
+   "dur": 18,
+   "chars": [
+    "@arjuna"
+   ],
+   "beat": "climax",
+   "shot_type": "hero_closeup",
+   "panel": "i_desire_not_heaven",
+   "camera": "Close-up, 85mm, locked off",
+   "lens_mm": 85,
+   "camera_move": "locked off",
+   "action": "Arjuna refuses heaven: he will not leave his brothers in the forest unavenged.",
+   "frame": "@arjuna in his exile travel look (frame note; the locked passport stays as is): no crown and no gold cuirass, black hair tied in a top knot, thin moustache, a plain mail coat over the white dhoti with the deep green sash, guana-skin gauntlets and finger guards, a sword with a golden hilt, Gandiva and two quivers on his back. Close-up, warm low sun on his face, jaw set, eyes wet but hard; the golden door-light reflected in his eyes.",
+   "motion": [
+    "0-10s: he speaks quietly.",
+    "10-18s: holds the look; the golden reflection fades from his eyes."
+   ],
+   "sound": "Silence under the line; wind returns after.",
+   "dialogue": [
+    {
+     "who": "@arjuna",
+     "line": "I desire not regions of bliss, nor the state of a celestial.",
+     "lang": "hi",
+     "lines": "4132-4134"
+    },
+    {
+     "who": "@arjuna",
+     "line": "Having left my brothers in the forest, shall I bear the shame of all ages?",
+     "lang": "hi",
+     "lines": "4135-4137"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "route_note": "Hero, divine or action content: 3D rig in Blender 5.3 / UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "assets": {
+    "built": [
+     "CAST-arjuna"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "4131-4137",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E11-05-05",
+   "scene": "sc05",
+   "dur": 14,
+   "chars": [
+    "@indra",
+    "@arjuna"
+   ],
+   "beat": "resolution",
+   "shot_type": "medium",
+   "panel": "see_shiva_first",
+   "camera": "Medium, 50mm, slow pull-back",
+   "lens_mm": 50,
+   "camera_move": "slow pull-back",
+   "action": "Indra tells him to win the sight of Shiva first, and vanishes; Arjuna stays to begin his penance.",
+   "frame": "@indra in his own form: crowned king of the gods, white and gold, the marks of the thunderbolt on his palms, hand on Arjuna's shoulder; then the space under the tree is empty and Arjuna stands alone, looking up at the peaks.",
+   "motion": [
+    "0-8s: Indra speaks.",
+    "8-11s: Indra dissolves into light motes.",
+    "11-14s: pull back: Arjuna alone on the shelf."
+   ],
+   "sound": "Thunder far off, then mountain wind.",
+   "dialogue": [
+    {
+     "who": "@indra",
+     "line": "When thou art able to behold the three-eyed, trident-bearing Siva, I will give thee all the celestial weapons.",
+     "lang": "hi",
+     "lines": "4139-4142"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero, divine or action content: 3D rig in Blender 5.3 / UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "assets": {
+    "built": [
+     "CAST-arjuna"
+    ],
+    "freesound": [
+     "FS-653664",
+     "FS-683845"
+    ],
+    "megascans": [
+     "MS-ecca0e0f",
+     "MS-aa1f7bd0",
+     "MS-c790fa59"
+    ],
+    "polyhaven": [
+     "PO-pine_tree_01"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "4138-4147",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E11-06-01",
+   "scene": "sc06",
+   "dur": 14,
+   "chars": [],
+   "beat": "setup",
+   "shot_type": "establishing_wide",
+   "panel": "breast_of_himavat",
+   "camera": "Extreme wide, 24mm, slow lateral drift",
+   "lens_mm": 24,
+   "camera_move": "lateral drift",
+   "action": "The lush breast of the Himavat: rivers with lapis currents, swans, cranes and peacocks.",
+   "frame": "Extreme wide of a green Himalayan valley under snow peaks: braided rivers of deep lapis-blue water with white eddies, flowering trees, a flight of swans, a peacock on a rock. Painted far peaks. No figures. No text.",
+   "motion": [
+    "0-14s: slow lateral drift; swans lift off the water."
+   ],
+   "sound": "River, swans, cranes, a cuckoo, peacock.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Land, water and birds only: drive Wan 2.2 from our L_Himalaya valley layout render; no character on screen.",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "assets": {
+    "megascans": [
+     "MS-ecca0e0f",
+     "MS-aa1f7bd0",
+     "MS-c790fa59"
+    ],
+    "polyhaven": [
+     "PO-pine_tree_01"
+    ],
+    "freesound": [
+     "FS-429048",
+     "FS-261010",
+     "FS-688203"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "4201-4213",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E11-06-02",
+   "scene": "sc06",
+   "dur": 18,
+   "chars": [
+    "@arjuna"
+   ],
+   "beat": "setup",
+   "shot_type": "medium",
+   "panel": "months_of_fasting",
+   "camera": "Medium, 50mm, locked off, time-lapse light",
+   "lens_mm": 50,
+   "camera_move": "locked off",
+   "action": "Arjuna, in grass rags and black deerskin, eats fallen leaves; the months pass in light changes.",
+   "frame": "@arjuna in his penance look (frame note): a wrap of woven grass at the hips, a black deerskin over one shoulder, a staff, lean from fasting, long wet locks with a lightning-gold sheen, moustache kept, the green sash knotted at the waist. He stands on the flat rock by a pine; Gandiva and the quivers laid at the foot of the tree.",
+   "motion": [
+    "0-6s: month one: he eats fruit at dusk; light cycles three nights.",
+    "6-12s: month two: six nights pass, his frame thins.",
+    "12-18s: month three: a fortnight; frost, then thaw."
+   ],
+   "sound": "Ambience shifts: birds, rain, snow hush, birds again.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero, divine or action content: 3D rig in Blender 5.3 / UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "assets": {
+    "megascans": [
+     "MS-ecca0e0f",
+     "MS-aa1f7bd0",
+     "MS-c790fa59"
+    ],
+    "polyhaven": [
+     "PO-pine_tree_01"
+    ],
+    "built": [
+     "CAST-arjuna"
+    ],
+    "freesound": [
+     "FS-843133",
+     "FS-405136"
+    ],
+    "india_pack": [
+     "quiver",
+     "bow_gandiva"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "4214-4220",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E11-06-03",
+   "scene": "sc06",
+   "dur": 18,
+   "chars": [
+    "@arjuna"
+   ],
+   "beat": "climax",
+   "shot_type": "hero_closeup",
+   "panel": "on_the_toes",
+   "camera": "Low angle close-up to full figure, 35mm, slow crane up",
+   "lens_mm": 35,
+   "camera_move": "slow crane up",
+   "action": "In the fourth month he lives on air alone, arms raised, standing on the tips of his toes.",
+   "frame": "@arjuna in his penance look (frame note): a wrap of woven grass at the hips, a black deerskin over one shoulder, a staff, lean from fasting, long wet locks with a lightning-gold sheen, moustache kept, the green sash knotted at the waist. Low angle: bare feet on the tips of the toes on the rock, the camera rising up the lean body to the upraised arms, locks gleaming lightning-gold against the sky. Leaning on nothing.",
+   "motion": [
+    "0-8s: from the toes on stone, crane up the body.",
+    "8-18s: hold on upraised arms and still face; breath barely moves."
+   ],
+   "sound": "A single low drone, wind, no music beat.",
+   "dialogue": [],
+   "grade": "S",
+   "route": "3d",
+   "route_note": "Hero, divine or action content: 3D rig in Blender 5.3 / UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "assets": {
+    "built": [
+     "CAST-arjuna"
+    ],
+    "mixamo": [
+     "MX-Praying_fbx_Praying"
+    ],
+    "freesound": [
+     "FS-473854",
+     "FS-683845"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "4220-4226",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E11-06-04",
+   "scene": "sc06",
+   "dur": 12,
+   "chars": [],
+   "beat": "twist",
+   "shot_type": "establishing_wide",
+   "panel": "earth_smoking",
+   "camera": "Wide, 28mm, slow push-in",
+   "lens_mm": 28,
+   "camera_move": "slow push-in",
+   "action": "The heat of his penance makes the earth smoke all around.",
+   "frame": "Wide of the slope at dawn: thin smoke and heat-haze rising from the ground in a wide ring around the rock where a small still figure stands with arms raised; birds circling away.",
+   "motion": [
+    "0-12s: smoke threads rise from the ground and lean outward."
+   ],
+   "sound": "Low rumble, hiss of steam, birds leaving.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Land and smoke: drive Wan 2.2 from our L_Himalaya render with a smoke sim pass; the small Arjuna figure is a 3D render pass on top.",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "assets": {
+    "megascans": [
+     "MS-ecca0e0f",
+     "MS-aa1f7bd0",
+     "MS-c790fa59"
+    ],
+    "polyhaven": [
+     "PO-pine_tree_01"
+    ],
+    "freesound": [
+     "FS-653664"
+    ],
+    "built": [
+     "FX-dust_burst"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "4231-4232",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E11-06-05",
+   "scene": "sc06",
+   "dur": 14,
+   "chars": [],
+   "beat": "reveal",
+   "shot_type": "sacred",
+   "panel": "rishis_complain",
+   "camera": "Locked symmetrical wide, 35mm",
+   "lens_mm": 35,
+   "camera_move": "locked off",
+   "action": "The great Rishis go to the god of the Pinaka; only his light and voice answer them.",
+   "frame": "Locked symmetrical frame: a row of rishis seen from behind, small, bowing toward a column of white-gold light on a snow summit; no figure inside the light (Shiva's form is kept for sc13).",
+   "motion": [
+    "0-6s: the rishis bow.",
+    "6-14s: the light pulses with each phrase of the answer."
+   ],
+   "sound": "Rishis' murmured complaint, then a deep calm voice.",
+   "dialogue": [
+    {
+     "who": "@kirata_shiva",
+     "line": "His wish is not for heaven, nor for prosperity, nor for long life.",
+     "lang": "hi",
+     "lines": "4240-4241"
+    },
+    {
+     "who": "@kirata_shiva",
+     "line": "I will accomplish, even this day, all that is desired by him.",
+     "lang": "hi",
+     "lines": "4241-4242"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero, divine or action content: 3D rig in Blender 5.3 / UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "assets": {
+    "built": [
+     "FX-sacred_ring"
+    ],
+    "freesound": [
+     "FS-553453",
+     "FS-473854"
+    ],
+    "megascans": [
+     "MS-975dd55b",
+     "MS-6034e934",
+     "MS-aa1f7bd0"
+    ],
+    "polyhaven": [
+     "PO-table_mountain_2_puresky"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "4226-4242",
+    "verdict": "dramatised"
+   }
+  },
+  {
+   "id": "E11-06-06",
+   "scene": "sc06",
+   "dur": 14,
+   "chars": [],
+   "beat": "transition",
+   "shot_type": "sky",
+   "panel": "stillness_falls",
+   "camera": "Extreme wide, 24mm, locked off",
+   "lens_mm": 24,
+   "camera_move": "locked off",
+   "action": "The Rishis go home, and the sky over Indrakila goes quiet before the god comes down.",
+   "frame": "Extreme wide sky over the snow peaks at late afternoon, cloud streams parting; a gold glow gathers behind the peak.",
+   "motion": [
+    "0-14s: clouds part slowly; the glow behind the peak grows."
+   ],
+   "sound": "Wind dies away to near silence.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Sky only: drive LTX from our painted sky plate over the L_Himalaya peak render; no character.",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "assets": {
+    "megascans": [
+     "MS-975dd55b",
+     "MS-6034e934",
+     "MS-aa1f7bd0"
+    ],
+    "polyhaven": [
+     "PO-table_mountain_2_puresky"
+    ],
+    "freesound": [
+     "FS-683845"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "4245-4247",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E11-07-01",
+   "scene": "sc07",
+   "dur": 15,
+   "chars": [],
+   "beat": "hook",
+   "shot_type": "sky",
+   "panel": "golden_tree_descends",
+   "camera": "Extreme wide, 24mm, slow tilt down from the peak",
+   "lens_mm": 24,
+   "camera_move": "tilt down",
+   "action": "A blaze like a golden tree descends the slopes; the whole region lights up.",
+   "frame": "Extreme wide: from the snow peak down the pine slope, a moving blaze of gold light threading through the trees toward the valley; the slope lighting up in its wake. No figures readable.",
+   "motion": [
+    "0-15s: tilt down following the light as it descends."
+   ],
+   "sound": "A rising drone, distant hunting horns, drums very soft.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "ai",
+   "route_note": "Sky and slope plate: drive Wan 2.2 from our L_Himalaya slope render with an FX-sun_fire light pass; the Kirata stays off screen until E11-07-02 (3D).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "assets": {
+    "megascans": [
+     "MS-975dd55b",
+     "MS-6034e934",
+     "MS-aa1f7bd0"
+    ],
+    "polyhaven": [
+     "PO-table_mountain_2_puresky"
+    ],
+    "freesound": [
+     "FS-819733",
+     "FS-34091"
+    ],
+    "built": [
+     "FX-sun_fire"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "4253-4265",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E11-07-02",
+   "scene": "sc07",
+   "dur": 16,
+   "chars": [
+    "@kirata_shiva"
+   ],
+   "beat": "reveal",
+   "shot_type": "hero_closeup",
+   "panel": "the_kirata",
+   "camera": "Close-up to full figure, 50mm, slow pull-back",
+   "lens_mm": 50,
+   "camera_move": "slow pull-back",
+   "action": "The god of gods walks down in the form of a Kirata hunter.",
+   "frame": "@kirata_shiva as the Kirata hunter: a huge stalwart form, weathered bronze-gold skin like a golden tree in low sun, with a satin sheen and no glow, a hunter's dress of hide and leaves, hair bound with a forest vine, a long dark bow and arrows like snakes; no third eye, no trident, no blue throat while disguised. Front three-quarter, walking toward camera between pines, sunlight catching his gold skin.",
+   "motion": [
+    "0-6s: close on the face, calm and amused.",
+    "6-16s: pull back to reveal the huge figure and the long bow."
+   ],
+   "sound": "Heavy footfalls on pine needles, deep drone.",
+   "dialogue": [],
+   "grade": "S",
+   "route": "3d",
+   "route_note": "Hero, divine or action content: 3D rig in Blender 5.3 / UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "assets": {
+    "megascans": [
+     "MS-ecca0e0f",
+     "MS-aa1f7bd0",
+     "MS-c790fa59"
+    ],
+    "polyhaven": [
+     "PO-pine_tree_01"
+    ],
+    "mixamo": [
+     "MX-Pro_Longbow_Pack_zip_standing_walk_forwa"
+    ],
+    "freesound": [
+     "FS-810709",
+     "FS-473854"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "4253-4260",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E11-07-03",
+   "scene": "sc07",
+   "dur": 14,
+   "chars": [
+    "@kirata_shiva",
+    "@uma"
+   ],
+   "beat": "setup",
+   "shot_type": "two_shot",
+   "panel": "uma_as_kirata_woman",
+   "camera": "Two-shot, 50mm, tracking alongside",
+   "lens_mm": 50,
+   "camera_move": "tracking",
+   "action": "Uma walks beside him, in the guise of a Kirata woman.",
+   "frame": "@uma as a Kirata woman: forest dress of hide and flowers, a calm, watchful face walking at the left side of @kirata_shiva as the Kirata hunter, the hunter's bow on his shoulder; pine trunks passing in the foreground.",
+   "motion": [
+    "0-14s: tracking alongside; she glances toward the valley where Arjuna stands."
+   ],
+   "sound": "Footfalls, anklet-less quiet, birdsong thinning.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero, divine or action content: 3D rig in Blender 5.3 / UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "assets": {
+    "megascans": [
+     "MS-ecca0e0f",
+     "MS-aa1f7bd0",
+     "MS-c790fa59"
+    ],
+    "polyhaven": [
+     "PO-pine_tree_01"
+    ],
+    "mixamo": [
+     "MX-Pro_Longbow_Pack_zip_standing_walk_forwa"
+    ],
+    "freesound": [
+     "FS-429048"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "4260-4261",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E11-07-04",
+   "scene": "sc07",
+   "dur": 14,
+   "chars": [],
+   "beat": "setup",
+   "shot_type": "crowd",
+   "panel": "ganas_and_kirata_women",
+   "camera": "Wide, 28mm, slow pan",
+   "lens_mm": 28,
+   "camera_move": "slow pan",
+   "action": "A swarm of merry spirits and thousands of Kirata women pour down the slope behind them.",
+   "frame": "Wide of the pine slope: a flowing crowd of small figures, spirits of many shapes (playful, not frightening) and women in Kirata forest dress, carrying bows, drums and flower strings; no faces readable.",
+   "motion": [
+    "0-14s: slow pan with the procession."
+   ],
+   "sound": "Soft drums, laughter, footfalls.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Crowd wide: drive Wan 2.2 from our crowd render (PLAN-025 bases plus gana variants) on the L_Himalaya slope; Kirata Shiva and Uma stay 3D on top.",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "assets": {
+    "megascans": [
+     "MS-ecca0e0f",
+     "MS-aa1f7bd0",
+     "MS-c790fa59"
+    ],
+    "polyhaven": [
+     "PO-pine_tree_01"
+    ],
+    "planned": [
+     "PLAN-025"
+    ],
+    "freesound": [
+     "FS-34091"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "4261-4263",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E11-07-05",
+   "scene": "sc07",
+   "dur": 16,
+   "chars": [],
+   "beat": "twist",
+   "shot_type": "insert",
+   "panel": "the_world_falls_silent",
+   "camera": "Inserts, 100mm macro, locked off",
+   "lens_mm": 100,
+   "camera_move": "locked off",
+   "action": "A solemn stillness: springs, streams and birds suddenly fall silent.",
+   "frame": "Three held inserts: a spring's water hanging still in the air over a stone; a cuckoo with beak open and no sound; a stream surface gone glassy. Cool blue shadow, gold rim light.",
+   "motion": [
+    "0-5s: the spring stops.",
+    "5-10s: the bird stops.",
+    "10-16s: the stream goes glass-still."
+   ],
+   "sound": "Hard cut to total silence after the stream.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero, divine or action content: 3D rig in Blender 5.3 / UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "assets": {
+    "megascans": [
+     "MS-ecca0e0f",
+     "MS-aa1f7bd0",
+     "MS-c790fa59"
+    ],
+    "polyhaven": [
+     "PO-pine_tree_01"
+    ],
+    "freesound": [
+     "FS-462618",
+     "FS-528729"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "4265-4267",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E11-08-01",
+   "scene": "sc08",
+   "dur": 14,
+   "chars": [
+    "@arjuna"
+   ],
+   "beat": "accident",
+   "shot_type": "wide_action",
+   "panel": "boar_charge",
+   "camera": "Wide, 28mm, low angle, fast push-in",
+   "lens_mm": 28,
+   "camera_move": "fast push-in",
+   "action": "The Danava Muka, in the form of a huge boar dark as Indrakila's rock, charges to kill Arjuna.",
+   "frame": "Low wide in the meadow: a huge dark boar bursting out of the pines at the right, snow and needles flying; @arjuna in his penance look (frame note): a wrap of woven grass at the hips, a black deerskin over one shoulder, a staff, lean from fasting, long wet locks with a lightning-gold sheen, moustache kept, the green sash knotted at the waist at the left, turning.",
+   "motion": [
+    "0-6s: the boar breaks cover.",
+    "6-14s: push-in as it charges across the meadow."
+   ],
+   "sound": "Thundering hooves, a huge grunting roar.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero, divine or action content: 3D rig in Blender 5.3 / UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "assets": {
+    "megascans": [
+     "MS-ecca0e0f",
+     "MS-aa1f7bd0",
+     "MS-c790fa59"
+    ],
+    "polyhaven": [
+     "PO-pine_tree_01"
+    ],
+    "sketchfab": [
+     "SK-30e7851e9a"
+    ],
+    "freesound": [
+     "FS-438933",
+     "FS-635911"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "4267-4270",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E11-08-02",
+   "scene": "sc08",
+   "dur": 14,
+   "chars": [
+    "@arjuna"
+   ],
+   "beat": "action",
+   "shot_type": "action",
+   "panel": "gandiva_strung",
+   "camera": "Medium, 35mm, fast orbit",
+   "lens_mm": 35,
+   "camera_move": "fast orbit",
+   "action": "Arjuna strings Gandiva, fills the air with its twang, and warns the boar.",
+   "frame": "@arjuna in his penance look (frame note: grass wrap, black deerskin, lean, green sash at the waist) now armed: Gandiva in hand, two quivers on his back, the golden-hilted sword at his hip. He strings the bow in one move and draws; electric blue rim light on the bowstring.",
+   "motion": [
+    "0-5s: he snatches Gandiva and strings it.",
+    "5-14s: draws to the cheek, speaking."
+   ],
+   "sound": "Gandiva's twang rings out, the boar's roar closer.",
+   "dialogue": [
+    {
+     "who": "@arjuna",
+     "line": "I came here and did thee no injury. As thou seekest to slay me, I shall send thee to Yama.",
+     "lang": "hi",
+     "lines": "4273-4275"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "route_note": "Hero, divine or action content: 3D rig in Blender 5.3 / UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "assets": {
+    "built": [
+     "CAST-arjuna",
+     "FX-lightning"
+    ],
+    "mixamo": [
+     "MX-Pro_Longbow_Pack_zip_standing_draw_arrow"
+    ],
+    "freesound": [
+     "FS-583725",
+     "FS-438933"
+    ],
+    "india_pack": [
+     "bow_gandiva"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "4270-4275",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E11-08-03",
+   "scene": "sc08",
+   "dur": 14,
+   "chars": [
+    "@kirata_shiva",
+    "@arjuna"
+   ],
+   "beat": "twist",
+   "shot_type": "over_shoulder",
+   "panel": "aimed_at_by_me_first",
+   "camera": "Over the shoulder of the Kirata onto Arjuna, 50mm",
+   "lens_mm": 50,
+   "camera_move": "locked off",
+   "action": "The Kirata shouts to him to stop: he aimed at the boar first. Arjuna ignores him.",
+   "frame": "Over the Kirata's huge gold shoulder (RIGHT) to Arjuna (LEFT) at full draw; the boar between them in soft focus.",
+   "motion": [
+    "0-6s: the Kirata calls out.",
+    "6-14s: Arjuna's eyes flick to him and back; he holds the draw."
+   ],
+   "sound": "Boar roar, a deep voice.",
+   "dialogue": [
+    {
+     "who": "@kirata_shiva",
+     "line": "Stop! The boar was aimed at by me first.",
+     "lang": "hi",
+     "lines": "4277-4279"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero, divine or action content: 3D rig in Blender 5.3 / UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "assets": {
+    "built": [
+     "CAST-arjuna"
+    ],
+    "freesound": [
+     "FS-438933"
+    ],
+    "megascans": [
+     "MS-ecca0e0f",
+     "MS-aa1f7bd0",
+     "MS-c790fa59"
+    ],
+    "polyhaven": [
+     "PO-pine_tree_01"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "4275-4279",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E11-08-04",
+   "scene": "sc08",
+   "dur": 16,
+   "chars": [
+    "@arjuna",
+    "@kirata_shiva"
+   ],
+   "beat": "climax",
+   "shot_type": "action",
+   "panel": "two_arrows_one_instant",
+   "camera": "Wide to extreme close-up, 35mm, ride along the arrows",
+   "lens_mm": 35,
+   "camera_move": "arrow ride",
+   "action": "Both release; the two arrows strike the boar at the same instant, like a thunderbolt on a mountain.",
+   "frame": "Split by the boar's charging body: Arjuna LEFT releasing, the Kirata RIGHT releasing; two arrows converging, a white-blue streak and a fire-gold streak.",
+   "motion": [
+    "0-5s: both release.",
+    "5-12s: ride along the two arrows converging.",
+    "12-13s: 2-frame white impact card.",
+    "13-16s: thunderclap shockwave through the snow."
+   ],
+   "sound": "Two bowstrings, a single thunderclap.",
+   "dialogue": [],
+   "grade": "S",
+   "route": "3d",
+   "route_note": "Hero, divine or action content: 3D rig in Blender 5.3 / UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "assets": {
+    "built": [
+     "FX-arrow_streak",
+     "FX-impact_card",
+     "FX-shockwave"
+    ],
+    "mixamo": [
+     "MX-Pro_Longbow_Pack_zip_standing_aim_recoil"
+    ],
+    "freesound": [
+     "FS-384918",
+     "FS-732989"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "4279-4286",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E11-08-05",
+   "scene": "sc08",
+   "dur": 12,
+   "chars": [],
+   "beat": "resolution",
+   "shot_type": "sacred",
+   "panel": "muka_falls",
+   "camera": "Wide, 35mm, locked off",
+   "lens_mm": 35,
+   "camera_move": "locked off",
+   "action": "Muka dies and takes back his terrible Rakshasa form, shown only as a dark silhouette dissolving in light.",
+   "frame": "Locked wide: the boar's dark shape heaving up into a tall horned rakshasa silhouette (black, no detail, no wound), then breaking into ash-dark motes in a ring of light.",
+   "motion": [
+    "0-6s: the silhouette rises and stretches.",
+    "6-12s: it breaks into motes and is gone; snow settles."
+   ],
+   "sound": "A falling roar, then wind.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero, divine or action content: 3D rig in Blender 5.3 / UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "assets": {
+    "built": [
+     "FX-dust_burst",
+     "FX-flash"
+    ],
+    "freesound": [
+     "FS-438933",
+     "FS-683845"
+    ],
+    "megascans": [
+     "MS-ecca0e0f",
+     "MS-aa1f7bd0",
+     "MS-c790fa59"
+    ],
+    "polyhaven": [
+     "PO-pine_tree_01"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "4286-4288",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E11-08-06",
+   "scene": "sc08",
+   "dur": 10,
+   "chars": [
+    "@arjuna",
+    "@kirata_shiva",
+    "@uma"
+   ],
+   "beat": "setup",
+   "shot_type": "two_shot",
+   "panel": "first_sight",
+   "camera": "Wide two-shot, 35mm, locked off",
+   "lens_mm": 35,
+   "camera_move": "locked off",
+   "action": "Arjuna sees the gold-blazing hunter and his women across the meadow.",
+   "frame": "Arjuna LEFT, bow lowered, @arjuna in his penance look (frame note); across the trampled snow, the Kirata RIGHT with @uma as a Kirata woman and a ring of Kirata women behind them in soft focus.",
+   "motion": [
+    "0-10s: the two hunters take each other's measure; Arjuna smiles."
+   ],
+   "sound": "Near silence, breath.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero, divine or action content: 3D rig in Blender 5.3 / UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "assets": {
+    "built": [
+     "CAST-arjuna"
+    ],
+    "megascans": [
+     "MS-ecca0e0f",
+     "MS-aa1f7bd0",
+     "MS-c790fa59"
+    ],
+    "polyhaven": [
+     "PO-pine_tree_01"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "4289-4292",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E11-09-01",
+   "scene": "sc09",
+   "dur": 16,
+   "chars": [
+    "@arjuna",
+    "@kirata_shiva"
+   ],
+   "beat": "setup",
+   "shot_type": "two_shot",
+   "panel": "who_art_thou",
+   "camera": "Two-shot, 50mm, slow push-in",
+   "lens_mm": 50,
+   "camera_move": "slow push-in",
+   "action": "Arjuna, smiling, challenges the hunter: the boar was his, and the hunter broke the custom of the chase.",
+   "frame": "Arjuna LEFT, Gandiva in hand; the Kirata RIGHT, huge and gold, leaning on his bow, sun behind him.",
+   "motion": [
+    "0-8s: Arjuna speaks with a smile.",
+    "8-16s: the smile goes; he names the penalty."
+   ],
+   "sound": "Wind in pines.",
+   "dialogue": [
+    {
+     "who": "@arjuna",
+     "line": "Who art thou, wandering these solitary woods surrounded by women?",
+     "lang": "hi",
+     "lines": "4293-4294"
+    },
+    {
+     "who": "@arjuna",
+     "line": "Thy behaviour is not consistent with the customs of the chase. O mountaineer, I will take thy life.",
+     "lang": "hi",
+     "lines": "4299-4301"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero, divine or action content: 3D rig in Blender 5.3 / UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "assets": {
+    "built": [
+     "CAST-arjuna"
+    ],
+    "freesound": [
+     "FS-683845"
+    ],
+    "megascans": [
+     "MS-ecca0e0f",
+     "MS-aa1f7bd0",
+     "MS-c790fa59"
+    ],
+    "polyhaven": [
+     "PO-pine_tree_01"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "4292-4301",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E11-09-02",
+   "scene": "sc09",
+   "dur": 14,
+   "chars": [
+    "@kirata_shiva"
+   ],
+   "beat": "reaction",
+   "shot_type": "hero_closeup",
+   "panel": "soft_words",
+   "camera": "Close-up, 85mm, locked off",
+   "lens_mm": 85,
+   "camera_move": "locked off",
+   "action": "The Kirata smiles and answers softly: what is a prince brought up in luxury doing alone in this forest?",
+   "frame": "@kirata_shiva as the Kirata hunter: a huge stalwart form, weathered bronze-gold skin like a golden tree in low sun, with a satin sheen and no glow, a hunter's dress of hide and leaves, hair bound with a forest vine, a long dark bow and arrows like snakes; no third eye, no trident, no blue throat while disguised. Close-up, amused eyes, warm rim light and a satin sheen on his gold skin, sun flare at the edge of his head.",
+   "motion": [
+    "0-14s: he speaks gently, smiling."
+   ],
+   "sound": "Soft drone.",
+   "dialogue": [
+    {
+     "who": "@kirata_shiva",
+     "line": "This forest is the proper abode of us who dwell in the woods.",
+     "lang": "hi",
+     "lines": "4304-4305"
+    },
+    {
+     "who": "@kirata_shiva",
+     "line": "Why dost thou, so delicate and brought up in luxury, dwell alone in such a solitary region?",
+     "lang": "hi",
+     "lines": "4308-4310"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "route_note": "Hero, divine or action content: 3D rig in Blender 5.3 / UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "assets": {
+    "freesound": [
+     "FS-473854"
+    ],
+    "megascans": [
+     "MS-ecca0e0f",
+     "MS-aa1f7bd0",
+     "MS-c790fa59"
+    ],
+    "polyhaven": [
+     "PO-pine_tree_01"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "4301-4310",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E11-09-03",
+   "scene": "sc09",
+   "dur": 14,
+   "chars": [
+    "@arjuna"
+   ],
+   "beat": "reaction",
+   "shot_type": "hero_closeup",
+   "panel": "second_pavaki",
+   "camera": "Close-up, 85mm, locked off",
+   "lens_mm": 85,
+   "camera_move": "locked off",
+   "action": "Arjuna answers that he lives here by Gandiva, like a second fire.",
+   "frame": "@arjuna in his penance look (frame note: grass wrap, black deerskin, lean, green sash at the waist) now armed: Gandiva in hand, two quivers on his back, the golden-hilted sword at his hip. Close-up, cool blue key on his face against the gold behind the Kirata, eyes narrowing.",
+   "motion": [
+    "0-14s: he speaks, chin lifting."
+   ],
+   "sound": "Wind.",
+   "dialogue": [
+    {
+     "who": "@arjuna",
+     "line": "Depending on the Gandiva and arrows blazing like fire, I live in this great forest like a second fire.",
+     "lang": "hi",
+     "lines": "4311-4312"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero, divine or action content: 3D rig in Blender 5.3 / UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "assets": {
+    "built": [
+     "CAST-arjuna"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "4310-4315",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E11-09-04",
+   "scene": "sc09",
+   "dur": 16,
+   "chars": [
+    "@kirata_shiva",
+    "@arjuna"
+   ],
+   "beat": "twist",
+   "shot_type": "over_shoulder",
+   "panel": "stay_thou",
+   "camera": "Over the shoulder of Arjuna onto the Kirata, 50mm",
+   "lens_mm": 50,
+   "camera_move": "slow push-in",
+   "action": "The Kirata claims the kill and challenges him to shoot his best.",
+   "frame": "Over Arjuna's shoulder (LEFT) onto the Kirata (RIGHT), who now plants his feet and lifts his bow.",
+   "motion": [
+    "0-10s: the Kirata speaks, voice hardening.",
+    "10-16s: he nocks an arrow."
+   ],
+   "sound": "Bowstring creak, a single low drum.",
+   "dialogue": [
+    {
+     "who": "@kirata_shiva",
+     "line": "The Rakshasa was first struck with the shot from my bow. Thou art thyself in fault.",
+     "lang": "hi",
+     "lines": "4315-4320"
+    },
+    {
+     "who": "@kirata_shiva",
+     "line": "Stay thou: I will shoot at thee shafts like thunderbolts. Strive thou also, and shoot.",
+     "lang": "hi",
+     "lines": "4321-4323"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero, divine or action content: 3D rig in Blender 5.3 / UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "assets": {
+    "built": [
+     "CAST-arjuna"
+    ],
+    "freesound": [
+     "FS-583725",
+     "FS-679720"
+    ],
+    "megascans": [
+     "MS-ecca0e0f",
+     "MS-aa1f7bd0",
+     "MS-c790fa59"
+    ],
+    "polyhaven": [
+     "PO-pine_tree_01"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "4315-4323",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E11-09-05",
+   "scene": "sc09",
+   "dur": 15,
+   "chars": [
+    "@arjuna",
+    "@kirata_shiva",
+    "@uma"
+   ],
+   "beat": "transition",
+   "shot_type": "wide_action",
+   "panel": "the_ring",
+   "camera": "Wide, 28mm, crane up",
+   "lens_mm": 28,
+   "camera_move": "crane up",
+   "action": "The two hunters take their stances; Uma and the Kirata women watch from the edge of the meadow.",
+   "frame": "High wide: Arjuna LEFT, the Kirata RIGHT, twenty paces apart in the trampled snow; @uma as a Kirata woman and the women a soft ring at the treeline.",
+   "motion": [
+    "0-15s: crane up as both raise their bows."
+   ],
+   "sound": "Silence before the storm.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero, divine or action content: 3D rig in Blender 5.3 / UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "assets": {
+    "built": [
+     "CAST-arjuna"
+    ],
+    "mixamo": [
+     "MX-Pro_Longbow_Pack_zip_standing_draw_arrow"
+    ],
+    "megascans": [
+     "MS-ecca0e0f",
+     "MS-aa1f7bd0",
+     "MS-c790fa59"
+    ],
+    "polyhaven": [
+     "PO-pine_tree_01"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "4323-4324",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E11-10-01",
+   "scene": "sc10",
+   "dur": 16,
+   "chars": [
+    "@arjuna",
+    "@kirata_shiva"
+   ],
+   "beat": "action",
+   "shot_type": "action",
+   "panel": "arrow_rain",
+   "camera": "Medium wide, 35mm, fast push-in along the line of fire",
+   "lens_mm": 35,
+   "camera_move": "fast push-in",
+   "action": "Arjuna rains arrows on the Kirata, who takes them on his body with a glad heart and calls for more.",
+   "frame": "@arjuna in his penance look (frame note: grass wrap, black deerskin, lean, green sash at the waist) now armed: Gandiva in hand, two quivers on his back, the golden-hilted sword at his hip, firing fast; blue-white arrow streaks crossing to @kirata_shiva as the Kirata hunter, who stands open-armed and laughing as they strike and vanish against his gold skin (no wounds).",
+   "motion": [
+    "0-8s: fast volley from Arjuna.",
+    "8-16s: the Kirata spreads his arms, laughing."
+   ],
+   "sound": "Bowstring volleys, arrow whistles, deep laughter.",
+   "dialogue": [
+    {
+     "who": "@kirata_shiva",
+     "line": "Shoot thy best arrows, capable of piercing the very vitals!",
+     "lang": "hi",
+     "lines": "4326-4327"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "route_note": "Hero, divine or action content: 3D rig in Blender 5.3 / UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "assets": {
+    "built": [
+     "FX-arrow_streak",
+     "FX-lightning"
+    ],
+    "mixamo": [
+     "MX-Pro_Longbow_Pack_zip_standing_aim_recoil"
+    ],
+    "freesound": [
+     "FS-534940",
+     "FS-384918"
+    ],
+    "megascans": [
+     "MS-ecca0e0f",
+     "MS-aa1f7bd0",
+     "MS-c790fa59"
+    ],
+    "polyhaven": [
+     "PO-pine_tree_01"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "4324-4331",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E11-10-02",
+   "scene": "sc10",
+   "dur": 15,
+   "chars": [
+    "@arjuna",
+    "@kirata_shiva"
+   ],
+   "beat": "action",
+   "shot_type": "wide_action",
+   "panel": "like_a_hill",
+   "camera": "Wide, 28mm, locked off",
+   "lens_mm": 28,
+   "camera_move": "locked off",
+   "action": "Both archers shoot showers at each other; the Kirata stands unwounded and immovable like a hill.",
+   "frame": "Wide side-on: two crossing showers, blue-white from LEFT, fire-gold from RIGHT; the Kirata's silhouette unmoving as the meadow churns around him.",
+   "motion": [
+    "0-15s: the storm of arrows thickens; dust and snow lift."
+   ],
+   "sound": "Wall of arrow whistles, war drums.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero, divine or action content: 3D rig in Blender 5.3 / UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "assets": {
+    "built": [
+     "FX-arrow_streak",
+     "FX-sun_fire"
+    ],
+    "freesound": [
+     "FS-534940",
+     "FS-679720"
+    ],
+    "megascans": [
+     "MS-ecca0e0f",
+     "MS-aa1f7bd0",
+     "MS-c790fa59"
+    ],
+    "polyhaven": [
+     "PO-pine_tree_01"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "4328-4335",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E11-10-03",
+   "scene": "sc10",
+   "dur": 16,
+   "chars": [
+    "@arjuna"
+   ],
+   "beat": "reaction",
+   "shot_type": "hero_closeup",
+   "panel": "is_he_rudra",
+   "camera": "Close-up, 85mm, slow push-in",
+   "lens_mm": 85,
+   "camera_move": "slow push-in",
+   "action": "Arjuna wonders aloud: who can bear the arrows of Gandiva? Is he Rudra himself?",
+   "frame": "@arjuna in his penance look (frame note: grass wrap, black deerskin, lean, green sash at the waist) now armed: Gandiva in hand, two quivers on his back, the golden-hilted sword at his hip. Close-up, sweat and dust, eyes wide with wonder, blue arrow-light flickering on his face.",
+   "motion": [
+    "0-8s: 'Excellent! Excellent!'",
+    "8-16s: the thought lands: Rudra; he shakes it off."
+   ],
+   "sound": "Arrow storm muffled under his voice.",
+   "dialogue": [
+    {
+     "who": "@arjuna",
+     "line": "Excellent! Excellent! Who is he? Is he Rudra himself, or some other god?",
+     "lang": "hi",
+     "lines": "4336-4340"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "route_note": "Hero, divine or action content: 3D rig in Blender 5.3 / UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "assets": {
+    "built": [
+     "CAST-arjuna"
+    ],
+    "freesound": [
+     "FS-473854"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "4335-4345",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E11-10-04",
+   "scene": "sc10",
+   "dur": 14,
+   "chars": [
+    "@arjuna",
+    "@kirata_shiva"
+   ],
+   "beat": "action",
+   "shot_type": "action",
+   "panel": "rays_of_the_sun",
+   "camera": "Medium, 50mm, whip pans between the two",
+   "lens_mm": 50,
+   "camera_move": "whip pan",
+   "action": "Arjuna shoots arrows by hundreds like the rays of the sun; the god bears them like a mountain bears rocks.",
+   "frame": "Arjuna LEFT in a blur of draws; the Kirata RIGHT, arrows bursting like falling stones against his chest.",
+   "motion": [
+    "0-7s: whip between them, faster and faster.",
+    "7-14s: speed ramp into the last draw."
+   ],
+   "sound": "Volleys peak, then thin out.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero, divine or action content: 3D rig in Blender 5.3 / UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "assets": {
+    "built": [
+     "FX-arrow_streak"
+    ],
+    "mixamo": [
+     "MX-Pro_Longbow_Pack_zip_standing_draw_arrow"
+    ],
+    "freesound": [
+     "FS-534940"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "4345-4350",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E11-10-05",
+   "scene": "sc10",
+   "dur": 12,
+   "chars": [
+    "@arjuna"
+   ],
+   "beat": "twist",
+   "shot_type": "insert",
+   "panel": "empty_quiver",
+   "camera": "Insert, 50mm, locked off over the shoulder",
+   "lens_mm": 50,
+   "camera_move": "locked off",
+   "action": "His hand reaches back to the inexhaustible quivers: both are empty.",
+   "frame": "Over Arjuna's shoulder from behind: the two quivers on his back, his hand reaching into the mouth of one and finding nothing; the other already empty. (Hand reaches, picks nothing up.)",
+   "motion": [
+    "0-6s: the hand reaches.",
+    "6-12s: it closes on air; a beat of silence."
+   ],
+   "sound": "Hard silence.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero, divine or action content: 3D rig in Blender 5.3 / UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "assets": {
+    "built": [
+     "CAST-arjuna"
+    ],
+    "india_pack": [
+     "quiver"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "4350-4352",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E11-10-06",
+   "scene": "sc10",
+   "dur": 12,
+   "chars": [
+    "@arjuna"
+   ],
+   "beat": "reaction",
+   "shot_type": "hero_closeup",
+   "panel": "who_swallows_my_arrows",
+   "camera": "Close-up, 85mm, locked off",
+   "lens_mm": 85,
+   "camera_move": "locked off",
+   "action": "Arjuna, alarmed, remembers Agni's gift at Khandava; who is it that swallows his arrows?",
+   "frame": "@arjuna in his penance look (frame note: grass wrap, black deerskin, lean, green sash at the waist) now armed: Gandiva in hand, two quivers on his back, the golden-hilted sword at his hip. Close-up, breath fast, eyes on the Kirata; a faint flicker of remembered fire (2D, orange) in his eyes.",
+   "motion": [
+    "0-12s: he speaks to himself; his grip shifts to hold Gandiva like a club."
+   ],
+   "sound": "His breath, wind.",
+   "dialogue": [
+    {
+     "who": "@arjuna",
+     "line": "My arrows are all exhausted. Who is this person that swallows my arrows?",
+     "lang": "hi",
+     "lines": "4355-4357"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero, divine or action content: 3D rig in Blender 5.3 / UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "assets": {
+    "built": [
+     "CAST-arjuna"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "4352-4359",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E11-11-01",
+   "scene": "sc11",
+   "dur": 16,
+   "chars": [
+    "@arjuna",
+    "@kirata_shiva"
+   ],
+   "beat": "action",
+   "shot_type": "action",
+   "panel": "bow_snatched",
+   "camera": "Medium, 35mm, handheld energy",
+   "lens_mm": 35,
+   "camera_move": "handheld",
+   "action": "Arjuna drags the Kirata with the bowstring and strikes with the bow's end; the Kirata snatches Gandiva from him.",
+   "frame": "Arjuna LEFT looping the bowstring over the Kirata's arm and striking with the bow's horn tip; the Kirata RIGHT closing his hand on the bow.",
+   "motion": [
+    "0-8s: two strikes with the bow's end.",
+    "8-16s: the Kirata wrenches Gandiva away and holds it high."
+   ],
+   "sound": "Bow-wood cracks against skin, grunts, a snap of the string.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero, divine or action content: 3D rig in Blender 5.3 / UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "assets": {
+    "mixamo": [
+     "MX-Pro_Longbow_Pack_zip_standing_disarm_bow"
+    ],
+    "freesound": [
+     "FS-583725",
+     "FS-784476"
+    ],
+    "india_pack": [
+     "bow_gandiva"
+    ],
+    "megascans": [
+     "MS-ecca0e0f",
+     "MS-aa1f7bd0",
+     "MS-c790fa59"
+    ],
+    "polyhaven": [
+     "PO-pine_tree_01"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "4359-4364",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E11-11-02",
+   "scene": "sc11",
+   "dur": 16,
+   "chars": [
+    "@arjuna",
+    "@kirata_shiva"
+   ],
+   "beat": "climax",
+   "shot_type": "action",
+   "panel": "sword_shatters",
+   "camera": "Medium, 35mm, speed ramp",
+   "lens_mm": 35,
+   "camera_move": "speed ramp",
+   "action": "Arjuna draws his sword and strikes the Kirata's head with all his might; the sword breaks into pieces.",
+   "frame": "Arjuna LEFT mid-leap, golden-hilted sword high in both hands; the Kirata RIGHT, unflinching, eyes on him.",
+   "motion": [
+    "0-8s: the sword comes out and up.",
+    "8-12s: speed ramp into the strike.",
+    "12-13s: 2-frame gold impact card.",
+    "13-16s: blade shards spin away glittering."
+   ],
+   "sound": "Sword ring, a huge metallic shatter.",
+   "dialogue": [],
+   "grade": "S",
+   "route": "3d",
+   "route_note": "Hero, divine or action content: 3D rig in Blender 5.3 / UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "assets": {
+    "built": [
+     "FX-impact_card",
+     "FX-shockwave"
+    ],
+    "mixamo": [
+     "MX-Pro_Melee_Axe_Pack_zip_standing_react_la"
+    ],
+    "freesound": [
+     "FS-492237",
+     "FS-703595"
+    ],
+    "megascans": [
+     "MS-ecca0e0f",
+     "MS-aa1f7bd0",
+     "MS-c790fa59"
+    ],
+    "polyhaven": [
+     "PO-pine_tree_01"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "4364-4370",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E11-11-03",
+   "scene": "sc11",
+   "dur": 15,
+   "chars": [
+    "@arjuna",
+    "@kirata_shiva"
+   ],
+   "beat": "action",
+   "shot_type": "wide_action",
+   "panel": "trees_and_stones",
+   "camera": "Wide, 28mm, locked off",
+   "lens_mm": 28,
+   "camera_move": "locked off",
+   "action": "Arjuna fights on with trees and stones; the Kirata bears them with patience.",
+   "frame": "Wide: Arjuna LEFT tearing a young pine from the ground and hurling it; boulders already broken at the Kirata's feet RIGHT; the Kirata standing still.",
+   "motion": [
+    "0-8s: a pine thrown, splintering on his shoulder.",
+    "8-15s: a boulder hurled, bursting into gravel."
+   ],
+   "sound": "Wood crack, stone burst, debris rain.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero, divine or action content: 3D rig in Blender 5.3 / UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "assets": {
+    "megascans": [
+     "MS-ecca0e0f",
+     "MS-aa1f7bd0",
+     "MS-c790fa59",
+     "MS-1de78d03"
+    ],
+    "polyhaven": [
+     "PO-pine_tree_01"
+    ],
+    "built": [
+     "FX-dust_burst"
+    ],
+    "freesound": [
+     "FS-576964",
+     "FS-675887"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "4370-4373",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E11-11-04",
+   "scene": "sc11",
+   "dur": 16,
+   "chars": [
+    "@arjuna",
+    "@kirata_shiva"
+   ],
+   "beat": "action",
+   "shot_type": "action",
+   "panel": "fists_like_thunderbolts",
+   "camera": "Medium, 50mm, handheld, impact frames",
+   "lens_mm": 50,
+   "camera_move": "handheld",
+   "action": "Mouth smoking with wrath, Arjuna strikes with his fists; the god returns blows like Indra's thunderbolts.",
+   "frame": "Arjuna LEFT and the Kirata RIGHT trading blows at arm's length, blue and gold light flashing at each impact.",
+   "motion": [
+    "0-6s: Arjuna's flurry.",
+    "6-12s: the Kirata's answering blows.",
+    "12-16s: 1-frame flashes on each impact."
+   ],
+   "sound": "Punch impacts like thunder, war drums.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero, divine or action content: 3D rig in Blender 5.3 / UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "assets": {
+    "built": [
+     "FX-impact_card",
+     "FX-flash"
+    ],
+    "mixamo": [
+     "MX-Pro_Longbow_Pack_zip_standing_melee_punc"
+    ],
+    "freesound": [
+     "FS-784476",
+     "FS-679720"
+    ],
+    "megascans": [
+     "MS-ecca0e0f",
+     "MS-aa1f7bd0",
+     "MS-c790fa59"
+    ],
+    "polyhaven": [
+     "PO-pine_tree_01"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "4373-4381",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E11-11-05",
+   "scene": "sc11",
+   "dur": 16,
+   "chars": [
+    "@arjuna",
+    "@kirata_shiva"
+   ],
+   "beat": "action",
+   "shot_type": "action",
+   "panel": "chest_to_chest",
+   "camera": "Medium close, 50mm, slow orbit",
+   "lens_mm": 50,
+   "camera_move": "slow orbit",
+   "action": "They grapple chest to chest; the pressure is so great their bodies smoke like charcoal in fire.",
+   "frame": "Arjuna LEFT and the Kirata RIGHT locked in a clinch, arms around each other; thin smoke rising off their shoulders, 2D ember sparks drifting in the air around them (smoke and embers in the air, never glowing skin), cool dusk light.",
+   "motion": [
+    "0-16s: slow orbit; smoke thickens; Arjuna's feet slide back in the snow."
+   ],
+   "sound": "Strain, breath, a low hiss of smoke.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero, divine or action content: 3D rig in Blender 5.3 / UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "assets": {
+    "built": [
+     "FX-sun_fire"
+    ],
+    "freesound": [
+     "FS-779877",
+     "FS-675887"
+    ],
+    "megascans": [
+     "MS-ecca0e0f",
+     "MS-aa1f7bd0",
+     "MS-c790fa59"
+    ],
+    "polyhaven": [
+     "PO-pine_tree_01"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "4381-4386",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E11-11-06",
+   "scene": "sc11",
+   "dur": 16,
+   "chars": [
+    "@arjuna",
+    "@kirata_shiva"
+   ],
+   "beat": "climax",
+   "shot_type": "action",
+   "panel": "arjuna_falls",
+   "camera": "Wide, 35mm, locked off, then high angle",
+   "lens_mm": 35,
+   "camera_move": "locked off",
+   "action": "The god smites him with full might; Arjuna falls senseless and breathless, like one dead.",
+   "frame": "Wide silhouette against the dusk sky: the Kirata's huge shape, Arjuna's body thrown back and falling; then high angle: Arjuna lying still in the trampled snow, dust settling. No blood, no wound shown.",
+   "motion": [
+    "0-6s: the final blow as silhouette.",
+    "6-10s: he falls.",
+    "10-16s: high angle, stillness, snow dust settles."
+   ],
+   "sound": "One thunderclap, then total silence.",
+   "dialogue": [],
+   "grade": "S",
+   "route": "3d",
+   "route_note": "Hero, divine or action content: 3D rig in Blender 5.3 / UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "assets": {
+    "mixamo": [
+     "MX-Falling_Down_fbx_Falling_Down"
+    ],
+    "freesound": [
+     "FS-792414",
+     "FS-732989"
+    ],
+    "megascans": [
+     "MS-ecca0e0f",
+     "MS-aa1f7bd0",
+     "MS-c790fa59"
+    ],
+    "polyhaven": [
+     "PO-pine_tree_01"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "4386-4392",
+    "verdict": "dramatised"
+   }
+  },
+  {
+   "id": "E11-12-01",
+   "scene": "sc12",
+   "dur": 14,
+   "chars": [
+    "@arjuna"
+   ],
+   "beat": "reaction",
+   "shot_type": "medium",
+   "panel": "waking",
+   "camera": "Medium, 50mm, slow push-in",
+   "lens_mm": 50,
+   "camera_move": "slow push-in",
+   "action": "Arjuna comes back to his senses, rises, and is filled with grief.",
+   "frame": "@arjuna in his penance look (frame note): a wrap of woven grass at the hips, a black deerskin over one shoulder, a staff, lean from fasting, long wet locks with a lightning-gold sheen, moustache kept, the green sash knotted at the waist, now dust-covered and bruised (no blood shown), pushing up from the snow onto one knee, head hanging.",
+   "motion": [
+    "0-7s: he breathes again and rises to one knee.",
+    "7-14s: he looks at his empty hands."
+   ],
+   "sound": "Ragged breath, wind returns softly.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero, divine or action content: 3D rig in Blender 5.3 / UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "assets": {
+    "built": [
+     "CAST-arjuna"
+    ],
+    "mixamo": [
+     "MX-Kneeling_Down_fbx_Kneeling_Down"
+    ],
+    "freesound": [
+     "FS-683845"
+    ],
+    "megascans": [
+     "MS-ecca0e0f",
+     "MS-aa1f7bd0",
+     "MS-c790fa59"
+    ],
+    "polyhaven": [
+     "PO-pine_tree_01"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "4393-4395",
+    "verdict": "dramatised"
+   }
+  },
+  {
+   "id": "E11-12-02",
+   "scene": "sc12",
+   "dur": 18,
+   "chars": [
+    "@arjuna"
+   ],
+   "beat": "setup",
+   "shot_type": "medium",
+   "panel": "shaping_the_clay",
+   "camera": "Medium, 35mm, locked off",
+   "lens_mm": 35,
+   "camera_move": "locked off",
+   "action": "Bowing in his mind to the god of gods, Arjuna shapes an image of him from the riverbank clay.",
+   "frame": "@arjuna in his penance look (frame note): a wrap of woven grass at the hips, a black deerskin over one shoulder, a staff, lean from fasting, long wet locks with a lightning-gold sheen, moustache kept, the green sash knotted at the waist kneeling at the riverbank, shaping a small simple clay image on a flat stone (form kept plain and rounded, not a carved idol). Framed as a medium, hands never in close-up.",
+   "motion": [
+    "0-18s: time-compressed: the clay rises into a small seated shape."
+   ],
+   "sound": "River, wet clay sounds, a soft drone.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero, divine or action content: 3D rig in Blender 5.3 / UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "assets": {
+    "megascans": [
+     "MS-7e4c10dc",
+     "MS-707763cf",
+     "MS-ecca0e0f",
+     "MS-aa1f7bd0",
+     "MS-c790fa59"
+    ],
+    "freesound": [
+     "FS-462618",
+     "FS-473854"
+    ],
+    "polyhaven": [
+     "PO-pine_tree_01"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "4395-4396",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E11-12-03",
+   "scene": "sc12",
+   "dur": 16,
+   "chars": [
+    "@arjuna"
+   ],
+   "beat": "setup",
+   "shot_type": "sacred",
+   "panel": "garland_offered",
+   "camera": "Locked symmetrical medium, 50mm",
+   "lens_mm": 50,
+   "camera_move": "locked off",
+   "action": "He offers a garland of forest flowers to the clay image and worships it.",
+   "frame": "Locked symmetrical frame: the clay image centred on its stone, a garland of white and yellow forest flowers laid over it, @arjuna in his penance look (frame note) bowed low before it with joined palms; one small lamp of light (2D) on the image.",
+   "motion": [
+    "0-8s: he lays the garland.",
+    "8-16s: he bows; the light holds."
+   ],
+   "sound": "Single bell, drone.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero, divine or action content: 3D rig in Blender 5.3 / UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "assets": {
+    "megascans": [
+     "MS-75326828"
+    ],
+    "mixamo": [
+     "MX-Praying_fbx_Praying"
+    ],
+    "freesound": [
+     "FS-868929"
+    ],
+    "india_pack": [
+     "deepam"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "4396-4397",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E11-12-04",
+   "scene": "sc12",
+   "dur": 18,
+   "chars": [
+    "@kirata_shiva"
+   ],
+   "beat": "reveal",
+   "shot_type": "hero_closeup",
+   "panel": "garland_on_the_kirata",
+   "camera": "Close-up, 85mm, slow push-in",
+   "lens_mm": 85,
+   "camera_move": "slow push-in",
+   "action": "Arjuna sees the same garland he offered now hanging from the Kirata's head.",
+   "frame": "@kirata_shiva as the Kirata hunter: a huge stalwart form, weathered bronze-gold skin like a golden tree in low sun, with a satin sheen and no glow, a hunter's dress of hide and leaves, hair bound with a forest vine, a long dark bow and arrows like snakes; no third eye, no trident, no blue throat while disguised. Close-up on his calm face and crown of hair, with the same white and yellow flower garland now resting on it; dusk gold light.",
+   "motion": [
+    "0-6s: rack from Arjuna's blurred foreground to the Kirata.",
+    "6-18s: slow push-in on the garland; the god smiles."
+   ],
+   "sound": "Drone swells, a single conch far off.",
+   "dialogue": [],
+   "grade": "S",
+   "route": "3d",
+   "route_note": "Hero, divine or action content: 3D rig in Blender 5.3 / UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "assets": {
+    "megascans": [
+     "MS-75326828"
+    ],
+    "freesound": [
+     "FS-78974",
+     "FS-473854"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "4397-4399",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E11-12-05",
+   "scene": "sc12",
+   "dur": 19,
+   "chars": [
+    "@arjuna",
+    "@kirata_shiva"
+   ],
+   "beat": "resolution",
+   "shot_type": "sacred",
+   "panel": "at_his_feet",
+   "camera": "Locked wide, 35mm, low angle",
+   "lens_mm": 35,
+   "camera_move": "locked off",
+   "action": "Filled with joy, Arjuna prostrates himself at the feet of the god, who is pleased with him.",
+   "frame": "Locked low wide: the Kirata RIGHT standing tall, garland on his head; Arjuna LEFT stretched full length on the ground at his feet, arms forward. Light begins to rise around the Kirata.",
+   "motion": [
+    "0-9s: Arjuna walks forward and drops to the ground.",
+    "9-19s: the light around the Kirata brightens."
+   ],
+   "sound": "Breath, drone rising.",
+   "dialogue": [],
+   "grade": "S",
+   "route": "3d",
+   "route_note": "Hero, divine or action content: 3D rig in Blender 5.3 / UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "assets": {
+    "built": [
+     "CAST-arjuna",
+     "FX-sacred_ring"
+    ],
+    "mixamo": [
+     "MX-Kneeling_Down_fbx_Kneeling_Down"
+    ],
+    "freesound": [
+     "FS-473854"
+    ],
+    "megascans": [
+     "MS-ecca0e0f",
+     "MS-aa1f7bd0",
+     "MS-c790fa59"
+    ],
+    "polyhaven": [
+     "PO-pine_tree_01"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "4399-4401",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E11-13-01",
+   "scene": "sc13",
+   "dur": 16,
+   "chars": [
+    "@kirata_shiva",
+    "@arjuna"
+   ],
+   "beat": "reveal",
+   "shot_type": "sacred",
+   "panel": "pleased_with_thee",
+   "camera": "Locked symmetrical medium, 50mm",
+   "lens_mm": 50,
+   "camera_move": "locked off",
+   "action": "Hara speaks in a voice like rolling clouds: he is pleased, and will grant Arjuna eyes to see his true form.",
+   "frame": "@kirata_shiva as the Kirata hunter: a huge stalwart form, weathered bronze-gold skin like a golden tree in low sun, with a satin sheen and no glow, a hunter's dress of hide and leaves, hair bound with a forest vine, a long dark bow and arrows like snakes; no third eye, no trident, no blue throat while disguised, garland on his head, standing centred; 2D rings of white-gold light beginning to rise behind him (light around him, never out of his skin); Arjuna small, kneeling LEFT foreground.",
+   "motion": [
+    "0-16s: the god speaks; light pulses with the words."
+   ],
+   "sound": "Voice with a thunder bed.",
+   "dialogue": [
+    {
+     "who": "@kirata_shiva",
+     "line": "O Phalguna, I am pleased with thee. Thy strength and prowess are almost equal to mine.",
+     "lang": "hi",
+     "lines": "4404-4407"
+    },
+    {
+     "who": "@kirata_shiva",
+     "line": "Behold me. I will grant thee eyes to see me.",
+     "lang": "hi",
+     "lines": "4408-4410"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "route_note": "Hero, divine or action content: 3D rig in Blender 5.3 / UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "assets": {
+    "built": [
+     "FX-sacred_ring"
+    ],
+    "freesound": [
+     "FS-653664",
+     "FS-473854"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "4401-4413",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E11-13-02",
+   "scene": "sc13",
+   "dur": 18,
+   "chars": [
+    "@kirata_shiva",
+    "@uma",
+    "@arjuna"
+   ],
+   "beat": "reveal",
+   "shot_type": "sacred",
+   "panel": "mahadeva_revealed",
+   "camera": "Locked symmetrical wide, 35mm, slow push-in",
+   "lens_mm": 35,
+   "camera_move": "slow push-in",
+   "action": "Arjuna beholds Mahadeva in blazing splendour, the wielder of the Pinaka, with Uma.",
+   "frame": "@kirata_shiva in his true form: matted locks, a blue throat, a third eye on the forehead, the Pinaka bow, the trident planted beside him, a white bull emblem, his splendour shown as a white-gold 2D aura behind him, never a glow on his skin; @uma in her own form at his left side: plain silk, a single lotus, calm light. Centred on the snow meadow, concentric rings of white-gold light (2D) behind them; Arjuna LEFT foreground on one knee, head bowed.",
+   "motion": [
+    "0-6s: the hunter's form dissolves upward in light.",
+    "6-14s: Mahadeva and Uma stand revealed.",
+    "14-18s: Arjuna bows his head to the ground."
+   ],
+   "sound": "Conch, a deep choir pad, bells.",
+   "dialogue": [],
+   "grade": "S",
+   "route": "3d",
+   "route_note": "Hero, divine or action content: 3D rig in Blender 5.3 / UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "assets": {
+    "built": [
+     "FX-sacred_ring",
+     "FX-flash"
+    ],
+    "mixamo": [
+     "MX-Kneeling_Idle_fbx_Kneeling_Idle"
+    ],
+    "freesound": [
+     "FS-78974",
+     "FS-553453",
+     "FS-868929"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "4416-4422",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E11-13-03",
+   "scene": "sc13",
+   "dur": 16,
+   "chars": [
+    "@arjuna",
+    "@kirata_shiva"
+   ],
+   "beat": "resolution",
+   "shot_type": "two_shot",
+   "panel": "pardon_me",
+   "camera": "Two-shot, 50mm, slow push-in",
+   "lens_mm": 50,
+   "camera_move": "slow push-in",
+   "action": "Arjuna praises him and begs pardon for the fight; Shiva takes his hands, forgives him, and embraces him.",
+   "frame": "Arjuna LEFT, kneeling, looking up; @kirata_shiva in his true form RIGHT, bending to take both of Arjuna's hands, then drawing him up into an embrace.",
+   "motion": [
+    "0-9s: Arjuna's plea.",
+    "9-16s: Shiva lifts him and clasps him."
+   ],
+   "sound": "Voices, a warm drone.",
+   "dialogue": [
+    {
+     "who": "@arjuna",
+     "line": "It was to obtain a sight of thee that I came to this mountain. Pardon me all I have done.",
+     "lang": "hi",
+     "lines": "4439-4444"
+    },
+    {
+     "who": "@kirata_shiva",
+     "line": "I have pardoned thee.",
+     "lang": "hi",
+     "lines": "4449"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "route_note": "Hero, divine or action content: 3D rig in Blender 5.3 / UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "assets": {
+    "built": [
+     "CAST-arjuna"
+    ],
+    "freesound": [
+     "FS-473854"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "4422-4451",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E11-13-04",
+   "scene": "sc13",
+   "dur": 16,
+   "chars": [
+    "@kirata_shiva",
+    "@arjuna"
+   ],
+   "beat": "twist",
+   "shot_type": "medium",
+   "panel": "thou_wert_nara",
+   "camera": "Medium, 50mm, slow orbit",
+   "lens_mm": 50,
+   "camera_move": "slow orbit",
+   "action": "Shiva tells him he was Nara, friend of Narayana, and gives back the Gandiva and the inexhaustible quivers.",
+   "frame": "@kirata_shiva in his true form holding out Gandiva and the two quivers to Arjuna, who receives them with bowed head; a faint double image (2D) of two ancient ascetics, Nara and Narayana, in the light behind them.",
+   "motion": [
+    "0-8s: Shiva speaks of Nara.",
+    "8-16s: Gandiva passes back into Arjuna's hands."
+   ],
+   "sound": "Drone, a soft chime as the quivers fill with light.",
+   "dialogue": [
+    {
+     "who": "@kirata_shiva",
+     "line": "Thou wert in thy former life Nara, the friend of Narayana.",
+     "lang": "hi",
+     "lines": "4457-4458"
+    },
+    {
+     "who": "@kirata_shiva",
+     "line": "Even this Gandiva is that bow. I snatched it from thee by illusion.",
+     "lang": "hi",
+     "lines": "4464-4466"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero, divine or action content: 3D rig in Blender 5.3 / UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "assets": {
+    "built": [
+     "CAST-arjuna",
+     "FX-lightning_wrap"
+    ],
+    "india_pack": [
+     "bow_gandiva",
+     "quiver"
+    ],
+    "freesound": [
+     "FS-868929"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "4457-4468",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E11-13-05",
+   "scene": "sc13",
+   "dur": 16,
+   "chars": [
+    "@arjuna",
+    "@kirata_shiva"
+   ],
+   "beat": "setup",
+   "shot_type": "hero_closeup",
+   "panel": "the_boon",
+   "camera": "Close-up, 85mm, alternating singles",
+   "lens_mm": 85,
+   "camera_move": "locked off",
+   "action": "Arjuna asks for the Brahmasira to win the war against Karna, Bhishma, Kripa and Drona; Shiva gives the Pashupata, with a warning.",
+   "frame": "Alternating close-ups: Arjuna's face lit white-gold from the god; then @kirata_shiva in his true form with grave eyes, the third eye glowing faintly.",
+   "motion": [
+    "0-8s: Arjuna asks.",
+    "8-16s: Shiva answers, grave."
+   ],
+   "sound": "Drone deepens; low thunder.",
+   "dialogue": [
+    {
+     "who": "@arjuna",
+     "line": "Grant me the Brahmasira, that I may win the war against Karna, Bhishma, Kripa and Drona.",
+     "lang": "hi",
+     "lines": "4477-4484"
+    },
+    {
+     "who": "@kirata_shiva",
+     "line": "I will give thee my favourite weapon, the Pasupata.",
+     "lang": "hi",
+     "lines": "4496-4497"
+    },
+    {
+     "who": "@kirata_shiva",
+     "line": "It must not be hurled without adequate cause, or it may destroy the whole universe.",
+     "lang": "hi",
+     "lines": "4501-4503"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "route_note": "Hero, divine or action content: 3D rig in Blender 5.3 / UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "assets": {
+    "freesound": [
+     "FS-653664",
+     "FS-473854"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "4476-4506",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E11-13-06",
+   "scene": "sc13",
+   "dur": 18,
+   "chars": [
+    "@arjuna",
+    "@kirata_shiva",
+    "@uma"
+   ],
+   "beat": "climax",
+   "shot_type": "sacred",
+   "panel": "pashupata_given",
+   "camera": "Locked symmetrical wide, 24mm, then tilt up",
+   "lens_mm": 24,
+   "camera_move": "tilt up",
+   "action": "Shiva imparts the weapon; the earth trembles, conchs and drums sound, the weapon stands embodied at Arjuna's side; Shiva and Uma rise into the sky.",
+   "frame": "Locked symmetrical wide: Arjuna centred, standing, palms joined; a tall shape of white light with a dark core (2D, no face) forming at his right side; the mountains shaking; Shiva and Uma rising above into the night sky like a setting sun.",
+   "motion": [
+    "0-6s: 'Instruct me!'; the weapon's light enters him.",
+    "6-11s: earth shakes, whirlwinds, the embodied weapon stands.",
+    "11-18s: tilt up: Shiva and Uma rise and fade like the sun setting."
+   ],
+   "sound": "Conchs and drums by thousands, hurricane wind, then silence.",
+   "dialogue": [
+    {
+     "who": "@arjuna",
+     "line": "Instruct me!",
+     "lang": "hi",
+     "lines": "4511"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "route_note": "Hero, divine or action content: 3D rig in Blender 5.3 / UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "assets": {
+    "built": [
+     "FX-lightning",
+     "FX-shockwave",
+     "FX-sacred_ring"
+    ],
+    "planned": [
+     "PLAN-083"
+    ],
+    "freesound": [
+     "FS-78974",
+     "FS-679720",
+     "FS-732989"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "4509-4547",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E11-14-01",
+   "scene": "sc14",
+   "dur": 14,
+   "chars": [],
+   "beat": "reveal",
+   "shot_type": "sky",
+   "panel": "lokapalas_arrive",
+   "camera": "Extreme wide, 24mm, slow pan across the summits",
+   "lens_mm": 24,
+   "camera_move": "slow pan",
+   "action": "The guardians of the world come to the summits: Varuna, Kubera on his car, Yama with the Pitris, Indra on Airavata under a white umbrella.",
+   "frame": "Extreme wide night sky over four snow summits, each crowned with its own light: lapis blue, pure gold, a deep red-gold, and a white blaze with a four-tusked white elephant shape under a white umbrella. Figures not readable.",
+   "motion": [
+    "0-14s: slow pan from summit to summit as each light arrives."
+   ],
+   "sound": "Conch, clouds rolling, a low drum.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "ai",
+   "route_note": "Sky and summits plate: drive Wan 2.2 from our L_Himalaya night render with the four light passes; the Lokapalas and Airavata are 3D and appear in the following 3D shots.",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "assets": {
+    "megascans": [
+     "MS-975dd55b",
+     "MS-6034e934",
+     "MS-aa1f7bd0"
+    ],
+    "polyhaven": [
+     "PO-table_mountain_2_puresky"
+    ],
+    "sketchfab": [
+     "SK-4757c14fec"
+    ],
+    "freesound": [
+     "FS-78974",
+     "FS-242015"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "4554-4582",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E11-14-02",
+   "scene": "sc14",
+   "dur": 16,
+   "chars": [
+    "@yama",
+    "@arjuna"
+   ],
+   "beat": "twist",
+   "shot_type": "hero_closeup",
+   "panel": "yama_prophecy",
+   "camera": "Close-up, 85mm, low angle",
+   "lens_mm": 85,
+   "camera_move": "locked off",
+   "action": "Yama, from the southern summit, tells Arjuna he will slay Karna, a portion of Surya, and gives him his mace weapon.",
+   "frame": "@yama, dark-skinned, crowned, holding his mace, lit red-gold from below, voice deep as clouds; the cut answers on Arjuna's face hearing the name Karna.",
+   "motion": [
+    "0-10s: Yama speaks.",
+    "10-16s: Arjuna's face at the name 'Karna'."
+   ],
+   "sound": "Deep voice, drum heartbeat.",
+   "dialogue": [
+    {
+     "who": "@yama",
+     "line": "Thou shalt also slay Karna of fierce prowess, who is even a portion of my father Surya.",
+     "lang": "hi",
+     "lines": "4597-4599"
+    },
+    {
+     "who": "@yama",
+     "line": "Accept this weapon of mine, the mace that none can baffle.",
+     "lang": "hi",
+     "lines": "4606-4607"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "route_note": "Hero, divine or action content: 3D rig in Blender 5.3 / UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "assets": {
+    "built": [
+     "CAST-arjuna"
+    ],
+    "planned": [
+     "PLAN-020"
+    ],
+    "freesound": [
+     "FS-679720"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "4582-4613",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E11-14-03",
+   "scene": "sc14",
+   "dur": 14,
+   "chars": [
+    "@varuna",
+    "@arjuna"
+   ],
+   "beat": "setup",
+   "shot_type": "medium",
+   "panel": "varuna_nooses",
+   "camera": "Medium, 50mm, slow push-in",
+   "lens_mm": 50,
+   "camera_move": "slow push-in",
+   "action": "Varuna, blue as the clouds, gives him the Varuna nooses.",
+   "frame": "@varuna, dark rain-cloud slate-teal skin (never Krishna's blue), river-white robes, holding coiled water-light nooses (2D); Arjuna RIGHT foreground, palms open to receive.",
+   "motion": [
+    "0-14s: the nooses uncoil like water and wrap Arjuna's wrists, then fade."
+   ],
+   "sound": "Water rush, a chime.",
+   "dialogue": [
+    {
+     "who": "@varuna",
+     "line": "Even if Yama himself be thy foe, with these he will not be able to escape thee.",
+     "lang": "hi",
+     "lines": "4623-4625"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero, divine or action content: 3D rig in Blender 5.3 / UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "assets": {
+    "built": [
+     "CAST-arjuna",
+     "FX-lightning_wrap"
+    ],
+    "freesound": [
+     "FS-588179",
+     "FS-868929"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "4613-4627",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E11-14-04",
+   "scene": "sc14",
+   "dur": 14,
+   "chars": [
+    "@kubera",
+    "@arjuna"
+   ],
+   "beat": "setup",
+   "shot_type": "medium",
+   "panel": "kubera_antardhana",
+   "camera": "Medium, 50mm, slow push-in",
+   "lens_mm": 50,
+   "camera_move": "slow push-in",
+   "action": "Kubera, gold-bodied on his car, gives him the Antardhana, the weapon that sends foes to sleep.",
+   "frame": "@kubera, body like pure gold, seated on a gleaming car among small Yaksha attendants; he holds out a dim violet shimmer of light toward Arjuna.",
+   "motion": [
+    "0-14s: the shimmer passes to Arjuna; the light dims as if into sleep."
+   ],
+   "sound": "Soft bells, a hush.",
+   "dialogue": [
+    {
+     "who": "@kubera",
+     "line": "Take this favourite weapon of mine, Antardhana, capable of sending the foe to sleep.",
+     "lang": "hi",
+     "lines": "4643-4645"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero, divine or action content: 3D rig in Blender 5.3 / UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "assets": {
+    "built": [
+     "CAST-arjuna",
+     "FX-sacred_ring"
+    ],
+    "planned": [
+     "PLAN-105"
+    ],
+    "freesound": [
+     "FS-868929"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "4630-4653",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E11-14-05",
+   "scene": "sc14",
+   "dur": 12,
+   "chars": [
+    "@indra",
+    "@arjuna"
+   ],
+   "beat": "setup",
+   "shot_type": "two_shot",
+   "panel": "matali_will_come",
+   "camera": "Two-shot, 50mm, locked off",
+   "lens_mm": 50,
+   "camera_move": "locked off",
+   "action": "Indra tells Arjuna he must rise to heaven; his own car with Matali will come for him.",
+   "frame": "@indra in his own form: crowned king of the gods, white and gold, the marks of the thunderbolt on his palms, standing before the four-tusked white elephant Airavata (soft focus behind); Arjuna LEFT, Indra RIGHT.",
+   "motion": [
+    "0-12s: Indra speaks, a hand on Arjuna's shoulder."
+   ],
+   "sound": "Kettle-drum thunder under the voice.",
+   "dialogue": [
+    {
+     "who": "@indra",
+     "line": "Thou must ascend to heaven. My own car, with Matali as charioteer, will soon descend.",
+     "lang": "hi",
+     "lines": "4660-4662"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero, divine or action content: 3D rig in Blender 5.3 / UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "assets": {
+    "built": [
+     "CAST-arjuna"
+    ],
+    "sketchfab": [
+     "SK-4757c14fec"
+    ],
+    "freesound": [
+     "FS-679720"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "4654-4663",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E11-14-06",
+   "scene": "sc14",
+   "dur": 10,
+   "chars": [
+    "@arjuna"
+   ],
+   "beat": "resolution",
+   "shot_type": "wide_action",
+   "panel": "worship_the_guardians",
+   "camera": "Wide, 28mm, locked off",
+   "lens_mm": 28,
+   "camera_move": "locked off",
+   "action": "Arjuna worships the guardians with words, water and fruits; they return the honour and vanish.",
+   "frame": "@arjuna in his penance look (frame note) with Gandiva on his shoulder, pouring water from cupped palms toward the four summits; the lights go out one by one.",
+   "motion": [
+    "0-6s: the offering.",
+    "6-10s: four lights wink out."
+   ],
+   "sound": "Wind, a last conch.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "3d",
+   "route_note": "Hero, divine or action content: 3D rig in Blender 5.3 / UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "assets": {
+    "built": [
+     "CAST-arjuna"
+    ],
+    "freesound": [
+     "FS-78974",
+     "FS-683845"
+    ],
+    "megascans": [
+     "MS-975dd55b",
+     "MS-6034e934",
+     "MS-aa1f7bd0"
+    ],
+    "polyhaven": [
+     "PO-table_mountain_2_puresky"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "4666-4678",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E11-15-01",
+   "scene": "sc15",
+   "dur": 15,
+   "chars": [],
+   "beat": "hook",
+   "shot_type": "sky",
+   "panel": "car_divides_the_clouds",
+   "camera": "Extreme wide, 24mm, slow push-in",
+   "lens_mm": 24,
+   "camera_move": "slow push-in",
+   "action": "Indra's car comes dividing the clouds, its rattle like thunder, drawn by golden horses too fast for the eye.",
+   "frame": "Extreme wide dawn sky: clouds parting around a gold car with an emerald-blue flagstaff (Vaijayanta), a blur of golden horses ahead of it; tiny at 6 percent of frame. No text.",
+   "motion": [
+    "0-15s: the car descends in a long curve, clouds tearing behind it."
+   ],
+   "sound": "Cloud roar, chariot rattle, horses.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "ai",
+   "route_note": "Sky plate: drive LTX from our painted cloud plate plus a Blender layout pass; Indra's car, Matali and the horses (PLAN-105 on SM_krk_horse_team) are a 3D render pass composited on top.",
+   "matched_ue5_world": "/Game/Unbuilt/L_Cosmic",
+   "assets": {
+    "planned": [
+     "PLAN-105"
+    ],
+    "polyhaven": [
+     "PO-qwantani_dawn_puresky"
+    ],
+    "built": [
+     "SM_krk_horse_team"
+    ],
+    "freesound": [
+     "FS-262498",
+     "FS-242015"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "4687-4707",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E11-15-02",
+   "scene": "sc15",
+   "dur": 16,
+   "chars": [
+    "@matali",
+    "@arjuna"
+   ],
+   "beat": "setup",
+   "shot_type": "two_shot",
+   "panel": "mount_thou_first",
+   "camera": "Two-shot, 50mm, locked off",
+   "lens_mm": 50,
+   "camera_move": "locked off",
+   "action": "Matali bows and calls him aboard; Arjuna asks Matali to mount first and still the horses.",
+   "frame": "@matali, charioteer decked in gold, RIGHT, stepping down from the gold car; Arjuna LEFT, palms joined, Gandiva on his shoulder.",
+   "motion": [
+    "0-8s: Matali bows and speaks.",
+    "8-16s: Arjuna answers; Matali smiles and mounts."
+   ],
+   "sound": "Horses stamping, harness bells.",
+   "dialogue": [
+    {
+     "who": "@matali",
+     "line": "Sakra himself wishes to see thee. Ascend thou this car without loss of time.",
+     "lang": "hi",
+     "lines": "4712-4713"
+    },
+    {
+     "who": "@arjuna",
+     "line": "Mount thou first. When the horses are still, I will ascend.",
+     "lang": "hi",
+     "lines": "4723-4732"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero, divine or action content: 3D rig in Blender 5.3 / UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Cosmic",
+   "assets": {
+    "built": [
+     "CAST-arjuna",
+     "SM_krk_horse_team"
+    ],
+    "planned": [
+     "PLAN-105"
+    ],
+    "freesound": [
+     "FS-262498"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "4707-4736",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E11-15-03",
+   "scene": "sc15",
+   "dur": 14,
+   "chars": [
+    "@arjuna"
+   ],
+   "beat": "transition",
+   "shot_type": "water",
+   "panel": "ganges_bath",
+   "camera": "Wide, 35mm, slow crane down",
+   "lens_mm": 35,
+   "camera_move": "slow crane down",
+   "action": "Arjuna purifies himself in the Ganges and offers water to the Pitris.",
+   "frame": "Wide of a cold mountain Ganga in dawn light, mist on the water; a small figure waist-deep pouring water from his palms.",
+   "motion": [
+    "0-14s: slow crane down to the water's surface; ripples spread from the figure."
+   ],
+   "sound": "Mountain river.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Water and mist: drive LTX from our river layout render; Arjuna stays a 3D render pass on top.",
+   "matched_ue5_world": "/Game/Unbuilt/L_Cosmic",
+   "assets": {
+    "megascans": [
+     "MS-78199825"
+    ],
+    "freesound": [
+     "FS-588179"
+    ],
+    "india_pack": [
+     "ghat_steps"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "4737-4740",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E11-15-04",
+   "scene": "sc15",
+   "dur": 14,
+   "chars": [
+    "@arjuna"
+   ],
+   "beat": "reaction",
+   "shot_type": "hero_closeup",
+   "panel": "farewell_to_the_mountain",
+   "camera": "Close-up, 85mm, slow pull-back",
+   "lens_mm": 85,
+   "camera_move": "slow pull-back",
+   "action": "Arjuna bids farewell to the king of mountains, like a child leaving his father's lap.",
+   "frame": "@arjuna in his penance look (frame note: grass wrap, black deerskin, lean, green sash at the waist) with Gandiva in hand, two quivers on his back, the golden-hilted sword at his hip. Close-up, wet hair, looking back at the snow peaks with love; dawn gold on his face.",
+   "motion": [
+    "0-10s: he speaks to the mountain.",
+    "10-14s: pull back; he turns to the car."
+   ],
+   "sound": "Wind, a far bird.",
+   "dialogue": [
+    {
+     "who": "@arjuna",
+     "line": "As a child sleeps on the lap of his father, so have I, O king of mountains, sported on thy breast.",
+     "lang": "hi",
+     "lines": "4754-4756"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero, divine or action content: 3D rig in Blender 5.3 / UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Cosmic",
+   "assets": {
+    "built": [
+     "CAST-arjuna"
+    ],
+    "freesound": [
+     "FS-683845"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "4741-4760",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E11-15-05",
+   "scene": "sc15",
+   "dur": 18,
+   "chars": [
+    "@arjuna",
+    "@matali"
+   ],
+   "beat": "transition",
+   "shot_type": "sky",
+   "panel": "stars_are_the_virtuous",
+   "camera": "Extreme wide, 24mm, forward travel",
+   "lens_mm": 24,
+   "camera_move": "forward travel",
+   "action": "The car climbs beyond sun and moon; the stars are the self-lit regions of the virtuous; Airavata stands at the gate.",
+   "frame": "Extreme wide: the gold car tiny on a road of light through a sky with no sun, each star a great glowing lamp-world drifting past; far ahead, a four-tusked white elephant at a gate of light.",
+   "motion": [
+    "0-12s: forward travel past star-worlds.",
+    "12-18s: the elephant at the gate grows in frame."
+   ],
+   "sound": "Celestial music bed, chariot hum.",
+   "dialogue": [
+    {
+     "who": "@matali",
+     "line": "These are virtuous persons whom thou hast seen as stars from the earth.",
+     "lang": "hi",
+     "lines": "4780-4782"
+    }
+   ],
+   "grade": "A",
+   "route": "ai",
+   "route_note": "Sky of star-worlds: drive Wan 2.2 from our L_Cosmic painted star plate and layout render; the car, Arjuna, Matali and Airavata stay 3D on top.",
+   "matched_ue5_world": "/Game/Unbuilt/L_Cosmic",
+   "assets": {
+    "planned": [
+     "PLAN-105",
+     "PLAN-057"
+    ],
+    "sketchfab": [
+     "SK-4757c14fec"
+    ],
+    "built": [
+     "FX-sacred_ring"
+    ],
+    "freesound": [
+     "FS-636898"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "4760-4792",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E11-15-06",
+   "scene": "sc15",
+   "dur": 18,
+   "chars": [
+    "@indra",
+    "@arjuna"
+   ],
+   "beat": "resolution",
+   "shot_type": "sacred",
+   "panel": "on_indras_seat",
+   "camera": "Locked symmetrical wide, 35mm, slow push-in",
+   "lens_mm": 35,
+   "camera_move": "slow push-in",
+   "action": "In Amaravati, Indra embraces his son, seats him on his own seat and smells his head; father and son sit like sun and moon.",
+   "frame": "Locked symmetrical frame in Indra's hall in the Nandana gardens: a white umbrella with a golden staff over a single wide seat; @indra in his own form: crowned king of the gods, white and gold, the marks of the thunderbolt on his palms and Arjuna seated side by side on it, Indra's hand on Arjuna's head; flowering celestial trees left and right; Gandharvas as soft distant shapes. No dancers in close frame.",
+   "motion": [
+    "0-8s: Arjuna bows; Indra raises and embraces him.",
+    "8-14s: Indra seats him at his side and touches his face.",
+    "14-18s: hold: father and son like sun and moon; fade to black."
+   ],
+   "sound": "Conchs and drums, Gandharva song, then fade.",
+   "dialogue": [],
+   "grade": "S",
+   "route": "3d",
+   "route_note": "Hero, divine or action content: 3D rig in Blender 5.3 / UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Cosmic",
+   "assets": {
+    "planned": [
+     "PLAN-057"
+    ],
+    "sketchfab": [
+     "SK-fcf2c29732"
+    ],
+    "india_pack": [
+     "sabha_throne"
+    ],
+    "freesound": [
+     "FS-78974",
+     "FS-34091",
+     "FS-204522"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "4799-4870",
+    "verdict": "canon"
+   }
+  }
+ ]
+}

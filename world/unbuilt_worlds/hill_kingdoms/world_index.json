@@ -1,0 +1,401 @@
+{
+ "world": "HillKingdoms",
+ "piece_count": 21,
+ "placement_count": 3093,
+ "unique_tris": 564168,
+ "placed_tris": 1965920,
+ "pieces": [
+  {
+   "name": "SM_Hill_Terrain",
+   "tris": 497046,
+   "placed": 1,
+   "size_m": [
+    1800.0,
+    2350.0,
+    619.79
+   ],
+   "materials": [
+    "MAT_Grass",
+    "MAT_Ground",
+    "MAT_Lichen",
+    "MAT_Moss",
+    "MAT_Stone"
+   ],
+   "build_s": 0.88
+  },
+  {
+   "name": "SM_Hill_River",
+   "tris": 320,
+   "placed": 1,
+   "size_m": [
+    67.98,
+    2350.0,
+    317.24
+   ],
+   "materials": [
+    "MAT_Water"
+   ],
+   "build_s": 0.0
+  },
+  {
+   "name": "SM_Hill_FarRange",
+   "tris": 42000,
+   "placed": 1,
+   "size_m": [
+    15000.0,
+    1800.0,
+    3390.35
+   ],
+   "materials": [
+    "MAT_Snow"
+   ],
+   "build_s": 0.12
+  },
+  {
+   "name": "SM_Hill_MidRidges",
+   "tris": 5760,
+   "placed": 1,
+   "size_m": [
+    7000.0,
+    900.0,
+    721.55
+   ],
+   "materials": [
+    "MAT_Deodar"
+   ],
+   "build_s": 0.0
+  },
+  {
+   "name": "SM_Hill_House_A",
+   "tris": 912,
+   "placed": 38,
+   "size_m": [
+    9.0,
+    9.17,
+    11.36
+   ],
+   "materials": [
+    "MAT_Enamel",
+    "MAT_Plaster",
+    "MAT_Slate",
+    "MAT_Stone",
+    "MAT_Wood"
+   ],
+   "build_s": 0.0
+  },
+  {
+   "name": "SM_Hill_House_B",
+   "tris": 1060,
+   "placed": 30,
+   "size_m": [
+    11.1,
+    10.3,
+    14.0
+   ],
+   "materials": [
+    "MAT_Enamel",
+    "MAT_Slate",
+    "MAT_Stone",
+    "MAT_Wood"
+   ],
+   "build_s": 0.01
+  },
+  {
+   "name": "SM_Hill_House_C",
+   "tris": 504,
+   "placed": 31,
+   "size_m": [
+    7.5,
+    6.98,
+    11.13
+   ],
+   "materials": [
+    "MAT_Enamel",
+    "MAT_Plaster",
+    "MAT_Slate",
+    "MAT_Stone",
+    "MAT_Wood"
+   ],
+   "build_s": 0.0
+  },
+  {
+   "name": "SM_Hill_House_D",
+   "tris": 604,
+   "placed": 22,
+   "size_m": [
+    10.1,
+    8.6,
+    13.89
+   ],
+   "materials": [
+    "MAT_Enamel",
+    "MAT_Plaster",
+    "MAT_Slate",
+    "MAT_Stone",
+    "MAT_Wood"
+   ],
+   "build_s": 0.0
+  },
+  {
+   "name": "SM_Hill_Temple",
+   "tris": 1520,
+   "placed": 1,
+   "size_m": [
+    15.2,
+    15.4,
+    21.4
+   ],
+   "materials": [
+    "MAT_ClothSaffron",
+    "MAT_Enamel",
+    "MAT_Gold",
+    "MAT_Slate",
+    "MAT_Stone",
+    "MAT_Wood"
+   ],
+   "build_s": 0.01
+  },
+  {
+   "name": "SM_Hill_Fort",
+   "tris": 2124,
+   "placed": 1,
+   "size_m": [
+    68.8,
+    55.6,
+    44.2
+   ],
+   "materials": [
+    "MAT_Enamel",
+    "MAT_Gold",
+    "MAT_Slate",
+    "MAT_Stone",
+    "MAT_Wood"
+   ],
+   "build_s": 0.02
+  },
+  {
+   "name": "SM_Hill_RopeBridge",
+   "tris": 3768,
+   "placed": 1,
+   "size_m": [
+    46.6,
+    4.0,
+    5.57
+   ],
+   "materials": [
+    "MAT_Rope",
+    "MAT_Stone",
+    "MAT_Wood"
+   ],
+   "build_s": 0.06
+  },
+  {
+   "name": "SM_Hill_Deodar_A",
+   "tris": 2504,
+   "placed": 163,
+   "size_m": [
+    18.32,
+    15.87,
+    25.7
+   ],
+   "materials": [
+    "MAT_Bark",
+    "MAT_Deodar"
+   ],
+   "build_s": 0.0
+  },
+  {
+   "name": "SM_Hill_Deodar_B",
+   "tris": 2504,
+   "placed": 154,
+   "size_m": [
+    25.04,
+    21.69,
+    34.1
+   ],
+   "materials": [
+    "MAT_Bark",
+    "MAT_Deodar"
+   ],
+   "build_s": 0.0
+  },
+  {
+   "name": "SM_Hill_Deodar_C",
+   "tris": 2504,
+   "placed": 163,
+   "size_m": [
+    11.99,
+    10.39,
+    18.35
+   ],
+   "materials": [
+    "MAT_Bark",
+    "MAT_Deodar"
+   ],
+   "build_s": 0.0
+  },
+  {
+   "name": "SM_Hill_PineFar",
+   "tris": 40,
+   "placed": 2210,
+   "size_m": [
+    7.02,
+    6.84,
+    16.5
+   ],
+   "materials": [
+    "MAT_Bark",
+    "MAT_Deodar"
+   ],
+   "build_s": 0.0
+  },
+  {
+   "name": "SM_Hill_LanePaving",
+   "tris": 156,
+   "placed": 29,
+   "size_m": [
+    5.33,
+    8.0,
+    0.36
+   ],
+   "materials": [
+    "MAT_Stone"
+   ],
+   "build_s": 0.0
+  },
+  {
+   "name": "SM_Hill_Spout",
+   "tris": 64,
+   "placed": 1,
+   "size_m": [
+    2.4,
+    1.8,
+    2.0
+   ],
+   "materials": [
+    "MAT_Bronze",
+    "MAT_Stone",
+    "MAT_Water"
+   ],
+   "build_s": 0.0
+  },
+  {
+   "name": "SM_Hill_Haystack",
+   "tris": 156,
+   "placed": 23,
+   "size_m": [
+    2.3,
+    2.24,
+    3.6
+   ],
+   "materials": [
+    "MAT_Thatch",
+    "MAT_Wood"
+   ],
+   "build_s": 0.0
+  },
+  {
+   "name": "SM_Hill_Rock",
+   "tris": 80,
+   "placed": 210,
+   "size_m": [
+    2.29,
+    2.2,
+    1.28
+   ],
+   "materials": [
+    "MAT_Stone"
+   ],
+   "build_s": 0.0
+  },
+  {
+   "name": "SM_Hill_Woodstack",
+   "tris": 360,
+   "placed": 3,
+   "size_m": [
+    1.8,
+    1.39,
+    0.85
+   ],
+   "materials": [
+    "MAT_Bark"
+   ],
+   "build_s": 0.0
+  },
+  {
+   "name": "SM_Hill_Bunting",
+   "tris": 182,
+   "placed": 9,
+   "size_m": [
+    9.01,
+    0.02,
+    1.33
+   ],
+   "materials": [
+    "MAT_Blue",
+    "MAT_ClothRed",
+    "MAT_ClothSaffron",
+    "MAT_ClothWhite",
+    "MAT_Rope"
+   ],
+   "build_s": 0.0
+  }
+ ],
+ "counts": {
+  "SM_Hill_Terrain": 1,
+  "SM_Hill_River": 1,
+  "SM_Hill_FarRange": 1,
+  "SM_Hill_MidRidges": 1,
+  "SM_Hill_House_B": 30,
+  "SM_Hill_House_C": 31,
+  "SM_Hill_House_A": 38,
+  "SM_Hill_House_D": 22,
+  "SM_Hill_Bunting": 9,
+  "SM_Hill_Temple": 1,
+  "SM_Hill_LanePaving": 29,
+  "SM_Hill_Spout": 1,
+  "SM_Hill_Woodstack": 3,
+  "SM_Hill_Haystack": 23,
+  "SM_Hill_Fort": 1,
+  "SM_Hill_RopeBridge": 1,
+  "SM_Hill_PineFar": 2210,
+  "SM_Hill_Deodar_B": 154,
+  "SM_Hill_Deodar_A": 163,
+  "SM_Hill_Deodar_C": 163,
+  "SM_Hill_Rock": 210
+ },
+ "renders": [
+  {
+   "shot": "gorge",
+   "file": "renders/Hill_gorge_bridge.jpg",
+   "seconds": 268.9,
+   "samples": 28,
+   "res": [
+    1280,
+    720
+   ]
+  },
+  {
+   "shot": "valley",
+   "file": "renders/Hill_valley_wide.jpg",
+   "seconds": 211.7,
+   "samples": 28,
+   "res": [
+    1280,
+    720
+   ]
+  },
+  {
+   "shot": "lane",
+   "file": "renders/Hill_village_lane.jpg",
+   "seconds": 333.2,
+   "samples": 28,
+   "res": [
+    1280,
+    720
+   ]
+  }
+ ],
+ "build_s": 1.2,
+ "notes": "Himalayan foothill realm (Trigarta) blockout"
+}

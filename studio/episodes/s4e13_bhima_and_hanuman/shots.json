@@ -1,0 +1,3817 @@
+{
+ "episode": "s4e13_bhima_and_hanuman",
+ "season": 4,
+ "ep": 13,
+ "title": "Bhima and Hanuman",
+ "runtime_s": 1200,
+ "aspect": "16:9 with 9:16 safe centre band",
+ "source": "Ganguli, Vana Parva (mahabharat-research/source/B03-vana.txt) lines 15225-16486 (B03C145-B03C153) and 27993-28819 (B03C262-B03C270)",
+ "location": "High Himalaya: the Badari hermitage, the slopes of Gandhamadana, a golden plantain grove and Kuvera's lotus lake; then the Kamyaka forest hermitage and road; then the Ganga where it leaves the hills. Vedic-era material culture: leaf huts, fire altars, wooden chariots without stirrups, bows, maces, deer-skin and cotton.",
+ "route_status": "proposed 2026-12-11 by Claude; sai approves (Decision A: AI only for wides, crowds, sky, water)",
+ "scenes": [
+  {
+   "id": "sc01",
+   "title": "The Wind's Gift",
+   "dur_s": 70,
+   "lines": "15225-15249",
+   "verdict": "canon",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "world_code": "HIM",
+   "location": "The Badari (Visala jujube) hermitage of Nara and Narayana below Gandhamadana: leaf huts, a sacred fire, a cold river, snow peaks above pine forest",
+   "screen_direction": "Draupadi LEFT facing right; Bhima RIGHT; the wind and the lotus come from the north-east, frame RIGHT to LEFT"
+  },
+  {
+   "id": "sc02",
+   "title": "Up Gandhamadana",
+   "dur_s": 75,
+   "lines": "15253-15326, 15769-15832",
+   "verdict": "canon + dramatised",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "world_code": "HIM",
+   "location": "The slopes of Gandhamadana: black rock, flowering trees of every season, mineral-streaked cliffs, cascades, a wide lake fringed with golden plantain",
+   "screen_direction": "Bhima always climbs LEFT to RIGHT, facing the wind; beasts flee toward camera or out of frame RIGHT"
+  },
+  {
+   "id": "sc03",
+   "title": "The Old Monkey on the Path",
+   "dur_s": 85,
+   "lines": "15816-15883",
+   "verdict": "canon",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "world_code": "HIM",
+   "location": "A narrow path through a golden plantain grove on an elevated rocky base, the way to heaven",
+   "screen_direction": "Bhima LEFT facing right; Hanuman lies across the path on the RIGHT, head toward frame right, tail stretched across the path toward Bhima"
+  },
+  {
+   "id": "sc04",
+   "title": "Who Are You?",
+   "dur_s": 70,
+   "lines": "15889-15921",
+   "verdict": "canon",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "world_code": "HIM",
+   "location": "The plantain grove path, same set as sc03, light now slightly higher",
+   "screen_direction": "Bhima LEFT facing right; Hanuman RIGHT. Hold the line"
+  },
+  {
+   "id": "sc05",
+   "title": "The Tail",
+   "dur_s": 95,
+   "lines": "15924-15948",
+   "verdict": "canon",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "world_code": "HIM",
+   "location": "The plantain grove path; the tail lies across the path like a fallen banner pole",
+   "screen_direction": "Bhima LEFT facing right, bending over the tail; Hanuman RIGHT, reclining"
+  },
+  {
+   "id": "sc06",
+   "title": "Son of the Wind",
+   "dur_s": 80,
+   "lines": "15948-16018",
+   "verdict": "canon + dramatised",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "world_code": "HIM",
+   "location": "The plantain grove path; the Ramayana memories play as painted cards over Hanuman's words",
+   "screen_direction": "Bhima LEFT, now kneeling with joined hands; Hanuman RIGHT, sitting up"
+  },
+  {
+   "id": "sc07",
+   "title": "The Four Ages",
+   "dur_s": 70,
+   "lines": "16022-16129",
+   "verdict": "dramatised",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "world_code": "HIM",
+   "location": "The plantain grove, late morning; the four ages as painted light on the mountain behind them",
+   "screen_direction": "Bhima LEFT; Hanuman RIGHT"
+  },
+  {
+   "id": "sc08",
+   "title": "The Form That Leapt the Sea",
+   "dur_s": 90,
+   "lines": "16132-16192",
+   "verdict": "canon",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "world_code": "HIM",
+   "location": "The plantain grove; Hanuman grows until he covers the grove and stands as high as the Vindhya",
+   "screen_direction": "Bhima LEFT looking up and right; giant Hanuman fills frame RIGHT; sun behind Hanuman"
+  },
+  {
+   "id": "sc09",
+   "title": "The Banner Promise",
+   "dur_s": 80,
+   "lines": "16276-16318",
+   "verdict": "canon",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "world_code": "HIM",
+   "location": "The plantain grove path, early afternoon; the path onward opens toward the lotus river",
+   "screen_direction": "Bhima LEFT; Hanuman RIGHT; Hanuman points the way onward to frame RIGHT"
+  },
+  {
+   "id": "sc10",
+   "title": "The Lake of Kuvera",
+   "dur_s": 85,
+   "lines": "16345-16486",
+   "verdict": "canon",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "world_code": "HIM",
+   "location": "Kuvera's lotus lake near the Kailasa cliff: Saugandhika lotuses on lapis stalks, swans, a cascade from the cliff, armed Krodhavasha guards",
+   "screen_direction": "Bhima LEFT facing right; the Krodhavasha guards RIGHT facing left; Kailasa cliff behind the guards"
+  },
+  {
+   "id": "sc11",
+   "title": "The Stranger at the Door",
+   "dur_s": 75,
+   "lines": "27993-28105",
+   "verdict": "canon",
+   "matched_ue5_world": "/Game/ForestRuins/L_ForestRuins",
+   "world_code": "KMY",
+   "location": "The Pandava hermitage in the Kamyaka forest: leaf huts, a kadamba tree at the threshold, the sacred fire; a royal train halted on the forest road",
+   "screen_direction": "Draupadi LEFT at the threshold facing right; Kotika and the Sindhu train RIGHT facing left"
+  },
+  {
+   "id": "sc12",
+   "title": "Be On Thy Guard",
+   "dur_s": 90,
+   "lines": "28130-28274",
+   "verdict": "canon",
+   "matched_ue5_world": "/Game/ForestRuins/L_ForestRuins",
+   "world_code": "KMY",
+   "location": "The Kamyaka hermitage threshold and the forest road where Jayadratha's chariot waits",
+   "screen_direction": "Draupadi LEFT facing right; Jayadratha RIGHT facing left; his chariot waits frame RIGHT, so the abduction moves LEFT to RIGHT"
+  },
+  {
+   "id": "sc13",
+   "title": "The Chase",
+   "dur_s": 80,
+   "lines": "28297-28578",
+   "verdict": "dramatised",
+   "matched_ue5_world": "/Game/ForestRuins/L_ForestRuins",
+   "world_code": "KMY",
+   "location": "The Kamyaka forest road and a clearing where the Sindhu host is overtaken",
+   "screen_direction": "Pandavas LEFT charging right; the Sindhu and Sauvira host RIGHT facing left, fleeing out RIGHT"
+  },
+  {
+   "id": "sc14",
+   "title": "Five Tufts",
+   "dur_s": 85,
+   "lines": "28592-28677",
+   "verdict": "canon",
+   "matched_ue5_world": "/Game/ForestRuins/L_ForestRuins",
+   "world_code": "KMY",
+   "location": "The forest track two miles beyond the battle, then the Kamyaka hermitage with Markandeya and the sages",
+   "screen_direction": "Bhima and Arjuna LEFT; Jayadratha flees RIGHT. At the hermitage Yudhishthira sits CENTRE, Jayadratha brought in from frame RIGHT"
+  },
+  {
+   "id": "sc15",
+   "title": "One Day",
+   "dur_s": 70,
+   "lines": "28676-28819",
+   "verdict": "canon",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "world_code": "GNG",
+   "location": "Where the Ganga leaves the mountains for the plains: wide stony riverbed, cold green water, a penance stone",
+   "screen_direction": "Jayadratha LEFT foreground facing right; Shiva appears CENTRE-RIGHT in a locked symmetrical sacred frame with Uma beside him"
+  }
+ ],
+ "shots": [
+  {
+   "id": "E13-01-01",
+   "scene": "sc01",
+   "dur": 16,
+   "chars": [],
+   "beat": "hook",
+   "shot_type": "establishing_wide",
+   "panel": "badari_dawn",
+   "camera": "Extreme wide, 24mm, slow push-in",
+   "lens_mm": 24,
+   "camera_move": "slow push-in",
+   "action": "Dawn over the Badari hermitage below Gandhamadana; a north-east wind starts to move the jujube leaves.",
+   "frame": "Snow peaks lit gold above a dark pine valley; a cluster of leaf huts and a thin line of sacred-fire smoke by a cold river; one great jujube tree. No figures larger than a thumbnail.",
+   "motion": [
+    "0-8s: slow push-in, mist lifting off the river.",
+    "8-16s: the smoke line bends to the left as the wind rises; leaves turn silver."
+   ],
+   "sound": "Cold river, dawn birds, a rising wind from the right.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Establishing wide of land and sky only. Drive from our Blender/UE5.8 layout render of L_Himalaya (depth + first frame); the huts and the fire stay 3D and are composited on top.",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "assets": {
+    "megascans": [
+     "MS-9253e224",
+     "MS-3a67a52f",
+     "MS-61170d24"
+    ],
+    "freesound": [
+     "FS-711106",
+     "FS-588179"
+    ],
+    "polyhaven": [
+     "PO-table_mountain_1_puresky"
+    ],
+    "india_pack": [
+     "thatched_hut",
+     "havan_kund"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "15087-15090, 15225-15227",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E13-01-02",
+   "scene": "sc01",
+   "dur": 14,
+   "chars": [],
+   "beat": "accident",
+   "shot_type": "sky",
+   "panel": "lotus_on_the_wind",
+   "camera": "Wide to medium, 35mm, tracking the falling flower",
+   "lens_mm": 35,
+   "camera_move": "track down",
+   "action": "A single thousand-petalled lotus, bright as the sun, is carried down on the wind and laid on the ground.",
+   "frame": "Pale morning sky; a golden lotus of a thousand petals tumbling slowly on the wind, glowing softly against blue shadow.",
+   "motion": [
+    "0-8s: the lotus drifts down from frame right, turning.",
+    "8-14s: it settles on the grass by the hut; one petal lifts and falls."
+   ],
+   "sound": "Wind gust, then a soft bell tone as it lands.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "ai",
+   "route_note": "Sky plate and wind particles from our locked key frame; the lotus itself is a 3D hero prop (UE-Fab_Lotus_Golden_Urli as base) rendered on top, never generated.",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "assets": {
+    "freesound": [
+     "FS-726317",
+     "FS-436421"
+    ],
+    "polyhaven": [
+     "PO-table_mountain_1_puresky"
+    ],
+    "built": [
+     "UE-Fab_Lotus_Golden_Urli",
+     "FX-sacred_ring"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "15227-15231",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E13-01-03",
+   "scene": "sc01",
+   "dur": 14,
+   "chars": [
+    "@draupadi"
+   ],
+   "beat": "setup",
+   "shot_type": "hero_closeup",
+   "panel": "draupadi_finds_lotus",
+   "camera": "Medium close-up, 85mm, locked off",
+   "lens_mm": 85,
+   "camera_move": "locked off",
+   "action": "@draupadi finds the lotus, breathes its scent and smiles for the first time in the exile.",
+   "frame": "@draupadi kneeling by the leaf hut in her exile bark cloth and deer-skin, hair loose, the glowing lotus in both hands below her face, warm gold key from the right, cool blue fill.",
+   "motion": [
+    "0-6s: she lifts the lotus toward her face.",
+    "6-14s: her eyes close; the smallest smile."
+   ],
+   "sound": "Wind settles; a single kokila call.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero, dialogue, action or sacred shot: 3D rig, Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "assets": {
+    "freesound": [
+     "FS-427769"
+    ],
+    "mixamo": [
+     "MX-Kneeling_Idle_fbx_Kneeling_Idle"
+    ],
+    "built": [
+     "UE-Fab_Lotus_Golden_Urli"
+    ],
+    "india_pack": [
+     "thatched_hut"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "15229-15233",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E13-01-04",
+   "scene": "sc01",
+   "dur": 14,
+   "chars": [
+    "@draupadi",
+    "@bhima"
+   ],
+   "beat": "setup",
+   "shot_type": "two_shot",
+   "panel": "bring_me_more",
+   "camera": "Two-shot, 50mm, slow push",
+   "lens_mm": 50,
+   "camera_move": "slow push-in",
+   "action": "@draupadi asks @bhima to bring many more of these flowers for their hermitage in the Kamyaka.",
+   "frame": "@draupadi LEFT holding the lotus out toward @bhima RIGHT, who stands huge and bare-chested with bow and quiver, by the hut.",
+   "motion": [
+    "0-7s: she speaks, offering the flower toward him.",
+    "7-14s: he looks past her toward the north-east wind."
+   ],
+   "sound": "Soft drone enters; wind in the jujube.",
+   "dialogue": [
+    {
+     "who": "@draupadi",
+     "line": "Bhima, this one is for Yudhishthira. Bring me many more of them.",
+     "lang": "hi",
+     "lines": "15233-15241"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero, dialogue, action or sacred shot: 3D rig, Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "assets": {
+    "freesound": [
+     "FS-711106"
+    ],
+    "mixamo": [
+     "MX-Talking_fbx_Talking"
+    ],
+    "built": [
+     "CAST-bhima",
+     "SM_krk_great_bow"
+    ],
+    "india_pack": [
+     "quiver"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "15233-15241",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E13-01-05",
+   "scene": "sc01",
+   "dur": 12,
+   "chars": [
+    "@bhima"
+   ],
+   "beat": "transition",
+   "shot_type": "medium",
+   "panel": "bhima_faces_the_wind",
+   "camera": "Medium, 35mm, low angle, orbit left to right",
+   "lens_mm": 35,
+   "camera_move": "orbit",
+   "action": "@bhima takes his gold-backed bow and snake-like arrows and sets off into the wind, toward where the flower came from.",
+   "frame": "@bhima from a low angle, shouldering the bow inlaid with gold, the wind pushing his hair back, peaks behind him.",
+   "motion": [
+    "0-6s: he slings the quiver and turns into the wind.",
+    "6-12s: he strides out of frame right, the camera holding on the bending grass."
+   ],
+   "sound": "Footsteps on cold earth, wind rising, low drum pulse.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "3d",
+   "route_note": "Hero, dialogue, action or sacred shot: 3D rig, Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "assets": {
+    "freesound": [
+     "FS-252802",
+     "FS-632099"
+    ],
+    "mixamo": [
+     "MX-Pro_Longbow_Pack_zip_standing_equip_bow"
+    ],
+    "built": [
+     "CAST-bhima",
+     "SM_krk_great_bow"
+    ],
+    "india_pack": [
+     "quiver"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "15243-15249",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E13-02-01",
+   "scene": "sc02",
+   "dur": 16,
+   "chars": [
+    "@bhima"
+   ],
+   "beat": "setup",
+   "shot_type": "establishing_wide",
+   "panel": "gandhamadana_slopes",
+   "camera": "Extreme wide, 24mm, crane up",
+   "lens_mm": 24,
+   "camera_move": "crane up",
+   "action": "A tiny @bhima climbs the vast flowering slopes of Gandhamadana, mineral streaks on black rock, cascades like pearl necklaces.",
+   "frame": "Painted mountain wall in red, black and white mineral streaks, flowering trees of every season, waterfalls, clouds at its sides like wings; one small figure on a ledge.",
+   "motion": [
+    "0-8s: crane up the cliff face past a cascade.",
+    "8-16s: reveal the tiny climbing figure and the peak above."
+   ],
+   "sound": "Waterfall bed, bees and kokilas, distant wind.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Mountain and sky wide only, driven from our L_Himalaya layout render; Bhima is a 3D render composited on top at small scale.",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "assets": {
+    "megascans": [
+     "MS-975dd55b",
+     "MS-9253e224",
+     "MS-0bce5364"
+    ],
+    "freesound": [
+     "FS-463265",
+     "FS-427769"
+    ],
+    "polyhaven": [
+     "PO-table_mountain_1_puresky"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "15253-15283",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E13-02-02",
+   "scene": "sc02",
+   "dur": 14,
+   "chars": [
+    "@bhima"
+   ],
+   "beat": "action",
+   "shot_type": "action",
+   "panel": "beasts_scatter",
+   "camera": "Tracking, 35mm, handheld energy",
+   "lens_mm": 35,
+   "camera_move": "tracking",
+   "action": "@bhima tears through creepers and uproots trees as he climbs; deer stare unafraid with grass in their mouths, then herds flee at his roar.",
+   "frame": "@bhima mid-stride shoving aside a curtain of creepers, a broken sapling at his feet; two deer in the foreground watching calmly.",
+   "motion": [
+    "0-5s: creepers part around him.",
+    "5-9s: he roars; birds burst from the trees.",
+    "9-14s: deer, buffalo and elephants run out of frame right."
+   ],
+   "sound": "Bhima's roar layered with thunder, wingbeats, running hooves.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero, dialogue, action or sacred shot: 3D rig, Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "assets": {
+    "sketchfab": [
+     "SK-c1f3b6c6ba",
+     "SK-b84c5473df"
+    ],
+    "freesound": [
+     "FS-376828",
+     "FS-52249"
+    ],
+    "mixamo": [
+     "MX-Magic_Locomotion_Pack_zip_Standing_Sprin"
+    ],
+    "planned": [
+     "PLAN-024"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "15284-15326",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E13-02-03",
+   "scene": "sc02",
+   "dur": 15,
+   "chars": [
+    "@bhima"
+   ],
+   "beat": "action",
+   "shot_type": "wide_action",
+   "panel": "lion_and_elephant",
+   "camera": "Wide action, 28mm, whip pan",
+   "lens_mm": 28,
+   "camera_move": "whip pan",
+   "action": "Maddened elephants and lions rush him; @bhima fights them with his bare hands, striking one beast against another, and they flee howling.",
+   "frame": "Dust and leaves in gold light; @bhima braced LEFT, a lion leaping from the RIGHT, an elephant's silhouette behind it.",
+   "motion": [
+    "0-6s: the lion leaps; whip pan.",
+    "6-11s: @bhima catches and throws it aside (impact frame, no wound).",
+    "11-15s: the beasts scatter howling into the trees."
+   ],
+   "sound": "Lion growls and elephant, a hard impact, then flight.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero, dialogue, action or sacred shot: 3D rig, Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "assets": {
+    "sketchfab": [
+     "SK-84d56e6cfc",
+     "SK-b84c5473df"
+    ],
+    "freesound": [
+     "FS-675436",
+     "FS-718749"
+    ],
+    "built": [
+     "FX-impact_card",
+     "FX-dust_burst"
+    ],
+    "planned": [
+     "PLAN-024"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "15772-15784",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E13-02-04",
+   "scene": "sc02",
+   "dur": 16,
+   "chars": [
+    "@bhima"
+   ],
+   "beat": "setup",
+   "shot_type": "water",
+   "panel": "lake_bath",
+   "camera": "Wide, 28mm, slow drift over water",
+   "lens_mm": 28,
+   "camera_move": "slow drift",
+   "action": "@bhima finds a vast lake fanned by golden plantain trees and plunges in to bathe like an elephant at play.",
+   "frame": "A fathomless blue lake ringed by golden plantain trees swaying in the breeze; water fowl rising on wet wings; a splash ring where he dived.",
+   "motion": [
+    "0-8s: water fowl lift off the surface.",
+    "8-16s: @bhima surfaces, shaking water from his hair."
+   ],
+   "sound": "Wingbeats, water splash, plantain leaves rustling.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Water and shoreline plate driven from our L_Himalaya lake render; Bhima surfacing is a 3D render with sim water on top.",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "assets": {
+    "megascans": [
+     "MS-8eed0e35",
+     "MS-65df339a"
+    ],
+    "sketchfab": [
+     "SK-b856c4f123"
+    ],
+    "freesound": [
+     "FS-261010",
+     "FS-588179"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "15796-15806",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E13-02-05",
+   "scene": "sc02",
+   "dur": 14,
+   "chars": [
+    "@bhima"
+   ],
+   "beat": "twist",
+   "shot_type": "hero_closeup",
+   "panel": "the_conch",
+   "camera": "Close-up, 50mm, locked, then a slow push",
+   "lens_mm": 50,
+   "camera_move": "slow push-in",
+   "action": "@bhima blows his loud-voiced conch and strikes his arms; the caves roar back, lions howl, and somewhere a tail lashes like thunder.",
+   "frame": "@bhima wet from the lake, conch at his lips, cheeks full, eyes up to the peaks; water drops lit gold.",
+   "motion": [
+    "0-6s: conch blast.",
+    "6-10s: he slaps his arms; dust leaps off his skin.",
+    "10-14s: an answering thunder rolls down the mountain from frame right."
+   ],
+   "sound": "Conch, arm slaps, the mountain's echo, then an unexplained deep thunder.",
+   "dialogue": [],
+   "grade": "S",
+   "route": "3d",
+   "route_note": "Hero, dialogue, action or sacred shot: 3D rig, Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "assets": {
+    "freesound": [
+     "FS-78974",
+     "FS-151201"
+    ],
+    "built": [
+     "CAST-bhima",
+     "SM_krk_conch"
+    ],
+    "india_pack": [
+     "shankha"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "15806-15832",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E13-03-01",
+   "scene": "sc03",
+   "dur": 18,
+   "chars": [
+    "@hanuman"
+   ],
+   "beat": "hook",
+   "shot_type": "establishing_wide",
+   "panel": "plantain_grove",
+   "camera": "Extreme wide, 24mm, slow push-in",
+   "lens_mm": 24,
+   "camera_move": "slow push-in",
+   "action": "A golden plantain grove spreading over the slope on a raised rock base, a narrow path running through it toward the peaks.",
+   "frame": "Golden plantain trees tall as palms, a narrow path between them, a rocky shelf; far up, the white peaks of the path to heaven. A coppery shape lies across the path, too small to read.",
+   "motion": [
+    "0-10s: slow push along the path.",
+    "10-18s: the plantain leaves sway; the path is blocked by something lying across it."
+   ],
+   "sound": "Wind in big leaves, distant thunder dying, bees.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Grove and sky wide from our L_Himalaya layout render; Hanuman stays a 3D render on top (only his silhouette reads here).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "assets": {
+    "megascans": [
+     "MS-65df339a",
+     "MS-a14792bb",
+     "MS-3a67a52f"
+    ],
+    "freesound": [
+     "FS-711106",
+     "FS-737513"
+    ],
+    "polyhaven": [
+     "PO-table_mountain_1_puresky"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "15784-15786, 15819-15824",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E13-03-02",
+   "scene": "sc03",
+   "dur": 16,
+   "chars": [
+    "@hanuman"
+   ],
+   "beat": "setup",
+   "shot_type": "sacred",
+   "panel": "hanuman_lies_down",
+   "camera": "Medium wide, 35mm, locked off",
+   "lens_mm": 35,
+   "camera_move": "locked off",
+   "action": "@hanuman, knowing Bhima is his brother, lies down across the narrow path to keep him from the road of the gods; he yawns and lashes his tail.",
+   "frame": "@hanuman reclining across the path among golden plantains, coppery fur lit like a fire by warm rim light and the plantains' reflected gold (no glow on fur or skin), tail raised like Indra's banner pole; red ears, white teeth, a mane like a heap of asoka flowers.",
+   "motion": [
+    "0-6s: he settles across the path.",
+    "6-12s: a huge yawn.",
+    "12-16s: the tail lashes once; rock dust falls from the cliff behind."
+   ],
+   "sound": "Tail crack like thunder, rock trickle, caves echoing like a lowing cow.",
+   "dialogue": [],
+   "grade": "S",
+   "route": "3d",
+   "route_note": "Hero, dialogue, action or sacred shot: 3D rig, Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "assets": {
+    "megascans": [
+     "MS-65df339a",
+     "MS-a14792bb"
+    ],
+    "freesound": [
+     "FS-151201"
+    ],
+    "mixamo": [
+     "MX-Sitting_Idle_fbx_Sitting_Idle"
+    ],
+    "built": [
+     "CAST-hanuman"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "15816-15832",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E13-03-03",
+   "scene": "sc03",
+   "dur": 15,
+   "chars": [
+    "@bhima"
+   ],
+   "beat": "reaction",
+   "shot_type": "medium",
+   "panel": "bhima_hears",
+   "camera": "Medium, 50mm, push through leaves",
+   "lens_mm": 50,
+   "camera_move": "push-in",
+   "action": "@bhima hears the sounds, the hair of his body rises, and he pushes through the plantain wood toward them.",
+   "frame": "@bhima between plantain trunks, head turned to frame right, goosebumps on his arms in raking light.",
+   "motion": [
+    "0-7s: he stops, listening.",
+    "7-15s: he parts two great leaves and walks on."
+   ],
+   "sound": "Leaf rustle, his breath, the tail sound again, closer.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "3d",
+   "route_note": "Hero, dialogue, action or sacred shot: 3D rig, Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "assets": {
+    "megascans": [
+     "MS-65df339a",
+     "MS-a14792bb"
+    ],
+    "freesound": [
+     "FS-620338"
+    ],
+    "mixamo": [
+     "MX-Pro_Melee_Axe_Pack_zip_unarmed_walk_forw"
+    ],
+    "built": [
+     "CAST-bhima"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "15835-15838",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E13-03-04",
+   "scene": "sc03",
+   "dur": 18,
+   "chars": [
+    "@bhima",
+    "@hanuman"
+   ],
+   "beat": "setup",
+   "shot_type": "two_shot",
+   "panel": "the_shout",
+   "camera": "Wide two-shot, 28mm, locked",
+   "lens_mm": 28,
+   "camera_move": "locked off",
+   "action": "@bhima finds the old monkey lying like a Himalaya across the path and gives a thunderous shout; @hanuman barely opens his reddened eyes.",
+   "frame": "@bhima LEFT standing tall with bow; @hanuman RIGHT lying across the path, half-lidded eyes, unbothered; plantains framing both.",
+   "motion": [
+    "0-6s: @bhima strides in.",
+    "6-11s: his shout; birds flee.",
+    "11-18s: @hanuman's eyes open a slit, look at him with disregard, and he smiles."
+   ],
+   "sound": "Shout, birds, then silence and a faint smile sound (breath).",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero, dialogue, action or sacred shot: 3D rig, Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "assets": {
+    "freesound": [
+     "FS-621337",
+     "FS-427769"
+    ],
+    "mixamo": [
+     "MX-Yelling_fbx_Yelling"
+    ],
+    "built": [
+     "CAST-bhima",
+     "CAST-hanuman"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "15852-15861",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E13-03-05",
+   "scene": "sc03",
+   "dur": 18,
+   "chars": [
+    "@hanuman"
+   ],
+   "beat": "twist",
+   "shot_type": "hero_closeup",
+   "panel": "show_kindness",
+   "camera": "Close-up, 85mm, locked off",
+   "lens_mm": 85,
+   "camera_move": "locked off",
+   "action": "@hanuman, smiling, asks why Bhima woke a sick old monkey, tells him to show kindness to creatures, and warns him the path ahead is for the gods alone.",
+   "frame": "@hanuman's coppery face in close-up, moon-bright head, small lips, mane of asoka-red hair, eyes heavy, a gentle half smile.",
+   "motion": [
+    "0-9s: he speaks slowly, eyes half closed.",
+    "9-18s: he lifts one hand toward the peaks: no further."
+   ],
+   "sound": "Low tanpura drone; grove hush.",
+   "dialogue": [
+    {
+     "who": "@hanuman",
+     "line": "Ill as I am, I was sleeping sweetly. Why hast thou awakened me?",
+     "lang": "hi",
+     "lines": "15862-15863"
+    },
+    {
+     "who": "@hanuman",
+     "line": "This is the path of the celestials. Thou canst not proceed further.",
+     "lang": "hi",
+     "lines": "15876-15879"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "route_note": "Hero, dialogue, action or sacred shot: 3D rig, Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "assets": {
+    "freesound": [
+     "FS-553453"
+    ],
+    "mixamo": [
+     "MX-Sitting_Talking_fbx_Sitting_Talking"
+    ],
+    "built": [
+     "CAST-hanuman"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "15862-15883",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E13-04-01",
+   "scene": "sc04",
+   "dur": 16,
+   "chars": [
+    "@bhima"
+   ],
+   "beat": "setup",
+   "shot_type": "medium",
+   "panel": "i_am_bhimasena",
+   "camera": "Medium, 50mm, low angle",
+   "lens_mm": 50,
+   "camera_move": "locked off",
+   "action": "@bhima names himself: a Kshatriya of the Kuru race, son of Kunti and Pandu, and offspring of the Wind god.",
+   "frame": "@bhima LEFT in medium from slightly low, chest out, bow grounded, light behind him.",
+   "motion": [
+    "0-8s: he speaks with pride.",
+    "8-16s: he plants the bow end on the rock."
+   ],
+   "sound": "Wind gust under his words.",
+   "dialogue": [
+    {
+     "who": "@bhima",
+     "line": "I am a son of Pandu, born of Kunti, the offspring of the wind god. I am Bhimasena.",
+     "lang": "hi",
+     "lines": "15893-15896"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero, dialogue, action or sacred shot: 3D rig, Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "assets": {
+    "freesound": [
+     "FS-711106"
+    ],
+    "mixamo": [
+     "MX-Gestures_Pack_Basic_zip_being_cocky"
+    ],
+    "built": [
+     "CAST-bhima",
+     "SM_krk_great_bow"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "15889-15896",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E13-04-02",
+   "scene": "sc04",
+   "dur": 14,
+   "chars": [
+    "@hanuman"
+   ],
+   "beat": "reaction",
+   "shot_type": "hero_closeup",
+   "panel": "son_of_wind_smiles",
+   "camera": "Close-up, 85mm, locked off",
+   "lens_mm": 85,
+   "camera_move": "locked off",
+   "action": "@hanuman smiles: one son of the Wind looking at another. He refuses to move: if Bhima must go, let him leap over.",
+   "frame": "@hanuman RIGHT in close-up, a slow knowing smile, light wind lifting his mane.",
+   "motion": [
+    "0-6s: the smile.",
+    "6-14s: he speaks without lifting his head."
+   ],
+   "sound": "A single breath of wind through the grove.",
+   "dialogue": [
+    {
+     "who": "@hanuman",
+     "line": "I have no strength to rise. If go thou must, go by overleaping me.",
+     "lang": "hi",
+     "lines": "15903-15904"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero, dialogue, action or sacred shot: 3D rig, Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "assets": {
+    "freesound": [
+     "FS-726317"
+    ],
+    "mixamo": [
+     "MX-Sitting_Talking_fbx_Sitting_Talking"
+    ],
+    "built": [
+     "CAST-hanuman"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "15896-15904",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E13-04-03",
+   "scene": "sc04",
+   "dur": 16,
+   "chars": [
+    "@bhima",
+    "@hanuman"
+   ],
+   "beat": "twist",
+   "shot_type": "over_shoulder",
+   "panel": "will_not_overleap",
+   "camera": "Over-shoulder from behind Hanuman, 50mm",
+   "lens_mm": 50,
+   "camera_move": "locked off",
+   "action": "@bhima refuses to leap over him: the Supreme Soul lives in every body, so he will not step over a living being.",
+   "frame": "Over @hanuman's coppery shoulder RIGHT, @bhima LEFT faces camera, hand on heart, serious.",
+   "motion": [
+    "0-8s: he speaks, hand to chest.",
+    "8-16s: he looks down at the old monkey, refusing."
+   ],
+   "sound": "Drone holds.",
+   "dialogue": [
+    {
+     "who": "@bhima",
+     "line": "The Supreme Soul pervadeth thy body. I cannot disregard Him, so I will not overleap thee.",
+     "lang": "hi",
+     "lines": "15905-15909"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero, dialogue, action or sacred shot: 3D rig, Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "assets": {
+    "freesound": [
+     "FS-553453"
+    ],
+    "mixamo": [
+     "MX-Gestures_Pack_Basic_zip_shaking_head_no"
+    ],
+    "built": [
+     "CAST-bhima",
+     "CAST-hanuman"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "15905-15909",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E13-04-04",
+   "scene": "sc04",
+   "dur": 12,
+   "chars": [
+    "@hanuman"
+   ],
+   "beat": "setup",
+   "shot_type": "hero_closeup",
+   "panel": "who_is_hanuman",
+   "camera": "Extreme close-up, 100mm, locked off",
+   "lens_mm": 100,
+   "camera_move": "locked off",
+   "action": "@hanuman, playing innocent, asks: who is this Hanuman who leapt the ocean?",
+   "frame": "Extreme close-up of @hanuman's eyes, amused, half lidded.",
+   "motion": [
+    "0-6s: one eyebrow lifts.",
+    "6-12s: he asks the question."
+   ],
+   "sound": "Silence under the line.",
+   "dialogue": [
+    {
+     "who": "@hanuman",
+     "line": "Who is that Hanuman, who bounded over the ocean?",
+     "lang": "hi",
+     "lines": "15910-15911"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero, dialogue, action or sacred shot: 3D rig, Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "assets": {
+    "freesound": [
+     "FS-726317"
+    ],
+    "built": [
+     "CAST-hanuman"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "15910-15911",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E13-04-05",
+   "scene": "sc04",
+   "dur": 12,
+   "chars": [
+    "@bhima"
+   ],
+   "beat": "action",
+   "shot_type": "medium",
+   "panel": "my_brother_boast",
+   "camera": "Medium, 35mm, fast push-in",
+   "lens_mm": 35,
+   "camera_move": "fast push-in",
+   "action": "@bhima boasts that Hanuman is his own brother and that he is his equal in strength; if the monkey will not move, he will send him to Yama.",
+   "frame": "@bhima LEFT, arm flung toward the south and the sea, then pointing down at the monkey.",
+   "motion": [
+    "0-6s: arm thrown out toward the sea as he praises his brother.",
+    "6-12s: fast push-in as he threatens."
+   ],
+   "sound": "Drum hit on 'Yama'.",
+   "dialogue": [
+    {
+     "who": "@bhima",
+     "line": "He is my brother. I am his equal in strength. Give me passage, or go to Yama's abode!",
+     "lang": "hi",
+     "lines": "15912-15921"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero, dialogue, action or sacred shot: 3D rig, Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "assets": {
+    "freesound": [
+     "FS-632099"
+    ],
+    "mixamo": [
+     "MX-Gestures_Pack_Basic_zip_angry_gesture"
+    ],
+    "built": [
+     "CAST-bhima"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "15911-15921",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E13-05-01",
+   "scene": "sc05",
+   "dur": 16,
+   "chars": [
+    "@hanuman",
+    "@bhima"
+   ],
+   "beat": "setup",
+   "shot_type": "two_shot",
+   "panel": "move_my_tail",
+   "camera": "Two-shot, 35mm, locked off",
+   "lens_mm": 35,
+   "camera_move": "locked off",
+   "action": "@hanuman, slighting the proud prince in his heart, asks him out of pity to simply move the old tail aside and go.",
+   "frame": "@bhima LEFT standing over the tail that lies across the path like a fallen banner pole; @hanuman RIGHT, eyes closed.",
+   "motion": [
+    "0-8s: @hanuman speaks with closed eyes.",
+    "8-16s: @bhima looks down at the tail and smiles."
+   ],
+   "sound": "Grove hush; a bee passes.",
+   "dialogue": [
+    {
+     "who": "@hanuman",
+     "line": "In consequence of age I have no strength to get up. From pity, go, moving aside my tail.",
+     "lang": "hi",
+     "lines": "15926-15928"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero, dialogue, action or sacred shot: 3D rig, Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "assets": {
+    "megascans": [
+     "MS-65df339a",
+     "MS-a14792bb"
+    ],
+    "freesound": [
+     "FS-427769"
+    ],
+    "built": [
+     "CAST-hanuman",
+     "CAST-bhima"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "15924-15932",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E13-05-02",
+   "scene": "sc05",
+   "dur": 16,
+   "chars": [
+    "@bhima"
+   ],
+   "beat": "accident",
+   "shot_type": "insert",
+   "panel": "left_hand",
+   "camera": "Insert, 85mm, low on the tail",
+   "lens_mm": 85,
+   "camera_move": "locked off",
+   "action": "With a smile @bhima takes hold of the tail with his left hand, carelessly, and pulls. It does not move.",
+   "frame": "Low insert: @bhima's left hand closing around the long-haired tail that rests in the dust.",
+   "motion": [
+    "0-6s: his hand closes, casual.",
+    "6-11s: he pulls; nothing.",
+    "11-16s: the smile fades in the top of frame."
+   ],
+   "sound": "A light grunt, then nothing; the drone drops out.",
+   "dialogue": [],
+   "grade": "S",
+   "route": "3d",
+   "route_note": "Hero, dialogue, action or sacred shot: 3D rig, Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "assets": {
+    "megascans": [
+     "MS-61170d24"
+    ],
+    "mixamo": [
+     "MX-Farming_Pack_zip_pull_plant"
+    ],
+    "built": [
+     "CAST-bhima",
+     "CAST-hanuman"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "15932-15934",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E13-05-03",
+   "scene": "sc05",
+   "dur": 22,
+   "chars": [
+    "@bhima"
+   ],
+   "beat": "climax",
+   "shot_type": "action",
+   "panel": "both_arms",
+   "camera": "Medium wide, 28mm, slow push then shake",
+   "lens_mm": 28,
+   "camera_move": "push-in with shake",
+   "action": "@bhima seizes it with both arms and heaves with all his strength; brows knotted, eyes rolling, face wrinkled, body running with sweat. The tail does not rise.",
+   "frame": "@bhima braced over the tail, both arms locked around it, every muscle standing out, dust lifting from his feet; the tail unmoved like a pole of Indra.",
+   "motion": [
+    "0-6s: both arms lock on.",
+    "6-14s: the heave: veins, shaking, rock dust under his heels.",
+    "14-22s: sweat runs; he strains again and fails."
+   ],
+   "sound": "Strained breath, creaking rock, a rising drone that never resolves.",
+   "dialogue": [],
+   "grade": "S",
+   "route": "3d",
+   "route_note": "Hero, dialogue, action or sacred shot: 3D rig, Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "assets": {
+    "freesound": [
+     "FS-718749"
+    ],
+    "mixamo": [
+     "MX-Farming_Pack_zip_pull_plant_2_"
+    ],
+    "built": [
+     "CAST-bhima",
+     "CAST-hanuman",
+     "FX-dust_burst"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "15934-15939",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E13-05-04",
+   "scene": "sc05",
+   "dur": 14,
+   "chars": [
+    "@hanuman"
+   ],
+   "beat": "reaction",
+   "shot_type": "hero_closeup",
+   "panel": "hanuman_unmoved",
+   "camera": "Close-up, 85mm, locked off",
+   "lens_mm": 85,
+   "camera_move": "locked off",
+   "action": "Through all of it, @hanuman lies at ease, eyes closed, his tail resting where it was.",
+   "frame": "@hanuman RIGHT in close-up, peaceful, one ear twitching at the sound of Bhima's breathing.",
+   "motion": [
+    "0-7s: stillness.",
+    "7-14s: the faintest smile."
+   ],
+   "sound": "Only Bhima's ragged breathing off screen.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero, dialogue, action or sacred shot: 3D rig, Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "assets": {
+    "freesound": [
+     "FS-726317"
+    ],
+    "built": [
+     "CAST-hanuman"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "15939-15940",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E13-05-05",
+   "scene": "sc05",
+   "dur": 27,
+   "chars": [
+    "@bhima",
+    "@hanuman"
+   ],
+   "beat": "resolution",
+   "shot_type": "two_shot",
+   "panel": "bhima_bows",
+   "camera": "Wide two-shot, 35mm, slow crane down",
+   "lens_mm": 35,
+   "camera_move": "slow crane down",
+   "action": "@bhima lets go, stands with a bashful face, bows with joined hands and asks forgiveness: is he a Siddha, a god, a Gandharva? He asks as a disciple, seeking refuge.",
+   "frame": "@bhima LEFT bowing low with joined palms; @hanuman RIGHT opening his eyes fully for the first time; golden plantains around them.",
+   "motion": [
+    "0-8s: he releases the tail and straightens, ashamed.",
+    "8-16s: he bows with joined hands.",
+    "16-27s: he asks who the monkey truly is."
+   ],
+   "sound": "Drone resolves softly into a low flute.",
+   "dialogue": [
+    {
+     "who": "@bhima",
+     "line": "Forgive me for my harsh words. Art thou a Siddha, or a god? I ask thee as a disciple, and I seek thy refuge.",
+     "lang": "hi",
+     "lines": "15942-15948"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "route_note": "Hero, dialogue, action or sacred shot: 3D rig, Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "assets": {
+    "freesound": [
+     "FS-711031"
+    ],
+    "mixamo": [
+     "MX-Quick_Formal_Bow_fbx_Quick_Formal_Bow"
+    ],
+    "built": [
+     "CAST-bhima",
+     "CAST-hanuman"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "15939-15948",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E13-06-01",
+   "scene": "sc06",
+   "dur": 18,
+   "chars": [
+    "@hanuman"
+   ],
+   "beat": "reveal",
+   "shot_type": "sacred",
+   "panel": "i_am_hanuman",
+   "camera": "Locked symmetrical medium, 50mm",
+   "lens_mm": 50,
+   "camera_move": "locked off",
+   "action": "@hanuman sits up and reveals himself: begotten by the Wind god on the wife of Kesari, he is Hanuman.",
+   "frame": "Symmetrical frame: @hanuman centred, sitting up on the rock shelf, the path behind him leading up to the peaks, a soft halo of wind-blown leaves.",
+   "motion": [
+    "0-8s: he rises to sitting; leaves lift around him.",
+    "8-18s: he names himself."
+   ],
+   "sound": "Wind swells and settles; a single deep bell.",
+   "dialogue": [
+    {
+     "who": "@hanuman",
+     "line": "I was begotten by the wind god upon the wife of Kesari. I am a monkey, by name Hanuman.",
+     "lang": "hi",
+     "lines": "15950-15952"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "route_note": "Hero, dialogue, action or sacred shot: 3D rig, Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "assets": {
+    "freesound": [
+     "FS-436421",
+     "FS-711106"
+    ],
+    "built": [
+     "CAST-hanuman",
+     "FX-sacred_ring"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "15948-15952",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E13-06-02",
+   "scene": "sc06",
+   "dur": 18,
+   "chars": [],
+   "beat": "transition",
+   "shot_type": "insert",
+   "panel": "ramayana_cards_1",
+   "camera": "Painted cards, 50mm, slow lateral drift",
+   "lens_mm": 50,
+   "camera_move": "lateral drift",
+   "action": "Painted memory cards over Hanuman's voice: the deer with golden spots, Sita taken away, Sugriva's friendship, Vali's fall.",
+   "frame": "A painted card in the series oil look: a golden-spotted deer in a dark forest, a chariot in the sky carrying a woman away. Figures are painted silhouettes, no faces.",
+   "motion": [
+    "0-9s: drift across the deer card.",
+    "9-18s: dissolve to the sky-chariot card."
+   ],
+   "sound": "Hanuman VO continues under a low drum.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "3d",
+   "route_note": "Hero, dialogue, action or sacred shot: 3D rig, Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "assets": {
+    "freesound": [
+     "FS-632099"
+    ],
+    "planned": [
+     "PLAN-091"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "15958-15967, 15973-15990",
+    "verdict": "dramatised"
+   }
+  },
+  {
+   "id": "E13-06-03",
+   "scene": "sc06",
+   "dur": 16,
+   "chars": [],
+   "beat": "transition",
+   "shot_type": "insert",
+   "panel": "ramayana_cards_2",
+   "camera": "Painted cards, 35mm, push-in",
+   "lens_mm": 35,
+   "camera_move": "push-in",
+   "action": "The leap over the sea, Sita found in Lanka, Lanka burning, Rama's return to Ayodhya.",
+   "frame": "A painted card: a tiny monkey silhouette arcing over a vast dark ocean toward a far island lit by fire.",
+   "motion": [
+    "0-8s: push in on the leap.",
+    "8-16s: dissolve to a city glowing on the horizon."
+   ],
+   "sound": "Ocean swell under the drum, then silence.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "3d",
+   "route_note": "Hero, dialogue, action or sacred shot: 3D rig, Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "assets": {
+    "freesound": [
+     "FS-588179"
+    ],
+    "planned": [
+     "PLAN-091"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "15990-16005",
+    "verdict": "dramatised"
+   }
+  },
+  {
+   "id": "E13-06-04",
+   "scene": "sc06",
+   "dur": 16,
+   "chars": [
+    "@hanuman"
+   ],
+   "beat": "setup",
+   "shot_type": "hero_closeup",
+   "panel": "rama_boon",
+   "camera": "Close-up, 85mm, locked off",
+   "lens_mm": 85,
+   "camera_move": "locked off",
+   "action": "@hanuman tells that he asked Rama to let him live as long as Rama's story is told on earth, and he lives here by that grace, while Apsaras sing of Rama.",
+   "frame": "@hanuman in close-up, eyes wet with memory, distant warm light behind him.",
+   "motion": [
+    "0-8s: he speaks of the boon.",
+    "8-16s: faint singing drifts through the grove."
+   ],
+   "sound": "Far-off female voices singing (no words), tanpura.",
+   "dialogue": [
+    {
+     "who": "@hanuman",
+     "line": "May I live as long as the history of thy deeds remaineth on earth. And he said, so be it.",
+     "lang": "hi",
+     "lines": "16005-16007"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero, dialogue, action or sacred shot: 3D rig, Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "assets": {
+    "freesound": [
+     "FS-553453",
+     "FS-436421"
+    ],
+    "built": [
+     "CAST-hanuman"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "16005-16012",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E13-06-05",
+   "scene": "sc06",
+   "dur": 12,
+   "chars": [
+    "@hanuman",
+    "@bhima"
+   ],
+   "beat": "resolution",
+   "shot_type": "two_shot",
+   "panel": "path_of_gods",
+   "camera": "Two-shot, 35mm, locked off",
+   "lens_mm": 35,
+   "camera_move": "locked off",
+   "action": "@hanuman explains he blocked the path so no god would curse or defeat Bhima; the lake he seeks lies in that direction.",
+   "frame": "@bhima LEFT kneeling, @hanuman RIGHT pointing up the slope to frame right.",
+   "motion": [
+    "0-6s: he gestures to the peaks: forbidden.",
+    "6-12s: then to the side path: the lake."
+   ],
+   "sound": "Grove ambience returns.",
+   "dialogue": [
+    {
+     "who": "@hanuman",
+     "line": "This path is impassable to mortals. But the lake thou seekest lieth even in that direction.",
+     "lang": "hi",
+     "lines": "16013-16018"
+    }
+   ],
+   "grade": "B",
+   "route": "3d",
+   "route_note": "Hero, dialogue, action or sacred shot: 3D rig, Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "assets": {
+    "freesound": [
+     "FS-427769"
+    ],
+    "mixamo": [
+     "MX-Kneeling_Idle_fbx_Kneeling_Idle"
+    ],
+    "built": [
+     "CAST-hanuman",
+     "CAST-bhima"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "16013-16018",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E13-07-01",
+   "scene": "sc07",
+   "dur": 14,
+   "chars": [
+    "@bhima"
+   ],
+   "beat": "setup",
+   "shot_type": "medium",
+   "panel": "elder_brother",
+   "camera": "Medium, 50mm, slow push-in",
+   "lens_mm": 50,
+   "camera_move": "slow push-in",
+   "action": "@bhima, overjoyed, bows to his elder brother and begs to see the form in which he leapt the sea.",
+   "frame": "@bhima LEFT, joined hands, face open and boyish for once.",
+   "motion": [
+    "0-7s: he bows.",
+    "7-14s: he asks, eager."
+   ],
+   "sound": "Warm flute.",
+   "dialogue": [
+    {
+     "who": "@bhima",
+     "line": "None is more fortunate than I. Now have I seen my elder brother. Show me the form that bounded over the main.",
+     "lang": "hi",
+     "lines": "16027-16033"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero, dialogue, action or sacred shot: 3D rig, Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "assets": {
+    "freesound": [
+     "FS-711031"
+    ],
+    "mixamo": [
+     "MX-Kneeling_Idle_fbx_Kneeling_Idle"
+    ],
+    "built": [
+     "CAST-bhima"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "16024-16033",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E13-07-02",
+   "scene": "sc07",
+   "dur": 14,
+   "chars": [
+    "@hanuman"
+   ],
+   "beat": "twist",
+   "shot_type": "hero_closeup",
+   "panel": "time_is_irresistible",
+   "camera": "Close-up, 85mm, locked off",
+   "lens_mm": 85,
+   "camera_move": "locked off",
+   "action": "@hanuman refuses: that age is gone. Rivers, rocks and gods all shrink with Time. Time is irresistible.",
+   "frame": "@hanuman in close-up, calm and grave, sunlight moving across his face as a cloud passes.",
+   "motion": [
+    "0-7s: he shakes his head gently.",
+    "7-14s: the cloud shadow passes over him."
+   ],
+   "sound": "A low drone, wind dropping.",
+   "dialogue": [
+    {
+     "who": "@hanuman",
+     "line": "That form neither thou nor anyone can behold now. Verily, Time is irresistible.",
+     "lang": "hi",
+     "lines": "16033-16043"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero, dialogue, action or sacred shot: 3D rig, Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "assets": {
+    "freesound": [
+     "FS-726317"
+    ],
+    "built": [
+     "CAST-hanuman"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "16033-16043",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E13-07-03",
+   "scene": "sc07",
+   "dur": 16,
+   "chars": [],
+   "beat": "transition",
+   "shot_type": "sky",
+   "panel": "krita_to_kali_sky",
+   "camera": "Wide, 24mm, time-lapse light over the peaks",
+   "lens_mm": 24,
+   "camera_move": "locked off",
+   "action": "The four ages told as light on the mountain: a perfect white Krita dawn, a gold Treta noon, a red Dvapara dusk, and a dark Kali night.",
+   "frame": "The peaks and sky behind the grove, the same frame changing colour from white-gold to deep blue-black.",
+   "motion": [
+    "0-4s: white Krita light.",
+    "4-8s: gold Treta.",
+    "8-12s: red Dvapara.",
+    "12-16s: Kali night, a quarter of the stars."
+   ],
+   "sound": "Hanuman VO over four drone chords, each lower.",
+   "dialogue": [
+    {
+     "who": "@hanuman",
+     "line": "In the Krita age there was one eternal religion. In the Kali age a quarter only of virtue abideth.",
+     "lang": "hi",
+     "lines": "16046-16050, 16105-16106"
+    }
+   ],
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Sky and peaks plate only, four colour passes driven from our locked L_Himalaya key frame. No figures; the grove foreground is a 3D render held fixed.",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "assets": {
+    "megascans": [
+     "MS-975dd55b"
+    ],
+    "freesound": [
+     "FS-436421"
+    ],
+    "polyhaven": [
+     "PO-table_mountain_2_puresky",
+     "PO-qwantani_dusk_1_puresky"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "16046-16116",
+    "verdict": "dramatised"
+   }
+  },
+  {
+   "id": "E13-07-04",
+   "scene": "sc07",
+   "dur": 14,
+   "chars": [
+    "@bhima",
+    "@hanuman"
+   ],
+   "beat": "reaction",
+   "shot_type": "two_shot",
+   "panel": "go_home",
+   "camera": "Two-shot, 35mm, locked off",
+   "lens_mm": 35,
+   "camera_move": "locked off",
+   "action": "@hanuman ends: why should a wise man chase knowledge he does not need? Good fortune to you; go home.",
+   "frame": "@bhima LEFT kneeling, @hanuman RIGHT lifting a hand in blessing.",
+   "motion": [
+    "0-7s: the blessing hand.",
+    "7-14s: @bhima does not move."
+   ],
+   "sound": "Drone ends.",
+   "dialogue": [
+    {
+     "who": "@hanuman",
+     "line": "Why should a wise person be eager to know a superfluous matter? Good happen to thee. Do thou return.",
+     "lang": "hi",
+     "lines": "16116-16121"
+    }
+   ],
+   "grade": "B",
+   "route": "3d",
+   "route_note": "Hero, dialogue, action or sacred shot: 3D rig, Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "assets": {
+    "freesound": [
+     "FS-427769"
+    ],
+    "mixamo": [
+     "MX-Sitting_Talking_fbx_Sitting_Talking"
+    ],
+    "built": [
+     "CAST-bhima",
+     "CAST-hanuman"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "16116-16121",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E13-07-05",
+   "scene": "sc07",
+   "dur": 12,
+   "chars": [
+    "@bhima"
+   ],
+   "beat": "hook",
+   "shot_type": "hero_closeup",
+   "panel": "i_will_never_go",
+   "camera": "Close-up, 85mm, push-in",
+   "lens_mm": 85,
+   "camera_move": "push-in",
+   "action": "@bhima refuses to leave until he has seen the true form.",
+   "frame": "@bhima in close-up, stubborn, eyes locked on his brother.",
+   "motion": [
+    "0-6s: he shakes his head.",
+    "6-12s: he speaks; push-in."
+   ],
+   "sound": "Silence, then the first deep rumble of the ground.",
+   "dialogue": [
+    {
+     "who": "@bhima",
+     "line": "Without beholding thy former shape, I will never go away.",
+     "lang": "hi",
+     "lines": "16127-16129"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero, dialogue, action or sacred shot: 3D rig, Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "assets": {
+    "freesound": [
+     "FS-151201"
+    ],
+    "built": [
+     "CAST-bhima"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "16127-16129",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E13-08-01",
+   "scene": "sc08",
+   "dur": 22,
+   "chars": [
+    "@hanuman"
+   ],
+   "beat": "reveal",
+   "shot_type": "sacred",
+   "panel": "hanuman_grows",
+   "camera": "Locked wide, 24mm, zero camera movement",
+   "lens_mm": 24,
+   "camera_move": "locked off",
+   "action": "With a smile @hanuman grows: his body swells in length and breadth until it covers the plantain grove and rises to the height of the Vindhya.",
+   "frame": "Locked symmetrical wide: the grove, the path, the peaks; @hanuman centred, already twice the height of the trees, the sun behind him.",
+   "motion": [
+    "0-8s: the growth begins; plantain trees bend outward.",
+    "8-16s: he passes the treetops; the sun is eclipsed behind his head.",
+    "16-22s: he fills the frame like a golden mountain, tail lashing across the sky."
+   ],
+   "sound": "Sub-bass swell, wind roar, trees creaking; no music until the top.",
+   "dialogue": [],
+   "grade": "S",
+   "route": "3d",
+   "route_note": "Hero, dialogue, action or sacred shot: 3D rig, Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "assets": {
+    "megascans": [
+     "MS-65df339a",
+     "MS-a14792bb"
+    ],
+    "freesound": [
+     "FS-701967",
+     "FS-151201"
+    ],
+    "built": [
+     "CAST-hanuman",
+     "FX-sacred_ring",
+     "FX-shockwave"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "16132-16142",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E13-08-02",
+   "scene": "sc08",
+   "dur": 16,
+   "chars": [
+    "@bhima"
+   ],
+   "beat": "reaction",
+   "shot_type": "hero_closeup",
+   "panel": "bhima_closes_eyes",
+   "camera": "Close-up, 50mm, low angle up",
+   "lens_mm": 50,
+   "camera_move": "locked off",
+   "action": "@bhima, the hair on his body standing again and again, cannot bear the blaze and shuts his eyes.",
+   "frame": "@bhima LEFT from low, face lit gold from above, squinting, then eyes closed; goosebumps on his arms.",
+   "motion": [
+    "0-8s: he looks up, dazzled.",
+    "8-16s: he closes his eyes and turns his face away."
+   ],
+   "sound": "The swell peaks and holds.",
+   "dialogue": [],
+   "grade": "S",
+   "route": "3d",
+   "route_note": "Hero, dialogue, action or sacred shot: 3D rig, Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "assets": {
+    "freesound": [
+     "FS-701967"
+    ],
+    "built": [
+     "CAST-bhima"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "16142-16147",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E13-08-03",
+   "scene": "sc08",
+   "dur": 14,
+   "chars": [
+    "@hanuman"
+   ],
+   "beat": "twist",
+   "shot_type": "sky",
+   "panel": "giant_against_sky",
+   "camera": "Extreme wide from far below, 24mm, slow tilt up",
+   "lens_mm": 24,
+   "camera_move": "tilt up",
+   "action": "The giant form against the sky like a golden mountain: coppery eyes, a frown, the long tail lashing across the clouds.",
+   "frame": "Painted sky of cream and blue; the colossal coppery figure rising out of frame top, the tail arcing across the clouds; the grove tiny below.",
+   "motion": [
+    "0-7s: tilt up the giant form.",
+    "7-14s: the tail sweeps across the cloud layer."
+   ],
+   "sound": "Hanuman's voice from the sky, huge and calm.",
+   "dialogue": [
+    {
+     "who": "@hanuman",
+     "line": "Thou art capable of beholding my size up to this. I can go on swelling as long as I wish.",
+     "lang": "hi",
+     "lines": "16147-16151"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "route_note": "Hero, dialogue, action or sacred shot: 3D rig, Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "assets": {
+    "freesound": [
+     "FS-701967"
+    ],
+    "polyhaven": [
+     "PO-table_mountain_1_puresky"
+    ],
+    "built": [
+     "CAST-hanuman"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "16142-16151",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E13-08-04",
+   "scene": "sc08",
+   "dur": 16,
+   "chars": [
+    "@bhima"
+   ],
+   "beat": "resolution",
+   "shot_type": "medium",
+   "panel": "shrink_yourself",
+   "camera": "Medium, 35mm, locked off",
+   "lens_mm": 35,
+   "camera_move": "locked off",
+   "action": "@bhima with joined hands begs him to grow small again: he cannot look at him, like the risen sun. Ravana was no match for such a one.",
+   "frame": "@bhima LEFT kneeling, joined hands raised, gold light falling on him from frame right.",
+   "motion": [
+    "0-8s: he begs.",
+    "8-16s: he wonders aloud why Rama had to fight Ravana himself."
+   ],
+   "sound": "Swell recedes into a warm chord.",
+   "dialogue": [
+    {
+     "who": "@bhima",
+     "line": "I cannot look at thee, like unto the sun risen. Decrease thyself by thine own power.",
+     "lang": "hi",
+     "lines": "16158-16162"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero, dialogue, action or sacred shot: 3D rig, Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "assets": {
+    "freesound": [
+     "FS-436421"
+    ],
+    "mixamo": [
+     "MX-Kneeling_Idle_fbx_Kneeling_Idle"
+    ],
+    "built": [
+     "CAST-bhima"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "16154-16169",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E13-08-05",
+   "scene": "sc08",
+   "dur": 22,
+   "chars": [
+    "@hanuman",
+    "@bhima"
+   ],
+   "beat": "setup",
+   "shot_type": "two_shot",
+   "panel": "do_not_take_by_force",
+   "camera": "Two-shot, 35mm, slow push-in",
+   "lens_mm": 35,
+   "camera_move": "slow push-in",
+   "action": "Back to his small form, @hanuman explains he left Ravana to Rama so Rama's glory would stand, then warns Bhima: the lake is Kuvera's; do not pluck the flowers by your own force.",
+   "frame": "@bhima LEFT, @hanuman RIGHT, normal size again, a hand on Bhima's arm; the side path to the lake visible beyond.",
+   "motion": [
+    "0-10s: he speaks of Rama.",
+    "10-22s: the warning, finger raised."
+   ],
+   "sound": "Grove ambience, birds return.",
+   "dialogue": [
+    {
+     "who": "@hanuman",
+     "line": "Had I slain Ravana, the glory of Raghu's son would have been obscured.",
+     "lang": "hi",
+     "lines": "16175-16178"
+    },
+    {
+     "who": "@hanuman",
+     "line": "Do not pluck the flowers there by thy own force. Do not act with rashness, O child.",
+     "lang": "hi",
+     "lines": "16185-16191"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero, dialogue, action or sacred shot: 3D rig, Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "assets": {
+    "freesound": [
+     "FS-427769"
+    ],
+    "mixamo": [
+     "MX-Talking_fbx_Talking"
+    ],
+    "built": [
+     "CAST-hanuman",
+     "CAST-bhima"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "16172-16192",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E13-09-01",
+   "scene": "sc09",
+   "dur": 18,
+   "chars": [
+    "@hanuman",
+    "@bhima"
+   ],
+   "beat": "resolution",
+   "shot_type": "two_shot",
+   "panel": "the_embrace",
+   "camera": "Medium two-shot, 50mm, slow orbit",
+   "lens_mm": 50,
+   "camera_move": "slow orbit",
+   "action": "@hanuman embraces @bhima; at the touch all his weariness goes and his strength comes back greater than before.",
+   "frame": "The two sons of the Wind in a full embrace, @bhima's head on the smaller monkey's shoulder; a soft warm glow passes from one to the other.",
+   "motion": [
+    "0-8s: the embrace.",
+    "8-18s: a warm wind circles them; Bhima's shoulders rise with new strength."
+   ],
+   "sound": "Wind circles, a deep bell, breath.",
+   "dialogue": [],
+   "grade": "S",
+   "route": "3d",
+   "route_note": "Hero, dialogue, action or sacred shot: 3D rig, Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "assets": {
+    "freesound": [
+     "FS-436421",
+     "FS-711106"
+    ],
+    "built": [
+     "CAST-hanuman",
+     "CAST-bhima",
+     "FX-sacred_ring"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "16276-16282",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E13-09-02",
+   "scene": "sc09",
+   "dur": 16,
+   "chars": [
+    "@hanuman"
+   ],
+   "beat": "setup",
+   "shot_type": "hero_closeup",
+   "panel": "tears_keep_secret",
+   "camera": "Close-up, 85mm, locked off",
+   "lens_mm": 85,
+   "camera_move": "locked off",
+   "action": "With tears in his eyes @hanuman asks to be remembered in Bhima's talk but tells him to keep his dwelling secret; touching a human body has reminded him of Rama.",
+   "frame": "@hanuman in close-up, tears catching the light, voice choked.",
+   "motion": [
+    "0-8s: tears.",
+    "8-16s: he speaks of Rama."
+   ],
+   "sound": "Flute, very soft.",
+   "dialogue": [
+    {
+     "who": "@hanuman",
+     "line": "Do not tell anyone that I abide here. Having felt a human being, I have been put in mind of Rama.",
+     "lang": "hi",
+     "lines": "16284-16291"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "route_note": "Hero, dialogue, action or sacred shot: 3D rig, Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "assets": {
+    "freesound": [
+     "FS-711031"
+    ],
+    "built": [
+     "CAST-hanuman"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "16282-16293",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E13-09-03",
+   "scene": "sc09",
+   "dur": 16,
+   "chars": [
+    "@hanuman",
+    "@bhima"
+   ],
+   "beat": "twist",
+   "shot_type": "over_shoulder",
+   "panel": "offer_to_crush",
+   "camera": "Over-shoulder from behind Bhima, 50mm",
+   "lens_mm": 50,
+   "camera_move": "locked off",
+   "action": "@hanuman offers a boon: he will crush Dhritarashtra's sons, grind their city with rocks, or bind Duryodhana and bring him today. @bhima declines: all that is as good as done.",
+   "frame": "Over @bhima's shoulder LEFT to @hanuman RIGHT, who gestures toward the far plains with a fierce look.",
+   "motion": [
+    "0-8s: the offer.",
+    "8-16s: Bhima smiles and shakes his head."
+   ],
+   "sound": "Low war drum heartbeat under the offer.",
+   "dialogue": [
+    {
+     "who": "@hanuman",
+     "line": "Shall I bind Duryodhana and bring him before thee? Even this will I do today.",
+     "lang": "hi",
+     "lines": "16298-16300"
+    },
+    {
+     "who": "@bhima",
+     "line": "I take all this as already performed by thee. Be thou well pleased with me.",
+     "lang": "hi",
+     "lines": "16304-16308"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero, dialogue, action or sacred shot: 3D rig, Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "assets": {
+    "freesound": [
+     "FS-632099"
+    ],
+    "mixamo": [
+     "MX-Gestures_Pack_Basic_zip_shaking_head_no"
+    ],
+    "built": [
+     "CAST-hanuman",
+     "CAST-bhima"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "16294-16310",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E13-09-04",
+   "scene": "sc09",
+   "dur": 18,
+   "chars": [
+    "@hanuman"
+   ],
+   "beat": "climax",
+   "shot_type": "sacred",
+   "panel": "banner_promise",
+   "camera": "Locked medium, 50mm, then a 1-second flash-forward insert",
+   "lens_mm": 50,
+   "camera_move": "locked off",
+   "action": "@hanuman promises: when Bhima roars in battle, he will add his own shout, sitting on the flagstaff of Arjuna's chariot, to break the enemy's spirit.",
+   "frame": "@hanuman centred, standing now, one hand raised; a single painted flash-forward frame of an ape-figured banner on a chariot against a dust-gold sky.",
+   "motion": [
+    "0-10s: the promise.",
+    "10-12s: flash-forward: the banner (painted card, no figures).",
+    "12-18s: back on his face, a fierce smile."
+   ],
+   "sound": "His roar layered under the promise; one war conch in the flash-forward.",
+   "dialogue": [
+    {
+     "who": "@hanuman",
+     "line": "Remaining on the flagstaff of Arjuna's car, I will emit fierce shouts that will damp the energy of thy foes.",
+     "lang": "hi",
+     "lines": "16313-16316"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "route_note": "Hero, dialogue, action or sacred shot: 3D rig, Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "assets": {
+    "freesound": [
+     "FS-78974",
+     "FS-521831"
+    ],
+    "built": [
+     "CAST-hanuman",
+     "SM_krk_ape_banner",
+     "FX-flash"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "16310-16316",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E13-09-05",
+   "scene": "sc09",
+   "dur": 12,
+   "chars": [
+    "@bhima"
+   ],
+   "beat": "transition",
+   "shot_type": "medium",
+   "panel": "hanuman_vanishes",
+   "camera": "Medium, 35mm, slow push",
+   "lens_mm": 35,
+   "camera_move": "slow push-in",
+   "action": "@hanuman points out the way and vanishes; @bhima stands alone on the path where he lay.",
+   "frame": "@bhima LEFT alone on the path, a swirl of plantain leaves settling where his brother was.",
+   "motion": [
+    "0-5s: the leaves fall.",
+    "5-12s: Bhima looks at the empty path, then onward to frame right."
+   ],
+   "sound": "Wind dies to silence; one kokila.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero, dialogue, action or sacred shot: 3D rig, Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "assets": {
+    "megascans": [
+     "MS-65df339a",
+     "MS-a14792bb"
+    ],
+    "freesound": [
+     "FS-427769"
+    ],
+    "built": [
+     "CAST-bhima"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "16316-16318",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E13-10-01",
+   "scene": "sc10",
+   "dur": 16,
+   "chars": [],
+   "beat": "hook",
+   "shot_type": "water",
+   "panel": "saugandhika_river",
+   "camera": "Extreme wide, 24mm, crane down",
+   "lens_mm": 24,
+   "camera_move": "crane down",
+   "action": "Past the meridian, Bhima reaches a river filled with golden Saugandhika lotuses, and beyond it Kuvera's lake under the Kailasa cliff, swans gliding.",
+   "frame": "A mountain lake under a white cliff and cascade, covered with golden lotuses on lapis-blue stalks, swans and ruddy geese; tiny armed guards on the far bank.",
+   "motion": [
+    "0-8s: crane down the cascade.",
+    "8-16s: settle over the lotuses."
+   ],
+   "sound": "Cascade, swans, bees over flowers.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "ai",
+   "route_note": "Lake, cliff and sky plate driven from our L_Himalaya lotus-lake render (UE-Fab_Lotus_Swamp base). Bhima and the guards stay 3D, composited later in sc10 shots.",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "assets": {
+    "megascans": [
+     "MS-8eed0e35",
+     "MS-96391dd8",
+     "MS-975dd55b"
+    ],
+    "sketchfab": [
+     "SK-b856c4f123"
+    ],
+    "freesound": [
+     "FS-760050",
+     "FS-261010"
+    ],
+    "built": [
+     "UE-Fab_Lotus_Swamp"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "16345-16384",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E13-10-02",
+   "scene": "sc10",
+   "dur": 16,
+   "chars": [
+    "@bhima"
+   ],
+   "beat": "setup",
+   "shot_type": "medium",
+   "panel": "guards_challenge",
+   "camera": "Medium, 35mm, over the guards",
+   "lens_mm": 35,
+   "camera_move": "locked off",
+   "action": "The Krodhavasha guards see a man in deer-skins with golden armlets and a sword and challenge him; @bhima says he has come for lotuses for Panchali.",
+   "frame": "@bhima LEFT in deer-skin and gold armlets, matted locks tied up, sword at his hip; blurred guard spears in the foreground RIGHT.",
+   "motion": [
+    "0-8s: the challenge (guards' voices off).",
+    "8-16s: Bhima answers calmly."
+   ],
+   "sound": "Guards shouting, water behind.",
+   "dialogue": [
+    {
+     "who": "@bhima",
+     "line": "I am Bhimasena, son of Pandu. Panchali wisheth to have these flowers in abundance.",
+     "lang": "hi",
+     "lines": "16408-16415"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero, dialogue, action or sacred shot: 3D rig, Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "assets": {
+    "freesound": [
+     "FS-760050"
+    ],
+    "mixamo": [
+     "MX-Standing_Arguing_fbx_Standing_Arguing"
+    ],
+    "built": [
+     "CAST-bhima"
+    ],
+    "planned": [
+     "PLAN-025",
+     "PLAN-020"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "16388-16415",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E13-10-03",
+   "scene": "sc10",
+   "dur": 14,
+   "chars": [
+    "@bhima"
+   ],
+   "beat": "twist",
+   "shot_type": "hero_closeup",
+   "panel": "kshatriyas_never_beseech",
+   "camera": "Close-up, 85mm, locked off",
+   "lens_mm": 85,
+   "camera_move": "locked off",
+   "action": "Told to ask Kuvera's leave, @bhima refuses: Kshatriyas never beg, and a lake fed by mountain cascades belongs to all creatures.",
+   "frame": "@bhima in close-up, jaw set, lotus light reflecting gold on his face.",
+   "motion": [
+    "0-7s: first line.",
+    "7-14s: he turns toward the water."
+   ],
+   "sound": "Drone under, a single drum hit at the end.",
+   "dialogue": [
+    {
+     "who": "@bhima",
+     "line": "Kshatriyas never beseech. This lake hath sprung from the cascades of the mountain. It belongeth to all creatures.",
+     "lang": "hi",
+     "lines": "16429-16436"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "route_note": "Hero, dialogue, action or sacred shot: 3D rig, Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "assets": {
+    "freesound": [
+     "FS-632099"
+    ],
+    "built": [
+     "CAST-bhima"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "16429-16437",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E13-10-04",
+   "scene": "sc10",
+   "dur": 22,
+   "chars": [
+    "@bhima"
+   ],
+   "beat": "action",
+   "shot_type": "action",
+   "panel": "mace_by_the_lake",
+   "camera": "Wide action, 28mm, fast tracking and speed ramps",
+   "lens_mm": 28,
+   "camera_move": "tracking with speed ramps",
+   "action": "@bhima plunges in; the guards rush him with lances and axes; he takes up his gold-plated mace and breaks their charge; more than a hundred fall and the rest flee through the sky toward Kailasa.",
+   "frame": "Waist-deep in gold lotuses, @bhima swinging the iron mace inlaid with gold plates in a wide arc, a wave of water and petals thrown up; guards as dark silhouettes against the bright cascade.",
+   "motion": [
+    "0-6s: guards charge; he lifts the mace.",
+    "6-14s: speed-ramped swings, impact frames of white water and gold petals, guards fall as silhouettes, no wounds.",
+    "14-22s: the survivors fly up the cliff into the sky."
+   ],
+   "sound": "Mace whooshes, water bursts, war cries cut by impacts, then flight.",
+   "dialogue": [],
+   "grade": "S",
+   "route": "3d",
+   "route_note": "Hero, dialogue, action or sacred shot: 3D rig, Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "assets": {
+    "freesound": [
+     "FS-764046",
+     "FS-718749"
+    ],
+    "built": [
+     "CAST-bhima",
+     "SM_krk_gada",
+     "FX-impact_card",
+     "FX-shockwave"
+    ],
+    "india_pack": [
+     "gada"
+    ],
+    "planned": [
+     "PLAN-079",
+     "PLAN-025"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "16440-16470",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E13-10-05",
+   "scene": "sc10",
+   "dur": 17,
+   "chars": [
+    "@bhima",
+    "@kubera"
+   ],
+   "beat": "resolution",
+   "shot_type": "wide_action",
+   "panel": "kuvera_smiles",
+   "camera": "Wide, 35mm, slow push-in then cut to Bhima",
+   "lens_mm": 35,
+   "camera_move": "slow push-in",
+   "action": "On the Kailasa cliff the guards report to Kuvera, who smiles and lets Bhima take as many lotuses as he likes for Krishna (Draupadi). Below, @bhima gathers the flowers alone, delighted.",
+   "frame": "Split depth: far up on the white cliff, a small seated figure of @kubera in jewelled light with kneeling guards; below, @bhima chest-deep in gold lotuses, arms full.",
+   "motion": [
+    "0-8s: Kuvera smiles (small in frame).",
+    "8-17s: Bhima gathers lotuses, laughing, in warm afternoon light."
+   ],
+   "sound": "Kuvera VO soft and amused; water, swans, his laugh.",
+   "dialogue": [
+    {
+     "who": "@kubera",
+     "line": "Let Bhima take for Draupadi as many lotuses as he likes. This is already known to me.",
+     "lang": "hi",
+     "lines": "16482-16483"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero, dialogue, action or sacred shot: 3D rig, Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "assets": {
+    "freesound": [
+     "FS-261010",
+     "FS-760050"
+    ],
+    "mixamo": [
+     "MX-Farming_Pack_zip_pick_fruit"
+    ],
+    "built": [
+     "CAST-bhima",
+     "UE-Fab_Lotus_Swamp"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "16478-16486",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E13-11-01",
+   "scene": "sc11",
+   "dur": 16,
+   "chars": [],
+   "beat": "transition",
+   "shot_type": "establishing_wide",
+   "panel": "kamyaka_morning",
+   "camera": "Extreme wide, 24mm, slow push-in",
+   "lens_mm": 24,
+   "camera_move": "slow push-in",
+   "action": "Kamyaka forest, a later day. The five brothers drive out in four directions to hunt for the Brahmanas, leaving Draupadi at the hermitage with Dhaumya's leave.",
+   "frame": "Huge old forest trees, mist in the canopy, leaf huts and a sacred fire in a clearing; four chariots leaving down four paths, small in frame.",
+   "motion": [
+    "0-8s: push in over the canopy.",
+    "8-16s: four chariots split away into the trees."
+   ],
+   "sound": "Forest morning, wheels on earth fading four ways.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Forest wide from our L_ForestRuins (SET-forest_ruins) layout render; the chariots stay 3D (SM_krk_rank_chariot) on top.",
+   "matched_ue5_world": "/Game/ForestRuins/L_ForestRuins",
+   "assets": {
+    "freesound": [
+     "FS-737513",
+     "FS-480042"
+    ],
+    "polyhaven": [
+     "PO-forest_grove"
+    ],
+    "built": [
+     "SET-forest_ruins",
+     "SM_krk_rank_chariot"
+    ],
+    "india_pack": [
+     "thatched_hut",
+     "havan_kund"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "27993-28003, 28097-28099",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E13-11-02",
+   "scene": "sc11",
+   "dur": 14,
+   "chars": [],
+   "beat": "setup",
+   "shot_type": "crowd",
+   "panel": "sindhu_train",
+   "camera": "Wide, 35mm, tracking with the train",
+   "lens_mm": 35,
+   "camera_move": "tracking",
+   "action": "On the forest road the king of Sindhu, dressed in his best royal apparel and on his way to seek a bride in Salwa, halts with many princes.",
+   "frame": "A royal train of chariots, elephants and foot soldiers in rich cloth halted on a forest road under huge trees. No faces in focus.",
+   "motion": [
+    "0-7s: the train rolls in.",
+    "7-14s: it halts; dust settles in shafts of light."
+   ],
+   "sound": "Wheels, hooves, bells on elephants, a halting call.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Crowd plate driven from our UE5.8 crowd layout (PLAN-025 bases, PLAN-067 standards); Jayadratha's lead chariot and Jayadratha stay 3D.",
+   "matched_ue5_world": "/Game/ForestRuins/L_ForestRuins",
+   "assets": {
+    "freesound": [
+     "FS-437077",
+     "FS-675421"
+    ],
+    "built": [
+     "SM_krk_rank_chariot_red",
+     "SM_krk_horse_team_dark",
+     "SM_krk_war_elephant"
+    ],
+    "planned": [
+     "PLAN-025"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "28004-28007",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E13-11-03",
+   "scene": "sc11",
+   "dur": 15,
+   "chars": [
+    "@jayadratha",
+    "@draupadi"
+   ],
+   "beat": "accident",
+   "shot_type": "over_shoulder",
+   "panel": "jayadratha_sees",
+   "camera": "Over-shoulder from behind Jayadratha, 85mm",
+   "lens_mm": 85,
+   "camera_move": "rack focus",
+   "action": "@jayadratha sees @draupadi standing at the threshold of the hermitage, holding a kadamba branch, bright as lightning on dark cloud, and is seized with desire.",
+   "frame": "Over @jayadratha's jewelled shoulder RIGHT, @draupadi far LEFT at the hut threshold under a kadamba tree, lit by a shaft of sun; rack focus from his earring to her.",
+   "motion": [
+    "0-7s: rack focus to her.",
+    "7-15s: his hand tightens on the chariot rail."
+   ],
+   "sound": "Forest goes quiet; a low cello-like drone (sarangi).",
+   "dialogue": [
+    {
+     "who": "@jayadratha",
+     "line": "Whose is this lady of faultless form? I have no need to marry if I can secure her. Go, Kotika, and enquire.",
+     "lang": "hi",
+     "lines": "28019-28028"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero, dialogue, action or sacred shot: 3D rig, Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/ForestRuins/L_ForestRuins",
+   "assets": {
+    "megascans": [
+     "MS-8a8981c4",
+     "MS-3eead001"
+    ],
+    "freesound": [
+     "FS-532428"
+    ],
+    "built": [
+     "SM_krk_rank_chariot_red"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "28007-28028",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E13-11-04",
+   "scene": "sc11",
+   "dur": 14,
+   "chars": [
+    "@kotika",
+    "@draupadi"
+   ],
+   "beat": "setup",
+   "shot_type": "two_shot",
+   "panel": "kotika_asks",
+   "camera": "Two-shot, 50mm, locked off",
+   "lens_mm": 50,
+   "camera_move": "locked off",
+   "action": "@kotika, wearing a kundala, jumps from his chariot and comes to her like a jackal to a tigress, asking who she is.",
+   "frame": "@draupadi LEFT at the threshold, hand on the kadamba branch; @kotika RIGHT approaching, earrings swinging.",
+   "motion": [
+    "0-6s: he approaches.",
+    "6-14s: he asks her name and family."
+   ],
+   "sound": "Footsteps on leaves; a jackal-like yip far off in the forest.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "3d",
+   "route_note": "Hero, dialogue, action or sacred shot: 3D rig, Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/ForestRuins/L_ForestRuins",
+   "assets": {
+    "megascans": [
+     "MS-8a8981c4",
+     "MS-3eead001",
+     "MS-03456408"
+    ],
+    "freesound": [
+     "FS-252802"
+    ],
+    "mixamo": [
+     "MX-Pro_Melee_Axe_Pack_zip_unarmed_walk_forw"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "28029-28031, 28035-28077",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E13-11-05",
+   "scene": "sc11",
+   "dur": 16,
+   "chars": [
+    "@draupadi"
+   ],
+   "beat": "resolution",
+   "shot_type": "hero_closeup",
+   "panel": "draupadi_answers",
+   "camera": "Medium close-up, 85mm, locked off",
+   "lens_mm": 85,
+   "camera_move": "locked off",
+   "action": "@draupadi, letting go of the branch and arranging her silk, answers with dignity: she is Drupada's daughter, wife of the five Pandavas; let the guests alight and wait for her husbands' welcome. Then she goes inside.",
+   "frame": "@draupadi in medium close-up in her exile dress with a single faded silk uttariya (Ganguli 28083), composed, eyes lowered then raised; the hut doorway behind her.",
+   "motion": [
+    "0-10s: she names herself and her husbands.",
+    "10-16s: she turns and enters the hut."
+   ],
+   "sound": "Soft forest ambience, sarangi under.",
+   "dialogue": [
+    {
+     "who": "@draupadi",
+     "line": "I am the daughter of king Drupada, and the five sons of Pandu are my husbands. Alight, and receive a welcome from them.",
+     "lang": "hi",
+     "lines": "28091-28102"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero, dialogue, action or sacred shot: 3D rig, Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/ForestRuins/L_ForestRuins",
+   "assets": {
+    "freesound": [
+     "FS-532428",
+     "FS-121965"
+    ],
+    "mixamo": [
+     "MX-Talking_fbx_Talking"
+    ],
+    "india_pack": [
+     "thatched_hut"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "28081-28105",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E13-12-01",
+   "scene": "sc12",
+   "dur": 16,
+   "chars": [
+    "@jayadratha",
+    "@draupadi"
+   ],
+   "beat": "setup",
+   "shot_type": "two_shot",
+   "panel": "royal_suit",
+   "camera": "Two-shot, 35mm, slow push",
+   "lens_mm": 35,
+   "camera_move": "slow push-in",
+   "action": "@jayadratha comes himself. Offered a guest's breakfast, he scorns the 'miserable sons of Pritha' and asks @draupadi to leave them and be queen of Sindhu and Sauvira.",
+   "frame": "@draupadi LEFT at the hut door; @jayadratha RIGHT in rich royal dress and jewels, hand extended toward his chariot.",
+   "motion": [
+    "0-8s: she offers water and seat.",
+    "8-16s: he answers with his offer."
+   ],
+   "sound": "Sarangi drone darkens.",
+   "dialogue": [
+    {
+     "who": "@jayadratha",
+     "line": "Forsake the sons of Pandu, and share with me the kingdoms of Sindhu and Sauvira.",
+     "lang": "hi",
+     "lines": "28157-28159"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero, dialogue, action or sacred shot: 3D rig, Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/ForestRuins/L_ForestRuins",
+   "assets": {
+    "megascans": [
+     "MS-8a8981c4",
+     "MS-3eead001"
+    ],
+    "freesound": [
+     "FS-532428"
+    ],
+    "mixamo": [
+     "MX-Talking_fbx_Talking"
+    ],
+    "india_pack": [
+     "kalash"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "28130-28159",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E13-12-02",
+   "scene": "sc12",
+   "dur": 18,
+   "chars": [
+    "@draupadi"
+   ],
+   "beat": "twist",
+   "shot_type": "hero_closeup",
+   "panel": "be_on_thy_guard",
+   "camera": "Close-up, 85mm, locked off then a hard push",
+   "lens_mm": 85,
+   "camera_move": "push-in",
+   "action": "@draupadi's face flushes with anger; she tells him he is kicking a sleeping lion awake to pluck the hair from its face, and that he will run when he sees Bhima.",
+   "frame": "@draupadi in close-up, brows bent, eyes blazing, cool blue shadow on one side, gold key on the other.",
+   "motion": [
+    "0-6s: 'Speak not thus again!'",
+    "6-18s: she warns him of her husbands; hard push-in on 'Bhimasena in wrath'."
+   ],
+   "sound": "Silence under her lines, one drum hit at the end.",
+   "dialogue": [
+    {
+     "who": "@draupadi",
+     "line": "Speak not thus again! Art thou not ashamed? Be on thy guard!",
+     "lang": "hi",
+     "lines": "28166-28167"
+    },
+    {
+     "who": "@draupadi",
+     "line": "Thou art kicking awake the sleeping lion to pluck the hair from his face. Thou shalt run when thou seest Bhimasena in wrath!",
+     "lang": "hi",
+     "lines": "28192-28195"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "route_note": "Hero, dialogue, action or sacred shot: 3D rig, Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/ForestRuins/L_ForestRuins",
+   "assets": {
+    "freesound": [
+     "FS-632099"
+    ],
+    "mixamo": [
+     "MX-Gestures_Pack_Basic_zip_angry_gesture"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "28162-28204",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E13-12-03",
+   "scene": "sc12",
+   "dur": 16,
+   "chars": [
+    "@jayadratha",
+    "@draupadi"
+   ],
+   "beat": "action",
+   "shot_type": "action",
+   "panel": "she_throws_him_down",
+   "camera": "Medium wide, 28mm, handheld",
+   "lens_mm": 28,
+   "camera_move": "handheld",
+   "action": "His men move in. @draupadi cries 'Defile me not by your touch!' and calls on Dhaumya; @jayadratha seizes her upper garment and she pushes him so hard he falls like a cut tree.",
+   "frame": "@draupadi LEFT shoving; @jayadratha RIGHT toppling backward onto the forest floor, his jewels flying; soldiers' legs at frame edge.",
+   "motion": [
+    "0-5s: he grabs at her shawl.",
+    "5-10s: she pushes; he falls (impact frame, no injury shown).",
+    "10-16s: he rises, furious."
+   ],
+   "sound": "Her cry, the fall, dust, a shocked silence from his men.",
+   "dialogue": [
+    {
+     "who": "@draupadi",
+     "line": "Defile me not by your touch!",
+     "lang": "hi",
+     "lines": "28255"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "route_note": "Hero, dialogue, action or sacred shot: 3D rig, Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/ForestRuins/L_ForestRuins",
+   "assets": {
+    "megascans": [
+     "MS-8a8981c4",
+     "MS-3eead001"
+    ],
+    "freesound": [
+     "FS-718749"
+    ],
+    "mixamo": [
+     "MX-Falling_Down_fbx_Falling_Down"
+    ],
+    "built": [
+     "FX-impact_card",
+     "FX-dust_burst"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "28253-28259",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E13-12-04",
+   "scene": "sc12",
+   "dur": 20,
+   "chars": [
+    "@draupadi",
+    "@dhaumya",
+    "@jayadratha"
+   ],
+   "beat": "climax",
+   "shot_type": "medium",
+   "panel": "dragged_to_chariot",
+   "camera": "Medium, 50mm, tracking left to right",
+   "lens_mm": 50,
+   "camera_move": "tracking",
+   "action": "Seized again with violence, panting, @draupadi is forced up into the chariot, but first bows to @dhaumya's feet. @dhaumya warns Jayadratha that he cannot take her without defeating her husbands.",
+   "frame": "@dhaumya, old priest in white, LEFT with raised staff; @draupadi in the chariot centre, head high; @jayadratha RIGHT at the reins.",
+   "motion": [
+    "0-7s: she touches Dhaumya's feet.",
+    "7-14s: she mounts the chariot, unbowed.",
+    "14-20s: Dhaumya's warning."
+   ],
+   "sound": "Chariot creak, horses stamping, Dhaumya's voice.",
+   "dialogue": [
+    {
+     "who": "@dhaumya",
+     "line": "Observe the ancient custom of the Kshatriyas. Thou canst not carry her off without having vanquished those great warriors.",
+     "lang": "hi",
+     "lines": "28263-28265"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "route_note": "Hero, dialogue, action or sacred shot: 3D rig, Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/ForestRuins/L_ForestRuins",
+   "assets": {
+    "freesound": [
+     "FS-437077",
+     "FS-675421"
+    ],
+    "mixamo": [
+     "MX-Praying_fbx_Praying"
+    ],
+    "built": [
+     "SM_krk_rank_chariot_red",
+     "SM_krk_horse_team_dark"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "28259-28268",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E13-12-05",
+   "scene": "sc12",
+   "dur": 20,
+   "chars": [
+    "@dhaumya"
+   ],
+   "beat": "transition",
+   "shot_type": "establishing_wide",
+   "panel": "dhaumya_follows",
+   "camera": "Extreme wide, 24mm, crane up",
+   "lens_mm": 24,
+   "camera_move": "crane up",
+   "action": "The Sindhu host rolls away down the forest road with Draupadi; the old priest @dhaumya walks after it alone among the foot soldiers.",
+   "frame": "Forest road from above: the train of chariots and dust moving away to frame right, one small white figure following.",
+   "motion": [
+    "0-10s: crane up as the train moves off.",
+    "10-20s: hold on the small white figure walking after it."
+   ],
+   "sound": "Wheels fading, one crow, wind.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Forest road and dust wide from our L_ForestRuins layout render; the chariot train and Dhaumya are 3D proxies composited on top.",
+   "matched_ue5_world": "/Game/ForestRuins/L_ForestRuins",
+   "assets": {
+    "freesound": [
+     "FS-222043",
+     "FS-437077"
+    ],
+    "polyhaven": [
+     "PO-nature_reserve_forest"
+    ],
+    "built": [
+     "SET-forest_ruins",
+     "SM_krk_rank_chariot_red"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "28271-28274",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E13-13-01",
+   "scene": "sc13",
+   "dur": 14,
+   "chars": [
+    "@yudhishthira",
+    "@bhima",
+    "@arjuna"
+   ],
+   "beat": "setup",
+   "shot_type": "medium",
+   "panel": "jackal_omen",
+   "camera": "Medium, 50mm, tracking alongside chariot",
+   "lens_mm": 50,
+   "camera_move": "tracking",
+   "action": "Returning from the hunt, @yudhishthira sees a jackal crying on their left and reads it: the Kurus have turned to violence.",
+   "frame": "@yudhishthira LEFT in his chariot, turning his head; @bhima and @arjuna in the chariot behind; the forest blurring.",
+   "motion": [
+    "0-6s: the jackal's cry.",
+    "6-14s: Yudhishthira speaks; the brothers' faces harden."
+   ],
+   "sound": "Jackal yelp, wheels, hooves.",
+   "dialogue": [
+    {
+     "who": "@yudhishthira",
+     "line": "This jackal, speaking to our left, says the sinful Kurus have commenced to oppress us by violence.",
+     "lang": "hi",
+     "lines": "28301-28306"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero, dialogue, action or sacred shot: 3D rig, Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/ForestRuins/L_ForestRuins",
+   "assets": {
+    "freesound": [
+     "FS-675421",
+     "FS-480042"
+    ],
+    "mixamo": [
+     "MX-Talking_fbx_Talking"
+    ],
+    "built": [
+     "SM_krk_rank_chariot",
+     "SM_krk_horse_team"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "28297-28306",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E13-13-02",
+   "scene": "sc13",
+   "dur": 14,
+   "chars": [
+    "@dhatreyika"
+   ],
+   "beat": "reaction",
+   "shot_type": "hero_closeup",
+   "panel": "dhatreyika_weeps",
+   "camera": "Close-up, 85mm, locked off",
+   "lens_mm": 85,
+   "camera_move": "locked off",
+   "action": "At the hermitage they find Draupadi's maid @dhatreyika lying on the ground weeping; she tells Indrasena and the brothers that Jayadratha has taken Draupadi by force: follow the broken branches, quickly.",
+   "frame": "@dhatreyika in close-up on the ground, face wet, pointing down the road.",
+   "motion": [
+    "0-6s: she lifts her head.",
+    "6-14s: she points the way."
+   ],
+   "sound": "Sobbing, then silence.",
+   "dialogue": [
+    {
+     "who": "@dhatreyika",
+     "line": "Jayadratha hath carried away Krishna by force. Turn your cars and follow her quickly!",
+     "lang": "hi",
+     "lines": "28332-28336"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero, dialogue, action or sacred shot: 3D rig, Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/ForestRuins/L_ForestRuins",
+   "assets": {
+    "freesound": [
+     "FS-121965"
+    ],
+    "mixamo": [
+     "MX-Crying_fbx_Crying"
+    ],
+    "india_pack": [
+     "thatched_hut"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "28308-28350",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E13-13-03",
+   "scene": "sc13",
+   "dur": 16,
+   "chars": [
+    "@draupadi",
+    "@jayadratha"
+   ],
+   "beat": "twist",
+   "shot_type": "two_shot",
+   "panel": "name_your_husbands",
+   "camera": "Two-shot in the chariot, 35mm, handheld",
+   "lens_mm": 35,
+   "camera_move": "handheld",
+   "action": "Seeing the Pandava banners, @jayadratha asks @draupadi to name her husbands; from his own chariot she names them one by one and tells him none of his men will live.",
+   "frame": "In the moving chariot: @jayadratha RIGHT looking back over his shoulder in fear; @draupadi LEFT standing tall, pointing back at the approaching banners.",
+   "motion": [
+    "0-6s: he asks.",
+    "6-16s: she points to each banner and names them."
+   ],
+   "sound": "Hooves closing in; conches far behind.",
+   "dialogue": [
+    {
+     "who": "@draupadi",
+     "line": "Now that my heroic husbands are come, not one of ye will be left alive in battle.",
+     "lang": "hi",
+     "lines": "28397-28399"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "route_note": "Hero, dialogue, action or sacred shot: 3D rig, Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/ForestRuins/L_ForestRuins",
+   "assets": {
+    "freesound": [
+     "FS-78974",
+     "FS-675421"
+    ],
+    "built": [
+     "SM_krk_rank_chariot_red"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "28387-28466",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E13-13-04",
+   "scene": "sc13",
+   "dur": 20,
+   "chars": [
+    "@bhima",
+    "@arjuna",
+    "@nakula",
+    "@sahadeva",
+    "@yudhishthira"
+   ],
+   "beat": "action",
+   "shot_type": "wide_action",
+   "panel": "battle_in_silhouette",
+   "camera": "Wide action, 28mm, speed ramps and whip pans",
+   "lens_mm": 28,
+   "camera_move": "whip pans",
+   "action": "The five fall on the Sindhu host: Bhima's mace scatters the guard before Jayadratha's car, Arjuna's arrows darken the air, Nakula leaps down sword in hand, Sahadeva shoots from his car. Deaths are shown only by silhouette, dust and falling banners.",
+   "frame": "Backlit forest clearing full of dust: Pandava chariots LEFT, the Sindhu host RIGHT; silhouettes of falling standards; streaks of arrows across the light.",
+   "motion": [
+    "0-6s: the charge.",
+    "6-14s: whip pans across each brother's moment (impact frames, no wounds, no severed parts).",
+    "14-20s: banners fall; the host breaks."
+   ],
+   "sound": "War cries, mace impacts, arrow streaks, conches; music drums at full.",
+   "dialogue": [],
+   "grade": "S",
+   "route": "3d",
+   "route_note": "Hero, dialogue, action or sacred shot: 3D rig, Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/ForestRuins/L_ForestRuins",
+   "assets": {
+    "freesound": [
+     "FS-764046",
+     "FS-534940",
+     "FS-632099"
+    ],
+    "built": [
+     "SM_krk_gada",
+     "FX-arrow_streak",
+     "FX-impact_card",
+     "SM_krk_rank_chariot",
+     "SM_krk_pandava_archer"
+    ],
+    "planned": [
+     "PLAN-025"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "28470-28536",
+    "verdict": "dramatised"
+   }
+  },
+  {
+   "id": "E13-13-05",
+   "scene": "sc13",
+   "dur": 16,
+   "chars": [
+    "@draupadi",
+    "@yudhishthira",
+    "@bhima"
+   ],
+   "beat": "resolution",
+   "shot_type": "two_shot",
+   "panel": "spare_him_for_dussala",
+   "camera": "Two-shot, 50mm, locked off",
+   "lens_mm": 50,
+   "camera_move": "locked off",
+   "action": "Jayadratha flees, leaving Draupadi behind. @yudhishthira takes her up and tells @bhima to spare the king for their sister Dussala's sake; @draupadi demands he be slain.",
+   "frame": "@yudhishthira LEFT holding @draupadi's hand at Sahadeva's chariot; @bhima RIGHT, mace on shoulder, straining toward the forest track.",
+   "motion": [
+    "0-6s: Yudhishthira's plea.",
+    "6-16s: Draupadi turns on them, fierce."
+   ],
+   "sound": "Battle ambience dying away; horses blowing.",
+   "dialogue": [
+    {
+     "who": "@yudhishthira",
+     "line": "Remembering our sister Dussala and the celebrated Gandhari, thou shouldst not slay the king of Sindhu.",
+     "lang": "hi",
+     "lines": "28563-28566"
+    },
+    {
+     "who": "@draupadi",
+     "line": "That foe who forcibly carries away a wife should never be forgiven, even though he supplicate for mercy!",
+     "lang": "hi",
+     "lines": "28574-28577"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "route_note": "Hero, dialogue, action or sacred shot: 3D rig, Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/ForestRuins/L_ForestRuins",
+   "assets": {
+    "freesound": [
+     "FS-121965"
+    ],
+    "mixamo": [
+     "MX-Standing_Arguing_fbx_Standing_Arguing"
+    ],
+    "built": [
+     "SM_krk_rank_chariot",
+     "SM_krk_gada"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "28537-28578",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E13-14-01",
+   "scene": "sc14",
+   "dur": 14,
+   "chars": [
+    "@arjuna"
+   ],
+   "beat": "action",
+   "shot_type": "action",
+   "panel": "two_miles_shot",
+   "camera": "Medium on Arjuna then a ride along the arrow, 35mm",
+   "lens_mm": 35,
+   "camera_move": "ride along arrow",
+   "action": "Two miles behind the fleeing king, @arjuna shoots arrows inspired with mantras and brings down Jayadratha's horses from that distance.",
+   "frame": "@arjuna LEFT on the speeding chariot at full draw, Gandiva bent, blue-white glint on the arrowhead.",
+   "motion": [
+    "0-5s: full draw.",
+    "5-10s: ride along the arrow through the forest.",
+    "10-14s: far ahead, the horses go down in a cloud of dust (silhouette only)."
+   ],
+   "sound": "Bowstring, arrow whistle, a distant crash.",
+   "dialogue": [],
+   "grade": "S",
+   "route": "3d",
+   "route_note": "Hero, dialogue, action or sacred shot: 3D rig, Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/ForestRuins/L_ForestRuins",
+   "assets": {
+    "freesound": [
+     "FS-534940",
+     "FS-443817"
+    ],
+    "mixamo": [
+     "MX-Pro_Longbow_Pack_zip_standing_aim_overdr"
+    ],
+    "built": [
+     "CAST-arjuna",
+     "SM_krk_great_bow",
+     "FX-arrow_streak",
+     "SM_krk_rank_chariot"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "28592-28598",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E13-14-02",
+   "scene": "sc14",
+   "dur": 16,
+   "chars": [
+    "@bhima",
+    "@jayadratha"
+   ],
+   "beat": "action",
+   "shot_type": "action",
+   "panel": "seized_by_the_hair",
+   "camera": "Tracking, 28mm, handheld",
+   "lens_mm": 28,
+   "camera_move": "tracking",
+   "action": "@jayadratha runs on foot; @bhima leaps down, runs him down, seizes him by the hair and throws him to the ground; @arjuna begs him not to kill.",
+   "frame": "Forest track: @jayadratha RIGHT stumbling in the dust; @bhima LEFT closing in, one hand reaching for his hair.",
+   "motion": [
+    "0-6s: the chase.",
+    "6-11s: Bhima seizes him, lifts and throws (impact frame, cut on contact).",
+    "11-16s: Arjuna's hand on Bhima's shoulder."
+   ],
+   "sound": "Running feet, the throw, a groan; Arjuna's voice.",
+   "dialogue": [
+    {
+     "who": "@arjuna",
+     "line": "Turn round, O prince! How canst thou flee, leaving thy followers in the midst of thy foes?",
+     "lang": "hi",
+     "lines": "28605-28609"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "route_note": "Hero, dialogue, action or sacred shot: 3D rig, Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/ForestRuins/L_ForestRuins",
+   "assets": {
+    "freesound": [
+     "FS-620338",
+     "FS-718749"
+    ],
+    "mixamo": [
+     "MX-Pro_Melee_Axe_Pack_zip_unarmed_run_forwa",
+     "MX-Fall_Flat_fbx_Fall_Flat"
+    ],
+    "built": [
+     "CAST-bhima",
+     "CAST-arjuna",
+     "FX-impact_card"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "28599-28630",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E13-14-03",
+   "scene": "sc14",
+   "dur": 18,
+   "chars": [
+    "@bhima",
+    "@jayadratha"
+   ],
+   "beat": "climax",
+   "shot_type": "hero_closeup",
+   "panel": "five_tufts",
+   "camera": "Close-up, 50mm, locked off; the cut is heard, not seen close",
+   "lens_mm": 50,
+   "camera_move": "locked off",
+   "action": "Held back from killing him, @bhima takes a crescent-headed arrow and shaves Jayadratha's head, leaving five tufts of hair.",
+   "frame": "@bhima LEFT in close-up, crescent arrowhead in hand catching the light; @jayadratha a dazed blur RIGHT; hair drifting down through a shaft of sun.",
+   "motion": [
+    "0-6s: Bhima's line about mercy.",
+    "6-12s: the crescent blade moves out of frame; hair falls through the light.",
+    "12-18s: reveal the shaved head with five tufts from behind, no face."
+   ],
+   "sound": "Five short dry strokes on the soundtrack; no music.",
+   "dialogue": [
+    {
+     "who": "@bhima",
+     "line": "The king is always overflowing with mercy, and thou art always putting obstacles in my way!",
+     "lang": "hi",
+     "lines": "28635-28638"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "route_note": "Hero, dialogue, action or sacred shot: 3D rig, Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/ForestRuins/L_ForestRuins",
+   "assets": {
+    "freesound": [
+     "FS-443817"
+    ],
+    "built": [
+     "CAST-bhima",
+     "SM_krk_arrow_cluster"
+    ],
+    "india_pack": [
+     "quiver"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "28630-28640",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E13-14-04",
+   "scene": "sc14",
+   "dur": 16,
+   "chars": [
+    "@bhima",
+    "@jayadratha"
+   ],
+   "beat": "twist",
+   "shot_type": "over_shoulder",
+   "panel": "say_i_am_a_slave",
+   "camera": "Over-shoulder from behind Bhima, 85mm",
+   "lens_mm": 85,
+   "camera_move": "locked off",
+   "action": "@bhima's terms: in every assembly he must say 'I am the slave of the Pandavas'. Trembling and covered in dust, @jayadratha says 'Be it so.' They chain him into a chariot.",
+   "frame": "Over @bhima's shoulder LEFT, @jayadratha RIGHT on his knees, five tufts on his shaved head, dust on his face.",
+   "motion": [
+    "0-8s: Bhima's terms.",
+    "8-12s: 'Be it so.'",
+    "12-16s: chains clink shut."
+   ],
+   "sound": "Chains, breath.",
+   "dialogue": [
+    {
+     "who": "@bhima",
+     "line": "In public assemblies thou must say: I am the slave of the Pandavas. On this condition alone will I pardon thy life.",
+     "lang": "hi",
+     "lines": "28643-28645"
+    },
+    {
+     "who": "@jayadratha",
+     "line": "Be it so.",
+     "lang": "hi",
+     "lines": "28648"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero, dialogue, action or sacred shot: 3D rig, Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/ForestRuins/L_ForestRuins",
+   "assets": {
+    "freesound": [
+     "FS-718749"
+    ],
+    "mixamo": [
+     "MX-Kneeling_Down_fbx_Kneeling_Down"
+    ],
+    "built": [
+     "CAST-bhima",
+     "SM_krk_rank_chariot"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "28641-28651",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E13-14-05",
+   "scene": "sc14",
+   "dur": 21,
+   "chars": [
+    "@yudhishthira",
+    "@draupadi",
+    "@jayadratha",
+    "@bhima",
+    "@arjuna"
+   ],
+   "beat": "resolution",
+   "shot_type": "wide",
+   "panel": "thou_art_free",
+   "camera": "Wide, 35mm, slow push toward Yudhishthira",
+   "lens_mm": 35,
+   "camera_move": "slow push-in",
+   "action": "At the hermitage, among Markandeya and the sages, @yudhishthira smiles and has him set free; @draupadi, reading the king's mind, says 'Let him off.' @jayadratha bows and goes, his head bent in shame.",
+   "frame": "Yudhishthira centre on a seat among seated sages; @bhima and @arjuna LEFT; @draupadi beside the king; @jayadratha RIGHT bowing with five tufts on his head.",
+   "motion": [
+    "0-7s: Bhima: tell Draupadi he is our slave.",
+    "7-14s: Draupadi: let him off.",
+    "14-21s: Yudhishthira frees him; he bows and walks out frame right."
+   ],
+   "sound": "Hermitage fire, birds, then the quiet of shame.",
+   "dialogue": [
+    {
+     "who": "@draupadi",
+     "line": "Let him off! He hath become a slave of the king's, and thou hast disfigured him with five tufts of hair.",
+     "lang": "hi",
+     "lines": "28658-28661"
+    },
+    {
+     "who": "@yudhishthira",
+     "line": "Thou art a free man now. Go, and be careful not to do such a thing again.",
+     "lang": "hi",
+     "lines": "28666-28668"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero, dialogue, action or sacred shot: 3D rig, Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/ForestRuins/L_ForestRuins",
+   "assets": {
+    "freesound": [
+     "FS-510767"
+    ],
+    "mixamo": [
+     "MX-Sitting_Talking_fbx_Sitting_Talking",
+     "MX-Quick_Informal_Bow_fbx_Quick_Informal_Bo"
+    ],
+    "built": [
+     "SET-forest_ruins"
+    ],
+    "india_pack": [
+     "havan_kund",
+     "thatched_hut"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "28652-28677",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E13-15-01",
+   "scene": "sc15",
+   "dur": 14,
+   "chars": [
+    "@jayadratha"
+   ],
+   "beat": "setup",
+   "shot_type": "water",
+   "panel": "ganga_leaves_the_hills",
+   "camera": "Extreme wide, 24mm, slow push-in",
+   "lens_mm": 24,
+   "camera_move": "slow push-in",
+   "action": "Jayadratha goes to where the Ganga leaves the mountains for the plains and sits in severe penance to the three-eyed god.",
+   "frame": "Wide stony riverbed and cold green water pouring out of the last hills onto the plain; one small seated figure on a flat stone.",
+   "motion": [
+    "0-7s: push in over the river.",
+    "7-14s: find the small seated figure."
+   ],
+   "sound": "River roar, wind, no birds.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "ai",
+   "route_note": "River and land plate driven from our L_Ganga layout render; Jayadratha on the stone stays 3D on top.",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "assets": {
+    "megascans": [
+     "MS-78199825",
+     "MS-2aa8be0f"
+    ],
+    "freesound": [
+     "FS-588179",
+     "FS-869104"
+    ],
+    "polyhaven": [
+     "PO-river_walk_1"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "28676-28679",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E13-15-02",
+   "scene": "sc15",
+   "dur": 14,
+   "chars": [
+    "@jayadratha"
+   ],
+   "beat": "setup",
+   "shot_type": "hero_closeup",
+   "panel": "penance_face",
+   "camera": "Close-up, 85mm, locked off",
+   "lens_mm": 85,
+   "camera_move": "locked off",
+   "action": "@jayadratha in penance, five tufts on his head, eyes shut, burning with shame and the wish for revenge.",
+   "frame": "@jayadratha in close-up, ash on his forehead, lips moving silently, the five tufts lit by low sun.",
+   "motion": [
+    "0-7s: his lips move in prayer.",
+    "7-14s: his eyes open, hard."
+   ],
+   "sound": "River, a low drone.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero, dialogue, action or sacred shot: 3D rig, Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "assets": {
+    "freesound": [
+     "FS-588179"
+    ],
+    "mixamo": [
+     "MX-Praying_fbx_Praying"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "28677-28681",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E13-15-03",
+   "scene": "sc15",
+   "dur": 16,
+   "chars": [
+    "@shiva",
+    "@uma",
+    "@jayadratha"
+   ],
+   "beat": "reveal",
+   "shot_type": "sacred",
+   "panel": "shiva_appears",
+   "camera": "Locked symmetrical wide, 35mm, zero camera movement",
+   "lens_mm": 35,
+   "camera_move": "locked off",
+   "action": "@shiva, three-eyed, appears in person with @uma to accept his offerings; @jayadratha asks to defeat all five sons of Pandu.",
+   "frame": "Strictly symmetrical frame: @shiva centre in pale ash-blue light with matted locks and the crescent moon, @uma beside him in soft rose-gold; @jayadratha LEFT foreground kneeling, back to camera.",
+   "motion": [
+    "0-6s: light blooms over the water; the god is there, still.",
+    "6-16s: Jayadratha asks his boon."
+   ],
+   "sound": "One deep bell, then a held choral drone.",
+   "dialogue": [
+    {
+     "who": "@jayadratha",
+     "line": "May I be able to defeat in battle all the five sons of Pandu on their chariots!",
+     "lang": "hi",
+     "lines": "28683-28684"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "route_note": "Hero, dialogue, action or sacred shot: 3D rig, Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "assets": {
+    "freesound": [
+     "FS-436421",
+     "FS-553453"
+    ],
+    "mixamo": [
+     "MX-Kneeling_Idle_fbx_Kneeling_Idle"
+    ],
+    "built": [
+     "UE-Fab_Lord_Shiva",
+     "FX-sacred_ring"
+    ],
+    "india_pack": [
+     "trishul"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "28679-28685",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E13-15-04",
+   "scene": "sc15",
+   "dur": 16,
+   "chars": [
+    "@shiva"
+   ],
+   "beat": "twist",
+   "shot_type": "hero_closeup",
+   "panel": "save_arjuna",
+   "camera": "Close-up, 85mm, locked off",
+   "lens_mm": 85,
+   "camera_move": "locked off",
+   "action": "@shiva answers: this cannot be. Arjuna is Nara, protected by Narayana; but for one single day Jayadratha may hold back the other four.",
+   "frame": "@shiva in close-up, calm and grave, third eye softly lit, river light moving on his face.",
+   "motion": [
+    "0-8s: 'This cannot be.'",
+    "8-16s: the boon, with a single raised finger."
+   ],
+   "sound": "Drone holds; the river under.",
+   "dialogue": [
+    {
+     "who": "@shiva",
+     "line": "This cannot be. None can slay or conquer them. Arjuna is Nara; Narayana is his friend.",
+     "lang": "hi",
+     "lines": "28685-28690"
+    },
+    {
+     "who": "@shiva",
+     "line": "Thou shalt, however, be able to vanquish for a single day only the four sons of Pandu.",
+     "lang": "hi",
+     "lines": "28806-28808"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "route_note": "Hero, dialogue, action or sacred shot: 3D rig, Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "assets": {
+    "freesound": [
+     "FS-553453"
+    ],
+    "built": [
+     "UE-Fab_Lord_Shiva",
+     "FX-sacred_ring"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "28685-28808",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E13-15-05",
+   "scene": "sc15",
+   "dur": 10,
+   "chars": [
+    "@jayadratha"
+   ],
+   "beat": "transition",
+   "shot_type": "medium",
+   "panel": "seed_of_the_wheel",
+   "camera": "Medium, 50mm, slow push-in to black",
+   "lens_mm": 50,
+   "camera_move": "slow push-in",
+   "action": "@shiva vanishes with @uma; @jayadratha rises alone by the river and goes home. The boon will close the gate of the wheel formation years later (S6E19).",
+   "frame": "@jayadratha LEFT standing by the empty river, the light fading, the five tufts against the sky.",
+   "motion": [
+    "0-6s: he rises.",
+    "6-10s: push to black on his face."
+   ],
+   "sound": "Bell decays; a single war drum beat far away, then silence.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero, dialogue, action or sacred shot: 3D rig, Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "assets": {
+    "freesound": [
+     "FS-632099",
+     "FS-588179"
+    ],
+    "mixamo": [
+     "MX-Pro_Magic_Pack_zip_Standing_Idle_03"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "28811-28819",
+    "verdict": "canon"
+   }
+  }
+ ]
+}

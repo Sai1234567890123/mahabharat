@@ -1,0 +1,10 @@
+{
+ "_about": "PR facts snapshotted with `gh api repos/Sai1234567890123/mahabharat/pulls/N` (GET) on 2026-12-11 so the dashboard builds offline. Refresh by hand; build_hub.py never calls the network.",
+ "repo": "Sai1234567890123/mahabharat",
+ "taken": "2026-12-11",
+ "pulls": [
+  {"number": 35, "title": "World concept prompts for Nano Banana 3 and a master asset register", "state": "closed", "merged": true, "merged_at": "2026-12-10T09:43:17Z", "head": "claude/project-thread-6eo2b5", "base": "main", "changed_files": 6, "additions": 6295, "deletions": 0, "feeds": "assets (master_register.csv)"},
+  {"number": 36, "title": "Asset sheet: thumbnail fetcher and sheet builder", "state": "closed", "merged": false, "merged_at": null, "head": "claude/project-thread-58uc6h", "base": "main", "changed_files": 6, "additions": 803, "deletions": 4, "feeds": "assets (closed without merge)"},
+  {"number": 37, "title": "Concept rebuild: cloud Blender builds of 392 concepts + 330 reels with scoring", "state": "closed", "merged": true, "merged_at": "2026-12-11T04:08:28Z", "head": "claude/project-thread-wlsqaj", "base": "main", "changed_files": 42, "additions": 5074, "deletions": 0, "feeds": "concept rebuild (targets.py, specs/)"}
+ ]
+}

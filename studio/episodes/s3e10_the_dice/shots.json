@@ -1,0 +1,4768 @@
+{
+  "episode": "s3e10_the_dice",
+  "season": 3,
+  "ep": 10,
+  "title": "The Dice",
+  "runtime_s": 1200,
+  "aspect": "16:9 with 9:16 safe centre band",
+  "source": "Ganguli, Sabha Parva (mahabharat-research/source/B02-sabha.txt) lines 4670-7941 (B02C047-B02C078)",
+  "location": "The new crystal-arched dice hall of Hastinapura: a thousand pale sandstone and marble columns, gold and lapis inlay, many-coloured carpets, raised seats for the kings in pairs, the blind king on a carved throne at the head, the dice board on a low cloth-covered dais in the centre. Oil lamps on pillars. Vedic era, no glass, no paper, no stone idols.",
+  "scenes": [
+    {
+      "id": "sc01",
+      "title": "The Pale Prince",
+      "dur_s": 75,
+      "lines": "4742-4800, 4990-5012",
+      "verdict": "canon + dramatised",
+      "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+      "world_code": "HST",
+      "location": "Dhritarashtra's private hall, Hastinapura, lamplight; flashback to Maya's hall at Indraprastha",
+      "screen_direction": "Dhritarashtra CENTRE on throne facing camera; Shakuni LEFT facing right; Duryodhana RIGHT facing left"
+    },
+    {
+      "id": "sc02",
+      "title": "Betting Is My Bow",
+      "dur_s": 65,
+      "lines": "4720-4728, 5400-5412",
+      "verdict": "canon",
+      "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+      "world_code": "HST",
+      "location": "Duryodhana's chamber, Hastinapura, night",
+      "screen_direction": "Shakuni LEFT facing right; Duryodhana RIGHT facing left"
+    },
+    {
+      "id": "sc03",
+      "title": "The Hall of a Thousand Columns",
+      "dur_s": 70,
+      "lines": "5305-5337, 5413-5489",
+      "verdict": "canon",
+      "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+      "world_code": "HST",
+      "location": "Hastinapura: the king's throne room, then the new dice hall rising",
+      "screen_direction": "Duryodhana LEFT facing right; Dhritarashtra RIGHT facing left"
+    },
+    {
+      "id": "sc04",
+      "title": "Vidura's Warning",
+      "dur_s": 60,
+      "lines": "5494-5512",
+      "verdict": "canon",
+      "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+      "world_code": "HST",
+      "location": "Dhritarashtra's throne room, Hastinapura",
+      "screen_direction": "Vidura LEFT facing right; Dhritarashtra RIGHT facing left"
+    },
+    {
+      "id": "sc05",
+      "title": "The Invitation",
+      "dur_s": 75,
+      "lines": "5516-5633",
+      "verdict": "canon",
+      "matched_ue5_world": "/Game/Unbuilt/L_MayaSabha",
+      "world_code": "MYS",
+      "location": "Yudhishthira's assembly hall at Indraprastha (Maya's hall), then the road to Hastinapura",
+      "screen_direction": "Vidura RIGHT facing left (he comes from Hastinapura); Yudhishthira LEFT facing right"
+    },
+    {
+      "id": "sc06",
+      "title": "The First Throw",
+      "dur_s": 85,
+      "lines": "5652-5776",
+      "verdict": "canon",
+      "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+      "world_code": "HST",
+      "location": "The new crystal-arched dice hall of Hastinapura: a thousand pale sandstone and marble columns, gold and lapis inlay, many-coloured carpets, raised seats for the kings in pairs, the blind king on a carved throne at the head, the dice board on a low cloth-covered dais in the centre. Oil lamps on pillars. Vedic era, no glass, no paper, no stone idols.",
+      "screen_direction": "LOCKED for sc06-sc14: Pandavas LEFT facing right; Shakuni, Duryodhana, Duhshasana, Karna RIGHT facing left; Dhritarashtra at the head (back centre); Bhishma, Drona, Kripa, Vidura behind him"
+    },
+    {
+      "id": "sc07",
+      "title": "The Stakes",
+      "dur_s": 75,
+      "lines": "5778-6150",
+      "verdict": "dramatised",
+      "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+      "world_code": "HST",
+      "location": "The new crystal-arched dice hall of Hastinapura: a thousand pale sandstone and marble columns, gold and lapis inlay, many-coloured carpets, raised seats for the kings in pairs, the blind king on a carved throne at the head, the dice board on a low cloth-covered dais in the centre. Oil lamps on pillars. Vedic era, no glass, no paper, no stone idols.",
+      "screen_direction": "Pandavas LEFT facing right; Shakuni RIGHT facing left; Vidura beside Dhritarashtra (back centre)"
+    },
+    {
+      "id": "sc08",
+      "title": "Brothers, Himself, Her",
+      "dur_s": 100,
+      "lines": "6151-6311",
+      "verdict": "canon",
+      "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+      "world_code": "HST",
+      "location": "The new crystal-arched dice hall of Hastinapura: a thousand pale sandstone and marble columns, gold and lapis inlay, many-coloured carpets, raised seats for the kings in pairs, the blind king on a carved throne at the head, the dice board on a low cloth-covered dais in the centre. Oil lamps on pillars. Vedic era, no glass, no paper, no stone idols.",
+      "screen_direction": "Pandavas LEFT facing right; Shakuni RIGHT facing left; elders back centre"
+    },
+    {
+      "id": "sc09",
+      "title": "The Question",
+      "dur_s": 80,
+      "lines": "6313-6460",
+      "verdict": "canon",
+      "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+      "world_code": "HST",
+      "location": "The dice hall, and Draupadi's chambers in the women's quarters of the Kuru palace",
+      "screen_direction": "Hall: as sc06. Chambers: Pratikamin RIGHT facing left (he comes from the hall); Draupadi LEFT facing right"
+    },
+    {
+      "id": "sc10",
+      "title": "By the Hair",
+      "dur_s": 80,
+      "lines": "6466-6560, 6835-6850",
+      "verdict": "canon",
+      "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+      "world_code": "HST",
+      "location": "Women's quarters corridor to the dice hall; then the hall floor",
+      "screen_direction": "Duhshasana drags Draupadi from the back of the hall toward its centre; camera stays behind the Pandavas so they hold LEFT and the Kaurava seats hold RIGHT; her face is always toward camera"
+    },
+    {
+      "id": "sc11",
+      "title": "Vikarna Speaks",
+      "dur_s": 85,
+      "lines": "6563-6668",
+      "verdict": "canon",
+      "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+      "world_code": "HST",
+      "location": "The new crystal-arched dice hall of Hastinapura: a thousand pale sandstone and marble columns, gold and lapis inlay, many-coloured carpets, raised seats for the kings in pairs, the blind king on a carved throne at the head, the dice board on a low cloth-covered dais in the centre. Oil lamps on pillars. Vedic era, no glass, no paper, no stone idols.",
+      "screen_direction": "Pandavas LEFT facing right; Vikarna stands up on the Kaurava side RIGHT, facing left; Karna RIGHT facing left"
+    },
+    {
+      "id": "sc12",
+      "title": "The Cloth That Never Ends",
+      "dur_s": 100,
+      "lines": "6668-6740",
+      "verdict": "canon + dramatised",
+      "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+      "world_code": "HST",
+      "location": "The new crystal-arched dice hall of Hastinapura: a thousand pale sandstone and marble columns, gold and lapis inlay, many-coloured carpets, raised seats for the kings in pairs, the blind king on a carved throne at the head, the dice board on a low cloth-covered dais in the centre. Oil lamps on pillars. Vedic era, no glass, no paper, no stone idols.",
+      "screen_direction": "Draupadi CENTRE facing camera; Duhshasana RIGHT of her facing left; Pandavas LEFT; one cutaway to Krishna in Dwaraka (LEFT of frame facing right, the same side as the Pandavas)"
+    },
+    {
+      "id": "sc13",
+      "title": "The Thigh and the Jackal",
+      "dur_s": 90,
+      "lines": "6956-7112",
+      "verdict": "canon",
+      "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+      "world_code": "HST",
+      "location": "The new crystal-arched dice hall of Hastinapura: a thousand pale sandstone and marble columns, gold and lapis inlay, many-coloured carpets, raised seats for the kings in pairs, the blind king on a carved throne at the head, the dice board on a low cloth-covered dais in the centre. Oil lamps on pillars. Vedic era, no glass, no paper, no stone idols.",
+      "screen_direction": "Duryodhana RIGHT facing left; Bhima LEFT facing right; Dhritarashtra back centre; Draupadi centre"
+    },
+    {
+      "id": "sc14",
+      "title": "The Second Game",
+      "dur_s": 75,
+      "lines": "7114-7122, 7229-7445",
+      "verdict": "canon",
+      "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+      "world_code": "HST",
+      "location": "The new crystal-arched dice hall of Hastinapura: a thousand pale sandstone and marble columns, gold and lapis inlay, many-coloured carpets, raised seats for the kings in pairs, the blind king on a carved throne at the head, the dice board on a low cloth-covered dais in the centre. Oil lamps on pillars. Vedic era, no glass, no paper, no stone idols.",
+      "screen_direction": "Pandavas LEFT facing right; Shakuni RIGHT facing left; messenger enters from the RIGHT on the road"
+    },
+    {
+      "id": "sc15",
+      "title": "The Vows",
+      "dur_s": 85,
+      "lines": "7450-7598, 7808-7880",
+      "verdict": "canon",
+      "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+      "world_code": "HST",
+      "location": "The dice hall, then the city gate and the road out of Hastinapura under a strange sky",
+      "screen_direction": "Hall: Pandavas LEFT facing right; Duhshasana, Duryodhana, Karna, Shakuni RIGHT facing left. Gate: the Pandavas walk LEFT to RIGHT, out of the city"
+    }
+  ],
+  "shots": [
+    {
+      "id": "E10-01-01",
+      "scene": "sc01",
+      "dur": 14,
+      "chars": [],
+      "beat": "hook",
+      "shot_type": "establishing_wide",
+      "panel": "hastinapura_dusk_return",
+      "camera": "Extreme wide, 24mm, slow push-in",
+      "lens_mm": 24,
+      "camera_move": "slow push-in",
+      "action": "Hastinapura at dusk; a small royal chariot party returns through the gate from Indraprastha.",
+      "frame": "Painted wide of white Hastinapura stacked on terraces above the Ganga at dusk, lamps being lit on the walls, a framed foreground of temple-tree blossoms. A tiny chariot party crosses the gate arch. Figures under 4 percent of frame.",
+      "motion": [
+        "0-8s: slow push toward the gate, lamps flicker on along the wall",
+        "8-14s: the chariot party passes under the arch, dust drifts right"
+      ],
+      "sound": "Evening wind, far temple bell, chariot wheels on packed earth.",
+      "grade": "B",
+      "route": "ai",
+      "route_note": "Establishing wide of the city: drive from our Unreal L_Hastinapur layout render (depth + first frame). The chariot party is a 3D layer (HST-royal_chariot) composited on top; no faces in this shot.",
+      "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+      "assets": {
+        "built": [
+          "HST-palace",
+          "HST-gate_arch",
+          "HST-wall_section"
+        ],
+        "polyhaven": [
+          "PO-qwantani_dusk_2"
+        ],
+        "freesound": [
+          "FS-726317",
+          "FS-671260",
+          "FS-437081"
+        ]
+      },
+      "ref": "",
+      "canon": {
+        "lines": "4742-4746",
+        "verdict": "dramatised"
+      }
+    },
+    {
+      "id": "E10-01-02",
+      "scene": "sc01",
+      "dur": 16,
+      "chars": [
+        "@shakuni",
+        "@duryodhana",
+        "@dhritarashtra"
+      ],
+      "beat": "setup",
+      "shot_type": "medium",
+      "panel": "shakuni_presents_duryodhana",
+      "camera": "Medium wide, 35mm, slow dolly left to right",
+      "lens_mm": 35,
+      "camera_move": "slow dolly",
+      "action": "Shakuni leads a pale, hollow-eyed Duryodhana before the blind king and speaks for him.",
+      "frame": "Lamplit private hall. Dhritarashtra seated centre on a carved throne, eyes unseeing, hands on the armrests. Shakuni LEFT, bowing, one palm open toward Duryodhana, who stands RIGHT with shoulders sunk and face grey under the lamps.",
+      "motion": [
+        "0-6s: Shakuni steps in and bows",
+        "6-12s: he gestures to Duryodhana while speaking",
+        "12-16s: Dhritarashtra turns his head toward the voice"
+      ],
+      "sound": "Lamp hiss, cloth rustle, low drone.",
+      "dialogue": [
+        {
+          "who": "@shakuni",
+          "line": "Great king, Duryodhana has lost his colour. He is pale, thin, and eaten by worry.",
+          "lang": "hi",
+          "lines": "4752-4754"
+        }
+      ],
+      "grade": "A",
+      "route": "3d",
+      "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+      "assets": {
+        "megascans": [
+          "MS-e937396d",
+          "MS-133c3d6b"
+        ],
+        "ambientcg": [
+          "AM-Marble016"
+        ],
+        "built": [
+          "HST-throne_hall",
+          "HST-lamp_pillar"
+        ],
+        "planned": [
+          "PLAN-045"
+        ],
+        "india_pack": [
+          "sabha_throne",
+          "sandstone_pillar",
+          "deepam"
+        ],
+        "sketchfab": [
+          "SK-7c37befafb"
+        ],
+        "mixamo": [
+          "MX-Talking_fbx_Talking"
+        ],
+        "freesound": [
+          "FS-473854"
+        ]
+      },
+      "ref": "",
+      "canon": {
+        "lines": "4742-4756",
+        "verdict": "canon"
+      }
+    },
+    {
+      "id": "E10-01-03",
+      "scene": "sc01",
+      "dur": 14,
+      "chars": [
+        "@dhritarashtra"
+      ],
+      "beat": "reaction",
+      "shot_type": "hero_closeup",
+      "panel": "blind_king_asks",
+      "camera": "Close-up, 85mm, locked",
+      "lens_mm": 85,
+      "camera_move": "locked",
+      "action": "Dhritarashtra asks his son what he lacks; all the wealth of the Kurus is his.",
+      "frame": "Close-up of Dhritarashtra, eyes clouded and still, head tilted to listen, a warm lamp at frame right, dark carved screen behind.",
+      "motion": [
+        "0-14s: he speaks slowly, one hand lifting from the armrest toward where his son stands"
+      ],
+      "sound": "Room tone, lamp flicker.",
+      "dialogue": [
+        {
+          "who": "@dhritarashtra",
+          "line": "Why do you grieve, my son, as if you had nothing?",
+          "lang": "hi",
+          "lines": "4771"
+        }
+      ],
+      "grade": "A",
+      "route": "3d",
+      "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+      "assets": {
+        "megascans": [
+          "MS-e937396d",
+          "MS-133c3d6b"
+        ],
+        "ambientcg": [
+          "AM-Marble016"
+        ],
+        "built": [
+          "HST-throne_hall",
+          "HST-lamp_pillar"
+        ],
+        "planned": [
+          "PLAN-045"
+        ],
+        "india_pack": [
+          "sabha_throne",
+          "sandstone_pillar",
+          "deepam"
+        ],
+        "freesound": [
+          "FS-680476"
+        ]
+      },
+      "ref": "",
+      "canon": {
+        "lines": "4759-4771",
+        "verdict": "canon"
+      }
+    },
+    {
+      "id": "E10-01-04",
+      "scene": "sc01",
+      "dur": 17,
+      "chars": [
+        "@duryodhana",
+        "@bhima",
+        "@arjuna",
+        "@draupadi"
+      ],
+      "beat": "twist",
+      "shot_type": "medium",
+      "panel": "crystal_pool_memory",
+      "camera": "Medium wide, 35mm, slow push-in, painted flashback grade",
+      "lens_mm": 35,
+      "camera_move": "slow push-in",
+      "action": "Memory: in Maya's hall Duryodhana takes real water for crystal and falls in; Bhima and Arjuna laugh, and far off Draupadi and her women laugh too.",
+      "frame": "Maya's hall at Indraprastha in a soft painted wash: green malachite pillars, a pool so clear it reads as floor. Duryodhana mid-fall, cloth already darkening with water. Bhima and Arjuna small at LEFT laughing; on a far gallery Draupadi among women, faces turned toward him, one hand at her mouth.",
+      "motion": [
+        "0-6s: he steps onto what he thinks is crystal",
+        "6-11s: splash, he goes in to the waist",
+        "11-17s: laughter from the gallery; push in on his wet, burning face"
+      ],
+      "sound": "Water splash, echoing laughter, laughter cut off by a low drone swell.",
+      "dialogue": [
+        {
+          "who": "@duryodhana",
+          "line": "Bhima laughed, and Arjuna. And Draupadi with her women joined the laughter.",
+          "lang": "hi",
+          "lines": "5003-5005"
+        }
+      ],
+      "grade": "A",
+      "route": "3d",
+      "matched_ue5_world": "/Game/Unbuilt/L_MayaSabha",
+      "assets": {
+        "planned": [
+          "PLAN-043"
+        ],
+        "ambientcg": [
+          "AM-Onyx015"
+        ],
+        "built": [
+          "CITY-Indraprastha"
+        ],
+        "freesound": [
+          "FS-678668",
+          "FS-474015"
+        ]
+      },
+      "ref": "",
+      "canon": {
+        "lines": "4994-5008",
+        "verdict": "dramatised"
+      }
+    },
+    {
+      "id": "E10-01-05",
+      "scene": "sc01",
+      "dur": 14,
+      "chars": [
+        "@duryodhana"
+      ],
+      "beat": "resolution",
+      "shot_type": "hero_closeup",
+      "panel": "duryodhana_envy",
+      "camera": "Close-up, 85mm, slow push-in",
+      "lens_mm": 85,
+      "camera_move": "slow push-in",
+      "action": "Back in the present, Duryodhana admits his envy.",
+      "frame": "Close-up of Duryodhana in lamplight, jaw tight, eyes wet and hard, gold earrings catching the flame, dark ground behind.",
+      "motion": [
+        "0-14s: slow push-in as he speaks; on the last word he looks past camera, toward Indraprastha"
+      ],
+      "sound": "Low drone, single tabla knock on the cut.",
+      "dialogue": [
+        {
+          "who": "@duryodhana",
+          "line": "Since I saw Yudhishthira's wealth, nothing I enjoy gives me any pleasure.",
+          "lang": "hi",
+          "lines": "4782-4783"
+        }
+      ],
+      "grade": "A",
+      "route": "3d",
+      "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+      "assets": {
+        "megascans": [
+          "MS-e937396d",
+          "MS-133c3d6b"
+        ],
+        "ambientcg": [
+          "AM-Marble016"
+        ],
+        "built": [
+          "HST-throne_hall",
+          "HST-lamp_pillar"
+        ],
+        "planned": [
+          "PLAN-045"
+        ],
+        "india_pack": [
+          "sabha_throne",
+          "sandstone_pillar",
+          "deepam"
+        ],
+        "freesound": [
+          "FS-473854",
+          "FS-130408"
+        ]
+      },
+      "ref": "",
+      "canon": {
+        "lines": "4773-4790",
+        "verdict": "canon"
+      }
+    },
+    {
+      "id": "E10-02-01",
+      "scene": "sc02",
+      "dur": 16,
+      "chars": [
+        "@shakuni",
+        "@duryodhana"
+      ],
+      "beat": "setup",
+      "shot_type": "two_shot",
+      "panel": "uncle_and_nephew",
+      "camera": "Two-shot, 50mm, slow arc",
+      "lens_mm": 50,
+      "camera_move": "slow arc",
+      "action": "Shakuni sits close to Duryodhana and tells him Yudhishthira loves dice and cannot refuse a challenge.",
+      "frame": "Night chamber, one oil lamp between them on a low stand. Shakuni LEFT leaning forward, Duryodhana RIGHT half-turned away. Deep shadow, warm rim light.",
+      "motion": [
+        "0-8s: slow arc round to Shakuni's side",
+        "8-16s: Duryodhana turns back toward him, listening"
+      ],
+      "sound": "Lamp flame, night insects outside.",
+      "dialogue": [
+        {
+          "who": "@shakuni",
+          "line": "Kunti's son loves dice, though he does not know how to play. Asked to play, he cannot refuse.",
+          "lang": "hi",
+          "lines": "4723-4725"
+        }
+      ],
+      "grade": "A",
+      "route": "3d",
+      "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+      "assets": {
+        "megascans": [
+          "MS-e937396d",
+          "MS-133c3d6b"
+        ],
+        "ambientcg": [
+          "AM-Marble016"
+        ],
+        "built": [
+          "HST-throne_hall",
+          "HST-lamp_pillar"
+        ],
+        "planned": [
+          "PLAN-045"
+        ],
+        "india_pack": [
+          "sabha_throne",
+          "sandstone_pillar",
+          "deepam"
+        ],
+        "sketchfab": [
+          "SK-18ed0a1957"
+        ],
+        "mixamo": [
+          "MX-Sitting_Talking_fbx_Sitting_Talking"
+        ],
+        "freesound": [
+          "FS-680476"
+        ]
+      },
+      "ref": "",
+      "canon": {
+        "lines": "4720-4728",
+        "verdict": "canon"
+      }
+    },
+    {
+      "id": "E10-02-02",
+      "scene": "sc02",
+      "dur": 15,
+      "chars": [
+        "@shakuni"
+      ],
+      "beat": "hook",
+      "shot_type": "hero_closeup",
+      "panel": "none_equal_at_dice",
+      "camera": "Close-up, 85mm, locked",
+      "lens_mm": 85,
+      "camera_move": "locked",
+      "action": "Shakuni says no one on earth is his equal at dice.",
+      "frame": "Close-up of Shakuni, half his face in shadow, a thin smile, eyes steady on Duryodhana off-frame right.",
+      "motion": [
+        "0-15s: he speaks without blinking; the lamp flame bends once"
+      ],
+      "sound": "Silence under the voice; a faint bowed drone.",
+      "dialogue": [
+        {
+          "who": "@shakuni",
+          "line": "There is none equal to me at dice on earth, no, not in the three worlds.",
+          "lang": "hi",
+          "lines": "4725-4726"
+        }
+      ],
+      "grade": "S",
+      "route": "3d",
+      "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+      "assets": {
+        "megascans": [
+          "MS-e937396d",
+          "MS-133c3d6b"
+        ],
+        "ambientcg": [
+          "AM-Marble016"
+        ],
+        "built": [
+          "HST-throne_hall",
+          "HST-lamp_pillar"
+        ],
+        "planned": [
+          "PLAN-045"
+        ],
+        "india_pack": [
+          "sabha_throne",
+          "sandstone_pillar",
+          "deepam"
+        ],
+        "freesound": [
+          "FS-473854"
+        ]
+      },
+      "ref": "",
+      "canon": {
+        "lines": "4722-4728",
+        "verdict": "canon"
+      }
+    },
+    {
+      "id": "E10-02-03",
+      "scene": "sc02",
+      "dur": 16,
+      "chars": [
+        "@shakuni"
+      ],
+      "beat": "twist",
+      "shot_type": "insert",
+      "panel": "dice_on_board",
+      "camera": "Insert, 100mm macro, slow slide",
+      "lens_mm": 100,
+      "camera_move": "slow slide",
+      "action": "The dice lie on the board as Shakuni names them his weapons.",
+      "frame": "Macro of the dice board on a red cloth: long four-sided dice of pale wood with pip marks, resting still. Shakuni's hand rests flat on the cloth at frame edge, not holding them. Lamp glint.",
+      "motion": [
+        "0-16s: slow slide along the board; the dice stay still; the lamp light shivers across the pips"
+      ],
+      "sound": "A single dry wooden knock, then silence.",
+      "dialogue": [
+        {
+          "who": "@shakuni",
+          "line": "Betting is my bow, the dice are my arrows, the marks on them my bowstring, the board my chariot.",
+          "lang": "hi",
+          "lines": "5408-5409"
+        }
+      ],
+      "grade": "S",
+      "route": "3d",
+      "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+      "assets": {
+        "megascans": [
+          "MS-e937396d",
+          "MS-133c3d6b"
+        ],
+        "ambientcg": [
+          "AM-Marble016"
+        ],
+        "built": [
+          "HST-throne_hall",
+          "HST-lamp_pillar"
+        ],
+        "planned": [
+          "PLAN-045"
+        ],
+        "india_pack": [
+          "sabha_throne",
+          "sandstone_pillar",
+          "deepam"
+        ],
+        "freesound": [
+          "FS-130422"
+        ]
+      },
+      "ref": "",
+      "canon": {
+        "lines": "5405-5409",
+        "verdict": "canon"
+      }
+    },
+    {
+      "id": "E10-02-04",
+      "scene": "sc02",
+      "dur": 18,
+      "chars": [
+        "@duryodhana",
+        "@shakuni"
+      ],
+      "beat": "resolution",
+      "shot_type": "over_shoulder",
+      "panel": "tell_the_king",
+      "camera": "Over-shoulder, 50mm, slow push-in on Duryodhana",
+      "lens_mm": 50,
+      "camera_move": "slow push-in",
+      "action": "Duryodhana takes the plan; Shakuni says it must go to the king first.",
+      "frame": "Over Shakuni's shoulder (LEFT foreground, out of focus) onto Duryodhana RIGHT, colour coming back into his face, lamp warm on him.",
+      "motion": [
+        "0-10s: Duryodhana straightens",
+        "10-18s: he stands and looks toward the door of the king's hall"
+      ],
+      "sound": "Lamp, footsteps on stone.",
+      "dialogue": [
+        {
+          "who": "@shakuni",
+          "line": "Tell all this to the king. Commanded by your father, I will win everything he has.",
+          "lang": "hi",
+          "lines": "4729-4731"
+        }
+      ],
+      "grade": "B",
+      "route": "3d",
+      "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+      "assets": {
+        "megascans": [
+          "MS-e937396d",
+          "MS-133c3d6b"
+        ],
+        "ambientcg": [
+          "AM-Marble016"
+        ],
+        "built": [
+          "HST-throne_hall",
+          "HST-lamp_pillar"
+        ],
+        "planned": [
+          "PLAN-045"
+        ],
+        "india_pack": [
+          "sabha_throne",
+          "sandstone_pillar",
+          "deepam"
+        ],
+        "freesound": [
+          "FS-637550"
+        ]
+      },
+      "ref": "",
+      "canon": {
+        "lines": "4723-4731",
+        "verdict": "canon"
+      }
+    },
+    {
+      "id": "E10-03-01",
+      "scene": "sc03",
+      "dur": 16,
+      "chars": [
+        "@duryodhana",
+        "@dhritarashtra"
+      ],
+      "beat": "setup",
+      "shot_type": "two_shot",
+      "panel": "father_refuses",
+      "camera": "Two-shot, 40mm, locked",
+      "lens_mm": 40,
+      "camera_move": "locked",
+      "action": "Dhritarashtra first scolds his son's envy and tells him to make his own sacrifice instead.",
+      "frame": "Throne room by day. Duryodhana LEFT, standing tense; Dhritarashtra RIGHT on the throne, one hand raised in refusal.",
+      "motion": [
+        "0-8s: the king speaks, hand raised",
+        "8-16s: Duryodhana's fists close at his sides"
+      ],
+      "sound": "Room tone, pigeons in the eaves.",
+      "dialogue": [
+        {
+          "who": "@dhritarashtra",
+          "line": "Yudhishthira has no deceit in him. Do not envy him; you have as much wealth and as many friends.",
+          "lang": "hi",
+          "lines": "5309-5313"
+        }
+      ],
+      "grade": "B",
+      "route": "3d",
+      "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+      "assets": {
+        "megascans": [
+          "MS-e937396d",
+          "MS-133c3d6b"
+        ],
+        "ambientcg": [
+          "AM-Marble016"
+        ],
+        "built": [
+          "HST-throne_hall",
+          "HST-lamp_pillar"
+        ],
+        "planned": [
+          "PLAN-045"
+        ],
+        "india_pack": [
+          "sabha_throne",
+          "sandstone_pillar",
+          "deepam"
+        ],
+        "sketchfab": [
+          "SK-7c37befafb"
+        ],
+        "mixamo": [
+          "MX-Standing_Arguing_fbx_Standing_Arguing"
+        ],
+        "freesound": [
+          "FS-675054"
+        ]
+      },
+      "ref": "",
+      "canon": {
+        "lines": "5305-5337",
+        "verdict": "canon"
+      }
+    },
+    {
+      "id": "E10-03-02",
+      "scene": "sc03",
+      "dur": 14,
+      "chars": [
+        "@duryodhana"
+      ],
+      "beat": "action",
+      "shot_type": "hero_closeup",
+      "panel": "duryodhana_presses",
+      "camera": "Close-up, 85mm, handheld-soft",
+      "lens_mm": 85,
+      "camera_move": "slow drift",
+      "action": "Duryodhana presses: Shakuni is ready, there is no bloodshed in dice.",
+      "frame": "Close-up of Duryodhana leaning in, face lit from the window, eyes fixed on his father.",
+      "motion": [
+        "0-14s: he speaks low and fast, leaning closer"
+      ],
+      "sound": "Room tone.",
+      "dialogue": [
+        {
+          "who": "@duryodhana",
+          "line": "There is no destruction in it, no striking with weapons.",
+          "lang": "hi",
+          "lines": "5448-5449"
+        }
+      ],
+      "grade": "A",
+      "route": "3d",
+      "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+      "assets": {
+        "megascans": [
+          "MS-e937396d",
+          "MS-133c3d6b"
+        ],
+        "ambientcg": [
+          "AM-Marble016"
+        ],
+        "built": [
+          "HST-throne_hall",
+          "HST-lamp_pillar"
+        ],
+        "planned": [
+          "PLAN-045"
+        ],
+        "india_pack": [
+          "sabha_throne",
+          "sandstone_pillar",
+          "deepam"
+        ]
+      },
+      "ref": "",
+      "canon": {
+        "lines": "5413-5450",
+        "verdict": "canon"
+      }
+    },
+    {
+      "id": "E10-03-03",
+      "scene": "sc03",
+      "dur": 12,
+      "chars": [
+        "@dhritarashtra"
+      ],
+      "beat": "twist",
+      "shot_type": "hero_closeup",
+      "panel": "fate_is_supreme",
+      "camera": "Close-up, 85mm, slow push-in",
+      "lens_mm": 85,
+      "camera_move": "slow push-in",
+      "action": "The blind king gives in to his son and to fate, and calls for a hall to be built.",
+      "frame": "Close-up of Dhritarashtra, eyes lifted and unseeing, lips moving, a shaft of light on half his face.",
+      "motion": [
+        "0-12s: push-in as he gives the order in a loud voice"
+      ],
+      "sound": "Low drone rises.",
+      "dialogue": [
+        {
+          "who": "@dhritarashtra",
+          "line": "Build an assembly house, the crystal-arched hall with a thousand columns and a hundred gates.",
+          "lang": "hi",
+          "lines": "5474-5477"
+        }
+      ],
+      "grade": "A",
+      "route": "3d",
+      "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+      "assets": {
+        "megascans": [
+          "MS-e937396d",
+          "MS-133c3d6b"
+        ],
+        "ambientcg": [
+          "AM-Marble016"
+        ],
+        "built": [
+          "HST-throne_hall",
+          "HST-lamp_pillar"
+        ],
+        "planned": [
+          "PLAN-045"
+        ],
+        "india_pack": [
+          "sabha_throne",
+          "sandstone_pillar",
+          "deepam"
+        ]
+      },
+      "ref": "",
+      "canon": {
+        "lines": "5470-5477",
+        "verdict": "canon"
+      }
+    },
+    {
+      "id": "E10-03-04",
+      "scene": "sc03",
+      "dur": 16,
+      "chars": [],
+      "beat": "transition",
+      "shot_type": "crowd",
+      "panel": "artisans_raise_hall",
+      "camera": "Extreme wide, 24mm, slow crane up",
+      "lens_mm": 24,
+      "camera_move": "slow crane up",
+      "action": "Thousands of artisans raise the new hall at speed.",
+      "frame": "Wide of a huge sandstone hall rising on a terrace of Hastinapura: bamboo scaffolds, rows of artisans carrying beams and carpets, columns standing in ranks. Painted haze. Figures tiny, no faces.",
+      "motion": [
+        "0-8s: crane up over the scaffolds",
+        "8-16s: the columns repeat into the haze; banners of carpet are unrolled"
+      ],
+      "sound": "Chisels, hammers, many voices far off, wind.",
+      "grade": "B",
+      "route": "ai",
+      "route_note": "Crowd of artisans on a building site: drive from our Unreal L_Hastinapur layout render of the hall shell (depth + first frame); crowd from PLAN-025 bases in the render; the hall columns are 3D in the drive render.",
+      "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+      "assets": {
+        "built": [
+          "HST-palace",
+          "HST-mansion"
+        ],
+        "planned": [
+          "PLAN-025",
+          "PLAN-036"
+        ],
+        "megascans": [
+          "MS-b718c23e"
+        ],
+        "freesound": [
+          "FS-675054",
+          "FS-726317"
+        ]
+      },
+      "ref": "",
+      "canon": {
+        "lines": "5477-5483",
+        "verdict": "canon"
+      }
+    },
+    {
+      "id": "E10-03-05",
+      "scene": "sc03",
+      "dur": 12,
+      "chars": [],
+      "beat": "resolution",
+      "shot_type": "establishing_wide",
+      "panel": "hall_finished",
+      "camera": "Wide, 28mm, slow push-in through the gate",
+      "lens_mm": 28,
+      "camera_move": "slow push-in",
+      "action": "The finished hall: gold, lapis, many-coloured carpets, empty and waiting.",
+      "frame": "Wide interior of the finished dice hall, empty, morning light in long shafts between a thousand columns; carpets inlaid with gold; the low dais in the centre bare.",
+      "motion": [
+        "0-12s: slow push through the gate toward the empty dais"
+      ],
+      "sound": "Silence, then one far conch, very soft.",
+      "grade": "A",
+      "route": "ai",
+      "route_note": "Empty-hall establishing wide: drive from our Unreal render of the PLAN-045 dice-hall set (first frame + depth). The dais and board stay a 3D layer so they match sc06 exactly.",
+      "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+      "assets": {
+        "megascans": [
+          "MS-e937396d",
+          "MS-133c3d6b"
+        ],
+        "ambientcg": [
+          "AM-Marble016"
+        ],
+        "built": [
+          "HST-throne_hall",
+          "HST-lamp_pillar"
+        ],
+        "planned": [
+          "PLAN-045"
+        ],
+        "india_pack": [
+          "sabha_throne",
+          "sandstone_pillar",
+          "deepam"
+        ],
+        "sketchfab": [
+          "SK-f2422c6cff"
+        ],
+        "freesound": [
+          "FS-78974"
+        ]
+      },
+      "ref": "",
+      "canon": {
+        "lines": "5477-5483",
+        "verdict": "canon"
+      }
+    },
+    {
+      "id": "E10-04-01",
+      "scene": "sc04",
+      "dur": 14,
+      "chars": [
+        "@vidura",
+        "@dhritarashtra"
+      ],
+      "beat": "setup",
+      "shot_type": "two_shot",
+      "panel": "vidura_summoned",
+      "camera": "Two-shot, 40mm, slow push-in",
+      "lens_mm": 40,
+      "camera_move": "slow push-in",
+      "action": "Vidura is told to fetch Yudhishthira for a 'friendly match' and refuses the command.",
+      "frame": "Throne room. Vidura LEFT, standing straight in plain white, palms together; Dhritarashtra RIGHT on the throne.",
+      "motion": [
+        "0-7s: the king gives the order",
+        "7-14s: Vidura lowers his hands"
+      ],
+      "sound": "Room tone, distant wind.",
+      "dialogue": [
+        {
+          "who": "@dhritarashtra",
+          "line": "Bring Yudhishthira here. Let a friendly match at dice begin.",
+          "lang": "hi",
+          "lines": "5485-5489"
+        }
+      ],
+      "grade": "B",
+      "route": "3d",
+      "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+      "assets": {
+        "megascans": [
+          "MS-e937396d",
+          "MS-133c3d6b"
+        ],
+        "ambientcg": [
+          "AM-Marble016"
+        ],
+        "built": [
+          "HST-throne_hall",
+          "HST-lamp_pillar"
+        ],
+        "planned": [
+          "PLAN-045"
+        ],
+        "india_pack": [
+          "sabha_throne",
+          "sandstone_pillar",
+          "deepam"
+        ],
+        "mixamo": [
+          "MX-Talking_fbx_Talking"
+        ]
+      },
+      "ref": "",
+      "canon": {
+        "lines": "5484-5489",
+        "verdict": "canon"
+      }
+    },
+    {
+      "id": "E10-04-02",
+      "scene": "sc04",
+      "dur": 16,
+      "chars": [
+        "@vidura"
+      ],
+      "beat": "twist",
+      "shot_type": "hero_closeup",
+      "panel": "i_approve_not",
+      "camera": "Close-up, 85mm, locked",
+      "lens_mm": 85,
+      "camera_move": "locked",
+      "action": "Vidura warns that the game will split the family.",
+      "frame": "Close-up of Vidura, grey at the temples, eyes steady, lit cool from a window at left.",
+      "motion": [
+        "0-16s: he speaks quietly and does not look away"
+      ],
+      "sound": "Low drone under.",
+      "dialogue": [
+        {
+          "who": "@vidura",
+          "line": "I do not approve of this, O king. I fear it will destroy our race.",
+          "lang": "hi",
+          "lines": "5500-5502"
+        }
+      ],
+      "grade": "S",
+      "route": "3d",
+      "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+      "assets": {
+        "megascans": [
+          "MS-e937396d",
+          "MS-133c3d6b"
+        ],
+        "ambientcg": [
+          "AM-Marble016"
+        ],
+        "built": [
+          "HST-throne_hall",
+          "HST-lamp_pillar"
+        ],
+        "planned": [
+          "PLAN-045"
+        ],
+        "india_pack": [
+          "sabha_throne",
+          "sandstone_pillar",
+          "deepam"
+        ],
+        "freesound": [
+          "FS-473854"
+        ]
+      },
+      "ref": "",
+      "canon": {
+        "lines": "5498-5503",
+        "verdict": "canon"
+      }
+    },
+    {
+      "id": "E10-04-03",
+      "scene": "sc04",
+      "dur": 16,
+      "chars": [
+        "@dhritarashtra"
+      ],
+      "beat": "reaction",
+      "shot_type": "hero_closeup",
+      "panel": "universe_not_free",
+      "camera": "Close-up, 85mm, slow push-in",
+      "lens_mm": 85,
+      "camera_move": "slow push-in",
+      "action": "Dhritarashtra answers that the world moves under fate.",
+      "frame": "Close-up of the blind king, face half in shadow, the carved back of the throne behind him.",
+      "motion": [
+        "0-16s: slow push-in as he speaks; his hand closes on the armrest"
+      ],
+      "sound": "Drone falls away to silence.",
+      "dialogue": [
+        {
+          "who": "@dhritarashtra",
+          "line": "The whole universe moves at the will of its Creator, under fate. It is not free.",
+          "lang": "hi",
+          "lines": "5508-5509"
+        }
+      ],
+      "grade": "A",
+      "route": "3d",
+      "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+      "assets": {
+        "megascans": [
+          "MS-e937396d",
+          "MS-133c3d6b"
+        ],
+        "ambientcg": [
+          "AM-Marble016"
+        ],
+        "built": [
+          "HST-throne_hall",
+          "HST-lamp_pillar"
+        ],
+        "planned": [
+          "PLAN-045"
+        ],
+        "india_pack": [
+          "sabha_throne",
+          "sandstone_pillar",
+          "deepam"
+        ]
+      },
+      "ref": "",
+      "canon": {
+        "lines": "5507-5512",
+        "verdict": "canon"
+      }
+    },
+    {
+      "id": "E10-04-04",
+      "scene": "sc04",
+      "dur": 14,
+      "chars": [
+        "@vidura"
+      ],
+      "beat": "transition",
+      "shot_type": "wide_action",
+      "panel": "vidura_goes",
+      "camera": "Wide, 28mm, locked, deep corridor",
+      "lens_mm": 28,
+      "camera_move": "locked",
+      "action": "Vidura leaves to carry the message against his will.",
+      "frame": "A long pillared corridor; Vidura small, walking away from camera into bright light at the far end, alone.",
+      "motion": [
+        "0-14s: he walks; his shadow stretches back toward camera"
+      ],
+      "sound": "Footsteps on stone, fading.",
+      "grade": "B",
+      "route": "3d",
+      "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+      "assets": {
+        "megascans": [
+          "MS-e937396d",
+          "MS-133c3d6b"
+        ],
+        "ambientcg": [
+          "AM-Marble016"
+        ],
+        "built": [
+          "HST-throne_hall",
+          "HST-lamp_pillar"
+        ],
+        "planned": [
+          "PLAN-045"
+        ],
+        "india_pack": [
+          "sabha_throne",
+          "sandstone_pillar",
+          "deepam"
+        ],
+        "mixamo": [
+          "MX-Pro_Longbow_Pack_zip_standing_walk_forwa"
+        ],
+        "freesound": [
+          "FS-637550"
+        ]
+      },
+      "ref": "",
+      "canon": {
+        "lines": "5516-5520",
+        "verdict": "canon"
+      }
+    },
+    {
+      "id": "E10-05-01",
+      "scene": "sc05",
+      "dur": 14,
+      "chars": [],
+      "beat": "setup",
+      "shot_type": "establishing_wide",
+      "panel": "indraprastha_morning",
+      "camera": "Extreme wide, 24mm, slow push-in",
+      "lens_mm": 24,
+      "camera_move": "slow push-in",
+      "action": "Indraprastha and Maya's hall in morning light; a lone chariot arrives.",
+      "frame": "Painted wide of Indraprastha: white walls, green-pillared hall of Maya glinting, terraces and gardens. A single chariot arriving at the gate, tiny.",
+      "motion": [
+        "0-14s: slow push toward the hall; birds cross the frame"
+      ],
+      "sound": "Morning birds, far bells, one chariot.",
+      "grade": "B",
+      "route": "ai",
+      "route_note": "City establishing wide: drive from our Unreal render of the CITY-Indraprastha set (depth + first frame). Vidura's chariot is a 3D layer on top.",
+      "matched_ue5_world": "/Game/Unbuilt/L_MayaSabha",
+      "assets": {
+        "built": [
+          "CITY-Indraprastha"
+        ],
+        "planned": [
+          "PLAN-048",
+          "PLAN-043"
+        ],
+        "polyhaven": [
+          "PO-belfast_sunset"
+        ],
+        "freesound": [
+          "FS-671260",
+          "FS-437081"
+        ]
+      },
+      "ref": "",
+      "canon": {
+        "lines": "5520-5530",
+        "verdict": "canon"
+      }
+    },
+    {
+      "id": "E10-05-02",
+      "scene": "sc05",
+      "dur": 16,
+      "chars": [
+        "@vidura",
+        "@yudhishthira"
+      ],
+      "beat": "setup",
+      "shot_type": "two_shot",
+      "panel": "the_message",
+      "camera": "Two-shot, 40mm, slow push-in",
+      "lens_mm": 40,
+      "camera_move": "slow push-in",
+      "action": "Vidura gives the invitation and, asked, names the gamblers waiting there.",
+      "frame": "Maya's hall, green pillars, calm light. Yudhishthira LEFT seated, rising to receive Vidura; Vidura RIGHT standing, grave.",
+      "motion": [
+        "0-8s: Vidura delivers the message",
+        "8-16s: Yudhishthira asks who will play"
+      ],
+      "sound": "Hall echo, birds outside.",
+      "dialogue": [
+        {
+          "who": "@vidura",
+          "line": "Shakuni, king of Gandhara, an adept at dice, desperate in stakes, is there, and others who live by deceit.",
+          "lang": "hi",
+          "lines": "5574-5582"
+        }
+      ],
+      "grade": "A",
+      "route": "3d",
+      "matched_ue5_world": "/Game/Unbuilt/L_MayaSabha",
+      "assets": {
+        "planned": [
+          "PLAN-043"
+        ],
+        "ambientcg": [
+          "AM-Onyx015"
+        ],
+        "mixamo": [
+          "MX-Talking_fbx_Talking"
+        ],
+        "freesound": [
+          "FS-345027"
+        ]
+      },
+      "ref": "",
+      "canon": {
+        "lines": "5540-5582",
+        "verdict": "canon"
+      }
+    },
+    {
+      "id": "E10-05-03",
+      "scene": "sc05",
+      "dur": 16,
+      "chars": [
+        "@yudhishthira"
+      ],
+      "beat": "twist",
+      "shot_type": "hero_closeup",
+      "panel": "eternal_vow",
+      "camera": "Close-up, 85mm, locked",
+      "lens_mm": 85,
+      "camera_move": "locked",
+      "action": "Yudhishthira says he does not want to play, but will never refuse a challenge.",
+      "frame": "Close-up of Yudhishthira, calm, troubled eyes, morning light soft on one side.",
+      "motion": [
+        "0-16s: he speaks slowly; on 'never refuse' he looks down"
+      ],
+      "sound": "Silence under the voice; a single low bell.",
+      "dialogue": [
+        {
+          "who": "@yudhishthira",
+          "line": "Unwilling as I am, I will not gamble unless Shakuni challenges me. If he challenges, I will never refuse. That is my eternal vow.",
+          "lang": "hi",
+          "lines": "5587-5590"
+        }
+      ],
+      "grade": "S",
+      "route": "3d",
+      "matched_ue5_world": "/Game/Unbuilt/L_MayaSabha",
+      "assets": {
+        "planned": [
+          "PLAN-043"
+        ],
+        "freesound": [
+          "FS-711790"
+        ]
+      },
+      "ref": "",
+      "canon": {
+        "lines": "5583-5590",
+        "verdict": "canon"
+      }
+    },
+    {
+      "id": "E10-05-04",
+      "scene": "sc05",
+      "dur": 15,
+      "chars": [
+        "@yudhishthira",
+        "@bhima",
+        "@arjuna",
+        "@nakula",
+        "@sahadeva",
+        "@draupadi"
+      ],
+      "beat": "transition",
+      "shot_type": "establishing_wide",
+      "panel": "road_to_hastinapura",
+      "camera": "Extreme wide, 24mm, slow lateral track",
+      "lens_mm": 24,
+      "camera_move": "slow lateral track",
+      "action": "The Pandavas, Draupadi and their women set out for Hastinapura.",
+      "frame": "Wide of a dusty road through fields toward the far white city: a line of chariots and covered carriages, tiny, moving LEFT to RIGHT, dust behind.",
+      "motion": [
+        "0-15s: slow track with the line; low sun"
+      ],
+      "sound": "Wheels, horses, wind over fields.",
+      "grade": "B",
+      "route": "ai",
+      "route_note": "Road establishing wide: drive from our Unreal layout render (depth + first frame); chariots are 3D (HST-royal_chariot) at under 5 percent frame height; no faces.",
+      "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+      "assets": {
+        "built": [
+          "HST-royal_chariot"
+        ],
+        "megascans": [
+          "MS-229dfc91"
+        ],
+        "freesound": [
+          "FS-437081",
+          "FS-675419",
+          "FS-726317"
+        ]
+      },
+      "ref": "",
+      "canon": {
+        "lines": "5596-5600",
+        "verdict": "canon"
+      }
+    },
+    {
+      "id": "E10-05-05",
+      "scene": "sc05",
+      "dur": 14,
+      "chars": [
+        "@gandhari",
+        "@draupadi"
+      ],
+      "beat": "resolution",
+      "shot_type": "medium",
+      "panel": "arrival_in_hastinapura",
+      "camera": "Medium wide, 35mm, slow push-in",
+      "lens_mm": 35,
+      "camera_move": "slow push-in",
+      "action": "In the palace the Pandavas greet the elders; Draupadi is received by Gandhari and the Kuru women.",
+      "frame": "Inner court, lamps and flowers. Gandhari, eyes bound with cloth, centre, hands out; Draupadi LEFT bowing to her; Kuru women behind in soft focus.",
+      "motion": [
+        "0-8s: Draupadi bows",
+        "8-14s: Gandhari's hands find hers"
+      ],
+      "sound": "Women's voices low, anklets, bells.",
+      "grade": "B",
+      "route": "3d",
+      "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+      "assets": {
+        "megascans": [
+          "MS-e937396d",
+          "MS-133c3d6b"
+        ],
+        "ambientcg": [
+          "AM-Marble016"
+        ],
+        "built": [
+          "HST-throne_hall",
+          "HST-lamp_pillar"
+        ],
+        "planned": [
+          "PLAN-045"
+        ],
+        "india_pack": [
+          "sabha_throne",
+          "sandstone_pillar",
+          "deepam"
+        ],
+        "freesound": [
+          "FS-671260"
+        ]
+      },
+      "ref": "",
+      "canon": {
+        "lines": "5615-5633",
+        "verdict": "canon"
+      }
+    },
+    {
+      "id": "E10-06-01",
+      "scene": "sc06",
+      "dur": 15,
+      "chars": [
+        "@dhritarashtra",
+        "@bhishma",
+        "@drona",
+        "@kripa",
+        "@vidura"
+      ],
+      "beat": "setup",
+      "shot_type": "crowd",
+      "panel": "kings_take_seats",
+      "camera": "Extreme wide, 24mm, slow crane down",
+      "lens_mm": 24,
+      "camera_move": "slow crane down",
+      "action": "The kings take their seats in pairs; the elders sit behind with cheerless hearts.",
+      "frame": "High wide of the dice hall full of kings on raised seats in pairs, lamps on every column; at the head the blind king on his throne with Bhishma, Drona, Kripa and Vidura behind him; the dais empty in the centre.",
+      "motion": [
+        "0-8s: crane down from the roof beams",
+        "8-15s: settle on the dais at frame centre"
+      ],
+      "sound": "Crowd murmur in a large stone hall.",
+      "grade": "A",
+      "route": "ai",
+      "route_note": "Crowd of seated kings: drive from our Unreal render of the PLAN-045 hall with PLAN-025 crowd bases (depth + first frame). Dhritarashtra and the four elders are 3D hero layers on top; no close faces in the AI layer.",
+      "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+      "assets": {
+        "megascans": [
+          "MS-e937396d",
+          "MS-133c3d6b"
+        ],
+        "ambientcg": [
+          "AM-Marble016"
+        ],
+        "built": [
+          "HST-throne_hall",
+          "HST-lamp_pillar"
+        ],
+        "planned": [
+          "PLAN-045",
+          "PLAN-025"
+        ],
+        "india_pack": [
+          "sabha_throne",
+          "sandstone_pillar",
+          "deepam"
+        ],
+        "freesound": [
+          "FS-675054"
+        ]
+      },
+      "ref": "",
+      "canon": {
+        "lines": "5742-5752",
+        "verdict": "canon"
+      }
+    },
+    {
+      "id": "E10-06-02",
+      "scene": "sc06",
+      "dur": 16,
+      "chars": [
+        "@shakuni",
+        "@yudhishthira"
+      ],
+      "beat": "setup",
+      "shot_type": "two_shot",
+      "panel": "rules_of_play",
+      "camera": "Two-shot across the board, 40mm, locked",
+      "lens_mm": 40,
+      "camera_move": "locked",
+      "action": "Shakuni invites him to play; Yudhishthira says deceitful gambling is sin.",
+      "frame": "Across the dice board: Yudhishthira LEFT seated on a cushion, upright; Shakuni RIGHT seated, relaxed, one hand flat on the cloth. Kings soft behind.",
+      "motion": [
+        "0-8s: Shakuni gestures to the board",
+        "8-16s: Yudhishthira answers without touching the dice"
+      ],
+      "sound": "Murmur drops to silence.",
+      "dialogue": [
+        {
+          "who": "@shakuni",
+          "line": "The hall is full. Let the dice be cast and the rules fixed.",
+          "lang": "hi",
+          "lines": "5661-5663"
+        },
+        {
+          "who": "@yudhishthira",
+          "line": "Deceitful gambling is sinful. Do not win from us by deceit.",
+          "lang": "hi",
+          "lines": "5667-5671"
+        }
+      ],
+      "grade": "A",
+      "route": "3d",
+      "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+      "assets": {
+        "megascans": [
+          "MS-e937396d",
+          "MS-133c3d6b"
+        ],
+        "ambientcg": [
+          "AM-Marble016"
+        ],
+        "built": [
+          "HST-throne_hall",
+          "HST-lamp_pillar"
+        ],
+        "planned": [
+          "PLAN-045"
+        ],
+        "india_pack": [
+          "sabha_throne",
+          "sandstone_pillar",
+          "deepam"
+        ],
+        "mixamo": [
+          "MX-Sitting_Talking_fbx_Sitting_Talking"
+        ],
+        "freesound": [
+          "FS-675054"
+        ]
+      },
+      "ref": "",
+      "canon": {
+        "lines": "5658-5671",
+        "verdict": "canon"
+      }
+    },
+    {
+      "id": "E10-06-03",
+      "scene": "sc06",
+      "dur": 14,
+      "chars": [
+        "@duryodhana",
+        "@yudhishthira"
+      ],
+      "beat": "twist",
+      "shot_type": "over_shoulder",
+      "panel": "uncle_plays_for_me",
+      "camera": "Over-shoulder, 50mm, slow push-in",
+      "lens_mm": 50,
+      "camera_move": "slow push-in",
+      "action": "Duryodhana says he will stake the wealth and Shakuni will throw for him; Yudhishthira objects, then accepts.",
+      "frame": "Over Yudhishthira's shoulder (LEFT foreground) onto Duryodhana RIGHT, standing behind Shakuni, hand on his uncle's shoulder.",
+      "motion": [
+        "0-7s: Duryodhana speaks, smiling",
+        "7-14s: push in as Yudhishthira's reply plays over"
+      ],
+      "sound": "Hall tone.",
+      "dialogue": [
+        {
+          "who": "@duryodhana",
+          "line": "I shall supply the wealth. My uncle Shakuni will play for me.",
+          "lang": "hi",
+          "lines": "5729-5730"
+        },
+        {
+          "who": "@yudhishthira",
+          "line": "To play through another seems against the rule. But if you are bent on it, let the play begin.",
+          "lang": "hi",
+          "lines": "5734-5737"
+        }
+      ],
+      "grade": "A",
+      "route": "3d",
+      "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+      "assets": {
+        "megascans": [
+          "MS-e937396d",
+          "MS-133c3d6b"
+        ],
+        "ambientcg": [
+          "AM-Marble016"
+        ],
+        "built": [
+          "HST-throne_hall",
+          "HST-lamp_pillar"
+        ],
+        "planned": [
+          "PLAN-045"
+        ],
+        "india_pack": [
+          "sabha_throne",
+          "sandstone_pillar",
+          "deepam"
+        ]
+      },
+      "ref": "",
+      "canon": {
+        "lines": "5723-5737",
+        "verdict": "canon"
+      }
+    },
+    {
+      "id": "E10-06-04",
+      "scene": "sc06",
+      "dur": 14,
+      "chars": [
+        "@yudhishthira"
+      ],
+      "beat": "action",
+      "shot_type": "medium",
+      "panel": "pearl_stake",
+      "camera": "Medium, 50mm, locked",
+      "lens_mm": 50,
+      "camera_move": "locked",
+      "action": "Yudhishthira stakes the ocean-pearl necklace set in gold.",
+      "frame": "Medium of Yudhishthira LEFT, an attendant laying a great pearl necklace on the cloth before him; his hands stay on his knees.",
+      "motion": [
+        "0-14s: the necklace is set down; he names the stake"
+      ],
+      "sound": "Pearls on cloth, a soft clink.",
+      "dialogue": [
+        {
+          "who": "@yudhishthira",
+          "line": "These pearls, churned from the ocean of old, set in pure gold: this is my stake.",
+          "lang": "hi",
+          "lines": "5759-5762"
+        }
+      ],
+      "grade": "B",
+      "route": "3d",
+      "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+      "assets": {
+        "megascans": [
+          "MS-e937396d",
+          "MS-133c3d6b"
+        ],
+        "ambientcg": [
+          "AM-Marble016"
+        ],
+        "built": [
+          "HST-throne_hall",
+          "HST-lamp_pillar"
+        ],
+        "planned": [
+          "PLAN-045"
+        ],
+        "india_pack": [
+          "sabha_throne",
+          "sandstone_pillar",
+          "deepam"
+        ],
+        "sketchfab": [
+          "SK-2746670e55"
+        ]
+      },
+      "ref": "",
+      "canon": {
+        "lines": "5759-5767",
+        "verdict": "canon"
+      }
+    },
+    {
+      "id": "E10-06-05",
+      "scene": "sc06",
+      "dur": 12,
+      "chars": [
+        "@shakuni"
+      ],
+      "beat": "climax",
+      "shot_type": "insert",
+      "panel": "first_throw",
+      "camera": "Insert, 100mm, high angle, locked",
+      "lens_mm": 100,
+      "camera_move": "locked",
+      "action": "The dice tumble across the board and stop. 'Lo, I have won!'",
+      "frame": "High macro of the board: the long dice already in the air from frame right, falling onto the red cloth; no hand in frame.",
+      "motion": [
+        "0-4s: dice fall and roll",
+        "4-8s: they stop; hold",
+        "8-12s: Shakuni's voice over the still dice"
+      ],
+      "sound": "Wooden clatter, then silence, then the line.",
+      "dialogue": [
+        {
+          "who": "@shakuni",
+          "line": "Lo, I have won!",
+          "lang": "hi",
+          "lines": "5773"
+        }
+      ],
+      "grade": "S",
+      "route": "3d",
+      "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+      "assets": {
+        "megascans": [
+          "MS-e937396d",
+          "MS-133c3d6b"
+        ],
+        "ambientcg": [
+          "AM-Marble016"
+        ],
+        "built": [
+          "HST-throne_hall",
+          "HST-lamp_pillar"
+        ],
+        "planned": [
+          "PLAN-045"
+        ],
+        "india_pack": [
+          "sabha_throne",
+          "sandstone_pillar",
+          "deepam"
+        ],
+        "freesound": [
+          "FS-130422",
+          "FS-130408"
+        ]
+      },
+      "ref": "",
+      "canon": {
+        "lines": "5772-5773",
+        "verdict": "canon"
+      }
+    },
+    {
+      "id": "E10-06-06",
+      "scene": "sc06",
+      "dur": 14,
+      "chars": [
+        "@bhishma",
+        "@drona",
+        "@vidura"
+      ],
+      "beat": "reaction",
+      "shot_type": "medium",
+      "panel": "elders_cheerless",
+      "camera": "Medium, 50mm, slow lateral",
+      "lens_mm": 50,
+      "camera_move": "slow lateral",
+      "action": "The elders behind the king, silent and grey.",
+      "frame": "Medium of Bhishma, Drona and Vidura seated behind the throne, white beards and plain cloth, lamplight; none of them speaks.",
+      "motion": [
+        "0-14s: slow lateral past each face"
+      ],
+      "sound": "Low drone, murmur under.",
+      "grade": "B",
+      "route": "3d",
+      "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+      "assets": {
+        "megascans": [
+          "MS-e937396d",
+          "MS-133c3d6b"
+        ],
+        "ambientcg": [
+          "AM-Marble016"
+        ],
+        "built": [
+          "HST-throne_hall",
+          "HST-lamp_pillar"
+        ],
+        "planned": [
+          "PLAN-045"
+        ],
+        "india_pack": [
+          "sabha_throne",
+          "sandstone_pillar",
+          "deepam"
+        ],
+        "mixamo": [
+          "MX-Sitting_Idle_fbx_Sitting_Idle"
+        ],
+        "freesound": [
+          "FS-473854"
+        ]
+      },
+      "ref": "",
+      "canon": {
+        "lines": "5745-5748",
+        "verdict": "canon"
+      }
+    },
+    {
+      "id": "E10-07-01",
+      "scene": "sc07",
+      "dur": 16,
+      "chars": [
+        "@yudhishthira",
+        "@shakuni"
+      ],
+      "beat": "action",
+      "shot_type": "medium",
+      "panel": "stakes_montage",
+      "camera": "Medium, 50mm, match-cut series",
+      "lens_mm": 50,
+      "camera_move": "locked",
+      "action": "Stake after stake: jars of gold, chariots, serving-girls, elephants, horses; each time 'Lo, I have won!'",
+      "frame": "Medium of the board with Yudhishthira LEFT and Shakuni RIGHT; the background behind them dissolves through painted cards of each stake: gold jars, a chariot, elephants, horses.",
+      "motion": [
+        "0-4s: gold jars card",
+        "4-8s: chariot card",
+        "8-12s: elephants card",
+        "12-16s: horses card; dice clatter on each cut"
+      ],
+      "sound": "Dice clatter on every cut, tabla rising in pace.",
+      "dialogue": [
+        {
+          "who": "@shakuni",
+          "line": "Lo, I have won!",
+          "lang": "hi",
+          "lines": "5792"
+        }
+      ],
+      "grade": "A",
+      "route": "3d",
+      "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+      "assets": {
+        "megascans": [
+          "MS-e937396d",
+          "MS-133c3d6b"
+        ],
+        "ambientcg": [
+          "AM-Marble016"
+        ],
+        "built": [
+          "HST-throne_hall",
+          "HST-lamp_pillar"
+        ],
+        "planned": [
+          "PLAN-045"
+        ],
+        "india_pack": [
+          "sabha_throne",
+          "sandstone_pillar",
+          "deepam"
+        ],
+        "sketchfab": [
+          "SK-e0755e3806",
+          "SK-791844e912"
+        ],
+        "freesound": [
+          "FS-754070",
+          "FS-130422"
+        ]
+      },
+      "ref": "",
+      "canon": {
+        "lines": "5778-5915",
+        "verdict": "dramatised"
+      }
+    },
+    {
+      "id": "E10-07-02",
+      "scene": "sc07",
+      "dur": 16,
+      "chars": [
+        "@vidura",
+        "@dhritarashtra"
+      ],
+      "beat": "twist",
+      "shot_type": "two_shot",
+      "panel": "jackal_in_thy_house",
+      "camera": "Two-shot, 50mm, slow push-in",
+      "lens_mm": 50,
+      "camera_move": "slow push-in",
+      "action": "Vidura leans to the king during the game: Duryodhana cried like a jackal at birth.",
+      "frame": "Behind the throne: Vidura LEFT bent to Dhritarashtra's ear; the king RIGHT unmoving, face toward the game he cannot see.",
+      "motion": [
+        "0-16s: push-in as Vidura whispers urgently"
+      ],
+      "sound": "Game sounds muffled, Vidura close.",
+      "dialogue": [
+        {
+          "who": "@vidura",
+          "line": "A jackal is living in your house, O king, in the form of Duryodhana.",
+          "lang": "hi",
+          "lines": "5928-5929"
+        }
+      ],
+      "grade": "A",
+      "route": "3d",
+      "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+      "assets": {
+        "megascans": [
+          "MS-e937396d",
+          "MS-133c3d6b"
+        ],
+        "ambientcg": [
+          "AM-Marble016"
+        ],
+        "built": [
+          "HST-throne_hall",
+          "HST-lamp_pillar"
+        ],
+        "planned": [
+          "PLAN-045"
+        ],
+        "india_pack": [
+          "sabha_throne",
+          "sandstone_pillar",
+          "deepam"
+        ]
+      },
+      "ref": "",
+      "canon": {
+        "lines": "5917-5930",
+        "verdict": "canon"
+      }
+    },
+    {
+      "id": "E10-07-03",
+      "scene": "sc07",
+      "dur": 14,
+      "chars": [
+        "@duryodhana"
+      ],
+      "beat": "reaction",
+      "shot_type": "hero_closeup",
+      "panel": "duryodhana_rounds_on_vidura",
+      "camera": "Close-up, 85mm, locked",
+      "lens_mm": 85,
+      "camera_move": "locked",
+      "action": "Duryodhana turns on Vidura and accuses him of loving the Pandavas.",
+      "frame": "Close-up of Duryodhana RIGHT of frame looking left toward Vidura, lip curled.",
+      "motion": [
+        "0-14s: he speaks sharply"
+      ],
+      "sound": "Hall murmur rises.",
+      "dialogue": [
+        {
+          "who": "@duryodhana",
+          "line": "We know, Vidura, whom you really love. You always treat us as children.",
+          "lang": "hi",
+          "lines": "6016-6019"
+        }
+      ],
+      "grade": "A",
+      "route": "3d",
+      "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+      "assets": {
+        "megascans": [
+          "MS-e937396d",
+          "MS-133c3d6b"
+        ],
+        "ambientcg": [
+          "AM-Marble016"
+        ],
+        "built": [
+          "HST-throne_hall",
+          "HST-lamp_pillar"
+        ],
+        "planned": [
+          "PLAN-045"
+        ],
+        "india_pack": [
+          "sabha_throne",
+          "sandstone_pillar",
+          "deepam"
+        ]
+      },
+      "ref": "",
+      "canon": {
+        "lines": "6013-6022",
+        "verdict": "canon"
+      }
+    },
+    {
+      "id": "E10-07-04",
+      "scene": "sc07",
+      "dur": 15,
+      "chars": [
+        "@yudhishthira"
+      ],
+      "beat": "action",
+      "shot_type": "hero_closeup",
+      "panel": "my_city_my_land",
+      "camera": "Close-up, 85mm, slow push-in",
+      "lens_mm": 85,
+      "camera_move": "slow push-in",
+      "action": "Yudhishthira stakes his city, his land, and the ornaments of his princes.",
+      "frame": "Close-up of Yudhishthira, sweat at his hairline, eyes on the dice, lamp glare in them.",
+      "motion": [
+        "0-15s: push-in as he names the stake; dice clatter off-screen; Shakuni's 'Lo, I have won' off"
+      ],
+      "sound": "Dice clatter off, crowd intake of breath.",
+      "dialogue": [
+        {
+          "who": "@yudhishthira",
+          "line": "I have my city, the country, the land, and the wealth of all who dwell there.",
+          "lang": "hi",
+          "lines": "6127-6128"
+        }
+      ],
+      "grade": "A",
+      "route": "3d",
+      "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+      "assets": {
+        "megascans": [
+          "MS-e937396d",
+          "MS-133c3d6b"
+        ],
+        "ambientcg": [
+          "AM-Marble016"
+        ],
+        "built": [
+          "HST-throne_hall",
+          "HST-lamp_pillar"
+        ],
+        "planned": [
+          "PLAN-045"
+        ],
+        "india_pack": [
+          "sabha_throne",
+          "sandstone_pillar",
+          "deepam"
+        ],
+        "freesound": [
+          "FS-130422",
+          "FS-764102"
+        ]
+      },
+      "ref": "",
+      "canon": {
+        "lines": "6127-6147",
+        "verdict": "canon"
+      }
+    },
+    {
+      "id": "E10-07-05",
+      "scene": "sc07",
+      "dur": 14,
+      "chars": [
+        "@shakuni"
+      ],
+      "beat": "resolution",
+      "shot_type": "insert",
+      "panel": "dice_stop_again",
+      "camera": "Insert, 100mm, locked",
+      "lens_mm": 100,
+      "camera_move": "locked",
+      "action": "The dice stop once more.",
+      "frame": "Macro of the dice coming to rest on the red cloth, pips up, lamp flame reflected on the polished wood. No hands.",
+      "motion": [
+        "0-6s: dice roll",
+        "6-14s: stillness; a long hold"
+      ],
+      "sound": "Clatter, then one heartbeat drum.",
+      "dialogue": [
+        {
+          "who": "@shakuni",
+          "line": "Lo, I have won!",
+          "lang": "hi",
+          "lines": "6135"
+        }
+      ],
+      "grade": "B",
+      "route": "3d",
+      "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+      "assets": {
+        "megascans": [
+          "MS-e937396d",
+          "MS-133c3d6b"
+        ],
+        "ambientcg": [
+          "AM-Marble016"
+        ],
+        "built": [
+          "HST-throne_hall",
+          "HST-lamp_pillar"
+        ],
+        "planned": [
+          "PLAN-045"
+        ],
+        "india_pack": [
+          "sabha_throne",
+          "sandstone_pillar",
+          "deepam"
+        ],
+        "freesound": [
+          "FS-130408",
+          "FS-632099"
+        ]
+      },
+      "ref": "",
+      "canon": {
+        "lines": "6133-6135",
+        "verdict": "canon"
+      }
+    },
+    {
+      "id": "E10-08-01",
+      "scene": "sc08",
+      "dur": 18,
+      "chars": [
+        "@yudhishthira",
+        "@nakula",
+        "@sahadeva",
+        "@shakuni"
+      ],
+      "beat": "twist",
+      "shot_type": "medium",
+      "panel": "the_twins_staked",
+      "camera": "Medium, 40mm, slow dolly left to right",
+      "lens_mm": 40,
+      "camera_move": "slow dolly",
+      "action": "Yudhishthira stakes Nakula, then Sahadeva; both are lost.",
+      "frame": "Medium along the Pandava side: Nakula and Sahadeva seated behind Yudhishthira, LEFT, faces still; Shakuni RIGHT at frame edge.",
+      "motion": [
+        "0-9s: on Nakula as he is named",
+        "9-18s: dolly to Sahadeva; dice clatter off-screen"
+      ],
+      "sound": "Dice twice, a gasp the second time.",
+      "dialogue": [
+        {
+          "who": "@yudhishthira",
+          "line": "This Nakula here, mighty-armed, with a lion's neck, is my stake.",
+          "lang": "hi",
+          "lines": "6151-6153"
+        },
+        {
+          "who": "@shakuni",
+          "line": "Lo, I have won!",
+          "lang": "hi",
+          "lines": "6180"
+        }
+      ],
+      "grade": "A",
+      "route": "3d",
+      "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+      "assets": {
+        "megascans": [
+          "MS-e937396d",
+          "MS-133c3d6b"
+        ],
+        "ambientcg": [
+          "AM-Marble016"
+        ],
+        "built": [
+          "HST-throne_hall",
+          "HST-lamp_pillar"
+        ],
+        "planned": [
+          "PLAN-045"
+        ],
+        "india_pack": [
+          "sabha_throne",
+          "sandstone_pillar",
+          "deepam"
+        ],
+        "freesound": [
+          "FS-130422",
+          "FS-764102"
+        ]
+      },
+      "ref": "",
+      "canon": {
+        "lines": "6151-6186",
+        "verdict": "canon"
+      }
+    },
+    {
+      "id": "E10-08-02",
+      "scene": "sc08",
+      "dur": 18,
+      "chars": [
+        "@arjuna",
+        "@bhima",
+        "@yudhishthira"
+      ],
+      "beat": "twist",
+      "shot_type": "medium",
+      "panel": "arjuna_and_bhima_staked",
+      "camera": "Medium, 50mm, slow push-in",
+      "lens_mm": 50,
+      "camera_move": "slow push-in",
+      "action": "He stakes Arjuna, 'who takes us like a boat across the sea of battle', then Bhima. Both lost.",
+      "frame": "Medium of Arjuna and Bhima side by side LEFT, seated, in court silks (no armour); Arjuna's eyes down, Bhima's fixed on Shakuni.",
+      "motion": [
+        "0-9s: on Arjuna as he is staked",
+        "9-18s: push to Bhima; his hands tighten on his knees"
+      ],
+      "sound": "Dice; crowd murmur rising.",
+      "dialogue": [
+        {
+          "who": "@yudhishthira",
+          "line": "Falguna, who takes us like a boat across the sea of battle, the one hero of this world: I stake him.",
+          "lang": "hi",
+          "lines": "6205-6210"
+        },
+        {
+          "who": "@shakuni",
+          "line": "Lo, I have won.",
+          "lang": "hi",
+          "lines": "6214-6215"
+        }
+      ],
+      "grade": "S",
+      "route": "3d",
+      "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+      "assets": {
+        "megascans": [
+          "MS-e937396d",
+          "MS-133c3d6b"
+        ],
+        "ambientcg": [
+          "AM-Marble016"
+        ],
+        "built": [
+          "HST-throne_hall",
+          "HST-lamp_pillar"
+        ],
+        "planned": [
+          "PLAN-045"
+        ],
+        "india_pack": [
+          "sabha_throne",
+          "sandstone_pillar",
+          "deepam"
+        ],
+        "freesound": [
+          "FS-130422",
+          "FS-675054"
+        ]
+      },
+      "ref": "",
+      "canon": {
+        "lines": "6205-6236",
+        "verdict": "canon"
+      }
+    },
+    {
+      "id": "E10-08-03",
+      "scene": "sc08",
+      "dur": 16,
+      "chars": [
+        "@yudhishthira"
+      ],
+      "beat": "climax",
+      "shot_type": "hero_closeup",
+      "panel": "i_alone_remain",
+      "camera": "Close-up, 85mm, locked",
+      "lens_mm": 85,
+      "camera_move": "locked",
+      "action": "He stakes himself.",
+      "frame": "Close-up of Yudhishthira, very still, almost serene, hall dark behind him.",
+      "motion": [
+        "0-10s: he speaks",
+        "10-16s: dice clatter off; he closes his eyes"
+      ],
+      "sound": "Dice; silence.",
+      "dialogue": [
+        {
+          "who": "@yudhishthira",
+          "line": "I alone, the eldest, am still unwon. Won by you, I will do what the won must do.",
+          "lang": "hi",
+          "lines": "6248-6250"
+        },
+        {
+          "who": "@shakuni",
+          "line": "Lo, I have won.",
+          "lang": "hi",
+          "lines": "6254-6255"
+        }
+      ],
+      "grade": "S",
+      "route": "3d",
+      "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+      "assets": {
+        "megascans": [
+          "MS-e937396d",
+          "MS-133c3d6b"
+        ],
+        "ambientcg": [
+          "AM-Marble016"
+        ],
+        "built": [
+          "HST-throne_hall",
+          "HST-lamp_pillar"
+        ],
+        "planned": [
+          "PLAN-045"
+        ],
+        "india_pack": [
+          "sabha_throne",
+          "sandstone_pillar",
+          "deepam"
+        ],
+        "freesound": [
+          "FS-130408"
+        ]
+      },
+      "ref": "",
+      "canon": {
+        "lines": "6246-6260",
+        "verdict": "canon"
+      }
+    },
+    {
+      "id": "E10-08-04",
+      "scene": "sc08",
+      "dur": 16,
+      "chars": [
+        "@shakuni"
+      ],
+      "beat": "twist",
+      "shot_type": "hero_closeup",
+      "panel": "stake_draupadi",
+      "camera": "Close-up, 85mm, slow push-in",
+      "lens_mm": 85,
+      "camera_move": "slow push-in",
+      "action": "Shakuni names the one stake left: Draupadi.",
+      "frame": "Close-up of Shakuni, leaning toward Yudhishthira across the board, voice soft.",
+      "motion": [
+        "0-16s: push-in as he speaks"
+      ],
+      "sound": "Hall gone silent.",
+      "dialogue": [
+        {
+          "who": "@shakuni",
+          "line": "There is still one stake dear to you, unwon. Stake Krishna, the princess of Panchala. By her, win yourself back.",
+          "lang": "hi",
+          "lines": "6267-6270"
+        }
+      ],
+      "grade": "S",
+      "route": "3d",
+      "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+      "assets": {
+        "megascans": [
+          "MS-e937396d",
+          "MS-133c3d6b"
+        ],
+        "ambientcg": [
+          "AM-Marble016"
+        ],
+        "built": [
+          "HST-throne_hall",
+          "HST-lamp_pillar"
+        ],
+        "planned": [
+          "PLAN-045"
+        ],
+        "india_pack": [
+          "sabha_throne",
+          "sandstone_pillar",
+          "deepam"
+        ]
+      },
+      "ref": "",
+      "canon": {
+        "lines": "6266-6270",
+        "verdict": "canon"
+      }
+    },
+    {
+      "id": "E10-08-05",
+      "scene": "sc08",
+      "dur": 16,
+      "chars": [
+        "@bhishma",
+        "@drona",
+        "@kripa",
+        "@vidura",
+        "@dhritarashtra"
+      ],
+      "beat": "reaction",
+      "shot_type": "medium",
+      "panel": "fie_fie",
+      "camera": "Medium wide, 35mm, slow lateral",
+      "lens_mm": 35,
+      "camera_move": "slow lateral",
+      "action": "She is staked. The old men cry 'Fie!'; Bhishma, Drona and Kripa sweat; Vidura holds his head; the blind king asks again and again whether it is won.",
+      "frame": "Medium wide of the head of the hall: Bhishma, Drona and Kripa rigid with sweat on their brows; Vidura LEFT with his head in his hands; Dhritarashtra RIGHT leaning forward eagerly.",
+      "motion": [
+        "0-6s: 'Fie! Fie!' from the elders",
+        "6-12s: lateral past Vidura's bowed head",
+        "12-16s: land on the king"
+      ],
+      "sound": "Voices: 'Fie!'; murmur; dice clatter far.",
+      "dialogue": [
+        {
+          "who": "@dhritarashtra",
+          "line": "Has the stake been won? Has the stake been won?",
+          "lang": "hi",
+          "lines": "6302-6303"
+        }
+      ],
+      "grade": "A",
+      "route": "3d",
+      "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+      "assets": {
+        "megascans": [
+          "MS-e937396d",
+          "MS-133c3d6b"
+        ],
+        "ambientcg": [
+          "AM-Marble016"
+        ],
+        "built": [
+          "HST-throne_hall",
+          "HST-lamp_pillar"
+        ],
+        "planned": [
+          "PLAN-045"
+        ],
+        "india_pack": [
+          "sabha_throne",
+          "sandstone_pillar",
+          "deepam"
+        ],
+        "freesound": [
+          "FS-764142",
+          "FS-725706"
+        ]
+      },
+      "ref": "",
+      "canon": {
+        "lines": "6294-6304",
+        "verdict": "canon"
+      }
+    },
+    {
+      "id": "E10-08-06",
+      "scene": "sc08",
+      "dur": 16,
+      "chars": [
+        "@karna",
+        "@duhshasana",
+        "@shakuni"
+      ],
+      "beat": "resolution",
+      "shot_type": "medium",
+      "panel": "karna_laughs",
+      "camera": "Medium, 50mm, locked",
+      "lens_mm": 50,
+      "camera_move": "locked",
+      "action": "Karna and Duhshasana laugh aloud; Shakuni picks up nothing, says 'Lo, I have won.'",
+      "frame": "Medium of the Kaurava side RIGHT: Karna in his locked look (gold sun-face cuirass, saffron dhoti, no bow) and Duhshasana laughing; tears on faces of kings soft in the background.",
+      "motion": [
+        "0-10s: the laugh",
+        "10-16s: Shakuni's line; the dice lie still in the foreground"
+      ],
+      "sound": "Laughter cutting the silence.",
+      "dialogue": [
+        {
+          "who": "@shakuni",
+          "line": "Lo, I have won!",
+          "lang": "hi",
+          "lines": "6306-6307"
+        }
+      ],
+      "grade": "A",
+      "route": "3d",
+      "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+      "assets": {
+        "megascans": [
+          "MS-e937396d",
+          "MS-133c3d6b"
+        ],
+        "ambientcg": [
+          "AM-Marble016"
+        ],
+        "built": [
+          "HST-throne_hall",
+          "HST-lamp_pillar"
+        ],
+        "planned": [
+          "PLAN-045"
+        ],
+        "india_pack": [
+          "sabha_throne",
+          "sandstone_pillar",
+          "deepam"
+        ],
+        "freesound": [
+          "FS-678668"
+        ]
+      },
+      "ref": "",
+      "canon": {
+        "lines": "6304-6311",
+        "verdict": "canon"
+      }
+    },
+    {
+      "id": "E10-09-01",
+      "scene": "sc09",
+      "dur": 14,
+      "chars": [
+        "@duryodhana",
+        "@vidura"
+      ],
+      "beat": "setup",
+      "shot_type": "two_shot",
+      "panel": "vidura_refuses",
+      "camera": "Two-shot, 40mm, locked",
+      "lens_mm": 40,
+      "camera_move": "locked",
+      "action": "Duryodhana orders Vidura to fetch Draupadi; Vidura says she is not won, for Yudhishthira had lost himself first.",
+      "frame": "Duryodhana RIGHT, standing, pointing toward the door; Vidura LEFT, risen, white-faced.",
+      "motion": [
+        "0-7s: the order",
+        "7-14s: Vidura's answer"
+      ],
+      "sound": "Hall tone.",
+      "dialogue": [
+        {
+          "who": "@vidura",
+          "line": "Slavery does not attach to her: she was staked by a king who had already lost himself.",
+          "lang": "hi",
+          "lines": "6328-6330"
+        }
+      ],
+      "grade": "A",
+      "route": "3d",
+      "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+      "assets": {
+        "megascans": [
+          "MS-e937396d",
+          "MS-133c3d6b"
+        ],
+        "ambientcg": [
+          "AM-Marble016"
+        ],
+        "built": [
+          "HST-throne_hall",
+          "HST-lamp_pillar"
+        ],
+        "planned": [
+          "PLAN-045"
+        ],
+        "india_pack": [
+          "sabha_throne",
+          "sandstone_pillar",
+          "deepam"
+        ]
+      },
+      "ref": "",
+      "canon": {
+        "lines": "6316-6330",
+        "verdict": "canon"
+      }
+    },
+    {
+      "id": "E10-09-02",
+      "scene": "sc09",
+      "dur": 16,
+      "chars": [
+        "@pratikamin",
+        "@draupadi"
+      ],
+      "beat": "setup",
+      "shot_type": "two_shot",
+      "panel": "pratikamin_at_the_door",
+      "camera": "Two-shot, 40mm, locked",
+      "lens_mm": 40,
+      "camera_move": "locked",
+      "action": "The usher Pratikamin comes to Draupadi's chambers and tells her she has been won.",
+      "frame": "Draupadi's chamber, soft daylight through a carved screen. Pratikamin RIGHT, head bowed near the threshold; Draupadi LEFT, seated, rising.",
+      "motion": [
+        "0-8s: he speaks with eyes lowered",
+        "8-16s: she stands"
+      ],
+      "sound": "Quiet chamber, birds outside.",
+      "dialogue": [
+        {
+          "who": "@pratikamin",
+          "line": "Yudhishthira, maddened by dice, has lost you to Duryodhana.",
+          "lang": "hi",
+          "lines": "6378-6380"
+        }
+      ],
+      "grade": "A",
+      "route": "3d",
+      "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+      "assets": {
+        "megascans": [
+          "MS-e937396d",
+          "MS-133c3d6b"
+        ],
+        "ambientcg": [
+          "AM-Marble016"
+        ],
+        "built": [
+          "HST-throne_hall",
+          "HST-lamp_pillar"
+        ],
+        "planned": [
+          "PLAN-045"
+        ],
+        "india_pack": [
+          "sabha_throne",
+          "sandstone_pillar",
+          "deepam"
+        ],
+        "polyhaven": [
+          "PO-wooden_stool_01"
+        ],
+        "freesound": [
+          "FS-345027"
+        ]
+      },
+      "ref": "",
+      "canon": {
+        "lines": "6375-6392",
+        "verdict": "canon"
+      }
+    },
+    {
+      "id": "E10-09-03",
+      "scene": "sc09",
+      "dur": 18,
+      "chars": [
+        "@draupadi"
+      ],
+      "beat": "climax",
+      "shot_type": "hero_closeup",
+      "panel": "whom_did_he_lose_first",
+      "camera": "Close-up, 85mm, locked",
+      "lens_mm": 85,
+      "camera_move": "locked",
+      "action": "Draupadi sends back her question.",
+      "frame": "Close-up of Draupadi, composed and fierce, her long blue-black curly hair in a loose plain braid without flowers (she is in one cloth), eyes on Pratikamin off-frame right. Face and shoulders only.",
+      "motion": [
+        "0-18s: she speaks; she does not raise her voice"
+      ],
+      "sound": "Silence under her voice.",
+      "dialogue": [
+        {
+          "who": "@draupadi",
+          "line": "Go and ask that gambler in the assembly: whom did he lose first, himself or me?",
+          "lang": "hi",
+          "lines": "6397-6399"
+        }
+      ],
+      "grade": "S",
+      "route": "3d",
+      "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+      "assets": {
+        "megascans": [
+          "MS-e937396d",
+          "MS-133c3d6b"
+        ],
+        "ambientcg": [
+          "AM-Marble016"
+        ],
+        "built": [
+          "HST-throne_hall",
+          "HST-lamp_pillar"
+        ],
+        "planned": [
+          "PLAN-045"
+        ],
+        "india_pack": [
+          "sabha_throne",
+          "sandstone_pillar",
+          "deepam"
+        ]
+      },
+      "ref": "",
+      "canon": {
+        "lines": "6396-6400",
+        "verdict": "canon"
+      }
+    },
+    {
+      "id": "E10-09-04",
+      "scene": "sc09",
+      "dur": 16,
+      "chars": [
+        "@yudhishthira",
+        "@pratikamin"
+      ],
+      "beat": "reaction",
+      "shot_type": "medium",
+      "panel": "no_answer",
+      "camera": "Medium, 50mm, slow push-in",
+      "lens_mm": 50,
+      "camera_move": "slow push-in",
+      "action": "Pratikamin repeats her question in the hall; Yudhishthira sits as if out of his mind and says nothing.",
+      "frame": "Medium of Yudhishthira LEFT, seated, staring at the board; Pratikamin RIGHT, standing, the kings soft behind.",
+      "motion": [
+        "0-8s: the question is repeated",
+        "8-16s: push in on Yudhishthira; he does not move"
+      ],
+      "sound": "Total silence, one lamp sputters.",
+      "dialogue": [
+        {
+          "who": "@pratikamin",
+          "line": "Draupadi asks you: whose lord were you when you lost her? Did you lose yourself first, or her?",
+          "lang": "hi",
+          "lines": "6406-6408"
+        }
+      ],
+      "grade": "S",
+      "route": "3d",
+      "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+      "assets": {
+        "megascans": [
+          "MS-e937396d",
+          "MS-133c3d6b"
+        ],
+        "ambientcg": [
+          "AM-Marble016"
+        ],
+        "built": [
+          "HST-throne_hall",
+          "HST-lamp_pillar"
+        ],
+        "planned": [
+          "PLAN-045"
+        ],
+        "india_pack": [
+          "sabha_throne",
+          "sandstone_pillar",
+          "deepam"
+        ]
+      },
+      "ref": "",
+      "canon": {
+        "lines": "6402-6410",
+        "verdict": "canon"
+      }
+    },
+    {
+      "id": "E10-09-05",
+      "scene": "sc09",
+      "dur": 16,
+      "chars": [
+        "@duryodhana"
+      ],
+      "beat": "twist",
+      "shot_type": "hero_closeup",
+      "panel": "let_them_answer_to_her_face",
+      "camera": "Close-up, 85mm, locked",
+      "lens_mm": 85,
+      "camera_move": "locked",
+      "action": "Duryodhana orders her brought so the Kurus can answer her face to face.",
+      "frame": "Close-up of Duryodhana, smiling, lit warm from below by the dais lamps.",
+      "motion": [
+        "0-16s: he speaks, then looks toward the door"
+      ],
+      "sound": "Murmur rising.",
+      "dialogue": [
+        {
+          "who": "@duryodhana",
+          "line": "Pratikamin, bring her here. Let the Kauravas answer her question before her face.",
+          "lang": "hi",
+          "lines": "6457-6459"
+        }
+      ],
+      "grade": "A",
+      "route": "3d",
+      "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+      "assets": {
+        "megascans": [
+          "MS-e937396d",
+          "MS-133c3d6b"
+        ],
+        "ambientcg": [
+          "AM-Marble016"
+        ],
+        "built": [
+          "HST-throne_hall",
+          "HST-lamp_pillar"
+        ],
+        "planned": [
+          "PLAN-045"
+        ],
+        "india_pack": [
+          "sabha_throne",
+          "sandstone_pillar",
+          "deepam"
+        ]
+      },
+      "ref": "",
+      "canon": {
+        "lines": "6455-6460",
+        "verdict": "canon"
+      }
+    },
+    {
+      "id": "E10-10-01",
+      "scene": "sc10",
+      "dur": 14,
+      "chars": [
+        "@duryodhana",
+        "@duhshasana"
+      ],
+      "beat": "setup",
+      "shot_type": "two_shot",
+      "panel": "go_thyself",
+      "camera": "Two-shot, 40mm, locked",
+      "lens_mm": 40,
+      "camera_move": "locked",
+      "action": "Duryodhana sends Duhshasana, since the usher fears Bhima.",
+      "frame": "Duryodhana LEFT of the pair, seated; Duhshasana RIGHT, rising with red eyes.",
+      "motion": [
+        "0-7s: the order",
+        "7-14s: Duhshasana rises and strides out"
+      ],
+      "sound": "Hall murmur; quick footsteps.",
+      "dialogue": [
+        {
+          "who": "@duryodhana",
+          "line": "This usher fears Bhima. Go yourself, Duhshasana, and bring her by force.",
+          "lang": "hi",
+          "lines": "6466-6469"
+        }
+      ],
+      "grade": "A",
+      "route": "3d",
+      "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+      "assets": {
+        "megascans": [
+          "MS-e937396d",
+          "MS-133c3d6b"
+        ],
+        "ambientcg": [
+          "AM-Marble016"
+        ],
+        "built": [
+          "HST-throne_hall",
+          "HST-lamp_pillar"
+        ],
+        "planned": [
+          "PLAN-045"
+        ],
+        "india_pack": [
+          "sabha_throne",
+          "sandstone_pillar",
+          "deepam"
+        ],
+        "freesound": [
+          "FS-637550"
+        ]
+      },
+      "ref": "",
+      "canon": {
+        "lines": "6466-6471",
+        "verdict": "canon"
+      }
+    },
+    {
+      "id": "E10-10-02",
+      "scene": "sc10",
+      "dur": 16,
+      "chars": [
+        "@draupadi",
+        "@duhshasana"
+      ],
+      "beat": "action",
+      "shot_type": "wide_action",
+      "panel": "she_runs",
+      "camera": "Wide, 28mm, handheld-soft",
+      "lens_mm": 28,
+      "camera_move": "follow",
+      "action": "She runs toward the women of Dhritarashtra's household; he runs after her.",
+      "frame": "Wide of a long corridor of the women's quarters, light through carved screens. Draupadi small, running away from camera toward a doorway where the Kuru women stand; Duhshasana a dark shape entering from frame right.",
+      "motion": [
+        "0-8s: she runs",
+        "8-16s: he closes the distance; camera holds wide"
+      ],
+      "sound": "Running feet, anklets, his shout.",
+      "dialogue": [
+        {
+          "who": "@duhshasana",
+          "line": "Come, come, princess of Panchala. You have been won.",
+          "lang": "hi",
+          "lines": "6472"
+        }
+      ],
+      "grade": "A",
+      "route": "3d",
+      "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+      "assets": {
+        "megascans": [
+          "MS-e937396d",
+          "MS-133c3d6b"
+        ],
+        "ambientcg": [
+          "AM-Marble016"
+        ],
+        "built": [
+          "HST-throne_hall",
+          "HST-lamp_pillar"
+        ],
+        "planned": [
+          "PLAN-045"
+        ],
+        "india_pack": [
+          "sabha_throne",
+          "sandstone_pillar",
+          "deepam"
+        ],
+        "freesound": [
+          "FS-637550"
+        ]
+      },
+      "ref": "",
+      "canon": {
+        "lines": "6472-6478",
+        "verdict": "canon"
+      }
+    },
+    {
+      "id": "E10-10-03",
+      "scene": "sc10",
+      "dur": 14,
+      "chars": [
+        "@duhshasana",
+        "@draupadi"
+      ],
+      "beat": "climax",
+      "shot_type": "insert",
+      "panel": "hand_in_her_hair",
+      "camera": "Insert, 85mm, locked, silhouette against the screen",
+      "lens_mm": 85,
+      "camera_move": "locked",
+      "action": "He seizes her by her long hair. Shown as his fist closing in her dark hair, in silhouette against the lit screen; nothing else.",
+      "frame": "Silhouette insert: his hand closing in a fall of long dark wavy hair against a bright carved screen. No body, no face of his.",
+      "motion": [
+        "0-6s: the hand closes",
+        "6-14s: the hair pulls taut out of frame; the screen's light shivers"
+      ],
+      "sound": "A sharp intake of breath; then a single low drum.",
+      "grade": "S",
+      "route": "3d",
+      "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+      "assets": {
+        "megascans": [
+          "MS-e937396d",
+          "MS-133c3d6b"
+        ],
+        "ambientcg": [
+          "AM-Marble016"
+        ],
+        "built": [
+          "HST-throne_hall",
+          "HST-lamp_pillar"
+        ],
+        "planned": [
+          "PLAN-045"
+        ],
+        "india_pack": [
+          "sabha_throne",
+          "sandstone_pillar",
+          "deepam"
+        ],
+        "freesound": [
+          "FS-632099"
+        ]
+      },
+      "ref": "",
+      "canon": {
+        "lines": "6477-6485",
+        "verdict": "canon"
+      }
+    },
+    {
+      "id": "E10-10-04",
+      "scene": "sc10",
+      "dur": 18,
+      "chars": [
+        "@draupadi"
+      ],
+      "beat": "reaction",
+      "shot_type": "hero_closeup",
+      "panel": "i_am_in_one_cloth",
+      "camera": "Close-up, 85mm, dragged dolly",
+      "lens_mm": 85,
+      "camera_move": "slow dolly",
+      "action": "Dragged and bent, she cries that she is in one cloth and should not be taken before the assembly.",
+      "frame": "Close-up of Draupadi's face only, turned up toward him, hair pulled back, eyes wet and furious. Background a blur of pillars.",
+      "motion": [
+        "0-18s: the camera moves with her as she is pulled; her face stays centre"
+      ],
+      "sound": "Her voice faint and hard; his footsteps.",
+      "dialogue": [
+        {
+          "who": "@draupadi",
+          "line": "Wretch! It is not right to take me before the assembly. I am in my season, in a single cloth.",
+          "lang": "hi",
+          "lines": "6486-6488"
+        }
+      ],
+      "grade": "S",
+      "route": "3d",
+      "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+      "assets": {
+        "megascans": [
+          "MS-e937396d",
+          "MS-133c3d6b"
+        ],
+        "ambientcg": [
+          "AM-Marble016"
+        ],
+        "built": [
+          "HST-throne_hall",
+          "HST-lamp_pillar"
+        ],
+        "planned": [
+          "PLAN-045"
+        ],
+        "india_pack": [
+          "sabha_throne",
+          "sandstone_pillar",
+          "deepam"
+        ]
+      },
+      "ref": "",
+      "canon": {
+        "lines": "6486-6492",
+        "verdict": "canon"
+      }
+    },
+    {
+      "id": "E10-10-05",
+      "scene": "sc10",
+      "dur": 18,
+      "chars": [
+        "@draupadi",
+        "@bhishma"
+      ],
+      "beat": "resolution",
+      "shot_type": "medium",
+      "panel": "only_once_seen",
+      "camera": "Medium, 50mm, low angle from behind the Pandavas",
+      "lens_mm": 50,
+      "camera_move": "locked",
+      "action": "On the hall floor she cries that the kings saw her only once, at her swayamvara; Bhishma says morality is subtle and he cannot decide.",
+      "frame": "From behind the Pandavas (LEFT foreground, shoulders only): Draupadi centre on her knees, one hand on the floor, face toward the elders; Bhishma at the head of the hall, rising half from his seat.",
+      "motion": [
+        "0-10s: her line",
+        "10-18s: rack to Bhishma; his answer"
+      ],
+      "sound": "Hall utterly silent.",
+      "dialogue": [
+        {
+          "who": "@draupadi",
+          "line": "Only once before was I seen by the kings, at my swayamvara. Today I am dragged before this assembly.",
+          "lang": "hi",
+          "lines": "6840-6843"
+        },
+        {
+          "who": "@bhishma",
+          "line": "Blessed one, morality is subtle. I cannot decide this point.",
+          "lang": "hi",
+          "lines": "6536-6539"
+        }
+      ],
+      "grade": "S",
+      "route": "3d",
+      "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+      "assets": {
+        "megascans": [
+          "MS-e937396d",
+          "MS-133c3d6b"
+        ],
+        "ambientcg": [
+          "AM-Marble016"
+        ],
+        "built": [
+          "HST-throne_hall",
+          "HST-lamp_pillar"
+        ],
+        "planned": [
+          "PLAN-045"
+        ],
+        "india_pack": [
+          "sabha_throne",
+          "sandstone_pillar",
+          "deepam"
+        ],
+        "mixamo": [
+          "MX-Kneeling_Idle_fbx_Kneeling_Idle"
+        ]
+      },
+      "ref": "",
+      "canon": {
+        "lines": "6835-6843, 6534-6540",
+        "verdict": "canon"
+      }
+    },
+    {
+      "id": "E10-11-01",
+      "scene": "sc11",
+      "dur": 18,
+      "chars": [
+        "@bhima",
+        "@arjuna",
+        "@yudhishthira"
+      ],
+      "beat": "action",
+      "shot_type": "two_shot",
+      "panel": "bhima_and_the_fire",
+      "camera": "Two-shot, 40mm, slow push-in",
+      "lens_mm": 40,
+      "camera_move": "slow push-in",
+      "action": "Bhima turns his anger on Yudhishthira ('Sahadeva, bring fire'); Arjuna checks him.",
+      "frame": "Bhima LEFT half-risen, eyes on Yudhishthira; Arjuna between them, a hand on Bhima's arm; Yudhishthira soft in the foreground, head down.",
+      "motion": [
+        "0-9s: Bhima's line",
+        "9-18s: Arjuna's hand; Bhima sits back slowly"
+      ],
+      "sound": "Hall murmur, Bhima's breathing.",
+      "dialogue": [
+        {
+          "who": "@bhima",
+          "line": "For her sake my anger falls on you. I will burn those hands. Sahadeva, bring fire.",
+          "lang": "hi",
+          "lines": "6582-6584"
+        },
+        {
+          "who": "@arjuna",
+          "line": "You have never spoken like this before. Do not fulfil the wishes of the enemy.",
+          "lang": "hi",
+          "lines": "6588-6591"
+        }
+      ],
+      "grade": "A",
+      "route": "3d",
+      "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+      "assets": {
+        "megascans": [
+          "MS-e937396d",
+          "MS-133c3d6b"
+        ],
+        "ambientcg": [
+          "AM-Marble016"
+        ],
+        "built": [
+          "HST-throne_hall",
+          "HST-lamp_pillar"
+        ],
+        "planned": [
+          "PLAN-045"
+        ],
+        "india_pack": [
+          "sabha_throne",
+          "sandstone_pillar",
+          "deepam"
+        ],
+        "mixamo": [
+          "MX-Gestures_Pack_Basic_zip_angry_gesture"
+        ]
+      },
+      "ref": "",
+      "canon": {
+        "lines": "6563-6600",
+        "verdict": "canon"
+      }
+    },
+    {
+      "id": "E10-11-02",
+      "scene": "sc11",
+      "dur": 18,
+      "chars": [
+        "@vikarna"
+      ],
+      "beat": "twist",
+      "shot_type": "medium",
+      "panel": "vikarna_stands",
+      "camera": "Medium, 50mm, slow push-in",
+      "lens_mm": 50,
+      "camera_move": "slow push-in",
+      "action": "Vikarna, a younger son of Dhritarashtra, stands up on the Kaurava side and asks the kings to answer her.",
+      "frame": "Medium of Vikarna RIGHT, young, standing alone among seated Kaurava brothers, arms open to the hall.",
+      "motion": [
+        "0-18s: push-in as he appeals; no one answers; he rubs his hands"
+      ],
+      "sound": "Silence after each sentence.",
+      "dialogue": [
+        {
+          "who": "@vikarna",
+          "line": "Kings, answer the question Yajnaseni has asked. If we do not judge, we go to hell.",
+          "lang": "hi",
+          "lines": "6605-6608"
+        }
+      ],
+      "grade": "A",
+      "route": "3d",
+      "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+      "assets": {
+        "megascans": [
+          "MS-e937396d",
+          "MS-133c3d6b"
+        ],
+        "ambientcg": [
+          "AM-Marble016"
+        ],
+        "built": [
+          "HST-throne_hall",
+          "HST-lamp_pillar"
+        ],
+        "planned": [
+          "PLAN-045"
+        ],
+        "india_pack": [
+          "sabha_throne",
+          "sandstone_pillar",
+          "deepam"
+        ]
+      },
+      "ref": "",
+      "canon": {
+        "lines": "6605-6620",
+        "verdict": "canon"
+      }
+    },
+    {
+      "id": "E10-11-03",
+      "scene": "sc11",
+      "dur": 16,
+      "chars": [
+        "@vikarna"
+      ],
+      "beat": "climax",
+      "shot_type": "hero_closeup",
+      "panel": "draupadi_not_won",
+      "camera": "Close-up, 85mm, locked",
+      "lens_mm": 85,
+      "camera_move": "locked",
+      "action": "Vikarna gives his own answer: she is not won.",
+      "frame": "Close-up of Vikarna, flushed, steady, lamp warm on one cheek.",
+      "motion": [
+        "0-16s: he speaks; on the last line the hall erupts off-screen"
+      ],
+      "sound": "Uproar of approval at the end.",
+      "dialogue": [
+        {
+          "who": "@vikarna",
+          "line": "The king lost himself first, then staked her. Shakuni pressed him to it. I hold that Draupadi is not won.",
+          "lang": "hi",
+          "lines": "6629-6632"
+        }
+      ],
+      "grade": "S",
+      "route": "3d",
+      "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+      "assets": {
+        "megascans": [
+          "MS-e937396d",
+          "MS-133c3d6b"
+        ],
+        "ambientcg": [
+          "AM-Marble016"
+        ],
+        "built": [
+          "HST-throne_hall",
+          "HST-lamp_pillar"
+        ],
+        "planned": [
+          "PLAN-045"
+        ],
+        "india_pack": [
+          "sabha_throne",
+          "sandstone_pillar",
+          "deepam"
+        ],
+        "freesound": [
+          "FS-725700"
+        ]
+      },
+      "ref": "",
+      "canon": {
+        "lines": "6620-6638",
+        "verdict": "canon"
+      }
+    },
+    {
+      "id": "E10-11-04",
+      "scene": "sc11",
+      "dur": 17,
+      "chars": [
+        "@karna"
+      ],
+      "beat": "twist",
+      "shot_type": "hero_closeup",
+      "panel": "karna_answers",
+      "camera": "Close-up, 85mm, slow push-in",
+      "lens_mm": 85,
+      "camera_move": "slow push-in",
+      "action": "Karna, enraged, rounds on Vikarna and speaks against Draupadi.",
+      "frame": "Close-up of Karna in his locked look (gold sun-face cuirass, no earrings, no bow in the hall), eyes hard, one arm raised.",
+      "motion": [
+        "0-17s: push-in as he speaks; he turns at the end toward Duhshasana"
+      ],
+      "sound": "Uproar falls away under him.",
+      "dialogue": [
+        {
+          "who": "@karna",
+          "line": "You are a boy, Vikarna. She was staked and won with all he owned. Duhshasana, take off the robes of the Pandavas, and Draupadi's attire.",
+          "lang": "hi",
+          "lines": "6640-6667"
+        }
+      ],
+      "grade": "S",
+      "route": "3d",
+      "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+      "assets": {
+        "megascans": [
+          "MS-e937396d",
+          "MS-133c3d6b"
+        ],
+        "ambientcg": [
+          "AM-Marble016"
+        ],
+        "built": [
+          "HST-throne_hall",
+          "HST-lamp_pillar"
+        ],
+        "planned": [
+          "PLAN-045"
+        ],
+        "india_pack": [
+          "sabha_throne",
+          "sandstone_pillar",
+          "deepam"
+        ]
+      },
+      "ref": "",
+      "canon": {
+        "lines": "6638-6667",
+        "verdict": "canon"
+      }
+    },
+    {
+      "id": "E10-11-05",
+      "scene": "sc11",
+      "dur": 16,
+      "chars": [
+        "@yudhishthira",
+        "@bhima",
+        "@arjuna",
+        "@nakula",
+        "@sahadeva"
+      ],
+      "beat": "resolution",
+      "shot_type": "medium",
+      "panel": "upper_garments_down",
+      "camera": "Medium wide, 35mm, slow lateral",
+      "lens_mm": 35,
+      "camera_move": "slow lateral",
+      "action": "The Pandavas take off their upper garments and throw them down.",
+      "frame": "Medium wide of the five brothers LEFT, each drawing off his upper cloth and dropping it on the carpet before him; faces set.",
+      "motion": [
+        "0-16s: lateral along the five, cloths falling one after another"
+      ],
+      "sound": "Cloth falling, five soft thuds, silence.",
+      "grade": "A",
+      "route": "3d",
+      "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+      "assets": {
+        "megascans": [
+          "MS-e937396d",
+          "MS-133c3d6b"
+        ],
+        "ambientcg": [
+          "AM-Marble016"
+        ],
+        "built": [
+          "HST-throne_hall",
+          "HST-lamp_pillar"
+        ],
+        "planned": [
+          "PLAN-045"
+        ],
+        "india_pack": [
+          "sabha_throne",
+          "sandstone_pillar",
+          "deepam"
+        ]
+      },
+      "ref": "",
+      "canon": {
+        "lines": "6667-6668",
+        "verdict": "canon"
+      }
+    },
+    {
+      "id": "E10-12-01",
+      "scene": "sc12",
+      "dur": 16,
+      "chars": [
+        "@duhshasana",
+        "@draupadi"
+      ],
+      "beat": "action",
+      "shot_type": "medium",
+      "panel": "he_seizes_the_cloth",
+      "camera": "Medium, 50mm, locked, framed at her shoulders",
+      "lens_mm": 50,
+      "camera_move": "locked",
+      "action": "Duhshasana seizes the end of her cloth and begins to pull. We see his fists and the taut cloth, and her face; never her body.",
+      "frame": "Medium framed tight: Draupadi's face and shoulders CENTRE, her own hands gripping the cloth at her collarbone; Duhshasana's fists RIGHT, the cloth pulled taut out of frame right.",
+      "motion": [
+        "0-8s: he pulls; she holds",
+        "8-16s: she lets go of the cloth and lifts her hands to her face"
+      ],
+      "sound": "Cloth stretching, the hall's breath held.",
+      "grade": "S",
+      "route": "3d",
+      "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+      "assets": {
+        "megascans": [
+          "MS-e937396d",
+          "MS-133c3d6b"
+        ],
+        "ambientcg": [
+          "AM-Marble016"
+        ],
+        "built": [
+          "HST-throne_hall",
+          "HST-lamp_pillar"
+        ],
+        "planned": [
+          "PLAN-045"
+        ],
+        "india_pack": [
+          "sabha_throne",
+          "sandstone_pillar",
+          "deepam"
+        ]
+      },
+      "ref": "",
+      "canon": {
+        "lines": "6668-6670",
+        "verdict": "canon"
+      }
+    },
+    {
+      "id": "E10-12-02",
+      "scene": "sc12",
+      "dur": 20,
+      "chars": [
+        "@draupadi"
+      ],
+      "beat": "climax",
+      "shot_type": "sacred",
+      "panel": "o_govinda",
+      "camera": "Close-up, 85mm, locked symmetrical sacred frame",
+      "lens_mm": 85,
+      "camera_move": "locked",
+      "action": "Covering her face with her hands, she cries out to Govinda.",
+      "frame": "Symmetrical close-up: Draupadi's face covered by her own two hands, only her eyes and brow visible between the fingers, hair dishevelled from the dragging; a dark ground; one warm light from above.",
+      "motion": [
+        "0-20s: locked; her voice; on 'save me' the light from above turns softly to many colours"
+      ],
+      "sound": "Everything drops out but her voice and a single tanpura-like drone.",
+      "dialogue": [
+        {
+          "who": "@draupadi",
+          "line": "O Govinda, who dwells in Dwaraka, O Krishna, O Keshava, do you not see the Kauravas humiliating me? Save me, I am sinking in the Kaurava ocean.",
+          "lang": "hi",
+          "lines": "6675-6682"
+        }
+      ],
+      "grade": "S",
+      "route": "3d",
+      "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+      "assets": {
+        "megascans": [
+          "MS-e937396d",
+          "MS-133c3d6b"
+        ],
+        "ambientcg": [
+          "AM-Marble016"
+        ],
+        "built": [
+          "HST-throne_hall",
+          "HST-lamp_pillar"
+        ],
+        "planned": [
+          "PLAN-045"
+        ],
+        "india_pack": [
+          "sabha_throne",
+          "sandstone_pillar",
+          "deepam"
+        ],
+        "freesound": [
+          "FS-473854"
+        ],
+        "mixamo": [
+          "MX-Praying_fbx_Praying"
+        ]
+      },
+      "ref": "",
+      "canon": {
+        "lines": "6674-6685",
+        "verdict": "canon"
+      }
+    },
+    {
+      "id": "E10-12-03",
+      "scene": "sc12",
+      "dur": 12,
+      "chars": [
+        "@krishna"
+      ],
+      "beat": "reveal",
+      "shot_type": "sacred",
+      "panel": "krishna_rises",
+      "camera": "Medium, 50mm, locked symmetrical",
+      "lens_mm": 50,
+      "camera_move": "locked",
+      "action": "Far away, Krishna hears her, is deeply moved, and rises from his seat. He is never shown in the hall.",
+      "frame": "Dwaraka, a sea-lit pavilion: Krishna (locked hero look) rising from his seat, face turned toward camera-left as if toward the sound, still and grave.",
+      "motion": [
+        "0-12s: he rises; the sea light shifts"
+      ],
+      "sound": "Her last word echoes; sea wind; a flute note, very soft.",
+      "grade": "S",
+      "route": "3d",
+      "matched_ue5_world": "/Game/Cities/Dwaraka/L_Dwaraka",
+      "assets": {
+        "built": [
+          "CITY-Dwaraka"
+        ],
+        "planned": [
+          "PLAN-098"
+        ],
+        "freesound": [
+          "FS-711031"
+        ]
+      },
+      "ref": "",
+      "canon": {
+        "lines": "6685-6687",
+        "verdict": "dramatised"
+      }
+    },
+    {
+      "id": "E10-12-04",
+      "scene": "sc12",
+      "dur": 18,
+      "chars": [
+        "@duhshasana",
+        "@draupadi"
+      ],
+      "beat": "reveal",
+      "shot_type": "insert",
+      "panel": "cloth_after_cloth",
+      "camera": "Insert, 50mm, high angle onto the floor, locked",
+      "lens_mm": 50,
+      "camera_move": "locked",
+      "action": "As each cloth is dragged off, another of the same kind covers her. Robes of many hues pile up on the floor.",
+      "frame": "High angle on the carpet at Duhshasana's feet: a growing heap of saris in red, saffron, green, blue, gold, each new length sliding into frame from above; his feet stepping back. Her figure is not in frame.",
+      "motion": [
+        "0-6s: one cloth falls, then another",
+        "6-12s: colours faster, the heap grows",
+        "12-18s: the heap reaches his knees"
+      ],
+      "sound": "Rushing cloth, rising like wind; the crowd's breath becomes a roar.",
+      "grade": "S",
+      "route": "3d",
+      "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+      "assets": {
+        "megascans": [
+          "MS-e937396d",
+          "MS-133c3d6b"
+        ],
+        "ambientcg": [
+          "AM-Marble016"
+        ],
+        "built": [
+          "HST-throne_hall",
+          "HST-lamp_pillar",
+          "FX-sacred_ring"
+        ],
+        "planned": [
+          "PLAN-045"
+        ],
+        "india_pack": [
+          "sabha_throne",
+          "sandstone_pillar",
+          "deepam"
+        ],
+        "freesound": [
+          "FS-620348",
+          "FS-725700"
+        ]
+      },
+      "ref": "",
+      "canon": {
+        "lines": "6689-6694",
+        "verdict": "canon"
+      }
+    },
+    {
+      "id": "E10-12-05",
+      "scene": "sc12",
+      "dur": 16,
+      "chars": [
+        "@duhshasana"
+      ],
+      "beat": "resolution",
+      "shot_type": "medium",
+      "panel": "tired_and_ashamed",
+      "camera": "Medium, 50mm, slow push-in",
+      "lens_mm": 50,
+      "camera_move": "slow push-in",
+      "action": "Duhshasana, tired and ashamed, sits down amid the heap. The kings applaud Draupadi and cry 'Fie!'",
+      "frame": "Medium of Duhshasana RIGHT, sweat-soaked, sinking down onto the heap of many-coloured cloth, unable to look up; kings blurred behind him standing.",
+      "motion": [
+        "0-8s: he drops",
+        "8-16s: 'Fie!' from all sides"
+      ],
+      "sound": "Deep uproar, then 'Fie!' in many voices.",
+      "grade": "A",
+      "route": "3d",
+      "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+      "assets": {
+        "megascans": [
+          "MS-e937396d",
+          "MS-133c3d6b"
+        ],
+        "ambientcg": [
+          "AM-Marble016"
+        ],
+        "built": [
+          "HST-throne_hall",
+          "HST-lamp_pillar"
+        ],
+        "planned": [
+          "PLAN-045"
+        ],
+        "india_pack": [
+          "sabha_throne",
+          "sandstone_pillar",
+          "deepam"
+        ],
+        "freesound": [
+          "FS-764142"
+        ]
+      },
+      "ref": "",
+      "canon": {
+        "lines": "6695-6723",
+        "verdict": "canon"
+      }
+    },
+    {
+      "id": "E10-12-06",
+      "scene": "sc12",
+      "dur": 18,
+      "chars": [
+        "@bhima"
+      ],
+      "beat": "climax",
+      "shot_type": "hero_closeup",
+      "panel": "bhima_blood_oath",
+      "camera": "Close-up, 85mm, locked, low angle",
+      "lens_mm": 85,
+      "camera_move": "locked",
+      "action": "Bhima, lips trembling, squeezing his hands, swears to tear open Duhshasana's breast and drink his blood. Spoken only.",
+      "frame": "Low close-up of Bhima, face dark red with rage, jaw shaking, lamp fire behind him like sparks. Nothing else in frame.",
+      "motion": [
+        "0-18s: locked; he speaks to the whole hall"
+      ],
+      "sound": "Silence, then his voice; one war drum on the last word.",
+      "dialogue": [
+        {
+          "who": "@bhima",
+          "line": "Hear me, Kshatriyas of the world. If I do not tear open in battle the breast of this wretch and drink his life-blood, let me not reach the region of my ancestors.",
+          "lang": "hi",
+          "lines": "6705-6711"
+        }
+      ],
+      "grade": "S",
+      "route": "3d",
+      "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+      "assets": {
+        "megascans": [
+          "MS-e937396d",
+          "MS-133c3d6b"
+        ],
+        "ambientcg": [
+          "AM-Marble016"
+        ],
+        "built": [
+          "HST-throne_hall",
+          "HST-lamp_pillar"
+        ],
+        "planned": [
+          "PLAN-045"
+        ],
+        "india_pack": [
+          "sabha_throne",
+          "sandstone_pillar",
+          "deepam"
+        ],
+        "freesound": [
+          "FS-632099"
+        ]
+      },
+      "ref": "",
+      "canon": {
+        "lines": "6703-6711",
+        "verdict": "canon"
+      }
+    },
+    {
+      "id": "E10-13-01",
+      "scene": "sc13",
+      "dur": 15,
+      "chars": [
+        "@karna",
+        "@draupadi"
+      ],
+      "beat": "setup",
+      "shot_type": "over_shoulder",
+      "panel": "choose_another_husband",
+      "camera": "Over-shoulder, 50mm, locked",
+      "lens_mm": 50,
+      "camera_move": "locked",
+      "action": "Karna tells Draupadi she is a slave now and should choose another husband.",
+      "frame": "Over Draupadi's shoulder (her loose hair foreground, out of focus) onto Karna RIGHT, seated, gesturing toward the inner rooms.",
+      "motion": [
+        "0-15s: he speaks; she does not turn"
+      ],
+      "sound": "Hall tone, a few laughs.",
+      "dialogue": [
+        {
+          "who": "@karna",
+          "line": "Go to the inner rooms and serve. Choose another husband, one who will not make you a slave by gambling.",
+          "lang": "hi",
+          "lines": "6966-6970"
+        }
+      ],
+      "grade": "A",
+      "route": "3d",
+      "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+      "assets": {
+        "megascans": [
+          "MS-e937396d",
+          "MS-133c3d6b"
+        ],
+        "ambientcg": [
+          "AM-Marble016"
+        ],
+        "built": [
+          "HST-throne_hall",
+          "HST-lamp_pillar"
+        ],
+        "planned": [
+          "PLAN-045"
+        ],
+        "india_pack": [
+          "sabha_throne",
+          "sandstone_pillar",
+          "deepam"
+        ]
+      },
+      "ref": "",
+      "canon": {
+        "lines": "6956-6980",
+        "verdict": "canon"
+      }
+    },
+    {
+      "id": "E10-13-02",
+      "scene": "sc13",
+      "dur": 14,
+      "chars": [
+        "@duryodhana",
+        "@bhima"
+      ],
+      "beat": "twist",
+      "shot_type": "over_shoulder",
+      "panel": "the_thigh",
+      "camera": "Over-shoulder from behind Duryodhana, 50mm, locked",
+      "lens_mm": 50,
+      "camera_move": "locked",
+      "action": "Duryodhana bares his left thigh toward Draupadi to insult Bhima. We are behind him; we see Bhima's face.",
+      "frame": "From behind Duryodhana's shoulder (RIGHT foreground, back of his head and raised arm), across the hall to Bhima LEFT rising, eyes red and wide.",
+      "motion": [
+        "0-6s: Duryodhana's arm moves at the cloth of his thigh (out of frame low)",
+        "6-14s: hold on Bhima rising"
+      ],
+      "sound": "A few jeers, then a hush.",
+      "grade": "A",
+      "route": "3d",
+      "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+      "assets": {
+        "megascans": [
+          "MS-e937396d",
+          "MS-133c3d6b"
+        ],
+        "ambientcg": [
+          "AM-Marble016"
+        ],
+        "built": [
+          "HST-throne_hall",
+          "HST-lamp_pillar"
+        ],
+        "planned": [
+          "PLAN-045"
+        ],
+        "india_pack": [
+          "sabha_throne",
+          "sandstone_pillar",
+          "deepam"
+        ]
+      },
+      "ref": "",
+      "canon": {
+        "lines": "6994-7001",
+        "verdict": "canon"
+      }
+    },
+    {
+      "id": "E10-13-03",
+      "scene": "sc13",
+      "dur": 15,
+      "chars": [
+        "@bhima"
+      ],
+      "beat": "climax",
+      "shot_type": "hero_closeup",
+      "panel": "break_that_thigh",
+      "camera": "Close-up, 85mm, slow push-in",
+      "lens_mm": 85,
+      "camera_move": "slow push-in",
+      "action": "Bhima vows to break that thigh in the great battle.",
+      "frame": "Close-up of Bhima, eyes blazing, fire-sparks drifting around him from the lamps (stylised, not FX on skin).",
+      "motion": [
+        "0-15s: push-in as he speaks"
+      ],
+      "sound": "Low war drum under.",
+      "dialogue": [
+        {
+          "who": "@bhima",
+          "line": "Let me not reach the regions of my ancestors if I do not break that thigh of yours in the great battle.",
+          "lang": "hi",
+          "lines": "7004-7006"
+        }
+      ],
+      "grade": "S",
+      "route": "3d",
+      "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+      "assets": {
+        "megascans": [
+          "MS-e937396d",
+          "MS-133c3d6b"
+        ],
+        "ambientcg": [
+          "AM-Marble016"
+        ],
+        "built": [
+          "HST-throne_hall",
+          "HST-lamp_pillar"
+        ],
+        "planned": [
+          "PLAN-045"
+        ],
+        "india_pack": [
+          "sabha_throne",
+          "sandstone_pillar",
+          "deepam"
+        ],
+        "freesound": [
+          "FS-632099"
+        ]
+      },
+      "ref": "",
+      "canon": {
+        "lines": "7001-7009",
+        "verdict": "canon"
+      }
+    },
+    {
+      "id": "E10-13-04",
+      "scene": "sc13",
+      "dur": 16,
+      "chars": [
+        "@vidura",
+        "@gandhari",
+        "@bhishma",
+        "@drona",
+        "@kripa"
+      ],
+      "beat": "twist",
+      "shot_type": "medium",
+      "panel": "the_jackal_cries",
+      "camera": "Medium wide, 35mm, slow push-in",
+      "lens_mm": 35,
+      "camera_move": "slow push-in",
+      "action": "A jackal cries in the king's fire-chamber; asses bray in answer; terrible birds call from all sides. The elders cry 'Svasti! Svasti!'",
+      "frame": "Medium wide: the homa-chamber off the hall, its fire guttering, a jackal's silhouette at the doorway against the dusk; in the hall Vidura and Gandhari turned toward it; Bhishma, Drona, Kripa half-risen.",
+      "motion": [
+        "0-6s: the jackal cries; the fire bends",
+        "6-11s: braying, birds",
+        "11-16s: 'Svasti! Svasti!'"
+      ],
+      "sound": "Jackal howl, donkey bray, harsh birds; the elders' voices.",
+      "dialogue": [
+        {
+          "who": "@bhishma",
+          "line": "Svasti! Svasti!",
+          "lang": "hi",
+          "lines": "7050"
+        }
+      ],
+      "grade": "S",
+      "route": "3d",
+      "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+      "assets": {
+        "megascans": [
+          "MS-e937396d",
+          "MS-133c3d6b"
+        ],
+        "ambientcg": [
+          "AM-Marble016"
+        ],
+        "built": [
+          "HST-throne_hall",
+          "HST-lamp_pillar",
+          "UE-TorchFire"
+        ],
+        "planned": [
+          "PLAN-045"
+        ],
+        "india_pack": [
+          "sabha_throne",
+          "sandstone_pillar",
+          "deepam"
+        ],
+        "sketchfab": [
+          "SK-e08e8ccef0"
+        ],
+        "freesound": [
+          "FS-730209",
+          "FS-850661",
+          "FS-152717",
+          "FS-510767"
+        ]
+      },
+      "ref": "",
+      "canon": {
+        "lines": "7044-7052",
+        "verdict": "canon"
+      }
+    },
+    {
+      "id": "E10-13-05",
+      "scene": "sc13",
+      "dur": 16,
+      "chars": [
+        "@dhritarashtra",
+        "@draupadi"
+      ],
+      "beat": "resolution",
+      "shot_type": "two_shot",
+      "panel": "two_boons",
+      "camera": "Two-shot, 40mm, locked",
+      "lens_mm": 40,
+      "camera_move": "locked",
+      "action": "Frightened by the omen, the king turns on his son and offers Draupadi a boon. She asks for Yudhishthira's freedom, then for the four brothers with their chariots and bows.",
+      "frame": "Draupadi LEFT, kneeling upright, face toward the throne; Dhritarashtra RIGHT, leaning toward her voice, one hand out.",
+      "motion": [
+        "0-8s: the offer",
+        "8-16s: her two asks"
+      ],
+      "sound": "Hall hushed, the fire-chamber still crackling.",
+      "dialogue": [
+        {
+          "who": "@dhritarashtra",
+          "line": "Ask of me any boon you desire, princess of Panchala.",
+          "lang": "hi",
+          "lines": "7068"
+        },
+        {
+          "who": "@draupadi",
+          "line": "Let Yudhishthira be freed from slavery, so no child calls my son Prativindhya the son of a slave. And let Bhima, Arjuna and the twins go free, with their chariots and bows.",
+          "lang": "hi",
+          "lines": "7074-7092"
+        }
+      ],
+      "grade": "A",
+      "route": "3d",
+      "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+      "assets": {
+        "megascans": [
+          "MS-e937396d",
+          "MS-133c3d6b"
+        ],
+        "ambientcg": [
+          "AM-Marble016"
+        ],
+        "built": [
+          "HST-throne_hall",
+          "HST-lamp_pillar"
+        ],
+        "planned": [
+          "PLAN-045"
+        ],
+        "india_pack": [
+          "sabha_throne",
+          "sandstone_pillar",
+          "deepam"
+        ]
+      },
+      "ref": "",
+      "canon": {
+        "lines": "7060-7096",
+        "verdict": "canon"
+      }
+    },
+    {
+      "id": "E10-13-06",
+      "scene": "sc13",
+      "dur": 14,
+      "chars": [
+        "@draupadi"
+      ],
+      "beat": "resolution",
+      "shot_type": "hero_closeup",
+      "panel": "no_third_boon",
+      "camera": "Close-up, 85mm, locked",
+      "lens_mm": 85,
+      "camera_move": "locked",
+      "action": "She refuses a third boon.",
+      "frame": "Close-up of Draupadi, hair loose, cheeks still wet, voice calm and proud.",
+      "motion": [
+        "0-14s: locked"
+      ],
+      "sound": "Silence.",
+      "dialogue": [
+        {
+          "who": "@draupadi",
+          "line": "Covetousness destroys virtue. I do not deserve a third boon. Freed, my husbands will win prosperity by their own deeds.",
+          "lang": "hi",
+          "lines": "7103-7110"
+        }
+      ],
+      "grade": "S",
+      "route": "3d",
+      "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+      "assets": {
+        "megascans": [
+          "MS-e937396d",
+          "MS-133c3d6b"
+        ],
+        "ambientcg": [
+          "AM-Marble016"
+        ],
+        "built": [
+          "HST-throne_hall",
+          "HST-lamp_pillar"
+        ],
+        "planned": [
+          "PLAN-045"
+        ],
+        "india_pack": [
+          "sabha_throne",
+          "sandstone_pillar",
+          "deepam"
+        ]
+      },
+      "ref": "",
+      "canon": {
+        "lines": "7102-7112",
+        "verdict": "canon"
+      }
+    },
+    {
+      "id": "E10-14-01",
+      "scene": "sc14",
+      "dur": 14,
+      "chars": [
+        "@karna"
+      ],
+      "beat": "reaction",
+      "shot_type": "hero_closeup",
+      "panel": "karna_boat",
+      "camera": "Close-up, 85mm, locked",
+      "lens_mm": 85,
+      "camera_move": "locked",
+      "action": "Karna sneers that a woman has become the boat that carried the Pandavas out of their sea of distress.",
+      "frame": "Close-up of Karna, a thin smile, looking after the Pandavas leaving off-frame left.",
+      "motion": [
+        "0-14s: he speaks"
+      ],
+      "sound": "Hall breaking up, footsteps.",
+      "dialogue": [
+        {
+          "who": "@karna",
+          "line": "This Draupadi became a boat to the sons of Pandu, sinking in a boatless ocean of distress.",
+          "lang": "hi",
+          "lines": "7118-7121"
+        }
+      ],
+      "grade": "A",
+      "route": "3d",
+      "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+      "assets": {
+        "megascans": [
+          "MS-e937396d",
+          "MS-133c3d6b"
+        ],
+        "ambientcg": [
+          "AM-Marble016"
+        ],
+        "built": [
+          "HST-throne_hall",
+          "HST-lamp_pillar"
+        ],
+        "planned": [
+          "PLAN-045"
+        ],
+        "india_pack": [
+          "sabha_throne",
+          "sandstone_pillar",
+          "deepam"
+        ]
+      },
+      "ref": "",
+      "canon": {
+        "lines": "7114-7122",
+        "verdict": "canon"
+      }
+    },
+    {
+      "id": "E10-14-02",
+      "scene": "sc14",
+      "dur": 16,
+      "chars": [
+        "@duryodhana",
+        "@shakuni",
+        "@karna",
+        "@duhshasana",
+        "@dhritarashtra"
+      ],
+      "beat": "setup",
+      "shot_type": "medium",
+      "panel": "persuade_the_king",
+      "camera": "Medium wide, 35mm, slow push-in",
+      "lens_mm": 35,
+      "camera_move": "slow push-in",
+      "action": "Duryodhana, Karna and Shakuni press the king: let them play once more, the loser to go to the forest.",
+      "frame": "Medium wide: the four Kauravas gathered RIGHT around the throne, Dhritarashtra seated, head bowed toward them.",
+      "motion": [
+        "0-16s: push-in as Duryodhana talks low and fast"
+      ],
+      "sound": "Room tone, distant chariots leaving.",
+      "dialogue": [
+        {
+          "who": "@duryodhana",
+          "line": "Let the loser live in the woods twelve years, and the thirteenth unrecognised among men. If recognised, twelve more.",
+          "lang": "hi",
+          "lines": "7278-7281"
+        }
+      ],
+      "grade": "A",
+      "route": "3d",
+      "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+      "assets": {
+        "megascans": [
+          "MS-e937396d",
+          "MS-133c3d6b"
+        ],
+        "ambientcg": [
+          "AM-Marble016"
+        ],
+        "built": [
+          "HST-throne_hall",
+          "HST-lamp_pillar"
+        ],
+        "planned": [
+          "PLAN-045"
+        ],
+        "india_pack": [
+          "sabha_throne",
+          "sandstone_pillar",
+          "deepam"
+        ]
+      },
+      "ref": "",
+      "canon": {
+        "lines": "7240-7290",
+        "verdict": "canon"
+      }
+    },
+    {
+      "id": "E10-14-03",
+      "scene": "sc14",
+      "dur": 15,
+      "chars": [
+        "@gandhari",
+        "@dhritarashtra"
+      ],
+      "beat": "twist",
+      "shot_type": "two_shot",
+      "panel": "gandhari_pleads",
+      "camera": "Two-shot, 50mm, locked",
+      "lens_mm": 50,
+      "camera_move": "locked",
+      "action": "Gandhari begs the king to cast off Duryodhana, recalling that he cried like a jackal at birth. He answers that if ruin is fated, he cannot stop it.",
+      "frame": "Gandhari LEFT, eyes bound with cloth, hands reaching for the king's; Dhritarashtra RIGHT, turned away.",
+      "motion": [
+        "0-9s: her plea",
+        "9-15s: he turns away"
+      ],
+      "sound": "Quiet, one lamp.",
+      "dialogue": [
+        {
+          "who": "@gandhari",
+          "line": "Vidura said at his birth: he cried like a jackal; he will destroy our race. Take this to heart, O king.",
+          "lang": "hi",
+          "lines": "7325-7329"
+        }
+      ],
+      "grade": "A",
+      "route": "3d",
+      "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+      "assets": {
+        "megascans": [
+          "MS-e937396d",
+          "MS-133c3d6b"
+        ],
+        "ambientcg": [
+          "AM-Marble016"
+        ],
+        "built": [
+          "HST-throne_hall",
+          "HST-lamp_pillar"
+        ],
+        "planned": [
+          "PLAN-045"
+        ],
+        "india_pack": [
+          "sabha_throne",
+          "sandstone_pillar",
+          "deepam"
+        ]
+      },
+      "ref": "",
+      "canon": {
+        "lines": "7320-7359",
+        "verdict": "canon"
+      }
+    },
+    {
+      "id": "E10-14-04",
+      "scene": "sc14",
+      "dur": 14,
+      "chars": [
+        "@yudhishthira"
+      ],
+      "beat": "twist",
+      "shot_type": "medium",
+      "panel": "the_recall",
+      "camera": "Medium, 50mm, on the road, locked",
+      "lens_mm": 50,
+      "camera_move": "locked",
+      "action": "A royal messenger overtakes Yudhishthira on the road; knowing the deceit, he turns back anyway.",
+      "frame": "Medium on the road out of Hastinapura: Yudhishthira LEFT beside his chariot, the messenger RIGHT bowing; the brothers behind, faces dark.",
+      "motion": [
+        "0-7s: the message",
+        "7-14s: Yudhishthira turns the chariot"
+      ],
+      "sound": "Wind on the road, horses snorting.",
+      "dialogue": [
+        {
+          "who": "@yudhishthira",
+          "line": "Fate rules. Summoned, I cannot refuse the old king, though I know it will ruin us.",
+          "lang": "hi",
+          "lines": "7373-7377"
+        }
+      ],
+      "grade": "A",
+      "route": "3d",
+      "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+      "assets": {
+        "built": [
+          "HST-royal_chariot",
+          "HST-gate_arch"
+        ],
+        "megascans": [
+          "MS-229dfc91"
+        ],
+        "freesound": [
+          "FS-726317",
+          "FS-675419"
+        ]
+      },
+      "ref": "",
+      "canon": {
+        "lines": "7361-7392",
+        "verdict": "canon"
+      }
+    },
+    {
+      "id": "E10-14-05",
+      "scene": "sc14",
+      "dur": 16,
+      "chars": [
+        "@shakuni"
+      ],
+      "beat": "climax",
+      "shot_type": "insert",
+      "panel": "last_throw",
+      "camera": "Insert, 100mm, high angle, locked",
+      "lens_mm": 100,
+      "camera_move": "locked",
+      "action": "One throw. The terms are named; the dice fall. 'Lo, I have won.'",
+      "frame": "High macro of the board as in sc06, the same red cloth, the dice falling from frame right. No hands.",
+      "motion": [
+        "0-8s: Shakuni's terms over the board",
+        "8-12s: dice fall",
+        "12-16s: stillness; his line"
+      ],
+      "sound": "Terms, clatter, silence, line.",
+      "dialogue": [
+        {
+          "who": "@shakuni",
+          "line": "Dressed in deer-skins you will live twelve years in the woods, and the thirteenth unrecognised. Lo, I have won.",
+          "lang": "hi",
+          "lines": "7400-7445"
+        }
+      ],
+      "grade": "S",
+      "route": "3d",
+      "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+      "assets": {
+        "megascans": [
+          "MS-e937396d",
+          "MS-133c3d6b"
+        ],
+        "ambientcg": [
+          "AM-Marble016"
+        ],
+        "built": [
+          "HST-throne_hall",
+          "HST-lamp_pillar"
+        ],
+        "planned": [
+          "PLAN-045"
+        ],
+        "india_pack": [
+          "sabha_throne",
+          "sandstone_pillar",
+          "deepam"
+        ],
+        "freesound": [
+          "FS-130422",
+          "FS-130408"
+        ]
+      },
+      "ref": "",
+      "canon": {
+        "lines": "7394-7445",
+        "verdict": "canon"
+      }
+    },
+    {
+      "id": "E10-15-01",
+      "scene": "sc15",
+      "dur": 14,
+      "chars": [
+        "@yudhishthira",
+        "@bhima",
+        "@arjuna",
+        "@nakula",
+        "@sahadeva",
+        "@duhshasana"
+      ],
+      "beat": "setup",
+      "shot_type": "medium",
+      "panel": "deer_skins",
+      "camera": "Medium wide, 35mm, slow lateral",
+      "lens_mm": 35,
+      "camera_move": "slow lateral",
+      "action": "The Pandavas cast off their royal robes and put on deer-skins; Duhshasana dances around them crying 'O cow! O cow!'",
+      "frame": "Medium wide: the five brothers LEFT in plain deer-skin wraps, royal silks on the floor; Duhshasana RIGHT capering at the edge of frame.",
+      "motion": [
+        "0-7s: deer-skins over shoulders",
+        "7-14s: Duhshasana's dance and jeer"
+      ],
+      "sound": "Jeers, laughter, cloth.",
+      "dialogue": [
+        {
+          "who": "@duhshasana",
+          "line": "O cow! O cow!",
+          "lang": "hi",
+          "lines": "7511"
+        }
+      ],
+      "grade": "A",
+      "route": "3d",
+      "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+      "assets": {
+        "megascans": [
+          "MS-e937396d",
+          "MS-133c3d6b"
+        ],
+        "ambientcg": [
+          "AM-Marble016"
+        ],
+        "built": [
+          "HST-throne_hall",
+          "HST-lamp_pillar"
+        ],
+        "planned": [
+          "PLAN-045"
+        ],
+        "india_pack": [
+          "sabha_throne",
+          "sandstone_pillar",
+          "deepam"
+        ],
+        "freesound": [
+          "FS-678668"
+        ]
+      },
+      "ref": "",
+      "canon": {
+        "lines": "7454-7512",
+        "verdict": "canon"
+      }
+    },
+    {
+      "id": "E10-15-02",
+      "scene": "sc15",
+      "dur": 16,
+      "chars": [
+        "@bhima"
+      ],
+      "beat": "climax",
+      "shot_type": "hero_closeup",
+      "panel": "bhima_vows_again",
+      "camera": "Close-up, 85mm, locked, low angle",
+      "lens_mm": 85,
+      "camera_move": "locked",
+      "action": "Leaving, Bhima turns and vows: Duryodhana by his mace, Duhshasana's blood. Spoken, never shown.",
+      "frame": "Low close-up of Bhima in deer-skin, half-turned back toward the hall, the doorway light behind him.",
+      "motion": [
+        "0-16s: locked; he speaks"
+      ],
+      "sound": "War drum, single strokes.",
+      "dialogue": [
+        {
+          "who": "@bhima",
+          "line": "I will slay Duryodhana with my mace and set my foot on his head. And Duhshasana, audacious in speech, I will drink his blood like a lion.",
+          "lang": "hi",
+          "lines": "7536-7540"
+        }
+      ],
+      "grade": "S",
+      "route": "3d",
+      "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+      "assets": {
+        "megascans": [
+          "MS-e937396d",
+          "MS-133c3d6b"
+        ],
+        "ambientcg": [
+          "AM-Marble016"
+        ],
+        "built": [
+          "HST-throne_hall",
+          "HST-lamp_pillar"
+        ],
+        "planned": [
+          "PLAN-045"
+        ],
+        "india_pack": [
+          "sabha_throne",
+          "sandstone_pillar",
+          "deepam"
+        ],
+        "freesound": [
+          "FS-632099"
+        ]
+      },
+      "ref": "",
+      "canon": {
+        "lines": "7523-7552",
+        "verdict": "canon"
+      }
+    },
+    {
+      "id": "E10-15-03",
+      "scene": "sc15",
+      "dur": 15,
+      "chars": [
+        "@arjuna",
+        "@karna"
+      ],
+      "beat": "climax",
+      "shot_type": "hero_closeup",
+      "panel": "arjuna_vow_karna",
+      "camera": "Close-up, 85mm, slow push-in",
+      "lens_mm": 85,
+      "camera_move": "slow push-in",
+      "action": "Arjuna vows to kill Karna in battle in the fourteenth year. Cut to Karna's face, unmoved.",
+      "frame": "Close-up of Arjuna LEFT of frame looking right (screen direction locked), quiet and cold in deer-skin; then a 2-second cutaway of Karna RIGHT looking left.",
+      "motion": [
+        "0-12s: Arjuna speaks",
+        "12-15s: Karna, unmoved"
+      ],
+      "sound": "Silence; one bowstring-like twang under (designed).",
+      "dialogue": [
+        {
+          "who": "@arjuna",
+          "line": "I will slay in battle this Karna, malicious, jealous, harsh of speech. Himavat may move and the sun lose its light, but this vow of mine will stand.",
+          "lang": "hi",
+          "lines": "7555-7562"
+        }
+      ],
+      "grade": "S",
+      "route": "3d",
+      "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+      "assets": {
+        "megascans": [
+          "MS-e937396d",
+          "MS-133c3d6b"
+        ],
+        "ambientcg": [
+          "AM-Marble016"
+        ],
+        "built": [
+          "HST-throne_hall",
+          "HST-lamp_pillar"
+        ],
+        "planned": [
+          "PLAN-045"
+        ],
+        "india_pack": [
+          "sabha_throne",
+          "sandstone_pillar",
+          "deepam"
+        ],
+        "freesound": [
+          "FS-473854"
+        ]
+      },
+      "ref": "",
+      "canon": {
+        "lines": "7544-7566",
+        "verdict": "canon"
+      }
+    },
+    {
+      "id": "E10-15-04",
+      "scene": "sc15",
+      "dur": 12,
+      "chars": [
+        "@sahadeva",
+        "@nakula",
+        "@shakuni"
+      ],
+      "beat": "resolution",
+      "shot_type": "two_shot",
+      "panel": "twins_vow",
+      "camera": "Two-shot, 50mm, locked",
+      "lens_mm": 50,
+      "camera_move": "locked",
+      "action": "Sahadeva vows to slay Shakuni; Nakula vows against the sons of Dhritarashtra who insulted Draupadi.",
+      "frame": "Sahadeva and Nakula LEFT side by side, Sahadeva's arm thrust toward Shakuni RIGHT out of focus.",
+      "motion": [
+        "0-6s: Sahadeva",
+        "6-12s: Nakula"
+      ],
+      "sound": "Drum, quiet.",
+      "dialogue": [
+        {
+          "who": "@sahadeva",
+          "line": "Disgrace of the Gandhara kings, those you think defeated are not defeated. I will slay you in battle.",
+          "lang": "hi",
+          "lines": "7571-7577"
+        }
+      ],
+      "grade": "A",
+      "route": "3d",
+      "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+      "assets": {
+        "megascans": [
+          "MS-e937396d",
+          "MS-133c3d6b"
+        ],
+        "ambientcg": [
+          "AM-Marble016"
+        ],
+        "built": [
+          "HST-throne_hall",
+          "HST-lamp_pillar"
+        ],
+        "planned": [
+          "PLAN-045"
+        ],
+        "india_pack": [
+          "sabha_throne",
+          "sandstone_pillar",
+          "deepam"
+        ]
+      },
+      "ref": "",
+      "canon": {
+        "lines": "7568-7590",
+        "verdict": "canon"
+      }
+    },
+    {
+      "id": "E10-15-05",
+      "scene": "sc15",
+      "dur": 14,
+      "chars": [
+        "@yudhishthira",
+        "@bhima",
+        "@arjuna",
+        "@nakula",
+        "@sahadeva",
+        "@draupadi",
+        "@dhaumya"
+      ],
+      "beat": "transition",
+      "shot_type": "wide_action",
+      "panel": "leaving_hastinapura",
+      "camera": "Wide, 28mm, slow track left to right",
+      "lens_mm": 28,
+      "camera_move": "slow track",
+      "action": "They leave the city: Yudhishthira covering his face, Bhima looking at his arms, Arjuna scattering sand, the twins smeared with dust, Draupadi covering her face with her loose hair, Dhaumya ahead singing the Sama hymns of Yama.",
+      "frame": "Wide at the city gate: the line walking LEFT to RIGHT out of the arch; Dhaumya first with kusa grass; Draupadi's face hidden by her own hair; citizens weeping soft at frame edges.",
+      "motion": [
+        "0-7s: the line passes",
+        "7-14s: sand drifts from Arjuna's hand across the road"
+      ],
+      "sound": "Sama chant, citizens' wail, footsteps on dust.",
+      "grade": "S",
+      "route": "3d",
+      "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+      "assets": {
+        "built": [
+          "HST-gate_arch",
+          "HST-wall_section"
+        ],
+        "megascans": [
+          "MS-229dfc91"
+        ],
+        "freesound": [
+          "FS-553453",
+          "FS-725706",
+          "FS-637550"
+        ]
+      },
+      "ref": "",
+      "canon": {
+        "lines": "7810-7830",
+        "verdict": "canon"
+      }
+    },
+    {
+      "id": "E10-15-06",
+      "scene": "sc15",
+      "dur": 14,
+      "chars": [],
+      "beat": "resolution",
+      "shot_type": "sky",
+      "panel": "omens_over_the_city",
+      "camera": "Extreme wide, 24mm, locked, then slow tilt up",
+      "lens_mm": 24,
+      "camera_move": "slow tilt up",
+      "action": "Lightning flashes from a cloudless sky, the earth trembles, the sun is darkened out of season, meteors fall; jackals and vultures cry from the rooftops.",
+      "frame": "Extreme wide of Hastinapura from the road: a clear sky with a darkening sun, white lightning with no clouds, thin meteor streaks, vultures and crows on the walls in silhouette. No people.",
+      "motion": [
+        "0-6s: lightning in a clear sky",
+        "6-10s: the sun darkens",
+        "10-14s: meteors; birds lift off the walls; cut to black"
+      ],
+      "sound": "Thunder without rain, jackals, ravens, a deep rumble; then silence into the end card.",
+      "grade": "A",
+      "route": "ai",
+      "route_note": "Sky omen shot: drive from our Unreal L_Hastinapur skyline render (depth + first frame); lightning is FX-lightning in the drive render, the eclipse is a graded sun disc; the birds on the walls stay a 3D layer.",
+      "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+      "assets": {
+        "built": [
+          "HST-wall_section",
+          "FX-lightning"
+        ],
+        "polyhaven": [
+          "PO-wasteland_clouds"
+        ],
+        "sketchfab": [
+          "SK-d5a9b0df4d",
+          "SK-e08e8ccef0"
+        ],
+        "freesound": [
+          "FS-151201",
+          "FS-661261",
+          "FS-730209"
+        ]
+      },
+      "ref": "",
+      "canon": {
+        "lines": "7872-7883",
+        "verdict": "canon"
+      }
+    }
+  ]
+}

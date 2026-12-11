@@ -1,0 +1,4019 @@
+{
+ "episode": "s6e21_the_anjalika",
+ "season": 6,
+ "ep": 21,
+ "title": "The Anjalika",
+ "runtime_s": 1200,
+ "aspect": "16:9 with 9:16 safe centre band",
+ "source": "Ganguli, Karna Parva (mahabharat-research/source/B08-karna.txt) lines 3297-12556 (B08C032-B08C094); one cite to B05-udyoga.txt 17461-17468",
+ "location": "Kurukshetra on the seventeenth day: the red-earth plain between the two hosts, the war camps (sub-level of L_Kurukshetra) and a river bend at dawn. Chariots of wood and gold with spoked wheels, bows, maces, conches, drums, standards and white umbrellas. Vedic era: no stirrups, no saddles, no Western armour, no text.",
+ "teaser": "episodes/ep01_arjuna_vs_karna/shots.json (A01-A22 referenced in sc09-sc14 via teaser_ref; route picks kept: A02, A08, A21 ai, the rest 3d)",
+ "reuses": "episodes/ep01_arjuna_vs_karna/story_scene_01_karna_dawn.md (sc01)",
+ "status": "spec draft v1 (Claude, 2026-12-11); not signed off by sai",
+ "scenes": [
+  {
+   "id": "sc01",
+   "title": "Suryaputra",
+   "dur_s": 55,
+   "lines": "4173-4199",
+   "verdict": "added + canon",
+   "matched_ue5_world": "/Game/Kurukshetra/L_Kurukshetra",
+   "world_code": "KRK",
+   "location": "A river bend at the edge of the Kaurava camp before dawn, blue haze, camp fires on the far bank; then Karna's chariot beside the water at first light",
+   "screen_direction": "Karna faces frame LEFT toward the rising sun (matches the duel lock and story_scene_01 shot 5); Shalya in silhouette by the chariot, frame right."
+  },
+  {
+   "id": "sc02",
+   "title": "The Charioteer King",
+   "dur_s": 70,
+   "lines": "3297-3466, 4023-4158, 4173-4246",
+   "verdict": "canon + dramatised",
+   "matched_ue5_world": "/Game/Kurukshetra/L_Kurukshetra",
+   "world_code": "KRK/CMP",
+   "location": "Duryodhana's war tent by lamplight (night before), then the Kaurava front at sunrise",
+   "screen_direction": "Night: Duryodhana LEFT facing right, Shalya RIGHT facing left. Dawn: Karna's chariot travels right to left (toward the Pandava host, frame left); Shalya at the front of the car (frame left of Karna), Karna standing behind him (frame right). Karna faces frame left all episode, as in the duel lock."
+  },
+  {
+   "id": "sc03",
+   "title": "Jackal and Lion",
+   "dur_s": 80,
+   "lines": "4253-4906",
+   "verdict": "canon + dramatised",
+   "matched_ue5_world": "/Game/Kurukshetra/L_Kurukshetra",
+   "world_code": "KRK",
+   "location": "Karna's chariot at speed across the plain toward the Pandava host, mid-morning; omens in the sky",
+   "screen_direction": "Karna's chariot travels right to left (toward the Pandava host, frame left); Shalya at the front of the car (frame left of Karna), Karna standing behind him (frame right). Karna faces frame left all episode, as in the duel lock."
+  },
+  {
+   "id": "sc04",
+   "title": "Two Curses",
+   "dur_s": 70,
+   "lines": "4908-5059",
+   "verdict": "canon + dramatised",
+   "matched_ue5_world": "/Game/Kurukshetra/L_Kurukshetra",
+   "world_code": "KRK",
+   "location": "Karna's chariot halted on a rise above the battle, then painted memory cards of a hermitage and a forest",
+   "screen_direction": "Karna's chariot travels right to left (toward the Pandava host, frame left); Shalya at the front of the car (frame left of Karna), Karna standing behind him (frame right). Karna faces frame left all episode, as in the duel lock. Memory cards: Rama (Parashurama) frame left, young Karna frame right."
+  },
+  {
+   "id": "sc05",
+   "title": "The King Spared",
+   "dur_s": 80,
+   "lines": "5788-5916; B05 17461-17468",
+   "verdict": "canon + dramatised",
+   "matched_ue5_world": "/Game/Kurukshetra/L_Kurukshetra",
+   "world_code": "KRK",
+   "location": "The open battle around Yudhishthira's division, late morning dust",
+   "screen_direction": "Yudhishthira LEFT facing right (Pandava side); Karna and Shalya RIGHT facing left. Kunti in the memory card frame left, Karna frame right."
+  },
+  {
+   "id": "sc06",
+   "title": "Give Thy Gandiva",
+   "dur_s": 75,
+   "lines": "8022-8390",
+   "verdict": "canon",
+   "matched_ue5_world": "/Game/Kurukshetra/L_Kurukshetra",
+   "world_code": "KRK/CMP",
+   "location": "Yudhishthira's tent in the Pandava camp, afternoon light through the door cloth",
+   "screen_direction": "Arjuna LEFT facing right; Yudhishthira RIGHT on his bed facing left; Krishna back centre between them."
+  },
+  {
+   "id": "sc07",
+   "title": "The Brothers Reconciled",
+   "dur_s": 85,
+   "lines": "8362-8849",
+   "verdict": "canon + dramatised",
+   "matched_ue5_world": "/Game/Kurukshetra/L_Kurukshetra",
+   "world_code": "KRK/CMP",
+   "location": "Yudhishthira's tent; then the tent door opening onto the bright field",
+   "screen_direction": "Arjuna LEFT facing right; Yudhishthira RIGHT; Krishna back centre. On the embrace the two brothers meet at centre."
+  },
+  {
+   "id": "sc08",
+   "title": "The Vow Kept",
+   "dur_s": 80,
+   "lines": "10433-10549",
+   "verdict": "dramatised",
+   "matched_ue5_world": "/Game/Kurukshetra/L_Kurukshetra",
+   "world_code": "KRK",
+   "location": "A dusty stretch of the field between the hosts, in the very sight of Duryodhana and Karna",
+   "screen_direction": "Bhima LEFT facing right; Duhshasana RIGHT facing left. Karna watches from far right background."
+  },
+  {
+   "id": "sc09",
+   "title": "The Gods Take Sides",
+   "dur_s": 75,
+   "lines": "10816-11150, 11598-11606",
+   "verdict": "canon + dramatised",
+   "matched_ue5_world": "/Game/Kurukshetra/L_Kurukshetra",
+   "world_code": "KRK",
+   "location": "The cleared ring of red earth between two halted armies, afternoon, the sun low in the west behind Karna",
+   "screen_direction": "LOCKED (bible): Arjuna and Krishna LEFT facing right; Karna and Shalya RIGHT facing left; the sun behind Karna. Never cross the line."
+  },
+  {
+   "id": "sc10",
+   "title": "The Net of Arrows",
+   "dur_s": 80,
+   "lines": "11275-11606, 11627-11666",
+   "verdict": "canon + dramatised",
+   "matched_ue5_world": "/Game/Kurukshetra/L_Kurukshetra",
+   "world_code": "KRK",
+   "location": "The ring, afternoon; the sky thickening with arrows",
+   "screen_direction": "LOCKED (bible): Arjuna and Krishna LEFT facing right; Karna and Shalya RIGHT facing left; the sun behind Karna. Never cross the line."
+  },
+  {
+   "id": "sc11",
+   "title": "The Serpent Arrow",
+   "dur_s": 90,
+   "lines": "11579-11590, 11646-11800",
+   "verdict": "canon + dramatised",
+   "matched_ue5_world": "/Game/Kurukshetra/L_Kurukshetra",
+   "world_code": "KRK",
+   "location": "The ring, afternoon; a red-grey sky with falling meteors",
+   "screen_direction": "LOCKED (bible): Arjuna and Krishna LEFT facing right; Karna and Shalya RIGHT facing left; the sun behind Karna. Never cross the line."
+  },
+  {
+   "id": "sc12",
+   "title": "The Wheel",
+   "dur_s": 85,
+   "lines": "11866-11965",
+   "verdict": "canon + dramatised",
+   "matched_ue5_world": "/Game/Kurukshetra/L_Kurukshetra",
+   "world_code": "KRK",
+   "location": "The ring, late afternoon; Karna's car tilting into soft earth",
+   "screen_direction": "LOCKED (bible): Arjuna and Krishna LEFT facing right; Karna and Shalya RIGHT facing left; the sun behind Karna. Never cross the line."
+  },
+  {
+   "id": "sc13",
+   "title": "Whither Was Thy Virtue",
+   "dur_s": 85,
+   "lines": "11967-12052",
+   "verdict": "canon + dramatised",
+   "matched_ue5_world": "/Game/Kurukshetra/L_Kurukshetra",
+   "world_code": "KRK",
+   "location": "The ring, late afternoon, the sky turning orange; painted memory cards",
+   "screen_direction": "LOCKED (bible): Arjuna and Krishna LEFT facing right; Karna and Shalya RIGHT facing left; the sun behind Karna. Never cross the line."
+  },
+  {
+   "id": "sc14",
+   "title": "The Anjalika",
+   "dur_s": 100,
+   "lines": "12052-12165",
+   "verdict": "canon + changed",
+   "matched_ue5_world": "/Game/Kurukshetra/L_Kurukshetra",
+   "world_code": "KRK",
+   "location": "The ring, the sun setting behind Karna; sky deepening to orange",
+   "screen_direction": "LOCKED (bible): Arjuna and Krishna LEFT facing right; Karna and Shalya RIGHT facing left; the sun behind Karna. Never cross the line."
+  },
+  {
+   "id": "sc15",
+   "title": "The Sun Sets Pale",
+   "dur_s": 90,
+   "lines": "12150-12215, 12445-12556",
+   "verdict": "canon + dramatised",
+   "matched_ue5_world": "/Game/Kurukshetra/L_Kurukshetra",
+   "world_code": "KRK",
+   "location": "The darkening field after Karna's fall; then the road back to the Kaurava camp at sunset",
+   "screen_direction": "Shalya's bare car moves right (away from the Pandavas) toward Duryodhana, who stands RIGHT facing left; the fallen Karna is a far silhouette frame left."
+  }
+ ],
+ "shots": [
+  {
+   "id": "E21-01-01",
+   "scene": "sc01",
+   "dur": 12,
+   "chars": [],
+   "beat": "hook",
+   "shot_type": "water",
+   "panel": "river_predawn_tiny_figure",
+   "camera": "Extreme wide, 24mm, locked off with slow drift",
+   "lens_mm": 24,
+   "camera_move": "slow drift left",
+   "action": "One tiny figure stands waist-deep in a river in blue pre-dawn haze while war-camp fires burn on the far bank.",
+   "frame": "Painted wide: a broad slow river in blue pre-dawn haze, far bank lined with small orange camp fires and the dark shapes of tents, one tiny figure waist-deep in mid-river, under 3 percent of frame. Mist lies on the water. No faces.",
+   "motion": [
+    "0-6s: mist drifts across the water, ripples ring out from the figure",
+    "6-12s: the first pale gold line appears on the horizon"
+   ],
+   "sound": "River close-perspective bed, far camp murmur, one temple bell, no music.",
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Water wide: reuse story_scene_01 shot 1 key frame (episodes/ep01_arjuna_vs_karna/keyframes/s01_01) as the drive frame for image-to-video; the tiny figure is Karna's 3D rig at prayer pose composited over the plate. No face visible.",
+   "matched_ue5_world": "/Game/Kurukshetra/L_Kurukshetra",
+   "assets": {
+    "polyhaven": [
+     "PO-misty_dawn",
+     "PO-near_the_river_02"
+    ],
+    "built": [
+     "SM_krk_war_tent",
+     "UE-TorchFire"
+    ],
+    "freesound": [
+     "FS-251655",
+     "FS-671260"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "4173",
+    "verdict": "added"
+   },
+   "note": "Reuses story_scene_01 'Suryaputra' shot 1 by reference."
+  },
+  {
+   "id": "E21-01-02",
+   "scene": "sc01",
+   "dur": 14,
+   "chars": [
+    "@karna"
+   ],
+   "beat": "setup",
+   "shot_type": "hero_closeup",
+   "panel": "cupped_hands_to_sun",
+   "camera": "Close-up, 85mm, slow push-in; then extreme close-up of the eyes",
+   "lens_mm": 85,
+   "camera_move": "slow push-in",
+   "action": "Karna lifts cupped river water toward the horizon and lets it pour; the sun's rim shows in his eyes.",
+   "frame": "Karna's cupped hands at chest height, wet saffron dhoti, no crown, no cuirass, bare earlobes with faint pale healed scars; gold light just touching the water in his hands; blue shadow on the rest of the face.",
+   "motion": [
+    "0-7s: the hands rise, water pours from them catching the first light",
+    "7-14s: cut to his eyes: the sun's rim reflected, he closes them"
+   ],
+   "sound": "Water pouring, the drone enters very low (FS-473854).",
+   "dialogue": [
+    {
+     "who": "@karna",
+     "line": "Father.",
+     "lang": "hi",
+     "lines": "-"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero close-up: 3D rig (decision A). Reuses story_scene_01 shots 2-3 by reference; story_scene_01's old i2v route for these close-ups is replaced by 3D.",
+   "matched_ue5_world": "/Game/Kurukshetra/L_Kurukshetra",
+   "assets": {
+    "built": [
+     "CAST-karna"
+    ],
+    "polyhaven": [
+     "PO-spruit_dawn"
+    ],
+    "freesound": [
+     "FS-588179",
+     "FS-473854"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "4185-4186",
+    "verdict": "added"
+   },
+   "note": "Reuses story_scene_01 shots 2 and 3. The line 'Father.' is our addition (story_scene_01)."
+  },
+  {
+   "id": "E21-01-03",
+   "scene": "sc01",
+   "dur": 14,
+   "chars": [
+    "@karna"
+   ],
+   "beat": "setup",
+   "shot_type": "hero_closeup",
+   "panel": "profile_scars_rising_light",
+   "camera": "Close-up profile, 85mm, locked off",
+   "lens_mm": 85,
+   "camera_move": "locked off",
+   "action": "Gold light climbs across Karna's profile; his hand closes on the bow Vijaya resting on a stone.",
+   "frame": "Karna in profile facing frame left, bare earlobes with pale healed scars, half his face gold, half blue shadow; foreground stone with the gold cuirass and the bow Vijaya laid on it, the sun-face on the cuirass catching light.",
+   "motion": [
+    "0-5s: light rises slowly across his face",
+    "5-9s: the sun-face on the cuirass flares",
+    "9-14s: his fingers close on Vijaya's grip"
+   ],
+   "sound": "Low drone, one soft bell; water dripping from his arm.",
+   "dialogue": [
+    {
+     "who": "@karna",
+     "line": "I gave away what you gave me.",
+     "lang": "hi",
+     "lines": "-"
+    },
+    {
+     "who": "@karna",
+     "line": "Today I keep only my word.",
+     "lang": "hi",
+     "lines": "-"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero close-up: 3D rig. Reuses story_scene_01 shots 4-6.",
+   "matched_ue5_world": "/Game/Kurukshetra/L_Kurukshetra",
+   "assets": {
+    "built": [
+     "CAST-karna",
+     "SM_krk_great_bow"
+    ],
+    "polyhaven": [
+     "PO-spruit_dawn"
+    ],
+    "freesound": [
+     "FS-473854",
+     "FS-671260"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "4185-4186",
+    "verdict": "added"
+   },
+   "note": "Reuses story_scene_01 shots 4, 5 and 6. The kavacha-kundala gift is canon in the Vana Parva; these two lines are ours."
+  },
+  {
+   "id": "E21-01-04",
+   "scene": "sc01",
+   "dur": 15,
+   "chars": [
+    "@karna",
+    "@shalya"
+   ],
+   "beat": "transition",
+   "shot_type": "medium",
+   "panel": "chariot_worship_shalya",
+   "camera": "Medium wide, 35mm, slow arc right to left",
+   "lens_mm": 35,
+   "camera_move": "slow arc",
+   "action": "Armed now, Karna walks round his chariot, adoring the sun, while Shalya waits at the front with the reins.",
+   "frame": "Karna fully armed in the locked hero look (gold sun-face cuirass, rounded crown with sun disc, Vijaya) walks round his car; dun horses stamp; Shalya stands at the front of the car, back three-quarter to camera, grey beard, ivory turban; the elephant-rope standard rises behind against the sunrise.",
+   "motion": [
+    "0-5s: Karna walks round the car, palms joined briefly to the sun",
+    "5-10s: Shalya turns his head a little, reins in both hands",
+    "10-15s: Karna mounts; the two stand on the car like sun and fire"
+   ],
+   "sound": "Horses stamping and snorting, harness bells, a far drum roll from the camp.",
+   "dialogue": [
+    {
+     "who": "@shalya",
+     "line": "The Pandavas wait, son of a charioteer.",
+     "lang": "hi",
+     "lines": "-"
+    },
+    {
+     "who": "@karna",
+     "line": "Let them see the sun.",
+     "lang": "hi",
+     "lines": "-"
+    }
+   ],
+   "grade": "B",
+   "route": "3d",
+   "route_note": "Hero action: 3D. Reuses story_scene_01 shots 7-8; the circumambulation and 'adoring the god Surya' before mounting are canon (4183-4186).",
+   "matched_ue5_world": "/Game/Kurukshetra/L_Kurukshetra",
+   "assets": {
+    "built": [
+     "CAST-karna",
+     "CAST-shalya",
+     "SM_krk_horse_team_dark",
+     "SM_krk_rank_chariot"
+    ],
+    "mixamo": [
+     "MX-Pro_Longbow_Pack_zip_standing_walk_forwa"
+    ],
+    "freesound": [
+     "FS-454598",
+     "FS-632099"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "4183-4199",
+    "verdict": "canon"
+   },
+   "note": "Reuses story_scene_01 shots 7-9; Shalya stays mid-ground and back three-quarter (shalya passport)."
+  },
+  {
+   "id": "E21-02-01",
+   "scene": "sc02",
+   "dur": 14,
+   "chars": [
+    "@duryodhana",
+    "@shalya"
+   ],
+   "beat": "setup",
+   "shot_type": "two_shot",
+   "panel": "tent_the_request",
+   "camera": "Medium two-shot, 50mm, slow push-in",
+   "lens_mm": 50,
+   "camera_move": "slow push-in",
+   "action": "In the lamplit war tent Duryodhana asks Shalya, with joined hands, to drive Karna's car.",
+   "frame": "Red war tent interior at night, oil lamps on a stand; Duryodhana frame left in his red-gold cuirass, palms joined, head slightly bowed; Shalya frame right, seated, seen three-quarter from behind, grey beard catching lamplight.",
+   "motion": [
+    "0-7s: Duryodhana joins his palms and leans in",
+    "7-14s: Shalya's head turns away sharply"
+   ],
+   "sound": "Lamp flame hiss, night insects, far camp drums.",
+   "dialogue": [
+    {
+     "who": "@duryodhana",
+     "line": "Accept, from love, the office of charioteer. With you as his driver, the son of Radha will subjugate my foes.",
+     "lang": "hi",
+     "lines": "3309-3312"
+    }
+   ],
+   "grade": "B",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Kurukshetra/L_Kurukshetra",
+   "assets": {
+    "built": [
+     "CAST-duryodhana",
+     "CAST-shalya",
+     "SM_krk_war_tent_red",
+     "UE-TorchFire"
+    ],
+    "freesound": [
+     "FS-848457",
+     "FS-632099"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "3299-3315",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E21-02-02",
+   "scene": "sc02",
+   "dur": 14,
+   "chars": [
+    "@shalya",
+    "@duryodhana"
+   ],
+   "beat": "twist",
+   "shot_type": "over_shoulder",
+   "panel": "shalya_refuses",
+   "camera": "Over-the-shoulder from Duryodhana onto Shalya, 50mm, locked off",
+   "lens_mm": 50,
+   "camera_move": "locked off",
+   "action": "Shalya rises in anger: a crowned king will not drive a charioteer's son.",
+   "frame": "Shalya standing, mid-ground, profile and back three-quarter, one hand raised; Duryodhana's shoulder and crown in the foreground frame left, out of focus; lamplight warm, tent shadows blue.",
+   "motion": [
+    "0-5s: Shalya stands up",
+    "5-9s: he raises one hand, refusing",
+    "9-14s: he turns as if to leave"
+   ],
+   "sound": "Cloth rustle, a lamp gutters; drone low.",
+   "dialogue": [
+    {
+     "who": "@shalya",
+     "line": "I am born in a race of royal sages. I cannot act as the driver of the Suta's son. Let me go home.",
+     "lang": "hi",
+     "lines": "3414-3420"
+    }
+   ],
+   "grade": "B",
+   "route": "3d",
+   "route_note": "Dialogue: 3D. Shalya is staged mid-ground and from behind per his passport; his line is lip-synced only where his mouth shows.",
+   "matched_ue5_world": "/Game/Kurukshetra/L_Kurukshetra",
+   "assets": {
+    "built": [
+     "CAST-shalya",
+     "CAST-duryodhana",
+     "SM_krk_war_tent_red"
+    ],
+    "mixamo": [
+     "MX-Pro_Longbow_Pack_zip_unarmed_idle_01"
+    ],
+    "freesound": [
+     "FS-848457",
+     "FS-473854"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "3376-3420",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E21-02-03",
+   "scene": "sc02",
+   "dur": 12,
+   "chars": [
+    "@shalya",
+    "@duryodhana"
+   ],
+   "beat": "resolution",
+   "shot_type": "medium",
+   "panel": "shalya_compact",
+   "camera": "Medium, 50mm, slow push-in on Shalya's back and profile",
+   "lens_mm": 50,
+   "camera_move": "slow push-in",
+   "action": "Shalya agrees, with one condition: he will say whatever he likes to Karna.",
+   "frame": "Shalya in profile frame right, lamplight on his grey beard; Duryodhana bowing out of focus frame left.",
+   "motion": [
+    "0-6s: Shalya's shoulders settle",
+    "6-12s: he turns his profile to camera and speaks"
+   ],
+   "sound": "Lamp hiss; one tabla knock on the agreement.",
+   "dialogue": [
+    {
+     "who": "@shalya",
+     "line": "I accept. But I will utter whatever words I wish, in his presence.",
+     "lang": "hi",
+     "lines": "4096-4098"
+    }
+   ],
+   "grade": "B",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Kurukshetra/L_Kurukshetra",
+   "assets": {
+    "built": [
+     "CAST-shalya",
+     "SM_krk_war_tent_red"
+    ],
+    "freesound": [
+     "FS-130408",
+     "FS-848457"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "4094-4098",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E21-02-04",
+   "scene": "sc02",
+   "dur": 14,
+   "chars": [],
+   "beat": "transition",
+   "shot_type": "establishing_wide",
+   "panel": "kaurava_front_sunrise",
+   "camera": "Extreme wide, 24mm, slow crane up",
+   "lens_mm": 24,
+   "camera_move": "slow crane up",
+   "action": "At sunrise thousands of drums sound along the Kaurava front as Karna's single chariot moves out ahead of it.",
+   "frame": "Painted wide of the Kaurava host at sunrise on the red plain: ranks of chariots, elephants with red housings, standards and white umbrellas; one chariot with a tall gold elephant-rope standard rolls out in front, tiny. Dust in pale gold layers.",
+   "motion": [
+    "0-7s: crane rises over the ranks as drums begin",
+    "7-14s: the lone chariot pulls ahead, dust rising behind it"
+   ],
+   "sound": "Thousands of drums and trumpets 'like the clouds' (4210-4212): war drums layered, a conch far off.",
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Crowd and land wide: drive from our Unreal L_Kurukshetra layout render (depth + first frame) with instanced PLAN-067 ranks. Karna's chariot is a 3D layer composited on top, far and tiny; no faces.",
+   "matched_ue5_world": "/Game/Kurukshetra/L_Kurukshetra",
+   "assets": {
+    "built": [
+     "SM_krk_war_elephant_red",
+     "SM_krk_rank_chariot_red",
+     "SM_krk_kaurava_soldier"
+    ],
+    "planned": [
+     "PLAN-066",
+     "PLAN-067"
+    ],
+    "polyhaven": [
+     "PO-qwantani_sunrise"
+    ],
+    "freesound": [
+     "FS-632099",
+     "FS-78974"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "4209-4212",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E21-02-05",
+   "scene": "sc02",
+   "dur": 16,
+   "chars": [
+    "@karna",
+    "@shalya",
+    "@duryodhana"
+   ],
+   "beat": "setup",
+   "shot_type": "medium",
+   "panel": "duryodhana_send_off",
+   "camera": "Medium wide, 35mm, tracking alongside the car",
+   "lens_mm": 35,
+   "camera_move": "tracking",
+   "action": "Duryodhana, beside the car, tells Karna to seize Yudhishthira or slay the others; Karna orders 'Urge the steeds'; Shalya mocks him.",
+   "frame": "Karna on his car, bow stretched, frame centre-right; Shalya at the front, back three-quarter, reins in both hands; Duryodhana on foot frame left, hand raised; the sun low behind them.",
+   "motion": [
+    "0-5s: Duryodhana speaks up at Karna",
+    "5-11s: Karna stretches his bow and calls to Shalya",
+    "11-16s: Shalya half turns: 'why dost thou think so low of them?'"
+   ],
+   "sound": "Harness bells, hooves stamping, drums under.",
+   "dialogue": [
+    {
+     "who": "@duryodhana",
+     "line": "Either seize king Yudhishthira, or slay Dhananjaya and Bhimasena.",
+     "lang": "hi",
+     "lines": "4208-4209"
+    },
+    {
+     "who": "@karna",
+     "line": "Urge the steeds, Shalya, so that I may slay them all.",
+     "lang": "hi",
+     "lines": "4215-4217"
+    },
+    {
+     "who": "@shalya",
+     "line": "Son of a Suta, why do you think so low of the sons of Pandu?",
+     "lang": "hi",
+     "lines": "4225-4226"
+    },
+    {
+     "who": "@karna",
+     "line": "Proceed.",
+     "lang": "hi",
+     "lines": "4246"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Kurukshetra/L_Kurukshetra",
+   "assets": {
+    "built": [
+     "CAST-karna",
+     "CAST-shalya",
+     "CAST-duryodhana",
+     "SM_krk_rank_chariot",
+     "SM_krk_horse_team_dark"
+    ],
+    "freesound": [
+     "FS-454598",
+     "FS-632099"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "4204-4246",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E21-03-01",
+   "scene": "sc03",
+   "dur": 12,
+   "chars": [],
+   "beat": "setup",
+   "shot_type": "sky",
+   "panel": "omens_over_the_car",
+   "camera": "Wide, 24mm, tilt up from the racing car to the sky",
+   "lens_mm": 24,
+   "camera_move": "tilt up",
+   "action": "As Karna sets out, omens gather: the earth trembles, meteors streak a pale day sky, vultures wheel.",
+   "frame": "Painted sky over the plain: a pale morning sky with thin meteors falling, a ring of dark birds wheeling high; the top of the gold elephant-rope standard enters at the bottom edge.",
+   "motion": [
+    "0-6s: tilt up off the standard into the sky",
+    "6-12s: meteors streak, birds wheel"
+   ],
+   "sound": "Wind, crows cawing (FS-661261), a low rumble.",
+   "grade": "C",
+   "route": "ai",
+   "route_note": "Sky plate from our locked key frame; the standard top and the birds are 3D/2D layers. No hero on screen.",
+   "matched_ue5_world": "/Game/Kurukshetra/L_Kurukshetra",
+   "assets": {
+    "polyhaven": [
+     "PO-qwantani_sunrise"
+    ],
+    "built": [
+     "FX-arrow_streak"
+    ],
+    "freesound": [
+     "FS-661261",
+     "FS-726317"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "4253-4275",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E21-03-02",
+   "scene": "sc03",
+   "dur": 16,
+   "chars": [
+    "@shalya",
+    "@karna"
+   ],
+   "beat": "action",
+   "shot_type": "over_shoulder",
+   "panel": "jackal_taunt",
+   "camera": "Over-the-shoulder from behind Shalya onto Karna, 35mm, handheld with the car",
+   "lens_mm": 35,
+   "camera_move": "handheld",
+   "action": "Shalya, driving, throws taunt after taunt back over his shoulder: Karna is a jackal barking at a lion.",
+   "frame": "Foreground: the back of Shalya's ivory turban and shoulders, reins taut; background: Karna standing on the car, jaw set, eyes forward, crown flashing; plain racing past in motion blur.",
+   "motion": [
+    "0-5s: Shalya half turns his head to speak",
+    "5-11s: Karna's jaw tightens",
+    "11-16s: Shalya flicks the reins and laughs"
+   ],
+   "sound": "Wheels on hard earth (FS-480042), hooves (FS-675421), wind.",
+   "dialogue": [
+    {
+     "who": "@shalya",
+     "line": "A jackal in the forest thinks himself a lion, till he sees the lion.",
+     "lang": "hi",
+     "lines": "4546-4547"
+    },
+    {
+     "who": "@shalya",
+     "line": "You are always a jackal, Karna, and Dhananjaya always a lion.",
+     "lang": "hi",
+     "lines": "4556"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Kurukshetra/L_Kurukshetra",
+   "assets": {
+    "built": [
+     "CAST-shalya",
+     "CAST-karna",
+     "SM_krk_rank_chariot"
+    ],
+    "freesound": [
+     "FS-480042",
+     "FS-675421",
+     "FS-726317"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "4533-4560",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E21-03-03",
+   "scene": "sc03",
+   "dur": 14,
+   "chars": [
+    "@karna"
+   ],
+   "beat": "twist",
+   "shot_type": "hero_closeup",
+   "panel": "karna_mace_threat",
+   "camera": "Close-up, 85mm, slow push-in",
+   "lens_mm": 85,
+   "camera_move": "slow push-in",
+   "action": "Karna, furious, threatens to crush Shalya's head with his mace if he speaks again.",
+   "frame": "Karna close, frame right of centre, eyes forward then cutting down-left to Shalya; gold light on the crown, blue shadow on the cheek; dust streaming past.",
+   "motion": [
+    "0-7s: his eyes cut to Shalya",
+    "7-14s: he speaks low, then shouts 'Proceed, proceed'"
+   ],
+   "sound": "Wind, wheels, the drone swells and cuts.",
+   "dialogue": [
+    {
+     "who": "@karna",
+     "line": "Speak such words again and I will crush your head with my mace.",
+     "lang": "hi",
+     "lines": "4693-4694"
+    },
+    {
+     "who": "@karna",
+     "line": "Proceed, proceed.",
+     "lang": "hi",
+     "lines": "4698"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Kurukshetra/L_Kurukshetra",
+   "assets": {
+    "built": [
+     "CAST-karna",
+     "SM_krk_gada"
+    ],
+    "freesound": [
+     "FS-473854",
+     "FS-480042"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "4688-4698",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E21-03-04",
+   "scene": "sc03",
+   "dur": 22,
+   "chars": [],
+   "beat": "setup",
+   "shot_type": "insert",
+   "panel": "crow_and_swan_card",
+   "camera": "Painted card sequence, 50mm, slow lateral drift",
+   "lens_mm": 50,
+   "camera_move": "lateral drift",
+   "action": "Shalya's fable: a crow fed on scraps challenges a swan, flies a hundred ways, and sinks exhausted over the ocean until the swan lifts it.",
+   "frame": "Painted story cards (PLAN-091): a black crow over a merchant's courtyard; a white swan and the crow over a vast dark ocean; the crow's wings touching the waves; the swan carrying it on its back to shore. No text.",
+   "motion": [
+    "0-6s: the crow struts among scraps",
+    "6-11s: crow and swan rise over the ocean; the crow loops in a hundred ways",
+    "11-16s: the crow sinks to the waves",
+    "16-22s: the swan lifts it and flies to shore"
+   ],
+   "sound": "Shalya's voice OFF over the cards; ocean wash; crow calls (FS-661261).",
+   "dialogue": [
+    {
+     "who": "@shalya",
+     "line": "Proud on the leavings of the children's dishes, the crow challenged the swans.",
+     "lang": "hi",
+     "lines": "4747-4750"
+    },
+    {
+     "who": "@shalya",
+     "line": "Seek the shelter of Krishna and Arjuna, Karna, as the crow sought the swan.",
+     "lang": "hi",
+     "lines": "4889-4891"
+    }
+   ],
+   "grade": "B",
+   "route": "3d",
+   "route_note": "Painted cards animated in 3D (cards on planes with parallax); no AI.",
+   "matched_ue5_world": "/Game/Kurukshetra/L_Kurukshetra",
+   "assets": {
+    "planned": [
+     "PLAN-091"
+    ],
+    "freesound": [
+     "FS-661261",
+     "FS-726317"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "4713-4870",
+    "verdict": "dramatised"
+   }
+  },
+  {
+   "id": "E21-03-05",
+   "scene": "sc03",
+   "dur": 16,
+   "chars": [
+    "@karna",
+    "@shalya"
+   ],
+   "beat": "resolution",
+   "shot_type": "medium",
+   "panel": "drive_on_silent",
+   "camera": "Medium, 50mm, tracking at wheel height then rising",
+   "lens_mm": 50,
+   "camera_move": "tracking, rising",
+   "action": "Karna dismisses the fable and stares ahead; the car runs on toward the dust of the Pandava host.",
+   "frame": "Car in three-quarter from front-left: Shalya mid-ground at the reins, Karna behind, both silent; ahead and out of focus the Pandava dust wall with an ape banner far away.",
+   "motion": [
+    "0-5s: track with the wheel",
+    "5-11s: rise to the two men, silent",
+    "11-16s: Karna's eyes find the far banner"
+   ],
+   "sound": "Wheels and hooves; a single far conch from the Pandava side.",
+   "grade": "B",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Kurukshetra/L_Kurukshetra",
+   "assets": {
+    "built": [
+     "CAST-karna",
+     "CAST-shalya",
+     "SM_krk_rank_chariot",
+     "SM_krk_horse_team_dark",
+     "SM_krk_ape_banner"
+    ],
+    "freesound": [
+     "FS-480042",
+     "FS-78974"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "4908-4912",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E21-04-01",
+   "scene": "sc04",
+   "dur": 14,
+   "chars": [
+    "@karna"
+   ],
+   "beat": "setup",
+   "shot_type": "hero_closeup",
+   "panel": "the_curse_pains_me",
+   "camera": "Close-up, 85mm, locked off",
+   "lens_mm": 85,
+   "camera_move": "locked off",
+   "action": "Karna admits to Shalya that a curse of his teacher Rama pains him today.",
+   "frame": "Karna close, frame right, face turned down-left toward Shalya out of frame; noon light flatter now, a sheen of sweat; behind him the far smoke of battle.",
+   "motion": [
+    "0-7s: he looks down",
+    "7-14s: he speaks quietly, for once"
+   ],
+   "sound": "Battle far away, wind; the drone very low.",
+   "dialogue": [
+    {
+     "who": "@karna",
+     "line": "The curse of Rama, best of the twice-born, pains me greatly today.",
+     "lang": "hi",
+     "lines": "4918-4919"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Kurukshetra/L_Kurukshetra",
+   "assets": {
+    "built": [
+     "CAST-karna"
+    ],
+    "freesound": [
+     "FS-473854",
+     "FS-711106"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "4918-4919",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E21-04-02",
+   "scene": "sc04",
+   "dur": 18,
+   "chars": [
+    "@karna",
+    "@parashurama"
+   ],
+   "beat": "reaction",
+   "shot_type": "insert",
+   "panel": "card_the_worm",
+   "camera": "Painted card, 50mm, slow push-in",
+   "lens_mm": 50,
+   "camera_move": "slow push-in",
+   "action": "Memory: Rama sleeps with his head on young Karna's thigh; a worm pierces the thigh and Karna does not move.",
+   "frame": "Painted card: a forest hermitage at evening; the old sage Rama with matted white hair asleep, head on the thigh of a young man in a plain Brahmin's cloth; the young man's face locked in endurance, eyes wet. The wound and any blood are out of frame or hidden in shadow. A small dark worm shape near the cloth's edge only.",
+   "motion": [
+    "0-6s: the young man's jaw clenches",
+    "6-12s: his hand grips the earth beside him",
+    "12-18s: the old man's eyes open"
+   ],
+   "sound": "Karna's voice OFF; evening crickets; a single held tone.",
+   "dialogue": [
+    {
+     "who": "@karna",
+     "line": "For fear of waking my teacher, I did not move my limb.",
+     "lang": "hi",
+     "lines": "4926-4927"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Painted card in 3D; no blood shown (bible Never rule) though Ganguli has 'a pool of thick blood' (4925-4926).",
+   "matched_ue5_world": "/Game/Kurukshetra/L_Kurukshetra",
+   "assets": {
+    "planned": [
+     "PLAN-091"
+    ],
+    "freesound": [
+     "FS-473854",
+     "FS-614404"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "4919-4928",
+    "verdict": "dramatised"
+   }
+  },
+  {
+   "id": "E21-04-03",
+   "scene": "sc04",
+   "dur": 14,
+   "chars": [
+    "@parashurama"
+   ],
+   "beat": "twist",
+   "shot_type": "insert",
+   "panel": "card_rama_curse",
+   "camera": "Painted card, 85mm, push to the sage's eyes",
+   "lens_mm": 85,
+   "camera_move": "push-in",
+   "action": "Rama, waking, knows he is no Brahmin and curses him: the weapon will leave his memory when his death comes.",
+   "frame": "Painted card: the old sage risen, one hand lifted, eyes blazing; firelight from below; the young man bowed before him frame right.",
+   "motion": [
+    "0-7s: push in on the sage's face",
+    "7-14s: his hand rises"
+   ],
+   "sound": "Rama's voice OFF, echoing; a deep gong (FS-264182).",
+   "dialogue": [
+    {
+     "who": "@parashurama",
+     "line": "At the hour of your death, when you need it, this weapon will not come to your memory.",
+     "lang": "hi",
+     "lines": "4933-4935"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Kurukshetra/L_Kurukshetra",
+   "assets": {
+    "planned": [
+     "PLAN-091"
+    ],
+    "freesound": [
+     "FS-264182",
+     "FS-473854"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "4929-4935",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E21-04-04",
+   "scene": "sc04",
+   "dur": 12,
+   "chars": [],
+   "beat": "twist",
+   "shot_type": "insert",
+   "panel": "card_homa_calf",
+   "camera": "Painted card, 35mm, slow lateral drift",
+   "lens_mm": 35,
+   "camera_move": "lateral drift",
+   "action": "Memory: practising with Vijaya in a lonely forest, Karna's stray arrow kills a Brahmin's homa calf; the Brahmin curses his wheel.",
+   "frame": "Painted card: a quiet forest clearing; a white calf lying still in the grass with an arrow standing in the earth beside it (no wound shown); a thin Brahmin with raised hand frame left; young Karna with his bow lowered frame right.",
+   "motion": [
+    "0-6s: drift across the clearing to the calf",
+    "6-12s: the Brahmin's hand rises"
+   ],
+   "sound": "Forest birds stop; the Brahmin's voice OFF.",
+   "dialogue": [
+    {
+     "who": "@karna",
+     "line": "He said: the wheel of your car will sink into the earth, and fear will enter your heart.",
+     "lang": "hi",
+     "lines": "5033-5035"
+    }
+   ],
+   "grade": "B",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Kurukshetra/L_Kurukshetra",
+   "assets": {
+    "planned": [
+     "PLAN-091"
+    ],
+    "freesound": [
+     "FS-614404",
+     "FS-264182"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "5028-5036",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E21-04-05",
+   "scene": "sc04",
+   "dur": 12,
+   "chars": [
+    "@karna",
+    "@shalya"
+   ],
+   "beat": "resolution",
+   "shot_type": "two_shot",
+   "panel": "be_silent_now",
+   "camera": "Medium two-shot from behind the car, 35mm, slow push-in",
+   "lens_mm": 35,
+   "camera_move": "slow push-in",
+   "action": "Karna tells Shalya to be silent; the car rolls down into the battle.",
+   "frame": "From behind and above: Shalya's turban and reins frame left, Karna's back and crown frame right; below them the dust and banners of the Pandava army.",
+   "motion": [
+    "0-6s: Karna speaks the last word",
+    "6-12s: Shalya snaps the reins; the car tips down the slope"
+   ],
+   "sound": "Reins crack, horses surge, battle swells up into the next scene.",
+   "dialogue": [
+    {
+     "who": "@karna",
+     "line": "I have told you all this for friendship's sake. Be silent now.",
+     "lang": "hi",
+     "lines": "5054-5056"
+    }
+   ],
+   "grade": "B",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Kurukshetra/L_Kurukshetra",
+   "assets": {
+    "built": [
+     "CAST-karna",
+     "CAST-shalya",
+     "SM_krk_rank_chariot"
+    ],
+    "freesound": [
+     "FS-675421",
+     "FS-764046"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "5054-5059",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E21-05-01",
+   "scene": "sc05",
+   "dur": 16,
+   "chars": [
+    "@karna",
+    "@yudhishthira"
+   ],
+   "beat": "action",
+   "shot_type": "wide_action",
+   "panel": "karna_breaks_yudhishthira",
+   "camera": "Wide, 24mm, fast dolly along the cars",
+   "lens_mm": 24,
+   "camera_move": "fast dolly",
+   "action": "Karna cuts Yudhishthira's bow and armour with ninety arrows; the jewelled armour falls 'like a firmament of stars'.",
+   "frame": "Yudhishthira's car frame left, ivory dhoti with red border, the upright dart in his hand; Karna's car frame right firing; gold armour plates scattering off Yudhishthira's chest and glittering in the dust.",
+   "motion": [
+    "0-5s: Karna's fan of arrows crosses the frame",
+    "5-11s: the bow snaps in Yudhishthira's hand",
+    "11-16s: the gem-set armour falls glittering"
+   ],
+   "sound": "Arrow whistles (FS-534940), metal ring, battle bed.",
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Kurukshetra/L_Kurukshetra",
+   "assets": {
+    "built": [
+     "CAST-karna",
+     "CAST-yudhishthira",
+     "FX-arrow_streak",
+     "SM_krk_rank_chariot"
+    ],
+    "freesound": [
+     "FS-534940",
+     "FS-718749",
+     "FS-764046"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "5870-5879",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E21-05-02",
+   "scene": "sc05",
+   "dur": 14,
+   "chars": [
+    "@yudhishthira",
+    "@karna"
+   ],
+   "beat": "accident",
+   "shot_type": "action",
+   "panel": "dart_and_retreat",
+   "camera": "Medium wide, 35mm, whip pan",
+   "lens_mm": 35,
+   "camera_move": "whip pan",
+   "action": "Yudhishthira hurls an iron dart; Karna cuts it in the air with seven shafts; the king mounts another car and turns to flee.",
+   "frame": "Yudhishthira frame left mid-throw; the dart in flight centre; seven gold streaks meet it; beyond, his white horses with black tails wheel round.",
+   "motion": [
+    "0-5s: the dart is hurled",
+    "5-9s: seven shafts cut it; impact frame",
+    "9-14s: the king's car turns away left"
+   ],
+   "sound": "Dart whoosh, seven clicks, horses wheeling.",
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Kurukshetra/L_Kurukshetra",
+   "assets": {
+    "built": [
+     "CAST-yudhishthira",
+     "FX-impact_card",
+     "FX-arrow_streak",
+     "SM_krk_horse_white"
+    ],
+    "freesound": [
+     "FS-443817",
+     "FS-437110"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "5880-5893",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E21-05-03",
+   "scene": "sc05",
+   "dur": 16,
+   "chars": [
+    "@karna",
+    "@yudhishthira",
+    "@shalya"
+   ],
+   "beat": "twist",
+   "shot_type": "two_shot",
+   "panel": "the_touch",
+   "camera": "Medium two-shot, 50mm, slow push-in; time slows",
+   "lens_mm": 50,
+   "camera_move": "slow push-in",
+   "action": "Karna, pursuing, touches the fleeing king on the shoulder with his open hand, and stops.",
+   "frame": "Two cars side by side, both racing frame left; Karna leaning across, his right palm flat on Yudhishthira's shoulder; Yudhishthira frozen, not looking back; Shalya mid-ground at Karna's reins. Speed ramps to near stillness.",
+   "motion": [
+    "0-8s: the palm lands on the shoulder",
+    "8-16s: everything slows; Karna's face changes"
+   ],
+   "sound": "Battle sound drops away to a heartbeat and one breath.",
+   "grade": "S",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Kurukshetra/L_Kurukshetra",
+   "assets": {
+    "built": [
+     "CAST-karna",
+     "CAST-yudhishthira",
+     "CAST-shalya"
+    ],
+    "freesound": [
+     "FS-473854"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "5893-5899",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E21-05-04",
+   "scene": "sc05",
+   "dur": 12,
+   "chars": [
+    "@kunti",
+    "@karna"
+   ],
+   "beat": "reaction",
+   "shot_type": "insert",
+   "panel": "card_kunti_promise",
+   "camera": "Painted card, 85mm, locked off",
+   "lens_mm": 85,
+   "camera_move": "locked off",
+   "action": "Memory flash: Kunti and Karna by the river before the war; he promises he will not slay her other sons, only Arjuna.",
+   "frame": "Painted card in cool evening blue: Kunti frame left in widow's white, hands joined; Karna frame right, turned half away, river behind. No text.",
+   "motion": [
+    "0-6s: the card fades up over Karna's still face",
+    "6-12s: Kunti's hands tighten"
+   ],
+   "sound": "Karna's voice OFF, quiet; the river (FS-588179).",
+   "dialogue": [
+    {
+     "who": "@karna",
+     "line": "Except Arjuna, your other sons shall not be slain by me.",
+     "lang": "hi",
+     "lines": "B05 17461-17463"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Painted card in 3D. The promise is canon in the Udyoga Parva; Ganguli here says only 'He then remembered the words of Kunti' (5899), so the image is our dramatisation.",
+   "matched_ue5_world": "/Game/Kurukshetra/L_Kurukshetra",
+   "assets": {
+    "planned": [
+     "PLAN-091"
+    ],
+    "built": [
+     "CAST-karna"
+    ],
+    "freesound": [
+     "FS-588179",
+     "FS-473854"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "B05 17461-17468; 5899",
+    "verdict": "dramatised"
+   }
+  },
+  {
+   "id": "E21-05-05",
+   "scene": "sc05",
+   "dur": 22,
+   "chars": [
+    "@shalya",
+    "@karna",
+    "@yudhishthira"
+   ],
+   "beat": "resolution",
+   "shot_type": "over_shoulder",
+   "panel": "karna_lets_him_go",
+   "camera": "Over-the-shoulder from behind Shalya onto Karna, 50mm; then wide as the king escapes",
+   "lens_mm": 50,
+   "camera_move": "locked, then pull back",
+   "action": "Shalya warns Karna not to seize the king; Karna laughs in mockery, tells Yudhishthira to go back to his quarters, and sets him free.",
+   "frame": "Shalya's back and turban frame left foreground; Karna frame right, hand lifting off the king's shoulder, a mocking smile; Yudhishthira's car pulling away frame left into dust.",
+   "motion": [
+    "0-7s: Shalya speaks over his shoulder",
+    "7-15s: Karna laughs and speaks down to the king",
+    "15-22s: the king's car escapes; Karna turns back to the host"
+   ],
+   "sound": "Battle returns at full; one long harness jingle as the king's car leaves.",
+   "dialogue": [
+    {
+     "who": "@shalya",
+     "line": "Do not seize this best of kings. Seize him and he will burn us both to ashes.",
+     "lang": "hi",
+     "lines": "5900-5901"
+    },
+    {
+     "who": "@karna",
+     "line": "Go back to your quarters, son of Kunti, or to where Keshava and Arjuna are.",
+     "lang": "hi",
+     "lines": "5913-5914"
+    },
+    {
+     "who": "@karna",
+     "line": "Karna will never slay one like you.",
+     "lang": "hi",
+     "lines": "5915"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Kurukshetra/L_Kurukshetra",
+   "assets": {
+    "built": [
+     "CAST-shalya",
+     "CAST-karna",
+     "CAST-yudhishthira",
+     "SM_krk_rank_chariot"
+    ],
+    "freesound": [
+     "FS-764046",
+     "FS-454598"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "5899-5917",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E21-06-01",
+   "scene": "sc06",
+   "dur": 12,
+   "chars": [
+    "@arjuna",
+    "@krishna"
+   ],
+   "beat": "setup",
+   "shot_type": "medium",
+   "panel": "arrive_at_tent",
+   "camera": "Medium wide, 35mm, tracking",
+   "lens_mm": 35,
+   "camera_move": "tracking",
+   "action": "Krishna drives Arjuna fast to the camp; they jump down and enter the king's tent.",
+   "frame": "Pandava camp: white tents, a lowered ape banner on the chariot; Krishna and Arjuna (silver-steel and gold armour, diadem Kiriti on) stride toward a tent door; dust on their armour.",
+   "motion": [
+    "0-6s: the chariot halts",
+    "6-12s: both stride to the tent door"
+   ],
+   "sound": "Camp sounds, horses blowing, the door cloth pulled aside.",
+   "grade": "B",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Kurukshetra/L_Kurukshetra",
+   "assets": {
+    "built": [
+     "CAST-arjuna",
+     "CAST-krishna",
+     "SM_krk_arjuna_chariot",
+     "SM_krk_war_tent",
+     "SM_krk_horse_white"
+    ],
+    "freesound": [
+     "FS-454598",
+     "FS-637550"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "8062-8087",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E21-06-02",
+   "scene": "sc06",
+   "dur": 14,
+   "chars": [
+    "@yudhishthira"
+   ],
+   "beat": "setup",
+   "shot_type": "medium",
+   "panel": "king_thinks_karna_dead",
+   "camera": "Medium, 50mm, slow push-in",
+   "lens_mm": 50,
+   "camera_move": "slow push-in",
+   "action": "The wounded king rises on his bed, glad: he believes they have killed Karna.",
+   "frame": "Inside the tent: Yudhishthira on a low bed frame right, chest bound with white cloth, armour off, face lit by the door; joy in his face.",
+   "motion": [
+    "0-7s: he rises on one elbow",
+    "7-14s: he smiles and asks"
+   ],
+   "sound": "Tent room tone, cloth, a far drum.",
+   "dialogue": [
+    {
+     "who": "@yudhishthira",
+     "line": "Welcome! I see that you two have slain the mighty car-warrior Karna!",
+     "lang": "hi",
+     "lines": "8093-8095"
+    }
+   ],
+   "grade": "B",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Kurukshetra/L_Kurukshetra",
+   "assets": {
+    "built": [
+     "CAST-yudhishthira",
+     "SM_krk_war_tent"
+    ],
+    "freesound": [
+     "FS-632099"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "8089-8100",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E21-06-03",
+   "scene": "sc06",
+   "dur": 18,
+   "chars": [
+    "@yudhishthira",
+    "@arjuna"
+   ],
+   "beat": "twist",
+   "shot_type": "over_shoulder",
+   "panel": "give_thy_gandiva",
+   "camera": "Over-the-shoulder from Arjuna onto Yudhishthira, 50mm, locked off",
+   "lens_mm": 50,
+   "camera_move": "locked off",
+   "action": "Learning Karna lives, the king turns on Arjuna: if you cannot face Karna, give your Gandiva to another king.",
+   "frame": "Arjuna's shoulder and diadem in foreground frame left; Yudhishthira frame right sitting up, pointing, face hard with pain and shame.",
+   "motion": [
+    "0-6s: his face falls",
+    "6-12s: he points at the bow",
+    "12-18s: he spits the last words"
+   ],
+   "sound": "Silence under the voice; a single drum stroke on 'Gandiva'.",
+   "dialogue": [
+    {
+     "who": "@yudhishthira",
+     "line": "Inspired with fear and deserting Bhima, you have come here, unable to slay Karna.",
+     "lang": "hi",
+     "lines": "8292-8294"
+    },
+    {
+     "who": "@yudhishthira",
+     "line": "Give this Gandiva of yours to some other king who is your superior in weapons.",
+     "lang": "hi",
+     "lines": "8346-8348"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Kurukshetra/L_Kurukshetra",
+   "assets": {
+    "built": [
+     "CAST-yudhishthira",
+     "CAST-arjuna",
+     "SM_krk_great_bow"
+    ],
+    "freesound": [
+     "FS-130408",
+     "FS-473854"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "8285-8350",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E21-06-04",
+   "scene": "sc06",
+   "dur": 16,
+   "chars": [
+    "@arjuna",
+    "@krishna"
+   ],
+   "beat": "accident",
+   "shot_type": "action",
+   "panel": "arjuna_draws_sword",
+   "camera": "Medium close-up, 50mm, snap push-in",
+   "lens_mm": 50,
+   "camera_move": "snap push-in",
+   "action": "Arjuna draws his sword on his brother; Krishna's hand closes on his wrist.",
+   "frame": "Arjuna frame left, sword half out of its scabbard at his belt, eyes on the king; Krishna stepping in from back centre, his blue hand on Arjuna's sword wrist.",
+   "motion": [
+    "0-8s: the sword comes out",
+    "8-16s: Krishna's hand catches the wrist"
+   ],
+   "sound": "Steel ring of the draw (FS-529019), then silence.",
+   "dialogue": [
+    {
+     "who": "@krishna",
+     "line": "Why do you draw your sword, Partha? I see no one here for you to fight.",
+     "lang": "hi",
+     "lines": "8366-8370"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Kurukshetra/L_Kurukshetra",
+   "assets": {
+    "built": [
+     "CAST-arjuna",
+     "CAST-krishna"
+    ],
+    "mixamo": [
+     "MX-Pro_Sword_and_Shield_Pack_zip_draw_sword"
+    ],
+    "freesound": [
+     "FS-529019"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "8364-8372",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E21-06-05",
+   "scene": "sc06",
+   "dur": 15,
+   "chars": [
+    "@arjuna",
+    "@krishna"
+   ],
+   "beat": "reaction",
+   "shot_type": "two_shot",
+   "panel": "the_secret_vow",
+   "camera": "Two-shot, 85mm, locked off",
+   "lens_mm": 85,
+   "camera_move": "locked off",
+   "action": "Arjuna, breathing like a snake, tells Krishna his secret vow: he will cut off the head of anyone who tells him to give away Gandiva.",
+   "frame": "Arjuna and Krishna in close two-shot, Arjuna frame left, eyes wet with fury; Krishna frame right, calm.",
+   "motion": [
+    "0-8s: Arjuna speaks through his teeth",
+    "8-15s: Krishna listens, still"
+   ],
+   "sound": "Breathing, tent cloth stirring.",
+   "dialogue": [
+    {
+     "who": "@arjuna",
+     "line": "I would cut off the head of the man who tells me, give your Gandiva to another. That is my secret vow.",
+     "lang": "hi",
+     "lines": "8381-8383"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Kurukshetra/L_Kurukshetra",
+   "assets": {
+    "built": [
+     "CAST-arjuna",
+     "CAST-krishna"
+    ],
+    "freesound": [
+     "FS-473854"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "8380-8390",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E21-07-01",
+   "scene": "sc07",
+   "dur": 16,
+   "chars": [
+    "@krishna",
+    "@arjuna"
+   ],
+   "beat": "setup",
+   "shot_type": "two_shot",
+   "panel": "krishna_thou",
+   "camera": "Two-shot, 50mm, slow arc",
+   "lens_mm": 50,
+   "camera_move": "slow arc",
+   "action": "Krishna counsels: morality is subtle; address your elder as 'thou', and that disrespect will be his death, without killing him.",
+   "frame": "Krishna frame right, hand on Arjuna's sword arm, speaking low; Arjuna frame left, sword lowered.",
+   "motion": [
+    "0-8s: slow arc around the two",
+    "8-16s: Arjuna's sword lowers"
+   ],
+   "sound": "Krishna's voice close and quiet; no music.",
+   "dialogue": [
+    {
+     "who": "@krishna",
+     "line": "Address Yudhishthira as 'thou'. A superior so addressed is killed, though not deprived of life.",
+     "lang": "hi",
+     "lines": "8546-8548"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Kurukshetra/L_Kurukshetra",
+   "assets": {
+    "built": [
+     "CAST-krishna",
+     "CAST-arjuna"
+    ],
+    "freesound": [
+     "FS-473854"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "8542-8560",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E21-07-02",
+   "scene": "sc07",
+   "dur": 14,
+   "chars": [
+    "@arjuna",
+    "@yudhishthira"
+   ],
+   "beat": "action",
+   "shot_type": "over_shoulder",
+   "panel": "harsh_words",
+   "camera": "Over-the-shoulder from Yudhishthira onto Arjuna, 50mm",
+   "lens_mm": 50,
+   "camera_move": "locked off",
+   "action": "Arjuna speaks harsh words to his brother: he sits far from the fight while Bhima does the work; the dice were his doing.",
+   "frame": "Yudhishthira's shoulder foreground frame right; Arjuna frame left speaking, hand flung out toward the field.",
+   "motion": [
+    "0-7s: Arjuna steps forward",
+    "7-14s: he flings out a hand"
+   ],
+   "sound": "Voice only; a cymbal swell under the last line.",
+   "dialogue": [
+    {
+     "who": "@arjuna",
+     "line": "You pass your time two miles away from the battle. It is Bhima who bears the war.",
+     "lang": "hi",
+     "lines": "8578-8585"
+    },
+    {
+     "who": "@arjuna",
+     "line": "We have never had happiness from you since you took to dice.",
+     "lang": "hi",
+     "lines": "8620-8627"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Kurukshetra/L_Kurukshetra",
+   "assets": {
+    "built": [
+     "CAST-arjuna",
+     "CAST-yudhishthira"
+    ],
+    "freesound": [
+     "FS-473854"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "8567-8640",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E21-07-03",
+   "scene": "sc07",
+   "dur": 14,
+   "chars": [
+    "@arjuna",
+    "@krishna"
+   ],
+   "beat": "twist",
+   "shot_type": "medium",
+   "panel": "shame_and_the_sword",
+   "camera": "Medium close-up, 85mm, locked off",
+   "lens_mm": 85,
+   "camera_move": "locked off",
+   "action": "Stricken with shame, Arjuna reaches for his sword again, now against himself; Krishna stops him and says: praise yourself instead, that is the same as self-slaying.",
+   "frame": "Arjuna's face frame left, wet with remorse, his hand on the hilt at his belt (blade never raised toward his body); Krishna's hand covering his hand.",
+   "motion": [
+    "0-5s: Arjuna's hand goes to the hilt",
+    "5-9s: Krishna's hand closes over it",
+    "9-14s: Arjuna lowers his head"
+   ],
+   "sound": "Silence, one breath.",
+   "dialogue": [
+    {
+     "who": "@arjuna",
+     "line": "I will slay my own self, by whom this wicked act was done.",
+     "lang": "hi",
+     "lines": "8650-8651"
+    },
+    {
+     "who": "@krishna",
+     "line": "Declare now in words your own merit. Then you will have slain your own self.",
+     "lang": "hi",
+     "lines": "8661-8663"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "route_note": "Restraint: the blade never leaves the scabbard toward his body; the beat is carried by faces and hands.",
+   "matched_ue5_world": "/Game/Kurukshetra/L_Kurukshetra",
+   "assets": {
+    "built": [
+     "CAST-arjuna",
+     "CAST-krishna"
+    ],
+    "mixamo": [
+     "MX-Pro_Sword_and_Shield_Pack_zip_sheath_swo"
+    ],
+    "freesound": [
+     "FS-473854"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "8640-8665",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E21-07-04",
+   "scene": "sc07",
+   "dur": 13,
+   "chars": [
+    "@yudhishthira"
+   ],
+   "beat": "reaction",
+   "shot_type": "hero_closeup",
+   "panel": "strike_off_my_head",
+   "camera": "Close-up, 85mm, slow push-in",
+   "lens_mm": 85,
+   "camera_move": "slow push-in",
+   "action": "Yudhishthira rises from his bed in grief: strike off my head; I will go to the forest.",
+   "frame": "Yudhishthira close, frame right, standing now, bandaged chest, eyes full; light from the tent door on one side of his face.",
+   "motion": [
+    "0-6s: he rises",
+    "6-13s: he speaks, turning toward the door"
+   ],
+   "sound": "Room tone; far battle.",
+   "dialogue": [
+    {
+     "who": "@yudhishthira",
+     "line": "I have acted wickedly. Strike off this my head today.",
+     "lang": "hi",
+     "lines": "8708-8710"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Kurukshetra/L_Kurukshetra",
+   "assets": {
+    "built": [
+     "CAST-yudhishthira",
+     "SM_krk_war_tent"
+    ],
+    "freesound": [
+     "FS-473854"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "8704-8712",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E21-07-05",
+   "scene": "sc07",
+   "dur": 14,
+   "chars": [
+    "@arjuna",
+    "@yudhishthira"
+   ],
+   "beat": "resolution",
+   "shot_type": "two_shot",
+   "panel": "the_embrace",
+   "camera": "Two-shot, 50mm, locked symmetrical frame",
+   "lens_mm": 50,
+   "camera_move": "locked off",
+   "action": "Arjuna falls at his brother's feet; Yudhishthira raises him, embraces him and both weep.",
+   "frame": "Symmetrical frame inside the tent: Arjuna kneeling frame left, forehead to Yudhishthira's feet; then both standing at centre in embrace, Krishna softly out of focus behind.",
+   "motion": [
+    "0-5s: Arjuna kneels and touches his head to the king's feet",
+    "5-9s: the king raises him",
+    "9-14s: they embrace and weep"
+   ],
+   "sound": "A single held string note; breath; no drums.",
+   "dialogue": [
+    {
+     "who": "@arjuna",
+     "line": "Be pleased with me. Forgive me, O king.",
+     "lang": "hi",
+     "lines": "8772-8774"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Kurukshetra/L_Kurukshetra",
+   "assets": {
+    "built": [
+     "CAST-arjuna",
+     "CAST-yudhishthira",
+     "CAST-krishna"
+    ],
+    "freesound": [
+     "FS-473854"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "8770-8782",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E21-07-06",
+   "scene": "sc07",
+   "dur": 14,
+   "chars": [
+    "@arjuna",
+    "@yudhishthira",
+    "@krishna"
+   ],
+   "beat": "transition",
+   "shot_type": "medium",
+   "panel": "the_vow_by_the_feet",
+   "camera": "Medium, 35mm, slow pull back to the door",
+   "lens_mm": 35,
+   "camera_move": "pull back",
+   "action": "Arjuna swears, touching his brother's feet, not to return without slaying Karna; Yudhishthira blesses him and he goes out into the light.",
+   "frame": "Arjuna touching the king's feet with one hand, then rising; Yudhishthira's hand on his head; Krishna at the door frame right holding the cloth aside; bright afternoon beyond.",
+   "motion": [
+    "0-5s: Arjuna swears",
+    "5-9s: the king blesses",
+    "9-14s: Arjuna strides into the light, Krishna after him"
+   ],
+   "sound": "The war drums return from outside, building.",
+   "dialogue": [
+    {
+     "who": "@arjuna",
+     "line": "Without having slain Karna I shall not come back. I swear it by touching your feet.",
+     "lang": "hi",
+     "lines": "8832-8836"
+    },
+    {
+     "who": "@yudhishthira",
+     "line": "Go quickly to battle and slay Karna, as Indra slew Vritra.",
+     "lang": "hi",
+     "lines": "8845-8846"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Kurukshetra/L_Kurukshetra",
+   "assets": {
+    "built": [
+     "CAST-arjuna",
+     "CAST-yudhishthira",
+     "CAST-krishna",
+     "SM_krk_war_tent"
+    ],
+    "freesound": [
+     "FS-632099"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "8826-8849",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E21-08-01",
+   "scene": "sc08",
+   "dur": 14,
+   "chars": [
+    "@bhima",
+    "@duhshasana"
+   ],
+   "beat": "setup",
+   "shot_type": "wide_action",
+   "panel": "bhima_vs_duhshasana",
+   "camera": "Wide, 24mm, tracking between the two cars",
+   "lens_mm": 24,
+   "camera_move": "tracking",
+   "action": "Duhshasana pierces Bhima with shaft after shaft and cuts his dart with ten arrows; Bhima lifts his mace.",
+   "frame": "Bhima's car frame left, the giant in his dark bronze crown, mace on his shoulder; Duhshasana's car frame right, copper scale cuirass, bow drawn; dust between.",
+   "motion": [
+    "0-5s: Duhshasana looses; arrows strike Bhima's car",
+    "5-9s: Bhima's dart is cut in mid-air",
+    "9-14s: Bhima lifts the mace off his shoulder"
+   ],
+   "sound": "Arrows, the dart cut (metal clicks), Kaurava cheer.",
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Kurukshetra/L_Kurukshetra",
+   "assets": {
+    "built": [
+     "CAST-bhima",
+     "SM_krk_gada",
+     "FX-arrow_streak",
+     "SM_krk_rank_chariot_red"
+    ],
+    "planned": [
+     "PLAN-079"
+    ],
+    "freesound": [
+     "FS-534940",
+     "FS-678542"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "10433-10448",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E21-08-02",
+   "scene": "sc08",
+   "dur": 16,
+   "chars": [
+    "@bhima"
+   ],
+   "beat": "accident",
+   "shot_type": "action",
+   "panel": "the_mace_thrown",
+   "camera": "Low angle, 18mm, the mace flies through camera",
+   "lens_mm": 18,
+   "camera_move": "whip pan with the mace",
+   "action": "Bhima whirls his mace and hurls it; it breaks Duhshasana's dart and smashes his car to pieces; dust swallows the frame.",
+   "frame": "Bhima frame left from below, mace whirling over his head, sweat running; the mace leaves his hands toward frame right.",
+   "motion": [
+    "0-5s: the mace whirls",
+    "5-11s: it leaves his hands; whip pan",
+    "11-16s: the far car bursts into splinters and dust; impact frame"
+   ],
+   "sound": "Whirl whoosh, a huge crack (FS-535607), wood splintering, horses screaming then cut.",
+   "dialogue": [
+    {
+     "who": "@bhima",
+     "line": "Wicked one, today I shall drink your blood on this field.",
+     "lang": "hi",
+     "lines": "10452-10453"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Combat: 3D. Duhshasana's fall is not shown; the frame goes to dust on impact.",
+   "matched_ue5_world": "/Game/Kurukshetra/L_Kurukshetra",
+   "assets": {
+    "built": [
+     "CAST-bhima",
+     "SM_krk_gada",
+     "SM_krk_chariot_wreck",
+     "FX-dust_burst",
+     "FX-impact_card"
+    ],
+    "freesound": [
+     "FS-535607",
+     "FS-718749"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "10454-10465",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E21-08-03",
+   "scene": "sc08",
+   "dur": 16,
+   "chars": [
+    "@bhima"
+   ],
+   "beat": "twist",
+   "shot_type": "hero_closeup",
+   "panel": "bhima_remembers",
+   "camera": "Extreme close-up, 100mm, slow push-in",
+   "lens_mm": 100,
+   "camera_move": "slow push-in",
+   "action": "Bhima stands looking down at his fallen foe (out of frame) and remembers Draupadi's hair seized in the hall.",
+   "frame": "Bhima's face filling the frame, pale gold dust on brow and beard, deep-set eyes fixed down-right; a translucent painted memory of a fist in dark hair in silhouette (sc10 of S3E10) floats over his eye line.",
+   "motion": [
+    "0-5s: his eyes fix down",
+    "5-11s: the memory silhouette fades through",
+    "11-16s: his nostrils flare"
+   ],
+   "sound": "Battle drops away; a low drone and his breath.",
+   "dialogue": [
+    {
+     "who": "@bhima",
+     "line": "Today I shall slay the wretched Duhshasana. Let all your warriors protect him, if they can.",
+     "lang": "hi",
+     "lines": "10476-10478"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "route_note": "Hero close-up, 3D. The memory is the S3E10 silhouette, never her body.",
+   "matched_ue5_world": "/Game/Kurukshetra/L_Kurukshetra",
+   "assets": {
+    "built": [
+     "CAST-bhima"
+    ],
+    "planned": [
+     "PLAN-091"
+    ],
+    "freesound": [
+     "FS-473854"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "10466-10480",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E21-08-04",
+   "scene": "sc08",
+   "dur": 14,
+   "chars": [
+    "@bhima"
+   ],
+   "beat": "climax",
+   "shot_type": "medium",
+   "panel": "dust_and_the_roar",
+   "camera": "Medium wide, 35mm, locked off from behind and above",
+   "lens_mm": 35,
+   "camera_move": "locked off",
+   "action": "Bhima leaps down into the dust; the dust closes over him; out of it rises his roar. We never see the act.",
+   "frame": "From behind and slightly above: Bhima's broad back as he jumps from his car into a column of pale gold dust; the dust thickens until only his silhouette's crown shows, then nothing but swirling dust; Kaurava warriors at the frame edges recoil.",
+   "motion": [
+    "0-5s: he leaps down",
+    "5-9s: the dust closes over him",
+    "9-14s: the roar; the dust shudders outward"
+   ],
+   "sound": "Silence for two seconds, then one long roar (FS-265554 layered under our VO) and a single drum.",
+   "grade": "S",
+   "route": "3d",
+   "route_note": "The act (10483-10490) is never shown and never heard; only dust, silhouette and the roar (brief, bible no-gore).",
+   "matched_ue5_world": "/Game/Kurukshetra/L_Kurukshetra",
+   "assets": {
+    "built": [
+     "CAST-bhima",
+     "FX-dust_burst",
+     "FX-shockwave"
+    ],
+    "mixamo": [
+     "MX-Pro_Longbow_Pack_zip_fall_a_land_to_stan"
+    ],
+    "freesound": [
+     "FS-265554",
+     "FS-632099"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "10480-10491",
+    "verdict": "dramatised"
+   }
+  },
+  {
+   "id": "E21-08-05",
+   "scene": "sc08",
+   "dur": 20,
+   "chars": [
+    "@bhima",
+    "@karna"
+   ],
+   "beat": "resolution",
+   "shot_type": "hero_closeup",
+   "panel": "vow_accomplished",
+   "camera": "Close-up, 85mm, slow pull back to medium",
+   "lens_mm": 85,
+   "camera_move": "slow pull back",
+   "action": "Bhima's face, dust-covered and wild, turns to Krishna and Arjuna far off: the vow is kept; Duryodhana is next. Around him Kaurava warriors drop their weapons and flee.",
+   "frame": "Bhima close, frame left of centre, pale dust caked on his face and beard (no blood anywhere), eyes wide, mouth open on the roar; pull back reveals fleeing silhouettes and, far right, Karna on his car watching, still.",
+   "motion": [
+    "0-7s: Bhima speaks to the far chariot",
+    "7-13s: pull back: warriors run, weapons fall",
+    "13-20s: Karna, far right, does not move"
+   ],
+   "sound": "Crowd scared swell (FS-725700), weapons dropping, Bhima's voice huge.",
+   "dialogue": [
+    {
+     "who": "@bhima",
+     "line": "What I vowed in respect of Duhshasana, I have accomplished today.",
+     "lang": "hi",
+     "lines": "10538-10539"
+    },
+    {
+     "who": "@bhima",
+     "line": "I will soon accomplish my other vow, by slaying Duryodhana.",
+     "lang": "hi",
+     "lines": "10539-10541"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero close-up: 3D. Ganguli has him 'bathed in blood' (10536, 10544); we show dust only (brief and bible).",
+   "matched_ue5_world": "/Game/Kurukshetra/L_Kurukshetra",
+   "assets": {
+    "built": [
+     "CAST-bhima",
+     "CAST-karna",
+     "SM_krk_kaurava_soldier"
+    ],
+    "freesound": [
+     "FS-725700",
+     "FS-265554"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "10498-10549",
+    "verdict": "dramatised"
+   }
+  },
+  {
+   "id": "E21-09-01",
+   "scene": "sc09",
+   "dur": 12,
+   "chars": [
+    "@krishna",
+    "@arjuna"
+   ],
+   "beat": "setup",
+   "shot_type": "two_shot",
+   "panel": "krishna_be_calm",
+   "camera": "Two-shot on the car, 50mm, slow push-in",
+   "lens_mm": 50,
+   "camera_move": "slow push-in",
+   "action": "Krishna sees Karna's car coming with Shalya at the reins and tells Arjuna that only he can face Karna's arrows; Arjuna vows Karna dies today.",
+   "frame": "On Arjuna's white-gold car: Krishna at the front frame left of centre with the reins, half turned back; Arjuna behind him with the diadem Kiriti, Gandiva in hand; the ape banner above.",
+   "motion": [
+    "0-6s: Krishna turns his head back to speak",
+    "6-12s: Arjuna lifts Gandiva"
+   ],
+   "sound": "Drums far, wind, banners snapping.",
+   "dialogue": [
+    {
+     "who": "@krishna",
+     "line": "That car-warrior with Shalya for his driver comes here. Summon all your coolness, Dhananjaya.",
+     "lang": "hi",
+     "lines": "10822-10824"
+    },
+    {
+     "who": "@arjuna",
+     "line": "Today Phalguna will not return from battle without slaying Karna.",
+     "lang": "hi",
+     "lines": "10861-10862"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Kurukshetra/L_Kurukshetra",
+   "assets": {
+    "built": [
+     "CAST-krishna",
+     "CAST-arjuna",
+     "SM_krk_arjuna_chariot",
+     "SM_krk_ape_banner"
+    ],
+    "freesound": [
+     "FS-632099",
+     "FS-726317"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "10816-10876",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E21-09-02",
+   "scene": "sc09",
+   "dur": 15,
+   "chars": [
+    "@arjuna",
+    "@krishna",
+    "@karna"
+   ],
+   "beat": "setup",
+   "shot_type": "establishing_wide",
+   "panel": "the_ring",
+   "camera": "Extreme wide, 24mm, eye level, slow push-in",
+   "lens_mm": 24,
+   "camera_move": "slow push-in",
+   "action": "Two chariots face each other across a cleared ring of red earth while two halted armies watch (teaser A02, extended).",
+   "frame": "As teaser A02: the red-earth ring, Arjuna's white-gold car frame left, Karna's gold car frame right with Shalya visible at its front, armies halted in dust behind both; the sun low behind Karna.",
+   "motion": [
+    "0-8s: slow push-in as wind lifts dust across the ring",
+    "8-15s: both armies fall silent"
+   ],
+   "sound": "Wind, a far drum heartbeat, banners snapping.",
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Teaser pick kept (A02 ai): wide of two halted armies and the ring, driven from our Blender/Unreal layout render (depth + first frame); the two chariots and their crews stay 3D on top.",
+   "matched_ue5_world": "/Game/Kurukshetra/L_Kurukshetra",
+   "assets": {
+    "built": [
+     "SM_krk_arjuna_chariot",
+     "SM_krk_rank_chariot",
+     "SM_krk_pandava_archer",
+     "SM_krk_kaurava_soldier"
+    ],
+    "planned": [
+     "PLAN-066",
+     "PLAN-067"
+    ],
+    "freesound": [
+     "FS-726317",
+     "FS-632099"
+    ]
+   },
+   "teaser_ref": [
+    "A02"
+   ],
+   "ref": "episodes/ep01_arjuna_vs_karna/shots.json#A02",
+   "canon": {
+    "lines": "11598-11606, 11640-11644",
+    "verdict": "dramatised"
+   }
+  },
+  {
+   "id": "E21-09-03",
+   "scene": "sc09",
+   "dur": 16,
+   "chars": [],
+   "beat": "twist",
+   "shot_type": "sacred",
+   "panel": "indra_and_surya_dispute",
+   "camera": "Wide, 35mm, locked symmetrical frame looking up",
+   "lens_mm": 35,
+   "camera_move": "locked off",
+   "action": "The gods, rishis and beings of the sky gather in the welkin; Indra and Surya dispute, each wanting his son to win.",
+   "frame": "Painted sky above the ring, locked and symmetrical: towering cloud banks, left lit cool white-blue (Indra's side), right warm gold (Surya's side), tiny shapes of celestial cars and figures as light, no faces; flowers falling far above Arjuna's side.",
+   "motion": [
+    "0-8s: the two cloud halves glow brighter in turn",
+    "8-16s: a few flowers drift down on the left"
+   ],
+   "sound": "Two choirs, one on each side, building; thunder far left, a warm horn far right.",
+   "dialogue": [
+    {
+     "who": "@indra",
+     "line": "Let Arjuna vanquish Karna.",
+     "lang": "hi",
+     "lines": "11007-11008"
+    },
+    {
+     "who": "@surya",
+     "line": "Let my son Karna, slaying Arjuna, gain the victory.",
+     "lang": "hi",
+     "lines": "11008-11010"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Sacred and divine: 3D (decision A). The gods are light and cloud, voices OFF; no faces in the sky.",
+   "matched_ue5_world": "/Game/Kurukshetra/L_Kurukshetra",
+   "assets": {
+    "built": [
+     "FX-sacred_ring",
+     "FX-lightning",
+     "FX-sun_fire"
+    ],
+    "polyhaven": [
+     "PO-plains_sunset"
+    ],
+    "freesound": [
+     "FS-553453",
+     "FS-151201"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "11000-11016, 11220-11224",
+    "verdict": "dramatised"
+   }
+  },
+  {
+   "id": "E21-09-04",
+   "scene": "sc09",
+   "dur": 16,
+   "chars": [
+    "@karna",
+    "@arjuna",
+    "@krishna"
+   ],
+   "beat": "setup",
+   "shot_type": "hero_closeup",
+   "panel": "salute_and_draw",
+   "camera": "Mirrored medium close-ups, 85mm, slow push-in on each (teaser A03 then A04)",
+   "lens_mm": 85,
+   "camera_move": "slow push-in",
+   "action": "Karna touches his bow to his forehead and his eyes lift to screen left; Arjuna draws Gandiva and blue static crawls up the bow.",
+   "frame": "Teaser A03 and A04 frames: Karna frame right of centre, sun behind; Arjuna frame left of centre, mirror composition; Krishna at the reins in Arjuna's frame.",
+   "motion": [
+    "0-8s: A03: the bow to the forehead, eyes lift left",
+    "8-16s: A04: Gandiva drawn, blue static on the limbs"
+   ],
+   "sound": "A low drone, a single bell; bowstring creak and electric crackle.",
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Kurukshetra/L_Kurukshetra",
+   "assets": {
+    "built": [
+     "CAST-karna",
+     "CAST-arjuna",
+     "SM_krk_great_bow",
+     "FX-lightning_wrap"
+    ],
+    "freesound": [
+     "FS-473854",
+     "FS-671260"
+    ]
+   },
+   "teaser_ref": [
+    "A03",
+    "A04"
+   ],
+   "ref": "episodes/ep01_arjuna_vs_karna/shots.json#A03",
+   "canon": {
+    "lines": "11627-11633",
+    "verdict": "dramatised"
+   }
+  },
+  {
+   "id": "E21-09-05",
+   "scene": "sc09",
+   "dur": 16,
+   "chars": [
+    "@krishna"
+   ],
+   "beat": "transition",
+   "shot_type": "action",
+   "panel": "clash_and_charge",
+   "camera": "Black-frame clash (teaser A01) cut into the wheel-height charge (teaser A05), 18mm",
+   "lens_mm": 18,
+   "camera_move": "fast dolly",
+   "action": "A blue and a gold arrowhead meet point to point and burst; Krishna flicks the reins and the white horses surge forward.",
+   "frame": "Teaser A01 then A05: black frame with the two arrowheads almost touching at centre; then low at the wheel, white horses in gold trappings surging right.",
+   "motion": [
+    "0-8s: A01: the arrowheads tremble and touch; white impact frame",
+    "8-16s: A05: reins crack, hooves, the car surges right"
+   ],
+   "sound": "Silence, one hard crack; then reins, hooves and drums kicking in at 120 BPM.",
+   "grade": "S",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Kurukshetra/L_Kurukshetra",
+   "assets": {
+    "built": [
+     "CAST-krishna",
+     "SM_krk_horse_white",
+     "FX-flash",
+     "FX-impact_card"
+    ],
+    "freesound": [
+     "FS-675421",
+     "FS-632099"
+    ]
+   },
+   "teaser_ref": [
+    "A01",
+    "A05"
+   ],
+   "ref": "episodes/ep01_arjuna_vs_karna/shots.json#A01",
+   "canon": {
+    "lines": "11604-11616, 11697-11698",
+    "verdict": "dramatised"
+   },
+   "note": "A01 is the teaser's own framing (added); in the episode it lands as the first exchange, not as a cold open."
+  },
+  {
+   "id": "E21-10-01",
+   "scene": "sc10",
+   "dur": 14,
+   "chars": [
+    "@karna"
+   ],
+   "beat": "action",
+   "shot_type": "action",
+   "panel": "seven_arrow_fan",
+   "camera": "Arrow-cam, 35mm, then whip-pan (teaser A06)",
+   "lens_mm": 35,
+   "camera_move": "arrow-cam, whip pan",
+   "action": "Karna looses a fan of seven arrows in one draw; the Bhargava weapon blazes and Pancala cars fall around Arjuna.",
+   "frame": "Teaser A06 frame: Karna frame right at full draw, gold sun-fire on the arrowheads; the camera launches with the fan toward frame left.",
+   "motion": [
+    "0-5s: the draw",
+    "5-9s: the fan looses; the camera rides an arrow",
+    "9-14s: whip pan to the Pandava cars breaking"
+   ],
+   "sound": "Seven whistles layered, a whoosh past camera; the Bhargava twang 'loud as the sea'.",
+   "grade": "S",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Kurukshetra/L_Kurukshetra",
+   "assets": {
+    "built": [
+     "CAST-karna",
+     "FX-arrow_streak",
+     "FX-sun_fire"
+    ],
+    "mixamo": [
+     "MX-Pro_Longbow_Pack_zip_standing_draw_arrow"
+    ],
+    "freesound": [
+     "FS-534940",
+     "FS-443817"
+    ]
+   },
+   "teaser_ref": [
+    "A06"
+   ],
+   "ref": "episodes/ep01_arjuna_vs_karna/shots.json#A06",
+   "canon": {
+    "lines": "11390-11399, 11898-11899",
+    "verdict": "dramatised"
+   }
+  },
+  {
+   "id": "E21-10-02",
+   "scene": "sc10",
+   "dur": 14,
+   "chars": [
+    "@arjuna"
+   ],
+   "beat": "reaction",
+   "shot_type": "action",
+   "panel": "arrows_split",
+   "camera": "Medium wide, 35mm, camera shake on each hit (teaser A07)",
+   "lens_mm": 35,
+   "camera_move": "shake on hits",
+   "action": "Arjuna's arrows split Karna's arrows in mid-air, one by one.",
+   "frame": "Teaser A07: Arjuna frame left in rapid fire, blue-white arrowheads crossing gold ones in mid-air, each meeting bursting in a small ring.",
+   "motion": [
+    "0-5s: rapid fire",
+    "5-9s: each mid-air meeting bursts",
+    "9-14s: the last one shatters close to camera"
+   ],
+   "sound": "Seven sharp metal clicks on the beat.",
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Kurukshetra/L_Kurukshetra",
+   "assets": {
+    "built": [
+     "CAST-arjuna",
+     "FX-lightning",
+     "FX-shockwave"
+    ],
+    "mixamo": [
+     "MX-Pro_Longbow_Pack_zip_standing_aim_recoil"
+    ],
+    "freesound": [
+     "FS-718749",
+     "FS-534940"
+    ]
+   },
+   "teaser_ref": [
+    "A07"
+   ],
+   "ref": "episodes/ep01_arjuna_vs_karna/shots.json#A07",
+   "canon": {
+    "lines": "11604-11616, 11898-11904",
+    "verdict": "dramatised"
+   }
+  },
+  {
+   "id": "E21-10-03",
+   "scene": "sc10",
+   "dur": 16,
+   "chars": [
+    "@bhima",
+    "@arjuna"
+   ],
+   "beat": "twist",
+   "shot_type": "medium",
+   "panel": "bhima_rebukes",
+   "camera": "Medium, 50mm, handheld on Bhima's car alongside",
+   "lens_mm": 50,
+   "camera_move": "handheld",
+   "action": "Bhima, squeezing his hands in rage, shouts across at Arjuna: how can this Suta's son baffle you? Krishna adds his voice; Arjuna asks leave of Krishna, Brahma and Shiva and invokes the brahmastra.",
+   "frame": "Bhima on his car frame left foreground shouting toward Arjuna's car mid-ground frame left of centre; Arjuna bowing his head once, then lifting Gandiva toward the sky.",
+   "motion": [
+    "0-5s: Bhima shouts",
+    "5-11s: Arjuna bows his head",
+    "11-16s: he lifts Gandiva; light gathers at the arrowhead"
+   ],
+   "sound": "Bhima's voice over the battle; then a rising tone as the weapon is invoked.",
+   "dialogue": [
+    {
+     "who": "@bhima",
+     "line": "How could this Suta's son pierce you first with ten long shafts, Jishnu?",
+     "lang": "hi",
+     "lines": "11422-11427"
+    },
+    {
+     "who": "@arjuna",
+     "line": "I will now invoke a mighty weapon, for the good of the world. Give me leave.",
+     "lang": "hi",
+     "lines": "11460-11463"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Kurukshetra/L_Kurukshetra",
+   "assets": {
+    "built": [
+     "CAST-bhima",
+     "CAST-arjuna",
+     "FX-lightning_wrap"
+    ],
+    "freesound": [
+     "FS-764046",
+     "FS-473854"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "11420-11466",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E21-10-04",
+   "scene": "sc10",
+   "dur": 18,
+   "chars": [],
+   "beat": "twist",
+   "shot_type": "sky",
+   "panel": "arrows_blot_out_sun",
+   "camera": "Crane up from ground to high top-down, 24mm (teaser A08)",
+   "lens_mm": 24,
+   "camera_move": "crane up",
+   "action": "The sky fills with so many arrows that they blot out the sun.",
+   "frame": "Teaser A08: the sky from below, then from high above, one vast expanse of arrows, the sun a dim disc behind them.",
+   "motion": [
+    "0-6s: crane up into the arrow storm",
+    "6-12s: top-down: the ring and the two cars under a roof of arrows",
+    "12-18s: sudden quiet"
+   ],
+   "sound": "A rising roar of wind and shafts, then sudden quiet.",
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Teaser pick kept (A08 ai): sky plate only, the arrow-filled sky darkening the sun, driven from our render. Foreground warriors and the hero arrows stay 3D plus the FX library.",
+   "matched_ue5_world": "/Game/Kurukshetra/L_Kurukshetra",
+   "assets": {
+    "built": [
+     "SM_krk_arrow_cluster",
+     "FX-arrow_streak"
+    ],
+    "polyhaven": [
+     "PO-plains_sunset"
+    ],
+    "freesound": [
+     "FS-711106",
+     "FS-534940"
+    ]
+   },
+   "teaser_ref": [
+    "A08"
+   ],
+   "ref": "episodes/ep01_arjuna_vs_karna/shots.json#A08",
+   "canon": {
+    "lines": "11627-11633",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E21-10-05",
+   "scene": "sc10",
+   "dur": 18,
+   "chars": [
+    "@arjuna",
+    "@karna"
+   ],
+   "beat": "reaction",
+   "shot_type": "two_shot",
+   "panel": "exhausted_gaze",
+   "camera": "Split-screen two-shot, both 85mm close-ups, locked off (teaser A09)",
+   "lens_mm": 85,
+   "camera_move": "locked off",
+   "action": "In the arrow-darkness the two warriors, exhausted, look at each other; Indra and Surya brush the sweat from their faces with cool breezes.",
+   "frame": "Teaser A09: split screen, Arjuna frame left facing right, Karna frame right facing left, sweat and dust, the dim sun behind Karna; a faint cool breath of air stirs their hair.",
+   "motion": [
+    "0-6s: both breathe",
+    "6-12s: a breeze stirs their hair",
+    "12-18s: a slow blink from each"
+   ],
+   "sound": "Heavy breathing, one heartbeat, music drops out.",
+   "grade": "C",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Kurukshetra/L_Kurukshetra",
+   "assets": {
+    "built": [
+     "CAST-arjuna",
+     "CAST-karna"
+    ],
+    "freesound": [
+     "FS-473854"
+    ]
+   },
+   "teaser_ref": [
+    "A09"
+   ],
+   "ref": "episodes/ep01_arjuna_vs_karna/shots.json#A09",
+   "canon": {
+    "lines": "11636-11641, 11663-11666",
+    "verdict": "added"
+   }
+  },
+  {
+   "id": "E21-11-01",
+   "scene": "sc11",
+   "dur": 16,
+   "chars": [
+    "@karna"
+   ],
+   "beat": "setup",
+   "shot_type": "insert",
+   "panel": "snake_in_the_quiver",
+   "camera": "Macro insert, 100mm, rack focus; then low angle orbit (teaser A10 and A11)",
+   "lens_mm": 100,
+   "camera_move": "rack focus, orbit",
+   "action": "Karna draws one snake-mouthed arrow from a golden quiver lined with sandal dust; its eye opens where he cannot see; he draws it to his ear as meteors fall.",
+   "frame": "Teaser A10 then A11: macro on the golden quiver, the serpent head of the arrow; then Karna from below at full draw to the ear, red sky, meteors.",
+   "motion": [
+    "0-8s: A10: the arrow slides out; its eye opens",
+    "8-16s: A11: the draw to the ear; meteors fall"
+   ],
+   "sound": "A dry hiss under the drone; thunder; Shalya's muffled voice (no words).",
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Kurukshetra/L_Kurukshetra",
+   "assets": {
+    "built": [
+     "CAST-karna",
+     "FX-sun_fire"
+    ],
+    "planned": [
+     "PLAN-042"
+    ],
+    "freesound": [
+     "FS-473854",
+     "FS-151201"
+    ]
+   },
+   "teaser_ref": [
+    "A10",
+    "A11"
+   ],
+   "ref": "episodes/ep01_arjuna_vs_karna/shots.json#A10",
+   "canon": {
+    "lines": "11669-11681",
+    "verdict": "dramatised"
+   }
+  },
+  {
+   "id": "E21-11-02",
+   "scene": "sc11",
+   "dur": 14,
+   "chars": [
+    "@shalya",
+    "@karna"
+   ],
+   "beat": "accident",
+   "shot_type": "over_shoulder",
+   "panel": "shalya_aim_lower",
+   "camera": "Over-the-shoulder from behind Shalya onto Karna, 50mm",
+   "lens_mm": 50,
+   "camera_move": "locked off",
+   "action": "Shalya warns that this arrow will not take Arjuna's head and asks for another; Karna refuses: Karna never aims an arrow twice. He looses: You are slain, Phalguna!",
+   "frame": "Shalya's back and turban frame left foreground, turning; Karna frame right at full draw, eyes on Arjuna's neck.",
+   "motion": [
+    "0-7s: Shalya turns and speaks",
+    "7-14s: Karna does not lower his aim"
+   ],
+   "sound": "Hiss; thunder; their two voices.",
+   "dialogue": [
+    {
+     "who": "@shalya",
+     "line": "This arrow will not strike off Arjuna's head. Fix another arrow.",
+     "lang": "hi",
+     "lines": "11683-11686"
+    },
+    {
+     "who": "@karna",
+     "line": "Karna never aims an arrow twice. Persons like us never become crooked warriors.",
+     "lang": "hi",
+     "lines": "11687-11688"
+    },
+    {
+     "who": "@karna",
+     "line": "You are slain, Phalguna!",
+     "lang": "hi",
+     "lines": "11691"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Kurukshetra/L_Kurukshetra",
+   "assets": {
+    "built": [
+     "CAST-shalya",
+     "CAST-karna"
+    ],
+    "freesound": [
+     "FS-473854"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "11682-11691",
+    "verdict": "canon"
+   },
+   "note": "Ganguli: Shalya says this arrow will not strike off the head and asks for another arrow; the popular 'aim at the chest' advice is not in Ganguli (see myths)."
+  },
+  {
+   "id": "E21-11-03",
+   "scene": "sc11",
+   "dur": 16,
+   "chars": [
+    "@krishna"
+   ],
+   "beat": "twist",
+   "shot_type": "action",
+   "panel": "snake_flies_car_sinks",
+   "camera": "Whip-pan with the arrow (teaser A12), then low angle on the chariot floor, hard drop (teaser A13)",
+   "lens_mm": 24,
+   "camera_move": "whip pan, then drop",
+   "action": "The snake arrow tears across the sky like a parting line; Krishna presses his foot down and the car sinks a cubit into the earth; the horses kneel.",
+   "frame": "Teaser A12 then A13: the arrow's line of fire splitting the sky; Krishna's foot pressing the gold car floor, the white horses going down on their knees.",
+   "motion": [
+    "0-8s: A12: the line of fire across the sky",
+    "8-16s: A13: the foot presses; the earth booms; the horses kneel"
+   ],
+   "sound": "A shriek like hawk and snake; a deep earth boom; the drums stop.",
+   "grade": "S",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Kurukshetra/L_Kurukshetra",
+   "assets": {
+    "built": [
+     "CAST-krishna",
+     "SM_krk_arjuna_chariot",
+     "SM_krk_horse_white",
+     "FX-shockwave"
+    ],
+    "freesound": [
+     "FS-535607",
+     "FS-151201"
+    ]
+   },
+   "teaser_ref": [
+    "A12",
+    "A13"
+   ],
+   "ref": "episodes/ep01_arjuna_vs_karna/shots.json#A12",
+   "canon": {
+    "lines": "11692-11699",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E21-11-04",
+   "scene": "sc11",
+   "dur": 14,
+   "chars": [
+    "@arjuna",
+    "@arjuna_bare"
+   ],
+   "beat": "accident",
+   "shot_type": "action",
+   "panel": "crown_struck_off",
+   "camera": "Medium close-up, 50mm, speed ramp 100-10-100 (teaser A14), then slow push on the bare head (teaser A15)",
+   "lens_mm": 50,
+   "camera_move": "speed ramp, push-in",
+   "action": "The snake arrow strikes off Arjuna's crown instead of his head; he rises bare-headed and lifts Gandiva again.",
+   "frame": "Teaser A14 then A15: the diadem Kiriti flying off in a burst of gold; Arjuna (arjuna_bare from here on) rising, pushing his loose hair back, dark face calm.",
+   "motion": [
+    "0-7s: A14: the crown flies; slow motion",
+    "7-14s: A15: he rises bare-headed, hair pushed back, Gandiva up"
+   ],
+   "sound": "Metal ring slowed to a long tone; a breath; a single deep drum.",
+   "grade": "S",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Kurukshetra/L_Kurukshetra",
+   "assets": {
+    "built": [
+     "CAST-arjuna",
+     "CAST-arjuna_bare",
+     "FX-flash"
+    ],
+    "mixamo": [
+     "MX-Pro_Longbow_Pack_zip_standing_react_smal"
+    ],
+    "freesound": [
+     "FS-718749",
+     "FS-632099"
+    ]
+   },
+   "teaser_ref": [
+    "A14",
+    "A15"
+   ],
+   "ref": "episodes/ep01_arjuna_vs_karna/shots.json#A14",
+   "canon": {
+    "lines": "11700-11745",
+    "verdict": "canon"
+   },
+   "note": "A15 keeps sai's decision (2026-11-16): no white cloth band, although Ganguli has him bind his locks with a white cloth (11743)."
+  },
+  {
+   "id": "E21-11-05",
+   "scene": "sc11",
+   "dur": 16,
+   "chars": [
+    "@karna"
+   ],
+   "beat": "twist",
+   "shot_type": "hero_closeup",
+   "panel": "i_will_not_shoot_twice",
+   "camera": "Close-up, 85mm, locked off; the serpent as a dark coil of smoke beside him",
+   "lens_mm": 85,
+   "camera_move": "locked off",
+   "action": "The serpent Aswasena returns and asks Karna to shoot him again; Karna refuses to win by another's might.",
+   "frame": "Karna close, frame right, sweat and gold light; at frame left edge a coil of dark smoke with two faint ember eyes hangs in the air (the serpent, never a monster face).",
+   "motion": [
+    "0-5s: the smoke coil gathers by his shoulder",
+    "5-11s: Karna turns his head to it",
+    "11-16s: he refuses; the coil hisses away left"
+   ],
+   "sound": "The serpent's voice as a dry hiss (OFF, processed); Karna's voice steady.",
+   "dialogue": [
+    {
+     "who": "@aswasena",
+     "line": "Shoot me once again, after seeing me well. I shall slay your foe and mine.",
+     "lang": "hi",
+     "lines": "11760-11762"
+    },
+    {
+     "who": "@karna",
+     "line": "Even if I have to slay a hundred Arjunas, I will not shoot the same shaft twice.",
+     "lang": "hi",
+     "lines": "11769-11771"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Kurukshetra/L_Kurukshetra",
+   "assets": {
+    "built": [
+     "CAST-karna",
+     "FX-sun_fire"
+    ],
+    "planned": [
+     "PLAN-042"
+    ],
+    "freesound": [
+     "FS-473854"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "11757-11777",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E21-11-06",
+   "scene": "sc11",
+   "dur": 14,
+   "chars": [
+    "@arjuna_bare",
+    "@krishna"
+   ],
+   "beat": "resolution",
+   "shot_type": "action",
+   "panel": "snake_cut_car_lifted",
+   "camera": "Medium wide, 35mm, tracking the arrows up, then low on the wheels",
+   "lens_mm": 35,
+   "camera_move": "tracking, then low",
+   "action": "Arjuna cuts the serpent in the sky with six shafts; Krishna lifts the car out of the earth with his own arms.",
+   "frame": "Arjuna frame left loosing upward; six blue streaks meet a falling dark coil; then Krishna at the side of the car, both arms under the gold frame, lifting; the horses rise.",
+   "motion": [
+    "0-5s: six shafts fly",
+    "5-9s: the coil falls in pieces of smoke",
+    "9-14s: Krishna lifts the car; the horses rise"
+   ],
+   "sound": "Six thrums, a hiss cut off; earth cracking, a great strain, hooves.",
+   "dialogue": [
+    {
+     "who": "@krishna",
+     "line": "Slay that great snake, your enemy.",
+     "lang": "hi",
+     "lines": "11779-11780"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Kurukshetra/L_Kurukshetra",
+   "assets": {
+    "built": [
+     "CAST-arjuna_bare",
+     "CAST-krishna",
+     "SM_krk_arjuna_chariot",
+     "FX-lightning"
+    ],
+    "freesound": [
+     "FS-534940",
+     "FS-535607"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "11784-11799",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E21-12-01",
+   "scene": "sc12",
+   "dur": 14,
+   "chars": [
+    "@karna",
+    "@shalya"
+   ],
+   "beat": "twist",
+   "shot_type": "medium",
+   "panel": "kala_whispers",
+   "camera": "Medium, 50mm, slow push-in; the light dims a stop",
+   "lens_mm": 50,
+   "camera_move": "slow push-in",
+   "action": "Kala, unseen, whispers to Karna: the Earth is devouring your wheel. The Brahmastra slips from his memory; his car begins to reel.",
+   "frame": "Karna frame right on his car, Shalya at the front; the left wheel already a hand deep; a cold shadow passes over Karna's face; his lips move without sound.",
+   "motion": [
+    "0-5s: the shadow passes",
+    "5-9s: the car lurches left",
+    "9-14s: Karna's lips move, searching for the mantra"
+   ],
+   "sound": "A whisper (no visible speaker); the drone drops a fifth; earth groaning.",
+   "dialogue": [
+    {
+     "who": "@kala",
+     "line": "The Earth is devouring thy wheel!",
+     "lang": "hi",
+     "lines": "11876-11877"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Kala is a voice only, no figure.",
+   "matched_ue5_world": "/Game/Kurukshetra/L_Kurukshetra",
+   "assets": {
+    "built": [
+     "CAST-karna",
+     "CAST-shalya",
+     "SM_krk_rank_chariot"
+    ],
+    "freesound": [
+     "FS-473854",
+     "FS-151201"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "11873-11885",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E21-12-02",
+   "scene": "sc12",
+   "dur": 16,
+   "chars": [
+    "@karna"
+   ],
+   "beat": "reaction",
+   "shot_type": "hero_closeup",
+   "panel": "rail_at_dharma",
+   "camera": "Close-up, 85mm, handheld",
+   "lens_mm": 85,
+   "camera_move": "handheld",
+   "action": "Karna waves his arms and rails at righteousness: it destroys those who serve it.",
+   "frame": "Karna close, frame right, eyes wet with fury, one arm flung up; arrows streak past behind him.",
+   "motion": [
+    "0-5s: his arm flings up",
+    "5-11s: he shouts the line",
+    "11-16s: an arrow strikes near him and he flinches"
+   ],
+   "sound": "Arrows thud into the car; his voice raw.",
+   "dialogue": [
+    {
+     "who": "@karna",
+     "line": "Righteousness, they say, protects the righteous. It is destroying us now.",
+     "lang": "hi",
+     "lines": "11889-11895"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Kurukshetra/L_Kurukshetra",
+   "assets": {
+    "built": [
+     "CAST-karna",
+     "FX-arrow_streak"
+    ],
+    "freesound": [
+     "FS-534940",
+     "FS-473854"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "11887-11897",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E21-12-03",
+   "scene": "sc12",
+   "dur": 16,
+   "chars": [
+    "@karna",
+    "@arjuna_bare"
+   ],
+   "beat": "action",
+   "shot_type": "action",
+   "panel": "eleven_strings",
+   "camera": "Medium wide, 35mm, rhythmic cutting within the shot",
+   "lens_mm": 35,
+   "camera_move": "locked, punch-ins on beats",
+   "action": "Karna cuts Arjuna's bowstring eleven times; each time Arjuna strings Gandiva again so fast that Karna cannot see when.",
+   "frame": "Arjuna frame left, Gandiva's string snapping in a gold flash, his hands restringing in a blur; Karna frame right firing; a count of flashes.",
+   "motion": [
+    "0-4s: string snaps",
+    "4-8s: restrung",
+    "8-12s: snaps again, again",
+    "12-16s: Karna lowers his bow a moment in wonder"
+   ],
+   "sound": "Eleven string-snaps on a rising drum pattern, then silence.",
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Kurukshetra/L_Kurukshetra",
+   "assets": {
+    "built": [
+     "CAST-arjuna_bare",
+     "CAST-karna",
+     "SM_krk_great_bow",
+     "FX-flash"
+    ],
+    "freesound": [
+     "FS-534940",
+     "FS-632099"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "11913-11924",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E21-12-04",
+   "scene": "sc12",
+   "dur": 20,
+   "chars": [
+    "@karna"
+   ],
+   "beat": "twist",
+   "shot_type": "wide_action",
+   "panel": "the_wheel_sinks",
+   "camera": "Low wide, 18mm, the horizon tilts (teaser A16)",
+   "lens_mm": 18,
+   "camera_move": "tilting horizon",
+   "action": "Karna's left wheel sinks; he leaps down and heaves it, and the whole earth lifts four fingers' breadth; he weeps with anger.",
+   "frame": "Teaser A16: Karna on the ground at the left wheel of his tilted car, both arms locked under the rim, the horizon tilting; Shalya on the car above, unmoving.",
+   "motion": [
+    "0-7s: the wheel sinks",
+    "7-13s: he leaps down and seizes the rim",
+    "13-20s: the earth lifts; tears of anger"
+   ],
+   "sound": "Grinding earth, a strained roar.",
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Kurukshetra/L_Kurukshetra",
+   "assets": {
+    "built": [
+     "CAST-karna",
+     "CAST-shalya",
+     "SM_krk_rank_chariot",
+     "FX-dust_burst"
+    ],
+    "mixamo": [
+     "MX-Pro_Longbow_Pack_zip_standing_disarm_bow"
+    ],
+    "freesound": [
+     "FS-480042",
+     "FS-535607"
+    ]
+   },
+   "teaser_ref": [
+    "A16"
+   ],
+   "ref": "episodes/ep01_arjuna_vs_karna/shots.json#A16",
+   "canon": {
+    "lines": "11934-11941",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E21-12-05",
+   "scene": "sc12",
+   "dur": 19,
+   "chars": [
+    "@karna",
+    "@arjuna_bare",
+    "@krishna"
+   ],
+   "beat": "reaction",
+   "shot_type": "over_shoulder",
+   "panel": "partha_wait",
+   "camera": "Over-the-shoulder from Arjuna to Karna, 50mm (teaser A17, without its insert)",
+   "lens_mm": 50,
+   "camera_move": "locked off",
+   "action": "Karna raises a palm: Partha, wait, till I lift this wheel. The brave never strike one standing on the ground.",
+   "frame": "Teaser A17 framing: Arjuna's bare head and shoulder frame left foreground, Gandiva drawn; Karna frame right by his wheel, palm raised, bow low in the other hand; Krishna at the reins, edge of frame.",
+   "motion": [
+    "0-6s: the palm rises",
+    "6-13s: Karna speaks",
+    "13-19s: Arjuna's draw wavers"
+   ],
+   "sound": "Karna's voice alone; wind; the drums silent.",
+   "dialogue": [
+    {
+     "who": "@karna",
+     "line": "O Partha, O Partha, wait for a moment, till I lift this sunken wheel.",
+     "lang": "hi",
+     "lines": "11942-11944"
+    },
+    {
+     "who": "@karna",
+     "line": "You on your car and I standing weak on the earth, it does not become you to slay me now.",
+     "lang": "hi",
+     "lines": "11957-11959"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Kurukshetra/L_Kurukshetra",
+   "assets": {
+    "built": [
+     "CAST-karna",
+     "CAST-arjuna_bare",
+     "CAST-krishna"
+    ],
+    "freesound": [
+     "FS-726317"
+    ]
+   },
+   "teaser_ref": [
+    "A17"
+   ],
+   "ref": "episodes/ep01_arjuna_vs_karna/shots.json#A17",
+   "canon": {
+    "lines": "11942-11965",
+    "verdict": "canon"
+   },
+   "note": "The teaser's A17 memory insert (Abhimanyu) moves to sc13, where Krishna's speech carries it."
+  },
+  {
+   "id": "E21-13-01",
+   "scene": "sc13",
+   "dur": 22,
+   "chars": [
+    "@krishna",
+    "@karna"
+   ],
+   "beat": "twist",
+   "shot_type": "medium",
+   "panel": "whither_virtue",
+   "camera": "Medium, 50mm, slow push-in on Krishna at the reins; Karna OTS reverse",
+   "lens_mm": 50,
+   "camera_move": "slow push-in",
+   "action": "Krishna answers Karna from the car: where was this virtue of yours in the dice hall, at the house of lac, when the boy Abhimanyu was surrounded?",
+   "frame": "Krishna frame left of centre at the front of the car, calm face, white-gold light; reverse: Karna by his wheel frame right, looking up.",
+   "motion": [
+    "0-11s: Krishna speaks, unhurried",
+    "11-22s: each question lands; Karna's face tightens"
+   ],
+   "sound": "Krishna's voice close; under it a slow drum, one stroke per question.",
+   "dialogue": [
+    {
+     "who": "@krishna",
+     "line": "By good luck, son of Radha, you now remember virtue.",
+     "lang": "hi",
+     "lines": "11971-11972"
+    },
+    {
+     "who": "@krishna",
+     "line": "When Draupadi in a single cloth was brought into the assembly, where had this virtue of yours gone?",
+     "lang": "hi",
+     "lines": "11973-11978"
+    },
+    {
+     "who": "@krishna",
+     "line": "When many great warriors surrounded the boy Abhimanyu and slew him, where had this virtue gone?",
+     "lang": "hi",
+     "lines": "11998-12000"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Kurukshetra/L_Kurukshetra",
+   "assets": {
+    "built": [
+     "CAST-krishna",
+     "CAST-karna",
+     "SM_krk_arjuna_chariot"
+    ],
+    "freesound": [
+     "FS-632099",
+     "FS-473854"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "11970-12004",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E21-13-02",
+   "scene": "sc13",
+   "dur": 16,
+   "chars": [],
+   "beat": "reaction",
+   "shot_type": "insert",
+   "panel": "memory_cards",
+   "camera": "Painted card sequence, 50mm, fast cuts on the drum (extends teaser A17's 12-frame insert)",
+   "lens_mm": 50,
+   "camera_move": "lateral drift",
+   "action": "Memory cards flash on each of Krishna's questions: the dice falling, Draupadi's hand over her face, the burning house of lac, the boy Abhimanyu alone inside a ring of spears.",
+   "frame": "Painted cards, cool and dark: long dice on red cloth; a woman's hand over her face and loose hair in silhouette (S3E10 restraint); a burning lac house at night; a small figure with a broken wheel inside a ring of tall shadows. No text, no gore.",
+   "motion": [
+    "0-4s: dice",
+    "4-8s: her hand over her face",
+    "8-12s: the burning house",
+    "12-16s: the boy in the ring; a child's distant battle cry"
+   ],
+   "sound": "Drum strokes; a child's distant battle cry under the last card (teaser A17).",
+   "grade": "B",
+   "route": "3d",
+   "route_note": "Painted cards in 3D; the Abhimanyu card is the teaser A17 insert, extended.",
+   "matched_ue5_world": "/Game/Kurukshetra/L_Kurukshetra",
+   "assets": {
+    "planned": [
+     "PLAN-091"
+    ],
+    "built": [
+     "FX-flash"
+    ],
+    "freesound": [
+     "FS-632099",
+     "FS-621337"
+    ]
+   },
+   "teaser_ref": [
+    "A17"
+   ],
+   "ref": "episodes/ep01_arjuna_vs_karna/shots.json#A17",
+   "canon": {
+    "lines": "11973-12000",
+    "verdict": "dramatised"
+   }
+  },
+  {
+   "id": "E21-13-03",
+   "scene": "sc13",
+   "dur": 14,
+   "chars": [
+    "@karna",
+    "@arjuna_bare"
+   ],
+   "beat": "reaction",
+   "shot_type": "hero_closeup",
+   "panel": "hung_his_head",
+   "camera": "Close-up, 85mm, locked off; then Arjuna mirror close-up",
+   "lens_mm": 85,
+   "camera_move": "locked off",
+   "action": "Karna hangs his head in shame and gives no answer, then lifts his bow with quivering lips; Arjuna, remembering, seems to blaze with flame from every pore.",
+   "frame": "Karna close frame right, head bowed, then rising; mirror: Arjuna close frame left, bare-headed, a faint orange-gold aura of drawn flame lifting off his shoulders and hair (2D energy, not on skin).",
+   "motion": [
+    "0-5s: Karna's head bows",
+    "5-9s: it lifts, lips quivering",
+    "9-14s: Arjuna's eyes harden; flame lifts off him"
+   ],
+   "sound": "Silence; a low fire roar swells on Arjuna.",
+   "grade": "S",
+   "route": "3d",
+   "route_note": "Glow is drawn 2D around the silhouette, never on skin or armour (bible).",
+   "matched_ue5_world": "/Game/Kurukshetra/L_Kurukshetra",
+   "assets": {
+    "built": [
+     "CAST-karna",
+     "CAST-arjuna_bare",
+     "FX-sun_fire"
+    ],
+    "freesound": [
+     "FS-510767",
+     "FS-473854"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "12014-12023",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E21-13-04",
+   "scene": "sc13",
+   "dur": 17,
+   "chars": [
+    "@arjuna_bare",
+    "@karna"
+   ],
+   "beat": "action",
+   "shot_type": "wide_action",
+   "panel": "fire_water_wind",
+   "camera": "Wide, 24mm, three rapid beats then a hard stop",
+   "lens_mm": 24,
+   "camera_move": "whip pans",
+   "action": "Arjuna's Agni weapon blazes; Karna quenches it with the Varuna weapon and clouds of darkness; Arjuna's Vayavya wind tears the clouds away. Then Karna fixes a terrible arrow and the earth trembles.",
+   "frame": "The ring from high three-quarter: a wall of drawn fire from frame left, a curtain of rain and cloud from frame right, a cyclone of wind clearing it; Karna at frame right fixing one blazing arrow as pebbles fly.",
+   "motion": [
+    "0-4s: fire",
+    "4-8s: water and cloud",
+    "8-13s: wind clears the sky",
+    "13-17s: Karna fixes the great arrow; dust and pebbles whirl"
+   ],
+   "sound": "Fire roar, a rain burst, a wind howl, then gods' wails high above (choir down).",
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Kurukshetra/L_Kurukshetra",
+   "assets": {
+    "built": [
+     "FX-sun_fire",
+     "FX-lightning",
+     "FX-shockwave",
+     "FX-dust_burst"
+    ],
+    "polyhaven": [
+     "PO-grasslands_sunset"
+    ],
+    "freesound": [
+     "FS-510767",
+     "FS-711106"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "12024-12039",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E21-13-05",
+   "scene": "sc13",
+   "dur": 16,
+   "chars": [
+    "@arjuna_bare",
+    "@karna"
+   ],
+   "beat": "accident",
+   "shot_type": "action",
+   "panel": "gandiva_drops",
+   "camera": "Medium close-up, 50mm, speed ramp, then whip to Karna",
+   "lens_mm": 50,
+   "camera_move": "speed ramp, whip pan",
+   "action": "Karna's arrow strikes Arjuna's chest; he reels and Gandiva drops from his hand; Karna leaps down again to drag up his wheel, and fails.",
+   "frame": "Arjuna frame left, the gold streak hitting his cuirass in an impact frame (no wound), his fingers opening, Gandiva falling; whip to Karna jumping down to his wheel frame right.",
+   "motion": [
+    "0-5s: impact frame on the cuirass",
+    "5-11s: his grip loosens; Gandiva falls",
+    "11-16s: Karna leaps down and heaves; the wheel will not come"
+   ],
+   "sound": "Thunder crack, the bow clattering on the car floor, a strained roar.",
+   "grade": "S",
+   "route": "3d",
+   "route_note": "Combat: 3D; the hit is an impact card on the armour, no wound (bible).",
+   "matched_ue5_world": "/Game/Kurukshetra/L_Kurukshetra",
+   "assets": {
+    "built": [
+     "CAST-arjuna_bare",
+     "CAST-karna",
+     "SM_krk_great_bow",
+     "FX-impact_card"
+    ],
+    "mixamo": [
+     "MX-Pro_Longbow_Pack_zip_standing_react_smal"
+    ],
+    "freesound": [
+     "FS-151201",
+     "FS-718749"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "12036-12053",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E21-14-01",
+   "scene": "sc14",
+   "dur": 18,
+   "chars": [
+    "@krishna",
+    "@arjuna_bare"
+   ],
+   "beat": "setup",
+   "shot_type": "two_shot",
+   "panel": "before_he_mounts",
+   "camera": "Two-shot on Arjuna's car, 50mm, slow push-in",
+   "lens_mm": 50,
+   "camera_move": "slow push-in",
+   "action": "Arjuna, recovering, takes up the shaft called Anjalika; Krishna tells him to strike before Karna gets back on his car.",
+   "frame": "Krishna at the reins frame left of centre, turned back; Arjuna rising behind him, picking up Gandiva and drawing one plain heavy shaft from the quiver.",
+   "motion": [
+    "0-6s: Arjuna rises",
+    "6-12s: he draws the Anjalika",
+    "12-18s: Krishna speaks"
+   ],
+   "sound": "Breath; the wind; the drone rising.",
+   "dialogue": [
+    {
+     "who": "@krishna",
+     "line": "Cut off the head of this enemy of yours before he gets back upon his car.",
+     "lang": "hi",
+     "lines": "12055-12057"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Kurukshetra/L_Kurukshetra",
+   "assets": {
+    "built": [
+     "CAST-krishna",
+     "CAST-arjuna_bare",
+     "SM_krk_great_bow"
+    ],
+    "mixamo": [
+     "MX-Pro_Longbow_Pack_zip_standing_equip_bow"
+    ],
+    "freesound": [
+     "FS-473854",
+     "FS-726317"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "12053-12057",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E21-14-02",
+   "scene": "sc14",
+   "dur": 16,
+   "chars": [],
+   "beat": "twist",
+   "shot_type": "wide_action",
+   "panel": "banner_falls",
+   "camera": "Wide, 35mm, slow tilt down (teaser A18)",
+   "lens_mm": 35,
+   "camera_move": "tilt down",
+   "action": "A razor-headed arrow cuts Karna's gold elephant-rope standard and it falls across the sun; the Kaurava hearts fall with it.",
+   "frame": "Teaser A18: the tall gold standard with the elephant's-rope device, pearls and gems, sliding down across the sun disc; colour drains on the cut.",
+   "motion": [
+    "0-5s: the arrow hits the staff",
+    "5-11s: the standard topples across the sun",
+    "11-16s: the Kaurava ranks gasp"
+   ],
+   "sound": "A snap, then a huge gasp from the Kaurava army.",
+   "grade": "B",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Kurukshetra/L_Kurukshetra",
+   "assets": {
+    "built": [
+     "SM_krk_rank_chariot",
+     "FX-arrow_streak"
+    ],
+    "planned": [
+     "PLAN-067"
+    ],
+    "freesound": [
+     "FS-725700",
+     "FS-718749"
+    ]
+   },
+   "teaser_ref": [
+    "A18"
+   ],
+   "ref": "episodes/ep01_arjuna_vs_karna/shots.json#A18",
+   "canon": {
+    "lines": "12058-12075",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E21-14-03",
+   "scene": "sc14",
+   "dur": 20,
+   "chars": [
+    "@arjuna_bare"
+   ],
+   "beat": "setup",
+   "shot_type": "sacred",
+   "panel": "truth_vow_draw",
+   "camera": "Wide to extreme close-up, one continuous push, 24mm to 135mm feel (teaser A19)",
+   "lens_mm": 50,
+   "camera_move": "continuous push-in",
+   "action": "Arjuna draws the Anjalika; the universe shakes and the Rishis cry 'Peace be to the universe!'; he speaks his truth-vow and rings of lightning ripple out from Gandiva.",
+   "frame": "Teaser A19: from wide on the ring into his eyes along the arrow, rings of white-blue lightning pulsing from the bow; the sky trembling.",
+   "motion": [
+    "0-7s: the push begins on the draw",
+    "7-13s: the Rishis' cry (OFF)",
+    "13-20s: the vow, close on his eyes"
+   ],
+   "sound": "Everything silent except a rising tone and the far cry of the Rishis.",
+   "dialogue": [
+    {
+     "who": "@rishis",
+     "line": "Peace be to the universe!",
+     "lang": "hi",
+     "lines": "12094"
+    },
+    {
+     "who": "@arjuna_bare",
+     "line": "If I have ever practised austerities and gratified my superiors, let this shaft slay my enemy Karna, by that Truth.",
+     "lang": "hi",
+     "lines": "12097-12101"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Kurukshetra/L_Kurukshetra",
+   "assets": {
+    "built": [
+     "CAST-arjuna_bare",
+     "FX-lightning_wrap",
+     "FX-sacred_ring"
+    ],
+    "freesound": [
+     "FS-553453",
+     "FS-473854"
+    ]
+   },
+   "teaser_ref": [
+    "A19"
+   ],
+   "ref": "episodes/ep01_arjuna_vs_karna/shots.json#A19",
+   "canon": {
+    "lines": "12078-12107",
+    "verdict": "canon"
+   },
+   "note": "@rishis is a group voice (OFF), not a cast tag to build."
+  },
+  {
+   "id": "E21-14-04",
+   "scene": "sc14",
+   "dur": 14,
+   "chars": [
+    "@karna"
+   ],
+   "beat": "climax",
+   "shot_type": "action",
+   "panel": "the_sun_goes_dark",
+   "camera": "Impact frames, then a locked wide silhouette (teaser A20)",
+   "lens_mm": 24,
+   "camera_move": "locked off",
+   "action": "The Anjalika flies; Karna's silhouette stands against the sun as the sun goes dark.",
+   "frame": "Teaser A20: two flat impact frames (white, blue), then Karna as a black silhouette by his tilted car against the huge sun disc, which dims to deep red and black.",
+   "motion": [
+    "0-5s: impact frames",
+    "5-9s: silhouette against the sun",
+    "9-14s: the sun goes dark"
+   ],
+   "sound": "A single thunder crack, then nothing.",
+   "grade": "A",
+   "route": "3d",
+   "route_note": "No gore: no wound, no head; silhouette and light only (bible).",
+   "matched_ue5_world": "/Game/Kurukshetra/L_Kurukshetra",
+   "assets": {
+    "built": [
+     "CAST-karna",
+     "FX-impact_card",
+     "FX-flash"
+    ],
+    "polyhaven": [
+     "PO-plains_sunset"
+    ],
+    "freesound": [
+     "FS-151201"
+    ]
+   },
+   "teaser_ref": [
+    "A20"
+   ],
+   "ref": "episodes/ep01_arjuna_vs_karna/shots.json#A20",
+   "canon": {
+    "lines": "12108-12125",
+    "verdict": "dramatised"
+   }
+  },
+  {
+   "id": "E21-14-05",
+   "scene": "sc14",
+   "dur": 16,
+   "chars": [],
+   "beat": "reaction",
+   "shot_type": "sky",
+   "panel": "light_into_the_sun",
+   "camera": "Wide, 24mm, crane up (teaser A21)",
+   "lens_mm": 24,
+   "camera_move": "crane up",
+   "action": "From where Karna fell a column of light rises through the sky and enters the sun.",
+   "frame": "Teaser A21: from the ring, a pale gold column of light rising slowly from behind the tilted car, through the darkened sky into the red sun disc.",
+   "motion": [
+    "0-5s: the light rises",
+    "5-11s: crane up with it",
+    "11-16s: it enters the sun"
+   ],
+   "sound": "A low choir, wind.",
+   "grade": "A",
+   "route": "ai",
+   "route_note": "Teaser pick kept (A21 ai): sky and light, the column of light rising into the sun, from our locked key frame. No hero on screen.",
+   "matched_ue5_world": "/Game/Kurukshetra/L_Kurukshetra",
+   "assets": {
+    "built": [
+     "FX-sacred_ring",
+     "FX-sun_fire"
+    ],
+    "polyhaven": [
+     "PO-plains_sunset"
+    ],
+    "freesound": [
+     "FS-553453",
+     "FS-726317"
+    ]
+   },
+   "teaser_ref": [
+    "A21"
+   ],
+   "ref": "episodes/ep01_arjuna_vs_karna/shots.json#A21",
+   "canon": {
+    "lines": "12130-12133",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E21-14-06",
+   "scene": "sc14",
+   "dur": 16,
+   "chars": [
+    "@arjuna_bare",
+    "@krishna"
+   ],
+   "beat": "resolution",
+   "shot_type": "medium",
+   "panel": "no_celebration",
+   "camera": "Medium wide, 50mm, locked off, hold the final pose (teaser A22)",
+   "lens_mm": 50,
+   "camera_move": "locked off",
+   "action": "Arjuna lowers Gandiva and does not celebrate; Krishna watches the light. A conch sounds far away.",
+   "frame": "Teaser A22: Arjuna bare-headed frame left of centre lowering Gandiva, Krishna at the reins beside him looking up at the light; the orange sky; far behind, tiny figures of the Pandava host waving cloths.",
+   "motion": [
+    "0-5s: the bow lowers",
+    "5-11s: Krishna's eyes follow the light",
+    "11-16s: hold"
+   ],
+   "sound": "One conch, far away. Music out.",
+   "grade": "C",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Kurukshetra/L_Kurukshetra",
+   "assets": {
+    "built": [
+     "CAST-arjuna_bare",
+     "CAST-krishna",
+     "SM_krk_conch"
+    ],
+    "planned": [
+     "PLAN-069"
+    ],
+    "freesound": [
+     "FS-78974"
+    ]
+   },
+   "teaser_ref": [
+    "A22"
+   ],
+   "ref": "episodes/ep01_arjuna_vs_karna/shots.json#A22",
+   "canon": {
+    "lines": "12133-12136",
+    "verdict": "changed"
+   },
+   "note": "Changed on purpose (sai, 2026-11-26): Ganguli has Krishna and Arjuna blow their conchs 'filled with delight'. The canon conch blast comes in sc15-04 (12545-12556)."
+  },
+  {
+   "id": "E21-15-01",
+   "scene": "sc15",
+   "dur": 16,
+   "chars": [
+    "@shalya"
+   ],
+   "beat": "transition",
+   "shot_type": "medium",
+   "panel": "bare_car_leaves",
+   "camera": "Medium wide, 35mm, from behind, slow track",
+   "lens_mm": 35,
+   "camera_move": "slow track",
+   "action": "Shalya drives away on the car with no standard; beside the tilted wheel, Karna lies as a dark shape that still glows like heated gold.",
+   "frame": "From behind Shalya: his grey head and the reins frame centre, the car frame bare of its standard; far frame left, low on the red earth, a still figure in gold armour, seen only as a gold glow and silhouette (no wound, no head shown).",
+   "motion": [
+    "0-5s: Shalya flicks the reins",
+    "5-11s: the car rolls away right",
+    "11-16s: the gold glow remains behind"
+   ],
+   "sound": "Wheels, a slow single drum, wind; far Pandava conchs and shouts.",
+   "grade": "A",
+   "route": "3d",
+   "route_note": "No gore: Karna is a far silhouette and a gold glow only.",
+   "matched_ue5_world": "/Game/Kurukshetra/L_Kurukshetra",
+   "assets": {
+    "built": [
+     "CAST-shalya",
+     "SM_krk_rank_chariot",
+     "SM_krk_horse_team_dark"
+    ],
+    "freesound": [
+     "FS-480042",
+     "FS-726317"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "12150-12152, 12481-12494",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E21-15-02",
+   "scene": "sc15",
+   "dur": 20,
+   "chars": [
+    "@shalya",
+    "@duryodhana"
+   ],
+   "beat": "resolution",
+   "shot_type": "over_shoulder",
+   "panel": "shalya_report",
+   "camera": "Over-the-shoulder from behind Shalya onto Duryodhana, 50mm, locked off",
+   "lens_mm": 50,
+   "camera_move": "locked off",
+   "action": "Shalya reports to Duryodhana: never was there a battle like this; Destiny favours the Pandavas; do not grieve.",
+   "frame": "Shalya's back and turban frame left foreground; Duryodhana frame right on his car, eyes full of tears, the red-gold crown dull in the failing light.",
+   "motion": [
+    "0-7s: Shalya speaks",
+    "7-13s: Duryodhana's face breaks",
+    "13-20s: he sighs and looks away"
+   ],
+   "sound": "Shalya's voice tired; far fleeing army; no music.",
+   "dialogue": [
+    {
+     "who": "@shalya",
+     "line": "Never before has a battle been fought like that between Karna and Arjuna today.",
+     "lang": "hi",
+     "lines": "12198-12200"
+    },
+    {
+     "who": "@shalya",
+     "line": "This is Destiny. Comfort yourself. Success cannot always be won.",
+     "lang": "hi",
+     "lines": "12208-12210"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Kurukshetra/L_Kurukshetra",
+   "assets": {
+    "built": [
+     "CAST-shalya",
+     "CAST-duryodhana",
+     "SM_krk_duryodhana_chariot"
+    ],
+    "freesound": [
+     "FS-725700",
+     "FS-473854"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "12193-12212",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E21-15-03",
+   "scene": "sc15",
+   "dur": 14,
+   "chars": [
+    "@duryodhana"
+   ],
+   "beat": "reaction",
+   "shot_type": "hero_closeup",
+   "panel": "karna_oh_karna",
+   "camera": "Close-up, 85mm, slow push-in",
+   "lens_mm": 85,
+   "camera_move": "slow push-in",
+   "action": "Duryodhana weeps for his friend: Karna! Oh Karna!",
+   "frame": "Duryodhana close, frame right, tears in the heavy-lidded eyes, chin finally down; sunset on one side of his face, blue on the other.",
+   "motion": [
+    "0-7s: the tears come",
+    "7-14s: he calls the name twice"
+   ],
+   "sound": "His voice cracking; the wind.",
+   "dialogue": [
+    {
+     "who": "@duryodhana",
+     "line": "Karna! Oh Karna!",
+     "lang": "hi",
+     "lines": "12452-12453"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Kurukshetra/L_Kurukshetra",
+   "assets": {
+    "built": [
+     "CAST-duryodhana"
+    ],
+    "freesound": [
+     "FS-726317"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "12450-12453",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E21-15-04",
+   "scene": "sc15",
+   "dur": 20,
+   "chars": [],
+   "beat": "resolution",
+   "shot_type": "establishing_wide",
+   "panel": "the_sun_sets_pale",
+   "camera": "Extreme wide, 24mm, slow pull back",
+   "lens_mm": 24,
+   "camera_move": "slow pull back",
+   "action": "The sun sets with a pale hue; the rivers stand still; the Kaurava host turns back to camp, looking back at Arjuna's blazing ape banner; Krishna's and Arjuna's conchs sound across the field.",
+   "frame": "Painted wide at last light: the plain strewn with broken cars and fallen standards, a long dark line of the Kaurava host withdrawing frame right, the ape banner a small bright point frame left, a pale washed-out sun on the horizon, a slanting fiery planet in the sky.",
+   "motion": [
+    "0-7s: the host withdraws right",
+    "7-13s: the far banner blazes",
+    "13-20s: the conchs sound; pull back to the whole field"
+   ],
+   "sound": "Panchajanya and Devadatta together, far but full (the canon conch, 12550-12556); wind; low drone.",
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Establishing wide and crowd: drive from our L_Kurukshetra layout render at dusk (depth + first frame) with instanced PLAN-067 ranks; the ape banner and wrecks are 3D layers. No faces.",
+   "matched_ue5_world": "/Game/Kurukshetra/L_Kurukshetra",
+   "assets": {
+    "built": [
+     "SM_krk_chariot_wreck",
+     "SM_krk_ape_banner",
+     "SM_krk_kaurava_soldier"
+    ],
+    "planned": [
+     "PLAN-066",
+     "PLAN-067"
+    ],
+    "polyhaven": [
+     "PO-qwantani_dusk_2"
+    ],
+    "freesound": [
+     "FS-78974",
+     "FS-711106"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "12454-12456, 12515-12517, 12546-12556",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E21-15-05",
+   "scene": "sc15",
+   "dur": 20,
+   "chars": [],
+   "beat": "resolution",
+   "shot_type": "sky",
+   "panel": "i_give",
+   "camera": "Wide, 24mm, locked symmetrical frame; the last light",
+   "lens_mm": 24,
+   "camera_move": "locked off",
+   "action": "Over the darkened sky the narrator's epitaph: asked by suitors, he always said 'I give', never 'I have not'.",
+   "frame": "Locked symmetrical sky: the last thin gold line of the set sun on the horizon, a single faint column of light already gone, the first stars; the field below in blue shadow. Hold to black.",
+   "motion": [
+    "0-7s: the gold line thins",
+    "7-13s: the first stars",
+    "13-20s: fade to black on the last word"
+   ],
+   "sound": "Sanjaya's voice OFF, slow; one bell; silence.",
+   "dialogue": [
+    {
+     "who": "@sanjaya",
+     "line": "Solicited by suitors, he always said 'I give', but never the words 'I have not'.",
+     "lang": "hi",
+     "lines": "12506-12507"
+    }
+   ],
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Sky plate from our locked dusk key frame; nothing 3D on top except the horizon matte. No hero on screen.",
+   "matched_ue5_world": "/Game/Kurukshetra/L_Kurukshetra",
+   "assets": {
+    "polyhaven": [
+     "PO-qwantani_dusk_2"
+    ],
+    "freesound": [
+     "FS-671260",
+     "FS-473854"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "12505-12508",
+    "verdict": "canon"
+   }
+  }
+ ]
+}

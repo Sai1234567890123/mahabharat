@@ -1,0 +1,391 @@
+"""Agent 2 helpers: extra poses, greyblock city, shatter spikes, fire ribbons, fractured ring, cliff wall."""
+import math
+import random
+
+import bpy
+from mathutils import Vector, Matrix
+
+import kit as k
+
+
+# ------------------------------------------------------------------------------------------------------------ poses
+def _p_mace_slam(h):
+    """heavy follow-through of a two-handed overhead mace slam: low wide stance, both fists driven down in front"""
+    from moves import arm
+    h.move("torso", (0, -0.12, -0.38))
+    h.move("foot_ik.L", (0.28, -0.25, 0)); h.move("foot_ik.R", (-0.28, 0.25, 0))
+    h.turn("chest", "X", 22, keep=True)
+    arm(h, "L", (0.25, -0.6, -0.75), (-0.25, -0.75, -0.6), (-0.3, -0.6, -0.7))
+    arm(h, "R", (0.25, -0.6, -0.75), (-0.25, -0.75, -0.6), (-0.3, -0.6, -0.7))
+    h.fingers("L", 85); h.fingers("R", 85)
+    h.turn("head", "X", -10)
+
+
+def _p_mace_lift(h):
+    """held peak anticipation at the apex of a heavy lift: both fists high over the head"""
+    from moves import arm
+    h.move("torso", (0, 0.05, -0.2))
+    h.move("foot_ik.L", (0.25, -0.2, 0)); h.move("foot_ik.R", (-0.25, 0.2, 0))
+    h.turn("chest", "X", -12, keep=True)
+    arm(h, "L", (0.3, 0.1, 0.95), (-0.3, 0.3, 0.9), (-0.3, 0.4, 0.85))
+    arm(h, "R", (0.3, 0.1, 0.95), (-0.3, 0.3, 0.9), (-0.3, 0.4, 0.85))
+    h.fingers("L", 85); h.fingers("R", 85)
+    h.turn("head", "X", -12)
+
+
+def _p_crouch_roar(h):
+    """predatory deep crouch over a fallen foe: knees wide, chest forward, arms flared low and out, chin up roaring"""
+    from moves import arm
+    h.move("torso", (0, -0.15, -0.55))
+    h.move("foot_ik.L", (0.3, -0.1, 0)); h.move("foot_ik.R", (-0.3, 0.15, 0))
+    h.turn("chest", "X", 30, keep=True)
+    arm(h, "L", (0.8, -0.4, -0.45), (0.6, -0.6, -0.5), (0.5, -0.6, -0.6))
+    arm(h, "R", (0.8, -0.3, -0.5), (0.5, -0.7, -0.5), (0.4, -0.7, -0.6))
+    h.fingers("L", 40, spread=15); h.fingers("R", 40, spread=15)
+    h.turn("head", "X", -28)
+    try:
+        h.keys({"jaw_open": 1.0, "mouth_wide": 0.6})
+    except Exception:
+        pass
+
+
+def _p_slash_up(h):
+    """diagonal ascending slash follow-through: blade hand flung high to his left, body twisted"""
+    from moves import arm
+    h.move("torso", (0, 0, -0.15))
+    h.move("foot_ik.L", (0.3, -0.3, 0)); h.move("foot_ik.R", (-0.25, 0.3, 0))
+    h.turn("chest", "Z", 25, keep=True)
+    arm(h, "R", (-0.2, -0.6, 0.75), (-0.5, -0.4, 0.75), (-0.5, -0.3, 0.8))
+    arm(h, "L", (0.7, 0.3, -0.5), (0.6, 0.2, -0.7), (0.5, 0.2, -0.8))
+    h.fingers("R", 85); h.fingers("L", 10, spread=10)
+    h.turn("head", "X", -8)
+
+
+def _p_slide_drag(h):
+    """sliding down a cliff face: one arm high dragging a blade into the rock, legs braced against the wall"""
+    from moves import arm
+    h.move("torso", (0, 0.1, -0.35))
+    h.move("foot_ik.L", (0.3, -0.35, 0.25)); h.move("foot_ik.R", (-0.2, -0.2, 0.0))
+    h.turn("chest", "X", -10, keep=True)
+    arm(h, "R", (-0.3, 0.5, 0.8), (-0.3, 0.6, 0.75), (-0.2, 0.7, 0.7))
+    arm(h, "L", (0.8, -0.3, -0.3), (0.8, -0.4, -0.2), (0.8, -0.4, -0.1))
+    h.fingers("R", 85); h.fingers("L", 30, spread=15)
+
+
+def _p_calm_stance(h):
+    """rock-steady earth stance: feet wide, fists low at the hips, chin level"""
+    from moves import arm
+    h.move("torso", (0, 0, -0.12))
+    h.move("foot_ik.L", (0.25, 0, 0)); h.move("foot_ik.R", (-0.25, 0, 0))
+    arm(h, "L", (0.35, 0.0, -0.95), (0.1, -0.5, -0.8), (0.0, -0.6, -0.7))
+    arm(h, "R", (0.35, 0.0, -0.95), (0.1, -0.5, -0.8), (0.0, -0.6, -0.7))
+    h.fingers("L", 85); h.fingers("R", 85)
+
+
+for _f in (_p_mace_slam, _p_mace_lift, _p_crouch_roar, _p_slash_up, _p_slide_drag, _p_calm_stance):
+    k.POSES[_f.__name__[3:]] = _f
+
+
+def hand_pos(h, side="R"):
+    bpy.context.view_layer.update()
+    pb = h.pb[f"hand_fk.{side}"]
+    M = h.rig.matrix_world @ pb.matrix
+    return M.translation.copy(), (M.to_3x3().col[1]).normalized()
+
+
+def place_along(obj, p0, p1):
+    """orient an object whose length runs along local +Y so it spans p0 -> p1 (origin at p0)"""
+    p0, p1 = Vector(p0), Vector(p1)
+    obj.location = p0
+    obj.rotation_euler = (p1 - p0).to_track_quat("Y", "Z").to_euler()
+    return obj
+
+
+def mace(p0, p1, m=None, head_m=None, name="mace"):
+    """a simple gada: shaft from p0 (grip) to p1 with a fluted ball head at p1"""
+    p0, p1 = Vector(p0), Vector(p1)
+    L = (p1 - p0).length
+    sh = k.cyl(name + "_shaft", 0.035, L, (0, 0, 0), m, seg=10)
+    hd = k.sphere(name + "_head", 0.22, (0, 0, L), head_m or m, seg=16, scale=(1, 1, 1.25))
+    ribs = [k.torus(name + f"_rib{i}", 0.2, 0.025, (0, 0, L + (i - 1) * 0.1), head_m or m, seg=24, minor=6) for i in range(3)]
+    sp = k.cyl(name + "_spike", 0.05, 0.18, (0, 0, L + 0.25), head_m or m, seg=8, r2=0.0)
+    o = k.join([sh, hd, sp] + ribs, name)
+    o.location = p0
+    o.rotation_euler = (p1 - p0).to_track_quat("Z", "Y").to_euler()
+    return o
+
+
+# ------------------------------------------------------------------------------------------------------------ sets
+def greyblock_city(center=(0, 40), extent=(60, 25), n=120, h=(8, 40), seed=1, grey=(0.42, 0.42, 0.43), name="city",
+                   avoid=(), windows=True):
+    """matte grey pre-vis city blocks (viewport playblast look) with faint window-band stripes"""
+    m = k.mat_noise(name + "_m", grey, tuple(c * 0.8 for c in grey), scale=0.25, rough=0.9, bump=0.05)
+    if windows:
+        nt = m.node_tree
+        b = nt.nodes["Principled BSDF"]
+        tc = nt.nodes.new("ShaderNodeTexCoord")
+        wave = nt.nodes.new("ShaderNodeTexWave"); wave.wave_type = "BANDS"; wave.bands_direction = "Z"
+        wave.inputs["Scale"].default_value = 0.6; wave.wave_profile = "SAW"
+        nt.links.new(tc.outputs["Object"], wave.inputs["Vector"])
+        mr = nt.nodes.new("ShaderNodeMapRange"); mr.inputs["From Min"].default_value = 0.55; mr.inputs["From Max"].default_value = 0.6
+        nt.links.new(wave.outputs["Fac"], mr.inputs["Value"])
+        mix = nt.nodes.new("ShaderNodeMix"); mix.data_type = "RGBA"
+        mix.inputs["A"].default_value = (*grey, 1); mix.inputs["B"].default_value = (*[c * 0.55 for c in grey], 1)
+        nt.links.new(mr.outputs["Result"], mix.inputs["Factor"])
+        nt.links.new(mix.outputs["Result"], b.inputs["Base Color"])
+    return k.city_blocks(center, extent, n=n, h=h, m=m, seed=seed, avoid=avoid, name=name)
+
+
+def spikes(center, n=24, r=(1.0, 6.0), length=(1.5, 4.5), thick=(0.15, 0.5), m=None, seed=0, name="spikes",
+           tilt=(25, 60), skip=None):
+    """jagged low-poly earth-shatter spikes bursting radially out of the ground around center"""
+    rnd = random.Random(seed)
+    c = Vector(center)
+    P = []
+    for i in range(n):
+        a = 2 * math.pi * i / n + rnd.uniform(-0.2, 0.2)
+        rr = rnd.uniform(*r)
+        L = rnd.uniform(*length)
+        if skip and skip[0] <= math.degrees(a) % 360 <= skip[1]:
+            continue
+        th = rnd.uniform(*thick)
+        o = k.cyl(f"{name}{i}", th, L, (0, 0, 0), m, seg=rnd.choice((3, 4, 5)), r2=0.0, smooth=False)
+        out = Vector((math.cos(a), math.sin(a), 0))
+        tl = math.radians(rnd.uniform(*tilt))
+        d = (out * math.sin(tl) + Vector((0, 0, math.cos(tl)))).normalized()
+        o.location = c + out * rr + Vector((0, 0, -0.3))
+        o.rotation_euler = d.to_track_quat("Z", "Y").to_euler()
+        o.rotation_euler.rotate_axis("Z", rnd.uniform(0, 6))
+        P.append(o)
+    return k.join(P, name)
+
+
+def slabs(center, n=14, r=(0.5, 5.0), size=(0.6, 2.2), m=None, seed=0, name="slabs"):
+    """broken ground plates tipped up around an impact point"""
+    rnd = random.Random(seed)
+    c = Vector(center)
+    P = []
+    for i in range(n):
+        a = rnd.uniform(0, 2 * math.pi); rr = rnd.uniform(*r)
+        s = rnd.uniform(*size)
+        o = k.box(f"{name}{i}", (s, s * rnd.uniform(0.5, 1.0), 0.18), (0, 0, 0), m)
+        o.location = c + Vector((math.cos(a) * rr, math.sin(a) * rr, 0.1))
+        o.rotation_euler = (math.radians(rnd.uniform(-35, 35)), math.radians(rnd.uniform(-35, 35)), a)
+        P.append(o)
+    return k.join(P, name)
+
+
+def radial_lines(center, n=16, r0=0.5, r1=8.0, width=0.08, m=None, z=0.02, seed=0, name="cracks"):
+    """flat 2D-style shatter lines radiating on the ground"""
+    rnd = random.Random(seed)
+    c = Vector(center)
+    P = []
+    for i in range(n):
+        a = 2 * math.pi * i / n + rnd.uniform(-0.15, 0.15)
+        pts = []
+        for j in range(5):
+            t = j / 4
+            rr = r0 + (r1 * rnd.uniform(0.6, 1.0) - r0) * t
+            aa = a + rnd.uniform(-0.08, 0.08)
+            pts.append(c + Vector((math.cos(aa) * rr, math.sin(aa) * rr, z)))
+        P.append(k.ribbon(f"{name}{i}", pts, [width * 1.5, width, width * 0.7, width * 0.4, 0.0], m))
+    o = k.join(P, name)
+    o.visible_shadow = False
+    return o
+
+
+def airborne(kind, loc, rot_deg, scale=1.0, m=None):
+    """a kit soldier flung into the air (tumbling)"""
+    r = k.kit(kind, loc, 0, scale, m)
+    r.rotation_euler = tuple(math.radians(a) for a in rot_deg)
+    return r
+
+
+def flame_ribbon(points, width, layers=((1.0, 0.98, 0.85, 40, 0.35), (1.0, 0.75, 0.15, 18, 0.7), (1.0, 0.35, 0.05, 8, 1.0)),
+                 name="flame", up=(0, 1, 0)):
+    """3-tier fire arc: white core, yellow, orange outer (each layer: r,g,b, strength, width scale)"""
+    out = []
+    n = len(points)
+    for i, (r, g, b, s, ws) in enumerate(layers):
+        ws_ = [width * ws * math.sin(math.pi * (j + 0.5) / n) ** 0.6 + 0.002 for j in range(n)]
+        pts = [Vector(p) + Vector(up) * (0.003 * i) for p in points]
+        m = k.glow_falloff(f"{name}_m{i}", (r, g, b), s, 0.8 if i == 0 else 1.4)
+        o = k.ribbon(f"{name}{i}", pts, ws_, m, up=up)
+        o.visible_shadow = False
+        out.append(o)
+    return out
+
+
+def arc_points(center, radius, a0, a1, n=28, plane="XZ", wobble=0.0, seed=0, spiral=0.0):
+    rnd = random.Random(seed)
+    c = Vector(center)
+    P = []
+    for i in range(n + 1):
+        t = i / n
+        a = math.radians(a0 + (a1 - a0) * t)
+        rr = radius * (1 + spiral * t) + rnd.uniform(-wobble, wobble)
+        if plane == "XZ":
+            P.append(c + Vector((math.cos(a) * rr, 0, math.sin(a) * rr)))
+        else:
+            P.append(c + Vector((math.cos(a) * rr, math.sin(a) * rr, 0)))
+    return P
+
+
+def embers(center, spread, n=300, color=(1.0, 0.55, 0.12), strength=25, seed=0, name="embers", streak=0.0, dirn=(0.3, 0, 1)):
+    """glowing ember specks, optionally stretched into streaks along dirn"""
+    if not streak:
+        return k.motes(center, spread, n=n, r=(0.01, 0.035), color=color, strength=strength, seed=seed, name=name)
+    rnd = random.Random(seed)
+    m = k.emission(name + "_m", color, strength)
+    P = []
+    d = Vector(dirn).normalized()
+    for i in range(n):
+        p = Vector(center) + Vector([rnd.uniform(-s, s) for s in spread])
+        L = streak * rnd.uniform(0.4, 1.0)
+        P.append(k.ribbon(f"{name}{i}", [p, p + d * L], [min(rnd.uniform(0.01, 0.03), L * 0.12), 0.0], m, up=(0, 1, 0)))
+    o = k.join(P, name)
+    o.visible_shadow = False
+    return o
+
+
+def fractured_ring(center, R=4.0, r=0.45, gaps=((70, 85), (200, 212), (300, 307)), m=None, face_to=None, seg=96,
+                   carve_m=None, name="torana"):
+    """monumental carved ring (circular torana) with broken gaps and a few displaced chunks"""
+    c = Vector(center)
+    P = []
+    spans = []
+    edges = sorted(gaps)
+    start = edges[-1][1] - 360
+    for g0, g1 in edges:
+        spans.append((start, g0)); start = g1
+    for si, (a0, a1) in enumerate(spans):
+        steps = max(3, int((a1 - a0) / 360 * seg))
+        bm_pts = []
+        for i in range(steps + 1):
+            a = math.radians(a0 + (a1 - a0) * i / steps)
+            bm_pts.append(Vector((math.cos(a) * R, 0, math.sin(a) * R)))
+        for i in range(steps):
+            p, q = bm_pts[i], bm_pts[i + 1]
+            mid = (p + q) / 2
+            seglen = (q - p).length
+            b = k.box(f"{name}_s{si}_{i}", (r * 1.4, r * 1.1, seglen * 1.04), (0, 0, 0), m)
+            b.location = mid
+            b.rotation_euler = (q - p).to_track_quat("Z", "Y").to_euler()
+            P.append(b)
+            if i % 3 == 0:   # carved boss on the outer rim
+                bo = k.sphere(f"{name}_b{si}_{i}", r * 0.35, mid * (1 + r * 0.9 / R), carve_m or m, seg=8)
+                P.append(bo)
+    rnd = random.Random(3)
+    for g0, g1 in gaps:   # fallen chunks near each gap
+        a = math.radians((g0 + g1) / 2)
+        ch = k.box(name + f"_chunk{g0}", (r * 1.2, r, r * 1.6), (math.cos(a) * R * 1.12, rnd.uniform(-0.6, 0.6), math.sin(a) * R * 1.12 - 0.6), m,
+                   rot=(rnd.uniform(-40, 40), rnd.uniform(-40, 40), rnd.uniform(0, 90)))
+        P.append(ch)
+    o = k.join(P, name)
+    o.location = c
+    if face_to is not None:
+        d = Vector(face_to) - c
+        d.z = 0
+        o.rotation_euler = (0, 0, math.atan2(d.x, -d.y) if d.length > 0 else 0)
+    return o
+
+
+def cliff_wall(loc, size=(30, 6, 60), m=None, seed=0, name="cliff", strength=2.5, noise=3.0):
+    """sheer craggy rock face: subdivided box with cloud displacement"""
+    o = k.box(name, size, loc, m)
+    sub = o.modifiers.new("sub0", "SUBSURF"); sub.subdivision_type = "SIMPLE"; sub.levels = sub.render_levels = 5
+    tex = bpy.data.textures.new(name + "_disp", "CLOUDS"); tex.noise_scale = noise; tex.noise_depth = 4
+    d = o.modifiers.new("disp", "DISPLACE"); d.texture = tex; d.strength = strength
+    return o
+
+
+def speed_lines(center, n=40, spread=(6, 6), length=(3, 8), dirn=(0, 0, 1), color=(1, 1, 1), strength=4, seed=0, name="speed"):
+    rnd = random.Random(seed)
+    m = k.glow_falloff(name + "_m", color, strength, 1.5)
+    d = Vector(dirn).normalized()
+    P = []
+    for i in range(n):
+        p = Vector(center) + Vector((rnd.uniform(-spread[0], spread[0]), rnd.uniform(-spread[1], spread[1]), rnd.uniform(-spread[0], spread[0])))
+        L = rnd.uniform(*length)
+        P.append(k.ribbon(f"{name}{i}", [p, p + d * L], [rnd.uniform(0.01, 0.04), 0.0], m, up=(0, 1, 0)))
+    o = k.join(P, name)
+    o.visible_shadow = False
+    return o
+
+
+def bezier(p0, p1, p2, n=28, through=True):
+    """quadratic curve p0 -> p2; through=True makes it pass through p1 at t=0.5"""
+    p0, p1, p2 = Vector(p0), Vector(p1), Vector(p2)
+    c = 2 * p1 - (p0 + p2) / 2 if through else p1
+    return [(1 - t) ** 2 * p0 + 2 * (1 - t) * t * c + t * t * p2 for t in [i / n for i in range(n + 1)]]
+
+
+def jitter(pts, amp, seed=0, axis=(0, 0, 1), offset=0.0):
+    rnd = random.Random(seed)
+    ax = Vector(axis)
+    return [Vector(p) + ax * (offset + rnd.uniform(-amp, amp)) for p in pts]
+
+
+def hold_sword(h, side="R", length=1.1, m=None, dirn=None, name="sword"):
+    """a sword in the hero's hand, blade continuing the forearm line (or along dirn)"""
+    bpy.context.view_layer.update()
+    pf = h.rig.matrix_world @ h.pb[f"forearm_fk.{side}"].matrix
+    ph = h.rig.matrix_world @ h.pb[f"hand_fk.{side}"].matrix
+    d = Vector(dirn).normalized() if dirn else (ph.translation - pf.translation).normalized()
+    grip = ph.translation + d * 0.08
+    s = k.sword((0, 0, 0), length, m, name=name)
+    s.location = grip
+    s.rotation_euler = d.to_track_quat("Z", "Y").to_euler()
+    return s, grip, grip + d * (length + 0.12)
+
+
+def solid_clouds(center, spread, n=14, r=(4, 9), c1=(0.25, 0.27, 0.32), c2=(0.4, 0.42, 0.47), seed=0, name="clouds",
+                 emit=0.6):
+    """cheap opaque storm-cloud masses (displaced flattened spheres, self-lit a little so they never go black)"""
+    rnd = random.Random(seed)
+    m = k.mat_noise(name + "_m", c1, c2, scale=0.08, rough=1.0, bump=0.2)
+    b = m.node_tree.nodes["Principled BSDF"]
+    b.inputs["Emission Color"].default_value = (*c1, 1)
+    b.inputs["Emission Strength"].default_value = emit
+    P = []
+    for i in range(n):
+        rr = rnd.uniform(*r)
+        c = Vector(center) + Vector([rnd.uniform(-s, s) for s in spread])
+        P.append(k.sphere(f"{name}{i}", 1.0, c, m, seg=16, scale=(rr * 1.6, rr * 0.6, rr * 0.55)))
+    o = k.join(P, name)
+    tex = bpy.data.textures.new(name + "_disp", "CLOUDS"); tex.noise_scale = r[1] * 0.35
+    d = o.modifiers.new("disp", "DISPLACE"); d.texture = tex; d.strength = r[1] * 0.3
+    sub = o.modifiers.new("sub", "SUBSURF"); sub.levels = sub.render_levels = 1
+    o.modifiers.move(1, 0)
+    o.visible_shadow = False
+    return o
+
+
+def ash_grade(nt, sat=0.15, lo=0.45, hi=0.75, cool=(0.82, 0.88, 1.0)):
+    """AST-0024-style selective grade appended to k.post()'s tree: drain everything that is not bright fire to cool
+    slate grey, keep the molten highlights at full colour (mask = warmth R-B ramped lo..hi)"""
+    out = next(n for n in nt.nodes if n.bl_idname == "NodeGroupOutput")
+    src = out.inputs[0].links[0].from_socket
+    hs = nt.nodes.new("CompositorNodeHueSat")
+    nt.links.new(src, hs.inputs["Image"])
+    hs.inputs["Saturation"].default_value = sat
+    tint = nt.nodes.new("ShaderNodeMix"); tint.data_type = "RGBA"; tint.blend_type = "MULTIPLY"
+    tint.inputs["Factor"].default_value = 1.0
+    nt.links.new(hs.outputs["Image"], tint.inputs["A"])
+    tint.inputs["B"].default_value = (*cool, 1)
+    try:                                     # mask = warmth (R - B): fire keeps colour, grey/blue sky drains
+        sep = nt.nodes.new("CompositorNodeSeparateColor")
+    except RuntimeError:
+        sep = nt.nodes.new("ShaderNodeSeparateColor")
+    nt.links.new(src, sep.inputs[0])
+    sub = nt.nodes.new("ShaderNodeMath"); sub.operation = "SUBTRACT"
+    nt.links.new(sep.outputs[0], sub.inputs[0]); nt.links.new(sep.outputs[2], sub.inputs[1])
+    mr = nt.nodes.new("ShaderNodeMapRange")
+    mr.inputs["From Min"].default_value = lo; mr.inputs["From Max"].default_value = hi
+    nt.links.new(sub.outputs[0], mr.inputs["Value"])
+    mix = nt.nodes.new("ShaderNodeMix"); mix.data_type = "RGBA"
+    nt.links.new(mr.outputs["Result"], mix.inputs["Factor"])
+    nt.links.new(tint.outputs["Result"], mix.inputs["A"])
+    nt.links.new(src, mix.inputs["B"])
+    nt.links.new(mix.outputs["Result"], out.inputs[0])
+    return nt

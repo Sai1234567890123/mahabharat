@@ -1,0 +1,110 @@
+"""Agent 3 helpers.
+
+similarity.sheet_cells assumes 9:16 cells, so landscape (16:9 source) contact sheets split into ~4 tall rows that
+each straddle 2-3 real frame rows. These helpers crop / score with an explicit row count instead (look only; crops go
+to /home/user/scratch/cells).
+
+    python3 specs/_agent3.py crop SHEET ROWS R C OUT
+    python3 specs/_agent3.py score OURS.png SHEET ROWS R C
+"""
+import math
+import sys
+
+
+def cells(sheet_path, rows, cols=10):
+    from PIL import Image
+    im = Image.open(sheet_path)
+    W, H = im.size
+    cw, ch = W / cols, H / rows
+    return {(r, c): im.crop((int(c * cw), int(r * ch), int((c + 1) * cw), int((r + 1) * ch)))
+            for r in range(rows) for c in range(cols)}
+
+
+def crop(sheet_path, rows, rc, out, height=480):
+    from PIL import Image
+    cell = cells(sheet_path, rows)[tuple(rc)]
+    w, h = cell.size
+    cell.resize((int(w * height / h), height), Image.LANCZOS).save(out)
+    return out
+
+
+def score(ours, sheet_path, rows, rc):
+    from PIL import Image
+    import similarity as s
+    o = Image.open(ours)
+    a = o.size[0] / o.size[1]
+    return s.compare(s.features(o, a), s.features(cells(sheet_path, rows)[tuple(rc)], a))
+
+
+def disc_fan(k, center, r, n, m, rot=(0, 0, 0), name="fan"):
+    """n thin flat discs laid as a ring of overlapping petals (mandala / plate stacks)"""
+    out = []
+    for i in range(n):
+        a = 2 * math.pi * i / n
+        out.append(k.disc(f"{name}{i}", r, (center[0] + math.cos(a) * r * 0.9, center[1] + math.sin(a) * r * 0.9,
+                                             center[2] + 0.002 * i), m, rot=rot, seg=32))
+    return out
+
+
+if __name__ == "__main__":
+    import pathlib
+    sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent.parent))
+    cmd = sys.argv[1]
+    if cmd == "crop":
+        print(crop(sys.argv[2], int(sys.argv[3]), (int(sys.argv[4]), int(sys.argv[5])), sys.argv[6]))
+    elif cmd == "score":
+        print(score(sys.argv[2], sys.argv[3], int(sys.argv[4]), (int(sys.argv[5]), int(sys.argv[6]))))
+
+
+def no_hero_subsurf():
+    """hero bodies carry a render-level-1 subsurf that pushes a 2-hero scene past ~8 GB at render (OOM next to other
+    agents); without it the same scene peaks ~1.4 GB. Fine for mid/wide shots."""
+    import bpy
+    for o in bpy.data.objects:
+        for md in getattr(o, "modifiers", []):
+            if md.type == "SUBSURF" and o.name.split("_")[0] in ("ARJUNA", "KARNA", "KRISHNA"):
+                md.render_levels = 0
+
+
+def score_rot(ours, sheet_path, rc, angle=90, cols=10):
+    """some portrait reel sheets hold landscape frames turned on their side: score against the cell turned upright"""
+    from PIL import Image
+    import similarity as s
+    o = Image.open(ours)
+    a = o.size[0] / o.size[1]
+    cell = dict(s.sheet_cells(Image.open(sheet_path), cols))[tuple(rc)].rotate(angle, expand=True)
+    return s.compare(s.features(o, a), s.features(cell, a))
+
+
+def pine(k, loc, h=14.0, r=2.6, bark=None, needle=None, snow=None, seed=0, name="pine", tiers=6):
+    """snowy conifer: tall trunk with stacked needle cones, each capped with a white snow cone"""
+    rnd = __import__("random").Random(seed)
+    x, y, z = loc
+    P = [k.cyl(name + "_trunk", 0.32 * h / 14, h, (0, 0, 0), bark, seg=10, r2=0.12 * h / 14)]
+    S = []
+    for i in range(tiers):
+        f = i / tiers
+        zz = h * (0.38 + 0.58 * f)
+        rr = r * (1 - 0.8 * f) * rnd.uniform(0.85, 1.1)
+        P.append(k.cyl(f"{name}_n{i}", rr, h * 0.16, (0, 0, zz), needle, seg=9, r2=rr * 0.15))
+        if snow is not None:
+            S.append(k.cyl(f"{name}_s{i}", rr * 0.85, h * 0.07, (0, 0, zz + h * 0.07), snow, seg=9, r2=rr * 0.12))
+    t = k.join(P + S, name)
+    t.location = loc
+    return t
+
+
+def boar(k, loc, face=0.0, m=None, s=1.0, name="boar"):
+    """dark charging boar from primitives (faces -Y before face)"""
+    P = [k.sphere(name + "_body", 0.55 * s, (0, 0, 0.75 * s), m, seg=14, scale=(0.75, 1.5, 0.85)),
+         k.sphere(name + "_hump", 0.45 * s, (0, -0.35 * s, 1.0 * s), m, seg=12, scale=(0.8, 1.1, 0.8)),
+         k.sphere(name + "_head", 0.32 * s, (0, -0.95 * s, 0.72 * s), m, seg=12, scale=(0.8, 1.3, 0.9)),
+         k.cyl(name + "_snout", 0.13 * s, 0.25 * s, (0, -1.25 * s, 0.62 * s), m, seg=8, rot=(80, 0, 0))]
+    for sx in (-1, 1):
+        for sy in (-0.45, 0.45):
+            P.append(k.cyl(f"{name}_leg{sx}{sy}", 0.08 * s, 0.5 * s, (sx * 0.22 * s, sy * s, 0.05 * s), m, seg=6,
+                           rot=(25 * (1 if sy < 0 else -1), 0, 0)))
+    b = k.join(P, name)
+    b.location = loc
+    b.rotation_euler = (0, 0, math.radians(face))
+    return b

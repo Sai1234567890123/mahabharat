@@ -4,16 +4,32 @@
 
 ## Regenerate
 
+Run from the repo root, in this order (the dashboard and the progress sheet read `qa_results.json`):
+
 ```
+python3 tools/studio_hub/run_qa.py                     # writes tools/studio_hub/qa_results.json and docs/QA_AUDIT_REPORT.md
 python3 tools/studio_hub/build_hub.py                  # writes tools/studio_hub/dashboard.html
+python3 tools/studio_hub/build_progress_sheet.py       # writes docs/MASTER_PROGRESS_SHEET.md
+```
+
+Checks and options:
+
+```
+python3 tools/studio_hub/run_qa.py --check             # exit 1 if qa_results.json or QA_AUDIT_REPORT.md would change
+python3 tools/studio_hub/run_qa.py --strict            # also exit 1 when any check fails
 python3 tools/studio_hub/build_hub.py --check          # exit 1 if the committed page is stale
-python3 tools/studio_hub/build_hub.py --repo PATH --out PATH [--no-git]
-python3 -m pytest tools/studio_hub/tests/test_build_hub.py -q
+python3 tools/studio_hub/build_hub.py [--repo PATH] [--out PATH] [--no-git]
+python3 tools/studio_hub/build_progress_sheet.py --check      # exit 1 if the sheet would change; writes nothing
+python3 tools/studio_hub/build_progress_sheet.py --stdout     # print the sheet; writes nothing
+python3 tools/studio_hub/build_progress_sheet.py --refresh-prs   # re-read PRs and branches with `gh api` (GET only)
+python3 tools/studio_hub/qa_gate.py                    # before a PR: fails only on NEW QA failures (see QA_GATE.md)
+python3 tools/studio_hub/verify_patches.py             # do the suggested patches really fix their checks? (scratch copy)
+python3 -m pytest tools/studio_hub/tests -q
 ```
 
 The build is read-only on the repo and deterministic: the same inputs give the same bytes. The only text that depends on the commit is the git stamp in the header (`git log -1`, between the `<!--git-->` markers). `--check` ignores that stamp, so committing the page does not make it stale by itself. The header also shows `data <hash>`, a sha256 of the embedded data.
 
-Rebuild after any change to the files listed below, and after the QA suites write `qa_results.json`.
+Rebuild after any change to the files listed below, and after `run_qa.py` writes `qa_results.json`.
 
 ## Files
 
@@ -21,8 +37,16 @@ Rebuild after any change to the files listed below, and after the QA suites writ
 |---|---|
 | `hub_data.py` | `collect(repo) -> dict`. Reads the repo files below; never imports or runs Blender specs, never uses the network. |
 | `build_hub.py` | Renders the dict into `dashboard.html`; CLI above. |
+| `run_qa.py` | Runs the seven QA suites below and writes `qa_results.json` and `docs/QA_AUDIT_REPORT.md`; CLI above. |
+| `qa_shots.py`, `qa_passports.py`, `qa_credits.py`, `qa_assets.py`, `qa_library.py`, `qa_prompts.py`, `qa_concept_rebuild.py` | The QA suites (`a_shots`, `b_passports`, `c_credits`, `d_assets`, `e_library`, `f_prompts`, `g_concept_rebuild`); shared helpers in `qa_common.py`. `qa_shots.py`, `qa_credits.py` and `qa_assets.py --write-patches` write the bulk patches in `patches/`. |
+| `patches/` | Suggested bulk fixes: `shot_routes.json`, `credits_missing.md`, `asset_id_fixes.csv`. Nothing applies them by itself. |
+| `verify_patches.py` | Applies each suggested patch in a scratch copy of the repo (never the repo itself), re-runs the suites and writes `patch_verification.json` (`--stdout` prints it instead). |
+| `qa_gate.py`, `qa_baseline.json` | The ratchet gate: fails only on a check that is newly failing against the baseline. See [`QA_GATE.md`](QA_GATE.md). |
+| `build_progress_sheet.py` | Writes [`docs/MASTER_PROGRESS_SHEET.md`](../../docs/MASTER_PROGRESS_SHEET.md); its PR tables read `data/prs_progress_snapshot.json`. CLI above. |
+| `stream_check.py`, `data/streams_snapshot.json` | The parallel-stream folder guard. See [`STREAMS.md`](STREAMS.md). |
 | `data/pr_snapshot.json` | PR #35, #36 and #37 facts, taken once with `gh api` (GET). Refresh by hand. |
 | `data/progress_snapshot.json` | Progress figures that are not in any repo file yet (the Megascans done count, concept-rebuild wave scores), each with its source. The page labels them *reported*. |
+| `tests/` | One test file per tool (`test_build_hub.py`, `test_progress_sheet.py`, `test_qa_*.py`, `test_stream_check.py`, `test_verify_patches.py`; `test_qa_*.py` includes the gate). |
 | `tests/test_build_hub.py` | collect() on the real repo, determinism, `--check`, HTML sanity (no external `src`/`href`, nothing fetched), the round-2 panels, missing-input fallbacks, `node --check` on the page script, and a jsdom smoke test that clicks every tab, arrows through the tablist, opens a patch and follows a deep link (skipped when node or jsdom is missing; point `HUB_JSDOM` at jsdom's module path if node cannot resolve it). |
 
 ## What each section reads

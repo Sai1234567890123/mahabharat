@@ -119,7 +119,7 @@
   "layout_blend": "",
   "assemble": {
    "_help": "Task 6b: layout + captured move -> one shot .blend. {assemble_script} is the script below; {capture_files} lists the captured move files, separated by the system's path separator.",
-   "script": "{repo}/studio/tools/blender/assemble_shot.py",
+   "script": "{repo}/studio/tools/moves_automation/assemble_shot.py",
    "command": [
     "{blender}",
     "-b",
@@ -688,7 +688,7 @@
    "blocked_reason": "",
    "notes": "Task 6b: layout.blend + the captured move05 -> A14_scene.blend (CPU). Its render job comes right after it.",
    "input_notes": {
-    "{assemble_script}": "the assemble script (task 6b: layout + captured move -> shot .blend) is not written yet; write studio/tools/blender/assemble_shot.py, or point settings.assemble.command at your own"
+    "{assemble_script}": "the assemble script (task 6b: layout + captured move -> shot .blend) is not written yet; write studio/tools/moves_automation/assemble_shot.py, or point settings.assemble.command at your own"
    },
    "scene_blend": "{out_root}/jobs/ASM_A14/A14_scene.blend",
    "expect_files": [
@@ -812,7 +812,7 @@
    "blocked_reason": "",
    "notes": "Task 6b: layout.blend + the captured move02 -> A19_scene.blend (CPU). Its render job comes right after it.",
    "input_notes": {
-    "{assemble_script}": "the assemble script (task 6b: layout + captured move -> shot .blend) is not written yet; write studio/tools/blender/assemble_shot.py, or point settings.assemble.command at your own"
+    "{assemble_script}": "the assemble script (task 6b: layout + captured move -> shot .blend) is not written yet; write studio/tools/moves_automation/assemble_shot.py, or point settings.assemble.command at your own"
    },
    "scene_blend": "{out_root}/jobs/ASM_A19/A19_scene.blend",
    "expect_files": [
@@ -936,7 +936,7 @@
    "blocked_reason": "",
    "notes": "Task 6b: layout.blend + the captured move02 -> A04_scene.blend (CPU). Its render job comes right after it.",
    "input_notes": {
-    "{assemble_script}": "the assemble script (task 6b: layout + captured move -> shot .blend) is not written yet; write studio/tools/blender/assemble_shot.py, or point settings.assemble.command at your own"
+    "{assemble_script}": "the assemble script (task 6b: layout + captured move -> shot .blend) is not written yet; write studio/tools/moves_automation/assemble_shot.py, or point settings.assemble.command at your own"
    },
    "scene_blend": "{out_root}/jobs/ASM_A04/A04_scene.blend",
    "expect_files": [
@@ -1069,7 +1069,7 @@
    "blocked_reason": "",
    "notes": "Task 6b: layout.blend + the captured move02, move03 -> A07_scene.blend (CPU). Its render job comes right after it.",
    "input_notes": {
-    "{assemble_script}": "the assemble script (task 6b: layout + captured move -> shot .blend) is not written yet; write studio/tools/blender/assemble_shot.py, or point settings.assemble.command at your own"
+    "{assemble_script}": "the assemble script (task 6b: layout + captured move -> shot .blend) is not written yet; write studio/tools/moves_automation/assemble_shot.py, or point settings.assemble.command at your own"
    },
    "scene_blend": "{out_root}/jobs/ASM_A07/A07_scene.blend",
    "expect_files": [
@@ -1202,7 +1202,7 @@
    "blocked_reason": "",
    "notes": "Task 6b: layout.blend + the captured move04 -> A10_scene.blend (CPU). Its render job comes right after it.",
    "input_notes": {
-    "{assemble_script}": "the assemble script (task 6b: layout + captured move -> shot .blend) is not written yet; write studio/tools/blender/assemble_shot.py, or point settings.assemble.command at your own"
+    "{assemble_script}": "the assemble script (task 6b: layout + captured move -> shot .blend) is not written yet; write studio/tools/moves_automation/assemble_shot.py, or point settings.assemble.command at your own"
    },
    "scene_blend": "{out_root}/jobs/ASM_A10/A10_scene.blend",
    "expect_files": [
@@ -1326,7 +1326,7 @@
    "blocked_reason": "",
    "notes": "Task 6b: layout.blend + the captured move04 -> A11_scene.blend (CPU). Its render job comes right after it.",
    "input_notes": {
-    "{assemble_script}": "the assemble script (task 6b: layout + captured move -> shot .blend) is not written yet; write studio/tools/blender/assemble_shot.py, or point settings.assemble.command at your own"
+    "{assemble_script}": "the assemble script (task 6b: layout + captured move -> shot .blend) is not written yet; write studio/tools/moves_automation/assemble_shot.py, or point settings.assemble.command at your own"
    },
    "scene_blend": "{out_root}/jobs/ASM_A11/A11_scene.blend",
    "expect_files": [
@@ -1450,7 +1450,7 @@
    "blocked_reason": "",
    "notes": "Task 6b: layout.blend + the captured move09 -> A13_scene.blend (CPU). Its render job comes right after it.",
    "input_notes": {
-    "{assemble_script}": "the assemble script (task 6b: layout + captured move -> shot .blend) is not written yet; write studio/tools/blender/assemble_shot.py, or point settings.assemble.command at your own"
+    "{assemble_script}": "the assemble script (task 6b: layout + captured move -> shot .blend) is not written yet; write studio/tools/moves_automation/assemble_shot.py, or point settings.assemble.command at your own"
    },
    "scene_blend": "{out_root}/jobs/ASM_A13/A13_scene.blend",
    "expect_files": [
@@ -1574,7 +1574,7 @@
    "blocked_reason": "",
    "notes": "Task 6b: layout.blend + the captured move07 -> A16_scene.blend (CPU). Its render job comes right after it.",
    "input_notes": {
-    "{assemble_script}": "the assemble script (task 6b: layout + captured move -> shot .blend) is not written yet; write studio/tools/blender/assemble_shot.py, or point settings.assemble.command at your own"
+    "{assemble_script}": "the assemble script (task 6b: layout + captured move -> shot .blend) is not written yet; write studio/tools/moves_automation/assemble_shot.py, or point settings.assemble.command at your own"
    },
    "scene_blend": "{out_root}/jobs/ASM_A16/A16_scene.blend",
    "expect_files": [
@@ -1699,7 +1699,7 @@
    "blocked_reason": "",
    "notes": "Task 6b: layout.blend + the captured move10 -> A20_scene.blend (CPU). Its render job comes right after it.",
    "input_notes": {
-    "{assemble_script}": "the assemble script (task 6b: layout + captured move -> shot .blend) is not written yet; write studio/tools/blender/assemble_shot.py, or point settings.assemble.command at your own"
+    "{assemble_script}": "the assemble script (task 6b: layout + captured move -> shot .blend) is not written yet; write studio/tools/moves_automation/assemble_shot.py, or point settings.assemble.command at your own"
    },
    "scene_blend": "{out_root}/jobs/ASM_A20/A20_scene.blend",
    "expect_files": [
@@ -1898,7 +1898,7 @@
    "blocked_reason": "",
    "notes": "Task 6b: layout.blend + the captured move09 -> A05_scene.blend (CPU). Its render job comes right after it.",
    "input_notes": {
-    "{assemble_script}": "the assemble script (task 6b: layout + captured move -> shot .blend) is not written yet; write studio/tools/blender/assemble_shot.py, or point settings.assemble.command at your own"
+    "{assemble_script}": "the assemble script (task 6b: layout + captured move -> shot .blend) is not written yet; write studio/tools/moves_automation/assemble_shot.py, or point settings.assemble.command at your own"
    },
    "scene_blend": "{out_root}/jobs/ASM_A05/A05_scene.blend",
    "expect_files": [
@@ -2059,7 +2059,7 @@
    "blocked_reason": "",
    "notes": "Task 6b: layout.blend + the captured move06 -> A15_scene.blend (CPU). Its render job comes right after it.",
    "input_notes": {
-    "{assemble_script}": "the assemble script (task 6b: layout + captured move -> shot .blend) is not written yet; write studio/tools/blender/assemble_shot.py, or point settings.assemble.command at your own"
+    "{assemble_script}": "the assemble script (task 6b: layout + captured move -> shot .blend) is not written yet; write studio/tools/moves_automation/assemble_shot.py, or point settings.assemble.command at your own"
    },
    "scene_blend": "{out_root}/jobs/ASM_A15/A15_scene.blend",
    "expect_files": [
@@ -2183,7 +2183,7 @@
    "blocked_reason": "",
    "notes": "Task 6b: layout.blend + the captured move08 -> A17_scene.blend (CPU). Its render job comes right after it.",
    "input_notes": {
-    "{assemble_script}": "the assemble script (task 6b: layout + captured move -> shot .blend) is not written yet; write studio/tools/blender/assemble_shot.py, or point settings.assemble.command at your own"
+    "{assemble_script}": "the assemble script (task 6b: layout + captured move -> shot .blend) is not written yet; write studio/tools/moves_automation/assemble_shot.py, or point settings.assemble.command at your own"
    },
    "scene_blend": "{out_root}/jobs/ASM_A17/A17_scene.blend",
    "expect_files": [
@@ -2332,7 +2332,7 @@
    "blocked_reason": "",
    "notes": "Task 6b: layout.blend + the captured move01 -> A03_scene.blend (CPU). Its render job comes right after it.",
    "input_notes": {
-    "{assemble_script}": "the assemble script (task 6b: layout + captured move -> shot .blend) is not written yet; write studio/tools/blender/assemble_shot.py, or point settings.assemble.command at your own"
+    "{assemble_script}": "the assemble script (task 6b: layout + captured move -> shot .blend) is not written yet; write studio/tools/moves_automation/assemble_shot.py, or point settings.assemble.command at your own"
    },
    "scene_blend": "{out_root}/jobs/ASM_A03/A03_scene.blend",
    "expect_files": [
@@ -2482,7 +2482,7 @@
    "blocked_reason": "",
    "notes": "Task 6b: layout.blend + the captured move10 -> A22_scene.blend (CPU). Its render job comes right after it.",
    "input_notes": {
-    "{assemble_script}": "the assemble script (task 6b: layout + captured move -> shot .blend) is not written yet; write studio/tools/blender/assemble_shot.py, or point settings.assemble.command at your own"
+    "{assemble_script}": "the assemble script (task 6b: layout + captured move -> shot .blend) is not written yet; write studio/tools/moves_automation/assemble_shot.py, or point settings.assemble.command at your own"
    },
    "scene_blend": "{out_root}/jobs/ASM_A22/A22_scene.blend",
    "expect_files": [

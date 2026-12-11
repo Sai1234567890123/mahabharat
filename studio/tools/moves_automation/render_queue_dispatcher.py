@@ -124,7 +124,7 @@ DEFAULT_SETTINGS = {
     "assemble": {
         "_help": "Task 6b: layout + captured move -> one shot .blend. {assemble_script} is the script below; "
                  "{capture_files} lists the captured move files, separated by the system's path separator.",
-        "script": "{repo}/studio/tools/blender/assemble_shot.py",
+        "script": "{repo}/studio/tools/moves_automation/assemble_shot.py",
         "command": ["{blender}", "-b", "--factory-startup", "--python", "{assemble_script}", "--",
                     "--shot", "{shot}", "--layout", "{layout_blend}", "--captures", "{captures_dir}",
                     "--moves", "{moves}", "--capture-files", "{capture_files}", "--heroes", "{heroes}",
@@ -540,7 +540,7 @@ def recipe_a06(engine: str, job_id: str, frame_start: int, frame_end: int, bench
 
 SHOT_RECIPES = {"A06": recipe_a06}
 ASSEMBLE_NOTE = ("the assemble script (task 6b: layout + captured move -> shot .blend) is not written yet; write "
-                 "studio/tools/blender/assemble_shot.py, or point settings.assemble.command at your own")
+                 "studio/tools/moves_automation/assemble_shot.py, or point settings.assemble.command at your own")
 
 
 def aspect_suffix(aspect: str) -> str:

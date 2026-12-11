@@ -1,0 +1,4459 @@
+{
+ "_about": "Changed files per parallel stream branch vs main, read with `gh api` (REST GET only) by tools/studio_hub/stream_check.py --refresh. Offline runs read this file.",
+ "base": "main",
+ "fetched_at": "2026-12-11T07:28:14Z",
+ "repo": "Sai1234567890123/mahabharat",
+ "streams": [
+  {
+   "ahead_by": 4,
+   "allowed": [
+    "studio/tools/blender/concept_rebuild/"
+   ],
+   "behind_by": 7,
+   "branch": "claude/duet-t1-concept-rebuild-w2",
+   "commits": 4,
+   "files": [
+    {
+     "path": "studio/tools/blender/concept_rebuild/AGENT_BRIEF.md",
+     "status": "modified"
+    },
+    {
+     "path": "studio/tools/blender/concept_rebuild/PROGRESS_SHEET.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/tools/blender/concept_rebuild/build.py",
+     "status": "modified"
+    },
+    {
+     "path": "studio/tools/blender/concept_rebuild/check.py",
+     "status": "modified"
+    },
+    {
+     "path": "studio/tools/blender/concept_rebuild/kit.py",
+     "status": "modified"
+    },
+    {
+     "path": "studio/tools/blender/concept_rebuild/progress.py",
+     "status": "added"
+    },
+    {
+     "path": "studio/tools/blender/concept_rebuild/scores.csv",
+     "status": "added"
+    },
+    {
+     "path": "studio/tools/blender/concept_rebuild/specs/CON-0008.py",
+     "status": "added"
+    },
+    {
+     "path": "studio/tools/blender/concept_rebuild/specs/CON-0009.py",
+     "status": "added"
+    },
+    {
+     "path": "studio/tools/blender/concept_rebuild/specs/CON-0010.py",
+     "status": "added"
+    },
+    {
+     "path": "studio/tools/blender/concept_rebuild/specs/CON-0011.py",
+     "status": "added"
+    },
+    {
+     "path": "studio/tools/blender/concept_rebuild/specs/CON-0012.py",
+     "status": "added"
+    },
+    {
+     "path": "studio/tools/blender/concept_rebuild/specs/CON-0013.py",
+     "status": "added"
+    },
+    {
+     "path": "studio/tools/blender/concept_rebuild/specs/CON-0014.py",
+     "status": "added"
+    },
+    {
+     "path": "studio/tools/blender/concept_rebuild/specs/CON-0015.py",
+     "status": "added"
+    },
+    {
+     "path": "studio/tools/blender/concept_rebuild/specs/CON-0016.py",
+     "status": "added"
+    },
+    {
+     "path": "studio/tools/blender/concept_rebuild/specs/CON-0017.py",
+     "status": "added"
+    },
+    {
+     "path": "studio/tools/blender/concept_rebuild/specs/CON-0086.py",
+     "status": "added"
+    },
+    {
+     "path": "studio/tools/blender/concept_rebuild/specs/CON-0087.py",
+     "status": "added"
+    },
+    {
+     "path": "studio/tools/blender/concept_rebuild/specs/CON-0088.py",
+     "status": "added"
+    },
+    {
+     "path": "studio/tools/blender/concept_rebuild/specs/CON-0089.py",
+     "status": "added"
+    },
+    {
+     "path": "studio/tools/blender/concept_rebuild/specs/CON-0090.py",
+     "status": "added"
+    },
+    {
+     "path": "studio/tools/blender/concept_rebuild/specs/CON-0091.py",
+     "status": "added"
+    },
+    {
+     "path": "studio/tools/blender/concept_rebuild/specs/CON-0092.py",
+     "status": "added"
+    },
+    {
+     "path": "studio/tools/blender/concept_rebuild/specs/CON-0093.py",
+     "status": "added"
+    },
+    {
+     "path": "studio/tools/blender/concept_rebuild/specs/CON-0094.py",
+     "status": "added"
+    },
+    {
+     "path": "studio/tools/blender/concept_rebuild/specs/CON-0095.py",
+     "status": "added"
+    },
+    {
+     "path": "studio/tools/blender/concept_rebuild/specs/CON-0096.py",
+     "status": "added"
+    },
+    {
+     "path": "studio/tools/blender/concept_rebuild/specs/CON-0097.py",
+     "status": "added"
+    },
+    {
+     "path": "studio/tools/blender/concept_rebuild/specs/CON-0164.py",
+     "status": "added"
+    },
+    {
+     "path": "studio/tools/blender/concept_rebuild/specs/CON-0165.py",
+     "status": "added"
+    },
+    {
+     "path": "studio/tools/blender/concept_rebuild/specs/CON-0166.py",
+     "status": "added"
+    },
+    {
+     "path": "studio/tools/blender/concept_rebuild/specs/CON-0167.py",
+     "status": "added"
+    },
+    {
+     "path": "studio/tools/blender/concept_rebuild/specs/CON-0168.py",
+     "status": "added"
+    },
+    {
+     "path": "studio/tools/blender/concept_rebuild/specs/CON-0169.py",
+     "status": "added"
+    },
+    {
+     "path": "studio/tools/blender/concept_rebuild/specs/CON-0170.py",
+     "status": "added"
+    },
+    {
+     "path": "studio/tools/blender/concept_rebuild/specs/CON-0171.py",
+     "status": "added"
+    },
+    {
+     "path": "studio/tools/blender/concept_rebuild/specs/CON-0172.py",
+     "status": "added"
+    },
+    {
+     "path": "studio/tools/blender/concept_rebuild/specs/CON-0173.py",
+     "status": "added"
+    },
+    {
+     "path": "studio/tools/blender/concept_rebuild/specs/CON-0174.py",
+     "status": "added"
+    },
+    {
+     "path": "studio/tools/blender/concept_rebuild/specs/CON-0243.py",
+     "status": "added"
+    },
+    {
+     "path": "studio/tools/blender/concept_rebuild/specs/CON-0244.py",
+     "status": "added"
+    },
+    {
+     "path": "studio/tools/blender/concept_rebuild/specs/CON-0245.py",
+     "status": "added"
+    },
+    {
+     "path": "studio/tools/blender/concept_rebuild/specs/CON-0246.py",
+     "status": "added"
+    },
+    {
+     "path": "studio/tools/blender/concept_rebuild/specs/CON-0247.py",
+     "status": "added"
+    },
+    {
+     "path": "studio/tools/blender/concept_rebuild/specs/CON-0248.py",
+     "status": "added"
+    },
+    {
+     "path": "studio/tools/blender/concept_rebuild/specs/CON-0249.py",
+     "status": "added"
+    },
+    {
+     "path": "studio/tools/blender/concept_rebuild/specs/CON-0250.py",
+     "status": "added"
+    },
+    {
+     "path": "studio/tools/blender/concept_rebuild/specs/CON-0251.py",
+     "status": "added"
+    },
+    {
+     "path": "studio/tools/blender/concept_rebuild/specs/CON-0252.py",
+     "status": "added"
+    },
+    {
+     "path": "studio/tools/blender/concept_rebuild/specs/CON-0319.py",
+     "status": "added"
+    },
+    {
+     "path": "studio/tools/blender/concept_rebuild/specs/CON-0320.py",
+     "status": "added"
+    },
+    {
+     "path": "studio/tools/blender/concept_rebuild/specs/CON-0321.py",
+     "status": "added"
+    },
+    {
+     "path": "studio/tools/blender/concept_rebuild/specs/CON-0322.py",
+     "status": "added"
+    },
+    {
+     "path": "studio/tools/blender/concept_rebuild/specs/CON-0323.py",
+     "status": "added"
+    },
+    {
+     "path": "studio/tools/blender/concept_rebuild/specs/CON-0324.py",
+     "status": "added"
+    },
+    {
+     "path": "studio/tools/blender/concept_rebuild/specs/CON-0325.py",
+     "status": "added"
+    },
+    {
+     "path": "studio/tools/blender/concept_rebuild/specs/CON-0326.py",
+     "status": "added"
+    },
+    {
+     "path": "studio/tools/blender/concept_rebuild/specs/CON-0327.py",
+     "status": "added"
+    },
+    {
+     "path": "studio/tools/blender/concept_rebuild/specs/REF-0001.py",
+     "status": "added"
+    },
+    {
+     "path": "studio/tools/blender/concept_rebuild/specs/REF-0002.py",
+     "status": "added"
+    },
+    {
+     "path": "studio/tools/blender/concept_rebuild/specs/REF-0003.py",
+     "status": "added"
+    },
+    {
+     "path": "studio/tools/blender/concept_rebuild/specs/REF-0004.py",
+     "status": "added"
+    },
+    {
+     "path": "studio/tools/blender/concept_rebuild/specs/REF-0005.py",
+     "status": "added"
+    },
+    {
+     "path": "studio/tools/blender/concept_rebuild/specs/REF-0098.py",
+     "status": "added"
+    },
+    {
+     "path": "studio/tools/blender/concept_rebuild/specs/REF-0099.py",
+     "status": "added"
+    },
+    {
+     "path": "studio/tools/blender/concept_rebuild/specs/REF-0100.py",
+     "status": "added"
+    },
+    {
+     "path": "studio/tools/blender/concept_rebuild/specs/REF-0101.py",
+     "status": "added"
+    },
+    {
+     "path": "studio/tools/blender/concept_rebuild/specs/REF-0102.py",
+     "status": "added"
+    },
+    {
+     "path": "studio/tools/blender/concept_rebuild/specs/REF-0103.py",
+     "status": "added"
+    },
+    {
+     "path": "studio/tools/blender/concept_rebuild/specs/REF-0221.py",
+     "status": "added"
+    },
+    {
+     "path": "studio/tools/blender/concept_rebuild/specs/REF-0222.py",
+     "status": "added"
+    },
+    {
+     "path": "studio/tools/blender/concept_rebuild/specs/REF-0223.py",
+     "status": "added"
+    },
+    {
+     "path": "studio/tools/blender/concept_rebuild/specs/REF-0225.py",
+     "status": "added"
+    },
+    {
+     "path": "studio/tools/blender/concept_rebuild/specs/REF-0298.py",
+     "status": "added"
+    },
+    {
+     "path": "studio/tools/blender/concept_rebuild/specs/REF-0299.py",
+     "status": "added"
+    },
+    {
+     "path": "studio/tools/blender/concept_rebuild/specs/REF-0300.py",
+     "status": "added"
+    },
+    {
+     "path": "studio/tools/blender/concept_rebuild/specs/REF-0301.py",
+     "status": "added"
+    },
+    {
+     "path": "studio/tools/blender/concept_rebuild/specs/REF-0364.py",
+     "status": "added"
+    },
+    {
+     "path": "studio/tools/blender/concept_rebuild/specs/REF-0365.py",
+     "status": "added"
+    },
+    {
+     "path": "studio/tools/blender/concept_rebuild/specs/REF-0366.py",
+     "status": "added"
+    },
+    {
+     "path": "studio/tools/blender/concept_rebuild/specs/REF-0367.py",
+     "status": "added"
+    },
+    {
+     "path": "studio/tools/blender/concept_rebuild/specs/_agent1.py",
+     "status": "modified"
+    },
+    {
+     "path": "studio/tools/blender/concept_rebuild/specs/_agent2.py",
+     "status": "modified"
+    },
+    {
+     "path": "studio/tools/blender/concept_rebuild/specs/_agent3.py",
+     "status": "modified"
+    },
+    {
+     "path": "studio/tools/blender/concept_rebuild/specs/_agent4.py",
+     "status": "modified"
+    },
+    {
+     "path": "studio/tools/blender/concept_rebuild/specs/_agent5.py",
+     "status": "modified"
+    }
+   ],
+   "files_source": "compare API",
+   "head_sha": "ed4fd54933fa4ebc06c4565c596dd16cb3580672",
+   "id": "T1",
+   "merge_base": "dcca5a0f39bbcfc61fab59c1eb3eff5006527904",
+   "name": "concept rebuild w2",
+   "prs": [],
+   "pushed": true,
+   "status": "diverged"
+  },
+  {
+   "ahead_by": 3,
+   "allowed": [
+    "studio/assets/india_pack/",
+    "studio/fx/dwaraka_water/",
+    "world/unbuilt_worlds/"
+   ],
+   "behind_by": 5,
+   "branch": "claude/duet-t2-worlds-and-india-assets",
+   "commits": 3,
+   "files": [
+    {
+     "path": "studio/assets/india_pack/architecture/.gitignore",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/architecture/README.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/architecture/archlib.py",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/architecture/gen_ashram.py",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/architecture/gen_ashram2.py",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/architecture/gen_canopy.py",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/architecture/gen_fort.py",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/architecture/gen_fortgate.py",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/architecture/gen_gateways.py",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/architecture/gen_ghats.py",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/architecture/gen_grid.py",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/architecture/gen_kiosks.py",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/architecture/gen_mancha.py",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/architecture/gen_misc.py",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/architecture/gen_palace.py",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/architecture/gen_pavilion.py",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/architecture/gen_pillars.py",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/architecture/gen_throne.py",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/architecture/gen_woodwork.py",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/architecture/glb/IPK_Arch_Asana_Low.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/architecture/glb/IPK_Arch_AshramHut_Rect.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/architecture/glb/IPK_Arch_AshramHut_Round.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/architecture/glb/IPK_Arch_AshramHut_RoundSmall.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/architecture/glb/IPK_Arch_AshramPavilion_Open.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/architecture/glb/IPK_Arch_Bastion_Round_Sand.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/architecture/glb/IPK_Arch_Beam_3m_Marble.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/architecture/glb/IPK_Arch_Beam_3m_Sand.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/architecture/glb/IPK_Arch_Bhadrasana_Teak.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/architecture/glb/IPK_Arch_Ceiling_3m_Marble.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/architecture/glb/IPK_Arch_Ceiling_3m_Sand.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/architecture/glb/IPK_Arch_Chhatri_4_Sand.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/architecture/glb/IPK_Arch_Chhatri_6_Marble.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/architecture/glb/IPK_Arch_DeepaStambha_Sand.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/architecture/glb/IPK_Arch_DoorFrame_Sand.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/architecture/glb/IPK_Arch_DoorFrame_Teak.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/architecture/glb/IPK_Arch_Fence_Bamboo.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/architecture/glb/IPK_Arch_Fence_BambooGate.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/architecture/glb/IPK_Arch_Floor_3m_Marble.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/architecture/glb/IPK_Arch_Floor_3m_Sand.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/architecture/glb/IPK_Arch_FortGate_Sand.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/architecture/glb/IPK_Arch_Gateway_Palace_Marble.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/architecture/glb/IPK_Arch_Gateway_Palace_Sand.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/architecture/glb/IPK_Arch_Ghat_Corner.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/architecture/glb/IPK_Arch_Ghat_EndCheek.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/architecture/glb/IPK_Arch_Ghat_InnerCorner.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/architecture/glb/IPK_Arch_Ghat_Landing.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/architecture/glb/IPK_Arch_Ghat_Straight.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/architecture/glb/IPK_Arch_Jali_Geometric.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/architecture/glb/IPK_Arch_Jali_LotusGrid.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/architecture/glb/IPK_Arch_Jali_Rosette_Marble.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/architecture/glb/IPK_Arch_Jali_Star.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/architecture/glb/IPK_Arch_Jharokha_Marble.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/architecture/glb/IPK_Arch_Jharokha_Sand.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/architecture/glb/IPK_Arch_Kund_Corner.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/architecture/glb/IPK_Arch_Kund_InnerCorner.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/architecture/glb/IPK_Arch_Kund_Straight.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/architecture/glb/IPK_Arch_Mancha_Gallery_Marble.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/architecture/glb/IPK_Arch_Mancha_Gallery_Sand.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/architecture/glb/IPK_Arch_Mandapa16_Hastina_Marble.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/architecture/glb/IPK_Arch_Mandapa16_Panchala_Sand.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/architecture/glb/IPK_Arch_MandapaRoof_Module_Sand.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/architecture/glb/IPK_Arch_PalaceBay_Arcade_Marble.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/architecture/glb/IPK_Arch_PalaceBay_Arcade_Sand.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/architecture/glb/IPK_Arch_PalaceBay_Window_Marble.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/architecture/glb/IPK_Arch_PalaceBay_Window_Sand.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/architecture/glb/IPK_Arch_PalaceCorner_Tower_Marble.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/architecture/glb/IPK_Arch_PalaceCorner_Tower_Sand.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/architecture/glb/IPK_Arch_Parapet_Run_Marble.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/architecture/glb/IPK_Arch_Parapet_Run_Sand.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/architecture/glb/IPK_Arch_PillarBandedKirti_Marble.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/architecture/glb/IPK_Arch_PillarBandedKirti_Sand.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/architecture/glb/IPK_Arch_PillarFlutedLotus_Marble.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/architecture/glb/IPK_Arch_PillarFlutedLotus_Sand.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/architecture/glb/IPK_Arch_PillarPurnaghata_Marble.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/architecture/glb/IPK_Arch_PillarPurnaghata_Sand.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/architecture/glb/IPK_Arch_PillarSlender_Marble.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/architecture/glb/IPK_Arch_PillarSlender_Sand.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/architecture/glb/IPK_Arch_Plinth_Corner_Marble.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/architecture/glb/IPK_Arch_Plinth_Corner_Sand.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/architecture/glb/IPK_Arch_Plinth_Run_Marble.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/architecture/glb/IPK_Arch_Plinth_Run_Sand.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/architecture/glb/IPK_Arch_SabhaDais_Marble.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/architecture/glb/IPK_Arch_SabhaDais_Sand.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/architecture/glb/IPK_Arch_Shrine_Shikhara_Marble.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/architecture/glb/IPK_Arch_Shrine_Shikhara_Sand.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/architecture/glb/IPK_Arch_Simhasana_Gold.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/architecture/glb/IPK_Arch_Stair_Balustrade_Marble.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/architecture/glb/IPK_Arch_Stair_Balustrade_Sand.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/architecture/glb/IPK_Arch_ThroneCanopy_Gold.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/architecture/glb/IPK_Arch_ThroneDais_Assembled.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/architecture/glb/IPK_Arch_ThroneDais_Canopy.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/architecture/glb/IPK_Arch_Torana_Kuru3_Marble.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/architecture/glb/IPK_Arch_Torana_Kuru3_Sand.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/architecture/glb/IPK_Arch_Torana_Shrine2_Sand.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/architecture/glb/IPK_Arch_TulsiVrindavan.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/architecture/glb/IPK_Arch_Wall_CornerTower_Sand.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/architecture/glb/IPK_Arch_Wall_Straight_Marble.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/architecture/glb/IPK_Arch_Wall_Straight_Sand.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/architecture/glb/IPK_Arch_Well_Stone.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/architecture/kit_index.json",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/architecture/preview_under.py",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/architecture/previews/IPK_Arch_Asana_Low.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/architecture/previews/IPK_Arch_AshramHut_Rect.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/architecture/previews/IPK_Arch_AshramHut_Round.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/architecture/previews/IPK_Arch_AshramHut_RoundSmall.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/architecture/previews/IPK_Arch_AshramPavilion_Open.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/architecture/previews/IPK_Arch_Bastion_Round_Sand.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/architecture/previews/IPK_Arch_Beam_3m_Marble.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/architecture/previews/IPK_Arch_Beam_3m_Sand.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/architecture/previews/IPK_Arch_Bhadrasana_Teak.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/architecture/previews/IPK_Arch_Ceiling_3m_Marble.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/architecture/previews/IPK_Arch_Ceiling_3m_Sand.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/architecture/previews/IPK_Arch_Chhatri_4_Sand.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/architecture/previews/IPK_Arch_Chhatri_6_Marble.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/architecture/previews/IPK_Arch_DeepaStambha_Sand.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/architecture/previews/IPK_Arch_DoorFrame_Sand.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/architecture/previews/IPK_Arch_DoorFrame_Teak.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/architecture/previews/IPK_Arch_Fence_Bamboo.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/architecture/previews/IPK_Arch_Fence_BambooGate.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/architecture/previews/IPK_Arch_Floor_3m_Marble.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/architecture/previews/IPK_Arch_Floor_3m_Sand.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/architecture/previews/IPK_Arch_FortGate_Sand.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/architecture/previews/IPK_Arch_Gateway_Palace_Marble.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/architecture/previews/IPK_Arch_Gateway_Palace_Sand.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/architecture/previews/IPK_Arch_Ghat_Corner.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/architecture/previews/IPK_Arch_Ghat_EndCheek.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/architecture/previews/IPK_Arch_Ghat_InnerCorner.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/architecture/previews/IPK_Arch_Ghat_Landing.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/architecture/previews/IPK_Arch_Ghat_Straight.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/architecture/previews/IPK_Arch_Jali_Geometric.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/architecture/previews/IPK_Arch_Jali_LotusGrid.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/architecture/previews/IPK_Arch_Jali_Rosette_Marble.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/architecture/previews/IPK_Arch_Jali_Star.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/architecture/previews/IPK_Arch_Jharokha_Marble.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/architecture/previews/IPK_Arch_Jharokha_Sand.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/architecture/previews/IPK_Arch_Kund_Corner.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/architecture/previews/IPK_Arch_Kund_InnerCorner.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/architecture/previews/IPK_Arch_Kund_Straight.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/architecture/previews/IPK_Arch_Mancha_Gallery_Marble.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/architecture/previews/IPK_Arch_Mancha_Gallery_Sand.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/architecture/previews/IPK_Arch_Mandapa16_Hastina_Marble.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/architecture/previews/IPK_Arch_Mandapa16_Panchala_Sand.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/architecture/previews/IPK_Arch_MandapaRoof_Module_Sand.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/architecture/previews/IPK_Arch_PalaceBay_Arcade_Marble.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/architecture/previews/IPK_Arch_PalaceBay_Arcade_Sand.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/architecture/previews/IPK_Arch_PalaceBay_Window_Marble.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/architecture/previews/IPK_Arch_PalaceBay_Window_Sand.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/architecture/previews/IPK_Arch_PalaceCorner_Tower_Marble.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/architecture/previews/IPK_Arch_PalaceCorner_Tower_Sand.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/architecture/previews/IPK_Arch_Parapet_Run_Marble.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/architecture/previews/IPK_Arch_Parapet_Run_Sand.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/architecture/previews/IPK_Arch_PillarBandedKirti_Marble.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/architecture/previews/IPK_Arch_PillarBandedKirti_Sand.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/architecture/previews/IPK_Arch_PillarFlutedLotus_Marble.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/architecture/previews/IPK_Arch_PillarFlutedLotus_Sand.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/architecture/previews/IPK_Arch_PillarPurnaghata_Marble.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/architecture/previews/IPK_Arch_PillarPurnaghata_Sand.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/architecture/previews/IPK_Arch_PillarSlender_Marble.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/architecture/previews/IPK_Arch_PillarSlender_Sand.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/architecture/previews/IPK_Arch_Plinth_Corner_Marble.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/architecture/previews/IPK_Arch_Plinth_Corner_Sand.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/architecture/previews/IPK_Arch_Plinth_Run_Marble.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/architecture/previews/IPK_Arch_Plinth_Run_Sand.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/architecture/previews/IPK_Arch_SabhaDais_Marble.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/architecture/previews/IPK_Arch_SabhaDais_Sand.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/architecture/previews/IPK_Arch_Shrine_Shikhara_Marble.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/architecture/previews/IPK_Arch_Shrine_Shikhara_Sand.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/architecture/previews/IPK_Arch_Simhasana_Gold.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/architecture/previews/IPK_Arch_Stair_Balustrade_Marble.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/architecture/previews/IPK_Arch_Stair_Balustrade_Sand.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/architecture/previews/IPK_Arch_ThroneCanopy_Gold.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/architecture/previews/IPK_Arch_ThroneDais_Assembled.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/architecture/previews/IPK_Arch_ThroneDais_Canopy.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/architecture/previews/IPK_Arch_Torana_Kuru3_Marble.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/architecture/previews/IPK_Arch_Torana_Kuru3_Sand.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/architecture/previews/IPK_Arch_Torana_Shrine2_Sand.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/architecture/previews/IPK_Arch_TulsiVrindavan.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/architecture/previews/IPK_Arch_Wall_CornerTower_Sand.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/architecture/previews/IPK_Arch_Wall_Straight_Marble.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/architecture/previews/IPK_Arch_Wall_Straight_Sand.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/architecture/previews/IPK_Arch_Well_Stone.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/architecture/previews/_KitAssembly_Demo.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/architecture/previews/_PalaceFacade_Demo.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vehicles/.gitignore",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vehicles/README.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vehicles/gen_extras.py",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vehicles/gen_harness.py",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vehicles/gen_palki.py",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vehicles/gen_ratha.py",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vehicles/gen_regalia.py",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vehicles/gen_targets.py",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vehicles/glb/IPK_Prop_Dundubhi.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vehicles/glb/IPK_Prop_RathaWheel_Broken.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vehicles/glb/IPK_Prop_RathaWheel_Spare.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vehicles/glb/IPK_Prop_TackRack_Harness.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vehicles/glb/IPK_Prop_TempleCartWheel.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vehicles/glb/IPK_Reg_Chamara.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vehicles/glb/IPK_Reg_Chhatra_Attendant.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vehicles/glb/IPK_Reg_Chhatra_Royal.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vehicles/glb/IPK_Reg_Chhatra_Tiered.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vehicles/glb/IPK_Reg_Dhvaja_Arjuna.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vehicles/glb/IPK_Reg_Dhvaja_Bhishma.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vehicles/glb/IPK_Reg_Dhvaja_Drona.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vehicles/glb/IPK_Reg_Dhvaja_Duryodhana.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vehicles/glb/IPK_Reg_Dhvaja_Karna.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vehicles/glb/IPK_Reg_Dhvaja_Yudhishthira.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vehicles/glb/IPK_Tgt_ArcheryButt.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vehicles/glb/IPK_Tgt_Bird_Branch.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vehicles/glb/IPK_Tgt_Swayamvara_Fish.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vehicles/glb/IPK_Veh_Doli_Bridal.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vehicles/glb/IPK_Veh_Howdah_Royal.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vehicles/glb/IPK_Veh_Howdah_Silver.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vehicles/glb/IPK_Veh_Howdah_War.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vehicles/glb/IPK_Veh_Palki_Royal.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vehicles/glb/IPK_Veh_Palki_Travel.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vehicles/glb/IPK_Veh_Ratha_Arjuna.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vehicles/glb/IPK_Veh_Ratha_Bhishma.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vehicles/glb/IPK_Veh_Ratha_Karna.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vehicles/glb/IPK_Veh_Ratha_Plain.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vehicles/glb/IPK_Veh_Ratha_Processional.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vehicles/glb/IPK_Veh_Ratha_Royal.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vehicles/glb/IPK_Veh_Ratha_Uttara.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vehicles/glb/IPK_Veh_Shakata_Hooded.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vehicles/glb/IPK_Veh_Shakata_Open.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vehicles/glb/IPK_Veh_Yuga_Plain2.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vehicles/glb/IPK_Veh_Yuga_Royal4.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vehicles/kit_index.json",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vehicles/overview.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vehicles/previews/IPK_Prop_Dundubhi.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vehicles/previews/IPK_Prop_RathaWheel_Broken.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vehicles/previews/IPK_Prop_RathaWheel_Spare.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vehicles/previews/IPK_Prop_TackRack_Harness.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vehicles/previews/IPK_Prop_TempleCartWheel.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vehicles/previews/IPK_Reg_Chamara.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vehicles/previews/IPK_Reg_Chhatra_Attendant.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vehicles/previews/IPK_Reg_Chhatra_Royal.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vehicles/previews/IPK_Reg_Chhatra_Tiered.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vehicles/previews/IPK_Reg_Dhvaja_Arjuna.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vehicles/previews/IPK_Reg_Dhvaja_Bhishma.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vehicles/previews/IPK_Reg_Dhvaja_Drona.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vehicles/previews/IPK_Reg_Dhvaja_Duryodhana.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vehicles/previews/IPK_Reg_Dhvaja_Karna.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vehicles/previews/IPK_Reg_Dhvaja_Yudhishthira.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vehicles/previews/IPK_Tgt_ArcheryButt.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vehicles/previews/IPK_Tgt_Bird_Branch.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vehicles/previews/IPK_Tgt_Swayamvara_Fish.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vehicles/previews/IPK_Veh_Doli_Bridal.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vehicles/previews/IPK_Veh_Howdah_Royal.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vehicles/previews/IPK_Veh_Howdah_Silver.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vehicles/previews/IPK_Veh_Howdah_War.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vehicles/previews/IPK_Veh_Palki_Royal.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vehicles/previews/IPK_Veh_Palki_Travel.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vehicles/previews/IPK_Veh_Ratha_Arjuna.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vehicles/previews/IPK_Veh_Ratha_Bhishma.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vehicles/previews/IPK_Veh_Ratha_Karna.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vehicles/previews/IPK_Veh_Ratha_Plain.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vehicles/previews/IPK_Veh_Ratha_Processional.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vehicles/previews/IPK_Veh_Ratha_Royal.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vehicles/previews/IPK_Veh_Ratha_Uttara.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vehicles/previews/IPK_Veh_Shakata_Hooded.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vehicles/previews/IPK_Veh_Shakata_Open.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vehicles/previews/IPK_Veh_Yuga_Plain2.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vehicles/previews/IPK_Veh_Yuga_Royal4.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vehicles/rig_verify.txt",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vehicles/verify_rig.py",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vehicles/vlib.py",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vessels_ritual/README.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vessels_ritual/gen_dice.py",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vessels_ritual/gen_extras.py",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vessels_ritual/gen_havan.py",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vessels_ritual/gen_kalash.py",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vessels_ritual/gen_lamps.py",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vessels_ritual/gen_manuscript.py",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vessels_ritual/gen_misc.py",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vessels_ritual/gen_pots.py",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vessels_ritual/glb/IPK_Dice_Bolster_Blue.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vessels_ritual/glb/IPK_Dice_Bolster_Red.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vessels_ritual/glb/IPK_Dice_Chaupar_Cloth.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vessels_ritual/glb/IPK_Dice_Chaupar_WithPieces.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vessels_ritual/glb/IPK_Dice_Cushion_Green.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vessels_ritual/glb/IPK_Dice_Cushion_Red.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vessels_ritual/glb/IPK_Dice_Cushion_Saffron.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vessels_ritual/glb/IPK_Dice_GameTable_Dressed.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vessels_ritual/glb/IPK_Dice_GameTable_Low.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vessels_ritual/glb/IPK_Dice_Pasa_Set3.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vessels_ritual/glb/IPK_Dice_Pasa_Shakuni.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vessels_ritual/glb/IPK_Dice_Pasa_Single.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vessels_ritual/glb/IPK_Dice_Seat_Gaddi.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vessels_ritual/glb/IPK_Dice_Seat_Gaddi_Green.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vessels_ritual/glb/IPK_Hh_ButterChurn.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vessels_ritual/glb/IPK_Hh_Chheenka_ButterPot.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vessels_ritual/glb/IPK_Hh_GrainBasket_Empty.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vessels_ritual/glb/IPK_Hh_GrainBasket_Lentil.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vessels_ritual/glb/IPK_Hh_GrainBasket_Rice.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vessels_ritual/glb/IPK_Hh_GrainBasket_Wheat.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vessels_ritual/glb/IPK_Hh_KhalBatta_Stone.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vessels_ritual/glb/IPK_Hh_Ulukhal_Damodara.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vessels_ritual/glb/IPK_Hh_Ulukhal_Musal.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vessels_ritual/glb/IPK_Hh_Winnow_Soop.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vessels_ritual/glb/IPK_Hh_Winnow_Soop_Rice.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vessels_ritual/glb/IPK_Rit_AartiThali.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vessels_ritual/glb/IPK_Rit_Bansuri.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vessels_ritual/glb/IPK_Rit_Bansuri_Tassel.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vessels_ritual/glb/IPK_Rit_Conch_OnStand.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vessels_ritual/glb/IPK_Rit_DhoopDani.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vessels_ritual/glb/IPK_Rit_DiyaRow7.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vessels_ritual/glb/IPK_Rit_Diya_Clay.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vessels_ritual/glb/IPK_Rit_Diya_Clay_Unlit.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vessels_ritual/glb/IPK_Rit_Garland_Hanging.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vessels_ritual/glb/IPK_Rit_Garland_Offering.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vessels_ritual/glb/IPK_Rit_Ghanta_Hand.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vessels_ritual/glb/IPK_Rit_Ghanta_Temple.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vessels_ritual/glb/IPK_Rit_GheePot.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vessels_ritual/glb/IPK_Rit_HangingLamp.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vessels_ritual/glb/IPK_Rit_HavanKund_Brick_Lit.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vessels_ritual/glb/IPK_Rit_HavanKund_Copper.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vessels_ritual/glb/IPK_Rit_HavanKund_Large_Lit.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vessels_ritual/glb/IPK_Rit_HavanKund_Stone_Unlit.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vessels_ritual/glb/IPK_Rit_IncenseStand.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vessels_ritual/glb/IPK_Rit_IronStylus.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vessels_ritual/glb/IPK_Rit_Kamandalu_Brass.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vessels_ritual/glb/IPK_Rit_Kamandalu_Gourd.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vessels_ritual/glb/IPK_Rit_KushaBundle.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vessels_ritual/glb/IPK_Rit_KushaMat.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vessels_ritual/glb/IPK_Rit_KuthuVilakku.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vessels_ritual/glb/IPK_Rit_Mukut_Morpankh.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vessels_ritual/glb/IPK_Rit_Paduka_Royal.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vessels_ritual/glb/IPK_Rit_Paduka_Wood.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vessels_ritual/glb/IPK_Rit_PalmLeaf_Bundle.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vessels_ritual/glb/IPK_Rit_PalmLeaf_Bundle_Thin.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vessels_ritual/glb/IPK_Rit_PalmLeaf_Loose.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vessels_ritual/glb/IPK_Rit_PalmLeaf_Open.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vessels_ritual/glb/IPK_Rit_PeacockFeather.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vessels_ritual/glb/IPK_Rit_PeacockFeather_Vase.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vessels_ritual/glb/IPK_Rit_Samai_Bronze_Five.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vessels_ritual/glb/IPK_Rit_Samai_Tall_Brass.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vessels_ritual/glb/IPK_Rit_Samai_Tall_Unlit.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vessels_ritual/glb/IPK_Rit_SamidhBundle.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vessels_ritual/glb/IPK_Rit_Sruk.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vessels_ritual/glb/IPK_Rit_Sruva.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vessels_ritual/glb/IPK_Rit_Vedi_Altar.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vessels_ritual/glb/IPK_Rit_WritingDesk_Dressed.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vessels_ritual/glb/IPK_Rit_WritingDesk_Low.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vessels_ritual/glb/IPK_Rit_WritingDesk_Slant.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vessels_ritual/glb/IPK_Rit_Yupa_Post.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vessels_ritual/glb/IPK_Ves_Ghada_Brass.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vessels_ritual/glb/IPK_Ves_Ghada_Copper.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vessels_ritual/glb/IPK_Ves_Jhari_Brass.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vessels_ritual/glb/IPK_Ves_Jhari_Copper.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vessels_ritual/glb/IPK_Ves_Kalash_Abhisheka_Brass.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vessels_ritual/glb/IPK_Ves_Kalash_Abhisheka_Copper.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vessels_ritual/glb/IPK_Ves_Kalash_Abhisheka_Gold.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vessels_ritual/glb/IPK_Ves_Kalash_Plain_Brass.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vessels_ritual/glb/IPK_Ves_Kalash_Plain_Copper.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vessels_ritual/glb/IPK_Ves_Kalash_Purna_Brass.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vessels_ritual/glb/IPK_Ves_Kalash_Purna_Copper.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vessels_ritual/glb/IPK_Ves_Lota_Brass.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vessels_ritual/glb/IPK_Ves_Lota_Copper.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vessels_ritual/glb/IPK_Ves_Matka_BlackClay.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vessels_ritual/glb/IPK_Ves_Matka_Terracotta_A.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vessels_ritual/glb/IPK_Ves_Matka_Terracotta_Painted.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vessels_ritual/glb/IPK_Ves_PotRing_Clay.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vessels_ritual/glb/IPK_Ves_PotRing_Rope.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vessels_ritual/glb/IPK_Ves_PotTripod.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vessels_ritual/glb/IPK_Ves_PotTripod_WithMatka.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vessels_ritual/glb/IPK_Ves_StorageJar_Large.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vessels_ritual/glb/IPK_Ves_StorageJar_Lidded.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vessels_ritual/glb/IPK_Ves_Thali_Dining.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vessels_ritual/glb/IPK_Ves_Thali_Dining_Served.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vessels_ritual/kit_index.json",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vessels_ritual/previews/IPK_Dice_Bolster_Blue.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vessels_ritual/previews/IPK_Dice_Bolster_Red.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vessels_ritual/previews/IPK_Dice_Chaupar_Cloth.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vessels_ritual/previews/IPK_Dice_Chaupar_WithPieces.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vessels_ritual/previews/IPK_Dice_Cushion_Green.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vessels_ritual/previews/IPK_Dice_Cushion_Red.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vessels_ritual/previews/IPK_Dice_Cushion_Saffron.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vessels_ritual/previews/IPK_Dice_GameTable_Dressed.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vessels_ritual/previews/IPK_Dice_GameTable_Low.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vessels_ritual/previews/IPK_Dice_Pasa_Set3.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vessels_ritual/previews/IPK_Dice_Pasa_Shakuni.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vessels_ritual/previews/IPK_Dice_Pasa_Single.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vessels_ritual/previews/IPK_Dice_Seat_Gaddi.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vessels_ritual/previews/IPK_Dice_Seat_Gaddi_Green.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vessels_ritual/previews/IPK_Hh_ButterChurn.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vessels_ritual/previews/IPK_Hh_Chheenka_ButterPot.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vessels_ritual/previews/IPK_Hh_GrainBasket_Empty.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vessels_ritual/previews/IPK_Hh_GrainBasket_Lentil.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vessels_ritual/previews/IPK_Hh_GrainBasket_Rice.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vessels_ritual/previews/IPK_Hh_GrainBasket_Wheat.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vessels_ritual/previews/IPK_Hh_KhalBatta_Stone.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vessels_ritual/previews/IPK_Hh_Ulukhal_Damodara.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vessels_ritual/previews/IPK_Hh_Ulukhal_Musal.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vessels_ritual/previews/IPK_Hh_Winnow_Soop.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vessels_ritual/previews/IPK_Hh_Winnow_Soop_Rice.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vessels_ritual/previews/IPK_Rit_AartiThali.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vessels_ritual/previews/IPK_Rit_Bansuri.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vessels_ritual/previews/IPK_Rit_Bansuri_Tassel.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vessels_ritual/previews/IPK_Rit_Conch_OnStand.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vessels_ritual/previews/IPK_Rit_DhoopDani.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vessels_ritual/previews/IPK_Rit_DiyaRow7.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vessels_ritual/previews/IPK_Rit_Diya_Clay.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vessels_ritual/previews/IPK_Rit_Diya_Clay_Unlit.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vessels_ritual/previews/IPK_Rit_Garland_Hanging.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vessels_ritual/previews/IPK_Rit_Garland_Offering.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vessels_ritual/previews/IPK_Rit_Ghanta_Hand.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vessels_ritual/previews/IPK_Rit_Ghanta_Temple.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vessels_ritual/previews/IPK_Rit_GheePot.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vessels_ritual/previews/IPK_Rit_HangingLamp.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vessels_ritual/previews/IPK_Rit_HavanKund_Brick_Lit.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vessels_ritual/previews/IPK_Rit_HavanKund_Copper.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vessels_ritual/previews/IPK_Rit_HavanKund_Large_Lit.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vessels_ritual/previews/IPK_Rit_HavanKund_Stone_Unlit.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vessels_ritual/previews/IPK_Rit_IncenseStand.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vessels_ritual/previews/IPK_Rit_IronStylus.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vessels_ritual/previews/IPK_Rit_Kamandalu_Brass.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vessels_ritual/previews/IPK_Rit_Kamandalu_Gourd.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vessels_ritual/previews/IPK_Rit_KushaBundle.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vessels_ritual/previews/IPK_Rit_KushaMat.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vessels_ritual/previews/IPK_Rit_KuthuVilakku.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vessels_ritual/previews/IPK_Rit_Mukut_Morpankh.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vessels_ritual/previews/IPK_Rit_Paduka_Royal.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vessels_ritual/previews/IPK_Rit_Paduka_Wood.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vessels_ritual/previews/IPK_Rit_PalmLeaf_Bundle.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vessels_ritual/previews/IPK_Rit_PalmLeaf_Bundle_Thin.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vessels_ritual/previews/IPK_Rit_PalmLeaf_Loose.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vessels_ritual/previews/IPK_Rit_PalmLeaf_Open.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vessels_ritual/previews/IPK_Rit_PeacockFeather.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vessels_ritual/previews/IPK_Rit_PeacockFeather_Vase.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vessels_ritual/previews/IPK_Rit_Samai_Bronze_Five.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vessels_ritual/previews/IPK_Rit_Samai_Tall_Brass.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vessels_ritual/previews/IPK_Rit_Samai_Tall_Unlit.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vessels_ritual/previews/IPK_Rit_SamidhBundle.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vessels_ritual/previews/IPK_Rit_Sruk.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vessels_ritual/previews/IPK_Rit_Sruva.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vessels_ritual/previews/IPK_Rit_Vedi_Altar.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vessels_ritual/previews/IPK_Rit_WritingDesk_Dressed.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vessels_ritual/previews/IPK_Rit_WritingDesk_Low.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vessels_ritual/previews/IPK_Rit_WritingDesk_Slant.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vessels_ritual/previews/IPK_Rit_Yupa_Post.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vessels_ritual/previews/IPK_Ves_Ghada_Brass.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vessels_ritual/previews/IPK_Ves_Ghada_Copper.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vessels_ritual/previews/IPK_Ves_Jhari_Brass.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vessels_ritual/previews/IPK_Ves_Jhari_Copper.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vessels_ritual/previews/IPK_Ves_Kalash_Abhisheka_Brass.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vessels_ritual/previews/IPK_Ves_Kalash_Abhisheka_Copper.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vessels_ritual/previews/IPK_Ves_Kalash_Abhisheka_Gold.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vessels_ritual/previews/IPK_Ves_Kalash_Plain_Brass.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vessels_ritual/previews/IPK_Ves_Kalash_Plain_Copper.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vessels_ritual/previews/IPK_Ves_Kalash_Purna_Brass.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vessels_ritual/previews/IPK_Ves_Kalash_Purna_Copper.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vessels_ritual/previews/IPK_Ves_Lota_Brass.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vessels_ritual/previews/IPK_Ves_Lota_Copper.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vessels_ritual/previews/IPK_Ves_Matka_BlackClay.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vessels_ritual/previews/IPK_Ves_Matka_Terracotta_A.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vessels_ritual/previews/IPK_Ves_Matka_Terracotta_Painted.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vessels_ritual/previews/IPK_Ves_PotRing_Clay.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vessels_ritual/previews/IPK_Ves_PotRing_Rope.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vessels_ritual/previews/IPK_Ves_PotTripod.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vessels_ritual/previews/IPK_Ves_PotTripod_WithMatka.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vessels_ritual/previews/IPK_Ves_StorageJar_Large.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vessels_ritual/previews/IPK_Ves_StorageJar_Lidded.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vessels_ritual/previews/IPK_Ves_Thali_Dining.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vessels_ritual/previews/IPK_Ves_Thali_Dining_Served.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_vessels_ritual/vrlib.py",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_weapons/README.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_weapons/gen_arrows.py",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_weapons/gen_blades.py",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_weapons/gen_bows.py",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_weapons/gen_conches.py",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_weapons/gen_debris.py",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_weapons/gen_discs.py",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_weapons/gen_dressing.py",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_weapons/gen_gadas.py",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_weapons/gen_named.py",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_weapons/gen_tools.py",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_weapons/glb/IPK_Shankha_Anantavijaya.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_weapons/glb/IPK_Shankha_Dakshinavarti.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_weapons/glb/IPK_Shankha_Devadatta.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_weapons/glb/IPK_Shankha_Manipushpaka.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_weapons/glb/IPK_Shankha_Panchajanya.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_weapons/glb/IPK_Shankha_Paundra.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_weapons/glb/IPK_Shankha_Stand_Cushion.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_weapons/glb/IPK_Shankha_Stand_Kurma.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_weapons/glb/IPK_Shankha_Sughosha.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_weapons/glb/IPK_Shankha_Temple.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_weapons/glb/IPK_Wpn_Ankusha_Mahout.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_weapons/glb/IPK_Wpn_Ankusha_Royal.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_weapons/glb/IPK_Wpn_Arrow_Anjalika.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_weapons/glb/IPK_Wpn_Arrow_Ardhachandra.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_weapons/glb/IPK_Wpn_Arrow_Barbed.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_weapons/glb/IPK_Wpn_Arrow_Bundle.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_weapons/glb/IPK_Wpn_Arrow_Gold.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_weapons/glb/IPK_Wpn_Arrow_Nagastra.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_weapons/glb/IPK_Wpn_Arrow_Needle.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_weapons/glb/IPK_Wpn_Arrow_Sheaf.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_weapons/glb/IPK_Wpn_Arrows_Spent.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_weapons/glb/IPK_Wpn_Bow_Bamboo.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_weapons/glb/IPK_Wpn_Bow_Composite.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_weapons/glb/IPK_Wpn_Bow_Composite_Broken.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_weapons/glb/IPK_Wpn_Bow_Gandiva.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_weapons/glb/IPK_Wpn_Bow_Sharanga.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_weapons/glb/IPK_Wpn_Bow_Vijaya.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_weapons/glb/IPK_Wpn_Bow_Vijaya_Broken.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_weapons/glb/IPK_Wpn_Chakra_Battle.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_weapons/glb/IPK_Wpn_Chakra_Sudarshana.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_weapons/glb/IPK_Wpn_Chakram_Ring.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_weapons/glb/IPK_Wpn_Debris_Kurukshetra.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_weapons/glb/IPK_Wpn_Dhal_Bronze.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_weapons/glb/IPK_Wpn_Dhal_Cane.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_weapons/glb/IPK_Wpn_Dhal_Hide.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_weapons/glb/IPK_Wpn_Dhal_Royal.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_weapons/glb/IPK_Wpn_Gada_Bhima.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_weapons/glb/IPK_Wpn_Gada_Bronze.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_weapons/glb/IPK_Wpn_Gada_Duryodhana.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_weapons/glb/IPK_Wpn_Gada_Kaumodaki.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_weapons/glb/IPK_Wpn_Gada_Training.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_weapons/glb/IPK_Wpn_Hala_Balarama.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_weapons/glb/IPK_Wpn_Khadga_Broad.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_weapons/glb/IPK_Wpn_Khadga_Curved.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_weapons/glb/IPK_Wpn_Khadga_Nandaka.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_weapons/glb/IPK_Wpn_Khadga_Royal.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_weapons/glb/IPK_Wpn_Khadga_Straight.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_weapons/glb/IPK_Wpn_Mudgara.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_weapons/glb/IPK_Wpn_Parashu_Parashurama.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_weapons/glb/IPK_Wpn_Parashu_Soldier.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_weapons/glb/IPK_Wpn_Pasha_Divine.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_weapons/glb/IPK_Wpn_Pasha_Rope.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_weapons/glb/IPK_Wpn_Quiver_ArjunaSteel.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_weapons/glb/IPK_Wpn_Quiver_Chariot_Sun.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_weapons/glb/IPK_Wpn_Quiver_Chariot_Teak.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_weapons/glb/IPK_Wpn_Quiver_EnamelGold.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_weapons/glb/IPK_Wpn_Quiver_Leather.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_weapons/glb/IPK_Wpn_Quiver_LeatherGold.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_weapons/glb/IPK_Wpn_Rack_Gada.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_weapons/glb/IPK_Wpn_Rack_Spears.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_weapons/glb/IPK_Wpn_Sharashayya.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_weapons/glb/IPK_Wpn_Spear_Kunta.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_weapons/glb/IPK_Wpn_Spear_Kunta_Broken.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_weapons/glb/IPK_Wpn_Spear_Shakti.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_weapons/glb/IPK_Wpn_Spear_Tomara.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_weapons/glb/IPK_Wpn_Spear_Vasavi.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_weapons/glb/IPK_Wpn_Stand_Bow.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_weapons/glb/IPK_Wpn_Stand_Bow_Empty.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_weapons/glb/IPK_Wpn_Stand_Swords.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_weapons/glb/IPK_Wpn_Trishul_Battle.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_weapons/glb/IPK_Wpn_Trishul_Shiva.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_weapons/glb/IPK_Wpn_Vajra_Bronze.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_weapons/glb/IPK_Wpn_Vajra_Indra.glb",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_weapons/kit_index.json",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_weapons/overview.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_weapons/previews/IPK_Shankha_Anantavijaya.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_weapons/previews/IPK_Shankha_Dakshinavarti.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_weapons/previews/IPK_Shankha_Devadatta.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_weapons/previews/IPK_Shankha_Manipushpaka.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_weapons/previews/IPK_Shankha_Panchajanya.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_weapons/previews/IPK_Shankha_Paundra.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_weapons/previews/IPK_Shankha_Stand_Cushion.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_weapons/previews/IPK_Shankha_Stand_Kurma.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_weapons/previews/IPK_Shankha_Sughosha.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_weapons/previews/IPK_Shankha_Temple.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_weapons/previews/IPK_Wpn_Ankusha_Mahout.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_weapons/previews/IPK_Wpn_Ankusha_Royal.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_weapons/previews/IPK_Wpn_Arrow_Anjalika.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_weapons/previews/IPK_Wpn_Arrow_Ardhachandra.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_weapons/previews/IPK_Wpn_Arrow_Barbed.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_weapons/previews/IPK_Wpn_Arrow_Bundle.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_weapons/previews/IPK_Wpn_Arrow_Gold.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_weapons/previews/IPK_Wpn_Arrow_Nagastra.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_weapons/previews/IPK_Wpn_Arrow_Needle.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_weapons/previews/IPK_Wpn_Arrow_Sheaf.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_weapons/previews/IPK_Wpn_Arrows_Spent.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_weapons/previews/IPK_Wpn_Bow_Bamboo.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_weapons/previews/IPK_Wpn_Bow_Composite.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_weapons/previews/IPK_Wpn_Bow_Composite_Broken.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_weapons/previews/IPK_Wpn_Bow_Gandiva.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_weapons/previews/IPK_Wpn_Bow_Sharanga.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_weapons/previews/IPK_Wpn_Bow_Vijaya.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_weapons/previews/IPK_Wpn_Bow_Vijaya_Broken.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_weapons/previews/IPK_Wpn_Chakra_Battle.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_weapons/previews/IPK_Wpn_Chakra_Sudarshana.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_weapons/previews/IPK_Wpn_Chakram_Ring.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_weapons/previews/IPK_Wpn_Debris_Kurukshetra.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_weapons/previews/IPK_Wpn_Dhal_Bronze.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_weapons/previews/IPK_Wpn_Dhal_Cane.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_weapons/previews/IPK_Wpn_Dhal_Hide.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_weapons/previews/IPK_Wpn_Dhal_Royal.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_weapons/previews/IPK_Wpn_Gada_Bhima.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_weapons/previews/IPK_Wpn_Gada_Bronze.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_weapons/previews/IPK_Wpn_Gada_Duryodhana.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_weapons/previews/IPK_Wpn_Gada_Kaumodaki.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_weapons/previews/IPK_Wpn_Gada_Training.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_weapons/previews/IPK_Wpn_Hala_Balarama.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_weapons/previews/IPK_Wpn_Khadga_Broad.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_weapons/previews/IPK_Wpn_Khadga_Curved.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_weapons/previews/IPK_Wpn_Khadga_Nandaka.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_weapons/previews/IPK_Wpn_Khadga_Royal.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_weapons/previews/IPK_Wpn_Khadga_Straight.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_weapons/previews/IPK_Wpn_Mudgara.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_weapons/previews/IPK_Wpn_Parashu_Parashurama.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_weapons/previews/IPK_Wpn_Parashu_Soldier.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_weapons/previews/IPK_Wpn_Pasha_Divine.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_weapons/previews/IPK_Wpn_Pasha_Rope.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_weapons/previews/IPK_Wpn_Quiver_ArjunaSteel.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_weapons/previews/IPK_Wpn_Quiver_Chariot_Sun.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_weapons/previews/IPK_Wpn_Quiver_Chariot_Teak.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_weapons/previews/IPK_Wpn_Quiver_EnamelGold.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_weapons/previews/IPK_Wpn_Quiver_Leather.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_weapons/previews/IPK_Wpn_Quiver_LeatherGold.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_weapons/previews/IPK_Wpn_Rack_Gada.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_weapons/previews/IPK_Wpn_Rack_Spears.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_weapons/previews/IPK_Wpn_Sharashayya.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_weapons/previews/IPK_Wpn_Spear_Kunta.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_weapons/previews/IPK_Wpn_Spear_Kunta_Broken.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_weapons/previews/IPK_Wpn_Spear_Shakti.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_weapons/previews/IPK_Wpn_Spear_Tomara.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_weapons/previews/IPK_Wpn_Spear_Vasavi.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_weapons/previews/IPK_Wpn_Stand_Bow.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_weapons/previews/IPK_Wpn_Stand_Bow_Empty.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_weapons/previews/IPK_Wpn_Stand_Swords.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_weapons/previews/IPK_Wpn_Trishul_Battle.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_weapons/previews/IPK_Wpn_Trishul_Shiva.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_weapons/previews/IPK_Wpn_Vajra_Bronze.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_weapons/previews/IPK_Wpn_Vajra_Indra.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/assets/india_pack/props_weapons/wlib.py",
+     "status": "added"
+    },
+    {
+     "path": "studio/fx/dwaraka_water/dwaraka_water.py",
+     "status": "added"
+    },
+    {
+     "path": "studio/fx/dwaraka_water/dwaraka_water_contact_sheet.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/fx/dwaraka_water/frames/dwaraka_water_0001.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/fx/dwaraka_water/frames/dwaraka_water_0050.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/fx/dwaraka_water/frames/dwaraka_water_0080.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/fx/dwaraka_water/frames/dwaraka_water_0100.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/fx/dwaraka_water/frames/dwaraka_water_0115.jpg",
+     "status": "added"
+    },
+    {
+     "path": "studio/fx/dwaraka_water/frames/dwaraka_water_0128.jpg",
+     "status": "added"
+    },
+    {
+     "path": "world/unbuilt_worlds/exile_camps/build_exile_camps.py",
+     "status": "added"
+    },
+    {
+     "path": "world/unbuilt_worlds/exile_camps/layout.json",
+     "status": "added"
+    },
+    {
+     "path": "world/unbuilt_worlds/exile_camps/renders/Exile_camp_dusk.jpg",
+     "status": "added"
+    },
+    {
+     "path": "world/unbuilt_worlds/exile_camps/renders/Exile_lake_morning.jpg",
+     "status": "added"
+    },
+    {
+     "path": "world/unbuilt_worlds/exile_camps/uwkit.py",
+     "status": "added"
+    },
+    {
+     "path": "world/unbuilt_worlds/exile_camps/world_index.json",
+     "status": "added"
+    },
+    {
+     "path": "world/unbuilt_worlds/hastinapur/build_hastinapur.py",
+     "status": "added"
+    },
+    {
+     "path": "world/unbuilt_worlds/hastinapur/hastinapur_city_street.jpg",
+     "status": "added"
+    },
+    {
+     "path": "world/unbuilt_worlds/hastinapur/hastinapur_city_wide.jpg",
+     "status": "added"
+    },
+    {
+     "path": "world/unbuilt_worlds/hastinapur/layout.json",
+     "status": "added"
+    },
+    {
+     "path": "world/unbuilt_worlds/hastinapur/world_index.json",
+     "status": "added"
+    },
+    {
+     "path": "world/unbuilt_worlds/hill_kingdoms/build_hill_kingdoms.py",
+     "status": "added"
+    },
+    {
+     "path": "world/unbuilt_worlds/hill_kingdoms/layout.json",
+     "status": "added"
+    },
+    {
+     "path": "world/unbuilt_worlds/hill_kingdoms/renders/Hill_valley_wide.jpg",
+     "status": "added"
+    },
+    {
+     "path": "world/unbuilt_worlds/hill_kingdoms/renders/Hill_village_lane.jpg",
+     "status": "added"
+    },
+    {
+     "path": "world/unbuilt_worlds/hill_kingdoms/uwkit.py",
+     "status": "added"
+    },
+    {
+     "path": "world/unbuilt_worlds/hill_kingdoms/world_index.json",
+     "status": "added"
+    },
+    {
+     "path": "world/unbuilt_worlds/mathura/README.md",
+     "status": "added"
+    },
+    {
+     "path": "world/unbuilt_worlds/mathura/build_mathura.py",
+     "status": "added"
+    },
+    {
+     "path": "world/unbuilt_worlds/mathura/layout.json",
+     "status": "added"
+    },
+    {
+     "path": "world/unbuilt_worlds/mathura/mlib.py",
+     "status": "added"
+    },
+    {
+     "path": "world/unbuilt_worlds/mathura/renders/Mathura_arena.jpg",
+     "status": "added"
+    },
+    {
+     "path": "world/unbuilt_worlds/mathura/renders/Mathura_dawn.jpg",
+     "status": "added"
+    },
+    {
+     "path": "world/unbuilt_worlds/mathura/world_index.json",
+     "status": "added"
+    },
+    {
+     "path": "world/unbuilt_worlds/panchala/README.md",
+     "status": "added"
+    },
+    {
+     "path": "world/unbuilt_worlds/panchala/build_panchala.py",
+     "status": "added"
+    },
+    {
+     "path": "world/unbuilt_worlds/panchala/layout.json",
+     "status": "added"
+    },
+    {
+     "path": "world/unbuilt_worlds/panchala/renders/Panchala_city.jpg",
+     "status": "added"
+    },
+    {
+     "path": "world/unbuilt_worlds/panchala/renders/Panchala_under_fish.jpg",
+     "status": "added"
+    },
+    {
+     "path": "world/unbuilt_worlds/panchala/renders/Panchala_wide.jpg",
+     "status": "added"
+    },
+    {
+     "path": "world/unbuilt_worlds/panchala/world_index.json",
+     "status": "added"
+    },
+    {
+     "path": "world/unbuilt_worlds/vishvarupa/build_vishvarupa.py",
+     "status": "added"
+    },
+    {
+     "path": "world/unbuilt_worlds/vishvarupa/layout.json",
+     "status": "added"
+    },
+    {
+     "path": "world/unbuilt_worlds/vishvarupa/renders/Vishvarupa_upward.jpg",
+     "status": "added"
+    },
+    {
+     "path": "world/unbuilt_worlds/vishvarupa/renders/Vishvarupa_wide_symmetric.jpg",
+     "status": "added"
+    },
+    {
+     "path": "world/unbuilt_worlds/vishvarupa/uwkit.py",
+     "status": "added"
+    },
+    {
+     "path": "world/unbuilt_worlds/vishvarupa/world_index.json",
+     "status": "added"
+    }
+   ],
+   "files_source": "git tree diff (compare API capped at 300 files)",
+   "head_sha": "b494db344c88cb7e78696610332fedda1b9a9070",
+   "id": "T2",
+   "merge_base": "322470457e99dc844cd160329993efdd8d155421",
+   "name": "worlds and India assets",
+   "prs": [
+    {
+     "base": "main",
+     "draft": false,
+     "merged": true,
+     "number": 38,
+     "state": "closed",
+     "title": "India pack: period Indian asset kit, six missing world blockouts and Dwaraka water FX"
+    }
+   ],
+   "pushed": true,
+   "status": "diverged"
+  },
+  {
+   "ahead_by": 3,
+   "allowed": [
+    "studio/episodes/",
+    "studio/cast/"
+   ],
+   "behind_by": 6,
+   "branch": "claude/duet-t3-series-episodes-cast",
+   "commits": 3,
+   "files": [
+    {
+     "path": "studio/cast/abhimanyu/passport.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/cast/adhiratha/passport.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/cast/agni/passport.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/cast/amba/passport.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/cast/ambalika/passport.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/cast/ambika/passport.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/cast/ambika_maid/passport.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/cast/ashvatthama/passport.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/cast/ashvins/passport.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/cast/ashwapati/passport.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/cast/aswasena/passport.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/cast/balarama/passport.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/cast/bharata_boy/passport.md",
+     "status": "modified"
+    },
+    {
+     "path": "studio/cast/bhima/passport.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/cast/bhishma/passport.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/cast/brahma/passport.md",
+     "status": "modified"
+    },
+    {
+     "path": "studio/cast/brahmana_daughter/passport.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/cast/brahmana_son/passport.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/cast/brahmana_wife/passport.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/cast/brihadashwa/passport.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/cast/brihadbala/passport.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/cast/chedi_queen/passport.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/cast/chedi_queen_mother/passport.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/cast/chitrangada/passport.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/cast/chitravahana/passport.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/cast/damayanti/passport.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/cast/daruka/passport.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/cast/devavrata/passport.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/cast/dharma/passport.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/cast/dhatreyika/passport.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/cast/dhaumya/passport.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/cast/dhrishtadyumna/passport.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/cast/dhritarashtra/passport.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/cast/draupadi/passport.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/cast/drona/passport.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/cast/drupada/passport.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/cast/duhshala/passport.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/cast/duhshasana/passport.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/cast/duhshasana_son/passport.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/cast/durvasa/passport.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/cast/duryodhana/passport.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/cast/dushmanta/passport.md",
+     "status": "modified"
+    },
+    {
+     "path": "studio/cast/dvapara/passport.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/cast/dwaitavana_brahmana/passport.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/cast/dyu/passport.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/cast/dyu_wife/passport.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/cast/dyumatsena/passport.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/cast/ekachakra_brahmana/passport.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/cast/ekalavya/passport.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/cast/fisher_chief/passport.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/cast/forest_hunter/passport.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/cast/gandhari/passport.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/cast/ganesha/passport.md",
+     "status": "modified"
+    },
+    {
+     "path": "studio/cast/ganga/passport.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/cast/gate_guardian/passport.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/cast/ghatotkacha/passport.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/cast/hanuman/passport.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/cast/hidimba/passport.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/cast/hidimbi/passport.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/cast/indra/passport.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/cast/indrasena_boy/passport.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/cast/indrasena_girl/passport.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/cast/jara/passport.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/cast/jarasandha/passport.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/cast/jayadratha/passport.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/cast/jimuta/passport.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/cast/jivala/passport.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/cast/kali/passport.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/cast/kanwa/passport.md",
+     "status": "modified"
+    },
+    {
+     "path": "studio/cast/karkotaka/passport.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/cast/kesini/passport.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/cast/kichaka/passport.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/cast/kindama/passport.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/cast/kirata_shiva/passport.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/cast/kotika/passport.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/cast/kripa/passport.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/cast/kripi/passport.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/cast/kritavarma/passport.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/cast/kubera/passport.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/cast/kunti/passport.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/cast/kunti_nurse/passport.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/cast/kuru_minister/passport.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/cast/lakshmana_kumara/passport.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/cast/madri/passport.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/cast/mahabhisha/passport.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/cast/malavi/passport.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/cast/mandavya/passport.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/cast/markandeya/passport.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/cast/matali/passport.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/cast/maya/passport.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/cast/menaka/passport.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/cast/nakula/passport.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/cast/nala/passport.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/cast/nala_bahuka/passport.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/cast/narada/passport.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/cast/nishada_woman/passport.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/cast/panchala_charioteer/passport.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/cast/pandu/passport.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/cast/parashara/passport.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/cast/parashurama/passport.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/cast/parnada/passport.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/cast/pratikamin/passport.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/cast/pratipa/passport.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/cast/prishati/passport.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/cast/purochana/passport.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/cast/pushkara/passport.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/cast/radha_suta/passport.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/cast/rituparna/passport.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/cast/sahadeva/passport.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/cast/saivya/passport.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/cast/salwa/passport.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/cast/sanjaya/passport.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/cast/satyaki/passport.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/cast/satyavan/passport.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/cast/satyavati/passport.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/cast/savitri/passport.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/cast/savitri_devi/passport.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/cast/shakuni/passport.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/cast/shakuntala/passport.md",
+     "status": "modified"
+    },
+    {
+     "path": "studio/cast/shantanu/passport.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/cast/shikhandi/passport.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/cast/shishupala/passport.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/cast/shiva/passport.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/cast/sri/passport.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/cast/subhadra/passport.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/cast/sudeshna/passport.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/cast/sudeva/passport.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/cast/sumitra/passport.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/cast/sunanda/passport.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/cast/surya/passport.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/cast/susarman/passport.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/cast/suvala/passport.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/cast/ulupi/passport.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/cast/uma/passport.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/cast/uttara/passport.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/cast/uttara_kumara/passport.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/cast/vaka/passport.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/cast/varga/passport.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/cast/varshneya/passport.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/cast/varuna/passport.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/cast/vasishtha/passport.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/cast/vayu/passport.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/cast/vichitravirya/passport.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/cast/vidarbha_queen/passport.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/cast/vidura/passport.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/cast/vidura_boatman/passport.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/cast/vidura_miner/passport.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/cast/vikarna/passport.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/cast/virata/passport.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/cast/viswamitra/passport.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/cast/vriddhakshatra/passport.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/cast/vyasa/passport.md",
+     "status": "modified"
+    },
+    {
+     "path": "studio/cast/yaja/passport.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/cast/yaksha/passport.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/cast/yama/passport.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/cast/yudhishthira/passport.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/cast/yuyutsu/passport.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/episodes/CANON_WARNINGS.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/episodes/SERIES_PROGRESS_SHEET.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/episodes/_series_spec/AGENT_BRIEF.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/episodes/_series_spec/build_progress_sheet.py",
+     "status": "added"
+    },
+    {
+     "path": "studio/episodes/_series_spec/validate_specs.py",
+     "status": "added"
+    },
+    {
+     "path": "studio/episodes/s1e01_the_scribe/canon_check.md",
+     "status": "modified"
+    },
+    {
+     "path": "studio/episodes/s1e01_the_scribe/sc02/blockout_sc02.py",
+     "status": "added"
+    },
+    {
+     "path": "studio/episodes/s1e01_the_scribe/sc02/canon_check.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/episodes/s1e01_the_scribe/sc02/dialogue_cues.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/episodes/s1e01_the_scribe/sc02/frame_prompts.md",
+     "status": "modified"
+    },
+    {
+     "path": "studio/episodes/s1e01_the_scribe/sc02/motion_prompts.md",
+     "status": "modified"
+    },
+    {
+     "path": "studio/episodes/s1e01_the_scribe/sc02/shots.json",
+     "status": "modified"
+    },
+    {
+     "path": "studio/episodes/s1e01_the_scribe/sc02/shots.md",
+     "status": "modified"
+    },
+    {
+     "path": "studio/episodes/s1e01_the_scribe/sc03/blockout_sc03.py",
+     "status": "added"
+    },
+    {
+     "path": "studio/episodes/s1e01_the_scribe/sc03/canon_check.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/episodes/s1e01_the_scribe/sc03/dialogue_cues.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/episodes/s1e01_the_scribe/sc03/frame_prompts.md",
+     "status": "modified"
+    },
+    {
+     "path": "studio/episodes/s1e01_the_scribe/sc03/motion_prompts.md",
+     "status": "modified"
+    },
+    {
+     "path": "studio/episodes/s1e01_the_scribe/sc03/shots.json",
+     "status": "modified"
+    },
+    {
+     "path": "studio/episodes/s1e01_the_scribe/sc03/shots.md",
+     "status": "modified"
+    },
+    {
+     "path": "studio/episodes/s1e02_the_river_and_the_vow/canon_check.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/episodes/s1e02_the_river_and_the_vow/episode.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/episodes/s1e02_the_river_and_the_vow/shots.json",
+     "status": "added"
+    },
+    {
+     "path": "studio/episodes/s1e02_the_river_and_the_vow/sound_cues.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/episodes/s1e03_three_princesses_three_sons/canon_check.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/episodes/s1e03_three_princesses_three_sons/episode.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/episodes/s1e03_three_princesses_three_sons/shots.json",
+     "status": "added"
+    },
+    {
+     "path": "studio/episodes/s1e03_three_princesses_three_sons/sound_cues.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/episodes/s1e04_born_of_gods/canon_check.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/episodes/s1e04_born_of_gods/episode.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/episodes/s1e04_born_of_gods/shots.json",
+     "status": "added"
+    },
+    {
+     "path": "studio/episodes/s1e04_born_of_gods/sound_cues.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/episodes/s1e05_the_tournament/canon_check.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/episodes/s1e05_the_tournament/episode.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/episodes/s1e05_the_tournament/shots.json",
+     "status": "added"
+    },
+    {
+     "path": "studio/episodes/s1e05_the_tournament/sound_cues.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/episodes/s2e06_the_house_of_lac/canon_check.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/episodes/s2e06_the_house_of_lac/episode.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/episodes/s2e06_the_house_of_lac/shots.json",
+     "status": "added"
+    },
+    {
+     "path": "studio/episodes/s2e06_the_house_of_lac/sound_cues.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/episodes/s2e07_the_swayamvara/canon_check.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/episodes/s2e07_the_swayamvara/episode.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/episodes/s2e07_the_swayamvara/shots.json",
+     "status": "added"
+    },
+    {
+     "path": "studio/episodes/s2e07_the_swayamvara/sound_cues.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/episodes/s2e08_khandava/canon_check.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/episodes/s2e08_khandava/episode.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/episodes/s2e08_khandava/shots.json",
+     "status": "added"
+    },
+    {
+     "path": "studio/episodes/s2e08_khandava/sound_cues.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/episodes/s3e09_the_hall_of_illusions/canon_check.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/episodes/s3e09_the_hall_of_illusions/episode.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/episodes/s3e09_the_hall_of_illusions/shots.json",
+     "status": "added"
+    },
+    {
+     "path": "studio/episodes/s3e09_the_hall_of_illusions/sound_cues.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/episodes/s3e10_the_dice/canon_check.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/episodes/s3e10_the_dice/episode.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/episodes/s3e10_the_dice/shots.json",
+     "status": "added"
+    },
+    {
+     "path": "studio/episodes/s3e10_the_dice/sound_cues.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/episodes/s4e11_the_hunter/canon_check.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/episodes/s4e11_the_hunter/episode.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/episodes/s4e11_the_hunter/shots.json",
+     "status": "added"
+    },
+    {
+     "path": "studio/episodes/s4e11_the_hunter/sound_cues.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/episodes/s4e12_nala_and_damayanti/canon_check.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/episodes/s4e12_nala_and_damayanti/episode.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/episodes/s4e12_nala_and_damayanti/shots.json",
+     "status": "added"
+    },
+    {
+     "path": "studio/episodes/s4e12_nala_and_damayanti/sound_cues.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/episodes/s4e13_bhima_and_hanuman/canon_check.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/episodes/s4e13_bhima_and_hanuman/episode.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/episodes/s4e13_bhima_and_hanuman/shots.json",
+     "status": "added"
+    },
+    {
+     "path": "studio/episodes/s4e13_bhima_and_hanuman/sound_cues.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/episodes/s4e14_savitri/canon_check.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/episodes/s4e14_savitri/episode.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/episodes/s4e14_savitri/shots.json",
+     "status": "added"
+    },
+    {
+     "path": "studio/episodes/s4e14_savitri/sound_cues.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/episodes/s4e15_the_year_in_disguise/canon_check.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/episodes/s4e15_the_year_in_disguise/episode.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/episodes/s4e15_the_year_in_disguise/shots.json",
+     "status": "added"
+    },
+    {
+     "path": "studio/episodes/s4e15_the_year_in_disguise/sound_cues.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/episodes/s5e16_the_embassy/canon_check.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/episodes/s5e16_the_embassy/episode.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/episodes/s5e16_the_embassy/shots.json",
+     "status": "added"
+    },
+    {
+     "path": "studio/episodes/s5e16_the_embassy/sound_cues.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/episodes/s5e17_the_gita/canon_check.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/episodes/s5e17_the_gita/episode.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/episodes/s5e17_the_gita/shots.json",
+     "status": "added"
+    },
+    {
+     "path": "studio/episodes/s5e17_the_gita/sound_cues.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/episodes/s5e18_bed_of_arrows/canon_check.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/episodes/s5e18_bed_of_arrows/episode.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/episodes/s5e18_bed_of_arrows/shots.json",
+     "status": "added"
+    },
+    {
+     "path": "studio/episodes/s5e18_bed_of_arrows/sound_cues.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/episodes/s6e19_the_wheel_formation/canon_check.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/episodes/s6e19_the_wheel_formation/episode.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/episodes/s6e19_the_wheel_formation/shots.json",
+     "status": "added"
+    },
+    {
+     "path": "studio/episodes/s6e19_the_wheel_formation/sound_cues.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/episodes/s6e20_night_battle/canon_check.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/episodes/s6e20_night_battle/episode.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/episodes/s6e20_night_battle/shots.json",
+     "status": "added"
+    },
+    {
+     "path": "studio/episodes/s6e20_night_battle/sound_cues.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/episodes/s6e21_the_anjalika/canon_check.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/episodes/s6e21_the_anjalika/episode.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/episodes/s6e21_the_anjalika/shots.json",
+     "status": "added"
+    },
+    {
+     "path": "studio/episodes/s6e21_the_anjalika/sound_cues.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/episodes/s6e22_the_mace/canon_check.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/episodes/s6e22_the_mace/episode.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/episodes/s6e22_the_mace/shots.json",
+     "status": "added"
+    },
+    {
+     "path": "studio/episodes/s6e22_the_mace/sound_cues.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/episodes/s7e23_the_night_raid/canon_check.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/episodes/s7e23_the_night_raid/episode.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/episodes/s7e23_the_night_raid/shots.json",
+     "status": "added"
+    },
+    {
+     "path": "studio/episodes/s7e23_the_night_raid/sound_cues.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/episodes/s7e24_gandharis_curse/canon_check.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/episodes/s7e24_gandharis_curse/episode.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/episodes/s7e24_gandharis_curse/shots.json",
+     "status": "added"
+    },
+    {
+     "path": "studio/episodes/s7e24_gandharis_curse/sound_cues.md",
+     "status": "added"
+    }
+   ],
+   "files_source": "compare API",
+   "head_sha": "166f4fcb6d4ed8681c4625ed962889d666301049",
+   "id": "T3",
+   "merge_base": "deedbdb86eab05c1d6a106752e2b57026c7d43d0",
+   "name": "series episodes and cast",
+   "prs": [
+    {
+     "base": "main",
+     "draft": true,
+     "merged": false,
+     "number": 42,
+     "state": "open",
+     "title": "Series specs: S1E01 scenes 2-3, S1E02-S7E24 specs, 157 cast passports"
+    }
+   ],
+   "pushed": true,
+   "status": "diverged"
+  },
+  {
+   "ahead_by": 2,
+   "allowed": [
+    "tools/studio_hub/",
+    "studio/tools/moves_automation/",
+    "docs/MASTER_PROGRESS_SHEET.md",
+    "docs/QA_AUDIT_REPORT.md",
+    "docs/NAVEEN_5090_RUNBOOK.md"
+   ],
+   "behind_by": 6,
+   "branch": "claude/duet-t4-prod-hub-qa-automation",
+   "commits": 2,
+   "files": [
+    {
+     "path": "docs/MASTER_PROGRESS_SHEET.md",
+     "status": "added"
+    },
+    {
+     "path": "docs/NAVEEN_5090_RUNBOOK.md",
+     "status": "added"
+    },
+    {
+     "path": "docs/QA_AUDIT_REPORT.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/tools/moves_automation/CHARUCO_CHECKLIST.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/tools/moves_automation/README.md",
+     "status": "added"
+    },
+    {
+     "path": "studio/tools/moves_automation/export_validator.py",
+     "status": "added"
+    },
+    {
+     "path": "studio/tools/moves_automation/freemocap_io.py",
+     "status": "added"
+    },
+    {
+     "path": "studio/tools/moves_automation/moves_map.py",
+     "status": "added"
+    },
+    {
+     "path": "studio/tools/moves_automation/render_queue.json",
+     "status": "added"
+    },
+    {
+     "path": "studio/tools/moves_automation/render_queue_dispatcher.py",
+     "status": "added"
+    },
+    {
+     "path": "studio/tools/moves_automation/retarget_core.py",
+     "status": "added"
+    },
+    {
+     "path": "studio/tools/moves_automation/retarget_freemocap_10moves.py",
+     "status": "added"
+    },
+    {
+     "path": "studio/tools/moves_automation/run_overnight.ps1",
+     "status": "added"
+    },
+    {
+     "path": "studio/tools/moves_automation/tests/conftest.py",
+     "status": "added"
+    },
+    {
+     "path": "studio/tools/moves_automation/tests/synth_mocap.py",
+     "status": "added"
+    },
+    {
+     "path": "studio/tools/moves_automation/tests/synth_session.py",
+     "status": "added"
+    },
+    {
+     "path": "studio/tools/moves_automation/tests/test_export_validator.py",
+     "status": "added"
+    },
+    {
+     "path": "studio/tools/moves_automation/tests/test_freemocap_io.py",
+     "status": "added"
+    },
+    {
+     "path": "studio/tools/moves_automation/tests/test_moves_map.py",
+     "status": "added"
+    },
+    {
+     "path": "studio/tools/moves_automation/tests/test_render_queue.py",
+     "status": "added"
+    },
+    {
+     "path": "studio/tools/moves_automation/tests/test_retarget_bpy.py",
+     "status": "added"
+    },
+    {
+     "path": "studio/tools/moves_automation/tests/test_retarget_core.py",
+     "status": "added"
+    },
+    {
+     "path": "studio/tools/moves_automation/tests/test_round2_features.py",
+     "status": "added"
+    },
+    {
+     "path": "studio/tools/moves_automation/tests/test_session_e2e.py",
+     "status": "added"
+    },
+    {
+     "path": "studio/tools/moves_automation/tests/test_verify_renders.py",
+     "status": "added"
+    },
+    {
+     "path": "studio/tools/moves_automation/verify_renders.py",
+     "status": "added"
+    },
+    {
+     "path": "tools/studio_hub/README.md",
+     "status": "added"
+    },
+    {
+     "path": "tools/studio_hub/build_hub.py",
+     "status": "added"
+    },
+    {
+     "path": "tools/studio_hub/build_progress_sheet.py",
+     "status": "added"
+    },
+    {
+     "path": "tools/studio_hub/dashboard.html",
+     "status": "added"
+    },
+    {
+     "path": "tools/studio_hub/data/pr_snapshot.json",
+     "status": "added"
+    },
+    {
+     "path": "tools/studio_hub/data/progress_snapshot.json",
+     "status": "added"
+    },
+    {
+     "path": "tools/studio_hub/data/prs_progress_snapshot.json",
+     "status": "added"
+    },
+    {
+     "path": "tools/studio_hub/hub_data.py",
+     "status": "added"
+    },
+    {
+     "path": "tools/studio_hub/patches/asset_id_fixes.csv",
+     "status": "added"
+    },
+    {
+     "path": "tools/studio_hub/patches/credits_missing.md",
+     "status": "added"
+    },
+    {
+     "path": "tools/studio_hub/patches/shot_routes.json",
+     "status": "added"
+    },
+    {
+     "path": "tools/studio_hub/qa_assets.py",
+     "status": "added"
+    },
+    {
+     "path": "tools/studio_hub/qa_common.py",
+     "status": "added"
+    },
+    {
+     "path": "tools/studio_hub/qa_concept_rebuild.py",
+     "status": "added"
+    },
+    {
+     "path": "tools/studio_hub/qa_credits.py",
+     "status": "added"
+    },
+    {
+     "path": "tools/studio_hub/qa_library.py",
+     "status": "added"
+    },
+    {
+     "path": "tools/studio_hub/qa_passports.py",
+     "status": "added"
+    },
+    {
+     "path": "tools/studio_hub/qa_prompts.py",
+     "status": "added"
+    },
+    {
+     "path": "tools/studio_hub/qa_results.json",
+     "status": "added"
+    },
+    {
+     "path": "tools/studio_hub/qa_shots.py",
+     "status": "added"
+    },
+    {
+     "path": "tools/studio_hub/run_qa.py",
+     "status": "added"
+    },
+    {
+     "path": "tools/studio_hub/tests/test_build_hub.py",
+     "status": "added"
+    },
+    {
+     "path": "tools/studio_hub/tests/test_progress_sheet.py",
+     "status": "added"
+    },
+    {
+     "path": "tools/studio_hub/tests/test_qa_assets.py",
+     "status": "added"
+    },
+    {
+     "path": "tools/studio_hub/tests/test_qa_concept_rebuild.py",
+     "status": "added"
+    },
+    {
+     "path": "tools/studio_hub/tests/test_qa_credits.py",
+     "status": "added"
+    },
+    {
+     "path": "tools/studio_hub/tests/test_qa_library.py",
+     "status": "added"
+    },
+    {
+     "path": "tools/studio_hub/tests/test_qa_passports.py",
+     "status": "added"
+    },
+    {
+     "path": "tools/studio_hub/tests/test_qa_prompts.py",
+     "status": "added"
+    },
+    {
+     "path": "tools/studio_hub/tests/test_qa_shots.py",
+     "status": "added"
+    }
+   ],
+   "files_source": "compare API",
+   "head_sha": "1deed82f2798ac9266100225cbddeebd467d4a64",
+   "id": "T4",
+   "merge_base": "deedbdb86eab05c1d6a106752e2b57026c7d43d0",
+   "name": "production hub and QA automation",
+   "prs": [
+    {
+     "base": "main",
+     "draft": true,
+     "merged": false,
+     "number": 41,
+     "state": "open",
+     "title": "Production hub: QA suite, dashboard, move-capture retargeting, 5090 queue"
+    }
+   ],
+   "pushed": true,
+   "status": "diverged"
+  }
+ ],
+ "t1_base_check": {
+  "available": true,
+  "branch_merge_base": "dcca5a0f39bbcfc61fab59c1eb3eff5006527904",
+  "pr": 37,
+  "pr_head_ancestor_of_branch": true,
+  "pr_head_is_merge_base": true,
+  "pr_head_ref": "claude/project-thread-wlsqaj",
+  "pr_head_sha": "dcca5a0f39bbcfc61fab59c1eb3eff5006527904",
+  "pr_head_vs_branch_ahead_by": 4,
+  "pr_head_vs_branch_behind_by": 0,
+  "pr_head_vs_branch_status": "ahead",
+  "pr_state": "merged"
+ }
+}

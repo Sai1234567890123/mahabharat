@@ -710,6 +710,8 @@ def test_real_queue_dry_run_with_one_captured_move(env, capsys):
     q = rq.build_queue("eevee")
     q["settings"] = rq.deep_merge(q["settings"], {"captures_dir": str(env["tmp"] / "captures"),
                                                   "blender": str(env["fake"]), "min_free_disk_gb": 0})
+    # point the assemble script at a path that does not exist, so the blocked path is tested
+    q["settings"]["assemble"]["script"] = str(env["tmp"] / "missing" / "assemble_shot.py")
     env["queue"].write_text(json.dumps(q))
     capture(env)
     assert run(env, "--dry-run") == 0

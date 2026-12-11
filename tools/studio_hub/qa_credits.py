@@ -270,7 +270,7 @@ def _md_files(repo: Path) -> list[Path]:
         parts = p.relative_to(repo).parts
         if any(x in LOG_SKIP_DIRS for x in parts[:-1]):
             continue
-        if p.relative_to(repo).as_posix() == CREDITS_REL:
+        if p.relative_to(repo).as_posix() in (CREDITS_REL, PATCH_REL):
             continue
         out.append(p)
     return out

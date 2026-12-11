@@ -1,0 +1,33 @@
+{
+  "title": "Arjuna's war chariot (ratha)",
+  "pivot": "midway between the axles, on the ground; front toward -Y (Blender)",
+  "note": "horse team from the repo (krk_horse_team) fits this origin: yoke 4.75 m ahead",
+  "use": "static prop or vehicle body; wheels are part of the mesh",
+  "textures": {
+    "BC": "T_KRK_ArjunaRatha_BC.png",
+    "ORM": "T_KRK_ArjunaRatha_ORM.png",
+    "N": "T_KRK_ArjunaRatha_N.png"
+  },
+  "texture_size": 4096,
+  "name": "KRK_ArjunaRatha",
+  "fbx": "SM_KRK_ArjunaRatha.fbx",
+  "size_m": [
+    3.323,
+    7.841,
+    6.165
+  ],
+  "tris": 52496,
+  "collision": [
+    "UCX_SM_KRK_ArjunaRatha_00",
+    "UCX_SM_KRK_ArjunaRatha_01",
+    "UCX_SM_KRK_ArjunaRatha_02",
+    "UCX_SM_KRK_ArjunaRatha_03",
+    "UCX_SM_KRK_ArjunaRatha_04",
+    "UCX_SM_KRK_ArjunaRatha_05",
+    "UCX_SM_KRK_ArjunaRatha_06",
+    "UCX_SM_KRK_ArjunaRatha_07",
+    "UCX_SM_KRK_ArjunaRatha_08",
+    "UCX_SM_KRK_ArjunaRatha_09"
+  ],
+  "material": "M_KRK_ArjunaRatha"
+}

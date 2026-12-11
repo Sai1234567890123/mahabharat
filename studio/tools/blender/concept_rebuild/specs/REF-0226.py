@@ -20,9 +20,9 @@ CHECKLIST = [
     dict(item="Golden-hour backlight with warm rim outlines and deep indigo/crimson-brown shadows, embers", src="lighting / vfx", visual=True),
     dict(item="Sunset amber, burnished gold, crimson banner, burnt umber shadows; cel-shaded", src="palette / art_style", visual=True),
 ]
-VISUAL = {7: "fail: preview 3 camera sits too close: a golden spoked wheel and the ratha fill the frame, the setting sun is hidden behind the chariot and only orange sky edges show; no readable rim-lit silhouette against the sun",
-          8: "partial: amber/orange, burnished gold, crimson banner and umber shadows with posterized cel look are present, but the composition reads as a wheel close-up, Arjuna is cropped at the right edge. NOT DONE: pull the camera back ~3 m and lower the sun into view"}
-CAM = (2.2, -2.6, 1.0)
+VISUAL = {7: "partial: preview 4 (camera pulled back 3 m) shows the giant low orange sun on the horizon behind the ratha with warm backlight and umber shadows, but the chariot body covers most of the sun and Arjuna is a small dark figure on top (0.016 < 0.03), not a clear rim-lit silhouette against the disc",
+          8: "partial: amber, burnished gold wheels, crimson banners and umber shadows with posterized cel look; the flat banner plane reads as a hard red rectangle, sky is dusty pink, no ink outlines. NOT DONE (gate fail): raise Arjuna / lower the chariot in frame so he stands against the sun"}
+CAM = (2.6, -5.6, 0.8)   # preview 4: pulled back ~3 m
 
 
 def build(k):
@@ -30,9 +30,10 @@ def build(k):
     rnd = random.Random(2)
     k.render_setup(samples=20, style="anime", exposure=0.1)
     k.world_sky(zenith=(0.12, 0.08, 0.25), horizon=(1.0, 0.45, 0.12), ground=(0.2, 0.1, 0.05), strength=1.1)
-    k.sun(azimuth=170, elevation=6, color=(1.0, 0.55, 0.2), strength=5.0, angle=2)
-    k.tag(k.sphere("sunset_sun", 9, (-6, 80, 7), k.emission("sun_m", (1.0, 0.62, 0.2), 8), seg=40), "sun")
-    k.tag(k.sphere("sun_glow", 14, (-6, 82, 7), k.glow_falloff("sun_glow_m", (1.0, 0.45, 0.1), 3, 2), seg=40), "sun")
+    k.sun(azimuth=174, elevation=9, color=(1.0, 0.55, 0.2), strength=5.0, angle=2)
+    # giant low sun sitting on the horizon directly behind Arjuna (bottom edge sunk below the plain)
+    k.tag(k.sphere("sunset_sun", 18, (-10.5, 90, 16), k.emission("sun_m", (1.0, 0.62, 0.2), 8), seg=48), "sun")
+    k.tag(k.sphere("sun_glow", 26, (-10.5, 93, 16), k.glow_falloff("sun_glow_m", (1.0, 0.45, 0.1), 3, 2), seg=48), "sun")
     k.ground(size=400, c1=(0.25, 0.13, 0.06), c2=(0.42, 0.24, 0.1), scale=0.5)
     k.mountains((0, 140, 0), 300, 18, m=k.mat("far_hills", (0.25, 0.1, 0.12), 0.9), seed=3)
     gold = k.mat("gold", (1.0, 0.68, 0.2), 0.3, metal=1.0)
@@ -57,6 +58,6 @@ def build(k):
         k.tag(o, "wreck")
     k.soldier_line(-20, 20, 55, 30, kind="krk_kaurava_soldier", m=k.silhouette_mat("sil", (0.06, 0.02, 0.03)), seed=4, tag_name="army")
     k.motes((0, 15, 3), (10, 12, 4), n=150, r=(0.02, 0.05), color=(1.0, 0.55, 0.15), strength=10, seed=5, name="embers")
-    k.camera(CAM, (-1.6, 6.0, 3.6), lens=28)
+    k.camera(CAM, (0.1, 6.1, 4.2), lens=28)
     k.post(mist=(30, 80, (0.9, 0.45, 0.2), 0.4), bloom=0.8, bloom_threshold=0.85, posterize=9, ink=0.8, vignette=0.3,
            saturation=1.15, contrast=8)

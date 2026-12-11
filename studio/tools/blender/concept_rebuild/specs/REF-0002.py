@@ -21,7 +21,7 @@ CHECKLIST = [
     dict(item="Violent thermal turbulence, plunging energy", src="atmosphere / motion", visual=True),
 ]
 TARGET_CELL = None
-VISUAL = {6: "partial: black ground and sky vs a white-hot astra head, orange trail and cyan spark spray read; preview 4 over-lit the storm into orange pillow blobs (cloud under-light cut ~3x after, not re-rendered); blue rim on warriors still faint", 7: "fail: GATE FAIL (preview 4: plasma 0.003 < 0.004 after the spark count was cut to unhide the head; sheath widened after, not re-rendered). Diagonal plunge reads; warriors read as dark leg-columns, not clearly shielding eyes"}
+VISUAL = {6: "partial: black sky vs white-hot astra head, orange trail and cyan sparks read on a hard diagonal; storm still reads as dull orange-brown pillow blobs, ground is lit a pale pink sheet, blue rim faint", 7: "partial: gate pass; diagonal plunge and spark spray read as violent energy, but the warriors are cropped to dark leg-columns at the bottom (heads out of frame), so the bracing/shielding beat does not read"}
 
 
 def build(k):

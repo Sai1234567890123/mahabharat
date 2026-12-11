@@ -80,6 +80,6 @@ def build(k):
     for (x, y) in ((-25, -35), (10, -50), (-40, -70), (20, -80), (-5, -25)):
         k.light("POINT", (x, y, 4), color=(1.0, 0.5, 0.15), energy=1.5e4, size=6)
     k.tag(a1.embers(k, (-10, -50, 6), (40, 30, 5), n=120, seed=2, name="camp_embers", strength=14), "camp")
-    k.camera((5.5, 8.5, H + 3.5), (-2.0, -30.0, 1.0), lens=30, roll=-4)
+    k.camera((3.9, 4.8, H + 4.5), (1.2, -1.5, H + 3.5), lens=28, roll=-4)   # ~4 m closer, 1 m higher
     k.post(mist=(30, 120, (0.06, 0.08, 0.18), 0.4), bloom=0.9, bloom_threshold=0.8, posterize=9, ink=0.9, vignette=0.35,
            saturation=1.1)

@@ -21,7 +21,7 @@ CHECKLIST = [
     dict(item="Dust haze, mythic monumental scale", src="atmosphere / vfx", visual=True),
 ]
 TARGET_CELL = None
-VISUAL = {6: "partial: hazy pale high-key sky behind dark bronze horses reads (preview 4); the sun glow disc was shrunk; plinth reads flat white rather than ivory-gold", 7: "partial: preview 4 made the bronze team truly colossal over tiny attendants (gate pass) but the horses sat too far forward and overhung the plinth edge, cropped at the top; moved back onto the plinth and camera pulled back after (check-only: gate pass, monument 0.21), not re-rendered; no visible dust haze"}
+VISUAL = {6: "partial: pale hazy sky behind a dark-bronze four-horse team reads high-key and crisp; plinth reads plain white, not ivory-gold", 7: "partial: monument now sits on the plinth, colossal over the tiny warrior and attendants at its base; trees read cartoon-green blobs, lower third is a flat grey plaza, no visible dust haze"}
 
 
 def build(k):

@@ -20,7 +20,7 @@ CHECKLIST = [
     dict(item="Harsh orange fire key against deep indigo shadow; charcoal, twilight slate-blue, fiery orange, crimson, ochre", src="lighting / palette", visual=True),
     dict(item="Painterly 2D anime look: cel shading, textured surfaces, bold graphic VFX shapes", src="art_style", visual=True),
 ]
-VISUAL = {6: "pass: blazing orange burst against a deep indigo zenith, charcoal ruins, crimson/black speedlines", 7: "partial: posterized cel bands and ink lines read as graphic anime, grey-white dust now billows, but the two duelists are still small (~10 % frame height) and warm-lit rather than stark silhouettes (gate fail: duelists 0.009 < 0.02); next fix: camera ~5 m from them, lens 30"}
+VISUAL = {6: "pass: blazing orange burst against a deep indigo zenith, crimson/black speedlines, sunset ochre below", 7: "partial: posterized cel bands and ink lines read as graphic anime; with the camera ~5.5 m away (lens 30) both duelists now read mid-leap flanking the burst (duelists 0.043), but they are gold-lit by the burst rather than stark silhouettes, the giant burst dominates, and the ruined lane is hidden behind the dust (gate fail: ruins 0.044 < 0.08); next fix: lower the dust and pull the side walls in to x +-3.5 so the lane shows"}
 
 
 def build(k):
@@ -57,15 +57,15 @@ def build(k):
         k.tag(o, "ruins")
     # the duelists, mid-leap toward each other above the lane, as stark silhouettes
     sil = k.silhouette_mat("duel_sil", (0.01, 0.008, 0.012))
-    ar = k.hero("arjuna", (-1.9, 2.2, 2.4), -60, "sword_draw", tag_name="duelists", silhouette=sil)
+    ar = k.hero("arjuna", (-1.3, 2.2, 2.4), -60, "sword_draw", tag_name="duelists", silhouette=sil)
     ar.rig.rotation_euler[1] = math.radians(-18)
     # the opponent (Karna) as a kit warrior silhouette mid-leap: one rigged hero per scene keeps RAM in budget
-    ka = k.kit("krk_pandava_archer", (1.9, 2.2, 2.2), face=60, scale=1.15, m=sil)
+    ka = k.kit("krk_pandava_archer", (1.3, 2.2, 2.2), face=60, scale=1.15, m=sil)
     ka.rotation_euler[1] = math.radians(22)
     k.tag(ka, "duelists")
     # clash: fire burst between them, slash smears, shock rings
     C = Vector((0, 3.6, 3.9))
-    cam = Vector((0.6, -8.0, 1.2))
+    cam = Vector((0.3, -2.9, 1.0))
     cl = [k.sphere("clash_core", 0.5, C, k.emission("clash_core_m", (1.0, 0.85, 0.45), 40)),
           k.sphere("clash_glow", 1.6, C, k.glow_falloff("clash_glow_m", (1.0, 0.45, 0.08), 6.0, 1.6), seg=32),
           k.halo(C, 1.5, color=(1.0, 0.6, 0.15), strength=14, face_to=cam, rings=0, rays=14, name="clash_halo"),
@@ -100,5 +100,5 @@ def build(k):
     # fire key from the clash and indigo fill
     k.light("POINT", tuple(C), color=(1.0, 0.5, 0.15), energy=3000, size=1.0)
     k.light("AREA", (-8, -4, 8), color=(0.25, 0.3, 0.8), energy=2500, size=8, target=(0, 10, 2))
-    k.camera(tuple(cam), (0, 4, 3.4), lens=24, roll=11)
+    k.camera(tuple(cam), (0, 2.6, 3.2), lens=30, roll=11)
     k.post(posterize=9, ink=0.9, bloom=0.7, bloom_threshold=1.0, kuwahara=3, vignette=0.3, saturation=1.2, contrast=12)

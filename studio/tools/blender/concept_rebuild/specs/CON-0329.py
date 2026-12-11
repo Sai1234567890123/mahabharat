@@ -19,6 +19,7 @@ VISUAL = {6: "pass: warm amber campfire key lighting the figures from below agai
           7: "partial: midnight blue, campfire amber, silver-white moon and bronze skin read; the 'Hanuman' fur figure is a crude ochre primitive blob in the left foreground (no Hanuman rig) and the companions read as pink-lit kit soldiers"}
 # GATE FAIL after 3 previews: hills 7.9 % < 8 % (the near ridge is low so the colossal moon is not cut). Next fix: raise the
 # far ridge (height 34 -> 45) or add a hilltop rock outcrop tagged hills behind the group.
+# Wave 5: far ridge raised to 45.
 
 
 def build(k):
@@ -48,7 +49,7 @@ def build(k):
     mark = k.sphere("moon_mark", 26, (-10, 318, 88), k.emission("mark_m", (0.35, 0.38, 0.48), 1.6), seg=24, scale=(1.2, 0.3, 0.8))
     k.tag(mark, "moon")
     # hazy hills and the valley with tiny glowing settlements
-    k.tag(k.mountains((0, 300, -4), 900, 34, depth=30, m=k.mat("hills_far", (0.03, 0.05, 0.1), 0.9), seed=3), "hills")
+    k.tag(k.mountains((0, 300, -4), 900, 45, depth=30, m=k.mat("hills_far", (0.03, 0.05, 0.1), 0.9), seed=3), "hills")
     k.tag(k.mountains((0, 120, -8), 500, 14, depth=20, m=k.mat("hills_near", (0.015, 0.025, 0.05), 0.9), seed=7, name="hills2"), "hills")
     k.tag(k.motes((0, 140, 1), (120, 50, 4.0), 140, (0.08, 0.2), (1.0, 0.6, 0.25), 12.0, seed=5, name="settlements"), "hills")
     # campfire: log ring, flame cones, embers, flickering key

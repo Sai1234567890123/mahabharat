@@ -20,7 +20,7 @@ CHECKLIST = [
     dict(item="Low heroic upward angle", src="camera_angle", cam=dict(z_max=1.2, pitch_min=3)),
     dict(item="Warm bronze-gold and dusty amber with deep shadow brown, crimson drapes, cool cyan rim, white-gold highlights", src="palette / lighting", visual=True),
 ]
-VISUAL = {7: "partial: warm bronze-gold dusty hall with a blazing golden bow and arrow at full draw, golden chakra ring and embers; god-rays wash the whole upper frame amber, crimson drapes are mostly cropped/dimmed (gate fail: drapes 0.023 < 0.04), cyan rim barely reads, archer is frontal not in profile"}
+VISUAL = {7: "partial: warm bronze-gold dusty hall, blazing golden bow and arrow at full draw, golden chakra ring and embers; crimson drapes now hang between the pillars (gate pass) but read only as dark red bands at the edges and top, the pillars are lost in the warm haze, cyan rim barely reads, archer is frontal not in profile"}
 
 
 def _bone(r, side):
@@ -54,11 +54,13 @@ def build(k):
     red = k.mat("crimson_drape", (0.45, 0.02, 0.02), rough=0.8)
     red.node_tree.nodes["Principled BSDF"].inputs["Subsurface Weight"].default_value = 0.0
     dr = []
+    # drapes hung between the pillars, just in front of the pillar row, plus one behind the mandala
     for i, x in enumerate((-6.0, -3.0, 3.0, 6.0)):
-        dr.append(a4.drape(k, x - 1.2, x + 1.2, 10.0, 8.5, 4.6, red, folds=6, depth=0.15, name=f"drape{i}"))
+        dr.append(a4.drape(k, x - 1.1, x + 1.1, 9.0, 8.8, 3.5, red, folds=6, depth=0.15, name=f"drape{i}"))
+    dr.append(a4.drape(k, -1.3, 1.3, 9.0, 8.8, 4.5, red, folds=6, depth=0.15, name="drape_c"))
     for o in dr:
         k.tag(o, "drapes")
-    k.light("AREA", (0, 5.8, 6), color=(1.0, 0.15, 0.08), energy=2500, size=8, target=(0, 4.6, 5))
+    k.light("AREA", (0, 5.8, 6), color=(1.0, 0.15, 0.08), energy=3500, size=10, target=(0, 3.5, 5))
     # Arjuna in profile at full draw, facing +X
     h = k.hero("arjuna", (0, 1.0, 0), 90, "bow_full_draw", tag_name="arjuna")
     import bpy
@@ -83,7 +85,7 @@ def build(k):
         k.tag(o, "bow")
     ch = a4.chakra(k, (0.2, 3.0, 1.7), 1.35, (0.4, -2.9, 0.6), color=(1.0, 0.62, 0.2), strength=3, teeth=24, name="mandala")
     k.tag(ch, "chakra")
-    ry = k.light_rays((-9, 2, 13), (1.5, 1.0, 0), n=8, length=18, spread=5, width=(0.3, 1.1), color=(1.0, 0.75, 0.4), strength=0.18,
+    ry = k.light_rays((-9, 2, 13), (1.5, 1.0, 0), n=8, length=18, spread=5, width=(0.3, 1.1), color=(1.0, 0.75, 0.4), strength=0.1,
                       seed=4, name="godray")
     ry.append(k.motes((0, 1.5, 3), (5, 2.5, 3), n=500, r=(0.008, 0.025), color=(1.0, 0.7, 0.35), strength=6, seed=2, name="dust_embers"))
     for o in ry:

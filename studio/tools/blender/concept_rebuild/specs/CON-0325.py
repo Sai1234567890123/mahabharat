@@ -15,10 +15,11 @@ CHECKLIST = [
     dict(item="Palette: mossy emerald, midnight sapphire, amber fire, celestial gold, moonlit cream", src="palette", visual=True),
 ]
 VISUAL = {6: "pass: midnight-blue moonlit woods against the warm amber-gold pool bounce on the mossy stone rings",
-          7: "partial: sapphire night, celestial gold pool and geyser, mossy green canopy read; the white stag with ember antlers now stands on the left rim but is small and seen head-on"}
+          7: "partial: sapphire night, celestial gold pool and geyser, mossy green canopy read; the white 'stag' now stands side-on on the left rim and reads, but it is the kit white horse (saddle cloth visible) and only one ember antler shows clearly"}
 # Retry (wave 4): stag moved onto the left rim of the basin, inside the frame, antlers rebuilt from its pose. It now reads
 # (white body, ember antlers against the dark woods) but covers 0.6 % < 1.5 %: GATE FAIL. Next fix: face ~100 for a true
 # side view and scale 1.5 (or lens 38 with the look-at shifted left) so the stag reaches ~1.5 %.
+# Wave 5: applied (face 115 = side view drinking toward the pool, scale 1.5, antlers scaled with it).
 
 
 def build(k):
@@ -52,21 +53,21 @@ def build(k):
         k.tag(o, "geyser")
     # white stag on the rim: white horse body, slimmer, with branching ember antlers
     # white stag on the left rim (wave-4 retry: was placed off frame), 3/4 side view, branching ember antlers
-    sx, sy, sz, face = -6.4, 0.2, 0.75, 60
-    stag = k.kit("krk_horse_white", (sx, sy, sz), face, scale=1.0)
+    sx, sy, sz, face, S = -6.4, 0.2, 0.75, 115, 1.5   # wave 5: side view (face ~ camera bearing + 80) and scale 1.5
+    stag = k.kit("krk_horse_white", (sx, sy, sz), face, scale=S)
     k.tag(stag, "stag")
     ember = k.emission("antler_m", (1.0, 0.45, 0.1), 12.0)
     a = math.radians(face)
     fx, fy = math.sin(a), -math.cos(a)          # forward (kit front is -Y)
-    hx, hy = sx + fx * 1.45, sy + fy * 1.45
-    zb = sz + 2.0
+    hx, hy = sx + fx * 1.45 * S, sy + fy * 1.45 * S
+    zb = sz + 2.0 * S
     for s in (-1, 1):
         px, py = -fy * s, fx * s                 # sideways
-        base = (hx + px * 0.12, hy + py * 0.12, zb)
-        mid = (hx + px * 0.35, hy + py * 0.35, zb + 0.45)
-        tip = (hx + px * 0.65 - fx * 0.1, hy + py * 0.65 - fy * 0.1, zb + 0.9)
-        k.tag(k.ribbon(f"antler{s}", [base, mid, tip], [0.06, 0.04, 0.012], ember, up=(fx, fy, 0)), "stag")
-        k.tag(k.ribbon(f"tine{s}", [mid, (mid[0] + fx * 0.25, mid[1] + fy * 0.25, mid[2] + 0.45)], [0.035, 0.01], ember,
+        base = (hx + px * 0.12 * S, hy + py * 0.12 * S, zb)
+        mid = (hx + px * 0.35 * S, hy + py * 0.35 * S, zb + 0.45 * S)
+        tip = (hx + (px * 0.65 - fx * 0.1) * S, hy + (py * 0.65 - fy * 0.1) * S, zb + 0.9 * S)
+        k.tag(k.ribbon(f"antler{s}", [base, mid, tip], [0.06 * S, 0.04 * S, 0.012 * S], ember, up=(fx, fy, 0)), "stag")
+        k.tag(k.ribbon(f"tine{s}", [mid, (mid[0] + fx * 0.25 * S, mid[1] + fy * 0.25 * S, mid[2] + 0.45 * S)], [0.035 * S, 0.01 * S], ember,
                        up=(-fy, fx, 0)), "stag")
     k.tag(k.motes((hx, hy, 2.5), (0.5, 0.3, 0.4), 30, (0.01, 0.025), (1.0, 0.5, 0.15), 10, seed=8, name="antler_embers"), "stag")
     # forest ring: dark trunks + mossy canopy blobs

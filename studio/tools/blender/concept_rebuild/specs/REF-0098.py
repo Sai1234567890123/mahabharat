@@ -23,7 +23,7 @@ CHECKLIST = [
          visual=True),
     dict(item="Heavy bloom/glare, high-voltage escalation", src="blender_tasks / atmosphere", visual=True),
 ]
-VISUAL = {6: "partial: pitch-black night lit only by green and crimson glows", 7: "fail: the clash glare and its wet-ground reflection swamp the frame; Karna is tiny at left and the giant is black on black, red beam foreshortened behind the core"}
+VISUAL = {6: "partial: near-black night lit by green and crimson glows with a green rim on Karna; the wet-ground reflection adds a red-white smear at the bottom", 7: "partial: heavy bloom and crystal-spark storm read as escalation, but the giant is black on black (only its red eyes read) and the red beam is foreshortened behind the clash core"}
 
 
 def build(k):

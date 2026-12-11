@@ -19,6 +19,7 @@ VISUAL = {6: "pass: rich golden-hour glow, huge low sun haloing the horizon, war
 # spur at z=0 under a lower camera, plus a bow in his left hand. Result: cliff 23.8 % passes, but the low camera now
 # hides the valley (0.7 % < 3 %): GATE FAIL. Next fix: lower the ledge's back edge (box y extent 5 m, top at z=-0.2 beyond
 # y=1.5) or raise the camera to z ~0.8 so the river valley shows between the rock edge and the sun.
+# Wave 5: applied both (ledge 5 m deep, cliff column pulled forward, back boulders moved in, camera z 0.85).
 
 
 def build(k):
@@ -26,7 +27,7 @@ def build(k):
     sys.path.insert(0, str(pathlib.Path(__file__).parent))
     import _agent5 as A
     k.render_setup(samples=20, style="3d", exposure=-1.0)
-    cam = (0.6, -3.1, 0.45)
+    cam = (0.6, -3.1, 0.85)
     k.world_sky(zenith=(0.25, 0.08, 0.04), horizon=(1.0, 0.55, 0.15), ground=(0.3, 0.12, 0.05), strength=1.2,
                 sun_dir=(0, 1, 0.12), sun_color=(1.0, 0.7, 0.3), sun_glow=4.0, glow_size=0.25)
     k.sun(azimuth=180, elevation=8, color=(1.0, 0.6, 0.25), strength=3.0, angle=2.0)
@@ -34,11 +35,11 @@ def build(k):
     rock = k.mat_noise("rock", (0.08, 0.05, 0.035), (0.22, 0.13, 0.07), scale=2.5, rough=0.9, bump=0.8)
     # retry fix: no subsurf-displace (it rounded the rock top ~1 m below his feet, out of frame); flat-topped spur
     # whose top is at z=0 under his feet, running from just under the camera to a broken edge 3.5 m behind him
-    cl = k.cyl("cliff", 4.5, 40, (0, 0.5, -40.0), rock, seg=9, r2=3.6, smooth=False)
+    cl = k.cyl("cliff", 4.5, 40, (0, -0.8, -40.2), rock, seg=9, r2=3.6, smooth=False)
     k.tag(cl, "cliff")
-    led = k.box("ledge", (6.0, 7.0, 4.0), (0.3, 0.3, -2.0), rock, rot=(0, 0, 6))
+    led = k.box("ledge", (6.0, 5.0, 4.0), (0.3, 0.3, -2.0), rock, rot=(0, 0, 6))
     k.tag(led, "cliff")
-    for i, (x, y, r) in enumerate(((-2.4, 3.2, 0.7), (1.9, 3.5, 0.55), (-1.2, 2.8, 0.35), (2.8, 1.0, 0.6), (-2.9, -0.5, 0.5))):
+    for i, (x, y, r) in enumerate(((-2.6, 1.6, 0.6), (2.4, 2.2, 0.4), (-1.6, 2.4, 0.3), (2.8, 0.6, 0.6), (-2.9, -0.5, 0.5))):
         b = k.sphere(f"boulder{i}", r, (x, y, 0.0), rock, seg=7, scale=(1.3, 1.0, 0.7), smooth=False)
         k.tag(b, "cliff")
     val = k.plane("valley", 2000, 2000, (0, 600, -60), k.mat_noise("valley_m", (0.18, 0.1, 0.04), (0.35, 0.2, 0.08), scale=0.01))

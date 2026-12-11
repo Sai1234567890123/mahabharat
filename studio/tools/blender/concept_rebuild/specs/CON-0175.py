@@ -20,8 +20,8 @@ CHECKLIST = [
     dict(item="Warm pale-gold god rays from upper left onto the cool cascade, luminous mist", src="lighting", visual=True),
     dict(item="Emerald, misty cyan-white, lime-gold, olive-black foreground, crimson toadstool accents; painterly", src="palette / style", visual=True),
 ]
-VISUAL = {7: "partial: warm key from upper left and bright cool mist/spray around the falls, but no visible god-ray shafts (fake shafts posterized into dark bars in preview 2 and were removed)",
-          8: "partial: emerald/sage stone and canopy, cyan-white falls and pool, olive-black foreground ledges with crimson toadstools, painterly posterized look; the serpent heads read as rounded hooded blobs more than carved nagas, mist washes the background grey"}
+VISUAL = {7: "partial: (preview 4) warm upper-left key and bright cyan-white spray at the fall bases, luminous pale mist; no visible god-ray shafts, the light reads flat and hazy rather than lime-gold",
+          8: "partial: emerald/sage canopy, cyan-white falls and pool, olive-black foreground ledges with crimson toadstools, posterized painterly look; the serpent monoliths read as mossy rounded blobs blending into the trees (no carved naga faces), falls are flat white bars, background mist greys the palette"}
 CAM = (0.0, -16.0, 2.4)
 
 

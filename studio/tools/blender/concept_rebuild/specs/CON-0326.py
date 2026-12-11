@@ -16,10 +16,11 @@ CHECKLIST = [
     dict(item="Palette: mustard sky, slate blue, crimson cape, cyan lightning, fiery orange, toxic green", src="palette", visual=True),
 ]
 VISUAL = {6: "pass: flat cel shading, the clash lit by fiery orange, cyan bolts and toxic-green flash, ink outlines",
-          7: "partial: mustard/slate hazy sky, crimson-robed Karna, cyan lightning, orange plume, green glow; the sky posterizes into blotchy bands; Arjuna is a kit archer figure (not the rigged hero) and the plume half-covers Karna"}
+          7: "partial: mustard/slate hazy sky, crimson-robed Karna, cyan lightning, orange plume, green glow; the sky posterizes into blotchy bands; Arjuna is a kit archer figure (not the rigged hero); after the wave-5 closer camera both flyers are larger and clear of the plume but their heads touch the top edge (Arjuna's is cropped)"}
 # Retry (wave 4): heroes moved inward to x = -1.9 / +2.0; Arjuna is now a kit archer figure (one rigged hero per scene).
 # Both now sit inside the frame but GATE FAIL: Arjuna 1.8 %, Karna 1.9 % (< 2 %); the orange plume now overlaps Karna's
 # upper body. Next fix: camera closer (y -0.6) and plume spheres capped at x <= 1.0 so it stops short of Karna.
+# Wave 5: applied (camera y -0.6, look-at lowered to keep the ~29 deg up-angle and the dust in frame, lens 22, plume x <= 1.0).
 
 
 def bolt(k, p0, p1, n, jag, m, seed, name):
@@ -42,7 +43,7 @@ def build(k):
     k.world_sky(zenith=(0.25, 0.3, 0.4), horizon=(0.85, 0.7, 0.3), ground=(0.4, 0.32, 0.18), strength=1.0)
     k.sun(azimuth=150, elevation=35, color=(1.0, 0.85, 0.6), strength=2.5, angle=1.0)
     k.ground(300, c1=(0.4, 0.3, 0.16), c2=(0.55, 0.42, 0.24), scale=0.5)
-    cam = (0.0, -1.6, 2.7)
+    cam = (0.0, -0.6, 2.7)
     # wave-4 retry: heroes moved inward; ONE rigged hero per scene (memory), so Arjuna is a kit Pandava archer
     # figure leaning into the flight, Karna is the rigged hero
     ar = k.kit("krk_pandava_archer", (-1.9, 2.2, 4.0), -60, scale=1.05)
@@ -58,7 +59,7 @@ def build(k):
         k.tag(o, "lightning")
     fire = k.glow_falloff("fire_m", (1.0, 0.42, 0.06), 9.0, 1.2)
     for i in range(6):
-        s = k.sphere(f"plume{i}", 0.45 + i * 0.08, (1.5 - i * 0.26, 2.4, 5.5 + math.sin(i) * 0.25), fire, seg=12)
+        s = k.sphere(f"plume{i}", 0.45 + i * 0.08, (1.0 - i * 0.22, 2.4, 5.5 + math.sin(i) * 0.25), fire, seg=12)
         s.visible_shadow = False
         k.tag(s, "fire")
     g = k.halo((0.2, 2.2, 5.6), 0.9, (0.45, 1.0, 0.2), 10, face_to=cam, rings=2, rays=14, name="green_flash")
@@ -72,5 +73,5 @@ def build(k):
         r = random.Random(i)
         k.tag(k.sphere(f"dust{i}", r.uniform(2.0, 3.0), (-12 + i * 1.6, r.uniform(9, 12), r.uniform(1.5, 3.0)), dm, seg=12,
                        scale=(1.4, 1.0, 0.8)), "dust")
-    k.camera(cam, (0.1, 2.3, 4.85), lens=24)
+    k.camera(cam, (0.1, 2.3, 4.3), lens=22)
     k.post(bloom=0.6, bloom_threshold=0.9, posterize=9, ink=0.9, contrast=10, saturation=1.15, vignette=0.2)

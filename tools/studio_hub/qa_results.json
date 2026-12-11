@@ -12475,33 +12475,6 @@
  },
  {
   "suite": "c_credits",
-  "id": "c_credits/licence_log/credits_missing_md/mobile_trees_pack_44",
-  "target": "tools/studio_hub/patches/credits_missing.md:12",
-  "name": "CC-BY asset in a licence log is credited in CREDITS.md",
-  "status": "warn",
-  "detail": "'Mobile Trees Pack 44' by (author not recorded) is '[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)' in tools/studio_hub/patches/credits_missing.md line 12 (listed, not marked as installed), but studio/refs/asset-catalogue/CREDITS.md has no row for it (its CC-BY sections cover only the Sketchfab and Freesound pick lists)",
-  "patch": "# studio/refs/asset-catalogue/CREDITS.md: add a '## CC-BY Unreal / Fab assets' table (Title | Author | Source | Licence) with:\n| Mobile Trees Pack 44 | (author from the listing page) | https://www.fab.com/listings/ab02fda7-47fe-45bc-8d82-ea9c0570f324 | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |"
- },
- {
-  "suite": "c_credits",
-  "id": "c_credits/licence_log/credits_missing_md/stylized_low_poly_ancient_temple_game_ready_with_lods",
-  "target": "tools/studio_hub/patches/credits_missing.md:10",
-  "name": "CC-BY asset in a licence log is credited in CREDITS.md",
-  "status": "warn",
-  "detail": "'Stylized Low Poly Ancient Temple - Game Ready with LODs' by (author not recorded) is '[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)' in tools/studio_hub/patches/credits_missing.md line 10 (listed, not marked as installed), but studio/refs/asset-catalogue/CREDITS.md has no row for it (its CC-BY sections cover only the Sketchfab and Freesound pick lists)",
-  "patch": "# studio/refs/asset-catalogue/CREDITS.md: add a '## CC-BY Unreal / Fab assets' table (Title | Author | Source | Licence) with:\n| Stylized Low Poly Ancient Temple - Game Ready with LODs | (author from the listing page) | https://www.fab.com/listings/fb9e06f5-c921-48c6-baf1-7b83b7edcfda | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |"
- },
- {
-  "suite": "c_credits",
-  "id": "c_credits/licence_log/credits_missing_md/tree_master",
-  "target": "tools/studio_hub/patches/credits_missing.md:11",
-  "name": "CC-BY asset in a licence log is credited in CREDITS.md",
-  "status": "warn",
-  "detail": "'Tree Master' by (author not recorded) is '[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)' in tools/studio_hub/patches/credits_missing.md line 11 (listed, not marked as installed), but studio/refs/asset-catalogue/CREDITS.md has no row for it (its CC-BY sections cover only the Sketchfab and Freesound pick lists)",
-  "patch": "# studio/refs/asset-catalogue/CREDITS.md: add a '## CC-BY Unreal / Fab assets' table (Title | Author | Source | Licence) with:\n| Tree Master | (author from the listing page) | https://www.fab.com/listings/ab02fda7-47fe-45bc-8d82-ea9c0570f324 | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |"
- },
- {
-  "suite": "c_credits",
   "id": "c_credits/licence_log/fab_asset_licences_md/mobile_trees_pack_44",
   "target": "world/forest/fab_asset_licences.md:30",
   "name": "CC-BY asset in a licence log is credited in CREDITS.md",
@@ -15207,7 +15180,7 @@
   "name": "'analysis_status' values are ANALYSIS_STATUS tags in 06_tag_dictionary.csv",
   "status": "fail",
   "detail": "6 row(s) use 1 value(s) not in the dictionary: SKIP x6 (lines 193, 194, 195, 205, 225, 235). Known ANALYSIS_STATUS: ANALYSED, APPROVED, NEEDS_VISUAL_INPUT, PENDING",
-  "patch": "ANALYSIS_STATUS,SKIP,<meaning: add if SKIP is a real analysis_status, else retag the rows>"
+  "patch": "ANALYSIS_STATUS,SKIP,\"<meaning: add if SKIP is a real analysis_status, else retag the rows>\""
  },
  {
   "suite": "e_library",
@@ -15216,7 +15189,7 @@
   "name": "'primary_category' values are PRIMARY_CATEGORY tags in 06_tag_dictionary.csv",
   "status": "fail",
   "detail": "42 row(s) use 3 value(s) not in the dictionary: LOOK x21 (lines 389, 391, 392, 393, 395, 398, 403, 405 ... (+13 more)), STAGING x9 (lines 399, 400, 402, 407, 414, 416, 417, 418 ... (+1 more)), STORY x12 (lines 390, 394, 396, 397, 401, 404, 408, 411 ... (+4 more)). Known PRIMARY_CATEGORY: ART_DIRECTION, CHARACTER_DESIGN, CINEMATOGRAPHY, COMBAT_ANIMATION, CROWD_ARMIES, EDITING_TRANSITIONS, ENVIRONMENT, FACIAL_ANIMATION, LIGHTING, SCENE_DIRECTION, VEHICLES_ANIMALS, VFX",
-  "patch": "PRIMARY_CATEGORY,LOOK,<meaning: add if LOOK is a real primary_category, else retag the rows>\nPRIMARY_CATEGORY,STAGING,<meaning: add if STAGING is a real primary_category, else retag the rows>\nPRIMARY_CATEGORY,STORY,<meaning: add if STORY is a real primary_category, else retag the rows>"
+  "patch": "PRIMARY_CATEGORY,LOOK,\"<meaning: add if LOOK is a real primary_category, else retag the rows>\"\nPRIMARY_CATEGORY,STAGING,\"<meaning: add if STAGING is a real primary_category, else retag the rows>\"\nPRIMARY_CATEGORY,STORY,\"<meaning: add if STORY is a real primary_category, else retag the rows>\""
  },
  {
   "suite": "e_library",

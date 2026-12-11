@@ -267,7 +267,7 @@ def check_tags(tables: dict, checks: list) -> None:
                     f"{sum(unknown.values())} row(s) use {len(unknown)} value(s) not in the dictionary: "
                     + ", ".join(f"{v} x{n} (lines {_sample(lines[v])})" for v, n in sorted(unknown.items()))
                     + f". Known {g}: {', '.join(sorted(groups[g]))}",
-                    "\n".join(f"{g},{v},<meaning: add if {v} is a real {g.lower()}, else retag the rows>"
+                    "\n".join(f'{g},{v},"<meaning: add if {v} is a real {g.lower()}, else retag the rows>"'
                               for v in sorted(unknown))))
             else:
                 checks.append(Check(SUITE, cid, t.rel, f"'{col}' values are {g} tags in 06_tag_dictionary.csv",

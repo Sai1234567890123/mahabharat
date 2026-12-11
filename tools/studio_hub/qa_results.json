@@ -105706,11 +105706,11 @@
  },
  {
   "suite": "f_prompts",
-  "id": "f_prompts/s1e01_the_scribe/sc03/canon_check/verdict_vs_json/V27",
-  "target": "studio/episodes/s1e01_the_scribe/sc03/canon_check.md#V27",
+  "id": "f_prompts/s1e01_the_scribe/sc03/canon_check/verdict_vs_json",
+  "target": "studio/episodes/s1e01_the_scribe/sc03/canon_check.md",
   "name": "canon_check verdict equals shots.json canon.verdict",
-  "status": "fail",
-  "detail": "canon_check verdict dramatised, shots.json canon.verdict canon",
+  "status": "pass",
+  "detail": "35 shots agree",
   "patch": ""
  },
  {

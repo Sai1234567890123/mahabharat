@@ -21,6 +21,7 @@ The series may be monetised, so every outside asset must allow commercial use. T
 
 ## Start here
 
+- **Quick tour of the code:** [`docs/OVERVIEW.md`](docs/OVERVIEW.md) explains the stack, how to run each tool and how the pieces fit.
 - **New to the project:** read [`studio/bible.md`](studio/bible.md) (the laws and the look), then [`studio/pipeline.md`](studio/pipeline.md) (the twelve steps and where each episode stands), then [`studio/series_plan.md`](studio/series_plan.md).
 - **Looking for a file:** [`docs/repo-map.md`](docs/repo-map.md) lists every folder in the repo and what is in it. [`docs/PROJECT_MAP.md`](docs/PROJECT_MAP.md) covers the other places the project lives: sai's PC, OneDrive, the cloud bucket and the Unreal projects.
 - **How a thing is made** (episodes, worlds, models, assets, renders): [`docs/PIPELINES.md`](docs/PIPELINES.md). **What is done and what is next:** [`docs/STATUS.md`](docs/STATUS.md).

@@ -106,3 +106,34 @@ def raised_hands_figure(k, loc, m, face=0.0, h=1.75, seed=0, name="praying"):
     o.location = (x, y, z)
     o.rotation_euler = (0, 0, math.radians(face))
     return o
+
+
+def fit_height(root, h):
+    """scale a kit root (empty + children) so its world bbox height is h; base stays on root z"""
+    import bpy
+    bpy.context.view_layer.update()
+    zs = []
+    for o in root.children_recursive:
+        if o.type == "MESH":
+            zs += [(o.matrix_world @ Vector(c)).z for c in o.bound_box]
+    if not zs:
+        return root
+    s = h / max(1e-6, max(zs) - min(zs))
+    root.scale = tuple(v * s for v in root.scale)
+    return root
+
+
+def mashal(k, loc, h=2.1, name="mashal", flame=(1.0, 0.55, 0.15), strength=30.0, light=60.0, lean=(0, 0)):
+    """hand-held flaming torch: dark staff + layered flame + small point light"""
+    x, y, z = loc
+    st = k.cyl(name + "_staff", 0.03, h, (x, y, z), k.mat("staff", (0.06, 0.04, 0.03), 0.8), seg=6, rot=(lean[0], lean[1], 0))
+    top = Vector((x, y, z)) + Vector((math.sin(math.radians(lean[1])), -math.sin(math.radians(lean[0])), 1)).normalized() * h
+    f1 = k.sphere(name + "_core", 0.09, tuple(top + Vector((0, 0, 0.12))), k.emission("flame_core", (1.0, 0.85, 0.45), strength * 1.5),
+                  seg=10, scale=(1, 1, 2.2))
+    f2 = k.sphere(name + "_outer", 0.17, tuple(top + Vector((0, 0, 0.2))), k.glow_falloff("flame_outer", flame, strength, 1.6),
+                  seg=12, scale=(1, 1, 2.0))
+    f1.visible_shadow = f2.visible_shadow = False
+    out = [st, f1, f2]
+    if light:
+        out.append(k.light("POINT", tuple(top + Vector((0, 0, 0.3))), color=flame, energy=light, size=0.2))
+    return out

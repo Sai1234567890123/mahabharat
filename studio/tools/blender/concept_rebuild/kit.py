@@ -62,7 +62,11 @@ def reset():
 
 
 def tag(obj, name):
-    """mark an object (and its children) as part of a checklist tag"""
+    """mark an object (and its children) as part of a checklist tag; also takes a list of objects"""
+    if isinstance(obj, (list, tuple)):
+        for o in obj:
+            tag(o, name)
+        return obj
     if name not in TAGS:
         TAGS[name] = len(TAGS) + 1
     objs = [obj] + list(obj.children_recursive)

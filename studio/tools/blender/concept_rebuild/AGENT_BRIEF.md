@@ -131,3 +131,13 @@ Per target: id, auto pass x/y, vs_target_cell (and old_vs_reel), one line on wha
   under a canopy. Put the hero at the near rail and frame from near-side with a longer lens, or stand him on the ground.
 - `k.hero("krishna")` renders warm skin and a red/saffron costume; re-skin if the shot needs blue skin.
 - `k.hero(..., tag_name=)` tags the rig directly. Ink-hatch materials are emission-only and ignore lights.
+
+## Traps found in wave 9 (12 Dec)
+- `k.ground()` sits at z=0 and z-fights any floor whose top is at z=0 (the floor renders black): lower one of them.
+- A camera inside a `glow_falloff` fog sphere turns the whole frame one colour; glow spheres seen face-on read as flat discs.
+- Posterize turns `k.light_rays` grey-khaki; keep ray widths 0.1-0.45. Gold metal scenes need about a tenth of the usual light energy.
+- The `seated` pose shifts the torso along the rig's local +Y: put the hero ~0.5 m in front of a throne back.
+- Cliffs: a dense sphere with its scale baked in, then `k.displace`, beats `k.mountains` or a faceted cylinder.
+- Text: Blender does no Devanagari shaping; pick words without conjuncts or pre-base matras.
+- The sanity check calls a deliberate white canvas a "white void floor"; give the lower third a dark element.
+- Render slots are not first-in-first-out, and `--check-only` waits in the same queue.

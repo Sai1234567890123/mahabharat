@@ -490,3 +490,58 @@ def leaves(k, center, spread, n=80, colors=((0.55, 0.06, 0.03), (0.8, 0.3, 0.05)
                     rot=(rnd.uniform(0, 180), rnd.uniform(0, 180), rnd.uniform(0, 180)))
         out.append(q)
     return k.join(out, name)
+
+
+# ------------------------------------------------------------------ wave 9 helpers (CON-0036..0038, REF-0018..0020)
+def lotus(k, loc, r=0.7, name="lotus"):
+    """pink lotus pedestal from primitives (two petal rings around a gold pod)"""
+    pink = k.mat(name + "_pink", (0.95, 0.48, 0.58), 0.6)
+    pale = k.mat(name + "_pale", (1.0, 0.8, 0.82), 0.6)
+    P = [k.cyl(name + "_pod", r * 0.55, r * 0.25, (0, 0, r * 0.15), k.mat(name + "_podm", (0.9, 0.7, 0.3), 0.6), seg=16)]
+    for ring, (n, rr, tilt, m) in enumerate(((10, r * 0.75, 70, pink), (8, r * 0.5, 45, pale))):
+        for i in range(n):
+            a = 2 * math.pi * (i + 0.5 * ring) / n
+            p = k.sphere(name + f"_pet{ring}{i}", r * 0.32, (math.cos(a) * rr, math.sin(a) * rr, r * 0.2), m, seg=12,
+                         scale=(0.45, 1.0, 0.25))
+            p.rotation_euler = (math.radians(tilt), 0, a - math.pi / 2)
+            P.append(p)
+    o = k.join(P, name)
+    o.location = loc
+    return o
+
+
+def boulder(k, loc, size, m, seed=0, name="boulder"):
+    """weathered rock: dense icosphere with baked scale, then displaced"""
+    import bpy
+    o = k.sphere(name, 1.0, (0, 0, 0), m, seg=24)
+    o.scale = size
+    bpy.context.view_layer.objects.active = o
+    o.select_set(True)
+    bpy.ops.object.transform_apply(location=False, rotation=False, scale=True)
+    o.select_set(False)
+    k.displace(o, strength=min(size) * 0.35, size=min(size) * 0.6, seed=seed)
+    o.location = loc
+    return o
+
+
+def paper_card(k, y, x0, x1, z0, top, m, name="paper", seed=0, n=24, rough=0.15):
+    """flat 2.5D paper cut-out in the XZ plane at depth y: bottom edge z0, wavy top from a list of control heights"""
+    import bpy
+    rnd = random.Random(seed)
+    xs = [x0 + (x1 - x0) * i / n for i in range(n + 1)]
+    zs = []
+    for i in range(n + 1):
+        t = i / n * (len(top) - 1)
+        j = min(int(t), len(top) - 2)
+        f = t - j
+        f = f * f * (3 - 2 * f)
+        zs.append(top[j] * (1 - f) + top[j + 1] * f + rnd.uniform(-rough, rough))
+    verts = [(x, y, z0) for x in xs] + [(x, y, z) for x, z in zip(xs, zs)]
+    faces = [(i, i + 1, n + 2 + i, n + 1 + i) for i in range(n)]
+    me = bpy.data.meshes.new(name)
+    me.from_pydata(verts, [], faces)
+    o = bpy.data.objects.new(name, me)
+    bpy.context.scene.collection.objects.link(o)
+    if m is not None:
+        o.data.materials.append(m)
+    return o

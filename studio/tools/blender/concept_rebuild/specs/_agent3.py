@@ -9,6 +9,7 @@ to /home/user/scratch/cells).
 """
 import math
 import sys
+import random
 
 
 def cells(sheet_path, rows, cols=10):
@@ -356,3 +357,79 @@ def lathe(k, loc, profile, m, seg=32, name="lathe"):
         (za, ra), (zb, rb) = profile[i], profile[i + 1]
         P.append(k.cyl(f"{name}_{i}", ra, max(zb - za, 0.005), (x, y, z0 + za), m, seg=seg, r2=rb))
     return k.join(P, name)
+
+
+# ----------------------------------------------------------------------------------------------- wave 9 helpers
+def flame_shape(k, name, base, h, w, m, sway=0.25, freq=2.2, phase=0.0, seg=40, lean=0.0, y=0.0):
+    """flat cel flame tongue in the XZ plane (faces -Y): teardrop outline with a wavy licking sway toward the tip.
+    base = (x, z) of the bottom centre; returns the mesh object"""
+    import bmesh
+    bm = bmesh.new()
+    L, R = [], []
+    for i in range(seg + 1):
+        u = i / seg
+        wid = w * math.sin(math.pi * min(1.0, u * 1.15 + 0.02)) ** 0.6 * (1 - u) ** 0.35 * 0.5
+        cx = base[0] + (sway * math.sin(freq * math.pi * u + phase) + lean) * u ** 1.3 * h * 0.3
+        z = base[1] + u * h
+        L.append(bm.verts.new((cx - wid, y, z)))
+        R.append(bm.verts.new((cx + wid, y, z)))
+    for i in range(seg):
+        bm.faces.new((L[i], R[i], R[i + 1], L[i + 1]))
+    o = k.mesh_obj(name, bm, m)
+    o.visible_shadow = False
+    return o
+
+
+def triangles(k, center, spread, n, size, m, seed=0, name="tris", y=0.0):
+    """detached flat triangle flecks in the XZ plane (cel embers)"""
+    import bmesh
+    rnd = random.Random(seed)
+    bm = bmesh.new()
+    for i in range(n):
+        cx = center[0] + rnd.uniform(-spread[0], spread[0])
+        cz = center[1] + rnd.uniform(-spread[1], spread[1])
+        s = rnd.uniform(*size)
+        a = rnd.uniform(0, 2 * math.pi)
+        vs = [bm.verts.new((cx + math.cos(a + j * 2.094) * s * (1.6 if j == 0 else 1), y - 0.001 * i,
+                            cz + math.sin(a + j * 2.094) * s * (1.6 if j == 0 else 1))) for j in range(3)]
+        bm.faces.new(vs)
+    o = k.mesh_obj(name, bm, m)
+    o.visible_shadow = False
+    return o
+
+
+def mannequin(k, J, m, name="mannequin", s=1.0):
+    """posable blocking mannequin from joint points J (dict: pelvis, chest, head, and for each side L/R: sh, el, wr,
+    hip, kn, ft). Spheres at joints, tapered tubes for limbs."""
+    import _agent4 as D
+    P = [k.sphere(name + "_pelvis", 0.17 * s, J["pelvis"], m, seg=16, scale=(1.2, 0.9, 0.8)),
+         k.sphere(name + "_chest", 0.23 * s, J["chest"], m, seg=18, scale=(1.15, 0.8, 1.1)),
+         k.sphere(name + "_head", 0.12 * s, J["head"], m, seg=16, scale=(0.9, 1.0, 1.15)),
+         D.tube(k, [J["pelvis"], J["chest"]], 0.13 * s, 0.17 * s, m, name=name + "_spine"),
+         D.tube(k, [J["chest"], J["head"]], 0.06 * s, 0.05 * s, m, name=name + "_neck")]
+    for sd in ("L", "R"):
+        P.append(D.tube(k, [J[sd + "sh"], J[sd + "el"], J[sd + "wr"]], 0.06 * s, 0.045 * s, m, name=f"{name}_arm{sd}"))
+        P.append(D.tube(k, [J[sd + "hip"], J[sd + "kn"], J[sd + "ft"]], 0.09 * s, 0.06 * s, m, name=f"{name}_leg{sd}"))
+        P.append(k.sphere(f"{name}_fist{sd}", 0.07 * s, J[sd + "wr"], m, seg=12))
+        for j in ("sh", "el", "kn"):
+            P.append(k.sphere(f"{name}_{j}{sd}", 0.07 * s, J[sd + j], m, seg=10))
+    return k.join(P, name)
+
+
+def starburst(k, center, n, r=(0.4, 1.6), w=0.12, m=None, cam=(0, -10, 1), seed=0, name="burst"):
+    """radial impact-frame spikes around center, flat to the camera"""
+    from mathutils import Vector
+    rnd = random.Random(seed)
+    c = Vector(center)
+    fwd = (Vector(cam) - c).normalized()
+    a1 = fwd.orthogonal().normalized()
+    a2 = fwd.cross(a1).normalized()
+    P = []
+    for i in range(n):
+        a = 2 * math.pi * (i + rnd.uniform(-0.3, 0.3)) / n
+        d = a1 * math.cos(a) + a2 * math.sin(a)
+        L = rnd.uniform(*r)
+        P.append(k.ribbon(f"{name}{i}", [c + d * 0.15, c + d * L * 0.4, c + d * L], [w, w * 0.7, 0.0], m, up=tuple(fwd)))
+    o = k.join(P, name)
+    o.visible_shadow = False
+    return o

@@ -565,3 +565,42 @@ def _p_arms_wide(h):
 
 
 k.POSES["arms_wide"] = _p_arms_wide
+
+
+# ------------------------------------------------------------------------------------------------- wave 9 poses
+def _p_dash(h):
+    """full sprint mid-stride: torso pitched forward, front knee high, arms pumping"""
+    from moves import arm
+    h.move("torso", (0, -0.12, -0.1))
+    h.move("foot_ik.L", (0.05, -0.45, 0.35)); h.move("foot_ik.R", (-0.05, 0.55, 0.2))
+    h.turn("chest", "X", 18, keep=True)
+    arm(h, "L", (0.2, 0.5, -0.8), (0.1, -0.6, 0.2), (0.0, -0.7, 0.3))
+    arm(h, "R", (0.2, -0.7, -0.5), (0.1, -0.4, 0.8), (0.0, -0.3, 0.9))
+    h.fingers("L", 70); h.fingers("R", 70)
+    h.turn("head", "X", -12)
+
+
+def _p_seated(h):
+    """enthroned: hips dropped to seat height, knees forward, forearms on the armrests, chin level"""
+    from moves import arm
+    h.move("torso", (0, 0.25, -0.48))
+    h.move("foot_ik.L", (0.12, -0.25, 0)); h.move("foot_ik.R", (-0.12, -0.25, 0))
+    arm(h, "L", (0.35, -0.1, -0.9), (0.2, -0.95, 0.0), (0.1, -1.0, 0.0))
+    arm(h, "R", (0.35, -0.1, -0.9), (0.2, -0.95, 0.0), (0.1, -1.0, 0.0))
+    h.fingers("L", 60); h.fingers("R", 60)
+
+
+def _p_lunge_strike(h):
+    """lunging two-handed overhead strike, sword brought down across the body"""
+    from moves import arm
+    h.move("torso", (0, -0.2, -0.3))
+    h.move("foot_ik.L", (0.25, -0.55, 0)); h.move("foot_ik.R", (-0.25, 0.5, 0))
+    h.turn("chest", "X", 15, keep=True)
+    arm(h, "R", (-0.1, -0.7, 0.7), (-0.3, -0.8, 0.5), (-0.3, -0.85, 0.4))
+    arm(h, "L", (-0.1, -0.7, 0.6), (-0.4, -0.8, 0.45), (-0.4, -0.8, 0.4))
+    h.fingers("R", 85); h.fingers("L", 85)
+    h.turn("head", "X", 5)
+
+
+for _f in (_p_dash, _p_seated, _p_lunge_strike):
+    k.POSES[_f.__name__[3:]] = _f

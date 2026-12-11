@@ -19,7 +19,7 @@ CHECKLIST = [
     dict(item="Low-angle awe looking up", src="camera_angle", cam=dict(z_max=1.5, pitch_min=5)),
     dict(item="Dual-tone mint-teal fog vs luminous amber-gold rune light, charcoal slate", src="lighting / palette", visual=True),
 ]
-VISUAL = {6: "partial: huge amber-gold rune mandala over a dark ridge, mint-teal fog in the valley and charcoal dead-tree and crag silhouettes give the dual-tone palette and scale; Krishna on the crest is a sub-pixel speck under the core glow (gate fail: needs a closer camera or a bigger figure), and the near foreground below the fog is a flat dark green band"}
+VISUAL = {6: "partial: huge amber-gold rune mandala fills the sky over a dark ridge with Krishna now clearly readable on the crest, arms raised under the core glow (50 mm from the valley floor, figure at 1.5x divine scale); charcoal dead trees frame it and slate crags sit behind, but the mint fog reads as pale flat pools on the lower slope rather than rolling layers"}
 
 
 def mandala(center, R, face_to, n_rings=4, color=(1.0, 0.75, 0.25), seed=0, name="mandala"):
@@ -75,12 +75,12 @@ def build(k):
     for o in bpy_objs(k, "flowers"):
         o.location.z = 7.6
     # Krishna (one rigged hero) arms raised at the crest
-    k.hero("krishna", (0, 38, 7.9), face=0, pose_name="arms_raised")
+    k.hero("krishna", (0, 38, 7.9), face=0, pose_name="arms_raised", scale=1.5)   # divine-scale form so he reads at 44 m
     # colossal mandala above, opening in three tilted layers
-    cam = (0.5, -4, 1.4)
-    k.tag(mandala((0, 46, 30), 20, cam, n_rings=5, seed=1, name="mandala_big"), "mandala")
-    k.tag(mandala((0, 42, 18), 7, cam, n_rings=3, color=(1.0, 0.85, 0.4), seed=2, name="mandala_small"), "mandala")
-    k.tag(k.halo((0, 41, 13.5), 2.0, color=(1.0, 0.8, 0.4), strength=1.5, face_to=cam, rays=12, name="core_glow"), "mandala")
+    cam = (0.5, -4, 1.4)   # far valley floor; 50 mm lens compresses ridge, Krishna and mandala
+    k.tag(mandala((0, 47, 22), 10, cam, n_rings=5, seed=1, name="mandala_big"), "mandala")
+    k.tag(mandala((0, 43, 17), 4.5, cam, n_rings=3, color=(1.0, 0.85, 0.4), seed=2, name="mandala_small"), "mandala")
+    k.tag(k.halo((0, 42, 14.5), 1.1, color=(1.0, 0.8, 0.4), strength=1.5, face_to=cam, rays=12, name="core_glow"), "mandala")
     k.light("POINT", (0, 38, 12), color=(1.0, 0.75, 0.3), energy=8000, size=2)
     # slate crags behind and dead-forest silhouettes on the flanks
     crag = k.mat_noise("crag_m", (0.08, 0.1, 0.11), (0.18, 0.2, 0.21), scale=0.3, rough=0.9, bump=0.6)
@@ -89,7 +89,7 @@ def build(k):
     T = []
     for i in range(40):
         side = rnd.choice((-1, 1))
-        x, y = side * rnd.uniform(5, 16), rnd.uniform(8, 32)
+        x, y = side * rnd.uniform(4.5, 10), rnd.uniform(14, 34)
         hh = rnd.uniform(9, 18)
         T.append(k.cyl(f"dead{i}", rnd.uniform(0.2, 0.4), hh, (x, y, 0), dead, seg=6, r2=0.03))
         for j in range(3):
@@ -98,13 +98,19 @@ def build(k):
     k.tag(k.join(T, "deadwood"), "forest")
     # mint-teal fog layers (cheap emissive haze cards, no volume)
     fm = k.glow_falloff("fog_m", (0.6, 0.88, 0.8), 1.0, 1.5)
-    F = [k.sphere(f"fog{i}", rnd.uniform(5, 9), (rnd.uniform(-22, 22), rnd.uniform(10, 26), rnd.uniform(-1, 0.5)), fm, seg=20,
-                  scale=(2.0, 1.0, 0.3)) for i in range(12)]
+    F = []
+    for i in range(16):   # mist banks hugging the slope below the crest, plus the valleys either side
+        x, y = rnd.uniform(-14, 14), rnd.uniform(12, 24)
+        zs = math.sqrt(max(0.0, 900 - (y - 40) ** 2 - (x / 1.4) ** 2)) - 22
+        F.append(k.sphere(f"fog{i}", rnd.uniform(2.5, 4.5), (x, y, max(zs, 0) + 0.3), fm, seg=20, scale=(2.0, 1.0, 0.3)))
+    for i in range(8):
+        F.append(k.sphere(f"fogv{i}", rnd.uniform(6, 10), (rnd.choice((-1, 1)) * rnd.uniform(30, 45), rnd.uniform(30, 70), 0.5), fm,
+                          seg=20, scale=(2.0, 1.0, 0.35)))
     fo = k.join(F, "fog")
     fo.visible_shadow = False
     k.tag(fo, "fog")
-    k.tag(A.embers((0, 40, 20), (14, 6, 12), n=160, color=(1.0, 0.8, 0.35), strength=15, seed=3), "sparks")
-    k.camera(cam, (0, 40, 14), lens=26)
+    k.tag(A.embers((0, 44, 20), (8, 4, 8), n=160, color=(1.0, 0.8, 0.35), strength=15, seed=3), "sparks")
+    k.camera(cam, (0, 40, 13), lens=50)
     k.post(mist=(45, 250, (0.55, 0.8, 0.74), 0.25), bloom=0.6, contrast=10, saturation=1.1, vignette=0.3)
 
 

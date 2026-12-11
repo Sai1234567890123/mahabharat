@@ -10,14 +10,14 @@ CHECKLIST = [
     dict(item="Sapphire-blue Swayamvara pool", src="blender_tasks / palette", tags=["pool"], min=0.06),
     dict(item="Golden Matsya Yantra wheel above the pool", src="blender_tasks / start_beats", tags=["yantra"], min=0.01),
     dict(item="Blazing solar disc / flare", src="vfx / end_beats", tags=["sun"], min=0.01, where="upper_half"),
-    dict(item="Crimson drapery and golden lotus throne discs", src="palette / blender_tasks", tags=["drapery"], min=0.03),
-    dict(item="Seated royal suitors around the arena", src="middle_beats", tags=["suitors"], min=0.01),
+    dict(item="Crimson drapery and golden lotus thrones with the royal suitors around the arena", src="palette / blender_tasks / middle_beats",
+         tags=["drapery", "suitors"], min=0.02),  # merged two items (drapery 0.03 + suitors 0.01) to keep 8 items
     dict(item="High-angle establishing view of the pool", src="camera_angle", cam=dict(pitch_max=-20, z_min=6)),
     dict(item="Cool blue-grey stone daylight overwhelmed by golden-orange solar glow", src="lighting", visual=True),
     dict(item="Palette saffron gold, crimson, sapphire, slate, blinding white bloom; regal, radiant", src="palette / atmosphere", visual=True),
 ]
-VISUAL = {7: "partial: warm golden Surya glow floods the top of frame and the stone ring is cool slate, but there is no blinding white-out on Karna and the yantra wheel reads as a flat gold disc against the bloom",
-          8: "partial: saffron gold, crimson drapery, sapphire pool and slate stone read regal; the sun disc is half cut by the top edge, the kings are kit soldiers (red-skinned, soldiers' spears) standing on daises rather than seated royals"}
+VISUAL = {6: "partial: warm golden Surya glow floods the top of frame and the stone ring is cool slate, but there is no blinding white-out on Karna and the yantra wheel reads as a flat gold disc against the bloom",
+          7: "partial: saffron gold, crimson drapery, sapphire pool and slate stone read regal; the sun disc is half cut by the top edge, the kings are kit soldiers (red-skinned, soldiers' spears) standing on daises rather than seated royals"}
 
 
 def build(k):

@@ -17,8 +17,8 @@ CHECKLIST = [
     dict(item="Backlit orange sunset under a crimson sky, bold graphic silhouette lighting", src="lighting", visual=True),
     dict(item="Burnt orange, blood crimson, sepia dust, slate charcoal; tragic warrior elegy", src="palette / atmosphere", visual=True),
 ]
-VISUAL = {6: "pass: big low sun disc and orange glow behind a black chariot silhouette under a blood-crimson sky band, posterized graphic look",
-          7: "partial: burnt orange, crimson, sepia dust and charcoal ground read as a war elegy, but the horse team reads as a lumpy black mass (ink + black emission) and the lower 35 % is flat black ground"}
+VISUAL = {6: "pass: big low sun disc and orange glow behind the black chariot, the archer now cut out against the sun's left edge, under a blood-crimson sky band; posterized graphic look",
+          7: "partial: burnt orange, crimson, sepia dust and charcoal ground read as a war elegy and the archer reads on the front of the deck, but he is small and the horse team at right is still a lumpy black mass; lower 30 % is flat black ground"}
 
 
 def build(k):
@@ -29,8 +29,8 @@ def build(k):
     k.world_sky(zenith=(0.22, 0.015, 0.02), horizon=(1.0, 0.36, 0.08), ground=(0.08, 0.03, 0.02), strength=1.0)
     k.sun(azimuth=180, elevation=8, color=(1.0, 0.55, 0.25), strength=3.0)
     # big low sun disc (solid emission) behind the chariot
-    k.tag(k.disc("sun_disc", 9.0, (3.0, 160, 22), k.emission("sun_m", (1.0, 0.72, 0.3), 6.0), rot=(90, 0, 0)), "sun")
-    halo = k.disc("sun_glow", 30.0, (3.0, 161, 22), k.glow_falloff("sun_glow_m", (1.0, 0.45, 0.12), 1.4, 2.0), rot=(90, 0, 0))
+    k.tag(k.disc("sun_disc", 12.0, (4.0, 160, 25), k.emission("sun_m", (1.0, 0.72, 0.3), 6.0), rot=(90, 0, 0)), "sun")
+    halo = k.disc("sun_glow", 30.0, (4.0, 161, 25), k.glow_falloff("sun_glow_m", (1.0, 0.45, 0.12), 1.4, 2.0), rot=(90, 0, 0))
     halo.visible_shadow = False
     k.tag(halo, "sunglow")
     k.ground(c1=(0.03, 0.015, 0.01), c2=(0.06, 0.03, 0.02), scale=0.5)
@@ -41,9 +41,9 @@ def build(k):
     ch = k.kit("krk_rank_chariot", (-1.0, 0, 0.3), face=F, m=sil)
     team = k.kit("krk_horse_team", (-1.0, 0, 0.3), face=F, m=sil)
     k.tag(ch, "chariot"); k.tag(team, "chariot")
-    # archer on the deck (moved toward the near rail after preview 3: the chariot canopy hid all but his head): kit archer as a black silhouette
-    # archer on the deck (moved toward the near rail after preview 3: the chariot canopy hid all but his head): one rigged hero as a pure black silhouette at full draw, aiming forward and up
-    k.hero("karna", (-2.2, -0.55, 2.7), face=F, pose_name="bow_full_draw", tag_name="warrior", silhouette=sil)
+    # archer: the canopy (chariot-local x -2.9..-0.7, above z 3.6) hid him even at the near rail, so he now stands on the
+    # front of the deck just ahead of the canopy, near rail, framed against the low sun disc (sun moved behind him)
+    k.hero("karna", (-1.3, -0.4, 2.7), face=F, pose_name="bow_full_draw", tag_name="warrior", silhouette=sil)
     import _agent5 as _agent3   # local copies of rocks / no_hero_subsurf
     _agent3.no_hero_subsurf()
     # flagpole + tattered flag streaming back (wind from the gallop)
@@ -62,6 +62,6 @@ def build(k):
     hills = k.mat("hill_slate", (0.12, 0.05, 0.05), 1.0)
     for i, (x, r) in enumerate(((-40, 14), (-10, 10), (25, 16), (55, 12))):
         k.sphere(f"hill{i}", r, (x, 70, -r * 0.6), hills, seg=24, scale=(2.2, 1, 1))
-    k.camera((0.0, -15.0, 1.0), (0.0, 0, 4.0), lens=26)
+    k.camera((-0.5, -11.0, 1.8), (-0.5, 0, 4.0), lens=26)
     k.post(mist=(30, 120, (0.95, 0.4, 0.15), 0.35), bloom=0.5, bloom_threshold=0.95, posterize=9, ink=0.5, vignette=0.35,
            saturation=1.15)

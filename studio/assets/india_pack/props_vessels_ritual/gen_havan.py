@@ -1,0 +1,285 @@
+"""Havan kund (Vedic fire altar) and yajna implements: sruk, sruva, ghee pot, kusha mat, samidh bundle.
+
+python3 gen_havan.py [out_dir] [--only Name,..] [--no-render]
+"""
+import math
+import os
+import random
+import sys
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import vrlib as V  # noqa: E402
+from vrlib import ipk  # noqa: E402
+from mathutils import Vector  # noqa: E402
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+
+
+def brick_course(tag, W, P, z, h, bl=0.22, bw=0.11, gap=0.004, offset=0.0, material="brick", rnd=None):
+    """One course of bricks filling the square ring between outer width W and pit width P."""
+    out = []
+    y = -W / 2
+    row = 0
+    while y < W / 2 - 1e-4:
+        y1 = min(y + bw, W / 2)
+        in_pit_band = (y1 > -P / 2 + 1e-4) and (y < P / 2 - 1e-4)
+        x = -W / 2 - ((offset + row * 0.5) % 1.0) * bl
+        while x < W / 2 - 1e-4:
+            x0, x1 = max(x, -W / 2), min(x + bl, W / 2)
+            spans = [(x0, x1)]
+            if in_pit_band:
+                spans = [(a, min(b, -P / 2)) for a, b in spans if a < -P / 2] + \
+                        [(max(a, P / 2), b) for a, b in spans if b > P / 2]
+            for a, b in spans:
+                if b - a > 0.02:
+                    jz = rnd.uniform(-0.002, 0.002) if rnd else 0
+                    o = ipk.box(f"{tag}_{len(out)}", (b - a - gap, y1 - y - gap, h - gap + jz),
+                                ((a + b) / 2, (y + y1) / 2, z), material, bevel=0.006)
+                    o.modifiers["bev"].segments = 1
+                    out.append(o)
+            x += bl
+        y = y1
+        row += 1
+    return out
+
+
+def stone_tier(tag, W, P, z, h, material="sandstone"):
+    """Dressed-stone square ring tier: four slabs, bevelled."""
+    t = (W - P) / 2
+    out = [ipk.box(tag + "_n", (W, t, h), (0, (W - t) / 2, z), material, bevel=0.012),
+           ipk.box(tag + "_s", (W, t, h), (0, -(W - t) / 2, z), material, bevel=0.012),
+           ipk.box(tag + "_e", (t, P, h), ((W - t) / 2, 0, z), material, bevel=0.012),
+           ipk.box(tag + "_w", (t, P, h), (-(W - t) / 2, 0, z), material, bevel=0.012)]
+    return out
+
+
+def stick(name, p0, p1, r=0.012, material="wood_pale", bend=0.01, seed=0):
+    rnd = random.Random(seed)
+    p0, p1 = Vector(p0), Vector(p1)
+    mid = p0.lerp(p1, 0.5) + Vector((rnd.uniform(-bend, bend), rnd.uniform(-bend, bend), rnd.uniform(-bend, bend)))
+    pts = [p0, p0.lerp(mid, 0.5), mid, mid.lerp(p1, 0.5), p1]
+    o = ipk.tube(name, [tuple(p) for p in pts], r, material, segs=6)
+    ipk.smooth(o, 70)
+    return o
+
+
+def fire_core(cx, cy, z, spread, lit=True, seed=7, scale=1.0, fh=1.0):
+    """Ash bed, crossed samidh sticks, ember lumps and flame tongues."""
+    rnd = random.Random(seed)
+    s = scale
+    ash = V.solid("ash", [(0, z), (spread * 0.62, z), (spread * 0.5, z + 0.025 * s), (0, z + 0.035 * s)], "ash", segs=24)
+    ash.location = (cx, cy, 0)
+    # samidh crib: two crossing layers plus a few leaning sticks
+    for layer in range(3):
+        for k in range(3):
+            off = (k - 1) * spread * 0.3
+            L = spread * 0.95
+            zz = z + 0.03 * s + layer * 0.022 * s
+            m = "teak_dark" if lit else "wood_pale"
+            if layer % 2 == 0:
+                stick(f"st{layer}_{k}", (cx - L / 2, cy + off, zz), (cx + L / 2, cy + off, zz), 0.01 * s, m, seed=rnd.randint(0, 999))
+            else:
+                stick(f"st{layer}_{k}", (cx + off, cy - L / 2, zz), (cx + off, cy + L / 2, zz), 0.01 * s, m, seed=rnd.randint(0, 999))
+    if not lit:
+        return
+    for k in range(14):
+        a = rnd.uniform(0, 6.28)
+        d = rnd.uniform(0, spread * 0.38)
+        e = ipk.sphere(f"ember{k}", rnd.uniform(0.012, 0.022) * s,
+                       (cx + d * math.cos(a), cy + d * math.sin(a), z + 0.035 * s), "ember", segs=8, rings=5,
+                       scale=(1, rnd.uniform(0.6, 1.0), 0.6))
+        ipk.smooth(e, 80)
+    # flame tongues, tallest in the middle; outer orange tongues with a yellow core
+    for k in range(9):
+        a = 2 * math.pi * k / 9 + rnd.uniform(-0.2, 0.2)
+        d = 0 if k == 0 else rnd.uniform(spread * 0.12, spread * 0.3)
+        h = (0.34 if k == 0 else rnd.uniform(0.14, 0.24)) * s * fh
+        p = (cx + d * math.cos(a), cy + d * math.sin(a), z + 0.04 * s)
+        f = V.flame(f"flame{k}", p, h=h, material="fire", lean=rnd.uniform(-0.25, 0.25),
+                    wave=0.06, seed=k)
+        f.scale = (1.5, 1.2, 1.0)
+        f.rotation_euler = (0, 0, a)
+        if k < 4:
+            c = V.flame(f"core{k}", (p[0], p[1], p[2] + 0.005 * s), h=h * 0.55, material="fire_core")
+            c.scale = (1.3, 1.1, 1.0)
+
+
+def havan_kund(v):
+    rnd = random.Random(3)
+    tiers = v.get("tiers", [(1.0, 0.09), (0.84, 0.09), (0.68, 0.09)])
+    P = v.get("pit", 0.44)
+    z = 0.0
+    for i, (W, h) in enumerate(tiers):
+        if v.get("stone"):
+            stone_tier(f"t{i}", W, P, z, h, v.get("stone"))
+        else:
+            n_course = 2
+            for c in range(n_course):
+                brick_course(f"b{i}_{c}", W, P, z + c * h / n_course, h / n_course, offset=0.37 * (i + c), rnd=rnd)
+        z += h
+    # pit floor (packed earth) just above ground, below the fire
+    fz = v.get("fill", 0.12)
+    ipk.box("pitfloor", (P + 0.01, P + 0.01, fz), (0, 0, 0), "mud")
+    fire_core(0, 0, fz, P * 0.9, lit=v.get("fire", True), fh=v.get("fh", 1.5), scale=v.get("fs", 1.0))
+    return ipk.finish(v["name"])
+
+
+def copper_kund(v):
+    """Portable household havan kund: inverted stepped pyramid in copper on four small feet."""
+    m = v.get("metal", "copper")
+    steps = [(0.30, 0.14), (0.25, 0.155), (0.2, 0.17)]   # (outer width, top z) rim steps
+    # inverted pyramid bowl as a square lathe: build with 4-segment lathe rotated 45 deg
+    prof = [(0.0, 0.03), (0.06, 0.03), (0.15, 0.12), (0.16, 0.12), (0.16, 0.13), (0.125, 0.13), (0.125, 0.145),
+            (0.105, 0.145), (0.105, 0.16), (0.095, 0.16), (0.05, 0.05), (0.0, 0.045)]
+    body = ipk.lathe("bowl", [(r * math.sqrt(2), z) for r, z in prof], m, segs=4, rot=(0, 0, math.pi / 4))
+    body.data.materials.clear()
+    body.data.materials.append(V.mat(m))
+    for i, (sx, sy) in enumerate(((1, 1), (1, -1), (-1, 1), (-1, -1))):
+        ipk.cyl(f"foot{i}", 0.012, 0.03, (sx * 0.06, sy * 0.06, 0), m, segs=10)
+    del steps
+    if v.get("fire", True):
+        fire_core(0, 0, 0.1, 0.12, lit=True, scale=0.45, seed=11)
+    return ipk.finish(v["name"])
+
+
+def ladle(v):
+    """Sruk (juhu: long ladle with a beak-spouted bowl) or sruva (smaller, round cup)."""
+    m = v.get("mat", "teak")
+    kind = v["kind"]
+    if kind == "sruk":
+        L, bowl_r, bowl_d = 0.62, 0.045, 0.03
+    else:
+        L, bowl_r, bowl_d = 0.42, 0.028, 0.02
+    hz = 0.012
+    # handle along +X from x=0 (bowl end) to L, lying flat; slight taper, knob end
+    hprof = [(0, 0), (0.007, 0), (0.008, 0.02), (0.0065, L * 0.5), (0.0075, L - 0.03), (0.011, L - 0.015),
+             (0.009, L), (0, L + 0.002)]
+    h = V.solid("handle", hprof, m, segs=10)
+    h.rotation_euler = (0, math.pi / 2, 0)
+    h.location = (bowl_r * 0.8, 0, hz)
+    # bowl: hollow lathe cup, stretched into a beak for the sruk
+    cup = [(0, 0), (bowl_r * 0.6, 0.002), (bowl_r * 0.95, bowl_d * 0.45), (bowl_r, bowl_d)]
+    c = V.vessel("bowl", cup, wall=0.004, material=m, segs=28)
+    c.location = (0, 0, 0)
+    if kind == "sruk":
+        for vv in c.data.vertices:
+            if vv.co.x < 0:
+                vv.co.x *= 1 + 0.9 * (-vv.co.x / bowl_r) ** 2 * (1 - abs(vv.co.y) / bowl_r)
+                vv.co.z += 0.008 * (-vv.co.x / bowl_r) ** 2 * (vv.co.z / bowl_d)
+        # carved collar
+        ipk.torus("collar", 0.0095, 0.003, (bowl_r * 0.8 + 0.03, 0, hz), m, segs=16, rsegs=6, rot=(0, math.pi / 2, 0))
+    if v.get("ghee"):
+        V.solid("ghee", [(0, bowl_d * 0.4), (bowl_r * 0.86, bowl_d * 0.62), (0, bowl_d * 0.64)], "ghee", segs=28)
+    for o in ipk.bpy.context.scene.objects:
+        if o.type == "MESH":
+            ipk.smooth(o, 55)
+    return ipk.finish(v["name"])
+
+
+def ghee_pot(v):
+    """Ajyasthali: small brass ghee pot with ghee inside and a sruva resting across it."""
+    m = v.get("metal", "brass")
+    prof = [(0, 0), (0.04, 0), (0.043, 0.004), (0.04, 0.008), (0.06, 0.02), (0.07, 0.045), (0.066, 0.07),
+            (0.058, 0.082), (0.06, 0.09), (0.066, 0.095)]
+    V.vessel("pot", V.spline(prof, 3), wall=0.0025, material=m, segs=36)
+    V.solid("ghee", [(0, 0.06), (0.062, 0.06), (0.0625, 0.0625), (0, 0.063)], "ghee", segs=36)
+    if v.get("spoon", True):
+        # small sruva resting across the rim
+        hprof = [(0, 0), (0.006, 0), (0.0055, 0.3), (0.008, 0.315), (0, 0.32)]
+        h = V.solid("handle", hprof, "teak", segs=8)
+        h.rotation_euler = (0, math.pi / 2 - 0.22, 0.5)
+        h.location = (0.0, 0.0, 0.07)
+        cup = V.vessel("cup", [(0, 0), (0.016, 0.001), (0.022, 0.012)], wall=0.003, material="teak", segs=20)
+        cup.location = (-0.012, -0.006, 0.066)
+    for o in ipk.bpy.context.scene.objects:
+        if o.type == "MESH":
+            ipk.smooth(o, 55)
+    return ipk.finish(v["name"])
+
+
+def kusha_mat(v):
+    """Kushasana: seat mat of laid kusha grass stalks bound by cross-ties, frayed ends."""
+    rnd = random.Random(5)
+    W, D = v.get("w", 0.62), v.get("d", 0.62)
+    n = 70
+    for i in range(n):
+        x = -W / 2 + W * (i + 0.5) / n
+        y0 = -D / 2 - rnd.uniform(0, 0.03)
+        y1 = D / 2 + rnd.uniform(0, 0.03)
+        z = 0.004 + rnd.uniform(0, 0.003)
+        o = ipk.tube(f"blade{i}", [(x, y0, z * 0.6), (x + rnd.uniform(-0.004, 0.004), 0, z),
+                                   (x + rnd.uniform(-0.006, 0.006), y1, z * 0.6)], 0.0042, "kusha", segs=4)
+        o.scale = (1, 1, 0.6)
+    for j in range(5):
+        y = -D / 2 + D * (j + 0.5) / 5
+        ipk.box(f"tie{j}", (W + 0.012, 0.012, 0.009), (0, y, 0.0005), "rope")
+    for o in ipk.bpy.context.scene.objects:
+        if o.type == "MESH":
+            ipk.smooth(o, 60)
+    return ipk.finish(v["name"])
+
+
+def samidh_bundle(v):
+    """Bundle of samidh (palasha / ashvattha twigs) tied with two bands of string."""
+    rnd = random.Random(9)
+    L = 0.36
+    for i in range(19):
+        a = rnd.uniform(0, 6.28)
+        d = math.sqrt(rnd.random()) * 0.03
+        y, z = d * math.cos(a), d * math.sin(a) + 0.034
+        dx = rnd.uniform(-0.02, 0.02)
+        stick(f"s{i}", (-L / 2 + dx, y, z), (L / 2 + dx, y + rnd.uniform(-0.005, 0.005), z),
+              rnd.uniform(0.004, 0.006), "wood_pale" if i % 3 else "sal_wood", bend=0.004, seed=i)
+    for k, x in enumerate((-0.09, 0.09)):
+        ipk.torus(f"tie{k}", 0.033, 0.0028, (x, 0, 0.034), "string_red", segs=24, rsegs=5, rot=(0, math.pi / 2, 0))
+    return ipk.finish(v["name"])
+
+
+def kusha_bundle(v):
+    """Bundle of kusha grass (darbha) tied in the middle, ends splayed, for pavitri / sprinkling."""
+    rnd = random.Random(13)
+    L = 0.5
+    for i in range(26):
+        a = rnd.uniform(0, 6.28)
+        d = math.sqrt(rnd.random()) * 0.012
+        y, z = d * math.cos(a), d * math.sin(a) + 0.014
+        sp = rnd.uniform(0.01, 0.05)
+        pts = [(-L / 2, y * 3 + rnd.uniform(-sp, sp), max(0.003, z - 0.01)), (-0.04, y, z), (0.04, y, z),
+               (L / 2, y * 3 + rnd.uniform(-sp, sp), max(0.003, z - 0.008 + rnd.uniform(0, 0.01)))]
+        o = ipk.tube(f"g{i}", pts, 0.0018, "kusha", segs=4)
+        o.scale = (1, 1, 0.5)
+    ipk.torus("knot", 0.015, 0.003, (0, 0, 0.014), "kusha", segs=18, rsegs=5, rot=(0, math.pi / 2, 0))
+    return ipk.finish(v["name"])
+
+
+B = {}
+
+
+def add(name, fn, var, notes):
+    B[name] = (fn, dict(var, name=name), notes)
+
+
+add("IPK_Rit_HavanKund_Brick_Lit", havan_kund, {},
+    "Vedic havan kund, 1.0 m square: three stepped brick tiers (mekhala) round a 0.44 m pit; ash bed, "
+    "samidh crib, emissive embers and flame tongues.")
+add("IPK_Rit_HavanKund_Stone_Unlit", havan_kund, {"stone": "sandstone", "fire": False},
+    "Havan kund in dressed Kuru sandstone, three tiers, unlit: ash bed and laid samidh sticks.")
+add("IPK_Rit_HavanKund_Large_Lit", havan_kund, {"tiers": [(1.6, 0.12), (1.34, 0.12), (1.08, 0.12)], "pit": 0.7, "fill": 0.18, "fs": 1.5, "fh": 1.4},
+    "Large royal yajna altar (1.6 m, 0.36 m tall), brick, lit: for Rajasuya / Ashvamedha scenes.")
+add("IPK_Rit_HavanKund_Copper", copper_kund, {},
+    "Portable copper havan kund: inverted stepped pyramid on four feet, small lit fire (~0.36 m incl. flames).")
+add("IPK_Rit_Sruk", ladle, {"kind": "sruk"},
+    "Sruk (juhu) offering ladle: 0.7 m carved wooden handle, beak-spouted bowl for pouring ghee into the fire.")
+add("IPK_Rit_Sruva", ladle, {"kind": "sruva", "ghee": True},
+    "Sruva: smaller wooden ladle with a round cup (ghee in it), used to take ghee from the pot.")
+add("IPK_Rit_GheePot", ghee_pot, {},
+    "Ajyasthali: brass ghee pot filled with ghee, a sruva resting across the rim.")
+add("IPK_Rit_KushaMat", kusha_mat, {},
+    "Kushasana: square seat mat of laid kusha grass stalks bound by five rope ties.")
+add("IPK_Rit_SamidhBundle", samidh_bundle, {},
+    "Bundle of samidh twigs (fire sticks) tied with red thread.")
+add("IPK_Rit_KushaBundle", kusha_bundle, {},
+    "Darbha / kusha grass bundle tied in the middle, ends splayed.")
+
+if __name__ == "__main__":
+    ipk.run_cli(B, HERE)

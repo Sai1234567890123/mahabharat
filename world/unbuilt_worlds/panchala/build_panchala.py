@@ -1,0 +1,711 @@
+"""Panchala blockout: Kampilya, Drupada's capital, and Draupadi's swayamvara amphitheatre (headless bpy).
+
+    python3 build_panchala.py <out_dir> [--samples N] [--pct P] [--only wide,under_fish,city] [--no-render] [--blend]
+    blender -b --factory-startup -P build_panchala.py -- <out_dir> [same options]
+
+The amphitheatre follows the Adi Parva description: raised on a level plain north-east of the capital,
+enclosed by high walls and a moat with arched doorways, ringed by tiered platforms, shaded by canopies of
+many colours, garlanded, surrounded by spotless white mansions with golden lattice windows. In the court:
+a pool, the tall pole with the revolving wheel ("machine") and the fish mark above it, and the bow on its stand.
+
+Shared helpers come from ../mathura/mlib.py (which reuses world/cities/worldlib.py read-only).
+"""
+import math
+import os
+import sys
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, os.path.join(HERE, "..", "mathura"))
+import mlib  # noqa: E402
+from mlib import (BARK, BRONZE, EARTH, ENAMEL, FOLIAGE, GOLD, GRASS, GROUND, KADAMBA, MARBLE, MARI, PLASTER, POOL,  # noqa: E402,F401
+                  REED, RED, SAND, SAFF, SBLUE, SGREEN, SHADOW, SPINK, SRED, SSAFF, SWHITE, TERRA, THATCH, WATER, WOOD,
+                  Kit, WB, arch_void, barrel, chhatri, ellip, flag, garland, kadamba, pyramid, reeds, revolve, tree)
+import build_mathura as bm  # noqa: E402  (tree / house / palm / temple kit functions)
+
+# ---------------------------------------------------------------- site
+COURT = 110.0          # open court, side length
+TIERS, RISE, RUN = 8, 0.8, 1.6
+D = TIERS * RUN        # stand depth
+GAL = 6.0              # roofed royal gallery depth on top of the stands
+HALF = COURT / 2
+GAP = 8.0              # half-width of the central gap in each side (gates / Drupada's pavilion)
+OUTER = HALF + D + GAL  # outer face of the galleries
+WALL = OUTER + 14.0     # enclosure wall line
+MOAT = WALL + 10.0      # moat centre line
+POLE_H = 26.0
+CITY = (-330.0, -320.0)  # Drupada's palace (capital lies south-west of the amphitheatre)
+RIVER_Y0, RIVER_Y1 = 560.0, 800.0   # the Ganga, north of the plain
+
+
+def ground(x, y):
+    h = 0.0
+    if RIVER_Y0 - 40 < y < RIVER_Y1 + 40:
+        t = min(y - (RIVER_Y0 - 40), (RIVER_Y1 + 40) - y)
+        h = -min(3.0, t * 0.12)
+    elif y > RIVER_Y1 + 40:
+        h = min(90.0, (y - RIVER_Y1 - 200) * 0.05) if y > RIVER_Y1 + 200 else 0.0
+    if y < -1400 or x < -1600 or x > 1600:
+        h += 0.0
+    return h + 0.12 * mlib.noise2(x * 2, y * 2, 4)
+
+
+def quad(k, p0, p1, p2, p3, m):
+    vs = [k.bm.verts.new(p) for p in (p0, p1, p2, p3)]
+    k.bm.faces.new(vs).material_index = m
+
+
+# ---------------------------------------------------------------- kit
+def k_land():
+    k = Kit()
+    k.terrain(4000, 160, ground, GRASS)
+    return k
+
+
+def k_water():
+    k = Kit()
+    k.plane((0, 0, -0.6), 9000, 9000, WATER)
+    k.open_surface = True
+    return k
+
+
+def k_court():
+    """Paved court: sandstone field with a marble chequer, a marble ring around the pool and four axial paths."""
+    k = Kit()
+    k.box((0, 0, -0.4), (COURT + 2, COURT + 2, 0.9), SAND)
+    n = 11
+    s = COURT / n
+    for i in range(n):
+        for j in range(n):
+            if (i + j) % 2 == 0:
+                x, y = -HALF + (i + 0.5) * s, -HALF + (j + 0.5) * s
+                if math.hypot(x, y) < 16:
+                    continue
+                k.box((x, y, 0.07), (s * 0.94, s * 0.94, 0.04), MARBLE)
+    for a in range(4):
+        rz = a * math.pi / 2
+        k.box((math.cos(rz) * HALF * 0.6, math.sin(rz) * HALF * 0.6, 0.08), (HALF * 0.8 if a % 2 == 0 else 4, 4 if a % 2 == 0 else HALF * 0.8, 0.05), SAND)
+    revolve(k, [(12.0, 0.1), (16.5, 0.1)], (0, 0, 0), MARBLE, 64)
+    revolve(k, [(16.5, 0.1), (17.3, 0.1)], (0, 0, 0), GOLD, 64)
+    return k
+
+
+def k_pool():
+    """Mirror pool: two marble steps down to still water, gold coping, lotus pedestal for the pole."""
+    k = Kit()
+    R = 9.0
+    revolve(k, [(R + 3.0, 0.11), (R + 3.0, 0.5), (R + 1.6, 0.5), (R + 1.6, 0.15), (R + 0.8, 0.15), (R + 0.8, -0.2),
+                (R, -0.2), (R, -0.75)], (0, 0, 0), MARBLE, 64)
+    revolve(k, [(R + 3.0, 0.5), (R + 3.05, 0.55), (R + 1.55, 0.55), (R + 1.6, 0.5)], (0, 0, 0), GOLD, 64)
+    revolve(k, [(0.0, -0.45), (R + 0.05, -0.45)], (0, 0, 0), POOL, 64)
+    # lotus pedestal for the pole (petals as flattened ellipsoids)
+    k.lathe([(1.5, -0.6), (1.7, -0.2), (1.3, 0.15), (0.7, 0.35), (0.6, 0.6)], (0, 0, 0), MARBLE, 24)
+    for i in range(12):
+        a = 2 * math.pi * i / 12
+        ellip(k, (math.cos(a) * 1.55, math.sin(a) * 1.55, -0.25), (0.75, 0.35, 0.18), SPINK, 1, a)
+    for i in range(10):
+        a = 2 * math.pi * (i + 0.3) / 10
+        rr = 5.5 + 1.5 * math.sin(i * 1.7)
+        ellip(k, (math.cos(a) * rr, math.sin(a) * rr, -0.43), (0.55, 0.55, 0.03), FOLIAGE, 1)   # lotus pads
+        if i % 3 == 0:
+            ellip(k, (math.cos(a) * rr + 0.2, math.sin(a) * rr, -0.3), (0.16, 0.16, 0.14), SPINK, 1)
+    return k
+
+
+def k_pole():
+    """The tall mast of the machine: banded shaft with gold rings, rising from the lotus pedestal."""
+    k = Kit()
+    k.lathe([(0.42, 0), (0.36, 2.0), (0.3, POLE_H * 0.5), (0.22, POLE_H - 0.5), (0.2, POLE_H)], (0, 0, 0.5), RED, 16)
+    for z in (1.0, 2.2, 6.0, 10.0, 14.0, 18.0, 22.0, POLE_H - 0.6):
+        r = 0.44 - 0.009 * z
+        revolve(k, [(r, z - 0.18), (r + 0.06, z - 0.1), (r + 0.06, z + 0.1), (r, z + 0.18)], (0, 0, 0.5), GOLD, 16)
+    # spiral garland down the upper shaft
+    for i in range(60):
+        t = i / 60
+        z = 6 + t * (POLE_H - 8)
+        a = t * 2 * math.pi * 6
+        r = 0.42 - 0.009 * z
+        ellip(k, (math.cos(a) * r, math.sin(a) * r, z), (0.1, 0.1, 0.12), MARI, 1)
+    k.box((0, 0, POLE_H + 0.75), (0.5, 0.5, 0.5), GOLD)       # bearing block for the wheel
+    return k
+
+
+def k_wheel():
+    """The revolving machine: a horizontal chakra with spokes and a gold rim (pivot at its hub)."""
+    k = Kit()
+    R = 2.6
+    revolve(k, [(R - 0.18, -0.1), (R, -0.12), (R + 0.05, 0.0), (R, 0.12), (R - 0.18, 0.1)], (0, 0, 0), GOLD, 48)
+    revolve(k, [(R - 0.22, -0.08), (R - 0.18, -0.1), (R - 0.18, 0.1), (R - 0.22, 0.08)], (0, 0, 0), GOLD, 48, close_ends=False)
+    k.lathe([(0.35, -0.22), (0.42, 0.0), (0.35, 0.22)], (0, 0, 0), GOLD, 16)
+    for i in range(12):
+        a = 2 * math.pi * i / 12
+        k.limb((math.cos(a) * 0.35, math.sin(a) * 0.35, 0), (math.cos(a) * (R - 0.15), math.sin(a) * (R - 0.15), 0), 0.05, 0.035, RED, 6)
+        k.blob((math.cos(a) * (R + 0.18), math.sin(a) * (R + 0.18), 0), 0.1, GOLD, 1, 0.0)
+    k.lathe([(0.08, 0.2), (0.08, 1.0), (0.14, 1.05), (0.04, 1.2)], (0, 0, 0), GOLD, 12)   # spindle for the fish
+    return k
+
+
+def k_fish():
+    """The mark: a gilded fish, body along X, pivot under its belly."""
+    k = Kit()
+    ellip(k, (0, 0, 0.32), (0.62, 0.12, 0.26), GOLD, 2)
+    ellip(k, (0.55, 0, 0.33), (0.16, 0.1, 0.16), GOLD, 2)
+    ellip(k, (0.66, 0.08, 0.38), (0.04, 0.03, 0.04), ENAMEL, 1)
+    ellip(k, (0.66, -0.08, 0.38), (0.04, 0.03, 0.04), ENAMEL, 1)
+    # tail fin: two flat wedges
+    for s in (-1, 1):
+        k.box((-0.78, 0, 0.32 + s * 0.17), (0.34, 0.02, 0.26), GOLD, 0.0)
+    k.box((-0.6, 0, 0.32), (0.18, 0.03, 0.18), GOLD)
+    k.box((0.05, 0, 0.62), (0.5, 0.015, 0.14), RED)            # dorsal fin
+    k.box((0.0, 0, 0.08), (0.04, 0.04, 0.2), GOLD)             # mount
+    return k
+
+
+def k_bow_stand():
+    """The great bow on its stand: marble dais with steps, a carved stand with forked uprights, the bow laid
+    across, a quiver of arrows beside it."""
+    k = Kit()
+    k.box((0, 0, 0.35), (7.0, 4.6, 0.7), MARBLE)
+    k.box((0, 0, 0.72), (7.2, 4.8, 0.05), GOLD)
+    k.stairs(0, -2.3, 0, 3.0, 2, 0.35, 0.45, MARBLE, -1)
+    k.box((0, 0.3, 1.05), (3.6, 0.9, 0.6), RED)               # carved stand base (lacquer)
+    k.box((0, 0.3, 1.38), (3.8, 1.0, 0.06), GOLD)
+    for sx in (-1, 1):
+        x = sx * 1.4
+        k.lathe([(0.12, 0), (0.08, 0.15), (0.06, 1.0), (0.1, 1.05)], (x, 0.3, 1.4), GOLD, 12)
+        k.limb((x, 0.3, 2.45), (x - 0.12, 0.3, 2.75), 0.035, 0.02, GOLD, 6)
+        k.limb((x, 0.3, 2.45), (x + 0.12, 0.3, 2.75), 0.035, 0.02, GOLD, 6)
+    # the bow: recurved stave from many short limbs (2.6 m), laid horizontally in the forks
+    pts = []
+    L = 2.6
+    for i in range(17):
+        t = i / 16
+        u = t * 2 - 1
+        x = u * L / 2
+        y = 0.3 - 0.32 * (1 - u * u) + 0.06 * (u ** 4) * 3
+        pts.append((x, y, 2.6))
+    for a, b in zip(pts, pts[1:]):
+        k.limb(a, b, 0.045, 0.04, ENAMEL, 6)
+    k.limb(pts[0], pts[-1], 0.008, 0.008, SWHITE, 4)          # string
+    k.box((0, 0.0, 2.6), (0.18, 0.1, 0.12), GOLD)              # grip
+    for e in (pts[0], pts[-1]):
+        k.blob(e, 0.05, GOLD, 1, 0.0)
+    # quiver with five arrows
+    k.limb((2.6, 0.4, 0.72), (2.6, 0.4, 1.7), 0.14, 0.16, RED, 10)
+    for j in range(5):
+        a = 2 * math.pi * j / 5
+        k.limb((2.6 + 0.06 * math.cos(a), 0.4 + 0.06 * math.sin(a), 1.2), (2.6 + 0.1 * math.cos(a), 0.4 + 0.1 * math.sin(a), 2.5), 0.012, 0.012, WOOD, 4)
+        k.box((2.6 + 0.1 * math.cos(a), 0.4 + 0.1 * math.sin(a), 2.42), (0.02, 0.1, 0.16), SWHITE)
+    return k
+
+
+def k_garland_ring():
+    """Sixteen posts round the pool with kalash tops, marigold garlands swagged between them, small flags."""
+    k = Kit()
+    n, R = 16, 13.4
+    pts = []
+    for i in range(n):
+        a = 2 * math.pi * (i + 0.5) / n
+        x, y = math.cos(a) * R, math.sin(a) * R
+        k.lathe([(0.25, 0), (0.18, 0.3), (0.12, 3.2), (0.2, 3.4)], (x, y, 0.5), MARBLE, 12)
+        k.kalash(x, y, 3.9, 0.22, GOLD)
+        pts.append((x, y, 3.7))
+        if i % 2 == 0:
+            flag(k, x, y, 4.4, 2.2, (SSAFF, SRED, SGREEN, SPINK)[(i // 2) % 4], GOLD, 0.6, a + math.pi / 2)
+    for i in range(n):
+        if i in (11, 12):      # leave the south opening (towards the bow stand) free of garlands
+            continue
+        garland(k, pts[i], pts[(i + 1) % n], 0.9, MARI, 18, 0.11, alt=SWHITE if i % 2 else SRED)
+    return k
+
+
+def k_gallery_half(length):
+    """Half of one side of the stands: tiered platforms rising outward (+Y), a roofed royal gallery on top
+    with pillars, a white back wall with golden lattice windows, a parapet with small chhatris and flags,
+    and a striped canopy sloping over the tiers. Local X spans [0, length]; court edge at y=0."""
+    k = Kit()
+    x0, x1 = 0.0, length
+    cx = (x0 + x1) / 2
+    for t in range(TIERS):
+        y0 = t * RUN
+        k.box((cx, (y0 + D) / 2, (t + 1) * RISE / 2), (length, D - y0, (t + 1) * RISE), SAND if t % 2 else PLASTER)
+        k.box((cx, y0 + 0.05, (t + 1) * RISE - 0.04), (length, 0.12, 0.08), GOLD if t == TIERS - 1 else SAND)
+    # cushions / cloth runners on alternate tiers
+    for t, cm in ((1, SRED), (3, SSAFF), (5, SRED), (7, SGREEN)):
+        k.box((cx, t * RUN + 0.55, (t + 1) * RISE + 0.06), (length - 0.6, 0.9, 0.12), cm)
+        k.box((cx, t * RUN + 0.08, (t + 1) * RISE - 0.15), (length - 0.6, 0.05, 0.4), cm)
+    zt = TIERS * RISE
+    # royal gallery
+    k.box((cx, D + GAL / 2, zt / 2), (length, GAL, zt), PLASTER)
+    k.box((cx, D + GAL / 2, zt + 0.1), (length, GAL, 0.2), MARBLE)
+    gh = 5.0
+    npil = max(2, int(length / 4.5))
+    for i in range(npil + 1):
+        x = x0 + 0.5 + i * (length - 1.0) / npil
+        k.column(x, D + 0.6, zt + 0.2, gh - 2.6, 0.24, MARBLE, GOLD)
+    k.box((cx, D + GAL - 0.4, zt + gh / 2), (length, 0.8, gh), PLASTER)
+    k.box((cx, D + GAL / 2, zt + gh + 0.3), (length + 0.4, GAL + 0.8, 0.6), PLASTER)
+    k.box((cx, D + 0.05, zt + gh - 0.1), (length + 0.4, 0.12, 0.25), GOLD)
+    k.box((cx, D + 0.1, zt + gh - 0.6), (length, 0.06, 0.6), SRED)                    # valance
+    # parapet, chhatris, flags on the gallery roof
+    k.box((cx, D + 0.1, zt + gh + 1.0), (length + 0.4, 0.4, 0.8), PLASTER)
+    k.box((cx, D + GAL + 0.3, zt + gh + 1.0), (length + 0.4, 0.4, 0.8), PLASTER)
+    nch = max(1, int(length / 16))
+    for i in range(nch):
+        x = x0 + (i + 0.5) * length / nch
+        chhatri(k, x, D + GAL / 2, zt + gh + 0.6, 0.85, MARBLE, GOLD, GOLD)
+    nf = max(2, int(length / 7))
+    for i in range(nf + 1):
+        x = x0 + 0.3 + i * (length - 0.6) / nf
+        flag(k, x, D + 0.1, zt + gh + 1.4, 4.0, (SSAFF, SRED, SGREEN, SBLUE, SPINK)[i % 5], WOOD, 0.9, math.pi / 2 + 0.4)
+    # outer face: golden lattice windows on white
+    for i in range(int(length / 3.0)):
+        x = x0 + 1.5 + i * 3.0
+        for z in (2.2, zt + 2.2):
+            k.box((x, D + GAL + 0.02, z), (1.4, 0.1, 1.8), GOLD)
+            k.box((x, D + GAL + 0.05, z), (1.0, 0.1, 1.4), SHADOW)
+    # striped canopy over the tiers on light poles (the "canopy of various colours")
+    cols = (SRED, SSAFF, SWHITE, SGREEN, SSAFF, SBLUE, SPINK)
+    stripe = 2.0
+    ns = int(length / stripe)
+    zf, zb = zt + 1.8, zt + gh + 0.05
+    for i in range(ns):
+        xa, xb = x0 + i * stripe, x0 + (i + 1) * stripe
+        quad(k, (xa, 1.2, zf), (xb, 1.2, zf), (xb, D, zb), (xa, D, zb), cols[i % len(cols)])
+    for i in range(0, ns + 1, 3):
+        x = x0 + i * stripe
+        k.box((x, 1.2, (RISE + zf) / 2), (0.14, 0.14, zf - RISE), WOOD)
+        k.kalash(x, 1.2, zf, 0.12, GOLD)
+    k.box((cx, 1.2, zf - 0.25), (length, 0.05, 0.5), SRED)                           # canopy valance
+    for i in range(0, ns, 3):
+        x = x0 + i * stripe
+        garland(k, (x, 1.1, zf - 0.5), (x + 3 * stripe, 1.1, zf - 0.5), 0.7, MARI, 16, 0.09, alt=SWHITE)
+    return k
+
+
+def k_corner():
+    """Corner tower of the stands: square white block, gallery storey, ribbed gold dome."""
+    k = Kit()
+    s = D + GAL
+    h = TIERS * RISE + 5.0
+    k.box((s / 2, s / 2, h / 2), (s, s, h), PLASTER)
+    k.box((s / 2, s / 2, h + 0.3), (s + 0.6, s + 0.6, 0.6), MARBLE)
+    k.box((s / 2, s / 2, h + 3.0), (s * 0.7, s * 0.7, 4.8), PLASTER)
+    for a in range(4):
+        for j in range(3):
+            off = -s * 0.22 + j * s * 0.22
+            rz = a * math.pi / 2
+            c, sn = math.cos(rz), math.sin(rz)
+            px, py = s / 2 + c * s * 0.351 - sn * off, s / 2 + sn * s * 0.351 + c * off
+            k.box((px, py, h + 2.8), (0.12 if c else 1.2, 1.2 if c else 0.12, 2.4), GOLD, 0)
+    k.box((s / 2, s / 2, h + 5.55), (s * 0.76, s * 0.76, 0.3), GOLD)
+    k.dome(s / 2, s / 2, h + 5.7, s * 0.3, GOLD, 12)
+    for dx in (0.12, 0.88):
+        for dy in (0.12, 0.88):
+            k.lathe([(0.5, 0), (0.4, 1.6), (0.05, 2.4)], (s * dx, s * dy, h + 0.6), MARBLE, 8)
+    return k
+
+
+def k_gate():
+    """Arched gateway through the stands (E, S, W): twin piers, a deep arched passage, an upper pavilion
+    with a barrel vault, gold finials and a garland across the arch."""
+    k = Kit()
+    w = GAP * 2
+    h = TIERS * RISE + 5.0
+    dpt = D + GAL
+    for sx in (-1, 1):
+        k.box((sx * (w / 2 - 1.4), dpt / 2, h / 2), (2.8, dpt, h), PLASTER)
+    k.box((0, dpt / 2, h - 1.6), (w, dpt, 3.2), PLASTER)
+    arch_void(k, (0, -0.05, 0), w - 5.6, h - 2.2, 0.3, "Y")
+    arch_void(k, (0, dpt + 0.05, 0), w - 5.6, h - 2.2, 0.3, "Y")
+    k.box((0, -0.12, h - 2.6), (w - 4.8, 0.2, 0.3), GOLD)
+    k.box((0, dpt / 2, h + 0.3), (w + 1, dpt + 1, 0.6), MARBLE)
+    k.box((0, dpt / 2, h + 2.8), (w * 0.8, dpt * 0.6, 4.4), PLASTER)
+    barrel(k, (0, dpt / 2, h + 5.0), w * 0.82, dpt * 0.3, GOLD, "X", 20)
+    for j in range(5):
+        k.kalash(-w * 0.32 + j * w * 0.16, dpt / 2, h + 5.0 + dpt * 0.29, 0.4, GOLD)
+    for sx in (-1, 1):
+        for zz in (h + 1.6,):
+            arch_void(k, (sx * w * 0.2, dpt * 0.2 - 0.05, zz), 1.6, 2.6, 0.2, "Y")
+    garland(k, (-(w / 2 - 2.8), -0.4, h - 3.0), ((w / 2 - 2.8), -0.4, h - 3.0), 2.6, MARI, 30, 0.14, alt=SRED)
+    k.box((0, dpt * 0.5, -0.05), (w - 5.6, dpt, 0.1), SAND)
+    return k
+
+
+def k_king_pavilion(variant):
+    """Pavilion (mancha) for a visiting king at the court edge: plinth, steps, four pillars, a silk canopy
+    (pyramidal, domed or barrel), a cushioned throne."""
+    k = Kit()
+    cm = (SRED, SSAFF, SGREEN, SBLUE, SPINK, SRED)[variant % 6]
+    k.box((0, 0, 0.5), (5.6, 5.6, 1.0), MARBLE)
+    k.box((0, 0, 1.02), (5.8, 5.8, 0.05), GOLD)
+    k.stairs(0, -2.8, 0, 2.2, 3, 0.33, 0.4, MARBLE, -1)
+    for dx in (-1, 1):
+        for dy in (-1, 1):
+            k.lathe([(0.16, 0), (0.12, 0.3), (0.11, 3.4), (0.2, 3.7)], (dx * 2.3, dy * 2.3, 1.0), GOLD if variant % 2 else MARBLE, 10)
+    k.box((0, 0, 4.85), (5.6, 5.6, 0.3), GOLD)
+    style = variant % 3
+    if style == 0:
+        pyramid(k, (0, 0, 5.0), 6.4, 6.4, 2.6, cm)
+        k.kalash(0, 0, 7.4, 0.3, GOLD)
+    elif style == 1:
+        k.dome(0, 0, 5.0, 2.4, cm, 8)
+    else:
+        barrel(k, (0, 0, 5.0), 6.0, 2.4, cm, "X", 16)
+        for j in range(3):
+            k.kalash(-2 + 2 * j, 0, 7.3, 0.25, GOLD)
+    for dy in (-1, 1):
+        k.box((0, dy * 2.75, 4.4), (5.6, 0.05, 0.7), cm)
+    k.box((0, 0.6, 1.5), (1.8, 1.4, 1.0), RED)          # throne
+    k.box((0, 1.25, 2.3), (1.8, 0.25, 1.6), GOLD)
+    k.box((0, 0.5, 2.05), (1.6, 1.1, 0.15), SSAFF)
+    return k
+
+
+def k_drupada_pavilion():
+    """Drupada's royal pavilion in the north gap: high plinth, columned hall, white storey, great gold dome,
+    flanking chhatris, red drapes, throne and Draupadi's seat beside it."""
+    k = Kit()
+    w, d = 18.0, 14.0
+    zp = 3.2
+    k.box((0, d / 2 - 2, zp / 2), (w, d, zp), MARBLE)
+    k.box((0, -2.05, zp - 0.2), (w + 0.2, 0.1, 0.3), GOLD)
+    k.stairs(0, -2, 0, 7, 8, zp / 8, 0.45, MARBLE, -1)
+    for i in range(6):
+        x = -7.5 + i * 3.0
+        k.column(x, -1.2, zp, 4.6, 0.32, MARBLE, GOLD)
+    k.box((0, d / 2 - 2, zp + 7.6), (w + 0.6, d + 0.6, 0.8), MARBLE)
+    k.box((0, -1.6, zp + 6.6), (w, 0.08, 1.0), SRED)
+    k.box((0, d - 2.5, zp + 3.8), (w, 0.8, 7.6), PLASTER)
+    k.box((0, d - 3.2, zp + 3.8), (w - 2, 0.1, 7.0), SRED)
+    k.box((0, d / 2 - 1, zp + 10.0), (w * 0.62, d * 0.62, 4.0), PLASTER)
+    k.box((0, d / 2 - 1, zp + 12.1), (w * 0.66, d * 0.66, 0.3), GOLD)
+    k.dome(0, d / 2 - 1, zp + 12.2, w * 0.24, GOLD, 16)
+    for sx in (-1, 1):
+        chhatri(k, sx * (w / 2 - 1.5), -0.5, zp + 8.0, 0.9, MARBLE, GOLD, GOLD, base=False)
+        chhatri(k, sx * (w / 2 - 1.5), d - 3.5, zp + 8.0, 0.9, MARBLE, GOLD, GOLD, base=False)
+        flag(k, sx * 4.0, d / 2 - 1, zp + 12.1, 6.0, SSAFF, GOLD, 1.3, math.pi / 2)
+    k.box((0, 6.0, zp + 0.7), (3.0, 2.2, 1.4), GOLD)                   # Drupada's throne
+    k.box((0, 7.0, zp + 2.0), (3.0, 0.4, 2.6), RED)
+    k.box((4.0, 5.0, zp + 0.5), (2.0, 1.6, 1.0), MARBLE)               # Draupadi's seat
+    k.box((4.0, 5.7, zp + 1.4), (2.0, 0.3, 1.6), SPINK)
+    garland(k, (-w / 2 + 0.6, -1.5, zp + 6.0), (0, -1.5, zp + 6.0), 1.4, MARI, 22, 0.13, alt=SWHITE)
+    garland(k, (0, -1.5, zp + 6.0), (w / 2 - 0.6, -1.5, zp + 6.0), 1.4, MARI, 22, 0.13, alt=SWHITE)
+    return k
+
+
+def k_enclosure_seg():
+    """40 m of the amphitheatre's high wall (white over sandstone), with a moat kerb, water and an arched doorway."""
+    k = Kit()
+    k.box((0, 0, 4.5), (40.2, 3.0, 9.0), PLASTER)
+    k.box((0, 0, 0.8), (40.6, 3.6, 1.6), SAND)
+    k.box((0, 0, 9.2), (40.6, 3.4, 0.4), MARBLE)
+    for i in range(10):
+        k.box((-18 + 4 * i, 0, 10.2), (1.8, 3.0, 1.6), PLASTER)
+    arch_void(k, (0, -1.55, 0), 4.0, 6.5, 0.2, "Y")
+    arch_void(k, (0, 1.55, 0), 4.0, 6.5, 0.2, "Y")
+    k.box((0, -1.62, 5.9), (5.2, 0.12, 0.3), GOLD)
+    # moat outside (+Y): stone kerbs and water
+    k.box((0, 6.0, 0.25), (40.2, 1.0, 0.7), SAND)
+    k.box((0, 16.0, 0.25), (40.2, 1.0, 0.7), SAND)
+    k.plane((0, 11.0, 0.12), 40.2, 9.0, WATER)
+    k.box((0, 11.0, 0.3), (5.0, 9.4, 0.4), SAND)        # bridge to the doorway
+    for sx in (-1, 1):
+        k.box((sx * 2.3, 11.0, 0.9), (0.3, 9.4, 0.8), SAND)
+    return k
+
+
+def k_enclosure_corner():
+    k = Kit()
+    k.box((0, 0, 6.5), (9, 9, 13), PLASTER)
+    k.box((0, 0, 0.8), (10, 10, 1.6), SAND)
+    k.box((0, 0, 13.2), (10, 10, 0.4), MARBLE)
+    chhatri(k, 0, 0, 13.4, 1.3, MARBLE, GOLD, GOLD)
+    return k
+
+
+def k_mansion(rng, variant):
+    """White mansion 'like the peaks of Kailasa': stepped storeys, golden lattice windows, balconies,
+    and a crown of white curvilinear towers or gold domes."""
+    k = Kit()
+    w = rng.uniform(14, 22)
+    d = rng.uniform(12, 18)
+    floors = 2 + variant % 3
+    fh = 4.0
+    k.box((0, 0, -0.5), (w + 1.2, d + 1.2, 1.6), SAND)
+    z = 0.3
+    sw, sd = w, d
+    for f in range(floors):
+        k.box((0, 0, z + fh / 2), (sw, sd, fh), PLASTER)
+        k.box((0, 0, z + fh - 0.1), (sw + 0.5, sd + 0.5, 0.25), MARBLE)
+        n = max(1, int(sw / 3.2))
+        for j in range(n):
+            px = -sw / 2 + (j + 0.5) * sw / n
+            for sy in (-1, 1):
+                k.box((px, sy * (sd / 2 + 0.03), z + 1.9), (1.2, 0.1, 1.9), GOLD)
+                k.box((px, sy * (sd / 2 + 0.06), z + 1.9), (0.8, 0.1, 1.4), SHADOW)
+        if f == 0:
+            arch_void(k, (0, -sd / 2 - 0.05, z), 2.0, 3.2, 0.2, "Y")
+        elif f % 2:
+            k.box((0, -sd / 2 - 0.8, z + 0.05), (sw * 0.6, 1.6, 0.15), MARBLE)
+            k.box((0, -sd / 2 - 1.55, z + 0.6), (sw * 0.6, 0.1, 0.9), GOLD)
+        z += fh
+        sw *= 0.82
+        sd *= 0.82
+    style = variant % 3
+    if style == 0:
+        k.shikhara(0, 0, z, min(sw, sd) * 0.9, min(sw, sd) * 1.6, PLASTER, tiers=8, cap=GOLD, minis=False)
+    elif style == 1:
+        k.dome(0, 0, z, min(sw, sd) * 0.38, GOLD, 12)
+        for dx in (-1, 1):
+            for dy in (-1, 1):
+                k.lathe([(0.6, 0), (0.6, 1.6), (0.8, 1.8), (0.05, 3.0)], (dx * sw * 0.42, dy * sd * 0.42, z), MARBLE, 10)
+    else:
+        k.box((0, 0, z + 0.5), (sw + 0.3, sd + 0.3, 1.0), PLASTER)
+        for dx in (-1, 1):
+            chhatri(k, dx * sw * 0.25, 0, z + 1.0, 0.9, MARBLE, MARBLE, GOLD)
+    flag(k, 0, 0, z + (min(sw, sd) * 1.6 if style == 0 else 4.0), 3.0, SSAFF, WOOD, 0.8, 0.0)
+    return k
+
+
+def k_palace():
+    """Drupada's palace: walled white complex on a sandstone terrace, a great hall with a gold dome,
+    four white towers with gold crowns, courtyards with gold-roofed pavilions."""
+    k = Kit()
+    W = 150.0
+    k.box((0, 0, 1.5), (W, W, 3.0), SAND)
+    for a, b in (((-W / 2, -W / 2), (W / 2, -W / 2)), ((W / 2, -W / 2), (W / 2, W / 2)),
+                 ((W / 2, W / 2), (-W / 2, W / 2)), ((-W / 2, W / 2), (-W / 2, -W / 2))):
+        k.wall(a, b, 11, 3.0, PLASTER, 2.4)
+    for sx in (-1, 1):
+        for sy in (-1, 1):
+            k.bastion(sx * W / 2, sy * W / 2, 6, 15, PLASTER)
+            chhatri(k, sx * W / 2, sy * W / 2, 15, 1.0, MARBLE, GOLD, GOLD)
+    # main hall
+    k.box((0, 10, 3 + 8), (60, 40, 16), PLASTER)
+    for i in range(13):
+        k.column(-27 + 4.5 * i, -12, 3, 8.5, 0.5, MARBLE, GOLD)
+    k.box((0, -12, 3 + 12.6), (62, 3.6, 1.2), MARBLE)
+    k.box((0, 10, 3 + 16.3), (62, 42, 0.6), GOLD)
+    k.box((0, 10, 3 + 20), (40, 26, 7.4), PLASTER)
+    k.box((0, 10, 3 + 23.9), (42, 28, 0.5), MARBLE)
+    k.dome(0, 10, 3 + 24.1, 11, GOLD, 16)
+    for sx in (-1, 1):
+        for sy in (-1, 1):
+            x, y = sx * 26, 10 + sy * 17
+            k.box((x, y, 3 + 14), (8, 8, 28), PLASTER)
+            k.box((x, y, 3 + 28.3), (9, 9, 0.6), GOLD)
+            k.shikhara(x, y, 3 + 28.6, 6.5, 13, PLASTER, tiers=8, cap=GOLD, minis=False)
+    for i in range(7):
+        arch_void(k, (-21 + 7 * i, -10.1, 3), 2.2, 4.0, 0.2, "Y")
+    # forecourt pavilions with gold roofs
+    for sx in (-1, 1):
+        for j in range(2):
+            x, y = sx * (20 + j * 28), -45
+            k.box((x, y, 3.5), (12, 12, 1.0), MARBLE)
+            for dx in (-1, 1):
+                for dy in (-1, 1):
+                    k.box((x + dx * 5, y + dy * 5, 6.0), (0.6, 0.6, 4.0), MARBLE)
+            k.box((x, y, 8.2), (12.4, 12.4, 0.4), MARBLE)
+            pyramid(k, (x, y, 8.4), 12.4, 12.4, 4.5, GOLD)
+    # gate
+    for sx in (-1, 1):
+        k.box((sx * 8, -W / 2, 9), (7, 8, 18), PLASTER)
+        k.dome(sx * 8, -W / 2, 18, 3.0, GOLD, 8)
+    k.box((0, -W / 2, 14.5), (10, 7, 4), PLASTER)
+    arch_void(k, (0, -W / 2 - 4.1, 0), 5.5, 10, 0.3, "Y")
+    return k
+
+
+# ---------------------------------------------------------------- layout
+def build():
+    w = WB("Panchala", 214)
+    r = w.rng
+    mlib.materials(haze_rgb=(0.88, 0.86, 0.84), haze_dist=1100, haze_max=0.7, haze_strength=1.0)
+
+    w.piece("land", k_land(), "4 km plain with the Ganga to the north and hills beyond")
+    w.put("land")
+    w.piece("water", k_water(), "river / moat water plane")
+    w.put("water")
+
+    # ---- amphitheatre
+    w.piece("court", k_court(), "paved court 110 m, marble chequer")
+    w.put("court")
+    w.piece("mirror_pool", k_pool(), "stepped marble pool with mirror water, lotus pedestal")
+    w.put("mirror_pool")
+    w.piece("target_pole", k_pole(), "26 m mast of the machine")
+    w.put("target_pole", 0, 0, 0)
+    w.piece("target_wheel", k_wheel(), "revolving wheel (pivot at hub; rotate about Z)")
+    w.put("target_wheel", 0, 0, POLE_H + 1.15, 15)
+    w.piece("target_fish", k_fish(), "golden fish mark (pivot under belly)")
+    w.put("target_fish", 0, 0, POLE_H + 2.35, 35)
+    w.piece("bow_stand", k_bow_stand(), "the great bow on its stand, dais and quiver")
+    w.put("bow_stand", 0, -19.5, 0.0, 0)
+    w.piece("garland_ring", k_garland_ring(), "posts, garlands and flags round the pool")
+    w.put("garland_ring")
+
+    half_len = HALF - GAP
+    w.piece("gallery_half", k_gallery_half(half_len), "tiered stands + roofed royal gallery + striped canopy (half side)")
+    w.piece("gallery_corner", k_corner(), "corner tower with gold dome")
+    w.piece("gate_arch", k_gate(), "arched gateway through the stands")
+    w.piece("drupada_pavilion", k_drupada_pavilion(), "Drupada's royal pavilion, north gap")
+    for side in range(4):
+        yaw = (0, -90, 180, 90)[side]           # N, E, S, W
+        a = math.radians(yaw)
+        ux, uy = math.cos(a), math.sin(a)      # local +X
+        vx, vy = -math.sin(a), math.cos(a)     # local +Y (outward)
+        ox, oy = vx * HALF, vy * HALF
+        w.put("gallery_half", ox + ux * GAP, oy + uy * GAP, 0, yaw)
+        w.put("gallery_half", ox - ux * HALF, oy - uy * HALF, 0, yaw)
+        # corner tower at the local (+HALF, +HALF) corner
+        w.put("gallery_corner", ox + ux * HALF, oy + uy * HALF, 0, yaw)
+        w.put("gate_arch", ox, oy, 0, yaw)
+        if side == 0:
+            w.put("drupada_pavilion", ox, oy - 14.0, 0, yaw)
+        # kings' pavilions along the court edge
+        for i, off in enumerate((-46, -36, -26, -16, 16, 26, 36, 46)):
+            if side == 0 and abs(off) < 20:
+                continue
+            px = ox + ux * off - vx * 4.2
+            py = oy + uy * off - vy * 4.2
+            w.put(f"king_pavilion_{(i + side * 3) % 6}" if f"king_pavilion_{(i + side * 3) % 6}" in w.meshes else
+                  _mk_pav(w, (i + side * 3) % 6), px, py, 0, yaw)
+
+    # enclosure wall, moat, corner towers
+    w.piece("enclosure_seg", k_enclosure_seg(), "40 m high wall + moat with an arched doorway")
+    w.piece("enclosure_corner", k_enclosure_corner(), "enclosure corner tower")
+    nseg = int(round(2 * WALL / 40))
+    for side in range(4):
+        yaw = (0, -90, 180, 90)[side]
+        a = math.radians(yaw)
+        ux, uy = math.cos(a), math.sin(a)
+        vx, vy = -math.sin(a), math.cos(a)
+        for j in range(nseg):
+            off = -WALL + (j + 0.5) * 2 * WALL / nseg
+            w.put("enclosure_seg", vx * WALL + ux * off, vy * WALL + uy * off, 0, yaw, 2 * WALL / nseg / 40.2)
+        w.put("enclosure_corner", vx * WALL + ux * WALL, vy * WALL + uy * WALL, 0, yaw)
+
+    # ---- white mansions around the amphitheatre, the capital to the south-west
+    for i in range(6):
+        w.piece(f"mansion_{i}", k_mansion(r, i), "white mansion variant")
+    placed = 0
+    while placed < 70:
+        a = r.uniform(0, 2 * math.pi)
+        d = r.uniform(WALL + 40, WALL + 150)
+        x, y = math.cos(a) * d, math.sin(a) * d
+        if y > RIVER_Y0 - 60:
+            continue
+        w.put(f"mansion_{r.randrange(6)}", x, y, ground(x, y) - 0.2, math.degrees(a) + 90 + r.choice((0, 180)), r.uniform(0.9, 1.2))
+        placed += 1
+    w.piece("palace", k_palace(), "Drupada's palace complex")
+    w.put("palace", CITY[0], CITY[1], 0, 35)
+    for i in range(6):
+        w.piece(f"house_{i}", bm.k_house(r, i), "town house variant (shared Mathura generator)")
+    for _ in range(520):
+        x = CITY[0] + r.uniform(-700, 520)
+        y = CITY[1] + r.uniform(-650, 420)
+        if math.hypot(x - CITY[0], y - CITY[1]) < 120 or math.hypot(x, y) < WALL + 175:
+            continue
+        if r.random() < 0.15:
+            w.put(f"mansion_{r.randrange(6)}", x, y, ground(x, y) - 0.2, r.choice((0, 90, 180, 270)) + 35, r.uniform(0.8, 1.0))
+        else:
+            w.put(f"house_{r.randrange(6)}", x, y, ground(x, y) - 0.2, r.choice((0, 90, 180, 270)) + 35 + r.uniform(-4, 4), r.uniform(0.9, 1.2))
+    w.piece("temple", bm.k_temple(r, True), "nagara temple (shared Mathura generator)")
+    for x, y in ((-80, -520), (-560, -180), (-420, -620), (120, -330)):
+        w.put("temple", x, y, 0, r.uniform(0, 30), 1.4)
+
+    # ---- trees: groves round the enclosure and along the Ganga
+    for i in range(3):
+        w.piece(f"kadamba_{i}", bm.k_kadamba(r, r.uniform(10, 14)), "kadamba")
+        w.piece(f"tree_{i}", bm.k_tree(r, r.uniform(10, 15)), "broadleaf")
+    w.piece("palm", bm.k_palm(r, 13), "tal palm")
+    w.piece("banyan", bm.k_banyan(r, 20), "banyan")
+    w.piece("reeds", bm.k_reeds(r), "reeds")
+    names = ["kadamba_0", "kadamba_1", "kadamba_2", "tree_0", "tree_1", "tree_2", "palm", "banyan"]
+    for _ in range(420):
+        x, y = r.uniform(-1500, 1500), r.uniform(-1300, RIVER_Y0 - 30)
+        dd = max(abs(x), abs(y))
+        if dd < MOAT + 12:
+            continue
+        if math.hypot(x - CITY[0], y - CITY[1]) < 115:
+            continue
+        w.put(r.choice(names), x, y, ground(x, y) - 0.3, r.uniform(0, 360), r.uniform(0.85, 1.3))
+    for _ in range(90):
+        x = r.uniform(-1500, 1500)
+        y = r.choice((RIVER_Y0 - 20, RIVER_Y1 + 20)) + r.uniform(-8, 8)
+        w.put("reeds", x, y, -0.6, r.uniform(0, 360), r.uniform(0.9, 1.4))
+    for _ in range(60):
+        x = r.uniform(-1500, 1500)
+        y = RIVER_Y1 + r.uniform(60, 400)
+        w.put(r.choice(names), x, y, ground(x, y) - 0.3, r.uniform(0, 360), r.uniform(0.9, 1.3))
+    # garden trees between enclosure and galleries (inside the walls)
+    for _ in range(36):
+        side = r.randrange(4)
+        t = r.uniform(-WALL + 8, WALL - 8)
+        m = r.uniform(OUTER + 4, WALL - 4)
+        x, y = [(t, m), (m, t), (t, -m), (-m, t)][side]
+        if abs(t) < 14:
+            continue
+        w.put(r.choice(names[:6]), x, y, 0, r.uniform(0, 360), r.uniform(0.8, 1.0))
+    w.piece("mannequin", bm.k_mannequin(), "faceless scale figure")
+    for x, y, yaw in ((0.6, -18.6, 180), (-2.5, -24.0, 20), (3.0, -25.0, -30)):
+        w.put("mannequin", x, y, 0.7 if y > -21 else 0.05, yaw)
+    return w
+
+
+def _mk_pav(w, v):
+    name = f"king_pavilion_{v}"
+    w.piece(name, k_king_pavilion(v), "visiting king's pavilion with silk canopy")
+    return name
+
+
+SHOTS = {
+    "wide": dict(cam=((40.0, -86.0, 25.0), (-8.0, 10.0, 3.0), 22, 0.0, 0.0),
+                 sun=dict(sun_elev=42, sun_azim=225, zenith=(0.12, 0.30, 0.68), horizon=(0.80, 0.82, 0.86), glow=(1.0, 0.85, 0.6),
+                          glow_power=6.0, glow_strength=0.5, sun_strength=5.0, sun_rgb=(1.0, 0.80, 0.56), sky_strength=1.0, curve=0.6),
+                 haze=((0.92, 0.88, 0.82), 900, 0.6, 1.0), exposure=-0.2,
+                 post=dict(bloom=0.16, haze=(0.03, (1.0, 0.95, 0.88)), warm=0.05, vignette=0.2,
+                           sky=dict(top=(0.30, 0.52, 0.85), bottom=(0.92, 0.92, 0.90), horizon=0.55, gamma=0.8, clouds=0.55,
+                                    cloud_col=(1.0, 0.98, 0.94), cloud_shade=(0.72, 0.74, 0.82), band=(0.0, 0.5), seed=21))),
+    "under_fish": dict(cam=((3.2, -14.5, 1.0), (0.0, 0.0, 13.5), 14, 0.0, 0.0),
+                       sun=dict(sun_elev=40, sun_azim=240, zenith=(0.10, 0.28, 0.70), horizon=(0.80, 0.82, 0.86), glow=(1.0, 0.85, 0.6),
+                                glow_power=6.0, glow_strength=0.5, sun_strength=5.0, sun_rgb=(1.0, 0.80, 0.56), sky_strength=1.0, curve=0.6),
+                       haze=((0.92, 0.88, 0.82), 900, 0.5, 1.0), exposure=-0.2,
+                       post=dict(bloom=0.2, haze=(0.0, (1.0, 0.95, 0.88)), warm=0.05, vignette=0.25,
+                                 sky=dict(top=(0.20, 0.42, 0.80), bottom=(0.78, 0.86, 0.94), horizon=1.0, gamma=1.2, clouds=0.6,
+                                          cloud_col=(1.0, 0.98, 0.94), cloud_shade=(0.70, 0.72, 0.82), band=(0.0, 0.9), seed=8))),
+    "city": dict(cam=((-760.0, -880.0, 170.0), (-120.0, -110.0, 0.0), 34, 0.0, 0.0),
+                 sun=dict(sun_elev=30, sun_azim=200, zenith=(0.12, 0.30, 0.68), horizon=(0.85, 0.84, 0.82), glow=(1.0, 0.85, 0.6),
+                          glow_power=6.0, glow_strength=0.5, sun_strength=5.0, sun_rgb=(1.0, 0.76, 0.50), sky_strength=1.0, curve=0.6),
+                 haze=((0.95, 0.88, 0.80), 1400, 0.65, 1.0), exposure=-0.2,
+                 post=dict(bloom=0.16, haze=(0.04, (1.0, 0.94, 0.86)), warm=0.05, vignette=0.22,
+                           sky=dict(top=(0.34, 0.54, 0.82), bottom=(0.98, 0.90, 0.80), horizon=0.3, gamma=0.8, clouds=0.5,
+                                    cloud_col=(1.0, 0.97, 0.92), cloud_shade=(0.72, 0.72, 0.80), band=(0.0, 0.3), seed=4))),
+}
+
+
+def main():
+    opts = mlib.cli_args(HERE)
+    out = opts["out"]
+    w = build()
+    renders = []
+    if opts["render"]:
+        for name, s in SHOTS.items():
+            if opts["only"] and name not in opts["only"]:
+                continue
+            loc, tgt, lens, sy, sx = s["cam"]
+            w.sky(**s["sun"])
+            mlib.set_haze(*s["haze"])
+            w.camera(loc, tgt, lens, sy, sx, name="Cam_" + name)
+            jpg = os.path.join(out, "renders", f"Panchala_{name}.jpg")
+            dt = w.render(jpg, 1280, 720, opts["samples"], opts["pct"], s["exposure"], s["post"])
+            renders.append({"name": name, "file": os.path.relpath(jpg, out), "seconds": dt, "samples": opts["samples"],
+                            "res": [1280 * opts["pct"] // 100, 720 * opts["pct"] // 100]})
+            print("RENDER", name, dt, "s", flush=True)
+    if opts["blend"]:
+        w.save_blend("/home/user/work/mathura_panchala/Panchala.blend")
+    idx = w.write_outputs(out, renders, {"cameras": {k: {"loc": v["cam"][0], "target": v["cam"][1], "lens": v["cam"][2]} for k, v in SHOTS.items()}})
+    print("DONE Panchala pieces", idx["kit_pieces"], "instances", idx["instances"], "scene_tris", idx["scene_tris"])
+
+
+if __name__ == "__main__":
+    main()

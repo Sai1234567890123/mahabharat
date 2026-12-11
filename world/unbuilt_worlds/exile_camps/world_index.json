@@ -1,0 +1,433 @@
+{
+ "world": "ExileCamps",
+ "piece_count": 23,
+ "placement_count": 1034,
+ "unique_tris": 113534,
+ "placed_tris": 2177034,
+ "pieces": [
+  {
+   "name": "SM_Exile_Terrain",
+   "tris": 57800,
+   "placed": 1,
+   "size_m": [
+    260.0,
+    260.0,
+    9.91
+   ],
+   "materials": [
+    "MAT_Grass",
+    "MAT_Ground",
+    "MAT_Moss"
+   ],
+   "build_s": 0.08
+  },
+  {
+   "name": "SM_Exile_Lake",
+   "tris": 2,
+   "placed": 1,
+   "size_m": [
+    109.2,
+    72.8,
+    0.0
+   ],
+   "materials": [
+    "MAT_Water"
+   ],
+   "build_s": 0.0
+  },
+  {
+   "name": "SM_Exile_Parnashala_A",
+   "tris": 812,
+   "placed": 2,
+   "size_m": [
+    6.2,
+    6.23,
+    4.73
+   ],
+   "materials": [
+    "MAT_Bamboo",
+    "MAT_Enamel",
+    "MAT_Ground",
+    "MAT_Leaf",
+    "MAT_Reed",
+    "MAT_Thatch"
+   ],
+   "build_s": 0.01
+  },
+  {
+   "name": "SM_Exile_Parnashala_B",
+   "tris": 732,
+   "placed": 1,
+   "size_m": [
+    5.0,
+    4.3,
+    4.23
+   ],
+   "materials": [
+    "MAT_Bamboo",
+    "MAT_Enamel",
+    "MAT_Ground",
+    "MAT_Leaf",
+    "MAT_Reed",
+    "MAT_Thatch"
+   ],
+   "build_s": 0.0
+  },
+  {
+   "name": "SM_Exile_RoundHut",
+   "tris": 1048,
+   "placed": 2,
+   "size_m": [
+    6.5,
+    6.5,
+    5.25
+   ],
+   "materials": [
+    "MAT_Bamboo",
+    "MAT_Enamel",
+    "MAT_Ground",
+    "MAT_Plaster",
+    "MAT_Reed",
+    "MAT_Thatch"
+   ],
+   "build_s": 0.0
+  },
+  {
+   "name": "SM_Exile_FirePit",
+   "tris": 664,
+   "placed": 1,
+   "size_m": [
+    2.69,
+    2.71,
+    1.96
+   ],
+   "materials": [
+    "MAT_Ash",
+    "MAT_Bark",
+    "MAT_Ember",
+    "MAT_Fire",
+    "MAT_Stone"
+   ],
+   "build_s": 0.0
+  },
+  {
+   "name": "SM_Exile_Vedi",
+   "tris": 884,
+   "placed": 1,
+   "size_m": [
+    3.25,
+    4.03,
+    1.25
+   ],
+   "materials": [
+    "MAT_Bamboo",
+    "MAT_Ember",
+    "MAT_Enamel",
+    "MAT_Fire",
+    "MAT_Plaster",
+    "MAT_Reed",
+    "MAT_Rope",
+    "MAT_Terracotta"
+   ],
+   "build_s": 0.0
+  },
+  {
+   "name": "SM_Exile_ClothLine",
+   "tris": 560,
+   "placed": 1,
+   "size_m": [
+    6.62,
+    0.17,
+    2.5
+   ],
+   "materials": [
+    "MAT_Bamboo",
+    "MAT_ClothRed",
+    "MAT_ClothSaffron",
+    "MAT_ClothWhite",
+    "MAT_Rope"
+   ],
+   "build_s": 0.0
+  },
+  {
+   "name": "SM_Exile_Woodpile",
+   "tris": 740,
+   "placed": 1,
+   "size_m": [
+    3.1,
+    1.98,
+    1.75
+   ],
+   "materials": [
+    "MAT_Bamboo",
+    "MAT_Bark",
+    "MAT_Leaf",
+    "MAT_Wood"
+   ],
+   "build_s": 0.0
+  },
+  {
+   "name": "SM_Exile_Seat",
+   "tris": 320,
+   "placed": 2,
+   "size_m": [
+    2.92,
+    0.99,
+    1.75
+   ],
+   "materials": [
+    "MAT_Bark",
+    "MAT_PlanetC",
+    "MAT_Terracotta",
+    "MAT_Wood"
+   ],
+   "build_s": 0.0
+  },
+  {
+   "name": "SM_Exile_Sal_A",
+   "tris": 8524,
+   "placed": 75,
+   "size_m": [
+    13.68,
+    12.46,
+    24.89
+   ],
+   "materials": [
+    "MAT_Bark",
+    "MAT_Foliage",
+    "MAT_Leaf"
+   ],
+   "build_s": 0.07
+  },
+  {
+   "name": "SM_Exile_Sal_B",
+   "tris": 8524,
+   "placed": 81,
+   "size_m": [
+    12.6,
+    15.61,
+    28.8
+   ],
+   "materials": [
+    "MAT_Bark",
+    "MAT_Foliage",
+    "MAT_Leaf"
+   ],
+   "build_s": 0.07
+  },
+  {
+   "name": "SM_Exile_Sal_C",
+   "tris": 8524,
+   "placed": 74,
+   "size_m": [
+    17.89,
+    18.57,
+    31.9
+   ],
+   "materials": [
+    "MAT_Bark",
+    "MAT_Foliage",
+    "MAT_Leaf"
+   ],
+   "build_s": 0.07
+  },
+  {
+   "name": "SM_Exile_Banyan",
+   "tris": 21936,
+   "placed": 1,
+   "size_m": [
+    28.19,
+    26.35,
+    20.44
+   ],
+   "materials": [
+    "MAT_Bark",
+    "MAT_Foliage",
+    "MAT_Leaf"
+   ],
+   "build_s": 0.46
+  },
+  {
+   "name": "SM_Exile_Bush_A",
+   "tris": 100,
+   "placed": 63,
+   "size_m": [
+    2.26,
+    2.87,
+    1.83
+   ],
+   "materials": [
+    "MAT_Foliage",
+    "MAT_Leaf"
+   ],
+   "build_s": 0.0
+  },
+  {
+   "name": "SM_Exile_Bush_B",
+   "tris": 100,
+   "placed": 66,
+   "size_m": [
+    5.08,
+    3.61,
+    2.99
+   ],
+   "materials": [
+    "MAT_Foliage",
+    "MAT_Leaf"
+   ],
+   "build_s": 0.0
+  },
+  {
+   "name": "SM_Exile_Reeds",
+   "tris": 312,
+   "placed": 70,
+   "size_m": [
+    2.75,
+    2.77,
+    2.68
+   ],
+   "materials": [
+    "MAT_Reed"
+   ],
+   "build_s": 0.0
+  },
+  {
+   "name": "SM_Exile_LotusPads",
+   "tris": 1208,
+   "placed": 9,
+   "size_m": [
+    6.6,
+    6.49,
+    0.21
+   ],
+   "materials": [
+    "MAT_Grass",
+    "MAT_Pink",
+    "MAT_Saffron"
+   ],
+   "build_s": 0.01
+  },
+  {
+   "name": "SM_Exile_Rock",
+   "tris": 100,
+   "placed": 21,
+   "size_m": [
+    2.3,
+    2.2,
+    1.17
+   ],
+   "materials": [
+    "MAT_Stone"
+   ],
+   "build_s": 0.0
+  },
+  {
+   "name": "SM_Exile_Ferns",
+   "tris": 496,
+   "placed": 5,
+   "size_m": [
+    2.08,
+    2.19,
+    0.91
+   ],
+   "materials": [
+    "MAT_Leaf",
+    "MAT_Reed",
+    "MAT_Saffron"
+   ],
+   "build_s": 0.0
+  },
+  {
+   "name": "SM_Exile_GrassTuft",
+   "tris": 144,
+   "placed": 546,
+   "size_m": [
+    0.73,
+    0.58,
+    0.6
+   ],
+   "materials": [
+    "MAT_Grass",
+    "MAT_Reed"
+   ],
+   "build_s": 0.0
+  },
+  {
+   "name": "SM_Exile_Mist",
+   "tris": 2,
+   "placed": 3,
+   "size_m": [
+    60.0,
+    30.0,
+    0.0
+   ],
+   "materials": [
+    "MAT_Mist"
+   ],
+   "build_s": 0.0
+  },
+  {
+   "name": "SM_Exile_MistWall",
+   "tris": 2,
+   "placed": 7,
+   "size_m": [
+    50.0,
+    0.0,
+    10.0
+   ],
+   "materials": [
+    "MAT_Mist"
+   ],
+   "build_s": 0.0
+  }
+ ],
+ "counts": {
+  "SM_Exile_Terrain": 1,
+  "SM_Exile_Lake": 1,
+  "SM_Exile_FirePit": 1,
+  "SM_Exile_Parnashala_A": 2,
+  "SM_Exile_RoundHut": 2,
+  "SM_Exile_Parnashala_B": 1,
+  "SM_Exile_Vedi": 1,
+  "SM_Exile_ClothLine": 1,
+  "SM_Exile_Woodpile": 1,
+  "SM_Exile_Seat": 2,
+  "SM_Exile_Banyan": 1,
+  "SM_Exile_Sal_A": 75,
+  "SM_Exile_Sal_C": 74,
+  "SM_Exile_Sal_B": 81,
+  "SM_Exile_Bush_B": 66,
+  "SM_Exile_Bush_A": 63,
+  "SM_Exile_Reeds": 70,
+  "SM_Exile_Rock": 21,
+  "SM_Exile_LotusPads": 9,
+  "SM_Exile_Ferns": 5,
+  "SM_Exile_GrassTuft": 546,
+  "SM_Exile_Mist": 3,
+  "SM_Exile_MistWall": 7
+ },
+ "renders": [
+  {
+   "shot": "dusk",
+   "file": "renders/Exile_camp_dusk.jpg",
+   "seconds": 325.4,
+   "samples": 40,
+   "res": [
+    1280,
+    720
+   ]
+  },
+  {
+   "shot": "morning",
+   "file": "renders/Exile_lake_morning.jpg",
+   "seconds": 814.8,
+   "samples": 40,
+   "res": [
+    1280,
+    720
+   ]
+  }
+ ],
+ "build_s": 0.8,
+ "notes": "Kamyaka / Dvaita forest exile camp blockout"
+}

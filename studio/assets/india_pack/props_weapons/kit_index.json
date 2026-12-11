@@ -1,0 +1,666 @@
+[
+ {
+  "name": "IPK_Wpn_Arrow_Ardhachandra",
+  "tris": 1072,
+  "size_m": [
+   0.09,
+   0.03,
+   0.914
+  ],
+  "glb": "glb/IPK_Wpn_Arrow_Ardhachandra.glb",
+  "preview": "previews/IPK_Wpn_Arrow_Ardhachandra.jpg",
+  "materials": [
+   "M_feather_wht",
+   "M_horn",
+   "M_reed",
+   "M_sinew",
+   "M_steel"
+  ],
+  "notes": "Ardhachandra (half-moon) arrow, 0.95 m: steel crescent blade with forward horns, reed shaft, white fletching. Nock at origin, head up (+Z).",
+  "build_s": 9.1
+ },
+ {
+  "name": "IPK_Wpn_Arrow_Barbed",
+  "tris": 694,
+  "size_m": [
+   0.038,
+   0.03,
+   0.955
+  ],
+  "glb": "glb/IPK_Wpn_Arrow_Barbed.glb",
+  "preview": "previews/IPK_Wpn_Arrow_Barbed.jpg",
+  "materials": [
+   "M_feather_blk",
+   "M_horn",
+   "M_iron",
+   "M_reed",
+   "M_sinew"
+  ],
+  "notes": "Barbed (karni) arrow: leaf head with back-swept barbs, dark shield-cut fletching.",
+  "build_s": 8.9
+ },
+ {
+  "name": "IPK_Wpn_Arrow_Gold",
+  "tris": 894,
+  "size_m": [
+   0.041,
+   0.035,
+   0.961
+  ],
+  "glb": "glb/IPK_Wpn_Arrow_Gold.glb",
+  "preview": "previews/IPK_Wpn_Arrow_Gold.jpg",
+  "materials": [
+   "M_feather_wht",
+   "M_gold",
+   "M_lacquer_blk"
+  ],
+  "notes": "Royal / divine arrow: black-lacquer shaft with gold bands, gold leaf head and nock, long white heron (kankapatra) fletching. Use for astra close-ups.",
+  "build_s": 8.1
+ },
+ {
+  "name": "IPK_Wpn_Arrow_Needle",
+  "tris": 538,
+  "size_m": [
+   0.034,
+   0.03,
+   0.968
+  ],
+  "glb": "glb/IPK_Wpn_Arrow_Needle.glb",
+  "preview": "previews/IPK_Wpn_Arrow_Needle.jpg",
+  "materials": [
+   "M_feather_gry",
+   "M_horn",
+   "M_reed",
+   "M_sinew",
+   "M_steel_dark"
+  ],
+  "notes": "Suchimukha (needle) arrow: square bodkin point for armour, grey fletching.",
+  "build_s": 9.8
+ },
+ {
+  "name": "IPK_Wpn_Arrow_Sheaf",
+  "tris": 10288,
+  "size_m": [
+   0.103,
+   0.109,
+   0.976
+  ],
+  "glb": "glb/IPK_Wpn_Arrow_Sheaf.glb",
+  "preview": "previews/IPK_Wpn_Arrow_Sheaf.jpg",
+  "materials": [
+   "M_feather_gry",
+   "M_horn",
+   "M_iron",
+   "M_reed",
+   "M_rope",
+   "M_sinew"
+  ],
+  "notes": "Bundle of 13 mixed arrows tied with cord, nocks down, standing on Z=0. Armoury and chariot-deck dressing.",
+  "build_s": 6.6
+ },
+ {
+  "name": "IPK_Wpn_Bow_Bamboo",
+  "tris": 2052,
+  "size_m": [
+   0.043,
+   0.246,
+   1.649
+  ],
+  "glb": "glb/IPK_Wpn_Bow_Bamboo.glb",
+  "preview": "previews/IPK_Wpn_Bow_Bamboo.jpg",
+  "materials": [
+   "M_bamboo",
+   "M_horn",
+   "M_rope",
+   "M_sal_wood",
+   "M_sinew"
+  ],
+  "notes": "Plain bamboo self-bow, 1.6 m, D-shaped, node rings, sinew-wrapped grip, horn nocks. For foot soldiers, hunters and forest exile scenes. Pivot at the grip.",
+  "build_s": 7.4
+ },
+ {
+  "name": "IPK_Wpn_Bow_Composite",
+  "tris": 4028,
+  "size_m": [
+   0.053,
+   0.219,
+   1.609
+  ],
+  "glb": "glb/IPK_Wpn_Bow_Composite.glb",
+  "preview": "previews/IPK_Wpn_Bow_Composite.jpg",
+  "materials": [
+   "M_bowstring",
+   "M_brass",
+   "M_horn",
+   "M_lacquer_red",
+   "M_leather"
+  ],
+  "notes": "Soldier's composite recurve, 1.6 m, red-lacquered horn-and-sinew with brass bands. Army-line archer bow. Pivot at the grip.",
+  "build_s": 8.4
+ },
+ {
+  "name": "IPK_Wpn_Bow_Gandiva",
+  "tris": 4628,
+  "size_m": [
+   0.061,
+   0.261,
+   2.182
+  ],
+  "glb": "glb/IPK_Wpn_Bow_Gandiva.glb",
+  "preview": "previews/IPK_Wpn_Bow_Gandiva.jpg",
+  "materials": [
+   "M_bowstring",
+   "M_gold",
+   "M_gold_dark",
+   "M_horn",
+   "M_malachite",
+   "M_silk_red"
+  ],
+  "notes": "Arjuna's Gandiva: 2.1 m strung recurve, dark horn limbs, gold bindings and lotus-bud tips, red silk grip, gold grip plate with green stones. Pivot at the grip, string toward +Y.",
+  "build_s": 8.7
+ },
+ {
+  "name": "IPK_Wpn_Bow_Vijaya",
+  "tris": 5936,
+  "size_m": [
+   0.131,
+   0.265,
+   2.112
+  ],
+  "glb": "glb/IPK_Wpn_Bow_Vijaya.glb",
+  "preview": "previews/IPK_Wpn_Bow_Vijaya.jpg",
+  "materials": [
+   "M_bowstring",
+   "M_gold",
+   "M_gold_dark",
+   "M_lacquer_blk"
+  ],
+  "notes": "Karna's Vijaya: 2.0 m strung recurve in black enamel and gold, rayed sun discs (geometry) on the grip and both limbs. Pivot at the grip.",
+  "build_s": 9.2
+ },
+ {
+  "name": "IPK_Wpn_Chakra_Battle",
+  "tris": 3840,
+  "size_m": [
+   0.304,
+   0.048,
+   0.304
+  ],
+  "glb": "glb/IPK_Wpn_Chakra_Battle.glb",
+  "preview": "previews/IPK_Wpn_Chakra_Battle.jpg",
+  "materials": [
+   "M_brass",
+   "M_iron",
+   "M_steel_dark"
+  ],
+  "notes": "Battle chakra, 0.3 m: iron spoked discus with 24 saw teeth and a brass hub. Army throwing weapon.",
+  "build_s": 8.5
+ },
+ {
+  "name": "IPK_Wpn_Chakra_Sudarshana",
+  "tris": 9240,
+  "size_m": [
+   0.41,
+   0.061,
+   0.41
+  ],
+  "glb": "glb/IPK_Wpn_Chakra_Sudarshana.glb",
+  "preview": "previews/IPK_Wpn_Chakra_Sudarshana.jpg",
+  "materials": [
+   "M_emerald",
+   "M_gold",
+   "M_gold_dark",
+   "M_ruby"
+  ],
+  "notes": "Sudarshana chakra, 0.41 m: gold discus with a 54-tooth serrated blade rim, twelve turned spokes, a ring of flame lobes, lotus hub with a ruby and emerald studs. Pivot at the centre, spin axis Y.",
+  "build_s": 7.3
+ },
+ {
+  "name": "IPK_Wpn_Chakram_Ring",
+  "tris": 2016,
+  "size_m": [
+   0.28,
+   0.009,
+   0.28
+  ],
+  "glb": "glb/IPK_Wpn_Chakram_Ring.glb",
+  "preview": "previews/IPK_Wpn_Chakram_Ring.jpg",
+  "materials": [
+   "M_brass",
+   "M_steel_dark"
+  ],
+  "notes": "Chakram: flat steel throwing ring, 0.28 m, sharpened outer edge, brass inner bead.",
+  "build_s": 8.7
+ },
+ {
+  "name": "IPK_Wpn_Dhal_Bronze",
+  "tris": 8836,
+  "size_m": [
+   0.558,
+   0.117,
+   0.558
+  ],
+  "glb": "glb/IPK_Wpn_Dhal_Bronze.glb",
+  "preview": "previews/IPK_Wpn_Dhal_Bronze.jpg",
+  "materials": [
+   "M_bronze",
+   "M_gold",
+   "M_gold_dark",
+   "M_leather",
+   "M_silk_saffron"
+  ],
+  "notes": "Bronze dhal, 0.56 m: four gold bosses, a rayed gold sun boss, raised concentric rings, gold rim.",
+  "build_s": 8.1
+ },
+ {
+  "name": "IPK_Wpn_Dhal_Cane",
+  "tris": 11236,
+  "size_m": [
+   0.498,
+   0.1,
+   0.498
+  ],
+  "glb": "glb/IPK_Wpn_Dhal_Cane.glb",
+  "preview": "previews/IPK_Wpn_Dhal_Cane.jpg",
+  "materials": [
+   "M_bamboo",
+   "M_cotton",
+   "M_iron",
+   "M_rope"
+  ],
+  "notes": "Woven cane dhal, 0.5 m, rope bindings and small iron bosses. Foot soldiers and forest folk.",
+  "build_s": 11.7
+ },
+ {
+  "name": "IPK_Wpn_Dhal_Hide",
+  "tris": 5188,
+  "size_m": [
+   0.518,
+   0.111,
+   0.518
+  ],
+  "glb": "glb/IPK_Wpn_Dhal_Hide.glb",
+  "preview": "previews/IPK_Wpn_Dhal_Hide.jpg",
+  "materials": [
+   "M_brass",
+   "M_hide_dark",
+   "M_leather",
+   "M_silk_red"
+  ],
+  "notes": "Dhal of dark buffalo hide, 0.52 m, four brass bosses and a brass rim; hand loops and pad on the back. Pivot at the grip, face toward -Y.",
+  "build_s": 8.7
+ },
+ {
+  "name": "IPK_Wpn_Dhal_Royal",
+  "tris": 9340,
+  "size_m": [
+   0.602,
+   0.131,
+   0.602
+  ],
+  "glb": "glb/IPK_Wpn_Dhal_Royal.glb",
+  "preview": "previews/IPK_Wpn_Dhal_Royal.jpg",
+  "materials": [
+   "M_gold",
+   "M_lacquer_blk",
+   "M_leather",
+   "M_ruby",
+   "M_silk_red"
+  ],
+  "notes": "Royal dhal, 0.6 m: black enamel with carved gold rings, rim, lotus centre, four gold bosses and rubies. Kaurava princes, court armoury.",
+  "build_s": 10.6
+ },
+ {
+  "name": "IPK_Wpn_Gada_Bhima",
+  "tris": 9052,
+  "size_m": [
+   0.475,
+   0.475,
+   1.72
+  ],
+  "glb": "glb/IPK_Wpn_Gada_Bhima.glb",
+  "preview": "previews/IPK_Wpn_Gada_Bhima.jpg",
+  "materials": [
+   "M_bronze",
+   "M_bronze_dark",
+   "M_iron",
+   "M_leather"
+  ],
+  "notes": "Bhima's gada, 1.65 m: huge plain iron head with eight bronze-toned raised ribs, iron shaft, bronze collars and bands, leather grip. Pivot at the grip, head +Z.",
+  "build_s": 10.9
+ },
+ {
+  "name": "IPK_Wpn_Gada_Bronze",
+  "tris": 6968,
+  "size_m": [
+   0.291,
+   0.291,
+   1.47
+  ],
+  "glb": "glb/IPK_Wpn_Gada_Bronze.glb",
+  "preview": "previews/IPK_Wpn_Gada_Bronze.jpg",
+  "materials": [
+   "M_brass",
+   "M_bronze",
+   "M_leather",
+   "M_teak"
+  ],
+  "notes": "Generic warrior's gada, 1.3 m: ribbed bronze head, teak shaft, brass collars. Army lines and armoury dressing.",
+  "build_s": 8.7
+ },
+ {
+  "name": "IPK_Wpn_Gada_Duryodhana",
+  "tris": 8404,
+  "size_m": [
+   0.385,
+   0.386,
+   1.695
+  ],
+  "glb": "glb/IPK_Wpn_Gada_Duryodhana.glb",
+  "preview": "previews/IPK_Wpn_Gada_Duryodhana.jpg",
+  "materials": [
+   "M_gold",
+   "M_lacquer_blk",
+   "M_ruby",
+   "M_silk_red"
+  ],
+  "notes": "Duryodhana's gada, 1.55 m: fluted gold head with a ruby-studded equator band, lotus-petal collar and crown, lotus-bud finial, black-enamel shaft with a gold spiral inlay, red silk grip.",
+  "build_s": 10.8
+ },
+ {
+  "name": "IPK_Wpn_Gada_Training",
+  "tris": 5572,
+  "size_m": [
+   0.315,
+   0.3,
+   1.422
+  ],
+  "glb": "glb/IPK_Wpn_Gada_Training.glb",
+  "preview": "previews/IPK_Wpn_Gada_Training.jpg",
+  "materials": [
+   "M_iron",
+   "M_rope",
+   "M_sal_wood"
+  ],
+  "notes": "Wooden training gada (practice mace for the gurukul / akhara), 1.3 m, sal wood with an iron band and rope grip.",
+  "build_s": 9.8
+ },
+ {
+  "name": "IPK_Wpn_Khadga_Broad",
+  "tris": 2128,
+  "size_m": [
+   0.181,
+   0.076,
+   0.962
+  ],
+  "glb": "glb/IPK_Wpn_Khadga_Broad.glb",
+  "preview": "previews/IPK_Wpn_Khadga_Broad.jpg",
+  "materials": [
+   "M_brass",
+   "M_leather",
+   "M_steel"
+  ],
+  "notes": "Broad khadga, 0.95 m: straight double-edged blade widening to a rounded spoon tip, brass disc-pommel hilt with bud quillons. Pivot at the grip.",
+  "build_s": 11.5
+ },
+ {
+  "name": "IPK_Wpn_Khadga_Curved",
+  "tris": 1920,
+  "size_m": [
+   0.171,
+   0.076,
+   1.007
+  ],
+  "glb": "glb/IPK_Wpn_Khadga_Curved.glb",
+  "preview": "previews/IPK_Wpn_Khadga_Curved.jpg",
+  "materials": [
+   "M_bronze",
+   "M_leather",
+   "M_steel"
+  ],
+  "notes": "Gently curved khadga (nistrimsha), 1.0 m, bronze hilt; a period curve, not a later talwar.",
+  "build_s": 10.7
+ },
+ {
+  "name": "IPK_Wpn_Khadga_Royal",
+  "tris": 2224,
+  "size_m": [
+   0.201,
+   0.084,
+   0.962
+  ],
+  "glb": "glb/IPK_Wpn_Khadga_Royal.glb",
+  "preview": "previews/IPK_Wpn_Khadga_Royal.jpg",
+  "materials": [
+   "M_gold",
+   "M_ruby",
+   "M_silk_red",
+   "M_steel"
+  ],
+  "notes": "Royal khadga: broad spoon-tipped blade with a gold hilt, red silk grip and ruby studs. Princes and court scenes.",
+  "build_s": 12.3
+ },
+ {
+  "name": "IPK_Wpn_Khadga_Straight",
+  "tris": 1920,
+  "size_m": [
+   0.161,
+   0.076,
+   1.027
+  ],
+  "glb": "glb/IPK_Wpn_Khadga_Straight.glb",
+  "preview": "previews/IPK_Wpn_Khadga_Straight.jpg",
+  "materials": [
+   "M_hide_dark",
+   "M_iron",
+   "M_steel_dark"
+  ],
+  "notes": "Soldier's straight pointed khadga, 1.0 m, dark iron hilt.",
+  "build_s": 11.5
+ },
+ {
+  "name": "IPK_Wpn_Parashu_Parashurama",
+  "tris": 1922,
+  "size_m": [
+   0.538,
+   0.073,
+   1.37
+  ],
+  "glb": "glb/IPK_Wpn_Parashu_Parashurama.glb",
+  "preview": "previews/IPK_Wpn_Parashu_Parashurama.jpg",
+  "materials": [
+   "M_gold",
+   "M_iron",
+   "M_leather",
+   "M_ruby",
+   "M_steel",
+   "M_teak_dark"
+  ],
+  "notes": "Parashurama's parashu, 1.3 m: great crescent steel blade with a back spike, gold collars and ruby bosses, dark teak haft. Pivot at the grip.",
+  "build_s": 9.5
+ },
+ {
+  "name": "IPK_Wpn_Parashu_Soldier",
+  "tris": 1468,
+  "size_m": [
+   0.319,
+   0.067,
+   1.026
+  ],
+  "glb": "glb/IPK_Wpn_Parashu_Soldier.glb",
+  "preview": "previews/IPK_Wpn_Parashu_Soldier.jpg",
+  "materials": [
+   "M_iron",
+   "M_leather",
+   "M_sal_wood",
+   "M_steel_dark"
+  ],
+  "notes": "Soldier's battle axe, 1.0 m, iron crescent head, sal-wood haft.",
+  "build_s": 9.3
+ },
+ {
+  "name": "IPK_Wpn_Quiver_EnamelGold",
+  "tris": 8324,
+  "size_m": [
+   0.177,
+   0.177,
+   0.95
+  ],
+  "glb": "glb/IPK_Wpn_Quiver_EnamelGold.glb",
+  "preview": "previews/IPK_Wpn_Quiver_EnamelGold.jpg",
+  "materials": [
+   "M_feather_red",
+   "M_gold",
+   "M_gold_dark",
+   "M_lacquer_blk",
+   "M_reed",
+   "M_ruby",
+   "M_silk_saffron"
+  ],
+  "notes": "Karna's quiver: black enamel with gold lotus rim and bands, a rayed gold sun plaque, rubies, saffron strap and 14 red-fletched arrows.",
+  "build_s": 7.1
+ },
+ {
+  "name": "IPK_Wpn_Quiver_Leather",
+  "tris": 6332,
+  "size_m": [
+   0.143,
+   0.154,
+   0.896
+  ],
+  "glb": "glb/IPK_Wpn_Quiver_Leather.glb",
+  "preview": "previews/IPK_Wpn_Quiver_Leather.jpg",
+  "materials": [
+   "M_feather_gry",
+   "M_hide",
+   "M_reed",
+   "M_rope",
+   "M_sinew",
+   "M_teak"
+  ],
+  "notes": "Plain soldier's rawhide quiver with cord bindings and 10 grey-fletched arrows.",
+  "build_s": 6.7
+ },
+ {
+  "name": "IPK_Wpn_Quiver_LeatherGold",
+  "tris": 9096,
+  "size_m": [
+   0.177,
+   0.177,
+   0.951
+  ],
+  "glb": "glb/IPK_Wpn_Quiver_LeatherGold.glb",
+  "preview": "previews/IPK_Wpn_Quiver_LeatherGold.jpg",
+  "materials": [
+   "M_feather_wht",
+   "M_gold",
+   "M_horn",
+   "M_leather",
+   "M_malachite",
+   "M_reed",
+   "M_sinew"
+  ],
+  "notes": "Arjuna's inexhaustible quiver (akshaya tuni): tooled leather, gold lotus rim and bands with green stones, 16 white-fletched arrows. 0.95 m with arrows.",
+  "build_s": 6.7
+ },
+ {
+  "name": "IPK_Wpn_Spear_Kunta",
+  "tris": 1504,
+  "size_m": [
+   0.064,
+   0.045,
+   2.765
+  ],
+  "glb": "glb/IPK_Wpn_Spear_Kunta.glb",
+  "preview": "previews/IPK_Wpn_Spear_Kunta.jpg",
+  "materials": [
+   "M_brass",
+   "M_iron",
+   "M_leather",
+   "M_steel",
+   "M_teak"
+  ],
+  "notes": "Kunta lance, 2.8 m: long leaf blade on a teak shaft with brass collars and an iron butt spike. Infantry and chariot-side lance.",
+  "build_s": 8.3
+ },
+ {
+  "name": "IPK_Wpn_Spear_Shakti",
+  "tris": 2010,
+  "size_m": [
+   0.106,
+   0.106,
+   2.355
+  ],
+  "glb": "glb/IPK_Wpn_Spear_Shakti.glb",
+  "preview": "previews/IPK_Wpn_Spear_Shakti.jpg",
+  "materials": [
+   "M_gold",
+   "M_iron",
+   "M_lacquer_red",
+   "M_leather",
+   "M_silk_red",
+   "M_steel"
+  ],
+  "notes": "Shakti spear, 2.3 m: wavy flame-shaped steel head on a gold socket, red tassel, red-lacquer shaft. Karna's Vasavi Shakti stand-in. Pivot at the grip.",
+  "build_s": 8.7
+ },
+ {
+  "name": "IPK_Wpn_Spear_Tomara",
+  "tris": 1016,
+  "size_m": [
+   0.052,
+   0.051,
+   1.805
+  ],
+  "glb": "glb/IPK_Wpn_Spear_Tomara.glb",
+  "preview": "previews/IPK_Wpn_Spear_Tomara.jpg",
+  "materials": [
+   "M_bamboo",
+   "M_brass",
+   "M_iron",
+   "M_leather"
+  ],
+  "notes": "Tomara javelin, 1.8 m: slim iron head, small brass bell, bamboo shaft.",
+  "build_s": 9.8
+ },
+ {
+  "name": "IPK_Wpn_Trishul_Battle",
+  "tris": 2252,
+  "size_m": [
+   0.261,
+   0.061,
+   1.825
+  ],
+  "glb": "glb/IPK_Wpn_Trishul_Battle.glb",
+  "preview": "previews/IPK_Wpn_Trishul_Battle.jpg",
+  "materials": [
+   "M_iron",
+   "M_leather",
+   "M_sal_wood"
+  ],
+  "notes": "Plain iron battle trishul, 1.8 m, sal-wood shaft.",
+  "build_s": 9.6
+ },
+ {
+  "name": "IPK_Wpn_Trishul_Shiva",
+  "tris": 3064,
+  "size_m": [
+   0.303,
+   0.114,
+   1.825
+  ],
+  "glb": "glb/IPK_Wpn_Trishul_Shiva.glb",
+  "preview": "previews/IPK_Wpn_Trishul_Shiva.jpg",
+  "materials": [
+   "M_gold",
+   "M_leather",
+   "M_silk_red",
+   "M_silk_saffron",
+   "M_steel",
+   "M_teak",
+   "M_teak_dark"
+  ],
+  "notes": "Trishul, 1.85 m: steel trident with flame-curved side prongs, gold socket, a small damaru drum and saffron ribbons tied below the head.",
+  "build_s": 9.5
+ }
+]

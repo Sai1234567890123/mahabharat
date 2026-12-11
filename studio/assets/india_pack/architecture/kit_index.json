@@ -1,0 +1,399 @@
+[
+ {
+  "name": "IPK_Arch_Asana_Low",
+  "tris": 1076,
+  "size_m": [
+   1.122,
+   0.816,
+   0.49
+  ],
+  "glb": "glb/IPK_Arch_Asana_Low.glb",
+  "preview": "previews/IPK_Arch_Asana_Low.jpg",
+  "materials": [
+   "M_gold",
+   "M_silk_green",
+   "M_silk_saffron",
+   "M_teak_dark"
+  ],
+  "notes": "Low courtier asana (dice-hall / assembly seat): dark teak platform on six turned legs, gold inlay, green silk mat, saffron bolster. Seat 0.3 m.",
+  "build_s": 9.4
+ },
+ {
+  "name": "IPK_Arch_Bhadrasana_Teak",
+  "tris": 3056,
+  "size_m": [
+   0.832,
+   0.728,
+   1.12
+  ],
+  "glb": "glb/IPK_Arch_Bhadrasana_Teak.glb",
+  "preview": "previews/IPK_Arch_Bhadrasana_Teak.jpg",
+  "materials": [
+   "M_gold",
+   "M_silk_saffron",
+   "M_teak"
+  ],
+  "notes": "Courtier's bhadrasana: teak frame with turned legs and gold rings, saffron cushion, arm rails with kalash caps, low lattice back with horseshoe crest. Seat 0.42 m.",
+  "build_s": 10.8
+ },
+ {
+  "name": "IPK_Arch_Gateway_Palace_Marble",
+  "tris": 8692,
+  "size_m": [
+   9.176,
+   2.728,
+   11.23
+  ],
+  "glb": "glb/IPK_Arch_Gateway_Palace_Marble.glb",
+  "preview": "previews/IPK_Arch_Gateway_Palace_Marble.jpg",
+  "materials": [
+   "M_brass",
+   "M_gold",
+   "M_iron",
+   "M_marble",
+   "M_marble_vein",
+   "M_teak",
+   "M_teak_dark"
+  ],
+  "notes": "Palace gateway in white marble with a gold arch ring and closed studded teak doors with brass bosses.",
+  "build_s": 10.5
+ },
+ {
+  "name": "IPK_Arch_Gateway_Palace_Sand",
+  "tris": 5972,
+  "size_m": [
+   9.176,
+   2.728,
+   11.23
+  ],
+  "glb": "glb/IPK_Arch_Gateway_Palace_Sand.glb",
+  "preview": "previews/IPK_Arch_Gateway_Palace_Sand.jpg",
+  "materials": [
+   "M_sandstone",
+   "M_sandstone_dk",
+   "M_sandstone_lt"
+  ],
+  "notes": "Palace gateway: moulded piers with niches, horseshoe (chaitya) arch 4 m clear, spandrels, dentil frieze, eave, merlon parapet, chaitya gable and kalash finials. Open passage 2 m deep. Sandstone.",
+  "build_s": 8.4
+ },
+ {
+  "name": "IPK_Arch_Mandapa16_Hastina_Marble",
+  "tris": 39856,
+  "size_m": [
+   15.4,
+   16.7,
+   14.826
+  ],
+  "glb": "glb/IPK_Arch_Mandapa16_Hastina_Marble.glb",
+  "preview": "previews/IPK_Arch_Mandapa16_Hastina_Marble.jpg",
+  "materials": [
+   "M_gold",
+   "M_lacquer_blk",
+   "M_marble"
+  ],
+  "notes": "Same pavilion in white marble with gold finials, kudu arches and ceiling lotus, black-enamel coffers.",
+  "build_s": 13.2
+ },
+ {
+  "name": "IPK_Arch_Mandapa16_Panchala_Sand",
+  "tris": 39856,
+  "size_m": [
+   15.4,
+   16.7,
+   14.826
+  ],
+  "glb": "glb/IPK_Arch_Mandapa16_Panchala_Sand.glb",
+  "preview": "previews/IPK_Arch_Mandapa16_Panchala_Sand.jpg",
+  "materials": [
+   "M_sandstone",
+   "M_sandstone_dk",
+   "M_sandstone_lt"
+  ],
+  "notes": "Swayamvara pavilion: 14.2 m moulded platform 1.2 m high with dentil course, stairs front and back with kalash cheeks, 16 perimeter pillars on a 3 m grid (12 m clear centre), ring beam, coffered ceiling with hanging lotus, four-tier pyramidal roof with eaves, kudu arches and corner kalash, bell crown with amalaka. Sandstone.",
+  "build_s": 12.2
+ },
+ {
+  "name": "IPK_Arch_MandapaRoof_Module_Sand",
+  "tris": 15652,
+  "size_m": [
+   15.4,
+   15.4,
+   9.687
+  ],
+  "glb": "glb/IPK_Arch_MandapaRoof_Module_Sand.glb",
+  "preview": "previews/IPK_Arch_MandapaRoof_Module_Sand.jpg",
+  "materials": [
+   "M_sandstone",
+   "M_sandstone_dk",
+   "M_sandstone_lt"
+  ],
+  "notes": "Roof-only module of the pavilion (ring beam, ceiling, tiered roof), base at z=0: set it on any 4 x 4-bay ring of 4.5 m kit pillars (pillar centres at +-6 m).",
+  "build_s": 12.4
+ },
+ {
+  "name": "IPK_Arch_PillarBandedKirti_Marble",
+  "tris": 6760,
+  "size_m": [
+   1.6,
+   1.0,
+   4.5
+  ],
+  "glb": "glb/IPK_Arch_PillarBandedKirti_Marble.glb",
+  "preview": "previews/IPK_Arch_PillarBandedKirti_Marble.jpg",
+  "materials": [
+   "M_gold",
+   "M_marble"
+  ],
+  "notes": "Banded shaft (square/octagon/16 sections with dentil bands), square cushion capital, heavy block bracket with stylised glory-mask bosses front and back. Top 4.5 m. White marble with carved-gold trim.",
+  "build_s": 8.3
+ },
+ {
+  "name": "IPK_Arch_PillarBandedKirti_Sand",
+  "tris": 6760,
+  "size_m": [
+   1.6,
+   1.0,
+   4.5
+  ],
+  "glb": "glb/IPK_Arch_PillarBandedKirti_Sand.glb",
+  "preview": "previews/IPK_Arch_PillarBandedKirti_Sand.jpg",
+  "materials": [
+   "M_sandstone",
+   "M_sandstone_lt"
+  ],
+  "notes": "Banded shaft (square/octagon/16 sections with dentil bands), square cushion capital, heavy block bracket with stylised glory-mask bosses front and back. Top 4.5 m. Red-buff Kuru sandstone.",
+  "build_s": 8.7
+ },
+ {
+  "name": "IPK_Arch_PillarFlutedLotus_Marble",
+  "tris": 6548,
+  "size_m": [
+   1.44,
+   1.44,
+   4.5
+  ],
+  "glb": "glb/IPK_Arch_PillarFlutedLotus_Marble.glb",
+  "preview": "previews/IPK_Arch_PillarFlutedLotus_Marble.jpg",
+  "materials": [
+   "M_gold",
+   "M_marble"
+  ],
+  "notes": "Fluted round shaft on a round moulded base, bead bands, bell-shaped inverted-lotus capital with amalaka, cross bracket. Top 4.5 m. White marble with carved-gold trim.",
+  "build_s": 9.0
+ },
+ {
+  "name": "IPK_Arch_PillarFlutedLotus_Sand",
+  "tris": 6548,
+  "size_m": [
+   1.44,
+   1.44,
+   4.5
+  ],
+  "glb": "glb/IPK_Arch_PillarFlutedLotus_Sand.glb",
+  "preview": "previews/IPK_Arch_PillarFlutedLotus_Sand.jpg",
+  "materials": [
+   "M_sandstone",
+   "M_sandstone_lt"
+  ],
+  "notes": "Fluted round shaft on a round moulded base, bead bands, bell-shaped inverted-lotus capital with amalaka, cross bracket. Top 4.5 m. Red-buff Kuru sandstone.",
+  "build_s": 8.4
+ },
+ {
+  "name": "IPK_Arch_PillarPurnaghata_Marble",
+  "tris": 5896,
+  "size_m": [
+   1.6,
+   1.6,
+   4.5
+  ],
+  "glb": "glb/IPK_Arch_PillarPurnaghata_Marble.glb",
+  "preview": "previews/IPK_Arch_PillarPurnaghata_Marble.jpg",
+  "materials": [
+   "M_gold",
+   "M_marble"
+  ],
+  "notes": "Kuru pillar: square->octagon->16-sided shaft, medallions, bell chains, vase-of-plenty capital, wave-roll cross bracket. Bracket top at 4.5 m, arms 1.6 m. White marble with carved-gold trim.",
+  "build_s": 8.9
+ },
+ {
+  "name": "IPK_Arch_PillarPurnaghata_Sand",
+  "tris": 5896,
+  "size_m": [
+   1.6,
+   1.6,
+   4.5
+  ],
+  "glb": "glb/IPK_Arch_PillarPurnaghata_Sand.glb",
+  "preview": "previews/IPK_Arch_PillarPurnaghata_Sand.jpg",
+  "materials": [
+   "M_sandstone",
+   "M_sandstone_lt"
+  ],
+  "notes": "Kuru pillar: square->octagon->16-sided shaft, medallions, bell chains, vase-of-plenty capital, wave-roll cross bracket. Bracket top at 4.5 m, arms 1.6 m. Red-buff Kuru sandstone.",
+  "build_s": 9.5
+ },
+ {
+  "name": "IPK_Arch_PillarSlender_Marble",
+  "tris": 2756,
+  "size_m": [
+   1.0,
+   1.0,
+   3.0
+  ],
+  "glb": "glb/IPK_Arch_PillarSlender_Marble.glb",
+  "preview": "previews/IPK_Arch_PillarSlender_Marble.jpg",
+  "materials": [
+   "M_gold",
+   "M_marble"
+  ],
+  "notes": "Slender pavilion column: vase base, 16-sided shaft with ring band, upright lotus capital, light bracket. Top 3.0 m. White marble with carved-gold trim.",
+  "build_s": 8.1
+ },
+ {
+  "name": "IPK_Arch_PillarSlender_Sand",
+  "tris": 2756,
+  "size_m": [
+   1.0,
+   1.0,
+   3.0
+  ],
+  "glb": "glb/IPK_Arch_PillarSlender_Sand.glb",
+  "preview": "previews/IPK_Arch_PillarSlender_Sand.jpg",
+  "materials": [
+   "M_sandstone",
+   "M_sandstone_lt"
+  ],
+  "notes": "Slender pavilion column: vase base, 16-sided shaft with ring band, upright lotus capital, light bracket. Top 3.0 m. Red-buff Kuru sandstone.",
+  "build_s": 7.7
+ },
+ {
+  "name": "IPK_Arch_SabhaDais_Marble",
+  "tris": 2148,
+  "size_m": [
+   7.253,
+   5.457,
+   1.5
+  ],
+  "glb": "glb/IPK_Arch_SabhaDais_Marble.glb",
+  "preview": "previews/IPK_Arch_SabhaDais_Marble.jpg",
+  "materials": [
+   "M_gold",
+   "M_lacquer_blk",
+   "M_marble"
+  ],
+  "notes": "Three-tier throne dais 7.2 x 5.4 m, 1.05 m high, 0.6 m treads front and sides, back flush; carved risers with inlay panels and gold rosettes, gilded nosings, lotus-bud corner finials. White marble.",
+  "build_s": 9.1
+ },
+ {
+  "name": "IPK_Arch_SabhaDais_Sand",
+  "tris": 1460,
+  "size_m": [
+   6.046,
+   4.854,
+   1.15
+  ],
+  "glb": "glb/IPK_Arch_SabhaDais_Sand.glb",
+  "preview": "previews/IPK_Arch_SabhaDais_Sand.jpg",
+  "materials": [
+   "M_sandstone",
+   "M_sandstone_dk",
+   "M_sandstone_lt"
+  ],
+  "notes": "Two-tier dais 6.0 x 4.8 m in Kuru sandstone (lesser court / council hall).",
+  "build_s": 8.9
+ },
+ {
+  "name": "IPK_Arch_Simhasana_Gold",
+  "tris": 15196,
+  "size_m": [
+   1.85,
+   2.025,
+   3.94
+  ],
+  "glb": "glb/IPK_Arch_Simhasana_Gold.glb",
+  "preview": "previews/IPK_Arch_Simhasana_Gold.jpg",
+  "materials": [
+   "M_gold",
+   "M_lacquer_blk",
+   "M_ruby",
+   "M_shell",
+   "M_silk_red",
+   "M_silk_white"
+  ],
+  "notes": "Lion-legged throne: four turned legs with lion paws, lion-head protomes on the front legs, gold seat frame with black-enamel band and rubies, red silk cushion and bolster, scroll armrests, horseshoe backrest with enamel field and gold sun halo, chhatra parasol on a staff (3.6 m high overall).",
+  "build_s": 9.6
+ },
+ {
+  "name": "IPK_Arch_ThroneDais_Assembled",
+  "tris": 17344,
+  "size_m": [
+   7.253,
+   5.457,
+   4.985
+  ],
+  "glb": "glb/IPK_Arch_ThroneDais_Assembled.glb",
+  "preview": "previews/IPK_Arch_ThroneDais_Assembled.jpg",
+  "materials": [
+   "M_gold",
+   "M_lacquer_blk",
+   "M_marble",
+   "M_ruby",
+   "M_shell",
+   "M_silk_red",
+   "M_silk_white"
+  ],
+  "notes": "Marble three-tier dais with the gold simhasana and chhatra placed at the back of the top tier, ready to drop into the sabha.",
+  "build_s": 9.8
+ },
+ {
+  "name": "IPK_Arch_Torana_Kuru3_Marble",
+  "tris": 23156,
+  "size_m": [
+   5.4,
+   0.884,
+   9.501
+  ],
+  "glb": "glb/IPK_Arch_Torana_Kuru3_Marble.glb",
+  "preview": "previews/IPK_Arch_Torana_Kuru3_Marble.jpg",
+  "materials": [
+   "M_gold",
+   "M_marble"
+  ],
+  "notes": "Same torana in Hastinapur white marble with carved-gold volutes, reliefs and finials.",
+  "build_s": 8.3
+ },
+ {
+  "name": "IPK_Arch_Torana_Kuru3_Sand",
+  "tris": 23156,
+  "size_m": [
+   5.4,
+   0.884,
+   9.501
+  ],
+  "glb": "glb/IPK_Arch_Torana_Kuru3_Sand.glb",
+  "preview": "previews/IPK_Arch_Torana_Kuru3_Sand.jpg",
+  "materials": [
+   "M_sandstone",
+   "M_sandstone_lt"
+  ],
+  "notes": "Free-standing torana: panelled posts with medallion/railing reliefs, bell capitals, three curved architraves with spiral end volutes, balusters between, kalash finials and sun wheel. Opening 3.6 m (post centres), ~9.6 m tall. Sandstone.",
+  "build_s": 9.7
+ },
+ {
+  "name": "IPK_Arch_Torana_Shrine2_Sand",
+  "tris": 16580,
+  "size_m": [
+   3.6,
+   0.68,
+   6.415
+  ],
+  "glb": "glb/IPK_Arch_Torana_Shrine2_Sand.glb",
+  "preview": "previews/IPK_Arch_Torana_Shrine2_Sand.jpg",
+  "materials": [
+   "M_sandstone",
+   "M_sandstone_lt"
+  ],
+  "notes": "Small shrine / garden torana: two architraves, 2.4 m post centres, ~6.4 m tall. Sandstone.",
+  "build_s": 7.9
+ }
+]

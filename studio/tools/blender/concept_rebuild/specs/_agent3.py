@@ -221,3 +221,48 @@ def mushroom(k, loc, s=1.0, cap=None, stem=None, name="shroom"):
     x, y, z = loc
     return [k.cyl(name + "_st", 0.05 * s, 0.28 * s, (x, y, z + 0.14 * s), stem, seg=8),
             k.sphere(name + "_cap", 0.16 * s, (x, y, z + 0.28 * s), cap, seg=12, scale=(1, 1, 0.55))]
+
+
+def checker_mat(name, c1, c2, scale=12.0, rough=0.85, spec=0.2):
+    """procedural two-color checkerboard / tile material"""
+    import bpy
+    m = bpy.data.materials.new(name)
+    nt = m.node_tree
+    b = nt.nodes["Principled BSDF"]
+    b.inputs["Roughness"].default_value = rough
+    b.inputs["Specular IOR Level"].default_value = spec
+    tc = nt.nodes.new("ShaderNodeTexCoord")
+    ch = nt.nodes.new("ShaderNodeTexChecker")
+    ch.inputs["Scale"].default_value = scale
+    ch.inputs["Color1"].default_value = (*c1[:3], 1)
+    ch.inputs["Color2"].default_value = (*c2[:3], 1)
+    nt.links.new(tc.outputs["Object"], ch.inputs["Vector"])
+    nt.links.new(ch.outputs["Color"], b.inputs["Base Color"])
+    return m
+
+
+def lightning_bolt(k, p0, p1, width=0.06, jitter=0.22, segs=12, color=(0.4, 0.9, 1.0), strength=14.0,
+                   up=(0, -1, 0), seed=0, name="bolt"):
+    """jagged branching anime/comic lightning ribbon from p0 to p1"""
+    import random
+    from mathutils import Vector
+    rnd = random.Random(seed)
+    p0, p1 = Vector(p0), Vector(p1)
+    d = p1 - p0
+    L = d.length
+    axis = d.normalized()
+    u = axis.cross(Vector(up))
+    u = u.normalized() if u.length > 1e-4 else Vector((0, 0, 1))
+    v = axis.cross(u).normalized()
+    pts, ws = [], []
+    for i in range(segs + 1):
+        t = i / segs
+        env = math.sin(math.pi * t)
+        off = (u * rnd.uniform(-1, 1) + v * rnd.uniform(-0.6, 0.6)) * jitter * env
+        pts.append(tuple(p0 + d * t + off))
+        ws.append(width * (0.25 + 0.75 * env))
+    m = k.emission(name + "_m", color, strength)
+    o = k.ribbon(name, pts, ws, m, up=up)
+    o.visible_shadow = False
+    return o
+

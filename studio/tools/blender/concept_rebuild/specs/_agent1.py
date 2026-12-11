@@ -186,3 +186,233 @@ def open_rays(k, apex, target, n=12, length=60, spread=8.0, width=(0.5, 4.0), co
         o.visible_shadow = False
         out.append(o)
     return out
+
+
+def sss_feather_mat(k, name, color=(0.35, 0.14, 0.1), sss_radius=(1.0, 0.42, 0.22), sss_weight=0.75, rough=0.38):
+    """Principled BSDF with thin-sheet subsurface scattering for backlit feathers."""
+    m = k.mat(name, color, rough=rough, metal=0.0, spec=0.45)
+    b = m.node_tree.nodes["Principled BSDF"]
+    for key, val in (("Subsurface Weight", sss_weight), ("Subsurface Scale", 0.08),
+                     ("Subsurface Radius", sss_radius), ("Coat Weight", 0.15)):
+        if key in b.inputs:
+            b.inputs[key].default_value = val
+    return m
+
+
+def feather_wing(k, loc, span=4.5, side=1, m=None, rot=(0, 0, 0), flap=15.0, name="wing", primaries=14, secondaries=10):
+    """Sculpted wing with overlapping primary & secondary feathers along a curved leading-edge bone."""
+    import bmesh
+    bm = bmesh.new()
+    # primary + secondary feathers arranged from root (t=0) to wingtip (t=1)
+    total = secondaries + primaries
+    for i in range(total):
+        t = i / max(1, total - 1)
+        x = side * (0.25 + t * span)
+        y_lead = -0.35 * math.sin(math.pi * t * 0.7)
+        z_camber = math.sin(math.radians(flap)) * t * span * 0.35 + 0.12 * math.sin(math.pi * t)
+        # feather length & sweep increase toward primaries then taper at tip (trail toward +Y tail)
+        flen = (1.35 + 1.15 * math.sin(math.pi * min(1.0, t * 1.1))) * (span / 4.5)
+        fwidth = (0.22 - 0.08 * t) * (span / 4.5)
+        splay = side * (0.05 + 0.42 * max(0.0, (t - 0.45) / 0.55))
+        dir_v = Vector((splay, 1.0 - 0.2 * t, -0.08 * (1 - t))).normalized()
+        perp = Vector((dir_v.y, -dir_v.x, 0.0)).normalized()
+        root = Vector((x, y_lead, z_camber))
+        # 4-segment curved feather blade with slight overlap stagger
+        z_off = (i % 3) * 0.012
+        rows = []
+        for j in range(5):
+            u = j / 4.0
+            w = fwidth * math.sin(math.pi * (0.15 + 0.8 * u)) * (1.0 - 0.35 * u)
+            p = root + dir_v * (flen * u) + Vector((0, 0, z_off - 0.06 * u * u))
+            rows.append((bm.verts.new(p - perp * w), bm.verts.new(p + perp * w)))
+        for j in range(4):
+            bm.faces.new((rows[j][0], rows[j][1], rows[j + 1][1], rows[j + 1][0]))
+    o = k.mesh_obj(name, bm, m, smooth=True)
+    o.location = loc
+    o.rotation_euler = [math.radians(a) for a in rot]
+    return o
+
+
+def bird_silhouette(k, loc, span=0.9, m=None, rot=(0, 0, 0), flap=0.25, name="bird"):
+    """Lightweight V-wing bird mesh for dense flocks and celestial trails."""
+    import bmesh
+    bm = bmesh.new()
+    s = span * 0.5
+    pts = [
+        (0, -0.28 * s, 0.02 * s),
+        (0, 0.32 * s, -0.02 * s),
+        (-0.45 * s, 0.02 * s, flap * 0.28 * s),
+        (-1.0 * s, 0.22 * s, flap * 0.12 * s),
+        (0.45 * s, 0.02 * s, flap * 0.28 * s),
+        (1.0 * s, 0.22 * s, flap * 0.12 * s),
+        (-0.18 * s, 0.36 * s, -0.02 * s),
+        (0.18 * s, 0.36 * s, -0.02 * s),
+    ]
+    vs = [bm.verts.new(p) for p in pts]
+    bm.faces.new((vs[0], vs[2], vs[1]))
+    bm.faces.new((vs[0], vs[1], vs[4]))
+    bm.faces.new((vs[2], vs[3], vs[1]))
+    bm.faces.new((vs[4], vs[1], vs[5]))
+    bm.faces.new((vs[1], vs[6], vs[7]))
+    o = k.mesh_obj(name, bm, m)
+    o.location = loc
+    o.rotation_euler = [math.radians(a) for a in rot]
+    return o
+
+
+def garuda_figure(k, loc, wing_m, body_m, gold_m=None, face=0.0, flap=16.0, bank=(12, -10, 0), name="garuda"):
+    """Colossal mythic Garuda: eagle-crowned warrior torso, tail fan, and twin articulated SSS feather wings."""
+    P = [
+        k.sphere(name + "_chest", 0.55, (0, 0, 0), body_m, seg=18, scale=(1.1, 0.75, 1.35)),
+        k.cyl(name + "_waist", 0.36, 0.9, (0, 0.2, -0.85), body_m, seg=14, r2=0.48, rot=(25, 0, 0)),
+        k.sphere(name + "_head", 0.28, (0, -0.22, 0.85), body_m, seg=16, scale=(0.85, 1.1, 1.05)),
+        k.cyl(name + "_beak", 0.11, 0.36, (0, -0.45, 0.82), gold_m or body_m, seg=8, r2=0.01, rot=(95, 0, 0)),
+        k.cyl(name + "_crest", 0.14, 0.52, (0, -0.1, 1.05), gold_m or body_m, seg=8, r2=0.02, rot=(-25, 0, 0)),
+    ]
+    for sx in (-1, 1):
+        P.append(k.cyl(name + f"_leg{sx}", 0.14, 1.15, (sx * 0.25, 0.45, -1.55), body_m, seg=10, r2=0.08, rot=(35, -6 * sx, 0)))
+        P.append(feather_wing(k, (sx * 0.3, 0.0, 0.28), span=4.8, side=sx, m=wing_m, rot=(0, -flap * sx * 0.3, 0),
+                              flap=flap, name=f"{name}_w{sx}"))
+    # broad tail fan
+    P.append(feather_wing(k, (0, 0.55, -0.95), span=1.5, side=1, m=wing_m, rot=(-20, 0, 72), flap=4, name=f"{name}_tl",
+                          primaries=6, secondaries=4))
+    P.append(feather_wing(k, (0, 0.55, -0.95), span=1.5, side=-1, m=wing_m, rot=(-20, 0, -72), flap=4, name=f"{name}_tr",
+                          primaries=6, secondaries=4))
+    g = k.join(P, name)
+    g.location = loc
+    g.rotation_euler = (math.radians(bank[0]), math.radians(bank[1]), math.radians(face + bank[2]))
+    return g
+
+
+def yantra_floor(k, center, r=3.2, glow_m=None, gold_m=None, name="yantra"):
+    """Sacred circular floor yantra: concentric rings, 8 lotus petals, and interlocking Sri-yantra triangles."""
+    P = []
+    for i, (rr, th, m) in enumerate(((r, 0.045, glow_m), (r * 0.86, 0.03, gold_m or glow_m),
+                                      (r * 0.62, 0.035, glow_m), (r * 0.28, 0.025, gold_m or glow_m))):
+        P.append(k.torus(f"{name}_ring{i}", rr, th, (0, 0, 0.02), m, seg=72, minor=6))
+    for i in range(8):
+        a = 2 * math.pi * i / 8
+        pts = [(math.cos(a - 0.22) * r * 0.63, math.sin(a - 0.22) * r * 0.63, 0.02),
+               (math.cos(a) * r * 0.85, math.sin(a) * r * 0.85, 0.025),
+               (math.cos(a + 0.22) * r * 0.63, math.sin(a + 0.22) * r * 0.63, 0.02)]
+        P.append(k.ribbon(f"{name}_pet{i}", pts, [0.035, 0.055, 0.035], glow_m, up=(0, 0, 1)))
+    for t in range(4):
+        rot_a = math.pi * (0.5 if t % 2 == 0 else -0.5)
+        rr = r * (0.58 - t * 0.09)
+        pts = [(math.cos(rot_a + 2 * math.pi * j / 3) * rr, math.sin(rot_a + 2 * math.pi * j / 3) * rr, 0.025) for j in range(4)]
+        P.append(k.ribbon(f"{name}_tri{t}", pts, [0.03] * 4, gold_m or glow_m, up=(0, 0, 1)))
+    y = k.join(P, name)
+    y.location = center
+    y.visible_shadow = False
+    return y
+
+
+def lightning_bolt(k, p0, p1, m, segments=12, jitter=0.35, width=0.09, seed=0, forks=3, name="bolt"):
+    """Jagged anime lightning arc from p0 to p1 with sharp branching forks."""
+    rnd = random.Random(seed)
+    p0, p1 = Vector(p0), Vector(p1)
+    pts = []
+    for i in range(segments + 1):
+        t = i / segments
+        p = p0.lerp(p1, t)
+        if 0 < i < segments:
+            p += Vector((rnd.uniform(-jitter, jitter) * 0.4, rnd.uniform(-jitter, jitter) * 0.4, rnd.uniform(-jitter, jitter)))
+        pts.append(p)
+    ws = [width * (0.5 + 0.7 * math.sin(math.pi * i / segments)) for i in range(segments + 1)]
+    P = [k.ribbon(name + "_main", pts, ws, m, up=(0, 1, 0))]
+    for f in range(forks):
+        idx = rnd.randint(2, max(2, segments - 2))
+        bp = pts[idx]
+        d = (p1 - p0).normalized()
+        side = Vector((rnd.uniform(-0.8, 0.8), rnd.uniform(-0.3, 0.3), rnd.choice((-1, 1)) * rnd.uniform(0.5, 1.2))).normalized()
+        fpts = [bp, bp + (d * 0.5 + side * 0.8) * jitter * 1.4, bp + (d * 0.9 + side * 1.5) * jitter * 2.2]
+        P.append(k.ribbon(f"{name}_fork{f}", fpts, [width * 0.65, width * 0.35, 0.0], m, up=(0, 1, 0)))
+    o = k.join(P, name)
+    o.visible_shadow = False
+    return o
+
+
+def starburst(k, center, r_outer=4.5, r_inner=0.7, n_spikes=26, m=None, seed=0, face_to=(0, -8, 2), name="starburst"):
+    """Jagged anime impact-frame radial shockwave mesh."""
+    import bmesh
+    rnd = random.Random(seed)
+    bm = bmesh.new()
+    c = bm.verts.new((0, 0, 0))
+    ring = []
+    for i in range(n_spikes * 2):
+        a = 2 * math.pi * i / (n_spikes * 2)
+        rr = (r_outer * rnd.uniform(0.65, 1.25)) if i % 2 == 0 else (r_inner * rnd.uniform(0.75, 1.25))
+        ring.append(bm.verts.new((math.cos(a) * rr, rnd.uniform(-0.15, 0.15), math.sin(a) * rr)))
+    for i in range(len(ring)):
+        bm.faces.new((c, ring[i], ring[(i + 1) % len(ring)]))
+    o = k.mesh_obj(name, bm, m)
+    o.location = center
+    o.rotation_euler = (Vector(face_to) - Vector(center)).to_track_quat("-Y", "Z").to_euler()
+    o.visible_shadow = False
+    return o
+
+
+def crack_web(k, center, r=5.0, rays=10, segs=8, m=None, seed=0, name="cracks"):
+    """Dark spiderwebbing shadow fissures radiating across stone."""
+    rnd = random.Random(seed)
+    c = Vector(center)
+    P = []
+    for i in range(rays):
+        a = 2 * math.pi * i / rays + rnd.uniform(-0.18, 0.18)
+        pts, ws = [c], [0.14]
+        cur = c.copy()
+        for s in range(1, segs + 1):
+            a += rnd.uniform(-0.28, 0.28)
+            step = (r / segs) * rnd.uniform(0.85, 1.2)
+            cur = cur + Vector((math.cos(a) * step, math.sin(a) * step, 0))
+            pts.append(cur.copy())
+            ws.append(max(0.012, 0.13 * (1.0 - s / (segs + 0.5))))
+            if s in (2, 4, 6) and rnd.random() < 0.75:
+                ba = a + rnd.choice((-1, 1)) * rnd.uniform(0.45, 0.85)
+                bpts = [cur.copy(), cur + Vector((math.cos(ba) * r * 0.18, math.sin(ba) * r * 0.18, 0)),
+                        cur + Vector((math.cos(ba + 0.2) * r * 0.34, math.sin(ba + 0.2) * r * 0.34, 0))]
+                P.append(k.ribbon(f"{name}_b{i}_{s}", bpts, [0.06, 0.035, 0.008], m, up=(0, 0, 1)))
+        P.append(k.ribbon(f"{name}_r{i}", pts, ws, m, up=(0, 0, 1)))
+    o = k.join(P, name)
+    o.visible_shadow = False
+    return o
+
+
+def kiritamukuta_crown(k, loc, gold_m, gem_m, scale=1.0, name="crown"):
+    """Tapered classical Indian Kiritamukuta crown with tiered lotus bands and finial."""
+    s = scale
+    P = [
+        k.torus(name + "_base", 0.115 * s, 0.018 * s, (0, 0, 0.01 * s), gold_m, seg=32, minor=8),
+        k.cyl(name + "_t1", 0.11 * s, 0.10 * s, (0, 0, 0.02 * s), gold_m, seg=16, r2=0.088 * s),
+        k.torus(name + "_b1", 0.095 * s, 0.013 * s, (0, 0, 0.11 * s), gem_m, seg=24, minor=6),
+        k.cyl(name + "_t2", 0.085 * s, 0.11 * s, (0, 0, 0.12 * s), gold_m, seg=16, r2=0.055 * s),
+        k.torus(name + "_b2", 0.062 * s, 0.01 * s, (0, 0, 0.22 * s), gem_m, seg=24, minor=6),
+        k.cyl(name + "_t3", 0.052 * s, 0.10 * s, (0, 0, 0.23 * s), gold_m, seg=12, r2=0.022 * s),
+        k.sphere(name + "_kalasha", 0.028 * s, (0, 0, 0.35 * s), gold_m, seg=12, scale=(1, 1, 1.3)),
+        k.cyl(name + "_spire", 0.012 * s, 0.08 * s, (0, 0, 0.38 * s), gold_m, seg=8, r2=0.002 * s),
+    ]
+    c = k.join(P, name)
+    c.location = loc
+    return c
+
+
+def pleated_dhoti_skirt(k, loc, silk_m, trim_m, scale=1.0, name="dhoti"):
+    """Classical fluted pleated silk dhoti folds and ornamental front sash."""
+    s = scale
+    P = []
+    # fluted vertical pleats around legs/hips
+    for i in range(18):
+        a = 2 * math.pi * i / 18
+        r_top = 0.20 * s + 0.015 * s * (1 if i % 2 == 0 else -1)
+        r_bot = 0.26 * s + 0.022 * s * (1 if i % 2 == 0 else -1)
+        p0 = (math.cos(a) * r_top, math.sin(a) * r_top * 0.72, 0.96 * s)
+        p1 = (math.cos(a) * r_bot, math.sin(a) * r_bot * 0.78, 0.22 * s)
+        P.append(k.ribbon(f"{name}_pl{i}", [p0, p1], [0.065 * s, 0.095 * s], silk_m, up=(math.cos(a), math.sin(a), 0)))
+    # central pleated front cascade + gold border trim
+    P.append(k.ribbon(name + "_front", [(0, -0.22 * s, 0.95 * s), (-0.02 * s, -0.28 * s, 0.55 * s), (0.01 * s, -0.31 * s, 0.16 * s)],
+                      [0.14 * s, 0.18 * s, 0.22 * s], silk_m, up=(0, -1, 0)))
+    P.append(k.ribbon(name + "_trim", [(-0.08 * s, -0.23 * s, 0.94 * s), (-0.11 * s, -0.32 * s, 0.16 * s)],
+                      [0.025 * s, 0.03 * s], trim_m, up=(0, -1, 0)))
+    d = k.join(P, name)
+    d.location = loc
+    return d

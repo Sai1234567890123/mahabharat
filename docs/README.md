@@ -3,6 +3,7 @@
 | Document | Read it to |
 |---|---|
 | [`../README.md`](../README.md) | See what the project is and where each folder is. |
+| [`AGENT_ONBOARDING.md`](AGENT_ONBOARDING.md) | Join as an agent: the task queue (#59), agent messages (#60), the rules and where everything lives, on one page. |
 | [`OVERVIEW.md`](OVERVIEW.md) | Understand the whole project in one read: the idea, the rules, the pipeline, every folder, the state on 11 Dec 2026 and what is waiting. |
 | [`CODE_GUIDE.md`](CODE_GUIDE.md) | Work on the code: the tech stack, how to run each tool, the `shots.json` and canon-id data model, and how each flow moves through the scripts. |
 | [`PROJECT_MAP.md`](PROJECT_MAP.md) | Find where everything lives beyond the repo: sai's PC, OneDrive, the cloud bucket and the Unreal projects. |

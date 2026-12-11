@@ -97,7 +97,7 @@ def _id_pass(keep):
     r.filter_size = 0.01
     sc.camera.data.dof.use_dof = False
     sc.world = None
-    tmp = os.path.join(tempfile.gettempdir(), "concept_id_pass.png")
+    tmp = os.path.join(tempfile.gettempdir(), f"concept_id_pass_{os.getpid()}.png")
     r.image_settings.file_format = "PNG"
     r.image_settings.color_mode = "RGB"
     r.image_settings.color_depth = "8"

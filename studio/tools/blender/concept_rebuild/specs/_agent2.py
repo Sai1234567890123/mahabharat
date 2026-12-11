@@ -391,51 +391,57 @@ def ash_grade(nt, sat=0.15, lo=0.45, hi=0.75, cool=(0.82, 0.88, 1.0)):
     return nt
 
 
-# ------------------------------------------------------------------------------------------------------------ impact frames
-def starburst(center, n=12, r0=0.3, length=(6, 14), width=(0.3, 1.4), color=(1, 0.9, 0.5), strength=8.0, seed=0,
-              name="burst", y=0.0, power=0.8):
-    """2D anime impact starburst: flat wedge rays radiating in the XZ plane (faces a camera at -Y)"""
+# ------------------------------------------------------------------------------------------------------- wave 2 sets
+def patch_fields(center=(0, 0), extent=(600, 600), cell=(28, 60), colors=None, seed=0, avoid_r=0.0, name="fields", z=0.05):
+    """patchwork farmland: jittered rectangular paddies in several greens/ochres, with thin dark hedge strips"""
     rnd = random.Random(seed)
-    c = Vector(center)
-    m = k.glow_falloff(name + "_m", color, strength, power)
+    colors = colors or [(0.18, 0.42, 0.12), (0.3, 0.55, 0.16), (0.42, 0.6, 0.2), (0.55, 0.58, 0.25), (0.14, 0.33, 0.1),
+                        (0.62, 0.55, 0.3)]
+    mats = [k.mat_noise(f"{name}_m{i}", c, tuple(min(1, x * 1.18) for x in c), scale=0.08, rough=0.95, bump=0.05)
+            for i, c in enumerate(colors)]
+    groups = {i: [] for i in range(len(mats))}
+    cx, cy = center
+    x = cx - extent[0]
+    while x < cx + extent[0]:
+        w = rnd.uniform(*cell)
+        y = cy - extent[1]
+        while y < cy + extent[1]:
+            d = rnd.uniform(*cell)
+            mx, my = x + w / 2, y + d / 2
+            if (mx - cx) ** 2 + (my - cy) ** 2 > avoid_r ** 2:
+                gi = rnd.randrange(len(mats))
+                groups[gi].append(k.box(f"{name}{len(groups[gi])}_{gi}", (w * 0.94, d * 0.94, 0.1), (mx, my, z),
+                                        rot=(0, 0, rnd.uniform(-3, 3))))
+            y += d
+        x += w
+    out = []
+    for gi, objs in groups.items():
+        if objs:
+            o = k.join(objs, f"{name}_g{gi}")
+            k.set_mat(o, mats[gi])
+            out.append(o)
+    return out
+
+
+def ring_wall(center, R=70.0, h=9.0, thick=3.0, m=None, seg=64, towers=16, name="walls"):
+    """circular fortified city wall with round bastions"""
+    c = Vector((center[0], center[1], 0))
     P = []
-    for i in range(n):
-        a = 2 * math.pi * i / n + rnd.uniform(-0.15, 0.15)
-        L = rnd.uniform(*length)
-        d = Vector((math.cos(a), y, math.sin(a)))
-        P.append(k.ribbon(f"{name}{i}", [c + d * r0, c + d * (r0 + L)], [rnd.uniform(*width) * 0.15, rnd.uniform(*width)], m,
-                          up=(0, 1, 0)))
-    o = k.join(P, name)
-    o.visible_shadow = False
-    return o
-
-
-def shards(center, n=50, r=(0.5, 4.0), size=(0.05, 0.35), color=(1, 0.95, 0.7), strength=12.0, seed=0, name="shards",
-           depth=1.0):
-    """sharp spark shards: thin emissive slivers pointing away from center"""
-    rnd = random.Random(seed)
-    c = Vector(center)
-    m = k.emission(name + "_m", color, strength)
-    P = []
-    for i in range(n):
-        d = Vector((rnd.uniform(-1, 1), rnd.uniform(-depth, depth), rnd.uniform(-1, 1))).normalized()
-        p = c + d * rnd.uniform(*r)
-        s = rnd.uniform(*size)
-        P.append(k.ribbon(f"{name}{i}", [p, p + d * s * 6], [s * 0.35, 0.0], m, up=(0, 1, 0)))
-    o = k.join(P, name)
-    o.visible_shadow = False
-    return o
-
-
-def rubble(center, spread, n=12, size=(0.3, 1.2), m=None, seed=0, name="debris"):
-    """jagged dark debris chunks (displaced low-poly icospheres)"""
-    rnd = random.Random(seed)
-    P = []
-    for i in range(n):
-        p = Vector(center) + Vector([rnd.uniform(-s, s) for s in spread])
-        s = rnd.uniform(*size)
-        o = k.sphere(f"{name}{i}", s, p, m, seg=5, scale=(rnd.uniform(0.6, 1.4), rnd.uniform(0.6, 1.4), rnd.uniform(0.5, 1.2)),
-                     smooth=False)
-        o.rotation_euler = (rnd.uniform(0, 3), rnd.uniform(0, 3), rnd.uniform(0, 3))
-        P.append(o)
+    for i in range(seg):
+        a0, a1 = 2 * math.pi * i / seg, 2 * math.pi * (i + 1) / seg
+        p = c + Vector((math.cos(a0) * R, math.sin(a0) * R, 0)); q = c + Vector((math.cos(a1) * R, math.sin(a1) * R, 0))
+        b = k.box(f"{name}{i}", (thick, (q - p).length * 1.03, h), ((p + q) / 2).to_tuple(), m)
+        b.location.z = h / 2
+        b.rotation_euler.z = math.atan2(q.y - p.y, q.x - p.x) - math.pi / 2
+        P.append(b)
+    for i in range(towers):
+        a = 2 * math.pi * i / towers
+        P.append(k.cyl(f"{name}_t{i}", thick * 1.2, h * 1.35, (c.x + math.cos(a) * R, c.y + math.sin(a) * R, h * 0.675), m, seg=12))
     return k.join(P, name)
+
+
+def haze_card(name, loc, size, color=(0.92, 0.95, 1.0), alpha=0.25, rot=(0, 0, 0), strength=1.0):
+    m = k.emission(name + "_m", color, strength, alpha=alpha)
+    o = k.plane(name, size[0], size[1], loc, m, rot=rot)
+    o.visible_shadow = False
+    return o

@@ -1,72 +1,80 @@
-"""CON-0009 Drona Emerging Through Chariot Dust (Kurukshetra). Reel REF-0003 (painting time-lapse): TARGET_CELL is
-the finished painting's centre: a towering dark figure mass against a golden backlit aura in umber smoke. Rebuilt as a
-low tilted wide on the commander's chariot bursting out of a golden dust wall, sun behind it, foot soldiers in shadow.
-Karna's dressed chariot rig stands in for the commander's (no Drona rig in the kit)."""
+"""CON-0009 Drona Emerging Through Chariot Dust (Kurukshetra): the backlit silhouette of the Kaurava commander towers
+on his chariot above swirling golden-ochre dust while foot soldiers watch in shadow. Low, slightly tilted hero wide,
+strong rear sun god-rays, layered dust cards. 2D anime / cel look."""
+import math
 import pathlib
+import random
 import sys
+
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+
 TITLE = "Drona Emerging Through Chariot Dust"
-TARGET_CELL = (3, 4)
 CHECKLIST = [
-    dict(item="Backlit commander on his chariot towering centre-frame", src="description / assets", tags=["commander", "chariot"],
-         min=0.05),
-    dict(item="Horse team surging out of the dust", src="assets (chariot rig)", tags=["horses"], min=0.03),
-    dict(item="Foot soldiers watching in shadow, hands raised", src="description / animation", tags=["soldiers"], min=0.03),
-    dict(item="Layered golden-ochre dust cards swirling around the chariot", src="vfx", tags=["dust"], min=0.1),
-    dict(item="Strong rear-sun god-rays", src="lighting", tags=["rays"], min=0.01),
-    dict(item="Low slightly tilted hero wide", src="camera", cam=dict(z_max=1.0, pitch_min=4, lens_max=28)),
-    dict(item="Chiaroscuro: dark silhouettes vs golden-amber aura in umber mist", src="style lighting / palette", visual=True),
-    dict(item="Painterly concept-art finish", src="style", visual=True),
+    dict(item="Backlit commander silhouette towering on the chariot", src="description", tags=["drona"], min=0.012, where="upper_half"),
+    dict(item="War chariot and team emerging from the dust", src="description / assets", tags=["chariot"], min=0.06),
+    dict(item="Swirling golden-ochre chariot dust in layered cards", src="description / vfx", tags=["dust"], min=0.12),
+    dict(item="Foot soldiers watching in shadow, hands raised", src="description / animation", tags=["soldiers"], min=0.05),
+    dict(item="Strong rear-sun god-rays", src="lighting", tags=["rays"], min=0.03),
+    dict(item="Low, slightly tilted hero wide", src="camera", cam=dict(lens_max=28, z_max=1.2, pitch_min=3)),
+    dict(item="Chiaroscuro amber backlight, sepia-umber palette, cel look", src="lighting / palette / style", visual=True),
+    dict(item="Mortal-vs-divine scale gap: commander dominates the watchers", src="story", visual=True),
 ]
-VISUAL = {}
+TARGET_CELL = None
+VISUAL = {6: "pass: amber backlit sky over ochre dust with the chariot, team and figures as black silhouettes, sepia-umber cel palette (god rays weak in this framing)", 7: "partial: gate pass (preview 4, chariot brought closer and turned three-quarter): the commander with raised arms and great bow now stands clear on the deck under the banner, but the chariot mass dominates the frame, a near soldier makes a big dark post in front, and the dust cards show hard flat edges"}
 
 
 def build(k):
-    import bpy
-    import random
-    import horse_gaits, karna_chariot
+    import _agent1 as a1
     from mathutils import Vector
-    import _agent1 as A
-    k.render_setup(samples=20, style="painterly", exposure=-0.2)
-    ch, shalya, team, karna, bow = karna_chariot.build(rigged=True, reins_on=True, coat="dun", with_bow=True)
-    k.tag(ch, "chariot")
-    k.tag(shalya.rig, "chariot")
-    for i, n in enumerate(team["rigs"]):
-        horse_gaits.pose(bpy.data.objects[n], "gallop", 0.3, phase=0.07 * i)
-        k.tag(bpy.data.objects[n], "horses")
-    k.tag(karna.rig, "commander")
-    if bow:
-        k.tag(bow.obj, "commander")
-    # sky: umber smoke, sun low behind the chariot slightly right
-    sdir = Vector((-0.2, 1.0, 0.3)).normalized()
-    k.world_sky(zenith=(0.12, 0.07, 0.035), horizon=(0.75, 0.48, 0.2), ground=(0.2, 0.13, 0.07), strength=0.7,
-                sun_dir=sdir, sun_color=(1.0, 0.72, 0.32), sun_glow=10.0, glow_size=0.06)
-    k.sun(azimuth=150, elevation=18, color=(1.0, 0.7, 0.35), strength=6.0)
-    k.light("AREA", (0, -16, 4), color=(0.5, 0.32, 0.18), energy=900, size=10, target=(0, 0, 2))   # dim umber fill
-    k.ground(c1=(0.28, 0.18, 0.09), c2=(0.42, 0.28, 0.14), scale=0.8)
-    # golden dust: wall behind + kicks around the wheels and team
-    dust = k.dust_kick((0, 8, 2.5), (10, 2, 2.5), n=30, color=(0.85, 0.6, 0.3), density=0.5, seed=2)
-    dust += k.dust_kick((0, 3.5, 0.6), (4, 1.5, 0.5), n=14, color=(0.75, 0.52, 0.28), density=0.7, seed=3)
-    dust += k.cloud_blobs((0, 16, 4), (22, 3, 4), 40, r=(1.5, 3.5), color=(0.7, 0.45, 0.2), density=0.3, seed=4, name="dustwall")
-    for o in dust:
-        k.tag(o, "dust")
-    rays = k.light_rays((5, 40, 16), (0, -10, 1), n=12, length=55, spread=10, width=(0.6, 3.0), color=(1, 0.72, 0.35),
-                        strength=0.6, seed=6, name="rays")
-    for o in rays:
+    k.render_setup(samples=20, style="anime", exposure=0.0)
+    sun_dir = Vector((-0.04, 1.0, 0.27)).normalized()
+    k.world_sky(zenith=(0.12, 0.07, 0.03), horizon=(1.0, 0.68, 0.3), ground=(0.2, 0.12, 0.06), strength=1.0,
+                sun_dir=sun_dir, sun_color=(1.0, 0.8, 0.45), sun_glow=18.0, glow_size=0.03)
+    k.sun(azimuth=187, elevation=9, color=(1.0, 0.7, 0.38), strength=5.0)
+    k.ground(c1=(0.22, 0.14, 0.07), c2=(0.38, 0.25, 0.13), scale=0.5)
+    sil = k.silhouette_mat("chariot_sil", (0.03, 0.018, 0.01))
+    S, F = 1.3, -58.0
+    cpos = Vector((0.6, 5.5, 0.0))
+    ch = k.kit("krk_rank_chariot", tuple(cpos), face=F, scale=S, m=sil)
+    team = k.kit("krk_horse_team", tuple(cpos), face=F, scale=S, m=sil)
+    k.tag(ch, "chariot"); k.tag(team, "chariot")
+    # commander standing on the chariot platform, bow held upright, as a pure backlit silhouette
+    from mathutils import Matrix
+    R = Matrix.Rotation(math.radians(F), 3, "Z")
+    hp = cpos + R @ (Vector((0.0, 1.2, 2.4)) * S)   # raised fighting deck behind the rail so he towers over it
+    h = k.hero("karna", tuple(hp), face=F, pose_name="arms_raised", scale=S * 1.16, tag_name="drona", silhouette=sil)
+    bw = k.bow(tuple(hp + R @ Vector((0.75, -0.2, 1.3 * S))), h=2.8, m=sil, rot=(0, 0, 90 + F), name="drona_bow")
+    k.tag(bw, "drona")
+    k.light("AREA", tuple(hp + Vector((0, 4, 3))), color=(1.0, 0.75, 0.4), energy=3000, size=2, target=tuple(hp + Vector((0, 0, 1.5))))
+    cam = Vector((1.2, -2.1, 0.6))
+    # god rays from the sun behind the chariot toward the camera
+    for o in a1.open_rays(k, (0.5, 60, 14), (1, -10, 1.0), n=16, length=46, spread=9, width=(0.5, 2.6), color=(1.0, 0.75, 0.4),
+                          strength=0.6, seed=4):
         k.tag(o, "rays")
-    k.tag(k.motes((0, -4, 2), (8, 6, 3), n=200, r=(0.01, 0.03), color=(1, 0.75, 0.35), strength=8, seed=7), "dust")
-    # foot soldiers in shadow, flanking the near ground, faced toward the chariot, arms raised in awe
-    sil = k.silhouette_mat("shadow_sil", (0.03, 0.02, 0.014))
-    rnd = random.Random(9)
-    for i in range(14):
-        side = -1 if i % 2 == 0 else 1
-        x = side * rnd.uniform(3.6, 8.0)
-        y = -6.5 + rnd.uniform(0, 6)
-        f = A.raised_hands_figure(k, (x, y, 0), sil, face=180 + rnd.uniform(-25, 25), h=rnd.uniform(1.7, 1.85), seed=i,
-                                  name=f"foot{i}")
-        k.tag(f, "soldiers")
-    k.soldier_line(-9, -5, -5.0, 4, kind="krk_kaurava_soldier", m=sil, seed=2, face=170, tag_name="soldiers")
-    k.soldier_line(5, 9, -5.5, 4, kind="krk_kaurava_soldier", m=sil, seed=3, face=190, tag_name="soldiers")
-    k.camera((6.0, -9.5, 0.45), (-0.3, -0.5, 2.9), lens=24, roll=-5)
-    k.post(mist=(10, 50, (0.62, 0.4, 0.18), 0.45), bloom=0.7, bloom_threshold=0.85, kuwahara=5, vignette=0.4,
-           tint=(1.0, 0.75, 0.45, 0.2), contrast=8)
+    # layered dust cards: swirling ochre planes from the wheels up into the light
+    rnd = random.Random(3)
+    for i in range(9):
+        y = 2.5 + i * 2.8
+        w = rnd.uniform(14, 26)
+        z, hh = (rnd.uniform(0.3, 0.8), rnd.uniform(1.2, 2.0)) if y < 9 else (rnd.uniform(4, 7), rnd.uniform(4, 7))
+        f = k.plane(f"dustcard{i}", w, hh, (rnd.uniform(-5, 5), y, z),
+                    k.glow_falloff(f"dust_m{i}", (0.95, 0.66, 0.32), rnd.uniform(0.5, 1.0), 1.6),
+                    rot=(90 + rnd.uniform(-8, 8), rnd.uniform(-12, 12), rnd.uniform(-10, 10)))
+        f.visible_shadow = False
+        k.tag(f, "dust")
+    for i, (x, y, z, sx, sz) in enumerate(((-4, 8.5, 1.0, 6, 1.6), (5, 7.5, 1.0, 5, 1.4), (0.5, 4.5, 0.3, 9, 0.7), (-7, 4, 0.6, 6, 1.6),
+                                           (7, 3.5, 0.6, 6, 1.6))):
+        b = k.sphere(f"dustbank{i}", 1.0, (x, y, z), k.glow_falloff(f"dustbank_m{i}", (0.95, 0.66, 0.32), 0.8, 2.0), seg=24,
+                     scale=(sx, 2.0, sz))
+        b.visible_shadow = False
+        k.tag(b, "dust")
+    # foot soldiers in shadow in the foreground, backs to camera, some with raised hands
+    shade = k.silhouette_mat("soldier_sil", (0.015, 0.01, 0.007))
+    k.soldier_line(-10, -3.5, 2.0, 5, kind="krk_kaurava_soldier", m=shade, seed=2, face=180, jitter=0.6, tag_name="soldiers")
+    k.soldier_line(4.0, 10, 2.4, 5, kind="krk_pandava_archer", m=shade, seed=3, face=180, jitter=0.6, tag_name="soldiers")
+    for i, (x, y) in enumerate([(-2.4, -0.9), (3.0, -0.6), (-4.2, 0.6), (5.0, 0.8), (-0.9, 0.2), (1.6, 1.0)]):
+        k.tag(a1.raised_hands_figure(k, (x, y, 0), shade, face=180 + rnd.uniform(-10, 10), h=rnd.uniform(1.7, 1.85), seed=i,
+                                     name=f"awe{i}"), "soldiers")
+    k.camera(tuple(cam), (0.6, 8.0, 4.0), lens=28, roll=-5)
+    k.post(mist=(14, 50, (0.95, 0.66, 0.32), 0.4), bloom=0.9, bloom_threshold=0.85, posterize=9, ink=0.9, vignette=0.35,
+           saturation=1.1)

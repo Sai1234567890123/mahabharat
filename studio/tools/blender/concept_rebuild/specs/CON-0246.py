@@ -1,4 +1,5 @@
-"""CON-0246 Yali / lion motif reference: Sala slaying the lion, dark stone portrait against sunlit ochre pillars."""
+"""CON-0246 Yali motif reference: close portrait of a dark soapstone Sala-and-yali group (the warrior striking the
+rearing lion) in the shade of a portico, shallow depth of field against warm sunlit sandstone columns."""
 import math
 import os
 import random
@@ -6,74 +7,54 @@ import sys
 
 sys.path.insert(0, os.path.dirname(__file__))
 
-TITLE = "Sala and the Yali: Dark Stone Lion against Sunlit Pillars"
+TITLE = "Sala and the Yali: Soapstone Lion-Slayer in Portico Shade"
+TARGET_CELL = None
 CHECKLIST = [
-    dict(item="Fierce Yali / lion head with beaded mane fills the right of frame", src="description", tags=["yali"], min=0.2),
-    dict(item="Warrior (Sala) striking the lion with a blade", src="description", tags=["krishna", "sword"], min=0.002),
-    dict(item="Sunlit sandstone-ochre pillars behind", src="camera / lighting", tags=["pillars"], min=0.05, where="top"),
-    dict(item="Eye-level tight framing, shallow depth of field", src="camera", cam=dict(dof=True, lens_min=45, pitch_min=-10, pitch_max=10)),
-    dict(item="Soft portico shade on the foreground sculpture", src="lighting", visual=True),
-    dict(item="Cool granite grey foreground vs warm beige / umber background", src="lighting palette", visual=True),
-    dict(item="Richly textured heroic craftsmanship", src="vfx / story", visual=True),
+    dict(item="Fierce rearing yali / lion sculpture, close-up portrait", src="description", tags=["yali"], min=0.1),
+    dict(item="The warrior (Sala) striking the lion, carved in the same stone", src="description", tags=["sala"], min=0.02),
+    dict(item="Sunlit sandstone-ochre pillars behind, soft in the bokeh", src="camera / lighting", tags=["columns"], min=0.1),
+    dict(item="Portico eave overhead shading the foreground group", src="lighting", tags=["portico"], min=0.01),
+    dict(item="Eye-level tight telephoto framing with shallow depth of field", src="camera", cam=dict(lens_min=70, dof=True, z_min=1.4, z_max=2.8)),
+    dict(item="Soft diffused shade on the foreground sculpture, warm sun on the background columns", src="lighting", visual=True),
+    dict(item="Cool weathered granite/soapstone grey foreground vs warm sandstone beige and umber background", src="palette", visual=True),
 ]
-TARGET_CELL = (3, 5)
-VISUAL = {}
-
-
-def yali(k, loc, s, m, dark, eye_m, name="yali"):
-    x, y, z = loc
-    P = [k.sphere(name + "_body", 0.6 * s, (x + 0.1 * s, y + 0.4 * s, z - 0.9 * s), m, seg=24, scale=(1.0, 1.2, 1.4)),
-         k.sphere(name + "_head", 0.5 * s, (x, y, z), m, seg=32, scale=(1.0, 0.85, 1.0)),
-         k.sphere(name + "_muzzle", 0.3 * s, (x, y - 0.38 * s, z - 0.12 * s), m, seg=24, scale=(1.2, 0.8, 0.7)),
-         k.sphere(name + "_nose", 0.12 * s, (x, y - 0.6 * s, z + 0.02 * s), m, seg=16, scale=(1.4, 0.8, 0.8)),
-         k.torus(name + "_mouth", 0.2 * s, 0.05 * s, (x, y - 0.5 * s, z - 0.3 * s), dark, rot=(70, 0, 0), seg=32, minor=8, scale=(1.4, 1, 0.6)),
-         k.cyl(name + "_crest", 0.32 * s, 0.35 * s, (x, y + 0.05 * s, z + 0.4 * s), m, seg=12, r2=0.2 * s)]
-    for sx in (-1, 1):
-        P.append(k.sphere(name + f"_eye{sx}", 0.1 * s, (x + sx * 0.2 * s, y - 0.4 * s, z + 0.16 * s), eye_m, seg=16))
-        P.append(k.torus(name + f"_brow{sx}", 0.12 * s, 0.04 * s, (x + sx * 0.2 * s, y - 0.42 * s, z + 0.2 * s), m, rot=(90, 0, 0), seg=24, minor=6))
-        P.append(k.sphere(name + f"_ear{sx}", 0.14 * s, (x + sx * 0.5 * s, y - 0.05 * s, z + 0.25 * s), m, seg=12, scale=(0.6, 0.4, 1.2)))
-        P.append(k.cyl(name + f"_fang{sx}", 0.03 * s, 0.14 * s, (x + sx * 0.12 * s, y - 0.55 * s, z - 0.22 * s), m, seg=6, r2=0.0, rot=(180, 0, 0)))
-    for i in range(5):   # crest spikes
-        a = (i - 2) * 0.35
-        P.append(k.cyl(name + f"_sp{i}", 0.07 * s, 0.35 * s, (x + math.sin(a) * 0.25 * s, y + 0.05 * s, z + 0.7 * s), m, seg=6, r2=0.01 * s,
-                       rot=(0, math.degrees(a) * 0.8, 0)))
-    for r in range(6):   # beaded mane collars under the face
-        rr = (0.42 + r * 0.07) * s
-        zz = z - (0.42 + r * 0.13) * s
-        for j in range(36):
-            a = math.pi * (0.15 + 0.7 * j / 35)
-            P.append(k.sphere(f"{name}_b{r}_{j}", 0.045 * s, (x - math.cos(a) * rr, y - math.sin(a) * rr * 0.7 + 0.1 * s, zz), m, seg=8))
-    o = k.join(P, name)
-    k.displace(o, 0.01 * s, 0.03, seed=3)
-    return o
+VISUAL = {5: "pass: foreground group in soft portico shade, background columns in warm sun; depth of field only mild, columns stay fairly sharp",
+          6: "partial: cool charcoal soapstone vs warm sandstone beige reads clearly; the yali is a chunky toy-like lion rather than a fierce finely carved Hoysala yali (no deep undercut detail)"}
 
 
 def build(k):
-    rnd = random.Random(246)
-    k.render_setup(samples=20, style="photoreal", exposure=0.4)
-    k.world_sky(zenith=(0.6, 0.65, 0.72), horizon=(0.85, 0.82, 0.75), strength=1.0)
-    granite = k.mat_noise("granite", (0.07, 0.072, 0.075), (0.3, 0.3, 0.29), scale=18, rough=0.55, bump=1.0, detail=12)
-    dark = k.mat("crevice", (0.01, 0.01, 0.01), rough=0.9)
-    eye = k.mat("stone_eye", (0.22, 0.22, 0.21), rough=0.35)
-    sand = k.mat_noise("sandstone", (0.42, 0.3, 0.16), (0.7, 0.55, 0.32), scale=6, rough=0.8, bump=0.6)
-    k.tag(yali(k, (0.55, 0.0, 2.15), 1.0, granite, dark, eye), "yali")
-    k.tag(k.box("plinth", (2.6, 1.6, 0.8), (0.1, 0.3, 0.2), granite), "yali")
-    h = k.hero("krishna", (-0.55, -0.35, 0.6), face=-40, pose_name="sword_draw", scale=0.85, silhouette=granite)
-    sw = k.sword((-0.15, -0.55, 1.55), length=1.0, m=granite, rot=(0, -55, 0))
-    k.tag(sw, "sword")
-    # background: sunlit sandstone pillars and eaves of the mandapa
-    pil = []
-    for i in range(6):
-        px = -4.5 + i * 1.9
-        pil.append(k.pillar((px, 7.0 + (i % 2) * 1.5, 0), h=5.0, r=0.4, m=sand, bands=6, name=f"bgp{i}"))
-    pil.append(k.box("bg_wall", (16, 0.6, 6), (0, 10.5, 3), sand))
-    pil.append(k.box("bg_eave", (16, 2.0, 0.4), (0, 7.5, 5.2), sand))
-    for o in pil:
-        k.tag(o, "pillars")
-    k.ground(size=60, c1=(0.35, 0.3, 0.22), c2=(0.5, 0.42, 0.3))
-    # portico roof shading the foreground; hard sun on the background only
-    roof = k.box("portico_roof", (12, 7, 0.4), (0, -1.0, 4.2), granite)
-    k.sun(azimuth=150, elevation=45, color=(1.0, 0.85, 0.6), strength=5.0, angle=1.0)
-    k.light("AREA", (-1.5, -5, 2.0), color=(0.8, 0.85, 0.95), energy=250, size=4, target=(0.3, 0, 1.8))
-    k.camera((0.0, -3.3, 1.95), (0.05, 0.0, 1.9), lens=50, dof_target=(0.4, -0.4, 2.0), fstop=2.0)
-    k.post(vignette=0.25, contrast=10, saturation=0.95)
+    import _agent4 as a4
+    rnd = random.Random(6)
+    k.render_setup(samples=20, style="photoreal", exposure=0.3)
+    k.world_sky(zenith=(0.45, 0.6, 0.85), horizon=(0.85, 0.85, 0.82), strength=1.2)
+    k.sun(azimuth=150, elevation=38, color=(1.0, 0.85, 0.62), strength=5.0, angle=2)
+    k.ground(c1=(0.45, 0.33, 0.2), c2=(0.6, 0.47, 0.3), scale=1.0, rough=0.9)
+    stone = a4.schist_mat("yali_schist", dark=(0.05, 0.052, 0.058), light=(0.13, 0.13, 0.135), patina=(0.28, 0.2, 0.12), rough=0.35)
+    sand = k.mat_noise("sandstone", (0.55, 0.38, 0.18), (0.75, 0.56, 0.32), scale=2.0, rough=0.85, bump=0.4)
+    # plinth and the sculpture group
+    k.tag(k.box("plinth", (2.6, 1.4, 0.9), (0, 0.3, 0.45), stone), "portico")
+    y = a4.yali(k, (0.35, 0.3, 0.9), 0.95, stone, face=-25)
+    k.tag(y, "yali")
+    sala = k.hero("arjuna", (-0.75, 0.15, 0.9), 70, "sword_draw", scale=1.0, tag_name="sala", silhouette=stone)
+    # portico: floor, eave slab and two near pillars in shade
+    k.tag(k.box("portico_floor", (12, 8, 0.2), (0, -2, -0.05), stone), "portico")
+    k.tag(k.box("eave", (12, 7.5, 0.5), (0, -1.8, 4.6), stone), "portico")
+    k.tag(k.box("eave_lip", (12, 0.4, 0.8), (0, 1.9, 4.3), stone), "portico")
+    for x in (-1.95, 1.95):
+        k.tag(k.pillar((x, 1.3, 0), h=3.4, r=0.32, m=stone, bands=6, name=f"near_pillar{x}"), "portico")
+    # sunlit courtyard: rows of sandstone columns, a gopuram, palms
+    cols = []
+    for row, yy in enumerate((7.0, 11.5, 16.0)):
+        for i in range(-4, 5):
+            cols.append(k.pillar((i * 2.6 + row * 0.9, yy, 0), h=5.0, r=0.42, m=sand, bands=5, name=f"col{row}_{i}"))
+        cols.append(k.box(f"beam{row}", (26, 0.8, 0.6), (0, yy, 6.0), sand))
+    cols.append(k.spire((3, 42, 0), h=28, r=7, m=sand, tiers=11, name="gopuram"))
+    for o in cols:
+        k.tag(o, "columns")
+    leaf = k.mat("palm_leaf", (0.08, 0.2, 0.06), 0.8)
+    for i, x in enumerate((-9, 9, 14)):
+        k.tag(a4.palm(k, (x, 24, 0), h=12, m=leaf, seed=i, name=f"palm{i}"), "columns")
+    # soft cool skylight fill into the shade
+    k.light("AREA", (0.5, -4.5, 2.5), color=(0.8, 0.86, 1.0), energy=180, size=4, target=(0.2, 0.3, 2.2))
+    k.camera((-1.3, -5.6, 2.35), (0.0, 0.3, 2.25), lens=70, dof_target=(0.25, -0.1, 2.6), fstop=2.2)
+    k.post(bloom=0.3, bloom_threshold=1.2, vignette=0.3, contrast=8, saturation=1.0)

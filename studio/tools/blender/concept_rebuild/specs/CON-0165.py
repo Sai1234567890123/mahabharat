@@ -1,102 +1,74 @@
-"""CON-0165 Staging: Arjuna's blazing golden arrow hurtles diagonally across a misty teal river valley and shatters an
-incoming Astra volley. The reel is a split-screen (talking heads between film strips); we stage only the film shot."""
-import math
+"""CON-0165 Agneyastra launch over the misty river valley: Arjuna on a shore rock looses a blazing golden astra that
+streaks diagonally up the canted frame into a colossal aerial starburst over the river (stylized 3D, cool teal-slate
+mist vs white-hot gold)."""
 import pathlib
-import random
 import sys
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
-TITLE = "Golden Arrow Streak Intercepts an Astra Volley over the Misty River"
-TARGET_CELL = (1, 3)   # sheet = film strips between talking-head rows: every 9:16 cell is ~70 % talking head, so all cells score 8-24
+TITLE = "Arjuna's Agneyastra Streaks Across the Misty River Valley"
+TARGET_CELL = None
 CHECKLIST = [
-    dict(item="Blazing white-gold projectile streak hurtling diagonally across frame", src="description / animation", tags=["streak"], min=0.01),
-    dict(item="Arjuna (archer) on the river rocks loosing the shot", src="story_purpose / hero_focus", tags=["arjuna"], min=0.02),
-    dict(item="Impact burst with ember sparks and shockwave haze", src="vfx", tags=["impact", "embers"], min=0.004),
-    dict(item="Incoming Astra volley being intercepted", src="story_purpose", tags=["volley"], min=0.001),
-    dict(item="Misty teal river, slate rocks and jade mountains", src="style atmosphere / palette", tags=["river", "rocks", "mountains"], min=0.02),
-    dict(item="Flying debris and river spray", src="vfx", tags=["debris"], min=0.001),
-    dict(item="Canted low tracking angle, medium-wide", src="camera", cam=dict(z_max=2.0, lens_max=35)),
-    dict(item="Cool teal-slate ambient pierced by a white-hot orange-gold core", src="lighting / palette", visual=True),
+    dict(item="Arjuna at full bow draw on the shore rocks", src="story_purpose / camera_angle", tags=["arjuna"], min=0.01),
+    dict(item="Blazing golden projectile streak hurtling diagonally across frame", src="description / vfx", tags=["astra"], min=0.01),
+    dict(item="Radial starburst energy burst in the sky", src="vfx_elements", tags=["burst"], min=0.02),
+    dict(item="Ember sparks trailing the astra", src="lighting / vfx", tags=["embers"], min=0.0008),
+    dict(item="River valley: teal water and slate rock cliffs/mountains", src="art_style / atmosphere", tags=["river", "mountains"], min=0.05),
+    dict(item="Canted dynamic action framing", src="camera_plan", visual=True),
+    dict(item="Cool teal-slate mist pierced by white-hot gold-amber light", src="lighting / palette", visual=True),
 ]
-VISUAL = {7: "partial: white-hot gold streak and impact burst over a teal-slate misty river with slate rocks; mountains read as low-poly cones, sky a little flat grey-teal"}
-# notes after preview 3 (not re-previewed): halo shrunk 3.0->1.8 and astra volley moved to the camera side of the impact,
-# it was hidden behind the burst (volley 0.000). Arjuna stays small at lower-left (0.004): the side-on track favours the streak.
+VISUAL = {5: "pass: -11 deg roll, astra streak climbs diagonally lower-left to upper-right into the burst",
+          6: "partial: teal-slate mist valley vs white-hot gold streak/starburst and ember rain read; hills are smooth domes rather than jagged slate cliffs, river spray reads as a glowing curtain"}
+CAM = (-0.5, -12.0, 1.3)
 
 
 def build(k):
     import bpy
     import moves
+    import _agent3
     from bows import Bow
-    from mathutils import Vector
-    rnd = random.Random(7)
-    k.render_setup(samples=20, style="3d", exposure=0.0)
-    k.world_sky(zenith=(0.06, 0.12, 0.15), horizon=(0.22, 0.32, 0.34), ground=(0.1, 0.15, 0.16), strength=1.0)
-    k.sun(30, 35, color=(0.75, 0.85, 0.9), strength=1.2)
-    river = k.plane("river", 400, 400, (0, 0, 0),
-                    k.mat_noise("river_m", (0.05, 0.13, 0.14), (0.35, 0.5, 0.5), scale=0.6, rough=0.15, bump=0.6))
+    k.render_setup(samples=20, style="3d", exposure=-0.6)
+    k.world_sky(zenith=(0.12, 0.2, 0.24), horizon=(0.42, 0.55, 0.56), ground=(0.2, 0.28, 0.3), strength=1.0)
+    k.sun(azimuth=-30, elevation=35, color=(0.75, 0.88, 0.95), strength=1.6, angle=8)    # overcast
+    river = k.plane("river", 400, 400, (0, 0, 0), k.mat_noise("river_m", (0.02, 0.12, 0.13), (0.07, 0.25, 0.25), scale=1.2,
+                                                             rough=0.12, bump=0.35, detail=4))
     k.tag(river, "river")
-    slate = k.mat_noise("slate", (0.06, 0.07, 0.08), (0.25, 0.28, 0.3), scale=3, rough=0.8, bump=0.8)
-    rocks = []
-    for i, (p, r) in enumerate([((-2.6, -3.2, -0.3), 1.4), ((-0.8, -2.0, -0.5), 1.0), ((-4.5, -1.5, -0.4), 1.2), ((-2, -6, -0.4), 1.3),
-                                ((6, 12, -1), 3.5), ((14, 20, -1.5), 5), ((-9, 15, -1), 4)]):
-        o = k.sphere(f"rock{i}", r, p, slate, seg=16, scale=(1.3, 1.0, 0.8))
-        k.displace(o, r * 0.25, 1.0, i)
-        rocks.append(o); k.tag(o, "rocks")
-    jade = k.mat_noise("jade", (0.06, 0.16, 0.12), (0.18, 0.3, 0.24), scale=2, rough=0.9, bump=0.5)
-    mts = [k.mountains((10, 110, 0), 260, 70, depth=20, m=jade, seed=3),
-           k.mountains((-60, 150, 0), 160, 60, depth=10, m=jade, seed=8, name="mts2")]
-    for o in mts:
+    slate = k.mat_noise("slate", (0.1, 0.12, 0.13), (0.26, 0.3, 0.31), scale=2.5, rough=0.8, bump=0.5)
+    far = k.mat_noise("far_slate", (0.2, 0.28, 0.3), (0.32, 0.4, 0.42), scale=1.5, rough=0.9, bump=0.3)
+    M = (_agent3.rocks(k, (0, 150, -12), (160, 15), 9, r=(30, 50), m=far, seed=2, name="mountains_far", flat=1.3)
+         + _agent3.rocks(k, (-55, 75, -8), (25, 20), 4, r=(18, 30), m=slate, seed=5, name="mountains_l", flat=1.0)
+         + _agent3.rocks(k, (70, 80, -8), (25, 20), 4, r=(18, 30), m=slate, seed=7, name="mountains_r", flat=1.0))
+    for o in M:
         k.tag(o, "mountains")
-    # Arjuna standing on the near rock, bow drawn toward upper-right distance
+    for o in _agent3.rocks(k, (-2.6, -4.8, 0), (2.2, 1.3), 8, r=(0.6, 1.4), m=slate, seed=3, name="shore"):
+        k.tag(o, "mountains")
+    # Arjuna on the shore rock, drawing toward +X/+Y (his left) where the astra climbs
     f = bpy.context.scene.frame_current
-    h = k.hero("arjuna", (-2.6, -3.2, 0.55), 40, "stand")
-    h.reset(); moves.bow_draw(h, 1.6); h.key_all(f)
-    bow = Bow.gandiva(); bow.attach(h); sp = moves.bow_string_point(h); bow.draw_to(sp, f)
-    import _agent3; _agent3.no_hero_subsurf()
-    grip = bow.grip_world()
-    d = (grip - sp).normalized()
-    d = Vector((d.x, d.y, 0.2)).normalized()
-    # golden streak: white-hot core ribbon + wider orange glow
-    p0 = grip + d * 0.6
-    hit = grip + d * 17
-    core = k.emission("core", (1.0, 0.95, 0.8), 60)
-    glow = k.glow_falloff("streak_glow", (1.0, 0.55, 0.12), 25, 1.0)
-    pts = [p0.lerp(hit, t) for t in (0, 0.3, 0.7, 1.0)]
-    s1 = k.ribbon("streak_core", pts, [0.0, 0.05, 0.1, 0.16], core, up=(0, 0, 1))
-    s2 = k.ribbon("streak_glow", pts, [0.0, 0.3, 0.6, 1.0], glow, up=(0, 0, 1))
-    s3 = k.ribbon("streak_glow_v", pts, [0.0, 0.3, 0.6, 1.0], glow, up=(d.y, -d.x, 0))
-    for o in (s1, s2, s3):
-        o.visible_shadow = False; k.tag(o, "streak")
-    # impact: halo burst, shock rings, light
-    n = Vector((d.y, -d.x, 0)).normalized()
-    if n.y > 0:
-        n = -n
-    mid = p0.lerp(hit, 0.45)
-    cam = Vector((mid.x + n.x * 9.5, mid.y + n.y * 9.5, 1.0))
-    hb = k.halo(hit, 1.8, color=(1.0, 0.65, 0.2), strength=14, face_to=cam, rays=16, name="impact")
-    k.tag(hb, "impact")
-    sr = k.shock_rings(hit, [2.5, 4.5], color=(1.0, 0.6, 0.25), strength=8, thick=0.08, squash=0.5)
-    for o in (sr if isinstance(sr, (list, tuple)) else [sr]):
-        k.tag(o, "impact")
-    k.light("POINT", hit, color=(1.0, 0.55, 0.2), energy=25000, size=2)
-    k.light("POINT", p0.lerp(hit, 0.3), color=(1.0, 0.7, 0.35), energy=4000, size=1)
-    # incoming dark astra volley converging on the impact point
-    shaft = k.mat("astra", (0.03, 0.04, 0.05), 0.5)
-    tip = k.emission("astra_tip", (0.4, 0.8, 1.0), 15)
-    for i in range(9):
-        o0 = hit + d * rnd.uniform(4, 7) + n * rnd.uniform(1, 4) + Vector((0, 0, rnd.uniform(-1, 3)))
-        o1 = o0.lerp(hit, rnd.uniform(0.3, 0.6))
-        a = k.arrow(o0, o1, r=0.2, m=shaft, head_m=tip, name=f"astra{i}")
-        k.tag(a, "volley")
-    # embers, debris, spray
-    em = k.motes(hit, (6, 6, 5), n=400, r=(0.03, 0.09), color=(1.0, 0.55, 0.15), strength=30, seed=2, name="embers")
-    em2 = k.motes(p0.lerp(hit, 0.5), (10, 8, 2), n=200, r=(0.02, 0.05), color=(1.0, 0.7, 0.3), strength=20, seed=4, name="trail_embers")
-    k.tag(em, "embers"); k.tag(em2, "embers")
-    deb = []
-    for i in range(30):
-        c = hit + Vector((rnd.uniform(-6, 6), rnd.uniform(-6, 6), rnd.uniform(-4, 4)))
-        deb.append(k.box(f"deb{i}", (rnd.uniform(0.1, 0.5),) * 3, c, slate, rot=(rnd.uniform(0, 90),) * 3))
-    spray = k.motes((-1.5, -1.0, 0.3), (2.5, 2.0, 0.5), n=250, r=(0.01, 0.04), color=(0.8, 0.9, 0.92), strength=2, seed=6, name="spray")
-    for o in deb + [spray]:
-        k.tag(o, "debris")
-    k.camera(cam, (mid.x, mid.y, mid.z - 0.3), lens=18, roll=-10)
-    k.post(mist=(25, 150, (0.3, 0.42, 0.44), 0.45), bloom=0.9, bloom_threshold=0.9, vignette=0.3, contrast=12, saturation=1.1)
+    ar = k.hero("arjuna", (-2.2, -5.5, 0.8), face=20, pose_name="stand")
+    ar.reset(); moves.bow_draw(ar, 1.6); ar.key_all(f)
+    bow = Bow.gandiva(); bow.attach(ar); bow.draw_to(moves.bow_string_point(ar), f)
+    k.tag(bow.obj, "arjuna")
+    _agent3.no_hero_subsurf()
+    # the astra: white-hot head with a gold streak from the bow up into the burst
+    B = (17.0, 55.0, 21.0)
+    pts = [(-1.5, -5.2, 2.3), (1.0, 1.0, 4.4), (4.5, 10.0, 7.4), (9.0, 22.0, 11.6), (14.0, 40.0, 16.8)]
+    A = [_agent3.streak(k, "astra_core", pts, [0.03, 0.15, 0.3, 0.45, 0.5], k.emission("astra_core_m", (1.0, 0.85, 0.55), 30), CAM),
+         _agent3.streak(k, "astra_glow", pts, [0.1, 0.6, 1.3, 2.0, 2.4], k.glow_falloff("astra_glow_m", (1.0, 0.55, 0.12), 10, 1.4), CAM),
+         k.sphere("astra_head", 0.5, pts[-1], k.emission("astra_head_m", (1.0, 0.95, 0.8), 60), seg=16)]
+    for o in A:
+        k.tag(o, "astra")
+    # colossal aerial starburst dome over the river + shock rings + golden sparks raining
+    bu = [k.halo(B, 8.0, color=(1.0, 0.7, 0.25), strength=14, face_to=CAM, rings=2, rays=16, name="burst_halo"),
+          k.sphere("burst_dome", 4.0, B, k.glow_falloff("burst_dome_m", (1.0, 0.8, 0.4), 12, 1.6), seg=24)]
+    bu += k.shock_rings((B[0], B[1], 0.1), (12, 19), color=(1.0, 0.7, 0.3), strength=8, thick=0.3, name="burst_shock")
+    for o in bu:
+        k.tag(o, "burst")
+    k.light("POINT", B, color=(1.0, 0.65, 0.25), energy=4.0e5, size=4)
+    k.light("POINT", pts[2], color=(1.0, 0.7, 0.3), energy=3000, size=1)
+    em = [k.motes((6, 18, 10), (8, 18, 5), n=260, r=(0.03, 0.09), color=(1.0, 0.55, 0.12), strength=25, seed=2, name="embers_trail"),
+          k.motes((B[0], B[1], 8), (14, 8, 8), n=300, r=(0.06, 0.15), color=(1.0, 0.75, 0.3), strength=30, seed=6, name="embers_rain")]
+    for o in em:
+        k.tag(o, "embers")
+    spray = k.motes((B[0], B[1] - 4, 1.0), (12, 4, 1.2), n=500, r=(0.05, 0.14), color=(0.85, 0.95, 0.95), strength=3, seed=9,
+                    name="spray")
+    k.tag(spray, "river")
+    k.camera(CAM, (1.5, 8.0, 4.8), lens=28, roll=-11)
+    k.post(mist=(15, 160, (0.3, 0.42, 0.45), 0.55), bloom=0.9, bloom_threshold=0.9, vignette=0.3, saturation=1.1, contrast=10)

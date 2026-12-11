@@ -1,4 +1,5 @@
-"""CON-0245 Lighting & scale reference: glowworm Patala cave, tiny silhouette in a warm torch alcove above a silky stream."""
+"""CON-0245 Patala / Naga-loka cavern: tiny silhouette on a central rock ledge under a soaring glowworm vault,
+one warm amber torch alcove behind him, silky teal stream, low river-level camera looking up."""
 import math
 import os
 import random
@@ -6,98 +7,88 @@ import sys
 
 sys.path.insert(0, os.path.dirname(__file__))
 
-TITLE = "Patala Cave: Glowworm Vault and the Lone Torchlit Figure"
+TITLE = "Glowworm Vault of Patala: Tiny Silhouette on the Ledge"
+TARGET_CELL = None
 CHECKLIST = [
-    dict(item="Soaring cavern vault of wet dark rock fills the frame", src="description / camera", tags=["cave"], min=0.4),
-    dict(item="Dense cyan glowworm pinpoints overhead", src="lighting", tags=["glowworms"], min=0.05, where="top"),
-    dict(item="Tiny silhouetted figure centred on a rocky ledge", src="description", tags=["arjuna"], min=0.0003, where="center"),
-    dict(item="Warm amber torchlight alcove behind the figure", src="lighting", tags=["alcove"], min=0.005),
-    dict(item="Silky long-exposure stream in the foreground", src="camera / vfx", tags=["stream"], min=0.04, where="bottom"),
-    dict(item="Low river-level wide lens looking up the stream", src="camera", cam=dict(lens_max=28, z_max=1.5, pitch_min=0)),
-    dict(item="Abyssal black, electric cyan, misty teal, pinpoint amber palette", src="lighting palette", visual=True),
-    dict(item="Hushed, otherworldly scale (figure tiny against the vault)", src="story / vfx", visual=True),
+    dict(item="Tiny silhouetted human figure centred on a rocky ledge for colossal scale", src="description", tags=["figure"], min=0.0004, where="center"),
+    dict(item="Soaring cavern vault of wet dark rock", src="description / camera", tags=["cave"], min=0.3),
+    dict(item="Dense electric-cyan glowworm bioluminescence overhead", src="lighting", tags=["glowworms"], min=0.003, where="upper_half"),
+    dict(item="Subterranean stream with silky long-exposure teal water", src="camera / style", tags=["river"], min=0.05),
+    dict(item="Single warm amber torch alcove behind the silhouette", src="lighting", tags=["torch"], min=0.0005),
+    dict(item="Rocky ledge the figure stands on", src="description", tags=["ledge"], min=0.01),
+    dict(item="Low river-level extreme-wide perspective looking up into the vault", src="camera", cam=dict(z_max=1.5, pitch_min=4, lens_max=28)),
+    dict(item="Near-total darkness lit by cool cyan pinpoints, violet bounce and one warm amber core", src="lighting / palette", visual=True),
 ]
-TARGET_CELL = (7, 4)
-VISUAL = {6: "pass: abyssal black rock, electric-cyan glowworm vault, teal misty water, amber alcove core (alcove glow larger than a pinpoint)",
-          7: "pass: tiny silhouette in a torchlit alcove under a vast glowworm vault; vault reads closer than colossal"}
-
-
-def glow_rock(name, rock=(0.01, 0.014, 0.02), glow=(0.1, 0.85, 1.0), strength=40.0, scale=40.0, size=0.12):
-    """wet dark rock speckled with emissive glowworm dots (voronoi F1)"""
-    import bpy
-    m = bpy.data.materials.new(name)
-    nt = m.node_tree
-    bs = nt.nodes["Principled BSDF"]
-    bs.inputs["Base Color"].default_value = (*rock, 1)
-    bs.inputs["Roughness"].default_value = 0.25
-    tc = nt.nodes.new("ShaderNodeTexCoord")
-    vo = nt.nodes.new("ShaderNodeTexVoronoi"); vo.inputs["Scale"].default_value = scale
-    nt.links.new(tc.outputs["Object"], vo.inputs["Vector"])
-    nz = nt.nodes.new("ShaderNodeTexNoise"); nz.inputs["Scale"].default_value = 0.4; nz.inputs["Detail"].default_value = 4
-    nt.links.new(tc.outputs["Object"], nz.inputs["Vector"])
-    mr = nt.nodes.new("ShaderNodeMapRange"); mr.inputs["From Min"].default_value = size; mr.inputs["From Max"].default_value = 0.0
-    nt.links.new(vo.outputs["Distance"], mr.inputs["Value"])
-    cl = nt.nodes.new("ShaderNodeMapRange"); cl.inputs["From Min"].default_value = 0.35; cl.inputs["From Max"].default_value = 0.55
-    nt.links.new(nz.outputs["Fac"], cl.inputs["Value"])
-    mul = nt.nodes.new("ShaderNodeMath"); mul.operation = "MULTIPLY"
-    nt.links.new(mr.outputs["Result"], mul.inputs[0]); nt.links.new(cl.outputs["Result"], mul.inputs[1])
-    st = nt.nodes.new("ShaderNodeMath"); st.operation = "MULTIPLY"; st.inputs[1].default_value = strength
-    nt.links.new(mul.outputs[0], st.inputs[0])
-    bs.inputs["Emission Color"].default_value = (*glow, 1)
-    nt.links.new(st.outputs[0], bs.inputs["Emission Strength"])
-    bp = nt.nodes.new("ShaderNodeBump"); bp.inputs["Strength"].default_value = 0.6
-    nt.links.new(nz.outputs["Fac"], bp.inputs["Height"]); nt.links.new(bp.outputs["Normal"], bs.inputs["Normal"])
-    return m
+VISUAL = {7: "partial: near-black cavern with a dense cyan glowworm vault and one amber torch alcove; violet bounce barely reads, the silhouette is small and partly lost against the alcove glow"}
 
 
 def build(k):
-    rnd = random.Random(245)
-    k.render_setup(samples=20, style="photoreal", exposure=0.5)
-    k.world_sky(zenith=(0.0, 0.005, 0.01), horizon=(0.0, 0.01, 0.015), strength=0.1)
-    vault_m = glow_rock("glowworm_rock")
-    dark = k.mat_noise("wet_rock", (0.004, 0.006, 0.009), (0.03, 0.04, 0.05), scale=2, rough=0.2, bump=1.0)
-    # cavern shell (seen from inside) and hanging rock masses
-    shell = k.sphere("vault", 1.0, (0, 6, 2), vault_m, seg=64, scale=(16, 30, 11))
-    k.displace(shell, strength=0.12, size=0.12, seed=1)   # local units: shell is scaled ~16-30x
-    k.tag(shell, "glowworms")
-    gw = []
+    import _agent4 as a4
+    rnd = random.Random(11)
+    k.render_setup(samples=20, style="photoreal", exposure=0.0)
+    k.world_sky(zenith=(0.0, 0.003, 0.006), horizon=(0.0, 0.004, 0.006), strength=0.2)
+    rock = k.mat_noise("wet_rock", (0.006, 0.008, 0.01), (0.035, 0.04, 0.045), scale=1.2, rough=0.25, bump=0.8)
+    C, R = (0, 34, -4), (34, 46, 30)
+    vault = k.sphere("vault", 1.0, C, rock, seg=64, scale=R)
+    from mathutils import Matrix
+    vault.data.transform(Matrix.Diagonal((*R, 1.0)))     # bake the scale so displacement stays in metres
+    vault.scale = (1, 1, 1)
+    k.displace(vault, strength=3.5, size=5.0, seed=3)
+    k.tag(vault, "cave")
+    # flanking buttresses / stalactite masses that funnel the eye to the ledge
+    walls = []
     for i in range(14):
-        a = rnd.uniform(-1, 1)
-        o = k.sphere(f"mass{i}", rnd.uniform(1.5, 3.5), (a * 9, rnd.uniform(-2, 14), rnd.uniform(9, 12)), vault_m, seg=24,
-                     scale=(rnd.uniform(1, 1.8), rnd.uniform(0.8, 1.4), rnd.uniform(0.6, 1.2)))
-        k.displace(o, strength=0.8, size=0.8, seed=i)
-        gw.append(o)
-    # side walls + ledge
-    for sx in (-1, 1):
-        for j in range(5):
-            o = k.sphere(f"wall{sx}{j}", rnd.uniform(2.5, 4), (sx * rnd.uniform(6.5, 9), -4 + j * 4, rnd.uniform(1, 4)), vault_m, seg=24,
-                         scale=(1, 1.3, 1.4))
-            k.displace(o, strength=0.9, size=1.0, seed=10 + j)
-            k.tag(o, "cave")
-    ledge = k.box("ledge", (5, 3, 1.4), (0.6, 6.5, 0.4), dark)
-    k.displace(ledge, strength=0.4, size=0.6, seed=3)
-    k.tag(ledge, "cave")
-    # warm torch alcove: recess glow + amber light, tiny silhouette in front
-    al = k.sphere("alcove", 1.0, (0.6, 7.6, 2.3), k.glow_falloff("alcove_m", (1.0, 0.55, 0.2), 10.0, 1.2), seg=32, scale=(1.8, 0.3, 2.2))
-    al.visible_shadow = False
-    k.tag(al, "alcove")
-    k.light("POINT", (0.6, 7.1, 1.6), color=(1.0, 0.55, 0.2), energy=250, size=0.15)
-    k.tag(k.sphere("torch", 0.06, (0.95, 7.0, 1.95), k.emission("torch_m", (1.0, 0.6, 0.2), 60)), "alcove")
-    k.hero("arjuna", (0.45, 6.6, 1.1), face=0, pose_name="stand", scale=1.0, silhouette=k.silhouette_mat())
-    # silky stream: glossy teal sheet with soft cyan emission, threading down past rocks toward the camera
-    water = k.mat_noise("silky_water", (0.02, 0.08, 0.1), (0.3, 0.55, 0.65), scale=3, rough=0.08, bump=0.05)
-    st = k.plane("stream", 7, 20, (0, -3, -0.15), water)
-    k.tag(st, "stream")
-    for i in range(9):
-        r = k.sphere(f"boulder{i}", rnd.uniform(0.4, 1.1), (rnd.choice((-1, 1)) * rnd.uniform(2.2, 3.5), rnd.uniform(-10, 4), 0.0), dark,
-                     seg=20, scale=(1.3, 1, 0.6))
-        k.displace(r, strength=0.3, size=0.4, seed=20 + i)
-        k.tag(r, "cave")
-    gw.append(k.motes((0, 6, 9), (10, 10, 1.0), n=700, r=(0.03, 0.07), color=(0.15, 0.9, 1.0), strength=30, seed=5, name="motes"))
-    for o in gw:
-        k.tag(o, "glowworms")
-    k.light("AREA", (0, 4, 9), color=(0.2, 0.7, 1.0), energy=600, size=14, target=(0, 4, 0))
-    k.camera((0.3, -8, 1.1), (0.4, 6, 3.2), lens=24)
-    k.post(mist=(5, 25, (0.05, 0.25, 0.32), 0.25), bloom=0.7, vignette=0.35, contrast=10, saturation=1.15)
-
-
+        sx = -1 if i % 2 else 1
+        y = 8 + i * 4.0
+        walls.append(k.sphere(f"bank{i}", rnd.uniform(3, 5), (sx * rnd.uniform(13, 18), y, rnd.uniform(-1, 2)), rock, seg=24,
+                              scale=(1.0, 1.4, rnd.uniform(1.2, 2.0))))
+    for i in range(16):
+        x, y = rnd.choice((-1, 1)) * rnd.uniform(7, 20), rnd.uniform(14, 60)
+        walls.append(k.cyl(f"stal{i}", rnd.uniform(0.5, 1.6), rnd.uniform(4, 10), (x, y, 26), rock, seg=8, r2=0.05,
+                           rot=(180, 0, 0)))
+    for o in walls:
+        k.displace(o, strength=1.2, size=2.0, seed=len(o.name))
+        k.tag(o, "cave")
+    # stream: glassy teal water with silky streaks
+    water = k.mat("stream", (0.01, 0.06, 0.07), rough=0.04, spec=0.8)
+    k.tag(k.plane("river", 40, 80, (0, 30, 0), water), "river")
+    for i in range(30):
+        x = rnd.uniform(-5, 5)
+        y0 = rnd.uniform(0, 40)
+        st = k.ribbon(f"silk{i}", [(x, y0, 0.03), (x + rnd.uniform(-0.6, 0.6), y0 + 6, 0.03), (x + rnd.uniform(-1, 1), y0 + 12, 0.03)],
+                      [rnd.uniform(0.05, 0.3)] * 3, k.emission(f"silk_m{i}", (0.3, 0.85, 0.9), 0.25))
+        k.tag(st, "river")
+    # central rock ledge rising out of the stream
+    ledge = k.join([k.sphere("ledge_a", 3.2, (0, 36, 1.0), rock, seg=32, scale=(1.3, 1.0, 1.1)),
+                    k.box("ledge_top", (3.6, 3.0, 1.2), (0, 36, 4.3), rock),
+                    k.sphere("ledge_b", 2.2, (2.5, 37, 0.3), rock, seg=24)], "ledge")
+    k.displace(ledge, strength=0.4, size=0.9, seed=5)
+    k.tag(ledge, "ledge")
+    # tiny silhouette on the ledge (kit soldier as a black cut-out, 1.8 m)
+    fig = k.kit("krk_pandava_archer", (0, 34.9, 5.15), face=0, scale=1.15, m=k.silhouette_mat("fig_sil", (0.003, 0.003, 0.004)))
+    k.tag(fig, "figure")
+    # torch alcove in the rock wall right behind him
+    alc = k.sphere("alcove", 2.0, (0, 41.5, 5.5), k.mat("alcove_m", (0.25, 0.1, 0.03), rough=0.7), seg=24, scale=(1.0, 0.4, 1.3))
+    flame = k.sphere("torch_flame", 0.18, (0, 40.9, 5.6), k.emission("flame", (1.0, 0.55, 0.15), 60), scale=(0.8, 0.8, 1.6))
+    halo = k.sphere("torch_glow", 1.6, (0, 41.0, 5.6), k.glow_falloff("torch_glow_m", (1.0, 0.5, 0.12), 4.0, 2.2), seg=24)
+    halo.visible_shadow = False
+    for o in (alc, flame, halo):
+        k.tag(o, "torch")
+    k.light("POINT", (0, 40.6, 5.6), color=(1.0, 0.5, 0.15), energy=900, size=0.3)
+    # glowworm vault: thousands of cyan pinpoints on the ceiling, some violet/emerald
+    pts = a4.dome_points(C, R, 4500, zmin=0.2, ymin=-0.6, inset=0.93, seed=2)
+    k.tag(a4.point_glows(k, pts, r=(0.04, 0.1), color=(0.05, 0.85, 1.0), strength=5, seed=1, name="glowworms"), "glowworms")
+    pts2 = a4.dome_points(C, R, 900, zmin=0.15, ymin=-0.4, inset=0.92, seed=7)
+    k.tag(a4.point_glows(k, pts2, r=(0.04, 0.1), color=(0.2, 1.0, 0.6), strength=4, seed=3, name="glowworms_em"), "glowworms")
+    # dangling glowworm threads near the camera
+    thr = []
+    for i in range(60):
+        x, y = rnd.uniform(-12, 12), rnd.uniform(6, 30)
+        z1 = 24 - abs(x) * 0.6
+        thr.append((x, y, z1 - rnd.uniform(0.5, 3)))
+    k.tag(a4.point_glows(k, thr, r=(0.06, 0.12), color=(0.1, 0.9, 1.0), strength=12, seed=4, name="glowworm_drops"), "glowworms")
+    # cool cyan bounce from the vault and soft violet fill
+    k.light("AREA", (0, 30, 22), color=(0.2, 0.8, 1.0), energy=90, size=30, target=(0, 30, 0))
+    k.light("AREA", (-10, 10, 6), color=(0.5, 0.35, 1.0), energy=150, size=10, target=(0, 36, 3))
+    k.camera((0.3, 11.0, 0.7), (0, 36, 7.5), lens=24, dof_target=(0, 36, 5), fstop=11)
+    k.post(mist=(20, 60, (0.02, 0.08, 0.11), 0.25), bloom=0.45, bloom_threshold=1.2, vignette=0.35, contrast=8, saturation=1.1)

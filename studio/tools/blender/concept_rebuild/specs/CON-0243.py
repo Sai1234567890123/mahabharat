@@ -1,4 +1,5 @@
-"""CON-0243 Colour-script / production-design manifesto: maximalist painted palace wall (Hastinapur sabha)."""
+"""CON-0243 Maximalist living heritage: Krishna in a Hastinapura sabha corridor whose every surface is painted:
+Ajanta-style fresco walls, figural friezes, banded pillars, patterned drapes, gulal powder in warm daylight."""
 import math
 import os
 import random
@@ -6,95 +7,107 @@ import sys
 
 sys.path.insert(0, os.path.dirname(__file__))
 
-TITLE = "Maximalist Painted Palace Wall: Miniature Murals and Patterned Drapes"
+TITLE = "Maximalist Painted Sabha: Murals, Drapes and Jewelled Krishna"
+TARGET_CELL = None
 CHECKLIST = [
-    dict(item="Framed Ajanta / Pahari style mural panels crowd the wall", src="description / story", tags=["murals"], min=0.12),
-    dict(item="Deep maroon painted palace wall behind the hang", src="style palette", tags=["wall"], min=0.15),
-    dict(item="Patterned jewel-toned drapes framing the wall", src="story", tags=["drapes"], min=0.01),
-    dict(item="Brass lamp / layered ornament practicals", src="story / lighting", tags=["lamps"], min=0.003),
-    dict(item="Eye-level macro mural crop, flat to the wall", src="style camera", cam=dict(pitch_min=-8, pitch_max=8, lens_min=35)),
-    dict(item="Warm natural daylight with soft fresco bounce", src="lighting", visual=True),
-    dict(item="Ochre, vermilion, malachite, maroon, turmeric gold palette", src="lighting / style palette", visual=True),
-    dict(item="Dense, celebratory maximalist abundance (never minimal)", src="vfx / story", visual=True),
+    dict(item="Painted palace wall covered in Ajanta-style fresco panels and figural friezes", src="description / story", tags=["murals"], min=0.25),
+    dict(item="Patterned drapes and swags hanging between the pillars", src="story (patterned drapes)", tags=["drapes"], min=0.04),
+    dict(item="Polychrome painted pillars of the palace (hastinapur_palace_kit)", src="assets / style", tags=["pillars"], min=0.03),
+    dict(item="Krishna with layered jewelry in the bustling sabha", src="story / hero focus", tags=["krishna"], min=0.02),
+    dict(item="Crimson gulal powder and warm floating sparks in the air", src="style vfx", tags=["gulal"], min=0.002),
+    dict(item="Eye-level wide cultural frame", src="camera / style camera_angle", cam=dict(z_min=1.2, z_max=2.2)),
+    dict(item="Natural warm daylight with fresco ambient bounce across richly pigmented surfaces", src="lighting", visual=True),
+    dict(item="Ochre, terracotta vermilion, malachite, umber, maroon, turmeric gold, peacock cyan palette", src="palette", visual=True),
 ]
-TARGET_CELL = (3, 6)
-VISUAL = {5: "partial: warm key and a brass diya glow, but frame is dim; daylight reads more like lamplight",
-          6: "partial: maroon wall, ochre/malachite/cerulean paint and grey-gilt frames; vermilion and turmeric gold weak",
-          7: "partial: macro crop of a salon hang (matches the reel's gallery beat) but the miniatures are flat blobs, not dense painted scenes"}
+VISUAL = {6: "pass: warm side daylight and bounce, every surface pigmented and evenly lit; no hard sun pools, lamps add small warm accents",
+          7: "partial: ochre, vermilion, malachite, maroon, gold, peacock all present but saturated and toy-bright; wall pigment patches read more like mosaic/stained glass than soft weathered fresco"}
 
-PAL = [(0.55, 0.32, 0.06), (0.6, 0.1, 0.04), (0.08, 0.3, 0.16), (0.7, 0.5, 0.12), (0.06, 0.25, 0.32), (0.75, 0.62, 0.42)]
-
-
-def mural(k, name, w, h, loc, rnd):
-    """painted miniature: noisy ground + bands + a few flat figure blobs, inside a carved grey-gilt frame"""
-    x, y, z = loc
-    c1, c2 = rnd.sample(PAL, 2)
-    P = [k.box(name + "_bg", (w, 0.04, h), (x, y, z), k.mat_noise(name + "_paint", c1, c2, scale=rnd.uniform(6, 14), rough=0.8, bump=0.1, detail=12))]
-    for i in range(rnd.randint(3, 6)):
-        c = rnd.choice(PAL)
-        fx = x + rnd.uniform(-0.35, 0.35) * w
-        fz = z + rnd.uniform(-0.35, 0.3) * h
-        fm_ = k.mat(f"{name}_fm{i}", c, rough=0.7)
-        bh = h * rnd.uniform(0.12, 0.2)
-        P.append(k.sphere(f"{name}_fig{i}", 1.0, (fx, y - 0.03, fz), fm_, seg=12, scale=(w * rnd.uniform(0.05, 0.09), 0.01, bh)))
-        P.append(k.sphere(f"{name}_hd{i}", w * 0.035, (fx, y - 0.035, fz + bh * 1.1), k.mat("skin_paint", (0.45, 0.25, 0.12), rough=0.7), seg=10,
-                          scale=(1, 0.2, 1.2)))
-    if rnd.random() < 0.5:   # cusped arch window inside the miniature
-        P.append(k.arch((x - w * 0.35, y - 0.04, z + h * 0.15), (x + w * 0.35, y - 0.04, z + h * 0.15), h * 0.2, 0.04,
-                        m=k.mat(name + "_am", (0.85, 0.75, 0.55), rough=0.6), name=name + "_arch", pointed=0.5))
-    murals = k.join(P, name)
-    fm = k.mat_noise(name + "_frame", (0.1, 0.09, 0.07), (0.3, 0.26, 0.18), scale=30, rough=0.6, metal=0.2, bump=0.8)
-    t = 0.16
-    F = [k.box(name + "_ft", (w + 2 * t, 0.12, t), (x, y + 0.02, z + h / 2 + t / 2), fm),
-         k.box(name + "_fb", (w + 2 * t, 0.12, t), (x, y + 0.02, z - h / 2 - t / 2), fm),
-         k.box(name + "_fl", (t, 0.12, h), (x - w / 2 - t / 2, y + 0.02, z), fm),
-         k.box(name + "_fr", (t, 0.12, h), (x + w / 2 + t / 2, y + 0.02, z), fm)]
-    return murals, k.join(F, name + "_frm")
+OCHRE = (0.62, 0.38, 0.08)
+VERM = (0.62, 0.08, 0.03)
+MALA = (0.05, 0.32, 0.2)
+UMBER = (0.2, 0.11, 0.05)
+LIME = (0.5, 0.47, 0.42)
+CREAM = (0.78, 0.68, 0.5)
+MAROON = (0.22, 0.02, 0.025)
+GOLD = (0.85, 0.55, 0.12)
+PEACOCK = (0.02, 0.35, 0.42)
 
 
 def build(k):
-    rnd = random.Random(43)
-    k.render_setup(samples=20, style="photoreal", exposure=0.0)
-    k.world_sky(zenith=(0.3, 0.2, 0.15), horizon=(0.4, 0.3, 0.2), strength=0.2)
-    wall = k.box("wall", (16, 0.3, 9), (0, 0.2, 3.5), k.mat_noise("maroon_lime", (0.2, 0.012, 0.02), (0.28, 0.02, 0.03), scale=3, rough=0.9, bump=0.15))
-    k.tag(wall, "wall")
-    dado = k.box("dado", (16, 0.4, 0.8), (0, 0.0, -0.6), k.mat_noise("dado", (0.3, 0.2, 0.1), (0.5, 0.36, 0.16), scale=12, rough=0.6, bump=0.6))
-    k.tag(dado, "wall")
-    # salon hang of miniature murals
-    # macro mural crop: tall miniature left, two stacked miniatures right (cell layout)
-    hang = [(-0.95, 2.5, 1.4, 2.6), (0.95, 3.35, 1.2, 1.2), (0.97, 1.65, 1.3, 1.2), (-3.0, 2.5, 1.3, 2.0), (3.0, 2.5, 1.2, 1.8)]
-    for i, (x, z, w, h) in enumerate(hang):
-        m, f = mural(k, f"mural{i}", w, h, (x, -0.0, z), rnd)
-        k.tag(m, "murals"); k.tag(f, "murals")
-    # gilt cornice band with bead garland
-    gm = k.mat("gilt", (0.75, 0.5, 0.15), rough=0.3, metal=1.0)
-    k.tag(k.box("cornice", (16, 0.5, 0.2), (0, -0.05, 5.0), gm), "wall")
-    beads = [k.sphere(f"bd{j}", 0.07, (-8 + j * 0.2, -0.32, 4.85), gm, seg=8) for j in range(80)]
-    k.tag(k.join(beads, "garland"), "wall")
-    # patterned drapes at both edges: folded ribbons in jewel tones
-    dcols = [((0.5, 0.02, 0.03), (0.75, 0.42, 0.05)), ((0.02, 0.28, 0.25), (0.6, 0.45, 0.08)), ((0.55, 0.15, 0.02), (0.25, 0.02, 0.15))]
-    for side in (-1, 1):
-        for j in range(2):
-            ca, cb = dcols[(j + (side > 0)) % 3]
-            dm = k.mat_noise(f"drape{side}{j}", ca, cb, scale=25, rough=0.65, bump=0.3, detail=2)
-            x0 = side * (2.05 + j * 0.3)
-            pts = [(x0 + side * 0.05 * math.sin(t), -0.6 - j * 0.15 - 0.15 * math.sin(t * 2.2 + j), 5.4 - t * 0.85) for t in range(9)]
-            k.tag(k.ribbon(f"drape{side}_{j}", pts, [0.55] * 9, dm, up=(0, 1, 0)), "drapes")
-        continue
-        sw = [(side * 4.4 + side * -1.0 * math.sin(t / 8 * math.pi), -0.9, 5.2 - t * 0.12 - 0.6 * math.sin(t / 8 * math.pi)) for t in range(9)]
-        k.tag(k.ribbon(f"swag{side}", sw, [0.35] * 9, k.mat_noise(f"swagm{side}", (0.7, 0.45, 0.04), (0.5, 0.05, 0.05), scale=30, rough=0.5), up=(0, 1, 0)), "drapes")
-    # brass diya stands
-    bm = k.mat("brass", (0.8, 0.55, 0.2), rough=0.25, metal=1.0)
-    fl = k.emission("flame", (1.0, 0.6, 0.2), 40)
-    for x in (0.02,):      # small brass diya on a wall bracket between the frames
-        L = [k.cyl(f"brk{x}", 0.08, 0.06, (x, -0.1, 1.45), bm, r2=0.12),
-             k.cyl(f"bowl{x}", 0.07, 0.06, (x, -0.15, 1.51), bm, r2=0.11),
-             k.sphere(f"fl{x}", 0.025, (x, -0.15, 1.6), fl, scale=(1, 1, 2))]
-        k.tag(k.join(L, f"lamp{x}"), "lamps")
-        k.light("POINT", (x, -0.25, 1.65), color=(1.0, 0.6, 0.25), energy=8, size=0.05)
-    k.tag(k.box("floor", (20, 6, 0.2), (0, -2.5, -1.1), k.mat_noise("floor", (0.25, 0.08, 0.04), (0.4, 0.2, 0.08), scale=6, rough=0.4)), "wall")
-    # warm daylight from a high window on the left, soft bounce from the front
-    k.light("AREA", (-6, -6, 7), color=(1.0, 0.82, 0.6), energy=500, size=4, target=(0, 0, 2.5))
-    k.light("AREA", (2, -9, 2.5), color=(1.0, 0.75, 0.55), energy=150, size=8, target=(0, 0, 2.5))
-    k.camera((0.0, -5.6, 2.5), (0.0, 0, 2.5), lens=50)
-    k.post(vignette=0.3, contrast=10, saturation=1.1, bloom=0.3)
+    import _agent4 as a4
+    rnd = random.Random(5)
+    k.render_setup(samples=20, style="3d", exposure=0.15)
+    k.world_sky(zenith=(0.35, 0.45, 0.6), horizon=(0.9, 0.75, 0.55), strength=0.8)
+    k.sun(azimuth=-65, elevation=32, color=(1.0, 0.82, 0.58), strength=4.0, angle=3)
+    # floor: inlaid stone in umber, cream and maroon
+    floor = k.plane("floor", 40, 30, (0, 2, 0), a4.palette_mat("floor_inlay", [UMBER, CREAM, MAROON, LIME, OCHRE], scale=0.9,
+                                                                kind="voronoi", rough=0.3, bump=0.05, grime=0.3))
+    k.tag(floor, "floor")
+    # back wall: dense fresco mosaic panels framed by gold and maroon bands, with painted relief friezes
+    wall_m = a4.palette_mat("mural", [OCHRE, VERM, MALA, UMBER, LIME, CREAM, MAROON, OCHRE], scale=2.2, rough=0.8, bump=0.15)
+    murals = [k.box("wall", (18, 0.5, 9), (0, 6.25, 4.5), wall_m)]
+    band_m = k.mat("gold_band", GOLD, rough=0.35, metal=0.7)
+    maroon_m = k.mat("maroon_band", MAROON, rough=0.6)
+    for z in (0.35, 2.9, 5.4, 7.9):
+        murals.append(k.box(f"band{z}", (18, 0.2, 0.22), (0, 5.95, z), band_m))
+        murals.append(k.box(f"mband{z}", (18, 0.18, 0.12), (0, 5.93, z + 0.2), maroon_m))
+    for x in (-7.5, -4.75, -1.6, 1.6, 4.75, 7.5):
+        murals.append(k.box(f"vband{x}", (0.18, 0.2, 7.6), (x, 5.95, 4.2), band_m))
+    # painted figural friezes (dancers, deities) in the panels, each figure its own pigment
+    for row, (z0, s) in enumerate(((0.75, 1.3), (3.2, 1.3), (5.75, 1.3))):
+        x = -8.4 + row * 0.3
+        i = 0
+        while x < 8.4:
+            c = rnd.choice([VERM, MALA, OCHRE, PEACOCK, CREAM, GOLD, UMBER])
+            fm = k.mat_noise(f"fig{row}_{i}", tuple(v * 0.45 for v in c), tuple(v * 0.85 for v in c), scale=8, rough=0.75, bump=0.2)
+            P = a4.figurine(k, (x, 5.9, z0), s, fm, rnd, name=f"fig{row}_{i}")
+            murals.append(k.join(P, f"fig{row}_{i}"))
+            x += rnd.uniform(1.0, 1.6)
+            i += 1
+    for o in murals:
+        k.tag(o, "murals")
+    # pillars, banded vermilion / malachite / gold
+    pil_m = a4.palette_mat("pillar_paint", [VERM, GOLD, MALA, MAROON, PEACOCK], scale=0.6, kind="stripes", direction="Z", rough=0.5, bump=0.1, grime=0.2)
+    pil = []
+    for x in (-6.2, -2.4, 2.4, 6.2):
+        pil.append(k.pillar((x, 3.2, 0), h=6.0, r=0.32, m=pil_m, bands=6, name=f"pillar{x}"))
+    pil.append(k.box("lintel", (16, 0.7, 0.6), (0, 3.2, 7.3), pil_m))
+    for o in pil:
+        k.tag(o, "pillars")
+    # patterned drapes: swags between pillars and side curtains tied at each pillar
+    dr1 = a4.palette_mat("drape_a", [MAROON, GOLD, VERM, PEACOCK, GOLD], scale=7.0, kind="checker", rough=0.75, bump=0.05, grime=0.15)
+    dr2 = a4.palette_mat("drape_b", [VERM, GOLD, MALA, CREAM, MAROON], scale=0.45, kind="stripes", direction="Z", rough=0.75, bump=0.05, grime=0.15)
+    dr = []
+    for i, (x0, x1) in enumerate(((-6.0, -2.6), (-2.2, 2.2), (2.6, 6.0))):
+        dr.append(a4.drape(k, x0, x1, 6.95, 1.0, 2.75, dr1, folds=7, depth=0.08, sag=0.55, name=f"swag{i}"))
+    for i, x in enumerate((-6.2, -2.4, 2.4, 6.2)):
+        for sd in (-1, 1):
+            if (x < 0 and x == -6.2 and sd < 0) or (x == 6.2 and sd > 0):
+                w = 1.1
+            else:
+                w = 0.55
+            xa, xb = (x + sd * 0.35, x + sd * (0.35 + w))
+            dr.append(a4.drape(k, min(xa, xb), max(xa, xb), 6.9, 6.0, 2.7, dr2, folds=4, depth=0.07, name=f"curtain{i}{sd}"))
+    for o in dr:
+        k.tag(o, "drapes")
+    # brass lamps on the floor line and hanging bells for clutter
+    brass = k.mat("brass", (0.8, 0.5, 0.15), rough=0.3, metal=0.9)
+    for x in (-4.3, 4.3):
+        k.tag(k.join([k.cyl(f"lampst{x}", 0.06, 1.3, (x, 2.4, 0), brass, r2=0.03),
+                      k.cyl(f"lampb{x}", 0.25, 0.1, (x, 2.4, 1.3), brass, r2=0.3),
+                      k.sphere(f"flame{x}", 0.06, (x, 2.4, 1.48), k.emission(f"fl{x}", (1, 0.6, 0.2), 30), scale=(0.7, 0.7, 1.4))],
+                     f"lamp{x}"), "pillars")
+        k.light("POINT", (x, 2.4, 1.6), color=(1, 0.6, 0.3), energy=40, size=0.1)
+    # Krishna centre, jewelled, facing camera
+    kr = k.hero("krishna", (0, 0.6, 0), 0, "mudra")
+    # gulal and sparks
+    k.tag(k.motes((0.8, 0.6, 2.2), (2.8, 1.2, 1.4), n=600, r=(0.006, 0.02), color=(1.0, 0.12, 0.25), strength=2.5, seed=3,
+                  name="gulal_pink"), "gulal")
+    k.tag(k.motes((-1.5, 1.0, 2.0), (3.0, 1.5, 1.8), n=120, r=(0.008, 0.02), color=(1.0, 0.65, 0.25), strength=12, seed=9,
+                  name="gulal_sparks"), "gulal")
+    # warm bounce fill from the floor / fresco walls
+    k.light("AREA", (0, -3.5, 3.0), color=(1.0, 0.78, 0.55), energy=400, size=6, target=(0, 2, 2))
+    k.light("AREA", (5.5, 1.5, 4.5), color=(1.0, 0.7, 0.45), energy=300, size=3, target=(0, 6, 3.5))
+    k.camera((0.5, -4.4, 1.45), (0, 3.0, 1.78), lens=28, dof_target=(0, 0.6, 1.5), fstop=8.0)
+    k.post(mist=(10, 30, (0.95, 0.75, 0.5), 0.15), bloom=0.4, bloom_threshold=1.2, vignette=0.25, saturation=1.15, contrast=8,
+           tint=(1.0, 0.9, 0.75, 0.08))

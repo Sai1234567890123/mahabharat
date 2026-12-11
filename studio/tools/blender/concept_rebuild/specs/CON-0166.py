@@ -1,81 +1,92 @@
-"""CON-0166 Look: Dwaraka festival night, a vast tapestry of painted paper parasols seen from above, warm lantern glow
-blooming through them, Krishna and a companion tiny in the lower right beside floating lotus lanterns."""
+"""CON-0166 Dwaraka lantern ghat at night: two tiny figures (Krishna, Arjuna) on the lower-right steps, dwarfed by a vast
+tapestry wall of glowing jewel-toned paper parasols, floating lotus lanterns on the dark teal water (2D storybook /
+cel look, high three-quarter look-down)."""
 import math
 import pathlib
 import random
 import sys
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
-TITLE = "Tapestry of Painted Parasols, Krishna Tiny in the Lantern Glow"
-TARGET_CELL = (1, 4)
+TITLE = "Dwaraka Lantern Ghat: Two Small Figures Beneath the Parasol Tapestry"
+TARGET_CELL = None
 CHECKLIST = [
-    dict(item="Vast tapestry wall of painted paper parasols filling the frame", src="description", tags=["parasols"], min=0.55),
-    dict(item="Two tiny figures (Krishna and companion) in the lower right", src="description", tags=["krishna", "arjuna"], min=0.0005, where="right"),
-    dict(item="Glowing paper / lotus lanterns by the water", src="style lighting / vfx", tags=["lanterns"], min=0.01),
+    dict(item="Two tiny figures in the lower-right foreground", src="description", tags=["krishna", "arjuna"], min=0.0015,
+         where="right"),
+    dict(item="Vast tapestry wall of glowing painted paper parasols", src="description / lighting", tags=["parasols"], min=0.2),
+    dict(item="Floating lotus lanterns on the water", src="style lighting / camera_angle", tags=["lanterns"], min=0.004),
+    dict(item="Dark teal river water with light ripples", src="atmosphere / vfx", tags=["water"], min=0.12),
     dict(item="Drifting golden motes", src="vfx", tags=["motes"], min=0.0005),
-    dict(item="Static high three-quarter look-down", src="style camera_angle", cam=dict(z_min=6, pitch_max=-25)),
-    dict(item="Warm golden backlight blooming through translucent parasols, cool teal surroundings", src="lighting", visual=True),
-    dict(item="Jewel palette: indigo, violet, vermilion, saffron, teal, ivory over umber", src="palette", visual=True),
-    dict(item="Soft storybook painted finish", src="style", visual=True),
+    dict(item="High three-quarter look-down framing", src="camera_angle", cam=dict(pitch_max=-12, z_min=5)),
+    dict(item="Warm golden backlight through translucent jewel-toned parasols over umber timber", src="lighting / palette", visual=True),
+    dict(item="Soft storybook 2D painting with lantern bloom", src="art_style", visual=True),
 ]
-VISUAL = {5: "partial: warm saffron glow blooms through the parasols round the figures, surroundings dark teal-umber; glow core still hot white near the lanterns",
-          6: "pass: indigo, violet, vermilion, saffron, teal and ivory parasols over umber ground",
-          7: "partial: posterize + kuwahara give a soft painted look but parasols read as clean CG cones; rim/hub ribs barely visible"}
-# preview 2 scored 38.5 (cell), preview 3 (fill 2500, emission 0.12) went too bright/saturated (28.9); lights reset
-# toward preview 2 with the denser grid kept (not re-previewed)
-
-JEWELS = [(0.12, 0.1, 0.45), (0.35, 0.12, 0.5), (0.75, 0.12, 0.06), (0.9, 0.45, 0.08), (0.05, 0.4, 0.38),
-          (0.55, 0.06, 0.08), (0.2, 0.28, 0.12), (0.85, 0.75, 0.55)]
+VISUAL = {6: "partial: jewel indigo/violet/crimson/saffron/teal glowing canopies over umber ghat and teal night water; canopies read as round lantern discs more than ribbed parasols, little visible backlight translucency",
+          7: "partial: posterize+kuwahara gives a soft storybook paint look and lotus-lantern bloom; the two figures are tiny and under-lit on the right-hand jetty (as the text asks) but hard to read at thumbnail size"}
+CAM = (-3.5, -14.0, 8.5)
 
 
 def build(k):
     import bpy
-    rnd = random.Random(3)
+    import _agent3
     k.render_setup(samples=20, style="anime", exposure=0.0)
-    k.world_sky(zenith=(0.01, 0.03, 0.03), horizon=(0.03, 0.06, 0.06), strength=1.0)
-    k.ground(size=200, c1=(0.05, 0.035, 0.02), c2=(0.12, 0.08, 0.04), scale=1.0)
-    mats = [k.mat(f"paper{i}", c, 0.6, emit=c, emit_strength=0.07) for i, c in enumerate(JEWELS)]
-    glowm = [k.mat(f"paperglow{i}", c, 0.6, emit=c, emit_strength=0.8) for i, c in enumerate([(1.0, 0.7, 0.3), (1.0, 0.5, 0.15), (0.95, 0.8, 0.5), (0.9, 0.3, 0.1)])]
-    rib = k.mat("rib", (0.08, 0.05, 0.03), 0.7)
-    fig = (4.2, -4.6)
-    glow_c = (3.5, -3.0)
+    k.world_sky(zenith=(0.01, 0.025, 0.035), horizon=(0.04, 0.07, 0.07), ground=(0.02, 0.04, 0.04), strength=0.6)
+    k.sun(azimuth=160, elevation=40, color=(0.4, 0.6, 0.65), strength=0.25)
+    water = k.plane("water", 300, 300, (0, 0, 0), k.mat_noise("water_m", (0.01, 0.05, 0.055), (0.03, 0.1, 0.1), scale=2.5,
+                                                             rough=0.05, bump=0.2, detail=3))
+    k.tag(water, "water")
+    timber = k.mat_noise("umber_timber", (0.07, 0.035, 0.02), (0.15, 0.08, 0.04), scale=4, rough=0.7, bump=0.2)
+    stone = k.mat_noise("ghat_stone", (0.12, 0.08, 0.06), (0.22, 0.15, 0.1), scale=3, rough=0.85, bump=0.3)
+    S = []
+    for i in range(4):     # ghat steps rising from the water to the parasol wall
+        S.append(k.box(f"step{i}", (30, 6.5 - i * 1.6, 0.4 * (i + 1)), (0, 3.25 + i * 0.8, 0.2 * (i + 1)), stone))
+    S.append(k.box("jetty", (3.2, 3.0, 0.3), (5.0, -1.2, 0.15), timber))
+    back = k.box("backdrop_frame", (30, 0.4, 12), (0, 7.2, 6), timber)
+    for i, x in enumerate(range(-14, 15, 4)):
+        S.append(k.box(f"beam{i}", (0.35, 0.35, 12), (x, 6.6, 6), timber))
+    for o in S + [back]:
+        k.tag(o, "ghat")
+    # parasol tapestry: tiers of translucent glowing cones turned to the camera
+    rnd = random.Random(4)
+    pal = [(0.06, 0.05, 0.5), (0.3, 0.04, 0.45), (0.8, 0.07, 0.03), (1.0, 0.42, 0.04), (0.02, 0.4, 0.38), (1.0, 0.7, 0.35)]
     P = []
-    for j in range(10):
-        for i in range(13):
-            x = -14 + i * 2.3 + (1.15 if j % 2 else 0) + rnd.uniform(-0.4, 0.4)
-            y = -8.5 + j * 2.0 + rnd.uniform(-0.3, 0.3)
-            if math.hypot(x - fig[0], y - fig[1]) < 2.0 or (y < -6.2 and x > 0):
-                continue
-            r = rnd.uniform(1.1, 1.6)
-            near = math.hypot(x - glow_c[0], y - glow_c[1])
-            m = rnd.choice(glowm) if near < 3.6 else rnd.choice(mats)
-            z = rnd.uniform(0.6, 1.6)
-            tilt = (rnd.uniform(-25, 25), rnd.uniform(-25, 25), rnd.uniform(0, 360))
-            c = k.cyl(f"par{i}_{j}", r, r * 0.35, (x, y, z), m, seg=16, r2=0.04, rot=tilt, smooth=False)
+    from mathutils import Vector
+    mats = [k.emission(f"paper{i}", c, 0.9) for i, c in enumerate(pal)]
+    stick = k.mat("stick", (0.1, 0.05, 0.02), 0.6)
+    for row in range(8):
+        for col in range(19):
+            x = -13 + col * 1.45 + (0.9 if row % 2 else 0) + rnd.uniform(-0.3, 0.3)
+            z = 2.4 + row * 1.25 + rnd.uniform(-0.25, 0.25)
+            y = 6.2 - rnd.uniform(0, 0.6)
+            r = rnd.uniform(0.62, 0.9)
+            nm = f"parasol{row}_{col}"
+            c = k.join([k.cyl(nm + "_canopy", r, 0.42, (0, 0, 0), mats[rnd.randrange(len(pal))], seg=10, r2=0.03),
+                        k.torus(nm + "_rim", r, 0.025, (0, 0, 0.01), stick, seg=10, minor=4),
+                        k.cyl(nm + "_handle", 0.02, 1.1, (0, 0, -1.0), stick, seg=6)], nm)
+            c.location = (x, y, z)
+            d = (Vector(CAM) - Vector((x, y, z))).normalized()
+            d = (d + Vector((rnd.uniform(-0.45, 0.45), 0, rnd.uniform(0.35, 0.8)))).normalized()
+            c.rotation_euler = d.to_track_quat("Z", "Y").to_euler()
             P.append(c)
-            P.append(k.torus(f"rim{i}_{j}", r * 0.72, 0.025, (x, y, z + r * 0.1), rib, rot=tilt, seg=24, minor=4))
-            P.append(k.cyl(f"hub{i}_{j}", r * 0.18, r * 0.36, (x, y, z), rib, seg=8, r2=0.02, rot=tilt))
-            P.append(k.cyl(f"pole{i}_{j}", 0.03, z, (x, y, 0), rib, seg=5))
-    par = k.join(P, "parasols")
-    k.tag(par, "parasols")
-    # river channel in the lower right with floating lotus lanterns
-    wat = k.plane("water", 14, 4, (6, -7.6, 0.02), k.mat("water", (0.02, 0.06, 0.07), 0.05))
+    for o in P:
+        k.tag(o, "parasols")
+    k.light("AREA", (0, 5.5, 6), color=(1.0, 0.7, 0.35), energy=3000, size=20, target=(2, -3, 1))    # festival backglow
+    # floating lotus lanterns: pink-cream petal cups with a gold flame
+    petal = k.emission("lotus_petal", (1.0, 0.5, 0.42), 1.4)
+    flame = k.emission("lotus_flame", (1.0, 0.62, 0.2), 40)
     L = []
-    lm = k.emission("lantern", (1.0, 0.8, 0.45), 18)
-    for i in range(9):
-        p = (rnd.uniform(0.5, 12), rnd.uniform(-8.8, -6.6), 0.12)
-        L.append(k.cyl(f"lotus{i}", 0.38, 0.3, p, lm, seg=8, r2=0.16))
-        k.light("POINT", (p[0], p[1], 0.5), color=(1.0, 0.7, 0.35), energy=40, size=0.2)
-    lan = k.join(L, "lanterns")
-    k.tag(lan, "lanterns")
-    for i, c in enumerate([(2.5, -3.0), (4.5, -2.4), (3.4, -1.6)]):
-        k.light("POINT", (c[0], c[1], 0.3), color=(1.0, 0.72, 0.38), energy=600, size=1.5)
-    k.light("AREA", (-3, 0, 12), color=(0.4, 0.6, 0.58), energy=700, size=20, target=(0, 0, 0))
-    # two tiny figures
-    k.hero("krishna", (fig[0] - 0.4, fig[1], 0), 20, "mudra")
-    k.hero("arjuna", (fig[0] + 0.5, fig[1] + 0.2, 0), -15, "stand")
-    import _agent3; _agent3.no_hero_subsurf()
-    k.light("SPOT", (fig[0] - 1.5, fig[1] - 3.0, 4.0), color=(1.0, 0.85, 0.6), energy=600, size=0.3, target=(fig[0], fig[1], 0.9), spot=20)
-    mo = k.motes((2, -2, 2.5), (9, 6, 1.5), n=180, r=(0.015, 0.035), color=(1.0, 0.8, 0.4), strength=20, seed=5)
-    k.tag(mo, "motes")
-    k.camera((-1.0, -16.5, 12.5), (0.8, -1.2, 0), lens=35)
-    k.post(bloom=1.0, bloom_threshold=0.6, kuwahara=5, posterize=12, ink=0.3, vignette=0.35, saturation=1.15, contrast=8)
+    for i in range(34):
+        x, y = rnd.uniform(-10, 12), rnd.uniform(-13, -2.9)
+        L.append(k.cyl(f"lotus{i}", 0.2, 0.12, (x, y, 0.06), petal, seg=8, r2=0.42))
+        L.append(k.sphere(f"flame{i}", 0.11, (x, y, 0.22), flame, seg=8))
+    for o in L:
+        k.tag(o, "lanterns")
+    for i in range(5):
+        k.light("POINT", (rnd.uniform(-8, 10), rnd.uniform(-10, -2), 0.6), color=(1.0, 0.7, 0.35), energy=80, size=0.3)
+    # two tiny figures on the low step, lower right, looking at the lanterns
+    kr = k.hero("krishna", (4.5, -1.6, 0.3), face=200, pose_name="stand")
+    ar = k.hero("arjuna", (5.5, -1.3, 0.3), face=185, pose_name="stand")
+    _agent3.no_hero_subsurf()
+    k.light("SPOT", (3.0, -6, 5), color=(1.0, 0.8, 0.5), energy=1800, size=0.5, target=(5.0, -1.4, 1.2), spot=20)
+    k.tag(k.motes((0, 0, 3), (13, 8, 3), n=320, r=(0.02, 0.05), color=(1.0, 0.8, 0.4), strength=12, seed=8), "motes")
+    k.camera(CAM, (1.8, 0.5, 2.6), lens=30)
+    k.post(mist=(25, 80, (0.03, 0.07, 0.07), 0.3), bloom=0.8, bloom_threshold=0.8, posterize=14, kuwahara=4, ink=0.5,
+           vignette=0.35, saturation=1.15, contrast=5)

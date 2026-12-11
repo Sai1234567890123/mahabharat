@@ -1,102 +1,101 @@
-"""CON-0167 Staging: rigging-workbench viewport. A clay-grey Pandava cavalry rider locked to his galloping horse, seen
-level side-on in a neutral grey DCC viewport with lime/yellow/cyan/red control curves, locators and a bounding cage,
-dark charcoal UI header and footer bands (no app logos or text)."""
+"""CON-0167 Cavalry rig-check viewport: Arjuna seated on a galloping horse, side profile, in a neutral grey clay
+'viewport' with lime/yellow/cyan/red rig control curves, a red constraint vector, axis locators, grid floor and dark UI
+bars (pipeline/workbench look for Kurukshetra cavalry and ratha warriors locked to moving mounts)."""
 import math
 import pathlib
 import sys
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
-TITLE = "Viewport Rig Check: Rider Locked to a Galloping Mount"
-TARGET_CELL = (4, 4)
+TITLE = "Cavalry Rig Check: Rider Locked to a Galloping Mount (Viewport Clay)"
+TARGET_CELL = None
 CHECKLIST = [
-    dict(item="Armored rider seated on a running quadruped mount, medium-full", src="description", tags=["rider"], min=0.06, where="center"),
-    dict(item="High-visibility NURBS control curves (yellow, cyan, red, green)", src="palette / description", tags=["rig_curves"], min=0.004),
-    dict(item="Red alignment vector + pivot locator between rider and saddle", src="vfx", tags=["locator"], min=0.0005),
-    dict(item="Lime bounding-box cage around the rider", src="vfx", tags=["bbox"], min=0.001),
-    dict(item="Dark charcoal UI header/footer bands", src="style palette", tags=["ui"], min=0.12),
-    dict(item="Viewport floor grid", src="style art_style", tags=["grid"], min=0.05),
-    dict(item="Level side-profile viewport camera", src="camera", cam=dict(z_min=1.0, z_max=2.2, pitch_min=-6, pitch_max=6)),
-    dict(item="Flat neutral clay-grey viewport shading with crisp specular", src="lighting / style", visual=True),
+    dict(item="Armoured rider seated on the mount", src="description", tags=["arjuna"], min=0.02),
+    dict(item="Running quadruped mount (galloping horse)", src="description / story_purpose", tags=["horse"], min=0.08),
+    dict(item="Bright lime/yellow/cyan rig control curves on rider and mount", src="description / palette", tags=["rig_curves"], min=0.004),
+    dict(item="Red constraint / alignment vector lines and locators", src="vfx_elements", tags=["constraint"], min=0.0008),
+    dict(item="Grey viewport grid floor and dark UI header/footer bars", src="palette / art_style", tags=["grid", "ui"], min=0.05),
+    dict(item="Level side-profile medium-full framing", src="camera_plan", cam=dict(pitch_min=-8, pitch_max=8, z_min=1.0, z_max=2.4)),
+    dict(item="Flat neutral clay shading with crisp speculars", src="lighting", visual=True),
 ]
-VISUAL = {7: "pass: flat neutral grey clay rider and horse on a grey grid floor, soft specular, bright yellow/green/cyan/red/blue gizmos"}
-# preview 3: lens 35->29 for the full rider; UI bands widened 1.2->1.6 m after it (they no longer reached the frame
-# edges), rider min 0.1->0.06 for the wider framing (not re-previewed). Kit cavalry mesh is static: no real gallop pose.
+VISUAL = {6: "pass: neutral grey clay rider/mount with soft studio key, crisp lime/yellow/cyan rig rings, red constraint vector + locator, grid floor and charcoal UI bars; the mount is a horse not a reptile (Kurukshetra cavalry), gallop pose reads only mildly"}
+CAM = (0.15, -5.0, 1.5)
 
 
 def build(k):
     import bpy
+    import horse_gaits
+    import horse_team
+    import moves
+    import _agent3
     from mathutils import Vector
-    k.render_setup(samples=20, style="3d", exposure=0.0)
-    k.world_sky(zenith=(0.22, 0.23, 0.25), horizon=(0.4, 0.41, 0.43), strength=1.3)
-    k.sun(300, 50, color=(1, 1, 1), strength=1.5)
-    k.light("AREA", (0, -6, 4), color=(1, 1, 1), energy=400, size=6, target=(0, 0, 1.4))
-    floor = k.plane("floor", 60, 60, (0, 0, 0), k.mat("floor", (0.32, 0.33, 0.34), 0.8))
-    gm = k.emission("gridline", (0.12, 0.12, 0.13), 1.0)
+    k.render_setup(samples=20, style="3d", exposure=0.0, look="AgX - Base Contrast")
+    k.world_sky(zenith=(0.24, 0.245, 0.25), horizon=(0.3, 0.305, 0.31), ground=(0.2, 0.2, 0.2), strength=1.0)
+    k.sun(azimuth=-35, elevation=50, color=(1, 1, 1), strength=2.0, angle=10)
+    k.light("AREA", (-3, -6, 5), color=(1, 1, 1), energy=500, size=6, target=(0, 0, 1.3))
+    fl = k.plane("grid_floor", 200, 200, (0, 0, 0), k.mat("grid_grey", (0.22, 0.22, 0.225), 0.9))
+    k.tag(fl, "grid")
+    line = k.emission("grid_line", (0.12, 0.12, 0.13), 1.0)
     G = []
     for i in range(-15, 16):
-        G.append(k.box(f"gx{i}", (30, 0.012, 0.002), (0, i, 0.002), gm))
-        G.append(k.box(f"gy{i}", (0.012, 30, 0.002), (i, 0, 0.002), gm))
-    G.append(k.box("gaxx", (30, 0.03, 0.003), (0, 0, 0.003), k.emission("axis_dark", (0.02, 0.02, 0.02), 1)))
-    grid = k.join(G, "grid")
-    k.tag(grid, "grid"); k.tag(floor, "grid")
-    clay = k.mat("clay", (0.55, 0.55, 0.56), 0.35, spec=0.7)
-    rider = k.kit("krk_pandava_cavalry", (0, 0, 0), face=90, m=clay)
-    rider.rotation_euler[1] = math.radians(-4)    # spine pitched into the stride
-    k.tag(rider, "rider")
-    yel = k.emission("c_yellow", (1.0, 0.9, 0.05), 3)
-    cya = k.emission("c_cyan", (0.05, 0.9, 1.0), 3)
-    red = k.emission("c_red", (1.0, 0.05, 0.05), 3)
-    grn = k.emission("c_green", (0.2, 1.0, 0.1), 3)
-    blu = k.emission("c_blue", (0.1, 0.3, 1.0), 3)
-    C = []
-    # mount controls: root ellipse on the ground, spine/hip/neck rings, hoof squares
-    C.append(k.torus("root_ctl", 1.0, 0.015, (0, 0, 0.03), yel, scale=(1.9, 0.9, 1.0), minor=4))
-    C.append(k.torus("hip_ctl", 0.55, 0.012, (-0.85, 0, 1.45), yel, rot=(0, 90, 0), minor=4))
-    C.append(k.torus("spine_ctl", 0.6, 0.012, (0.1, 0, 1.45), grn, rot=(0, 90, 0), minor=4))
-    C.append(k.torus("neck_ctl", 0.38, 0.012, (1.0, 0, 1.75), grn, rot=(0, 60, 0), minor=4))
-    C.append(k.torus("head_ctl", 0.3, 0.012, (1.15, 0, 2.15), yel, rot=(0, 30, 0), minor=4))
-    for i, x in enumerate((-0.95, -0.7, 0.75, 1.0)):
-        for sy in (-0.25, 0.25):
-            C.append(k.torus(f"hoof{i}{sy}", 0.13, 0.01, (x, sy, 0.06), red if sy < 0 else blu, minor=4, seg=4))
-    # rider controls: cyan hip ring, green chest ring
-    C.append(k.torus("rider_hip", 0.32, 0.012, (0.05, 0, 1.95), cya, minor=4))
-    C.append(k.torus("rider_chest", 0.28, 0.012, (0.1, 0, 2.4), grn, rot=(0, 90, 0), minor=4))
+        G.append(k.box(f"gx{i}", (0.02, 60, 0.002), (i, 15, 0.001), line))
+        G.append(k.box(f"gy{i}", (60, 0.02, 0.002), (0, i + 15, 0.001), line))
+    G.append(k.box("gaxis_x", (60, 0.04, 0.003), (0, 0, 0.002), k.emission("axis_red", (0.6, 0.12, 0.1), 1.0)))
+    G.append(k.box("gaxis_y", (0.04, 60, 0.003), (0, 15, 0.002), k.emission("axis_green", (0.25, 0.55, 0.15), 1.0)))
+    for o in G:
+        k.tag(o, "grid")
+    clay_h = k.mat("clay_mount", (0.36, 0.4, 0.3), 0.45, spec=0.6)          # muted olive/sage hide
+    clay_r = k.mat("clay_rider", (0.72, 0.72, 0.7), 0.35, spec=0.7)         # off-white armour
+    horse = horse_team._rigged_horse("bay", "mount")
+    horse.location = (0, 0, 0); horse.rotation_euler = (0, 0, math.radians(90))
+    horse_gaits.pose(horse, "gallop", 0.45)
+    k.set_mat(horse, clay_h)
+    k.tag(horse, "horse")
+    f = bpy.context.scene.frame_current
+    h = k.hero("arjuna", (0.1, 0, 0.62), face=90, pose_name="stand", silhouette=clay_r)
+    h.reset()
+    from moves import arm
+    arm(h, "L", (0.15, -0.6, -0.6), (0.05, -1, 0.05), (0, -1, 0)); arm(h, "R", (0.15, -0.6, -0.6), (0.05, -1, 0.05), (0, -1, 0))
+    h.move("foot_ik.L", (0.3, 0.15, 0.45)); h.move("foot_ik.R", (-0.3, 0.15, 0.45))
+    h.turn("chest", "X", 12, keep=True)
+    h.key_all(f)
+    _agent3.no_hero_subsurf()
+    bpy.context.view_layer.update()
+    # rig gizmos: control rings (lime/yellow/cyan), red constraint vector + locators
+    lime, yel, cyan, red = [k.emission(f"nurbs_{n}", c, 3.0) for n, c in
+                            (("lime", (0.4, 1.0, 0.1)), ("yel", (1.0, 0.9, 0.1)), ("cyan", (0.1, 0.9, 1.0)), ("red", (1.0, 0.08, 0.05)))]
+    R = []
+    hip = h.rig.matrix_world @ h.pb["DEF-spine"].head if "DEF-spine" in h.pb else Vector((0.1, 0, 1.6))
+    R.append(k.torus("rc_hips", 0.38, 0.012, hip, yel, rot=(0, 0, 0), seg=48, minor=4))
+    R.append(k.torus("rc_chest", 0.3, 0.012, hip + Vector((0, 0, 0.45)), lime, seg=48, minor=4))
+    R.append(k.torus("rc_saddle", 0.55, 0.014, (0.1, 0, 1.45), cyan, seg=48, minor=4, scale=(1.4, 1, 1)))
+    for nm, sz, lc in (("a", (2.6, 0.03, 0.012), (0, -0.6, 0.02)), ("b", (2.6, 0.03, 0.012), (0, 0.6, 0.02)),
+                       ("c", (0.03, 1.2, 0.012), (-1.3, 0, 0.02)), ("d", (0.03, 1.2, 0.012), (1.3, 0, 0.02))):
+        R.append(k.box("rc_root_" + nm, sz, lc, lime))
+    for i, x in enumerate((-0.9, -0.3, 0.35, 0.9)):
+        R.append(k.torus(f"rc_spine{i}", 0.42, 0.01, (x, 0, 1.25 + 0.06 * i), lime, rot=(0, 90, 0), seg=40, minor=4))
+    for i, x in enumerate((-0.7, -0.5, 0.6, 0.8)):
+        R.append(k.torus(f"rc_hoof{i}", 0.16, 0.01, (x, (-0.2 if i % 2 else 0.2), 0.05), yel, seg=32, minor=4))
+    R.append(k.torus("rc_head", 0.25, 0.012, (1.35, 0, 1.75), cyan, rot=(0, 60, 0), seg=40, minor=4))
+    for o in R:
+        o.visible_shadow = False
+        k.tag(o, "rig_curves")
+    C = [k.arrow((0.1, 0, 1.45), hip + Vector((0, 0, 0.02)), r=0.025, m=red, name="constraint_vec"),
+         k.arrow((-1.6, 0, 1.0), (0.1, 0, 1.45), r=0.02, m=red, name="constraint_vec2")]
+    for p in ((0.1, 0, 1.45), (-1.6, 0, 1.0)):
+        for ax in ((0.35, 0.025, 0.025), (0.025, 0.35, 0.025), (0.025, 0.025, 0.35)):
+            C.append(k.box("locator", ax, p, red))
     for o in C:
-        o.visible_shadow = False; k.tag(o, "rig_curves")
-    # pivot locator at the saddle + red constraint vector to the rider hip
-    sad = Vector((0.0, 0, 1.6))
-    L = [k.box("loc_x", (0.5, 0.012, 0.012), sad, red), k.box("loc_y", (0.012, 0.5, 0.012), sad, grn),
-         k.box("loc_z", (0.012, 0.012, 0.5), sad, blu)]
-    L.append(k.ribbon("vec", [sad, sad.lerp(Vector((0.05, 0, 1.95)), 0.5), Vector((0.05, 0, 1.95))], [0.015] * 3, red, up=(0, 1, 0)))
-    L.append(k.ribbon("vec2", [Vector((0.05, -0.2, 1.95)), Vector((0.9, -0.2, 2.6)), Vector((1.6, -0.2, 3.1))], [0.01] * 3, red, up=(0, 1, 0)))
-    for o in L:
-        o.visible_shadow = False; k.tag(o, "locator")
-    # lime bounding cage round the rider
-    lime = k.emission("c_lime", (0.5, 1.0, 0.1), 2.5)
-    lo, hi = Vector((-0.45, -0.45, 1.55)), Vector((0.55, 0.45, 2.98))
-    E = []
-    for a in (lo.x, hi.x):
-        for b in (lo.y, hi.y):
-            E.append(k.box(f"bz{a}{b}", (0.012, 0.012, hi.z - lo.z), (a, b, (lo.z + hi.z) / 2), lime))
-    for a in (lo.y, hi.y):
-        for c in (lo.z, hi.z):
-            E.append(k.box(f"bx{a}{c}", (hi.x - lo.x, 0.012, 0.012), ((lo.x + hi.x) / 2, a, c), lime))
-    for a in (lo.x, hi.x):
-        for c in (lo.z, hi.z):
-            E.append(k.box(f"by{a}{c}", (0.012, hi.y - lo.y, 0.012), (a, (lo.y + hi.y) / 2, c), lime))
-    bb = k.join(E, "bbox"); bb.visible_shadow = False
-    k.tag(bb, "bbox")
-    # camera, then charcoal UI bands 1 m in front of it (no text, no logos)
-    cam = Vector((0.15, -6.2, 1.62))
-    k.camera(cam, (0.15, 0, 1.62), lens=29)
-    ui = k.emission("ui", (0.018, 0.018, 0.02), 1.0)
-    hh = 18 / 29 * 9 / 16
-    U = [k.box("ui_top", (1.6, 0.001, 0.11), (cam.x, cam.y + 1, cam.z + hh - 0.055), ui),
-         k.box("ui_bot", (1.6, 0.001, 0.09), (cam.x, cam.y + 1, cam.z - hh + 0.045), ui)]
-    icon = k.emission("ui_icon", (0.35, 0.36, 0.38), 1.0)
-    for i in range(6):
-        U.append(k.box(f"icon{i}", (0.025, 0.0005, 0.018), (cam.x - 0.48 + i * 0.035, cam.y + 0.999, cam.z + hh - 0.03), icon))
-    for i in range(4):
-        U.append(k.box(f"bar{i}", (0.12, 0.0005, 0.008), (cam.x - 0.42 + i * 0.16, cam.y + 0.999, cam.z - hh + 0.05), icon))
-    for o in U:
-        o.visible_shadow = False; k.tag(o, "ui")
-    k.post(contrast=4, vignette=0.0)
+        o.visible_shadow = False
+        k.tag(o, "constraint")
+    cam = k.camera(CAM, (0.15, 0, 1.2), lens=34)
+    # dark charcoal UI header / footer bars, parented to the camera
+    ui = k.emission("ui_charcoal", (0.03, 0.03, 0.035), 1.0)
+    hh = 36 / 34 * 9 / 16 / 2 - 0.02
+    for name, yy in (("ui_header", hh), ("ui_footer", -hh)):
+        b = k.plane(name, 1.3, 0.05, (0, yy, -1.0), ui)
+        b.parent = cam
+        k.tag(b, "ui")
+        for j in range(6):
+            t = k.plane(f"{name}_btn{j}", 0.05, 0.022, (-0.52 + j * 0.065, yy, -0.999), k.emission(f"ui_btn{j}", (0.25, 0.25, 0.27), 1.0))
+            t.parent = cam
+            k.tag(t, "ui")
+    k.post(bloom=0.2, bloom_threshold=1.5, saturation=1.0, contrast=4)

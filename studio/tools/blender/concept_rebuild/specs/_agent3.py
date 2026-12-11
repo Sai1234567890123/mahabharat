@@ -108,3 +108,116 @@ def boar(k, loc, face=0.0, m=None, s=1.0, name="boar"):
     b.location = loc
     b.rotation_euler = (0, 0, math.radians(face))
     return b
+
+
+def boat(k, loc, length=4.2, beam=1.3, face=0.0, wood=None, rim=None, deck=None, name="boat"):
+    """small open wooden boat along +X (before face): bowl hull (lower half ellipsoid, solidified), floorboard deck at
+    z=0.15, gunwale ring at z=0.55, raised prow and stern posts. Seat people at z=0.15."""
+    import bmesh
+    L, B = length, beam
+    h = k.sphere(name + "_hull", 1.0, (0, 0, 0.55), wood, seg=32, scale=(L / 2, B / 2, 0.75))
+    bm = bmesh.new(); bm.from_mesh(h.data)
+    bmesh.ops.delete(bm, geom=[v for v in bm.verts if v.co.z > 0.001], context="VERTS")
+    bm.to_mesh(h.data); bm.free()
+    sd = h.modifiers.new("solid", "SOLIDIFY"); sd.thickness = 0.06
+    dk = k.disc(name + "_deck", 1.0, (0, 0, 0.15), deck or wood, seg=48)
+    dk.scale = (L / 2 * 0.84, B / 2 * 0.84, 1)
+    P = [h, dk, k.torus(name + "_rim", 1.0, 0.045, (0, 0, 0.55), rim or wood, seg=48, minor=6, scale=(L / 2, B / 2, 1))]
+    for sx in (-1, 1):
+        P.append(k.cyl(f"{name}_post{sx}", 0.07, 0.9, (sx * L * 0.47, 0, 0.85), wood, seg=8, r2=0.03, rot=(0, -sx * 28, 0)))
+    import bpy
+    for o in P:
+        bpy.context.view_layer.objects.active = o
+    out = []
+    for o in P:
+        o.location = (o.location.x, o.location.y, o.location.z)
+    root = bpy.data.objects.new(name, None); k.link(root)
+    for o in P:
+        o.parent = root
+    root.location = loc
+    root.rotation_euler = (0, 0, math.radians(face))
+    return root
+
+
+def streak(k, name, pts, widths, m, cam):
+    """ribbon through pts turned to face the camera (light trails, arrow streaks)"""
+    from mathutils import Vector
+    c = sum((Vector(p) for p in pts), Vector()) / len(pts)
+    return k.ribbon(name, pts, widths, m, up=tuple(Vector(cam) - c))
+
+
+def rocks(k, center, spread, n, r=(0.6, 1.6), m=None, seed=0, name="rock", flat=0.6):
+    """displaced boulders half-buried around center"""
+    import random
+    rnd = random.Random(seed)
+    out = []
+    for i in range(n):
+        rr = rnd.uniform(*r)
+        p = (center[0] + rnd.uniform(-spread[0], spread[0]), center[1] + rnd.uniform(-spread[1], spread[1]), center[2])
+        o = k.sphere(f"{name}{i}", rr, p, m, seg=12, scale=(1, rnd.uniform(0.7, 1.2), flat))
+        k.displace(o, rr * 0.35, rr * 0.8, seed + i)
+        out.append(o)
+    return out
+
+
+def figures(k, x0, x1, y0, y1, n, m, seed=0, h=(1.55, 1.8), name="pilgrim"):
+    """cheap robed standing people (tapered robe + shoulders + head) scattered in a box: crowd silhouettes"""
+    import random
+    rnd = random.Random(seed)
+    P = []
+    for i in range(n):
+        x, y, hh = rnd.uniform(x0, x1), rnd.uniform(y0, y1), rnd.uniform(*h)
+        P.append(k.cyl(f"{name}{i}_robe", 0.26 * hh / 1.7, hh * 0.82, (x, y, 0), m, seg=8, r2=0.17 * hh / 1.7))
+        P.append(k.sphere(f"{name}{i}_head", 0.11 * hh / 1.7, (x, y, hh * 0.9), m, seg=8))
+    return k.join(P, name)
+
+
+def lattice(k, p0, p1, h, m, cell=0.28, bar=0.06, depth=0.12, base=0.0, name="jaali"):
+    """carved jaali screen: a grid of square bars between p0 and p1 (x/y floor points), height h, on a solid plinth"""
+    from mathutils import Vector
+    p0, p1 = Vector(p0), Vector(p1)
+    L = (p1 - p0).length
+    ang = math.atan2(p1.y - p0.y, p1.x - p0.x)
+    P = []
+    nx, nz = max(1, int(L / cell)), max(1, int(h / cell))
+    for i in range(nx + 1):
+        P.append(k.box(f"{name}_v{i}", (bar, depth, h), (i * L / nx, 0, base + h / 2), m))
+    for j in range(nz + 1):
+        P.append(k.box(f"{name}_h{j}", (L, depth, bar), (L / 2, 0, base + j * h / nz), m))
+    for i in range(nx):                                  # diagonal cross in every other cell (carved look)
+        for j in range(nz):
+            if (i + j) % 2 == 0:
+                P.append(k.box(f"{name}_d{i}_{j}", (cell * 1.2, depth * 0.8, bar * 0.6),
+                               ((i + 0.5) * L / nx, 0, base + (j + 0.5) * h / nz), m, rot=(0, 45, 0)))
+    if base > 0:
+        P.append(k.box(f"{name}_plinth", (L, depth * 2.5, base), (L / 2, 0, base / 2), m))
+    o = k.join(P, name)
+    o.location = (p0.x, p0.y, 0)
+    o.rotation_euler = (0, 0, ang)
+    return o
+
+
+def naga_monolith(k, loc, h=22.0, m=None, face=0.0, seed=0, name="naga"):
+    """colossal carved serpent-head monolith: displaced rock column, rising neck, flared hood, snout jutting toward -Y
+    (before face). Returns (obj, mouth_world_point) so a waterfall can pour from the mouth."""
+    x, y, z = loc
+    P = [k.cyl(name + "_base", h * 0.2, h * 0.55, (0, 0, h * 0.27), m, seg=14, r2=h * 0.14),
+         k.cyl(name + "_neck", h * 0.11, h * 0.35, (0, -h * 0.03, h * 0.7), m, seg=12, r2=h * 0.09, rot=(-12, 0, 0)),
+         k.sphere(name + "_hood", h * 0.2, (0, h * 0.02, h * 0.88), m, seg=16, scale=(1.0, 0.35, 0.8)),
+         k.sphere(name + "_head", h * 0.1, (0, -h * 0.1, h * 0.93), m, seg=14, scale=(0.8, 1.4, 0.6)),
+         k.sphere(name + "_jaw", h * 0.07, (0, -h * 0.17, h * 0.86), m, seg=12, scale=(0.8, 1.3, 0.45))]
+    for sx in (-1, 1):
+        P.append(k.sphere(f"{name}_eye{sx}", h * 0.018, (sx * h * 0.055, -h * 0.2, h * 0.96), m, seg=8))
+    o = k.join(P, name)
+    k.displace(o, h * 0.025, h * 0.08, seed)
+    o.location = loc
+    o.rotation_euler = (0, 0, math.radians(face))
+    a = math.radians(face)
+    mx, my = -math.sin(a) * (-h * 0.24), math.cos(a) * (-h * 0.24)
+    return o, (x + mx, y + my, z + h * 0.84)
+
+
+def mushroom(k, loc, s=1.0, cap=None, stem=None, name="shroom"):
+    x, y, z = loc
+    return [k.cyl(name + "_st", 0.05 * s, 0.28 * s, (x, y, z + 0.14 * s), stem, seg=8),
+            k.sphere(name + "_cap", 0.16 * s, (x, y, z + 0.28 * s), cap, seg=12, scale=(1, 1, 0.55))]

@@ -186,3 +186,247 @@ def slim(h, levels=0):
             if m.type == "SUBSURF":
                 m.render_levels = min(m.render_levels, levels)
     return h
+
+
+# ----------------------------------------------------------------------------------------------- wave 2 helpers
+def jali_mat(name, stone=(0.72, 0.5, 0.26), scale=9.0, hole=0.3, diamond=True, rough=0.75):
+    """perforated sandstone lattice: a regular grid of round (or diamond) holes cut by alpha (plane UV/object XZ)"""
+    m = bpy.data.materials.new(name)
+    nt = m.node_tree
+    b = nt.nodes["Principled BSDF"]
+    b.inputs["Base Color"].default_value = (*stone, 1)
+    b.inputs["Roughness"].default_value = rough
+    tc = nt.nodes.new("ShaderNodeTexCoord")
+    mp = nt.nodes.new("ShaderNodeMapping"); mp.inputs["Scale"].default_value = (scale, scale, scale)
+    if diamond:
+        mp.inputs["Rotation"].default_value = (0, 0, math.radians(45))
+    nt.links.new(tc.outputs["Object"], mp.inputs["Vector"])
+    sep = nt.nodes.new("ShaderNodeSeparateXYZ")
+    nt.links.new(mp.outputs["Vector"], sep.inputs[0])
+    comps = []
+    for ax in ("X", "Y"):
+        fr = nt.nodes.new("ShaderNodeMath"); fr.operation = "FRACT"
+        nt.links.new(sep.outputs[ax], fr.inputs[0])
+        sb = nt.nodes.new("ShaderNodeMath"); sb.operation = "SUBTRACT"; sb.inputs[1].default_value = 0.5
+        nt.links.new(fr.outputs[0], sb.inputs[0])
+        comps.append(sb.outputs[0])
+    cmb = nt.nodes.new("ShaderNodeCombineXYZ")
+    nt.links.new(comps[0], cmb.inputs["X"]); nt.links.new(comps[1], cmb.inputs["Y"])
+    ln = nt.nodes.new("ShaderNodeVectorMath"); ln.operation = "LENGTH"
+    nt.links.new(cmb.outputs[0], ln.inputs[0])
+    gt = nt.nodes.new("ShaderNodeMath"); gt.operation = "GREATER_THAN"; gt.inputs[1].default_value = hole
+    nt.links.new(ln.outputs["Value"], gt.inputs[0])
+    nt.links.new(gt.outputs[0], b.inputs["Alpha"])
+    # darker grime in the stone between holes
+    nz = nt.nodes.new("ShaderNodeTexNoise"); nz.inputs["Scale"].default_value = 30.0
+    nt.links.new(tc.outputs["Object"], nz.inputs["Vector"])
+    ramp = nt.nodes.new("ShaderNodeValToRGB")
+    ramp.color_ramp.elements[0].color = (*(c * 0.75 for c in stone), 1)
+    ramp.color_ramp.elements[1].color = (*stone, 1)
+    nt.links.new(nz.outputs["Fac"], ramp.inputs["Fac"])
+    nt.links.new(ramp.outputs["Color"], b.inputs["Base Color"])
+    return m
+
+
+def register_poses2(k):
+    """wave-2 poses"""
+
+    def seated_lean(h):
+        """seated on a cushion, hunched forward, forearms on knees, fierce upward glance"""
+        from moves import arm
+        h.move("torso", (0, 0.05, -0.5))
+        h.move("foot_ik.L", (0.05, -0.35, 0)); h.move("foot_ik.R", (-0.05, -0.35, 0))
+        h.turn("chest", "X", 30, keep=True)
+        h.turn("neck", "X", -8)
+        arm(h, "L", (0.25, -0.55, -0.8), (-0.1, -0.95, -0.25), (-0.15, -0.95, -0.2))
+        arm(h, "R", (0.25, -0.55, -0.8), (-0.1, -0.95, -0.25), (-0.15, -0.95, -0.2))
+        h.fingers("L", 85); h.fingers("R", 85)
+        h.turn("head", "X", -22)
+
+    def counsel(h):
+        """calm counsel: right hand raised in a teaching gesture at chest height, left arm down"""
+        from moves import arm, DOWN
+        arm(h, "R", (0.3, -0.35, -0.85), (0.15, -0.6, 0.75), (0.05, -0.4, 0.9))
+        arm(h, "L", *DOWN)
+        h.fingers("R", 15, spread=8)
+        h.turn("head", "Z", -12)
+
+    def tense_turn(h):
+        """bare-headed tense listener: head turned toward his right, fists at sides"""
+        from moves import arm, DOWN
+        arm(h, "L", *DOWN); arm(h, "R", *DOWN)
+        h.fingers("L", 80); h.fingers("R", 80)
+        h.turn("head", "Z", 14)
+        h.turn("head", "X", 6, keep=True)
+
+    def wheel_guard(h):
+        """crouched behind a raised chariot wheel held up as a shield in both hands"""
+        from moves import arm
+        h.move("torso", (0, 0.05, -0.25))
+        h.move("foot_ik.L", (0.15, -0.25, 0)); h.move("foot_ik.R", (-0.15, 0.25, 0))
+        for s in "LR":
+            arm(h, s, (0.5, -0.5, 0.2), (0.2, -0.6, 0.75), (0.1, -0.4, 0.9))
+        h.fingers("L", 80); h.fingers("R", 80)
+        h.turn("head", "X", -8)
+
+    def cupped_water(h):
+        """offering water: both hands cupped together at chest height, head bowed"""
+        from moves import arm
+        for s in "LR":
+            arm(h, s, (0.2, -0.45, -0.85), (-0.35, -0.9, 0.1), (-0.4, -0.85, 0.2))
+        h.fingers("L", 40); h.fingers("R", 40)
+        h.turn("head", "X", 20)
+
+    for fn in (seated_lean, counsel, tense_turn, wheel_guard, cupped_water):
+        k.POSES[fn.__name__] = fn
+
+
+def drape(k, name, w, h, loc, face_deg, m, folds=6, depth=0.12, seg=48):
+    """pleated hanging cloth panel (sine folds), standing upright, facing -Y rotated by face_deg about Z"""
+    import bmesh
+    bm = bmesh.new()
+    rows = []
+    for j in range(2):
+        z = h * j
+        row = []
+        for i in range(seg + 1):
+            u = i / seg
+            x = (u - 0.5) * w
+            y = math.sin(u * folds * 2 * math.pi) * depth * (1.0 if j == 0 else 0.55)
+            row.append(bm.verts.new((x, y, z)))
+        rows.append(row)
+    for i in range(seg):
+        bm.faces.new((rows[0][i], rows[0][i + 1], rows[1][i + 1], rows[1][i]))
+    o = k.mesh_obj(name, bm, m, smooth=True)
+    o.location = loc
+    o.rotation_euler = (0, 0, math.radians(face_deg))
+    return o
+
+
+def lion_statue(k, loc, face_deg, m, plinth_m=None, s=1.0, name="lion"):
+    """seated guardian lion (simha) on a plinth: haunches, chest, maned head, forelegs"""
+    P = [k.box(name + "_plinth", (1.4 * s, 2.0 * s, 1.0 * s), (0, 0, 0.5 * s), plinth_m or m)]
+    P.append(k.sphere(name + "_haunch", 0.55 * s, (0, 0.45 * s, 1.45 * s), m, seg=16, scale=(1.1, 1.2, 0.9)))
+    P.append(k.sphere(name + "_chest", 0.5 * s, (0, -0.15 * s, 1.95 * s), m, seg=16, scale=(1.0, 0.9, 1.3)))
+    P.append(k.sphere(name + "_mane", 0.5 * s, (0, -0.35 * s, 2.55 * s), m, seg=16, scale=(1.15, 0.9, 1.1)))
+    P.append(k.sphere(name + "_head", 0.33 * s, (0, -0.62 * s, 2.55 * s), m, seg=16, scale=(0.95, 1.1, 0.95)))
+    P.append(k.box(name + "_muzzle", (0.3 * s, 0.25 * s, 0.22 * s), (0, -0.85 * s, 2.45 * s), m))
+    for sx in (-1, 1):
+        P.append(k.cyl(name + f"_leg{sx}", 0.13 * s, 1.0 * s, (sx * 0.25 * s, -0.55 * s, 1.0 * s), m, seg=10))
+        P.append(k.box(name + f"_paw{sx}", (0.24 * s, 0.32 * s, 0.14 * s), (sx * 0.25 * s, -0.66 * s, 1.07 * s), m))
+        P.append(k.sphere(name + f"_ear{sx}", 0.09 * s, (sx * 0.24 * s, -0.5 * s, 2.85 * s), m, seg=8))
+    o = k.join(P, name)
+    o.location = loc
+    o.rotation_euler = (0, 0, math.radians(face_deg))
+    return o
+
+
+def stripe_mat(name, c1, c2, n=3, axis="X", lo=-0.5, hi=0.5):
+    """hard vertical stripes (banner cloth) along an object axis"""
+    m = bpy.data.materials.new(name)
+    nt = m.node_tree
+    b = nt.nodes["Principled BSDF"]
+    b.inputs["Roughness"].default_value = 0.8
+    tc = nt.nodes.new("ShaderNodeTexCoord")
+    sep = nt.nodes.new("ShaderNodeSeparateXYZ"); nt.links.new(tc.outputs["Object"], sep.inputs[0])
+    mr = nt.nodes.new("ShaderNodeMapRange"); mr.inputs["From Min"].default_value = lo; mr.inputs["From Max"].default_value = hi
+    mr.inputs["To Max"].default_value = n
+    nt.links.new(sep.outputs[axis], mr.inputs["Value"])
+    fr = nt.nodes.new("ShaderNodeMath"); fr.operation = "FRACT"; nt.links.new(mr.outputs[0], fr.inputs[0])
+    gt = nt.nodes.new("ShaderNodeMath"); gt.operation = "GREATER_THAN"; gt.inputs[1].default_value = 0.5
+    nt.links.new(fr.outputs[0], gt.inputs[0])
+    mx = nt.nodes.new("ShaderNodeMix"); mx.data_type = "RGBA"
+    mx.inputs["A"].default_value = (*c1, 1); mx.inputs["B"].default_value = (*c2, 1)
+    nt.links.new(gt.outputs[0], mx.inputs["Factor"])
+    nt.links.new(mx.outputs["Result"], b.inputs["Base Color"])
+    return m
+
+
+# ----------------------------------------------------------------------------------------------- wave 3 helpers
+def bamboo_grove(k, center, extent, n=120, h=(7, 12), r=(0.05, 0.11), m=None, node_m=None, avoid=(), seed=0, name="bamboo",
+                 leaves=None, leaf_scale=(1.4, 1.0, 0.45)):
+    """instanced-looking bamboo grove: tall thin segmented culms with node rings (+ optional leaf tufts), joined"""
+    import random as _r
+    rnd = _r.Random(seed)
+    P = []
+    cx, cy = center
+    ex, ey = extent
+    i = 0
+    tries = 0
+    while i < n and tries < n * 10:
+        tries += 1
+        x = cx + rnd.uniform(-ex, ex); y = cy + rnd.uniform(-ey, ey)
+        if any((x - ax) ** 2 + (y - ay) ** 2 < ar ** 2 for ax, ay, ar in avoid):
+            continue
+        hh = rnd.uniform(*h); rr = rnd.uniform(*r)
+        lean = (rnd.uniform(-4, 4), rnd.uniform(-4, 4), 0)
+        P.append(k.cyl(f"{name}{i}", rr, hh, (x, y, 0), m, seg=8, r2=rr * 0.8, rot=lean))
+        seg = rnd.uniform(0.6, 0.9)
+        z = seg
+        while z < hh * 0.9:
+            dx = math.tan(math.radians(lean[1])) * z; dy = -math.tan(math.radians(lean[0])) * z
+            P.append(k.torus(f"{name}{i}_n{int(z*10)}", rr * 1.02, rr * 0.18, (x + dx, y + dy, z), node_m or m, seg=10, minor=4))
+            z += seg
+        if leaves is not None:
+            for j in range(3):
+                zz = hh * rnd.uniform(0.55, 0.95)
+                dx = math.tan(math.radians(lean[1])) * zz; dy = -math.tan(math.radians(lean[0])) * zz
+                P.append(k.sphere(f"{name}{i}_lf{j}", rnd.uniform(0.6, 1.1), (x + dx + rnd.uniform(-0.4, 0.4), y + dy, zz), leaves,
+                                  seg=8, scale=leaf_scale))
+        i += 1
+    return k.join(P, name)
+
+
+def flat_panel(k, name, w, h, center, cam_loc, m):
+    """upright flat graphic panel facing cam_loc (alias of facing_plane with plane rotated upright)"""
+    o = k.plane(name, w, h, (0, 0, 0), m)
+    c = Vector(center)
+    o.location = c
+    d = Vector(cam_loc) - c
+    o.rotation_euler = d.to_track_quat("Z", "Y").to_euler()
+    return o
+
+
+# ----------------------------------------------------------------------------------------------- wave 4 helpers
+def bolt(k, p0, p1, n, jag, m, seed, name, w=0.12, up=(0, 1, 0)):
+    """jagged lightning ribbon from p0 to p1"""
+    import random
+    rnd = random.Random(seed)
+    pts, ws = [], []
+    for i in range(n + 1):
+        t = i / n
+        p = [p0[j] + (p1[j] - p0[j]) * t for j in range(3)]
+        if 0 < i < n:
+            p = [p[0] + rnd.uniform(-jag, jag), p[1] + rnd.uniform(-jag, jag) * 0.3, p[2] + rnd.uniform(-jag, jag)]
+        pts.append(tuple(p)); ws.append(w * (1 - 0.5 * t) + 0.02)
+    o = k.ribbon(name, pts, ws, m, up=up)
+    o.visible_shadow = False
+    return o
+
+
+def blobs(k, name, center, spread, n, r, m, seed=0, squash=(1.3, 1.0, 0.8)):
+    """cheap opaque toon cloud: joined spheres (dust, smoke, foam)"""
+    import random
+    rnd = random.Random(seed)
+    P = []
+    for i in range(n):
+        p = (center[0] + rnd.uniform(-spread[0], spread[0]), center[1] + rnd.uniform(-spread[1], spread[1]),
+             center[2] + rnd.uniform(-spread[2], spread[2]))
+        P.append(k.sphere(f"{name}{i}", rnd.uniform(*r), p, m, seg=12, scale=squash))
+    return k.join(P, name)
+
+
+def hand(h, side="R"):
+    bpy.context.view_layer.update()
+    pb = h.pb[f"hand_fk.{side}"]
+    return (h.rig.matrix_world @ pb.matrix).translation.copy()
+
+
+def beam(k, name, p0, p1, r0, r1, m, seg=16):
+    """tapered cylinder running from p0 to p1"""
+    p0, p1 = Vector(p0), Vector(p1)
+    d = p1 - p0
+    o = k.cyl(name, r0, d.length, tuple(p0), m, seg=seg, r2=r1)
+    o.rotation_euler = d.to_track_quat("Z", "Y").to_euler()
+    o.visible_shadow = False
+    return o

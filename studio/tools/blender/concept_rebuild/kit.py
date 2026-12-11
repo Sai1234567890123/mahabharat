@@ -24,7 +24,26 @@ BLENDER_TOOLS = HERE.parent
 STUDIO = BLENDER_TOOLS.parent.parent
 sys.path.insert(0, str(BLENDER_TOOLS))
 
-KIT_DIRS = [pathlib.Path("/mnt/project-files/kurukshetra/hero/blend"), STUDIO / "assets/kurukshetra_kit"]
+import os  # noqa: E402
+# Kit meshes (SM_krk_*.blend). A fresh container has none: rebuild them free with
+#   python3 world/kurukshetra/hero/build_hero.py /home/user/krk_blend --no-render   (about 1 minute)
+KIT_DIRS = [pathlib.Path(d) for d in (os.environ.get("KRK_KIT_DIR", ""), "/home/user/krk_blend") if d] + \
+    [pathlib.Path("/mnt/project-files/kurukshetra/hero/blend"), STUDIO / "assets/kurukshetra_kit"]
+
+
+def kit_dir():
+    """first kit folder that holds the meshes (karna_chariot.py hard-codes one path: we point it here)"""
+    for d in KIT_DIRS:
+        if (d / "SM_krk_rank_chariot.blend").exists():
+            return d
+    return KIT_DIRS[-1]
+
+
+try:  # make karna_chariot / horse_team load from the same folder
+    import karna_chariot as _kc
+    _kc.KIT = kit_dir()
+except Exception:  # noqa: BLE001
+    pass
 HEROES = {
     "arjuna": (STUDIO / "cast/arjuna/model/rig/arjuna_hero_v4.blend", "ARJUNA"),
     "karna": (STUDIO / "cast/karna/model/rig/karna_hero_v4.blend", "KARNA"),

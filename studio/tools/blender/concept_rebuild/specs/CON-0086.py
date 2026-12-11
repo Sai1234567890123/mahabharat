@@ -1,83 +1,80 @@
-"""CON-0086 Aerial Town-to-Farmland Scale Layering (Hastinapur). Anime aerial freefall over a walled town, REF-0029."""
+"""CON-0086 Aerial Town-to-Farmland Scale Layering (Hastinapur, SabhaCast). Anime aerial-dive look of REF-0029 F3:
+an over-the-shoulder skydive high above a dense walled Hastinapur with terracotta roofs, ringed by patchwork fields."""
+import math
 import pathlib
 import sys
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 
 TITLE = "Aerial Town-to-Farmland Scale Layering"
-TARGET_CELL = (7, 8)
+TARGET_CELL = None
 CHECKLIST = [
-    dict(item="Densely packed settlement of terracotta/sandstone roofs fills the lower frame", src="description / palette",
-         tags=["town"], min=0.3),
-    dict(item="Patchwork green fields surrounding the town", src="description / palette", tags=["fields"], min=0.08),
-    dict(item="Town wall ring reads (walled settlement)", src="description", tags=["wall"], min=0.005),
-    dict(item="Hero in freefall above the town (distant airborne parallax)", src="animation", tags=["arjuna"], min=0.02),
-    dict(item="High aerial 24 mm looking steeply down", src="camera", cam=dict(lens_max=26, lens_min=22, pitch_max=-30, z_min=60)),
-    dict(item="Bright flat daylight with atmospheric haze planes", src="lighting", visual=True),
-    dict(item="Dizzying altitude / grounded city scale", src="vfx", visual=True),
+    dict(item="Densely packed walled settlement (terracotta roofs, city wall)", src="description / assets", tags=["town", "walls"], min=0.02),
+    dict(item="Patchwork green farmland fields surrounding the town", src="description / palette", tags=["fields"], min=0.25),
+    dict(item="Diving hero in the foreground (distant airborne parallax)", src="animation / style", tags=["arjuna"], min=0.01),
+    dict(item="High aerial 24 mm push-down", src="camera", cam=dict(lens_max=26, z_min=120, pitch_max=-30)),
+    dict(item="Faint white speed lines of the freefall", src="vfx", tags=["speedlines"], min=0.001),
+    dict(item="Bright flat anime daylight with atmospheric haze layers; sky-blue, terracotta, forest green", src="lighting / palette", visual=True),
+    dict(item="Dizzying altitude over a grounded city scale", src="vfx / atmosphere", visual=True),
 ]
-VISUAL = {
-    5: "partial: bright flat daylight, but haze is light and the outer fields read saturated toy-green rather than hazy",
-    6: "partial: walled town over patchwork fields reads at altitude with the freefalling hero; tree canopies are oversized vs. the tiny houses",
-}
+VISUAL = {5: "partial: bright flat cel daylight, terracotta town and green patchwork read clearly; fields posterize a little pale/cream "
+               "and the distance haze is thin (mist only, no layered haze cards: they masked the ID pass)",
+          6: "pass: tiny walled city ringed by farmland under an over-the-shoulder diver, river and horizon give real altitude"}
 
 
 def build(k):
-    import math
     import random
-    import bpy
     from mathutils import Vector
     import _agent2 as A
-    k.render_setup(samples=20, style="anime", exposure=0.0)
-    k.world_sky(zenith=(0.3, 0.55, 0.95), horizon=(0.75, 0.85, 0.95), ground=(0.4, 0.5, 0.3), strength=0.8)
-    k.sun(azimuth=-40, elevation=55, color=(1, 0.96, 0.88), strength=2.6, angle=1.0)
-    rnd = random.Random(4)
+    k.render_setup(samples=20, style="anime", exposure=0.1)
+    k.world_sky(zenith=(0.22, 0.48, 0.95), horizon=(0.72, 0.84, 0.98), ground=(0.35, 0.45, 0.3), strength=1.3)
+    k.sun(azimuth=-40, elevation=55, color=(1, 0.97, 0.9), strength=4.0, angle=0.5)
+    k.ground(size=3000, c1=(0.2, 0.36, 0.14), c2=(0.28, 0.45, 0.18), scale=0.01, bump=0.0)
 
-    # patchwork fields
-    greens = [(0.06, 0.18, 0.04), (0.1, 0.24, 0.05), (0.16, 0.28, 0.07), (0.08, 0.15, 0.04), (0.2, 0.26, 0.08)]
-    fm = [k.mat_noise(f"field{i}", c, tuple(x * 0.8 for x in c), scale=0.3, rough=0.95, bump=0.1) for i, c in enumerate(greens)]
-    F = []
-    for ix in range(-12, 13):
-        for iy in range(-6, 16):
-            x, y = ix * 32, iy * 32
-            if x * x + (y - 40) ** 2 < 80 ** 2:
-                continue
-            F.append(k.plane(f"fld{ix}_{iy}", 31 + rnd.uniform(-1, 0), 31 + rnd.uniform(-1, 0), (x, y, 0), rnd.choice(fm),
-                             rot=(0, 0, rnd.uniform(-3, 3))))
-    k.tag(k.join(F, "fields"), "fields")
-    k.ground(c1=(0.45, 0.38, 0.22), c2=(0.38, 0.33, 0.2), scale=0.05, loc=(0, 0, -0.05))
+    # walled Hastinapur: dense terracotta/sandstone fabric inside a round fortified wall, temple spire at the heart
+    roofs = k.mat_noise("roofs", (0.68, 0.24, 0.12), (0.82, 0.42, 0.24), scale=0.6, rough=0.85, bump=0.1)
+    sand = k.mat_noise("sandstone", (0.82, 0.66, 0.44), (0.7, 0.55, 0.36), scale=0.3, rough=0.8, bump=0.1)
+    town = k.city_blocks((0, 0), (78, 78), n=1500, h=(3, 9), m=roofs, seed=5, avoid=((0, 0, 14),), name="town")
+    # trim the square scatter into the round wall
+    import bmesh
+    bm = bmesh.new(); bm.from_mesh(town.data)
+    far = [v for v in bm.verts if math.hypot(v.co.x, v.co.y) > 80]
+    bmesh.ops.delete(bm, geom=far, context="VERTS"); bm.to_mesh(town.data); bm.free()
+    k.tag(town, "town")
+    k.tag(k.spire((0, 0, 0), h=34, r=9, m=sand, tiers=9, name="shikhara"), "town")
+    k.tag(A.ring_wall((0, 0), R=84, h=10, thick=4, m=sand, seg=72, towers=18), "walls")
+    k.tag(A.ring_wall((0, 0), R=30, h=6, thick=2.5, m=sand, seg=40, towers=8, name="inner_wall"), "walls")
+    for f in A.patch_fields((0, 0), (900, 900), cell=(30, 70), seed=3, avoid_r=100, colors=[(0.16, 0.42, 0.1), (0.28, 0.55, 0.12), (0.4, 0.6, 0.14), (0.45, 0.5, 0.14), (0.12, 0.32, 0.08), (0.55, 0.48, 0.18)]):
+        k.tag(f, "fields")
+    # a river bending past the town, groves and hills on the horizon
+    water = k.mat("river", (0.25, 0.55, 0.75), rough=0.15)
+    rv = k.ribbon("river", [Vector((-900, 160, 0.2)), Vector((-300, 130, 0.2)), Vector((-110, 110, 0.2)), Vector((60, 150, 0.2)),
+                            Vector((300, 330, 0.2)), Vector((900, 520, 0.2))], [26] * 6, water)
+    k.tag(rv, "river")
+    leaf = k.mat_noise("grove", (0.08, 0.26, 0.08), (0.14, 0.36, 0.12), scale=0.5, rough=0.9)
+    rnd = random.Random(7)
+    gr = [k.sphere(f"grove{i}", rnd.uniform(6, 12), (rnd.uniform(-600, 600), rnd.uniform(-200, 700), 3), leaf, seg=10,
+                   scale=(1, 1, 0.6)) for i in range(140) if True]
+    gr = [g for g in gr if math.hypot(g.location.x, g.location.y) > 110]
+    k.tag(k.join(gr, "groves"), "fields")
+    hills = k.mat("hills", (0.42, 0.48, 0.62), rough=1.0)
+    k.mountains((0, 1500), 3200, 260, depth=60, m=hills, seed=2, name="mountains")
 
-    # walled town
-    roofs = k.mat_noise("roofs", (0.55, 0.22, 0.08), (0.75, 0.5, 0.22), scale=1.2, rough=0.85, bump=0.2)
-    B = []
-    for i in range(3200):
-        r, a = 76 * rnd.random() ** 0.5, rnd.uniform(0, 6.283)
-        w, dd, hh = rnd.uniform(2, 5), rnd.uniform(2, 5), rnd.uniform(2, 5)
-        B.append(k.box(f"hs{i}", (w, dd, hh), (math.cos(a) * r, 40 + math.sin(a) * r, hh / 2), roofs,
-                       rot=(0, 0, rnd.choice((0, 90)) + rnd.uniform(-5, 5))))
-    k.tag(k.join(B, "town"), "town")
-    street = k.mat("street", (0.18, 0.13, 0.08), rough=0.95)
-    k.tag(k.disc("street", 80, (0, 40, 0.02), street), "town")
-    wallm = k.mat_noise("wall", (0.8, 0.68, 0.48), (0.65, 0.55, 0.38), scale=0.5)
-    k.tag(k.torus("wall", 80, 1.6, (0, 40, 2.0), wallm, seg=128, minor=4, scale=(1, 1, 2.2)), "wall")
-    leaf = k.mat_noise("leaf", (0.15, 0.4, 0.12), (0.25, 0.55, 0.18), scale=2.0, bump=0.4)
-    T = []
-    for i in range(420):
-        a, r = rnd.uniform(0, 6.283), rnd.uniform(0, 78) ** 0.5 * 78 ** 0.5
-        T.append(k.sphere(f"tr{i}", rnd.uniform(2, 4.5), (math.cos(a) * r, 40 + math.sin(a) * r, 3), leaf, seg=8, scale=(1, 1, 0.6)))
-    for i in range(200):
-        T.append(k.sphere(f"trf{i}", rnd.uniform(3, 6), (rnd.uniform(-300, 300), rnd.uniform(-150, 480), 2), leaf, seg=8,
-                          scale=(1, 1, 0.6)))
-    k.tag(k.join(T, "trees"), "fields")
+    # camera high above, pushing down onto the walled town
+    cam = Vector((24, -250, 235))
+    tgt = Vector((0, 20, 0))
+    d = (tgt - cam).normalized()
+    right = d.cross(Vector((0, 0, 1))).normalized()
+    up = right.cross(d).normalized()
 
-    # freefall hero, belly down, head away from camera, diagonal across frame
-    cam = Vector((0, -35, 95))
-    look = Vector((0, 55, 0))
-    d = (look - cam).normalized()
-    hp = cam + d * 4.6 + Vector((0.3, 0, -0.6))
-    h = k.hero("arjuna", tuple(hp), face=0, pose_name="levitate", scale=1.1)
-    h.rig.rotation_euler = (math.radians(90 - 35), 0, math.radians(180 + 35))
-    sl = A.speed_lines(tuple(hp + d * -3), n=18, spread=(3, 3), length=(2, 5), dirn=tuple(-d), strength=1.2, seed=3)
-    k.tag(sl, "arjuna")
-    k.camera(tuple(cam), tuple(look), lens=24)
-    k.post(mist=(60, 400, (0.7, 0.8, 0.9), 0.2), posterize=10, ink=0.7, saturation=1.15, contrast=5)
+    # haze planes between the camera and the ground
+
+    # diving hero: belly down, head toward the town, seen over the shoulder from above-behind
+    hp = cam + d * 5.2 - right * 1.5 - up * 1.0
+    h = k.hero("arjuna", tuple(hp), face=0, pose_name="levitate", scale=1.0)
+    h.rig.rotation_euler = (math.radians(118), 0, math.radians(180 + 8))
+    # faint speed lines streaming up past the diver
+    k.tag(A.speed_lines(tuple(cam + d * 14), n=34, spread=(5, 5), length=(3, 9), dirn=tuple(-d), strength=2.0, seed=4,
+                        name="speedlines"), "speedlines")
+    k.camera(tuple(cam), tuple(tgt), lens=24, roll=-6)
+    k.post(mist=(150, 900, (0.74, 0.84, 0.97), 0.55), posterize=10, ink=0.7, saturation=1.15, contrast=6, vignette=0.15)

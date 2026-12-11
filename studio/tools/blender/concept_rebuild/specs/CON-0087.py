@@ -1,72 +1,76 @@
-"""CON-0087 Steep Canyon River Vertigo Tilt (Kurukshetra, ChariotDuel). Top-down canyon drop with river ribbon, REF-0029."""
+"""CON-0087 Steep Canyon River Vertigo Tilt (Kurukshetra, ChariotDuel). Anime canyon look of REF-0029 F1: a steep 24 mm
+downward pan along a sheer lavender-slate canyon wall to a thin bright river ribbon far below in the lower corner."""
+import math
 import pathlib
 import sys
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 
 TITLE = "Steep Canyon River Vertigo Tilt"
-TARGET_CELL = (0, 5)
+TARGET_CELL = None
 CHECKLIST = [
-    dict(item="Huge sheer lavender-slate canyon stone dominates the upper frame", src="description / palette",
-         tags=["cliff"], min=0.35, where="upper_half"),
-    dict(item="Bright thin river ribbon low in the frame, far below", src="description / assets", tags=["river"], min=0.02,
+    dict(item="Huge sheer canyon stone walls dominate the frame", src="description / assets", tags=["cliff"], min=0.45),
+    dict(item="Bright thin mountain river ribbon in the lower corner far below", src="description / assets", tags=["river"], min=0.002,
          where="lower_third"),
-    dict(item="Forest-green foliage on the rim and valley floor", src="palette", tags=["foliage"], min=0.08),
-    dict(item="Steep 24 mm downward view", src="camera", cam=dict(lens_max=26, lens_min=22, pitch_max=-60)),
-    dict(item="Cool mountain haze, bright flat anime daylight with crisp crevice shadows", src="lighting / style", visual=True),
-    dict(item="Dizzying vertical altitude reads", src="vfx", visual=True),
+    dict(item="Forest-green foliage clinging to the rims and ledges", src="palette", tags=["foliage"], min=0.01),
+    dict(item="Tiny warrior braking down the far wall with a white dust-friction plume (scale)", src="animation / vfx", tags=["streak", "figure"], min=0.002),
+    dict(item="Steep 24 mm downward pan", src="camera", cam=dict(lens_max=26, pitch_max=-45)),
+    dict(item="Bright flat anime daylight, crisp crevice shadows, lavender-slate rock, cool mountain haze", src="lighting / palette", visual=True),
+    dict(item="Dizzying vertical altitude", src="vfx", visual=True),
 ]
-VISUAL = {
-    4: "pass: bright flat daylight, lavender rock with crisp crevice lines; haze is mild, cool palette reads",
-    5: "partial: the drop reads as a rim over a pale riverbed far below, but a top-down view flattens depth; no figure for scale (a rim hero rendered too small to register, removed)",
-}
+VISUAL = {5: "fail: lavender-slate rock and white haze dominate but the wall fills the frame at a skewed angle; river is a thin pale line, no crisp crevice read", 6: "fail: frame reads as abstract rock facets; the tiny braking warrior is not visible (needs a re-framed camera, not a tweak)"}
 
 
 def build(k):
     import random
     from mathutils import Vector
     import _agent2 as A
-    k.render_setup(samples=20, style="anime", exposure=0.0)
-    k.world_sky(zenith=(0.3, 0.5, 0.9), horizon=(0.75, 0.82, 0.95), ground=(0.5, 0.55, 0.6), strength=1.0)
-    k.sun(azimuth=-30, elevation=60, color=(1, 0.97, 0.92), strength=2.6, angle=0.5)
-    rnd = random.Random(7)
-
-    rock = k.mat_noise("rock", (0.3, 0.3, 0.62), (0.17, 0.17, 0.4), scale=0.45, rough=0.9, bump=1.0)
-    wall = A.cliff_wall((0, 60, 30), size=(300, 120, 60), m=rock, strength=2.5, noise=6.0)
-    k.tag(wall, "cliff")
-    crev = k.mat("crevice", (0.1, 0.1, 0.3), rough=0.8)
-    C = []
-    for i in range(40):
-        x0, y0 = rnd.uniform(-60, 60), rnd.uniform(4, 40)
-        pts = [Vector((x0, y0, 62.6))]
-        for j in range(5):
-            pts.append(pts[-1] + Vector((rnd.uniform(2, 6), rnd.uniform(-2.5, 2.5), 0)))
-        C.append(k.ribbon(f"crev{i}", pts, [0.6, 0.5, 0.45, 0.35, 0.25, 0.0], crev))
-    k.tag(k.join(C, "crevices"), "cliff")
-
-    leaf = k.mat_noise("leaf", (0.1, 0.36, 0.1), (0.22, 0.55, 0.16), scale=0.6, rough=0.8, bump=0.5)
-    B = []
-    for i in range(160):    # far rim forest at the top of frame
-        B.append(k.sphere(f"far{i}", rnd.uniform(2.0, 4.0), (rnd.uniform(-80, 80), rnd.uniform(36, 60), 62), leaf, seg=8,
-                          scale=(1.2, 1, 0.7)))
-    for i in range(25):     # a few bushes on the near rim
-        B.append(k.sphere(f"rim{i}", rnd.uniform(0.8, 1.6), (rnd.uniform(-70, 70), rnd.uniform(0, 2), 61.5), leaf, seg=8,
-                          scale=(1.3, 1, 0.7)))
-    for i in range(200):    # valley forest at the very bottom
-        B.append(k.sphere(f"tr{i}", rnd.uniform(2.5, 5), (rnd.uniform(-90, 90), rnd.uniform(-90, -36), 2), leaf, seg=8,
-                          scale=(1, 1, 0.7)))
-    fol = k.join(B, "foliage")
-    k.displace(fol, 0.5, 1.0, 1)
+    k.render_setup(samples=20, style="anime", exposure=0.1)
+    k.world_sky(zenith=(0.25, 0.5, 0.95), horizon=(0.74, 0.84, 0.98), ground=(0.45, 0.5, 0.6), strength=1.3)
+    k.sun(azimuth=72, elevation=58, color=(1, 0.97, 0.92), strength=4.0, angle=0.5)
+    rock = k.mat_noise("rock", (0.5, 0.47, 0.6), (0.34, 0.32, 0.46), scale=0.06, rough=0.9, bump=0.8)
+    rock2 = k.mat_noise("rock2", (0.55, 0.5, 0.62), (0.36, 0.33, 0.48), scale=0.04, rough=0.9, bump=0.8)
+    # canyon running along +Y, floor 320 m below the rim
+    L = A.cliff_wall((-38, 160, -160), size=(36, 520, 340), m=rock2, strength=14, noise=16, seed=1, name="wallL")
+    R = A.cliff_wall((70, 160, -160), size=(36, 520, 340), m=rock, strength=9, noise=22, seed=2, name="wallR")
+    for o in (L, R):
+        o.modifiers["sub0"].levels = 4; o.modifiers["sub0"].render_levels = 7
+        k.tag(o, "cliff")
+    rnd = random.Random(4)
+    # canyon floor with the river ribbon
+    k.ground(size=2000, c1=(0.3, 0.38, 0.3), c2=(0.38, 0.44, 0.34), scale=0.03, loc=(0, 0, -330), bump=0.0)
+    water = k.emission("river_m", (0.55, 0.95, 1.0), 2.2)
+    pts = [Vector((-6 + 5 * math.sin(t * 0.03), t, -329.5)) for t in range(-40, 700, 20)]
+    k.tag(k.ribbon("river", pts, [9.0] * len(pts), water), "river")
+    # foliage on the rims and a few ledges
+    leaf = k.mat_noise("leaf", (0.1, 0.38, 0.12), (0.2, 0.55, 0.16), scale=0.3, rough=0.85, bump=0.4)
+    bl = []
+    for i in range(90):
+        side = -1 if i % 2 else 1
+        x = (-24 if side < 0 else 50) + rnd.uniform(-6, 6) * -side
+        bl.append(k.sphere(f"bush{i}", rnd.uniform(2.5, 5), (x, rnd.uniform(-20, 420), 10 + rnd.uniform(-1, 2)), leaf, seg=10,
+                           scale=(1.2, 1.2, 0.8)))
+    for i in range(20):
+        bl.append(k.sphere(f"ledge{i}", rnd.uniform(1.5, 3), (-19, rnd.uniform(0, 300), rnd.uniform(-40, -250)), leaf, seg=8,
+                           scale=(0.8, 1.6, 0.6)))
+    fol = k.join(bl, "foliage")
+    k.displace(fol, 1.0, 1.5, 1)
     k.tag(fol, "foliage")
-    k.ground(c1=(0.12, 0.3, 0.1), c2=(0.18, 0.4, 0.14), scale=0.08)
-    bed = k.mat_noise("riverbed", (0.72, 0.72, 0.88), (0.6, 0.6, 0.8), scale=0.3, rough=0.9, bump=0.3)
-    k.tag(k.plane("riverbed", 300, 40, (0, -18, 0.05), bed), "cliff")
-
-    water = k.mat("water", (0.2, 0.4, 0.9), rough=0.05, emit=(0.3, 0.5, 1.0), emit_strength=0.3)
-    riv = k.plane("river", 300, 3.5, (0, -20, 0.1), water, rot=(0, 0, 6))
-    k.tag(riv, "river")
-    shine = k.emission("river_shine", (0.95, 0.98, 1.0), 2.0)
-    k.tag(k.plane("river_shine", 300, 0.5, (0, -19.2, 0.15), shine, rot=(0, 0, 6)), "river")
-
-    k.camera((0, -2, 140), (0, 8, 0), lens=24, roll=0)
-    k.post(mist=(70, 200, (0.75, 0.82, 0.95), 0.35), posterize=10, ink=0.8, saturation=1.15, contrast=5)
+    # tiny figure far down the opposite wall, blade dragged into the stone: a long white dust-friction scrape above it
+    fig = k.kit("krk_pandava_archer", (-10.6, 120, -150), 90, 1.6, k.mat("fig_m", (0.6, 0.22, 0.08), rough=0.7))
+    fig.rotation_euler = (0, math.radians(12), math.radians(90))
+    k.tag(fig, "figure")
+    white = k.glow_falloff("streak_m", (1, 1, 1), 3.0, 0.8)
+    st = k.ribbon("streak", [Vector((-10.3, 120 - 0.4 * t, -147 + 7.0 * t)) for t in range(14)], [0.6 + 0.35 * t for t in range(14)],
+                  white, up=(1, 0, 0))
+    st.visible_shadow = False
+    k.tag(st, "streak")
+    puffs = k.glow_falloff("dust_m", (0.95, 0.95, 1.0), 1.6, 1.2)
+    pf = [k.sphere(f"puff{i}", 1.2 + 0.6 * i, (-9.5 + 0.6 * i, 120 + rnd.uniform(-1, 1), -146 + 5 * i), puffs, seg=10,
+                   scale=(0.5, 1.3, 1.0)) for i in range(6)]
+    k.tag(k.join(pf, "puffs"), "streak")
+    k.tag(A.speed_lines((20, 60, -40), n=30, spread=(18, 8), length=(12, 30), dirn=(0, 0, 1), strength=1.0, seed=3,
+                        name="speedlines"), "streak")
+    # camera on the right rim, tilting steeply down across the gorge to the opposite wall and the river at its foot
+    k.camera((74, -30, 42), (-20, 95, -150), lens=24, roll=18)
+    k.post(mist=(60, 520, (0.66, 0.74, 0.92), 0.6), posterize=10, ink=0.8, saturation=1.1, contrast=6, vignette=0.15)

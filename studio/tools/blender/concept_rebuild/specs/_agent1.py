@@ -108,32 +108,81 @@ def raised_hands_figure(k, loc, m, face=0.0, h=1.75, seed=0, name="praying"):
     return o
 
 
-def fit_height(root, h):
-    """scale a kit root (empty + children) so its world bbox height is h; base stays on root z"""
-    import bpy
-    bpy.context.view_layer.update()
-    zs = []
-    for o in root.children_recursive:
-        if o.type == "MESH":
-            zs += [(o.matrix_world @ Vector(c)).z for c in o.bound_box]
-    if not zs:
-        return root
-    s = h / max(1e-6, max(zs) - min(zs))
-    root.scale = tuple(v * s for v in root.scale)
-    return root
-
-
-def mashal(k, loc, h=2.1, name="mashal", flame=(1.0, 0.55, 0.15), strength=30.0, light=60.0, lean=(0, 0)):
-    """hand-held flaming torch: dark staff + layered flame + small point light"""
-    x, y, z = loc
-    st = k.cyl(name + "_staff", 0.03, h, (x, y, z), k.mat("staff", (0.06, 0.04, 0.03), 0.8), seg=6, rot=(lean[0], lean[1], 0))
-    top = Vector((x, y, z)) + Vector((math.sin(math.radians(lean[1])), -math.sin(math.radians(lean[0])), 1)).normalized() * h
-    f1 = k.sphere(name + "_core", 0.09, tuple(top + Vector((0, 0, 0.12))), k.emission("flame_core", (1.0, 0.85, 0.45), strength * 1.5),
-                  seg=10, scale=(1, 1, 2.2))
-    f2 = k.sphere(name + "_outer", 0.17, tuple(top + Vector((0, 0, 0.2))), k.glow_falloff("flame_outer", flame, strength, 1.6),
-                  seg=12, scale=(1, 1, 2.0))
-    f1.visible_shadow = f2.visible_shadow = False
-    out = [st, f1, f2]
+def mashal(k, top, m_pole, flame_m, h=1.6, lean=(0, 0, 0), name="mashal", light=True, energy=60.0,
+           color=(1.0, 0.55, 0.18)):
+    """flaming mashal torch: pole ending at `top`, rag head and a tall flame tongue; optional warm point light"""
+    t = Vector(top)
+    d = Vector((lean[0], lean[1], 1.0)).normalized()
+    base = t - d * h
+    P = [k.cyl(name + "_pole", 0.03, h, (0, 0, 0), m_pole, seg=6)]
+    P[0].location = base
+    P[0].rotation_euler = d.to_track_quat("Z", "Y").to_euler()
+    P.append(k.sphere(name + "_rag", 0.08, tuple(t), m_pole, seg=8, scale=(1, 1, 1.4)))
+    fl = []
+    for j, (r, hh, off) in enumerate(((0.13, 0.55, 0.0), (0.08, 0.38, 0.06), (0.07, 0.3, -0.05))):
+        c = k.cyl(name + f"_flame{j}", r, hh, (t.x + off, t.y, t.z + 0.05), flame_m, seg=8, r2=0.0)
+        fl.append(c)
+    flame = k.join(fl, name + "_flame")
+    flame.visible_shadow = False
+    pole = k.join(P, name + "_pole")
     if light:
-        out.append(k.light("POINT", tuple(top + Vector((0, 0, 0.3))), color=flame, energy=light, size=0.2))
+        k.light("POINT", (t.x, t.y, t.z + 0.35), color=color, energy=energy, size=0.25)
+    return pole, flame
+
+
+def torch_bearer(k, loc, m, face=0.0, h=1.75, seed=0, name="bearer", hand="R", robe=True):
+    """low-poly silhouette figure (priest/warrior) with one arm raised forward holding a torch; returns (obj, hand_pt)"""
+    rnd = random.Random(seed)
+    s = h / 1.75
+    P = [k.cyl(name + "_legs", 0.17 * s if not robe else 0.3 * s, 0.85 * s, (0, 0, 0), m, seg=10, r2=0.2 * s),
+         k.cyl(name + "_torso", 0.21 * s, 0.6 * s, (0, 0, 0.85 * s), m, seg=8, r2=0.24 * s),
+         k.sphere(name + "_head", 0.12 * s, (0, 0, 1.6 * s), m, seg=10)]
+    if rnd.random() < 0.5:
+        P.append(k.cyl(name + "_tuft", 0.07 * s, 0.12 * s, (0, 0, 1.7 * s), m, seg=8, r2=0.0))
+    else:
+        P.append(k.cyl(name + "_helmet", 0.11 * s, 0.16 * s, (0, 0, 1.66 * s), m, seg=8, r2=0.02 * s))
+    sx = 1 if hand == "R" else -1
+    sh = Vector((sx * 0.24 * s, 0, 1.4 * s))
+    a = Vector((sx * 0.2, -0.35, 0.9)).normalized()
+    arm = k.cyl(name + "_arm", 0.05 * s, 0.62 * s, (0, 0, 0), m, seg=6, r2=0.04 * s)
+    arm.location = sh
+    arm.rotation_euler = a.to_track_quat("Z", "Y").to_euler()
+    P.append(arm)
+    hand_l = sh + a * 0.62 * s
+    o_sh = Vector((-sx * 0.24 * s, 0, 1.4 * s))
+    b = Vector((-sx * 0.15, 0.1, -1.0)).normalized()
+    arm2 = k.cyl(name + "_arm2", 0.05 * s, 0.6 * s, (0, 0, 0), m, seg=6, r2=0.04 * s)
+    arm2.location = o_sh
+    arm2.rotation_euler = b.to_track_quat("Z", "Y").to_euler()
+    P.append(arm2)
+    o = k.join(P, name)
+    rot = math.radians(face)
+    import mathutils
+    R = mathutils.Matrix.Rotation(rot, 4, "Z")
+    o.location = loc
+    o.rotation_euler = (0, 0, rot)
+    return o, Vector(loc) + (R @ hand_l)
+
+
+def open_rays(k, apex, target, n=12, length=60, spread=8.0, width=(0.5, 4.0), color=(1, 0.8, 0.4), strength=3.0, seed=0,
+              name="rays"):
+    """like k.light_rays but open-ended cones (no cap disc at the wide end, which reads as a flat disc facing the camera)"""
+    import bmesh
+    from mathutils import Matrix
+    rnd = random.Random(seed)
+    apex, target = Vector(apex), Vector(target)
+    axis = (target - apex).normalized()
+    m = k.glow_falloff(name + "_m", color, strength, 2.5)
+    out = []
+    for i in range(n):
+        d = (axis + Vector([rnd.uniform(-1, 1) for _ in range(3)]) * math.tan(math.radians(spread))).normalized()
+        L = length * rnd.uniform(0.6, 1.0)
+        bm = bmesh.new()
+        bmesh.ops.create_cone(bm, cap_ends=False, cap_tris=False, segments=16, radius1=rnd.uniform(*width), radius2=0.02,
+                              depth=L, matrix=Matrix.Translation((0, 0, L / 2)))
+        o = k.mesh_obj(f"{name}{i}", bm, m, smooth=True)
+        o.location = apex + d * L
+        o.rotation_euler = (-d).to_track_quat("Z", "Y").to_euler()
+        o.visible_shadow = False
+        out.append(o)
     return out

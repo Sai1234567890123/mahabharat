@@ -25,13 +25,17 @@
  "shots": [
   {
    "id": "S01",
+   "scene": "01",
    "dur": 6,
    "chars": [
     "@vyasa"
    ],
    "beat": "hook",
+   "shot_type": "establishing_wide",
    "panel": "hermitage_dawn",
    "camera": "Extreme wide, 24mm, slow push-in toward the thatched hut",
+   "lens_mm": 24,
+   "camera_move": "push_in",
    "action": "In a quiet forest hermitage at dawn, @vyasa sits still before the sacred fire, holding the entire epic in his mind.",
    "sound": "Forest river bed, early dawn birds, faint crackle of the fire altar.",
    "frame": "Wide establishing frame of a thatched Vedic hermitage under an ancient banyan tree by a misted river. @vyasa sits centered on a woven mat in quiet stillness beside the fire altar, eyes half-closed, stacks of tied palm-leaf bundles beside him.",
@@ -43,17 +47,36 @@
    "canon": {
     "lines": "413-418",
     "verdict": "canon"
+   },
+   "route": "ai",
+   "blockout": {
+    "set": "hermitage",
+    "at": "altar",
+    "cam": [
+     -1.5,
+     -7.8,
+     2.35
+    ],
+    "target": [
+     0.6,
+     2.5,
+     0.85
+    ]
    }
   },
   {
    "id": "S02",
+   "scene": "01",
    "dur": 5,
    "chars": [
     "@vyasa"
    ],
    "beat": "setup",
+   "shot_type": "hero_closeup",
    "panel": "vyasa_cu",
    "camera": "Medium close-up, 85mm, locked off",
+   "lens_mm": 46,
+   "camera_move": "locked",
    "action": "@vyasa opens his eyes, wondering who on earth can write down the vast poem he has composed.",
    "sound": "Low tanpura drone enters gently; quiet breath.",
    "frame": "@vyasa in medium close-up lit by warm altar firelight from below and cool dawn blue fill from behind, forehead tripundra marks crisp, hands resting calmly on his knees.",
@@ -64,20 +87,51 @@
    "ref": "",
    "grade": "C",
    "canon": {
-    "lines": "416-418, 445-446",
-    "verdict": "canon"
+    "lines": "417-418, 445-446",
+    "verdict": "dramatised",
+    "note": "He wonders how to teach it (418); 'no writer on earth' is said later, to Brahma (445-446)."
+   },
+   "route": "3d",
+   "blockout": {
+    "set": "hermitage",
+    "at": "vyasa_mat",
+    "cam": [
+     -0.58,
+     -1.95,
+     0.66
+    ],
+    "target": [
+     -1.42,
+     0.08,
+     0.74
+    ],
+    "set_cam": [
+     -0.58,
+     -1.95,
+     0.66
+    ],
+    "set_target": [
+     -1.42,
+     0.08,
+     0.36
+    ],
+    "note": "Re-aimed in layout v1: the set camera framed a seated figure's chest; see layout.md."
    }
   },
   {
    "id": "S03",
+   "scene": "02",
    "dur": 7,
    "chars": [
     "@brahma",
     "@vyasa"
    ],
    "beat": "accident",
+   "shot_type": "wide",
    "panel": "brahma_appears",
    "camera": "Locked symmetrical wide, 35mm, zero camera movement",
+   "lens_mm": 35,
+   "camera_move": "locked",
    "action": "The four-faced @brahma appears in soft golden light above a lotus seat; @vyasa rises with joined palms, bows, and walks around him.",
    "sound": "Pure harmonic chord swells softly; footsteps on packed earth.",
    "frame": "Strictly symmetrical sacred frame. Center: @brahma suspended upon an open pink-gold lotus radiating warm golden light against blue dawn mist. Foreground left: @vyasa standing with joined palms in reverence.",
@@ -90,19 +144,39 @@
    "grade": "A",
    "canon": {
     "lines": "418-427",
-    "verdict": "canon"
+    "verdict": "dramatised",
+    "note": "Lotus seat and light are our iconography; Ganguli: he orders a seat brought and walks round Brahma (423-427)."
+   },
+   "route": "3d",
+   "blockout": {
+    "set": "hermitage",
+    "at": "brahma_seat",
+    "cam": [
+     0.0,
+     -5.2,
+     1.35
+    ],
+    "target": [
+     0.0,
+     1.8,
+     1.58
+    ]
    }
   },
   {
    "id": "S04",
+   "scene": "02",
    "dur": 8,
    "chars": [
     "@vyasa",
     "@brahma"
    ],
    "beat": "setup",
+   "shot_type": "two_shot",
    "panel": "cosmos_montage",
    "camera": "Medium two-shot dissolving into three 1.5s painted cosmic flashes, then back",
+   "lens_mm": 35,
+   "camera_move": "slow_push",
    "action": "@vyasa speaks of all his poem contains—stars, oceans, dharma, and war—and says no writer exists on earth.",
    "sound": "Vyasa VO (lines 428-446 trimmed); brief distant ocean swell and war drum echo under the montage.",
    "frame": "Over @vyasa speaking to @brahma seated on the golden lotus, soft painted vision-layers drift in the firelight: constellations, sacred rivers, and tiny chariot silhouettes on Kurukshetra.",
@@ -116,18 +190,53 @@
    "canon": {
     "lines": "427-446",
     "verdict": "dramatised"
+   },
+   "route": "3d",
+   "dialogue": [
+    {
+     "who": "@vyasa",
+     "line": "O divine Brahma, by me a poem hath been composed which is greatly respected.",
+     "lang": "hi",
+     "lines": "428-429",
+     "on_screen": true
+    },
+    {
+     "who": "@vyasa",
+     "line": "But, after all, no writer of this work is to be found on earth.",
+     "lang": "hi",
+     "lines": "444-446",
+     "on_screen": true
+    }
+   ],
+   "blockout": {
+    "set": "hermitage",
+    "at": "vyasa_mat",
+    "cam": [
+     -1.95,
+     -2.35,
+     0.9
+    ],
+    "target": [
+     0.3,
+     1.4,
+     1.25
+    ]
    }
   },
   {
    "id": "S05",
+   "scene": "03",
    "dur": 5,
    "chars": [
     "@brahma",
     "@vyasa"
    ],
    "beat": "twist",
+   "shot_type": "medium",
    "panel": "think_of_ganesa",
    "camera": "Locked symmetrical medium shot on @brahma, 50mm",
+   "lens_mm": 40,
+   "camera_move": "locked",
    "action": "@brahma names Vyasa's work a true poem and counsels him: 'Think of Ganesa to write it,' then vanishes in light.",
    "sound": "Brahma VO: 'Let Ganesa be thought of, O Muni, for the purpose of writing the poem.' Single soft bell.",
    "frame": "Locked centered frame of four-faced @brahma glowing gently on his lotus seat, one palm raised in blessing.",
@@ -140,18 +249,46 @@
    "canon": {
     "lines": "450-461",
     "verdict": "canon"
+   },
+   "route": "3d",
+   "dialogue": [
+    {
+     "who": "@brahma",
+     "line": "Let Ganesa be thought of, O Muni, for the purpose of writing the poem.",
+     "lang": "hi",
+     "lines": "456-457",
+     "on_screen": true
+    }
+   ],
+   "blockout": {
+    "set": "hermitage",
+    "at": "brahma_seat",
+    "cam": [
+     0.0,
+     -4.3,
+     1.28
+    ],
+    "target": [
+     0.0,
+     1.5,
+     1.48
+    ]
    }
   },
   {
    "id": "S06",
+   "scene": "04",
    "dur": 6,
    "chars": [
     "@vyasa",
     "@ganesha"
    ],
    "beat": "setup",
+   "shot_type": "wide",
    "panel": "ganesha_arrives",
    "camera": "Locked symmetrical wide, 35mm, balanced left-right framing",
+   "lens_mm": 35,
+   "camera_move": "locked",
    "action": "@vyasa closes his eyes and calls @ganesha in thought; @ganesha appears before him and sits ready to write.",
    "sound": "Deep warm conch-like resonance, subtle chime as @ganesha manifests.",
    "frame": "Locked symmetrical frame across the hermitage mat: LEFT @vyasa seated calmly; RIGHT @ganesha seated with palm-leaf sheets arranged cleanly before him, sacred fire glowing at center.",
@@ -164,19 +301,48 @@
    "grade": "A",
    "canon": {
     "lines": "461-467",
-    "verdict": "canon"
+    "verdict": "canon",
+    "note": "Vyasa's request 465-467 added as dialogue."
+   },
+   "route": "3d",
+   "dialogue": [
+    {
+     "who": "@vyasa",
+     "line": "O guide of the Ganas! be thou the writer of the Bharata which I have formed in my imagination, and which I am about to repeat.",
+     "lang": "hi",
+     "lines": "465-467",
+     "on_screen": true
+    }
+   ],
+   "blockout": {
+    "set": "hermitage",
+    "at": "ganesha_mat",
+    "cam": [
+     0.0,
+     -5.4,
+     1.36
+    ],
+    "target": [
+     0.0,
+     0.4,
+     0.86
+    ]
    }
   },
   {
    "id": "S07",
+   "scene": "04",
    "dur": 6,
    "chars": [
     "@ganesha",
     "@vyasa"
    ],
    "beat": "twist",
+   "shot_type": "two_shot",
    "panel": "the_condition",
    "camera": "Over-the-shoulder two-shot alternating, 50mm",
+   "lens_mm": 45,
+   "camera_move": "locked",
    "action": "@ganesha states his condition that his pen never stop; @vyasa answers that he must not write what he has not understood. @ganesha says 'Om'.",
    "sound": "Ganesha VO & Vyasa VO (lines 471-475); low resonant 'Om' vibrates softly.",
    "frame": "@ganesha holding his stylus poised above fresh palm leaf, eyes steady on @vyasa across the fire.",
@@ -190,17 +356,59 @@
    "canon": {
     "lines": "471-475",
     "verdict": "canon"
+   },
+   "route": "3d",
+   "dialogue": [
+    {
+     "who": "@ganesha",
+     "line": "I will become the writer of thy work, provided my pen do not for a moment cease writing.",
+     "lang": "hi",
+     "lines": "471-472",
+     "on_screen": true
+    },
+    {
+     "who": "@vyasa",
+     "line": "Wherever there be anything thou dost not comprehend, cease to continue writing.",
+     "lang": "hi",
+     "lines": "473-474",
+     "on_screen": true
+    },
+    {
+     "who": "@ganesha",
+     "line": "Om!",
+     "lang": "hi",
+     "lines": "475",
+     "on_screen": true
+    }
+   ],
+   "blockout": {
+    "set": "hermitage",
+    "at": "ganesha_mat",
+    "cam": [
+     -1.95,
+     -1.85,
+     0.96
+    ],
+    "target": [
+     1.1,
+     -0.05,
+     0.42
+    ]
    }
   },
   {
    "id": "S08",
+   "scene": "04",
    "dur": 5,
    "chars": [
     "@ganesha"
    ],
    "beat": "setup",
+   "shot_type": "insert",
    "panel": "writing_speed",
    "camera": "Macro insert on palm leaf and stylus, 100mm, tracking along the line",
+   "lens_mm": 85,
+   "camera_move": "track",
    "action": "The stylus glides rapidly across incised palm-leaf strips, etching Sanskrit lines without pause as leaves stack up.",
    "sound": "Rhythmic crisp scratch of stylus on dry palm leaf, steady heartbeat pace.",
    "frame": "Close macro of @ganesha's hand driving a bronze stylus across pale-green/tan palm leaves, crisp incised grooves catching warm firelight.",
@@ -211,19 +419,39 @@
    "ref": "",
    "grade": "A",
    "canon": {
-    "lines": "475",
-    "verdict": "canon"
+    "lines": "475-477",
+    "verdict": "canon",
+    "note": "Incised marks stay illegible: no readable script in frame."
+   },
+   "route": "3d",
+   "blockout": {
+    "set": "hermitage",
+    "at": "scribe_board",
+    "cam": [
+     0.66,
+     -0.72,
+     0.42
+    ],
+    "target": [
+     0.98,
+     -0.22,
+     0.055
+    ]
    }
   },
   {
    "id": "S09",
+   "scene": "04",
    "dur": 6,
    "chars": [
     "@ganesha"
    ],
    "beat": "accident",
+   "shot_type": "medium",
    "panel": "broken_tusk",
    "camera": "Locked symmetrical medium frame, 50mm, 2-frame white-gold impact flash on the snap",
+   "lens_mm": 42,
+   "camera_move": "locked",
    "action": "His pen failing mid-verse, @ganesha immediately snaps off his right tusk and writes on without missing a beat.",
    "sound": "Sharp ivory crack, brief 2D flash hush, then immediate steady stylus scratching resuming.",
    "frame": "Locked centered frame of @ganesha: left hand steadies the palm leaves, right hand snaps the tip of his right ivory tusk and brings it straight down onto the leaf without breaking rhythm.",
@@ -237,18 +465,48 @@
    "canon": {
     "lines": "461-473 (tusk beat added)",
     "verdict": "added"
+   },
+   "route": "3d",
+   "blockout": {
+    "set": "hermitage",
+    "at": "ganesha_mat",
+    "cam": [
+     1.42,
+     -3.15,
+     0.86
+    ],
+    "target": [
+     1.36,
+     0.02,
+     0.78
+    ],
+    "set_cam": [
+     1.42,
+     -3.15,
+     0.86
+    ],
+    "set_target": [
+     1.3,
+     -0.08,
+     0.36
+    ],
+    "note": "Re-aimed in layout v1: the set camera framed a seated figure's chest; see layout.md."
    }
   },
   {
    "id": "S10",
+   "scene": "05",
    "dur": 6,
    "chars": [
     "@vyasa",
     "@ganesha"
    ],
    "beat": "reaction",
+   "shot_type": "two_shot",
    "panel": "the_knots",
    "camera": "Medium wide two-shot, 50mm, gentle slow push-in",
+   "lens_mm": 48,
+   "camera_move": "push_in",
    "action": "@vyasa knits a dense verse; even the omniscient @ganesha pauses briefly to ponder it while @vyasa composes ahead with a quiet smile.",
    "sound": "Stylus scratching stops abruptly; warm silence, quiet smile-breath from Vyasa, then writing resumes.",
    "frame": "@vyasa on the left composing effortlessly with a faint warm smile; @ganesha on the right holding his tusk-stylus poised just above the leaf, brows lifted in deep thought.",
@@ -262,18 +520,48 @@
    "canon": {
     "lines": "475-486",
     "verdict": "canon"
+   },
+   "route": "3d",
+   "blockout": {
+    "set": "hermitage",
+    "at": "altar",
+    "cam": [
+     0.0,
+     -5.2,
+     1.25
+    ],
+    "target": [
+     0.0,
+     0.15,
+     0.62
+    ],
+    "set_cam": [
+     0.0,
+     -3.95,
+     1.12
+    ],
+    "set_target": [
+     0.0,
+     0.15,
+     0.5
+    ],
+    "note": "Re-aimed in layout v1: the set camera framed a seated figure's chest; see layout.md."
    }
   },
   {
    "id": "S11",
+   "scene": "06",
    "dur": 6,
    "chars": [
     "@ganesha",
     "@vyasa"
    ],
    "beat": "setup",
+   "shot_type": "crane",
    "panel": "the_lamp",
    "camera": "Crane up from the palm-leaf firelight into warm golden radiance",
+   "lens_mm": 30,
+   "camera_move": "crane_up",
    "action": "Over the first verses of the Bharata, the light of the sacred fire swells like a lamp dispelling darkness across the earth.",
    "sound": "Warm tanpura drone swells into a luminous harmonic chord; fire crackle.",
    "frame": "From the incised palm-leaf verses glowing amber, a warm golden lamp-light expands outward into soft painted waves pushing back indigo night mist.",
@@ -285,15 +573,34 @@
    "canon": {
     "lines": "488-498",
     "verdict": "dramatised"
+   },
+   "route": "3d",
+   "blockout": {
+    "set": "hermitage",
+    "at": "altar",
+    "cam": [
+     1.42,
+     -1.28,
+     0.34
+    ],
+    "target": [
+     -0.15,
+     0.65,
+     1.15
+    ]
    }
   },
   {
    "id": "S12",
+   "scene": "06",
    "dur": 6,
    "chars": [],
    "beat": "twist",
+   "shot_type": "insert",
    "panel": "title_lamp",
    "camera": "Locked off, hold to final frame",
+   "lens_mm": 90,
+   "camera_move": "locked",
    "action": "The golden lamp flame settles at center as the darkness clears; the title card 'THE SCRIBE' fades in over the glow.",
    "sound": "One deep distant temple-conch resonance, drone fades gently to stillness.",
    "frame": "Minimalist locked frame: a single warm oil-lamp flame burning steadily in painted gold against deep umber, holding calm stillness.",
@@ -306,7 +613,69 @@
    "canon": {
     "lines": "496-498",
     "verdict": "dramatised"
+   },
+   "route": "3d",
+   "blockout": {
+    "set": "hermitage",
+    "at": "diya",
+    "cam": [
+     0.28,
+     -1.32,
+     0.25
+    ],
+    "target": [
+     0.5,
+     -0.74,
+     0.145
+    ]
    }
   }
- ]
+ ],
+ "route_status": "proposed 2026-12-11 by prasanna agent; sai approves (decision A: AI only for establishing_wide, crowd, sky, water)",
+ "layout_status": "v1 2026-12-11: layout_sc01.py over world/hermitage/hermitage_set.blend; see layout.md",
+ "scenes": [
+  {
+   "id": "01",
+   "title": "The Poem With No Writer",
+   "lines": "413-418",
+   "verdict": "canon",
+   "shots": "S01-S02"
+  },
+  {
+   "id": "02",
+   "title": "Brahma Comes",
+   "lines": "418-449",
+   "verdict": "canon",
+   "shots": "S03-S04"
+  },
+  {
+   "id": "03",
+   "title": "Think of Ganesa",
+   "lines": "450-461",
+   "verdict": "canon",
+   "shots": "S05"
+  },
+  {
+   "id": "04",
+   "title": "The Condition",
+   "lines": "461-475",
+   "verdict": "canon + added",
+   "shots": "S06-S09"
+  },
+  {
+   "id": "05",
+   "title": "The Knots",
+   "lines": "476-486",
+   "verdict": "canon",
+   "shots": "S10"
+  },
+  {
+   "id": "06",
+   "title": "The Lamp",
+   "lines": "488-498",
+   "verdict": "dramatised",
+   "shots": "S11-S12"
+  }
+ ],
+ "screen_direction": "Vyasa LEFT (-X) facing right; Ganesha RIGHT (+X) facing left; the fire altar and Brahma's lotus seat at centre."
 }

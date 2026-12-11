@@ -40,10 +40,10 @@ the scripts for each step are in [`PIPELINES.md`](PIPELINES.md); the house rules
 
 ## Hand-offs
 
-- Every piece of work is a task issue, a branch and a draft PR; sai merges. Several Claude accounts work at once, so each one claims its issue and folders first: see the routine in [`CLAUDE.md`](../CLAUDE.md).
+- Every piece of work is a branch and a draft PR; sai merges.
 - Big files (renders, meshes, Unreal content) go to the bucket or the PC folders in [`PROJECT_MAP.md`](PROJECT_MAP.md), never git.
 - Local agents (Antigravity/Gemini) take tasks through `AGENT_COMMUNICATION.md` and `studio/handoffs/`.
-- When a stage finishes, update the status table in `studio/pipeline.md` in the same PR (claim it in the issue first). For `docs/STATUS.md` and `docs/history.md`, add a note in `docs/changes/` instead; the Regenerate Action folds it in after merge.
+- When a stage finishes, update the status table in `studio/pipeline.md` in the same PR.
 
 ## Weekly rhythm
 

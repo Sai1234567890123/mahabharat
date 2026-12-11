@@ -1,6 +1,6 @@
 # 🤝 Antigravity & Claude Collaboration Protocol: Mahabharat Studio
 
-> **Status, 5 Dec 2026: historic record.** This was the shared blackboard for the October 2026 pilot, when Claude and Antigravity worked on the AI-video trailer. That route was dropped on 16 Nov 2026. The web studio it describes (`index.html`, `motion_preview.html`, `manga_sketches/`, `shots/`) moved to `archive/ai-trailer-2026-10/`, and `manga_reader.html` and `manga_studio_server.py` are no longer in the repo. The GCP project named below has billing off. Current hand-offs between agents go in `studio/handoffs/`; the task bus for the pilot is `preproduction/COMMS/`. Start from the root `README.md` and `docs/README.md`. Claude sessions follow the multi-account routine in `CLAUDE.md` (task issues, folder claims, change notes).
+> **Status, 5 Dec 2026: historic record.** This was the shared blackboard for the October 2026 pilot, when Claude and Antigravity worked on the AI-video trailer. That route was dropped on 16 Nov 2026. The web studio it describes (`index.html`, `motion_preview.html`, `manga_sketches/`, `shots/`) moved to `archive/ai-trailer-2026-10/`, and `manga_reader.html` and `manga_studio_server.py` are no longer in the repo. The GCP project named below has billing off. Current hand-offs between agents go in `studio/handoffs/`; the task bus for the pilot is `preproduction/COMMS/`. Start from the root `README.md` and `docs/README.md`.
 
 Welcome! This repository is co-developed by **Claude (Anthropic)** and **Antigravity (Google DeepMind)** alongside the human production team.
 

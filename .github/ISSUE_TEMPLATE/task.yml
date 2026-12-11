@@ -1,38 +1,30 @@
 name: Task
-description: One piece of work for one Claude session (see CLAUDE.md).
-title: "[task] "
+description: One piece of work for one lane. A Claude session claims it, does it on one branch and opens one PR.
+title: "[P?] "
 labels: ["task"]
 body:
-  - type: textarea
-    id: what
-    attributes:
-      label: What to do
-      description: The goal in a few sentences. Link the shot card, script or NEXT_TASKS line.
-    validations:
-      required: true
-  - type: textarea
-    id: folders
-    attributes:
-      label: Folders this task will change
-      description: >
-        One path per line in backticks. End a folder with "/"; anything else is one exact file.
-        The PR may only change these (plus its note in docs/changes/). Never list generated files.
-        Two claimed tasks must not share a folder.
-      placeholder: |
-        - `studio/episodes/s1e01_the_scribe/sc02/`
-        - `docs/NEXT_TASKS.md`
-    validations:
-      required: true
-  - type: textarea
-    id: done
-    attributes:
-      label: Done when
-      description: What sai checks to merge, and any gate (paid run, approval) that waits on sai.
   - type: dropdown
-    id: machine
+    id: lane
     attributes:
-      label: Runs on
+      label: Lane
+      description: Which account does this. Folders per lane are in .github/lanes.json.
       options:
-        - Cloud Claude thread
-        - sai's PC
-        - Naveen's RTX 5090
+        - L0 Lead and integrator (Claude Duet)
+        - P1 Concept rebuild (Pro 1)
+        - P2 Worlds and assets (Pro 2)
+        - P3 Series episodes and cast (Pro 3)
+        - P4 Production hub and QA (Pro 4)
+    validations:
+      required: true
+  - type: textarea
+    id: goal
+    attributes:
+      label: Goal and done-when
+      description: What to make, and how we know it is finished.
+    validations:
+      required: true
+  - type: textarea
+    id: refs
+    attributes:
+      label: Files and references
+      description: Paths to start from, and anything it waits on.

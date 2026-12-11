@@ -1,5 +1,5 @@
-# Checks every pull request. "tests" is the required check for merging to main.
-# "scope" checks the PR stays inside the folders its task issue claims (see CLAUDE.md).
+# Runs the tests and the QA gate on every pull request. Lane rules are checked separately by
+# lane-guard.yml. Rules: docs/TEAM_WORKFLOW.md.
 name: CI
 
 on:
@@ -8,7 +8,6 @@ on:
 
 permissions:
   contents: read
-  issues: read
   pull-requests: read
 
 concurrency:
@@ -32,27 +31,8 @@ jobs:
         # The "sheet is up to date" test is skipped here: generated files are rebuilt on main
         # by the Regenerate workflow after each merge, never in a PR.
         run: >
-          python -m pytest tools/studio_hub/tests tools/workflow/tests -q
+          python -m pytest tools/studio_hub/tests -q
           --deselect tools/studio_hub/tests/test_progress_sheet.py::test_real_sheet_up_to_date
       - name: QA gate (no new failures in files this PR touches)
         run: python tools/studio_hub/qa_gate.py --changed-only --base origin/main
-      - name: Change note file names
-        run: python tools/workflow/fold_changes.py --lint
 
-  scope:
-    if: github.event_name == 'pull_request'
-    runs-on: ubuntu-latest
-    timeout-minutes: 10
-    steps:
-      - uses: actions/checkout@v4
-        with:
-          fetch-depth: 0
-          filter: blob:none
-          sparse-checkout: tools/workflow
-      - uses: actions/setup-python@v5
-        with:
-          python-version: "3.13"
-      - name: PR stays inside its task
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: python tools/workflow/check_pr_scope.py --base origin/main

@@ -389,3 +389,53 @@ def ash_grade(nt, sat=0.15, lo=0.45, hi=0.75, cool=(0.82, 0.88, 1.0)):
     nt.links.new(src, mix.inputs["B"])
     nt.links.new(mix.outputs["Result"], out.inputs[0])
     return nt
+
+
+# ------------------------------------------------------------------------------------------------------------ impact frames
+def starburst(center, n=12, r0=0.3, length=(6, 14), width=(0.3, 1.4), color=(1, 0.9, 0.5), strength=8.0, seed=0,
+              name="burst", y=0.0, power=0.8):
+    """2D anime impact starburst: flat wedge rays radiating in the XZ plane (faces a camera at -Y)"""
+    rnd = random.Random(seed)
+    c = Vector(center)
+    m = k.glow_falloff(name + "_m", color, strength, power)
+    P = []
+    for i in range(n):
+        a = 2 * math.pi * i / n + rnd.uniform(-0.15, 0.15)
+        L = rnd.uniform(*length)
+        d = Vector((math.cos(a), y, math.sin(a)))
+        P.append(k.ribbon(f"{name}{i}", [c + d * r0, c + d * (r0 + L)], [rnd.uniform(*width) * 0.15, rnd.uniform(*width)], m,
+                          up=(0, 1, 0)))
+    o = k.join(P, name)
+    o.visible_shadow = False
+    return o
+
+
+def shards(center, n=50, r=(0.5, 4.0), size=(0.05, 0.35), color=(1, 0.95, 0.7), strength=12.0, seed=0, name="shards",
+           depth=1.0):
+    """sharp spark shards: thin emissive slivers pointing away from center"""
+    rnd = random.Random(seed)
+    c = Vector(center)
+    m = k.emission(name + "_m", color, strength)
+    P = []
+    for i in range(n):
+        d = Vector((rnd.uniform(-1, 1), rnd.uniform(-depth, depth), rnd.uniform(-1, 1))).normalized()
+        p = c + d * rnd.uniform(*r)
+        s = rnd.uniform(*size)
+        P.append(k.ribbon(f"{name}{i}", [p, p + d * s * 6], [s * 0.35, 0.0], m, up=(0, 1, 0)))
+    o = k.join(P, name)
+    o.visible_shadow = False
+    return o
+
+
+def rubble(center, spread, n=12, size=(0.3, 1.2), m=None, seed=0, name="debris"):
+    """jagged dark debris chunks (displaced low-poly icospheres)"""
+    rnd = random.Random(seed)
+    P = []
+    for i in range(n):
+        p = Vector(center) + Vector([rnd.uniform(-s, s) for s in spread])
+        s = rnd.uniform(*size)
+        o = k.sphere(f"{name}{i}", s, p, m, seg=5, scale=(rnd.uniform(0.6, 1.4), rnd.uniform(0.6, 1.4), rnd.uniform(0.5, 1.2)),
+                     smooth=False)
+        o.rotation_euler = (rnd.uniform(0, 3), rnd.uniform(0, 3), rnd.uniform(0, 3))
+        P.append(o)
+    return k.join(P, name)

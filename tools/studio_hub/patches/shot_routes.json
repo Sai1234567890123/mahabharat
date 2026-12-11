@@ -1,0 +1,189 @@
+{
+ "_how": "Proposed route / route_note per shot (qa_shots classifier, decision A of 9 Dec 2026). Nothing here is applied: after sai confirms, merge each entry into the shot with that id in the named shots.json and add \"route_status\" at the top, as the teaser does.",
+ "_summary": {
+  "studio/episodes/s1e01_the_scribe/sc01/shots.json": {
+   "ai": [
+    "S01"
+   ],
+   "3d": 11
+  },
+  "studio/episodes/s1e01_the_scribe/sc02/shots.json": {
+   "ai": [
+    "H01"
+   ],
+   "3d": 9
+  },
+  "studio/episodes/s1e01_the_scribe/sc03/shots.json": {
+   "ai": [],
+   "3d": 18
+  }
+ },
+ "files": {
+  "studio/episodes/s1e01_the_scribe/sc01/shots.json": {
+   "S01": {
+    "route": "ai",
+    "route_note": "Proposed by qa_shots, sai to confirm (decision A, 9 Dec 2026): wide/establishing (establishing, extreme wide, river, wide), hero(es) @vyasa only in an extreme wide: keep them 3D and composite on top, as the teaser's A02. Drive from our own Blender/Unreal layout render (depth + first frame) or a locked key frame."
+   },
+   "S02": {
+    "route": "3d",
+    "route_note": "Proposed by qa_shots, sai to confirm (decision A, 9 Dec 2026): hero(es) @vyasa in a close/medium framing (medium close-up); 3D rig."
+   },
+   "S03": {
+    "route": "3d",
+    "route_note": "Proposed by qa_shots, sai to confirm (decision A, 9 Dec 2026): hero(es) @brahma, @vyasa on screen and the shot is not an extreme wide/crowd/sky/water establishing shot; 3D rig."
+   },
+   "S04": {
+    "route": "3d",
+    "route_note": "Proposed by qa_shots, sai to confirm (decision A, 9 Dec 2026): hero(es) @brahma, @vyasa in a close/medium framing (medium, two-shot); 3D rig."
+   },
+   "S05": {
+    "route": "3d",
+    "route_note": "Proposed by qa_shots, sai to confirm (decision A, 9 Dec 2026): hero(es) @brahma, @vyasa in a close/medium framing (medium); 3D rig."
+   },
+   "S06": {
+    "route": "3d",
+    "route_note": "Proposed by qa_shots, sai to confirm (decision A, 9 Dec 2026): hero(es) @ganesha, @vyasa on screen and the shot is not an extreme wide/crowd/sky/water establishing shot; 3D rig."
+   },
+   "S07": {
+    "route": "3d",
+    "route_note": "Proposed by qa_shots, sai to confirm (decision A, 9 Dec 2026): hero(es) @ganesha, @vyasa in a close/medium framing (over-the-shoulder, two-shot); 3D rig."
+   },
+   "S08": {
+    "route": "3d",
+    "route_note": "Proposed by qa_shots, sai to confirm (decision A, 9 Dec 2026): hero(es) @ganesha in a close/medium framing (insert, macro); 3D rig."
+   },
+   "S09": {
+    "route": "3d",
+    "route_note": "Proposed by qa_shots, sai to confirm (decision A, 9 Dec 2026): hero(es) @ganesha in a close/medium framing (medium); 3D rig."
+   },
+   "S10": {
+    "route": "3d",
+    "route_note": "Proposed by qa_shots, sai to confirm (decision A, 9 Dec 2026): hero(es) @ganesha, @vyasa in a close/medium framing (medium wide, two-shot); 3D rig."
+   },
+   "S11": {
+    "route": "3d",
+    "route_note": "Proposed by qa_shots, sai to confirm (decision A, 9 Dec 2026): hero(es) @ganesha, @vyasa on screen and the shot is not an extreme wide/crowd/sky/water establishing shot; 3D rig."
+   },
+   "S12": {
+    "route": "3d",
+    "route_note": "Proposed by qa_shots, sai to confirm (decision A, 9 Dec 2026): no hero, but not clearly a wide/crowd/sky/water establishing shot; 3D rig."
+   }
+  },
+  "studio/episodes/s1e01_the_scribe/sc02/shots.json": {
+   "H01": {
+    "route": "ai",
+    "route_note": "Proposed by qa_shots, sai to confirm (decision A, 9 Dec 2026): extreme wide of a crowd (army, ranks, soldiers), hero(es) @dushmanta small in the crowd: keep them 3D and composite on top, as the teaser's A02. Drive from our own Blender/Unreal layout render (depth + first frame) or a locked key frame."
+   },
+   "H02": {
+    "route": "3d",
+    "route_note": "Proposed by qa_shots, sai to confirm (decision A, 9 Dec 2026): hero(es) @dushmanta in a close/medium framing (medium wide); 3D rig."
+   },
+   "H03": {
+    "route": "3d",
+    "route_note": "Proposed by qa_shots, sai to confirm (decision A, 9 Dec 2026): hero(es) @dushmanta on screen and the shot is not an extreme wide/crowd/sky/water establishing shot; 3D rig."
+   },
+   "H04": {
+    "route": "3d",
+    "route_note": "Proposed by qa_shots, sai to confirm (decision A, 9 Dec 2026): hero(es) @dushmanta in a close/medium framing (medium); 3D rig."
+   },
+   "H05": {
+    "route": "3d",
+    "route_note": "Proposed by qa_shots, sai to confirm (decision A, 9 Dec 2026): hero(es) @dushmanta on screen and the shot is not an extreme wide/crowd/sky/water establishing shot; 3D rig."
+   },
+   "H06": {
+    "route": "3d",
+    "route_note": "Proposed by qa_shots, sai to confirm (decision A, 9 Dec 2026): hero(es) @dushmanta, @shakuntala in a close/medium framing (medium, two-shot); 3D rig."
+   },
+   "H07": {
+    "route": "3d",
+    "route_note": "Proposed by qa_shots, sai to confirm (decision A, 9 Dec 2026): hero(es) @dushmanta, @shakuntala in a close/medium framing (close-up); 3D rig."
+   },
+   "H08": {
+    "route": "3d",
+    "route_note": "Proposed by qa_shots, sai to confirm (decision A, 9 Dec 2026): hero(es) @dushmanta, @shakuntala in a close/medium framing (medium, two-shot); 3D rig."
+   },
+   "H09": {
+    "route": "3d",
+    "route_note": "Proposed by qa_shots, sai to confirm (decision A, 9 Dec 2026): painted 2D still panels, not image-to-video (decision A's ai route is only for wides/crowds/sky/water plates); made in our own 2D/3D pipeline; 3D rig."
+   },
+   "H10": {
+    "route": "3d",
+    "route_note": "Proposed by qa_shots, sai to confirm (decision A, 9 Dec 2026): hero(es) @dushmanta, @shakuntala in a close/medium framing (medium close-up); 3D rig."
+   }
+  },
+  "studio/episodes/s1e01_the_scribe/sc03/shots.json": {
+   "V01": {
+    "route": "3d",
+    "route_note": "Proposed by qa_shots, sai to confirm (decision A, 9 Dec 2026): no hero, but not clearly a wide/crowd/sky/water establishing shot; 3D rig."
+   },
+   "V02": {
+    "route": "3d",
+    "route_note": "Proposed by qa_shots, sai to confirm (decision A, 9 Dec 2026): hero(es) @kanwa in a close/medium framing (medium wide); 3D rig."
+   },
+   "V03": {
+    "route": "3d",
+    "route_note": "Proposed by qa_shots, sai to confirm (decision A, 9 Dec 2026): hero(es) @kanwa, @shakuntala in a close/medium framing (close-up, insert); 3D rig."
+   },
+   "V04": {
+    "route": "3d",
+    "route_note": "Proposed by qa_shots, sai to confirm (decision A, 9 Dec 2026): hero(es) @dushmanta, @shakuntala in a close/medium framing (medium, two-shot); 3D rig."
+   },
+   "V05": {
+    "route": "3d",
+    "route_note": "Proposed by qa_shots, sai to confirm (decision A, 9 Dec 2026): hero(es) @shakuntala in a close/medium framing (medium close-up); 3D rig."
+   },
+   "V06": {
+    "route": "3d",
+    "route_note": "Proposed by qa_shots, sai to confirm (decision A, 9 Dec 2026): hero(es) @dushmanta in a close/medium framing (medium close-up); 3D rig."
+   },
+   "V07": {
+    "route": "3d",
+    "route_note": "Proposed by qa_shots, sai to confirm (decision A, 9 Dec 2026): hero(es) @dushmanta, @kanwa, @shakuntala in a close/medium framing (three-shot); 3D rig."
+   },
+   "V08": {
+    "route": "3d",
+    "route_note": "Proposed by qa_shots, sai to confirm (decision A, 9 Dec 2026): action beat (rides) with hero(es) @bharata_boy; 3D rig."
+   },
+   "V09": {
+    "route": "3d",
+    "route_note": "Proposed by qa_shots, sai to confirm (decision A, 9 Dec 2026): hero(es) @bharata_boy, @kanwa, @shakuntala in a close/medium framing (medium wide); 3D rig."
+   },
+   "V10": {
+    "route": "3d",
+    "route_note": "Proposed by qa_shots, sai to confirm (decision A, 9 Dec 2026): hero(es) @bharata_boy, @shakuntala on screen and the shot is not an extreme wide/crowd/sky/water establishing shot; 3D rig."
+   },
+   "V11": {
+    "route": "3d",
+    "route_note": "Proposed by qa_shots, sai to confirm (decision A, 9 Dec 2026): hero(es) @bharata_boy, @dushmanta, @shakuntala in a close/medium framing (close-up); 3D rig."
+   },
+   "V12": {
+    "route": "3d",
+    "route_note": "Proposed by qa_shots, sai to confirm (decision A, 9 Dec 2026): hero(es) @shakuntala in a close/medium framing (medium close-up); 3D rig."
+   },
+   "V13": {
+    "route": "3d",
+    "route_note": "Proposed by qa_shots, sai to confirm (decision A, 9 Dec 2026): hero(es) @dushmanta in a close/medium framing (medium close-up); 3D rig."
+   },
+   "V14": {
+    "route": "3d",
+    "route_note": "Proposed by qa_shots, sai to confirm (decision A, 9 Dec 2026): hero(es) @bharata_boy, @dushmanta, @shakuntala on screen and the shot is not an extreme wide/crowd/sky/water establishing shot; 3D rig."
+   },
+   "V15": {
+    "route": "3d",
+    "route_note": "Proposed by qa_shots, sai to confirm (decision A, 9 Dec 2026): hero(es) @bharata_boy, @dushmanta, @shakuntala on screen and the shot is not an extreme wide/crowd/sky/water establishing shot; 3D rig."
+   },
+   "V16": {
+    "route": "3d",
+    "route_note": "Proposed by qa_shots, sai to confirm (decision A, 9 Dec 2026): hero(es) @bharata_boy, @dushmanta, @shakuntala in a close/medium framing (medium wide, three-shot); 3D rig."
+   },
+   "V17": {
+    "route": "3d",
+    "route_note": "Proposed by qa_shots, sai to confirm (decision A, 9 Dec 2026): hero(es) @bharata_boy, @dushmanta on screen and the shot is not an extreme wide/crowd/sky/water establishing shot; 3D rig."
+   },
+   "V18": {
+    "route": "3d",
+    "route_note": "Proposed by qa_shots, sai to confirm (decision A, 9 Dec 2026): hero(es) @ganesha, @vyasa on screen and the shot is not an extreme wide/crowd/sky/water establishing shot; 3D rig."
+   }
+  }
+ }
+}

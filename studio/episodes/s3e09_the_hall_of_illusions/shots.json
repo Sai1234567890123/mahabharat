@@ -1,0 +1,3603 @@
+{
+ "episode": "s3e09_the_hall_of_illusions",
+ "season": 3,
+ "ep": 9,
+ "title": "The Hall of Illusions",
+ "runtime_s": 1200,
+ "aspect": "16:9 with 9:16 safe centre band",
+ "source": "Ganguli, Sabha Parva (mahabharat-research/source/B02-sabha.txt) lines 60-4740 (B02C001-B02C047)",
+ "location": "Indraprastha and the Maya Sabha (malachite-green and gold columns, gem inlay, crystal floors and a crystal lotus tank), Girivraja in Magadha ringed by five hills, the Rajasuya ground. Strictly Vedic-era material culture: no carved stone temples with idols, no paper, no stirrups, no Western armour.",
+ "scenes": [
+  {
+   "id": "sc01",
+   "title": "The Debt of Fire",
+   "dur_s": 70,
+   "lines": "73-113",
+   "verdict": "canon",
+   "matched_ue5_world": "/Game/Unbuilt/L_Khandava",
+   "world_code": "KHD",
+   "location": "Edge of the burnt Khandava forest on the Yamuna bank at dawn: grey ash plain, charred trunks, thin smoke columns, river light.",
+   "screen_direction": "Arjuna and Krishna LEFT facing right; Maya RIGHT facing left, kneeling at first."
+  },
+  {
+   "id": "sc02",
+   "title": "Fourteen Months",
+   "dur_s": 80,
+   "lines": "117-138, 229-317",
+   "verdict": "canon + dramatised",
+   "matched_ue5_world": "/Game/Unbuilt/L_MayaSabha",
+   "world_code": "MYS",
+   "location": "The Maya Sabha site at Indraprastha, from foundation rites to the finished hall: gold columns, gem walls, the crystal tank with crystal stairs; one cutaway to lake Vindu north of Kailasa.",
+   "screen_direction": "Maya LEFT facing right when giving gifts; Bhima and Arjuna RIGHT facing left."
+  },
+  {
+   "id": "sc03",
+   "title": "The Hall of Gems",
+   "dur_s": 70,
+   "lines": "322-404, 413-431, 796-812",
+   "verdict": "dramatised",
+   "matched_ue5_world": "/Game/Unbuilt/L_MayaSabha",
+   "world_code": "MYS",
+   "location": "Inside the finished Maya Sabha on the day of entry: malachite-green and gold columns, gem inlay, kings seated in rows, Gandharva singers in the galleries.",
+   "screen_direction": "Yudhishthira centre on the dais; Narada enters from LEFT and faces right toward him."
+  },
+  {
+   "id": "sc04",
+   "title": "A Message From Pandu",
+   "dur_s": 75,
+   "lines": "1331-1411",
+   "verdict": "canon",
+   "matched_ue5_world": "/Game/Unbuilt/L_MayaSabha",
+   "world_code": "MYS",
+   "location": "The Maya Sabha at night, lamps low; Narada's account opens two painted vignettes: Indra's hall in the clouds and the region of the Pitris.",
+   "screen_direction": "Narada LEFT facing right; Yudhishthira RIGHT facing left (a counsel, not a confrontation)."
+  },
+  {
+   "id": "sc05",
+   "title": "Krishna's Counsel",
+   "dur_s": 85,
+   "lines": "1413-1567, 1743-1824, 1880-2068, 2145-2231",
+   "verdict": "canon + dramatised",
+   "matched_ue5_world": "/Game/Unbuilt/L_MayaSabha",
+   "world_code": "MYS",
+   "location": "Indraprastha: Krishna's chariot at the gate, then a private council chamber off the Maya Sabha; one painted vignette of Magadha's royal birth room.",
+   "screen_direction": "Krishna LEFT facing right; Yudhishthira RIGHT facing left; Bhima and Arjuna behind Krishna on the LEFT."
+  },
+  {
+   "id": "sc06",
+   "title": "The Wrong Gate",
+   "dur_s": 80,
+   "lines": "2233-2496",
+   "verdict": "canon",
+   "matched_ue5_world": "/Game/Unbuilt/L_HillKingdoms",
+   "world_code": "HLK",
+   "location": "Girivraja, Magadha's capital ringed by five wooded hills; the Chaityaka peak with its three great drums; Jarasandha's hall during a fire sacrifice.",
+   "screen_direction": "Krishna, Bhima and Arjuna LEFT facing right; Jarasandha RIGHT facing left. Never cross the line."
+  },
+  {
+   "id": "sc07",
+   "title": "Fourteen Days",
+   "dur_s": 95,
+   "lines": "2499-2573",
+   "verdict": "canon + dramatised",
+   "matched_ue5_world": "/Game/Unbuilt/L_HillKingdoms",
+   "world_code": "HLK",
+   "location": "The wrestling lists inside Girivraja: a packed-earth ring, a solid mass of citizens around it, torches by night, from the first to the fourteenth lunar day of Kartika.",
+   "screen_direction": "Bhima LEFT facing right; Jarasandha RIGHT facing left; Krishna and Arjuna at the LEFT edge of the ring."
+  },
+  {
+   "id": "sc08",
+   "title": "Broken in Twain",
+   "dur_s": 80,
+   "lines": "2581-2625",
+   "verdict": "canon + dramatised",
+   "matched_ue5_world": "/Game/Unbuilt/L_HillKingdoms",
+   "world_code": "HLK",
+   "location": "The same lists before dawn on the fourteenth night; the palace gate; Shiva's temple where the captive kings are held; Jarasandha's celestial chariot.",
+   "screen_direction": "Bhima LEFT facing right; Jarasandha RIGHT facing left until the lift; the break is shown only as shadow and light."
+  },
+  {
+   "id": "sc09",
+   "title": "Tribute of the Four Quarters",
+   "dur_s": 60,
+   "lines": "2735-3289",
+   "verdict": "dramatised",
+   "matched_ue5_world": "/Game/Cities/Indraprastha/L_Indraprastha",
+   "world_code": "IND",
+   "location": "Montage of the four conquests: the White Mountains in the north, Chedi in the east, the southern sea coast, the western desert; tribute pouring into Indraprastha.",
+   "screen_direction": "Each brother moves screen LEFT to RIGHT outward, and RIGHT to LEFT on the return home."
+  },
+  {
+   "id": "sc10",
+   "title": "The Rajasuya",
+   "dur_s": 75,
+   "lines": "3291-3592",
+   "verdict": "canon",
+   "matched_ue5_world": "/Game/Cities/Indraprastha/L_Indraprastha",
+   "world_code": "IND",
+   "location": "The Rajasuya ground at Indraprastha: the stepped fire altar, sacrificial posts with gold bands, white guest mansions, tribute heaps of gold and cloth.",
+   "screen_direction": "Yudhishthira LEFT facing right greeting the elders who arrive from RIGHT."
+  },
+  {
+   "id": "sc11",
+   "title": "The First Honour",
+   "dur_s": 80,
+   "lines": "3601-3691",
+   "verdict": "canon",
+   "matched_ue5_world": "/Game/Cities/Indraprastha/L_Indraprastha",
+   "world_code": "IND",
+   "location": "The sacrificial enclosure on the last day: kings and Brahmana sages seated in rows around the altar, Narada among them; the Arghya vessel.",
+   "screen_direction": "Krishna LEFT facing right; Shishupala RIGHT facing left; Bhishma and Sahadeva between, centre-left."
+  },
+  {
+   "id": "sc12",
+   "title": "A Hundred Pardons",
+   "dur_s": 90,
+   "lines": "3696-3712, 4106-4130, 4138-4185",
+   "verdict": "canon + dramatised",
+   "matched_ue5_world": "/Game/Cities/Indraprastha/L_Indraprastha",
+   "world_code": "IND",
+   "location": "The sacrificial enclosure, the kings now split and angry; one painted flashback to the palace of Chedi years before.",
+   "screen_direction": "Krishna LEFT facing right; Shishupala RIGHT facing left; Bhima and Bhishma centre-left."
+  },
+  {
+   "id": "sc13",
+   "title": "The Discus",
+   "dur_s": 90,
+   "lines": "4304-4376",
+   "verdict": "canon + dramatised",
+   "matched_ue5_world": "/Game/Cities/Indraprastha/L_Indraprastha",
+   "world_code": "IND",
+   "location": "The sacrificial enclosure at the moment of the challenge; the sacrificial fire behind Shishupala; a cloudless sky that rains.",
+   "screen_direction": "Krishna LEFT facing right; Shishupala RIGHT facing left. The sacred frames are locked and symmetrical on Krishna."
+  },
+  {
+   "id": "sc14",
+   "title": "The Floor That Was Water",
+   "dur_s": 105,
+   "lines": "4505-4551, 4470-4472, 4574-4603",
+   "verdict": "canon",
+   "matched_ue5_world": "/Game/Unbuilt/L_MayaSabha",
+   "world_code": "MYS",
+   "location": "The empty Maya Sabha after the Rajasuya: crystal floors that look like water, a lotus lake that looks like a floor, crystal doors, open galleries.",
+   "screen_direction": "Duryodhana enters from RIGHT and moves LEFT; the Pandavas watch from the LEFT gallery facing right."
+  },
+  {
+   "id": "sc15",
+   "title": "A Shallow Tank in Summer",
+   "dur_s": 65,
+   "lines": "4600-4668, 4723-4740",
+   "verdict": "canon",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "world_code": "HST",
+   "location": "The road from Indraprastha to Hastinapur at dusk: a single chariot, dry fields, a dried-up roadside tank.",
+   "screen_direction": "The chariot travels RIGHT to LEFT (away from Indraprastha); Duryodhana LEFT in the car, Shakuni RIGHT."
+  }
+ ],
+ "shots": [
+  {
+   "id": "E09-01-01",
+   "scene": "sc01",
+   "dur": 16,
+   "chars": [],
+   "beat": "hook",
+   "shot_type": "establishing_wide",
+   "panel": "khandava_ash_dawn",
+   "camera": "Extreme wide, 24mm, slow push-in over the ash plain",
+   "lens_mm": 24,
+   "camera_move": "slow push-in",
+   "action": "The burnt Khandava lies grey and still at dawn; three small figures stand at its edge by the Yamuna.",
+   "frame": "Extreme wide of a flat grey ash plain, charred black trunks standing like posts, thin smoke columns rising straight in still air, the Yamuna a pale band at the left, a cool blue dawn sky with a gold rim on the horizon. Three tiny figures at lower left, 4 percent of frame height.",
+   "motion": [
+    "0-8s: slow push-in; smoke columns drift and thin.",
+    "8-16s: first sun touches the river; ash motes lift in the light."
+   ],
+   "sound": "Low wind over ash, last embers ticking, a far river; no music until 10s, then a single low drone.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Land and sky only: drive from our Blender/Unreal L_Khandava layout render (depth + first frame); the three figures are our 3D rigs composited on top, never generated.",
+   "matched_ue5_world": "/Game/Unbuilt/L_Khandava",
+   "assets": {
+    "megascans": [
+     "MS-06a51e44",
+     "MS-35259aaa",
+     "MS-f59de7c3"
+    ],
+    "polyhaven": [
+     "PO-qwantani_dawn_puresky"
+    ],
+    "freesound": [
+     "FS-779877",
+     "FS-518090"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "73-77",
+    "verdict": "dramatised"
+   }
+  },
+  {
+   "id": "E09-01-02",
+   "scene": "sc01",
+   "dur": 14,
+   "chars": [
+    "@maya",
+    "@arjuna",
+    "@krishna"
+   ],
+   "beat": "setup",
+   "shot_type": "two_shot",
+   "panel": "maya_joined_hands",
+   "camera": "Medium two-shot, 50mm, locked off at eye level",
+   "lens_mm": 50,
+   "camera_move": "locked off",
+   "action": "@maya, saved from the fire, kneels with joined hands and asks @arjuna what he can do for him; @arjuna gently declines.",
+   "frame": "LEFT: @arjuna standing, bow unstrung at his side, @krishna a half step behind him. RIGHT: @maya kneeling on the ash with joined hands, soot on his shoulders, facing left. Warm low sun from behind the camera, blue shadow on the ash.",
+   "motion": [
+    "0-7s: @maya lifts his joined hands and speaks.",
+    "7-14s: @arjuna shakes his head kindly and opens one palm: nothing is owed."
+   ],
+   "sound": "Ash wind under; soft cloth Foley; dialogue.",
+   "dialogue": [
+    {
+     "who": "@maya",
+     "line": "You saved me from Krishna and from the fire. Tell me what I can do for you.",
+     "lang": "hi",
+     "lines": "73-77"
+    },
+    {
+     "who": "@arjuna",
+     "line": "You have done enough by offering. Go where you like, and be our friend.",
+     "lang": "hi",
+     "lines": "80-84"
+    }
+   ],
+   "grade": "B",
+   "route": "3d",
+   "route_note": "Hero on screen: 3D rig in Blender 5.3 / UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Khandava",
+   "assets": {
+    "built": [
+     "CAST-arjuna",
+     "CAST-krishna"
+    ],
+    "megascans": [
+     "MS-06a51e44"
+    ],
+    "mixamo": [
+     "MX-Kneeling_Idle_fbx_Kneeling_Idle"
+    ],
+    "freesound": [
+     "FS-518090"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "73-84",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E09-01-03",
+   "scene": "sc01",
+   "dur": 12,
+   "chars": [
+    "@maya"
+   ],
+   "beat": "setup",
+   "shot_type": "medium",
+   "panel": "maya_viswakarma",
+   "camera": "Medium close-up, 85mm, slow push-in",
+   "lens_mm": 85,
+   "camera_move": "slow push-in",
+   "action": "@maya insists: he is a great artist, a Viswakarma among the Danavas, and wants to make something.",
+   "frame": "@maya in medium close-up, facing left, eyes bright, an architect's measuring cord looped at his waist, ash behind him going soft in the depth of field. Gold key on his face, blue fill.",
+   "motion": [
+    "0-6s: push-in as he speaks with pride.",
+    "6-12s: his hands shape the outline of a building in the air."
+   ],
+   "sound": "Low drone; a faint metallic shimmer on his gesture.",
+   "dialogue": [
+    {
+     "who": "@maya",
+     "line": "I am a great artist, a Viswakarma among the Danavas. Let me make something for you.",
+     "lang": "hi",
+     "lines": "88-91"
+    }
+   ],
+   "grade": "B",
+   "route": "3d",
+   "route_note": "Hero on screen: 3D rig in Blender 5.3 / UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Khandava",
+   "assets": {
+    "megascans": [
+     "MS-f59de7c3"
+    ],
+    "mixamo": [
+     "MX-Talking_fbx_Talking"
+    ],
+    "freesound": [
+     "FS-266414"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "86-91",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E09-01-04",
+   "scene": "sc01",
+   "dur": 14,
+   "chars": [
+    "@arjuna",
+    "@krishna",
+    "@maya"
+   ],
+   "beat": "twist",
+   "shot_type": "over_shoulder",
+   "panel": "arjuna_turns_to_krishna",
+   "camera": "Over-the-shoulder from behind @maya, 50mm, slow arc to the left",
+   "lens_mm": 50,
+   "camera_move": "slow arc",
+   "action": "@arjuna turns the offer over to @krishna: do something for him instead.",
+   "frame": "Over @maya's shoulder (RIGHT foreground, soft) onto @arjuna LEFT, who turns toward @krishna beside him. @krishna, blue-skinned, peacock feather in his hair, listens with a slight smile.",
+   "motion": [
+    "0-7s: @arjuna speaks to @maya.",
+    "7-14s: slow arc as @arjuna turns and gestures to @krishna."
+   ],
+   "sound": "Dialogue; river under.",
+   "dialogue": [
+    {
+     "who": "@arjuna",
+     "line": "Do something for Krishna. That will repay me.",
+     "lang": "hi",
+     "lines": "95-98"
+    }
+   ],
+   "grade": "B",
+   "route": "3d",
+   "route_note": "Hero on screen: 3D rig in Blender 5.3 / UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Khandava",
+   "assets": {
+    "built": [
+     "CAST-arjuna",
+     "CAST-krishna"
+    ],
+    "megascans": [
+     "MS-35259aaa"
+    ],
+    "freesound": [
+     "FS-518090"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "92-98",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E09-01-05",
+   "scene": "sc01",
+   "dur": 14,
+   "chars": [
+    "@krishna"
+   ],
+   "beat": "resolution",
+   "shot_type": "hero_closeup",
+   "panel": "krishna_asks_for_hall",
+   "camera": "Close-up, 85mm, locked off",
+   "lens_mm": 85,
+   "camera_move": "locked off",
+   "action": "@krishna thinks for a moment, then asks @maya for a hall no man could copy, joining godly, asuric and human design.",
+   "frame": "@krishna in close-up, LEFT third, facing right, eyes lowered in thought, dawn gold on his cheek, the river light behind him. Calm, symmetrical in the head.",
+   "motion": [
+    "0-5s: he reflects, eyes lowered.",
+    "5-14s: he looks up and speaks; the drone resolves into the episode's motif."
+   ],
+   "sound": "Low drone resolves to a single sustained note; dialogue.",
+   "dialogue": [
+    {
+     "who": "@krishna",
+     "line": "Build a hall for Yudhishthira that men cannot copy, even after studying it from within: godly, asuric and human design in one.",
+     "lang": "hi",
+     "lines": "103-113"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero on screen: 3D rig in Blender 5.3 / UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Khandava",
+   "assets": {
+    "built": [
+     "CAST-krishna"
+    ],
+    "freesound": [
+     "FS-875778"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "99-113",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E09-02-01",
+   "scene": "sc02",
+   "dur": 14,
+   "chars": [
+    "@maya",
+    "@yudhishthira"
+   ],
+   "beat": "setup",
+   "shot_type": "medium",
+   "panel": "foundation_rites",
+   "camera": "Medium wide, 35mm, slow crane up",
+   "lens_mm": 35,
+   "camera_move": "slow crane up",
+   "action": "@maya performs the foundation rites on an auspicious day, feeds the Brahmanas sweet milk-rice, and measures out a plot five thousand cubits square.",
+   "frame": "A cleared plain beside new Indraprastha. @maya kneels at a small fire altar with a measuring cord stretched to pegs; Brahmanas eat milk-rice from leaf plates in a row; @yudhishthira watches with joined hands. Morning light, dust in the air.",
+   "motion": [
+    "0-7s: @maya pulls the cord taut between two pegs.",
+    "7-14s: crane up reveals the vast square marked out in the earth."
+   ],
+   "sound": "Vedic chant bed, fire crackle, cord snap; no dialogue.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "3d",
+   "route_note": "Hero on screen: 3D rig in Blender 5.3 / UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_MayaSabha",
+   "assets": {
+    "planned": [
+     "PLAN-043"
+    ],
+    "india_pack": [
+     "havan_kund",
+     "kalash"
+    ],
+    "freesound": [
+     "FS-553453",
+     "FS-779877"
+    ],
+    "megascans": [
+     "MS-229dfc91"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "124-138",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E09-02-02",
+   "scene": "sc02",
+   "dur": 14,
+   "chars": [
+    "@maya"
+   ],
+   "beat": "transition",
+   "shot_type": "water",
+   "panel": "vindu_lake",
+   "camera": "Extreme wide, 24mm, slow descent over the lake",
+   "lens_mm": 24,
+   "camera_move": "slow descent",
+   "action": "Far north of Kailasa, beside a peak of gems, @maya lifts the hidden club and the conch Devadatta out of lake Vindu.",
+   "frame": "Extreme wide of a still mountain lake under a peak that glints with gem-like rock, snow ridges behind, thin mist on the water. At lower centre a tiny figure stands waist-deep raising a heavy gold-knobbed club; a white conch glows at the water's edge.",
+   "motion": [
+    "0-8s: slow descent toward the lake; mist parts.",
+    "8-14s: the small figure lifts the club; rings spread across the water."
+   ],
+   "sound": "High mountain wind, deep water lap, one low bell-like resonance when the club breaks the surface.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Lake, peaks and sky only: drive from our L_Himalaya layout render (depth + first frame); Maya, the club and the conch are 3D and composited on top.",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "assets": {
+    "megascans": [
+     "MS-82a92999",
+     "MS-975dd55b"
+    ],
+    "polyhaven": [
+     "PO-winter_lake_01"
+    ],
+    "freesound": [
+     "FS-518090",
+     "FS-440600"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "249-275",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E09-02-03",
+   "scene": "sc02",
+   "dur": 14,
+   "chars": [
+    "@maya",
+    "@bhima",
+    "@arjuna"
+   ],
+   "beat": "setup",
+   "shot_type": "two_shot",
+   "panel": "club_and_conch",
+   "camera": "Medium three-shot, 50mm, locked off",
+   "lens_mm": 50,
+   "camera_move": "locked off",
+   "action": "@maya gives @bhima the great club and @arjuna the conch Devadatta, whose sound makes all creatures tremble.",
+   "frame": "LEFT: @maya holding out a heavy club studded with gold knobs. RIGHT: @bhima taking it with both hands, @arjuna beside him already holding a large white conch. Half-built gold columns behind them.",
+   "motion": [
+    "0-7s: @bhima takes the club and weighs it, grinning.",
+    "7-14s: @arjuna lifts the conch toward his lips but does not blow yet."
+   ],
+   "sound": "Heavy metal weight Foley, a faint conch breath at the end; construction knocks far off.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "3d",
+   "route_note": "Hero on screen: 3D rig in Blender 5.3 / UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_MayaSabha",
+   "assets": {
+    "built": [
+     "SM_krk_gada",
+     "SM_krk_conch",
+     "CAST-bhima",
+     "CAST-arjuna"
+    ],
+    "india_pack": [
+     "gada",
+     "shankha"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "276-279",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E09-02-04",
+   "scene": "sc02",
+   "dur": 22,
+   "chars": [],
+   "beat": "reveal",
+   "shot_type": "establishing_wide",
+   "panel": "sabha_rises",
+   "camera": "Extreme wide, 24mm, slow push-in from low angle",
+   "lens_mm": 24,
+   "camera_move": "slow push-in",
+   "action": "Over fourteen months the hall rises like a mass of new clouds and shines as if it were on fire, gold columns and gem walls darkening even the sun.",
+   "frame": "Extreme wide of the finished Maya Sabha above Indraprastha's roofs: gold columns, malachite-green and gem-inlaid walls, archways of gold, a glow that mixes daylight and an inner light so the whole hall looks lit from within. Huge guardian Rakshasas stand as dark distant silhouettes on the terraces.",
+   "motion": [
+    "0-8s: time-lapse of scaffolds and columns rising, seasons passing in the light.",
+    "8-16s: scaffolds fall away; the hall flares gold-white as the sun hits it.",
+    "16-22s: slow push-in toward the main archway."
+   ],
+   "sound": "Drone builds with layered tanpura and a slow drum swell; birdsong returns at the end.",
+   "dialogue": [],
+   "grade": "S",
+   "route": "3d",
+   "route_note": "Hero set reveal of L_MayaSabha: full 3D in UE 5.8 (an establishing_wide may go ai, but this is the episode's signature image).",
+   "matched_ue5_world": "/Game/Unbuilt/L_MayaSabha",
+   "assets": {
+    "planned": [
+     "PLAN-043",
+     "PLAN-048"
+    ],
+    "ambientcg": [
+     "AM-Marble016",
+     "AM-Onyx015"
+    ],
+    "megascans": [
+     "MS-e937396d",
+     "MS-8c6056de"
+    ],
+    "freesound": [
+     "FS-614404"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "279-297",
+    "verdict": "dramatised"
+   }
+  },
+  {
+   "id": "E09-02-05",
+   "scene": "sc02",
+   "dur": 16,
+   "chars": [],
+   "beat": "setup",
+   "shot_type": "water",
+   "panel": "crystal_tank_plant",
+   "camera": "Medium wide, 35mm, slow lateral track along the bank",
+   "lens_mm": 35,
+   "camera_move": "slow lateral track",
+   "action": "Inside the hall, the peerless tank: crystal stairs, lotuses of dark gems, golden fish, water so clear that many kings later mistake it for land and fall in.",
+   "frame": "A long tank set into a marble floor. Crystal steps lead down into water so clear the bottom shows without a ripple; lotuses with leaves of dark green gems and stalks of bright jewels; golden fish and tortoises. The far bank is marble set with pearls. No people.",
+   "motion": [
+    "0-8s: slow track along the bank; a golden fish turns.",
+    "8-16s: the track stops where the floor and the water meet and cannot be told apart."
+   ],
+   "sound": "Soft fountain babble, a single fish plop, a crystal ring tone that returns in sc14.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "The illusion surface must match sc14 exactly, so it stays a 3D shader set (refraction depth locked), not generated.",
+   "matched_ue5_world": "/Game/Unbuilt/L_MayaSabha",
+   "assets": {
+    "planned": [
+     "PLAN-043"
+    ],
+    "megascans": [
+     "MS-96391dd8",
+     "MS-8eed0e35"
+    ],
+    "ambientcg": [
+     "AM-Marble021"
+    ],
+    "freesound": [
+     "FS-738777",
+     "FS-636437"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "297-308",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E09-03-01",
+   "scene": "sc03",
+   "dur": 16,
+   "chars": [
+    "@yudhishthira"
+   ],
+   "beat": "setup",
+   "shot_type": "crowd",
+   "panel": "entry_feast",
+   "camera": "Extreme wide, 24mm, slow crane down into the hall",
+   "lens_mm": 24,
+   "camera_move": "slow crane down",
+   "action": "@yudhishthira enters the hall after feeding ten thousand Brahmanas; music plays and kings and sages take their seats.",
+   "frame": "Extreme wide inside the Maya Sabha: rows of seated kings and sages along the columns, garlands, musicians in the galleries, cows with gilded horns being given away at the far end. @yudhishthira small at the centre walking toward the dais.",
+   "motion": [
+    "0-8s: crane down from the gem ceiling.",
+    "8-16s: the crowd turns toward the dais as the king walks in."
+   ],
+   "sound": "Festival music: drums, flutes, conches; a crowd murmur.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Crowd of seated kings only: drive from our L_MayaSabha layout render (depth + first frame) and our PLAN-025 crowd bases; Yudhishthira and the dais are 3D on top.",
+   "matched_ue5_world": "/Game/Unbuilt/L_MayaSabha",
+   "assets": {
+    "planned": [
+     "PLAN-025",
+     "PLAN-043"
+    ],
+    "freesound": [
+     "FS-754070",
+     "FS-78974",
+     "FS-353704"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "325-345",
+    "verdict": "dramatised"
+   }
+  },
+  {
+   "id": "E09-03-02",
+   "scene": "sc03",
+   "dur": 14,
+   "chars": [
+    "@yudhishthira",
+    "@bhima",
+    "@arjuna",
+    "@nakula",
+    "@sahadeva"
+   ],
+   "beat": "setup",
+   "shot_type": "medium",
+   "panel": "dais_brothers",
+   "camera": "Medium wide, 35mm, locked off, symmetrical",
+   "lens_mm": 35,
+   "camera_move": "locked off",
+   "action": "@yudhishthira takes his seat with his brothers around him while Gandharvas sing.",
+   "frame": "Symmetrical medium wide of the dais: @yudhishthira centre, @bhima and @arjuna LEFT, @nakula and @sahadeva RIGHT, gold columns framing them, singers soft behind.",
+   "motion": [
+    "0-14s: almost still; lamps flicker; @bhima rests his new club across his knees."
+   ],
+   "sound": "Gandharva song (wordless), soft strings.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "3d",
+   "route_note": "Hero on screen: 3D rig in Blender 5.3 / UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_MayaSabha",
+   "assets": {
+    "built": [
+     "CAST-yudhishthira",
+     "CAST-bhima",
+     "CAST-arjuna",
+     "CAST-nakula",
+     "CAST-sahadeva"
+    ],
+    "india_pack": [
+     "sabha_throne"
+    ],
+    "mixamo": [
+     "MX-Sitting_Idle_fbx_Sitting_Idle"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "382-399",
+    "verdict": "dramatised"
+   }
+  },
+  {
+   "id": "E09-03-03",
+   "scene": "sc03",
+   "dur": 12,
+   "chars": [
+    "@narada"
+   ],
+   "beat": "accident",
+   "shot_type": "sacred",
+   "panel": "narada_arrives",
+   "camera": "Locked symmetrical wide, 35mm, no camera move",
+   "lens_mm": 35,
+   "camera_move": "locked off",
+   "action": "The celestial sage @narada arrives at the assembly with other Rishis.",
+   "frame": "Strictly symmetrical frame down the central aisle. @narada at the far archway, white-haired, in bark-coloured cloth, light behind him, other Rishis following. The seated kings on both sides turn.",
+   "motion": [
+    "0-6s: @narada walks in out of the light.",
+    "6-12s: the whole hall rises to its feet."
+   ],
+   "sound": "Silence, then a soft bell, cloth rustle as the hall stands.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero on screen: 3D rig in Blender 5.3 / UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_MayaSabha",
+   "assets": {
+    "planned": [
+     "PLAN-043"
+    ],
+    "mixamo": [
+     "MX-Pro_Magic_Pack_zip_Standing_Walk_Forward"
+    ],
+    "freesound": [
+     "FS-271626"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "413-431",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E09-03-04",
+   "scene": "sc03",
+   "dur": 14,
+   "chars": [
+    "@yudhishthira",
+    "@narada"
+   ],
+   "beat": "setup",
+   "shot_type": "two_shot",
+   "panel": "yudhishthira_asks",
+   "camera": "Medium two-shot, 50mm, slow push-in",
+   "lens_mm": 50,
+   "camera_move": "slow push-in",
+   "action": "After Narada's long counsel on kingship, @yudhishthira asks whether he has ever seen a hall like this one, or better.",
+   "frame": "LEFT: @narada seated at ease on a raised seat facing right. RIGHT: @yudhishthira leaning forward, a little proud, gesturing at the columns.",
+   "motion": [
+    "0-14s: slow push-in as @yudhishthira asks."
+   ],
+   "sound": "Room tone of a vast hall; dialogue.",
+   "dialogue": [
+    {
+     "who": "@yudhishthira",
+     "line": "You wander every world. Have you ever seen a hall like mine, or better?",
+     "lang": "hi",
+     "lines": "802-805"
+    }
+   ],
+   "grade": "B",
+   "route": "3d",
+   "route_note": "Hero on screen: 3D rig in Blender 5.3 / UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_MayaSabha",
+   "assets": {
+    "mixamo": [
+     "MX-Sitting_Talking_fbx_Sitting_Talking"
+    ],
+    "built": [
+     "CAST-yudhishthira"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "796-805",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E09-03-05",
+   "scene": "sc03",
+   "dur": 14,
+   "chars": [
+    "@narada"
+   ],
+   "beat": "twist",
+   "shot_type": "hero_closeup",
+   "panel": "narada_smiles",
+   "camera": "Close-up, 85mm, locked off",
+   "lens_mm": 85,
+   "camera_move": "locked off",
+   "action": "@narada smiles: among men he has never seen a hall of gems like it, but he will tell of the halls of the gods.",
+   "frame": "@narada in close-up, LEFT third, a knowing smile, gem light moving across his face from the walls.",
+   "motion": [
+    "0-14s: he smiles, then his eyes go far away as if remembering other halls."
+   ],
+   "sound": "A soft rising drone hints at what he has seen.",
+   "dialogue": [
+    {
+     "who": "@narada",
+     "line": "Among men I have never seen nor heard of a hall of gems like this one.",
+     "lang": "hi",
+     "lines": "810-812"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero on screen: 3D rig in Blender 5.3 / UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_MayaSabha",
+   "assets": {
+    "freesound": [
+     "FS-875778"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "806-815",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E09-04-01",
+   "scene": "sc04",
+   "dur": 12,
+   "chars": [
+    "@yudhishthira",
+    "@narada"
+   ],
+   "beat": "setup",
+   "shot_type": "medium",
+   "panel": "why_harishchandra",
+   "camera": "Medium, 50mm, locked off",
+   "lens_mm": 50,
+   "camera_move": "locked off",
+   "action": "At night, @yudhishthira asks why only one human king, Harishchandra, sits among the gods in Indra's hall.",
+   "frame": "Lamp-lit hall at night, @yudhishthira RIGHT facing left toward @narada, gold columns falling into blue shadow behind.",
+   "motion": [
+    "0-12s: he asks; a lamp flame bends."
+   ],
+   "sound": "Night crickets far outside, lamp crackle; dialogue.",
+   "dialogue": [
+    {
+     "who": "@yudhishthira",
+     "line": "Why is Harishchandra the only king you saw in Indra's hall?",
+     "lang": "hi",
+     "lines": "1331-1337"
+    }
+   ],
+   "grade": "C",
+   "route": "3d",
+   "route_note": "Hero on screen: 3D rig in Blender 5.3 / UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_MayaSabha",
+   "assets": {
+    "freesound": [
+     "FS-419282"
+    ],
+    "india_pack": [
+     "deepam"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "1331-1337",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E09-04-02",
+   "scene": "sc04",
+   "dur": 16,
+   "chars": [],
+   "beat": "transition",
+   "shot_type": "sky",
+   "panel": "indra_hall_vignette",
+   "camera": "Wide, 35mm, slow rise through clouds",
+   "lens_mm": 35,
+   "camera_move": "slow rise",
+   "action": "Painted vignette: Indra's hall in the clouds, and one human king shining among thousands for the Rajasuya he performed.",
+   "frame": "A painted sky of gold-lit cloud banks; a vast pillared hall floating in it, white and bright; inside, tiny seated gods and one king with a stronger 2D aura behind him. Flat painted style, no faces readable.",
+   "motion": [
+    "0-8s: slow rise through cloud.",
+    "8-16s: the one king's aura brightens as the others dim slightly."
+   ],
+   "sound": "Airy choir pad, wind.",
+   "dialogue": [],
+   "grade": "C",
+   "route": "ai",
+   "route_note": "Sky and cloud only, painted-card style: drive from our CSM sky render and a locked key frame of the hall silhouette; no character is generated (the kings are flat painted shapes).",
+   "matched_ue5_world": "/Game/Unbuilt/L_MayaSabha",
+   "assets": {
+    "polyhaven": [
+     "PO-kloppenheim_06_puresky"
+    ],
+    "planned": [
+     "PLAN-057"
+    ],
+    "freesound": [
+     "FS-875778"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "1355-1364",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E09-04-03",
+   "scene": "sc04",
+   "dur": 17,
+   "chars": [
+    "@pandu",
+    "@narada"
+   ],
+   "beat": "accident",
+   "shot_type": "sacred",
+   "panel": "pandu_message",
+   "camera": "Locked symmetrical medium, 50mm, no camera move",
+   "lens_mm": 50,
+   "camera_move": "locked off",
+   "action": "Painted vignette: in the region of the Pitris, @pandu bows to @narada and asks him to tell his son to perform the Rajasuya.",
+   "frame": "Symmetrical painted frame in cool silver light: @pandu, pale and gentle, standing LEFT with joined palms; @narada RIGHT; a soft field of ancestral lamps receding behind them.",
+   "motion": [
+    "0-8s: @pandu bows.",
+    "8-17s: he speaks; the lamps behind him pulse once."
+   ],
+   "sound": "Soft drone; @pandu's voice with a slight distance reverb.",
+   "dialogue": [
+    {
+     "who": "@pandu",
+     "line": "Tell Yudhishthira his brothers obey him. Let him conquer the earth and perform the Rajasuya.",
+     "lang": "hi",
+     "lines": "1377-1381"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero on screen: 3D rig in Blender 5.3 / UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_MayaSabha",
+   "assets": {
+    "planned": [
+     "PLAN-088"
+    ],
+    "mixamo": [
+     "MX-Quick_Formal_Bow_fbx_Quick_Formal_Bow"
+    ],
+    "freesound": [
+     "FS-875778"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "1374-1383",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E09-04-04",
+   "scene": "sc04",
+   "dur": 15,
+   "chars": [
+    "@yudhishthira"
+   ],
+   "beat": "reaction",
+   "shot_type": "hero_closeup",
+   "panel": "son_hears_father",
+   "camera": "Close-up, 85mm, very slow push-in",
+   "lens_mm": 85,
+   "camera_move": "very slow push-in",
+   "action": "@yudhishthira hears his dead father's wish; his eyes fill.",
+   "frame": "@yudhishthira in close-up, RIGHT third, lamp light from below, tears standing but not falling.",
+   "motion": [
+    "0-15s: very slow push-in; he swallows and lowers his eyes."
+   ],
+   "sound": "Sarangi phrase, very soft; @narada off screen.",
+   "dialogue": [
+    {
+     "who": "@narada",
+     "line": "Accomplish then the desire of your father.",
+     "lang": "hi",
+     "lines": "1385-1386"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero on screen: 3D rig in Blender 5.3 / UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_MayaSabha",
+   "assets": {
+    "built": [
+     "CAST-yudhishthira"
+    ],
+    "freesound": [
+     "FS-532428"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "1384-1388",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E09-04-05",
+   "scene": "sc04",
+   "dur": 15,
+   "chars": [
+    "@narada",
+    "@yudhishthira"
+   ],
+   "beat": "twist",
+   "shot_type": "medium",
+   "panel": "narada_warns",
+   "camera": "Medium two-shot, 50mm, slow pull-back",
+   "lens_mm": 50,
+   "camera_move": "slow pull-back",
+   "action": "@narada warns that the Rajasuya draws obstacles, and a war may come that destroys the Kshatriyas; then he leaves.",
+   "frame": "@narada standing to leave, LEFT, @yudhishthira seated RIGHT; the camera pulls back and the vast dark hall swallows them.",
+   "motion": [
+    "0-8s: @narada speaks the warning.",
+    "8-15s: he walks out; the pull-back leaves @yudhishthira alone among the columns."
+   ],
+   "sound": "Drone drops to a low pedal; one distant thunder roll.",
+   "dialogue": [
+    {
+     "who": "@narada",
+     "line": "At such a sacrifice a war may come that destroys the Kshatriyas. Think on it.",
+     "lang": "hi",
+     "lines": "1391-1396"
+    }
+   ],
+   "grade": "B",
+   "route": "3d",
+   "route_note": "Hero on screen: 3D rig in Blender 5.3 / UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_MayaSabha",
+   "assets": {
+    "freesound": [
+     "FS-653664"
+    ],
+    "ambientcg": [
+     "AM-Marble016"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "1389-1411",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E09-05-01",
+   "scene": "sc05",
+   "dur": 14,
+   "chars": [
+    "@krishna"
+   ],
+   "beat": "setup",
+   "shot_type": "establishing_wide",
+   "panel": "krishna_arrives_ip",
+   "camera": "Extreme wide, 24mm, slow pan with the chariot",
+   "lens_mm": 24,
+   "camera_move": "slow pan",
+   "action": "Sent for by Yudhishthira, @krishna's swift chariot arrives at Indraprastha.",
+   "frame": "Extreme wide of Indraprastha's pearl-white walls with lapis and gold bands, lotus canals, morning light. A single gold chariot with four horses runs along the avenue toward the gate, small in frame.",
+   "motion": [
+    "0-14s: slow pan following the chariot through the gate; peacocks lift off a wall."
+   ],
+   "sound": "Hooves and wooden wheels, peacock call, city morning.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "ai",
+   "route_note": "City and sky only: drive from our existing L_Indraprastha render (depth + first frame); Krishna's chariot and horses are 3D on top.",
+   "matched_ue5_world": "/Game/Cities/Indraprastha/L_Indraprastha",
+   "assets": {
+    "built": [
+     "CITY-Indraprastha"
+    ],
+    "planned": [
+     "PLAN-048"
+    ],
+    "freesound": [
+     "FS-681489",
+     "FS-688203"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "1534-1540",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E09-05-02",
+   "scene": "sc05",
+   "dur": 16,
+   "chars": [
+    "@yudhishthira",
+    "@krishna"
+   ],
+   "beat": "setup",
+   "shot_type": "two_shot",
+   "panel": "honest_counsel",
+   "camera": "Medium two-shot, 50mm, locked off",
+   "lens_mm": 50,
+   "camera_move": "locked off",
+   "action": "@yudhishthira asks @krishna for counsel because he alone is free of desire and anger.",
+   "frame": "A small council chamber off the hall. LEFT: @krishna seated, facing right. RIGHT: @yudhishthira leaning in. @bhima and @arjuna stand behind @krishna, soft.",
+   "motion": [
+    "0-16s: @yudhishthira speaks; @krishna listens without moving."
+   ],
+   "sound": "Room tone; dialogue.",
+   "dialogue": [
+    {
+     "who": "@yudhishthira",
+     "line": "Some counsellors miss the dangers out of friendship; others say only what pleases. You are above both. Tell me what is best.",
+     "lang": "hi",
+     "lines": "1558-1567"
+    }
+   ],
+   "grade": "B",
+   "route": "3d",
+   "route_note": "Hero on screen: 3D rig in Blender 5.3 / UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_MayaSabha",
+   "assets": {
+    "built": [
+     "CAST-yudhishthira",
+     "CAST-krishna"
+    ],
+    "mixamo": [
+     "MX-Sitting_Talking_fbx_Sitting_Talking"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "1539-1567",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E09-05-03",
+   "scene": "sc05",
+   "dur": 18,
+   "chars": [
+    "@krishna"
+   ],
+   "beat": "twist",
+   "shot_type": "hero_closeup",
+   "panel": "eighty_six_kings",
+   "camera": "Close-up, 85mm, slow push-in",
+   "lens_mm": 85,
+   "camera_move": "slow push-in",
+   "action": "@krishna names the obstacle: Jarasandha of Magadha holds eighty-six kings in Shiva's temple to sacrifice them; fourteen more and he will begin.",
+   "frame": "@krishna in close-up, LEFT third, facing right; the light cools as he speaks; behind him the doorway frames a far blue haze.",
+   "motion": [
+    "0-18s: slow push-in; his voice stays level."
+   ],
+   "sound": "Low pulse, a single distant drum beat on 'eighty-six'.",
+   "dialogue": [
+    {
+     "who": "@krishna",
+     "line": "He has brought eighty-six kings to be offered in Shiva's temple. Fourteen more, and he begins.",
+     "lang": "hi",
+     "lines": "1812-1819"
+    },
+    {
+     "who": "@krishna",
+     "line": "Free those kings and end him, or the Rajasuya can never be finished.",
+     "lang": "hi",
+     "lines": "1731-1734"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero on screen: 3D rig in Blender 5.3 / UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_MayaSabha",
+   "assets": {
+    "built": [
+     "CAST-krishna"
+    ],
+    "freesound": [
+     "FS-632099",
+     "FS-266414"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "1700-1741, 1812-1821",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E09-05-04",
+   "scene": "sc05",
+   "dur": 17,
+   "chars": [
+    "@jara"
+   ],
+   "beat": "transition",
+   "shot_type": "insert",
+   "panel": "jara_joins_halves",
+   "camera": "Painted insert, 50mm, locked off",
+   "lens_mm": 50,
+   "camera_move": "locked off",
+   "action": "Painted vignette of Krishna's story: a king's two queens each bear half a child; the Rakshasa woman Jara joins the halves into one strong boy, Jarasandha.",
+   "frame": "Flat painted card in deep red and gold: two glowing half-shapes of light lying at a crossing at night; a tall dark figure, @jara, kneels and brings them together; where they meet the light becomes one bright, whole child-shape. No anatomy, only light.",
+   "motion": [
+    "0-8s: the two half-lights drift toward each other in @jara's hands.",
+    "8-17s: they meet and flare into one whole glow; @jara looks up."
+   ],
+   "sound": "Night wind, a low female hum, one soft chime on the joining.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "3d",
+   "route_note": "Painted 2.5D card built in Blender (camera-mapped paint + light FX); the joining is our FX, never generated.",
+   "matched_ue5_world": "/Game/Unbuilt/L_MayaSabha",
+   "assets": {
+    "planned": [
+     "PLAN-088"
+    ],
+    "freesound": [
+     "FS-216496",
+     "FS-636437"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "1976-1992, 2031-2061",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E09-05-05",
+   "scene": "sc05",
+   "dur": 20,
+   "chars": [
+    "@krishna",
+    "@bhima",
+    "@arjuna",
+    "@yudhishthira"
+   ],
+   "beat": "resolution",
+   "shot_type": "two_shot",
+   "panel": "policy_strength_triumph",
+   "camera": "Medium wide, 35mm, slow push-in",
+   "lens_mm": 35,
+   "camera_move": "slow push-in",
+   "action": "@krishna lays out the plan: no army, a bare-armed contest. In him is policy, in @bhima strength, in @arjuna triumph. The three put on the garb of Snataka Brahmanas.",
+   "frame": "LEFT: @krishna standing, @bhima and @arjuna rising beside him. RIGHT: @yudhishthira seated, uneasy. At the end the three hold plain white Snataka cloths.",
+   "motion": [
+    "0-10s: @krishna speaks; @bhima's hands close into fists.",
+    "10-20s: the three take up white Snataka cloths; @yudhishthira bows his head in consent."
+   ],
+   "sound": "Drone gains a pulse; cloth Foley.",
+   "dialogue": [
+    {
+     "who": "@krishna",
+     "line": "In me is policy, in Bhima strength, in Arjuna triumph. He must be beaten with bare arms.",
+     "lang": "hi",
+     "lines": "2154-2158"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero on screen: 3D rig in Blender 5.3 / UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_MayaSabha",
+   "assets": {
+    "built": [
+     "CAST-krishna",
+     "CAST-bhima",
+     "CAST-arjuna",
+     "CAST-yudhishthira"
+    ],
+    "freesound": [
+     "FS-754070"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "2150-2160, 2200-2210",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E09-06-01",
+   "scene": "sc06",
+   "dur": 16,
+   "chars": [],
+   "beat": "setup",
+   "shot_type": "establishing_wide",
+   "panel": "girivraja_five_hills",
+   "camera": "Extreme wide, 24mm, slow push-in from a hilltop",
+   "lens_mm": 24,
+   "camera_move": "slow push-in",
+   "action": "Girivraja, Magadha's capital, sits in a ring of five wooded hills; three small figures look down from the Chaityaka peak.",
+   "frame": "Extreme wide from a wooded hilltop: a walled city in a bowl of five green hills, festival flags, smoke from sacrificial fires, late afternoon light. Three small figures in white at lower left on the ridge.",
+   "motion": [
+    "0-16s: slow push-in toward the city; flags flutter; birds cross."
+   ],
+   "sound": "Wind in trees, far city drums, birds.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Hills, city and sky only: drive from our L_HillKingdoms layout render (depth + first frame); the three figures are 3D rigs on top.",
+   "matched_ue5_world": "/Game/Unbuilt/L_HillKingdoms",
+   "assets": {
+    "megascans": [
+     "MS-9253e224",
+     "MS-d15aaf0d"
+    ],
+    "polyhaven": [
+     "PO-hilly_terrain_01_puresky"
+    ],
+    "freesound": [
+     "FS-641850",
+     "FS-209546"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "2238-2265",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E09-06-02",
+   "scene": "sc06",
+   "dur": 16,
+   "chars": [
+    "@bhima",
+    "@arjuna",
+    "@krishna"
+   ],
+   "beat": "action",
+   "shot_type": "action",
+   "panel": "break_the_peak",
+   "camera": "Medium wide, 28mm, handheld energy, low angle",
+   "lens_mm": 28,
+   "camera_move": "handheld push",
+   "action": "With bare arms the three break down the worshipped Chaityaka peak where the three great drums stand, as if setting their feet on their enemy's head.",
+   "frame": "Low angle on a rocky crest garlanded with flowers. Three huge hide drums on stands. LEFT: @bhima shouldering into a rock pillar, @arjuna beside him; @krishna a step back. Dust and petals in the air.",
+   "motion": [
+    "0-6s: @bhima braces and heaves.",
+    "6-11s: the crest cracks and slides; the drums tip and roll.",
+    "11-16s: a deep drum boom echoes across the bowl of hills."
+   ],
+   "sound": "Rock crack, rumble, a huge single drum boom with a month-long tail cut short.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero on screen: 3D rig in Blender 5.3 / UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_HillKingdoms",
+   "assets": {
+    "megascans": [
+     "MS-9253e224",
+     "MS-d15aaf0d"
+    ],
+    "built": [
+     "CAST-bhima",
+     "CAST-arjuna",
+     "FX-dust_burst"
+    ],
+    "freesound": [
+     "FS-209546",
+     "FS-653664"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "2268-2285",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E09-06-03",
+   "scene": "sc06",
+   "dur": 16,
+   "chars": [
+    "@jarasandha",
+    "@krishna"
+   ],
+   "beat": "setup",
+   "shot_type": "two_shot",
+   "panel": "wrong_gate",
+   "camera": "Medium two-shot, 50mm, locked off",
+   "lens_mm": 50,
+   "camera_move": "locked off",
+   "action": "@jarasandha, mid-sacrifice, receives the three as Brahmanas and asks why they came by the wrong way and refuse his worship; @krishna answers.",
+   "frame": "Jarasandha's hall, fire altar between them. LEFT: @krishna in white Snataka cloth, @bhima and @arjuna behind. RIGHT: @jarasandha, massive and broad-shouldered, crowned, facing left with a puzzled frown.",
+   "motion": [
+    "0-8s: @jarasandha asks.",
+    "8-16s: @krishna answers calmly."
+   ],
+   "sound": "Fire crackle, dialogue.",
+   "dialogue": [
+    {
+     "who": "@jarasandha",
+     "line": "Why did you break the peak and enter by the wrong way?",
+     "lang": "hi",
+     "lines": "2341-2347"
+    },
+    {
+     "who": "@krishna",
+     "line": "A foe's house is entered by the wrong gate, a friend's by the right one.",
+     "lang": "hi",
+     "lines": "2362-2365"
+    }
+   ],
+   "grade": "B",
+   "route": "3d",
+   "route_note": "Hero on screen: 3D rig in Blender 5.3 / UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_HillKingdoms",
+   "assets": {
+    "built": [
+     "CAST-krishna"
+    ],
+    "freesound": [
+     "FS-779877"
+    ],
+    "india_pack": [
+     "havan_kund"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "2329-2370",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E09-06-04",
+   "scene": "sc06",
+   "dur": 16,
+   "chars": [
+    "@krishna",
+    "@jarasandha"
+   ],
+   "beat": "twist",
+   "shot_type": "over_shoulder",
+   "panel": "we_are_not_brahmanas",
+   "camera": "Over @jarasandha's shoulder onto @krishna, 85mm, slow push-in",
+   "lens_mm": 85,
+   "camera_move": "slow push-in",
+   "action": "@krishna drops the disguise: he is Hrishikesha, called Sauri, the others are sons of Pandu; free the kings or fight.",
+   "frame": "Over @jarasandha's shoulder (RIGHT foreground) onto @krishna LEFT, white cloth slipping from his shoulder to show his yellow garment beneath.",
+   "motion": [
+    "0-8s: @krishna lets the cloth fall.",
+    "8-16s: he speaks the challenge; firelight jumps."
+   ],
+   "sound": "Drone swells; dialogue.",
+   "dialogue": [
+    {
+     "who": "@krishna",
+     "line": "We are not Brahmanas. I am Hrishikesha, called Sauri; these are the sons of Pandu. Free the kings, or fight.",
+     "lang": "hi",
+     "lines": "2436-2441"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero on screen: 3D rig in Blender 5.3 / UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_HillKingdoms",
+   "assets": {
+    "built": [
+     "CAST-krishna"
+    ],
+    "freesound": [
+     "FS-266414"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "2400-2441",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E09-06-05",
+   "scene": "sc06",
+   "dur": 16,
+   "chars": [
+    "@jarasandha"
+   ],
+   "beat": "reveal",
+   "shot_type": "hero_closeup",
+   "panel": "jarasandha_chooses_bhima",
+   "camera": "Close-up, 85mm, locked off",
+   "lens_mm": 85,
+   "camera_move": "locked off",
+   "action": "@jarasandha chooses @bhima, takes off his crown, binds his hair and stands up like an ocean breaking its shores.",
+   "frame": "@jarasandha in close-up, RIGHT third, facing left; he lifts off his crown; priests behind him with garlands and yellow pigment.",
+   "motion": [
+    "0-8s: he removes the crown and binds his hair.",
+    "8-16s: he rises into frame, filling it, and speaks."
+   ],
+   "sound": "Single low drum hit as he rises; dialogue.",
+   "dialogue": [
+    {
+     "who": "@jarasandha",
+     "line": "I will fight with you, Bhima. It is better to be beaten by a greater man.",
+     "lang": "hi",
+     "lines": "2495-2496"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero on screen: 3D rig in Blender 5.3 / UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_HillKingdoms",
+   "assets": {
+    "freesound": [
+     "FS-632099"
+    ],
+    "mixamo": [
+     "MX-Pro_Melee_Axe_Pack_zip_standing_idle"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "2483-2496",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E09-07-01",
+   "scene": "sc07",
+   "dur": 20,
+   "chars": [],
+   "beat": "setup",
+   "shot_type": "crowd",
+   "panel": "solid_mass",
+   "camera": "Extreme wide, 24mm, slow crane down over the crowd",
+   "lens_mm": 24,
+   "camera_move": "slow crane down",
+   "action": "Thousands of citizens of all four orders, women and the aged too, pack around the lists until they are one solid mass.",
+   "frame": "Extreme wide from above the lists: a packed-earth ring in the city square, a solid mass of people around it to the walls and rooftops, torches being lit. Two figures in the ring, tiny.",
+   "motion": [
+    "0-20s: slow crane down; the crowd's noise rises as the two figures meet."
+   ],
+   "sound": "Huge crowd swell, arm-pit slaps echoing off walls.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Crowd only: drive from our L_HillKingdoms lists render and PLAN-025 crowd bases (depth + first frame); Bhima and Jarasandha are 3D on top.",
+   "matched_ue5_world": "/Game/Unbuilt/L_HillKingdoms",
+   "assets": {
+    "planned": [
+     "PLAN-025"
+    ],
+    "megascans": [
+     "MS-b8a6684c"
+    ],
+    "freesound": [
+     "FS-353704",
+     "FS-764054"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "2536-2540",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E09-07-02",
+   "scene": "sc07",
+   "dur": 20,
+   "chars": [
+    "@bhima",
+    "@jarasandha"
+   ],
+   "beat": "action",
+   "shot_type": "action",
+   "panel": "grapple_sparks",
+   "camera": "Wide action, 28mm, fast push-ins and whip pans",
+   "lens_mm": 28,
+   "camera_move": "fast push-in",
+   "action": "Bare-armed, they seize arms and necks, twine legs, slap their arm-pits until the enclosure shakes, and strike forehead to forehead so sparks fly.",
+   "frame": "Medium wide in the ring at dusk: @bhima LEFT, @jarasandha RIGHT, locked forehead to forehead, arms twisted like ropes, dust lit gold by torches.",
+   "motion": [
+    "0-6s: they slam together; arm-pit slaps ring out.",
+    "6-13s: foreheads strike; a burst of drawn sparks (impact frame).",
+    "13-20s: a fast wrestle across the ring, whip pan on the throw."
+   ],
+   "sound": "Slaps, grunts, thunder-like impacts; tabla rhythm drives under.",
+   "dialogue": [],
+   "grade": "S",
+   "route": "3d",
+   "route_note": "Hero on screen: 3D rig in Blender 5.3 / UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_HillKingdoms",
+   "assets": {
+    "built": [
+     "CAST-bhima",
+     "FX-impact_card",
+     "FX-dust_burst"
+    ],
+    "freesound": [
+     "FS-779939",
+     "FS-695383",
+     "FS-754070"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "2502-2519",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E09-07-03",
+   "scene": "sc07",
+   "dur": 18,
+   "chars": [
+    "@bhima",
+    "@jarasandha"
+   ],
+   "beat": "action",
+   "shot_type": "action",
+   "panel": "prishtabhanga",
+   "camera": "Low wide, 24mm, ground-level slide",
+   "lens_mm": 24,
+   "camera_move": "ground slide",
+   "action": "They throw each other face down and hold the fallen man there as long as they can: the feat called Prishtabhanga.",
+   "frame": "Ground-level wide: @jarasandha pinning @bhima face down, then the reverse; dust drifts across the lens.",
+   "motion": [
+    "0-9s: @jarasandha throws @bhima and pins him.",
+    "9-18s: @bhima twists free and reverses the hold."
+   ],
+   "sound": "Body falls, dust, the crowd roaring and falling silent in waves.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero on screen: 3D rig in Blender 5.3 / UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_HillKingdoms",
+   "assets": {
+    "mixamo": [
+     "MX-Fall_Flat_fbx_Fall_Flat",
+     "MX-Falling_Down_fbx_Falling_Down"
+    ],
+    "megascans": [
+     "MS-b8a6684c"
+    ],
+    "freesound": [
+     "FS-792414"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "2524-2531",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E09-07-04",
+   "scene": "sc07",
+   "dur": 17,
+   "chars": [],
+   "beat": "transition",
+   "shot_type": "sky",
+   "panel": "kartika_moons",
+   "camera": "Wide, 24mm, locked off time-lapse",
+   "lens_mm": 24,
+   "camera_move": "locked off",
+   "action": "From the first lunar day of Kartika to the thirteenth they fight on, day and night, without food or rest.",
+   "frame": "Locked wide sky over the hills of Girivraja: suns and moons cycle fast, the moon growing night by night; at the bottom edge the two wrestlers' silhouettes never separate.",
+   "motion": [
+    "0-17s: thirteen day-night cycles in time-lapse; the moon waxes."
+   ],
+   "sound": "Time-lapse whoosh bed; a steady slow drum like a heartbeat that does not stop.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Sky only: drive from our L_HillKingdoms sky render and a locked key frame; the two silhouettes are 3D renders composited on the horizon.",
+   "matched_ue5_world": "/Game/Unbuilt/L_HillKingdoms",
+   "assets": {
+    "polyhaven": [
+     "PO-rocky_ridge_puresky",
+     "PO-qwantani_dusk_2_puresky"
+    ],
+    "freesound": [
+     "FS-209546"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "2557-2561",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E09-07-05",
+   "scene": "sc07",
+   "dur": 20,
+   "chars": [
+    "@krishna",
+    "@bhima",
+    "@jarasandha",
+    "@arjuna"
+   ],
+   "beat": "twist",
+   "shot_type": "over_shoulder",
+   "panel": "foe_is_tired",
+   "camera": "Over-the-shoulder from behind @bhima, 50mm, slow push to @krishna",
+   "lens_mm": 50,
+   "camera_move": "slow push-in",
+   "action": "On the night of the fourteenth @jarasandha stops from exhaustion; @krishna tells @bhima to fight him only with as much strength as he has left.",
+   "frame": "Torchlit night. Foreground RIGHT: @jarasandha bent over, hands on his knees. LEFT: @bhima's shoulder; beyond him at the ring edge @krishna and @arjuna. Sweat and dust.",
+   "motion": [
+    "0-8s: @jarasandha sags, breathing hard.",
+    "8-20s: push to @krishna as he speaks to @bhima."
+   ],
+   "sound": "Heavy breathing, torches, the crowd hushed; dialogue.",
+   "dialogue": [
+    {
+     "who": "@krishna",
+     "line": "A tired foe must not be crushed. Fight him with only as much strength as he has left.",
+     "lang": "hi",
+     "lines": "2564-2568"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero on screen: 3D rig in Blender 5.3 / UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_HillKingdoms",
+   "assets": {
+    "built": [
+     "CAST-krishna",
+     "CAST-bhima",
+     "CAST-arjuna"
+    ],
+    "freesound": [
+     "FS-426207"
+    ],
+    "mixamo": [
+     "MX-Male_Injured_Pack_zip_injured_idle"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "2560-2573",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E09-08-01",
+   "scene": "sc08",
+   "dur": 14,
+   "chars": [
+    "@bhima",
+    "@krishna"
+   ],
+   "beat": "setup",
+   "shot_type": "two_shot",
+   "panel": "son_of_maruta",
+   "camera": "Medium two-shot, 50mm, locked off",
+   "lens_mm": 50,
+   "camera_move": "locked off",
+   "action": "@bhima refuses to spare him; @krishna tells him to show the strength he has from his father, the Wind god.",
+   "frame": "Pre-dawn blue. LEFT: @krishna at the ring edge. RIGHT: @bhima turned back toward him, chest heaving, eyes set.",
+   "motion": [
+    "0-7s: @bhima speaks.",
+    "7-14s: @krishna answers; a wind gust lifts the dust between them."
+   ],
+   "sound": "A rising wind gust on 'Maruta'; dialogue.",
+   "dialogue": [
+    {
+     "who": "@bhima",
+     "line": "This wretch still stands to fight. He will not be forgiven.",
+     "lang": "hi",
+     "lines": "2582-2584"
+    },
+    {
+     "who": "@krishna",
+     "line": "Show him today the strength you have from your father, the Wind.",
+     "lang": "hi",
+     "lines": "2587-2589"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero on screen: 3D rig in Blender 5.3 / UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_HillKingdoms",
+   "assets": {
+    "built": [
+     "CAST-bhima",
+     "CAST-krishna"
+    ],
+    "freesound": [
+     "FS-518090"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "2581-2589",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E09-08-02",
+   "scene": "sc08",
+   "dur": 18,
+   "chars": [
+    "@bhima",
+    "@jarasandha"
+   ],
+   "beat": "climax",
+   "shot_type": "action",
+   "panel": "whirl_hundred",
+   "camera": "Wide, 24mm, low angle, slow orbit",
+   "lens_mm": 24,
+   "camera_move": "slow orbit",
+   "action": "@bhima lifts @jarasandha over his head and whirls him a hundred times; seen as silhouette against the torch wall and the first dawn.",
+   "frame": "Low-angle wide: @bhima's silhouette LEFT of centre, arms up, @jarasandha's silhouette spinning above him against a gold-blue dawn sky; torches ring the frame; dust spirals.",
+   "motion": [
+    "0-6s: the lift.",
+    "6-18s: the whirl accelerates; orbiting camera; dust forms a ring."
+   ],
+   "sound": "Wind roar building, crowd gasp, no music.",
+   "dialogue": [],
+   "grade": "S",
+   "route": "3d",
+   "route_note": "Hero on screen: 3D rig in Blender 5.3 / UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_HillKingdoms",
+   "assets": {
+    "built": [
+     "CAST-bhima",
+     "FX-shockwave",
+     "FX-dust_burst"
+    ],
+    "freesound": [
+     "FS-518090",
+     "FS-764102"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "2589-2592",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E09-08-03",
+   "scene": "sc08",
+   "dur": 12,
+   "chars": [
+    "@bhima",
+    "@jarasandha"
+   ],
+   "beat": "climax",
+   "shot_type": "action",
+   "panel": "shadow_break",
+   "camera": "Locked wide on the palace wall, 35mm",
+   "lens_mm": 35,
+   "camera_move": "locked off",
+   "action": "@bhima brings him down across his knee and breaks him in two; we see only two shadows on the wall, a white flash and the roar.",
+   "frame": "A tall lime-washed palace wall lit by one low torch: two huge shadows, one bringing the other down across a raised knee. No bodies in frame, only shadows.",
+   "motion": [
+    "0-5s: the shadow drops toward the knee.",
+    "5-6s: three flat white frames.",
+    "6-12s: the wall is empty and grey-blue; dust settles; the roar echoes."
+   ],
+   "sound": "Silence for one beat, then @bhima's roar mixed with a deep crack, like a cliff falling; long tail.",
+   "dialogue": [],
+   "grade": "S",
+   "route": "3d",
+   "route_note": "Hero action shown only as shadow and light (Bible: no gore): 3D shadow-play in UE 5.8 with FX-flash frames; never generated.",
+   "matched_ue5_world": "/Game/Unbuilt/L_HillKingdoms",
+   "assets": {
+    "built": [
+     "FX-flash",
+     "FX-impact_card"
+    ],
+    "freesound": [
+     "FS-732989",
+     "FS-653664"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "2592-2597",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E09-08-04",
+   "scene": "sc08",
+   "dur": 18,
+   "chars": [],
+   "beat": "reaction",
+   "shot_type": "crowd",
+   "panel": "magadha_struck_dumb",
+   "camera": "Extreme wide, 24mm, slow pull-back",
+   "lens_mm": 24,
+   "camera_move": "slow pull-back",
+   "action": "All Magadha is struck dumb; people think the Himalaya is falling or the earth is splitting.",
+   "frame": "Extreme wide of Girivraja at dawn from above: the frozen crowd in the square, dust rising off rooftops, birds bursting up from the five hills.",
+   "motion": [
+    "0-18s: slow pull-back; birds scatter; the dust drifts."
+   ],
+   "sound": "The roar's echo off the hills, birds, then a vast silence.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "ai",
+   "route_note": "City and crowd only: drive from our L_HillKingdoms render and PLAN-025 crowd bases (depth + first frame); no hero in frame.",
+   "matched_ue5_world": "/Game/Unbuilt/L_HillKingdoms",
+   "assets": {
+    "planned": [
+     "PLAN-025"
+    ],
+    "polyhaven": [
+     "PO-hilly_terrain_01_puresky"
+    ],
+    "freesound": [
+     "FS-725700",
+     "FS-641850"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "2597-2601",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E09-08-05",
+   "scene": "sc08",
+   "dur": 18,
+   "chars": [
+    "@krishna",
+    "@bhima",
+    "@arjuna"
+   ],
+   "beat": "resolution",
+   "shot_type": "medium",
+   "panel": "kings_set_free",
+   "camera": "Medium wide, 35mm, slow push-in",
+   "lens_mm": 35,
+   "camera_move": "slow push-in",
+   "action": "Leaving the body at the palace gate as if asleep, they free the captive kings from Shiva's temple; @krishna takes Jarasandha's celestial chariot.",
+   "frame": "Temple doors open onto dawn light; gaunt kings in rags walk out blinking. In the far background at the palace gate, a long shape under a white cloth, very small and out of focus. LEFT: @krishna at the reins of a tall gold chariot with a high flagstaff, @bhima and @arjuna stepping up.",
+   "motion": [
+    "0-9s: the kings come out into the light and kneel with gifts.",
+    "9-18s: @krishna lifts the reins; the chariot wheels roll."
+   ],
+   "sound": "Temple bell, wheels, a soft rising strings phrase.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero on screen: 3D rig in Blender 5.3 / UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_HillKingdoms",
+   "assets": {
+    "built": [
+     "HST-royal_chariot",
+     "CAST-krishna",
+     "CAST-bhima",
+     "CAST-arjuna"
+    ],
+    "freesound": [
+     "FS-271626",
+     "FS-681489"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "2601-2612",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E09-09-01",
+   "scene": "sc09",
+   "dur": 15,
+   "chars": [
+    "@arjuna"
+   ],
+   "beat": "transition",
+   "shot_type": "establishing_wide",
+   "panel": "north_white_mountains",
+   "camera": "Extreme wide, 24mm, slow lateral track",
+   "lens_mm": 24,
+   "camera_move": "slow lateral track",
+   "action": "@arjuna marches north to the White Mountains, winning tribute of horses and treasure.",
+   "frame": "Extreme wide of snow ridges and high meadows; a long thin line of chariots and horses moving LEFT to RIGHT; one ape-banner chariot leads, tiny.",
+   "motion": [
+    "0-15s: track along with the column; banners snap."
+   ],
+   "sound": "High wind, distant hooves, conch far off.",
+   "dialogue": [],
+   "grade": "C",
+   "route": "ai",
+   "route_note": "Mountains and army column only: drive from our L_Himalaya render and PLAN-067 instanced column (depth + first frame); Arjuna's chariot is 3D on top.",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "assets": {
+    "megascans": [
+     "MS-82a92999"
+    ],
+    "polyhaven": [
+     "PO-table_mountain_1_puresky"
+    ],
+    "planned": [
+     "PLAN-067"
+    ],
+    "freesound": [
+     "FS-518090",
+     "FS-78974"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "2786-2908",
+    "verdict": "dramatised"
+   }
+  },
+  {
+   "id": "E09-09-02",
+   "scene": "sc09",
+   "dur": 15,
+   "chars": [
+    "@bhima",
+    "@shishupala"
+   ],
+   "beat": "setup",
+   "shot_type": "two_shot",
+   "panel": "chedi_thirty_nights",
+   "camera": "Medium two-shot, 50mm, locked off",
+   "lens_mm": 50,
+   "camera_move": "locked off",
+   "action": "In the east, @shishupala of Chedi comes out to welcome @bhima, offers his kingdom, and feasts him for thirty nights.",
+   "frame": "A palace courtyard in Chedi, garlands and lamps. LEFT: @bhima. RIGHT: @shishupala, lean, sharp-featured, smiling widely, placing a garland on @bhima. Feast trays behind.",
+   "motion": [
+    "0-15s: the garland goes on; they clasp forearms; a quiet shadow crosses @shishupala's smile."
+   ],
+   "sound": "Feast music, laughter; tabla.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "3d",
+   "route_note": "Hero on screen: 3D rig in Blender 5.3 / UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Cities/Indraprastha/L_Indraprastha",
+   "assets": {
+    "built": [
+     "CAST-bhima"
+    ],
+    "freesound": [
+     "FS-754070"
+    ],
+    "megascans": [
+     "MS-031c9f53"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "2938-2945",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E09-09-03",
+   "scene": "sc09",
+   "dur": 15,
+   "chars": [
+    "@sahadeva",
+    "@nakula"
+   ],
+   "beat": "transition",
+   "shot_type": "water",
+   "panel": "south_sea_west_desert",
+   "camera": "Wide, 24mm, split-screen wipe",
+   "lens_mm": 24,
+   "camera_move": "lateral wipe",
+   "action": "@sahadeva conquers the south to the sea; @nakula the west through the desert.",
+   "frame": "Two halves joined by a soft painted wipe: LEFT a southern sea coast with surf and palms and a column on the shore; RIGHT a pale desert with a camel line on the dunes.",
+   "motion": [
+    "0-8s: surf breaks on the southern shore.",
+    "8-15s: the wipe slides to the desert column."
+   ],
+   "sound": "Surf, wind over sand, camel bells.",
+   "dialogue": [],
+   "grade": "C",
+   "route": "ai",
+   "route_note": "Sea, desert and columns only: drive from our DWK coast and GNG dune renders (depth + first frame); the brothers' chariots are 3D on top.",
+   "matched_ue5_world": "/Game/Cities/Indraprastha/L_Indraprastha",
+   "assets": {
+    "megascans": [
+     "MS-96864a1c",
+     "MS-481b19dc"
+    ],
+    "freesound": [
+     "FS-550925",
+     "FS-518090"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "3022-3289",
+    "verdict": "dramatised"
+   }
+  },
+  {
+   "id": "E09-09-04",
+   "scene": "sc09",
+   "dur": 15,
+   "chars": [],
+   "beat": "resolution",
+   "shot_type": "crowd",
+   "panel": "ten_thousand_camels",
+   "camera": "Extreme wide, 24mm, slow crane up",
+   "lens_mm": 24,
+   "camera_move": "slow crane up",
+   "action": "Tribute pours into Indraprastha: so much from the west alone that ten thousand camels can barely carry it.",
+   "frame": "Extreme wide of Indraprastha's main avenue: an endless line of laden camels, elephants and carts flowing toward the palace; heaps of gold and cloth in the square.",
+   "motion": [
+    "0-15s: crane up to show the line running to the horizon."
+   ],
+   "sound": "Camel bells, crowd, drums.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "ai",
+   "route_note": "City and crowd only: drive from our L_Indraprastha render and PLAN-025 crowd bases (depth + first frame).",
+   "matched_ue5_world": "/Game/Cities/Indraprastha/L_Indraprastha",
+   "assets": {
+    "built": [
+     "CITY-Indraprastha"
+    ],
+    "planned": [
+     "PLAN-025",
+     "PLAN-048"
+    ],
+    "freesound": [
+     "FS-353704",
+     "FS-754070"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "3276-3279",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E09-10-01",
+   "scene": "sc10",
+   "dur": 15,
+   "chars": [],
+   "beat": "setup",
+   "shot_type": "establishing_wide",
+   "panel": "rajasuya_ground",
+   "camera": "Extreme wide, 24mm, slow push-in",
+   "lens_mm": 24,
+   "camera_move": "slow push-in",
+   "action": "Kings arrive from everywhere for the Rajasuya and are lodged in white mansions around the sacrificial ground.",
+   "frame": "Extreme wide of the Rajasuya ground: a stepped fire altar at centre, gold-banded sacrificial posts, a ring of white guest mansions, banners of many kings, chariots arriving.",
+   "motion": [
+    "0-15s: slow push-in toward the altar as smoke rises."
+   ],
+   "sound": "Vedic chant bed, conches, arriving chariots.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Set and crowd only: drive from our L_Indraprastha Rajasuya-ground render (depth + first frame); no hero in frame.",
+   "matched_ue5_world": "/Game/Cities/Indraprastha/L_Indraprastha",
+   "assets": {
+    "built": [
+     "CITY-Indraprastha"
+    ],
+    "planned": [
+     "PLAN-048",
+     "PLAN-025"
+    ],
+    "india_pack": [
+     "havan_kund"
+    ],
+    "freesound": [
+     "FS-553453",
+     "FS-78974"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "3475-3520",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E09-10-02",
+   "scene": "sc10",
+   "dur": 15,
+   "chars": [
+    "@yudhishthira",
+    "@bhishma",
+    "@dhritarashtra",
+    "@nakula"
+   ],
+   "beat": "setup",
+   "shot_type": "medium",
+   "panel": "elders_arrive",
+   "camera": "Medium wide, 35mm, slow pan",
+   "lens_mm": 35,
+   "camera_move": "slow pan",
+   "action": "@nakula brings @bhishma and @dhritarashtra from Hastinapura; @yudhishthira bows to them.",
+   "frame": "LEFT: @yudhishthira bowing with joined palms. RIGHT: @bhishma, white-bearded and tall, guiding the blind @dhritarashtra by the arm; @nakula behind them.",
+   "motion": [
+    "0-15s: slow pan as they meet; @bhishma blesses @yudhishthira."
+   ],
+   "sound": "Footsteps on stone, a soft conch.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "3d",
+   "route_note": "Hero on screen: 3D rig in Blender 5.3 / UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Cities/Indraprastha/L_Indraprastha",
+   "assets": {
+    "built": [
+     "CAST-yudhishthira",
+     "CAST-bhishma",
+     "CAST-nakula"
+    ],
+    "mixamo": [
+     "MX-Quick_Formal_Bow_fbx_Quick_Formal_Bow"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "3457-3470",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E09-10-03",
+   "scene": "sc10",
+   "dur": 15,
+   "chars": [
+    "@duryodhana"
+   ],
+   "beat": "twist",
+   "shot_type": "medium",
+   "panel": "receiver_of_tribute",
+   "camera": "Medium, 50mm, slow push-in",
+   "lens_mm": 50,
+   "camera_move": "slow push-in",
+   "action": "@duryodhana is given the duty of receiving the tribute; gold, gems and cloth pile up in front of him until his hands ache.",
+   "frame": "@duryodhana seated, RIGHT third, facing left, receiving a gold vessel; heaps of gems and cloth on both sides; his face polite, his jaw tight.",
+   "motion": [
+    "0-15s: one gift after another is set before him; he flexes his tired hand."
+   ],
+   "sound": "Clink of gold, a steady procession of footsteps; a low dissonant string note under.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero on screen: 3D rig in Blender 5.3 / UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Cities/Indraprastha/L_Indraprastha",
+   "assets": {
+    "built": [
+     "CAST-duryodhana"
+    ],
+    "megascans": [
+     "MS-a34eb47f",
+     "MS-031c9f53"
+    ],
+    "freesound": [
+     "FS-337868"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "3554",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E09-10-04",
+   "scene": "sc10",
+   "dur": 15,
+   "chars": [
+    "@krishna"
+   ],
+   "beat": "reveal",
+   "shot_type": "sacred",
+   "panel": "krishna_washes_feet",
+   "camera": "Locked symmetrical medium, 50mm, no camera move",
+   "lens_mm": 50,
+   "camera_move": "locked off",
+   "action": "@krishna, of his own will, takes the humblest task: washing the feet of the Brahmanas.",
+   "frame": "Strictly symmetrical frame: a seated Brahmana's feet in a brass basin at centre, @krishna kneeling before them pouring water from a small vessel, head bowed. Soft morning light from above.",
+   "motion": [
+    "0-15s: water pours; @krishna's hands wash; the camera does not move."
+   ],
+   "sound": "Water pour, a single temple bell, silence otherwise.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero on screen: 3D rig in Blender 5.3 / UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Cities/Indraprastha/L_Indraprastha",
+   "assets": {
+    "built": [
+     "CAST-krishna"
+    ],
+    "india_pack": [
+     "kalash"
+    ],
+    "freesound": [
+     "FS-271626",
+     "FS-738777"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "3555-3557",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E09-10-05",
+   "scene": "sc10",
+   "dur": 15,
+   "chars": [
+    "@yudhishthira"
+   ],
+   "beat": "resolution",
+   "shot_type": "sacred",
+   "panel": "six_fires",
+   "camera": "Wide, 35mm, slow crane down",
+   "lens_mm": 35,
+   "camera_move": "slow crane down",
+   "action": "The great sacrifice is performed with six fires and vast gifts; gods, Brahmanas and people are satisfied.",
+   "frame": "Six fire altars in a row, priests pouring ghee, @yudhishthira seated with the sacred grass before the central fire, smoke rising straight into a clear sky.",
+   "motion": [
+    "0-15s: crane down through the smoke to @yudhishthira."
+   ],
+   "sound": "Fire roar, chant swells, conch.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "3d",
+   "route_note": "Hero on screen: 3D rig in Blender 5.3 / UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Cities/Indraprastha/L_Indraprastha",
+   "assets": {
+    "india_pack": [
+     "havan_kund"
+    ],
+    "built": [
+     "CAST-yudhishthira"
+    ],
+    "freesound": [
+     "FS-779877",
+     "FS-553453"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "3578-3582",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E09-11-01",
+   "scene": "sc11",
+   "dur": 15,
+   "chars": [],
+   "beat": "setup",
+   "shot_type": "crowd",
+   "panel": "last_day_debate",
+   "camera": "Wide, 28mm, slow push-in",
+   "lens_mm": 28,
+   "camera_move": "slow push-in",
+   "action": "On the last day, as the king is to be sprinkled with sacred water, the sages and kings gather in the enclosure and argue freely.",
+   "frame": "Wide of the enclosure: rows of kings and sages around the altar, hands moving in debate, sunlight through smoke.",
+   "motion": [
+    "0-15s: slow push-in through the arguing rows."
+   ],
+   "sound": "Overlapping walla of debate, fire.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Crowd only: drive from our L_Indraprastha enclosure render and PLAN-025 crowd bases (depth + first frame); no hero in frame.",
+   "matched_ue5_world": "/Game/Cities/Indraprastha/L_Indraprastha",
+   "assets": {
+    "planned": [
+     "PLAN-025"
+    ],
+    "freesound": [
+     "FS-675054",
+     "FS-779877"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "3601-3612",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E09-11-02",
+   "scene": "sc11",
+   "dur": 15,
+   "chars": [
+    "@narada",
+    "@krishna"
+   ],
+   "beat": "reveal",
+   "shot_type": "hero_closeup",
+   "panel": "narada_knows",
+   "camera": "Close-up, 85mm, rack focus",
+   "lens_mm": 85,
+   "camera_move": "rack focus",
+   "action": "@narada looks at @krishna and knows him as Narayana born among men; he sits in awe.",
+   "frame": "Close-up on @narada, LEFT, eyes widening; rack focus to @krishna small and calm across the enclosure, a faint warm glow around him.",
+   "motion": [
+    "0-8s: @narada's eyes widen.",
+    "8-15s: rack focus to @krishna."
+   ],
+   "sound": "A soft choral tone rises under the walla, which fades away.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero on screen: 3D rig in Blender 5.3 / UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Cities/Indraprastha/L_Indraprastha",
+   "assets": {
+    "built": [
+     "CAST-krishna"
+    ],
+    "freesound": [
+     "FS-875778"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "3630-3653",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E09-11-03",
+   "scene": "sc11",
+   "dur": 16,
+   "chars": [
+    "@bhishma",
+    "@yudhishthira"
+   ],
+   "beat": "setup",
+   "shot_type": "two_shot",
+   "panel": "arghya_to_whom",
+   "camera": "Medium two-shot, 50mm, locked off",
+   "lens_mm": 50,
+   "camera_move": "locked off",
+   "action": "@bhishma says the Arghya must be given, first of all to the foremost man present; @yudhishthira asks him who that is.",
+   "frame": "LEFT: @bhishma standing, one hand raised. RIGHT: @yudhishthira holding the Arghya vessel. The kings watch behind.",
+   "motion": [
+    "0-9s: @bhishma speaks.",
+    "9-16s: @yudhishthira asks; the hall quiets."
+   ],
+   "sound": "Fire, dialogue.",
+   "dialogue": [
+    {
+     "who": "@bhishma",
+     "line": "Let the Arghya be given first to the foremost of all who are here.",
+     "lang": "hi",
+     "lines": "3665-3666"
+    },
+    {
+     "who": "@yudhishthira",
+     "line": "Grandsire, who is that? Tell me.",
+     "lang": "hi",
+     "lines": "3670-3672"
+    }
+   ],
+   "grade": "B",
+   "route": "3d",
+   "route_note": "Hero on screen: 3D rig in Blender 5.3 / UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Cities/Indraprastha/L_Indraprastha",
+   "assets": {
+    "built": [
+     "CAST-bhishma",
+     "CAST-yudhishthira"
+    ],
+    "india_pack": [
+     "kalash"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "3657-3672",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E09-11-04",
+   "scene": "sc11",
+   "dur": 18,
+   "chars": [
+    "@bhishma"
+   ],
+   "beat": "climax",
+   "shot_type": "hero_closeup",
+   "panel": "as_the_sun",
+   "camera": "Close-up, 85mm, slow push-in",
+   "lens_mm": 85,
+   "camera_move": "slow push-in",
+   "action": "@bhishma names @krishna: as the sun among all lights, so is he among them.",
+   "frame": "@bhishma in close-up, white beard lit gold from the altar, eyes turning toward screen LEFT where @krishna sits.",
+   "motion": [
+    "0-18s: slow push-in as he speaks."
+   ],
+   "sound": "Drone resolves upward; dialogue.",
+   "dialogue": [
+    {
+     "who": "@bhishma",
+     "line": "As the sun is among all shining things, so is he among us. This sacrifice is lit by him.",
+     "lang": "hi",
+     "lines": "3678-3682"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero on screen: 3D rig in Blender 5.3 / UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Cities/Indraprastha/L_Indraprastha",
+   "assets": {
+    "built": [
+     "CAST-bhishma"
+    ],
+    "freesound": [
+     "FS-875778"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "3676-3682",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E09-11-05",
+   "scene": "sc11",
+   "dur": 16,
+   "chars": [
+    "@sahadeva",
+    "@krishna",
+    "@shishupala"
+   ],
+   "beat": "twist",
+   "shot_type": "sacred",
+   "panel": "first_arghya",
+   "camera": "Locked symmetrical wide, 35mm, then a cut-in on the RIGHT edge",
+   "lens_mm": 35,
+   "camera_move": "locked off",
+   "action": "@sahadeva presents the first Arghya to @krishna, who accepts it by the rite; at the edge of the frame @shishupala cannot bear it.",
+   "frame": "Symmetrical frame: @krishna seated centre-left on a low seat, @sahadeva bowing before him with the Arghya vessel. At the far RIGHT, among seated kings, @shishupala's face hardens.",
+   "motion": [
+    "0-10s: the vessel is offered and accepted.",
+    "10-16s: the stillness breaks: @shishupala rises at the right edge."
+   ],
+   "sound": "Conch, then a sharp silence when @shishupala stands.",
+   "dialogue": [],
+   "grade": "S",
+   "route": "3d",
+   "route_note": "Hero on screen: 3D rig in Blender 5.3 / UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Cities/Indraprastha/L_Indraprastha",
+   "assets": {
+    "built": [
+     "CAST-sahadeva",
+     "CAST-krishna",
+     "FX-sacred_ring"
+    ],
+    "india_pack": [
+     "kalash"
+    ],
+    "freesound": [
+     "FS-78974"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "3683-3688",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E09-12-01",
+   "scene": "sc12",
+   "dur": 18,
+   "chars": [
+    "@shishupala"
+   ],
+   "beat": "setup",
+   "shot_type": "medium",
+   "panel": "ye_are_children",
+   "camera": "Medium, 50mm, handheld drift",
+   "lens_mm": 50,
+   "camera_move": "handheld drift",
+   "action": "@shishupala rebukes Yudhishthira and Bhishma: Krishna is no king, and the Pandavas are children who know nothing of dharma.",
+   "frame": "@shishupala standing RIGHT third, facing left, pointing across the enclosure, kings behind him leaning in.",
+   "motion": [
+    "0-18s: he paces and points; the camera drifts with him."
+   ],
+   "sound": "Angry murmur rising; dialogue.",
+   "dialogue": [
+    {
+     "who": "@shishupala",
+     "line": "He is not even a king, yet you worship him before all these kings? You are children; you know nothing of dharma.",
+     "lang": "hi",
+     "lines": "3696-3707"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero on screen: 3D rig in Blender 5.3 / UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Cities/Indraprastha/L_Indraprastha",
+   "assets": {
+    "freesound": [
+     "FS-725706"
+    ],
+    "mixamo": [
+     "MX-Talking_fbx_Talking"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "3696-3712",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E09-12-02",
+   "scene": "sc12",
+   "dur": 16,
+   "chars": [
+    "@bhima",
+    "@bhishma"
+   ],
+   "beat": "action",
+   "shot_type": "two_shot",
+   "panel": "bhishma_holds_bhima",
+   "camera": "Medium two-shot, 35mm, quick push-in",
+   "lens_mm": 35,
+   "camera_move": "quick push-in",
+   "action": "@bhima's eyes go copper-red and three furrows rise on his brow; as he leaps up, @bhishma catches him and calms him.",
+   "frame": "LEFT of centre: @bhima half risen, face burning; @bhishma's arm across his chest holding him back.",
+   "motion": [
+    "0-6s: @bhima surges up.",
+    "6-16s: @bhishma holds him and speaks low; @bhima's breath slows."
+   ],
+   "sound": "Teeth grind, a heavy heartbeat drum, then quiet.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero on screen: 3D rig in Blender 5.3 / UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Cities/Indraprastha/L_Indraprastha",
+   "assets": {
+    "built": [
+     "CAST-bhima",
+     "CAST-bhishma"
+    ],
+    "freesound": [
+     "FS-209546"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "4106-4121",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E09-12-03",
+   "scene": "sc12",
+   "dur": 14,
+   "chars": [
+    "@shishupala"
+   ],
+   "beat": "twist",
+   "shot_type": "medium",
+   "panel": "release_him",
+   "camera": "Medium close-up, 85mm, locked off",
+   "lens_mm": 85,
+   "camera_move": "locked off",
+   "action": "@shishupala laughs at Bhima's rage and dares Bhishma to let him go.",
+   "frame": "@shishupala in medium close-up, RIGHT third, head thrown back in laughter, then a cold stare left.",
+   "motion": [
+    "0-6s: he laughs.",
+    "6-14s: he stares and speaks."
+   ],
+   "sound": "His laugh, dry; dialogue.",
+   "dialogue": [
+    {
+     "who": "@shishupala",
+     "line": "Release him, Bhishma! Let the kings watch him burn in my power like an insect in fire.",
+     "lang": "hi",
+     "lines": "4127-4128"
+    }
+   ],
+   "grade": "B",
+   "route": "3d",
+   "route_note": "Hero on screen: 3D rig in Blender 5.3 / UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Cities/Indraprastha/L_Indraprastha",
+   "assets": {
+    "freesound": [
+     "FS-678668"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "4122-4128",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E09-12-04",
+   "scene": "sc12",
+   "dur": 22,
+   "chars": [
+    "@chedi_queen",
+    "@krishna",
+    "@balarama"
+   ],
+   "beat": "transition",
+   "shot_type": "insert",
+   "panel": "child_on_the_lap",
+   "camera": "Painted insert, 50mm, slow push-in",
+   "lens_mm": 50,
+   "camera_move": "slow push-in",
+   "action": "Bhishma's story, as a painted flashback: the Chedi prince was born with three eyes and four arms; a voice said his slayer would be the one on whose lap the extra arms fell. Placed on young @krishna's lap, they fell away and the third eye vanished.",
+   "frame": "Painted card in warm ochre: the palace of Chedi, kings in a row each holding the child in turn. Then young @krishna, seated beside young @balarama, receives the child from @chedi_queen; the two extra arms and the brow-eye are drawn as soft light that falls away like petals.",
+   "motion": [
+    "0-10s: the child passes from lap to lap, nothing happens.",
+    "10-22s: on @krishna's lap the light-arms fall as petals and the brow-light fades; @chedi_queen gasps."
+   ],
+   "sound": "Lullaby hum, then a shimmering chime as the petals fall.",
+   "dialogue": [
+    {
+     "who": "VO_bhishma",
+     "line": "He upon whose lap the extra arms fall will be his slayer.",
+     "lang": "hi",
+     "lines": "4154-4157"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Painted 2.5D card built in Blender (camera-mapped paint); the falling arms are drawn light FX, not anatomy, never generated.",
+   "matched_ue5_world": "/Game/Cities/Indraprastha/L_Indraprastha",
+   "assets": {
+    "planned": [
+     "PLAN-088"
+    ],
+    "freesound": [
+     "FS-636437",
+     "FS-216496"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "4138-4172",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E09-12-05",
+   "scene": "sc12",
+   "dur": 20,
+   "chars": [
+    "@chedi_queen",
+    "@krishna"
+   ],
+   "beat": "resolution",
+   "shot_type": "two_shot",
+   "panel": "hundred_pardons_boon",
+   "camera": "Painted medium two-shot, 50mm, locked off",
+   "lens_mm": 50,
+   "camera_move": "locked off",
+   "action": "The frightened queen asks young @krishna for a boon: pardon her son's offences. He promises to pardon a hundred.",
+   "frame": "Painted card: LEFT young @krishna with the child, RIGHT @chedi_queen with joined hands, kneeling, eyes wet.",
+   "motion": [
+    "0-10s: she pleads.",
+    "10-20s: @krishna answers gently and gives the child back."
+   ],
+   "sound": "Sarangi; dialogue; the scene fades back to the enclosure on the last line.",
+   "dialogue": [
+    {
+     "who": "@chedi_queen",
+     "line": "Pardon the offences of Shishupala for my sake.",
+     "lang": "hi",
+     "lines": "4180-4183"
+    },
+    {
+     "who": "@krishna",
+     "line": "Even when he deserves to die, I will pardon a hundred offences of his. Do not grieve.",
+     "lang": "hi",
+     "lines": "4183-4185"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Painted 2.5D card in Blender with 3D Krishna (child) passport pose; never generated.",
+   "matched_ue5_world": "/Game/Cities/Indraprastha/L_Indraprastha",
+   "assets": {
+    "planned": [
+     "PLAN-088"
+    ],
+    "freesound": [
+     "FS-532428"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "4173-4185",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E09-13-01",
+   "scene": "sc13",
+   "dur": 16,
+   "chars": [
+    "@shishupala"
+   ],
+   "beat": "setup",
+   "shot_type": "medium",
+   "panel": "i_challenge_thee",
+   "camera": "Medium, 50mm, slow push-in",
+   "lens_mm": 50,
+   "camera_move": "slow push-in",
+   "action": "@shishupala challenges @krishna to fight and calls him a slave, no king.",
+   "frame": "@shishupala RIGHT third facing left, sword hand on hip, roaring; kings behind him rising.",
+   "motion": [
+    "0-16s: he advances a step as he speaks."
+   ],
+   "sound": "Crowd rising, drums start low; dialogue.",
+   "dialogue": [
+    {
+     "who": "@shishupala",
+     "line": "Janardana, I challenge you. Fight me, and I will kill you and the Pandavas with you. You are no king.",
+     "lang": "hi",
+     "lines": "4306-4313"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero on screen: 3D rig in Blender 5.3 / UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Cities/Indraprastha/L_Indraprastha",
+   "assets": {
+    "freesound": [
+     "FS-725703",
+     "FS-632099"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "4304-4314",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E09-13-02",
+   "scene": "sc13",
+   "dur": 18,
+   "chars": [
+    "@krishna"
+   ],
+   "beat": "setup",
+   "shot_type": "hero_closeup",
+   "panel": "soft_voice",
+   "camera": "Close-up, 85mm, locked off",
+   "lens_mm": 85,
+   "camera_move": "locked off",
+   "action": "In a soft voice @krishna tells the kings what Shishupala has done: burnt Dwaraka, stolen his father's sacrificial horse, carried off women. He has borne it for his aunt's sake.",
+   "frame": "@krishna in close-up, LEFT third, facing right, completely still, sacrificial smoke drifting behind him.",
+   "motion": [
+    "0-18s: he speaks quietly; nothing moves but the smoke."
+   ],
+   "sound": "All music drops out; only fire and his voice.",
+   "dialogue": [
+    {
+     "who": "@krishna",
+     "line": "Kings, he burnt Dwaraka when we were away, and stole my father's sacrificial horse. I bore it all for my aunt's sake.",
+     "lang": "hi",
+     "lines": "4319-4332"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero on screen: 3D rig in Blender 5.3 / UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Cities/Indraprastha/L_Indraprastha",
+   "assets": {
+    "built": [
+     "CAST-krishna"
+    ],
+    "freesound": [
+     "FS-779877"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "4314-4340",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E09-13-03",
+   "scene": "sc13",
+   "dur": 14,
+   "chars": [
+    "@shishupala"
+   ],
+   "beat": "twist",
+   "shot_type": "medium",
+   "panel": "pardon_me_or_not",
+   "camera": "Medium close-up, 85mm, locked off",
+   "lens_mm": 85,
+   "camera_move": "locked off",
+   "action": "@shishupala laughs aloud: pardon me or not, angry or friendly, what can you do to me?",
+   "frame": "@shishupala in medium close-up RIGHT, laughing, then leaning toward screen LEFT with contempt.",
+   "motion": [
+    "0-6s: he laughs.",
+    "6-14s: he speaks the last offence."
+   ],
+   "sound": "His laugh; the kings' murmur cuts out.",
+   "dialogue": [
+    {
+     "who": "@shishupala",
+     "line": "Pardon me or pardon me not. Angry or friendly, what can you do to me?",
+     "lang": "hi",
+     "lines": "4351-4353"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero on screen: 3D rig in Blender 5.3 / UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Cities/Indraprastha/L_Indraprastha",
+   "assets": {
+    "freesound": [
+     "FS-678668"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "4344-4353",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E09-13-04",
+   "scene": "sc13",
+   "dur": 16,
+   "chars": [
+    "@krishna"
+   ],
+   "beat": "climax",
+   "shot_type": "sacred",
+   "panel": "the_number_is_full",
+   "camera": "Locked symmetrical medium, 50mm, no camera move",
+   "lens_mm": 50,
+   "camera_move": "locked off",
+   "action": "@krishna thinks of the discus and it is in his hand; he tells the kings the hundred pardons his aunt asked for are used up.",
+   "frame": "Strictly symmetrical frame on @krishna, centred, facing camera. A spinning disc of white-gold light forms above his raised right forefinger. Everything else in the frame darkens.",
+   "motion": [
+    "0-6s: the discus forms in light.",
+    "6-16s: he speaks; the discus hums faster."
+   ],
+   "sound": "A rising harmonic hum; dialogue; the hum cuts on his last word.",
+   "dialogue": [
+    {
+     "who": "@krishna",
+     "line": "His mother asked me to pardon a hundred offences. That number, kings, is now full.",
+     "lang": "hi",
+     "lines": "4361-4365"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "route_note": "Hero on screen: 3D rig in Blender 5.3 / UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Cities/Indraprastha/L_Indraprastha",
+   "assets": {
+    "built": [
+     "CAST-krishna",
+     "FX-sacred_ring"
+    ],
+    "india_pack": [
+     "chakra"
+    ],
+    "freesound": [
+     "FS-266414"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "4357-4365",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E09-13-05",
+   "scene": "sc13",
+   "dur": 12,
+   "chars": [
+    "@shishupala",
+    "@krishna"
+   ],
+   "beat": "climax",
+   "shot_type": "sacred",
+   "panel": "discus_flash",
+   "camera": "Locked wide, 35mm, then silhouette reverse",
+   "lens_mm": 35,
+   "camera_move": "locked off",
+   "action": "The discus leaves @krishna's hand; three white frames; @shishupala falls like a cliff struck by thunder, seen only as a silhouette from behind against the sacrificial fire.",
+   "frame": "Wide: @krishna LEFT, arm extended; a white-gold arc crosses toward RIGHT. Reverse: from behind @shishupala, his dark silhouette against the tall altar fire, toppling forward. No head or wound is ever shown.",
+   "motion": [
+    "0-3s: the arc crosses the frame.",
+    "3-4s: three flat white frames.",
+    "4-12s: the silhouette topples slowly against the fire; sparks rise."
+   ],
+   "sound": "A single blade-like whoosh, then a deep thunder crack; silence under the fall.",
+   "dialogue": [],
+   "grade": "S",
+   "route": "3d",
+   "route_note": "Death shown only by light and silhouette (Bible: no gore): 3D in UE 5.8 with FX-flash frames; never generated.",
+   "matched_ue5_world": "/Game/Cities/Indraprastha/L_Indraprastha",
+   "assets": {
+    "built": [
+     "FX-flash",
+     "FX-impact_card"
+    ],
+    "freesound": [
+     "FS-732989",
+     "FS-779940"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "4365-4368",
+    "verdict": "dramatised"
+   }
+  },
+  {
+   "id": "E09-13-06",
+   "scene": "sc13",
+   "dur": 14,
+   "chars": [
+    "@krishna"
+   ],
+   "beat": "resolution",
+   "shot_type": "sacred",
+   "panel": "energy_enters_krishna",
+   "camera": "Locked symmetrical wide, 35mm, slow push-in",
+   "lens_mm": 35,
+   "camera_move": "slow push-in",
+   "action": "A fierce energy like the sun rises out of the fallen king, bows to @krishna and enters his body; the cloudless sky rains, thunder rolls and the earth trembles.",
+   "frame": "Symmetrical frame: a sphere of sun-gold light rising from behind the low smoke where @shishupala fell, drifting to @krishna, pausing before him as if bowing, then sinking into his chest. Rain begins falling out of a clear blue sky.",
+   "motion": [
+    "0-6s: the light rises and drifts.",
+    "6-10s: it dips before him and enters his chest.",
+    "10-14s: rain from a clear sky; the ground trembles; kings stare."
+   ],
+   "sound": "A low choir chord, then rain and thunder from a clear sky.",
+   "dialogue": [],
+   "grade": "S",
+   "route": "3d",
+   "route_note": "Hero on screen: 3D rig in Blender 5.3 / UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Cities/Indraprastha/L_Indraprastha",
+   "assets": {
+    "built": [
+     "FX-sun_fire",
+     "FX-sacred_ring",
+     "CAST-krishna"
+    ],
+    "freesound": [
+     "FS-241291",
+     "FS-653664"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "4368-4376",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E09-14-01",
+   "scene": "sc14",
+   "dur": 15,
+   "chars": [
+    "@vyasa",
+    "@yudhishthira"
+   ],
+   "beat": "setup",
+   "shot_type": "two_shot",
+   "panel": "thirteen_years",
+   "camera": "Medium two-shot, 50mm, locked off",
+   "lens_mm": 50,
+   "camera_move": "locked off",
+   "action": "After the sacrifice @vyasa warns that the omens will bear fruit in thirteen years, ending in the destruction of the Kshatriyas; @yudhishthira vows to speak no hard word for thirteen years.",
+   "frame": "The Maya Sabha, evening. LEFT: @vyasa, dark-skinned, matted hair, seated. RIGHT: @yudhishthira kneeling with joined hands.",
+   "motion": [
+    "0-8s: @vyasa speaks.",
+    "8-15s: @yudhishthira answers with his vow."
+   ],
+   "sound": "Low drone; dialogue.",
+   "dialogue": [
+    {
+     "who": "@vyasa",
+     "line": "For thirteen years these omens will bear fruit, ending in the death of the Kshatriyas.",
+     "lang": "hi",
+     "lines": "4507-4509"
+    },
+    {
+     "who": "@yudhishthira",
+     "line": "For thirteen years I will not speak a hard word to anyone.",
+     "lang": "hi",
+     "lines": "4549-4551"
+    }
+   ],
+   "grade": "B",
+   "route": "3d",
+   "route_note": "Hero on screen: 3D rig in Blender 5.3 / UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_MayaSabha",
+   "assets": {
+    "built": [
+     "CAST-vyasa",
+     "CAST-yudhishthira"
+    ],
+    "freesound": [
+     "FS-266414"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "4505-4551",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E09-14-02",
+   "scene": "sc14",
+   "dur": 14,
+   "chars": [
+    "@duryodhana",
+    "@shakuni"
+   ],
+   "beat": "setup",
+   "shot_type": "medium",
+   "panel": "wander_the_hall",
+   "camera": "Medium wide, 35mm, slow track with them",
+   "lens_mm": 35,
+   "camera_move": "slow track",
+   "action": "@duryodhana stays on with @shakuni and slowly walks the whole hall, seeing designs he never saw in Hastinapura.",
+   "frame": "@duryodhana and @shakuni walking RIGHT to LEFT through the empty hall, small against the columns; reflections of them in a floor that looks like still water.",
+   "motion": [
+    "0-14s: they walk; @duryodhana's eyes move over every column."
+   ],
+   "sound": "Their footsteps echo; a faint crystal ring under.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "3d",
+   "route_note": "Hero on screen: 3D rig in Blender 5.3 / UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_MayaSabha",
+   "assets": {
+    "built": [
+     "CAST-duryodhana",
+     "CAST-shakuni"
+    ],
+    "planned": [
+     "PLAN-043"
+    ],
+    "mixamo": [
+     "MX-Pro_Magic_Pack_zip_Standing_Walk_Forward"
+    ],
+    "freesound": [
+     "FS-636437"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "4470-4472, 4574-4578",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E09-14-03",
+   "scene": "sc14",
+   "dur": 18,
+   "chars": [
+    "@duryodhana"
+   ],
+   "beat": "accident",
+   "shot_type": "action",
+   "panel": "lifts_his_clothes",
+   "camera": "Low medium, 35mm, locked off at floor level",
+   "lens_mm": 35,
+   "camera_move": "locked off",
+   "action": "Coming to a crystal surface, @duryodhana thinks it is a pool, gathers up his clothes and steps carefully; his foot meets hard crystal.",
+   "frame": "Floor-level frame: a crystal floor that looks exactly like water, lotus shapes under it. @duryodhana's feet enter RIGHT; he gathers his dhoti to his knees and steps in slowly.",
+   "motion": [
+    "0-8s: he gathers his clothes and tests the 'water'.",
+    "8-18s: his foot taps hard crystal; he stares down, then lets the cloth fall, ashamed."
+   ],
+   "sound": "A hard tap on crystal where a splash was expected; a far laugh, then silence.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero on screen: 3D rig in Blender 5.3 / UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_MayaSabha",
+   "assets": {
+    "planned": [
+     "PLAN-043"
+    ],
+    "ambientcg": [
+     "AM-Onyx015"
+    ],
+    "freesound": [
+     "FS-636437",
+     "FS-337868"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "4579-4582",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E09-14-04",
+   "scene": "sc14",
+   "dur": 20,
+   "chars": [
+    "@duryodhana"
+   ],
+   "beat": "climax",
+   "shot_type": "water",
+   "panel": "falls_into_the_lake",
+   "camera": "Wide, 28mm, locked off, then high-speed",
+   "lens_mm": 28,
+   "camera_move": "locked off",
+   "action": "Later he takes a real lake of crystal-clear water, full of crystal lotuses, for a floor, walks on, and falls in with all his clothes.",
+   "frame": "Wide of the lotus tank from sc02, the same frame: water so clear it reads as floor. @duryodhana enters RIGHT walking LEFT with confidence; at the edge he steps out onto the 'floor'.",
+   "motion": [
+    "0-8s: he walks confidently.",
+    "8-11s: high-speed: the surface breaks and he drops in up to his chest.",
+    "11-20s: he stands in the water, drenched, very still."
+   ],
+   "sound": "Confident footsteps; a big splash; dripping; total silence for two seconds.",
+   "dialogue": [],
+   "grade": "S",
+   "route": "3d",
+   "route_note": "The hero illusion set (matches sc02 crystal tank exactly): full 3D water sim in Blender/UE, never generated.",
+   "matched_ue5_world": "/Game/Unbuilt/L_MayaSabha",
+   "assets": {
+    "planned": [
+     "PLAN-043"
+    ],
+    "megascans": [
+     "MS-96391dd8"
+    ],
+    "freesound": [
+     "FS-316590",
+     "FS-738777"
+    ],
+    "mixamo": [
+     "MX-Falling_Down_fbx_Falling_Down"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "4582-4584",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E09-14-05",
+   "scene": "sc14",
+   "dur": 16,
+   "chars": [
+    "@bhima",
+    "@arjuna",
+    "@nakula",
+    "@sahadeva",
+    "@duryodhana"
+   ],
+   "beat": "reaction",
+   "shot_type": "two_shot",
+   "panel": "bhima_laughs",
+   "camera": "Medium, 50mm, from the LEFT gallery toward the tank",
+   "lens_mm": 50,
+   "camera_move": "locked off",
+   "action": "@bhima laughs aloud, and so do the palace servants; then @arjuna and the twins laugh too. Servants bring dry clothes at the king's order. @duryodhana will not look at them.",
+   "frame": "Foreground LEFT: @bhima throwing his head back laughing, @arjuna, @nakula and @sahadeva beside him laughing. Background RIGHT: @duryodhana climbing out, servants holding out folded dry cloth, his face turned away.",
+   "motion": [
+    "0-8s: @bhima's laugh; the others join.",
+    "8-16s: rack focus to @duryodhana taking the cloth without looking up."
+   ],
+   "sound": "Bhima's big laugh, servants' laughter, dripping water.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero on screen: 3D rig in Blender 5.3 / UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_MayaSabha",
+   "assets": {
+    "built": [
+     "CAST-bhima",
+     "CAST-arjuna",
+     "CAST-nakula",
+     "CAST-sahadeva",
+     "CAST-duryodhana"
+    ],
+    "freesound": [
+     "FS-616527",
+     "FS-678668"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "4585-4591",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E09-14-06",
+   "scene": "sc14",
+   "dur": 22,
+   "chars": [
+    "@duryodhana"
+   ],
+   "beat": "twist",
+   "shot_type": "action",
+   "panel": "crystal_doors",
+   "camera": "Medium, 35mm, three set-ups cut together",
+   "lens_mm": 35,
+   "camera_move": "locked off",
+   "action": "Twice more the hall tricks him: he walks into a closed crystal door and strikes his head; he pushes at an open door he thinks is closed and tumbles; at a real open door he turns away. Then he leaves for Hastinapura.",
+   "frame": "Three frames of the same corridor of crystal doors: (1) he walks into clear crystal and stops dead, a hand to his forehead; (2) he pushes at empty air and stumbles; (3) he stands before a true opening, hesitates, turns away. His wet hair, his jaw set.",
+   "motion": [
+    "0-8s: the crystal door: impact and reeling.",
+    "8-15s: the open door: he stumbles.",
+    "15-22s: the real door: he turns away and walks out RIGHT to LEFT."
+   ],
+   "sound": "A dull crystal knock; a stumble; a long held crystal ring that becomes the next scene's drone.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero on screen: 3D rig in Blender 5.3 / UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_MayaSabha",
+   "assets": {
+    "planned": [
+     "PLAN-043"
+    ],
+    "mixamo": [
+     "MX-Male_Injured_Pack_zip_injured_stumble_id"
+    ],
+    "freesound": [
+     "FS-403313",
+     "FS-636437"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "4593-4603",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E09-15-01",
+   "scene": "sc15",
+   "dur": 15,
+   "chars": [],
+   "beat": "transition",
+   "shot_type": "establishing_wide",
+   "panel": "road_to_hastinapur",
+   "camera": "Extreme wide, 24mm, slow pan",
+   "lens_mm": 24,
+   "camera_move": "slow pan",
+   "action": "A single chariot takes the road from Indraprastha back to Hastinapura at dusk.",
+   "frame": "Extreme wide of dry fields under a red dusk sky; a long straight road; one chariot moving RIGHT to LEFT, small; at the roadside a tank dried to cracked mud.",
+   "motion": [
+    "0-15s: slow pan with the chariot; dust hangs behind it."
+   ],
+   "sound": "Wheels, hooves, evening crows.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Land and sky only: drive from our L_Hastinapur approach-road render (depth + first frame); the chariot is 3D on top.",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "assets": {
+    "built": [
+     "HST-royal_chariot"
+    ],
+    "polyhaven": [
+     "PO-qwantani_sunset_puresky"
+    ],
+    "megascans": [
+     "MS-229dfc91"
+    ],
+    "freesound": [
+     "FS-681489",
+     "FS-222043"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "4600-4609",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E09-15-02",
+   "scene": "sc15",
+   "dur": 16,
+   "chars": [
+    "@shakuni",
+    "@duryodhana"
+   ],
+   "beat": "setup",
+   "shot_type": "two_shot",
+   "panel": "shallow_tank",
+   "camera": "Medium two-shot in the chariot, 50mm, locked to the car",
+   "lens_mm": 50,
+   "camera_move": "car mount",
+   "action": "@duryodhana does not answer @shakuni's questions; at last he says he burns with envy and is drying up like a shallow tank in summer.",
+   "frame": "Inside the moving chariot: LEFT @duryodhana staring ahead, pale; RIGHT @shakuni watching him sidelong. Red dusk behind.",
+   "motion": [
+    "0-6s: @shakuni asks.",
+    "6-16s: @duryodhana finally speaks."
+   ],
+   "sound": "Wheels; dialogue.",
+   "dialogue": [
+    {
+     "who": "@shakuni",
+     "line": "Duryodhana, why do you ride like this?",
+     "lang": "hi",
+     "lines": "4619-4620"
+    },
+    {
+     "who": "@duryodhana",
+     "line": "Seeing the whole earth bow to Yudhishthira, I burn day and night. I am drying up like a shallow tank in summer.",
+     "lang": "hi",
+     "lines": "4624-4629"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero on screen: 3D rig in Blender 5.3 / UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "assets": {
+    "built": [
+     "CAST-shakuni",
+     "CAST-duryodhana",
+     "HST-royal_chariot"
+    ],
+    "freesound": [
+     "FS-681489"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "4614-4629",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E09-15-03",
+   "scene": "sc15",
+   "dur": 16,
+   "chars": [
+    "@duryodhana"
+   ],
+   "beat": "reaction",
+   "shot_type": "hero_closeup",
+   "panel": "menials_laughing",
+   "camera": "Close-up, 85mm, locked to the car",
+   "lens_mm": 85,
+   "camera_move": "car mount",
+   "action": "@duryodhana remembers the hall: the menials laughing at him. His heart burns as if on fire.",
+   "frame": "@duryodhana in close-up, LEFT third, facing left into the dark ahead; in the reflection of his eye a faint shimmer of the crystal hall.",
+   "motion": [
+    "0-16s: he speaks low; his jaw shakes once."
+   ],
+   "sound": "Echo of the crystal ring and a distant laugh, then wheels only.",
+   "dialogue": [
+    {
+     "who": "@duryodhana",
+     "line": "That hall of theirs, and those servants laughing at me: my heart burns as if it were on fire.",
+     "lang": "hi",
+     "lines": "4661-4663"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero on screen: 3D rig in Blender 5.3 / UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "assets": {
+    "built": [
+     "CAST-duryodhana"
+    ],
+    "freesound": [
+     "FS-636437",
+     "FS-678668"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "4650-4666",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E09-15-04",
+   "scene": "sc15",
+   "dur": 18,
+   "chars": [
+    "@shakuni"
+   ],
+   "beat": "hook",
+   "shot_type": "two_shot",
+   "panel": "the_dice_plan",
+   "camera": "Medium close-up, 85mm, slow push-in to his hand",
+   "lens_mm": 85,
+   "camera_move": "slow push-in",
+   "action": "@shakuni offers the way: Yudhishthira loves dice but cannot play, and cannot refuse; he will win the whole kingdom for Duryodhana.",
+   "frame": "@shakuni RIGHT, facing left toward @duryodhana, smiling; push-in to his hand, where two small dice turn over his knuckles in the last light.",
+   "motion": [
+    "0-10s: he speaks.",
+    "10-18s: push-in to the dice rolling over his fingers; cut to black on the click."
+   ],
+   "sound": "Silence under his voice; the dice click; cut to black.",
+   "dialogue": [
+    {
+     "who": "@shakuni",
+     "line": "He loves dice and does not know how to play, and he cannot refuse. I will win his kingdom for you.",
+     "lang": "hi",
+     "lines": "4723-4728"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "route_note": "Hero on screen: 3D rig in Blender 5.3 / UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "assets": {
+    "built": [
+     "CAST-shakuni"
+    ],
+    "planned": [
+     "PLAN-045"
+    ],
+    "freesound": [
+     "FS-752798"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "4720-4740",
+    "verdict": "canon"
+   }
+  }
+ ]
+}

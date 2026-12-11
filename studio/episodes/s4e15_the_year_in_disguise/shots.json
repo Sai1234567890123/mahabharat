@@ -1,0 +1,4222 @@
+{
+ "episode": "s4e15_the_year_in_disguise",
+ "season": 4,
+ "ep": 15,
+ "title": "The Year in Disguise",
+ "runtime_s": 1200,
+ "aspect": "16:9 with 9:16 safe centre band",
+ "source": "Ganguli, Virata Parva (mahabharat-research/source/B04-virata.txt) lines 409-497 (B04C005), 606-1147 (B04C007-B04C013), 1149-2366 (B04C014-B04C023), 2668-3158 (B04C029-B04C034) and 3162-6396 (B04C035-B04C071)",
+ "location": "Virata's Matsya kingdom: a sandstone-and-plaster city of terraces and courtyards, the girls' dancing hall, the royal kitchen, a cemetery with a lone Sami tree north of the walls, open pastures; briefly Duryodhana's council at Hastinapura. Vedic-era material culture: wooden chariots without stirrups, bows, maces, cotton and silk, oil lamps and torches, no stone temples.",
+ "route_status": "proposed 2026-12-11 by Claude; sai approves (Decision A: AI only for wides, crowds, sky, water)",
+ "scenes": [
+  {
+   "id": "sc01",
+   "title": "The Shami Tree",
+   "dur_s": 75,
+   "lines": "409-497",
+   "verdict": "canon",
+   "matched_ue5_world": "/Game/Unbuilt/L_Virata",
+   "world_code": "VIR",
+   "location": "Matsya's border at night: footpaths and fields, then a lonely cemetery below a rocky peak and one huge, thorny Sami (Shami) tree",
+   "screen_direction": "Pandavas move LEFT to RIGHT toward the city; the Sami tree stands frame RIGHT"
+  },
+  {
+   "id": "sc02",
+   "title": "Five Strangers at the Gate",
+   "dur_s": 75,
+   "lines": "606-967",
+   "verdict": "canon + dramatised",
+   "matched_ue5_world": "/Game/Unbuilt/L_Virata",
+   "world_code": "VIR",
+   "location": "Virata's city: ramparts and gate, the council hall of carved sandstone and plaster, the queen's terrace",
+   "screen_direction": "Virata enthroned RIGHT facing left; each newcomer enters from LEFT facing right"
+  },
+  {
+   "id": "sc03",
+   "title": "Ten Months",
+   "dur_s": 60,
+   "lines": "956-965, 1025-1165",
+   "verdict": "canon + dramatised",
+   "matched_ue5_world": "/Game/Unbuilt/L_Virata",
+   "world_code": "VIR",
+   "location": "The palace by day: the girls' dancing hall with its wooden bedstead, the wrestling ground, the dice room, the queen's rooms",
+   "screen_direction": "Teacher LEFT, pupils RIGHT; Kichaka enters frame RIGHT and looks LEFT at Draupadi"
+  },
+  {
+   "id": "sc04",
+   "title": "The Golden Vessel",
+   "dur_s": 90,
+   "lines": "1166-1392",
+   "verdict": "canon",
+   "matched_ue5_world": "/Game/Unbuilt/L_Virata",
+   "world_code": "VIR",
+   "location": "Sudeshna's apartments, the covered walk between palaces, Kichaka's feast hall at a festival",
+   "screen_direction": "Draupadi LEFT facing right; Kichaka and Sudeshna RIGHT facing left"
+  },
+  {
+   "id": "sc05",
+   "title": "Kicked Before the King",
+   "dur_s": 85,
+   "lines": "1394-1505",
+   "verdict": "canon",
+   "matched_ue5_world": "/Game/Unbuilt/L_Virata",
+   "world_code": "VIR",
+   "location": "Virata's council hall during a game of dice: the king's seat, Kanka at the board, Vallava among the attendants",
+   "screen_direction": "Draupadi runs LEFT to RIGHT into the hall; Kichaka chases from LEFT; Virata RIGHT; Yudhishthira and Bhima seated LEFT of the king"
+  },
+  {
+   "id": "sc06",
+   "title": "In the Kitchen at Night",
+   "dur_s": 85,
+   "lines": "1511-1560, 1808-1850, 1941-2050",
+   "verdict": "canon + dramatised",
+   "matched_ue5_world": "/Game/Unbuilt/L_Virata",
+   "world_code": "VIR",
+   "location": "The royal kitchen at night: clay pots, a banked fire, Bhima's couch; then a palace corridor at morning",
+   "screen_direction": "Draupadi LEFT facing right; Bhima RIGHT; Kichaka (morning) RIGHT"
+  },
+  {
+   "id": "sc07",
+   "title": "The Dance Hall",
+   "dur_s": 95,
+   "lines": "2053-2171",
+   "verdict": "canon",
+   "matched_ue5_world": "/Game/Unbuilt/L_Virata",
+   "world_code": "VIR",
+   "location": "The empty dancing hall at midnight: deep gloom, one lamp, carved screens, the wooden bedstead in a corner",
+   "screen_direction": "Bhima on the bedstead LEFT; Kichaka enters from RIGHT and crosses toward him; the fight is played on the RIGHT wall in shadow"
+  },
+  {
+   "id": "sc08",
+   "title": "A Hundred and Five",
+   "dur_s": 85,
+   "lines": "2172-2366",
+   "verdict": "canon",
+   "matched_ue5_world": "/Game/Unbuilt/L_Virata",
+   "world_code": "VIR",
+   "location": "The dance hall by torchlight, the road to the cemetery outside the city wall, the funeral pyre, then the city at dawn",
+   "screen_direction": "Kichakas and the bier move LEFT to RIGHT toward the cemetery; Bhima comes from LEFT behind them"
+  },
+  {
+   "id": "sc09",
+   "title": "Two Raids",
+   "dur_s": 70,
+   "lines": "2668-2690, 2906-3026, 3105-3158",
+   "verdict": "canon + dramatised",
+   "matched_ue5_world": "/Game/Unbuilt/L_Virata",
+   "world_code": "VIR + HST",
+   "location": "Duryodhana's council at Hastinapura; a moonlit battlefield south of Virata's city; the northern pastures; the women's apartments",
+   "screen_direction": "Matsyas LEFT, Trigartas RIGHT; Bhima runs LEFT to RIGHT at Susarman"
+  },
+  {
+   "id": "sc10",
+   "title": "The Charioteer",
+   "dur_s": 80,
+   "lines": "3164-3336",
+   "verdict": "canon",
+   "matched_ue5_world": "/Game/Unbuilt/L_Virata",
+   "world_code": "VIR",
+   "location": "The women's apartments and the dancing hall by day, then the palace forecourt with Uttara's chariot under the lion standard",
+   "screen_direction": "Prince Uttara RIGHT; Brihannala LEFT; the chariot faces RIGHT, toward the north road"
+  },
+  {
+   "id": "sc11",
+   "title": "The Prince Runs",
+   "dur_s": 75,
+   "lines": "3342-3478",
+   "verdict": "canon",
+   "matched_ue5_world": "/Game/Unbuilt/L_Virata",
+   "world_code": "VIR",
+   "location": "The cemetery plain north of the city; the Kuru host arrayed beyond, a wall of dust to the sky",
+   "screen_direction": "Uttara's chariot LEFT facing right; the Kuru host RIGHT; the prince runs back RIGHT to LEFT, Brihannala chases RIGHT to LEFT"
+  },
+  {
+   "id": "sc12",
+   "title": "Gandiva",
+   "dur_s": 90,
+   "lines": "3550-3602, 3729-3744, 3836-3945",
+   "verdict": "canon",
+   "matched_ue5_world": "/Game/Unbuilt/L_Virata",
+   "world_code": "VIR",
+   "location": "At the Sami tree by the cemetery, late morning, the Kuru host far RIGHT",
+   "screen_direction": "Chariot LEFT, tree centre; Arjuna faces east (frame RIGHT) when he recalls his weapons; the host stays RIGHT"
+  },
+  {
+   "id": "sc13",
+   "title": "Five Great Bowmen",
+   "dur_s": 90,
+   "lines": "4426-4497, 4555-4621, 4850-4941, 4943-5123, 5127-5180, 5236-5248, 5440-5562",
+   "verdict": "canon + dramatised",
+   "matched_ue5_world": "/Game/Unbuilt/L_Virata",
+   "world_code": "VIR",
+   "location": "The open field before the Kuru host; dust, banners; gods watching from cars in the sky",
+   "screen_direction": "Arjuna and Uttara LEFT facing right, always; each Kuru champion RIGHT facing left"
+  },
+  {
+   "id": "sc14",
+   "title": "The Sleeping Army",
+   "dur_s": 65,
+   "lines": "5627-5762",
+   "verdict": "canon",
+   "matched_ue5_world": "/Game/Unbuilt/L_Virata",
+   "world_code": "VIR",
+   "location": "The same field at the end of the day: the whole Kuru host stands senseless, bows dropped, under a dimmed sky",
+   "screen_direction": "Arjuna's car LEFT; the senseless Kurus RIGHT; Uttara crosses LEFT to RIGHT and back; Bhishma's car frame RIGHT, awake"
+  },
+  {
+   "id": "sc15",
+   "title": "Revealed",
+   "dur_s": 80,
+   "lines": "5956-6013, 6087-6123, 6174-6199, 6291-6396",
+   "verdict": "canon + dramatised",
+   "matched_ue5_world": "/Game/Unbuilt/L_Virata",
+   "world_code": "VIR",
+   "location": "Virata's council hall: the dice game, the thrones of kings on the third day; then the wedding hall at Upaplavya",
+   "screen_direction": "Virata RIGHT; the Pandavas on the thrones LEFT; at the wedding the fire centre, Abhimanyu LEFT, Uttara RIGHT"
+  }
+ ],
+ "shots": [
+  {
+   "id": "E15-01-01",
+   "scene": "sc01",
+   "dur": 14,
+   "chars": [],
+   "beat": "hook",
+   "shot_type": "establishing_wide",
+   "panel": "matsya_border_night",
+   "camera": "Extreme wide, 24mm, slow push-in",
+   "lens_mm": 24,
+   "camera_move": "slow push-in",
+   "action": "Night on Matsya's border: footpaths and fields under a late moon, the lights of a distant city.",
+   "frame": "Low rolling fields and dry grass under a cool blue moonlit sky, narrow footpaths running toward a far rampart with a few lamp points; a rocky peak at frame right with a dark cemetery ground below it. No figures larger than a thumbnail.",
+   "motion": [
+    "0-8s: slow push-in over the grass, crickets.",
+    "8-14s: five tiny figures and a sixth carried enter frame left on a footpath."
+   ],
+   "sound": "Night crickets, soft wind in dry grass, one distant cowbell.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Establishing wide of land and sky only. Drive from our Blender/UE5.8 layout render of L_Virata (depth + first frame); the walking figures are 3D crowd proxies composited on top.",
+   "matched_ue5_world": "/Game/Unbuilt/L_Virata",
+   "assets": {
+    "megascans": [
+     "MS-81532a39",
+     "MS-472c99c7",
+     "MS-66f241e5"
+    ],
+    "polyhaven": [
+     "PO-kloppenheim_06_puresky"
+    ],
+    "freesound": [
+     "FS-384239",
+     "FS-711106",
+     "FS-401724"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "415-426",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E15-01-02",
+   "scene": "sc01",
+   "dur": 15,
+   "chars": [
+    "@arjuna",
+    "@draupadi",
+    "@yudhishthira"
+   ],
+   "beat": "setup",
+   "shot_type": "medium",
+   "panel": "arjuna_carries_draupadi",
+   "camera": "Medium wide, 35mm, slow track left to right",
+   "lens_mm": 35,
+   "camera_move": "track right",
+   "action": "@arjuna lifts the exhausted @draupadi and carries her toward the city, then sets her down at the forest edge.",
+   "frame": "@arjuna in hunter's dress (bearded, wan from the forest, sword girded, iguana-skin finger guards) carrying @draupadi in her forest dress across a moonlit path; @yudhishthira walks ahead, bearded, sword at his waist. Cool blue fill, a warm rim from a far city lamp.",
+   "motion": [
+    "0-7s: Draupadi says her fatigue is great; Yudhishthira turns.",
+    "7-15s: Arjuna takes her up 'like the leader of a herd of elephants' and walks; at the tree line he lets her down gently."
+   ],
+   "sound": "Footsteps on dry earth, cloth, breath; crickets.",
+   "dialogue": [
+    {
+     "who": "@draupadi",
+     "line": "Let us pass what is left of the night here. Great is my fatigue.",
+     "lang": "hi",
+     "lines": "422-426"
+    },
+    {
+     "who": "@yudhishthira",
+     "line": "Dhananjaya, take up Panchali and carry her.",
+     "lang": "hi",
+     "lines": "429-431"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero, dialogue, action or sacred shot: 3D rig, Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Virata",
+   "assets": {
+    "megascans": [
+     "MS-4da7a4fb",
+     "MS-229dfc91"
+    ],
+    "freesound": [
+     "FS-252802",
+     "FS-384239"
+    ],
+    "built": [
+     "CAST-arjuna",
+     "CAST-yudhishthira"
+    ],
+    "mixamo": [
+     "MX-Pro_Melee_Axe_Pack_zip_unarmed_walk_forw"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "420-436",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E15-01-03",
+   "scene": "sc01",
+   "dur": 16,
+   "chars": [
+    "@yudhishthira",
+    "@arjuna",
+    "@bhima",
+    "@nakula",
+    "@sahadeva"
+   ],
+   "beat": "setup",
+   "shot_type": "two_shot",
+   "panel": "where_to_hide_weapons",
+   "camera": "Two-shot, 50mm, locked off",
+   "lens_mm": 50,
+   "camera_move": "locked off",
+   "action": "@yudhishthira asks where to hide their weapons: the Gandiva would betray them. @arjuna points to the Sami tree by the cemetery.",
+   "frame": "@yudhishthira LEFT and @arjuna RIGHT in the moonlight, the other three brothers soft behind; past Arjuna's raised arm, far off, the huge dark Sami tree with its sprawling branches below a rocky peak.",
+   "motion": [
+    "0-8s: Yudhishthira's worry; one more year of exile if one of them is known.",
+    "8-16s: Arjuna turns and points; rack focus to the tree."
+   ],
+   "sound": "Crickets drop out under Arjuna's line; a crow stirs at the cemetery.",
+   "dialogue": [
+    {
+     "who": "@yudhishthira",
+     "line": "The Gandiva is known to all men. If even one of us is discovered, twelve more years in the forest.",
+     "lang": "hi",
+     "lines": "440-444"
+    },
+    {
+     "who": "@arjuna",
+     "line": "Hard by yon cemetery is a mighty Sami tree, difficult to ascend. No one will see us leave our arms there.",
+     "lang": "hi",
+     "lines": "447-454"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero, dialogue, action or sacred shot: 3D rig, Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Virata",
+   "assets": {
+    "megascans": [
+     "MS-c0c4ec3a",
+     "MS-66f241e5"
+    ],
+    "freesound": [
+     "FS-222043",
+     "FS-384239"
+    ],
+    "built": [
+     "CAST-yudhishthira",
+     "CAST-arjuna"
+    ],
+    "mixamo": [
+     "MX-Talking_fbx_Talking"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "437-454",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E15-01-04",
+   "scene": "sc01",
+   "dur": 14,
+   "chars": [
+    "@arjuna",
+    "@bhima",
+    "@yudhishthira"
+   ],
+   "beat": "twist",
+   "shot_type": "sacred",
+   "panel": "unstringing_gandiva",
+   "camera": "Insert to medium close-up, 85mm, locked symmetrical frame",
+   "lens_mm": 85,
+   "camera_move": "locked off",
+   "action": "@arjuna loosens the string of the Gandiva; the brothers unstring their bows one after another.",
+   "frame": "The great Gandiva, tall as a man and inlaid with gold, held upright in @arjuna's hands against the night sky; his fingers at the upper notch; the bowstring slack; no glow, only moonlight on the gold.",
+   "motion": [
+    "0-6s: the string comes free with a low hum that dies.",
+    "6-14s: cut along the line: Yudhishthira's bow, Bhima's gold-handled bow, each string falling slack."
+   ],
+   "sound": "A low bowed drone; each string released with a soft dying thrum.",
+   "dialogue": [],
+   "grade": "S",
+   "route": "3d",
+   "route_note": "Hero, dialogue, action or sacred shot: 3D rig, Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Virata",
+   "assets": {
+    "built": [
+     "SM_krk_great_bow"
+    ],
+    "freesound": [
+     "FS-542559",
+     "FS-473854"
+    ],
+    "planned": [
+     "PLAN-020"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "457-472",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E15-01-05",
+   "scene": "sc01",
+   "dur": 16,
+   "chars": [
+    "@nakula",
+    "@sahadeva",
+    "@yudhishthira"
+   ],
+   "beat": "resolution",
+   "shot_type": "medium",
+   "panel": "nakula_ties_the_weapons",
+   "camera": "Medium wide, 28mm, slow crane up the trunk",
+   "lens_mm": 28,
+   "camera_move": "crane up",
+   "action": "@nakula climbs the Sami tree and ties the wrapped bows and swords where rain cannot reach; a long wrapped bundle is hung as a 'corpse'; at dawn @yudhishthira tells passing cowherds it is their old mother.",
+   "frame": "@nakula high in the thorny branches lashing cloth-wrapped bundles with rope; below, @sahadeva hands up the last sword; a long wrapped shape (cloth and rope only, no body visible) hangs from a lower limb. Dawn grey-blue.",
+   "motion": [
+    "0-9s: crane up the trunk to Nakula knotting the ropes.",
+    "9-16s: dawn; two cowherds at a distance cover their noses; Yudhishthira speaks to them; the five walk off toward the city."
+   ],
+   "sound": "Rope creak, thorny leaves, crows at dawn; cowbells.",
+   "dialogue": [
+    {
+     "who": "@yudhishthira",
+     "line": "This is our mother, aged one hundred and eighty years. We hang her body by the custom of our fathers.",
+     "lang": "hi",
+     "lines": "488-491"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero, dialogue, action or sacred shot: 3D rig, Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Virata",
+   "assets": {
+    "megascans": [
+     "MS-c0c4ec3a",
+     "MS-32d7481a",
+     "MS-93ce55ab"
+    ],
+    "freesound": [
+     "FS-222043",
+     "FS-401724"
+    ],
+    "built": [
+     "CAST-nakula",
+     "CAST-sahadeva"
+    ],
+    "planned": [
+     "PLAN-020"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "479-497",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E15-02-01",
+   "scene": "sc02",
+   "dur": 12,
+   "chars": [],
+   "beat": "setup",
+   "shot_type": "establishing_wide",
+   "panel": "virata_city_morning",
+   "camera": "Extreme wide, 24mm, slow drift",
+   "lens_mm": 24,
+   "camera_move": "slow drift right",
+   "action": "Morning over Virata's city: terraced palaces, ramparts, herds on the plain outside.",
+   "frame": "A painted Indian city of sandstone and lime plaster on a low rise, carved gateway in the rampart, palace terraces with awnings, cattle grazing on the plain in the foreground haze; warm gold key, cool blue shadow. No text, no figures larger than a thumbnail.",
+   "motion": [
+    "0-6s: drift across the herds.",
+    "6-12s: the gate and the palace terraces come into view."
+   ],
+   "sound": "Cowbells, birds, distant city murmur.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Establishing wide, city and sky only. Drive from our UE5.8 layout render of L_Virata (gate and terraces are our 3D kit); the grazing cattle are 3D animated proxies on top.",
+   "matched_ue5_world": "/Game/Unbuilt/L_Virata",
+   "assets": {
+    "built": [
+     "HST-gate_arch",
+     "HST-wall_section",
+     "QU-ultimateanimatedanimals"
+    ],
+    "polyhaven": [
+     "PO-qwantani_dawn_puresky"
+    ],
+    "freesound": [
+     "FS-614404",
+     "FS-514734"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "492-497",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E15-02-02",
+   "scene": "sc02",
+   "dur": 15,
+   "chars": [
+    "@yudhishthira",
+    "@virata"
+   ],
+   "beat": "setup",
+   "shot_type": "medium",
+   "panel": "kanka_before_virata",
+   "camera": "Medium, 50mm, slow push-in",
+   "lens_mm": 50,
+   "camera_move": "slow push-in",
+   "action": "Yudhishthira comes first, golden dice tied in his cloth under his arm. @virata sees a king, not a Brahmana; he names himself Kanka and is made the king's friend.",
+   "frame": "@yudhishthira as Kanka: plain undyed cotton, hair tied, no gold, golden dice set with lapis lazuli, standing before @virata on a carved sandstone seat; Virata grey-bearded and gold-crowned, courtiers soft behind him. Warm window light from frame left.",
+   "motion": [
+    "0-7s: Virata leans forward, puzzled: 'He cannot be a Brahmana.'",
+    "7-15s: Kanka bows lightly; Virata smiles and opens a hand to the seat beside him."
+   ],
+   "sound": "Hall murmur; dice clicking in cloth.",
+   "dialogue": [
+    {
+     "who": "@virata",
+     "line": "He cannot be a Brahmana. Methinks he is a lord of earth.",
+     "lang": "hi",
+     "lines": "622-624"
+    },
+    {
+     "who": "@yudhishthira",
+     "line": "My name is Kanka, and I am a Brahmana.",
+     "lang": "hi",
+     "lines": "647"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero, dialogue, action or sacred shot: 3D rig, Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Virata",
+   "assets": {
+    "built": [
+     "HST-throne_hall",
+     "CAST-yudhishthira"
+    ],
+    "sketchfab": [
+     "SK-3603511f97",
+     "SK-7c37befafb"
+    ],
+    "ambientcg": [
+     "AM-Plaster002"
+    ],
+    "freesound": [
+     "FS-766658",
+     "FS-752798"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "608-670",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E15-02-03",
+   "scene": "sc02",
+   "dur": 14,
+   "chars": [
+    "@bhima",
+    "@sahadeva",
+    "@nakula",
+    "@virata"
+   ],
+   "beat": "setup",
+   "shot_type": "medium",
+   "panel": "cook_cowherd_groom",
+   "camera": "Three quick mediums, 50mm, locked off (one card, three cuts)",
+   "lens_mm": 50,
+   "camera_move": "locked off",
+   "action": "Montage: @bhima enters with a ladle, a spoon and a sable sword as Vallava; @sahadeva comes to the cattle pens as a cowherd; @nakula studies the king's horses as Granthika.",
+   "frame": "@bhima as Vallava the cook: dressed in black, hair tied, a cook's cloth over the shoulder, a black unblemished sword at his side and a cooking ladle in his hand, standing before @virata with the gait of a lion; then @sahadeva in a plain cowherd's dhoti with a staff among cattle; then @nakula in plain cotton with a coiled whip beside a grey horse.",
+   "motion": [
+    "0-5s: Vallava before the king; courtiers whisper.",
+    "5-10s: Sahadeva at the pens, cows turning to him.",
+    "10-14s: Nakula's hand on a horse's neck; the horse calms."
+   ],
+   "sound": "Three ambience beds: hall, cattle pen, stable.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "3d",
+   "route_note": "Hero, dialogue, action or sacred shot: 3D rig, Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Virata",
+   "assets": {
+    "built": [
+     "CAST-bhima",
+     "CAST-sahadeva",
+     "CAST-nakula",
+     "QU-ultimateanimatedanimals"
+    ],
+    "sketchfab": [
+     "SK-791844e912"
+    ],
+    "freesound": [
+     "FS-514734",
+     "FS-454598"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "689-700, 855-912, 969-1023",
+    "verdict": "dramatised"
+   }
+  },
+  {
+   "id": "E15-02-04",
+   "scene": "sc02",
+   "dur": 16,
+   "chars": [
+    "@draupadi",
+    "@sudeshna"
+   ],
+   "beat": "setup",
+   "shot_type": "hero_closeup",
+   "panel": "sudeshna_sees_sairindhri",
+   "camera": "Close-up to over-shoulder, 85mm, slow push-in",
+   "lens_mm": 85,
+   "camera_move": "slow push-in",
+   "action": "From her terrace @sudeshna sees a woman in one soiled cloth whom no one can take for a servant. @draupadi names herself a Sairindhri and sets her conditions: she eats no leavings and washes no feet; five Gandharvas are her husbands.",
+   "frame": "@draupadi as Sairindhri: long blue-black curly hair in a knotted braid hidden under a fold of a single black, soiled but costly cloth at the right shoulder, no ornaments, face lowered, standing in a courtyard; over @sudeshna's shoulder from the terrace above, the queen in rich silk and gold, a daughter of Kekaya.",
+   "motion": [
+    "0-8s: Sudeshna looks down, then calls her up.",
+    "8-16s: close on Draupadi lifting her eyes once as she names her conditions."
+   ],
+   "sound": "Courtyard birds; anklets of maids passing; a soft sarangi.",
+   "dialogue": [
+    {
+     "who": "@sudeshna",
+     "line": "Thou canst never be a maidservant. Who art thou?",
+     "lang": "hi",
+     "lines": "785-786"
+    },
+    {
+     "who": "@draupadi",
+     "line": "I am a Sairindhri. My husbands are Gandharvas. I eat no leavings and wash no one's feet.",
+     "lang": "hi",
+     "lines": "797-799, 831-845"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero, dialogue, action or sacred shot: 3D rig, Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Virata",
+   "assets": {
+    "ambientcg": [
+     "AM-Plaster004"
+    ],
+    "sketchfab": [
+     "SK-4be8c0578e"
+    ],
+    "freesound": [
+     "FS-532428",
+     "FS-614404"
+    ],
+    "mixamo": [
+     "MX-Talking_fbx_Talking"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "748-845",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E15-02-05",
+   "scene": "sc02",
+   "dur": 18,
+   "chars": [
+    "@arjuna",
+    "@virata"
+   ],
+   "beat": "twist",
+   "shot_type": "hero_closeup",
+   "panel": "brihannala_at_the_gate",
+   "camera": "Low angle wide to close-up, 35mm to 85mm, slow push-in",
+   "lens_mm": 50,
+   "camera_move": "slow push-in",
+   "action": "A person of enormous size in women's ornaments comes through the gate, the ground shaking at each step. @virata: such a person can never be of the neuter sex. 'Know me to be Brihannala.'",
+   "frame": "@arjuna as Brihannala (variant needs sai's sheet): very tall and broad-shouldered, darkish skin, his long abundant hair in a single braid down the back, large ear-rings, conch-shell bracelets overlaid with gold, pure red garments worn in the women's fashion, the same locked face, framed in the carved gateway against the bright courtyard, stepping toward @virata with the gait of an elephant; courtiers turn.",
+   "motion": [
+    "0-8s: low angle on the bare feet; each step shakes dust from the threshold; the braid swings.",
+    "8-18s: close on the face, calm, eyes lowered; Virata's line over it."
+   ],
+   "sound": "Each footfall a deep thud under the music; anklets; the hall falls silent.",
+   "dialogue": [
+    {
+     "who": "@virata",
+     "line": "Thou art like a celestial. Such a person as thou can never be of the neuter sex.",
+     "lang": "hi",
+     "lines": "930-938"
+    },
+    {
+     "who": "@arjuna",
+     "line": "I sing, I dance, I play. Know me to be Brihannala, a son or daughter without father or mother.",
+     "lang": "hi",
+     "lines": "941-947"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "route_note": "Hero, dialogue, action or sacred shot: 3D rig, Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Virata",
+   "assets": {
+    "built": [
+     "CAST-arjuna",
+     "HST-gate_arch"
+    ],
+    "planned": [
+     "PLAN-061"
+    ],
+    "freesound": [
+     "FS-718749",
+     "FS-766658"
+    ],
+    "sketchfab": [
+     "SK-3603511f97"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "916-947",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E15-03-01",
+   "scene": "sc03",
+   "dur": 16,
+   "chars": [
+    "@arjuna",
+    "@uttara"
+   ],
+   "beat": "setup",
+   "shot_type": "medium",
+   "panel": "dance_lesson",
+   "camera": "Medium wide, 35mm, slow dolly",
+   "lens_mm": 35,
+   "camera_move": "dolly left",
+   "action": "Brihannala teaches the princess @uttara and her friends to dance in the girls' dancing hall. In a corner stands a heavy wooden bedstead.",
+   "frame": "@arjuna as Brihannala (variant needs sai's sheet): very tall and broad-shouldered, darkish skin, his long abundant hair in a single braid down the back, large ear-rings, conch-shell bracelets overlaid with gold, pure red garments worn in the women's fashion, the same locked face, keeping time with clapped hands; @uttara, young, golden-complexioned, peacock plumes in her hair and a zone of pearls, turning in a dance step with three friends; carved wooden pillars, latticed screens, the wooden bedstead in the back corner catching a stripe of sun.",
+   "motion": [
+    "0-8s: the girls turn; Brihannala corrects Uttara's wrist.",
+    "8-16s: the dolly ends on the empty bedstead in the corner (plant for sc07)."
+   ],
+   "sound": "Tabla theka, ankle bells, girls' laughter.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero, dialogue, action or sacred shot: 3D rig, Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Virata",
+   "assets": {
+    "megascans": [
+     "MS-bfb804ec",
+     "MS-6b7559aa"
+    ],
+    "sketchfab": [
+     "SK-3603511f97"
+    ],
+    "freesound": [
+     "FS-754070",
+     "FS-678668"
+    ],
+    "planned": [
+     "PLAN-061"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "956-965, 1963-1967",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E15-03-02",
+   "scene": "sc03",
+   "dur": 16,
+   "chars": [
+    "@bhima",
+    "@jimuta",
+    "@virata"
+   ],
+   "beat": "action",
+   "shot_type": "action",
+   "panel": "bhima_and_jimuta",
+   "camera": "Wide to medium, 28mm, handheld circle",
+   "lens_mm": 28,
+   "camera_move": "handheld circle",
+   "action": "At the great festival Vallava wrestles the champion Jimuta, whirls him overhead and throws him; the crowd roars. (Ganguli: Jimuta dies; we cut on the throw.)",
+   "frame": "@bhima as Vallava the cook: dressed in black, hair tied, a cook's cloth over the shoulder stripped to a loincloth, grappling a huge athlete in a sand ring ringed by spectators; @virata on a raised seat behind. Dust in the sun.",
+   "motion": [
+    "0-8s: grapple, slaps 'like the thunderbolt', knees and heads.",
+    "8-16s: Bhima lifts him overhead and whirls him; cut on the throw to the dust burst and Virata on his feet."
+   ],
+   "sound": "Crowd chants, slaps, dust; one huge thud then a roar.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero, dialogue, action or sacred shot: 3D rig, Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Virata",
+   "assets": {
+    "built": [
+     "CAST-bhima",
+     "FX-dust_burst"
+    ],
+    "planned": [
+     "PLAN-025"
+    ],
+    "freesound": [
+     "FS-678542",
+     "FS-779939",
+     "FS-353704"
+    ],
+    "megascans": [
+     "MS-229dfc91"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "1078-1130",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E15-03-03",
+   "scene": "sc03",
+   "dur": 12,
+   "chars": [
+    "@yudhishthira",
+    "@virata"
+   ],
+   "beat": "setup",
+   "shot_type": "two_shot",
+   "panel": "kanka_wins_at_dice",
+   "camera": "Two-shot, 50mm, locked off",
+   "lens_mm": 50,
+   "camera_move": "locked off",
+   "action": "Kanka plays dice with the king and wins for him, quietly passing the winnings on to his brothers.",
+   "frame": "@yudhishthira as Kanka: plain undyed cotton, hair tied, no gold, golden dice set with lapis lazuli across a low board from @virata; golden dice on a cloth; a pile of gold at Kanka's knee.",
+   "motion": [
+    "0-6s: the dice fall; Virata laughs.",
+    "6-12s: Kanka slides a share of gold aside, unseen by the king."
+   ],
+   "sound": "Dice rattle and click, quiet hall.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "3d",
+   "route_note": "Hero, dialogue, action or sacred shot: 3D rig, Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Virata",
+   "assets": {
+    "planned": [
+     "PLAN-045"
+    ],
+    "built": [
+     "CAST-yudhishthira"
+    ],
+    "freesound": [
+     "FS-752798"
+    ],
+    "mixamo": [
+     "MX-Sitting_Talking_fbx_Sitting_Talking"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "1025-1060",
+    "verdict": "dramatised"
+   }
+  },
+  {
+   "id": "E15-03-04",
+   "scene": "sc03",
+   "dur": 16,
+   "chars": [
+    "@kichaka",
+    "@draupadi"
+   ],
+   "beat": "hook",
+   "shot_type": "hero_closeup",
+   "panel": "kichaka_sees_her",
+   "camera": "Close-up, 85mm, slow push-in",
+   "lens_mm": 85,
+   "camera_move": "slow push-in",
+   "action": "Ten months on. In the queen's rooms the commander @kichaka sees the Sairindhri for the first time.",
+   "frame": "@kichaka, Virata's commander and Sudeshna's brother, tall, powerful, gold chains on the chest, garlanded hair, stopping in a doorway frame right; out of focus frame left @draupadi as Sairindhri: long blue-black curly hair in a knotted braid hidden under a fold of a single black, soiled but costly cloth at the right shoulder, no ornaments carrying a tray of sandal paste.",
+   "motion": [
+    "0-8s: Kichaka stops mid-stride.",
+    "8-16s: rack focus to Draupadi, who feels the look and turns her face away."
+   ],
+   "sound": "The tabla stops. A low drone. One anklet.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero, dialogue, action or sacred shot: 3D rig, Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Virata",
+   "assets": {
+    "sketchfab": [
+     "SK-4be8c0578e",
+     "SK-3603511f97"
+    ],
+    "ambientcg": [
+     "AM-Plaster004"
+    ],
+    "freesound": [
+     "FS-473854"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "1154-1165",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E15-04-01",
+   "scene": "sc04",
+   "dur": 16,
+   "chars": [
+    "@kichaka",
+    "@sudeshna"
+   ],
+   "beat": "setup",
+   "shot_type": "two_shot",
+   "panel": "brother_and_sister",
+   "camera": "Two-shot, 50mm, slow arc",
+   "lens_mm": 50,
+   "camera_move": "slow arc",
+   "action": "@kichaka asks his sister who the maid is: she maddens him like new wine; let her rule his palace.",
+   "frame": "@kichaka smiling, leaning toward @sudeshna on a cushioned seat in her apartment; brass lamps, silk hangings, a fan of peacock feathers.",
+   "motion": [
+    "0-8s: arc around them as he speaks.",
+    "8-16s: Sudeshna's face: unease she hides."
+   ],
+   "sound": "Low sarangi; a fan's rhythm.",
+   "dialogue": [
+    {
+     "who": "@kichaka",
+     "line": "This damsel maddens me with her beauty, even as a new wine maddens one with its fragrance.",
+     "lang": "hi",
+     "lines": "1169-1170"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero, dialogue, action or sacred shot: 3D rig, Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Virata",
+   "assets": {
+    "sketchfab": [
+     "SK-df34c1d864",
+     "SK-4be8c0578e"
+    ],
+    "ambientcg": [
+     "AM-Plaster004"
+    ],
+    "freesound": [
+     "FS-532428"
+    ],
+    "mixamo": [
+     "MX-Sitting_Talking_fbx_Sitting_Talking"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "1166-1180",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E15-04-02",
+   "scene": "sc04",
+   "dur": 16,
+   "chars": [
+    "@kichaka",
+    "@draupadi"
+   ],
+   "beat": "setup",
+   "shot_type": "over_shoulder",
+   "panel": "the_offer_refused",
+   "camera": "Over-shoulder, 50mm, locked off",
+   "lens_mm": 50,
+   "camera_move": "locked off",
+   "action": "Kichaka accosts @draupadi 'like a jackal accosting a lioness' with wealth and palaces; she refuses him and warns him of her Gandharvas.",
+   "frame": "Over @kichaka's shoulder: @draupadi as Sairindhri: long blue-black curly hair in a knotted braid hidden under a fold of a single black, soiled but costly cloth at the right shoulder, no ornaments, back to a pillar but chin up, eyes level.",
+   "motion": [
+    "0-7s: Kichaka's offer.",
+    "7-16s: her answer; he laughs, not believing."
+   ],
+   "sound": "Silence under her line; a single bowl tone at 'catch the moon'.",
+   "dialogue": [
+    {
+     "who": "@kichaka",
+     "line": "Who and whose art thou, O beautiful one?",
+     "lang": "hi",
+     "lines": "1183-1185"
+    },
+    {
+     "who": "@draupadi",
+     "line": "Why dost thou desire me, like an infant on its mother's lap wishing to catch the moon?",
+     "lang": "hi",
+     "lines": "1292-1293"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero, dialogue, action or sacred shot: 3D rig, Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Virata",
+   "assets": {
+    "sketchfab": [
+     "SK-3603511f97"
+    ],
+    "freesound": [
+     "FS-436421"
+    ],
+    "mixamo": [
+     "MX-Talking_fbx_Talking",
+     "MX-Gestures_Pack_Basic_zip_being_cocky"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "1181-1297",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E15-04-03",
+   "scene": "sc04",
+   "dur": 18,
+   "chars": [
+    "@sudeshna",
+    "@draupadi"
+   ],
+   "beat": "twist",
+   "shot_type": "two_shot",
+   "panel": "go_fetch_the_wine",
+   "camera": "Two-shot to close-up, 50mm, slow push-in",
+   "lens_mm": 50,
+   "camera_move": "slow push-in",
+   "action": "At a festival @sudeshna sends her Sairindhri to Kichaka's house for wine. Draupadi begs her to send another maid. The queen hands her a covered golden vessel.",
+   "frame": "@sudeshna holding out a covered golden vessel; @draupadi as Sairindhri not yet taking it; other maids frozen in the background.",
+   "motion": [
+    "0-9s: 'I am afflicted with thirst.' Draupadi's refusal.",
+    "9-18s: push in on the golden vessel passing from hand to hand; Draupadi's eyes fill."
+   ],
+   "sound": "Festival music far away; close silence.",
+   "dialogue": [
+    {
+     "who": "@sudeshna",
+     "line": "Get up, Sairindhri, and go to Kichaka's abode to bring wine, for I am thirsty.",
+     "lang": "hi",
+     "lines": "1330-1332"
+    },
+    {
+     "who": "@draupadi",
+     "line": "I shall not be able to go. Send another maid; surely Kichaka will insult me.",
+     "lang": "hi",
+     "lines": "1332-1343"
+    },
+    {
+     "who": "@sudeshna",
+     "line": "Sent by me, surely he will not harm thee.",
+     "lang": "hi",
+     "lines": "1343-1344"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero, dialogue, action or sacred shot: 3D rig, Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Virata",
+   "assets": {
+    "built": [
+     "UE-Fab_Lotus_Golden_Urli"
+    ],
+    "freesound": [
+     "FS-161916",
+     "FS-636437"
+    ],
+    "mixamo": [
+     "MX-Talking_fbx_Talking"
+    ],
+    "megascans": [
+     "MS-e937396d"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "1311-1347",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E15-04-04",
+   "scene": "sc04",
+   "dur": 18,
+   "chars": [
+    "@draupadi"
+   ],
+   "beat": "reaction",
+   "shot_type": "sacred",
+   "panel": "prayer_to_surya",
+   "camera": "Medium close-up, 85mm, locked symmetrical frame",
+   "lens_mm": 85,
+   "camera_move": "locked off",
+   "action": "On the walk between the palaces @draupadi stops and prays to Surya. Surya commands a Rakshasa to guard her invisibly: we see only a shimmer of heat that falls into step beside her.",
+   "frame": "@draupadi as Sairindhri: long blue-black curly hair in a knotted braid hidden under a fold of a single black, soiled but costly cloth at the right shoulder, no ornaments, the golden vessel held to her chest, face lifted to a white-gold sun at frame top; beside her a tall, faint heat-shimmer with no shape or face.",
+   "motion": [
+    "0-9s: her lips move; the sun brightens.",
+    "9-18s: she walks on; the shimmer moves with her; dust lifts where nothing steps."
+   ],
+   "sound": "Bells fade to a single sustained tone; wind.",
+   "dialogue": [
+    {
+     "who": "@draupadi",
+     "line": "As I know no man save my husbands, by that Truth let Kichaka not overpower me.",
+     "lang": "hi",
+     "lines": "1347-1350"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "route_note": "Hero, dialogue, action or sacred shot: 3D rig, Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Virata",
+   "assets": {
+    "built": [
+     "FX-sun_fire",
+     "FX-sacred_ring"
+    ],
+    "freesound": [
+     "FS-671260",
+     "FS-726317"
+    ],
+    "polyhaven": [
+     "PO-table_mountain_1_puresky"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "1346-1357",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E15-04-05",
+   "scene": "sc04",
+   "dur": 22,
+   "chars": [
+    "@kichaka",
+    "@draupadi"
+   ],
+   "beat": "action",
+   "shot_type": "action",
+   "panel": "she_throws_him_down",
+   "camera": "Medium wide, 35mm, handheld",
+   "lens_mm": 35,
+   "camera_move": "handheld",
+   "action": "Kichaka rises to meet her with gold and gems; she asks only for the wine. He grabs her right arm; she vows he will lie powerless on the ground; he seizes the end of her upper garment; trembling with wrath she dashes him to the ground and runs.",
+   "frame": "Kichaka's feast hall: low seats, wine jars, a bed with silk; @kichaka gripping @draupadi's right wrist; her free hand still holding the golden vessel.",
+   "motion": [
+    "0-10s: the offer, the grab, her vow.",
+    "10-16s: he catches her cloth end; she turns and throws him; he falls 'like a tree whose roots had been cut'.",
+    "16-22s: she runs out of frame left toward the court; the vessel rolls on the floor."
+   ],
+   "sound": "Wine poured, then silence; the cloth tears taut; a heavy fall; running feet.",
+   "dialogue": [
+    {
+     "who": "@kichaka",
+     "line": "Others will carry what the princess wants.",
+     "lang": "hi",
+     "lines": "1377-1378"
+    },
+    {
+     "who": "@draupadi",
+     "line": "By that Truth, wretch, I shall behold thee dragged and lying powerless on the ground.",
+     "lang": "hi",
+     "lines": "1380-1383"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "route_note": "Hero, dialogue, action or sacred shot: 3D rig, Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Virata",
+   "assets": {
+    "megascans": [
+     "MS-031c9f53",
+     "MS-d81aa56c"
+    ],
+    "mixamo": [
+     "MX-Falling_Down_fbx_Falling_Down"
+    ],
+    "freesound": [
+     "FS-792414",
+     "FS-637550"
+    ],
+    "built": [
+     "FX-impact_card"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "1366-1395",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E15-05-01",
+   "scene": "sc05",
+   "dur": 14,
+   "chars": [
+    "@draupadi",
+    "@kichaka",
+    "@virata"
+   ],
+   "beat": "climax",
+   "shot_type": "wide_action",
+   "panel": "kicked_before_the_king",
+   "camera": "Wide, 28mm, locked off then snap zoom",
+   "lens_mm": 28,
+   "camera_move": "locked off",
+   "action": "She runs into the court for protection. Kichaka catches her by the hair, brings her down and kicks her in the very presence of the king. We see the act as a shadow on the floor; the cut lands on the kick.",
+   "frame": "Virata's council hall from the back: @virata on his seat RIGHT, the dice board LEFT of him; @draupadi running in from LEFT; @kichaka behind her. Their long shadows stretch across the polished floor ahead of them.",
+   "motion": [
+    "0-7s: she runs in; he catches her hair; both fall into shadow.",
+    "7-10s: the kick read only as a shadow on the floor, one impact frame.",
+    "10-14s: hold on the frozen court."
+   ],
+   "sound": "Running feet, a gasp, one dull impact, then total silence.",
+   "dialogue": [],
+   "grade": "S",
+   "route": "3d",
+   "route_note": "Hero, dialogue, action or sacred shot: 3D rig, Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Virata",
+   "assets": {
+    "built": [
+     "HST-throne_hall",
+     "FX-impact_card"
+    ],
+    "sketchfab": [
+     "SK-7c37befafb"
+    ],
+    "freesound": [
+     "FS-637550",
+     "FS-718749",
+     "FS-764102"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "1394-1398",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E15-05-02",
+   "scene": "sc05",
+   "dur": 12,
+   "chars": [
+    "@kichaka"
+   ],
+   "beat": "twist",
+   "shot_type": "insert",
+   "panel": "the_unseen_guard",
+   "camera": "Medium, 50mm, whip pan",
+   "lens_mm": 50,
+   "camera_move": "whip pan",
+   "action": "The Rakshasa sent by Surya shoves Kichaka with the force of the wind: he reels and falls senseless 'like an uprooted tree'.",
+   "frame": "@kichaka raising his foot again; the same faint heat-shimmer from sc04 at his side; lamp flames bend all one way.",
+   "motion": [
+    "0-6s: the lamps bend, a gust; Kichaka is thrown back.",
+    "6-12s: he lies senseless on the floor; garlands scattered."
+   ],
+   "sound": "A rushing wind through the hall; a heavy fall.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero, dialogue, action or sacred shot: 3D rig, Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Virata",
+   "assets": {
+    "built": [
+     "FX-shockwave",
+     "FX-sacred_ring"
+    ],
+    "freesound": [
+     "FS-701967",
+     "FS-792414"
+    ],
+    "mixamo": [
+     "MX-Fall_Flat_fbx_Fall_Flat"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "1398-1402",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E15-05-03",
+   "scene": "sc05",
+   "dur": 16,
+   "chars": [
+    "@bhima",
+    "@yudhishthira"
+   ],
+   "beat": "reaction",
+   "shot_type": "hero_closeup",
+   "panel": "bhima_held_back",
+   "camera": "Extreme close-ups, 100mm, locked off",
+   "lens_mm": 100,
+   "camera_move": "locked off",
+   "action": "@bhima's rage: teeth gnashing, sweat, wrinkles, smoke from his eyes; he presses his forehead and starts to rise, eyeing a tree outside. @yudhishthira, apprehensive of discovery, presses his own thumbs and checks him: 'Lookest thou, O cook, for trees for fuel?'",
+   "frame": "@bhima as Vallava the cook: dressed in black, hair tied, a cook's cloth over the shoulder, half risen, sweat on his brow, eyes burning, a faint smoke-like haze off his face; beside him @yudhishthira as Kanka: plain undyed cotton, hair tied, no gold, golden dice set with lapis lazuli still seated, one hand pressing his own thumbs, eyes forbidding.",
+   "motion": [
+    "0-8s: Bhima's face swells with rage; he presses his forehead; his eyes go to a great tree through the window.",
+    "8-16s: Yudhishthira's line; Bhima sinks back, shaking."
+   ],
+   "sound": "Bhima's breath only; Yudhishthira's line very quiet.",
+   "dialogue": [
+    {
+     "who": "@yudhishthira",
+     "line": "Lookest thou, O cook, for trees for fuel? If thou need faggots, go out and fell trees.",
+     "lang": "hi",
+     "lines": "1414-1416"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "route_note": "Hero, dialogue, action or sacred shot: 3D rig, Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Virata",
+   "assets": {
+    "built": [
+     "CAST-bhima",
+     "CAST-yudhishthira"
+    ],
+    "freesound": [
+     "FS-473854"
+    ],
+    "mixamo": [
+     "MX-Gestures_Pack_Basic_zip_angry_gesture"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "1403-1416",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E15-05-04",
+   "scene": "sc05",
+   "dur": 25,
+   "chars": [
+    "@draupadi",
+    "@virata"
+   ],
+   "beat": "climax",
+   "shot_type": "medium",
+   "panel": "draupadi_rebukes_virata",
+   "camera": "Medium to close-up, 50mm, slow push-in",
+   "lens_mm": 50,
+   "camera_move": "slow push-in",
+   "action": "@draupadi, at the door of the court, rebukes the king: the Suta's son has kicked the wife of heroes; Virata acts like a robber, not a king. Virata: he does not know the cause. The courtiers cry 'Well done!'",
+   "frame": "@draupadi as Sairindhri: long blue-black curly hair in a knotted braid hidden under a fold of a single black, soiled but costly cloth at the right shoulder, no ornaments, hair loosened, eyes red, standing at the threshold; @virata RIGHT, unable to meet her eyes; courtiers stirring behind him.",
+   "motion": [
+    "0-12s: her speech, building.",
+    "12-25s: Virata's weak answer; the courtiers' 'Well done!' rises."
+   ],
+   "sound": "Her voice alone in a silent hall, then the courtiers' murmur and applause.",
+   "dialogue": [
+    {
+     "who": "@draupadi",
+     "line": "Alas, the son of a Suta hath kicked today the proud and beloved wife of heroes.",
+     "lang": "hi",
+     "lines": "1420-1422"
+    },
+    {
+     "who": "@draupadi",
+     "line": "Thou dost not act like a king, O Matsya. Thy behaviour is like that of a robber.",
+     "lang": "hi",
+     "lines": "1443-1445"
+    },
+    {
+     "who": "@virata",
+     "line": "I do not know what your dispute has been out of our sight.",
+     "lang": "hi",
+     "lines": "1455-1457"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "route_note": "Hero, dialogue, action or sacred shot: 3D rig, Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Virata",
+   "assets": {
+    "built": [
+     "HST-throne_hall"
+    ],
+    "freesound": [
+     "FS-766658",
+     "FS-675058"
+    ],
+    "mixamo": [
+     "MX-Yelling_fbx_Yelling"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "1416-1465",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E15-05-05",
+   "scene": "sc05",
+   "dur": 18,
+   "chars": [
+    "@yudhishthira",
+    "@draupadi"
+   ],
+   "beat": "resolution",
+   "shot_type": "hero_closeup",
+   "panel": "retire_sairindhri",
+   "camera": "Shot-reverse-shot close-ups, 85mm, locked off",
+   "lens_mm": 85,
+   "camera_move": "locked off",
+   "action": "@yudhishthira, sweat on his forehead, sends her away: she weeps like an actress and interrupts the dice. Her answer cuts: the eldest of her husbands is addicted to dice.",
+   "frame": "@yudhishthira as Kanka: plain undyed cotton, hair tied, no gold, golden dice set with lapis lazuli, the golden dice still in his hand, brow wet; reverse on @draupadi as Sairindhri: long blue-black curly hair in a knotted braid hidden under a fold of a single black, soiled but costly cloth at the right shoulder, no ornaments, tears drying, a bitter half-smile before she turns.",
+   "motion": [
+    "0-10s: his line, flat and controlled.",
+    "10-18s: her reply; she turns and goes with dishevelled hair."
+   ],
+   "sound": "The dice in his hand click once; her anklets going away.",
+   "dialogue": [
+    {
+     "who": "@yudhishthira",
+     "line": "Retire, Sairindhri. Thou weepest like an actress and interruptest the play of dice. The Gandharvas will do what is agreeable to thee.",
+     "lang": "hi",
+     "lines": "1472-1483"
+    },
+    {
+     "who": "@draupadi",
+     "line": "As the eldest of them all is addicted to dice, they are liable to be oppressed by all.",
+     "lang": "hi",
+     "lines": "1484-1486"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "route_note": "Hero, dialogue, action or sacred shot: 3D rig, Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Virata",
+   "assets": {
+    "planned": [
+     "PLAN-045"
+    ],
+    "built": [
+     "CAST-yudhishthira"
+    ],
+    "freesound": [
+     "FS-752798"
+    ],
+    "mixamo": [
+     "MX-Talking_fbx_Talking"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "1468-1486",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E15-06-01",
+   "scene": "sc06",
+   "dur": 14,
+   "chars": [
+    "@draupadi"
+   ],
+   "beat": "setup",
+   "shot_type": "medium",
+   "panel": "she_washes_alone",
+   "camera": "Medium, 50mm, locked off",
+   "lens_mm": 50,
+   "camera_move": "locked off",
+   "action": "In her quarters @draupadi washes her body and cloth and, weeping, thinks: none but Bhima can do this. She rises in the night.",
+   "frame": "@draupadi as Sairindhri: long blue-black curly hair in a knotted braid hidden under a fold of a single black, soiled but costly cloth at the right shoulder, no ornaments kneeling by a water jar in a dark room, wringing out the black cloth; one oil lamp; moonlight through a lattice.",
+   "motion": [
+    "0-8s: she wrings the cloth; drips into the jar.",
+    "8-14s: she stops, decides, rises and goes out."
+   ],
+   "sound": "Dripping water, crickets, a distant watchman's call.",
+   "dialogue": [
+    {
+     "who": "@draupadi",
+     "line": "There is none else save Bhima that can today accomplish my purpose.",
+     "lang": "hi",
+     "lines": "1519-1521"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero, dialogue, action or sacred shot: 3D rig, Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Virata",
+   "assets": {
+    "megascans": [
+     "MS-31ea22f5"
+    ],
+    "sketchfab": [
+     "SK-c1b7a1dc96"
+    ],
+    "freesound": [
+     "FS-738777",
+     "FS-384239"
+    ],
+    "mixamo": [
+     "MX-Kneeling_Idle_fbx_Kneeling_Idle"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "1511-1524",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E15-06-02",
+   "scene": "sc06",
+   "dur": 16,
+   "chars": [
+    "@draupadi",
+    "@bhima"
+   ],
+   "beat": "setup",
+   "shot_type": "medium",
+   "panel": "arise_arise",
+   "camera": "Medium wide, 35mm, slow push-in",
+   "lens_mm": 35,
+   "camera_move": "slow push-in",
+   "action": "She finds @bhima asleep in the cooking quarters, breathing like a lion, and wakes him: how can he sleep while her foe lives?",
+   "frame": "The royal kitchen at night: great clay pots, hanging ladles, a banked fire glowing; @bhima as Vallava the cook: dressed in black, hair tied, a cook's cloth over the shoulder asleep on a couch, a huge shape; @draupadi kneeling beside him, hand on his chest.",
+   "motion": [
+    "0-8s: push in past the pots to the couch; his breathing.",
+    "8-16s: she shakes him; he sits up at once."
+   ],
+   "sound": "Bhima's slow lion breath; embers ticking; then his voice.",
+   "dialogue": [
+    {
+     "who": "@draupadi",
+     "line": "Arise, arise! Why dost thou lie as one dead?",
+     "lang": "hi",
+     "lines": "1546-1548"
+    },
+    {
+     "who": "@bhima",
+     "line": "Tell me everything, and return to thy bed before others awake.",
+     "lang": "hi",
+     "lines": "1552-1560"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero, dialogue, action or sacred shot: 3D rig, Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Virata",
+   "assets": {
+    "sketchfab": [
+     "SK-6366839b2e"
+    ],
+    "megascans": [
+     "MS-031c9f53",
+     "MS-dc84b63d"
+    ],
+    "freesound": [
+     "FS-779877",
+     "FS-510767"
+    ],
+    "built": [
+     "CAST-bhima"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "1525-1560",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E15-06-03",
+   "scene": "sc06",
+   "dur": 18,
+   "chars": [
+    "@draupadi",
+    "@bhima"
+   ],
+   "beat": "reaction",
+   "shot_type": "hero_closeup",
+   "panel": "hands_marked_with_corns",
+   "camera": "Close-up and insert, 85mm, locked off",
+   "lens_mm": 85,
+   "camera_move": "locked off",
+   "action": "She shows him her hands, marked with corns from pounding sandal for others. If the sun rises on Kichaka she will drink poison.",
+   "frame": "Ember light from below: @draupadi's open palms held out between them, calloused at the base of the fingers; then her face, tears running, utterly steady.",
+   "motion": [
+    "0-8s: insert on the palms; Bhima's huge hand comes into frame and stops short of touching them.",
+    "8-18s: her face; the poison line said quietly."
+   ],
+   "sound": "Silence; one ember pops; a single sarangi note under her last line.",
+   "dialogue": [
+    {
+     "who": "@draupadi",
+     "line": "Behold these hands of mine, which were not so before.",
+     "lang": "hi",
+     "lines": "1812-1814"
+    },
+    {
+     "who": "@draupadi",
+     "line": "If tomorrow's sun sheds his rays on him, I shall mix poison in a drink and drink it up.",
+     "lang": "hi",
+     "lines": "1941-1943"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "route_note": "Hero, dialogue, action or sacred shot: 3D rig, Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Virata",
+   "assets": {
+    "freesound": [
+     "FS-532428",
+     "FS-779877"
+    ],
+    "mixamo": [
+     "MX-Crying_fbx_Crying"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "1808-1818, 1936-1944",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E15-06-04",
+   "scene": "sc06",
+   "dur": 17,
+   "chars": [
+    "@bhima",
+    "@draupadi"
+   ],
+   "beat": "reaction",
+   "shot_type": "two_shot",
+   "panel": "fie_on_my_arms",
+   "camera": "Two-shot, 50mm, slow arc",
+   "lens_mm": 50,
+   "camera_move": "slow arc",
+   "action": "@bhima curses his own strength: he would have crushed Kichaka's head but Yudhishthira forbade him with a look. He holds her and wipes her tears. Then the plan: the dance hall is empty at night; there is a wooden bedstead there.",
+   "frame": "@bhima sitting on the couch, @draupadi's face against his chest, his hand wiping her cheek; fire-glow on both, the kitchen dark around them.",
+   "motion": [
+    "0-8s: 'Fie on the might of my arms.'",
+    "8-17s: he wipes her tears and leans in: 'tomorrow evening... the dancing hall'."
+   ],
+   "sound": "Low fire; his voice deep and quiet.",
+   "dialogue": [
+    {
+     "who": "@bhima",
+     "line": "Fie on the might of my arms, and fie on the Gandiva of Phalguna, now that thy hands are covered with corns.",
+     "lang": "hi",
+     "lines": "1841-1843"
+    },
+    {
+     "who": "@bhima",
+     "line": "Tomorrow evening, manage a meeting with Kichaka in the dancing hall. The girls go home at night. There is a wooden bedstead there.",
+     "lang": "hi",
+     "lines": "1961-1967"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "route_note": "Hero, dialogue, action or sacred shot: 3D rig, Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Virata",
+   "assets": {
+    "built": [
+     "CAST-bhima"
+    ],
+    "freesound": [
+     "FS-779877"
+    ],
+    "mixamo": [
+     "MX-Sitting_Talking_fbx_Sitting_Talking"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "1841-1850, 1947-1970",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E15-06-05",
+   "scene": "sc06",
+   "dur": 20,
+   "chars": [
+    "@kichaka",
+    "@draupadi",
+    "@bhima"
+   ],
+   "beat": "twist",
+   "shot_type": "two_shot",
+   "panel": "the_assignation",
+   "camera": "Two-shot, 50mm, locked off; then medium on Bhima",
+   "lens_mm": 50,
+   "camera_move": "locked off",
+   "action": "Morning: @kichaka boasts that he, not Virata, is the real lord of the Matsyas. She sets her condition: tell no one, come alone after dark to the dancing hall. That evening in the kitchen she tells Bhima; he swears to crush Kichaka's head 'as an elephant crusheth a vela fruit', in secret.",
+   "frame": "A palace corridor in morning light: @kichaka RIGHT, arms wide, gold chains; @draupadi as Sairindhri: long blue-black curly hair in a knotted braid hidden under a fold of a single black, soiled but costly cloth at the right shoulder, no ornaments LEFT, eyes down, giving her terms. Cut to dusk: @bhima as Vallava the cook: dressed in black, hair tied, a cook's cloth over the shoulder at the fire, a ladle in his fist.",
+   "motion": [
+    "0-11s: Kichaka's boast and her terms; he agrees eagerly.",
+    "11-20s: dusk in the kitchen; Bhima's vow; he sets the ladle down."
+   ],
+   "sound": "Morning birds; then evening fire and a single tabla stroke at the vow.",
+   "dialogue": [
+    {
+     "who": "@kichaka",
+     "line": "This Virata is in name only king of the Matsyas. It is I who am the real lord.",
+     "lang": "hi",
+     "lines": "1979-1981"
+    },
+    {
+     "who": "@draupadi",
+     "line": "When it is dark, go to the dancing hall where the girls dance by day. The Gandharvas do not know that place.",
+     "lang": "hi",
+     "lines": "1995-1998"
+    },
+    {
+     "who": "@bhima",
+     "line": "I shall crush, even as an elephant crusheth a vela fruit, the head of the wicked Kichaka.",
+     "lang": "hi",
+     "lines": "2047-2050"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero, dialogue, action or sacred shot: 3D rig, Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Virata",
+   "assets": {
+    "freesound": [
+     "FS-614404",
+     "FS-779877",
+     "FS-130422"
+    ],
+    "mixamo": [
+     "MX-Gestures_Pack_Basic_zip_being_cocky",
+     "MX-Talking_fbx_Talking"
+    ],
+    "sketchfab": [
+     "SK-3603511f97"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "1975-2050",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E15-07-01",
+   "scene": "sc07",
+   "dur": 16,
+   "chars": [
+    "@bhima"
+   ],
+   "beat": "setup",
+   "shot_type": "wide",
+   "panel": "waiting_in_the_dark",
+   "camera": "Wide, 24mm, locked off",
+   "lens_mm": 24,
+   "camera_move": "locked off",
+   "action": "Midnight. @bhima has come first and lies on the wooden bedstead in a dark corner of the empty dancing hall, covered, waiting 'like a lion lying in wait for a deer'.",
+   "frame": "The dancing hall in deep gloom: carved pillars, latticed screens throwing thin moon-stripes, one small lamp near the door, the bedstead in the far corner LEFT with a covered shape on it. Strong blue shadow, one warm point.",
+   "motion": [
+    "0-8s: hold; the lamp flame barely moves.",
+    "8-16s: the covered shape breathes once."
+   ],
+   "sound": "Total silence but for a cricket and the shape's breath.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero, dialogue, action or sacred shot: 3D rig, Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Virata",
+   "assets": {
+    "megascans": [
+     "MS-bfb804ec",
+     "MS-6b7559aa"
+    ],
+    "sketchfab": [
+     "SK-3603511f97",
+     "SK-18ed0a1957"
+    ],
+    "freesound": [
+     "FS-384239",
+     "FS-680476"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "2053-2065",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E15-07-02",
+   "scene": "sc07",
+   "dur": 16,
+   "chars": [
+    "@kichaka",
+    "@bhima"
+   ],
+   "beat": "setup",
+   "shot_type": "medium",
+   "panel": "kichaka_comes_in_garlands",
+   "camera": "Medium, 50mm, tracking with Kichaka",
+   "lens_mm": 50,
+   "camera_move": "track left",
+   "action": "@kichaka, perfumed and garlanded, his beauty brightened 'like a lamp's wick about to expire', enters and speaks to the shape on the bed: the wealth, the maids, the mansion he has set apart; women praise his looks. Bhima answers from under the cover: it is well thou praisest thyself.",
+   "frame": "@kichaka in fine cloth and heavy garlands walking from RIGHT into the gloom toward the bedstead LEFT; the single lamp behind him throws his shadow huge across the floor ahead of him.",
+   "motion": [
+    "0-8s: he enters smiling, talking to the dark.",
+    "8-16s: the voice from the bed; Kichaka stops, still smiling, puzzled."
+   ],
+   "sound": "His jewellery chiming, his voice too loud in the empty hall; Bhima's voice low and close.",
+   "dialogue": [
+    {
+     "who": "@kichaka",
+     "line": "I have set apart wealth and a hundred maids for thee. Women say there is none like me in beauty.",
+     "lang": "hi",
+     "lines": "2067-2075"
+    },
+    {
+     "who": "@bhima",
+     "line": "It is well that thou art handsome, and well that thou praisest thyself.",
+     "lang": "hi",
+     "lines": "2076-2077"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero, dialogue, action or sacred shot: 3D rig, Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Virata",
+   "assets": {
+    "sketchfab": [
+     "SK-18ed0a1957"
+    ],
+    "freesound": [
+     "FS-680476",
+     "FS-637550"
+    ],
+    "mixamo": [
+     "MX-Talking_fbx_Talking"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "2004-2014, 2055-2080",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E15-07-03",
+   "scene": "sc07",
+   "dur": 14,
+   "chars": [
+    "@bhima"
+   ],
+   "beat": "twist",
+   "shot_type": "hero_closeup",
+   "panel": "bhima_rises_laughing",
+   "camera": "Close-up, 85mm, push-in",
+   "lens_mm": 85,
+   "camera_move": "fast push-in",
+   "action": "@bhima rises suddenly from the bed, laughing: 'Thy sister shall today behold thee dragged to the ground.'",
+   "frame": "@bhima's face rising out of darkness into the lamp's edge, the cover falling away from his shoulders, teeth showing in a laugh, eyes red.",
+   "motion": [
+    "0-6s: the cover slides; he rises into the light.",
+    "6-14s: the line; on the last word he lunges out of frame right."
+   ],
+   "sound": "Silence, then a low laugh, then the drone hits.",
+   "dialogue": [
+    {
+     "who": "@bhima",
+     "line": "Thy sister, O wretch, shall today behold thee dragged by me to the ground, like an elephant dragged down by a lion.",
+     "lang": "hi",
+     "lines": "2084-2087"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "route_note": "Hero, dialogue, action or sacred shot: 3D rig, Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Virata",
+   "assets": {
+    "built": [
+     "CAST-bhima"
+    ],
+    "freesound": [
+     "FS-473854"
+    ],
+    "mixamo": [
+     "MX-Yelling_fbx_Yelling"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "2083-2089",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E15-07-04",
+   "scene": "sc07",
+   "dur": 24,
+   "chars": [
+    "@bhima",
+    "@kichaka"
+   ],
+   "beat": "action",
+   "shot_type": "action",
+   "panel": "shadows_on_the_wall",
+   "camera": "Wide on the wall, 35mm, locked off with handheld inserts",
+   "lens_mm": 35,
+   "camera_move": "locked off",
+   "action": "The fight, bare-handed and bloodless on screen: we see two huge shadows on the carved wall, the pillars shaking, the lamp guttering. Kichaka throws Bhima once with his knees; Bhima rises 'like Yama himself'. A sound like splitting bamboos.",
+   "frame": "The lamp-lit RIGHT wall of the hall, carved screen and plaster: two giant interlocked shadows, arms like hooded snakes; in the foreground only out-of-focus edges of moving bodies and garlands scattering on the floor.",
+   "motion": [
+    "0-8s: the shadows lock and sway like elephants; the floor shakes.",
+    "8-14s: one shadow throws the other; the lamp gutters; insert of a garland snapping.",
+    "14-24s: the bigger shadow rises again and closes; the crack of splitting bamboo; the shadows go still."
+   ],
+   "sound": "No music. Breath, roars, the hall creaking, bamboo cracks, scattered beads.",
+   "dialogue": [],
+   "grade": "S",
+   "route": "3d",
+   "route_note": "Hero, dialogue, action or sacred shot: 3D rig, Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Virata",
+   "assets": {
+    "freesound": [
+     "FS-667575",
+     "FS-779939",
+     "FS-784476",
+     "FS-792414"
+    ],
+    "built": [
+     "FX-impact_card",
+     "FX-flash"
+    ],
+    "mixamo": [
+     "MX-Falling_Down_fbx_Falling_Down"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "2089-2142",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E15-07-05",
+   "scene": "sc07",
+   "dur": 10,
+   "chars": [
+    "@bhima"
+   ],
+   "beat": "resolution",
+   "shot_type": "insert",
+   "panel": "the_garland",
+   "camera": "Insert, 100mm, locked off",
+   "lens_mm": 100,
+   "camera_move": "locked off",
+   "action": "Stillness. A torn garland lies on the floor; Bhima's breathing slows. 'I am freed from the debt I owed my brothers.' (Ganguli's crushed body is never shown.)",
+   "frame": "Close on the floor: a broken garland of white flowers in the lamp's last light, one gold ornament beside it; Bhima's bare feet step into frame and stop.",
+   "motion": [
+    "0-5s: hold on the garland.",
+    "5-10s: his feet; his line over it, breathing hard."
+   ],
+   "sound": "Heavy breath, a dripping lamp, a cricket returning.",
+   "dialogue": [
+    {
+     "who": "@bhima",
+     "line": "Slaying this thorn in the side of Sairindhri, I am freed from the debt I owed to my brothers.",
+     "lang": "hi",
+     "lines": "2144-2147"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero, dialogue, action or sacred shot: 3D rig, Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Virata",
+   "assets": {
+    "freesound": [
+     "FS-384239"
+    ],
+    "megascans": [
+     "MS-bfb804ec"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "2142-2149",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E15-07-06",
+   "scene": "sc07",
+   "dur": 15,
+   "chars": [
+    "@bhima",
+    "@draupadi"
+   ],
+   "beat": "resolution",
+   "shot_type": "hero_closeup",
+   "panel": "torch_on_her_face",
+   "camera": "Close-up, 85mm, locked off",
+   "lens_mm": 85,
+   "camera_move": "locked off",
+   "action": "Bhima lights a torch and shows Draupadi what has become of the wretch. We see only her face lit by the torch, looking down; then Bhima's promise and he goes back to the kitchen.",
+   "frame": "@draupadi as Sairindhri: long blue-black curly hair in a knotted braid hidden under a fold of a single black, soiled but costly cloth at the right shoulder, no ornaments in the doorway, her face lit from below by a torch held out of frame, looking down at something below frame; no body in shot; her expression: grief released, stillness.",
+   "motion": [
+    "0-8s: the torch flares; her face, looking down, unflinching.",
+    "8-15s: Bhima's line off-screen; she lifts her eyes to him."
+   ],
+   "sound": "Torch whoosh and crackle; her breath.",
+   "dialogue": [
+    {
+     "who": "@bhima",
+     "line": "Come, princess of Panchala, and see what hath become of that lustful wretch.",
+     "lang": "hi",
+     "lines": "2158-2160"
+    },
+    {
+     "who": "@bhima",
+     "line": "Those that solicit thee will be slain by me even as this Kichaka hath been.",
+     "lang": "hi",
+     "lines": "2163-2166"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "route_note": "Hero, dialogue, action or sacred shot: 3D rig, Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Virata",
+   "assets": {
+    "built": [
+     "UE-TorchFire"
+    ],
+    "freesound": [
+     "FS-792273",
+     "FS-426207"
+    ],
+    "megascans": [
+     "MS-81c6cba2"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "2157-2171",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E15-08-01",
+   "scene": "sc08",
+   "dur": 14,
+   "chars": [
+    "@draupadi"
+   ],
+   "beat": "setup",
+   "shot_type": "crowd",
+   "panel": "slain_by_a_gandharva",
+   "camera": "Wide, 28mm, slow push-in",
+   "lens_mm": 28,
+   "camera_move": "slow push-in",
+   "action": "@draupadi calls the hall's keepers: Kichaka lies slain by her Gandharva husbands. They come by thousands with torches; 'Where is his neck, where are his legs?' They conclude a Gandharva did it.",
+   "frame": "The dancing hall door flooded with torches; a crowd of guards and kinsmen in silhouette, faces lit orange, looking down at something below frame; @draupadi leaning on a pillar at the edge of frame LEFT.",
+   "motion": [
+    "0-8s: torches pour in; the crowd's horror.",
+    "8-14s: heads turn toward Draupadi at the pillar."
+   ],
+   "sound": "Torches, a rising scared murmur, then wailing.",
+   "dialogue": [
+    {
+     "who": "@draupadi",
+     "line": "Come and behold Kichaka, who lusted after other men's wives, slain by my Gandharva husbands.",
+     "lang": "hi",
+     "lines": "2172-2174"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero, dialogue, action or sacred shot: 3D rig, Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Virata",
+   "assets": {
+    "built": [
+     "UE-TorchFire"
+    ],
+    "planned": [
+     "PLAN-025"
+    ],
+    "freesound": [
+     "FS-725700",
+     "FS-792273"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "2172-2183, 2197-2199",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E15-08-02",
+   "scene": "sc08",
+   "dur": 16,
+   "chars": [
+    "@draupadi",
+    "@virata"
+   ],
+   "beat": "twist",
+   "shot_type": "medium",
+   "panel": "bound_on_the_bier",
+   "camera": "Medium, 50mm, tracking",
+   "lens_mm": 50,
+   "camera_move": "track right",
+   "action": "Kichaka's kinsmen, the Sutas, demand she be burnt with him; @virata assents. They bind her on the bier and carry her toward the cemetery; she cries out to Jaya, Jayanta, Vijaya, Jayatsena and Jayadvala.",
+   "frame": "@draupadi as Sairindhri: long blue-black curly hair in a knotted braid hidden under a fold of a single black, soiled but costly cloth at the right shoulder, no ornaments bound with cords on a bamboo bier carried shoulder-high by torch-bearing men moving LEFT to RIGHT along the outer wall; behind, the city gate; an inset beat of @virata looking away as he nods.",
+   "motion": [
+    "0-5s: Virata's nod (insert).",
+    "5-16s: the bier moves; she twists in the cords and calls the five secret names."
+   ],
+   "sound": "Chanting of the funeral party, torches, her voice over it.",
+   "dialogue": [
+    {
+     "who": "@draupadi",
+     "line": "Let Jaya, Jayanta, Vijaya, Jayatsena and Jayadvala hear me! The Sutas are taking me away!",
+     "lang": "hi",
+     "lines": "2216-2223"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "route_note": "Hero, dialogue, action or sacred shot: 3D rig, Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Virata",
+   "assets": {
+    "megascans": [
+     "MS-c87e5220"
+    ],
+    "built": [
+     "UE-TorchFire",
+     "HST-wall_section"
+    ],
+    "freesound": [
+     "FS-553453",
+     "FS-426207"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "2189-2223",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E15-08-03",
+   "scene": "sc08",
+   "dur": 15,
+   "chars": [
+    "@bhima"
+   ],
+   "beat": "action",
+   "shot_type": "action",
+   "panel": "over_the_wall",
+   "camera": "Medium to wide, 35mm, crane up",
+   "lens_mm": 35,
+   "camera_move": "crane up",
+   "action": "@bhima leaps from his bed, changes his clothes, goes out by another way and climbs the wall by a tree. Outside, he grasps a palm-tall tree with a withered top and uproots it, 'like an elephant'.",
+   "frame": "Night outside the city wall: @bhima in dark cloth, arms locked round a tall dead tree with a withered crown, roots tearing out of dry earth, dust rising silver in the moonlight.",
+   "motion": [
+    "0-6s: he drops from the wall into dust.",
+    "6-15s: he wraps the trunk and heaves; roots tear; he shoulders the whole tree."
+   ],
+   "sound": "Wall scrape, a landing thud, then roots and earth tearing with a long groan.",
+   "dialogue": [],
+   "grade": "S",
+   "route": "3d",
+   "route_note": "Hero, dialogue, action or sacred shot: 3D rig, Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Virata",
+   "assets": {
+    "megascans": [
+     "MS-c0c4ec3a",
+     "MS-35259aaa",
+     "MS-9377cc8a"
+    ],
+    "built": [
+     "FX-dust_burst",
+     "CAST-bhima"
+    ],
+    "mixamo": [
+     "MX-Farming_Pack_zip_pull_plant"
+    ],
+    "freesound": [
+     "FS-701967"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "2226-2246",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E15-08-04",
+   "scene": "sc08",
+   "dur": 22,
+   "chars": [
+    "@bhima"
+   ],
+   "beat": "climax",
+   "shot_type": "wide_action",
+   "panel": "the_tree_falls",
+   "camera": "Wide, 24mm, locked off silhouette",
+   "lens_mm": 24,
+   "camera_move": "locked off",
+   "action": "Seeing the 'Gandharva' come with an upraised tree, the Sutas drop the bier and run; Bhima overtakes them. A hundred and five fall: silhouettes against the pyre glow, trees knocked flat, never a wound.",
+   "frame": "Pure silhouette: a giant figure with a whole tree swung like a mace against the orange glow of the unlit pyre ground and torch-smoke; small figures scattering; banyan and peepal saplings bending flat in his wake.",
+   "motion": [
+    "0-8s: the Sutas see him and drop the bier; they flee.",
+    "8-18s: the tree swings across frame twice; figures drop out of the light; torches fall and roll.",
+    "18-22s: stillness; torches burning on the ground."
+   ],
+   "sound": "No music; the whoosh of the tree, cries cut off, torches hissing in the dust.",
+   "dialogue": [],
+   "grade": "S",
+   "route": "3d",
+   "route_note": "Hero, dialogue, action or sacred shot: 3D rig, Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Virata",
+   "assets": {
+    "built": [
+     "FX-shockwave",
+     "FX-impact_card",
+     "UE-TorchFire"
+    ],
+    "planned": [
+     "PLAN-025"
+    ],
+    "freesound": [
+     "FS-701967",
+     "FS-764158",
+     "FS-426207"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "2249-2274",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E15-08-05",
+   "scene": "sc08",
+   "dur": 18,
+   "chars": [
+    "@draupadi",
+    "@bhima",
+    "@arjuna",
+    "@sudeshna"
+   ],
+   "beat": "resolution",
+   "shot_type": "two_shot",
+   "panel": "thirteen_days_more",
+   "camera": "Two-shots, 50mm, locked off (three short cards)",
+   "lens_mm": 50,
+   "camera_move": "locked off",
+   "action": "Dawn. Bhima frees her: return to the city. Citizens shut their eyes as she passes. At the kitchen gate she bows to 'that prince of the Gandharvas'. In the dance hall door Brihannala asks what happened; she answers bitterly; Brihannala: 'I too have sorrows.' @sudeshna, at the king's command, asks her to leave; she asks for thirteen days more.",
+   "frame": "Three cards: @draupadi as Sairindhri: long blue-black curly hair in a knotted braid hidden under a fold of a single black, soiled but costly cloth at the right shoulder, no ornaments walking through a street where people cover their eyes; then at the dance-hall door with @arjuna as Brihannala (variant needs sai's sheet): very tall and broad-shouldered, darkish skin, his long abundant hair in a single braid down the back, large ear-rings, conch-shell bracelets overlaid with gold, pure red garments worn in the women's fashion, the same locked face among the girls; then before @sudeshna, steady, eyes level.",
+   "motion": [
+    "0-6s: the street; the bow to Vallava at the kitchen gate.",
+    "6-12s: Brihannala and Sairindhri, a look between husband and wife no one else can read.",
+    "12-18s: Sudeshna's request; Draupadi's answer."
+   ],
+   "sound": "Morning birds, the street hushing as she passes, girls' voices, then quiet rooms.",
+   "dialogue": [
+    {
+     "who": "@draupadi",
+     "line": "I bow unto that prince of the Gandharvas who hath rescued me.",
+     "lang": "hi",
+     "lines": "2319-2320"
+    },
+    {
+     "who": "@arjuna",
+     "line": "Brihannala also hath unparalleled sorrows of her own. Thou knowest not my heart.",
+     "lang": "hi",
+     "lines": "2343-2349"
+    },
+    {
+     "who": "@draupadi",
+     "line": "Let the king suffer me to live here only thirteen days more.",
+     "lang": "hi",
+     "lines": "2361-2363"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero, dialogue, action or sacred shot: 3D rig, Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Virata",
+   "assets": {
+    "freesound": [
+     "FS-614404",
+     "FS-678668"
+    ],
+    "megascans": [
+     "MS-bfb804ec"
+    ],
+    "mixamo": [
+     "MX-Talking_fbx_Talking"
+    ],
+    "sketchfab": [
+     "SK-3603511f97"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "2260-2266, 2309-2366",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E15-09-01",
+   "scene": "sc09",
+   "dur": 12,
+   "chars": [
+    "@duryodhana",
+    "@karna",
+    "@susarman"
+   ],
+   "beat": "setup",
+   "shot_type": "two_shot",
+   "panel": "susarman_urges_the_raid",
+   "camera": "Two-shot, 50mm, locked off",
+   "lens_mm": 50,
+   "camera_move": "locked off",
+   "action": "At Hastinapura the Trigarta king @susarman, beaten often by Kichaka, says: Kichaka is dead, Virata's refuge is gone; let us take his cattle. @karna supports him; @duryodhana agrees.",
+   "frame": "Duryodhana's council hall (white marble, black-and-gold inlay): @susarman LEFT, eyeing Karna sidelong; @duryodhana enthroned RIGHT; @karna beside him in gold and saffron.",
+   "motion": [
+    "0-6s: Susarman's speech.",
+    "6-12s: Duryodhana's slow smile; Karna nods."
+   ],
+   "sound": "Hall murmur; a distant drum.",
+   "dialogue": [
+    {
+     "who": "@susarman",
+     "line": "Kichaka being dead, Virata's refuge is gone. Let us lift his cattle in droves.",
+     "lang": "hi",
+     "lines": "2679-2690"
+    }
+   ],
+   "grade": "B",
+   "route": "3d",
+   "route_note": "Hero, dialogue, action or sacred shot: 3D rig, Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "assets": {
+    "built": [
+     "HST-throne_hall",
+     "CAST-duryodhana",
+     "CAST-karna"
+    ],
+    "ambientcg": [
+     "AM-Marble016"
+    ],
+    "megascans": [
+     "MS-e937396d"
+    ],
+    "freesound": [
+     "FS-766658"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "2668-2737",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E15-09-02",
+   "scene": "sc09",
+   "dur": 12,
+   "chars": [],
+   "beat": "transition",
+   "shot_type": "crowd",
+   "panel": "trigarta_cattle_raid",
+   "camera": "Extreme wide, 24mm, slow pan",
+   "lens_mm": 24,
+   "camera_move": "slow pan right",
+   "action": "The Trigartas drive off thousands of Virata's cattle at dusk in the south.",
+   "frame": "A dusty plain at sunset: a river of cattle driven by riders and chariots toward frame right, dust glowing orange; the sun low behind; no faces readable.",
+   "motion": [
+    "0-6s: pan with the herd.",
+    "6-12s: the dust swallows the sun."
+   ],
+   "sound": "Cattle lowing, hooves, shouts, wheels.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Crowd wide with no readable faces. Drive from our UE5.8 crowd render (instanced cattle and Kuru-kit chariots) with depth; the hero chariots in the foreground stay 3D.",
+   "matched_ue5_world": "/Game/Unbuilt/L_Virata",
+   "assets": {
+    "built": [
+     "QU-ultimateanimatedanimals",
+     "SM_krk_rank_chariot"
+    ],
+    "polyhaven": [
+     "PO-grasslands_sunset"
+    ],
+    "freesound": [
+     "FS-415056",
+     "FS-675421"
+    ],
+    "planned": [
+     "PLAN-024"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "2739-2819",
+    "verdict": "dramatised"
+   }
+  },
+  {
+   "id": "E15-09-03",
+   "scene": "sc09",
+   "dur": 16,
+   "chars": [
+    "@yudhishthira",
+    "@bhima"
+   ],
+   "beat": "twist",
+   "shot_type": "two_shot",
+   "panel": "let_the_tree_stand",
+   "camera": "Two-shot, 50mm, locked off under moonlight",
+   "lens_mm": 50,
+   "camera_move": "locked off",
+   "action": "Night battle by moonlight: Susarman has taken @virata captive. @yudhishthira sends @bhima to rescue him. Bhima eyes a great tree to uproot; Yudhishthira stops him: people will know him; use a human weapon.",
+   "frame": "Moonrise over a dusty battlefield; @yudhishthira LEFT in a war car, @bhima RIGHT beside a huge tree, hands already on its trunk.",
+   "motion": [
+    "0-8s: Bhima's hands on the bark; he looks back for leave.",
+    "8-16s: Yudhishthira's 'Let the tree stand'; Bhima takes up a bow and leaps down."
+   ],
+   "sound": "Battle far off; the moon's silence; a bowstring.",
+   "dialogue": [
+    {
+     "who": "@bhima",
+     "line": "Uprooting this mighty tree like a mace, I will rout the enemy.",
+     "lang": "hi",
+     "lines": "2942-2943"
+    },
+    {
+     "who": "@yudhishthira",
+     "line": "Let the tree stand. The people will say, this is Bhima. Take some human weapon.",
+     "lang": "hi",
+     "lines": "2948-2954"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero, dialogue, action or sacred shot: 3D rig, Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Virata",
+   "assets": {
+    "megascans": [
+     "MS-c0c4ec3a"
+    ],
+    "polyhaven": [
+     "PO-qwantani_dusk_2_puresky"
+    ],
+    "built": [
+     "CAST-yudhishthira",
+     "CAST-bhima"
+    ],
+    "freesound": [
+     "FS-764046"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "2906-2957",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E15-09-04",
+   "scene": "sc09",
+   "dur": 14,
+   "chars": [
+    "@bhima",
+    "@susarman",
+    "@virata"
+   ],
+   "beat": "action",
+   "shot_type": "action",
+   "panel": "bhima_seizes_susarman",
+   "camera": "Medium wide, 35mm, handheld",
+   "lens_mm": 35,
+   "camera_move": "handheld",
+   "action": "Bhima overtakes Susarman's car, seizes him by the hair and throws him down; the Trigartas break; @virata is free.",
+   "frame": "Moonlit dust: @bhima leaping onto a fleeing car, one fist in @susarman's hair; @virata bound in the car behind them.",
+   "motion": [
+    "0-7s: Bhima's leap; the grab.",
+    "7-14s: the throw out of frame (cut on contact); Virata freed, staring."
+   ],
+   "sound": "Wheels, a war cry, one impact, then the enemy's rout.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero, dialogue, action or sacred shot: 3D rig, Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Virata",
+   "assets": {
+    "built": [
+     "SM_krk_rank_chariot_red",
+     "FX-dust_burst",
+     "CAST-bhima"
+    ],
+    "freesound": [
+     "FS-621337",
+     "FS-718749"
+    ],
+    "mixamo": [
+     "MX-Pro_Melee_Axe_Pack_zip_unarmed_run_forwa"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "3012-3024",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E15-09-05",
+   "scene": "sc09",
+   "dur": 16,
+   "chars": [
+    "@uttara_kumara"
+   ],
+   "beat": "hook",
+   "shot_type": "medium",
+   "panel": "the_cowherd_runs_in",
+   "camera": "Medium, 50mm, push-in",
+   "lens_mm": 50,
+   "camera_move": "push-in",
+   "action": "Meanwhile in the north the Kurus seize sixty thousand cows. The chief cowherd races to the empty city and finds Virata's son, @uttara_kumara (Bhuminjaya), among the women: your father boasts of you; bring back the kine.",
+   "frame": "@uttara_kumara, a soft-faced youth in silk and ear-rings, lounging among women in the inner apartments; a dust-covered cowherd bursting in, falling to his knees.",
+   "motion": [
+    "0-8s: the cowherd's news.",
+    "8-16s: the prince rises, flattered, chest out."
+   ],
+   "sound": "Women's chatter stops; the cowherd's panting.",
+   "dialogue": [
+    {
+     "who": "@uttara_kumara",
+     "line": "Firm as I am in the use of the bow, I would set out this very day, if only someone skilled with horses were my charioteer.",
+     "lang": "hi",
+     "lines": "3164-3167"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero, dialogue, action or sacred shot: 3D rig, Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Virata",
+   "assets": {
+    "sketchfab": [
+     "SK-4be8c0578e"
+    ],
+    "ambientcg": [
+     "AM-Plaster004"
+    ],
+    "freesound": [
+     "FS-766658"
+    ],
+    "mixamo": [
+     "MX-Kneeling_Down_fbx_Kneeling_Down"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "3105-3170",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E15-10-01",
+   "scene": "sc10",
+   "dur": 14,
+   "chars": [
+    "@uttara_kumara"
+   ],
+   "beat": "setup",
+   "shot_type": "medium",
+   "panel": "the_princes_boast",
+   "camera": "Medium, 50mm, slow arc",
+   "lens_mm": 50,
+   "camera_move": "slow arc",
+   "action": "The prince boasts among the women: he would frighten Duryodhana, Bhishma, Karna, Kripa and Drona, and they would ask, 'Is it Arjuna himself?'",
+   "frame": "@uttara_kumara posing with a bow among admiring maids, silk and ear-rings, the light warm and flattering.",
+   "motion": [
+    "0-7s: the boast grows.",
+    "7-14s: his last line; a maid hides a smile."
+   ],
+   "sound": "Light strings, the women's soft laughter.",
+   "dialogue": [
+    {
+     "who": "@uttara_kumara",
+     "line": "The Kurus shall witness my prowess today and say to one another, 'Is it Arjuna himself who is opposing us?'",
+     "lang": "hi",
+     "lines": "3181-3183"
+    }
+   ],
+   "grade": "B",
+   "route": "3d",
+   "route_note": "Hero, dialogue, action or sacred shot: 3D rig, Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Virata",
+   "assets": {
+    "sketchfab": [
+     "SK-df34c1d864"
+    ],
+    "freesound": [
+     "FS-678668"
+    ],
+    "mixamo": [
+     "MX-Gestures_Pack_Basic_zip_being_cocky"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "3164-3183",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E15-10-02",
+   "scene": "sc10",
+   "dur": 14,
+   "chars": [
+    "@arjuna",
+    "@draupadi",
+    "@uttara_kumara"
+   ],
+   "beat": "twist",
+   "shot_type": "two_shot",
+   "panel": "sairindhri_speaks",
+   "camera": "Two-shot to medium, 50mm, locked off",
+   "lens_mm": 50,
+   "camera_move": "locked off",
+   "action": "@arjuna privately asks @draupadi to name Brihannala. Unable to bear the boasting, she steps out: Brihannala was Arjuna's charioteer at Khandava. The prince will not ask a eunuch himself: let his sister ask.",
+   "frame": "Edge of the women's hall: @arjuna as Brihannala (variant needs sai's sheet): very tall and broad-shouldered, darkish skin, his long abundant hair in a single braid down the back, large ear-rings, conch-shell bracelets overlaid with gold, pure red garments worn in the women's fashion, the same locked face whispering to @draupadi as Sairindhri: long blue-black curly hair in a knotted braid hidden under a fold of a single black, soiled but costly cloth at the right shoulder, no ornaments behind a pillar; then Draupadi stepping into the light before the prince.",
+   "motion": [
+    "0-6s: the whisper.",
+    "6-14s: Draupadi's line; the prince's sulky answer."
+   ],
+   "sound": "A hush; her voice clear.",
+   "dialogue": [
+    {
+     "who": "@draupadi",
+     "line": "Brihannala was the charioteer of Arjuna. There is no charioteer equal unto him.",
+     "lang": "hi",
+     "lines": "3203-3211"
+    },
+    {
+     "who": "@uttara_kumara",
+     "line": "I cannot myself request Brihannala to hold the reins.",
+     "lang": "hi",
+     "lines": "3214-3217"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero, dialogue, action or sacred shot: 3D rig, Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Virata",
+   "assets": {
+    "sketchfab": [
+     "SK-3603511f97"
+    ],
+    "freesound": [
+     "FS-766658"
+    ],
+    "mixamo": [
+     "MX-Talking_fbx_Talking"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "3186-3217",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E15-10-03",
+   "scene": "sc10",
+   "dur": 16,
+   "chars": [
+    "@uttara",
+    "@arjuna"
+   ],
+   "beat": "setup",
+   "shot_type": "two_shot",
+   "panel": "the_princess_asks",
+   "camera": "Two-shot, 50mm, slow push-in",
+   "lens_mm": 50,
+   "camera_move": "slow push-in",
+   "action": "The princess @uttara runs to the dancing hall like lightning to a cloud and begs her teacher to drive her brother's chariot, or she will give up her life. Brihannala protests: song and dance, yes; a chariot, no.",
+   "frame": "@uttara in a golden necklace, peacock plumes and a zone of pearls, breathless, hands joined before @arjuna as Brihannala (variant needs sai's sheet): very tall and broad-shouldered, darkish skin, his long abundant hair in a single braid down the back, large ear-rings, conch-shell bracelets overlaid with gold, pure red garments worn in the women's fashion, the same locked face in the sunny dancing hall; her friends behind her.",
+   "motion": [
+    "0-8s: she runs in; her plea.",
+    "8-16s: Brihannala's mock-modest refusal; a tiny smile he cannot quite hide."
+   ],
+   "sound": "Running anklets, then a quiet hall.",
+   "dialogue": [
+    {
+     "who": "@uttara",
+     "line": "Act as my brother's charioteer. If thou dost not, I who ask out of affection will give up my life!",
+     "lang": "hi",
+     "lines": "3275-3279"
+    },
+    {
+     "who": "@arjuna",
+     "line": "What ability have I to be a charioteer? Song or dance I can give thee.",
+     "lang": "hi",
+     "lines": "3293-3297"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero, dialogue, action or sacred shot: 3D rig, Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Virata",
+   "assets": {
+    "megascans": [
+     "MS-bfb804ec"
+    ],
+    "freesound": [
+     "FS-754070",
+     "FS-637550"
+    ],
+    "planned": [
+     "PLAN-061"
+    ],
+    "mixamo": [
+     "MX-Talking_fbx_Talking"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "3236-3297",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E15-10-04",
+   "scene": "sc10",
+   "dur": 16,
+   "chars": [
+    "@arjuna",
+    "@uttara_kumara",
+    "@uttara"
+   ],
+   "beat": "accident",
+   "shot_type": "medium",
+   "panel": "the_mail_on_upside_down",
+   "camera": "Medium, 35mm, locked off",
+   "lens_mm": 35,
+   "camera_move": "locked off",
+   "action": "Knowing everything, Arjuna plays the fool: he tries to put the coat of mail on upside down. The maidens burst out laughing; the prince himself buckles the mail on Brihannala.",
+   "frame": "@arjuna as Brihannala (variant needs sai's sheet): very tall and broad-shouldered, darkish skin, his long abundant hair in a single braid down the back, large ear-rings, conch-shell bracelets overlaid with gold, pure red garments worn in the women's fashion, the same locked face with a bronze-scaled coat of mail held wrong way up over his head; the girls doubled with laughter; @uttara_kumara in shining armour stepping in to fix it.",
+   "motion": [
+    "0-8s: the mail tangles over the braid; laughter.",
+    "8-16s: the prince buckles it; Arjuna's eyes meet the camera for a single beat."
+   ],
+   "sound": "Big laughter, metal scales jangling, then the lion standard's halyard creaking up.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero, dialogue, action or sacred shot: 3D rig, Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Virata",
+   "assets": {
+    "planned": [
+     "PLAN-061",
+     "PLAN-020"
+    ],
+    "freesound": [
+     "FS-678668",
+     "FS-326795"
+    ],
+    "mixamo": [
+     "MX-Pro_Longbow_Pack_zip_standing_equip_bow"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "3305-3314",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E15-10-05",
+   "scene": "sc10",
+   "dur": 20,
+   "chars": [
+    "@uttara",
+    "@arjuna",
+    "@uttara_kumara"
+   ],
+   "beat": "resolution",
+   "shot_type": "hero_closeup",
+   "panel": "cloths_for_our_dolls",
+   "camera": "Close-up to wide, 85mm to 35mm, crane up",
+   "lens_mm": 85,
+   "camera_move": "crane up",
+   "action": "@uttara and her maidens ask Brihannala to bring fine cloths for their dolls from the defeated Kurus. In a voice deep as the clouds he promises. The women and Brahmanas walk round the chariot to bless it; it rolls out under the lion standard.",
+   "frame": "Close on @uttara holding a small cloth doll, laughing; reverse on @arjuna as Brihannala (variant needs sai's sheet): very tall and broad-shouldered, darkish skin, his long abundant hair in a single braid down the back, large ear-rings, conch-shell bracelets overlaid with gold, pure red garments worn in the women's fashion, the same locked face at the reins, smiling; crane up to the chariot with silver horses and the golden lion standard in the palace forecourt.",
+   "motion": [
+    "0-8s: the doll and the request.",
+    "8-12s: his smile and the promise.",
+    "12-20s: crane up; the circle of women; the car moves off."
+   ],
+   "sound": "Girls' laughter, conch-shell blessing, wheels and hooves away.",
+   "dialogue": [
+    {
+     "who": "@uttara",
+     "line": "Bring for our dolls fine cloths when thou hast vanquished the Kurus!",
+     "lang": "hi",
+     "lines": "3317-3320"
+    },
+    {
+     "who": "@arjuna",
+     "line": "If Uttara can vanquish those warriors, I will certainly bring excellent cloths.",
+     "lang": "hi",
+     "lines": "3322-3324"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "route_note": "Hero, dialogue, action or sacred shot: 3D rig, Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Virata",
+   "assets": {
+    "planned": [
+     "PLAN-061"
+    ],
+    "built": [
+     "SM_krk_horse_white",
+     "HST-royal_chariot"
+    ],
+    "freesound": [
+     "FS-678668",
+     "FS-681489",
+     "FS-78974"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "3317-3336",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E15-11-01",
+   "scene": "sc11",
+   "dur": 13,
+   "chars": [],
+   "beat": "hook",
+   "shot_type": "establishing_wide",
+   "panel": "the_kuru_host",
+   "camera": "Extreme wide, 21mm, slow push-in",
+   "lens_mm": 21,
+   "camera_move": "slow push-in",
+   "action": "Past the cemetery the Kuru host comes in sight, like a vast sea or a forest moving through the sky; its dust reaches heaven.",
+   "frame": "A plain beyond a cemetery and a lone tree; across the horizon a vast army of chariots, elephants and banners, a wall of pale gold dust rising into the sky; tiny car in the foreground at frame left.",
+   "motion": [
+    "0-7s: the dust wall grows.",
+    "7-13s: the banners resolve; drums."
+   ],
+   "sound": "Distant war drums, an ocean of noise, wind.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Establishing wide, army as instanced crowd and sky. Drive from our UE5.8 crowd layout render (Kurukshetra kit chariots and elephants) with depth; the foreground car is 3D.",
+   "matched_ue5_world": "/Game/Unbuilt/L_Virata",
+   "assets": {
+    "built": [
+     "SM_krk_rank_chariot",
+     "SM_krk_war_elephant",
+     "SM_krk_kaurava_cavalry"
+    ],
+    "planned": [
+     "PLAN-067"
+    ],
+    "polyhaven": [
+     "PO-evening_field"
+    ],
+    "freesound": [
+     "FS-209546",
+     "FS-518090"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "3350-3358",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E15-11-02",
+   "scene": "sc11",
+   "dur": 16,
+   "chars": [
+    "@uttara_kumara",
+    "@arjuna"
+   ],
+   "beat": "reaction",
+   "shot_type": "hero_closeup",
+   "panel": "let_my_kine_perish",
+   "camera": "Close-up, 85mm, handheld drift",
+   "lens_mm": 85,
+   "camera_move": "handheld",
+   "action": "@uttara_kumara's hair stands on end as he names the warriors one by one. 'Let the Kurus rob the Matsyas. Let men laugh at me. There is no need of battle.'",
+   "frame": "@uttara_kumara's face, pale, sweating under a gleaming helmet, mouth dry; behind him, soft, @arjuna as Brihannala (variant needs sai's sheet): very tall and broad-shouldered, darkish skin, his long abundant hair in a single braid down the back, large ear-rings, conch-shell bracelets overlaid with gold, pure red garments worn in the women's fashion, the same locked face at the reins, calm.",
+   "motion": [
+    "0-8s: his eyes move along the host: Drona, Bhishma, Kripa, Karna.",
+    "8-16s: he breaks."
+   ],
+   "sound": "His breath loud; the host as low thunder.",
+   "dialogue": [
+    {
+     "who": "@uttara_kumara",
+     "line": "I dare not fight with the Kurus. See, the bristles on my body stand on end.",
+     "lang": "hi",
+     "lines": "3363-3364"
+    },
+    {
+     "who": "@uttara_kumara",
+     "line": "Let my kine perish, let the city be a desert. Still there is no need of battle.",
+     "lang": "hi",
+     "lines": "3413-3416"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero, dialogue, action or sacred shot: 3D rig, Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Virata",
+   "assets": {
+    "freesound": [
+     "FS-473854",
+     "FS-209546"
+    ],
+    "mixamo": [
+     "MX-Agony_fbx_Agony"
+    ],
+    "planned": [
+     "PLAN-061"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "3361-3416",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E15-11-03",
+   "scene": "sc11",
+   "dur": 16,
+   "chars": [
+    "@uttara_kumara",
+    "@arjuna"
+   ],
+   "beat": "accident",
+   "shot_type": "wide_action",
+   "panel": "the_chase",
+   "camera": "Wide, 35mm, tracking right to left",
+   "lens_mm": 35,
+   "camera_move": "track left",
+   "action": "The prince jumps down, throws away bow and arrows and runs. Brihannala leaps down after him, long braid and pure red garments flying; Kuru soldiers laugh at the sight.",
+   "frame": "The dusty plain: @uttara_kumara running toward camera, ear-rings flashing; behind him @arjuna as Brihannala (variant needs sai's sheet): very tall and broad-shouldered, darkish skin, his long abundant hair in a single braid down the back, large ear-rings, conch-shell bracelets overlaid with gold, pure red garments worn in the women's fashion, the same locked face sprinting with giant strides, the braid and red cloth streaming; the host blurred far right.",
+   "motion": [
+    "0-6s: the jump, the bow thrown down.",
+    "6-16s: the chase; Brihannala gains; distant laughter from the host."
+   ],
+   "sound": "Running feet, cloth snapping, faraway laughter.",
+   "dialogue": [
+    {
+     "who": "@arjuna",
+     "line": "This is not the practice of the brave. Even death in battle is better than flight from fear.",
+     "lang": "hi",
+     "lines": "3422-3424"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero, dialogue, action or sacred shot: 3D rig, Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Virata",
+   "assets": {
+    "megascans": [
+     "MS-9377cc8a",
+     "MS-472c99c7"
+    ],
+    "freesound": [
+     "FS-637550",
+     "FS-678668"
+    ],
+    "mixamo": [
+     "MX-Pro_Melee_Axe_Pack_zip_unarmed_run_forwa"
+    ],
+    "planned": [
+     "PLAN-061"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "3419-3429",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E15-11-04",
+   "scene": "sc11",
+   "dur": 14,
+   "chars": [
+    "@drona",
+    "@karna",
+    "@kripa",
+    "@duryodhana"
+   ],
+   "beat": "twist",
+   "shot_type": "medium",
+   "panel": "partly_a_man",
+   "camera": "Medium, 50mm, locked off",
+   "lens_mm": 50,
+   "camera_move": "locked off",
+   "action": "In the Kuru ranks the chiefs argue: partly a man and partly a woman, yet the same head and neck and arms like maces, the same gait: he can be none else than Dhananjaya.",
+   "frame": "Kuru chiefs on their cars in a row, RIGHT, facing left: @drona white-haired in white, @kripa beside him, @karna in gold and saffron, @duryodhana in blue; all staring into the distance under banners.",
+   "motion": [
+    "0-7s: the debate.",
+    "7-14s: Drona's eyes narrow; Karna's jaw sets."
+   ],
+   "sound": "Murmur of the ranks, flags snapping.",
+   "dialogue": [
+    {
+     "who": "@drona",
+     "line": "Disguised like fire concealed in ashes. He is partly a man and partly a woman, yet he resembleth Arjuna.",
+     "lang": "hi",
+     "lines": "3430-3434"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero, dialogue, action or sacred shot: 3D rig, Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Virata",
+   "assets": {
+    "built": [
+     "SM_krk_rank_chariot",
+     "CAST-karna",
+     "CAST-duryodhana"
+    ],
+    "freesound": [
+     "FS-766658",
+     "FS-518090"
+    ],
+    "mixamo": [
+     "MX-Standing_Arguing_fbx_Standing_Arguing"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "3430-3448",
+    "verdict": "dramatised"
+   }
+  },
+  {
+   "id": "E15-11-05",
+   "scene": "sc11",
+   "dur": 16,
+   "chars": [
+    "@arjuna",
+    "@uttara_kumara"
+   ],
+   "beat": "resolution",
+   "shot_type": "two_shot",
+   "panel": "seized_by_the_hair",
+   "camera": "Two-shot, 50mm, locked off",
+   "lens_mm": 50,
+   "camera_move": "locked off",
+   "action": "Within a hundred steps Brihannala catches him by the hair. The prince offers gold, lapis and ten elephants to be let go. Laughing, Arjuna drags him back and lifts the fainting prince onto the car: hold the reins; I will fight.",
+   "frame": "@arjuna as Brihannala (variant needs sai's sheet): very tall and broad-shouldered, darkish skin, his long abundant hair in a single braid down the back, large ear-rings, conch-shell bracelets overlaid with gold, pure red garments worn in the women's fashion, the same locked face holding @uttara_kumara by the hair, the prince on his knees, hands joined, babbling bribes; the empty chariot behind.",
+   "motion": [
+    "0-8s: the bribes.",
+    "8-16s: the laugh; Arjuna lifts him bodily onto the car."
+   ],
+   "sound": "Panting, a laugh, horses stamping.",
+   "dialogue": [
+    {
+     "who": "@uttara_kumara",
+     "line": "I will give thee a hundred coins of pure gold and ten elephants. Set me free!",
+     "lang": "hi",
+     "lines": "3452-3458"
+    },
+    {
+     "who": "@arjuna",
+     "line": "Hold the reins as I fight with the foe. Fear not; thou art a Kshatriya.",
+     "lang": "hi",
+     "lines": "3465-3471"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero, dialogue, action or sacred shot: 3D rig, Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Virata",
+   "assets": {
+    "planned": [
+     "PLAN-061"
+    ],
+    "built": [
+     "SM_krk_horse_white"
+    ],
+    "freesound": [
+     "FS-454598"
+    ],
+    "mixamo": [
+     "MX-Kneeling_Idle_fbx_Kneeling_Idle"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "3446-3478",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E15-12-01",
+   "scene": "sc12",
+   "dur": 16,
+   "chars": [
+    "@arjuna",
+    "@uttara_kumara"
+   ],
+   "beat": "setup",
+   "shot_type": "medium",
+   "panel": "climb_the_tree",
+   "camera": "Medium wide, 35mm, slow push-in",
+   "lens_mm": 35,
+   "camera_move": "slow push-in",
+   "action": "At the Sami tree Arjuna tells the prince to climb and bring down the bows. Uttara: a corpse is tied in this tree; a prince cannot touch it. 'There are only bows in this tree, not corpses.' He climbs.",
+   "frame": "The thorny Sami tree by the cemetery, the long wrapped bundle still hanging in it; @arjuna as Brihannala (variant needs sai's sheet): very tall and broad-shouldered, darkish skin, his long abundant hair in a single braid down the back, large ear-rings, conch-shell bracelets overlaid with gold, pure red garments worn in the women's fashion, the same locked face standing in the chariot pointing up; @uttara_kumara at the trunk, nose wrinkled.",
+   "motion": [
+    "0-8s: the order and the objection.",
+    "8-16s: the reassurance; the prince climbs, reluctant."
+   ],
+   "sound": "Crows; the host's drone far off; bark scraping.",
+   "dialogue": [
+    {
+     "who": "@arjuna",
+     "line": "Climb thou up this tree. In it are tied the bows of the sons of Pandu, and the Gandiva of Arjuna.",
+     "lang": "hi",
+     "lines": "3557-3561"
+    },
+    {
+     "who": "@uttara_kumara",
+     "line": "It is heard that a corpse is tied in this tree. How can I, a prince, touch it?",
+     "lang": "hi",
+     "lines": "3575-3577"
+    },
+    {
+     "who": "@arjuna",
+     "line": "There are only bows in this tree, and not corpses.",
+     "lang": "hi",
+     "lines": "3584-3586"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero, dialogue, action or sacred shot: 3D rig, Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Virata",
+   "assets": {
+    "megascans": [
+     "MS-c0c4ec3a",
+     "MS-32d7481a"
+    ],
+    "freesound": [
+     "FS-222043"
+    ],
+    "planned": [
+     "PLAN-061"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "3550-3593",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E15-12-02",
+   "scene": "sc12",
+   "dur": 16,
+   "chars": [
+    "@uttara_kumara"
+   ],
+   "beat": "climax",
+   "shot_type": "sacred",
+   "panel": "five_bows_unwrapped",
+   "camera": "Medium close-up, 85mm, locked symmetrical frame",
+   "lens_mm": 85,
+   "camera_move": "locked off",
+   "action": "Cutting the wrappings and ropes, he finds the Gandiva and four other bows. As they come free their splendour shines like planets rising; they look like sighing snakes; his hair stands on end.",
+   "frame": "In the branches: @uttara_kumara's hands parting old cloth; five great bows laid across a fork of the tree, gold catching the light one by one, the Gandiva largest, smooth and knotless; his face lit from below by their sheen.",
+   "motion": [
+    "0-8s: the cloth falls away; the first gleam.",
+    "8-16s: all five shine; his face; slow push to the Gandiva."
+   ],
+   "sound": "A rising bowed drone, then a single singing-bowl tone as the Gandiva shows.",
+   "dialogue": [],
+   "grade": "S",
+   "route": "3d",
+   "route_note": "Hero, dialogue, action or sacred shot: 3D rig, Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Virata",
+   "assets": {
+    "built": [
+     "SM_krk_great_bow",
+     "FX-sacred_ring"
+    ],
+    "planned": [
+     "PLAN-020"
+    ],
+    "freesound": [
+     "FS-436421",
+     "FS-473854"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "3591-3602, 3658-3664",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E15-12-03",
+   "scene": "sc12",
+   "dur": 18,
+   "chars": [
+    "@arjuna",
+    "@uttara_kumara"
+   ],
+   "beat": "reveal",
+   "shot_type": "two_shot",
+   "panel": "i_am_arjuna",
+   "camera": "Two-shot to close-up, 50mm to 85mm, slow push-in",
+   "lens_mm": 50,
+   "camera_move": "slow push-in",
+   "action": "Uttara asks where the Pandavas are. 'I am Arjuna.' He names his brothers' disguises and the Sairindhri. Asked for proof, he gives his ten names.",
+   "frame": "Under the tree: @uttara_kumara holding the Gandiva across his arms; @arjuna as Brihannala (variant needs sai's sheet): very tall and broad-shouldered, darkish skin, his long abundant hair in a single braid down the back, large ear-rings, conch-shell bracelets overlaid with gold, pure red garments worn in the women's fashion, the same locked face standing tall before him; the braid, the ear-rings, and the warrior's face beneath them.",
+   "motion": [
+    "0-8s: the question; the answer.",
+    "8-18s: push to Arjuna as he gives the ten names; Uttara's face changes."
+   ],
+   "sound": "Silence under 'I am Arjuna'; a tanpura enters on the names.",
+   "dialogue": [
+    {
+     "who": "@arjuna",
+     "line": "I am Arjuna, called also Partha. Thy father's courtier is Yudhishthira; thy father's cook Vallava is Bhimasena; the Sairindhri is Draupadi.",
+     "lang": "hi",
+     "lines": "3729-3733"
+    },
+    {
+     "who": "@arjuna",
+     "line": "Arjuna, Phalguna, Jishnu, Kiritin, Swetavahana, Vibhatsu, Vijaya, Krishna, Savyasachin and Dhananjaya.",
+     "lang": "hi",
+     "lines": "3743-3744"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "route_note": "Hero, dialogue, action or sacred shot: 3D rig, Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Virata",
+   "assets": {
+    "built": [
+     "SM_krk_great_bow",
+     "CAST-arjuna"
+    ],
+    "freesound": [
+     "FS-553453"
+    ],
+    "mixamo": [
+     "MX-Talking_fbx_Talking"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "3717-3744, 3836-3841",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E15-12-04",
+   "scene": "sc12",
+   "dur": 20,
+   "chars": [
+    "@arjuna"
+   ],
+   "beat": "reveal",
+   "shot_type": "sacred",
+   "panel": "the_weapons_come",
+   "camera": "Locked symmetrical frame, 85mm, then slow push-in",
+   "lens_mm": 85,
+   "camera_move": "slow push-in",
+   "action": "Arjuna takes off his bracelets, puts on gloves embroidered with gold, ties his black curling locks with a white cloth, sits in the car facing east and recalls his weapons. They come: 'We are here, son of Indra.' 'Dwell in my memory.' He strings the Gandiva and twangs it; the Kurus know the sound.",
+   "frame": "@arjuna (braid now bound up in a white cloth, gold-embroidered gloves, the red garments under a coat of mail) seated in the car facing frame right (east), eyes closed; faint white-and-blue light gathering in the air around him without touching his skin; then the Gandiva strung.",
+   "motion": [
+    "0-8s: bracelets off; gloves on; the white cloth tied.",
+    "8-14s: eyes closed; the weapons arrive as points of white-core blue-rim light.",
+    "14-20s: he strings the Gandiva and twangs it; meteors fall; birds totter; impact frame white."
+   ],
+   "sound": "Silence, then a low choir; the twang 'as loud as the collision of two mighty bulls'; thunder.",
+   "dialogue": [
+    {
+     "who": "@arjuna",
+     "line": "Dwell ye all in my memory.",
+     "lang": "hi",
+     "lines": "3877-3878"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "route_note": "Hero, dialogue, action or sacred shot: 3D rig, Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Virata",
+   "assets": {
+    "built": [
+     "FX-lightning",
+     "FX-flash",
+     "SM_krk_great_bow",
+     "CAST-arjuna"
+    ],
+    "freesound": [
+     "FS-542559",
+     "FS-151201",
+     "FS-553453"
+    ],
+    "mixamo": [
+     "MX-Sitting_Idle_fbx_Sitting_Idle"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "3868-3887",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E15-12-05",
+   "scene": "sc12",
+   "dur": 20,
+   "chars": [
+    "@arjuna",
+    "@uttara_kumara"
+   ],
+   "beat": "climax",
+   "shot_type": "action",
+   "panel": "ape_banner_and_conch",
+   "camera": "Low angle wide, 24mm, crane up then down",
+   "lens_mm": 24,
+   "camera_move": "crane up",
+   "action": "Circling the tree, Arjuna lays the lion standard at its foot and thinks of Agni's gift: the golden ape banner falls from the sky onto the car. He blows his great conch: the horses drop to their knees and Uttara sinks down in fear. Arjuna lifts the horses, embraces the prince: stand firm, hold the reins, I blow again.",
+   "frame": "Low angle: the golden ape-on-a-lion's-tail banner dropping out of a bright sky onto the flagstaff of the car; @arjuna standing, conch raised; the four white horses kneeling; @uttara_kumara crouched on the car floor.",
+   "motion": [
+    "0-8s: the lion standard laid down; the ape banner falls and locks into place.",
+    "8-14s: the conch blast; shockwave in the dust; horses kneel.",
+    "14-20s: Arjuna's embrace; the second blast; the car rolls north."
+   ],
+   "sound": "Conch (long), horses' cries, then the creatures on the banner roaring.",
+   "dialogue": [
+    {
+     "who": "@arjuna",
+     "line": "Fear not. Firmly stand on the car and hold the bridles, for I will blow the conch again.",
+     "lang": "hi",
+     "lines": "3938-3939, 3962-3964"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "route_note": "Hero, dialogue, action or sacred shot: 3D rig, Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Virata",
+   "assets": {
+    "built": [
+     "SM_krk_ape_banner",
+     "SM_krk_conch",
+     "FX-shockwave",
+     "SM_krk_horse_white"
+    ],
+    "planned": [
+     "PLAN-069"
+    ],
+    "freesound": [
+     "FS-78974",
+     "FS-437110"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "3912-3974",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E15-13-01",
+   "scene": "sc13",
+   "dur": 14,
+   "chars": [
+    "@drona",
+    "@arjuna"
+   ],
+   "beat": "hook",
+   "shot_type": "action",
+   "panel": "arrows_at_drona_feet",
+   "camera": "Medium close-up on Drona, 85mm, locked off; whip to insert",
+   "lens_mm": 85,
+   "camera_move": "locked off",
+   "action": "Arjuna's first salute: two arrows fall at Drona's feet and two pass barely touching his ears. @drona: Partha salutes me and whispers in my ears. Then Arjuna turns to chase the cattle, and the kine turn back at his conch.",
+   "frame": "@drona RIGHT on his car, white-haired, in white; two arrows thud into the earth at his feet; two more whisper past each ear, lifting his white hair.",
+   "motion": [
+    "0-6s: the four arrows.",
+    "6-14s: Drona's small smile; cut wide: the herd turning back south, tails raised, lowing."
+   ],
+   "sound": "Two thuds, two whispers; then the herd lowing.",
+   "dialogue": [
+    {
+     "who": "@drona",
+     "line": "Two shafts fall at my feet and two pass barely touching my ears. Partha saluteth me.",
+     "lang": "hi",
+     "lines": "4438-4442"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "route_note": "Hero, dialogue, action or sacred shot: 3D rig, Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Virata",
+   "assets": {
+    "built": [
+     "FX-arrow_streak",
+     "SM_krk_rank_chariot",
+     "QU-ultimateanimatedanimals"
+    ],
+    "freesound": [
+     "FS-789389",
+     "FS-514734"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "4432-4442, 4489-4497",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E15-13-02",
+   "scene": "sc13",
+   "dur": 16,
+   "chars": [
+    "@arjuna",
+    "@karna"
+   ],
+   "beat": "action",
+   "shot_type": "action",
+   "panel": "karna_flees",
+   "camera": "Medium wide, 35mm, tracking",
+   "lens_mm": 35,
+   "camera_move": "track right",
+   "action": "Arjuna cuts down Karna's brother Sangramajit (off-screen, a falling standard). @karna charges; their arrows cover each other like sun and moon behind clouds; Arjuna's crescent-headed shafts strike him again and again; Karna quits the van and flees.",
+   "frame": "@arjuna LEFT on the car, drawing the Gandiva to the ear; @karna RIGHT in gold and saffron, firing; the sky between them a lattice of arrow streaks (white-blue and sun-gold).",
+   "motion": [
+    "0-6s: a red-horsed car's standard falls (Sangramajit).",
+    "6-12s: the exchange.",
+    "12-16s: Karna's car wheels away."
+   ],
+   "sound": "Two bowstrings in rhythm, arrows, then a single impact and wheels retreating.",
+   "dialogue": [],
+   "grade": "S",
+   "route": "3d",
+   "route_note": "Hero, dialogue, action or sacred shot: 3D rig, Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Virata",
+   "assets": {
+    "built": [
+     "CAST-karna",
+     "FX-arrow_streak",
+     "FX-sun_fire",
+     "SM_krk_arrow_cluster"
+    ],
+    "mixamo": [
+     "MX-Pro_Longbow_Pack_zip_standing_draw_arrow"
+    ],
+    "freesound": [
+     "FS-542559",
+     "FS-841529"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "4555-4621",
+    "verdict": "dramatised"
+   }
+  },
+  {
+   "id": "E15-13-03",
+   "scene": "sc13",
+   "dur": 14,
+   "chars": [
+    "@arjuna",
+    "@kripa",
+    "@uttara_kumara"
+   ],
+   "beat": "action",
+   "shot_type": "action",
+   "panel": "devadatta_and_kripa",
+   "camera": "Wide to medium, 28mm, orbit",
+   "lens_mm": 28,
+   "camera_move": "orbit",
+   "action": "Uttara, steady now, wheels the car in circling mazes up to Kripa. Arjuna announces his name and blows Devadatta. He cuts Kripa's bows, kills his horses and breaks his car; Kripa leaps down and hurls a mace that Arjuna's arrows turn back; his men carry him away.",
+   "frame": "@kripa RIGHT, grey-bearded, his car breaking apart in a burst of splinters (no wounds); his mace spinning back through the air; @uttara_kumara LEFT at the reins, leaning into the turn.",
+   "motion": [
+    "0-5s: the conch.",
+    "5-10s: bow cut, yoke cut, car falls.",
+    "10-14s: the mace returns; Kripa carried off."
+   ],
+   "sound": "Devadatta conch, wood splintering, horses, the yamaka wheel turn.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero, dialogue, action or sacred shot: 3D rig, Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Virata",
+   "assets": {
+    "built": [
+     "SM_krk_conch",
+     "FX-impact_card",
+     "SM_krk_rank_chariot"
+    ],
+    "planned": [
+     "PLAN-069"
+    ],
+    "freesound": [
+     "FS-78974",
+     "FS-718749"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "4850-4939",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E15-13-04",
+   "scene": "sc13",
+   "dur": 14,
+   "chars": [
+    "@arjuna",
+    "@drona",
+    "@ashvatthama"
+   ],
+   "beat": "action",
+   "shot_type": "action",
+   "panel": "teacher_and_son",
+   "camera": "Medium, 50mm, handheld; then locked",
+   "lens_mm": 50,
+   "camera_move": "handheld",
+   "action": "Arjuna fights Drona only after Drona strikes first; so fast that no gap is seen between taking and loosing; Drona's car is covered with arrows and he is carried off. @ashvatthama charges, cuts the Gandiva's string; Arjuna restrings; Ashvatthama's arrows run out, Arjuna's quivers do not.",
+   "frame": "@drona RIGHT behind a hail of arrows; then @ashvatthama RIGHT, young, fierce, the gem on his forehead, snapping the Gandiva's string; @arjuna LEFT restringing in one motion.",
+   "motion": [
+    "0-7s: Drona engulfed; the Kurus' 'Oh! Alas!'.",
+    "7-14s: the string snaps; restrung; Ashvatthama's empty quiver."
+   ],
+   "sound": "Locust-like arrow storm, then a sharp string snap, then silence and a re-twang.",
+   "dialogue": [],
+   "grade": "S",
+   "route": "3d",
+   "route_note": "Hero, dialogue, action or sacred shot: 3D rig, Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Virata",
+   "assets": {
+    "built": [
+     "FX-arrow_streak",
+     "SM_krk_great_bow"
+    ],
+    "mixamo": [
+     "MX-Pro_Longbow_Pack_zip_standing_aim_recoil"
+    ],
+    "freesound": [
+     "FS-841529",
+     "FS-542559",
+     "FS-764102"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "5097-5123, 5127-5166",
+    "verdict": "dramatised"
+   }
+  },
+  {
+   "id": "E15-13-05",
+   "scene": "sc13",
+   "dur": 18,
+   "chars": [
+    "@arjuna",
+    "@karna"
+   ],
+   "beat": "climax",
+   "shot_type": "hero_closeup",
+   "panel": "karna_again",
+   "camera": "Close-up to wide, 85mm, push-in",
+   "lens_mm": 85,
+   "camera_move": "push-in",
+   "action": "Karna twangs his bow; Arjuna turns from Ashvatthama to him and reproaches him for watching Draupadi shamed. He kills Karna's horses; an arrow pierces the mail; Karna's sight goes dark and he flees north.",
+   "frame": "@arjuna's face, eyes red with anger, turning to frame right; then @karna RIGHT on a car with fallen horses, sagging, his gold armour flashing.",
+   "motion": [
+    "0-6s: Arjuna's look.",
+    "6-18s: the shot (impact frame gold); Karna's car turns away north."
+   ],
+   "sound": "One deep twang; the impact; a hush.",
+   "dialogue": [
+    {
+     "who": "@arjuna",
+     "line": "Thou fled from battle with me, and it is for this that thou livest.",
+     "lang": "hi",
+     "lines": "5214-5215"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "route_note": "Hero, dialogue, action or sacred shot: 3D rig, Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Virata",
+   "assets": {
+    "built": [
+     "CAST-karna",
+     "CAST-arjuna",
+     "FX-impact_card",
+     "FX-sun_fire"
+    ],
+    "freesound": [
+     "FS-542559",
+     "FS-718749"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "5166-5248",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E15-13-06",
+   "scene": "sc13",
+   "dur": 14,
+   "chars": [
+    "@arjuna",
+    "@bhishma"
+   ],
+   "beat": "climax",
+   "shot_type": "action",
+   "panel": "bhishma_leans_on_the_pole",
+   "camera": "Medium wide, 35mm, slow push-in",
+   "lens_mm": 35,
+   "camera_move": "slow push-in",
+   "action": "The grandsire comes at him with celestial weapons while the gods watch from the sky. Laughing, Arjuna cuts Bhishma's bow and strikes him in the breast; Bhishma stands a long time leaning on the pole of his car, and his driver takes him from the field.",
+   "frame": "@bhishma RIGHT, white-bearded, tall, in white with a silver palm banner, his bow cut, leaning on the car's pole; @arjuna LEFT lowering the Gandiva; far above, the faint shapes of celestial cars in a gold sky.",
+   "motion": [
+    "0-7s: two astra glows meet and cancel (white-blue against white).",
+    "7-14s: the bow cut; Bhishma leans; his driver turns the car."
+   ],
+   "sound": "A choir high above; the clash; then the driver's soft call to the horses.",
+   "dialogue": [],
+   "grade": "S",
+   "route": "3d",
+   "route_note": "Hero, dialogue, action or sacred shot: 3D rig, Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Virata",
+   "assets": {
+    "built": [
+     "CAST-bhishma",
+     "SM_krk_bhishma_chariot",
+     "FX-lightning"
+    ],
+    "polyhaven": [
+     "PO-table_mountain_1_puresky"
+    ],
+    "freesound": [
+     "FS-553453",
+     "FS-542559"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "4783-4834, 5550-5562",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E15-14-01",
+   "scene": "sc14",
+   "dur": 13,
+   "chars": [
+    "@duryodhana",
+    "@arjuna"
+   ],
+   "beat": "setup",
+   "shot_type": "action",
+   "panel": "duryodhana_turns_back",
+   "camera": "Medium, 50mm, handheld",
+   "lens_mm": 50,
+   "camera_move": "handheld",
+   "action": "Duryodhana flees; stung by Arjuna's taunts he turns back; Karna, Bhishma, Drona, Kripa and the rest close round him and rain arrows on Arjuna from every side.",
+   "frame": "@duryodhana RIGHT in blue, wheeling his car round; behind him the whole Kuru line converging like ocean surges; @arjuna LEFT alone.",
+   "motion": [
+    "0-6s: the turn.",
+    "6-13s: the ring of cars closes; arrows from all sides."
+   ],
+   "sound": "Drums swell; a wall of bowstrings.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero, dialogue, action or sacred shot: 3D rig, Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Virata",
+   "assets": {
+    "built": [
+     "SM_krk_duryodhana_chariot",
+     "CAST-duryodhana",
+     "SM_krk_rank_chariot"
+    ],
+    "freesound": [
+     "FS-632099",
+     "FS-841529"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "5627-5650",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E15-14-02",
+   "scene": "sc14",
+   "dur": 14,
+   "chars": [
+    "@arjuna"
+   ],
+   "beat": "climax",
+   "shot_type": "sacred",
+   "panel": "sammohana",
+   "camera": "Locked symmetrical frame, 50mm, then slow pull-out",
+   "lens_mm": 50,
+   "camera_move": "slow pull-out",
+   "action": "Arjuna evolves Indra's weapon Sammohana: arrows cover every direction, the Gandiva's twang stupefies their senses; he takes the great conch in both hands and blows. The whole host stands still; bows drop from their hands.",
+   "frame": "@arjuna centred on the car, conch to his lips with both hands; a ring of white-blue light spreading outward through dust; beyond him, rows of warriors frozen mid-motion, bows falling.",
+   "motion": [
+    "0-6s: the twang; the ring of light.",
+    "6-14s: the conch; pull out over the frozen host; bows clatter to the ground."
+   ],
+   "sound": "The conch, then a sustained high tone; a thousand bows falling; then nothing.",
+   "dialogue": [],
+   "grade": "S",
+   "route": "3d",
+   "route_note": "Hero, dialogue, action or sacred shot: 3D rig, Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Virata",
+   "assets": {
+    "built": [
+     "FX-shockwave",
+     "FX-sacred_ring",
+     "SM_krk_conch",
+     "CAST-arjuna"
+    ],
+    "planned": [
+     "PLAN-069"
+    ],
+    "freesound": [
+     "FS-78974",
+     "FS-436421",
+     "FS-841529"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "5650-5664",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E15-14-03",
+   "scene": "sc14",
+   "dur": 12,
+   "chars": [],
+   "beat": "transition",
+   "shot_type": "crowd",
+   "panel": "the_frozen_host",
+   "camera": "Extreme wide, 24mm, slow drift",
+   "lens_mm": 24,
+   "camera_move": "slow drift",
+   "action": "The whole Kuru host stands insensible under a dimmed sky; banners hang still.",
+   "frame": "A vast army frozen on a pale field, bows on the ground at their feet, banners limp, dust hanging in the air; no faces readable; the sky dim gold.",
+   "motion": [
+    "0-6s: drift across the still ranks.",
+    "6-12s: one horse shakes its head; nothing else moves."
+   ],
+   "sound": "A held, ringing silence; a single horse snort.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Crowd wide with no readable faces. Drive from our UE5.8 instanced-crowd render (Kurukshetra kit soldiers, cars, elephants) with depth; only atmosphere and dust are generated.",
+   "matched_ue5_world": "/Game/Unbuilt/L_Virata",
+   "assets": {
+    "built": [
+     "SM_krk_kaurava_soldier",
+     "SM_krk_war_elephant",
+     "SM_krk_rank_chariot"
+    ],
+    "planned": [
+     "PLAN-067"
+    ],
+    "freesound": [
+     "FS-436421",
+     "FS-454598"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "5660-5664",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E15-14-04",
+   "scene": "sc14",
+   "dur": 14,
+   "chars": [
+    "@uttara_kumara",
+    "@arjuna",
+    "@bhishma"
+   ],
+   "beat": "twist",
+   "shot_type": "medium",
+   "panel": "the_clothes",
+   "camera": "Medium, 50mm, tracking",
+   "lens_mm": 50,
+   "camera_move": "track right",
+   "action": "Remembering the princess's dolls, Arjuna sends Uttara among the senseless Kurus: bring the white garments of Drona and Kripa, Karna's yellow ones, the blue of Duryodhana and Ashvatthama; keep Bhishma's horses on your left, for he knows how to counter this weapon. Uttara jumps down, takes the upper cloths and runs back.",
+   "frame": "@uttara_kumara tiptoeing between frozen chariots with an armful of white, yellow and blue upper cloths; in the background @bhishma, awake and watching, the only moving eyes on the field.",
+   "motion": [
+    "0-7s: Arjuna's instruction; Uttara jumps down.",
+    "7-14s: he gathers the cloths; Bhishma's eyes follow him; he runs back."
+   ],
+   "sound": "Uttara's bare feet in dust, fabric rustle, his held breath.",
+   "dialogue": [
+    {
+     "who": "@arjuna",
+     "line": "Bring away the white garments of Drona and Kripa, the yellow of Karna, the blue of the king and Drona's son. Bhishma is not stupefied; keep his steeds on thy left.",
+     "lang": "hi",
+     "lines": "5666-5672"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "route_note": "Hero, dialogue, action or sacred shot: 3D rig, Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Virata",
+   "assets": {
+    "planned": [
+     "PLAN-061"
+    ],
+    "built": [
+     "CAST-bhishma"
+    ],
+    "freesound": [
+     "FS-252802"
+    ],
+    "megascans": [
+     "MS-161442ba"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "5664-5675",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E15-14-05",
+   "scene": "sc14",
+   "dur": 12,
+   "chars": [
+    "@arjuna",
+    "@bhishma",
+    "@duryodhana"
+   ],
+   "beat": "resolution",
+   "shot_type": "medium",
+   "panel": "the_broken_crown",
+   "camera": "Medium wide, 35mm, slow push-in",
+   "lens_mm": 35,
+   "camera_move": "slow push-in",
+   "action": "As the car leaves, Bhishma shoots; Arjuna kills his horses and driver's reins go slack. Duryodhana wakes: how did he escape? Bhishma, smiling: where was your sense when you lay senseless? Go home. Arjuna salutes the elders with arrows, shatters Duryodhana's jewelled crown with one more, blows Devadatta and turns for the city.",
+   "frame": "@arjuna LEFT on the moving car, one arrow loosed; @duryodhana RIGHT, his gem crown splitting in a spray of gold light; @bhishma beside him, smiling faintly.",
+   "motion": [
+    "0-6s: Bhishma's line to Duryodhana.",
+    "6-12s: the salute arrows; the crown shatters; Devadatta."
+   ],
+   "sound": "Devadatta conch; gold crown fragments ringing on stone.",
+   "dialogue": [
+    {
+     "who": "@bhishma",
+     "line": "Where was this sense of thine when thou wert senseless? Go back to the city of the Kurus.",
+     "lang": "hi",
+     "lines": "5690-5698"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero, dialogue, action or sacred shot: 3D rig, Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Virata",
+   "assets": {
+    "built": [
+     "FX-impact_card",
+     "SM_krk_conch",
+     "CAST-bhishma",
+     "CAST-duryodhana"
+    ],
+    "freesound": [
+     "FS-78974",
+     "FS-636437"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "5679-5728",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E15-15-01",
+   "scene": "sc15",
+   "dur": 16,
+   "chars": [
+    "@virata",
+    "@yudhishthira",
+    "@draupadi"
+   ],
+   "beat": "twist",
+   "shot_type": "medium",
+   "panel": "the_dice_strikes_kanka",
+   "camera": "Medium to insert, 50mm, locked off",
+   "lens_mm": 50,
+   "camera_move": "locked off",
+   "action": "Back in the city, @virata boasts that his son has beaten the Kurus. Kanka says: with Brihannala as his ally, why not? Virata strikes him in the face with a die. Yudhishthira catches the blood in his hands before it touches the ground; @draupadi brings a golden vessel of water. He has the doorkeeper keep Brihannala out.",
+   "frame": "@virata RIGHT half-risen, a die just thrown; @yudhishthira as Kanka: plain undyed cotton, hair tied, no gold, golden dice set with lapis lazuli LEFT, one hand cupped under his nose, eyes steady; @draupadi as Sairindhri: long blue-black curly hair in a knotted braid hidden under a fold of a single black, soiled but costly cloth at the right shoulder, no ornaments kneeling with a golden vessel of water; blood shown only as a dark drop in water, never on skin.",
+   "motion": [
+    "0-8s: the boast and the blow (cut on contact, one impact frame).",
+    "8-16s: the cupped hand; the vessel; Yudhishthira's whisper to the warder."
+   ],
+   "sound": "Dice clatter, one impact, a drip into water, a whisper.",
+   "dialogue": [
+    {
+     "who": "@yudhishthira",
+     "line": "With Brihannala as his ally, why should not thy son conquer the foe?",
+     "lang": "hi",
+     "lines": "5946-5951"
+    },
+    {
+     "who": "@yudhishthira",
+     "line": "Let Uttara enter alone. Brihannala must not come in.",
+     "lang": "hi",
+     "lines": "5974-5975"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "route_note": "Hero, dialogue, action or sacred shot: 3D rig, Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Virata",
+   "assets": {
+    "planned": [
+     "PLAN-045"
+    ],
+    "built": [
+     "UE-Fab_Lotus_Golden_Urli",
+     "FX-impact_card"
+    ],
+    "freesound": [
+     "FS-752798",
+     "FS-738777"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "5942-5979, 6008-6013",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E15-15-02",
+   "scene": "sc15",
+   "dur": 14,
+   "chars": [
+    "@uttara_kumara",
+    "@virata",
+    "@arjuna"
+   ],
+   "beat": "reaction",
+   "shot_type": "two_shot",
+   "panel": "a_celestial_youth",
+   "camera": "Two-shot, 50mm, locked off",
+   "lens_mm": 50,
+   "camera_move": "locked off",
+   "action": "@uttara_kumara will not take the credit: a celestial youth routed them and vanished; he will show himself tomorrow or the day after. Brihannala, standing silent, gives the Kurus' fine cloths to the princess.",
+   "frame": "@uttara_kumara before @virata, head bowed; behind them, @arjuna as Brihannala (variant needs sai's sheet): very tall and broad-shouldered, darkish skin, his long abundant hair in a single braid down the back, large ear-rings, conch-shell bracelets overlaid with gold, pure red garments worn in the women's fashion, the same locked face handing an armful of white, yellow and blue cloths to the princess off-frame.",
+   "motion": [
+    "0-8s: Uttara's line; Virata baffled.",
+    "8-14s: the cloths change hands."
+   ],
+   "sound": "Court murmur; a girl's delighted gasp.",
+   "dialogue": [
+    {
+     "who": "@uttara_kumara",
+     "line": "The son of a deity disappeared there and then. He will show himself tomorrow or the day after.",
+     "lang": "hi",
+     "lines": "6082-6084"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero, dialogue, action or sacred shot: 3D rig, Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Virata",
+   "assets": {
+    "built": [
+     "HST-throne_hall"
+    ],
+    "freesound": [
+     "FS-766658",
+     "FS-678668"
+    ],
+    "mixamo": [
+     "MX-Talking_fbx_Talking"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "6042-6094",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E15-15-03",
+   "scene": "sc15",
+   "dur": 18,
+   "chars": [
+    "@yudhishthira",
+    "@bhima",
+    "@arjuna",
+    "@nakula",
+    "@sahadeva",
+    "@virata"
+   ],
+   "beat": "reveal",
+   "shot_type": "wide",
+   "panel": "five_on_the_thrones",
+   "camera": "Wide, 28mm, locked symmetrical frame, then push-in",
+   "lens_mm": 28,
+   "camera_move": "slow push-in",
+   "action": "On the third day the five brothers, bathed and in white robes and ornaments, enter the council hall and sit on the thrones reserved for kings, shining like fires on the altar. Virata, angry, asks how a dice-player sits on a royal seat. Arjuna, jesting, tells him who is who.",
+   "frame": "Virata's hall from the far end: five thrones LEFT, the five Pandavas in white silk and gold, Arjuna no longer braided but crowned; @virata entering RIGHT, frozen mid-step; courtiers dropping to their knees.",
+   "motion": [
+    "0-8s: hold the symmetrical frame; light rises on the five.",
+    "8-18s: Virata's anger, then Arjuna's answer; push in on Virata's face."
+   ],
+   "sound": "Silence, then a single conch; Virata's voice.",
+   "dialogue": [
+    {
+     "who": "@virata",
+     "line": "A player at dice thou wert employed by me. How canst thou occupy the royal seat?",
+     "lang": "hi",
+     "lines": "6113-6115"
+    },
+    {
+     "who": "@arjuna",
+     "line": "This person, O king, deserveth to share the seat of Indra himself. Vallava is Bhima; the Sairindhri is Drupada's daughter; I am Arjuna.",
+     "lang": "hi",
+     "lines": "6119-6121, 6182-6198"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "route_note": "Hero, dialogue, action or sacred shot: 3D rig, Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Virata",
+   "assets": {
+    "built": [
+     "HST-throne_hall",
+     "CAST-yudhishthira",
+     "CAST-bhima",
+     "CAST-nakula",
+     "CAST-sahadeva"
+    ],
+    "sketchfab": [
+     "SK-7c37befafb"
+    ],
+    "freesound": [
+     "FS-78974"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "6100-6123, 6172-6200",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E15-15-04",
+   "scene": "sc15",
+   "dur": 14,
+   "chars": [
+    "@virata",
+    "@arjuna",
+    "@uttara"
+   ],
+   "beat": "twist",
+   "shot_type": "two_shot",
+   "panel": "daughter_in_law",
+   "camera": "Two-shot, 50mm, locked off",
+   "lens_mm": 50,
+   "camera_move": "locked off",
+   "action": "Virata offers his daughter to Arjuna. Arjuna refuses: she trusted him as a father for a year in the inner rooms; he takes her as his daughter-in-law, for his son Abhimanyu, to prove her purity.",
+   "frame": "@virata RIGHT offering with open hands; @arjuna LEFT, crowned now, one hand on his heart; @uttara far behind between them, listening, eyes down.",
+   "motion": [
+    "0-7s: the offer.",
+    "7-14s: the answer; Uttara lifts her eyes."
+   ],
+   "sound": "Quiet hall; a bansuri phrase.",
+   "dialogue": [
+    {
+     "who": "@arjuna",
+     "line": "She trusted me as a father. I accept thy daughter Uttara as my daughter-in-law, for my son Abhimanyu.",
+     "lang": "hi",
+     "lines": "6296-6314"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "route_note": "Hero, dialogue, action or sacred shot: 3D rig, Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Virata",
+   "assets": {
+    "built": [
+     "HST-throne_hall",
+     "CAST-arjuna"
+    ],
+    "freesound": [
+     "FS-711031"
+    ],
+    "mixamo": [
+     "MX-Talking_fbx_Talking"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "6291-6321",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E15-15-05",
+   "scene": "sc15",
+   "dur": 18,
+   "chars": [
+    "@abhimanyu",
+    "@uttara",
+    "@arjuna",
+    "@krishna",
+    "@yudhishthira",
+    "@virata",
+    "@sudeshna",
+    "@draupadi"
+   ],
+   "beat": "resolution",
+   "shot_type": "wide",
+   "panel": "wedding_at_upaplavya",
+   "camera": "Wide, 28mm, slow crane up and out",
+   "lens_mm": 28,
+   "camera_move": "crane up",
+   "action": "At Upaplavya, with Krishna before him, Arjuna has the marriage of @abhimanyu and @uttara performed; Sudeshna and the Matsya matrons lead the princess in; Draupadi foremost among them. Butter is poured on the fire. The armies of the allies gather beyond the walls: the war is coming.",
+   "frame": "A pavilion around a sacred fire: @abhimanyu LEFT and @uttara RIGHT, joined at the fire; @krishna (blue, garlanded) and @arjuna behind the groom; @yudhishthira and @virata behind the bride; @sudeshna and @draupadi among the women. Crane up and out past the torana to camps and banners on the plain at dusk.",
+   "motion": [
+    "0-9s: the fire, the joined hands, ghee poured.",
+    "9-18s: crane out over the walls to the gathering armies; a conch at the end."
+   ],
+   "sound": "Conchs, cymbals, drums and bards; then the wind over the camps and one far conch.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero, dialogue, action or sacred shot: 3D rig, Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Virata",
+   "assets": {
+    "built": [
+     "CAST-krishna",
+     "CAST-arjuna",
+     "SM_krk_war_tent"
+    ],
+    "freesound": [
+     "FS-78974",
+     "FS-271626",
+     "FS-209546"
+    ],
+    "india_pack": [
+     "havan_kund",
+     "torana",
+     "deepam"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "6324-6396",
+    "verdict": "canon"
+   }
+  }
+ ]
+}

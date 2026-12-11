@@ -1,0 +1,24 @@
+{
+  "title": "Gandiva, Arjuna's bow",
+  "pivot": "grip centre; limbs along Z, string on +Y (archer side)",
+  "height_m": 2.08,
+  "use": "hand prop: attach to the left-hand socket",
+  "textures": {
+    "BC": "T_KRK_Gandiva_BC.png",
+    "ORM": "T_KRK_Gandiva_ORM.png",
+    "N": "T_KRK_Gandiva_N.png"
+  },
+  "texture_size": 2048,
+  "name": "KRK_Gandiva",
+  "fbx": "SM_KRK_Gandiva.fbx",
+  "size_m": [
+    0.068,
+    0.262,
+    2.128
+  ],
+  "tris": 5624,
+  "collision": [
+    "UCX_SM_KRK_Gandiva_00"
+  ],
+  "material": "M_KRK_Gandiva"
+}

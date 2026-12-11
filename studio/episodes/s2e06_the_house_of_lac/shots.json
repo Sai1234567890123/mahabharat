@@ -1,0 +1,3559 @@
+{
+ "episode": "s2e06_the_house_of_lac",
+ "season": 2,
+ "ep": 6,
+ "title": "The House of Lac",
+ "runtime_s": 1200,
+ "aspect": "16:9 with 9:16 safe centre band",
+ "source": "Ganguli, Adi Parva (mahabharat-research/source/B01-adi.txt) lines 16895-18814 (B01C143-B01C166)",
+ "location": "Hastinapura court at night, the pleasure town of Varanavata with its glossy red lac palace beside the arsenal wall, a low earth tunnel, the night Ganga, the deep sal and banyan forest of the Rakshasa Hidimba, and the Brahmana town of Ekachakra. Strictly Vedic-era material culture: timber, thatch, lime plaster, clay lamps, ox carts, bark cloth; no stirrups, no metal machinery, no paper, no text in frame.",
+ "route_status": "proposed 2026-12-11 by Claude; sai approves (Decision A: AI only for establishing_wide, crowd, sky, water)",
+ "acts": [
+  {
+   "name": "I. The plot",
+   "from": "sc01",
+   "to": "sc03"
+  },
+  {
+   "name": "II. The house of lac",
+   "from": "sc04",
+   "to": "sc08"
+  },
+  {
+   "name": "III. The river and the ashes",
+   "from": "sc09",
+   "to": "sc10"
+  },
+  {
+   "name": "IV. The Rakshasa forest",
+   "from": "sc11",
+   "to": "sc13"
+  },
+  {
+   "name": "V. Ekachakra",
+   "from": "sc14",
+   "to": "sc15"
+  }
+ ],
+ "scenes": [
+  {
+   "id": "sc01",
+   "title": "The Plot",
+   "dur_s": 80,
+   "lines": "16895-17099",
+   "verdict": "dramatised",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "world_code": "HST",
+   "location": "Hastinapura palace at night: a lamp-lit inner chamber and the blind king's hall",
+   "screen_direction": "Duryodhana, Karna, Shakuni and Duhshasana RIGHT facing left; Dhritarashtra LEFT facing right on his seat"
+  },
+  {
+   "id": "sc02",
+   "title": "Purochana's Commission",
+   "dur_s": 70,
+   "lines": "17126-17173",
+   "verdict": "canon",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "world_code": "HST",
+   "location": "A private colonnade of Duryodhana's palace, before dawn",
+   "screen_direction": "Duryodhana RIGHT facing left; Purochana LEFT facing right"
+  },
+  {
+   "id": "sc03",
+   "title": "The Farewell and the Coded Warning",
+   "dur_s": 90,
+   "lines": "17103-17275",
+   "verdict": "canon",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "world_code": "HST",
+   "location": "The south gate of Hastinapura and the road beyond it",
+   "screen_direction": "Pandavas and Kunti LEFT facing right (toward Varanavata); Vidura RIGHT facing left in the warning two-shot"
+  },
+  {
+   "id": "sc04",
+   "title": "The Blessed Home",
+   "dur_s": 80,
+   "lines": "17273-17361",
+   "verdict": "canon",
+   "matched_ue5_world": "/Game/Unbuilt/L_Varanavata",
+   "world_code": "VNV",
+   "location": "Varanavata town in festival, then the new lac palace beside the arsenal",
+   "screen_direction": "Pandavas LEFT facing right; Purochana RIGHT facing left"
+  },
+  {
+   "id": "sc05",
+   "title": "The Miner",
+   "dur_s": 70,
+   "lines": "17373-17410",
+   "verdict": "canon",
+   "matched_ue5_world": "/Game/Unbuilt/L_Varanavata",
+   "world_code": "VNV",
+   "location": "The lac palace's central chamber at night, and the tunnel under it",
+   "screen_direction": "Pandavas LEFT facing right; the miner RIGHT facing left"
+  },
+  {
+   "id": "sc06",
+   "title": "The Feast",
+   "dur_s": 70,
+   "lines": "17422-17442",
+   "verdict": "canon",
+   "matched_ue5_world": "/Game/Unbuilt/L_Varanavata",
+   "world_code": "VNV",
+   "location": "The lac palace across a year, then its hall on the night of Kunti's almsgiving",
+   "screen_direction": "Pandavas LEFT facing right; Purochana RIGHT facing left"
+  },
+  {
+   "id": "sc07",
+   "title": "The Fire",
+   "dur_s": 90,
+   "lines": "17442-17450",
+   "verdict": "canon",
+   "matched_ue5_world": "/Game/Unbuilt/L_Varanavata",
+   "world_code": "VNV",
+   "location": "The lac palace at night in a violent wind",
+   "screen_direction": "Bhima moves LEFT to RIGHT through the house setting fires; the family exits LEFT into the tunnel"
+  },
+  {
+   "id": "sc08",
+   "title": "Through the Tunnel",
+   "dur_s": 80,
+   "lines": "17449-17473",
+   "verdict": "canon",
+   "matched_ue5_world": "/Game/Unbuilt/L_Varanavata",
+   "world_code": "VNV",
+   "location": "The earth tunnel, the burning town, then the forest edge",
+   "screen_direction": "Family moves LEFT to RIGHT (away from Varanavata); townspeople RIGHT facing left toward the fire"
+  },
+  {
+   "id": "sc09",
+   "title": "The Boat on the Ganga",
+   "dur_s": 70,
+   "lines": "17485-17527",
+   "verdict": "canon",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "world_code": "GNG",
+   "location": "The Ganga bank and the river at night",
+   "screen_direction": "Pandavas LEFT facing right; Vidura's boatman RIGHT facing left"
+  },
+  {
+   "id": "sc10",
+   "title": "Ashes and Mourning",
+   "dur_s": 70,
+   "lines": "17539-17586",
+   "verdict": "canon",
+   "matched_ue5_world": "/Game/Unbuilt/L_Varanavata",
+   "world_code": "VNV",
+   "location": "The burnt site at Varanavata at dawn, then the river steps at Hastinapura",
+   "screen_direction": "Townspeople RIGHT facing left toward the ashes; Dhritarashtra LEFT facing right at the river"
+  },
+  {
+   "id": "sc11",
+   "title": "Bhima's Vigil",
+   "dur_s": 70,
+   "lines": "17595-17717",
+   "verdict": "canon",
+   "matched_ue5_world": "/Game/Unbuilt/L_Varanavata",
+   "world_code": "VNV",
+   "location": "The deep forest south of the Ganga, a banyan, a lake",
+   "screen_direction": "Bhima RIGHT of frame watching LEFT over the sleepers"
+  },
+  {
+   "id": "sc12",
+   "title": "Hidimba",
+   "dur_s": 100,
+   "lines": "17729-18030",
+   "verdict": "canon",
+   "matched_ue5_world": "/Game/Unbuilt/L_Varanavata",
+   "world_code": "VNV",
+   "location": "The sal and banyan forest of the Rakshasa Hidimba, from night to red dawn",
+   "screen_direction": "Bhima LEFT facing right; Hidimba RIGHT facing left; Hidimbi crosses from RIGHT to LEFT to stand by Bhima"
+  },
+  {
+   "id": "sc13",
+   "title": "Hidimbi and Ghatotkacha",
+   "dur_s": 85,
+   "lines": "18048-18152",
+   "verdict": "canon",
+   "matched_ue5_world": "/Game/Unbuilt/L_Varanavata",
+   "world_code": "VNV",
+   "location": "The forest glade at morning; the sky over the mountains; a hilltop at birth",
+   "screen_direction": "Bhima LEFT facing right; Hidimbi RIGHT facing left; Kunti and Yudhishthira centre"
+  },
+  {
+   "id": "sc14",
+   "title": "Ekachakra",
+   "dur_s": 85,
+   "lines": "18165-18702",
+   "verdict": "dramatised",
+   "matched_ue5_world": "/Game/Unbuilt/L_Varanavata",
+   "world_code": "VNV",
+   "location": "The Brahmana town of Ekachakra: mud-and-thatch houses, the host Brahmana's courtyard",
+   "screen_direction": "Kunti and Pandavas LEFT facing right; the Brahmana family RIGHT facing left"
+  },
+  {
+   "id": "sc15",
+   "title": "Bhima and Vaka",
+   "dur_s": 90,
+   "lines": "18706-18811",
+   "verdict": "canon",
+   "matched_ue5_world": "/Game/Unbuilt/L_Varanavata",
+   "world_code": "VNV",
+   "location": "Vaka's forest outside Ekachakra at dawn; the town gate next morning",
+   "screen_direction": "Bhima LEFT facing right; Vaka RIGHT facing left"
+  }
+ ],
+ "shots": [
+  {
+   "id": "E06-01-01",
+   "scene": "sc01",
+   "dur": 14,
+   "chars": [],
+   "beat": "hook",
+   "shot_type": "establishing_wide",
+   "panel": "hastinapura_night",
+   "camera": "Extreme wide, 24mm, slow push-in toward one lit window",
+   "lens_mm": 24,
+   "camera_move": "slow push-in",
+   "action": "Hastinapura sleeps; one window high in the palace still burns.",
+   "frame": "White-marble Hastinapura stacked on terraces under a deep blue night, river haze below, every window dark except one warm amber window on the upper storey. No figures readable.",
+   "motion": [
+    "0-8s: slow push-in across the terraces; lamp smoke drifts.",
+    "8-14s: the lit window fills the centre 9:16 band; a shadow crosses it."
+   ],
+   "sound": "Night wind, far jackals, a low bowed drone enters.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Drive from our Blender/Unreal layout render of L_Hastinapur (white-marble re-skin) (depth pass + locked first frame); the lit window and the shadow crossing it stay 3D and are composited on top (Decision A).",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "assets": {
+    "built": [
+     "HST-palace"
+    ],
+    "planned": [
+     "PLAN-036"
+    ],
+    "freesound": [
+     "FS-593126",
+     "FS-266414"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "16902-16904",
+    "verdict": "dramatised"
+   }
+  },
+  {
+   "id": "E06-01-02",
+   "scene": "sc01",
+   "dur": 18,
+   "chars": [
+    "@duryodhana",
+    "@karna",
+    "@shakuni",
+    "@duhshasana"
+   ],
+   "beat": "setup",
+   "shot_type": "medium",
+   "panel": "four_conspirators",
+   "camera": "Medium, 50mm, slow arc right to left",
+   "lens_mm": 50,
+   "camera_move": "slow arc",
+   "action": "Duryodhana, Karna, Shakuni and Duhshasana bend together over one clay lamp and agree on a plan.",
+   "frame": "A low inner chamber, carved timber pillars, one clay deepam on the floor. Four young men sit close: Duryodhana centre in Kaurava red, Karna beside him in gold, Shakuni older and thin, Duhshasana leaning in. Their faces lit from below.",
+   "motion": [
+    "0-8s: the camera arcs slowly around the four heads.",
+    "8-18s: Duryodhana looks up out of the circle, decided."
+   ],
+   "sound": "Lamp flame flutter, low voices under the drone.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero on screen or hero action: 3D rig, Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "assets": {
+    "planned": [
+     "PLAN-062"
+    ],
+    "freesound": [
+     "FS-680476",
+     "FS-473854"
+    ],
+    "mixamo": [
+     "MX-Sitting_Talking_fbx_Sitting_Talking"
+    ],
+    "india_pack": [
+     "deepam",
+     "sandstone_pillar"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "16902-16904, 17015-17016",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E06-01-03",
+   "scene": "sc01",
+   "dur": 18,
+   "chars": [
+    "@duryodhana",
+    "@dhritarashtra"
+   ],
+   "beat": "setup",
+   "shot_type": "two_shot",
+   "panel": "son_and_blind_father",
+   "camera": "Two-shot, 50mm, locked off, profile",
+   "lens_mm": 50,
+   "camera_move": "locked off",
+   "action": "Duryodhana kneels before his blind father and asks him to send the Pandavas to Varanavata.",
+   "frame": "The king's private hall. LEFT: Dhritarashtra on a carved seat, eyes clouded, facing right. RIGHT: Duryodhana kneeling, facing left, one hand on the seat's arm. Lamp niches behind.",
+   "motion": [
+    "0-9s: Duryodhana speaks, leaning closer.",
+    "9-18s: Dhritarashtra turns his face away; his fingers tighten."
+   ],
+   "sound": "Room tone, lamp flutter, low drone.",
+   "dialogue": [
+    {
+     "who": "@duryodhana",
+     "line": "Send, O father, by some clever contrivance, the Pandavas to the town of Varanavata.",
+     "lang": "hi",
+     "lines": "17017-17019"
+    },
+    {
+     "who": "@dhritarashtra",
+     "line": "Pandu gave everything unto me, even the kingdom.",
+     "lang": "hi",
+     "lines": "17022-17023"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero on screen or hero action: 3D rig, Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "assets": {
+    "built": [
+     "HST-throne_hall"
+    ],
+    "planned": [
+     "PLAN-062"
+    ],
+    "megascans": [
+     "MS-6b7559aa"
+    ],
+    "freesound": [
+     "FS-473854"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "17017-17023",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E06-01-04",
+   "scene": "sc01",
+   "dur": 14,
+   "chars": [
+    "@dhritarashtra"
+   ],
+   "beat": "reaction",
+   "shot_type": "hero_closeup",
+   "panel": "blind_king_wavers",
+   "camera": "Close-up, 85mm, very slow push-in",
+   "lens_mm": 85,
+   "camera_move": "slow push-in",
+   "action": "The blind king wavers between love of his son and fear of the people.",
+   "frame": "Dhritarashtra in close-up, warm lamp key from the right, cool shadow left, clouded eyes looking at nothing, a heavy gold crown, beard streaked grey.",
+   "motion": [
+    "0-14s: slow push-in; his lips move, then press shut."
+   ],
+   "sound": "Drone thins to a single note.",
+   "dialogue": [
+    {
+     "who": "@dhritarashtra",
+     "line": "How can we by force exile him from his ancestral kingdom?",
+     "lang": "hi",
+     "lines": "17026-17027"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero on screen or hero action: 3D rig, Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "assets": {
+    "planned": [
+     "PLAN-062"
+    ],
+    "freesound": [
+     "FS-266414"
+    ],
+    "mixamo": [
+     "MX-Gestures_Pack_Basic_zip_thoughtful_head_"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "17026-17030",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E06-01-05",
+   "scene": "sc01",
+   "dur": 16,
+   "chars": [
+    "@dhritarashtra",
+    "@yudhishthira"
+   ],
+   "beat": "twist",
+   "shot_type": "medium",
+   "panel": "festival_invitation",
+   "camera": "Medium wide, 35mm, slow dolly in",
+   "lens_mm": 35,
+   "camera_move": "slow dolly in",
+   "action": "In open court the king invites the Pandavas to the festival of Pasupati at Varanavata, and Yudhishthira, seeing through it, says 'So be it'.",
+   "frame": "Daylight court of white marble. LEFT: Dhritarashtra on the throne. RIGHT, below the steps: Yudhishthira with joined palms, his brothers soft behind him. Courtiers at the edges kept out of the close frame.",
+   "motion": [
+    "0-8s: the king speaks warmly to the hall.",
+    "8-16s: dolly in on Yudhishthira; a beat of understanding; he bows."
+   ],
+   "sound": "Court murmur, a temple bell far off.",
+   "dialogue": [
+    {
+     "who": "@dhritarashtra",
+     "line": "If ye desire to witness that festival, go to Varanavata, and return ye to Hastinapura again.",
+     "lang": "hi",
+     "lines": "17094-17099"
+    },
+    {
+     "who": "@yudhishthira",
+     "line": "So be it.",
+     "lang": "hi",
+     "lines": "17105"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero on screen or hero action: 3D rig, Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "assets": {
+    "built": [
+     "HST-throne_hall"
+    ],
+    "planned": [
+     "PLAN-062"
+    ],
+    "freesound": [
+     "FS-271626"
+    ],
+    "mixamo": [
+     "MX-Quick_Formal_Bow_fbx_Quick_Formal_Bow"
+    ],
+    "india_pack": [
+     "sabha_throne"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "17084-17105",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E06-02-01",
+   "scene": "sc02",
+   "dur": 18,
+   "chars": [
+    "@duryodhana",
+    "@purochana"
+   ],
+   "beat": "setup",
+   "shot_type": "two_shot",
+   "panel": "right_hand",
+   "camera": "Two-shot, 50mm, slow push-in",
+   "lens_mm": 50,
+   "camera_move": "slow push-in",
+   "action": "Duryodhana takes his counsellor Purochana by the right hand, in private.",
+   "frame": "A dark colonnade before dawn, one lamp pillar. RIGHT: Duryodhana gripping Purochana's right hand in both of his. LEFT: Purochana, a lean courtier in a plain dark uttariya, head bowed, eyes sharp.",
+   "motion": [
+    "0-10s: push-in to the joined hands and the two faces.",
+    "10-18s: Purochana's eyes lift to meet Duryodhana's."
+   ],
+   "sound": "Pre-dawn birds, the lamp's hiss, drone low.",
+   "dialogue": [
+    {
+     "who": "@duryodhana",
+     "line": "This world, so full of wealth, is mine. But it is thine equally with me.",
+     "lang": "hi",
+     "lines": "17131-17133"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero on screen or hero action: 3D rig, Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "assets": {
+    "built": [
+     "HST-lamp_pillar"
+    ],
+    "planned": [
+     "PLAN-036"
+    ],
+    "freesound": [
+     "FS-680476",
+     "FS-473854"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "17129-17136",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E06-02-02",
+   "scene": "sc02",
+   "dur": 18,
+   "chars": [],
+   "beat": "setup",
+   "shot_type": "insert",
+   "panel": "lac_recipe_card",
+   "camera": "Insert, 65mm, slow lateral slide",
+   "lens_mm": 65,
+   "camera_move": "lateral slide",
+   "action": "As Duryodhana lists the materials, a painted card shows the recipe for a house that will burn: hemp, resin, ghee, fat and lac in the plaster.",
+   "frame": "Painted card in the series style, warm red and ochre: bundles of hemp, a resin lump, clay pots of ghee and oil, a trough of glossy red lac being worked into earth plaster over timber and straw. No hands, no text.",
+   "motion": [
+    "0-18s: the camera slides across the card left to right; each material glows briefly as it is named."
+   ],
+   "sound": "VO over a dry, ticking drum.",
+   "dialogue": [
+    {
+     "who": "@duryodhana",
+     "line": "Mixing a little earth with clarified butter and oil and fat and a large quantity of lac, make thou a plaster for lining the walls.",
+     "lang": "hi",
+     "lines": "17148-17150"
+    }
+   ],
+   "grade": "B",
+   "route": "3d",
+   "route_note": "Set or prop shot kept 3D for continuity with the hero set (Decision A).",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "assets": {
+    "planned": [
+     "PLAN-088"
+    ],
+    "megascans": [
+     "MS-7bee0a25",
+     "MS-6b7559aa"
+    ],
+    "ambientcg": [
+     "AM-Plaster002"
+    ],
+    "freesound": [
+     "FS-241249"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "17146-17155",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E06-02-03",
+   "scene": "sc02",
+   "dur": 18,
+   "chars": [
+    "@duryodhana"
+   ],
+   "beat": "twist",
+   "shot_type": "hero_closeup",
+   "panel": "outer_door",
+   "camera": "Close-up, 85mm, locked off",
+   "lens_mm": 85,
+   "camera_move": "locked off",
+   "action": "Duryodhana gives the last order: burn it from the outer door, and let it look like an accident.",
+   "frame": "Duryodhana in close-up, half his face in lamp gold, half in blue pre-dawn shadow, Kaurava red cloth at the shoulder, a fine gold earring. Calm, almost gentle.",
+   "motion": [
+    "0-12s: he speaks quietly, eyes steady on Purochana off-screen left.",
+    "12-18s: a small smile; the lamp gutters."
+   ],
+   "sound": "Silence under the voice; the lamp gutters.",
+   "dialogue": [
+    {
+     "who": "@duryodhana",
+     "line": "Set fire to that mansion beginning at the outer door. The people will say they were burnt in an accidental fire.",
+     "lang": "hi",
+     "lines": "17160-17164"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "route_note": "Hero on screen or hero action: 3D rig, Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "assets": {
+    "planned": [
+     "PLAN-036"
+    ],
+    "freesound": [
+     "FS-680476",
+     "FS-266414"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "17160-17164",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E06-02-04",
+   "scene": "sc02",
+   "dur": 16,
+   "chars": [
+    "@purochana"
+   ],
+   "beat": "transition",
+   "shot_type": "establishing_wide",
+   "panel": "mule_car_road",
+   "camera": "Extreme wide, 24mm, slow pan left to right",
+   "lens_mm": 24,
+   "camera_move": "slow pan",
+   "action": "Purochana leaves at dawn for Varanavata in a car drawn by fleet mules.",
+   "frame": "Dawn plain outside Hastinapura, white walls far behind, a straight dust road. A small two-wheeled car drawn by two mules runs right, one rider. Figures 4 percent of frame height.",
+   "motion": [
+    "0-16s: the car crosses the frame trailing dust; the sun clears the horizon."
+   ],
+   "sound": "Mule hooves on dirt, wheel creak, morning birds.",
+   "dialogue": [],
+   "grade": "C",
+   "route": "ai",
+   "route_note": "Drive from our Blender/Unreal layout render of the Hastinapura plain (L_Hastinapur outer ring) (depth pass + locked first frame); the mule car and Purochana stay 3D and are composited on top (Decision A).",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "assets": {
+    "built": [
+     "HST-wall_section"
+    ],
+    "megascans": [
+     "MS-229dfc91"
+    ],
+    "freesound": [
+     "FS-437078",
+     "FS-686832"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "17168-17171",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E06-03-01",
+   "scene": "sc03",
+   "dur": 16,
+   "chars": [],
+   "beat": "setup",
+   "shot_type": "crowd",
+   "panel": "citizens_follow",
+   "camera": "Wide, 28mm, slow crane down",
+   "lens_mm": 28,
+   "camera_move": "crane down",
+   "action": "Citizens and country people follow the departing Pandavas out of the city, lamenting the injustice.",
+   "frame": "The south gate of Hastinapura in morning light, a stream of citizens in white and ochre cotton spilling onto the road behind three chariots. Crowd figures small, no faces readable.",
+   "motion": [
+    "0-16s: crane down from the gate arch to the road as the crowd flows right."
+   ],
+   "sound": "Crowd lament, chariot wheels, horses.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Drive from our Blender/Unreal layout render of the Hastinapura south gate (depth pass + locked first frame); the three chariots and the Pandavas stay 3D and are composited on top (Decision A).",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "assets": {
+    "built": [
+     "HST-gate_arch"
+    ],
+    "planned": [
+     "PLAN-025"
+    ],
+    "freesound": [
+     "FS-725706",
+     "FS-480042"
+    ],
+    "india_pack": [
+     "torana"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "17190-17209",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E06-03-02",
+   "scene": "sc03",
+   "dur": 18,
+   "chars": [
+    "@kunti",
+    "@yudhishthira",
+    "@bhima",
+    "@arjuna",
+    "@nakula",
+    "@sahadeva",
+    "@bhishma",
+    "@dhritarashtra",
+    "@drona",
+    "@kripa",
+    "@vidura"
+   ],
+   "beat": "setup",
+   "shot_type": "medium",
+   "panel": "touching_feet",
+   "camera": "Medium, 40mm, slow track right",
+   "lens_mm": 40,
+   "camera_move": "slow track",
+   "action": "The Pandavas touch the feet of Bhishma, Dhritarashtra, Drona, Kripa and Vidura before they mount their cars.",
+   "frame": "Gate courtyard. RIGHT: the elders in a line, Bhishma tall in white, the blind king, Drona and Kripa, Vidura last. LEFT: the five brothers bending one after another, Kunti behind them.",
+   "motion": [
+    "0-18s: track along the line as each brother bends and rises."
+   ],
+   "sound": "Bells on the horses, soft murmur.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero on screen or hero action: 3D rig, Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "assets": {
+    "built": [
+     "HST-gate_arch"
+    ],
+    "planned": [
+     "PLAN-036"
+    ],
+    "mixamo": [
+     "MX-Quick_Formal_Bow_fbx_Quick_Formal_Bow"
+    ],
+    "freesound": [
+     "FS-127350"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "17182-17191",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E06-03-03",
+   "scene": "sc03",
+   "dur": 16,
+   "chars": [
+    "@yudhishthira"
+   ],
+   "beat": "reaction",
+   "shot_type": "medium",
+   "panel": "go_home",
+   "camera": "Medium, 50mm, slow push-in",
+   "lens_mm": 50,
+   "camera_move": "slow push-in",
+   "action": "Yudhishthira turns back to the weeping citizens and sends them home.",
+   "frame": "Yudhishthira on the road, facing right toward the crowd off-screen, palms open, plain white uttariya, simple gold band in his hair. Dust in the low sun behind him.",
+   "motion": [
+    "0-16s: push-in as he speaks; at the end he joins his palms."
+   ],
+   "sound": "Crowd quiets under his voice.",
+   "dialogue": [
+    {
+     "who": "@yudhishthira",
+     "line": "The king is our father. Making us happy by your blessings, return ye to your abodes.",
+     "lang": "hi",
+     "lines": "17215-17220"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero on screen or hero action: 3D rig, Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "assets": {
+    "megascans": [
+     "MS-229dfc91"
+    ],
+    "freesound": [
+     "FS-725706"
+    ],
+    "mixamo": [
+     "MX-Gestures_Pack_Basic_zip_acknowledging"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "17213-17222",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E06-03-04",
+   "scene": "sc03",
+   "dur": 24,
+   "chars": [
+    "@vidura",
+    "@yudhishthira"
+   ],
+   "beat": "twist",
+   "shot_type": "two_shot",
+   "panel": "mlechchha_riddle",
+   "camera": "Two-shot, 85mm, locked off, shallow focus",
+   "lens_mm": 85,
+   "camera_move": "locked off",
+   "action": "Vidura speaks to Yudhishthira in the Mlechchha tongue so that no one else understands: a weapon not made of steel, a hole in the deep woods, the way of the jackal.",
+   "frame": "Close two-shot on the road. RIGHT: Vidura, lean and grey, plain cream cloth, facing left, speaking low. LEFT: Yudhishthira facing right, listening very still. Background crowd and chariots fully out of focus.",
+   "motion": [
+    "0-16s: Vidura speaks, barely moving his lips; nobody behind reacts.",
+    "16-24s: Yudhishthira answers with three words and a small nod."
+   ],
+   "sound": "All ambience drops away; only the two voices and the drone.",
+   "dialogue": [
+    {
+     "who": "@vidura",
+     "line": "Neither the consumer of straw and wood nor the drier of the dew burneth the inmates of a hole in the deep woods.",
+     "lang": "hi",
+     "lines": "17237-17239"
+    },
+    {
+     "who": "@vidura",
+     "line": "He that taketh a weapon not made of steel can escape from fire by making his abode like that of a jackal.",
+     "lang": "hi",
+     "lines": "17241-17244"
+    },
+    {
+     "who": "@yudhishthira",
+     "line": "I have understood thee.",
+     "lang": "hi",
+     "lines": "17252"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "route_note": "Hero on screen or hero action: 3D rig, Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "assets": {
+    "planned": [
+     "PLAN-036"
+    ],
+    "freesound": [
+     "FS-266414"
+    ],
+    "mixamo": [
+     "MX-Gestures_Pack_Basic_zip_head_nod_yes"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "17226-17252",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E06-03-05",
+   "scene": "sc03",
+   "dur": 16,
+   "chars": [
+    "@kunti",
+    "@yudhishthira"
+   ],
+   "beat": "resolution",
+   "shot_type": "two_shot",
+   "panel": "kunti_asks",
+   "camera": "Two-shot, 50mm, travelling with the chariot",
+   "lens_mm": 50,
+   "camera_move": "tracking",
+   "action": "In the moving car Kunti asks what was said, and Yudhishthira tells her the house will be built to burn.",
+   "frame": "Inside a moving chariot. LEFT: Kunti, a widow in white, watchful. RIGHT: Yudhishthira beside her, low voice. Fields slide past behind them.",
+   "motion": [
+    "0-8s: Kunti asks.",
+    "8-16s: Yudhishthira answers; Kunti's hand closes on the rail."
+   ],
+   "sound": "Wheel rumble, wind, horses.",
+   "dialogue": [
+    {
+     "who": "@kunti",
+     "line": "The words that Kshattri said unto thee we have not understood.",
+     "lang": "hi",
+     "lines": "17256-17259"
+    },
+    {
+     "who": "@yudhishthira",
+     "line": "He said the mansion hath been built of inflammable materials, and the path of escape shall not be unknown to us.",
+     "lang": "hi",
+     "lines": "17264-17267"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero on screen or hero action: 3D rig, Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "assets": {
+    "built": [
+     "SM_krk_rank_chariot",
+     "SM_krk_horse_team"
+    ],
+    "freesound": [
+     "FS-480042",
+     "FS-127350"
+    ],
+    "india_pack": [
+     "ratha"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "17255-17269",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E06-04-01",
+   "scene": "sc04",
+   "dur": 16,
+   "chars": [],
+   "beat": "setup",
+   "shot_type": "establishing_wide",
+   "panel": "varanavata_welcome",
+   "camera": "Extreme wide, 24mm, slow crane down",
+   "lens_mm": 24,
+   "camera_move": "crane down",
+   "action": "The citizens of Varanavata pour out of the town in their thousands of vehicles to welcome the sons of Pandu.",
+   "frame": "A small festival town at dusk, carved timber houses, banners, oil lamps in every niche, forest close behind the walls. Carts and palanquins stream out of the gate toward three arriving chariots. Figures tiny.",
+   "motion": [
+    "0-16s: crane down over the rooftops toward the gate as the crowd meets the chariots."
+   ],
+   "sound": "Festival drums and bells, crowd cheering 'Jaya'.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Drive from our Blender/Unreal layout render of L_Varanavata (W1 dusk) (depth pass + locked first frame); the three chariots and the Pandavas stay 3D and are composited on top (Decision A).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Varanavata",
+   "assets": {
+    "built": [
+     "UE-Asian_Village"
+    ],
+    "planned": [
+     "PLAN-025"
+    ],
+    "freesound": [
+     "FS-675102",
+     "FS-506117"
+    ],
+    "india_pack": [
+     "palki",
+     "deepam"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "17287-17298",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E06-04-02",
+   "scene": "sc04",
+   "dur": 16,
+   "chars": [
+    "@kunti",
+    "@yudhishthira",
+    "@bhima",
+    "@arjuna",
+    "@nakula",
+    "@sahadeva",
+    "@purochana"
+   ],
+   "beat": "setup",
+   "shot_type": "medium",
+   "panel": "purochana_hosts",
+   "camera": "Medium, 40mm, slow dolly back",
+   "lens_mm": 40,
+   "camera_move": "dolly back",
+   "action": "Purochana leads them to the palace and lays out food, drink, beds and carpets of the first order.",
+   "frame": "A bright hall. RIGHT: Purochana bowing low, walking backwards, servants setting brass plates and carpets. LEFT: Kunti and the five brothers in costly robes, polite smiles.",
+   "motion": [
+    "0-16s: dolly back ahead of Purochana as he bows them in."
+   ],
+   "sound": "Bells, cloth, servants' feet on wood.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "3d",
+   "route_note": "Hero on screen or hero action: 3D rig, Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Varanavata",
+   "assets": {
+    "megascans": [
+     "MS-6b7559aa",
+     "MS-7bee0a25"
+    ],
+    "ambientcg": [
+     "AM-Plaster002"
+    ],
+    "mixamo": [
+     "MX-Quick_Informal_Bow_fbx_Quick_Informal_Bo"
+    ],
+    "freesound": [
+     "FS-271626"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "17302-17307",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E06-04-03",
+   "scene": "sc04",
+   "dur": 16,
+   "chars": [
+    "@kunti",
+    "@yudhishthira",
+    "@bhima",
+    "@arjuna",
+    "@nakula",
+    "@sahadeva",
+    "@purochana"
+   ],
+   "beat": "reveal",
+   "shot_type": "establishing_wide",
+   "panel": "blessed_home",
+   "camera": "Wide, 24mm, slow tilt up",
+   "lens_mm": 24,
+   "camera_move": "tilt up",
+   "action": "After ten nights Purochana shows them the new mansion he calls the Blessed Home.",
+   "frame": "Night. A two-storey palace of glossy red-lacquered wood and plaster against the high arsenal rampart, no outlet on that side, carved screens, too many lamps. The family small in the courtyard, Purochana gesturing up at it.",
+   "motion": [
+    "0-16s: tilt up the glossy walls to the roof; lamp light slides across the lacquer like wet paint."
+   ],
+   "sound": "Lamp flutter, a faint creak of new timber, drone with a sour edge.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero on screen or hero action: 3D rig, Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Varanavata",
+   "assets": {
+    "megascans": [
+     "MS-6b7559aa",
+     "MS-7bee0a25",
+     "MS-0311f445",
+     "MS-c87e5220"
+    ],
+    "ambientcg": [
+     "AM-Plaster002"
+    ],
+    "built": [
+     "HST-wall_section"
+    ],
+    "india_pack": [
+     "carved_screen"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "17311-17315, 17394-17395",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E06-04-04",
+   "scene": "sc04",
+   "dur": 14,
+   "chars": [
+    "@yudhishthira"
+   ],
+   "beat": "reaction",
+   "shot_type": "hero_closeup",
+   "panel": "smell_of_ghee",
+   "camera": "Close-up, 85mm, slow push-in",
+   "lens_mm": 85,
+   "camera_move": "slow push-in",
+   "action": "Yudhishthira breathes in and smells fat, ghee and lac in the walls.",
+   "frame": "Yudhishthira close, his palm flat on the glossy red wall beside his face, lamp light catching the lacquer, his nostrils flared, eyes going still.",
+   "motion": [
+    "0-14s: push-in; his eyes move from the wall to Bhima off-screen right."
+   ],
+   "sound": "Close room tone, a crackle of a lamp wick.",
+   "dialogue": [
+    {
+     "who": "@yudhishthira",
+     "line": "This house is truly built of inflammable materials!",
+     "lang": "hi",
+     "lines": "17319"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero on screen or hero action: 3D rig, Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Varanavata",
+   "assets": {
+    "megascans": [
+     "MS-6b7559aa",
+     "MS-7bee0a25"
+    ],
+    "ambientcg": [
+     "AM-Plaster002"
+    ],
+    "freesound": [
+     "FS-680476"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "17316-17319",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E06-04-05",
+   "scene": "sc04",
+   "dur": 18,
+   "chars": [
+    "@yudhishthira",
+    "@bhima"
+   ],
+   "beat": "resolution",
+   "shot_type": "two_shot",
+   "panel": "stay_and_seem",
+   "camera": "Two-shot, 50mm, locked off",
+   "lens_mm": 50,
+   "camera_move": "locked off",
+   "action": "Bhima wants to leave at once; Yudhishthira says they must stay, seem trustful, and dig a way out.",
+   "frame": "Inner chamber, lamps low. LEFT: Yudhishthira, calm. RIGHT: Bhima, huge, angry, half risen. Between them the glossy red wall.",
+   "motion": [
+    "0-8s: Bhima speaks, already turning to the door.",
+    "8-18s: Yudhishthira's hand on his arm; Bhima sits back down."
+   ],
+   "sound": "Low voices, a night insect.",
+   "dialogue": [
+    {
+     "who": "@bhima",
+     "line": "It would be well for us to return where we had taken up our quarters first.",
+     "lang": "hi",
+     "lines": "17334-17336"
+    },
+    {
+     "who": "@yudhishthira",
+     "line": "We should rather continue to live here in seeming unsuspiciousness, with our senses wide awake.",
+     "lang": "hi",
+     "lines": "17336-17339"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero on screen or hero action: 3D rig, Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Varanavata",
+   "assets": {
+    "megascans": [
+     "MS-6b7559aa",
+     "MS-7bee0a25"
+    ],
+    "freesound": [
+     "FS-594558"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "17334-17361",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E06-05-01",
+   "scene": "sc05",
+   "dur": 18,
+   "chars": [
+    "@vidura_miner",
+    "@yudhishthira"
+   ],
+   "beat": "setup",
+   "shot_type": "two_shot",
+   "panel": "credentials",
+   "camera": "Two-shot, 50mm, slow push-in",
+   "lens_mm": 50,
+   "camera_move": "slow push-in",
+   "action": "A stranger comes in secret and proves he is from Vidura by repeating the riddle in the Mlechchha tongue.",
+   "frame": "Dark chamber. RIGHT: the miner, a stocky middle-aged man in earth-coloured cloth, kneeling, mud on his forearms. LEFT: Yudhishthira seated, listening.",
+   "motion": [
+    "0-18s: push-in as the miner speaks the date of the fire."
+   ],
+   "sound": "Whispers, crickets outside.",
+   "dialogue": [
+    {
+     "who": "@vidura_miner",
+     "line": "Purochana will set fire to the door of thy house on the fourteenth night of this dark fortnight.",
+     "lang": "hi",
+     "lines": "17378-17379"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero on screen or hero action: 3D rig, Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Varanavata",
+   "assets": {
+    "megascans": [
+     "MS-6b7559aa"
+    ],
+    "freesound": [
+     "FS-594558"
+    ],
+    "mixamo": [
+     "MX-Kneeling_Idle_fbx_Kneeling_Idle"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "17373-17383",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E06-05-02",
+   "scene": "sc05",
+   "dur": 16,
+   "chars": [
+    "@yudhishthira",
+    "@vidura_miner"
+   ],
+   "beat": "reaction",
+   "shot_type": "over_shoulder",
+   "panel": "as_his_so_ours",
+   "camera": "Over-the-shoulder, 65mm, locked off",
+   "lens_mm": 65,
+   "camera_move": "locked off",
+   "action": "Yudhishthira accepts him as Vidura's friend and asks him to save them.",
+   "frame": "Over the miner's shoulder onto Yudhishthira, who leans forward and takes the miner's earth-stained hands.",
+   "motion": [
+    "0-16s: Yudhishthira speaks; the miner bows his head."
+   ],
+   "sound": "Low voices.",
+   "dialogue": [
+    {
+     "who": "@yudhishthira",
+     "line": "As his, so ours art thou. Make no difference between him and us.",
+     "lang": "hi",
+     "lines": "17387-17388"
+    }
+   ],
+   "grade": "B",
+   "route": "3d",
+   "route_note": "Hero on screen or hero action: 3D rig, Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Varanavata",
+   "assets": {
+    "freesound": [
+     "FS-594558"
+    ],
+    "mixamo": [
+     "MX-Gestures_Pack_Basic_zip_lengthy_head_nod"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "17384-17399",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E06-05-03",
+   "scene": "sc05",
+   "dur": 20,
+   "chars": [
+    "@vidura_miner"
+   ],
+   "beat": "action",
+   "shot_type": "action",
+   "panel": "digging",
+   "camera": "Low wide, 24mm, slow push along the tunnel",
+   "lens_mm": 24,
+   "camera_move": "push in",
+   "action": "Night after night the miner digs a large passage beneath the house.",
+   "frame": "A low earth tunnel lit by one clay lamp, roots in the ceiling, the miner on his knees cutting earth with a wooden-handled digging tool, baskets of soil behind him.",
+   "motion": [
+    "0-12s: push slowly along the tunnel toward the lamp.",
+    "12-20s: a fall of loose earth; he steadies the lamp and keeps working."
+   ],
+   "sound": "Earth scrape, breathing, water drip.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "3d",
+   "route_note": "Hero on screen or hero action: 3D rig, Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Varanavata",
+   "assets": {
+    "megascans": [
+     "MS-229dfc91"
+    ],
+    "ambientcg": [
+     "AM-Ground068"
+    ],
+    "freesound": [
+     "FS-554141",
+     "FS-559081",
+     "FS-725072"
+    ],
+    "mixamo": [
+     "MX-Farming_Pack_zip_dig_and_plant_seeds"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "17399-17401",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E06-05-04",
+   "scene": "sc05",
+   "dur": 16,
+   "chars": [
+    "@yudhishthira",
+    "@bhima",
+    "@arjuna",
+    "@nakula",
+    "@sahadeva",
+    "@purochana"
+   ],
+   "beat": "resolution",
+   "shot_type": "insert",
+   "panel": "planks_and_watcher",
+   "camera": "Top-down insert, 35mm, locked off",
+   "lens_mm": 35,
+   "camera_move": "locked off",
+   "action": "The tunnel mouth in the centre of the house, flush with the floor, is closed with planks; Purochana's shadow passes the door; the brothers sleep with weapons ready.",
+   "frame": "Top-down on the chamber floor: a square of planks that matches the floor, the five brothers asleep around it with bows and maces at hand. A long shadow slides across from the doorway.",
+   "motion": [
+    "0-10s: the shadow crosses the planks and stops.",
+    "10-16s: it moves on; Bhima's eyes open in the dark."
+   ],
+   "sound": "A footstep at the door, then crickets.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero on screen or hero action: 3D rig, Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Varanavata",
+   "assets": {
+    "megascans": [
+     "MS-6b7559aa"
+    ],
+    "planned": [
+     "PLAN-020",
+     "PLAN-079"
+    ],
+    "freesound": [
+     "FS-852318"
+    ],
+    "india_pack": [
+     "gada",
+     "bow_gandiva",
+     "quiver"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "17401-17406",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E06-06-01",
+   "scene": "sc06",
+   "dur": 16,
+   "chars": [],
+   "beat": "transition",
+   "shot_type": "establishing_wide",
+   "panel": "a_year_passes",
+   "camera": "Wide, 28mm, locked off time-lapse",
+   "lens_mm": 28,
+   "camera_move": "locked off",
+   "action": "A full year passes over the lac palace by the arsenal wall.",
+   "frame": "The red palace and the arsenal rampart from across the courtyard, seen in four seasons: dust, monsoon rain on the glossy roof, green growth, dry winter light. No figures.",
+   "motion": [
+    "0-16s: four held seasons dissolve one into the next."
+   ],
+   "sound": "Rain, then birds, then wind, under a slow drone.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Drive from our Blender/Unreal layout render of L_Varanavata palace courtyard (depth pass + locked first frame); the palace roof and walls (lac material) stay 3D and are composited on top (Decision A).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Varanavata",
+   "assets": {
+    "megascans": [
+     "MS-6b7559aa",
+     "MS-7bee0a25"
+    ],
+    "freesound": [
+     "FS-584945",
+     "FS-641850"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "17422-17423",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E06-06-02",
+   "scene": "sc06",
+   "dur": 16,
+   "chars": [
+    "@yudhishthira",
+    "@bhima",
+    "@arjuna",
+    "@nakula",
+    "@sahadeva",
+    "@purochana"
+   ],
+   "beat": "twist",
+   "shot_type": "two_shot",
+   "panel": "time_is_come",
+   "camera": "Two-shot, 50mm, slow push-in",
+   "lens_mm": 50,
+   "camera_move": "slow push-in",
+   "action": "Purochana is glad; Yudhishthira tells his brothers the wretch is deceived and the time has come.",
+   "frame": "Deep background RIGHT: Purochana in the doorway, smiling. Foreground LEFT: Yudhishthira with his four brothers close around him, backs to the door, voices low.",
+   "motion": [
+    "0-6s: rack focus from Purochana's smile to Yudhishthira.",
+    "6-16s: push-in as he speaks."
+   ],
+   "sound": "Low voices, a lamp.",
+   "dialogue": [
+    {
+     "who": "@yudhishthira",
+     "line": "The cruel-hearted wretch hath been well-deceived. I think the time is come for our escape.",
+     "lang": "hi",
+     "lines": "17426-17427"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero on screen or hero action: 3D rig, Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Varanavata",
+   "assets": {
+    "megascans": [
+     "MS-6b7559aa",
+     "MS-7bee0a25"
+    ],
+    "freesound": [
+     "FS-680476"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "17422-17429",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E06-06-03",
+   "scene": "sc06",
+   "dur": 18,
+   "chars": [
+    "@kunti"
+   ],
+   "beat": "setup",
+   "shot_type": "crowd",
+   "panel": "almsgiving_feast",
+   "camera": "Wide, 28mm, slow crane down",
+   "lens_mm": 28,
+   "camera_move": "crane down",
+   "action": "On a certain night Kunti feeds a large number of Brahmanas, and women come to eat and drink and go home with her leave.",
+   "frame": "The lac hall full of lamps, rows of Brahmanas seated on mats eating from leaf plates, women in bright cotton, Kunti in white moving among them. Crowd figures small.",
+   "motion": [
+    "0-18s: crane down over the rows to Kunti at the centre."
+   ],
+   "sound": "Chatter, chanting, plates.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Drive from our Blender/Unreal layout render of L_Varanavata lac hall interior (depth pass + locked first frame); Kunti and the lamps stay 3D and are composited on top (Decision A).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Varanavata",
+   "assets": {
+    "planned": [
+     "PLAN-025"
+    ],
+    "freesound": [
+     "FS-725706",
+     "FS-382917"
+    ],
+    "sketchfab": [
+     "SK-6366839b2e"
+    ],
+    "india_pack": [
+     "matka",
+     "deepam"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "17433-17436",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E06-06-04",
+   "scene": "sc06",
+   "dur": 20,
+   "chars": [
+    "@nishada_woman"
+   ],
+   "beat": "accident",
+   "shot_type": "medium",
+   "panel": "nishada_family_sleeps",
+   "camera": "Medium wide, 35mm, slow push-in",
+   "lens_mm": 35,
+   "camera_move": "slow push-in",
+   "action": "As though driven by fate, a Nishada woman and her five sons come seeking food, drink, and fall asleep inside the house.",
+   "frame": "A side room after the feast. A forest woman in dark bark-cloth and bead strings sits with her five grown sons around a wine pot; they slump one by one onto the mats. Warm lamp light, kind framing: poor guests, not villains.",
+   "motion": [
+    "0-10s: the sons laugh, the pot passes.",
+    "10-20s: one by one they lie down; the woman's head drops; the lamp burns on."
+   ],
+   "sound": "Muffled feast fading, slow breathing.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero on screen or hero action: 3D rig, Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Varanavata",
+   "assets": {
+    "sketchfab": [
+     "SK-6366839b2e"
+    ],
+    "freesound": [
+     "FS-680476"
+    ],
+    "mixamo": [
+     "MX-Sitting_Idle_fbx_Sitting_Idle"
+    ],
+    "india_pack": [
+     "matka"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "17437-17442",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E06-07-01",
+   "scene": "sc07",
+   "dur": 14,
+   "chars": [],
+   "beat": "hook",
+   "shot_type": "sky",
+   "panel": "violent_wind",
+   "camera": "Wide, 24mm, locked off on the sky",
+   "lens_mm": 24,
+   "camera_move": "locked off",
+   "action": "A violent wind rises in the night.",
+   "frame": "Night sky over the palace roofline: torn clouds racing, a thin moon blotted out, sparks of a dying lamp blown off a terrace. Roofline as black silhouette at the bottom edge.",
+   "motion": [
+    "0-14s: clouds race left to right; the last terrace lamp blows out."
+   ],
+   "sound": "Rising storm wind, shutters knocking.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Drive from our Blender/Unreal layout render of the Varanavata skyline (sky dome + roof silhouette) (depth pass + locked first frame); the roof silhouette stay 3D and are composited on top (Decision A).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Varanavata",
+   "assets": {
+    "freesound": [
+     "FS-665174",
+     "FS-518090",
+     "FS-266414"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "17443",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E06-07-02",
+   "scene": "sc07",
+   "dur": 18,
+   "chars": [
+    "@bhima",
+    "@purochana"
+   ],
+   "beat": "twist",
+   "shot_type": "medium",
+   "panel": "torch_at_the_door",
+   "camera": "Medium, 50mm, slow push-in",
+   "lens_mm": 50,
+   "camera_move": "slow push-in",
+   "action": "Bhima stands with a torch where Purochana sleeps by the door.",
+   "frame": "Door chamber in darkness. LEFT: Bhima holding a pitch torch low, face lit orange. RIGHT: Purochana asleep, seen only as a shape behind a thin cotton screen. Bhima is still for one breath.",
+   "motion": [
+    "0-10s: push-in on Bhima's face.",
+    "10-18s: he lowers the torch to the straw under the screen; light blooms."
+   ],
+   "sound": "Wind howling outside, the torch roaring softly.",
+   "dialogue": [],
+   "grade": "S",
+   "route": "3d",
+   "route_note": "Hero on screen or hero action: 3D rig, Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Varanavata",
+   "assets": {
+    "built": [
+     "UE-TorchFire"
+    ],
+    "megascans": [
+     "MS-0311f445",
+     "MS-c87e5220"
+    ],
+    "freesound": [
+     "FS-534343"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "17443-17444",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E06-07-03",
+   "scene": "sc07",
+   "dur": 20,
+   "chars": [
+    "@bhima"
+   ],
+   "beat": "action",
+   "shot_type": "action",
+   "panel": "lac_catches",
+   "camera": "Wide, 28mm, fast tracking left to right",
+   "lens_mm": 28,
+   "camera_move": "fast tracking",
+   "action": "Bhima fires the door, then the house in several places all round; the lac walls catch and the flames race along the hidden hemp.",
+   "frame": "Interior corridor of glossy red walls. Bhima moving right at speed, touching the torch to the foot of each wall. Behind him flames run up the lacquer and drip like red wax.",
+   "motion": [
+    "0-10s: track with Bhima as he lights three walls.",
+    "10-20s: he turns back toward camera; the corridor behind him is a tunnel of flame."
+   ],
+   "sound": "Fire roar building, crackle, wind.",
+   "dialogue": [],
+   "grade": "S",
+   "route": "3d",
+   "route_note": "Hero on screen or hero action: 3D rig, Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Varanavata",
+   "assets": {
+    "planned": [
+     "PLAN-082"
+    ],
+    "freesound": [
+     "FS-779877",
+     "FS-871765",
+     "FS-534343"
+    ],
+    "built": [
+     "FX-sun_fire"
+    ],
+    "megascans": [
+     "MS-0311f445"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "17444-17447",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E06-07-04",
+   "scene": "sc07",
+   "dur": 18,
+   "chars": [
+    "@kunti",
+    "@yudhishthira",
+    "@bhima",
+    "@arjuna",
+    "@nakula",
+    "@sahadeva"
+   ],
+   "beat": "action",
+   "shot_type": "medium",
+   "panel": "into_the_tunnel",
+   "camera": "Medium, 35mm, handheld feel",
+   "lens_mm": 35,
+   "camera_move": "handheld",
+   "action": "With their mother, the brothers lift the planks and go down into the passage without losing a moment.",
+   "frame": "The central chamber, smoke curling along the ceiling, orange light. Arjuna and Nakula lift the planks; Kunti goes down first, helped by Yudhishthira; Bhima comes last, looking back once at the side room where the guests sleep.",
+   "motion": [
+    "0-12s: they descend one by one, screen LEFT.",
+    "12-18s: Bhima's last look back; he pulls the planks shut over himself."
+   ],
+   "sound": "Fire roar above, close breathing.",
+   "dialogue": [],
+   "grade": "S",
+   "route": "3d",
+   "route_note": "Hero on screen or hero action: 3D rig, Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Varanavata",
+   "assets": {
+    "megascans": [
+     "MS-6b7559aa",
+     "MS-229dfc91"
+    ],
+    "ambientcg": [
+     "AM-Ground068"
+    ],
+    "freesound": [
+     "FS-779877"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "17447-17449",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E06-07-05",
+   "scene": "sc07",
+   "dur": 20,
+   "chars": [],
+   "beat": "climax",
+   "shot_type": "establishing_wide",
+   "panel": "palace_burns",
+   "camera": "Extreme wide, 24mm, slow push-in",
+   "lens_mm": 24,
+   "camera_move": "slow push-in",
+   "action": "The house of lac goes up in flames against the night.",
+   "frame": "Exterior night: the two-storey palace burning from every window, lac walls glowing and sagging, sparks spiralling into the sky, smoke lit from below, the arsenal wall black beside it. No bodies.",
+   "motion": [
+    "0-20s: slow push-in; a section of roof collapses inward in a column of sparks."
+   ],
+   "sound": "Huge fire roar, timber cracks, wind.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "ai",
+   "route_note": "Drive from our Blender/Unreal layout render of L_Varanavata (W6 night fire variant) (depth pass + locked first frame); the palace mesh and fire sims stay 3D and are composited on top (Decision A).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Varanavata",
+   "assets": {
+    "planned": [
+     "PLAN-082"
+    ],
+    "freesound": [
+     "FS-779877",
+     "FS-871765",
+     "FS-534343",
+     "FS-860690"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "17449-17450",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E06-08-01",
+   "scene": "sc08",
+   "dur": 18,
+   "chars": [
+    "@kunti",
+    "@yudhishthira",
+    "@bhima",
+    "@arjuna",
+    "@nakula",
+    "@sahadeva"
+   ],
+   "beat": "action",
+   "shot_type": "medium",
+   "panel": "crawl",
+   "camera": "Medium, 28mm, slow push along the tunnel",
+   "lens_mm": 28,
+   "camera_move": "push in",
+   "action": "The family crawls through the passage while the house roars above them.",
+   "frame": "The low tunnel, orange light leaking down between planks behind them, Kunti between her sons, dust falling from the roof, Bhima last.",
+   "motion": [
+    "0-18s: push along with them; a shower of earth; nobody stops."
+   ],
+   "sound": "Muffled roar overhead, breathing, earth scrape.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero on screen or hero action: 3D rig, Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Varanavata",
+   "assets": {
+    "megascans": [
+     "MS-229dfc91"
+    ],
+    "ambientcg": [
+     "AM-Ground068"
+    ],
+    "freesound": [
+     "FS-554141",
+     "FS-559081",
+     "FS-725072"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "17448-17449, 17464-17465",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E06-08-02",
+   "scene": "sc08",
+   "dur": 18,
+   "chars": [],
+   "beat": "reaction",
+   "shot_type": "crowd",
+   "panel": "townspeople_wail",
+   "camera": "Wide, 28mm, slow pan",
+   "lens_mm": 28,
+   "camera_move": "slow pan",
+   "action": "Woken by the heat and roar, the townspeople gather round the burning house and curse Purochana and the partial heart of Dhritarashtra.",
+   "frame": "Night street, a mass of townspeople as silhouettes against the blazing palace, arms raised, women holding children back. No faces close.",
+   "motion": [
+    "0-18s: slow pan along the silhouetted crowd."
+   ],
+   "sound": "Crowd lament over fire roar.",
+   "dialogue": [
+    {
+     "who": "crowd",
+     "line": "O, fie on Dhritarashtra's heart which is so partial!",
+     "lang": "hi",
+     "lines": "17453-17454"
+    }
+   ],
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Drive from our Blender/Unreal layout render of L_Varanavata street at night (depth pass + locked first frame); the burning palace behind the crowd stay 3D and are composited on top (Decision A).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Varanavata",
+   "assets": {
+    "planned": [
+     "PLAN-025"
+    ],
+    "freesound": [
+     "FS-725706",
+     "FS-725700",
+     "FS-871765"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "17449-17458",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E06-08-03",
+   "scene": "sc08",
+   "dur": 14,
+   "chars": [
+    "@kunti",
+    "@yudhishthira",
+    "@bhima",
+    "@arjuna",
+    "@nakula",
+    "@sahadeva"
+   ],
+   "beat": "reaction",
+   "shot_type": "medium",
+   "panel": "forest_edge_exhausted",
+   "camera": "Medium wide, 35mm, locked off",
+   "lens_mm": 35,
+   "camera_move": "locked off",
+   "action": "Out of the passage at the forest edge, sleepy and afraid, they cannot go fast with their mother.",
+   "frame": "A hole among roots at the forest edge, fire glow on the sky behind the trees. The family climbs out and stumbles; Kunti sinks to one knee.",
+   "motion": [
+    "0-14s: they climb out; Kunti falls; Yudhishthira kneels to her."
+   ],
+   "sound": "Distant fire roar, crickets, breathing.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero on screen or hero action: 3D rig, Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Varanavata",
+   "assets": {
+    "megascans": [
+     "MS-bac1254c",
+     "MS-dae56d09"
+    ],
+    "built": [
+     "UE-Free_Mega_Tree"
+    ],
+    "freesound": [
+     "FS-594558"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "17464-17467",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E06-08-04",
+   "scene": "sc08",
+   "dur": 12,
+   "chars": [
+    "@bhima"
+   ],
+   "beat": "reaction",
+   "shot_type": "hero_closeup",
+   "panel": "bhima_decides",
+   "camera": "Close-up, 85mm, slow push-in",
+   "lens_mm": 85,
+   "camera_move": "slow push-in",
+   "action": "Bhima looks at his mother and brothers and decides to carry them all.",
+   "frame": "Bhima in close-up, soot on his face and chest, fire glow on one cheek, forest blue on the other. He breathes in.",
+   "motion": [
+    "0-12s: push-in; his jaw sets."
+   ],
+   "sound": "One deep breath, low drum enters.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero on screen or hero action: 3D rig, Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Varanavata",
+   "assets": {
+    "freesound": [
+     "FS-241249",
+     "FS-266414"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "17467-17469",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E06-08-05",
+   "scene": "sc08",
+   "dur": 18,
+   "chars": [
+    "@kunti",
+    "@yudhishthira",
+    "@bhima",
+    "@arjuna",
+    "@nakula",
+    "@sahadeva"
+   ],
+   "beat": "climax",
+   "shot_type": "wide_action",
+   "panel": "bhima_carries_all",
+   "camera": "Wide, 24mm, tracking left to right at speed",
+   "lens_mm": 24,
+   "camera_move": "fast tracking",
+   "action": "Bhima takes them all on his body, mother on his shoulder, the twins on his sides, Yudhishthira and Arjuna in his arms, and breaks through the trees with his chest.",
+   "frame": "Night forest. Bhima running right, Kunti on his shoulder, Nakula and Sahadeva held at his hips, Yudhishthira and Arjuna in his arms. Saplings snapping against his chest, his feet sinking into the earth.",
+   "motion": [
+    "0-10s: track alongside at speed; branches burst around him.",
+    "10-18s: he crashes through a thicket into moonlight."
+   ],
+   "sound": "Drums, wood snapping, heavy footfalls.",
+   "dialogue": [],
+   "grade": "S",
+   "route": "3d",
+   "route_note": "Hero on screen or hero action: 3D rig, Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Varanavata",
+   "assets": {
+    "megascans": [
+     "MS-bac1254c"
+    ],
+    "built": [
+     "UE-Free_Mega_Tree"
+    ],
+    "freesound": [
+     "FS-651500",
+     "FS-576964"
+    ],
+    "mixamo": [
+     "MX-Farming_Pack_zip_holding_walk"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "17467-17473",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E06-09-01",
+   "scene": "sc09",
+   "dur": 16,
+   "chars": [],
+   "beat": "setup",
+   "shot_type": "water",
+   "panel": "boat_waits",
+   "camera": "Extreme wide, 24mm, slow push-in",
+   "lens_mm": 24,
+   "camera_move": "slow push-in",
+   "action": "On the sacred bank of the Ganga a sturdy boat with flags and oar-machinery waits in the dark.",
+   "frame": "The wide night Ganga under stars, reeds in the foreground, a long timber boat with small cloth flags and oars rigged on beams, one covered lamp at its prow. Far bank a dark line.",
+   "motion": [
+    "0-16s: slow push-in across the water to the boat."
+   ],
+   "sound": "River lapping, night insects, a far owl.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Drive from our Blender/Unreal layout render of L_Ganga night bank (depth pass + locked first frame); the boat and its lamp stay 3D and are composited on top (Decision A).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "assets": {
+    "megascans": [
+     "MS-44ddaeb1",
+     "MS-7df9d5b8"
+    ],
+    "freesound": [
+     "FS-658081",
+     "FS-316590"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "17491-17494",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E06-09-02",
+   "scene": "sc09",
+   "dur": 20,
+   "chars": [
+    "@vidura_boatman",
+    "@yudhishthira"
+   ],
+   "beat": "twist",
+   "shot_type": "two_shot",
+   "panel": "second_password",
+   "camera": "Two-shot, 50mm, locked off",
+   "lens_mm": 50,
+   "camera_move": "locked off",
+   "action": "Vidura's agent proves himself by repeating Vidura's riddle and gives his message: you will defeat Karna, Duryodhana and Shakuni.",
+   "frame": "Night bank. RIGHT: the boatman, a sinewy river man in a wet dhoti, facing left. LEFT: Yudhishthira, with the others behind him measuring the river's depth.",
+   "motion": [
+    "0-12s: the boatman speaks the riddle; Yudhishthira's face eases.",
+    "12-20s: he points to the boat."
+   ],
+   "sound": "River, reeds in wind.",
+   "dialogue": [
+    {
+     "who": "@vidura_boatman",
+     "line": "Neither the consumer of straw and wood nor the drier of dew ever burneth the inmates of a hole in the forest.",
+     "lang": "hi",
+     "lines": "17498-17500"
+    },
+    {
+     "who": "@vidura_boatman",
+     "line": "Vidura says: thou shalt surely defeat in battle Karna, and Duryodhana with his brothers, and Sakuni.",
+     "lang": "hi",
+     "lines": "17502-17504"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero on screen or hero action: 3D rig, Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "assets": {
+    "megascans": [
+     "MS-7df9d5b8"
+    ],
+    "freesound": [
+     "FS-658081",
+     "FS-316590",
+     "FS-742617"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "17495-17505",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E06-09-03",
+   "scene": "sc09",
+   "dur": 18,
+   "chars": [
+    "@kunti",
+    "@yudhishthira",
+    "@bhima",
+    "@arjuna",
+    "@nakula",
+    "@sahadeva",
+    "@vidura_boatman"
+   ],
+   "beat": "action",
+   "shot_type": "water",
+   "panel": "crossing",
+   "camera": "Wide, 28mm, slow drift with the current",
+   "lens_mm": 28,
+   "camera_move": "drift",
+   "action": "He takes them across the Ganga by the strength of the oars, the current and a favourable wind.",
+   "frame": "Mid-river at night, the boat small in a wide frame, oars dipping in rhythm, wake silver under the stars, the burning town a faint orange glow on the far horizon behind.",
+   "motion": [
+    "0-18s: drift with the boat; the orange glow shrinks."
+   ],
+   "sound": "Oars, water, wind.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Drive from our Blender/Unreal layout render of L_Ganga river surface (depth pass + locked first frame); the boat, oars and the family stay 3D and are composited on top (Decision A).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "assets": {
+    "megascans": [
+     "MS-44ddaeb1",
+     "MS-7df9d5b8"
+    ],
+    "freesound": [
+     "FS-658081",
+     "FS-316590"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "17509-17518, 17590-17594",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E06-09-04",
+   "scene": "sc09",
+   "dur": 16,
+   "chars": [
+    "@vidura_boatman",
+    "@yudhishthira"
+   ],
+   "beat": "resolution",
+   "shot_type": "medium",
+   "panel": "jaya",
+   "camera": "Medium, 40mm, slow dolly back",
+   "lens_mm": 40,
+   "camera_move": "dolly back",
+   "action": "On the far bank he says 'Jaya' and goes back; the Pandavas turn south, finding their way by the stars.",
+   "frame": "Far bank sandbar. The boatman pushing off, hand raised; the family LEFT walking away into the dark trees.",
+   "motion": [
+    "0-8s: 'Jaya'; he pushes off.",
+    "8-16s: dolly back; the family dissolve into the trees."
+   ],
+   "sound": "Water, a single word, then crickets.",
+   "dialogue": [
+    {
+     "who": "@vidura_boatman",
+     "line": "Jaya!",
+     "lang": "hi",
+     "lines": "17520"
+    }
+   ],
+   "grade": "B",
+   "route": "3d",
+   "route_note": "Hero on screen or hero action: 3D rig, Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "assets": {
+    "megascans": [
+     "MS-7df9d5b8",
+     "MS-b8a6684c"
+    ],
+    "freesound": [
+     "FS-658081"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "17517-17527, 17594-17596",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E06-10-01",
+   "scene": "sc10",
+   "dur": 16,
+   "chars": [],
+   "beat": "setup",
+   "shot_type": "establishing_wide",
+   "panel": "ash_dawn",
+   "camera": "Extreme wide, 24mm, slow crane down",
+   "lens_mm": 24,
+   "camera_move": "crane down",
+   "action": "At dawn the townspeople put out the fire and find the palace was made of lac.",
+   "frame": "Grey dawn over a black ash field where the palace stood, wisps of smoke, the arsenal wall scorched, small figures beating out embers with branches.",
+   "motion": [
+    "0-16s: crane down into the smoke."
+   ],
+   "sound": "Smouldering crackle, morning crows, quiet voices.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Drive from our Blender/Unreal layout render of L_Varanavata burnt-out variant (depth pass + locked first frame); the ash field set dressing stay 3D and are composited on top (Decision A).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Varanavata",
+   "assets": {
+    "megascans": [
+     "MS-dc84b63d",
+     "MS-68655f7a"
+    ],
+    "planned": [
+     "PLAN-082"
+    ],
+    "freesound": [
+     "FS-635920"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "17539-17543",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E06-10-02",
+   "scene": "sc10",
+   "dur": 18,
+   "chars": [
+    "@vidura_miner"
+   ],
+   "beat": "twist",
+   "shot_type": "medium",
+   "panel": "white_cloth",
+   "camera": "Medium, 40mm, locked off",
+   "lens_mm": 40,
+   "camera_move": "locked off",
+   "action": "They find the innocent Nishada woman and her five sons dead in the ashes; unseen, Vidura's miner sweeps ash over the tunnel mouth.",
+   "frame": "Townspeople stand in a quiet ring, heads bowed, around a long white cloth laid on the ash. Nothing beneath it is shown. In the right background the miner, among the workers, pushes ash with a broom over a square in the floor.",
+   "motion": [
+    "0-10s: hold on the bowed heads and the cloth.",
+    "10-18s: focus pulls to the miner; the square disappears under ash."
+   ],
+   "sound": "Silence, a single low bell, broom on ash.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero on screen or hero action: 3D rig, Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Varanavata",
+   "assets": {
+    "megascans": [
+     "MS-dc84b63d"
+    ],
+    "planned": [
+     "PLAN-086"
+    ],
+    "freesound": [
+     "FS-271626"
+    ],
+    "mixamo": [
+     "MX-Farming_Pack_zip_pull_plant"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "17555-17559",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E06-10-03",
+   "scene": "sc10",
+   "dur": 18,
+   "chars": [
+    "@dhritarashtra"
+   ],
+   "beat": "reaction",
+   "shot_type": "hero_closeup",
+   "panel": "king_weeps",
+   "camera": "Close-up, 85mm, locked off",
+   "lens_mm": 85,
+   "camera_move": "locked off",
+   "action": "In Hastinapura, Dhritarashtra hears the news and weeps for Pandu.",
+   "frame": "Dhritarashtra in close-up in the throne hall, tears on his face, sightless eyes, morning light from a high window.",
+   "motion": [
+    "0-18s: hold; his shoulders shake once."
+   ],
+   "sound": "Hall tone, a far wail.",
+   "dialogue": [
+    {
+     "who": "@dhritarashtra",
+     "line": "King Pandu, my brother of great fame, hath indeed died today.",
+     "lang": "hi",
+     "lines": "17566-17567"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero on screen or hero action: 3D rig, Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "assets": {
+    "built": [
+     "HST-throne_hall"
+    ],
+    "freesound": [
+     "FS-266414"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "17563-17568",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E06-10-04",
+   "scene": "sc10",
+   "dur": 18,
+   "chars": [
+    "@dhritarashtra",
+    "@vidura"
+   ],
+   "beat": "resolution",
+   "shot_type": "medium",
+   "panel": "water_oblations",
+   "camera": "Medium wide, 35mm, slow track right",
+   "lens_mm": 35,
+   "camera_move": "slow track",
+   "action": "At the river steps the Kurus offer water to the dead Pandavas; Vidura does not weep much, because he knows the truth.",
+   "frame": "White river steps at Hastinapura, mourners in white letting water fall from their joined hands. LEFT: Dhritarashtra led by an attendant. The track ends on Vidura, dry-eyed, very still.",
+   "motion": [
+    "0-12s: track along the mourners.",
+    "12-18s: settle on Vidura's quiet face."
+   ],
+   "sound": "Water poured, lament, a conch far off.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero on screen or hero action: 3D rig, Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "assets": {
+    "built": [
+     "HST-ghat_steps"
+    ],
+    "planned": [
+     "PLAN-086"
+    ],
+    "freesound": [
+     "FS-78974",
+     "FS-339311"
+    ],
+    "india_pack": [
+     "ghat_steps",
+     "kalash"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "17579-17586",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E06-11-01",
+   "scene": "sc11",
+   "dur": 16,
+   "chars": [
+    "@kunti",
+    "@yudhishthira",
+    "@bhima",
+    "@arjuna",
+    "@nakula",
+    "@sahadeva"
+   ],
+   "beat": "action",
+   "shot_type": "wide_action",
+   "panel": "rivers_and_forest",
+   "camera": "Wide, 24mm, crane up",
+   "lens_mm": 24,
+   "camera_move": "crane up",
+   "action": "Bhima carries them on through forest and across rivers until evening.",
+   "frame": "Late afternoon: Bhima wading chest-deep across a fast stream with Kunti high on his shoulder and his brothers clinging to him, the forest behind bending in the wind.",
+   "motion": [
+    "0-16s: crane up as he climbs the far bank."
+   ],
+   "sound": "Water rush, birds, his breathing.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero on screen or hero action: 3D rig, Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Varanavata",
+   "assets": {
+    "megascans": [
+     "MS-bac1254c",
+     "MS-dae56d09"
+    ],
+    "built": [
+     "UE-Free_Mega_Tree"
+    ],
+    "freesound": [
+     "FS-641340"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "17622-17640",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E06-11-02",
+   "scene": "sc11",
+   "dur": 18,
+   "chars": [
+    "@kunti",
+    "@yudhishthira",
+    "@bhima",
+    "@arjuna",
+    "@nakula",
+    "@sahadeva"
+   ],
+   "beat": "setup",
+   "shot_type": "medium",
+   "panel": "kunti_thirst",
+   "camera": "Medium, 40mm, slow push-in",
+   "lens_mm": 40,
+   "camera_move": "slow push-in",
+   "action": "At dusk in a terrible waterless forest they collapse under a great banyan, and Kunti cries out with thirst.",
+   "frame": "Dusk, a huge banyan with hanging roots. The family slumped against the trunk. Kunti, dust on her white sari, raises her face.",
+   "motion": [
+    "0-18s: push-in to Kunti as she speaks."
+   ],
+   "sound": "Fierce bird and beast cries, wind in dry leaves.",
+   "dialogue": [
+    {
+     "who": "@kunti",
+     "line": "I am the mother of the five Pandavas and am now in their midst. Yet I am burning with thirst!",
+     "lang": "hi",
+     "lines": "17648-17649"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero on screen or hero action: 3D rig, Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Varanavata",
+   "assets": {
+    "megascans": [
+     "MS-bac1254c"
+    ],
+    "built": [
+     "UE-Free_Mega_Tree"
+    ],
+    "freesound": [
+     "FS-667597",
+     "FS-735744"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "17639-17650",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E06-11-03",
+   "scene": "sc11",
+   "dur": 14,
+   "chars": [
+    "@bhima"
+   ],
+   "beat": "transition",
+   "shot_type": "water",
+   "panel": "lake_at_dusk",
+   "camera": "Wide, 28mm, slow push-in",
+   "lens_mm": 28,
+   "camera_move": "slow push-in",
+   "action": "Following the cries of water birds, Bhima finds a lake, drinks, and soaks his upper cloth to carry water back.",
+   "frame": "A lotus lake at last light, water birds lifting, Bhima a small figure wading in to his waist, his upper cloth in the water.",
+   "motion": [
+    "0-14s: push-in over the lotus pads toward him."
+   ],
+   "sound": "Water fowl, lake lapping.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Drive from our Blender/Unreal layout render of the VNV forest lake (depth pass + locked first frame); Bhima stay 3D and are composited on top (Decision A).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Varanavata",
+   "assets": {
+    "built": [
+     "UE-Fab_Lotus_Swamp"
+    ],
+    "megascans": [
+     "MS-8eed0e35"
+    ],
+    "freesound": [
+     "FS-524287"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "17652-17662",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E06-11-04",
+   "scene": "sc11",
+   "dur": 22,
+   "chars": [
+    "@bhima"
+   ],
+   "beat": "reaction",
+   "shot_type": "hero_closeup",
+   "panel": "bhima_weeps",
+   "camera": "Close-up, 85mm, very slow push-in",
+   "lens_mm": 85,
+   "camera_move": "slow push-in",
+   "action": "Back under the tree, Bhima weeps to see his mother and brothers asleep on the bare ground, then sits awake to guard them.",
+   "frame": "Bhima in close-up, moonlight through banyan leaves, tears in the soot on his face; soft focus behind him: Kunti and the brothers asleep on the earth.",
+   "motion": [
+    "0-14s: he speaks under his breath, fists closing.",
+    "14-22s: he settles back against the trunk, eyes open, watching."
+   ],
+   "sound": "Night insects, a far owl, a low flute.",
+   "dialogue": [
+    {
+     "who": "@bhima",
+     "line": "They who could not sleep on the costliest beds at Varanavata are now asleep on the bare ground!",
+     "lang": "hi",
+     "lines": "17667-17669"
+    },
+    {
+     "who": "@bhima",
+     "line": "These all are asleep, so I will sit awake.",
+     "lang": "hi",
+     "lines": "17714"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "route_note": "Hero on screen or hero action: 3D rig, Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Varanavata",
+   "assets": {
+    "megascans": [
+     "MS-bac1254c"
+    ],
+    "freesound": [
+     "FS-594558",
+     "FS-711031"
+    ],
+    "mixamo": [
+     "MX-Sitting_Idle_fbx_Sitting_Idle"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "17663-17717",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E06-12-01",
+   "scene": "sc12",
+   "dur": 16,
+   "chars": [
+    "@hidimba"
+   ],
+   "beat": "hook",
+   "shot_type": "medium",
+   "panel": "rakshasa_in_the_sal",
+   "camera": "Medium, 50mm, slow tilt down",
+   "lens_mm": 50,
+   "camera_move": "tilt down",
+   "action": "On a sal tree nearby the Rakshasa Hidimba smells men and sends his sister to fetch them.",
+   "frame": "Night. High in a sal tree, a huge Rakshasa crouched on a branch: cloud-dark skin, red hair and beard, long ears like arrows, a wide mouth, scratching his grizzled locks. His sister beside him in the shadows.",
+   "motion": [
+    "0-8s: tilt down from the canopy to his face; he sniffs.",
+    "8-16s: he turns and speaks to the sister."
+   ],
+   "sound": "Creaking branch, a deep growl, insects stop.",
+   "dialogue": [
+    {
+     "who": "@hidimba",
+     "line": "O sister, it is after a long time that such agreeable food hath approached me!",
+     "lang": "hi",
+     "lines": "17744-17745"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero on screen or hero action: 3D rig, Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Varanavata",
+   "assets": {
+    "freesound": [
+     "FS-265554",
+     "FS-188949"
+    ],
+    "megascans": [
+     "MS-bac1254c"
+    ],
+    "built": [
+     "UE-Free_Mega_Tree"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "17729-17755",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E06-12-02",
+   "scene": "sc12",
+   "dur": 22,
+   "chars": [
+    "@hidimbi",
+    "@bhima"
+   ],
+   "beat": "twist",
+   "shot_type": "two_shot",
+   "panel": "she_chooses_him",
+   "camera": "Two-shot, 65mm, slow push-in",
+   "lens_mm": 65,
+   "camera_move": "slow push-in",
+   "action": "The Rakshasa woman sees Bhima keeping watch, falls in love, takes a beautiful human form and asks him to be her husband; he will not leave his sleeping family.",
+   "frame": "Moonlit glade. LEFT: Bhima seated against the banyan, facing right. RIGHT: Hidimbi in human form stepping out of the dark, adorned, smiling, slow modest gait. Sleepers soft in the background.",
+   "motion": [
+    "0-12s: she approaches and speaks.",
+    "12-22s: Bhima answers without rising."
+   ],
+   "sound": "A soft flute, leaves.",
+   "dialogue": [
+    {
+     "who": "@hidimbi",
+     "line": "I would have none else for my husband save thee!",
+     "lang": "hi",
+     "lines": "17784-17785"
+    },
+    {
+     "who": "@bhima",
+     "line": "Who can abandon his sleeping mother and brothers?",
+     "lang": "hi",
+     "lines": "17796-17798"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "route_note": "Hero on screen or hero action: 3D rig, Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Varanavata",
+   "assets": {
+    "megascans": [
+     "MS-bac1254c"
+    ],
+    "freesound": [
+     "FS-711031",
+     "FS-843855"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "17759-17816",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E06-12-03",
+   "scene": "sc12",
+   "dur": 22,
+   "chars": [
+    "@bhima",
+    "@hidimba",
+    "@hidimbi"
+   ],
+   "beat": "action",
+   "shot_type": "wide_action",
+   "panel": "dragged_away",
+   "camera": "Wide, 24mm, whip pan then tracking right",
+   "lens_mm": 24,
+   "camera_move": "whip pan",
+   "action": "Hidimba rushes down to kill his sister; Bhima stops him and drags him away so as not to wake his family.",
+   "frame": "Glade. Hidimba (RIGHT) crashing down the trunk toward Hidimbi; Bhima (LEFT) springing up between them, catching the Rakshasa's arm and hauling him off to the right through the trees.",
+   "motion": [
+    "0-8s: Hidimba drops and charges; whip pan to Bhima rising.",
+    "8-22s: Bhima drags him thirty-two cubits away, trees shaking."
+   ],
+   "sound": "Roar, impacts on earth, branches.",
+   "dialogue": [
+    {
+     "who": "@bhima",
+     "line": "What need is there for thee to awaken these persons sleeping so comfortably?",
+     "lang": "hi",
+     "lines": "17889-17890"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "route_note": "Hero on screen or hero action: 3D rig, Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Varanavata",
+   "assets": {
+    "freesound": [
+     "FS-265554",
+     "FS-188949",
+     "FS-543893",
+     "FS-624737"
+    ],
+    "built": [
+     "FX-dust_burst"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "17876-17904, 17927-17934",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E06-12-04",
+   "scene": "sc12",
+   "dur": 18,
+   "chars": [
+    "@kunti",
+    "@yudhishthira",
+    "@bhima",
+    "@arjuna",
+    "@nakula",
+    "@sahadeva",
+    "@hidimbi"
+   ],
+   "beat": "reaction",
+   "shot_type": "medium",
+   "panel": "the_east_is_reddening",
+   "camera": "Medium, 40mm, locked off",
+   "lens_mm": 40,
+   "camera_move": "locked off",
+   "action": "The family wake to see Bhima wrestling the Rakshasa; Arjuna urges him to finish before dawn, when Rakshasas grow stronger.",
+   "frame": "Red pre-dawn light. LEFT: Kunti and the brothers on their feet, Hidimbi beside Kunti. Arjuna steps forward, calling out to the fight off-screen right.",
+   "motion": [
+    "0-18s: hold; dust from the fight drifts across the frame."
+   ],
+   "sound": "Fight sounds off-screen, birds waking.",
+   "dialogue": [
+    {
+     "who": "@arjuna",
+     "line": "The east is reddening. The Rakshasa becometh stronger by break of day; hasten, O Bhima!",
+     "lang": "hi",
+     "lines": "17993-17996"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero on screen or hero action: 3D rig, Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Varanavata",
+   "assets": {
+    "megascans": [
+     "MS-bac1254c"
+    ],
+    "built": [
+     "UE-Free_Mega_Tree"
+    ],
+    "freesound": [
+     "FS-264938"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "17951-17998",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E06-12-05",
+   "scene": "sc12",
+   "dur": 22,
+   "chars": [
+    "@bhima",
+    "@hidimba"
+   ],
+   "beat": "climax",
+   "shot_type": "action",
+   "panel": "hundred_whirls",
+   "camera": "Wide, 24mm, low angle, locked off",
+   "lens_mm": 24,
+   "camera_move": "locked off",
+   "action": "Bhima whirls the Rakshasa a hundred times and kills him; the death is seen only as a silhouette and heard as a yell like a wet drum.",
+   "frame": "Low angle against a red dawn sky: Bhima's silhouette raising the huge black silhouette of Hidimba overhead. Bare sal trunks frame the shot. No wounds, no blood, only shapes.",
+   "motion": [
+    "0-12s: the silhouette whirls; dust spirals.",
+    "12-16s: he dashes the shape down out of frame; a single deep yell.",
+    "16-22s: silence; birds burst from the trees; dawn light floods in."
+   ],
+   "sound": "Whirl wind, one huge yell, then birds.",
+   "dialogue": [],
+   "grade": "S",
+   "route": "3d",
+   "route_note": "Hero on screen or hero action: 3D rig, Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Varanavata",
+   "assets": {
+    "freesound": [
+     "FS-265554",
+     "FS-188949",
+     "FS-651500"
+    ],
+    "built": [
+     "FX-shockwave"
+    ],
+    "mixamo": [
+     "MX-Pro_Melee_Axe_Pack_zip_unarmed_idle"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "18002-18026",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E06-13-01",
+   "scene": "sc13",
+   "dur": 16,
+   "chars": [
+    "@bhima",
+    "@yudhishthira",
+    "@hidimbi"
+   ],
+   "beat": "twist",
+   "shot_type": "medium",
+   "panel": "do_not_slay_a_woman",
+   "camera": "Medium, 40mm, slow push-in",
+   "lens_mm": 40,
+   "camera_move": "slow push-in",
+   "action": "Bhima turns on Hidimbi; Yudhishthira forbids him to harm a woman.",
+   "frame": "Morning glade. LEFT: Bhima advancing. RIGHT: Hidimbi standing her ground. Yudhishthira steps between them, hand raised.",
+   "motion": [
+    "0-16s: push-in as Yudhishthira speaks; Bhima stops."
+   ],
+   "sound": "Morning birds.",
+   "dialogue": [
+    {
+     "who": "@yudhishthira",
+     "line": "O Bhima, however enraged, do not slay a woman.",
+     "lang": "hi",
+     "lines": "18052-18053"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero on screen or hero action: 3D rig, Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Varanavata",
+   "assets": {
+    "megascans": [
+     "MS-bac1254c"
+    ],
+    "built": [
+     "UE-Free_Mega_Tree"
+    ],
+    "mixamo": [
+     "MX-Gestures_Pack_Basic_zip_shaking_head_no"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "18048-18056",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E06-13-02",
+   "scene": "sc13",
+   "dur": 18,
+   "chars": [
+    "@hidimbi",
+    "@kunti",
+    "@yudhishthira"
+   ],
+   "beat": "setup",
+   "shot_type": "two_shot",
+   "panel": "the_condition",
+   "camera": "Two-shot, 50mm, locked off",
+   "lens_mm": 50,
+   "camera_move": "locked off",
+   "action": "With joined palms Hidimbi asks Kunti for Bhima as her husband; Yudhishthira agrees on one condition: by day only, and back by nightfall.",
+   "frame": "LEFT: Kunti seated on a root, Yudhishthira behind her. RIGHT: Hidimbi kneeling with joined palms.",
+   "motion": [
+    "0-10s: Hidimbi pleads.",
+    "10-18s: Yudhishthira gives the condition; Hidimbi bows to the ground."
+   ],
+   "sound": "Morning forest, soft drone.",
+   "dialogue": [
+    {
+     "who": "@hidimbi",
+     "line": "I have chosen this son of thine, this tiger among men, as my husband.",
+     "lang": "hi",
+     "lines": "18066-18068"
+    },
+    {
+     "who": "@yudhishthira",
+     "line": "But thou must bring back Bhimasena hither every day at nightfall.",
+     "lang": "hi",
+     "lines": "18096-18097"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero on screen or hero action: 3D rig, Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Varanavata",
+   "assets": {
+    "megascans": [
+     "MS-bac1254c"
+    ],
+    "mixamo": [
+     "MX-Praying_fbx_Praying"
+    ],
+    "freesound": [
+     "FS-266414"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "18060-18097",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E06-13-03",
+   "scene": "sc13",
+   "dur": 16,
+   "chars": [
+    "@hidimbi",
+    "@bhima"
+   ],
+   "beat": "transition",
+   "shot_type": "sky",
+   "panel": "through_the_skies",
+   "camera": "Extreme wide, 24mm, aerial glide",
+   "lens_mm": 24,
+   "camera_move": "aerial glide",
+   "action": "Hidimbi takes Bhima up and flies with him over mountain peaks, lotus lakes and river islands.",
+   "frame": "Aerial: snow peaks and green valleys, a lotus lake far below, two small figures flying across the sky in a curve of wind-blown cloth.",
+   "motion": [
+    "0-16s: glide alongside; the land turns beneath them."
+   ],
+   "sound": "Wind, a soaring flute.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Drive from our Blender/Unreal layout render of L_Himalaya sky plate (depth pass + locked first frame); Hidimbi and Bhima in flight stay 3D and are composited on top (Decision A).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "assets": {
+    "polyhaven": [
+     "PO-lakeside_dawn"
+    ],
+    "freesound": [
+     "FS-843855",
+     "FS-711031"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "18104-18118",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E06-13-04",
+   "scene": "sc13",
+   "dur": 20,
+   "chars": [
+    "@bhima",
+    "@hidimbi",
+    "@ghatotkacha"
+   ],
+   "beat": "reveal",
+   "shot_type": "sacred",
+   "panel": "pot_headed_son",
+   "camera": "Symmetrical wide, 35mm, locked off",
+   "lens_mm": 35,
+   "camera_move": "locked off",
+   "action": "Their son is born and grows to youth within the hour; bald as a water pot, he bows and touches his parents' feet, and they name him Ghatotkacha.",
+   "frame": "A hilltop at sunrise, centred and symmetrical. Bhima LEFT, Hidimbi RIGHT. Between them a young Rakshasa, huge already, bald round head, long ears, copper lips, kneeling to touch their feet. Warm halo of morning light behind him.",
+   "motion": [
+    "0-8s: a glow rises where the child stands; he grows in a single breath of light.",
+    "8-20s: he kneels and touches their feet; Bhima's hand on his bald head."
+   ],
+   "sound": "A rising choral drone, then a laugh.",
+   "dialogue": [
+    {
+     "who": "@hidimbi",
+     "line": "His head is bald like a water pot. Let him be called Ghatotkacha.",
+     "lang": "hi",
+     "lines": "18136-18138"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "route_note": "Hero on screen or hero action: 3D rig, Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Varanavata",
+   "assets": {
+    "planned": [
+     "PLAN-072"
+    ],
+    "built": [
+     "FX-sacred_ring"
+    ],
+    "freesound": [
+     "FS-553453"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "18118-18140",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E06-13-05",
+   "scene": "sc13",
+   "dur": 15,
+   "chars": [
+    "@ghatotkacha",
+    "@hidimbi"
+   ],
+   "beat": "resolution",
+   "shot_type": "medium",
+   "panel": "goes_north",
+   "camera": "Medium wide, 35mm, slow dolly back",
+   "lens_mm": 35,
+   "camera_move": "dolly back",
+   "action": "Ghatotkacha promises to come whenever his father needs him and goes north; Hidimbi leaves with a new appointment.",
+   "frame": "Forest edge. Ghatotkacha, joined palms raised to the Pandavas off-screen LEFT, then turning and striding north into mist; Hidimbi rises into the air behind him.",
+   "motion": [
+    "0-8s: his promise, palms joined.",
+    "8-15s: dolly back as he vanishes into the mist."
+   ],
+   "sound": "Wind, a far roar of joy.",
+   "dialogue": [
+    {
+     "who": "@ghatotkacha",
+     "line": "Whenever you have need of me, I will come.",
+     "lang": "hi",
+     "lines": "18146-18148"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero on screen or hero action: 3D rig, Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Varanavata",
+   "assets": {
+    "planned": [
+     "PLAN-072"
+    ],
+    "freesound": [
+     "FS-669113"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "18144-18152",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E06-14-01",
+   "scene": "sc14",
+   "dur": 14,
+   "chars": [
+    "@vyasa",
+    "@kunti",
+    "@yudhishthira",
+    "@bhima",
+    "@arjuna",
+    "@nakula",
+    "@sahadeva"
+   ],
+   "beat": "setup",
+   "shot_type": "establishing_wide",
+   "panel": "vyasa_leads",
+   "camera": "Extreme wide, 24mm, slow crane down",
+   "lens_mm": 24,
+   "camera_move": "crane down",
+   "action": "Disguised as ascetics in bark and matted hair, the Pandavas meet Vyasa, who leads them into the town of Ekachakra.",
+   "frame": "Morning: a small town of mud walls and thatch beside fields, a path in. A tall old sage leads six figures in bark cloth with matted hair toward the gate. Figures small.",
+   "motion": [
+    "0-14s: crane down as the group reaches the gate."
+   ],
+   "sound": "Village morning, cattle bells, birds.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Drive from our Blender/Unreal layout render of the Ekachakra zone of L_Varanavata (depth pass + locked first frame); Vyasa and the family stay 3D and are composited on top (Decision A).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Varanavata",
+   "assets": {
+    "built": [
+     "UE-Asian_Village"
+    ],
+    "megascans": [
+     "MS-0311f445"
+    ],
+    "sketchfab": [
+     "SK-6366839b2e"
+    ],
+    "freesound": [
+     "FS-686832",
+     "FS-359125"
+    ],
+    "india_pack": [
+     "thatched_hut"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "18165-18198",
+    "verdict": "dramatised"
+   }
+  },
+  {
+   "id": "E06-14-02",
+   "scene": "sc14",
+   "dur": 16,
+   "chars": [
+    "@kunti",
+    "@yudhishthira",
+    "@bhima",
+    "@arjuna",
+    "@nakula",
+    "@sahadeva"
+   ],
+   "beat": "setup",
+   "shot_type": "medium",
+   "panel": "half_for_bhima",
+   "camera": "Medium, 40mm, locked off",
+   "lens_mm": 40,
+   "camera_move": "locked off",
+   "action": "Every evening Kunti divides the alms: half to Bhima alone, half for everyone else.",
+   "frame": "Lamp-lit corner of the host's house. Kunti in the centre with a heap of alms on a leaf; she pushes one half to Bhima, the other half to the five. Bhima grins; the others laugh.",
+   "motion": [
+    "0-16s: hold; the division, the grin, the laugh."
+   ],
+   "sound": "Lamp, quiet laughter, crickets.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "3d",
+   "route_note": "Hero on screen or hero action: 3D rig, Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Varanavata",
+   "assets": {
+    "sketchfab": [
+     "SK-6366839b2e"
+    ],
+    "freesound": [
+     "FS-680476"
+    ],
+    "mixamo": [
+     "MX-Sitting_fbx_Sitting"
+    ],
+    "india_pack": [
+     "deepam",
+     "matka"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "18241-18252",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E06-14-03",
+   "scene": "sc14",
+   "dur": 18,
+   "chars": [
+    "@ekachakra_brahmana",
+    "@brahmana_wife",
+    "@brahmana_daughter",
+    "@brahmana_son",
+    "@kunti"
+   ],
+   "beat": "twist",
+   "shot_type": "medium",
+   "panel": "vaka_tribute",
+   "camera": "Medium wide, 35mm, slow push-in",
+   "lens_mm": 35,
+   "camera_move": "slow push-in",
+   "action": "Kunti hears the host family wailing; the Brahmana tells her of the Rakshasa Vaka and his tribute: a cart of rice, two buffaloes and the man who brings them.",
+   "frame": "The host's inner courtyard. RIGHT: the Brahmana, his wife, a young daughter and a small son clutching a blade of grass, in tears. LEFT: Kunti in the doorway.",
+   "motion": [
+    "0-8s: the little boy waves his grass blade like a weapon; nobody smiles.",
+    "8-18s: push-in on the Brahmana as he explains."
+   ],
+   "sound": "Weeping, a cow outside.",
+   "dialogue": [
+    {
+     "who": "@ekachakra_brahmana",
+     "line": "His food is a cart-load of rice, two buffaloes, and a human being who conveyeth them unto him.",
+     "lang": "hi",
+     "lines": "18516-18517"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero on screen or hero action: 3D rig, Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Varanavata",
+   "assets": {
+    "megascans": [
+     "MS-0311f445"
+    ],
+    "sketchfab": [
+     "SK-6366839b2e",
+     "SK-52704a4f28"
+    ],
+    "mixamo": [
+     "MX-Crying_fbx_Crying"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "18256-18270, 18508-18535",
+    "verdict": "dramatised"
+   }
+  },
+  {
+   "id": "E06-14-04",
+   "scene": "sc14",
+   "dur": 19,
+   "chars": [
+    "@kunti",
+    "@ekachakra_brahmana"
+   ],
+   "beat": "twist",
+   "shot_type": "two_shot",
+   "panel": "five_sons",
+   "camera": "Two-shot, 50mm, locked off",
+   "lens_mm": 50,
+   "camera_move": "locked off",
+   "action": "Kunti offers one of her five sons in his place; the Brahmana refuses to let a guest die for him.",
+   "frame": "LEFT: Kunti, calm, facing right. RIGHT: the Brahmana, aghast, shaking his head.",
+   "motion": [
+    "0-10s: Kunti speaks.",
+    "10-19s: he refuses; she holds his gaze."
+   ],
+   "sound": "Quiet courtyard.",
+   "dialogue": [
+    {
+     "who": "@kunti",
+     "line": "I have five sons, O Brahmana; let one of them go, carrying the tribute in thy behalf.",
+     "lang": "hi",
+     "lines": "18557-18558"
+    },
+    {
+     "who": "@ekachakra_brahmana",
+     "line": "To save my own life I shall never suffer this to be done.",
+     "lang": "hi",
+     "lines": "18562-18563"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero on screen or hero action: 3D rig, Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Varanavata",
+   "assets": {
+    "megascans": [
+     "MS-0311f445"
+    ],
+    "mixamo": [
+     "MX-Gestures_Pack_Basic_zip_shaking_head_no"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "18553-18575",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E06-14-05",
+   "scene": "sc14",
+   "dur": 18,
+   "chars": [
+    "@yudhishthira",
+    "@kunti",
+    "@bhima"
+   ],
+   "beat": "resolution",
+   "shot_type": "two_shot",
+   "panel": "reads_his_face",
+   "camera": "Two-shot, 65mm, rack focus",
+   "lens_mm": 65,
+   "camera_move": "rack focus",
+   "action": "Yudhishthira reads the task in Bhima's face and asks his mother; she explains, and he trusts that Bhima will come back.",
+   "frame": "Evening. Foreground LEFT: Yudhishthira and Kunti in low conversation. Background RIGHT: Bhima stretching his shoulders, cheerful.",
+   "motion": [
+    "0-8s: focus on Bhima; Yudhishthira watches him.",
+    "8-18s: rack to Yudhishthira and Kunti as they speak."
+   ],
+   "sound": "Evening village, lamps.",
+   "dialogue": [
+    {
+     "who": "@kunti",
+     "line": "Bhima will, at my command, do this great deed for the good of the Brahmana and the liberation of this town.",
+     "lang": "hi",
+     "lines": "18625-18627"
+    },
+    {
+     "who": "@yudhishthira",
+     "line": "Bhima will certainly come back with life, after having slain the cannibal.",
+     "lang": "hi",
+     "lines": "18698-18699"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero on screen or hero action: 3D rig, Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Varanavata",
+   "assets": {
+    "megascans": [
+     "MS-0311f445"
+    ],
+    "freesound": [
+     "FS-680476"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "18618-18702",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E06-15-01",
+   "scene": "sc15",
+   "dur": 16,
+   "chars": [
+    "@bhima"
+   ],
+   "beat": "setup",
+   "shot_type": "wide_action",
+   "panel": "eats_the_tribute",
+   "camera": "Wide, 28mm, slow push-in",
+   "lens_mm": 28,
+   "camera_move": "slow push-in",
+   "action": "At dawn Bhima drives the tribute cart into Vaka's forest, calls the Rakshasa by name, and sits down to eat the food himself.",
+   "frame": "A clearing at the forest edge: an ox cart heaped with cooked rice, two buffaloes standing yoked, Bhima seated cross-legged eating with gusto, shouting into the trees.",
+   "motion": [
+    "0-16s: push-in; he calls out between mouthfuls."
+   ],
+   "sound": "Buffalo snorts, birds, Bhima's shout.",
+   "dialogue": [
+    {
+     "who": "@bhima",
+     "line": "Vaka!",
+     "lang": "hi",
+     "lines": "18709-18710"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero on screen or hero action: 3D rig, Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Varanavata",
+   "assets": {
+    "built": [
+     "UE-Fab_Medieval_Carts_low_poly"
+    ],
+    "sketchfab": [
+     "SK-52704a4f28"
+    ],
+    "freesound": [
+     "FS-437078"
+    ],
+    "mixamo": [
+     "MX-Sitting_fbx_Sitting"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "18706-18711",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E06-15-02",
+   "scene": "sc15",
+   "dur": 18,
+   "chars": [
+    "@vaka",
+    "@bhima"
+   ],
+   "beat": "twist",
+   "shot_type": "medium",
+   "panel": "who_is_this_fool",
+   "camera": "Medium, 35mm, low angle, slow push-in",
+   "lens_mm": 35,
+   "camera_move": "slow push-in",
+   "action": "Vaka comes out, red-eyed, red-bearded, mouth from ear to ear, and finds a man eating his food; Bhima smiles and keeps eating with his face turned away.",
+   "frame": "RIGHT: Vaka, mountain-sized, red hair and beard, a furrowed brow of three lines, earth sinking under his tread. LEFT foreground: Bhima's back and shoulder, still eating, not turning.",
+   "motion": [
+    "0-10s: Vaka strides in, biting his lip.",
+    "10-18s: he roars the question; Bhima smiles, one glance, keeps eating."
+   ],
+   "sound": "Heavy footsteps, growl.",
+   "dialogue": [
+    {
+     "who": "@vaka",
+     "line": "Who is this fool who eateth in my very sight the food intended for me?",
+     "lang": "hi",
+     "lines": "18721-18722"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "route_note": "Hero on screen or hero action: 3D rig, Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Varanavata",
+   "assets": {
+    "freesound": [
+     "FS-188949",
+     "FS-543893",
+     "FS-810709"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "18715-18728",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E06-15-03",
+   "scene": "sc15",
+   "dur": 20,
+   "chars": [
+    "@bhima",
+    "@vaka"
+   ],
+   "beat": "action",
+   "shot_type": "action",
+   "panel": "tree_combat",
+   "camera": "Wide, 24mm, whip pans",
+   "lens_mm": 24,
+   "camera_move": "whip pans",
+   "action": "Vaka strikes Bhima's back with both arms; Bhima finishes eating, washes, then catches a hurled tree in his left hand; trees fly until the clearing is bare.",
+   "frame": "The clearing. Vaka (RIGHT) tearing up a tree by the roots and hurling it; Bhima (LEFT) catching it one-handed, smiling. Uprooted trunks and dust everywhere.",
+   "motion": [
+    "0-6s: the double blow lands on Bhima's back; he does not look up.",
+    "6-14s: he stands, catches the tree.",
+    "14-20s: whip pans between hurled trunks; the clearing is stripped bare."
+   ],
+   "sound": "Wood cracks, roars, impacts.",
+   "dialogue": [],
+   "grade": "S",
+   "route": "3d",
+   "route_note": "Hero on screen or hero action: 3D rig, Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Varanavata",
+   "assets": {
+    "freesound": [
+     "FS-265554",
+     "FS-188949",
+     "FS-543893",
+     "FS-624737",
+     "FS-651500"
+    ],
+    "built": [
+     "FX-dust_burst"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "18728-18741",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E06-15-04",
+   "scene": "sc15",
+   "dur": 18,
+   "chars": [
+    "@bhima",
+    "@vaka"
+   ],
+   "beat": "climax",
+   "shot_type": "action",
+   "panel": "bent_double",
+   "camera": "Wide, 28mm, low angle, locked off silhouette",
+   "lens_mm": 28,
+   "camera_move": "locked off",
+   "action": "They grapple until the earth trembles; Bhima presses Vaka down and breaks him over his knee, seen only as a silhouette; Vaka's kin come out and swear to stop eating men.",
+   "frame": "Against a pale dust-filled sky, two huge silhouettes locked together among broken trunks; then one silhouette bent over the other's knee. No wounds, no blood.",
+   "motion": [
+    "0-8s: the grapple; trees break behind them.",
+    "8-12s: the bend; one great yell, cut to silence.",
+    "12-18s: Vaka's kin creep out of the trees; Bhima speaks to them; they bow."
+   ],
+   "sound": "Grapple, one yell, silence, then Bhima's voice.",
+   "dialogue": [
+    {
+     "who": "@bhima",
+     "line": "Do not ever again kill human beings. If ye kill men, ye will have to die even as Vaka.",
+     "lang": "hi",
+     "lines": "18770-18772"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "route_note": "Hero on screen or hero action: 3D rig, Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Varanavata",
+   "assets": {
+    "freesound": [
+     "FS-265554",
+     "FS-188949",
+     "FS-784476"
+    ],
+    "built": [
+     "FX-shockwave"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "18742-18778",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E06-15-05",
+   "scene": "sc15",
+   "dur": 18,
+   "chars": [
+    "@ekachakra_brahmana"
+   ],
+   "beat": "resolution",
+   "shot_type": "crowd",
+   "panel": "town_festival",
+   "camera": "Wide, 28mm, slow crane up",
+   "lens_mm": 28,
+   "camera_move": "crane up",
+   "action": "Next morning the townspeople find the Rakshasa at the gate, are amazed, and hold a festival; the host Brahmana says only that a Brahmana skilled in mantras did it.",
+   "frame": "Ekachakra gate in morning sun: the townspeople, hundreds strong, gathered and turned toward a great dark shape at the gate kept behind the crowd and out of focus; flower garlands, drums, Brahmanas being honoured.",
+   "motion": [
+    "0-18s: crane up from the crowd's backs to the festive town; the host Brahmana in the middle, keeping his secret."
+   ],
+   "sound": "Festival drums, cheering, temple bells.",
+   "dialogue": [
+    {
+     "who": "@ekachakra_brahmana",
+     "line": "A certain high-souled Brahmana, skilled in mantras, carried the food for that Rakshasa today.",
+     "lang": "hi",
+     "lines": "18796-18801"
+    }
+   ],
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Drive from our Blender/Unreal layout render of the Ekachakra gate of L_Varanavata (depth pass + locked first frame); the host Brahmana stay 3D and are composited on top (Decision A).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Varanavata",
+   "assets": {
+    "built": [
+     "UE-Asian_Village"
+    ],
+    "planned": [
+     "PLAN-025"
+    ],
+    "freesound": [
+     "FS-675102",
+     "FS-506117",
+     "FS-271626"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "18782-18811",
+    "verdict": "canon"
+   }
+  }
+ ]
+}

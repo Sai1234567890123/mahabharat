@@ -1,0 +1,3 @@
+# The game-ready props ship their meshes (world/kurukshetra/.gitignore ignores *.fbx and *.blend for generated hero models).
+!*.fbx
+!*.blend

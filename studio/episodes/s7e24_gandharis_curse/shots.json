@@ -1,0 +1,3672 @@
+{
+ "episode": "s7e24_gandharis_curse",
+ "season": 7,
+ "ep": 24,
+ "title": "Gandhari's Curse",
+ "runtime_s": 1200,
+ "aspect": "16:9 with 9:16 safe centre band",
+ "source": "Ganguli, Stri Parva (mahabharat-research/source/B11-stri.txt) lines 155-452 and 724-2147 (B11C002-B11C007, B11C010-B11C027); one beat from Shanti Parva (B12-shanti.txt 60-64, 431-435); bookend from Adi Parva (B01-adi.txt 461-483)",
+ "location": "After the war: Hastinapura at first light, the road and the sand flats by the Ganga, the field of Kurukshetra from afternoon to night (wreckage, ornaments, smoke, birds, pyres; never a body), the Ganga at dawn, and Vyasa's hermitage. Vedic era: unstitched cloth, no glass, no paper, no stone idols, no stirrups.",
+ "scenes": [
+  {
+   "id": "sc01",
+   "title": "Vidura's Consolation and the City Wails",
+   "dur_s": 80,
+   "lines": "155-452, 724-769",
+   "verdict": "canon + dramatised",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "world_code": "HST",
+   "location": "Dhritarashtra's private hall in Hastinapura at night, then the city gate at first light; Vidura's teaching as painted cards",
+   "screen_direction": "Dhritarashtra LEFT on the floor facing right; Vidura RIGHT kneeling facing left. Cars leave the gate moving left to right (toward the field)."
+  },
+  {
+   "id": "sc02",
+   "title": "Three Who Fled",
+   "dur_s": 65,
+   "lines": "777-827",
+   "verdict": "canon",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "world_code": "GNG",
+   "location": "The road from Hastinapura toward the Ganga, two miles out, before sunrise",
+   "screen_direction": "The king's cars LEFT, travelling left to right; Kripa, Ashvatthama and Kritavarma enter RIGHT facing left, and leave to three sides."
+  },
+  {
+   "id": "sc03",
+   "title": "Like a Flight of She-Ospreys",
+   "dur_s": 65,
+   "lines": "835-860",
+   "verdict": "canon",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "world_code": "GNG",
+   "location": "Near the banks of the Ganga, morning; the Kuru women's cars halted on the sand",
+   "screen_direction": "Kaurava elders and the Kuru women LEFT facing right; the Pandavas, Krishna and Draupadi enter RIGHT facing left."
+  },
+  {
+   "id": "sc04",
+   "title": "The Iron Bhima",
+   "dur_s": 90,
+   "lines": "860-900",
+   "verdict": "canon",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "world_code": "GNG",
+   "location": "The meeting ground near the Ganga, morning",
+   "screen_direction": "Dhritarashtra LEFT facing right; Yudhishthira, Bhima and Krishna RIGHT facing left; Sanjaya behind the king, LEFT."
+  },
+  {
+   "id": "sc05",
+   "title": "Thy Own Fault",
+   "dur_s": 60,
+   "lines": "908-948",
+   "verdict": "canon",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "world_code": "GNG",
+   "location": "The meeting ground near the Ganga, late morning",
+   "screen_direction": "Dhritarashtra LEFT facing right; Krishna RIGHT facing left; the four brothers RIGHT behind Krishna."
+  },
+  {
+   "id": "sc06",
+   "title": "Where Righteousness Is",
+   "dur_s": 85,
+   "lines": "956-1008",
+   "verdict": "canon + dramatised",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "world_code": "GNG",
+   "location": "Gandhari's halt near the Ganga, a cloth awning on poles; one memory beat in her chamber at Hastinapura",
+   "screen_direction": "Gandhari LEFT facing right; the Pandavas and Krishna RIGHT facing left; Vyasa enters CENTRE, between them."
+  },
+  {
+   "id": "sc07",
+   "title": "One Crutch",
+   "dur_s": 70,
+   "lines": "1016-1072",
+   "verdict": "canon",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "world_code": "GNG",
+   "location": "Gandhari's halt near the Ganga, noon",
+   "screen_direction": "Gandhari LEFT facing right; Bhima RIGHT facing left."
+  },
+  {
+   "id": "sc08",
+   "title": "The Toenail",
+   "dur_s": 95,
+   "lines": "1076-1125",
+   "verdict": "canon",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "world_code": "GNG",
+   "location": "Gandhari's halt near the Ganga, afternoon; then Kunti's halt beside it",
+   "screen_direction": "Gandhari LEFT facing right; Yudhishthira RIGHT facing left, bowing toward her; Arjuna moves to the rear of Krishna (RIGHT, deeper). Kunti and Draupadi enter RIGHT."
+  },
+  {
+   "id": "sc09",
+   "title": "The Divine Eye",
+   "dur_s": 90,
+   "lines": "1141-1271",
+   "verdict": "canon + dramatised",
+   "matched_ue5_world": "/Game/Kurukshetra/L_Kurukshetra",
+   "world_code": "KRK",
+   "location": "Kurukshetra after the war, late afternoon: broken chariots, fallen standards, ornaments in the dust, smoke, wheeling birds. No bodies in frame, ever.",
+   "screen_direction": "Gandhari LEFT facing right toward the field; Krishna RIGHT beside her facing left. The field lies to screen right."
+  },
+  {
+   "id": "sc10",
+   "title": "Alas, O Son",
+   "dur_s": 80,
+   "lines": "1269-1411",
+   "verdict": "canon + dramatised",
+   "matched_ue5_world": "/Game/Kurukshetra/L_Kurukshetra",
+   "world_code": "KRK",
+   "location": "Kurukshetra, the place where Duryodhana fell, late afternoon",
+   "screen_direction": "Gandhari LEFT facing right; the son is always out of frame, below frame right; Kunti and Krishna RIGHT."
+  },
+  {
+   "id": "sc11",
+   "title": "The Widows",
+   "dur_s": 90,
+   "lines": "1419-1730",
+   "verdict": "canon + dramatised",
+   "matched_ue5_world": "/Game/Kurukshetra/L_Kurukshetra",
+   "world_code": "KRK",
+   "location": "Kurukshetra at sunset: the young widows among broken cars; Drona's pyre at the far edge",
+   "screen_direction": "No confrontation; widows move right to left across the field toward the Ganga side; Drona's pyre on screen right."
+  },
+  {
+   "id": "sc12",
+   "title": "The Curse",
+   "dur_s": 100,
+   "lines": "1902-1960",
+   "verdict": "canon",
+   "matched_ue5_world": "/Game/Kurukshetra/L_Kurukshetra",
+   "world_code": "KRK",
+   "location": "Kurukshetra at dusk, a clear patch of trampled red earth, broken standards behind",
+   "screen_direction": "Gandhari LEFT facing right; Krishna RIGHT facing left; the Pandavas RIGHT behind Krishna. The line is never crossed."
+  },
+  {
+   "id": "sc13",
+   "title": "Fires Like Planets",
+   "dur_s": 75,
+   "lines": "1966-2064",
+   "verdict": "canon",
+   "matched_ue5_world": "/Game/Kurukshetra/L_Kurukshetra",
+   "world_code": "KRK",
+   "location": "Kurukshetra at night: hundreds of funeral pyres",
+   "screen_direction": "Dhritarashtra LEFT facing right; Yudhishthira RIGHT facing left; pyres fill the background."
+  },
+  {
+   "id": "sc14",
+   "title": "Water for Karna",
+   "dur_s": 100,
+   "lines": "2072-2131; B12 60-64, 431-435",
+   "verdict": "canon + dramatised",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "world_code": "GNG",
+   "location": "The broad Ganga at dawn: high earthen banks, broad sand shores, the women offering water",
+   "screen_direction": "Kunti LEFT facing right; her sons RIGHT facing left, standing waist-deep in the river."
+  },
+  {
+   "id": "sc15",
+   "title": "The Last Leaf",
+   "dur_s": 55,
+   "lines": "B01 461-483; B11 2130-2147",
+   "verdict": "added",
+   "matched_ue5_world": "/Game/Unbuilt/L_Hermitage",
+   "world_code": "VYC",
+   "location": "Vyasa's hermitage at dawn (the S1E01 sc01 set): banyan, misted river, fire altar, palm-leaf bundles",
+   "screen_direction": "Vyasa LEFT facing right; Ganesha RIGHT facing left, the fire altar CENTRE (matches S1E01 sc01 S06)."
+  }
+ ],
+ "shots": [
+  {
+   "id": "E24-01-01",
+   "scene": "sc01",
+   "dur": 16,
+   "chars": [
+    "@dhritarashtra",
+    "@vidura"
+   ],
+   "beat": "hook",
+   "shot_type": "medium",
+   "panel": "king_on_the_floor",
+   "camera": "Medium wide, 35mm, slow push-in at floor height",
+   "lens_mm": 35,
+   "camera_move": "slow push-in",
+   "action": "The old blind king lies stretched on the floor of his hall; Vidura kneels and lifts his shoulders.",
+   "frame": "Lamplit private hall: the old Dhritarashtra (S7E24 variant) lying on his side on a woven floor mat, crown set aside on a low stool, his clouded eyes open on nothing. Vidura kneels at frame right, one hand under the king's shoulder. Lamp pillars, deep blue shadow.",
+   "motion": [
+    "0-6s: slow push at floor height; the king's breath shakes his shoulders",
+    "6-16s: Vidura lifts him to sitting as he speaks"
+   ],
+   "sound": "Room tone, oil lamps hissing, the king's ragged breath.",
+   "dialogue": [
+    {
+     "who": "@vidura",
+     "line": "Rise, O king! Why art thou stretched on the earth? Union is certain to end in separation; life is sure to end in death.",
+     "lang": "hi",
+     "lines": "164-168"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "assets": {
+    "built": [
+     "HST-throne_hall",
+     "HST-lamp_pillar"
+    ],
+    "megascans": [
+     "MS-ef9d1118"
+    ],
+    "mixamo": [
+     "MX-Kneeling_Idle_fbx_Kneeling_Idle"
+    ],
+    "india_pack": [
+     "deepam"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "155-168",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E24-01-02",
+   "scene": "sc01",
+   "dur": 18,
+   "chars": [],
+   "beat": "setup",
+   "shot_type": "insert",
+   "panel": "card_caravan_and_pots",
+   "camera": "Painted card, flat, slow lateral slide",
+   "lens_mm": 50,
+   "camera_move": "lateral slide",
+   "action": "Vidura's teaching as painted cards: a caravan of all creatures on one road; wind tearing the tops of grass; earthen pots breaking at every stage of the potter's wheel.",
+   "frame": "A painted card in the series' oil style: a long caravan of men, animals and carts on one road toward a low sun, the tops of tall grass bending in the wind in the foreground; the next card a potter's wheel with pots cracking at every stage, wet, dry and fired.",
+   "motion": [
+    "0-9s: slide across the caravan card",
+    "9-18s: dissolve to the potter's wheel; one pot after another cracks soundlessly"
+   ],
+   "sound": "Low bowed drone, wind in grass, a soft clay crack.",
+   "dialogue": [
+    {
+     "who": "@vidura",
+     "line": "All creatures are like members of a caravan bound for the same destination.",
+     "lang": "hi",
+     "lines": "180-181"
+    }
+   ],
+   "grade": "B",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "assets": {
+    "planned": [
+     "PLAN-091"
+    ],
+    "freesound": [
+     "FS-473854",
+     "FS-711106"
+    ],
+    "sketchfab": [
+     "SK-6366839b2e"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "179-181, 278-284",
+    "verdict": "dramatised"
+   }
+  },
+  {
+   "id": "E24-01-03",
+   "scene": "sc01",
+   "dur": 14,
+   "chars": [],
+   "beat": "setup",
+   "shot_type": "insert",
+   "panel": "card_man_in_the_well",
+   "camera": "Painted card, flat, slow tilt down",
+   "lens_mm": 50,
+   "camera_move": "slow tilt down",
+   "action": "The parable card: a man hangs head-down in a pit from creepers, sipping honey, while black and white rats gnaw the roots of the tree and an elephant stands at the mouth.",
+   "frame": "Painted card: a dark pit under a great tree, a man hanging by tangled creepers, jets of honey falling to his lips; at the roots, small black and white rats; at the top, a dark six-faced elephant. Warm honey gold against deep blue.",
+   "motion": [
+    "0-7s: tilt from the elephant down to the hanging man",
+    "7-14s: the rats' teeth work at the roots; honey drips"
+   ],
+   "sound": "Drone continues; bees hum faintly; a slow drip.",
+   "dialogue": [
+    {
+     "who": "@vidura",
+     "line": "Even there, the man continued to hope for existence.",
+     "lang": "hi",
+     "lines": "400-401"
+    }
+   ],
+   "grade": "B",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "assets": {
+    "planned": [
+     "PLAN-091"
+    ],
+    "freesound": [
+     "FS-473854",
+     "FS-843855"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "380-406",
+    "verdict": "dramatised"
+   }
+  },
+  {
+   "id": "E24-01-04",
+   "scene": "sc01",
+   "dur": 16,
+   "chars": [
+    "@dhritarashtra",
+    "@gandhari",
+    "@kunti",
+    "@vidura"
+   ],
+   "beat": "setup",
+   "shot_type": "medium",
+   "panel": "the_queens_come",
+   "camera": "Medium wide, 35mm, locked",
+   "lens_mm": 35,
+   "camera_move": "locked",
+   "action": "The king orders his car and calls for Gandhari, Kunti and all the ladies; they meet and wail; Vidura places them on the cars.",
+   "frame": "Palace forecourt at first light: the old king standing by his car, one hand on its rail; Gandhari (mother-of-the-dead variant) led in with her hand on Kunti's shoulder; ladies behind them in single plain cloths, hair loosened, ornaments cast off. Vidura at frame right gesturing to the waiting cars.",
+   "motion": [
+    "0-6s: the king gives the order without turning his head",
+    "6-16s: Gandhari and Kunti arrive; they reach for each other's hands; Vidura guides them toward the cars"
+   ],
+   "sound": "Morning birds stop; women's wail rises off-screen; wheels creak.",
+   "dialogue": [
+    {
+     "who": "@dhritarashtra",
+     "line": "Bring Gandhari hither without delay, and all the Bharata ladies. Bring hither Kunti also.",
+     "lang": "hi",
+     "lines": "726-727"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "assets": {
+    "built": [
+     "HST-palace",
+     "HST-royal_chariot"
+    ],
+    "planned": [
+     "PLAN-086"
+    ],
+    "mixamo": [
+     "MX-Crying_fbx_Crying"
+    ],
+    "freesound": [
+     "FS-437081"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "724-737",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E24-01-05",
+   "scene": "sc01",
+   "dur": 16,
+   "chars": [],
+   "beat": "transition",
+   "shot_type": "crowd",
+   "panel": "city_wails",
+   "camera": "Extreme wide, 24mm, slow crane up",
+   "lens_mm": 24,
+   "camera_move": "slow crane up",
+   "action": "The cars leave the city; the whole of Hastinapura, children, artisans and traders, follows the king out with a wail; the ladies walk in bevies like a herd of deer.",
+   "frame": "Painted wide of white Hastinapura on its terraces at first light; from the gate a long line of cars and, around them, groups of women in plain single cloths with loosened hair, then townspeople and artisans following. Figures under 4 percent of frame, no faces.",
+   "motion": [
+    "0-8s: crane up over the gate as the cars roll out",
+    "8-16s: the crowd spills down the road toward the plain; dust drifts right"
+   ],
+   "sound": "A wail from the whole city (group walla, recorded), wheels, wind.",
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Crowd wide of the city: drive from our Unreal L_Hastinapur gate layout render (depth + first frame); crowd from PLAN-025 bases dressed in PLAN-086 mourning cloth in the drive render. The royal cars are a 3D layer (HST-royal_chariot) composited on top; no faces.",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "assets": {
+    "built": [
+     "HST-gate_arch",
+     "HST-wall_section"
+    ],
+    "planned": [
+     "PLAN-025",
+     "PLAN-086"
+    ],
+    "freesound": [
+     "FS-743129",
+     "FS-725700"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "737-769",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E24-02-01",
+   "scene": "sc02",
+   "dur": 14,
+   "chars": [],
+   "beat": "setup",
+   "shot_type": "establishing_wide",
+   "panel": "predawn_road",
+   "camera": "Extreme wide, 24mm, slow pan right",
+   "lens_mm": 24,
+   "camera_move": "slow pan right",
+   "action": "Two miles out, before sunrise, the line of cars with torches moves along the road; three chariots come out of the dark toward it.",
+   "frame": "Painted blue pre-dawn plain, the road a pale line, a slow string of cars with small torch flames at left; at right, three chariots without banners approaching. Figures tiny, no faces.",
+   "motion": [
+    "0-7s: pan with the line of cars",
+    "7-14s: the three chariots slow and stop across the road"
+   ],
+   "sound": "Night insects fading, wheels, a horse's huff.",
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Establishing wide of the road: drive from our Unreal L_Ganga road layout render (depth + first frame), pre-dawn grade. The three chariots (SM_krk_rank_chariot_red re-dressed) and the royal cars are 3D layers composited on top.",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "assets": {
+    "megascans": [
+     "MS-229dfc91",
+     "MS-24ce4dc5"
+    ],
+    "polyhaven": [
+     "PO-kiara_9_dusk"
+    ],
+    "freesound": [
+     "FS-403159",
+     "FS-389631"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "777-781",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E24-02-02",
+   "scene": "sc02",
+   "dur": 18,
+   "chars": [
+    "@kripa",
+    "@ashvatthama",
+    "@kritavarma",
+    "@dhritarashtra"
+   ],
+   "beat": "twist",
+   "shot_type": "medium",
+   "panel": "only_three_left",
+   "camera": "Medium, 50mm, slow push-in",
+   "lens_mm": 50,
+   "camera_move": "slow push-in",
+   "action": "Kripa, Ashvatthama and Kritavarma stand before the blind king's car, weeping, and tell him they are the only three left.",
+   "frame": "Three dust-grey warriors in torn armour, no weapons raised, standing at the wheel of the king's car; the king's huge hand on the rail; torchlight from left, blue dawn from right. Ashvatthama keeps his face half turned away.",
+   "motion": [
+    "0-8s: push in as Kripa speaks through tears",
+    "8-18s: the king's hand tightens on the rail"
+   ],
+   "sound": "Torches, a horse shifting, Kripa's choked voice.",
+   "dialogue": [
+    {
+     "who": "@kripa",
+     "line": "Thy royal son, O king, has gone to the region of Indra. We are the only three car-warriors of Duryodhana's army that have escaped with life.",
+     "lang": "hi",
+     "lines": "782-785"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "assets": {
+    "built": [
+     "SM_krk_rank_chariot_red",
+     "SM_krk_horse_team_dark"
+    ],
+    "megascans": [
+     "MS-229dfc91"
+    ],
+    "mixamo": [
+     "MX-Talking_fbx_Talking"
+    ],
+    "freesound": [
+     "FS-389631"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "780-786",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E24-02-03",
+   "scene": "sc02",
+   "dur": 17,
+   "chars": [
+    "@kripa",
+    "@gandhari"
+   ],
+   "beat": "reveal",
+   "shot_type": "over_shoulder",
+   "panel": "kripa_confesses",
+   "camera": "Over-shoulder from behind Gandhari, 85mm, locked",
+   "lens_mm": 85,
+   "camera_move": "locked",
+   "action": "Kripa turns to Gandhari and confesses the night raid on the sleeping camp; they must flee before the Pandavas come.",
+   "frame": "Over Gandhari's shoulder and the tails of her eye-band: Kripa's face, ash on his brow, eyes red. Behind him Kritavarma looks back down the road.",
+   "motion": [
+    "0-10s: Kripa speaks low and fast",
+    "10-17s: Gandhari's head bows a little; no other movement"
+   ],
+   "sound": "Wind; one far crow; silence under the line.",
+   "dialogue": [
+    {
+     "who": "@kripa",
+     "line": "We slaughtered them after entering their camp buried in sleep. Having caused this carnage, we dare not stay. Grant us permission, O queen!",
+     "lang": "hi",
+     "lines": "800-810"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "assets": {
+    "built": [
+     "SM_krk_rank_chariot_red"
+    ],
+    "polyhaven": [
+     "PO-kiara_9_dusk"
+    ],
+    "freesound": [
+     "FS-726317",
+     "FS-222043"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "797-810",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E24-02-04",
+   "scene": "sc02",
+   "dur": 16,
+   "chars": [
+    "@kripa",
+    "@ashvatthama",
+    "@kritavarma"
+   ],
+   "beat": "resolution",
+   "shot_type": "wide_action",
+   "panel": "three_roads",
+   "camera": "Wide, 35mm, high angle, slow crane up",
+   "lens_mm": 35,
+   "camera_move": "slow crane up",
+   "action": "They circumambulate the king, unable to take their eyes from him, mount, and part at a fork before sunrise: Kripa to Hastinapura, Kritavarma to his kingdom, Ashvatthama toward Vyasa's asylum.",
+   "frame": "High wide over a fork in the road: three chariots wheeling apart in three directions, dust trails in the first grey light; the line of the king's cars holds at frame left.",
+   "motion": [
+    "0-6s: they walk around the king's car once",
+    "6-16s: crane up as three chariots split three ways"
+   ],
+   "sound": "Wheels and hooves pulling apart into silence.",
+   "grade": "B",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "assets": {
+    "built": [
+     "SM_krk_rank_chariot_red",
+     "SM_krk_horse_team_dark"
+    ],
+    "megascans": [
+     "MS-24ce4dc5"
+    ],
+    "freesound": [
+     "FS-437081",
+     "FS-403159"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "812-824",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E24-03-01",
+   "scene": "sc03",
+   "dur": 14,
+   "chars": [],
+   "beat": "setup",
+   "shot_type": "establishing_wide",
+   "panel": "pandavas_set_out",
+   "camera": "Extreme wide, 24mm, slow push-in",
+   "lens_mm": 24,
+   "camera_move": "slow push-in",
+   "action": "Yudhishthira and his brothers set out with Krishna, Yuyudhana and Yuyutsu, Draupadi and the Panchala ladies following, toward the Ganga.",
+   "frame": "Painted morning wide of the sand flats by the Ganga, the river a silver band behind; a small group of chariots and walking figures crossing from right to left. Figures under 5 percent of frame.",
+   "motion": [
+    "0-14s: slow push toward the group as dust lifts behind them"
+   ],
+   "sound": "River wind, wheels on sand, no music.",
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Establishing wide of the river flats: drive from our Unreal L_Ganga layout render (depth + first frame). The Pandava group (CAST-yudhishthira, CAST-bhima, CAST-krishna as proxies) is a 3D layer composited on top; no faces at this size.",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "assets": {
+    "megascans": [
+     "MS-f69634bf",
+     "MS-8d9ebfb7"
+    ],
+    "polyhaven": [
+     "PO-river_walk_1"
+    ],
+    "freesound": [
+     "FS-251655",
+     "FS-437081"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "835-844",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E24-03-02",
+   "scene": "sc03",
+   "dur": 16,
+   "chars": [],
+   "beat": "action",
+   "shot_type": "crowd",
+   "panel": "she_ospreys",
+   "camera": "Wide, 28mm, slow lateral track left",
+   "lens_mm": 28,
+   "camera_move": "slow lateral track",
+   "action": "Thousands of Bharata ladies on the bank, arms raised, crying like a flight of she-ospreys.",
+   "frame": "Wide of the Ganga bank: rows of halted cars and, in front of them, many women in plain undyed single cloths with loosened hair, arms raised above their heads; cloth ends whipping in the wind. No face larger than a fingernail.",
+   "motion": [
+    "0-16s: slow track left along the line of raised arms"
+   ],
+   "sound": "A rising group wail (recorded), river wind, cloth flapping.",
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Crowd wide: drive from our Unreal L_Ganga render with PLAN-025 crowd bases in PLAN-086 mourning cloth (depth + first frame). Raised-arm cycle animated in 3D in the drive render; nothing in this shot is closer than a wide.",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "assets": {
+    "planned": [
+     "PLAN-025",
+     "PLAN-086"
+    ],
+    "megascans": [
+     "MS-f69634bf"
+    ],
+    "freesound": [
+     "FS-743129",
+     "FS-726317"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "844-848",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E24-03-03",
+   "scene": "sc03",
+   "dur": 18,
+   "chars": [
+    "@yudhishthira"
+   ],
+   "beat": "twist",
+   "shot_type": "medium",
+   "panel": "accusations",
+   "camera": "Medium, 50mm, slow circling",
+   "lens_mm": 50,
+   "camera_move": "slow orbit",
+   "action": "Yudhishthira stands among the wailing women as they throw their accusations at him.",
+   "frame": "Medium of Yudhishthira in plain white mourning dhoti and uttariya, no crown, head lowered; soft out-of-focus raised arms and loose hair at the frame edges only, no faces in focus.",
+   "motion": [
+    "0-18s: slow half-orbit around him as voices come from every side"
+   ],
+   "sound": "Overlapping women's voices (Hindi, group), river wind.",
+   "dialogue": [
+    {
+     "who": "women (group VO)",
+     "line": "Where is that righteousness of the king, since he has slain sires and brothers and preceptors and sons and friends?",
+     "lang": "hi",
+     "lines": "849-851"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "assets": {
+    "megascans": [
+     "MS-f69634bf"
+    ],
+    "planned": [
+     "PLAN-086"
+    ],
+    "mixamo": [
+     "MX-Gestures_Pack_Basic_zip_look_away_gestur"
+    ],
+    "freesound": [
+     "FS-725706"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "849-855",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E24-03-04",
+   "scene": "sc03",
+   "dur": 17,
+   "chars": [
+    "@yudhishthira",
+    "@bhima",
+    "@arjuna",
+    "@nakula",
+    "@sahadeva",
+    "@dhritarashtra"
+   ],
+   "beat": "setup",
+   "shot_type": "medium",
+   "panel": "five_names",
+   "camera": "Medium wide, 35mm, locked",
+   "lens_mm": 35,
+   "camera_move": "locked",
+   "action": "He passes the women and salutes the feet of his uncle; each brother announces himself by his own name.",
+   "frame": "The old king seated on a low cushion on the sand; Yudhishthira bent to touch his feet; Bhima, Arjuna, Nakula and Sahadeva in a line behind at frame right, all in plain mourning cloth, no armour, no crowns.",
+   "motion": [
+    "0-6s: Yudhishthira bows to the king's feet",
+    "6-17s: each brother steps forward and speaks his name; the king's head turns toward each voice"
+   ],
+   "sound": "Wind drops; five quiet voices.",
+   "dialogue": [
+    {
+     "who": "@yudhishthira",
+     "line": "I am Yudhishthira.",
+     "lang": "hi",
+     "lines": "858-860"
+    },
+    {
+     "who": "@bhima",
+     "line": "I am Bhima.",
+     "lang": "hi",
+     "lines": "858-860"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "assets": {
+    "megascans": [
+     "MS-f69634bf"
+    ],
+    "mixamo": [
+     "MX-Quick_Formal_Bow_fbx_Quick_Formal_Bow"
+    ],
+    "built": [
+     "CAST-yudhishthira",
+     "CAST-bhima"
+    ],
+    "freesound": [
+     "FS-251655"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "856-860",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E24-04-01",
+   "scene": "sc04",
+   "dur": 14,
+   "chars": [
+    "@dhritarashtra",
+    "@yudhishthira"
+   ],
+   "beat": "setup",
+   "shot_type": "two_shot",
+   "panel": "reluctant_embrace",
+   "camera": "Two-shot, 50mm, locked",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "The blind king reluctantly embraces Yudhishthira, says a few words of comfort, and lets go.",
+   "frame": "Profile two-shot: the huge old king (LEFT) holding Yudhishthira (RIGHT) stiffly at arm's length, then briefly to his chest; the king's clouded eyes fixed past Yudhishthira's shoulder.",
+   "motion": [
+    "0-8s: the stiff embrace",
+    "8-14s: he releases him; his face turns, listening, searching"
+   ],
+   "sound": "River wind; the king's heavy breathing.",
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "assets": {
+    "megascans": [
+     "MS-f69634bf"
+    ],
+    "polyhaven": [
+     "PO-river_walk_1"
+    ],
+    "built": [
+     "CAST-yudhishthira"
+    ],
+    "freesound": [
+     "FS-726317"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "860-864",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E24-04-02",
+   "scene": "sc04",
+   "dur": 14,
+   "chars": [
+    "@dhritarashtra"
+   ],
+   "beat": "twist",
+   "shot_type": "hero_closeup",
+   "panel": "fire_of_wrath",
+   "camera": "Close-up, 85mm, slow push-in",
+   "lens_mm": 85,
+   "camera_move": "slow push-in",
+   "action": "The king seeks Bhima, his wrath like a blazing fire fanned by the wind of his grief.",
+   "frame": "Close-up of the old king, white beard, clouded wet eyes, the jaw working; warm side-light from the low sun like firelight, cool blue on the far cheek.",
+   "motion": [
+    "0-14s: slow push; his nostrils flare; his huge hands open and close at the bottom of frame"
+   ],
+   "sound": "Low drone enters; a dry wind rises.",
+   "grade": "S",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "assets": {
+    "polyhaven": [
+     "PO-river_walk_1"
+    ],
+    "freesound": [
+     "FS-473854",
+     "FS-109371"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "864-867",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E24-04-03",
+   "scene": "sc04",
+   "dur": 14,
+   "chars": [
+    "@krishna",
+    "@bhima"
+   ],
+   "beat": "twist",
+   "shot_type": "over_shoulder",
+   "panel": "the_switch",
+   "camera": "Over-shoulder from behind Krishna, 50mm, locked",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "Krishna, who foresaw the king's intention, draws the real Bhima back by the arm and sets the dark iron statue in his place.",
+   "frame": "Over Krishna's shoulder: Bhima stepping back at Krishna's pull; between them and the king a life-size dark iron figure of Bhima on a low wheeled stand, made by Duryodhana, now pushed forward by two attendants.",
+   "motion": [
+    "0-6s: Krishna's hand closes on Bhima's arm",
+    "6-14s: the iron figure rolls into Bhima's place; Bhima understands and goes still"
+   ],
+   "sound": "A single low iron scrape; wind.",
+   "grade": "S",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "assets": {
+    "built": [
+     "CAST-krishna",
+     "CAST-bhima"
+    ],
+    "planned": [
+     "PLAN-079"
+    ],
+    "freesound": [
+     "FS-371353"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "867-872",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E24-04-04",
+   "scene": "sc04",
+   "dur": 18,
+   "chars": [
+    "@dhritarashtra",
+    "@sanjaya"
+   ],
+   "beat": "climax",
+   "shot_type": "action",
+   "panel": "iron_bhima_crushed",
+   "camera": "Medium wide, 35mm, locked then 2-frame impact",
+   "lens_mm": 35,
+   "camera_move": "locked",
+   "action": "The king seizes the iron Bhima in both arms and crushes it to pieces; his chest is bruised; he reels and falls like a parijata tree, and Sanjaya raises him.",
+   "frame": "Medium wide: the huge old king's arms locked around the dark iron figure; the figure splits into a few large plates; he staggers back. Blood is never shown: he turns his face away into shadow and coughs into his hand; Sanjaya catches him at frame left.",
+   "motion": [
+    "0-6s: the embrace tightens; iron groans",
+    "6-8s: the figure breaks into large pieces; 2-frame black impact card",
+    "8-18s: he sways, falls to his knees; Sanjaya catches and holds him"
+   ],
+   "sound": "Iron groan, a deep crack and fall of heavy plates; then only the king's breath.",
+   "dialogue": [
+    {
+     "who": "@sanjaya",
+     "line": "Do not act so.",
+     "lang": "hi",
+     "lines": "879-880"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "assets": {
+    "freesound": [
+     "FS-371353",
+     "FS-492237",
+     "FS-486295"
+    ],
+    "built": [
+     "FX-impact_card",
+     "FX-dust_burst"
+    ],
+    "mixamo": [
+     "MX-Agony_fbx_Agony"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "872-880",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E24-04-05",
+   "scene": "sc04",
+   "dur": 14,
+   "chars": [
+    "@dhritarashtra"
+   ],
+   "beat": "reaction",
+   "shot_type": "hero_closeup",
+   "panel": "alas_bhima",
+   "camera": "Close-up, 85mm, locked",
+   "lens_mm": 85,
+   "camera_move": "locked",
+   "action": "The wrath gone, the king weeps aloud for the Bhima he thinks he has killed.",
+   "frame": "Close-up of the king held in Sanjaya's arm, his face wet, mouth open in grief; iron fragments out of focus on the ground.",
+   "motion": [
+    "0-14s: he cries out twice and his head sinks"
+   ],
+   "sound": "Silence, then his cry.",
+   "dialogue": [
+    {
+     "who": "@dhritarashtra",
+     "line": "Alas, oh Bhima! Alas, oh Bhima!",
+     "lang": "hi",
+     "lines": "882"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "assets": {
+    "polyhaven": [
+     "PO-river_walk_1"
+    ],
+    "mixamo": [
+     "MX-Crying_fbx_Crying"
+    ],
+    "freesound": [
+     "FS-726317"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "880-882",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E24-04-06",
+   "scene": "sc04",
+   "dur": 16,
+   "chars": [
+    "@krishna",
+    "@dhritarashtra",
+    "@bhima"
+   ],
+   "beat": "resolution",
+   "shot_type": "two_shot",
+   "panel": "only_iron",
+   "camera": "Two-shot, 50mm, slow push-in",
+   "lens_mm": 50,
+   "camera_move": "slow push-in",
+   "action": "Krishna tells him he has not slain Bhima; it was an iron statue; Bhima stands alive behind him.",
+   "frame": "Krishna (RIGHT) kneeling to the king's level (LEFT), calm; Bhima standing behind Krishna in soft focus, alive and silent.",
+   "motion": [
+    "0-16s: slow push as Krishna speaks; the king's hand reaches out, uncertain"
+   ],
+   "sound": "Wind; a soft drone resolves.",
+   "dialogue": [
+    {
+     "who": "@krishna",
+     "line": "Do not grieve, O Dhritarashtra, for thou hast not slain Bhimasena! That is an iron statue, O king, which has been broken by thee.",
+     "lang": "hi",
+     "lines": "885-887"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "assets": {
+    "built": [
+     "CAST-krishna"
+    ],
+    "megascans": [
+     "MS-f69634bf"
+    ],
+    "mixamo": [
+     "MX-Kneeling_Idle_fbx_Kneeling_Idle"
+    ],
+    "freesound": [
+     "FS-473854"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "885-895",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E24-05-01",
+   "scene": "sc05",
+   "dur": 12,
+   "chars": [
+    "@dhritarashtra"
+   ],
+   "beat": "setup",
+   "shot_type": "medium",
+   "panel": "the_washing",
+   "camera": "Medium, 50mm, locked",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "Maid-servants wash the king.",
+   "frame": "Two maid-servants in plain cloth pour water from a brass kalash over the king's hands and wipe his face; he sits heavily on a low stool, eyes open on nothing.",
+   "motion": [
+    "0-12s: water poured, cloth wiped; he does not move"
+   ],
+   "sound": "Water poured into a basin; river behind.",
+   "grade": "B",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "assets": {
+    "india_pack": [
+     "kalash",
+     "matka"
+    ],
+    "sketchfab": [
+     "SK-f462e02cc9"
+    ],
+    "freesound": [
+     "FS-826884",
+     "FS-251655"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "908-909",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E24-05-02",
+   "scene": "sc05",
+   "dur": 18,
+   "chars": [
+    "@krishna"
+   ],
+   "beat": "twist",
+   "shot_type": "hero_closeup",
+   "panel": "thy_own_fault",
+   "camera": "Close-up, 85mm, locked",
+   "lens_mm": 85,
+   "camera_move": "locked",
+   "action": "Krishna tells the king that all that has come upon him is his own fault.",
+   "frame": "Close-up of Krishna in plain post-war dress (his locked face, no armour), level gaze, no smile.",
+   "motion": [
+    "0-18s: he speaks steadily; one slow blink"
+   ],
+   "sound": "River wind, otherwise silence.",
+   "dialogue": [
+    {
+     "who": "@krishna",
+     "line": "That which has come upon thee is due to thy own fault. Why then dost thou seek to slay Bhima?",
+     "lang": "hi",
+     "lines": "926-927"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "assets": {
+    "built": [
+     "CAST-krishna"
+    ],
+    "polyhaven": [
+     "PO-river_walk_1"
+    ],
+    "freesound": [
+     "FS-726317"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "913-932",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E24-05-03",
+   "scene": "sc05",
+   "dur": 14,
+   "chars": [
+    "@dhritarashtra"
+   ],
+   "beat": "reaction",
+   "shot_type": "hero_closeup",
+   "panel": "parental_affection",
+   "camera": "Close-up, 85mm, slow push-in",
+   "lens_mm": 85,
+   "camera_move": "slow push-in",
+   "action": "The king admits it: parental affection made him fall from righteousness.",
+   "frame": "Close-up of the old king, wet lids, head tilted as he listens; the anger gone out of the face.",
+   "motion": [
+    "0-14s: slow push; he nods once, then speaks"
+   ],
+   "sound": "Silence; a single long breath.",
+   "dialogue": [
+    {
+     "who": "@dhritarashtra",
+     "line": "It is even so. It is parental affection that caused me to fall away from righteousness.",
+     "lang": "hi",
+     "lines": "938-940"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "assets": {
+    "polyhaven": [
+     "PO-river_walk_1"
+    ],
+    "mixamo": [
+     "MX-Gestures_Pack_Basic_zip_relieved_sigh"
+    ],
+    "freesound": [
+     "FS-251655"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "936-944",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E24-05-04",
+   "scene": "sc05",
+   "dur": 16,
+   "chars": [
+    "@dhritarashtra",
+    "@bhima",
+    "@arjuna",
+    "@nakula",
+    "@sahadeva"
+   ],
+   "beat": "resolution",
+   "shot_type": "medium",
+   "panel": "embrace_and_bless",
+   "camera": "Medium wide, 35mm, slow pan right",
+   "lens_mm": 35,
+   "camera_move": "slow pan right",
+   "action": "He embraces Bhima, Arjuna and the twin sons of Madri, weeps, comforts them and blesses them.",
+   "frame": "Medium wide: the old king's huge arms around Bhima now, carefully; then Arjuna, Nakula, Sahadeva in turn; his hand on each head.",
+   "motion": [
+    "0-8s: he embraces Bhima, slowly and gently",
+    "8-16s: pan right as he blesses the others"
+   ],
+   "sound": "Soft drone; quiet weeping.",
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "assets": {
+    "built": [
+     "CAST-bhima",
+     "CAST-nakula",
+     "CAST-sahadeva"
+    ],
+    "megascans": [
+     "MS-f69634bf"
+    ],
+    "freesound": [
+     "FS-473854"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "945-948",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E24-06-01",
+   "scene": "sc06",
+   "dur": 14,
+   "chars": [
+    "@gandhari",
+    "@yudhishthira",
+    "@krishna"
+   ],
+   "beat": "setup",
+   "shot_type": "medium",
+   "panel": "gandhari_waits",
+   "camera": "Medium wide, 35mm, slow push-in",
+   "lens_mm": 35,
+   "camera_move": "slow push-in",
+   "action": "The Pandavas, with Keshava, come to Gandhari; she, grieving for her hundred sons, means to curse Yudhishthira.",
+   "frame": "Under a plain cloth awning on poles: Gandhari (mother-of-the-dead variant) standing very straight, face toward the newcomers, eye-band dark across her face; the Pandavas and Krishna approach from frame right.",
+   "motion": [
+    "0-14s: push in on Gandhari as their footsteps come closer; her lips part"
+   ],
+   "sound": "Footsteps on sand; awning cloth snapping in the wind.",
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "assets": {
+    "megascans": [
+     "MS-f69634bf"
+    ],
+    "india_pack": [
+     "matka"
+    ],
+    "planned": [
+     "PLAN-086"
+    ],
+    "freesound": [
+     "FS-705741",
+     "FS-726317"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "956-960",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E24-06-02",
+   "scene": "sc06",
+   "dur": 16,
+   "chars": [
+    "@vyasa"
+   ],
+   "beat": "twist",
+   "shot_type": "sacred",
+   "panel": "vyasa_with_speed_of_mind",
+   "camera": "Locked symmetrical wide, 35mm, zero camera movement",
+   "lens_mm": 35,
+   "camera_move": "locked",
+   "action": "Vyasa, cleansed in the fresh water of the Ganga, appears at that spot with the speed of the mind.",
+   "frame": "Strictly symmetrical frame: the space between Gandhari (LEFT) and the Pandavas (RIGHT); in the centre the air brightens and Vyasa is standing there, river water still on his matted locks.",
+   "motion": [
+    "0-4s: a soft white-gold light rises in the centre",
+    "4-16s: Vyasa is simply there, palms open, facing Gandhari"
+   ],
+   "sound": "A single pure chord; the wind stops.",
+   "grade": "S",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "assets": {
+    "built": [
+     "CAST-vyasa",
+     "FX-sacred_ring"
+    ],
+    "freesound": [
+     "FS-436421"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "961-967",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E24-06-03",
+   "scene": "sc06",
+   "dur": 18,
+   "chars": [
+    "@vyasa",
+    "@gandhari"
+   ],
+   "beat": "setup",
+   "shot_type": "two_shot",
+   "panel": "restrain_thy_words",
+   "camera": "Two-shot, 50mm, locked",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "Vyasa tells his daughter-in-law to use this moment for forgiveness, not for a curse.",
+   "frame": "Two-shot: Vyasa (RIGHT) close before Gandhari (LEFT), his hand raised, palm out, level with her mouth.",
+   "motion": [
+    "0-18s: he speaks; her jaw tightens and then loosens a little"
+   ],
+   "sound": "Wind returns softly.",
+   "dialogue": [
+    {
+     "who": "@vyasa",
+     "line": "Do not avail thyself of this opportunity for denouncing a curse. Restrain the words that are about to fall from thy lips.",
+     "lang": "hi",
+     "lines": "969-973"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "assets": {
+    "built": [
+     "CAST-vyasa"
+    ],
+    "megascans": [
+     "MS-f69634bf"
+    ],
+    "mixamo": [
+     "MX-Talking_fbx_Talking"
+    ],
+    "freesound": [
+     "FS-726317"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "968-973",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E24-06-04",
+   "scene": "sc06",
+   "dur": 17,
+   "chars": [
+    "@duryodhana",
+    "@gandhari"
+   ],
+   "beat": "reveal",
+   "shot_type": "medium",
+   "panel": "mother_bless_me",
+   "camera": "Medium, 50mm, slow push-in, warm memory grade",
+   "lens_mm": 50,
+   "camera_move": "slow push-in",
+   "action": "Memory: every morning of the eighteen days, Duryodhana in armour kneels before his mother and asks for her blessing; every morning she gives the same answer.",
+   "frame": "Gandhari's chamber in Hastinapura at dawn, lamp light: Duryodhana kneeling in war gear, head bowed at her feet; Gandhari (queen variant, silver jewellery) with one hand above his head, not touching it. Warm gold memory grade, soft vignette.",
+   "motion": [
+    "0-8s: he asks",
+    "8-17s: she answers; he rises and goes out; she stays still"
+   ],
+   "sound": "A temple bell far off; a muffled conch from the field.",
+   "dialogue": [
+    {
+     "who": "@duryodhana",
+     "line": "O mother, bless me who am fighting with my foes.",
+     "lang": "hi",
+     "lines": "975"
+    },
+    {
+     "who": "@gandhari",
+     "line": "Thither is victory where righteousness is!",
+     "lang": "hi",
+     "lines": "977"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "assets": {
+    "built": [
+     "HST-palace",
+     "HST-lamp_pillar"
+    ],
+    "india_pack": [
+     "deepam"
+    ],
+    "freesound": [
+     "FS-271626",
+     "FS-78974"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "973-977, 1288-1293",
+    "verdict": "dramatised"
+   }
+  },
+  {
+   "id": "E24-06-05",
+   "scene": "sc06",
+   "dur": 20,
+   "chars": [
+    "@gandhari"
+   ],
+   "beat": "twist",
+   "shot_type": "hero_closeup",
+   "panel": "below_the_navel",
+   "camera": "Close-up, 85mm, locked",
+   "lens_mm": 85,
+   "camera_move": "locked",
+   "action": "Gandhari answers: she bears the Pandavas no ill will, but Bhima's blow below the navel moves her wrath.",
+   "frame": "Close-up of Gandhari, the folded band across her eyes, her brows above it carrying everything; her voice steady until the last line.",
+   "motion": [
+    "0-12s: calm, exact",
+    "12-20s: the brows draw down; the voice hardens"
+   ],
+   "sound": "Silence under her voice.",
+   "dialogue": [
+    {
+     "who": "@gandhari",
+     "line": "O holy one, I do not cherish any ill feelings towards the Pandavas. But Vrikodara struck my son below the navel. It is this that moves my wrath.",
+     "lang": "hi",
+     "lines": "989-1006"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "assets": {
+    "polyhaven": [
+     "PO-river_walk_1"
+    ],
+    "freesound": [
+     "FS-726317"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "989-1006",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E24-07-01",
+   "scene": "sc07",
+   "dur": 18,
+   "chars": [
+    "@bhima"
+   ],
+   "beat": "setup",
+   "shot_type": "hero_closeup",
+   "panel": "bhima_in_fright",
+   "camera": "Close-up, 85mm, locked",
+   "lens_mm": 85,
+   "camera_move": "locked",
+   "action": "Bhima, looking like one in fright, defends the blow: done through fear, to protect himself; Duryodhana could not be slain fairly.",
+   "frame": "Close-up of the giant Bhima in plain mourning cloth, eyes lowered, hands joined, the fierce face uncertain for once.",
+   "motion": [
+    "0-18s: he speaks without lifting his eyes"
+   ],
+   "sound": "Wind; awning cloth.",
+   "dialogue": [
+    {
+     "who": "@bhima",
+     "line": "Be the act righteous or unrighteous, it was done by me through fear and for the object of protecting my own self. It behoveth thee to forgive me now.",
+     "lang": "hi",
+     "lines": "1017-1020"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "assets": {
+    "built": [
+     "CAST-bhima"
+    ],
+    "polyhaven": [
+     "PO-river_walk_1"
+    ],
+    "freesound": [
+     "FS-726317"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "1016-1021",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E24-07-02",
+   "scene": "sc07",
+   "dur": 16,
+   "chars": [
+    "@gandhari",
+    "@bhima"
+   ],
+   "beat": "twist",
+   "shot_type": "two_shot",
+   "panel": "duhshasanas_blood",
+   "camera": "Two-shot, 50mm, locked, profile",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "Gandhari rebukes him for drinking Duhshasana's blood in battle.",
+   "frame": "Profile two-shot: Gandhari LEFT, Bhima RIGHT a head taller, stooping toward her.",
+   "motion": [
+    "0-16s: her line; he flinches"
+   ],
+   "sound": "Silence, wind.",
+   "dialogue": [
+    {
+     "who": "@gandhari",
+     "line": "Thou quaffedst in battle the blood from Duhshasana's body! Such an act is cruel and is censured by the good.",
+     "lang": "hi",
+     "lines": "1043-1046"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "assets": {
+    "built": [
+     "CAST-bhima"
+    ],
+    "megascans": [
+     "MS-f69634bf"
+    ],
+    "mixamo": [
+     "MX-Gestures_Pack_Basic_zip_shaking_head_no"
+    ],
+    "freesound": [
+     "FS-726317"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "1040-1047",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E24-07-03",
+   "scene": "sc07",
+   "dur": 18,
+   "chars": [
+    "@bhima"
+   ],
+   "beat": "reaction",
+   "shot_type": "hero_closeup",
+   "panel": "only_my_hands",
+   "camera": "Close-up, 85mm, slow tilt down to his hands",
+   "lens_mm": 85,
+   "camera_move": "slow tilt down",
+   "action": "Bhima answers that the blood never passed his lips and teeth; only his hands were smeared; he kept the vow he swore when Draupadi's hair was seized.",
+   "frame": "Close-up of Bhima, then tilt to his two open hands held out, clean now, palms up; no blood anywhere in frame.",
+   "motion": [
+    "0-10s: he speaks to her face",
+    "10-18s: tilt down to his open hands"
+   ],
+   "sound": "A low drum heartbeat, once.",
+   "dialogue": [
+    {
+     "who": "@bhima",
+     "line": "The blood did not, O mother, pass down my lips and teeth. My hands only were smeared with it.",
+     "lang": "hi",
+     "lines": "1050-1053"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "assets": {
+    "built": [
+     "CAST-bhima"
+    ],
+    "freesound": [
+     "FS-624844"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "1047-1062",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E24-07-04",
+   "scene": "sc07",
+   "dur": 18,
+   "chars": [
+    "@gandhari"
+   ],
+   "beat": "climax",
+   "shot_type": "hero_closeup",
+   "panel": "one_crutch",
+   "camera": "Close-up, 85mm, very slow push-in",
+   "lens_mm": 85,
+   "camera_move": "slow push-in",
+   "action": "Gandhari: why did he not spare even one son, one crutch for this blind old couple?",
+   "frame": "Close-up of Gandhari, chin trembling, the band dark and still; behind her, out of focus, the old king's bowed shape.",
+   "motion": [
+    "0-18s: very slow push as she speaks; her voice breaks on 'crutch'"
+   ],
+   "sound": "Silence. No music.",
+   "dialogue": [
+    {
+     "who": "@gandhari",
+     "line": "Why didst thou not spare even one son of this old couple? Why didst thou not leave even one crutch for this blind couple?",
+     "lang": "hi",
+     "lines": "1067-1069"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "assets": {
+    "polyhaven": [
+     "PO-river_walk_1"
+    ],
+    "freesound": [
+     "FS-726317"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "1066-1072",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E24-08-01",
+   "scene": "sc08",
+   "dur": 16,
+   "chars": [
+    "@gandhari",
+    "@yudhishthira"
+   ],
+   "beat": "setup",
+   "shot_type": "medium",
+   "panel": "curse_me",
+   "camera": "Medium, 50mm, locked",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "'Where is the king?' Yudhishthira, trembling, joined hands, comes before her and asks to be cursed.",
+   "frame": "Medium: Gandhari LEFT, Yudhishthira RIGHT approaching with joined hands, body bent forward, about to fall at her feet.",
+   "motion": [
+    "0-5s: she asks for the king",
+    "5-16s: he steps forward, trembling, and speaks"
+   ],
+   "sound": "Wind dies; his voice only.",
+   "dialogue": [
+    {
+     "who": "@gandhari",
+     "line": "Where is the king?",
+     "lang": "hi",
+     "lines": "1078"
+    },
+    {
+     "who": "@yudhishthira",
+     "line": "Here is Yudhishthira, that cruel slayer of thy sons! I deserve thy curses. Oh, curse me!",
+     "lang": "hi",
+     "lines": "1080-1082"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "assets": {
+    "megascans": [
+     "MS-f69634bf"
+    ],
+    "mixamo": [
+     "MX-Kneeling_Down_fbx_Kneeling_Down"
+    ],
+    "freesound": [
+     "FS-726317"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "1076-1084",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E24-08-02",
+   "scene": "sc08",
+   "dur": 14,
+   "chars": [
+    "@gandhari"
+   ],
+   "beat": "twist",
+   "shot_type": "hero_closeup",
+   "panel": "the_glance",
+   "camera": "Close-up, 100mm, locked",
+   "lens_mm": 100,
+   "camera_move": "locked",
+   "action": "She sighs long and says nothing; she directs her eyes, from within the folds of the cloth, down to his toe.",
+   "frame": "Tight close-up of the folded band: the lowest fold slips a finger's width; under it only shadow, her eyes never shown; a faint heat shimmer at the fold's edge.",
+   "motion": [
+    "0-8s: two long sighs",
+    "8-14s: her head tilts down; the fold slips; shimmer"
+   ],
+   "sound": "A held breath; a thin high tone.",
+   "grade": "S",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "assets": {
+    "built": [
+     "FX-sacred_ring"
+    ],
+    "freesound": [
+     "FS-436421"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "1085-1090",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E24-08-03",
+   "scene": "sc08",
+   "dur": 14,
+   "chars": [
+    "@yudhishthira"
+   ],
+   "beat": "accident",
+   "shot_type": "insert",
+   "panel": "the_toenail",
+   "camera": "Insert, 100mm macro, locked",
+   "lens_mm": 100,
+   "camera_move": "locked",
+   "action": "The nail of Yudhishthira's toe, beautiful before, becomes sore: it dulls and darkens as if scorched.",
+   "frame": "Macro insert on Yudhishthira's bare foot on the sand as he bends: the toenail, clean and pale, darkens to scorched copper in two seconds. No wound, no blood.",
+   "motion": [
+    "0-6s: the foot still",
+    "6-9s: the nail darkens",
+    "9-14s: the toes curl; sand shifts"
+   ],
+   "sound": "The thin tone cuts out; a soft hiss.",
+   "grade": "S",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "assets": {
+    "megascans": [
+     "MS-f69634bf"
+    ],
+    "built": [
+     "FX-flash"
+    ],
+    "freesound": [
+     "FS-853043"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "1089-1092",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E24-08-04",
+   "scene": "sc08",
+   "dur": 14,
+   "chars": [
+    "@arjuna",
+    "@krishna",
+    "@bhima",
+    "@nakula",
+    "@sahadeva"
+   ],
+   "beat": "reaction",
+   "shot_type": "medium",
+   "panel": "arjuna_behind_vasudeva",
+   "camera": "Medium wide, 35mm, locked",
+   "lens_mm": 35,
+   "camera_move": "locked",
+   "action": "Seeing this, Arjuna moves away to the rear of Vasudeva; the other sons of Pandu grow restless and shift from spot to spot.",
+   "frame": "Medium wide: Krishna standing calm at centre-right; Arjuna stepping back behind his shoulder; Bhima, Nakula and Sahadeva shifting their feet, glancing at Gandhari.",
+   "motion": [
+    "0-14s: the quiet retreat; nobody speaks"
+   ],
+   "sound": "Feet on sand, wind.",
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "assets": {
+    "built": [
+     "CAST-arjuna",
+     "CAST-krishna",
+     "CAST-nakula"
+    ],
+    "megascans": [
+     "MS-f69634bf"
+    ],
+    "freesound": [
+     "FS-705741"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "1092-1094",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E24-08-05",
+   "scene": "sc08",
+   "dur": 17,
+   "chars": [
+    "@gandhari",
+    "@kunti",
+    "@yudhishthira",
+    "@bhima"
+   ],
+   "beat": "resolution",
+   "shot_type": "medium",
+   "panel": "mother_of_heroes",
+   "camera": "Medium, 50mm, slow pan right",
+   "lens_mm": 50,
+   "camera_move": "slow pan right",
+   "action": "Gandhari casts off her wrath and comforts them as a mother; they go to Kunti, who covers her face and weeps and touches the scars on her sons' bodies.",
+   "frame": "Medium: Gandhari's hand on Yudhishthira's head; pan right to Kunti in her coral-bordered cotton, the sari end drawn over her face, then reaching to touch an old scar on Bhima's shoulder.",
+   "motion": [
+    "0-6s: Gandhari's hand rests on his head",
+    "6-17s: pan to Kunti weeping, patting each son"
+   ],
+   "sound": "Soft drone returns; Kunti's weeping.",
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "assets": {
+    "built": [
+     "CAST-yudhishthira",
+     "CAST-bhima"
+    ],
+    "mixamo": [
+     "MX-Crying_fbx_Crying"
+    ],
+    "freesound": [
+     "FS-473854"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "1094-1101",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E24-08-06",
+   "scene": "sc08",
+   "dur": 20,
+   "chars": [
+    "@draupadi",
+    "@kunti",
+    "@gandhari"
+   ],
+   "beat": "resolution",
+   "shot_type": "two_shot",
+   "panel": "time_not_men",
+   "camera": "Two-shot, 50mm, locked then slow push-in",
+   "lens_mm": 50,
+   "camera_move": "slow push-in",
+   "action": "Draupadi, lying on the bare earth, asks where all her sons are; Kunti raises her and brings her to Gandhari, who says this was the work of Time.",
+   "frame": "Draupadi on the sand in plain undyed cloth, no jewels, hair loose; Kunti lifting her; then both before Gandhari, whose hand finds Draupadi's face.",
+   "motion": [
+    "0-8s: Draupadi's question from the ground",
+    "8-20s: Kunti raises her; Gandhari speaks"
+   ],
+   "sound": "Wind; a far wail.",
+   "dialogue": [
+    {
+     "who": "@draupadi",
+     "line": "Where have all your grandsons, with Abhimanyu among them, gone? Deprived of my children, what need have I of kingdom?",
+     "lang": "hi",
+     "lines": "1107-1110"
+    },
+    {
+     "who": "@gandhari",
+     "line": "Do not, O daughter, grieve so. Behold, I too am as much stricken with grief as thou.",
+     "lang": "hi",
+     "lines": "1115-1116"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "assets": {
+    "megascans": [
+     "MS-f69634bf"
+    ],
+    "planned": [
+     "PLAN-086"
+    ],
+    "mixamo": [
+     "MX-Crying_fbx_Crying"
+    ],
+    "freesound": [
+     "FS-743129"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "1102-1125",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E24-09-01",
+   "scene": "sc09",
+   "dur": 14,
+   "chars": [
+    "@gandhari"
+   ],
+   "beat": "hook",
+   "shot_type": "sacred",
+   "panel": "spiritual_eye",
+   "camera": "Locked symmetrical close-up, 85mm, zero movement",
+   "lens_mm": 85,
+   "camera_move": "locked",
+   "action": "By Vyasa's boon, Gandhari, still far from the field, sees it with her spiritual eye, from a distance but as if near.",
+   "frame": "Strictly symmetrical close-up of Gandhari: the dark band a horizontal bar across the frame; behind her a pale light rises, and on the band itself nothing changes.",
+   "motion": [
+    "0-14s: the light behind her widens; the sound of the field arrives before the picture"
+   ],
+   "sound": "Wind, then far jackal howls and crows fading in.",
+   "grade": "S",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Kurukshetra/L_Kurukshetra",
+   "assets": {
+    "built": [
+     "FX-sacred_ring"
+    ],
+    "freesound": [
+     "FS-730209",
+     "FS-222043"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "1141-1150",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E24-09-02",
+   "scene": "sc09",
+   "dur": 16,
+   "chars": [],
+   "beat": "setup",
+   "shot_type": "establishing_wide",
+   "panel": "field_of_the_dead",
+   "camera": "Extreme wide, 24mm, very slow push-in",
+   "lens_mm": 24,
+   "camera_move": "slow push-in",
+   "action": "Kurukshetra after the battle: broken chariots, fallen standards, smoke rising, birds wheeling; no bodies.",
+   "frame": "Painted extreme wide of the red plain under a pale afternoon sky: tilted wrecked chariots, snapped standards with torn banners hanging, lines of grey smoke, a ruined war tent, scattered weapons as glints; no bodies anywhere, the ground is earth, wreckage and dust.",
+   "motion": [
+    "0-16s: very slow push; smoke drifts right; birds circle far off"
+   ],
+   "sound": "Wind, jackals far off, crows.",
+   "grade": "A",
+   "route": "ai",
+   "route_note": "Establishing wide of the field: drive from our Unreal L_Kurukshetra render dressed with SM_krk_chariot_wreck and fallen standards (PLAN-067), depth + first frame. Hard rule for the prompt: no bodies, no blood; only wreckage, smoke and birds. Smoke trails are 3D volumes in the drive render.",
+   "matched_ue5_world": "/Game/Kurukshetra/L_Kurukshetra",
+   "assets": {
+    "megascans": [
+     "MS-08b448e0",
+     "MS-229dfc91"
+    ],
+    "built": [
+     "SM_krk_chariot_wreck",
+     "SM_krk_war_tent"
+    ],
+    "freesound": [
+     "FS-726317",
+     "FS-661261"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "1150-1160",
+    "verdict": "dramatised"
+   }
+  },
+  {
+   "id": "E24-09-03",
+   "scene": "sc09",
+   "dur": 16,
+   "chars": [],
+   "beat": "action",
+   "shot_type": "crowd",
+   "panel": "women_alight",
+   "camera": "Wide, 28mm, slow track right",
+   "lens_mm": 28,
+   "camera_move": "slow track right",
+   "action": "The Kuru and Panchala ladies arrive in their cars, cry out, alight quickly, and many fall to the ground.",
+   "frame": "Wide from behind the line of halted cars: women in plain cloths climbing down and running onto the field, some falling to their knees in the dust; the field's wreckage ahead of them. No faces visible, seen from behind and side.",
+   "motion": [
+    "0-16s: track right along the cars as the women go out onto the field"
+   ],
+   "sound": "A rising wail (recorded), cars creaking, dust.",
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Crowd wide: drive from our Unreal L_Kurukshetra render with PLAN-025 crowd bases in PLAN-086 cloth, seen from behind; depth + first frame. The royal cars are 3D in the drive render; no face is closer than a wide.",
+   "matched_ue5_world": "/Game/Kurukshetra/L_Kurukshetra",
+   "assets": {
+    "planned": [
+     "PLAN-025",
+     "PLAN-086"
+    ],
+    "built": [
+     "HST-royal_chariot"
+    ],
+    "freesound": [
+     "FS-743129",
+     "FS-437081"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "1160-1173",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E24-09-04",
+   "scene": "sc09",
+   "dur": 16,
+   "chars": [],
+   "beat": "setup",
+   "shot_type": "insert",
+   "panel": "ornaments_in_dust",
+   "camera": "Insert, 65mm, slow dolly along the ground",
+   "lens_mm": 65,
+   "camera_move": "slow dolly",
+   "action": "The field adorned with golden coats of mail, costly gems, angadas and keyuras and garlands; shields with a hundred moons, standards of solar splendour, lying in the dust.",
+   "frame": "Low dolly an inch above the red earth: a gold armlet half sunk in dust, a broken garland of marigolds, a shield painted with many small moons, a snapped standard pole with its cloth, a sword without its hand. Only objects. No limbs.",
+   "motion": [
+    "0-16s: slow dolly past each object; a breeze stirs the garland petals"
+   ],
+   "sound": "Wind close on the ground; a single bead rolling.",
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Kurukshetra/L_Kurukshetra",
+   "assets": {
+    "planned": [
+     "PLAN-020",
+     "PLAN-067"
+    ],
+    "built": [
+     "SM_krk_arrow_cluster"
+    ],
+    "megascans": [
+     "MS-08b448e0"
+    ],
+    "freesound": [
+     "FS-711106"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "1189-1193, 1387-1391",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E24-09-05",
+   "scene": "sc09",
+   "dur": 14,
+   "chars": [],
+   "beat": "transition",
+   "shot_type": "sky",
+   "panel": "birds_wheel",
+   "camera": "Wide, 35mm, locked, looking up",
+   "lens_mm": 35,
+   "camera_move": "locked",
+   "action": "Vultures, ravens and kites wheel over the field; their shadows cross the ground.",
+   "frame": "Pale gold-and-blue painted sky with scattered smoke; dark birds circling slowly; one shadow sweeps across the bottom edge of frame.",
+   "motion": [
+    "0-14s: the birds circle; smoke drifts through"
+   ],
+   "sound": "Raven calls, wing beats, jackals far below.",
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Sky plate: drive from our painted sky matte (sai's concept palette) with 3D bird flock cards from the L_Kurukshetra render as first frame; smoke is a 3D volume layer on top.",
+   "matched_ue5_world": "/Game/Kurukshetra/L_Kurukshetra",
+   "assets": {
+    "polyhaven": [
+     "PO-plains_sunset"
+    ],
+    "freesound": [
+     "FS-661261",
+     "FS-406818"
+    ],
+    "planned": [
+     "PLAN-082"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "1157-1159, 1198-1204",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E24-09-06",
+   "scene": "sc09",
+   "dur": 14,
+   "chars": [
+    "@gandhari",
+    "@krishna"
+   ],
+   "beat": "reaction",
+   "shot_type": "hero_closeup",
+   "panel": "behold_madhava",
+   "camera": "Close-up, 85mm, over Krishna's shoulder, locked",
+   "lens_mm": 85,
+   "camera_move": "locked",
+   "action": "Gandhari speaks to Krishna: behold my daughters-in-law, crying like she-ospreys.",
+   "frame": "Over Krishna's shoulder: Gandhari facing the field, the wind lifting the tails of her band; out of focus behind her, women running among the wreckage.",
+   "motion": [
+    "0-14s: she speaks without turning; the band's tails lift"
+   ],
+   "sound": "Wind; far wail.",
+   "dialogue": [
+    {
+     "who": "@gandhari",
+     "line": "Behold, O lotus-eyed Madhava, these daughters-in-law of mine! Deprived of their lords, they are uttering, with dishevelled hair, piteous cries of woe like a flight of she-ospreys.",
+     "lang": "hi",
+     "lines": "1178-1180"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Kurukshetra/L_Kurukshetra",
+   "assets": {
+    "built": [
+     "CAST-krishna"
+    ],
+    "polyhaven": [
+     "PO-plains_sunset"
+    ],
+    "freesound": [
+     "FS-726317",
+     "FS-743129"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "1175-1186",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E24-10-01",
+   "scene": "sc10",
+   "dur": 16,
+   "chars": [
+    "@gandhari",
+    "@kunti"
+   ],
+   "beat": "twist",
+   "shot_type": "medium",
+   "panel": "uprooted_plantain",
+   "camera": "Medium wide, 35mm, locked",
+   "lens_mm": 35,
+   "camera_move": "locked",
+   "action": "Her eyes fall on her son; she falls to the earth like an uprooted plantain tree.",
+   "frame": "Medium wide: Gandhari walking at the left with her hand on Kunti's shoulder; she stops, faces frame-right-down toward something we never see, and falls straight down; Kunti drops with her.",
+   "motion": [
+    "0-6s: she stops",
+    "6-10s: she falls",
+    "10-16s: Kunti kneels beside her, holding her"
+   ],
+   "sound": "All sound drops out at the fall.",
+   "grade": "S",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Kurukshetra/L_Kurukshetra",
+   "assets": {
+    "megascans": [
+     "MS-08b448e0"
+    ],
+    "mixamo": [
+     "MX-Kneeling_Down_fbx_Kneeling_Down"
+    ],
+    "freesound": [
+     "FS-726317"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "1269-1281",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E24-10-02",
+   "scene": "sc10",
+   "dur": 18,
+   "chars": [
+    "@gandhari"
+   ],
+   "beat": "climax",
+   "shot_type": "insert",
+   "panel": "alas_o_son",
+   "camera": "Insert, 85mm, locked, low",
+   "lens_mm": 85,
+   "camera_move": "locked",
+   "action": "Gandhari's hands find her son's gold collar and garland in the dust; his mace lies beside; she wails.",
+   "frame": "Low insert: Gandhari's two hands moving over a broad gold collar and a wilted garland on the dust at the very bottom edge of frame; the heavy gold mace beside them. The rest of him is out of frame, always.",
+   "motion": [
+    "0-8s: her hands search, then find the collar",
+    "8-18s: she bends her face over it, the band dark"
+   ],
+   "sound": "Her wail, then quiet tears.",
+   "dialogue": [
+    {
+     "who": "@gandhari",
+     "line": "Alas, O son! Alas, O son!",
+     "lang": "hi",
+     "lines": "1285"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Kurukshetra/L_Kurukshetra",
+   "assets": {
+    "built": [
+     "SM_krk_gada"
+    ],
+    "planned": [
+     "PLAN-079"
+    ],
+    "megascans": [
+     "MS-08b448e0"
+    ],
+    "freesound": [
+     "FS-711106"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "1279-1288",
+    "verdict": "dramatised"
+   }
+  },
+  {
+   "id": "E24-10-03",
+   "scene": "sc10",
+   "dur": 16,
+   "chars": [
+    "@gandhari"
+   ],
+   "beat": "reaction",
+   "shot_type": "medium",
+   "panel": "fanned_by_wings",
+   "camera": "Medium, 50mm, locked",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "He who was fanned with fans by fair ladies is now fanned by birds with their wings.",
+   "frame": "Medium: Gandhari kneeling; a dropped palm-leaf fan in the dust before her; the shadows of large wings pass across her and the ground.",
+   "motion": [
+    "0-16s: shadows pass three times; she lifts her face toward the sound"
+   ],
+   "sound": "Wing beats, crows, a jackal far off.",
+   "dialogue": [
+    {
+     "who": "@gandhari",
+     "line": "He who was formerly fanned with beautiful fans by fair ladies is now fanned by birds with flaps of their wings!",
+     "lang": "hi",
+     "lines": "1308-1310"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Kurukshetra/L_Kurukshetra",
+   "assets": {
+    "megascans": [
+     "MS-08b448e0"
+    ],
+    "freesound": [
+     "FS-661261",
+     "FS-843855"
+    ],
+    "polyhaven": [
+     "PO-plains_sunset"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "1306-1310",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E24-10-04",
+   "scene": "sc10",
+   "dur": 14,
+   "chars": [],
+   "beat": "reaction",
+   "shot_type": "medium",
+   "panel": "mother_of_lakshmana",
+   "camera": "Medium, 50mm, from behind, locked",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "Duryodhana's wife, the mother of Lakshmana, kneels with loosened hair, turning now to her husband, now to her son.",
+   "frame": "Medium from behind a kneeling young woman in plain cloth, hair loose down her back; her hands move left, then right, between two places below frame; we never see what she touches.",
+   "motion": [
+    "0-14s: she turns from one side to the other; her shoulders shake"
+   ],
+   "sound": "Her weeping, wind.",
+   "dialogue": [
+    {
+     "who": "@gandhari",
+     "line": "At one time she is sorrowing for her lord and at another for her son.",
+     "lang": "hi",
+     "lines": "1336-1338"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Kurukshetra/L_Kurukshetra",
+   "assets": {
+    "planned": [
+     "PLAN-086",
+     "PLAN-025"
+    ],
+    "mixamo": [
+     "MX-Farming_Pack_zip_kneeling_idle"
+    ],
+    "freesound": [
+     "FS-726317"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "1328-1342",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E24-10-05",
+   "scene": "sc10",
+   "dur": 16,
+   "chars": [
+    "@gandhari"
+   ],
+   "beat": "reveal",
+   "shot_type": "hero_closeup",
+   "panel": "cast_off_shakuni",
+   "camera": "Close-up, 85mm, slow push-in",
+   "lens_mm": 85,
+   "camera_move": "slow push-in",
+   "action": "Before Duhshasana's gold head-gear in the dust, Gandhari remembers the warning she gave Duryodhana after the dice: cast off Shakuni, make peace.",
+   "frame": "Close-up of Gandhari's face lit warm from the low sun; in the foreground, soft, a dented gold head-gear lying on its side.",
+   "motion": [
+    "0-16s: slow push; she speaks the old words to no one"
+   ],
+   "sound": "A muffled echo of dice rattling (memory), then wind.",
+   "dialogue": [
+    {
+     "who": "@gandhari",
+     "line": "O son, cast off the wrathful Shakuni. Casting him off without delay, make peace with the Pandavas.",
+     "lang": "hi",
+     "lines": "1400-1403"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Kurukshetra/L_Kurukshetra",
+   "assets": {
+    "megascans": [
+     "MS-08b448e0"
+    ],
+    "planned": [
+     "PLAN-020"
+    ],
+    "freesound": [
+     "FS-726317"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "1392-1406",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E24-11-01",
+   "scene": "sc11",
+   "dur": 14,
+   "chars": [],
+   "beat": "setup",
+   "shot_type": "medium",
+   "panel": "vikarnas_wife",
+   "camera": "Medium, 50mm, handheld-soft",
+   "lens_mm": 50,
+   "camera_move": "handheld-soft",
+   "action": "Vikarna's young wife tries again and again, without success, to drive away the vultures.",
+   "frame": "Medium: a young widow in plain cloth swinging the end of her upper cloth at the sky; birds lift and settle again just out of frame; broken car wheel behind her.",
+   "motion": [
+    "0-14s: she swings the cloth, again and again"
+   ],
+   "sound": "Wing beats, her breath, a vulture's hiss.",
+   "dialogue": [
+    {
+     "who": "@gandhari",
+     "line": "His helpless young wife is continually endeavouring, without success, to drive away those vultures.",
+     "lang": "hi",
+     "lines": "1425-1427"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Kurukshetra/L_Kurukshetra",
+   "assets": {
+    "built": [
+     "SM_krk_chariot_wreck"
+    ],
+    "planned": [
+     "PLAN-086"
+    ],
+    "freesound": [
+     "FS-661261",
+     "FS-676456"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "1419-1427",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E24-11-02",
+   "scene": "sc11",
+   "dur": 18,
+   "chars": [
+    "@uttara"
+   ],
+   "beat": "twist",
+   "shot_type": "hero_closeup",
+   "panel": "six_months",
+   "camera": "Close-up, 85mm, locked",
+   "lens_mm": 85,
+   "camera_move": "locked",
+   "action": "Uttara, Virata's daughter, holds Abhimanyu's golden coat of mail across her knees and speaks to him as if he were alive.",
+   "frame": "Close-up of a very young widow, hair loose, face pale and sun-scorched; across her knees a small golden coat of mail; she looks down to the bottom of frame, where he lies out of shot.",
+   "motion": [
+    "0-18s: she speaks to him softly; on 'seventh' her voice fails"
+   ],
+   "sound": "Silence, a single bird.",
+   "dialogue": [
+    {
+     "who": "@uttara",
+     "line": "Thy union with me in this world had been ordained for only six months, for in the seventh, O hero, thou hast been bereft of life!",
+     "lang": "hi",
+     "lines": "1529-1531"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Kurukshetra/L_Kurukshetra",
+   "assets": {
+    "planned": [
+     "PLAN-086",
+     "PLAN-020"
+    ],
+    "mixamo": [
+     "MX-Crying_fbx_Crying"
+    ],
+    "freesound": [
+     "FS-726317"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "1477-1531",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E24-11-03",
+   "scene": "sc11",
+   "dur": 14,
+   "chars": [
+    "@uttara"
+   ],
+   "beat": "resolution",
+   "shot_type": "medium",
+   "panel": "matsya_ladies",
+   "camera": "Medium wide, 35mm, slow pan left",
+   "lens_mm": 35,
+   "camera_move": "slow pan left",
+   "action": "The ladies of the Matsya house lead Uttara away, weeping themselves at the sight of slain Virata.",
+   "frame": "Medium wide: three older women in plain cloth take Uttara by the arms and draw her away to frame left; she looks back; they look the other way, toward their own dead king, out of frame.",
+   "motion": [
+    "0-14s: pan left as they lead her off"
+   ],
+   "sound": "Women weeping, footsteps in dust.",
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Kurukshetra/L_Kurukshetra",
+   "assets": {
+    "planned": [
+     "PLAN-086",
+     "PLAN-025"
+    ],
+    "megascans": [
+     "MS-229dfc91"
+    ],
+    "freesound": [
+     "FS-637550"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "1531-1535",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E24-11-04",
+   "scene": "sc11",
+   "dur": 16,
+   "chars": [],
+   "beat": "reaction",
+   "shot_type": "insert",
+   "panel": "karnas_gold_belt",
+   "camera": "Insert, 65mm, locked",
+   "lens_mm": 65,
+   "camera_move": "locked",
+   "action": "Karna's widow, the mother of Vrishasena, falls down, rises again, and falls beside a belt of gold in the dust.",
+   "frame": "Low insert: a broad gold belt in the dust at frame bottom; a woman's hands and loose hair enter, then fall away, then return. Nothing else of him.",
+   "motion": [
+    "0-16s: she falls and rises twice; the belt catches the sun each time"
+   ],
+   "sound": "Her cry; then the wind.",
+   "dialogue": [
+    {
+     "who": "@gandhari",
+     "line": "In battle he was like a blazing fire! That fire hath now been extinguished by the energy of Partha.",
+     "lang": "hi",
+     "lines": "1553-1555"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Kurukshetra/L_Kurukshetra",
+   "assets": {
+    "planned": [
+     "PLAN-086"
+    ],
+    "megascans": [
+     "MS-08b448e0"
+    ],
+    "built": [
+     "FX-sun_fire"
+    ],
+    "freesound": [
+     "FS-711106"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "1553-1586",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E24-11-05",
+   "scene": "sc11",
+   "dur": 14,
+   "chars": [
+    "@duhshala"
+   ],
+   "beat": "reaction",
+   "shot_type": "medium",
+   "panel": "duhshala_searches",
+   "camera": "Medium, 50mm, handheld-soft, tracking",
+   "lens_mm": 50,
+   "camera_move": "tracking",
+   "action": "Gandhari's young daughter Duhshala, widowed, runs here and there among the broken cars, searching for her husband.",
+   "frame": "Medium tracking a young widow running between tilted chariots, stopping, turning, running again; her face in profile, searching. No bodies.",
+   "motion": [
+    "0-14s: track with her; she stops, turns, runs on"
+   ],
+   "sound": "Her running steps, broken breath, wind.",
+   "dialogue": [
+    {
+     "who": "@gandhari",
+     "line": "My daughter of tender years is now crying in grief.",
+     "lang": "hi",
+     "lines": "1623-1624"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Kurukshetra/L_Kurukshetra",
+   "assets": {
+    "built": [
+     "SM_krk_chariot_wreck",
+     "SM_krk_rank_chariot"
+    ],
+    "planned": [
+     "PLAN-086"
+    ],
+    "freesound": [
+     "FS-637550"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "1608-1630",
+    "verdict": "dramatised"
+   }
+  },
+  {
+   "id": "E24-11-06",
+   "scene": "sc11",
+   "dur": 14,
+   "chars": [
+    "@kripi"
+   ],
+   "beat": "transition",
+   "shot_type": "wide_action",
+   "panel": "dronas_pyre",
+   "camera": "Wide, 35mm, slow push-in",
+   "lens_mm": 35,
+   "camera_move": "slow push-in",
+   "action": "Drona's disciples, matted-haired brahmacharis, have built his pyre of bows, darts and car-boxes; singing the Samas, they walk toward the Ganga keeping the pyre on their left, with Kripi at their head.",
+   "frame": "Wide at sunset: a tall pyre burning at frame right, its fuel bows and broken car-boxes; a file of young ascetics with matted locks walking to frame left, the pyre on their left side; at their head a grey-haired woman, Kripi, head bowed.",
+   "motion": [
+    "0-14s: push in as the file passes; fire lifts into the dusk"
+   ],
+   "sound": "Sama chant (recorded, three voices), pyre fire roaring.",
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Kurukshetra/L_Kurukshetra",
+   "assets": {
+    "megascans": [
+     "MS-9bf89b93",
+     "MS-dc84b63d"
+    ],
+    "planned": [
+     "PLAN-082"
+    ],
+    "freesound": [
+     "FS-779877",
+     "FS-454666"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "1709-1730",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E24-12-01",
+   "scene": "sc12",
+   "dur": 14,
+   "chars": [
+    "@gandhari",
+    "@krishna"
+   ],
+   "beat": "setup",
+   "shot_type": "medium",
+   "panel": "she_turns_to_keshava",
+   "camera": "Medium wide, 35mm, locked",
+   "lens_mm": 35,
+   "camera_move": "locked",
+   "action": "Gandhari falls senseless; she rises, filled with wrath and sorrow, and turns her bound face toward Keshava.",
+   "frame": "Medium wide at dusk: Gandhari on the ground LEFT, rising slowly, her face lifting toward Krishna standing RIGHT; broken standards behind against an orange sky.",
+   "motion": [
+    "0-6s: on the ground",
+    "6-14s: she rises and turns to him"
+   ],
+   "sound": "A low drone starts and holds.",
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Kurukshetra/L_Kurukshetra",
+   "assets": {
+    "megascans": [
+     "MS-08b448e0"
+    ],
+    "built": [
+     "SM_krk_chariot_wreck",
+     "CAST-krishna"
+    ],
+    "polyhaven": [
+     "PO-plains_sunset"
+    ],
+    "freesound": [
+     "FS-473854"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "1902-1906",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E24-12-02",
+   "scene": "sc12",
+   "dur": 20,
+   "chars": [
+    "@gandhari"
+   ],
+   "beat": "twist",
+   "shot_type": "hero_closeup",
+   "panel": "why_indifferent",
+   "camera": "Close-up, 85mm, slow push-in",
+   "lens_mm": 85,
+   "camera_move": "slow push-in",
+   "action": "She accuses him: both houses are burnt; he was able to stop it and was indifferent.",
+   "frame": "Close-up of Gandhari, dusk light warm on one side, blue on the other; the band; her mouth hard.",
+   "motion": [
+    "0-20s: slow push as each sentence lands harder"
+   ],
+   "sound": "Drone; wind rising.",
+   "dialogue": [
+    {
+     "who": "@gandhari",
+     "line": "The Pandavas and the Dhartarashtras, O Krishna, have both been burnt. Thou wert competent to prevent the slaughter. Why wert thou indifferent to them?",
+     "lang": "hi",
+     "lines": "1910-1916"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Kurukshetra/L_Kurukshetra",
+   "assets": {
+    "polyhaven": [
+     "PO-plains_sunset"
+    ],
+    "freesound": [
+     "FS-473854",
+     "FS-109371"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "1910-1916",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E24-12-03",
+   "scene": "sc12",
+   "dur": 20,
+   "chars": [
+    "@gandhari",
+    "@krishna"
+   ],
+   "beat": "climax",
+   "shot_type": "sacred",
+   "panel": "the_curse",
+   "camera": "Locked symmetrical wide, 35mm, zero camera movement",
+   "lens_mm": 35,
+   "camera_move": "locked",
+   "action": "The curse: by the merit of serving her husband, in the thirty-sixth year he will cause the slaughter of his own kinsmen and perish in the wilderness, and the women of his race will weep as these women weep.",
+   "frame": "Strictly symmetrical frame across the trampled earth: Gandhari LEFT facing right, Krishna RIGHT facing left, an empty centre with the smoke of distant pyres rising between them; sky dark orange to blue.",
+   "motion": [
+    "0-4s: the wind stops dead; the smoke stands still",
+    "4-20s: she speaks the curse; nothing else moves"
+   ],
+   "sound": "Total silence under her voice; at the last word, one far conch-like wind tone.",
+   "dialogue": [
+    {
+     "who": "@gandhari",
+     "line": "By the merit I have acquired through waiting dutifully on my husband, I shall curse thee. Since thou wert indifferent to the Kurus and the Pandavas whilst they slew each other, thou shalt be the slayer of thy own kinsmen!",
+     "lang": "hi",
+     "lines": "1917-1921"
+    },
+    {
+     "who": "@gandhari",
+     "line": "In the thirty-sixth year from this, thou shalt, after causing the slaughter of thy kinsmen and friends and sons, perish by disgusting means in the wilderness. The ladies of thy race shall weep even as these ladies of the Bharata race!",
+     "lang": "hi",
+     "lines": "1921-1926"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Kurukshetra/L_Kurukshetra",
+   "assets": {
+    "megascans": [
+     "MS-08b448e0"
+    ],
+    "built": [
+     "FX-sacred_ring",
+     "CAST-krishna"
+    ],
+    "freesound": [
+     "FS-436421"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "1917-1926",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E24-12-04",
+   "scene": "sc12",
+   "dur": 20,
+   "chars": [
+    "@krishna"
+   ],
+   "beat": "twist",
+   "shot_type": "hero_closeup",
+   "panel": "faint_smile",
+   "camera": "Close-up, 85mm, locked",
+   "lens_mm": 85,
+   "camera_move": "locked",
+   "action": "Krishna answers with a faint smile: none but he can destroy the Vrishnis; she has helped him; the Yadavas will fall by one another's hand.",
+   "frame": "Close-up of Krishna's locked face in dusk light, calm; the faint smile comes before he speaks and stays after.",
+   "motion": [
+    "0-4s: the faint smile",
+    "4-20s: he speaks, gently, without lowering his eyes"
+   ],
+   "sound": "Silence; a single soft bell at the end.",
+   "dialogue": [
+    {
+     "who": "@krishna",
+     "line": "There is none in the world, save myself, that is capable of exterminating the Vrishnis. In uttering this curse, thou hast aided me. The Yadavas shall fall by one another's hand.",
+     "lang": "hi",
+     "lines": "1932-1937"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Kurukshetra/L_Kurukshetra",
+   "assets": {
+    "built": [
+     "CAST-krishna"
+    ],
+    "polyhaven": [
+     "PO-plains_sunset"
+    ],
+    "freesound": [
+     "FS-436421"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "1930-1937",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E24-12-05",
+   "scene": "sc12",
+   "dur": 12,
+   "chars": [
+    "@yudhishthira",
+    "@bhima",
+    "@arjuna",
+    "@nakula",
+    "@sahadeva"
+   ],
+   "beat": "reaction",
+   "shot_type": "medium",
+   "panel": "pandavas_stupefied",
+   "camera": "Medium wide, 35mm, locked",
+   "lens_mm": 35,
+   "camera_move": "locked",
+   "action": "The Pandavas are stupefied, and all of them become hopeless of life.",
+   "frame": "Medium wide: the five brothers behind Krishna, none moving, faces grey in the dusk.",
+   "motion": [
+    "0-12s: stillness; only cloth stirs"
+   ],
+   "sound": "Silence, then the wind returns.",
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Kurukshetra/L_Kurukshetra",
+   "assets": {
+    "built": [
+     "CAST-yudhishthira",
+     "CAST-arjuna",
+     "CAST-bhima"
+    ],
+    "polyhaven": [
+     "PO-plains_sunset"
+    ],
+    "freesound": [
+     "FS-726317"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "1937-1939",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E24-12-06",
+   "scene": "sc12",
+   "dur": 14,
+   "chars": [
+    "@krishna",
+    "@gandhari"
+   ],
+   "beat": "resolution",
+   "shot_type": "two_shot",
+   "panel": "arise_gandhari",
+   "camera": "Two-shot, 50mm, locked",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "Krishna tells her to rise and not set her heart on grief: through her own fault, through her son, this carnage came; she remains silent.",
+   "frame": "Two-shot: Krishna (RIGHT) a step closer, Gandhari (LEFT) motionless, her head slowly lowering.",
+   "motion": [
+    "0-10s: his words",
+    "10-14s: her silence; she bows her head"
+   ],
+   "sound": "Wind; far jackals.",
+   "dialogue": [
+    {
+     "who": "@krishna",
+     "line": "Arise, arise, O Gandhari, do not set thy heart on grief! Through thy fault this vast carnage has taken place.",
+     "lang": "hi",
+     "lines": "1947-1948"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Kurukshetra/L_Kurukshetra",
+   "assets": {
+    "built": [
+     "CAST-krishna"
+    ],
+    "megascans": [
+     "MS-08b448e0"
+    ],
+    "freesound": [
+     "FS-726317",
+     "FS-730209"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "1947-1966",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E24-13-01",
+   "scene": "sc13",
+   "dur": 14,
+   "chars": [
+    "@dhritarashtra",
+    "@yudhishthira"
+   ],
+   "beat": "setup",
+   "shot_type": "two_shot",
+   "panel": "the_tally",
+   "camera": "Two-shot, 50mm, locked, firelight",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "Dhritarashtra asks how many fell and how many live; Yudhishthira tells him.",
+   "frame": "Night two-shot by firelight: the old king (LEFT) seated, Yudhishthira (RIGHT) standing, pyres glowing out of focus behind.",
+   "motion": [
+    "0-14s: the question; the answer; the king's head drops"
+   ],
+   "sound": "Distant fires, Sama chant very far.",
+   "dialogue": [
+    {
+     "who": "@yudhishthira",
+     "line": "One billion 660 million and 20,000 men have fallen in this battle. Of the heroes that have escaped, the number is 240,165.",
+     "lang": "hi",
+     "lines": "1973-1975"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Kurukshetra/L_Kurukshetra",
+   "assets": {
+    "megascans": [
+     "MS-dc84b63d"
+    ],
+    "planned": [
+     "PLAN-082"
+    ],
+    "freesound": [
+     "FS-779877"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "1966-1975",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E24-13-02",
+   "scene": "sc13",
+   "dur": 14,
+   "chars": [
+    "@yudhishthira",
+    "@vidura",
+    "@sanjaya",
+    "@dhaumya"
+   ],
+   "beat": "setup",
+   "shot_type": "medium",
+   "panel": "rites_for_all",
+   "camera": "Medium, 50mm, slow push-in",
+   "lens_mm": 50,
+   "camera_move": "slow push-in",
+   "action": "Yudhishthira commands Sudharma, Dhaumya, Sanjaya, Vidura, Yuyutsu and Indrasena to perform the rites for all the slain, so that none perish for want of care.",
+   "frame": "Medium: Yudhishthira giving the command; Vidura, Sanjaya and the priest Dhaumya bowing in acceptance; torchlight.",
+   "motion": [
+    "0-14s: push in on Yudhishthira as he speaks"
+   ],
+   "sound": "Torch crackle; chant far off.",
+   "dialogue": [
+    {
+     "who": "@yudhishthira",
+     "line": "Cause the funeral rites of the slain, numbering by thousands, to be duly performed, so that nobody may perish for want of persons to take care of them!",
+     "lang": "hi",
+     "lines": "2029-2031"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Kurukshetra/L_Kurukshetra",
+   "assets": {
+    "megascans": [
+     "MS-dc84b63d"
+    ],
+    "freesound": [
+     "FS-510767",
+     "FS-454666"
+    ],
+    "india_pack": [
+     "havan_kund"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "2025-2031",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E24-13-03",
+   "scene": "sc13",
+   "dur": 15,
+   "chars": [],
+   "beat": "action",
+   "shot_type": "wide_action",
+   "panel": "building_pyres",
+   "camera": "Wide, 35mm, slow lateral track",
+   "lens_mm": 35,
+   "camera_move": "slow lateral track",
+   "action": "Pyres are built of sandal, aloe and dry wood, with clarified butter, oil, perfumes, silken robes, broken cars and weapons.",
+   "frame": "Wide: men carrying bundles of wood and rolled silk, a broken chariot wheel laid onto a pyre, pots of ghee poured; small figures, no faces in close; the field dark beyond.",
+   "motion": [
+    "0-15s: track along the row of pyres being built and lit"
+   ],
+   "sound": "Wood stacked, ghee poured, fire catching.",
+   "grade": "B",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Kurukshetra/L_Kurukshetra",
+   "assets": {
+    "megascans": [
+     "MS-9bf89b93",
+     "MS-996e0ad8"
+    ],
+    "built": [
+     "SM_krk_chariot_wreck"
+    ],
+    "india_pack": [
+     "matka"
+    ],
+    "freesound": [
+     "FS-779877",
+     "FS-480042"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "2032-2038",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E24-13-04",
+   "scene": "sc13",
+   "dur": 18,
+   "chars": [],
+   "beat": "climax",
+   "shot_type": "establishing_wide",
+   "panel": "fires_like_planets",
+   "camera": "Extreme wide, 24mm, slow crane up",
+   "lens_mm": 24,
+   "camera_move": "slow crane up",
+   "action": "Night: the smokeless funeral fires blaze brightly in the darkness like luminous planets in a cloud-covered sky.",
+   "frame": "Painted extreme wide of the dark plain: hundreds of bright pyres scattered to the horizon, each a clean point of gold light, a low cloud layer above reflecting them. No figures larger than a grain.",
+   "motion": [
+    "0-18s: crane up until the fires become a field of stars under the cloud"
+   ],
+   "sound": "Sama and Rik chants and women's lamentation mixed far away; fire.",
+   "grade": "A",
+   "route": "ai",
+   "route_note": "Establishing wide at night: drive from our Unreal L_Kurukshetra night render with instanced pyre lights (PLAN-082 fire elements), depth + first frame. The pyres in the nearest third are 3D fire sims composited on top; no figures readable.",
+   "matched_ue5_world": "/Game/Kurukshetra/L_Kurukshetra",
+   "assets": {
+    "megascans": [
+     "MS-dc84b63d"
+    ],
+    "planned": [
+     "PLAN-082",
+     "PLAN-066"
+    ],
+    "freesound": [
+     "FS-454666",
+     "FS-779877"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "2051-2057",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E24-13-05",
+   "scene": "sc13",
+   "dur": 14,
+   "chars": [
+    "@vidura"
+   ],
+   "beat": "resolution",
+   "shot_type": "medium",
+   "panel": "the_friendless",
+   "camera": "Medium, 50mm, locked, firelight",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "The friendless dead from many realms are burnt in heaps at Yudhishthira's command by Vidura, through many men acting coolly with goodwill and affection.",
+   "frame": "Medium: Vidura standing before a great pyre, firelight on his face, hands joined; men moving in silhouette behind.",
+   "motion": [
+    "0-14s: he watches; sparks rise across the frame"
+   ],
+   "sound": "Fire roar, chant.",
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Kurukshetra/L_Kurukshetra",
+   "assets": {
+    "megascans": [
+     "MS-dc84b63d"
+    ],
+    "planned": [
+     "PLAN-082"
+    ],
+    "freesound": [
+     "FS-779877",
+     "FS-454666"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "2057-2062",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E24-14-01",
+   "scene": "sc14",
+   "dur": 16,
+   "chars": [],
+   "beat": "setup",
+   "shot_type": "water",
+   "panel": "ganga_dawn_water_rite",
+   "camera": "Extreme wide, 24mm, slow push-in over the water",
+   "lens_mm": 24,
+   "camera_move": "slow push-in",
+   "action": "At the broad Ganga, the Kuru women cast off ornaments and upper garments and offer water to their dead; the shores, crowded with wives of heroes, look as broad as the ocean.",
+   "frame": "Painted dawn over the wide Ganga: high earthen banks, broad sand shores, long lines of women in plain cloth standing in the shallows with water cupped in their hands. Figures small, no faces.",
+   "motion": [
+    "0-16s: slow push over the water toward the lines of women; mist lifts"
+   ],
+   "sound": "River, soft wail, birds at dawn.",
+   "grade": "A",
+   "route": "ai",
+   "route_note": "Water plate: drive from our Unreal L_Ganga dawn render (water surface, banks, depth + first frame). The lines of women are PLAN-025 crowd bases in PLAN-086 cloth in the drive render; Kunti and the Pandavas are not in this shot.",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "assets": {
+    "polyhaven": [
+     "PO-lakeside_dawn"
+    ],
+    "ambientcg": [
+     "AM-Ground083"
+    ],
+    "megascans": [
+     "MS-8d9ebfb7"
+    ],
+    "freesound": [
+     "FS-251655",
+     "FS-261010"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "2072-2083",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E24-14-02",
+   "scene": "sc14",
+   "dur": 18,
+   "chars": [
+    "@kunti"
+   ],
+   "beat": "reveal",
+   "shot_type": "hero_closeup",
+   "panel": "your_eldest_brother",
+   "camera": "Close-up, 85mm, locked",
+   "lens_mm": 85,
+   "camera_move": "locked",
+   "action": "Kunti, in a sudden paroxysm of grief, tells her sons that Karna, slain by Arjuna, was their eldest brother, born of her by the god of day.",
+   "frame": "Close-up of Kunti waist-deep in the river, her sari end wet over her head, her hand at her chest holding it, as always; dawn on her face.",
+   "motion": [
+    "0-18s: she speaks; on 'born of me' her hand leaves her chest and opens"
+   ],
+   "sound": "River only. No music.",
+   "dialogue": [
+    {
+     "who": "@kunti",
+     "line": "That hero whom ye took for the Suta's child born of Radha was your eldest brother. Offer oblations of water unto that eldest brother of yours, who was born of me by the god of day.",
+     "lang": "hi",
+     "lines": "2088-2095"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "assets": {
+    "polyhaven": [
+     "PO-lakeside_dawn"
+    ],
+    "freesound": [
+     "FS-251655"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "2084-2097",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E24-14-03",
+   "scene": "sc14",
+   "dur": 14,
+   "chars": [
+    "@karna"
+   ],
+   "beat": "reveal",
+   "shot_type": "hero_closeup",
+   "panel": "karna_like_surya",
+   "camera": "Close-up, 85mm, slow push-in, memory grade",
+   "lens_mm": 85,
+   "camera_move": "slow push-in",
+   "action": "Memory: Karna as Kunti describes him, born with ear-rings and armour, resplendent like Surya himself.",
+   "frame": "Memory close-up of Karna (locked series look) standing against the low sun, gold ear-rings and sun-face cuirass glinting, calm, not fighting; warm gold memory grade, soft vignette. No battle, no wound.",
+   "motion": [
+    "0-14s: slow push; the sun flares behind his head, then fades to the river"
+   ],
+   "sound": "A single sustained sun-tone; river under it.",
+   "grade": "S",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Kurukshetra/L_Kurukshetra",
+   "assets": {
+    "built": [
+     "CAST-karna",
+     "FX-sun_fire"
+    ],
+    "polyhaven": [
+     "PO-grasslands_sunset"
+    ],
+    "freesound": [
+     "FS-474015"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "2095-2097",
+    "verdict": "dramatised"
+   }
+  },
+  {
+   "id": "E24-14-04",
+   "scene": "sc14",
+   "dur": 18,
+   "chars": [
+    "@yudhishthira",
+    "@arjuna"
+   ],
+   "beat": "twist",
+   "shot_type": "hero_closeup",
+   "panel": "fire_in_the_cloth",
+   "camera": "Close-up, 85mm, locked",
+   "lens_mm": 85,
+   "camera_move": "locked",
+   "action": "Yudhishthira, sighing like a snake, asks how she could hide him like a fire in the folds of a cloth; the concealment has undone them.",
+   "frame": "Close-up of Yudhishthira in the water, face wet; behind him, soft, Arjuna standing very still with his head down.",
+   "motion": [
+    "0-18s: he speaks; his voice rises and breaks"
+   ],
+   "sound": "River; a held drone.",
+   "dialogue": [
+    {
+     "who": "@yudhishthira",
+     "line": "How, mother, couldst thou conceal him like a person concealing a fire within the folds of his cloth? In consequence of the concealment of this affair by thee, we have been undone!",
+     "lang": "hi",
+     "lines": "2105-2115"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "assets": {
+    "built": [
+     "CAST-yudhishthira",
+     "CAST-arjuna"
+    ],
+    "polyhaven": [
+     "PO-lakeside_dawn"
+    ],
+    "freesound": [
+     "FS-473854"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "2099-2122",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E24-14-05",
+   "scene": "sc14",
+   "dur": 16,
+   "chars": [
+    "@yudhishthira"
+   ],
+   "beat": "resolution",
+   "shot_type": "medium",
+   "panel": "water_for_karna",
+   "camera": "Medium wide, 35mm, slow push-in",
+   "lens_mm": 35,
+   "camera_move": "slow push-in",
+   "action": "Yudhishthira has Karna's wives and family brought to him and, with them, offers water to his eldest brother; then he rises from the waters of the Ganga.",
+   "frame": "Medium wide: Yudhishthira waist-deep, beside him Karna's widows in plain cloth; together they lift water in cupped hands and let it fall; he rises from the river.",
+   "motion": [
+    "0-10s: water lifted and poured",
+    "10-16s: he rises and walks out of the river"
+   ],
+   "sound": "Water falling from hands; a far wail from the whole shore.",
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "assets": {
+    "planned": [
+     "PLAN-086"
+    ],
+    "polyhaven": [
+     "PO-lakeside_dawn"
+    ],
+    "india_pack": [
+     "kalash"
+    ],
+    "freesound": [
+     "FS-251655",
+     "FS-743129"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "2122-2131",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E24-14-06",
+   "scene": "sc14",
+   "dur": 18,
+   "chars": [
+    "@yudhishthira",
+    "@kunti"
+   ],
+   "beat": "twist",
+   "shot_type": "hero_closeup",
+   "panel": "no_woman_shall_keep_a_secret",
+   "camera": "Close-up, 85mm, locked",
+   "lens_mm": 85,
+   "camera_move": "locked",
+   "action": "On the bank, in the month of mourning, Yudhishthira curses all women: henceforth no woman shall keep a secret.",
+   "frame": "Close-up of Yudhishthira on the bank, wet hair, eyes on his mother (soft, frame left); behind him the river and smoke from the last pyres.",
+   "motion": [
+    "0-18s: he speaks; Kunti lowers her head"
+   ],
+   "sound": "River; wind; silence after the line.",
+   "dialogue": [
+    {
+     "who": "@yudhishthira",
+     "line": "In consequence of thyself having concealed thy counsels, this great affliction has overtaken me! Henceforth no woman shall succeed in keeping a secret.",
+     "lang": "hi",
+     "lines": "B12 431-435"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "assets": {
+    "megascans": [
+     "MS-8d9ebfb7"
+    ],
+    "polyhaven": [
+     "PO-lakeside_dawn"
+    ],
+    "freesound": [
+     "FS-251655"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "B12 431-435",
+    "verdict": "dramatised"
+   }
+  },
+  {
+   "id": "E24-15-01",
+   "scene": "sc15",
+   "dur": 14,
+   "chars": [
+    "@vyasa",
+    "@ganesha"
+   ],
+   "beat": "transition",
+   "shot_type": "establishing_wide",
+   "panel": "back_to_the_hermitage",
+   "camera": "Extreme wide, 24mm, slow push-in (mirror of S1E01 S01)",
+   "lens_mm": 24,
+   "camera_move": "slow push-in",
+   "action": "The ripple of the Ganga dissolves into the misted river by Vyasa's hermitage at dawn; Vyasa and Ganesha sit as they sat in the first episode.",
+   "frame": "Wide establishing frame of the thatched Vedic hermitage under the banyan by the misted river, matching S1E01 sc01 S01: the fire altar, Vyasa on his mat, Ganesha opposite him, and now great stacks of tied palm-leaf bundles all around them.",
+   "motion": [
+    "0-6s: match dissolve from the Ganga ripple",
+    "6-14s: slow push toward the two figures"
+   ],
+   "sound": "Dawn birds, river, faint crackle of the fire altar (same bed as S1E01 sc01).",
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Hermitage",
+   "assets": {
+    "built": [
+     "SET-hermitage",
+     "CAST-vyasa",
+     "CAST-ganesha"
+    ],
+    "india_pack": [
+     "thatched_hut",
+     "havan_kund",
+     "palm_leaf_manuscript"
+    ],
+    "freesound": [
+     "FS-671340",
+     "FS-510767"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "B01 461-466",
+    "verdict": "added"
+   }
+  },
+  {
+   "id": "E24-15-02",
+   "scene": "sc15",
+   "dur": 16,
+   "chars": [
+    "@vyasa",
+    "@ganesha"
+   ],
+   "beat": "resolution",
+   "shot_type": "two_shot",
+   "panel": "the_last_words",
+   "camera": "Medium wide two-shot, 50mm, locked (mirror of S1E01 S10)",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "Vyasa speaks the last words of the Stri Parva; Ganesha writes them with his broken tusk.",
+   "frame": "Two-shot: Vyasa LEFT, eyes half-closed, speaking; Ganesha RIGHT, the snapped right tusk as stylus moving across the last palm leaf in firelight.",
+   "motion": [
+    "0-16s: Vyasa's last sentence; the tusk-stylus keeps pace"
+   ],
+   "sound": "Fire, stylus scratching leaf, Vyasa's voice.",
+   "dialogue": [
+    {
+     "who": "@vyasa",
+     "line": "...and the king, with his senses exceedingly agitated, rose from the waters of Ganga.",
+     "lang": "hi",
+     "lines": "2130-2131"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Hermitage",
+   "assets": {
+    "built": [
+     "SET-hermitage",
+     "CAST-vyasa",
+     "CAST-ganesha"
+    ],
+    "india_pack": [
+     "palm_leaf_manuscript"
+    ],
+    "freesound": [
+     "FS-510767"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "B11 2130-2131",
+    "verdict": "added"
+   }
+  },
+  {
+   "id": "E24-15-03",
+   "scene": "sc15",
+   "dur": 12,
+   "chars": [
+    "@ganesha"
+   ],
+   "beat": "resolution",
+   "shot_type": "insert",
+   "panel": "the_pen_stops",
+   "camera": "Insert, 100mm, locked",
+   "lens_mm": 100,
+   "camera_move": "locked",
+   "action": "For the first time since the dictation began, Ganesha's stylus lifts from the leaf and stops: the condition kept to the end.",
+   "frame": "Macro insert: the broken ivory tip resting on the last incised line of a palm leaf, then lifting a finger's width and staying still. No text readable on the leaf (lines are abstract marks).",
+   "motion": [
+    "0-6s: the last stroke",
+    "6-12s: the stylus lifts and holds"
+   ],
+   "sound": "The scratching stops; the fire alone.",
+   "grade": "S",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Hermitage",
+   "assets": {
+    "built": [
+     "CAST-ganesha"
+    ],
+    "india_pack": [
+     "palm_leaf_manuscript"
+    ],
+    "freesound": [
+     "FS-510767"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "B01 466-470",
+    "verdict": "added"
+   }
+  },
+  {
+   "id": "E24-15-04",
+   "scene": "sc15",
+   "dur": 13,
+   "chars": [
+    "@vyasa",
+    "@ganesha"
+   ],
+   "beat": "resolution",
+   "shot_type": "sacred",
+   "panel": "final_lamp",
+   "camera": "Locked symmetrical wide, 35mm, then locked lamp close (mirror of S1E01 S06 and S12)",
+   "lens_mm": 35,
+   "camera_move": "locked",
+   "action": "Locked symmetrical frame: Vyasa and Ganesha before the fire altar among the tied bundles; the light settles to a single oil-lamp flame; cut to black.",
+   "frame": "Strictly symmetrical: Vyasa LEFT, Ganesha RIGHT, the fire altar CENTRE, palm-leaf bundles stacked on both sides; then the same single oil-lamp flame in painted gold against deep umber that ended S1E01's opening.",
+   "motion": [
+    "0-8s: hold on the two; both bow their heads",
+    "8-13s: dissolve to the single lamp flame; hold; cut to black"
+   ],
+   "sound": "A low tanpura drone (S1E01 theme) resolves; fire; then silence.",
+   "grade": "S",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Hermitage",
+   "assets": {
+    "built": [
+     "SET-hermitage",
+     "CAST-vyasa",
+     "CAST-ganesha"
+    ],
+    "india_pack": [
+     "deepam",
+     "havan_kund"
+    ],
+    "freesound": [
+     "FS-436421"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "B11 2135-2147",
+    "verdict": "added"
+   }
+  }
+ ]
+}

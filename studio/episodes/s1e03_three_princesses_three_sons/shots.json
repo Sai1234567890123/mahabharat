@@ -1,0 +1,3887 @@
+{
+ "episode": "s1e03_three_princesses_three_sons",
+ "season": 1,
+ "ep": 3,
+ "title": "Three Princesses, Three Sons",
+ "runtime_s": 1200,
+ "aspect": "16:9 with 9:16 safe centre band",
+ "source": "Ganguli, Adi Parva (mahabharat-research/source/B01-adi.txt) lines 12432-13248 (B01C101 tail to B01C109); Amba flash-forward from Udyoga Parva (B05-udyoga.txt) cited as 'B05 N-M'",
+ "location": "Hastinapura (white-marble palace on terraces above the Ganga), Varanasi swayamvara pavilion, the Ganga road, a forest hermitage. Vedic material culture: chariots without stirrups or horned saddles, clay lamps, cotton and silk, no stone idols in living rooms.",
+ "route_status": "proposed 2026-12-11 by Claude; sai approves (decision A: AI only for establishing_wide, crowd, sky, water)",
+ "scenes": [
+  {
+   "id": "sc01",
+   "title": "One Chariot to Varanasi",
+   "dur_s": 70,
+   "lines": "12432-12459, 12471-12480",
+   "verdict": "canon",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "world_code": "HST",
+   "location": "Hastinapura, white-marble palace terrace and the east gate at dawn",
+   "screen_direction": "Satyavati LEFT facing right; Bhishma RIGHT facing left; his chariot exits frame LEFT to RIGHT (east, toward Kashi)"
+  },
+  {
+   "id": "sc02",
+   "title": "The Self-Choice at Kashi",
+   "dur_s": 80,
+   "lines": "12476-12485",
+   "verdict": "canon",
+   "matched_ue5_world": "/Game/Unbuilt/L_Panchala",
+   "world_code": "KSH (re-dress of PAN kit)",
+   "location": "Varanasi (Kashi): the king of Kasi's swayamvara pavilion, open-sided, on a terrace above the Ganga",
+   "screen_direction": "Kings seated in tiers RIGHT facing left; the three princesses centre; Bhishma enters from LEFT"
+  },
+  {
+   "id": "sc03",
+   "title": "I Stand Here Resolved to Fight",
+   "dur_s": 75,
+   "lines": "12485-12518",
+   "verdict": "canon",
+   "matched_ue5_world": "/Game/Unbuilt/L_Panchala",
+   "world_code": "KSH (re-dress of PAN kit)",
+   "location": "Kashi pavilion, then the road gate out of the city",
+   "screen_direction": "Bhishma on his chariot LEFT facing right; the assembled kings RIGHT facing left"
+  },
+  {
+   "id": "sc04",
+   "title": "One Against All Kings",
+   "dur_s": 90,
+   "lines": "12509-12540",
+   "verdict": "dramatised",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "world_code": "GNG",
+   "location": "Open road along the Ganga west of Varanasi, kusa grass and dust, late morning",
+   "screen_direction": "Bhishma LEFT facing right (looking back at pursuers); kings' chariots RIGHT, closing from right to left"
+  },
+  {
+   "id": "sc05",
+   "title": "Stay, Stay",
+   "dur_s": 85,
+   "lines": "12544-12576",
+   "verdict": "canon",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "world_code": "GNG",
+   "location": "Same road, a halt on a dry river terrace; the beaten kings watch from the edges",
+   "screen_direction": "Bhishma LEFT facing right; the king of Saubha (Ganguli 'Salya') RIGHT facing left; never cross"
+  },
+  {
+   "id": "sc06",
+   "title": "Amba's Truth",
+   "dur_s": 90,
+   "lines": "12580-12606",
+   "verdict": "canon",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "world_code": "HST",
+   "location": "Forests, rivers and hills on the road home, then the Hastinapura hall of Brahmanas before the wedding",
+   "screen_direction": "Bhishma RIGHT facing left; Amba LEFT facing right; Brahmanas behind Bhishma"
+  },
+  {
+   "id": "sc07",
+   "title": "Amba's Road (flash-forward)",
+   "dur_s": 70,
+   "lines": "B05 20718-20828, B05 22153-22274",
+   "verdict": "dramatised",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "world_code": "GNG",
+   "location": "Gate of the Salwa king's city, then a forest asylum, then the Yamuna bank at night",
+   "screen_direction": "Salwa RIGHT facing left on his gate steps; Amba LEFT facing right, walking away screen-left"
+  },
+  {
+   "id": "sc08",
+   "title": "Seven Years and a Sunset",
+   "dur_s": 75,
+   "lines": "12605-12624",
+   "verdict": "canon",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "world_code": "HST",
+   "location": "Hastinapura palace: wedding hall, then the royal sick-room, then the cremation ghat on the Ganga",
+   "screen_direction": "Vichitravirya centre; Ambika LEFT, Ambalika RIGHT; Bhishma and Satyavati at the ghat LEFT facing the pyre-light RIGHT"
+  },
+  {
+   "id": "sc09",
+   "title": "I Cannot Renounce Truth",
+   "dur_s": 85,
+   "lines": "12636-12694",
+   "verdict": "canon",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "world_code": "HST",
+   "location": "Satyavati's inner hall, night, white mourning cloth, oil lamps",
+   "screen_direction": "Satyavati LEFT facing right; Bhishma RIGHT facing left; the widows far background LEFT"
+  },
+  {
+   "id": "sc10",
+   "title": "The Island-Born Son",
+   "dur_s": 90,
+   "lines": "12847-12911",
+   "verdict": "canon",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "world_code": "HST",
+   "location": "Satyavati's inner hall; painted flashback of a ferry boat in fog on the Yamuna",
+   "screen_direction": "Satyavati LEFT facing right; Bhishma RIGHT; Vyasa appears RIGHT and stays RIGHT facing left"
+  },
+  {
+   "id": "sc11",
+   "title": "His Condition",
+   "dur_s": 75,
+   "lines": "12912-12989",
+   "verdict": "canon",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "world_code": "HST",
+   "location": "Satyavati's hall, then Ambika's private chamber by day",
+   "screen_direction": "Satyavati LEFT facing right; Vyasa RIGHT facing left; with Ambika: Satyavati RIGHT, Ambika LEFT"
+  },
+  {
+   "id": "sc12",
+   "title": "The Lamp and the Closed Eyes",
+   "dur_s": 85,
+   "lines": "13001-13026",
+   "verdict": "canon",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "world_code": "HST",
+   "location": "Ambika's bed-chamber at night, one oil lamp burning; the corridor outside",
+   "screen_direction": "Ambika LEFT; the door and Vyasa RIGHT; corridor: Satyavati LEFT facing right, Vyasa RIGHT facing left"
+  },
+  {
+   "id": "sc13",
+   "title": "Pale With Fear",
+   "dur_s": 70,
+   "lines": "13030-13046",
+   "verdict": "canon",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "world_code": "HST",
+   "location": "Ambalika's chamber at night, moonlight and one lamp; the corridor outside",
+   "screen_direction": "Ambalika LEFT; Vyasa RIGHT; corridor as sc12"
+  },
+  {
+   "id": "sc14",
+   "title": "The Maid Who Rose",
+   "dur_s": 70,
+   "lines": "13050-13076",
+   "verdict": "canon",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "world_code": "HST",
+   "location": "Ambika's chamber again; the maid alone, wearing her mistress's ornaments; corridor at dawn",
+   "screen_direction": "Maid LEFT rising to face right; Vyasa RIGHT facing left; corridor as sc12"
+  },
+  {
+   "id": "sc15",
+   "title": "The Stake and the Three Sons",
+   "dur_s": 90,
+   "lines": "13088-13186, 13198-13248",
+   "verdict": "dramatised",
+   "matched_ue5_world": "/Game/Unbuilt/L_Hermitage",
+   "world_code": "HRM",
+   "location": "Painted-card vignette: Mandavya's hermitage tree at night and the hall of the god of justice; then Hastinapura in its golden age",
+   "screen_direction": "Mandavya LEFT facing right; the god of justice RIGHT on his throne; ending: Bhishma centre, the three boys before him"
+  }
+ ],
+ "shots": [
+  {
+   "id": "E03-01-01",
+   "scene": "sc01",
+   "dur": 14,
+   "chars": [],
+   "beat": "hook",
+   "shot_type": "establishing_wide",
+   "panel": "hastinapura_dawn",
+   "camera": "Extreme wide, 24mm, slow crane down from sky to the palace terraces",
+   "lens_mm": 24,
+   "camera_move": "slow crane down",
+   "action": "Hastinapura wakes: white-marble terraces stacked above the Ganga, a single conch note from the palace.",
+   "frame": "Painted dawn over Hastinapura: tiered white-marble palace on terraces, gate arches dark against a peach sky, the Ganga a pale ribbon in haze, flowering kadamba branches framing the foreground. No figures larger than 3 percent of frame.",
+   "motion": [
+    "0-8s: crane down through haze, birds cross left to right.",
+    "8-14s: settle on the palace terrace; a lamp-pillar still burning from the night."
+   ],
+   "sound": "Dawn birds, distant conch (FS-78974), low drone enters.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Drive from our Unreal L_Hastinapur layout render (depth + first frame, white-marble re-skin). Any named character in frame stays 3D and is composited on top.",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "assets": {
+    "built": [
+     "HST-palace",
+     "HST-throne_hall",
+     "HST-gate_arch",
+     "HST-wall_section",
+     "HST-bastion_tower"
+    ],
+    "planned": [
+     "PLAN-036"
+    ],
+    "ambientcg": [
+     "AM-Marble016"
+    ],
+    "freesound": [
+     "FS-78974",
+     "FS-653946"
+    ],
+    "india_pack": [
+     "sandstone_pillar",
+     "torana"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "12432-12459",
+    "verdict": "dramatised"
+   }
+  },
+  {
+   "id": "E03-01-02",
+   "scene": "sc01",
+   "dur": 18,
+   "chars": [
+    "@vichitravirya",
+    "@bhishma"
+   ],
+   "beat": "setup",
+   "shot_type": "medium",
+   "panel": "young_king_bow_practice",
+   "camera": "Medium, 50mm, slow dolly left to right along the terrace",
+   "lens_mm": 50,
+   "camera_move": "slow lateral dolly",
+   "action": "The young king Vichitravirya, just come of age, practises with the bow on the terrace while Bhishma watches like a father.",
+   "frame": "Palace terrace in gold morning light: @vichitravirya (about 18, slim, handsome, fine gold ornaments) draws a light bow at a straw target; @bhishma (prime of life, grey at the temples, white turban on a narrow gold diadem band, white dhoti with a gold border, as the Regent variant of his passport) stands a step behind with arms folded.",
+   "motion": [
+    "0-8s: @vichitravirya draws and looses; the arrow thuds into straw off-frame right.",
+    "8-18s: he turns, smiling, to @bhishma, who gives one small approving nod."
+   ],
+   "sound": "Bow release (FS-384918), arrow into straw (FS-534956), birds.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "3d",
+   "route_note": "Hero, dialogue, emotional or sacred shot: 3D rig in Blender 5.3 + UE 5.8 (decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "assets": {
+    "built": [
+     "HST-palace",
+     "HST-throne_hall",
+     "CAST-bhishma"
+    ],
+    "planned": [
+     "PLAN-036"
+    ],
+    "ambientcg": [
+     "AM-Marble016"
+    ],
+    "freesound": [
+     "FS-384918",
+     "FS-534956"
+    ],
+    "mixamo": [
+     "MX-Pro_Longbow_Pack_zip_standing_draw_arrow"
+    ],
+    "india_pack": [
+     "quiver"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "12437, 12453-12459, 12471-12475",
+    "verdict": "dramatised"
+   }
+  },
+  {
+   "id": "E03-01-03",
+   "scene": "sc01",
+   "dur": 16,
+   "chars": [
+    "@satyavati",
+    "@bhishma"
+   ],
+   "beat": "setup",
+   "shot_type": "two_shot",
+   "panel": "mother_commands",
+   "camera": "Two-shot, 50mm, locked off; Satyavati LEFT, Bhishma RIGHT",
+   "lens_mm": 50,
+   "camera_move": "locked off",
+   "action": "Satyavati tells Bhishma the daughters of the king of Kasi choose husbands together, and bids him go.",
+   "frame": "Inner hall, carved sandstone pillars, morning light through lattice: @satyavati (dowager queen, about 50, dark skin, silver in her hair, cream silk with a deep blue border) LEFT, seated; @bhishma RIGHT, standing with joined palms, head bowed.",
+   "motion": [
+    "0-10s: @satyavati speaks, calm and certain.",
+    "10-16s: @bhishma bows his head once."
+   ],
+   "sound": "Room tone, a far bird; VO.",
+   "dialogue": [
+    {
+     "who": "@satyavati",
+     "line": "The three daughters of Kasi will choose their husbands on one day. Go, for your brother.",
+     "lang": "hi",
+     "lines": "12475-12480"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero, dialogue, emotional or sacred shot: 3D rig in Blender 5.3 + UE 5.8 (decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "assets": {
+    "built": [
+     "HST-mansion",
+     "HST-lamp_pillar",
+     "CAST-bhishma"
+    ],
+    "ambientcg": [
+     "AM-Marble016",
+     "AM-Fabric087",
+     "AM-Plaster002"
+    ],
+    "sketchfab": [
+     "SK-0ef9fc0fa2",
+     "SK-c1b7a1dc96"
+    ],
+    "freesound": [
+     "FS-653946"
+    ],
+    "mixamo": [
+     "MX-Sitting_Talking_fbx_Sitting_Talking"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "12475-12480",
+    "verdict": "dramatised"
+   }
+  },
+  {
+   "id": "E03-01-04",
+   "scene": "sc01",
+   "dur": 22,
+   "chars": [
+    "@bhishma"
+   ],
+   "beat": "transition",
+   "shot_type": "wide_action",
+   "panel": "single_chariot_out",
+   "camera": "Wide, 35mm, low angle at the gate, chariot passes camera left to right",
+   "lens_mm": 35,
+   "camera_move": "pan with chariot",
+   "action": "Bhishma drives out of the east gate alone, in a single chariot, toward Varanasi.",
+   "frame": "The east gate arch of Hastinapura, low sun behind. One chariot with four horses and a palm-tree banner (design choice, Bhishma's later palmyra standard), @bhishma standing tall with his great bow, a charioteer at the reins. No army behind him: empty road.",
+   "motion": [
+    "0-10s: hooves and wheels; the chariot bursts through the gate shadow into light.",
+    "10-22s: pan with it; it shrinks down the empty road; dust hangs in gold."
+   ],
+   "sound": "Horse gallop (FS-675421), wheel rumble (FS-480042), drone swells.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero, dialogue, emotional or sacred shot: 3D rig in Blender 5.3 + UE 5.8 (decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "assets": {
+    "built": [
+     "SM_krk_bhishma_chariot",
+     "SM_krk_horse_team",
+     "HST-gate_arch",
+     "HST-wall_section",
+     "HST-bastion_tower",
+     "CAST-bhishma"
+    ],
+    "freesound": [
+     "FS-675421",
+     "FS-480042"
+    ],
+    "india_pack": [
+     "ratha"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "12478-12480",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E03-02-01",
+   "scene": "sc02",
+   "dur": 14,
+   "chars": [],
+   "beat": "setup",
+   "shot_type": "establishing_wide",
+   "panel": "varanasi_ghats",
+   "camera": "Extreme wide, 24mm, slow push-in across the river",
+   "lens_mm": 24,
+   "camera_move": "slow push-in",
+   "action": "Varanasi on the Ganga, banners up for the self-choice; chariots of many kings crowd the river road.",
+   "frame": "Painted morning over Varanasi: ghat steps rising from the Ganga to a great open-sided pavilion hung with saffron and white cloth, many small chariots and elephants parked along the bank, smoke of sacrificial fires. Figures under 3 percent of frame.",
+   "motion": [
+    "0-14s: slow push across the water toward the pavilion; boats drift, banners ripple."
+   ],
+   "sound": "River lap (FS-622686), far crowd murmur, temple bells (FS-271626).",
+   "dialogue": [],
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Drive from our Unreal layout render of the swayamvara pavilion (L_Panchala kit re-dressed as Kashi; depth + first frame). Crowd of kings only as instanced PLAN-025 bodies; the three princesses and Bhishma stay 3D on top.",
+   "matched_ue5_world": "/Game/Unbuilt/L_Panchala",
+   "assets": {
+    "planned": [
+     "PLAN-040"
+    ],
+    "sketchfab": [
+     "SK-3603511f97"
+    ],
+    "ambientcg": [
+     "AM-Fabric086"
+    ],
+    "built": [
+     "HST-chhatri",
+     "HST-ghat_steps"
+    ],
+    "megascans": [
+     "MS-ecca0e0f",
+     "MS-7df9d5b8"
+    ],
+    "freesound": [
+     "FS-622686",
+     "FS-271626"
+    ],
+    "india_pack": [
+     "ghat_steps",
+     "swayamvara_pavilion"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "12476-12481",
+    "verdict": "dramatised"
+   }
+  },
+  {
+   "id": "E03-02-02",
+   "scene": "sc02",
+   "dur": 16,
+   "chars": [],
+   "beat": "setup",
+   "shot_type": "crowd",
+   "panel": "kings_named",
+   "camera": "Wide, 35mm, slow lateral track along the tiers of kings",
+   "lens_mm": 35,
+   "camera_move": "lateral track",
+   "action": "A herald names each king in turn; the monarchs sit in tiers, jewelled and proud.",
+   "frame": "Inside the pavilion: tiers of seated kings in silks, gold armlets and crowns, attendants with fly-whisks and parasols, shot so no face is closer than mid-ground. Warm light through cloth awnings.",
+   "motion": [
+    "0-16s: track past the tiers; each king lifts his chin as he is named (off-screen voice, subtitled names only)."
+   ],
+   "sound": "Herald VO (names subtitled in the edit only), crowd murmur (FS-678542 low), bells.",
+   "dialogue": [],
+   "grade": "C",
+   "route": "ai",
+   "route_note": "Drive from our Unreal layout render of the swayamvara pavilion (L_Panchala kit re-dressed as Kashi; depth + first frame). Crowd of kings only as instanced PLAN-025 bodies; the three princesses and Bhishma stay 3D on top.",
+   "matched_ue5_world": "/Game/Unbuilt/L_Panchala",
+   "assets": {
+    "planned": [
+     "PLAN-040",
+     "PLAN-025"
+    ],
+    "sketchfab": [
+     "SK-3603511f97"
+    ],
+    "ambientcg": [
+     "AM-Fabric086"
+    ],
+    "built": [
+     "HST-chhatri",
+     "SM_krk_rank_chariot",
+     "SM_krk_rank_chariot_red"
+    ],
+    "freesound": [
+     "FS-678542",
+     "FS-271626"
+    ],
+    "india_pack": [
+     "swayamvara_pavilion",
+     "sabha_throne"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "12480-12484",
+    "verdict": "dramatised"
+   }
+  },
+  {
+   "id": "E03-02-03",
+   "scene": "sc02",
+   "dur": 18,
+   "chars": [
+    "@amba",
+    "@ambika",
+    "@ambalika"
+   ],
+   "beat": "setup",
+   "shot_type": "medium",
+   "panel": "three_princesses",
+   "camera": "Medium three-shot, 50mm, slow push-in",
+   "lens_mm": 50,
+   "camera_move": "slow push-in",
+   "action": "The three daughters of the king of Kasi walk in together, garlands in hand, to choose.",
+   "frame": "The three princesses side by side, tall, black curling hair: @amba centre (eldest, of the fairest complexion, a lighter fair skin than her sisters, steady eyes, deep red silk), @ambika LEFT (molten-gold complexion, indigo silk), @ambalika RIGHT (youngest, molten-gold complexion, pale green silk). Each holds a marigold-and-jasmine garland. Soft gold key, blue shade.",
+   "motion": [
+    "0-10s: they walk forward in step; anklets chime.",
+    "10-18s: @amba's eyes search the tiers for one face (the king of Saubha)."
+   ],
+   "sound": "Anklet chimes, crowd hush.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero, dialogue, emotional or sacred shot: 3D rig in Blender 5.3 + UE 5.8 (decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Panchala",
+   "assets": {
+    "planned": [
+     "PLAN-040"
+    ],
+    "sketchfab": [
+     "SK-3603511f97"
+    ],
+    "ambientcg": [
+     "AM-Fabric086"
+    ],
+    "built": [
+     "HST-chhatri"
+    ],
+    "freesound": [
+     "FS-271626"
+    ],
+    "india_pack": [
+     "swayamvara_pavilion"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "12476-12478, 12608-12612",
+    "verdict": "dramatised"
+   }
+  },
+  {
+   "id": "E03-02-04",
+   "scene": "sc02",
+   "dur": 14,
+   "chars": [
+    "@amba",
+    "@salwa"
+   ],
+   "beat": "setup",
+   "shot_type": "over_shoulder",
+   "panel": "amba_finds_salwa",
+   "camera": "Over-shoulder, 85mm, past Amba to the king of Saubha",
+   "lens_mm": 85,
+   "camera_move": "rack focus",
+   "action": "Amba finds the king of Saubha among the kings; he gives a small nod. Nobody else sees.",
+   "frame": "Over @amba's shoulder (soft foreground, red silk, garland) to @salwa (young king, light beard, silver-and-blue silks, peacock-feather plume) in the second tier, half-smiling.",
+   "motion": [
+    "0-7s: rack focus from Amba's garland to @salwa.",
+    "7-14s: he nods once; she lowers her eyes."
+   ],
+   "sound": "Heartbeat drum (soft), bells.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero, dialogue, emotional or sacred shot: 3D rig in Blender 5.3 + UE 5.8 (decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Panchala",
+   "assets": {
+    "planned": [
+     "PLAN-040"
+    ],
+    "sketchfab": [
+     "SK-3603511f97"
+    ],
+    "ambientcg": [
+     "AM-Fabric086"
+    ],
+    "built": [
+     "HST-chhatri"
+    ],
+    "freesound": [
+     "FS-271626"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "12596-12600",
+    "verdict": "dramatised"
+   }
+  },
+  {
+   "id": "E03-02-05",
+   "scene": "sc02",
+   "dur": 18,
+   "chars": [
+    "@bhishma",
+    "@amba",
+    "@ambika",
+    "@ambalika"
+   ],
+   "beat": "twist",
+   "shot_type": "wide_action",
+   "panel": "bhishma_takes_them",
+   "camera": "Wide, 35mm, locked off, then a fast push-in",
+   "lens_mm": 35,
+   "camera_move": "locked then push-in",
+   "action": "Bhishma walks into the open centre, chooses all three for his brother, and hands them onto his chariot.",
+   "frame": "The pavilion floor: @bhishma steps out of the crowd of kings LEFT, tall, grey-templed, bow on his back; the three princesses centre, frozen; the tiers of kings RIGHT rising to their feet in shock.",
+   "motion": [
+    "0-8s: locked wide; @bhishma walks to the centre and speaks one line.",
+    "8-18s: push-in as he leads the princesses to the chariot at the pavilion edge; kings rising behind."
+   ],
+   "sound": "Crowd gasp (FS-764102), silence, one drum.",
+   "dialogue": [
+    {
+     "who": "@bhishma",
+     "line": "These three I choose, for my brother.",
+     "lang": "hi",
+     "lines": "12483-12484"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "route_note": "Hero, dialogue, emotional or sacred shot: 3D rig in Blender 5.3 + UE 5.8 (decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Panchala",
+   "assets": {
+    "planned": [
+     "PLAN-040"
+    ],
+    "sketchfab": [
+     "SK-3603511f97"
+    ],
+    "ambientcg": [
+     "AM-Fabric086"
+    ],
+    "built": [
+     "HST-chhatri",
+     "SM_krk_bhishma_chariot",
+     "SM_krk_horse_team",
+     "CAST-bhishma"
+    ],
+    "freesound": [
+     "FS-764102"
+    ],
+    "india_pack": [
+     "swayamvara_pavilion",
+     "ratha"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "12483-12485",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E03-03-01",
+   "scene": "sc03",
+   "dur": 22,
+   "chars": [
+    "@bhishma"
+   ],
+   "beat": "action",
+   "shot_type": "hero_closeup",
+   "panel": "eight_forms",
+   "camera": "Close-up, 85mm, slow push-in, low angle",
+   "lens_mm": 85,
+   "camera_move": "slow push-in",
+   "action": "From his chariot Bhishma names the forms of marriage and says the wise prize the bride taken by force from among kings.",
+   "frame": "@bhishma on the chariot platform, bow in hand, voice like rolling cloud, the princesses seated behind him at the chariot rail out of focus; awning cloth snapping in the wind.",
+   "motion": [
+    "0-12s: he speaks to the kings, steady.",
+    "12-22s: push in to his eyes on the last words."
+   ],
+   "sound": "Thunder roll under the voice (FS-242015, low), wind.",
+   "dialogue": [
+    {
+     "who": "@bhishma",
+     "line": "Kings praise the self-choice. But the sages say the wife taken by force, from among assembled kings, is dearly prized.",
+     "lang": "hi",
+     "lines": "12494-12499"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero, dialogue, emotional or sacred shot: 3D rig in Blender 5.3 + UE 5.8 (decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Panchala",
+   "assets": {
+    "planned": [
+     "PLAN-040"
+    ],
+    "sketchfab": [
+     "SK-3603511f97"
+    ],
+    "ambientcg": [
+     "AM-Fabric086"
+    ],
+    "built": [
+     "HST-chhatri",
+     "SM_krk_bhishma_chariot",
+     "SM_krk_horse_team",
+     "CAST-bhishma"
+    ],
+    "freesound": [
+     "FS-242015"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "12486-12499",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E03-03-02",
+   "scene": "sc03",
+   "dur": 13,
+   "chars": [
+    "@bhishma"
+   ],
+   "beat": "twist",
+   "shot_type": "hero_closeup",
+   "panel": "resolved_to_fight",
+   "camera": "Extreme close-up, 100mm, locked",
+   "lens_mm": 100,
+   "camera_move": "locked off",
+   "action": "'I bear them away by force. Vanquish me or be vanquished.'",
+   "frame": "@bhishma's face, calm and absolute, a gold rim of light on his grey temple; behind him the blurred red awning.",
+   "motion": [
+    "0-13s: he says the challenge without raising his voice; the thunder drum hits on the last word."
+   ],
+   "sound": "Silence, then thunder drum (FS-679720).",
+   "dialogue": [
+    {
+     "who": "@bhishma",
+     "line": "I bear these maidens away by force. Strive to vanquish me, or be vanquished. I stand here resolved to fight!",
+     "lang": "hi",
+     "lines": "12499-12502"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "route_note": "Hero, dialogue, emotional or sacred shot: 3D rig in Blender 5.3 + UE 5.8 (decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Panchala",
+   "assets": {
+    "built": [
+     "SM_krk_bhishma_chariot",
+     "SM_krk_horse_team",
+     "CAST-bhishma"
+    ],
+    "freesound": [
+     "FS-679720"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "12499-12502",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E03-03-03",
+   "scene": "sc03",
+   "dur": 14,
+   "chars": [
+    "@amba",
+    "@ambika",
+    "@ambalika"
+   ],
+   "beat": "reaction",
+   "shot_type": "medium",
+   "panel": "princesses_on_chariot",
+   "camera": "Medium, 50mm, handheld feel, from the chariot rail",
+   "lens_mm": 50,
+   "camera_move": "handheld drift",
+   "action": "The three princesses grip the chariot rail as it lurches forward; Amba looks back at the tiers.",
+   "frame": "On the chariot: @ambika and @ambalika clutching each other, @amba gripping the rail and turning back toward the pavilion; dust kicks up past the wheel.",
+   "motion": [
+    "0-6s: the chariot lurches; garlands fall from their hands.",
+    "6-14s: @amba looks back, searching for one face."
+   ],
+   "sound": "Wheel lurch, horses, a garland hitting dust.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero, dialogue, emotional or sacred shot: 3D rig in Blender 5.3 + UE 5.8 (decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Panchala",
+   "assets": {
+    "built": [
+     "SM_krk_bhishma_chariot",
+     "SM_krk_horse_team"
+    ],
+    "freesound": [
+     "FS-480042",
+     "FS-675421"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "12503-12505",
+    "verdict": "dramatised"
+   }
+  },
+  {
+   "id": "E03-03-04",
+   "scene": "sc03",
+   "dur": 26,
+   "chars": [],
+   "beat": "action",
+   "shot_type": "crowd",
+   "panel": "kings_arm",
+   "camera": "Wide, 28mm, slow push-in across the pavilion",
+   "lens_mm": 28,
+   "camera_move": "slow push-in",
+   "action": "The kings leap up slapping their arms, cast off ornaments and buckle on armour; ornaments and armour flash like meteors.",
+   "frame": "The pavilion in uproar seen from mid-distance: kings stripping garlands, attendants running with cuirasses and bows, chariots being yoked outside the open sides. Flashes of gold catch the sun. No face in close shot.",
+   "motion": [
+    "0-12s: push in on the uproar; metal flashes like meteors.",
+    "12-26s: chariots wheel out of the pavilion edge, screen right to left."
+   ],
+   "sound": "Crowd commotion (FS-764265), armour clank (FS-791127), horses.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Drive from our Unreal layout render of the swayamvara pavilion (L_Panchala kit re-dressed as Kashi; depth + first frame). Crowd of kings only as instanced PLAN-025 bodies; the three princesses and Bhishma stay 3D on top.",
+   "matched_ue5_world": "/Game/Unbuilt/L_Panchala",
+   "assets": {
+    "planned": [
+     "PLAN-040",
+     "PLAN-025"
+    ],
+    "sketchfab": [
+     "SK-3603511f97"
+    ],
+    "ambientcg": [
+     "AM-Fabric086"
+    ],
+    "built": [
+     "HST-chhatri",
+     "SM_krk_rank_chariot",
+     "SM_krk_rank_chariot_red"
+    ],
+    "freesound": [
+     "FS-764265",
+     "FS-791127"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "12509-12518",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E03-04-01",
+   "scene": "sc04",
+   "dur": 16,
+   "chars": [],
+   "beat": "setup",
+   "shot_type": "establishing_wide",
+   "panel": "pursuit_wide",
+   "camera": "Extreme wide, 24mm, high angle, slow track",
+   "lens_mm": 24,
+   "camera_move": "slow track",
+   "action": "On the river road one chariot runs west; a host of kings' chariots pours after it.",
+   "frame": "Painted plain beside the Ganga, kusa grass and dust: one small chariot LEFT running away, a wide fan of pursuing chariots RIGHT, closing. Dust layers in pale gold.",
+   "motion": [
+    "0-16s: slow track; the fan of chariots closes the gap; dust rolls toward camera."
+   ],
+   "sound": "Massed hooves, wheels, war cries far off.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Drive from our Unreal L_Ganga layout render (depth + first frame, painted sky plate). Bhishma's chariot and any named character stay 3D and are composited on top.",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "assets": {
+    "megascans": [
+     "MS-b8a6684c",
+     "MS-cdc2105c",
+     "MS-4da7a4fb",
+     "MS-7df9d5b8"
+    ],
+    "built": [
+     "SM_krk_rank_chariot",
+     "SM_krk_rank_chariot_red"
+    ],
+    "planned": [
+     "PLAN-025"
+    ],
+    "freesound": [
+     "FS-675421",
+     "FS-764265"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "12516-12520",
+    "verdict": "dramatised"
+   }
+  },
+  {
+   "id": "E03-04-02",
+   "scene": "sc04",
+   "dur": 18,
+   "chars": [
+    "@bhishma"
+   ],
+   "beat": "action",
+   "shot_type": "action",
+   "panel": "ten_thousand_arrows",
+   "camera": "Medium, 35mm, whip pan from sky to Bhishma",
+   "lens_mm": 35,
+   "camera_move": "whip pan",
+   "action": "The kings loose ten thousand arrows at once; Bhishma answers with his own shower and checks them in the air.",
+   "frame": "A sky darkened by arrows from the right; @bhishma, standing in his chariot, draws and looses so fast the bow blurs; his arrows (drawn 2D streaks) meet theirs mid-air in sparks.",
+   "motion": [
+    "0-6s: sky fills with arrows from screen right.",
+    "6-14s: @bhishma's counter-shower; streaks meet and scatter.",
+    "14-18s: one impact card frame, white."
+   ],
+   "sound": "Arrow rattle swarm (FS-321554), bow release (FS-384918), impact.",
+   "dialogue": [],
+   "grade": "S",
+   "route": "3d",
+   "route_note": "Hero, dialogue, emotional or sacred shot: 3D rig in Blender 5.3 + UE 5.8 (decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "assets": {
+    "built": [
+     "SM_krk_bhishma_chariot",
+     "SM_krk_horse_team",
+     "SM_krk_arrow_cluster",
+     "FX-arrow_streak",
+     "SM_krk_great_bow",
+     "FX-impact_card",
+     "CAST-bhishma"
+    ],
+    "freesound": [
+     "FS-321554",
+     "FS-384918",
+     "FS-534940"
+    ],
+    "mixamo": [
+     "MX-Pro_Longbow_Pack_zip_standing_draw_arrow"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "12520-12524",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E03-04-03",
+   "scene": "sc04",
+   "dur": 20,
+   "chars": [
+    "@bhishma"
+   ],
+   "beat": "action",
+   "shot_type": "wide_action",
+   "panel": "three_shafts_each",
+   "camera": "Wide, 28mm, orbiting the chariot",
+   "lens_mm": 28,
+   "camera_move": "orbit",
+   "action": "Surrounded on all sides, Bhishma pierces each king's chariot with three shafts; they answer with five; he answers with two.",
+   "frame": "Ring of pursuing chariots around @bhishma's chariot on the dusty road, arrows criss-crossing; banners and bows snapping in two. No wounds shown: arrows strike shields, flagstaffs and bows.",
+   "motion": [
+    "0-10s: orbit around the chariot; arrows hit armour and banners in triplets.",
+    "10-20s: bows break, flagstaffs fall; horses rear (no injury shown)."
+   ],
+   "sound": "Arrow impacts on wood (FS-534956), cracking bows, horses.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero, dialogue, emotional or sacred shot: 3D rig in Blender 5.3 + UE 5.8 (decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "assets": {
+    "built": [
+     "SM_krk_bhishma_chariot",
+     "SM_krk_horse_team",
+     "SM_krk_arrow_cluster",
+     "FX-arrow_streak",
+     "SM_krk_great_bow",
+     "SM_krk_rank_chariot",
+     "SM_krk_rank_chariot_red",
+     "FX-dust_burst"
+    ],
+    "planned": [
+     "PLAN-025"
+    ],
+    "freesound": [
+     "FS-534956",
+     "FS-321554"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "12524-12534",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E03-04-04",
+   "scene": "sc04",
+   "dur": 18,
+   "chars": [],
+   "beat": "action",
+   "shot_type": "action",
+   "panel": "banners_fall",
+   "camera": "Low close, 35mm, slow motion ramp",
+   "lens_mm": 35,
+   "camera_move": "speed ramp",
+   "action": "Bows, flagstaffs and coats of mail fall in the dust; the fight is shown by what breaks, never by wounds.",
+   "frame": "Ground-level: snapped bows, a fallen silk banner, a dented breastplate rolling in the dust; hooves pass in silhouette against the sun.",
+   "motion": [
+    "0-8s: ramp into slow motion as a banner falls across lens.",
+    "8-18s: back to speed; chariots wheel away screen right."
+   ],
+   "sound": "Slow-motion whoosh, a single drum, metal on earth (FS-718749).",
+   "dialogue": [],
+   "grade": "B",
+   "route": "3d",
+   "route_note": "Hero, dialogue, emotional or sacred shot: 3D rig in Blender 5.3 + UE 5.8 (decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "assets": {
+    "megascans": [
+     "MS-b8a6684c",
+     "MS-cdc2105c",
+     "MS-4da7a4fb",
+     "MS-7df9d5b8"
+    ],
+    "built": [
+     "SM_krk_arrow_cluster",
+     "FX-arrow_streak",
+     "SM_krk_great_bow",
+     "FX-dust_burst"
+    ],
+    "freesound": [
+     "FS-718749",
+     "FS-791127"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "12533-12535",
+    "verdict": "dramatised"
+   }
+  },
+  {
+   "id": "E03-04-05",
+   "scene": "sc04",
+   "dur": 18,
+   "chars": [],
+   "beat": "reaction",
+   "shot_type": "crowd",
+   "panel": "enemies_applaud",
+   "camera": "Wide, 35mm, slow push",
+   "lens_mm": 35,
+   "camera_move": "slow push",
+   "action": "The beaten kings, though his enemies, applaud his lightness of hand; Bhishma drives on toward the Bharatas' capital.",
+   "frame": "The scattered kings' chariots halted in a loose ring, figures raising hands and bows in salute; @bhishma's chariot small in the distance, driving on into haze.",
+   "motion": [
+    "0-10s: applause rises from the ring of halted chariots.",
+    "10-18s: hold on the lone chariot shrinking west."
+   ],
+   "sound": "Applause (FS-678542), wind, distant hooves.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Drive from our Unreal L_Ganga layout render (depth + first frame, painted sky plate). Bhishma's chariot and any named character stay 3D and are composited on top.",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "assets": {
+    "megascans": [
+     "MS-b8a6684c",
+     "MS-cdc2105c",
+     "MS-4da7a4fb",
+     "MS-7df9d5b8"
+    ],
+    "built": [
+     "SM_krk_rank_chariot",
+     "SM_krk_rank_chariot_red"
+    ],
+    "planned": [
+     "PLAN-025"
+    ],
+    "freesound": [
+     "FS-678542",
+     "FS-742617"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "12536-12540",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E03-05-01",
+   "scene": "sc05",
+   "dur": 14,
+   "chars": [
+    "@salwa"
+   ],
+   "beat": "accident",
+   "shot_type": "hero_closeup",
+   "panel": "stay_stay",
+   "camera": "Close-up, 85mm, tracking with his chariot",
+   "lens_mm": 85,
+   "camera_move": "tracking",
+   "action": "From behind, the king of Saubha charges after Bhishma like a herd-leader elephant and shouts 'Stay, stay!'",
+   "frame": "@salwa on his silver-trimmed chariot, plume streaming, bow raised, mouth open in the shout; the road blurs behind him.",
+   "motion": [
+    "0-8s: track alongside; he rises in the chariot.",
+    "8-14s: he shouts; the shout echoes."
+   ],
+   "sound": "Hooves, wheels, the shout, an elephant-like trumpet in the score (low brass).",
+   "dialogue": [
+    {
+     "who": "@salwa",
+     "line": "Stay! Stay!",
+     "lang": "hi",
+     "lines": "12550"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero, dialogue, emotional or sacred shot: 3D rig in Blender 5.3 + UE 5.8 (decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "assets": {
+    "built": [
+     "SM_krk_rank_chariot",
+     "SM_krk_rank_chariot_red"
+    ],
+    "planned": [
+     "PLAN-025"
+    ],
+    "megascans": [
+     "MS-b8a6684c",
+     "MS-cdc2105c",
+     "MS-4da7a4fb",
+     "MS-7df9d5b8"
+    ],
+    "freesound": [
+     "FS-675421",
+     "FS-336701"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "12544-12550",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E03-05-02",
+   "scene": "sc05",
+   "dur": 16,
+   "chars": [
+    "@bhishma"
+   ],
+   "beat": "reaction",
+   "shot_type": "hero_closeup",
+   "panel": "bhishma_halts",
+   "camera": "Medium close-up, 85mm, locked, chariot stops into frame",
+   "lens_mm": 85,
+   "camera_move": "locked off",
+   "action": "Bhishma flames up like a fire, halts his chariot by warrior custom and turns, brow furrowed, bow in hand.",
+   "frame": "@bhishma's chariot slides to a halt LEFT; he turns to face right, brow knotted, the low sun rimming his grey hair gold. The princesses blurred behind him.",
+   "motion": [
+    "0-6s: the chariot skids to a stop; dust rolls past.",
+    "6-16s: he turns slowly to face the challenger; the kings gather at the edges to watch."
+   ],
+   "sound": "Skid of wheels, horses blowing (FS-336701), then hush.",
+   "dialogue": [],
+   "grade": "S",
+   "route": "3d",
+   "route_note": "Hero, dialogue, emotional or sacred shot: 3D rig in Blender 5.3 + UE 5.8 (decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "assets": {
+    "built": [
+     "SM_krk_bhishma_chariot",
+     "SM_krk_horse_team",
+     "CAST-bhishma"
+    ],
+    "freesound": [
+     "FS-336701",
+     "FS-742617"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "12550-12556",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E03-05-03",
+   "scene": "sc05",
+   "dur": 18,
+   "chars": [
+    "@salwa",
+    "@bhishma"
+   ],
+   "beat": "action",
+   "shot_type": "wide_action",
+   "panel": "salwa_covers_him",
+   "camera": "Wide, 35mm, side-on to the line, locked",
+   "lens_mm": 35,
+   "camera_move": "locked off",
+   "action": "The king of Saubha covers Bhishma with hundreds of swift shafts; the watching kings shout applause.",
+   "frame": "Side-on duel line: @bhishma LEFT facing right, @salwa RIGHT facing left, a dry river terrace between them; arrows streaming right to left as 2D streaks; watching chariots as silhouettes at the frame edges.",
+   "motion": [
+    "0-10s: @salwa's shafts rain on @bhishma, who wards them with his bow.",
+    "10-18s: cheers rise from the watchers; @bhishma's jaw sets."
+   ],
+   "sound": "Arrow swarm (FS-321554), crowd cheer (FS-678542).",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero, dialogue, emotional or sacred shot: 3D rig in Blender 5.3 + UE 5.8 (decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "assets": {
+    "built": [
+     "SM_krk_bhishma_chariot",
+     "SM_krk_horse_team",
+     "SM_krk_arrow_cluster",
+     "FX-arrow_streak",
+     "SM_krk_great_bow",
+     "SM_krk_rank_chariot",
+     "SM_krk_rank_chariot_red"
+    ],
+    "planned": [
+     "PLAN-025"
+    ],
+    "freesound": [
+     "FS-321554",
+     "FS-678542"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "12557-12563",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E03-05-04",
+   "scene": "sc05",
+   "dur": 20,
+   "chars": [
+    "@bhishma"
+   ],
+   "beat": "climax",
+   "shot_type": "sacred",
+   "panel": "varuna_aindra",
+   "camera": "Close-up on the arrowhead, 100mm, then snap wide",
+   "lens_mm": 100,
+   "camera_move": "snap zoom out",
+   "action": "Bhishma fixes the Varuna weapon, then the Aindra weapon; Salya's horses and charioteer fall, shown only as light and silhouette.",
+   "frame": "Arrowhead on @bhishma's string glowing with cold water-blue light (Varuna), then white-gold (Aindra); beyond it, @salwa's chariot as a dark silhouette against the sun.",
+   "motion": [
+    "0-8s: blue light wraps the arrowhead; release.",
+    "8-12s: white impact frame; the far chariot's horses go down in silhouette behind a dust wall (no wound, no body).",
+    "12-20s: second release in gold; the chariot is stopped dead."
+   ],
+   "sound": "Silence before release; water-roar whoosh; flash; horses' cry cut short under a drum.",
+   "dialogue": [],
+   "grade": "S",
+   "route": "3d",
+   "route_note": "Hero, dialogue, emotional or sacred shot: 3D rig in Blender 5.3 + UE 5.8 (decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "assets": {
+    "built": [
+     "SM_krk_arrow_cluster",
+     "FX-arrow_streak",
+     "SM_krk_great_bow",
+     "FX-flash",
+     "FX-shockwave",
+     "FX-lightning",
+     "CAST-bhishma"
+    ],
+    "freesound": [
+     "FS-384918",
+     "FS-679720"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "12564-12572",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E03-05-05",
+   "scene": "sc05",
+   "dur": 17,
+   "chars": [
+    "@bhishma",
+    "@salwa"
+   ],
+   "beat": "resolution",
+   "shot_type": "two_shot",
+   "panel": "spared",
+   "camera": "Two-shot, 50mm, Bhishma LEFT standing over the halted chariot, Salwa RIGHT on foot",
+   "lens_mm": 50,
+   "camera_move": "slow push-in",
+   "action": "Bhishma beats the king but leaves him his life; Salya goes home, and the other kings disperse.",
+   "frame": "@salwa RIGHT, on foot beside his stopped chariot, bow broken; @bhishma LEFT on his chariot, lowers his bow. He looks at the beaten king for a long beat and turns away.",
+   "motion": [
+    "0-10s: the bow lowers; @salwa does not look up.",
+    "10-17s: @bhishma turns the chariot west; behind him the kings' chariots drift off in all directions."
+   ],
+   "sound": "Wind, a single low drone note.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero, dialogue, emotional or sacred shot: 3D rig in Blender 5.3 + UE 5.8 (decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "assets": {
+    "built": [
+     "SM_krk_bhishma_chariot",
+     "SM_krk_horse_team",
+     "CAST-bhishma"
+    ],
+    "megascans": [
+     "MS-b8a6684c",
+     "MS-cdc2105c",
+     "MS-4da7a4fb",
+     "MS-7df9d5b8"
+    ],
+    "freesound": [
+     "FS-742617",
+     "FS-473854"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "12572-12576",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E03-06-01",
+   "scene": "sc06",
+   "dur": 16,
+   "chars": [],
+   "beat": "transition",
+   "shot_type": "establishing_wide",
+   "panel": "road_home",
+   "camera": "Extreme wide, 24mm, aerial glide over forest and river",
+   "lens_mm": 24,
+   "camera_move": "aerial glide",
+   "action": "Through forests, rivers and hills, one chariot carries the princesses home to Hastinapura.",
+   "frame": "Painted aerial: green sal forest, a river ford, low hills in haze; one tiny chariot crossing the ford at golden hour.",
+   "motion": [
+    "0-16s: glide over the canopy following the tiny chariot across the ford."
+   ],
+   "sound": "Wind over trees, birds, river ford splash (FS-441216).",
+   "dialogue": [],
+   "grade": "C",
+   "route": "ai",
+   "route_note": "Drive from our Unreal L_Ganga layout render (depth + first frame, painted sky plate). Bhishma's chariot and any named character stay 3D and are composited on top.",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "assets": {
+    "megascans": [
+     "MS-ecca0e0f",
+     "MS-7df9d5b8",
+     "MS-b8a6684c",
+     "MS-cdc2105c",
+     "MS-4da7a4fb"
+    ],
+    "built": [
+     "HST-ghat_steps",
+     "UE-Free_Mega_Tree"
+    ],
+    "freesound": [
+     "FS-441216",
+     "FS-653946"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "12580-12584",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E03-06-02",
+   "scene": "sc06",
+   "dur": 16,
+   "chars": [
+    "@bhishma",
+    "@amba",
+    "@ambika",
+    "@ambalika"
+   ],
+   "beat": "setup",
+   "shot_type": "medium",
+   "panel": "like_daughters",
+   "camera": "Medium, 50mm, slow dolly in, chariot at rest by the river",
+   "lens_mm": 50,
+   "camera_move": "slow dolly in",
+   "action": "At a halt by the river Bhishma brings water to the three princesses himself, tender as with daughters or younger sisters.",
+   "frame": "Evening halt: the chariot unyoked under a tree; @bhishma offers a clay water-pot to @ambalika; @ambika takes it; @amba sits apart, watching him, not drinking.",
+   "motion": [
+    "0-10s: he pours water into their cupped hands.",
+    "10-16s: @amba turns her face toward the river."
+   ],
+   "sound": "River, crickets (FS-848222), fire crackle (FS-779877).",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero, dialogue, emotional or sacred shot: 3D rig in Blender 5.3 + UE 5.8 (decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "assets": {
+    "megascans": [
+     "MS-ecca0e0f",
+     "MS-7df9d5b8"
+    ],
+    "built": [
+     "HST-ghat_steps",
+     "CAST-bhishma"
+    ],
+    "freesound": [
+     "FS-848222",
+     "FS-779877"
+    ],
+    "india_pack": [
+     "matka"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "12584-12588",
+    "verdict": "dramatised"
+   }
+  },
+  {
+   "id": "E03-06-03",
+   "scene": "sc06",
+   "dur": 18,
+   "chars": [
+    "@satyavati",
+    "@bhishma"
+   ],
+   "beat": "setup",
+   "shot_type": "two_shot",
+   "panel": "wedding_prepared",
+   "camera": "Two-shot, 50mm, locked off in the palace hall",
+   "lens_mm": 50,
+   "camera_move": "locked off",
+   "action": "In Hastinapura, Bhishma and Satyavati settle the wedding; the hall is dressed with garlands and a fire altar.",
+   "frame": "Hall with sandstone pillars and white marble floor, garlands being hung, a fire altar built of bricks in the centre; @satyavati LEFT pleased, @bhishma RIGHT with Brahmanas behind him.",
+   "motion": [
+    "0-18s: attendants hang garlands behind them as they speak; Satyavati smiles for the first time."
+   ],
+   "sound": "Hall bustle, priests chanting softly (FS-454666 low), bells.",
+   "dialogue": [
+    {
+     "who": "@satyavati",
+     "line": "By good luck, child, you have triumphed.",
+     "lang": "hi",
+     "lines": "B05 20679-20680"
+    }
+   ],
+   "grade": "B",
+   "route": "3d",
+   "route_note": "Hero, dialogue, emotional or sacred shot: 3D rig in Blender 5.3 + UE 5.8 (decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "assets": {
+    "built": [
+     "HST-palace",
+     "HST-throne_hall",
+     "HST-lamp_pillar",
+     "CAST-bhishma"
+    ],
+    "planned": [
+     "PLAN-036"
+    ],
+    "ambientcg": [
+     "AM-Marble016"
+    ],
+    "sketchfab": [
+     "SK-0ef9fc0fa2",
+     "SK-c1b7a1dc96"
+    ],
+    "freesound": [
+     "FS-271626"
+    ],
+    "india_pack": [
+     "havan_kund",
+     "kalash"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "12591-12596, B05 20674-20681",
+    "verdict": "dramatised"
+   }
+  },
+  {
+   "id": "E03-06-04",
+   "scene": "sc06",
+   "dur": 22,
+   "chars": [
+    "@amba"
+   ],
+   "beat": "twist",
+   "shot_type": "hero_closeup",
+   "panel": "amba_soft_smile",
+   "camera": "Close-up, 85mm, slow push-in; Amba LEFT facing right",
+   "lens_mm": 85,
+   "camera_move": "slow push-in",
+   "action": "With a soft smile, before the Brahmanas, Amba tells Bhishma her heart had chosen the king of Saubha, and he her.",
+   "frame": "@amba in red silk, standing very straight, a soft smile that does not reach her eyes; behind her, blurred, the wedding garlands.",
+   "motion": [
+    "0-12s: she speaks quietly, not pleading.",
+    "12-22s: push in; she ends on 'do as you like' and holds his gaze."
+   ],
+   "sound": "Silence under the voice; one bell.",
+   "dialogue": [
+    {
+     "who": "@amba",
+     "line": "At heart I had chosen the king of Saubha for my husband, and he had accepted me. My father approved. You know the law. Do as you think right.",
+     "lang": "hi",
+     "lines": "12596-12601"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "route_note": "Hero, dialogue, emotional or sacred shot: 3D rig in Blender 5.3 + UE 5.8 (decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "assets": {
+    "built": [
+     "HST-mansion"
+    ],
+    "ambientcg": [
+     "AM-Marble016",
+     "AM-Fabric087",
+     "AM-Plaster002"
+    ],
+    "freesound": [
+     "FS-271626"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "12594-12601",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E03-06-05",
+   "scene": "sc06",
+   "dur": 18,
+   "chars": [
+    "@bhishma",
+    "@amba"
+   ],
+   "beat": "resolution",
+   "shot_type": "over_shoulder",
+   "panel": "permitted_to_go",
+   "camera": "Over-shoulder, 50mm, past Bhishma to Amba",
+   "lens_mm": 50,
+   "camera_move": "locked off",
+   "action": "Bhishma consults the Brahmanas and permits Amba to go where she likes; she walks out through the garlands alone.",
+   "frame": "Over @bhishma's shoulder RIGHT: the Brahmanas nod; @amba LEFT bows once, turns and walks out under the hanging garlands into bright daylight.",
+   "motion": [
+    "0-8s: he looks to the Brahmanas; they nod.",
+    "8-18s: he says one line; she walks away into the light."
+   ],
+   "sound": "Footsteps on marble, hall hush.",
+   "dialogue": [
+    {
+     "who": "@bhishma",
+     "line": "Go, daughter of Kasi, where your heart is.",
+     "lang": "hi",
+     "lines": "12604-12605"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero, dialogue, emotional or sacred shot: 3D rig in Blender 5.3 + UE 5.8 (decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "assets": {
+    "built": [
+     "HST-palace",
+     "HST-throne_hall",
+     "CAST-bhishma"
+    ],
+    "planned": [
+     "PLAN-036"
+    ],
+    "ambientcg": [
+     "AM-Marble016"
+    ],
+    "freesound": [
+     "FS-271626"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "12601-12605",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E03-07-01",
+   "scene": "sc07",
+   "dur": 18,
+   "chars": [
+    "@amba",
+    "@salwa"
+   ],
+   "beat": "twist",
+   "shot_type": "two_shot",
+   "panel": "go_go",
+   "camera": "Two-shot, 50mm, locked; Salwa RIGHT on his gate steps, Amba LEFT below",
+   "lens_mm": 50,
+   "camera_move": "locked off",
+   "action": "At Saubha the king laughs: she went with Bhishma cheerfully; he will not take what another has carried off. 'Go, go.'",
+   "frame": "Gate steps of a stone city in afternoon light; @salwa RIGHT at the top, half-turned away; @amba LEFT at the foot of the steps, escort waiting behind her.",
+   "motion": [
+    "0-10s: she speaks up to him; he laughs.",
+    "10-18s: he waves her away twice and turns inside."
+   ],
+   "sound": "City noise far off; his laugh; a gate closing.",
+   "dialogue": [
+    {
+     "who": "@salwa",
+     "line": "I no longer desire you, whom Bhishma carried off. Go, go.",
+     "lang": "hi",
+     "lines": "B05 20733-20737, B05 20777"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero, dialogue, emotional or sacred shot: 3D rig in Blender 5.3 + UE 5.8 (decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "assets": {
+    "built": [
+     "HST-gate_arch",
+     "HST-wall_section",
+     "HST-bastion_tower"
+    ],
+    "freesound": [
+     "FS-742617"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "B05 20728-20779",
+    "verdict": "dramatised"
+   }
+  },
+  {
+   "id": "E03-07-02",
+   "scene": "sc07",
+   "dur": 16,
+   "chars": [
+    "@amba"
+   ],
+   "beat": "reaction",
+   "shot_type": "hero_closeup",
+   "panel": "whom_shall_i_blame",
+   "camera": "Close-up, 85mm, handheld, walking with her",
+   "lens_mm": 85,
+   "camera_move": "handheld track",
+   "action": "Leaving the city, Amba asks whom to blame and settles it: her vengeance shall fall on Bhishma.",
+   "frame": "@amba walking out of the city gate alone, wind pulling her red veil, eyes dry and hard; the gate dark behind her.",
+   "motion": [
+    "0-10s: walking, she speaks to herself.",
+    "10-16s: she stops; her face sets."
+   ],
+   "sound": "Wind (FS-742617), her footsteps on dust; drone rises.",
+   "dialogue": [
+    {
+     "who": "@amba",
+     "line": "Whom shall I blame? Bhishma was the cause. On him my vengeance shall fall.",
+     "lang": "hi",
+     "lines": "B05 20812-20826"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "route_note": "Hero, dialogue, emotional or sacred shot: 3D rig in Blender 5.3 + UE 5.8 (decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "assets": {
+    "megascans": [
+     "MS-b8a6684c",
+     "MS-cdc2105c",
+     "MS-4da7a4fb",
+     "MS-7df9d5b8"
+    ],
+    "freesound": [
+     "FS-742617",
+     "FS-473854"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "B05 20808-20827",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E03-07-03",
+   "scene": "sc07",
+   "dur": 14,
+   "chars": [
+    "@amba"
+   ],
+   "beat": "transition",
+   "shot_type": "medium",
+   "panel": "penance",
+   "camera": "Medium, 35mm, time-lapse locked off",
+   "lens_mm": 35,
+   "camera_move": "locked off time-lapse",
+   "action": "Among ascetics in the forest, Amba stands unmoving in penance while seasons pass over her.",
+   "frame": "A forest asylum: @amba in bark cloth, hair matted, standing still as a post; light and leaves cycle past her (time-lapse); she does not move.",
+   "motion": [
+    "0-14s: days and seasons cycle; she stays still."
+   ],
+   "sound": "Forest ambience cycling through rain (FS-671409) and birds; slow drone.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "3d",
+   "route_note": "Hero, dialogue, emotional or sacred shot: 3D rig in Blender 5.3 + UE 5.8 (decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Hermitage",
+   "assets": {
+    "built": [
+     "SET-hermitage"
+    ],
+    "megascans": [
+     "MS-81c2a848",
+     "MS-4da7a4fb",
+     "MS-9bf89b93"
+    ],
+    "freesound": [
+     "FS-671409",
+     "FS-653946"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "B05 20827-20850, B05 22153-22156",
+    "verdict": "dramatised"
+   }
+  },
+  {
+   "id": "E03-07-04",
+   "scene": "sc07",
+   "dur": 22,
+   "chars": [
+    "@amba"
+   ],
+   "beat": "hook",
+   "shot_type": "sacred",
+   "panel": "yamuna_fire",
+   "camera": "Wide, 24mm, locked symmetrical, night",
+   "lens_mm": 24,
+   "camera_move": "locked off",
+   "action": "On the Yamuna bank at night Amba builds a pyre and enters the fire, vowing to be born again to slay Bhishma. Shown only by firelight and silhouette.",
+   "frame": "Symmetrical night frame: dark Yamuna, a tall blaze on the bank centre; @amba as a black silhouette walking toward it, small against the flame. No body in the fire; the cut comes before she reaches it.",
+   "motion": [
+    "0-12s: she walks toward the blaze; sparks rise.",
+    "12-18s: she stops at the edge, speaks the vow.",
+    "18-22s: CUT to black on the crack of the fire. Her voice carries over black."
+   ],
+   "sound": "Fire roar (FS-779877), river at night (FS-658081); silence on the cut.",
+   "dialogue": [
+    {
+     "who": "@amba",
+     "line": "I do this for Bhishma's destruction!",
+     "lang": "hi",
+     "lines": "B05 22273-22274"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "route_note": "Hero, dialogue, emotional or sacred shot: 3D rig in Blender 5.3 + UE 5.8 (decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "assets": {
+    "built": [
+     "UE-TorchFire",
+     "HST-ghat_steps",
+     "FX-flash"
+    ],
+    "megascans": [
+     "MS-9bf89b93",
+     "MS-dc84b63d",
+     "MS-ecca0e0f",
+     "MS-7df9d5b8"
+    ],
+    "freesound": [
+     "FS-779877",
+     "FS-658081"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "B05 22241-22274",
+    "verdict": "dramatised"
+   }
+  },
+  {
+   "id": "E03-08-01",
+   "scene": "sc08",
+   "dur": 18,
+   "chars": [
+    "@vichitravirya",
+    "@ambika",
+    "@ambalika"
+   ],
+   "beat": "setup",
+   "shot_type": "medium",
+   "panel": "wedding_fire",
+   "camera": "Medium, 50mm, slow circle around the fire altar",
+   "lens_mm": 50,
+   "camera_move": "slow circle",
+   "action": "With due rites Ambika and Ambalika are wed to Vichitravirya; they walk around the sacred fire.",
+   "frame": "Wedding fire altar under a canopy of marigolds; @vichitravirya in gold, @ambika LEFT and @ambalika RIGHT in red-and-gold, their cloth knotted; Brahmanas pour ghee into the flame.",
+   "motion": [
+    "0-18s: slow circle with them around the fire; petals fall."
+   ],
+   "sound": "Fire, priests chanting (FS-454666), bells (FS-271626), conch.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero, dialogue, emotional or sacred shot: 3D rig in Blender 5.3 + UE 5.8 (decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "assets": {
+    "built": [
+     "HST-palace",
+     "HST-throne_hall",
+     "UE-TorchFire"
+    ],
+    "planned": [
+     "PLAN-036"
+    ],
+    "ambientcg": [
+     "AM-Marble016"
+    ],
+    "megascans": [
+     "MS-9bf89b93",
+     "MS-dc84b63d"
+    ],
+    "freesound": [
+     "FS-454666",
+     "FS-271626",
+     "FS-78974"
+    ],
+    "india_pack": [
+     "havan_kund",
+     "kalash"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "12605-12607",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E03-08-02",
+   "scene": "sc08",
+   "dur": 16,
+   "chars": [
+    "@vichitravirya",
+    "@ambika",
+    "@ambalika"
+   ],
+   "beat": "transition",
+   "shot_type": "two_shot",
+   "panel": "seven_years",
+   "camera": "Wide two-shot, 35mm, locked; seasons dissolve",
+   "lens_mm": 35,
+   "camera_move": "locked off dissolves",
+   "action": "Seven years pass in the palace garden: swings, lotus tanks, music, the young king loved and loving.",
+   "frame": "Palace garden with a lotus tank and a wooden swing; @vichitravirya and his wives in dissolving seasons (spring blossoms, monsoon rain, autumn light), always together.",
+   "motion": [
+    "0-16s: four dissolves through seasons; the light grows warmer then dimmer."
+   ],
+   "sound": "Flute (FS-711031), rain, birds, laughter low.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "3d",
+   "route_note": "Hero, dialogue, emotional or sacred shot: 3D rig in Blender 5.3 + UE 5.8 (decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "assets": {
+    "built": [
+     "HST-palace",
+     "HST-throne_hall",
+     "UE-Fab_Lotus_Swamp"
+    ],
+    "planned": [
+     "PLAN-036"
+    ],
+    "ambientcg": [
+     "AM-Marble016"
+    ],
+    "freesound": [
+     "FS-711031",
+     "FS-671409"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "12613-12618",
+    "verdict": "dramatised"
+   }
+  },
+  {
+   "id": "E03-08-03",
+   "scene": "sc08",
+   "dur": 15,
+   "chars": [
+    "@vichitravirya"
+   ],
+   "beat": "accident",
+   "shot_type": "hero_closeup",
+   "panel": "the_cough",
+   "camera": "Close-up, 85mm, locked; low sunset light through a lattice",
+   "lens_mm": 85,
+   "camera_move": "locked off",
+   "action": "In the prime of youth the king falls ill with a wasting sickness (Ganguli: phthisis); physicians fail.",
+   "frame": "@vichitravirya propped on cushions, thin, eyes too bright, sunset falling through the stone lattice across his face; a physician's bowl of herbs beside him.",
+   "motion": [
+    "0-10s: he breathes shallowly; the light slides down his face.",
+    "10-15s: the lattice light leaves him; shadow remains."
+   ],
+   "sound": "Room tone, slow breath, a single sarangi line (FS-532428).",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero, dialogue, emotional or sacred shot: 3D rig in Blender 5.3 + UE 5.8 (decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "assets": {
+    "built": [
+     "HST-mansion",
+     "HST-lamp_pillar"
+    ],
+    "ambientcg": [
+     "AM-Marble016",
+     "AM-Fabric087",
+     "AM-Plaster002"
+    ],
+    "sketchfab": [
+     "SK-0ef9fc0fa2",
+     "SK-c1b7a1dc96"
+    ],
+    "freesound": [
+     "FS-532428"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "12618-12620",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E03-08-04",
+   "scene": "sc08",
+   "dur": 26,
+   "chars": [
+    "@bhishma",
+    "@satyavati",
+    "@ambika",
+    "@ambalika"
+   ],
+   "beat": "resolution",
+   "shot_type": "establishing_wide",
+   "panel": "setting_sun",
+   "camera": "Extreme wide, 24mm, locked, the ghat at sunset",
+   "lens_mm": 24,
+   "camera_move": "locked off",
+   "action": "The king dies 'setting like the evening sun'; Bhishma and Satyavati have the funeral rites performed on the Ganga ghat.",
+   "frame": "Painted sunset over the Ganga: the cremation ghat steps, a pyre's glow at frame right, small white-clad figures on the steps (mourning white), the sun touching the water. Named figures under 5 percent of frame, composited 3D.",
+   "motion": [
+    "0-14s: the sun sinks into the river as the pyre-glow rises; smoke drifts left.",
+    "14-26s: hold; a conch sounds once."
+   ],
+   "sound": "Conch (FS-78974), river, fire far off, silence after.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "ai",
+   "route_note": "Sky, river and ghat plate only: drive from our Unreal L_Hastinapur ghat render (HST-ghat_steps, depth + first frame, painted sunset plate). The four named mourners stay 3D (under 5 percent of frame) and are composited on top; the pyre is a glow and smoke only, no body.",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "assets": {
+    "megascans": [
+     "MS-ecca0e0f",
+     "MS-7df9d5b8"
+    ],
+    "built": [
+     "HST-ghat_steps"
+    ],
+    "planned": [
+     "PLAN-086"
+    ],
+    "freesound": [
+     "FS-78974",
+     "FS-622686",
+     "FS-779877"
+    ],
+    "india_pack": [
+     "ghat_steps"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "12620-12624",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E03-09-01",
+   "scene": "sc09",
+   "dur": 14,
+   "chars": [
+    "@satyavati",
+    "@ambika",
+    "@ambalika"
+   ],
+   "beat": "setup",
+   "shot_type": "medium",
+   "panel": "after_the_rites",
+   "camera": "Medium, 50mm, slow push-in, night",
+   "lens_mm": 50,
+   "camera_move": "slow push-in",
+   "action": "Satyavati, grieving, consoles her weeping daughters-in-law; then she turns her eyes to the line of Santanu.",
+   "frame": "Inner hall at night, all in mourning white; @ambika and @ambalika weeping on low cushions; @satyavati between them, one hand on each head, staring at a single lamp.",
+   "motion": [
+    "0-8s: she strokes their hair.",
+    "8-14s: her gaze hardens on the lamp; she rises."
+   ],
+   "sound": "Lamp flame (FS-734665), soft weeping, crickets outside.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero, dialogue, emotional or sacred shot: 3D rig in Blender 5.3 + UE 5.8 (decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "assets": {
+    "built": [
+     "HST-mansion",
+     "HST-lamp_pillar"
+    ],
+    "ambientcg": [
+     "AM-Marble016",
+     "AM-Fabric087",
+     "AM-Plaster002"
+    ],
+    "sketchfab": [
+     "SK-0ef9fc0fa2",
+     "SK-c1b7a1dc96"
+    ],
+    "planned": [
+     "PLAN-086"
+    ],
+    "freesound": [
+     "FS-734665",
+     "FS-848222"
+    ],
+    "mixamo": [
+     "MX-Crying_fbx_Crying"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "12636-12641",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E03-09-02",
+   "scene": "sc09",
+   "dur": 20,
+   "chars": [
+    "@satyavati"
+   ],
+   "beat": "setup",
+   "shot_type": "hero_closeup",
+   "panel": "plunge_not_ancestors",
+   "camera": "Close-up, 85mm, locked; Satyavati LEFT facing right",
+   "lens_mm": 85,
+   "camera_move": "locked off",
+   "action": "Satyavati asks Bhishma to raise sons on his brother's widows, take the throne and marry: 'Plunge not your ancestors into hell.'",
+   "frame": "@satyavati in white, silver hair loose, the lamp below her face; eyes wet but voice steady.",
+   "motion": [
+    "0-20s: she speaks the command; on the last line her voice breaks once."
+   ],
+   "sound": "Lamp, drone low.",
+   "dialogue": [
+    {
+     "who": "@satyavati",
+     "line": "Raise children on them for our line. Take the throne, wed a wife. Do not plunge your ancestors into hell.",
+     "lang": "hi",
+     "lines": "12656-12660"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "route_note": "Hero, dialogue, emotional or sacred shot: 3D rig in Blender 5.3 + UE 5.8 (decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "assets": {
+    "built": [
+     "HST-mansion",
+     "HST-lamp_pillar"
+    ],
+    "ambientcg": [
+     "AM-Marble016",
+     "AM-Fabric087",
+     "AM-Plaster002"
+    ],
+    "sketchfab": [
+     "SK-0ef9fc0fa2",
+     "SK-c1b7a1dc96"
+    ],
+    "planned": [
+     "PLAN-086"
+    ],
+    "freesound": [
+     "FS-734665",
+     "FS-473854"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "12641-12660",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E03-09-03",
+   "scene": "sc09",
+   "dur": 22,
+   "chars": [
+    "@bhishma"
+   ],
+   "beat": "twist",
+   "shot_type": "hero_closeup",
+   "panel": "truth_never",
+   "camera": "Close-up, 85mm, very slow push-in; Bhishma RIGHT facing left",
+   "lens_mm": 85,
+   "camera_move": "very slow push-in",
+   "action": "Bhishma refuses: earth may give up its scent and the sun its glory, but he will not give up truth.",
+   "frame": "@bhishma in white mourning cloth, lamp-lit from below-left, blue moonlight from the window behind; perfectly still.",
+   "motion": [
+    "0-12s: he answers gently.",
+    "12-22s: the push-in ends on his eyes; the lamp flame stands straight."
+   ],
+   "sound": "Silence except the lamp; one low gong (FS-257199) at the end.",
+   "dialogue": [
+    {
+     "who": "@bhishma",
+     "line": "The earth may renounce its scent, the sun its glory, fire its heat. I cannot renounce truth.",
+     "lang": "hi",
+     "lines": "12670-12676"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "route_note": "Hero, dialogue, emotional or sacred shot: 3D rig in Blender 5.3 + UE 5.8 (decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "assets": {
+    "built": [
+     "HST-mansion",
+     "HST-lamp_pillar",
+     "CAST-bhishma"
+    ],
+    "ambientcg": [
+     "AM-Marble016",
+     "AM-Fabric087",
+     "AM-Plaster002"
+    ],
+    "sketchfab": [
+     "SK-0ef9fc0fa2",
+     "SK-c1b7a1dc96"
+    ],
+    "planned": [
+     "PLAN-086"
+    ],
+    "freesound": [
+     "FS-257199",
+     "FS-734665"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "12666-12676",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E03-09-04",
+   "scene": "sc09",
+   "dur": 15,
+   "chars": [
+    "@satyavati",
+    "@bhishma"
+   ],
+   "beat": "reaction",
+   "shot_type": "two_shot",
+   "panel": "turn_not_from_virtue",
+   "camera": "Two-shot, 50mm, locked; Satyavati LEFT, Bhishma RIGHT",
+   "lens_mm": 50,
+   "camera_move": "locked off",
+   "action": "She begs again, weeping; he kneels before her: 'Turn not your eyes from virtue. Destroy us not.' He will tell her the old remedy.",
+   "frame": "Wide enough to hold both: @satyavati LEFT, hands open in appeal; @bhishma RIGHT kneeling before her, palms joined; the lamp between them on the floor.",
+   "motion": [
+    "0-8s: she pleads; he kneels.",
+    "8-15s: he speaks; she lowers her hands."
+   ],
+   "sound": "Lamp, her breath.",
+   "dialogue": [
+    {
+     "who": "@bhishma",
+     "line": "O Queen, turn not your eyes from virtue. Destroy us not. There is an old usage for such a time.",
+     "lang": "hi",
+     "lines": "12686-12690"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero, dialogue, emotional or sacred shot: 3D rig in Blender 5.3 + UE 5.8 (decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "assets": {
+    "built": [
+     "HST-mansion",
+     "HST-lamp_pillar",
+     "CAST-bhishma"
+    ],
+    "ambientcg": [
+     "AM-Marble016",
+     "AM-Fabric087",
+     "AM-Plaster002"
+    ],
+    "sketchfab": [
+     "SK-0ef9fc0fa2",
+     "SK-c1b7a1dc96"
+    ],
+    "freesound": [
+     "FS-734665"
+    ],
+    "mixamo": [
+     "MX-Kneeling_Idle_fbx_Kneeling_Idle"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "12677-12694",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E03-09-05",
+   "scene": "sc09",
+   "dur": 14,
+   "chars": [],
+   "beat": "transition",
+   "shot_type": "insert",
+   "panel": "lamp_flame",
+   "camera": "Insert, 100mm macro, locked",
+   "lens_mm": 100,
+   "camera_move": "locked off",
+   "action": "The lamp flame bends and rights itself: the bridge to the remedy.",
+   "frame": "Macro of a clay oil lamp (deepam) on marble, flame bending in a draught then standing straight; ash-white cloth edge blurred behind.",
+   "motion": [
+    "0-14s: the flame bends, steadies; slow fade toward warm."
+   ],
+   "sound": "Lamp crackle (FS-845462), a held drone.",
+   "dialogue": [],
+   "grade": "C",
+   "route": "3d",
+   "route_note": "Hero, dialogue, emotional or sacred shot: 3D rig in Blender 5.3 + UE 5.8 (decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "assets": {
+    "sketchfab": [
+     "SK-0ef9fc0fa2",
+     "SK-c1b7a1dc96"
+    ],
+    "built": [
+     "HST-lamp_pillar"
+    ],
+    "freesound": [
+     "FS-845462"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "12694",
+    "verdict": "dramatised"
+   }
+  },
+  {
+   "id": "E03-10-01",
+   "scene": "sc10",
+   "dur": 14,
+   "chars": [
+    "@bhishma",
+    "@satyavati"
+   ],
+   "beat": "setup",
+   "shot_type": "two_shot",
+   "panel": "invite_a_brahmana",
+   "camera": "Two-shot, 50mm, locked; dawn light now",
+   "lens_mm": 50,
+   "camera_move": "locked off",
+   "action": "Bhishma proposes: let an accomplished Brahmana be invited to raise offspring on the widows.",
+   "frame": "Same hall at first light, lamp nearly out; @bhishma RIGHT seated, @satyavati LEFT; cool blue dawn on the marble.",
+   "motion": [
+    "0-14s: he speaks; she listens, then smiles softly, bashful."
+   ],
+   "sound": "Dawn birds begin, lamp gutter.",
+   "dialogue": [
+    {
+     "who": "@bhishma",
+     "line": "Let an accomplished Brahmana be invited, and let him raise offspring for Vichitravirya's line.",
+     "lang": "hi",
+     "lines": "12847-12850"
+    }
+   ],
+   "grade": "B",
+   "route": "3d",
+   "route_note": "Hero, dialogue, emotional or sacred shot: 3D rig in Blender 5.3 + UE 5.8 (decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "assets": {
+    "built": [
+     "HST-mansion",
+     "HST-lamp_pillar",
+     "CAST-bhishma"
+    ],
+    "ambientcg": [
+     "AM-Marble016",
+     "AM-Fabric087",
+     "AM-Plaster002"
+    ],
+    "sketchfab": [
+     "SK-0ef9fc0fa2",
+     "SK-c1b7a1dc96"
+    ],
+    "freesound": [
+     "FS-653946"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "12847-12855",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E03-10-02",
+   "scene": "sc10",
+   "dur": 22,
+   "chars": [
+    "@satyavati",
+    "@parashara"
+   ],
+   "beat": "twist",
+   "shot_type": "water",
+   "panel": "ferry_in_fog",
+   "camera": "Wide, 35mm, painted flashback, slow drift",
+   "lens_mm": 35,
+   "camera_move": "slow drift",
+   "action": "Satyavati tells of her youth: rowing the ferry on the Yamuna, the sage Parashara, the fog he raised. Chaste: we see only the boat swallowed by fog.",
+   "frame": "Painted-card flashback look: a small wooden ferry on a wide Yamuna at dawn, a young dark-skinned ferry-girl (@satyavati) at the oar, a seated sage (@parashara) in the bow; a thick white fog rolling in from the right until the boat disappears in it.",
+   "motion": [
+    "0-12s: the boat glides; the girl rows.",
+    "12-22s: fog swallows the boat entirely; hold on white fog."
+   ],
+   "sound": "River (FS-622686), oar creak, the fog as a soft breath; sarangi.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "ai",
+   "route_note": "Water and fog plate only: drive from our Unreal L_Ganga river render (Yamuna dressing) with painted-card grade (PLAN-088). The boat, the girl and the sage are 3D proxies composited on top and lost in fog by 12s; no close shot of either figure in this AI plate.",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "assets": {
+    "megascans": [
+     "MS-ecca0e0f",
+     "MS-7df9d5b8"
+    ],
+    "built": [
+     "HST-ghat_steps"
+    ],
+    "planned": [
+     "PLAN-088"
+    ],
+    "freesound": [
+     "FS-622686",
+     "FS-532428"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "12865-12876",
+    "verdict": "dramatised"
+   }
+  },
+  {
+   "id": "E03-10-03",
+   "scene": "sc10",
+   "dur": 16,
+   "chars": [
+    "@satyavati"
+   ],
+   "beat": "reveal",
+   "shot_type": "medium",
+   "panel": "island_birth",
+   "camera": "Medium, 50mm, painted flashback, locked",
+   "lens_mm": 50,
+   "camera_move": "locked off",
+   "action": "On a river island the child is born: the island-born, Dwaipayana; the sage takes him away and the boy says 'think of me in difficulty'.",
+   "frame": "Painted-card look: a sandbar island in the Yamuna, a small fire, @satyavati holding a swaddled dark baby; a boy-ascetic's silhouette walking away along the sand, looking back once.",
+   "motion": [
+    "0-10s: she holds the baby to the fire's warmth.",
+    "10-16s: the silhouette walks away; dissolve to the present."
+   ],
+   "sound": "River, small fire, a child's voice echo (VO).",
+   "dialogue": [
+    {
+     "who": "@satyavati",
+     "line": "He told me when he went: Mother, think of me when you are in difficulty.",
+     "lang": "hi",
+     "lines": "12887-12889"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero, dialogue, emotional or sacred shot: 3D rig in Blender 5.3 + UE 5.8 (decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "assets": {
+    "megascans": [
+     "MS-ecca0e0f",
+     "MS-7df9d5b8"
+    ],
+    "built": [
+     "HST-ghat_steps"
+    ],
+    "planned": [
+     "PLAN-088"
+    ],
+    "freesound": [
+     "FS-622686",
+     "FS-779877"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "12877-12889",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E03-10-04",
+   "scene": "sc10",
+   "dur": 18,
+   "chars": [
+    "@satyavati",
+    "@vyasa"
+   ],
+   "beat": "reveal",
+   "shot_type": "sacred",
+   "panel": "she_thinks_of_him",
+   "camera": "Locked symmetrical medium, 50mm, zero movement",
+   "lens_mm": 50,
+   "camera_move": "locked off",
+   "action": "Satyavati thinks of her son; Vyasa, who was interpreting the Vedas far away, stands in the hall at once, unseen by anyone else.",
+   "frame": "Symmetrical frame: @satyavati LEFT with eyes closed, palms joined; the doorway centre fills with soft forest-green light; @vyasa RIGHT appears in it, dark-skinned, copper-hued matted locks, grim beard, blazing eyes, bark cloth and deerskin.",
+   "motion": [
+    "0-8s: she closes her eyes; the light gathers.",
+    "8-18s: he is simply there, without walking in; the lamp flames all lean toward him."
+   ],
+   "sound": "Single bell (FS-206041), a breath of forest wind inside the hall.",
+   "dialogue": [],
+   "grade": "S",
+   "route": "3d",
+   "route_note": "Hero, dialogue, emotional or sacred shot: 3D rig in Blender 5.3 + UE 5.8 (decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "assets": {
+    "built": [
+     "HST-mansion",
+     "FX-sacred_ring",
+     "UE-Free_Magic",
+     "CAST-vyasa"
+    ],
+    "ambientcg": [
+     "AM-Marble016",
+     "AM-Fabric087",
+     "AM-Plaster002"
+    ],
+    "planned": [
+     "PLAN-091"
+    ],
+    "freesound": [
+     "FS-206041"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "12902-12905",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E03-10-05",
+   "scene": "sc10",
+   "dur": 20,
+   "chars": [
+    "@satyavati",
+    "@vyasa"
+   ],
+   "beat": "resolution",
+   "shot_type": "two_shot",
+   "panel": "cool_water",
+   "camera": "Two-shot, 85mm, slow push-in; Satyavati LEFT, Vyasa RIGHT",
+   "lens_mm": 85,
+   "camera_move": "slow push-in",
+   "action": "She embraces him, weeping after so long; he washes her face with cool water, bows, and says he has come to do her wish.",
+   "frame": "@satyavati clinging to @vyasa, her tears on his bark-cloth shoulder; he lifts a small water-pot and washes her face gently; morning light.",
+   "motion": [
+    "0-10s: the embrace; she weeps.",
+    "10-20s: he washes her face, steps back, bows."
+   ],
+   "sound": "Soft water pour, her sobs easing; drone resolves.",
+   "dialogue": [
+    {
+     "who": "@vyasa",
+     "line": "I have come, mother, to fulfil your wish. Command me.",
+     "lang": "hi",
+     "lines": "12910-12911"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "route_note": "Hero, dialogue, emotional or sacred shot: 3D rig in Blender 5.3 + UE 5.8 (decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "assets": {
+    "built": [
+     "HST-mansion",
+     "CAST-vyasa"
+    ],
+    "ambientcg": [
+     "AM-Marble016",
+     "AM-Fabric087",
+     "AM-Plaster002"
+    ],
+    "freesound": [
+     "FS-441216"
+    ],
+    "india_pack": [
+     "kalash"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "12906-12911",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E03-11-01",
+   "scene": "sc11",
+   "dur": 18,
+   "chars": [
+    "@satyavati",
+    "@vyasa"
+   ],
+   "beat": "setup",
+   "shot_type": "over_shoulder",
+   "panel": "eldest_son",
+   "camera": "Over-shoulder, 50mm, past Vyasa to Satyavati",
+   "lens_mm": 50,
+   "camera_move": "locked off",
+   "action": "Seated and honoured, Vyasa hears his mother: he is her eldest son as Vichitravirya was her youngest; Bhishma will not break his vow.",
+   "frame": "Over @vyasa's matted copper locks RIGHT to @satyavati LEFT speaking; the family priest's offering tray between them.",
+   "motion": [
+    "0-18s: she speaks; he listens without moving."
+   ],
+   "sound": "Room tone, birds.",
+   "dialogue": [
+    {
+     "who": "@satyavati",
+     "line": "You are my eldest son, as Vichitravirya was my youngest. Give your brother children worthy of our line.",
+     "lang": "hi",
+     "lines": "12919-12934"
+    }
+   ],
+   "grade": "B",
+   "route": "3d",
+   "route_note": "Hero, dialogue, emotional or sacred shot: 3D rig in Blender 5.3 + UE 5.8 (decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "assets": {
+    "built": [
+     "HST-mansion",
+     "CAST-vyasa"
+    ],
+    "ambientcg": [
+     "AM-Marble016",
+     "AM-Fabric087",
+     "AM-Plaster002"
+    ],
+    "freesound": [
+     "FS-653946"
+    ],
+    "mixamo": [
+     "MX-Sitting_Talking_fbx_Sitting_Talking"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "12912-12934",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E03-11-02",
+   "scene": "sc11",
+   "dur": 16,
+   "chars": [
+    "@vyasa"
+   ],
+   "beat": "twist",
+   "shot_type": "hero_closeup",
+   "panel": "one_year_vow",
+   "camera": "Close-up, 85mm, locked",
+   "lens_mm": 85,
+   "camera_move": "locked off",
+   "action": "Vyasa agrees, for virtue's sake, on one condition: the ladies must keep a strict vow for a full year.",
+   "frame": "@vyasa's dark face, blazing eyes calm, copper locks catching the window light.",
+   "motion": [
+    "0-16s: he speaks the condition plainly."
+   ],
+   "sound": "Silence, a single tanpura-like drone (FS-473854).",
+   "dialogue": [
+    {
+     "who": "@vyasa",
+     "line": "I will give my brother sons like Mitra and Varuna. Let the ladies keep my vow for one full year.",
+     "lang": "hi",
+     "lines": "12943-12946"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero, dialogue, emotional or sacred shot: 3D rig in Blender 5.3 + UE 5.8 (decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "assets": {
+    "built": [
+     "HST-mansion",
+     "CAST-vyasa"
+    ],
+    "ambientcg": [
+     "AM-Marble016",
+     "AM-Fabric087",
+     "AM-Plaster002"
+    ],
+    "freesound": [
+     "FS-473854"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "12938-12946",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E03-11-03",
+   "scene": "sc11",
+   "dur": 21,
+   "chars": [
+    "@satyavati",
+    "@vyasa"
+   ],
+   "beat": "twist",
+   "shot_type": "two_shot",
+   "panel": "bear_my_ugliness",
+   "camera": "Two-shot, 50mm, locked; Satyavati LEFT, Vyasa RIGHT",
+   "lens_mm": 50,
+   "camera_move": "locked off",
+   "action": "Satyavati cannot wait: a kingdom without a king perishes. Vyasa answers: then let them bear my ugliness; that will be their penance.",
+   "frame": "Both standing now: @satyavati LEFT urgent, a hand reaching; @vyasa RIGHT unmoved, a little turned away toward the door.",
+   "motion": [
+    "0-10s: she argues; rain clouds dim the window.",
+    "10-21s: he answers; he says where the princess must wait, and he is gone (a cut, not an effect)."
+   ],
+   "sound": "Distant thunder (FS-242015), wind.",
+   "dialogue": [
+    {
+     "who": "@satyavati",
+     "line": "A kingdom without a king perishes. Let them conceive now.",
+     "lang": "hi",
+     "lines": "12950-12955"
+    },
+    {
+     "who": "@vyasa",
+     "line": "Then let them bear my grim face, my odour and my body. That shall be their penance.",
+     "lang": "hi",
+     "lines": "12960-12964"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero, dialogue, emotional or sacred shot: 3D rig in Blender 5.3 + UE 5.8 (decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "assets": {
+    "built": [
+     "HST-mansion",
+     "CAST-vyasa"
+    ],
+    "ambientcg": [
+     "AM-Marble016",
+     "AM-Fabric087",
+     "AM-Plaster002"
+    ],
+    "freesound": [
+     "FS-242015"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "12950-12971",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E03-11-04",
+   "scene": "sc11",
+   "dur": 20,
+   "chars": [
+    "@satyavati",
+    "@ambika"
+   ],
+   "beat": "resolution",
+   "shot_type": "two_shot",
+   "panel": "persuading_ambika",
+   "camera": "Two-shot, 50mm, slow push-in; Ambika LEFT, Satyavati RIGHT",
+   "lens_mm": 50,
+   "camera_move": "slow push-in",
+   "action": "In private Satyavati persuades her eldest daughter-in-law, with great difficulty, to restore the Bharata line.",
+   "frame": "Ambika's chamber by day, white curtains: @ambika LEFT on a low seat, head down; @satyavati RIGHT kneeling to hold both her hands.",
+   "motion": [
+    "0-12s: Satyavati speaks softly.",
+    "12-20s: a long pause; @ambika gives the smallest nod, without lifting her eyes."
+   ],
+   "sound": "Curtain rustle, birds, no music.",
+   "dialogue": [
+    {
+     "who": "@satyavati",
+     "line": "Restore the lost line of the Bharatas, daughter. Your son shall bear this kingdom.",
+     "lang": "hi",
+     "lines": "12978-12982"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero, dialogue, emotional or sacred shot: 3D rig in Blender 5.3 + UE 5.8 (decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "assets": {
+    "built": [
+     "HST-mansion"
+    ],
+    "ambientcg": [
+     "AM-Marble016",
+     "AM-Fabric087",
+     "AM-Plaster002"
+    ],
+    "freesound": [
+     "FS-653946"
+    ],
+    "mixamo": [
+     "MX-Kneeling_Idle_fbx_Kneeling_Idle"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "12971-12989",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E03-12-01",
+   "scene": "sc12",
+   "dur": 18,
+   "chars": [
+    "@satyavati",
+    "@ambika"
+   ],
+   "beat": "setup",
+   "shot_type": "medium",
+   "panel": "wait_tonight",
+   "camera": "Medium, 50mm, locked, night",
+   "lens_mm": 50,
+   "camera_move": "locked off",
+   "action": "Satyavati leads Ambika to the chamber and tells her: your husband's elder brother comes tonight; do not sleep.",
+   "frame": "Bed-chamber at night: one tall oil lamp burning, carved wooden screens, a low bed with white cover; @ambika LEFT seated upright, fully dressed and ornamented; @satyavati RIGHT at the door.",
+   "motion": [
+    "0-12s: Satyavati speaks and goes; the door closes.",
+    "12-18s: @ambika alone, thinking of Bhishma and the Kuru elders."
+   ],
+   "sound": "Lamp flame (FS-734665), crickets (FS-450573).",
+   "dialogue": [
+    {
+     "who": "@satyavati",
+     "line": "Your husband's elder brother will come tonight. Wait for him; do not sleep.",
+     "lang": "hi",
+     "lines": "13004-13006"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero, dialogue, emotional or sacred shot: 3D rig in Blender 5.3 + UE 5.8 (decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "assets": {
+    "built": [
+     "HST-mansion",
+     "HST-lamp_pillar"
+    ],
+    "ambientcg": [
+     "AM-Marble016",
+     "AM-Fabric087",
+     "AM-Plaster002"
+    ],
+    "sketchfab": [
+     "SK-0ef9fc0fa2",
+     "SK-c1b7a1dc96"
+    ],
+    "freesound": [
+     "FS-734665",
+     "FS-450573"
+    ],
+    "india_pack": [
+     "deepam",
+     "carved_screen"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "13001-13008",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E03-12-02",
+   "scene": "sc12",
+   "dur": 16,
+   "chars": [
+    "@vyasa"
+   ],
+   "beat": "accident",
+   "shot_type": "medium",
+   "panel": "the_door_opens",
+   "camera": "Medium, 35mm, from Ambika's eyeline, locked",
+   "lens_mm": 35,
+   "camera_move": "locked off",
+   "action": "The door opens while the lamp burns: Vyasa stands in it, dark, copper-haired, grim-bearded, eyes blazing.",
+   "frame": "POV from the bed: the door RIGHT opens on darkness; @vyasa fills it, lit only by the lamp from below, copper matted locks, grim beard, blazing eyes; he does not step in yet.",
+   "motion": [
+    "0-8s: the door swings; the lamp flame leans.",
+    "8-16s: he stands, still, in the doorway."
+   ],
+   "sound": "Door creak, wind gust, lamp gutter, low drone.",
+   "dialogue": [],
+   "grade": "S",
+   "route": "3d",
+   "route_note": "Hero, dialogue, emotional or sacred shot: 3D rig in Blender 5.3 + UE 5.8 (decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "assets": {
+    "built": [
+     "HST-mansion",
+     "HST-lamp_pillar",
+     "CAST-vyasa"
+    ],
+    "ambientcg": [
+     "AM-Marble016",
+     "AM-Fabric087",
+     "AM-Plaster002"
+    ],
+    "sketchfab": [
+     "SK-0ef9fc0fa2",
+     "SK-c1b7a1dc96"
+    ],
+    "freesound": [
+     "FS-734665",
+     "FS-473854"
+    ],
+    "india_pack": [
+     "carved_screen"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "13008-13012",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E03-12-03",
+   "scene": "sc12",
+   "dur": 12,
+   "chars": [
+    "@ambika"
+   ],
+   "beat": "reaction",
+   "shot_type": "hero_closeup",
+   "panel": "closes_her_eyes",
+   "camera": "Extreme close-up, 100mm, locked",
+   "lens_mm": 100,
+   "camera_move": "locked off",
+   "action": "Ambika closes her eyes in fear and will not open them.",
+   "frame": "@ambika's face in lamplight, ornaments trembling; she shuts her eyes tight; a tear at the lash.",
+   "motion": [
+    "0-6s: her eyes widen.",
+    "6-12s: she shuts them, hard."
+   ],
+   "sound": "Her breath; everything else drops out.",
+   "dialogue": [],
+   "grade": "S",
+   "route": "3d",
+   "route_note": "Hero, dialogue, emotional or sacred shot: 3D rig in Blender 5.3 + UE 5.8 (decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "assets": {
+    "sketchfab": [
+     "SK-0ef9fc0fa2",
+     "SK-c1b7a1dc96"
+    ],
+    "built": [
+     "HST-lamp_pillar"
+    ],
+    "freesound": [
+     "FS-734665"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "13011-13014",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E03-12-04",
+   "scene": "sc12",
+   "dur": 10,
+   "chars": [],
+   "beat": "transition",
+   "shot_type": "insert",
+   "panel": "lamp_cut",
+   "camera": "Insert, 100mm macro, locked",
+   "lens_mm": 100,
+   "camera_move": "locked off",
+   "action": "CUT on the lamp: the flame, then black. Nothing of the night is shown.",
+   "frame": "Macro of the clay lamp's flame; a shadow passes across the wall behind it; the flame dips.",
+   "motion": [
+    "0-6s: the flame dips as the shadow crosses.",
+    "6-10s: fade to black."
+   ],
+   "sound": "Lamp crackle, then silence (FS-419290 snuff at the cut).",
+   "dialogue": [],
+   "grade": "B",
+   "route": "3d",
+   "route_note": "Hero, dialogue, emotional or sacred shot: 3D rig in Blender 5.3 + UE 5.8 (decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "assets": {
+    "sketchfab": [
+     "SK-0ef9fc0fa2",
+     "SK-c1b7a1dc96"
+    ],
+    "built": [
+     "HST-lamp_pillar"
+    ],
+    "freesound": [
+     "FS-845462",
+     "FS-419290"
+    ],
+    "india_pack": [
+     "deepam"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "13012-13014",
+    "verdict": "dramatised"
+   }
+  },
+  {
+   "id": "E03-12-05",
+   "scene": "sc12",
+   "dur": 29,
+   "chars": [
+    "@satyavati",
+    "@vyasa"
+   ],
+   "beat": "twist",
+   "shot_type": "two_shot",
+   "panel": "he_shall_be_blind",
+   "camera": "Two-shot, 50mm, corridor at night, locked; Satyavati LEFT, Vyasa RIGHT",
+   "lens_mm": 50,
+   "camera_move": "locked off",
+   "action": "In the corridor Vyasa tells his mother the child will have the strength of ten thousand elephants and a hundred sons, but from his mother's fault he will be blind. She begs another king for the Kurus.",
+   "frame": "Dark marble corridor lit by one lamp-pillar; @satyavati LEFT, hopeful then stricken; @vyasa RIGHT, matter-of-fact, already half-turned to go.",
+   "motion": [
+    "0-14s: he speaks the prophecy.",
+    "14-24s: she pleads: how can a blind man be king?",
+    "24-29s: 'So be it.' He walks into the dark."
+   ],
+   "sound": "Corridor wind, lamp; the drone falls a semitone on 'blind'.",
+   "dialogue": [
+    {
+     "who": "@vyasa",
+     "line": "He will be equal in might to ten thousand elephants, and have a hundred sons. But from his mother's fault he shall be blind.",
+     "lang": "hi",
+     "lines": "13016-13021"
+    },
+    {
+     "who": "@satyavati",
+     "line": "How can one who is blind be king of the Kurus? Give the Kurus another king.",
+     "lang": "hi",
+     "lines": "13021-13025"
+    },
+    {
+     "who": "@vyasa",
+     "line": "So be it.",
+     "lang": "hi",
+     "lines": "13025"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "route_note": "Hero, dialogue, emotional or sacred shot: 3D rig in Blender 5.3 + UE 5.8 (decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "assets": {
+    "built": [
+     "HST-palace",
+     "HST-throne_hall",
+     "HST-lamp_pillar",
+     "CAST-vyasa"
+    ],
+    "planned": [
+     "PLAN-036"
+    ],
+    "ambientcg": [
+     "AM-Marble016"
+    ],
+    "sketchfab": [
+     "SK-0ef9fc0fa2",
+     "SK-c1b7a1dc96"
+    ],
+    "freesound": [
+     "FS-742617",
+     "FS-734665"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "13015-13026",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E03-13-01",
+   "scene": "sc13",
+   "dur": 16,
+   "chars": [
+    "@ambalika"
+   ],
+   "beat": "reaction",
+   "shot_type": "hero_closeup",
+   "panel": "turns_pale",
+   "camera": "Close-up, 85mm, locked; Ambalika LEFT facing right",
+   "lens_mm": 85,
+   "camera_move": "locked off",
+   "action": "Ambalika, waiting as her sister did, sees the Rishi and turns pale with fear; colour drains from her face.",
+   "frame": "@ambalika in pale green, moonlight from a window and one lamp; as she looks toward the door (off-frame right) the warmth drains from her skin to ash (a grade shift on her face only, subtle, no effect glow).",
+   "motion": [
+    "0-8s: she looks up toward the door.",
+    "8-16s: the colour leaves her face; her hands go still."
+   ],
+   "sound": "Lamp, crickets; the drone thins to one note.",
+   "dialogue": [],
+   "grade": "S",
+   "route": "3d",
+   "route_note": "Hero, dialogue, emotional or sacred shot: 3D rig in Blender 5.3 + UE 5.8 (decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "assets": {
+    "built": [
+     "HST-mansion",
+     "HST-lamp_pillar"
+    ],
+    "ambientcg": [
+     "AM-Marble016",
+     "AM-Fabric087",
+     "AM-Plaster002"
+    ],
+    "sketchfab": [
+     "SK-0ef9fc0fa2",
+     "SK-c1b7a1dc96"
+    ],
+    "freesound": [
+     "FS-734665",
+     "FS-450573"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "13030-13034",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E03-13-02",
+   "scene": "sc13",
+   "dur": 14,
+   "chars": [
+    "@vyasa",
+    "@ambalika"
+   ],
+   "beat": "twist",
+   "shot_type": "over_shoulder",
+   "panel": "pandu_named",
+   "camera": "Over-shoulder, 85mm, past Ambalika to Vyasa in the doorway",
+   "lens_mm": 85,
+   "camera_move": "locked off",
+   "action": "Vyasa, seeing her pale, says: because you paled at my face, your child shall be pale, and his name shall be Pandu.",
+   "frame": "Over @ambalika's shoulder LEFT (soft) to @vyasa RIGHT, half in the doorway's dark, speaking gently, not unkind.",
+   "motion": [
+    "0-14s: he speaks; on 'Pandu' the lamp flame steadies."
+   ],
+   "sound": "Lamp, his voice low.",
+   "dialogue": [
+    {
+     "who": "@vyasa",
+     "line": "Because you turned pale with fear at my face, your child shall be pale. His name shall be Pandu.",
+     "lang": "hi",
+     "lines": "13035-13038"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero, dialogue, emotional or sacred shot: 3D rig in Blender 5.3 + UE 5.8 (decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "assets": {
+    "built": [
+     "HST-mansion",
+     "HST-lamp_pillar",
+     "CAST-vyasa"
+    ],
+    "ambientcg": [
+     "AM-Marble016",
+     "AM-Fabric087",
+     "AM-Plaster002"
+    ],
+    "sketchfab": [
+     "SK-0ef9fc0fa2",
+     "SK-c1b7a1dc96"
+    ],
+    "freesound": [
+     "FS-734665"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "13034-13038",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E03-13-03",
+   "scene": "sc13",
+   "dur": 8,
+   "chars": [],
+   "beat": "transition",
+   "shot_type": "insert",
+   "panel": "moon_cut",
+   "camera": "Insert, 50mm, locked",
+   "lens_mm": 50,
+   "camera_move": "locked off",
+   "action": "CUT on the closed door and moonlight. Nothing of the night is shown.",
+   "frame": "The carved chamber door from the corridor side, closed; moonlight bar across it; a lamp-pillar's flame in the foreground.",
+   "motion": [
+    "0-8s: hold on the closed door; slow fade."
+   ],
+   "sound": "Crickets, silence.",
+   "dialogue": [],
+   "grade": "C",
+   "route": "3d",
+   "route_note": "Hero, dialogue, emotional or sacred shot: 3D rig in Blender 5.3 + UE 5.8 (decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "assets": {
+    "built": [
+     "HST-palace",
+     "HST-throne_hall",
+     "HST-lamp_pillar"
+    ],
+    "planned": [
+     "PLAN-036"
+    ],
+    "ambientcg": [
+     "AM-Marble016"
+    ],
+    "sketchfab": [
+     "SK-0ef9fc0fa2",
+     "SK-c1b7a1dc96"
+    ],
+    "freesound": [
+     "FS-450573"
+    ],
+    "india_pack": [
+     "carved_screen"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "13038",
+    "verdict": "dramatised"
+   }
+  },
+  {
+   "id": "E03-13-04",
+   "scene": "sc13",
+   "dur": 16,
+   "chars": [
+    "@satyavati",
+    "@vyasa"
+   ],
+   "beat": "twist",
+   "shot_type": "two_shot",
+   "panel": "another_child",
+   "camera": "Two-shot, 50mm, corridor, locked; Satyavati LEFT, Vyasa RIGHT",
+   "lens_mm": 50,
+   "camera_move": "locked off",
+   "action": "In the corridor Vyasa says the child will be pale and called Pandu; Satyavati begs one more child; 'So be it.'",
+   "frame": "Same corridor as sc12, later in the night; @satyavati LEFT wrapped in a shawl; @vyasa RIGHT.",
+   "motion": [
+    "0-10s: he tells her; she presses her palms together.",
+    "10-16s: 'So be it'; he leaves."
+   ],
+   "sound": "Corridor wind, lamp.",
+   "dialogue": [
+    {
+     "who": "@vyasa",
+     "line": "He will be pale, and known as Pandu.",
+     "lang": "hi",
+     "lines": "13040-13041"
+    },
+    {
+     "who": "@vyasa",
+     "line": "So be it.",
+     "lang": "hi",
+     "lines": "13042"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero, dialogue, emotional or sacred shot: 3D rig in Blender 5.3 + UE 5.8 (decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "assets": {
+    "built": [
+     "HST-palace",
+     "HST-throne_hall",
+     "HST-lamp_pillar",
+     "CAST-vyasa"
+    ],
+    "planned": [
+     "PLAN-036"
+    ],
+    "ambientcg": [
+     "AM-Marble016"
+    ],
+    "sketchfab": [
+     "SK-0ef9fc0fa2",
+     "SK-c1b7a1dc96"
+    ],
+    "freesound": [
+     "FS-742617"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "13038-13042",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E03-13-05",
+   "scene": "sc13",
+   "dur": 16,
+   "chars": [
+    "@ambalika",
+    "@pandu"
+   ],
+   "beat": "resolution",
+   "shot_type": "medium",
+   "panel": "pale_child",
+   "camera": "Medium, 50mm, slow push-in, dawn",
+   "lens_mm": 50,
+   "camera_move": "slow push-in",
+   "action": "In time Ambalika bears a pale son, blazing with beauty and every auspicious mark: the father of the Pandavas.",
+   "frame": "Dawn chamber: @ambalika on the bed holding a swaddled newborn (@pandu) whose skin is notably pale; light from the window makes him glow softly (no FX glow, just light); attendants at a distance.",
+   "motion": [
+    "0-10s: she looks down at him; a small smile.",
+    "10-16s: push in to the baby's face; morning birds."
+   ],
+   "sound": "Dawn birds, a soft cradle song hummed (VO).",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero, dialogue, emotional or sacred shot: 3D rig in Blender 5.3 + UE 5.8 (decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "assets": {
+    "built": [
+     "HST-mansion"
+    ],
+    "ambientcg": [
+     "AM-Marble016",
+     "AM-Fabric087",
+     "AM-Plaster002"
+    ],
+    "freesound": [
+     "FS-653946",
+     "FS-545718"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "13042-13046",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E03-14-01",
+   "scene": "sc14",
+   "dur": 14,
+   "chars": [
+    "@ambika",
+    "@ambika_maid"
+   ],
+   "beat": "twist",
+   "shot_type": "two_shot",
+   "panel": "the_ornaments",
+   "camera": "Two-shot, 50mm, locked; Ambika RIGHT, maid LEFT",
+   "lens_mm": 50,
+   "camera_move": "locked off",
+   "action": "Asked a second time, Ambika refuses, remembering his face and odour, and dresses her maid in her own ornaments to go in her place.",
+   "frame": "Ambika's chamber at dusk: @ambika RIGHT, shaking her head, fastening her own gold necklace and bangles on @ambika_maid LEFT (young, beautiful, plain cotton under the borrowed gold).",
+   "motion": [
+    "0-8s: @ambika turns away from the door; unclasps her necklace.",
+    "8-14s: she fastens it on the maid; their eyes meet."
+   ],
+   "sound": "Jewellery chime, lamp.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero, dialogue, emotional or sacred shot: 3D rig in Blender 5.3 + UE 5.8 (decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "assets": {
+    "built": [
+     "HST-mansion",
+     "HST-lamp_pillar"
+    ],
+    "ambientcg": [
+     "AM-Marble016",
+     "AM-Fabric087",
+     "AM-Plaster002"
+    ],
+    "sketchfab": [
+     "SK-0ef9fc0fa2",
+     "SK-c1b7a1dc96"
+    ],
+    "freesound": [
+     "FS-734665"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "13050-13056",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E03-14-02",
+   "scene": "sc14",
+   "dur": 16,
+   "chars": [
+    "@ambika_maid",
+    "@vyasa"
+   ],
+   "beat": "reaction",
+   "shot_type": "medium",
+   "panel": "she_rises",
+   "camera": "Medium, 35mm, locked; maid LEFT, Vyasa RIGHT",
+   "lens_mm": 35,
+   "camera_move": "locked off",
+   "action": "When Vyasa enters, the maid rises, salutes him with joined palms, serves him respectfully and sits near him when asked.",
+   "frame": "Same chamber, lamp lit: @ambika_maid LEFT rising to her feet, palms joined, head bowed; @vyasa RIGHT in the doorway, surprised and then quietly pleased.",
+   "motion": [
+    "0-8s: she rises and bows.",
+    "8-16s: she offers him water and a seat; he sits; she sits near, eyes lowered."
+   ],
+   "sound": "Lamp, cloth rustle; the drone warms into a major chord.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero, dialogue, emotional or sacred shot: 3D rig in Blender 5.3 + UE 5.8 (decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "assets": {
+    "built": [
+     "HST-mansion",
+     "HST-lamp_pillar",
+     "CAST-vyasa"
+    ],
+    "ambientcg": [
+     "AM-Marble016",
+     "AM-Fabric087",
+     "AM-Plaster002"
+    ],
+    "sketchfab": [
+     "SK-0ef9fc0fa2",
+     "SK-c1b7a1dc96"
+    ],
+    "freesound": [
+     "FS-734665"
+    ],
+    "mixamo": [
+     "MX-Praying_fbx_Praying"
+    ],
+    "india_pack": [
+     "deepam",
+     "matka"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "13056-13058",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E03-14-03",
+   "scene": "sc14",
+   "dur": 18,
+   "chars": [
+    "@vyasa",
+    "@ambika_maid"
+   ],
+   "beat": "climax",
+   "shot_type": "hero_closeup",
+   "panel": "no_longer_a_slave",
+   "camera": "Close-up, 85mm, slow push-in on Vyasa, then reverse on her",
+   "lens_mm": 85,
+   "camera_move": "slow push-in",
+   "action": "Rising to go, Vyasa blesses her: she shall no longer be a slave; her son shall be the foremost of all intelligent men. CUT before anything else.",
+   "frame": "@vyasa standing at the door, the lamp behind him; reverse: @ambika_maid's face lifting, tears and disbelief.",
+   "motion": [
+    "0-10s: he speaks the blessing.",
+    "10-18s: reverse on her face; the door closes on the lamp (cut)."
+   ],
+   "sound": "Single bell (FS-206041) on 'foremost'; door closing.",
+   "dialogue": [
+    {
+     "who": "@vyasa",
+     "line": "Gentle one, you shall no longer be a slave. Your child shall be virtuous, and the foremost of all intelligent men on earth.",
+     "lang": "hi",
+     "lines": "13059-13061"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "route_note": "Hero, dialogue, emotional or sacred shot: 3D rig in Blender 5.3 + UE 5.8 (decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "assets": {
+    "built": [
+     "HST-mansion",
+     "HST-lamp_pillar",
+     "CAST-vyasa"
+    ],
+    "ambientcg": [
+     "AM-Marble016",
+     "AM-Fabric087",
+     "AM-Plaster002"
+    ],
+    "sketchfab": [
+     "SK-0ef9fc0fa2",
+     "SK-c1b7a1dc96"
+    ],
+    "freesound": [
+     "FS-206041"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "13058-13061",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E03-14-04",
+   "scene": "sc14",
+   "dur": 22,
+   "chars": [
+    "@satyavati",
+    "@vyasa"
+   ],
+   "beat": "resolution",
+   "shot_type": "two_shot",
+   "panel": "i_was_deceived",
+   "camera": "Two-shot, 50mm, corridor at dawn, locked; Satyavati LEFT, Vyasa RIGHT",
+   "lens_mm": 50,
+   "camera_move": "locked off",
+   "action": "At dawn Vyasa tells his mother he was deceived by the eldest princess and has begotten a son on a Sudra woman; then he vanishes from her sight.",
+   "frame": "Corridor at blue dawn, lamp-pillars guttering; @satyavati LEFT; @vyasa RIGHT, faintly amused; on the cut he is gone and only the dawn light remains where he stood.",
+   "motion": [
+    "0-14s: he tells her; she closes her eyes.",
+    "14-22s: she opens them: the corridor is empty."
+   ],
+   "sound": "Dawn birds; a breath of wind; silence where he was.",
+   "dialogue": [
+    {
+     "who": "@vyasa",
+     "line": "The eldest princess deceived me. The son is born of a Sudra woman, and he will be wise.",
+     "lang": "hi",
+     "lines": "13066-13069"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero, dialogue, emotional or sacred shot: 3D rig in Blender 5.3 + UE 5.8 (decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "assets": {
+    "built": [
+     "HST-palace",
+     "HST-throne_hall",
+     "HST-lamp_pillar",
+     "CAST-vyasa"
+    ],
+    "planned": [
+     "PLAN-036"
+    ],
+    "ambientcg": [
+     "AM-Marble016"
+    ],
+    "sketchfab": [
+     "SK-0ef9fc0fa2",
+     "SK-c1b7a1dc96"
+    ],
+    "freesound": [
+     "FS-653946"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "13066-13070",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E03-15-01",
+   "scene": "sc15",
+   "dur": 16,
+   "chars": [
+    "@mandavya"
+   ],
+   "beat": "setup",
+   "shot_type": "medium",
+   "panel": "silent_sage",
+   "camera": "Medium, 35mm, painted-card vignette, locked",
+   "lens_mm": 35,
+   "camera_move": "locked off",
+   "action": "Vidura's secret: the sage Mandavya sits silent under his tree, arms raised in a vow of silence; robbers hide their loot in his hermitage; guards seize him with them.",
+   "frame": "Painted-card look (flat painted layers, PLAN-088): a hermitage tree at night, @mandavya LEFT sitting with arms raised, eyes closed; robbers' silhouettes slipping past with bundles; torches of guards arriving from the right.",
+   "motion": [
+    "0-8s: robbers hide loot behind the hut; he does not move.",
+    "8-16s: guards' torches arrive; they find the loot and take him away with the robbers."
+   ],
+   "sound": "Night crickets (FS-848222), torches (UE-TorchFire hiss), running feet.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "3d",
+   "route_note": "Hero, dialogue, emotional or sacred shot: 3D rig in Blender 5.3 + UE 5.8 (decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Hermitage",
+   "assets": {
+    "built": [
+     "SET-hermitage",
+     "UE-TorchFire"
+    ],
+    "megascans": [
+     "MS-81c2a848",
+     "MS-4da7a4fb",
+     "MS-9bf89b93"
+    ],
+    "planned": [
+     "PLAN-088"
+    ],
+    "freesound": [
+     "FS-848222",
+     "FS-779877"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "13094-13114",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E03-15-02",
+   "scene": "sc15",
+   "dur": 14,
+   "chars": [
+    "@mandavya"
+   ],
+   "beat": "accident",
+   "shot_type": "sacred",
+   "panel": "birds_at_night",
+   "camera": "Wide, 35mm, locked, painted-card",
+   "lens_mm": 35,
+   "camera_move": "locked off",
+   "action": "Wrongly sentenced, the sage lives on in meditation; the sages come to him at night in the forms of birds. The punishment is shown only as a long vertical shadow, never the body.",
+   "frame": "Painted night: a long thin vertical shadow thrown across the hermitage ground by moonlight; @mandavya's calm face high in the frame, eyes closed; a ring of great white birds landing around him.",
+   "motion": [
+    "0-8s: birds land in a ring.",
+    "8-14s: one bird speaks (as a sage's voice): what was your sin?"
+   ],
+   "sound": "Wing flaps (FS-843855), night river; a soft chorus.",
+   "dialogue": [
+    {
+     "who": "@mandavya",
+     "line": "Whom shall I blame? None but myself.",
+     "lang": "hi",
+     "lines": "13137-13138"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero, dialogue, emotional or sacred shot: 3D rig in Blender 5.3 + UE 5.8 (decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Hermitage",
+   "assets": {
+    "built": [
+     "SET-hermitage"
+    ],
+    "megascans": [
+     "MS-81c2a848",
+     "MS-4da7a4fb",
+     "MS-9bf89b93"
+    ],
+    "planned": [
+     "PLAN-088"
+    ],
+    "freesound": [
+     "FS-843855",
+     "FS-676456",
+     "FS-658081"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "13113-13138",
+    "verdict": "dramatised"
+   }
+  },
+  {
+   "id": "E03-15-03",
+   "scene": "sc15",
+   "dur": 18,
+   "chars": [
+    "@mandavya",
+    "@yama"
+   ],
+   "beat": "twist",
+   "shot_type": "sacred",
+   "panel": "the_insect",
+   "camera": "Locked symmetrical wide, 35mm",
+   "lens_mm": 35,
+   "camera_move": "locked off",
+   "action": "In the hall of the god of justice, Ani-Mandavya asks his sin: an insect pierced on a blade of grass as a child. He curses the god to be born among men as a Sudra.",
+   "frame": "Painted cosmic hall: @yama (the god of justice, Dharma) RIGHT on a dark throne, calm; @mandavya LEFT standing, a short broken stake-end at his side shown only as an outline; between them, a tiny painted insect on a grass blade, glowing.",
+   "motion": [
+    "0-8s: the god names the childhood act; the insect image glows.",
+    "8-18s: Mandavya speaks the law and the curse; the hall dims."
+   ],
+   "sound": "Low gong (FS-257199), reverb voices.",
+   "dialogue": [
+    {
+     "who": "@yama",
+     "line": "As a child you once pierced a little insect on a blade of grass.",
+     "lang": "hi",
+     "lines": "13161-13163"
+    },
+    {
+     "who": "@mandavya",
+     "line": "What a child does is no sin. For this you shall be born among men, in the Sudra order.",
+     "lang": "hi",
+     "lines": "13168-13174"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "route_note": "Hero, dialogue, emotional or sacred shot: 3D rig in Blender 5.3 + UE 5.8 (decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Vishvarupa",
+   "assets": {
+    "built": [
+     "FX-sacred_ring",
+     "UE-Free_Magic"
+    ],
+    "planned": [
+     "PLAN-091",
+     "PLAN-088"
+    ],
+    "freesound": [
+     "FS-257199",
+     "FS-206041"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "13153-13177",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E03-15-04",
+   "scene": "sc15",
+   "dur": 12,
+   "chars": [
+    "@vidura",
+    "@ambika_maid"
+   ],
+   "beat": "reveal",
+   "shot_type": "sacred",
+   "panel": "dharma_born",
+   "camera": "Close-up, 85mm, slow push-in",
+   "lens_mm": 85,
+   "camera_move": "slow push-in",
+   "action": "The god of justice is born on earth as Vidura: the maid holds her newborn son, calm-eyed.",
+   "frame": "Dawn light: @ambika_maid, now freed, cradles newborn @vidura; the baby's eyes are open and quiet; a faint ring of light dissolves as the cut lands (FX-sacred_ring, very subtle).",
+   "motion": [
+    "0-12s: push in on the baby's open eyes."
+   ],
+   "sound": "Bell, dawn birds.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero, dialogue, emotional or sacred shot: 3D rig in Blender 5.3 + UE 5.8 (decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "assets": {
+    "built": [
+     "HST-mansion",
+     "FX-sacred_ring"
+    ],
+    "ambientcg": [
+     "AM-Marble016",
+     "AM-Fabric087",
+     "AM-Plaster002"
+    ],
+    "freesound": [
+     "FS-206041",
+     "FS-653946"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "13062-13066, 13181-13186",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E03-15-05",
+   "scene": "sc15",
+   "dur": 16,
+   "chars": [],
+   "beat": "resolution",
+   "shot_type": "establishing_wide",
+   "panel": "golden_age",
+   "camera": "Extreme wide, 24mm, slow crane up",
+   "lens_mm": 24,
+   "camera_move": "slow crane up",
+   "action": "Upon the three births, the Kuru land prospers: rain in season, full harvests, festive city, 'give' and 'eat' the only words heard.",
+   "frame": "Painted Hastinapura in full bloom: terraced white palace, green fields to the horizon, sacrificial stakes in rows, festival banners, boats on the Ganga. Figures tiny.",
+   "motion": [
+    "0-16s: crane up from fields to the shining city; season-light warm."
+   ],
+   "sound": "Festival drums (soft), bells (FS-271626), crowd cheer distant (FS-678542).",
+   "dialogue": [],
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Drive from our Unreal L_Hastinapur layout render (white-marble re-skin, festival dressing, depth + first frame); crowds as instanced PLAN-025 bodies only; no named figure in this plate.",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "assets": {
+    "built": [
+     "HST-palace",
+     "HST-throne_hall",
+     "HST-gate_arch",
+     "HST-wall_section",
+     "HST-bastion_tower"
+    ],
+    "planned": [
+     "PLAN-036",
+     "PLAN-025"
+    ],
+    "ambientcg": [
+     "AM-Marble016"
+    ],
+    "freesound": [
+     "FS-271626",
+     "FS-678542"
+    ],
+    "india_pack": [
+     "torana"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "13198-13226",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E03-15-06",
+   "scene": "sc15",
+   "dur": 14,
+   "chars": [
+    "@bhishma",
+    "@dhritarashtra",
+    "@pandu",
+    "@vidura"
+   ],
+   "beat": "hook",
+   "shot_type": "medium",
+   "panel": "three_sons",
+   "camera": "Medium, 50mm, locked; Bhishma centre, the three boys before him",
+   "lens_mm": 50,
+   "camera_move": "locked off",
+   "action": "Bhishma raises the three as his own sons: Dhritarashtra strongest, Pandu the archer, Vidura the wise. Pandu will be king. Hold, then black.",
+   "frame": "Palace practice ground: @bhishma centre behind three boys of about twelve: @dhritarashtra LEFT (tall, eyes unfocused, lifting a heavy mace with ease), @pandu centre (pale, drawing a bow), @vidura RIGHT (slight, with a palm-leaf book). Bhishma's hands rest on two shoulders.",
+   "motion": [
+    "0-10s: each boy in his art; Bhishma watches.",
+    "10-14s: Pandu's arrow leaves the string; cut to black on the release."
+   ],
+   "sound": "Bow release (FS-384918), then silence; end drone.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero, dialogue, emotional or sacred shot: 3D rig in Blender 5.3 + UE 5.8 (decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "assets": {
+    "built": [
+     "HST-palace",
+     "HST-throne_hall",
+     "CAST-bhishma",
+     "SM_krk_gada"
+    ],
+    "planned": [
+     "PLAN-036"
+    ],
+    "ambientcg": [
+     "AM-Marble016"
+    ],
+    "freesound": [
+     "FS-384918"
+    ],
+    "india_pack": [
+     "palm_leaf_manuscript",
+     "gada",
+     "quiver"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "13229-13248",
+    "verdict": "canon"
+   }
+  }
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "_about": "Progress facts that are not in any repo file yet (they live on sai's PC, in the bucket or in agent reports). Each carries its source. The dashboard shows them labelled 'reported', next to what the repo documents. Update by hand when a new figure is known.",
+ "notes": [
+  "Megascans done count and concept-rebuild wave 1 scores come from the lead's brief of 2026-12-11, not from repo files. The repo's own record (docs/STATUS.md, 5 Dec) says 400 Megascans in 8 batches."
+ ],
+ "assets": {
+  "Megascans": {"done": 1206, "through_batch": 25, "of": 2114, "source": "lead brief, 2026-12-11 (live count: megascans_state/batches_done.txt on sai's PC)"}
+ },
+ "concept_rebuild": {
+  "waves": [
+   {"wave": 1, "done": 29, "median_score": 43, "score_scale": "vs_target_cell 0-100", "source": "lead brief, 2026-12-11 (wave 1 review; per-target scores are in /mnt/project-files/concept-rebuild/renders, not in git)"}
+  ]
+ }
+}

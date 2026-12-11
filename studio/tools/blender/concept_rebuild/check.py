@@ -200,3 +200,45 @@ def score(checklist, cov):
         row["why"] = "; ".join(row["why"])
         rows.append(row)
     return rows
+
+
+# ------------------------------------------------------------------------------------------- frame sanity (wave 2 gate)
+BACKGROUND_WORDS = ("ground", "sky", "fog", "mist", "dust", "cloud", "haze", "smoke", "floor", "backdrop", "rays",
+                    "motes", "stars", "water", "sea", "ocean", "river", "terrain", "mountain", "hills", "grass", "glow")
+
+
+def frame_sanity(png, cov):
+    """reject empty / abstract frames automatically (wave 1 review: empty orange frames, white void floors,
+    subjects too small to read). Returns {"ok": bool, "flags": [...], stats}."""
+    import numpy as np
+    from PIL import Image
+    a = np.asarray(Image.open(png).convert("RGB")).astype(np.float32) / 255.0
+    h = a.shape[0]
+    lum = a[..., 0] * 0.2126 + a[..., 1] * 0.7152 + a[..., 2] * 0.0722
+    mx, mn = a.max(-1), a.min(-1)
+    sat = np.where(mx > 1e-4, (mx - mn) / np.maximum(mx, 1e-4), 0)
+    flags = []
+    if lum.mean() < 0.025:
+        flags.append("black frame")
+    if lum.mean() > 0.9:
+        flags.append("blown-out white frame")
+    if lum.std() < 0.045:
+        flags.append(f"flat frame: luminance spread {lum.std():.3f} < 0.045")
+    low = lum[int(h * 0.62):]
+    lowsat = sat[int(h * 0.62):]
+    if ((low > 0.85) & (lowsat < 0.12)).mean() > 0.45:
+        flags.append("white void floor in the lower third")
+    tags = {k: v for k, v in cov.items() if not k.startswith("_")}
+    subject = sum(v.get("frac", 0) for k, v in tags.items() if not any(w in k.lower() for w in BACKGROUND_WORDS))
+    tagged = sum(v.get("frac", 0) for v in tags.values())
+    if subject < 0.02:
+        flags.append(f"subject too small: named subjects cover {subject:.3f} of the frame (< 0.02)")
+    if tagged < 0.06:
+        flags.append(f"mostly untagged/empty frame: tags cover {tagged:.3f}")
+    # one flat hue everywhere with little structure = 'abstract orange frame'
+    gy, gx = np.gradient(lum)
+    edges = float((np.hypot(gx, gy) > 0.04).mean())
+    if edges < 0.015 and lum.std() < 0.12:
+        flags.append(f"abstract frame: almost no edges ({edges:.3f})")
+    return dict(ok=not flags, flags=flags, lum_mean=round(float(lum.mean()), 3), lum_std=round(float(lum.std()), 3),
+                edges=round(edges, 3), subject_cover=round(subject, 3), tagged_cover=round(tagged, 3))

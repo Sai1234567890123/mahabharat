@@ -101,12 +101,18 @@ def run(cid, samples=None, scale=100, out=OUT, skip_check=False):
         result["checklist"] = check.score(getattr(mod, "CHECKLIST", []), result["coverage"])
         result["auto_pass"] = sum(1 for c in result["checklist"] if c["auto"] == "pass")
         result["auto_total"] = sum(1 for c in result["checklist"] if c["auto"] in ("pass", "fail"))
-    result["visual"] = getattr(mod, "VISUAL_NOTES", "")
+    if not skip_check:
+        result["sanity"] = check.frame_sanity(png, result["coverage"])
+        result["gate"] = ("pass" if result["sanity"]["ok"] and result["auto_pass"] == result["auto_total"]
+                          and (result.get("vs_target_cell") is None or result["vs_target_cell"]["score"] >= 45) else "fail")
+    result["visual"] = getattr(mod, "VISUAL", getattr(mod, "VISUAL_NOTES", ""))
     (out / f"{cid}.json").write_text(json.dumps(result, indent=1))
     print(f"[{cid}] build {result['build_s']}s render {result['render_s']}s "
           f"auto {result.get('auto_pass')}/{result.get('auto_total')} "
           f"vs_reel {result.get('vs_reel', {}).get('score')} (old frame {result.get('old_vs_reel', {}).get('score')}) "
-          f"vs_target_cell {result.get('vs_target_cell', {}).get('score')}", flush=True)
+          f"vs_target_cell {result.get('vs_target_cell', {}).get('score')} "
+          f"sanity {'ok' if result.get('sanity', {}).get('ok') else result.get('sanity', {}).get('flags')} gate {result.get('gate')}",
+          flush=True)
     return result
 
 

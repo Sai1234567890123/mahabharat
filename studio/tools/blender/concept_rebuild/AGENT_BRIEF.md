@@ -44,6 +44,19 @@ research text and its original, then score it. 722 targets: 392 concepts (CON-xx
 - Target: all auto checks pass, `vs_target_cell` >= 45 and above `old_vs_reel`. If you can't, say why in VISUAL.
 - Be economical: read files once, keep notes short, at most 3 previews per target. Shared usage limits apply.
 
+## Wave 2+ notes (11 Dec, fresh container)
+- The originals (reel contact sheets, old concept frames) are NOT mounted in this container, so `vs_target_cell`,
+  `vs_reel` and `old_vs_reel` come back empty. Skip step 2 and the TARGET_CELL pick (set `TARGET_CELL = None`).
+  Work from the research text only: `targets.py --show ID` plus `studio/refs/library/REF-xxxx_analysis.md` when it exists.
+- Every build now prints `sanity` and `gate`. `gate pass` = all auto checks pass AND the frame-sanity check is ok
+  (not black/white/flat, no white void floor, named subjects cover >= 2 % of the frame, tags cover >= 6 %, real edges).
+  A target is only DONE when its gate passes AND you judged the visuals honestly in VISUAL. Never ship a gate fail
+  as done: fix it, or list it as failed with the reason.
+- Kit meshes live in /home/user/krk_blend (rebuilt from world/kurukshetra/hero/build_hero.py); kit.py finds them.
+- Renders are slow on this 4-core box (~50 s per preview, 2 render slots shared by 5 agents). Budget 2 previews per
+  target, 3 at most. Avoid volume_box / cloud_blobs unless the shot needs them (they triple render time).
+- Heroes cost ~3 GB RAM and ~15 s to load: use at most 2 per scene, silhouettes or kit soldiers for the rest.
+
 ## Kit cheat sheet (kit.py; `k` in build)
 - Setup: `k.render_setup(samples=20, style="3d"|"anime"|"painterly"|"photoreal", exposure=0)`;
   `k.post(mist=(start, depth, rgb, amount), bloom=0.6, posterize=10, kuwahara=6, ink=1.0, vignette=0.3,

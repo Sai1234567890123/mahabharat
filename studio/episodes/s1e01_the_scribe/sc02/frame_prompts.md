@@ -1,4 +1,4 @@
-# The Scribe: The Hunter King (Scenes 07–09): starting-frame prompts
+# The Scribe: The Hunter King, Kanwa's Hermitage & the Maiden (Scenes 07-09): starting-frame prompts
 
 Each prompt = global style + passport descriptors verbatim + location + the calm starting picture. Attach the listed reference image. Generate nothing until sai approves the quote.
 
@@ -7,25 +7,25 @@ Each prompt = global style + passport descriptors verbatim + location + the calm
 ```
 Classical academic oil painting of an Indian epic battle, richly detailed realist canvas, realistic anatomy and faces, visible oil brushwork and canvas weave, warm gold sunlight from a low sun, luminous sky of cream, peach and soft blue, pale gold battlefield dust in soft layers, deeply carved gold armour and chariots with black enamel inlay, saturated silk cloth, warm brown soft-edged shadows, cinematic wide lens, 2.39:1 framing inside 16:9. Original characters. No text, no logos, no watermarks, no captions. No flat cartoon, no cel shading, no vector look, no plastic 3D look, no real actor likeness.
 
-@dushmanta: Dushmanta, king of the Puru line. A tall, broad-shouldered Vedic warrior king in his late thirties, long black hair tied back with a gold cord, clean-shaven jaw, strong brow. Wears a warrior's armour in the forest: plate chest guard of hammered copper over a cream cotton dhoti, copper arm-guards, a quiver of arrows on his back, no sword in the hermitage scenes. In court scenes: unadorned deep-red cotton with simple gold thread borders, no jewelled crown — a plain copper circlet. His face in the forest is open and struck by wonder; in the court denial scene it is deliberately closed and unreadable; in the final recognition it opens fully. Strictly Vedic era 1000 BCE: no stirrups, no saddle-horns, no machined metal.
+@dushmanta: Dushmanta, king of the Puru line, a tall, broad-shouldered Vedic warrior king in his late thirties with mighty arms, warm brown weathered skin, dark brown eyes with a direct gaze, long black hair tied back with a gold cord, clean-shaven jaw and strong brow; on the forest hunt he wears a plate chest guard of hammered copper over a cream cotton dhoti, copper arm-guards, a bow in hand and a quiver of arrows on his back, with no sword in the hermitage scenes and bare feet inside the hermitage; in court he wears unadorned deep-red cotton with simple gold thread borders and a plain copper circlet, no jewelled crown and no ring on any finger; his face is open and struck with wonder in the forest, deliberately closed and unreadable in the court denial, and fully open at the final recognition; strictly Vedic era, about 1000 BCE: no stirrups, no saddle-horns, no machined metal.
 
-Dense Vedic forest. Scene 07: open forest road churned by chariot wheels, dust, herds fleeing. Scene 08: river Malini bank, shallow clear water over white stones, ancient trees, a low thatched hermitage gate. Scene 09: sunlit hermitage interior, sacred fire altar, tall trees with flowers and fruit, deer, calm river sound.
+Vedic India. Scene 07: Dushmanta's city gate, then a waterless forest of vilwa, arka and khadira trees with loose stone below cliffs. Scenes 08-09: a forest in full bloom on the sacred river Malini, Kanwa's asylum of thatched kusa huts with fire-chambers, Brahmanas chanting, deer, a carpet of fallen flowers. Wood, thatch, clay and copper only: no carved stone temples, no paper, no stirrups or horned saddles.
 
-Low wide frame: forest silhouettes against bright sky. @dushmanta stands in a golden chariot at center, bow in hand. Dust clouds rise behind ranks of chariots and elephants stretching to the horizon. No stirrups, no saddles with horns.
+Extreme wide from terrace height: a timber-and-lime city gate, flat-roofed mansions with terraces on both sides, petals in the air. Below, a long column of foot soldiers with lances, chariots, horsemen riding bareback on cloth pads (no stirrups, no saddles with horns) and elephants. Small at the centre, @dushmanta seated on a tall elephant. Figures under 6 percent of frame height. Brahmanas at the roadside with raised palms.
 
 No text, no extra characters, 16:9.
 ```
 
-## H02 (6 s)
+## H02 (5 s)
 
 ```
 Classical academic oil painting of an Indian epic battle, richly detailed realist canvas, realistic anatomy and faces, visible oil brushwork and canvas weave, warm gold sunlight from a low sun, luminous sky of cream, peach and soft blue, pale gold battlefield dust in soft layers, deeply carved gold armour and chariots with black enamel inlay, saturated silk cloth, warm brown soft-edged shadows, cinematic wide lens, 2.39:1 framing inside 16:9. Original characters. No text, no logos, no watermarks, no captions. No flat cartoon, no cel shading, no vector look, no plastic 3D look, no real actor likeness.
 
-@dushmanta: Dushmanta, king of the Puru line. A tall, broad-shouldered Vedic warrior king in his late thirties, long black hair tied back with a gold cord, clean-shaven jaw, strong brow. Wears a warrior's armour in the forest: plate chest guard of hammered copper over a cream cotton dhoti, copper arm-guards, a quiver of arrows on his back, no sword in the hermitage scenes. In court scenes: unadorned deep-red cotton with simple gold thread borders, no jewelled crown — a plain copper circlet. His face in the forest is open and struck by wonder; in the court denial scene it is deliberately closed and unreadable; in the final recognition it opens fully. Strictly Vedic era 1000 BCE: no stirrups, no saddle-horns, no machined metal.
+@dushmanta: Dushmanta, king of the Puru line, a tall, broad-shouldered Vedic warrior king in his late thirties with mighty arms, warm brown weathered skin, dark brown eyes with a direct gaze, long black hair tied back with a gold cord, clean-shaven jaw and strong brow; on the forest hunt he wears a plate chest guard of hammered copper over a cream cotton dhoti, copper arm-guards, a bow in hand and a quiver of arrows on his back, with no sword in the hermitage scenes and bare feet inside the hermitage; in court he wears unadorned deep-red cotton with simple gold thread borders and a plain copper circlet, no jewelled crown and no ring on any finger; his face is open and struck with wonder in the forest, deliberately closed and unreadable in the court denial, and fully open at the final recognition; strictly Vedic era, about 1000 BCE: no stirrups, no saddle-horns, no machined metal.
 
-Dense Vedic forest. Scene 07: open forest road churned by chariot wheels, dust, herds fleeing. Scene 08: river Malini bank, shallow clear water over white stones, ancient trees, a low thatched hermitage gate. Scene 09: sunlit hermitage interior, sacred fire altar, tall trees with flowers and fruit, deer, calm river sound.
+Vedic India. Scene 07: Dushmanta's city gate, then a waterless forest of vilwa, arka and khadira trees with loose stone below cliffs. Scenes 08-09: a forest in full bloom on the sacred river Malini, Kanwa's asylum of thatched kusa huts with fire-chambers, Brahmanas chanting, deer, a carpet of fallen flowers. Wood, thatch, clay and copper only: no carved stone temples, no paper, no stirrups or horned saddles.
 
-Forest in chaos: deer leaping right, birds erupting from treetops, dust and broken branches. @dushmanta's chariot visible at left, wheels raising a golden dust trail.
+Medium side view: @dushmanta standing in a light two-wheeled chariot of wood with copper fittings, bow held upright, quiver on his back, a driver at the reins, two horses in breast-band harness. Dust lifts from spoked wheels. Trees of vilwa and khadira blur behind.
 
 No text, no extra characters, 16:9.
 ```
@@ -35,25 +35,23 @@ No text, no extra characters, 16:9.
 ```
 Classical academic oil painting of an Indian epic battle, richly detailed realist canvas, realistic anatomy and faces, visible oil brushwork and canvas weave, warm gold sunlight from a low sun, luminous sky of cream, peach and soft blue, pale gold battlefield dust in soft layers, deeply carved gold armour and chariots with black enamel inlay, saturated silk cloth, warm brown soft-edged shadows, cinematic wide lens, 2.39:1 framing inside 16:9. Original characters. No text, no logos, no watermarks, no captions. No flat cartoon, no cel shading, no vector look, no plastic 3D look, no real actor likeness.
 
-@dushmanta: Dushmanta, king of the Puru line. A tall, broad-shouldered Vedic warrior king in his late thirties, long black hair tied back with a gold cord, clean-shaven jaw, strong brow. Wears a warrior's armour in the forest: plate chest guard of hammered copper over a cream cotton dhoti, copper arm-guards, a quiver of arrows on his back, no sword in the hermitage scenes. In court scenes: unadorned deep-red cotton with simple gold thread borders, no jewelled crown — a plain copper circlet. His face in the forest is open and struck by wonder; in the court denial scene it is deliberately closed and unreadable; in the final recognition it opens fully. Strictly Vedic era 1000 BCE: no stirrups, no saddle-horns, no machined metal.
+Vedic India. Scene 07: Dushmanta's city gate, then a waterless forest of vilwa, arka and khadira trees with loose stone below cliffs. Scenes 08-09: a forest in full bloom on the sacred river Malini, Kanwa's asylum of thatched kusa huts with fire-chambers, Brahmanas chanting, deer, a carpet of fallen flowers. Wood, thatch, clay and copper only: no carved stone temples, no paper, no stirrups or horned saddles.
 
-Dense Vedic forest. Scene 07: open forest road churned by chariot wheels, dust, herds fleeing. Scene 08: river Malini bank, shallow clear water over white stones, ancient trees, a low thatched hermitage gate. Scene 09: sunlit hermitage interior, sacred fire altar, tall trees with flowers and fruit, deer, calm river sound.
-
-Wide shot of the Malini river: white stones in clear shallow water, tall trees with flowers and vines arching over the bank. @dushmanta and two attendants dismount at the edge of the frame.
+High extreme wide: an uneven forest floor of dry earth and loose stone blocks below broken cliffs, scattered vilwa, arka and khadira trees, a dry river-bed. One small chariot raises a line of gold dust across the middle ground; the army is a far haze behind it. Gold key from a high sun, blue shadow in the cliffs.
 
 No text, no extra characters, 16:9.
 ```
 
-## H04 (5 s)
+## H04 (7 s)
 
 ```
 Classical academic oil painting of an Indian epic battle, richly detailed realist canvas, realistic anatomy and faces, visible oil brushwork and canvas weave, warm gold sunlight from a low sun, luminous sky of cream, peach and soft blue, pale gold battlefield dust in soft layers, deeply carved gold armour and chariots with black enamel inlay, saturated silk cloth, warm brown soft-edged shadows, cinematic wide lens, 2.39:1 framing inside 16:9. Original characters. No text, no logos, no watermarks, no captions. No flat cartoon, no cel shading, no vector look, no plastic 3D look, no real actor likeness.
 
-@dushmanta: Dushmanta, king of the Puru line. A tall, broad-shouldered Vedic warrior king in his late thirties, long black hair tied back with a gold cord, clean-shaven jaw, strong brow. Wears a warrior's armour in the forest: plate chest guard of hammered copper over a cream cotton dhoti, copper arm-guards, a quiver of arrows on his back, no sword in the hermitage scenes. In court scenes: unadorned deep-red cotton with simple gold thread borders, no jewelled crown — a plain copper circlet. His face in the forest is open and struck by wonder; in the court denial scene it is deliberately closed and unreadable; in the final recognition it opens fully. Strictly Vedic era 1000 BCE: no stirrups, no saddle-horns, no machined metal.
+@dushmanta: Dushmanta, king of the Puru line, a tall, broad-shouldered Vedic warrior king in his late thirties with mighty arms, warm brown weathered skin, dark brown eyes with a direct gaze, long black hair tied back with a gold cord, clean-shaven jaw and strong brow; on the forest hunt he wears a plate chest guard of hammered copper over a cream cotton dhoti, copper arm-guards, a bow in hand and a quiver of arrows on his back, with no sword in the hermitage scenes and bare feet inside the hermitage; in court he wears unadorned deep-red cotton with simple gold thread borders and a plain copper circlet, no jewelled crown and no ring on any finger; his face is open and struck with wonder in the forest, deliberately closed and unreadable in the court denial, and fully open at the final recognition; strictly Vedic era, about 1000 BCE: no stirrups, no saddle-horns, no machined metal.
 
-Dense Vedic forest. Scene 07: open forest road churned by chariot wheels, dust, herds fleeing. Scene 08: river Malini bank, shallow clear water over white stones, ancient trees, a low thatched hermitage gate. Scene 09: sunlit hermitage interior, sacred fire altar, tall trees with flowers and fruit, deer, calm river sound.
+Vedic India. Scene 07: Dushmanta's city gate, then a waterless forest of vilwa, arka and khadira trees with loose stone below cliffs. Scenes 08-09: a forest in full bloom on the sacred river Malini, Kanwa's asylum of thatched kusa huts with fire-chambers, Brahmanas chanting, deer, a carpet of fallen flowers. Wood, thatch, clay and copper only: no carved stone temples, no paper, no stirrups or horned saddles.
 
-Low thatched gate of the hermitage framed by flowering trees. @dushmanta leans his bow against the gate post and walks in. His minister and priest follow.
+Wide action: @dushmanta at full draw in his chariot at frame left, arrows leaving the bow toward the right edge. Beyond, through dust, a lion and lionesses bound away, a herd of deer scatters, two wild elephants run with trunks raised. No wound, no blood, no animal falls in frame.
 
 No text, no extra characters, 16:9.
 ```
@@ -63,87 +61,125 @@ No text, no extra characters, 16:9.
 ```
 Classical academic oil painting of an Indian epic battle, richly detailed realist canvas, realistic anatomy and faces, visible oil brushwork and canvas weave, warm gold sunlight from a low sun, luminous sky of cream, peach and soft blue, pale gold battlefield dust in soft layers, deeply carved gold armour and chariots with black enamel inlay, saturated silk cloth, warm brown soft-edged shadows, cinematic wide lens, 2.39:1 framing inside 16:9. Original characters. No text, no logos, no watermarks, no captions. No flat cartoon, no cel shading, no vector look, no plastic 3D look, no real actor likeness.
 
-@dushmanta: Dushmanta, king of the Puru line. A tall, broad-shouldered Vedic warrior king in his late thirties, long black hair tied back with a gold cord, clean-shaven jaw, strong brow. Wears a warrior's armour in the forest: plate chest guard of hammered copper over a cream cotton dhoti, copper arm-guards, a quiver of arrows on his back, no sword in the hermitage scenes. In court scenes: unadorned deep-red cotton with simple gold thread borders, no jewelled crown — a plain copper circlet. His face in the forest is open and struck by wonder; in the court denial scene it is deliberately closed and unreadable; in the final recognition it opens fully. Strictly Vedic era 1000 BCE: no stirrups, no saddle-horns, no machined metal.
+Vedic India. Scene 07: Dushmanta's city gate, then a waterless forest of vilwa, arka and khadira trees with loose stone below cliffs. Scenes 08-09: a forest in full bloom on the sacred river Malini, Kanwa's asylum of thatched kusa huts with fire-chambers, Brahmanas chanting, deer, a carpet of fallen flowers. Wood, thatch, clay and copper only: no carved stone temples, no paper, no stirrups or horned saddles.
 
-Dense Vedic forest. Scene 07: open forest road churned by chariot wheels, dust, herds fleeing. Scene 08: river Malini bank, shallow clear water over white stones, ancient trees, a low thatched hermitage gate. Scene 09: sunlit hermitage interior, sacred fire altar, tall trees with flowers and fruit, deer, calm river sound.
-
-Wide interior of the hermitage: a burning altar, stacks of bark-cloth and palm leaves, simple water pots. No people. Sunlight dapples through the forest canopy overhead.
+Extreme wide: behind, the edge of a bare yellow plain; ahead, a wall of tall flowering trees with branches meeting overhead, creepers in bloom, soft green grass. A single small chariot with two riders at the boundary, frame left. Petals falling in the gold light.
 
 No text, no extra characters, 16:9.
 ```
 
-## H06 (7 s)
+## H06 (6 s)
 
 ```
 Classical academic oil painting of an Indian epic battle, richly detailed realist canvas, realistic anatomy and faces, visible oil brushwork and canvas weave, warm gold sunlight from a low sun, luminous sky of cream, peach and soft blue, pale gold battlefield dust in soft layers, deeply carved gold armour and chariots with black enamel inlay, saturated silk cloth, warm brown soft-edged shadows, cinematic wide lens, 2.39:1 framing inside 16:9. Original characters. No text, no logos, no watermarks, no captions. No flat cartoon, no cel shading, no vector look, no plastic 3D look, no real actor likeness.
 
-@shakuntala: Shakuntala, daughter of the apsara Menaka and the sage Viswamitra, raised in the hermitage of Kanwa beside the river Malini. A young woman, mid-twenties, with an apsara's grace and a hermitage-girl's calm. Slim build, skin the warm brown of someone who has lived in the forest all her life, dark wavy hair worn loosely with fresh forest flowers woven in. Bark-cloth outer robe over plain cream cotton, bound with a simple vine cord at the waist. No silk, no jewellery beyond small copper earrings and a river-stone bracelet — only what a hermitage gives. Bare feet. Her posture is relaxed in her own space, tall and direct when addressing the king. Her face shows composure first, then hurt, then righteous authority — it must never tip into either submissiveness or melodrama.
+Vedic India. Scene 07: Dushmanta's city gate, then a waterless forest of vilwa, arka and khadira trees with loose stone below cliffs. Scenes 08-09: a forest in full bloom on the sacred river Malini, Kanwa's asylum of thatched kusa huts with fire-chambers, Brahmanas chanting, deer, a carpet of fallen flowers. Wood, thatch, clay and copper only: no carved stone temples, no paper, no stirrups or horned saddles.
 
-@dushmanta: Dushmanta, king of the Puru line. A tall, broad-shouldered Vedic warrior king in his late thirties, long black hair tied back with a gold cord, clean-shaven jaw, strong brow. Wears a warrior's armour in the forest: plate chest guard of hammered copper over a cream cotton dhoti, copper arm-guards, a quiver of arrows on his back, no sword in the hermitage scenes. In court scenes: unadorned deep-red cotton with simple gold thread borders, no jewelled crown — a plain copper circlet. His face in the forest is open and struck by wonder; in the court denial scene it is deliberately closed and unreadable; in the final recognition it opens fully. Strictly Vedic era 1000 BCE: no stirrups, no saddle-horns, no machined metal.
-
-Dense Vedic forest. Scene 07: open forest road churned by chariot wheels, dust, herds fleeing. Scene 08: river Malini bank, shallow clear water over white stones, ancient trees, a low thatched hermitage gate. Scene 09: sunlit hermitage interior, sacred fire altar, tall trees with flowers and fruit, deer, calm river sound.
-
-@shakuntala in bark-cloth and simple cotton with forest flowers in her hair, emerging from dappled shade into warm sunlight. She holds a water pot and greets the king with joined palms, calm and unafraid. No jewellery beyond what a hermitage gives.
+Wide low over clear shallow water: a river with islands and white foam, ruddy shelducks (chakravaka) and water-fowl, chital deer drinking on the far bank, thatched huts and a thin rising line of homa smoke among tall trees. Gold key, blue shadow on the water.
 
 No text, no extra characters, 16:9.
 ```
 
-## H07 (5 s)
+## H07 (7 s)
 
 ```
 Classical academic oil painting of an Indian epic battle, richly detailed realist canvas, realistic anatomy and faces, visible oil brushwork and canvas weave, warm gold sunlight from a low sun, luminous sky of cream, peach and soft blue, pale gold battlefield dust in soft layers, deeply carved gold armour and chariots with black enamel inlay, saturated silk cloth, warm brown soft-edged shadows, cinematic wide lens, 2.39:1 framing inside 16:9. Original characters. No text, no logos, no watermarks, no captions. No flat cartoon, no cel shading, no vector look, no plastic 3D look, no real actor likeness.
 
-@dushmanta: Dushmanta, king of the Puru line. A tall, broad-shouldered Vedic warrior king in his late thirties, long black hair tied back with a gold cord, clean-shaven jaw, strong brow. Wears a warrior's armour in the forest: plate chest guard of hammered copper over a cream cotton dhoti, copper arm-guards, a quiver of arrows on his back, no sword in the hermitage scenes. In court scenes: unadorned deep-red cotton with simple gold thread borders, no jewelled crown — a plain copper circlet. His face in the forest is open and struck by wonder; in the court denial scene it is deliberately closed and unreadable; in the final recognition it opens fully. Strictly Vedic era 1000 BCE: no stirrups, no saddle-horns, no machined metal.
+@dushmanta: Dushmanta, king of the Puru line, a tall, broad-shouldered Vedic warrior king in his late thirties with mighty arms, warm brown weathered skin, dark brown eyes with a direct gaze, long black hair tied back with a gold cord, clean-shaven jaw and strong brow; on the forest hunt he wears a plate chest guard of hammered copper over a cream cotton dhoti, copper arm-guards, a bow in hand and a quiver of arrows on his back, with no sword in the hermitage scenes and bare feet inside the hermitage; in court he wears unadorned deep-red cotton with simple gold thread borders and a plain copper circlet, no jewelled crown and no ring on any finger; his face is open and struck with wonder in the forest, deliberately closed and unreadable in the court denial, and fully open at the final recognition; strictly Vedic era, about 1000 BCE: no stirrups, no saddle-horns, no machined metal.
 
-@shakuntala: Shakuntala, daughter of the apsara Menaka and the sage Viswamitra, raised in the hermitage of Kanwa beside the river Malini. A young woman, mid-twenties, with an apsara's grace and a hermitage-girl's calm. Slim build, skin the warm brown of someone who has lived in the forest all her life, dark wavy hair worn loosely with fresh forest flowers woven in. Bark-cloth outer robe over plain cream cotton, bound with a simple vine cord at the waist. No silk, no jewellery beyond small copper earrings and a river-stone bracelet — only what a hermitage gives. Bare feet. Her posture is relaxed in her own space, tall and direct when addressing the king. Her face shows composure first, then hurt, then righteous authority — it must never tip into either submissiveness or melodrama.
+Vedic India. Scene 07: Dushmanta's city gate, then a waterless forest of vilwa, arka and khadira trees with loose stone below cliffs. Scenes 08-09: a forest in full bloom on the sacred river Malini, Kanwa's asylum of thatched kusa huts with fire-chambers, Brahmanas chanting, deer, a carpet of fallen flowers. Wood, thatch, clay and copper only: no carved stone temples, no paper, no stirrups or horned saddles.
 
-Dense Vedic forest. Scene 07: open forest road churned by chariot wheels, dust, herds fleeing. Scene 08: river Malini bank, shallow clear water over white stones, ancient trees, a low thatched hermitage gate. Scene 09: sunlit hermitage interior, sacred fire altar, tall trees with flowers and fruit, deer, calm river sound.
-
-Close-up of @dushmanta's face: surprised admiration, not lust. His hand tightens slightly on his quiver strap. Warm dappled forest light on his face.
+Medium: @dushmanta faces camera at the edge of the flowering forest; behind him, soft and out of focus, flags, horses and elephants halted on the plain. He lifts the copper circlet from his head; an attendant at frame edge takes his bow and quiver. Screen direction: the king enters the hermitage moving LEFT to RIGHT.
 
 No text, no extra characters, 16:9.
 ```
 
-## H08 (6 s)
+## H08 (7 s)
 
 ```
 Classical academic oil painting of an Indian epic battle, richly detailed realist canvas, realistic anatomy and faces, visible oil brushwork and canvas weave, warm gold sunlight from a low sun, luminous sky of cream, peach and soft blue, pale gold battlefield dust in soft layers, deeply carved gold armour and chariots with black enamel inlay, saturated silk cloth, warm brown soft-edged shadows, cinematic wide lens, 2.39:1 framing inside 16:9. Original characters. No text, no logos, no watermarks, no captions. No flat cartoon, no cel shading, no vector look, no plastic 3D look, no real actor likeness.
 
-@dushmanta: Dushmanta, king of the Puru line. A tall, broad-shouldered Vedic warrior king in his late thirties, long black hair tied back with a gold cord, clean-shaven jaw, strong brow. Wears a warrior's armour in the forest: plate chest guard of hammered copper over a cream cotton dhoti, copper arm-guards, a quiver of arrows on his back, no sword in the hermitage scenes. In court scenes: unadorned deep-red cotton with simple gold thread borders, no jewelled crown — a plain copper circlet. His face in the forest is open and struck by wonder; in the court denial scene it is deliberately closed and unreadable; in the final recognition it opens fully. Strictly Vedic era 1000 BCE: no stirrups, no saddle-horns, no machined metal.
+@dushmanta: Dushmanta, king of the Puru line, a tall, broad-shouldered Vedic warrior king in his late thirties with mighty arms, warm brown weathered skin, dark brown eyes with a direct gaze, long black hair tied back with a gold cord, clean-shaven jaw and strong brow; on the forest hunt he wears a plate chest guard of hammered copper over a cream cotton dhoti, copper arm-guards, a bow in hand and a quiver of arrows on his back, with no sword in the hermitage scenes and bare feet inside the hermitage; in court he wears unadorned deep-red cotton with simple gold thread borders and a plain copper circlet, no jewelled crown and no ring on any finger; his face is open and struck with wonder in the forest, deliberately closed and unreadable in the court denial, and fully open at the final recognition; strictly Vedic era, about 1000 BCE: no stirrups, no saddle-horns, no machined metal.
 
-@shakuntala: Shakuntala, daughter of the apsara Menaka and the sage Viswamitra, raised in the hermitage of Kanwa beside the river Malini. A young woman, mid-twenties, with an apsara's grace and a hermitage-girl's calm. Slim build, skin the warm brown of someone who has lived in the forest all her life, dark wavy hair worn loosely with fresh forest flowers woven in. Bark-cloth outer robe over plain cream cotton, bound with a simple vine cord at the waist. No silk, no jewellery beyond small copper earrings and a river-stone bracelet — only what a hermitage gives. Bare feet. Her posture is relaxed in her own space, tall and direct when addressing the king. Her face shows composure first, then hurt, then righteous authority — it must never tip into either submissiveness or melodrama.
+Vedic India. Scene 07: Dushmanta's city gate, then a waterless forest of vilwa, arka and khadira trees with loose stone below cliffs. Scenes 08-09: a forest in full bloom on the sacred river Malini, Kanwa's asylum of thatched kusa huts with fire-chambers, Brahmanas chanting, deer, a carpet of fallen flowers. Wood, thatch, clay and copper only: no carved stone temples, no paper, no stirrups or horned saddles.
 
-Dense Vedic forest. Scene 07: open forest road churned by chariot wheels, dust, herds fleeing. Scene 08: river Malini bank, shallow clear water over white stones, ancient trees, a low thatched hermitage gate. Scene 09: sunlit hermitage interior, sacred fire altar, tall trees with flowers and fruit, deer, calm river sound.
-
-Medium two-shot by the fire altar: @dushmanta kneeling on the ground as a respectful guest, @shakuntala standing with her water pot, speaking plainly and without shame.
+Wide over @dushmanta's shoulder walking into the asylum: thatched huts with fire-chambers, groups of seated Brahmanas chanting at small fire altars, one rising to offer a kusa-grass seat, palm-leaf bundles, a carpet of fallen flowers. Two plain attendants (minister and priest) a step behind him. No crowd in close: Brahmanas stay in the mid ground.
 
 No text, no extra characters, 16:9.
 ```
 
-## H09 (7 s)
+## H09 (5 s)
 
 ```
 Classical academic oil painting of an Indian epic battle, richly detailed realist canvas, realistic anatomy and faces, visible oil brushwork and canvas weave, warm gold sunlight from a low sun, luminous sky of cream, peach and soft blue, pale gold battlefield dust in soft layers, deeply carved gold armour and chariots with black enamel inlay, saturated silk cloth, warm brown soft-edged shadows, cinematic wide lens, 2.39:1 framing inside 16:9. Original characters. No text, no logos, no watermarks, no captions. No flat cartoon, no cel shading, no vector look, no plastic 3D look, no real actor likeness.
 
-Dense Vedic forest. Scene 07: open forest road churned by chariot wheels, dust, herds fleeing. Scene 08: river Malini bank, shallow clear water over white stones, ancient trees, a low thatched hermitage gate. Scene 09: sunlit hermitage interior, sacred fire altar, tall trees with flowers and fruit, deer, calm river sound.
+@dushmanta: Dushmanta, king of the Puru line, a tall, broad-shouldered Vedic warrior king in his late thirties with mighty arms, warm brown weathered skin, dark brown eyes with a direct gaze, long black hair tied back with a gold cord, clean-shaven jaw and strong brow; on the forest hunt he wears a plate chest guard of hammered copper over a cream cotton dhoti, copper arm-guards, a bow in hand and a quiver of arrows on his back, with no sword in the hermitage scenes and bare feet inside the hermitage; in court he wears unadorned deep-red cotton with simple gold thread borders and a plain copper circlet, no jewelled crown and no ring on any finger; his face is open and struck with wonder in the forest, deliberately closed and unreadable in the court denial, and fully open at the final recognition; strictly Vedic era, about 1000 BCE: no stirrups, no saddle-horns, no machined metal.
 
-Three separate painted still panels dissolving between: (1) Viswamitra seated on a Himalayan peak, body radiating gold tapas-fire against a violet sky; (2) Menaka dancing before Viswamitra in soft dawn mist, an apsara draped in white silk; (3) tiny baby on riverbank grass, Menaka's silk trailing away into air. Never a love scene — keep it chaste and stylized as a painted memory, not live action.
+Vedic India. Scene 07: Dushmanta's city gate, then a waterless forest of vilwa, arka and khadira trees with loose stone below cliffs. Scenes 08-09: a forest in full bloom on the sacred river Malini, Kanwa's asylum of thatched kusa huts with fire-chambers, Brahmanas chanting, deer, a carpet of fallen flowers. Wood, thatch, clay and copper only: no carved stone temples, no paper, no stirrups or horned saddles.
+
+Wide on Kanwa's hut: a low thatched kusa hut with an open doorway, a cold-ash fire altar in front, water pots, a deer skin seat, nobody present. @dushmanta stands at frame left facing right, hands empty, calling toward the doorway.
 
 No text, no extra characters, 16:9.
 ```
 
-## H10 (5 s)
+## H10 (6 s)
 
 ```
 Classical academic oil painting of an Indian epic battle, richly detailed realist canvas, realistic anatomy and faces, visible oil brushwork and canvas weave, warm gold sunlight from a low sun, luminous sky of cream, peach and soft blue, pale gold battlefield dust in soft layers, deeply carved gold armour and chariots with black enamel inlay, saturated silk cloth, warm brown soft-edged shadows, cinematic wide lens, 2.39:1 framing inside 16:9. Original characters. No text, no logos, no watermarks, no captions. No flat cartoon, no cel shading, no vector look, no plastic 3D look, no real actor likeness.
 
-@shakuntala: Shakuntala, daughter of the apsara Menaka and the sage Viswamitra, raised in the hermitage of Kanwa beside the river Malini. A young woman, mid-twenties, with an apsara's grace and a hermitage-girl's calm. Slim build, skin the warm brown of someone who has lived in the forest all her life, dark wavy hair worn loosely with fresh forest flowers woven in. Bark-cloth outer robe over plain cream cotton, bound with a simple vine cord at the waist. No silk, no jewellery beyond small copper earrings and a river-stone bracelet — only what a hermitage gives. Bare feet. Her posture is relaxed in her own space, tall and direct when addressing the king. Her face shows composure first, then hurt, then righteous authority — it must never tip into either submissiveness or melodrama.
+@shakuntala: Shakuntala, daughter of the apsara Menaka and the sage Viswamitra, raised in the hermitage of Kanwa beside the river Malini, a young woman in the bloom of youth, early-to-mid twenties, slim and graceful, with an apsara's grace and a hermitage girl's calm, skin the warm brown of someone who has lived in the forest all her life, large black eyes under fine arched brows, a gentle steady smile, dark wavy hair worn loose to the waist with single fresh white and yellow forest flowers tucked in, a layered bark-cloth outer robe of dull tan-grey fibre over plain cream cotton, bound with a simple vine cord at the waist, no silk and no jewellery beyond small copper earrings and a river-stone bracelet, only what a hermitage gives, bare feet; relaxed in her own space, tall and direct when she addresses the king, her face moving from composure to hurt to righteous authority without ever tipping into submissiveness or melodrama.
 
-@dushmanta: Dushmanta, king of the Puru line. A tall, broad-shouldered Vedic warrior king in his late thirties, long black hair tied back with a gold cord, clean-shaven jaw, strong brow. Wears a warrior's armour in the forest: plate chest guard of hammered copper over a cream cotton dhoti, copper arm-guards, a quiver of arrows on his back, no sword in the hermitage scenes. In court scenes: unadorned deep-red cotton with simple gold thread borders, no jewelled crown — a plain copper circlet. His face in the forest is open and struck by wonder; in the court denial scene it is deliberately closed and unreadable; in the final recognition it opens fully. Strictly Vedic era 1000 BCE: no stirrups, no saddle-horns, no machined metal.
+@dushmanta: Dushmanta, king of the Puru line, a tall, broad-shouldered Vedic warrior king in his late thirties with mighty arms, warm brown weathered skin, dark brown eyes with a direct gaze, long black hair tied back with a gold cord, clean-shaven jaw and strong brow; on the forest hunt he wears a plate chest guard of hammered copper over a cream cotton dhoti, copper arm-guards, a bow in hand and a quiver of arrows on his back, with no sword in the hermitage scenes and bare feet inside the hermitage; in court he wears unadorned deep-red cotton with simple gold thread borders and a plain copper circlet, no jewelled crown and no ring on any finger; his face is open and struck with wonder in the forest, deliberately closed and unreadable in the court denial, and fully open at the final recognition; strictly Vedic era, about 1000 BCE: no stirrups, no saddle-horns, no machined metal.
 
-Dense Vedic forest. Scene 07: open forest road churned by chariot wheels, dust, herds fleeing. Scene 08: river Malini bank, shallow clear water over white stones, ancient trees, a low thatched hermitage gate. Scene 09: sunlit hermitage interior, sacred fire altar, tall trees with flowers and fruit, deer, calm river sound.
+Vedic India. Scene 07: Dushmanta's city gate, then a waterless forest of vilwa, arka and khadira trees with loose stone below cliffs. Scenes 08-09: a forest in full bloom on the sacred river Malini, Kanwa's asylum of thatched kusa huts with fire-chambers, Brahmanas chanting, deer, a carpet of fallen flowers. Wood, thatch, clay and copper only: no carved stone temples, no paper, no stirrups or horned saddles.
 
-Medium close-up of @shakuntala's face in warm afternoon forest light: direct gaze, composure, no apology in her expression. Her bark-cloth robe and flower-decorated hair in sharp focus against soft green.
+Medium on the hut doorway: @shakuntala steps out of the dark doorway into dappled gold light, bark-cloth over cream cotton, flowers in her hair, a clay water pot on her hip. Foreground left, out of focus, @dushmanta's shoulder. She sets down a grass mat and the water pot with joined palms. Screen direction: @dushmanta LEFT facing right, @shakuntala RIGHT facing left.
+
+No text, no extra characters, 16:9.
+```
+
+## H11 (9 s)
+
+```
+Classical academic oil painting of an Indian epic battle, richly detailed realist canvas, realistic anatomy and faces, visible oil brushwork and canvas weave, warm gold sunlight from a low sun, luminous sky of cream, peach and soft blue, pale gold battlefield dust in soft layers, deeply carved gold armour and chariots with black enamel inlay, saturated silk cloth, warm brown soft-edged shadows, cinematic wide lens, 2.39:1 framing inside 16:9. Original characters. No text, no logos, no watermarks, no captions. No flat cartoon, no cel shading, no vector look, no plastic 3D look, no real actor likeness.
+
+@dushmanta: Dushmanta, king of the Puru line, a tall, broad-shouldered Vedic warrior king in his late thirties with mighty arms, warm brown weathered skin, dark brown eyes with a direct gaze, long black hair tied back with a gold cord, clean-shaven jaw and strong brow; on the forest hunt he wears a plate chest guard of hammered copper over a cream cotton dhoti, copper arm-guards, a bow in hand and a quiver of arrows on his back, with no sword in the hermitage scenes and bare feet inside the hermitage; in court he wears unadorned deep-red cotton with simple gold thread borders and a plain copper circlet, no jewelled crown and no ring on any finger; his face is open and struck with wonder in the forest, deliberately closed and unreadable in the court denial, and fully open at the final recognition; strictly Vedic era, about 1000 BCE: no stirrups, no saddle-horns, no machined metal.
+
+@shakuntala: Shakuntala, daughter of the apsara Menaka and the sage Viswamitra, raised in the hermitage of Kanwa beside the river Malini, a young woman in the bloom of youth, early-to-mid twenties, slim and graceful, with an apsara's grace and a hermitage girl's calm, skin the warm brown of someone who has lived in the forest all her life, large black eyes under fine arched brows, a gentle steady smile, dark wavy hair worn loose to the waist with single fresh white and yellow forest flowers tucked in, a layered bark-cloth outer robe of dull tan-grey fibre over plain cream cotton, bound with a simple vine cord at the waist, no silk and no jewellery beyond small copper earrings and a river-stone bracelet, only what a hermitage gives, bare feet; relaxed in her own space, tall and direct when she addresses the king, her face moving from composure to hurt to righteous authority without ever tipping into submissiveness or melodrama.
+
+Vedic India. Scene 07: Dushmanta's city gate, then a waterless forest of vilwa, arka and khadira trees with loose stone below cliffs. Scenes 08-09: a forest in full bloom on the sacred river Malini, Kanwa's asylum of thatched kusa huts with fire-chambers, Brahmanas chanting, deer, a carpet of fallen flowers. Wood, thatch, clay and copper only: no carved stone temples, no paper, no stirrups or horned saddles.
+
+Profile two-shot by the hut: @dushmanta LEFT, seated on the grass mat she gave him, facing right; @shakuntala RIGHT, standing, facing left, gesturing toward the forest path. Gold key from frame right, blue fill.
+
+No text, no extra characters, 16:9.
+```
+
+## H12 (5 s)
+
+```
+Classical academic oil painting of an Indian epic battle, richly detailed realist canvas, realistic anatomy and faces, visible oil brushwork and canvas weave, warm gold sunlight from a low sun, luminous sky of cream, peach and soft blue, pale gold battlefield dust in soft layers, deeply carved gold armour and chariots with black enamel inlay, saturated silk cloth, warm brown soft-edged shadows, cinematic wide lens, 2.39:1 framing inside 16:9. Original characters. No text, no logos, no watermarks, no captions. No flat cartoon, no cel shading, no vector look, no plastic 3D look, no real actor likeness.
+
+@dushmanta: Dushmanta, king of the Puru line, a tall, broad-shouldered Vedic warrior king in his late thirties with mighty arms, warm brown weathered skin, dark brown eyes with a direct gaze, long black hair tied back with a gold cord, clean-shaven jaw and strong brow; on the forest hunt he wears a plate chest guard of hammered copper over a cream cotton dhoti, copper arm-guards, a bow in hand and a quiver of arrows on his back, with no sword in the hermitage scenes and bare feet inside the hermitage; in court he wears unadorned deep-red cotton with simple gold thread borders and a plain copper circlet, no jewelled crown and no ring on any finger; his face is open and struck with wonder in the forest, deliberately closed and unreadable in the court denial, and fully open at the final recognition; strictly Vedic era, about 1000 BCE: no stirrups, no saddle-horns, no machined metal.
+
+Vedic India. Scene 07: Dushmanta's city gate, then a waterless forest of vilwa, arka and khadira trees with loose stone below cliffs. Scenes 08-09: a forest in full bloom on the sacred river Malini, Kanwa's asylum of thatched kusa huts with fire-chambers, Brahmanas chanting, deer, a carpet of fallen flowers. Wood, thatch, clay and copper only: no carved stone temples, no paper, no stirrups or horned saddles.
+
+Close-up of @dushmanta in dappled forest light, bare-headed now, face open with wonder, not lust. Soft green and gold background.
+
+No text, no extra characters, 16:9.
+```
+
+## H13 (9 s)
+
+```
+Classical academic oil painting of an Indian epic battle, richly detailed realist canvas, realistic anatomy and faces, visible oil brushwork and canvas weave, warm gold sunlight from a low sun, luminous sky of cream, peach and soft blue, pale gold battlefield dust in soft layers, deeply carved gold armour and chariots with black enamel inlay, saturated silk cloth, warm brown soft-edged shadows, cinematic wide lens, 2.39:1 framing inside 16:9. Original characters. No text, no logos, no watermarks, no captions. No flat cartoon, no cel shading, no vector look, no plastic 3D look, no real actor likeness.
+
+@shakuntala: Shakuntala, daughter of the apsara Menaka and the sage Viswamitra, raised in the hermitage of Kanwa beside the river Malini, a young woman in the bloom of youth, early-to-mid twenties, slim and graceful, with an apsara's grace and a hermitage girl's calm, skin the warm brown of someone who has lived in the forest all her life, large black eyes under fine arched brows, a gentle steady smile, dark wavy hair worn loose to the waist with single fresh white and yellow forest flowers tucked in, a layered bark-cloth outer robe of dull tan-grey fibre over plain cream cotton, bound with a simple vine cord at the waist, no silk and no jewellery beyond small copper earrings and a river-stone bracelet, only what a hermitage gives, bare feet; relaxed in her own space, tall and direct when she addresses the king, her face moving from composure to hurt to righteous authority without ever tipping into submissiveness or melodrama.
+
+@dushmanta: Dushmanta, king of the Puru line, a tall, broad-shouldered Vedic warrior king in his late thirties with mighty arms, warm brown weathered skin, dark brown eyes with a direct gaze, long black hair tied back with a gold cord, clean-shaven jaw and strong brow; on the forest hunt he wears a plate chest guard of hammered copper over a cream cotton dhoti, copper arm-guards, a bow in hand and a quiver of arrows on his back, with no sword in the hermitage scenes and bare feet inside the hermitage; in court he wears unadorned deep-red cotton with simple gold thread borders and a plain copper circlet, no jewelled crown and no ring on any finger; his face is open and struck with wonder in the forest, deliberately closed and unreadable in the court denial, and fully open at the final recognition; strictly Vedic era, about 1000 BCE: no stirrups, no saddle-horns, no machined metal.
+
+Vedic India. Scene 07: Dushmanta's city gate, then a waterless forest of vilwa, arka and khadira trees with loose stone below cliffs. Scenes 08-09: a forest in full bloom on the sacred river Malini, Kanwa's asylum of thatched kusa huts with fire-chambers, Brahmanas chanting, deer, a carpet of fallen flowers. Wood, thatch, clay and copper only: no carved stone temples, no paper, no stirrups or horned saddles.
+
+Two-shot: @dushmanta LEFT, seated, brow lifting in doubt; @shakuntala RIGHT, sitting down on a low wooden stool opposite him, unhurried, ready to tell a story. The hut and the cold altar behind; the light warming toward afternoon.
 
 No text, no extra characters, 16:9.
 ```

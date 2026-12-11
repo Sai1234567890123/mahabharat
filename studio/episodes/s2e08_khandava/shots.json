@@ -1,0 +1,4339 @@
+{
+ "episode": "s2e08_khandava",
+ "season": 2,
+ "ep": 8,
+ "title": "Khandava",
+ "runtime_s": 1200,
+ "aspect": "16:9 with 9:16 safe centre band",
+ "source": "Ganguli, Adi Parva (mahabharat-research/source/B01-adi.txt) lines 22536-25089 (B01C209-B01C236)",
+ "location": "Vedic-era north India: Hastinapura, the new city of Indraprastha on the Yamuna, the Ganga at the hills, Dwaraka and Raivataka on the western sea, and the Khandava forest. Brick, timber, plaster and white lime walls, palm and kusa thatch, no carved stone temples or idols, no paper, no stirrups.",
+ "scenes": [
+  {
+   "id": "sc01",
+   "title": "Half a Kingdom",
+   "dur_s": 65,
+   "lines": "22536-22559",
+   "verdict": "canon",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "world_code": "HST",
+   "location": "Hastinapura, the white palace and its throne hall",
+   "screen_direction": "Pandavas LEFT facing right; Dhritarashtra and Bhishma RIGHT on raised seats facing left"
+  },
+  {
+   "id": "sc02",
+   "title": "A City in the Waste",
+   "dur_s": 85,
+   "lines": "22556-22624",
+   "verdict": "canon",
+   "matched_ue5_world": "/Game/Cities/Indraprastha/L_Indraprastha",
+   "world_code": "IND",
+   "location": "Khandavaprastha on the Yamuna: unreclaimed waste that becomes Indraprastha",
+   "screen_direction": "No confrontation. Building moves LEFT to RIGHT (walls rise from the left)"
+  },
+  {
+   "id": "sc03",
+   "title": "Narada's Rule",
+   "dur_s": 80,
+   "lines": "22647-22690, 23008-23027",
+   "verdict": "canon + dramatised",
+   "matched_ue5_world": "/Game/Cities/Indraprastha/L_Indraprastha",
+   "world_code": "IND",
+   "location": "Indraprastha assembly hall, morning",
+   "screen_direction": "Narada RIGHT on the guest seat facing left; the five brothers LEFT facing right"
+  },
+  {
+   "id": "sc04",
+   "title": "The Brahmana's Cattle",
+   "dur_s": 80,
+   "lines": "23051-23095",
+   "verdict": "canon + dramatised",
+   "matched_ue5_world": "/Game/Cities/Indraprastha/L_Indraprastha",
+   "world_code": "IND",
+   "location": "Indraprastha palace gate and the closed weapons chamber; open fields outside the city",
+   "screen_direction": "Arjuna LEFT facing right; the weeping Brahmana RIGHT facing left; in the chase Arjuna moves LEFT to RIGHT, robbers flee RIGHT"
+  },
+  {
+   "id": "sc05",
+   "title": "Truth Is My Weapon",
+   "dur_s": 65,
+   "lines": "23095-23149",
+   "verdict": "canon",
+   "matched_ue5_world": "/Game/Cities/Indraprastha/L_Indraprastha",
+   "world_code": "IND",
+   "location": "Indraprastha assembly hall, then the city gate at dawn",
+   "screen_direction": "Arjuna LEFT facing right; Yudhishthira RIGHT facing left; Arjuna exits the gate LEFT to RIGHT"
+  },
+  {
+   "id": "sc06",
+   "title": "The Wandering Years",
+   "dur_s": 90,
+   "lines": "23147-23457",
+   "verdict": "canon + dramatised",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "world_code": "GNG",
+   "location": "Where the Ganga enters the plains; the Naga palace of Kauravya below; Manipura; the southern sea",
+   "screen_direction": "Ulupi RIGHT facing left, Arjuna LEFT facing right; at Manipura Chitravahana RIGHT, Arjuna LEFT"
+  },
+  {
+   "id": "sc07",
+   "title": "Raivataka",
+   "dur_s": 75,
+   "lines": "23459-23574",
+   "verdict": "canon",
+   "matched_ue5_world": "/Game/Cities/Dwaraka/L_Dwaraka",
+   "world_code": "DWK",
+   "location": "Prabhasa on the western shore and the Raivataka hill festival near Dwaraka",
+   "screen_direction": "Arjuna and Krishna LEFT facing right; Bhadra and her maids RIGHT, far"
+  },
+  {
+   "id": "sc08",
+   "title": "The Golden Car",
+   "dur_s": 85,
+   "lines": "23586-23691",
+   "verdict": "canon",
+   "matched_ue5_world": "/Game/Cities/Dwaraka/L_Dwaraka",
+   "world_code": "DWK",
+   "location": "Raivataka hill road, then the Yadava assembly (Sudharma) in Dwaraka",
+   "screen_direction": "Arjuna's car drives LEFT to RIGHT (toward Indraprastha); in the assembly Balarama RIGHT facing left, Krishna LEFT facing right"
+  },
+  {
+   "id": "sc09",
+   "title": "The Cowherd's Dress",
+   "dur_s": 65,
+   "lines": "23693-23839",
+   "verdict": "canon",
+   "matched_ue5_world": "/Game/Cities/Indraprastha/L_Indraprastha",
+   "world_code": "IND",
+   "location": "Indraprastha inner apartments",
+   "screen_direction": "Draupadi RIGHT facing left; Arjuna and Subhadra enter from LEFT"
+  },
+  {
+   "id": "sc10",
+   "title": "The Golden Brahmana",
+   "dur_s": 75,
+   "lines": "23863-23988",
+   "verdict": "canon + dramatised",
+   "matched_ue5_world": "/Game/Unbuilt/L_Khandava",
+   "world_code": "KHD",
+   "location": "Pleasure grove on the Yamuna bank, the Khandava forest dark across the water",
+   "screen_direction": "Krishna and Arjuna LEFT facing right; the Brahmana (Agni) approaches from RIGHT"
+  },
+  {
+   "id": "sc11",
+   "title": "Seven Times Quenched",
+   "dur_s": 70,
+   "lines": "24001-24190",
+   "verdict": "dramatised",
+   "matched_ue5_world": "/Game/Unbuilt/L_Khandava",
+   "world_code": "KHD",
+   "location": "Painted-card flashback (Swetaki, Brahma's seat), then the Yamuna grove",
+   "screen_direction": "Agni RIGHT facing left; Krishna and Arjuna LEFT facing right (kept from sc10)"
+  },
+  {
+   "id": "sc12",
+   "title": "Gandiva",
+   "dur_s": 90,
+   "lines": "24202-24273",
+   "verdict": "canon",
+   "matched_ue5_world": "/Game/Unbuilt/L_Khandava",
+   "world_code": "KHD",
+   "location": "The Yamuna bank at the edge of Khandava, late afternoon",
+   "screen_direction": "Varuna rises RIGHT from the water facing left; Agni RIGHT behind him; Arjuna and Krishna LEFT facing right"
+  },
+  {
+   "id": "sc13",
+   "title": "The Forest Burns",
+   "dur_s": 85,
+   "lines": "24277-24346",
+   "verdict": "dramatised",
+   "matched_ue5_world": "/Game/Unbuilt/L_Khandava",
+   "world_code": "KHD",
+   "location": "Khandava forest ringed by Agni's seven flames",
+   "screen_direction": "Arjuna's car LEFT facing right toward the forest. Krishna's car holds the far side and is seen together with Arjuna's only in the top-down wide; in every other shot Krishna is LEFT facing right"
+  },
+  {
+   "id": "sc14",
+   "title": "Indra's Rain",
+   "dur_s": 100,
+   "lines": "24358-24464",
+   "verdict": "dramatised",
+   "matched_ue5_world": "/Game/Unbuilt/L_Khandava",
+   "world_code": "KHD",
+   "location": "Above and around the burning Khandava under Indra's storm",
+   "screen_direction": "Arjuna LOW LEFT facing right and up; Indra HIGH RIGHT on the white elephant facing left and down. Never cross"
+  },
+  {
+   "id": "sc15",
+   "title": "Nara and Narayana",
+   "dur_s": 90,
+   "lines": "24476-24578, 25059-25089",
+   "verdict": "canon + dramatised",
+   "matched_ue5_world": "/Game/Unbuilt/L_Khandava",
+   "world_code": "KHD",
+   "location": "Khandava in its last fire, then ash, then a river bank at dusk",
+   "screen_direction": "Arjuna and Krishna LEFT facing right; Indra HIGH RIGHT; Maya runs in from RIGHT toward Arjuna"
+  }
+ ],
+ "shots": [
+  {
+   "id": "E08-01-01",
+   "scene": "sc01",
+   "dur": 12,
+   "chars": [],
+   "beat": "hook",
+   "shot_type": "establishing_wide",
+   "panel": "hastinapura_morning",
+   "camera": "Extreme wide, 24mm, slow push-in over the city wall",
+   "lens_mm": 24,
+   "camera_move": "slow push-in",
+   "action": "Morning over Hastinapura; the white palace stands above the river, banners lifting.",
+   "frame": "Extreme wide of Hastinapura at early morning: white palace terraces above the Ganga, low warm sun from the left, pale gold haze, flags on the gate towers. No figures larger than 3 percent of frame.",
+   "motion": [
+    "0-12s: slow push-in toward the palace gate; smoke of morning fires drifts right; birds cross."
+   ],
+   "sound": "City morning: distant bell, river, birds.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Establishing city wide. Driven by our L_Hastinapur layout render (depth + first frame); palace, gate and banners stay 3D in the final comp, AI only adds haze, birds and water motion.",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "assets": {
+    "built": [
+     "HST-throne_hall",
+     "HST-palace",
+     "HST-lamp_pillar"
+    ],
+    "megascans": [
+     "MS-1817b29a",
+     "MS-ef9d1118"
+    ],
+    "freesound": [
+     "FS-206004",
+     "FS-422581",
+     "FS-744046"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "22536-22541",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E08-01-02",
+   "scene": "sc01",
+   "dur": 14,
+   "chars": [
+    "@yudhishthira",
+    "@bhima",
+    "@arjuna",
+    "@nakula",
+    "@sahadeva",
+    "@dhritarashtra",
+    "@bhishma"
+   ],
+   "beat": "setup",
+   "shot_type": "medium",
+   "panel": "feet_of_the_king",
+   "camera": "Medium wide, 35mm, locked off at throne height",
+   "lens_mm": 35,
+   "camera_move": "locked off",
+   "action": "The five brothers bow and touch the feet of blind Dhritarashtra and of Bhishma.",
+   "frame": "Throne hall of white stone, lamp pillars. RIGHT: Dhritarashtra seated, eyes unfocused, Bhishma standing beside him in white. LEFT: the five Pandavas in a line, Yudhishthira bending first.",
+   "motion": [
+    "0-6s: Yudhishthira kneels and touches the king's feet.",
+    "6-14s: the others follow in order of age; Bhishma lays a hand on Arjuna's head."
+   ],
+   "sound": "Hall room tone, cloth rustle, a single soft drum tap.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "assets": {
+    "built": [
+     "HST-throne_hall",
+     "HST-palace",
+     "HST-lamp_pillar"
+    ],
+    "megascans": [
+     "MS-1817b29a",
+     "MS-ef9d1118"
+    ],
+    "mixamo": [
+     "MX-Praying_fbx_Praying",
+     "MX-Kneeling_Down_fbx_Kneeling_Down"
+    ],
+    "freesound": [
+     "FS-206004"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "22536-22541",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E08-01-03",
+   "scene": "sc01",
+   "dur": 16,
+   "chars": [
+    "@dhritarashtra",
+    "@yudhishthira"
+   ],
+   "beat": "setup",
+   "shot_type": "over_shoulder",
+   "panel": "half_the_kingdom",
+   "camera": "Over Yudhishthira's shoulder onto Dhritarashtra, 50mm, slow push",
+   "lens_mm": 50,
+   "camera_move": "slow push-in",
+   "action": "Dhritarashtra tells them to go to Khandavaprastha with half the kingdom.",
+   "frame": "Over the shoulder of Yudhishthira (LEFT, soft) onto Dhritarashtra (RIGHT, sharp), lamp light warm on his face, his hands on the arms of the throne.",
+   "motion": [
+    "0-8s: he speaks, head turned a little past Yudhishthira.",
+    "8-16s: slow push to his face on 'half of the kingdom'."
+   ],
+   "sound": "Low drone enters under the line.",
+   "dialogue": [
+    {
+     "who": "@dhritarashtra",
+     "line": "Repair ye to Khandavaprastha, so that no difference may arise again.",
+     "lang": "hi",
+     "lines": "22548-22549"
+    },
+    {
+     "who": "@dhritarashtra",
+     "line": "Reside ye at Khandavaprastha, taking half of the kingdom.",
+     "lang": "hi",
+     "lines": "22551-22552"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "assets": {
+    "built": [
+     "HST-throne_hall",
+     "HST-palace",
+     "HST-lamp_pillar"
+    ],
+    "megascans": [
+     "MS-1817b29a",
+     "MS-ef9d1118"
+    ],
+    "mixamo": [
+     "MX-Talking_fbx_Talking"
+    ],
+    "freesound": [
+     "FS-266414"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "22545-22552",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E08-01-04",
+   "scene": "sc01",
+   "dur": 11,
+   "chars": [
+    "@yudhishthira"
+   ],
+   "beat": "reaction",
+   "shot_type": "hero_closeup",
+   "panel": "yudhishthira_accepts",
+   "camera": "Close-up, 85mm, locked off",
+   "lens_mm": 85,
+   "camera_move": "locked off",
+   "action": "Yudhishthira accepts without protest and bows his head.",
+   "frame": "Close-up of Yudhishthira, calm, eyes lowered, soft key from the hall's lamps, Bhima's shoulder out of focus behind him.",
+   "motion": [
+    "0-6s: a breath; he looks up once.",
+    "6-11s: he bows his head in assent."
+   ],
+   "sound": "Drone holds; one breath.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "assets": {
+    "built": [
+     "HST-throne_hall",
+     "HST-palace",
+     "HST-lamp_pillar"
+    ],
+    "megascans": [
+     "MS-1817b29a",
+     "MS-ef9d1118"
+    ],
+    "freesound": [
+     "FS-266414"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "22556-22558",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E08-01-05",
+   "scene": "sc01",
+   "dur": 12,
+   "chars": [
+    "@yudhishthira",
+    "@bhima",
+    "@arjuna",
+    "@nakula",
+    "@sahadeva",
+    "@krishna",
+    "@kunti",
+    "@draupadi"
+   ],
+   "beat": "transition",
+   "shot_type": "wide_action",
+   "panel": "leaving_hastinapura",
+   "camera": "Wide, 35mm, crane down as the chariots pass",
+   "lens_mm": 35,
+   "camera_move": "crane down",
+   "action": "The Pandavas, with Kunti, Draupadi and Krishna at their head, ride out of Hastinapura's gate.",
+   "frame": "Wide from outside the city gate: a short line of chariots and two covered carts leaving the arch, Krishna's car first, dust in gold light. Movement LEFT to RIGHT.",
+   "motion": [
+    "0-6s: crane down as the first car clears the gate.",
+    "6-12s: the line rolls past camera to the right; dust settles."
+   ],
+   "sound": "Wheels on packed earth, hooves, bells on the harness.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "assets": {
+    "built": [
+     "HST-throne_hall",
+     "HST-palace",
+     "HST-lamp_pillar",
+     "SM_krk_arjuna_chariot",
+     "SM_krk_ape_banner",
+     "SM_krk_horse_white",
+     "SM_krk_great_bow"
+    ],
+    "megascans": [
+     "MS-1817b29a",
+     "MS-ef9d1118"
+    ],
+    "planned": [
+     "PLAN-020",
+     "PLAN-024"
+    ],
+    "freesound": [
+     "FS-480042",
+     "FS-479701"
+    ],
+    "india_pack": [
+     "ratha"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "22556-22560",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E08-02-01",
+   "scene": "sc02",
+   "dur": 15,
+   "chars": [],
+   "beat": "setup",
+   "shot_type": "establishing_wide",
+   "panel": "khandavaprastha_waste",
+   "camera": "Extreme wide, 24mm, slow lateral drift",
+   "lens_mm": 24,
+   "camera_move": "lateral drift right",
+   "action": "Khandavaprastha as it was: open scrub and dry earth on the Yamuna, the Khandava forest a dark line beyond.",
+   "frame": "Extreme wide: flat cracked earth and thorn scrub on the Yamuna bank under a hot white sky; far right, the green-black wall of the Khandava forest. A few small chariots halted in the middle distance.",
+   "motion": [
+    "0-15s: drift right; heat shimmer; dust devil crosses the scrub."
+   ],
+   "sound": "Dry wind, insects, river far off.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Land wide of the empty site. Driven by a pre-city terrain variant of our L_Indraprastha render (first frame + depth); the halted chariots stay 3D on top.",
+   "matched_ue5_world": "/Game/Cities/Indraprastha/L_Indraprastha",
+   "assets": {
+    "built": [
+     "CITY-Indraprastha",
+     "HST-gate_arch",
+     "HST-wall_section"
+    ],
+    "planned": [
+     "PLAN-048"
+    ],
+    "freesound": [
+     "FS-742617",
+     "FS-422581"
+    ],
+    "megascans": [
+     "MS-24ce4dc5",
+     "MS-4da7a4fb"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "22556-22559",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E08-02-02",
+   "scene": "sc02",
+   "dur": 18,
+   "chars": [
+    "@vyasa",
+    "@yudhishthira",
+    "@krishna",
+    "@arjuna",
+    "@bhima"
+   ],
+   "beat": "setup",
+   "shot_type": "medium",
+   "panel": "measuring_the_land",
+   "camera": "Medium, 35mm, low dolly along the measuring cord",
+   "lens_mm": 35,
+   "camera_move": "dolly right",
+   "action": "Guided by Vyasa, the brothers and Krishna perform the rites and measure out the city with a cord and pegs.",
+   "frame": "Medium: Vyasa kneels by a small fire pit on bare earth, a taut cord running right; Yudhishthira holds the peg; Krishna and Arjuna stand behind; Bhima drives a peg with a wooden mallet.",
+   "motion": [
+    "0-8s: Vyasa pours ghee into the fire; smoke rises straight.",
+    "8-18s: dolly along the cord as Bhima drives the peg."
+   ],
+   "sound": "Fire crackle, a chanted syllable, mallet on wood.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Cities/Indraprastha/L_Indraprastha",
+   "assets": {
+    "built": [
+     "CITY-Indraprastha",
+     "HST-gate_arch",
+     "HST-wall_section"
+    ],
+    "planned": [
+     "PLAN-048"
+    ],
+    "mixamo": [
+     "MX-Praying_fbx_Praying",
+     "MX-Kneeling_Down_fbx_Kneeling_Down"
+    ],
+    "freesound": [
+     "FS-626261",
+     "FS-554133"
+    ],
+    "india_pack": [
+     "havan_kund"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "22560-22563",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E08-02-03",
+   "scene": "sc02",
+   "dur": 18,
+   "chars": [],
+   "beat": "action",
+   "shot_type": "establishing_wide",
+   "panel": "walls_rise",
+   "camera": "Extreme wide, 21mm, locked off (time-lapse)",
+   "lens_mm": 21,
+   "camera_move": "locked off",
+   "action": "The city rises: a trench wide as the sea, walls white as moonlight, gates like clouds with panels like Garuda's spread wings.",
+   "frame": "Extreme wide from a high bank: a broad moat ring fills with water, white walls climb in stages, gate towers with two winged panels each, palace roofs appear behind like massed cloud.",
+   "motion": [
+    "0-6s: moat fills.",
+    "6-12s: walls rise left to right.",
+    "12-18s: gates and the palace roofs complete; light turns golden."
+   ],
+   "sound": "Hammers and chisels under a rising drone; no voices.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Establishing time-lapse. Each stage is a render of the CITY-Indraprastha set built up in Blender (walls, moat, gates as separate layers); AI only blends between our stage renders. Gates and palace stay 3D.",
+   "matched_ue5_world": "/Game/Cities/Indraprastha/L_Indraprastha",
+   "assets": {
+    "built": [
+     "CITY-Indraprastha",
+     "HST-gate_arch",
+     "HST-wall_section",
+     "HST-bastion_tower"
+    ],
+    "planned": [
+     "PLAN-048"
+    ],
+    "freesound": [
+     "FS-662889",
+     "FS-554133",
+     "FS-474015"
+    ],
+    "india_pack": [
+     "torana",
+     "sandstone_pillar"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "22564-22586",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E08-02-04",
+   "scene": "sc02",
+   "dur": 16,
+   "chars": [],
+   "beat": "setup",
+   "shot_type": "crowd",
+   "panel": "people_arrive",
+   "camera": "Wide, 35mm, slow push through the gate",
+   "lens_mm": 35,
+   "camera_move": "slow push-in",
+   "action": "Brahmanas, merchants and craftsmen stream into the new city; gardens of mango, ashoka and champaka fill with peacocks.",
+   "frame": "Wide through the main gate: crowds of Brahmanas with staffs, merchants with laden carts and oxen, craftsmen with tools; beyond, garden rows and a lotus tank with swans. Figures are small, no faces close.",
+   "motion": [
+    "0-8s: push in through the arch with the crowd.",
+    "8-16s: the garden opens; a peacock calls and spreads."
+   ],
+   "sound": "Market murmur, cart wheels, peacock call, water.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Crowd wide. Driven by our crowd-sim render (PLAN-025 bodies) in L_Indraprastha; the gate and cart hero props stay 3D in the comp.",
+   "matched_ue5_world": "/Game/Cities/Indraprastha/L_Indraprastha",
+   "assets": {
+    "built": [
+     "CITY-Indraprastha",
+     "HST-gate_arch",
+     "HST-wall_section",
+     "HST-market_stall"
+    ],
+    "planned": [
+     "PLAN-048",
+     "PLAN-025"
+    ],
+    "freesound": [
+     "FS-703642",
+     "FS-480042"
+    ],
+    "sketchfab": [
+     "SK-450090ede2"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "22590-22614",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E08-02-05",
+   "scene": "sc02",
+   "dur": 18,
+   "chars": [
+    "@krishna",
+    "@balarama",
+    "@yudhishthira",
+    "@arjuna"
+   ],
+   "beat": "resolution",
+   "shot_type": "two_shot",
+   "panel": "krishna_departs",
+   "camera": "Medium two-shot, 50mm, slow arc",
+   "lens_mm": 50,
+   "camera_move": "slow arc left",
+   "action": "Krishna takes leave and goes back to Dwaravati with Balarama; Arjuna watches him go.",
+   "frame": "At the new gate at dusk: Krishna (LEFT, lavender-blue skin, crimson and gold dhoti) clasps Yudhishthira's hands; Balarama, tall and fair in blue, waits by the car; Arjuna a step behind.",
+   "motion": [
+    "0-10s: Krishna and Yudhishthira clasp hands; slow arc.",
+    "10-18s: Krishna turns to Arjuna, a short embrace, and walks to the car."
+   ],
+   "sound": "Evening birds, horses stamping, a soft flute phrase.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Cities/Indraprastha/L_Indraprastha",
+   "assets": {
+    "built": [
+     "CITY-Indraprastha",
+     "HST-gate_arch",
+     "HST-wall_section"
+    ],
+    "planned": [
+     "PLAN-048"
+    ],
+    "freesound": [
+     "FS-711031",
+     "FS-479701"
+    ],
+    "india_pack": [
+     "ratha"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "22622-22624",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E08-03-01",
+   "scene": "sc03",
+   "dur": 14,
+   "chars": [
+    "@narada",
+    "@yudhishthira",
+    "@bhima",
+    "@arjuna",
+    "@nakula",
+    "@sahadeva"
+   ],
+   "beat": "hook",
+   "shot_type": "sacred",
+   "panel": "narada_arrives",
+   "camera": "Wide symmetrical, 28mm, locked off",
+   "lens_mm": 28,
+   "camera_move": "locked off",
+   "action": "The sage Narada arrives in the hall; Yudhishthira gives him his own seat and offers arghya with his own hands.",
+   "frame": "Locked symmetrical frame of the Indraprastha hall: Narada in the centre doorway in a soft white glow, veena on his shoulder; the five brothers rising from their seats on the LEFT.",
+   "motion": [
+    "0-6s: light swells in the doorway; Narada steps in.",
+    "6-14s: Yudhishthira leads him to his own seat and pours water over his feet."
+   ],
+   "sound": "Single veena note, then hall room tone.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Cities/Indraprastha/L_Indraprastha",
+   "assets": {
+    "built": [
+     "CITY-Indraprastha",
+     "HST-throne_hall",
+     "HST-lamp_pillar",
+     "FX-sacred_ring"
+    ],
+    "planned": [
+     "PLAN-048"
+    ],
+    "megascans": [
+     "MS-ef9d1118"
+    ],
+    "mixamo": [
+     "MX-Praying_fbx_Praying",
+     "MX-Kneeling_Down_fbx_Kneeling_Down"
+    ],
+    "freesound": [
+     "FS-868929"
+    ],
+    "india_pack": [
+     "sabha_throne",
+     "kalash"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "22655-22663",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E08-03-02",
+   "scene": "sc03",
+   "dur": 14,
+   "chars": [
+    "@draupadi",
+    "@narada"
+   ],
+   "beat": "setup",
+   "shot_type": "medium",
+   "panel": "draupadi_veiled",
+   "camera": "Medium, 50mm, locked off",
+   "lens_mm": 50,
+   "camera_move": "locked off",
+   "action": "Draupadi comes veiled, worships the sage's feet and stands with joined hands; he blesses her and asks her to retire.",
+   "frame": "Medium: Draupadi (RIGHT of Narada's seat, veil drawn) bows to his feet, then stands with palms joined; Narada's hand raised in blessing.",
+   "motion": [
+    "0-8s: she bows and touches his feet.",
+    "8-14s: blessing; she withdraws out of frame left."
+   ],
+   "sound": "Anklets, cloth, a breath of the veena.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Cities/Indraprastha/L_Indraprastha",
+   "assets": {
+    "built": [
+     "CITY-Indraprastha",
+     "HST-throne_hall",
+     "HST-lamp_pillar"
+    ],
+    "planned": [
+     "PLAN-048"
+    ],
+    "megascans": [
+     "MS-ef9d1118"
+    ],
+    "mixamo": [
+     "MX-Praying_fbx_Praying",
+     "MX-Kneeling_Down_fbx_Kneeling_Down"
+    ],
+    "freesound": [
+     "FS-868929"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "22663-22670",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E08-03-03",
+   "scene": "sc03",
+   "dur": 18,
+   "chars": [
+    "@narada"
+   ],
+   "beat": "setup",
+   "shot_type": "hero_closeup",
+   "panel": "narada_warning",
+   "camera": "Close-up, 85mm, slow push",
+   "lens_mm": 85,
+   "camera_move": "slow push-in",
+   "action": "In private, Narada warns the brothers to make a rule about their shared wife.",
+   "frame": "Close-up of Narada, warm and grave, lamp at his right, the brothers as soft shapes on the left of frame.",
+   "motion": [
+    "0-18s: slow push as he speaks; on 'Tilottama' the frame dims toward the painted cards."
+   ],
+   "sound": "Drone lowers; a single tabla stroke at the end.",
+   "dialogue": [
+    {
+     "who": "@narada",
+     "line": "The princess of Panchala is the wedded wife of you all. Establish a rule amongst yourselves, so that disunion may not arise.",
+     "lang": "hi",
+     "lines": "22671-22673"
+    },
+    {
+     "who": "@narada",
+     "line": "And yet they killed each other for the sake of Tilottama.",
+     "lang": "hi",
+     "lines": "22678"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Cities/Indraprastha/L_Indraprastha",
+   "assets": {
+    "built": [
+     "CITY-Indraprastha",
+     "HST-throne_hall",
+     "HST-lamp_pillar"
+    ],
+    "planned": [
+     "PLAN-048"
+    ],
+    "megascans": [
+     "MS-ef9d1118"
+    ],
+    "mixamo": [
+     "MX-Talking_fbx_Talking"
+    ],
+    "freesound": [
+     "FS-266414"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "22670-22680",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E08-03-04",
+   "scene": "sc03",
+   "dur": 18,
+   "chars": [],
+   "beat": "twist",
+   "shot_type": "insert",
+   "panel": "sunda_upasunda_cards",
+   "camera": "Painted cards, 50mm on a flat, slow parallax",
+   "lens_mm": 50,
+   "camera_move": "parallax drift",
+   "action": "Painted-card tale: two Asura brothers who shared one seat and one dish; the maiden Tilottama walks between them; they raise their maces at each other, and two shadows fall into dust.",
+   "frame": "Flat painted cards in mural style: two identical Asura brothers on one seat eating from one dish; a radiant maiden walks between them; the two lift maces. No blood: the last card is two long shadows on a plateau and drifting dust.",
+   "motion": [
+    "0-6s: the brothers side by side.",
+    "6-12s: Tilottama crosses; both heads turn.",
+    "12-18s: maces rise; cut to the two shadows and dust."
+   ],
+   "sound": "Narada's VO continues; low drums build and stop dead.",
+   "dialogue": [
+    {
+     "who": "@narada",
+     "line": "They ruled the same kingdom, lived in the same house, and ate from the same dish.",
+     "lang": "hi",
+     "lines": "22676-22678"
+    }
+   ],
+   "grade": "B",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Cities/Indraprastha/L_Indraprastha",
+   "assets": {
+    "planned": [
+     "PLAN-088"
+    ],
+    "built": [
+     "UE-Fab_Materials"
+    ],
+    "freesound": [
+     "FS-608809",
+     "FS-679720"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "22695-23030",
+    "verdict": "dramatised"
+   }
+  },
+  {
+   "id": "E08-03-05",
+   "scene": "sc03",
+   "dur": 16,
+   "chars": [
+    "@yudhishthira",
+    "@bhima",
+    "@arjuna",
+    "@nakula",
+    "@sahadeva",
+    "@narada"
+   ],
+   "beat": "resolution",
+   "shot_type": "medium",
+   "panel": "the_rule_made",
+   "camera": "Medium wide, 35mm, locked off",
+   "lens_mm": 35,
+   "camera_move": "locked off",
+   "action": "In Narada's presence the brothers agree the rule: whoever sees a brother sitting with Draupadi goes to the forest for twelve years as a brahmacharin.",
+   "frame": "Medium wide: the five brothers seated in a half circle, Yudhishthira speaking, Narada nodding at RIGHT; a lamp between them.",
+   "motion": [
+    "0-10s: Yudhishthira states the rule; each brother touches his heart.",
+    "10-16s: Narada rises, blesses them and walks out into light."
+   ],
+   "sound": "Room tone; veena note as Narada leaves.",
+   "dialogue": [
+    {
+     "who": "@yudhishthira",
+     "line": "Whoever of us sees a brother sitting with Draupadi shall live twelve years in the forest as a brahmacharin.",
+     "lang": "hi",
+     "lines": "23020-23023 (narration given to Yudhishthira)"
+    }
+   ],
+   "grade": "B",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Cities/Indraprastha/L_Indraprastha",
+   "assets": {
+    "built": [
+     "CITY-Indraprastha",
+     "HST-throne_hall",
+     "HST-lamp_pillar"
+    ],
+    "planned": [
+     "PLAN-048"
+    ],
+    "megascans": [
+     "MS-ef9d1118"
+    ],
+    "mixamo": [
+     "MX-Sitting_Talking_fbx_Sitting_Talking"
+    ],
+    "freesound": [
+     "FS-868929"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "23017-23027",
+    "verdict": "dramatised"
+   }
+  },
+  {
+   "id": "E08-04-01",
+   "scene": "sc04",
+   "dur": 14,
+   "chars": [
+    "@arjuna"
+   ],
+   "beat": "hook",
+   "shot_type": "medium",
+   "panel": "brahmana_at_gate",
+   "camera": "Medium, 35mm, handheld feel",
+   "lens_mm": 35,
+   "camera_move": "handheld",
+   "action": "A Brahmana whose cows have been stolen cries out at the palace gate.",
+   "frame": "Medium at the palace gate: an old Brahmana (RIGHT, extra, no passport) with raised arms, dust on his cloth; Arjuna (LEFT) turns from the courtyard toward him.",
+   "motion": [
+    "0-8s: the Brahmana shouts at the gate.",
+    "8-14s: Arjuna strides toward him."
+   ],
+   "sound": "Courtyard murmur, the Brahmana's cry, far cattle lowing.",
+   "dialogue": [
+    {
+     "who": "brahmana (extra)",
+     "line": "Ye Pandavas, from this your dominion my kine are even now being taken away by force!",
+     "lang": "hi",
+     "lines": "23055-23056"
+    }
+   ],
+   "grade": "B",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Cities/Indraprastha/L_Indraprastha",
+   "assets": {
+    "built": [
+     "CITY-Indraprastha",
+     "HST-gate_arch",
+     "HST-wall_section"
+    ],
+    "planned": [
+     "PLAN-048"
+    ],
+    "mixamo": [
+     "MX-Talking_fbx_Talking"
+    ],
+    "freesound": [
+     "FS-422581",
+     "FS-689059"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "23051-23063",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E08-04-02",
+   "scene": "sc04",
+   "dur": 12,
+   "chars": [
+    "@arjuna"
+   ],
+   "beat": "reaction",
+   "shot_type": "hero_closeup",
+   "panel": "no_fear",
+   "camera": "Close-up, 85mm, quick push",
+   "lens_mm": 85,
+   "camera_move": "quick push-in",
+   "action": "Arjuna promises help, then remembers that his weapons are in the chamber where Yudhishthira sits with Draupadi.",
+   "frame": "Close-up of Arjuna, curly hair, green silk; behind him, out of focus, a carved door to the weapons chamber, shut.",
+   "motion": [
+    "0-5s: 'No fear!'",
+    "5-12s: he glances back at the shut door; his jaw sets."
+   ],
+   "sound": "Sudden quiet; one drum beat.",
+   "dialogue": [
+    {
+     "who": "@arjuna",
+     "line": "No fear!",
+     "lang": "hi",
+     "lines": "23069"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Cities/Indraprastha/L_Indraprastha",
+   "assets": {
+    "built": [
+     "CITY-Indraprastha",
+     "HST-throne_hall",
+     "HST-lamp_pillar"
+    ],
+    "planned": [
+     "PLAN-048"
+    ],
+    "megascans": [
+     "MS-ef9d1118"
+    ],
+    "freesound": [
+     "FS-679720"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "23067-23073",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E08-04-03",
+   "scene": "sc04",
+   "dur": 18,
+   "chars": [
+    "@arjuna"
+   ],
+   "beat": "twist",
+   "shot_type": "hero_closeup",
+   "panel": "virtue_over_body",
+   "camera": "Extreme close-up to close-up, 100mm, slow pull back",
+   "lens_mm": 100,
+   "camera_move": "slow pull-out",
+   "action": "Arjuna weighs his vow against the Brahmana's tears and chooses to protect him.",
+   "frame": "Extreme close-up of Arjuna's eyes, then pulling back to his hand flat on the carved door; lamp light flickers across the carving.",
+   "motion": [
+    "0-10s: his eyes; inner voice.",
+    "10-18s: pull back; his palm pushes the door."
+   ],
+   "sound": "Inner VO, a held drone; door hinge at the end.",
+   "dialogue": [
+    {
+     "who": "@arjuna",
+     "line": "I care not if I have to go to the woods and die there. Virtue is superior to the body.",
+     "lang": "hi",
+     "lines": "23083-23085"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Cities/Indraprastha/L_Indraprastha",
+   "assets": {
+    "built": [
+     "CITY-Indraprastha",
+     "HST-throne_hall",
+     "HST-lamp_pillar"
+    ],
+    "planned": [
+     "PLAN-048"
+    ],
+    "megascans": [
+     "MS-ef9d1118"
+    ],
+    "freesound": [
+     "FS-473854"
+    ],
+    "india_pack": [
+     "carved_screen"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "23074-23085",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E08-04-04",
+   "scene": "sc04",
+   "dur": 18,
+   "chars": [
+    "@arjuna",
+    "@yudhishthira"
+   ],
+   "beat": "action",
+   "shot_type": "medium",
+   "panel": "taking_the_bow",
+   "camera": "Medium, 50mm, locked off from the doorway",
+   "lens_mm": 50,
+   "camera_move": "locked off",
+   "action": "Arjuna enters, speaks a word to Yudhishthira and comes out with his bow.",
+   "frame": "Medium from the doorway: weapons on a rack in a lamplit chamber; Yudhishthira seated RIGHT, half-turned, a carved screen behind him (Draupadi unseen). Arjuna takes the bow and quiver.",
+   "motion": [
+    "0-8s: Arjuna enters, a short exchange of looks.",
+    "8-18s: he lifts the bow from the rack and walks out past camera."
+   ],
+   "sound": "Bow wood creak, quiver arrows clicking.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Cities/Indraprastha/L_Indraprastha",
+   "assets": {
+    "built": [
+     "CITY-Indraprastha",
+     "HST-throne_hall",
+     "HST-lamp_pillar"
+    ],
+    "planned": [
+     "PLAN-048"
+    ],
+    "megascans": [
+     "MS-ef9d1118"
+    ],
+    "mixamo": [
+     "MX-Pro_Longbow_Pack_zip_standing_draw_arrow",
+     "MX-Pro_Longbow_Pack_zip_standing_aim_overdr"
+    ],
+    "freesound": [
+     "FS-583725"
+    ],
+    "india_pack": [
+     "quiver",
+     "carved_screen"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "23085-23086",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E08-04-05",
+   "scene": "sc04",
+   "dur": 18,
+   "chars": [
+    "@arjuna"
+   ],
+   "beat": "action",
+   "shot_type": "wide_action",
+   "panel": "robbers_scatter",
+   "camera": "Wide, 35mm, tracking with the chariot",
+   "lens_mm": 35,
+   "camera_move": "tracking right",
+   "action": "Arjuna pursues the robbers in his chariot; his arrows plant in the earth ahead of them; they drop the herd and scatter, and the cows are returned.",
+   "frame": "Wide over open fields: the stolen herd in dust, a few robbers on foot RIGHT; Arjuna's chariot with a standard racing in from LEFT, bow drawn.",
+   "motion": [
+    "0-8s: tracking with the car; he looses.",
+    "8-13s: a line of arrows lands in the earth across the robbers' path; dust bursts.",
+    "13-18s: robbers flee off right; the herd turns back toward the Brahmana."
+   ],
+   "sound": "Galloping hooves, arrow whips, cattle, shouts receding.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Cities/Indraprastha/L_Indraprastha",
+   "assets": {
+    "built": [
+     "SM_krk_arjuna_chariot",
+     "SM_krk_ape_banner",
+     "SM_krk_horse_white",
+     "SM_krk_great_bow",
+     "FX-arrow_streak",
+     "FX-dust_burst"
+    ],
+    "planned": [
+     "PLAN-020",
+     "PLAN-024"
+    ],
+    "mixamo": [
+     "MX-Pro_Longbow_Pack_zip_standing_draw_arrow",
+     "MX-Pro_Longbow_Pack_zip_standing_aim_overdr"
+    ],
+    "freesound": [
+     "FS-342329",
+     "FS-675820"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "23090-23094",
+    "verdict": "dramatised"
+   }
+  },
+  {
+   "id": "E08-05-01",
+   "scene": "sc05",
+   "dur": 14,
+   "chars": [
+    "@arjuna",
+    "@yudhishthira"
+   ],
+   "beat": "setup",
+   "shot_type": "medium",
+   "panel": "arjuna_asks_leave",
+   "camera": "Medium two-shot, 40mm, locked off",
+   "lens_mm": 40,
+   "camera_move": "locked off",
+   "action": "Back in the city, Arjuna bows to the elders and asks Yudhishthira for leave to keep the vow.",
+   "frame": "Medium in the assembly hall: Arjuna (LEFT) standing with joined palms before Yudhishthira (RIGHT) on his seat; Bhima and the twins at the edges.",
+   "motion": [
+    "0-14s: Arjuna bows and speaks; Yudhishthira half-rises."
+   ],
+   "sound": "Hall room tone; low drone.",
+   "dialogue": [
+    {
+     "who": "@arjuna",
+     "line": "Give me leave, O lord, to observe the vow I took.",
+     "lang": "hi",
+     "lines": "23096-23097"
+    }
+   ],
+   "grade": "B",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Cities/Indraprastha/L_Indraprastha",
+   "assets": {
+    "built": [
+     "CITY-Indraprastha",
+     "HST-throne_hall",
+     "HST-lamp_pillar"
+    ],
+    "planned": [
+     "PLAN-048"
+    ],
+    "megascans": [
+     "MS-ef9d1118"
+    ],
+    "mixamo": [
+     "MX-Talking_fbx_Talking"
+    ],
+    "freesound": [
+     "FS-266414"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "23094-23101",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E08-05-02",
+   "scene": "sc05",
+   "dur": 15,
+   "chars": [
+    "@yudhishthira"
+   ],
+   "beat": "reaction",
+   "shot_type": "hero_closeup",
+   "panel": "no_fault",
+   "camera": "Close-up, 85mm, locked off",
+   "lens_mm": 85,
+   "camera_move": "locked off",
+   "action": "Yudhishthira, grieved, tells him there is no fault and asks him to stay.",
+   "frame": "Close-up of Yudhishthira, eyes wet, leaning forward, the lamp behind him.",
+   "motion": [
+    "0-15s: he speaks; on 'no displeasure' his hand opens toward Arjuna."
+   ],
+   "sound": "Drone thins to near silence.",
+   "dialogue": [
+    {
+     "who": "@yudhishthira",
+     "line": "The younger brother may, without fault, enter the chamber where the elder brother sitteth with his wife.",
+     "lang": "hi",
+     "lines": "23107-23108"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Cities/Indraprastha/L_Indraprastha",
+   "assets": {
+    "built": [
+     "CITY-Indraprastha",
+     "HST-throne_hall",
+     "HST-lamp_pillar"
+    ],
+    "planned": [
+     "PLAN-048"
+    ],
+    "megascans": [
+     "MS-ef9d1118"
+    ],
+    "freesound": [
+     "FS-266414"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "23101-23112",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E08-05-03",
+   "scene": "sc05",
+   "dur": 12,
+   "chars": [
+    "@arjuna"
+   ],
+   "beat": "climax",
+   "shot_type": "hero_closeup",
+   "panel": "truth_is_my_weapon",
+   "camera": "Close-up, 85mm, slow push",
+   "lens_mm": 85,
+   "camera_move": "slow push-in",
+   "action": "Arjuna refuses the escape his brother offers.",
+   "frame": "Close-up of Arjuna, steady, the hall's light behind him rimming his hair.",
+   "motion": [
+    "0-12s: slow push as he speaks the last words."
+   ],
+   "sound": "Silence, then one low conch-like drone under the last word.",
+   "dialogue": [
+    {
+     "who": "@arjuna",
+     "line": "Quibbling is not permitted in the discharge of duty. I cannot waver from truth. Truth is my weapon.",
+     "lang": "hi",
+     "lines": "23116-23118"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Cities/Indraprastha/L_Indraprastha",
+   "assets": {
+    "built": [
+     "CITY-Indraprastha",
+     "HST-throne_hall",
+     "HST-lamp_pillar"
+    ],
+    "planned": [
+     "PLAN-048"
+    ],
+    "megascans": [
+     "MS-ef9d1118"
+    ],
+    "freesound": [
+     "FS-473854"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "23116-23118",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E08-05-04",
+   "scene": "sc05",
+   "dur": 12,
+   "chars": [
+    "@arjuna",
+    "@yudhishthira",
+    "@bhima"
+   ],
+   "beat": "resolution",
+   "shot_type": "two_shot",
+   "panel": "brothers_part",
+   "camera": "Medium two-shot, 50mm, locked off",
+   "lens_mm": 50,
+   "camera_move": "locked off",
+   "action": "Yudhishthira gives his leave; the brothers embrace.",
+   "frame": "Medium: Yudhishthira and Arjuna embrace in the centre; Bhima's hand on Arjuna's shoulder from the left edge.",
+   "motion": [
+    "0-12s: the embrace; Arjuna steps back and bows."
+   ],
+   "sound": "Cloth, a breath, distant temple bell.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Cities/Indraprastha/L_Indraprastha",
+   "assets": {
+    "built": [
+     "CITY-Indraprastha",
+     "HST-throne_hall",
+     "HST-lamp_pillar"
+    ],
+    "planned": [
+     "PLAN-048"
+    ],
+    "megascans": [
+     "MS-ef9d1118"
+    ],
+    "freesound": [
+     "FS-206004"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "23122-23124",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E08-05-05",
+   "scene": "sc05",
+   "dur": 12,
+   "chars": [
+    "@arjuna"
+   ],
+   "beat": "transition",
+   "shot_type": "establishing_wide",
+   "panel": "exile_procession",
+   "camera": "Extreme wide, 24mm, slow crane up",
+   "lens_mm": 24,
+   "camera_move": "crane up",
+   "action": "Arjuna walks out of the city gate at dawn, followed for a distance by Brahmanas, ascetics and musicians.",
+   "frame": "Extreme wide from above the gate at dawn: Arjuna, small, in plain cloth with his bow, walking out along a road into scrub and forest; a long tail of Brahmanas, singers and ascetics behind him.",
+   "motion": [
+    "0-12s: crane up as the procession thins out on the road to the right."
+   ],
+   "sound": "Distant chanting, a flute, morning birds.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Establishing crowd wide. Driven by our L_Indraprastha gate render with PLAN-025 crowd bodies (first frame + depth); Arjuna's walking figure is a 3D render composited on top.",
+   "matched_ue5_world": "/Game/Cities/Indraprastha/L_Indraprastha",
+   "assets": {
+    "built": [
+     "CITY-Indraprastha",
+     "HST-gate_arch",
+     "HST-wall_section"
+    ],
+    "planned": [
+     "PLAN-048",
+     "PLAN-025"
+    ],
+    "freesound": [
+     "FS-711031",
+     "FS-422581"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "23136-23149",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E08-06-01",
+   "scene": "sc06",
+   "dur": 15,
+   "chars": [],
+   "beat": "setup",
+   "shot_type": "water",
+   "panel": "ganga_enters_plains",
+   "camera": "Extreme wide, 24mm, slow push over water",
+   "lens_mm": 24,
+   "camera_move": "slow push-in",
+   "action": "Where the Ganga leaves the hills and enters the plains, Brahmanas light their sacrificial fires on the bank at dawn.",
+   "frame": "Extreme wide: the broad green Ganga breaking from hills onto a stony plain, mist on the water, a row of small fire altars and figures on the right bank.",
+   "motion": [
+    "0-15s: slow push over the water toward the fires; mist lifts."
+   ],
+   "sound": "River rush, birds, a chant far off.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Water wide. Driven by our L_Ganga blockout render (first frame + depth); altars and figures are 3D in the comp, AI moves only water and mist.",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "assets": {
+    "polyhaven": [
+     "PO-river_walk_1",
+     "PO-near_the_river_02"
+    ],
+    "megascans": [
+     "MS-78199825"
+    ],
+    "built": [
+     "UE-Fab_Lotus_Swamp"
+    ],
+    "freesound": [
+     "FS-622686",
+     "FS-468241"
+    ],
+    "india_pack": [
+     "ghat_steps",
+     "havan_kund"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "23147-23175",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E08-06-02",
+   "scene": "sc06",
+   "dur": 18,
+   "chars": [
+    "@arjuna",
+    "@ulupi"
+   ],
+   "beat": "accident",
+   "shot_type": "action",
+   "panel": "drawn_under",
+   "camera": "Underwater, 28mm, slow orbit",
+   "lens_mm": 28,
+   "camera_move": "slow orbit",
+   "action": "As Arjuna rises from his ablutions, Ulupi, the Naga princess, draws him down to the bottom of the river.",
+   "frame": "Underwater green-gold: shafts of light from the surface; Arjuna's hand reaching up; Ulupi's hands on his wrist from below, her jewelled hair spreading.",
+   "motion": [
+    "0-8s: Arjuna's offering of water; a pull from below.",
+    "8-18s: slow orbit as they sink into the deep light."
+   ],
+   "sound": "Muffled river, bubbles, a low glassy chord.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "assets": {
+    "polyhaven": [
+     "PO-river_walk_1",
+     "PO-near_the_river_02"
+    ],
+    "megascans": [
+     "MS-78199825"
+    ],
+    "built": [
+     "UE-Fab_Lotus_Swamp"
+    ],
+    "freesound": [
+     "FS-441216",
+     "FS-790541"
+    ],
+    "planned": [
+     "PLAN-042"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "23175-23183",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E08-06-03",
+   "scene": "sc06",
+   "dur": 18,
+   "chars": [
+    "@arjuna",
+    "@ulupi"
+   ],
+   "beat": "setup",
+   "shot_type": "medium",
+   "panel": "naga_palace_fire",
+   "camera": "Medium, 40mm, locked off",
+   "lens_mm": 40,
+   "camera_move": "locked off",
+   "action": "In the palace of the Naga king Kauravya, Arjuna finds a fire lit for him and does his rites; Ulupi tells him who she is. At dawn she gives him a boon: no water creature can defeat him.",
+   "frame": "Medium in a cool blue Naga hall: a small sacrificial fire in the centre; Arjuna kneels feeding it (LEFT); Ulupi stands RIGHT, hands joined, serpent motifs on pillars. Chaste staging.",
+   "motion": [
+    "0-10s: he pours ghee; flame leaps.",
+    "10-18s: Ulupi speaks; dissolve to dawn on the river bank as she raises her hand in blessing."
+   ],
+   "sound": "Fire crackle under water hush.",
+   "dialogue": [
+    {
+     "who": "@ulupi",
+     "line": "There is a Naga of the name of Kauravya. I am his daughter, and my name is Ulupi.",
+     "lang": "hi",
+     "lines": "23196-23198"
+    },
+    {
+     "who": "@ulupi",
+     "line": "Every amphibious creature shall be vanquishable by thee.",
+     "lang": "hi",
+     "lines": "23246-23247"
+    }
+   ],
+   "grade": "B",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "assets": {
+    "polyhaven": [
+     "PO-river_walk_1",
+     "PO-near_the_river_02"
+    ],
+    "megascans": [
+     "MS-78199825"
+    ],
+    "built": [
+     "UE-Fab_Lotus_Swamp",
+     "UE-Fab_Lotus_Golden_Urli"
+    ],
+    "freesound": [
+     "FS-626261",
+     "FS-790541"
+    ],
+    "india_pack": [
+     "havan_kund"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "23183-23247",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E08-06-04",
+   "scene": "sc06",
+   "dur": 18,
+   "chars": [
+    "@arjuna",
+    "@chitrangada",
+    "@chitravahana"
+   ],
+   "beat": "setup",
+   "shot_type": "medium",
+   "panel": "manipura_terms",
+   "camera": "Medium wide, 35mm, slow push",
+   "lens_mm": 35,
+   "camera_move": "slow push-in",
+   "action": "At Manipura, King Chitravahana gives Arjuna his daughter Chitrangada on one condition: her son will carry on the king's line.",
+   "frame": "Medium wide in a palace of timber and palm by the eastern sea: Chitravahana (RIGHT) on his seat, Chitrangada beside him in red and gold; Arjuna (LEFT) with joined palms.",
+   "motion": [
+    "0-12s: the king speaks the condition.",
+    "12-18s: Arjuna answers; Chitrangada looks up."
+   ],
+   "sound": "Sea wind, palms, a soft drum.",
+   "dialogue": [
+    {
+     "who": "@chitravahana",
+     "line": "That son is the dower for which I may give away my daughter.",
+     "lang": "hi",
+     "lines": "23308-23309"
+    },
+    {
+     "who": "@arjuna",
+     "line": "So be it.",
+     "lang": "hi",
+     "lines": "23311"
+    }
+   ],
+   "grade": "B",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_HillKingdoms",
+   "assets": {
+    "mixamo": [
+     "MX-Talking_fbx_Talking"
+    ],
+    "freesound": [
+     "FS-867645",
+     "FS-422581"
+    ],
+    "built": [
+     "UE-Asian_Village"
+    ],
+    "megascans": [
+     "MS-65df339a",
+     "MS-de222652"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "23284-23315",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E08-06-05",
+   "scene": "sc06",
+   "dur": 21,
+   "chars": [
+    "@arjuna",
+    "@varga"
+   ],
+   "beat": "action",
+   "shot_type": "action",
+   "panel": "crocodile_to_apsara",
+   "camera": "Wide to medium, 28mm, handheld in the surf",
+   "lens_mm": 28,
+   "camera_move": "handheld",
+   "action": "In the southern waters that ascetics shun, a crocodile seizes Arjuna; he drags it ashore and it becomes the Apsara Varga, freed from a curse. He passes Manipura once more and sees his son Vabhruvahana.",
+   "frame": "Wide on a southern beach: churning shallows, Arjuna waist-deep hauling a great crocodile up the sand; on the shore it turns into a woman of light.",
+   "motion": [
+    "0-10s: the seizure and struggle in the surf, no blood.",
+    "10-16s: he drags it onto the sand; light flares.",
+    "16-21s: Varga stands, bowing; dissolve to a boy on a throne at Manipura."
+   ],
+   "sound": "Surf, thrash, a light shimmer, then calm waves.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "assets": {
+    "polyhaven": [
+     "PO-river_walk_1",
+     "PO-near_the_river_02"
+    ],
+    "megascans": [
+     "MS-78199825"
+    ],
+    "built": [
+     "UE-Fab_Lotus_Swamp",
+     "FX-flash",
+     "FX-sacred_ring"
+    ],
+    "freesound": [
+     "FS-867645",
+     "FS-636081"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "23320-23457",
+    "verdict": "dramatised"
+   }
+  },
+  {
+   "id": "E08-07-01",
+   "scene": "sc07",
+   "dur": 14,
+   "chars": [
+    "@krishna",
+    "@arjuna"
+   ],
+   "beat": "setup",
+   "shot_type": "establishing_wide",
+   "panel": "prabhasa_shore",
+   "camera": "Extreme wide, 24mm, slow push along the shore",
+   "lens_mm": 24,
+   "camera_move": "slow push-in",
+   "action": "At Prabhasa on the western sea, Krishna comes to meet the wandering Arjuna.",
+   "frame": "Extreme wide of the western shore at morning: bright sea, a sacred bathing ghat, Krishna's golden car on the sand, two small figures walking toward each other.",
+   "motion": [
+    "0-14s: slow push; waves; the two figures meet."
+   ],
+   "sound": "Waves, gulls, a bright flute phrase.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Shore wide. Driven by our L_Dwaraka coast render (first frame + depth); Krishna's golden car and both figures are 3D renders composited on top.",
+   "matched_ue5_world": "/Game/Cities/Dwaraka/L_Dwaraka",
+   "assets": {
+    "built": [
+     "CITY-Dwaraka",
+     "HST-royal_chariot"
+    ],
+    "planned": [
+     "PLAN-098"
+    ],
+    "freesound": [
+     "FS-867645",
+     "FS-711031"
+    ],
+    "india_pack": [
+     "ghat_steps"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "23459-23478",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E08-07-02",
+   "scene": "sc07",
+   "dur": 14,
+   "chars": [
+    "@krishna",
+    "@arjuna"
+   ],
+   "beat": "setup",
+   "shot_type": "two_shot",
+   "panel": "friends_meet",
+   "camera": "Medium two-shot, 50mm, slow arc",
+   "lens_mm": 50,
+   "camera_move": "slow arc right",
+   "action": "The two friends embrace, laugh and sit together on Raivataka hill.",
+   "frame": "Medium two-shot on a rock ledge of Raivataka hill above Dwaraka: Krishna (LEFT, lavender-blue skin, peacock feather in his crown) and Arjuna (RIGHT of him but both facing right, travel-worn) laughing, the sea below.",
+   "motion": [
+    "0-7s: embrace.",
+    "7-14s: they sit; Krishna points down to the festival grounds."
+   ],
+   "sound": "Wind, laughter, flute continues.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Cities/Dwaraka/L_Dwaraka",
+   "assets": {
+    "built": [
+     "CITY-Dwaraka",
+     "HST-royal_chariot"
+    ],
+    "planned": [
+     "PLAN-098"
+    ],
+    "mixamo": [
+     "MX-Sitting_Talking_fbx_Sitting_Talking"
+    ],
+    "freesound": [
+     "FS-711031"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "23475-23497",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E08-07-03",
+   "scene": "sc07",
+   "dur": 16,
+   "chars": [
+    "@balarama"
+   ],
+   "beat": "setup",
+   "shot_type": "crowd",
+   "panel": "raivataka_festival",
+   "camera": "Wide, 35mm, slow crane down",
+   "lens_mm": 35,
+   "camera_move": "crane down",
+   "action": "The great festival of the Vrishnis and Andhakas on Raivataka: Balarama, Ugrasena, Satyaki and crowds with music.",
+   "frame": "Wide over festival grounds on the hill: garlanded pavilions, crowds, drummers; Balarama's tall fair figure in blue at centre, small.",
+   "motion": [
+    "0-16s: crane down into the festival; banners and smoke of lamps."
+   ],
+   "sound": "Drums, crowd cheer, conch far.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Crowd wide. Driven by our L_Dwaraka hill render with PLAN-025 crowd sim; Balarama and the pavilions stay 3D on top.",
+   "matched_ue5_world": "/Game/Cities/Dwaraka/L_Dwaraka",
+   "assets": {
+    "built": [
+     "CITY-Dwaraka",
+     "HST-royal_chariot"
+    ],
+    "planned": [
+     "PLAN-098",
+     "PLAN-025"
+    ],
+    "freesound": [
+     "FS-678542",
+     "FS-703642",
+     "FS-78974"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "23521-23535",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E08-07-04",
+   "scene": "sc07",
+   "dur": 15,
+   "chars": [
+    "@arjuna",
+    "@subhadra",
+    "@krishna"
+   ],
+   "beat": "twist",
+   "shot_type": "over_shoulder",
+   "panel": "arjuna_sees_bhadra",
+   "camera": "Over Arjuna's shoulder, 85mm, rack focus",
+   "lens_mm": 85,
+   "camera_move": "rack focus",
+   "action": "Arjuna sees Bhadra among her maids; Krishna notices and teases him.",
+   "frame": "Over Arjuna's shoulder (LEFT, soft) to Subhadra (RIGHT, sharp, far) among her maids, decked in ornaments; rack back to Krishna's smile at frame left.",
+   "motion": [
+    "0-8s: Subhadra turns her head; Arjuna stills.",
+    "8-15s: rack focus to Krishna, smiling."
+   ],
+   "sound": "Festival sound ducks; a single string note.",
+   "dialogue": [
+    {
+     "who": "@krishna",
+     "line": "How is this? Can the heart of one that rangeth the woods be agitated by the god of desire?",
+     "lang": "hi",
+     "lines": "23548-23550"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Cities/Dwaraka/L_Dwaraka",
+   "assets": {
+    "built": [
+     "CITY-Dwaraka",
+     "HST-royal_chariot"
+    ],
+    "planned": [
+     "PLAN-098"
+    ],
+    "freesound": [
+     "FS-711031"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "23545-23553",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E08-07-05",
+   "scene": "sc07",
+   "dur": 16,
+   "chars": [
+    "@krishna",
+    "@arjuna"
+   ],
+   "beat": "setup",
+   "shot_type": "two_shot",
+   "panel": "carry_her_off",
+   "camera": "Medium two-shot, 50mm, locked off",
+   "lens_mm": 50,
+   "camera_move": "locked off",
+   "action": "Krishna advises that a brave Kshatriya may carry off his bride; messengers ride to Yudhishthira, who consents.",
+   "frame": "Medium two-shot at dusk on the hill: Krishna speaking low, Arjuna listening; cut-in of a rider leaving the gate at a gallop.",
+   "motion": [
+    "0-10s: Krishna's advice.",
+    "10-16s: a messenger gallops off toward the east."
+   ],
+   "sound": "Low drums; hoofbeats fade.",
+   "dialogue": [
+    {
+     "who": "@krishna",
+     "line": "Carry away this my beautiful sister by force, for who knows what she may do at a self-choice.",
+     "lang": "hi",
+     "lines": "23569-23571"
+    }
+   ],
+   "grade": "B",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Cities/Dwaraka/L_Dwaraka",
+   "assets": {
+    "built": [
+     "CITY-Dwaraka",
+     "HST-royal_chariot"
+    ],
+    "planned": [
+     "PLAN-098"
+    ],
+    "mixamo": [
+     "MX-Talking_fbx_Talking"
+    ],
+    "freesound": [
+     "FS-342329"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "23565-23574",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E08-08-01",
+   "scene": "sc08",
+   "dur": 16,
+   "chars": [
+    "@arjuna",
+    "@subhadra"
+   ],
+   "beat": "action",
+   "shot_type": "wide_action",
+   "panel": "golden_car",
+   "camera": "Wide, 35mm, tracking left to right",
+   "lens_mm": 35,
+   "camera_move": "tracking right",
+   "action": "With Krishna's and Yudhishthira's assent, Arjuna drives his golden car to the hill road and takes Subhadra into the car as she returns from worship.",
+   "frame": "Wide on the Raivataka hill road: Subhadra and attendants walking down after circling the hill; Arjuna's gold car with small bells and horses Saivya and Sugriva swinging in from LEFT; he lifts her into the car; attendants scatter.",
+   "motion": [
+    "0-6s: the car rolls in, bells ringing.",
+    "6-11s: he takes her into the car (no struggle shown).",
+    "11-16s: the car speeds off right; attendants run back."
+   ],
+   "sound": "Bells, thunder-like wheels, attendants' cries.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Cities/Dwaraka/L_Dwaraka",
+   "assets": {
+    "built": [
+     "CITY-Dwaraka",
+     "HST-royal_chariot",
+     "SM_krk_arjuna_chariot",
+     "SM_krk_ape_banner",
+     "SM_krk_horse_white",
+     "SM_krk_great_bow"
+    ],
+    "planned": [
+     "PLAN-098",
+     "PLAN-020",
+     "PLAN-024"
+    ],
+    "freesound": [
+     "FS-342329",
+     "FS-480042"
+    ],
+    "india_pack": [
+     "ratha"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "23586-23606",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E08-08-02",
+   "scene": "sc08",
+   "dur": 14,
+   "chars": [],
+   "beat": "reaction",
+   "shot_type": "crowd",
+   "panel": "alarm_in_dwaraka",
+   "camera": "Wide, 28mm, push into the assembly",
+   "lens_mm": 28,
+   "camera_move": "push-in",
+   "action": "The attendants reach the Yadava assembly; the war trumpet sounds and the Vrishnis and Andhakas arm in anger.",
+   "frame": "Wide in the Sudharma assembly of Dwaraka: a sea of warriors rising, shields and spears lifted, a trumpet raised high; no faces close.",
+   "motion": [
+    "0-14s: push in as the crowd surges to its feet."
+   ],
+   "sound": "Trumpet blast, crowd roar, armour clatter.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Crowd wide of the armed assembly. Driven by our L_Dwaraka assembly render with PLAN-025 crowd sim; the trumpet and front row stay 3D.",
+   "matched_ue5_world": "/Game/Cities/Dwaraka/L_Dwaraka",
+   "assets": {
+    "built": [
+     "CITY-Dwaraka",
+     "HST-royal_chariot"
+    ],
+    "planned": [
+     "PLAN-098",
+     "PLAN-025"
+    ],
+    "freesound": [
+     "FS-675058",
+     "FS-78974"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "23604-23628",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E08-08-03",
+   "scene": "sc08",
+   "dur": 18,
+   "chars": [
+    "@balarama"
+   ],
+   "beat": "climax",
+   "shot_type": "hero_closeup",
+   "panel": "balarama_rage",
+   "camera": "Close-up, 85mm, slow push",
+   "lens_mm": 85,
+   "camera_move": "slow push-in",
+   "action": "Balarama, flushed with wine and white and tall as a mountain, rages that Arjuna has insulted them.",
+   "frame": "Close-up of Balarama (RIGHT, facing left), fair skin flushed, blue garment, a garland askew; the assembly a blur behind.",
+   "motion": [
+    "0-10s: he speaks, fist rising.",
+    "10-18s: on the last line the assembly's roar swells."
+   ],
+   "sound": "Assembly roar like kettledrums under the line.",
+   "dialogue": [
+    {
+     "who": "@balarama",
+     "line": "He hath placed his foot on the crown of my head. Alone shall I today make the earth destitute of Kauravas!",
+     "lang": "hi",
+     "lines": "23650-23652"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Cities/Dwaraka/L_Dwaraka",
+   "assets": {
+    "built": [
+     "CITY-Dwaraka",
+     "HST-royal_chariot"
+    ],
+    "planned": [
+     "PLAN-098"
+    ],
+    "mixamo": [
+     "MX-Talking_fbx_Talking"
+    ],
+    "freesound": [
+     "FS-675058",
+     "FS-679720"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "23628-23655",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E08-08-04",
+   "scene": "sc08",
+   "dur": 20,
+   "chars": [
+    "@krishna",
+    "@balarama"
+   ],
+   "beat": "twist",
+   "shot_type": "medium",
+   "panel": "krishna_defends",
+   "camera": "Medium, 50mm, locked off then slow push",
+   "lens_mm": 50,
+   "camera_move": "slow push-in",
+   "action": "Krishna answers that Arjuna has honoured, not insulted, them, and counsels them to bring him back by conciliation.",
+   "frame": "Medium: Krishna (LEFT, facing right) standing calm in the assembly, one hand open; Balarama (RIGHT) breathing hard.",
+   "motion": [
+    "0-12s: Krishna speaks.",
+    "12-20s: Balarama lowers his fist; the assembly sits."
+   ],
+   "sound": "Crowd settles; drone.",
+   "dialogue": [
+    {
+     "who": "@krishna",
+     "line": "Who would approve of accepting a bride in gift as if she were an animal?",
+     "lang": "hi",
+     "lines": "23673-23674"
+    },
+    {
+     "who": "@krishna",
+     "line": "There is no disgrace, however, in conciliation.",
+     "lang": "hi",
+     "lines": "23688-23689"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Cities/Dwaraka/L_Dwaraka",
+   "assets": {
+    "built": [
+     "CITY-Dwaraka",
+     "HST-royal_chariot"
+    ],
+    "planned": [
+     "PLAN-098"
+    ],
+    "mixamo": [
+     "MX-Talking_fbx_Talking"
+    ],
+    "freesound": [
+     "FS-266414"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "23667-23690",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E08-08-05",
+   "scene": "sc08",
+   "dur": 17,
+   "chars": [
+    "@arjuna",
+    "@subhadra",
+    "@krishna",
+    "@balarama"
+   ],
+   "beat": "resolution",
+   "shot_type": "medium",
+   "panel": "dwaraka_wedding",
+   "camera": "Medium wide, 35mm, slow arc",
+   "lens_mm": 35,
+   "camera_move": "slow arc left",
+   "action": "Brought back by the Vrishnis, Arjuna is married to Subhadra in Dwaraka.",
+   "frame": "Medium wide around a wedding fire: Arjuna and Subhadra garlanded; Krishna and Balarama standing behind; petals.",
+   "motion": [
+    "0-17s: slow arc around the fire as they walk round it."
+   ],
+   "sound": "Fire, chant, conch, cheering.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Cities/Dwaraka/L_Dwaraka",
+   "assets": {
+    "built": [
+     "CITY-Dwaraka",
+     "HST-royal_chariot"
+    ],
+    "planned": [
+     "PLAN-098"
+    ],
+    "freesound": [
+     "FS-626261",
+     "FS-78974",
+     "FS-678542"
+    ],
+    "india_pack": [
+     "havan_kund",
+     "shankha"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "23689-23692",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E08-09-01",
+   "scene": "sc09",
+   "dur": 12,
+   "chars": [
+    "@arjuna",
+    "@draupadi"
+   ],
+   "beat": "setup",
+   "shot_type": "medium",
+   "panel": "draupadi_turns_away",
+   "camera": "Medium, 50mm, locked off",
+   "lens_mm": 50,
+   "camera_move": "locked off",
+   "action": "Arjuna returns after twelve years and goes to Draupadi; she turns away, jealous.",
+   "frame": "Medium in the inner apartments: Draupadi (RIGHT) turned half away by a window; Arjuna (LEFT) entering with joined palms.",
+   "motion": [
+    "0-12s: she speaks without looking at him; he steps closer."
+   ],
+   "sound": "Room tone, birds outside.",
+   "dialogue": [
+    {
+     "who": "@draupadi",
+     "line": "Why tarriest thou here, O son of Kunti? Go where the daughter of the Satwata race is!",
+     "lang": "hi",
+     "lines": "23697-23698"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Cities/Indraprastha/L_Indraprastha",
+   "assets": {
+    "built": [
+     "CITY-Indraprastha",
+     "HST-throne_hall",
+     "HST-lamp_pillar"
+    ],
+    "planned": [
+     "PLAN-048"
+    ],
+    "megascans": [
+     "MS-ef9d1118"
+    ],
+    "freesound": [
+     "FS-422581"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "23693-23700",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E08-09-02",
+   "scene": "sc09",
+   "dur": 14,
+   "chars": [
+    "@subhadra",
+    "@kunti"
+   ],
+   "beat": "setup",
+   "shot_type": "medium",
+   "panel": "cowherd_dress",
+   "camera": "Medium, 50mm, slow push",
+   "lens_mm": 50,
+   "camera_move": "slow push-in",
+   "action": "Arjuna sends Subhadra in, not as a queen but in the plain dress of a cowherd woman; she bows to Kunti, who smells her head and blesses her.",
+   "frame": "Medium: Subhadra (LEFT) in a simple cowherd woman's cloth, no crown, kneeling before Kunti (RIGHT, white-clad widow); Kunti's hands on her head.",
+   "motion": [
+    "0-14s: she kneels; Kunti draws her head close."
+   ],
+   "sound": "Soft flute.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Cities/Indraprastha/L_Indraprastha",
+   "assets": {
+    "built": [
+     "CITY-Indraprastha",
+     "HST-throne_hall",
+     "HST-lamp_pillar"
+    ],
+    "planned": [
+     "PLAN-048"
+    ],
+    "megascans": [
+     "MS-ef9d1118"
+    ],
+    "mixamo": [
+     "MX-Praying_fbx_Praying",
+     "MX-Kneeling_Down_fbx_Kneeling_Down"
+    ],
+    "freesound": [
+     "FS-711031"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "23700-23707",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E08-09-03",
+   "scene": "sc09",
+   "dur": 15,
+   "chars": [
+    "@subhadra",
+    "@draupadi"
+   ],
+   "beat": "resolution",
+   "shot_type": "two_shot",
+   "panel": "i_am_thy_maid",
+   "camera": "Two-shot, 50mm, locked off",
+   "lens_mm": 50,
+   "camera_move": "locked off",
+   "action": "Subhadra goes to Draupadi and calls herself her maid; Draupadi embraces her.",
+   "frame": "Two-shot: Subhadra (LEFT) bowing; Draupadi (RIGHT) rising quickly and embracing her.",
+   "motion": [
+    "0-6s: 'I am thy maid!'",
+    "6-15s: the embrace; Draupadi's blessing; Subhadra's 'So be it!'"
+   ],
+   "sound": "Flute resolves.",
+   "dialogue": [
+    {
+     "who": "@subhadra",
+     "line": "I am thy maid!",
+     "lang": "hi",
+     "lines": "23708"
+    },
+    {
+     "who": "@draupadi",
+     "line": "Let thy husband be without a foe!",
+     "lang": "hi",
+     "lines": "23710"
+    },
+    {
+     "who": "@subhadra",
+     "line": "So be it!",
+     "lang": "hi",
+     "lines": "23711"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Cities/Indraprastha/L_Indraprastha",
+   "assets": {
+    "built": [
+     "CITY-Indraprastha",
+     "HST-throne_hall",
+     "HST-lamp_pillar"
+    ],
+    "planned": [
+     "PLAN-048"
+    ],
+    "megascans": [
+     "MS-ef9d1118"
+    ],
+    "freesound": [
+     "FS-711031"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "23707-23711",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E08-09-04",
+   "scene": "sc09",
+   "dur": 12,
+   "chars": [
+    "@krishna",
+    "@balarama"
+   ],
+   "beat": "setup",
+   "shot_type": "crowd",
+   "panel": "gifts_arrive",
+   "camera": "Wide, 28mm, slow push",
+   "lens_mm": 28,
+   "camera_move": "slow push-in",
+   "action": "Krishna and Balarama come to Indraprastha with the Vrishni heroes and rich gifts; the city welcomes them.",
+   "frame": "Wide over Indraprastha's main street: a procession of chariots and laden elephants, crowds on terraces throwing flowers; Krishna's car small in the centre.",
+   "motion": [
+    "0-12s: push in along the procession."
+   ],
+   "sound": "Crowd cheer, drums, elephant call.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Crowd wide. Driven by our L_Indraprastha street render with PLAN-025 crowds and elephant renders; Krishna's car stays 3D on top.",
+   "matched_ue5_world": "/Game/Cities/Indraprastha/L_Indraprastha",
+   "assets": {
+    "built": [
+     "CITY-Indraprastha",
+     "HST-gate_arch",
+     "HST-wall_section",
+     "SM_krk_war_elephant"
+    ],
+    "planned": [
+     "PLAN-048",
+     "PLAN-025"
+    ],
+    "freesound": [
+     "FS-678542",
+     "FS-818986"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "23717-23722",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E08-09-05",
+   "scene": "sc09",
+   "dur": 12,
+   "chars": [
+    "@subhadra",
+    "@draupadi",
+    "@abhimanyu"
+   ],
+   "beat": "transition",
+   "shot_type": "insert",
+   "panel": "the_sons",
+   "camera": "Insert, 65mm, slow pull back",
+   "lens_mm": 65,
+   "camera_move": "slow pull-out",
+   "action": "Subhadra bears Abhimanyu; Draupadi bears five sons, one to each brother.",
+   "frame": "Insert by lamplight: baby Abhimanyu asleep on Subhadra's arm; pull back to reveal Draupadi beside her with five small cradles in a row.",
+   "motion": [
+    "0-12s: slow pull back from the infant to the row of cradles."
+   ],
+   "sound": "Lullaby hum, a lamp hiss.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Cities/Indraprastha/L_Indraprastha",
+   "assets": {
+    "built": [
+     "CITY-Indraprastha",
+     "HST-throne_hall",
+     "HST-lamp_pillar"
+    ],
+    "planned": [
+     "PLAN-048"
+    ],
+    "megascans": [
+     "MS-ef9d1118"
+    ],
+    "freesound": [
+     "FS-711031",
+     "FS-680476"
+    ],
+    "india_pack": [
+     "deepam"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "23795-23839",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E08-10-01",
+   "scene": "sc10",
+   "dur": 14,
+   "chars": [],
+   "beat": "setup",
+   "shot_type": "water",
+   "panel": "yamuna_summer",
+   "camera": "Extreme wide, 24mm, slow drift",
+   "lens_mm": 24,
+   "camera_move": "lateral drift left",
+   "action": "High summer on the Yamuna: a pleasure grove of tall trees and pavilions on the bank; across the water the Khandava forest stands dark.",
+   "frame": "Extreme wide over the Yamuna at noon: pavilions under tall trees on the near bank (LEFT), the wall of the Khandava forest across the water (RIGHT), haze.",
+   "motion": [
+    "0-14s: slow drift; heat shimmer; a boat crosses."
+   ],
+   "sound": "Cicadas, water, far music.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Water wide. Driven by our L_Khandava river-edge render (first frame + depth); pavilions and forest edge stay 3D.",
+   "matched_ue5_world": "/Game/Unbuilt/L_Khandava",
+   "assets": {
+    "megascans": [
+     "MS-dae56d09",
+     "MS-31b154e8",
+     "MS-fd9669f8"
+    ],
+    "polyhaven": [
+     "PO-sunset_forest",
+     "PO-river_walk_1"
+    ],
+    "built": [
+     "SET-forest_ruins"
+    ],
+    "freesound": [
+     "FS-622686",
+     "FS-669113"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "23903-23918",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E08-10-02",
+   "scene": "sc10",
+   "dur": 14,
+   "chars": [
+    "@draupadi",
+    "@subhadra"
+   ],
+   "beat": "setup",
+   "shot_type": "crowd",
+   "panel": "grove_festival",
+   "camera": "Wide, 35mm, slow crane",
+   "lens_mm": 35,
+   "camera_move": "crane down",
+   "action": "The party in the grove: music of flutes and drums, dancing and singing; Draupadi and Subhadra give away robes and ornaments.",
+   "frame": "Wide in the grove: women dancing between pavilions, musicians on mats, servants with trays; Draupadi and Subhadra small at a pavilion step handing out silks.",
+   "motion": [
+    "0-14s: crane down through branches into the festival."
+   ],
+   "sound": "Flutes, drums, laughter.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Crowd wide of the grove party. Driven by our L_Khandava grove render with PLAN-025 crowd sim; Draupadi and Subhadra are 3D renders on top. Wine kept off screen (see canon_check).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Khandava",
+   "assets": {
+    "megascans": [
+     "MS-dae56d09",
+     "MS-31b154e8",
+     "MS-fd9669f8"
+    ],
+    "polyhaven": [
+     "PO-sunset_forest"
+    ],
+    "built": [
+     "SET-forest_ruins"
+    ],
+    "planned": [
+     "PLAN-025"
+    ],
+    "freesound": [
+     "FS-703642",
+     "FS-608809"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "23919-23935",
+    "verdict": "dramatised"
+   }
+  },
+  {
+   "id": "E08-10-03",
+   "scene": "sc10",
+   "dur": 15,
+   "chars": [
+    "@krishna",
+    "@arjuna"
+   ],
+   "beat": "setup",
+   "shot_type": "two_shot",
+   "panel": "two_seats",
+   "camera": "Medium two-shot, 50mm, locked off",
+   "lens_mm": 50,
+   "camera_move": "locked off",
+   "action": "Krishna and Arjuna sit apart on two fine seats and talk of past deeds.",
+   "frame": "Medium two-shot in a quiet glade: Krishna and Arjuna on carved seats, both facing right toward the river; dappled light.",
+   "motion": [
+    "0-15s: quiet talk; Arjuna laughs; Krishna looks up, past camera right."
+   ],
+   "sound": "Music recedes; birds.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Khandava",
+   "assets": {
+    "megascans": [
+     "MS-dae56d09",
+     "MS-31b154e8",
+     "MS-fd9669f8"
+    ],
+    "polyhaven": [
+     "PO-sunset_forest"
+    ],
+    "built": [
+     "SET-forest_ruins"
+    ],
+    "mixamo": [
+     "MX-Sitting_Talking_fbx_Sitting_Talking"
+    ],
+    "freesound": [
+     "FS-669113"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "23939-23945",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E08-10-04",
+   "scene": "sc10",
+   "dur": 16,
+   "chars": [
+    "@agni",
+    "@krishna",
+    "@arjuna"
+   ],
+   "beat": "twist",
+   "shot_type": "sacred",
+   "panel": "golden_brahmana",
+   "camera": "Wide symmetrical, 28mm, locked off",
+   "lens_mm": 28,
+   "camera_move": "locked off",
+   "action": "A Brahmana tall as a sala tree comes toward them: skin like molten gold, beard bright yellow tinged with green, matted hair, dressed in rags, blazing like the morning sun. They rise.",
+   "frame": "Locked symmetrical frame: the Brahmana (Agni) walking into the glade from RIGHT, tall, gold-skinned, yellow-green beard, matted locks, rags; heat haze around him; Krishna and Arjuna rising LEFT.",
+   "motion": [
+    "0-8s: he walks in; leaves curl in the heat.",
+    "8-16s: the two rise and stand waiting."
+   ],
+   "sound": "Birds stop. A low roar like distant fire.",
+   "dialogue": [],
+   "grade": "S",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Khandava",
+   "assets": {
+    "megascans": [
+     "MS-dae56d09",
+     "MS-31b154e8",
+     "MS-fd9669f8"
+    ],
+    "polyhaven": [
+     "PO-sunset_forest"
+    ],
+    "built": [
+     "SET-forest_ruins",
+     "FX-sacred_ring"
+    ],
+    "freesound": [
+     "FS-779877",
+     "FS-474015"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "23945-23953",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E08-10-05",
+   "scene": "sc10",
+   "dur": 16,
+   "chars": [
+    "@agni"
+   ],
+   "beat": "reveal",
+   "shot_type": "hero_closeup",
+   "panel": "know_that_i_am_agni",
+   "camera": "Close-up, 85mm, slow push",
+   "lens_mm": 85,
+   "camera_move": "slow push-in",
+   "action": "The Brahmana asks for food, then reveals himself: he is Agni, and he wants the Khandava forest that Indra protects for the Naga Takshaka.",
+   "frame": "Close-up of Agni, tawny lotus eyes, gold skin with a flicker of flame light under it, the dark Khandava forest out of focus behind.",
+   "motion": [
+    "0-8s: 'I do not desire to eat ordinary food.'",
+    "8-16s: on 'Agni' a thin ring of flame light opens behind his head."
+   ],
+   "sound": "Fire roar swells and stops.",
+   "dialogue": [
+    {
+     "who": "@agni",
+     "line": "I do not desire to eat ordinary food. Know that I am Agni! Give me that food which suiteth me.",
+     "lang": "hi",
+     "lines": "23973-23974"
+    },
+    {
+     "who": "@agni",
+     "line": "I pray you to prevent those showers from descending, and any of the creatures from escaping.",
+     "lang": "hi",
+     "lines": "23986-23988"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Khandava",
+   "assets": {
+    "megascans": [
+     "MS-dae56d09",
+     "MS-31b154e8",
+     "MS-fd9669f8"
+    ],
+    "polyhaven": [
+     "PO-sunset_forest"
+    ],
+    "built": [
+     "SET-forest_ruins",
+     "FX-sun_fire"
+    ],
+    "freesound": [
+     "FS-779877",
+     "FS-636081"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "23965-23988",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E08-11-01",
+   "scene": "sc11",
+   "dur": 14,
+   "chars": [
+    "@agni"
+   ],
+   "beat": "setup",
+   "shot_type": "insert",
+   "panel": "swetaki_cards",
+   "camera": "Painted cards, 50mm on a flat, slow parallax",
+   "lens_mm": 50,
+   "camera_move": "parallax drift",
+   "action": "Painted-card flashback: King Swetaki's endless sacrifices; Agni drinks the butter of years and grows pale and sick.",
+   "frame": "Flat painted cards: a king at an altar with endless ladles of ghee; the fire god, drawn in mural style, growing pale, his flames thin and grey.",
+   "motion": [
+    "0-14s: three cards in parallax: the sacrifice, the endless pouring, Agni pale."
+   ],
+   "sound": "Agni VO; a slow drum.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Khandava",
+   "assets": {
+    "planned": [
+     "PLAN-088"
+    ],
+    "built": [
+     "UE-Fab_Materials"
+    ],
+    "freesound": [
+     "FS-608809"
+    ],
+    "india_pack": [
+     "havan_kund"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "24001-24133",
+    "verdict": "dramatised"
+   }
+  },
+  {
+   "id": "E08-11-02",
+   "scene": "sc11",
+   "dur": 16,
+   "chars": [
+    "@agni"
+   ],
+   "beat": "action",
+   "shot_type": "action",
+   "panel": "seven_times_quenched",
+   "camera": "Wide, 28mm, locked off with time-cuts",
+   "lens_mm": 28,
+   "camera_move": "locked off",
+   "action": "Agni blazes up in Khandava; elephants spray water from their trunks and many-hooded snakes spray water; the fire dies. Seven times.",
+   "frame": "Wide at the forest edge: a wall of flame rising; elephants in a line spraying water from trunks; hooded snakes in the grass spraying; the flame collapses to smoke.",
+   "motion": [
+    "0-10s: flame rises, the animals spray, flame falls.",
+    "10-16s: the same beat repeats in quick cuts, the count shown by seven flame-shapes dying (no text)."
+   ],
+   "sound": "Fire whoosh, elephant trumpets, water hiss.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Khandava",
+   "assets": {
+    "megascans": [
+     "MS-dae56d09",
+     "MS-31b154e8",
+     "MS-fd9669f8"
+    ],
+    "polyhaven": [
+     "PO-sunset_forest"
+    ],
+    "built": [
+     "SET-forest_ruins",
+     "QU-ultimateanimatedanimals"
+    ],
+    "sketchfab": [
+     "SK-12c72c7048",
+     "SK-4757c14fec",
+     "SK-6805de9639",
+     "SK-c1d8363fbd"
+    ],
+    "freesound": [
+     "FS-675436",
+     "FS-449051"
+    ],
+    "planned": [
+     "PLAN-042"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "24138-24148",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E08-11-03",
+   "scene": "sc11",
+   "dur": 14,
+   "chars": [
+    "@agni",
+    "@brahma"
+   ],
+   "beat": "twist",
+   "shot_type": "sacred",
+   "panel": "brahma_names_nara",
+   "camera": "Locked symmetrical, 35mm",
+   "lens_mm": 35,
+   "camera_move": "locked off",
+   "action": "Sick and angry, Agni goes to Brahma, who tells him that Nara and Narayana are on earth as Arjuna and Vasudeva.",
+   "frame": "Locked symmetrical: Brahma, four-faced, on a lotus seat in light; Agni kneeling before him in profile, flames low.",
+   "motion": [
+    "0-14s: Brahma speaks; two small lights (Nara and Narayana) rise from his palm."
+   ],
+   "sound": "Choral drone.",
+   "dialogue": [
+    {
+     "who": "@brahma",
+     "line": "Those old deities, Nara and Narayana, have become incarnate in the world of men. They are called on earth Arjuna and Vasudeva.",
+     "lang": "hi",
+     "lines": "24164-24167"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Khandava",
+   "assets": {
+    "planned": [
+     "PLAN-088"
+    ],
+    "built": [
+     "UE-Fab_Materials",
+     "FX-sacred_ring"
+    ],
+    "freesound": [
+     "FS-875778"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "24160-24171",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E08-11-04",
+   "scene": "sc11",
+   "dur": 14,
+   "chars": [
+    "@arjuna",
+    "@agni",
+    "@krishna"
+   ],
+   "beat": "setup",
+   "shot_type": "medium",
+   "panel": "arjuna_needs_a_bow",
+   "camera": "Medium, 50mm, locked off",
+   "lens_mm": 50,
+   "camera_move": "locked off",
+   "action": "Back in the grove, Arjuna answers Agni: he has celestial weapons but no bow equal to his strength, no endless arrows, no car fit to carry them.",
+   "frame": "Medium: Arjuna (LEFT) speaking with an open hand, Krishna behind him; Agni (RIGHT) listening, heat haze around him.",
+   "motion": [
+    "0-14s: Arjuna speaks; his hand opens to show it is empty."
+   ],
+   "sound": "Low drone; leaves.",
+   "dialogue": [
+    {
+     "who": "@arjuna",
+     "line": "I have no bow suited to the strength of my arms, and I require arrows that must never be exhausted.",
+     "lang": "hi",
+     "lines": "24178-24181"
+    }
+   ],
+   "grade": "B",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Khandava",
+   "assets": {
+    "megascans": [
+     "MS-dae56d09",
+     "MS-31b154e8",
+     "MS-fd9669f8"
+    ],
+    "polyhaven": [
+     "PO-sunset_forest"
+    ],
+    "built": [
+     "SET-forest_ruins"
+    ],
+    "mixamo": [
+     "MX-Talking_fbx_Talking"
+    ],
+    "freesound": [
+     "FS-266414"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "24174-24186",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E08-11-05",
+   "scene": "sc11",
+   "dur": 12,
+   "chars": [
+    "@arjuna"
+   ],
+   "beat": "resolution",
+   "shot_type": "hero_closeup",
+   "panel": "give_us_the_means",
+   "camera": "Close-up, 85mm, slow push",
+   "lens_mm": 85,
+   "camera_move": "slow push-in",
+   "action": "Arjuna promises all that courage can do, if Agni gives them the means.",
+   "frame": "Close-up of Arjuna, firm; the dark forest edge out of focus behind his right shoulder.",
+   "motion": [
+    "0-12s: slow push as he speaks."
+   ],
+   "sound": "Drone rises toward a held note.",
+   "dialogue": [
+    {
+     "who": "@arjuna",
+     "line": "We are ready to do all that manliness and prowess can do. Give us the means.",
+     "lang": "hi",
+     "lines": "24189-24190"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Khandava",
+   "assets": {
+    "megascans": [
+     "MS-dae56d09",
+     "MS-31b154e8",
+     "MS-fd9669f8"
+    ],
+    "polyhaven": [
+     "PO-sunset_forest"
+    ],
+    "built": [
+     "SET-forest_ruins"
+    ],
+    "freesound": [
+     "FS-473854"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "24188-24190",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E08-12-01",
+   "scene": "sc12",
+   "dur": 15,
+   "chars": [
+    "@varuna"
+   ],
+   "beat": "reveal",
+   "shot_type": "water",
+   "panel": "varuna_rises",
+   "camera": "Wide, 28mm, slow push over the river",
+   "lens_mm": 28,
+   "camera_move": "slow push-in",
+   "action": "Agni calls on Varuna, lord of the waters; the Yamuna's surface parts and light rises from below.",
+   "frame": "Wide over the Yamuna at late afternoon: the water still as glass, a ring of light spreading from the centre, the surface lifting.",
+   "motion": [
+    "0-10s: light spreads under the water.",
+    "10-15s: Varuna's crowned head breaks the surface."
+   ],
+   "sound": "Deep water swell, a rising choral drone.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "ai",
+   "route_note": "Water wide. Driven by our L_Khandava river render (first frame + depth) and a 3D water-surface sim pass; Varuna is a 3D character render composited on top, AI only moves the water.",
+   "matched_ue5_world": "/Game/Unbuilt/L_Khandava",
+   "assets": {
+    "polyhaven": [
+     "PO-river_walk_1",
+     "PO-near_the_river_02"
+    ],
+    "megascans": [
+     "MS-78199825"
+    ],
+    "built": [
+     "UE-Fab_Lotus_Swamp",
+     "FX-sacred_ring"
+    ],
+    "freesound": [
+     "FS-790541",
+     "FS-474015"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "24202-24208",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E08-12-02",
+   "scene": "sc12",
+   "dur": 16,
+   "chars": [
+    "@varuna",
+    "@agni",
+    "@arjuna"
+   ],
+   "beat": "climax",
+   "shot_type": "sacred",
+   "panel": "gandiva_given",
+   "camera": "Locked symmetrical, 35mm",
+   "lens_mm": 35,
+   "camera_move": "locked off",
+   "action": "Varuna gives Arjuna the bow Gandiva, equal to a hundred thousand bows, and two quivers that never empty.",
+   "frame": "Locked symmetrical frame at the water's edge: Varuna (RIGHT, standing in the river, crowned, blue-green) holding out a great bow across both palms; Agni beside him; Arjuna (LEFT) stepping forward with joined palms.",
+   "motion": [
+    "0-8s: Agni asks; Varuna lifts the bow.",
+    "8-16s: Arjuna receives it; two quivers are set at his feet."
+   ],
+   "sound": "Choral drone; a deep resonant string tone as he touches the bow.",
+   "dialogue": [
+    {
+     "who": "@agni",
+     "line": "Partha will achieve a great task with Gandiva, and Vasudeva also with the discus!",
+     "lang": "hi",
+     "lines": "24210-24211"
+    },
+    {
+     "who": "@varuna",
+     "line": "Well, I am giving them.",
+     "lang": "hi",
+     "lines": "24212-24213"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Khandava",
+   "assets": {
+    "built": [
+     "SM_krk_arjuna_chariot",
+     "SM_krk_ape_banner",
+     "SM_krk_horse_white",
+     "SM_krk_great_bow",
+     "FX-sacred_ring"
+    ],
+    "planned": [
+     "PLAN-020",
+     "PLAN-024"
+    ],
+    "freesound": [
+     "FS-474015",
+     "FS-875778"
+    ],
+    "india_pack": [
+     "bow_gandiva",
+     "quiver"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "24208-24221",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E08-12-03",
+   "scene": "sc12",
+   "dur": 15,
+   "chars": [
+    "@arjuna"
+   ],
+   "beat": "reveal",
+   "shot_type": "wide_action",
+   "panel": "ape_banner_car",
+   "camera": "Wide, 28mm, slow crane up to the banner",
+   "lens_mm": 28,
+   "camera_move": "crane up",
+   "action": "Varuna gives the car made by Viswakarman, yoked to white horses of the Gandharvas, with a golden flagstaff on which sits a fierce celestial ape.",
+   "frame": "Wide on the bank: a gold chariot glowing like an evening cloud, four silver-white horses in gold trappings, a tall golden flagstaff; at the top, a fierce ape crouches as if alive.",
+   "motion": [
+    "0-8s: crane up the wheel and the horses.",
+    "8-15s: up the flagstaff; the ape's eyes catch the low sun."
+   ],
+   "sound": "Horses snort, harness bells, a low roar from the banner.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Khandava",
+   "assets": {
+    "built": [
+     "SM_krk_arjuna_chariot",
+     "SM_krk_ape_banner",
+     "SM_krk_horse_white",
+     "SM_krk_great_bow"
+    ],
+    "planned": [
+     "PLAN-020",
+     "PLAN-024"
+    ],
+    "freesound": [
+     "FS-479701",
+     "FS-473854"
+    ],
+    "india_pack": [
+     "ratha"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "24221-24239",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E08-12-04",
+   "scene": "sc12",
+   "dur": 14,
+   "chars": [
+    "@arjuna"
+   ],
+   "beat": "climax",
+   "shot_type": "action",
+   "panel": "stringing_gandiva",
+   "camera": "Close-up to medium, 50mm, push in then hold",
+   "lens_mm": 50,
+   "camera_move": "push-in",
+   "action": "Arjuna walks round the car, bows to the gods, mounts, and strings Gandiva with force; all who hear the sound tremble.",
+   "frame": "Medium on the car platform: Arjuna in mail, gloved, bracing Gandiva against his foot and bending it to string it.",
+   "motion": [
+    "0-6s: he bows and mounts.",
+    "6-11s: he bends the bow; the string slips into the notch.",
+    "11-14s: he plucks it once; a ring of air ripples out over the water."
+   ],
+   "sound": "The bowstring note, huge and clean, then silence.",
+   "dialogue": [],
+   "grade": "S",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Khandava",
+   "assets": {
+    "built": [
+     "SM_krk_arjuna_chariot",
+     "SM_krk_ape_banner",
+     "SM_krk_horse_white",
+     "SM_krk_great_bow",
+     "FX-shockwave"
+    ],
+    "planned": [
+     "PLAN-020",
+     "PLAN-024"
+    ],
+    "mixamo": [
+     "MX-Pro_Longbow_Pack_zip_standing_draw_arrow",
+     "MX-Pro_Longbow_Pack_zip_standing_aim_overdr"
+    ],
+    "freesound": [
+     "FS-583725",
+     "FS-679720"
+    ],
+    "india_pack": [
+     "bow_gandiva"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "24239-24250",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E08-12-05",
+   "scene": "sc12",
+   "dur": 15,
+   "chars": [
+    "@krishna",
+    "@agni",
+    "@varuna"
+   ],
+   "beat": "reveal",
+   "shot_type": "sacred",
+   "panel": "discus_and_mace",
+   "camera": "Locked symmetrical, 35mm",
+   "lens_mm": 35,
+   "camera_move": "locked off",
+   "action": "Agni gives Krishna a fiery discus with an iron centre that returns to his hand; Varuna adds the mace Kaumodaki.",
+   "frame": "Locked symmetrical: Krishna (LEFT, facing right) with right hand raised; a discus of fire with an iron hub turning above his fingers; Varuna holding out a heavy mace; Agni behind in heat haze.",
+   "motion": [
+    "0-8s: the discus settles above Krishna's finger, spinning.",
+    "8-15s: he takes the mace in his left hand."
+   ],
+   "sound": "Hum of the spinning discus; a thunder-like low note for the mace.",
+   "dialogue": [
+    {
+     "who": "@agni",
+     "line": "Hurled by thee at thy foes, this weapon will slay the enemy and come back into thy hands.",
+     "lang": "hi",
+     "lines": "24257-24259"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Khandava",
+   "assets": {
+    "built": [
+     "SM_krk_arjuna_chariot",
+     "SM_krk_ape_banner",
+     "SM_krk_horse_white",
+     "SM_krk_great_bow",
+     "SM_krk_gada",
+     "FX-sun_fire"
+    ],
+    "planned": [
+     "PLAN-020",
+     "PLAN-024"
+    ],
+    "freesound": [
+     "FS-875778",
+     "FS-679720"
+    ],
+    "india_pack": [
+     "chakra",
+     "gada"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "24250-24261",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E08-12-06",
+   "scene": "sc12",
+   "dur": 15,
+   "chars": [
+    "@arjuna",
+    "@krishna",
+    "@agni"
+   ],
+   "beat": "resolution",
+   "shot_type": "two_shot",
+   "panel": "blaze_forth",
+   "camera": "Two-shot, 40mm, slow push",
+   "lens_mm": 40,
+   "camera_move": "slow push-in",
+   "action": "Armed, the two promise to help; Arjuna tells Agni to blaze as he likes.",
+   "frame": "Two-shot: Arjuna and Krishna side by side, both facing right toward Agni and the forest beyond, Gandiva in Arjuna's hand, the discus at Krishna's finger.",
+   "motion": [
+    "0-15s: push in as Arjuna speaks; behind them the light turns orange."
+   ],
+   "sound": "Drone swells toward the fire.",
+   "dialogue": [
+    {
+     "who": "@arjuna",
+     "line": "Blaze thou forth as thou likest, surrounding this large forest on every side. We are quite able to help thee.",
+     "lang": "hi",
+     "lines": "24271-24273"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Khandava",
+   "assets": {
+    "built": [
+     "SM_krk_arjuna_chariot",
+     "SM_krk_ape_banner",
+     "SM_krk_horse_white",
+     "SM_krk_great_bow"
+    ],
+    "planned": [
+     "PLAN-020",
+     "PLAN-024"
+    ],
+    "freesound": [
+     "FS-473854"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "24262-24273",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E08-13-01",
+   "scene": "sc13",
+   "dur": 16,
+   "chars": [
+    "@agni"
+   ],
+   "beat": "action",
+   "shot_type": "establishing_wide",
+   "panel": "seven_flames",
+   "camera": "Extreme wide, 21mm, slow push from the sky",
+   "lens_mm": 21,
+   "camera_move": "slow push-in",
+   "action": "Agni takes his fullest form and rings the forest with his seven flames; Khandava blazes like Meru catching the sun.",
+   "frame": "Extreme wide from high above: the whole Khandava forest ringed by seven tongues of fire that close around it; the centre a mountain of flame and smoke against an orange sky.",
+   "motion": [
+    "0-8s: the seven flames run round the forest edge.",
+    "8-16s: the ring closes; the blaze climbs like a mountain."
+   ],
+   "sound": "A roar like clouds; crackle building to a wall of sound.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "ai",
+   "route_note": "Establishing wide. Driven by our L_Khandava render with the Niagara fire and smoke sim (UE-TorchFire, UE-Vefects, PLAN-082) as first frame + depth; AI adds only smoke drift. Agni's flame-form is a 3D/FX layer on top.",
+   "matched_ue5_world": "/Game/Unbuilt/L_Khandava",
+   "assets": {
+    "megascans": [
+     "MS-dae56d09",
+     "MS-31b154e8",
+     "MS-fd9669f8",
+     "MS-35259aaa",
+     "MS-06a51e44",
+     "MS-c8978e52"
+    ],
+    "polyhaven": [
+     "PO-sunset_forest"
+    ],
+    "built": [
+     "SET-forest_ruins",
+     "UE-TorchFire",
+     "UE-Vefects",
+     "FX-sun_fire"
+    ],
+    "planned": [
+     "PLAN-082"
+    ],
+    "freesound": [
+     "FS-868895",
+     "FS-223610",
+     "FS-636081"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "24277-24285",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E08-13-02",
+   "scene": "sc13",
+   "dur": 14,
+   "chars": [
+    "@arjuna",
+    "@krishna"
+   ],
+   "beat": "setup",
+   "shot_type": "wide_action",
+   "panel": "two_cars_one_ring",
+   "camera": "Top-down, 24mm, slow rotation",
+   "lens_mm": 24,
+   "camera_move": "slow rotate",
+   "action": "The two cars take opposite sides of the forest and move so fast they seem one car and one warrior.",
+   "frame": "Top-down over the ring of fire: Arjuna's ape-banner car on the LEFT edge, Krishna's car on the far right edge, both circling; smoke in the middle.",
+   "motion": [
+    "0-14s: slow rotation as the two cars race round the ring."
+   ],
+   "sound": "Wheels, hooves, wind of the fire.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Khandava",
+   "assets": {
+    "built": [
+     "SM_krk_arjuna_chariot",
+     "SM_krk_ape_banner",
+     "SM_krk_horse_white",
+     "SM_krk_great_bow",
+     "UE-TorchFire",
+     "UE-Vefects",
+     "FX-sun_fire"
+    ],
+    "planned": [
+     "PLAN-020",
+     "PLAN-024",
+     "PLAN-082"
+    ],
+    "megascans": [
+     "MS-35259aaa",
+     "MS-06a51e44",
+     "MS-c8978e52"
+    ],
+    "freesound": [
+     "FS-342329",
+     "FS-868895"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "24297-24303",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E08-13-03",
+   "scene": "sc13",
+   "dur": 18,
+   "chars": [],
+   "beat": "accident",
+   "shot_type": "crowd",
+   "panel": "animals_flee",
+   "camera": "Wide, 28mm, low, tracking with the herd",
+   "lens_mm": 28,
+   "camera_move": "tracking right",
+   "action": "Deer, elephants, monkeys and birds run from the fire through the smoke; we cut before any reach the ring.",
+   "frame": "Low wide inside the burning forest: a herd of chital deer and a family of elephants running through smoke toward the light at the edge; monkeys in the canopy, birds rising. No animal burns on screen.",
+   "motion": [
+    "0-10s: track with the running herd.",
+    "10-18s: they vanish into white smoke; cut on the smoke."
+   ],
+   "sound": "Hooves, elephant trumpets, bird cries, fire roar.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Crowd of animals. Driven by our herd-sim render (QU-ultimateanimatedanimals, SK deer and elephant) in L_Khandava with the fire sim; AI adds smoke and motion blur only. No death or injury is rendered.",
+   "matched_ue5_world": "/Game/Unbuilt/L_Khandava",
+   "assets": {
+    "megascans": [
+     "MS-dae56d09",
+     "MS-31b154e8",
+     "MS-fd9669f8"
+    ],
+    "polyhaven": [
+     "PO-sunset_forest"
+    ],
+    "built": [
+     "SET-forest_ruins",
+     "QU-ultimateanimatedanimals"
+    ],
+    "sketchfab": [
+     "SK-12c72c7048",
+     "SK-4757c14fec",
+     "SK-6805de9639"
+    ],
+    "freesound": [
+     "FS-675436",
+     "FS-818986",
+     "FS-779877"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "24304-24307",
+    "verdict": "dramatised"
+   }
+  },
+  {
+   "id": "E08-13-04",
+   "scene": "sc13",
+   "dur": 15,
+   "chars": [
+    "@indra"
+   ],
+   "beat": "twist",
+   "shot_type": "sky",
+   "panel": "gods_ask_indra",
+   "camera": "Wide, 24mm, tilt up through smoke",
+   "lens_mm": 24,
+   "camera_move": "tilt up",
+   "action": "The smoke reaches the sky; the gods go to Indra and ask if the end of the world has come.",
+   "frame": "Wide tilt from the smoke column up into the clouds above: shapes of the gods in cloud light gathered round Indra, gold-armoured, thunderbolt in hand.",
+   "motion": [
+    "0-8s: tilt up the smoke.",
+    "8-15s: the cloud opens on Indra and the gods."
+   ],
+   "sound": "Fire roar drops away into wind; voices in echo.",
+   "dialogue": [
+    {
+     "who": "gods (chorus)",
+     "line": "Why doth Agni burn these creatures below? Hath the time come for the destruction of the world?",
+     "lang": "hi",
+     "lines": "24328-24330"
+    }
+   ],
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Sky shot. Driven by our sky-dome render (PO-kloppenheim_06_puresky) and the L_Khandava smoke column; Indra and the gods are 3D renders composited on top, AI moves only cloud and smoke.",
+   "matched_ue5_world": "/Game/Unbuilt/L_Khandava",
+   "assets": {
+    "polyhaven": [
+     "PO-kloppenheim_06_puresky",
+     "PO-qwantani_dusk_2_puresky"
+    ],
+    "built": [
+     "FX-lightning",
+     "UE-M5VFXVOL2"
+    ],
+    "freesound": [
+     "FS-796529"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "24324-24330",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E08-13-05",
+   "scene": "sc13",
+   "dur": 22,
+   "chars": [
+    "@indra"
+   ],
+   "beat": "action",
+   "shot_type": "sky",
+   "panel": "rain_dries_in_air",
+   "camera": "Extreme wide, 21mm, locked off",
+   "lens_mm": 21,
+   "camera_move": "locked off",
+   "action": "Indra covers the sky with clouds and pours rain, but the heat dries it in the air; he gathers heavier clouds and the downpour fights the flames.",
+   "frame": "Extreme wide: black clouds over the burning forest; rain falling and turning to steam halfway down; then heavier rain and lightning over smoke.",
+   "motion": [
+    "0-10s: rain falls and vanishes into steam above the fire.",
+    "10-22s: the sky darkens further; a heavier downpour; flames and rain contend in smoke and lightning."
+   ],
+   "sound": "Thunder, hiss of steam, heavy rain over fire.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Sky and weather wide. Driven by our L_Khandava fire render plus a rain and steam sim pass (first frame + depth); lightning is FX-lightning drawn on top; Indra's small figure in cloud stays 3D.",
+   "matched_ue5_world": "/Game/Unbuilt/L_Khandava",
+   "assets": {
+    "polyhaven": [
+     "PO-kloppenheim_06_puresky",
+     "PO-qwantani_dusk_2_puresky"
+    ],
+    "built": [
+     "FX-lightning",
+     "UE-M5VFXVOL2",
+     "UE-TorchFire",
+     "UE-Vefects",
+     "FX-sun_fire"
+    ],
+    "megascans": [
+     "MS-35259aaa",
+     "MS-06a51e44",
+     "MS-c8978e52"
+    ],
+    "planned": [
+     "PLAN-082"
+    ],
+    "freesound": [
+     "FS-253079",
+     "FS-242015",
+     "FS-671409"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "24334-24346",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E08-14-01",
+   "scene": "sc14",
+   "dur": 16,
+   "chars": [
+    "@arjuna"
+   ],
+   "beat": "action",
+   "shot_type": "action",
+   "panel": "roof_of_arrows",
+   "camera": "Low angle, 24mm, tilt up",
+   "lens_mm": 24,
+   "camera_move": "tilt up",
+   "action": "Arjuna answers Indra's rain with his own rain of arrows; the sky over Khandava is roofed with arrows like a fog, and the rain stops.",
+   "frame": "Low angle: Arjuna on his car (LEFT, facing right and up) drawing Gandiva again and again; above him a spreading canopy of white-blue arrow streaks covers the sky; rain splashes on it and stops.",
+   "motion": [
+    "0-8s: rapid draws.",
+    "8-16s: tilt up to the arrow canopy closing; rain ends."
+   ],
+   "sound": "Bowstring rhythm, arrow whips, rain cut off.",
+   "dialogue": [],
+   "grade": "S",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Khandava",
+   "assets": {
+    "built": [
+     "SM_krk_arjuna_chariot",
+     "SM_krk_ape_banner",
+     "SM_krk_horse_white",
+     "SM_krk_great_bow",
+     "FX-arrow_streak",
+     "SM_krk_arrow_cluster"
+    ],
+    "planned": [
+     "PLAN-020",
+     "PLAN-024"
+    ],
+    "mixamo": [
+     "MX-Pro_Longbow_Pack_zip_standing_draw_arrow",
+     "MX-Pro_Longbow_Pack_zip_standing_aim_overdr"
+    ],
+    "freesound": [
+     "FS-675820",
+     "FS-253079"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "24358-24363",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E08-14-02",
+   "scene": "sc14",
+   "dur": 18,
+   "chars": [
+    "@arjuna",
+    "@aswasena",
+    "@indra"
+   ],
+   "beat": "twist",
+   "shot_type": "action",
+   "panel": "aswasena_escapes",
+   "camera": "Medium to wide, 35mm, whip pan",
+   "lens_mm": 35,
+   "camera_move": "whip pan",
+   "action": "Aswasena, Takshaka's son, cannot get out; his mother swallows him to carry him away and rises; Arjuna's arrow strikes her and she falls into the smoke; Indra's wind stuns Arjuna, and Aswasena slips away.",
+   "frame": "Smoke-filled clearing: a great serpent rising out of the burning ground, a smaller serpent's tail still at her mouth; Arjuna (LEFT) drawing; a white-blue arrow streak crossing her silhouette.",
+   "motion": [
+    "0-6s: the serpent rises.",
+    "6-9s: arrow of light crosses her; her silhouette drops into smoke (no wound shown).",
+    "9-14s: a blast of wind slams Arjuna; his eyes close.",
+    "14-18s: the young serpent's green-gold eye, then his tail vanishing into a crack in the earth."
+   ],
+   "sound": "Hiss, arrow, wind roar, sudden muffled silence.",
+   "dialogue": [],
+   "grade": "S",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Khandava",
+   "assets": {
+    "megascans": [
+     "MS-dae56d09",
+     "MS-31b154e8",
+     "MS-fd9669f8",
+     "MS-35259aaa",
+     "MS-06a51e44",
+     "MS-c8978e52"
+    ],
+    "polyhaven": [
+     "PO-sunset_forest"
+    ],
+    "built": [
+     "SET-forest_ruins",
+     "UE-TorchFire",
+     "UE-Vefects",
+     "FX-sun_fire",
+     "FX-arrow_streak",
+     "FX-shockwave"
+    ],
+    "planned": [
+     "PLAN-082",
+     "PLAN-042"
+    ],
+    "freesound": [
+     "FS-675820",
+     "FS-796529"
+    ],
+    "sketchfab": [
+     "SK-c1d8363fbd"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "24364-24377",
+    "verdict": "dramatised"
+   }
+  },
+  {
+   "id": "E08-14-03",
+   "scene": "sc14",
+   "dur": 14,
+   "chars": [
+    "@arjuna",
+    "@krishna",
+    "@agni"
+   ],
+   "beat": "reaction",
+   "shot_type": "hero_closeup",
+   "panel": "never_famous",
+   "camera": "Close-up, 85mm, locked off",
+   "lens_mm": 85,
+   "camera_move": "locked off",
+   "action": "Arjuna, Krishna and Agni curse the serpent that escaped by a trick.",
+   "frame": "Close-up of Arjuna recovering, sweat and soot, Krishna's face at his shoulder, Agni's flame light on both.",
+   "motion": [
+    "0-14s: Arjuna opens his eyes, anger rising; the three speak the curse together."
+   ],
+   "sound": "Fire roar returns; drone.",
+   "dialogue": [
+    {
+     "who": "@arjuna",
+     "line": "Never shalt thou be famous!",
+     "lang": "hi",
+     "lines": "24380-24382"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Khandava",
+   "assets": {
+    "megascans": [
+     "MS-dae56d09",
+     "MS-31b154e8",
+     "MS-fd9669f8"
+    ],
+    "polyhaven": [
+     "PO-sunset_forest"
+    ],
+    "built": [
+     "SET-forest_ruins"
+    ],
+    "freesound": [
+     "FS-473854",
+     "FS-779877"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "24377-24382",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E08-14-04",
+   "scene": "sc14",
+   "dur": 18,
+   "chars": [
+    "@arjuna"
+   ],
+   "beat": "action",
+   "shot_type": "sky",
+   "panel": "vayavya_clears",
+   "camera": "Extreme wide, 21mm, locked off",
+   "lens_mm": 21,
+   "camera_move": "locked off",
+   "action": "Indra's winds churn the oceans and pile up clouds full of thunder; Arjuna looses the Vayavya weapon, the clouds are torn apart, the sky clears and the sun returns.",
+   "frame": "Extreme wide: a towering storm front over the burning forest; a single white-blue streak rising from Arjuna's car (small, LEFT); the clouds shear apart in a ring.",
+   "motion": [
+    "0-8s: lightning, wind, the storm building.",
+    "8-12s: the Vayavya streak rises.",
+    "12-18s: the clouds tear open; clear sky and sun."
+   ],
+   "sound": "Thunder, a rising wind note, then sudden calm and a cool breeze.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "ai",
+   "route_note": "Sky wide. Driven by our sky-dome and storm render (first frame + depth); the Vayavya streak and shock ring are hand-drawn FX (FX-arrow_streak, FX-shockwave), Arjuna's car is a 3D render on top.",
+   "matched_ue5_world": "/Game/Unbuilt/L_Khandava",
+   "assets": {
+    "polyhaven": [
+     "PO-kloppenheim_06_puresky",
+     "PO-qwantani_dusk_2_puresky"
+    ],
+    "built": [
+     "FX-lightning",
+     "UE-M5VFXVOL2",
+     "FX-shockwave",
+     "FX-arrow_streak"
+    ],
+    "freesound": [
+     "FS-698568",
+     "FS-242015",
+     "FS-587784"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "24386-24397",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E08-14-05",
+   "scene": "sc14",
+   "dur": 16,
+   "chars": [
+    "@indra",
+    "@arjuna",
+    "@krishna"
+   ],
+   "beat": "climax",
+   "shot_type": "action",
+   "panel": "gods_attack",
+   "camera": "Wide to medium, 28mm, push in",
+   "lens_mm": 28,
+   "camera_move": "push-in",
+   "action": "Indra on his white elephant hurls the thunderbolt; the gods take up their weapons and rush down; Arjuna and Krishna wait calmly, bows in hand, and drive them back.",
+   "frame": "Wide: Indra HIGH RIGHT on a white elephant in the clouds, arm back with the thunderbolt; behind him the gods with mace, club, noose, lance; LOW LEFT Arjuna and Krishna on their cars, bows ready.",
+   "motion": [
+    "0-6s: Indra hurls; lightning flares.",
+    "6-11s: the gods descend.",
+    "11-16s: arrows of light rise and the gods' ranks break and pull back into cloud."
+   ],
+   "sound": "Thunder crack, choral roar, bowstrings.",
+   "dialogue": [],
+   "grade": "S",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Khandava",
+   "assets": {
+    "polyhaven": [
+     "PO-kloppenheim_06_puresky",
+     "PO-qwantani_dusk_2_puresky"
+    ],
+    "built": [
+     "FX-lightning",
+     "UE-M5VFXVOL2",
+     "SM_krk_arjuna_chariot",
+     "SM_krk_ape_banner",
+     "SM_krk_horse_white",
+     "SM_krk_great_bow",
+     "FX-lightning_wrap",
+     "FX-impact_card"
+    ],
+    "planned": [
+     "PLAN-020",
+     "PLAN-024"
+    ],
+    "freesound": [
+     "FS-242015",
+     "FS-679720"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "24420-24450",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E08-14-06",
+   "scene": "sc14",
+   "dur": 18,
+   "chars": [
+    "@indra",
+    "@arjuna"
+   ],
+   "beat": "climax",
+   "shot_type": "action",
+   "panel": "mandara_peak",
+   "camera": "Wide, 24mm, tilt down with the falling peak",
+   "lens_mm": 24,
+   "camera_move": "tilt down",
+   "action": "Indra tears a peak of Mandara, trees and all, and hurls it; Arjuna's arrows split it into a thousand pieces that fall like stars.",
+   "frame": "Wide: a whole mountain peak with trees on it hurtling down from the RIGHT sky; Arjuna (LEFT) drawing to his ear.",
+   "motion": [
+    "0-6s: the peak falls toward camera.",
+    "6-10s: a fan of fire-tipped arrows strikes it.",
+    "10-18s: it bursts into a thousand glowing pieces raining down like planets."
+   ],
+   "sound": "Rumble, a crack, then a long rain of stones.",
+   "dialogue": [],
+   "grade": "S",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Khandava",
+   "assets": {
+    "polyhaven": [
+     "PO-kloppenheim_06_puresky",
+     "PO-qwantani_dusk_2_puresky"
+    ],
+    "built": [
+     "FX-lightning",
+     "UE-M5VFXVOL2",
+     "FX-flash",
+     "FX-dust_burst"
+    ],
+    "mixamo": [
+     "MX-Pro_Longbow_Pack_zip_standing_draw_arrow",
+     "MX-Pro_Longbow_Pack_zip_standing_aim_overdr"
+    ],
+    "freesound": [
+     "FS-636081",
+     "FS-796529"
+    ],
+    "megascans": [
+     "MS-975dd55b"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "24451-24464",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E08-15-01",
+   "scene": "sc15",
+   "dur": 14,
+   "chars": [
+    "@indra"
+   ],
+   "beat": "reveal",
+   "shot_type": "sacred",
+   "panel": "unseen_voice",
+   "camera": "Locked symmetrical, 35mm, slow push",
+   "lens_mm": 35,
+   "camera_move": "slow push-in",
+   "action": "An unseen voice tells Indra that Takshaka was not there, that Krishna and Arjuna are Nara and Narayana, and that Khandava's end is ordained; Indra lets go his anger and the gods withdraw.",
+   "frame": "Locked symmetrical sky frame: Indra on the white elephant centred in a break of cloud, head lifted to a light with no source; the gods behind him turning away.",
+   "motion": [
+    "0-8s: the voice; Indra listens.",
+    "8-14s: he lowers the thunderbolt and turns; the gods follow him into cloud."
+   ],
+   "sound": "A deep voice in reverb; choral swell; thunder rolling away.",
+   "dialogue": [
+    {
+     "who": "voice from the sky",
+     "line": "Vasudeva and Arjuna are Nara and Narayana, those gods of old heard of in heaven.",
+     "lang": "hi",
+     "lines": "24510-24511"
+    },
+    {
+     "who": "voice from the sky",
+     "line": "The destruction of Khandava hath been ordained by Fate!",
+     "lang": "hi",
+     "lines": "24517"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Khandava",
+   "assets": {
+    "polyhaven": [
+     "PO-kloppenheim_06_puresky",
+     "PO-qwantani_dusk_2_puresky"
+    ],
+    "built": [
+     "FX-lightning",
+     "UE-M5VFXVOL2",
+     "FX-sacred_ring"
+    ],
+    "freesound": [
+     "FS-875778"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "24503-24520",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E08-15-02",
+   "scene": "sc15",
+   "dur": 18,
+   "chars": [
+    "@maya",
+    "@agni",
+    "@krishna",
+    "@arjuna"
+   ],
+   "beat": "climax",
+   "shot_type": "action",
+   "panel": "maya_spared",
+   "camera": "Medium, 35mm, handheld then lock",
+   "lens_mm": 35,
+   "camera_move": "handheld",
+   "action": "The Asura Maya runs from Takshaka's burning home; Agni pursues him and Krishna raises the discus; Maya cries to Arjuna, who answers 'Fear not!', and both stay their hands.",
+   "frame": "Medium in smoke: Maya, a lean Asura craftsman (RIGHT), running toward camera; behind him Agni with matted fire-hair; Krishna (LEFT) with the discus raised; Arjuna stepping forward with an open palm.",
+   "motion": [
+    "0-8s: Maya runs, Agni behind.",
+    "8-12s: 'Run to me, O Arjuna!'",
+    "12-18s: 'Fear not!'; the discus stops; Agni's flames part around Maya."
+   ],
+   "sound": "Fire roar, running steps, the discus hum stopping.",
+   "dialogue": [
+    {
+     "who": "@maya",
+     "line": "Run to me, O Arjuna, and protect me!",
+     "lang": "hi",
+     "lines": "24561"
+    },
+    {
+     "who": "@arjuna",
+     "line": "Fear not!",
+     "lang": "hi",
+     "lines": "24562"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Khandava",
+   "assets": {
+    "megascans": [
+     "MS-dae56d09",
+     "MS-31b154e8",
+     "MS-fd9669f8",
+     "MS-35259aaa",
+     "MS-06a51e44",
+     "MS-c8978e52"
+    ],
+    "polyhaven": [
+     "PO-sunset_forest"
+    ],
+    "built": [
+     "SET-forest_ruins",
+     "UE-TorchFire",
+     "UE-Vefects",
+     "FX-sun_fire"
+    ],
+    "planned": [
+     "PLAN-082"
+    ],
+    "freesound": [
+     "FS-779877",
+     "FS-473854"
+    ],
+    "india_pack": [
+     "chakra"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "24555-24565",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E08-15-03",
+   "scene": "sc15",
+   "dur": 14,
+   "chars": [],
+   "beat": "transition",
+   "shot_type": "establishing_wide",
+   "panel": "fifteen_days",
+   "camera": "Extreme wide, 21mm, locked off (time-lapse)",
+   "lens_mm": 21,
+   "camera_move": "locked off",
+   "action": "The forest burns for fifteen days; day and night pass over smoke until only ash and black trunks remain.",
+   "frame": "Extreme wide from the river bank: the forest glowing at night, smoking by day, again and again, until a grey plain of ash and standing black trunks under a pale sky.",
+   "motion": [
+    "0-14s: time-lapse of day-night cycles over the burning forest to ash."
+   ],
+   "sound": "Fire fading to wind; a single bird.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Establishing time-lapse. Built from our L_Khandava renders at fire stages 1-4 and the burnt-out state (first and last frames + depth); AI only blends smoke and light between them. No bodies anywhere in the ash.",
+   "matched_ue5_world": "/Game/Unbuilt/L_Khandava",
+   "assets": {
+    "megascans": [
+     "MS-dae56d09",
+     "MS-31b154e8",
+     "MS-fd9669f8",
+     "MS-35259aaa",
+     "MS-06a51e44",
+     "MS-c8978e52",
+     "MS-dc84b63d"
+    ],
+    "polyhaven": [
+     "PO-sunset_forest"
+    ],
+    "built": [
+     "SET-forest_ruins",
+     "UE-TorchFire",
+     "UE-Vefects",
+     "FX-sun_fire"
+    ],
+    "planned": [
+     "PLAN-082"
+    ],
+    "freesound": [
+     "FS-669113",
+     "FS-474015"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "24569-24572, 25081-25082",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E08-15-04",
+   "scene": "sc15",
+   "dur": 16,
+   "chars": [
+    "@indra",
+    "@arjuna",
+    "@krishna"
+   ],
+   "beat": "resolution",
+   "shot_type": "sacred",
+   "panel": "indras_boons",
+   "camera": "Locked symmetrical, 35mm",
+   "lens_mm": 35,
+   "camera_move": "locked off",
+   "action": "Indra comes down with the Maruts and offers boons: Arjuna asks for Indra's weapons and is told they will come at the right time; Krishna asks that his friendship with Arjuna be eternal.",
+   "frame": "Locked symmetrical: Indra descending in soft light, centre; Arjuna and Krishna kneeling LEFT and RIGHT of centre on ash-grey ground, facing him.",
+   "motion": [
+    "0-8s: Indra speaks; Arjuna asks.",
+    "8-16s: Krishna asks; Indra raises his hand in grant."
+   ],
+   "sound": "Choral drone, wind chimes.",
+   "dialogue": [
+    {
+     "who": "@indra",
+     "line": "Ye have achieved a feat that a celestial even could not. Ask ye each a boon.",
+     "lang": "hi",
+     "lines": "25064-25066"
+    },
+    {
+     "who": "@indra",
+     "line": "When the great god becomes pleased with thee, I will give thee all my weapons.",
+     "lang": "hi",
+     "lines": "25072-25073 (see canon_check note on 'Madhava')"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Khandava",
+   "assets": {
+    "polyhaven": [
+     "PO-kloppenheim_06_puresky",
+     "PO-qwantani_dusk_2_puresky"
+    ],
+    "built": [
+     "FX-lightning",
+     "UE-M5VFXVOL2",
+     "FX-sacred_ring"
+    ],
+    "freesound": [
+     "FS-868929",
+     "FS-875778"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "25063-25080",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E08-15-05",
+   "scene": "sc15",
+   "dur": 14,
+   "chars": [
+    "@krishna",
+    "@arjuna",
+    "@maya"
+   ],
+   "beat": "resolution",
+   "shot_type": "water",
+   "panel": "river_bank_rest",
+   "camera": "Extreme wide, 24mm, slow pull back",
+   "lens_mm": 24,
+   "camera_move": "slow pull-out",
+   "action": "Arjuna, Krishna and Maya sit down together on the bank of a river at dusk.",
+   "frame": "Extreme wide at dusk: a quiet river, three small figures seated on the bank (LEFT), the burnt forest a dark line far behind under a violet sky.",
+   "motion": [
+    "0-14s: slow pull back over the water as the light goes."
+   ],
+   "sound": "River, evening insects, a single flute.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Water wide at dusk. Driven by our L_Khandava river render (first frame + depth); the three seated figures are 3D renders composited on top.",
+   "matched_ue5_world": "/Game/Unbuilt/L_Khandava",
+   "assets": {
+    "polyhaven": [
+     "PO-river_walk_1",
+     "PO-near_the_river_02"
+    ],
+    "megascans": [
+     "MS-78199825"
+    ],
+    "built": [
+     "UE-Fab_Lotus_Swamp"
+    ],
+    "freesound": [
+     "FS-658081",
+     "FS-711031"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "25084-25089",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E08-15-06",
+   "scene": "sc15",
+   "dur": 14,
+   "chars": [
+    "@aswasena"
+   ],
+   "beat": "reveal",
+   "shot_type": "insert",
+   "panel": "six_survivors",
+   "camera": "Macro insert, 100mm, slow push down",
+   "lens_mm": 100,
+   "camera_move": "slow push-in",
+   "action": "Only six creatures lived through Khandava: Aswasena, Maya and four Sarngaka birds. Deep in the earth, a young serpent's eye opens.",
+   "frame": "Macro: four small Sarngaka chicks under a leaf in grey ash, alive; then push down through a crack in the earth into darkness where a green-gold serpent eye opens (same eye as EP01 A10).",
+   "motion": [
+    "0-7s: the four chicks breathing under the leaf.",
+    "7-14s: push down into the dark; the green-gold eye opens; cut to black."
+   ],
+   "sound": "Wind over ash; in the dark, one slow serpent breath; silence.",
+   "dialogue": [],
+   "grade": "S",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Khandava",
+   "assets": {
+    "megascans": [
+     "MS-dae56d09",
+     "MS-31b154e8",
+     "MS-fd9669f8"
+    ],
+    "polyhaven": [
+     "PO-sunset_forest"
+    ],
+    "built": [
+     "SET-forest_ruins"
+    ],
+    "freesound": [
+     "FS-669113",
+     "FS-266414"
+    ],
+    "planned": [
+     "PLAN-042"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "24575-24578",
+    "verdict": "canon"
+   }
+  }
+ ]
+}

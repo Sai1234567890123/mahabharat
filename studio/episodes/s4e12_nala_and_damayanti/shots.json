@@ -1,0 +1,4149 @@
+{
+ "episode": "s4e12_nala_and_damayanti",
+ "season": 4,
+ "ep": 12,
+ "title": "Nala and Damayanti",
+ "runtime_s": 1200,
+ "aspect": "16:9 with 9:16 safe centre band",
+ "source": "Ganguli, Vana Parva (mahabharat-research/source/B03-vana.txt) lines 5554-8135 (B03C052-B03C079)",
+ "location": "Frame: the Kamyaka forest camp of the exiled Pandavas, Arjuna away. Nested tale (storybook layer): Nishadha and Vidarbha palaces of rose sandstone, the dark forest, Chedi, Ayodhya, Kundina. Vedic-era material culture only: no stirrups, no horned saddles, no paper, no stone temples with idols.",
+ "layers": {
+  "frame": "Frame layer (series look): gold key, blue shadow, painted far plates.",
+  "storybook": "Storybook layer: NSD palette swan gold #F2D27A, rose sandstone #D79A82, forest #2E5A3A, night #0E2347; softer values, broader brush, warm paper-grain vignette. Transitions in and out of the tale are painted cards (PLAN-091) that dissolve into 3D."
+ },
+ "scenes": [
+  {
+   "id": "sc01",
+   "title": "A King More Wretched",
+   "dur_s": 80,
+   "lines": "5554-5714",
+   "verdict": "canon",
+   "matched_ue5_world": "/Game/ForestRuins/L_ForestRuins",
+   "world_code": "KMY",
+   "layer": "frame",
+   "location": "Kamyaka forest camp of the exiled Pandavas in the rains: leaf huts, a sacred fire, a clear stream; Arjuna is away.",
+   "screen_direction": "Yudhishthira LEFT of centre facing right throughout; Bhima at frame LEFT facing him in E12-01-02; the sage Brihadashwa enters from RIGHT facing left and sits RIGHT."
+  },
+  {
+   "id": "sc02",
+   "title": "The Golden Swans",
+   "dur_s": 75,
+   "lines": "5716-5794",
+   "verdict": "canon",
+   "matched_ue5_world": "/Game/Unbuilt/L_Nishadha",
+   "world_code": "NSD",
+   "layer": "storybook",
+   "location": "Nala's palace garden in Nishadha and Damayanti's terrace and swan pool in Vidarbha, rose sandstone and jasmine.",
+   "screen_direction": "Nala LEFT facing right with the swan; in Vidarbha Damayanti RIGHT facing left as the swan lands LEFT."
+  },
+  {
+   "id": "sc03",
+   "title": "The Gods on the Road",
+   "dur_s": 70,
+   "lines": "5796-5898",
+   "verdict": "canon + dramatised",
+   "matched_ue5_world": "/Game/Unbuilt/L_Nishadha",
+   "world_code": "NSD",
+   "layer": "storybook",
+   "location": "Damayanti's terrace; the road to Vidarbha thick with kings; the sky above the road where the gods leave their cars.",
+   "screen_direction": "Nala LEFT facing right; the four gods RIGHT facing left, Indra nearest."
+  },
+  {
+   "id": "sc04",
+   "title": "The Messenger",
+   "dur_s": 75,
+   "lines": "5901-6001",
+   "verdict": "canon",
+   "matched_ue5_world": "/Game/Unbuilt/L_Nishadha",
+   "world_code": "NSD",
+   "layer": "storybook",
+   "location": "Damayanti's guarded inner apartments in Kundina: lofty portals, veteran warders with wands, lamplit chambers.",
+   "screen_direction": "Nala LEFT facing right; Damayanti RIGHT facing left. Gods (sc04-05) RIGHT, as in sc03."
+  },
+  {
+   "id": "sc05",
+   "title": "Five Nalas",
+   "dur_s": 100,
+   "lines": "6007-6108",
+   "verdict": "canon",
+   "matched_ue5_world": "/Game/Unbuilt/L_Nishadha",
+   "world_code": "NSD",
+   "layer": "storybook",
+   "location": "The swayamvara amphitheatre of Kundina: golden pillars, a lofty portal arch, kings on tiers with garlands and jewelled ear-rings.",
+   "screen_direction": "Damayanti enters LEFT and walks right; the five identical Nalas seated in a row on the dais RIGHT; the kings on tiers behind camera."
+  },
+  {
+   "id": "sc06",
+   "title": "Kali's Vow and the Dice",
+   "dur_s": 80,
+   "lines": "6115-6216",
+   "verdict": "canon",
+   "matched_ue5_world": "/Game/Unbuilt/L_Nishadha",
+   "world_code": "NSD",
+   "layer": "storybook",
+   "location": "A cloud road between heaven and earth; then twelve years on, Nala's palace at twilight and the dice pavilion.",
+   "screen_direction": "Cloud road: the four gods LEFT facing right, Kali and Dvapara RIGHT facing left. Dice: Nala LEFT, Pushkara RIGHT."
+  },
+  {
+   "id": "sc07",
+   "title": "One Cloth",
+   "dur_s": 80,
+   "lines": "6218-6334",
+   "verdict": "canon",
+   "matched_ue5_world": "/Game/Unbuilt/L_Nishadha",
+   "world_code": "NSD",
+   "layer": "storybook",
+   "location": "Nala's palace yard, then the city outskirts and the forest roads south toward the Vindhyas.",
+   "screen_direction": "Pushkara RIGHT facing left; Nala LEFT. In the forest, Nala LEFT pointing right (south); Damayanti RIGHT."
+  },
+  {
+   "id": "sc08",
+   "title": "Half a Cloth",
+   "dur_s": 75,
+   "lines": "6340-6405",
+   "verdict": "canon",
+   "matched_ue5_world": "/Game/Unbuilt/L_Nishadha",
+   "world_code": "NSD",
+   "layer": "storybook",
+   "location": "A bare travellers' shelter (shed) in the forest at night, moonlight through gaps in the thatch.",
+   "screen_direction": "Damayanti asleep RIGHT on the bare earth; Nala LEFT; the shed doorway LEFT of frame is his exit."
+  },
+  {
+   "id": "sc09",
+   "title": "Damayanti Alone",
+   "dur_s": 90,
+   "lines": "6411-6979",
+   "verdict": "canon + dramatised",
+   "matched_ue5_world": "/Game/Unbuilt/L_Nishadha",
+   "world_code": "NSD",
+   "layer": "storybook",
+   "location": "The deep forest of the Vindhya slopes; a river where a merchant caravan camps by a lotus lake; the city of the Chedis.",
+   "screen_direction": "Damayanti mostly travels LEFT to right. Serpent and hunter enter from RIGHT. Chedi: queen-mother on the terrace RIGHT, Damayanti LEFT below."
+  },
+  {
+   "id": "sc10",
+   "title": "Karkotaka",
+   "dur_s": 75,
+   "lines": "6985-7094",
+   "verdict": "canon",
+   "matched_ue5_world": "/Game/Unbuilt/L_Khandava",
+   "world_code": "KHD",
+   "layer": "storybook",
+   "location": "A dense forest on fire (Khandava fire set re-used), then Ayodhya: Rituparna's court and stables at night.",
+   "screen_direction": "Nala LEFT walking right through the fire; Karkotaka RIGHT in coils. Ayodhya: Rituparna RIGHT on his seat, Bahuka LEFT."
+  },
+  {
+   "id": "sc11",
+   "title": "The Search and the Ruse",
+   "dur_s": 80,
+   "lines": "7101-7407",
+   "verdict": "canon + dramatised",
+   "matched_ue5_world": "/Game/Unbuilt/L_Nishadha",
+   "world_code": "NSD",
+   "layer": "storybook",
+   "location": "Chedi palace; the roads of the land; Damayanti's apartments in Kundina; Rituparna's court in Ayodhya (by messenger).",
+   "screen_direction": "Sudeva LEFT; Damayanti RIGHT at Chedi. In Kundina, Damayanti RIGHT, messengers LEFT."
+  },
+  {
+   "id": "sc12",
+   "title": "A Hundred Yojanas in a Day",
+   "dur_s": 80,
+   "lines": "7408-7563",
+   "verdict": "canon",
+   "matched_ue5_world": "/Game/Unbuilt/L_Nishadha",
+   "world_code": "NSD",
+   "layer": "storybook",
+   "location": "Ayodhya stables; the sky road over rivers and mountains; a Vibhitaka tree in a forest; evening at Kundina, peacocks on the terraces.",
+   "screen_direction": "Car flies LEFT to right throughout (Ayodhya west, Vidarbha east of frame logic). Bahuka driving RIGHT of the car, Rituparna LEFT."
+  },
+  {
+   "id": "sc13",
+   "title": "The Charioteer's Wonders",
+   "dur_s": 70,
+   "lines": "7565-7817",
+   "verdict": "canon",
+   "matched_ue5_world": "/Game/Unbuilt/L_Nishadha",
+   "world_code": "NSD",
+   "layer": "storybook",
+   "location": "Kundina at evening, peacocks on the terraces; the palace kitchen courtyard where the guests' charioteer cooks.",
+   "screen_direction": "Kesini LEFT; Bahuka RIGHT. Damayanti watches from her terrace (RIGHT, high)."
+  },
+  {
+   "id": "sc14",
+   "title": "Recognition",
+   "dur_s": 75,
+   "lines": "7819-7930",
+   "verdict": "canon",
+   "matched_ue5_world": "/Game/Unbuilt/L_Nishadha",
+   "world_code": "NSD",
+   "layer": "storybook",
+   "location": "Damayanti's apartments at night, lamps; then the open sky above the palace.",
+   "screen_direction": "Damayanti LEFT facing right; Bahuka/Nala RIGHT facing left."
+  },
+  {
+   "id": "sc15",
+   "title": "One Throw, and the Forest Again",
+   "dur_s": 95,
+   "lines": "7934-8135",
+   "verdict": "canon",
+   "matched_ue5_world": "/Game/Unbuilt/L_Nishadha",
+   "world_code": "NSD",
+   "layer": "storybook",
+   "location": "Nishadha: the dice pavilion and the city; then back to the Kamyaka camp in the frame layer.",
+   "screen_direction": "Dice: Nala LEFT, Pushkara RIGHT (same as sc06, now reversed in fortune). Frame: Yudhishthira LEFT, Brihadashwa RIGHT."
+  }
+ ],
+ "shots": [
+  {
+   "id": "E12-01-01",
+   "scene": "sc01",
+   "dur": 14,
+   "chars": [
+    "@yudhishthira",
+    "@bhima",
+    "@draupadi",
+    "@nakula",
+    "@sahadeva"
+   ],
+   "beat": "hook",
+   "shot_type": "establishing_wide",
+   "panel": "kamyaka_rain_camp",
+   "camera": "Extreme wide, 24mm, slow crane down through wet canopy",
+   "lens_mm": 24,
+   "camera_move": "slow crane down",
+   "action": "The Kamyaka camp in steady rain: leaf huts, a hissing sacred fire, the exiles small under enormous trees.",
+   "frame": "Wide painted forest of exile: giant trees, leaf huts, a sacred fire under a thatch awning, a stream; five tiny figures by the fire, one empty place where Arjuna would sit. Frame layer (series look): gold key, blue shadow, painted far plates.",
+   "motion": [
+    "0-8s: crane down through dripping leaves.",
+    "8-14s: settle on the fire and the five small figures; one seat empty."
+   ],
+   "sound": "Rain on leaves, stream, fire hiss; low drone enters.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Driven by our UE 5.8 render of L_ForestRuins re-dressed as the Kamyaka camp (frame 1 and last key frame locked); AI (Wan 2.2) adds only rain, mist and canopy drip. The five figures are 3D proxies in the render, too small to need lip or face work.",
+   "matched_ue5_world": "/Game/ForestRuins/L_ForestRuins",
+   "assets": {
+    "built": [
+     "SET-forest_ruins"
+    ],
+    "megascans": [
+     "MS-8a8981c4",
+     "MS-31b154e8"
+    ],
+    "polyhaven": [
+     "PO-forest_grove"
+    ],
+    "freesound": [
+     "FS-855676",
+     "FS-671244"
+    ],
+    "india_pack": [
+     "thatched_hut",
+     "havan_kund"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "5554-5560",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E12-01-02",
+   "scene": "sc01",
+   "dur": 18,
+   "chars": [
+    "@bhima",
+    "@yudhishthira"
+   ],
+   "beat": "setup",
+   "shot_type": "two_shot",
+   "panel": "bhima_urges",
+   "camera": "Medium two-shot, 50mm, slow push-in",
+   "lens_mm": 50,
+   "camera_move": "slow push-in",
+   "action": "Bhima urges war before the term ends; Yudhishthira calms him, smells the crown of his head, and refuses to lie about the time.",
+   "frame": "Bhima standing at frame LEFT, fists closed, rain on his shoulders; Yudhishthira seated by the fire just right of him in bark cloth and deer-skin, matted hair, calm (exile variant of his passport). Frame layer (series look): gold key, blue shadow, painted far plates.",
+   "motion": [
+    "0-8s: Bhima speaks hard, one step toward the fire.",
+    "8-14s: Yudhishthira rises and smells the crown of Bhima's head.",
+    "14-18s: Bhima lowers his eyes."
+   ],
+   "sound": "Rain, fire; drone holds.",
+   "dialogue": [
+    {
+     "who": "@bhima",
+     "line": "The deceitful ought to be slain by deceit.",
+     "lang": "hi",
+     "lines": "5636"
+    },
+    {
+     "who": "@yudhishthira",
+     "line": "I cannot dare tell an untruth, for untruth is not in me.",
+     "lang": "hi",
+     "lines": "5648-5650"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero, dialogue or sacred beat: 3D rig in Blender 5.3 / UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/ForestRuins/L_ForestRuins",
+   "assets": {
+    "mixamo": [
+     "MX-Talking_fbx_Talking"
+    ],
+    "megascans": [
+     "MS-31b154e8"
+    ],
+    "freesound": [
+     "FS-671244",
+     "FS-779877"
+    ],
+    "built": [
+     "CAST-bhima",
+     "CAST-yudhishthira"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "5636-5652",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E12-01-03",
+   "scene": "sc01",
+   "dur": 16,
+   "chars": [
+    "@brihadashwa",
+    "@yudhishthira"
+   ],
+   "beat": "accident",
+   "shot_type": "medium",
+   "panel": "sage_arrives",
+   "camera": "Medium wide, 35mm, locked off",
+   "lens_mm": 35,
+   "camera_move": "locked off",
+   "action": "The sage Brihadashwa walks out of the rain; Yudhishthira honours him with the madhuparka offering and seats him.",
+   "frame": "Brihadashwa entering from RIGHT on the forest path, staff and water pot, white hair wet; Yudhishthira LEFT rising with a bowl of madhuparka held in both hands at chest height. Frame layer (series look): gold key, blue shadow, painted far plates.",
+   "motion": [
+    "0-6s: the sage steps in from the right.",
+    "6-12s: Yudhishthira offers the bowl with both hands, bows.",
+    "12-16s: both sit by the fire."
+   ],
+   "sound": "Footsteps on wet leaves, one soft bell.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "3d",
+   "route_note": "Hero, dialogue or sacred beat: 3D rig in Blender 5.3 / UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/ForestRuins/L_ForestRuins",
+   "assets": {
+    "mixamo": [
+     "MX-Pro_Melee_Axe_Pack_zip_unarmed_walk_forw",
+     "MX-Sitting_Idle_fbx_Sitting_Idle"
+    ],
+    "sketchfab": [
+     "SK-f462e02cc9"
+    ],
+    "freesound": [
+     "FS-413912"
+    ],
+    "india_pack": [
+     "kalash"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "5654-5659",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E12-01-04",
+   "scene": "sc01",
+   "dur": 18,
+   "chars": [
+    "@yudhishthira"
+   ],
+   "beat": "reaction",
+   "shot_type": "hero_closeup",
+   "panel": "most_wretched_king",
+   "camera": "Close-up, 85mm, very slow push-in",
+   "lens_mm": 85,
+   "camera_move": "very slow push-in",
+   "action": "Yudhishthira pours out his grief: cheated at dice, his wife dragged into the hall, Arjuna gone.",
+   "frame": "Yudhishthira's face in firelight from below, cool rain-blue fill behind, eyes wet but steady. Frame layer (series look): gold key, blue shadow, painted far plates.",
+   "motion": [
+    "0-10s: he speaks, looking at the fire.",
+    "10-18s: he looks up at the sage on the last line."
+   ],
+   "sound": "Fire, rain; drone drops to a single low note.",
+   "dialogue": [
+    {
+     "who": "@yudhishthira",
+     "line": "I have been deprived of wealth and kingdom through gambling. I am not an adept at dice.",
+     "lang": "hi",
+     "lines": "5664-5666"
+    },
+    {
+     "who": "@yudhishthira",
+     "line": "Is there a king on this earth who is more unfortunate than myself?",
+     "lang": "hi",
+     "lines": "5680"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero, dialogue or sacred beat: 3D rig in Blender 5.3 / UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/ForestRuins/L_ForestRuins",
+   "assets": {
+    "built": [
+     "CAST-yudhishthira"
+    ],
+    "freesound": [
+     "FS-779877",
+     "FS-671244"
+    ],
+    "mixamo": [
+     "MX-Sitting_Talking_fbx_Sitting_Talking"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "5660-5683",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E12-01-05",
+   "scene": "sc01",
+   "dur": 14,
+   "chars": [
+    "@brihadashwa"
+   ],
+   "beat": "transition",
+   "shot_type": "sacred",
+   "panel": "tale_opens",
+   "camera": "Locked symmetrical medium, 50mm, then dissolve",
+   "lens_mm": 50,
+   "camera_move": "locked off, dissolve",
+   "action": "Brihadashwa begins the tale; the fire's smoke becomes a painted card of a golden palace and the storybook layer opens.",
+   "frame": "Brihadashwa centred behind the fire, one hand open; the rising smoke is painted, and through it a rose-sandstone palace and golden swans begin to show. Frame layer (series look): gold key, blue shadow, painted far plates.",
+   "motion": [
+    "0-7s: he speaks the first line.",
+    "7-14s: smoke thickens into a painted card (PLAN-091) and dissolves into the storybook palace."
+   ],
+   "sound": "Single bansuri-like flute phrase enters (the tale motif); rain fades out.",
+   "dialogue": [
+    {
+     "who": "@brihadashwa",
+     "line": "If thou wilt listen, I will relate unto thee the history of a king more wretched than thyself.",
+     "lang": "hi",
+     "lines": "5686-5688"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero, dialogue or sacred beat: 3D rig in Blender 5.3 / UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/ForestRuins/L_ForestRuins",
+   "assets": {
+    "planned": [
+     "PLAN-091"
+    ],
+    "built": [
+     "FX-sacred_ring"
+    ],
+    "freesound": [
+     "FS-711031",
+     "FS-779877"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "5685-5714",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E12-02-01",
+   "scene": "sc02",
+   "dur": 14,
+   "chars": [
+    "@nala"
+   ],
+   "beat": "setup",
+   "shot_type": "water",
+   "panel": "swan_pool_nishadha",
+   "camera": "Wide, 28mm, slow lateral track along the pool",
+   "lens_mm": 28,
+   "camera_move": "slow lateral track",
+   "action": "Golden-winged swans glide on a lotus pool in Nala's inner garden; Nala walks alone at the edge, restless with love for a woman he has never seen.",
+   "frame": "Lotus pool in a rose-sandstone garden, swans with wings like hammered gold, Nala a small figure under a jasmine arch at frame left. Storybook layer: NSD palette swan gold #F2D27A, rose sandstone #D79A82, forest #2E5A3A, night #0E2347; softer values, broader brush, warm paper-grain vignette.",
+   "motion": [
+    "0-8s: track along the pool, swans glide.",
+    "8-14s: find Nala walking alone."
+   ],
+   "sound": "Water, birds, garden breeze; tale motif on flute.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Driven by our UE 5.8 render of the L_Nishadha swan pool (golden swan rig built on SK-b856c4f123); AI adds only water shimmer and feather glints. Nala is a 3D figure in the render, far and small; his close beats are 3D shots.",
+   "matched_ue5_world": "/Game/Unbuilt/L_Nishadha",
+   "assets": {
+    "megascans": [
+     "MS-8eed0e35",
+     "MS-96391dd8"
+    ],
+    "sketchfab": [
+     "SK-b856c4f123"
+    ],
+    "freesound": [
+     "FS-261010",
+     "FS-528729"
+    ],
+    "india_pack": [
+     "carved_screen"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "5755-5763",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E12-02-02",
+   "scene": "sc02",
+   "dur": 16,
+   "chars": [
+    "@nala"
+   ],
+   "beat": "accident",
+   "shot_type": "medium",
+   "panel": "nala_catches_swan",
+   "camera": "Medium, 50mm, handheld drift",
+   "lens_mm": 50,
+   "camera_move": "handheld drift",
+   "action": "Nala catches one swan in his hands; the swan speaks and bargains for its life with a promise.",
+   "frame": "Nala kneeling at the pool edge, a golden swan held against his chest in both arms (bird large in frame, not a small object), wings half open. Storybook layer: NSD palette swan gold #F2D27A, rose sandstone #D79A82, forest #2E5A3A, night #0E2347; softer values, broader brush, warm paper-grain vignette.",
+   "motion": [
+    "0-5s: wings beat, he holds it gently.",
+    "5-12s: the swan speaks; Nala's face changes.",
+    "12-16s: he opens his arms and lets it go."
+   ],
+   "sound": "Wing beats, water drips; swan voice light and high.",
+   "dialogue": [
+    {
+     "who": "swan (VO)",
+     "line": "I will speak of thee before Damayanti in such a way that she will not ever desire to have any other person.",
+     "lang": "hi",
+     "lines": "5765-5768"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero, dialogue or sacred beat: 3D rig in Blender 5.3 / UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Nishadha",
+   "assets": {
+    "sketchfab": [
+     "SK-b856c4f123"
+    ],
+    "freesound": [
+     "FS-843855",
+     "FS-676456"
+    ],
+    "mixamo": [
+     "MX-Kneeling_Idle_fbx_Kneeling_Idle"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "5763-5770",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E12-02-03",
+   "scene": "sc02",
+   "dur": 12,
+   "chars": [],
+   "beat": "transition",
+   "shot_type": "sky",
+   "panel": "swans_fly_to_vidarbha",
+   "camera": "Extreme wide, 20mm, aerial follow",
+   "lens_mm": 20,
+   "camera_move": "aerial follow",
+   "action": "The flock rises and flies over rivers and forest to the country of the Vidarbhas.",
+   "frame": "Painted sky of cream and peach; a skein of golden swans crosses a river and green forest toward a distant rose-sandstone city on a hill. Storybook layer: NSD palette swan gold #F2D27A, rose sandstone #D79A82, forest #2E5A3A, night #0E2347; softer values, broader brush, warm paper-grain vignette.",
+   "motion": [
+    "0-6s: follow the flock over the river.",
+    "6-12s: the city of Vidarbha rises ahead."
+   ],
+   "sound": "Wind, wing beats, flute motif climbs.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Driven by a locked key frame from our UE render (sky plate PO-qwantani_dawn_puresky, NSD city silhouette, swan flock instanced from the 3D swan rig); AI animates the flock and cloud drift only. No characters.",
+   "matched_ue5_world": "/Game/Unbuilt/L_Nishadha",
+   "assets": {
+    "polyhaven": [
+     "PO-qwantani_dawn_puresky"
+    ],
+    "megascans": [
+     "MS-8a8981c4"
+    ],
+    "freesound": [
+     "FS-843855",
+     "FS-844818"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "5770-5772",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E12-02-04",
+   "scene": "sc02",
+   "dur": 15,
+   "chars": [
+    "@damayanti"
+   ],
+   "beat": "action",
+   "shot_type": "wide_action",
+   "panel": "maidens_chase_swans",
+   "camera": "Wide, 35mm, tracking run with the maidens",
+   "lens_mm": 35,
+   "camera_move": "tracking",
+   "action": "The swans land among Damayanti and her maids; the girls run after them, each after one, and Damayanti's swan leads her to a secluded corner of the garden.",
+   "frame": "Terrace garden, jasmine, a scatter of swans; Damayanti in pale saffron silk at centre, maids as soft painted shapes far behind (no crowd near camera). Storybook layer: NSD palette swan gold #F2D27A, rose sandstone #D79A82, forest #2E5A3A, night #0E2347; softer values, broader brush, warm paper-grain vignette.",
+   "motion": [
+    "0-6s: swans land, the maids laugh and run.",
+    "6-15s: track Damayanti alone after one swan behind a screen of jasmine."
+   ],
+   "sound": "Laughter far off, wings, anklet bells.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "3d",
+   "route_note": "Hero, dialogue or sacred beat: 3D rig in Blender 5.3 / UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Nishadha",
+   "assets": {
+    "mixamo": [
+     "MX-Pro_Longbow_Pack_zip_unarmed_idle_01"
+    ],
+    "sketchfab": [
+     "SK-b856c4f123"
+    ],
+    "freesound": [
+     "FS-528729",
+     "FS-843855"
+    ],
+    "india_pack": [
+     "carved_screen",
+     "sandstone_pillar"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "5772-5781",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E12-02-05",
+   "scene": "sc02",
+   "dur": 18,
+   "chars": [
+    "@damayanti"
+   ],
+   "beat": "twist",
+   "shot_type": "hero_closeup",
+   "panel": "swan_speaks_to_damayanti",
+   "camera": "Close-up two-shot, 85mm, locked",
+   "lens_mm": 85,
+   "camera_move": "locked off",
+   "action": "The swan speaks Nala's praise in human speech; Damayanti answers: say the same to Nala.",
+   "frame": "Damayanti kneeling LEFT, the golden swan on the low garden wall RIGHT; her face lit warm, a jasmine branch soft in the foreground. Storybook layer: NSD palette swan gold #F2D27A, rose sandstone #D79A82, forest #2E5A3A, night #0E2347; softer values, broader brush, warm paper-grain vignette.",
+   "motion": [
+    "0-10s: the swan speaks; her eyes widen.",
+    "10-18s: she smiles and answers."
+   ],
+   "sound": "Garden hush; flute motif resolves.",
+   "dialogue": [
+    {
+     "who": "swan (VO)",
+     "line": "The union of the best with the best is happy.",
+     "lang": "hi",
+     "lines": "5788-5789"
+    },
+    {
+     "who": "@damayanti",
+     "line": "Do thou speak thus unto Nala also.",
+     "lang": "hi",
+     "lines": "5790"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero, dialogue or sacred beat: 3D rig in Blender 5.3 / UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Nishadha",
+   "assets": {
+    "sketchfab": [
+     "SK-b856c4f123"
+    ],
+    "megascans": [
+     "MS-3528efbe"
+    ],
+    "freesound": [
+     "FS-528729"
+    ],
+    "mixamo": [
+     "MX-Kneeling_Idle_fbx_Kneeling_Idle"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "5781-5794",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E12-03-01",
+   "scene": "sc03",
+   "dur": 12,
+   "chars": [
+    "@damayanti"
+   ],
+   "beat": "setup",
+   "shot_type": "medium",
+   "panel": "damayanti_pines",
+   "camera": "Medium, 50mm, slow push-in",
+   "lens_mm": 50,
+   "camera_move": "slow push-in",
+   "action": "Damayanti grows pale and sleepless with love; her maids hint to her father, and King Bhima calls a swayamvara.",
+   "frame": "Damayanti on a marble terrace at dusk, untouched food beside her, gazing north; jasmine strings stir. Storybook layer: NSD palette swan gold #F2D27A, rose sandstone #D79A82, forest #2E5A3A, night #0E2347; softer values, broader brush, warm paper-grain vignette.",
+   "motion": [
+    "0-6s: she sits still, eyes up.",
+    "6-12s: a herald's conch far off; she turns her head."
+   ],
+   "sound": "Evening birds; a far conch announces the swayamvara.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "3d",
+   "route_note": "Hero, dialogue or sacred beat: 3D rig in Blender 5.3 / UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Nishadha",
+   "assets": {
+    "mixamo": [
+     "MX-Sitting_Idle_fbx_Sitting_Idle"
+    ],
+    "ambientcg": [
+     "AM-Marble016"
+    ],
+    "freesound": [
+     "FS-570665",
+     "FS-671340"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "5796-5816",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E12-03-02",
+   "scene": "sc03",
+   "dur": 12,
+   "chars": [],
+   "beat": "setup",
+   "shot_type": "crowd",
+   "panel": "kings_arrive",
+   "camera": "Extreme wide, 24mm, high angle",
+   "lens_mm": 24,
+   "camera_move": "slow tilt down",
+   "action": "All the kings come to Vidarbha, filling the earth with the clatter of cars, the roar of elephants and the neighing of horses.",
+   "frame": "High painted view of a road winding to the rose city: columns of chariots, elephants with banners and horsemen, all tiny, dust gold in the low sun. Storybook layer: NSD palette swan gold #F2D27A, rose sandstone #D79A82, forest #2E5A3A, night #0E2347; softer values, broader brush, warm paper-grain vignette.",
+   "motion": [
+    "0-6s: tilt down from the city to the road.",
+    "6-12s: columns flow toward the gate."
+   ],
+   "sound": "Distant chariot wheels, elephants, horses, a crowd murmur.",
+   "dialogue": [],
+   "grade": "C",
+   "route": "ai",
+   "route_note": "Driven by our UE render of instanced crowds (PLAN-025/067 bodies, KRK chariot and elephant models retinted to festival colours, no armour); AI adds dust and gait variation only. No hero in frame.",
+   "matched_ue5_world": "/Game/Unbuilt/L_Nishadha",
+   "assets": {
+    "planned": [
+     "PLAN-025",
+     "PLAN-067"
+    ],
+    "built": [
+     "SM_krk_rank_chariot",
+     "SM_krk_war_elephant"
+    ],
+    "freesound": [
+     "FS-437078",
+     "FS-437973",
+     "FS-766658"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "5816-5823",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E12-03-03",
+   "scene": "sc03",
+   "dur": 12,
+   "chars": [
+    "@indra",
+    "@agni",
+    "@varuna",
+    "@yama"
+   ],
+   "beat": "accident",
+   "shot_type": "sky",
+   "panel": "gods_cars_in_sky",
+   "camera": "Wide, 28mm, low angle up",
+   "lens_mm": 28,
+   "camera_move": "slow push-in",
+   "action": "Hearing of the swayamvara from Narada, the four guardians of the world set out in their cars and see Nala walking below, bright as the god of love.",
+   "frame": "Four divine cars of light high in a cream sky (sun-gold, flame, water-blue, dark), small and far; below at the frame edge the road and one tiny walking figure. Storybook layer: NSD palette swan gold #F2D27A, rose sandstone #D79A82, forest #2E5A3A, night #0E2347; softer values, broader brush, warm paper-grain vignette.",
+   "motion": [
+    "0-6s: the cars glide in.",
+    "6-12s: they slow and hang above the road."
+   ],
+   "sound": "High shimmer, a soft chord; wind.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Driven by a key frame from our UE render (divine car models PLAN-105, sky PO-qwantani_dusk_2_puresky); AI animates glow and cloud only. The gods are not readable at this size; Narada's report to Indra (5826-5860) is compressed into this shot and the VO, not staged.",
+   "matched_ue5_world": "/Game/Unbuilt/L_Nishadha",
+   "assets": {
+    "planned": [
+     "PLAN-057",
+     "PLAN-105"
+    ],
+    "built": [
+     "FX-sacred_ring"
+    ],
+    "polyhaven": [
+     "PO-qwantani_dusk_2_puresky"
+    ],
+    "freesound": [
+     "FS-819733"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "5826-5867",
+    "verdict": "dramatised"
+   }
+  },
+  {
+   "id": "E12-03-04",
+   "scene": "sc03",
+   "dur": 18,
+   "chars": [
+    "@indra",
+    "@agni",
+    "@varuna",
+    "@yama",
+    "@nala"
+   ],
+   "beat": "twist",
+   "shot_type": "sacred",
+   "panel": "be_our_messenger",
+   "camera": "Locked symmetrical wide, 35mm",
+   "lens_mm": 35,
+   "camera_move": "locked off",
+   "action": "The gods alight before Nala. He promises first, then asks who they are; Indra names them and asks him to carry their suit to Damayanti.",
+   "frame": "Road at golden hour: Nala LEFT with joined hands; the four gods RIGHT standing a hand's breadth above the ground, garlands bright, Indra in front. Storybook layer: NSD palette swan gold #F2D27A, rose sandstone #D79A82, forest #2E5A3A, night #0E2347; softer values, broader brush, warm paper-grain vignette.",
+   "motion": [
+    "0-6s: the gods step down from light.",
+    "6-12s: Nala joins his hands: I will do it.",
+    "12-18s: Indra names the four."
+   ],
+   "sound": "Choral pad, one bell; Indra's voice deep and calm.",
+   "dialogue": [
+    {
+     "who": "@indra",
+     "line": "O Nala, thou art devoted to truth. Do thou help us. Be thou our messenger.",
+     "lang": "hi",
+     "lines": "5870-5872"
+    },
+    {
+     "who": "@indra",
+     "line": "I am Indra, this one is Agni, this the lord of waters, and this is even Yama.",
+     "lang": "hi",
+     "lines": "5884-5886"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero, dialogue or sacred beat: 3D rig in Blender 5.3 / UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Nishadha",
+   "assets": {
+    "built": [
+     "FX-sacred_ring"
+    ],
+    "freesound": [
+     "FS-711790",
+     "FS-819733"
+    ],
+    "mixamo": [
+     "MX-Praying_fbx_Praying"
+    ],
+    "megascans": [
+     "MS-24ce4dc5"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "5867-5891",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E12-03-05",
+   "scene": "sc03",
+   "dur": 16,
+   "chars": [
+    "@nala"
+   ],
+   "beat": "reaction",
+   "shot_type": "hero_closeup",
+   "panel": "nala_torn",
+   "camera": "Close-up, 85mm, locked",
+   "lens_mm": 85,
+   "camera_move": "locked off",
+   "action": "Nala begs to be spared: he came for her himself. The gods hold him to his word.",
+   "frame": "Nala's face in warm side light, the gods' glow cool on his other cheek. Storybook layer: NSD palette swan gold #F2D27A, rose sandstone #D79A82, forest #2E5A3A, night #0E2347; softer values, broader brush, warm paper-grain vignette.",
+   "motion": [
+    "0-10s: he pleads.",
+    "10-16s: he closes his eyes and bows: so be it."
+   ],
+   "sound": "Pad holds; heartbeat-slow tabla tap.",
+   "dialogue": [
+    {
+     "who": "@nala",
+     "line": "How can a person who is himself under the influence of love speak thus unto a lady on behalf of others?",
+     "lang": "hi",
+     "lines": "5893-5895"
+    },
+    {
+     "who": "@indra",
+     "line": "Having promised first, saying I will, why wilt thou not act accordingly now?",
+     "lang": "hi",
+     "lines": "5896-5898"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero, dialogue or sacred beat: 3D rig in Blender 5.3 / UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Nishadha",
+   "assets": {
+    "freesound": [
+     "FS-754070",
+     "FS-711790"
+    ],
+    "built": [
+     "FX-sacred_ring"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "5891-5904",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E12-04-01",
+   "scene": "sc04",
+   "dur": 13,
+   "chars": [
+    "@nala"
+   ],
+   "beat": "setup",
+   "shot_type": "wide",
+   "panel": "unseen_through_gates",
+   "camera": "Wide, 28mm, steadicam follow",
+   "lens_mm": 28,
+   "camera_move": "steadicam follow",
+   "action": "By Indra's power Nala walks unseen past the warders into Damayanti's apartments.",
+   "frame": "A lofty portal arch, two old warders with wands staring straight through Nala as he passes between them; lamplight on rose sandstone. Storybook layer: NSD palette swan gold #F2D27A, rose sandstone #D79A82, forest #2E5A3A, night #0E2347; softer values, broader brush, warm paper-grain vignette.",
+   "motion": [
+    "0-7s: follow Nala past the warders; they do not turn.",
+    "7-13s: a curtain parts on lamplight."
+   ],
+   "sound": "His footsteps only; the warders' world muffled.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "3d",
+   "route_note": "Hero, dialogue or sacred beat: 3D rig in Blender 5.3 / UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Nishadha",
+   "assets": {
+    "built": [
+     "HST-gate_arch"
+    ],
+    "india_pack": [
+     "torana",
+     "deepam"
+    ],
+    "mixamo": [
+     "MX-Pro_Melee_Axe_Pack_zip_unarmed_walk_forw"
+    ],
+    "freesound": [
+     "FS-413912"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "5901-5906",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E12-04-02",
+   "scene": "sc04",
+   "dur": 14,
+   "chars": [
+    "@damayanti",
+    "@nala"
+   ],
+   "beat": "accident",
+   "shot_type": "medium",
+   "panel": "maidens_spring_up",
+   "camera": "Medium wide, 35mm, locked",
+   "lens_mm": 35,
+   "camera_move": "locked off",
+   "action": "The maids spring up in wonder at the stranger; none can speak. Damayanti, amazed, smiles and asks who he is.",
+   "frame": "Lamplit chamber: three maids half risen as soft background shapes; Damayanti RIGHT standing, Nala LEFT at the curtain. Storybook layer: NSD palette swan gold #F2D27A, rose sandstone #D79A82, forest #2E5A3A, night #0E2347; softer values, broader brush, warm paper-grain vignette.",
+   "motion": [
+    "0-6s: maids rise, hands to mouths.",
+    "6-14s: Damayanti steps forward and speaks."
+   ],
+   "sound": "Silk rustle, anklets, a breath.",
+   "dialogue": [
+    {
+     "who": "@damayanti",
+     "line": "What art thou, O thou of faultless features, that hast come here awakening my love?",
+     "lang": "hi",
+     "lines": "5922-5923"
+    }
+   ],
+   "grade": "B",
+   "route": "3d",
+   "route_note": "Hero, dialogue or sacred beat: 3D rig in Blender 5.3 / UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Nishadha",
+   "assets": {
+    "india_pack": [
+     "deepam",
+     "carved_screen"
+    ],
+    "sketchfab": [
+     "SK-c1b7a1dc96"
+    ],
+    "freesound": [
+     "FS-764102"
+    ],
+    "mixamo": [
+     "MX-Talking_fbx_Talking"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "5906-5928",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E12-04-03",
+   "scene": "sc04",
+   "dur": 16,
+   "chars": [
+    "@nala",
+    "@damayanti"
+   ],
+   "beat": "twist",
+   "shot_type": "over_shoulder",
+   "panel": "the_message",
+   "camera": "Over-shoulder on Damayanti, 50mm, slow push",
+   "lens_mm": 50,
+   "camera_move": "slow push-in",
+   "action": "Nala names himself and gives the gods' message faithfully: choose one of them.",
+   "frame": "Over Damayanti's shoulder to Nala LEFT, steady, hands joined; lamp flame between them. Storybook layer: NSD palette swan gold #F2D27A, rose sandstone #D79A82, forest #2E5A3A, night #0E2347; softer values, broader brush, warm paper-grain vignette.",
+   "motion": [
+    "0-8s: he names himself.",
+    "8-16s: he gives the message without a pause."
+   ],
+   "sound": "Lamp flutter; low pad.",
+   "dialogue": [
+    {
+     "who": "@nala",
+     "line": "Know that my name is Nala. I come here as the messenger of the gods.",
+     "lang": "hi",
+     "lines": "5929-5930"
+    },
+    {
+     "who": "@nala",
+     "line": "Sakra, Agni, Varuna and Yama desire to have thee. Do thou choose one of them for thy lord.",
+     "lang": "hi",
+     "lines": "5931-5933"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero, dialogue or sacred beat: 3D rig in Blender 5.3 / UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Nishadha",
+   "assets": {
+    "india_pack": [
+     "deepam"
+    ],
+    "freesound": [
+     "FS-680476"
+    ],
+    "mixamo": [
+     "MX-Talking_fbx_Talking"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "5929-5937",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E12-04-04",
+   "scene": "sc04",
+   "dur": 16,
+   "chars": [
+    "@damayanti"
+   ],
+   "beat": "climax",
+   "shot_type": "hero_closeup",
+   "panel": "i_choose_thee",
+   "camera": "Close-up, 85mm, locked",
+   "lens_mm": 85,
+   "camera_move": "locked off",
+   "action": "Damayanti, in tears, bows to the gods in thought and chooses Nala; then she finds the blameless way: come with the gods to the swayamvara and she will choose him before them.",
+   "frame": "Damayanti's face in lamplight, tears bright, hands joined; behind her a soft dark. Storybook layer: NSD palette swan gold #F2D27A, rose sandstone #D79A82, forest #2E5A3A, night #0E2347; softer values, broader brush, warm paper-grain vignette.",
+   "motion": [
+    "0-8s: tears, she bows her head.",
+    "8-16s: she lifts her eyes; her plan."
+   ],
+   "sound": "Silence under her voice; one tanpura-like drone note.",
+   "dialogue": [
+    {
+     "who": "@damayanti",
+     "line": "Bowing to all the gods, I choose thee for my lord. Truly do I tell thee this.",
+     "lang": "hi",
+     "lines": "5969-5970"
+    },
+    {
+     "who": "@damayanti",
+     "line": "In the presence of the Lokapalas I will choose thee, at which no blame will be thine.",
+     "lang": "hi",
+     "lines": "5981-5983"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "route_note": "Hero, dialogue or sacred beat: 3D rig in Blender 5.3 / UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Nishadha",
+   "assets": {
+    "freesound": [
+     "FS-473854",
+     "FS-680476"
+    ],
+    "mixamo": [
+     "MX-Crying_fbx_Crying"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "5943-5983",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E12-04-05",
+   "scene": "sc04",
+   "dur": 16,
+   "chars": [
+    "@nala",
+    "@indra",
+    "@agni",
+    "@varuna",
+    "@yama"
+   ],
+   "beat": "resolution",
+   "shot_type": "two_shot",
+   "panel": "nala_reports_truly",
+   "camera": "Medium wide, 35mm, locked",
+   "lens_mm": 35,
+   "camera_move": "locked off",
+   "action": "Nala returns to the gods and tells them everything, even that she chose him.",
+   "frame": "Road at night under stars: Nala LEFT, the four gods RIGHT glowing faintly; he hides nothing. Storybook layer: NSD palette swan gold #F2D27A, rose sandstone #D79A82, forest #2E5A3A, night #0E2347; softer values, broader brush, warm paper-grain vignette.",
+   "motion": [
+    "0-10s: he reports.",
+    "10-16s: the gods look at one another; Indra's faint smile."
+   ],
+   "sound": "Night crickets, pad.",
+   "dialogue": [
+    {
+     "who": "@nala",
+     "line": "Finally, everything rests with you, ye foremost of celestials.",
+     "lang": "hi",
+     "lines": "6000-6001"
+    }
+   ],
+   "grade": "B",
+   "route": "3d",
+   "route_note": "Hero, dialogue or sacred beat: 3D rig in Blender 5.3 / UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Nishadha",
+   "assets": {
+    "built": [
+     "FX-sacred_ring"
+    ],
+    "freesound": [
+     "FS-594558"
+    ],
+    "megascans": [
+     "MS-24ce4dc5"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "5984-6001",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E12-05-01",
+   "scene": "sc05",
+   "dur": 15,
+   "chars": [],
+   "beat": "setup",
+   "shot_type": "establishing_wide",
+   "panel": "swayamvara_hall",
+   "camera": "Extreme wide, 24mm, slow push-in",
+   "lens_mm": 24,
+   "camera_move": "slow push-in",
+   "action": "The kings take their seats in the amphitheatre of golden pillars like lions entering mountain wilds.",
+   "frame": "Painted amphitheatre of golden pillars and a lofty arch, tiers of seated kings small and far, garlands, banners, haze of incense. Storybook layer: NSD palette swan gold #F2D27A, rose sandstone #D79A82, forest #2E5A3A, night #0E2347; softer values, broader brush, warm paper-grain vignette.",
+   "motion": [
+    "0-8s: push in under the arch.",
+    "8-15s: the hall settles; all heads turn to the door."
+   ],
+   "sound": "Crowd murmur, conch, kettle-drum roll.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Driven by our UE render of the swayamvara hall (PLAN-040 Kampilya/KSH hall retinted rose and gold per the NSD world plan) with instanced kings (PLAN-025); AI adds incense haze and small crowd motion only.",
+   "matched_ue5_world": "/Game/Unbuilt/L_Nishadha",
+   "assets": {
+    "planned": [
+     "PLAN-040",
+     "PLAN-025"
+    ],
+    "india_pack": [
+     "swayamvara_pavilion",
+     "torana"
+    ],
+    "freesound": [
+     "FS-766658",
+     "FS-570665"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "6007-6021",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E12-05-02",
+   "scene": "sc05",
+   "dur": 16,
+   "chars": [
+    "@damayanti"
+   ],
+   "beat": "setup",
+   "shot_type": "medium",
+   "panel": "damayanti_enters",
+   "camera": "Medium, 50mm, dolly back ahead of her",
+   "lens_mm": 50,
+   "camera_move": "dolly back",
+   "action": "Damayanti enters with the garland; every king's glance stays fixed where it first fell.",
+   "frame": "Damayanti in red-gold silk with a white flower garland held in both hands at her waist, walking toward camera between golden pillars; kings soft and far behind. Storybook layer: NSD palette swan gold #F2D27A, rose sandstone #D79A82, forest #2E5A3A, night #0E2347; softer values, broader brush, warm paper-grain vignette.",
+   "motion": [
+    "0-8s: dolly back ahead of her.",
+    "8-16s: she stops; her eyes go to the dais."
+   ],
+   "sound": "Murmur dies; anklets; one drum heartbeat.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero, dialogue or sacred beat: 3D rig in Blender 5.3 / UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Nishadha",
+   "assets": {
+    "mixamo": [
+     "MX-Pro_Longbow_Pack_zip_standing_walk_forwa"
+    ],
+    "india_pack": [
+     "sandstone_pillar"
+    ],
+    "freesound": [
+     "FS-766658"
+    ],
+    "ambientcg": [
+     "AM-Fabric085"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "6021-6026",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E12-05-03",
+   "scene": "sc05",
+   "dur": 16,
+   "chars": [
+    "@nala",
+    "@indra",
+    "@agni",
+    "@varuna",
+    "@yama"
+   ],
+   "beat": "twist",
+   "shot_type": "sacred",
+   "panel": "five_alike",
+   "camera": "Locked symmetrical wide, 35mm",
+   "lens_mm": 35,
+   "camera_move": "locked off",
+   "action": "Five men sit on the dais, all alike: every one of them is Nala.",
+   "frame": "Strict symmetry: five identical seated Nalas in a row on a golden dais, same face, same garland, same pose, a single lamp line behind them; Damayanti's back in LEFT foreground. Storybook layer: NSD palette swan gold #F2D27A, rose sandstone #D79A82, forest #2E5A3A, night #0E2347; softer values, broader brush, warm paper-grain vignette.",
+   "motion": [
+    "0-8s: hold; nothing moves.",
+    "8-16s: her eyes go from one to the next (slow rack along the row)."
+   ],
+   "sound": "Silence; a held string note.",
+   "dialogue": [],
+   "grade": "S",
+   "route": "3d",
+   "route_note": "3D: one Nala rig instanced five times; the four gods are the Nala rig with god-state shaders for the reveal in E12-05-04.",
+   "matched_ue5_world": "/Game/Unbuilt/L_Nishadha",
+   "assets": {
+    "planned": [
+     "PLAN-040"
+    ],
+    "india_pack": [
+     "sabha_throne"
+    ],
+    "freesound": [
+     "FS-473854"
+    ],
+    "ambientcg": [
+     "AM-Marble016"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "6026-6038",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E12-05-04",
+   "scene": "sc05",
+   "dur": 17,
+   "chars": [
+    "@damayanti"
+   ],
+   "beat": "climax",
+   "shot_type": "hero_closeup",
+   "panel": "truth_prayer",
+   "camera": "Close-up, 85mm, very slow push-in",
+   "lens_mm": 85,
+   "camera_move": "very slow push-in",
+   "action": "Damayanti bows in mind and speech to the gods and asks them, for the sake of truth, to show their own forms.",
+   "frame": "Damayanti's face, eyes lowered, hands joined, garland against her chest; pillars soft gold behind. Storybook layer: NSD palette swan gold #F2D27A, rose sandstone #D79A82, forest #2E5A3A, night #0E2347; softer values, broader brush, warm paper-grain vignette.",
+   "motion": [
+    "0-10s: her prayer.",
+    "10-17s: she lifts her eyes."
+   ],
+   "sound": "Single drone; her voice close.",
+   "dialogue": [
+    {
+     "who": "@damayanti",
+     "line": "As in thought or word I have never swerved from him, O, let the gods, for the sake of that truth, reveal him to me.",
+     "lang": "hi",
+     "lines": "6044-6046"
+    },
+    {
+     "who": "@damayanti",
+     "line": "Let the guardians of the worlds assume their own proper forms.",
+     "lang": "hi",
+     "lines": "6050-6051"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "route_note": "Hero, dialogue or sacred beat: 3D rig in Blender 5.3 / UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Nishadha",
+   "assets": {
+    "freesound": [
+     "FS-473854",
+     "FS-711790"
+    ],
+    "mixamo": [
+     "MX-Praying_fbx_Praying"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "6038-6052",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E12-05-05",
+   "scene": "sc05",
+   "dur": 18,
+   "chars": [
+    "@nala",
+    "@indra",
+    "@agni",
+    "@varuna",
+    "@yama"
+   ],
+   "beat": "reveal",
+   "shot_type": "insert",
+   "panel": "signs_of_gods",
+   "camera": "Insert series, 100mm macro and 50mm, locked",
+   "lens_mm": 100,
+   "camera_move": "locked off, cut on beats",
+   "action": "The gods show their marks: no sweat, unblinking eyes, unfading garlands, no dust, feet not touching the ground. One man casts a shadow, his garland fades, he is dusty and sweating, his feet on the ground, and he blinks.",
+   "frame": "Low line along the dais: four pairs of feet a finger's breadth above the floor with no shadows; one pair on the floor with a shadow; garlands fresh beside one wilting garland. Storybook layer: NSD palette swan gold #F2D27A, rose sandstone #D79A82, forest #2E5A3A, night #0E2347; softer values, broader brush, warm paper-grain vignette.",
+   "motion": [
+    "0-6s: the feet line, four hovering, one standing.",
+    "6-12s: garlands, four bright, one drooping.",
+    "12-18s: the one face that blinks."
+   ],
+   "sound": "Each sign on a soft bell; the last a human breath.",
+   "dialogue": [],
+   "grade": "S",
+   "route": "3d",
+   "route_note": "Hero, dialogue or sacred beat: 3D rig in Blender 5.3 / UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Nishadha",
+   "assets": {
+    "built": [
+     "FX-sacred_ring"
+    ],
+    "freesound": [
+     "FS-711790",
+     "FS-563016"
+    ],
+    "megascans": [
+     "MS-3528efbe"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "6052-6062",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E12-05-06",
+   "scene": "sc05",
+   "dur": 18,
+   "chars": [
+    "@damayanti",
+    "@nala",
+    "@indra",
+    "@agni",
+    "@varuna",
+    "@yama"
+   ],
+   "beat": "resolution",
+   "shot_type": "sacred",
+   "panel": "the_garland",
+   "camera": "Locked symmetrical medium-wide, 35mm",
+   "lens_mm": 35,
+   "camera_move": "locked off then slow crane up",
+   "action": "She takes the hem of his garment and puts the garland round his neck. The kings cry out, the gods cry Excellent, and each god gives Nala two boons; the two vow to be each other's for life.",
+   "frame": "Damayanti LEFT placing the garland on the one real Nala at centre; the four gods behind him glowing in their own colours (gold, flame, water-blue, deep violet), floating; kings out of focus far behind. Storybook layer: NSD palette swan gold #F2D27A, rose sandstone #D79A82, forest #2E5A3A, night #0E2347; softer values, broader brush, warm paper-grain vignette.",
+   "motion": [
+    "0-6s: the garland settles.",
+    "6-12s: the gods raise their hands; four soft lights (boons) circle Nala.",
+    "12-18s: crane up as petals fall."
+   ],
+   "sound": "Conch, cheers far off, choral pad swells, then calm.",
+   "dialogue": [
+    {
+     "who": "@nala",
+     "line": "As long as life continueth in this body of mine, I will remain thine and thine alone.",
+     "lang": "hi",
+     "lines": "6074-6076"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "route_note": "Hero, dialogue or sacred beat: 3D rig in Blender 5.3 / UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Nishadha",
+   "assets": {
+    "built": [
+     "FX-sacred_ring"
+    ],
+    "freesound": [
+     "FS-570665",
+     "FS-678541"
+    ],
+    "india_pack": [
+     "swayamvara_pavilion"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "6063-6108",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E12-06-01",
+   "scene": "sc06",
+   "dur": 16,
+   "chars": [
+    "@indra",
+    "@agni",
+    "@varuna",
+    "@yama",
+    "@kali",
+    "@dvapara"
+   ],
+   "beat": "twist",
+   "shot_type": "wide",
+   "panel": "kali_meets_gods",
+   "camera": "Wide, 35mm, slow push-in",
+   "lens_mm": 35,
+   "camera_move": "slow push-in",
+   "action": "Returning, the gods meet Kali and Dvapara on their way to win Damayanti. Indra tells them it is over; Kali swears she will suffer for choosing a mortal; the gods warn him and leave.",
+   "frame": "A road of cloud at dusk: the four gods LEFT in warm light; Kali RIGHT, a lean dark figure with smoke at his edges and ember eyes (no horns, no monster), Dvapara behind him grey and blank. Storybook layer: NSD palette swan gold #F2D27A, rose sandstone #D79A82, forest #2E5A3A, night #0E2347; softer values, broader brush, warm paper-grain vignette.",
+   "motion": [
+    "0-6s: the two groups meet.",
+    "6-12s: Kali flares; smoke darkens the frame edge.",
+    "12-16s: the gods turn away into light."
+   ],
+   "sound": "Wind; a low bowed drone enters under Kali.",
+   "dialogue": [
+    {
+     "who": "@kali",
+     "line": "Since in the presence of the celestials she hath chosen a mortal, it is meet that she should undergo a heavy doom.",
+     "lang": "hi",
+     "lines": "6127-6129"
+    },
+    {
+     "who": "@indra",
+     "line": "The fool that wisheth to curse Nala curseth himself.",
+     "lang": "hi",
+     "lines": "6141-6142"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero, dialogue or sacred beat: 3D rig in Blender 5.3 / UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Nishadha",
+   "assets": {
+    "built": [
+     "FX-sacred_ring"
+    ],
+    "freesound": [
+     "FS-473854",
+     "FS-266414"
+    ],
+    "polyhaven": [
+     "PO-qwantani_dusk_1_puresky"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "6117-6145",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E12-06-02",
+   "scene": "sc06",
+   "dur": 14,
+   "chars": [
+    "@kali",
+    "@dvapara"
+   ],
+   "beat": "setup",
+   "shot_type": "hero_closeup",
+   "panel": "kali_vow",
+   "camera": "Close-up, 85mm, locked",
+   "lens_mm": 85,
+   "camera_move": "locked off",
+   "action": "Alone with Dvapara, Kali vows to possess Nala and asks Dvapara to enter the dice.",
+   "frame": "Kali's face half in smoke, ember light from below; Dvapara's grey shoulder soft in the RIGHT foreground. Storybook layer: NSD palette swan gold #F2D27A, rose sandstone #D79A82, forest #2E5A3A, night #0E2347; softer values, broader brush, warm paper-grain vignette.",
+   "motion": [
+    "0-8s: Kali speaks low.",
+    "8-14s: Dvapara dissolves into a turning die of shadow."
+   ],
+   "sound": "Drone; dry rattle of dice.",
+   "dialogue": [
+    {
+     "who": "@kali",
+     "line": "I shall possess Nala, deprive him of his kingdom. Entering the dice, it behoveth thee to help me.",
+     "lang": "hi",
+     "lines": "6147-6149"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero, dialogue or sacred beat: 3D rig in Blender 5.3 / UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Nishadha",
+   "assets": {
+    "built": [
+     "FX-flash"
+    ],
+    "freesound": [
+     "FS-266414",
+     "FS-752798"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "6145-6151",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E12-06-03",
+   "scene": "sc06",
+   "dur": 16,
+   "chars": [
+    "@nala",
+    "@kali"
+   ],
+   "beat": "accident",
+   "shot_type": "medium",
+   "panel": "unwashed_feet",
+   "camera": "Medium wide, 35mm, locked",
+   "lens_mm": 35,
+   "camera_move": "locked off",
+   "action": "In the twelfth year, at twilight prayers, Nala touches water but does not wash his feet; through that gap Kali enters him.",
+   "frame": "Nala standing at a palace water step at dusk, palms joined over water, feet dry and dusty in frame; a thread of dark smoke slides from the shadows and into his shadow. Storybook layer: NSD palette swan gold #F2D27A, rose sandstone #D79A82, forest #2E5A3A, night #0E2347; softer values, broader brush, warm paper-grain vignette.",
+   "motion": [
+    "0-8s: he prays.",
+    "8-16s: smoke threads into his shadow; his shadow darkens a shade; he does not notice."
+   ],
+   "sound": "Evening birds stop; drone thickens.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero, dialogue or sacred beat: 3D rig in Blender 5.3 / UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Nishadha",
+   "assets": {
+    "built": [
+     "HST-ghat_steps",
+     "FX-flash"
+    ],
+    "india_pack": [
+     "ghat_steps"
+    ],
+    "freesound": [
+     "FS-441216",
+     "FS-266414"
+    ],
+    "mixamo": [
+     "MX-Praying_fbx_Praying"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "6155-6162",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E12-06-04",
+   "scene": "sc06",
+   "dur": 18,
+   "chars": [
+    "@nala",
+    "@pushkara",
+    "@kali"
+   ],
+   "beat": "action",
+   "shot_type": "two_shot",
+   "panel": "dice_with_pushkara",
+   "camera": "Medium two-shot, 50mm, slow circling",
+   "lens_mm": 50,
+   "camera_move": "slow arc",
+   "action": "Kali urges Pushkara to challenge Nala; Dvapara becomes the chief die, Vrisha. Nala, challenged before Damayanti, cannot refuse, and loses gold, silver, cars and robes for months.",
+   "frame": "Dice pavilion: Nala LEFT, Pushkara RIGHT across a low board; the bull-marked die glints; Kali visible only to us as smoke behind Nala's shoulder. Storybook layer: NSD palette swan gold #F2D27A, rose sandstone #D79A82, forest #2E5A3A, night #0E2347; softer values, broader brush, warm paper-grain vignette.",
+   "motion": [
+    "0-6s: Pushkara throws; the die lands.",
+    "6-12s: stakes pushed across: gold, a chariot model, robes.",
+    "12-18s: the light outside changes, day, night, day."
+   ],
+   "sound": "Dice clatter, coins, a murmuring court, drone under.",
+   "dialogue": [
+    {
+     "who": "@kali",
+     "line": "Come and play at dice with Nala. Through my assistance thou wilt surely win.",
+     "lang": "hi",
+     "lines": "6164-6165"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero, dialogue or sacred beat: 3D rig in Blender 5.3 / UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Nishadha",
+   "assets": {
+    "planned": [
+     "PLAN-045"
+    ],
+    "freesound": [
+     "FS-752798",
+     "FS-675054"
+    ],
+    "india_pack": [
+     "carved_screen"
+    ],
+    "mixamo": [
+     "MX-Sitting_Talking_fbx_Sitting_Talking"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "6163-6175",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E12-06-05",
+   "scene": "sc06",
+   "dur": 16,
+   "chars": [
+    "@damayanti",
+    "@nala"
+   ],
+   "beat": "reaction",
+   "shot_type": "medium",
+   "panel": "he_liveth_not",
+   "camera": "Medium, 50mm, locked through a doorway",
+   "lens_mm": 50,
+   "camera_move": "locked off",
+   "action": "The citizens and councillors wait at the gate; Damayanti begs Nala to see them, but he does not answer. They go home saying he is as good as dead.",
+   "frame": "Through a carved doorway: Damayanti LEFT kneeling beside Nala, who stares only at the dice board RIGHT; her hand stops short of his arm. Storybook layer: NSD palette swan gold #F2D27A, rose sandstone #D79A82, forest #2E5A3A, night #0E2347; softer values, broader brush, warm paper-grain vignette.",
+   "motion": [
+    "0-8s: she speaks; he does not move.",
+    "8-16s: outside, voices fall away."
+   ],
+   "sound": "Crowd voices at the gate fade; dice continue.",
+   "dialogue": [
+    {
+     "who": "@damayanti",
+     "line": "O king, the citizens with the councillors of state stay at the gate desirous of beholding thee.",
+     "lang": "hi",
+     "lines": "6186-6188"
+    },
+    {
+     "who": "citizens (VO)",
+     "line": "He liveth not.",
+     "lang": "hi",
+     "lines": "6192"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero, dialogue or sacred beat: 3D rig in Blender 5.3 / UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Nishadha",
+   "assets": {
+    "freesound": [
+     "FS-766658",
+     "FS-752798"
+    ],
+    "india_pack": [
+     "carved_screen"
+    ],
+    "mixamo": [
+     "MX-Kneeling_Idle_fbx_Kneeling_Idle"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "6177-6216",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E12-07-01",
+   "scene": "sc07",
+   "dur": 14,
+   "chars": [
+    "@damayanti",
+    "@varshneya",
+    "@indrasena_boy",
+    "@indrasena_girl"
+   ],
+   "beat": "setup",
+   "shot_type": "medium",
+   "panel": "twins_sent_away",
+   "camera": "Medium, 40mm, slow pull-back",
+   "lens_mm": 40,
+   "camera_move": "slow pull-back",
+   "action": "Damayanti has the charioteer Varshneya yoke Nala's favourite horses and take the twins to her father's city, Kundina.",
+   "frame": "Palace yard at dawn: Varshneya holding the reins of a light car with two children in it; Damayanti LEFT, one hand raised in farewell. Storybook layer: NSD palette swan gold #F2D27A, rose sandstone #D79A82, forest #2E5A3A, night #0E2347; softer values, broader brush, warm paper-grain vignette.",
+   "motion": [
+    "0-8s: she speaks to Varshneya.",
+    "8-14s: the car rolls out; she stays."
+   ],
+   "sound": "Horses, wheels on stone, a child's small voice.",
+   "dialogue": [
+    {
+     "who": "@damayanti",
+     "line": "Take these twins on the car and hie thou to Kundina.",
+     "lang": "hi",
+     "lines": "6235-6236"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero, dialogue or sacred beat: 3D rig in Blender 5.3 / UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Nishadha",
+   "assets": {
+    "built": [
+     "HST-royal_chariot",
+     "SM_krk_horse_white"
+    ],
+    "freesound": [
+     "FS-437071",
+     "FS-322443"
+    ],
+    "planned": [
+     "PLAN-024"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "6218-6249",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E12-07-02",
+   "scene": "sc07",
+   "dur": 16,
+   "chars": [
+    "@pushkara",
+    "@nala"
+   ],
+   "beat": "twist",
+   "shot_type": "two_shot",
+   "panel": "damayanti_the_stake",
+   "camera": "Medium two-shot, 50mm, locked",
+   "lens_mm": 50,
+   "camera_move": "locked off",
+   "action": "With everything won, Pushkara laughs and proposes Damayanti as the next stake. Nala says nothing; he takes off every ornament and walks out in a single cloth.",
+   "frame": "Pushkara RIGHT lounging and laughing over the board; Nala LEFT rising, ornaments lying on the cloth beside him (no hand close-up), bare-chested in one plain cloth. Storybook layer: NSD palette swan gold #F2D27A, rose sandstone #D79A82, forest #2E5A3A, night #0E2347; softer values, broader brush, warm paper-grain vignette.",
+   "motion": [
+    "0-8s: Pushkara speaks.",
+    "8-16s: Nala stands, silent, and turns away."
+   ],
+   "sound": "Dice stop; laughter; Nala's silence held.",
+   "dialogue": [
+    {
+     "who": "@pushkara",
+     "line": "Damayanti only remaineth; all else of thine hath been won by me. Let Damayanti be our stake now.",
+     "lang": "hi",
+     "lines": "6261-6263"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "route_note": "Hero, dialogue or sacred beat: 3D rig in Blender 5.3 / UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Nishadha",
+   "assets": {
+    "planned": [
+     "PLAN-045"
+    ],
+    "freesound": [
+     "FS-752798"
+    ],
+    "mixamo": [
+     "MX-Gestures_Pack_Basic_zip_look_away_gestur"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "6258-6270",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E12-07-03",
+   "scene": "sc07",
+   "dur": 14,
+   "chars": [
+    "@nala",
+    "@damayanti"
+   ],
+   "beat": "setup",
+   "shot_type": "establishing_wide",
+   "panel": "outskirts_three_nights",
+   "camera": "Extreme wide, 24mm, locked",
+   "lens_mm": 24,
+   "camera_move": "locked off, time-lapse light",
+   "action": "Nala and Damayanti, each in one cloth, sit three nights outside the city on water alone; Pushkara has forbidden anyone to help them.",
+   "frame": "City wall at dusk with its gate shut; two tiny figures under a tree by a well outside; lamps on the wall, nobody comes. Storybook layer: NSD palette swan gold #F2D27A, rose sandstone #D79A82, forest #2E5A3A, night #0E2347; softer values, broader brush, warm paper-grain vignette.",
+   "motion": [
+    "0-14s: three dusks and dawns pass in light only; the two figures barely move."
+   ],
+   "sound": "Wind, a far drum of proclamation, crickets.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Driven by our UE render of the L_Nishadha wall set (HST wall and gate modules re-skinned rose sandstone) with the two figures as posed 3D proxies; AI interpolates the light time-lapse only.",
+   "matched_ue5_world": "/Game/Unbuilt/L_Nishadha",
+   "assets": {
+    "built": [
+     "HST-wall_section",
+     "HST-gate_arch"
+    ],
+    "polyhaven": [
+     "PO-aarfontein_dusk"
+    ],
+    "freesound": [
+     "FS-594558",
+     "FS-844818"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "6271-6279",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E12-07-04",
+   "scene": "sc07",
+   "dur": 18,
+   "chars": [
+    "@nala"
+   ],
+   "beat": "accident",
+   "shot_type": "action",
+   "panel": "the_birds_take_the_cloth",
+   "camera": "Medium wide, 35mm, quick tilt up",
+   "lens_mm": 35,
+   "camera_move": "tilt up",
+   "action": "Starving, Nala throws his only cloth over some golden birds; they rise with it into the sky and tell him they are the dice.",
+   "frame": "Forest clearing: Nala LEFT throwing his cloth like a net over a flock of gold-plumed birds RIGHT; then the birds rising with the cloth spread between them; Nala left in shadow (framed from the chest up, his back to camera). Storybook layer: NSD palette swan gold #F2D27A, rose sandstone #D79A82, forest #2E5A3A, night #0E2347; softer values, broader brush, warm paper-grain vignette.",
+   "motion": [
+    "0-6s: the throw.",
+    "6-12s: the birds lift the cloth.",
+    "12-18s: hold on the sky, their voices."
+   ],
+   "sound": "Wing burst, cloth snap; bird voices layered, mocking.",
+   "dialogue": [
+    {
+     "who": "dice-birds (VO)",
+     "line": "O thou of small sense, we are even those dice. It pleased us not that thou shouldst depart even with thy cloth on.",
+     "lang": "hi",
+     "lines": "6287-6290"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero, dialogue or sacred beat: 3D rig in Blender 5.3 / UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Nishadha",
+   "assets": {
+    "freesound": [
+     "FS-843855",
+     "FS-676456"
+    ],
+    "ambientcg": [
+     "AM-Fabric083"
+    ],
+    "megascans": [
+     "MS-31b154e8"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "6279-6290",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E12-07-05",
+   "scene": "sc07",
+   "dur": 18,
+   "chars": [
+    "@nala",
+    "@damayanti"
+   ],
+   "beat": "reaction",
+   "shot_type": "two_shot",
+   "panel": "roads_to_vidarbha",
+   "camera": "Medium two-shot, 50mm, slow push-in",
+   "lens_mm": 50,
+   "camera_move": "slow push-in",
+   "action": "Nala, now wrapped in half of her cloth, keeps pointing out the road to Vidarbha. Damayanti fears he means to leave her; he swears he will not.",
+   "frame": "Forest crossroads at noon: Nala LEFT pointing right down a road; Damayanti RIGHT, both sharing one cloth, faces gaunt. Storybook layer: NSD palette swan gold #F2D27A, rose sandstone #D79A82, forest #2E5A3A, night #0E2347; softer values, broader brush, warm paper-grain vignette.",
+   "motion": [
+    "0-8s: he points again.",
+    "8-14s: her answer.",
+    "14-18s: his promise; she does not quite believe it."
+   ],
+   "sound": "Cicadas, dry wind.",
+   "dialogue": [
+    {
+     "who": "@nala",
+     "line": "This road leadeth to the country of the Vidarbhas.",
+     "lang": "hi",
+     "lines": "6304-6305"
+    },
+    {
+     "who": "@damayanti",
+     "line": "In every sorrow there is no physic equal unto the wife, say the physicians.",
+     "lang": "hi",
+     "lines": "6316-6318"
+    },
+    {
+     "who": "@nala",
+     "line": "I can forsake myself, but thee I cannot forsake.",
+     "lang": "hi",
+     "lines": "6323-6324"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero, dialogue or sacred beat: 3D rig in Blender 5.3 / UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Nishadha",
+   "assets": {
+    "megascans": [
+     "MS-24ce4dc5",
+     "MS-a6f07c80"
+    ],
+    "freesound": [
+     "FS-848222",
+     "FS-844818"
+    ],
+    "mixamo": [
+     "MX-Talking_fbx_Talking"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "6292-6334",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E12-08-01",
+   "scene": "sc08",
+   "dur": 12,
+   "chars": [
+    "@nala",
+    "@damayanti"
+   ],
+   "beat": "setup",
+   "shot_type": "establishing_wide",
+   "panel": "the_shed_at_night",
+   "camera": "Extreme wide, 24mm, slow push-in",
+   "lens_mm": 24,
+   "camera_move": "slow push-in",
+   "action": "Worn out, sharing one cloth, the two lie down on the bare ground of a travellers' shed; she falls into a deep sleep.",
+   "frame": "Night forest in deep blue, a small open-sided shed of poles and thatch, two shapes on the ground inside, moonlight through the thatch. Storybook layer: NSD palette swan gold #F2D27A, rose sandstone #D79A82, forest #2E5A3A, night #0E2347; softer values, broader brush, warm paper-grain vignette.",
+   "motion": [
+    "0-12s: slow push toward the shed; mist moves; nothing else."
+   ],
+   "sound": "Night insects, a distant owl, wind.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Driven by our UE render of the NSD forest night set (shed built from the thatched_hut kit) with the sleeping pair as posed 3D figures; AI adds mist and moonlight flicker only.",
+   "matched_ue5_world": "/Game/Unbuilt/L_Nishadha",
+   "assets": {
+    "planned": [
+     "PLAN-024"
+    ],
+    "india_pack": [
+     "thatched_hut"
+    ],
+    "polyhaven": [
+     "PO-dark_autumn_forest"
+    ],
+    "freesound": [
+     "FS-737477",
+     "FS-594558"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "6346-6356",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E12-08-02",
+   "scene": "sc08",
+   "dur": 16,
+   "chars": [
+    "@nala",
+    "@damayanti"
+   ],
+   "beat": "setup",
+   "shot_type": "medium",
+   "panel": "nala_cannot_sleep",
+   "camera": "Medium, 50mm, locked",
+   "lens_mm": 50,
+   "camera_move": "locked off",
+   "action": "Nala lies awake beside her and argues with himself: if he leaves, she may go to her family and be happy.",
+   "frame": "Nala sitting up LEFT in moonlight, Damayanti asleep RIGHT under the half-cloth; his face turned to her. Storybook layer: NSD palette swan gold #F2D27A, rose sandstone #D79A82, forest #2E5A3A, night #0E2347; softer values, broader brush, warm paper-grain vignette.",
+   "motion": [
+    "0-10s: his thoughts as VO.",
+    "10-16s: he looks at the cloth they share."
+   ],
+   "sound": "Night insects; his VO quiet.",
+   "dialogue": [
+    {
+     "who": "@nala",
+     "line": "Devoted as she is to me, if she stayeth with me, distress will surely be hers.",
+     "lang": "hi",
+     "lines": "6364-6365"
+    },
+    {
+     "who": "@nala",
+     "line": "How shall I divide this garment, so that my beloved one may not perceive?",
+     "lang": "hi",
+     "lines": "6376-6377"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero, dialogue or sacred beat: 3D rig in Blender 5.3 / UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Nishadha",
+   "assets": {
+    "india_pack": [
+     "thatched_hut"
+    ],
+    "freesound": [
+     "FS-594558"
+    ],
+    "mixamo": [
+     "MX-Sitting_Idle_fbx_Sitting_Idle"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "6356-6378",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E12-08-03",
+   "scene": "sc08",
+   "dur": 14,
+   "chars": [
+    "@nala",
+    "@damayanti"
+   ],
+   "beat": "action",
+   "shot_type": "wide_action",
+   "panel": "the_sword_and_the_cloth",
+   "camera": "Medium wide, 35mm, locked",
+   "lens_mm": 35,
+   "camera_move": "locked off",
+   "action": "Pacing, he finds an unsheathed sword lying by the shed, cuts the cloth in half without waking her, throws the sword away and goes out.",
+   "frame": "Moonlit shed interior, medium wide: Nala's silhouette crouched over the sleeping Damayanti, the blade a thin moon line; never a hand close-up, never touching her. Storybook layer: NSD palette swan gold #F2D27A, rose sandstone #D79A82, forest #2E5A3A, night #0E2347; softer values, broader brush, warm paper-grain vignette.",
+   "motion": [
+    "0-5s: he finds the sword by the post.",
+    "5-10s: one slow cut, silhouette only.",
+    "10-14s: the sword dropped in the grass; he is gone from the doorway."
+   ],
+   "sound": "One soft cloth tear, then silence; a single low string.",
+   "dialogue": [],
+   "grade": "S",
+   "route": "3d",
+   "route_note": "Hero, dialogue or sacred beat: 3D rig in Blender 5.3 / UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Nishadha",
+   "assets": {
+    "planned": [
+     "PLAN-020"
+    ],
+    "freesound": [
+     "FS-703594"
+    ],
+    "ambientcg": [
+     "AM-Fabric083"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "6378-6383",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E12-08-04",
+   "scene": "sc08",
+   "dur": 17,
+   "chars": [
+    "@nala"
+   ],
+   "beat": "reaction",
+   "shot_type": "wide_action",
+   "panel": "the_swing",
+   "camera": "Wide, 28mm, locked on the doorway",
+   "lens_mm": 28,
+   "camera_move": "locked off",
+   "action": "Drawn away by Kali and back by love, he goes and returns, goes and returns, like a swing.",
+   "frame": "The shed doorway from outside, moon behind: Nala's figure leaves frame LEFT, returns, leaves again; ghost trails of his earlier passes linger as painted smears (2D on 3D). Storybook layer: NSD palette swan gold #F2D27A, rose sandstone #D79A82, forest #2E5A3A, night #0E2347; softer values, broader brush, warm paper-grain vignette.",
+   "motion": [
+    "0-6s: he leaves.",
+    "6-10s: he returns, weeping.",
+    "10-17s: three more passes, faster, each leaving a fading trail."
+   ],
+   "sound": "Breath, footsteps on leaves, the string rising and falling.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero, dialogue or sacred beat: 3D rig in Blender 5.3 / UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Nishadha",
+   "assets": {
+    "freesound": [
+     "FS-437362",
+     "FS-413912"
+    ],
+    "mixamo": [
+     "MX-Pro_Melee_Axe_Pack_zip_unarmed_walk_forw",
+     "MX-Pro_Melee_Axe_Pack_zip_unarmed_walk_back"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "6384-6400",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E12-08-05",
+   "scene": "sc08",
+   "dur": 16,
+   "chars": [
+    "@nala"
+   ],
+   "beat": "climax",
+   "shot_type": "hero_closeup",
+   "panel": "may_the_gods_protect_thee",
+   "camera": "Close-up, 85mm, slow pull-back",
+   "lens_mm": 85,
+   "camera_move": "slow pull-back",
+   "action": "At the last return he blesses her and goes, his mind clouded by Kali.",
+   "frame": "Nala's face in moonlight, tears, Kali's smoke faint at the edge of his shadow; behind him the shed small. Storybook layer: NSD palette swan gold #F2D27A, rose sandstone #D79A82, forest #2E5A3A, night #0E2347; softer values, broader brush, warm paper-grain vignette.",
+   "motion": [
+    "0-10s: the blessing.",
+    "10-16s: pull back as he turns and walks into the dark."
+   ],
+   "sound": "String resolves to silence; one owl.",
+   "dialogue": [
+    {
+     "who": "@nala",
+     "line": "May the Adityas and the Vasus, and the twin Aswins with the Marutas protect thee, thy virtue being thy best guard.",
+     "lang": "hi",
+     "lines": "6392-6394"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "route_note": "Hero, dialogue or sacred beat: 3D rig in Blender 5.3 / UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Nishadha",
+   "assets": {
+    "freesound": [
+     "FS-737477",
+     "FS-473854"
+    ],
+    "megascans": [
+     "MS-a2051e20"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "6384-6405",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E12-09-01",
+   "scene": "sc09",
+   "dur": 14,
+   "chars": [
+    "@damayanti"
+   ],
+   "beat": "hook",
+   "shot_type": "hero_closeup",
+   "panel": "she_wakes_alone",
+   "camera": "Close-up, 85mm, handheld",
+   "lens_mm": 85,
+   "camera_move": "handheld",
+   "action": "Damayanti wakes alone in half a cloth and cries out for him.",
+   "frame": "Dawn blue light in the empty shed; Damayanti's face rising from the ground, looking from side to side. Storybook layer: NSD palette swan gold #F2D27A, rose sandstone #D79A82, forest #2E5A3A, night #0E2347; softer values, broader brush, warm paper-grain vignette.",
+   "motion": [
+    "0-6s: she wakes.",
+    "6-14s: she calls, voice breaking."
+   ],
+   "sound": "Dawn birds stop at her cry.",
+   "dialogue": [
+    {
+     "who": "@damayanti",
+     "line": "O lord! O husband, dost thou desert me?",
+     "lang": "hi",
+     "lines": "6415"
+    },
+    {
+     "who": "@damayanti",
+     "line": "I see thee! Thou art seen, O Naishadha. Why dost thou not reply unto me?",
+     "lang": "hi",
+     "lines": "6428-6429"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "route_note": "Hero, dialogue or sacred beat: 3D rig in Blender 5.3 / UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Nishadha",
+   "assets": {
+    "freesound": [
+     "FS-429048"
+    ],
+    "india_pack": [
+     "thatched_hut"
+    ],
+    "mixamo": [
+     "MX-Crying_fbx_Crying"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "6411-6435",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E12-09-02",
+   "scene": "sc09",
+   "dur": 18,
+   "chars": [
+    "@damayanti",
+    "@forest_hunter"
+   ],
+   "beat": "action",
+   "shot_type": "action",
+   "panel": "serpent_and_hunter",
+   "camera": "Wide, 28mm, then medium, 50mm",
+   "lens_mm": 28,
+   "camera_move": "push-in",
+   "action": "Wandering, she is seized by a huge serpent and still weeps only for Nala; a hunter kills the serpent and frees her. When he tries to force her, she curses him and he falls lifeless like a tree burnt by fire.",
+   "frame": "Forest floor: a great coiled serpent around her (body only, no fangs in close-up); the hunter's silhouette strikes once against the light. Then the hunter RIGHT reaching; Damayanti LEFT upright, a pale fire-light around her; he falls back in silhouette like a charred trunk. Storybook layer: NSD palette swan gold #F2D27A, rose sandstone #D79A82, forest #2E5A3A, night #0E2347; softer values, broader brush, warm paper-grain vignette.",
+   "motion": [
+    "0-6s: the coils tighten; she weeps for Nala.",
+    "6-9s: the hunter's strike in silhouette, a white frame.",
+    "9-14s: he comes close; she blazes.",
+    "14-18s: he falls in silhouette; ash drifts."
+   ],
+   "sound": "Serpent rasp, one hard strike, a whoosh of fire, a body fall, silence.",
+   "dialogue": [
+    {
+     "who": "@damayanti",
+     "line": "I have never even thought of any other person than Naishadha; therefore let this wretch fall down lifeless.",
+     "lang": "hi",
+     "lines": "6487-6489"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "3D. No gore (bible Never): the serpent's death is one silhouette strike and a white impact frame; the hunter's death is a fall in silhouette with ash, never a wound.",
+   "matched_ue5_world": "/Game/Unbuilt/L_Nishadha",
+   "assets": {
+    "planned": [
+     "PLAN-042"
+    ],
+    "sketchfab": [
+     "SK-c1d8363fbd"
+    ],
+    "built": [
+     "FX-flash",
+     "FX-impact_card"
+    ],
+    "mixamo": [
+     "MX-Fall_Flat_fbx_Fall_Flat"
+    ],
+    "freesound": [
+     "FS-705539"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "6449-6491",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E12-09-03",
+   "scene": "sc09",
+   "dur": 16,
+   "chars": [
+    "@damayanti"
+   ],
+   "beat": "setup",
+   "shot_type": "wide_action",
+   "panel": "asoka_tree",
+   "camera": "Wide, 35mm, slow orbit",
+   "lens_mm": 35,
+   "camera_move": "slow orbit",
+   "action": "Alone and unafraid of the beasts, she asks the mountain and an Asoka tree if they have seen Nala, and walks round the tree three times.",
+   "frame": "Painted forest of sal, bamboo and Asoka in red bloom; Damayanti in half a cloth, hair dusty, circling the tree; a tiger crossing far behind without looking at her. Storybook layer: NSD palette swan gold #F2D27A, rose sandstone #D79A82, forest #2E5A3A, night #0E2347; softer values, broader brush, warm paper-grain vignette.",
+   "motion": [
+    "0-8s: she speaks to the tree.",
+    "8-16s: she circles it three times and goes on."
+   ],
+   "sound": "Forest life, a far tiger chuff, wind in bamboo.",
+   "dialogue": [
+    {
+     "who": "@damayanti",
+     "line": "O Asoka, vindicate thy name, for Asoka meaneth destroyer of grief.",
+     "lang": "hi",
+     "lines": "6745-6746"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero, dialogue or sacred beat: 3D rig in Blender 5.3 / UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Nishadha",
+   "assets": {
+    "megascans": [
+     "MS-c87e5220",
+     "MS-8a8981c4"
+    ],
+    "sketchfab": [
+     "SK-9dd099d283"
+    ],
+    "freesound": [
+     "FS-855676",
+     "FS-576964"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "6500-6750",
+    "verdict": "dramatised"
+   }
+  },
+  {
+   "id": "E12-09-04",
+   "scene": "sc09",
+   "dur": 18,
+   "chars": [],
+   "beat": "action",
+   "shot_type": "crowd",
+   "panel": "caravan_and_elephants",
+   "camera": "Extreme wide, 24mm, night, slow push-in",
+   "lens_mm": 24,
+   "camera_move": "slow push-in",
+   "action": "She joins a merchant caravan bound for the Chedi king's city. At night by a lotus lake a herd of wild elephants tramples the sleeping camp; the survivors blame the strange woman.",
+   "frame": "Moonlit lotus lake, a camp of carts and tethered elephants asleep along the shore; a wild herd pouring down the bank, dust silver, tents falling; all figures small. Storybook layer: NSD palette swan gold #F2D27A, rose sandstone #D79A82, forest #2E5A3A, night #0E2347; softer values, broader brush, warm paper-grain vignette.",
+   "motion": [
+    "0-8s: the quiet camp.",
+    "8-18s: the herd sweeps through in dust; torches scatter."
+   ],
+   "sound": "Night lake, then trumpeting and a rumble of feet, shouting far off.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Driven by our UE render of the NSD lotus-lake camp with instanced elephants (SK-4757c14fec, SK-b84c5473df) on our rig; AI adds dust, torch flicker and herd motion only. No death shown: tents fall and torches scatter. Damayanti is not in frame; her survival is told in the next shot.",
+   "matched_ue5_world": "/Game/Unbuilt/L_Nishadha",
+   "assets": {
+    "sketchfab": [
+     "SK-4757c14fec",
+     "SK-b84c5473df"
+    ],
+    "megascans": [
+     "MS-7be376a0"
+    ],
+    "freesound": [
+     "FS-437973",
+     "FS-675450",
+     "FS-524287"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "6752-6880",
+    "verdict": "dramatised"
+   }
+  },
+  {
+   "id": "E12-09-05",
+   "scene": "sc09",
+   "dur": 24,
+   "chars": [
+    "@damayanti",
+    "@chedi_queen_mother",
+    "@sunanda"
+   ],
+   "beat": "resolution",
+   "shot_type": "two_shot",
+   "panel": "chedi_terrace",
+   "camera": "Medium wide, 35mm, crane down from the terrace",
+   "lens_mm": 35,
+   "camera_move": "crane down",
+   "action": "In the city of the Chedis boys follow the wild-haired woman; the queen-mother sees her from the terrace and takes her in as companion to her daughter Sunanda, on Damayanti's own conditions.",
+   "frame": "Rose palace terrace: the queen-mother RIGHT, Sunanda beside her; Damayanti LEFT below, dust-covered, in half a cloth, standing straight; the boys of the city soft and far back. Storybook layer: NSD palette swan gold #F2D27A, rose sandstone #D79A82, forest #2E5A3A, night #0E2347; softer values, broader brush, warm paper-grain vignette.",
+   "motion": [
+    "0-8s: crane down from the terrace to Damayanti.",
+    "8-18s: Damayanti names her conditions.",
+    "18-24s: the queen-mother agrees; Sunanda takes her hand."
+   ],
+   "sound": "City evening, children's voices fade; flute tale motif returns softly.",
+   "dialogue": [
+    {
+     "who": "@damayanti",
+     "line": "Know me for a human being, the daughter of a king, and the consort also of a king.",
+     "lang": "hi",
+     "lines": "6778-6780"
+    },
+    {
+     "who": "@damayanti",
+     "line": "I shall not eat the leavings on any dish, nor wash anybody's feet, nor speak with other men.",
+     "lang": "hi",
+     "lines": "6956-6958"
+    }
+   ],
+   "grade": "B",
+   "route": "3d",
+   "route_note": "Hero, dialogue or sacred beat: 3D rig in Blender 5.3 / UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Nishadha",
+   "assets": {
+    "ambientcg": [
+     "AM-Plaster002"
+    ],
+    "megascans": [
+     "MS-026b04f5"
+    ],
+    "freesound": [
+     "FS-766658",
+     "FS-711031"
+    ],
+    "mixamo": [
+     "MX-Talking_fbx_Talking"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "6900-6979",
+    "verdict": "dramatised"
+   }
+  },
+  {
+   "id": "E12-10-01",
+   "scene": "sc10",
+   "dur": 12,
+   "chars": [],
+   "beat": "setup",
+   "shot_type": "establishing_wide",
+   "panel": "forest_ablaze",
+   "camera": "Extreme wide, 24mm, slow push-in",
+   "lens_mm": 24,
+   "camera_move": "slow push-in",
+   "action": "A great fire rages in the forest; from its centre a voice calls Nala by name.",
+   "frame": "Night forest burning in orange and gold against the NSD night blue, smoke columns, embers rising; no figures. Storybook layer: NSD palette swan gold #F2D27A, rose sandstone #D79A82, forest #2E5A3A, night #0E2347; softer values, broader brush, warm paper-grain vignette.",
+   "motion": [
+    "0-12s: push in toward the brightest heart of the fire."
+   ],
+   "sound": "Roaring fire, crackle, a voice calling inside it.",
+   "dialogue": [
+    {
+     "who": "@karkotaka",
+     "line": "O righteous Nala, come hither.",
+     "lang": "hi",
+     "lines": "6988-6989"
+    }
+   ],
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Driven by our UE render of the L_Khandava burning-forest set (re-used for one night, retinted to the storybook palette; fire sim from PLAN-082); AI adds ember and smoke motion only. No figures.",
+   "matched_ue5_world": "/Game/Unbuilt/L_Khandava",
+   "assets": {
+    "planned": [
+     "PLAN-082"
+    ],
+    "freesound": [
+     "FS-779877",
+     "FS-676385"
+    ],
+    "megascans": [
+     "MS-dc84b63d"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "6985-6989",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E12-10-02",
+   "scene": "sc10",
+   "dur": 16,
+   "chars": [
+    "@nala",
+    "@karkotaka"
+   ],
+   "beat": "accident",
+   "shot_type": "sacred",
+   "panel": "naga_in_the_fire",
+   "camera": "Medium wide, 35mm, locked",
+   "lens_mm": 35,
+   "camera_move": "locked off",
+   "action": "Nala walks into the fire unafraid and finds the Naga king lying in coils with joined hands; Karkotaka tells of Narada's curse, shrinks to the size of a thumb, and Nala carries him out.",
+   "frame": "A ring of flame; at centre a vast coiled Naga, part serpent part regal (hooded crown, calm human-like eyes, hands joined), Nala LEFT stepping into the ring, unburnt. Storybook layer: NSD palette swan gold #F2D27A, rose sandstone #D79A82, forest #2E5A3A, night #0E2347; softer values, broader brush, warm paper-grain vignette.",
+   "motion": [
+    "0-8s: Nala enters the ring; the Naga speaks.",
+    "8-16s: the Naga shrinks to a small glowing shape held against Nala's chest (no hand close-up)."
+   ],
+   "sound": "Fire roar dips under the Naga's voice; a soft gong.",
+   "dialogue": [
+    {
+     "who": "@karkotaka",
+     "line": "O king, I am a snake, Karkotaka by name. It behoveth thee to deliver me. I will be thy friend.",
+     "lang": "hi",
+     "lines": "6991-6999"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero, dialogue or sacred beat: 3D rig in Blender 5.3 / UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Khandava",
+   "assets": {
+    "planned": [
+     "PLAN-042",
+     "PLAN-082"
+    ],
+    "freesound": [
+     "FS-257199",
+     "FS-779877"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "6989-7003",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E12-10-03",
+   "scene": "sc10",
+   "dur": 15,
+   "chars": [
+    "@nala",
+    "@karkotaka"
+   ],
+   "beat": "twist",
+   "shot_type": "action",
+   "panel": "the_tenth_step",
+   "camera": "Medium, 50mm, tracking alongside",
+   "lens_mm": 50,
+   "camera_move": "tracking",
+   "action": "Out of the fire, Karkotaka tells him to walk on counting his steps; at the tenth step the serpent bites him and his form changes.",
+   "frame": "Clear dark ground beyond the fire; Nala walking LEFT to right counting; at the tenth step a flash and he staggers. Storybook layer: NSD palette swan gold #F2D27A, rose sandstone #D79A82, forest #2E5A3A, night #0E2347; softer values, broader brush, warm paper-grain vignette.",
+   "motion": [
+    "0-10s: he counts, one step per beat.",
+    "10-12s: a white flash frame (no wound shown).",
+    "12-15s: he steadies, bent and changed."
+   ],
+   "sound": "Ten soft drum beats, then a crack and ringing.",
+   "dialogue": [
+    {
+     "who": "@karkotaka",
+     "line": "Proceed thou yet, counting a few steps of thine.",
+     "lang": "hi",
+     "lines": "7005-7006"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "route_note": "Hero, dialogue or sacred beat: 3D rig in Blender 5.3 / UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Khandava",
+   "assets": {
+    "built": [
+     "FX-flash",
+     "FX-impact_card"
+    ],
+    "freesound": [
+     "FS-754070",
+     "FS-563016"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "7003-7010",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E12-10-04",
+   "scene": "sc10",
+   "dur": 16,
+   "chars": [
+    "@nala_bahuka",
+    "@karkotaka"
+   ],
+   "beat": "reveal",
+   "shot_type": "hero_closeup",
+   "panel": "nala_becomes_bahuka",
+   "camera": "Close-up, 85mm, locked",
+   "lens_mm": 85,
+   "camera_move": "locked off",
+   "action": "Nala sees his own changed form: short-armed, plain, unrecognisable. Karkotaka, in his true shape, explains: Kali will burn inside him with the venom; go to Ayodhya as Bahuka the charioteer; wear this cloth to become yourself.",
+   "frame": "Bahuka's new face, weathered and plain, broader and older, eyes still Nala's; Karkotaka's great hood soft RIGHT behind him, offering two folded celestial cloths that glow faintly. Storybook layer: NSD palette swan gold #F2D27A, rose sandstone #D79A82, forest #2E5A3A, night #0E2347; softer values, broader brush, warm paper-grain vignette.",
+   "motion": [
+    "0-6s: he takes in his new face (no mirror: a still pool reflection is avoided; he looks at his own arms).",
+    "6-16s: Karkotaka's instructions; the cloths offered, then the Naga vanishes."
+   ],
+   "sound": "Low drone with a bright overtone when the cloths appear.",
+   "dialogue": [
+    {
+     "who": "@karkotaka",
+     "line": "I have deprived thee of thy beauty, so that people may not recognise thee.",
+     "lang": "hi",
+     "lines": "7011-7012"
+    },
+    {
+     "who": "@karkotaka",
+     "line": "Say, I am a charioteer, Bahuka by name.",
+     "lang": "hi",
+     "lines": "7025-7026"
+    },
+    {
+     "who": "@karkotaka",
+     "line": "When thou shouldst desire to behold thy proper form, remember me, and wear this garment.",
+     "lang": "hi",
+     "lines": "7032-7034"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "route_note": "Hero, dialogue or sacred beat: 3D rig in Blender 5.3 / UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Khandava",
+   "assets": {
+    "built": [
+     "FX-sacred_ring"
+    ],
+    "ambientcg": [
+     "AM-Fabric085"
+    ],
+    "freesound": [
+     "FS-474015"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "7010-7038",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E12-10-05",
+   "scene": "sc10",
+   "dur": 16,
+   "chars": [
+    "@nala_bahuka",
+    "@rituparna",
+    "@jivala"
+   ],
+   "beat": "resolution",
+   "shot_type": "medium",
+   "panel": "bahuka_in_ayodhya",
+   "camera": "Medium, 40mm, slow push-in",
+   "lens_mm": 40,
+   "camera_move": "slow push-in",
+   "action": "On the tenth day Bahuka offers himself to King Rituparna as horse-master and cook and is made superintendent of the stables. Each night he recites one verse about a lost wife; Jivala asks whose.",
+   "frame": "Ayodhya stables at night, a single lamp: Bahuka LEFT sitting against a post, Jivala RIGHT turning to him; horses in their stalls behind. Storybook layer: NSD palette swan gold #F2D27A, rose sandstone #D79A82, forest #2E5A3A, night #0E2347; softer values, broader brush, warm paper-grain vignette.",
+   "motion": [
+    "0-6s: (day, court) Rituparna's nod.",
+    "6-16s: (night, stable) Bahuka's verse; Jivala asks."
+   ],
+   "sound": "Horses settling, lamp hiss; his verse half sung.",
+   "dialogue": [
+    {
+     "who": "@nala_bahuka",
+     "line": "My name is Bahuka. There is no one in this world equal to me in managing steeds.",
+     "lang": "hi",
+     "lines": "7049-7051"
+    },
+    {
+     "who": "@nala_bahuka",
+     "line": "Where lieth that helpless one, afflicted with hunger and thirst, thinking of that wretch?",
+     "lang": "hi",
+     "lines": "7069-7071"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero, dialogue or sacred beat: 3D rig in Blender 5.3 / UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "assets": {
+    "built": [
+     "HST-throne_hall"
+    ],
+    "freesound": [
+     "FS-322443",
+     "FS-680476"
+    ],
+    "sketchfab": [
+     "SK-791844e912"
+    ],
+    "mixamo": [
+     "MX-Sitting_Talking_fbx_Sitting_Talking"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "7047-7094",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E12-11-01",
+   "scene": "sc11",
+   "dur": 14,
+   "chars": [
+    "@sudeva",
+    "@damayanti",
+    "@sunanda",
+    "@chedi_queen_mother"
+   ],
+   "beat": "reveal",
+   "shot_type": "medium",
+   "panel": "the_mole",
+   "camera": "Medium, 50mm, slow push-in",
+   "lens_mm": 50,
+   "camera_move": "slow push-in",
+   "action": "King Bhima's Brahmanas search the land; Sudeva finds Damayanti in the Chedi palace. Sunanda washes the dust from between her brows and the lotus-shaped birthmark shows; the queen-mother knows her sister's daughter.",
+   "frame": "Lamplit room: Damayanti seated centre, Sunanda gently wiping her brow with wet cloth (medium, not a hand close-up); Sudeva LEFT, the queen-mother RIGHT, hands rising to her mouth. Storybook layer: NSD palette swan gold #F2D27A, rose sandstone #D79A82, forest #2E5A3A, night #0E2347; softer values, broader brush, warm paper-grain vignette.",
+   "motion": [
+    "0-7s: Sunanda wipes; the mark appears like a moon from cloud.",
+    "7-14s: the queen-mother embraces her."
+   ],
+   "sound": "Water in a bowl, a breath, weeping.",
+   "dialogue": [
+    {
+     "who": "@sudeva",
+     "line": "Between the eye-brows of this damsel there is an excellent mole from birth, resembling a lotus.",
+     "lang": "hi",
+     "lines": "7214-7216"
+    },
+    {
+     "who": "@chedi_queen_mother",
+     "line": "By this thy mole, I find that thou art the daughter of my sister.",
+     "lang": "hi",
+     "lines": "7235-7236"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero, dialogue or sacred beat: 3D rig in Blender 5.3 / UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Nishadha",
+   "assets": {
+    "sketchfab": [
+     "SK-f462e02cc9"
+    ],
+    "freesound": [
+     "FS-441216"
+    ],
+    "india_pack": [
+     "deepam"
+    ],
+    "mixamo": [
+     "MX-Sitting_Idle_fbx_Sitting_Idle"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "7101-7265",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E12-11-02",
+   "scene": "sc11",
+   "dur": 12,
+   "chars": [],
+   "beat": "transition",
+   "shot_type": "establishing_wide",
+   "panel": "brahmanas_on_every_road",
+   "camera": "Extreme wide, 20mm, painted map-like high angle",
+   "lens_mm": 20,
+   "camera_move": "slow drift",
+   "action": "Home in Vidarbha, Damayanti sends Brahmanas to every land to sing her words in every assembly and bring back whoever answers.",
+   "frame": "A painted land from high above in storybook style: rivers, cities, forests; tiny pairs of walking Brahmanas fanning out along the roads like seeds (no text, no labels). Storybook layer: NSD palette swan gold #F2D27A, rose sandstone #D79A82, forest #2E5A3A, night #0E2347; softer values, broader brush, warm paper-grain vignette.",
+   "motion": [
+    "0-12s: drift over the land; the walkers fan out."
+   ],
+   "sound": "Wind, a far voice singing her words, flute motif.",
+   "dialogue": [
+    {
+     "who": "@damayanti",
+     "line": "O beloved gambler, where hast thou gone, cutting off half of my garment, deserting thy wife asleep in the forest?",
+     "lang": "hi",
+     "lines": "7281-7283"
+    }
+   ],
+   "grade": "C",
+   "route": "ai",
+   "route_note": "Driven by a painted card key frame (PLAN-091 storybook plate) with walkers as 3D proxies from our UE render; AI animates drift and the walkers only. No hero face.",
+   "matched_ue5_world": "/Game/Unbuilt/L_Nishadha",
+   "assets": {
+    "planned": [
+     "PLAN-091"
+    ],
+    "polyhaven": [
+     "PO-bloem_field_sunrise"
+    ],
+    "freesound": [
+     "FS-844818",
+     "FS-711031"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "7266-7310",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E12-11-03",
+   "scene": "sc11",
+   "dur": 18,
+   "chars": [
+    "@parnada",
+    "@damayanti"
+   ],
+   "beat": "twist",
+   "shot_type": "two_shot",
+   "panel": "parnada_reports",
+   "camera": "Medium two-shot, 50mm, locked",
+   "lens_mm": 50,
+   "camera_move": "locked off",
+   "action": "Parnada returns from Ayodhya: no one answered, except an ugly short-armed charioteer named Bahuka, who wept and said a good wife should not be angry with a husband whose cloth the birds took.",
+   "frame": "Damayanti's apartment: Parnada LEFT, travel-worn; Damayanti RIGHT, very still, her hand tightening on her half-cloth. Storybook layer: NSD palette swan gold #F2D27A, rose sandstone #D79A82, forest #2E5A3A, night #0E2347; softer values, broader brush, warm paper-grain vignette.",
+   "motion": [
+    "0-10s: Parnada tells.",
+    "10-18s: Damayanti hears the words about the birds; her eyes change."
+   ],
+   "sound": "Room tone; flute motif one note.",
+   "dialogue": [
+    {
+     "who": "@parnada",
+     "line": "A person in the service of Rituparna, named Bahuka, of unsightly appearance and short arms...",
+     "lang": "hi",
+     "lines": "7324-7327"
+    },
+    {
+     "who": "@parnada",
+     "line": "She should not be angry with one that was deprived by birds of his garment.",
+     "lang": "hi",
+     "lines": "7336-7337"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero, dialogue or sacred beat: 3D rig in Blender 5.3 / UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Nishadha",
+   "assets": {
+    "freesound": [
+     "FS-680476"
+    ],
+    "india_pack": [
+     "carved_screen"
+    ],
+    "mixamo": [
+     "MX-Talking_fbx_Talking"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "7314-7347",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E12-11-04",
+   "scene": "sc11",
+   "dur": 18,
+   "chars": [
+    "@damayanti",
+    "@sudeva",
+    "@vidarbha_queen"
+   ],
+   "beat": "setup",
+   "shot_type": "two_shot",
+   "panel": "second_swayamvara_ruse",
+   "camera": "Medium two-shot, 50mm, slow push-in",
+   "lens_mm": 50,
+   "camera_move": "slow push-in",
+   "action": "In her mother's presence, and keeping it from her father, Damayanti sends Sudeva to Ayodhya with a false word: she will hold a second swayamvara tomorrow at sunrise.",
+   "frame": "Damayanti RIGHT, her mother seated behind her, Sudeva LEFT ready to go; morning light. Storybook layer: NSD palette swan gold #F2D27A, rose sandstone #D79A82, forest #2E5A3A, night #0E2347; softer values, broader brush, warm paper-grain vignette.",
+   "motion": [
+    "0-10s: she gives the message.",
+    "10-18s: Sudeva leaves; Damayanti stays, steady."
+   ],
+   "sound": "Morning birds; a single drum tap like a clock.",
+   "dialogue": [
+    {
+     "who": "@damayanti",
+     "line": "Damayanti will hold another swayamvara. Tomorrow, after the sun hath risen, she will choose a second husband.",
+     "lang": "hi",
+     "lines": "7369-7375"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero, dialogue or sacred beat: 3D rig in Blender 5.3 / UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Nishadha",
+   "assets": {
+    "freesound": [
+     "FS-429048",
+     "FS-754070"
+    ],
+    "mixamo": [
+     "MX-Talking_fbx_Talking"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "7348-7380",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E12-11-05",
+   "scene": "sc11",
+   "dur": 18,
+   "chars": [
+    "@rituparna",
+    "@nala_bahuka",
+    "@sudeva"
+   ],
+   "beat": "twist",
+   "shot_type": "over_shoulder",
+   "panel": "news_reaches_bahuka",
+   "camera": "Over-shoulder on Rituparna, 50mm, rack focus",
+   "lens_mm": 50,
+   "camera_move": "rack focus",
+   "action": "Rituparna hears Sudeva and orders Bahuka to reach Vidarbha in a single day. Bahuka, behind the king, is struck: would she truly choose again?",
+   "frame": "Over Rituparna's shoulder (RIGHT foreground) to Sudeva LEFT; rack to Bahuka standing in the back, face stunned. Storybook layer: NSD palette swan gold #F2D27A, rose sandstone #D79A82, forest #2E5A3A, night #0E2347; softer values, broader brush, warm paper-grain vignette.",
+   "motion": [
+    "0-8s: Sudeva's message to the king.",
+    "8-18s: rack focus to Bahuka; his doubt and resolve."
+   ],
+   "sound": "Court murmur thins to his breath.",
+   "dialogue": [
+    {
+     "who": "@rituparna",
+     "line": "I intend to go to Damayanti's swayamvara in course of a single day.",
+     "lang": "hi",
+     "lines": "7387-7388"
+    },
+    {
+     "who": "@nala_bahuka",
+     "line": "Whether this is true or false, I shall ascertain with certitude by going thither.",
+     "lang": "hi",
+     "lines": "7400-7402"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero, dialogue or sacred beat: 3D rig in Blender 5.3 / UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "assets": {
+    "built": [
+     "HST-throne_hall"
+    ],
+    "freesound": [
+     "FS-675054"
+    ],
+    "mixamo": [
+     "MX-Pro_Longbow_Pack_zip_unarmed_idle_01"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "7382-7407",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E12-12-01",
+   "scene": "sc12",
+   "dur": 14,
+   "chars": [
+    "@nala_bahuka",
+    "@rituparna"
+   ],
+   "beat": "setup",
+   "shot_type": "medium",
+   "panel": "lean_sindhu_horses",
+   "camera": "Medium, 40mm, handheld",
+   "lens_mm": 40,
+   "camera_move": "handheld",
+   "action": "Bahuka chooses lean, high-bred Sindhu horses with the right curls; the king thinks he is joking.",
+   "frame": "Stable yard at dawn: Bahuka LEFT running a palm along a lean grey's neck; Rituparna RIGHT, frowning. Storybook layer: NSD palette swan gold #F2D27A, rose sandstone #D79A82, forest #2E5A3A, night #0E2347; softer values, broader brush, warm paper-grain vignette.",
+   "motion": [
+    "0-8s: Bahuka picks the horses.",
+    "8-14s: the king objects; Bahuka answers calmly."
+   ],
+   "sound": "Stable noises, hooves, snorts.",
+   "dialogue": [
+    {
+     "who": "@rituparna",
+     "line": "How can these horses of mine, weak in strength and breath, carry us?",
+     "lang": "hi",
+     "lines": "7415-7418"
+    }
+   ],
+   "grade": "B",
+   "route": "3d",
+   "route_note": "Hero, dialogue or sacred beat: 3D rig in Blender 5.3 / UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "assets": {
+    "sketchfab": [
+     "SK-791844e912",
+     "SK-7c6cc0edbf"
+    ],
+    "planned": [
+     "PLAN-024"
+    ],
+    "freesound": [
+     "FS-322443",
+     "FS-619069"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "7408-7420",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E12-12-02",
+   "scene": "sc12",
+   "dur": 16,
+   "chars": [
+    "@nala_bahuka",
+    "@rituparna",
+    "@varshneya"
+   ],
+   "beat": "action",
+   "shot_type": "wide_action",
+   "panel": "car_like_a_bird",
+   "camera": "Wide, 28mm, flying alongside",
+   "lens_mm": 28,
+   "camera_move": "aerial track",
+   "action": "The car crosses rivers, mountains, woods and lakes like a bird in the sky.",
+   "frame": "Painted landscape far below, the light chariot and four lean horses running on air above a river, Bahuka driving, Rituparna gripping the rail, Varshneya behind; manes and cloth streaming. Storybook layer: NSD palette swan gold #F2D27A, rose sandstone #D79A82, forest #2E5A3A, night #0E2347; softer values, broader brush, warm paper-grain vignette.",
+   "motion": [
+    "0-8s: ride alongside; speed ramp.",
+    "8-16s: the car banks over a mountain ridge."
+   ],
+   "sound": "Galloping on wind, wheels humming, wind roar.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero, dialogue or sacred beat: 3D rig in Blender 5.3 / UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Nishadha",
+   "assets": {
+    "built": [
+     "HST-royal_chariot",
+     "SM_krk_horse_team",
+     "FX-dust_burst"
+    ],
+    "polyhaven": [
+     "PO-table_mountain_1_puresky"
+    ],
+    "freesound": [
+     "FS-336701",
+     "FS-479738"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "7468-7471",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E12-12-03",
+   "scene": "sc12",
+   "dur": 10,
+   "chars": [],
+   "beat": "transition",
+   "shot_type": "sky",
+   "panel": "the_fallen_garment",
+   "camera": "Wide, 35mm, falling with the cloth",
+   "lens_mm": 35,
+   "camera_move": "tilt down",
+   "action": "The king's upper garment slips off and falls far behind; already a yojana back, it cannot be recovered.",
+   "frame": "A single saffron upper cloth tumbling down through cream clouds toward a river, the car a speck far away. Storybook layer: NSD palette swan gold #F2D27A, rose sandstone #D79A82, forest #2E5A3A, night #0E2347; softer values, broader brush, warm paper-grain vignette.",
+   "motion": [
+    "0-10s: the cloth falls and turns."
+   ],
+   "sound": "Wind; the hoofbeats fade.",
+   "dialogue": [],
+   "grade": "C",
+   "route": "ai",
+   "route_note": "Driven by our Blender cloth sim of the garment over a sky plate (PO-table_mountain_2_puresky); AI only adds cloud drift. No characters.",
+   "matched_ue5_world": "/Game/Unbuilt/L_Nishadha",
+   "assets": {
+    "ambientcg": [
+     "AM-Fabric087"
+    ],
+    "polyhaven": [
+     "PO-table_mountain_2_puresky"
+    ],
+    "freesound": [
+     "FS-844818"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "7471-7480",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E12-12-04",
+   "scene": "sc12",
+   "dur": 20,
+   "chars": [
+    "@rituparna",
+    "@nala_bahuka"
+   ],
+   "beat": "twist",
+   "shot_type": "two_shot",
+   "panel": "vibhitaka_count",
+   "camera": "Medium two-shot, 50mm, locked",
+   "lens_mm": 50,
+   "camera_move": "locked off",
+   "action": "Rituparna states the count of leaves and fruits of a Vibhitaka tree; Bahuka fells it, counts, finds him right, and they trade knowledge: dice for horses.",
+   "frame": "A forest clearing: the felled Vibhitaka between them, fruit heaped; Rituparna LEFT by the car, Bahuka RIGHT with an axe resting (no hand close-up). Storybook layer: NSD palette swan gold #F2D27A, rose sandstone #D79A82, forest #2E5A3A, night #0E2347; softer values, broader brush, warm paper-grain vignette.",
+   "motion": [
+    "0-8s: the king's boast.",
+    "8-14s: the tree falls (wide), the count.",
+    "14-20s: the exchange, palms joined."
+   ],
+   "sound": "Leaves rush, a tree falling, birds lift.",
+   "dialogue": [
+    {
+     "who": "@rituparna",
+     "line": "The two branches of the tree have fifty millions of leaves, and two thousand and ninety five fruits.",
+     "lang": "hi",
+     "lines": "7489-7491"
+    },
+    {
+     "who": "@nala_bahuka",
+     "line": "Impart unto me this knowledge, and take from me my knowledge of horses.",
+     "lang": "hi",
+     "lines": "7523-7525"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero, dialogue or sacred beat: 3D rig in Blender 5.3 / UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Nishadha",
+   "assets": {
+    "megascans": [
+     "MS-42b08ba3",
+     "MS-bac1254c"
+    ],
+    "freesound": [
+     "FS-576964",
+     "FS-405136"
+    ],
+    "mixamo": [
+     "MX-Talking_fbx_Talking"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "7481-7531",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E12-12-05",
+   "scene": "sc12",
+   "dur": 20,
+   "chars": [
+    "@nala_bahuka",
+    "@kali"
+   ],
+   "beat": "climax",
+   "shot_type": "sacred",
+   "panel": "kali_leaves",
+   "camera": "Medium, 50mm, locked, then push-in",
+   "lens_mm": 50,
+   "camera_move": "push-in",
+   "action": "As soon as Nala knows the science of dice, Kali comes out of his body vomiting the serpent's poison. Nala raises his hand to curse him; Kali begs for mercy and promises that all who recite this story will be free of him, then hides in the Vibhitaka tree.",
+   "frame": "Bahuka LEFT, a dark smoke-figure tearing out of his chest and falling to its knees RIGHT, dripping black-green vapour (poison as smoke, not liquid gore); Bahuka's raised hand stops; the figure flows into the felled tree. Storybook layer: NSD palette swan gold #F2D27A, rose sandstone #D79A82, forest #2E5A3A, night #0E2347; softer values, broader brush, warm paper-grain vignette.",
+   "motion": [
+    "0-6s: Kali bursts out as smoke.",
+    "6-14s: Kali begs; Bahuka's raised hand.",
+    "14-20s: Kali pours into the tree; the leaves darken."
+   ],
+   "sound": "Drone tears and drops away; a breath of relief; birds return.",
+   "dialogue": [
+    {
+     "who": "@kali",
+     "line": "Control thy wrath, O king! I will render thee illustrious.",
+     "lang": "hi",
+     "lines": "7539-7540"
+    },
+    {
+     "who": "@kali",
+     "line": "Those men that will attentively recite thy history shall be free from fear on my account.",
+     "lang": "hi",
+     "lines": "7545-7546"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "route_note": "Hero, dialogue or sacred beat: 3D rig in Blender 5.3 / UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Nishadha",
+   "assets": {
+    "built": [
+     "FX-shockwave",
+     "FX-flash"
+    ],
+    "freesound": [
+     "FS-266414",
+     "FS-474015"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "7531-7563",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E12-13-01",
+   "scene": "sc13",
+   "dur": 12,
+   "chars": [],
+   "beat": "transition",
+   "shot_type": "establishing_wide",
+   "panel": "rattle_like_thunder",
+   "camera": "Extreme wide, 24mm, slow push-in",
+   "lens_mm": 24,
+   "camera_move": "slow push-in",
+   "action": "Rituparna's car enters Kundina at evening with a rattle like rain clouds; Nala's own horses, the elephants and the peacocks on the terraces cry out toward it.",
+   "frame": "Painted rose city at dusk under a heavy rain-cloud sky; peacocks on palace parapets with necks turned one way; a dust plume at the gate. Storybook layer: NSD palette swan gold #F2D27A, rose sandstone #D79A82, forest #2E5A3A, night #0E2347; softer values, broader brush, warm paper-grain vignette.",
+   "motion": [
+    "0-12s: push in; the peacocks call and fan."
+   ],
+   "sound": "Thunder-like wheel roll, peacock calls, elephant trumpet.",
+   "dialogue": [
+    {
+     "who": "@damayanti",
+     "line": "Because the rattle of his car filling the whole earth gladdens my heart, it must be King Nala.",
+     "lang": "hi",
+     "lines": "7586-7587"
+    }
+   ],
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Driven by our UE render of the L_Nishadha Kundina set (peacocks from SK-450090ede2 feather set on our bird rig); AI adds plume, cloud and feather motion. Damayanti's line plays as VO over it; her face is not in this shot.",
+   "matched_ue5_world": "/Game/Unbuilt/L_Nishadha",
+   "assets": {
+    "sketchfab": [
+     "SK-450090ede2"
+    ],
+    "freesound": [
+     "FS-810711",
+     "FS-437949",
+     "FS-242015"
+    ],
+    "planned": [
+     "PLAN-024"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "7565-7600",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E12-13-02",
+   "scene": "sc13",
+   "dur": 14,
+   "chars": [
+    "@kesini",
+    "@nala_bahuka"
+   ],
+   "beat": "setup",
+   "shot_type": "two_shot",
+   "panel": "kesini_questions",
+   "camera": "Medium two-shot, 50mm, locked",
+   "lens_mm": 50,
+   "camera_move": "locked off",
+   "action": "Damayanti's maid Kesini questions the charioteer; when she repeats the words Parnada carried, he weeps and repeats his answer.",
+   "frame": "Courtyard by the stable at dusk: Kesini LEFT, Bahuka RIGHT seated by the car wheel, turning his face away as tears come. Storybook layer: NSD palette swan gold #F2D27A, rose sandstone #D79A82, forest #2E5A3A, night #0E2347; softer values, broader brush, warm paper-grain vignette.",
+   "motion": [
+    "0-8s: her questions; his cover story.",
+    "8-14s: the words; he weeps."
+   ],
+   "sound": "Horses, evening; his breath catches.",
+   "dialogue": [
+    {
+     "who": "@kesini",
+     "line": "Perhaps Varshneya knoweth where king Nala is.",
+     "lang": "hi",
+     "lines": "7690-7691"
+    }
+   ],
+   "grade": "B",
+   "route": "3d",
+   "route_note": "Hero, dialogue or sacred beat: 3D rig in Blender 5.3 / UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Nishadha",
+   "assets": {
+    "built": [
+     "HST-royal_chariot"
+    ],
+    "freesound": [
+     "FS-322443"
+    ],
+    "mixamo": [
+     "MX-Sitting_Talking_fbx_Sitting_Talking"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "7659-7751",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E12-13-03",
+   "scene": "sc13",
+   "dur": 18,
+   "chars": [
+    "@nala_bahuka",
+    "@kesini"
+   ],
+   "beat": "reveal",
+   "shot_type": "medium",
+   "panel": "control_over_the_elements",
+   "camera": "Medium wide, 35mm, locked, cut on each wonder",
+   "lens_mm": 35,
+   "camera_move": "locked off",
+   "action": "Kesini watches: low doorways rise for him, empty vessels fill with water at his look, grass held to the sun bursts into flame, he touches fire unburnt, and flowers pressed in his hands grow fresher: the gods' boons from the swayamvara.",
+   "frame": "Kitchen courtyard: Bahuka at a low doorway that lifts; rows of clay pots filling with water by themselves; a small fire springing up on the hearth; Kesini half hidden RIGHT behind a pillar. Storybook layer: NSD palette swan gold #F2D27A, rose sandstone #D79A82, forest #2E5A3A, night #0E2347; softer values, broader brush, warm paper-grain vignette.",
+   "motion": [
+    "0-4s: the lintel rises.",
+    "4-9s: the pots fill.",
+    "9-14s: fire from grass in sunlight (medium, no hand close-up).",
+    "14-18s: flowers bloom brighter."
+   ],
+   "sound": "A soft chime per wonder: water, fire, bloom.",
+   "dialogue": [
+    {
+     "who": "@kesini",
+     "line": "A person of such control over the elements I have never before seen or heard of.",
+     "lang": "hi",
+     "lines": "7770-7771"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero, dialogue or sacred beat: 3D rig in Blender 5.3 / UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Nishadha",
+   "assets": {
+    "sketchfab": [
+     "SK-6366839b2e",
+     "SK-f462e02cc9"
+    ],
+    "built": [
+     "FX-sun_fire"
+    ],
+    "freesound": [
+     "FS-441216",
+     "FS-779877",
+     "FS-378429"
+    ],
+    "india_pack": [
+     "matka"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "7753-7791",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E12-13-04",
+   "scene": "sc13",
+   "dur": 12,
+   "chars": [
+    "@damayanti"
+   ],
+   "beat": "reveal",
+   "shot_type": "hero_closeup",
+   "panel": "the_taste",
+   "camera": "Close-up, 85mm, locked",
+   "lens_mm": 85,
+   "camera_move": "locked off",
+   "action": "Damayanti tastes the food he cooked, which she ate so often before, and knows it is Nala's hand; she weeps aloud.",
+   "frame": "Damayanti's face, a bowl at the bottom edge of frame, her eyes closing as she knows. Storybook layer: NSD palette swan gold #F2D27A, rose sandstone #D79A82, forest #2E5A3A, night #0E2347; softer values, broader brush, warm paper-grain vignette.",
+   "motion": [
+    "0-6s: she tastes.",
+    "6-12s: she knows; tears."
+   ],
+   "sound": "Silence, then one sob.",
+   "dialogue": [],
+   "grade": "S",
+   "route": "3d",
+   "route_note": "Hero, dialogue or sacred beat: 3D rig in Blender 5.3 / UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Nishadha",
+   "assets": {
+    "sketchfab": [
+     "SK-f462e02cc9"
+    ],
+    "freesound": [
+     "FS-473854"
+    ],
+    "mixamo": [
+     "MX-Crying_fbx_Crying"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "7793-7804",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E12-13-05",
+   "scene": "sc13",
+   "dur": 14,
+   "chars": [
+    "@nala_bahuka",
+    "@indrasena_boy",
+    "@indrasena_girl",
+    "@kesini"
+   ],
+   "beat": "reaction",
+   "shot_type": "medium",
+   "panel": "the_twins",
+   "camera": "Medium, 50mm, slow push-in",
+   "lens_mm": 50,
+   "camera_move": "slow push-in",
+   "action": "She sends the twins with Kesini. Bahuka knows them, runs to them, takes them on his lap and weeps aloud, then sets them down and sends Kesini away.",
+   "frame": "Courtyard: Bahuka kneeling RIGHT with a boy and girl on his lap, his head bowed over them; Kesini LEFT watching. Storybook layer: NSD palette swan gold #F2D27A, rose sandstone #D79A82, forest #2E5A3A, night #0E2347; softer values, broader brush, warm paper-grain vignette.",
+   "motion": [
+    "0-8s: he gathers them up, weeping.",
+    "8-14s: he sets them down and speaks."
+   ],
+   "sound": "Children's voices, his weeping; flute motif returns.",
+   "dialogue": [
+    {
+     "who": "@nala_bahuka",
+     "line": "These twins are very like my own children. Beholding them unexpectedly, I shed tears.",
+     "lang": "hi",
+     "lines": "7811-7813"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero, dialogue or sacred beat: 3D rig in Blender 5.3 / UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Nishadha",
+   "assets": {
+    "freesound": [
+     "FS-711031"
+    ],
+    "mixamo": [
+     "MX-Kneeling_Idle_fbx_Kneeling_Idle"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "7804-7817",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E12-14-01",
+   "scene": "sc14",
+   "dur": 16,
+   "chars": [
+    "@damayanti",
+    "@nala_bahuka"
+   ],
+   "beat": "setup",
+   "shot_type": "two_shot",
+   "panel": "the_question",
+   "camera": "Medium two-shot, 50mm, locked",
+   "lens_mm": 50,
+   "camera_move": "locked off",
+   "action": "With her parents' leave he is brought to her rooms. In a red cloth, hair matted, dusty, she asks the charioteer: who but Nala would leave his sleeping wife in the forest?",
+   "frame": "Lamp-lit room: Damayanti LEFT in a red cloth, matted hair; Bahuka RIGHT by the door, both weeping. Storybook layer: NSD palette swan gold #F2D27A, rose sandstone #D79A82, forest #2E5A3A, night #0E2347; softer values, broader brush, warm paper-grain vignette.",
+   "motion": [
+    "0-8s: they see each other.",
+    "8-16s: her question."
+   ],
+   "sound": "Lamp, breath, silence.",
+   "dialogue": [
+    {
+     "who": "@damayanti",
+     "line": "Hast thou ever seen any person acquainted with duty, who hath gone away, deserting his sleeping wife in the forest?",
+     "lang": "hi",
+     "lines": "7840-7842"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "route_note": "Hero, dialogue or sacred beat: 3D rig in Blender 5.3 / UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Nishadha",
+   "assets": {
+    "india_pack": [
+     "deepam"
+    ],
+    "ambientcg": [
+     "AM-Fabric086"
+    ],
+    "freesound": [
+     "FS-680476"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "7831-7852",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E12-14-02",
+   "scene": "sc14",
+   "dur": 15,
+   "chars": [
+    "@nala_bahuka"
+   ],
+   "beat": "reaction",
+   "shot_type": "hero_closeup",
+   "panel": "it_was_kali",
+   "camera": "Close-up, 85mm, locked",
+   "lens_mm": 85,
+   "camera_move": "locked off",
+   "action": "He answers that Kali did it all, and asks how she can choose a second husband.",
+   "frame": "Bahuka's face in lamplight, the changed face with Nala's eyes, tears on it. Storybook layer: NSD palette swan gold #F2D27A, rose sandstone #D79A82, forest #2E5A3A, night #0E2347; softer values, broader brush, warm paper-grain vignette.",
+   "motion": [
+    "0-8s: Kali.",
+    "8-15s: his doubt."
+   ],
+   "sound": "Low drone.",
+   "dialogue": [
+    {
+     "who": "@nala_bahuka",
+     "line": "Neither the loss of my kingdom nor my desertion of thee was my act. Both were due to Kali.",
+     "lang": "hi",
+     "lines": "7856-7857"
+    },
+    {
+     "who": "@nala_bahuka",
+     "line": "Can any woman, forsaking her loving husband, ever choose a second lord like thee?",
+     "lang": "hi",
+     "lines": "7866-7867"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero, dialogue or sacred beat: 3D rig in Blender 5.3 / UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Nishadha",
+   "assets": {
+    "freesound": [
+     "FS-473854"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "7852-7871",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E12-14-03",
+   "scene": "sc14",
+   "dur": 16,
+   "chars": [
+    "@damayanti"
+   ],
+   "beat": "climax",
+   "shot_type": "sacred",
+   "panel": "oath_and_the_wind",
+   "camera": "Locked symmetrical medium, 35mm, then tilt up",
+   "lens_mm": 35,
+   "camera_move": "tilt up",
+   "action": "She swears on the Wind, the Sun and the Moon that she did no wrong; the Wind god's voice answers from the sky, flowers fall, celestial drums sound.",
+   "frame": "Damayanti centred, hands joined, the open window behind her to a night sky; then the curtains lift as a wind enters and white petals fall through the lamplight. Storybook layer: NSD palette swan gold #F2D27A, rose sandstone #D79A82, forest #2E5A3A, night #0E2347; softer values, broader brush, warm paper-grain vignette.",
+   "motion": [
+    "0-8s: her oath.",
+    "8-12s: the wind enters; the voice.",
+    "12-16s: petals fall; tilt up to the sky."
+   ],
+   "sound": "Wind swell, a kettle-drum roll from above, petals.",
+   "dialogue": [
+    {
+     "who": "@damayanti",
+     "line": "May the all-witnessing Air take my life, if I have committed any sin.",
+     "lang": "hi",
+     "lines": "7885-7887"
+    },
+    {
+     "who": "Vayu, the Wind (VO from the sky)",
+     "line": "O Nala, I tell thee truly that she hath done no wrong.",
+     "lang": "hi",
+     "lines": "7892-7893"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "route_note": "Hero, dialogue or sacred beat: 3D rig in Blender 5.3 / UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Nishadha",
+   "assets": {
+    "built": [
+     "FX-sacred_ring"
+    ],
+    "freesound": [
+     "FS-844818",
+     "FS-679720"
+    ],
+    "mixamo": [
+     "MX-Praying_fbx_Praying"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "7871-7903",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E12-14-04",
+   "scene": "sc14",
+   "dur": 14,
+   "chars": [
+    "@nala_bahuka",
+    "@nala"
+   ],
+   "beat": "reveal",
+   "shot_type": "sacred",
+   "panel": "the_serpents_cloth",
+   "camera": "Locked medium, 50mm",
+   "lens_mm": 50,
+   "camera_move": "locked off",
+   "action": "Remembering the Naga, he puts on the celestial cloth and his own form returns.",
+   "frame": "Bahuka RIGHT drawing the faintly glowing cloth round his shoulders; light runs over him and Nala stands there, himself again. Storybook layer: NSD palette swan gold #F2D27A, rose sandstone #D79A82, forest #2E5A3A, night #0E2347; softer values, broader brush, warm paper-grain vignette.",
+   "motion": [
+    "0-6s: the cloth on.",
+    "6-14s: the light passes; Nala's own face."
+   ],
+   "sound": "A rising chime, then quiet.",
+   "dialogue": [],
+   "grade": "S",
+   "route": "3d",
+   "route_note": "3D: rig swap @nala_bahuka to @nala under a light pass (same skeleton, blend-shape and texture transition), never a cut-away.",
+   "matched_ue5_world": "/Game/Unbuilt/L_Nishadha",
+   "assets": {
+    "built": [
+     "FX-sacred_ring"
+    ],
+    "ambientcg": [
+     "AM-Fabric085"
+    ],
+    "freesound": [
+     "FS-378429"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "7903-7907",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E12-14-05",
+   "scene": "sc14",
+   "dur": 14,
+   "chars": [
+    "@nala",
+    "@damayanti",
+    "@indrasena_boy",
+    "@indrasena_girl"
+   ],
+   "beat": "resolution",
+   "shot_type": "medium",
+   "panel": "embrace",
+   "camera": "Medium wide, 35mm, slow pull-back",
+   "lens_mm": 35,
+   "camera_move": "slow pull-back",
+   "action": "She embraces him and weeps; he holds her and the children. It is the fourth year since he lost his kingdom.",
+   "frame": "The two holding each other at centre, the children against them; lamp warm, petals on the floor. Storybook layer: NSD palette swan gold #F2D27A, rose sandstone #D79A82, forest #2E5A3A, night #0E2347; softer values, broader brush, warm paper-grain vignette.",
+   "motion": [
+    "0-14s: pull back slowly on the embrace."
+   ],
+   "sound": "Flute tale motif in full, then it settles.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero, dialogue or sacred beat: 3D rig in Blender 5.3 / UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Nishadha",
+   "assets": {
+    "freesound": [
+     "FS-711031"
+    ],
+    "india_pack": [
+     "deepam"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "7907-7930",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E12-15-01",
+   "scene": "sc15",
+   "dur": 14,
+   "chars": [
+    "@nala"
+   ],
+   "beat": "setup",
+   "shot_type": "wide_action",
+   "panel": "return_to_nishadha",
+   "camera": "Wide, 28mm, low tracking",
+   "lens_mm": 28,
+   "camera_move": "low tracking",
+   "action": "After Rituparna takes back his horse-lore and goes home, Nala rides into Nishadha with one white car, sixteen elephants, fifty horses and six hundred foot.",
+   "frame": "Nala in a single white car at the head of a small column (elephants and foot soldiers soft behind), dust gold, the rose city ahead. Storybook layer: NSD palette swan gold #F2D27A, rose sandstone #D79A82, forest #2E5A3A, night #0E2347; softer values, broader brush, warm paper-grain vignette.",
+   "motion": [
+    "0-14s: track low beside the white car as the city gate grows."
+   ],
+   "sound": "Wheels, elephants, a march drum.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "3d",
+   "route_note": "Hero, dialogue or sacred beat: 3D rig in Blender 5.3 / UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Nishadha",
+   "assets": {
+    "built": [
+     "HST-royal_chariot",
+     "SM_krk_horse_white",
+     "SM_krk_war_elephant"
+    ],
+    "freesound": [
+     "FS-437071",
+     "FS-437973"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "7934-7988",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E12-15-02",
+   "scene": "sc15",
+   "dur": 20,
+   "chars": [
+    "@nala",
+    "@pushkara"
+   ],
+   "beat": "climax",
+   "shot_type": "two_shot",
+   "panel": "one_throw",
+   "camera": "Medium two-shot, 50mm, locked, then snap push",
+   "lens_mm": 50,
+   "camera_move": "snap push-in",
+   "action": "Nala stakes Damayanti and all he has against Pushkara's kingdom, dice or the bow. Pushkara jeers; Nala smiles. At a single throw Nala wins everything back.",
+   "frame": "The same dice pavilion as sc06: Nala LEFT, calm; Pushkara RIGHT, leaning in, sneering; the board between them; one die rolling. Storybook layer: NSD palette swan gold #F2D27A, rose sandstone #D79A82, forest #2E5A3A, night #0E2347; softer values, broader brush, warm paper-grain vignette.",
+   "motion": [
+    "0-8s: the challenge.",
+    "8-14s: Pushkara's jeer; Nala's smile.",
+    "14-20s: one throw; snap push on the die; a 2-frame gold flash."
+   ],
+   "sound": "Silence, then one die on wood, then the court exhales.",
+   "dialogue": [
+    {
+     "who": "@nala",
+     "line": "Choose thou one of these two things: gambling with dice or bending the bow in battle!",
+     "lang": "hi",
+     "lines": "7999-8000"
+    },
+    {
+     "who": "@nala",
+     "line": "Let us play. Why do you speak so now?",
+     "lang": "hi",
+     "lines": "8016-8017"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "route_note": "Hero, dialogue or sacred beat: 3D rig in Blender 5.3 / UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Nishadha",
+   "assets": {
+    "planned": [
+     "PLAN-045"
+    ],
+    "built": [
+     "FX-flash"
+    ],
+    "freesound": [
+     "FS-752798",
+     "FS-675054"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "7988-8020",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E12-15-03",
+   "scene": "sc15",
+   "dur": 16,
+   "chars": [
+    "@nala",
+    "@pushkara"
+   ],
+   "beat": "resolution",
+   "shot_type": "medium",
+   "panel": "thou_art_my_brother",
+   "camera": "Medium, 50mm, slow push-in",
+   "lens_mm": 50,
+   "camera_move": "slow push-in",
+   "action": "Nala tells Pushkara it was Kali who did it all, gives him his life and his share, and embraces him.",
+   "frame": "Nala raising Pushkara from his knees; Pushkara with joined hands; warm light. Storybook layer: NSD palette swan gold #F2D27A, rose sandstone #D79A82, forest #2E5A3A, night #0E2347; softer values, broader brush, warm paper-grain vignette.",
+   "motion": [
+    "0-8s: Nala's words.",
+    "8-16s: the embrace."
+   ],
+   "sound": "Court murmur warm; tale motif.",
+   "dialogue": [
+    {
+     "who": "@nala",
+     "line": "It was Kali who did it all. I shall not impute to thee the faults of others.",
+     "lang": "hi",
+     "lines": "8026-8027"
+    },
+    {
+     "who": "@nala",
+     "line": "O Pushkara, thou art my brother, live thou for a hundred years!",
+     "lang": "hi",
+     "lines": "8032-8033"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero, dialogue or sacred beat: 3D rig in Blender 5.3 / UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Nishadha",
+   "assets": {
+    "freesound": [
+     "FS-711031",
+     "FS-766658"
+    ],
+    "mixamo": [
+     "MX-Kneeling_Down_fbx_Kneeling_Down"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "8020-8045",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E12-15-04",
+   "scene": "sc15",
+   "dur": 12,
+   "chars": [
+    "@nala",
+    "@damayanti",
+    "@indrasena_boy",
+    "@indrasena_girl"
+   ],
+   "beat": "transition",
+   "shot_type": "establishing_wide",
+   "panel": "the_city_rejoices",
+   "camera": "Extreme wide, 24mm, crane up and painted-card dissolve",
+   "lens_mm": 24,
+   "camera_move": "crane up",
+   "action": "Damayanti and the children are brought home; the city celebrates; the picture folds back into a painted card.",
+   "frame": "The rose city in festival lamps at dusk, a procession small at the gate; the frame's edges turning to painted paper. Storybook layer: NSD palette swan gold #F2D27A, rose sandstone #D79A82, forest #2E5A3A, night #0E2347; softer values, broader brush, warm paper-grain vignette.",
+   "motion": [
+    "0-8s: crane up over the lamps.",
+    "8-12s: the image flattens into a painted card (PLAN-091) and dissolves to rain."
+   ],
+   "sound": "Festival drums and conches fade into rain.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Driven by our UE render of the L_Nishadha city at festival dusk with instanced crowd (PLAN-025); AI adds lamp flicker and crowd motion; the card fold is a 2D comp. Hero faces not readable at this size.",
+   "matched_ue5_world": "/Game/Unbuilt/L_Nishadha",
+   "assets": {
+    "planned": [
+     "PLAN-091",
+     "PLAN-025"
+    ],
+    "india_pack": [
+     "deepam"
+    ],
+    "freesound": [
+     "FS-678541",
+     "FS-855676"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "8059-8072",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E12-15-05",
+   "scene": "sc15",
+   "dur": 18,
+   "chars": [
+    "@brihadashwa",
+    "@yudhishthira"
+   ],
+   "beat": "resolution",
+   "shot_type": "two_shot",
+   "panel": "neither_joy_nor_grief",
+   "camera": "Medium two-shot, 50mm, locked",
+   "lens_mm": 50,
+   "camera_move": "locked off",
+   "action": "Back in the Kamyaka rain, Brihadashwa draws the lesson: Nala suffered alone, Yudhishthira has his brothers; do not rejoice or grieve too much. Then he offers to teach him the whole science of dice.",
+   "frame": "Frame layer again: Yudhishthira LEFT, Brihadashwa RIGHT by the fire under the awning; rain beyond. Storybook layer: NSD palette swan gold #F2D27A, rose sandstone #D79A82, forest #2E5A3A, night #0E2347; softer values, broader brush, warm paper-grain vignette.",
+   "motion": [
+    "0-10s: the lesson.",
+    "10-18s: the offer; Yudhishthira's joined hands."
+   ],
+   "sound": "Rain, fire; drone returns under the tale motif.",
+   "dialogue": [
+    {
+     "who": "@brihadashwa",
+     "line": "It behoveth thee not to joy or grieve at prosperity or adversity.",
+     "lang": "hi",
+     "lines": "8087-8088"
+    },
+    {
+     "who": "@brihadashwa",
+     "line": "I know the science of dice in its entirety. Take this lore, O son of Kunti.",
+     "lang": "hi",
+     "lines": "8101-8102"
+    },
+    {
+     "who": "@yudhishthira",
+     "line": "O illustrious one, I desire to learn the science of dice from thee.",
+     "lang": "hi",
+     "lines": "8107-8108"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero, dialogue or sacred beat: 3D rig in Blender 5.3 / UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/ForestRuins/L_ForestRuins",
+   "assets": {
+    "built": [
+     "SET-forest_ruins",
+     "CAST-yudhishthira"
+    ],
+    "freesound": [
+     "FS-671244",
+     "FS-779877"
+    ],
+    "mixamo": [
+     "MX-Sitting_Talking_fbx_Sitting_Talking"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "8072-8111",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E12-15-06",
+   "scene": "sc15",
+   "dur": 15,
+   "chars": [
+    "@yudhishthira"
+   ],
+   "beat": "resolution",
+   "shot_type": "establishing_wide",
+   "panel": "sage_goes_rain_stays",
+   "camera": "Extreme wide, 24mm, slow crane up",
+   "lens_mm": 24,
+   "camera_move": "slow crane up",
+   "action": "The sage leaves for the waters of Hayasirsha; Yudhishthira sits on by the fire, thinking of Arjuna's penance far away.",
+   "frame": "The Kamyaka camp as in the opening, the sage a small figure leaving on the path RIGHT, Yudhishthira alone by the fire; the empty seat. Storybook layer: NSD palette swan gold #F2D27A, rose sandstone #D79A82, forest #2E5A3A, night #0E2347; softer values, broader brush, warm paper-grain vignette.",
+   "motion": [
+    "0-15s: crane up through the rain; the fire becomes a point of light."
+   ],
+   "sound": "Rain; the drone ends on the empty seat.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Driven by our UE render of L_ForestRuins (same set and camera family as E12-01-01, mirrored crane) with the two figures as 3D proxies; AI adds rain and mist only.",
+   "matched_ue5_world": "/Game/ForestRuins/L_ForestRuins",
+   "assets": {
+    "built": [
+     "SET-forest_ruins"
+    ],
+    "polyhaven": [
+     "PO-forest_grove"
+    ],
+    "megascans": [
+     "MS-8a8981c4"
+    ],
+    "freesound": [
+     "FS-855676"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "8106-8130",
+    "verdict": "canon"
+   }
+  }
+ ]
+}

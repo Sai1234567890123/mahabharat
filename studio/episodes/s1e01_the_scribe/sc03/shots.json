@@ -1,410 +1,2005 @@
 {
  "episode": "s1e01_the_scribe_sc03",
- "title": "The Scribe: The Promise, the Boy & the Voice From Heaven (Scenes 11\u201315)",
- "runtime_s": 108,
+ "title": "The Scribe: Menaka, the Promise, the Boy & the Voice From Heaven (Scenes 10-15)",
+ "runtime_s": 228,
  "aspect": "16:9 with 2.39:1 letterbox",
- "source": "Ganguli, Adi Parva (mahabharat-research/source/B01-adi.txt) lines 8900-9330",
- "location": "Scene 11: Malini riverbank, morning light, vultures in tall trees. Scene 12: hermitage clearing, afternoon. Scene 13: same hermitage, years later \u2014 same thatched huts, now with claw-marks on tree trunks and a boy-sized handprint in the mud. Scenes 14\u201315: a royal court hall, Vedic era: wooden pillars, oil lamps, courtiers, no stone carving.",
+ "source": "Ganguli, Adi Parva (mahabharat-research/source/B01-adi.txt) lines 8802-9337",
+ "location": "Vedic India. Scene 10: a painted-memory flashback (Indra's cloud heaven, Viswamitra's grove, the Malini in a valley of Himavat). Scene 11: the Malini riverbank. Scenes 12-13: Kanwa's hermitage of thatched kusa huts. Scenes 14-15: Dushmanta's court hall at Hastinapura: wooden pillars on stone footings, oil-lamp pillars, a raised wooden throne, ministers and priests seated in rows. No carved stone temples, no paper, no Western armour.",
+ "route_status": "proposed 2026-12-11 by Claude; sai approves (decision A: AI only for establishing_wide, crowd, sky, water)",
+ "scenes": [
+  {
+   "id": "10",
+   "title": "Menaka and Viswamitra",
+   "lines": "8802-8896",
+   "verdict": "canon + dramatised",
+   "dur_s": 33,
+   "matched_ue5_world": "/Game/Unbuilt/L_Hermitage",
+   "world_code": "VYC",
+   "screen_direction": "Flashback: Viswamitra seated at centre (locked symmetrical); Menaka enters from LEFT."
+  },
+  {
+   "id": "11",
+   "title": "Guarded by Birds",
+   "lines": "8896-8916",
+   "verdict": "canon",
+   "dur_s": 22,
+   "matched_ue5_world": "/Game/Unbuilt/L_Hermitage",
+   "world_code": "VYC",
+   "screen_direction": "River behind the baby; Kanwa enters from the water (top of frame)."
+  },
+  {
+   "id": "12",
+   "title": "The Promise",
+   "lines": "8921-9026",
+   "verdict": "canon",
+   "dur_s": 42,
+   "matched_ue5_world": "/Game/Unbuilt/L_Hermitage",
+   "world_code": "VYC",
+   "screen_direction": "Dushmanta LEFT facing right; Shakuntala RIGHT facing left (as in sc02 scene 09)."
+  },
+  {
+   "id": "13",
+   "title": "The Boy Who Tamed Lions",
+   "lines": "9038-9068",
+   "verdict": "canon",
+   "dur_s": 24,
+   "matched_ue5_world": "/Game/Unbuilt/L_Hermitage",
+   "world_code": "VYC",
+   "screen_direction": "The road party walks LEFT to RIGHT, toward the city."
+  },
+  {
+   "id": "14",
+   "title": "The King Who Forgot",
+   "lines": "9068-9276",
+   "verdict": "dramatised",
+   "dur_s": 55,
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "world_code": "HST",
+   "screen_direction": "Confrontation: Shakuntala and the boy LEFT facing right; Dushmanta on the throne RIGHT facing left. Never cross the aisle line."
+  },
+  {
+   "id": "15",
+   "title": "The Voice From Heaven",
+   "lines": "9279-9337",
+   "verdict": "canon",
+   "dur_s": 52,
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "world_code": "HST",
+   "screen_direction": "Same line as scene 14; V30 and V34 are locked symmetrical sacred frames on the aisle axis."
+  }
+ ],
  "acts": [
   {
-   "name": "VII. Guarded by Birds",
+   "name": "VII. Menaka and Viswamitra",
    "from": "V01",
-   "to": "V03"
+   "to": "V06"
   },
   {
-   "name": "VIII. The Promise",
-   "from": "V04",
-   "to": "V07"
-  },
-  {
-   "name": "IX. The Boy Who Tamed Lions",
-   "from": "V08",
+   "name": "VIII. Guarded by Birds",
+   "from": "V07",
    "to": "V10"
   },
   {
-   "name": "X. The King Who Forgot",
+   "name": "IX. The Promise",
    "from": "V11",
-   "to": "V14"
+   "to": "V16"
   },
   {
-   "name": "XI. The Voice From Heaven",
-   "from": "V15",
-   "to": "V18"
+   "name": "X. The Boy Who Tamed Lions",
+   "from": "V17",
+   "to": "V20"
+  },
+  {
+   "name": "XI. The King Who Forgot",
+   "from": "V21",
+   "to": "V28"
+  },
+  {
+   "name": "XII. The Voice From Heaven",
+   "from": "V29",
+   "to": "V35"
   }
  ],
  "shots": [
   {
    "id": "V01",
-   "dur": 6,
+   "scene": "10",
+   "dur": 5,
    "chars": [],
    "beat": "hook",
-   "panel": "vultures_ring",
-   "camera": "Crane down from canopy to riverbank, 35mm",
-   "action": "A ring of great vultures sits motionless in the tall trees above the Malini riverbank, watching over the sleeping infant girl left by Menaka.",
-   "sound": "Wind in tall trees, slow wingbeat, distant river. Silence and gravity.",
-   "frame": "High shot looking down through the canopy: a ring of large, noble vultures perched on branches, still and watchful. Far below on the warm grass of the riverbank, a tiny baby sleeps wrapped in silk. Vultures are painted noble, not horror \u2014 protective, not threatening.",
+   "shot_type": "sky",
+   "panel": "heaven_trembles",
+   "camera": "Extreme wide, 24mm, slow tilt up from blazing earth to the clouds",
+   "lens_mm": 24,
+   "camera_move": "slow tilt up",
+   "action": "Viswamitra's penance burns so fiercely that Indra, king of the gods, fears he will be hurled from his seat in heaven.",
+   "frame": "Painted sky plate: far below, a pillar of gold tapas-fire rising from a forested mountain valley; high above, a palace of white cloud and gold (Indra's heaven) whose banners shiver in a hot wind. No figures. Painted flashback treatment: 3D figures under a painted-memory grade (soft Kuwahara, warmer paper tone, edges vignetted).",
    "motion": [
-    "0-3s: slow crane-down through the canopy; the vultures turn their heads gently.",
-    "3-6s: settle on the baby sleeping below, the birds holding their solemn guard."
+    "0-5s: slow tilt up the column of gold heat from the valley to the trembling cloud-palace; the banners shake."
    ],
+   "sound": "Low rumble, a hot wind, a single deep drum.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Sky plate with no figures. Drive from a locked painted key frame (sai's concept look) over our sky-dome layout; the tapas-fire column is our 2D FX (FX-sun_fire) composited on top.",
+   "matched_ue5_world": "/Game/Unbuilt/L_Hermitage",
+   "assets": {
+    "planned": [
+     "PLAN-057"
+    ],
+    "polyhaven": [
+     "PO-kiara_1_dawn"
+    ],
+    "built": [
+     "FX-sun_fire"
+    ],
+    "freesound": [
+     "FS-441836",
+     "FS-208707"
+    ]
+   },
    "ref": "",
-   "grade": "S",
    "canon": {
-    "lines": "8900-8914",
-    "verdict": "canon"
+    "lines": "8809-8812",
+    "verdict": "canon",
+    "note": "Indra himself is not shown: his fear is told through the trembling heaven (8810-8820)."
+   },
+   "blockout": {
+    "set": "sky",
+    "at": "heaven"
    }
   },
   {
    "id": "V02",
-   "dur": 5,
-   "chars": ["@kanwa"],
-   "beat": "accident",
-   "panel": "kanwa_finds_child",
-   "camera": "Medium wide, 50mm, locked",
-   "action": "The sage @kanwa comes down to the river to draw water, sees the infant, and lifts her with great tenderness.",
-   "sound": "His quiet footsteps, water jar set down, then a soft wondering sound as he sees her.",
-   "frame": "Medium wide of the riverbank: @kanwa \u2014 old white-bearded sage in bark-cloth \u2014 kneels by the sleeping baby. He lifts her gently with both hands. Warm morning light. The vultures in the background have silently spread their wings and departed.",
-   "motion": [
-    "0-2s: @kanwa sets his water jar on the bank, sees the baby, kneels.",
-    "2-5s: he lifts her with both hands, holding her to his chest. The vultures lift from their branches behind him."
+   "scene": "10",
+   "dur": 6,
+   "chars": [
+    "@viswamitra"
    ],
-   "ref": "",
+   "beat": "setup",
+   "shot_type": "sacred",
+   "panel": "blazing_tapas",
+   "camera": "Locked symmetrical wide, 35mm",
+   "lens_mm": 35,
+   "camera_move": "locked",
+   "action": "@viswamitra sits in the austerest penance, 'like unto the Sun in splendour', having burnt away all his sins, a blazing fire around his still body.",
+   "frame": "Locked symmetrical frame: @viswamitra seated cross-legged on a rock ledge in a mountain grove, seated in padmasana on bare Himalayan rock, eyes closed, towering matted locks, bark cloth and black antelope skin, a halo of gold tapas-fire painted behind him (never on his skin) bending the air; trees at both edges lean away from the heat. Painted flashback treatment: 3D figures under a painted-memory grade (soft Kuwahara, warmer paper tone, edges vignetted).",
+   "motion": [
+    "0-6s: perfect stillness; only the gold halo breathes and leaves curl at the frame edges."
+   ],
+   "sound": "A low roar like a furnace under a drone; no other sound.",
+   "dialogue": [],
    "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Hermitage",
+   "assets": {
+    "built": [
+     "FX-sun_fire",
+     "FX-sacred_ring"
+    ],
+    "megascans": [
+     "MS-710d5a75",
+     "MS-9fe77d07"
+    ],
+    "mixamo": [
+     "MX-Sitting_Idle_fbx_Sitting_Idle"
+    ],
+    "freesound": [
+     "FS-779877",
+     "FS-208707"
+    ]
+   },
+   "ref": "",
    "canon": {
-    "lines": "8914-8919",
+    "lines": "8815-8819, 8876-8878",
     "verdict": "canon"
+   },
+   "blockout": {
+    "set": "river_bank",
+    "at": "tapas_rock"
    }
   },
   {
    "id": "V03",
-   "dur": 4,
-   "chars": ["@kanwa", "@shakuntala"],
-   "beat": "reaction",
-   "panel": "shakuntala_named",
-   "camera": "Close-up insert on @kanwa's face, 85mm, then cut to baby\u2019s face",
-   "action": "@kanwa names her Shakuntala \u2014 she who was guarded by the shakunta birds \u2014 and decides to raise her as his own daughter.",
-   "sound": "His voice murmuring 'Shakuntala'; gentle water; birdsong.",
-   "frame": "Close-up of @kanwa's face, eyes filled with quiet compassion. Then a brief cut: the baby's small face, eyes opening, calm in his arms.",
-   "motion": [
-    "0-2s: close on @kanwa speaking her name.",
-    "2-4s: cut to the baby's face opening her eyes in his arms, the morning light on her cheek."
+   "scene": "10",
+   "dur": 6,
+   "chars": [
+    "@menaka",
+    "@viswamitra"
    ],
+   "beat": "accident",
+   "shot_type": "medium",
+   "panel": "the_wind_takes_the_veil",
+   "camera": "Medium, 50mm, slow arc left to right around her",
+   "lens_mm": 50,
+   "camera_move": "slow arc",
+   "action": "@menaka enters the retreat, salutes the Rishi and begins to play before him; at Indra's command the wind god snatches her moon-white veil and she runs to catch it.",
+   "frame": "Medium: @menaka, an apsara in layered white and pale-gold silk fully covering her, joined palms toward the seated @viswamitra in the soft background; a gust catches the long trailing end of her moon-white uttariya and streams it up into the air while the rest stays wrapped round her (passport). Petals and fragrance-dust swirl. Chaste: nothing revealing, no touch, medium distance only. Painted flashback treatment: 3D figures under a painted-memory grade (soft Kuwahara, warmer paper tone, edges vignetted).",
+   "motion": [
+    "0-2s: she bows with joined palms.",
+    "2-4s: she turns in a slow dance step.",
+    "4-6s: the gust streams the veil's end upward; she reaches after it, turning her face from him."
+   ],
+   "sound": "A rising gust, silk flutter, one faint anklet chime, bare feet on moss, a single flute phrase.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Hermitage",
+   "assets": {
+    "megascans": [
+     "MS-dae56d09",
+     "MS-981de672"
+    ],
+    "built": [
+     "FX-sacred_ring"
+    ],
+    "planned": [
+     "PLAN-091"
+    ],
+    "freesound": [
+     "FS-208707",
+     "FS-436421"
+    ]
+   },
    "ref": "",
-   "grade": "B",
    "canon": {
-    "lines": "8919-8925",
-    "verdict": "canon"
+    "lines": "8873-8883",
+    "verdict": "dramatised",
+    "note": "Ganguli: Marut 'robbed her of her garments' (8879-8880). Staged chaste: only the trailing end of her veil is lifted by the wind; she stays fully robed."
+   },
+   "blockout": {
+    "set": "river_bank",
+    "at": "tapas_rock"
    }
   },
   {
    "id": "V04",
-   "dur": 7,
-   "chars": ["@dushmanta", "@shakuntala"],
-   "beat": "setup",
-   "panel": "gandharva_proposal",
-   "camera": "Medium two-shot, 50mm, slight push-in",
-   "action": "@dushmanta asks @shakuntala to marry him in the Gandharva form, man and woman by their own free choice, without priest or fire.",
-   "sound": "His direct voice; her considered silence; the river behind them.",
-   "frame": "The hermitage clearing in afternoon light. @dushmanta faces @shakuntala across the small space between them. He speaks plainly and directly. She listens with her head slightly tilted, thinking.",
-   "motion": [
-    "0-4s: @dushmanta speaks with quiet directness, no kingly commanding.",
-    "4-7s: @shakuntala holds her gaze on him steadily as she considers."
+   "scene": "10",
+   "dur": 5,
+   "chars": [
+    "@viswamitra"
    ],
-   "ref": "",
+   "beat": "reaction",
+   "shot_type": "hero_closeup",
+   "panel": "the_sage_opens_his_eyes",
+   "camera": "Close-up, 85mm, slow push-in",
+   "lens_mm": 85,
+   "camera_move": "slow push-in",
+   "action": "@viswamitra opens his eyes and sees her; the fire of his penance gutters out.",
+   "frame": "Close-up: @viswamitra's face, eyes opening; the gold tapas halo behind his head thins and fades to ordinary daylight. Painted flashback treatment: 3D figures under a painted-memory grade (soft Kuwahara, warmer paper tone, edges vignetted).",
+   "motion": [
+    "0-2s: his eyes open.",
+    "2-5s: the halo fades; his breath, held for years, goes out once."
+   ],
+   "sound": "The furnace roar dies to silence; one long exhale.",
+   "dialogue": [],
    "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Hermitage",
+   "assets": {
+    "built": [
+     "FX-sun_fire",
+     "FX-sacred_ring"
+    ],
+    "megascans": [
+     "MS-710d5a75",
+     "MS-9fe77d07"
+    ],
+    "mixamo": [
+     "MX-Sitting_Idle_fbx_Sitting_Idle"
+    ],
+    "freesound": [
+     "FS-779877",
+     "FS-208707"
+    ]
+   },
+   "ref": "",
    "canon": {
-    "lines": "8921-8970",
-    "verdict": "canon"
+    "lines": "8883-8889",
+    "verdict": "dramatised",
+    "note": "Ganguli says he 'was possessed with lust' (8886-8887); we show only that his penance breaks."
+   },
+   "blockout": {
+    "set": "river_bank",
+    "at": "tapas_rock"
    }
   },
   {
    "id": "V05",
-   "dur": 6,
-   "chars": ["@shakuntala"],
-   "beat": "twist",
-   "panel": "her_condition",
-   "camera": "Medium close-up on @shakuntala, 85mm, locked",
-   "action": "@shakuntala agrees \u2014 but only on one condition: their son must be named @dushmanta's heir and king after him. She speaks it plainly, without apology.",
-   "sound": "Her voice clear and calm. The river. A beat of wind.",
-   "frame": "Medium close-up of @shakuntala: she meets his eyes directly, one hand raised with a calm gesture of condition. Same composure as in the Menaka speech. No tears, no pleading.",
+   "scene": "10",
+   "dur": 5,
+   "chars": [],
+   "beat": "transition",
+   "shot_type": "establishing_wide",
+   "panel": "seasons_as_one_day",
+   "camera": "Extreme wide, 24mm, locked time-lapse",
+   "lens_mm": 24,
+   "camera_move": "locked",
+   "action": "They pass a long time together 'as if it were only a single day': seasons turn over the grove in a valley of Himavat.",
+   "frame": "Painted extreme wide of a mountain valley with a river (the Malini) and a grove: two tiny figures seated apart under one tree. Seasons cross the frame: spring blossom, monsoon cloud, autumn gold, winter mist. Painted flashback treatment: 3D figures under a painted-memory grade (soft Kuwahara, warmer paper tone, edges vignetted).",
    "motion": [
-    "0-3s: she raises her hand \u2014 not dramatically \u2014 and states her condition.",
-    "3-6s: she lowers her hand and waits, calm."
+    "0-5s: locked; light and season sweep over the valley four times; the two tiny figures do not move."
    ],
+   "sound": "Wind through seasons: birdsong, rain, dry leaves, cold wind, then a baby's first cry far off.",
+   "dialogue": [],
+   "grade": "C",
+   "route": "ai",
+   "route_note": "Landscape time-lapse with figures under 2 percent of frame. Drive from our river-valley layout render plus four painted season key frames; the two figures stay 3D renders composited on top.",
+   "matched_ue5_world": "/Game/Unbuilt/L_Hermitage",
+   "assets": {
+    "megascans": [
+     "MS-ecca0e0f",
+     "MS-dae56d09",
+     "MS-710d5a75"
+    ],
+    "polyhaven": [
+     "PO-kiara_1_dawn"
+    ],
+    "planned": [
+     "PLAN-091"
+    ],
+    "freesound": [
+     "FS-251655",
+     "FS-208707"
+    ]
+   },
    "ref": "",
-   "grade": "A",
    "canon": {
-    "lines": "8970-9000",
-    "verdict": "canon"
+    "lines": "8889-8894",
+    "verdict": "dramatised"
+   },
+   "blockout": {
+    "set": "river_bank",
+    "at": "valley"
    }
   },
   {
    "id": "V06",
-   "dur": 5,
-   "chars": ["@dushmanta"],
-   "beat": "reaction",
-   "panel": "king_agrees",
-   "camera": "Medium close-up on @dushmanta, 85mm, locked",
-   "action": "@dushmanta agrees to @shakuntala's condition immediately \u2014 the first son born of her shall be king.",
-   "sound": "His voice steady; she exhales quietly; a bird call.",
-   "frame": "Medium close-up of @dushmanta: he holds her gaze, nods once, and speaks the agreement. No elaboration. The light on his face is warm and direct.",
-   "motion": [
-    "0-5s: he looks at her steadily as he speaks; a single slow nod as he finishes."
+   "scene": "10",
+   "dur": 6,
+   "chars": [
+    "@menaka"
    ],
+   "beat": "twist",
+   "shot_type": "medium",
+   "panel": "left_on_the_bank",
+   "camera": "Medium, 50mm, locked low over the grass",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "On the bank of the Malini @menaka lays down her newborn daughter and goes away into the air.",
+   "frame": "Medium low: riverbank grass, the Malini bright behind; @menaka kneels and lays a newborn wrapped in white cloth on the grass, rises and steps back; her figure thins into light and rises out of frame. The baby stays alone in the frame. Painted flashback treatment: 3D figures under a painted-memory grade (soft Kuwahara, warmer paper tone, edges vignetted).",
+   "motion": [
+    "0-3s: she lays the baby down, does not linger.",
+    "3-6s: she rises and dissolves upward into light; the empty frame holds the sleeping child."
+   ],
+   "sound": "River close by; a soft shimmer; then only water.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Hermitage",
+   "assets": {
+    "megascans": [
+     "MS-ecca0e0f",
+     "MS-9be30f80",
+     "MS-7df9d5b8"
+    ],
+    "sketchfab": [
+     "SK-e08e8ccef0",
+     "SK-9dd099d283",
+     "SK-84d56e6cfc"
+    ],
+    "freesound": [
+     "FS-251655",
+     "FS-208707"
+    ]
+   },
    "ref": "",
-   "grade": "B",
    "canon": {
-    "lines": "9000-9020",
+    "lines": "8892-8896",
     "verdict": "canon"
+   },
+   "blockout": {
+    "set": "river_bank",
+    "at": "baby_spot"
    }
   },
   {
    "id": "V07",
+   "scene": "11",
    "dur": 6,
-   "chars": ["@kanwa", "@dushmanta", "@shakuntala"],
-   "beat": "reaction",
-   "panel": "kanwa_blesses",
-   "camera": "Wide three-shot, 35mm, locked symmetrical",
-   "action": "@kanwa returns from the forest, knows everything through his sight, and blesses them both. @dushmanta departs for his capital shortly after.",
-   "sound": "Kanwa's gentle authoritative voice; the sacred fire; wind in the trees.",
-   "frame": "Three-shot: @kanwa at center in the hermitage clearing, hands raised in blessing. @dushmanta and @shakuntala stand at either side, heads slightly bowed. Warm golden afternoon light.",
+   "chars": [],
+   "beat": "hook",
+   "shot_type": "wide",
+   "panel": "ring_of_birds",
+   "camera": "Wide, 28mm, slow crane down from the canopy to the bank",
+   "lens_mm": 28,
+   "camera_move": "slow crane down",
+   "action": "In a wilderness full of lions and tigers, vultures sit around the newborn to protect her; no beast takes her life.",
+   "frame": "Wide: a ring of large vultures sitting on the grass around the sleeping baby, wings half-open like a wall, heads up and watchful; beyond the ring, in the shadow of the trees, a tiger's and a lioness's eyes catch the light and turn away. Noble birds, not horror. Painted flashback treatment: 3D figures under a painted-memory grade (soft Kuwahara, warmer paper tone, edges vignetted).",
    "motion": [
-    "0-4s: @kanwa raises his hands; the fire altar flame lifts slightly with his blessing.",
-    "4-6s: @dushmanta bows in farewell and turns toward the gate."
+    "0-4s: crane down from the branches into the ring.",
+    "4-6s: a vulture spreads its wings toward the treeline; the tiger's eyes withdraw into the dark."
    ],
+   "sound": "Wingbeats, a low growl that fades, the river, the baby's breath.",
+   "dialogue": [],
+   "grade": "S",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Hermitage",
+   "assets": {
+    "megascans": [
+     "MS-ecca0e0f",
+     "MS-9be30f80",
+     "MS-7df9d5b8"
+    ],
+    "sketchfab": [
+     "SK-e08e8ccef0",
+     "SK-9dd099d283",
+     "SK-84d56e6cfc"
+    ],
+    "freesound": [
+     "FS-251655",
+     "FS-208707"
+    ]
+   },
    "ref": "",
-   "grade": "B",
    "canon": {
-    "lines": "9020-9039",
+    "lines": "8896-8899",
     "verdict": "canon"
+   },
+   "blockout": {
+    "set": "river_bank",
+    "at": "baby_spot"
    }
   },
   {
    "id": "V08",
-   "dur": 7,
-   "chars": ["@bharata_boy"],
-   "beat": "hook",
-   "panel": "lion_rider",
-   "camera": "Low wide, 24mm, handheld energy tracking shot",
-   "action": "Six years later: a fearless boy \u2014 Sarvadamana \u2014 rides a full-grown lion around the hermitage, binding tigers to the trees and opening their mouths to count their teeth.",
-   "sound": "Lion roar, boy\u2019s laughter, tigers snarling, the sages calling out in alarm.",
-   "frame": "Low wide of the hermitage clearing: Sarvadamana \u2014 a sturdy six-year-old in bark-cloth \u2014 rides a lion at full gait. Behind him, two tigers are loosely tethered to a banyan tree with a vine rope. Forest sages scatter to the edges of the frame.",
-   "motion": [
-    "0-4s: tracking shot follows the boy-and-lion at speed around the clearing.",
-    "4-7s: boy leaps off, grabs a tiger's muzzle with both hands, opens its jaws, and laughs."
+   "scene": "11",
+   "dur": 6,
+   "chars": [
+    "@kanwa"
    ],
+   "beat": "accident",
+   "shot_type": "medium",
+   "panel": "kanwa_finds_her",
+   "camera": "Medium, 40mm, slow push-in",
+   "lens_mm": 40,
+   "camera_move": "slow push-in",
+   "action": "@kanwa comes to the river for his ablution, sees the infant in the ring of vultures, and lifts her; the birds rise and leave.",
+   "frame": "Medium: @kanwa, wet from his ablution, kneels inside the opening ring of vultures and lifts the baby to his chest with both hands; the vultures lift off behind him in a slow wave. Morning gold on the water. Painted flashback treatment: 3D figures under a painted-memory grade (soft Kuwahara, warmer paper tone, edges vignetted).",
+   "motion": [
+    "0-2s: he wades out of the water and stops, seeing her.",
+    "2-4s: he kneels and lifts her.",
+    "4-6s: the vultures rise behind him and fly off."
+   ],
+   "sound": "Water dripping, wingbeats rising and fading, his soft breath.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Hermitage",
+   "assets": {
+    "built": [
+     "CAST-kanwa"
+    ],
+    "megascans": [
+     "MS-ecca0e0f",
+     "MS-9be30f80"
+    ],
+    "sketchfab": [
+     "SK-e08e8ccef0"
+    ],
+    "mixamo": [
+     "MX-Kneeling_Down_fbx_Kneeling_Down"
+    ],
+    "freesound": [
+     "FS-251655",
+     "FS-826884"
+    ]
+   },
    "ref": "",
-   "grade": "S",
    "canon": {
-    "lines": "9040-9050",
+    "lines": "8899-8902",
     "verdict": "canon"
+   },
+   "blockout": {
+    "set": "river_bank",
+    "at": "baby_spot"
    }
   },
   {
    "id": "V09",
+   "scene": "11",
    "dur": 5,
-   "chars": ["@kanwa", "@shakuntala", "@bharata_boy"],
-   "beat": "setup",
-   "panel": "named_bharata",
-   "camera": "Medium wide, 50mm, locked",
-   "action": "The sages name the boy Bharata \u2014 the subduer of all, the one who will give his name to a nation. @kanwa tells @shakuntala it is time to take him to his father's court.",
-   "sound": "The sages chanting 'Sarvadamana'; Kanwa's calm decisive voice.",
-   "frame": "The sages ring the boy in the clearing: he stands in the center, lion behind him, still and proud as a small king. @shakuntala watches from the edge of the group, joy and something like sorrow in her face.",
-   "motion": [
-    "0-3s: sages circle the boy chanting his name.",
-    "3-5s: @kanwa steps forward and speaks to @shakuntala; she nods slowly."
+   "chars": [
+    "@kanwa"
    ],
-   "ref": "",
+   "beat": "reaction",
+   "shot_type": "hero_closeup",
+   "panel": "named_by_the_birds",
+   "camera": "Close-up, 85mm, locked",
+   "lens_mm": 85,
+   "camera_move": "locked",
+   "action": "@kanwa names her Shakuntala, 'bird-protected', because the shakunta birds guarded her.",
+   "frame": "Close-up: @kanwa's face lit warm from the water's reflection, looking down at the baby (out of frame below), one vulture feather drifting past. Painted flashback treatment: 3D figures under a painted-memory grade (soft Kuwahara, warmer paper tone, edges vignetted).",
+   "motion": [
+    "0-5s: he looks down and speaks her name; a small smile."
+   ],
+   "sound": "His voice, the river, one last wingbeat far away.",
+   "dialogue": [
+    {
+     "who": "@kanwa",
+     "line": "Because she was guarded in the wilderness by Sakuntas, she shall be named Sakuntala.",
+     "lang": "hi",
+     "lines": "8904-8906"
+    }
+   ],
    "grade": "B",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Hermitage",
+   "assets": {
+    "built": [
+     "CAST-kanwa"
+    ],
+    "megascans": [
+     "MS-ecca0e0f",
+     "MS-9be30f80"
+    ],
+    "sketchfab": [
+     "SK-e08e8ccef0"
+    ],
+    "mixamo": [
+     "MX-Kneeling_Down_fbx_Kneeling_Down"
+    ],
+    "freesound": [
+     "FS-251655",
+     "FS-826884"
+    ]
+   },
+   "ref": "",
    "canon": {
-    "lines": "9050-9056",
+    "lines": "8904-8906",
     "verdict": "canon"
+   },
+   "blockout": {
+    "set": "river_bank",
+    "at": "baby_spot"
    }
   },
   {
    "id": "V10",
+   "scene": "11",
    "dur": 5,
-   "chars": ["@shakuntala", "@bharata_boy"],
-   "beat": "setup",
-   "panel": "departure_road",
-   "camera": "Wide, 35mm, slow push-in from behind them",
-   "action": "@shakuntala and young Bharata walk together away from the hermitage along a forest road toward the distant capital.",
-   "sound": "Footsteps, forest wind, fading sacred fire sound, the river growing distant.",
-   "frame": "Back-shot: @shakuntala walks the forest road holding her son's hand. The hermitage recedes behind them. The road is dappled in midday light. Neither looks back.",
-   "motion": [
-    "0-5s: slow push behind them as they walk; the hermitage gate disappears behind a bend."
+   "chars": [
+    "@shakuntala"
    ],
+   "beat": "resolution",
+   "shot_type": "hero_closeup",
+   "panel": "i_regard_kanwa_as_father",
+   "camera": "Close-up, 85mm, locked (match cut from Kanwa's face)",
+   "lens_mm": 85,
+   "camera_move": "locked",
+   "action": "Back in the present, @shakuntala ends her story: not knowing her real father, she regards Kanwa as her father.",
+   "frame": "Close-up: @shakuntala in afternoon light by Kanwa's hut, the flashback grade dissolving off her face, calm and unashamed.",
+   "motion": [
+    "0-5s: the painted grade melts away; she finishes, eyes on the king."
+   ],
+   "sound": "Present-day birds and river return under her voice.",
+   "dialogue": [
+    {
+     "who": "@shakuntala",
+     "line": "Not knowing my real father, I regard Kanwa as my father.",
+     "lang": "hi",
+     "lines": "8913-8914"
+    }
+   ],
+   "grade": "B",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Hermitage",
+   "assets": {
+    "built": [
+     "SET-hermitage",
+     "CAST-shakuntala"
+    ],
+    "mixamo": [
+     "MX-Talking_fbx_Talking"
+    ],
+    "freesound": [
+     "FS-614404",
+     "FS-826884"
+    ]
+   },
    "ref": "",
-   "grade": "C",
    "canon": {
-    "lines": "9056-9070",
+    "lines": "8912-8916",
     "verdict": "canon"
+   },
+   "blockout": {
+    "set": "hermitage",
+    "at": "kanwa_hut"
    }
   },
   {
    "id": "V11",
-   "dur": 8,
-   "chars": ["@shakuntala", "@bharata_boy", "@dushmanta"],
-   "beat": "accident",
-   "panel": "court_denial",
-   "camera": "Wide court shot, 35mm; then close-up on @dushmanta, 85mm",
-   "action": "@shakuntala presents her son in @dushmanta's court. @dushmanta looks at her and denies all knowledge of her \u2014 he says he does not remember her and questions her birth.",
-   "sound": "Court murmur, the king's cold voice, @shakuntala's sharp intake of breath.",
-   "frame": "Wide shot of the Vedic court hall: wooden pillars, oil lamps, courtiers. @shakuntala stands with @bharata_boy at center; @dushmanta on his throne at the far end, face closed and unreadable. Then close-up: @dushmanta's face, jaw set, eyes deliberately avoiding hers.",
-   "motion": [
-    "0-4s: wide shot \u2014 @shakuntala approaches with her son, bows, speaks.",
-    "4-8s: cut to close-up of @dushmanta: his expression shuts down; he speaks the denial quietly."
+   "scene": "12",
+   "dur": 10,
+   "chars": [
+    "@dushmanta",
+    "@shakuntala"
    ],
-   "ref": "",
+   "beat": "setup",
+   "shot_type": "two_shot",
+   "panel": "gandharva_proposal",
+   "camera": "Two-shot, 50mm, slow push-in",
+   "lens_mm": 50,
+   "camera_move": "slow push-in",
+   "action": "@dushmanta asks her to be his wife by the Gandharva form, the union of free choice. She asks him to wait for her father; he answers that by the ordinance she may bestow herself.",
+   "frame": "Two-shot: @dushmanta LEFT facing right, @shakuntala RIGHT facing left, an arm's length apart by the hut, afternoon gold. He speaks plainly; she listens, head slightly tilted.",
+   "motion": [
+    "0-3s: he speaks the proposal.",
+    "3-6s: she glances toward the forest path and answers: her father is not back.",
+    "6-10s: he answers; she turns back to him, thinking."
+   ],
+   "sound": "Both voices, the river, bees.",
+   "dialogue": [
+    {
+     "who": "@dushmanta",
+     "line": "Be my wife, O beautiful one, according to the Gandharva form.",
+     "lang": "hi",
+     "lines": "8929-8934"
+    },
+    {
+     "who": "@shakuntala",
+     "line": "My father hath gone to bring fruit. Wait but a moment; he will bestow me on thee.",
+     "lang": "hi",
+     "lines": "8939-8940"
+    },
+    {
+     "who": "@dushmanta",
+     "line": "According to the ordinance, thou canst certainly bestow thyself.",
+     "lang": "hi",
+     "lines": "8947-8948"
+    }
+   ],
    "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Hermitage",
+   "assets": {
+    "built": [
+     "SET-hermitage",
+     "CAST-dushmanta",
+     "CAST-shakuntala"
+    ],
+    "megascans": [
+     "MS-031c9f53"
+    ],
+    "mixamo": [
+     "MX-Talking_fbx_Talking",
+     "MX-Gestures_Pack_Basic_zip_thoughtful_head_"
+    ],
+    "freesound": [
+     "FS-450573",
+     "FS-614404"
+    ]
+   },
+   "ref": "",
    "canon": {
-    "lines": "9070-9150",
+    "lines": "8928-8963",
     "verdict": "canon"
+   },
+   "blockout": {
+    "set": "hermitage",
+    "at": "kanwa_hut"
    }
   },
   {
    "id": "V12",
-   "dur": 8,
-   "chars": ["@shakuntala"],
-   "beat": "twist",
-   "panel": "shakuntala_speech",
-   "camera": "Medium close-up on @shakuntala, 85mm, locked; slight push-in over the speech",
-   "action": "@shakuntala answers @dushmanta's denial with her great speech on truth: a mother is a river, a father is the ocean; a man who abandons wife and child abandons dharma itself. Four lines from the Ganguli text, chosen by sai: lines 1, 3, 7 and 10.",
-   "sound": "Her voice rising from hurt to righteousness; the court holds its breath; no other sound.",
-   "frame": "Medium close-up of @shakuntala in the court, her bark-cloth and simple dress stark against the carved wooden pillars. Her posture has changed: she stands taller. Her son Bharata holds her hand at the edge of frame.",
-   "motion": [
-    "0-8s: steady slow push-in on @shakuntala's face as she delivers the speech; her voice is low at first and rises to clear authority by the last line. Never shouting \u2014 controlled righteousness."
+   "scene": "12",
+   "dur": 7,
+   "chars": [
+    "@shakuntala"
    ],
+   "beat": "twist",
+   "shot_type": "hero_closeup",
+   "panel": "her_condition",
+   "camera": "Close-up, 85mm, locked",
+   "lens_mm": 85,
+   "camera_move": "locked",
+   "action": "@shakuntala sets her terms: the son born of her shall be his heir-apparent. This is her fixed resolve.",
+   "frame": "Close-up of @shakuntala: direct gaze, one hand raised palm-out at chest height, no tears, no pleading. Gold key from frame right.",
+   "motion": [
+    "0-7s: she states the condition evenly and lowers her hand; she waits."
+   ],
+   "sound": "Her voice; the river; one gust through the leaves.",
+   "dialogue": [
+    {
+     "who": "@shakuntala",
+     "line": "Promise truly: the son that shall be begotten on me shall become thy heir-apparent. This, O king, is my fixed resolve.",
+     "lang": "hi",
+     "lines": "8969-8971"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Hermitage",
+   "assets": {
+    "built": [
+     "SET-hermitage",
+     "CAST-shakuntala"
+    ],
+    "mixamo": [
+     "MX-Talking_fbx_Talking"
+    ],
+    "freesound": [
+     "FS-614404",
+     "FS-826884"
+    ]
+   },
    "ref": "",
-   "grade": "S",
    "canon": {
-    "lines": "9150-9279 (four lines: 1, 3, 7, 10 \u2014 see shakuntala_lines.md)",
-    "verdict": "dramatised"
+    "lines": "8967-8972",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "hermitage",
+    "at": "kanwa_hut"
    }
   },
   {
    "id": "V13",
+   "scene": "12",
    "dur": 5,
-   "chars": ["@dushmanta"],
-   "beat": "reaction",
-   "panel": "king_unmoved",
-   "camera": "Medium close-up on @dushmanta, 85mm, locked",
-   "action": "@dushmanta listens without expression as @shakuntala finishes. He does not move. The court waits.",
-   "sound": "Silence. One oil lamp gutters. No court murmur.",
-   "frame": "Medium close-up of @dushmanta on his throne: face still, no remorse visible, jaw set. The key note \u2014 from Ganguli 9304-9320 \u2014 is that he is denying her publicly so the people hear her truth from heaven, not from him alone. That inner knowledge must be faintly readable.",
-   "motion": [
-    "0-5s: @dushmanta holds his gaze just past @shakuntala; his hands rest still on the throne arms; the faintest tightening around his eyes."
+   "chars": [
+    "@dushmanta"
    ],
+   "beat": "reaction",
+   "shot_type": "hero_closeup",
+   "panel": "let_it_be_so",
+   "camera": "Close-up, 85mm, locked",
+   "lens_mm": 85,
+   "camera_move": "locked",
+   "action": "Without taking time to consider, @dushmanta agrees: 'Let it be so', and promises to take her to his capital.",
+   "frame": "Close-up of @dushmanta: an immediate, open nod; warm light on his face.",
+   "motion": [
+    "0-5s: he answers at once and nods once."
+   ],
+   "sound": "His voice; a bird call.",
+   "dialogue": [
+    {
+     "who": "@dushmanta",
+     "line": "Let it be so. I will take thee with me to my capital. I tell thee truly.",
+     "lang": "hi",
+     "lines": "8977-8978"
+    }
+   ],
+   "grade": "B",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Hermitage",
+   "assets": {
+    "built": [
+     "SET-hermitage",
+     "CAST-dushmanta"
+    ],
+    "mixamo": [
+     "MX-Gestures_Pack_Basic_zip_head_nod_yes"
+    ],
+    "freesound": [
+     "FS-614404"
+    ]
+   },
    "ref": "",
-   "grade": "A",
    "canon": {
-    "lines": "9279-9304",
+    "lines": "8976-8978",
     "verdict": "canon"
+   },
+   "blockout": {
+    "set": "hermitage",
+    "at": "kanwa_hut"
    }
   },
   {
    "id": "V14",
+   "scene": "12",
    "dur": 6,
-   "chars": ["@shakuntala", "@bharata_boy"],
-   "beat": "setup",
-   "panel": "she_turns_to_leave",
-   "camera": "Wide court shot, 35mm, locked; she moves toward the door",
-   "action": "@shakuntala lifts her son's hand and turns to leave the court with her dignity intact. She does not weep. She does not look back.",
-   "sound": "Her footsteps on the wooden floor; Bharata's small feet beside hers; the court exhales.",
-   "frame": "Wide court: @shakuntala and @bharata_boy walking toward the great doors at far end of the hall. Courtiers part to either side. @dushmanta visible at throne in background, still and watching.",
-   "motion": [
-    "0-6s: steady locked wide as mother and son walk toward the doors; the camera does not follow them."
+   "chars": [
+    "@dushmanta",
+    "@shakuntala"
    ],
+   "beat": "transition",
+   "shot_type": "wide",
+   "panel": "the_king_departs",
+   "camera": "Wide, 35mm, locked",
+   "lens_mm": 35,
+   "camera_move": "locked",
+   "action": "Married by the Gandharva rite (off screen), @dushmanta leaves, promising to send his four-fold army as her escort; walking away he wonders what Kanwa will say.",
+   "frame": "Wide at the hermitage path in late gold light: @dushmanta walking away LEFT to RIGHT toward the forest gate, looking back once; @shakuntala small at the hut, standing alone. The union itself is never shown: this is the morning after, told by the parting.",
+   "motion": [
+    "0-3s: he calls back his promise and walks.",
+    "3-6s: he looks back once, troubled; then turns and is gone between the trees."
+   ],
+   "sound": "His voice from a distance, footsteps on flowers, then the river.",
+   "dialogue": [
+    {
+     "who": "@dushmanta",
+     "line": "I shall send thee my troops of four classes for thy escort, and take thee to my capital.",
+     "lang": "hi",
+     "lines": "8981-8983"
+    }
+   ],
+   "grade": "B",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Hermitage",
+   "assets": {
+    "built": [
+     "SET-hermitage",
+     "CAST-dushmanta",
+     "CAST-shakuntala"
+    ],
+    "megascans": [
+     "MS-031c9f53"
+    ],
+    "mixamo": [
+     "MX-Talking_fbx_Talking",
+     "MX-Gestures_Pack_Basic_zip_thoughtful_head_"
+    ],
+    "freesound": [
+     "FS-450573",
+     "FS-614404"
+    ]
+   },
    "ref": "",
-   "grade": "A",
    "canon": {
-    "lines": "9280-9285",
+    "lines": "8979-8990",
     "verdict": "canon"
+   },
+   "blockout": {
+    "set": "hermitage",
+    "at": "asylum_path"
    }
   },
   {
    "id": "V15",
-   "dur": 7,
-   "chars": ["@dushmanta", "@bharata_boy"],
-   "beat": "accident",
-   "panel": "voice_from_heaven",
-   "camera": "Wide court, 35mm, then slow crane up to ceiling as the voice sounds",
-   "action": "As @shakuntala reaches the door, a voice from the sky fills the hall and declares: Bharata is @dushmanta's son. The king must acknowledge him. The court turns upward in awe.",
-   "sound": "A deep resonant voice filling the room from above, neither male nor female \u2014 pure and clear. All other sound stops. Then the court breaks into low awed murmur.",
-   "frame": "Wide court: @shakuntala and Bharata frozen at the door. All courtiers look upward. @dushmanta rises from his throne, face finally open with relief and wonder. Golden light streams from above through the rafters.",
-   "motion": [
-    "0-2s: @shakuntala pauses at the door as the voice begins.",
-    "2-5s: slow crane up from the court floor, finding the golden light coming through the ceiling rafters.",
-    "5-7s: crane back down; @dushmanta rises from his throne, face transformed."
+   "scene": "12",
+   "dur": 8,
+   "chars": [
+    "@kanwa",
+    "@shakuntala"
    ],
+   "beat": "reaction",
+   "shot_type": "medium",
+   "panel": "kanwa_knows_all",
+   "camera": "Medium, 50mm, locked",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "The moment the king has left, @kanwa returns with fruit. @shakuntala, ashamed, does not go out to meet him; he knows all by his inner sight, is pleased, and blesses her.",
+   "frame": "Medium: @kanwa at the hut entrance with a basket of fruit on his shoulder, calm; @shakuntala inside the doorway shadow, eyes lowered. He looks at her with complete understanding and raises one hand in blessing.",
+   "motion": [
+    "0-2s: he arrives; she stays back in the doorway.",
+    "2-8s: he looks at her, knowing, and speaks the blessing."
+   ],
+   "sound": "Fruit basket set down, his warm voice, the sacred fire.",
+   "dialogue": [
+    {
+     "who": "@kanwa",
+     "line": "What thou hast done today has not destroyed thy virtue. The son born of thee shall be mighty and illustrious in this world.",
+     "lang": "hi",
+     "lines": "8998-9006"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Hermitage",
+   "assets": {
+    "built": [
+     "SET-hermitage",
+     "CAST-kanwa",
+     "CAST-shakuntala"
+    ],
+    "megascans": [
+     "MS-ced46ddf",
+     "MS-031c9f53"
+    ],
+    "mixamo": [
+     "MX-Praying_fbx_Praying"
+    ],
+    "freesound": [
+     "FS-450573",
+     "FS-614404"
+    ]
+   },
    "ref": "",
-   "grade": "S",
    "canon": {
-    "lines": "9285-9305",
+    "lines": "8994-9007",
     "verdict": "canon"
+   },
+   "blockout": {
+    "set": "hermitage",
+    "at": "kanwa_hut"
    }
   },
   {
    "id": "V16",
+   "scene": "12",
    "dur": 6,
-   "chars": ["@dushmanta", "@shakuntala", "@bharata_boy"],
-   "beat": "reaction",
-   "panel": "king_admits",
-   "camera": "Medium wide three-shot, 50mm, locked",
-   "action": "@dushmanta speaks openly to his court: he knew all along, but waited for heaven to confirm it so the people would hear the truth from the voice of the gods, not from him alone.",
-   "sound": "His voice steady and clear; a murmur of assent through the court; @shakuntala's one quiet exhale.",
-   "frame": "Three-shot in the court: @dushmanta has stepped down from the throne and stands at the same level as @shakuntala. @bharata_boy between them, one hand in each of theirs. Warm court light.",
-   "motion": [
-    "0-4s: @dushmanta speaks to the court, gesturing to Bharata.",
-    "4-6s: he looks at @shakuntala; she meets his gaze. No sentimental embrace \u2014 a moment of mutual acknowledgment."
+   "chars": [
+    "@shakuntala",
+    "@kanwa"
    ],
+   "beat": "resolution",
+   "shot_type": "two_shot",
+   "panel": "the_boon",
+   "camera": "Two-shot, 50mm, locked",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "@shakuntala washes her tired father's feet, sets his fruit in order, and asks a boon: that the Paurava kings may ever be virtuous and never lose their thrones.",
+   "frame": "Two-shot: @kanwa seated on a grass mat LEFT, @shakuntala RIGHT kneeling, pouring water over his feet into a clay bowl; the fruit basket beside them. Evening gold.",
+   "motion": [
+    "0-3s: she washes his feet in silence.",
+    "3-6s: she looks up and asks the boon; he nods."
+   ],
+   "sound": "Water poured, her soft voice, evening birds.",
+   "dialogue": [
+    {
+     "who": "@shakuntala",
+     "line": "Grant that the Paurava kings may ever be virtuous, and never be deprived of their thrones.",
+     "lang": "hi",
+     "lines": "9024-9026"
+    }
+   ],
+   "grade": "B",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Hermitage",
+   "assets": {
+    "built": [
+     "SET-hermitage",
+     "CAST-kanwa",
+     "CAST-shakuntala"
+    ],
+    "megascans": [
+     "MS-ced46ddf",
+     "MS-031c9f53"
+    ],
+    "mixamo": [
+     "MX-Praying_fbx_Praying"
+    ],
+    "freesound": [
+     "FS-450573",
+     "FS-614404"
+    ]
+   },
    "ref": "",
-   "grade": "A",
    "canon": {
-    "lines": "9305-9320",
+    "lines": "9011-9026",
     "verdict": "canon"
+   },
+   "blockout": {
+    "set": "hermitage",
+    "at": "kanwa_hut"
    }
   },
   {
    "id": "V17",
-   "dur": 6,
-   "chars": ["@bharata_boy"],
-   "beat": "twist",
-   "panel": "bharata_installed",
-   "camera": "Wide symmetrical court shot, 35mm, locked",
-   "action": "@dushmanta installs Bharata as crown prince. The boy stands before the throne for the first time as the heir of the Puru line.",
-   "sound": "Court chant; conch shell; the boy's steady breathing.",
-   "frame": "Wide locked symmetrical court frame: @bharata_boy stands at center before the throne, small and still and completely unafraid. Courtiers ranged on either side. @dushmanta behind, hand resting on the boy's shoulder.",
-   "motion": [
-    "0-6s: locked symmetrical frame holds as the conch sounds and the court chants."
+   "scene": "13",
+   "dur": 7,
+   "chars": [
+    "@bharata_boy"
    ],
+   "beat": "hook",
+   "shot_type": "action",
+   "panel": "subduer_of_all",
+   "camera": "Low wide action, 24mm, tracking alongside",
+   "lens_mm": 24,
+   "camera_move": "tracking",
+   "action": "At six years old the boy seizes lions, tigers, bears, buffaloes and elephants and binds them to the trees around the asylum; he rides some and chases others in play.",
+   "frame": "Low wide: @bharata_boy riding a full-grown lion bareback across the hermitage clearing; behind him a tiger and a water buffalo tied to tree trunks with vine ropes, a young elephant tethered by a foreleg. Dust, sun flare. The boy is laughing, not cruel; the beasts are not hurt.",
+   "motion": [
+    "0-4s: track alongside boy and lion at full run.",
+    "4-7s: he slides off and loops a vine round a tiger's neck to a tree as easily as tying a calf."
+   ],
+   "sound": "Lion's paws, a huff and growl, the boy's laugh, tethered elephant trumpet.",
+   "dialogue": [],
+   "grade": "S",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Hermitage",
+   "assets": {
+    "built": [
+     "SET-hermitage",
+     "CAST-bharata_boy",
+     "FX-dust_burst"
+    ],
+    "sketchfab": [
+     "SK-84d56e6cfc",
+     "SK-9dd099d283",
+     "SK-52704a4f28",
+     "SK-4757c14fec"
+    ],
+    "freesound": [
+     "FS-737513",
+     "FS-576964"
+    ]
+   },
    "ref": "",
-   "grade": "B",
    "canon": {
-    "lines": "9320-9330",
-    "verdict": "canon"
+    "lines": "9048-9051",
+    "verdict": "canon",
+    "note": "No counting of a lion cub's teeth: that is Kalidasa's play, not Ganguli."
+   },
+   "blockout": {
+    "set": "hermitage",
+    "at": "clearing"
    }
   },
   {
    "id": "V18",
-   "dur": 8,
-   "chars": ["@vyasa", "@ganesha"],
-   "beat": "resolution",
-   "panel": "vyasa_closes",
-   "camera": "Match cut back to hermitage; slow pull-back from @vyasa dictating; then wide hold",
-   "action": "@vyasa's voice over the court image: 'This is the line that ends with the Kurus.' Match-cut back to the hermitage: Vyasa dictating, Ganesha writing, the lamp burning. Pull back to the forest. Cut to black.",
-   "sound": "Vyasa's quiet voice; the stylus on the palm leaf; the sacred fire; the forest; the lamp flame; then silence.",
-   "frame": "Match cut: from the court to the hermitage interior in full shot. @vyasa speaks the closing line, @ganesha writes. The camera slowly pulls back through the thatched gate until only the lamp light is visible through the door, then black.",
-   "motion": [
-    "0-3s: match-cut lands on the hermitage; @vyasa speaks the last sentence.",
-    "3-7s: slow pull-back through the gate.",
-    "7-8s: lamp light holds one beat; fade to black."
+   "scene": "13",
+   "dur": 5,
+   "chars": [
+    "@bharata_boy",
+    "@kanwa"
    ],
+   "beat": "setup",
+   "shot_type": "medium",
+   "panel": "named_sarvadamana",
+   "camera": "Medium, 50mm, locked",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "The dwellers of the asylum name him Sarvadamana, 'the subduer of all'; @kanwa watches the boy's deeds.",
+   "frame": "Medium: @bharata_boy standing still and proud in the clearing, a tethered tiger lying calm behind him; a ring of ascetics in the mid ground raising their palms; @kanwa at frame right, watching.",
+   "motion": [
+    "0-3s: the ascetics raise their palms and say the name.",
+    "3-5s: @kanwa looks from the boy toward the hut, deciding."
+   ],
+   "sound": "Voices saying 'Sarvadamana', the tiger's slow breath, fire crackle.",
+   "dialogue": [
+    {
+     "who": "ascetics",
+     "line": "Let him be called Sarvadamana, the subduer of all.",
+     "lang": "hi",
+     "lines": "9053-9054"
+    }
+   ],
+   "grade": "B",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Hermitage",
+   "assets": {
+    "built": [
+     "SET-hermitage",
+     "CAST-bharata_boy",
+     "CAST-kanwa"
+    ],
+    "planned": [
+     "PLAN-025"
+    ],
+    "freesound": [
+     "FS-553453",
+     "FS-450573"
+    ]
+   },
    "ref": "",
-   "grade": "S",
    "canon": {
-    "lines": "9328-9330",
-    "verdict": "dramatised"
+    "lines": "9051-9058",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "hermitage",
+    "at": "clearing"
+   }
+  },
+  {
+   "id": "V19",
+   "scene": "13",
+   "dur": 6,
+   "chars": [
+    "@kanwa",
+    "@shakuntala",
+    "@bharata_boy"
+   ],
+   "beat": "setup",
+   "shot_type": "two_shot",
+   "panel": "time_for_installation",
+   "camera": "Two-shot, 50mm, slow push-in (the boy at frame edge)",
+   "lens_mm": 50,
+   "camera_move": "slow push-in",
+   "action": "@kanwa tells @shakuntala the time has come for the boy's installation as heir-apparent, and commands his disciples to take her and her son to her husband's house.",
+   "frame": "Two-shot by the hut: @kanwa LEFT, @shakuntala RIGHT, the boy holding her hand at the frame edge. Two young disciples with staffs wait behind.",
+   "motion": [
+    "0-6s: he speaks; she bows her head and takes the boy's hand tighter."
+   ],
+   "sound": "Kanwa's calm voice; the boy's restless feet; birds.",
+   "dialogue": [
+    {
+     "who": "@kanwa",
+     "line": "Bear ye without delay this Sakuntala with her son from this abode to that of her husband.",
+     "lang": "hi",
+     "lines": "9058-9060"
+    }
+   ],
+   "grade": "B",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Hermitage",
+   "assets": {
+    "built": [
+     "SET-hermitage",
+     "CAST-bharata_boy",
+     "CAST-kanwa"
+    ],
+    "planned": [
+     "PLAN-025"
+    ],
+    "freesound": [
+     "FS-553453",
+     "FS-450573"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "9056-9063",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "hermitage",
+    "at": "kanwa_hut"
+   }
+  },
+  {
+   "id": "V20",
+   "scene": "13",
+   "dur": 6,
+   "chars": [
+    "@shakuntala",
+    "@bharata_boy"
+   ],
+   "beat": "transition",
+   "shot_type": "establishing_wide",
+   "panel": "road_to_the_city",
+   "camera": "Extreme wide, 24mm, slow pull-back",
+   "lens_mm": 24,
+   "camera_move": "slow pull-back",
+   "action": "With Kanwa's disciples ahead of them, @shakuntala and her son leave the woods for the city named after an elephant.",
+   "frame": "Extreme wide: a forest road leaving the trees onto open land; four small figures (two disciples with staffs, @shakuntala, the boy) walking LEFT to RIGHT; far on the horizon, the walls and towers of Hastinapura in pale haze.",
+   "motion": [
+    "0-6s: slow pull-back as the four figures walk toward the far city."
+   ],
+   "sound": "Wind, footsteps on dust, a far city bell.",
+   "dialogue": [],
+   "grade": "C",
+   "route": "ai",
+   "route_note": "Landscape wide with tiny walking figures. Drive from our L_ForestRuins road render with the L_Hastinapur skyline as a painted matte; the four walkers are 3D renders composited on top.",
+   "matched_ue5_world": "/Game/ForestRuins/L_ForestRuins",
+   "assets": {
+    "built": [
+     "SET-forest_ruins",
+     "HST-gate_arch",
+     "HST-bastion_tower"
+    ],
+    "megascans": [
+     "MS-5aa6b87c",
+     "MS-400c09de"
+    ],
+    "planned": [
+     "PLAN-025"
+    ],
+    "freesound": [
+     "FS-252802",
+     "FS-711106"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "9063-9068",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "forest_road",
+    "at": "far_road"
+   }
+  },
+  {
+   "id": "V21",
+   "scene": "14",
+   "dur": 5,
+   "chars": [
+    "@shakuntala",
+    "@bharata_boy",
+    "@dushmanta"
+   ],
+   "beat": "setup",
+   "shot_type": "crowd",
+   "panel": "court_of_the_king",
+   "camera": "Extreme wide, 24mm, symmetrical, slow push-in",
+   "lens_mm": 24,
+   "camera_move": "slow push-in",
+   "action": "In the king's court the disciples introduce her and go back to the asylum; @shakuntala worships the king according to form.",
+   "frame": "Symmetrical extreme wide of a Vedic court hall: wooden pillars on stone footings, oil lamps on lamp pillars, ministers and priests seated in two long rows; @dushmanta on a raised wooden throne at the far end (RIGHT of centre). @shakuntala and the boy small at centre-left, bowing with joined palms. Two disciples walking out at frame left. No close faces in the crowd.",
+   "motion": [
+    "0-5s: slow push-in down the aisle; the disciples leave; she bows."
+   ],
+   "sound": "Court murmur dropping to silence, lamp flames, the disciples' footsteps fading.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Crowd wide of the court. Drive from our L_Hastinapur throne-hall render (first frame + depth); Shakuntala, the boy and the king stay 3D and are composited on top; AI moves only the seated courtiers and lamp flames.",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "assets": {
+    "built": [
+     "HST-throne_hall",
+     "HST-lamp_pillar"
+    ],
+    "sketchfab": [
+     "SK-7c37befafb"
+    ],
+    "planned": [
+     "PLAN-036",
+     "PLAN-025"
+    ],
+    "megascans": [
+     "MS-6b7559aa"
+    ],
+    "freesound": [
+     "FS-675169"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "9068-9071",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "court_hall",
+    "at": "aisle"
+   }
+  },
+  {
+   "id": "V22",
+   "scene": "14",
+   "dur": 6,
+   "chars": [
+    "@shakuntala",
+    "@bharata_boy"
+   ],
+   "beat": "setup",
+   "shot_type": "medium",
+   "panel": "this_is_thy_son",
+   "camera": "Medium, 50mm, locked",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "@shakuntala presents the boy: 'This is thy son, O king. Let him be installed as thy heir-apparent.' (Shakuntala line 1)",
+   "frame": "Medium: @shakuntala LEFT facing right, one hand on the boy's shoulder, bark-cloth and flowers stark against carved wood and lamplight; @bharata_boy looking straight at the throne, unafraid.",
+   "motion": [
+    "0-6s: she speaks the claim evenly; the boy does not look away from the king."
+   ],
+   "sound": "Her voice alone; lamp flames.",
+   "dialogue": [
+    {
+     "who": "@shakuntala",
+     "line": "This is thy son, O king! Let him be installed as thy heir-apparent.",
+     "lang": "hi",
+     "lines": "9072-9073"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "assets": {
+    "built": [
+     "HST-throne_hall",
+     "CAST-shakuntala",
+     "CAST-bharata_boy"
+    ],
+    "megascans": [
+     "MS-6b7559aa"
+    ],
+    "mixamo": [
+     "MX-Talking_fbx_Talking"
+    ],
+    "freesound": [
+     "FS-675169"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "9071-9074",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "court_hall",
+    "at": "aisle"
+   }
+  },
+  {
+   "id": "V23",
+   "scene": "14",
+   "dur": 5,
+   "chars": [
+    "@dushmanta"
+   ],
+   "beat": "accident",
+   "shot_type": "hero_closeup",
+   "panel": "i_remember_nothing",
+   "camera": "Close-up, 85mm, locked",
+   "lens_mm": 85,
+   "camera_move": "locked",
+   "action": "@dushmanta, remembering everything, says he remembers nothing: 'Who art thou? Go or stay or do as thou pleasest.'",
+   "frame": "Close-up of @dushmanta on the throne, RIGHT facing left: plain copper circlet, deep-red cotton, face deliberately closed; for one frame before he speaks, his eyes go to the boy.",
+   "motion": [
+    "0-1s: his eyes flick to the boy and away.",
+    "1-5s: he speaks the denial flatly."
+   ],
+   "sound": "His cold, level voice; a lamp gutters.",
+   "dialogue": [
+    {
+     "who": "@dushmanta",
+     "line": "I do not remember anything. Who art thou? Go or stay or do as thou pleasest.",
+     "lang": "hi",
+     "lines": "9080-9083"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "assets": {
+    "built": [
+     "HST-throne_hall",
+     "CAST-dushmanta"
+    ],
+    "sketchfab": [
+     "SK-7c37befafb"
+    ],
+    "mixamo": [
+     "MX-Gestures_Pack_Basic_zip_dismissing_gestu"
+    ],
+    "freesound": [
+     "FS-680476"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "9080-9083",
+    "verdict": "canon",
+    "note": "Proposed by Claude, sai to confirm: the lock kept Dushmanta to one line (9213-9214). His first denial is added here because line 3 answers it; drop the dialogue and play V23 silent if sai keeps the one-line lock."
+   },
+   "blockout": {
+    "set": "court_hall",
+    "at": "throne"
+   }
+  },
+  {
+   "id": "V24",
+   "scene": "14",
+   "dur": 4,
+   "chars": [
+    "@shakuntala"
+   ],
+   "beat": "reaction",
+   "shot_type": "hero_closeup",
+   "panel": "like_a_wooden_post",
+   "camera": "Close-up, 85mm, locked",
+   "lens_mm": 85,
+   "camera_move": "locked",
+   "action": "@shakuntala stands for a moment like a wooden post; her eyes redden like copper and her lips quiver, and she masters the fire of her wrath.",
+   "frame": "Close-up of @shakuntala, LEFT facing right: stillness, then the eyes reddening at the rims, a tremor in the lips, a breath held and controlled. No tears fall.",
+   "motion": [
+    "0-2s: frozen stillness.",
+    "2-4s: the eyes redden, the lip trembles; she closes it down with one breath."
+   ],
+   "sound": "Silence; one controlled breath.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "assets": {
+    "built": [
+     "HST-throne_hall",
+     "HST-lamp_pillar",
+     "CAST-shakuntala"
+    ],
+    "mixamo": [
+     "MX-Standing_Arguing_fbx_Standing_Arguing"
+    ],
+    "freesound": [
+     "FS-680476"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "9083-9090",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "court_hall",
+    "at": "aisle"
+   }
+  },
+  {
+   "id": "V25",
+   "scene": "14",
+   "dur": 10,
+   "chars": [
+    "@shakuntala"
+   ],
+   "beat": "twist",
+   "shot_type": "hero_closeup",
+   "panel": "thy_heart_is_witness",
+   "camera": "Close-up, 85mm, slow push-in",
+   "lens_mm": 85,
+   "camera_move": "slow push-in",
+   "action": "@shakuntala: 'Knowing everything, how dost thou say that thou knowest it not? Thy heart is a witness.' (Shakuntala line 3)",
+   "frame": "Close-up of @shakuntala, now standing taller, eyes on the king, lamplight warm on one side and cool blue fill on the other.",
+   "motion": [
+    "0-10s: slow push-in as her voice moves from hurt to cold authority; never shouting."
+   ],
+   "sound": "Her voice; the court perfectly still.",
+   "dialogue": [
+    {
+     "who": "@shakuntala",
+     "line": "Knowing everything, O monarch, how thou, like an inferior person, thus say that thou knowest it not? Thy heart is a witness to the truth or falsehood of this matter.",
+     "lang": "hi",
+     "lines": "9091-9093"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "assets": {
+    "built": [
+     "HST-throne_hall",
+     "HST-lamp_pillar",
+     "CAST-shakuntala"
+    ],
+    "mixamo": [
+     "MX-Standing_Arguing_fbx_Standing_Arguing"
+    ],
+    "freesound": [
+     "FS-680476"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "9091-9094",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "court_hall",
+    "at": "aisle"
+   }
+  },
+  {
+   "id": "V26",
+   "scene": "14",
+   "dur": 8,
+   "chars": [
+    "@shakuntala"
+   ],
+   "beat": "reaction",
+   "shot_type": "hero_closeup",
+   "panel": "cast_away_twice",
+   "camera": "Close-up, 85mm, locked, slightly lower angle",
+   "lens_mm": 85,
+   "camera_move": "locked",
+   "action": "@shakuntala: 'What sinful act did I do in some other life, that I was cast away by my parents in infancy, and am now cast away by thee?' (Shakuntala line 7)",
+   "frame": "Close-up of @shakuntala, voice lowered; a single shaft of lamplight; for a beat her eyes drop to her son (out of frame) and come back to the king.",
+   "motion": [
+    "0-8s: she speaks quietly; the hurt shows only in the eyes."
+   ],
+   "sound": "Her voice; one lamp flame hisses.",
+   "dialogue": [
+    {
+     "who": "@shakuntala",
+     "line": "What sinful act did I do, of old, in some other life that I was in infancy cast away by my parents and at present am cast away by thee!",
+     "lang": "hi",
+     "lines": "9189-9191"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "assets": {
+    "built": [
+     "HST-throne_hall",
+     "HST-lamp_pillar",
+     "CAST-shakuntala"
+    ],
+    "mixamo": [
+     "MX-Standing_Arguing_fbx_Standing_Arguing"
+    ],
+    "freesound": [
+     "FS-680476"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "9189-9191",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "court_hall",
+    "at": "aisle"
+   }
+  },
+  {
+   "id": "V27",
+   "scene": "14",
+   "dur": 5,
+   "chars": [
+    "@dushmanta"
+   ],
+   "beat": "accident",
+   "shot_type": "medium",
+   "panel": "go_withersoever",
+   "camera": "Medium, 50mm, locked on the throne",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "@dushmanta insults her birth and dismisses her: 'I don't know thee. Go withersoever thou choosest.'",
+   "frame": "Medium of @dushmanta on the raised wooden throne, RIGHT facing left, one hand lifting off the throne arm in a small dismissive gesture; ministers soft in the background, eyes down.",
+   "motion": [
+    "0-5s: he speaks the dismissal and looks away."
+   ],
+   "sound": "His voice; a minister shifts; silence after.",
+   "dialogue": [
+    {
+     "who": "@dushmanta",
+     "line": "I don't know thee. Go withersoever thou choosest.",
+     "lang": "hi",
+     "lines": "9213-9214"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "assets": {
+    "built": [
+     "HST-throne_hall",
+     "CAST-dushmanta"
+    ],
+    "sketchfab": [
+     "SK-7c37befafb"
+    ],
+    "mixamo": [
+     "MX-Gestures_Pack_Basic_zip_dismissing_gestu"
+    ],
+    "freesound": [
+     "FS-680476"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "9197-9214",
+    "verdict": "canon",
+    "note": "His insults to her birth (9197-9213) are cut to this one line, as locked in shakuntala_lines.md."
+   },
+   "blockout": {
+    "set": "court_hall",
+    "at": "throne"
+   }
+  },
+  {
+   "id": "V28",
+   "scene": "14",
+   "dur": 12,
+   "chars": [
+    "@shakuntala"
+   ],
+   "beat": "climax",
+   "shot_type": "hero_closeup",
+   "panel": "truth_is_god",
+   "camera": "Close-up, 85mm, slow push-in to the eyes",
+   "lens_mm": 85,
+   "camera_move": "slow push-in",
+   "action": "@shakuntala: 'Truth is God himself; Truth is the highest vow. Violate not thy pledge. This son of mine shall rule the whole Earth surrounded by the four seas.' (Shakuntala line 10)",
+   "frame": "Close-up of @shakuntala at her full height, composed, gold lamplight full on her face; the bark-cloth and flowers the only colour against dark carved wood.",
+   "motion": [
+    "0-8s: slow push-in as she speaks with clear authority.",
+    "8-12s: last words on her son's future; she holds the king's eyes and turns."
+   ],
+   "sound": "Her voice only; the drone enters under the last sentence.",
+   "dialogue": [
+    {
+     "who": "@shakuntala",
+     "line": "Truth is God himself; Truth is the highest vow. Therefore, violate not thy pledge, O monarch! ... this son of mine shall rule the whole Earth surrounded by the four seas.",
+     "lang": "hi",
+     "lines": "9269-9275"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "assets": {
+    "built": [
+     "HST-throne_hall",
+     "HST-lamp_pillar",
+     "CAST-shakuntala"
+    ],
+    "mixamo": [
+     "MX-Standing_Arguing_fbx_Standing_Arguing"
+    ],
+    "freesound": [
+     "FS-680476"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "9269-9276",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "court_hall",
+    "at": "aisle"
+   }
+  },
+  {
+   "id": "V29",
+   "scene": "15",
+   "dur": 4,
+   "chars": [
+    "@shakuntala",
+    "@bharata_boy"
+   ],
+   "beat": "setup",
+   "shot_type": "wide",
+   "panel": "she_leaves",
+   "camera": "Wide, 35mm, locked down the aisle",
+   "lens_mm": 35,
+   "camera_move": "locked",
+   "action": "Having spoken, @shakuntala leaves his presence with her son.",
+   "frame": "Wide down the aisle from behind the throne: @shakuntala and the boy walking away toward the great wooden doors, bright daylight beyond; ministers on both sides; the king's shoulder soft in the foreground right.",
+   "motion": [
+    "0-4s: locked; mother and son walk away; the camera does not follow."
+   ],
+   "sound": "Her footsteps and the boy's on wooden boards; the court exhales.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "assets": {
+    "built": [
+     "HST-throne_hall",
+     "CAST-shakuntala",
+     "CAST-bharata_boy"
+    ],
+    "megascans": [
+     "MS-6b7559aa"
+    ],
+    "mixamo": [
+     "MX-Talking_fbx_Talking"
+    ],
+    "freesound": [
+     "FS-675169"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "9279-9280",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "court_hall",
+    "at": "doors"
+   }
+  },
+  {
+   "id": "V30",
+   "scene": "15",
+   "dur": 14,
+   "chars": [
+    "@dushmanta"
+   ],
+   "beat": "climax",
+   "shot_type": "sacred",
+   "panel": "voice_from_the_sky",
+   "camera": "Locked symmetrical wide, 35mm, then slow crane up to the roof beams",
+   "lens_mm": 35,
+   "camera_move": "slow crane up",
+   "action": "As soon as she has left, a voice from the sky, from no visible shape, speaks to @dushmanta among his priests and ministers: the son is his, Shakuntala has spoken the truth; cherish him, and let him be called Bharata.",
+   "frame": "Locked symmetrical frame of the hall: @dushmanta on the throne at centre, priests and ministers in rows on both sides, all faces lifting. Gold light pours down through the gaps in the roof beams with no figure in it; dust hangs in the shafts. Shakuntala is not in frame (she has left).",
+   "motion": [
+    "0-3s: the voice begins; every lamp flame bends upward.",
+    "3-10s: slow crane up into the gold light between the beams as the voice speaks.",
+    "10-14s: crane back down on the name Bharata; the king rises from the throne."
+   ],
+   "sound": "The sky voice, deep and clear, neither male nor female, all other sound gone; a soft bell after.",
+   "dialogue": [
+    {
+     "who": "voice_from_sky",
+     "line": "The mother is but the sheath of flesh; the son sprung from the father is the father himself. Cherish thy son, O Dushmanta, and insult not Sakuntala. Sakuntala hath spoken the truth. This thy son shall be known by the name of Bharata.",
+     "lang": "sa+hi",
+     "lines": "9283-9294"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "assets": {
+    "built": [
+     "HST-throne_hall",
+     "HST-lamp_pillar",
+     "FX-sacred_ring",
+     "FX-flash"
+    ],
+    "planned": [
+     "PLAN-025"
+    ],
+    "freesound": [
+     "FS-436421",
+     "FS-441836"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "9280-9294",
+    "verdict": "canon",
+    "note": "Sacred shot, so 3D (decision A), locked symmetrical frame per bible. The voice has no visible form (9281)."
+   },
+   "blockout": {
+    "set": "court_hall",
+    "at": "throne"
+   }
+  },
+  {
+   "id": "V31",
+   "scene": "15",
+   "dur": 7,
+   "chars": [
+    "@dushmanta"
+   ],
+   "beat": "reveal",
+   "shot_type": "medium",
+   "panel": "i_knew_him",
+   "camera": "Medium, 50mm, locked",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "Overjoyed, @dushmanta tells his priests and ministers that he knew the boy was his, but had he accepted him on Shakuntala's word alone, the people would have doubted the son's purity.",
+   "frame": "Medium: @dushmanta standing before the throne, face finally open, turning to the priests at frame left; the gold shafts still fading behind him.",
+   "motion": [
+    "0-7s: he speaks to the priests, relieved, one hand open."
+   ],
+   "sound": "His voice warm now; a murmur of assent.",
+   "dialogue": [
+    {
+     "who": "@dushmanta",
+     "line": "I myself know this one to be my son. Had I taken him on Sakuntala's words alone, my people would have been suspicious.",
+     "lang": "hi",
+     "lines": "9297-9300"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "assets": {
+    "built": [
+     "HST-throne_hall",
+     "CAST-dushmanta",
+     "CAST-shakuntala",
+     "CAST-bharata_boy"
+    ],
+    "mixamo": [
+     "MX-Gestures_Pack_Basic_zip_relieved_sigh"
+    ],
+    "freesound": [
+     "FS-678542"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "9294-9300",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "court_hall",
+    "at": "throne"
+   }
+  },
+  {
+   "id": "V32",
+   "scene": "15",
+   "dur": 5,
+   "chars": [
+    "@dushmanta",
+    "@bharata_boy"
+   ],
+   "beat": "resolution",
+   "shot_type": "two_shot",
+   "panel": "father_and_son",
+   "camera": "Two-shot, 50mm, locked",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "@dushmanta takes his son with joy, smells his head and hugs him; the Brahmanas bless him and the bards applaud.",
+   "frame": "Two-shot: @dushmanta kneeling to the boy's height and drawing him in, cheek to the boy's hair; @bharata_boy standing straight, permitting it. Court soft behind.",
+   "motion": [
+    "0-5s: the king kneels, smells the boy's head and holds him; the boy looks past his shoulder at his mother."
+   ],
+   "sound": "Blessings murmured, bards' voices rising, the boy's steady breath.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "assets": {
+    "built": [
+     "HST-throne_hall",
+     "CAST-dushmanta",
+     "CAST-shakuntala",
+     "CAST-bharata_boy"
+    ],
+    "mixamo": [
+     "MX-Gestures_Pack_Basic_zip_relieved_sigh"
+    ],
+    "freesound": [
+     "FS-678542"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "9304-9311",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "court_hall",
+    "at": "doors"
+   }
+  },
+  {
+   "id": "V33",
+   "scene": "15",
+   "dur": 7,
+   "chars": [
+    "@dushmanta",
+    "@shakuntala"
+   ],
+   "beat": "resolution",
+   "shot_type": "two_shot",
+   "panel": "i_was_thinking_of_thy_purity",
+   "camera": "Two-shot, 50mm, locked",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "@dushmanta receives Shakuntala with affection: their union was private, so he was thinking how best to establish her purity.",
+   "frame": "Two-shot by the doors: @shakuntala LEFT facing right, @dushmanta RIGHT facing left, the boy between them. No embrace: a long look, and she lowers her joined palms.",
+   "motion": [
+    "0-7s: he speaks; she listens without moving, then lets out one breath."
+   ],
+   "sound": "His voice; her one exhale; distant bards.",
+   "dialogue": [
+    {
+     "who": "@dushmanta",
+     "line": "My union with thee took place privately. Therefore I was thinking of how best to establish thy purity.",
+     "lang": "hi",
+     "lines": "9313-9314"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "assets": {
+    "built": [
+     "HST-throne_hall",
+     "CAST-dushmanta",
+     "CAST-shakuntala",
+     "CAST-bharata_boy"
+    ],
+    "mixamo": [
+     "MX-Gestures_Pack_Basic_zip_relieved_sigh"
+    ],
+    "freesound": [
+     "FS-678542"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "9311-9319",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "court_hall",
+    "at": "doors"
+   }
+  },
+  {
+   "id": "V34",
+   "scene": "15",
+   "dur": 6,
+   "chars": [
+    "@bharata_boy",
+    "@dushmanta"
+   ],
+   "beat": "resolution",
+   "shot_type": "sacred",
+   "panel": "bharata_installed",
+   "camera": "Locked symmetrical wide, 35mm",
+   "lens_mm": 35,
+   "camera_move": "locked",
+   "action": "@dushmanta gives his son the name Bharata and formally installs him as heir-apparent.",
+   "frame": "Locked symmetrical frame: @bharata_boy at centre on the throne dais, small and unafraid; @dushmanta standing behind him, one hand on his shoulder; rows of priests on both sides raising their palms; lamp pillars framing.",
+   "motion": [
+    "0-6s: locked; a conch sounds; palms rise; the boy does not move."
+   ],
+   "sound": "Conch, Vedic chant, then quiet.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "assets": {
+    "built": [
+     "HST-throne_hall",
+     "HST-lamp_pillar",
+     "CAST-bharata_boy",
+     "CAST-dushmanta"
+    ],
+    "sketchfab": [
+     "SK-7c37befafb"
+    ],
+    "planned": [
+     "PLAN-025"
+    ],
+    "freesound": [
+     "FS-678542",
+     "FS-436421"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "9321-9323",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "court_hall",
+    "at": "throne"
+   }
+  },
+  {
+   "id": "V35",
+   "scene": "15",
+   "dur": 9,
+   "chars": [
+    "@vyasa",
+    "@ganesha"
+   ],
+   "beat": "resolution",
+   "shot_type": "wide",
+   "panel": "the_line_of_bharata",
+   "camera": "Match cut to the hermitage; wide, 30mm, slow pull-back to the lamp",
+   "lens_mm": 30,
+   "camera_move": "slow pull-back",
+   "action": "Over the boy's face, @vyasa's voice: from this Bharata the race takes its name. Match cut back to the hermitage: Vyasa dictating, Ganesha writing, the lamp burning. Pull back; black.",
+   "frame": "Vyasa's hermitage from sc01 at night: @vyasa on his mat (LEFT), @ganesha writing on palm leaf at his board (RIGHT), the open diya between them; the camera pulls back until only the lamp's glow remains in the doorway of dark trees.",
+   "motion": [
+    "0-3s: match cut from the boy's face to Ganesha's stylus moving.",
+    "3-8s: slow pull-back out of the hermitage as Vyasa speaks.",
+    "8-9s: the lamp holds one beat; cut to black."
+   ],
+   "sound": "Vyasa's VO; stylus on palm leaf; fire; crickets; silence.",
+   "dialogue": [
+    {
+     "who": "@vyasa",
+     "line": "It is from that Bharata that the great race is named. This is the line that ends with the Kurus.",
+     "lang": "hi",
+     "lines": "9333-9337"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Hermitage",
+   "assets": {
+    "built": [
+     "SET-hermitage",
+     "CAST-vyasa",
+     "CAST-ganesha"
+    ],
+    "sketchfab": [
+     "SK-2edfab057e"
+    ],
+    "polyhaven": [
+     "PO-vintage_oil_lamp"
+    ],
+    "freesound": [
+     "FS-450573",
+     "FS-734665"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "9323-9337",
+    "verdict": "dramatised",
+    "note": "Ganguli's narrator here is Vaisampayana; we keep Vyasa's dictation frame from sc01. The second sentence is ours (dramatised)."
+   },
+   "blockout": {
+    "set": "vyasa_hermitage",
+    "at": "scribe"
    }
   }
  ]

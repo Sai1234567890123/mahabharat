@@ -1,0 +1,4197 @@
+{
+ "episode": "s1e04_born_of_gods",
+ "season": 1,
+ "ep": 4,
+ "title": "Born of Gods",
+ "runtime_s": 1200,
+ "aspect": "16:9 with 9:16 safe centre band",
+ "source": "Ganguli, Adi Parva (mahabharat-research/source/B01-adi.txt) lines 13282-14784, with B01 14856-14859; Karna's birth and the river from Vana Parva (mahabharat-research/source/B03-vana.txt) lines 32290-32405, cited as 'B03 n-n'",
+ "location": "Late Vedic north India, about 1000 BCE: sandstone and timber houses, thatched hermitages, rivers and Himalayan slopes. Cotton, bark cloth and gold, no stone temples, no paper, no stirrups.",
+ "route_status": "proposed 2026-12-11 by Claude; sai approves (Decision A: AI only for establishing_wide, crowd, sky, water)",
+ "scenes": [
+  {
+   "id": "sc01",
+   "title": "Durvasa's Boon",
+   "dur_s": 75,
+   "lines": "13314-13332",
+   "verdict": "canon",
+   "matched_ue5_world": "/Game/Unbuilt/L_Mathura",
+   "world_code": "MTH",
+   "location": "King Kuntibhoja's house: open courtyard of sandstone pillars and carved screens around a guest pavilion, river terraces below, early morning",
+   "screen_direction": "Pritha LEFT facing right (serving); Durvasa RIGHT facing left, seated"
+  },
+  {
+   "id": "sc02",
+   "title": "The Sun Answers",
+   "dur_s": 85,
+   "lines": "13331-13358; B03 32290-32298",
+   "verdict": "canon + dramatised",
+   "matched_ue5_world": "/Game/Unbuilt/L_Mathura",
+   "world_code": "MTH",
+   "location": "Flat roof terrace of Kuntibhoja's house at sunrise, facing east over the river plain",
+   "screen_direction": "Kunti LEFT facing right (east); Surya RIGHT, the rising sun behind him. Never cross the line."
+  },
+  {
+   "id": "sc03",
+   "title": "Born in Armour",
+   "dur_s": 70,
+   "lines": "13358-13367; B03 32304-32321",
+   "verdict": "canon",
+   "matched_ue5_world": "/Game/Unbuilt/L_Mathura",
+   "world_code": "MTH",
+   "location": "The maidens' apartments of Kuntibhoja's house at night: lamp light, carved screens, a single bed, the nurse's mat",
+   "screen_direction": "Kunti LEFT (bed); the nurse RIGHT (door). No confrontation."
+  },
+  {
+   "id": "sc04",
+   "title": "The River Aswa",
+   "dur_s": 90,
+   "lines": "13367-13368; B03 32322-32371",
+   "verdict": "canon",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "world_code": "GNG",
+   "location": "Bank of the river Aswa at dead of night under a half moon, reeds and black water; then the rivers Charmanwati, Yamuna and Ganga by day",
+   "screen_direction": "Kunti LEFT on the bank facing right; the river flows left to right throughout (the basket always drifts screen right)"
+  },
+  {
+   "id": "sc05",
+   "title": "The Charioteer's Son",
+   "dur_s": 65,
+   "lines": "13368-13372; B03 32380-32405",
+   "verdict": "canon",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "world_code": "GNG",
+   "location": "The Ganga at Champa in the morning: a bathing ghat of plain stone steps, reeds, a village above",
+   "screen_direction": "Radha LEFT on the steps facing right toward the river; Adhiratha RIGHT"
+  },
+  {
+   "id": "sc06",
+   "title": "The Blindfold",
+   "dur_s": 80,
+   "lines": "13282-13302",
+   "verdict": "canon",
+   "matched_ue5_world": "/Game/Unbuilt/L_HillKingdoms",
+   "world_code": "HIL",
+   "location": "Gandhara: King Suvala's hall in a dry, windy highland city of pale stone; then the Kuru palace at Hastinapura for the wedding",
+   "screen_direction": "Bhishma's envoys LEFT facing right; King Suvala RIGHT facing left, Gandhari behind him"
+  },
+  {
+   "id": "sc07",
+   "title": "Two Brides for Pandu",
+   "dur_s": 75,
+   "lines": "13404-13425; 13434-13484; 13553-13569",
+   "verdict": "dramatised",
+   "matched_ue5_world": "/Game/Unbuilt/L_Mathura",
+   "world_code": "MTH",
+   "location": "Kuntibhoja's swayamvara amphitheatre; then Madra; then the sal forests on the southern slope of the Himavat",
+   "screen_direction": "Kunti LEFT walking right toward Pandu RIGHT; in Madra, Bhishma LEFT, Shalya RIGHT"
+  },
+  {
+   "id": "sc08",
+   "title": "The Deer in the Glade",
+   "dur_s": 90,
+   "lines": "13833-13920",
+   "verdict": "changed",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "world_code": "HIM",
+   "location": "A grassy glade in the Himavat woods at golden hour, pines and rock outcrops, a herd at the far edge",
+   "screen_direction": "Pandu LEFT facing right with the bow; the deer pair RIGHT. Never cross the line."
+  },
+  {
+   "id": "sc09",
+   "title": "The King Gives Away His Crown",
+   "dur_s": 75,
+   "lines": "13932-14051",
+   "verdict": "canon",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "world_code": "HIM",
+   "location": "A forest clearing on the Himavat slope by a camp fire; then the high passes to Shatashringa, the mountain of a hundred peaks",
+   "screen_direction": "Pandu LEFT facing right; Kunti and Madri RIGHT facing left"
+  },
+  {
+   "id": "sc10",
+   "title": "The Mantra Spoken Again",
+   "dur_s": 80,
+   "lines": "14279-14430",
+   "verdict": "canon",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "world_code": "HIM",
+   "location": "The hermitage on Shatashringa: thatched huts, a fire altar, rishis' huts on the slopes, high clear light",
+   "screen_direction": "Pandu LEFT facing right; Kunti RIGHT facing left; Dharma appears at centre in a locked frame"
+  },
+  {
+   "id": "sc11",
+   "title": "The Mass of Flesh",
+   "dur_s": 95,
+   "lines": "13618-13653; 13732-13758",
+   "verdict": "dramatised",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "world_code": "HST",
+   "location": "Gandhari's inner apartments in the Hastinapura palace, then a concealed lamplit store room below",
+   "screen_direction": "Vyasa LEFT facing right; Gandhari RIGHT facing left"
+  },
+  {
+   "id": "sc12",
+   "title": "Two Births in One Day",
+   "dur_s": 85,
+   "lines": "14434-14458; 13657-13690",
+   "verdict": "canon",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "world_code": "HIM",
+   "location": "Shatashringa: a rock shelf on the mountain breast; cross-cut to the Hastinapura palace and its sky at dusk",
+   "screen_direction": "On the mountain: Kunti LEFT, the tiger RIGHT. In Hastinapura: Dhritarashtra LEFT on the throne facing right; Vidura RIGHT facing left"
+  },
+  {
+   "id": "sc13",
+   "title": "Indra's Son",
+   "dur_s": 85,
+   "lines": "14462-14579",
+   "verdict": "canon",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "world_code": "HIM",
+   "location": "Shatashringa: a bare rock shelf above the hermitage, then the hermitage under a sky full of unseen celestials",
+   "screen_direction": "Pandu LEFT facing right; Indra RIGHT, above, in light"
+  },
+  {
+   "id": "sc14",
+   "title": "Madri's Twins",
+   "dur_s": 70,
+   "lines": "14603-14695",
+   "verdict": "canon",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "world_code": "HIM",
+   "location": "The Shatashringa hermitage: a quiet corner behind the huts, then the open slope with the rishis",
+   "screen_direction": "Madri LEFT facing right; Pandu RIGHT. Later: Kunti RIGHT handing the mantra to Madri LEFT"
+  },
+  {
+   "id": "sc15",
+   "title": "Spring",
+   "dur_s": 80,
+   "lines": "14707-14784; 14856-14859",
+   "verdict": "changed",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "world_code": "HIM",
+   "location": "A spring grove on the mountain slope: palasa, ashoka, mango and champaka in flower, lotus pools, bees and kokilas; then dusk",
+   "screen_direction": "Pandu LEFT facing right; Madri RIGHT. In the grief beat: Madri LEFT kneeling, Kunti RIGHT running in"
+  }
+ ],
+ "shots": [
+  {
+   "id": "E04-01-01",
+   "scene": "sc01",
+   "dur": 14,
+   "chars": [
+    "@kunti"
+   ],
+   "beat": "hook",
+   "shot_type": "establishing_wide",
+   "panel": "kuntibhoja_house_dawn",
+   "camera": "Extreme wide, 24mm, slow push-in over the river terraces",
+   "lens_mm": 24,
+   "camera_move": "slow push-in",
+   "action": "Dawn over Kuntibhoja's house; a girl crosses the courtyard carrying a water vessel toward the guest pavilion.",
+   "frame": "Painted dawn sky of cream and peach over a sandstone house on river terraces; tiny figure of @kunti (girl variant, Pritha) crossing an open courtyard, smoke from a guest fire rising straight.",
+   "motion": [
+    "0-8s: slow push-in over the terraces, mist lifting off the river.",
+    "8-14s: Pritha crosses the courtyard toward the pavilion, guest fire smoke rising."
+   ],
+   "sound": "River at dawn, early birds, a distant temple-style bell held low.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Establishing wide of house and river only: Wan 2.2 driven from our UE layout render (depth + first frame). Pritha is a tiny 3D figure composited on top; no face on the AI plate.",
+   "matched_ue5_world": "/Game/Unbuilt/L_Mathura",
+   "assets": {
+    "megascans": [
+     "MS-ef9d1118",
+     "MS-1817b29a"
+    ],
+    "ambientcg": [
+     "AM-Travertine009"
+    ],
+    "india_pack": [
+     "sandstone_pillar",
+     "deepam",
+     "carved_screen"
+    ],
+    "freesound": [
+     "FS-614404",
+     "FS-251655"
+    ],
+    "polyhaven": [
+     "PO-kiara_1_dawn"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "13314-13321",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E04-01-02",
+   "scene": "sc01",
+   "dur": 18,
+   "chars": [
+    "@kunti",
+    "@durvasa"
+   ],
+   "beat": "setup",
+   "shot_type": "medium",
+   "panel": "pritha_serves_durvasa",
+   "camera": "Medium two-figure, 50mm, locked off",
+   "lens_mm": 50,
+   "camera_move": "locked off",
+   "action": "Pritha washes the feet of the fierce sage Durvasa and offers him a seat and food, eyes lowered, never hurried.",
+   "frame": "@durvasa seated on a grass mat at frame right, ash-grey matted locks, bark cloth, staff across his knees, a hard stare; @kunti (girl variant) kneels at frame left with a brass water vessel, offering water.",
+   "motion": [
+    "0-6s: Pritha pours water over the sage's feet; he watches her, unmoving.",
+    "6-12s: she sets a leaf plate of fruit before him and bows.",
+    "12-18s: his stare stays hard; she waits without flinching."
+   ],
+   "sound": "Water poured into a basin, cloth rustle, fire crackle off screen.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "3d",
+   "route_note": "Hero, dialogue, sacred or emotional shot: 3D rig in Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Mathura",
+   "assets": {
+    "megascans": [
+     "MS-ef9d1118",
+     "MS-1817b29a"
+    ],
+    "ambientcg": [
+     "AM-Travertine009"
+    ],
+    "india_pack": [
+     "sandstone_pillar",
+     "deepam",
+     "carved_screen",
+     "matka"
+    ],
+    "mixamo": [
+     "MX-Pro_Magic_Pack_zip_Crouch_Idle",
+     "MX-Sitting_Idle_fbx_Sitting_Idle"
+    ],
+    "freesound": [
+     "FS-826884",
+     "FS-779877"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "13319-13324",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E04-01-03",
+   "scene": "sc01",
+   "dur": 15,
+   "chars": [
+    "@durvasa"
+   ],
+   "beat": "twist",
+   "shot_type": "hero_closeup",
+   "panel": "durvasa_foresees",
+   "camera": "Close-up, 85mm, very slow push-in",
+   "lens_mm": 85,
+   "camera_move": "very slow push-in",
+   "action": "Durvasa's stern face softens; in his eyes, for a moment, the future he foresees: a deer in a forest glade, and a king's bow.",
+   "frame": "Tight close-up of @durvasa, firelight from below, cool blue fill from behind, deep lines on his brow, eyes half-closed in vision.",
+   "motion": [
+    "0-6s: his jaw unclenches; the hard look softens.",
+    "6-11s: a faint painted reflection in his eyes: a deer at a forest edge, a drawn bow (2D overlay).",
+    "11-15s: the reflection fades; he opens his eyes fully on Pritha."
+   ],
+   "sound": "Low drone enters; one soft breath.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero, dialogue, sacred or emotional shot: 3D rig in Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Mathura",
+   "assets": {
+    "megascans": [
+     "MS-ef9d1118",
+     "MS-1817b29a"
+    ],
+    "ambientcg": [
+     "AM-Travertine009"
+    ],
+    "india_pack": [
+     "sandstone_pillar",
+     "deepam",
+     "carved_screen"
+    ],
+    "freesound": [
+     "FS-473854"
+    ],
+    "built": [
+     "FX-sacred_ring"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "13324-13327",
+    "verdict": "dramatised"
+   }
+  },
+  {
+   "id": "E04-01-04",
+   "scene": "sc01",
+   "dur": 18,
+   "chars": [
+    "@durvasa",
+    "@kunti"
+   ],
+   "beat": "accident",
+   "shot_type": "sacred",
+   "panel": "the_mantra_given",
+   "camera": "Locked symmetrical medium, 35mm, zero camera movement",
+   "lens_mm": 35,
+   "camera_move": "locked",
+   "action": "Durvasa gives Pritha the mantra: he speaks it once, low, and a thin gold thread of light passes from his words to her.",
+   "frame": "Strictly symmetrical sacred frame: @durvasa seated at centre-right, @kunti kneeling at centre-left with joined palms, the guest fire exactly between them, a calm gold glow.",
+   "motion": [
+    "0-6s: Durvasa raises one hand; the fire flattens and steadies.",
+    "6-13s: he speaks; a thin 2D gold thread drifts from his lips to her joined palms.",
+    "13-18s: the thread sinks into her hands and is gone; he lowers his hand."
+   ],
+   "sound": "Fire hush, a single sustained tone; the sage's voice dry and low.",
+   "dialogue": [
+    {
+     "who": "@durvasa",
+     "line": "Those celestials thou shalt summon by this mantra shall certainly approach thee and give thee children.",
+     "lang": "hi",
+     "lines": "13329-13330"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "route_note": "Hero, dialogue, sacred or emotional shot: 3D rig in Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Mathura",
+   "assets": {
+    "megascans": [
+     "MS-ef9d1118",
+     "MS-1817b29a"
+    ],
+    "ambientcg": [
+     "AM-Travertine009"
+    ],
+    "india_pack": [
+     "sandstone_pillar",
+     "deepam",
+     "carved_screen",
+     "havan_kund"
+    ],
+    "built": [
+     "FX-sacred_ring"
+    ],
+    "freesound": [
+     "FS-553453",
+     "FS-779877"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "13327-13330",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E04-01-05",
+   "scene": "sc01",
+   "dur": 10,
+   "chars": [
+    "@kunti"
+   ],
+   "beat": "transition",
+   "shot_type": "hero_closeup",
+   "panel": "pritha_curious",
+   "camera": "Medium close-up, 85mm, locked off",
+   "lens_mm": 85,
+   "camera_move": "locked off",
+   "action": "Alone that night, Pritha turns the words over in her mind, curious.",
+   "frame": "@kunti (girl variant) at a window screen at night, a clay lamp beside her, moonlight through carved lattice on her face, lips silently shaping the mantra.",
+   "motion": [
+    "0-5s: she looks toward the east, where the sky is still dark.",
+    "5-10s: a small, curious smile; she decides."
+   ],
+   "sound": "Night crickets, lamp flicker.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "3d",
+   "route_note": "Hero, dialogue, sacred or emotional shot: 3D rig in Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Mathura",
+   "assets": {
+    "megascans": [
+     "MS-ef9d1118",
+     "MS-1817b29a"
+    ],
+    "ambientcg": [
+     "AM-Travertine009"
+    ],
+    "india_pack": [
+     "sandstone_pillar",
+     "deepam",
+     "carved_screen"
+    ],
+    "freesound": [
+     "FS-594558",
+     "FS-680476"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "13330-13332",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E04-02-01",
+   "scene": "sc02",
+   "dur": 12,
+   "chars": [
+    "@kunti"
+   ],
+   "beat": "hook",
+   "shot_type": "sky",
+   "panel": "sunrise_over_roof",
+   "camera": "Wide, 24mm, slow tilt down from sky to roof",
+   "lens_mm": 24,
+   "camera_move": "tilt down",
+   "action": "The sun breaks the horizon; on the roof a girl stands alone facing it.",
+   "frame": "Painted sunrise sky, gold disc on the horizon over the river plain; small 3D figure of @kunti on the roof terrace at lower left, facing right.",
+   "motion": [
+    "0-7s: tilt down from layered cream and gold cloud to the roofline.",
+    "7-12s: hold as the disc clears the horizon."
+   ],
+   "sound": "Dawn birds swell; wind across the roof.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Sky plate only, driven from our painted key frame; Kunti on the roof is 3D and composited on top.",
+   "matched_ue5_world": "/Game/Unbuilt/L_Mathura",
+   "assets": {
+    "megascans": [
+     "MS-ef9d1118",
+     "MS-1817b29a"
+    ],
+    "ambientcg": [
+     "AM-Travertine009"
+    ],
+    "india_pack": [
+     "sandstone_pillar",
+     "deepam",
+     "carved_screen"
+    ],
+    "polyhaven": [
+     "PO-spruit_sunrise"
+    ],
+    "freesound": [
+     "FS-429048",
+     "FS-711106"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "13331-13333",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E04-02-02",
+   "scene": "sc02",
+   "dur": 15,
+   "chars": [
+    "@kunti"
+   ],
+   "beat": "setup",
+   "shot_type": "medium",
+   "panel": "kunti_speaks_mantra",
+   "camera": "Medium, 50mm, slow arc left to right",
+   "lens_mm": 50,
+   "camera_move": "slow arc",
+   "action": "Pritha joins her palms to the sun and speaks the mantra, testing it.",
+   "frame": "@kunti (girl variant) in a simple saffron-edged cotton sari on the roof, joined palms, face lit gold, hair stirring in the morning wind.",
+   "motion": [
+    "0-8s: slow arc; she closes her eyes and her lips move.",
+    "8-15s: the wind stops; her sari falls still; she opens her eyes."
+   ],
+   "sound": "Wind drops to silence; a held breath.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "3d",
+   "route_note": "Hero, dialogue, sacred or emotional shot: 3D rig in Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Mathura",
+   "assets": {
+    "megascans": [
+     "MS-ef9d1118",
+     "MS-1817b29a"
+    ],
+    "ambientcg": [
+     "AM-Travertine009"
+    ],
+    "india_pack": [
+     "sandstone_pillar",
+     "deepam",
+     "carved_screen"
+    ],
+    "mixamo": [
+     "MX-Pro_Magic_Pack_zip_standing_idle"
+    ],
+    "freesound": [
+     "FS-711106"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "13331-13333",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E04-02-03",
+   "scene": "sc02",
+   "dur": 20,
+   "chars": [
+    "@surya",
+    "@kunti"
+   ],
+   "beat": "accident",
+   "shot_type": "sacred",
+   "panel": "surya_appears",
+   "camera": "Locked symmetrical wide, 35mm, zero camera movement",
+   "lens_mm": 35,
+   "camera_move": "locked",
+   "action": "Surya steps out of the sun's disc and stands on the roof before her, armoured and earringed in light.",
+   "frame": "Strictly symmetrical sacred frame: the sun's disc at centre; @surya standing within it, golden armour and earrings, the light behind him; @kunti small at frame left, stepping back.",
+   "motion": [
+    "0-6s: the disc brightens; a figure forms inside it.",
+    "6-14s: Surya steps forward onto the roof; light spills across the stone.",
+    "14-20s: he stops at a respectful distance and speaks."
+   ],
+   "sound": "A pure rising chord; heat shimmer hiss; no drums.",
+   "dialogue": [
+    {
+     "who": "@surya",
+     "line": "Here I am, O black-eyed girl! Tell me what I am to do for thee.",
+     "lang": "hi",
+     "lines": "13336-13337"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "route_note": "Hero, dialogue, sacred or emotional shot: 3D rig in Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Mathura",
+   "assets": {
+    "megascans": [
+     "MS-ef9d1118",
+     "MS-1817b29a"
+    ],
+    "ambientcg": [
+     "AM-Travertine009"
+    ],
+    "india_pack": [
+     "sandstone_pillar",
+     "deepam",
+     "carved_screen"
+    ],
+    "built": [
+     "FX-sun_fire",
+     "FX-sacred_ring"
+    ],
+    "freesound": [
+     "FS-819733"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "13332-13337",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E04-02-04",
+   "scene": "sc02",
+   "dur": 20,
+   "chars": [
+    "@kunti",
+    "@surya"
+   ],
+   "beat": "reaction",
+   "shot_type": "two_shot",
+   "panel": "kunti_begs_pardon",
+   "camera": "Two-shot, 50mm, locked, Kunti left, Surya right",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "Kunti kneels and begs pardon; Surya answers that his coming cannot be in vain.",
+   "frame": "@kunti kneeling at frame left, palms joined, afraid; @surya standing at frame right, his light softened to a warm glow, one hand open.",
+   "motion": [
+    "0-10s: Kunti bows her head and speaks.",
+    "10-20s: Surya answers, calm and immovable; the light behind him pulses once."
+   ],
+   "sound": "Room tone of the roof; faint fire hum from the sun.",
+   "dialogue": [
+    {
+     "who": "@kunti",
+     "line": "I have summoned thee only to test its efficacy. For this offence I bow to thee.",
+     "lang": "hi",
+     "lines": "13342-13343"
+    },
+    {
+     "who": "@surya",
+     "line": "My approach cannot be futile; it must bear fruit.",
+     "lang": "hi",
+     "lines": "13346-13347"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero, dialogue, sacred or emotional shot: 3D rig in Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Mathura",
+   "assets": {
+    "megascans": [
+     "MS-ef9d1118",
+     "MS-1817b29a"
+    ],
+    "ambientcg": [
+     "AM-Travertine009"
+    ],
+    "india_pack": [
+     "sandstone_pillar",
+     "deepam",
+     "carved_screen"
+    ],
+    "mixamo": [
+     "MX-Pro_Magic_Pack_zip_Crouch_Idle"
+    ],
+    "built": [
+     "FX-sun_fire"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "13341-13348",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E04-02-05",
+   "scene": "sc02",
+   "dur": 18,
+   "chars": [
+    "@kunti",
+    "@surya"
+   ],
+   "beat": "twist",
+   "shot_type": "hero_closeup",
+   "panel": "light_enters",
+   "camera": "Close-up, 85mm, slow push-in",
+   "lens_mm": 85,
+   "camera_move": "slow push-in",
+   "action": "Surya's light folds into one point and enters her by yoga power; she sways like a creeper and he is gone. No touch, nothing else shown.",
+   "frame": "Close-up of @kunti, eyes closing, a single warm point of light settling at her brow; @surya only as a soft defocused glow behind her.",
+   "motion": [
+    "0-7s: the glow behind her gathers into one bright point.",
+    "7-12s: the point drifts in and rests at her brow; her eyes close.",
+    "12-18s: she sinks out of frame like a broken creeper; the roof is empty and ordinary in morning light."
+   ],
+   "sound": "The chord resolves and cuts to plain morning birds.",
+   "dialogue": [],
+   "grade": "S",
+   "route": "3d",
+   "route_note": "Hero, dialogue, sacred or emotional shot: 3D rig in Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Mathura",
+   "assets": {
+    "megascans": [
+     "MS-ef9d1118",
+     "MS-1817b29a"
+    ],
+    "ambientcg": [
+     "AM-Travertine009"
+    ],
+    "india_pack": [
+     "sandstone_pillar",
+     "deepam",
+     "carved_screen"
+    ],
+    "built": [
+     "FX-sun_fire",
+     "FX-flash"
+    ],
+    "freesound": [
+     "FS-614404"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "13352-13358; B03 32290-32298",
+    "verdict": "dramatised"
+   }
+  },
+  {
+   "id": "E04-03-01",
+   "scene": "sc03",
+   "dur": 14,
+   "chars": [
+    "@kunti",
+    "@kunti_nurse"
+   ],
+   "beat": "setup",
+   "shot_type": "medium",
+   "panel": "hidden_months",
+   "camera": "Medium wide, 35mm, slow dolly right",
+   "lens_mm": 35,
+   "camera_move": "slow dolly",
+   "action": "Months pass in the maidens' apartments; Kunti hides her condition, and only her old nurse knows.",
+   "frame": "@kunti seated on the bed behind a carved screen, a shawl drawn close; @kunti_nurse at the door keeping watch, lamp light, night outside.",
+   "motion": [
+    "0-7s: dolly along the screen; three lamp dissolves mark the months.",
+    "7-14s: the nurse closes the door and turns back to her."
+   ],
+   "sound": "Night crickets; a door bar sliding home.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "3d",
+   "route_note": "Hero, dialogue, sacred or emotional shot: 3D rig in Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Mathura",
+   "assets": {
+    "megascans": [
+     "MS-ef9d1118",
+     "MS-1817b29a"
+    ],
+    "ambientcg": [
+     "AM-Travertine009"
+    ],
+    "india_pack": [
+     "sandstone_pillar",
+     "deepam",
+     "carved_screen"
+    ],
+    "freesound": [
+     "FS-594558",
+     "FS-680476"
+    ],
+    "mixamo": [
+     "MX-Sitting_Idle_fbx_Sitting_Idle"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "B03 32304-32311",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E04-03-02",
+   "scene": "sc03",
+   "dur": 18,
+   "chars": [
+    "@kunti",
+    "@karna"
+   ],
+   "beat": "reveal",
+   "shot_type": "sacred",
+   "panel": "born_in_armour",
+   "camera": "Locked symmetrical medium close, 50mm",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "Kunti holds her newborn son: he shines, born with a natural golden armour and earrings, like a child of the gods. The birth itself is not shown.",
+   "frame": "Symmetrical frame: @kunti at centre holding @karna (infant variant) wrapped in white cotton; a soft golden mail on the baby's chest and two small bright earrings; his light lifts the shadows off her face.",
+   "motion": [
+    "0-6s: start on the glow alone filling the dark room.",
+    "6-12s: the glow resolves into the baby in her arms.",
+    "12-18s: her face, astonished and lit, looks down at him."
+   ],
+   "sound": "A single high bell tone, then silence and the baby's soft breathing.",
+   "dialogue": [],
+   "grade": "S",
+   "route": "3d",
+   "route_note": "Hero, dialogue, sacred or emotional shot: 3D rig in Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Mathura",
+   "assets": {
+    "megascans": [
+     "MS-ef9d1118",
+     "MS-1817b29a"
+    ],
+    "ambientcg": [
+     "AM-Travertine009"
+    ],
+    "india_pack": [
+     "sandstone_pillar",
+     "deepam",
+     "carved_screen"
+    ],
+    "built": [
+     "FX-sun_fire",
+     "CAST-karna"
+    ],
+    "freesound": [
+     "FS-671260"
+    ],
+    "mixamo": [
+     "MX-Farming_Pack_zip_holding_idle"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "13358-13363; B03 32312-32316",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E04-03-03",
+   "scene": "sc03",
+   "dur": 14,
+   "chars": [
+    "@kunti"
+   ],
+   "beat": "reaction",
+   "shot_type": "hero_closeup",
+   "panel": "fear_of_relatives",
+   "camera": "Close-up, 85mm, locked off",
+   "lens_mm": 85,
+   "camera_move": "locked off",
+   "action": "Kunti weeps: from fear of her relatives she decides she must hide the child.",
+   "frame": "Close-up of @kunti, the baby's gold glow from below, cool blue night from the window, tears unshed, then falling.",
+   "motion": [
+    "0-7s: she looks toward the door and the house beyond it.",
+    "7-14s: her face breaks; she presses her lips to the child's head."
+   ],
+   "sound": "Silence, a distant night watchman's call.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero, dialogue, sacred or emotional shot: 3D rig in Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Mathura",
+   "assets": {
+    "megascans": [
+     "MS-ef9d1118",
+     "MS-1817b29a"
+    ],
+    "ambientcg": [
+     "AM-Travertine009"
+    ],
+    "india_pack": [
+     "sandstone_pillar",
+     "deepam",
+     "carved_screen"
+    ],
+    "mixamo": [
+     "MX-Crying_fbx_Crying"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "13364-13367",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E04-03-04",
+   "scene": "sc03",
+   "dur": 24,
+   "chars": [
+    "@kunti",
+    "@kunti_nurse"
+   ],
+   "beat": "resolution",
+   "shot_type": "medium",
+   "panel": "the_wicker_box",
+   "camera": "Medium, 50mm, slow push-in",
+   "lens_mm": 50,
+   "camera_move": "slow push-in",
+   "action": "With the nurse, Kunti lays the child in a smooth wicker box spread with soft sheets and a costly pillow, its surface laid over with wax and a rich cover.",
+   "frame": "Medium frame at waist height: an open wicker box on the bed with white sheets and a red pillow, @kunti_nurse holding a lamp, @kunti lowering the baby in; hands stay mid-frame, not close.",
+   "motion": [
+    "0-8s: the nurse smooths the sheets and pillow.",
+    "8-16s: Kunti lays the shining baby in; the glow fills the box.",
+    "16-24s: the waxed cover is drawn over; the room goes dark but for the lamp."
+   ],
+   "sound": "Wicker creak, cloth on cloth, the lamp flame.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "3d",
+   "route_note": "Hero, dialogue, sacred or emotional shot: 3D rig in Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Mathura",
+   "assets": {
+    "megascans": [
+     "MS-ef9d1118",
+     "MS-1817b29a",
+     "MS-04f729f5",
+     "MS-ced46ddf"
+    ],
+    "ambientcg": [
+     "AM-Travertine009"
+    ],
+    "india_pack": [
+     "sandstone_pillar",
+     "deepam",
+     "carved_screen"
+    ],
+    "freesound": [
+     "FS-680476"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "B03 32317-32321",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E04-04-01",
+   "scene": "sc04",
+   "dur": 14,
+   "chars": [
+    "@kunti",
+    "@kunti_nurse"
+   ],
+   "beat": "setup",
+   "shot_type": "water",
+   "panel": "aswa_at_night",
+   "camera": "Extreme wide, 24mm, static",
+   "lens_mm": 24,
+   "camera_move": "static",
+   "action": "Two small figures carry the covered box down to the river Aswa at dead of night.",
+   "frame": "Painted night river under a half moon, reeds silver-edged, black water moving left to right; two tiny 3D figures with a lamp at lower left.",
+   "motion": [
+    "0-8s: moonlight ripples on the water; frogs and crickets.",
+    "8-14s: the lamp reaches the water's edge and stops."
+   ],
+   "sound": "Night river, crickets, frogs, a soft wind in reeds.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Water and night plate only: Wan 2.2 water driven from our UE layout render; Kunti, the nurse and the box are 3D on top.",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "assets": {
+    "megascans": [
+     "MS-dc21790a",
+     "MS-24ce4dc5",
+     "MS-c424145b"
+    ],
+    "built": [
+     "UE-Fab_Lotus_Swamp"
+    ],
+    "india_pack": [
+     "ghat_steps"
+    ],
+    "freesound": [
+     "FS-594558",
+     "FS-251655"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "B03 32321-32322, 32358-32361",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E04-04-02",
+   "scene": "sc04",
+   "dur": 22,
+   "chars": [
+    "@kunti",
+    "@karna"
+   ],
+   "beat": "climax",
+   "shot_type": "medium",
+   "panel": "kunti_prayer",
+   "camera": "Medium close, 50mm, very slow push-in",
+   "lens_mm": 50,
+   "camera_move": "very slow push-in",
+   "action": "Kneeling in the shallows, Kunti prays over her son before she lets him go.",
+   "frame": "@kunti kneeling at the water's edge at frame left, the open box before her, @karna (infant variant) glowing faintly inside, moon on the water behind.",
+   "motion": [
+    "0-11s: she speaks the first blessing, touching the box's rim.",
+    "11-22s: she says she will know him anywhere by his armour; her voice breaks."
+   ],
+   "sound": "River close, her voice, the first low drone.",
+   "dialogue": [
+    {
+     "who": "@kunti",
+     "line": "May Varuna protect thee in water, and Surya, thy father, protect thee everywhere.",
+     "lang": "hi",
+     "lines": "B03 32331-32335"
+    },
+    {
+     "who": "@kunti",
+     "line": "Even in foreign lands I shall be able to recognise thee by this mail of thine.",
+     "lang": "hi",
+     "lines": "B03 32340-32341"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "route_note": "Hero, dialogue, sacred or emotional shot: 3D rig in Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "assets": {
+    "megascans": [
+     "MS-dc21790a",
+     "MS-24ce4dc5",
+     "MS-c424145b",
+     "MS-04f729f5"
+    ],
+    "built": [
+     "UE-Fab_Lotus_Swamp"
+    ],
+    "india_pack": [
+     "ghat_steps"
+    ],
+    "freesound": [
+     "FS-251655",
+     "FS-473854"
+    ],
+    "mixamo": [
+     "MX-Pro_Magic_Pack_zip_Crouch_Idle"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "B03 32327-32343",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E04-04-03",
+   "scene": "sc04",
+   "dur": 16,
+   "chars": [
+    "@kunti"
+   ],
+   "beat": "accident",
+   "shot_type": "insert",
+   "panel": "basket_released",
+   "camera": "Low angle at water level, 35mm, locked",
+   "lens_mm": 35,
+   "camera_move": "locked",
+   "action": "The covered basket slides from her hands onto the current and turns slowly away.",
+   "frame": "Water-level frame: the waxed wicker box on black water at centre, Kunti's hands and knees blurred at frame left, moon path on the water.",
+   "motion": [
+    "0-6s: her hands release the box; it rocks and settles.",
+    "6-16s: the current takes it; it drifts right and out of the moon path."
+   ],
+   "sound": "A soft splash, water lapping wicker, then only the river.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero, dialogue, sacred or emotional shot: 3D rig in Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "assets": {
+    "megascans": [
+     "MS-dc21790a",
+     "MS-24ce4dc5",
+     "MS-c424145b",
+     "MS-04f729f5"
+    ],
+    "built": [
+     "UE-Fab_Lotus_Swamp"
+    ],
+    "india_pack": [
+     "ghat_steps"
+    ],
+    "freesound": [
+     "FS-623581",
+     "FS-251655"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "B03 32358-32361",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E04-04-04",
+   "scene": "sc04",
+   "dur": 14,
+   "chars": [
+    "@kunti",
+    "@kunti_nurse"
+   ],
+   "beat": "reaction",
+   "shot_type": "hero_closeup",
+   "panel": "kunti_turns_back",
+   "camera": "Close-up, 85mm, locked off",
+   "lens_mm": 85,
+   "camera_move": "locked off",
+   "action": "Weeping, Kunti turns back toward the palace, looking over her shoulder again and again, afraid her father will learn of it.",
+   "frame": "Close-up of @kunti in moonlight, tears, the nurse's hand on her shoulder at frame edge, the dark river behind.",
+   "motion": [
+    "0-7s: she rises and turns away.",
+    "7-14s: she looks back once more; the nurse draws her on."
+   ],
+   "sound": "River, a muffled sob, footsteps on wet earth.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero, dialogue, sacred or emotional shot: 3D rig in Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "assets": {
+    "megascans": [
+     "MS-dc21790a",
+     "MS-24ce4dc5",
+     "MS-c424145b"
+    ],
+    "built": [
+     "UE-Fab_Lotus_Swamp"
+    ],
+    "india_pack": [
+     "ghat_steps"
+    ],
+    "mixamo": [
+     "MX-Crying_fbx_Crying"
+    ],
+    "freesound": [
+     "FS-705738"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "B03 32361-32364",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E04-04-05",
+   "scene": "sc04",
+   "dur": 24,
+   "chars": [
+    "@karna"
+   ],
+   "beat": "transition",
+   "shot_type": "water",
+   "panel": "four_rivers",
+   "camera": "Wide aerials, 24mm, four linked drifts",
+   "lens_mm": 24,
+   "camera_move": "drifting follow",
+   "action": "The basket floats from the Aswa into the Charmanwati, on to the Yamuna, and down the Ganga, kept alive by the armour, the earrings and destiny.",
+   "frame": "Painted river plates from night to dawn to noon to evening; the small waxed basket always at the centre of frame, drifting right.",
+   "motion": [
+    "0-6s: Aswa at night.",
+    "6-12s: Charmanwati at dawn, red banks.",
+    "12-18s: Yamuna at noon, dark water.",
+    "18-24s: the wide Ganga at evening, the basket a speck of gold."
+   ],
+   "sound": "River tones change under a slow drone; birds by day.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Four water plates, driven from our painted key frames; the basket is a 3D element composited on top in each.",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "assets": {
+    "megascans": [
+     "MS-dc21790a",
+     "MS-24ce4dc5",
+     "MS-c424145b",
+     "MS-04f729f5"
+    ],
+    "built": [
+     "UE-Fab_Lotus_Swamp"
+    ],
+    "india_pack": [
+     "ghat_steps"
+    ],
+    "freesound": [
+     "FS-588179",
+     "FS-614404",
+     "FS-473854"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "B03 32364-32371",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E04-05-01",
+   "scene": "sc05",
+   "dur": 12,
+   "chars": [],
+   "beat": "setup",
+   "shot_type": "establishing_wide",
+   "panel": "champa_ghat",
+   "camera": "Extreme wide, 24mm, slow pan right",
+   "lens_mm": 24,
+   "camera_move": "slow pan",
+   "action": "Morning on the Ganga at Champa; a couple come down to the river.",
+   "frame": "Painted morning river, plain stone steps, palms and thatched roofs above; two tiny figures descending.",
+   "motion": [
+    "0-12s: slow pan right along the bank to the steps."
+   ],
+   "sound": "River, morning birds, distant cattle.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Establishing river and ghat plate from our UE layout render; the two figures are 3D on top.",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "assets": {
+    "megascans": [
+     "MS-dc21790a",
+     "MS-24ce4dc5",
+     "MS-c424145b"
+    ],
+    "built": [
+     "UE-Fab_Lotus_Swamp",
+     "HST-ghat_steps"
+    ],
+    "india_pack": [
+     "ghat_steps"
+    ],
+    "freesound": [
+     "FS-251655",
+     "FS-614404"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "B03 32380-32383",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E04-05-02",
+   "scene": "sc05",
+   "dur": 15,
+   "chars": [
+    "@radha_suta",
+    "@adhiratha"
+   ],
+   "beat": "accident",
+   "shot_type": "medium",
+   "panel": "radha_sees_box",
+   "camera": "Medium, 50mm, locked off",
+   "lens_mm": 50,
+   "camera_move": "locked off",
+   "action": "Radha, who has long prayed for a son, sees a box drifting toward the bank and has it brought in.",
+   "frame": "@radha_suta on the lowest step at frame left, pointing out to the water; @adhiratha at frame right in a charioteer's plain dhoti and turban, wading in.",
+   "motion": [
+    "0-7s: Radha stops, staring at the water.",
+    "7-15s: Adhiratha wades in and draws the box to the steps."
+   ],
+   "sound": "Water around his legs, the box knocking on stone.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "3d",
+   "route_note": "Hero, dialogue, sacred or emotional shot: 3D rig in Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "assets": {
+    "megascans": [
+     "MS-dc21790a",
+     "MS-24ce4dc5",
+     "MS-c424145b",
+     "MS-04f729f5"
+    ],
+    "built": [
+     "UE-Fab_Lotus_Swamp"
+    ],
+    "india_pack": [
+     "ghat_steps"
+    ],
+    "freesound": [
+     "FS-623581"
+    ],
+    "mixamo": [
+     "MX-Pro_Magic_Pack_zip_standing_idle"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "B03 32385-32391",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E04-05-03",
+   "scene": "sc05",
+   "dur": 20,
+   "chars": [
+    "@adhiratha",
+    "@radha_suta",
+    "@karna"
+   ],
+   "beat": "reveal",
+   "shot_type": "two_shot",
+   "panel": "boy_like_morning_sun",
+   "camera": "Two-shot, 50mm, slow push-in",
+   "lens_mm": 50,
+   "camera_move": "slow push-in",
+   "action": "Adhiratha opens the box: inside is a boy like the morning sun, with golden mail and earrings.",
+   "frame": "@adhiratha kneeling at frame right over the open box, @radha_suta leaning in at frame left, gold light from the box on both faces, @karna (infant variant) unseen in the box.",
+   "motion": [
+    "0-6s: he works the cover loose.",
+    "6-12s: light spills up over both faces; their eyes widen.",
+    "12-20s: he lifts the child to his lap and speaks."
+   ],
+   "sound": "Wax cracking, a held breath, a soft bell.",
+   "dialogue": [
+    {
+     "who": "@adhiratha",
+     "line": "Sonless as I am, it is the gods that have sent him unto me!",
+     "lang": "hi",
+     "lines": "B03 32399-32401"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero, dialogue, sacred or emotional shot: 3D rig in Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "assets": {
+    "megascans": [
+     "MS-dc21790a",
+     "MS-24ce4dc5",
+     "MS-c424145b"
+    ],
+    "built": [
+     "UE-Fab_Lotus_Swamp",
+     "FX-sun_fire"
+    ],
+    "india_pack": [
+     "ghat_steps"
+    ],
+    "freesound": [
+     "FS-671260"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "B03 32391-32401",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E04-05-04",
+   "scene": "sc05",
+   "dur": 18,
+   "chars": [
+    "@radha_suta",
+    "@karna"
+   ],
+   "beat": "resolution",
+   "shot_type": "hero_closeup",
+   "panel": "radha_takes_him",
+   "camera": "Close-up, 85mm, locked off",
+   "lens_mm": 85,
+   "camera_move": "locked off",
+   "action": "Radha takes the child as her own; they name him Vasusena, born with wealth.",
+   "frame": "Close-up of @radha_suta holding @karna (infant variant) to her cheek, the armour's gold on her skin, the river bright behind.",
+   "motion": [
+    "0-9s: she takes him and holds him close.",
+    "9-18s: she whispers his name; the child's glow settles to a calm warmth."
+   ],
+   "sound": "River, a lullaby hum under the drone, then quiet.",
+   "dialogue": [
+    {
+     "who": "@radha_suta",
+     "line": "Vasusena. Born with wealth.",
+     "lang": "hi",
+     "lines": "13370-13372"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero, dialogue, sacred or emotional shot: 3D rig in Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "assets": {
+    "megascans": [
+     "MS-dc21790a",
+     "MS-24ce4dc5",
+     "MS-c424145b"
+    ],
+    "built": [
+     "UE-Fab_Lotus_Swamp"
+    ],
+    "india_pack": [
+     "ghat_steps"
+    ],
+    "mixamo": [
+     "MX-Farming_Pack_zip_holding_idle"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "13368-13372; B03 32401-32405",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E04-06-01",
+   "scene": "sc06",
+   "dur": 12,
+   "chars": [],
+   "beat": "hook",
+   "shot_type": "establishing_wide",
+   "panel": "gandhara_city",
+   "camera": "Extreme wide, 24mm, slow push-in",
+   "lens_mm": 24,
+   "camera_move": "slow push-in",
+   "action": "A highland city of pale stone under a wide wind-swept sky: Gandhara.",
+   "frame": "Painted dry hills and a terraced stone city, banners stiff in the wind, a single road winding up from the plains.",
+   "motion": [
+    "0-12s: slow push-in up the road toward the city gate."
+   ],
+   "sound": "High wind, a hawk, distant horse bells.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Establishing wide of land and city only, driven from our UE layout render; no hero on screen.",
+   "matched_ue5_world": "/Game/Unbuilt/L_HillKingdoms",
+   "assets": {
+    "megascans": [
+     "MS-9253e224",
+     "MS-9377cc8a",
+     "MS-dc21790a"
+    ],
+    "india_pack": [
+     "sandstone_pillar",
+     "torana"
+    ],
+    "freesound": [
+     "FS-109371",
+     "FS-681489"
+    ],
+    "polyhaven": [
+     "PO-table_mountain_2_puresky"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "13282-13286",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E04-06-02",
+   "scene": "sc06",
+   "dur": 16,
+   "chars": [
+    "@suvala",
+    "@shakuni",
+    "@gandhari"
+   ],
+   "beat": "setup",
+   "shot_type": "medium",
+   "panel": "suvala_hesitates",
+   "camera": "Medium wide, 35mm, slow dolly in",
+   "lens_mm": 35,
+   "camera_move": "slow dolly",
+   "action": "Bhishma's envoys ask for Gandhari, whose worship of Siva has won her a boon of a hundred sons; Suvala hesitates at the bridegroom's blindness, then weighs the Kuru blood and fame.",
+   "frame": "@suvala on a stone seat at frame right, frowning; young @shakuni standing at his shoulder; @gandhari behind a carved screen, listening; envoys' backs at frame left.",
+   "motion": [
+    "0-8s: the envoys bow; Suvala's face darkens.",
+    "8-16s: he looks at Shakuni, then nods slowly."
+   ],
+   "sound": "Hall echo, wind at the windows, a murmured petition.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "3d",
+   "route_note": "Hero, dialogue, sacred or emotional shot: 3D rig in Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_HillKingdoms",
+   "assets": {
+    "megascans": [
+     "MS-9253e224",
+     "MS-9377cc8a",
+     "MS-dc21790a"
+    ],
+    "india_pack": [
+     "sandstone_pillar",
+     "torana"
+    ],
+    "built": [
+     "CAST-shakuni"
+    ],
+    "freesound": [
+     "FS-711106"
+    ],
+    "mixamo": [
+     "MX-Sitting_Talking_fbx_Sitting_Talking"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "13282-13289",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E04-06-03",
+   "scene": "sc06",
+   "dur": 22,
+   "chars": [
+    "@gandhari"
+   ],
+   "beat": "climax",
+   "shot_type": "hero_closeup",
+   "panel": "gandhari_binds_eyes",
+   "camera": "Medium close-up, 85mm, locked off",
+   "lens_mm": 85,
+   "camera_move": "locked off",
+   "action": "Gandhari hears that her husband is blind and that her parents have agreed; from love and respect for him she binds her own eyes.",
+   "frame": "Medium close-up of @gandhari alone by a window, a broad folded band of deep maroon-black silk already in her hands (see cast/gandhari passport), wind moving her veil, clear eyes looking out for the last time.",
+   "motion": [
+    "0-8s: she looks at the hills, the light, her own hands.",
+    "8-16s: she raises the band and ties it over her eyes, calm, not angry.",
+    "16-22s: she turns her face to the light she will not see again; wind stills."
+   ],
+   "sound": "Wind fades to silence; one low string note.",
+   "dialogue": [],
+   "grade": "S",
+   "route": "3d",
+   "route_note": "Hero, dialogue, sacred or emotional shot: 3D rig in Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_HillKingdoms",
+   "assets": {
+    "megascans": [
+     "MS-9253e224",
+     "MS-9377cc8a",
+     "MS-dc21790a"
+    ],
+    "india_pack": [
+     "sandstone_pillar",
+     "torana"
+    ],
+    "freesound": [
+     "FS-711106"
+    ],
+    "mixamo": [
+     "MX-Pro_Magic_Pack_zip_standing_idle"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "13289-13292",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E04-06-04",
+   "scene": "sc06",
+   "dur": 12,
+   "chars": [
+    "@shakuni",
+    "@gandhari"
+   ],
+   "beat": "transition",
+   "shot_type": "crowd",
+   "panel": "bridal_caravan",
+   "camera": "Extreme wide, 24mm, crane down",
+   "lens_mm": 24,
+   "camera_move": "crane down",
+   "action": "Shakuni brings his sister down from the hills to the Kurus with a great train of gifts and robes.",
+   "frame": "Painted plains at evening, a long caravan of carts, horses and attendants winding toward a white city on the horizon; the bride's covered cart at the centre.",
+   "motion": [
+    "0-12s: crane down as the caravan crosses frame right toward Hastinapura."
+   ],
+   "sound": "Cart wheels, horse bells, wind.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Crowd and land plate driven from our layout render with instanced crowd bases; Shakuni and the bride's cart stay 3D in the foreground.",
+   "matched_ue5_world": "/Game/Unbuilt/L_HillKingdoms",
+   "assets": {
+    "megascans": [
+     "MS-9253e224",
+     "MS-9377cc8a",
+     "MS-dc21790a"
+    ],
+    "india_pack": [
+     "sandstone_pillar",
+     "torana"
+    ],
+    "planned": [
+     "PLAN-025"
+    ],
+    "freesound": [
+     "FS-681489"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "13292-13294",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E04-06-05",
+   "scene": "sc06",
+   "dur": 18,
+   "chars": [
+    "@shakuni",
+    "@gandhari",
+    "@dhritarashtra",
+    "@bhishma"
+   ],
+   "beat": "resolution",
+   "shot_type": "medium",
+   "panel": "gandhari_given",
+   "camera": "Medium wide, 35mm, slow arc",
+   "lens_mm": 35,
+   "camera_move": "slow arc",
+   "action": "In the Kuru palace, under Bhishma's eye, Shakuni gives Gandhari to Dhritarashtra; the blind prince and the blindfolded bride stand side by side.",
+   "frame": "Hastinapura marriage pavilion: @bhishma at centre back, @shakuni at frame left giving the bride's hand, @gandhari blindfolded and @dhritarashtra at frame right, sacred fire between them.",
+   "motion": [
+    "0-9s: slow arc; Shakuni places her hand toward Dhritarashtra's.",
+    "9-18s: the two stand side by side, neither seeing; Bhishma bows his head."
+   ],
+   "sound": "Conch at the threshold, fire crackle, temple-style bell.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero, dialogue, sacred or emotional shot: 3D rig in Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "assets": {
+    "built": [
+     "HST-palace",
+     "HST-throne_hall",
+     "HST-lamp_pillar",
+     "CAST-bhishma",
+     "CAST-shakuni"
+    ],
+    "planned": [
+     "PLAN-036"
+    ],
+    "ambientcg": [
+     "AM-Marble021"
+    ],
+    "india_pack": [
+     "deepam",
+     "carved_screen",
+     "havan_kund",
+     "shankha"
+    ],
+    "freesound": [
+     "FS-78974",
+     "FS-779877"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "13292-13298",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E04-07-01",
+   "scene": "sc07",
+   "dur": 12,
+   "chars": [],
+   "beat": "setup",
+   "shot_type": "crowd",
+   "panel": "swayamvara_kings",
+   "camera": "Extreme wide, 24mm, slow crane up",
+   "lens_mm": 24,
+   "camera_move": "slow crane up",
+   "action": "No king asks for Pritha's hand, so Kuntibhoja calls the kings of the earth to an assembly where she will choose.",
+   "frame": "Painted open amphitheatre of tiered stone seats filled with kings and retinues under canopies, a clear sandy floor at the centre.",
+   "motion": [
+    "0-12s: crane up over the tiers as the kings settle."
+   ],
+   "sound": "Crowd murmur, conch at the gate, banners.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Crowd wide driven from our UE layout render with instanced crowd bases; Kunti and Pandu are 3D and appear only in later shots.",
+   "matched_ue5_world": "/Game/Unbuilt/L_Mathura",
+   "assets": {
+    "megascans": [
+     "MS-ef9d1118",
+     "MS-1817b29a"
+    ],
+    "ambientcg": [
+     "AM-Travertine009"
+    ],
+    "india_pack": [
+     "sandstone_pillar",
+     "deepam",
+     "carved_screen",
+     "swayamvara_pavilion"
+    ],
+    "planned": [
+     "PLAN-025"
+    ],
+    "freesound": [
+     "FS-703642",
+     "FS-78974"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "13404-13411",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E04-07-02",
+   "scene": "sc07",
+   "dur": 18,
+   "chars": [
+    "@kunti",
+    "@pandu"
+   ],
+   "beat": "climax",
+   "shot_type": "medium",
+   "panel": "garland_for_pandu",
+   "camera": "Medium, 50mm, slow dolly in",
+   "lens_mm": 50,
+   "camera_move": "slow dolly",
+   "action": "Quivering with feeling, Kunti walks to Pandu, who shines like another Indra among the kings, and places the garland about his neck.",
+   "frame": "@pandu seated at frame right, broad-chested and calm, strikingly pale ivory-fair skin as in his passport; @kunti at frame left with a marigold-and-jasmine garland already in her hands, stepping toward him.",
+   "motion": [
+    "0-8s: she crosses the sand, modest, slow.",
+    "8-14s: she lifts the garland over his head.",
+    "14-18s: he rises; the other kings rise to leave."
+   ],
+   "sound": "Murmur dies; a single drum; the crowd sighs.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero, dialogue, sacred or emotional shot: 3D rig in Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Mathura",
+   "assets": {
+    "megascans": [
+     "MS-ef9d1118",
+     "MS-1817b29a"
+    ],
+    "ambientcg": [
+     "AM-Travertine009"
+    ],
+    "india_pack": [
+     "sandstone_pillar",
+     "deepam",
+     "carved_screen"
+    ],
+    "freesound": [
+     "FS-754070"
+    ],
+    "mixamo": [
+     "MX-Pro_Magic_Pack_zip_Standing_Walk_Forward"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "13411-13419",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E04-07-03",
+   "scene": "sc07",
+   "dur": 15,
+   "chars": [
+    "@bhishma",
+    "@shalya",
+    "@madri"
+   ],
+   "beat": "setup",
+   "shot_type": "two_shot",
+   "panel": "madra_custom",
+   "camera": "Two-shot, 50mm, locked off",
+   "lens_mm": 50,
+   "camera_move": "locked off",
+   "action": "In Madra, Bhishma asks King Shalya for his sister Madri for Pandu; Shalya names his family custom, and Bhishma honours it with gold, gems, elephants and cars.",
+   "frame": "@bhishma at frame left on a white carpet seat, @shalya at frame right gesturing to his family custom, @madri at a screen behind, chests of gold opened between them.",
+   "motion": [
+    "0-8s: Shalya speaks of the custom; Bhishma nods.",
+    "8-15s: the gifts are carried in; Shalya smiles and calls his sister forward."
+   ],
+   "sound": "Hall, coins and gems poured, an elephant outside.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "3d",
+   "route_note": "Hero, dialogue, sacred or emotional shot: 3D rig in Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_HillKingdoms",
+   "assets": {
+    "megascans": [
+     "MS-9253e224",
+     "MS-9377cc8a",
+     "MS-dc21790a"
+    ],
+    "india_pack": [
+     "sandstone_pillar",
+     "torana"
+    ],
+    "built": [
+     "CAST-bhishma",
+     "CAST-shalya"
+    ],
+    "freesound": [
+     "FS-818986"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "13438-13478",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E04-07-04",
+   "scene": "sc07",
+   "dur": 15,
+   "chars": [
+    "@pandu",
+    "@kunti",
+    "@madri"
+   ],
+   "beat": "transition",
+   "shot_type": "medium",
+   "panel": "pandu_leaves_palace",
+   "camera": "Medium wide, 35mm, slow pull-back",
+   "lens_mm": 35,
+   "camera_move": "slow pull-back",
+   "action": "After his conquests Pandu shares his wealth with the elders, then leaves the palace with his two wives for the forest.",
+   "frame": "@pandu walking out through a palace gate at centre with a bow on his shoulder, @kunti and @madri on either side, attendants and laden carts behind.",
+   "motion": [
+    "0-15s: pull back as the three pass under the gate arch into open country."
+   ],
+   "sound": "Palace bustle fading to birdsong.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "3d",
+   "route_note": "Hero, dialogue, sacred or emotional shot: 3D rig in Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "assets": {
+    "built": [
+     "HST-palace",
+     "HST-throne_hall",
+     "HST-lamp_pillar",
+     "HST-gate_arch"
+    ],
+    "planned": [
+     "PLAN-036",
+     "PLAN-020"
+    ],
+    "ambientcg": [
+     "AM-Marble021"
+    ],
+    "india_pack": [
+     "deepam",
+     "carved_screen"
+    ],
+    "mixamo": [
+     "MX-Pro_Magic_Pack_zip_Standing_Walk_Forward"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "13539-13557",
+    "verdict": "dramatised"
+   }
+  },
+  {
+   "id": "E04-07-05",
+   "scene": "sc07",
+   "dur": 15,
+   "chars": [
+    "@pandu",
+    "@kunti",
+    "@madri"
+   ],
+   "beat": "resolution",
+   "shot_type": "establishing_wide",
+   "panel": "himavat_sal_forest",
+   "camera": "Extreme wide, 24mm, slow drift",
+   "lens_mm": 24,
+   "camera_move": "slow drift",
+   "action": "On the southern slope of the Himavat, among huge sal trees, Pandu roams freely with his two wives.",
+   "frame": "Painted mountain forest of tall sal trees on a slope, snow peaks far above in haze; three tiny figures walking at lower left.",
+   "motion": [
+    "0-15s: slow drift right through the trees, the figures small against the slope."
+   ],
+   "sound": "Mountain wind, Himalayan dawn chorus, a stream.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Forest and mountain plate driven from our UE layout render; Pandu, Kunti and Madri are tiny 3D figures on top.",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "assets": {
+    "megascans": [
+     "MS-975dd55b",
+     "MS-0bce5364"
+    ],
+    "polyhaven": [
+     "PO-pine_tree_01",
+     "PO-table_mountain_2_puresky"
+    ],
+    "built": [
+     "SET-hermitage"
+    ],
+    "india_pack": [
+     "thatched_hut",
+     "havan_kund"
+    ],
+    "freesound": [
+     "FS-429048",
+     "FS-588179"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "13557-13569",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E04-08-01",
+   "scene": "sc08",
+   "dur": 12,
+   "chars": [],
+   "beat": "setup",
+   "shot_type": "establishing_wide",
+   "panel": "glade_herd",
+   "camera": "Extreme wide, 24mm, static",
+   "lens_mm": 24,
+   "camera_move": "static",
+   "action": "A herd grazes in a mountain glade; their leader, a great stag, stands close beside his mate.",
+   "frame": "Painted golden-hour glade, pine edge, rock outcrops; a herd at far right, one large stag and a doe standing together a little apart.",
+   "motion": [
+    "0-12s: still frame; grass moves; the stag lifts his head."
+   ],
+   "sound": "Evening birds, wind in pines, grass.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Land and herd plate driven from our UE layout render; the stag and doe are 3D animals (rigged from our animal pack) composited on top, as is Pandu in the next shot.",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "assets": {
+    "megascans": [
+     "MS-975dd55b",
+     "MS-0bce5364"
+    ],
+    "polyhaven": [
+     "PO-pine_tree_01",
+     "PO-table_mountain_2_puresky"
+    ],
+    "built": [
+     "SET-hermitage",
+     "QU-ultimateanimatedanimals"
+    ],
+    "india_pack": [
+     "thatched_hut",
+     "havan_kund"
+    ],
+    "freesound": [
+     "FS-701967",
+     "FS-429048"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "13833-13836",
+    "verdict": "changed"
+   }
+  },
+  {
+   "id": "E04-08-02",
+   "scene": "sc08",
+   "dur": 14,
+   "chars": [
+    "@pandu"
+   ],
+   "beat": "setup",
+   "shot_type": "medium",
+   "panel": "pandu_draws",
+   "camera": "Medium, 50mm, slow push-in",
+   "lens_mm": 50,
+   "camera_move": "slow push-in",
+   "action": "Pandu, hunting, draws his bow with gold-feathered arrows.",
+   "frame": "@pandu at frame left in hunting dress, bow drawn toward frame right, gold fletching catching the low sun, face intent.",
+   "motion": [
+    "0-8s: he nocks and draws.",
+    "8-14s: he holds, breath stopped."
+   ],
+   "sound": "Bowstring creak, held breath.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "3d",
+   "route_note": "Hero, dialogue, sacred or emotional shot: 3D rig in Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "assets": {
+    "megascans": [
+     "MS-975dd55b",
+     "MS-0bce5364"
+    ],
+    "polyhaven": [
+     "PO-pine_tree_01",
+     "PO-table_mountain_2_puresky"
+    ],
+    "built": [
+     "SET-hermitage",
+     "UE-Fab_Wooden_Bow_and_Arrow"
+    ],
+    "india_pack": [
+     "thatched_hut",
+     "havan_kund"
+    ],
+    "planned": [
+     "PLAN-020"
+    ],
+    "mixamo": [
+     "MX-Pro_Longbow_Pack_zip_standing_draw_arrow"
+    ],
+    "freesound": [
+     "FS-443817"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "13836-13838",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E04-08-03",
+   "scene": "sc08",
+   "dur": 12,
+   "chars": [
+    "@pandu"
+   ],
+   "beat": "action",
+   "shot_type": "action",
+   "panel": "arrows_fly",
+   "camera": "Tracking with the arrows, 35mm, whip pan",
+   "lens_mm": 35,
+   "camera_move": "whip pan",
+   "action": "He looses five arrows; we ride with them and cut before they land: birds burst from the trees and a cry rings out that is a man's, not a deer's.",
+   "frame": "Five gold-feathered arrows in flight across the glade, frame right; nothing of the impact is seen.",
+   "motion": [
+    "0-5s: release; ride alongside the arrows.",
+    "5-7s: cut away to birds bursting from the pines.",
+    "7-12s: hold on the empty glade; a man's cry echoes."
+   ],
+   "sound": "Five string snaps, arrow whistle, wingbeats, a human cry.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero, dialogue, sacred or emotional shot: 3D rig in Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "assets": {
+    "megascans": [
+     "MS-975dd55b",
+     "MS-0bce5364"
+    ],
+    "polyhaven": [
+     "PO-pine_tree_01",
+     "PO-table_mountain_2_puresky"
+    ],
+    "built": [
+     "SET-hermitage",
+     "FX-arrow_streak"
+    ],
+    "india_pack": [
+     "thatched_hut",
+     "havan_kund"
+    ],
+    "freesound": [
+     "FS-534940",
+     "FS-661261"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "13836-13842",
+    "verdict": "changed"
+   }
+  },
+  {
+   "id": "E04-08-04",
+   "scene": "sc08",
+   "dur": 28,
+   "chars": [
+    "@kindama",
+    "@pandu"
+   ],
+   "beat": "twist",
+   "shot_type": "sacred",
+   "panel": "kindama_curses",
+   "camera": "Locked symmetrical medium wide, 35mm",
+   "lens_mm": 35,
+   "camera_move": "locked",
+   "action": "In the grass the stag lies still (only his outline in shadow); over him rises the shimmering form of the sage Kindama, who names himself and lays the curse.",
+   "frame": "Symmetrical frame: the stag's dark outline low in the grass at centre, no wound; above it the translucent figure of @kindama, an ascetic in bark cloth, eyes full of grief; @pandu small at frame left lowering his bow.",
+   "motion": [
+    "0-8s: the sage's form rises out of the deer's outline like heat haze.",
+    "8-20s: he speaks, steady and grieving.",
+    "20-28s: he lays the curse; the light around him turns cold."
+   ],
+   "sound": "Wind stops; a low drone; the sage's voice close and dry.",
+   "dialogue": [
+    {
+     "who": "@kindama",
+     "line": "I am a Muni of the name of Kindama. Thou hast slain me, disguised as a deer, at such a time.",
+     "lang": "hi",
+     "lines": "13902-13909"
+    },
+    {
+     "who": "@kindama",
+     "line": "When thou turnest to thy wife in love, in that hour death shall overtake thee.",
+     "lang": "hi",
+     "lines": "13900-13902, 13909-13911"
+    },
+    {
+     "who": "@kindama",
+     "line": "Thou hast brought me grief when I was happy. So shall grief come to thee when thou art in happiness.",
+     "lang": "hi",
+     "lines": "13914-13915"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "route_note": "Hero, dialogue, sacred or emotional shot: 3D rig in Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "assets": {
+    "megascans": [
+     "MS-975dd55b",
+     "MS-0bce5364"
+    ],
+    "polyhaven": [
+     "PO-pine_tree_01",
+     "PO-table_mountain_2_puresky"
+    ],
+    "built": [
+     "SET-hermitage",
+     "FX-sacred_ring",
+     "QU-ultimateanimatedanimals"
+    ],
+    "india_pack": [
+     "thatched_hut",
+     "havan_kund"
+    ],
+    "freesound": [
+     "FS-473854"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "13897-13915",
+    "verdict": "dramatised"
+   }
+  },
+  {
+   "id": "E04-08-05",
+   "scene": "sc08",
+   "dur": 24,
+   "chars": [
+    "@pandu"
+   ],
+   "beat": "reaction",
+   "shot_type": "hero_closeup",
+   "panel": "pandu_in_woe",
+   "camera": "Close-up, 85mm, very slow push-in",
+   "lens_mm": 85,
+   "camera_move": "very slow push-in",
+   "action": "The sage's light fades; the glade is empty and darkening. Pandu, plunged in woe, lets the bow fall.",
+   "frame": "Close-up of @pandu at dusk, blue shadow rising up his face, the last gold on his eyes, the bow slipping from view.",
+   "motion": [
+    "0-10s: the cold light fades off his face.",
+    "10-18s: the bow slips; we hear it land in the grass.",
+    "18-24s: his eyes fill; night insects begin."
+   ],
+   "sound": "Silence, the bow on grass, crickets beginning.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero, dialogue, sacred or emotional shot: 3D rig in Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "assets": {
+    "megascans": [
+     "MS-975dd55b",
+     "MS-0bce5364"
+    ],
+    "polyhaven": [
+     "PO-pine_tree_01",
+     "PO-table_mountain_2_puresky"
+    ],
+    "built": [
+     "SET-hermitage"
+    ],
+    "india_pack": [
+     "thatched_hut",
+     "havan_kund"
+    ],
+    "freesound": [
+     "FS-848222"
+    ],
+    "mixamo": [
+     "MX-Crying_fbx_Crying"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "13919-13920, 13932-13933",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E04-09-01",
+   "scene": "sc09",
+   "dur": 18,
+   "chars": [
+    "@pandu",
+    "@kunti",
+    "@madri"
+   ],
+   "beat": "setup",
+   "shot_type": "medium",
+   "panel": "pandu_renounces",
+   "camera": "Medium, 50mm, locked off",
+   "lens_mm": 50,
+   "camera_move": "locked off",
+   "action": "By the night fire Pandu weeps and resolves to give up desire and children and live as an ascetic.",
+   "frame": "@pandu seated at frame left by a small fire, head bowed; @kunti and @madri at frame right, watching him, firelight and blue night.",
+   "motion": [
+    "0-9s: he speaks to the fire.",
+    "9-18s: he lifts his head to his wives."
+   ],
+   "sound": "Fire crackle, night forest.",
+   "dialogue": [
+    {
+     "who": "@pandu",
+     "line": "I shall now adopt the Brahmacharya mode of life and follow in the wake of my father.",
+     "lang": "hi",
+     "lines": "13943-13945"
+    }
+   ],
+   "grade": "B",
+   "route": "3d",
+   "route_note": "Hero, dialogue, sacred or emotional shot: 3D rig in Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "assets": {
+    "megascans": [
+     "MS-975dd55b",
+     "MS-0bce5364"
+    ],
+    "polyhaven": [
+     "PO-pine_tree_01",
+     "PO-table_mountain_2_puresky"
+    ],
+    "built": [
+     "SET-hermitage"
+    ],
+    "india_pack": [
+     "thatched_hut",
+     "havan_kund"
+    ],
+    "freesound": [
+     "FS-410736",
+     "FS-848222"
+    ],
+    "mixamo": [
+     "MX-Sitting_Talking_fbx_Sitting_Talking"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "13932-13947",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E04-09-02",
+   "scene": "sc09",
+   "dur": 18,
+   "chars": [
+    "@kunti",
+    "@madri",
+    "@pandu"
+   ],
+   "beat": "reaction",
+   "shot_type": "two_shot",
+   "panel": "wives_refuse",
+   "camera": "Two-shot over Pandu's shoulder, 50mm, locked",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "Kunti and Madri refuse to be left behind: they will keep his vows with him in the forest.",
+   "frame": "Over @pandu's shoulder at frame left: @kunti and @madri side by side at frame right, firm, the fire between them.",
+   "motion": [
+    "0-10s: Kunti speaks first; Madri takes her hand.",
+    "10-18s: Pandu's shoulder drops; he yields."
+   ],
+   "sound": "Fire, the wives' voices close.",
+   "dialogue": [
+    {
+     "who": "@kunti",
+     "line": "If thou abandonest us, we shall this very day depart from this world.",
+     "lang": "hi",
+     "lines": "14000-14002"
+    },
+    {
+     "who": "@pandu",
+     "line": "Then with you both I shall follow the imperishable path of my fathers.",
+     "lang": "hi",
+     "lines": "14006-14007"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero, dialogue, sacred or emotional shot: 3D rig in Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "assets": {
+    "megascans": [
+     "MS-975dd55b",
+     "MS-0bce5364"
+    ],
+    "polyhaven": [
+     "PO-pine_tree_01",
+     "PO-table_mountain_2_puresky"
+    ],
+    "built": [
+     "SET-hermitage"
+    ],
+    "india_pack": [
+     "thatched_hut",
+     "havan_kund"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "13993-14007",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E04-09-03",
+   "scene": "sc09",
+   "dur": 15,
+   "chars": [
+    "@pandu",
+    "@kunti",
+    "@madri"
+   ],
+   "beat": "action",
+   "shot_type": "medium",
+   "panel": "gives_away_jewels",
+   "camera": "Medium wide, 35mm, slow dolly left",
+   "lens_mm": 35,
+   "camera_move": "slow dolly",
+   "action": "Pandu gives the jewel from his diadem, his gold necklace, bracelets and earrings, and his wives' ornaments to the Brahmanas, and sends his attendants home weeping.",
+   "frame": "Morning camp: @pandu at centre handing the diadem to a Brahmana, @kunti and @madri unfastening their ornaments; attendants at frame right weeping, carts waiting.",
+   "motion": [
+    "0-8s: the diadem passes from his hands; the jewel catches the light.",
+    "8-15s: the attendants bow and turn toward the plains, weeping."
+   ],
+   "sound": "Wailing attendants, cart wheels moving off.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "3d",
+   "route_note": "Hero, dialogue, sacred or emotional shot: 3D rig in Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "assets": {
+    "megascans": [
+     "MS-975dd55b",
+     "MS-0bce5364"
+    ],
+    "polyhaven": [
+     "PO-pine_tree_01",
+     "PO-table_mountain_2_puresky"
+    ],
+    "built": [
+     "SET-hermitage"
+    ],
+    "india_pack": [
+     "thatched_hut",
+     "havan_kund"
+    ],
+    "freesound": [
+     "FS-681489"
+    ],
+    "planned": [
+     "PLAN-025"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "14025-14039",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E04-09-04",
+   "scene": "sc09",
+   "dur": 24,
+   "chars": [
+    "@pandu",
+    "@kunti",
+    "@madri"
+   ],
+   "beat": "transition",
+   "shot_type": "establishing_wide",
+   "panel": "to_shatashringa",
+   "camera": "Extreme wide, 24mm, three slow dissolves",
+   "lens_mm": 24,
+   "camera_move": "dissolves",
+   "action": "Living on fruits and roots, the three cross the Himavat, past Gandhamadana and the lake of Indradyumna, to Shatashringa, the mountain of a hundred peaks.",
+   "frame": "Painted high Himalaya: snow ridges, a blue lake, and a crown of many peaks; three tiny figures on a ridge path in bark cloth.",
+   "motion": [
+    "0-8s: ridge path above clouds.",
+    "8-16s: a blue mountain lake.",
+    "16-24s: the hundred peaks at sunset, hermit fires below."
+   ],
+   "sound": "High wind, a distant waterfall, a slow drone.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Mountain plates driven from our painted key frames and UE layout; the three figures are 3D and stay tiny.",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "assets": {
+    "megascans": [
+     "MS-975dd55b",
+     "MS-0bce5364",
+     "MS-9fc0937c"
+    ],
+    "polyhaven": [
+     "PO-pine_tree_01",
+     "PO-table_mountain_2_puresky"
+    ],
+    "built": [
+     "SET-hermitage"
+    ],
+    "india_pack": [
+     "thatched_hut",
+     "havan_kund"
+    ],
+    "freesound": [
+     "FS-109371",
+     "FS-760050"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "14043-14051",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E04-10-01",
+   "scene": "sc10",
+   "dur": 20,
+   "chars": [
+    "@kunti",
+    "@pandu"
+   ],
+   "beat": "setup",
+   "shot_type": "two_shot",
+   "panel": "kunti_reveals_mantra",
+   "camera": "Two-shot, 50mm, slow push-in",
+   "lens_mm": 50,
+   "camera_move": "slow push-in",
+   "action": "Pandu asks Kunti for sons; she tells him at last of Durvasa's mantra, and he chooses the god of justice.",
+   "frame": "@pandu at frame left on a grass mat, @kunti at frame right before the hut, both in bark cloth, the fire altar between them.",
+   "motion": [
+    "0-10s: Kunti tells of the sage and the mantra.",
+    "10-20s: Pandu's face lifts with hope; he names the god."
+   ],
+   "sound": "Mountain wind, fire, a rishi's distant chant.",
+   "dialogue": [
+    {
+     "who": "@kunti",
+     "line": "Pleased with my services, that Brahmana gave me a mantra for calling any one of the celestials I liked.",
+     "lang": "hi",
+     "lines": "14366-14369"
+    },
+    {
+     "who": "@pandu",
+     "line": "Summon thou the god of justice. He is the most virtuous of the celestials.",
+     "lang": "hi",
+     "lines": "14383-14384"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero, dialogue, sacred or emotional shot: 3D rig in Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "assets": {
+    "megascans": [
+     "MS-975dd55b",
+     "MS-0bce5364"
+    ],
+    "polyhaven": [
+     "PO-pine_tree_01",
+     "PO-table_mountain_2_puresky"
+    ],
+    "built": [
+     "SET-hermitage"
+    ],
+    "india_pack": [
+     "thatched_hut",
+     "havan_kund"
+    ],
+    "freesound": [
+     "FS-553453",
+     "FS-410736"
+    ],
+    "mixamo": [
+     "MX-Sitting_Talking_fbx_Sitting_Talking"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "14360-14392",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E04-10-02",
+   "scene": "sc10",
+   "dur": 12,
+   "chars": [
+    "@kunti"
+   ],
+   "beat": "setup",
+   "shot_type": "medium",
+   "panel": "kunti_offers",
+   "camera": "Medium, 50mm, slow arc",
+   "lens_mm": 50,
+   "camera_move": "slow arc",
+   "action": "Kunti bows to Pandu, walks around him, offers oblations at the fire and repeats the formula.",
+   "frame": "@kunti at the fire altar, joined palms, ghee spoon set down, eyes closed, the flames rising straight.",
+   "motion": [
+    "0-6s: she circles the fire.",
+    "6-12s: she sits and her lips move; the flames still."
+   ],
+   "sound": "Fire, a soft chant under.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "3d",
+   "route_note": "Hero, dialogue, sacred or emotional shot: 3D rig in Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "assets": {
+    "megascans": [
+     "MS-975dd55b",
+     "MS-0bce5364"
+    ],
+    "polyhaven": [
+     "PO-pine_tree_01",
+     "PO-table_mountain_2_puresky"
+    ],
+    "built": [
+     "SET-hermitage"
+    ],
+    "india_pack": [
+     "thatched_hut",
+     "havan_kund"
+    ],
+    "freesound": [
+     "FS-779877",
+     "FS-553453"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "14396-14398, 14412-14414",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E04-10-03",
+   "scene": "sc10",
+   "dur": 20,
+   "chars": [
+    "@dharma",
+    "@kunti"
+   ],
+   "beat": "accident",
+   "shot_type": "sacred",
+   "panel": "dharma_arrives",
+   "camera": "Locked symmetrical wide, 35mm, zero camera movement",
+   "lens_mm": 35,
+   "camera_move": "locked",
+   "action": "Dharma, the god of justice, arrives in a car resplendent as the sun and smiles: what shall he give her? She smiles back: a son. Nothing else is shown; a calm light passes between them.",
+   "frame": "Strictly symmetrical frame: @dharma at centre in a shining car of light, white and gold, calm and smiling; @kunti seated at frame left, smiling up at him.",
+   "motion": [
+    "0-6s: light fills the clearing; the car settles without sound.",
+    "6-14s: Dharma asks; Kunti answers.",
+    "14-20s: a soft white light passes from him to her and the car is gone."
+   ],
+   "sound": "A single clear chord, no drums.",
+   "dialogue": [
+    {
+     "who": "@dharma",
+     "line": "O Kunti, what am I to give thee?",
+     "lang": "hi",
+     "lines": "14416-14417"
+    },
+    {
+     "who": "@kunti",
+     "line": "Thou must even give me offspring.",
+     "lang": "hi",
+     "lines": "14417-14418"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "route_note": "Hero, dialogue, sacred or emotional shot: 3D rig in Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "assets": {
+    "megascans": [
+     "MS-975dd55b",
+     "MS-0bce5364"
+    ],
+    "polyhaven": [
+     "PO-pine_tree_01",
+     "PO-table_mountain_2_puresky"
+    ],
+    "built": [
+     "SET-hermitage",
+     "FX-sacred_ring",
+     "FX-flash"
+    ],
+    "india_pack": [
+     "thatched_hut",
+     "havan_kund"
+    ],
+    "freesound": [
+     "FS-819733"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "14414-14420",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E04-10-04",
+   "scene": "sc10",
+   "dur": 12,
+   "chars": [],
+   "beat": "transition",
+   "shot_type": "sky",
+   "panel": "abhijit_noon",
+   "camera": "Wide, 24mm, slow tilt up to the sun at zenith",
+   "lens_mm": 24,
+   "camera_move": "tilt up",
+   "action": "Noon of an auspicious day in Kartika, the hour called Abhijit: the sun stands at the top of the sky over the hundred peaks.",
+   "frame": "Painted noon sky, the sun high and white over a crown of snow peaks, no clouds, the hermitage tiny below.",
+   "motion": [
+    "0-12s: tilt up from the peaks to the white sun."
+   ],
+   "sound": "Wind, then a hush.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Sky plate only, driven from our painted key frame; no figures.",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "assets": {
+    "megascans": [
+     "MS-975dd55b",
+     "MS-0bce5364"
+    ],
+    "polyhaven": [
+     "PO-pine_tree_01",
+     "PO-table_mountain_2_puresky"
+    ],
+    "built": [
+     "SET-hermitage"
+    ],
+    "india_pack": [
+     "thatched_hut",
+     "havan_kund"
+    ],
+    "freesound": [
+     "FS-109371"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "14420-14424",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E04-10-05",
+   "scene": "sc10",
+   "dur": 16,
+   "chars": [
+    "@kunti",
+    "@pandu",
+    "@yudhishthira"
+   ],
+   "beat": "resolution",
+   "shot_type": "sacred",
+   "panel": "voice_names_yudhishthira",
+   "camera": "Locked medium, 50mm",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "Kunti holds her newborn; a voice from the sky names him Yudhishthira, the foremost of the virtuous, who will rule the earth.",
+   "frame": "@kunti seated at centre holding @yudhishthira (infant variant) wrapped in white; @pandu kneeling at frame left, looking up at the empty sky.",
+   "motion": [
+    "0-8s: the voice begins; Pandu looks up.",
+    "8-16s: the voice ends; Pandu reaches toward the child."
+   ],
+   "sound": "The incorporeal voice, deep and warm, with no source; birdsong returns.",
+   "dialogue": [
+    {
+     "who": "VO (voice from the sky)",
+     "line": "This child shall be the best of men, the foremost of those that are virtuous, and shall be known by the name of Yudhishthira.",
+     "lang": "hi",
+     "lines": "14425-14429"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero, dialogue, sacred or emotional shot: 3D rig in Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "assets": {
+    "megascans": [
+     "MS-975dd55b",
+     "MS-0bce5364"
+    ],
+    "polyhaven": [
+     "PO-pine_tree_01",
+     "PO-table_mountain_2_puresky"
+    ],
+    "built": [
+     "SET-hermitage",
+     "CAST-yudhishthira"
+    ],
+    "india_pack": [
+     "thatched_hut",
+     "havan_kund"
+    ],
+    "mixamo": [
+     "MX-Farming_Pack_zip_holding_idle"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "14425-14430",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E04-11-01",
+   "scene": "sc11",
+   "dur": 16,
+   "chars": [
+    "@gandhari",
+    "@vyasa"
+   ],
+   "beat": "setup",
+   "shot_type": "medium",
+   "panel": "boon_for_gandhari",
+   "camera": "Medium, 50mm, locked off",
+   "lens_mm": 50,
+   "camera_move": "locked off",
+   "action": "Gandhari tends the great Vyasa, who comes to her exhausted with hunger and fatigue; pleased, he grants her a hundred sons.",
+   "frame": "@vyasa seated at frame left, dusty from the road, a water cup in hand; @gandhari blindfolded at frame right, offering food by touch, calm and exact.",
+   "motion": [
+    "0-8s: she sets food before him without fumbling.",
+    "8-16s: he raises a hand in blessing."
+   ],
+   "sound": "Palace room tone, a water cup set down.",
+   "dialogue": [
+    {
+     "who": "@vyasa",
+     "line": "Thou shalt have a century of sons, each equal unto thy lord.",
+     "lang": "hi",
+     "lines": "13620-13622"
+    }
+   ],
+   "grade": "B",
+   "route": "3d",
+   "route_note": "Hero, dialogue, sacred or emotional shot: 3D rig in Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "assets": {
+    "built": [
+     "HST-palace",
+     "HST-throne_hall",
+     "HST-lamp_pillar",
+     "CAST-vyasa"
+    ],
+    "planned": [
+     "PLAN-036"
+    ],
+    "ambientcg": [
+     "AM-Marble021"
+    ],
+    "india_pack": [
+     "deepam",
+     "carved_screen"
+    ],
+    "freesound": [
+     "FS-826884"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "13618-13622",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E04-11-02",
+   "scene": "sc11",
+   "dur": 18,
+   "chars": [
+    "@gandhari"
+   ],
+   "beat": "twist",
+   "shot_type": "hero_closeup",
+   "panel": "news_of_kunti",
+   "camera": "Close-up, 85mm, very slow push-in",
+   "lens_mm": 85,
+   "camera_move": "very slow push-in",
+   "action": "Two years on and still not delivered, Gandhari hears that Kunti has borne a son like the morning sun. Grief takes her reason. The blow she strikes is not shown: we hold on her face and cut on a dropped water pot.",
+   "frame": "Close-up of @gandhari, blindfold, heavy with the long burden, a maid's voice off screen, her hands closing on her robe.",
+   "motion": [
+    "0-8s: she listens; her face goes still.",
+    "8-14s: her hands close; her breath shakes.",
+    "14-18s: cut on the sound of a clay pot shattering off screen."
+   ],
+   "sound": "Maid's voice off, silence, a clay pot breaking.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero, dialogue, sacred or emotional shot: 3D rig in Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "assets": {
+    "built": [
+     "HST-palace",
+     "HST-throne_hall",
+     "HST-lamp_pillar"
+    ],
+    "planned": [
+     "PLAN-036"
+    ],
+    "ambientcg": [
+     "AM-Marble021"
+    ],
+    "india_pack": [
+     "deepam",
+     "carved_screen"
+    ],
+    "freesound": [
+     "FS-473854"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "13622-13628",
+    "verdict": "dramatised"
+   }
+  },
+  {
+   "id": "E04-11-03",
+   "scene": "sc11",
+   "dur": 20,
+   "chars": [
+    "@vyasa",
+    "@gandhari"
+   ],
+   "beat": "climax",
+   "shot_type": "two_shot",
+   "panel": "what_hast_thou_done",
+   "camera": "Two-shot, 50mm, locked, Vyasa left, Gandhari right",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "On a cloth lies a hard dark mass like an iron ball. As she moves to have it thrown away, Vyasa is there.",
+   "frame": "@vyasa at frame left in the doorway, @gandhari at frame right kneeling by a covered low table on which a dark, iron-grey rounded shape lies under a cloth; no flesh read, no blood.",
+   "motion": [
+    "0-6s: Vyasa enters; the lamps flare.",
+    "6-14s: he asks; she answers without hiding anything.",
+    "14-20s: he answers, firm and gentle."
+   ],
+   "sound": "Lamps, a low drone, voices close.",
+   "dialogue": [
+    {
+     "who": "@vyasa",
+     "line": "What hast thou done?",
+     "lang": "hi",
+     "lines": "13633"
+    },
+    {
+     "who": "@gandhari",
+     "line": "Thou hadst granted me a hundred sons, but here is only a ball of flesh!",
+     "lang": "hi",
+     "lines": "13636-13638"
+    },
+    {
+     "who": "@vyasa",
+     "line": "My words can never be futile. Let a hundred pots full of clarified butter be brought.",
+     "lang": "hi",
+     "lines": "13638-13641"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "route_note": "Hero, dialogue, sacred or emotional shot: 3D rig in Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "assets": {
+    "built": [
+     "HST-palace",
+     "HST-throne_hall",
+     "HST-lamp_pillar",
+     "CAST-vyasa"
+    ],
+    "planned": [
+     "PLAN-036"
+    ],
+    "ambientcg": [
+     "AM-Marble021"
+    ],
+    "india_pack": [
+     "deepam",
+     "carved_screen"
+    ],
+    "freesound": [
+     "FS-473854"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "13629-13642",
+    "verdict": "dramatised"
+   }
+  },
+  {
+   "id": "E04-11-04",
+   "scene": "sc11",
+   "dur": 23,
+   "chars": [
+    "@vyasa",
+    "@gandhari"
+   ],
+   "beat": "reveal",
+   "shot_type": "sacred",
+   "panel": "hundred_and_one",
+   "camera": "Locked symmetrical top-down then eye level, 35mm",
+   "lens_mm": 35,
+   "camera_move": "locked",
+   "action": "Vyasa sprinkles cool water; the mass divides into a hundred and one parts the size of a thumb, shown only as points of soft light. Gandhari silently wishes for a daughter, and the last point is set apart.",
+   "frame": "Symmetrical frame: the cloth at centre, @vyasa's hand above it sprinkling water; a hundred and one small amber lights rising in a ring; @gandhari at frame right, lips moving in a silent prayer.",
+   "motion": [
+    "0-8s: water drops fall; the dark shape dissolves into light.",
+    "8-16s: the lights rise and drift in a ring toward the pots.",
+    "16-23s: one light hangs apart; Vyasa smiles and sets it in its own pot."
+   ],
+   "sound": "Water drops, a rising bell cluster, Gandhari's whispered wish.",
+   "dialogue": [
+    {
+     "who": "@gandhari",
+     "line": "If I have ever given anything in charity, let a daughter be born unto me.",
+     "lang": "hi",
+     "lines": "13746-13750"
+    },
+    {
+     "who": "@vyasa",
+     "line": "Here are thy hundred sons, and one part more, for a daughter.",
+     "lang": "hi",
+     "lines": "13752-13756"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "route_note": "Hero, dialogue, sacred or emotional shot: 3D rig in Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "assets": {
+    "built": [
+     "HST-palace",
+     "HST-throne_hall",
+     "HST-lamp_pillar",
+     "FX-sacred_ring",
+     "CAST-vyasa"
+    ],
+    "planned": [
+     "PLAN-036"
+    ],
+    "ambientcg": [
+     "AM-Marble021"
+    ],
+    "india_pack": [
+     "deepam",
+     "carved_screen",
+     "matka"
+    ],
+    "megascans": [
+     "MS-66259c45",
+     "MS-b3589952"
+    ],
+    "freesound": [
+     "FS-819733"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "13646-13649, 13737-13758",
+    "verdict": "dramatised"
+   }
+  },
+  {
+   "id": "E04-11-05",
+   "scene": "sc11",
+   "dur": 18,
+   "chars": [
+    "@vyasa"
+   ],
+   "beat": "resolution",
+   "shot_type": "establishing_wide",
+   "panel": "pots_in_the_vault",
+   "camera": "Wide, 24mm, slow crane down",
+   "lens_mm": 24,
+   "camera_move": "slow crane down",
+   "action": "Rows of sealed ghee pots stand in a hidden lamplit room, watched with care; Vyasa says to open them after two full years and leaves for the Himavat.",
+   "frame": "Low lamplit stone vault, 101 sealed clay pots in curving rows, one set apart; a nurse seated by the door; @vyasa's silhouette leaving up the steps.",
+   "motion": [
+    "0-10s: crane down over the rows of pots.",
+    "10-18s: Vyasa's shadow climbs the steps and is gone; the nurse trims a lamp."
+   ],
+   "sound": "Vault hush, a lamp wick, footsteps going up stone.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "3d",
+   "route_note": "Hero, dialogue, sacred or emotional shot: 3D rig in Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "assets": {
+    "built": [
+     "HST-palace",
+     "HST-throne_hall",
+     "HST-lamp_pillar"
+    ],
+    "planned": [
+     "PLAN-036"
+    ],
+    "ambientcg": [
+     "AM-Marble021"
+    ],
+    "india_pack": [
+     "deepam",
+     "carved_screen",
+     "matka"
+    ],
+    "megascans": [
+     "MS-66259c45",
+     "MS-b3589952"
+    ],
+    "freesound": [
+     "FS-680476",
+     "FS-705738"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "13648-13653",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E04-12-01",
+   "scene": "sc12",
+   "dur": 16,
+   "chars": [
+    "@vayu",
+    "@kunti",
+    "@pandu"
+   ],
+   "beat": "accident",
+   "shot_type": "sacred",
+   "panel": "vayu_on_a_deer",
+   "camera": "Locked symmetrical wide, 35mm",
+   "lens_mm": 35,
+   "camera_move": "locked",
+   "action": "Pandu asks for a son of great strength; Kunti calls Vayu, and the wind god comes riding a deer.",
+   "frame": "Strictly symmetrical frame: @vayu at centre on a pale deer, hair and cloth streaming in his own wind, pines bending away from him; @kunti seated at frame left; @pandu at frame right.",
+   "motion": [
+    "0-6s: the pines bend; leaves stream across frame.",
+    "6-12s: Vayu rides in and halts; the wind falls to a breeze.",
+    "12-16s: he asks his question."
+   ],
+   "sound": "A rising wind, then stillness; a soft chord.",
+   "dialogue": [
+    {
+     "who": "@pandu",
+     "line": "Ask thou for an offspring of superior strength.",
+     "lang": "hi",
+     "lines": "14437"
+    },
+    {
+     "who": "@vayu",
+     "line": "What, O Kunti, am I to give thee?",
+     "lang": "hi",
+     "lines": "14439-14440"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero, dialogue, sacred or emotional shot: 3D rig in Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "assets": {
+    "megascans": [
+     "MS-975dd55b",
+     "MS-0bce5364"
+    ],
+    "polyhaven": [
+     "PO-pine_tree_01",
+     "PO-table_mountain_2_puresky"
+    ],
+    "built": [
+     "SET-hermitage",
+     "QU-ultimateanimatedanimals",
+     "FX-sacred_ring"
+    ],
+    "india_pack": [
+     "thatched_hut",
+     "havan_kund"
+    ],
+    "freesound": [
+     "FS-701967"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "14434-14442",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E04-12-02",
+   "scene": "sc12",
+   "dur": 18,
+   "chars": [
+    "@kunti",
+    "@bhima",
+    "@pandu"
+   ],
+   "beat": "action",
+   "shot_type": "action",
+   "panel": "bhima_breaks_rock",
+   "camera": "Medium wide, 35mm, snap push-in on the rock",
+   "lens_mm": 35,
+   "camera_move": "snap push-in",
+   "action": "A tiger appears; Kunti starts up and the sleeping infant Bhima falls from her lap onto the rock, which breaks into a hundred pieces while the child is unhurt. Pandu stares.",
+   "frame": "Rock shelf: @kunti seated at frame left with @bhima (infant variant) asleep on her lap; a tiger's head and shoulders at the rock edge, frame right; @pandu behind.",
+   "motion": [
+    "0-5s: the tiger rises into view; Kunti leaps up.",
+    "5-9s: the infant slips; snap push-in as the rock splits under him in a burst of grey dust.",
+    "9-18s: dust clears: the baby lies asleep on the shattered stone; Pandu kneels, amazed."
+   ],
+   "sound": "A growl, a gasp, a heavy crack, falling gravel, then a baby's sleepy sigh.",
+   "dialogue": [],
+   "grade": "S",
+   "route": "3d",
+   "route_note": "Hero, dialogue, sacred or emotional shot: 3D rig in Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "assets": {
+    "megascans": [
+     "MS-975dd55b",
+     "MS-0bce5364",
+     "MS-9253e224"
+    ],
+    "polyhaven": [
+     "PO-pine_tree_01",
+     "PO-table_mountain_2_puresky"
+    ],
+    "built": [
+     "SET-hermitage",
+     "FX-dust_burst",
+     "FX-impact_card",
+     "CAST-bhima"
+    ],
+    "india_pack": [
+     "thatched_hut",
+     "havan_kund"
+    ],
+    "freesound": [
+     "FS-675436"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "14447-14455",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E04-12-03",
+   "scene": "sc12",
+   "dur": 15,
+   "chars": [
+    "@gandhari",
+    "@duryodhana"
+   ],
+   "beat": "twist",
+   "shot_type": "medium",
+   "panel": "first_pot_opens",
+   "camera": "Medium, 50mm, slow push-in",
+   "lens_mm": 50,
+   "camera_move": "slow push-in",
+   "action": "That same day in Hastinapura a pot is opened and Duryodhana is born; as soon as he is born he cries out like an ass.",
+   "frame": "Lamplit vault: the nurse lifting the lid of one pot, @gandhari blindfolded beside it turning toward the sound, @duryodhana (infant variant) unseen inside, a dark-gold glow.",
+   "motion": [
+    "0-7s: the lid lifts.",
+    "7-15s: the cry; Gandhari reaches toward it; lamps gutter."
+   ],
+   "sound": "Lid scrape, a harsh infant cry, answering animal cries outside.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "3d",
+   "route_note": "Hero, dialogue, sacred or emotional shot: 3D rig in Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "assets": {
+    "built": [
+     "HST-palace",
+     "HST-throne_hall",
+     "HST-lamp_pillar",
+     "CAST-duryodhana"
+    ],
+    "planned": [
+     "PLAN-036"
+    ],
+    "ambientcg": [
+     "AM-Marble021"
+    ],
+    "india_pack": [
+     "deepam",
+     "carved_screen"
+    ],
+    "megascans": [
+     "MS-66259c45"
+    ],
+    "freesound": [
+     "FS-730209"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "13657-13667; 14456-14458",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E04-12-04",
+   "scene": "sc12",
+   "dur": 14,
+   "chars": [],
+   "beat": "reaction",
+   "shot_type": "sky",
+   "panel": "omens_over_hastinapura",
+   "camera": "Extreme wide, 24mm, static",
+   "lens_mm": 24,
+   "camera_move": "static",
+   "action": "Asses, vultures, jackals and crows answer; violent winds rise and fires flare on the horizon.",
+   "frame": "Painted dusk sky over the white city of Hastinapura, dark birds wheeling, wind tearing at banners, red fire-glow on the horizon.",
+   "motion": [
+    "0-14s: birds wheel and scatter; banners whip; far fires pulse."
+   ],
+   "sound": "Crows, distant howls, violent wind.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Sky and city plate only, driven from our UE Hastinapur render; birds and fire glow from the plate; no characters.",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "assets": {
+    "built": [
+     "HST-palace",
+     "HST-throne_hall",
+     "HST-lamp_pillar"
+    ],
+    "planned": [
+     "PLAN-036"
+    ],
+    "ambientcg": [
+     "AM-Marble021"
+    ],
+    "india_pack": [
+     "deepam",
+     "carved_screen"
+    ],
+    "freesound": [
+     "FS-635920",
+     "FS-730209",
+     "FS-109371"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "13666-13669",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E04-12-05",
+   "scene": "sc12",
+   "dur": 22,
+   "chars": [
+    "@dhritarashtra",
+    "@vidura"
+   ],
+   "beat": "climax",
+   "shot_type": "two_shot",
+   "panel": "abandon_him",
+   "camera": "Two-shot, 50mm, locked, Dhritarashtra left, Vidura right",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "Frightened, Dhritarashtra asks Bhishma, Vidura and the Brahmanas what is right; Vidura answers that the child must be abandoned for the good of the race. Out of love for his son the king cannot.",
+   "frame": "Throne hall at night: @dhritarashtra on the throne at frame left, blind eyes lifted; @vidura standing at frame right, grave; Brahmanas and lamps behind.",
+   "motion": [
+    "0-8s: the king asks, his voice thin.",
+    "8-16s: Vidura answers; howls outside.",
+    "16-22s: the king turns his face away, silent."
+   ],
+   "sound": "Hall echo, howling outside, a lamp hissing.",
+   "dialogue": [
+    {
+     "who": "@vidura",
+     "line": "If thou abandonest him, there remain yet thy nine and ninety sons.",
+     "lang": "hi",
+     "lines": "13682-13683"
+    },
+    {
+     "who": "@vidura",
+     "line": "An individual should be cast off for the sake of the family.",
+     "lang": "hi",
+     "lines": "13685-13686"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero, dialogue, sacred or emotional shot: 3D rig in Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "assets": {
+    "built": [
+     "HST-palace",
+     "HST-throne_hall",
+     "HST-lamp_pillar"
+    ],
+    "planned": [
+     "PLAN-036"
+    ],
+    "ambientcg": [
+     "AM-Marble021"
+    ],
+    "india_pack": [
+     "deepam",
+     "carved_screen"
+    ],
+    "freesound": [
+     "FS-675169",
+     "FS-730209"
+    ],
+    "mixamo": [
+     "MX-Sitting_Talking_fbx_Sitting_Talking"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "13669-13690",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E04-13-01",
+   "scene": "sc13",
+   "dur": 16,
+   "chars": [
+    "@pandu"
+   ],
+   "beat": "setup",
+   "shot_type": "medium",
+   "panel": "one_leg_a_year",
+   "camera": "Medium wide, 35mm, locked time-lapse",
+   "lens_mm": 35,
+   "camera_move": "locked",
+   "action": "To win Indra, Pandu stands on one leg from morning to evening, rapt in meditation, for a full year; the seasons turn around him.",
+   "frame": "@pandu at centre on a rock shelf, standing on one leg in bark cloth, palms joined overhead, the peaks behind.",
+   "motion": [
+    "0-16s: locked time-lapse: sun arcs, snow comes and goes, flowers bloom and fade; he does not move."
+   ],
+   "sound": "Wind through seasons, rain, snow hush, birds of spring.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "3d",
+   "route_note": "Hero, dialogue, sacred or emotional shot: 3D rig in Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "assets": {
+    "megascans": [
+     "MS-975dd55b",
+     "MS-0bce5364",
+     "MS-9fc0937c"
+    ],
+    "polyhaven": [
+     "PO-pine_tree_01",
+     "PO-table_mountain_2_puresky"
+    ],
+    "built": [
+     "SET-hermitage"
+    ],
+    "india_pack": [
+     "thatched_hut",
+     "havan_kund"
+    ],
+    "freesound": [
+     "FS-701967"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "14475-14479",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E04-13-02",
+   "scene": "sc13",
+   "dur": 18,
+   "chars": [
+    "@indra",
+    "@pandu"
+   ],
+   "beat": "accident",
+   "shot_type": "sacred",
+   "panel": "indra_promises",
+   "camera": "Locked symmetrical low angle, 35mm",
+   "lens_mm": 35,
+   "camera_move": "locked",
+   "action": "At last Indra appears and promises a son celebrated in the three worlds.",
+   "frame": "Strictly symmetrical frame: @indra at centre above, on a cloud-white elephant silhouette in white-gold light, thunderbolt held at rest; @pandu small below at frame left, both feet now on the ground.",
+   "motion": [
+    "0-6s: clouds part with a soft roll of thunder.",
+    "6-18s: Indra speaks; Pandu bows to the ground."
+   ],
+   "sound": "A distant thunder roll that resolves into a chord.",
+   "dialogue": [
+    {
+     "who": "@indra",
+     "line": "I shall give thee, O king, a son who will be celebrated all over the three worlds.",
+     "lang": "hi",
+     "lines": "14484-14485"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero, dialogue, sacred or emotional shot: 3D rig in Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "assets": {
+    "megascans": [
+     "MS-975dd55b",
+     "MS-0bce5364"
+    ],
+    "polyhaven": [
+     "PO-pine_tree_01",
+     "PO-table_mountain_2_puresky"
+    ],
+    "built": [
+     "SET-hermitage",
+     "FX-lightning",
+     "FX-sacred_ring"
+    ],
+    "india_pack": [
+     "thatched_hut",
+     "havan_kund"
+    ],
+    "freesound": [
+     "FS-242015"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "14483-14489",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E04-13-03",
+   "scene": "sc13",
+   "dur": 15,
+   "chars": [
+    "@kunti",
+    "@arjuna"
+   ],
+   "beat": "reveal",
+   "shot_type": "sacred",
+   "panel": "arjuna_born",
+   "camera": "Locked medium close, 50mm",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "Kunti invokes Indra; a white light fills the hut, and then she lies resting with her newborn son.",
+   "frame": "@kunti lying in the hut at centre, @arjuna (infant variant) beside her wrapped in white, a soft blue-white glow fading from the walls.",
+   "motion": [
+    "0-6s: white light floods the hut and fades.",
+    "6-15s: Kunti turns her head to the child; outside, the sky begins to speak."
+   ],
+   "sound": "Light hum, then the first word of the voice from the sky.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero, dialogue, sacred or emotional shot: 3D rig in Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "assets": {
+    "megascans": [
+     "MS-975dd55b",
+     "MS-0bce5364"
+    ],
+    "polyhaven": [
+     "PO-pine_tree_01",
+     "PO-table_mountain_2_puresky"
+    ],
+    "built": [
+     "SET-hermitage",
+     "FX-lightning_wrap",
+     "CAST-arjuna"
+    ],
+    "india_pack": [
+     "thatched_hut",
+     "havan_kund"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "14503-14505, 14530",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E04-13-04",
+   "scene": "sc13",
+   "dur": 20,
+   "chars": [],
+   "beat": "climax",
+   "shot_type": "sky",
+   "panel": "voice_like_clouds",
+   "camera": "Extreme wide, 24mm, slow crane up",
+   "lens_mm": 24,
+   "camera_move": "slow crane up",
+   "action": "A voice loud and deep as the clouds fills the whole sky; invisible drums sound, flowers fall from nowhere, and lights gather on the peaks.",
+   "frame": "Painted evening sky over the hundred peaks, flowers drifting down in gold light, faint points of light settled on every summit.",
+   "motion": [
+    "0-8s: crane up as flowers begin to fall.",
+    "8-20s: lights kindle on the peaks one by one."
+   ],
+   "sound": "The great voice, invisible kettle-drums, wind full of petals.",
+   "dialogue": [
+    {
+     "who": "VO (voice from the sky)",
+     "line": "This child of thine, O Kunti, will be equal unto Kartavirya in energy and Siva in prowess.",
+     "lang": "hi",
+     "lines": "14508-14509"
+    }
+   ],
+   "grade": "A",
+   "route": "ai",
+   "route_note": "Sky plate only, driven from our painted key frame; falling flowers and peak lights are FX on top; no hero on screen.",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "assets": {
+    "megascans": [
+     "MS-975dd55b",
+     "MS-0bce5364"
+    ],
+    "polyhaven": [
+     "PO-pine_tree_01",
+     "PO-table_mountain_2_puresky"
+    ],
+    "built": [
+     "SET-hermitage",
+     "FX-sacred_ring"
+    ],
+    "india_pack": [
+     "thatched_hut",
+     "havan_kund"
+    ],
+    "freesound": [
+     "FS-679720",
+     "FS-819733"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "14506-14536",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E04-13-05",
+   "scene": "sc13",
+   "dur": 16,
+   "chars": [
+    "@pandu"
+   ],
+   "beat": "resolution",
+   "shot_type": "medium",
+   "panel": "only_rishis_see",
+   "camera": "Medium wide, 35mm, slow pan",
+   "lens_mm": 35,
+   "camera_move": "slow pan",
+   "action": "Only the great rishis of the mountain see the celestials in their cars; amazed, their love for Pandu's children grows.",
+   "frame": "Old rishis on the hermitage slope looking up, shining outlines of chariots faint in the sky behind them; @pandu at frame right, looking where they look and seeing nothing.",
+   "motion": [
+    "0-8s: pan along the rishis' upturned faces.",
+    "8-16s: settle on Pandu, puzzled and glad."
+   ],
+   "sound": "Rishis' murmured blessings, wind.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "3d",
+   "route_note": "Hero, dialogue, sacred or emotional shot: 3D rig in Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "assets": {
+    "megascans": [
+     "MS-975dd55b",
+     "MS-0bce5364"
+    ],
+    "polyhaven": [
+     "PO-pine_tree_01",
+     "PO-table_mountain_2_puresky"
+    ],
+    "built": [
+     "SET-hermitage"
+    ],
+    "india_pack": [
+     "thatched_hut",
+     "havan_kund"
+    ],
+    "planned": [
+     "PLAN-025"
+    ],
+    "freesound": [
+     "FS-553453"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "14575-14579",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E04-14-01",
+   "scene": "sc14",
+   "dur": 18,
+   "chars": [
+    "@madri",
+    "@pandu"
+   ],
+   "beat": "setup",
+   "shot_type": "two_shot",
+   "panel": "madri_asks",
+   "camera": "Two-shot, 50mm, locked",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "Privately Madri tells Pandu her grief: she and Kunti are equal, yet she alone is childless.",
+   "frame": "@madri at frame left under a flowering tree, @pandu at frame right; three small boys play far behind them, out of focus.",
+   "motion": [
+    "0-9s: Madri speaks, eyes down.",
+    "9-18s: Pandu looks back at Kunti's hut, thinking."
+   ],
+   "sound": "Children's laughter far off, birds.",
+   "dialogue": [
+    {
+     "who": "@madri",
+     "line": "This is my great grief, that while Kunti and I are equal, I should be childless.",
+     "lang": "hi",
+     "lines": "14609-14611"
+    }
+   ],
+   "grade": "B",
+   "route": "3d",
+   "route_note": "Hero, dialogue, sacred or emotional shot: 3D rig in Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "assets": {
+    "megascans": [
+     "MS-975dd55b",
+     "MS-0bce5364"
+    ],
+    "polyhaven": [
+     "PO-pine_tree_01",
+     "PO-table_mountain_2_puresky"
+    ],
+    "built": [
+     "SET-hermitage"
+    ],
+    "india_pack": [
+     "thatched_hut",
+     "havan_kund"
+    ],
+    "freesound": [
+     "FS-614404"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "14603-14615",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E04-14-02",
+   "scene": "sc14",
+   "dur": 14,
+   "chars": [
+    "@kunti",
+    "@madri"
+   ],
+   "beat": "setup",
+   "shot_type": "two_shot",
+   "panel": "kunti_shares",
+   "camera": "Two-shot, 50mm, slow push-in",
+   "lens_mm": 50,
+   "camera_move": "slow push-in",
+   "action": "Asked by Pandu, Kunti readily tells Madri to think of a god.",
+   "frame": "@kunti at frame right taking @madri's hands at frame left, outside the hut, morning light.",
+   "motion": [
+    "0-14s: Kunti speaks; Madri's face opens."
+   ],
+   "sound": "Morning birds, a breeze.",
+   "dialogue": [
+    {
+     "who": "@kunti",
+     "line": "Think thou, without loss of time, of some celestial.",
+     "lang": "hi",
+     "lines": "14647-14648"
+    }
+   ],
+   "grade": "B",
+   "route": "3d",
+   "route_note": "Hero, dialogue, sacred or emotional shot: 3D rig in Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "assets": {
+    "megascans": [
+     "MS-975dd55b",
+     "MS-0bce5364"
+    ],
+    "polyhaven": [
+     "PO-pine_tree_01",
+     "PO-table_mountain_2_puresky"
+    ],
+    "built": [
+     "SET-hermitage"
+    ],
+    "india_pack": [
+     "thatched_hut",
+     "havan_kund"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "14646-14648",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E04-14-03",
+   "scene": "sc14",
+   "dur": 18,
+   "chars": [
+    "@ashvins",
+    "@madri",
+    "@nakula",
+    "@sahadeva"
+   ],
+   "beat": "reveal",
+   "shot_type": "sacred",
+   "panel": "the_ashvins",
+   "camera": "Locked symmetrical wide, 35mm",
+   "lens_mm": 35,
+   "camera_move": "locked",
+   "action": "Madri thinks of the twin Ashvins, who come in the dawn light; twin sons are born, and a voice says they will surpass the Ashvins in beauty.",
+   "frame": "Strictly symmetrical frame: the twin @ashvins, two radiant young physicians in dawn colours, mirror-placed at left and right; @madri at centre holding @nakula and @sahadeva (infant variants).",
+   "motion": [
+    "0-8s: two lights rise like twin morning stars.",
+    "8-12s: the twins take form and fade.",
+    "12-18s: Madri holds two babies; the voice speaks."
+   ],
+   "sound": "Twin bell tones a fifth apart; the voice from the sky.",
+   "dialogue": [
+    {
+     "who": "VO (voice from the sky)",
+     "line": "In energy and beauty these twins shall transcend even the twin Ashvins themselves.",
+     "lang": "hi",
+     "lines": "14652-14653"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero, dialogue, sacred or emotional shot: 3D rig in Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "assets": {
+    "megascans": [
+     "MS-975dd55b",
+     "MS-0bce5364"
+    ],
+    "polyhaven": [
+     "PO-pine_tree_01",
+     "PO-table_mountain_2_puresky"
+    ],
+    "built": [
+     "SET-hermitage",
+     "FX-sacred_ring",
+     "CAST-nakula",
+     "CAST-sahadeva"
+    ],
+    "india_pack": [
+     "thatched_hut",
+     "havan_kund"
+    ],
+    "freesound": [
+     "FS-671260"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "14648-14654",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E04-14-04",
+   "scene": "sc14",
+   "dur": 20,
+   "chars": [
+    "@pandu",
+    "@kunti",
+    "@madri",
+    "@yudhishthira",
+    "@bhima",
+    "@arjuna",
+    "@nakula",
+    "@sahadeva"
+   ],
+   "beat": "resolution",
+   "shot_type": "medium",
+   "panel": "five_named",
+   "camera": "Medium wide, 35mm, slow pull-back",
+   "lens_mm": 35,
+   "camera_move": "slow pull-back",
+   "action": "The rishis give the five their names, Yudhishthira, Bhimasena, Arjuna, Nakula and Sahadeva, and the boys, a year apart, grow up on the mountain like a cluster of lotuses.",
+   "frame": "Hermitage slope: five boys of graded ages in a row before the rishis (boy variants), @pandu, @kunti and @madri behind them, a lotus pool in the foreground.",
+   "motion": [
+    "0-10s: a rishi touches each boy's head in turn.",
+    "10-20s: pull back over the lotus pool; the five run off together."
+   ],
+   "sound": "Chant of blessing, boys' laughter, water.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero, dialogue, sacred or emotional shot: 3D rig in Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "assets": {
+    "megascans": [
+     "MS-975dd55b",
+     "MS-0bce5364"
+    ],
+    "polyhaven": [
+     "PO-pine_tree_01",
+     "PO-table_mountain_2_puresky"
+    ],
+    "built": [
+     "SET-hermitage",
+     "UE-Fab_Lotus_Swamp",
+     "CAST-yudhishthira",
+     "CAST-bhima",
+     "CAST-nakula"
+    ],
+    "india_pack": [
+     "thatched_hut",
+     "havan_kund"
+    ],
+    "freesound": [
+     "FS-553453",
+     "FS-826884"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "14658-14669, 14685-14695",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E04-15-01",
+   "scene": "sc15",
+   "dur": 12,
+   "chars": [
+    "@pandu",
+    "@madri"
+   ],
+   "beat": "setup",
+   "shot_type": "establishing_wide",
+   "panel": "spring_grove",
+   "camera": "Extreme wide, 24mm, slow drift",
+   "lens_mm": 24,
+   "camera_move": "slow drift",
+   "action": "Spring maddens every creature: the grove is in full flower, bees humming, kokilas singing over lotus pools. Pandu walks there alone with Madri.",
+   "frame": "Painted spring grove, flame-red palasa and gold champaka blossom, lotus pools; two tiny figures walking under the trees.",
+   "motion": [
+    "0-12s: drift through falling blossom toward the two small figures."
+   ],
+   "sound": "Bees, koel-like birdsong, water.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Grove plate driven from our UE layout render; Pandu and Madri are tiny 3D figures on top.",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "assets": {
+    "megascans": [
+     "MS-975dd55b",
+     "MS-0bce5364",
+     "MS-297473a0"
+    ],
+    "polyhaven": [
+     "PO-pine_tree_01",
+     "PO-table_mountain_2_puresky"
+    ],
+    "built": [
+     "SET-hermitage"
+    ],
+    "india_pack": [
+     "thatched_hut",
+     "havan_kund"
+    ],
+    "freesound": [
+     "FS-567502",
+     "FS-688203"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "14707-14721",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E04-15-02",
+   "scene": "sc15",
+   "dur": 16,
+   "chars": [
+    "@pandu",
+    "@madri"
+   ],
+   "beat": "twist",
+   "shot_type": "two_shot",
+   "panel": "madri_draws_back",
+   "camera": "Two-shot, 50mm, slow push-in",
+   "lens_mm": 50,
+   "camera_move": "slow push-in",
+   "action": "Pandu, forgetting the curse, reaches for Madri; she draws back, trembling, and shakes her head. Nothing more is shown.",
+   "frame": "@pandu at frame left reaching out an open hand; @madri at frame right stepping back under a blossoming branch, her hand raised, frightened.",
+   "motion": [
+    "0-8s: he reaches; she steps back.",
+    "8-16s: she shakes her head; his hand keeps coming; petals fall between them."
+   ],
+   "sound": "Birdsong thins; one low string.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero, dialogue, sacred or emotional shot: 3D rig in Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "assets": {
+    "megascans": [
+     "MS-975dd55b",
+     "MS-0bce5364"
+    ],
+    "polyhaven": [
+     "PO-pine_tree_01",
+     "PO-table_mountain_2_puresky"
+    ],
+    "built": [
+     "SET-hermitage"
+    ],
+    "india_pack": [
+     "thatched_hut",
+     "havan_kund"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "14720-14729",
+    "verdict": "changed"
+   }
+  },
+  {
+   "id": "E04-15-03",
+   "scene": "sc15",
+   "dur": 14,
+   "chars": [
+    "@pandu",
+    "@madri"
+   ],
+   "beat": "climax",
+   "shot_type": "sacred",
+   "panel": "the_curse_keeps",
+   "camera": "Locked medium wide, 35mm",
+   "lens_mm": 35,
+   "camera_move": "locked",
+   "action": "The sage's curse keeps its word: a pale cold light fills Pandu's outline and he sinks down out of frame. We see only Madri's face, and her cry.",
+   "frame": "Locked frame: @pandu's silhouette at frame left filling with pale cold light; @madri at frame right, hands to her mouth; blossoms hang still.",
+   "motion": [
+    "0-5s: the cold light rises through him.",
+    "5-9s: he sinks out of frame; the light goes out.",
+    "9-14s: Madri's face; her cry breaks the silence."
+   ],
+   "sound": "Total silence, then Madri's cry; birds burst away.",
+   "dialogue": [],
+   "grade": "S",
+   "route": "3d",
+   "route_note": "Hero, dialogue, sacred or emotional shot: 3D rig in Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "assets": {
+    "megascans": [
+     "MS-975dd55b",
+     "MS-0bce5364"
+    ],
+    "polyhaven": [
+     "PO-pine_tree_01",
+     "PO-table_mountain_2_puresky"
+    ],
+    "built": [
+     "SET-hermitage",
+     "FX-sacred_ring",
+     "FX-flash"
+    ],
+    "india_pack": [
+     "thatched_hut",
+     "havan_kund"
+    ],
+    "freesound": [
+     "FS-661261"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "14730-14738",
+    "verdict": "changed"
+   }
+  },
+  {
+   "id": "E04-15-04",
+   "scene": "sc15",
+   "dur": 20,
+   "chars": [
+    "@madri",
+    "@kunti"
+   ],
+   "beat": "reaction",
+   "shot_type": "two_shot",
+   "panel": "madri_chooses",
+   "camera": "Two-shot, 50mm, locked, Madri left, Kunti right",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "Kunti runs in, leaving the children back; both claim the right to follow him; Madri asks Kunti to raise her sons as her own.",
+   "frame": "@madri kneeling at frame left in the grass (Pandu is out of frame below her), @kunti at frame right on her knees facing her; the boys' small shapes far back, held by a rishi.",
+   "motion": [
+    "0-6s: Kunti runs in and drops to her knees.",
+    "6-14s: Kunti speaks; Madri answers.",
+    "14-20s: Kunti bows her head; she agrees."
+   ],
+   "sound": "Grove, weeping, children's voices far back.",
+   "dialogue": [
+    {
+     "who": "@madri",
+     "line": "Come hither alone, O Kunti, and let the children stay there.",
+     "lang": "hi",
+     "lines": "14741-14742"
+    },
+    {
+     "who": "@kunti",
+     "line": "I am the older of his wedded wives. I must follow our lord.",
+     "lang": "hi",
+     "lines": "14762-14764"
+    },
+    {
+     "who": "@madri",
+     "line": "Thou, O Kunti, shalt be able to bring my sons up as if they were thine.",
+     "lang": "hi",
+     "lines": "14773-14774"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero, dialogue, sacred or emotional shot: 3D rig in Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "assets": {
+    "megascans": [
+     "MS-975dd55b",
+     "MS-0bce5364"
+    ],
+    "polyhaven": [
+     "PO-pine_tree_01",
+     "PO-table_mountain_2_puresky"
+    ],
+    "built": [
+     "SET-hermitage"
+    ],
+    "india_pack": [
+     "thatched_hut",
+     "havan_kund"
+    ],
+    "mixamo": [
+     "MX-Crying_fbx_Crying",
+     "MX-Pro_Magic_Pack_zip_Standing_Run_Forward"
+    ],
+    "planned": [
+     "PLAN-086"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "14738-14778",
+    "verdict": "dramatised"
+   }
+  },
+  {
+   "id": "E04-15-05",
+   "scene": "sc15",
+   "dur": 18,
+   "chars": [
+    "@kunti",
+    "@madri",
+    "@yudhishthira",
+    "@bhima",
+    "@arjuna",
+    "@nakula",
+    "@sahadeva"
+   ],
+   "beat": "resolution",
+   "shot_type": "sacred",
+   "panel": "light_of_the_pyre",
+   "camera": "Locked symmetrical medium, 50mm",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "At dusk the funeral fire is seen only as gold light on the faces of Kunti and the five boys. Madri walks into the light and out of frame. Sparks rise over the hundred peaks; cut to black.",
+   "frame": "Symmetrical frame: @kunti at centre in white with the five boys around her, all lit warm gold from an unseen fire before them; @madri in white walking away from camera into the glow at frame centre.",
+   "motion": [
+    "0-8s: the glow breathes on their faces.",
+    "8-13s: Madri walks into the light and is gone.",
+    "13-18s: sparks rise into the night sky over the peaks; fade to black."
+   ],
+   "sound": "Fire roar held low, a single conch far off, then silence.",
+   "dialogue": [],
+   "grade": "S",
+   "route": "3d",
+   "route_note": "Hero, dialogue, sacred or emotional shot: 3D rig in Blender 5.3 + UE 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "assets": {
+    "megascans": [
+     "MS-975dd55b",
+     "MS-0bce5364"
+    ],
+    "polyhaven": [
+     "PO-pine_tree_01",
+     "PO-table_mountain_2_puresky"
+    ],
+    "built": [
+     "SET-hermitage",
+     "UE-TorchFire"
+    ],
+    "india_pack": [
+     "thatched_hut",
+     "havan_kund"
+    ],
+    "planned": [
+     "PLAN-086"
+    ],
+    "freesound": [
+     "FS-779877",
+     "FS-78974"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "14782-14784, 14856-14859",
+    "verdict": "dramatised"
+   }
+  }
+ ]
+}

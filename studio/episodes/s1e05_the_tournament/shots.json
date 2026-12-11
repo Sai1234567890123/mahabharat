@@ -1,0 +1,3879 @@
+{
+ "episode": "s1e05_the_tournament",
+ "season": 1,
+ "ep": 5,
+ "title": "The Tournament",
+ "runtime_s": 1200,
+ "aspect": "16:9 with 9:16 safe centre band",
+ "source": "Ganguli, Adi Parva (mahabharat-research/source/B01-adi.txt) lines 15320-16522 (B01C131-B01C140)",
+ "location": "Hastinapura and its new tournament arena, a forest clearing, the Ganga bank, and Drupada's capital in Panchala; Vedic-era material culture",
+ "scenes": [
+  {
+   "id": "sc01",
+   "title": "The Ball in the Well",
+   "dur_s": 80,
+   "lines": "15519-15573",
+   "verdict": "canon",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "world_code": "HST",
+   "location": "A dry well in open ground just outside Hastinapura's walls, midday",
+   "screen_direction": "Princes LEFT around the well facing right; Drona enters RIGHT facing left"
+  },
+  {
+   "id": "sc02",
+   "title": "Rice-Water for Milk",
+   "dur_s": 70,
+   "lines": "15577-15627",
+   "verdict": "canon",
+   "matched_ue5_world": "/Game/Unbuilt/L_Hermitage",
+   "world_code": "VYC",
+   "location": "Flashback: a poor Brahmana hermitage (Drona tells Bhishma), dusk and lamp light",
+   "screen_direction": "Bhishma LEFT facing right; Drona RIGHT facing left (frame story)"
+  },
+  {
+   "id": "sc03",
+   "title": "Know Me for Thy Friend",
+   "dur_s": 80,
+   "lines": "15448-15488, 15633-15670",
+   "verdict": "canon",
+   "matched_ue5_world": "/Game/Unbuilt/L_Panchala",
+   "world_code": "PNC",
+   "location": "Flashback: Drupada's throne hall in the northern Panchala capital; return to Bhishma's hall",
+   "screen_direction": "Drupada LEFT on the throne facing right; Drona RIGHT facing left, below him"
+  },
+  {
+   "id": "sc04",
+   "title": "The Vow and the Dark",
+   "dur_s": 80,
+   "lines": "15682-15744",
+   "verdict": "canon",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "world_code": "HST",
+   "location": "Drona's teaching ground and house in Hastinapura, day then night",
+   "screen_direction": "Drona LEFT facing right; pupils RIGHT facing left; at night Arjuna alone, centre"
+  },
+  {
+   "id": "sc05",
+   "title": "The Clay Teacher",
+   "dur_s": 75,
+   "lines": "15748-15766",
+   "verdict": "canon",
+   "matched_ue5_world": "/Game/ForestRuins/L_ForestRuins",
+   "world_code": "KMY",
+   "location": "Drona's gate, then a deep forest clearing",
+   "screen_direction": "Drona LEFT facing right; Ekalavya RIGHT facing left (refusal); in the forest Ekalavya faces the clay image screen left"
+  },
+  {
+   "id": "sc06",
+   "title": "Seven Arrows",
+   "dur_s": 70,
+   "lines": "15770-15804",
+   "verdict": "dramatised",
+   "matched_ue5_world": "/Game/ForestRuins/L_ForestRuins",
+   "world_code": "KMY",
+   "location": "Hunting woods; then Drona's house at night",
+   "screen_direction": "Pandavas LEFT facing right; Ekalavya RIGHT facing left"
+  },
+  {
+   "id": "sc07",
+   "title": "The Thumb",
+   "dur_s": 90,
+   "lines": "15808-15834",
+   "verdict": "canon",
+   "matched_ue5_world": "/Game/ForestRuins/L_ForestRuins",
+   "world_code": "KMY",
+   "location": "Ekalavya's forest clearing with the clay image, late afternoon",
+   "screen_direction": "Drona and Arjuna LEFT facing right; Ekalavya RIGHT facing left; never cross"
+  },
+  {
+   "id": "sc08",
+   "title": "The Vulture's Head",
+   "dur_s": 85,
+   "lines": "15838-15916",
+   "verdict": "canon",
+   "matched_ue5_world": "/Game/Unbuilt/L_Arena",
+   "world_code": "ARN",
+   "location": "Drona's practice ground beside the arena site; a tall tree with an artificial vulture",
+   "screen_direction": "Pupils LEFT facing right toward the tree; tree and bird RIGHT; Drona behind the archer, LEFT"
+  },
+  {
+   "id": "sc09",
+   "title": "The Crocodile",
+   "dur_s": 70,
+   "lines": "15920-15948",
+   "verdict": "canon",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "world_code": "GNG",
+   "location": "The Ganga bank at morning, Drona bathing waist-deep",
+   "screen_direction": "Pupils on the bank LEFT facing right; Drona and the crocodile in the water RIGHT"
+  },
+  {
+   "id": "sc10",
+   "title": "The Arena",
+   "dur_s": 75,
+   "lines": "15960-16039",
+   "verdict": "dramatised",
+   "matched_ue5_world": "/Game/Unbuilt/L_Arena",
+   "world_code": "ARN",
+   "location": "The new arena outside Hastinapura, festival day",
+   "screen_direction": "Royal box LEFT facing right over the floor; Kunti and Gandhari's gallery RIGHT; princes cross the floor"
+  },
+  {
+   "id": "sc11",
+   "title": "Two Maces, One Archer",
+   "dur_s": 80,
+   "lines": "16051-16115",
+   "verdict": "dramatised",
+   "matched_ue5_world": "/Game/Unbuilt/L_Arena",
+   "world_code": "ARN",
+   "location": "Arena floor, afternoon",
+   "screen_direction": "Bhima LEFT facing right; Duryodhana RIGHT facing left; Aswatthaman between. Arjuna enters LEFT"
+  },
+  {
+   "id": "sc12",
+   "title": "Thunder at the Gate",
+   "dur_s": 80,
+   "lines": "16119-16190",
+   "verdict": "canon",
+   "matched_ue5_world": "/Game/Unbuilt/L_Arena",
+   "world_code": "ARN",
+   "location": "Arena floor and the competitors' gate, late afternoon",
+   "screen_direction": "Arjuna and Drona LEFT facing right; Karna RIGHT facing left, sun behind Karna (bible lock)"
+  },
+  {
+   "id": "sc13",
+   "title": "Sun Against Cloud",
+   "dur_s": 90,
+   "lines": "16194-16243",
+   "verdict": "canon",
+   "matched_ue5_world": "/Game/Unbuilt/L_Arena",
+   "world_code": "ARN",
+   "location": "Arena floor under a split sky: cloud over Arjuna, sun over Karna",
+   "screen_direction": "Arjuna LEFT under cloud facing right; Karna RIGHT in sunlight facing left; Kripa between, upstage"
+  },
+  {
+   "id": "sc14",
+   "title": "The Charioteer's Son",
+   "dur_s": 80,
+   "lines": "16255-16314",
+   "verdict": "canon",
+   "matched_ue5_world": "/Game/Unbuilt/L_Arena",
+   "world_code": "ARN",
+   "location": "Arena floor at sunset, then lamps",
+   "screen_direction": "Karna and Adhiratha RIGHT; Bhima LEFT facing right; Duryodhana rises RIGHT facing left"
+  },
+  {
+   "id": "sc15",
+   "title": "Drona's Fee",
+   "dur_s": 95,
+   "lines": "16326-16519",
+   "verdict": "dramatised",
+   "matched_ue5_world": "/Game/Unbuilt/L_Panchala",
+   "world_code": "PNC",
+   "location": "Drupada's capital in northern Panchala, then Drona's camp outside it",
+   "screen_direction": "Kuru princes LEFT facing right; Drupada RIGHT facing left; at the end Drona LEFT, Drupada RIGHT"
+  }
+ ],
+ "shots": [
+  {
+   "id": "E05-01-01",
+   "scene": "sc01",
+   "dur": 14,
+   "chars": [
+    "@yudhishthira",
+    "@bhima",
+    "@arjuna",
+    "@duryodhana"
+   ],
+   "beat": "hook",
+   "shot_type": "establishing_wide",
+   "panel": "ball_game_outside_walls",
+   "camera": "Extreme wide, 24mm, slow crane down from the city wall to the field",
+   "lens_mm": 24,
+   "camera_move": "slow crane down",
+   "action": "Boy princes play with a ball on open ground below Hastinapura's walls; the ball bounces away and drops into a dry well.",
+   "frame": "Extreme wide at midday. The white walls and gold domes of Hastinapura fill the top third. On a dusty field below, a dozen boys in white dhotis chase a leather ball; a low round stone well with no rope sits RIGHT of centre. Figures are 6 percent of frame height. The princes are teenagers here (young-age variants of their passports). Young-look note: @arjuna at about 16, beardless, slimmer, plain white training dhoti and leather finger-guard, no crown or war armour; younger take on the locked look, passport unchanged.",
+   "motion": [
+    "0-8s: crane down from wall to field, the boys run left to right after the ball.",
+    "8-14s: the ball bounces once on the well's lip and drops out of sight; the boys stop."
+   ],
+   "sound": "Wind over dry grass, boys' shouts in the distance, the thud of the ball, a hollow knock as it falls.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Wide of city wall and field with tiny figures: drive from our Unreal L_Hastinapur layout render (depth + first frame); the well and the ball's drop stay 3D and are composited on top.",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "assets": {
+    "built": [
+     "HST-wall_section",
+     "HST-gate_arch"
+    ],
+    "megascans": [
+     "MS-24ce4dc5",
+     "MS-4da7a4fb"
+    ],
+    "freesound": [
+     "FS-422581"
+    ],
+    "planned": [
+     "PLAN-025"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "15519-15523",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E05-01-02",
+   "scene": "sc01",
+   "dur": 16,
+   "chars": [
+    "@yudhishthira",
+    "@bhima",
+    "@arjuna",
+    "@nakula",
+    "@sahadeva",
+    "@duryodhana"
+   ],
+   "beat": "setup",
+   "shot_type": "medium",
+   "panel": "princes_round_the_well",
+   "camera": "Medium group, 35mm, from inside the well's rim looking up, slow push-in",
+   "lens_mm": 35,
+   "camera_move": "slow push-in",
+   "action": "The princes lean over the well, reach and fail, then look at each other, ashamed.",
+   "frame": "Low angle from the well's dark mouth up at a ring of boys' faces against a bright sky: @yudhishthira calm, @bhima reaching down with a long arm, @duryodhana scowling. Dry stone lining, a few roots. The princes are teenagers here (young-age variants of their passports). Young-look note: @arjuna at about 16, beardless, slimmer, plain white training dhoti and leather finger-guard, no crown or war armour; younger take on the locked look, passport unchanged.",
+   "motion": [
+    "0-8s: arms and sticks reach down past camera and fall short.",
+    "8-16s: the faces pull back one by one; the boys glance sideways at each other."
+   ],
+   "sound": "Stone echo, boys' breathing, a stick scraping stone.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero on screen, dialogue or action: 3D rig in Blender 5.3 + Unreal 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "assets": {
+    "sketchfab": [
+     "SK-f414323754"
+    ],
+    "megascans": [
+     "MS-cdc2105c"
+    ],
+    "mixamo": [
+     "MX-Pro_Longbow_Pack_zip_unarmed_idle_01"
+    ],
+    "freesound": [
+     "FS-653946"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "15523-15526",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E05-01-03",
+   "scene": "sc01",
+   "dur": 18,
+   "chars": [
+    "@drona",
+    "@yudhishthira"
+   ],
+   "beat": "twist",
+   "shot_type": "two_shot",
+   "panel": "the_lean_brahmana",
+   "camera": "Two-shot, 50mm, static, Drona enters frame RIGHT",
+   "lens_mm": 50,
+   "camera_move": "static",
+   "action": "A lean dark old Brahmana who has just finished his rites steps up, smiles a little, and mocks their Kshatriya skill.",
+   "frame": "@drona RIGHT facing left: dark, lean, old, grey matted hair tied up, a white sacred thread, a faded white dhoti, ash marks from the fire rite, a grass bundle in one hand. @yudhishthira LEFT facing right, boy, palms joined. The well between them.",
+   "motion": [
+    "0-6s: Drona walks into frame and stops by the well.",
+    "6-18s: he speaks, a small smile; he takes off his ring and drops it into the well."
+   ],
+   "sound": "Footsteps on dry earth, the faint ring clink as it drops, wind.",
+   "dialogue": [
+    {
+     "who": "@drona",
+     "line": "Shame on your Kshatriya might! Promise me a dinner, and with these blades of grass I will bring up the ball, and this ring too.",
+     "lang": "hi",
+     "lines": "15533-15537"
+    },
+    {
+     "who": "@yudhishthira",
+     "line": "With Kripa's leave, take from us what will last thee for life!",
+     "lang": "hi",
+     "lines": "15539-15541"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero on screen, dialogue or action: 3D rig in Blender 5.3 + Unreal 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "assets": {
+    "megascans": [
+     "MS-24ce4dc5",
+     "MS-4da7a4fb"
+    ],
+    "mixamo": [
+     "MX-Talking_fbx_Talking"
+    ],
+    "freesound": [
+     "FS-653946"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "15527-15541",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E05-01-04",
+   "scene": "sc01",
+   "dur": 18,
+   "chars": [
+    "@drona"
+   ],
+   "beat": "action",
+   "shot_type": "insert",
+   "panel": "grass_chain",
+   "camera": "Insert, 85mm macro, tilt down the shaft of the well",
+   "lens_mm": 85,
+   "camera_move": "tilt down",
+   "action": "Drona charges blades of grass with a mantra and throws them one into the next, a chain that lifts the ball; then one arrow brings up the ring.",
+   "frame": "Tight on @drona's fingers holding long kusha grass blades, a faint white shimmer along each blade; below, the dark well and a pale ball at the bottom.",
+   "motion": [
+    "0-6s: he whispers; a soft white glow runs along the blades.",
+    "6-13s: blade pierces ball, blade pierces blade, a green chain rises out of the dark.",
+    "13-18s: an arrow drops and comes back up with the ring on its tip."
+   ],
+   "sound": "A low mantra hum, soft thuck of each blade, the arrow's whisper.",
+   "dialogue": [],
+   "grade": "S",
+   "route": "3d",
+   "route_note": "Hero on screen, dialogue or action: 3D rig in Blender 5.3 + Unreal 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "assets": {
+    "megascans": [
+     "MS-4da7a4fb"
+    ],
+    "sketchfab": [
+     "SK-f414323754"
+    ],
+    "built": [
+     "FX-sacred_ring"
+    ],
+    "freesound": [
+     "FS-534940",
+     "FS-521242"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "15543-15561",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E05-01-05",
+   "scene": "sc01",
+   "dur": 14,
+   "chars": [
+    "@drona",
+    "@yudhishthira",
+    "@arjuna",
+    "@bhima"
+   ],
+   "beat": "resolution",
+   "shot_type": "medium",
+   "panel": "describe_me_to_bhishma",
+   "camera": "Medium, 50mm, slow push-in on Drona",
+   "lens_mm": 50,
+   "camera_move": "slow push-in",
+   "action": "The boys bow and ask who he is; he tells them to go to Bhishma and describe him.",
+   "frame": "@drona holds out the ring on the arrow to the boys, who bow before him; @arjuna's eyes fixed on the bow in Drona's hand rather than the ring. Young-look note: @arjuna at about 16, beardless, slimmer, plain white training dhoti and leather finger-guard, no crown or war armour; younger take on the locked look, passport unchanged.",
+   "motion": [
+    "0-7s: the boys bow; Drona hands back the ring.",
+    "7-14s: he points toward the city; the boys run off LEFT."
+   ],
+   "sound": "Boys' running feet, wind, a distant gate bell.",
+   "dialogue": [
+    {
+     "who": "@drona",
+     "line": "Go to Bhishma and describe my likeness and my skill. The mighty one will know me.",
+     "lang": "hi",
+     "lines": "15567-15569"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero on screen, dialogue or action: 3D rig in Blender 5.3 + Unreal 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "assets": {
+    "built": [
+     "HST-gate_arch"
+    ],
+    "mixamo": [
+     "MX-Quick_Formal_Bow_fbx_Quick_Formal_Bow"
+    ],
+    "freesound": [
+     "FS-422581"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "15562-15573",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E05-02-01",
+   "scene": "sc02",
+   "dur": 12,
+   "chars": [
+    "@bhishma",
+    "@drona"
+   ],
+   "beat": "setup",
+   "shot_type": "two_shot",
+   "panel": "bhishma_welcomes_drona",
+   "camera": "Two-shot, 35mm, slow arc around them",
+   "lens_mm": 35,
+   "camera_move": "slow arc",
+   "action": "Bhishma comes in person, welcomes Drona into the palace and asks why he has come to Hastinapura.",
+   "frame": "A white marble hall with lamp pillars. @bhishma LEFT facing right, white-haired, white robes, joined palms; @drona RIGHT facing left, the same faded white dhoti, seated on a low cushion offered to him.",
+   "motion": [
+    "0-6s: slow arc from Bhishma's shoulder toward Drona.",
+    "6-12s: Drona lifts his eyes and begins to speak."
+   ],
+   "sound": "Hall reverb, oil lamps, a far court murmur.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero on screen, dialogue or action: 3D rig in Blender 5.3 + Unreal 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Hermitage",
+   "assets": {
+    "built": [
+     "HST-throne_hall",
+     "HST-lamp_pillar"
+    ],
+    "mixamo": [
+     "MX-Sitting_Talking_fbx_Sitting_Talking"
+    ],
+    "freesound": [
+     "FS-734665"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "15569-15577",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E05-02-02",
+   "scene": "sc02",
+   "dur": 14,
+   "chars": [
+    "@drona",
+    "@drupada"
+   ],
+   "beat": "setup",
+   "shot_type": "medium",
+   "panel": "two_boys_one_promise",
+   "camera": "Medium, 35mm, painted-flashback grade, slow push-in",
+   "lens_mm": 35,
+   "camera_move": "slow push-in",
+   "action": "Flashback: two boys study together at a hermitage; the prince Drupada tells Drona the kingdom will be his one day.",
+   "frame": "Warm ochre flashback grade. A thatched hermitage under a tree; two boys with matted hair in bark-cloth sit with bows across their knees: boy @drona LEFT listening, boy @drupada RIGHT laughing, a gold bead at his throat marking him a prince (boy age variants of both passports).",
+   "motion": [
+    "0-7s: the boys shoot at a straw target together.",
+    "7-14s: boy Drupada puts an arm round Drona and speaks; Drona smiles."
+   ],
+   "sound": "Birds, a fire altar crackle, boys' laughter, soft drone under it.",
+   "dialogue": [
+    {
+     "who": "@drupada",
+     "line": "When my father makes me king of the Panchalas, the kingdom shall be thine. This is my solemn promise.",
+     "lang": "hi",
+     "lines": "15587-15590"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero on screen, dialogue or action: 3D rig in Blender 5.3 + Unreal 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Hermitage",
+   "assets": {
+    "built": [
+     "SET-hermitage"
+    ],
+    "megascans": [
+     "MS-9bf89b93"
+    ],
+    "mixamo": [
+     "MX-Sitting_Talking_fbx_Sitting_Talking"
+    ],
+    "freesound": [
+     "FS-422581",
+     "FS-686832"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "15577-15594",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E05-02-03",
+   "scene": "sc02",
+   "dur": 16,
+   "chars": [
+    "@drona",
+    "@kripi",
+    "@ashvatthama"
+   ],
+   "beat": "reaction",
+   "shot_type": "medium",
+   "panel": "rich_boys_milk",
+   "camera": "Medium, 50mm, static, flashback grade",
+   "lens_mm": 50,
+   "camera_move": "static",
+   "action": "Years later, the child Aswatthaman sees rich boys drinking milk and cries; Drona has no cow.",
+   "frame": "A poor hut doorway at dusk. @kripi (short hair, plain white cloth) holds @ashvatthama, a small boy crying (child age variant); beyond a fence, rich boys drink from brass cups. @drona stands apart in the doorway, empty-handed.",
+   "motion": [
+    "0-8s: the boy points at the cups and cries.",
+    "8-16s: Drona turns away and walks out to beg for a cow; the light drops."
+   ],
+   "sound": "A child's crying, a dog far off, evening insects.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero on screen, dialogue or action: 3D rig in Blender 5.3 + Unreal 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Hermitage",
+   "assets": {
+    "sketchfab": [
+     "SK-6366839b2e"
+    ],
+    "built": [
+     "SET-hermitage"
+    ],
+    "freesound": [
+     "FS-686832",
+     "FS-351181"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "15598-15615",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E05-02-04",
+   "scene": "sc02",
+   "dur": 16,
+   "chars": [
+    "@ashvatthama"
+   ],
+   "beat": "twist",
+   "shot_type": "hero_closeup",
+   "panel": "rice_water_dance",
+   "camera": "Close-up, 85mm, slow push-in on the child",
+   "lens_mm": 85,
+   "camera_move": "slow push-in",
+   "action": "Playmates give the boy water mixed with rice flour; he thinks it is milk and dances for joy while they laugh.",
+   "frame": "@ashvatthama as a small boy (child age variant), a clay cup of cloudy white water at his lips, a milk moustache, eyes shining; the playmates out of focus behind, grinning.",
+   "motion": [
+    "0-6s: he gulps from the cup.",
+    "6-16s: he spins and dances, arms out; the laughter around him grows."
+   ],
+   "sound": "Children's laughter, little bare feet slapping earth, a clay cup set down.",
+   "dialogue": [
+    {
+     "who": "@ashvatthama",
+     "line": "I have taken milk! I have taken milk!",
+     "lang": "hi",
+     "lines": "15618"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "route_note": "Hero on screen, dialogue or action: 3D rig in Blender 5.3 + Unreal 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Hermitage",
+   "assets": {
+    "megascans": [
+     "MS-031c9f53"
+    ],
+    "freesound": [
+     "FS-686832"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "15615-15624",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E05-02-05",
+   "scene": "sc02",
+   "dur": 12,
+   "chars": [
+    "@drona"
+   ],
+   "beat": "resolution",
+   "shot_type": "hero_closeup",
+   "panel": "drona_shamed",
+   "camera": "Close-up, 85mm, static, dusk light on one side of his face",
+   "lens_mm": 85,
+   "camera_move": "static",
+   "action": "Drona watches his son dance, hears the mockery, and resolves to go to his old friend the king.",
+   "frame": "@drona's face half in shadow in the doorway, jaw set, eyes wet but hard; the dancing child a blur of light behind.",
+   "motion": [
+    "0-6s: hold on his face as the laughter continues.",
+    "6-12s: his eyes close; the laughter fades to silence."
+   ],
+   "sound": "Laughter fading, a single low drone note.",
+   "dialogue": [
+    {
+     "who": "@drona",
+     "line": "Fie upon the poor Drona, whose son drinks rice-water for milk.",
+     "lang": "hi",
+     "lines": "15621-15623"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "route_note": "Hero on screen, dialogue or action: 3D rig in Blender 5.3 + Unreal 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Hermitage",
+   "assets": {
+    "built": [
+     "SET-hermitage"
+    ],
+    "freesound": [
+     "FS-473854"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "15619-15630",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E05-03-01",
+   "scene": "sc03",
+   "dur": 14,
+   "chars": [
+    "@drona",
+    "@kripi",
+    "@ashvatthama"
+   ],
+   "beat": "setup",
+   "shot_type": "establishing_wide",
+   "panel": "panchala_capital_gate",
+   "camera": "Extreme wide, 24mm, slow push-in toward the palace",
+   "lens_mm": 24,
+   "camera_move": "slow push-in",
+   "action": "Drona walks with his wife and child into the Panchala capital, toward the palace of his boyhood friend.",
+   "frame": "Extreme wide, flashback grade. A walled city of white stucco and crimson banners on a river plain; a small family of three on the dusty approach road, figures 4 percent of frame height.",
+   "motion": [
+    "0-14s: slow push-in; the three walk toward the gate; banners ripple."
+   ],
+   "sound": "Wind, distant city drums, cart wheels.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Wide of the Panchala city and road with tiny figures: drive from our Unreal layout render of the Panchala kit (redressed Hastinapur gate and walls, depth + first frame); the three walking figures stay 3D on top.",
+   "matched_ue5_world": "/Game/Unbuilt/L_Panchala",
+   "assets": {
+    "built": [
+     "HST-gate_arch",
+     "HST-wall_section"
+    ],
+    "megascans": [
+     "MS-24ce4dc5"
+    ],
+    "freesound": [
+     "FS-686832"
+    ],
+    "planned": [
+     "PLAN-025"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "15627-15633",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E05-03-02",
+   "scene": "sc03",
+   "dur": 18,
+   "chars": [
+    "@drupada",
+    "@drona"
+   ],
+   "beat": "twist",
+   "shot_type": "over_shoulder",
+   "panel": "know_me_for_thy_friend",
+   "camera": "Over-the-shoulder from behind Drona, 50mm, slow push-in on the throne",
+   "lens_mm": 50,
+   "camera_move": "slow push-in",
+   "action": "Drona says 'Know me for thy friend'; Drupada frowns, laughs in derision, and refuses him.",
+   "frame": "From behind @drona's shoulder (RIGHT, facing left) up a flight of steps to @drupada LEFT on a crimson-and-gold throne, facing right: a proud young king, rich silks, a jewelled crown, courtiers at the edges in shadow.",
+   "motion": [
+    "0-5s: Drona speaks, arms half open.",
+    "5-18s: Drupada's brows contract; he laughs and leans back."
+   ],
+   "sound": "Hall reverb, a courtier's cough, Drupada's laugh echoing.",
+   "dialogue": [
+    {
+     "who": "@drona",
+     "line": "O tiger among men, know me for thy friend!",
+     "lang": "hi",
+     "lines": "15633"
+    },
+    {
+     "who": "@drupada",
+     "line": "Great kings can never be friends with such luckless and poor men as thou.",
+     "lang": "hi",
+     "lines": "15462-15464"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "route_note": "Hero on screen, dialogue or action: 3D rig in Blender 5.3 + Unreal 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Panchala",
+   "assets": {
+    "sketchfab": [
+     "SK-7c37befafb"
+    ],
+    "megascans": [
+     "MS-95d8b617"
+    ],
+    "ambientcg": [
+     "AM-Metal048A"
+    ],
+    "mixamo": [
+     "MX-Standing_Arguing_fbx_Standing_Arguing"
+    ],
+    "freesound": [
+     "FS-438385"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "15455-15462, 15633-15636",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E05-03-03",
+   "scene": "sc03",
+   "dur": 18,
+   "chars": [
+    "@drupada"
+   ],
+   "beat": "twist",
+   "shot_type": "hero_closeup",
+   "panel": "time_wears_friendship",
+   "camera": "Close-up, 85mm, low angle, slow push-in",
+   "lens_mm": 85,
+   "camera_move": "slow push-in",
+   "action": "Drupada lectures him: time wears friendship away; there is no friendship between rich and poor, king and not-king; he remembers no promise.",
+   "frame": "@drupada in close-up from below, lit by gold lamp light, one ringed hand lifted dismissively, a cold half-smile.",
+   "motion": [
+    "0-10s: he speaks, calm and amused.",
+    "10-18s: he waves a hand: food and a night's shelter, nothing more."
+   ],
+   "sound": "Low hall drone, his voice close and dry.",
+   "dialogue": [
+    {
+     "who": "@drupada",
+     "line": "Time, that wears out everything, wears out friendship too.",
+     "lang": "hi",
+     "lines": "15465-15466"
+    },
+    {
+     "who": "@drupada",
+     "line": "I do not remember ever having promised thee my kingdom. I can give thee food and shelter for one night.",
+     "lang": "hi",
+     "lines": "15652-15654"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "route_note": "Hero on screen, dialogue or action: 3D rig in Blender 5.3 + Unreal 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Panchala",
+   "assets": {
+    "sketchfab": [
+     "SK-7c37befafb"
+    ],
+    "ambientcg": [
+     "AM-Metal048A"
+    ],
+    "freesound": [
+     "FS-438385"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "15465-15479, 15652-15654",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E05-03-04",
+   "scene": "sc03",
+   "dur": 14,
+   "chars": [
+    "@drona"
+   ],
+   "beat": "reaction",
+   "shot_type": "hero_closeup",
+   "panel": "drona_vow",
+   "camera": "Extreme close-up, 85mm, static",
+   "lens_mm": 85,
+   "camera_move": "static",
+   "action": "Drona says nothing; he makes up his mind, turns and leaves with his wife and son.",
+   "frame": "@drona's eyes only, lit from the side by a lamp, the throne a red blur behind; a single breath.",
+   "motion": [
+    "0-8s: hold; his gaze hardens.",
+    "8-14s: he turns away; the frame falls to shadow."
+   ],
+   "sound": "Silence, then one deep drum stroke as he turns.",
+   "dialogue": [],
+   "grade": "S",
+   "route": "3d",
+   "route_note": "Hero on screen, dialogue or action: 3D rig in Blender 5.3 + Unreal 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Panchala",
+   "assets": {
+    "ambientcg": [
+     "AM-Metal048A"
+    ],
+    "freesound": [
+     "FS-679720"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "15483-15488, 15654-15655",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E05-03-05",
+   "scene": "sc03",
+   "dur": 16,
+   "chars": [
+    "@bhishma",
+    "@drona"
+   ],
+   "beat": "resolution",
+   "shot_type": "two_shot",
+   "panel": "string_thy_bow",
+   "camera": "Two-shot, 35mm, back in Hastinapura's hall, slow push-in",
+   "lens_mm": 35,
+   "camera_move": "slow push-in",
+   "action": "Back in Bhishma's hall, Drona finishes his story; Bhishma tells him to string his bow and teach the princes, and gives him the Kurus' wealth.",
+   "frame": "Present-day grade, white marble hall. @bhishma LEFT rises and places a hand on his heart; @drona RIGHT seated, looking up.",
+   "motion": [
+    "0-8s: Bhishma rises and speaks.",
+    "8-16s: Drona bows his head."
+   ],
+   "sound": "Hall reverb, lamps, a conch far off.",
+   "dialogue": [
+    {
+     "who": "@drona",
+     "line": "Insulted by Drupada, I have come to the Kurus for intelligent and docile pupils.",
+     "lang": "hi",
+     "lines": "15655-15657"
+    },
+    {
+     "who": "@bhishma",
+     "line": "String thy bow, O Brahmana, and make the Kuru princes accomplished in arms.",
+     "lang": "hi",
+     "lines": "15662-15664"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero on screen, dialogue or action: 3D rig in Blender 5.3 + Unreal 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Panchala",
+   "assets": {
+    "built": [
+     "HST-throne_hall",
+     "HST-lamp_pillar"
+    ],
+    "mixamo": [
+     "MX-Talking_fbx_Talking"
+    ],
+    "freesound": [
+     "FS-734665"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "15655-15670",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E05-04-01",
+   "scene": "sc04",
+   "dur": 16,
+   "chars": [
+    "@drona",
+    "@yudhishthira",
+    "@bhima",
+    "@arjuna",
+    "@nakula",
+    "@sahadeva",
+    "@duryodhana",
+    "@karna",
+    "@ashvatthama"
+   ],
+   "beat": "setup",
+   "shot_type": "wide_action",
+   "panel": "pupils_at_drona_feet",
+   "camera": "Wide, 28mm, slow crane down over the teaching ground",
+   "lens_mm": 28,
+   "camera_move": "slow crane down",
+   "action": "Drona takes all the princes as pupils; among them, at the back, is the young charioteer's son Karna.",
+   "frame": "A raked-earth training ground with bow racks and straw targets beside Drona's new house. @drona seated on a stone platform; kneeling princes in rows touch his feet: @yudhishthira, @bhima, @arjuna, @duryodhana. At the back, apart, @karna kneels with @ashvatthama nearby. The princes are teenagers here (young-age variants of their passports). Young-look note: @arjuna at about 16, beardless, slimmer, plain white training dhoti and leather finger-guard, no crown or war armour; younger take on the locked look, passport unchanged. Young-look note: @karna at about 17, beardless with a first line of moustache, his natural gold body-mail (kavacha) and gold ear-rings (kundala) present as Ganguli 16147 says, no crown; younger take on the locked look, passport unchanged (the adult passport's bare earlobes come later).",
+   "motion": [
+    "0-8s: crane down as each boy touches Drona's feet.",
+    "8-16s: settle on Drona looking over them."
+   ],
+   "sound": "Morning birds, rustle of cloth, a bow rack creaking.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero on screen, dialogue or action: 3D rig in Blender 5.3 + Unreal 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "assets": {
+    "planned": [
+     "PLAN-020",
+     "PLAN-037"
+    ],
+    "megascans": [
+     "MS-24ce4dc5"
+    ],
+    "mixamo": [
+     "MX-Kneeling_Down_fbx_Kneeling_Down"
+    ],
+    "freesound": [
+     "FS-422581"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "15682-15709",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E05-04-02",
+   "scene": "sc04",
+   "dur": 16,
+   "chars": [
+    "@drona",
+    "@arjuna"
+   ],
+   "beat": "twist",
+   "shot_type": "two_shot",
+   "panel": "only_arjuna_vows",
+   "camera": "Two-shot, 50mm, slow push-in",
+   "lens_mm": 50,
+   "camera_move": "slow push-in",
+   "action": "Drona asks them to promise a purpose he will not name; all are silent except Arjuna, who vows. Drona embraces him in tears.",
+   "frame": "@drona LEFT facing right, hands on @arjuna's shoulders; @arjuna RIGHT, kneeling, chin raised; the other princes soft and silent behind. Young-look note: @arjuna at about 16, beardless, slimmer, plain white training dhoti and leather finger-guard, no crown or war armour; younger take on the locked look, passport unchanged.",
+   "motion": [
+    "0-8s: Drona speaks; silence; Arjuna alone looks up and answers.",
+    "8-16s: Drona pulls him close and smells his head, tears in his eyes."
+   ],
+   "sound": "Silence after the question, then one bird call; a soft drone swell.",
+   "dialogue": [
+    {
+     "who": "@drona",
+     "line": "I have a purpose in my heart. Promise me that when you are skilled in arms you will accomplish it.",
+     "lang": "hi",
+     "lines": "15693-15695"
+    },
+    {
+     "who": "@arjuna",
+     "line": "I will accomplish it, whatever it is.",
+     "lang": "hi",
+     "lines": "15700"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "route_note": "Hero on screen, dialogue or action: 3D rig in Blender 5.3 + Unreal 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "assets": {
+    "planned": [
+     "PLAN-037"
+    ],
+    "mixamo": [
+     "MX-Kneeling_Idle_fbx_Kneeling_Idle"
+    ],
+    "freesound": [
+     "FS-653946"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "15692-15702",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E05-04-03",
+   "scene": "sc04",
+   "dur": 14,
+   "chars": [
+    "@arjuna",
+    "@ashvatthama"
+   ],
+   "beat": "action",
+   "shot_type": "medium",
+   "panel": "narrow_pot",
+   "camera": "Medium, 35mm, tracking along a stream",
+   "lens_mm": 35,
+   "camera_move": "tracking",
+   "action": "Drona gives his son a wide-mouthed pot to return early for extra lessons; Arjuna fills his narrow pot with the Varuna weapon and arrives as fast.",
+   "frame": "At a stream, @ashvatthama scoops water easily with a wide clay pot; beside him @arjuna aims a single arrow at the water and a clean jet leaps into his narrow-necked pot. Young-look note: @arjuna at about 16, beardless, slimmer, plain white training dhoti and leather finger-guard, no crown or war armour; younger take on the locked look, passport unchanged.",
+   "motion": [
+    "0-7s: track with the two boys running to the stream.",
+    "7-14s: Arjuna's arrow; a column of water fills the pot; both run back together."
+   ],
+   "sound": "Stream, splash, the arrow's hiss, two sets of running feet.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero on screen, dialogue or action: 3D rig in Blender 5.3 + Unreal 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "assets": {
+    "megascans": [
+     "MS-031c9f53",
+     "MS-78199825"
+    ],
+    "freesound": [
+     "FS-622686",
+     "FS-534940"
+    ],
+    "built": [
+     "FX-lightning"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "15720-15731",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E05-04-04",
+   "scene": "sc04",
+   "dur": 16,
+   "chars": [
+    "@arjuna"
+   ],
+   "beat": "accident",
+   "shot_type": "hero_closeup",
+   "panel": "eating_in_the_dark",
+   "camera": "Close-up, 85mm, static, lamp light then darkness",
+   "lens_mm": 85,
+   "camera_move": "static",
+   "action": "At dinner the wind blows out the lamp; Arjuna keeps eating in the dark and realises the hand knows its way without light.",
+   "frame": "@arjuna seated on the floor before a leaf plate, a clay oil lamp beside him; the flame bends in a gust. Young-look note: @arjuna at about 16, beardless, slimmer, plain white training dhoti and leather finger-guard, no crown or war armour; younger take on the locked look, passport unchanged.",
+   "motion": [
+    "0-6s: the flame gutters and dies; near-black.",
+    "6-16s: in faint moonlight his hand still goes to his mouth; he stops and stares at it, then looks toward his bow."
+   ],
+   "sound": "Wind gust, the lamp's small puff, silence, then the faint creak of a bow on its peg.",
+   "dialogue": [],
+   "grade": "S",
+   "route": "3d",
+   "route_note": "Hero on screen, dialogue or action: 3D rig in Blender 5.3 + Unreal 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "assets": {
+    "sketchfab": [
+     "SK-a4525afe88"
+    ],
+    "freesound": [
+     "FS-734665"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "15733-15740",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E05-04-05",
+   "scene": "sc04",
+   "dur": 18,
+   "chars": [
+    "@arjuna",
+    "@drona"
+   ],
+   "beat": "resolution",
+   "shot_type": "medium",
+   "panel": "night_archery",
+   "camera": "Medium, 50mm, night, slow push-in",
+   "lens_mm": 50,
+   "camera_move": "slow push-in",
+   "action": "Arjuna practises archery in the dark; Drona hears the bowstring, comes out and clasps him, promising no archer will equal him.",
+   "frame": "Night training ground under stars, one torch far behind. @arjuna LEFT facing right draws at an unseen target; @drona enters from the dark RIGHT. Young-look note: @arjuna at about 16, beardless, slimmer, plain white training dhoti and leather finger-guard, no crown or war armour; younger take on the locked look, passport unchanged.",
+   "motion": [
+    "0-8s: twang, arrow into darkness, a distant thock.",
+    "8-18s: Drona steps in and holds him; he speaks quietly."
+   ],
+   "sound": "Crickets, bowstring twang, a far thock, Drona's footsteps.",
+   "dialogue": [
+    {
+     "who": "@drona",
+     "line": "Truly I tell thee, I shall make thee such that no archer in this world will equal thee.",
+     "lang": "hi",
+     "lines": "15742-15744"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "route_note": "Hero on screen, dialogue or action: 3D rig in Blender 5.3 + Unreal 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "assets": {
+    "mixamo": [
+     "MX-Pro_Longbow_Pack_zip_standing_draw_arrow"
+    ],
+    "freesound": [
+     "FS-351181",
+     "FS-384918",
+     "FS-534956"
+    ],
+    "built": [
+     "UE-TorchFire"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "15740-15744",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E05-05-01",
+   "scene": "sc05",
+   "dur": 14,
+   "chars": [
+    "@drona",
+    "@ekalavya"
+   ],
+   "beat": "setup",
+   "shot_type": "two_shot",
+   "panel": "nishada_at_the_gate",
+   "camera": "Two-shot, 50mm, static",
+   "lens_mm": 50,
+   "camera_move": "static",
+   "action": "Ekalavya, prince of the Nishadas, asks to learn archery; Drona refuses him because he is a Nishada who might excel the high-born pupils.",
+   "frame": "At Drona's gate. @drona LEFT facing right, stern; @ekalavya RIGHT facing left, a dark lean youth with matted locks, black cloth, a hunting bow, palms joined; princes' bows racked behind Drona.",
+   "motion": [
+    "0-8s: Ekalavya asks; Drona shakes his head once.",
+    "8-14s: Ekalavya bends and touches Drona's feet anyway."
+   ],
+   "sound": "Wind, a bow rack creak, one drone note.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero on screen, dialogue or action: 3D rig in Blender 5.3 + Unreal 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/ForestRuins/L_ForestRuins",
+   "assets": {
+    "built": [
+     "HST-gate_arch"
+    ],
+    "mixamo": [
+     "MX-Kneeling_Down_fbx_Kneeling_Down"
+    ],
+    "freesound": [
+     "FS-653946"
+    ],
+    "planned": [
+     "PLAN-020"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "15753-15760",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E05-05-02",
+   "scene": "sc05",
+   "dur": 12,
+   "chars": [
+    "@ekalavya"
+   ],
+   "beat": "transition",
+   "shot_type": "establishing_wide",
+   "panel": "into_the_forest",
+   "camera": "Extreme wide, 24mm, slow push-in",
+   "lens_mm": 24,
+   "camera_move": "slow push-in",
+   "action": "Ekalavya walks alone into a deep forest.",
+   "frame": "Extreme wide of dense sal and banyan forest at dusk, light shafts through the canopy; a single small figure walks into it, 3 percent of frame height.",
+   "motion": [
+    "0-12s: slow push-in as the figure disappears among trunks; birds lift off."
+   ],
+   "sound": "Forest birds, insects, wind in leaves.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Forest wide with a tiny walking figure: drive from our L_ForestRuins layout render (depth + first frame); Ekalavya stays 3D and is composited on top.",
+   "matched_ue5_world": "/Game/ForestRuins/L_ForestRuins",
+   "assets": {
+    "built": [
+     "SET-forest_ruins"
+    ],
+    "megascans": [
+     "MS-dae56d09"
+    ],
+    "polyhaven": [
+     "PO-autumn_forest_04"
+    ],
+    "freesound": [
+     "FS-632005"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "15760-15761",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E05-05-03",
+   "scene": "sc05",
+   "dur": 18,
+   "chars": [
+    "@ekalavya"
+   ],
+   "beat": "setup",
+   "shot_type": "medium",
+   "panel": "shaping_the_clay_drona",
+   "camera": "Medium, 50mm, slow arc",
+   "lens_mm": 50,
+   "camera_move": "slow arc",
+   "action": "Ekalavya shapes a clay image of Drona from river clay and sets it on a raised platform.",
+   "frame": "A forest clearing. @ekalavya on his knees smooths wet grey clay into a seated figure the height of a man, with Drona's lean face and tied hair; a clay pot of water beside him.",
+   "motion": [
+    "0-9s: his hands press and smooth the clay face.",
+    "9-18s: he steps back, joins his palms and bows to it."
+   ],
+   "sound": "Wet clay, water dripping, birds, one soft flute-like drone.",
+   "dialogue": [],
+   "grade": "S",
+   "route": "3d",
+   "route_note": "Hero on screen, dialogue or action: 3D rig in Blender 5.3 + Unreal 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/ForestRuins/L_ForestRuins",
+   "assets": {
+    "megascans": [
+     "MS-7e4c10dc",
+     "MS-031c9f53",
+     "MS-31b154e8"
+    ],
+    "mixamo": [
+     "MX-Praying_fbx_Praying"
+    ],
+    "freesound": [
+     "FS-855676"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "15761-15763",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E05-05-04",
+   "scene": "sc05",
+   "dur": 16,
+   "chars": [
+    "@ekalavya"
+   ],
+   "beat": "action",
+   "shot_type": "action",
+   "panel": "practice_before_the_image",
+   "camera": "Action, 35mm, tracking around him",
+   "lens_mm": 35,
+   "camera_move": "tracking",
+   "action": "Seasons pass as he practises before the image: fixing, aiming and releasing become easy for him.",
+   "frame": "@ekalavya LEFT facing right shooting at a row of bark targets; the clay @drona image watches from RIGHT; leaves fall, rain comes, light changes.",
+   "motion": [
+    "0-6s: arrow after arrow, very fast.",
+    "6-12s: rain; he keeps shooting.",
+    "12-16s: dry season dust; every arrow in the same spot."
+   ],
+   "sound": "Bow twang in rhythm, arrow thocks, rain, then dry wind.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero on screen, dialogue or action: 3D rig in Blender 5.3 + Unreal 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/ForestRuins/L_ForestRuins",
+   "assets": {
+    "mixamo": [
+     "MX-Pro_Longbow_Pack_zip_standing_aim_recoil"
+    ],
+    "freesound": [
+     "FS-384918",
+     "FS-534956",
+     "FS-671409"
+    ],
+    "polyhaven": [
+     "PO-tree_stump_01"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "15763-15766",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E05-05-05",
+   "scene": "sc05",
+   "dur": 15,
+   "chars": [
+    "@ekalavya"
+   ],
+   "beat": "resolution",
+   "shot_type": "hero_closeup",
+   "panel": "guru_in_clay",
+   "camera": "Close-up, 85mm, slow push-in on the clay face then his",
+   "lens_mm": 85,
+   "camera_move": "slow push-in",
+   "action": "Ekalavya touches the clay feet before each day's practice, as if it were his real teacher.",
+   "frame": "The clay face of Drona in soft green forest light, moss starting at its base; @ekalavya's hand reaching in to touch its feet.",
+   "motion": [
+    "0-8s: push in on the clay face.",
+    "8-15s: rack focus to Ekalavya's face, eyes closed in reverence."
+   ],
+   "sound": "Forest hush, a single bird, soft drone.",
+   "dialogue": [],
+   "grade": "S",
+   "route": "3d",
+   "route_note": "Hero on screen, dialogue or action: 3D rig in Blender 5.3 + Unreal 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/ForestRuins/L_ForestRuins",
+   "assets": {
+    "megascans": [
+     "MS-7e4c10dc",
+     "MS-31b154e8"
+    ],
+    "freesound": [
+     "FS-855676"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "15761-15764",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E05-06-01",
+   "scene": "sc06",
+   "dur": 12,
+   "chars": [
+    "@yudhishthira",
+    "@bhima",
+    "@arjuna"
+   ],
+   "beat": "setup",
+   "shot_type": "establishing_wide",
+   "panel": "hunting_party",
+   "camera": "Extreme wide, 24mm, slow pan",
+   "lens_mm": 24,
+   "camera_move": "slow pan",
+   "action": "The princes ride out on a hunt with Drona's leave; a servant and a dog follow.",
+   "frame": "Extreme wide of forest edge at morning: a line of light chariots and horses entering the trees, a servant on foot with a dog, figures 4 percent of frame height. The princes are teenagers here (young-age variants of their passports). Young-look note: @arjuna at about 16, beardless, slimmer, plain white training dhoti and leather finger-guard, no crown or war armour; younger take on the locked look, passport unchanged.",
+   "motion": [
+    "0-12s: slow pan following the party into the forest."
+   ],
+   "sound": "Hooves, chariot wheels on soft ground, a dog's bark.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Wide of the hunting party entering forest: drive from our L_ForestRuins layout render (depth + first frame); chariots, horses and the dog stay 3D on top.",
+   "matched_ue5_world": "/Game/ForestRuins/L_ForestRuins",
+   "assets": {
+    "built": [
+     "SET-forest_ruins"
+    ],
+    "sketchfab": [
+     "SK-791844e912",
+     "SK-9abfce885a"
+    ],
+    "freesound": [
+     "FS-681489"
+    ],
+    "megascans": [
+     "MS-b3219add"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "15770-15773",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E05-06-02",
+   "scene": "sc06",
+   "dur": 14,
+   "chars": [
+    "@ekalavya"
+   ],
+   "beat": "twist",
+   "shot_type": "medium",
+   "panel": "dog_barks",
+   "camera": "Medium, 35mm, whip pan from the dog to the archer",
+   "lens_mm": 35,
+   "camera_move": "whip pan",
+   "action": "The dog finds Ekalavya and barks at him; he shoots seven arrows into its open mouth before it can shut it.",
+   "frame": "@ekalavya RIGHT, filthy, matted hair, black cloth, bow up; a dog LEFT in silhouette against bright leaves, jaws open.",
+   "motion": [
+    "0-5s: the dog barks.",
+    "5-9s: whip pan; Ekalavya's hand a blur, seven shafts.",
+    "9-14s: the barking stops; the dog turns and runs."
+   ],
+   "sound": "Barking that cuts off mid-bark, seven fast twangs, then forest silence.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "3D rig (Decision A). No wound shown: the shot cuts on the silenced bark; the dog is seen only in silhouette.",
+   "matched_ue5_world": "/Game/ForestRuins/L_ForestRuins",
+   "assets": {
+    "sketchfab": [
+     "SK-9abfce885a"
+    ],
+    "mixamo": [
+     "MX-Pro_Longbow_Pack_zip_standing_aim_recoil"
+    ],
+    "freesound": [
+     "FS-140199",
+     "FS-384918"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "15774-15782",
+    "verdict": "dramatised"
+   }
+  },
+  {
+   "id": "E05-06-03",
+   "scene": "sc06",
+   "dur": 14,
+   "chars": [
+    "@yudhishthira",
+    "@bhima",
+    "@arjuna",
+    "@nakula",
+    "@sahadeva"
+   ],
+   "beat": "reaction",
+   "shot_type": "medium",
+   "panel": "the_silent_dog",
+   "camera": "Medium, 50mm, static",
+   "lens_mm": 50,
+   "camera_move": "static",
+   "action": "The dog runs back to the Pandavas with seven arrow shafts held in its jaws; they stare, ashamed of their own skill.",
+   "frame": "The five young Pandavas around a dog seen from behind and low, seven thin shafts fanned across its muzzle like a cage, no blood, no wound shown; the princes' faces in wonder. The princes are teenagers here (young-age variants of their passports). Young-look note: @arjuna at about 16, beardless, slimmer, plain white training dhoti and leather finger-guard, no crown or war armour; younger take on the locked look, passport unchanged.",
+   "motion": [
+    "0-7s: the dog trots in and stops; the princes crouch.",
+    "7-14s: Arjuna lifts his eyes toward the forest."
+   ],
+   "sound": "Dog panting, leaves, a low murmur among the boys.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "3D rig (Decision A). Gore rule: shafts read as a cage across the muzzle, never a wound.",
+   "matched_ue5_world": "/Game/ForestRuins/L_ForestRuins",
+   "assets": {
+    "sketchfab": [
+     "SK-9abfce885a"
+    ],
+    "megascans": [
+     "MS-b3219add"
+    ],
+    "freesound": [
+     "FS-632005"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "15782-15788",
+    "verdict": "dramatised"
+   }
+  },
+  {
+   "id": "E05-06-04",
+   "scene": "sc06",
+   "dur": 16,
+   "chars": [
+    "@yudhishthira",
+    "@bhima",
+    "@arjuna",
+    "@nakula",
+    "@sahadeva",
+    "@ekalavya"
+   ],
+   "beat": "twist",
+   "shot_type": "two_shot",
+   "panel": "pupil_of_drona",
+   "camera": "Two-shot, 35mm, slow push-in",
+   "lens_mm": 35,
+   "camera_move": "slow push-in",
+   "action": "They find the archer shooting without pause and ask who he is; he answers that he is Drona's pupil.",
+   "frame": "Pandavas LEFT facing right at the clearing's edge; @ekalavya RIGHT facing left lowers his bow; behind him, the clay Drona image half-hidden by leaves. The princes are teenagers here (young-age variants of their passports). Young-look note: @arjuna at about 16, beardless, slimmer, plain white training dhoti and leather finger-guard, no crown or war armour; younger take on the locked look, passport unchanged.",
+   "motion": [
+    "0-8s: they step into the clearing; he turns.",
+    "8-16s: he answers; the princes look at each other."
+   ],
+   "sound": "Arrows stop; forest birds; his calm voice.",
+   "dialogue": [
+    {
+     "who": "@yudhishthira",
+     "line": "Who art thou, and whose son?",
+     "lang": "hi",
+     "lines": "15791"
+    },
+    {
+     "who": "@ekalavya",
+     "line": "I am the son of Hiranyadhanus, king of the Nishadas. Know me for a pupil of Drona.",
+     "lang": "hi",
+     "lines": "15791-15793"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero on screen, dialogue or action: 3D rig in Blender 5.3 + Unreal 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/ForestRuins/L_ForestRuins",
+   "assets": {
+    "megascans": [
+     "MS-7e4c10dc",
+     "MS-dae56d09"
+    ],
+    "mixamo": [
+     "MX-Talking_fbx_Talking"
+    ],
+    "freesound": [
+     "FS-855676"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "15788-15793",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E05-06-05",
+   "scene": "sc06",
+   "dur": 14,
+   "chars": [
+    "@arjuna",
+    "@drona"
+   ],
+   "beat": "resolution",
+   "shot_type": "two_shot",
+   "panel": "arjuna_accuses",
+   "camera": "Two-shot, 50mm, static, night interior",
+   "lens_mm": 50,
+   "camera_move": "static",
+   "action": "Arjuna goes to Drona in private and reminds him of his promise.",
+   "frame": "Drona's house at night, one lamp. @arjuna LEFT facing right, tense; @drona RIGHT facing left, seated, still. Young-look note: @arjuna at about 16, beardless, slimmer, plain white training dhoti and leather finger-guard, no crown or war armour; younger take on the locked look, passport unchanged.",
+   "motion": [
+    "0-8s: Arjuna speaks low and hurt.",
+    "8-14s: Drona looks down, thinking."
+   ],
+   "sound": "Lamp flicker, crickets.",
+   "dialogue": [
+    {
+     "who": "@arjuna",
+     "line": "Thou didst tell me no pupil of thine should equal me. Why then is there a pupil of thine superior to me?",
+     "lang": "hi",
+     "lines": "15802-15804"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "route_note": "Hero on screen, dialogue or action: 3D rig in Blender 5.3 + Unreal 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/ForestRuins/L_ForestRuins",
+   "assets": {
+    "sketchfab": [
+     "SK-a4525afe88"
+    ],
+    "mixamo": [
+     "MX-Standing_Arguing_fbx_Standing_Arguing"
+    ],
+    "freesound": [
+     "FS-351181"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "15800-15804",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E05-07-01",
+   "scene": "sc07",
+   "dur": 16,
+   "chars": [
+    "@drona",
+    "@arjuna",
+    "@ekalavya"
+   ],
+   "beat": "setup",
+   "shot_type": "wide_action",
+   "panel": "drona_comes",
+   "camera": "Wide, 28mm, slow push-in",
+   "lens_mm": 28,
+   "camera_move": "slow push-in",
+   "action": "Drona walks into the clearing with Arjuna; Ekalavya sees him, runs forward, falls at his feet.",
+   "frame": "Late-afternoon forest clearing, gold light. @drona and @arjuna LEFT enter facing right; @ekalavya RIGHT drops his bow and prostrates; the clay image behind him. Young-look note: @arjuna at about 16, beardless, slimmer, plain white training dhoti and leather finger-guard, no crown or war armour; younger take on the locked look, passport unchanged.",
+   "motion": [
+    "0-8s: Drona and Arjuna step from the trees.",
+    "8-16s: Ekalavya runs a few steps and lies flat at Drona's feet."
+   ],
+   "sound": "Footsteps on leaves, the bow dropped, birds go quiet.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero on screen, dialogue or action: 3D rig in Blender 5.3 + Unreal 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/ForestRuins/L_ForestRuins",
+   "assets": {
+    "built": [
+     "SET-forest_ruins"
+    ],
+    "megascans": [
+     "MS-dae56d09",
+     "MS-7e4c10dc"
+    ],
+    "mixamo": [
+     "MX-Kneeling_Down_fbx_Kneeling_Down"
+    ],
+    "freesound": [
+     "FS-855676"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "15808-15816",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E05-07-02",
+   "scene": "sc07",
+   "dur": 18,
+   "chars": [
+    "@drona",
+    "@ekalavya"
+   ],
+   "beat": "twist",
+   "shot_type": "over_shoulder",
+   "panel": "give_me_my_fee",
+   "camera": "Over-the-shoulder from behind Ekalavya, 50mm, slow push-in on Drona",
+   "lens_mm": 50,
+   "camera_move": "slow push-in",
+   "action": "Drona says: if you are truly my pupil, give me my fee. Ekalavya, delighted, says there is nothing he would not give. Drona asks for his right thumb.",
+   "frame": "From behind @ekalavya's shoulder (RIGHT) toward @drona LEFT, standing, face unreadable; @arjuna a soft shape behind Drona.",
+   "motion": [
+    "0-8s: Drona asks for the fee; Ekalavya's shoulders lift with joy.",
+    "8-18s: Drona speaks again; the joy freezes."
+   ],
+   "sound": "Forest stillness, a single crow, a long drone that stops dead.",
+   "dialogue": [
+    {
+     "who": "@drona",
+     "line": "If thou art really my pupil, give me then my fees.",
+     "lang": "hi",
+     "lines": "15817-15818"
+    },
+    {
+     "who": "@ekalavya",
+     "line": "What shall I give? There is nothing I may not give my preceptor.",
+     "lang": "hi",
+     "lines": "15819-15822"
+    },
+    {
+     "who": "@drona",
+     "line": "I should like to have the thumb of thy right hand.",
+     "lang": "hi",
+     "lines": "15822-15823"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "route_note": "Hero on screen, dialogue or action: 3D rig in Blender 5.3 + Unreal 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/ForestRuins/L_ForestRuins",
+   "assets": {
+    "megascans": [
+     "MS-dae56d09"
+    ],
+    "mixamo": [
+     "MX-Talking_fbx_Talking"
+    ],
+    "sketchfab": [
+     "SK-d5a9b0df4d"
+    ],
+    "freesound": [
+     "FS-473854"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "15817-15823",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E05-07-03",
+   "scene": "sc07",
+   "dur": 16,
+   "chars": [
+    "@ekalavya"
+   ],
+   "beat": "climax",
+   "shot_type": "hero_closeup",
+   "panel": "resolve",
+   "camera": "Close-up, 85mm, slow push-in on his face",
+   "lens_mm": 85,
+   "camera_move": "slow push-in",
+   "action": "Ekalavya, true to his word, with a cheerful face, takes up his knife. We stay on his face; the cut is never shown.",
+   "frame": "@ekalavya's face in warm low sun, matted hair, a calm small smile; the knife's handle just at frame edge, the blade never visible; the clay Drona blurred behind him.",
+   "motion": [
+    "0-10s: he looks at his right hand, then at Drona, and smiles.",
+    "10-16s: his eyes close; cut on a single exhale."
+   ],
+   "sound": "All sound drops away except his breath; a single soft knock off screen.",
+   "dialogue": [],
+   "grade": "S",
+   "route": "3d",
+   "route_note": "3D rig (Decision A). Bloodless: the act is carried by his face and the cut, no hand, no blade, no blood in any frame.",
+   "matched_ue5_world": "/Game/ForestRuins/L_ForestRuins",
+   "assets": {
+    "megascans": [
+     "MS-7e4c10dc"
+    ],
+    "freesound": [
+     "FS-473854"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "15827-15830",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E05-07-04",
+   "scene": "sc07",
+   "dur": 16,
+   "chars": [
+    "@drona"
+   ],
+   "beat": "reaction",
+   "shot_type": "hero_closeup",
+   "panel": "drona_face",
+   "camera": "Close-up, 85mm, static",
+   "lens_mm": 85,
+   "camera_move": "static",
+   "action": "Drona receives the gift; his face shows nothing and everything.",
+   "frame": "@drona's face in shadow, a leaf-wrapped offering in his hands at the bottom of frame, nothing visible inside it; his eyes do not move from Ekalavya.",
+   "motion": [
+    "0-8s: hold; a muscle moves in his jaw.",
+    "8-16s: he closes the leaf in his hands and turns away."
+   ],
+   "sound": "Silence, one deep drone, a crow far off.",
+   "dialogue": [],
+   "grade": "S",
+   "route": "3d",
+   "route_note": "Hero on screen, dialogue or action: 3D rig in Blender 5.3 + Unreal 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/ForestRuins/L_ForestRuins",
+   "assets": {
+    "sketchfab": [
+     "SK-d5a9b0df4d"
+    ],
+    "freesound": [
+     "FS-473854"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "15830",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E05-07-05",
+   "scene": "sc07",
+   "dur": 24,
+   "chars": [
+    "@ekalavya",
+    "@arjuna"
+   ],
+   "beat": "resolution",
+   "shot_type": "medium",
+   "panel": "lightness_lost",
+   "camera": "Medium, 50mm, slow pull-out to wide",
+   "lens_mm": 50,
+   "camera_move": "slow pull-out",
+   "action": "Ekalavya shoots again with his remaining fingers and finds his old lightness gone; Arjuna's jealousy leaves him.",
+   "frame": "@ekalavya RIGHT, his right hand wrapped in clean leaf and cloth, draws with two fingers and the arrow falls short; @arjuna LEFT watches, his face easing, then guilty. Young-look note: @arjuna at about 16, beardless, slimmer, plain white training dhoti and leather finger-guard, no crown or war armour; younger take on the locked look, passport unchanged.",
+   "motion": [
+    "0-10s: Ekalavya draws, the arrow wobbles and drops short of the target.",
+    "10-18s: Arjuna's shoulders drop; he looks away.",
+    "18-24s: pull out: the clay image, the archer, the teacher walking away."
+   ],
+   "sound": "Weak twang, arrow thud in the dirt, wind rising, drone resolves low.",
+   "dialogue": [],
+   "grade": "S",
+   "route": "3d",
+   "route_note": "Hero on screen, dialogue or action: 3D rig in Blender 5.3 + Unreal 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/ForestRuins/L_ForestRuins",
+   "assets": {
+    "mixamo": [
+     "MX-Pro_Longbow_Pack_zip_standing_draw_arrow"
+    ],
+    "megascans": [
+     "MS-31b154e8"
+    ],
+    "freesound": [
+     "FS-384918",
+     "FS-656680"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "15831-15834",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E05-08-01",
+   "scene": "sc08",
+   "dur": 14,
+   "chars": [
+    "@drona"
+   ],
+   "beat": "setup",
+   "shot_type": "sky",
+   "panel": "the_wooden_vulture",
+   "camera": "Low angle, 35mm, slow tilt up the tree to the sky",
+   "lens_mm": 35,
+   "camera_move": "slow tilt up",
+   "action": "Drona has an artificial bird, a vulture, set on top of a tall tree as the target.",
+   "frame": "A tall lone tree against a bright pale sky; at its very top, small, a carved and painted wooden vulture. @drona at the foot of the tree, tiny.",
+   "motion": [
+    "0-14s: tilt up the trunk to the bird against the sky; a breeze sways the branches."
+   ],
+   "sound": "Wind in high branches, a hawk far off.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Sky and tree top: drive from our Unreal L_Arena practice-ground render (depth + first frame, PO-dead_tree_trunk as the trunk); the carved vulture and the tiny figure of Drona at the foot of the tree stay 3D on top.",
+   "matched_ue5_world": "/Game/Unbuilt/L_Arena",
+   "assets": {
+    "planned": [
+     "PLAN-037"
+    ],
+    "sketchfab": [
+     "SK-e08e8ccef0"
+    ],
+    "polyhaven": [
+     "PO-dead_tree_trunk"
+    ],
+    "freesound": [
+     "FS-683492"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "15857-15861",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E05-08-02",
+   "scene": "sc08",
+   "dur": 18,
+   "chars": [
+    "@drona",
+    "@yudhishthira"
+   ],
+   "beat": "setup",
+   "shot_type": "two_shot",
+   "panel": "what_dost_thou_see",
+   "camera": "Two-shot, 50mm, static",
+   "lens_mm": 50,
+   "camera_move": "static",
+   "action": "Drona asks Yudhishthira what he sees; he says the tree, Drona, his brothers and the bird. Drona sends him aside.",
+   "frame": "@yudhishthira LEFT facing right, bow bent at the tree; @drona close behind his shoulder, LEFT; the other pupils in a line behind. The princes are teenagers here (young-age variants of their passports).",
+   "motion": [
+    "0-10s: question and answer.",
+    "10-18s: Drona waves him aside; he lowers the bow."
+   ],
+   "sound": "Wind, bowstring tension creak.",
+   "dialogue": [
+    {
+     "who": "@drona",
+     "line": "What dost thou see? The tree, myself, or thy brothers?",
+     "lang": "hi",
+     "lines": "15876-15877"
+    },
+    {
+     "who": "@yudhishthira",
+     "line": "I see the tree, myself, my brothers, and the bird.",
+     "lang": "hi",
+     "lines": "15878"
+    },
+    {
+     "who": "@drona",
+     "line": "Stand thou apart. It is not for thee to strike the aim.",
+     "lang": "hi",
+     "lines": "15880-15881"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero on screen, dialogue or action: 3D rig in Blender 5.3 + Unreal 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Arena",
+   "assets": {
+    "planned": [
+     "PLAN-037"
+    ],
+    "mixamo": [
+     "MX-Pro_Longbow_Pack_zip_standing_draw_arrow"
+    ],
+    "freesound": [
+     "FS-683492"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "15869-15881",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E05-08-03",
+   "scene": "sc08",
+   "dur": 14,
+   "chars": [
+    "@drona",
+    "@duryodhana",
+    "@bhima",
+    "@karna"
+   ],
+   "beat": "reaction",
+   "shot_type": "medium",
+   "panel": "all_stand_apart",
+   "camera": "Medium, 35mm, lateral track along the line of pupils",
+   "lens_mm": 35,
+   "camera_move": "lateral track",
+   "action": "One by one Duryodhana, Bhima and the others give the same answer and are sent to stand apart.",
+   "frame": "A line of young archers LEFT facing right: @duryodhana, @bhima, other princes; each lowers his bow and steps back as the camera passes; @karna among the visiting pupils. The princes are teenagers here (young-age variants of their passports). Young-look note: @karna at about 17, beardless with a first line of moustache, his natural gold body-mail (kavacha) and gold ear-rings (kundala) present as Ganguli 16147 says, no crown; younger take on the locked look, passport unchanged (the adult passport's bare earlobes come later).",
+   "motion": [
+    "0-14s: lateral track; bows lower one after another."
+   ],
+   "sound": "The same answer in overlapping voices, fading.",
+   "dialogue": [
+    {
+     "who": "@duryodhana",
+     "line": "We behold the tree, thyself, our fellow pupils, and the bird.",
+     "lang": "hi",
+     "lines": "15885-15886"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero on screen, dialogue or action: 3D rig in Blender 5.3 + Unreal 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Arena",
+   "assets": {
+    "planned": [
+     "PLAN-037",
+     "PLAN-020"
+    ],
+    "mixamo": [
+     "MX-Pro_Longbow_Pack_zip_standing_disarm_bow"
+    ],
+    "freesound": [
+     "FS-683492"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "15881-15887",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E05-08-04",
+   "scene": "sc08",
+   "dur": 22,
+   "chars": [
+    "@drona",
+    "@arjuna"
+   ],
+   "beat": "climax",
+   "shot_type": "hero_closeup",
+   "panel": "only_the_head",
+   "camera": "Extreme close-up, 100mm, slow push-in to Arjuna's eye",
+   "lens_mm": 100,
+   "camera_move": "slow push-in",
+   "action": "Arjuna aims. He sees the bird only; asked again, only the vulture's head. Drona's hair stands on end.",
+   "frame": "@arjuna in profile facing right, bow at full draw, eye along the shaft; the world behind him melts to soft blur; the vulture's head the only sharp thing at frame right. Young-look note: @arjuna at about 16, beardless, slimmer, plain white training dhoti and leather finger-guard, no crown or war armour; younger take on the locked look, passport unchanged.",
+   "motion": [
+    "0-8s: Drona's question; Arjuna answers without moving.",
+    "8-16s: everything but the bird's head goes soft and white.",
+    "16-22s: Drona's hand trembles on his shoulder."
+   ],
+   "sound": "All ambience fades to a thin high tone; only voices.",
+   "dialogue": [
+    {
+     "who": "@drona",
+     "line": "Seest thou the bird there, the tree, and myself?",
+     "lang": "hi",
+     "lines": "15905"
+    },
+    {
+     "who": "@arjuna",
+     "line": "I see the bird only, not the tree, nor thee.",
+     "lang": "hi",
+     "lines": "15906"
+    },
+    {
+     "who": "@arjuna",
+     "line": "I see only the head of the vulture, not its body.",
+     "lang": "hi",
+     "lines": "15909-15910"
+    },
+    {
+     "who": "@drona",
+     "line": "Shoot.",
+     "lang": "hi",
+     "lines": "15911"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "route_note": "Hero on screen, dialogue or action: 3D rig in Blender 5.3 + Unreal 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Arena",
+   "assets": {
+    "planned": [
+     "PLAN-037"
+    ],
+    "sketchfab": [
+     "SK-e08e8ccef0"
+    ],
+    "mixamo": [
+     "MX-Pro_Longbow_Pack_zip_standing_draw_arrow"
+    ],
+    "freesound": [
+     "FS-473854"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "15899-15911",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E05-08-05",
+   "scene": "sc08",
+   "dur": 17,
+   "chars": [
+    "@arjuna",
+    "@drona"
+   ],
+   "beat": "resolution",
+   "shot_type": "action",
+   "panel": "head_falls",
+   "camera": "Action, 50mm, static then quick push",
+   "lens_mm": 50,
+   "camera_move": "static then push",
+   "action": "The arrow strikes off the wooden head; it falls to the ground. Drona clasps Arjuna and thinks Drupada already beaten.",
+   "frame": "The carved wooden vulture's head knocked clean off, falling past branches; below, @drona pulls @arjuna into his arms, eyes far away. Young-look note: @arjuna at about 16, beardless, slimmer, plain white training dhoti and leather finger-guard, no crown or war armour; younger take on the locked look, passport unchanged.",
+   "motion": [
+    "0-5s: release, the shaft streaks up, the wooden head snaps off.",
+    "5-10s: it tumbles to the dust at their feet.",
+    "10-17s: Drona embraces Arjuna; push in on Drona's far gaze."
+   ],
+   "sound": "Twang, a dry wooden crack, a thud in the dust, Drona's breath.",
+   "dialogue": [],
+   "grade": "S",
+   "route": "3d",
+   "route_note": "Hero on screen, dialogue or action: 3D rig in Blender 5.3 + Unreal 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Arena",
+   "assets": {
+    "built": [
+     "FX-arrow_streak"
+    ],
+    "sketchfab": [
+     "SK-e08e8ccef0"
+    ],
+    "freesound": [
+     "FS-384918",
+     "FS-534956"
+    ],
+    "mixamo": [
+     "MX-Pro_Longbow_Pack_zip_standing_aim_recoil"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "15911-15916",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E05-09-01",
+   "scene": "sc09",
+   "dur": 12,
+   "chars": [
+    "@drona"
+   ],
+   "beat": "setup",
+   "shot_type": "water",
+   "panel": "ganga_morning",
+   "camera": "Wide, 28mm, slow push-in over the water",
+   "lens_mm": 28,
+   "camera_move": "slow push-in",
+   "action": "Drona and his pupils go to the Ganga to bathe; Drona wades in.",
+   "frame": "Wide morning river, mist on brown-green water, a sandy bank with pupils' cloths and bows; @drona waist-deep mid-frame, figures small.",
+   "motion": [
+    "0-12s: slow push-in across the water surface; mist drifts left."
+   ],
+   "sound": "River flow, birds over water, splashes.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "ai",
+   "route_note": "River and mist wide: drive from our Unreal L_Ganga layout render (depth + first frame); Drona in the water stays 3D, composited with a water-contact pass.",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "assets": {
+    "polyhaven": [
+     "PO-river_walk_1"
+    ],
+    "megascans": [
+     "MS-78199825",
+     "MS-6070d054"
+    ],
+    "freesound": [
+     "FS-622686"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "15920-15922",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E05-09-02",
+   "scene": "sc09",
+   "dur": 14,
+   "chars": [
+    "@drona"
+   ],
+   "beat": "accident",
+   "shot_type": "action",
+   "panel": "seized_by_the_thigh",
+   "camera": "Action, 35mm, handheld at water level",
+   "lens_mm": 35,
+   "camera_move": "handheld",
+   "action": "A great crocodile seizes Drona by the thigh under the water; though able to free himself, he calls for help.",
+   "frame": "Water-level frame: a dark ridged back and closed jaws breaking the surface beside @drona, the bite itself underwater and unseen; Drona's face more calm than afraid.",
+   "motion": [
+    "0-5s: the water bulges; the crocodile's back rises.",
+    "5-10s: Drona jerks sideways; water churns.",
+    "10-14s: he turns to the bank and calls."
+   ],
+   "sound": "A heavy splash, churning water, Drona's shout.",
+   "dialogue": [
+    {
+     "who": "@drona",
+     "line": "Kill this monster and rescue me!",
+     "lang": "hi",
+     "lines": "15925"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "route_note": "Hero on screen, dialogue or action: 3D rig in Blender 5.3 + Unreal 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "assets": {
+    "sketchfab": [
+     "SK-96325b6734"
+    ],
+    "freesound": [
+     "FS-719755",
+     "FS-622686"
+    ],
+    "polyhaven": [
+     "PO-river_walk_1"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "15922-15925",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E05-09-03",
+   "scene": "sc09",
+   "dur": 14,
+   "chars": [
+    "@yudhishthira",
+    "@bhima",
+    "@arjuna",
+    "@nakula",
+    "@sahadeva"
+   ],
+   "beat": "twist",
+   "shot_type": "medium",
+   "panel": "others_confounded",
+   "camera": "Medium, 35mm, fast push-in past the frozen pupils to Arjuna",
+   "lens_mm": 35,
+   "camera_move": "fast push-in",
+   "action": "The other pupils stand confounded; Arjuna alone looses five arrows into the water at once.",
+   "frame": "The young pupils on the bank frozen; in the middle @arjuna already drawing, LEFT facing right toward the river. The princes are teenagers here (young-age variants of their passports). Young-look note: @arjuna at about 16, beardless, slimmer, plain white training dhoti and leather finger-guard, no crown or war armour; younger take on the locked look, passport unchanged.",
+   "motion": [
+    "0-6s: push past frozen faces.",
+    "6-14s: Arjuna looses five arrows in one breath; five streaks into the water."
+   ],
+   "sound": "Five rapid twangs, five sharp water hits.",
+   "dialogue": [],
+   "grade": "S",
+   "route": "3d",
+   "route_note": "Hero on screen, dialogue or action: 3D rig in Blender 5.3 + Unreal 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "assets": {
+    "built": [
+     "FX-arrow_streak"
+    ],
+    "mixamo": [
+     "MX-Pro_Longbow_Pack_zip_standing_aim_recoil"
+    ],
+    "freesound": [
+     "FS-384918",
+     "FS-675820"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "15925-15928",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E05-09-04",
+   "scene": "sc09",
+   "dur": 12,
+   "chars": [
+    "@drona"
+   ],
+   "beat": "resolution",
+   "shot_type": "water",
+   "panel": "the_river_calms",
+   "camera": "Medium-wide, 50mm, static on the water",
+   "lens_mm": 50,
+   "camera_move": "static",
+   "action": "The crocodile lets go and sinks away; the water closes and goes still around Drona.",
+   "frame": "Clear morning water around @drona, a dark shape sinking away below the surface into green depth, no blood, only rising bubbles and spreading rings.",
+   "motion": [
+    "0-6s: rings spread; the shadow sinks.",
+    "6-12s: the surface goes still; Drona breathes."
+   ],
+   "sound": "Bubbles, then gentle river flow.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Water surface and underwater sink: drive from our Unreal L_Ganga water render (first frame + depth); Drona and the sinking SK-96325b6734 silhouette stay 3D on top. No blood in water.",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "assets": {
+    "polyhaven": [
+     "PO-river_walk_2"
+    ],
+    "freesound": [
+     "FS-695819",
+     "FS-622686"
+    ],
+    "sketchfab": [
+     "SK-96325b6734"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "15930-15931",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E05-09-05",
+   "scene": "sc09",
+   "dur": 18,
+   "chars": [
+    "@drona",
+    "@arjuna"
+   ],
+   "beat": "resolution",
+   "shot_type": "sacred",
+   "panel": "brahmasira_given",
+   "camera": "Sacred frame, 50mm, locked symmetrical",
+   "lens_mm": 50,
+   "camera_move": "locked symmetrical",
+   "action": "On the bank Drona gives Arjuna the Brahmasira weapon, warning him never to use it on a human foe; Arjuna receives it with joined hands.",
+   "frame": "Locked symmetrical frame on the riverbank: @drona LEFT, water dripping, hand raised over @arjuna's joined palms; a faint white ring of light between them, the river flat and bright behind. Young-look note: @arjuna at about 16, beardless, slimmer, plain white training dhoti and leather finger-guard, no crown or war armour; younger take on the locked look, passport unchanged.",
+   "motion": [
+    "0-8s: Drona speaks; a thin white ring forms between his hand and Arjuna's palms.",
+    "8-18s: the ring sinks into Arjuna's hands; he bows."
+   ],
+   "sound": "A low sacred hum, river, a single conch far off.",
+   "dialogue": [
+    {
+     "who": "@drona",
+     "line": "Accept this irresistible weapon called Brahmasira. Thou must never use it against any human foe.",
+     "lang": "hi",
+     "lines": "15933-15936"
+    },
+    {
+     "who": "@drona",
+     "line": "None else in this world will ever be a superior bowman to thee.",
+     "lang": "hi",
+     "lines": "15946-15947"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "route_note": "Hero on screen, dialogue or action: 3D rig in Blender 5.3 + Unreal 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "assets": {
+    "built": [
+     "FX-sacred_ring"
+    ],
+    "mixamo": [
+     "MX-Praying_fbx_Praying"
+    ],
+    "polyhaven": [
+     "PO-river_walk_1"
+    ],
+    "freesound": [
+     "FS-78974"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "15932-15948",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E05-10-01",
+   "scene": "sc10",
+   "dur": 14,
+   "chars": [
+    "@drona",
+    "@dhritarashtra",
+    "@vidura"
+   ],
+   "beat": "setup",
+   "shot_type": "two_shot",
+   "panel": "drona_asks_the_king",
+   "camera": "Two-shot, 50mm, slow push-in",
+   "lens_mm": 50,
+   "camera_move": "slow push-in",
+   "action": "Drona asks blind Dhritarashtra to let the princes show their skill; the king agrees and envies those who can see.",
+   "frame": "Throne hall. @dhritarashtra LEFT on the throne, eyes unseeing, facing right; @drona RIGHT facing left; @vidura beside the throne; Bhishma and Kripa soft behind.",
+   "motion": [
+    "0-7s: Drona speaks.",
+    "7-14s: the king smiles, then his face falls as he speaks of his blindness; he gestures to Vidura."
+   ],
+   "sound": "Hall reverb, lamps.",
+   "dialogue": [
+    {
+     "who": "@dhritarashtra",
+     "line": "Grief at my own blindness makes me envy those who will see my children's prowess.",
+     "lang": "hi",
+     "lines": "15968-15970"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero on screen, dialogue or action: 3D rig in Blender 5.3 + Unreal 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Arena",
+   "assets": {
+    "built": [
+     "HST-throne_hall"
+    ],
+    "mixamo": [
+     "MX-Sitting_Talking_fbx_Sitting_Talking"
+    ],
+    "freesound": [
+     "FS-675054"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "15960-15973",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E05-10-02",
+   "scene": "sc10",
+   "dur": 16,
+   "chars": [
+    "@drona"
+   ],
+   "beat": "setup",
+   "shot_type": "establishing_wide",
+   "panel": "arena_built",
+   "camera": "Extreme wide, 24mm, slow crane up",
+   "lens_mm": 24,
+   "camera_move": "slow crane up",
+   "action": "On a measured, cleared field with wells and springs, the arena rises: a stage with weapons, a hall for the ladies, platforms and tents for the citizens.",
+   "frame": "Extreme wide: a vast oval of raked earth outside Hastinapura's walls, a royal box with gold canopies, a ladies' gallery, wooden stands and tents filling with people; white city behind. Figures 2 percent of frame height.",
+   "motion": [
+    "0-8s: crane up from a small sacrifice fire at the centre.",
+    "8-16s: the full arena revealed, crowds pouring in from the gate."
+   ],
+   "sound": "Hammers and voices, then a rising crowd roar, trumpets and drums.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Arena wide with crowd: drive from our Unreal L_Arena layout render (depth + first frame), crowd from PLAN-025 instanced bodies; the royal box and the centre fire stay 3D.",
+   "matched_ue5_world": "/Game/Unbuilt/L_Arena",
+   "assets": {
+    "planned": [
+     "PLAN-037",
+     "PLAN-025"
+    ],
+    "built": [
+     "HST-chhatri",
+     "HST-wall_section"
+    ],
+    "freesound": [
+     "FS-678542",
+     "FS-819229"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "15973-16001",
+    "verdict": "dramatised"
+   }
+  },
+  {
+   "id": "E05-10-03",
+   "scene": "sc10",
+   "dur": 15,
+   "chars": [
+    "@gandhari",
+    "@kunti",
+    "@vidura"
+   ],
+   "beat": "setup",
+   "shot_type": "medium",
+   "panel": "queens_gallery",
+   "camera": "Medium, 50mm, slow pan along the gallery",
+   "lens_mm": 50,
+   "camera_move": "slow pan",
+   "action": "Gandhari and Kunti take their seats in the ladies' gallery; Vidura describes the feats to them and the king.",
+   "frame": "Gold-pillared ladies' gallery: @gandhari with her eyes bound in cloth, @kunti beside her leaning forward, waiting women behind; @vidura standing at the rail.",
+   "motion": [
+    "0-15s: slow pan from Gandhari to Kunti; Kunti grips the rail."
+   ],
+   "sound": "Silk rustle, crowd beyond, Vidura's low voice.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero on screen, dialogue or action: 3D rig in Blender 5.3 + Unreal 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Arena",
+   "assets": {
+    "built": [
+     "HST-chhatri"
+    ],
+    "megascans": [
+     "MS-e937396d"
+    ],
+    "mixamo": [
+     "MX-Sitting_Idle_fbx_Sitting_Idle"
+    ],
+    "freesound": [
+     "FS-766658"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "15992-15995, 16037-16039",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E05-10-04",
+   "scene": "sc10",
+   "dur": 14,
+   "chars": [
+    "@drona",
+    "@ashvatthama"
+   ],
+   "beat": "setup",
+   "shot_type": "medium",
+   "panel": "drona_in_white",
+   "camera": "Medium, 50mm, tracking alongside",
+   "lens_mm": 50,
+   "camera_move": "tracking",
+   "action": "Drona enters the lists all in white with his son, and Brahmanas perform the auspicious rites.",
+   "frame": "@drona all in white: white garments, white sacred thread, white hair and beard, white garlands, white sandal-paste; @ashvatthama beside him; Brahmanas with a fire altar ahead.",
+   "motion": [
+    "0-14s: track with them across the arena floor to the altar; the crowd quietens."
+   ],
+   "sound": "Crowd hush, mantra chant, a bell.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero on screen, dialogue or action: 3D rig in Blender 5.3 + Unreal 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Arena",
+   "assets": {
+    "planned": [
+     "PLAN-037"
+    ],
+    "freesound": [
+     "FS-454666",
+     "FS-766658"
+    ],
+    "india_pack": [
+     "havan_kund"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "16005-16012",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E05-10-05",
+   "scene": "sc10",
+   "dur": 16,
+   "chars": [
+    "@yudhishthira",
+    "@bhima",
+    "@arjuna",
+    "@nakula",
+    "@sahadeva",
+    "@duryodhana"
+   ],
+   "beat": "action",
+   "shot_type": "wide_action",
+   "panel": "princes_display",
+   "camera": "Wide action, 28mm, fast tracking",
+   "lens_mm": 28,
+   "camera_move": "tracking",
+   "action": "The princes enter by age with Yudhishthira first and show archery from horseback and chariot, then sword and buckler; the crowd cries 'Well done!'",
+   "frame": "Raked arena floor: young princes on horseback loosing arrows at targets as they gallop past; spectators in the stands ducking or gazing; dust in the light. The princes are teenagers here (young-age variants of their passports). Young-look note: @arjuna at about 16, beardless, slimmer, a light golden mail over a white dhoti (Ganguli 16073, 16092), finger-guard and quiver, no crown; younger take on the locked look, passport unchanged.",
+   "motion": [
+    "0-8s: horses gallop past camera, arrows hit name-marked targets.",
+    "8-16s: swords and bucklers flash in a ring of princes."
+   ],
+   "sound": "Hooves, arrow hits, sword rings, crowd 'Well done!'",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero on screen, dialogue or action: 3D rig in Blender 5.3 + Unreal 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Arena",
+   "assets": {
+    "sketchfab": [
+     "SK-791844e912"
+    ],
+    "freesound": [
+     "FS-479699",
+     "FS-521242",
+     "FS-678541"
+    ],
+    "planned": [
+     "PLAN-020"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "16015-16030",
+    "verdict": "dramatised"
+   }
+  },
+  {
+   "id": "E05-11-01",
+   "scene": "sc11",
+   "dur": 14,
+   "chars": [
+    "@bhima",
+    "@duryodhana"
+   ],
+   "beat": "action",
+   "shot_type": "two_shot",
+   "panel": "two_maces",
+   "camera": "Two-shot, 35mm, slow arc around them",
+   "lens_mm": 35,
+   "camera_move": "slow arc",
+   "action": "Bhima and Duryodhana enter with maces like two single-peaked mountains, roar and circle each other.",
+   "frame": "@bhima LEFT facing right, massive, mace on shoulder; @duryodhana RIGHT facing left, mace raised; both young, bare-chested with gold arm-bands; dust ring around them. The princes are teenagers here (young-age variants of their passports).",
+   "motion": [
+    "0-7s: they roar and begin to circle.",
+    "7-14s: mace heads swing, close, closer."
+   ],
+   "sound": "Two roars, heavy footfalls, mace whoosh.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero on screen, dialogue or action: 3D rig in Blender 5.3 + Unreal 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Arena",
+   "assets": {
+    "built": [
+     "SM_krk_gada"
+    ],
+    "planned": [
+     "PLAN-079"
+    ],
+    "freesound": [
+     "FS-265554",
+     "FS-827311"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "16031-16037",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E05-11-02",
+   "scene": "sc11",
+   "dur": 12,
+   "chars": [],
+   "beat": "twist",
+   "shot_type": "crowd",
+   "panel": "crowd_splits",
+   "camera": "Wide on the stands, 28mm, slow push-in",
+   "lens_mm": 28,
+   "camera_move": "slow push-in",
+   "action": "The crowd splits into two shouting parties; the arena roars like a troubled ocean.",
+   "frame": "Wide of the public stands, two halves of the crowd on their feet shouting toward the floor, arms raised, banners waving; small figures, no faces close.",
+   "motion": [
+    "0-12s: the roar swells; the stands rock with movement."
+   ],
+   "sound": "Two crowd chants clashing, 'Behold Bhima!' 'Behold the king!'",
+   "dialogue": [],
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Crowd in the stands: drive from our Unreal L_Arena stands render (depth + first frame) with PLAN-025 crowd bodies; no hero in frame. Faces stay small (Never rule: no crowds in close shots).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Arena",
+   "assets": {
+    "planned": [
+     "PLAN-025",
+     "PLAN-037"
+    ],
+    "freesound": [
+     "FS-764265",
+     "FS-678542"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "16051-16056",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E05-11-03",
+   "scene": "sc11",
+   "dur": 14,
+   "chars": [
+    "@ashvatthama",
+    "@bhima",
+    "@duryodhana",
+    "@drona"
+   ],
+   "beat": "resolution",
+   "shot_type": "medium",
+   "panel": "aswatthaman_restrains",
+   "camera": "Medium, 35mm, static",
+   "lens_mm": 35,
+   "camera_move": "static",
+   "action": "At Drona's word Aswatthaman steps between the raised maces and stops them; Drona silences the musicians.",
+   "frame": "@ashvatthama centre, arms out, a palm toward each mace; @bhima LEFT and @duryodhana RIGHT frozen mid-swing; @drona behind raising a hand.",
+   "motion": [
+    "0-7s: Aswatthaman steps in.",
+    "7-14s: the maces lower; the music cuts."
+   ],
+   "sound": "Music stops, crowd breath, mace heads set down on earth.",
+   "dialogue": [
+    {
+     "who": "@drona",
+     "line": "Restrain both these mighty warriors. Let not the ire of the assembly be provoked.",
+     "lang": "hi",
+     "lines": "16057-16059"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero on screen, dialogue or action: 3D rig in Blender 5.3 + Unreal 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Arena",
+   "assets": {
+    "built": [
+     "SM_krk_gada"
+    ],
+    "planned": [
+     "PLAN-079"
+    ],
+    "freesound": [
+     "FS-766658"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "16057-16067",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E05-11-04",
+   "scene": "sc11",
+   "dur": 18,
+   "chars": [
+    "@arjuna",
+    "@drona",
+    "@kunti"
+   ],
+   "beat": "reveal",
+   "shot_type": "hero_closeup",
+   "panel": "partha_enters",
+   "camera": "Close-up then medium, 85mm, slow push-in",
+   "lens_mm": 85,
+   "camera_move": "slow push-in",
+   "action": "Drona presents Arjuna, dearer to him than his own son; Arjuna enters in golden mail like an evening cloud lit by sunset; conches blow and Kunti weeps.",
+   "frame": "@arjuna walking out of the gate shadow into gold light, bow in hand, finger-guard, quiver full; his golden mail catching the light. Cut-in on @kunti in the gallery, tears on her face. Young-look note: @arjuna at about 16, beardless, slimmer, a light golden mail over a white dhoti (Ganguli 16073, 16092), finger-guard and quiver, no crown; younger take on the locked look, passport unchanged.",
+   "motion": [
+    "0-8s: Arjuna steps into light; the crowd rises.",
+    "8-14s: conches.",
+    "14-18s: Kunti's face."
+   ],
+   "sound": "Drona's deep voice, then conches and a great roar.",
+   "dialogue": [
+    {
+     "who": "@drona",
+     "line": "Behold now Partha, dearer to me than my own son, the master of all arms!",
+     "lang": "hi",
+     "lines": "16068-16070"
+    },
+    {
+     "who": "@dhritarashtra",
+     "line": "By Pritha's three sons I have been blessed and protected!",
+     "lang": "hi",
+     "lines": "16093-16095"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "route_note": "Hero on screen, dialogue or action: 3D rig in Blender 5.3 + Unreal 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Arena",
+   "assets": {
+    "built": [
+     "SM_krk_conch",
+     "SM_krk_great_bow"
+    ],
+    "freesound": [
+     "FS-78974",
+     "FS-795933"
+    ],
+    "mixamo": [
+     "MX-Pro_Longbow_Pack_zip_standing_walk_forwa"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "16066-16095",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E05-11-05",
+   "scene": "sc11",
+   "dur": 22,
+   "chars": [
+    "@arjuna"
+   ],
+   "beat": "action",
+   "shot_type": "action",
+   "panel": "elemental_display",
+   "camera": "Action, 35mm, orbiting him",
+   "lens_mm": 35,
+   "camera_move": "orbit",
+   "action": "Arjuna's display: fire, water, wind, cloud, land and mountain by his weapons, all made to vanish; five arrows into a moving iron boar's mouth, twenty-one into a swinging cow's horn.",
+   "frame": "@arjuna at the arena's centre; around him in turn a ring of fire, a sheet of water, a gust, a low cloud, a rising rock; then an iron boar target running on a rail and a cow's horn swinging on a rope. Young-look note: @arjuna at about 16, beardless, slimmer, a light golden mail over a white dhoti (Ganguli 16073, 16092), finger-guard and quiver, no crown; younger take on the locked look, passport unchanged.",
+   "motion": [
+    "0-8s: fire, water, wind in quick succession around him, white-blue glow on the energy only.",
+    "8-14s: cloud, land, mountain rise and vanish.",
+    "14-22s: five arrows into the boar's mouth, twenty-one into the swinging horn."
+   ],
+   "sound": "Whoosh of each element, arrow hits on iron, the crowd gasping.",
+   "dialogue": [],
+   "grade": "S",
+   "route": "3d",
+   "route_note": "Hero on screen, dialogue or action: 3D rig in Blender 5.3 + Unreal 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Arena",
+   "assets": {
+    "built": [
+     "FX-lightning_wrap",
+     "FX-shockwave"
+    ],
+    "sketchfab": [
+     "SK-30e7851e9a"
+    ],
+    "freesound": [
+     "FS-675820",
+     "FS-703595"
+    ],
+    "mixamo": [
+     "MX-Pro_Longbow_Pack_zip_standing_aim_recoil"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "16099-16115",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E05-12-01",
+   "scene": "sc12",
+   "dur": 12,
+   "chars": [
+    "@drona",
+    "@yudhishthira",
+    "@bhima",
+    "@arjuna",
+    "@nakula",
+    "@sahadeva"
+   ],
+   "beat": "twist",
+   "shot_type": "wide_action",
+   "panel": "slap_of_arms",
+   "camera": "Wide, 28mm, whip pan from the floor to the gate",
+   "lens_mm": 28,
+   "camera_move": "whip pan",
+   "action": "As the show winds down, a thunder of slapping arms comes from the gate; everyone turns.",
+   "frame": "The arena at late afternoon, the music dying; @drona stands among the five Pandavas LEFT; the competitors' gate RIGHT in deep shadow. The princes are teenagers here (young-age variants of their passports). Young-look note: @arjuna at about 16, beardless, slimmer, a light golden mail over a white dhoti (Ganguli 16073, 16092), finger-guard and quiver, no crown; younger take on the locked look, passport unchanged.",
+   "motion": [
+    "0-6s: quiet; dust settling.",
+    "6-12s: the sound; heads whip toward the gate; whip pan."
+   ],
+   "sound": "Instruments die out, then a huge slapping thunder from the gate.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero on screen, dialogue or action: 3D rig in Blender 5.3 + Unreal 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Arena",
+   "assets": {
+    "planned": [
+     "PLAN-037"
+    ],
+    "built": [
+     "HST-gate_arch"
+    ],
+    "freesound": [
+     "FS-242015",
+     "FS-766658"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "16119-16128",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E05-12-02",
+   "scene": "sc12",
+   "dur": 18,
+   "chars": [
+    "@karna"
+   ],
+   "beat": "reveal",
+   "shot_type": "hero_closeup",
+   "panel": "karna_walks_in",
+   "camera": "Low angle, 85mm, slow push-in, sun behind him",
+   "lens_mm": 85,
+   "camera_move": "slow push-in",
+   "action": "Karna strides into the arena like a walking cliff, bow in hand, sword girded, his natural mail and ear-rings bright; he bows carelessly to Drona and Kripa.",
+   "frame": "@karna RIGHT facing left, stepping out of the gate's shadow with the low sun directly behind him, a rim of gold on his body-mail and ear-rings; tall as a golden palm tree. Young-look note: @karna at about 17, beardless with a first line of moustache, his natural gold body-mail (kavacha) and gold ear-rings (kundala) present as Ganguli 16147 says, no crown; younger take on the locked look, passport unchanged (the adult passport's bare earlobes come later).",
+   "motion": [
+    "0-10s: he walks forward; the crowd parts.",
+    "10-18s: a short careless bow toward Drona and Kripa."
+   ],
+   "sound": "His footsteps, a hush that spreads, sun-warm drone with a veena-like shimmer.",
+   "dialogue": [],
+   "grade": "S",
+   "route": "3d",
+   "route_note": "Hero on screen, dialogue or action: 3D rig in Blender 5.3 + Unreal 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Arena",
+   "assets": {
+    "built": [
+     "SM_krk_great_bow",
+     "FX-sun_fire"
+    ],
+    "mixamo": [
+     "MX-Pro_Longbow_Pack_zip_standing_walk_forwa"
+    ],
+    "freesound": [
+     "FS-473854"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "16145-16158",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E05-12-03",
+   "scene": "sc12",
+   "dur": 16,
+   "chars": [
+    "@karna",
+    "@arjuna"
+   ],
+   "beat": "setup",
+   "shot_type": "over_shoulder",
+   "panel": "i_shall_excel",
+   "camera": "Over-the-shoulder from behind Arjuna, 50mm, static",
+   "lens_mm": 50,
+   "camera_move": "static",
+   "action": "Karna speaks to Arjuna, his unknown brother: he will do every feat Arjuna did, and better. Then he does them all, with Drona's leave.",
+   "frame": "From behind @arjuna's shoulder (LEFT, facing right) toward @karna RIGHT facing left, sunlit; then Karna's own ring of fire, water and wind around him. Young-look note: @arjuna at about 16, beardless, slimmer, a light golden mail over a white dhoti (Ganguli 16073, 16092), finger-guard and quiver, no crown; younger take on the locked look, passport unchanged. Young-look note: @karna at about 17, beardless with a first line of moustache, his natural gold body-mail (kavacha) and gold ear-rings (kundala) present as Ganguli 16147 says, no crown; younger take on the locked look, passport unchanged (the adult passport's bare earlobes come later).",
+   "motion": [
+    "0-8s: Karna speaks; the crowd rises to its feet.",
+    "8-16s: quick repeat of the elements around Karna, gold-orange glow on energy only."
+   ],
+   "sound": "Karna's deep voice, crowd surge, element whooshes.",
+   "dialogue": [
+    {
+     "who": "@karna",
+     "line": "O Partha, I shall perform feats before this multitude excelling all thou hast done!",
+     "lang": "hi",
+     "lines": "16162-16164"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "route_note": "Hero on screen, dialogue or action: 3D rig in Blender 5.3 + Unreal 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Arena",
+   "assets": {
+    "built": [
+     "FX-sun_fire"
+    ],
+    "mixamo": [
+     "MX-Talking_fbx_Talking"
+    ],
+    "freesound": [
+     "FS-795933",
+     "FS-675820"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "16160-16170",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E05-12-04",
+   "scene": "sc12",
+   "dur": 16,
+   "chars": [
+    "@duryodhana",
+    "@karna"
+   ],
+   "beat": "resolution",
+   "shot_type": "two_shot",
+   "panel": "duryodhana_embraces",
+   "camera": "Two-shot, 50mm, slow push-in",
+   "lens_mm": 50,
+   "camera_move": "slow push-in",
+   "action": "Duryodhana and his brothers embrace Karna; Karna asks only for his friendship and a single combat with Arjuna.",
+   "frame": "@duryodhana RIGHT, arms around @karna, both facing left toward the Pandavas off screen; brothers crowding behind. Young-look note: @karna at about 17, beardless with a first line of moustache, his natural gold body-mail (kavacha) and gold ear-rings (kundala) present as Ganguli 16147 says, no crown; younger take on the locked look, passport unchanged (the adult passport's bare earlobes come later).",
+   "motion": [
+    "0-8s: the embrace.",
+    "8-16s: Karna answers, eyes on Arjuna."
+   ],
+   "sound": "Crowd noise, Duryodhana's laugh of delight.",
+   "dialogue": [
+    {
+     "who": "@duryodhana",
+     "line": "Welcome, mighty-armed! Command me, and the kingdom of the Kurus.",
+     "lang": "hi",
+     "lines": "16171-16173"
+    },
+    {
+     "who": "@karna",
+     "line": "I only long for thy friendship. And my wish is for single combat with Arjuna.",
+     "lang": "hi",
+     "lines": "16174-16175"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero on screen, dialogue or action: 3D rig in Blender 5.3 + Unreal 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Arena",
+   "assets": {
+    "mixamo": [
+     "MX-Talking_fbx_Talking"
+    ],
+    "freesound": [
+     "FS-678542"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "16170-16178",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E05-12-05",
+   "scene": "sc12",
+   "dur": 18,
+   "chars": [
+    "@arjuna",
+    "@karna"
+   ],
+   "beat": "twist",
+   "shot_type": "two_shot",
+   "panel": "speak_in_arrows",
+   "camera": "Two-shot wide, 50mm, static, LEFT and RIGHT locked",
+   "lens_mm": 50,
+   "camera_move": "static",
+   "action": "Arjuna, humiliated, threatens him; Karna answers that the arena is for all and that he should speak in arrows.",
+   "frame": "@arjuna LEFT facing right, jaw tight; @karna RIGHT facing left among Duryodhana's brothers like a cliff; the arena floor between them, dust in low sun. Young-look note: @arjuna at about 16, beardless, slimmer, a light golden mail over a white dhoti (Ganguli 16073, 16092), finger-guard and quiver, no crown; younger take on the locked look, passport unchanged. Young-look note: @karna at about 17, beardless with a first line of moustache, his natural gold body-mail (kavacha) and gold ear-rings (kundala) present as Ganguli 16147 says, no crown; younger take on the locked look, passport unchanged (the adult passport's bare earlobes come later).",
+   "motion": [
+    "0-9s: Arjuna speaks.",
+    "9-18s: Karna replies, unhurried, and lifts his bow."
+   ],
+   "sound": "Wind, a single drum, crowd holding its breath.",
+   "dialogue": [
+    {
+     "who": "@arjuna",
+     "line": "The path of the uninvited talker shall be thine, Karna, for thou shalt be slain by me.",
+     "lang": "hi",
+     "lines": "16183-16185"
+    },
+    {
+     "who": "@karna",
+     "line": "This arena is meant for all, not for thee alone. Speak then in arrows.",
+     "lang": "hi",
+     "lines": "16185-16189"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "route_note": "Hero on screen, dialogue or action: 3D rig in Blender 5.3 + Unreal 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Arena",
+   "assets": {
+    "built": [
+     "SM_krk_great_bow"
+    ],
+    "mixamo": [
+     "MX-Standing_Arguing_fbx_Standing_Arguing"
+    ],
+    "freesound": [
+     "FS-34091"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "16182-16190",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E05-13-01",
+   "scene": "sc13",
+   "dur": 16,
+   "chars": [
+    "@arjuna",
+    "@karna"
+   ],
+   "beat": "setup",
+   "shot_type": "sky",
+   "panel": "cloud_and_sun",
+   "camera": "Wide, 24mm, slow tilt down from the sky",
+   "lens_mm": 24,
+   "camera_move": "slow tilt down",
+   "action": "As the two stand ready, clouds with lightning and a rainbow gather over Arjuna; the Sun scatters the clouds over his own son.",
+   "frame": "Split sky: LEFT a dark cloud with lightning and a rainbow, white cranes crossing it; RIGHT a clean gold sun. Tilt down to the arena floor: Arjuna LEFT in cloud-shadow, Karna RIGHT in full sunlight. Young-look note: @arjuna at about 16, beardless, slimmer, a light golden mail over a white dhoti (Ganguli 16073, 16092), finger-guard and quiver, no crown; younger take on the locked look, passport unchanged. Young-look note: @karna at about 17, beardless with a first line of moustache, his natural gold body-mail (kavacha) and gold ear-rings (kundala) present as Ganguli 16147 says, no crown; younger take on the locked look, passport unchanged (the adult passport's bare earlobes come later).",
+   "motion": [
+    "0-10s: clouds roll in from the left with flickers of lightning; cranes cross.",
+    "10-16s: the sun pushes back the cloud edge over the right half; tilt down to the two figures."
+   ],
+   "sound": "Distant thunder, wind, a single crane call.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "ai",
+   "route_note": "Sky plate: drive from our Unreal sky render (PO-belfast_sunset_puresky HDRI + volumetric cloud, first frame + depth); the two heroes on the arena floor at the end of the tilt stay 3D and are composited on top.",
+   "matched_ue5_world": "/Game/Unbuilt/L_Arena",
+   "assets": {
+    "polyhaven": [
+     "PO-belfast_sunset_puresky"
+    ],
+    "built": [
+     "FX-lightning",
+     "FX-sun_fire"
+    ],
+    "freesound": [
+     "FS-242015",
+     "FS-683492"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "16198-16205",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E05-13-02",
+   "scene": "sc13",
+   "dur": 16,
+   "chars": [
+    "@kunti",
+    "@vidura"
+   ],
+   "beat": "reaction",
+   "shot_type": "medium",
+   "panel": "kunti_swoons",
+   "camera": "Medium, 50mm, gentle handheld",
+   "lens_mm": 50,
+   "camera_move": "handheld",
+   "action": "The assembly divides; Kunti, knowing both are her sons, faints; Vidura revives her with sandal-paste and water, and she can do nothing.",
+   "frame": "The ladies' gallery: @kunti collapsing back into her attendants' arms; @vidura kneeling, sprinkling water; when her eyes open, she looks from one end of the arena to the other.",
+   "motion": [
+    "0-6s: she sways and falls back.",
+    "6-12s: water, sandal-paste; she wakes.",
+    "12-16s: her eyes move LEFT to RIGHT: two sons in mail."
+   ],
+   "sound": "Muffled crowd, women's voices, water drops, Kunti's breath.",
+   "dialogue": [],
+   "grade": "S",
+   "route": "3d",
+   "route_note": "Hero on screen, dialogue or action: 3D rig in Blender 5.3 + Unreal 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Arena",
+   "assets": {
+    "built": [
+     "HST-chhatri"
+    ],
+    "megascans": [
+     "MS-031c9f53"
+    ],
+    "freesound": [
+     "FS-766658"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "16205-16212",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E05-13-03",
+   "scene": "sc13",
+   "dur": 18,
+   "chars": [
+    "@kripa",
+    "@karna"
+   ],
+   "beat": "twist",
+   "shot_type": "two_shot",
+   "panel": "kripas_question",
+   "camera": "Two-shot, 50mm, slow push-in on Karna",
+   "lens_mm": 50,
+   "camera_move": "slow push-in",
+   "action": "Kripa, keeper of the rules of duels, asks Karna to tell his lineage, his father and mother: sons of kings do not fight men of inglorious birth.",
+   "frame": "@kripa centre-left, upstage, an elderly Brahmana teacher in white with a staff; @karna RIGHT facing left; his face goes pale. Young-look note: @karna at about 17, beardless with a first line of moustache, his natural gold body-mail (kavacha) and gold ear-rings (kundala) present as Ganguli 16147 says, no crown; younger take on the locked look, passport unchanged (the adult passport's bare earlobes come later).",
+   "motion": [
+    "0-12s: Kripa speaks, polite and cold.",
+    "12-18s: push in on Karna; his face falls like a lotus beaten by rain."
+   ],
+   "sound": "The crowd goes silent; one bird; a low drone.",
+   "dialogue": [
+    {
+     "who": "@kripa",
+     "line": "Tell us thy lineage, the names of thy father and mother, and the royal line thou adornest.",
+     "lang": "hi",
+     "lines": "16217-16218"
+    },
+    {
+     "who": "@kripa",
+     "line": "Sons of kings never fight with men of inglorious lineage.",
+     "lang": "hi",
+     "lines": "16220"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "route_note": "Hero on screen, dialogue or action: 3D rig in Blender 5.3 + Unreal 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Arena",
+   "assets": {
+    "mixamo": [
+     "MX-Talking_fbx_Talking"
+    ],
+    "freesound": [
+     "FS-473854"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "16213-16226",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E05-13-04",
+   "scene": "sc13",
+   "dur": 14,
+   "chars": [
+    "@duryodhana",
+    "@karna",
+    "@kripa"
+   ],
+   "beat": "twist",
+   "shot_type": "medium",
+   "panel": "install_him_king",
+   "camera": "Medium, 50mm, static",
+   "lens_mm": 50,
+   "camera_move": "static",
+   "action": "Duryodhana answers: royalty may be claimed by birth, by heroism, or by leading armies; if Arjuna will fight only a king, he will make Karna king of Anga.",
+   "frame": "@duryodhana stepping in front of @karna, RIGHT facing left toward @kripa, one hand on Karna's chest. Young-look note: @karna at about 17, beardless with a first line of moustache, his natural gold body-mail (kavacha) and gold ear-rings (kundala) present as Ganguli 16147 says, no crown; younger take on the locked look, passport unchanged (the adult passport's bare earlobes come later).",
+   "motion": [
+    "0-14s: he speaks and points to the royal stage."
+   ],
+   "sound": "Crowd stirs, his voice rising.",
+   "dialogue": [
+    {
+     "who": "@duryodhana",
+     "line": "If Phalguna will not fight one who is not a king, I will install Karna as king of Anga.",
+     "lang": "hi",
+     "lines": "16229-16230"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero on screen, dialogue or action: 3D rig in Blender 5.3 + Unreal 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Arena",
+   "assets": {
+    "mixamo": [
+     "MX-Standing_Arguing_fbx_Standing_Arguing"
+    ],
+    "freesound": [
+     "FS-766658"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "16226-16230",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E05-13-05",
+   "scene": "sc13",
+   "dur": 26,
+   "chars": [
+    "@karna",
+    "@duryodhana"
+   ],
+   "beat": "climax",
+   "shot_type": "sacred",
+   "panel": "king_of_anga",
+   "camera": "Sacred frame, 50mm, locked symmetrical, then slow push-in",
+   "lens_mm": 50,
+   "camera_move": "locked symmetrical then push",
+   "action": "There and then, Karna is seated on a golden seat and installed king by Brahmanas with parched paddy, flowers, water-pots and gold; the umbrella is raised and yak-tails wave. He asks what he can give; Duryodhana asks only friendship.",
+   "frame": "Locked symmetrical: @karna seated centre on a golden seat, head wet with coronation water, a white royal umbrella over him, yak-tail whisks on both sides; Brahmanas pouring from clay water-pots; @duryodhana standing RIGHT. Young-look note: @karna at about 17, beardless with a first line of moustache, his natural gold body-mail (kavacha) and gold ear-rings (kundala) present as Ganguli 16147 says, no crown; younger take on the locked look, passport unchanged (the adult passport's bare earlobes come later).",
+   "motion": [
+    "0-12s: water poured over his head; flowers and paddy fall.",
+    "12-20s: the umbrella opens; cheers.",
+    "20-26s: Karna rises and embraces Duryodhana."
+   ],
+   "sound": "Mantras, water pouring, conch, cheers.",
+   "dialogue": [
+    {
+     "who": "@karna",
+     "line": "What shall I give thee that may compare with thy gift of a kingdom?",
+     "lang": "hi",
+     "lines": "16239-16241"
+    },
+    {
+     "who": "@duryodhana",
+     "line": "I eagerly wish for thy friendship.",
+     "lang": "hi",
+     "lines": "16241-16242"
+    },
+    {
+     "who": "@karna",
+     "line": "Be it so.",
+     "lang": "hi",
+     "lines": "16242"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "route_note": "Hero on screen, dialogue or action: 3D rig in Blender 5.3 + Unreal 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Arena",
+   "assets": {
+    "sketchfab": [
+     "SK-7c37befafb"
+    ],
+    "megascans": [
+     "MS-031c9f53"
+    ],
+    "freesound": [
+     "FS-78974",
+     "FS-678542"
+    ],
+    "india_pack": [
+     "kalash",
+     "sabha_throne"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "16234-16243",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E05-14-01",
+   "scene": "sc14",
+   "dur": 16,
+   "chars": [
+    "@adhiratha",
+    "@karna"
+   ],
+   "beat": "setup",
+   "shot_type": "medium",
+   "panel": "adhiratha_enters",
+   "camera": "Medium, 50mm, slow push-in",
+   "lens_mm": 50,
+   "camera_move": "slow push-in",
+   "action": "Old Adhiratha the charioteer hurries in, cloth slipping, sweating and trembling, leaning on a staff; Karna lays down his bow and bows his still-wet head to him.",
+   "frame": "@adhiratha, a thin elderly charioteer in a plain loose cloth, leaning on a staff; @karna kneels with his crowned head lowered to him, water still dripping from his hair; Adhiratha hurriedly covers his own feet with his cloth. Young-look note: @karna at about 17, beardless with a first line of moustache, his natural gold body-mail (kavacha) and gold ear-rings (kundala) present as Ganguli 16147 says, no crown; younger take on the locked look, passport unchanged (the adult passport's bare earlobes come later).",
+   "motion": [
+    "0-8s: Adhiratha shuffles in; Karna sets his bow down.",
+    "8-16s: Karna bows; the old man embraces him, weeping onto his wet head."
+   ],
+   "sound": "Staff tapping, crowd murmur dropping, the old man's sob.",
+   "dialogue": [],
+   "grade": "S",
+   "route": "3d",
+   "route_note": "Hero on screen, dialogue or action: 3D rig in Blender 5.3 + Unreal 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Arena",
+   "assets": {
+    "mixamo": [
+     "MX-Kneeling_Down_fbx_Kneeling_Down"
+    ],
+    "freesound": [
+     "FS-766658"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "16255-16267",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E05-14-02",
+   "scene": "sc14",
+   "dur": 16,
+   "chars": [
+    "@bhima",
+    "@karna"
+   ],
+   "beat": "twist",
+   "shot_type": "two_shot",
+   "panel": "take_the_whip",
+   "camera": "Two-shot, 50mm, static",
+   "lens_mm": 50,
+   "camera_move": "static",
+   "action": "Bhima laughs: son of a charioteer, take up the whip; you are no more fit for Anga than a dog for the sacrificial butter.",
+   "frame": "@bhima LEFT facing right, laughing; @karna RIGHT facing left, kneeling beside his father, lifting his head. Young-look note: @karna at about 17, beardless with a first line of moustache, his natural gold body-mail (kavacha) and gold ear-rings (kundala) present as Ganguli 16147 says, no crown; younger take on the locked look, passport unchanged (the adult passport's bare earlobes come later).",
+   "motion": [
+    "0-10s: Bhima mocks.",
+    "10-16s: Karna's lips quiver; he breathes out."
+   ],
+   "sound": "Bhima's laugh, scattered laughter in the stands.",
+   "dialogue": [
+    {
+     "who": "@bhima",
+     "line": "O son of a charioteer, take thou the whip, as befits thy race!",
+     "lang": "hi",
+     "lines": "16268-16270"
+    },
+    {
+     "who": "@bhima",
+     "line": "Thou art no more worthy of Anga than a dog of the butter before the sacred fire.",
+     "lang": "hi",
+     "lines": "16270-16272"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "route_note": "Hero on screen, dialogue or action: 3D rig in Blender 5.3 + Unreal 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Arena",
+   "assets": {
+    "mixamo": [
+     "MX-Standing_Arguing_fbx_Standing_Arguing"
+    ],
+    "freesound": [
+     "FS-766658"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "16267-16272",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E05-14-03",
+   "scene": "sc14",
+   "dur": 12,
+   "chars": [
+    "@karna"
+   ],
+   "beat": "reaction",
+   "shot_type": "hero_closeup",
+   "panel": "looks_at_the_sun",
+   "camera": "Close-up, 85mm, slow push-in",
+   "lens_mm": 85,
+   "camera_move": "slow push-in",
+   "action": "Karna, lips quivering, sighs deeply and looks up at the sun.",
+   "frame": "@karna's face tilted up into low gold sunlight, crown and wet hair catching the light, eyes on the sun; the old charioteer's hand on his shoulder. Young-look note: @karna at about 17, beardless with a first line of moustache, his natural gold body-mail (kavacha) and gold ear-rings (kundala) present as Ganguli 16147 says, no crown; younger take on the locked look, passport unchanged (the adult passport's bare earlobes come later).",
+   "motion": [
+    "0-12s: he breathes in, looks up; sunlight blooms on the sky, never on skin."
+   ],
+   "sound": "Crowd falls away; a single warm drone.",
+   "dialogue": [],
+   "grade": "S",
+   "route": "3d",
+   "route_note": "Hero on screen, dialogue or action: 3D rig in Blender 5.3 + Unreal 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Arena",
+   "assets": {
+    "built": [
+     "FX-sun_fire"
+    ],
+    "freesound": [
+     "FS-473854"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "16272-16274",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E05-14-04",
+   "scene": "sc14",
+   "dur": 20,
+   "chars": [
+    "@duryodhana",
+    "@bhima"
+   ],
+   "beat": "climax",
+   "shot_type": "medium",
+   "panel": "lineage_of_heroes",
+   "camera": "Medium, 35mm, slow push-in",
+   "lens_mm": 35,
+   "camera_move": "slow push-in",
+   "action": "Duryodhana rises in anger: the lineage of heroes, like the source of a great river, is never known; Drona was born in a pot, Kripa in a clump of reeds; can a doe give birth to a tiger like this?",
+   "frame": "@duryodhana RIGHT rising from among his brothers, pointing at @bhima LEFT; Karna and Adhiratha behind him.",
+   "motion": [
+    "0-10s: he rises and speaks.",
+    "10-20s: he steps forward, daring anyone to bend a bow against him."
+   ],
+   "sound": "His voice, rising; a murmur of approval spreading through the stands.",
+   "dialogue": [
+    {
+     "who": "@duryodhana",
+     "line": "The lineage of heroes, like the sources of a lordly river, is ever unknown.",
+     "lang": "hi",
+     "lines": "16279-16280"
+    },
+    {
+     "who": "@duryodhana",
+     "line": "Can a she-deer bring forth a tiger like Karna, born with a natural mail and ear-rings?",
+     "lang": "hi",
+     "lines": "16290-16292"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "route_note": "Hero on screen, dialogue or action: 3D rig in Blender 5.3 + Unreal 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Arena",
+   "assets": {
+    "mixamo": [
+     "MX-Standing_Arguing_fbx_Standing_Arguing"
+    ],
+    "freesound": [
+     "FS-766658",
+     "FS-678541"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "16274-16302",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E05-14-05",
+   "scene": "sc14",
+   "dur": 16,
+   "chars": [
+    "@kunti",
+    "@karna",
+    "@duryodhana"
+   ],
+   "beat": "resolution",
+   "shot_type": "medium",
+   "panel": "lamps_and_a_mother",
+   "camera": "Medium, 50mm, slow pull-out",
+   "lens_mm": 50,
+   "camera_move": "slow pull-out",
+   "action": "The sun sets; Duryodhana leads Karna out by the hand through countless lamps. Kunti, knowing him by his marks, is quietly glad to see her son a king.",
+   "frame": "Dusk; the arena lit by countless oil lamps; @duryodhana leading @karna out by the hand, LEFT to RIGHT; in the gallery foreground, @kunti watching them go, a faint wet smile. Young-look note: @karna at about 17, beardless with a first line of moustache, his natural gold body-mail (kavacha) and gold ear-rings (kundala) present as Ganguli 16147 says, no crown; younger take on the locked look, passport unchanged (the adult passport's bare earlobes come later).",
+   "motion": [
+    "0-8s: the two walk out through the lamps.",
+    "8-16s: pull out to Kunti in the foreground."
+   ],
+   "sound": "Evening, crowd dispersing, lamp flicker, a soft held drone.",
+   "dialogue": [],
+   "grade": "S",
+   "route": "3d",
+   "route_note": "Hero on screen, dialogue or action: 3D rig in Blender 5.3 + Unreal 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Arena",
+   "assets": {
+    "sketchfab": [
+     "SK-a4525afe88"
+    ],
+    "built": [
+     "HST-lamp_pillar"
+    ],
+    "freesound": [
+     "FS-734665",
+     "FS-766658"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "16302-16314",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E05-15-01",
+   "scene": "sc15",
+   "dur": 14,
+   "chars": [
+    "@drona",
+    "@yudhishthira",
+    "@bhima",
+    "@arjuna",
+    "@nakula",
+    "@sahadeva",
+    "@duryodhana",
+    "@karna"
+   ],
+   "beat": "setup",
+   "shot_type": "medium",
+   "panel": "seize_drupada",
+   "camera": "Medium group, 35mm, slow push-in on Drona",
+   "lens_mm": 35,
+   "camera_move": "slow push-in",
+   "action": "Drona asks his fee: seize Drupada, king of Panchala, in battle and bring him to me. They mount their chariots.",
+   "frame": "Training ground at dawn. @drona centre; the princes around him in a half-ring, LEFT; @duryodhana and @karna among them; chariots readied behind. The princes are teenagers here (young-age variants of their passports). Young-look note: @arjuna at about 16, beardless, slimmer, a light golden mail over a white dhoti (Ganguli 16073, 16092), finger-guard and quiver, no crown; younger take on the locked look, passport unchanged. Young-look note: @karna at about 17, beardless with a first line of moustache, his natural gold body-mail (kavacha) and gold ear-rings (kundala) present as Ganguli 16147 says, no crown; younger take on the locked look, passport unchanged (the adult passport's bare earlobes come later).",
+   "motion": [
+    "0-8s: Drona speaks.",
+    "8-14s: the princes answer 'So be it' and turn to the chariots."
+   ],
+   "sound": "Horses stamping, chariot harness, Drona's voice.",
+   "dialogue": [
+    {
+     "who": "@drona",
+     "line": "Seize Drupada, the king of Panchala, in battle, and bring him unto me. That shall be my fee.",
+     "lang": "hi",
+     "lines": "16330-16331"
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "Hero on screen, dialogue or action: 3D rig in Blender 5.3 + Unreal 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Panchala",
+   "assets": {
+    "built": [
+     "HST-royal_chariot",
+     "SM_krk_horse_white"
+    ],
+    "mixamo": [
+     "MX-Talking_fbx_Talking"
+    ],
+    "freesound": [
+     "FS-479699"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "16326-16333",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E05-15-02",
+   "scene": "sc15",
+   "dur": 18,
+   "chars": [
+    "@drupada",
+    "@duryodhana",
+    "@karna"
+   ],
+   "beat": "action",
+   "shot_type": "establishing_wide",
+   "panel": "kauravas_routed",
+   "camera": "Extreme wide, 24mm, slow push-in over the city",
+   "lens_mm": 24,
+   "camera_move": "slow push-in",
+   "action": "Duryodhana, Karna and the others rush the Panchala capital first; Drupada on his white chariot, and the citizens from their roofs, drive them back.",
+   "frame": "Extreme wide of the Panchala capital's streets from above: Kaurava chariots tiny in the streets, missiles and arrows raining from rooftops, a single white chariot cutting through them like a wheel of fire. Figures 3 percent of frame height. Young-look note: @karna at about 17, beardless with a first line of moustache, his natural gold body-mail (kavacha) and gold ear-rings (kundala) present as Ganguli 16147 says, no crown; younger take on the locked look, passport unchanged (the adult passport's bare earlobes come later).",
+   "motion": [
+    "0-10s: push in as chariots enter the streets.",
+    "10-18s: the line breaks and flows back out of the gate."
+   ],
+   "sound": "Battle commotion, conches and drums from the houses, chariot wheels.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "ai",
+   "route_note": "City-and-street battle wide with tiny figures: drive from our Unreal L_Panchala layout render (depth + first frame) with PLAN-067 instanced crowds; Drupada's white chariot stays 3D on top. No gore at this scale.",
+   "matched_ue5_world": "/Game/Unbuilt/L_Panchala",
+   "assets": {
+    "planned": [
+     "PLAN-067"
+    ],
+    "built": [
+     "SM_krk_rank_chariot",
+     "FX-dust_burst"
+    ],
+    "freesound": [
+     "FS-764265",
+     "FS-675820"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "16334-16380",
+    "verdict": "canon"
+   }
+  },
+  {
+   "id": "E05-15-03",
+   "scene": "sc15",
+   "dur": 18,
+   "chars": [
+    "@arjuna",
+    "@bhima",
+    "@nakula",
+    "@sahadeva"
+   ],
+   "beat": "action",
+   "shot_type": "wide_action",
+   "panel": "pandavas_charge",
+   "camera": "Wide action, 28mm, low tracking beside the chariot",
+   "lens_mm": 28,
+   "camera_move": "tracking",
+   "action": "Arjuna, who waited outside the town, charges with Nakula and Sahadeva guarding his wheels; Bhima runs ahead with his mace into the elephant line.",
+   "frame": "@arjuna on a light chariot LEFT facing right, @nakula and @sahadeva on horseback at his wheels, @bhima on foot ahead with a mace; elephants ahead as dark silhouettes against dust. The princes are teenagers here (young-age variants of their passports). Young-look note: @arjuna at about 16, beardless, slimmer, a light golden mail over a white dhoti (Ganguli 16073, 16092), finger-guard and quiver, no crown; younger take on the locked look, passport unchanged.",
+   "motion": [
+    "0-8s: the chariot rolls out; the twins flank it.",
+    "8-18s: Bhima's mace meets the elephant line in dust and silhouette; the beasts fall as shapes, no wounds."
+   ],
+   "sound": "Chariot rattle, Bhima's roar, elephant trumpets, heavy falls in dust.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "route_note": "3D rig (Decision A). No gore: elephants go down as silhouettes in dust, sound carries the impact (Ganguli 16397-16399 is bloodier).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Panchala",
+   "assets": {
+    "built": [
+     "SM_krk_rank_chariot",
+     "SM_krk_war_elephant",
+     "FX-dust_burst"
+    ],
+    "freesound": [
+     "FS-437950",
+     "FS-479699"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "16353-16404",
+    "verdict": "dramatised"
+   }
+  },
+  {
+   "id": "E05-15-04",
+   "scene": "sc15",
+   "dur": 22,
+   "chars": [
+    "@arjuna",
+    "@drupada"
+   ],
+   "beat": "climax",
+   "shot_type": "action",
+   "panel": "arjuna_seizes_drupada",
+   "camera": "Action, 35mm, handheld",
+   "lens_mm": 35,
+   "camera_move": "handheld",
+   "action": "Arjuna beats Satyajit, cuts Drupada's bow and flagstaff, throws down his bow, takes a sword, leaps onto Drupada's chariot and seizes him as Garuda seizes a snake.",
+   "frame": "Two chariots side by side: @arjuna LEFT leaping across the gap, sword in hand, onto @drupada's white chariot RIGHT; Drupada's bow in two pieces; the Panchala flag falling. Young-look note: @arjuna at about 16, beardless, slimmer, a light golden mail over a white dhoti (Ganguli 16073, 16092), finger-guard and quiver, no crown; younger take on the locked look, passport unchanged.",
+   "motion": [
+    "0-8s: arrows cut the bow and flagstaff.",
+    "8-14s: Arjuna drops his bow, draws a sword, leaps.",
+    "14-22s: he pins Drupada's arms; the Panchala troops scatter."
+   ],
+   "sound": "Bowstring snap, flagstaff crack, Arjuna's shout, a thump on the chariot floor.",
+   "dialogue": [],
+   "grade": "S",
+   "route": "3d",
+   "route_note": "3D rig (Decision A). Satyajit's duel (16429-16444) is compressed into the first beats; he appears only as a background chariot.",
+   "matched_ue5_world": "/Game/Unbuilt/L_Panchala",
+   "assets": {
+    "built": [
+     "SM_krk_rank_chariot",
+     "FX-arrow_streak"
+    ],
+    "mixamo": [
+     "MX-Great_Sword_Pack_zip_great_sword_jump_at"
+    ],
+    "freesound": [
+     "FS-749730",
+     "FS-675820"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "16429-16458",
+    "verdict": "dramatised"
+   }
+  },
+  {
+   "id": "E05-15-05",
+   "scene": "sc15",
+   "dur": 23,
+   "chars": [
+    "@drona",
+    "@drupada",
+    "@arjuna",
+    "@bhima"
+   ],
+   "beat": "resolution",
+   "shot_type": "two_shot",
+   "panel": "half_the_kingdom",
+   "camera": "Two-shot, 50mm, slow push-in",
+   "lens_mm": 50,
+   "camera_move": "slow push-in",
+   "action": "Arjuna stops Bhima's slaughter: Drupada is a kinsman. They bring the king to Drona, who smiles a little, offers friendship again, and keeps half the kingdom so they can be equals. Drupada accepts, but in his eyes a vow begins.",
+   "frame": "Outside the city at evening: @drona LEFT standing, facing right; @drupada RIGHT facing left, bound hands, crown askew, on his knees; @arjuna and @bhima behind him. Ganga in the distance. Young-look note: @arjuna at about 16, beardless, slimmer, a light golden mail over a white dhoti (Ganguli 16073, 16092), finger-guard and quiver, no crown; younger take on the locked look, passport unchanged.",
+   "motion": [
+    "0-6s: Arjuna raises a hand to hold Bhima back.",
+    "6-16s: Drona speaks, smiling a little; he cuts Drupada's bonds.",
+    "16-23s: Drupada answers; hold on his eyes as Drona turns away."
+   ],
+   "sound": "Distant fires, wind, river, Drona's quiet voice.",
+   "dialogue": [
+    {
+     "who": "@arjuna",
+     "line": "Drupada is a kinsman of the Kurus. Bhima, slay not his soldiers.",
+     "lang": "hi",
+     "lines": "16466-16468"
+    },
+    {
+     "who": "@drona",
+     "line": "Dost thou now desire to revive thy friendship with me?",
+     "lang": "hi",
+     "lines": "16481"
+    },
+    {
+     "who": "@drona",
+     "line": "Thou toldest me none who was not a king could be a king's friend. So I keep half thy kingdom.",
+     "lang": "hi",
+     "lines": "16487-16489"
+    },
+    {
+     "who": "@drupada",
+     "line": "I desire thy eternal friendship.",
+     "lang": "hi",
+     "lines": "16498-16499"
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "route_note": "Hero on screen, dialogue or action: 3D rig in Blender 5.3 + Unreal 5.8 (Decision A, 9 Dec 2026).",
+   "matched_ue5_world": "/Game/Unbuilt/L_Panchala",
+   "assets": {
+    "polyhaven": [
+     "PO-near_the_river_02"
+    ],
+    "mixamo": [
+     "MX-Kneeling_Idle_fbx_Kneeling_Idle"
+    ],
+    "freesound": [
+     "FS-622686",
+     "FS-410736"
+    ]
+   },
+   "ref": "",
+   "canon": {
+    "lines": "16465-16513",
+    "verdict": "canon"
+   }
+  }
+ ]
+}

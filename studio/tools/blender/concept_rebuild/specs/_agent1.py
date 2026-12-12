@@ -932,3 +932,98 @@ def jag_stroke(k, pts, width, m, amp=0.08, seed=0, name="jag", up=(0, -1, 0)):
     n = len(out)
     ws = [width * min(1.0, 4 * (i / (n - 1)) * (1 - i / (n - 1)) + 0.15) for i in range(n)]
     return k.ribbon(name, out, ws, m, up=tuple(upv))
+
+
+# ------------------------------------------------------------------ wave 13 helpers (REF-0328..0333)
+def flute_pose(h):
+    """Krishna's venu pose: both hands raised to the mouth, flute held out to his right (world -x for face=0).
+    Call after k.hero(..., pose_name="stand"); keys the pose."""
+    import bpy
+    from moves import arm
+    arm(h, "L", (0.25, -0.55, -0.75), (-0.75, -0.55, 0.45), (-0.9, -0.3, 0.1))
+    arm(h, "R", (0.55, -0.25, -0.75), (0.35, -0.75, 0.6), (0.8, -0.35, 0.1))
+    h.fingers("L", 25, spread=8); h.fingers("R", 25, spread=8)
+    h.turn("head", "Z", -10)
+    h.key_all(bpy.context.scene.frame_current)
+    bpy.context.view_layer.update()
+
+
+def flute(k, h, m, extra=0.18, name="flute"):
+    """bamboo flute through both hands, extended past the right hand; returns the object"""
+    l = bone_pt(h, ["hand_fk.L"], "tail") or bone_pt(h, ["hand.L"], "tail")
+    r = bone_pt(h, ["hand_fk.R"], "tail") or bone_pt(h, ["hand.R"], "tail")
+    if l is None or r is None:
+        return None
+    d = (r - l).normalized()
+    p0, p1 = l - d * 0.12, r + d * extra
+    o = k.cyl(name, 0.014, (p1 - p0).length, (0, 0, 0), m, seg=10)
+    o.location = p0
+    o.rotation_euler = d.to_track_quat("Z", "Y").to_euler()
+    return o
+
+
+def serpent_neck(k, pts, radii, m, name="neck", seg=14):
+    """thick tapered serpent body through pts (list of Vectors) with radii per point: cones + joint spheres, joined"""
+    P = []
+    for i in range(len(pts) - 1):
+        a, b = Vector(pts[i]), Vector(pts[i + 1])
+        d = b - a
+        c = k.cyl(f"{name}_s{i}", radii[i], d.length, (0, 0, 0), m, seg=seg, r2=radii[i + 1])
+        c.location = a
+        c.rotation_euler = d.to_track_quat("Z", "Y").to_euler()
+        P.append(c)
+        P.append(k.sphere(f"{name}_j{i}", radii[i + 1], tuple(b), m, seg=seg))
+    return k.join(P, name)
+
+
+def naga_hood(k, base, top, r, m, belly_m, eye_m, face_to, name="hood", seed=0):
+    """one cobra head: neck from base to top (Vectors), a wide flat hood fanned behind the head, a pale belly plate
+    on the front, a blunt head leaning forward with two glowing slit eyes. Faces face_to. Returns (body, eyes)."""
+    base, top = Vector(base), Vector(top)
+    neck = serpent_neck(k, [base, base.lerp(top, 0.35) + Vector((0, 0.3 * r, 0)), base.lerp(top, 0.75), top],
+                        [r * 0.8, r * 0.7, r * 0.6, r * 0.55], m, name=name + "_neck")
+    fwd = (Vector(face_to) - top)
+    fwd.z = 0
+    fwd = fwd.normalized()
+    hood = k.sphere(name + "_hood", 1.0, (0, 0, 0), m, seg=24, scale=(r * 1.8, r * 0.3, r * 2.1))
+    belly = k.sphere(name + "_belly", 1.0, (0, 0, 0), belly_m, seg=16, scale=(r * 0.7, r * 0.2, r * 1.5))
+    head = k.sphere(name + "_head", 1.0, (0, 0, 0), m, seg=18, scale=(r * 0.95, r * 1.5, r * 0.6))
+    rot = fwd.to_track_quat("-Y", "Z")
+    hood.location = top + Vector((0, 0, r * 1.3)) - fwd * r * 0.3
+    hood.rotation_euler = rot.to_euler()
+    belly.location = top + Vector((0, 0, r * 0.9)) + fwd * r * 0.05
+    belly.rotation_euler = rot.to_euler()
+    hc = top + Vector((0, 0, r * 2.5)) + fwd * r * 0.9
+    head.location = hc
+    head.rotation_euler = rot.to_euler()
+    side = fwd.cross(Vector((0, 0, 1))).normalized()
+    eyes = []
+    for sx in (-1, 1):
+        e = k.sphere(f"{name}_eye{sx}", r * 0.16, tuple(hc + side * sx * r * 0.5 + fwd * r * 0.9 + Vector((0, 0, r * 0.4))),
+                     eye_m, seg=10, scale=(1.0, 0.6, 0.45))
+        eyes.append(e)
+    body = k.join([neck, hood, belly, head], name)
+    return body, k.join(eyes, name + "_eyes")
+
+
+def peacock_feather(k, base, h=0.32, lean=(0.15, 0.05), name="feather"):
+    """small emerald/blue peacock feather with an eye, standing up from base (crown)"""
+    base = Vector(base)
+    tip = base + Vector((lean[0] * h, lean[1] * h, h))
+    vane = k.ribbon(name + "_vane", [base, base.lerp(tip, 0.6), tip], [0.01, 0.07, 0.03],
+                    k.mat(name + "_vm", (0.05, 0.4, 0.2), 0.4, emit=(0.05, 0.4, 0.2), emit_strength=0.5), up=(0, 1, 0))
+    eye = k.sphere(name + "_eye", 0.03, tuple(base.lerp(tip, 0.82) + Vector((0, -0.01, 0))),
+                   k.mat(name + "_em", (0.02, 0.1, 0.6), 0.3, emit=(0.05, 0.2, 0.9), emit_strength=1.0), seg=8, scale=(1, 0.4, 1.3))
+    return k.join([vane, eye], name)
+
+
+def drawn_bow(k, h, tag_name="arjuna"):
+    """attach the Gandiva bow to a bow_full_draw hero, string drawn to his hand; returns (grip, string_point) Vectors"""
+    import bpy
+    import moves
+    from bows import Bow
+    f = bpy.context.scene.frame_current
+    bow = Bow.gandiva(); bow.attach(h); bow.draw_to(moves.bow_string_point(h), f)
+    k.tag(bow.obj, tag_name)
+    bpy.context.view_layer.update()
+    return Vector(bow.grip_world()), Vector(moves.bow_string_point(h))

@@ -958,3 +958,137 @@ def quadruped(k, loc, s, body_m, face=0.0, name="beast", head_m=None, eye_m=None
     o.location = loc
     o.rotation_euler = (0, 0, math.radians(face))
     return o
+
+
+# ---------------------------------------------------------------------------------------------- wave 13 helpers
+FONT_SERIF_BOLD = "/usr/share/fonts/truetype/freefont/FreeSerifBold.ttf"
+FONT_SANS_BOLD = "/usr/share/fonts/truetype/freefont/FreeSansBold.ttf"
+
+
+def text_mesh(k, body, loc, size, m, name, font=FONT_SERIF_BOLD, extrude=0.0, face=0.0):
+    """flat (or extruded) text mesh standing up, reading toward -Y (copy of REF-0244's helper, plus font/extrude)"""
+    import bpy
+    cu = bpy.data.curves.new(name, "FONT")
+    cu.body = body
+    cu.font = bpy.data.fonts.load(font, check_existing=True)
+    cu.size = size
+    cu.extrude = extrude
+    cu.align_x = "CENTER"
+    cu.align_y = "CENTER"
+    t = bpy.data.objects.new(name + "_crv", cu)
+    k.link(t)
+    t.location = loc
+    t.rotation_euler = (math.pi / 2, 0, math.radians(face))
+    bpy.context.view_layer.update()
+    me = bpy.data.meshes.new_from_object(t.evaluated_get(bpy.context.evaluated_depsgraph_get()))
+    o = bpy.data.objects.new(name, me)
+    k.link(o)
+    o.matrix_world = t.matrix_world.copy()
+    bpy.data.objects.remove(t)
+    o.data.materials.append(m)
+    return o
+
+
+def ramp_mat(name, stops, axis="Z", emit=1.0, rough=0.6, lo=0.0, hi=1.0, space="Generated"):
+    """colour ramp along an object's Generated (or Object) axis: stops = [(pos, (r,g,b)), ...].
+    emit > 0 -> pure emission of that strength (backdrops, weight-paint heatmaps); emit = 0 -> Principled base colour."""
+    import bpy
+    m = bpy.data.materials.new(name)
+    nt = m.node_tree
+    nt.nodes.clear()
+    out = nt.nodes.new("ShaderNodeOutputMaterial")
+    tc = nt.nodes.new("ShaderNodeTexCoord")
+    sep = nt.nodes.new("ShaderNodeSeparateXYZ")
+    nt.links.new(tc.outputs[space], sep.inputs[0])
+    mr = nt.nodes.new("ShaderNodeMapRange")
+    mr.inputs["From Min"].default_value = lo
+    mr.inputs["From Max"].default_value = hi
+    nt.links.new(sep.outputs[axis], mr.inputs["Value"])
+    cr = nt.nodes.new("ShaderNodeValToRGB")
+    el = cr.color_ramp.elements
+    el[0].position, el[0].color = stops[0][0], (*stops[0][1], 1)
+    el[1].position, el[1].color = stops[-1][0], (*stops[-1][1], 1)
+    for p, c in stops[1:-1]:
+        e = el.new(p)
+        e.color = (*c, 1)
+    nt.links.new(mr.outputs["Result"], cr.inputs["Fac"])
+    if emit > 0:
+        sh = nt.nodes.new("ShaderNodeEmission")
+        sh.inputs["Strength"].default_value = emit
+        nt.links.new(cr.outputs["Color"], sh.inputs["Color"])
+    else:
+        sh = nt.nodes.new("ShaderNodeBsdfPrincipled")
+        sh.inputs["Roughness"].default_value = rough
+        nt.links.new(cr.outputs["Color"], sh.inputs["Base Color"])
+    nt.links.new(sh.outputs[0], out.inputs["Surface"])
+    return m
+
+
+def bone_octa(k, p0, p1, m, name="bone"):
+    """Blender-style octahedral armature bone drawn as a mesh from p0 to p1"""
+    from mathutils import Vector as V
+    p0, p1 = V(p0), V(p1)
+    d = p1 - p0
+    L = d.length
+    q = d.to_track_quat("Z", "Y")
+    w = 0.1 * L
+    verts = [(0, 0, 0), (w, 0, w), (0, w, w), (-w, 0, w), (0, -w, w), (0, 0, L)]
+    faces = [(0, 1, 2), (0, 2, 3), (0, 3, 4), (0, 4, 1), (5, 2, 1), (5, 3, 2), (5, 4, 3), (5, 1, 4)]
+    import bpy
+    me = bpy.data.meshes.new(name)
+    me.from_pydata(verts, [], faces)
+    me.update()
+    o = bpy.data.objects.new(name, me)
+    k.link(o)
+    o.data.materials.append(m)
+    o.rotation_euler = q.to_euler()
+    o.location = p0
+    return o
+
+
+def hold_sword(k, h, side="R", length=1.1, m=None, dirn=None, name="sword"):
+    """copy of _agent2.hold_sword: a sword in the hero's hand, blade continuing the forearm line (or along dirn)"""
+    import bpy
+    bpy.context.view_layer.update()
+    pf = h.rig.matrix_world @ h.pb[f"forearm_fk.{side}"].matrix
+    ph = h.rig.matrix_world @ h.pb[f"hand_fk.{side}"].matrix
+    d = Vector(dirn).normalized() if dirn else (ph.translation - pf.translation).normalized()
+    grip = ph.translation + d * 0.08
+    s = k.sword((0, 0, 0), length, m, name=name)
+    s.location = grip
+    s.rotation_euler = d.to_track_quat("Z", "Y").to_euler()
+    return s, grip, grip + d * (length + 0.12)
+
+
+def bake_hero(h):
+    """copy of _agent2.bake_hero: freeze a posed hero into static world-space meshes (origin at the rig's feet)"""
+    import bpy
+    from mathutils import Matrix
+    bpy.context.view_layer.update()
+    dg = bpy.context.evaluated_depsgraph_get()
+    objs = [o for o in h.rig.children_recursive if o.type == "MESH"]
+    objs += [o for o in bpy.data.objects if o.type == "MESH" and any(md.type == "ARMATURE" and md.object == h.rig for md in o.modifiers)]
+    base = h.rig.matrix_world.translation.copy()
+    out = []
+    for o in set(objs):
+        if o.name.startswith("WGT") or o.hide_render:
+            continue
+        me = bpy.data.meshes.new_from_object(o.evaluated_get(dg), preserve_all_data_layers=True, depsgraph=dg)
+        me.transform(Matrix.Translation(-base) @ o.matrix_world)
+        out.append(me)
+    return out
+
+
+def place_baked(meshes, loc, face=0.0, name="baked", scale=1.0):
+    """copy of _agent2.place_baked: an empty at loc/face holding one object per baked mesh"""
+    import bpy
+    root = bpy.data.objects.new(name, None)
+    bpy.context.scene.collection.objects.link(root)
+    for i, me in enumerate(meshes):
+        o = bpy.data.objects.new(f"{name}_{i}", me)
+        bpy.context.scene.collection.objects.link(o)
+        o.parent = root
+    root.location = loc
+    root.rotation_euler = (0, 0, math.radians(face))
+    root.scale = (scale, scale, scale)
+    return root

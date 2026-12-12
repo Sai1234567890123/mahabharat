@@ -849,3 +849,41 @@ def rain_duel(k, portrait=False):
     k.post(mist=(8, 70, (0.17, 0.25, 0.23), 0.75), bloom=0.25, bloom_threshold=1.2, vignette=0.35,
            tint=(0.6, 0.85, 0.78, 0.25), saturation=0.75, contrast=14, grain=0.03)
     return h
+
+
+# ----------------------------------------------------------------------------------------------- wave 13 helpers
+def flame_shape(k, name, base, h, w, m, sway=0.25, freq=2.2, phase=0.0, seg=40, lean=0.0, y=0.0):
+    """flat cel flame tongue in the XZ plane (faces -Y), copy of _agent3.flame_shape: teardrop outline with a wavy
+    licking sway toward the tip. base = (x, z) of the bottom centre; returns the mesh object"""
+    import bmesh
+    bm = bmesh.new()
+    L, R = [], []
+    for i in range(seg + 1):
+        u = i / seg
+        wid = w * math.sin(math.pi * min(1.0, u * 1.15 + 0.02)) ** 0.6 * (1 - u) ** 0.35 * 0.5
+        cx = base[0] + (sway * math.sin(freq * math.pi * u + phase) + lean) * u ** 1.3 * h * 0.3
+        z = base[1] + u * h
+        L.append(bm.verts.new((cx - wid, y, z)))
+        R.append(bm.verts.new((cx + wid, y, z)))
+    for i in range(seg):
+        bm.faces.new((L[i], R[i], R[i + 1], L[i + 1]))
+    o = k.mesh_obj(name, bm, m)
+    o.visible_shadow = False
+    return o
+
+
+def fire(k, name, base, h, w, mats, seed=0, n=5):
+    """layered flat flame tongues (outer red, inner hot) around base (x, y, z), each layer a little nearer the camera
+    (-Y); mats = (outer, mid, core); returns one joined object"""
+    import random
+    rnd = random.Random(seed)
+    P = []
+    for li, (m, sh, sw) in enumerate(zip(mats, (1.0, 0.75, 0.45), (1.0, 0.7, 0.4))):
+        for i in range(n):
+            dx = (i - (n - 1) / 2) / max(1, n - 1) * w * 0.7 + rnd.uniform(-0.05, 0.05) * w
+            P.append(flame_shape(k, f"{name}_{li}_{i}", (base[0] + dx, base[2]), h * sh * rnd.uniform(0.6, 1.0),
+                                 w * sw * rnd.uniform(0.35, 0.55), m, sway=rnd.uniform(0.15, 0.4), phase=rnd.uniform(0, 6.28),
+                                 lean=rnd.uniform(-0.1, 0.1), y=base[1] - 0.02 * li - 0.002 * i))
+    o = k.join(P, name)
+    o.visible_shadow = False
+    return o

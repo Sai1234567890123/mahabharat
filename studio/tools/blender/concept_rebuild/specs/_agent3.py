@@ -479,3 +479,59 @@ def birds(k, center, spread, n, size, m, face_to, seed=0, name="birds"):
     o = k.join(P, name)
     o.visible_shadow = False
     return o
+
+
+# ------------------------------------------------------------------ wave 13 helpers (REF-0340..0345)
+def tint_hero(h, color, fac=0.6, blend="COLOR", skip=("FACE_",)):
+    """copy of _agent1.tint_hero: mix a hue into every Principled Base Color of a rigged hero (baked skin+costume)"""
+    done = set()
+    for o in h.rig.children_recursive:
+        if o.type != "MESH":
+            continue
+        for sl in o.material_slots:
+            m = sl.material
+            if m is None or m.name in done or any(m.name.startswith(s) for s in skip) or not m.use_nodes:
+                continue
+            done.add(m.name)
+            nt = m.node_tree
+            for n in list(nt.nodes):
+                if n.type != "BSDF_PRINCIPLED":
+                    continue
+                inp = n.inputs["Base Color"]
+                mx = nt.nodes.new("ShaderNodeMix")
+                mx.data_type = "RGBA"
+                mx.blend_type = blend
+                mx.inputs["Factor"].default_value = fac
+                mx.inputs["B"].default_value = (*color[:3], 1)
+                if inp.is_linked:
+                    nt.links.new(inp.links[0].from_socket, mx.inputs["A"])
+                else:
+                    mx.inputs["A"].default_value = inp.default_value
+                nt.links.new(mx.outputs["Result"], inp)
+    return sorted(done)
+
+
+def crag(k, loc, scale, m, seed=0, strength=0.25, size=0.6, name="crag"):
+    """cliff/peak: dense sphere with its scale baked in, then displaced (wave-9 tip)"""
+    import bpy
+    o = k.sphere(name, 1.0, (0, 0, 0), m, seg=48, scale=scale)
+    bpy.context.view_layer.objects.active = o
+    o.select_set(True)
+    bpy.ops.object.transform_apply(location=False, rotation=False, scale=True)
+    o.select_set(False)
+    o.location = loc
+    k.displace(o, strength * max(scale), size * max(scale), seed)
+    return o
+
+
+def waterfall(k, top, bottom_z, w, m, n=7, seed=0, name="falls"):
+    """thin falling-water sheet: a few tapered vertical ribbons (faces -Y) from top down to bottom_z"""
+    rnd = random.Random(seed)
+    P = []
+    for i in range(n):
+        x = top[0] + (i / max(1, n - 1) - 0.5) * w
+        P.append(k.ribbon(f"{name}{i}", [(x, top[1], top[2]), (x + rnd.uniform(-0.3, 0.3) * w, top[1] - 0.5, bottom_z)],
+                          [w / n * 1.3, w / n * 2.0], m, up=(0, 1, 0)))
+    o = k.join(P, name)
+    o.visible_shadow = False
+    return o

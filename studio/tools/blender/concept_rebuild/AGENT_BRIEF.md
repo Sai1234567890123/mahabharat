@@ -166,3 +166,13 @@ Per target: id, auto pass x/y, vs_target_cell (and old_vs_reel), one line on wha
 - Glossy displaced ocean planes show big faceted reflections: use bump on a rougher material.
 - The "render Xs" time in build output can be tiny for simple scenes or queued jobs: check the PNG's mtime.
 - `_agent2.bake_hero` + `place_baked` repeat one posed rig as static meshes (turnarounds, crowds) within the one-rig rule.
+
+## Traps found in wave 14 (12 Dec)
+- `k.hero(pose_name="bow_full_draw")` has no bow: attach one with `_agent1.drawn_bow`. The archer shoots along the
+  hero's +X (face=0 fires to screen right for a camera at -Y; face~90 fires down +Y).
+- `tint_hero(blend="COLOR")` with grey does not desaturate: use `blend="SATURATION"`.
+- `k.light_rays` aimed down at a subject in 9:16 merges into a pale arrow: use flat glow ribbons behind the figure.
+- `krk_horse_team` reaches ~4 m behind its origin; in 9:16 a team and a deck hero rarely fit together.
+- Box-built arena tiers seen from near ground read as one wall. Eyes/ribs placed on a body surface sit inside it in the ID pass.
+- `k.mesh_obj` takes a bmesh. Upright text: height is `scale.y`. Orthographic cameras work (`cam.data.type = "ORTHO"`).
+- With 5 agents the box still OOM-kills builds: queue one rigged-hero build per agent at a time.

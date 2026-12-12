@@ -1,6 +1,6 @@
 # Concept rebuild progress sheet
 
-Built (spec + preview render): **394 / 722** targets. Gate passed: **368**.
+Built (spec + preview render): **424 / 722** targets. Gate passed: **397**.
 
 Gate = every auto checklist item passes AND the frame-sanity check is ok (not black, white or flat, no white
 void floor, named subjects cover at least 2 % of the frame, real edges) AND, when originals are mounted,
@@ -18,7 +18,8 @@ closeness to the target cell >= 45.
 | Wave 11 (g42 agent) | 30 | 30 | 176/176 (100%) | 30 | 100% | n/a (originals not mounted) |
 | Wave 12 (g42 agent) | 30 | 30 | 171/171 (100%) | 30 | 100% | n/a (originals not mounted) |
 | Wave 13 (g42 agent) | 9 | 9 | 52/52 (100%) | 9 | 100% | n/a (originals not mounted) |
-| All | 394 | 394 | 2288/2322 (98%) | 368 | 93% | n/a (originals not mounted) |
+| Wave 14 (g42 agent) | 30 | 30 | 184/185 (99%) | 29 | 96% | n/a (originals not mounted) |
+| All | 424 | 424 | 2472/2507 (98%) | 397 | 93% | n/a (originals not mounted) |
 
 Closeness (vs_target_cell, 0-100) needs the original reel contact sheets and concept frames, which live on
 sai's PC and were not mounted in this container. Wave 1's median closeness was 43/100 (scored in the earlier
@@ -390,6 +391,36 @@ container). Wave 2+ is scored on the checklist and the frame-sanity gate only; r
 | REF-0325 | reel | 12 | 4 | 6/6 | ok | pass | Blueprint for Maya Sabha / Indraprastha architectural reveals and glow |
 | REF-0326 | reel | 12 | 4 | 5/5 | ok | pass | Exact visual template for Ashwatthama, Yudhishthira, or Krishna walkin |
 | REF-0327 | reel | 12 | 4 | 6/6 | ok | pass | Reference standard for Arjun's storm-chariot arrival, Ghatotkacha or B |
+| REF-0328 | reel | 14 | 4 | 6/6 | ok | pass | Prime hero look-dev for Krishna (skin tone, saffron silk, peacock crow |
+| REF-0329 | reel | 14 | 4 | 6/6 | ok | pass | Literal Adi Parva scene (Drona & crocodile test)—directly usable as st |
+| REF-0330 | reel | 14 | 4 | 7/7 | ok | pass | Useful style reference for stylized prologue/recap sequences blending  |
+| REF-0331 | reel | 14 | 4 | 7/7 | ok | pass | Direct inspiration for Krishna's Vishvarupa or Gita cosmic-eye transit |
+| REF-0332 | reel | 14 | 4 | 7/7 | ok | pass | Strong shot-list and staging template for Kurukshetra hero entrances a |
+| REF-0333 | reel | 14 | 4 | 7/7 | ok | pass | Directly usable composition template for Episode 11/Bhagavad Gita Vish |
+| REF-0334 | reel | 14 | 4 | 7/7 | ok | pass | Great camera-reveal choreography (shallow-DOF foreground -> character  |
+| REF-0335 | reel | 14 | 4 | 7/7 | ok | pass | High-value VFX and camera-blocking reference for divine astra activati |
+| REF-0336 | reel | 14 | 4 | 7/7 | ok | pass | Direct blueprint for Episode: Krishna Shanti Doot (Udyoga Parva) in Ha |
+| REF-0337 | reel | 14 | 4 | 7/7 | ok | pass | Directly applicable Blender + AI-mesh hybrid workflow for prototyping  |
+| REF-0338 | reel | 14 | 4 | 7/7 | ok | pass | Highly useful rapid-prototyping or stylized-episode technique for pala |
+| REF-0339 | reel | 14 | 4 | 6/6 | ok | pass | Top-tier art-direction and lookdev bible for our Mahabharata series: a |
+| REF-0340 | reel | 14 | 4 | 6/6 | ok | pass | Direct staging and lighting blueprint for Kurukshetra battle formation |
+| REF-0341 | reel | 14 | 4 | 6/6 | ok | pass | Blueprint for stylized 2D shadow-puppet flashback cutscenes (explainin |
+| REF-0342 | reel | 14 | 4 | 6/6 | ok | pass | Workflow for adding distant Himalayan hermitages, Indraprastha cliff f |
+| REF-0343 | reel | 14 | 4 | 6/6 | ok | pass | Direct combat choreography & camera reference for Bhima vs. Jarasandha |
+| REF-0344 | reel | 14 | 4 | 6/6 | ok | pass | Ideal combat timing and smear-arc reference for Bhima/Duryodhana heavy |
+| REF-0345 | reel | 14 | 4 | 6/6 | ok | pass | Premier lookdev and mood reference for Krishna character shading, Vrin |
+| REF-0346 | reel | 14 | 4 | 5/5 | ok | pass | Directly solves stylized hair clump bounce for Krishna's curls, Sage V |
+| REF-0347 | reel | 14 | 4 | 6/6 | ok | pass | Powerful stylized visual mode for divine visions (Arjuna receiving Pas |
+| REF-0348 | reel | 14 | 4 | 5/5 | ok | pass | High-value aesthetic reference for opulent Hastinapura/Indraprastha pa |
+| REF-0349 | reel | 14 | 4 | 6/6 | ok | pass | Complete world-building visual bible for establishing Hastinapura, Ind |
+| REF-0350 | reel | 14 | 4 | 6/6 | ok | pass | Template for Parva hero/Astra introduction cards (Pandavas, Kauravas,  |
+| REF-0351 | reel | 14 | 4 | 6/6 | ok | pass | Directly applicable to Kurukshetra duels and Astra clashes to save ren |
+| REF-0352 | reel | 14 | 4 | 6/6 | ok | pass | Blueprint for Kurukshetra Vyuha wide shots and army standoffs—ensuring |
+| REF-0353 | reel | 14 | 4 | 5/5 | ok | pass | Validates scripted gray-box Blender blocking for massive Kurukshetra a |
+| REF-0354 | reel | 14 | 4 | 5/5 | ok | pass | Useful narrative pacing and graphic diagramming reference for philosop |
+| REF-0355 | reel | 14 | 4 | 6/6 | ok | pass | Direct 3D benchmark for Mahabharata warriors, cloth-simmed dhotis/cloa |
+| REF-0356 | reel | 14 | 4 | 6/6 | ok | pass | Reference for Hastinapura/Indraprastha carved plinths, Sabha architect |
+| REF-0357 | reel | 14 | 4 | 5/6 | ok | fail | Mood and scale blueprint for Parva chapter title cards and divine invo |
 | REF-0364 | reel | 2+ | 5 | 6/6 | ok | pass | Useful pose and silhouette reference for Karna's final chariot-wheel d |
 | REF-0365 | reel | 2+ | 5 | 6/6 | ok | pass | Direct costume and VFX reference for Karna's golden Kavach-Kundal ches |
 | REF-0366 | reel | 2+ | 5 | 5/6 | ok | fail | Gold-standard Kurukshetra visual target for chariot cavalry charges, f |

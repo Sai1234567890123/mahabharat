@@ -9,7 +9,7 @@ import sys
 sys.path.insert(0, os.path.dirname(__file__))
 
 TITLE = "Chakravyuha Previs: Abhimanyu 3v1"
-TARGET_CELL = None
+TARGET_CELL = (9, 1)  # best-scoring cell of the preview (set by the lead; the agent left it open)
 CHECKLIST = [
     dict(item="Flat-white lead fighter mid-parry, readable full body", src="start_beats / palette", tags=["lead"], min=0.04),
     dict(item="Three attackers colour-coded peach and light grey", src="start_beats / palette", tags=["attackers"], min=0.06),

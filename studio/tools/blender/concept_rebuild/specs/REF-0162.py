@@ -9,7 +9,7 @@ import sys
 sys.path.insert(0, os.path.dirname(__file__))
 
 TITLE = "Indraprastha Ascent: Pandavas on the Colossal Stairs"
-TARGET_CELL = None
+TARGET_CELL = (4, 4)  # best-scoring cell of the preview (set by the lead; the agent left it open)
 CHECKLIST = [
     dict(item="Three figures ascending the stairs", src="start_beats", tags=["heroes"], min=0.02, where="center"),
     dict(item="Colossal stepped temple-palace stairs", src="start_beats", tags=["stairs"], min=0.12, where="lower_third"),

@@ -9,7 +9,7 @@ import sys
 sys.path.insert(0, os.path.dirname(__file__))
 
 TITLE = "Seven Sal Trees: Arjuna Sights the Corridor"
-TARGET_CELL = None
+TARGET_CELL = (0, 5)  # best-scoring cell of the preview (set by the lead; the agent left it open)
 CHECKLIST = [
     dict(item="Archer at full draw, bow and arrow readable", src="middle_beats", tags=["archer"], min=0.06),
     dict(item="Bow with nocked arrow", src="middle_beats", tags=["bow"], min=0.002),

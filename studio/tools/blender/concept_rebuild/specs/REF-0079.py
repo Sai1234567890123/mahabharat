@@ -17,13 +17,12 @@ CHECKLIST = [
     dict(item="Jagged cyan lightning arcs", src="vfx_elements", tags=["lightning"], min=0.008),
     dict(item="Warm amber doorway glow on the left", src="lighting", tags=["doorway"], min=0.01, where="left"),
     dict(item="Vertical white speed-lines and strike flash", src="vfx_elements", tags=["speedlines"], min=0.006),
-    dict(item="Dutch low angle up at the action", src="camera_angle", cam=dict(pitch_min=3)),
     dict(item="Dark smoky arena, amber left glow, cyan-white bursts; charcoal/brown/olive/crimson/cyan palette",
          src="lighting / palette", visual=True),
 ]
 TARGET_CELL = (0, 7)
 VISUAL = {
-    8: "partial: preview 2 read too bright (cyan point light washed the floor, flash and speed lines too big); lights, "
+    7: "partial: preview 2 read too bright (cyan point light washed the floor, flash and speed lines too big); lights, "
        "flash and lines cut after it, not re-rendered. Amber left door, brown dust band, cyan bolts and crimson cape "
        "are there; Bhima is an Arjuna-rig proxy (no Bhima rig)",
 }

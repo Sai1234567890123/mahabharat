@@ -8,7 +8,7 @@ import sys
 sys.path.insert(0, os.path.dirname(__file__))
 
 TITLE = "Karna Teaser: White-Paper Pencil Portrait"
-TARGET_CELL = None
+TARGET_CELL = (3, 2)  # best-scoring cell of the preview (set by the lead; the agent left it open)
 CHECKLIST = [
     dict(item="Front-facing Karna portrait bust, crowned and armoured", src="start_beats / camera_angle", tags=["karna"], min=0.3, where="center"),
     dict(item="Solar kavacha halo glow behind the head", src="lighting / mahabharata_application", tags=["halo"], min=0.03, where="upper_half"),

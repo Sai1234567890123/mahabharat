@@ -1,0 +1,171 @@
+id,name,size_m,axis,tris,sets
+A001,Gandiva bow,1.9,long,20000,kuru
+A002,Vijaya bow,1.8,long,20000,kuru
+A003,Quiver with arrows,0.9,long,20000,kuru
+A004,Divine arrow,1.0,long,8000,kuru
+A005,Khanda sword,1.0,long,8000,skip
+A006,Talwar sword,0.95,long,8000,kuru
+A007,Ornate gada,1.2,long,15000,kuru
+A008,Sudarshana chakra,0.4,long,10000,skip
+A009,Vasavi Shakti spear,2.4,long,10000,kuru
+A010,Trident,2.0,long,10000,kuru
+A011,Panchajanya conch,0.3,long,10000,hast
+A012,Round shield,0.7,long,10000,kuru
+A013,Brass diya lamp,0.15,long,6000,hast
+A014,Mashal torch,1.1,height,8000,both
+A015,Brass kalash,0.4,height,8000,hast
+A016,War drum,1.2,height,15000,kuru
+A017,Dice board,0.9,long,10000,hast
+A018,Royal throne,1.8,height,40000,hast
+A019,Royal crown,0.3,height,15000,skip
+A020,Armour cuirass,0.7,height,15000,kuru
+A021,Hero war chariot,4.5,long,60000,kuru
+A022,Spoked chariot wheel,1.6,long,15000,kuru
+A023,Broken chariot,4.0,long,50000,kuru
+A024,Kapi-dhvaja banner,6.0,height,15000,kuru
+A025,Sun banner,5.0,height,15000,kuru
+A026,War tent,5.0,long,30000,kuru
+A027,Palanquin,3.0,long,30000,hast
+A031,War horse,1.65,height,40000,kuru
+A032,War elephant,3.2,height,50000,kuru
+A033,Garuda,2.5,height,40000,skip
+A034,Naga serpent,3.0,long,30000,skip
+A035,Rakshasa warrior,2.4,height,40000,skip
+A036,Peacock,1.0,long,20000,hast
+A037,Sacred cow,1.4,height,30000,hast
+A038,Deer,1.2,height,25000,hast
+A041,Lotus pillar,4.0,height,25000,hast
+A042,Sabha pillar,5.0,height,25000,hast
+A043,Torana gate,8.0,height,60000,hast
+A044,City gate,14.0,height,80000,hast
+A045,Gate guardian statue,3.5,height,40000,hast
+A046,Shikhara tower,20.0,height,80000,hast
+A047,Gopuram,22.0,height,80000,hast
+A048,Mandapa,8.0,height,60000,hast
+A049,Stepwell,12.0,long,60000,hast
+A050,Palace balcony,5.0,long,40000,hast
+A051,Battlement wall,10.0,long,40000,hast
+A052,Fort tower,14.0,height,60000,hast
+A053,Surya chakra window,2.0,long,15000,hast
+A054,Throne dais,5.0,long,30000,hast
+A055,Stone stairs,5.0,long,20000,hast
+A056,Ghat steps,10.0,long,40000,hast
+A057,Village hut,4.0,height,30000,kuru
+A058,Hermitage hut,3.5,height,30000,kuru
+A059,Fire altar,1.5,long,20000,both
+A060,Stone bridge,15.0,long,50000,hast
+A062,Broken pillar,3.0,height,20000,kuru
+A063,Colossal deity statue,12.0,height,80000,hast
+A064,Lion statue,2.0,height,30000,hast
+A065,Elephant statue,3.0,height,30000,hast
+A071,Ancient banyan tree,18.0,height,80000,both
+A072,Shami tree,7.0,height,50000,kuru
+A073,Peepal tree,14.0,height,70000,hast
+A074,Fallen mossy trunk,6.0,long,25000,kuru
+A075,Fern clump,0.9,height,15000,hast
+A076,Lotus pond plants,1.5,long,15000,hast
+A077,Rock ridge,12.0,long,40000,kuru
+A078,Boulder set,3.0,long,25000,kuru
+A079,Bamboo clump,7.0,height,40000,hast
+A080,Kusha grass tuft,0.6,height,8000,kuru
+A081,Arrow cluster,1.0,long,15000,kuru
+A082,Fallen shields and spears,2.5,long,25000,kuru
+A083,Battlefield debris,3.0,long,30000,kuru
+A084,Kaurava soldier,1.75,height,40000,kuru
+A085,Pandava archer,1.75,height,40000,kuru
+A086,Cavalry rider,2.4,height,50000,kuru
+A101,Bhima's iron gada,1.3,long,15000,kuru
+A102,Pinaka-style great bow,2.0,long,15000,kuru
+A103,Short hunting bow,1.2,long,8000,kuru
+A104,Bundle of plain arrows,0.9,long,10000,kuru
+A105,War spear,2.4,long,8000,kuru
+A106,Tomara javelin,1.5,long,8000,kuru
+A107,Battle axe parashu,1.2,long,10000,kuru
+A108,Katar push dagger,0.45,long,6000,skip
+A109,Chakram throwing ring,0.25,long,6000,skip
+A110,Pandava helmet,0.35,height,12000,kuru
+A111,Kaurava helmet,0.35,height,12000,kuru
+A112,Arm bracers pair,0.35,long,8000,skip
+A113,Kavacha golden armour,0.75,height,20000,kuru
+A114,Leather lamellar armour,0.75,height,20000,kuru
+A115,Tall body shield,1.5,height,12000,kuru
+A116,Weapon rack,2.0,long,30000,kuru
+A117,Archery target,1.6,height,15000,kuru
+A118,Wooden fish target,0.8,long,10000,hast
+A119,Krishna's chariot,4.5,long,60000,kuru
+A120,Simple battle chariot,3.5,long,40000,kuru
+A121,Ox cart,4.0,long,35000,kuru
+A122,Supply wagon,4.5,long,40000,kuru
+A123,River boat,7.0,long,30000,skip
+A124,Royal barge,14.0,long,50000,skip
+A125,Chariot yoke and harness,2.5,long,15000,kuru
+A126,Elephant howdah,2.5,long,30000,kuru
+A127,Chariot horse white,1.65,height,40000,kuru
+A128,Royal elephant,3.2,height,50000,hast
+A129,Hanuman flag monkey,1.2,height,20000,skip
+A130,Bull Nandi,1.6,long,30000,hast
+A131,Cobra,1.5,long,15000,skip
+A132,Tiger,2.6,long,30000,skip
+A133,Crow,0.45,long,8000,kuru
+A134,Parrot,0.35,long,8000,hast
+A135,Swan,0.9,long,12000,hast
+A136,Vulture,0.9,height,15000,kuru
+A137,Goat,0.8,height,20000,kuru
+A138,Wild boar,1.4,long,20000,skip
+A139,Carved low bed,2.1,long,25000,hast
+A140,Bolster cushions set,1.5,long,12000,hast
+A141,Low seating platform,2.0,long,20000,hast
+A142,Hanging oil lamp,0.8,height,10000,hast
+A143,Standing lamp deepastambha,2.2,height,20000,hast
+A144,Incense burner,0.5,height,10000,hast
+A145,Royal fly whisk chamara,1.0,long,8000,skip
+A146,Royal parasol chhatra,2.5,height,15000,hast
+A147,Brass water pot lota,0.25,height,6000,hast
+A148,Clay pot set,0.8,long,12000,both
+A149,Jewellery box,0.35,long,8000,hast
+A150,Mirror on stand,1.7,height,12000,hast
+A151,Palm-leaf manuscript,0.5,long,6000,skip
+A152,Writing desk,0.8,long,12000,hast
+A153,Royal food platter,0.6,long,10000,hast
+A154,Wine and water jugs,0.5,height,8000,hast
+A155,Veena,1.2,long,15000,hast
+A156,Bansuri flute,0.6,long,4000,skip
+A157,Mridanga drum,0.7,long,10000,hast
+A158,Bronze bell,0.6,height,10000,hast
+A159,Conch with stand,0.5,height,10000,hast
+A160,Puja plate,0.4,long,8000,hast
+A161,Yajna ladle and vessels,0.8,long,10000,both
+A162,Flower garland,1.2,long,8000,skip
+A163,Kamandalu,0.35,height,6000,kuru
+A165,Prayer beads,0.4,long,4000,skip
+A166,Carved wall panel,3.0,long,20000,hast
+A167,Jali screen,2.5,height,25000,hast
+A168,Palace door,4.0,height,25000,hast
+A169,Chhatri pavilion,6.0,height,40000,hast
+A170,Temple bell arch,3.5,height,20000,hast
+A171,Palace fountain,3.0,long,30000,hast
+A172,Courtyard tulsi planter,1.2,height,12000,hast
+A173,Wooden palisade section,4.0,long,15000,kuru
+A174,Watchtower,10.0,height,30000,kuru
+A175,Well with pulley,3.0,height,20000,hast
+A176,Market stall,4.0,long,25000,hast
+A178,Rock-cut cave entrance,8.0,long,40000,skip
+A179,Dwaraka sea gate,16.0,height,60000,skip
+A180,Lighthouse beacon tower,20.0,height,50000,skip
+A181,Coconut palm,14.0,height,40000,skip
+A182,Mango tree,10.0,height,60000,hast
+A183,Ashoka tree,9.0,height,50000,hast
+A184,Deodar cedar,20.0,height,50000,skip
+A185,Dead battlefield tree,8.0,height,30000,kuru
+A186,Lotus flowers cluster,1.0,long,10000,hast
+A187,Reed bed,1.8,height,15000,kuru
+A188,Flowering creeper,3.0,height,15000,hast
+A189,Himalayan rock outcrop,10.0,long,40000,skip
+A190,River stones,2.0,long,15000,hast
+A192,Fallen banner,4.0,long,15000,kuru
+A193,Abandoned helmet and armour pile,1.5,long,20000,kuru
+A196,Command table,2.5,long,25000,kuru
+A197,Arrow-stuck shield,1.0,long,15000,kuru
+A198,Bed of arrows,2.2,long,25000,kuru
+A199,Signal drum tower,8.0,height,30000,kuru
+A200,Water skins and sacks,1.2,long,15000,kuru

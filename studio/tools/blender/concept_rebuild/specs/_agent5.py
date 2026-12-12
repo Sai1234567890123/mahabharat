@@ -1009,3 +1009,106 @@ def arc_sheet(k, name, center, r, a0, a1, h0, h1, m, n=24, z0=0.0, rise=0.0):
     o = k.mesh_obj(name, bm, m)
     o.visible_shadow = False
     return o
+
+
+# ------------------------------------------------------------------------------------------------- wave 16 helpers
+
+def terrain(k, name, size, loc, m, res=120, hills=((0, 0, 0, 1),), noise=0.0, noise_scale=0.05, seed=0, floor=None):
+    """dense grid terrain: z = sum of gaussian hills (x, y, height, radius) in LOCAL grid coords (before loc is added) + value noise; size = (sx, sy)
+    floor = optional callable(x, y, z) -> z to carve valleys/terraces"""
+    import bmesh
+    import random as _r
+    rnd = _r.Random(seed)
+    ph = [(rnd.uniform(0, 6.28), rnd.uniform(0, 6.28), rnd.uniform(0.6, 1.4)) for _ in range(6)]
+    sx, sy = size
+    bm = bmesh.new()
+    V = []
+    for j in range(res + 1):
+        row = []
+        for i in range(res + 1):
+            x = (i / res - 0.5) * sx
+            y = (j / res - 0.5) * sy
+            z = 0.0
+            for hx, hy, hh, hr in hills:
+                z += hh * math.exp(-((x - hx) ** 2 + (y - hy) ** 2) / (hr * hr))
+            if noise:
+                for n, (a, b, f) in enumerate(ph):
+                    fr = noise_scale * f * (1.9 ** n)
+                    z += noise / (1.8 ** n) * math.sin(x * fr + a) * math.cos(y * fr * 1.13 + b)
+            if floor:
+                z = floor(x, y, z)
+            row.append(bm.verts.new((x + loc[0], y + loc[1], z + loc[2])))
+        V.append(row)
+    for j in range(res):
+        for i in range(res):
+            bm.faces.new((V[j][i], V[j][i + 1], V[j + 1][i + 1], V[j + 1][i]))
+    return k.mesh_obj(name, bm, m, smooth=True)
+
+
+def gobo_mat(name, scale=0.02, cut=0.5):
+    """cloud-shadow gobo: opaque black where noise > cut, fully transparent elsewhere (hide it from the camera)"""
+    m = bpy.data.materials.new(name)
+    nt = m.node_tree
+    nt.nodes.clear()
+    out = nt.nodes.new("ShaderNodeOutputMaterial")
+    tc = nt.nodes.new("ShaderNodeTexCoord")
+    nz = nt.nodes.new("ShaderNodeTexNoise"); nz.inputs["Scale"].default_value = scale; nz.inputs["Detail"].default_value = 4
+    nt.links.new(tc.outputs["Object"], nz.inputs["Vector"])
+    ramp = nt.nodes.new("ShaderNodeValToRGB")
+    ramp.color_ramp.elements[0].position = cut - 0.03; ramp.color_ramp.elements[1].position = cut + 0.03
+    nt.links.new(nz.outputs["Fac"], ramp.inputs["Fac"])
+    tr = nt.nodes.new("ShaderNodeBsdfTransparent")
+    df = nt.nodes.new("ShaderNodeBsdfDiffuse"); df.inputs["Color"].default_value = (0, 0, 0, 1)
+    mx = nt.nodes.new("ShaderNodeMixShader")
+    nt.links.new(ramp.outputs["Color"], mx.inputs[0]); nt.links.new(tr.outputs[0], mx.inputs[1]); nt.links.new(df.outputs[0], mx.inputs[2])
+    nt.links.new(mx.outputs[0], out.inputs["Surface"])
+    return m
+
+
+def mist_card_mat(name, color=(0.8, 0.85, 0.9), alpha=0.35, strength=0.6, scale=0.08, axis_fade="Z"):
+    """soft see-through mist sheet: emission * noise alpha, fading out toward the plane edges (object coords +-1)"""
+    m = bpy.data.materials.new(name)
+    nt = m.node_tree
+    nt.nodes.clear()
+    out = nt.nodes.new("ShaderNodeOutputMaterial")
+    tc = nt.nodes.new("ShaderNodeTexCoord")
+    nz = nt.nodes.new("ShaderNodeTexNoise"); nz.inputs["Scale"].default_value = scale * 40; nz.inputs["Detail"].default_value = 3
+    nt.links.new(tc.outputs["Generated"], nz.inputs["Vector"])
+    sep = nt.nodes.new("ShaderNodeSeparateXYZ"); nt.links.new(tc.outputs["Generated"], sep.inputs[0])
+    # edge fade: 4*u*(1-u) * 4*v*(1-v)
+    def bell(sock):
+        a = nt.nodes.new("ShaderNodeMath"); a.operation = "SUBTRACT"; a.inputs[0].default_value = 1.0
+        nt.links.new(sock, a.inputs[1])
+        b = nt.nodes.new("ShaderNodeMath"); b.operation = "MULTIPLY"
+        nt.links.new(sock, b.inputs[0]); nt.links.new(a.outputs[0], b.inputs[1])
+        return b
+    bx, by = bell(sep.outputs["X"]), bell(sep.outputs["Y"])
+    f = nt.nodes.new("ShaderNodeMath"); f.operation = "MULTIPLY"; nt.links.new(bx.outputs[0], f.inputs[0]); nt.links.new(by.outputs[0], f.inputs[1])
+    f2 = nt.nodes.new("ShaderNodeMath"); f2.operation = "MULTIPLY"; f2.inputs[1].default_value = 16 * alpha
+    nt.links.new(f.outputs[0], f2.inputs[0])
+    f3 = nt.nodes.new("ShaderNodeMath"); f3.operation = "MULTIPLY"; nt.links.new(f2.outputs[0], f3.inputs[0]); nt.links.new(nz.outputs["Fac"], f3.inputs[1])
+    f4 = nt.nodes.new("ShaderNodeMath"); f4.operation = "MINIMUM"; f4.inputs[1].default_value = 1.0; nt.links.new(f3.outputs[0], f4.inputs[0])
+    e = nt.nodes.new("ShaderNodeEmission"); e.inputs["Color"].default_value = (*color, 1); e.inputs["Strength"].default_value = strength
+    tr = nt.nodes.new("ShaderNodeBsdfTransparent")
+    mx = nt.nodes.new("ShaderNodeMixShader")
+    nt.links.new(f4.outputs[0], mx.inputs[0]); nt.links.new(tr.outputs[0], mx.inputs[1]); nt.links.new(e.outputs[0], mx.inputs[2])
+    nt.links.new(mx.outputs[0], out.inputs["Surface"])
+    pass
+    return m
+
+
+def hut(k, name, loc, w, d, h, wall_m, roof_m, face=0.0):
+    """small hermitage hut: box walls + pitched (prism) thatch/tile roof; returns one joined object"""
+    import bmesh
+    P = [k.box(name + "_w", (w, d, h), (0, 0, h / 2), wall_m)]
+    bm = bmesh.new()
+    o = 0.15 * w
+    v = [bm.verts.new(p) for p in ((-w / 2 - o, -d / 2 - o, h), (w / 2 + o, -d / 2 - o, h), (w / 2 + o, d / 2 + o, h), (-w / 2 - o, d / 2 + o, h),
+                                     (-w / 2 - o, 0, h + 0.55 * w), (w / 2 + o, 0, h + 0.55 * w))]
+    for f in ((0, 1, 5, 4), (3, 4, 5, 2), (0, 4, 3), (1, 2, 5)):
+        bm.faces.new([v[i] for i in f])
+    P.append(k.mesh_obj(name + "_r", bm, roof_m))
+    g = k.join(P, name)
+    g.location = loc
+    g.rotation_euler = (0, 0, math.radians(face))
+    return g

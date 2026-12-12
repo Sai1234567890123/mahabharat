@@ -1080,3 +1080,91 @@ def canopy_blobs(k, center, extent, n, r=(1.5, 3.5), m=None, seed=0, avoid=(), n
                                    matrix=Matrix.Translation((x, y, z + rr * 0.4)) @ Matrix.Diagonal((1, 1, 0.7, 1)))
         placed += 1
     return k.mesh_obj(name, bm, m)
+
+
+def _tube(k, pts, radii, m, upv, name, seg=28):
+    """one smooth closed tube through pts with radii (rings + rounded caps)"""
+    import bmesh
+    bm = bmesh.new()
+    rings = []
+    n = len(pts)
+    for i in range(n):
+        t = (pts[min(i + 1, n - 1)] - pts[max(i - 1, 0)]).normalized()
+        side = t.cross(upv).normalized()
+        u = side.cross(t).normalized()
+        rings.append([bm.verts.new(pts[i] + (u * math.cos(2 * math.pi * j / seg) + side * math.sin(2 * math.pi * j / seg)) * radii[i])
+                      for j in range(seg)])
+    for i in range(n - 1):
+        for j in range(seg):
+            a, b = rings[i][j], rings[i][(j + 1) % seg]
+            c, d = rings[i + 1][(j + 1) % seg], rings[i + 1][j]
+            bm.faces.new((a, b, c, d))
+    for idx, sgn in ((0, -1), (n - 1, 1)):
+        t = (pts[min(idx + 1, n - 1)] - pts[max(idx - 1, 0)]).normalized() * sgn
+        tip = bm.verts.new(pts[idx] + t * radii[idx] * 0.8)
+        r = rings[idx]
+        for j in range(seg):
+            f = (r[j], r[(j + 1) % seg], tip) if sgn > 0 else (r[(j + 1) % seg], r[j], tip)
+            bm.faces.new(f)
+    bmesh.ops.recalc_face_normals(bm, faces=bm.faces)
+    o = k.mesh_obj(name, bm, m, smooth=True)
+    sub = o.modifiers.new("sub", "SUBSURF")
+    sub.levels = sub.render_levels = 1
+    return o
+
+
+def sky_whale(k, pts, r_max, m, spot_m=None, name="whale", seed=0, spots=60, up=(0, 0, 1), fluke=True):
+    """colossal spotted whale along pts (head first, tail last): tapered body, pectoral fins, tail flukes and pale
+    spots; returns the joined object. pts are Vectors/tuples, r_max the girth radius."""
+    rnd = random.Random(seed)
+    pts = [Vector(p) for p in pts]
+    n = len(pts)
+    prof = []
+    for i in range(n):
+        t = i / (n - 1)
+        prof.append(r_max * (0.6 + 0.4 * t / 0.25) if t < 0.25 else r_max * max(0.08, 1.0 - ((t - 0.25) / 0.75) ** 1.2 * 0.92))
+    upv = Vector(up)
+    P = [_tube(k, pts, prof, m, upv, name + "_body")]
+
+    def frame(i):
+        t = (pts[min(i + 1, n - 1)] - pts[max(i - 1, 0)]).normalized()
+        side = t.cross(upv).normalized()
+        u = side.cross(t).normalized()
+        return t, side, u
+    i = max(1, int(n * 0.08))
+    t, side, u = frame(i)
+    eye_m = k.mat(name + "_eye", (0.02, 0.02, 0.03), 0.2)
+    for sx in (-1, 1):
+        P.append(k.sphere(f"{name}_eye{sx}", prof[i] * 0.09, tuple(pts[i] + side * sx * prof[i] * 0.93 - u * prof[i] * 0.2), eye_m, seg=10))
+    # pectoral fins
+    i = int(n * 0.3)
+    t, side, u = frame(i)
+    for sx in (-1, 1):
+        c = pts[i] + side * sx * prof[i] * 1.2 - u * prof[i] * 0.4 - t * prof[i] * 0.3
+        f = k.sphere(f"{name}_fin{sx}", prof[i] * 0.9, tuple(c), m, seg=16, scale=(1.0, 0.35, 0.12))
+        f.rotation_euler = (side * sx - t * 0.6 - u * 0.3).to_track_quat("X", "Z").to_euler()
+        P.append(f)
+    if fluke:
+        t, side, u = frame(n - 1)
+        for sx in (-1, 1):
+            c = pts[-1] + side * sx * r_max * 0.75 + t * r_max * 0.35
+            f = k.sphere(f"{name}_fluke{sx}", r_max * 0.8, tuple(c), m, seg=16, scale=(1.0, 0.4, 0.1))
+            f.rotation_euler = (side * sx + t * 0.5).to_track_quat("X", "Z").to_euler()
+            P.append(f)
+    # dorsal ridge
+    i = int(n * 0.55)
+    t, side, u = frame(i)
+    d = k.sphere(name + "_dorsal", prof[i] * 0.45, tuple(pts[i] + u * prof[i] * 0.95), m, seg=12, scale=(1.0, 0.25, 0.6))
+    d.rotation_euler = t.to_track_quat("X", "Z").to_euler()
+    P.append(d)
+    if spot_m is not None:
+        for s in range(spots):
+            i = rnd.randint(1, n - 2)
+            t, side, u = frame(i)
+            a = math.radians(rnd.uniform(-110, 110))
+            nrm = (u * math.cos(a) + side * math.sin(a)).normalized()
+            rr = prof[i] * rnd.uniform(0.06, 0.13)
+            sp = k.sphere(f"{name}_spot{s}", rr, tuple(pts[i] + nrm * prof[i] * 0.97), spot_m, seg=8, scale=(1, 1, 0.3))
+            sp.rotation_euler = nrm.to_track_quat("Z", "Y").to_euler()
+            P.append(sp)
+    return k.join(P, name)

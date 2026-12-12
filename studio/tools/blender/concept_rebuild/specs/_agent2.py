@@ -851,3 +851,58 @@ def rain(center, spread, n=400, length=(0.4, 1.2), slant=(0.08, 0, -1), color=(0
     o = k.join(P, name)
     o.visible_shadow = False
     return o
+
+
+# ------------------------------------------------------------------------------------------------ wave 16 helpers
+def bw_wipe(nt, split=0.5, tilt=0.0, edge=0.004, edge_color=(1.0, 0.97, 0.9), contrast=1.15):
+    """colour-script wipe appended to k.post()'s tree: frame left of x = split + tilt*(y-0.5) (normalized image
+    coords) becomes a grayscale value study, right side keeps full colour, with a thin bright wipe edge"""
+    out = next(n for n in nt.nodes if n.bl_idname == "NodeGroupOutput")
+    src = out.inputs[0].links[0].from_socket
+    bw = nt.nodes.new("CompositorNodeRGBToBW")
+    nt.links.new(src, bw.inputs[0])
+    pw = nt.nodes.new("ShaderNodeMath"); pw.operation = "POWER"; pw.inputs[1].default_value = contrast
+    nt.links.new(bw.outputs[0], pw.inputs[0])
+    co = nt.nodes.new("CompositorNodeImageCoordinates")
+    nt.links.new(src, co.inputs[0])
+    sep = nt.nodes.new("ShaderNodeSeparateXYZ")
+    nt.links.new(co.outputs["Normalized"], sep.inputs[0])
+    ty = nt.nodes.new("ShaderNodeMath"); ty.operation = "MULTIPLY_ADD"
+    ty.inputs[1].default_value = tilt; ty.inputs[2].default_value = split - 0.5 * tilt
+    nt.links.new(sep.outputs["Y"], ty.inputs[0])
+    d = nt.nodes.new("ShaderNodeMath"); d.operation = "SUBTRACT"
+    nt.links.new(sep.outputs["X"], d.inputs[0]); nt.links.new(ty.outputs[0], d.inputs[1])
+    gt = nt.nodes.new("ShaderNodeMath"); gt.operation = "GREATER_THAN"; gt.inputs[1].default_value = 0.0
+    nt.links.new(d.outputs[0], gt.inputs[0])
+    mix = nt.nodes.new("ShaderNodeMix"); mix.data_type = "RGBA"
+    nt.links.new(gt.outputs[0], mix.inputs["Factor"])
+    nt.links.new(pw.outputs[0], mix.inputs["A"]); nt.links.new(src, mix.inputs["B"])
+    ab = nt.nodes.new("ShaderNodeMath"); ab.operation = "ABSOLUTE"
+    nt.links.new(d.outputs[0], ab.inputs[0])
+    lt = nt.nodes.new("ShaderNodeMath"); lt.operation = "LESS_THAN"; lt.inputs[1].default_value = edge
+    nt.links.new(ab.outputs[0], lt.inputs[0])
+    ed = nt.nodes.new("ShaderNodeMix"); ed.data_type = "RGBA"
+    nt.links.new(lt.outputs[0], ed.inputs["Factor"])
+    nt.links.new(mix.outputs["Result"], ed.inputs["A"]); ed.inputs["B"].default_value = (*edge_color, 1)
+    nt.links.new(ed.outputs["Result"], out.inputs[0])
+    return nt
+
+
+def gear(loc, R=1.0, teeth=24, depth=0.12, thick=0.15, m=None, face_to=None, name="gear", spokes=6, hub=0.18):
+    """brass clockwork gear: rim torus-ish ring of box teeth, spokes and hub, in the plane facing face_to"""
+    P = [k.torus(name + "_rim", R, thick * 0.6, (0, 0, 0), m, rot=(90, 0, 0), seg=64, minor=8)]
+    for i in range(teeth):
+        a = 2 * math.pi * i / teeth
+        P.append(k.box(f"{name}_t{i}", (depth * 1.2, thick, depth * 1.6),
+                       (math.cos(a) * (R + depth), 0, math.sin(a) * (R + depth)), m, rot=(0, -math.degrees(a) + 90, 0)))
+    for i in range(spokes):
+        a = 2 * math.pi * i / spokes
+        P.append(k.box(f"{name}_s{i}", (R * 2 * 0.98, thick * 0.6, thick * 0.6), (0, 0, 0), m,
+                       rot=(0, -math.degrees(a), 0)))
+    P.append(k.cyl(name + "_hub", hub * R, thick * 1.6, (0, thick * 0.8, 0), m, rot=(90, 0, 0)))
+    o = k.join(P, name)
+    o.location = loc
+    if face_to is not None:
+        d = Vector(face_to) - Vector(loc)
+        o.rotation_euler = (0, 0, math.atan2(d.x, -d.y))
+    return o

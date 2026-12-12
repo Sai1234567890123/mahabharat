@@ -182,3 +182,10 @@ Per target: id, auto pass x/y, vs_target_cell (and old_vs_reel), one line on wha
 ## Traps found in wave 15 (12 Dec)
 - `k.post(tint=)` needs 4 values (r, g, b, amount). `_agent1.streaked_stone` goes grey under cool sky light.
 - The world sky can't be tagged: a sky checklist item has to be `visual=True`, not a tag.
+
+## Traps found in wave 16 (12 Dec)
+- Light-shaft cones or cylinders near the camera or seen side-on render as solid slabs, and their caps reflect in water.
+- A SPOT outside a closed hall wall is blocked: put it inside. Point lights show in camera and glossy unless
+  `visible_camera` / `visible_glossy` are False.
+- A pose change after `k.hero` must be re-keyed with `h.key_all(frame)`. `h.turn("head", "X", +deg, keep=True)` bows the head.
+- `k.ribbon` needs one width per point. `_agent5.terrain` takes hill positions in local grid coordinates.

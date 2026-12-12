@@ -178,3 +178,7 @@ Per target: id, auto pass x/y, vs_target_cell (and old_vs_reel), one line on wha
 - Box-built arena tiers seen from near ground read as one wall. Eyes/ribs placed on a body surface sit inside it in the ID pass.
 - `k.mesh_obj` takes a bmesh. Upright text: height is `scale.y`. Orthographic cameras work (`cam.data.type = "ORTHO"`).
 - With 5 agents the box still OOM-kills builds: queue one rigged-hero build per agent at a time.
+
+## Traps found in wave 15 (12 Dec)
+- `k.post(tint=)` needs 4 values (r, g, b, amount). `_agent1.streaked_stone` goes grey under cool sky light.
+- The world sky can't be tagged: a sky checklist item has to be `visual=True`, not a tag.

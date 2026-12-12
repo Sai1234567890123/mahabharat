@@ -887,3 +887,125 @@ def fire(k, name, base, h, w, mats, seed=0, n=5):
     o = k.join(P, name)
     o.visible_shadow = False
     return o
+
+
+# ----------------------------------------------------------------------------------------------- wave 15 helpers
+def bake_hero(h):
+    """copy of _agent2.bake_hero: freeze a posed hero into static meshes (origin at the rig's feet)"""
+    from mathutils import Matrix
+    bpy.context.view_layer.update()
+    dg = bpy.context.evaluated_depsgraph_get()
+    objs = [o for o in h.rig.children_recursive if o.type == "MESH"]
+    objs += [o for o in bpy.data.objects if o.type == "MESH" and any(md.type == "ARMATURE" and md.object == h.rig for md in o.modifiers)]
+    base = h.rig.matrix_world.translation.copy()
+    out = []
+    for o in set(objs):
+        if o.name.startswith("WGT") or o.hide_render:
+            continue
+        me = bpy.data.meshes.new_from_object(o.evaluated_get(dg), preserve_all_data_layers=True, depsgraph=dg)
+        me.transform(Matrix.Translation(-base) @ o.matrix_world)
+        out.append(me)
+    return out
+
+
+def place_baked(meshes, loc, face=0.0, name="baked", scale=(1, 1, 1), m=None):
+    """copy of _agent2.place_baked (scale may be a 3-tuple, e.g. (-1, 1, 1) mirrors); m = per-object material override"""
+    root = bpy.data.objects.new(name, None)
+    bpy.context.scene.collection.objects.link(root)
+    for i, me in enumerate(meshes):
+        o = bpy.data.objects.new(f"{name}_{i}", me)
+        bpy.context.scene.collection.objects.link(o)
+        o.parent = root
+        if m is not None:
+            for sl in o.material_slots:
+                sl.link = "OBJECT"
+                sl.material = m
+    root.location = loc
+    root.rotation_euler = (0, 0, math.radians(face))
+    root.scale = scale if isinstance(scale, tuple) else (scale, scale, scale)
+    return root
+
+
+def gada(k, p0, p1, m, head_m=None, r=0.22, name="gada"):
+    """simple gada: shaft from p0 (grip) to p1 with a fluted ball head at p1 (after _agent2.mace)"""
+    p0, p1 = Vector(p0), Vector(p1)
+    L = (p1 - p0).length
+    hm = head_m or m
+    P = [k.cyl(name + "_shaft", 0.035 * r / 0.22, L, (0, 0, 0), m, seg=10),
+         k.sphere(name + "_head", r, (0, 0, L), hm, seg=20, scale=(1, 1, 1.25))]
+    P += [k.torus(name + f"_rib{i}", r * 0.92, r * 0.11, (0, 0, L + (i - 1) * r * 0.45), hm, seg=24, minor=6) for i in range(3)]
+    P.append(k.cyl(name + "_spike", r * 0.22, r * 0.8, (0, 0, L + r * 1.1), hm, seg=8, r2=0.0))
+    o = k.join(P, name)
+    o.location = p0
+    o.rotation_euler = (p1 - p0).to_track_quat("Z", "Y").to_euler()
+    return o
+
+
+def starburst(k, name, center, cam_loc, n, r0, r1, w, m, seed=0, jitter=0.35):
+    """radial impact-frame burst: n tapered spikes radiating from center in the plane facing cam_loc (one joined mesh)"""
+    import random
+    rnd = random.Random(seed)
+    c = Vector(center)
+    d = (Vector(cam_loc) - c).normalized()
+    right = d.cross(Vector((0, 0, 1))).normalized()
+    up = right.cross(d).normalized()
+    P = []
+    for i in range(n):
+        a = 2 * math.pi * (i + rnd.uniform(-jitter, jitter)) / n
+        L = r1 * rnd.uniform(0.45, 1.0)
+        v = right * math.cos(a) + up * math.sin(a)
+        P.append(k.ribbon(f"{name}_{i}", [c + v * r0, c + v * L], [w * rnd.uniform(0.6, 1.4), 0.002], m, up=d))
+    o = k.join(P, name)
+    o.visible_shadow = False
+    return o
+
+
+def toon_mat(name, color, size=0.65, smooth=0.03, flat=0.3, outline=(0.01, 0.0, 0.02), outline_w=0.18):
+    """crisp cel look in Cycles: Toon BSDF (hard light/shadow step) + a little flat emission, black Fresnel outline rim"""
+    m = bpy.data.materials.new(name)
+    nt = m.node_tree
+    nt.nodes.clear()
+    out = nt.nodes.new("ShaderNodeOutputMaterial")
+    t = nt.nodes.new("ShaderNodeBsdfToon")
+    t.inputs["Color"].default_value = (*color, 1); t.inputs["Size"].default_value = size; t.inputs["Smooth"].default_value = smooth
+    e = nt.nodes.new("ShaderNodeEmission"); e.inputs["Color"].default_value = (*color, 1); e.inputs["Strength"].default_value = flat
+    add = nt.nodes.new("ShaderNodeAddShader")
+    nt.links.new(t.outputs[0], add.inputs[0]); nt.links.new(e.outputs[0], add.inputs[1])
+    lw = nt.nodes.new("ShaderNodeLayerWeight"); lw.inputs["Blend"].default_value = 0.5
+    gt = nt.nodes.new("ShaderNodeMath"); gt.operation = "GREATER_THAN"; gt.inputs[1].default_value = 1.0 - outline_w
+    nt.links.new(lw.outputs["Facing"], gt.inputs[0])
+    ol = nt.nodes.new("ShaderNodeEmission"); ol.inputs["Color"].default_value = (*outline, 1); ol.inputs["Strength"].default_value = 1.0
+    mx = nt.nodes.new("ShaderNodeMixShader")
+    nt.links.new(gt.outputs[0], mx.inputs[0]); nt.links.new(add.outputs[0], mx.inputs[1]); nt.links.new(ol.outputs[0], mx.inputs[2])
+    nt.links.new(mx.outputs[0], out.inputs["Surface"])
+    return m
+
+
+def wire_overlay(obj, m, thick=0.01, name=None):
+    """copy obj with a Wireframe modifier (viewport wireframe overlay look)"""
+    o = obj.copy(); o.data = obj.data.copy()
+    o.name = name or obj.name + "_wire"
+    bpy.context.scene.collection.objects.link(o)
+    o.data.materials.clear(); o.data.materials.append(m)
+    md = o.modifiers.new("wire", "WIREFRAME"); md.thickness = thick; md.use_replace = True
+    o.visible_shadow = False
+    return o
+
+
+def arc_sheet(k, name, center, r, a0, a1, h0, h1, m, n=24, z0=0.0, rise=0.0):
+    """vertical curved sheet along a horizontal arc (motion-blur fan of a horizontal swing): height tapers h0 -> h1"""
+    import bmesh
+    c = Vector(center)
+    bm = bmesh.new()
+    lo, hi = [], []
+    for i in range(n + 1):
+        t = i / n
+        a = math.radians(a0 + (a1 - a0) * t)
+        p = c + Vector((math.cos(a) * r, math.sin(a) * r, z0 + rise * t))
+        hh = (h0 + (h1 - h0) * t) * 0.5
+        lo.append(bm.verts.new(p - Vector((0, 0, hh)))); hi.append(bm.verts.new(p + Vector((0, 0, hh))))
+    for i in range(n):
+        bm.faces.new((lo[i], lo[i + 1], hi[i + 1], hi[i]))
+    o = k.mesh_obj(name, bm, m)
+    o.visible_shadow = False
+    return o

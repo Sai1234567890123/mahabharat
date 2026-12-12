@@ -128,7 +128,7 @@ def main(out):
     assets = [dict(id=a[0], name=a[1], prompt=asset_prompt(a)) for a in ASSETS2]
     (out / "assets_batch2.json").write_text(json.dumps(assets, indent=1), encoding="utf-8")
     md = ["# TRELLIS.2 asset prompts, batch 2 (Nano Banana 3)", "",
-          "100 assets, A101-A200. Same rules as batch 1: one object, transparent background, 1:1 2K.",
+          "100 assets, A101-A200. Same rules as batch 1: one object, transparent background, 1:1 16K.",
           "Save each image as its id, e.g. A101.png.", ""]
     for a in assets:
         md += [f"## {a['id']} {a['name']}", "", a["prompt"], ""]

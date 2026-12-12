@@ -1,6 +1,6 @@
 # Concept rebuild progress sheet
 
-Built (spec + preview render): **484 / 722** targets. Gate passed: **458**.
+Built (spec + preview render): **514 / 722** targets. Gate passed: **488**.
 
 Gate = every auto checklist item passes AND the frame-sanity check is ok (not black, white or flat, no white
 void floor, named subjects cover at least 2 % of the frame, real edges) AND, when originals are mounted,
@@ -20,7 +20,8 @@ closeness to the target cell >= 45.
 | Wave 13 (g42 agent) | 9 | 9 | 52/52 (100%) | 9 | 100% | n/a (originals not mounted) |
 | Wave 14 (g42 agent) | 30 | 30 | 185/185 (100%) | 30 | 100% | n/a (originals not mounted) |
 | Wave 16 (g42 agent) | 60 | 60 | 346/346 (100%) | 60 | 100% | n/a (originals not mounted) |
-| All | 484 | 484 | 2819/2853 (98%) | 458 | 94% | n/a (originals not mounted) |
+| Wave 17 (g42 agent) | 30 | 30 | 185/185 (100%) | 30 | 100% | n/a (originals not mounted) |
+| All | 514 | 514 | 3004/3038 (98%) | 488 | 94% | n/a (originals not mounted) |
 
 Closeness (vs_target_cell, 0-100) needs the original reel contact sheets and concept frames, which live on
 sai's PC and were not mounted in this container. Wave 1's median closeness was 43/100 (scored in the earlier
@@ -301,6 +302,19 @@ container). Wave 2+ is scored on the checklist and the frame-sanity gate only; r
 | REF-0027 | reel | 12 | 1 | 6/6 | ok | pass | Top-tier fight-previs reference for Bhima or Rakshasa brutal melee com |
 | REF-0028 | reel | 12 | 1 | 6/6 | ok | pass | Color/value reference for Agneyastra flaming sword blades and dark arm |
 | REF-0029 | reel | 12 | 1 | 6/6 | ok | pass | Vertical camera blocking reference for Arjuna/mountain-cliff ascents,  |
+| REF-0065 | reel | 17 | 1 | 7/7 | ok | pass | Choreography and scale-contrast staging for unequal warrior duels (e.g |
+| REF-0074 | reel | 17 | 1 | 7/7 | ok | pass | Direct blueprint for Kurukshetra war-elephant charges (Bhagadatta's Su |
+| REF-0077 | reel | 17 | 1 | 7/7 | ok | pass | Good format for short-form lore explainers comparing Astra physics (Ag |
+| REF-0079 | reel | 17 | 1 | 7/7 | ok | pass | Strong single-take action blocking for Bhima or Parashurama knocking a |
+| REF-0080 | reel | 17 | 1 | 7/7 | ok | pass | Gold-standard timing and posing reference for agile heroes (young Arju |
+| REF-0082 | reel | 17 | 1 | 7/7 | ok | pass | Directly usable for Krishna revealing the universe in his palm/mouth ( |
+| REF-0083 | reel | 17 | 1 | 6/6 | ok | pass | Ready-made Blender look-dev template for solemn moments—Arjuna in Kuru |
+| REF-0085 | reel | 17 | 1 | 5/5 | ok | pass | Nighttime Vanaparva forest-exile or pre-war camp dialogue around a fir |
+| REF-0086 | reel | 17 | 1 | 7/7 | ok | pass | Staging blueprint for an Astra-to-Astra deadlock (Arjuna vs. Karna or  |
+| REF-0088 | reel | 17 | 1 | 6/6 | ok | pass | Night or supernatural Kurukshetra duel (Ghatotkacha vs. Karna or dark  |
+| REF-0090 | reel | 17 | 1 | 6/6 | ok | pass | Template for grand palace/sabha moments (Draupadi Vastraharan or Krish |
+| REF-0092 | reel | 17 | 1 | 6/6 | ok | pass | Direct S1E01/EP01 Kurukshetra dawn bridge: exhausted Arjuna/Karna in b |
+| REF-0096 | reel | 17 | 1 | 7/7 | ok | pass | Staging blueprint for Krishna and Arjuna's Kapidhwaja chariot charging |
 | REF-0098 | reel | 2+ | 2 | 3/6 | ok | fail | Reference for Day 14 night-battle Astra beam clashes (Ghatotkacha vs.  |
 | REF-0099 | reel | 2+ | 2 | 5/7 | ok | fail | Great staging lesson for an unflinching warrior (Bhishma or Abhimanyu) |
 | REF-0100 | reel | 2+ | 2 | 5/7 | ok | fail | Direct EP01 Kurukshetra/Rangabhoomi Karna reference: macro iris reflec |
@@ -332,6 +346,23 @@ container). Wave 2+ is scored on the checklist and the frame-sanity gate only; r
 | REF-0140 | reel | 12 | 2 | 6/6 | ok | pass | Adopts 4-view neutral-grey character sheet discipline + explicit 21:9  |
 | REF-0141 | reel | 12 | 2 | 6/6 | ok | pass | Inspiration for ancient Yantra/Maya-Sabha automatons, carved stone Yak |
 | REF-0142 | reel | 12 | 2 | 6/6 | ok | pass | Tone & blocking reference for Karna's sun-emblem armor, tragic night p |
+| REF-0143 | reel | 17 | 2 | 5/5 | ok | pass | Authentic Telugu/Indian classical anatomy, crown/jewelry design, saree |
+| REF-0146 | reel | 17 | 2 | 7/7 | ok | pass | Template for Maya-Sabha illusion transitions, fierce Kali/Shiva/Bhaira |
+| REF-0147 | reel | 17 | 2 | 6/6 | ok | pass | Actionable mocap-to-3D pipeline for classical dance/mudra sequences (A |
+| REF-0148 | reel | 17 | 2 | 6/6 | ok | pass | Maya Sabha optical-illusion corridors, Ashwatthama's nocturnal Shiva t |
+| REF-0149 | reel | 17 | 2 | 6/6 | ok | pass | Shiva Tandava / Kiratarjuniya duel (Arjuna vs Shiva), Pashupatastra in |
+| REF-0150 | reel | 17 | 2 | 6/6 | ok | pass | Direct workflow reference for filming classical Bharatanatyam/Odissi r |
+| REF-0155 | reel | 17 | 2 | 6/6 | ok | pass | Multi-biome lookdev benchmark for Kurukshetra dawn/dusk mist (092-100) |
+| REF-0162 | reel | 17 | 2 | 6/6 | ok | pass | Color-script and scale-blocking reference for Indraprastha/Hastinapura |
+| REF-0163 | reel | 17 | 2 | 6/6 | ok | pass | Direct template for Suryadev's celestial chariot (Karna's divine herit |
+| REF-0173 | reel | 17 | 2 | 6/6 | ok | pass | Gold-standard 2D previs & camera-blocking grammar for Astra clashes (A |
+| REF-0176 | reel | 17 | 2 | 6/6 | ok | pass | Direct visual blueprint for Krishna's Vishwaroopa / cosmic eye reveal  |
+| REF-0178 | reel | 17 | 2 | 6/6 | ok | pass | Palette, textile, and foliage reference for palace wall fresco texture |
+| REF-0180 | reel | 17 | 2 | 6/6 | ok | pass | Directly transferable 3D Blender cel-shaded previs pipeline for outnum |
+| REF-0182 | reel | 17 | 2 | 5/5 | ok | pass | Minimal direct use; reminds us to save clay-to-final progression passe |
+| REF-0183 | reel | 17 | 2 | 6/6 | ok | pass | High-value technique for massive Hastinapura/Indraprastha palace skyli |
+| REF-0195 | reel | 17 | 2 | 5/5 | ok | pass | Useful scale and lighting transition reference for Pushpaka Vimana or  |
+| REF-0196 | reel | 17 | 2 | 6/6 | ok | pass | Direct pipeline reference for Gaea-to-Blender/UE5 terrain erosion, tal |
 | REF-0218 | reel | 1 | 3 | 6/7 | ok | fail | Direct staging & timing reference for EP01 mounted archery: Karna/Arju |
 | REF-0221 | reel | 2+ | 3 | 6/6 | ok | pass | Great reference for Hastinapura Sabha / palace corridor arrivals, sole |
 | REF-0222 | reel | 2+ | 3 | 7/7 | ok | pass | Useful camera-tracking and river-spray reference for young Krishna/Bal |

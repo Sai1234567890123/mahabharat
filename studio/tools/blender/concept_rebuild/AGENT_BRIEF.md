@@ -189,3 +189,14 @@ Per target: id, auto pass x/y, vs_target_cell (and old_vs_reel), one line on wha
   `visible_camera` / `visible_glossy` are False.
 - A pose change after `k.hero` must be re-keyed with `h.key_all(frame)`. `h.turn("head", "X", +deg, keep=True)` bows the head.
 - `k.ribbon` needs one width per point. `_agent5.terrain` takes hill positions in local grid coordinates.
+
+## Traps found in wave 17 (12 Dec)
+- `_agent1.woman` / `k.tree` with no leaf material render pale white canopies: always pass `leaf=`. `_agent3.rocks` returns a list: tag each.
+- `_agent2.bw_wipe` greys everything left of the split: keep the rigged hero outside it. `_agent2.cliff_wall` hides anyone >0.5 m back from its front edge from a low camera.
+- `_agent1.boulder` size is a radius (top at loc.z + size.z). `_agent1.colossal_hand`'s wrist cylinder runs back from the wrist: keep the camera clear.
+- `k.join` leaves the origin at world origin, so scaling afterwards drags the object toward it: transform the mesh instead.
+- `world_to_camera_view` needs `bpy.context.view_layer.update()` after `k.camera` for correct numbers (cheap framing check).
+- Mist cards between a low camera and the subject wash it out: keep them below the feet line. A glow sphere the size of its object smothers its ID coverage.
+- Anime + ink + posterize: a key from azimuth ~150 leaves camera-facing surfaces black (use ~30 or a fill); thick orange emissive tubes ink to dark smudges.
+- Gold metal facing the camera in front of an emissive sun reflects white: roughness ~0.55. Semi-transparent flame-shaped smoke reads as solid pale horns.
+- Radial gradient via a Mapping node centres at -Location/Scale. Displaced ocean grids need smooth shading + Subdivision near camera.

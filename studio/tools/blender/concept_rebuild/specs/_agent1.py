@@ -1168,3 +1168,213 @@ def sky_whale(k, pts, r_max, m, spot_m=None, name="whale", seed=0, spots=60, up=
             sp.rotation_euler = nrm.to_track_quat("Z", "Y").to_euler()
             P.append(sp)
     return k.join(P, name)
+
+
+# ------------------------------------------------------------------ wave 17 helpers (REF-0065/0074/0077/0079/0080/0082)
+def beam(k, p0, p1, w, m, thick=None, name="beam", taper=1.0):
+    """straight bar / blade / staff from p0 to p1: width w across, thickness thick (default w), optional taper at p1"""
+    import bmesh
+    from mathutils import Matrix
+    p0, p1 = Vector(p0), Vector(p1)
+    L = (p1 - p0).length
+    t = thick if thick is not None else w
+    bm = bmesh.new()
+    bmesh.ops.create_cone(bm, cap_ends=True, segments=4, radius1=0.5, radius2=0.5 * taper, depth=1.0)
+    for v in bm.verts:
+        v.co = Vector((v.co.x * w * 1.414, v.co.y * t * 1.414, (v.co.z + 0.5) * L))
+    o = k.mesh_obj(name, bm, m)
+    o.location = p0
+    o.rotation_euler = (p1 - p0).normalized().to_track_quat("Z", "Y").to_euler()
+    return o
+
+
+def armored_giant(k, loc, s=1.0, face=0.0, armor=None, iron=None, skin=None, eye_m=None, grip=(0.55, -0.55, 3.35),
+                  tip=(1.9, -0.9, 5.6), blade_m=None, name="giant", horns=True):
+    """towering horned armoured warrior (rakshasa / maharathi boss) from primitives, ~3.4 m at s=1, facing -Y before
+    rotation; both hands on one huge cleaver-sword: grip and tip are local points (x out to his left = +X)"""
+    armor = armor or k.mat(name + "_armor", (0.6, 0.06, 0.02), 0.4, 0.3)
+    iron = iron or k.mat(name + "_iron", (0.05, 0.05, 0.055), 0.45, 0.8)
+    skin = skin or k.mat(name + "_skin", (0.08, 0.06, 0.06), 0.6)
+    eye_m = eye_m or k.emission(name + "_eye", (1.0, 0.45, 0.1), 6.0)
+    blade_m = blade_m or k.mat(name + "_blade", (0.55, 0.58, 0.62), 0.25, 1.0)
+    P = []
+    for sx in (-1, 1):
+        P.append(k.cyl(name + f"_leg{sx}", 0.24, 1.45, (sx * 0.36, 0.05 * sx, 0), iron, seg=12, r2=0.3))
+        P.append(k.cyl(name + f"_greave{sx}", 0.27, 0.6, (sx * 0.36, 0.05 * sx, 0.1), armor, seg=12, r2=0.25))
+        P.append(k.box(name + f"_foot{sx}", (0.32, 0.5, 0.16), (sx * 0.36, -0.12 + 0.05 * sx, 0.08), iron))
+    P.append(k.cyl(name + "_skirt", 0.72, 0.75, (0, 0, 1.0), armor, seg=16, r2=0.5))
+    P.append(k.sphere(name + "_torso", 0.75, (0, 0.05, 2.25), armor, seg=20, scale=(1.0, 0.68, 0.95)))
+    P.append(k.sphere(name + "_belly", 0.55, (0, -0.1, 1.7), iron, seg=16, scale=(1.0, 0.7, 0.6)))
+    for z in (2.0, 2.3, 2.6):    # lamellar bands
+        P.append(k.torus(name + f"_band{z}", 0.68 * (1.0 - abs(z - 2.25) * 0.5), 0.035, (0, 0.05, z), iron,
+                         scale=(1.0, 0.7, 1.0), seg=32, minor=6))
+    for sx in (-1, 1):
+        P.append(k.sphere(name + f"_pauldron{sx}", 0.42, (sx * 0.82, 0.05, 2.75), armor, seg=16, scale=(1.1, 0.9, 0.7)))
+        P.append(k.sphere(name + f"_spike{sx}", 0.18, (sx * 0.95, 0.05, 3.05), iron, seg=8, scale=(0.5, 0.5, 1.4)))
+    P.append(k.sphere(name + "_head", 0.27, (0, -0.08, 3.22), skin, seg=16, scale=(0.9, 1.0, 1.05)))
+    P.append(k.sphere(name + "_helm", 0.32, (0, 0.0, 3.32), armor, seg=16, scale=(1.0, 1.0, 0.8)))
+    P.append(k.box(name + "_mask", (0.36, 0.08, 0.2), (0, -0.33, 3.15), iron))
+    for sx in (-1, 1):
+        P.append(k.sphere(name + f"_eye{sx}", 0.045, (sx * 0.09, -0.38, 3.2), eye_m, seg=8))
+        if horns:
+            P.append(curled_horn(k, (sx * 0.24, -0.02, 3.45), (sx * 0.8, -0.1, 0.6), iron, r0=0.09, L=0.75, curl=1.6,
+                                 name=name + f"_horn{sx}"))
+    g = Vector(grip)
+    for sx in (-1, 1):
+        sh = Vector((sx * 0.85, 0.0, 2.65))
+        hand = g + Vector((sx * 0.08, 0, -0.12 * (sx + 1) / 2))
+        el = sh.lerp(hand, 0.5) + Vector((sx * 0.35, 0.15, -0.35))
+        P.append(limb(k, sh, el, hand, armor if sx > 0 else skin, r=0.17, name=name + f"_arm{sx}"))
+    t = Vector(tip)
+    d = (t - g).normalized()
+    P.append(beam(k, g - d * 0.4, g + d * 0.25, 0.07, iron, name=name + "_hilt"))
+    P.append(beam(k, g + d * 0.25, g + d * 0.33, 0.45, armor, thick=0.1, name=name + "_guard"))
+    P.append(beam(k, g + d * 0.33, t, 0.34, blade_m, thick=0.04, taper=1.35, name=name + "_blade"))
+    o = k.join(P, name)
+    o.scale = (s, s, s)
+    o.location = loc
+    o.rotation_euler = (0, 0, math.radians(face))
+    return o
+
+
+def star_mat(name, base=(0.02, 0.01, 0.06), glow=(0.25, 0.12, 0.6), star=(1.0, 0.95, 1.0), scale=60.0,
+             strength=2.0, star_strength=12.0, nebula_scale=2.5):
+    """'internal starfield' body shader: emission only, deep indigo base with violet nebula noise + sharp white stars
+    (voronoi points), plus a fresnel rim in the nebula colour"""
+    import bpy
+    m = bpy.data.materials.new(name)
+    m.use_nodes = True
+    nt = m.node_tree
+    for n in list(nt.nodes):
+        nt.nodes.remove(n)
+    out = nt.nodes.new("ShaderNodeOutputMaterial")
+    em = nt.nodes.new("ShaderNodeEmission")
+    tc = nt.nodes.new("ShaderNodeTexCoord")
+    vor = nt.nodes.new("ShaderNodeTexVoronoi")
+    vor.inputs["Scale"].default_value = scale
+    nt.links.new(tc.outputs["Object"], vor.inputs["Vector"])
+    ramp = nt.nodes.new("ShaderNodeValToRGB")
+    ramp.color_ramp.elements[0].position = 0.0
+    ramp.color_ramp.elements[0].color = (1, 1, 1, 1)
+    ramp.color_ramp.elements[1].position = 0.06
+    ramp.color_ramp.elements[1].color = (0, 0, 0, 1)
+    nt.links.new(vor.outputs["Distance"], ramp.inputs["Fac"])
+    noi = nt.nodes.new("ShaderNodeTexNoise")
+    noi.inputs["Scale"].default_value = nebula_scale
+    noi.inputs["Detail"].default_value = 6.0
+    nt.links.new(tc.outputs["Object"], noi.inputs["Vector"])
+    neb = nt.nodes.new("ShaderNodeValToRGB")
+    neb.color_ramp.elements[0].position = 0.35
+    neb.color_ramp.elements[0].color = (*base, 1)
+    neb.color_ramp.elements[1].position = 0.75
+    neb.color_ramp.elements[1].color = (*glow, 1)
+    nt.links.new(noi.outputs["Fac"], neb.inputs["Fac"])
+    fr = nt.nodes.new("ShaderNodeLayerWeight")
+    fr.inputs["Blend"].default_value = 0.35
+    rim = nt.nodes.new("ShaderNodeMix")
+    rim.data_type = "RGBA"
+    rim.blend_type = "ADD"
+    nt.links.new(fr.outputs["Facing"], rim.inputs["Factor"])
+    nt.links.new(neb.outputs["Color"], rim.inputs["A"])
+    rim.inputs["B"].default_value = (*glow, 1)
+    st = nt.nodes.new("ShaderNodeMix")
+    st.data_type = "RGBA"
+    st.blend_type = "ADD"
+    st.inputs["Factor"].default_value = 1.0
+    nt.links.new(rim.outputs["Result"], st.inputs["A"])
+    sc = nt.nodes.new("ShaderNodeMix")
+    sc.data_type = "RGBA"
+    sc.blend_type = "MULTIPLY"
+    sc.inputs["Factor"].default_value = 1.0
+    nt.links.new(ramp.outputs["Color"], sc.inputs["A"])
+    sc.inputs["B"].default_value = tuple(c * star_strength / max(strength, 1e-3) for c in star) + (1,)
+    nt.links.new(sc.outputs["Result"], st.inputs["B"])
+    nt.links.new(st.outputs["Result"], em.inputs["Color"])
+    em.inputs["Strength"].default_value = strength
+    nt.links.new(em.outputs["Emission"], out.inputs["Surface"])
+    return m
+
+
+def checker_mat(name, c1=(0.32, 0.4, 0.42), c2=(0.18, 0.24, 0.26), scale=40.0, emit=0.0, rough=0.9):
+    """viewport-style checkerboard (diffuse, optional self-glow so it reads inside a dome)"""
+    import bpy
+    m = bpy.data.materials.new(name)
+    m.use_nodes = True
+    nt = m.node_tree
+    bsdf = nt.nodes["Principled BSDF"]
+    ch = nt.nodes.new("ShaderNodeTexChecker")
+    ch.inputs["Scale"].default_value = scale
+    ch.inputs["Color1"].default_value = (*c1, 1)
+    ch.inputs["Color2"].default_value = (*c2, 1)
+    tc = nt.nodes.new("ShaderNodeTexCoord")
+    nt.links.new(tc.outputs["Generated"], ch.inputs["Vector"])
+    nt.links.new(ch.outputs["Color"], bsdf.inputs["Base Color"])
+    bsdf.inputs["Roughness"].default_value = rough
+    if emit > 0:
+        nt.links.new(ch.outputs["Color"], bsdf.inputs["Emission Color"])
+        bsdf.inputs["Emission Strength"].default_value = emit
+    return m
+
+
+def colossal_hand(k, wrist, s, m, name="hand", curl=0.25, spread=0.12, face=0.0, tilt=0.0):
+    """open upturned palm from primitives: wrist at local origin, palm + four fingers reach along local +Y, thumb on -X,
+    fingers cupped upward by `curl` (radians per joint). s = palm length. Rotated by face (Z) then tilt (X)."""
+    P = [k.sphere(name + "_palm", 0.5 * s, (0, 0.5 * s, 0), m, seg=24, scale=(0.95, 1.05, 0.32)),
+         k.cyl(name + "_wrist", 0.33 * s, 1.6 * s, (0, -0.05 * s, 0), m, seg=20, rot=(90, 0, 0), r2=0.42 * s)]
+    lens = (0.38, 0.42, 0.4, 0.32)
+    for i, L in enumerate(lens):
+        x = (-0.27 + i * 0.18) * s
+        p = Vector((x, 0.95 * s, 0.03 * s))
+        d = Vector((math.sin(spread * (i - 1.5)), 1, 0)).normalized()
+        r = 0.085 * s * (1.0 if i < 3 else 0.85)
+        for j in range(3):
+            seg = L * s * (0.45, 0.33, 0.27)[j] * 1.25
+            q = p + d * seg
+            c = k.cyl(name + f"_f{i}{j}", r, seg, (0, 0, 0), m, seg=12, r2=r * 0.88)
+            c.location = p
+            c.rotation_euler = d.to_track_quat("Z", "Y").to_euler()
+            P.append(c)
+            P.append(k.sphere(name + f"_k{i}{j}", r * 0.95, tuple(q), m, seg=12))
+            ax = Vector((1, 0, 0))
+            from mathutils import Matrix
+            d = (Matrix.Rotation(curl, 3, ax) @ d).normalized()
+            r *= 0.88
+            p = q
+    # thumb
+    p = Vector((-0.42 * s, 0.25 * s, 0.0))
+    d = Vector((-0.6, 0.8, 0.25)).normalized()
+    r = 0.11 * s
+    for j in range(2):
+        q = p + d * 0.3 * s
+        c = k.cyl(name + f"_t{j}", r, 0.3 * s, (0, 0, 0), m, seg=12, r2=r * 0.85)
+        c.location = p
+        c.rotation_euler = d.to_track_quat("Z", "Y").to_euler()
+        P.append(c)
+        P.append(k.sphere(name + f"_tk{j}", r * 0.9, tuple(q), m, seg=12))
+        d = (d + Vector((0.5, 0.2, 0.15))).normalized()
+        r *= 0.85
+        p = q
+    o = k.join(P, name)
+    o.location = wrist
+    o.rotation_euler = (math.radians(tilt), 0, math.radians(face))
+    return o
+
+
+def galaxy(k, center, r, m_core, m_arm, face_to=None, arms=3, n=160, seed=0, name="galaxy"):
+    """miniature spiral galaxy: glowing core sphere + small emissive specks on log-spiral arms, faced to face_to"""
+    rnd = random.Random(seed)
+    P = [k.sphere(name + "_core", r * 0.18, (0, 0, 0), m_core, seg=16)]
+    for i in range(n):
+        a_arm = 2 * math.pi * (i % arms) / arms
+        t = rnd.random()
+        ang = a_arm + t * 4.2 + rnd.uniform(-0.25, 0.25)
+        rr = r * (0.15 + 0.85 * t)
+        p = (math.cos(ang) * rr, 0, math.sin(ang) * rr)
+        P.append(k.sphere(name + f"_s{i}", r * rnd.uniform(0.012, 0.035) * (1.3 - t), p, m_arm if t > 0.25 else m_core,
+                          seg=6))
+    o = k.join(P, name)
+    o.location = center
+    if face_to is not None:
+        o.rotation_euler = (Vector(face_to) - Vector(center)).to_track_quat("-Y", "Z").to_euler()
+    o.visible_shadow = False
+    return o

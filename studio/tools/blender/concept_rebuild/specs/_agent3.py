@@ -680,3 +680,64 @@ def peacock_feather(k, base, h=0.32, lean=(0.15, 0.05), name="feather"):
                    k.mat(name + "_em", (0.02, 0.1, 0.6), 0.3, emit=(0.05, 0.2, 0.9), emit_strength=1.0), seg=8, scale=(1, 0.4, 1.3))
     return k.join([vane, eye], name)
 
+
+
+def charioteer(k, loc, skin, cloth, armor=None, crown=None, s=1.0, fwd=1.0, name="driver"):
+    """primitive standing charioteer facing +X (fwd=-1 faces -X), both arms reaching forward-down to the reins.
+    Used where the one-rig rule leaves the second hero (e.g. Krishna driving Arjuna) as primitives."""
+    import _agent4 as A4
+    f = fwd
+    J = dict(pelvis=(0, 0, 1.0), chest=(0.04 * f, 0, 1.38), head=(0.08 * f, 0, 1.66),
+             sL=(0.04 * f, 0.2, 1.45), eL=(0.26 * f, 0.24, 1.22), hL=(0.52 * f, 0.18, 1.12),
+             sR=(0.04 * f, -0.2, 1.45), eR=(0.26 * f, -0.24, 1.22), hR=(0.52 * f, -0.18, 1.12),
+             pL=(0, 0.1, 0.95), kL=(0.08 * f, 0.12, 0.5), fL=(0.05 * f, 0.12, 0.05),
+             pR=(0, -0.1, 0.95), kR=(-0.02 * f, -0.12, 0.5), fR=(-0.06 * f, -0.12, 0.05))
+    body = A4.figure(k, J, skin, cloth=cloth, armor=armor, name=name, s=s)
+    P = [body]
+    if crown is not None:
+        P.append(k.cyl(name + "_crown", 0.1 * s, 0.22 * s, (0.08 * f * s, 0, 1.74 * s), crown, seg=12, r2=0.05 * s))
+    o = k.join(P, name) if len(P) > 1 else body
+    o.location = loc
+    return o
+
+
+# ----------------------------------------------------------------------------------------------- wave 17 helpers
+def theyyam(k, loc, skin, skirt, gold, halo_m=None, eye_m=None, fire_m=None, s=1.0, arms="wide", cam=None,
+            halo_r=0.95, name="theyyam", fire_scale=1.0):
+    """primitive Theyyam performer facing -Y: flared red skirt, painted torso, gold breastplate, tall crown and a big
+    circular mudi halo of thin rings + spokes behind the head (never a filled disc), optional chest fire tongue and
+    glowing eyes. arms: wide | up | dance. Returns dict(body, halo, fire, eyes) of object lists (world placed)."""
+    import _agent4 as A4
+    from mathutils import Vector
+    if arms == "up":
+        aL, aR = ((0.32, 0, 1.75), (0.42, 0, 2.15)), ((-0.32, 0, 1.75), (-0.42, 0, 2.15))
+    elif arms == "dance":
+        aL, aR = ((0.45, -0.05, 1.3), (0.72, -0.1, 1.55)), ((-0.35, -0.1, 1.2), (-0.2, -0.25, 1.45))
+    else:
+        aL, aR = ((0.48, 0, 1.28), (0.82, -0.05, 1.32)), ((-0.48, 0, 1.28), (-0.82, -0.05, 1.32))
+    J = dict(pelvis=(0, 0, 0.98), chest=(0, 0, 1.36), head=(0, 0, 1.66), sL=(0.2, 0, 1.45), eL=aL[0], hL=aL[1],
+             sR=(-0.2, 0, 1.45), eR=aR[0], hR=aR[1], pL=(0.1, 0, 0.95), kL=(0.14, 0, 0.5), fL=(0.15, -0.05, 0.05),
+             pR=(-0.1, 0, 0.95), kR=(-0.14, 0, 0.5), fR=(-0.15, -0.05, 0.05))
+    x, y, z = loc
+    body = [A4.figure(k, J, skin, cloth=skirt, armor=gold, name=name + "_fig", s=s)]
+    body.append(k.cyl(name + "_skirt", 0.62 * s, 0.62 * s, (0, 0, 0.42 * s), skirt, seg=24, r2=0.2 * s))
+    body.append(k.cyl(name + "_crown", 0.13 * s, 0.38 * s, (0, 0, 1.74 * s), gold, seg=12, r2=0.05 * s))
+    b = k.join(body, name)
+    b.location = loc
+    out = dict(body=[b], halo=[], fire=[], eyes=[])
+    face_to = cam if cam is not None else (x, y - 10, z + 1.7 * s)
+    hc = (x, y + 0.2 * s, z + 1.8 * s)
+    if halo_m is not None:
+        out["halo"].append(sigil(k, hc, halo_r * s, halo_m, face_to=face_to, spokes=18, poly=9, name=name + "_halo"))
+    if fire_m is not None:
+        f = flame_shape(k, name + "_fire", (0, 0), 0.42 * s * fire_scale, 0.22 * s * fire_scale, fire_m)
+        f.location = (x, y - 0.24 * s, z + 1.18 * s)
+        f.visible_shadow = False
+        out["fire"].append(f)
+    if eye_m is not None:
+        for sx in (-1, 1):
+            e = k.sphere(name + f"_eye{sx}", 0.025 * s, (x + sx * 0.045 * s, y - 0.11 * s, z + 1.69 * s), eye_m, seg=8,
+                         scale=(1.4, 0.5, 0.8))
+            e.visible_shadow = False
+            out["eyes"].append(e)
+    return out

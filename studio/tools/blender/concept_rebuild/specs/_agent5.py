@@ -1112,3 +1112,61 @@ def hut(k, name, loc, w, d, h, wall_m, roof_m, face=0.0):
     g.location = loc
     g.rotation_euler = (0, 0, math.radians(face))
     return g
+
+
+# ------------------------------------------------------------------------------------- wave 18 helpers (REF-0272..0278)
+def flat_lines(k, name, segs, z, w, m, jitter=0.0, seed=0):
+    """one mesh of flat thin quads lying at height z (string-art threads seen from above); segs = [((x0, y0), (x1, y1))]"""
+    import bmesh
+    import random
+    rnd = random.Random(seed)
+    bm = bmesh.new()
+    for (x0, y0), (x1, y1) in segs:
+        a, b = Vector((x0, y0, 0)), Vector((x1, y1, 0))
+        d = b - a
+        if d.length < 1e-6:
+            continue
+        s = Vector((-d.y, d.x, 0)).normalized() * w * 0.5
+        zz = z + rnd.uniform(0, jitter)
+        vs = [bm.verts.new((p.x, p.y, zz)) for p in (a - s, a + s, b + s, b - s)]
+        bm.faces.new(vs)
+    return k.mesh_obj(name, bm, m)
+
+
+def pins(k, name, pts, h, r, head_r, m, z=0.0):
+    """one mesh of upright nails (shaft + flat head) at 2D points pts on a surface at height z"""
+    import bmesh
+    from mathutils import Matrix
+    bm = bmesh.new()
+    for (x, y) in pts:
+        bmesh.ops.create_cone(bm, cap_ends=True, segments=6, radius1=r, radius2=r, depth=h,
+                              matrix=Matrix.Translation((x, y, z + h / 2)))
+        bmesh.ops.create_cone(bm, cap_ends=True, segments=8, radius1=head_r, radius2=head_r, depth=h * 0.08,
+                              matrix=Matrix.Translation((x, y, z + h)))
+    return k.mesh_obj(name, bm, m)
+
+
+def poly_points(poly, step):
+    """evenly spaced points along a closed 2D polygon (list of (x, y)), about `step` apart"""
+    out = []
+    n = len(poly)
+    for i in range(n):
+        a, b = Vector((*poly[i], 0)), Vector((*poly[(i + 1) % n], 0))
+        m = max(1, int((b - a).length / step))
+        for j in range(m):
+            p = a.lerp(b, j / m)
+            out.append((p.x, p.y))
+    return out
+
+
+def chords(pts, n, seed=0, min_skip=3):
+    """n string-art chords between random pairs of boundary points (skipping near neighbours)"""
+    import random
+    rnd = random.Random(seed)
+    L = len(pts)
+    out = []
+    for _ in range(n):
+        i = rnd.randrange(L)
+        j = (i + rnd.randint(min_skip, max(min_skip, L - min_skip))) % L
+        out.append((pts[i], pts[j]))
+    return out

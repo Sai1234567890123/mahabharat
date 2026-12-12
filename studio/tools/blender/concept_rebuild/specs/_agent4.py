@@ -1115,3 +1115,39 @@ def no_hero_subsurf():
         for md in getattr(o, "modifiers", []):
             if md.type == "SUBSURF" and o.name.split("_")[0] in ("ARJUNA", "KARNA", "KRISHNA"):
                 md.render_levels = 0
+
+
+# ---------------------------------------------------------------------------------------------- wave 18 helpers
+def wire_box(k, name, size, loc, m, thick=0.02, rot=(0, 0, 0)):
+    """wireframe cube (rig control box / bounding-box gizmo): a box with a Wireframe modifier, applied"""
+    import bpy
+    o = k.box(name, size, loc, m, rot=rot)
+    md = o.modifiers.new("wire", "WIREFRAME")
+    md.thickness = thick
+    md.use_replace = True
+    o.visible_shadow = False
+    return o
+
+
+def axis_locator(k, loc, size=0.3, w=0.012, name="locator"):
+    """RGB tri-axis empty drawn as three thin emissive bars (red X, green Y, blue Z), one mesh"""
+    P = []
+    for i, (ax, col) in enumerate((((1, 0, 0), (1.0, 0.1, 0.1)), ((0, 1, 0), (0.2, 1.0, 0.2)), ((0, 0, 1), (0.2, 0.4, 1.0)))):
+        sz = [w, w, w]
+        sz[i] = size
+        c = [loc[j] + ax[j] * size / 2 for j in range(3)]
+        P.append(k.box(f"{name}{i}", tuple(sz), tuple(c), k.emission(f"{name}_m{i}", col, 2.0)))
+    o = k.join(P, name)
+    o.visible_shadow = False
+    return o
+
+
+def line_bar(k, p0, p1, w, m, name="line"):
+    """thin square bar from p0 to p1 (vector / constraint lines)"""
+    p0, p1 = Vector(p0), Vector(p1)
+    d = p1 - p0
+    o = k.box(name, (w, w, d.length), (0, 0, 0), m)
+    o.rotation_euler = d.to_track_quat("Z", "Y").to_euler()
+    o.location = (p0 + p1) / 2
+    o.visible_shadow = False
+    return o

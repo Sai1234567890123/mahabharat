@@ -271,6 +271,19 @@ REF-0026,reel,11,1,"Color-coding moodboard for divine astras (gold gada, fire tr
 REF-0027,reel,12,1,Top-tier fight-previs reference for Bhima or Rakshasa brutal melee com,yes,6/6,ok,pass,1.03,0.269,,,27.5,pending | pending
 REF-0028,reel,12,1,Color/value reference for Agneyastra flaming sword blades and dark arm,yes,6/6,ok,pass,0.274,0.236,,,27.2,pending | pending
 REF-0029,reel,12,1,"Vertical camera blocking reference for Arjuna/mountain-cliff ascents, ",yes,6/6,ok,pass,0.905,0.117,,,27.4,"pass: bright flat daylight with crisp cast shadow, lavender-slate rock, turquoise river, green farmland patchwork, terracotta roofs inside a lime wall | partial: the plunge angle and diagonal cliff split read, but the cliff face curves into a near-flat slope from above, so the drop lacks depth cues and the town looks closer than 140 m; Arjuna is small"
+REF-0065,reel,17,1,Choreography and scale-contrast staging for unequal warrior duels (e.g,yes,7/7,ok,pass,0.301,0.261,,,46.4,pending
+REF-0074,reel,17,1,Direct blueprint for Kurukshetra war-elephant charges (Bhagadatta's Su,yes,7/7,ok,pass,0.238,0.16,,,36.7,pending
+REF-0077,reel,17,1,Good format for short-form lore explainers comparing Astra physics (Ag,yes,7/7,ok,pass,0.436,0.263,,,32.4,pending
+REF-0079,reel,17,1,Strong single-take action blocking for Bhima or Parashurama knocking a,yes,7/7,ok,pass,0.652,0.257,,,34.9,pending
+REF-0080,reel,17,1,Gold-standard timing and posing reference for agile heroes (young Arju,yes,7/7,ok,pass,0.883,0.195,,,37.2,pending
+REF-0082,reel,17,1,Directly usable for Krishna revealing the universe in his palm/mouth (,yes,7/7,ok,pass,0.921,0.174,,,34.0,pending
+REF-0083,reel,17,1,Ready-made Blender look-dev template for solemn moments—Arjuna in Kuru,yes,6/6,ok,pass,0.591,0.292,,,35.0,pending | pending
+REF-0085,reel,17,1,Nighttime Vanaparva forest-exile or pre-war camp dialogue around a fir,yes,5/5,ok,pass,0.363,0.283,,,41.8,pending | pending | pending
+REF-0086,reel,17,1,Staging blueprint for an Astra-to-Astra deadlock (Arjuna vs. Karna or ,yes,7/7,ok,pass,0.483,0.289,,,34.2,pending
+REF-0088,reel,17,1,Night or supernatural Kurukshetra duel (Ghatotkacha vs. Karna or dark ,yes,6/6,ok,pass,0.364,0.187,,,34.7,pending | pending
+REF-0090,reel,17,1,Template for grand palace/sabha moments (Draupadi Vastraharan or Krish,yes,6/6,ok,pass,1.35,0.202,,,33.9,pending | pending
+REF-0092,reel,17,1,Direct S1E01/EP01 Kurukshetra dawn bridge: exhausted Arjuna/Karna in b,yes,6/6,ok,pass,0.288,0.206,,,31.5,pending | pending
+REF-0096,reel,17,1,Staging blueprint for Krishna and Arjuna's Kapidhwaja chariot charging,yes,7/7,ok,pass,0.182,0.295,,,5.3,pending
 REF-0098,reel,2+,2,Reference for Day 14 night-battle Astra beam clashes (Ghatotkacha vs. ,yes,3/6,ok,fail,0.203,0.288,,,27.1,"partial: near-black night lit by green and crimson glows with a green rim on Karna; the wet-ground reflection adds a red-white smear at the bottom | partial: heavy bloom and crystal-spark storm read as escalation, but the giant is black on black (only its red eyes read) and the red beam is foreshortened behind the clash core"
 REF-0099,reel,2+,2,Great staging lesson for an unflinching warrior (Bhishma or Abhimanyu),yes,5/7,ok,fail,0.393,0.245,,,30.4,"partial: sunlit olive/ochre gorge, charcoal elephant mass (now large enough) with crimson eyes, gold-white smears; the elephant reads as a dark block rather than a beast, the eyes hide behind the smears and floor dust/smoke each stay under 12 % (gate fail 5/7)"
 REF-0100,reel,2+,2,Direct EP01 Kurukshetra/Rangabhoomi Karna reference: macro iris reflec,yes,5/7,ok,fail,0.236,0.14,,,28.7,"partial: Karna at full draw with blazing kavach and emerald arrow line in a sandstone arena; light is flat overcast grey rather than golden hour | partial: reads as a public feat, but the crowd tiers are tiny distant figures and the target flare is missing"
@@ -302,6 +315,23 @@ REF-0135,reel,11,2,Direct visual & pacing blueprint for Kurukshetra chariot dial
 REF-0140,reel,12,2,Adopts 4-view neutral-grey character sheet discipline + explicit 21:9 ,yes,6/6,ok,pass,0.86,0.179,,,27.8,
 REF-0141,reel,12,2,"Inspiration for ancient Yantra/Maya-Sabha automatons, carved stone Yak",yes,6/6,ok,pass,0.951,0.159,,,3.1,
 REF-0142,reel,12,2,"Tone & blocking reference for Karna's sun-emblem armor, tragic night p",yes,6/6,ok,pass,0.231,0.151,,,28.2,
+REF-0143,reel,17,2,"Authentic Telugu/Indian classical anatomy, crown/jewelry design, saree",yes,5/5,ok,pass,0.718,0.217,,,4.3,pending | pending
+REF-0146,reel,17,2,"Template for Maya-Sabha illusion transitions, fierce Kali/Shiva/Bhaira",yes,7/7,ok,pass,0.691,0.253,,,4.3,pending
+REF-0147,reel,17,2,Actionable mocap-to-3D pipeline for classical dance/mudra sequences (A,yes,6/6,ok,pass,1.427,0.231,,,6.6,pending | pending
+REF-0148,reel,17,2,"Maya Sabha optical-illusion corridors, Ashwatthama's nocturnal Shiva t",yes,6/6,ok,pass,0.761,0.207,,,3.6,pending | pending
+REF-0149,reel,17,2,"Shiva Tandava / Kiratarjuniya duel (Arjuna vs Shiva), Pashupatastra in",yes,6/6,ok,pass,0.287,0.236,,,4.7,pending | pending
+REF-0150,reel,17,2,Direct workflow reference for filming classical Bharatanatyam/Odissi r,yes,6/6,ok,pass,1.075,0.163,,,8.0,TBD | TBD
+REF-0155,reel,17,2,Multi-biome lookdev benchmark for Kurukshetra dawn/dusk mist (092-100),yes,6/6,ok,pass,0.55,0.285,,,4.3,TBD | TBD
+REF-0162,reel,17,2,Color-script and scale-blocking reference for Indraprastha/Hastinapura,yes,6/6,ok,pass,0.623,0.19,,,4.1,TBD | TBD
+REF-0163,reel,17,2,Direct template for Suryadev's celestial chariot (Karna's divine herit,yes,6/6,ok,pass,0.281,0.254,,,5.0,TBD | TBD
+REF-0173,reel,17,2,Gold-standard 2D previs & camera-blocking grammar for Astra clashes (A,yes,6/6,ok,pass,0.526,0.272,,,3.7,TBD | TBD
+REF-0176,reel,17,2,Direct visual blueprint for Krishna's Vishwaroopa / cosmic eye reveal ,yes,6/6,ok,pass,0.25,0.27,,,5.4,TBD | TBD
+REF-0178,reel,17,2,"Palette, textile, and foliage reference for palace wall fresco texture",yes,6/6,ok,pass,0.474,0.141,,,46.6,pending | pending
+REF-0180,reel,17,2,Directly transferable 3D Blender cel-shaded previs pipeline for outnum,yes,6/6,ok,pass,0.197,0.165,,,34.7,pending | pending
+REF-0182,reel,17,2,Minimal direct use; reminds us to save clay-to-final progression passe,yes,5/5,ok,pass,0.785,0.161,,,34.9,pending | pending | pending
+REF-0183,reel,17,2,High-value technique for massive Hastinapura/Indraprastha palace skyli,yes,6/6,ok,pass,0.409,0.273,,,33.4,pending | pending
+REF-0195,reel,17,2,Useful scale and lighting transition reference for Pushpaka Vimana or ,yes,5/5,ok,pass,0.104,0.24,,,3.6,pending | pending | pending
+REF-0196,reel,17,2,"Direct pipeline reference for Gaea-to-Blender/UE5 terrain erosion, tal",yes,6/6,ok,pass,0.094,0.266,,,35.4,pending | pending
 REF-0218,reel,1,3,Direct staging & timing reference for EP01 mounted archery: Karna/Arju,yes,6/7,ok,fail,0.906,0.252,,,34.9,pending
 REF-0221,reel,2+,3,"Great reference for Hastinapura Sabha / palace corridor arrivals, sole",yes,6/6,ok,pass,1.0,0.189,,,4.5,"partial: cool daylight pours through the parted doors with shafts down a slate/marble nave and sapphire carpet with gold trim; guards keep their kit orange livery (off-palette) and the sapphire banners are lost in shadow behind the pillars | partial: monumental symmetric vista reads; painterly only via kuwahara, no hand-painted texture"
 REF-0222,reel,2+,3,Useful camera-tracking and river-spray reference for young Krishna/Bal,yes,7/7,ok,pass,0.298,0.179,,,3.4,"partial: bright overhead sun and saturated greens, but no visible canopy dapple or waterfall rim glow (preview 4: waterfall now visible at left as a pale cascade with spray beads, but flat and without a misty rim glow) | pass: moss green canyon, turquoise teal river, white spray, Krishna in cream-gold and red; foam wake ribbons read as stiff white planks"

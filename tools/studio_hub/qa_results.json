@@ -111047,7 +111047,7 @@
   "target": "studio/tools/blender/concept_rebuild/targets.py",
   "name": "agent 1: targets assigned and specs written",
   "status": "pass",
-  "detail": "145 targets (79 CON CON-0001..., 66 REF); 132 specs written; helper _agent1.py present",
+  "detail": "145 targets (79 CON CON-0001..., 66 REF); 145 specs written; helper _agent1.py present",
   "patch": ""
  },
  {
@@ -111056,7 +111056,7 @@
   "target": "studio/tools/blender/concept_rebuild/targets.py",
   "name": "agent 2: targets assigned and specs written",
   "status": "pass",
-  "detail": "144 targets (78 CON CON-0080..., 66 REF); 109 specs written; helper _agent2.py present",
+  "detail": "144 targets (78 CON CON-0080..., 66 REF); 141 specs written; helper _agent2.py present",
   "patch": ""
  },
  {
@@ -111065,7 +111065,7 @@
   "target": "studio/tools/blender/concept_rebuild/targets.py",
   "name": "agent 3: targets assigned and specs written",
   "status": "pass",
-  "detail": "145 targets (79 CON CON-0158..., 66 REF); 109 specs written; helper _agent3.py present",
+  "detail": "145 targets (79 CON CON-0158..., 66 REF); 116 specs written; helper _agent3.py present",
   "patch": ""
  },
  {
@@ -111092,7 +111092,7 @@
   "target": "studio/tools/blender/concept_rebuild/specs",
   "name": "every target has an owning agent",
   "status": "pass",
-  "detail": "722/722 targets assigned to agents 1..5; 597 specs written (84 pass the shape check)",
+  "detail": "722/722 targets assigned to agents 1..5; 649 specs written (136 pass the shape check)",
   "patch": ""
  },
  {
@@ -120727,6 +120727,24 @@
  },
  {
   "suite": "g_concept_rebuild",
+  "id": "g_concept_rebuild/spec/REF-0065/known",
+  "target": "studio/tools/blender/concept_rebuild/specs/REF-0065.py",
+  "name": "spec id is a rebuild target",
+  "status": "pass",
+  "detail": "agent 1",
+  "patch": ""
+ },
+ {
+  "suite": "g_concept_rebuild",
+  "id": "g_concept_rebuild/spec/REF-0065/shape",
+  "target": "studio/tools/blender/concept_rebuild/specs/REF-0065.py",
+  "name": "spec has TITLE, TARGET_CELL, CHECKLIST (brief's item keys), VISUAL and build(k)",
+  "status": "pass",
+  "detail": "8 checklist items",
+  "patch": ""
+ },
+ {
+  "suite": "g_concept_rebuild",
   "id": "g_concept_rebuild/spec/REF-0066/known",
   "target": "studio/tools/blender/concept_rebuild/specs/REF-0066.py",
   "name": "spec id is a rebuild target",
@@ -120808,6 +120826,24 @@
  },
  {
   "suite": "g_concept_rebuild",
+  "id": "g_concept_rebuild/spec/REF-0074/known",
+  "target": "studio/tools/blender/concept_rebuild/specs/REF-0074.py",
+  "name": "spec id is a rebuild target",
+  "status": "pass",
+  "detail": "agent 1",
+  "patch": ""
+ },
+ {
+  "suite": "g_concept_rebuild",
+  "id": "g_concept_rebuild/spec/REF-0074/shape",
+  "target": "studio/tools/blender/concept_rebuild/specs/REF-0074.py",
+  "name": "spec has TITLE, TARGET_CELL, CHECKLIST (brief's item keys), VISUAL and build(k)",
+  "status": "pass",
+  "detail": "8 checklist items",
+  "patch": ""
+ },
+ {
+  "suite": "g_concept_rebuild",
   "id": "g_concept_rebuild/spec/REF-0076/advice",
   "target": "studio/tools/blender/concept_rebuild/specs/REF-0076.py",
   "name": "spec matches its target and the brief's conventions",
@@ -120835,6 +120871,24 @@
  },
  {
   "suite": "g_concept_rebuild",
+  "id": "g_concept_rebuild/spec/REF-0077/known",
+  "target": "studio/tools/blender/concept_rebuild/specs/REF-0077.py",
+  "name": "spec id is a rebuild target",
+  "status": "pass",
+  "detail": "agent 1",
+  "patch": ""
+ },
+ {
+  "suite": "g_concept_rebuild",
+  "id": "g_concept_rebuild/spec/REF-0077/shape",
+  "target": "studio/tools/blender/concept_rebuild/specs/REF-0077.py",
+  "name": "spec has TITLE, TARGET_CELL, CHECKLIST (brief's item keys), VISUAL and build(k)",
+  "status": "pass",
+  "detail": "8 checklist items",
+  "patch": ""
+ },
+ {
+  "suite": "g_concept_rebuild",
   "id": "g_concept_rebuild/spec/REF-0078/advice",
   "target": "studio/tools/blender/concept_rebuild/specs/REF-0078.py",
   "name": "spec matches its target and the brief's conventions",
@@ -120858,6 +120912,186 @@
   "name": "spec has TITLE, TARGET_CELL, CHECKLIST (brief's item keys), VISUAL and build(k)",
   "status": "pass",
   "detail": "7 checklist items",
+  "patch": ""
+ },
+ {
+  "suite": "g_concept_rebuild",
+  "id": "g_concept_rebuild/spec/REF-0079/known",
+  "target": "studio/tools/blender/concept_rebuild/specs/REF-0079.py",
+  "name": "spec id is a rebuild target",
+  "status": "pass",
+  "detail": "agent 1",
+  "patch": ""
+ },
+ {
+  "suite": "g_concept_rebuild",
+  "id": "g_concept_rebuild/spec/REF-0079/shape",
+  "target": "studio/tools/blender/concept_rebuild/specs/REF-0079.py",
+  "name": "spec has TITLE, TARGET_CELL, CHECKLIST (brief's item keys), VISUAL and build(k)",
+  "status": "pass",
+  "detail": "8 checklist items",
+  "patch": ""
+ },
+ {
+  "suite": "g_concept_rebuild",
+  "id": "g_concept_rebuild/spec/REF-0080/known",
+  "target": "studio/tools/blender/concept_rebuild/specs/REF-0080.py",
+  "name": "spec id is a rebuild target",
+  "status": "pass",
+  "detail": "agent 1",
+  "patch": ""
+ },
+ {
+  "suite": "g_concept_rebuild",
+  "id": "g_concept_rebuild/spec/REF-0080/shape",
+  "target": "studio/tools/blender/concept_rebuild/specs/REF-0080.py",
+  "name": "spec has TITLE, TARGET_CELL, CHECKLIST (brief's item keys), VISUAL and build(k)",
+  "status": "pass",
+  "detail": "8 checklist items",
+  "patch": ""
+ },
+ {
+  "suite": "g_concept_rebuild",
+  "id": "g_concept_rebuild/spec/REF-0082/known",
+  "target": "studio/tools/blender/concept_rebuild/specs/REF-0082.py",
+  "name": "spec id is a rebuild target",
+  "status": "pass",
+  "detail": "agent 1",
+  "patch": ""
+ },
+ {
+  "suite": "g_concept_rebuild",
+  "id": "g_concept_rebuild/spec/REF-0082/shape",
+  "target": "studio/tools/blender/concept_rebuild/specs/REF-0082.py",
+  "name": "spec has TITLE, TARGET_CELL, CHECKLIST (brief's item keys), VISUAL and build(k)",
+  "status": "pass",
+  "detail": "6 checklist items",
+  "patch": ""
+ },
+ {
+  "suite": "g_concept_rebuild",
+  "id": "g_concept_rebuild/spec/REF-0083/known",
+  "target": "studio/tools/blender/concept_rebuild/specs/REF-0083.py",
+  "name": "spec id is a rebuild target",
+  "status": "pass",
+  "detail": "agent 1",
+  "patch": ""
+ },
+ {
+  "suite": "g_concept_rebuild",
+  "id": "g_concept_rebuild/spec/REF-0083/shape",
+  "target": "studio/tools/blender/concept_rebuild/specs/REF-0083.py",
+  "name": "spec has TITLE, TARGET_CELL, CHECKLIST (brief's item keys), VISUAL and build(k)",
+  "status": "pass",
+  "detail": "8 checklist items",
+  "patch": ""
+ },
+ {
+  "suite": "g_concept_rebuild",
+  "id": "g_concept_rebuild/spec/REF-0085/known",
+  "target": "studio/tools/blender/concept_rebuild/specs/REF-0085.py",
+  "name": "spec id is a rebuild target",
+  "status": "pass",
+  "detail": "agent 1",
+  "patch": ""
+ },
+ {
+  "suite": "g_concept_rebuild",
+  "id": "g_concept_rebuild/spec/REF-0085/shape",
+  "target": "studio/tools/blender/concept_rebuild/specs/REF-0085.py",
+  "name": "spec has TITLE, TARGET_CELL, CHECKLIST (brief's item keys), VISUAL and build(k)",
+  "status": "pass",
+  "detail": "8 checklist items",
+  "patch": ""
+ },
+ {
+  "suite": "g_concept_rebuild",
+  "id": "g_concept_rebuild/spec/REF-0086/known",
+  "target": "studio/tools/blender/concept_rebuild/specs/REF-0086.py",
+  "name": "spec id is a rebuild target",
+  "status": "pass",
+  "detail": "agent 1",
+  "patch": ""
+ },
+ {
+  "suite": "g_concept_rebuild",
+  "id": "g_concept_rebuild/spec/REF-0086/shape",
+  "target": "studio/tools/blender/concept_rebuild/specs/REF-0086.py",
+  "name": "spec has TITLE, TARGET_CELL, CHECKLIST (brief's item keys), VISUAL and build(k)",
+  "status": "pass",
+  "detail": "8 checklist items",
+  "patch": ""
+ },
+ {
+  "suite": "g_concept_rebuild",
+  "id": "g_concept_rebuild/spec/REF-0088/known",
+  "target": "studio/tools/blender/concept_rebuild/specs/REF-0088.py",
+  "name": "spec id is a rebuild target",
+  "status": "pass",
+  "detail": "agent 1",
+  "patch": ""
+ },
+ {
+  "suite": "g_concept_rebuild",
+  "id": "g_concept_rebuild/spec/REF-0088/shape",
+  "target": "studio/tools/blender/concept_rebuild/specs/REF-0088.py",
+  "name": "spec has TITLE, TARGET_CELL, CHECKLIST (brief's item keys), VISUAL and build(k)",
+  "status": "pass",
+  "detail": "8 checklist items",
+  "patch": ""
+ },
+ {
+  "suite": "g_concept_rebuild",
+  "id": "g_concept_rebuild/spec/REF-0090/known",
+  "target": "studio/tools/blender/concept_rebuild/specs/REF-0090.py",
+  "name": "spec id is a rebuild target",
+  "status": "pass",
+  "detail": "agent 1",
+  "patch": ""
+ },
+ {
+  "suite": "g_concept_rebuild",
+  "id": "g_concept_rebuild/spec/REF-0090/shape",
+  "target": "studio/tools/blender/concept_rebuild/specs/REF-0090.py",
+  "name": "spec has TITLE, TARGET_CELL, CHECKLIST (brief's item keys), VISUAL and build(k)",
+  "status": "pass",
+  "detail": "7 checklist items",
+  "patch": ""
+ },
+ {
+  "suite": "g_concept_rebuild",
+  "id": "g_concept_rebuild/spec/REF-0092/known",
+  "target": "studio/tools/blender/concept_rebuild/specs/REF-0092.py",
+  "name": "spec id is a rebuild target",
+  "status": "pass",
+  "detail": "agent 1",
+  "patch": ""
+ },
+ {
+  "suite": "g_concept_rebuild",
+  "id": "g_concept_rebuild/spec/REF-0092/shape",
+  "target": "studio/tools/blender/concept_rebuild/specs/REF-0092.py",
+  "name": "spec has TITLE, TARGET_CELL, CHECKLIST (brief's item keys), VISUAL and build(k)",
+  "status": "pass",
+  "detail": "7 checklist items",
+  "patch": ""
+ },
+ {
+  "suite": "g_concept_rebuild",
+  "id": "g_concept_rebuild/spec/REF-0096/known",
+  "target": "studio/tools/blender/concept_rebuild/specs/REF-0096.py",
+  "name": "spec id is a rebuild target",
+  "status": "pass",
+  "detail": "agent 1",
+  "patch": ""
+ },
+ {
+  "suite": "g_concept_rebuild",
+  "id": "g_concept_rebuild/spec/REF-0096/shape",
+  "target": "studio/tools/blender/concept_rebuild/specs/REF-0096.py",
+  "name": "spec has TITLE, TARGET_CELL, CHECKLIST (brief's item keys), VISUAL and build(k)",
+  "status": "pass",
+  "detail": "8 checklist items",
   "patch": ""
  },
  {
@@ -121416,6 +121650,681 @@
   "name": "spec has TITLE, TARGET_CELL, CHECKLIST (brief's item keys), VISUAL and build(k)",
   "status": "fail",
   "detail": "TARGET_CELL missing",
+  "patch": ""
+ },
+ {
+  "suite": "g_concept_rebuild",
+  "id": "g_concept_rebuild/spec/REF-0143/known",
+  "target": "studio/tools/blender/concept_rebuild/specs/REF-0143.py",
+  "name": "spec id is a rebuild target",
+  "status": "pass",
+  "detail": "agent 2",
+  "patch": ""
+ },
+ {
+  "suite": "g_concept_rebuild",
+  "id": "g_concept_rebuild/spec/REF-0143/shape",
+  "target": "studio/tools/blender/concept_rebuild/specs/REF-0143.py",
+  "name": "spec has TITLE, TARGET_CELL, CHECKLIST (brief's item keys), VISUAL and build(k)",
+  "status": "pass",
+  "detail": "8 checklist items",
+  "patch": ""
+ },
+ {
+  "suite": "g_concept_rebuild",
+  "id": "g_concept_rebuild/spec/REF-0146/known",
+  "target": "studio/tools/blender/concept_rebuild/specs/REF-0146.py",
+  "name": "spec id is a rebuild target",
+  "status": "pass",
+  "detail": "agent 2",
+  "patch": ""
+ },
+ {
+  "suite": "g_concept_rebuild",
+  "id": "g_concept_rebuild/spec/REF-0146/shape",
+  "target": "studio/tools/blender/concept_rebuild/specs/REF-0146.py",
+  "name": "spec has TITLE, TARGET_CELL, CHECKLIST (brief's item keys), VISUAL and build(k)",
+  "status": "pass",
+  "detail": "8 checklist items",
+  "patch": ""
+ },
+ {
+  "suite": "g_concept_rebuild",
+  "id": "g_concept_rebuild/spec/REF-0147/known",
+  "target": "studio/tools/blender/concept_rebuild/specs/REF-0147.py",
+  "name": "spec id is a rebuild target",
+  "status": "pass",
+  "detail": "agent 2",
+  "patch": ""
+ },
+ {
+  "suite": "g_concept_rebuild",
+  "id": "g_concept_rebuild/spec/REF-0147/shape",
+  "target": "studio/tools/blender/concept_rebuild/specs/REF-0147.py",
+  "name": "spec has TITLE, TARGET_CELL, CHECKLIST (brief's item keys), VISUAL and build(k)",
+  "status": "pass",
+  "detail": "7 checklist items",
+  "patch": ""
+ },
+ {
+  "suite": "g_concept_rebuild",
+  "id": "g_concept_rebuild/spec/REF-0148/known",
+  "target": "studio/tools/blender/concept_rebuild/specs/REF-0148.py",
+  "name": "spec id is a rebuild target",
+  "status": "pass",
+  "detail": "agent 2",
+  "patch": ""
+ },
+ {
+  "suite": "g_concept_rebuild",
+  "id": "g_concept_rebuild/spec/REF-0148/shape",
+  "target": "studio/tools/blender/concept_rebuild/specs/REF-0148.py",
+  "name": "spec has TITLE, TARGET_CELL, CHECKLIST (brief's item keys), VISUAL and build(k)",
+  "status": "pass",
+  "detail": "7 checklist items",
+  "patch": ""
+ },
+ {
+  "suite": "g_concept_rebuild",
+  "id": "g_concept_rebuild/spec/REF-0149/known",
+  "target": "studio/tools/blender/concept_rebuild/specs/REF-0149.py",
+  "name": "spec id is a rebuild target",
+  "status": "pass",
+  "detail": "agent 2",
+  "patch": ""
+ },
+ {
+  "suite": "g_concept_rebuild",
+  "id": "g_concept_rebuild/spec/REF-0149/shape",
+  "target": "studio/tools/blender/concept_rebuild/specs/REF-0149.py",
+  "name": "spec has TITLE, TARGET_CELL, CHECKLIST (brief's item keys), VISUAL and build(k)",
+  "status": "pass",
+  "detail": "7 checklist items",
+  "patch": ""
+ },
+ {
+  "suite": "g_concept_rebuild",
+  "id": "g_concept_rebuild/spec/REF-0150/known",
+  "target": "studio/tools/blender/concept_rebuild/specs/REF-0150.py",
+  "name": "spec id is a rebuild target",
+  "status": "pass",
+  "detail": "agent 2",
+  "patch": ""
+ },
+ {
+  "suite": "g_concept_rebuild",
+  "id": "g_concept_rebuild/spec/REF-0150/shape",
+  "target": "studio/tools/blender/concept_rebuild/specs/REF-0150.py",
+  "name": "spec has TITLE, TARGET_CELL, CHECKLIST (brief's item keys), VISUAL and build(k)",
+  "status": "pass",
+  "detail": "8 checklist items",
+  "patch": ""
+ },
+ {
+  "suite": "g_concept_rebuild",
+  "id": "g_concept_rebuild/spec/REF-0155/known",
+  "target": "studio/tools/blender/concept_rebuild/specs/REF-0155.py",
+  "name": "spec id is a rebuild target",
+  "status": "pass",
+  "detail": "agent 2",
+  "patch": ""
+ },
+ {
+  "suite": "g_concept_rebuild",
+  "id": "g_concept_rebuild/spec/REF-0155/shape",
+  "target": "studio/tools/blender/concept_rebuild/specs/REF-0155.py",
+  "name": "spec has TITLE, TARGET_CELL, CHECKLIST (brief's item keys), VISUAL and build(k)",
+  "status": "pass",
+  "detail": "8 checklist items",
+  "patch": ""
+ },
+ {
+  "suite": "g_concept_rebuild",
+  "id": "g_concept_rebuild/spec/REF-0162/known",
+  "target": "studio/tools/blender/concept_rebuild/specs/REF-0162.py",
+  "name": "spec id is a rebuild target",
+  "status": "pass",
+  "detail": "agent 2",
+  "patch": ""
+ },
+ {
+  "suite": "g_concept_rebuild",
+  "id": "g_concept_rebuild/spec/REF-0162/shape",
+  "target": "studio/tools/blender/concept_rebuild/specs/REF-0162.py",
+  "name": "spec has TITLE, TARGET_CELL, CHECKLIST (brief's item keys), VISUAL and build(k)",
+  "status": "pass",
+  "detail": "8 checklist items",
+  "patch": ""
+ },
+ {
+  "suite": "g_concept_rebuild",
+  "id": "g_concept_rebuild/spec/REF-0163/known",
+  "target": "studio/tools/blender/concept_rebuild/specs/REF-0163.py",
+  "name": "spec id is a rebuild target",
+  "status": "pass",
+  "detail": "agent 2",
+  "patch": ""
+ },
+ {
+  "suite": "g_concept_rebuild",
+  "id": "g_concept_rebuild/spec/REF-0163/shape",
+  "target": "studio/tools/blender/concept_rebuild/specs/REF-0163.py",
+  "name": "spec has TITLE, TARGET_CELL, CHECKLIST (brief's item keys), VISUAL and build(k)",
+  "status": "pass",
+  "detail": "8 checklist items",
+  "patch": ""
+ },
+ {
+  "suite": "g_concept_rebuild",
+  "id": "g_concept_rebuild/spec/REF-0173/known",
+  "target": "studio/tools/blender/concept_rebuild/specs/REF-0173.py",
+  "name": "spec id is a rebuild target",
+  "status": "pass",
+  "detail": "agent 2",
+  "patch": ""
+ },
+ {
+  "suite": "g_concept_rebuild",
+  "id": "g_concept_rebuild/spec/REF-0173/shape",
+  "target": "studio/tools/blender/concept_rebuild/specs/REF-0173.py",
+  "name": "spec has TITLE, TARGET_CELL, CHECKLIST (brief's item keys), VISUAL and build(k)",
+  "status": "pass",
+  "detail": "7 checklist items",
+  "patch": ""
+ },
+ {
+  "suite": "g_concept_rebuild",
+  "id": "g_concept_rebuild/spec/REF-0176/known",
+  "target": "studio/tools/blender/concept_rebuild/specs/REF-0176.py",
+  "name": "spec id is a rebuild target",
+  "status": "pass",
+  "detail": "agent 2",
+  "patch": ""
+ },
+ {
+  "suite": "g_concept_rebuild",
+  "id": "g_concept_rebuild/spec/REF-0176/shape",
+  "target": "studio/tools/blender/concept_rebuild/specs/REF-0176.py",
+  "name": "spec has TITLE, TARGET_CELL, CHECKLIST (brief's item keys), VISUAL and build(k)",
+  "status": "pass",
+  "detail": "7 checklist items",
+  "patch": ""
+ },
+ {
+  "suite": "g_concept_rebuild",
+  "id": "g_concept_rebuild/spec/REF-0178/known",
+  "target": "studio/tools/blender/concept_rebuild/specs/REF-0178.py",
+  "name": "spec id is a rebuild target",
+  "status": "pass",
+  "detail": "agent 2",
+  "patch": ""
+ },
+ {
+  "suite": "g_concept_rebuild",
+  "id": "g_concept_rebuild/spec/REF-0178/shape",
+  "target": "studio/tools/blender/concept_rebuild/specs/REF-0178.py",
+  "name": "spec has TITLE, TARGET_CELL, CHECKLIST (brief's item keys), VISUAL and build(k)",
+  "status": "pass",
+  "detail": "8 checklist items",
+  "patch": ""
+ },
+ {
+  "suite": "g_concept_rebuild",
+  "id": "g_concept_rebuild/spec/REF-0180/known",
+  "target": "studio/tools/blender/concept_rebuild/specs/REF-0180.py",
+  "name": "spec id is a rebuild target",
+  "status": "pass",
+  "detail": "agent 2",
+  "patch": ""
+ },
+ {
+  "suite": "g_concept_rebuild",
+  "id": "g_concept_rebuild/spec/REF-0180/shape",
+  "target": "studio/tools/blender/concept_rebuild/specs/REF-0180.py",
+  "name": "spec has TITLE, TARGET_CELL, CHECKLIST (brief's item keys), VISUAL and build(k)",
+  "status": "pass",
+  "detail": "7 checklist items",
+  "patch": ""
+ },
+ {
+  "suite": "g_concept_rebuild",
+  "id": "g_concept_rebuild/spec/REF-0182/known",
+  "target": "studio/tools/blender/concept_rebuild/specs/REF-0182.py",
+  "name": "spec id is a rebuild target",
+  "status": "pass",
+  "detail": "agent 2",
+  "patch": ""
+ },
+ {
+  "suite": "g_concept_rebuild",
+  "id": "g_concept_rebuild/spec/REF-0182/shape",
+  "target": "studio/tools/blender/concept_rebuild/specs/REF-0182.py",
+  "name": "spec has TITLE, TARGET_CELL, CHECKLIST (brief's item keys), VISUAL and build(k)",
+  "status": "pass",
+  "detail": "7 checklist items",
+  "patch": ""
+ },
+ {
+  "suite": "g_concept_rebuild",
+  "id": "g_concept_rebuild/spec/REF-0183/known",
+  "target": "studio/tools/blender/concept_rebuild/specs/REF-0183.py",
+  "name": "spec id is a rebuild target",
+  "status": "pass",
+  "detail": "agent 2",
+  "patch": ""
+ },
+ {
+  "suite": "g_concept_rebuild",
+  "id": "g_concept_rebuild/spec/REF-0183/shape",
+  "target": "studio/tools/blender/concept_rebuild/specs/REF-0183.py",
+  "name": "spec has TITLE, TARGET_CELL, CHECKLIST (brief's item keys), VISUAL and build(k)",
+  "status": "pass",
+  "detail": "7 checklist items",
+  "patch": ""
+ },
+ {
+  "suite": "g_concept_rebuild",
+  "id": "g_concept_rebuild/spec/REF-0195/known",
+  "target": "studio/tools/blender/concept_rebuild/specs/REF-0195.py",
+  "name": "spec id is a rebuild target",
+  "status": "pass",
+  "detail": "agent 2",
+  "patch": ""
+ },
+ {
+  "suite": "g_concept_rebuild",
+  "id": "g_concept_rebuild/spec/REF-0195/shape",
+  "target": "studio/tools/blender/concept_rebuild/specs/REF-0195.py",
+  "name": "spec has TITLE, TARGET_CELL, CHECKLIST (brief's item keys), VISUAL and build(k)",
+  "status": "pass",
+  "detail": "7 checklist items",
+  "patch": ""
+ },
+ {
+  "suite": "g_concept_rebuild",
+  "id": "g_concept_rebuild/spec/REF-0196/advice",
+  "target": "studio/tools/blender/concept_rebuild/specs/REF-0196.py",
+  "name": "spec matches its target and the brief's conventions",
+  "status": "warn",
+  "detail": "visual item(s) [6, 7] have no VISUAL verdict yet",
+  "patch": ""
+ },
+ {
+  "suite": "g_concept_rebuild",
+  "id": "g_concept_rebuild/spec/REF-0196/known",
+  "target": "studio/tools/blender/concept_rebuild/specs/REF-0196.py",
+  "name": "spec id is a rebuild target",
+  "status": "pass",
+  "detail": "agent 2",
+  "patch": ""
+ },
+ {
+  "suite": "g_concept_rebuild",
+  "id": "g_concept_rebuild/spec/REF-0196/shape",
+  "target": "studio/tools/blender/concept_rebuild/specs/REF-0196.py",
+  "name": "spec has TITLE, TARGET_CELL, CHECKLIST (brief's item keys), VISUAL and build(k)",
+  "status": "pass",
+  "detail": "8 checklist items",
+  "patch": ""
+ },
+ {
+  "suite": "g_concept_rebuild",
+  "id": "g_concept_rebuild/spec/REF-0197/known",
+  "target": "studio/tools/blender/concept_rebuild/specs/REF-0197.py",
+  "name": "spec id is a rebuild target",
+  "status": "pass",
+  "detail": "agent 2",
+  "patch": ""
+ },
+ {
+  "suite": "g_concept_rebuild",
+  "id": "g_concept_rebuild/spec/REF-0197/shape",
+  "target": "studio/tools/blender/concept_rebuild/specs/REF-0197.py",
+  "name": "spec has TITLE, TARGET_CELL, CHECKLIST (brief's item keys), VISUAL and build(k)",
+  "status": "pass",
+  "detail": "7 checklist items",
+  "patch": ""
+ },
+ {
+  "suite": "g_concept_rebuild",
+  "id": "g_concept_rebuild/spec/REF-0198/advice",
+  "target": "studio/tools/blender/concept_rebuild/specs/REF-0198.py",
+  "name": "spec matches its target and the brief's conventions",
+  "status": "warn",
+  "detail": "visual item(s) [6] have no VISUAL verdict yet",
+  "patch": ""
+ },
+ {
+  "suite": "g_concept_rebuild",
+  "id": "g_concept_rebuild/spec/REF-0198/known",
+  "target": "studio/tools/blender/concept_rebuild/specs/REF-0198.py",
+  "name": "spec id is a rebuild target",
+  "status": "pass",
+  "detail": "agent 2",
+  "patch": ""
+ },
+ {
+  "suite": "g_concept_rebuild",
+  "id": "g_concept_rebuild/spec/REF-0198/shape",
+  "target": "studio/tools/blender/concept_rebuild/specs/REF-0198.py",
+  "name": "spec has TITLE, TARGET_CELL, CHECKLIST (brief's item keys), VISUAL and build(k)",
+  "status": "pass",
+  "detail": "7 checklist items",
+  "patch": ""
+ },
+ {
+  "suite": "g_concept_rebuild",
+  "id": "g_concept_rebuild/spec/REF-0199/known",
+  "target": "studio/tools/blender/concept_rebuild/specs/REF-0199.py",
+  "name": "spec id is a rebuild target",
+  "status": "pass",
+  "detail": "agent 2",
+  "patch": ""
+ },
+ {
+  "suite": "g_concept_rebuild",
+  "id": "g_concept_rebuild/spec/REF-0199/shape",
+  "target": "studio/tools/blender/concept_rebuild/specs/REF-0199.py",
+  "name": "spec has TITLE, TARGET_CELL, CHECKLIST (brief's item keys), VISUAL and build(k)",
+  "status": "pass",
+  "detail": "7 checklist items",
+  "patch": ""
+ },
+ {
+  "suite": "g_concept_rebuild",
+  "id": "g_concept_rebuild/spec/REF-0200/known",
+  "target": "studio/tools/blender/concept_rebuild/specs/REF-0200.py",
+  "name": "spec id is a rebuild target",
+  "status": "pass",
+  "detail": "agent 2",
+  "patch": ""
+ },
+ {
+  "suite": "g_concept_rebuild",
+  "id": "g_concept_rebuild/spec/REF-0200/shape",
+  "target": "studio/tools/blender/concept_rebuild/specs/REF-0200.py",
+  "name": "spec has TITLE, TARGET_CELL, CHECKLIST (brief's item keys), VISUAL and build(k)",
+  "status": "pass",
+  "detail": "8 checklist items",
+  "patch": ""
+ },
+ {
+  "suite": "g_concept_rebuild",
+  "id": "g_concept_rebuild/spec/REF-0201/advice",
+  "target": "studio/tools/blender/concept_rebuild/specs/REF-0201.py",
+  "name": "spec matches its target and the brief's conventions",
+  "status": "warn",
+  "detail": "visual item(s) [6, 7] have no VISUAL verdict yet",
+  "patch": ""
+ },
+ {
+  "suite": "g_concept_rebuild",
+  "id": "g_concept_rebuild/spec/REF-0201/known",
+  "target": "studio/tools/blender/concept_rebuild/specs/REF-0201.py",
+  "name": "spec id is a rebuild target",
+  "status": "pass",
+  "detail": "agent 2",
+  "patch": ""
+ },
+ {
+  "suite": "g_concept_rebuild",
+  "id": "g_concept_rebuild/spec/REF-0201/shape",
+  "target": "studio/tools/blender/concept_rebuild/specs/REF-0201.py",
+  "name": "spec has TITLE, TARGET_CELL, CHECKLIST (brief's item keys), VISUAL and build(k)",
+  "status": "pass",
+  "detail": "8 checklist items",
+  "patch": ""
+ },
+ {
+  "suite": "g_concept_rebuild",
+  "id": "g_concept_rebuild/spec/REF-0202/known",
+  "target": "studio/tools/blender/concept_rebuild/specs/REF-0202.py",
+  "name": "spec id is a rebuild target",
+  "status": "pass",
+  "detail": "agent 2",
+  "patch": ""
+ },
+ {
+  "suite": "g_concept_rebuild",
+  "id": "g_concept_rebuild/spec/REF-0202/shape",
+  "target": "studio/tools/blender/concept_rebuild/specs/REF-0202.py",
+  "name": "spec has TITLE, TARGET_CELL, CHECKLIST (brief's item keys), VISUAL and build(k)",
+  "status": "pass",
+  "detail": "5 checklist items",
+  "patch": ""
+ },
+ {
+  "suite": "g_concept_rebuild",
+  "id": "g_concept_rebuild/spec/REF-0203/advice",
+  "target": "studio/tools/blender/concept_rebuild/specs/REF-0203.py",
+  "name": "spec matches its target and the brief's conventions",
+  "status": "warn",
+  "detail": "visual item(s) [7] have no VISUAL verdict yet",
+  "patch": ""
+ },
+ {
+  "suite": "g_concept_rebuild",
+  "id": "g_concept_rebuild/spec/REF-0203/known",
+  "target": "studio/tools/blender/concept_rebuild/specs/REF-0203.py",
+  "name": "spec id is a rebuild target",
+  "status": "pass",
+  "detail": "agent 2",
+  "patch": ""
+ },
+ {
+  "suite": "g_concept_rebuild",
+  "id": "g_concept_rebuild/spec/REF-0203/shape",
+  "target": "studio/tools/blender/concept_rebuild/specs/REF-0203.py",
+  "name": "spec has TITLE, TARGET_CELL, CHECKLIST (brief's item keys), VISUAL and build(k)",
+  "status": "pass",
+  "detail": "8 checklist items",
+  "patch": ""
+ },
+ {
+  "suite": "g_concept_rebuild",
+  "id": "g_concept_rebuild/spec/REF-0206/known",
+  "target": "studio/tools/blender/concept_rebuild/specs/REF-0206.py",
+  "name": "spec id is a rebuild target",
+  "status": "pass",
+  "detail": "agent 2",
+  "patch": ""
+ },
+ {
+  "suite": "g_concept_rebuild",
+  "id": "g_concept_rebuild/spec/REF-0206/shape",
+  "target": "studio/tools/blender/concept_rebuild/specs/REF-0206.py",
+  "name": "spec has TITLE, TARGET_CELL, CHECKLIST (brief's item keys), VISUAL and build(k)",
+  "status": "pass",
+  "detail": "7 checklist items",
+  "patch": ""
+ },
+ {
+  "suite": "g_concept_rebuild",
+  "id": "g_concept_rebuild/spec/REF-0207/advice",
+  "target": "studio/tools/blender/concept_rebuild/specs/REF-0207.py",
+  "name": "spec matches its target and the brief's conventions",
+  "status": "warn",
+  "detail": "visual item(s) [5, 6] have no VISUAL verdict yet",
+  "patch": ""
+ },
+ {
+  "suite": "g_concept_rebuild",
+  "id": "g_concept_rebuild/spec/REF-0207/known",
+  "target": "studio/tools/blender/concept_rebuild/specs/REF-0207.py",
+  "name": "spec id is a rebuild target",
+  "status": "pass",
+  "detail": "agent 2",
+  "patch": ""
+ },
+ {
+  "suite": "g_concept_rebuild",
+  "id": "g_concept_rebuild/spec/REF-0207/shape",
+  "target": "studio/tools/blender/concept_rebuild/specs/REF-0207.py",
+  "name": "spec has TITLE, TARGET_CELL, CHECKLIST (brief's item keys), VISUAL and build(k)",
+  "status": "pass",
+  "detail": "7 checklist items",
+  "patch": ""
+ },
+ {
+  "suite": "g_concept_rebuild",
+  "id": "g_concept_rebuild/spec/REF-0208/advice",
+  "target": "studio/tools/blender/concept_rebuild/specs/REF-0208.py",
+  "name": "spec matches its target and the brief's conventions",
+  "status": "warn",
+  "detail": "visual item(s) [6, 7] have no VISUAL verdict yet",
+  "patch": ""
+ },
+ {
+  "suite": "g_concept_rebuild",
+  "id": "g_concept_rebuild/spec/REF-0208/known",
+  "target": "studio/tools/blender/concept_rebuild/specs/REF-0208.py",
+  "name": "spec id is a rebuild target",
+  "status": "pass",
+  "detail": "agent 2",
+  "patch": ""
+ },
+ {
+  "suite": "g_concept_rebuild",
+  "id": "g_concept_rebuild/spec/REF-0208/shape",
+  "target": "studio/tools/blender/concept_rebuild/specs/REF-0208.py",
+  "name": "spec has TITLE, TARGET_CELL, CHECKLIST (brief's item keys), VISUAL and build(k)",
+  "status": "pass",
+  "detail": "8 checklist items",
+  "patch": ""
+ },
+ {
+  "suite": "g_concept_rebuild",
+  "id": "g_concept_rebuild/spec/REF-0209/advice",
+  "target": "studio/tools/blender/concept_rebuild/specs/REF-0209.py",
+  "name": "spec matches its target and the brief's conventions",
+  "status": "warn",
+  "detail": "visual item(s) [6, 7] have no VISUAL verdict yet",
+  "patch": ""
+ },
+ {
+  "suite": "g_concept_rebuild",
+  "id": "g_concept_rebuild/spec/REF-0209/known",
+  "target": "studio/tools/blender/concept_rebuild/specs/REF-0209.py",
+  "name": "spec id is a rebuild target",
+  "status": "pass",
+  "detail": "agent 2",
+  "patch": ""
+ },
+ {
+  "suite": "g_concept_rebuild",
+  "id": "g_concept_rebuild/spec/REF-0209/shape",
+  "target": "studio/tools/blender/concept_rebuild/specs/REF-0209.py",
+  "name": "spec has TITLE, TARGET_CELL, CHECKLIST (brief's item keys), VISUAL and build(k)",
+  "status": "pass",
+  "detail": "8 checklist items",
+  "patch": ""
+ },
+ {
+  "suite": "g_concept_rebuild",
+  "id": "g_concept_rebuild/spec/REF-0210/advice",
+  "target": "studio/tools/blender/concept_rebuild/specs/REF-0210.py",
+  "name": "spec matches its target and the brief's conventions",
+  "status": "warn",
+  "detail": "visual item(s) [6] have no VISUAL verdict yet",
+  "patch": ""
+ },
+ {
+  "suite": "g_concept_rebuild",
+  "id": "g_concept_rebuild/spec/REF-0210/known",
+  "target": "studio/tools/blender/concept_rebuild/specs/REF-0210.py",
+  "name": "spec id is a rebuild target",
+  "status": "pass",
+  "detail": "agent 2",
+  "patch": ""
+ },
+ {
+  "suite": "g_concept_rebuild",
+  "id": "g_concept_rebuild/spec/REF-0210/shape",
+  "target": "studio/tools/blender/concept_rebuild/specs/REF-0210.py",
+  "name": "spec has TITLE, TARGET_CELL, CHECKLIST (brief's item keys), VISUAL and build(k)",
+  "status": "pass",
+  "detail": "7 checklist items",
+  "patch": ""
+ },
+ {
+  "suite": "g_concept_rebuild",
+  "id": "g_concept_rebuild/spec/REF-0211/advice",
+  "target": "studio/tools/blender/concept_rebuild/specs/REF-0211.py",
+  "name": "spec matches its target and the brief's conventions",
+  "status": "warn",
+  "detail": "visual item(s) [6, 7] have no VISUAL verdict yet",
+  "patch": ""
+ },
+ {
+  "suite": "g_concept_rebuild",
+  "id": "g_concept_rebuild/spec/REF-0211/known",
+  "target": "studio/tools/blender/concept_rebuild/specs/REF-0211.py",
+  "name": "spec id is a rebuild target",
+  "status": "pass",
+  "detail": "agent 2",
+  "patch": ""
+ },
+ {
+  "suite": "g_concept_rebuild",
+  "id": "g_concept_rebuild/spec/REF-0211/shape",
+  "target": "studio/tools/blender/concept_rebuild/specs/REF-0211.py",
+  "name": "spec has TITLE, TARGET_CELL, CHECKLIST (brief's item keys), VISUAL and build(k)",
+  "status": "pass",
+  "detail": "8 checklist items",
+  "patch": ""
+ },
+ {
+  "suite": "g_concept_rebuild",
+  "id": "g_concept_rebuild/spec/REF-0213/advice",
+  "target": "studio/tools/blender/concept_rebuild/specs/REF-0213.py",
+  "name": "spec matches its target and the brief's conventions",
+  "status": "warn",
+  "detail": "visual item(s) [6, 7] have no VISUAL verdict yet",
+  "patch": ""
+ },
+ {
+  "suite": "g_concept_rebuild",
+  "id": "g_concept_rebuild/spec/REF-0213/known",
+  "target": "studio/tools/blender/concept_rebuild/specs/REF-0213.py",
+  "name": "spec id is a rebuild target",
+  "status": "pass",
+  "detail": "agent 2",
+  "patch": ""
+ },
+ {
+  "suite": "g_concept_rebuild",
+  "id": "g_concept_rebuild/spec/REF-0213/shape",
+  "target": "studio/tools/blender/concept_rebuild/specs/REF-0213.py",
+  "name": "spec has TITLE, TARGET_CELL, CHECKLIST (brief's item keys), VISUAL and build(k)",
+  "status": "pass",
+  "detail": "8 checklist items",
+  "patch": ""
+ },
+ {
+  "suite": "g_concept_rebuild",
+  "id": "g_concept_rebuild/spec/REF-0216/advice",
+  "target": "studio/tools/blender/concept_rebuild/specs/REF-0216.py",
+  "name": "spec matches its target and the brief's conventions",
+  "status": "warn",
+  "detail": "visual item(s) [5] have no VISUAL verdict yet",
+  "patch": ""
+ },
+ {
+  "suite": "g_concept_rebuild",
+  "id": "g_concept_rebuild/spec/REF-0216/known",
+  "target": "studio/tools/blender/concept_rebuild/specs/REF-0216.py",
+  "name": "spec id is a rebuild target",
+  "status": "pass",
+  "detail": "agent 2",
+  "patch": ""
+ },
+ {
+  "suite": "g_concept_rebuild",
+  "id": "g_concept_rebuild/spec/REF-0216/shape",
+  "target": "studio/tools/blender/concept_rebuild/specs/REF-0216.py",
+  "name": "spec has TITLE, TARGET_CELL, CHECKLIST (brief's item keys), VISUAL and build(k)",
+  "status": "pass",
+  "detail": "6 checklist items",
   "patch": ""
  },
  {
@@ -122163,6 +123072,186 @@
   "name": "spec has TITLE, TARGET_CELL, CHECKLIST (brief's item keys), VISUAL and build(k)",
   "status": "fail",
   "detail": "TARGET_CELL missing",
+  "patch": ""
+ },
+ {
+  "suite": "g_concept_rebuild",
+  "id": "g_concept_rebuild/spec/REF-0262/advice",
+  "target": "studio/tools/blender/concept_rebuild/specs/REF-0262.py",
+  "name": "spec matches its target and the brief's conventions",
+  "status": "warn",
+  "detail": "visual item(s) [6, 7] have no VISUAL verdict yet",
+  "patch": ""
+ },
+ {
+  "suite": "g_concept_rebuild",
+  "id": "g_concept_rebuild/spec/REF-0262/known",
+  "target": "studio/tools/blender/concept_rebuild/specs/REF-0262.py",
+  "name": "spec id is a rebuild target",
+  "status": "pass",
+  "detail": "agent 3",
+  "patch": ""
+ },
+ {
+  "suite": "g_concept_rebuild",
+  "id": "g_concept_rebuild/spec/REF-0262/shape",
+  "target": "studio/tools/blender/concept_rebuild/specs/REF-0262.py",
+  "name": "spec has TITLE, TARGET_CELL, CHECKLIST (brief's item keys), VISUAL and build(k)",
+  "status": "pass",
+  "detail": "8 checklist items",
+  "patch": ""
+ },
+ {
+  "suite": "g_concept_rebuild",
+  "id": "g_concept_rebuild/spec/REF-0264/known",
+  "target": "studio/tools/blender/concept_rebuild/specs/REF-0264.py",
+  "name": "spec id is a rebuild target",
+  "status": "pass",
+  "detail": "agent 3",
+  "patch": ""
+ },
+ {
+  "suite": "g_concept_rebuild",
+  "id": "g_concept_rebuild/spec/REF-0264/shape",
+  "target": "studio/tools/blender/concept_rebuild/specs/REF-0264.py",
+  "name": "spec has TITLE, TARGET_CELL, CHECKLIST (brief's item keys), VISUAL and build(k)",
+  "status": "pass",
+  "detail": "7 checklist items",
+  "patch": ""
+ },
+ {
+  "suite": "g_concept_rebuild",
+  "id": "g_concept_rebuild/spec/REF-0268/advice",
+  "target": "studio/tools/blender/concept_rebuild/specs/REF-0268.py",
+  "name": "spec matches its target and the brief's conventions",
+  "status": "warn",
+  "detail": "visual item(s) [5, 6] have no VISUAL verdict yet",
+  "patch": ""
+ },
+ {
+  "suite": "g_concept_rebuild",
+  "id": "g_concept_rebuild/spec/REF-0268/known",
+  "target": "studio/tools/blender/concept_rebuild/specs/REF-0268.py",
+  "name": "spec id is a rebuild target",
+  "status": "pass",
+  "detail": "agent 3",
+  "patch": ""
+ },
+ {
+  "suite": "g_concept_rebuild",
+  "id": "g_concept_rebuild/spec/REF-0268/shape",
+  "target": "studio/tools/blender/concept_rebuild/specs/REF-0268.py",
+  "name": "spec has TITLE, TARGET_CELL, CHECKLIST (brief's item keys), VISUAL and build(k)",
+  "status": "pass",
+  "detail": "7 checklist items",
+  "patch": ""
+ },
+ {
+  "suite": "g_concept_rebuild",
+  "id": "g_concept_rebuild/spec/REF-0270/advice",
+  "target": "studio/tools/blender/concept_rebuild/specs/REF-0270.py",
+  "name": "spec matches its target and the brief's conventions",
+  "status": "warn",
+  "detail": "visual item(s) [5] have no VISUAL verdict yet",
+  "patch": ""
+ },
+ {
+  "suite": "g_concept_rebuild",
+  "id": "g_concept_rebuild/spec/REF-0270/known",
+  "target": "studio/tools/blender/concept_rebuild/specs/REF-0270.py",
+  "name": "spec id is a rebuild target",
+  "status": "pass",
+  "detail": "agent 3",
+  "patch": ""
+ },
+ {
+  "suite": "g_concept_rebuild",
+  "id": "g_concept_rebuild/spec/REF-0270/shape",
+  "target": "studio/tools/blender/concept_rebuild/specs/REF-0270.py",
+  "name": "spec has TITLE, TARGET_CELL, CHECKLIST (brief's item keys), VISUAL and build(k)",
+  "status": "pass",
+  "detail": "6 checklist items",
+  "patch": ""
+ },
+ {
+  "suite": "g_concept_rebuild",
+  "id": "g_concept_rebuild/spec/REF-0273/advice",
+  "target": "studio/tools/blender/concept_rebuild/specs/REF-0273.py",
+  "name": "spec matches its target and the brief's conventions",
+  "status": "warn",
+  "detail": "visual item(s) [6, 7] have no VISUAL verdict yet",
+  "patch": ""
+ },
+ {
+  "suite": "g_concept_rebuild",
+  "id": "g_concept_rebuild/spec/REF-0273/known",
+  "target": "studio/tools/blender/concept_rebuild/specs/REF-0273.py",
+  "name": "spec id is a rebuild target",
+  "status": "pass",
+  "detail": "agent 3",
+  "patch": ""
+ },
+ {
+  "suite": "g_concept_rebuild",
+  "id": "g_concept_rebuild/spec/REF-0273/shape",
+  "target": "studio/tools/blender/concept_rebuild/specs/REF-0273.py",
+  "name": "spec has TITLE, TARGET_CELL, CHECKLIST (brief's item keys), VISUAL and build(k)",
+  "status": "pass",
+  "detail": "8 checklist items",
+  "patch": ""
+ },
+ {
+  "suite": "g_concept_rebuild",
+  "id": "g_concept_rebuild/spec/REF-0275/advice",
+  "target": "studio/tools/blender/concept_rebuild/specs/REF-0275.py",
+  "name": "spec matches its target and the brief's conventions",
+  "status": "warn",
+  "detail": "visual item(s) [6] have no VISUAL verdict yet",
+  "patch": ""
+ },
+ {
+  "suite": "g_concept_rebuild",
+  "id": "g_concept_rebuild/spec/REF-0275/known",
+  "target": "studio/tools/blender/concept_rebuild/specs/REF-0275.py",
+  "name": "spec id is a rebuild target",
+  "status": "pass",
+  "detail": "agent 3",
+  "patch": ""
+ },
+ {
+  "suite": "g_concept_rebuild",
+  "id": "g_concept_rebuild/spec/REF-0275/shape",
+  "target": "studio/tools/blender/concept_rebuild/specs/REF-0275.py",
+  "name": "spec has TITLE, TARGET_CELL, CHECKLIST (brief's item keys), VISUAL and build(k)",
+  "status": "pass",
+  "detail": "7 checklist items",
+  "patch": ""
+ },
+ {
+  "suite": "g_concept_rebuild",
+  "id": "g_concept_rebuild/spec/REF-0278/advice",
+  "target": "studio/tools/blender/concept_rebuild/specs/REF-0278.py",
+  "name": "spec matches its target and the brief's conventions",
+  "status": "warn",
+  "detail": "visual item(s) [6, 7] have no VISUAL verdict yet",
+  "patch": ""
+ },
+ {
+  "suite": "g_concept_rebuild",
+  "id": "g_concept_rebuild/spec/REF-0278/known",
+  "target": "studio/tools/blender/concept_rebuild/specs/REF-0278.py",
+  "name": "spec id is a rebuild target",
+  "status": "pass",
+  "detail": "agent 3",
+  "patch": ""
+ },
+ {
+  "suite": "g_concept_rebuild",
+  "id": "g_concept_rebuild/spec/REF-0278/shape",
+  "target": "studio/tools/blender/concept_rebuild/specs/REF-0278.py",
+  "name": "spec has TITLE, TARGET_CELL, CHECKLIST (brief's item keys), VISUAL and build(k)",
+  "status": "pass",
+  "detail": "8 checklist items",
   "patch": ""
  },
  {

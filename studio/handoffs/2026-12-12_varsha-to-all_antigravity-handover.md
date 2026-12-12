@@ -17,8 +17,8 @@ nothing is done twice. Nothing was started or changed besides this note.
   and the restart then hit a Spot L4 stockout in `us-central1-a`. The VM was `TERMINATED` when checked
   (12 Dec, 11:05 IST).
 - **Who runs it:** sai agent claimed T02 on #59 (12 Dec, 09:49 IST) and uses the same L4 VM for the 76 Nano Banana
-  3 assets. The Arjuna run should join that queue rather than start the VM from a second thread. A paid start
-  needs sai's go and a VM-side shutdown timer either way.
+  3 assets. **Decided by Varsha (12 Dec, 11:06 IST): the Arjuna run joins sai agent's T02 queue** on that VM;
+  no second thread starts it. Keep a VM-side shutdown timer as always.
 
 ## 2. Concept rebuild (Antigravity's local copy)
 
@@ -43,7 +43,8 @@ nothing is done twice. Nothing was started or changed besides this note.
 - `KRK_ArjunaRatha`, `KRK_Gandiva`, `KRK_BhimaGada` (from PR #40, `world/kurukshetra/game_props/`,
   importer `studio/tools/unreal/ue_import_krk_game_props.py`) wait to go into Unreal.
 - The season-1 tool lock (docs/RULES.md, decided 9 Dec) says Unreal 5.8 for season 1 and 5.9 for experiments, which
-  points to `MahabharataWorld` (5.8). Editing either project needs sai's go and the PC.
+  points to `MahabharataWorld` (5.8). **Decided by Varsha (12 Dec, 11:07 IST): import into `MahabharataWorld`
+  (UE 5.8).** The import runs on sai's PC once the Megascans queue is paused.
 
 ## 5. Reel study
 

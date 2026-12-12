@@ -17,13 +17,17 @@ CHECKLIST = [
     dict(item="Dense hypnotic ornament, 100% sculptural texture", src="vfx / story", visual=True),
 ]
 TARGET_CELL = (7, 3)
-VISUAL = {}
+VISUAL = {
+    4: "partial: warm sun rakes from the left with soft micro-shadows; shadows too soft and even to read as harsh",
+    5: "pass: warm cream sandstone and pale ochre dominate like the reel cell; moss flecks faint, crevices brown not charcoal",
+    6: "partial: tiered niches fill the frame but figures read as repeated simple dolls, far less ornament than the reel",
+}
 
 
 def build(k):
     import _agent4 as a4
     from mathutils import Vector
-    k.render_setup(samples=20, style="photoreal", exposure=0.6)
+    k.render_setup(samples=20, style="photoreal", exposure=1.0)
     k.world_sky(zenith=(0.35, 0.4, 0.5), horizon=(0.5, 0.45, 0.38), strength=0.25)
     stone = k.mat_noise("cream_sandstone", (0.42, 0.33, 0.18), (0.72, 0.6, 0.38), scale=9, rough=0.85, bump=0.9, detail=10)
     moss = k.mat_noise("moss_stone", (0.22, 0.22, 0.1), (0.55, 0.48, 0.3), scale=5, rough=0.9, bump=1.0)
@@ -44,7 +48,7 @@ def build(k):
         parts, ap = [], []
         while x < 11.0:
             fac.append(k.box(f"niche{ti}_{int(x * 10)}", (step * 0.8, 0.3, s * 1.15), (x, 0.0, z + 0.11 + s * 0.575),
-                             k.mat("niche_back", (0.25, 0.19, 0.1), rough=1.0)))
+                             k.mat_noise("niche_back", (0.3, 0.24, 0.12), (0.55, 0.45, 0.26), scale=6, rough=0.9, bump=0.8)))
             fs = s * rnd.uniform(0.95, 1.05)
             parts += a4.figurine(k, (x, -0.25, z + 0.11), fs, stone, rnd, name=f"d{ti}_{int(x * 10)}")
             for sx in (-1, 1):
@@ -64,7 +68,7 @@ def build(k):
     for o in arc:
         k.tag(o, "arches")
     # harsh raking sun from the left, grazing along the wall; weak cool skylight fill
-    k.sun(azimuth=-75, elevation=35, color=(1.0, 0.86, 0.62), strength=10.0, angle=0.5)
-    k.light("AREA", (0, -14, 6), color=(0.55, 0.62, 0.8), energy=350, size=14, target=(0, 0, 4))
+    k.sun(azimuth=-55, elevation=40, color=(1.0, 0.86, 0.6), strength=9.0, angle=0.5)
+    k.light("AREA", (0, -14, 6), color=(0.55, 0.62, 0.8), energy=900, size=14, target=(0, 0, 4))
     k.camera((0.3, -18, 2.4), (0.3, 0, 4.2), lens=50)
-    k.post(vignette=0.2, contrast=14, saturation=1.05)
+    k.post(vignette=0.15, contrast=10, saturation=1.1, tint=(1.0, 0.9, 0.6, 0.15))

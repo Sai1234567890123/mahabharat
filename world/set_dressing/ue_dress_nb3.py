@@ -25,6 +25,7 @@ CFG = json.load(open(os.path.join(HERE, "dress_config.json")))
 CLEAN = CFG["clean_dir"]
 REPORT = json.load(open(os.path.join(CLEAN, "report.json")))
 DEST = "/Game/Props/NB3"
+GROUND_LABELS = set()
 LOG = open(os.path.join(HERE, "logs", "ue_dress.log"), "a", encoding="utf-8")
 
 eal = unreal.EditorAssetLibrary
@@ -63,7 +64,10 @@ def import_all():
             t.replace_existing = True
             t.save = True
             todo.append((rid, t))
-    log(f"importing {len(todo)} props")
+    cap = int(os.environ.get("NB3_MAX_IMPORTS", "0") or 0)
+    log(f"importing {len(todo)} props" + (f", {cap} this session" if cap else ""))
+    if cap:
+        todo = todo[:cap]
     tools = unreal.AssetToolsHelpers.get_asset_tools()
     for i in range(0, len(todo), 10):  # small chunks keep memory down on the 8 GB PC
         chunk = todo[i:i + 10]
@@ -103,6 +107,27 @@ def ground_at(x, y, top=60000.0, bottom=-20000.0, ignore=()):
     return z, actor
 
 
+HEIGHTS = None
+
+
+def grid_ground(x, y):
+    """Height in cm from a build_kit.py terrain_heights.json grid (Blender coordinates, Y flipped)."""
+    h = HEIGHTS
+    fx = min(max((x / 100 - h["x0_m"]) / h["res_m"], 0), h["nx"] - 1.001)
+    fy = min(max((-y / 100 - h["y0_m"]) / h["res_m"], 0), h["ny"] - 1.001)
+    i, j = int(fx), int(fy)
+    u, v = fx - i, fy - j
+    c = h["cm"]
+    return (c[j][i] * (1 - u) + c[j][i + 1] * u) * (1 - v) + (c[j + 1][i] * (1 - u) + c[j + 1][i + 1] * u) * v
+
+
+def ground_or_grid(x, y):
+    g = ground_at(x, y)
+    if g is None and HEIGHTS is not None:
+        return grid_ground(x, y), None
+    return g
+
+
 def free_spot(x, y, z, half, ground_actor, ignore):
     """True when a box of half-extents `half` (cm) standing on z touches nothing but the ground."""
     centre = unreal.Vector(x, y, z + half[2] + 15.0)
@@ -110,7 +135,7 @@ def free_spot(x, y, z, half, ground_actor, ignore):
     hits = unreal.SystemLibrary.box_overlap_actors(world(), centre, unreal.Vector(*half), types, None, list(ignore))
     hits = hits[1] if isinstance(hits, tuple) else hits
     for a in hits or []:
-        if a != ground_actor:
+        if a != ground_actor and a.get_actor_label() not in GROUND_LABELS:
             return False
     return True
 
@@ -143,6 +168,9 @@ def dress_level(lv):
     for a in actor_sub.get_all_level_actors():
         if a.get_actor_label().startswith("NB3_"):
             actor_sub.destroy_actor(a)
+    global HEIGHTS, GROUND_LABELS
+    HEIGHTS = json.load(open(lv["heights"])) if lv.get("heights") else None
+    GROUND_LABELS = set(lv.get("ground_labels", []))
     rng = random.Random(lv.get("seed", 7))
     meshes = {}
     for rid in {r for g in lv["groups"] for r in g["ids"]}:
@@ -160,14 +188,18 @@ def dress_level(lv):
         loc, rot = cam.get_actor_location(), cam.get_actor_rotation()
         half_fov = math.radians(cam_fov(cam)) * 0.42
         cam_here = []
-        gc = ground_at(loc.x, loc.y)
+        group_pts = {}
+        gc = ground_or_grid(loc.x, loc.y)
         cam_h = (loc.z - gc[0]) / 100 if gc else 0.0
         for g in lv["groups"]:
             ids = [r for r in g["ids"] if r in meshes]
             if not ids:
                 continue
             dmin, dmax = g["dist_m"]
-            if cam_h > 15:  # high establishing shot: small near props would sit under the frame
+            around = g.get("around")  # scatter round props already placed by another group in this view
+            if around and not group_pts.get(around):
+                continue
+            if cam_h > 15 and not around:  # high establishing shot: small near props would sit under the frame
                 if dmax < 40:
                     continue
                 dmin, dmax = dmin * 3, dmax * 3
@@ -177,9 +209,14 @@ def dress_level(lv):
                 lay = g.get("lay", False)
                 for _try in range(25):
                     dist = rng.uniform(dmin, dmax) * 100
-                    ang = math.radians(rot.yaw) + rng.uniform(-half_fov, half_fov)
-                    x, y = loc.x + dist * math.cos(ang), loc.y + dist * math.sin(ang)
-                    gh = ground_at(x, y)
+                    if around:
+                        c0 = rng.choice(group_pts[around])
+                        ang = rng.uniform(0, 2 * math.pi)
+                        x, y = c0[0] + dist * math.cos(ang), c0[1] + dist * math.sin(ang)
+                    else:
+                        ang = math.radians(rot.yaw) + rng.uniform(-half_fov, half_fov)
+                        x, y = loc.x + dist * math.cos(ang), loc.y + dist * math.sin(ang)
+                    gh = ground_or_grid(x, y)
                     if gh is None:
                         continue
                     z, gact = gh
@@ -197,24 +234,47 @@ def dress_level(lv):
                     placed.append({"id": rid, "cam": cam.get_actor_label(), "group": g["name"],
                                    "loc": [round(x), round(y), round(z)]})
                     cam_here.append((x, y, z))
+                    group_pts.setdefault(g["name"], []).append((x, y, z))
                     break
+        n_close = lv.get("closeups", 1)
         if cam_here:
-            # close-up camera on the point nearest the camera's mid-range cluster
-            cx = sum(p[0] for p in cam_here) / len(cam_here)
-            cy = sum(p[1] for p in cam_here) / len(cam_here)
-            near = min(cam_here, key=lambda p: (p[0] - cx) ** 2 + (p[1] - cy) ** 2)
-            clusters.append((cam, near))
+            # close-ups on points spread through the view: sort by distance, take evenly spaced ones
+            pts = sorted(cam_here, key=lambda p: (p[0] - loc.x) ** 2 + (p[1] - loc.y) ** 2)
+            for k in range(min(n_close, len(pts))):
+                clusters.append((cam, pts[int((k + 0.5) * len(pts) / n_close)]))
         log(f"  {cam.get_actor_label()}: placed {len(cam_here)}")
-    for i, (cam, p) in enumerate(clusters):
-        yaw = cam.get_actor_rotation().yaw
-        back = 900.0
-        cx, cy = p[0] - back * math.cos(math.radians(yaw)), p[1] - back * math.sin(math.radians(yaw))
-        gh = ground_at(cx, cy)
-        cz = (gh[0] if gh else p[2]) + 170.0
+    n = 0
+    for cam, p in clusters:
+        base = cam.get_actor_rotation().yaw
+        best = None
+        for back in (900.0, 1300.0, 600.0):
+            for dyaw in (0, 30, -30, 60, -60, 90, -90, 135, -135, 180):
+                yaw = base + dyaw
+                cx, cy = p[0] - back * math.cos(math.radians(yaw)), p[1] - back * math.sin(math.radians(yaw))
+                gh = ground_or_grid(cx, cy)
+                cz = (gh[0] if gh else p[2]) + 170.0
+                tgt = unreal.Vector(p[0], p[1], p[2] + 80)
+                if not free_spot(cx, cy, cz - 60, [60, 60, 60], gh[1] if gh else None, []):
+                    continue  # camera would sit inside something
+                hit = unreal.SystemLibrary.line_trace_single(world(), unreal.Vector(cx, cy, cz), tgt,
+                                                            unreal.TraceTypeQuery.TRACE_TYPE_QUERY1, True, [],
+                                                            unreal.DrawDebugTrace.NONE, True)
+                t = hit.to_tuple() if hit else None
+                if t and t[0] and t[9] and not t[9].get_actor_label().startswith("NB3_"):
+                    continue  # view blocked
+                best = (cx, cy, cz, yaw, back, p)
+                break
+            if best:
+                break
+        if not best:
+            log(f"  no clear close-up near {p}")
+            continue
+        cx, cy, cz, yaw, back, p = best
         pitch = math.degrees(math.atan2(p[2] + 80 - cz, back))
+        n += 1
         c = actor_sub.spawn_actor_from_class(unreal.CineCameraActor, unreal.Vector(cx, cy, cz),
                                              unreal.Rotator(roll=0, pitch=pitch, yaw=yaw))
-        c.set_actor_label(f"NB3_CAM_{lv['short']}_{i + 1:02d}")
+        c.set_actor_label(f"NB3_CAM_{lv['short']}_{n:02d}")
         c.set_folder_path("NB3/Cameras")
         c.get_cine_camera_component().set_editor_property("current_focal_length", 28.0)
     level_sub.save_current_level()
@@ -226,8 +286,9 @@ def main():
     try:
         if not CFG.get("skip_import"):
             import_all()
-        for lv in CFG["levels"]:
-            dress_level(lv)
+        if not os.environ.get("NB3_IMPORT_ONLY"):
+            for lv in CFG["levels"]:
+                dress_level(lv)
         log("DONE")
     except Exception:
         log("ERROR " + traceback.format_exc())

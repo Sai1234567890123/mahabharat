@@ -2,24 +2,334 @@
  "clean_dir": "C:/Users/dharm/MahabharatBuild/set_dressing/clean",
  "quit": true,
  "levels": [
-  {"map": "/Game/Kurukshetra/L_Kurukshetra", "short": "KRK", "seed": 1801, "groups": [
-   {"name": "Debris", "count": 14, "dist_m": [4, 30], "ids": ["A081","A082","A083","A193","A197","A198","A192","A022","A012","A115"]},
-   {"name": "Weapons", "count": 10, "dist_m": [3, 20], "lay": true, "ids": ["A001","A002","A006","A007","A009","A010","A101","A102","A103","A105","A106","A107","A104","A003","A004"]},
-   {"name": "Armour", "count": 6, "dist_m": [3, 15], "ids": ["A110","A111","A113","A114","A020"]},
-   {"name": "Chariots", "count": 4, "dist_m": [15, 60], "ids": ["A023","A021","A119","A120","A121","A122","A125","A126"]},
-   {"name": "Camp", "count": 8, "dist_m": [10, 50], "ids": ["A026","A116","A117","A016","A196","A200","A148","A059","A014","A161","A163"]},
-   {"name": "Standards", "count": 4, "dist_m": [30, 120], "ids": ["A024","A025","A199","A174","A173"]},
-   {"name": "Nature", "count": 10, "dist_m": [10, 150], "ids": ["A072","A185","A074","A077","A078","A080","A187","A062"]},
-   {"name": "Fauna", "count": 5, "dist_m": [8, 50], "ids": ["A136","A133","A137","A031","A127","A032"]},
-   {"name": "Soldiers", "count": 6, "dist_m": [10, 40], "ids": ["A084","A085","A086"]},
-   {"name": "Huts", "count": 2, "dist_m": [60, 200], "ids": ["A057","A058","A071"]}
-  ]},
-  {"map": "/Game/Hastinapur/L_Hastinapur", "short": "HST", "seed": 1013, "groups": [
-   {"name": "Landmarks", "count": 4, "dist_m": [40, 200], "ids": ["A043","A044","A045","A046","A047","A048","A052","A060","A063","A169","A049","A056"]},
-   {"name": "Structures", "count": 8, "dist_m": [12, 60], "ids": ["A041","A042","A050","A051","A053","A054","A055","A064","A065","A166","A167","A168","A170","A171","A175","A176"]},
-   {"name": "Props", "count": 16, "dist_m": [3, 20], "ids": ["A013","A014","A015","A017","A139","A140","A141","A142","A143","A144","A146","A147","A148","A149","A150","A152","A153","A154","A155","A157","A158","A159","A160","A161","A172","A018","A027","A011","A118"]},
-   {"name": "Plants", "count": 10, "dist_m": [10, 120], "ids": ["A071","A073","A079","A182","A183","A075","A076","A186","A188","A190"]},
-   {"name": "Fauna", "count": 6, "dist_m": [6, 40], "ids": ["A036","A037","A038","A128","A130","A134","A135"]}
-  ]}
+  {
+   "map": "/Game/Kurukshetra/L_Kurukshetra",
+   "short": "KRK",
+   "seed": 1801,
+   "groups": [
+    {
+     "name": "Debris",
+     "count": 14,
+     "dist_m": [
+      4,
+      30
+     ],
+     "ids": [
+      "A081",
+      "A082",
+      "A083",
+      "A193",
+      "A197",
+      "A198",
+      "A192",
+      "A022",
+      "A012",
+      "A115"
+     ]
+    },
+    {
+     "name": "Weapons",
+     "count": 10,
+     "dist_m": [
+      3,
+      20
+     ],
+     "lay": true,
+     "ids": [
+      "A001",
+      "A002",
+      "A006",
+      "A007",
+      "A009",
+      "A010",
+      "A101",
+      "A102",
+      "A103",
+      "A105",
+      "A106",
+      "A107",
+      "A104",
+      "A003",
+      "A004"
+     ]
+    },
+    {
+     "name": "Armour",
+     "count": 6,
+     "dist_m": [
+      3,
+      15
+     ],
+     "ids": [
+      "A110",
+      "A111",
+      "A113",
+      "A114",
+      "A020"
+     ]
+    },
+    {
+     "name": "Chariots",
+     "count": 4,
+     "dist_m": [
+      15,
+      60
+     ],
+     "ids": [
+      "A023",
+      "A021",
+      "A119",
+      "A120",
+      "A121",
+      "A122",
+      "A125",
+      "A126"
+     ]
+    },
+    {
+     "name": "Camp",
+     "count": 8,
+     "dist_m": [
+      10,
+      50
+     ],
+     "ids": [
+      "A026",
+      "A116",
+      "A117",
+      "A016",
+      "A196",
+      "A200",
+      "A148",
+      "A059",
+      "A014",
+      "A161",
+      "A163"
+     ]
+    },
+    {
+     "name": "Standards",
+     "count": 4,
+     "dist_m": [
+      30,
+      120
+     ],
+     "ids": [
+      "A024",
+      "A025",
+      "A199",
+      "A174",
+      "A173"
+     ]
+    },
+    {
+     "name": "Nature",
+     "count": 10,
+     "dist_m": [
+      10,
+      150
+     ],
+     "ids": [
+      "A072",
+      "A185",
+      "A074",
+      "A077",
+      "A078",
+      "A080",
+      "A187",
+      "A062"
+     ]
+    },
+    {
+     "name": "Fauna",
+     "count": 5,
+     "dist_m": [
+      8,
+      50
+     ],
+     "ids": [
+      "A136",
+      "A133",
+      "A137",
+      "A031",
+      "A127",
+      "A032"
+     ]
+    },
+    {
+     "name": "Soldiers",
+     "count": 6,
+     "dist_m": [
+      10,
+      40
+     ],
+     "ids": [
+      "A084",
+      "A085",
+      "A086"
+     ]
+    },
+    {
+     "name": "Huts",
+     "count": 2,
+     "dist_m": [
+      60,
+      200
+     ],
+     "ids": [
+      "A057",
+      "A058",
+      "A071"
+     ]
+    }
+   ],
+   "heights": "C:/Users/dharm/OneDrive/Desktop/claude projects/mahabharat-dress/world/kurukshetra/terrain_heights.json",
+   "ground_labels": [
+    "KRKP_Terrain"
+   ],
+   "closeups": 1
+  },
+  {
+   "map": "/Game/Hastinapur/L_Hastinapur",
+   "short": "HST",
+   "seed": 1013,
+   "groups": [
+    {
+     "name": "Landmarks",
+     "count": 4,
+     "dist_m": [
+      40,
+      200
+     ],
+     "ids": [
+      "A043",
+      "A044",
+      "A045",
+      "A046",
+      "A047",
+      "A048",
+      "A052",
+      "A060",
+      "A063",
+      "A169",
+      "A049",
+      "A056"
+     ],
+     "max_drop_m": 300
+    },
+    {
+     "name": "Structures",
+     "count": 8,
+     "dist_m": [
+      12,
+      60
+     ],
+     "ids": [
+      "A041",
+      "A042",
+      "A050",
+      "A051",
+      "A053",
+      "A054",
+      "A055",
+      "A064",
+      "A065",
+      "A166",
+      "A167",
+      "A168",
+      "A170",
+      "A171",
+      "A175",
+      "A176"
+     ],
+     "max_drop_m": 300
+    },
+    {
+     "name": "Props",
+     "count": 20,
+     "dist_m": [
+      2,
+      7
+     ],
+     "ids": [
+      "A013",
+      "A014",
+      "A015",
+      "A017",
+      "A139",
+      "A140",
+      "A141",
+      "A142",
+      "A143",
+      "A144",
+      "A146",
+      "A147",
+      "A148",
+      "A149",
+      "A150",
+      "A152",
+      "A153",
+      "A154",
+      "A155",
+      "A157",
+      "A158",
+      "A159",
+      "A160",
+      "A161",
+      "A172",
+      "A018",
+      "A027",
+      "A011",
+      "A118"
+     ],
+     "max_drop_m": 300,
+     "around": "Structures"
+    },
+    {
+     "name": "Plants",
+     "count": 10,
+     "dist_m": [
+      10,
+      120
+     ],
+     "ids": [
+      "A071",
+      "A073",
+      "A079",
+      "A182",
+      "A183",
+      "A075",
+      "A076",
+      "A186",
+      "A188",
+      "A190"
+     ],
+     "max_drop_m": 300
+    },
+    {
+     "name": "Fauna",
+     "count": 6,
+     "dist_m": [
+      3,
+      10
+     ],
+     "ids": [
+      "A036",
+      "A037",
+      "A038",
+      "A128",
+      "A130",
+      "A134",
+      "A135"
+     ],
+     "max_drop_m": 300,
+     "around": "Structures"
+    }
+   ],
+   "cameras": [
+    "Cam_PalaceAerial"
+   ],
+   "closeups": 4
+  }
  ]
 }

@@ -71,6 +71,17 @@ def finish_level(path, rt, caps):
 
 
 def tick(dt):
+    # load_level and asset imports pump Slate ticks, so this callback is re-entered: run one step at a time
+    if state.get("busy"):
+        return
+    state["busy"] = True
+    try:
+        _tick()
+    finally:
+        state["busy"] = False
+
+
+def _tick():
     try:
         st = state
         if st["phase"] == "load":

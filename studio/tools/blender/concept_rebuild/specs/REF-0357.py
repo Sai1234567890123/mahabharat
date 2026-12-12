@@ -23,8 +23,8 @@ CHECKLIST = [
     dict(item="Obsidian black, deep abyssal teal, luminous gold; cosmic brooding awe at monumental scale", src="palette / atmosphere",
          visual=True),
 ]
-VISUAL = {6: "partial: gold storm shafts against obsidian black and bioluminescent teal ripples, mist motes and hood bellies give strong chiaroscuro; the gold light lands behind Krishna so he reads as a silhouette, not gold-lit",
-          7: "partial: obsidian, abyssal teal and luminous gold palette and the monumental scale (five 8 m hoods vs a 1.8 m figure) read, but Krishna is a tiny dark silhouette on the top hood (krishna 0.003 < 0.012, gate fail): next fix is a 50-65 mm lens from lower/closer or a larger figure; the blue hue shift does not show at this size"}
+VISUAL = {6: "partial: gold storm shafts against obsidian black and bioluminescent teal hood bellies and ripples give strong chiaroscuro; the gold falls behind Krishna so he reads as a crisp dancing silhouette, not gold-lit, and the shafts look like flat bars",
+          7: "partial: obsidian, abyssal teal and luminous gold palette; Krishna (1.4x scale) reads on the top hood but crowds the top edge, the hoods read as teal egg shapes more than serpent heads, only three of the five show (side hoods cut by the frame), the mist motes look like large snow dots and the blue hue shift does not show in silhouette"}
 
 
 def _dance(h):
@@ -81,7 +81,8 @@ def build(k):
     rnd = random.Random(357)
     k.POSES["dance_357"] = _dance
     k.render_setup(samples=16, style="3d", exposure=0.4)
-    cam = (5.5, -10.0, 1.4)
+    cam = (4.2, -13.0, 0.8)
+    DZ = -1.6  # hoods lowered so a closer 50 mm framing keeps Krishna and the water in one frame
     k.world_sky(zenith=(0.003, 0.02, 0.025), horizon=(0.01, 0.07, 0.075), ground=(0, 0.01, 0.01), strength=1.0)
     water = k.mat("abyss_water", (0.0, 0.03, 0.035), 0.18, spec=0.6)
     k.tag(k.plane("water", 200, 200, (0, 0, 0), water), "water")
@@ -96,9 +97,10 @@ def build(k):
     eye = k.emission("kaliya_eye", (0.3, 1.0, 0.8), 4.0)
     look = (cam[0] * 0.6, cam[1], 3.0)
     K = []
-    for i, (bx, hx, hy, hz, r, hood) in enumerate(((0, 0, 1.0, 5.6, 0.55, 2.0), (-3.0, -2.6, 2.0, 4.6, 0.48, 1.7),
+    for i, (bx, hx, hy, hz0, r, hood) in enumerate(((0, 0, 1.0, 5.6, 0.55, 2.0), (-3.0, -2.6, 2.0, 4.6, 0.48, 1.7),
                                                    (3.0, 2.6, 2.2, 4.4, 0.48, 1.7), (-5.5, -4.8, 3.5, 3.4, 0.42, 1.5),
                                                    (5.5, 4.8, 3.8, 3.2, 0.42, 1.5))):
+        hz = hz0 + DZ
         K += _serpent(k, f"kaliya{i}", (bx, hy + 2.5, -0.5), (hx, hy, hz), r, hood, scl, belly, eye, look)
     # coils breaking the surface
     for i in range(6):
@@ -109,11 +111,11 @@ def build(k):
         k.tag(o, "kaliya")
     # Krishna on the central hood, rig hue-shifted blue
     from mathutils import Vector
-    hd0 = Vector((0, 1.0, 5.6))
+    hd0 = Vector((0, 1.0, 5.6 + DZ))
     dk = (Vector(look) - hd0).normalized()
     # he dances on top of the central hood (its top edge, z = head + 0.35*hood + 1.1*hood)
     kp = hd0 + Vector((0, 0, 2.0 * 0.35 + 2.0 * 1.1 - 0.12)) - dk * 2.0 * 0.3
-    h = k.hero("krishna", tuple(kp), face=-25, pose_name="dance_357", tag_name="krishna")
+    h = k.hero("krishna", tuple(kp), face=-25, pose_name="dance_357", scale=1.4, tag_name="krishna")
     a5.tint_hero(h, (0.1, 0.35, 0.95), fac=0.65)
     # golden storm god-rays falling on him from above-behind
     # flat soft shafts falling from the storm above onto him (ribbons in the XZ plane, behind him: no cone blob)
@@ -123,10 +125,10 @@ def build(k):
         rays.append(k.ribbon(f"ray{i}", [(x0, 3.5, 18), (x1, 2.6, kp.z + 0.5)], [w * 1.6, w * 0.5], rm, up=(0, 1, 0)))
     for o in rays:
         k.tag(o, "rays")
-    k.light("SPOT", (-1.5, 6, 18), color=(1.0, 0.8, 0.45), energy=9000, size=0.6, target=tuple(kp + Vector((0, 0, 0.9))), spot=12, blend=0.4)
+    k.light("SPOT", (-1.5, 6, 18), color=(1.0, 0.8, 0.45), energy=9000, size=0.6, target=tuple(kp + Vector((0, 0, 1.2))), spot=12, blend=0.4)
     # bioluminescent teal from below and behind, mist motes
     k.light("POINT", (0, 9, 2.5), color=(0.1, 0.8, 0.75), energy=4000, size=3)
     k.light("POINT", (2, -2, 1.5), color=(0.15, 0.7, 0.7), energy=400, size=2)
     k.tag(k.motes((0, 2, 4), (8, 5, 4), n=380, r=(0.02, 0.05), color=(0.3, 1.0, 0.85), strength=2.5, seed=8, name="mist"), "mist")
-    k.camera(cam, (0, 1.5, 6.4), lens=30, roll=-6)
+    k.camera(cam, (0, 1.5, 4.3), lens=50, roll=-5)
     k.post(mist=(12, 40, (0.02, 0.12, 0.12), 0.45), bloom=0.6, bloom_threshold=1.0, vignette=0.35, contrast=14, saturation=1.15)

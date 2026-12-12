@@ -1,6 +1,6 @@
 # Concept rebuild progress sheet
 
-Built (spec + preview render): **424 / 722** targets. Gate passed: **397**.
+Built (spec + preview render): **454 / 722** targets. Gate passed: **428**.
 
 Gate = every auto checklist item passes AND the frame-sanity check is ok (not black, white or flat, no white
 void floor, named subjects cover at least 2 % of the frame, real edges) AND, when originals are mounted,
@@ -18,8 +18,9 @@ closeness to the target cell >= 45.
 | Wave 11 (g42 agent) | 30 | 30 | 176/176 (100%) | 30 | 100% | n/a (originals not mounted) |
 | Wave 12 (g42 agent) | 30 | 30 | 171/171 (100%) | 30 | 100% | n/a (originals not mounted) |
 | Wave 13 (g42 agent) | 9 | 9 | 52/52 (100%) | 9 | 100% | n/a (originals not mounted) |
-| Wave 14 (g42 agent) | 30 | 30 | 184/185 (99%) | 29 | 96% | n/a (originals not mounted) |
-| All | 424 | 424 | 2472/2507 (98%) | 397 | 93% | n/a (originals not mounted) |
+| Wave 14 (g42 agent) | 30 | 30 | 185/185 (100%) | 30 | 100% | n/a (originals not mounted) |
+| Wave 15 (g42 agent) | 30 | 30 | 171/171 (100%) | 30 | 100% | n/a (originals not mounted) |
+| All | 454 | 454 | 2644/2678 (98%) | 428 | 94% | n/a (originals not mounted) |
 
 Closeness (vs_target_cell, 0-100) needs the original reel contact sheets and concept frames, which live on
 sai's PC and were not mounted in this container. Wave 1's median closeness was 43/100 (scored in the earlier
@@ -420,7 +421,13 @@ container). Wave 2+ is scored on the checklist and the frame-sanity gate only; r
 | REF-0354 | reel | 14 | 4 | 5/5 | ok | pass | Useful narrative pacing and graphic diagramming reference for philosop |
 | REF-0355 | reel | 14 | 4 | 6/6 | ok | pass | Direct 3D benchmark for Mahabharata warriors, cloth-simmed dhotis/cloa |
 | REF-0356 | reel | 14 | 4 | 6/6 | ok | pass | Reference for Hastinapura/Indraprastha carved plinths, Sabha architect |
-| REF-0357 | reel | 14 | 4 | 5/6 | ok | fail | Mood and scale blueprint for Parva chapter title cards and divine invo |
+| REF-0357 | reel | 14 | 4 | 6/6 | ok | pass | Mood and scale blueprint for Parva chapter title cards and divine invo |
+| REF-0358 | reel | 15 | 4 | 6/6 | ok | pass | Color/lighting reference for twilight/nocturnal processions or evening |
+| REF-0359 | reel | 15 | 4 | 6/6 | ok | pass | Direct montage & symbolic shot template for series opening titles or r |
+| REF-0360 | reel | 15 | 4 | 5/5 | ok | pass | Reference for aged Banaras stone ghat surfaces, natural saffron asceti |
+| REF-0361 | reel | 15 | 4 | 6/6 | ok | pass | Directly inspires golden-hour Hastinapur/Indraprastha establishing sho |
+| REF-0362 | reel | 15 | 4 | 6/6 | ok | pass | Ideal real-world terrain reference for Rishyamukha/Gandhamadana mounta |
+| REF-0363 | reel | 15 | 4 | 6/6 | ok | pass | Strong architectural and daily-life reference for Gurukul weapon drill |
 | REF-0364 | reel | 2+ | 5 | 6/6 | ok | pass | Useful pose and silhouette reference for Karna's final chariot-wheel d |
 | REF-0365 | reel | 2+ | 5 | 6/6 | ok | pass | Direct costume and VFX reference for Karna's golden Kavach-Kundal ches |
 | REF-0366 | reel | 2+ | 5 | 5/6 | ok | fail | Gold-standard Kurukshetra visual target for chariot cavalry charges, f |
@@ -451,4 +458,28 @@ container). Wave 2+ is scored on the checklist and the frame-sanity gate only; r
 | REF-0391 | reel | 12 | 5 | 6/6 | ok | pass | Direct architectural kitbash and lighting reference for Hastinapura/In |
 | REF-0392 | reel | 12 | 5 | 6/6 | ok | pass | Environment mood and aerial drone camera choreography for Pandava Vana |
 | REF-0393 | reel | 12 | 5 | 5/5 | ok | pass | Direct visual pacing and colossal scale-reveal storyboard for the Bhag |
+| REF-0394 | reel | 15 | 5 | 5/5 | ok | pass | Look-dev and shot-pacing template for Pandava pilgrimage along Ganga g |
 | REF-0395 | reel | 13 | 5 | 4/4 | ok | pass | Facial animation reference for expressive elder monologues (Vyasa, Bhi |
+| REF-0396 | reel | 15 | 5 | 5/5 | ok | pass | Prime duel-staging blueprint for Kurukshetra climax battles (Arjuna vs |
+| REF-0397 | reel | 15 | 5 | 6/6 | ok | pass | Action-timing and montage template for Drona's Gurukul martial trainin |
+| REF-0398 | reel | 15 | 5 | 5/5 | ok | pass | Visual pacing blueprint for spiritual mentor counsel (Krishna/Vyasa) c |
+| REF-0399 | reel | 15 | 5 | 5/5 | ok | pass | Premier stylized 3D look-dev and camera-blocking reference for heroic  |
+| REF-0400 | reel | 15 | 5 | 5/5 | ok | pass | Story beat pacing and traditional costume reference for Shakuni, Gandh |
+| REF-0401 | reel | 15 | 5 | 6/6 | ok | pass | Directly actionable UE5 Sequencer pre-vis workflow for rapidly blockin |
+| REF-0402 | reel | 15 | 5 | 5/5 | ok | pass | Negligible direct utility; essentially an off-axis talking-head reel w |
+| REF-0403 | reel | 15 | 5 | 7/7 | ok | pass | Gold-standard direct lookdev blueprint for Krishna's blue skin shader, |
+| REF-0404 | reel | 15 | 5 | 6/6 | ok | pass | Direct natural reference for Vrindavan monsoon forest depth, mist laye |
+| REF-0405 | reel | 15 | 5 | 6/6 | ok | pass | High-value concepting pipeline for generating consistent orthogonal tu |
+| REF-0406 | reel | 15 | 5 | 6/6 | ok | pass | Superb staging blueprint for the Rangabhoomi Tournament (Karna/Arjuna  |
+| REF-0407 | reel | 15 | 5 | 5/5 | ok | pass | Useful pacing and elemental match-cut transition reference for a Panda |
+| REF-0408 | reel | 15 | 5 | 5/5 | ok | pass | Directly inspiring for dark Kurukshetra night-warfare (Ghatotkacha/Ash |
+| REF-0409 | reel | 15 | 5 | 6/6 | ok | pass | Ideal visual reference for Pandava Vanavasam (exile), Arjuna's Himalay |
+| REF-0410 | reel | 15 | 5 | 5/5 | ok | pass | Reference for poetic lyric-video interludes or episode outro montages  |
+| REF-0411 | reel | 15 | 5 | 6/6 | ok | pass | Direct blueprint for night war-camp Astra invocations (e.g., Arjuna su |
+| REF-0412 | reel | 15 | 5 | 5/5 | ok | pass | Useful as a pre-production workflow reference for organizing character |
+| REF-0413 | reel | 15 | 5 | 6/6 | ok | pass | Prime choreography blueprint for divine Astra duels (Arjuna vs. Karna, |
+| REF-0414 | reel | 15 | 5 | 6/6 | ok | pass | Ideal visual template for Bhima or Hanuman battlefield entrances, divi |
+| REF-0415 | reel | 15 | 5 | 7/7 | ok | pass | Good reference for stylized Rakshasa/Asura or mace-wielding brute idle |
+| REF-0416 | reel | 15 | 5 | 7/7 | ok | pass | Excellent 2D pre-vis/animatic study for psychological duel beats (e.g. |
+| REF-0417 | reel | 15 | 5 | 6/6 | ok | pass | Directly applicable Blender combat-blocking pipeline for 1-vs-many Mah |
+| REF-0418 | reel | 15 | 5 | 5/5 | ok | pass | Gold-standard motion reference for Bhima or Duryodhana heavy gada comb |

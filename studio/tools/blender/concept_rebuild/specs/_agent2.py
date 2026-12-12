@@ -754,3 +754,100 @@ def place_baked(meshes, loc, face=0.0, name="baked", scale=1.0):
     root.rotation_euler = (0, 0, math.radians(face))
     root.scale = (scale, scale, scale)
     return root
+
+
+# ------------------------------------------------------------------------------------------------- wave 15 poses/helpers
+def _p_walk(h):
+    """calm mid-stride walk: left foot forward, right back, arms swinging loosely opposite"""
+    from moves import arm
+    h.move("torso", (0, -0.05, -0.04))
+    h.move("foot_ik.L", (0.06, -0.32, 0.04)); h.move("foot_ik.R", (-0.06, 0.3, 0.0))
+    arm(h, "L", (0.12, 0.25, -0.95), (0.1, 0.1, -0.95), (0.05, 0.0, -1.0))
+    arm(h, "R", (0.12, -0.25, -0.95), (0.1, -0.45, -0.85), (0.05, -0.5, -0.8))
+    h.fingers("L", 30); h.fingers("R", 30)
+    h.turn("head", "X", -4)
+
+
+def _p_jab(h):
+    """boxing stance mid-jab: feet staggered, lead fist straight out at shoulder height, rear fist guarding the chin"""
+    from moves import arm
+    h.move("torso", (0, -0.05, -0.12))
+    h.move("foot_ik.L", (0.18, -0.35, 0)); h.move("foot_ik.R", (-0.18, 0.3, 0))
+    h.turn("chest", "Z", 18, keep=True)
+    arm(h, "L", (0.15, -0.98, 0.1), (0.05, -1.0, 0.05), (0.0, -1.0, 0.0))
+    arm(h, "R", (0.3, -0.3, -0.9), (-0.3, -0.5, 0.8), (-0.3, -0.6, 0.7))
+    h.fingers("L", 90); h.fingers("R", 90)
+    h.turn("head", "X", -5)
+
+
+def _p_offering(h):
+    """kneeling at a fire altar, both hands held forward and low, palms up, pouring an offering"""
+    from moves import arm
+    k.POSES["kneel"](h)
+    arm(h, "L", (0.2, -0.45, -0.85), (0.1, -0.95, 0.1), (0.0, -1.0, 0.0), palm=(0, 0, 1))
+    arm(h, "R", (0.2, -0.45, -0.85), (0.1, -0.95, 0.1), (0.0, -1.0, 0.0), palm=(0, 0, 1))
+    h.fingers("L", 25); h.fingers("R", 25)
+    h.turn("head", "X", 12)
+
+
+def _p_crown_lift(h):
+    """both hands lifted high together over the head, holding something up to the sky"""
+    from moves import arm
+    for s in "LR":
+        arm(h, s, (0.3, -0.05, 0.95), (-0.2, 0.0, 0.98), (-0.3, 0.0, 0.95))
+    h.fingers("L", 45); h.fingers("R", 45)
+    h.turn("head", "X", -18)
+
+
+for _f in (_p_walk, _p_jab, _p_offering, _p_crown_lift):
+    k.POSES[_f.__name__[3:]] = _f
+
+
+def head_pos(h):
+    bpy.context.view_layer.update()
+    return (h.rig.matrix_world @ h.pb["head"].matrix).translation.copy()
+
+
+def tint_hero(h, color, fac=0.6, blend="COLOR", skip=("FACE_",)):
+    """copy of _agent1.tint_hero: Mix node (blend) before every Principled Base Color on the rig's materials"""
+    done = set()
+    for o in h.rig.children_recursive:
+        if o.type != "MESH":
+            continue
+        for sl in o.material_slots:
+            m = sl.material
+            if m is None or m.name in done or any(m.name.startswith(s) for s in skip) or not m.use_nodes:
+                continue
+            done.add(m.name)
+            nt = m.node_tree
+            for n in list(nt.nodes):
+                if n.type != "BSDF_PRINCIPLED":
+                    continue
+                inp = n.inputs["Base Color"]
+                mx = nt.nodes.new("ShaderNodeMix")
+                mx.data_type = "RGBA"
+                mx.blend_type = blend
+                mx.inputs["Factor"].default_value = fac
+                mx.inputs["B"].default_value = (*color[:3], 1)
+                if inp.is_linked:
+                    nt.links.new(inp.links[0].from_socket, mx.inputs["A"])
+                else:
+                    mx.inputs["A"].default_value = inp.default_value
+                nt.links.new(mx.outputs["Result"], inp)
+    return sorted(done)
+
+
+def rain(center, spread, n=400, length=(0.4, 1.2), slant=(0.08, 0, -1), color=(0.85, 0.95, 0.95), strength=2.0,
+         width=0.012, seed=0, name="rain"):
+    """thin emissive rain streaks in a box (center +- spread)"""
+    rnd = random.Random(seed)
+    m = k.emission(name + "_m", color, strength)
+    d = Vector(slant).normalized()
+    P = []
+    for i in range(n):
+        p = Vector(center) + Vector([rnd.uniform(-s, s) for s in spread])
+        L = rnd.uniform(*length)
+        P.append(k.ribbon(f"{name}{i}", [p, p + d * L], [width, width * 0.5], m, up=(0, 1, 0)))
+    o = k.join(P, name)
+    o.visible_shadow = False
+    return o

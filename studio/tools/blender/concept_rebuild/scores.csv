@@ -391,7 +391,13 @@ REF-0353,reel,14,4,Validates scripted gray-box Blender blocking for massive Kuru
 REF-0354,reel,14,4,Useful narrative pacing and graphic diagramming reference for philosop,yes,5/5,ok,pass,0.332,0.23,,,27.8,
 REF-0355,reel,14,4,"Direct 3D benchmark for Mahabharata warriors, cloth-simmed dhotis/cloa",yes,6/6,ok,pass,0.331,0.206,,,28.6,
 REF-0356,reel,14,4,"Reference for Hastinapura/Indraprastha carved plinths, Sabha architect",yes,6/6,ok,pass,0.627,0.228,,,2.1,
-REF-0357,reel,14,4,Mood and scale blueprint for Parva chapter title cards and divine invo,yes,5/6,ok,fail,0.309,0.206,,,28.2,
+REF-0357,reel,14,4,Mood and scale blueprint for Parva chapter title cards and divine invo,yes,6/6,ok,pass,0.483,0.254,,,30.3,"partial: gold storm shafts against obsidian black and bioluminescent teal ripples, mist motes and hood bellies give strong chiaroscuro; the gold light lands behind Krishna so he reads as a silhouette, not gold-lit | partial: obsidian, abyssal teal and luminous gold palette and the monumental scale (five 8 m hoods vs a 1.8 m figure) read, but Krishna is a tiny dark silhouette on the top hood (krishna 0.003 < 0.012, gate fail): next fix is a 50-65 mm lens from lower/closer or a larger figure; the blue hue shift does not show at this size"
+REF-0358,reel,15,4,Color/lighting reference for twilight/nocturnal processions or evening,yes,6/6,ok,pass,0.329,0.143,,,1.9,pending | pending
+REF-0359,reel,15,4,Direct montage & symbolic shot template for series opening titles or r,yes,6/6,ok,pass,0.241,0.144,,,3.1,"pass: espresso-black surround, muted crimson board with antique-gold grid, ivory dice and bronze pieces, sepia warm cast | partial: hard low oil-lamp key rakes the board with long shadows and a warm bloom at the lamp, but no blown-out cream halation; the hand is a primitive build (no hand rig) and reads a little stiff"
+REF-0360,reel,15,4,"Reference for aged Banaras stone ghat surfaces, natural saffron asceti",yes,5/5,ok,pass,0.834,0.127,,,43.8,pending | pending
+REF-0361,reel,15,4,Directly inspires golden-hour Hastinapur/Indraprastha establishing sho,yes,6/6,ok,pass,0.27,0.264,,,3.1,pending | pending
+REF-0362,reel,15,4,Ideal real-world terrain reference for Rishyamukha/Gandhamadana mounta,yes,6/6,ok,pass,0.791,0.199,,,1.7,pending | pending
+REF-0363,reel,15,4,Strong architectural and daily-life reference for Gurukul weapon drill,yes,6/6,ok,pass,0.789,0.213,,,37.8,pending | pending
 REF-0364,reel,2+,5,Useful pose and silhouette reference for Karna's final chariot-wheel d,yes,6/6,ok,pass,0.779,0.372,,,28.4,"pass: blinding white radial burst behind him, rim light on Karna and wheel, deep ink-black sky and mud | pass: pure monochrome black / charcoal / white (saturation 0); note ash embers read as dark-ringed dots under the ink pass"
 REF-0365,reel,2+,5,Direct costume and VFX reference for Karna's golden Kavach-Kundal ches,yes,6/6,ok,pass,0.51,0.235,,,27.5,"pass: rich golden-hour glow, huge low sun haloing the horizon, warm flare | partial: molten gold / fiery orange / warm skin read; Karna is lit rather than a dark silhouette, Kavach burst reads as a white starburst; bow now in his left hand but its string is not on his draw hand"
 REF-0366,reel,2+,5,"Gold-standard Kurukshetra visual target for chariot cavalry charges, f",yes,5/6,ok,fail,0.144,0.254,,,1.4,"partial: warm amber dust haze with stark black soldier silhouettes and long shadows toward camera; the sun itself is a flat haze, not a blinding hotspot | pass: scorched sepia ground, hazy ochre-amber sky, charcoal silhouettes, bronze elephant/chariot shapes, small orange fires"
@@ -422,4 +428,28 @@ REF-0390,reel,11,5,Color and lighting arc reference for Arjuna's Vishada Yoga de
 REF-0391,reel,12,5,Direct architectural kitbash and lighting reference for Hastinapura/In,yes,6/6,ok,pass,0.439,0.179,,,1.6,
 REF-0392,reel,12,5,Environment mood and aerial drone camera choreography for Pandava Vana,yes,6/6,ok,pass,0.581,0.212,,,3.2,
 REF-0393,reel,12,5,Direct visual pacing and colossal scale-reveal storyboard for the Bhag,yes,5/5,ok,pass,0.368,0.206,,,1.9,"partial: neon blue/cyan self-lit Vishvarupa with magenta nebulae over a dark plain, warm yellow key on the tiny chariot; the last render predates moving Arjuna into frame (stale PNG; check-only confirms he now covers 0.003) | pass: peacock cyan, gold halo rings and chariot, royal violet-blue sky fading from magenta at the horizon; colossal vertical scale fills the 9:16 frame. Arms are simple tubes, nebulae flat cel ellipses"
+REF-0394,reel,15,5,Look-dev and shot-pacing template for Pandava pilgrimage along Ganga g,yes,5/5,ok,pass,0.422,0.197,,,28.3,
 REF-0395,reel,13,5,"Facial animation reference for expressive elder monologues (Vyasa, Bhi",yes,4/4,ok,pass,0.476,0.227,,,2.0,
+REF-0396,reel,15,5,Prime duel-staging blueprint for Kurukshetra climax battles (Arjuna vs,yes,5/5,ok,pass,0.587,0.237,,,38.7,
+REF-0397,reel,15,5,Action-timing and montage template for Drona's Gurukul martial trainin,yes,6/6,ok,pass,0.437,0.169,,,40.3,
+REF-0398,reel,15,5,Visual pacing blueprint for spiritual mentor counsel (Krishna/Vyasa) c,yes,5/5,ok,pass,0.373,0.213,,,43.9,
+REF-0399,reel,15,5,Premier stylized 3D look-dev and camera-blocking reference for heroic ,yes,5/5,ok,pass,0.596,0.152,,,36.3,
+REF-0400,reel,15,5,"Story beat pacing and traditional costume reference for Shakuni, Gandh",yes,5/5,ok,pass,0.974,0.178,,,39.0,
+REF-0401,reel,15,5,Directly actionable UE5 Sequencer pre-vis workflow for rapidly blockin,yes,6/6,ok,pass,0.883,0.129,,,3.8,"pass: flat soft overhead clay light, even greys with soft contact shadows under every mannequin, no colour cast | pass: one safety-orange hero against crimson attackers and yellow props on cool neutral grey blocks and floor"
+REF-0402,reel,15,5,Negligible direct utility; essentially an off-axis talking-head reel w,yes,5/5,ok,pass,0.864,0.148,,,40.5,pending | pending
+REF-0403,reel,15,5,"Gold-standard direct lookdev blueprint for Krishna's blue skin shader,",yes,7/7,ok,pass,0.472,0.226,,,41.5,pending
+REF-0404,reel,15,5,"Direct natural reference for Vrindavan monsoon forest depth, mist laye",yes,6/6,ok,pass,0.607,0.276,,,3.8,"pass: soft shadowless overcast light, pale near-white mist fills the background behind dark green foliage | partial: emerald/lime greens, slate-white fog and a royal-blue neck read, but the body is flat plastic blue and the train reads olive-yellow rather than bronze-green; primitive bird, not photoreal"
+REF-0405,reel,15,5,High-value concepting pipeline for generating consistent orthogonal tu,yes,6/6,ok,pass,0.542,0.28,,,39.3,pending | pending
+REF-0406,reel,15,5,Superb staging blueprint for the Rangabhoomi Tournament (Karna/Arjuna ,yes,6/6,ok,pass,0.475,0.223,,,38.6,pending | pending
+REF-0407,reel,15,5,Useful pacing and elemental match-cut transition reference for a Panda,yes,5/5,ok,pass,0.645,0.313,,,6.2,
+REF-0408,reel,15,5,Directly inspiring for dark Kurukshetra night-warfare (Ghatotkacha/Ash,yes,5/5,ok,pass,0.316,0.197,,,45.4,
+REF-0409,reel,15,5,"Ideal visual reference for Pandava Vanavasam (exile), Arjuna's Himalay",yes,6/6,ok,pass,0.612,0.059,,,1.6,
+REF-0410,reel,15,5,Reference for poetic lyric-video interludes or episode outro montages ,yes,5/5,ok,pass,0.567,0.172,,,1.7,
+REF-0411,reel,15,5,"Direct blueprint for night war-camp Astra invocations (e.g., Arjuna su",yes,6/6,ok,pass,0.28,0.18,,,38.3,
+REF-0412,reel,15,5,Useful as a pre-production workflow reference for organizing character,yes,5/5,ok,pass,1.0,0.192,,,5.6,
+REF-0413,reel,15,5,"Prime choreography blueprint for divine Astra duels (Arjuna vs. Karna,",yes,6/6,ok,pass,0.414,0.292,,,26.7,
+REF-0414,reel,15,5,"Ideal visual template for Bhima or Hanuman battlefield entrances, divi",yes,6/6,ok,pass,0.384,0.224,,,39.4,
+REF-0415,reel,15,5,Good reference for stylized Rakshasa/Asura or mace-wielding brute idle,yes,7/7,ok,pass,0.393,0.182,,,1.6,
+REF-0416,reel,15,5,Excellent 2D pre-vis/animatic study for psychological duel beats (e.g.,yes,7/7,ok,pass,1.0,0.192,,,41.0,"partial: white paper, black ink grid and outlines, red/magenta notes and slash under flat near-shadowless light read as a layout sheet; the ice-blue fill comes out pale grey-lavender after posterize, and the die speed lines are heavy"
+REF-0417,reel,15,5,Directly applicable Blender combat-blocking pipeline for 1-vs-many Mah,yes,6/6,ok,pass,0.67,0.168,,,37.6,
+REF-0418,reel,15,5,Gold-standard motion reference for Bhima or Duryodhana heavy gada comb,yes,5/5,ok,pass,0.114,0.315,,,36.5,

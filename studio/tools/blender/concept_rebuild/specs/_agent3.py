@@ -535,3 +535,148 @@ def waterfall(k, top, bottom_z, w, m, n=7, seed=0, name="falls"):
     o = k.join(P, name)
     o.visible_shadow = False
     return o
+
+
+# ------------------------------------------------------------------ copies of _agent1 helpers (wave 15)
+try:
+    from mathutils import Vector
+except ImportError:   # CLI use outside Blender
+    Vector = None
+
+
+def open_rays(k, apex, target, n=12, length=60, spread=8.0, width=(0.5, 4.0), color=(1, 0.8, 0.4), strength=3.0, seed=0,
+              name="rays"):
+    """like k.light_rays but open-ended cones (no cap disc at the wide end, which reads as a flat disc facing the camera)"""
+    import bmesh
+    from mathutils import Matrix
+    rnd = random.Random(seed)
+    apex, target = Vector(apex), Vector(target)
+    axis = (target - apex).normalized()
+    m = k.glow_falloff(name + "_m", color, strength, 2.5)
+    out = []
+    for i in range(n):
+        d = (axis + Vector([rnd.uniform(-1, 1) for _ in range(3)]) * math.tan(math.radians(spread))).normalized()
+        L = length * rnd.uniform(0.6, 1.0)
+        bm = bmesh.new()
+        bmesh.ops.create_cone(bm, cap_ends=False, cap_tris=False, segments=16, radius1=rnd.uniform(*width), radius2=0.02,
+                              depth=L, matrix=Matrix.Translation((0, 0, L / 2)))
+        o = k.mesh_obj(f"{name}{i}", bm, m, smooth=True)
+        o.location = apex + d * L
+        o.rotation_euler = (-d).to_track_quat("Z", "Y").to_euler()
+        o.visible_shadow = False
+        out.append(o)
+    return out
+
+
+
+def bone_pt(h, names, end="head"):
+    """world position of the first pose bone found in names (head or tail)"""
+    import bpy
+    bpy.context.view_layer.update()
+    for n in names:
+        pb = h.pb.get(n) if hasattr(h.pb, "get") else None
+        if pb is not None:
+            return h.rig.matrix_world @ (pb.head if end == "head" else pb.tail)
+    return None
+
+
+
+def cloud_cards(k, center, spread, n, r=(4, 10), c1=(0.9, 0.6, 0.5), c2=(1.0, 0.85, 0.7), strength=0.6, seed=0,
+                name="clouds", squash=0.35, power=1.6):
+    """cheap cloud banks: flattened soft-glow spheres (no volume)"""
+    rnd = random.Random(seed)
+    out = []
+    for i in range(n):
+        p = Vector(center) + Vector([rnd.uniform(-x, x) for x in spread])
+        rr = rnd.uniform(*r)
+        t = rnd.random()
+        col = tuple(c1[j] * (1 - t) + c2[j] * t for j in range(3))
+        s = k.sphere(f"{name}{i}", rr, tuple(p), k.glow_falloff(f"{name}_m{i}", col, strength, power), seg=20,
+                     scale=(1.0, 1.0, squash))
+        s.visible_shadow = False
+        out.append(s)
+    return out
+
+
+
+def flute_pose(h):
+    """Krishna's venu pose: both hands raised to the mouth, flute held out to his right (world -x for face=0).
+    Call after k.hero(..., pose_name="stand"); keys the pose."""
+    import bpy
+    from moves import arm
+    arm(h, "L", (0.25, -0.55, -0.75), (-0.75, -0.55, 0.45), (-0.9, -0.3, 0.1))
+    arm(h, "R", (0.55, -0.25, -0.75), (0.35, -0.75, 0.6), (0.8, -0.35, 0.1))
+    h.fingers("L", 25, spread=8); h.fingers("R", 25, spread=8)
+    h.turn("head", "Z", -10)
+    h.key_all(bpy.context.scene.frame_current)
+    bpy.context.view_layer.update()
+
+
+def flute(k, h, m, extra=0.18, name="flute"):
+    """bamboo flute through both hands, extended past the right hand; returns the object"""
+    l = bone_pt(h, ["hand_fk.L"], "tail") or bone_pt(h, ["hand.L"], "tail")
+    r = bone_pt(h, ["hand_fk.R"], "tail") or bone_pt(h, ["hand.R"], "tail")
+    if l is None or r is None:
+        return None
+    d = (r - l).normalized()
+    p0, p1 = l - d * 0.12, r + d * extra
+    o = k.cyl(name, 0.014, (p1 - p0).length, (0, 0, 0), m, seg=10)
+    o.location = p0
+    o.rotation_euler = d.to_track_quat("Z", "Y").to_euler()
+    return o
+
+
+def serpent_neck(k, pts, radii, m, name="neck", seg=14):
+    """thick tapered serpent body through pts (list of Vectors) with radii per point: cones + joint spheres, joined"""
+    P = []
+    for i in range(len(pts) - 1):
+        a, b = Vector(pts[i]), Vector(pts[i + 1])
+        d = b - a
+        c = k.cyl(f"{name}_s{i}", radii[i], d.length, (0, 0, 0), m, seg=seg, r2=radii[i + 1])
+        c.location = a
+        c.rotation_euler = d.to_track_quat("Z", "Y").to_euler()
+        P.append(c)
+        P.append(k.sphere(f"{name}_j{i}", radii[i + 1], tuple(b), m, seg=seg))
+    return k.join(P, name)
+
+
+def naga_hood(k, base, top, r, m, belly_m, eye_m, face_to, name="hood", seed=0):
+    """one cobra head: neck from base to top (Vectors), a wide flat hood fanned behind the head, a pale belly plate
+    on the front, a blunt head leaning forward with two glowing slit eyes. Faces face_to. Returns (body, eyes)."""
+    base, top = Vector(base), Vector(top)
+    neck = serpent_neck(k, [base, base.lerp(top, 0.35) + Vector((0, 0.3 * r, 0)), base.lerp(top, 0.75), top],
+                        [r * 0.8, r * 0.7, r * 0.6, r * 0.55], m, name=name + "_neck")
+    fwd = (Vector(face_to) - top)
+    fwd.z = 0
+    fwd = fwd.normalized()
+    hood = k.sphere(name + "_hood", 1.0, (0, 0, 0), m, seg=24, scale=(r * 1.8, r * 0.3, r * 2.1))
+    belly = k.sphere(name + "_belly", 1.0, (0, 0, 0), belly_m, seg=16, scale=(r * 0.7, r * 0.2, r * 1.5))
+    head = k.sphere(name + "_head", 1.0, (0, 0, 0), m, seg=18, scale=(r * 0.95, r * 1.5, r * 0.6))
+    rot = fwd.to_track_quat("-Y", "Z")
+    hood.location = top + Vector((0, 0, r * 1.3)) - fwd * r * 0.3
+    hood.rotation_euler = rot.to_euler()
+    belly.location = top + Vector((0, 0, r * 0.9)) + fwd * r * 0.05
+    belly.rotation_euler = rot.to_euler()
+    hc = top + Vector((0, 0, r * 2.5)) + fwd * r * 0.9
+    head.location = hc
+    head.rotation_euler = rot.to_euler()
+    side = fwd.cross(Vector((0, 0, 1))).normalized()
+    eyes = []
+    for sx in (-1, 1):
+        e = k.sphere(f"{name}_eye{sx}", r * 0.16, tuple(hc + side * sx * r * 0.5 + fwd * r * 0.9 + Vector((0, 0, r * 0.4))),
+                     eye_m, seg=10, scale=(1.0, 0.6, 0.45))
+        eyes.append(e)
+    body = k.join([neck, hood, belly, head], name)
+    return body, k.join(eyes, name + "_eyes")
+
+
+def peacock_feather(k, base, h=0.32, lean=(0.15, 0.05), name="feather"):
+    """small emerald/blue peacock feather with an eye, standing up from base (crown)"""
+    base = Vector(base)
+    tip = base + Vector((lean[0] * h, lean[1] * h, h))
+    vane = k.ribbon(name + "_vane", [base, base.lerp(tip, 0.6), tip], [0.01, 0.07, 0.03],
+                    k.mat(name + "_vm", (0.05, 0.4, 0.2), 0.4, emit=(0.05, 0.4, 0.2), emit_strength=0.5), up=(0, 1, 0))
+    eye = k.sphere(name + "_eye", 0.03, tuple(base.lerp(tip, 0.82) + Vector((0, -0.01, 0))),
+                   k.mat(name + "_em", (0.02, 0.1, 0.6), 0.3, emit=(0.05, 0.2, 0.9), emit_strength=1.0), seg=8, scale=(1, 0.4, 1.3))
+    return k.join([vane, eye], name)
+

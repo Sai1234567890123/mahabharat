@@ -1027,3 +1027,56 @@ def drawn_bow(k, h, tag_name="arjuna"):
     k.tag(bow.obj, tag_name)
     bpy.context.view_layer.update()
     return Vector(bow.grip_world()), Vector(moves.bow_string_point(h))
+
+
+def streaked_stone(k, name, c1, c2, streak=(0.05, 0.045, 0.04), scale=0.08, stretch=0.04, amount=0.6, rough=0.85,
+                   bump=0.5):
+    """granite with vertical dark water-stain streaks: mat_noise base, multiplied by a noise stretched along Z"""
+    m = k.mat_noise(name, c1, c2, scale=scale * 40, rough=rough, bump=bump)
+    nt = m.node_tree
+    b = nt.nodes["Principled BSDF"]
+    base_link = b.inputs["Base Color"].links[0]
+    base_out = base_link.from_socket
+    tc = nt.nodes.new("ShaderNodeTexCoord")
+    mp = nt.nodes.new("ShaderNodeMapping")
+    mp.inputs["Scale"].default_value = (scale, scale, scale * stretch)
+    n = nt.nodes.new("ShaderNodeTexNoise")
+    n.inputs["Scale"].default_value = 6.0
+    n.inputs["Detail"].default_value = 4.0
+    r = nt.nodes.new("ShaderNodeValToRGB")
+    r.color_ramp.elements[0].position = 0.45
+    r.color_ramp.elements[1].position = 0.62
+    r.color_ramp.elements[0].color = (*streak, 1)
+    r.color_ramp.elements[1].color = (1, 1, 1, 1)
+    mix = nt.nodes.new("ShaderNodeMix")
+    mix.data_type = "RGBA"
+    mix.blend_type = "MULTIPLY"
+    mix.inputs["Factor"].default_value = amount
+    nt.links.new(tc.outputs["Object"], mp.inputs["Vector"])
+    nt.links.new(mp.outputs["Vector"], n.inputs["Vector"])
+    nt.links.new(n.outputs["Fac"], r.inputs["Fac"])
+    nt.links.new(base_out, mix.inputs[6])
+    nt.links.new(r.outputs["Color"], mix.inputs[7])
+    nt.links.new(mix.outputs[2], b.inputs["Base Color"])
+    return m
+
+
+def canopy_blobs(k, center, extent, n, r=(1.5, 3.5), m=None, seed=0, avoid=(), name="canopy", z=0.0):
+    """cheap jungle canopy seen from the air: many squashed icospheres in one mesh; avoid = [(x, y, radius)]"""
+    import bmesh
+    from mathutils import Matrix
+    rnd = random.Random(seed)
+    bm = bmesh.new()
+    placed = 0
+    tries = 0
+    while placed < n and tries < n * 6:
+        tries += 1
+        x = center[0] + rnd.uniform(-extent[0], extent[0])
+        y = center[1] + rnd.uniform(-extent[1], extent[1])
+        if any((x - ax) ** 2 + (y - ay) ** 2 < ar ** 2 for ax, ay, ar in avoid):
+            continue
+        rr = rnd.uniform(*r)
+        bmesh.ops.create_icosphere(bm, subdivisions=1, radius=rr,
+                                   matrix=Matrix.Translation((x, y, z + rr * 0.4)) @ Matrix.Diagonal((1, 1, 0.7, 1)))
+        placed += 1
+    return k.mesh_obj(name, bm, m)

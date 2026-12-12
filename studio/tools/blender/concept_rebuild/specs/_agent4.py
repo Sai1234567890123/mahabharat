@@ -1092,3 +1092,26 @@ def place_baked(meshes, loc, face=0.0, name="baked", scale=1.0):
     root.rotation_euler = (0, 0, math.radians(face))
     root.scale = (scale, scale, scale)
     return root
+
+
+# ---------------------------------------------------------------------------------------------- wave 15 helpers
+def register_namaste(k):
+    """(copied from _agent5.register_poses3) 'namaste' pose: palms pressed before the chest, head slightly bowed"""
+
+    def namaste(h):
+        from moves import arm
+        for s in "LR":
+            arm(h, s, (0.3, -0.35, -0.88), (-0.62, -0.55, 0.55), (-0.25, -0.3, 0.92))
+        h.fingers("L", 5); h.fingers("R", 5)
+        h.turn("head", "X", 10)
+
+    k.POSES["namaste"] = namaste
+
+
+def no_hero_subsurf():
+    """(copied from _agent5) drop hero render subsurf to save RAM"""
+    import bpy
+    for o in bpy.data.objects:
+        for md in getattr(o, "modifiers", []):
+            if md.type == "SUBSURF" and o.name.split("_")[0] in ("ARJUNA", "KARNA", "KRISHNA"):
+                md.render_levels = 0

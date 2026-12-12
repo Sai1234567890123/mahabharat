@@ -1,6 +1,6 @@
 # Concept rebuild progress sheet
 
-Built (spec + preview render): **385 / 722** targets. Gate passed: **358**.
+Built (spec + preview render): **394 / 722** targets. Gate passed: **368**.
 
 Gate = every auto checklist item passes AND the frame-sanity check is ok (not black, white or flat, no white
 void floor, named subjects cover at least 2 % of the frame, real edges) AND, when originals are mounted,
@@ -16,8 +16,9 @@ closeness to the target cell >= 45.
 | Wave 9 (g42 agent) | 30 | 30 | 183/183 (100%) | 30 | 100% | n/a (originals not mounted) |
 | Wave 10 (g42 agent) | 30 | 30 | 180/180 (100%) | 30 | 100% | n/a (originals not mounted) |
 | Wave 11 (g42 agent) | 30 | 30 | 176/176 (100%) | 30 | 100% | n/a (originals not mounted) |
-| Wave 12 (g42 agent) | 30 | 30 | 170/171 (99%) | 29 | 96% | n/a (originals not mounted) |
-| All | 385 | 385 | 2235/2270 (98%) | 358 | 92% | n/a (originals not mounted) |
+| Wave 12 (g42 agent) | 30 | 30 | 171/171 (100%) | 30 | 100% | n/a (originals not mounted) |
+| Wave 13 (g42 agent) | 9 | 9 | 52/52 (100%) | 9 | 100% | n/a (originals not mounted) |
+| All | 394 | 394 | 2288/2322 (98%) | 368 | 93% | n/a (originals not mounted) |
 
 Closeness (vs_target_cell, 0-100) needs the original reel contact sheets and concept frames, which live on
 sai's PC and were not mounted in this container. Wave 1's median closeness was 43/100 (scored in the earlier
@@ -73,6 +74,7 @@ container). Wave 2+ is scored on the checklist and the frame-sanity gate only; r
 | CON-0045 | concept | 12 | 1 | 7/7 | ok | pass | City-Over-Mist Establish Push |
 | CON-0046 | concept | 12 | 1 | 7/7 | ok | pass | Himalayan Fort Roof & Banner Vista |
 | CON-0047 | concept | 12 | 1 | 5/5 | ok | pass | Garuda Worm's-Eye Wingspan Reveal |
+| CON-0048 | concept | 13 | 1 | 6/6 | ok | pass | 2-Frame Graphic Outline Impact Cut |
 | CON-0080 | concept | 1 | 2 | 6/6 | ok | pass | Ground-Spike Radial Knockback Beat |
 | CON-0081 | concept | 1 | 2 | 4/4 | ok | pass | Low-Crouch Roar Over Downed Foe |
 | CON-0082 | concept | 1 | 2 | 6/6 | ok | pass | White-Core Flame Blade Diagonal |
@@ -123,6 +125,9 @@ container). Wave 2+ is scored on the checklist and the frame-sanity gate only; r
 | CON-0127 | concept | 12 | 2 | 6/6 | ok | pass | Bhagavad Gita Ch |
 | CON-0128 | concept | 12 | 2 | 6/6 | ok | pass | Volumetric fog & overgrown stone-staircase depth for Vanaparva ashram  |
 | CON-0129 | concept | 12 | 2 | 6/6 | ok | pass | Painterly *Arcane*-style shader/lookdev & magical energy FX benchmark  |
+| CON-0130 | concept | 13 | 2 | 6/6 | ok | pass | High-contrast sepia/crimson color-grade & speed-ramp combat reference |
+| CON-0131 | concept | 13 | 2 | 5/5 | ok | pass | Karna POV inner-monologue / Surya-lineage motif using fiery ring-of-li |
+| CON-0132 | concept | 13 | 2 | 6/6 | ok | pass | Story beat reference for Day 17 Karna vs Arjuna bow-duel (cutting Gand |
 | CON-0158 | concept | 1 | 3 | 6/6 | ok | pass | Bow-vs-blade close-quarters agility & fraternal archery-duel rhythm (A |
 | CON-0159 | concept | 1 | 3 | 5/5 | ok | pass | Storyboard-to-animatic rhythm & circular plate/mandala transition moti |
 | CON-0160 | concept | 1 | 3 | 5/5 | ok | pass | OTS silhouette over moonlit sea/clouds for Arjuna's journey to Indralo |
@@ -169,6 +174,8 @@ container). Wave 2+ is scored on the checklist and the frame-sanity gate only; r
 | CON-0201 | concept | 12 | 3 | 5/5 | ok | pass | `LOOK` |
 | CON-0202 | concept | 12 | 3 | 5/5 | ok | pass | `LOOK` |
 | CON-0203 | concept | 12 | 3 | 6/6 | ok | pass | `STAGING` |
+| CON-0204 | concept | 13 | 3 | 6/6 | ok | pass | `LOOK` |
+| CON-0206 | concept | 13 | 3 | 6/6 | ok | pass | `LOOK` |
 | CON-0237 | concept | 1 | 4 | 6/6 | ok | pass | Opening cosmic prologue ("Narayana on the cosmic ocean") or Arjuna's a |
 | CON-0238 | concept | 1 | 4 | 5/5 | ok | pass | Reference for Draupadi Swayamvara / Yudhishthira's Rajasuya Yajna asse |
 | CON-0239 | concept | 1 | 4 | 6/6 | ok | pass | Pre-vis inspiration for Rakshasa/Asura cosmic threat sequences (Ghatot |
@@ -217,6 +224,7 @@ container). Wave 2+ is scored on the checklist and the frame-sanity gate only; r
 | CON-0282 | concept | 12 | 4 | 6/6 | ok | pass | World-building & prop-density blueprint for Dwaraka's coastal ports, I |
 | CON-0283 | concept | 12 | 4 | 6/6 | ok | pass | Conceptual reference for surreal camera-dive transitions (e.g., diving |
 | CON-0284 | concept | 12 | 4 | 6/6 | ok | pass | Essential budget-saver for rapid-cut duel sequences (Bhima vs |
+| CON-0285 | concept | 13 | 4 | 7/7 | ok | pass | Directly applicable to Kurukshetra formation reveals, Draupadi Swayamv |
 | CON-0315 | concept | 1 | 5 | 7/7 | white void floor in the lower third | fail | Brilliant visual motif for Karna–Arjuna duality: contrasting cool slat |
 | CON-0316 | concept | 1 | 5 | 6/6 | ok | pass | Look-dev inspiration for lyrical dream sequences, Ganga–Shantanu roman |
 | CON-0317 | concept | 1 | 5 | 4/4 | ok | pass | Visual shorthand for moral corruption in the Dyut Sabha: dropping half |
@@ -261,6 +269,7 @@ container). Wave 2+ is scored on the checklist and the frame-sanity gate only; r
 | CON-0356 | concept | 12 | 5 | 5/5 | ok | pass | Direct visual pacing and colossal scale-reveal storyboard for the Bhag |
 | CON-0357 | concept | 12 | 5 | 5/5 | ok | pass | Look-dev and shot-pacing template for Pandava pilgrimage along Ganga g |
 | CON-0358 | concept | 12 | 5 | 4/4 | ok | pass | Facial animation reference for expressive elder monologues (Vyasa, Bhi |
+| CON-0359 | concept | 13 | 5 | 6/6 | ok | pass | Prime duel-staging blueprint for Kurukshetra climax battles (Arjuna vs |
 | REF-0001 | reel | 2+ | 1 | 6/6 | ok | pass | Architectural landmark reference for royal Hastinapura/Indraprastha ga |
 | REF-0002 | reel | 2+ | 1 | 6/6 | ok | pass | Minimal direct fit (sci-fi mecha); only the fiery orange vs cyan storm |
 | REF-0003 | reel | 2+ | 1 | 5/6 | ok | fail | Low utility (mostly app UI screen recording); warm amber smoke backlig |
@@ -380,7 +389,7 @@ container). Wave 2+ is scored on the checklist and the frame-sanity gate only; r
 | REF-0324 | reel | 11 | 4 | 6/6 | ok | pass | Combat staging reference for Bhima vs Bakasura/Jarasandha, Ghatotkacha |
 | REF-0325 | reel | 12 | 4 | 6/6 | ok | pass | Blueprint for Maya Sabha / Indraprastha architectural reveals and glow |
 | REF-0326 | reel | 12 | 4 | 5/5 | ok | pass | Exact visual template for Ashwatthama, Yudhishthira, or Krishna walkin |
-| REF-0327 | reel | 12 | 4 | 5/6 | ok | fail | Reference standard for Arjun's storm-chariot arrival, Ghatotkacha or B |
+| REF-0327 | reel | 12 | 4 | 6/6 | ok | pass | Reference standard for Arjun's storm-chariot arrival, Ghatotkacha or B |
 | REF-0364 | reel | 2+ | 5 | 6/6 | ok | pass | Useful pose and silhouette reference for Karna's final chariot-wheel d |
 | REF-0365 | reel | 2+ | 5 | 6/6 | ok | pass | Direct costume and VFX reference for Karna's golden Kavach-Kundal ches |
 | REF-0366 | reel | 2+ | 5 | 5/6 | ok | fail | Gold-standard Kurukshetra visual target for chariot cavalry charges, f |
@@ -411,3 +420,4 @@ container). Wave 2+ is scored on the checklist and the frame-sanity gate only; r
 | REF-0391 | reel | 12 | 5 | 6/6 | ok | pass | Direct architectural kitbash and lighting reference for Hastinapura/In |
 | REF-0392 | reel | 12 | 5 | 6/6 | ok | pass | Environment mood and aerial drone camera choreography for Pandava Vana |
 | REF-0393 | reel | 12 | 5 | 5/5 | ok | pass | Direct visual pacing and colossal scale-reveal storyboard for the Bhag |
+| REF-0395 | reel | 13 | 5 | 4/4 | ok | pass | Facial animation reference for expressive elder monologues (Vyasa, Bhi |

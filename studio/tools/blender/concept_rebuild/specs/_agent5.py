@@ -745,3 +745,107 @@ def vishvarupa_reveal(k, portrait=False):
     k.camera(cam, look, lens=22 if not portrait else 20)
     k.post(bloom=0.45, bloom_threshold=1.2, posterize=10, ink=0.8, vignette=0.3, saturation=1.2, contrast=10)
     return h
+
+
+# ----------------------------------------------------------------------------------------------- wave 13 helpers
+def rain_streaks(k, name, center, spread, n, m, length=(0.4, 0.9), width=0.012, tilt=8.0, seed=0, skip=None):
+    """one mesh of thin upright quads (rain streaks) in the XZ plane (for a camera looking along +Y);
+    skip=(x, y, z, r): leave a rain-free sphere (shockwave parting)"""
+    import random
+    import bmesh
+    rnd = random.Random(seed)
+    bm = bmesh.new()
+    t = math.tan(math.radians(tilt))
+    for i in range(n):
+        x = center[0] + rnd.uniform(-spread[0], spread[0])
+        y = center[1] + rnd.uniform(-spread[1], spread[1])
+        z = center[2] + rnd.uniform(-spread[2], spread[2])
+        if skip and (x - skip[0]) ** 2 + (y - skip[1]) ** 2 + (z - skip[2]) ** 2 < skip[3] ** 2:
+            continue
+        L = rnd.uniform(*length)
+        w = width * (1 + 0.04 * max(0.0, y - center[1] + spread[1]))      # widen with distance so far drops still read
+        dx = t * L
+        vs = [bm.verts.new((x - w, y, z)), bm.verts.new((x + w, y, z)),
+              bm.verts.new((x + w + dx, y, z + L)), bm.verts.new((x - w + dx, y, z + L))]
+        bm.faces.new(vs)
+    o = k.mesh_obj(name, bm, m)
+    o.visible_shadow = False
+    return o
+
+
+def wet_mat(name, color=(0.02, 0.025, 0.025), rough=0.12, puddle=True, scale=0.15):
+    """dark wet surface: glossy, with noise-driven puddle patches (rougher mud between)"""
+    m = bpy.data.materials.new(name)
+    nt = m.node_tree
+    b = nt.nodes["Principled BSDF"]
+    b.inputs["Base Color"].default_value = (*color, 1)
+    b.inputs["Roughness"].default_value = rough
+    if puddle:
+        nz = nt.nodes.new("ShaderNodeTexNoise"); nz.inputs["Scale"].default_value = scale; nz.inputs["Detail"].default_value = 4
+        mr = nt.nodes.new("ShaderNodeMapRange")
+        mr.inputs["From Min"].default_value = 0.45; mr.inputs["From Max"].default_value = 0.55
+        mr.inputs["To Min"].default_value = 0.03; mr.inputs["To Max"].default_value = 0.5
+        nt.links.new(nz.outputs["Fac"], mr.inputs["Value"])
+        nt.links.new(mr.outputs["Result"], b.inputs["Roughness"])
+    return m
+
+
+def rain_duel(k, portrait=False):
+    """CON-0359 / REF-0396 shared scene: Kurukshetra in a storm; Karna (rig) and Arjuna (kit archer) square off in a
+    corridor of wet mud between two silent motionless army rows; a radial white-cyan shockwave bursts between them and
+    parts the rain. Cold teal-green overcast key, white backlight rims on wet armour.
+    Tags: karna, arjuna, crowd, rain, shock, ground, sky"""
+    import random
+    rnd = random.Random(359)
+    k.render_setup(samples=20, style="photoreal", exposure=0.3)
+    k.world_sky(zenith=(0.05, 0.09, 0.085), horizon=(0.16, 0.24, 0.22), ground=(0.02, 0.03, 0.03), strength=1.0)
+    k.sun(180, 14, color=(0.85, 1.0, 0.95), strength=3.0)
+    gm = wet_mat("wet_mud", (0.025, 0.032, 0.03))
+    k.tag(k.plane("mud", 300, 300, (0, 80, 0), gm), "ground")
+    # silent army rows (2 ranks each side), facing the corridor, wet dark armour
+    rx = 4.2 if portrait else 5.0
+    arm_m = k.mat("wet_armor", (0.025, 0.03, 0.03), 0.15, metal=0.6)
+    src = k.kit("krk_kaurava_soldier", (-rx, 3.0, 0), 90, 1.0, arm_m)
+    roots = [src]
+    for side in (-1, 1):
+        for rank in range(2):
+            x = side * (rx + rank * 1.4)
+            y = 3.0 + rank * 0.7
+            while y < 70:
+                if not (side == -1 and rank == 0 and y == 3.0):
+                    roots.append(k.instance(src, (x + rnd.uniform(-0.1, 0.1), y, 0), side * -90 + rnd.uniform(-4, 4),
+                                            rnd.uniform(0.96, 1.04)))
+                y += 1.4
+    for r in roots:
+        k.tag(r, "crowd")
+    # duelists squaring off at y=9
+    dy = 9.0
+    h = k.hero("karna", (1.0, dy, 0), face=-90 + 25, pose_name="sword_draw", tag_name="karna")
+    ar = k.kit("krk_pandava_archer", (-1.0, dy, 0), 90 - 25, 1.05)
+    k.tag(ar, "arjuna")
+    # rims: white backlight spots behind the pair
+    k.light("SPOT", (0, dy + 9, 5), color=(0.9, 1.0, 1.0), energy=9000, size=0.4, target=(0, dy, 1.2), spot=30, blend=0.4)
+    k.light("AREA", (0, dy - 6, 7), color=(0.6, 0.85, 0.8), energy=1500, size=6, target=(0, dy, 1.0))
+    # radial shockwave between them: thin rings on the mud and one upright ring at chest height, rain parted around it
+    sm = k.emission("shock_m", (0.75, 1.0, 0.95), 2.2)
+    rings = [k.torus(f"shock_g{i}", r, 0.035, (0, dy, 0.06), sm, seg=96, minor=6) for i, r in enumerate((1.6, 2.6, 3.7))]
+    rings.append(k.torus("shock_v", 0.9, 0.03, (0, dy, 1.3), sm, rot=(90, 0, 90), seg=64, minor=6))
+    rings.append(k.torus("shock_v2", 1.5, 0.022, (0, dy, 1.3), sm, rot=(90, 0, 90), seg=64, minor=6))
+    for o in rings:
+        o.visible_shadow = False
+        k.tag(o, "shock")
+    sp = k.motes((0, dy, 0.6), (3.5, 3.5, 0.6), n=220, r=(0.015, 0.04), color=(0.85, 1.0, 1.0), strength=2.0, seed=5,
+                 name="spray")
+    k.tag(sp, "shock")
+    # multi-tier rain: near heavy streaks, far finer sheets
+    rm = k.emission("rain_m", (0.75, 0.9, 0.88), 1.1)
+    k.tag(rain_streaks(k, "rain_near", (0, 7, 5), (6, 5, 5), 2600, rm, width=0.006, seed=1, skip=(0, dy, 1.3, 2.4)), "rain")
+    k.tag(rain_streaks(k, "rain_far", (0, 30, 8), (14, 18, 8), 3000, rm, length=(0.8, 1.6), width=0.01, seed=2), "rain")
+    # camera: eye-level street wide down the corridor
+    if portrait:
+        k.camera((0.0, -1.0, 1.45), (0, 20, 2.6), lens=34)
+    else:
+        k.camera((0.0, -2.0, 1.5), (0, 20, 1.8), lens=32)
+    k.post(mist=(8, 70, (0.17, 0.25, 0.23), 0.75), bloom=0.25, bloom_threshold=1.2, vignette=0.35,
+           tint=(0.6, 0.85, 0.78, 0.25), saturation=0.75, contrast=14, grain=0.03)
+    return h

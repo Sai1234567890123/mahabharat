@@ -755,3 +755,180 @@ def flying_hanuman(k, loc, s=1.0, face=0.0, pitch=0.0, bank=0.0, name="hanuman",
     body.location = loc
     body.rotation_euler = (math.radians(pitch), math.radians(bank), math.radians(face))
     return body, g
+
+
+# ------------------------------------------------------------------ wave 13 helpers (CON-0048..0050, REF-0030..0032)
+def rim_outline_mat(name, core=(0.0, 0.0, 0.0), rim=(1.0, 0.22, 0.05), edge=(1.0, 0.95, 0.85), strength=6.0,
+                    lo=0.55, mid=0.72, hi=0.86):
+    """emission-only graphic-outline look for a silhouette: black inside, vermilion band toward the silhouette edge,
+    white-hot line at the very edge (Layer Weight Facing -> colour ramp). Ignores lights."""
+    import bpy
+    m = bpy.data.materials.new(name)
+    nt = m.node_tree
+    nt.nodes.clear()
+    out = nt.nodes.new("ShaderNodeOutputMaterial")
+    lw = nt.nodes.new("ShaderNodeLayerWeight")
+    lw.inputs["Blend"].default_value = 0.5
+    r = nt.nodes.new("ShaderNodeValToRGB")
+    cr = r.color_ramp
+    cr.interpolation = "CONSTANT"
+    cr.elements[0].position = 0.0
+    cr.elements[0].color = (*core, 1)
+    cr.elements[1].position = lo
+    cr.elements[1].color = (*rim, 1)
+    e = cr.elements.new(hi)
+    e.color = (*edge, 1)
+    e2 = cr.elements.new(mid)
+    e2.color = (*core, 1)
+    em = nt.nodes.new("ShaderNodeEmission")
+    em.inputs["Strength"].default_value = strength
+    nt.links.new(lw.outputs["Facing"], r.inputs["Fac"])
+    nt.links.new(r.outputs["Color"], em.inputs["Color"])
+    nt.links.new(em.outputs[0], out.inputs["Surface"])
+    return m
+
+
+def bronze_verdigris(name, bronze=(0.55, 0.33, 0.14), verd=(0.16, 0.42, 0.36), hammer=18.0, amount=0.5, ao_dist=0.25,
+                     rough=(0.32, 0.85), patch_scale=3.0):
+    """aged hammered bronze with teal-green verdigris settling in recesses: AO (crevices) x noise patches pick the
+    patina, voronoi dimples give the hammered bump, fine noise scratches modulate roughness"""
+    import bpy
+    m = bpy.data.materials.new(name)
+    nt = m.node_tree
+    b = nt.nodes["Principled BSDF"]
+    L = nt.links.new
+    tc = nt.nodes.new("ShaderNodeTexCoord")
+    ao = nt.nodes.new("ShaderNodeAmbientOcclusion")
+    ao.inputs["Distance"].default_value = ao_dist
+    ao.samples = 8
+    inv = nt.nodes.new("ShaderNodeMath"); inv.operation = "SUBTRACT"; inv.inputs[0].default_value = 1.0
+    L(ao.outputs["AO"], inv.inputs[1])
+    nz = nt.nodes.new("ShaderNodeTexNoise"); nz.inputs["Scale"].default_value = patch_scale; nz.inputs["Detail"].default_value = 8
+    L(tc.outputs["Object"], nz.inputs["Vector"])
+    add = nt.nodes.new("ShaderNodeMath"); add.operation = "MULTIPLY_ADD"
+    add.inputs[1].default_value = amount * 0.8
+    L(nz.outputs["Fac"], add.inputs[0])
+    L(inv.outputs[0], add.inputs[2])
+    rp = nt.nodes.new("ShaderNodeMapRange")
+    rp.inputs["From Min"].default_value = 0.42
+    rp.inputs["From Max"].default_value = 0.62
+    L(add.outputs[0], rp.inputs["Value"])
+    # base colour: bronze <-> verdigris
+    mix = nt.nodes.new("ShaderNodeMix"); mix.data_type = "RGBA"
+    nz2 = nt.nodes.new("ShaderNodeTexNoise"); nz2.inputs["Scale"].default_value = 9.0; nz2.inputs["Detail"].default_value = 6
+    L(tc.outputs["Object"], nz2.inputs["Vector"])
+    bc = nt.nodes.new("ShaderNodeValToRGB")
+    bc.color_ramp.elements[0].color = (bronze[0] * 0.55, bronze[1] * 0.5, bronze[2] * 0.45, 1)
+    bc.color_ramp.elements[1].color = (*bronze, 1)
+    L(nz2.outputs["Fac"], bc.inputs["Fac"])
+    L(rp.outputs[0], mix.inputs["Factor"])
+    L(bc.outputs["Color"], mix.inputs["A"])
+    mix.inputs["B"].default_value = (*verd, 1)
+    L(mix.outputs["Result"], b.inputs["Base Color"])
+    # metal 1 -> 0 under patina, roughness low -> high
+    mt = nt.nodes.new("ShaderNodeMath"); mt.operation = "SUBTRACT"; mt.inputs[0].default_value = 1.0
+    L(rp.outputs[0], mt.inputs[1])
+    L(mt.outputs[0], b.inputs["Metallic"])
+    rr = nt.nodes.new("ShaderNodeMapRange")
+    rr.inputs["To Min"].default_value = rough[0]
+    rr.inputs["To Max"].default_value = rough[1]
+    L(rp.outputs[0], rr.inputs["Value"])
+    L(rr.outputs[0], b.inputs["Roughness"])
+    # hammered dimples + scratches
+    vo = nt.nodes.new("ShaderNodeTexVoronoi"); vo.feature = "F1"; vo.inputs["Scale"].default_value = hammer
+    L(tc.outputs["Object"], vo.inputs["Vector"])
+    bp = nt.nodes.new("ShaderNodeBump"); bp.inputs["Strength"].default_value = 0.35; bp.inputs["Distance"].default_value = 0.02
+    L(vo.outputs["Distance"], bp.inputs["Height"])
+    L(bp.outputs["Normal"], b.inputs["Normal"])
+    return m
+
+
+def curled_horn(k, base, out_dir, m, r0=0.09, L=0.55, curl=1.4, n=10, name="horn"):
+    """ram/boar-style curling horn from a chain of tapered segments (base = root point, out_dir = initial direction)"""
+    d = Vector(out_dir).normalized()
+    up = Vector((0, 0, 1))
+    ax = d.cross(up)
+    if ax.length < 1e-3:
+        ax = Vector((1, 0, 0))
+    ax.normalize()
+    from mathutils import Matrix
+    P, p = [], Vector(base)
+    seg = L / n
+    for i in range(n):
+        r = r0 * (1 - i / n) + 0.008
+        q = p + d * seg
+        c = k.cyl(f"{name}_{i}", r, seg * 1.15, (0, 0, 0), m, seg=10, r2=max(0.006, r0 * (1 - (i + 1) / n) + 0.008))
+        c.location = p
+        c.rotation_euler = d.to_track_quat("Z", "Y").to_euler()
+        P.append(c)
+        d = (Matrix.Rotation(curl / n, 3, ax) @ d).normalized()
+        p = q
+    return k.join(P, name)
+
+
+def lion_statue(k, loc, s=1.0, face=0.0, m=None, m_plinth=None, name="lion"):
+    """seated guardian lion (simha) on a plinth from primitives; faces -Y before rotation; ~2.2 m tall at s=1"""
+    P = []
+    if m_plinth is not None:
+        P.append(k.box(name + "_plinth", (1.4 * s, 2.0 * s, 0.9 * s), (0, 0, 0.45 * s), m_plinth))
+        P.append(k.box(name + "_cap", (1.6 * s, 2.2 * s, 0.12 * s), (0, 0, 0.96 * s), m_plinth))
+    z = 1.02 * s
+    P.append(k.sphere(name + "_haunch", 0.5 * s, (0, 0.45 * s, z + 0.4 * s), m, seg=16, scale=(1.0, 1.1, 0.8)))
+    P.append(k.sphere(name + "_chest", 0.45 * s, (0, -0.15 * s, z + 0.85 * s), m, seg=16, scale=(0.95, 0.8, 1.3)))
+    P.append(k.sphere(name + "_mane", 0.52 * s, (0, -0.3 * s, z + 1.4 * s), m, seg=16, scale=(1.1, 0.8, 1.05)))
+    P.append(k.sphere(name + "_head", 0.32 * s, (0, -0.62 * s, z + 1.42 * s), m, seg=16, scale=(0.95, 1.0, 0.9)))
+    P.append(k.sphere(name + "_snout", 0.2 * s, (0, -0.88 * s, z + 1.32 * s), m, seg=12, scale=(0.9, 0.9, 0.7)))
+    for sx in (-1, 1):
+        P.append(k.cyl(name + f"_leg{sx}", 0.13 * s, 0.85 * s, (sx * 0.25 * s, -0.5 * s, z), m, seg=10))
+        P.append(k.sphere(name + f"_paw{sx}", 0.16 * s, (sx * 0.25 * s, -0.6 * s, z + 0.06 * s), m, seg=10, scale=(1, 1.3, 0.6)))
+        P.append(k.sphere(name + f"_ear{sx}", 0.09 * s, (sx * 0.24 * s, -0.55 * s, z + 1.72 * s), m, seg=8))
+    P.append(k.cyl(name + "_tail", 0.06 * s, 0.9 * s, (0, 0.85 * s, z + 0.15 * s), m, seg=8, rot=(-30, 0, 0)))
+    o = k.join(P, name)
+    o.location = loc
+    o.rotation_euler = (0, 0, math.radians(face))
+    return o
+
+
+def hanging_banner(k, top, w, h, m, face=0.0, sway=0.25, seed=0, name="banner", n=8, m_pole=None):
+    """vertical cloth banner hanging from a crossbar at `top`, rippled by a sine wave (wind sway); faces -Y"""
+    import bmesh
+    rnd = random.Random(seed)
+    bm = bmesh.new()
+    cols, rows = 6, n
+    ph = rnd.uniform(0, 6.28)
+    V = []
+    for j in range(rows + 1):
+        row = []
+        t = j / rows
+        for i in range(cols + 1):
+            u = i / cols - 0.5
+            x = u * w
+            y = math.sin(u * 5.0 + ph + t * 2.0) * sway * 0.4 * (0.3 + t) + t * t * sway
+            row.append(bm.verts.new((x, y, -t * h)))
+        V.append(row)
+    for j in range(rows):
+        for i in range(cols):
+            bm.faces.new((V[j][i], V[j][i + 1], V[j + 1][i + 1], V[j + 1][i]))
+    o = k.mesh_obj(name, bm, m, smooth=True)
+    P = [o]
+    if m_pole is not None:
+        P.append(k.cyl(name + "_bar", 0.04, w * 1.2, (-w * 0.6, 0, 0.03), m_pole, seg=8, rot=(0, 90, 0)))
+    o = k.join(P, name) if len(P) > 1 else o
+    o.location = top
+    o.rotation_euler = (0, 0, math.radians(face))
+    return o
+
+
+def jag_stroke(k, pts, width, m, amp=0.08, seed=0, name="jag", up=(0, -1, 0)):
+    """jagged hand-drawn energy contour through pts: zigzag jitter perpendicular to the path, tapered ends"""
+    rnd = random.Random(seed)
+    upv = Vector(up).normalized()
+    out = []
+    P = [Vector(p) for p in pts]
+    for i, p in enumerate(P):
+        t = (P[min(i + 1, len(P) - 1)] - P[max(i - 1, 0)])
+        side = t.cross(upv).normalized() if t.length > 1e-6 else Vector((1, 0, 0))
+        out.append(p + side * amp * (1 if i % 2 else -1) * rnd.uniform(0.4, 1.0))
+    n = len(out)
+    ws = [width * min(1.0, 4 * (i / (n - 1)) * (1 - i / (n - 1)) + 0.15) for i in range(n)]
+    return k.ribbon(name, out, ws, m, up=tuple(upv))

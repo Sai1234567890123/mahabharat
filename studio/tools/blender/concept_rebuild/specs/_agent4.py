@@ -878,3 +878,83 @@ def noise_emission_mat(name, c1, c2, strength=2.0, scale=2.0, alpha=1.0, detail=
     nt.links.new(em.outputs[0], mx.inputs[2])
     nt.links.new(mx.outputs[0], out.inputs[0])
     return m
+
+
+def rock_mass(k, name, center, scale, m, disp=0.8, size=2.0, seed=0, seg=48, flat_top=None):
+    """dense sphere with its scale baked in, then displaced (cliffs, canyon walls, ledges). flat_top = local z
+    fraction (0..1) above which the crown is squashed flat"""
+    import bmesh
+    import bpy
+    o = k.sphere(name, 1.0, (0, 0, 0), m, seg=seg)
+    o.scale = scale
+    bpy.context.view_layer.objects.active = o
+    o.data.transform(o.matrix_basis); o.matrix_basis.identity()
+    if flat_top is not None:
+        zc = flat_top * scale[2]
+        bm = bmesh.new(); bm.from_mesh(o.data)
+        for v in bm.verts:
+            if v.co.z > zc:
+                v.co.z = zc + (v.co.z - zc) * 0.03
+        bm.to_mesh(o.data); bm.free()
+    o.location = center
+    k.displace(o, strength=disp, size=size, seed=seed)
+    return o
+
+
+def stripe_mat(name, base=(0.9, 0.88, 0.84), stripe=(0.02, 0.02, 0.025), scale=3.0, width=0.18, rough=0.6):
+    """white-tiger fur: distorted wave bands (Object coords along X)"""
+    import bpy
+    m = bpy.data.materials.new(name)
+    nt = m.node_tree
+    bs = nt.nodes["Principled BSDF"]
+    tc = nt.nodes.new("ShaderNodeTexCoord")
+    wv = nt.nodes.new("ShaderNodeTexWave"); wv.inputs["Scale"].default_value = scale
+    wv.inputs["Distortion"].default_value = 6.0; wv.inputs["Detail"].default_value = 2.0
+    nt.links.new(tc.outputs["Object"], wv.inputs["Vector"])
+    mr = nt.nodes.new("ShaderNodeMapRange"); mr.inputs["From Min"].default_value = width; mr.inputs["From Max"].default_value = width + 0.05
+    nt.links.new(wv.outputs["Fac"], mr.inputs["Value"])
+    mx = nt.nodes.new("ShaderNodeMix"); mx.data_type = "RGBA"
+    mx.inputs["A"].default_value = (*stripe, 1); mx.inputs["B"].default_value = (*base, 1)
+    nt.links.new(mr.outputs["Result"], mx.inputs["Factor"])
+    nt.links.new(mx.outputs["Result"], bs.inputs["Base Color"])
+    bs.inputs["Roughness"].default_value = rough
+    return m
+
+
+def quadruped(k, loc, s, body_m, face=0.0, name="beast", head_m=None, eye_m=None, tail=True, kind="tiger"):
+    """primitive big cat / crocodile body built along +X at origin then placed. s = body length scale (~2.2 m for s=1).
+    kind 'tiger' = tall legs, round head; 'croc' = low, long snout and tail"""
+    head_m = head_m or body_m
+    P = []
+    if kind == "croc":
+        P.append(k.sphere(name + "_body", 1.0, (0, 0, 0.25 * s), body_m, seg=24, scale=(1.3 * s, 0.45 * s, 0.22 * s)))
+        P.append(k.sphere(name + "_head", 1.0, (1.55 * s, 0, 0.25 * s), head_m, seg=20, scale=(0.35 * s, 0.25 * s, 0.14 * s)))
+        P.append(k.sphere(name + "_snout", 1.0, (2.2 * s, 0, 0.22 * s), head_m, seg=16, scale=(0.55 * s, 0.13 * s, 0.08 * s)))
+        P.append(tube(k, [Vector((-1.2 * s, 0, 0.25 * s)), Vector((-2.2 * s, 0.2 * s, 0.2 * s)), Vector((-3.0 * s, 0.5 * s, 0.15 * s))],
+                      0.22 * s, 0.03 * s, body_m, name=name + "_tail"))
+        for sx in (-1, 1):
+            for lx in (0.8, -0.7):
+                P.append(tube(k, [Vector((lx * s, sx * 0.35 * s, 0.2 * s)), Vector((lx * s + 0.1 * s, sx * 0.7 * s, 0.02 * s))],
+                              0.09 * s, 0.06 * s, body_m, name=f"{name}_leg{sx}{lx}"))
+            if eye_m:
+                P.append(k.sphere(f"{name}_eye{sx}", 0.04 * s, (1.5 * s, sx * 0.14 * s, 0.38 * s), eye_m))
+    else:
+        P.append(k.sphere(name + "_body", 1.0, (0, 0, 0.95 * s), body_m, seg=24, scale=(0.95 * s, 0.38 * s, 0.38 * s)))
+        P.append(k.sphere(name + "_chest", 1.0, (0.65 * s, 0, 1.0 * s), body_m, seg=20, scale=(0.45 * s, 0.4 * s, 0.45 * s)))
+        P.append(k.sphere(name + "_head", 1.0, (1.2 * s, 0, 1.3 * s), head_m, seg=20, scale=(0.32 * s, 0.28 * s, 0.27 * s)))
+        P.append(k.sphere(name + "_muzzle", 1.0, (1.45 * s, 0, 1.22 * s), head_m, seg=14, scale=(0.16 * s, 0.16 * s, 0.12 * s)))
+        for sx in (-1, 1):
+            P.append(k.sphere(f"{name}_ear{sx}", 0.08 * s, (1.1 * s, sx * 0.18 * s, 1.55 * s), head_m, scale=(0.6, 1, 1)))
+            for lx in (0.7, -0.65):
+                P.append(tube(k, [Vector((lx * s, sx * 0.22 * s, 0.95 * s)), Vector((lx * s + 0.05 * s, sx * 0.22 * s, 0.45 * s)),
+                                  Vector((lx * s + 0.12 * s, sx * 0.22 * s, 0.05 * s))], 0.13 * s, 0.08 * s, body_m,
+                              name=f"{name}_leg{sx}{lx}"))
+            if eye_m:
+                P.append(k.sphere(f"{name}_eye{sx}", 0.035 * s, (1.47 * s, sx * 0.12 * s, 1.36 * s), eye_m))
+        if tail:
+            P.append(tube(k, [Vector((-0.9 * s, 0, 1.1 * s)), Vector((-1.4 * s, 0, 1.2 * s)), Vector((-1.7 * s, 0, 1.6 * s))],
+                          0.07 * s, 0.04 * s, body_m, name=name + "_tail"))
+    o = k.join(P, name)
+    o.location = loc
+    o.rotation_euler = (0, 0, math.radians(face))
+    return o

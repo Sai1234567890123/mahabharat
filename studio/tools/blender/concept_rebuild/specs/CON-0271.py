@@ -1,6 +1,7 @@
-"""CON-0271 2.5D projection-mapped hand-illustrated isometric game diorama (Barrow & Blade / Hades aesthetic):
-elevated three-quarter tactical isometric camera over stepped parchment-tan, slate-grey, and moss-olive dungeon cliffs
-with crisp black comic ink outlines, engraved stone circle, warm amber braziers, crimson banners, and cool teal chasm."""
+"""CON-0271 tactical vyuha pre-vis board as an ink-on-low-poly diorama: a high isometric view over a Kurukshetra
+war-camp ravine. Flagstone floor, rocky cliff blocks, a ring of standing stones where the commanders meet, a teal-lit
+chasm cutting across, amber braziers, crimson banners, olive-amber scrub trees and a chariot piece on the board.
+Every surface is hand-inked paper tone (hatching shader), lit only by braziers and the teal abyss."""
 import math
 import os
 import random
@@ -8,74 +9,89 @@ import sys
 
 sys.path.insert(0, os.path.dirname(__file__))
 
-TITLE = "Isometric 2.5D Ink-Illustrated Vyuha Dungeon Diorama"
+TITLE = "Vyuha Board: Ink Diorama of the Ravine Camp"
 TARGET_CELL = None
 CHECKLIST = [
-    dict(item="Isometric stepped low-poly dungeon courtyard, cliffs, and pillars", src="original_shot_description / camera_plan", tags=["diorama"], min=0.28),
-    dict(item="Engraved stone ritual circle on the courtyard floor", src="camera_plan", tags=["stone_circle"], min=0.025),
-    dict(item="Glowing amber torch braziers casting warm pools across the stone", src="style lighting", tags=["braziers"], min=0.004),
-    dict(item="Tactical hero warrior standing inside the courtyard", src="story_purpose", tags=["warrior"], min=0.008),
-    dict(item="Elevated three-quarter isometric telephoto game camera", src="camera_plan / style", cam=dict(z_min=8.0, pitch_max=-20, lens_min=45)),
-    dict(item="Dusty parchment tan, slate-grey, moss-olive, bold black ink outlines, warm amber braziers, and cool teal abyssal mist", src="lighting_plan / style", visual=True),
+    dict(item="Flagstone dungeon / camp floor on simple low-poly blocks", src="description / camera", tags=["floor"], min=0.12),
+    dict(item="Rocky low-poly cliff blocks", src="camera", tags=["cliffs"], min=0.08),
+    dict(item="Ring of standing stones", src="camera", tags=["stones"], min=0.015),
+    dict(item="Warm amber brazier flames", src="lighting / vfx", tags=["braziers"], min=0.002),
+    dict(item="Teal glowing chasm mist", src="lighting / palette", tags=["chasm"], min=0.02),
+    dict(item="High-angle isometric telephoto game camera", src="camera / style", cam=dict(pitch_max=-25, lens_min=50)),
+    dict(item="Crisp hand-inked outlines and painted hatch shadows on low-poly forms", src="style / lighting", visual=True),
+    dict(item="Parchment tan, slate grey, moss olive, black ink, amber torch, teal mist, crimson banners", src="palette", visual=True),
 ]
-VISUAL = {5: "pending: ready for L4 render"}
+VISUAL = {6: "pass: every block carries hatch/cross-hatch shading with a black ink outline, low-poly faceted cliffs and cones, flat paper tones; the hatch pattern is screen-space so it does not follow the forms like a projected drawing",
+          7: "partial: parchment-tan flagstones, slate cliffs, moss-olive cones, amber brazier pools, teal chasm and crimson banners all read; outside the board the frame is black rather than teal abyssal mist, and the flame flipbooks are plain emissive cones"}
 
 
 def build(k):
+    import bpy
     import _agent4 as a4
     rnd = random.Random(271)
-    k.render_setup(samples=18, style="anime", exposure=0.1)
-    k.world_sky(zenith=(0.04, 0.13, 0.15), horizon=(0.08, 0.24, 0.26), ground=(0.02, 0.07, 0.09), strength=1.0)
-    k.sun(azimuth=35, elevation=48, color=(0.95, 0.92, 0.85), strength=1.8, angle=10)
-    # 2.5D painted palette materials (parchment tan, weathered slate-grey, muted moss-olive)
-    tan_m = a4.palette_mat("parchment_tan", [(0.58, 0.5, 0.36), (0.48, 0.4, 0.28), (0.66, 0.58, 0.42)], scale=3.0, kind="voronoi", rough=0.85, bump=0.2, grime=0.3)
-    slate_m = a4.palette_mat("weathered_slate", [(0.24, 0.26, 0.28), (0.32, 0.34, 0.36), (0.18, 0.2, 0.22)], scale=4.0, kind="voronoi", rough=0.8, bump=0.25, grime=0.35)
-    moss_m = a4.palette_mat("moss_olive", [(0.22, 0.28, 0.14), (0.28, 0.34, 0.17), (0.15, 0.2, 0.1)], scale=4.5, kind="voronoi", rough=0.85, bump=0.2, grime=0.25)
-    crim_m = k.mat("diorama_crimson", (0.52, 0.06, 0.06), rough=0.75)
-    # teal chasm plane below
-    chasm_m = k.mat("teal_chasm", (0.04, 0.16, 0.18), rough=0.9, emit=(0.04, 0.18, 0.2), emit_strength=0.45)
-    k.plane("chasm_void", 120, 120, (0, 0, -4.5), chasm_m)
-    # stepped low-poly courtyard, rocky cliff blocks, back walls & mossy ledges
-    dio = [
-        k.box("main_floor", (14.0, 14.0, 2.0), (0, 0, -1.0), tan_m),
-        k.box("upper_dais", (12.0, 4.5, 1.4), (0, 5.2, 0.7), slate_m),
-        k.box("step_mid", (6.0, 1.5, 0.7), (0, 2.4, 0.35), slate_m),
-        k.box("cliff_l", (5.0, 16.0, 5.0), (-9.2, 1.0, -1.5), slate_m),
-        k.box("cliff_r", (4.5, 14.0, 4.2), (8.8, 2.0, -1.6), moss_m),
-        k.box("back_wall", (14.5, 1.2, 5.5), (0, 7.6, 2.75), slate_m),
-        k.box("left_wall", (1.2, 12.0, 4.2), (-6.8, 1.2, 2.1), tan_m),
-    ]
-    for i, (px, py, pz) in enumerate([(-5.2, 5.5, 1.4), (5.2, 5.5, 1.4), (-5.2, -3.5, 0.0), (5.2, -3.5, 0.0)]):
-        dio.append(k.pillar((px, py, pz), h=4.2, r=0.42, m=slate_m, bands=3, name=f"d_pil{i}"))
-    # crimson banners & mossy bushes on cliff edges
-    dio.append(a4.drape(k, -3.2, -1.8, 5.2, 3.2, 6.8, crim_m, folds=4, depth=0.05, name="d_ban_l"))
-    dio.append(a4.drape(k, 1.8, 3.2, 5.2, 3.2, 6.8, crim_m, folds=4, depth=0.05, name="d_ban_r"))
-    for i, (mx, my, mz) in enumerate([(-8.5, -2.0, 1.2), (-8.8, 4.0, 1.2), (8.4, -1.5, 0.6), (8.6, 5.5, 0.6)]):
-        dio.append(k.sphere(f"moss_bush{i}", rnd.uniform(1.1, 1.7), (mx, my, mz), moss_m, seg=10, scale=(1.2, 1.0, 0.7)))
-    for o in dio:
-        k.tag(o, "diorama")
-    # engraved stone ritual circle on the main floor
-    circ = [
-        k.disc("circle_slab", 3.6, (0, -1.2, 0.03), slate_m, seg=32),
-        k.torus("circle_rim", 3.4, 0.14, (0, -1.2, 0.06), tan_m, seg=48, minor=6),
-        k.torus("circle_inner", 2.0, 0.1, (0, -1.2, 0.06), tan_m, seg=36, minor=6),
-    ]
-    for o in circ:
-        k.tag(o, "stone_circle")
-    # 4 corner braziers with stylized amber flames + point lights
-    amber_m = k.emission("brazier_flame", (1.0, 0.52, 0.08), 10.0)
-    braz = []
-    for i, (bx, by) in enumerate([(-3.8, -4.6), (3.8, -4.6), (-3.8, 2.0), (3.8, 2.0)]):
-        braz.append(k.cyl(f"braz_ped{i}", 0.35, 0.85, (bx, by, 0.0), slate_m, seg=8, r2=0.48))
-        braz.append(k.cyl(f"braz_flame{i}", 0.28, 0.72, (bx, by, 0.85), amber_m, seg=8, r2=0.02))
-        k.light("POINT", (bx, by, 1.4), color=(1.0, 0.56, 0.12), energy=260, size=0.35)
-    for o in braz:
-        k.tag(o, "braziers")
-    # tactical warrior hero inside the stone circle + 2 silhouetted guards on the upper dais
-    k.hero("arjuna", (-0.8, -1.4, 0.05), -45, "sword_draw", scale=1.05, tag_name="warrior")
-    sil = k.silhouette_mat("guard_sil", (0.04, 0.04, 0.05))
-    for i, gx in enumerate((-2.2, 2.2)):
-        k.tag(k.kit("krk_kaurava_soldier", (gx, 4.6, 1.4), face=15 * (-1 if i == 0 else 1), scale=1.0, m=sil), "diorama")
-    k.camera((-13.5, -13.5, 12.8), (0.0, 0.2, 0.8), lens=54)
-    k.post(posterize=9, ink=1.0, ink_color=(0.02, 0.02, 0.02), bloom=0.4, bloom_threshold=1.2,
-           mist=(22, 68, (0.06, 0.19, 0.21), 0.5), vignette=0.28, contrast=12, saturation=1.08)
+    k.render_setup(samples=20, style="anime", exposure=0.0)
+    k.world_sky(zenith=(0.02, 0.07, 0.07), horizon=(0.06, 0.22, 0.21), ground=(0.02, 0.05, 0.05), strength=0.8)
+    L = (-0.5, -0.35, 0.8)
+    floor_m = a4.ink_hatch_mat("ink_floor", L, tone=0.05, scale=60, paper=(0.62, 0.52, 0.36), ink=(0.03, 0.025, 0.02))
+    floor2 = a4.ink_hatch_mat("ink_floor2", L, tone=0.12, scale=60, paper=(0.55, 0.46, 0.32), ink=(0.03, 0.025, 0.02))
+    slate = a4.ink_hatch_mat("ink_slate", L, tone=0.22, scale=50, paper=(0.33, 0.34, 0.36), ink=(0.02, 0.02, 0.025))
+    moss = a4.ink_hatch_mat("ink_moss", L, tone=0.1, scale=50, paper=(0.36, 0.38, 0.18), ink=(0.02, 0.025, 0.01))
+    stone = a4.ink_hatch_mat("ink_stone", L, tone=0.0, scale=55, paper=(0.6, 0.58, 0.52), ink=(0.02, 0.02, 0.02))
+    # flagstone floor: tiles of slightly varied height on the board (chasm gap along x = 3..6)
+    for i in range(-6, 7):
+        for j in range(-6, 7):
+            x, y = i * 1.6, j * 1.6
+            if 3.0 < x < 6.6:
+                continue
+            k.tag(k.box(f"tile{i}_{j}", (1.5, 1.5, 0.6 + rnd.uniform(0, 0.12)), (x, y, -0.3),
+                        floor_m if (i + j) % 3 else floor2), "floor")
+    # teal chasm: dark pit with glowing mist rising from it
+    k.box("chasm_pit", (3.6, 22, 0.2), (4.8, 0, -6), k.mat("pit", (0.0, 0.02, 0.02)))
+    k.tag(k.box("chasm_glow", (3.4, 22, 0.1), (4.8, 0, -3.5), k.emission("teal", (0.05, 0.75, 0.7), 2.5)), "chasm")
+    for i in range(4):
+        k.tag(k.plane(f"chasm_mist{i}", 3.6, 22, (4.8, 0, -2.5 + i * 0.6),
+                      k.glow_falloff(f"mist{i}_m", (0.1, 0.8, 0.75), 0.6, 1.5)), "chasm")
+    for sx in (-1, 1):
+        k.tag(k.box(f"chasm_wall{sx}", (0.3, 22, 6), (4.8 + sx * 1.8, 0, -3.3), slate), "cliffs")
+    # rocky cliff blocks around the board edge (low-poly, faceted)
+    for n in range(16):
+        a = 2 * math.pi * n / 16
+        R = rnd.uniform(12, 13.5)
+        front = math.cos(a - math.radians(225)) > 0.3     # the cliffs between the camera and the board stay low
+        h = rnd.uniform(0.8, 1.8) if front else rnd.uniform(3.0, 6.0)
+        c = k.cyl(f"cliff{n}", rnd.uniform(1.8, 2.8), h, (math.cos(a) * R, math.sin(a) * R, -0.6), slate, seg=6,
+                  r2=rnd.uniform(1.0, 2.2), smooth=False)
+        c.rotation_euler = (0, 0, rnd.uniform(0, 1))
+        k.tag(c, "cliffs")
+    # standing-stone circle where the commanders meet
+    for n in range(10):
+        a = 2 * math.pi * n / 10
+        s = k.box(f"stone{n}", (0.7, 0.45, rnd.uniform(1.6, 2.4)), (-3 + math.cos(a) * 3.2, 1 + math.sin(a) * 3.2, 0.9), stone)
+        s.rotation_euler = (rnd.uniform(-0.08, 0.08), 0, a)
+        k.tag(s, "stones")
+    k.tag(k.cyl("altar", 0.9, 0.5, (-3, 1, 0), stone, seg=8), "stones")
+    # braziers with amber flames and warm pools of light
+    fl = k.emission("flame", (1.0, 0.5, 0.1), 12)
+    for n, (x, y) in enumerate(((-3, 4.8), (-6.8, 1), (0.8, 1), (-3, -2.8), (8.5, 5), (8.5, -5))):
+        k.cyl(f"bowl{n}", 0.35, 0.9, (x, y, 0.0), slate, seg=8, r2=0.5)
+        k.tag(k.cyl(f"flame{n}", 0.32, 0.8, (x, y, 0.9), fl, seg=8, r2=0.02), "braziers")
+        k.disc(f"pool{n}", 3.0, (x, y, 0.12), k.glow_falloff(f"pool{n}_m", (1.0, 0.55, 0.15), 0.45, 2.5))
+    k.tag(k.motes((-1, 1, 2.5), (8, 6, 1.8), n=90, r=(0.03, 0.06), color=(1.0, 0.55, 0.15), strength=10, seed=4,
+                  name="embers"), "embers")
+    # crimson banners on poles
+    red = a4.ink_hatch_mat("ink_red", L, tone=0.05, scale=50, paper=(0.6, 0.06, 0.05), ink=(0.05, 0.0, 0.0))
+    for n, (x, y) in enumerate(((-6.5, 5.5), (0.5, 5.5), (9.5, 7.5), (9.5, -7.5))):
+        k.cyl(f"pole{n}", 0.06, 4.2, (x, y, 0), slate, seg=6)
+        k.tag(k.plane(f"banner{n}", 1.3, 2.4, (x + 0.45, y - 0.45, 2.7), red, rot=(90, 0, -45)), "banners")
+    # olive-amber scrub trees (low-poly cones)
+    for n in range(10):
+        a = rnd.uniform(0, 2 * math.pi)
+        R = rnd.uniform(8.5, 10.5)
+        x, y = math.cos(a) * R, math.sin(a) * R
+        k.tag(k.cyl(f"tree{n}", rnd.uniform(0.8, 1.3), rnd.uniform(2.4, 3.6), (x, y, 0.5), moss, seg=6, r2=0.05, smooth=False),
+              "trees")
+    # a chariot piece on the board (the vyuha token)
+    ch = k.kit("krk_rank_chariot", (8.4, 0.5, 0.0), 30, scale=0.8, m=stone)
+    k.tag(ch, "chariot")
+    k.camera((-38, -38, 40), (1.5, 0.5, 0), lens=70)
+    k.post(mist=(55, 40, (0.08, 0.3, 0.3), 0.25), ink=0.9, posterize=10, vignette=0.35, contrast=8, saturation=1.05)

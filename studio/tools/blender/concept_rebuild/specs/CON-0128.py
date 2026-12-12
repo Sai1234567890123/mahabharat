@@ -1,97 +1,90 @@
-"""CON-0128 Volumetric fog & overgrown stone-staircase depth for Vanaparva ashram / Indrakila Shiva shrine.
-Wide symmetrical establishing shot looking up mossy stone temple stairs through guardian dvarapala statues and an
-ornate stone gate toward a tiered Nagara temple spire framed by gnarled forest trees and misty god-rays."""
+"""CON-0128 Indrakila forest shrine: wide symmetrical low-angle shot up mossy stone temple stairs, past two weathered
+guardian statues and a stone gate, toward a tiered shrine on the ridge; steep cliffs and overhanging trees frame it,
+heavy mist and pale god-rays through the canopy. Sage green, slate grey mist, weathered stone, pale overcast sky."""
 import math
 import pathlib
 import sys
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+import _agent2 as a2
 
-TITLE = "Overgrown Forest Shrine Staircase and Misty Temple Gate"
+TITLE = "Indrakila Shrine Stairs in Mist"
 TARGET_CELL = None
 CHECKLIST = [
-    dict(item="Mossy stone temple staircase ascending symmetrically up the center", src="original_shot_description", tags=["stairs"], min=0.06, where="lower_third"),
-    dict(item="Colossal stone guardian dvarapala statues flanking the stairs", src="camera_plan", tags=["guardians"], min=0.04),
-    dict(item="Carved stone temple gate pillars and pointed arch", src="original_shot_description / required_assets", tags=["gate"], min=0.05),
-    dict(item="Tiered Nagara pagoda spire rising beyond the gate", src="original_shot_description / required_assets", tags=["temple"], min=0.03),
-    dict(item="Overgrown banyan trees, roots, and ferns framing cliffs", src="required_assets / style", tags=["forest"], min=0.12),
-    dict(item="Misty volumetric-look god-rays and sage-grey atmospheric fog", src="lighting_plan / vfx_elements", tags=["fog"], min=0.03),
-    dict(item="Low-angle symmetrical establishing push-in up the staircase", src="camera_plan", cam=dict(lens_max=32, z_max=1.8, pitch_min=6)),
-    dict(item="Sage green moss, weathered stone, and misty pale overcast backlight", src="lighting_plan / palette", visual=True),
+    dict(item="Mossy stone staircase climbing the frame centre", src="original_shot_description", tags=["stairs"], min=0.08, where="center"),
+    dict(item="Stone temple gate on the stairs", src="original_shot_description", tags=["gate"], min=0.015),
+    dict(item="Tiered pagoda shrine at the top", src="original_shot_description", tags=["pagoda"], min=0.01),
+    dict(item="Guardian statues flanking the stairs", src="camera_plan", tags=["guardians"], min=0.02),
+    dict(item="Overhanging foliage and steep rock cliffs framing the shot", src="camera_plan / atmosphere", tags=["foliage", "cliffs"], min=0.03),
+    dict(item="Low-angle symmetrical framing looking up the stairs", src="camera_plan", cam=dict(z_max=2.0, pitch_min=3)),
+    dict(item="Volumetric misty backlight and god-rays through canopy, soft bounce on wet moss", src="lighting_plan", visual=True),
+    dict(item="Sage green, slate grey mist, weathered stone, pale overcast sky", src="palette", visual=True),
 ]
 VISUAL = {
-    7: "pending: ready for L4 render",
+    6: 'partial: soft misty backlight and depth haze read well, but the fake god-rays are thin grainy strips rather than true volumetric shafts (no volume_box)',
+    7: "pass: sage-green moss, slate-grey mist and weathered stone under a pale overcast sky; the research's pastel-viewport / greyscale promo split is not reproduced (concept text wins)",
 }
 
 
 def build(k):
-    import _agent2 as A
-
-    k.render_setup(samples=20, style="3d", exposure=0.05)
-    k.world_sky(zenith=(0.45, 0.54, 0.56), horizon=(0.74, 0.8, 0.78), ground=(0.14, 0.18, 0.14), strength=1.1,
-                sun_dir=(0.0, 1.0, 0.35), sun_color=(0.95, 0.98, 0.92), sun_glow=1.8, glow_size=0.22)
-    k.sun(azimuth=180, elevation=32, color=(0.96, 0.98, 0.9), strength=3.6, angle=6.0)
-
-    k.ground(size=300, c1=(0.12, 0.18, 0.1), c2=(0.24, 0.32, 0.18), scale=0.5, rough=0.9, bump=0.5)
-
-    moss_st = k.mat_noise("mossy_stone", (0.22, 0.25, 0.2), (0.34, 0.4, 0.26), scale=0.8, rough=0.85, bump=0.6)
-    weathered = k.mat_noise("weathered_stone", (0.26, 0.26, 0.25), (0.42, 0.41, 0.38), scale=1.0, rough=0.8, bump=0.5)
-
-    # Mossy stone staircase rising along +Y
-    ST = []
-    for i in range(18):
-        y = -1.5 + i * 0.85
-        z = i * 0.24
-        ST.append(k.box(f"step{i}", (6.8, 1.0, 0.32), (0.0, y, z), moss_st))
-    ST.append(k.box("courtyard", (16.0, 18.0, 0.6), (0.0, 19.0, 4.1), moss_st))
-    for side in (-1, 1):
-        ST.append(k.box(f"balustrade{side}", (0.7, 15.5, 1.6), (side * 3.7, 5.5, 2.2), moss_st, rot=(-15.5, 0, 0)))
-    for o in ST:
-        k.tag(o, "stairs")
-
-    # Guardian dvarapala statues flanking the stairs
-    gL = k.guardian_statue((-4.6, 4.5, 1.2), h=7.5, m=weathered, face=-25, weapon="gada", name="guardL")
-    gR = k.guardian_statue((4.6, 4.5, 1.2), h=7.5, m=weathered, face=25, weapon="gada", name="guardR")
-    for o in (gL, gR):
-        k.tag(o, "guardians")
-
-    # Temple gateway pillars & pointed arch at top of stairs
-    GT = [
-        k.pillar((-3.2, 12.0, 4.0), h=7.0, r=0.55, m=weathered, bands=5, name="gate_pL"),
-        k.pillar((3.2, 12.0, 4.0), h=7.0, r=0.55, m=weathered, bands=5, name="gate_pR"),
-        k.arch((-3.2, 12.0, 11.4), (3.2, 12.0, 11.4), rise=2.6, thick=0.75, m=weathered, name="gate_arch", pointed=0.8),
-        k.box("gate_lintel", (8.8, 1.4, 1.2), (0.0, 12.0, 14.2), weathered),
-    ]
-    for o in GT:
-        k.tag(o, "gate")
-
-    # Tiered Nagara temple spire rising beyond the gate
-    sp = k.spire((0.0, 22.0, 4.4), h=18.0, r=3.8, m=weathered, tiers=9, name="shrine_spire")
-    k.tag(sp, "temple")
-
-    # Overgrown banyan trees, cliffs, and foreground ferns
-    bark = k.mat_noise("old_bark", (0.18, 0.14, 0.1), (0.28, 0.22, 0.15), scale=1.2, rough=0.9, bump=0.6)
-    sage_leaf = k.mat_noise("sage_canopy", (0.14, 0.28, 0.14), (0.28, 0.44, 0.22), scale=0.8, rough=0.8, bump=0.4)
-    FR = [
-        A.cliff_wall((-13.0, 12.0, 8.0), size=(9, 26, 20), m=moss_st, seed=1, name="cliffL", strength=2.2, noise=3.5),
-        A.cliff_wall((13.0, 12.0, 8.0), size=(9, 26, 20), m=moss_st, seed=2, name="cliffR", strength=2.2, noise=3.5),
-    ]
-    for loc, sd in [((-6.5, 1.5, 0), 1), ((6.5, 1.5, 0), 2), ((-7.2, 14.0, 3.8), 3), ((7.2, 14.0, 3.8), 4)]:
-        t, c = k.tree(loc, h=12.5, trunk_r=0.85, canopy_r=6.8, bark=bark, leaf=sage_leaf, seed=sd, roots=18, name=f"ft_{sd}")
-        FR += [t, c]
-    FR.append(k.fern_card((-3.6, -4.5, 0.0), size=2.4, m=sage_leaf, rot=(82, 0, 22), seed=3, name="ff_l"))
-    FR.append(k.fern_card((3.6, -4.5, 0.0), size=2.4, m=sage_leaf, rot=(82, 0, -22), seed=4, name="ff_r"))
-    for o in FR:
-        k.tag(o, "forest")
-
-    # Misty god-rays and fog cards
-    rays = k.light_rays((0.0, 24.0, 22.0), (0.0, 2.0, 1.5), n=10, length=28, spread=8.0, width=(0.8, 2.4),
-                        color=(0.88, 0.95, 0.92), strength=2.8, seed=128)
-    hz1 = A.haze_card("fog1", (0.0, 9.5, 5.5), (22.0, 12.0), color=(0.7, 0.78, 0.76), alpha=0.22, rot=(90, 0, 0), strength=0.85)
-    hz2 = A.haze_card("fog2", (0.0, 17.5, 7.5), (28.0, 16.0), color=(0.74, 0.82, 0.8), alpha=0.28, rot=(90, 0, 0), strength=0.9)
-    for o in rays + [hz1, hz2]:
-        k.tag(o, "fog")
-
-    k.light("AREA", (0.0, -5.0, 3.5), color=(0.7, 0.82, 0.78), energy=140, size=4.0, target=(0, 6.0, 3.5))
-    k.camera((0.0, -8.4, 1.35), (0.0, 14.0, 5.4), lens=26)
-    k.post(mist=(8, 65, (0.6, 0.68, 0.66), 0.58), bloom=0.5, contrast=8, saturation=0.95, vignette=0.22)
+    import bpy
+    k.render_setup(samples=20, style="3d", exposure=0.0)
+    k.world_sky(zenith=(0.62, 0.68, 0.7), horizon=(0.82, 0.85, 0.84), ground=(0.3, 0.33, 0.3), strength=1.0)
+    k.sun(azimuth=180, elevation=38, color=(0.95, 0.97, 0.92), strength=2.2)
+    moss = k.mat_noise("moss_stone", (0.2, 0.3, 0.16), (0.38, 0.4, 0.36), scale=3.0, rough=0.8, bump=0.4)
+    stone = k.mat_noise("old_stone", (0.4, 0.41, 0.4), (0.27, 0.3, 0.26), scale=2.0, rough=0.85, bump=0.5)
+    rock = k.mat_noise("cliff_rock", (0.28, 0.3, 0.29), (0.18, 0.22, 0.17), scale=1.2, rough=0.9, bump=0.6)
+    leaf = k.mat_noise("leaf", (0.12, 0.2, 0.09), (0.22, 0.3, 0.15), scale=6, rough=0.8, bump=0.2)
+    bark = k.mat("bark", (0.12, 0.1, 0.08), 0.9)
+    roof = k.mat_noise("roof", (0.18, 0.22, 0.2), (0.3, 0.33, 0.3), scale=5, rough=0.7, bump=0.3)
+    k.ground(size=300, c1=(0.16, 0.22, 0.12), c2=(0.26, 0.3, 0.22), scale=0.4, loc=(0, 0, -0.02))
+    # staircase: 22 steps, 1 m deep, 0.5 m rise, cheek walls on both sides
+    S = []
+    for i in range(22):
+        S.append(k.box(f"step{i}", (5.0, 1.0, 0.5), (0, 3 + i * 1.0, 0.25 + i * 0.5), moss if i % 3 else stone))
+    for sx in (-1, 1):
+        for i in range(0, 22, 2):
+            S.append(k.box(f"cheek{sx}_{i}", (0.7, 2.0, 1.4), (sx * 2.85, 3.5 + i, 0.7 + i * 0.5), stone))
+    S.append(k.box("landing", (12, 14, 11), (0, 31, 5.5), moss))
+    k.tag(k.join(S, "stairs"), "stairs")
+    # gate (torana) on the stairs: two square pillars, a lintel and a cornice
+    G = []
+    for sx in (-1, 1):
+        G.append(k.box(f"gp{sx}", (0.8, 0.8, 6.5), (sx * 3.1, 14, 6.5 + 3.25), stone))
+    G.append(k.box("lintel", (7.6, 1.0, 0.8), (0, 14, 13.2), stone))
+    G.append(k.box("cornice", (8.6, 1.4, 0.4), (0, 14, 13.8), moss))
+    G.append(k.cyl("finial", 0.5, 1.2, (0, 14, 14.0), stone, seg=8, r2=0.05))
+    k.tag(k.join(G, "gate"), "gate")
+    # tiered shrine on the ridge: stone cella with five shrinking hipped roofs
+    P = [k.box("cella", (6, 6, 5), (0, 32, 11 + 2.5), stone)]
+    z = 16
+    for t in range(5):
+        w = 9.0 - t * 1.5
+        P.append(k.cyl(f"roof{t}", w * 0.72, 1.6, (0, 32, z), roof, seg=4, r2=w * 0.45, rot=(0, 0, 45)))
+        P.append(k.box(f"drum{t}", (w * 0.55, w * 0.55, 0.9), (0, 32, z + 1.6 + 0.45), stone))
+        z += 2.5
+    P.append(k.cyl("spire", 0.8, 3.0, (0, 32, z), stone, seg=8, r2=0.05))
+    k.tag(k.join(P, "pagoda"), "pagoda")
+    # weathered guardian statues at the foot of the stairs
+    gm = k.mat_noise("guard_stone", (0.36, 0.38, 0.34), (0.22, 0.28, 0.19), scale=2.5, rough=0.85, bump=0.6)
+    for sx in (-1, 1):
+        g = k.guardian_statue((sx * 4.3, 2.0, 0), h=4.6, m=gm, face=0, name=f"guard{sx}")
+        k.tag(g, "guardians")
+    # steep cliffs on both sides
+    for sx in (-1, 1):
+        c = a2.cliff_wall((sx * 17, 22, 18), size=(14, 50, 40), m=rock, seed=3 + sx, name=f"cliff{sx}", strength=3.0)
+        k.tag(c, "cliffs")
+    # overhanging trees from the cliff tops and foreground ferns
+    for sx, y, h in ((-1, 6, 13), (1, 8, 14), (-1, 20, 12), (1, 24, 11)):
+        t = k.tree((sx * 9.5, y, 0), h=h, trunk_r=0.6, canopy_r=6, bark=bark, leaf=leaf, seed=int(y), roots=12 if y < 10 else 0)
+        k.tag(t[0] if isinstance(t, tuple) else t, "foliage")
+    for i, (x, y) in enumerate(((-3.6, -0.5), (3.4, -0.3), (-5.5, 1.0), (5.6, 1.2))):
+        f = k.fern_card((x, y, 0), size=2.4, m=leaf, rot=(0, 0, 20 * (i % 2 * 2 - 1)), seed=i)
+        k.tag(f, "foliage")
+    # pale god-rays slanting down through the canopy toward the stairs
+    for r in k.light_rays((16, 34, 34), (-6, 10, 0), n=6, length=50, spread=5, width=(0.3, 1.2),
+                          color=(0.88, 0.95, 0.88), strength=0.22, seed=4):
+        k.tag(r, "rays")
+    k.light("AREA", (0, -6, 4), color=(0.8, 0.88, 0.82), energy=500, size=8, target=(0, 6, 2))
+    k.camera((0, -5.5, 1.3), (0, 18, 10.5), lens=24)
+    k.post(mist=(10, 60, (0.74, 0.79, 0.77), 0.45), bloom=0.15, vignette=0.25, saturation=0.85, contrast=10)

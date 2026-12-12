@@ -1,91 +1,73 @@
-"""CON-0335 Overgrown classical stone arches and Naga-loka emerald cavern water ruins: sunlit weathered limestone
-arcade overgrown with vines and ferns opening onto a sunken emerald-teal water channel with stone monoliths and
-carved skulls, framed for monumental ancient ruin scale."""
-import math
-import random
-
-TITLE = "Sunlit overgrown limestone arches over emerald Naga-loka water ruins"
+"""CON-0335 Sunlit overgrown arcade of the forest ruins (UE5 lookdev reference): a symmetrical low eye-level glide down a
+corridor of ruined limestone arches swallowed by moss, creepers and trees, crisp blue sky above, the sun blooming through
+the far arch, dust motes in the shafts; bare-chested Arjuna walks the nave past an abandoned wooden cart and crates."""
+TITLE = "Sunlit overgrown limestone arcade in the forest ruins"
 TARGET_CELL = None
 CHECKLIST = [
-    dict(item="Sunlit overgrown limestone stone arches forming a ruined arcade", src="description / assets", tags=["arches"], min=0.18),
-    dict(item="Overgrown canopy foliage, vines, and ferns along the ruins", src="description", tags=["foliage"], min=0.06),
-    dict(item="Moody emerald-teal cavern water channel along the lower aisle", src="lighting / palette", tags=["emerald_water"], min=0.08, where="bottom"),
-    dict(item="Carved stone monoliths and relic skulls along the water ledge", src="description", tags=["monoliths"], min=0.025),
-    dict(item="Explorer hero figure on the ruin threshold for scale", src="shot scale", tags=["hero"], min=0.02),
-    dict(item="Wide symmetrical low-to-eye-level architectural corridor framing", src="camera", cam=dict(lens_max=35, z_min=1.0, z_max=2.5, pitch_min=-5, pitch_max=10)),
-    dict(item="Crisp sunlit limestone sky light contrasting with moody emerald-teal water bounce and sun bloom", src="lighting", visual=True),
+    dict(item="Symmetrical corridor of ruined limestone arches", src="description / camera / assets", tags=["arches"], min=0.2),
+    dict(item="Overgrowth: moss, creepers, trees and undergrowth", src="description / atmosphere", tags=["foliage"], min=0.05),
+    dict(item="Arjuna walking the nave (small human scale)", src="hero_focus", tags=["arjuna"], min=0.006, where="center"),
+    dict(item="Warm wooden cart, barrels and crates", src="required_assets / palette", tags=["cart"], min=0.004),
+    dict(item="Low-to-eye-level symmetrical framing", src="camera", cam=dict(lens_max=32, z_max=1.8, pitch_min=-3, pitch_max=12)),
+    dict(item="Crisp sunlit Lumen sky, sun bloom in the arches, dust motes", src="lighting / vfx", visual=True),
+    dict(item="Palette: sunlit limestone beige, sky blue, moss green, warm wood brown", src="palette", visual=True),
 ]
-VISUAL = {6: "pending: ready for L4 render"}
+VISUAL = {5: "partial: crisp sunlit pillars, warm light shaft and dust motes in the nave, bloom at the far arch; the sky reads pale blue-white rather than a crisp saturated blue",
+          6: "partial: limestone beige, moss/leaf green and warm wood brown read; sky blue is weak and the overgrowth is stylised (blob canopies, sparse creepers) rather than photoreal UE5"}
 
 
 def build(k):
-    import sys, pathlib
-    sys.path.insert(0, str(pathlib.Path(__file__).parent))
-    import _agent5 as A
-
+    import math, random
+    from mathutils import Vector
     k.render_setup(samples=20, style="photoreal", exposure=0.0)
-    k.world_sky(zenith=(0.14, 0.42, 0.82), horizon=(0.66, 0.82, 0.92), ground=(0.06, 0.14, 0.12), strength=1.05)
-    k.sun(azimuth=132, elevation=38, color=(1.0, 0.92, 0.78), strength=4.5)
-
-    stone = k.mat_noise("limestone", (0.58, 0.50, 0.36), (0.76, 0.67, 0.50), scale=1.8, rough=0.88, bump=0.5)
-    dark_stone = k.mat_noise("wet_stone", (0.14, 0.18, 0.16), (0.28, 0.30, 0.25), scale=2.5, rough=0.45, bump=0.5)
-    bark = k.mat_noise("ruin_bark", (0.18, 0.13, 0.08), (0.30, 0.22, 0.14), scale=4.0, rough=0.92, bump=0.6)
-    leaf_m = k.mat_noise("ruin_leaf", (0.10, 0.30, 0.09), (0.24, 0.48, 0.16), scale=2.5, rough=0.75, bump=0.3)
-
-    # Sunken stone ledges flanking a central emerald water channel
-    for sx in (-1, 1):
-        ledge = k.box(f"ledge{sx}", (6.5, 44.0, 1.4), (sx * 5.2, 14.0, 0.3), dark_stone)
-        k.tag(ledge, "arches")
-
-    # Overgrown classical limestone arches down both sides
-    for i in range(6):
-        y = -1.0 + i * 5.5
-        for sx in (-1, 1):
-            p = k.pillar((sx * 3.8, y, 1.0), h=6.2, r=0.48, m=stone, name=f"arc_p{sx}_{i}")
-            k.tag(p, "arches")
-            if i > 0:
-                a = k.arch((sx * 3.8, y - 5.5, 7.6), (sx * 3.8, y, 7.6), 1.8, 0.65, stone, name=f"arc_s{sx}_{i}")
-                k.tag(a, "arches")
-        if i % 2 == 1:
-            cross = k.arch((-3.8, y, 7.6), (3.8, y, 7.6), 2.8, 0.7, stone, name=f"arc_x{i}")
-            k.tag(cross, "arches")
-            ent = k.box(f"beam{i}", (9.2, 0.7, 0.6), (0, y, 9.6), stone)
-            k.tag(ent, "arches")
-
-    # Emerald-teal cavern water channel + glowing emerald water bounce
-    water_m = k.mat("emerald_water_m", (0.02, 0.34, 0.28), rough=0.06, metal=0.0, emit=(0.04, 0.55, 0.42), emit_strength=0.45, spec=0.9)
-    water = k.plane("emerald_water", 6.0, 46.0, (0.0, 14.0, 0.15), water_m)
-    k.tag(water, "emerald_water")
-    for y in (2.0, 9.0, 17.0):
-        k.light("POINT", (0.0, y, 0.6), (0.1, 0.85, 0.65), 180, 1.5)
-
-    # Carved stone monoliths & stone skulls on ledges
-    rnd = random.Random(22)
-    for i, (mx, my, mh) in enumerate(((-2.5, 4.5, 2.2), (2.7, 6.2, 2.6), (-2.6, 11.5, 3.0), (2.5, 13.0, 2.4))):
-        mon = k.box(f"monolith{i}", (0.75, 0.75, mh), (mx, my, 1.0 + mh * 0.5), dark_stone, rot=(0, rnd.uniform(-6, 6), rnd.uniform(-15, 15)))
-        sk = k.sphere(f"skull{i}", 0.38, (mx * 0.88, my - 0.6, 1.35), stone, seg=14, scale=(0.9, 1.1, 1.15))
-        k.tag(mon, "monoliths")
-        k.tag(sk, "monoliths")
-
-    # Overgrown trees, hanging vines, and ferns
-    for tx, ty, sd in ((-6.0, 3.0, 1), (6.2, 7.0, 2), (-5.5, 15.0, 3), (5.8, 18.0, 4)):
-        tr, lf = k.tree((tx, ty, 1.0), h=10.5, trunk_r=0.55, canopy_r=4.8, bark=bark, leaf=leaf_m, seed=sd, roots=12, name=f"ruin_tree{sd}")
-        k.tag(tr, "foliage")
-        k.tag(lf, "foliage")
+    k.world_sky(zenith=(0.12, 0.3, 0.75), horizon=(0.6, 0.75, 0.95), ground=(0.25, 0.22, 0.15), strength=1.2,
+                sun_dir=Vector((0.15, 0.9, 0.35)).normalized(), sun_color=(1.0, 0.9, 0.7), sun_glow=6.0, glow_size=0.06)
+    k.sun(azimuth=170, elevation=35, color=(1.0, 0.92, 0.75), strength=5.0, angle=1.0)
+    k.ground(c1=(0.3, 0.33, 0.16), c2=(0.5, 0.45, 0.3), scale=0.5, bump=0.4)
+    lime = k.mat_noise("limestone", (0.72, 0.64, 0.5), (0.55, 0.5, 0.4), scale=3, rough=0.85, bump=0.5)
+    H = k.hall(length=40, width=9, h=7, spacing=5, m=lime, wall_m=lime, arches=True, back_wall=False, roof=False, name="arcade")
+    rnd = random.Random(3)
+    for o in H:
+        k.tag(o, "arches")
+    # ruined: drop a few broken blocks along the nave edges
     for i in range(10):
-        fx = -2.4 if i % 2 == 0 else 2.4
-        fy = -1.5 + i * 2.2
-        fc = k.fern_card((fx, fy, 1.0), size=1.8, m=leaf_m, rot=(90, 0, rnd.uniform(-35, 35)), seed=i, name=f"fern{i}")
-        k.tag(fc, "foliage")
-
-    # Explorer hero on the left ledge looking into the sunlit emerald ruin
-    hero = k.hero("arjuna", (-2.2, 2.2, 1.0), -155, "stand", tag_name="hero")
-    A.slim(hero, 1)
-
-    # Sunbeams streaming through the overhead arches
-    for r in k.light_rays((10.0, 10.0, 18.0), (-1.5, 8.0, 1.0), n=8, length=24, spread=10, width=(0.4, 1.4),
-                          color=(1.0, 0.92, 0.7), strength=1.8, seed=7):
-        k.tag(r, "foliage")
-
-    k.camera((0.0, -7.2, 1.75), (0.0, 9.0, 2.4), lens=26)
-    k.post(mist=(14, 55, (0.38, 0.62, 0.58), 0.35), bloom=0.45, contrast=8, saturation=1.12, vignette=0.2)
+        b = k.box(f"rubble{i}", (rnd.uniform(0.5, 1.4), rnd.uniform(0.5, 1.2), rnd.uniform(0.3, 0.8)),
+                  (rnd.choice((-1, 1)) * rnd.uniform(3, 4.3), rnd.uniform(3, 35), 0.3), lime, rot=(0, 0, rnd.uniform(0, 90)))
+        k.tag(b, "arches")
+    # overgrowth: trees behind the arcade, grass, hanging creepers
+    bark = k.mat("bark", (0.18, 0.13, 0.08), 0.9)
+    leaf = k.mat_noise("leaf", (0.12, 0.3, 0.06), (0.25, 0.45, 0.1), scale=6, rough=0.7)
+    F = []
+    for i, (x, y) in enumerate(((-11, 8), (11, 12), (-10, 22), (12, 28), (-3, 52), (5, 48))):
+        F += [o for o in k.tree((x, y, 0), h=rnd.uniform(12, 16), trunk_r=0.7, canopy_r=6, bark=bark, leaf=leaf, seed=i) or []]
+    g = k.grass((0, 26), (12, 22), n=7000, h=(0.15, 0.45), m=leaf, seed=1)
+    F.append(g)
+    vine = k.mat_noise("creeper", (0.08, 0.22, 0.04), (0.18, 0.35, 0.08), scale=8, rough=0.7)
+    for i in range(16):
+        side = -1 if i % 2 else 1
+        y = (i // 2) * 5 + rnd.uniform(-0.6, 0.6)
+        z0 = 7.0
+        pts = [Vector((side * (4.5 - 0.1 * t), y + 0.2 * math.sin(t), z0 - t * rnd.uniform(0.6, 0.9))) for t in range(6)]
+        F.append(k.ribbon(f"creeper{i}", pts, [0.5, 0.45, 0.4, 0.3, 0.2, 0.05], vine, up=(0, 0, 1)))
+    for o in F:
+        if o is not None:
+            k.tag(o, "foliage")
+    # wooden cart, barrels and crates by the left pillars
+    wood = k.mat_noise("wood", (0.35, 0.2, 0.09), (0.5, 0.3, 0.14), scale=10, rough=0.75)
+    C = [k.box("cart_bed", (1.4, 2.4, 0.25), (-2.6, 7.5, 0.85), wood),
+         k.box("cart_side", (0.08, 2.4, 0.5), (-3.3, 7.5, 1.15), wood),
+         k.box("cart_shaft", (0.1, 2.6, 0.1), (-2.3, 5.4, 0.55), wood, rot=(12, 0, 0))]
+    for sx in (-1, 1):
+        C.append(k.cyl(f"cart_wheel{sx}", 0.6, 0.1, (-2.6 + sx * 0.8, 7.5, 0.6), wood, seg=16, rot=(0, 90, 0)))
+    C += [k.cyl("barrel1", 0.35, 0.9, (2.8, 9.0, 0.45), wood, seg=14), k.cyl("barrel2", 0.35, 0.9, (3.3, 9.7, 0.45), wood, seg=14),
+          k.box("crate1", (0.8, 0.8, 0.8), (2.9, 6.6, 0.4), wood, rot=(0, 0, 20)), k.box("crate2", (0.6, 0.6, 0.6), (3.0, 6.7, 1.1), wood)]
+    for o in C:
+        k.tag(o, "cart")
+    # bare-chested Arjuna walking toward the far sunlit arch
+    k.hero("arjuna", (0.4, 5.5, 0), face=180, pose_name="stand")
+    # sun bloom through the far end + motes in the shafts
+    k.light("AREA", (0, 44, 6), (1.0, 0.85, 0.6), 4000, 6, target=(0, 10, 1))
+    k.motes((0, 14, 2.5), (6, 20, 3), n=250, r=(0.01, 0.025), color=(1.0, 0.9, 0.6), strength=6, seed=4)
+    k.light_rays((-4, 30, 14), (1, 12, 0), n=6, length=30, spread=4, width=(0.3, 1.0), color=(1.0, 0.9, 0.65), strength=0.3, seed=2)
+    k.camera((0, -3.0, 1.3), (0, 30, 2.8), lens=24)
+    k.post(mist=(25, 70, (0.7, 0.8, 0.95), 0.25), bloom=0.6, bloom_threshold=0.9, contrast=8, saturation=1.05, vignette=0.2)

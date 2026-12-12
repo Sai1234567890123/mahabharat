@@ -71,7 +71,8 @@ def coverage():
         vb, _ = _id_pass(lambda o: o in vols)
         vol_idx = {o.pass_index for o in vols}
         for k_, v in vb.items():
-            if k_ in vol_idx:
+            # a tag can hold solids and see-through glows: keep whichever pass covers more (never drop the solids)
+            if k_ in vol_idx and v[0] > by_index.get(k_, [0])[0]:
                 by_index[k_] = v
     return _summarise(by_index, w, h)
 

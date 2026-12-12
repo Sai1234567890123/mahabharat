@@ -1,80 +1,62 @@
-"""CON-0112 EP01 Arjuna vs Karna: Wind-whipped Kurukshetra two-shot on chariot (Krishna's counsel at center of
-storm). Clean cel-shaded mythic animation look: blood-crimson ground, blazing golden-ochre dusty sky under storm
-slate clouds, Krishna & Arjuna on the gilded chariot beneath the Hanuman banner amidst swirling dust."""
-import math
+"""CON-0112 EP01 Arjuna vs Karna: medium two-shot on the chariot in the eye of a wind-whipped Kurukshetra storm.
+Krishna at the reins and Arjuna still at the centre, dark slate overcast above, ochre dust clouds billowing past,
+battlefield fires throwing warm amber up from below. Cel-shaded ink look."""
 import pathlib
+import random
 import sys
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 
-TITLE = "Kurukshetra Storm Two-Shot: Krishna and Arjuna on the Chariot"
+TITLE = "Stillness in the Storm: Krishna's Counsel on the Chariot"
 TARGET_CELL = None
 CHECKLIST = [
-    dict(item="Krishna steady at the front of the chariot", src="story_purpose / animation_requirements", tags=["krishna"], min=0.025),
-    dict(item="Arjuna beside Krishna in the chariot two-shot", src="original_shot_description", tags=["arjuna_fig"], min=0.015),
-    dict(item="Arjuna's chariot and Hanuman banner amidst the storm", src="required_assets / style", tags=["chariot"], min=0.08),
-    dict(item="Billowing crimson-amber battlefield dust clouds and wind streaks", src="vfx_requirements / style", tags=["dust"], min=0.04),
-    dict(item="Slow dramatic push-in low-heroic chariot angle", src="camera_plan / style", cam=dict(lens_min=28, lens_max=45, z_max=1.6)),
-    dict(item="Storm slate upper sky vs blazing golden-ochre horizon and blood-crimson ground", src="lighting_plan / palette", visual=True),
-    dict(item="Philosophical stillness at the center of wind-whipped Kurukshetra chaos", src="story_purpose", visual=True),
+    dict(item="Chariot carrying the two-shot", src="required_assets / original_shot_description", tags=["chariot"], min=0.10),
+    dict(item="Arjuna standing still at the centre of the storm", src="story_purpose", tags=["arjuna"], min=0.02),
+    dict(item="Krishna at the reins (yellow drape)", src="story_purpose / palette", tags=["krishna"], min=0.006),
+    dict(item="Dark stormy overcast sky", src="lighting_plan", tags=["storm_sky"], min=0.15),
+    dict(item="Billowing ochre dust clouds whipped by wind", src="vfx_requirements / atmosphere", tags=["dust"], min=0.05),
+    dict(item="Battlefield fires giving warm amber glow", src="lighting_plan", tags=["fire"], min=0.004),
+    dict(item="Low front-on chariot angle", src="camera_angle", cam=dict(z_max=2.0, pitch_min=0)),
+    dict(item="Storm slate vs warm fire-amber, dusty ochre, bronze; cel-shaded", src="lighting_plan palette / art_style", visual=True),
 ]
-VISUAL = {
-    5: "pending: ready for L4 render",
-    6: "pending: ready for L4 render",
-}
+VISUAL = {7: "partial: crimson ground, burnished-gold chariot, yellow-draped Krishna at the reins and Arjuna standing still under the canopy read as a medium two-shot in a dust storm; the fire up-light tints the storm ceiling ember-red instead of slate, and Krishna is a kit soldier re-skinned yellow (one rigged hero per scene)"}
 
 
 def build(k):
     import _agent2 as A
-
-    k.render_setup(samples=20, style="anime", exposure=0.0)
-    k.world_sky(zenith=(0.13, 0.14, 0.2), horizon=(0.92, 0.56, 0.2), ground=(0.24, 0.06, 0.04), strength=1.1,
-                sun_dir=(0.18, 1.0, 0.12), sun_color=(1.0, 0.68, 0.25), sun_glow=2.6, glow_size=0.16)
-    k.sun(azimuth=170, elevation=10, color=(1.0, 0.68, 0.26), strength=5.0, angle=2.5)
-
-    k.ground(size=350, c1=(0.24, 0.06, 0.04), c2=(0.42, 0.15, 0.07), scale=0.45, bump=0.4)
-
-    # Chariot + Hanuman banner
-    ch = k.kit("krk_arjuna_chariot", (0.0, 0.6, 0.0), face=18, scale=1.0)
-    bn = k.kit("krk_ape_banner", (0.12, 1.35, 0.35), face=18, scale=1.0)
-    for o in (ch, bn):
-        k.tag(o, "chariot")
-
-    # Krishna (rigged) standing calm and centered on deck
-    k.hero("krishna", (-0.38, 0.2, 0.95), face=25, pose_name="calm_stance", scale=1.0, tag_name="krishna")
-
-    # Arjuna (kit archer) beside Krishna on the chariot
-    am = k.mat("arjuna_bronze", (0.28, 0.16, 0.09), rough=0.45, metal=0.2)
-    ar = k.kit("krk_pandava_archer", (0.42, 0.85, 0.95), face=-12, scale=1.0, m=am)
-    k.tag(ar, "arjuna_fig")
-
-    # Distant Kaurava battlefield silhouettes & banners
-    sil = k.silhouette_mat((0.06, 0.02, 0.02))
-    k.soldier_line(-24, 24, 26, 20, kind="krk_kaurava_soldier", m=sil, seed=112)
-    k.kit("krk_rank_chariot_red", (-9, 24, 0), 160, 1.0, sil)
-    k.kit("krk_rank_chariot_red", (10, 28, 0), 195, 1.0, sil)
-
-    # Billowing crimson-amber dust clouds & wind streaks
-    dc1 = A.solid_clouds((-4.0, 8.0, 1.4), (5.0, 2.5, 0.8), n=9, r=(1.4, 2.6), c1=(0.55, 0.22, 0.1), c2=(0.82, 0.42, 0.18),
-                         seed=1, emit=0.55, name="dustL")
-    dc2 = A.solid_clouds((4.5, 9.5, 1.6), (5.0, 2.5, 0.8), n=9, r=(1.4, 2.6), c1=(0.52, 0.2, 0.1), c2=(0.85, 0.45, 0.2),
-                         seed=2, emit=0.55, name="dustR")
-    wind_m = k.glow_falloff("wind_streak", (0.95, 0.65, 0.28), 3.5, 1.2)
-    W = [dc1, dc2]
-    for i, z in enumerate((0.6, 1.3, 2.1, 2.8)):
-        y = -0.8 + i * 0.9
-        w = k.ribbon(f"wind{i}", [(-4.5, y, z), (-1.2, y + 0.2, z + 0.15), (2.4, y - 0.1, z + 0.05), (5.2, y + 0.3, z + 0.25)],
-                     [0.02, 0.09, 0.07, 0.0], wind_m, up=(0, 1, 0))
-        w.visible_shadow = False
-        W.append(w)
-    for o in W:
-        k.tag(o, "dust")
-
-    # Starburst solar flash behind horizon
-    k.halo((0.9, 28.0, 4.8), 2.8, color=(1.0, 0.76, 0.28), strength=10, face_to=(-0.9, -4.4, 1.35), rings=1, rays=10, name="sun_flash")
-
-    k.light("SPOT", (1.2, 5.5, 3.0), color=(1.0, 0.7, 0.28), energy=2200, size=0.5, target=(0.0, 0.5, 1.8), spot=45)
-    k.light("AREA", (-1.5, -3.5, 2.2), color=(0.45, 0.55, 0.75), energy=95, size=2.5, target=(0.0, 0.5, 1.7))
-
-    k.camera((-0.9, -4.4, 1.35), (0.0, 0.6, 2.0), lens=35)
-    k.post(mist=(12, 85, (0.68, 0.38, 0.2), 0.42), bloom=0.65, posterize=9, ink=0.85, contrast=10, saturation=1.1, vignette=0.25)
+    rnd = random.Random(4)
+    k.render_setup(samples=20, style="anime", exposure=0.2)
+    k.world_sky(zenith=(0.05, 0.06, 0.08), horizon=(0.22, 0.2, 0.18), ground=(0.08, 0.04, 0.03), strength=1.0)
+    k.ground(size=400, c1=(0.22, 0.07, 0.04), c2=(0.38, 0.2, 0.1), scale=0.5, bump=0.5)
+    # slate storm ceiling
+    sm = k.mat_noise("storm_m", (0.06, 0.065, 0.08), (0.2, 0.2, 0.22), scale=1.2, rough=1.0, bump=0.2)
+    k.tag(A.cloud_bank((0, 50, 27), (80, 8, 8), n=34, r=(10, 18), m=sm, seed=2, name="storm", disp=4), "storm_sky")
+    # ochre dust clouds rolling across the field behind and beside the chariot
+    dm = k.mat_noise("dust_m", (0.45, 0.28, 0.13), (0.7, 0.5, 0.28), scale=1.5, rough=1.0, bump=0.2)
+    k.tag(A.cloud_bank((-2, 12, 2.5), (14, 3, 2), n=20, r=(2, 4), m=dm, seed=5, name="dust_far", disp=1.0), "dust")
+    k.tag(A.cloud_bank((-5, -1, 0.6), (2.5, 2, 0.5), n=8, r=(0.8, 1.6), m=dm, seed=6, name="dust_near", disp=0.4), "dust")
+    # chariot rolling toward +X, horses ahead
+    ch = k.kit("krk_arjuna_chariot", (0, 0, 0), 90, 1.0)
+    k.tag(ch, "chariot")
+    k.tag(k.kit("krk_horse_team", (0, 0, 0), 90, 1.0), "chariot")
+    # Arjuna (rigged) still at the rear of the deck; Krishna (kit figure re-skinned yellow/teal) at the reins
+    k.hero("arjuna", (-0.75, -0.5, 1.07), face=-30, pose_name="stand", scale=1.15)
+    kr = k.kit("krk_pandava_archer", (0.05, -0.2, 1.07), 90, 1.05, m=k.mat("krishna_m", (0.85, 0.6, 0.08), 0.5))
+    k.tag(kr, "krishna")
+    # battlefield fires and silhouette soldiers fighting in the haze
+    for i in range(9):
+        x, y = rnd.uniform(-30, 25), rnd.uniform(12, 40)
+        for o in A.flame_ribbon(A.jitter([(x, y, 0.2 * j) for j in range(8)], 0.25, seed=i, axis=(1, 0, 0)),
+                                rnd.uniform(1.0, 2.0), name=f"fire{i}", up=(0, 1, 0)):
+            k.tag(o, "fire")
+        k.light("POINT", (x, y - 1, 1.5), color=(1.0, 0.5, 0.15), energy=8000, size=1.5)
+    k.soldier_line(-30, 20, 18, 14, kind="krk_kaurava_soldier", m=k.silhouette_mat(), seed=3, face=180, jitter=2.0)
+    # wind: dust streaks and embers blown across the frame
+    k.tag(A.speed_lines((-2, -2, 3), n=60, spread=(9, 3), length=(2, 6), dirn=(-1, 0, 0.08), color=(1.0, 0.75, 0.45), strength=2.5, seed=1), "wind")
+    k.tag(A.embers((0, 2, 3), (14, 6, 3), n=260, color=(1.0, 0.45, 0.1), strength=20, seed=7, streak=0.35, dirn=(-1, 0, 0.2)), "fire")
+    # light: cool slate key from above, warm amber up-light from the fires, bronze rim
+    k.sun(azimuth=200, elevation=35, color=(0.6, 0.65, 0.75), strength=1.5)
+    k.light("AREA", (2, -6, 0.5), color=(1.0, 0.55, 0.2), energy=1500, size=4, target=(0, 0, 2.5))
+    k.light("AREA", (-3, 6, 5), color=(1.0, 0.65, 0.3), energy=3000, size=3, target=(0, 0, 2.5))
+    k.camera((2.2, -7.5, 1.6), (-0.4, 0.0, 2.3), lens=45)
+    k.post(mist=(30, 150, (0.3, 0.27, 0.24), 0.35), bloom=0.5, posterize=10, ink=0.9, saturation=1.1, contrast=12, vignette=0.35)

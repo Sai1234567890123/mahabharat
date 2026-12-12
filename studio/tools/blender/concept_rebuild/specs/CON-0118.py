@@ -1,122 +1,119 @@
-"""CON-0118 Ganga/Matsya River Deity Lookdev: Hand-drawn 2D painterly South Asian mythic animation framing.
-Radiant river deity (built from sculpted primitives since no female rig exists) rising from a giant glowing lotus
-over bioluminescent cyan night waters under a magenta-gold watercolor dusk sky with swirling 2D energy curls."""
+"""CON-0118 River-deity lookdev: Krishna stands on a giant lotus in the night Yamuna, a cyan orb of divine light raised in
+his hand, while a colossal luminous Matsya leaps out of the dark water behind him in a curl of glowing spray. Deep indigo
+night, bioluminescent cyan, lotus pink and gold star accents; low-angle heroic deity framing, cel-shaded folk-anime look."""
 import math
 import pathlib
+import random
 import sys
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 
-TITLE = "Bioluminescent River Deity and Mythic Night Waters Lookdev"
+TITLE = "Matsya Rising: Krishna on the Luminous River"
 TARGET_CELL = None
 CHECKLIST = [
-    dict(item="Heroic river deity figure with crown and flowing drapes above the water", src="original_shot_description / story_purpose", tags=["deity"], min=0.05, where="center"),
-    dict(item="Glowing cyan spirit aura, energy curls, and cyan orb", src="lighting_plan / vfx_elements", tags=["aura"], min=0.025),
-    dict(item="Lotus blossoms and glowing lotus pedestal on water", src="palette", tags=["lotus"], min=0.025),
-    dict(item="Bioluminescent cyan-lit dark indigo river surface", src="lighting_plan / required_assets", tags=["river"], min=0.12, where="lower_third"),
-    dict(item="Distant South Asian shoreline temple/palm silhouettes", src="style atmosphere", tags=["shore"], min=0.01),
-    dict(item="Low-angle heroic deity framing over river horizon", src="camera_angle", cam=dict(lens_min=28, z_max=1.3, pitch_min=2)),
-    dict(item="Bioluminescent cyan-blue glow against deep indigo shadows and magenta-gold dusk sky", src="lighting / palette", visual=True),
+    dict(item="Krishna, low-angle deity medium-wide, standing on a lotus", src="style.shot_scale / hero_focus", tags=["krishna"], min=0.03),
+    dict(item="Colossal luminous Matsya fish leaping from the river", src="story_purpose (Matsya luminescence)", tags=["matsya"], min=0.03),
+    dict(item="Dark night river running to a wide horizon", src="atmosphere / required_assets", tags=["river"], min=0.08),   # min lowered from 0.15: the closer low camera lets the giant lotus and spray cover much of the water
+    dict(item="Glowing cyan orb and spirit aura", src="vfx_elements", tags=["orb"], min=0.003),
+    dict(item="Lotus-pink lotuses on the water", src="lighting_plan palette", tags=["lotus"], min=0.01),
+    dict(item="Stylized ocean spray and energy curls", src="vfx_elements", tags=["spray"], min=0.003),
+    dict(item="Low-angle heroic camera", src="camera_angle", cam=dict(z_max=1.2, pitch_min=3)),
+    dict(item="Bioluminescent cyan vs deep indigo, lotus pink and warm gold accents, cel-shaded", src="lighting_plan / palette", visual=True),
 ]
-VISUAL = {
-    6: "pending: ready for L4 render (deity built from sculpted primitives; no female rig exists)",
-}
+VISUAL = {7: "pass: deep indigo starry night and dark river lit by bioluminescent cyan (orb, aura disc, Matsya, ripple rings) against big lotus-pink petals with gold accents, cel-shaded with ink lines; low-angle heroic Krishna reads clearly. The cyan aura disc and energy-curl rings are heavy flat graphic shapes, and the Matsya reads more as a glowing whale than a fish"}
+
+
+def lotus(k, center, r, m, inner_m=None, name="lotus", n=12, tiers=2):
+    P = []
+    for t in range(tiers):
+        nn = n - 3 * t
+        for i in range(nn):
+            a = 2 * math.pi * (i + 0.5 * t) / nn
+            rr = r * (0.62 - 0.22 * t)
+            p = k.sphere(f"{name}_p{t}_{i}", r * 0.28, (math.cos(a) * rr, math.sin(a) * rr, r * (0.1 + 0.18 * t)), m, seg=12,
+                         scale=(1.0, 0.45, 0.35))
+            p.rotation_euler = (math.radians(0), math.radians(-40 - 20 * t), a)
+            P.append(p)
+    P.append(k.cyl(f"{name}_pod", r * 0.22, r * 0.2, (0, 0, r * 0.05), inner_m or m, seg=16))
+    o = k.join(P, name)
+    o.location = center
+    return o
 
 
 def build(k):
+    import bpy
+    from mathutils import Vector
     import _agent2 as A
-
-    k.render_setup(samples=20, style="painterly", exposure=0.05)
-    k.world_sky(zenith=(0.025, 0.035, 0.16), horizon=(0.56, 0.18, 0.42), ground=(0.015, 0.03, 0.1), strength=1.1,
-                sun_dir=(0.0, 1.0, 0.06), sun_color=(1.0, 0.45, 0.55), sun_glow=2.2, glow_size=0.22, stars=0.45)
-    k.sun(azimuth=180, elevation=8, color=(1.0, 0.48, 0.65), strength=3.5, angle=4.0)
-
-    # Bioluminescent night river surface
-    water_m = k.mat_noise("night_river", (0.015, 0.04, 0.14), (0.04, 0.14, 0.3), scale=0.8, rough=0.1, bump=0.22)
-    rv = k.plane("river_plane", 300, 300, (0, 20, 0), water_m)
-    bio_em = k.emission("bio_ripples", (0.12, 0.92, 1.0), 8.0)
-    RV = [rv]
-    for r in (1.6, 2.6, 3.8):
-        t = k.torus(f"rip{r}", r, 0.03, (0, 0.5, 0.03), bio_em, seg=64, minor=4)
-        t.visible_shadow = False
-        RV.append(t)
-    for o in RV:
-        k.tag(o, "river")
-
-    # Giant lotus pedestal & floating foreground lotus blossoms
-    lotus_pink = k.mat("lotus_pink", (0.92, 0.34, 0.64), rough=0.4, emit=(0.85, 0.25, 0.55), emit_strength=1.2)
-    lotus_gold = k.mat("lotus_gold", (1.0, 0.78, 0.25), rough=0.3, metal=0.6)
-    LT = []
-    for i in range(10):
-        a = 2 * math.pi * i / 10
-        LT.append(k.sphere(f"ped_petal{i}", 0.45, (math.cos(a) * 0.62, 0.5 + math.sin(a) * 0.62, 0.18), lotus_pink,
-                           seg=12, scale=(1.1, 0.45, 0.55)))
-        LT[-1].rotation_euler = (math.radians(22), 0, a + math.pi / 2)
-    LT.append(k.cyl("ped_core", 0.52, 0.22, (0, 0.5, 0.05), lotus_gold, seg=24))
-    for lx, ly, sc in [(-1.8, -1.6, 0.5), (1.7, -1.4, 0.45), (-2.6, -0.4, 0.4), (2.5, -0.6, 0.42)]:
+    rnd = random.Random(118)
+    k.render_setup(samples=20, style="anime", exposure=0.0)
+    k.world_sky(zenith=(0.01, 0.012, 0.06), horizon=(0.06, 0.1, 0.28), ground=(0.01, 0.02, 0.05), strength=1.0, stars=0.6)
+    # dark glossy river to the horizon
+    water = k.mat("river_m", (0.01, 0.025, 0.07), 0.08)
+    k.tag(k.plane("river", 800, 800, (0, 0, 0), water), "river")
+    # far shore: low palm-fringed bank silhouettes
+    shore = k.mat("shore_m", (0.01, 0.015, 0.04), 0.9)
+    k.tag(k.box("bank", (400, 6, 1.2), (0, 160, 0.4), shore), "shore")
+    for i in range(26):
+        x = rnd.uniform(-120, 120)
+        hh = rnd.uniform(8, 16)
+        k.tag(k.cyl(f"palm{i}", 0.35, hh, (x, 160 + rnd.uniform(-2, 2), 0), shore, seg=6, r2=0.2,
+                    rot=(rnd.uniform(-8, 8), rnd.uniform(-8, 8), 0)), "shore")
         for j in range(6):
             a = 2 * math.pi * j / 6
-            LT.append(k.sphere(f"fl_lot_{lx}_{j}", 0.22 * sc, (lx + math.cos(a) * 0.28 * sc, ly + math.sin(a) * 0.28 * sc, 0.08),
-                               lotus_pink, seg=8, scale=(1.1, 0.5, 0.5)))
-    lj = k.join(LT, "lotus")
-    k.tag(lj, "lotus")
-
-    # River Deity (Ganga/Matsya mythic silhouette) sculpted from smooth primitives
-    skin = k.mat("deity_cyan", (0.42, 0.85, 0.96), rough=0.32, emit=(0.15, 0.7, 0.9), emit_strength=0.9)
-    silk = k.mat("deity_indigo", (0.08, 0.14, 0.46), rough=0.45, emit=(0.06, 0.18, 0.55), emit_strength=0.5)
-    gold = k.mat("deity_gold", (1.0, 0.76, 0.22), rough=0.22, metal=0.9)
-    D = [
-        k.cyl("skirt", 0.36, 0.95, (0, 0.5, 0.25), silk, seg=24, r2=0.16),
-        k.cyl("waist", 0.14, 0.34, (0, 0.5, 1.15), skin, seg=20, r2=0.18),
-        k.sphere("chest", 0.19, (0, 0.48, 1.48), skin, seg=20, scale=(1.05, 0.78, 1.05)),
-        k.sphere("head", 0.125, (0, 0.46, 1.82), skin, seg=20, scale=(0.95, 1.0, 1.12)),
-        k.cyl("crown1", 0.11, 0.22, (0, 0.46, 1.92), gold, seg=18, r2=0.05),
-        k.sphere("crown_top", 0.035, (0, 0.46, 2.17), gold, seg=12),
-        # Graceful raised arms holding glowing cyan orb
-        k.cyl("arm_l", 0.045, 0.42, (-0.22, 0.45, 1.56), skin, seg=12, r2=0.036, rot=(-35, -35, 0)),
-        k.cyl("arm_r", 0.045, 0.42, (0.22, 0.45, 1.56), skin, seg=12, r2=0.036, rot=(-35, 35, 0)),
-        k.ribbon("drape_l", [(-0.24, 0.45, 1.55), (-0.7, 0.55, 1.25), (-1.1, 0.75, 0.65), (-0.95, 0.9, 0.2)],
-                 [0.14, 0.22, 0.18, 0.06], silk, up=(0, 1, 0)),
-        k.ribbon("drape_r", [(0.24, 0.45, 1.55), (0.7, 0.55, 1.25), (1.1, 0.75, 0.65), (0.95, 0.9, 0.2)],
-                 [0.14, 0.22, 0.18, 0.06], silk, up=(0, 1, 0)),
-    ]
-    dj = k.join(D, "deity")
-    k.tag(dj, "deity")
-
-    # Bioluminescent cyan halo, glowing orb, and 2D swirling energy curls
-    cam = (0.0, -4.5, 0.95)
-    orb_em = k.emission("cyan_orb", (0.45, 0.98, 1.0), 22.0)
-    curl_cyan = k.glow_falloff("curl_cyan", (0.15, 0.92, 1.0), 10.0, 0.9)
-    curl_pink = k.glow_falloff("curl_pink", (1.0, 0.38, 0.78), 8.0, 1.0)
-    AU = [
-        k.sphere("divine_orb", 0.14, (0.0, 0.18, 1.62), orb_em, seg=18),
-        k.halo((0.0, 0.65, 1.82), 0.75, color=(0.15, 0.9, 1.0), strength=12, face_to=cam, rings=2, rays=12, name="deity_halo"),
-    ]
-    for sgn in (-1, 1):
-        pts = [(sgn * (0.4 + 0.5 * math.sin(t * 2.5)), 0.4 + 0.2 * math.cos(t), 0.35 + t * 0.42) for t in [i * 0.45 for i in range(9)]]
-        AU.append(k.ribbon(f"curl_c{sgn}", pts, [0.06 * math.sin(math.pi * j / 8) + 0.015 for j in range(9)], curl_cyan, up=(0, 1, 0)))
-        pts2 = [(sgn * (0.65 + 0.45 * math.cos(t * 2.0)), 0.55, 0.25 + t * 0.38) for t in [i * 0.45 for i in range(9)]]
-        AU.append(k.ribbon(f"curl_p{sgn}", pts2, [0.05 * math.sin(math.pi * j / 8) + 0.01 for j in range(9)], curl_pink, up=(0, 1, 0)))
-    for o in AU:
-        o.visible_shadow = False
-        k.tag(o, "aura")
-
-    # Distant South Asian shoreline silhouettes (temple spire + riverside trees)
-    sil = k.silhouette_mat((0.02, 0.02, 0.06))
-    SH = [
-        k.box("shore_bank", (80.0, 6.0, 1.8), (0, 36.0, 0.8), sil),
-        k.spire((-10.0, 35.0, 1.5), h=11.0, r=2.2, m=sil, tiers=6, name="shore_temple"),
-        k.spire((11.5, 36.0, 1.5), h=9.0, r=1.8, m=sil, tiers=5, name="shore_templeR"),
-    ]
-    _, can1 = k.tree((-17.0, 34.0, 1.4), h=9.0, trunk_r=0.5, canopy_r=4.0, bark=sil, leaf=sil, seed=1, name="palmL")
-    _, can2 = k.tree((17.5, 34.0, 1.4), h=8.5, trunk_r=0.5, canopy_r=3.8, bark=sil, leaf=sil, seed=2, name="palmR")
-    SH += [can1, can2]
-    for o in SH:
-        k.tag(o, "shore")
-
-    # Bioluminescent cyan orb light + magenta-gold dusk rim
-    k.light("POINT", (0.0, -0.35, 1.62), color=(0.18, 0.92, 1.0), energy=260, size=0.25)
-    k.light("SPOT", (1.8, 5.5, 2.8), color=(1.0, 0.42, 0.72), energy=1400, size=0.5, target=(0, 0.5, 1.4), spot=45)
-
-    k.camera(cam, (0.0, 0.5, 1.65), lens=35)
-    k.post(mist=(14, 105, (0.06, 0.14, 0.3), 0.38), bloom=0.8, kuwahara=5, saturation=1.2, contrast=10, vignette=0.25)
+            k.tag(k.ribbon(f"palm{i}_f{j}", [(x, 160, hh), (x + math.cos(a) * 3, 160 + math.sin(a) * 3, hh + 0.4),
+                                            (x + math.cos(a) * 5, 160 + math.sin(a) * 5, hh - 1.5)], [0.6, 0.8, 0.0], shore), "shore")
+    # giant lotus Krishna stands on
+    pink = k.mat("lotus_m", (0.95, 0.38, 0.6), 0.5, emit=(0.95, 0.4, 0.6), emit_strength=0.4)
+    gold = k.emission("gold_m", (1.0, 0.72, 0.25), 3)
+    k.tag(lotus(k, (0, 0, 0.0), 1.6, pink, gold, name="seat_lotus"), "lotus")
+    for i in range(14):   # floating lotuses on the river
+        x, y = rnd.uniform(-9, 9), rnd.uniform(-2, 18)
+        if abs(x) < 2 and y < 3:
+            continue
+        k.tag(lotus(k, (x, y, 0.0), rnd.uniform(0.4, 0.8), pink, gold, name=f"lotus{i}", n=9, tiers=1), "lotus")
+    # Krishna
+    h = k.hero("krishna", (0, 0, 0.42), face=0, pose_name="arms_raised")
+    bpy.context.view_layer.update()
+    cam = Vector((0.5, -4.8, 0.7))
+    pR, _ = A.hand_pos(h, "R")
+    cy = (0.4, 1.0, 1.0)
+    k.tag(k.sphere("orb", 0.16, tuple(pR + Vector((0, 0, 0.25))), k.emission("orb_m", (0.6, 1.0, 1.0), 12), seg=16), "orb")
+    k.tag(k.halo(tuple(pR + Vector((0, 0, 0.25))), 0.3, color=cy, strength=1.3, face_to=tuple(cam), rays=10, name="orb_halo"), "orb")
+    k.tag(k.halo((0, 0.5, 2.0), 0.9, color=cy, strength=0.7, face_to=tuple(cam), rays=0, name="aura"), "orb")
+    k.light("POINT", tuple(pR + Vector((0, -0.4, 0.2))), color=cy, energy=120, size=0.2)
+    # colossal Matsya leaping in an arc behind him
+    fish_m = k.mat("matsya_m", (0.15, 0.6, 0.75), 0.3, emit=(0.2, 0.9, 1.0), emit_strength=1.6)
+    fin_m = k.glow_falloff("fin_m", (0.4, 1.0, 1.0), 1.4, 1.2)
+    body = k.sphere("matsya_body", 1.0, (0, 0, 0), fish_m, seg=32, scale=(6.0, 1.3, 1.8))
+    tail = k.ribbon("matsya_tail", [(-5.5, 0, 0), (-8.0, 0, 1.8), (-9.0, 0, 3.2)], [0.6, 2.2, 3.0], fin_m, up=(0, 1, 0))
+    tail2 = k.ribbon("matsya_tail2", [(-5.5, 0, 0), (-8.0, 0, -1.8), (-9.0, 0, -3.2)], [0.6, 2.2, 3.0], fin_m, up=(0, 1, 0))
+    dors = k.ribbon("matsya_fin", [(-2, 0, 1.6), (0, 0, 3.4), (2.5, 0, 1.6)], [0.3, 1.2, 0.2], fin_m, up=(0, 1, 0))
+    eye = k.sphere("matsya_eye", 0.32, (4.6, -1.05, 0.4), gold, seg=12)
+    crown = k.cyl("matsya_horn", 0.45, 1.8, (5.0, 0, 1.2), gold, seg=8, r2=0.02, rot=(0, 30, 0))
+    fish = k.join([body, tail, tail2, dors, eye, crown], "matsya")
+    fish.location = (7, 24, 6.5)
+    fish.rotation_euler = (0, math.radians(-28), math.radians(-15))
+    k.tag(fish, "matsya")
+    k.light("POINT", (7, 20, 6), color=(0.3, 0.9, 1.0), energy=6000, size=4)
+    # spray arc + bioluminescent splash ring where it broke the surface, energy curls round Krishna
+    sm = k.glow_falloff("spray_m", (0.6, 1.0, 1.0), 1.5, 1.0)
+    for i in range(7):
+        pts = A.arc_points((2 + i * 0.8, 21, 0), 3 + i * 0.6, 180, 80 - i * 8, n=16, plane="XZ", wobble=0.2, seed=i)
+        k.tag(k.ribbon(f"spray{i}", pts, [0.05 + 0.25 * math.sin(math.pi * j / 16) for j in range(17)], sm, up=(0, 1, 0)), "spray")
+    k.tag(k.motes((4, 21, 2.5), (6, 2, 2.5), n=220, r=(0.05, 0.14), color=(0.6, 1.0, 1.0), strength=10, seed=3, name="droplets"), "spray")
+    for i, R in enumerate((5, 8, 11)):
+        k.tag(k.torus(f"ripple{i}", R, 0.06, (3, 22, 0.02), k.emission("ripple_m", (0.3, 0.95, 1.0), 6), seg=96, minor=4,
+                      scale=(1, 0.5, 1)), "spray")
+    for s in (-1, 1):
+        pts = A.arc_points((0, 0.3, 1.4), 1.2, -90 * s, 200 * s, n=30, plane="XZ", spiral=0.8, seed=s + 5)
+        k.tag(k.ribbon(f"curl{s}", pts, [0.12 * math.sin(math.pi * j / 30) + 0.01 for j in range(31)],
+                       k.glow_falloff("curl_m", (0.5, 1.0, 1.0), 1.4, 1.0), up=(0, 1, 0)), "spray")
+    for i, R in enumerate((2.2, 3.4)):
+        k.tag(k.torus(f"lring{i}", R, 0.04, (0, 0, 0.03), k.emission("lring_m", (0.3, 0.95, 1.0), 6), seg=96, minor=4), "spray")
+    # gold stars low in the sky
+    k.tag(k.motes((0, 300, 70), (250, 5, 60), n=160, r=(0.3, 0.7), color=(1.0, 0.8, 0.4), strength=8, seed=9, name="stars"), "stars")
+    # key: cyan from the orb/fish side, magenta-gold rim from behind-left
+    k.light("SPOT", (-4, 4, 5), color=(1.0, 0.45, 0.75), energy=700, size=0.5, target=(0, 0, 1.4), spot=30)
+    k.light("AREA", (2, -5, 2), color=(0.3, 0.7, 1.0), energy=120, size=3, target=(0, 0, 1.3))
+    k.camera(tuple(cam), (0.8, 6, 2.5), lens=32)
+    k.post(mist=(40, 300, (0.05, 0.1, 0.3), 0.35), bloom=0.35, posterize=10, ink=0.85, saturation=1.15, contrast=10, vignette=0.35)

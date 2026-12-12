@@ -320,3 +320,29 @@ def test_runtime_detail_cites_shots_md(tmp_path):
     assert c.status == WARN
     assert "heading says 12 s" in c.detail and "'Total:' line 3 says 10 s" in c.detail and "stale" in c.detail
     assert '+  "runtime_s": 10,' in c.patch and "shots.md" in c.patch
+
+
+def test_layout_keys_accepted(tmp_path):
+    lay = dict(scene="01", shot_type="establishing_wide", lens_mm=24, camera_move="push_in", dialogue=None,
+               blockout={"set": "hermitage", "at": "altar", "cam": [0, -7, 2], "target": [0, 2, 1]})
+    write_shots(tmp_path, EP, [shot("A01", **lay), shot("A02", **dict(lay, lens_mm=50.5, dialogue=["@hero: Go."]))],
+                layout_status="v1", scenes=[{"id": "01"}], screen_direction="hero left")
+    res = qa_shots.run(tmp_path)
+    assert {c.status for c in res} == {PASS}, [(c.id, c.detail) for c in res if c.status != PASS]
+    ids = by_id(res)
+    assert "unknown" not in ids["a_shots/ep_t/_file/schema"].detail
+
+
+def test_layout_keys_bad_types_fail(tmp_path):
+    write_shots(tmp_path, EP, [shot("A01", lens_mm="24mm", blockout="altar", scene=1)])
+    c = by_id(qa_shots.run(tmp_path))["a_shots/ep_t/A01/schema"]
+    assert c.status == FAIL
+    assert "lens_mm" in c.detail and "blockout" in c.detail and "scene" in c.detail
+
+
+def test_real_layout_scene_has_no_unknown_keys():
+    rel = "studio/episodes/s1e01_the_scribe/sc01/shots.json"
+    if not (REPO / rel).exists():
+        return
+    res = [c for c in qa_shots.check_file(REPO, REPO / rel) if c.id.endswith("/schema")]
+    assert res and not [c for c in res if c.status != PASS], [(c.id, c.detail) for c in res if c.status != PASS]

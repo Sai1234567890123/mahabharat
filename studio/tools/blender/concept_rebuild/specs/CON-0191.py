@@ -1,83 +1,117 @@
-"""CON-0191 Stylized Cinema 4D indie-game look: monumental slate-teal tower & grand stairs ascending to glowing amber portal."""
+"""CON-0191 LOOK: Swargarohana stair-climb as a stylised handmade-3D game cinematic. Extreme wide, straight-on low
+architectural angle up a monumental modular slate-teal stone tower; a steep stair runs up its face to a blinding amber
+portal doorway whose light shaft spills down the steps. A tiny figure (Krishna rig, Fez-like scale) climbs mid-stair.
+Warm slot-window glows, golden energy ribbons spiralling the tower, dust motes. Clay-like stylised 3D, bold colour
+blocking: dark slate teal / charcoal vs glowing amber-gold."""
 import math
 import pathlib
+import random
 import sys
+
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
-TITLE = "Monumental Tower Stairs & Glowing Amber Portal"
+
+TITLE = "Swargarohana: The Tower Stair"
 TARGET_CELL = None
+# hero min 0.0015: Fez-scale tiny climber is the point of the shot
 CHECKLIST = [
-    dict(item="Monumental dark slate-teal tower blocks and threshold arch", src="description / style", tags=["tower"], min=0.20),
-    dict(item="Wide stepped stone staircase ascending toward the portal", src="description / story_purpose", tags=["stairs"], min=0.08, where="bottom"),
-    dict(item="Radiant glowing amber-gold portal doorway at top of stairs", src="style (lighting/vfx)", tags=["portal"], min=0.05, where="center"),
-    dict(item="Small stylized climber silhouette ascending the stair threshold", src="description / camera", tags=["climber"], min=0.012),
-    dict(item="Low architectural upward angle", src="camera", cam=dict(lens_max=32, pitch_min=8)),
-    dict(item="Harsh portal amber backlight casting crisp floor shadows vs low-key teal stone", src="lighting", visual=True),
-    dict(item="Handmade Cinema 4D tactile geometric look with glowing portal runes/motes", src="style / palette", visual=True),
+    dict(item="Monumental modular stone tower filling the frame", src="description / style", tags=["tower"], min=0.25),
+    dict(item="Steep monumental stair rising up the tower face", src="description", tags=["stairs"], min=0.05),
+    dict(item="Tiny climbing figure at indie-game scale against the architecture", src="description", tags=["hero"], min=0.0015),
+    dict(item="Blinding amber portal doorway with a light shaft", src="lighting / vfx", tags=["portal"], min=0.01),
+    dict(item="Glowing golden energy ribbons / runes and dust motes", src="vfx", tags=["runes"], min=0.006),
+    dict(item="Straight-on low architectural angle, extreme wide", src="camera", cam=dict(lens_max=28, z_max=3.0, pitch_min=5)),
+    dict(item="Low-key teal exterior with warm slot glows and dramatic directional shadow contrast; dark slate teal / charcoal "
+              "vs amber-gold colour blocking", src="lighting palette", visual=True),
+    dict(item="Tactile handmade C4D clay surface feel with clean character-to-environment separation", src="vfx style",
+         visual=True),
 ]
-VISUAL = {5: "pending: ready for L4 render", 6: "pending: ready for L4 render"}
+VISUAL = {6: "pass: low-key slate-teal tower-world, warm amber slot windows and a blinding amber portal glow at the stair head, hard sun shadows across the stair; the dust motes read a little like snow",
+          7: "partial: matte clay-like blocks with clean figure/stair separation, but surfaces are flat noise (no handmade sculpt detail) and the stair reads as a pale ramp more than distinct steps"}
 
 
 def build(k):
     import bpy
-    import _agent3
-    k.render_setup(samples=20, style="3d", exposure=-0.1)
-    k.world_sky(zenith=(0.025, 0.065, 0.095), horizon=(0.07, 0.16, 0.20), ground=(0.02, 0.04, 0.055), strength=0.6)
-
-    # Tactile C4D slate-teal & charcoal stone blocks
-    teal_stone = k.mat("slate_teal", (0.06, 0.14, 0.17), rough=0.62, spec=0.4)
-    dark_stone = k.mat("charcoal_stone", (0.04, 0.06, 0.08), rough=0.72, spec=0.35)
-    trim_gold = k.mat("portal_trim", (0.55, 0.36, 0.10), rough=0.35, metal=0.8)
-
-    # Grand ground plinth & monumental stepped stairs ascending from y=-2 to y=6
-    k.tag(k.plane("plinth_ground", 80, 80, (0, 10, 0), dark_stone), "stairs")
-    stairs = []
-    n_steps = 12
-    for i in range(n_steps):
-        y = -1.5 + i * 0.65
-        h = (i + 1) * 0.22
-        w = 7.5 - i * 0.18
-        stairs.append(k.box(f"step_{i}", (w, 0.7, h), (0.0, y, h / 2), teal_stone if i % 2 == 0 else dark_stone))
-    for side in (-1, 1):
-        stairs.append(k.box(f"balustrade_{side}", (0.7, 8.2, 2.2), (side * 3.9, 2.2, 1.1), teal_stone))
-    for o in stairs:
-        k.tag(o, "stairs")
-
-    # Monumental tower jambs, lintels, tiered monolith blocks
-    tower_parts = [
-        k.box("jamb_L", (3.2, 4.0, 14.0), (-3.1, 7.2, 7.0), teal_stone),
-        k.box("jamb_R", (3.2, 4.0, 14.0), (3.1, 7.2, 7.0), teal_stone),
-        k.box("lintel_1", (9.8, 4.2, 2.4), (0.0, 7.2, 8.6), dark_stone),
-        k.box("tower_tier2", (7.8, 3.6, 4.5), (0.0, 7.4, 12.0), teal_stone),
-        k.box("tower_crown", (5.4, 3.0, 3.5), (0.0, 7.6, 15.8), dark_stone),
-        k.box("wing_L", (5.0, 3.0, 8.0), (-6.8, 8.5, 4.0), dark_stone),
-        k.box("wing_R", (5.0, 3.0, 8.0), (6.8, 8.5, 4.0), dark_stone),
-        k.box("portal_frame_L", (0.35, 0.5, 5.2), (-1.55, 5.6, 5.0), trim_gold),
-        k.box("portal_frame_R", (0.35, 0.5, 5.2), (1.55, 5.6, 5.0), trim_gold),
-        k.box("portal_frame_T", (3.5, 0.5, 0.35), (0.0, 5.6, 7.55), trim_gold),
-    ]
-    for o in tower_parts:
-        k.tag(o, "tower")
-
-    # Radiant amber-gold portal doorway + golden energy rune ring + floating motes
-    portal_m = k.emission("amber_portal", (1.0, 0.68, 0.18), 11.0)
-    portal_door = k.plane("portal_door", 2.9, 5.0, (0.0, 6.2, 5.0), portal_m, rot=(90, 0, 0))
-    rune_ring = k.halo((0.0, 5.8, 5.0), 1.9, (1.0, 0.78, 0.25), strength=14.0, face_to=(0.0, -5.5, 1.2), rings=2, rays=8, name="portal_halo")
-    motes = k.motes((0.0, 4.5, 4.2), (2.2, 2.0, 2.2), n=120, r=(0.012, 0.03), color=(1.0, 0.75, 0.22), strength=10.0, seed=11, name="portal_motes")
-    for o in (portal_door, rune_ring, motes):
-        o.visible_shadow = False
+    rnd = random.Random(11)
+    k.render_setup(samples=20, style="3d", exposure=0.0)
+    k.world_sky(zenith=(0.03, 0.08, 0.11), horizon=(0.12, 0.25, 0.28), ground=(0.04, 0.07, 0.08), strength=0.8)
+    k.sun(azimuth=-50, elevation=30, color=(0.6, 0.85, 0.9), strength=3.0)
+    k.ground(c1=(0.08, 0.13, 0.14), c2=(0.12, 0.18, 0.19), scale=0.3, bump=0.2)
+    slate = k.mat_noise("slate_clay", (0.1, 0.2, 0.22), (0.16, 0.28, 0.3), scale=1.2, rough=0.85, bump=0.15)
+    char = k.mat_noise("charcoal_clay", (0.05, 0.07, 0.08), (0.09, 0.12, 0.13), scale=1.5, rough=0.9, bump=0.15)
+    # tower: stacked modular blocks, slightly offset, with corner buttresses and crenellation
+    T = []
+    z = 0.0
+    for i, (w, d, hh) in enumerate(((18, 12, 8), (16, 11, 9), (14.5, 10, 8), (13, 9, 9), (11, 8, 7), (8, 6, 5))):
+        T.append(k.box(f"tier{i}", (w, d, hh), (0, 0, z + hh / 2), slate if i % 2 == 0 else char))
+        T.append(k.box(f"band{i}", (w + 0.8, d + 0.8, 0.6), (0, 0, z + hh), char))
+        for sx in (-1, 1):
+            T.append(k.box(f"butt{i}{sx}", (1.6, d + 1.2, hh), (sx * (w / 2 + 0.3), 0, z + hh / 2), char))
+        z += hh
+    for j in range(5):
+        T.append(k.box(f"cren{j}", (1.0, 1.0, 1.4), (-3 + j * 1.5, -3.0, z + 0.7), char))
+    # flanking modular terraces and side towers (the wider tower-world)
+    for sx in (-1, 1):
+        for j, (w, hh, x) in enumerate(((8, 14, 15), (6, 24, 23), (10, 8, 33))):
+            T.append(k.box(f"side{sx}{j}", (w, 8, hh), (sx * x, 2.0 + 3 * j, hh / 2), char if j % 2 else slate))
+            T.append(k.box(f"sidecap{sx}{j}", (w + 0.8, 8.8, 0.6), (sx * x, 2.0 + 3 * j, hh), char))
+    tower = k.join(T, "tower")
+    k.tag(tower, "tower")
+    # warm slot windows on the front faces
+    amber = k.emission("slot_amber", (1.0, 0.6, 0.2), 6)
+    W = []
+    for zz, w, y in ((4.0, 18, -6.02), (12.5, 16, -5.52), (21, 14.5, -5.02), (29.5, 13, -4.52), (37, 11, -4.02)):
+        for j in range(6):
+            x = -w / 2 + 1.6 + j * (w - 3.2) / 5
+            if abs(x) < 2.6 and zz < 22:
+                continue
+            W.append(k.box(f"slot{zz}_{j}", (0.25, 0.1, 1.6), (x, y, zz), amber))
+    k.tag(k.join(W, "slots"), "tower")
+    # stair up the face: from the ground in front to the portal at z=17 on tier 2
+    S = []
+    n = 34
+    for i in range(n):
+        S.append(k.box(f"step{i}", (3.6, 0.55, 0.5 * (i + 1)), (0, -6.0 - (n - i) * 0.5 + 0.25, 0.25 * (i + 1)), slate))
+    for sx in (-1, 1):
+        r = k.box(f"rail{sx}", (0.5, 0.5, 26.0), (sx * 2.05, -6.0 - n * 0.25, 0.25 * n * 0.5 + 0.3), char)
+        r.rotation_euler = (math.radians(-45), 0, 0)
+        r.scale = (1, 1, 0.92)
+        S.append(r)
+    stairs = k.join(S, "stairs")
+    k.tag(stairs, "stairs")
+    # portal doorway at the top of the stair
+    pz = 0.5 * n
+    P = [k.box("portal_glow", (3.4, 0.2, 5.0), (0, -5.55, pz + 2.5), k.emission("portal_m", (1.0, 0.72, 0.32), 12))]
+    P.append(k.box("lintel", (5.0, 1.0, 0.9), (0, -5.9, pz + 5.4), char))
+    for sx in (-1, 1):
+        P.append(k.box(f"jamb{sx}", (0.9, 1.0, 5.5), (sx * 2.0, -5.9, pz + 2.75), char))
+    for o in P[:1]:
         k.tag(o, "portal")
-
-    # Small stylized climber ascending the threshold toward the portal
-    climber = k.hero("arjuna", (-0.25, 3.1, 1.76), face=172, pose_name="stand", scale=0.95, tag_name="climber")
-    climber.turn("head", "X", -15)
-    climber.key_all(bpy.context.scene.frame_current)
-    bpy.context.view_layer.update()
-    _agent3.no_hero_subsurf()
-
-    # Strong warm amber portal backlight pouring down the steps + cool slate-teal ambient fill
-    k.light("AREA", (0.0, 5.5, 4.8), color=(1.0, 0.66, 0.18), energy=2800, size=2.8, target=(0.0, 0.5, 1.0))
-    k.light("SPOT", (0.0, 5.8, 5.2), color=(1.0, 0.72, 0.25), energy=2200, size=0.6, target=(-0.25, 3.1, 2.4), spot=50)
-    k.light("AREA", (-5.0, -4.0, 7.0), color=(0.25, 0.58, 0.72), energy=500, size=5.0, target=(0.0, 6.0, 6.0))
-
-    k.camera((0.0, -5.5, 1.2), (0.0, 5.5, 4.4), lens=26)
-    k.post(mist=(8, 45, (0.05, 0.12, 0.15), 0.45), bloom=0.75, bloom_threshold=0.8, contrast=10, saturation=1.15, vignette=0.35)
+    pg = k.sphere("portal_halo", 3.2, (0, -6.2, pz + 2.5), k.glow_falloff("portal_halo_m", (1.0, 0.7, 0.3), 1.4, 1.8), seg=24)
+    pg.visible_shadow = False
+    k.tag(pg, "portal")
+    k.join(P[1:], "door_frame")
+    k.light("SPOT", (0, -5.3, pz + 2.5), color=(1.0, 0.65, 0.3), energy=60000, size=0.8, target=(0, -22, 0), spot=40)
+    k.light("POINT", (0, -6.6, pz + 2.6), color=(1.0, 0.65, 0.3), energy=2500, size=1.0)
+    # tiny climber mid-stair
+    si = 7
+    hz = 0.5 * (si + 1)
+    hy = -6.0 - (n - si) * 0.5 + 0.25
+    h = k.hero("krishna", (0.3, hy, hz), face=180, pose_name="stand")
+    k.tag(h.rig, "hero")
+    # golden energy ribbons spiralling up and around the tower, rune specks and dust motes
+    gold = k.emission("rune_gold", (1.0, 0.75, 0.3), 3.0)
+    R = []
+    for s in range(2):
+        pts = []
+        for t in range(40):
+            a = s * math.pi + t * 0.33
+            rr = 12.5 - t * 0.15
+            pts.append((math.cos(a) * rr, math.sin(a) * rr * 0.8 - 1.0, 2.0 + t * 1.0))
+        R.append(k.ribbon(f"ribbon{s}", pts, [0.3] * 40, gold, up=(0, 0, 1)))
+    runes = k.join(R, "ribbons")
+    runes.visible_shadow = False
+    k.tag(runes, "runes")
+    k.tag(k.motes((0, -14, 8), (10, 8, 8), n=220, r=(0.03, 0.08), color=(1.0, 0.8, 0.45), strength=6, seed=2, name="dust"), "runes")
+    k.camera((0.0, -31.0, 1.6), (0.0, 0.0, 15.0), lens=20)
+    k.post(mist=(30, 120, (0.08, 0.18, 0.2), 0.3), bloom=0.5, bloom_threshold=1.0, vignette=0.35, saturation=1.1,
+           contrast=10)

@@ -1,72 +1,95 @@
-"""REF-0315 Badarikashrama / Gandhamadana Himalayan hermitage approach (9:16 vertical adaptation of REF-0315): high
-aerial three-quarter approach toward a sheer jagged craggy ridge peak crowned by a tiny whitewashed summit shrine
-and rock-cut steps catching warm horizontal golden-hour sunbeams above layered slate-blue valley mist."""
+"""REF-0315 as a Mahabharata frame (9:16): the drone approach to Badarikashrama. High aerial three-quarter view down
+across a mist-filled Himalayan gorge toward a sheer dark crag whose summit carries a tiny whitewashed hermitage and
+shrine, rock-cut steps clinging to the ridge. Low golden-hour sun off to the side throws long horizontal amber shafts
+over layered slate-blue valley mist; distant ranges fade behind, a lone bird crosses the gulf."""
 import math
 import os
 import random
 import sys
 
 sys.path.insert(0, os.path.dirname(__file__))
+from mathutils import Vector
 
-TITLE = "Himalayan Hermitage Peak: White Summit Shrine Over Blue Valley Mist"
-TARGET_CELL = (8, 5)
+TITLE = "Drone Approach to Badarikashrama"
+TARGET_CELL = None
 CHECKLIST = [
-    dict(item="Sheer jagged charcoal mountain cliff ridge rising from the valley", src="start_beats / blender_tasks", tags=["cliff"], min=0.22),
-    dict(item="Tiny whitewashed hilltop hermitage shrine and stone steps at the summit", src="end_beats / blender_tasks", tags=["shrine"], min=0.015, where="upper_half"),
-    dict(item="Layered slate-blue valley mist and distant mountain ranges below", src="start_beats / palette", tags=["mist_valley"], min=0.20, where="bottom"),
-    dict(item="Horizontal golden-hour crepuscular sunbeams across the peak", src="lighting / vfx_elements", tags=["rays"], min=0.02),
-    dict(item="High-altitude elevated aerial three-quarter camera", src="camera_angle", cam=dict(z_min=10.0, pitch_max=-8)),
-    dict(item="Warm amber-gold horizon sunbeams rim-lighting dark cliff rock and white shrine over cool slate-blue valley mist", src="lighting / palette", visual=True),
+    dict(item="Sheer jagged dark rock crag rising from the gorge", src="blender_tasks / start_beats", tags=["crag"], min=0.1),
+    dict(item="Tiny whitewashed summit hermitage and shrine", src="end_beats / blender_tasks", tags=["shrine"], min=0.003),
+    dict(item="Layered slate-blue valley mist", src="start_beats / vfx", tags=["mist"], min=0.15),
+    dict(item="Distant low mountain ranges", src="blender_tasks", tags=["ranges"], min=0.04),
+    dict(item="Horizontal golden sun shafts", src="lighting / vfx", tags=["rays"], min=0.02),
+    dict(item="High aerial three-quarter view looking slightly down", src="camera_angle", cam=dict(z_min=40, pitch_max=-3, pitch_min=-30)),
+    dict(item="Low golden-hour sun: amber rim on the crest, cool slate-blue shadowed valleys", src="lighting", visual=True),
+    dict(item="Slate-blue mist, amber-gold light, charcoal rock, cloud cream, crisp white temple", src="palette", visual=True),
 ]
-VISUAL = {5: "pending: ready for L4 render"}
+VISUAL = {6: "partial: low warm sun from the right with an amber edge on the crag and the summit, cool blue mist filling the gorge; the fake sun shafts read as two solid yellow bars instead of soft horizontal rays, and the sky is washed cream",
+          7: "partial: charcoal crag, white summit shrine with rock-cut steps, slate-blue mist and distant ranges read; amber light on the cliff is thin, the cream cloud bands get lost in the hazy sky, and the crag is a cluster of faceted cones rather than jagged sculpted rock"}
 
 
 def build(k):
+    import bpy
+    import _agent4 as a4
     rnd = random.Random(315)
-    k.render_setup(samples=20, style="painterly", exposure=0.1)
-    k.world_sky(zenith=(0.16, 0.24, 0.36), horizon=(0.86, 0.64, 0.34), ground=(0.12, 0.18, 0.28), strength=1.35,
-                sun_dir=(0.7, 0.65, 0.2), sun_color=(1.0, 0.78, 0.38), sun_glow=1.8, glow_size=0.45)
-    k.sun(azimuth=110, elevation=12, color=(1.0, 0.76, 0.34), strength=4.5, angle=4)
-    # layered slate-blue valley mist & distant mountain ranges below
-    valley_m = k.mat_noise("blue_valley", (0.08, 0.14, 0.22), (0.2, 0.28, 0.38), scale=0.06, rough=0.9)
-    mist_m = k.glow_falloff("valley_mist_layer", (0.38, 0.5, 0.65), 1.1, 1.5)
-    mv = [
-        k.plane("valley_base", 360, 360, (0, 60, -14.0), valley_m),
-        k.mountains((0, 95, -14.0), width=220, height=32, depth=35, m=valley_m, seed=315, peaks=8),
-    ]
-    for i, z in enumerate((-4.0, 0.5, 4.5)):
-        d = k.disc(f"v_mist{i}", 35.0, (0, 26 + i * 8, z), mist_m, rot=(90, 0, 0), seg=24)
-        d.visible_shadow = False
-        mv.append(d)
-    for o in mv:
-        k.tag(o, "mist_valley")
-    # sheer jagged charcoal cliff ridge peak
-    cliff_m = k.mat_noise("himalayan_rock", (0.04, 0.045, 0.055), (0.16, 0.15, 0.14), scale=0.18, rough=0.88, bump=0.85)
-    cl = [
-        k.cyl("peak_massif", 14.0, 26.0, (0.0, 26.0, -14.0), cliff_m, seg=12, r2=4.2),
-        k.mountains((0, 29, -12.0), width=28, height=23, depth=8, m=cliff_m, seed=513, peaks=5),
-    ]
-    k.displace(cl[0], strength=1.8, size=2.4, seed=9)
-    for o in cl:
-        k.tag(o, "cliff")
-    # tiny whitewashed summit shrine & rock-cut stone steps clinging to peak (z=11.5..15)
-    white_m = k.mat("shrine_whitewash", (0.94, 0.92, 0.88), rough=0.65)
-    gold_m = k.mat("shrine_kalasha", (0.95, 0.72, 0.22), rough=0.25, metal=0.9)
-    shr = [
-        k.box("shrine_wall", (2.4, 2.2, 1.6), (0.0, 25.8, 12.4), white_m),
-        k.spire((0.0, 25.8, 13.0), h=2.6, r=1.1, m=white_m, tiers=5, name="hermit_shikhara"),
-        k.cyl("kalasha_tip", 0.08, 0.45, (0.0, 25.8, 15.5), gold_m, seg=8, r2=0.01),
-        k.box("cliff_steps", (1.1, 4.5, 0.4), (-0.8, 23.0, 10.6), white_m, rot=(-32, 0, 18)),
-    ]
-    for o in shr:
+    k.render_setup(samples=20, style="photoreal", exposure=0.0)
+    sun_dir = Vector((1.0, 0.55, 0.12)).normalized()
+    k.world_sky(zenith=(0.08, 0.15, 0.32), horizon=(0.8, 0.55, 0.3), ground=(0.12, 0.15, 0.2), strength=1.4,
+                sun_dir=sun_dir, sun_color=(1.0, 0.7, 0.35), sun_glow=4.0, glow_size=0.12)
+    k.sun(azimuth=119, elevation=7, color=(1.0, 0.66, 0.32), strength=8.0)
+    rock = k.mat_noise("crag_rock", (0.03, 0.028, 0.028), (0.1, 0.085, 0.075), scale=2.5, rough=0.85, bump=0.8)
+    far = k.mat("far_range", (0.2, 0.26, 0.36), rough=0.9)
+    k.ground(c1=(0.05, 0.07, 0.1), c2=(0.08, 0.1, 0.13), scale=0.5)
+    # the crag: a cluster of sheer faceted rock spires, summit at ~(0, 140, 76)
+    C = Vector((0, 140, 0))
+    P = [k.cyl("crag_main", 16, 76, tuple(C), rock, seg=6, r2=5, smooth=False)]
+    for i in range(9):
+        a = rnd.uniform(0, 2 * math.pi)
+        d = rnd.uniform(10, 26)
+        o = k.cyl(f"crag_sp{i}", rnd.uniform(7, 13), rnd.uniform(30, 64), tuple(C + Vector((math.cos(a) * d, math.sin(a) * d, 0))),
+                  rock, seg=rnd.choice((5, 6, 7)), r2=rnd.uniform(0.8, 3), smooth=False)
+        o.rotation_euler = (rnd.uniform(-0.12, 0.12), rnd.uniform(-0.12, 0.12), rnd.uniform(0, 1))
+        P.append(o)
+    crag = k.join(P, "crag")
+    k.tag(crag, "crag")
+    top = C + Vector((0, 0, 75.5))
+    # summit hermitage: white walls, small shrines, one shikhara, rock-cut steps down the ridge
+    white = k.mat("whitewash", (0.88, 0.86, 0.8), rough=0.7)
+    S = [k.box("court_wall", (8, 8, 1.2), tuple(top + Vector((0, 0, 0.6))), white),
+         k.box("shrine_hall", (3.5, 3, 2.6), tuple(top + Vector((-1.2, 1.0, 1.3))), white),
+         k.box("hut", (2.2, 2, 1.8), tuple(top + Vector((2.4, -1.8, 0.9))), white)]
+    S.append(k.spire(tuple(top + Vector((-1.2, 1.0, 2.6))), h=4.5, r=1.4, m=white, tiers=6, name="summit_shikhara"))
+    for o in S:
         k.tag(o, "shrine")
-    # horizontal crepuscular golden-hour sunbeams & soaring bird silhouette
-    rays = k.light_rays((24.0, 28.0, 15.0), (-16.0, 18.0, 7.0), n=9, length=38, spread=16, width=(1.2, 3.6),
-                        color=(1.0, 0.78, 0.36), strength=1.6, seed=315)
-    bird = k.ribbon("soaring_bird", [(-2.5, 12.0, 9.2), (-2.2, 12.0, 9.35), (-1.9, 12.0, 9.2)], [0.04, 0.09, 0.04],
-                    k.silhouette_mat("bird_sil", (0.02, 0.02, 0.02)), up=(0, 1, 0))
-    for o in rays + [bird]:
-        k.tag(o, "rays")
-    k.camera((-10.5, -6.5, 16.5), (0.0, 25.5, 8.5), lens=34)
-    k.post(kuwahara=4, mist=(18, 110, (0.28, 0.36, 0.48), 0.48), bloom=0.55, bloom_threshold=1.1,
-           vignette=0.28, contrast=10, saturation=1.1)
+    k.cyl("summit_cap", 6.5, 1.5, tuple(top + Vector((0, 0, -0.8))), rock, seg=9)
+    for i in range(14):
+        dz = 1.0 + i * 1.3
+        rr = 5.2 + 11 * dz / 76 + 0.4                 # hug the tapering main spire's face
+        a = math.radians(225 - i * 6)
+        p = top + Vector((math.cos(a) * rr, math.sin(a) * rr, -dz))
+        k.tag(k.box(f"step{i}", (1.8, 1.2, 0.4), tuple(p), k.mat("stepstone", (0.4, 0.36, 0.3), rough=0.9)), "shrine")
+    k.grass((0, 140), (6, 6), n=300, h=(0.3, 0.7), m=k.mat("scrub", (0.12, 0.12, 0.05)), seed=2)
+    # nearer dark ridge in the lower left and distant ranges behind
+    k.tag(k.mountains((-75, 175, 0), 90, 58, depth=10, m=rock, seed=7, name="near_ridge", peaks=4), "crag")
+    k.tag(k.mountains((40, 420, 0), 700, 85, depth=40, m=far, seed=5, name="far_ranges", peaks=11), "ranges")
+    # layered slate-blue valley mist (soft glow cards) and cream cloud bands warmed by the sun
+    for i in range(6):
+        z = 14 + i * 7
+        d = k.disc(f"mist{i}", 160, (rnd.uniform(-20, 20), 150 + i * 25, z),
+                   a4.soft_glow(f"mist{i}_m", (0.42, 0.52, 0.66), 0.55, 0.7, noise=0.5))
+        d.scale = (1.4, 0.9, 1)
+        k.tag(d, "mist")
+    for i in range(3):
+        d = k.disc(f"cloud{i}", 120, (60 + i * 40, 260 + i * 60, 60 + i * 8),
+                   a4.soft_glow(f"cloud{i}_m", (1.0, 0.82, 0.6), 0.6, 1.2, noise=0.6))
+        d.scale = (1.6, 0.5, 1)
+        k.tag(d, "mist")
+    # horizontal amber sun shafts raking across the gorge from frame right
+    for r in k.light_rays((260, 240, 62), (-40, 125, 48), n=7, length=300, spread=3, width=(1.0, 3.0), color=(1.0, 0.75, 0.42),
+                          strength=0.5, seed=4, name="rays"):
+        k.tag(r, "rays")
+    # a lone bird crossing the gulf
+    b = k.ribbon("bird", [(-1.6, 0, 0.4), (0, 0, 0), (1.6, 0, 0.4)], [0.25, 0.4, 0.05], k.mat("bird", (0.02, 0.02, 0.02)), up=(0, 1, 0))
+    b.location = (-14, 92, 84)
+    b.scale = (1.5, 1.5, 1.5)
+    k.tag(b, "bird")
+    k.camera((-30, 55, 98), (0, 140, 70), lens=32)
+    k.post(mist=(60, 300, (0.4, 0.5, 0.66), 0.15), bloom=0.4, bloom_threshold=1.0, vignette=0.25, contrast=8, saturation=1.05)

@@ -1,5 +1,6 @@
-"""CON-0024 Circular Astra-Channeling Stance: low 50 mm heroic close-up of warrior hands weaving circular mudra
-energy in cold dust mist just before full release. Photoreal AI Epic Cinema."""
+"""CON-0024 Circular Astra-Channeling Stance: low 50 mm heroic close-up of Karna's hands weaving a circular mudra,
+concentric amber-gold astra rings and glowing particles forming between the palms in cold slate dust mist just before
+release. Moody storm backlight + warm glowing palm rim. Photoreal epic cinema."""
 import math
 import pathlib
 import sys
@@ -8,68 +9,55 @@ sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 
 TITLE = "Circular Astra-Channeling Stance"
 CHECKLIST = [
-    dict(item="Warrior torso and raised channeling hands in close-up", src="description / assets", tags=["hero"], min=0.14, where="center"),
-    dict(item="Circular glowing mudra energy rings around hands/wrists", src="description / vfx", tags=["mudra"], min=0.015, where="center"),
-    dict(item="Glowing mudra spark particles around palms", src="assets / vfx", tags=["sparks"], min=0.002),
-    dict(item="Cold storm dust mist backdrop", src="description", tags=["mist"], min=0.04),
-    dict(item="Low 50 mm hero close-up", src="camera", cam=dict(lens_min=45, lens_max=60, pitch_min=2)),
-    dict(item="Moody storm backlight with warm glowing palm rim", src="lighting", visual=True),
-    dict(item="Mythic boss climax tension just before release", src="story / vfx", visual=True),
+    dict(item="Warrior (hands/forearms) weaving a mudra in close-up", src="description / assets", tags=["hero"], min=0.12),
+    dict(item="Concentric glowing gold rings around the hands", src="description / style vfx", tags=["rings"], min=0.02),
+    dict(item="Glowing mudra particles", src="assets", tags=["particles"], min=0.0005),
+    dict(item="Cold dust mist / storm sky behind", src="description / vfx", tags=["mist"], min=0.15),
+    dict(item="Low 50 mm hero close-up", src="camera", cam=dict(lens_min=45, lens_max=55, z_max=1.3, pitch_min=0)),
+    dict(item="Moody storm backlight + warm glowing palm rim", src="lighting", visual=True),
+    dict(item="Apocalyptic, misty, mythic climax tension before release", src="vfx / story", visual=True),
 ]
-TARGET_CELL = (2, 8)
-VISUAL = {
-    5: "pending: ready for L4 render",
-    6: "pending: ready for L4 render",
-}
+TARGET_CELL = None
+VISUAL = {5: "pass: dark slate storm behind, cool rim on helmet and shoulder, warm gold glow from the palms lights the chest", 6: "partial: tense dark mood with gold motes reads, but the bloomed rings hide the hands themselves, so the mudra shape is not legible; no visible dust mist layer"}
 
 
 def build(k):
-    import _agent1 as a1
+    import bpy
     from mathutils import Vector
+    import _agent1 as A
     k.render_setup(samples=20, style="photoreal", exposure=0.0)
-    k.world_sky(
-        zenith=(0.03, 0.05, 0.07),
-        horizon=(0.10, 0.15, 0.19),
-        ground=(0.025, 0.035, 0.045),
-        strength=0.8,
-        sun_dir=Vector((0.0, 1.0, 0.25)).normalized(),
-        sun_color=(0.45, 0.65, 0.8),
-        sun_glow=1.5,
-        glow_size=0.22,
-    )
-    k.sun(azimuth=180, elevation=18, color=(0.5, 0.7, 0.9), strength=2.6)
-    k.ground(c1=(0.04, 0.05, 0.06), c2=(0.08, 0.10, 0.12), scale=0.6)
+    k.world_sky(zenith=(0.03, 0.04, 0.05), horizon=(0.12, 0.14, 0.16), ground=(0.06, 0.06, 0.06), strength=1.0)
+    k.sun(azimuth=170, elevation=20, color=(0.6, 0.7, 0.85), strength=2.5)        # cold storm backlight
+    k.ground(c1=(0.12, 0.12, 0.12), c2=(0.22, 0.21, 0.2), scale=0.5, bump=0.4)
+    h = k.hero("karna", (0, 0, 0), face=-10, pose_name="mudra", tag_name="hero")
+    bpy.context.view_layer.update()
+    hl = A.bone_pt(h, ["hand_fk.L"], "tail") or Vector((0.2, -0.3, 1.2))
+    hr = A.bone_pt(h, ["hand_fk.R"], "tail") or Vector((-0.2, -0.3, 1.2))
+    c = (hl + hr) / 2 + Vector((0, -0.12, 0))
+    cam = Vector((0.35, -2.0, 0.95))
+    # concentric amber-gold rings between and around the palms
+    gold = k.emission("ring_gold", (1.0, 0.62, 0.18), 12)
 
-    k.hero("karna", (0.0, 0.0, 0.0), face=8, pose_name="mudra", tag_name="hero")
-
-    # Circular mudra energy rings & swirling ribbons in front of his hands/chest
-    gold_glow = k.glow_falloff("mudra_glow", (1.0, 0.58, 0.14), 9.0, 1.3)
-    gold_core = k.emission("mudra_core", (1.0, 0.72, 0.25), 18.0)
-    rings = [
-        k.torus("mudra_outer", 0.34, 0.022, (0.0, -0.40, 1.28), gold_glow, rot=(78, 12, 0), seg=64, minor=10),
-        k.torus("mudra_inner", 0.22, 0.012, (0.0, -0.42, 1.28), gold_core, rot=(75, -18, 0), seg=64, minor=8),
-        k.smear((0.0, -0.41, 1.28), 0.30, -30, 190, width=0.065, color=(1.0, 0.65, 0.18), strength=10.0, plane_rot=(78, 15, 0), name="mudra_arc1"),
-        k.smear((0.0, -0.39, 1.28), 0.26, 140, 350, width=0.055, color=(1.0, 0.52, 0.12), strength=10.0, plane_rot=(82, -20, 0), name="mudra_arc2"),
-    ]
-    for r in rings:
-        r.visible_shadow = False
-        k.tag(r, "mudra")
-
-    sp = a1.embers(k, (0.0, -0.42, 1.28), (0.35, 0.2, 0.35), n=85, color=(1.0, 0.68, 0.2), strength=14.0, seed=24,
-                   name="mudra_sparks", length=(0.04, 0.14), width=(0.006, 0.012), dir=(0.2, -0.1, 0.8))
-    k.tag(sp, "sparks")
-
-    # Warm palm light illuminating forearms, chest, and jawline + cool slate storm rim
-    k.light("POINT", (0.0, -0.48, 1.26), color=(1.0, 0.58, 0.16), energy=140, size=0.18)
-    k.light("AREA", (-1.6, 1.8, 2.1), color=(0.42, 0.62, 0.88), energy=900, size=1.8, target=(0.0, 0.0, 1.45))
-    k.light("AREA", (1.6, 1.8, 2.0), color=(0.45, 0.68, 0.90), energy=800, size=1.8, target=(0.0, 0.0, 1.45))
-
-    # Cold storm dust mist behind him
-    mist_m = k.glow_falloff("cold_mist_m", (0.24, 0.34, 0.42), 0.8, 1.8)
-    for i, (x, y, z, sx) in enumerate(((-1.2, 2.5, 1.4, 2.8), (1.3, 3.2, 1.6, 3.2), (0.0, 4.5, 1.8, 4.5))):
-        mc = k.sphere(f"dust_mist{i}", 1.0, (x, y, z), mist_m, seg=16, scale=(sx, 0.8, 1.8))
-        mc.visible_shadow = False
-        k.tag(mc, "mist")
-
-    k.camera((0.14, -1.65, 1.15), (0.0, 0.0, 1.42), lens=50, dof_target=(0.0, -0.25, 1.38), fstop=2.2)
-    k.post(mist=(2.5, 18.0, (0.09, 0.14, 0.18), 0.45), bloom=0.85, bloom_threshold=0.85, vignette=0.45, contrast=10, saturation=0.95)
+    R = []
+    for i, r in enumerate((0.08, 0.13, 0.19)):
+        t = k.torus(f"ring{i}", r, 0.006 + 0.003 * i, tuple(c), gold, seg=96, minor=6)
+        t.rotation_euler = (cam - c).to_track_quat("Z", "Y").to_euler()
+        t.rotation_euler.x += math.radians(15 * i - 10)
+        t.visible_shadow = False
+        R.append(t)
+    for o in R:
+        k.tag(o, "rings")
+    k.tag(k.motes(tuple(c), (0.6, 0.4, 0.5), n=70, r=(0.003, 0.007), color=(1.0, 0.7, 0.3), strength=8, seed=2,
+                  name="mudra_motes"), "particles")
+    k.light("POINT", tuple(c), color=(1.0, 0.6, 0.2), energy=15, size=0.1)          # warm palm glow / rim
+    k.light("AREA", (-1.5, 2.0, 2.0), color=(0.65, 0.75, 0.9), energy=500, size=2, target=(0, 0, 1.4))
+    # cold dust mist + storm clouds behind
+    M = A.cloud_cards(k, (0, 25, 6), (25, 8, 8), 14, r=(5, 10), c1=(0.06, 0.075, 0.09), c2=(0.18, 0.21, 0.24),
+                      strength=0.6, seed=4, name="mist")
+    M += A.cloud_cards(k, (0, 6, 1.0), (6, 2, 0.6), 8, r=(1.5, 3), c1=(0.14, 0.15, 0.16), c2=(0.22, 0.23, 0.24),
+                       strength=0.25, seed=9, name="dust", squash=0.4)
+    for o in M:
+        k.tag(o, "mist")
+    k.camera(tuple(cam), tuple(c + Vector((0, 0, 0.12))), lens=50, dof_target=tuple(c), fstop=2.8)
+    k.post(mist=(6, 40, (0.16, 0.18, 0.2), 0.3), bloom=0.9, bloom_threshold=0.9, vignette=0.35, saturation=0.9,
+           contrast=10)

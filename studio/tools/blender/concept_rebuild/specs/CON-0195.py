@@ -1,55 +1,85 @@
-"""CON-0195 Dramatic sakuga character-acting: symmetrical menacing warrior bust surging with dark-crimson wrath aura."""
+"""CON-0195 STAGING: Ashwatthama giving in to vengeful wrath before the night raid. Straight-on, symmetrical,
+slightly low medium close-up bust in a dim Hastinapur sabha: fists clenched, head lowered in a glare, the forehead
+jewel burning, dark crimson energy licking up behind his shoulders. The one full-colour keyframe of a pencil-test
+reel: bold cyan rim from the left, orange rim from the right, flat cool slate-blue cel shadows, a pale sage/cream
+painted background with faint pillars (paper feel). Ashwatthama = Karna rig stand-in (no Ashwatthama rig)."""
 import math
 import pathlib
+import random
 import sys
+
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
-TITLE = "Symmetrical Sakuga Wrath Transformation Bust"
+
+TITLE = "Staging: Ashwatthama Gives In to the Dark"
 TARGET_CELL = None
 CHECKLIST = [
-    dict(item="Symmetrical medium-close warrior bust in tense coiled standoff", src="description / camera", tags=["warrior"], min=0.14, where="center"),
-    dict(item="Dark crimson and cyan-orange surging transformation aura", src="lighting / vfx", tags=["aura"], min=0.02),
-    dict(item="Minimalist pale sage arena ground and distant dust vortex", src="style (palette/vfx)", tags=["ground"], min=0.18),
-    dict(item="Straight-on symmetrical medium close-up framing", src="camera", cam=dict(lens_min=38)),
-    dict(item="Bold orange and cyan rim-lighting cutting flat cool slate-blue cel shadows", src="lighting", visual=True),
-    dict(item="Titmouse Western-anime sakuga draftsmanship with ominous crimson energy shift", src="style / palette", visual=True),
+    dict(item="Symmetrical medium close-up bust of the warrior (Ashwatthama), fists clenched", src="description / shot_scale",
+         tags=["hero"], min=0.12),
+    dict(item="Dark crimson energy surging up around him (corruption beat)", src="lighting / vfx / palette",
+         tags=["aura"], min=0.02),
+    dict(item="Faint painted sabha background (pillars, pale sage wash)", src="style / story", tags=["hall"], min=0.08),
+    dict(item="Straight-on, slightly low medium framing", src="camera_angle", cam=dict(lens_min=45, z_max=1.5, pitch_min=0)),
+    dict(item="Bold cyan / orange rim-lit keyframe, high-contrast anime lighting", src="lighting", visual=True),
+    dict(item="Graphite line on off-white paper, cool slate-blue cel shadows, pale sage BG, crimson energy",
+         src="palette / art_style", visual=True),
+    dict(item="Heavy psychological intimidation and dread", src="atmosphere / story", visual=True),
 ]
-VISUAL = {4: "pending: ready for L4 render", 5: "pending: ready for L4 render"}
+VISUAL = {4: "pass: bold cyan rim down his left side and orange rim on his right against a dark body, a hot red forehead jewel; high-contrast keyframe lighting",
+          5: "partial: pale sage/cream painted background with faint grey-green pillars and ink lines read as the paper/BG pass, crimson tongues behind him; but Karna's gold armour pulls the figure warm-gold rather than graphite with slate-blue cel shadows",
+          6: "partial: straight-on low glare with clenched fists and the burning jewel feels menacing, but the crimson tongues read as large leaf/petal shapes rather than a surging dark energy; Karna rig stands in for Ashwatthama"}
 
 
 def build(k):
     import bpy
-    import moves
-    import _agent3
-    k.render_setup(samples=20, style="anime", exposure=0.0)
-    k.world_sky(zenith=(0.42, 0.48, 0.54), horizon=(0.56, 0.62, 0.59), ground=(0.32, 0.36, 0.34), strength=0.75)
-
-    # Pale sage / slate-tinted ground (keeps lower third below white-void threshold)
-    k.ground(size=180, c1=(0.36, 0.41, 0.38), c2=(0.46, 0.50, 0.46), scale=1.5, rough=0.92, bump=0.2)
-    k.tag(k.plane("bg_wash", 30, 14, (0, 9.0, 5.0), k.mat("sage_wash", (0.48, 0.54, 0.52), rough=0.95), rot=(90, 0, 0)), "ground")
-
-    # Symmetrical menacing warrior bust with head bowed, eyes glaring up
-    kar = k.hero("karna", (0.0, 0.3, 0.0), face=0, pose_name="braced", tag_name="warrior")
-    moves.arm(kar, "L", (0.32, -0.25, -0.35), (0.36, -0.35, -0.6), (0.34, -0.4, -0.75))
-    moves.arm(kar, "R", (-0.32, -0.25, -0.35), (-0.36, -0.35, -0.6), (-0.34, -0.4, -0.75))
-    kar.turn("head", "X", 15)
-    kar.key_all(bpy.context.scene.frame_current)
+    import _agent3 as A3
+    import _agent4 as A4
+    rnd = random.Random(5)
+    k.render_setup(samples=20, style="anime", exposure=0.2)
+    k.world_sky(zenith=(0.35, 0.42, 0.5), horizon=(0.55, 0.6, 0.6), ground=(0.2, 0.22, 0.28), strength=0.5)
+    # painted background: pale sage/cream wash wall with faint pillars (paper feel)
+    paper = k.mat_noise("paper", (0.62, 0.66, 0.56), (0.78, 0.78, 0.68), scale=3.0, rough=0.95, bump=0.05)
+    pil = k.mat_noise("pillar_wash", (0.42, 0.48, 0.44), (0.55, 0.6, 0.54), scale=2.0, rough=0.95, bump=0.05)
+    H = [k.plane("bg_wall", 30, 14, (0, 9, 5), paper, rot=(90, 0, 0))]
+    for i, x in enumerate((-4.5, -2.6, 2.6, 4.5)):
+        H.append(k.cyl(f"pil{i}", 0.42, 9, (x, 7.5, -1), pil, seg=12))
+        H.append(k.box(f"cap{i}", (1.2, 1.2, 0.4), (x, 7.5, 3.2), pil))
+    H.append(k.box("beam", (12, 0.6, 0.6), (0, 7.5, 3.6), pil))
+    hall = k.join(H, "hall")
+    k.tag(hall, "hall")
+    # the warrior: fists clenched at his sides, chin down, glaring into the lens
+    h = k.hero("karna", (0, 0, 0), face=0, pose_name="stand", tag_name="hero")
+    from moves import arm
+    for s in "LR":
+        arm(h, s, (0.35, -0.05, -0.95), (0.25, -0.35, -0.9), (0.2, -0.3, -0.9))
+        h.fingers(s, 95)
+    h.turn("chest", "X", -6, keep=True)
+    h.turn("head", "X", 12)
+    h.key_all(bpy.context.scene.frame_current)
     bpy.context.view_layer.update()
-    _agent3.no_hero_subsurf()
-
-    # Dark crimson / charcoal surging transformation aura + tension vortex
-    dark_aura = k.smear((0.0, 0.45, 1.48), 0.72, -30, 210, width=0.20, color=(0.55, 0.04, 0.06), strength=5.0,
-                        plane_rot=(90, 0, 0), name="crimson_surge")
-    vort = k.torus("wrath_ring", 0.58, 0.022, (0.0, 0.45, 1.42), k.emission("wrath_em", (0.95, 0.28, 0.08), 8.0),
-                   rot=(86, 8, 0), seg=64, minor=6)
-    motes = k.motes((0.0, 0.4, 1.45), (0.7, 0.35, 0.55), n=90, r=(0.005, 0.012), color=(1.0, 0.35, 0.12), strength=10.0, seed=7, name="wrath_motes")
-    for o in (dark_aura, vort, motes):
-        o.visible_shadow = False
+    A3.no_hero_subsurf()
+    fj = A4.head_point(h, 0.62)
+    gem = k.sphere("jewel", 0.018, (fj.x, fj.y - 0.1, fj.z), k.emission("jewel_m", (1.0, 0.1, 0.12), 25), seg=10)
+    k.tag(gem, "hero")
+    # dark crimson energy tongues licking up behind his shoulders
+    dark = k.emission("aura_dark", (0.2, 0.0, 0.02), 1.0)
+    hot = k.emission("aura_hot", (0.85, 0.03, 0.06), 2.5)
+    F = []
+    for i in range(9):
+        x = -0.6 + i * 0.15 + rnd.uniform(-0.04, 0.04)
+        hgt = 0.55 + 0.3 * math.cos((x / 0.6) * 1.2) + rnd.uniform(-0.1, 0.15)
+        F.append(A3.flame_shape(k, f"aura{i}", (x, 1.2), hgt, 0.15, dark, sway=0.3, phase=i * 1.3,
+                                lean=-x * 0.6, y=0.35 + 0.01 * i))
+        F.append(A3.flame_shape(k, f"aurah{i}", (x, 1.3), hgt * 0.55, 0.07, hot, sway=0.35, phase=i * 1.3 + 0.5,
+                                lean=-x * 0.6, y=0.33 + 0.01 * i))
+    F.append(A3.triangles(k, (0, 2.0), (0.9, 0.5), 24, (0.01, 0.03), hot, seed=3, y=0.2))
+    for o in F:
         k.tag(o, "aura")
-
-    # Bold orange & cyan rim-lit keyframe lighting
-    k.light("SPOT", (-2.2, 1.6, 2.2), color=(1.0, 0.52, 0.14), energy=1100, size=0.4, target=(0.0, 0.3, 1.52), spot=45)
-    k.light("SPOT", (2.2, 1.6, 2.2), color=(0.22, 0.85, 1.0), energy=950, size=0.4, target=(0.0, 0.3, 1.52), spot=45)
-    k.light("AREA", (0.0, -2.8, 2.0), color=(0.68, 0.76, 0.88), energy=140, size=2.5, target=(0.0, 0.3, 1.45))
-
-    k.camera((0.0, -2.15, 1.32), (0.0, 0.3, 1.52), lens=45)
-    k.post(bloom=0.55, bloom_threshold=0.85, posterize=10, ink=0.95, ink_color=(0.06, 0.06, 0.08), contrast=10, vignette=0.25)
+    # the keyframe rims: cyan from his left-back, orange from his right-back; flat cool slate fill from the front
+    k.light("SPOT", (-1.9, 0.7, 2.2), color=(0.2, 0.85, 1.0), energy=6000, size=0.4, target=(0, 0, 1.5), spot=40)
+    k.light("SPOT", (1.9, 0.7, 2.2), color=(1.0, 0.45, 0.1), energy=3500, size=0.4, target=(0, 0, 1.5), spot=40)
+    k.light("POINT", (0, -2.5, 1.2), color=(0.45, 0.55, 0.8), energy=60, size=2.0)
+    k.light("POINT", (0, 0.6, 1.5), color=(1.0, 0.1, 0.1), energy=40, size=0.5)
+    k.light("SUN", (0, 0, 10), color=(0.8, 0.82, 0.75), energy=4.0, target=(0, 9, 4))
+    k.camera((0, -1.8, 1.32), (0, 0, 1.47), lens=50, dof_target=(0, 0, 1.5), fstop=4)
+    k.post(bloom=0.3, bloom_threshold=1.2, posterize=7, ink=1.0, vignette=0.25, tint=(0.8, 0.9, 1.0, 0.08),
+           saturation=1.0, contrast=12)

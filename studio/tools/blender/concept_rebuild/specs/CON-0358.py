@@ -1,62 +1,77 @@
-"""CON-0358 Monochrome B&W elder monologue portrait (Vyasa, Bhishma, or Vidura): locked chest-up medium close-up
-looking slightly up from eye-level, strong overhead/front stage key light carving silver-white hair, beard, and
-expressive brow out of a pitch-black stage backdrop."""
-import math
-
-TITLE = "Monochrome elder monologue: stark overhead key carving silver beard from black"
+"""CON-0358 Elder monologue facial reference (16:9, monochrome stage portrait). Vyasa speaks to the court: a locked
+chest-up portrait of a bearded elder, curly white hair and a full white beard, dark patterned angavastram over his
+chest, right hand raised open in emphasis. A hard overhead/front stage key carves hair, beard and face out of a
+pitch-black backdrop. Straight-on, slightly below eye level, static tripod. Pure greyscale. The source's handheld
+mic and rosette badge are left out (modern props); the open-hand gesture stays."""
+import pathlib
+import sys
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+TITLE = "Vyasa's monologue: monochrome stage portrait"
 TARGET_CELL = None
+# elder min 0.06: face, hair and arms count as elder. kurta min 0.015: the rig's own patterned costume, darkened by a
+# multiply tint, is the kurta but is tagged elder; only the angavastram sash carries the kurta tag
 CHECKLIST = [
-    dict(item="Elder speaker in chest-up medium close-up portrait", src="description / shot scale", tags=["elder"], min=0.14, where="center"),
-    dict(item="Crisp white curly hair and elder beard carved by overhead light", src="lighting / description", tags=["beard_hair"], min=0.03),
-    dict(item="Subtle dark patterned Sabha architectural stage frame", src="art style", tags=["stage_frame"], min=0.06),
-    dict(item="Pitch-black stage backdrop behind the speaker", src="lighting / palette", tags=["backdrop"], min=0.20),
-    dict(item="Locked straight-on slightly low-angle portrait framing", src="camera", cam=dict(lens_min=50, z_min=1.2, z_max=1.8, pitch_min=0)),
-    dict(item="High-contrast pure grayscale chiaroscuro carving white hair and skin out of pitch black", src="lighting", visual=True),
+    dict(item="Bearded elder (Vyasa) in a locked chest-up portrait, centred", src="description / style", tags=["elder"], min=0.06,
+         where="center"),
+    dict(item="Curly white hair and full white beard caught by the key light", src="lighting / palette", tags=["hair_beard"],
+         min=0.02),
+    dict(item="Dark patterned kurta / angavastram over the chest", src="palette", tags=["kurta"], min=0.015),
+    dict(item="Straight-on, slightly below eye-level static camera, portrait lens", src="camera_plan",
+         cam=dict(z_max=1.6, pitch_min=0, pitch_max=8, lens_min=50)),
+    dict(item="Strong overhead/front stage key carving hair, beard and face out of a pitch-black background", src="lighting",
+         visual=True),
+    dict(item="Pure greyscale: pitch-black backdrop, crisp white hair/beard, mid-grey skin, dark patterned kurta",
+         src="palette", visual=True),
+    dict(item="Earnest, passionate storytelling: open-hand emphasis, intense focus", src="atmosphere / animation", visual=True),
 ]
-VISUAL = {5: "pending: ready for L4 render"}
+VISUAL = {4: "pass: one hard overhead/front spot carves the face, white hair and beard out of a pure black backdrop with no spill",
+          5: "partial: pure greyscale with black backdrop, white hair/beard and mid-grey skin; the 'kurta' is the rig's patterned armour darkened plus a striped sash, so it reads as armour, not cloth (stale PNG: sash shrunk, beard enlarged after the last render)",
+          6: "partial: centred locked portrait with the right hand raised open beside his head; the face is the young Arjuna rig under a white beard/hair (no elder rig, no lip/brow control), so the intensity is in pose and light, not expression"}
 
 
 def build(k):
-    import sys, pathlib
-    sys.path.insert(0, str(pathlib.Path(__file__).parent))
+    import random
+    import bpy
     import _agent5 as A
+    rnd = random.Random(358)
+    k.render_setup(samples=20, style="photoreal", exposure=0.0)
+    k.world_sky(zenith=(0, 0, 0), horizon=(0, 0, 0), ground=(0, 0, 0), strength=0.0)
+    # pitch-black stage backdrop
+    k.tag(k.plane("backdrop", 30, 20, (0, 4, 4), k.mat("black_velvet", (0.004, 0.004, 0.004), 1.0, spec=0.0),
+                  rot=(90, 0, 0)), "backdrop")
     A.register_poses2(k)
+    h = k.hero("arjuna", (0, 0, 0), face=0, pose_name="counsel", tag_name="elder")
+    A.no_hero_subsurf()
+    A.tint_hero(h, (0.5, 0.5, 0.5), fac=1.0, blend="SATURATION")
+    bpy.context.view_layer.update()
+    head = A.bone_world(h, "head")
+    top = A.bone_world(h, "head", tail=True)
+    hz = top.z - head.z
+    # curly white hair (crown of small blobs) and a full white beard
+    white = k.mat_noise("white_hair", (0.6, 0.6, 0.6), (0.9, 0.9, 0.9), scale=40, rough=0.55, bump=0.8)
+    from mathutils import Matrix
 
-    k.render_setup(samples=20, style="photoreal", exposure=0.05)
-    k.world_sky(zenith=(0.006, 0.006, 0.006), horizon=(0.01, 0.01, 0.01), ground=(0.004, 0.004, 0.004), strength=0.3)
+    def blob(name, loc, sc, strength, size):
+        o = k.sphere(name, 1.0, loc, white, seg=40)
+        o.data.transform(Matrix.Diagonal((*sc, 1)))       # bake the scale before displacing (trap: displace x scale)
+        k.displace(o, strength, size, seed=len(name))
+        return o
 
-    # Pitch-black stage backdrop + subtle dark grey patterned Sabha frame pillars on edges
-    blk_bg = k.plane("stage_backdrop", 12.0, 10.0, (0.0, 3.2, 1.8), k.mat("pitch_blk", (0.005, 0.005, 0.005), 0.95, spec=0.02), rot=(90, 0, 0))
-    k.tag(blk_bg, "backdrop")
-    dark_trim = k.mat_noise("kurta_pattern", (0.04, 0.04, 0.045), (0.10, 0.10, 0.11), scale=12.0, rough=0.85)
-    for sx in (-1, 1):
-        p = k.pillar((sx * 1.15, 2.2, 0.0), h=3.6, r=0.18, m=dark_trim, name=f"st_pil{sx}")
-        k.tag(p, "stage_frame")
-    stage_fl = k.plane("stage_floor", 8.0, 8.0, (0.0, 1.0, 0.0), dark_trim)
-    k.tag(stage_fl, "stage_frame")
-
-    # Elder speaker (monochrome grey skin & dark patterned kurta)
-    elder_m = k.mat_noise("elder_mono", (0.28, 0.28, 0.28), (0.42, 0.42, 0.42), scale=18.0, rough=0.62)
-    elder = k.hero("karna", (0.0, 0.0, 0.0), 8, "counsel", tag_name="elder", silhouette=elder_m)
-    A.slim(elder, 1)
-
-    # Sculpted crisp white curly elder hair & flowing beard around the head/chin
-    hw = A.bone_world(elder, "head")
-    hx, hy, hz = hw.x, hw.y, hw.z
-    white_hair = k.mat_noise("silver_beard", (0.72, 0.72, 0.74), (0.94, 0.94, 0.96), scale=28.0, rough=0.75, bump=0.45)
-    beard_parts = [
-        k.sphere("beard_main", 0.11, (hx, hy - 0.10, hz - 0.06), white_hair, seg=14, scale=(0.95, 0.65, 1.45)),
-        k.sphere("moustache", 0.045, (hx, hy - 0.13, hz - 0.01), white_hair, seg=10, scale=(1.9, 0.6, 0.6)),
-        k.sphere("hair_top", 0.14, (hx, hy + 0.02, hz + 0.10), white_hair, seg=14, scale=(1.05, 1.1, 0.85)),
-    ]
-    for sx in (-1, 1):
-        beard_parts.append(k.sphere(f"hair_side{sx}", 0.08, (hx + sx * 0.11, hy + 0.01, hz + 0.02), white_hair, seg=10, scale=(0.6, 0.9, 1.2)))
-    bh = k.join(beard_parts, "elder_beard_hair")
-    k.tag(bh, "beard_hair")
-
-    # Strong overhead/front stage key light + crisp white rim
-    k.light("AREA", (0.2, -1.6, 3.0), (1.0, 1.0, 1.0), 380, 0.9, target=(hx, hy, hz))
-    k.light("AREA", (-1.4, 0.8, 2.5), (0.95, 0.95, 0.98), 220, 0.8, target=(hx, hy, hz))
-
-    k.camera((0.0, -1.85, 1.46), (hx, hy, hz + 0.02), lens=65)
-    k.post(contrast=16, saturation=0.0, vignette=0.30)
+    hair = [blob("hair_mass", (head.x, head.y + 0.035, head.z + hz * 0.45), (0.125, 0.12, 0.13), 0.035, 0.025),
+            blob("hair_fall", (head.x, head.y + 0.06, head.z - 0.1), (0.16, 0.08, 0.15), 0.03, 0.025),
+            blob("beard", (head.x, head.y - 0.075, head.z - 0.13), (0.085, 0.06, 0.19), 0.025, 0.02),
+            blob("moustache", (head.x, head.y - 0.1, head.z + 0.03), (0.05, 0.015, 0.014), 0.006, 0.01)]
+    k.tag(k.join(hair, "hair_beard"), "hair_beard")
+    # dark patterned kurta: the rig's patterned costume darkened (multiply) plus a dark angavastram sash across the chest
+    A.tint_hero(h, (0.3, 0.3, 0.3), fac=1.0, blend="MULTIPLY")
+    kurta = A.stripe_mat("kurta_pattern", (0.012, 0.012, 0.012), (0.07, 0.07, 0.07), n=7, axis="X", lo=-0.15, hi=0.15)
+    ch = A.bone_world(h, "chest")
+    sash = A.drape(k, "angavastram", 0.17, 0.5, (head.x + 0.17, head.y - 0.19, ch.z - 0.45), 0, kurta, folds=2, depth=0.006)
+    sash.rotation_euler[1] = -0.5
+    k.tag(sash, "kurta")
+    # hard overhead/front stage key, faint side kicker, nothing on the backdrop
+    k.light("SPOT", (0.3, -1.6, 3.4), color=(1, 1, 1), energy=1300, size=0.15, target=(0, 0, head.z), spot=22, blend=0.3)
+    k.light("SPOT", (-1.4, 0.6, 2.4), color=(1, 1, 1), energy=150, size=0.1, target=(0, 0, head.z), spot=20, blend=0.4)
+    cam = (0, -2.6, head.z - 0.12)
+    k.camera(cam, (0, 0, head.z - 0.06), lens=55)
+    k.post(bloom=0.15, vignette=0.35, saturation=0.0, contrast=18, grain=0.03)

@@ -1,104 +1,126 @@
-"""CON-0343 Technical 3D VFX lookdev breakdown (Brahmashira planar fracture slicing a war-chariot inside dark grey
-#1E1E1E viewport UI): matte clay-shaded chariot hull split down the middle by an emissive cyan-white #7DF9FF
-fracture plane, flying Voronoi chunks, dark grid floor, and charcoal/orange UI panels."""
-import math
-import random
-
-TITLE = "Dark viewport VFX breakdown: clay war-chariot sliced by cyan fracture wave"
+"""CON-0343 Brahmashira planar fracture lookdev (Forest ruins, 3D VFX screencast): a rear 3/4 clay viewport view of an
+old timber-and-stone fortress gate wall split along a single plane by a passing astra - an emissive cyan-white
+fracture seam slicing through it, Voronoi-like chunks drifting apart along the cut, a directional debris wake - on a
+deep space-black / charcoal backdrop, framed by a dark viewport UI border with orange highlight buttons."""
+TITLE = "Brahmashira planar shockwave slicing a fortress wall (clay viewport)"
 TARGET_CELL = None
 CHECKLIST = [
-    dict(item="Matte neutral-grey clay chariot hull split along the fracture seam", src="description / assets", tags=["hull"], min=0.10),
-    dict(item="Emissive cyan-white planar fracture wave and flying hull debris chunks", src="vfx / palette", tags=["fracture"], min=0.04),
-    dict(item="Dark charcoal viewport grid stage floor", src="art style / palette", tags=["stage"], min=0.12),
-    dict(item="Charcoal #1E1E1E 3D software viewport UI border with orange button accents", src="art style / palette", tags=["ui"], min=0.18),
-    dict(item="Three-quarter elevated viewport orbit angle", src="camera", cam=dict(z_min=1.2, z_max=2.8, pitch_min=-18, pitch_max=0)),
-    dict(item="Matte clay viewport shading contrasted against high-contrast cyan-white plasma flare and dark UI", src="lighting", visual=True),
+    dict(item="Clay-shaded fortress wall / gate mesh being fractured", src="required_assets / story_purpose", tags=["wall"], min=0.12),
+    dict(item="Emissive cyan-white planar fracture seam", src="vfx / lighting", tags=["seam"], min=0.01),
+    dict(item="Rigid-body chunks and directional debris wake", src="vfx", tags=["debris"], min=0.01),
+    dict(item="The astra that cuts the plane", src="story_purpose", tags=["astra"], min=0.002),
+    dict(item="Charcoal viewport UI frame with orange highlight buttons", src="style / palette", tags=["ui"], min=0.03),
+    dict(item="Rear 3/4 orbit view of the mesh", src="camera", cam=dict(lens_min=24, lens_max=60)),
+    dict(item="Flat matte clay viewport lighting plus self-lit cyan plasma rim", src="lighting", visual=True),
+    dict(item="Palette charcoal #1E1E1E, neutral grey, space black, cyan #7DF9FF, orange UI", src="palette", visual=True),
 ]
-VISUAL = {5: "pending: ready for L4 render"}
+VISUAL = {6: "partial: matte grey clay on the intact lower half with a hard self-lit cyan-white seam along the cut; the sheared upper chunks fall into dark shadow instead of staying flat-matcap lit",
+          7: "partial: charcoal UI border, near-black space backdrop, neutral grey clay and cyan #7DF9FF seam read; orange shows only on one tool button and the timeline bar, and the UI is a thin frame rather than a full Houdini layout (no text, by design)"}
 
 
 def build(k):
+    import math, random
     import bpy
-    from mathutils import Vector, Matrix
-
+    from mathutils import Vector
+    import sys, pathlib
+    sys.path.insert(0, str(pathlib.Path(__file__).parent))
+    import _agent5 as A
     k.render_setup(samples=20, style="3d", exposure=0.0)
-    k.world_sky(zenith=(0.04, 0.04, 0.045), horizon=(0.06, 0.06, 0.07), ground=(0.03, 0.03, 0.035), strength=0.85)
-
-    # Dark viewport grid stage floor
-    stage_m = k.mat("vp_floor", (0.04, 0.04, 0.045), rough=0.85)
-    grid_m = k.emission("vp_grid", (0.16, 0.17, 0.19), 0.7)
-    stage = k.plane("vp_stage", 36.0, 36.0, (0.0, 2.0, 0.0), stage_m)
-    k.tag(stage, "stage")
-    for gi in range(-8, 9):
-        gx = k.box(f"grid_x{gi}", (18.0, 0.018, 0.008), (0.0, 2.0 + gi * 1.0, 0.004), grid_m)
-        gy = k.box(f"grid_y{gi}", (0.018, 18.0, 0.008), (gi * 1.0, 2.0, 0.004), grid_m)
-        k.tag(gx, "stage")
-        k.tag(gy, "stage")
-
-    # Matte neutral grey clay war-chariot hull split across the planar seam
-    clay = k.mat("clay_hull", (0.48, 0.50, 0.53), rough=0.72, spec=0.3)
-    h1 = k.kit("krk_rank_chariot", (-0.55, 2.0, 0.0), 38, scale=1.05, m=clay)
-    h2 = k.kit("krk_chariot_wreck", (0.75, 2.5, 0.0), -28, scale=1.0, m=clay)
-    k.tag(h1, "hull")
-    k.tag(h2, "hull")
-
-    # Emissive cyan-white (#7DF9FF) planar fracture wave + jagged fracture seams + flying chunks
-    cyan_em = k.emission("plasma_cyan", (0.49, 0.98, 1.0), 14.0)
-    cyan_soft = k.glow_falloff("plasma_soft", (0.49, 0.98, 1.0), 7.0, 1.5)
-    slice_disc = k.disc("fracture_wave", 2.6, (0.15, 2.25, 1.05), cyan_soft, rot=(82, 0, 12), seg=64)
-    slice_ring = k.torus("fracture_rim", 2.35, 0.035, (0.15, 2.25, 1.05), cyan_em, rot=(82, 0, 12), seg=64, minor=8)
-    slice_disc.visible_shadow = slice_ring.visible_shadow = False
-    k.tag(slice_disc, "fracture")
-    k.tag(slice_ring, "fracture")
-
-    rnd = random.Random(43)
-    for bi in range(4):
-        pts = [(0.15 + rnd.uniform(-0.2, 0.2), 1.0 + j * 0.7, 0.2 + j * 0.45 + rnd.uniform(-0.15, 0.15)) for j in range(5)]
-        seam = k.ribbon(f"seam{bi}", pts, [0.06, 0.08, 0.07, 0.05, 0.02], cyan_em, up=(0, 1, 0))
-        seam.visible_shadow = False
-        k.tag(seam, "fracture")
-    for ci in range(18):
-        ang = rnd.uniform(0, 2 * math.pi)
-        rad = rnd.uniform(0.9, 2.4)
-        p = (0.15 + math.cos(ang) * rad, 2.2 + rnd.uniform(-0.8, 0.8), 0.45 + abs(math.sin(ang)) * rad * 0.85)
-        chk = k.box(f"chunk{ci}", (rnd.uniform(0.12, 0.28), rnd.uniform(0.12, 0.26), rnd.uniform(0.08, 0.2)),
-                    p, clay, rot=(rnd.uniform(0, 90), rnd.uniform(0, 90), rnd.uniform(0, 90)))
-        k.tag(chk, "fracture")
-    k.tag(k.motes((0.15, 2.2, 1.1), (1.8, 1.4, 1.2), 90, (0.015, 0.045), (0.55, 0.98, 1.0), 12.0, seed=8, name="debris_sparks"), "fracture")
-
-    k.light("AREA", (-4.5, -2.5, 5.5), (0.85, 0.90, 0.96), 1400, 5.0, target=(0.1, 2.2, 1.0))
-    k.light("POINT", (0.15, 2.2, 1.1), (0.45, 0.96, 1.0), 450, 0.5)
-
-    cam = (-2.8, -4.2, 1.85)
-    k.camera(cam, (0.1, 2.0, 0.9), lens=32)
-
-    # Charcoal #1E1E1E Houdini-style viewport UI border + orange highlight buttons
+    k.world_sky(zenith=(0.004, 0.004, 0.006), horizon=(0.02, 0.02, 0.025), ground=(0.012, 0.012, 0.014), strength=1.0, stars=0.4)
+    clay = k.mat("clay", (0.5, 0.5, 0.5), 0.9)
+    clay2 = k.mat("clay_dark", (0.36, 0.36, 0.37), 0.9)
+    cyan = k.emission("seam_cyan", (0.49, 0.97, 1.0), 14)
+    core = k.emission("seam_core", (0.9, 1.0, 1.0), 30)
+    # matcap-like flat lighting: soft key + fill + rim, no strong shadows
+    k.light("AREA", (-12, -14, 14), (1, 1, 1), 2500, 10, target=(0, 0, 3))
+    k.light("AREA", (14, -6, 6), (0.85, 0.9, 1.0), 900, 10, target=(0, 0, 3))
+    # wall of chunks: 14 m wide, 7 m high, 1.4 m thick, cut by a tilted plane n.p = 0
+    n = Vector((0.35, 0.0, 1.0)).normalized()
+    rnd = random.Random(3)
+    W, H, T = 14.0, 7.0, 1.4
+    x = -W / 2
+    wall, debris = [], []
+    while x < W / 2:
+        w = rnd.uniform(0.6, 1.4)
+        z = 0.0
+        while z < H:
+            h = rnd.uniform(0.5, 1.2)
+            c = Vector((x + w / 2, 0, z + h / 2))
+            d = n.dot(c - Vector((0, 0, 3.4)))
+            m = clay if (int(x * 3) + int(z * 3)) % 3 else clay2
+            if d > 0:     # upper half: sheared along the cut, drifting up and away, tumbling
+                off = Vector((1.2 + 0.4 * d, 0.6 + 0.3 * d, 0.5 + 0.25 * d)) * (0.6 + rnd.uniform(0, 0.4))
+                o = k.box(f"chunk_{len(wall)}", (w * 0.96, T * rnd.uniform(0.8, 1.0), h * 0.96), tuple(c + off), m,
+                          rot=(rnd.uniform(-12, 12) * d, rnd.uniform(-12, 12) * d, rnd.uniform(-8, 8) * d))
+            else:
+                o = k.box(f"chunk_{len(wall)}", (w * 0.98, T, h * 0.98), tuple(c), m)
+            wall.append(o)
+            z += h
+        x += w
+    # timber gate beams in the lower half
+    wood = k.mat("clay_wood", (0.44, 0.43, 0.42), 0.85)
+    for i in range(5):
+        wall.append(k.box(f"beam{i}", (0.25, 0.3, 3.0), (-1.2 + i * 0.6, -0.85, 1.5), wood))
+    wj = k.join(wall, "wall")
+    k.tag(wj, "wall")
+    # glowing seam: thin sheet along the cut plane through the wall, plus hot core line
+    seam = k.box("seam", (W + 2.5, T + 0.5, 0.12), (0, 0, 3.4), cyan, rot=(0, math.degrees(math.atan2(0.35, 1.0)), 0))
+    seam.visible_shadow = False
+    sc2 = k.box("seam_core", (W + 3.0, T + 0.6, 0.015), (0, 0, 3.4), core, rot=(0, math.degrees(math.atan2(0.35, 1.0)), 0))
+    sc2.visible_shadow = False
+    k.tag(seam, "seam"); k.tag(sc2, "seam")
+    k.light("AREA", (0, -3, 3.4), (0.49, 0.97, 1.0), 250, 4, target=(0, 0, 3.4))
+    # debris wake: small chunks streaming off the cut along the astra direction
+    D = []
+    for i in range(160):
+        t = rnd.uniform(0, 1)
+        p = Vector((-W / 2 + t * (W + 10), rnd.uniform(-1.5, 2.5) + t * 2, 3.4 - (-W / 2 + t * W) * 0.35 + rnd.uniform(-0.6, 1.4)))
+        s = rnd.uniform(0.05, 0.25)
+        D.append(k.box(f"deb{i}", (s, s * 1.3, s * 0.8), tuple(p), clay if i % 4 else cyan, rot=(rnd.uniform(0, 90),) * 3))
+    dj = k.join(D, "debris")
+    k.tag(dj, "debris")
+    # the astra: a glowing arrow flying out the far side along the plane
+    a0 = Vector((W / 2 + 4, 1.5, 3.4 - (W / 2 + 4) * 0.35))
+    ar = k.arrow(tuple(a0 - Vector((2.4, 0, -0.84))), tuple(a0), r=0.04, m=core, head_m=core)
+    k.tag(ar, "astra")
+    tr = A.beam(k, "astra_trail", tuple(a0 - Vector((22, 0, -7.7))), tuple(a0 - Vector((2.4, 0, -0.84))), 0.01, 0.12,
+                k.glow_falloff("trail_m", (0.49, 0.97, 1.0), 6.0, 1.5))
+    k.tag(tr, "astra")
+    # grey viewport floor grid
+    gm = k.mat("grid_floor", (0.05, 0.05, 0.055), 0.9)
+    k.plane("floor", 80, 80, (0, 0, -0.01), gm)
+    lm = k.emission("grid_line", (0.12, 0.12, 0.13), 1.0)
+    for i in range(-10, 11):
+        k.box(f"gx{i}", (40, 0.02, 0.01), (0, i * 2, 0.0), lm)
+        k.box(f"gy{i}", (0.02, 40, 0.01), (i * 2, 0, 0.0), lm)
+    # camera: rear 3/4, slightly low, orbiting the wall
+    cam = Vector((10.5, 14.0, 4.6))
+    look = Vector((0.5, 0.2, 3.2))
+    k.camera(tuple(cam), tuple(look), lens=30)
+    # screencast UI frame near the lens: charcoal border panels + orange buttons
+    co = bpy.context.scene.camera
     bpy.context.view_layer.update()
-    camo = bpy.context.scene.camera
-    M = camo.matrix_world
-    d = 0.5
-    hw = d * 18.0 / 32.0
-    hh = hw * 9.0 / 16.0
-    ui_dark = k.emission("hou_ui", (0.032, 0.032, 0.035), 1.0)
-    ui_panel = k.emission("hou_panel", (0.055, 0.055, 0.060), 1.0)
-    ui_orange = k.emission("hou_orange", (0.95, 0.42, 0.06), 1.6)
+    mw = co.matrix_world
+    ui = k.emission("ui_charcoal", (0.012, 0.012, 0.012), 1.0)
+    ui2 = k.emission("ui_panel", (0.03, 0.03, 0.032), 1.0)
+    org = k.emission("ui_orange", (1.0, 0.35, 0.05), 2.0)
+    hw, hh = 0.5 * 36 / 30, 0.5 * 20.25 / 30      # half frame size at 1 m
+    U = []
 
-    def card(name, w, h, x, y, m):
-        o = k.plane(name, w, h, (0, 0, 0), m)
-        o.matrix_world = M @ Matrix.Translation(Vector((x, y, -d)))
+    def panel(name, x0, x1, y0, y1, m):
+        o = k.plane(name, (x1 - x0) * hw * 2, (y1 - y0) * hh * 2, (0, 0, 0), m)
+        o.location = mw @ Vector(((x0 + x1) * hw, (y0 + y1) * hh, -1.0))
+        o.rotation_euler = co.rotation_euler
+        U.append(o)
+    panel("ui_top", -0.5, 0.5, 0.44, 0.5, ui)
+    panel("ui_left", -0.5, -0.4, -0.5, 0.44, ui2)
+    panel("ui_bottom", -0.4, 0.5, -0.5, -0.42, ui)
+    for i in range(4):
+        panel(f"ui_btn{i}", -0.48 + i * 0.07, -0.43 + i * 0.07, 0.453, 0.487, org if i == 1 else ui2)
+    for i in range(7):
+        panel(f"ui_tool{i}", -0.49, -0.41, 0.36 - i * 0.07, 0.31 - i * 0.07, org if i == 3 else ui)
+    panel("ui_timeline", -0.38, 0.12, -0.47, -0.455, org)
+    for o in U:
         o.visible_shadow = False
-        return o
-
-    ui_objs = [
-        card("ui_top", 2.0 * hw, hh * 0.14, 0, hh * 0.93, ui_dark),
-        card("ui_bot", 2.0 * hw, hh * 0.14, 0, -hh * 0.93, ui_dark),
-        card("ui_left", hw * 0.24, 2.0 * hh, -hw * 0.88, 0, ui_panel),
-        card("ui_right", hw * 0.36, 2.0 * hh, hw * 0.82, 0, ui_panel),
-        card("ui_btn1", hw * 0.16, hh * 0.07, -hw * 0.88, hh * 0.68, ui_orange),
-        card("ui_btn2", hw * 0.22, hh * 0.07, hw * 0.82, hh * 0.55, ui_orange),
-        card("ui_timeline", hw * 0.45, hh * 0.04, -hw * 0.1, -hh * 0.93, ui_orange),
-    ]
-    for o in ui_objs:
         k.tag(o, "ui")
-
-    k.post(bloom=0.55, contrast=6, saturation=1.05)
+    k.post(bloom=0.8, bloom_threshold=1.0, contrast=8, vignette=0.0)

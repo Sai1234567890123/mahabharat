@@ -75,8 +75,11 @@ def sheet_cells(sheet, cols=10, cell_aspect=None):
     """split a contact sheet into cells; rows follow from the cell aspect (vertical reels: 9:16)"""
     W, H = sheet.size
     cw = W / cols
-    if cell_aspect is None:
-        cell_aspect = 9 / 16
+    if cell_aspect is None:                    # guess the reel aspect: the one that tiles the sheet best
+        def err(a):
+            r = H / (cw / a)
+            return abs(r - round(r)) / max(1, round(r)) if round(r) >= 1 else 9
+        cell_aspect = min((9 / 16, 3 / 4, 1.0, 4 / 3, 16 / 9), key=lambda a: (round(err(a), 3), a != 9 / 16))
     ch = cw / cell_aspect
     rows = max(1, int(round(H / ch)))
     ch = H / rows
@@ -122,7 +125,7 @@ def score_cell(ours_path, sheet_path, rc, cols=10):
     for k, cell in sheet_cells(Image.open(sheet_path), cols):
         if k == tuple(rc):
             return dict(compare(features(ours, aspect), features(cell, aspect)), cell=list(rc))
-    return dict(score=0.0, note=f"no cell {rc}")
+    raise ValueError(f"no cell {tuple(rc)} in {sheet_path}: grid is {k[0] + 1} rows x {cols} cols")
 
 
 def save_cell(sheet_path, rc, out_path, cols=10, height=640):

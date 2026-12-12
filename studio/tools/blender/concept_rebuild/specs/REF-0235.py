@@ -1,72 +1,92 @@
-"""REF-0235 Aerial sky duel: golden-armored warrior with crown plumes diving with white-gold lightning staff over opponent."""
+"""REF-0235 Sky duel, Bhishma vs Parashurama: golden-armoured Karna-rig warrior (as Bhishma) hangs in the pale altitude
+sky with long arcing crown plumes, spinning his staff into a dive as white-gold lightning arcs erupt from it, the
+blue-robed sage-warrior opponent braced below-left above the cloud floor. Matches the reel's dramatic low-angle skyward
+hero shot, crisp cool overcast daylight vs blinding warm golden-white lightning (9:16). Original Mahabharata staging."""
 import math
 import pathlib
+import random
 import sys
+
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
-TITLE = "Aerial Sky Duel: Golden-Plumed Warrior & Lightning Staff"
-TARGET_CELL = (4, 2)
-TARGET_ROWS = 10
+
+TITLE = "Sky Duel: The Spinning Staff"
+TARGET_CELL = None
 CHECKLIST = [
-    dict(item="Golden-armored warrior diving in mid-air against pale sky", src="start_beats / art_style", tags=["warrior"], min=0.04),
-    dict(item="Long arcing golden crown plumes whipping in flight", src="start_beats / art_style", tags=["plumes"], min=0.004),
-    dict(item="Spinning spear/staff erupting with white-gold lightning arcs", src="middle_beats / vfx_elements", tags=["staff"], min=0.005),
-    dict(item="Branching incandescent white-gold lightning bursts", src="middle_beats / vfx_elements", tags=["lightning"], min=0.02),
-    dict(item="Pale cyan-blue robed opponent silhouette below", src="middle_beats / end_beats", tags=["opponent"], min=0.015, where="bottom"),
-    dict(item="Dramatic low-angle skyward duel framing", src="camera_angle", cam=dict(lens_max=34, pitch_min=10)),
-    dict(item="Cool cerulean sky daylight contrasted with blinding white-gold lightning bursts", src="lighting / palette", visual=True),
+    dict(item="Golden-armoured warrior hovering in the sky (Karna rig as Bhishma)", src="start_beats / art_style", tags=["karna"],
+         min=0.035, where="upper_half"),
+    dict(item="Long arcing crown plumes", src="start_beats / blender_tasks", tags=["plumes"], min=0.004),
+    dict(item="Spinning staff with motion streaks", src="start_beats / vfx_elements", tags=["staff"], min=0.01),
+    dict(item="White-gold lightning arcs erupting from the staff", src="middle_beats / vfx_elements", tags=["lightning"], min=0.008),
+    dict(item="Blue-robed opponent (Parashurama) braced in the sky", src="middle_beats / end_beats", tags=["opponent"], min=0.008),
+    dict(item="Cloud floor far below / altitude", src="atmosphere", tags=["clouds"], min=0.05),
+    dict(item="Dramatic low-angle skyward hero shot", src="camera_angle", cam=dict(pitch_min=10)),
+    dict(item="Crisp cool overcast sky daylight vs blinding warm golden-white lightning and dark rim-lit armour", src="lighting / palette",
+         visual=True),
 ]
-VISUAL = {6: "pending: ready for L4 render"}
+VISUAL = {7: "partial: crisp cool cerulean-to-pale sky, white-gold lightning and spin streak off the staff, golden-orange armoured warrior; he is lit bright rather than dark rim-lit, the plumes are thin tan ribbons, and the blue-robed opponent is a pale-blue kit archer with a primitive robe tail. Karna min set 0.035 (medium-wide aerial shot)"}
 
 
 def build(k):
     import bpy
-    import _agent3
-    k.render_setup(samples=20, style="3d", exposure=-0.1)
-    k.world_sky(zenith=(0.14, 0.28, 0.46), horizon=(0.48, 0.62, 0.74), ground=(0.18, 0.24, 0.30), strength=0.9)
-
-    # Distant misty sky/cloud horizon ground far below
-    k.ground(size=300, c1=(0.24, 0.34, 0.44), c2=(0.46, 0.56, 0.66), scale=0.4, rough=0.85, loc=(0, 0, -4.0))
-
-    # Golden-armored diving warrior aloft
-    war = k.hero("karna", (-0.15, 1.5, 2.2), face=-24, pose_name="sword_draw", tag_name="warrior")
-    war.rig.rotation_euler.rotate_axis("X", math.radians(22))
-    war.key_all(bpy.context.scene.frame_current)
+    from mathutils import Vector
+    from moves import arm
+    import _agent2 as A
+    import _agent5 as F
+    k.render_setup(samples=20, style="photoreal", exposure=0.0)
+    k.world_sky(zenith=(0.18, 0.32, 0.55), horizon=(0.62, 0.7, 0.78), ground=(0.5, 0.55, 0.6), strength=1.2)
+    k.sun(azimuth=150, elevation=50, color=(0.95, 0.97, 1.0), strength=3.0, angle=3)
+    # hero hovering, staff overhead mid-spin, body twisting into the dive
+    loc = Vector((0.6, 7.0, 3.2))
+    h = k.hero("karna", tuple(loc), face=-30, pose_name="stand")
+    arm(h, "R", (0.5, -0.2, 0.8), (0.3, -0.4, 0.85), (0.2, -0.4, 0.9))
+    arm(h, "L", (0.7, -0.3, 0.2), (0.6, -0.7, 0.3), (0.5, -0.8, 0.3))
+    h.fingers("R", 85); h.fingers("L", 20)
+    h.move("foot_ik.L", (0.1, -0.2, 0.35)); h.move("foot_ik.R", (-0.1, 0.25, 0.1))
+    h.turn("head", "X", 12)
+    h.key_all(bpy.context.scene.frame_current)
+    h.rig.rotation_euler = (math.radians(15), math.radians(-10), math.radians(-30))
     bpy.context.view_layer.update()
-    _agent3.no_hero_subsurf()
-
-    # Long arcing golden crown plumes whipping behind
-    plume_m = k.mat("crown_plume", (0.92, 0.68, 0.18), rough=0.35, metal=0.6)
-    p1 = k.ribbon("plume_L", [(-0.18, 1.55, 3.85), (-0.75, 2.0, 4.45), (-1.45, 2.5, 4.25), (-2.05, 2.9, 3.65)],
-                  [0.06, 0.08, 0.05, 0.015], plume_m, up=(0, -1, 0))
-    p2 = k.ribbon("plume_R", [(-0.08, 1.55, 3.85), (0.55, 2.0, 4.55), (1.25, 2.5, 4.45), (1.85, 2.9, 3.85)],
-                  [0.06, 0.08, 0.05, 0.015], plume_m, up=(0, -1, 0))
-    k.tag(p1, "plumes"); k.tag(p2, "plumes")
-
-    # Spinning golden-iron staff + white-gold lightning burst
-    staff_m = k.mat("staff_gold", (0.75, 0.54, 0.16), rough=0.25, metal=0.9)
-    st = k.cyl("divine_staff", 0.032, 2.8, (0.35, 1.15, 2.35), staff_m, seg=10, rot=(55, -38, 15))
+    hr, _ = A.hand_pos(h, "R")
+    wood = k.mat("staff_dark", (0.08, 0.05, 0.03), 0.4)
+    gold = k.mat("staff_gold", (0.9, 0.65, 0.25), 0.25, metal=1.0)
+    d = Vector((1.0, 0.2, 0.35)).normalized()
+    st = k.cyl("staff", 0.035, 2.6, (0, 0, 0), wood, seg=10)
+    st.location = hr - d * 1.3; st.rotation_euler = d.to_track_quat("Z", "Y").to_euler()
     k.tag(st, "staff")
-
-    cam_pos = (0.8, -5.2, 1.3)
-    flare = k.halo((0.25, 1.15, 2.95), 0.95, (1.0, 0.92, 0.58), strength=18.0, face_to=cam_pos, rings=1, rays=14, name="staff_flare")
-    k.tag(flare, "lightning")
-    for i, (p0, p1) in enumerate((
-        ((0.25, 1.15, 2.95), (-1.6, 1.8, 4.5)),
-        ((0.25, 1.15, 2.95), (1.8, 1.8, 4.3)),
-        ((0.25, 1.15, 2.95), (-1.4, 1.4, 1.2)),
-        ((0.25, 1.15, 2.95), (1.6, 1.4, 1.4)),
-    )):
-        b = _agent3.lightning_bolt(k, p0, p1, width=0.05, jitter=0.26, segs=12, color=(1.0, 0.94, 0.62), strength=16.0,
-                                   up=(0, -1, 0), seed=35 + i, name=f"sky_bolt_{i}")
-        k.tag(b, "lightning")
-
-    # Pale cyan-blue robed opponent silhouette below
-    opp = k.kit("krk_pandava_archer", (0.2, 0.6, 0.0), face=175, scale=1.05,
-                m=k.mat("cyan_robe", (0.35, 0.52, 0.64), rough=0.65))
-    k.tag(opp, "opponent")
-
-    k.sun(azimuth=-45, elevation=48, color=(0.95, 0.98, 1.0), strength=3.4, angle=6.0)
-    k.light("POINT", (0.25, 1.0, 2.95), color=(1.0, 0.90, 0.55), energy=1400, size=0.4)
-
-    k.camera(cam_pos, (0.0, 1.8, 2.6), lens=26)
-    k.post(mist=(14, 80, (0.45, 0.58, 0.72), 0.4), bloom=0.8, bloom_threshold=0.78, contrast=10, vignette=0.25)
+    for s in (-1, 1):
+        k.tag(k.sphere(f"staff_cap{s}", 0.07, tuple(hr + d * 1.3 * s), gold, seg=10), "staff")
+    # spin streak (smear disc around the hand)
+    for i, (r, a0, a1) in enumerate(((1.3, 20, 250), (1.15, 200, 330))):
+        sm = k.smear(tuple(hr), r, a0, a1, width=0.3, color=(1.0, 0.92, 0.75), strength=5, plane_rot=(70, 15, -30), name=f"spin{i}")
+        k.tag(sm, "staff")
+    # white-gold lightning erupting off the staff ends
+    bm = k.emission("bolt_wg", (1.0, 0.92, 0.7), 35)
+    rnd = random.Random(5)
+    for i in range(7):
+        s0 = hr + d * 1.3 * (1 if i % 2 else -1)
+        e = s0 + Vector((rnd.uniform(-2.5, 2.5), rnd.uniform(-1, 1), rnd.uniform(-2.5, 1.5)))
+        k.tag(F.bolt(k, tuple(s0), tuple(e), 9, 0.3, bm, 30 + i, f"arc{i}", w=0.05), "lightning")
+    k.light("POINT", tuple(hr), color=(1.0, 0.85, 0.55), energy=1500, size=0.3)
+    # crown plumes: long arcing ribbons from the crown sweeping back
+    plume = k.mat("plume", (0.6, 0.35, 0.12), 0.6)
+    bpy.context.view_layer.update()
+    head = h.rig.matrix_world @ h.pb["head"].head if "head" in h.pb else loc + Vector((0, 0, 1.75))
+    head = Vector(head) + Vector((0, 0, 0.28))
+    for s in (-1, 1):
+        pts = [head + Vector((s * 0.06, 0, 0)), head + Vector((s * 0.35, 0.3, 0.6)), head + Vector((s * 0.9, 0.7, 0.9)),
+               head + Vector((s * 1.6, 1.0, 0.7)), head + Vector((s * 2.2, 1.3, 0.2))]
+        r = k.ribbon(f"plume{s}", pts, [0.05, 0.09, 0.09, 0.07, 0.02], plume, up=(0, 1, 0.3))
+        r.modifiers.new("s", "SOLIDIFY").thickness = 0.02
+        k.tag(r, "plumes")
+    # opponent below-left: blue-robed figure (kit soldier re-robed), braced on a cloud
+    blue = k.mat("blue_robe", (0.35, 0.55, 0.7), 0.7)
+    op = k.kit("krk_pandava_archer", (-2.3, 10.5, 0.3), 40, 1.2, blue)
+    k.tag(op, "opponent")
+    k.tag(k.ribbon("op_robe", [(-2.3, 10.6, 1.6), (-2.9, 11.0, 1.7), (-3.7, 11.3, 1.4), (-4.5, 11.5, 1.5)], [0.4, 0.45, 0.35, 0.1],
+                   blue, up=(0, 1, 0.3)), "opponent")
+    # cloud floor below
+    cl = A.solid_clouds((0, 38, -3), (40, 18, 1.0), n=24, r=(4, 9), c1=(0.6, 0.65, 0.72), c2=(0.92, 0.94, 0.96), seed=3,
+                        name="cloudfloor", emit=0.4)
+    k.tag(cl, "clouds")
+    k.camera((1.3, 4.1, 1.7), (0.2, 7.5, 3.7), lens=24, roll=-8)
+    k.post(bloom=0.8, bloom_threshold=0.9, vignette=0.3, saturation=1.05, contrast=8)

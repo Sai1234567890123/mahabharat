@@ -430,3 +430,460 @@ def beam(k, name, p0, p1, r0, r1, m, seg=16):
     o.rotation_euler = d.to_track_quat("Z", "Y").to_euler()
     o.visible_shadow = False
     return o
+
+
+# ----------------------------------------------------------------------------------------------- wave 5 helpers
+def clay_wipe(k, a=1.0, b=0.6, c=0.8, clay=(0.78, 0.78, 0.76), seam=(1.0, 1.0, 1.0), seam_w=0.004, skip=()):
+    """diagonal before/after wipe in screen space: where a*x + b*y > c (window coords 0..1) every material turns into a
+    matte clay diffuse (Detail-Lighting pass); a thin emissive seam marks the wipe line"""
+    for m in list(bpy.data.materials):
+        if not m.node_tree or m.name in skip:
+            continue
+        nt = m.node_tree
+        outs = [n for n in nt.nodes if n.type == "OUTPUT_MATERIAL"]
+        if not outs or not outs[0].inputs["Surface"].links:
+            continue
+        o = outs[0]
+        src = o.inputs["Surface"].links[0].from_socket
+        tc = nt.nodes.new("ShaderNodeTexCoord")
+        sep = nt.nodes.new("ShaderNodeSeparateXYZ")
+        nt.links.new(tc.outputs["Window"], sep.inputs[0])
+        f = nt.nodes.new("ShaderNodeMath"); f.operation = "MULTIPLY_ADD"
+        nt.links.new(sep.outputs["X"], f.inputs[0]); f.inputs[1].default_value = a
+        f2 = nt.nodes.new("ShaderNodeMath"); f2.operation = "MULTIPLY"
+        nt.links.new(sep.outputs["Y"], f2.inputs[0]); f2.inputs[1].default_value = b
+        nt.links.new(f2.outputs[0], f.inputs[2])
+        gt = nt.nodes.new("ShaderNodeMath"); gt.operation = "GREATER_THAN"
+        nt.links.new(f.outputs[0], gt.inputs[0]); gt.inputs[1].default_value = c
+        cl = nt.nodes.new("ShaderNodeBsdfDiffuse"); cl.inputs["Color"].default_value = (*clay, 1)
+        mix = nt.nodes.new("ShaderNodeMixShader")
+        nt.links.new(gt.outputs[0], mix.inputs[0]); nt.links.new(src, mix.inputs[1]); nt.links.new(cl.outputs[0], mix.inputs[2])
+        sub = nt.nodes.new("ShaderNodeMath"); sub.operation = "SUBTRACT"
+        nt.links.new(f.outputs[0], sub.inputs[0]); sub.inputs[1].default_value = c
+        ab = nt.nodes.new("ShaderNodeMath"); ab.operation = "ABSOLUTE"; nt.links.new(sub.outputs[0], ab.inputs[0])
+        lt = nt.nodes.new("ShaderNodeMath"); lt.operation = "LESS_THAN"; nt.links.new(ab.outputs[0], lt.inputs[0])
+        lt.inputs[1].default_value = seam_w
+        em = nt.nodes.new("ShaderNodeEmission"); em.inputs["Color"].default_value = (*seam, 1); em.inputs["Strength"].default_value = 4
+        mix2 = nt.nodes.new("ShaderNodeMixShader")
+        nt.links.new(lt.outputs[0], mix2.inputs[0]); nt.links.new(mix.outputs[0], mix2.inputs[1]); nt.links.new(em.outputs[0], mix2.inputs[2])
+        nt.links.new(mix2.outputs[0], o.inputs["Surface"])
+
+
+def bracket(k, name, center, size, cam_loc, m, w=0.04):
+    """green tracker gizmo: four corner brackets + a centre cross, facing cam_loc"""
+    c = Vector(center)
+    d = (Vector(cam_loc) - c).normalized()
+    right = d.cross(Vector((0, 0, 1))).normalized()
+    up = right.cross(d).normalized()
+    parts = []
+    s = size / 2
+    L = size * 0.3
+    for sx in (-1, 1):
+        for sz in (-1, 1):
+            p = c + right * sx * s + up * sz * s
+            parts.append(k.ribbon(f"{name}_h{sx}{sz}", [p, p - right * sx * L], [w, w], m, up=d))
+            parts.append(k.ribbon(f"{name}_v{sx}{sz}", [p, p - up * sz * L], [w, w], m, up=d))
+    parts.append(k.ribbon(f"{name}_c1", [c - right * L * 0.4, c + right * L * 0.4], [w, w], m, up=d))
+    parts.append(k.ribbon(f"{name}_c2", [c - up * L * 0.4, c + up * L * 0.4], [w, w], m, up=d))
+    o = k.join(parts, name)
+    o.visible_shadow = False
+    return o
+
+
+# ----------------------------------------------------------------------------------------------- wave 6 helpers
+def register_poses3(k):
+    """wave-6 poses"""
+
+    def namaste(h):
+        """palms pressed together before the chest (anjali / namaste), head slightly bowed"""
+        from moves import arm
+        for s in "LR":
+            arm(h, s, (0.3, -0.35, -0.88), (-0.62, -0.55, 0.55), (-0.25, -0.3, 0.92))
+        h.fingers("L", 5); h.fingers("R", 5)
+        h.turn("head", "X", 10)
+
+    for fn in (namaste,):
+        k.POSES[fn.__name__] = fn
+
+
+# ----------------------------------------------------------------------------------------------- wave 8 helpers
+def no_hero_subsurf():
+    """drop the hero bodies' render subsurf (same as _agent3.no_hero_subsurf): keeps a hero scene ~1.4 GB"""
+    for o in bpy.data.objects:
+        for md in getattr(o, "modifiers", []):
+            if md.type == "SUBSURF" and o.name.split("_")[0] in ("ARJUNA", "KARNA", "KRISHNA"):
+                md.render_levels = 0
+
+
+def rocks(k, center, spread, n, r=(0.6, 1.6), m=None, seed=0, name="rock", flat=0.6):
+    """displaced boulders half-buried around center (same as _agent3.rocks)"""
+    import random
+    rnd = random.Random(seed)
+    out = []
+    for i in range(n):
+        rr = rnd.uniform(*r)
+        p = (center[0] + rnd.uniform(-spread[0], spread[0]), center[1] + rnd.uniform(-spread[1], spread[1]), center[2])
+        o = k.sphere(f"{name}{i}", rr, p, m, seg=12, scale=(1, rnd.uniform(0.7, 1.2), flat))
+        k.displace(o, rr * 0.35, rr * 0.8, seed + i)
+        out.append(o)
+    return out
+
+
+# ----------------------------------------------------------------------------------------------- wave 11 helpers
+def register_poses4(k):
+    """wave-11 poses"""
+
+    def arms_spread(h):
+        """surrender: both arms spread wide and a little low, palms open, chin lifted"""
+        from moves import arm
+        for s in "LR":
+            arm(h, s, (0.9, -0.1, -0.35), (0.95, -0.1, -0.2), (0.95, -0.1, -0.15))
+        h.fingers("L", 10, spread=10); h.fingers("R", 10, spread=10)
+        h.turn("head", "X", -12)
+
+    for fn in (arms_spread,):
+        k.POSES[fn.__name__] = fn
+
+
+def shadow_figure(k, name, loc, h, m, eye_m=None, horns=False, face_to=None, eye_r=0.045):
+    """black shadow-crowd figure (tapered body, head, optional horns) with two emissive eyes facing face_to (xy)"""
+    x, y, z = loc
+    P = [k.cyl(name + "_body", 0.26 * h / 1.8, h * 0.78, (0, 0, 0), m, seg=10, r2=0.17 * h / 1.8),
+         k.sphere(name + "_head", 0.15 * h / 1.8, (0, 0, h * 0.86), m, seg=10, scale=(1, 1, 1.15))]
+    if horns:
+        for sx in (-1, 1):
+            P.append(k.cyl(name + f"_horn{sx}", 0.05, 0.3 * h / 1.8, (sx * 0.1, 0, h * 0.92), m, seg=6, r2=0.0, rot=(0, sx * 30, 0)))
+    o = k.join(P, name)
+    o.location = (x, y, z)
+    ang = 0.0
+    if face_to is not None:
+        ang = math.atan2(face_to[0] - x, -(face_to[1] - y))   # rotate local -Y toward face_to
+    o.rotation_euler = (0, 0, ang)
+    eyes = []
+    if eye_m is not None:
+        for sx in (-1, 1):
+            lx, ly = sx * 0.055 * h / 1.8, -0.14 * h / 1.8
+            ca, sa = math.cos(ang), math.sin(ang)
+            e = k.sphere(name + f"_eye{sx}", eye_r, (x + lx * ca - ly * sa, y + lx * sa + ly * ca, z + h * 0.87), eye_m, seg=8,
+                         scale=(1.3, 0.5, 0.7))
+            e.rotation_euler = (0, 0, ang)
+            e.visible_shadow = False
+            eyes.append(e)
+    return o, eyes
+
+
+# ------------------------------------------------------------------ wave 12 helpers (REF-0389)
+def tint_hero(h, color, fac=0.6, blend="COLOR", skip=("FACE_",)):
+    """re-tint a rigged hero whose skin and costume share one baked texture (Material_0_detail): insert a Mix node
+    (blend COLOR keeps the texture's values, takes the hue/sat of `color`) before every Principled Base Color"""
+    done = set()
+    for o in h.rig.children_recursive:
+        if o.type != "MESH":
+            continue
+        for sl in o.material_slots:
+            m = sl.material
+            if m is None or m.name in done or any(m.name.startswith(s) for s in skip) or not m.use_nodes:
+                continue
+            done.add(m.name)
+            nt = m.node_tree
+            for n in list(nt.nodes):
+                if n.type != "BSDF_PRINCIPLED":
+                    continue
+                inp = n.inputs["Base Color"]
+                mx = nt.nodes.new("ShaderNodeMix")
+                mx.data_type = "RGBA"
+                mx.blend_type = blend
+                mx.inputs["Factor"].default_value = fac
+                mx.inputs["B"].default_value = (*color[:3], 1)
+                if inp.is_linked:
+                    nt.links.new(inp.links[0].from_socket, mx.inputs["A"])
+                else:
+                    mx.inputs["A"].default_value = inp.default_value
+                nt.links.new(mx.outputs["Result"], inp)
+    return sorted(done)
+
+
+# ----------------------------------------------------------------------------------------------- wave 12 helpers
+def rim_emit(name, base=(0.05, 0.12, 0.9), rim=(0.2, 1.0, 1.0), strength=1.6, rim_strength=3.0, blend=0.35):
+    """self-lit neon figure: royal-blue emission core with a cyan Fresnel rim (layer-weight facing)"""
+    m = bpy.data.materials.new(name)
+    nt = m.node_tree
+    for n in list(nt.nodes):
+        if n.type != "OUTPUT_MATERIAL":
+            nt.nodes.remove(n)
+    out = [n for n in nt.nodes if n.type == "OUTPUT_MATERIAL"][0]
+    lw = nt.nodes.new("ShaderNodeLayerWeight"); lw.inputs["Blend"].default_value = blend
+    e1 = nt.nodes.new("ShaderNodeEmission"); e1.inputs["Color"].default_value = (*base, 1); e1.inputs["Strength"].default_value = strength
+    e2 = nt.nodes.new("ShaderNodeEmission"); e2.inputs["Color"].default_value = (*rim, 1); e2.inputs["Strength"].default_value = rim_strength
+    mx = nt.nodes.new("ShaderNodeMixShader")
+    nt.links.new(lw.outputs["Facing"], mx.inputs[0])
+    nt.links.new(e1.outputs[0], mx.inputs[1]); nt.links.new(e2.outputs[0], mx.inputs[2])
+    nt.links.new(mx.outputs[0], out.inputs["Surface"])
+    return m
+
+
+def vishvarupa(k, loc, scale, m, arms=4, ring_m=None, chakra_m=None, cam=None):
+    """colossal multi-armed cosmic Krishna: the krishna rig re-skinned with `m` (arms_spread pose) plus `arms` extra
+    arm pairs fanned out from the shoulders, two side heads, thin halo rings behind the head and a gold chakra.
+    Returns (hero, dict of tagged object lists: body, arms, halo)"""
+    register_poses4(k)
+    h = k.hero("krishna", loc, face=0, pose_name="arms_spread", scale=scale, silhouette=m, tag_name="vishvarupa")
+    no_hero_subsurf()
+    bpy.context.view_layer.update()
+    sh = {s: bone_world(h, f"upper_arm_fk.{s}") for s in "LR"}
+    head = bone_world(h, "head"); top = bone_world(h, "head", tail=True)
+    out = dict(arms=[], halo=[])
+    L = 0.3 * 1.8 * scale              # upper arm / forearm length
+    r = 0.05 * scale
+    for i in range(arms):
+        ang = math.radians(-30 + i * (95 / max(1, arms - 1)))
+        for s, sx in (("L", 1), ("R", -1)):
+            p0 = sh[s]
+            d = Vector((sx * math.cos(ang), -0.3, math.sin(ang))).normalized()
+            pe = p0 + d * L
+            d2 = Vector((sx * math.cos(ang + math.radians(55)), -0.45, math.sin(ang + math.radians(55)))).normalized()
+            p1 = pe + d2 * L * 0.9
+            out["arms"] += [beam(k, f"vr_upper{s}{i}", tuple(p0), tuple(pe), r, r * 0.8, m, seg=10),
+                            k.sphere(f"vr_elbow{s}{i}", r * 0.8, tuple(pe), m, seg=10),
+                            beam(k, f"vr_fore{s}{i}", tuple(pe), tuple(p1), r * 0.8, r * 0.55, m, seg=10),
+                            k.sphere(f"vr_hand{s}{i}", r * 0.9, tuple(p1 + d2 * r * 0.6), m, seg=10, scale=(0.6, 1, 1.4))]
+    # two side heads
+    hr = (top - head).length * 0.55
+    for sx in (-1, 1):
+        out["arms"].append(k.sphere(f"vr_head{sx}", hr, (head.x + sx * hr * 1.7, head.y + hr * 0.5, head.z + hr * 0.6),
+                                    m, seg=16, scale=(0.85, 0.9, 1.0)))
+    # halo rings (thin tori, upright, facing -Y)
+    ring_m = ring_m or k.emission("vr_ring", (1.0, 0.75, 0.25), 2.5)
+    hc = (head.x, head.y + 0.25 * scale, (head.z + top.z) / 2)
+    for j, rr in enumerate((0.45, 0.75, 1.15)):
+        t = k.torus(f"vr_halo{j}", rr * scale, 0.012 * scale * (1.6 - j * 0.3), hc, ring_m, rot=(90, 0, 0))
+        out["halo"].append(t)
+    chakra_m = chakra_m or k.emission("vr_chakra", (1.0, 0.7, 0.2), 2.5)
+    rh = [o for o in out["arms"] if o.name.startswith("vr_handR")]
+    if rh:
+        p = rh[-1].location
+        c = k.torus("vr_chakra", 0.22 * scale, 0.025 * scale, (p.x, p.y - 0.1 * scale, p.z + 0.25 * scale), chakra_m,
+                    rot=(90, 0, 0))
+        out["halo"].append(c)
+    return h, out
+
+
+def prim_figure(k, name, loc, m, h=1.8, kneel=True, face_deg=0):
+    """tiny primitive figure kneeling with joined palms (bowing), for far shots: returns one joined object"""
+    s = h / 1.8
+    x, y, z = loc
+    P = []
+    if kneel:
+        P.append(k.box(name + "_shin", (0.32 * s, 0.5 * s, 0.14 * s), (x, y + 0.1 * s, z + 0.07 * s)))
+        P.append(k.cyl(name + "_thigh", 0.13 * s, 0.45 * s, (x, y - 0.1 * s, z + 0.1 * s), r2=0.12 * s))
+        tz = z + 0.55 * s
+    else:
+        for sx in (-1, 1):
+            P.append(k.cyl(name + f"_leg{sx}", 0.07 * s, 0.9 * s, (x + sx * 0.1 * s, y, z)))
+        tz = z + 0.9 * s
+    P.append(k.cyl(name + "_torso", 0.17 * s, 0.6 * s, (x, y, tz), r2=0.2 * s, rot=(18, 0, 0)))
+    P.append(k.sphere(name + "_head", 0.11 * s, (x, y - 0.12 * s, tz + 0.7 * s), seg=12))
+    P.append(k.cyl(name + "_crown", 0.08 * s, 0.14 * s, (x, y - 0.12 * s, tz + 0.78 * s), r2=0.03 * s))
+    P.append(k.sphere(name + "_palms", 0.07 * s, (x, y - 0.32 * s, tz + 0.45 * s), seg=8, scale=(0.6, 1, 1.5)))
+    for sx in (-1, 1):
+        P.append(k.sphere(name + f"_arm{sx}", 0.06 * s, (x + sx * 0.12 * s, y - 0.2 * s, tz + 0.42 * s), seg=8,
+                          scale=(1, 2.4, 1)))
+    o = k.join(P, name)
+    k.set_mat(o, m)
+    if face_deg:
+        o.rotation_euler[2] = math.radians(face_deg)
+    return o
+
+
+def vishvarupa_reveal(k, portrait=False):
+    """CON-0356 / REF-0393 shared scene: low-angle scale reveal; tiny golden chariot with Arjuna kneeling in joined palms
+    before it, colossal neon-cyan/royal-blue multi-armed Vishvarupa rising behind in a violet-magenta nebula sky.
+    Tags: chariot, arjuna, vishvarupa, vr_arms, halo, nebula, sky, ground"""
+    import random
+    rnd = random.Random(356)
+    k.render_setup(samples=20, style="anime", exposure=0.0)
+    cam = (0.0, -16.0, 0.9) if not portrait else (0.0, -15.0, 0.9)
+    # violet -> royal-blue sky with magenta/cyan nebula noise
+    cz = 90 if not portrait else 200
+    # panel's local Y is world up (flat_panel tracks Z to the camera, Y up): gradient from the horizon to 80 m up
+    sky = gradient_emit("cosmic_sky", (0.6, 0.18, 0.5), (0.04, 0.04, 0.3), strength=1.0, axis="Y", lo=-cz, hi=80 - cz,
+                        noise=8.0, noise_scale=0.02)
+    sp = flat_panel(k, "sky_panel", 500, 300 if not portrait else 520, (0, 220, cz), cam, sky)
+    k.tag(sp, "sky")
+    k.world_sky(zenith=(0.05, 0.03, 0.2), horizon=(0.3, 0.08, 0.3), ground=(0.02, 0.01, 0.03), strength=0.4)
+    neb = []
+    for i, (c, p, s) in enumerate((((1.0, 0.15, 0.7), (-38, 150, 55), (40, 1, 22)), ((0.2, 0.9, 1.0), (40, 150, 75), (34, 1, 18)),
+                                   ((0.9, 0.1, 0.8), (25, 150, 25), (30, 1, 14)), ((0.3, 0.6, 1.0), (-30, 150, 95), (36, 1, 16)))):
+        g = k.glow_falloff(f"neb_m{i}", c, 1.2, 3.0)
+        o = k.sphere(f"nebula{i}", 1.0, p, g, seg=20, scale=s)
+        o.visible_shadow = False
+        neb.append(o)
+    for o in neb:
+        k.tag(o, "nebula")
+    k.tag(k.motes((0, 150, 70), (120, 2, 70), n=160, r=(0.15, 0.4), color=(1, 1, 1), strength=2.5, seed=4, name="stars"), "nebula")
+    # dark violet battlefield plain
+    gm = k.mat_noise("plain", (0.03, 0.015, 0.04), (0.08, 0.04, 0.08), scale=0.2, rough=0.9, bump=0.0, metal=0.0)
+    k.tag(k.plane("plain", 600, 600, (0, 100, -0.01), gm), "ground")
+    # colossal Vishvarupa (about 55 m tall), self-lit neon blue with cyan rim
+    vm = rim_emit("vishva_m", base=(0.04, 0.1, 0.85), rim=(0.25, 1.0, 1.0), strength=1.4, rim_strength=2.8)
+    h, parts = vishvarupa(k, (0, 75, -20 if not portrait else -32), 40.0 if not portrait else 56.0, vm, arms=3)
+    for o in parts["arms"]:
+        k.tag(o, "vr_arms")
+    for o in parts["halo"]:
+        k.tag(o, "halo")
+    k.light("POINT", (-8, 20, 6), color=(0.3, 0.8, 1.0), energy=2e4, size=4)
+    k.light("POINT", (0, 100, 40), color=(1.0, 0.2, 0.8), energy=8e5, size=10)
+    # tiny golden chariot in the foreground, sunlit yellow, Arjuna kneeling with joined palms before it
+    ch = k.kit("krk_arjuna_chariot", (2.2, 2.0, 0), 35, 1.0)
+    k.tag(ch, "chariot")
+    k.light("SPOT", (-4, -6, 9), color=(1.0, 0.85, 0.4), energy=6000, size=0.5, target=(2, 2, 1.2), spot=35, blend=0.3)
+    armor = k.mat("cyan_armor", (0.1, 0.85, 0.95), 0.35, metal=0.3, emit=(0.15, 0.85, 1.0), emit_strength=1.2)
+    ar = prim_figure(k, "arjuna", (-0.4, 3.0, 0), armor, h=1.8, kneel=False, face_deg=200)
+    k.tag(ar, "arjuna")
+    k.light("POINT", (-0.4, 1.2, 2.4), color=(1.0, 0.9, 0.6), energy=500, size=0.5)
+    look = (0, 40, 15) if not portrait else (0, 40, 30)
+    k.camera(cam, look, lens=22 if not portrait else 20)
+    k.post(bloom=0.45, bloom_threshold=1.2, posterize=10, ink=0.8, vignette=0.3, saturation=1.2, contrast=10)
+    return h
+
+
+# ----------------------------------------------------------------------------------------------- wave 13 helpers
+def rain_streaks(k, name, center, spread, n, m, length=(0.4, 0.9), width=0.012, tilt=8.0, seed=0, skip=None):
+    """one mesh of thin upright quads (rain streaks) in the XZ plane (for a camera looking along +Y);
+    skip=(x, y, z, r): leave a rain-free sphere (shockwave parting)"""
+    import random
+    import bmesh
+    rnd = random.Random(seed)
+    bm = bmesh.new()
+    t = math.tan(math.radians(tilt))
+    for i in range(n):
+        x = center[0] + rnd.uniform(-spread[0], spread[0])
+        y = center[1] + rnd.uniform(-spread[1], spread[1])
+        z = center[2] + rnd.uniform(-spread[2], spread[2])
+        if skip and (x - skip[0]) ** 2 + (y - skip[1]) ** 2 + (z - skip[2]) ** 2 < skip[3] ** 2:
+            continue
+        L = rnd.uniform(*length)
+        w = width * (1 + 0.04 * max(0.0, y - center[1] + spread[1]))      # widen with distance so far drops still read
+        dx = t * L
+        vs = [bm.verts.new((x - w, y, z)), bm.verts.new((x + w, y, z)),
+              bm.verts.new((x + w + dx, y, z + L)), bm.verts.new((x - w + dx, y, z + L))]
+        bm.faces.new(vs)
+    o = k.mesh_obj(name, bm, m)
+    o.visible_shadow = False
+    return o
+
+
+def wet_mat(name, color=(0.02, 0.025, 0.025), rough=0.12, puddle=True, scale=0.15):
+    """dark wet surface: glossy, with noise-driven puddle patches (rougher mud between)"""
+    m = bpy.data.materials.new(name)
+    nt = m.node_tree
+    b = nt.nodes["Principled BSDF"]
+    b.inputs["Base Color"].default_value = (*color, 1)
+    b.inputs["Roughness"].default_value = rough
+    if puddle:
+        nz = nt.nodes.new("ShaderNodeTexNoise"); nz.inputs["Scale"].default_value = scale; nz.inputs["Detail"].default_value = 4
+        mr = nt.nodes.new("ShaderNodeMapRange")
+        mr.inputs["From Min"].default_value = 0.45; mr.inputs["From Max"].default_value = 0.55
+        mr.inputs["To Min"].default_value = 0.03; mr.inputs["To Max"].default_value = 0.5
+        nt.links.new(nz.outputs["Fac"], mr.inputs["Value"])
+        nt.links.new(mr.outputs["Result"], b.inputs["Roughness"])
+    return m
+
+
+def rain_duel(k, portrait=False):
+    """CON-0359 / REF-0396 shared scene: Kurukshetra in a storm; Karna (rig) and Arjuna (kit archer) square off in a
+    corridor of wet mud between two silent motionless army rows; a radial white-cyan shockwave bursts between them and
+    parts the rain. Cold teal-green overcast key, white backlight rims on wet armour.
+    Tags: karna, arjuna, crowd, rain, shock, ground, sky"""
+    import random
+    rnd = random.Random(359)
+    k.render_setup(samples=20, style="photoreal", exposure=0.3)
+    k.world_sky(zenith=(0.05, 0.09, 0.085), horizon=(0.16, 0.24, 0.22), ground=(0.02, 0.03, 0.03), strength=1.0)
+    k.sun(180, 14, color=(0.85, 1.0, 0.95), strength=3.0)
+    gm = wet_mat("wet_mud", (0.025, 0.032, 0.03))
+    k.tag(k.plane("mud", 300, 300, (0, 80, 0), gm), "ground")
+    # silent army rows (2 ranks each side), facing the corridor, wet dark armour
+    rx = 4.2 if portrait else 5.0
+    arm_m = k.mat("wet_armor", (0.025, 0.03, 0.03), 0.15, metal=0.6)
+    src = k.kit("krk_kaurava_soldier", (-rx, 3.0, 0), 90, 1.0, arm_m)
+    roots = [src]
+    for side in (-1, 1):
+        for rank in range(2):
+            x = side * (rx + rank * 1.4)
+            y = 3.0 + rank * 0.7
+            while y < 70:
+                if not (side == -1 and rank == 0 and y == 3.0):
+                    roots.append(k.instance(src, (x + rnd.uniform(-0.1, 0.1), y, 0), side * -90 + rnd.uniform(-4, 4),
+                                            rnd.uniform(0.96, 1.04)))
+                y += 1.4
+    for r in roots:
+        k.tag(r, "crowd")
+    # duelists squaring off at y=9
+    dy = 9.0
+    h = k.hero("karna", (1.0, dy, 0), face=-90 + 25, pose_name="sword_draw", tag_name="karna")
+    ar = k.kit("krk_pandava_archer", (-1.0, dy, 0), 90 - 25, 1.05)
+    k.tag(ar, "arjuna")
+    # rims: white backlight spots behind the pair
+    k.light("SPOT", (0, dy + 9, 5), color=(0.9, 1.0, 1.0), energy=9000, size=0.4, target=(0, dy, 1.2), spot=30, blend=0.4)
+    k.light("AREA", (0, dy - 6, 7), color=(0.6, 0.85, 0.8), energy=1500, size=6, target=(0, dy, 1.0))
+    # radial shockwave between them: thin rings on the mud and one upright ring at chest height, rain parted around it
+    sm = k.emission("shock_m", (0.75, 1.0, 0.95), 2.2)
+    rings = [k.torus(f"shock_g{i}", r, 0.035, (0, dy, 0.06), sm, seg=96, minor=6) for i, r in enumerate((1.6, 2.6, 3.7))]
+    rings.append(k.torus("shock_v", 0.9, 0.03, (0, dy, 1.3), sm, rot=(90, 0, 90), seg=64, minor=6))
+    rings.append(k.torus("shock_v2", 1.5, 0.022, (0, dy, 1.3), sm, rot=(90, 0, 90), seg=64, minor=6))
+    for o in rings:
+        o.visible_shadow = False
+        k.tag(o, "shock")
+    sp = k.motes((0, dy, 0.6), (3.5, 3.5, 0.6), n=220, r=(0.015, 0.04), color=(0.85, 1.0, 1.0), strength=2.0, seed=5,
+                 name="spray")
+    k.tag(sp, "shock")
+    # multi-tier rain: near heavy streaks, far finer sheets
+    rm = k.emission("rain_m", (0.75, 0.9, 0.88), 1.1)
+    k.tag(rain_streaks(k, "rain_near", (0, 7, 5), (6, 5, 5), 2600, rm, width=0.006, seed=1, skip=(0, dy, 1.3, 2.4)), "rain")
+    k.tag(rain_streaks(k, "rain_far", (0, 30, 8), (14, 18, 8), 3000, rm, length=(0.8, 1.6), width=0.01, seed=2), "rain")
+    # camera: eye-level street wide down the corridor
+    if portrait:
+        k.camera((0.0, -1.0, 1.45), (0, 20, 2.6), lens=34)
+    else:
+        k.camera((0.0, -2.0, 1.5), (0, 20, 1.8), lens=32)
+    k.post(mist=(8, 70, (0.17, 0.25, 0.23), 0.75), bloom=0.25, bloom_threshold=1.2, vignette=0.35,
+           tint=(0.6, 0.85, 0.78, 0.25), saturation=0.75, contrast=14, grain=0.03)
+    return h
+
+
+# ----------------------------------------------------------------------------------------------- wave 13 helpers
+def flame_shape(k, name, base, h, w, m, sway=0.25, freq=2.2, phase=0.0, seg=40, lean=0.0, y=0.0):
+    """flat cel flame tongue in the XZ plane (faces -Y), copy of _agent3.flame_shape: teardrop outline with a wavy
+    licking sway toward the tip. base = (x, z) of the bottom centre; returns the mesh object"""
+    import bmesh
+    bm = bmesh.new()
+    L, R = [], []
+    for i in range(seg + 1):
+        u = i / seg
+        wid = w * math.sin(math.pi * min(1.0, u * 1.15 + 0.02)) ** 0.6 * (1 - u) ** 0.35 * 0.5
+        cx = base[0] + (sway * math.sin(freq * math.pi * u + phase) + lean) * u ** 1.3 * h * 0.3
+        z = base[1] + u * h
+        L.append(bm.verts.new((cx - wid, y, z)))
+        R.append(bm.verts.new((cx + wid, y, z)))
+    for i in range(seg):
+        bm.faces.new((L[i], R[i], R[i + 1], L[i + 1]))
+    o = k.mesh_obj(name, bm, m)
+    o.visible_shadow = False
+    return o
+
+
+def fire(k, name, base, h, w, mats, seed=0, n=5):
+    """layered flat flame tongues (outer red, inner hot) around base (x, y, z), each layer a little nearer the camera
+    (-Y); mats = (outer, mid, core); returns one joined object"""
+    import random
+    rnd = random.Random(seed)
+    P = []
+    for li, (m, sh, sw) in enumerate(zip(mats, (1.0, 0.75, 0.45), (1.0, 0.7, 0.4))):
+        for i in range(n):
+            dx = (i - (n - 1) / 2) / max(1, n - 1) * w * 0.7 + rnd.uniform(-0.05, 0.05) * w
+            P.append(flame_shape(k, f"{name}_{li}_{i}", (base[0] + dx, base[2]), h * sh * rnd.uniform(0.6, 1.0),
+                                 w * sw * rnd.uniform(0.35, 0.55), m, sway=rnd.uniform(0.15, 0.4), phase=rnd.uniform(0, 6.28),
+                                 lean=rnd.uniform(-0.1, 0.1), y=base[1] - 0.02 * li - 0.002 * i))
+    o = k.join(P, name)
+    o.visible_shadow = False
+    return o

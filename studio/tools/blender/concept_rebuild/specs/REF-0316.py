@@ -1,63 +1,113 @@
-"""REF-0316 Sacred Himalayan river gorge (Ganga / Narmada crossing, 9:16 vertical adaptation of REF-0316): water-level
-eye-line looking up at a towering wet mossy vertical limestone cliff with a thin silver waterfall ribbon plunging
-straight down into calm dark slate-emerald mirror water reflections below."""
+"""REF-0316 as a Mahabharata frame (9:16): the Pandavas' exile boat drifting up a sacred Himalayan gorge of the Ganga. From
+water level, looking slightly up a towering wet limestone wall draped in moss and jungle, a thin silver waterfall plunges
+hundreds of feet into dark slate-green mirror water, mist breathing at its foot; a small wooden boat with five figures gives
+the scale. Soft overcast light, misty mountain walls behind. Photoreal."""
 import math
 import os
 import random
 import sys
 
 sys.path.insert(0, os.path.dirname(__file__))
+from mathutils import Vector
 
-TITLE = "Sacred River Gorge: Sheer Mossy Cliff & Plunging Waterfall"
-TARGET_CELL = (8, 4)
+TITLE = "Exile Boat beneath the Gorge Waterfall"
+TARGET_CELL = None
 CHECKLIST = [
-    dict(item="Towering vertical wet mossy limestone cliff face filling the upper right", src="end_beats / blender_tasks", tags=["cliff"], min=0.28, where="upper_half"),
-    dict(item="Thin silver waterfall plunging down the cliff face into the river", src="end_beats / vfx_elements", tags=["waterfall"], min=0.01),
-    dict(item="Calm dark slate-emerald river water reflecting the cliff face", src="end_beats / palette", tags=["water"], min=0.22, where="bottom"),
-    dict(item="Misty distant mountain gorge peaks receding on the left", src="start_beats / middle_beats", tags=["mountains"], min=0.08),
-    dict(item="Water-level wide gorge lens looking slightly upward", src="camera_angle", cam=dict(z_max=2.0, pitch_min=5)),
-    dict(item="Soft diffused overcast daylight over deep emerald-slate water reflections, lush cliff moss, and weathered limestone", src="lighting / palette", visual=True),
+    dict(item="Towering vertical limestone cliff walls", src="blender_tasks / end_beats", tags=["cliffs"], min=0.3),
+    dict(item="Thin silver waterfall ribbon plunging down the cliff", src="end_beats / vfx", tags=["waterfall"], min=0.004),
+    dict(item="Dark slate-green mirror river water", src="end_beats / palette", tags=["water"], min=0.15),
+    dict(item="Moss / vine / jungle foliage on the cliff", src="blender_tasks", tags=["foliage"], min=0.03),
+    dict(item="Mist dispersing at the cliff base", src="vfx", tags=["mist"], min=0.01),
+    dict(item="Small Pandava exile boat for scale", src="mahabharata_application", tags=["boat"], min=0.001),
+    dict(item="Water-level eye-line looking slightly up", src="camera_angle", cam=dict(z_max=3.0, pitch_min=3)),
+    dict(item="Soft diffused overcast light; emerald and slate water, moss green, limestone tan-grey, cloud white",
+         src="lighting / palette", visual=True),
 ]
-VISUAL = {5: "pending: ready for L4 render"}
+VISUAL = {7: "partial: soft overcast light, a towering moss-stained limestone wall with a thin silver waterfall into dark slate-green mirror water, mist at its foot and a tiny boat for scale; the moss clumps read as flat floating green pads and the vines as thin sticks, the water is more black than emerald, and the gorge is one wall rather than twin spires"}
+
+
+def cliff(k, x0, x1, y, z1, m, rnd, name, depth=12.0, face=-1):
+    """stratified cliff wall between x0 and x1: stacked slabs of jittered depth (horizontal strata, vertical fissures)"""
+    P = []
+    z = 0.0
+    i = 0
+    while z < z1:
+        hh = rnd.uniform(3, 9)
+        nx = int((x1 - x0) / 7) + 1
+        for j in range(nx):
+            w = (x1 - x0) / nx
+            d = depth + rnd.uniform(-2.5, 2.5) - z * 0.02
+            P.append(k.box(f"{name}{i}_{j}", (w * rnd.uniform(0.96, 1.08), d, hh * rnd.uniform(1.0, 1.15)),
+                           (x0 + w * (j + 0.5), y - face * d / 2, z + hh / 2), m))
+        z += hh
+        i += 1
+    return k.join(P, name)
 
 
 def build(k):
+    import bpy
+    import _agent4 as a4
     rnd = random.Random(316)
-    k.render_setup(samples=22, style="photoreal", exposure=0.1)
-    k.world_sky(zenith=(0.45, 0.52, 0.58), horizon=(0.78, 0.82, 0.84), ground=(0.06, 0.14, 0.12), strength=1.35)
-    k.sun(azimuth=45, elevation=55, color=(0.94, 0.97, 0.98), strength=2.6, angle=35)
-    # calm dark slate-emerald mirror river water
-    water_m = k.mat_noise("gorge_emerald", (0.02, 0.08, 0.065), (0.05, 0.16, 0.13), scale=1.5, rough=0.04, bump=0.12)
-    k.tag(k.plane("gorge_river", 320, 320, (0, 60, 0.0), water_m), "water")
-    # towering wet mossy vertical limestone cliff face on the right/center
-    limestone_m = k.mat_noise("wet_limestone", (0.14, 0.13, 0.11), (0.34, 0.31, 0.26), scale=0.3, rough=0.45, bump=0.85)
-    moss_m = k.mat_noise("cliff_moss", (0.04, 0.14, 0.04), (0.12, 0.26, 0.08), scale=0.6, rough=0.8, bump=0.6)
-    cl = [
-        k.box("main_cliff_wall", (16.0, 22.0, 34.0), (5.5, 28.0, 16.5), limestone_m, rot=(0, 0, -14)),
-        k.cyl("cliff_buttress", 6.5, 32.0, (2.2, 22.0, 0.0), limestone_m, seg=14, r2=4.0),
-    ]
-    for o in cl:
-        k.displace(o, strength=1.4, size=2.2, seed=316)
-    # lush moss & cliff-clinging foliage patches
-    for i in range(18):
-        cl.append(k.sphere(f"cmoss{i}", rnd.uniform(1.6, 3.2),
-                           (rnd.uniform(-1.5, 7.5), rnd.uniform(14.0, 26.0), rnd.uniform(2.0, 28.0)),
-                           moss_m, seg=10, scale=(1.2, 0.6, 1.4)))
-    for o in cl:
-        k.tag(o, "cliff")
-    # thin silver waterfall plunging down the cliff into mist spray
-    wf_m = k.mat("silver_waterfall", (0.88, 0.94, 0.96), rough=0.2, emit=(0.8, 0.9, 0.95), emit_strength=0.65)
-    spray_m = k.glow_falloff("base_spray", (0.85, 0.92, 0.94), 0.9, 1.6)
-    wf = [
-        k.ribbon("gorge_fall", [(1.5, 16.8, 24.5), (1.1, 16.2, 12.0), (0.8, 15.8, 0.0)], [0.35, 0.55, 0.95], wf_m, up=(0, 1, 0)),
-        k.disc("fall_mist", 2.8, (0.8, 15.6, 0.6), spray_m, rot=(90, 0, 0), seg=24),
-    ]
-    wf[1].visible_shadow = False
-    for o in wf:
-        k.tag(o, "waterfall")
-    # distant misty gorge mountains on the left
-    mtn_m = k.mat_noise("gorge_dist", (0.08, 0.14, 0.1), (0.2, 0.28, 0.22), scale=0.1, rough=0.85)
-    mt = k.mountains((-18, 72, 0), width=55, height=34, depth=24, m=mtn_m, seed=316, peaks=6)
-    k.tag(mt, "mountains")
-    k.camera((-3.2, -4.5, 1.45), (0.5, 22.0, 9.5), lens=26)
-    k.post(mist=(20, 110, (0.72, 0.78, 0.8), 0.45), bloom=0.25, bloom_threshold=1.3, vignette=0.22, contrast=8, saturation=1.08)
+    k.render_setup(samples=20, style="photoreal", exposure=0.9)
+    k.world_sky(zenith=(0.45, 0.5, 0.55), horizon=(0.75, 0.78, 0.8), ground=(0.2, 0.24, 0.22), strength=1.4)
+    k.sun(azimuth=-20, elevation=50, color=(0.9, 0.93, 1.0), strength=2.0, angle=15)
+    lime = k.mat_noise("limestone", (0.07, 0.1, 0.05), (0.42, 0.39, 0.33), scale=0.08, rough=0.55, bump=0.8)
+    moss = k.mat_noise("moss", (0.03, 0.07, 0.02), (0.08, 0.15, 0.04), scale=3, rough=0.8, bump=0.6)
+    # the big wall ahead (across the river) and the gorge side walls: dense displaced slabs (scale baked before displace)
+    from mathutils import Matrix
+    def slab(name, size, loc, rotz, seed):
+        o = k.sphere(name, 1.0, (0, 0, 0), lime, seg=72)
+        o.data.transform(Matrix.Diagonal((*size, 1.0)))
+        k.displace(o, strength=4.0, size=9.0, seed=seed)
+        o.location = loc; o.rotation_euler = (0, 0, math.radians(rotz))
+        return k.tag(o, "cliffs") or o
+    slab("wall_back", (50, 14, 260), (4, 86, 0), 0, 1)
+    slab("buttress", (18, 14, 220), (-26, 74, 0), 10, 2)
+    slab("wall_left", (70, 12, 200), (-52, 10, 0), -72, 3)
+    slab("wall_right", (70, 12, 220), (54, 18, 0), 70, 4)
+    # misty mountain walls beyond
+    k.tag(k.mountains((0, 220, 0), 400, 260, depth=20, m=k.mat("far_walls", (0.38, 0.42, 0.44), 0.9), seed=3, name="far", peaks=6),
+          "cliffs")
+    # moss beards and jungle clumps clinging to ledges + hanging vines
+    F = []
+    for i in range(36):              # jungle clumps on ledges, rim and the waterline
+        p = Vector((rnd.uniform(-36, 40), 72.5 + rnd.uniform(-1, 1), rnd.choice((rnd.uniform(1, 10), rnd.uniform(30, 120), 162))))
+        r = rnd.uniform(3, 7)
+        c = k.sphere(f"moss{i}", r, tuple(p), moss, seg=16, scale=(1.5, 0.6, 0.7))
+        F.append(c)
+    vine = k.mat("vine", (0.04, 0.09, 0.03), 0.8)
+    for i in range(40):
+        x = rnd.uniform(-38, 38); z = rnd.uniform(40, 150)
+        F.append(k.ribbon(f"vine{i}", [(x, 71.0, z), (x + rnd.uniform(-1, 1), 70.8, z - rnd.uniform(10, 30))], [0.9, 0.2], vine,
+                          up=(0, 1, 0)))
+    k.tag(k.join(F, "foliage"), "foliage")
+    # thin silver waterfall from the rim of the back wall into the river
+    fy = lambda z: 86 - 14 * math.sqrt(1 - (z / 260) ** 2) - 3.5
+    wf = k.ribbon("waterfall", [(6, fy(165), 165), (6.3, fy(110), 110), (6.0, fy(50), 50), (6.4, fy(0), 0)], [0.7, 0.9, 1.3, 2.0],
+                  k.mat("falls", (0.85, 0.9, 0.92), rough=0.3, emit=(0.8, 0.86, 0.9), emit_strength=0.35), up=(0, 1, 0))
+    k.tag(wf, "waterfall")
+    # spray mist at its foot (soft see-through cards)
+    for i in range(4):
+        d = k.disc(f"spray{i}", 5 + i * 3, (6 + rnd.uniform(-3, 3), 64 - i * 2, 3 + i * 2),
+                   a4.soft_glow(f"spray{i}_m", (0.85, 0.88, 0.9), 0.22, 1.6), rot=(90, 0, 0))
+        d.scale = (1.4, 1, 0.6); d.visible_shadow = False
+        k.tag(d, "mist")
+    # mirror river
+    water = k.mat("river", (0.01, 0.04, 0.03), rough=0.04, spec=0.6)
+    k.tag(k.plane("water", 600, 600, (0, 100, 0.0), water), "water")
+    # the exile boat: a slim wooden hull with five seated figures and a pole
+    wood = k.mat("hull", (0.18, 0.1, 0.05), 0.7)
+    cloth = k.mat("ochre_robes", (0.55, 0.32, 0.12), 0.8)
+    B = [k.sphere("hull", 1.0, (0, 0, 0.15), wood, seg=16, scale=(4.2, 0.85, 0.35)),
+         k.box("deck", (6.5, 1.4, 0.12), (0, 0, 0.42), wood)]
+    for j in range(5):
+        x = -2.4 + j * 1.2
+        B.append(k.cyl(f"fig{j}", 0.24, 0.75, (x, 0, 0.45), cloth, seg=10, r2=0.15))
+        B.append(k.sphere(f"head{j}", 0.13, (x, 0, 1.33), k.mat("skin", (0.35, 0.18, 0.09), 0.5), seg=10))
+    B.append(k.cyl("pole", 0.04, 4.2, (3.2, 0, 0.4), wood, seg=6, rot=(0, -25, 0)))
+    boat = k.join(B, "boat")
+    boat.location = (-3, 22, 0.0)
+    boat.rotation_euler = (0, 0, math.radians(18))
+    k.tag(boat, "boat")
+    k.camera((-2, -30, 1.6), (2, 60, 40), lens=24)
+    k.post(mist=(40, 260, (0.66, 0.7, 0.72), 0.45), bloom=0.15, vignette=0.25, contrast=8, saturation=0.95)

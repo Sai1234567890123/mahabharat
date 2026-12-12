@@ -1,6 +1,6 @@
 # Season 1, Episode 2 "The River and the Vow": scene list and canon check (pipeline step 1)
 
-Status: **draft (Claude, 2026-12-11)**: scene list, verdicts and shot spec written; sai's sign-off pending (boxes below unticked).
+Status: **draft (Claude, 2026-12-11)**: scene list, verdicts and shot spec written; sai's sign-off pending (boxes below unticked). **2026-12-11 (prasanna agent, T11):** scene list re-checked against `B01-adi.txt` (every scene's first line and all 15 key quotes found as cited); scene 01 now has its own shot cards and NB3 key-frame prompts in `sc01/` and ends at 11834 (see `sc01/canon_check.md`).
 
 - **Runtime:** 1200 s, in 15 scenes of 55 to 105 seconds (79 anchor shots in `shots.json`).
 - **Source:** Ganguli, Adi Parva, `mahabharat-research/source/B01-adi.txt`. Line numbers below point into that file.
@@ -15,8 +15,8 @@ A king who stared at Ganga in heaven is reborn as Santanu and marries her on one
 
 | Sc | Title | What we show | Ganguli lines | Verdict | Note |
 |---|---|---|---|---|---|
-| 01 | The Court of the Grandsire | Ganga's robe lifted by the wind; all heads bow but Mahabhisha's; Brahma's curse. | 11808-11827 | dramatised | Painted prologue. Her body is never shown: the lifted cloth fills the frame and the bowing heads tell the moment. |
-| 02 | The Vasus on the Road | Ganga meets the dejected Vasus; the pact; each gives an eighth of his energy for the one son who lives childless. | 11831-11871 | canon | The flame of the eight parts is our image for 11862-11866. |
+| 01 | The Court of the Grandsire | Ganga's robe lifted by the wind; all heads bow but Mahabhisha's; Brahma's curse. He chooses Pratipa; she looks back. | 11808-11834 | dramatised | Painted prologue. Her body is never shown: the lifted cloth fills the frame and the bowing heads tell the moment. |
+| 02 | The Vasus on the Road | Ganga meets the dejected Vasus; the pact; each gives an eighth of his energy for the one son who lives childless. | 11834-11871 | canon | The flame of the eight parts is our image for 11862-11866. |
 | 03 | The Right Thigh | Ganga sits on Pratipa's right thigh; he refuses (his vow) and accepts her as daughter-in-law; her condition. | 11883-11925 | canon | Upright and decorous. The right lap/left lap rule (11902-11904) is the point of the scene. |
 | 04 | A Son Called Santanu | Santanu born; Pratipa's command "ask not who she is"; Pratipa retires; Santanu hunts. | 11929-11946 | canon | 11932: Santanu "was no other than Mahabhisha". |
 | 05 | The Hunter by the Ganges | Santanu sees the maiden; they gaze; he asks her to be his wife. | 11946-11961 | canon | |

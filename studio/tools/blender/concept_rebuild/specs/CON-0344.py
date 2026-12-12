@@ -1,84 +1,79 @@
-"""CON-0344 Hastinapura Sabha royal corridor arrival and guard-lined reunion (Arcane painterly 3D style): soaring
-cool slate-and-marble pillared hall, royal sapphire-blue carpet with antique gold border, symmetrical lines of
-obsidian-and-gold royal guards, cool daylight shafts pouring through towering parted doors, and an intimate reunion
-at center."""
-import math
-
-TITLE = "Hastinapura Sabha arrival: royal sapphire carpet, solemn guards & reunion"
+"""CON-0344 Hastinapura Sabha arrival (3D lookdev, painterly): eye-level 16:9 view down a guard-lined slate-and-marble
+pillared throne hall; the great obsidian doors at the far end stand parted on cool daylight that pours in as volumetric
+shafts along a sapphire carpet with antique-gold trim; Arjuna, home from exile, walks in toward camera, rim-lit gold,
+between two files of royal guards under sapphire banners."""
+import pathlib
+import sys
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+TITLE = "Arrival in the Hastinapura Sabha: doors parted on daylight"
 TARGET_CELL = None
 CHECKLIST = [
-    dict(item="Grand cool slate-and-marble pillared Hastinapura Sabha hall", src="description / palette", tags=["palace_hall"], min=0.30),
-    dict(item="Royal sapphire-blue central carpet with antique gold border", src="description / palette", tags=["carpet"], min=0.08, where="bottom"),
-    dict(item="Symmetrical formations of obsidian-and-gold royal guards", src="description / story", tags=["guards"], min=0.05),
-    dict(item="Two brothers/leads embracing in reunion on the carpet", src="description / animation", tags=["reunion"], min=0.025, where="center"),
-    dict(item="Towering parted palace doors pouring cool daylight shafts", src="lighting / vfx", tags=["doorlight"], min=0.04, where="top"),
-    dict(item="Eye-level grand architectural corridor framing", src="camera", cam=dict(z_min=1.2, z_max=2.5, pitch_min=-4, pitch_max=10)),
-    dict(item="Cool overcast daylight shafts and marble monumentality with warm antique-gold armor rims", src="lighting", visual=True),
+    dict(item="Returning hero walking in down the carpet", src="story_purpose / description", tags=["arjuna"], min=0.006),
+    dict(item="Solemn royal guard formation lining the hall", src="description / story_purpose", tags=["guards"], min=0.03),
+    dict(item="Grand pillared throne hall with banner array", src="required_assets", tags=["hall", "banners"], min=0.03),
+    dict(item="Sapphire carpet with antique-gold trim", src="description / palette", tags=["carpet"], min=0.03, where="lower_third"),
+    dict(item="Massive dark doors parted to light, volumetric sunbeams", src="description / vfx", tags=["doors", "rays"], min=0.004),
+    dict(item="Eye-level symmetrical hall view", src="camera_plan", cam=dict(z_min=1.2, z_max=2.4, pitch_min=-6, pitch_max=10)),
+    dict(item="Cool daylight shafts through tall doors + warm golden armor rims", src="lighting", visual=True),
+    dict(item="Slate grey, sapphire, marble white, obsidian, antique gold; solemn homecoming", src="palette / atmosphere", visual=True),
 ]
-VISUAL = {6: "pending: ready for L4 render"}
+VISUAL = {6: "partial: cool daylight floods through the far doorway with faint shafts down the nave and a gold rim on Arjuna; the doorway blows out to white and the parted obsidian door leaves are lost in the glare",
+          7: "pass: slate/marble hall, sapphire carpet with gold trim, sapphire banners and steel-blue guards; solemn symmetric arrival (painterly via kuwahara only)"}
 
 
 def build(k):
-    import sys, pathlib
-    sys.path.insert(0, str(pathlib.Path(__file__).parent))
-    import _agent5 as A
-    A.register_poses(k)
-
-    k.render_setup(samples=20, style="painterly", exposure=0.0)
-    k.world_sky(zenith=(0.28, 0.36, 0.50), horizon=(0.72, 0.78, 0.86), ground=(0.14, 0.16, 0.18), strength=0.95)
-    k.sun(azimuth=175, elevation=24, color=(0.82, 0.90, 1.0), strength=3.2)
-
-    marble = k.mat_noise("sabha_marble", (0.68, 0.72, 0.76), (0.86, 0.88, 0.92), scale=1.4, rough=0.32, bump=0.15)
-    slate = k.mat_noise("sabha_slate", (0.16, 0.19, 0.24), (0.28, 0.32, 0.38), scale=1.8, rough=0.65, bump=0.3)
-    sapphire = k.mat_noise("royal_sapphire", (0.04, 0.08, 0.24), (0.08, 0.16, 0.42), scale=6.0, rough=0.85, bump=0.2)
-    gold_trim = k.mat("antique_gold", (0.78, 0.58, 0.20), rough=0.30, metal=0.9)
-    obs_armor = k.mat("obs_guard", (0.04, 0.04, 0.05), rough=0.32, metal=0.8)
-
-    # Grand pillared Sabha hall + stark white marble floor
-    for o in k.hall(length=45, width=16, h=10.5, spacing=5, m=slate, wall_m=marble, arches=True, back_wall=False, roof=True):
-        k.tag(o, "palace_hall")
-    floor = k.plane("marble_floor", 36.0, 60.0, (0.0, 18.0, 0.0), marble)
-    k.tag(floor, "palace_hall")
-
-    # Royal sapphire-blue central carpet with antique gold edge strips
-    carpet = k.box("sapphire_carpet", (3.6, 44.0, 0.04), (0.0, 17.0, 0.02), sapphire)
-    k.tag(carpet, "carpet")
-    for sx in (-1, 1):
-        trim = k.box(f"carpet_trim{sx}", (0.14, 44.0, 0.045), (sx * 1.75, 17.0, 0.022), gold_trim)
-        k.tag(trim, "carpet")
-
-    # Towering parted obsidian-and-gold doors at y = 39 revealing bright cool daylight + light shafts
-    for sx in (-1, 1):
-        door = k.box(f"parted_door{sx}", (3.4, 0.45, 10.5), (sx * 4.4, 39.0, 5.25), obs_armor, rot=(0, 0, sx * 35))
-        d_band = k.box(f"door_gold{sx}", (3.2, 0.5, 0.35), (sx * 4.4, 39.0, 4.5), gold_trim, rot=(0, 0, sx * 35))
-        k.tag(door, "palace_hall")
-        k.tag(d_band, "palace_hall")
-    daylight_card = k.plane("door_daylight", 9.0, 11.5, (0.0, 42.5, 5.8),
-                            A.gradient_emit("overcast_open", (0.78, 0.86, 0.94), (0.55, 0.68, 0.85), 3.0, axis="Y", lo=-5.5, hi=5.5),
-                            rot=(90, 0, 0))
-    k.tag(daylight_card, "doorlight")
-    for r in k.light_rays((0.0, 40.0, 9.0), (0.0, 10.0, 0.5), n=10, length=34, spread=12, width=(0.8, 2.6),
-                          color=(0.82, 0.90, 1.0), strength=2.2, seed=4):
-        k.tag(r, "doorlight")
-
-    # Symmetrical rows of obsidian-and-gold royal guards along Y from y=2 to y=25
-    for sx, face in ((-1, 90), (1, -90)):
-        src = k.kit("krk_kaurava_soldier", (sx * 3.6, 2.0, 0.0), face, scale=1.02, m=obs_armor)
-        k.tag(src, "guards")
-        for yi in range(1, 7):
-            inst = k.instance(src, (sx * 3.6, 2.0 + yi * 3.8, 0.0), face, scale=1.02)
-            k.tag(inst, "guards")
-
-    # Emotional reunion on the royal sapphire carpet
-    ar = k.hero("arjuna", (0.38, 5.4, 0.04), 30, "embrace", tag_name="reunion")
-    A.slim(ar, 1)
-    youth = k.kit("krk_pandava_archer", (-0.42, 4.4, 0.04), -150, scale=0.80)
-    k.tag(youth, "reunion")
-
-    # Cool daylight from parted doors + warm antique-gold armor rims
-    k.light("AREA", (0.0, 38.0, 6.5), (0.85, 0.92, 1.0), 8500, 7.0, target=(0.0, 6.0, 1.5))
-    k.light("AREA", (-4.5, 2.5, 4.0), (1.0, 0.78, 0.42), 650, 3.0, target=(0.0, 5.0, 1.4))
-    k.light("AREA", (4.5, 2.5, 4.0), (0.65, 0.80, 1.0), 550, 3.0, target=(0.0, 5.0, 1.4))
-
-    k.camera((0.0, -4.5, 1.75), (0.0, 18.0, 2.8), lens=32)
-    k.post(mist=(14, 58, (0.60, 0.68, 0.78), 0.35), kuwahara=4, bloom=0.4, contrast=8, saturation=1.06, vignette=0.22)
+    k.render_setup(samples=20, style="painterly", exposure=-1.1)
+    k.world_sky(zenith=(0.35, 0.42, 0.55), horizon=(0.7, 0.75, 0.82), strength=0.2)
+    marble = k.mat_noise("marble", (0.5, 0.52, 0.55), (0.75, 0.76, 0.78), scale=2.0, rough=0.25, bump=0.05)
+    slate = k.mat_noise("slate_wall", (0.14, 0.16, 0.2), (0.26, 0.28, 0.32), scale=1.5, rough=0.8, bump=0.2)
+    H = k.hall(length=44, width=14, h=11, spacing=5.5, m=marble, wall_m=slate, arches=True, back_wall=False, roof=True, name="hall")
+    for o in H:
+        k.tag(o, "hall")
+    k.tag(k.plane("floor", 60, 120, (0, 20, 0), k.mat_noise("floor_marble", (0.28, 0.3, 0.34), (0.5, 0.52, 0.56), scale=0.8,
+                                                           rough=0.12, bump=0.02)), "hall")
+    for s in (-1, 1):
+        k.tag(k.box(f"sidewall{s}", (0.6, 60, 22), (s * 10.5, 20, 11), slate), "hall")
+    W = [k.box("doorwall_l", (9, 1.2, 26), (-8, 45, 13), slate), k.box("doorwall_r", (9, 1.2, 26), (8, 45, 13), slate),
+         k.box("doorwall_top", (8, 1.2, 10), (0, 45, 21), slate)]
+    for o in W:
+        k.tag(o, "hall")
+    day = k.plane("door_light", 8, 16, (0, 46, 8), k.emission("daylight", (0.82, 0.9, 1.0), 6), rot=(90, 0, 0))
+    obs = k.mat("door_obsidian", (0.02, 0.02, 0.025), 0.35, metal=0.3)
+    gold = k.mat("antique_gold", (0.79, 0.6, 0.3), 0.3, metal=1.0)
+    D = [day, k.box("door_leaf_l", (0.5, 3.6, 16), (-4.3, 43.6, 8), obs, rot=(0, 0, 55)),
+         k.box("door_leaf_r", (0.5, 3.6, 16), (4.3, 43.6, 8), obs, rot=(0, 0, -55))]
+    for o in D:
+        k.tag(o, "doors")
+    k.light("AREA", (0, 44, 8), color=(0.8, 0.88, 1.0), energy=20000, size=8, target=(0, 10, 0))
+    for o in k.light_rays((0, 45, 13), (0, 6, 0), n=9, length=38, spread=9, width=(0.6, 2.4), color=(0.8, 0.88, 1.0),
+                          strength=0.22, seed=3, name="rays"):
+        k.tag(o, "rays")
+    for i, y in enumerate(range(4, 42, 8)):
+        for sx in (-1, 1):
+            k.plane(f"win{i}{sx}", 2, 5, (sx * 10.15, y, 15), k.emission("win_m", (0.75, 0.85, 1.0), 5), rot=(0, 90, 0))
+    C = [k.plane("carpet", 3.4, 46, (0, 21, 0.01), k.mat_noise("sapphire", (0.06, 0.1, 0.32), (0.12, 0.18, 0.46), scale=6,
+                                                               rough=0.9, bump=0.1)),
+         k.plane("carpet_trim_l", 0.2, 46, (-1.8, 21, 0.012), gold), k.plane("carpet_trim_r", 0.2, 46, (1.8, 21, 0.012), gold)]
+    for o in C:
+        k.tag(o, "carpet")
+    blue = k.mat("banner_sapphire", (0.08, 0.14, 0.42), 0.8)
+    for i in range(8):
+        y = 3 + i * 5.5
+        for sx in (-1, 1):
+            k.tag(k.plane(f"banner{i}{sx}", 1.3, 5.0, (sx * 5.0, y, 8.5), blue, rot=(90, 0, 0)), "banners")
+            k.tag(k.plane(f"hem{i}{sx}", 1.3, 0.3, (sx * 5.0, y - 0.01, 5.95), gold, rot=(90, 0, 0)), "banners")
+    src = k.kit("krk_pandava_archer", (-2.7, 3, 0), face=90,
+                m=k.mat("guard_steel", (0.1, 0.13, 0.25), 0.35, metal=0.6))
+    G = [src]
+    for sx, f in ((-1, 90), (1, -90)):
+        for y in range(3, 42, 3):
+            if (sx, y) != (-1, 3):
+                G.append(k.instance(src, (sx * 2.7, y, 0), face=f))
+    for o in G:
+        k.tag(o, "guards")
+    ar = k.hero("arjuna", (0, 9.0, 0), face=0, pose_name="stand")
+    k.light("AREA", (4, 7, 4), color=(1.0, 0.72, 0.35), energy=1800, size=2, target=(0, 9, 1.4))
+    k.light("AREA", (-4, 7, 4), color=(1.0, 0.72, 0.35), energy=1200, size=2, target=(0, 9, 1.4))
+    k.camera((0, -2.5, 1.7), (0, 30, 3.2), lens=30)
+    k.post(mist=(12, 60, (0.42, 0.48, 0.58), 0.3), bloom=0.6, bloom_threshold=0.9, kuwahara=4, vignette=0.3, saturation=1.0,
+           contrast=8)

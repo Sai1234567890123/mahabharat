@@ -1,127 +1,78 @@
-"""CON-0184 Medium-close cosmic portrait: Shiva chest-up extending upturned palm, glowing with galaxies and star bokeh."""
+"""CON-0184 STORY: Krishna revealing the universe in his form. Chest-up cosmic portrait, centred and symmetrical, his
+body a translucent indigo-violet galaxy with star clusters, an open upturned palm extended toward the lens, warm
+champagne-gold star bokeh blooming behind his shoulders and crown, silver-white rim. (Shiva in the source; our cast has
+no Shiva rig, and the Mahabharata application names Krishna's revelation, so Krishna wears the cosmic body.)"""
 import math
 import pathlib
-import random
 import sys
+
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
-TITLE = "Cosmic Shiva Portrait with Upturned Palm"
+
+TITLE = "STORY: Cosmic Palm Revelation"
 TARGET_CELL = None
 CHECKLIST = [
-    dict(item="Cosmic deity framed chest-up with bioluminescent galaxy-vein shader", src="description / lighting", tags=["deity"], min=0.14, where="center"),
-    dict(item="Open upturned palm extended toward camera with hovering galaxy swirl", src="description / camera", tags=["galaxy"], min=0.008),
-    dict(item="Shaivite crescent moon, tripundra, and rudraksha iconography", src="description / style", tags=["iconography"], min=0.002),
-    dict(item="Warm champagne-gold starlight bokeh orbs blooming behind shoulders", src="lighting / palette", tags=["bokeh"], min=0.015),
-    dict(item="Eye-level symmetrical portrait framing with shallow DOF", src="camera", cam=dict(lens_min=42, dof=True)),
-    dict(item="Internal electric indigo/violet nebula glow against warm champagne-gold star bokeh", src="lighting", visual=True),
-    dict(item="High-gloss mythic cinema cosmic aesthetic", src="style / palette", visual=True),
+    dict(item="Deity framed chest-up, centred (Krishna in cosmic form)", src="description / camera", tags=["krishna"], min=0.15,
+         where="center"),
+    dict(item="Open upturned palm extended toward camera with a galaxy in it", src="description", tags=["palm_galaxy"], min=0.003),
+    dict(item="Warm champagne-gold star bokeh behind the shoulders", src="lighting / vfx", tags=["bokeh"], min=0.01),
+    dict(item="Crown halo / crescent glow", src="lighting / style", tags=["halo"], min=0.01),
+    dict(item="Eye-level symmetrical centred framing with shallow depth of field", src="camera", cam=dict(dof=True, lens_min=45)),
+    dict(item="Translucent galaxy body: indigo / violet nebula veins glowing from inside, silver-white rim", src="lighting / vfx",
+         visual=True),
+    dict(item="Cosmic indigo, periwinkle-violet, obsidian space, champagne gold: calm benevolent awe", src="palette / story",
+         visual=True),
 ]
-VISUAL = {5: "pending: ready for L4 render", 6: "pending: ready for L4 render"}
-
-
-def _cosmic_body_mat():
-    import bpy
-    m = bpy.data.materials.new("cosmic_shiva")
-    nt = m.node_tree
-    nt.nodes.clear()
-    out = nt.nodes.new("ShaderNodeOutputMaterial")
-    add = nt.nodes.new("ShaderNodeAddShader")
-    bsdf = nt.nodes.new("ShaderNodeBsdfPrincipled")
-    bsdf.inputs["Base Color"].default_value = (0.015, 0.012, 0.05, 1)
-    bsdf.inputs["Roughness"].default_value = 0.25
-    bsdf.inputs["Specular IOR Level"].default_value = 0.7
-
-    tc = nt.nodes.new("ShaderNodeTexCoord")
-    nz = nt.nodes.new("ShaderNodeTexNoise")
-    nz.inputs["Scale"].default_value = 7.5
-    nz.inputs["Detail"].default_value = 10.0
-    nz.inputs["Distortion"].default_value = 1.6
-    ramp = nt.nodes.new("ShaderNodeValToRGB")
-    ramp.color_ramp.elements[0].position = 0.42
-    ramp.color_ramp.elements[0].color = (0.02, 0.01, 0.08, 1)
-    ramp.color_ramp.elements[1].position = 0.74
-    ramp.color_ramp.elements[1].color = (0.38, 0.32, 1.0, 1)
-
-    lw = nt.nodes.new("ShaderNodeLayerWeight")
-    lw.inputs["Blend"].default_value = 0.35
-    em_veins = nt.nodes.new("ShaderNodeEmission")
-    em_veins.inputs["Strength"].default_value = 3.2
-    em_rim = nt.nodes.new("ShaderNodeEmission")
-    em_rim.inputs["Color"].default_value = (0.72, 0.80, 1.0, 1)
-    em_rim.inputs["Strength"].default_value = 2.8
-
-    mix_em = nt.nodes.new("ShaderNodeMixShader")
-    nt.links.new(tc.outputs["Object"], nz.inputs["Vector"])
-    nt.links.new(nz.outputs["Fac"], ramp.inputs["Fac"])
-    nt.links.new(ramp.outputs["Color"], em_veins.inputs["Color"])
-    nt.links.new(lw.outputs["Fresnel"], mix_em.inputs["Fac"])
-    nt.links.new(em_veins.outputs[0], mix_em.inputs[1])
-    nt.links.new(em_rim.outputs[0], mix_em.inputs[2])
-    nt.links.new(bsdf.outputs[0], add.inputs[0])
-    nt.links.new(mix_em.outputs[0], add.inputs[1])
-    nt.links.new(add.outputs[0], out.inputs["Surface"])
-    return m
+VISUAL = {5: "partial: indigo/violet noise-glow body with star specks and cool rim, palm galaxy in his hand; the galaxy veins read as lumpy marble rather than translucent nebula anatomy and the face detail is lost", 6: "pass: obsidian space, periwinkle-violet body, champagne-gold bokeh orbs and halo behind the crown: calm and benevolent. Krishna in cosmic form replaces Shiva (no Shiva rig); the crescent is a small emissive arc on the crown"}
 
 
 def build(k):
     import bpy
-    import moves
-    import _agent3
-    rnd = random.Random(31)
-    k.render_setup(samples=20, style="3d", exposure=-0.1)
-    k.world_sky(zenith=(0.008, 0.006, 0.025), horizon=(0.035, 0.018, 0.08), ground=(0.004, 0.004, 0.012),
-                strength=0.85, stars=3.5, star_color=(0.9, 0.88, 1.0))
-
-    # Subtle cosmic nebula backdrop plane behind
-    neb = k.mat_noise("cosmic_bg", (0.01, 0.008, 0.03), (0.09, 0.04, 0.22), scale=1.2, rough=0.95, bump=0.1)
-    k.tag(k.plane("nebula_bg", 14, 10, (0, 6.5, 1.5), neb, rot=(90, 0, 0)), "bokeh")
-
-    # Cosmic deity chest-up extending upturned palm forward
-    shiva = k.hero("krishna", (0.0, 0.5, 0.0), face=0, pose_name="stand", tag_name="deity", silhouette=_cosmic_body_mat())
-    moves.arm(shiva, "R", (-0.18, -0.35, -0.35), (-0.12, -0.68, -0.22), (-0.06, -0.88, -0.15))
-    moves.arm(shiva, "L", (0.32, -0.1, -0.45), (0.35, -0.15, -0.7), (0.35, -0.18, -0.85))
-    shiva.fingers("R", 5, spread=14)
-    shiva.key_all(bpy.context.scene.frame_current)
+    import random
+    from mathutils import Vector
+    from moves import arm
+    import _agent2 as A
+    import _agent3 as B
+    k.render_setup(samples=20, style="3d", exposure=0.0)
+    k.world_sky(zenith=(0.003, 0.002, 0.012), horizon=(0.01, 0.006, 0.03), strength=1.0, stars=0.6)
+    # cosmic body: emissive indigo / violet noise, a little translucent, plus glossy rim from lights
+    body = B.noise_emission_mat("cosmic_body", (0.05, 0.03, 0.25), (0.55, 0.35, 1.0), strength=1.6, scale=5.0, alpha=1.0,
+                                lo=0.3, hi=0.8)
+    h = k.hero("krishna", (0, 0, 0), face=0, pose_name="stand", silhouette=body)
+    arm(h, "R", (0.25, -0.45, -0.85), (-0.1, -0.95, 0.25), (-0.05, -0.95, 0.15), palm=(0, 0, 1))
+    arm(h, "L", (0.3, -0.1, -0.95), (0.4, -0.5, 0.5), (0.3, -0.4, 0.8))
+    h.fingers("R", 10, spread=15); h.fingers("L", 30)
+    h.key_all(bpy.context.scene.frame_current)
     bpy.context.view_layer.update()
-    _agent3.no_hero_subsurf()
-
-    # Shaivite iconography: crescent moon on crown, tripundra brow marks, rudraksha garland
-    moon_m = k.emission("crescent_moon", (0.92, 0.96, 1.0), 6.0)
-    moon = k.smear((0.12, 0.34, 1.88), 0.085, 200, 380, width=0.025, color=(0.92, 0.96, 1.0), strength=6.0,
-                   plane_rot=(85, 10, 0), name="crescent")
-    ash_m = k.emission("tripundra_m", (0.85, 0.9, 1.0), 3.0)
-    brows = [k.box(f"trip{i}", (0.065, 0.012, 0.006), (0.0, 0.355, 1.695 + i * 0.011), ash_m) for i in range(3)]
-    bead_m = k.mat("rudraksha_m", (0.28, 0.14, 0.07), rough=0.6)
-    beads = []
-    for i in range(13):
-        a = math.radians(-145 + i * 24)
-        beads.append(k.sphere(f"bead{i}", 0.016, (math.sin(a) * 0.14, 0.42 - math.cos(a) * 0.12, 1.41 - math.cos(a) * 0.04), bead_m, seg=8))
-    for o in [moon, *brows, *beads]:
-        k.tag(o, "iconography")
-
-    # Miniature galaxy swirl hovering above upturned palm
-    palm_p = shiva.rig.matrix_world @ shiva.pb["DEF-hand.R"].tail
-    gal_c = (palm_p.x, palm_p.y - 0.04, palm_p.z + 0.13)
-    g1 = k.disc("gal_core", 0.14, gal_c, k.glow_falloff("gal_m", (1.0, 0.85, 0.55), 8.0, 1.4), rot=(72, 0, 12))
-    g2 = k.torus("gal_arm1", 0.12, 0.012, gal_c, k.glow_falloff("gal_v", (0.55, 0.45, 1.0), 7.0, 1.2), rot=(72, 0, 12), seg=48, minor=6)
-    g3 = k.motes(gal_c, (0.18, 0.1, 0.07), n=70, r=(0.003, 0.009), color=(1.0, 0.9, 0.65), strength=12.0, seed=5, name="gal_stars")
-    for o in (g1, g2, g3):
-        o.visible_shadow = False
-        k.tag(o, "galaxy")
-
-    # Champagne-gold starlight bokeh orbs behind shoulders
-    bok_m = k.glow_falloff("bokeh_gold", (1.0, 0.82, 0.42), 5.5, 1.6)
-    bok_v = k.glow_falloff("bokeh_violet", (0.62, 0.52, 1.0), 4.5, 1.6)
-    for i in range(18):
-        bx = rnd.choice((-1, 1)) * rnd.uniform(0.38, 1.25)
-        by = rnd.uniform(1.6, 4.2)
-        bz = rnd.uniform(1.05, 2.05)
-        rr = rnd.uniform(0.05, 0.16)
-        b = k.sphere(f"bokeh_{i}", rr, (bx, by, bz), bok_m if i % 3 != 0 else bok_v, seg=12)
-        b.visible_shadow = False
-        k.tag(b, "bokeh")
-
-    k.light("AREA", (0.0, 2.4, 2.4), color=(0.55, 0.62, 1.0), energy=650, size=2.5, target=(0.0, 0.5, 1.5))
-    k.light("POINT", (gal_c[0], gal_c[1] - 0.1, gal_c[2] + 0.08), color=(1.0, 0.84, 0.48), energy=45, size=0.12)
-
-    k.camera((0.0, -2.05, 1.48), (0.0, 0.5, 1.48), lens=50, dof_target=(0.0, 0.1, 1.45), fstop=2.2)
-    k.post(mist=(3, 18, (0.03, 0.02, 0.08), 0.35), bloom=0.8, bloom_threshold=0.75, contrast=10, vignette=0.4)
+    k.tag(h.rig, "krishna")
+    hr, _ = A.hand_pos(h, "R")
+    # tiny galaxy above the palm
+    gal = k.disc("palm_galaxy", 0.08, tuple(hr + Vector((0, -0.05, 0.08))), k.glow_falloff("gal_m", (0.8, 0.7, 1.0), 6, 1.0),
+                 rot=(70, 0, 0), seg=32)
+    k.tag(gal, "palm_galaxy")
+    k.tag(k.motes(tuple(hr + Vector((0, -0.05, 0.12))), (0.09, 0.09, 0.06), n=60, r=(0.003, 0.008), color=(1, 0.85, 0.55),
+                  strength=10, seed=3, name="palm_stars"), "palm_galaxy")
+    # star clusters inside the body
+    k.motes((0, 0.02, 1.35), (0.22, 0.1, 0.3), n=150, r=(0.003, 0.007), color=(0.9, 0.9, 1.0), strength=30, seed=5, name="body_stars")
+    # crown halo / crescent behind the head
+    head = Vector((0, 0.05, 1.68))
+    hl = k.halo(tuple(head + Vector((0, 0.25, 0.05))), 0.3, color=(1.0, 0.85, 0.55), strength=4, face_to=(0, -2.0, 1.55), rings=2,
+                name="halo")
+    k.tag(hl, "halo")
+    cres = k.torus("crescent", 0.09, 0.016, tuple(head + Vector((0.05, -0.02, 0.2))), k.emission("cres_m", (0.95, 0.95, 1.0), 20),
+                   rot=(90, 0, 20), seg=48, minor=6)
+    k.tag(cres, "halo")
+    # gold bokeh orbs well behind (thrown out of focus)
+    rnd = random.Random(9)
+    gold = k.emission("bokeh_gold", (1.0, 0.78, 0.45), 25)
+    B_ = []
+    for i in range(60):
+        a = rnd.uniform(0, 2 * math.pi)
+        r = rnd.uniform(0.5, 3.2)
+        B_.append(k.sphere(f"bokeh{i}", rnd.uniform(0.03, 0.07), (math.cos(a) * r, rnd.uniform(5, 9), 1.5 + math.sin(a) * r * 0.6),
+                           gold, seg=8))
+    bo = k.join(B_, "bokeh"); bo.visible_shadow = False
+    k.tag(bo, "bokeh")
+    for x in (-1.2, 1.2):
+        k.light("SPOT", (x, 1.2, 1.9), color=(0.85, 0.9, 1.0), energy=300, size=0.2, target=(0, 0, 1.4), spot=35)
+    k.camera((0, -2.1, 1.45), (-0.05, 0, 1.42), lens=50, dof_target=(0, -0.2, 1.45), fstop=1.4)
+    k.post(bloom=0.8, bloom_threshold=0.8, vignette=0.4, saturation=1.1, contrast=8)

@@ -1,83 +1,75 @@
-"""CON-0110 EP01 Arjuna vs Karna: Cosmic chariot & bow-draw astra release beat. Crisp 2D Indian graphic-novel /
-cel-shaded anime style with bold ink outlines, ornate gilded chariot filigree, molten solar-gold rim light,
-fiery under-glow, cosmic wheel-cloud billows, volcanic embers, and radial manga speed-lines."""
+"""CON-0110 EP01 Arjuna vs Karna: low-angle cosmic chariot bow draw. Arjuna at full draw on his golden chariot, the
+arrow tip blazing like a meteor, the wheels haloed as solar (gold) and lunar (silver) discs with fiery under-glow,
+volcanic embers and radial speed lines against an obsidian cosmos of slate storm clouds and stars. Cel-shaded ink."""
 import math
 import pathlib
 import sys
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 
-TITLE = "Cosmic Chariot Bow Draw and Astra Release"
+TITLE = "Cosmic Chariot: Gandiva Draw with Solar Wheels"
 TARGET_CELL = None
 CHECKLIST = [
-    dict(item="Hero atop chariot drawing bow in heroic silhouette", src="description / animation_requirements", tags=["hero"], min=0.02),
-    dict(item="Ornate gilded divine chariot and spoked solar wheel", src="story_purpose / required_assets", tags=["chariot"], min=0.08),
-    dict(item="Glowing molten astra bow and fiery arrow projectile", src="lighting_plan / vfx_elements", tags=["astra_arrow"], min=0.005),
-    dict(item="Volcanic embers and fiery chariot under-glow", src="vfx_requirements / style", tags=["embers"], min=0.003),
-    dict(item="Radial manga speed-lines framing the action", src="style vfx_elements", tags=["speed_lines"], min=0.003),
-    dict(item="Low-angle push-in emphasizing cosmic chariot scale", src="camera_plan", cam=dict(lens_max=35, z_max=1.2, pitch_min=4)),
-    dict(item="Bold 2D cel-shaded graphic novel ink lines; molten gold & fiery orange-yellow against dark storm slate", src="art_style / palette", visual=True),
+    dict(item="Ornate golden chariot at heroic scale", src="required_assets / story_purpose", tags=["chariot"], min=0.10),
+    dict(item="Arjuna at full bow draw on the deck", src="animation_requirements", tags=["arjuna"], min=0.02),
+    dict(item="Glowing fire arrow tip / meteor projectile", src="lighting_plan / vfx_elements", tags=["arrow_fire"], min=0.004),
+    dict(item="Solar / lunar glowing chariot wheels with fiery under-glow", src="story_purpose / vfx_elements", tags=["wheel_glow"], min=0.02),
+    dict(item="Volcanic embers and radial speed lines", src="vfx_requirements / vfx_elements", tags=["embers"], min=0.003),
+    dict(item="Dark cosmos and slate storm clouds", src="lighting_plan / palette", tags=["cosmos"], min=0.25),
+    dict(item="Low heroic angle", src="camera_plan", cam=dict(z_max=1.5, pitch_min=5)),
+    dict(item="Obsidian black, molten gold rim, fiery orange, ember red; graphic cel look", src="lighting_plan palette / art_style", visual=True),
 ]
-VISUAL = {
-    6: "pending: ready for L4 render",
-}
+VISUAL = {7: "partial: obsidian cosmos, molten-gold chariot, gold/silver wheel rings, fiery ember streaks and a blazing arrow tip read as cosmic cel war; fix: camera swung to the side (still low, z 1.45) and Arjuna moved to the near rear of the deck, so he now reads at full draw under the canopy, but the frame is busy and he stays small against the chariot; red cloud mass reads more ember than slate"}
 
 
 def build(k):
+    import bpy
+    import moves
+    from bows import Bow
     from mathutils import Vector
     import _agent2 as A
-
     k.render_setup(samples=20, style="anime", exposure=0.0)
-    k.world_sky(zenith=(0.03, 0.035, 0.075), horizon=(0.25, 0.14, 0.1), ground=(0.03, 0.025, 0.03), strength=1.0,
-                sun_dir=(0.3, 1.0, 0.15), sun_color=(1.0, 0.55, 0.12), sun_glow=2.2, glow_size=0.14)
-    k.sun(azimuth=155, elevation=12, color=(1.0, 0.65, 0.22), strength=5.0, angle=2.0)
-
-    k.ground(size=350, c1=(0.04, 0.03, 0.035), c2=(0.09, 0.06, 0.05), scale=0.4, bump=0.35)
-
-    # Ornate divine chariot + prominent gilded solar wheel
-    ch = k.kit("krk_arjuna_chariot", (0.2, 1.8, 0.0), face=28, scale=1.15)
-    gold_m = k.mat("filigree_gold", (0.95, 0.68, 0.15), rough=0.25, metal=0.9, emit=(1.0, 0.55, 0.1), emit_strength=0.6)
-    molten_m = k.emission("molten_rim", (1.0, 0.62, 0.12), 6.0)
-    wh = k.wheel((1.35, 1.1, 1.12), r=1.12, spokes=16, m=gold_m, rim_m=molten_m, face=118, name="solar_wheel")
-    for o in (ch, wh):
-        k.tag(o, "chariot")
-
-    # Hero (Arjuna) standing atop chariot deck drawing Gandiva
-    h = k.hero("arjuna", (-0.05, 1.55, 1.08), face=20, pose_name="bow_full_draw", scale=1.0, tag_name="hero")
-    L, _ = A.hand_pos(h, "L")
-    R, _ = A.hand_pos(h, "R")
-    d = (L - R).normalized()
-    yaw = math.degrees(math.atan2(-d.y, -d.x))
-    bw = k.bow(tuple(L), h=1.75, m=gold_m, rot=(0, 0, yaw), draw=max(0.1, (R - L).length - 0.1), name="gandiva")
-    fire_head = k.emission("astra_head", (1.0, 0.85, 0.25), 22.0)
-    arr = k.arrow(tuple(R), tuple(L + d * 0.45), r=0.018, m=molten_m, head_m=fire_head, name="astra_arrow")
-    tip = L + d * 0.45
-    fl = A.flame_ribbon([tip - d * 0.3, tip, tip + d * 0.45, tip + d * 0.95], 0.22, name="astra_trail", up=(0, 1, 0))
-    for o in [bw, arr] + fl:
-        k.tag(o, "astra_arrow")
-
-    # Fiery chariot under-glow + wheel-cloud billows + volcanic embers
-    for o in k.shock_rings((0.2, 1.8, 0.1), [2.1, 3.1], color=(1.0, 0.42, 0.06), strength=14, thick=0.07, name="ch_fire"):
-        k.tag(o, "embers")
-    wc = A.solid_clouds((0.3, 2.2, 0.65), (2.4, 1.4, 0.45), n=8, r=(0.8, 1.6), c1=(0.24, 0.16, 0.14), c2=(0.45, 0.28, 0.18),
-                        seed=110, emit=0.5, name="wheel_clouds")
-    emb = A.embers((0.1, 1.4, 1.6), (3.5, 2.2, 1.8), n=180, color=(1.0, 0.5, 0.08), strength=24, seed=5,
-                   streak=0.22, dirn=(0.35, 0.1, 1.0), name="volcanic_embers")
-    for o in (wc, emb):
-        k.tag(o, "embers")
-
-    # Radial manga speed-lines converging toward the astra arrow
-    sp1 = A.speed_lines(tuple(tip + Vector((-1.5, -1.2, 0.5))), n=32, spread=(3.2, 1.2), length=(1.5, 3.5),
-                        dirn=tuple(-d), color=(1.0, 0.78, 0.35), strength=6, seed=11, name="spd1")
-    sp2 = A.speed_lines(tuple(tip + Vector((1.6, 0.8, -0.4))), n=28, spread=(2.8, 1.2), length=(1.4, 3.2),
-                        dirn=tuple(d), color=(0.55, 0.88, 1.0), strength=5, seed=12, name="spd2")
-    for o in (sp1, sp2):
-        k.tag(o, "speed_lines")
-
-    # Molten rim + cyan contrast key
-    k.light("POINT", tuple(tip + Vector((0, -0.3, 0.1))), color=(1.0, 0.65, 0.15), energy=350, size=0.3)
-    k.light("SPOT", (-2.0, -3.5, 2.5), color=(0.35, 0.75, 1.0), energy=450, size=0.5, target=(0.0, 1.5, 2.1), spot=45)
-    k.light("AREA", (0.2, 1.8, 0.35), color=(1.0, 0.38, 0.05), energy=380, size=2.4, target=(0.2, 1.8, 2.2))
-
-    k.camera((-1.6, -4.8, 0.85), (0.1, 1.6, 2.05), lens=28)
-    k.post(mist=(14, 90, (0.12, 0.12, 0.18), 0.38), bloom=0.8, posterize=9, ink=0.92, contrast=12, saturation=1.15, vignette=0.3)
+    k.world_sky(zenith=(0.005, 0.005, 0.012), horizon=(0.06, 0.03, 0.03), ground=(0.01, 0.008, 0.008), strength=1.0, stars=1.0)
+    k.ground(size=300, c1=(0.03, 0.02, 0.015), c2=(0.08, 0.04, 0.025), scale=0.5, bump=0.5)
+    # slate storm clouds ringing the cosmos
+    cm = k.mat_noise("cloud_m", (0.04, 0.045, 0.06), (0.14, 0.15, 0.18), scale=1.5, rough=1.0)
+    k.tag(A.cloud_bank((0, 70, 30), (60, 10, 16), n=22, r=(8, 16), m=cm, seed=2, name="storm", disp=3), "cosmos")
+    k.tag(k.plane("cosmos_back", 400, 200, (0, 120, 60), k.emission("cosmos_m", (0.012, 0.01, 0.02), 1.0), rot=(90, 0, 0)), "cosmos")
+    # chariot rolling toward +X, horses ahead
+    ch = k.kit("krk_arjuna_chariot", (0, 0, 0), 90, 1.0)
+    k.tag(ch, "chariot")
+    team = k.kit("krk_horse_team", (0, 0, 0), 90, 1.0)
+    k.tag(team, "chariot")
+    # Arjuna at full draw on the deck, arrow pointing ahead (+X)
+    f = bpy.context.scene.frame_current
+    h = k.hero("arjuna", (-0.75, -0.55, 1.07), face=0, pose_name="bow_full_draw", scale=1.2)
+    bow = Bow.gandiva(); bow.attach(h); bow.draw_to(moves.bow_string_point(h), f)
+    k.tag(bow.obj, "arjuna")
+    bpy.context.view_layer.update()
+    grip = bow.grip_world(); sp = moves.bow_string_point(h)
+    d = (grip - sp).normalized()
+    tip = grip + d * 0.35
+    k.tag(k.arrow(tuple(sp), tuple(tip), r=0.008, m=k.mat("shaft", (0.4, 0.28, 0.14)), head_m=k.emission("tip_m", (1, 0.7, 0.2), 30)), "arrow_fire")
+    cam = (1.2, -7.0, 1.45)
+    k.tag(k.halo(tuple(tip), 0.28, color=(1.0, 0.55, 0.1), strength=14, face_to=cam, rays=10, name="tip_flare"), "arrow_fire")
+    for i in range(4):
+        pts = [tip + Vector((-0.12 * t, 0, 0.02 * math.sin(t + i))) for t in range(7)]
+        for o in A.flame_ribbon(pts, 0.12, name=f"meteor{i}", up=(0, 1, 0)):
+            k.tag(o, "arrow_fire")
+    k.light("POINT", tuple(tip), color=(1.0, 0.55, 0.15), energy=200, size=0.1)
+    # solar / lunar wheel halos (wheels sit near the chariot's axle on both sides)
+    for side, col in ((-1, (1.0, 0.7, 0.2)), (1, (0.75, 0.85, 1.0))):
+        c = (1.0, side * 1.28, 0.9)
+        if side > 0:
+            k.tag(k.torus(f"wheel_ring{side}", 0.9, 0.05, c, k.emission(f"wr_m{side}", col, 15), rot=(90, 0, 0), seg=96, minor=8), "wheel_glow")
+        k.tag(k.torus(f"wheel_glow{side}", 0.9, 0.08, c, k.glow_falloff(f"wd_m{side}", col, 2.5, 1.6), rot=(90, 0, 0), seg=96, minor=6), "wheel_glow")
+    k.light("AREA", (1.0, -2.5, 0.2), color=(1.0, 0.45, 0.1), energy=600, size=2, target=(-1.4, 0, 1.5))
+    # molten gold rim from behind, cool fill
+    k.light("AREA", (-2, 5, 5), color=(1.0, 0.7, 0.3), energy=5000, size=3, target=(0.7, 0, 2.3))
+    k.light("AREA", (5, -6, 3), color=(0.4, 0.45, 0.6), energy=600, size=4, target=(0, 0, 2))
+    # embers and radial speed lines
+    k.tag(A.embers((-1, 0, 2.5), (6, 4, 3), n=420, color=(1.0, 0.4, 0.08), strength=25, seed=5, streak=0.5, dirn=(-1, 0, 0.3)), "embers")
+    k.tag(A.speed_lines((-8, 0, 3), n=40, spread=(5, 4), length=(3, 7), dirn=(-1, 0, 0.05), color=(1.0, 0.8, 0.5), strength=3, seed=1), "embers")
+    k.light("AREA", (0, 40, 2), color=(1.0, 0.35, 0.08), energy=4e4, size=30, target=(0, 70, 30))
+    k.camera(cam, (-0.2, 0, 2.3), lens=30)
+    k.post(bloom=0.7, posterize=10, ink=0.9, saturation=1.2, contrast=12, vignette=0.35)

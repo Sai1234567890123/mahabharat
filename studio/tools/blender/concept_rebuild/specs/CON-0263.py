@@ -1,6 +1,6 @@
-"""CON-0263 Bhagavad Gita / Brahmastra dream sequence: manga/graphic-novel monochrome ink-wash painting ruptured
-by a blinding vertical column of golden heavenly radiance descending toward an inked battlefield over Ravana's
-foreground ink-wash silhouette."""
+"""CON-0263 Brahmastra / Gita dream-prologue panel: wide angle framed over a foreground ink-wash warrior silhouette
+(Duryodhana) toward a distant sky-to-earth descent of divine golden radiance onto the plain. High-contrast monochrome
+ink (white, ash grey, stark black) ruptured by one vertical blinding gold column with concentric gold rings."""
 import math
 import os
 import random
@@ -8,75 +8,76 @@ import sys
 
 sys.path.insert(0, os.path.dirname(__file__))
 
-TITLE = "Monochrome Ink-Wash World Ruptured by Golden Divine Descent"
-TARGET_CELL = None
+TITLE = "Ink-Wash Prologue: the Golden Column Descends"
 CHECKLIST = [
-    dict(item="Foreground ink-wash antagonist silhouette framing the left edge", src="original_shot_description", tags=["antagonist"], min=0.06, where="left"),
-    dict(item="Blinding vertical column of golden heavenly radiance rupturing the monochrome sky", src="lighting_plan", tags=["divine_beam"], min=0.04, where="right"),
-    dict(item="Distant divine descent figure/emblem inside the golden beam", src="original_shot_description", tags=["descent"], min=0.003),
-    dict(item="Monochrome ink-washed battlefield ridge and ruins", src="lighting_plan / style", tags=["ground"], min=0.14),
-    dict(item="Wide-angle dramatic storyboard framing", src="original_shot_description / camera_plan", cam=dict(lens_max=28)),
-    dict(item="High-contrast black-and-white ink wash punctuated solely by incandescent gold beams and crimson accents", src="lighting_plan", visual=True),
+    dict(item="Foreground ink-wash warrior silhouette framing the shot", src="description", tags=["silhouette"], min=0.08),
+    dict(item="Vertical blinding column of golden heavenly radiance, sky to earth", src="lighting / description", tags=["beam"], min=0.03),
+    dict(item="Distant divine figure descending inside the beam", src="description", tags=["deity"], min=0.0008),
+    dict(item="Concentric glowing golden rings around the descent", src="style vfx", tags=["rings"], min=0.004),
+    dict(item="Ink-hatched stormy plain with distant army and ruins", src="style atmosphere", tags=["plain"], min=0.12),
+    dict(item="Wide-angle narrative framing", src="description / camera", cam=dict(lens_max=28)),
+    dict(item="Monochrome ink (white, ash-grey, black) broken only by incandescent gold", src="palette / lighting", visual=True),
+    dict(item="Manga/graphic-novel ink-wash look", src="style", visual=True),
 ]
-VISUAL = {5: "pending: ready for L4 render"}
+TARGET_CELL = None
+VISUAL = {6: "pass: black ink silhouette, ash-grey washes and hatched plain; the only colour is the gold column, rings and motes (grey sky reads mid-grey rather than paper white)",
+          7: "partial: graphic ink-panel read with hatch shading and solid-ink silhouette; washes are soft CG gradients, not brushy ink, and the deity in the beam is a tiny primitive figure (no rig)"}
+# beam_glow radius 9 -> 11 after preview 2, scored with --check-only (not re-rendered)
 
 
 def build(k):
+    import bpy
     import _agent4 as a4
-    rnd = random.Random(263)
-    k.render_setup(samples=18, style="anime", exposure=0.0)
-    k.world_sky(zenith=(0.06, 0.06, 0.07), horizon=(0.74, 0.73, 0.69), ground=(0.08, 0.08, 0.08), strength=1.0)
-    ink_light = a4.ink_hatch_mat("ink_ground", light_dir=(0.2, 0.8, 0.5), tone=0.18, scale=26.0,
-                                 paper=(0.9, 0.89, 0.84), ink=(0.02, 0.02, 0.02))
-    ink_dark = a4.ink_hatch_mat("ink_dark", light_dir=(0.2, 0.9, 0.2), tone=0.58, scale=32.0,
-                                paper=(0.35, 0.35, 0.34), ink=(0.01, 0.01, 0.01))
-    ink_sky = a4.ink_hatch_mat("ink_clouds", light_dir=(0.3, -0.4, 0.8), tone=0.28, scale=20.0,
-                               paper=(0.82, 0.81, 0.78), ink=(0.03, 0.03, 0.03))
-    # inked battlefield terrain & distant mountains
-    g = k.plane("ink_earth", 260, 260, (0, 60, 0), ink_light)
-    k.tag(g, "ground")
-    mtn = k.mountains((0, 75, 0), width=140, height=24, depth=18, m=ink_dark, seed=263, peaks=9)
-    k.tag(mtn, "ground")
-    # ink-wash storm cloud masses parting around the beam
-    for i, (cx, cy, cz, rx) in enumerate([(-12, 34, 16, 8), (-5, 36, 18, 6), (11, 35, 16, 7), (-18, 40, 12, 9)]):
-        cl = k.sphere(f"ink_cloud{i}", rx, (cx, cy, cz), ink_sky, seg=18, scale=(1.5, 0.7, 0.6))
-        k.displace(cl, strength=1.2, size=1.8, seed=i + 10)
-        k.tag(cl, "ground")
-    # distant silhouette soldiers facing the impact
-    sold = k.soldier_line(-8, 1, 18, 8, "krk_kaurava_soldier", m=ink_dark, seed=3, face=180, tag_name="ground")
-    # foreground over-the-shoulder ink-wash antagonist (Ravana/Duryodhana silhouette) on left
-    ant = k.hero("karna", (-1.5, -0.35, -0.15), 160, "sword_draw", scale=1.22, tag_name="antagonist", silhouette=ink_dark)
-    sw = k.sword((-1.1, -0.15, 1.05), length=1.45, m=ink_dark, rot=(-35, 15, 20), name="ant_sword")
-    k.tag(sw, "antagonist")
-    # blinding vertical column of golden heavenly radiance on the right-midground (y=26, x=2.4)
-    gold_core = k.emission("gold_beam_core", (1.0, 0.86, 0.25), 22.0)
-    gold_aura = k.glow_falloff("gold_beam_aura", (1.0, 0.72, 0.14), 5.5, 1.8)
-    crimson_m = k.emission("crimson_accent", (0.9, 0.08, 0.05), 8.0)
-    bx, by = 2.4, 26.0
-    bm_objs = [
-        k.cyl("beam_core", 0.9, 34, (bx, by, 0), gold_core, seg=24),
-        k.cyl("beam_halo", 2.8, 34, (bx, by, 0), gold_aura, seg=24),
-    ]
-    bm_objs += k.shock_rings((bx, by, 0.08), (2.2, 4.2, 6.8), color=(1.0, 0.78, 0.18), strength=10.0, thick=0.08, name="beam_ring")
-    bm_objs += k.light_rays((bx, by, 28), (bx, by, 0), n=8, length=28, spread=10, width=(0.4, 1.5),
-                            color=(1.0, 0.82, 0.24), strength=2.0, seed=5)
-    # selective crimson accent streaks near the impact base
-    for i in range(4):
-        a = -0.5 + i * 0.45
-        bm_objs.append(k.ribbon(f"crim{i}", [(bx, by, 0.2), (bx + math.cos(a) * 5.0, by - 2.0, 0.4 + i * 0.2)],
-                                [0.16, 0.02], crimson_m, up=(0, 0, 1)))
-    for o in bm_objs:
+    from mathutils import Vector
+    rnd = random.Random(63)
+    k.render_setup(samples=16, style="3d", exposure=0.0, look="None")
+    k.world_sky(zenith=(0.12, 0.12, 0.12), horizon=(0.5, 0.5, 0.48), strength=1.0)
+    Ld = (0.3, 0.8, 0.5)
+    ground_m = a4.ink_hatch_mat("ink_ground", Ld, tone=0.3, scale=34, ao=0.9, ao_dist=1.5)
+    ruin_m = a4.ink_hatch_mat("ink_ruin", Ld, tone=0.4, scale=38)
+    black = k.emission("ink_black", (0.01, 0.01, 0.01), 1.0)
+    g = k.plane("plain", 600, 600, (0, 0, 0), ground_m)
+    k.displace(g, strength=0.6, size=4.0)
+    k.tag(g, "plain")
+    # ruined pillars and a broken arch, army silhouettes on the horizon
+    for i in range(7):
+        x, y = rnd.uniform(-40, 40), rnd.uniform(25, 70)
+        if abs(x - 8) < 8:
+            continue
+        p = k.cyl(f"ruin{i}", 0.9, rnd.uniform(4, 11), (x, y, 0), ruin_m, seg=10)
+        p.rotation_euler = (rnd.uniform(-0.15, 0.15), rnd.uniform(-0.15, 0.15), 0)
+        k.tag(p, "plain")
+    for o in k.soldier_line(-60, 60, 110, 70, kind="krk_kaurava_soldier", m=black, seed=3):
+        pass
+    # ink-wash storm clouds: grey washes over a dark sky
+    for i in range(9):
+        c = k.disc(f"wash{i}", rnd.uniform(25, 50), (rnd.uniform(-120, 120), rnd.uniform(240, 300), rnd.uniform(40, 120)),
+                   a4.soft_glow(f"wash{i}_m", (0.55, 0.55, 0.53), rnd.uniform(0.6, 1.1), 1.0, noise=1.0), rot=(90, 0, 0))
+        c.visible_shadow = False
+    # the golden column of heavenly radiance falling onto the plain
+    B = Vector((10, 120, 0))
+    core = k.cyl("beam_core", 1.6, 260, tuple(B), k.emission("beam_core_m", (1.0, 0.85, 0.4), 30), seg=24)
+    glow = k.cyl("beam_glow", 11.0, 260, tuple(B), k.glow_falloff("beam_glow_m", (1.0, 0.7, 0.2), 4.0, 2.0), seg=32)
+    pool = k.disc("beam_pool", 30, tuple(B + Vector((0, 0, 0.3))), a4.soft_glow("pool_m", (1.0, 0.7, 0.25), 3.0, 2.0), rot=(0, 0, 0))
+    for o in (core, glow, pool):
         o.visible_shadow = False
-        k.tag(o, "divine_beam")
-    # descending divine figure/emblem inside the upper column
-    desc = [
-        k.kit("krk_pandava_archer", (bx, by - 0.5, 6.8), face=0, scale=1.5, m=gold_core),
-        k.halo((bx, by + 0.2, 8.1), 1.6, color=(1.0, 0.9, 0.35), strength=14.0, face_to=(-0.5, -3.5, 1.4), rings=2, rays=8),
-    ]
-    for o in desc:
-        o.visible_shadow = False
-        k.tag(o, "descent")
-    k.light("AREA", (bx, by - 3.0, 8.0), color=(1.0, 0.8, 0.28), energy=1800, size=4.0, target=(-1.5, -0.35, 1.4))
-    k.camera((-0.4, -3.4, 1.3), (0.8, 22.0, 4.8), lens=22)
-    k.post(posterize=8, ink=0.9, ink_color=(0.02, 0.02, 0.02), bloom=0.75, bloom_threshold=1.2,
-           vignette=0.35, contrast=16, saturation=1.15)
+        k.tag(o, "beam")
+    cam = Vector((0, -3.0, 1.0))
+    # descending deity: a small radiant figure in the beam (primitive, no rig)
+    gold = k.emission("deity_gold", (1.0, 0.75, 0.25), 60)
+    D = B + Vector((0, -10, 34))
+    fig = k.join([k.sphere("d_head", 0.9, D + Vector((0, 0, 4.4)), gold), k.cyl("d_body", 1.1, 3.6, D + Vector((0, 0, 0.6)), gold, r2=0.7),
+                  k.cyl("d_legs", 0.8, 3.0, D + Vector((0, 0, -2.4)), gold, r2=0.4),
+                  k.cyl("d_armL", 0.3, 3.4, D + Vector((-0.9, 0, 3.6)), gold, rot=(0, -35, 0)),
+                  k.cyl("d_armR", 0.3, 3.4, D + Vector((0.9, 0, 3.6)), gold, rot=(0, 35, 0))], "deity")
+    k.tag(fig, "deity")
+    for i, (z, r) in enumerate(((60, 14), (42, 20), (20, 28))):
+        h = k.halo(tuple(B + Vector((0, -12, z))), r, color=(1.0, 0.72, 0.25), strength=8, face_to=cam, rings=2, name=f"ring{i}")
+        h.rotation_euler.rotate_axis("X", math.radians(65))
+        k.tag(h, "rings")
+    k.motes(tuple(B + Vector((0, -20, 30))), (25, 10, 30), n=200, r=(0.15, 0.4), color=(1.0, 0.75, 0.3), strength=8, seed=4,
+            name="gold_motes")
+    # foreground warrior silhouette in solid ink, back three-quarter to us, at the left edge
+    h = k.hero("karna", (-1.0, -1.0, -0.1), face=195, pose_name="stand", tag_name="silhouette", silhouette=black)
+    k.camera(tuple(cam), (4, 60, 9), lens=24)
+    k.post(ink=1.0, ink_color=(0.0, 0.0, 0.0), contrast=16, saturation=1.2, vignette=0.25, bloom=0.6, bloom_threshold=1.0)

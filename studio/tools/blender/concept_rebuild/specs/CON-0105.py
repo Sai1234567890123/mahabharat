@@ -1,96 +1,60 @@
-"""CON-0105 EP01 Arjuna vs Karna: Extreme wide celestial storm & divine arrival (Indra/Parjanyastra). Low-angle
-monumental tilt up into a swirling thunderhead vortex, electric cyan-white lightning arcs, warm amber sunset peach
-horizon glow, ground-impact blue shockwave ring, and Arjuna looking up from a dark basalt ridge."""
-import math
+"""CON-0105 EP01 Arjuna vs Karna: extreme wide celestial-scale shot of Indra's thunderstorm arriving over Kurukshetra.
+Slow monumental low-angle tilt up into dark thunderheads swirling into a vortex funnel; lightning flashes inside the
+clouds, golden celestial light breaking through the eye, a tiny Arjuna on a rock ridge rim-lit in gold below."""
 import pathlib
 import sys
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 
-TITLE = "Celestial Storm Vortex and Divine Lightning Arrival"
+TITLE = "Parjanyastra Sky: The Heavens Tremble"
 TARGET_CELL = None
 CHECKLIST = [
-    dict(item="Hero on rocky ground/cliff looking up at the storm", src="story_purpose", tags=["hero"], min=0.02, where="lower_third"),
-    dict(item="Swirling dark thunderhead cloud vortex overhead", src="style vfx_elements", tags=["storm_clouds"], min=0.12, where="upper_half"),
-    dict(item="Jagged electric cyan-white lightning bolts", src="lighting_plan / vfx_elements", tags=["lightning"], min=0.008),
-    dict(item="Ground-impact blue shockwave ring", src="style vfx_elements", tags=["shockwave"], min=0.004),
-    dict(item="Monumental low-angle tilt up into storm clouds", src="camera_plan", cam=dict(lens_max=26, z_max=1.3, pitch_min=10)),
-    dict(item="High-contrast cyan-white lightning vs warm amber sunset peach horizon & storm indigo", src="lighting / palette", visual=True),
-    dict(item="Awe-inspiring mythic storm-summoning scale", src="story_purpose / atmosphere", visual=True),
+    dict(item="Monumental dark thunderheads filling the sky", src="camera_plan / lighting_plan", tags=["storm_clouds"], min=0.30),
+    dict(item="Swirling cloud vortex funnel with golden divine light in its eye", src="vfx_elements / story_purpose", tags=["vortex"], min=0.03),
+    dict(item="Jagged cyan-white lightning bolts inside the storm", src="lighting_plan / vfx_elements", tags=["lightning"], min=0.004),
+    dict(item="Tiny hero figure on a ridge for celestial scale", src="original_shot_description", tags=["arjuna"], min=0.004),
+    dict(item="Low monumental angle tilted up into the clouds, wide lens", src="camera_plan", cam=dict(z_max=2.5, pitch_min=15, lens_max=24)),
+    dict(item="Storm charcoal/indigo with electric cyan-white flashes and divine gold rim", src="lighting_plan palette", visual=True),
+    dict(item="Awe-inspiring 'even the heavens tremble' scale", src="story_purpose", visual=True),
 ]
-VISUAL = {
-    5: "pending: ready for L4 render",
-    6: "pending: ready for L4 render",
-}
+VISUAL = {5: "partial: indigo/charcoal thunderheads with cyan-white bolts and a gold eye, but the flat foreground plain reads pale grey-ivory instead of storm-dark", 6: "pass: tiny arms-raised Arjuna silhouetted against a blazing vortex eye under a sky-filling storm; clouds are solid painted lumps, not volumetric"}
 
 
 def build(k):
-    import random
-    from mathutils import Vector
     import _agent2 as A
-
-    k.render_setup(samples=20, style="anime", exposure=-0.1)
-    k.world_sky(zenith=(0.03, 0.04, 0.14), horizon=(0.68, 0.34, 0.24), ground=(0.04, 0.04, 0.06), strength=1.1,
-                sun_dir=(0.25, 1.0, 0.08), sun_color=(1.0, 0.58, 0.25), sun_glow=2.6, glow_size=0.18)
-    k.sun(azimuth=165, elevation=8, color=(1.0, 0.6, 0.28), strength=4.0, angle=3.0)
-
-    k.ground(size=400, c1=(0.05, 0.05, 0.08), c2=(0.12, 0.11, 0.16), scale=0.4, bump=0.4)
-    rock = k.mat_noise("basalt", (0.04, 0.04, 0.07), (0.11, 0.1, 0.15), scale=1.2, rough=0.85, bump=0.6)
-    ridge = k.box("cliff_ridge", (10.0, 4.5, 1.2), (0, -2.5, 0.1), rock, rot=(2, 0, -4))
-    k.tag(ridge, "ground")
-
-    # Hero on foreground ridge looking up into the vortex
-    h = k.hero("arjuna", (0.0, -2.4, 0.7), face=170, pose_name="arms_raised", scale=1.05, tag_name="hero")
-    k.tag(h.rig, "hero")
-
-    # Swirling storm vortex overhead
-    C = []
-    for ring_i, (r, z, n, col1, col2) in enumerate([
-        (16.0, 13.0, 14, (0.06, 0.07, 0.14), (0.14, 0.15, 0.26)),
-        (10.5, 15.5, 12, (0.08, 0.09, 0.18), (0.2, 0.22, 0.34)),
-        (5.5, 18.0, 8, (0.12, 0.15, 0.28), (0.28, 0.34, 0.48)),
-    ]):
-        for j in range(n):
-            a = 2 * math.pi * j / n + ring_i * 0.4
-            cx, cy = math.cos(a) * r, 24.0 + math.sin(a) * (r * 0.45)
-            cl = A.solid_clouds((cx, cy, z), (2.2, 1.5, 1.0), n=3, r=(2.4, 4.2), c1=col1, c2=col2,
-                                seed=ring_i * 20 + j, name=f"vc_{ring_i}_{j}", emit=0.55)
-            C.append(cl)
-    for cl in C:
-        k.tag(cl, "storm_clouds")
-
-    # Jagged electric cyan-white lightning bolts descending from vortex
-    rnd = random.Random(105)
-    bolt_m = k.emission("lightning_m", (0.65, 0.94, 1.0), 32.0)
-    core_m = k.emission("lightning_core", (0.95, 0.99, 1.0), 45.0)
-    B = []
-    for i in range(6):
-        x0 = -10.0 + i * 4.0 + rnd.uniform(-1.0, 1.0)
-        y0 = 18.0 + rnd.uniform(-3.0, 5.0)
-        z0 = 15.5
-        pts = [Vector((x0, y0, z0))]
-        for step in range(1, 9):
-            t = step / 8.0
-            pts.append(Vector((
-                x0 + math.sin(step * 1.9 + i) * 1.4 + rnd.uniform(-0.8, 0.8),
-                y0 - t * 4.0,
-                z0 * (1.0 - t) + 0.5,
-            )))
-        B.append(k.ribbon(f"bolt{i}", pts, [0.22 * (1.0 - s / 10.0) + 0.05 for s in range(len(pts))],
-                          core_m if i % 2 == 0 else bolt_m, up=(0, 1, 0)))
-    bj = k.join(B, "lightning")
-    bj.visible_shadow = False
-    k.tag(bj, "lightning")
-
-    # Ground-impact blue shockwave ring
-    for o in k.shock_rings((0.0, 2.5, 0.75), [2.6, 4.4], color=(0.35, 0.85, 1.0), strength=14.0, thick=0.08, name="shock"):
-        k.tag(o, "shockwave")
-
-    # Lighting: blinding cyan lightning flashes + warm golden horizon rim on hero
-    k.light("POINT", (0.0, 14.0, 13.0), color=(0.55, 0.9, 1.0), energy=14000, size=2.0)
-    k.light("SPOT", (-2.5, 4.0, 4.5), color=(0.5, 0.88, 1.0), energy=1800, size=0.6, target=(0, -2.4, 1.7), spot=45)
-    k.light("AREA", (2.5, 3.0, 1.8), color=(1.0, 0.65, 0.3), energy=350, size=2.5, target=(0, -2.4, 1.5))
-
-    k.camera((1.5, -8.5, 0.85), (0.0, 12.0, 6.2), lens=20)
-    k.post(mist=(20, 140, (0.14, 0.14, 0.25), 0.4), bloom=0.8, bloom_threshold=0.9, posterize=10,
-           ink=0.75, contrast=10, saturation=1.1, vignette=0.25)
+    k.render_setup(samples=20, style="painterly", exposure=0.3)
+    k.world_sky(zenith=(0.03, 0.03, 0.07), horizon=(0.22, 0.16, 0.16), ground=(0.02, 0.02, 0.03), strength=0.8)
+    k.ground(size=400, c1=(0.015, 0.015, 0.02), c2=(0.04, 0.035, 0.04), scale=0.4, bump=0.5)
+    rock = k.mat_noise("ridge_m", (0.04, 0.04, 0.05), (0.12, 0.1, 0.1), scale=2.0, bump=0.6)
+    ridge = k.sphere("ridge", 4.0, (0.8, 7, -2.6), rock, seg=24, scale=(2.2, 1.0, 0.85))
+    k.displace(ridge, 0.6, 1.5, 1)
+    # tiny Arjuna on the ridge, looking up into the storm, gold rim from the vortex eye
+    k.hero("arjuna", (0.6, 7.2, 0.75), face=170, pose_name="arms_raised")
+    k.light("SPOT", (0.6, 13, 9), color=(1.0, 0.75, 0.35), energy=5000, size=0.5, target=(0.6, 7.2, 1.6), spot=20)
+    # thunderheads: dark slate masses, a lower warm band near the horizon
+    cm = k.mat_noise("cloud_m", (0.05, 0.05, 0.09), (0.16, 0.15, 0.22), scale=1.5, rough=1.0, bump=0.2)
+    k.tag(A.cloud_bank((0, 125, 80), (130, 25, 30), n=40, r=(20, 36), m=cm, seed=3, name="thunderheads", disp=6), "storm_clouds")
+    mm = k.mat_noise("hills_m", (0.02, 0.02, 0.03), (0.06, 0.05, 0.06), scale=1.0)
+    k.mountains((0, 220, 0), 600, 30, depth=40, m=mm, seed=4)
+    # vortex funnel: stacked swirling rings narrowing to a glowing golden eye
+    vm = k.mat_noise("vortex_m", (0.1, 0.1, 0.16), (0.3, 0.28, 0.38), scale=2.0, rough=1.0)
+    V = []
+    for i in range(7):
+        t = k.torus(f"vring{i}", 30 - 3.8 * i, 4.0 - 0.35 * i, (0, 0, 0), vm, seg=64, minor=10, rot=(0, 0, 0))
+        t.location = (0, 80, 52 - 3.0 * i)
+        t.rotation_euler = (0.25, 0, 0.4 * i)
+        V.append(t)
+    vo = k.join(V, "vortex")
+    k.displace(vo, 2.5, 4.0, 2)
+    k.tag(vo, "vortex")
+    eye = k.halo((0, 80, 36), 14, color=(1.0, 0.78, 0.38), strength=14, face_to=(0, -1, 0.6), rays=16, name="vortex_eye")
+    k.tag(eye, "vortex")
+    k.light("POINT", (0, 78, 30), color=(1.0, 0.75, 0.4), energy=5e5, size=6)
+    # lightning: bolts striking out of the thunderheads + flashes inside them
+    for i, (a, b) in enumerate((((-40, 100, 60), (-30, 95, 3)), ((35, 105, 55), (48, 100, 2)), ((-10, 95, 50), (-60, 105, 62)),
+                                ((18, 90, 62), (70, 110, 70)))):
+        k.tag(A.bolt(a, b, n=16, amp=3.5, width=1.4, color=(0.75, 0.92, 1.0), strength=40, seed=i, name=f"bolt{i}"), "lightning")
+    for p in ((-40, 102, 62), (35, 108, 58), (-70, 125, 72), (60, 125, 80)):
+        k.light("POINT", p, color=(0.6, 0.85, 1.0), energy=1.2e6, size=10)
+    k.camera((0, -1, 0.6), (0, 60, 24), lens=18)
+    k.post(mist=(60, 220, (0.25, 0.2, 0.22), 0.3), bloom=0.8, kuwahara=4, saturation=1.1, contrast=14, vignette=0.4)

@@ -1,73 +1,102 @@
-"""CON-0124 Title-card / Surya-halo iconography motif for Karna's character intro. Artisanal nail-and-thread string-art
-+ ink illustration hybrid on pale warm birch wood board: frontal Karna silhouette framed inside a giant radiating
-golden-thread Surya sun halo with brass nail pins and crimson/vermilion thread sash accents."""
+"""CON-0124 Karna title card: Karna, medium-full and frontal, stands framed by a giant string-art sun halo on a pale
+birch board: brass nails in a ring, burnished gold thread chords spun into a Surya disc, crimson and saffron thread rays,
+charcoal ink lines. Flat warm studio gallery light, metallic thread sheen."""
 import math
 import pathlib
+import random
 import sys
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 
-TITLE = "Karna Surya-Halo String-Art Character Title Card"
+TITLE = "Karna in the Thread-Sun Halo"
 TARGET_CELL = None
 CHECKLIST = [
-    dict(item="Frontal Karna ink-illustration silhouette with crimson/vermilion thread sash", src="original_shot_description / palette", tags=["karna"], min=0.05, where="center"),
-    dict(item="Giant radiating golden-thread Surya sun halo and brass nails behind Karna", src="original_shot_description / style", tags=["sun_halo"], min=0.05),
-    dict(item="Warm pale birch wood-grain board backdrop", src="lighting_plan / style", tags=["wood_board"], min=0.25),
-    dict(item="Eye-level straight-on frontal gallery framing", src="camera_plan / style", cam=dict(lens_min=36, z_min=1.0, z_max=1.7, pitch_min=-5, pitch_max=5)),
-    dict(item="Soft natural studio daylight on birch wood grain with metallic brass-gold thread sheen", src="lighting_plan / palette", visual=True),
-    dict(item="Artisanal tactile craft aesthetic: charcoal ink, crimson/vermilion thread, gold halo on cream birch", src="art_style / atmosphere", visual=True),
+    dict(item="Karna medium-full frontal portrait at frame centre", src="original_shot_description", tags=["karna"], min=0.04, where="center"),
+    dict(item="Giant golden-thread sun halo around him (string-art chords)", src="original_shot_description / vfx_requirements", tags=["halo"], min=0.03),
+    dict(item="Brass nails holding the thread", src="style", tags=["nails"], min=0.001),
+    dict(item="Crimson / saffron thread sun rays and charcoal ink lines", src="palette / style", tags=["rays"], min=0.01),
+    dict(item="Pale birch wood board ground", src="lighting_plan / palette", tags=["board"], min=0.25),
+    dict(item="Eye-level straight-on easel framing", src="camera_plan / camera_angle", cam=dict(z_max=1.8, z_min=1.0, lens_min=30)),
+    dict(item="Flat warm studio gallery light on pale wood grain, metallic sheen on gold thread", src="lighting_plan", visual=True),
+    dict(item="Warm ivory wood, burnished gold, charcoal ink, crimson sash palette; artisanal craft feel", src="palette / atmosphere", visual=True),
 ]
 VISUAL = {
-    4: "pending: ready for L4 render",
-    5: "pending: ready for L4 render",
+    6: "partial: flat warm even light on a pale board, but wood grain is barely visible and the gold thread has little metallic sheen",
+    7: "partial: ivory, gold, crimson and charcoal all present; the halo reads as a pale disc with gold rings more than dense string-art chords",
 }
 
 
 def build(k):
-    k.render_setup(samples=20, style="painterly", exposure=0.1)
-    k.world_sky(zenith=(0.78, 0.72, 0.62), horizon=(0.88, 0.82, 0.72), ground=(0.55, 0.45, 0.34), strength=1.0)
-    k.sun(azimuth=35, elevation=55, color=(1.0, 0.94, 0.84), strength=2.6, angle=12.0)
+    import bpy
+    rnd = random.Random(124)
+    k.render_setup(samples=20, style="painterly", exposure=0.0)
+    k.world_sky(zenith=(0.5, 0.42, 0.32), horizon=(0.6, 0.5, 0.38), ground=(0.3, 0.24, 0.18), strength=0.35)
+    # birch board on the easel wall
+    wood = k.mat_noise("birch_m", (0.78, 0.6, 0.4), (0.58, 0.4, 0.22), scale=1.4, rough=0.6, bump=0.15, detail=10)
+    by = 0.6
+    k.tag(k.box("board", (7.0, 0.06, 4.2), (0, by, 1.6), wood), "board")
+    fm = k.mat("frame_m", (0.18, 0.1, 0.05), 0.5)
+    k.box("floor", (12, 8, 0.1), (0, -2, -0.15), k.mat("floor_m", (0.22, 0.14, 0.08), 0.7))
+    face = by - 0.035
+    c = (0.0, 1.66)
+    R = 0.88
+    gold = k.mat("thread_gold_m", (0.9, 0.55, 0.12), 0.35, metal=0.9, emit=(0.9, 0.45, 0.05), emit_strength=0.25)
+    crimson = k.mat("thread_red_m", (0.55, 0.03, 0.03), 0.5, emit=(0.6, 0.04, 0.02), emit_strength=0.15)
+    saffron = k.mat("thread_saff_m", (0.95, 0.42, 0.06), 0.5)
+    ink = k.mat("ink_m", (0.02, 0.018, 0.016), 0.8)
+    brass = k.mat("brass_m", (0.85, 0.62, 0.3), 0.25, metal=1.0)
 
-    k.ground(size=100, c1=(0.45, 0.36, 0.26), c2=(0.55, 0.44, 0.32), scale=0.6, rough=0.8, bump=0.15)
+    def P(r, a, dy=0.0):
+        return (c[0] + math.cos(a) * r, face - dy, c[1] + math.sin(a) * r)
 
-    # Warm pale birch wood board panel directly behind Karna
-    birch_m = k.mat_noise("birch_wood", (0.74, 0.6, 0.43), (0.88, 0.76, 0.58), scale=1.8, rough=0.68, bump=0.22)
-    board = k.box("wood_board", (7.5, 0.15, 4.4), (0.0, 0.65, 1.45), birch_m)
-    k.tag(board, "wood_board")
+    def thread(name, p, q, w, m):
+        return k.ribbon(name, [p, q], [w, w], m, up=(0, 1, 0))
 
-    # Frontal Karna in charcoal ink aesthetic + crimson & vermilion thread sash
-    ink_m = k.mat("charcoal_ink", (0.05, 0.045, 0.04), rough=0.72, spec=0.2)
-    k.hero("karna", (0.0, 0.0, 0.0), face=0, pose_name="calm_stance", scale=1.0, silhouette=ink_m, tag_name="karna")
-    crim = k.mat("crimson_thread", (0.78, 0.08, 0.08), rough=0.55)
-    verm = k.mat("vermilion_thread", (0.94, 0.28, 0.06), rough=0.55)
-    s1 = k.ribbon("thread_sash1", [(-0.22, -0.14, 1.42), (0.02, -0.18, 1.15), (0.24, -0.14, 0.78)], [0.11, 0.14, 0.09], crim, up=(0, 1, 0))
-    s2 = k.ribbon("thread_sash2", [(0.22, -0.13, 1.4), (0.0, -0.17, 1.12), (-0.25, -0.13, 0.72)], [0.08, 0.1, 0.06], verm, up=(0, 1, 0))
-    for o in (s1, s2):
-        k.tag(o, "karna")
-
-    # Giant radiating golden-thread Surya sun halo + string-art chords + brass nails
-    gold_th = k.mat("gold_thread", (0.95, 0.72, 0.18), rough=0.25, metal=0.92, emit=(1.0, 0.75, 0.2), emit_strength=1.4)
-    nail_m = k.mat("brass_nail", (0.85, 0.65, 0.22), rough=0.2, metal=0.95)
-    SH = [
-        k.torus("halo_outer", 1.38, 0.022, (0.0, 0.48, 1.42), gold_th, rot=(90, 0, 0), seg=72, minor=6),
-        k.torus("halo_mid", 1.08, 0.016, (0.0, 0.48, 1.42), gold_th, rot=(90, 0, 0), seg=72, minor=6),
-        k.torus("halo_in", 0.76, 0.014, (0.0, 0.48, 1.42), gold_th, rot=(90, 0, 0), seg=64, minor=6),
-    ]
-    n_pins = 36
-    for i in range(n_pins):
-        a = 2 * math.pi * i / n_pins
-        p_out = (math.cos(a) * 1.38, 0.49, 1.42 + math.sin(a) * 1.38)
-        p_in = (math.cos(a) * 0.48, 0.49, 1.42 + math.sin(a) * 0.48)
-        SH.append(k.sphere(f"nail_{i}", 0.018, p_out, nail_m, seg=8))
-        SH.append(k.ribbon(f"ray_{i}", [p_in, p_out], [0.012, 0.01], gold_th, up=(0, 1, 0)))
-        a2 = 2 * math.pi * ((i + 7) % n_pins) / n_pins
-        p_ch = (math.cos(a2) * 1.38, 0.50, 1.42 + math.sin(a2) * 1.38)
-        SH.append(k.ribbon(f"chord_{i}", [p_out, p_ch], [0.008, 0.008], gold_th, up=(0, 1, 0)))
-    shj = k.join(SH, "sun_halo")
-    k.tag(shj, "sun_halo")
-
-    k.light("AREA", (-1.8, -3.5, 2.4), color=(1.0, 0.95, 0.88), energy=220, size=3.0, target=(0, 0.3, 1.3))
-    k.light("AREA", (2.2, -3.0, 1.5), color=(1.0, 0.88, 0.72), energy=120, size=2.5, target=(0, 0.3, 1.3))
-
-    k.camera((0.0, -3.9, 1.32), (0.0, 0.4, 1.36), lens=42)
-    k.post(bloom=0.4, kuwahara=3, contrast=8, saturation=1.08, vignette=0.15)
+    # string-art sun disc: N nails on a circle, each joined to the nail 26 steps on -> envelope ring 0.45R..R
+    N = 90
+    T = []
+    for i in range(N):
+        a0, a1 = 2 * math.pi * i / N, 2 * math.pi * (i + 26) / N
+        T.append(thread(f"g{i}", P(R, a0, 0.004), P(R, a1, 0.004), 0.011, gold))
+        a2 = 2 * math.pi * (i + 13) / N
+        T.append(thread(f"h{i}", P(R * 0.62, a0, 0.006), P(R * 0.62, a2, 0.006), 0.009, gold))
+    halo = k.join(T, "halo"); halo.visible_shadow = True
+    k.tag(halo, "halo")
+    # sun rays: alternating crimson / saffron thread spikes from the rim, charcoal ink outlines
+    Rr = []
+    nr = 24
+    for i in range(nr):
+        a = 2 * math.pi * i / nr
+        L = R * (1.55 if i % 2 == 0 else 1.32)
+        tip = P(L, a, 0.003)
+        m = crimson if i % 2 == 0 else saffron
+        for j in range(-3, 4):
+            Rr.append(thread(f"ray{i}_{j}", P(R * 1.02, a + j * 0.022, 0.003), tip, 0.006, m))
+        Rr.append(thread(f"inkA{i}", P(R * 1.0, a - 0.075, 0.002), tip, 0.008, ink))
+        Rr.append(thread(f"inkB{i}", P(R * 1.0, a + 0.075, 0.002), tip, 0.008, ink))
+    Rr.append(k.torus("ink_ring", R * 1.02, 0.008, (c[0], face - 0.002, c[1]), ink, rot=(90, 0, 0), seg=128, minor=4))
+    Rr.append(k.torus("ink_ring2", R * 0.42, 0.007, (c[0], face - 0.002, c[1]), ink, rot=(90, 0, 0), seg=96, minor=4))
+    k.tag(k.join(Rr, "rays"), "rays")
+    # brass nails at every anchor point
+    Ns = []
+    for i in range(N):
+        a = 2 * math.pi * i / N
+        for r in (R, R * 0.62):
+            x, y, z = P(r, a)
+            Ns.append(k.cyl(f"nail{len(Ns)}", 0.009, 0.03, (x, y, z), brass, seg=6, rot=(90, 0, 0)))
+    for i in range(nr):
+        a = 2 * math.pi * i / nr
+        x, y, z = P(R * (1.55 if i % 2 == 0 else 1.32), a)
+        Ns.append(k.cyl(f"nailt{i}", 0.011, 0.03, (x, y, z), brass, seg=6, rot=(90, 0, 0)))
+    k.tag(k.join(Ns, "nails"), "nails")
+    # thin charcoal ink border with a crimson band near the board edge
+    for sx in (-1, 1):
+        k.box(f"band{sx}", (0.05, 0.01, 3.6), (sx * 2.55, face, 1.6), crimson)
+    # Karna, medium-full, frontal, in front of the halo
+    k.hero("karna", (0, 0, 0), face=0, pose_name="stand", scale=1.0, tag_name="karna")
+    # flat warm gallery light: two big soft fronts and a gentle top, slight raking from the left for hand-shadow texture
+    k.light("AREA", (0, -5.5, 2.4), color=(1.0, 0.88, 0.72), energy=420, size=5, target=(0, by, 1.6))
+    k.light("AREA", (-4, -3, 3.5), color=(1.0, 0.82, 0.62), energy=260, size=3, target=(0, by, 1.6))
+    k.light("AREA", (0, -1, 5), color=(1.0, 0.9, 0.8), energy=120, size=3, target=(0, 0, 1.4))
+    k.camera((0, -4.6, 1.45), (0, by, 1.5), lens=38)
+    k.post(kuwahara=3, ink=0.5, vignette=0.25, saturation=1.1, contrast=6)

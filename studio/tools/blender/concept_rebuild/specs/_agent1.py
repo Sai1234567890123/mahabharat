@@ -188,6 +188,847 @@ def open_rays(k, apex, target, n=12, length=60, spread=8.0, width=(0.5, 4.0), co
     return out
 
 
+# ------------------------------------------------------------------ wave 2 helpers (CON-0023..0029, REF-0007..0011)
+def bone_pt(h, names, end="head"):
+    """world position of the first pose bone found in names (head or tail)"""
+    import bpy
+    bpy.context.view_layer.update()
+    for n in names:
+        pb = h.pb.get(n) if hasattr(h.pb, "get") else None
+        if pb is not None:
+            return h.rig.matrix_world @ (pb.head if end == "head" else pb.tail)
+    return None
+
+
+def bird(k, loc, span, m, face=0.0, flap=0.3, pitch=0.0, bank=0.0, name="bird", feathers=0, tail=True):
+    """bird seen from any side: ellipsoid body, two swept tapered wings (flap = wingtip lift as fraction of span),
+    optional primary feather fingers. Flies along +Y before rotation (back to a camera at -Y)."""
+    s = span
+    P = [k.sphere(name + "_body", s * 0.07, (0, 0, 0), m, seg=12, scale=(0.8, 2.6, 0.8)),
+         k.sphere(name + "_head", s * 0.045, (0, s * 0.2, s * 0.02), m, seg=10)]
+    for sx in (-1, 1):
+        pts = [(sx * s * 0.04, 0.0, 0), (sx * s * 0.2, -s * 0.02, s * flap * 0.25), (sx * s * 0.36, -s * 0.06, s * flap * 0.6),
+               (sx * s * 0.5, -s * 0.14, s * flap)]
+        P.append(k.ribbon(name + f"_w{sx}", pts, [s * 0.26, s * 0.24, s * 0.18, s * 0.06], m, up=(0, 0, 1)))
+        for j in range(feathers):
+            a = j / max(1, feathers - 1)
+            p0 = Vector((sx * s * (0.36 + 0.12 * a), -s * (0.06 + 0.06 * a), s * flap * (0.6 + 0.4 * a)))
+            p1 = p0 + Vector((sx * s * 0.08, -s * (0.06 + 0.08 * a), s * flap * 0.1))
+            P.append(k.ribbon(name + f"_f{sx}{j}", [p0, p1], [s * 0.035, s * 0.008], m, up=(0, 0, 1)))
+    if tail:
+        P.append(k.ribbon(name + "_tail", [(0, -s * 0.15, 0), (0, -s * 0.3, -s * 0.01)], [s * 0.05, s * 0.14], m, up=(0, 0, 1)))
+    o = k.join(P, name)
+    o.location = loc
+    o.rotation_euler = (math.radians(pitch), math.radians(bank), math.radians(face))
+    return o
+
+
+def flock(k, center, spread, n, span=(0.6, 1.4), m=None, seed=0, name="flock", spiral=0.0, face_mode="random"):
+    """many small birds joined into one object; spiral>0 arranges them on a rising helix around center"""
+    rnd = random.Random(seed)
+    c = Vector(center)
+    B = []
+    for i in range(n):
+        if spiral:
+            t = i / n
+            a = t * spiral * 2 * math.pi + rnd.uniform(-0.3, 0.3)
+            r = spread[0] * (0.4 + 0.6 * rnd.random())
+            p = c + Vector((math.cos(a) * r, math.sin(a) * r * spread[1] / spread[0], (t - 0.5) * 2 * spread[2] + rnd.uniform(-1, 1)))
+            f = math.degrees(a) + 180
+        else:
+            p = c + Vector([rnd.uniform(-x, x) for x in spread])
+            f = rnd.uniform(0, 360)
+        B.append(bird(k, tuple(p), rnd.uniform(*span), m, face=f, flap=rnd.uniform(-0.15, 0.4), bank=rnd.uniform(-30, 30),
+                      name=f"{name}{i}", tail=False))
+    return k.join(B, name)
+
+
+def bolt(k, p0, p1, m, width=0.15, jag=0.12, segs=14, seed=0, branches=3, name="bolt", up=(0, 1, 0)):
+    """jagged lightning ribbon from p0 to p1 with a few forks"""
+    rnd = random.Random(seed)
+    p0, p1 = Vector(p0), Vector(p1)
+    L = (p1 - p0).length
+    def path(a, b, n, w):
+        pts = [a]
+        for i in range(1, n):
+            t = i / n
+            pts.append(a.lerp(b, t) + Vector([rnd.uniform(-1, 1) for _ in range(3)]) * (a - b).length * jag)
+        pts.append(b)
+        return pts, [w * (1 - 0.6 * i / n) for i in range(n + 1)]
+    pts, ws = path(p0, p1, segs, width)
+    out = [k.ribbon(name, pts, ws, m, up=up)]
+    for j in range(branches):
+        a = pts[rnd.randint(2, segs - 3)]
+        b = a + ((p1 - p0).normalized() + Vector([rnd.uniform(-1, 1) for _ in range(3)])).normalized() * L * rnd.uniform(0.15, 0.3)
+        bp, bw = path(a, b, 6, width * 0.5)
+        out.append(k.ribbon(name + f"_br{j}", bp, bw, m, up=up))
+    o = k.join(out, name)
+    o.visible_shadow = False
+    return o
+
+
+def cracks(k, center, n=9, r=3.0, m=None, z=0.012, seed=0, name="cracks", width=0.05, gen=3):
+    """spiderweb black-ink fissures: branching random walks out from center, flat on the ground"""
+    rnd = random.Random(seed)
+    c = Vector(center)
+    out = []
+    def walk(p, ang, L, w, g, idx):
+        pts, ws = [p.copy()], [w]
+        steps = 7
+        for i in range(steps):
+            ang += rnd.uniform(-0.45, 0.45)
+            p = p + Vector((math.cos(ang), math.sin(ang), 0)) * L / steps
+            pts.append(Vector((p.x, p.y, z))); ws.append(w * (1 - (i + 1) / (steps + 1)) + 0.004)
+            if g > 0 and rnd.random() < 0.25:
+                walk(p.copy(), ang + rnd.choice((-1, 1)) * rnd.uniform(0.5, 1.1), L * 0.5, ws[-1] * 0.8, g - 1, len(out))
+        out.append(k.ribbon(f"{name}{len(out)}", pts, ws, m, up=(0, 0, 1)))
+    for i in range(n):
+        a = 2 * math.pi * i / n + rnd.uniform(-0.25, 0.25)
+        walk(Vector((c.x, c.y, z)), a, r * rnd.uniform(0.6, 1.2), width, gen, i)
+    return k.join(out, name)
+
+
+def cloud_cards(k, center, spread, n, r=(4, 10), c1=(0.9, 0.6, 0.5), c2=(1.0, 0.85, 0.7), strength=0.6, seed=0,
+                name="clouds", squash=0.35, power=1.6):
+    """cheap cloud banks: flattened soft-glow spheres (no volume)"""
+    rnd = random.Random(seed)
+    out = []
+    for i in range(n):
+        p = Vector(center) + Vector([rnd.uniform(-x, x) for x in spread])
+        rr = rnd.uniform(*r)
+        t = rnd.random()
+        col = tuple(c1[j] * (1 - t) + c2[j] * t for j in range(3))
+        s = k.sphere(f"{name}{i}", rr, tuple(p), k.glow_falloff(f"{name}_m{i}", col, strength, power), seg=20,
+                     scale=(1.0, 1.0, squash))
+        s.visible_shadow = False
+        out.append(s)
+    return out
+
+
+def chakra(k, loc, r, m_gold, m_glow, face_to=None, name="chakra", spokes=12):
+    """Sudarshana discus: glowing rim + toothed blades + spokes, faced to face_to"""
+    P = [k.torus(name + "_rim", r, r * 0.07, (0, 0, 0), m_gold, rot=(90, 0, 0), seg=64, minor=8),
+         k.torus(name + "_glow", r * 1.08, r * 0.035, (0, 0, 0), m_glow, rot=(90, 0, 0), seg=64, minor=6),
+         k.cyl(name + "_hub", r * 0.18, r * 0.1, (0, 0, 0), m_gold, rot=(90, 0, 0), seg=16)]
+    for i in range(spokes):
+        a = 2 * math.pi * i / spokes
+        P.append(k.ribbon(name + f"_s{i}", [(0, 0, 0), (math.cos(a) * r, 0, math.sin(a) * r)], [r * 0.08, r * 0.04], m_gold,
+                          up=(0, 1, 0)))
+        b = a + math.pi / spokes
+        P.append(k.ribbon(name + f"_t{i}", [(math.cos(a) * r, 0, math.sin(a) * r), (math.cos(b) * r * 1.25, 0, math.sin(b) * r * 1.25)],
+                          [r * 0.1, 0.0], m_glow, up=(0, 1, 0)))
+    o = k.join(P, name)
+    o.location = loc
+    if face_to is not None:
+        o.rotation_euler = (Vector(face_to) - Vector(loc)).to_track_quat("-Y", "Z").to_euler()
+    return o
+
+
+def calf(k, loc, face=0.0, scale=1.0, name="calf"):
+    """small cream-and-brown spotted calf from primitives (no calf rig exists)"""
+    cream = k.mat_noise(name + "_cream", (0.85, 0.75, 0.6), (0.4, 0.22, 0.12), scale=3.5, rough=0.8, bump=0.05)
+    s = scale
+    brown = k.mat(name + "_brown", (0.28, 0.14, 0.07), 0.8)
+    P = [k.sphere(name + "_body", 0.26 * s, (0, 0, 0.62 * s), cream, seg=16, scale=(0.7, 1.5, 0.75)),
+         k.sphere(name + "_head", 0.13 * s, (0, -0.5 * s, 0.9 * s), cream, seg=12, scale=(0.8, 1.25, 0.85)),
+         k.cyl(name + "_neck", 0.09 * s, 0.32 * s, (0, -0.28 * s, 0.62 * s), cream, rot=(-50, 0, 0), seg=10)]
+    for j, (x, y, z, r) in enumerate(((0.12, 0.1, 0.7, 0.09), (-0.1, -0.15, 0.66, 0.08), (0.05, 0.3, 0.6, 0.07))):
+        P.append(k.sphere(name + f"_spot{j}", r * s, (x * s, y * s, z * s), brown, seg=10, scale=(0.9, 1.3, 0.9)))
+    for sx in (-1, 1):
+        for sy in (-1, 1):
+            P.append(k.cyl(name + f"_leg{sx}{sy}", 0.032 * s, 0.5 * s, (sx * 0.1 * s, sy * 0.25 * s, 0.0), cream, seg=8,
+                           r2=0.026 * s))
+            P.append(k.cyl(name + f"_hoof{sx}{sy}", 0.034 * s, 0.05 * s, (sx * 0.1 * s, sy * 0.25 * s, 0.0), brown, seg=8))
+        P.append(k.sphere(name + f"_ear{sx}", 0.05 * s, (sx * 0.12 * s, -0.47 * s, 0.98 * s), brown, seg=8, scale=(1.6, 0.4, 0.6)))
+    P.append(k.cyl(name + "_tail", 0.015 * s, 0.35 * s, (0, 0.36 * s, 0.7 * s), cream, rot=(160, 0, 0), seg=6))
+    o = k.join(P, name)
+    o.location = loc
+    o.rotation_euler = (0, 0, math.radians(face))
+    return o
+
+
+def sunset_causeway(k, length=60, width=1.6, seed=0, sun_elev=4.0, clouds=True):
+    """golden-hour Yamuna: mirror-still river, narrow weathered stone causeway along +Y from y=-10, low sun ahead,
+    violet-gold cloud banks. Returns dict of tagged object lists."""
+    import bpy
+    rnd = random.Random(seed)
+    sd = Vector((0.05, 1.0, math.tan(math.radians(sun_elev)))).normalized()
+    k.world_sky(zenith=(0.16, 0.12, 0.3), horizon=(1.0, 0.55, 0.22), ground=(0.3, 0.15, 0.1), strength=1.1, sun_dir=sd,
+                sun_color=(1.0, 0.7, 0.35), sun_glow=5.0, glow_size=0.012)
+    k.sun(azimuth=178, elevation=sun_elev + 2, color=(1.0, 0.62, 0.3), strength=4.0)
+    k.light("AREA", (0, -30, 15), color=(0.55, 0.45, 0.7), energy=6e3, size=25, target=(0, 0, 0))   # soft violet sky fill
+    out = {"water": [], "causeway": [], "clouds": []}
+    water = k.mat("river", (0.05, 0.035, 0.03), 0.015, spec=0.6)
+    out["water"].append(k.plane("river", 800, 800, (0, 100, 0), water))
+    stone = k.mat_noise("causeway_stone", (0.42, 0.33, 0.24), (0.62, 0.5, 0.36), scale=3, rough=0.85, bump=0.5)
+    moss = k.mat_noise("causeway_moss", (0.12, 0.14, 0.06), (0.3, 0.28, 0.14), scale=5, rough=0.9, bump=0.5)
+    y = -10.0
+    i = 0
+    while y < length:
+        L = rnd.uniform(0.7, 1.2)
+        b = k.box(f"slab{i}", (width + rnd.uniform(-0.1, 0.1), L - 0.04, 0.25), (rnd.uniform(-0.03, 0.03), y + L / 2, 0.3),
+                  stone, rot=(rnd.uniform(-1, 1), rnd.uniform(-1.5, 1.5), rnd.uniform(-2, 2)))
+        out["causeway"].append(b)
+        if i % 3 == 0:
+            for sx in (-1, 1):
+                out["causeway"].append(k.box(f"pier{i}{sx}", (0.35, 0.5, 0.6), (sx * (width / 2 - 0.1), y + L / 2, -0.15),
+                                             moss))
+        y += L
+        i += 1
+    if clouds:
+        out["clouds"] += cloud_cards(k, (0, 300, 55), (260, 60, 30), 40, r=(15, 35), c1=(0.45, 0.22, 0.5),
+                                     c2=(1.0, 0.6, 0.3), strength=1.2, seed=seed + 3, squash=0.3, power=3.0)
+    # far tree line on the banks
+    bank = k.mat("far_bank", (0.08, 0.05, 0.06), 0.9)
+    for sx in (-1, 1):
+        for j in range(14):
+            x = sx * rnd.uniform(25, 200)
+            rr = rnd.uniform(4, 9)
+            out["causeway"].append(k.sphere(f"bank_tree{sx}{j}", rr, (x, rnd.uniform(205, 235), rr * 0.6), bank,
+                                            seg=12, scale=(1.6, 1, 0.8)))
+        out["causeway"].append(k.box(f"bank{sx}", (190, 40, 1.2), (sx * 112, 220, 0.3), bank))
+    return out
+
+
+def garuda(k, loc, span=14.0, face=0.0, pitch=20.0, bank=0.0, flap=0.25, name="garuda"):
+    """colossal eagle Garuda from primitives: espresso feathers, layered primaries with backlit amber (fake SSS) edges,
+    gold crown and collar. Flies along +Y (back to a camera at -Y). No Garuda rig exists."""
+    s = span
+    dark = k.mat_noise(name + "_feather", (0.035, 0.022, 0.014), (0.11, 0.07, 0.04), scale=8, rough=0.7, bump=0.4)
+    edge = k.mat(name + "_edge", (0.35, 0.16, 0.05), 0.6, emit=(1.0, 0.45, 0.15), emit_strength=1.2)
+    gold = k.mat(name + "_gold", (0.9, 0.62, 0.2), 0.3, metal=1.0)
+    P = [bird(k, (0, 0, 0), s, dark, flap=flap, name=name + "_core", feathers=0, tail=True)]
+    for sx in (-1, 1):
+        for j in range(9):
+            a = j / 8
+            p0 = Vector((sx * s * (0.18 + 0.32 * a), -s * (0.02 + 0.12 * a ** 2), s * flap * (0.25 + 0.75 * a)))
+            L = s * (0.1 + 0.07 * a)
+            p1 = p0 + Vector((sx * L * (0.3 + 0.6 * a), -L, s * flap * 0.05))
+            P.append(k.ribbon(name + f"_pf{sx}{j}", [p0, p0.lerp(p1, 0.6), p1], [s * 0.045, s * 0.04, s * 0.012],
+                              edge if j % 2 else dark, up=(0, 0, 1)))
+    P.append(k.torus(name + "_collar", s * 0.06, s * 0.008, (0, s * 0.14, s * 0.01), gold, rot=(80, 0, 0), seg=32, minor=6))
+    P.append(k.cyl(name + "_crown", s * 0.022, s * 0.05, (0, s * 0.2, s * 0.05), gold, seg=10, r2=s * 0.004))
+    o = k.join(P, name)
+    o.location = loc
+    o.rotation_euler = (math.radians(pitch), math.radians(bank), math.radians(face))
+    return o
+
+
+# ------------------------------------------------------------------ wave 8 helpers (CON-0033..0035, REF-0015..0017)
+def gopuram(k, loc, w=14.0, d=8.0, h=40.0, tiers=9, m=None, m_dark=None, face=0.0, name="gopuram", seed=0):
+    """Dravidian gateway tower: tall plinth with a dark doorway, stacked shrinking storeys each ringed with small
+    kudu niches, barrel-vault crown (shala) with a row of kalasha finials"""
+    rnd = random.Random(seed)
+    P = []
+    base_h = h * 0.2
+    P.append(k.box(name + "_base", (w, d, base_h), (0, 0, base_h / 2), m))
+    if m_dark is not None:
+        P.append(k.box(name + "_door", (w * 0.22, 0.3, base_h * 0.75), (0, -d / 2 - 0.05, base_h * 0.375), m_dark))
+    z = base_h
+    th = h * 0.68 / tiers
+    for i in range(tiers):
+        f = 1 - 0.55 * i / tiers
+        ww, dd = w * f, d * (1 - 0.35 * i / tiers)
+        P.append(k.box(name + f"_t{i}", (ww, dd, th * 0.7), (0, 0, z + th * 0.35), m))
+        P.append(k.box(name + f"_c{i}", (ww * 1.04, dd * 1.06, th * 0.18), (0, 0, z + th * 0.79), m))
+        n = max(3, int(ww / 2.2))
+        for j in range(n):
+            x = -ww / 2 + ww * (j + 0.5) / n
+            P.append(k.box(name + f"_k{i}_{j}", (ww / n * 0.5, 0.5, th * 0.45), (x, -dd / 2 - 0.2, z + th * 0.35),
+                           m_dark if (m_dark is not None and j % 2) else m))
+        z += th
+    P.append(k.cyl(name + "_shala", d * 0.28, w * 0.5, (-w * 0.25, 0, z + d * 0.12), m, rot=(0, 90, 0), seg=16))
+    for j in range(7):
+        x = -w * 0.21 + w * 0.42 * j / 6
+        P.append(k.sphere(name + f"_kal{j}", 0.35 * w / 14, (x, 0, z + d * 0.42), m, seg=8, scale=(1, 1, 1.4)))
+    o = k.join(P, name)
+    o.location = loc
+    o.rotation_euler = (0, 0, math.radians(face))
+    return o
+
+
+def hip_roof(k, loc, w, d, wall_h, roof_h, m_wall, m_roof, face=0.0, name="roof", eave=1.2):
+    """Kerala-style pavilion: walls + steep hipped tiled roof with a ridge beam along local X"""
+    P = [k.box(name + "_walls", (w, d, wall_h), (0, 0, wall_h / 2), m_wall)]
+    from mathutils import Matrix
+    r = k.cyl(name + "_hip", 1.0, roof_h, (0, 0, wall_h), m_roof, seg=4, r2=0.3, smooth=False)
+    r.data.transform(Matrix.Rotation(math.radians(45), 4, "Z"))
+    r.scale = ((w / 2 + eave) * 1.414, (d / 2 + eave) * 1.414, 1)
+    P.append(r)
+    P.append(k.box(name + "_ridge", (w * 0.55, 0.25, 0.25), (0, 0, wall_h + roof_h), m_roof))
+    o = k.join(P, name)
+    o.location = loc
+    o.rotation_euler = (0, 0, math.radians(face))
+    return o
+
+
+def limb(k, p0, p1, p2, m, r=0.06, name="limb"):
+    """tapered two-segment arm (upper arm p0->p1, forearm p1->p2) with a hand ball"""
+    P = []
+    for j, (a, b, rr) in enumerate(((p0, p1, r), (p1, p2, r * 0.8))):
+        a, b = Vector(a), Vector(b)
+        c = k.cyl(name + f"_s{j}", rr, (b - a).length, (0, 0, 0), m, seg=10, r2=rr * 0.85)
+        c.location = a
+        c.rotation_euler = (b - a).normalized().to_track_quat("Z", "Y").to_euler()
+        P.append(c)
+        P.append(k.sphere(name + f"_j{j}", rr * 0.95, tuple(b), m, seg=10))
+    P.append(k.sphere(name + "_hand", r * 1.2, tuple(Vector(p2) + (Vector(p2) - Vector(p1)).normalized() * r), m, seg=10,
+                      scale=(1, 1, 1.3)))
+    return k.join(P, name)
+
+
+def leaves(k, center, spread, n=80, colors=((0.55, 0.06, 0.03), (0.8, 0.3, 0.05), (0.7, 0.45, 0.08)), size=0.12, seed=0,
+           name="leaves"):
+    """drifting autumn leaves: small tumbling quads in crimson/orange/amber"""
+    rnd = random.Random(seed)
+    mats = [k.mat(f"{name}_m{i}", c, 0.6) for i, c in enumerate(colors)]
+    out = []
+    for i in range(n):
+        p = Vector(center) + Vector([rnd.uniform(-s, s) for s in spread])
+        s = size * rnd.uniform(0.7, 1.3)
+        q = k.plane(f"{name}{i}", s, s * 0.6, tuple(p), rnd.choice(mats),
+                    rot=(rnd.uniform(0, 180), rnd.uniform(0, 180), rnd.uniform(0, 180)))
+        out.append(q)
+    return k.join(out, name)
+
+
+# ------------------------------------------------------------------ wave 9 helpers (CON-0036..0038, REF-0018..0020)
+def lotus(k, loc, r=0.7, name="lotus"):
+    """pink lotus pedestal from primitives (two petal rings around a gold pod)"""
+    pink = k.mat(name + "_pink", (0.95, 0.48, 0.58), 0.6)
+    pale = k.mat(name + "_pale", (1.0, 0.8, 0.82), 0.6)
+    P = [k.cyl(name + "_pod", r * 0.55, r * 0.25, (0, 0, r * 0.15), k.mat(name + "_podm", (0.9, 0.7, 0.3), 0.6), seg=16)]
+    for ring, (n, rr, tilt, m) in enumerate(((10, r * 0.75, 70, pink), (8, r * 0.5, 45, pale))):
+        for i in range(n):
+            a = 2 * math.pi * (i + 0.5 * ring) / n
+            p = k.sphere(name + f"_pet{ring}{i}", r * 0.32, (math.cos(a) * rr, math.sin(a) * rr, r * 0.2), m, seg=12,
+                         scale=(0.45, 1.0, 0.25))
+            p.rotation_euler = (math.radians(tilt), 0, a - math.pi / 2)
+            P.append(p)
+    o = k.join(P, name)
+    o.location = loc
+    return o
+
+
+def boulder(k, loc, size, m, seed=0, name="boulder"):
+    """weathered rock: dense icosphere with baked scale, then displaced"""
+    import bpy
+    o = k.sphere(name, 1.0, (0, 0, 0), m, seg=24)
+    o.scale = size
+    bpy.context.view_layer.objects.active = o
+    o.select_set(True)
+    bpy.ops.object.transform_apply(location=False, rotation=False, scale=True)
+    o.select_set(False)
+    k.displace(o, strength=min(size) * 0.35, size=min(size) * 0.6, seed=seed)
+    o.location = loc
+    return o
+
+
+def paper_card(k, y, x0, x1, z0, top, m, name="paper", seed=0, n=24, rough=0.15):
+    """flat 2.5D paper cut-out in the XZ plane at depth y: bottom edge z0, wavy top from a list of control heights"""
+    import bpy
+    rnd = random.Random(seed)
+    xs = [x0 + (x1 - x0) * i / n for i in range(n + 1)]
+    zs = []
+    for i in range(n + 1):
+        t = i / n * (len(top) - 1)
+        j = min(int(t), len(top) - 2)
+        f = t - j
+        f = f * f * (3 - 2 * f)
+        zs.append(top[j] * (1 - f) + top[j + 1] * f + rnd.uniform(-rough, rough))
+    verts = [(x, y, z0) for x in xs] + [(x, y, z) for x, z in zip(xs, zs)]
+    faces = [(i, i + 1, n + 2 + i, n + 1 + i) for i in range(n)]
+    me = bpy.data.meshes.new(name)
+    me.from_pydata(verts, [], faces)
+    o = bpy.data.objects.new(name, me)
+    bpy.context.scene.collection.objects.link(o)
+    if m is not None:
+        o.data.materials.append(m)
+    return o
+
+
+# ------------------------------------------------------------------ wave 10 helpers (CON-0039..0041, REF-0021..0023)
+def woman(k, loc, face=0.0, h=1.6, pose="kneel", saree=None, border=None, skin=None, hair=None, name="woman",
+          veil=True, hands=None):
+    """woman from primitives (no female rig): saree body, torso, head + bun, optional pallu veil over the head.
+    pose: kneel (folded legs, anjali hands raised) or seat (cross-legged, one hand raised in abhaya, one in lap).
+    Faces -Y before rotation. Returns (obj, world point between the hands)."""
+    import mathutils
+    s = h / 1.6
+    saree = saree or k.mat(name + "_saree", (0.9, 0.85, 0.74), 0.6)
+    border = border or k.mat(name + "_border", (0.85, 0.6, 0.22), 0.35, metal=0.8)
+    skin = skin or k.mat(name + "_skin", (0.55, 0.32, 0.2), 0.5)
+    hair = hair or k.mat(name + "_hair", (0.03, 0.02, 0.02), 0.5)
+    base = 0.0
+    P = []
+    if pose == "kneel":
+        P.append(k.sphere(name + "_legs", 0.3 * s, (0, 0.05 * s, 0.17 * s), saree, seg=20, scale=(1.0, 1.35, 0.6)))
+        P.append(k.torus(name + "_hem", 0.3 * s, 0.02 * s, (0, 0.05 * s, 0.05 * s), border, seg=32, minor=6, scale=(1, 1.35, 1)))
+        base = 0.3 * s
+    else:   # seat: wide crossed-leg drape
+        P.append(k.sphere(name + "_legs", 0.42 * s, (0, -0.05 * s, 0.14 * s), saree, seg=24, scale=(1.0, 0.75, 0.42)))
+        P.append(k.torus(name + "_hem", 0.4 * s, 0.022 * s, (0, -0.05 * s, 0.06 * s), border, seg=40, minor=6, scale=(1, 0.75, 1)))
+        base = 0.22 * s
+    P.append(k.cyl(name + "_waist", 0.15 * s, 0.25 * s, (0, 0, base), saree, seg=16, r2=0.13 * s))
+    P.append(k.cyl(name + "_torso", 0.13 * s, 0.3 * s, (0, 0, base + 0.25 * s), skin, seg=16, r2=0.15 * s))
+    # pallu across the chest
+    P.append(k.ribbon(name + "_pallu", [(-0.14 * s, -0.12 * s, base + 0.22 * s), (0.02 * s, -0.15 * s, base + 0.4 * s),
+                                        (0.15 * s, -0.08 * s, base + 0.56 * s)], [0.12 * s, 0.13 * s, 0.1 * s], saree,
+                      up=(0, 1, 0)))
+    nz = base + 0.55 * s
+    P.append(k.cyl(name + "_neck", 0.045 * s, 0.1 * s, (0, 0, nz), skin, seg=10))
+    hz = nz + 0.17 * s
+    P.append(k.sphere(name + "_head", 0.095 * s, (0, -0.01 * s, hz), skin, seg=16, scale=(0.9, 1.0, 1.15)))
+    P.append(k.sphere(name + "_hair", 0.1 * s, (0, 0.02 * s, hz + 0.02 * s), hair, seg=16, scale=(0.95, 1.0, 1.1)))
+    P.append(k.sphere(name + "_bun", 0.06 * s, (0, 0.11 * s, hz - 0.04 * s), hair, seg=10))
+    if veil:
+        P.append(k.sphere(name + "_veil", 0.115 * s, (0, 0.065 * s, hz + 0.03 * s), saree, seg=16, scale=(0.98, 1.05, 1.1)))
+        P.append(k.ribbon(name + "_veil_tail", [(0, 0.1 * s, hz), (0, 0.16 * s, nz), (0, 0.18 * s, base + 0.2 * s)],
+                          [0.2 * s, 0.26 * s, 0.3 * s], saree, up=(0, 1, 0)))
+    shz = nz - 0.03 * s
+    if pose == "kneel":
+        hands_pt = Vector((0, -0.3 * s, hz - 0.05 * s))
+        for sx in (-1, 1):
+            P.append(limb(k, (sx * 0.15 * s, 0, shz), (sx * 0.17 * s, -0.17 * s, shz - 0.15 * s),
+                          (sx * 0.025 * s, -0.27 * s, hz - 0.12 * s), skin, r=0.035 * s, name=name + f"_arm{sx}"))
+    else:
+        hands_pt = Vector((0.3 * s, -0.2 * s, hz))
+        P.append(limb(k, (0.15 * s, 0, shz), (0.3 * s, -0.08 * s, shz - 0.2 * s), (0.3 * s, -0.18 * s, hz - 0.05 * s), skin,
+                      r=0.035 * s, name=name + "_armR"))
+        P.append(limb(k, (-0.15 * s, 0, shz), (-0.25 * s, -0.08 * s, shz - 0.24 * s), (-0.1 * s, -0.25 * s, base + 0.05 * s),
+                      skin, r=0.035 * s, name=name + "_armL"))
+        for j in range(3):   # bangles on the raised wrist
+            P.append(k.torus(name + f"_bangle{j}", 0.04 * s, 0.008 * s, (0.3 * s, -0.17 * s, hz - 0.15 * s + j * 0.02 * s),
+                             border, seg=16, minor=4))
+    o = k.join(P, name)
+    o.location = loc
+    o.rotation_euler = (0, 0, math.radians(face))
+    R = mathutils.Matrix.Rotation(math.radians(face), 4, "Z")
+    return o, Vector(loc) + R @ hands_pt
+
+
+def fish(k, loc, L=0.4, m=None, face=0.0, name="fish", bend=0.2):
+    """small koi-like fish: ellipsoid body, fan tail, two fins; swims along -Y before rotation"""
+    P = [k.sphere(name + "_b", L * 0.2, (0, 0, 0), m, seg=12, scale=(0.55, 1.6, 0.8))]
+    P.append(k.ribbon(name + "_tail", [(0, L * 0.28, 0), (bend * L * 0.3, L * 0.55, 0)], [L * 0.05, L * 0.3], m, up=(1, 0, 0)))
+    for sx in (-1, 1):
+        P.append(k.ribbon(name + f"_fin{sx}", [(sx * L * 0.08, -L * 0.05, -L * 0.03), (sx * L * 0.2, L * 0.05, -L * 0.08)],
+                          [L * 0.08, L * 0.02], m, up=(0, 0, 1)))
+    o = k.join(P, name)
+    o.location = loc
+    o.rotation_euler = (0, 0, math.radians(face))
+    return o
+
+
+def rakshasa(k, loc, s=1.0, face=0.0, name="rakshasa", reach=(0.6, -1.2, 0.2)):
+    """giant rakshasa bust from primitives: hunched teal-green body, big head with open tusked jaw, magenta hair
+    clumps, one huge clawed hand lunging toward reach (local, multiplied by s). Faces -Y before rotation."""
+    import mathutils
+    skin = k.mat_noise(name + "_skin", (0.07, 0.28, 0.22), (0.16, 0.42, 0.3), scale=3, rough=0.6, bump=0.4)
+    dark = k.mat(name + "_mouth", (0.18, 0.02, 0.03), 0.6)
+    ivory = k.mat(name + "_tusk", (0.85, 0.8, 0.65), 0.4)
+    hair = k.mat(name + "_hair", (0.75, 0.05, 0.45), 0.5)
+    eye = k.emission(name + "_eye", (1.0, 0.75, 0.2), 4.0)
+    P = [k.sphere(name + "_body", 1.6 * s, (0, 0.6 * s, 1.2 * s), skin, seg=24, scale=(1.1, 0.9, 1.0)),
+         k.sphere(name + "_head", 0.95 * s, (0, -0.6 * s, 2.5 * s), skin, seg=24, scale=(1.05, 0.95, 0.9)),
+         k.sphere(name + "_jaw", 0.8 * s, (0, -0.9 * s, 1.8 * s), skin, seg=20, scale=(1.1, 0.9, 0.55)),
+         k.sphere(name + "_mouth", 0.55 * s, (0, -1.35 * s, 2.0 * s), dark, seg=16, scale=(1.1, 0.5, 0.7))]
+    for sx in (-1, 1):
+        P.append(k.cyl(name + f"_tusk{sx}", 0.14 * s, 0.9 * s, (sx * 0.42 * s, -1.6 * s, 1.6 * s), ivory, seg=10, r2=0.0,
+                       rot=(-20, sx * 15, 0)))
+        P.append(k.sphere(name + f"_eye{sx}", 0.12 * s, (sx * 0.35 * s, -1.38 * s, 2.75 * s), eye, seg=10))
+        P.append(k.sphere(name + f"_brow{sx}", 0.22 * s, (sx * 0.38 * s, -1.3 * s, 2.95 * s), skin, seg=12, scale=(1.3, 0.6, 0.5)))
+    rnd = random.Random(3)
+    for j in range(14):   # magenta hair clumps on the crown and shoulders
+        a = rnd.uniform(-2.6, 2.6)
+        p = Vector((math.sin(a) * 0.85 * s, -0.4 * s + math.cos(a) * 0.5 * s, 3.0 * s + rnd.uniform(-0.3, 0.2) * s))
+        q = p + Vector((math.sin(a) * 0.6, 0.6, rnd.uniform(-0.4, 0.5))) * s
+        P.append(k.ribbon(name + f"_hair{j}", [p, p.lerp(q, 0.5) + Vector((0, 0, 0.2 * s)), q], [0.35 * s, 0.28 * s, 0.02],
+                          hair, up=(0, 1, 0)))
+    # lunging arm + clawed hand
+    sh = Vector((1.3 * s, -0.2 * s, 2.0 * s))
+    hand = Vector(reach) * s
+    el = sh.lerp(hand, 0.5) + Vector((0.4 * s, 0, -0.5 * s))
+    P.append(limb(k, sh, el, hand, skin, r=0.35 * s, name=name + "_arm"))
+    d = (hand - el).normalized()
+    for j in range(4):
+        side = Vector((-d.y, d.x, 0)).normalized()
+        base = hand + d * 0.35 * s + side * (j - 1.5) * 0.22 * s
+        P.append(k.cyl(name + f"_claw{j}", 0.07 * s, 0.5 * s, (0, 0, 0), ivory, seg=8, r2=0.0))
+        P[-1].location = base
+        P[-1].rotation_euler = (d + Vector((0, 0, -0.4))).normalized().to_track_quat("Z", "Y").to_euler()
+    o = k.join(P, name)
+    o.location = loc
+    o.rotation_euler = (0, 0, math.radians(face))
+    return o
+
+
+def tint_hero(h, color, fac=0.6, blend="COLOR", skip=("FACE_",)):
+    """re-tint a rigged hero whose skin and costume share one baked texture (Material_0_detail): insert a Mix node
+    (blend COLOR keeps the texture's values, takes the hue/sat of `color`) before every Principled Base Color"""
+    done = set()
+    for o in h.rig.children_recursive:
+        if o.type != "MESH":
+            continue
+        for sl in o.material_slots:
+            m = sl.material
+            if m is None or m.name in done or any(m.name.startswith(s) for s in skip) or not m.use_nodes:
+                continue
+            done.add(m.name)
+            nt = m.node_tree
+            for n in list(nt.nodes):
+                if n.type != "BSDF_PRINCIPLED":
+                    continue
+                inp = n.inputs["Base Color"]
+                mx = nt.nodes.new("ShaderNodeMix")
+                mx.data_type = "RGBA"
+                mx.blend_type = blend
+                mx.inputs["Factor"].default_value = fac
+                mx.inputs["B"].default_value = (*color[:3], 1)
+                if inp.is_linked:
+                    nt.links.new(inp.links[0].from_socket, mx.inputs["A"])
+                else:
+                    mx.inputs["A"].default_value = inp.default_value
+                nt.links.new(mx.outputs["Result"], inp)
+    return sorted(done)
+
+
+# ------------------------------------------------------------------ wave 11 helpers (CON-0043/0044, REF-0026)
+def gada(k, loc, length, m_gold, dir=(0, 0, 1), name="gada", m_band=None):
+    """golden mace: grip at loc, shaft along dir, fluted ribbed head + finial at the far end"""
+    from mathutils import Vector as V
+    d = V(dir).normalized()
+    L = length
+    P = [k.cyl(name + "_shaft", L * 0.03, L * 0.72, (0, 0, 0), m_gold, seg=10)]
+    P.append(k.sphere(name + "_pommel", L * 0.05, (0, 0, -L * 0.02), m_gold, seg=10))
+    for j, z in enumerate((0.12, 0.3, 0.5, 0.66)):
+        P.append(k.torus(name + f"_band{j}", L * 0.038, L * 0.012, (0, 0, L * z), m_band or m_gold, seg=16, minor=6))
+    P.append(k.sphere(name + "_head", L * 0.17, (0, 0, L * 0.84), m_gold, seg=20, scale=(1, 1, 1.15)))
+    for j in range(8):
+        a = 2 * math.pi * j / 8
+        P.append(k.sphere(name + f"_flute{j}", L * 0.06, (math.cos(a) * L * 0.15, math.sin(a) * L * 0.15, L * 0.84), m_band or m_gold,
+                          seg=10, scale=(1, 1, 2.2)))
+    P.append(k.torus(name + "_collar", L * 0.1, L * 0.025, (0, 0, L * 0.7), m_band or m_gold, seg=24, minor=6))
+    P.append(k.cyl(name + "_finial", L * 0.04, L * 0.14, (0, 0, L * 1.02), m_gold, seg=10, r2=0.0))
+    o = k.join(P, name)
+    o.location = loc
+    o.rotation_euler = d.to_track_quat("Z", "Y").to_euler()
+    return o
+
+
+def flying_hanuman(k, loc, s=1.0, face=0.0, pitch=0.0, bank=0.0, name="hanuman", gada_obj=True):
+    """Hanuman from primitives (no rig) in horizontal Superman flight along local +Y: right fist forward, left hand
+    gripping a golden gada at his side, legs trailing, tail curling up, red dhoti, gold crown and armlets.
+    Returns (body, gada) as separate objects."""
+    from mathutils import Vector as V
+    skin = k.mat_noise(name + "_skin", (0.55, 0.24, 0.07), (0.8, 0.42, 0.14), scale=6, rough=0.55, bump=0.2)
+    red = k.mat(name + "_dhoti", (0.6, 0.05, 0.03), 0.6)
+    gold = k.mat(name + "_gold", (0.95, 0.65, 0.2), 0.25, metal=1.0)
+    P = [k.sphere(name + "_torso", 1.0, (0, 0, 0), skin, seg=16, scale=(0.24 * s, 0.42 * s, 0.19 * s)),
+         k.sphere(name + "_chest", 1.0, (0, 0.24 * s, 0.03 * s), skin, seg=16, scale=(0.32 * s, 0.2 * s, 0.2 * s)),
+         k.sphere(name + "_hips", 1.0, (0, -0.33 * s, 0), red, seg=14, scale=(0.22 * s, 0.17 * s, 0.17 * s)),
+         k.sphere(name + "_head", 0.13 * s, (0, 0.55 * s, 0.14 * s), skin, seg=14),
+         k.sphere(name + "_muzzle", 0.07 * s, (0, 0.64 * s, 0.1 * s), k.mat(name + "_muzzle", (0.85, 0.6, 0.35), 0.6), seg=10)]
+    cr = k.cyl(name + "_crown", 0.1 * s, 0.2 * s, (0, 0, 0), gold, seg=12, r2=0.02 * s)
+    cr.location = (0, 0.5 * s, 0.24 * s)
+    cr.rotation_euler = (math.radians(-55), 0, 0)
+    P.append(cr)
+    P.append(limb(k, (0.27 * s, 0.3 * s, 0.06 * s), (0.3 * s, 0.62 * s, 0.12 * s), (0.22 * s, 0.95 * s, 0.14 * s), skin, r=0.065 * s,
+                  name=name + "_armR"))
+    hand = V((-0.36 * s, -0.12 * s, -0.08 * s))
+    P.append(limb(k, (-0.27 * s, 0.26 * s, 0.02 * s), (-0.38 * s, 0.05 * s, -0.08 * s), tuple(hand), skin, r=0.065 * s,
+                  name=name + "_armL"))
+    for sx in (-1, 1):
+        P.append(limb(k, (sx * 0.11 * s, -0.38 * s, 0), (sx * 0.15 * s, -0.8 * s, 0.05 * s), (sx * 0.13 * s, -1.18 * s, 0.12 * s), skin,
+                      r=0.085 * s, name=name + f"_leg{sx}"))
+        P.append(k.torus(name + f"_armlet{sx}", 0.075 * s, 0.018 * s, (sx * 0.29 * s, 0.38 * s if sx > 0 else 0.17 * s, 0.07 * s),
+                         gold, rot=(90, 0, 0), seg=16, minor=6))
+    tail = [V((0, -0.42 * s, 0.1 * s)), V((0, -0.75 * s, 0.35 * s)), V((0.05 * s, -1.0 * s, 0.7 * s)), V((0.15 * s, -0.95 * s, 1.0 * s)),
+            V((0.05 * s, -0.8 * s, 1.12 * s))]
+    P.append(k.ribbon(name + "_tail", tail, [0.07 * s, 0.06 * s, 0.05 * s, 0.045 * s, 0.03 * s], skin, up=(1, 0, 0)))
+    P[-1].modifiers.new("sol", "SOLIDIFY").thickness = 0.05 * s
+    body = k.join(P, name)
+    g = None
+    if gada_obj:
+        g = gada(k, tuple(hand + V((0, 0.12 * s, 0))), 1.3 * s, gold, dir=(0, -1, 0.05), name=name + "_gada")
+        g.parent = body
+    body.location = loc
+    body.rotation_euler = (math.radians(pitch), math.radians(bank), math.radians(face))
+    return body, g
+
+
+# ------------------------------------------------------------------ wave 13 helpers (CON-0048..0050, REF-0030..0032)
+def rim_outline_mat(name, core=(0.0, 0.0, 0.0), rim=(1.0, 0.22, 0.05), edge=(1.0, 0.95, 0.85), strength=6.0,
+                    lo=0.55, mid=0.72, hi=0.86):
+    """emission-only graphic-outline look for a silhouette: black inside, vermilion band toward the silhouette edge,
+    white-hot line at the very edge (Layer Weight Facing -> colour ramp). Ignores lights."""
+    import bpy
+    m = bpy.data.materials.new(name)
+    nt = m.node_tree
+    nt.nodes.clear()
+    out = nt.nodes.new("ShaderNodeOutputMaterial")
+    lw = nt.nodes.new("ShaderNodeLayerWeight")
+    lw.inputs["Blend"].default_value = 0.5
+    r = nt.nodes.new("ShaderNodeValToRGB")
+    cr = r.color_ramp
+    cr.interpolation = "CONSTANT"
+    cr.elements[0].position = 0.0
+    cr.elements[0].color = (*core, 1)
+    cr.elements[1].position = lo
+    cr.elements[1].color = (*rim, 1)
+    e = cr.elements.new(hi)
+    e.color = (*edge, 1)
+    e2 = cr.elements.new(mid)
+    e2.color = (*core, 1)
+    em = nt.nodes.new("ShaderNodeEmission")
+    em.inputs["Strength"].default_value = strength
+    nt.links.new(lw.outputs["Facing"], r.inputs["Fac"])
+    nt.links.new(r.outputs["Color"], em.inputs["Color"])
+    nt.links.new(em.outputs[0], out.inputs["Surface"])
+    return m
+
+
+def bronze_verdigris(name, bronze=(0.55, 0.33, 0.14), verd=(0.16, 0.42, 0.36), hammer=18.0, amount=0.5, ao_dist=0.25,
+                     rough=(0.32, 0.85), patch_scale=3.0):
+    """aged hammered bronze with teal-green verdigris settling in recesses: AO (crevices) x noise patches pick the
+    patina, voronoi dimples give the hammered bump, fine noise scratches modulate roughness"""
+    import bpy
+    m = bpy.data.materials.new(name)
+    nt = m.node_tree
+    b = nt.nodes["Principled BSDF"]
+    L = nt.links.new
+    tc = nt.nodes.new("ShaderNodeTexCoord")
+    ao = nt.nodes.new("ShaderNodeAmbientOcclusion")
+    ao.inputs["Distance"].default_value = ao_dist
+    ao.samples = 8
+    inv = nt.nodes.new("ShaderNodeMath"); inv.operation = "SUBTRACT"; inv.inputs[0].default_value = 1.0
+    L(ao.outputs["AO"], inv.inputs[1])
+    nz = nt.nodes.new("ShaderNodeTexNoise"); nz.inputs["Scale"].default_value = patch_scale; nz.inputs["Detail"].default_value = 8
+    L(tc.outputs["Object"], nz.inputs["Vector"])
+    add = nt.nodes.new("ShaderNodeMath"); add.operation = "MULTIPLY_ADD"
+    add.inputs[1].default_value = amount * 0.8
+    L(nz.outputs["Fac"], add.inputs[0])
+    L(inv.outputs[0], add.inputs[2])
+    rp = nt.nodes.new("ShaderNodeMapRange")
+    rp.inputs["From Min"].default_value = 0.42
+    rp.inputs["From Max"].default_value = 0.62
+    L(add.outputs[0], rp.inputs["Value"])
+    # base colour: bronze <-> verdigris
+    mix = nt.nodes.new("ShaderNodeMix"); mix.data_type = "RGBA"
+    nz2 = nt.nodes.new("ShaderNodeTexNoise"); nz2.inputs["Scale"].default_value = 9.0; nz2.inputs["Detail"].default_value = 6
+    L(tc.outputs["Object"], nz2.inputs["Vector"])
+    bc = nt.nodes.new("ShaderNodeValToRGB")
+    bc.color_ramp.elements[0].color = (bronze[0] * 0.55, bronze[1] * 0.5, bronze[2] * 0.45, 1)
+    bc.color_ramp.elements[1].color = (*bronze, 1)
+    L(nz2.outputs["Fac"], bc.inputs["Fac"])
+    L(rp.outputs[0], mix.inputs["Factor"])
+    L(bc.outputs["Color"], mix.inputs["A"])
+    mix.inputs["B"].default_value = (*verd, 1)
+    L(mix.outputs["Result"], b.inputs["Base Color"])
+    # metal 1 -> 0 under patina, roughness low -> high
+    mt = nt.nodes.new("ShaderNodeMath"); mt.operation = "SUBTRACT"; mt.inputs[0].default_value = 1.0
+    L(rp.outputs[0], mt.inputs[1])
+    L(mt.outputs[0], b.inputs["Metallic"])
+    rr = nt.nodes.new("ShaderNodeMapRange")
+    rr.inputs["To Min"].default_value = rough[0]
+    rr.inputs["To Max"].default_value = rough[1]
+    L(rp.outputs[0], rr.inputs["Value"])
+    L(rr.outputs[0], b.inputs["Roughness"])
+    # hammered dimples + scratches
+    vo = nt.nodes.new("ShaderNodeTexVoronoi"); vo.feature = "F1"; vo.inputs["Scale"].default_value = hammer
+    L(tc.outputs["Object"], vo.inputs["Vector"])
+    bp = nt.nodes.new("ShaderNodeBump"); bp.inputs["Strength"].default_value = 0.35; bp.inputs["Distance"].default_value = 0.02
+    L(vo.outputs["Distance"], bp.inputs["Height"])
+    L(bp.outputs["Normal"], b.inputs["Normal"])
+    return m
+
+
+def curled_horn(k, base, out_dir, m, r0=0.09, L=0.55, curl=1.4, n=10, name="horn"):
+    """ram/boar-style curling horn from a chain of tapered segments (base = root point, out_dir = initial direction)"""
+    d = Vector(out_dir).normalized()
+    up = Vector((0, 0, 1))
+    ax = d.cross(up)
+    if ax.length < 1e-3:
+        ax = Vector((1, 0, 0))
+    ax.normalize()
+    from mathutils import Matrix
+    P, p = [], Vector(base)
+    seg = L / n
+    for i in range(n):
+        r = r0 * (1 - i / n) + 0.008
+        q = p + d * seg
+        c = k.cyl(f"{name}_{i}", r, seg * 1.15, (0, 0, 0), m, seg=10, r2=max(0.006, r0 * (1 - (i + 1) / n) + 0.008))
+        c.location = p
+        c.rotation_euler = d.to_track_quat("Z", "Y").to_euler()
+        P.append(c)
+        d = (Matrix.Rotation(curl / n, 3, ax) @ d).normalized()
+        p = q
+    return k.join(P, name)
+
+
+def lion_statue(k, loc, s=1.0, face=0.0, m=None, m_plinth=None, name="lion"):
+    """seated guardian lion (simha) on a plinth from primitives; faces -Y before rotation; ~2.2 m tall at s=1"""
+    P = []
+    if m_plinth is not None:
+        P.append(k.box(name + "_plinth", (1.4 * s, 2.0 * s, 0.9 * s), (0, 0, 0.45 * s), m_plinth))
+        P.append(k.box(name + "_cap", (1.6 * s, 2.2 * s, 0.12 * s), (0, 0, 0.96 * s), m_plinth))
+    z = 1.02 * s
+    P.append(k.sphere(name + "_haunch", 0.5 * s, (0, 0.45 * s, z + 0.4 * s), m, seg=16, scale=(1.0, 1.1, 0.8)))
+    P.append(k.sphere(name + "_chest", 0.45 * s, (0, -0.15 * s, z + 0.85 * s), m, seg=16, scale=(0.95, 0.8, 1.3)))
+    P.append(k.sphere(name + "_mane", 0.52 * s, (0, -0.3 * s, z + 1.4 * s), m, seg=16, scale=(1.1, 0.8, 1.05)))
+    P.append(k.sphere(name + "_head", 0.32 * s, (0, -0.62 * s, z + 1.42 * s), m, seg=16, scale=(0.95, 1.0, 0.9)))
+    P.append(k.sphere(name + "_snout", 0.2 * s, (0, -0.88 * s, z + 1.32 * s), m, seg=12, scale=(0.9, 0.9, 0.7)))
+    for sx in (-1, 1):
+        P.append(k.cyl(name + f"_leg{sx}", 0.13 * s, 0.85 * s, (sx * 0.25 * s, -0.5 * s, z), m, seg=10))
+        P.append(k.sphere(name + f"_paw{sx}", 0.16 * s, (sx * 0.25 * s, -0.6 * s, z + 0.06 * s), m, seg=10, scale=(1, 1.3, 0.6)))
+        P.append(k.sphere(name + f"_ear{sx}", 0.09 * s, (sx * 0.24 * s, -0.55 * s, z + 1.72 * s), m, seg=8))
+    P.append(k.cyl(name + "_tail", 0.06 * s, 0.9 * s, (0, 0.85 * s, z + 0.15 * s), m, seg=8, rot=(-30, 0, 0)))
+    o = k.join(P, name)
+    o.location = loc
+    o.rotation_euler = (0, 0, math.radians(face))
+    return o
+
+
+def hanging_banner(k, top, w, h, m, face=0.0, sway=0.25, seed=0, name="banner", n=8, m_pole=None):
+    """vertical cloth banner hanging from a crossbar at `top`, rippled by a sine wave (wind sway); faces -Y"""
+    import bmesh
+    rnd = random.Random(seed)
+    bm = bmesh.new()
+    cols, rows = 6, n
+    ph = rnd.uniform(0, 6.28)
+    V = []
+    for j in range(rows + 1):
+        row = []
+        t = j / rows
+        for i in range(cols + 1):
+            u = i / cols - 0.5
+            x = u * w
+            y = math.sin(u * 5.0 + ph + t * 2.0) * sway * 0.4 * (0.3 + t) + t * t * sway
+            row.append(bm.verts.new((x, y, -t * h)))
+        V.append(row)
+    for j in range(rows):
+        for i in range(cols):
+            bm.faces.new((V[j][i], V[j][i + 1], V[j + 1][i + 1], V[j + 1][i]))
+    o = k.mesh_obj(name, bm, m, smooth=True)
+    P = [o]
+    if m_pole is not None:
+        P.append(k.cyl(name + "_bar", 0.04, w * 1.2, (-w * 0.6, 0, 0.03), m_pole, seg=8, rot=(0, 90, 0)))
+    o = k.join(P, name) if len(P) > 1 else o
+    o.location = top
+    o.rotation_euler = (0, 0, math.radians(face))
+    return o
+
+
+def jag_stroke(k, pts, width, m, amp=0.08, seed=0, name="jag", up=(0, -1, 0)):
+    """jagged hand-drawn energy contour through pts: zigzag jitter perpendicular to the path, tapered ends"""
+    rnd = random.Random(seed)
+    upv = Vector(up).normalized()
+    out = []
+    P = [Vector(p) for p in pts]
+    for i, p in enumerate(P):
+        t = (P[min(i + 1, len(P) - 1)] - P[max(i - 1, 0)])
+        side = t.cross(upv).normalized() if t.length > 1e-6 else Vector((1, 0, 0))
+        out.append(p + side * amp * (1 if i % 2 else -1) * rnd.uniform(0.4, 1.0))
+    n = len(out)
+    ws = [width * min(1.0, 4 * (i / (n - 1)) * (1 - i / (n - 1)) + 0.15) for i in range(n)]
+    return k.ribbon(name, out, ws, m, up=tuple(upv))
+
+
+# ------------------------------------------------------------------ wave 13 helpers (REF-0328..0333)
+def flute_pose(h):
+    """Krishna's venu pose: both hands raised to the mouth, flute held out to his right (world -x for face=0).
+    Call after k.hero(..., pose_name="stand"); keys the pose."""
+    import bpy
+    from moves import arm
+    arm(h, "L", (0.25, -0.55, -0.75), (-0.75, -0.55, 0.45), (-0.9, -0.3, 0.1))
+    arm(h, "R", (0.55, -0.25, -0.75), (0.35, -0.75, 0.6), (0.8, -0.35, 0.1))
+    h.fingers("L", 25, spread=8); h.fingers("R", 25, spread=8)
+    h.turn("head", "Z", -10)
+    h.key_all(bpy.context.scene.frame_current)
+    bpy.context.view_layer.update()
+
+
+def flute(k, h, m, extra=0.18, name="flute"):
+    """bamboo flute through both hands, extended past the right hand; returns the object"""
+    l = bone_pt(h, ["hand_fk.L"], "tail") or bone_pt(h, ["hand.L"], "tail")
+    r = bone_pt(h, ["hand_fk.R"], "tail") or bone_pt(h, ["hand.R"], "tail")
+    if l is None or r is None:
+        return None
+    d = (r - l).normalized()
+    p0, p1 = l - d * 0.12, r + d * extra
+    o = k.cyl(name, 0.014, (p1 - p0).length, (0, 0, 0), m, seg=10)
+    o.location = p0
+    o.rotation_euler = d.to_track_quat("Z", "Y").to_euler()
+    return o
+
+
+def serpent_neck(k, pts, radii, m, name="neck", seg=14):
+    """thick tapered serpent body through pts (list of Vectors) with radii per point: cones + joint spheres, joined"""
+    P = []
+    for i in range(len(pts) - 1):
+        a, b = Vector(pts[i]), Vector(pts[i + 1])
+        d = b - a
+        c = k.cyl(f"{name}_s{i}", radii[i], d.length, (0, 0, 0), m, seg=seg, r2=radii[i + 1])
+        c.location = a
+        c.rotation_euler = d.to_track_quat("Z", "Y").to_euler()
+        P.append(c)
+        P.append(k.sphere(f"{name}_j{i}", radii[i + 1], tuple(b), m, seg=seg))
+    return k.join(P, name)
+
+
+def naga_hood(k, base, top, r, m, belly_m, eye_m, face_to, name="hood", seed=0):
+    """one cobra head: neck from base to top (Vectors), a wide flat hood fanned behind the head, a pale belly plate
+    on the front, a blunt head leaning forward with two glowing slit eyes. Faces face_to. Returns (body, eyes)."""
+    base, top = Vector(base), Vector(top)
+    neck = serpent_neck(k, [base, base.lerp(top, 0.35) + Vector((0, 0.3 * r, 0)), base.lerp(top, 0.75), top],
+                        [r * 0.8, r * 0.7, r * 0.6, r * 0.55], m, name=name + "_neck")
+    fwd = (Vector(face_to) - top)
+    fwd.z = 0
+    fwd = fwd.normalized()
+    hood = k.sphere(name + "_hood", 1.0, (0, 0, 0), m, seg=24, scale=(r * 1.8, r * 0.3, r * 2.1))
+    belly = k.sphere(name + "_belly", 1.0, (0, 0, 0), belly_m, seg=16, scale=(r * 0.7, r * 0.2, r * 1.5))
+    head = k.sphere(name + "_head", 1.0, (0, 0, 0), m, seg=18, scale=(r * 0.95, r * 1.5, r * 0.6))
+    rot = fwd.to_track_quat("-Y", "Z")
+    hood.location = top + Vector((0, 0, r * 1.3)) - fwd * r * 0.3
+    hood.rotation_euler = rot.to_euler()
+    belly.location = top + Vector((0, 0, r * 0.9)) + fwd * r * 0.05
+    belly.rotation_euler = rot.to_euler()
+    hc = top + Vector((0, 0, r * 2.5)) + fwd * r * 0.9
+    head.location = hc
+    head.rotation_euler = rot.to_euler()
+    side = fwd.cross(Vector((0, 0, 1))).normalized()
+    eyes = []
+    for sx in (-1, 1):
+        e = k.sphere(f"{name}_eye{sx}", r * 0.16, tuple(hc + side * sx * r * 0.5 + fwd * r * 0.9 + Vector((0, 0, r * 0.4))),
+                     eye_m, seg=10, scale=(1.0, 0.6, 0.45))
+        eyes.append(e)
+    body = k.join([neck, hood, belly, head], name)
+    return body, k.join(eyes, name + "_eyes")
+
+
+def peacock_feather(k, base, h=0.32, lean=(0.15, 0.05), name="feather"):
+    """small emerald/blue peacock feather with an eye, standing up from base (crown)"""
+    base = Vector(base)
+    tip = base + Vector((lean[0] * h, lean[1] * h, h))
+    vane = k.ribbon(name + "_vane", [base, base.lerp(tip, 0.6), tip], [0.01, 0.07, 0.03],
+                    k.mat(name + "_vm", (0.05, 0.4, 0.2), 0.4, emit=(0.05, 0.4, 0.2), emit_strength=0.5), up=(0, 1, 0))
+    eye = k.sphere(name + "_eye", 0.03, tuple(base.lerp(tip, 0.82) + Vector((0, -0.01, 0))),
+                   k.mat(name + "_em", (0.02, 0.1, 0.6), 0.3, emit=(0.05, 0.2, 0.9), emit_strength=1.0), seg=8, scale=(1, 0.4, 1.3))
+    return k.join([vane, eye], name)
+
+
+def drawn_bow(k, h, tag_name="arjuna"):
+    """attach the Gandiva bow to a bow_full_draw hero, string drawn to his hand; returns (grip, string_point) Vectors"""
+    import bpy
+    import moves
+    from bows import Bow
+    f = bpy.context.scene.frame_current
+    bow = Bow.gandiva(); bow.attach(h); bow.draw_to(moves.bow_string_point(h), f)
+    k.tag(bow.obj, tag_name)
+    bpy.context.view_layer.update()
+    return Vector(bow.grip_world()), Vector(moves.bow_string_point(h))
+
+
 def sss_feather_mat(k, name, color=(0.35, 0.14, 0.1), sss_radius=(1.0, 0.42, 0.22), sss_weight=0.75, rough=0.38):
     """Principled BSDF with thin-sheet subsurface scattering for backlit feathers."""
     m = k.mat(name, color, rough=rough, metal=0.0, spec=0.45)
@@ -197,114 +1038,6 @@ def sss_feather_mat(k, name, color=(0.35, 0.14, 0.1), sss_radius=(1.0, 0.42, 0.2
         if key in b.inputs:
             b.inputs[key].default_value = val
     return m
-
-
-def feather_wing(k, loc, span=4.5, side=1, m=None, rot=(0, 0, 0), flap=15.0, name="wing", primaries=14, secondaries=10):
-    """Sculpted wing with overlapping primary & secondary feathers along a curved leading-edge bone."""
-    import bmesh
-    bm = bmesh.new()
-    # primary + secondary feathers arranged from root (t=0) to wingtip (t=1)
-    total = secondaries + primaries
-    for i in range(total):
-        t = i / max(1, total - 1)
-        x = side * (0.25 + t * span)
-        y_lead = -0.35 * math.sin(math.pi * t * 0.7)
-        z_camber = math.sin(math.radians(flap)) * t * span * 0.35 + 0.12 * math.sin(math.pi * t)
-        # feather length & sweep increase toward primaries then taper at tip (trail toward +Y tail)
-        flen = (1.35 + 1.15 * math.sin(math.pi * min(1.0, t * 1.1))) * (span / 4.5)
-        fwidth = (0.22 - 0.08 * t) * (span / 4.5)
-        splay = side * (0.05 + 0.42 * max(0.0, (t - 0.45) / 0.55))
-        dir_v = Vector((splay, 1.0 - 0.2 * t, -0.08 * (1 - t))).normalized()
-        perp = Vector((dir_v.y, -dir_v.x, 0.0)).normalized()
-        root = Vector((x, y_lead, z_camber))
-        # 4-segment curved feather blade with slight overlap stagger
-        z_off = (i % 3) * 0.012
-        rows = []
-        for j in range(5):
-            u = j / 4.0
-            w = fwidth * math.sin(math.pi * (0.15 + 0.8 * u)) * (1.0 - 0.35 * u)
-            p = root + dir_v * (flen * u) + Vector((0, 0, z_off - 0.06 * u * u))
-            rows.append((bm.verts.new(p - perp * w), bm.verts.new(p + perp * w)))
-        for j in range(4):
-            bm.faces.new((rows[j][0], rows[j][1], rows[j + 1][1], rows[j + 1][0]))
-    o = k.mesh_obj(name, bm, m, smooth=True)
-    o.location = loc
-    o.rotation_euler = [math.radians(a) for a in rot]
-    return o
-
-
-def bird_silhouette(k, loc, span=0.9, m=None, rot=(0, 0, 0), flap=0.25, name="bird"):
-    """Lightweight V-wing bird mesh for dense flocks and celestial trails."""
-    import bmesh
-    bm = bmesh.new()
-    s = span * 0.5
-    pts = [
-        (0, -0.28 * s, 0.02 * s),
-        (0, 0.32 * s, -0.02 * s),
-        (-0.45 * s, 0.02 * s, flap * 0.28 * s),
-        (-1.0 * s, 0.22 * s, flap * 0.12 * s),
-        (0.45 * s, 0.02 * s, flap * 0.28 * s),
-        (1.0 * s, 0.22 * s, flap * 0.12 * s),
-        (-0.18 * s, 0.36 * s, -0.02 * s),
-        (0.18 * s, 0.36 * s, -0.02 * s),
-    ]
-    vs = [bm.verts.new(p) for p in pts]
-    bm.faces.new((vs[0], vs[2], vs[1]))
-    bm.faces.new((vs[0], vs[1], vs[4]))
-    bm.faces.new((vs[2], vs[3], vs[1]))
-    bm.faces.new((vs[4], vs[1], vs[5]))
-    bm.faces.new((vs[1], vs[6], vs[7]))
-    o = k.mesh_obj(name, bm, m)
-    o.location = loc
-    o.rotation_euler = [math.radians(a) for a in rot]
-    return o
-
-
-def garuda_figure(k, loc, wing_m, body_m, gold_m=None, face=0.0, flap=16.0, bank=(12, -10, 0), name="garuda"):
-    """Colossal mythic Garuda: eagle-crowned warrior torso, tail fan, and twin articulated SSS feather wings."""
-    P = [
-        k.sphere(name + "_chest", 0.55, (0, 0, 0), body_m, seg=18, scale=(1.1, 0.75, 1.35)),
-        k.cyl(name + "_waist", 0.36, 0.9, (0, 0.2, -0.85), body_m, seg=14, r2=0.48, rot=(25, 0, 0)),
-        k.sphere(name + "_head", 0.28, (0, -0.22, 0.85), body_m, seg=16, scale=(0.85, 1.1, 1.05)),
-        k.cyl(name + "_beak", 0.11, 0.36, (0, -0.45, 0.82), gold_m or body_m, seg=8, r2=0.01, rot=(95, 0, 0)),
-        k.cyl(name + "_crest", 0.14, 0.52, (0, -0.1, 1.05), gold_m or body_m, seg=8, r2=0.02, rot=(-25, 0, 0)),
-    ]
-    for sx in (-1, 1):
-        P.append(k.cyl(name + f"_leg{sx}", 0.14, 1.15, (sx * 0.25, 0.45, -1.55), body_m, seg=10, r2=0.08, rot=(35, -6 * sx, 0)))
-        P.append(feather_wing(k, (sx * 0.3, 0.0, 0.28), span=4.8, side=sx, m=wing_m, rot=(0, -flap * sx * 0.3, 0),
-                              flap=flap, name=f"{name}_w{sx}"))
-    # broad tail fan
-    P.append(feather_wing(k, (0, 0.55, -0.95), span=1.5, side=1, m=wing_m, rot=(-20, 0, 72), flap=4, name=f"{name}_tl",
-                          primaries=6, secondaries=4))
-    P.append(feather_wing(k, (0, 0.55, -0.95), span=1.5, side=-1, m=wing_m, rot=(-20, 0, -72), flap=4, name=f"{name}_tr",
-                          primaries=6, secondaries=4))
-    g = k.join(P, name)
-    g.location = loc
-    g.rotation_euler = (math.radians(bank[0]), math.radians(bank[1]), math.radians(face + bank[2]))
-    return g
-
-
-def yantra_floor(k, center, r=3.2, glow_m=None, gold_m=None, name="yantra"):
-    """Sacred circular floor yantra: concentric rings, 8 lotus petals, and interlocking Sri-yantra triangles."""
-    P = []
-    for i, (rr, th, m) in enumerate(((r, 0.045, glow_m), (r * 0.86, 0.03, gold_m or glow_m),
-                                      (r * 0.62, 0.035, glow_m), (r * 0.28, 0.025, gold_m or glow_m))):
-        P.append(k.torus(f"{name}_ring{i}", rr, th, (0, 0, 0.02), m, seg=72, minor=6))
-    for i in range(8):
-        a = 2 * math.pi * i / 8
-        pts = [(math.cos(a - 0.22) * r * 0.63, math.sin(a - 0.22) * r * 0.63, 0.02),
-               (math.cos(a) * r * 0.85, math.sin(a) * r * 0.85, 0.025),
-               (math.cos(a + 0.22) * r * 0.63, math.sin(a + 0.22) * r * 0.63, 0.02)]
-        P.append(k.ribbon(f"{name}_pet{i}", pts, [0.035, 0.055, 0.035], glow_m, up=(0, 0, 1)))
-    for t in range(4):
-        rot_a = math.pi * (0.5 if t % 2 == 0 else -0.5)
-        rr = r * (0.58 - t * 0.09)
-        pts = [(math.cos(rot_a + 2 * math.pi * j / 3) * rr, math.sin(rot_a + 2 * math.pi * j / 3) * rr, 0.025) for j in range(4)]
-        P.append(k.ribbon(f"{name}_tri{t}", pts, [0.03] * 4, gold_m or glow_m, up=(0, 0, 1)))
-    y = k.join(P, name)
-    y.location = center
-    y.visible_shadow = False
-    return y
 
 
 def lightning_bolt(k, p0, p1, m, segments=12, jitter=0.35, width=0.09, seed=0, forks=3, name="bolt"):
@@ -332,52 +1065,6 @@ def lightning_bolt(k, p0, p1, m, segments=12, jitter=0.35, width=0.09, seed=0, f
     return o
 
 
-def starburst(k, center, r_outer=4.5, r_inner=0.7, n_spikes=26, m=None, seed=0, face_to=(0, -8, 2), name="starburst"):
-    """Jagged anime impact-frame radial shockwave mesh."""
-    import bmesh
-    rnd = random.Random(seed)
-    bm = bmesh.new()
-    c = bm.verts.new((0, 0, 0))
-    ring = []
-    for i in range(n_spikes * 2):
-        a = 2 * math.pi * i / (n_spikes * 2)
-        rr = (r_outer * rnd.uniform(0.65, 1.25)) if i % 2 == 0 else (r_inner * rnd.uniform(0.75, 1.25))
-        ring.append(bm.verts.new((math.cos(a) * rr, rnd.uniform(-0.15, 0.15), math.sin(a) * rr)))
-    for i in range(len(ring)):
-        bm.faces.new((c, ring[i], ring[(i + 1) % len(ring)]))
-    o = k.mesh_obj(name, bm, m)
-    o.location = center
-    o.rotation_euler = (Vector(face_to) - Vector(center)).to_track_quat("-Y", "Z").to_euler()
-    o.visible_shadow = False
-    return o
-
-
-def crack_web(k, center, r=5.0, rays=10, segs=8, m=None, seed=0, name="cracks"):
-    """Dark spiderwebbing shadow fissures radiating across stone."""
-    rnd = random.Random(seed)
-    c = Vector(center)
-    P = []
-    for i in range(rays):
-        a = 2 * math.pi * i / rays + rnd.uniform(-0.18, 0.18)
-        pts, ws = [c], [0.14]
-        cur = c.copy()
-        for s in range(1, segs + 1):
-            a += rnd.uniform(-0.28, 0.28)
-            step = (r / segs) * rnd.uniform(0.85, 1.2)
-            cur = cur + Vector((math.cos(a) * step, math.sin(a) * step, 0))
-            pts.append(cur.copy())
-            ws.append(max(0.012, 0.13 * (1.0 - s / (segs + 0.5))))
-            if s in (2, 4, 6) and rnd.random() < 0.75:
-                ba = a + rnd.choice((-1, 1)) * rnd.uniform(0.45, 0.85)
-                bpts = [cur.copy(), cur + Vector((math.cos(ba) * r * 0.18, math.sin(ba) * r * 0.18, 0)),
-                        cur + Vector((math.cos(ba + 0.2) * r * 0.34, math.sin(ba + 0.2) * r * 0.34, 0))]
-                P.append(k.ribbon(f"{name}_b{i}_{s}", bpts, [0.06, 0.035, 0.008], m, up=(0, 0, 1)))
-        P.append(k.ribbon(f"{name}_r{i}", pts, ws, m, up=(0, 0, 1)))
-    o = k.join(P, name)
-    o.visible_shadow = False
-    return o
-
-
 def kiritamukuta_crown(k, loc, gold_m, gem_m, scale=1.0, name="crown"):
     """Tapered classical Indian Kiritamukuta crown with tiered lotus bands and finial."""
     s = scale
@@ -396,71 +1083,8 @@ def kiritamukuta_crown(k, loc, gold_m, gem_m, scale=1.0, name="crown"):
     return c
 
 
-def pleated_dhoti_skirt(k, loc, silk_m, trim_m, scale=1.0, name="dhoti"):
-    """Classical fluted pleated silk dhoti folds and ornamental front sash."""
-    s = scale
-    P = []
-    # fluted vertical pleats around legs/hips
-    for i in range(18):
-        a = 2 * math.pi * i / 18
-        r_top = 0.20 * s + 0.015 * s * (1 if i % 2 == 0 else -1)
-        r_bot = 0.26 * s + 0.022 * s * (1 if i % 2 == 0 else -1)
-        p0 = (math.cos(a) * r_top, math.sin(a) * r_top * 0.72, 0.96 * s)
-        p1 = (math.cos(a) * r_bot, math.sin(a) * r_bot * 0.78, 0.22 * s)
-        P.append(k.ribbon(f"{name}_pl{i}", [p0, p1], [0.065 * s, 0.095 * s], silk_m, up=(math.cos(a), math.sin(a), 0)))
-    # central pleated front cascade + gold border trim
-    P.append(k.ribbon(name + "_front", [(0, -0.22 * s, 0.95 * s), (-0.02 * s, -0.28 * s, 0.55 * s), (0.01 * s, -0.31 * s, 0.16 * s)],
-                      [0.14 * s, 0.18 * s, 0.22 * s], silk_m, up=(0, -1, 0)))
-    P.append(k.ribbon(name + "_trim", [(-0.08 * s, -0.23 * s, 0.94 * s), (-0.11 * s, -0.32 * s, 0.16 * s)],
-                      [0.025 * s, 0.03 * s], trim_m, up=(0, -1, 0)))
-    d = k.join(P, name)
-    d.location = loc
-    return d
-
-
-def kneeling_mortal(k, loc, robe_m, skin_m, hair_m, face=0.0, scale=1.0, name="kunti"):
-    """Classical kneeling mortal figure with folded pranam hands looking upward."""
-    s = scale
-    P = [
-        k.cyl(name + "_knees", 0.24 * s, 0.32 * s, (0, 0.1 * s, 0.0), robe_m, seg=14, r2=0.18 * s, rot=(15, 0, 0)),
-        k.cyl(name + "_torso", 0.17 * s, 0.48 * s, (0, 0, 0.30 * s), robe_m, seg=14, r2=0.14 * s, rot=(10, 0, 0)),
-        k.sphere(name + "_head", 0.105 * s, (0, -0.05 * s, 0.88 * s), skin_m, seg=14, scale=(0.92, 0.95, 1.08)),
-        k.sphere(name + "_bun", 0.08 * s, (0, 0.06 * s, 0.94 * s), hair_m, seg=12),
-        k.ribbon(name + "_pallu", [(0.14 * s, -0.05 * s, 0.72 * s), (0.04 * s, -0.14 * s, 0.50 * s), (-0.12 * s, 0.08 * s, 0.22 * s)],
-                 [0.14 * s, 0.18 * s, 0.22 * s], robe_m, up=(0, -1, 0)),
-    ]
-    for sx in (-1, 1):
-        P.append(k.cyl(name + f"_uarm{sx}", 0.042 * s, 0.24 * s, (sx * 0.15 * s, -0.04 * s, 0.56 * s), skin_m, seg=8, rot=(-55, -22 * sx, 0)))
-        P.append(k.cyl(name + f"_farm{sx}", 0.036 * s, 0.22 * s, (sx * 0.08 * s, -0.22 * s, 0.58 * s), skin_m, seg=8, rot=(35, 28 * sx, 0)))
-    P.append(k.sphere(name + "_pranam", 0.055 * s, (0, -0.26 * s, 0.72 * s), skin_m, seg=10, scale=(0.6, 0.9, 1.35)))
-    o = k.join(P, name)
-    o.location = loc
-    o.rotation_euler = (0, 0, math.radians(face))
-    return o
-
-
-def temple_bell(k, loc, bronze_m, scale=1.0, name="bell"):
-    """Colossal carved bronze temple bell with ornamental rings, clapper, and chain."""
-    s = scale
-    P = [
-        k.cyl(name + "_chain", 0.08 * s, 2.2 * s, (0, 0, 2.8 * s), bronze_m, seg=10),
-        k.cyl(name + "_crown", 0.45 * s, 0.65 * s, (0, 0, 2.2 * s), bronze_m, seg=20, r2=0.22 * s),
-        k.cyl(name + "_upper", 0.95 * s, 1.25 * s, (0, 0, 1.0 * s), bronze_m, seg=28, r2=0.48 * s),
-        k.cyl(name + "_skirt", 1.45 * s, 1.15 * s, (0, 0, -0.1 * s), bronze_m, seg=28, r2=0.96 * s),
-        k.torus(name + "_lip", 1.44 * s, 0.11 * s, (0, 0, -0.1 * s), bronze_m, seg=40, minor=10),
-        k.torus(name + "_band1", 0.96 * s, 0.07 * s, (0, 0, 1.0 * s), bronze_m, seg=36, minor=8),
-        k.torus(name + "_band2", 1.22 * s, 0.06 * s, (0, 0, 0.45 * s), bronze_m, seg=36, minor=8),
-        k.cyl(name + "_clap_rod", 0.06 * s, 1.5 * s, (0, 0, -0.7 * s), bronze_m, seg=10),
-        k.sphere(name + "_clapper", 0.24 * s, (0, 0, -0.65 * s), bronze_m, seg=14),
-    ]
-    b = k.join(P, name)
-    b.location = loc
-    return b
-
-
 def bronze_verdigris_mat(k, name="aged_bronze"):
     """PBR hammered bronze with teal-green verdigris oxidation in crevices."""
-    import bpy
     m = k.mat(name, (0.45, 0.30, 0.14), rough=0.45, metal=0.88)
     nt = m.node_tree
     b = nt.nodes["Principled BSDF"]
@@ -471,9 +1095,9 @@ def bronze_verdigris_mat(k, name="aged_bronze"):
     nz.inputs["Roughness"].default_value = 0.65
     ramp = nt.nodes.new("ShaderNodeValToRGB")
     ramp.color_ramp.elements[0].position = 0.36
-    ramp.color_ramp.elements[0].color = (0.11, 0.38, 0.32, 1.0)  # verdigris teal
+    ramp.color_ramp.elements[0].color = (0.11, 0.38, 0.32, 1.0)
     ramp.color_ramp.elements[1].position = 0.60
-    ramp.color_ramp.elements[1].color = (0.56, 0.38, 0.17, 1.0)  # hammered bronze
+    ramp.color_ramp.elements[1].color = (0.56, 0.38, 0.17, 1.0)
     mr = nt.nodes.new("ShaderNodeMapRange")
     mr.inputs["To Min"].default_value = 0.72
     mr.inputs["To Max"].default_value = 0.24
@@ -493,27 +1117,22 @@ def rakshasa_armor_kit(k, loc, bronze_m, sash_m, horn_m, face=0.0, scale=1.0, na
     """Cross-chest bronze harness, central carved medallion, asymmetric pauldron, horned helm, and crimson waist sash."""
     s = scale
     P = [
-        # Cross-chest harness straps + central carved medallion
         k.ribbon(name + "_strap1", [(-0.22 * s, -0.14 * s, 1.48 * s), (0.0, -0.18 * s, 1.24 * s), (0.20 * s, -0.13 * s, 1.02 * s)],
                  [0.065 * s, 0.075 * s, 0.065 * s], bronze_m, up=(0, -1, 0)),
         k.ribbon(name + "_strap2", [(0.22 * s, -0.14 * s, 1.48 * s), (0.0, -0.18 * s, 1.24 * s), (-0.20 * s, -0.13 * s, 1.02 * s)],
                  [0.065 * s, 0.075 * s, 0.065 * s], bronze_m, up=(0, -1, 0)),
         k.disc(name + "_med_disc", 0.11 * s, (0.0, -0.19 * s, 1.24 * s), bronze_m, rot=(85, 0, 0), seg=24),
         k.torus(name + "_med_rim", 0.11 * s, 0.022 * s, (0.0, -0.19 * s, 1.24 * s), bronze_m, rot=(85, 0, 0), seg=28, minor=8),
-        # Asymmetric sculpted left pauldron (overlapping bronze plates + spike)
         k.sphere(name + "_pauldron", 0.18 * s, (0.28 * s, 0.0, 1.48 * s), bronze_m, seg=18, scale=(1.15, 0.95, 0.72)),
         k.torus(name + "_pauldron_lip", 0.16 * s, 0.024 * s, (0.29 * s, 0.0, 1.44 * s), bronze_m, rot=(10, 28, 0), seg=24, minor=6),
         k.cyl(name + "_pauldron_spike", 0.03 * s, 0.16 * s, (0.36 * s, 0.0, 1.56 * s), bronze_m, seg=8, r2=0.004 * s, rot=(0, -35, 0)),
-        # Horned boar/serpent Rakshasa helm
         k.sphere(name + "_helm", 0.145 * s, (0.0, 0.0, 1.71 * s), bronze_m, seg=20, scale=(0.95, 1.05, 1.05)),
         k.torus(name + "_brow", 0.135 * s, 0.02 * s, (0.0, -0.02 * s, 1.67 * s), bronze_m, rot=(12, 0, 0), seg=24, minor=6),
-        # Crimson waist sash
         k.torus(name + "_sash_belt", 0.21 * s, 0.048 * s, (0.0, 0.0, 0.98 * s), sash_m, seg=28, minor=8),
         k.ribbon(name + "_sash_drop", [(-0.08 * s, -0.20 * s, 0.96 * s), (-0.11 * s, -0.23 * s, 0.56 * s), (-0.13 * s, -0.25 * s, 0.34 * s)],
                  [0.11 * s, 0.13 * s, 0.14 * s], sash_m, up=(0, -1, 0)),
     ]
     for sx in (-1, 1):
-        # Curved boar/serpent horns
         h_pts = [(sx * 0.11 * s, -0.01 * s, 1.74 * s), (sx * 0.24 * s, 0.03 * s, 1.84 * s), (sx * 0.28 * s, -0.05 * s, 1.97 * s)]
         P.append(k.ribbon(f"{name}_horn{sx}", h_pts, [0.055 * s, 0.035 * s, 0.008 * s], horn_m, up=(0, 1, 0)))
     o = k.join(P, name)
@@ -552,7 +1171,6 @@ def gripping_hand_arm(k, loc, skin_m, bracer_m, sleeve_m, rot=(0, 0, 0), scale=1
         k.box(name + "_palm", (0.13 * s, 0.11 * s, 0.055 * s), (0.08 * s, 0.0, 0.0), skin_m),
         k.sphere(name + "_sh_pad", 0.16 * s, (-0.52 * s, 0.0, 0.04 * s), sleeve_m, seg=14, scale=(1.1, 1.0, 0.85)),
     ]
-    # 4 curled fingers gripping forward & 1 opposing thumb
     for i, yy in enumerate((-0.042, -0.014, 0.014, 0.042)):
         P.append(k.cyl(f"{name}_f{i}a", 0.018 * s, 0.075 * s, (0.14 * s, yy * s, 0.0), skin_m, seg=8, r2=0.015 * s, rot=(0, 82, 0)))
         P.append(k.cyl(f"{name}_f{i}b", 0.015 * s, 0.065 * s, (0.20 * s, yy * s, -0.01 * s), skin_m, seg=8, r2=0.012 * s, rot=(0, 145, 0)))
@@ -566,24 +1184,20 @@ def gripping_hand_arm(k, loc, skin_m, bracer_m, sleeve_m, rot=(0, 0, 0), scale=1
 def royal_devi_portrait(k, loc, silk_m, blouse_m, skin_m, gold_m, pearl_m, bangle_m, hair_m, name="devi"):
     """Sculpted classical royal woman portrait bust: crimson zari saree, emerald blouse, bangles, pearl nath, crown."""
     P = [
-        # Torso & emerald blouse + crimson zari saree drape
         k.cyl(name + "_waist", 0.16, 0.28, (0, 0, 0.92), blouse_m, seg=18, r2=0.19),
         k.sphere(name + "_chest", 0.21, (0, -0.02, 1.20), blouse_m, seg=20, scale=(1.08, 0.78, 0.95)),
         k.ribbon(name + "_saree_drape", [(-0.22, 0.04, 1.36), (-0.06, -0.18, 1.18), (0.14, -0.19, 1.02), (0.24, 0.02, 0.88)],
                  [0.16, 0.20, 0.22, 0.24], silk_m, up=(0, -1, 0)),
         k.ribbon(name + "_zari_border", [(-0.18, 0.03, 1.37), (-0.02, -0.19, 1.20), (0.18, -0.20, 1.04)],
                  [0.035, 0.04, 0.04], gold_m, up=(0, -1, 0)),
-        # Neck, head, flowing dark hair
         k.cyl(name + "_neck", 0.058, 0.14, (0, 0, 1.34), skin_m, seg=14, r2=0.052),
         k.sphere(name + "_head", 0.115, (0, -0.01, 1.54), skin_m, seg=24, scale=(0.88, 0.96, 1.10)),
         k.sphere(name + "_hair", 0.135, (0.01, 0.04, 1.55), hair_m, seg=18, scale=(1.05, 1.05, 1.18)),
         k.ribbon(name + "_hair_flow", [(0.08, 0.06, 1.52), (0.20, 0.08, 1.28), (0.28, 0.10, 0.98)], [0.16, 0.20, 0.22], hair_m, up=(0, -1, 0)),
-        # Sculpted gold crown + necklaces + pearl nath nose ring + jhumkas
         kiritamukuta_crown(k, (0.0, -0.01, 1.63), gold_m, k.mat(name + "_ruby", (0.85, 0.10, 0.12), 0.2), scale=0.95, name=name + "_crown"),
         k.torus(name + "_choker", 0.072, 0.014, (0, -0.01, 1.38), gold_m, rot=(18, 0, 0), seg=24, minor=6),
         k.torus(name + "_haram", 0.115, 0.016, (0, -0.04, 1.28), gold_m, rot=(32, 0, 0), seg=28, minor=6),
         k.torus(name + "_nath", 0.024, 0.004, (-0.028, -0.108, 1.515), pearl_m, rot=(0, 82, 12), seg=20, minor=6),
-        # Raised left forearm & glass green bangles
         k.cyl(name + "_uarmL", 0.044, 0.26, (0.20, -0.02, 1.16), blouse_m, seg=10, rot=(18, -28, 0)),
         k.cyl(name + "_farmL", 0.036, 0.25, (0.29, -0.10, 1.26), skin_m, seg=10, rot=(-16, 14, 0)),
         k.sphere(name + "_handL", 0.042, (0.26, -0.15, 1.52), skin_m, seg=10, scale=(0.75, 0.5, 1.3)),
@@ -606,11 +1220,9 @@ def rakshasa_maw_claws(k, loc, skin_m, tusk_m, horn_m, scale=1.0, rot=(0, 0, 0),
         k.sphere(name + "_brow", 0.65 * s, (0, -0.45 * s, 1.15 * s), skin_m, seg=14, scale=(1.35, 0.8, 0.55)),
     ]
     for sx in (-1, 1):
-        # Ivory tusks + curved horns
         P.append(k.cyl(name + f"_tusk{sx}", 0.11 * s, 0.75 * s, (sx * 0.46 * s, -0.82 * s, 0.38 * s), tusk_m, seg=10, r2=0.01 * s, rot=(-38, 12 * sx, 0)))
         P.append(k.ribbon(name + f"_horn{sx}", [(sx * 0.55 * s, 0.0, 1.1 * s), (sx * 1.1 * s, 0.2 * s, 1.45 * s), (sx * 1.3 * s, -0.1 * s, 1.9 * s)],
                           [0.18 * s, 0.11 * s, 0.02 * s], horn_m, up=(0, 1, 0)))
-        # Lunging giant clawed hand reaching forward/up
         P.append(k.cyl(name + f"_arm{sx}", 0.28 * s, 1.8 * s, (sx * 1.35 * s, -0.3 * s, 0.3 * s), skin_m, seg=12, r2=0.22 * s, rot=(55, -24 * sx, 0)))
         P.append(k.sphere(name + f"_palm{sx}", 0.35 * s, (sx * 1.15 * s, -1.35 * s, 1.35 * s), skin_m, seg=12))
         for c in range(3):

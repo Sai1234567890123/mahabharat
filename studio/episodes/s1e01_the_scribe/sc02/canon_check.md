@@ -74,6 +74,24 @@ Status: **v2 draft (Claude, 2026-12-11)**. Re-verified shot by shot against Gang
 - [ ] Screen direction: army and chariot LEFT to RIGHT; in scene 09 Dushmanta LEFT facing right, Shakuntala RIGHT facing left.
 - [ ] No text in frame; dialogue only as edit subtitles.
 
+## Layout re-check (prasanna agent, 2026-12-11, layout v1)
+
+The layout (`layout.md`, `layout_sc02.py`) was checked against the verdicts above. No verdict changes. Points the
+layout makes concrete:
+
+- **H08 (8693-8740):** staged with the minister and the priest walking a pace behind the king, and three seated
+  Brahmanas at the homa altar (chanting, japa and homa). Asylum full, as Ganguli has it; only Kanwa's own abode is empty.
+- **H09 (8752-8756):** the king is alone in frame; minister and priest are not in the shot (he "left even them").
+- **H10 (8756-8764):** Shakuntala walks out of Kanwa's hut door, on frame right. Not from behind a tree.
+- **Kanwa's asylum is the sc01 hermitage set, redressed.** It already has what Ganguli lists here: the Malini, deer,
+  sacred fire, kusa huts (8650-8680). But the same set also plays Vyasa's hermitage in sc01, in the same episode.
+  To keep the two places apart the layout adds Kanwa's own hut on the right, and `layout.md` asks P2 for a Kanwa
+  dressing (more huts, the "carpet of flowers", no scribe props). Until then, sc01's mats, palm-leaf bundles and
+  Ganesha's scribe board still show near the altar in H08; they read as the Brahmanas' seats for now.
+- **H05 "attended by a single follower" (8609):** the card has no characters; the shot is `ai` and the king is
+  too small to matter. No change.
+- **Tigers in scene 08:** none in frame (checklist kept).
+
 ## Sign-off (sai)
 
 - [ ] Shot list, order and verdicts for scenes 07-09.

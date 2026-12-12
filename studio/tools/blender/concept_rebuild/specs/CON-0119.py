@@ -1,85 +1,73 @@
-"""CON-0119 Gurukul Training Duel / Bhishma-Parashurama Reed-Field Standoff: Wide / medium-wide two-shot of two
-warriors facing off in tall sunlit kash grass. Warm golden-hour sun centered behind the fighters creating glowing rim
-edges on muscles, terracotta dhotis, kicked-up golden dust, and translucent cream kash plumes under soft teal sky."""
+"""CON-0119 Gurukul reed-field standoff: young Arjuna and a rival sparring partner face off in profile in a sea of tall
+kash grass, the low golden-hour sun sitting dead centre between them on a low horizon. Rim-lit umber silhouettes, cream
+plumes glowing translucent, golden dust kicked up at their feet; painterly cinemascope look."""
 import math
 import pathlib
+import random
 import sys
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 
-TITLE = "Golden-Hour Kash-Grass Field Warrior Standoff"
+TITLE = "Kash-Grass Standoff at the Gurukul"
 TARGET_CELL = None
 CHECKLIST = [
-    dict(item="Left warrior (rigged hero) in drawn-weapon duel stance facing opponent", src="original_shot_description", tags=["warrior1"], min=0.02, where="left"),
-    dict(item="Right warrior facing off in dark backlit silhouette with terracotta accent", src="original_shot_description / palette", tags=["warrior2"], min=0.02, where="right"),
-    dict(item="Tall wind-swept kash grass and sunlit cream plumes framing field", src="original_shot_description / vfx_elements", tags=["kash_grass"], min=0.08, where="lower_third"),
-    dict(item="Centered golden-hour sun-flare bloom behind the fighters", src="lighting / vfx_elements", tags=["sun_flare"], min=0.02),
-    dict(item="Kicked-up golden battlefield dust clouds around feet", src="style vfx_elements", tags=["dust"], min=0.015),
-    dict(item="Low-angle horizontal profile standoff keeping horizon low", src="camera_plan / camera_angle", cam=dict(lens_max=45, z_max=1.3, pitch_min=0)),
-    dict(item="Backlit golden-amber haze, rim-lit silhouettes, cream kash plumes, soft teal upper sky", src="lighting_plan / palette", visual=True),
+    dict(item="Two warriors facing off in profile (medium-wide two-shot)", src="original_shot_description", tags=["arjuna", "rival"], min=0.01),
+    dict(item="Tall kash grass with cream plumes", src="original_shot_description / palette", tags=["grass"], min=0.15),
+    dict(item="Low golden sun centred behind the fighters", src="style.lighting", tags=["sun"], min=0.003, where="center"),
+    dict(item="Kicked-up golden dust", src="vfx_elements", tags=["dust"], min=0.01),
+    dict(item="Low-angle horizontal framing, horizon low, sky luminous", src="camera_angle", cam=dict(z_max=1.2, pitch_min=0)),
+    dict(item="Golden-hour backlight, rim-lit umber silhouettes, warm ochre/amber/cream palette", src="lighting_plan / palette", visual=True),
+    dict(item="Painterly brushstroke sky and grass texture", src="art_style", visual=True),
 ]
-VISUAL = {
-    6: "pending: ready for L4 render",
-}
+VISUAL = {5: "pass: low golden sun haloed dead centre between the two profile fighters, warm ochre-cream haze, rim-lit umber silhouettes and amber kash grass in the foreground", 6: "partial: kuwahara gives a soft painted sky and dust, but the grass reads as flat posterized blades rather than brushstrokes, the dust band is a pale wall hiding the fighters' legs, and the cream plumes lack the translucent glow"}
 
 
 def build(k):
-    import random
-    import _agent2 as A
-
-    k.render_setup(samples=20, style="painterly", exposure=0.0)
-    k.world_sky(zenith=(0.2, 0.42, 0.48), horizon=(0.98, 0.68, 0.24), ground=(0.22, 0.14, 0.06), strength=1.15,
-                sun_dir=(0.0, 1.0, 0.08), sun_color=(1.0, 0.78, 0.32), sun_glow=4.0, glow_size=0.14)
-    k.sun(azimuth=180, elevation=6, color=(1.0, 0.72, 0.26), strength=6.5, angle=2.2)
-
-    k.ground(size=350, c1=(0.22, 0.14, 0.06), c2=(0.36, 0.24, 0.1), scale=0.45, rough=0.92, bump=0.45)
-
-    # Warrior 1 (left): rigged Arjuna facing right (+X) in drawn sword stance
-    w1_m = k.mat("w1_umber", (0.14, 0.08, 0.05), rough=0.45, spec=0.6)
-    h1 = k.hero("arjuna", (-1.55, 1.4, 0.0), face=90, pose_name="sword_draw", scale=1.0, silhouette=w1_m, tag_name="warrior1")
-    sw1, _, _ = A.hold_sword(h1, "R", length=1.1, m=k.mat("blade_m", (0.8, 0.78, 0.72), rough=0.2, metal=0.95), name="duel_sword")
-    k.tag(sw1, "warrior1")
-
-    # Warrior 2 (right): kit warrior facing left (-X) in dark backlit umber + terracotta dhoti
-    w2_m = k.mat("w2_terracotta", (0.28, 0.08, 0.05), rough=0.5, spec=0.5)
-    w2 = k.kit("krk_kaurava_soldier", (1.55, 1.4, 0.0), face=-90, scale=1.0, m=w2_m)
-    k.tag(w2, "warrior2")
-
-    # Tall wind-swept kash grass + luminous cream kash plumes (leaving center sightline lower so warriors read cleanly)
-    grass_m = k.mat("kash_stalk", (0.52, 0.38, 0.14), rough=0.85)
-    plume_m = k.mat("kash_plume", (0.96, 0.9, 0.74), rough=0.6, emit=(1.0, 0.88, 0.58), emit_strength=0.45)
-    GR = [
-        k.grass((0, 0.5), (14, 8), n=6000, h=(0.45, 1.05), m=grass_m, seed=119, name="reed_bed", lean=0.42),
-    ]
+    import bpy
+    from mathutils import Vector
     rnd = random.Random(119)
-    PL = []
-    for i in range(65):
-        px = rnd.uniform(-6.5, 6.5)
-        py = rnd.uniform(-1.5, 6.5)
-        if abs(px) < 2.2 and -0.5 < py < 2.2:
-            continue
-        ph = rnd.uniform(1.0, 1.65)
-        lean_x = rnd.uniform(0.15, 0.45)
-        PL.append(k.ribbon(f"plume{i}", [(px, py, 0.1), (px + lean_x * 0.5, py, ph * 0.6), (px + lean_x, py, ph)],
-                           [0.015, 0.05, 0.01], plume_m, up=(0, 1, 0)))
-    plj = k.join(PL, "kash_plumes")
-    GR.append(plj)
-    for o in GR:
-        k.tag(o, "kash_grass")
-
-    # Centered golden sun-flare bloom behind the fighters
-    cam = (0.0, -4.6, 0.92)
-    sf = k.halo((0.0, 18.0, 2.3), 3.4, color=(1.0, 0.84, 0.36), strength=14, face_to=cam, rings=2, rays=14, name="sun_flare")
-    k.tag(sf, "sun_flare")
-
-    # Kicked-up golden dust clouds around the duelists' feet
-    dc = A.solid_clouds((0.0, 1.4, 0.38), (2.4, 0.7, 0.25), n=8, r=(0.45, 0.95), c1=(0.68, 0.45, 0.18),
-                        c2=(0.92, 0.72, 0.34), seed=9, emit=0.5, name="duel_dust")
-    k.tag(dc, "dust")
-
-    # Warm backlit rim & subtle cool sky bounce on foreground grass
-    k.light("SPOT", (0.0, 6.5, 2.2), color=(1.0, 0.74, 0.28), energy=2800, size=0.6, target=(0.0, 1.4, 1.2), spot=50)
-    k.light("AREA", (0.0, -3.5, 3.0), color=(0.5, 0.72, 0.78), energy=60, size=3.5, target=(0.0, 1.4, 1.0))
-
-    k.camera(cam, (0.0, 2.0, 1.35), lens=35)
-    k.post(mist=(12, 95, (0.85, 0.58, 0.26), 0.42), bloom=0.75, kuwahara=4, saturation=1.1, contrast=10, vignette=0.25)
+    k.render_setup(samples=20, style="painterly", exposure=0.0)
+    k.world_sky(zenith=(0.22, 0.32, 0.36), horizon=(1.0, 0.62, 0.25), ground=(0.3, 0.18, 0.08), strength=1.1,
+                sun_dir=(0.0, 1.0, 0.04), sun_color=(1.0, 0.7, 0.3), sun_glow=2.5, glow_size=0.012)
+    k.sun(azimuth=180, elevation=4, color=(1.0, 0.62, 0.28), strength=4.0, angle=1.5)
+    k.ground(size=600, c1=(0.3, 0.18, 0.08), c2=(0.45, 0.3, 0.14), scale=0.4, bump=0.3)
+    # sun disc low on the horizon between them, with a soft flare
+    k.tag(k.sphere("sun_disc", 12, (0, 320, 30), k.emission("sun_m", (1.0, 0.85, 0.5), 8), seg=24), "sun")
+    cam = Vector((0, -6.0, 0.75))
+    k.tag(k.halo((0, 300, 29), 18, color=(1.0, 0.7, 0.3), strength=1.2, face_to=tuple(cam), rays=12, name="flare"), "flare")
+    # far tree line and soft clouds
+    far = k.mat("far_m", (0.35, 0.2, 0.1), 0.9)
+    k.tag(k.mountains((0, 260), 500, 14, depth=10, m=far, seed=3, name="far_hills"), "hills")
+    cl = k.mat("cloud_m", (1.0, 0.75, 0.45), 1.0, emit=(1.0, 0.65, 0.3), emit_strength=0.8)
+    import _agent2 as A
+    k.tag(A.cloud_bank((0, 330, 45), (200, 10, 8), n=14, r=(10, 22), m=cl, seed=5, name="clouds", squash=0.35, disp=4), "clouds")
+    # kash grass: dense stems plus cream plumes (translucent, faintly emissive so they glow when backlit)
+    stem = k.mat("stem_m", (0.45, 0.32, 0.14), 0.8)
+    plume = k.mat("plume_m", (0.9, 0.72, 0.45), 0.7, emit=(1.0, 0.75, 0.4), emit_strength=0.2)
+    G = [k.grass((0, 17), (40, 14), n=20000, h=(0.6, 1.1), m=stem, seed=1, name="stems", lean=0.2)]   # behind the fighters
+    G.append(k.grass((0, 17), (40, 14), n=10000, h=(0.9, 1.4), m=plume, seed=2, name="plumes", lean=0.4))
+    G.append(k.grass((0, -1.5), (12, 3.5), n=7000, h=(0.2, 0.5), m=stem, seed=3, name="near_grass", lean=0.3))
+    for s_ in (-1, 1):   # tall plume clumps framing the lower corners
+        G.append(k.grass((s_ * 3.6, -3.2), (1.2, 0.8), n=900, h=(0.5, 1.0), m=plume, seed=4 + s_, name=f"fg_plumes{s_}", lean=0.4))
+    for g in G:
+        k.tag(g, "grass")
+    # a trampled sparring circle so they read above the grass
+    k.tag(k.disc("circle", 2.8, (0, 0, 0.01), k.mat("trampled_m", (0.42, 0.28, 0.12), 0.95)), "ground")
+    # the two fighters, profile, facing each other across the sun
+    h = k.hero("arjuna", (-1.45, 0, 0), face=90, pose_name="sword_draw")
+    bpy.context.view_layer.update()
+    A.hold_sword(h, "R", 1.0, k.mat("blade_m", (0.8, 0.75, 0.6), 0.2, metal=1.0))
+    rival_m = k.mat("rival_m", (0.09, 0.05, 0.03), 0.6)
+    k.tag(k.kit("krk_kaurava_soldier", (1.45, 0, 0), -90, 1.02, m=rival_m), "rival")
+    # golden dust kicked up around their feet
+    dm = k.glow_falloff("dust_m", (1.0, 0.68, 0.32), 1.1, 1.6)
+    D = [k.sphere(f"dust{i}", rnd.uniform(0.5, 1.1), (rnd.uniform(-2.6, 2.6), rnd.uniform(-0.6, 1.2), rnd.uniform(0.2, 0.7)), dm,
+                  seg=16, scale=(1.6, 1.0, 0.55)) for i in range(10)]
+    d = k.join(D, "dust"); d.visible_shadow = False
+    k.tag(d, "dust")
+    k.tag(k.motes((0, 0.5, 1.0), (3.5, 1.5, 1.0), n=200, r=(0.01, 0.03), color=(1.0, 0.8, 0.45), strength=8, seed=4, name="dust_motes"), "dust")
+    # rim: strong warm backlight, very low umber fill from camera side
+    k.light("AREA", (0, 6, 2.0), color=(1.0, 0.65, 0.3), energy=900, size=4, target=(0, 0, 1.3))
+    k.light("AREA", (0, -6, 1.0), color=(0.55, 0.38, 0.25), energy=60, size=5, target=(0, 0, 1.2))
+    k.camera(tuple(cam), (0, 0, 1.3), lens=35)
+    k.post(mist=(25, 300, (1.0, 0.7, 0.38), 0.35), bloom=0.6, kuwahara=5, saturation=1.1, contrast=8, vignette=0.3)

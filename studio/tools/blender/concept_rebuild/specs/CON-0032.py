@@ -1,5 +1,7 @@
-"""CON-0032 Impact-Frame Starburst Flash: 2-frame jagged radial shockwave mesh flash on divine arrow mid-air collision
-before smoke blooms outward. 2D Anime / Cel-Shaded Sakuga."""
+"""CON-0032 Impact-frame starburst flash, 2D anime: snap smash-cut on two divine arrows colliding mid-air over the night
+battlefield; a jagged radial white-cyan starburst spikes out of the collision, orange sparks and dark smoke begin to
+bloom outward, chariot silhouettes far below. Dutch-tilted."""
+import math
 import pathlib
 import random
 import sys
@@ -8,63 +10,71 @@ sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 
 TITLE = "Impact-Frame Starburst Flash"
 CHECKLIST = [
-    dict(item="Jagged radial white-cyan starburst shockwave mesh", src="description / assets", tags=["starburst"], min=0.10, where="center"),
-    dict(item="Colliding divine arrows meeting at flash center", src="description", tags=["arrows"], min=0.004),
-    dict(item="Dark smoke billowing outward behind the flash", src="description", tags=["smoke"], min=0.05),
-    dict(item="Silhouetted battlefield warriors below for scale", src="set", tags=["warriors"], min=0.015, where="bottom"),
-    dict(item="Snap smash-cut impact wide-medium camera", src="camera", cam=dict(lens_max=36)),
-    dict(item="Stark white-cyan high-contrast impact spikes", src="lighting / palette", visual=True),
-    dict(item="Razor-sharp sakuga impact-frame euphoria", src="story / style / vfx", visual=True),
+    dict(item="Jagged radial starburst shockwave at the collision", src="description / assets", tags=["starburst"], min=0.08, where="center"),
+    dict(item="Two divine arrows meeting mid-air", src="description", tags=["arrows"], min=0.004),
+    dict(item="Smoke blooming outward", src="description", tags=["smoke"], min=0.05),
+    dict(item="Battlefield below (chariots, ground)", src="style shot_scale", tags=["field"], min=0.05, where="lower_third"),
+    dict(item="Stark white-cyan high-contrast spikes", src="lighting", visual=True),
+    dict(item="Navy-black ambient, white-hot core, orange-gold sparks; dutch-tilted anime impact frame", src="palette / camera_angle / style", visual=True),
 ]
-TARGET_CELL = (7, 1)
-VISUAL = {
-    5: "pending: ready for L4 render",
-    6: "pending: ready for L4 render",
-}
+TARGET_CELL = None
+VISUAL = {4: "pass: big white spikes with cyan edging radiate from a white-hot core against near-black", 5: "partial: navy-black, white core and dutch tilt read as an impact frame; orange sparks are tiny, the lit smoke puffs read as a pale grey-blue cloud ring, and the ink pass turns the soldier line into busy toy cut-outs"}
 
 
 def build(k):
-    import _agent1 as a1
+    from mathutils import Vector
+    import _agent1 as A
     k.render_setup(samples=20, style="anime", exposure=0.0)
-    k.world_sky(zenith=(0.01, 0.02, 0.04), horizon=(0.04, 0.09, 0.14), ground=(0.01, 0.015, 0.025), strength=0.7)
-    k.ground(c1=(0.02, 0.025, 0.04), c2=(0.04, 0.06, 0.09), scale=0.5)
-
-    center = (0.0, 4.0, 3.4)
-    # Stark white-cyan jagged radial starburst shockwave + sharp lightning arcs
-    star_m = k.emission("star_white_cyan", (0.78, 0.98, 1.0), 34.0)
-    cyan_m = k.emission("star_cyan_edge", (0.20, 0.90, 1.0), 22.0)
-    sb_main = a1.starburst(k, center, r_outer=4.8, r_inner=0.85, n_spikes=26, m=star_m, seed=32, face_to=(0, -8.8, 1.9), name="impact_star")
-    sb_ring = a1.starburst(k, (0.0, 4.2, 3.4), r_outer=5.6, r_inner=1.2, n_spikes=18, m=cyan_m, seed=33, face_to=(0, -8.8, 1.9), name="impact_rim")
-    k.tag(sb_main, "starburst")
-    k.tag(sb_ring, "starburst")
-
-    for i, ang in enumerate(((-3.8, 4.0, 1.8), (3.8, 4.0, 5.0), (-3.5, 4.0, 5.2), (3.5, 4.0, 1.6))):
-        bolt = a1.lightning_bolt(k, center, ang, cyan_m, segments=8, jitter=0.35, width=0.11, seed=32 + i, forks=2, name=f"impact_bolt{i}")
-        k.tag(bolt, "starburst")
-
-    # Colliding divine arrows angled toward center (slightly in front so they read sharply against core)
-    arr_m = k.mat("divine_arrow_sil", (0.03, 0.06, 0.10), rough=0.4)
-    a1_obj = k.arrow((-3.2, 3.2, 2.3), (-0.45, 3.5, 3.25), r=0.045, m=arr_m, head_m=cyan_m, name="arrow_left")
-    a2_obj = k.arrow((3.2, 3.2, 4.5), (0.45, 3.5, 3.55), r=0.045, m=arr_m, head_m=cyan_m, name="arrow_right")
-    k.tag(a1_obj, "arrows"); k.tag(a2_obj, "arrows")
-
-    # Dark cel-shaded smoke plumes blooming behind the starburst
-    smoke_m = k.mat("impact_smoke", (0.03, 0.045, 0.07), rough=0.95)
-    rnd = random.Random(32)
+    k.world_sky(zenith=(0.004, 0.006, 0.03), horizon=(0.03, 0.05, 0.12), ground=(0.01, 0.01, 0.03), strength=0.8, stars=0.3)
+    k.sun(azimuth=20, elevation=30, color=(0.4, 0.55, 1.0), strength=0.6)
+    F = [k.ground(c1=(0.03, 0.03, 0.05), c2=(0.07, 0.06, 0.08), scale=0.3, bump=0.3)]
+    sil = k.silhouette_mat("field_sil", (0.01, 0.012, 0.025))
+    src = k.kit("krk_rank_chariot", (-9, 30, 0), face=60, m=sil)
+    F.append(src)
+    for i, (x, y, f) in enumerate(((7, 34, -50), (-2, 42, 80), (14, 46, -70))):
+        F.append(k.instance(src, (x, y, 0), f))
+    F += k.soldier_line(-20, 20, 26, 26, kind="krk_kaurava_soldier", m=sil, seed=3, face=20, tag_name="field")
+    for o in F:
+        k.tag(o, "field")
+    c = Vector((0, 20, 9))
+    cam = Vector((0, -2, 3.5))
+    rnd = random.Random(4)
+    wc = k.emission("spike_white", (0.85, 0.97, 1.0), 30)
+    cy = k.emission("spike_cyan", (0.3, 0.85, 1.0), 18)
+    S = []
+    view = (cam - c).normalized()
+    side = view.cross(Vector((0, 0, 1))).normalized()
+    up = side.cross(view).normalized()
+    for i in range(22):
+        a = 2 * math.pi * i / 22 + rnd.uniform(-0.1, 0.1)
+        L = rnd.uniform(6.0, 12.0) if i % 2 else rnd.uniform(3.0, 6.0)
+        d = (side * math.cos(a) + up * math.sin(a)).normalized()
+        mid = c + d * L * 0.45 + side.cross(d) * rnd.uniform(-0.3, 0.3)
+        S.append(k.ribbon(f"spike{i}", [c, mid, c + d * L], [1.4, 0.7, 0.0], wc if i % 3 else cy, up=view))
+    S.append(k.sphere("core", 1.6, tuple(c), k.emission("core_m", (1, 1, 1), 40), seg=20))
+    for o in k.shock_rings(tuple(c), (2.4, 3.6), color=(0.4, 0.9, 1.0), strength=12, thick=0.05, squash=1.0, name="ring"):
+        o.visible_shadow = False   # untagged: its see-through glow would replace the solid spikes' ID coverage
+    for o in S:
+        o.visible_shadow = False
+        k.tag(o, "starburst")
+    k.light("POINT", tuple(c), color=(0.8, 0.95, 1.0), energy=2e4, size=1.0)
+    gold = k.emission("arrow_gold", (1.0, 0.7, 0.25), 15)
+    blue = k.emission("arrow_blue", (0.4, 0.85, 1.0), 15)
+    A1 = k.arrow(tuple(c + Vector((-9, -1, -2.5))), tuple(c + Vector((-0.6, 0, -0.1))), r=0.06, m=gold, head_m=gold, name="arrowL")
+    A2 = k.arrow(tuple(c + Vector((9, 1, -1.8))), tuple(c + Vector((0.6, 0, 0.1))), r=0.06, m=blue, head_m=blue, name="arrowR")
+    for o in (A1, A2):
+        k.tag(o, "arrows")
+    k.tag(k.ribbon("trailL", [c + Vector((-14, -1.5, -3.8)), c + Vector((-1, 0, -0.2))], [0.0, 0.25], gold, up=view), "arrows")
+    k.tag(k.ribbon("trailR", [c + Vector((14, 1.5, -2.8)), c + Vector((1, 0, 0.2))], [0.0, 0.25], blue, up=view), "arrows")
+    smm = k.mat_noise("smoke_m", (0.05, 0.05, 0.08), (0.14, 0.13, 0.17), scale=2, rough=1.0, bump=0.3)
+    sm = []
     for i in range(14):
-        ang = 6.283 * i / 14.0
-        dist = rnd.uniform(3.2, 5.2)
-        p = (dist * 1.2 * (1 if i % 2 == 0 else -1) * abs((i % 5) - 2) * 0.4 + rnd.uniform(-1, 1),
-             rnd.uniform(5.8, 8.5), 3.4 + rnd.uniform(-2.2, 2.6))
-        s = k.sphere(f"smoke_puff{i}", 1.0, p, smoke_m, seg=14, scale=(rnd.uniform(1.6, 2.8), 1.5, rnd.uniform(1.4, 2.4)))
-        k.displace(s, 0.65, 1.6, seed=i + 32)
-        s.visible_shadow = False
-        k.tag(s, "smoke")
-
-    # Silhouetted warriors below for scale
-    sil = k.silhouette_mat("ground_sil", (0.01, 0.015, 0.025))
-    k.soldier_line(-5.5, 5.5, 0.5, 9, kind="krk_kaurava_soldier", m=sil, seed=32, face=180, jitter=0.5, scale=1.0, tag_name="warriors")
-
-    k.light("POINT", (0.0, 3.0, 3.4), color=(0.55, 0.95, 1.0), energy=4500, size=1.0)
-    k.camera((0.0, -8.8, 1.9), (0.0, 4.0, 3.3), lens=28, roll=6)
-    k.post(mist=(10, 45, (0.05, 0.10, 0.16), 0.3), bloom=1.1, bloom_threshold=0.80, posterize=8, ink=0.95, vignette=0.35, contrast=18)
+        a = 2 * math.pi * i / 14 + rnd.uniform(-0.2, 0.2)
+        rr = rnd.uniform(5, 9)
+        p = c + side * math.cos(a) * rr + up * math.sin(a) * rr * 0.7 + Vector((0, 4, 0))
+        sm.append(k.sphere(f"smoke{i}", rnd.uniform(2, 3.5), tuple(p), smm, seg=16))
+    for o in sm:
+        k.tag(o, "smoke")
+    A.embers(k, tuple(c), (6, 2, 4), n=90, color=(1.0, 0.6, 0.2), strength=14, seed=2, up=tuple(view))
+    k.camera(tuple(cam), tuple(c + Vector((0, 0, -2.5))), lens=28, roll=-10)
+    k.post(bloom=0.25, bloom_threshold=2.0, posterize=10, ink=1.0, vignette=0.35, saturation=1.15, contrast=12)

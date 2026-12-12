@@ -1,70 +1,100 @@
-"""REF-0378 Draupadi Swayamvaram arena and Surya-tejas bloom (9:16 vertical broadcast drama): saffron-and-gold
-robed Karna stepping beside the blue Matsya Yantra reflection pool inside a sandstone-and-gold royal courtyard as
-blinding solar-orange flares wash across the arena."""
-import math
-
-TITLE = "Swayamvara arena: Karna at the Matsya Yantra pool in blazing solar bloom"
-TARGET_CELL = (7, 3)
+"""REF-0378 Karna at the Swayamvara pool under a blinding Surya glow (vertical reel, live-action drama): a high-angle
+establishing view over the circular palace swayamvara arena - a sapphire-blue pool at the centre with the golden
+Matsya Yantra wheel turning on its pole above, crimson drapery and golden lotus throne discs behind the seated kings
+around the cool slate stone ring - as Karna stands at the pool's edge with the great bow and a blazing sun disc floods
+the upper frame with orange-gold bloom."""
+TITLE = "Karna at the Swayamvara pool, Matsya Yantra and solar bloom"
+TARGET_CELL = None
 CHECKLIST = [
-    dict(item="Saffron-and-gold robed Karna standing by the Swayamvar pool", src="middle_beats / palette", tags=["karna"], min=0.05, where="center"),
-    dict(item="Sapphire-blue circular Swayamvar water pool and golden Matsya Yantra center", src="start_beats / blender_tasks", tags=["matsya_pool"], min=0.10, where="bottom"),
-    dict(item="Ornate sandstone and gold royal Swayamvar courtyard colonnade", src="blender_tasks / palette", tags=["arena_arches"], min=0.16),
-    dict(item="Blinding golden-orange solar orb and Surya-tejas bloom washing over the frame", src="end_beats / vfx_elements", tags=["solar_bloom"], min=0.08, where="top"),
-    dict(item="High-angle to eye-level Swayamvar arena framing", src="camera_angle", cam=dict(lens_max=34, z_min=1.0, z_max=2.4, pitch_min=-4, pitch_max=10)),
-    dict(item="Intense warm golden-orange solar glow washing over saffron robes and sapphire pool", src="lighting / palette", visual=True),
+    dict(item="Karna at the pool edge with the bow", src="middle_beats / start_beats", tags=["karna"], min=0.01),
+    dict(item="Sapphire-blue Swayamvara pool", src="blender_tasks / palette", tags=["pool"], min=0.06),
+    dict(item="Golden Matsya Yantra wheel above the pool", src="blender_tasks / start_beats", tags=["yantra"], min=0.01),
+    dict(item="Blazing solar disc / flare", src="vfx / end_beats", tags=["sun"], min=0.01, where="upper_half"),
+    dict(item="Crimson drapery and golden lotus thrones with the royal suitors around the arena", src="palette / blender_tasks / middle_beats",
+         tags=["drapery", "suitors"], min=0.02),  # merged two items (drapery 0.03 + suitors 0.01) to keep 8 items
+    dict(item="High-angle establishing view of the pool", src="camera_angle", cam=dict(pitch_max=-20, z_min=6)),
+    dict(item="Cool blue-grey stone daylight overwhelmed by golden-orange solar glow", src="lighting", visual=True),
+    dict(item="Palette saffron gold, crimson, sapphire, slate, blinding white bloom; regal, radiant", src="palette / atmosphere", visual=True),
 ]
-VISUAL = {5: "pending: ready for L4 render"}
+VISUAL = {6: "partial: warm golden Surya glow floods the top of frame and the stone ring is cool slate, but there is no blinding white-out on Karna and the yantra wheel reads as a flat gold disc against the bloom",
+          7: "partial: saffron gold, crimson drapery, sapphire pool and slate stone read regal; the sun disc is half cut by the top edge, the kings are kit soldiers (red-skinned, soldiers' spears) standing on daises rather than seated royals"}
 
 
 def build(k):
+    import math, random
+    import bpy
+    from mathutils import Vector
     import sys, pathlib
     sys.path.insert(0, str(pathlib.Path(__file__).parent))
     import _agent5 as A
-
-    k.render_setup(samples=20, style="photoreal", exposure=0.05)
-    k.world_sky(zenith=(0.24, 0.34, 0.56), horizon=(0.98, 0.68, 0.24), ground=(0.22, 0.16, 0.10),
-                strength=1.0, sun_dir=(0.0, 0.94, 0.32), sun_color=(1.0, 0.72, 0.20), sun_glow=0.85, glow_size=0.35)
-    k.sun(azimuth=175, elevation=20, color=(1.0, 0.72, 0.22), strength=4.8)
-
-    sand = k.mat_noise("sway_sand", (0.58, 0.44, 0.28), (0.76, 0.60, 0.38), scale=1.8, rough=0.72)
-    gold = k.mat("sway_gold", (0.94, 0.70, 0.18), rough=0.22, metal=0.92)
-    saffron = k.mat("sway_saffron", (0.98, 0.46, 0.06), rough=0.55)
-    pool_blue = k.mat("matsya_blue", (0.04, 0.28, 0.68), rough=0.05, spec=0.94)
-
-    # Courtyard floor & sapphire-blue Swayamvar water pool + golden Matsya Yantra ring
-    fl = k.plane("sway_floor", 60.0, 60.0, (0.0, 10.0, 0.0), sand)
-    k.tag(fl, "arena_arches")
-    pool_rim = k.torus("pool_rim", 2.4, 0.22, (0.0, 0.6, 0.15), gold, seg=48, minor=10)
-    pool_water = k.disc("matsya_pool", 2.3, (0.0, 0.6, 0.12), pool_blue, seg=48)
-    yantra_hub = k.torus("matsya_yantra", 0.55, 0.06, (0.0, 0.6, 0.18), gold, seg=32, minor=8)
-    for o in (pool_rim, pool_water, yantra_hub):
-        k.tag(o, "matsya_pool")
-
-    # Ornate sandstone & gold royal Swayamvar colonnade
-    dais = k.box("karna_dais", (3.2, 2.2, 0.45), (0.0, 3.6, 0.225), sand)
-    k.tag(dais, "arena_arches")
+    k.render_setup(samples=20, style="photoreal", exposure=-0.2)
+    sd = Vector((0.0, 0.85, 0.5)).normalized()
+    k.world_sky(zenith=(0.25, 0.35, 0.55), horizon=(1.0, 0.7, 0.4), ground=(0.3, 0.3, 0.32), strength=1.2,
+                sun_dir=sd, sun_color=(1.0, 0.6, 0.2), sun_glow=6.0, glow_size=0.2)
+    k.sun(azimuth=180, elevation=30, color=(1.0, 0.7, 0.4), strength=4.5, angle=2.0)
+    slate = k.mat_noise("slate_stone", (0.3, 0.32, 0.36), (0.42, 0.44, 0.48), scale=2, rough=0.7)
+    k.ground(c1=(0.28, 0.29, 0.32), c2=(0.38, 0.39, 0.42), scale=0.8)
+    # circular arena floor + pool
+    k.cyl("arena", 16, 0.3, (0, 0, 0), slate, seg=64)
+    k.cyl("pool_rim", 5.6, 0.5, (0, 0, 0), k.mat("gold_rim", (0.9, 0.65, 0.25), 0.3, metal=1.0), seg=64)
+    water = bpy.data.materials.new("pool_water")
+    b = water.node_tree.nodes["Principled BSDF"]
+    b.inputs["Base Color"].default_value = (0.02, 0.12, 0.45, 1); b.inputs["Roughness"].default_value = 0.05
+    b.inputs["Emission Color"].default_value = (0.05, 0.25, 0.8, 1); b.inputs["Emission Strength"].default_value = 0.4
+    pool = k.cyl("pool", 5.2, 0.52, (0, 0, 0.01), water, seg=64)
+    k.tag(pool, "pool")
+    # Matsya Yantra: pole, rotating golden wheel, fish on top
+    gold = k.mat("yantra_gold", (1.0, 0.72, 0.25), 0.25, metal=1.0)
+    Y = [k.cyl("yantra_pole", 0.12, 9, (0, 0, 0.5), gold, seg=12)]
+    w = k.wheel((0, 0, 7.5), r=2.2, spokes=16, m=gold, rim_m=gold, face=0)
+    w.rotation_euler = (0, math.radians(90), math.radians(20))      # lies flat, turning horizontally over the pool
+    Y.append(w)
+    Y.append(k.sphere("matsya", 0.35, (0, 0, 9.7), gold, seg=16, scale=(2.2, 0.6, 0.8)))
+    Y.append(k.cyl("matsya_tail", 0.3, 0.35, (0.85, 0, 9.7), gold, seg=3, r2=0.0, rot=(0, 90, 0)))
+    for o in Y:
+        k.tag(o, "yantra")
+    # ring of royal seats: crimson drapery, golden lotus discs behind each throne, seated kings (kit soldiers)
+    crimson = A.stripe_mat("crimson_drape", (0.6, 0.03, 0.04), (0.8, 0.1, 0.08), n=3)
+    lotus = k.mat("lotus_gold", (1.0, 0.7, 0.25), 0.3, metal=1.0, emit=(1.0, 0.6, 0.2), emit_strength=0.4)
+    kings = k.mat("royal_cloth", (0.75, 0.2, 0.08), 0.6)
+    D, S = [], []
+    for i in range(14):
+        a = math.radians(-40 + i * (260 / 13) + 180)
+        x, y = 13 * math.sin(a), 13 * math.cos(a)
+        face = math.degrees(math.atan2(x, -y))
+        if y < -6:
+            continue
+        S.append(k.box(f"dais{i}", (2.2, 2.2, 0.8), (x, y, 0.4), slate, rot=(0, 0, face)))
+        D.append(A.drape(k, f"drape{i}", 2.6, 4.5, (x * 1.15, y * 1.15, 0.3), face + 180, crimson, folds=4, depth=0.1))
+        dl = k.disc(f"lotus{i}", 1.0, (x * 1.09, y * 1.09, 2.6), lotus, rot=(90, 0, face + 180))
+        D.append(dl)
+        kg = k.kit("krk_kaurava_soldier" if i % 2 else "krk_pandava_archer", (x, y, 0.8), face + 180, m=kings)
+        k.tag(kg, "suitors")
+    for o in D:
+        k.tag(o, "drapery")
+    # Karna at the near pool edge, great bow in hand
+    ka = k.hero("karna", (0.6, -7.6, 0.3), face=195, pose_name="arms_raised")
+    k.tag(ka.rig, "karna")
+    bw = k.kit("krk_great_bow", (1.2, -7.4, 1.4), 0)
+    k.tag(bw, "karna")
+    # blazing Surya disc + warm sunbeams washing over Karna
+    sun = k.halo((0, 90, 15), 9.0, color=(1.0, 0.65, 0.2), strength=25, face_to=(0, -22, 18), rings=2, rays=16, name="surya")
+    k.tag(sun, "sun")
+    core = k.sphere("surya_core", 4.0, (0, 71, 40), k.emission("surya_core_m", (1.0, 0.9, 0.7), 40), seg=24)
+    k.tag(core, "sun")
+    for o in k.light_rays((0, 90, 15), (0.6, -7.6, 0), n=10, length=80, spread=6, width=(0.6, 3.5), color=(1.0, 0.7, 0.3),
+                          strength=1.2, seed=4, name="surya_rays"):
+        k.tag(o, "sun")
+    # palace ring wall and sunset hills beyond
+    for i in range(36):
+        a = math.radians(i * 10)
+        k.box(f"ringwall{i}", (3.8, 1.0, 7), (20 * math.sin(a), 20 * math.cos(a), 3.5), slate, rot=(0, 0, -i * 10))
+    k.mountains((0, 160, 0), 400, 30, depth=40, m=k.mat("hill_m", (0.35, 0.25, 0.25), 0.9), seed=3)
+    # two near suitors seated at the frame edges (foreground royals)
     for sx in (-1, 1):
-        for y in (5.0, 8.5):
-            p = k.pillar((sx * 2.2, y, 0.0), h=5.5, r=0.36, m=sand, name=f"swp_{sx}_{y}")
-            k.tag(p, "arena_arches")
-        if True:
-            a = k.arch((sx * 2.2, 5.0, 5.8), (sx * 2.2, 8.5, 5.8), 1.4, 0.45, gold, name=f"swa_{sx}")
-            k.tag(a, "arena_arches")
-    cross = k.arch((-2.2, 8.5, 5.8), (2.2, 8.5, 5.8), 1.8, 0.5, gold, name="sw_cross", pointed=0.8)
-    k.tag(cross, "arena_arches")
-
-    # Saffron-and-gold robed Karna standing on dais holding bow
-    ka = k.hero("karna", (0.0, 3.2, 0.45), 0, "bow_full_draw", tag_name="karna", silhouette=gold)
-    A.slim(ka, 1)
-    k.tag(A.drape(k, "sw_dhoti", 0.85, 0.95, (0.0, 3.28, 0.50), 0, saffron, folds=5, depth=0.06), "karna")
-
-    # Blinding solar-orange Surya-tejas bloom behind Karna
-    sol = k.halo((0.0, 11.0, 5.2), 3.4, (1.0, 0.78, 0.22), 16.0, face_to=(0.0, -6.2, 1.6), rings=2, rays=14, name="surya_bloom")
-    sol_c = k.disc("sol_core", 1.5, (0.0, 11.5, 5.2), k.emission("sol_w", (1.0, 0.92, 0.56), 14.0), rot=(90, 0, 0), seg=48)
-    sol_c.visible_shadow = False
-    k.tag(sol, "solar_bloom")
-    k.tag(sol_c, "solar_bloom")
-
-    k.light("AREA", (0.0, 8.0, 5.5), (1.0, 0.72, 0.22), 4500, 4.0, target=(0.0, 2.5, 1.5))
-    k.camera((0.0, -6.2, 1.6), (0.0, 4.0, 2.0), lens=28)
-    k.post(mist=(12, 48, (0.94, 0.64, 0.24), 0.35), bloom=0.78, bloom_threshold=0.85, contrast=8, saturation=1.18, vignette=0.18)
+        k.box(f"near_dais{sx}", (2.0, 2.0, 0.7), (sx * 2.3, -10.2, 0.35), slate)
+        nk = k.kit("krk_kaurava_soldier_b", (sx * 2.3, -10.2, 0.7), sx * 50, m=kings)
+        k.tag(nk, "suitors")
+        k.tag(A.drape(k, f"near_drape{sx}", 2.4, 4.0, (sx * 3.4, -10.8, 0.3), 180 + sx * 50, crimson, folds=4, depth=0.1), "drapery")
+    k.camera((0, -14, 6.8), (0, 0.5, 0.3), lens=28)
+    k.post(bloom=0.9, bloom_threshold=0.9, contrast=10, saturation=1.15, vignette=0.25)

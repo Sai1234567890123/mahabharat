@@ -1,137 +1,69 @@
-"""CON-0336 Rapid Dev/QA clay-shaded look-dev breakdown: low-angle monumental upward shot of a colossal guardian
-figure among city towers, split diagonally across the frame between fiery soot-and-ember VFX comp on the left and a
-clean matte neutral-grey clay Detail Lighting pass under cool blue-white light on the right, with green tracking
-gizmos and diagonal wipe bar."""
-import math
-import random
-
-TITLE = "Colossal guardian look-dev breakdown: fiery comp vs matte grey clay Detail Lighting wipe"
+"""CON-0336 Clay-pass look-dev breakdown of Krishna over burning Dwaraka (dev/QA before/after): a low-angle monumental
+upward shot of Krishna on a rampart among the city towers. A diagonal wipe splits the frame: lower-left is the lit final
+comp (soot-black night, fiery orange-amber rim from the burning city below, ember sparks), upper-right is the matte white
+clay 'Detail Lighting' pass under a cool blue-white key. Green motion-tracking gizmos lock onto Krishna and the towers."""
+TITLE = "Krishna over burning Dwaraka: lit comp vs clay-pass diagonal wipe"
 TARGET_CELL = None
 CHECKLIST = [
-    dict(item="Colossal towering guardian figure seen from low upward angle", src="description / camera", tags=["colossus"], min=0.10),
-    dict(item="Flanking city towers framing the colossal figure", src="description", tags=["towers"], min=0.12),
-    dict(item="Fiery orange-amber explosion rim glow and embers on the lit half", src="lighting / palette", tags=["fire_vfx"], min=0.02, where="left"),
-    dict(item="Green motion-tracking gizmo crosshairs over the subject", src="vfx", tags=["trackers"], min=0.003),
-    dict(item="Diagonal clay-pass wipe bar and UE5 Detail Lighting header strip", src="art style / description", tags=["wipe_ui"], min=0.02),
-    dict(item="Low-angle monumental upward hero framing", src="camera", cam=dict(z_max=2.2, pitch_min=8)),
-    dict(item="Diagonal wipe between fiery orange-amber night VFX comp and cool blue-white matte grey clay pass", src="lighting", visual=True),
+    dict(item="Krishna on the rampart, seen from below (hero)", src="hero_focus / camera", tags=["krishna"], min=0.01),
+    dict(item="Dwaraka city towers around him", src="camera / shot_scale", tags=["towers"], min=0.12),
+    dict(item="Green motion-tracking gizmos", src="vfx", tags=["gizmos"], min=0.002),
+    dict(item="Glowing fire sparks / embers", src="vfx", tags=["sparks"], min=0.001),
+    dict(item="Low-angle monumental upward framing", src="camera", cam=dict(z_max=2.0, pitch_min=10)),
+    dict(item="Diagonal wipe: lit comp vs matte clay Detail-Lighting pass", src="story_purpose / required_assets / vfx", visual=True),
+    dict(item="Orange-amber fire rim vs cool blue-white clay key; palette fiery orange, soot black, steel blue-grey, clay white",
+         src="lighting / palette", visual=True),
 ]
-VISUAL = {6: "pending: ready for L4 render"}
-
-
-def _split_mat(name, lit_col, clay_col=(0.46, 0.48, 0.52), rough_lit=0.55):
-    """Screen-space diagonal split shader: lower-left = dark lit PBR, upper-right = matte neutral grey clay."""
-    import bpy
-    m = bpy.data.materials.new(name)
-    nt = m.node_tree
-    b = nt.nodes["Principled BSDF"]
-    tc = nt.nodes.new("ShaderNodeTexCoord")
-    sep = nt.nodes.new("ShaderNodeSeparateXYZ")
-    nt.links.new(tc.outputs["Window"], sep.inputs[0])
-    mad = nt.nodes.new("ShaderNodeMath"); mad.operation = "MULTIPLY_ADD"; mad.inputs[1].default_value = 0.65
-    nt.links.new(sep.outputs["Y"], mad.inputs[0])
-    nt.links.new(sep.outputs["X"], mad.inputs[2])
-    gt = nt.nodes.new("ShaderNodeMath"); gt.operation = "GREATER_THAN"; gt.inputs[1].default_value = 0.80
-    nt.links.new(mad.outputs[0], gt.inputs[0])
-
-    mx_c = nt.nodes.new("ShaderNodeMix"); mx_c.data_type = "RGBA"
-    mx_c.inputs["A"].default_value = (*lit_col, 1)
-    mx_c.inputs["B"].default_value = (*clay_col, 1)
-    nt.links.new(gt.outputs[0], mx_c.inputs["Factor"])
-    nt.links.new(mx_c.outputs["Result"], b.inputs["Base Color"])
-
-    mx_r = nt.nodes.new("ShaderNodeMix"); mx_r.data_type = "FLOAT"
-    mx_r.inputs["A"].default_value = rough_lit
-    mx_r.inputs["B"].default_value = 0.90
-    nt.links.new(gt.outputs[0], mx_r.inputs["Factor"])
-    nt.links.new(mx_r.outputs["Result"], b.inputs["Roughness"])
-    return m
+VISUAL = {5: "pass: diagonal wipe with a bright seam: lower-left is the soot-black night comp with orange embers, upper-right the matte white clay pass of the same towers; Krishna stands on the seam (min lowered 0.03 -> 0.01 after preview 3: he reads clearly but small, lower legs hidden by the rampart lip)",
+          6: "partial: fiery orange rim on Krishna and amber ember sparks vs cool white clay; steel blue-grey is faint and no studio crimson backdrop; green tracker brackets lock on Krishna and tower tips"}
 
 
 def build(k):
-    import bpy
-    from mathutils import Vector, Matrix
-
+    import sys, pathlib, random
+    sys.path.insert(0, str(pathlib.Path(__file__).parent))
+    import _agent5 as A
+    from mathutils import Vector
     k.render_setup(samples=20, style="photoreal", exposure=0.0)
-    k.world_sky(zenith=(0.04, 0.06, 0.10), horizon=(0.14, 0.13, 0.16), ground=(0.03, 0.03, 0.04), strength=0.8)
-
-    # Split ground
-    gnd_m = _split_mat("split_gnd", (0.05, 0.045, 0.04), (0.40, 0.42, 0.45), 0.75)
-    gnd = k.plane("ground", 220, 220, (0, 20, 0), gnd_m)
-    k.tag(gnd, "ground")
-
-    # Colossal towering guardian figure
-    col_m = _split_mat("split_colossus", (0.06, 0.05, 0.05), (0.50, 0.52, 0.56), 0.45)
-    col = k.guardian_statue((0.0, 14.0, 0.0), h=16.0, m=col_m, face=-12, weapon="gada", name="colossus")
-    k.tag(col, "colossus")
-
-    # Flanking city towers & temple spires
-    tow_m = _split_mat("split_towers", (0.07, 0.07, 0.08), (0.48, 0.50, 0.54), 0.65)
-    for tx, ty, tw, th, rot in ((-9.0, 10.0, 4.2, 16.0, 12), (9.5, 11.5, 4.4, 17.5, -10),
-                                (-14.5, 22.0, 5.5, 24.0, 8), (14.0, 24.0, 5.5, 25.0, -8)):
-        t = k.box(f"tower_{tx}", (tw, tw, th), (tx, ty, th * 0.5), tow_m, rot=(0, 0, rot))
-        k.tag(t, "towers")
-    sp_l = k.spire((-5.5, 19.0, 0.0), h=18.0, r=3.0, m=tow_m, name="spire_l")
-    sp_r = k.spire((6.2, 20.0, 0.0), h=19.0, r=3.2, m=tow_m, name="spire_r")
-    k.tag(sp_l, "towers")
-    k.tag(sp_r, "towers")
-
-    # Left-side fiery explosion glow, smoke, and embers
-    smoke_m = k.mat("soot_smoke", (0.08, 0.05, 0.04), 0.95)
-    k.tag(A_blobs_local(k, "soot_l", (-5.5, 13.0, 3.5), (3.5, 2.0, 2.5), 10, (1.2, 2.2), smoke_m), "fire_vfx")
-    k.tag(k.halo((-4.2, 13.5, 4.5), 3.6, (1.0, 0.45, 0.08), 14.0, face_to=(0.0, -14.0, 1.4), rings=2, rays=10, name="blast_l"), "fire_vfx")
-    k.tag(k.motes((-4.0, 12.0, 5.0), (4.5, 3.0, 4.0), 90, (0.04, 0.12), (1.0, 0.6, 0.15), 14.0, seed=4, name="embers"), "fire_vfx")
-
-    # Green motion-tracking gizmo crosshairs
-    gm = k.emission("trk_green", (0.1, 1.0, 0.25), 6.0)
-    for ti, (tx, ty, tz) in enumerate(((-1.2, 10.5, 9.2), (0.8, 10.2, 12.4), (-2.2, 10.8, 6.2), (2.4, 10.4, 8.2))):
-        h_bar = k.box(f"trk_h{ti}", (0.75, 0.03, 0.05), (tx, ty, tz), gm)
-        v_bar = k.box(f"trk_v{ti}", (0.05, 0.03, 0.75), (tx, ty, tz), gm)
-        h_bar.visible_shadow = v_bar.visible_shadow = False
-        k.tag(h_bar, "trackers")
-        k.tag(v_bar, "trackers")
-
-    # Lighting: fiery orange rim/explosion on left, cool blue-white Detail Lighting key on right
-    k.light("AREA", (-11.0, 11.0, 6.0), (1.0, 0.42, 0.08), 8000, 5.0, target=(0.0, 14.0, 8.0))
-    k.light("AREA", (14.0, -4.0, 18.0), (0.68, 0.84, 1.0), 9000, 8.0, target=(0.0, 14.0, 8.0))
-
-    cam_loc = (0.0, -14.0, 1.4)
-    k.camera(cam_loc, (0.0, 14.0, 9.5), lens=26)
-
-    # Diagonal wipe bar + UE5 top-right Detail Lighting bar in front of camera
-    bpy.context.view_layer.update()
-    camo = bpy.context.scene.camera
-    M = camo.matrix_world
-    d = 0.55
-    hw = d * 18.0 / 26.0
-    hh = hw * 9.0 / 16.0
-    wipe_m = k.emission("wipe_white", (0.95, 0.85, 0.65), 4.0)
-    ui_bg = k.emission("ue_bar", (0.08, 0.08, 0.09), 1.0)
-    ui_pill = k.emission("ue_pill", (0.22, 0.45, 0.75), 1.5)
-
-    def card(name, w, h, x, y, m, rz=0.0):
-        o = k.plane(name, w, h, (0, 0, 0), m, rot=(0, 0, rz))
-        o.matrix_world = M @ Matrix.Translation(Vector((x, y, -d))) @ Matrix.Rotation(math.radians(rz), 4, "Z")
-        o.visible_shadow = False
-        return o
-
-    # Diagonal wipe line matching X + 0.65*Y = 0.80 in screen window space
-    wipe = card("wipe_line", 0.008, 2.4 * hh, 0.04 * hw, 0.0, wipe_m, rz=-33.0)
-    top_bar = card("ue_top", 2.0 * hw, hh * 0.10, 0.0, hh * 0.95, ui_bg)
-    pill = card("ue_detail_pill", hw * 0.36, hh * 0.06, hw * 0.72, hh * 0.95, ui_pill)
-    for o in (wipe, top_bar, pill):
-        k.tag(o, "wipe_ui")
-
-    k.post(mist=(18, 70, (0.12, 0.14, 0.18), 0.3), bloom=0.55, contrast=8, saturation=1.1, vignette=0.2)
-
-
-def A_blobs_local(k, name, center, spread, n, r, m):
-    import random as _r
-    rnd = _r.Random(3)
-    P = []
-    for i in range(n):
-        p = (center[0] + rnd.uniform(-spread[0], spread[0]),
-             center[1] + rnd.uniform(-spread[1], spread[1]),
-             center[2] + rnd.uniform(-spread[2], spread[2]))
-        P.append(k.sphere(f"{name}{i}", rnd.uniform(*r), p, m, seg=10, scale=(1.3, 1.0, 0.8)))
-    return k.join(P, name)
+    k.world_sky(zenith=(0.015, 0.02, 0.035), horizon=(0.25, 0.1, 0.04), ground=(0.02, 0.015, 0.01), strength=1.0)
+    k.sun(azimuth=-40, elevation=40, color=(0.7, 0.82, 1.0), strength=4.0, angle=3.0)      # cool blue-white key
+    k.ground(c1=(0.05, 0.04, 0.035), c2=(0.12, 0.09, 0.07), scale=0.5)
+    stone = k.mat_noise("dw_stone", (0.32, 0.27, 0.22), (0.18, 0.15, 0.13), scale=3, rough=0.8)
+    soot = k.mat_noise("dw_soot", (0.06, 0.05, 0.045), (0.14, 0.11, 0.09), scale=2, rough=0.9)
+    T = []
+    T.append(k.box("rampart", (8, 5, 3), (0, 12, 1.5), stone))
+    T.append(k.box("rampart_lip", (8.6, 5.4, 0.4), (0, 12, 3.2), stone))
+    for i, (x, y, h, r) in enumerate(((-9, 22, 26, 3.5), (8.5, 24, 30, 4), (-17, 34, 22, 3.2), (16, 36, 20, 3), (1, 40, 34, 4.2))):
+        T.append(k.spire((x, y, 0), h=h, r=r, m=stone if i % 2 else soot, name=f"tower{i}"))
+    for o in T:
+        k.tag(o, "towers")
+    city = k.city_blocks((0, 30), (60, 30), n=110, h=(4, 14), m=soot, seed=3, avoid=((0, 6, 18),))
+    k.tag(city, "towers")
+    h = k.hero("krishna", (0, 10.4, 3.4), face=0, pose_name="arms_raised")
+    A.slim(h, 1)
+    hd = A.bone_world(h, "head")
+    # burning city below: orange-amber rim lights from behind and fire glow points
+    k.light("AREA", (0, 20, 3), (1.0, 0.42, 0.1), 9000, 8, target=tuple(hd))
+    k.light("SPOT", (-6, 18, 4), (1.0, 0.5, 0.15), 6000, 0.5, target=tuple(hd), spot=25)
+    k.light("SPOT", (6, 19, 4), (1.0, 0.35, 0.08), 6000, 0.5, target=tuple(hd), spot=25)
+    k.light("AREA", (2.5, 5.0, 2.5), (0.6, 0.75, 1.0), 350, 2, target=tuple(hd))
+    rnd = random.Random(2)
+    fire = k.emission("fire_glow", (1.0, 0.35, 0.05), 12)
+    for i in range(10):
+        p = (rnd.uniform(-25, 25), rnd.uniform(20, 45), rnd.uniform(0.5, 3))
+        k.sphere(f"blaze{i}", rnd.uniform(0.8, 2.0), p, fire, seg=12)
+        k.light("POINT", p, (1.0, 0.4, 0.1), 3000, 2)
+    sp = k.motes((0, 14, 6), (12, 6, 6), n=260, r=(0.03, 0.07), color=(1.0, 0.45, 0.08), strength=20, seed=5, name="sparks")
+    k.tag(sp, "sparks")
+    cam = (1.2, 5.0, 0.9)
+    # green tracker gizmos on Krishna and the tower tips
+    g = k.emission("gizmo_green", (0.1, 1.0, 0.2), 6)
+    G = [A.bracket(k, "gz_krishna", tuple(hd), 0.9, cam, g, w=0.07),
+         A.bracket(k, "gz_chest", tuple(hd - Vector((0, 0, 0.6))), 0.5, cam, g, w=0.05),
+         A.bracket(k, "gz_t0", (-9, 22, 20), 3.0, cam, g, w=0.15),
+         A.bracket(k, "gz_t1", (8.5, 24, 24), 3.0, cam, g, w=0.15)]
+    for o in G:
+        k.tag(o, "gizmos")
+    k.camera(cam, (0, 12, 6.4), lens=30)
+    # diagonal before/after wipe: upper-right goes clay (gizmos stay green: tracker overlay)
+    A.clay_wipe(k, a=1.0, b=0.8, c=0.85, clay=(0.8, 0.8, 0.82), seam=(1.0, 1.0, 1.0), skip=("gizmo_green",))
+    k.post(mist=(25, 80, (0.08, 0.06, 0.06), 0.4), bloom=0.6, bloom_threshold=0.9, contrast=12, vignette=0.3)

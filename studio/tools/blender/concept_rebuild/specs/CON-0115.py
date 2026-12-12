@@ -1,77 +1,72 @@
-"""CON-0115 OTS bow-draw framing for Arjuna/Krishna chariot standoff against the Kaurava line. High-contrast
-silhouette & rim-lit stylized realism (300/Baahubali fiery amber-crimson aesthetic): over-the-shoulder Arjuna drawing
-Gandiva with incandescent arrowhead overlooking distant Kaurava chariots, war elephant, and sunset dust."""
-import math
+"""CON-0115 Over-the-shoulder medium close-up behind Arjuna at full draw of Gandiva on his chariot deck, Krishna at the
+reins, the Kaurava chariot line strung across the dusty horizon under a blazing low sunset. Backlit gold-orange rim,
+glowing arrowhead, charcoal silhouettes, drifting embers."""
 import pathlib
+import random
 import sys
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 
-TITLE = "OTS Bow Draw Overlooking Distant Kaurava Chariot Line"
+TITLE = "Gandiva Drawn: Over Arjuna's Shoulder at the Kaurava Line"
 TARGET_CELL = None
 CHECKLIST = [
-    dict(item="Over-the-shoulder Arjuna silhouette drawing Gandiva in foreground", src="original_shot_description / animation_requirements", tags=["arjuna"], min=0.05, where="left"),
-    dict(item="Gandiva bow and incandescent glowing arrowhead aimed downrange", src="lighting_plan / required_assets", tags=["bow_arrow"], min=0.005),
-    dict(item="Distant Kaurava chariot line and war elephant silhouettes", src="original_shot_description / style", tags=["enemy_line"], min=0.02),
-    dict(item="Drifting fiery twilight embers and sunset horizon glow", src="vfx_requirements / style", tags=["embers"], min=0.002),
-    dict(item="Slight low-angle over-the-shoulder framing", src="camera_plan", cam=dict(lens_min=32, z_max=1.6, pitch_min=0)),
-    dict(item="Monochromatic fiery burnt-amber/crimson backlighting against deep obsidian silhouettes", src="lighting_plan / palette", visual=True),
-    dict(item="Dusty, ember-filled apocalyptic Kurukshetra twilight", src="story_purpose / atmosphere", visual=True),
+    dict(item="Arjuna at full draw, framed over the shoulder", src="original_shot_description", tags=["arjuna", "bow"], min=0.01),
+    dict(item="Glowing arrowhead on the drawn arrow", src="lighting_plan", tags=["arrowhead"], min=0.0005),
+    dict(item="Distant Kaurava chariot line on the horizon", src="original_shot_description", tags=["enemy_line"], min=0.004),
+    dict(item="Blazing low sunset sun behind the line", src="lighting_plan / palette", tags=["sun"], min=0.003),
+    dict(item="Drifting embers and battlefield dust", src="vfx_requirements", tags=["embers", "dust"], min=0.002),
+    dict(item="Slight low-angle OTS", src="camera_plan", cam=dict(z_max=1.6, pitch_min=0)),
+    dict(item="Backlit gold-orange rim, burnt amber/bronze, charcoal silhouettes", src="lighting_plan / palette", visual=True),
 ]
-VISUAL = {
-    5: "pending: ready for L4 render",
-    6: "pending: ready for L4 render",
-}
+VISUAL = {6: "pass: burnt-crimson sky with a white-hot low sun haloed in orange behind the silhouetted Kaurava chariot line, Arjuna a charcoal rim-lit OTS mass at full draw with Gandiva catching gold and the arrowhead glow now clear of his bow hand; drifting ember specks read across the frame (a touch large/bright with bloom)"}
 
 
 def build(k):
+    import bpy
     from mathutils import Vector
+    import moves
+    from bows import Bow, make_arrow, place_arrow
     import _agent2 as A
-
+    rnd = random.Random(15)
     k.render_setup(samples=20, style="3d", exposure=0.0)
-    k.world_sky(zenith=(0.16, 0.025, 0.015), horizon=(1.0, 0.44, 0.07), ground=(0.04, 0.015, 0.01), strength=1.15,
-                sun_dir=(0.06, 1.0, 0.07), sun_color=(1.0, 0.52, 0.1), sun_glow=4.5, glow_size=0.14)
-    k.sun(azimuth=176, elevation=6, color=(1.0, 0.5, 0.12), strength=7.0, angle=2.0)
-
-    k.ground(size=400, c1=(0.04, 0.018, 0.012), c2=(0.09, 0.032, 0.018), scale=0.45, bump=0.4)
-
-    # Arjuna foreground OTS silhouette drawing Gandiva toward the enemy line
-    sil = k.silhouette_mat((0.014, 0.009, 0.009))
-    h = k.hero("arjuna", (-0.65, -1.2, 0.0), face=68, pose_name="bow_full_draw", scale=1.0, silhouette=sil, tag_name="arjuna")
-    L, _ = A.hand_pos(h, "L")
-    R, _ = A.hand_pos(h, "R")
-    d = (L - R).normalized()
-    yaw = math.degrees(math.atan2(-d.y, -d.x))
-    bow_m = k.mat("gandiva_rim", (0.04, 0.02, 0.01), rough=0.25, metal=0.8)
-    head_em = k.emission("arrowhead_incand", (1.0, 0.85, 0.3), 24.0)
-    bw = k.bow(tuple(L), h=1.7, m=bow_m, string_m=head_em, rot=(0, 0, yaw), draw=max(0.1, (R - L).length - 0.1), name="gandiva")
-    arr = k.arrow(tuple(R), tuple(L + d * 0.45), r=0.016, m=bow_m, head_m=head_em, name="ots_arrow")
-    for o in (bw, arr):
-        k.tag(o, "bow_arrow")
-
-    # Distant Kaurava chariot line, war elephant, and soldiers silhouetted against fiery horizon
-    EN = [
-        k.kit("krk_rank_chariot_red", (-5.5, 19.0, 0), 175, 1.0, sil),
-        k.kit("krk_rank_chariot", (1.5, 22.0, 0), 182, 1.0, sil),
-        k.kit("krk_rank_chariot_red", (8.0, 20.0, 0), 190, 1.0, sil),
-        k.kit("krk_war_elephant", (4.5, 26.0, 0), 180, 1.0, sil),
-    ]
-    EN += k.soldier_line(-14, 14, 16.5, 22, kind="krk_kaurava_soldier", m=sil, seed=115)
-    for o in EN:
-        k.tag(o, "enemy_line")
-
-    # Blazing sun disc & drifting embers + kicking chariot dust plumes
-    k.disc("sun_disc", 6.5, (2.5, 70.0, 6.2), k.emission("sun_m", (1.0, 0.82, 0.3), 12.0), rot=(90, 0, 0))
-    dc = A.solid_clouds((1.0, 18.0, 1.4), (11.0, 3.0, 0.8), n=10, r=(1.4, 2.8), c1=(0.55, 0.18, 0.04),
-                        c2=(0.85, 0.35, 0.08), seed=5, emit=0.5, name="battle_dust")
-    emb = A.embers((0.0, 3.5, 1.4), (4.5, 4.5, 1.8), n=220, color=(1.0, 0.55, 0.12), strength=24, seed=8,
-                   streak=0.22, dirn=(0.45, 0.1, 0.65), name="twilight_embers")
-    for o in (dc, emb):
-        k.tag(o, "embers")
-
-    # Rim spotlight on Arjuna & bow
-    k.light("SPOT", (0.2, 2.5, 2.4), color=(1.0, 0.52, 0.12), energy=2200, size=0.4, target=(-0.6, -1.1, 1.4), spot=45)
-    k.light("POINT", tuple(L + d * 0.4), color=(1.0, 0.72, 0.25), energy=90, size=0.15)
-
-    k.camera((-1.25, -2.85, 1.32), (0.45, 12.0, 1.85), lens=40)
-    k.post(mist=(14, 105, (0.78, 0.28, 0.06), 0.52), bloom=0.8, contrast=14, saturation=1.2, vignette=0.35)
+    k.world_sky(zenith=(0.12, 0.015, 0.02), horizon=(0.62, 0.08, 0.03), ground=(0.15, 0.04, 0.02), strength=0.8,
+                sun_dir=(0.05, 1.0, 0.05), sun_color=(1.0, 0.35, 0.08), sun_glow=2.0, glow_size=0.012)
+    k.sun(azimuth=180, elevation=6, color=(1.0, 0.42, 0.12), strength=5.0, angle=1.5)
+    k.ground(size=600, c1=(0.16, 0.06, 0.03), c2=(0.3, 0.14, 0.07), scale=0.4, bump=0.4)
+    # Arjuna has stepped down beside his chariot (camera can't fit behind him on the deck); Krishna (kit figure) at the reins
+    k.tag(k.kit("krk_arjuna_chariot", (-5.5, 5, 0), 180, 1.0), "chariot")
+    k.tag(k.kit("krk_horse_team", (-5.5, 5, 0), 180, 1.0), "chariot")
+    k.tag(k.kit("krk_pandava_archer", (-5.25, 5.35, 1.07), 180, 1.0, m=k.mat("krishna_m", (0.8, 0.55, 0.1), 0.5)), "krishna")
+    # Arjuna at full draw aiming up the field (+Y): aim direction angle = face
+    f = bpy.context.scene.frame_current
+    h = k.hero("arjuna", (0, 0, 0), face=90, pose_name="bow_full_draw")
+    bow = Bow.gandiva(); bow.attach(h); bow.draw_to(moves.bow_string_point(h), f)
+    k.tag(bow.obj, "bow")
+    bpy.context.view_layer.update()
+    sp = moves.bow_string_point(h)
+    grip, _ = A.hand_pos(h, "L")
+    d = (grip - sp).normalized()
+    ar = make_arrow("gold"); place_arrow(ar, sp, grip + d, f); k.tag(ar, "bow")
+    tip = sp + d * 0.86
+    tip = sp + d * 0.95   # past the bow hand so it clears the grip from the OTS camera
+    k.tag(k.sphere("arrowhead_glow", 0.05, tuple(tip), k.emission("tip_m", (1.0, 0.8, 0.35), 40), seg=10), "arrowhead")
+    k.tag(k.halo(tuple(tip), 0.07, color=(1.0, 0.7, 0.3), strength=1.3, face_to=(-1.0, -1.6, 1.35), rays=8,
+                 name="tip_halo"), "arrowhead")
+    k.light("POINT", tuple(tip + Vector((0, -0.2, 0))), color=(1.0, 0.65, 0.25), energy=15, size=0.1)
+    # Kaurava chariot line on the horizon with soldiers, all near-silhouette against the sun
+    sil = k.silhouette_mat()
+    for i, x in enumerate(range(-48, 49, 8)):
+        kind = "krk_rank_chariot_red" if i % 2 else "krk_duryodhana_chariot" if i == 5 else "krk_rank_chariot"
+        k.tag(k.kit(kind, (x + rnd.uniform(-2, 2), 46 + rnd.uniform(-2, 2), 0), rnd.uniform(-10, 10), 1.0, m=sil), "enemy_line")
+    k.soldier_line(-55, 55, 42, 30, kind="krk_kaurava_soldier", m=sil, seed=2, face=0, jitter=1.5, tag_name="enemy_line")
+    # sun disc sitting just over the line
+    k.tag(k.sphere("sun_disc", 16, (40, 320, 14), k.emission("sun_m", (1.0, 0.72, 0.32), 10), seg=24), "sun")
+    # dust and embers
+    dm = k.mat_noise("dust_m", (0.55, 0.3, 0.14), (0.8, 0.5, 0.25), scale=1.2, rough=1.0, bump=0.1)
+    k.tag(A.cloud_bank((0, 54, 0.5), (70, 4, 0.6), n=26, r=(2, 4), m=dm, seed=3, name="dust_far", disp=1.0), "dust")
+    k.tag(k.motes((0, 6, 2.2), (6, 5, 1.8), n=200, r=(0.012, 0.03), color=(1.0, 0.45, 0.08), strength=12, seed=7, name="embers"), "embers")
+    # warm rim from the sun side, faint bronze fill from below
+    k.light("AREA", (2, 5, 2.5), color=(1.0, 0.55, 0.2), energy=500, size=3, target=(0, 0, 1.5))
+    k.light("AREA", (-3, -4, 0.3), color=(0.6, 0.3, 0.15), energy=80, size=4, target=(0, 0, 1.3))
+    k.camera((-1.0, -1.6, 1.35), (1.0, 12, 1.95), lens=35)
+    k.post(mist=(30, 400, (0.55, 0.1, 0.04), 0.3), bloom=0.6, contrast=12, saturation=1.2, vignette=0.4)

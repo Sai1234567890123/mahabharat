@@ -1,86 +1,129 @@
-"""CON-0204 Emerald Gothic colonnade & fluted columns: eerie emerald fog backlighting vs crackling crimson-pink lightning."""
+"""CON-0204 LOOK: a Blender modeling-viewport study for the Hastinapura Sabha. Elevated 3/4 view of a silver-grey clay
+fluted column with a carved acanthus capital standing on a charcoal viewport grid, its active edge loops and flute
+edges selected in bright orange-amber (Edit Mode). Behind it the finished render takes over: a towering obsidian
+colonnade receding into emerald backlit mist toward a throne, crimson-pink lightning cracking overhead (16:9)."""
 import math
 import pathlib
 import sys
+
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
-TITLE = "Emerald Gothic Colonnade & Fluted Columns"
+
+TITLE = "Look: Fluted Column in Edit Mode, Emerald Sabha Beyond"
 TARGET_CELL = None
 CHECKLIST = [
-    dict(item="Sculpted fluted classical stone columns lining the hall", src="description / style", tags=["columns"], min=0.14),
-    dict(item="Dark obsidian gothic hall floor, arches, and receding colonnade", src="style (shot_scale/palette)", tags=["hall"], min=0.22),
-    dict(item="Distant throne dais beneath overhead dark-red vortex", src="style (shot_scale/vfx)", tags=["throne"], min=0.015),
-    dict(item="Crackling crimson-pink lightning bolts piercing the emerald mist", src="style (lighting/vfx)", tags=["lightning"], min=0.01),
-    dict(item="Low-angle upward architectural vista framing", src="camera", cam=dict(lens_max=32, pitch_min=5)),
-    dict(item="Eerie emerald-green fog backlighting contrasted against sharp crimson-pink lightning", src="lighting", visual=True),
-    dict(item="Gothic dark-fantasy Blender environment look with obsidian and emerald-mist contrast", src="style / palette", visual=True),
+    dict(item="Silver-grey clay fluted column with sculpted capital, the modeling subject", src="description / style",
+         tags=["column"], min=0.08, where="center"),
+    dict(item="Bright orange-amber active edge-loop selection on the column", src="palette / description",
+         tags=["selection"], min=0.004),
+    dict(item="Neutral charcoal Blender viewport grid floor", src="palette", tags=["grid_floor"], min=0.1),
+    dict(item="Towering stone colonnade and throne of the assembled Sabha hall", src="description / style",
+         tags=["colonnade"], min=0.06),
+    dict(item="Crackling crimson-pink lightning", src="style vfx", tags=["lightning"], min=0.003),
+    dict(item="Elevated 3/4 modeling-view camera", src="camera_plan", cam=dict(pitch_max=-10)),
+    dict(item="Neutral clay viewport light on the column against emerald volumetric backlight", src="lighting",
+         visual=True),
+    dict(item="Charcoal grid, silver-grey clay, orange-amber selection; emerald, obsidian, crimson-pink, ivory-gold",
+         src="palette", visual=True),
 ]
-VISUAL = {5: "pending: ready for L4 render", 6: "pending: ready for L4 render"}
-
-
-def _fluted_column(k, loc, h=8.5, r=0.52, m=None, name="fcol"):
-    parts = [
-        k.box(name + "_plinth", (r * 3.0, r * 3.0, 0.7), (0, 0, 0.35), m),
-        k.torus(name + "_base_t", r * 1.12, 0.14, (0, 0, 0.8), m, seg=24, minor=8),
-        k.cyl(name + "_core", r * 0.92, h, (0, 0, 0.85), m, seg=20, r2=r * 0.82),
-    ]
-    for i in range(12):
-        a = 2 * math.pi * i / 12
-        parts.append(k.cyl(f"{name}_flute_{i}", r * 0.11, h * 0.96, (math.cos(a) * r * 0.90, math.sin(a) * r * 0.90, 0.95),
-                           m, seg=8, r2=r * 0.09))
-    parts.append(k.cyl(name + "_cap", r * 0.95, 0.8, (0, 0, 0.85 + h), m, seg=16, r2=r * 1.45))
-    parts.append(k.box(name + "_abacus", (r * 3.2, r * 3.2, 0.45), (0, 0, 0.85 + h + 0.95), m))
-    col = k.join(parts, name)
-    col.location = loc
-    return col
+VISUAL = {
+    6: "partial: neutral clay viewport light models the grey fluted column well; the emerald backlight reads as flat green mist cards and sky, not true volumetric fog",
+    7: "pass: charcoal grid with red/green axes, silver-grey clay and orange-amber edge loops; emerald, obsidian columns and crimson-pink bolts behind; ivory-gold accents barely show and the capital is cropped at the top",
+}
 
 
 def build(k):
     import bpy
-    import _agent3
-    k.render_setup(samples=20, style="3d", exposure=-0.15)
-    k.world_sky(zenith=(0.01, 0.055, 0.042), horizon=(0.04, 0.24, 0.16), ground=(0.01, 0.02, 0.018), strength=0.65)
-
-    # Obsidian stone & slate hall
-    obs_m = k.mat_noise("obsidian_col", (0.04, 0.045, 0.05), (0.09, 0.10, 0.11), scale=2.2, rough=0.45, metal=0.2, bump=0.3)
-    floor_m = k.mat_noise("obs_floor", (0.02, 0.025, 0.028), (0.05, 0.06, 0.065), scale=1.8, rough=0.22, bump=0.15)
-    k.tag(k.plane("hall_floor", 40, 60, (0, 18, 0), floor_m), "hall")
-    k.tag(k.box("hall_roof", (20, 48, 0.8), (0, 16, 11.8), obs_m), "hall")
-    k.tag(k.box("hall_wall_L", (0.8, 48, 12), (-9.5, 16, 6), obs_m), "hall")
-    k.tag(k.box("hall_wall_R", (0.8, 48, 12), (9.5, 16, 6), obs_m), "hall")
-
-    # Fluted column colonnade + showcase foreground fluted column
-    for side in (-1, 1):
-        for i, y in enumerate((-1.0, 4.5, 10.0, 15.5, 21.0)):
-            col = _fluted_column(k, (side * 4.8, y, 0.0), h=8.5, r=0.52 if i > 0 else 0.58, m=obs_m, name=f"col_{side}_{i}")
-            k.tag(col, "columns")
-            if i > 0:
-                k.tag(k.arch((side * 4.8, y - 5.5, 9.8), (side * 4.8, y, 9.8), 1.6, 0.55, obs_m, name=f"arch_{side}_{i}", pointed=1.0), "hall")
-    for y in (4.5, 10.0, 15.5, 21.0):
-        k.tag(k.arch((-4.8, y, 9.8), (4.8, y, 9.8), 1.8, 0.55, obs_m, name=f"xarch_{y}", pointed=1.0), "hall")
-
-    # Distant throne dais & overhead dark-red vortex
-    dais = k.box("throne_dais", (5.5, 4.5, 1.0), (0, 22.0, 0.5), obs_m)
-    seat = k.box("throne_seat", (1.6, 1.4, 2.8), (0, 22.8, 2.0), k.mat("throne_gold", (0.38, 0.28, 0.10), 0.35, metal=0.85))
-    vort = k.halo((0, 21.0, 7.6), 3.6, (0.88, 0.12, 0.25), strength=9.0, face_to=(0.6, -6.5, 1.15), rings=2, rays=10, name="vortex")
-    for o in (dais, seat, vort):
-        k.tag(o, "throne")
-
-    # Crackling crimson-pink lightning bolts
-    bolts = [
-        ((-3.5, 14.0, 8.8), (0.8, 12.0, 3.2)),
-        ((3.6, 16.0, 9.0), (-0.4, 15.0, 4.0)),
-        ((0.2, 18.0, 8.2), (1.8, 14.0, 1.8)),
-        ((-2.2, 6.0, 8.5), (-3.8, 4.5, 2.2)),
-    ]
-    for i, (p0, p1) in enumerate(bolts):
-        b = _agent3.lightning_bolt(k, p0, p1, width=0.065, jitter=0.45, segs=14,
-                                   color=(1.0, 0.18, 0.48), strength=16.0, up=(0, -1, 0), seed=40 + i, name=f"crim_bolt_{i}")
-        k.tag(b, "lightning")
-
-    # Eerie emerald fog backlight + crimson lightning accent
-    k.light("AREA", (0, 25.0, 6.0), color=(0.10, 0.95, 0.55), energy=9000, size=8.0, target=(0, 6.0, 2.5))
-    k.light("POINT", (0, 14.0, 5.5), color=(1.0, 0.18, 0.48), energy=850, size=0.6)
-    k.light("AREA", (1.5, -5.0, 3.0), color=(0.18, 0.52, 0.42), energy=280, size=3.5, target=(-4.2, -1.0, 3.2))
-
-    k.camera((0.6, -6.5, 1.15), (0.0, 8.0, 3.6), lens=26)
-    k.post(mist=(8, 46, (0.04, 0.25, 0.16), 0.65), bloom=0.75, bloom_threshold=0.8, contrast=10, vignette=0.35)
+    from mathutils import Vector
+    import _agent1 as A1
+    import _agent3 as A3
+    k.render_setup(samples=20, style="3d", exposure=0.0)
+    k.world_sky(zenith=(0.01, 0.04, 0.025), horizon=(0.03, 0.16, 0.09), ground=(0.02, 0.02, 0.02), strength=1.0)
+    cam = Vector((5.2, -7.2, 5.4))
+    # viewport grid: charcoal floor with lighter grid lines and red/green axis lines
+    k.tag(k.box("grid_base", (60, 60, 0.1), (0, 10, -0.05), k.mat("viewport_grey", (0.045, 0.045, 0.048), 0.9, spec=0.1)), "grid_floor")
+    gl = k.emission("grid_line", (0.16, 0.16, 0.17), 1.0)
+    L = []
+    for i in range(-14, 15):
+        L.append(k.box(f"gx{i}", (28, 0.025, 0.005), (0, i * 1.0 + 4, 0.003), gl))
+        L.append(k.box(f"gy{i}", (0.025, 28, 0.005), (i * 1.0, 4, 0.003), gl))
+    L.append(k.box("axis_x", (28, 0.04, 0.006), (0, 0, 0.004), k.emission("axis_r", (0.6, 0.12, 0.12), 1.2)))
+    L.append(k.box("axis_y", (0.04, 28, 0.006), (0, 4, 0.004), k.emission("axis_g", (0.3, 0.55, 0.12), 1.2)))
+    k.tag(k.join(L, "grid_lines"), "grid_floor")
+    # clay fluted column: base mouldings, 20 flutes, acanthus-leaf capital, abacus
+    clay = k.mat("clay", (0.55, 0.55, 0.56), 0.45, spec=0.5)
+    C = [A3.lathe(k, (0, 0, 0), [(0, 0.75), (0.25, 0.75), (0.3, 0.62), (0.45, 0.66), (0.55, 0.52), (0.62, 0.5)], clay, seg=48, name="col_base"),
+         k.box("col_plinth", (1.6, 1.6, 0.18), (0, 0, -0.0), clay),
+         k.cyl("col_shaft", 0.46, 4.6, (0, 0, 0.62), clay, seg=40, r2=0.42)]
+    nf = 20
+    for i in range(nf):
+        a = 2 * math.pi * i / nf
+        C.append(k.cyl(f"fillet{i}", 0.045, 4.6, (math.cos(a) * 0.47, math.sin(a) * 0.47, 0.62), clay, seg=8, r2=0.04))
+    ztop = 5.22
+    C.append(k.torus("col_astragal", 0.45, 0.05, (0, 0, ztop), clay, seg=40, minor=8))
+    C.append(k.cyl("bell", 0.44, 0.95, (0, 0, ztop), clay, seg=40, r2=0.62))
+    for row, (zz, n, s) in enumerate(((ztop + 0.15, 8, 0.32), (ztop + 0.45, 8, 0.28))):
+        for i in range(n):
+            a = 2 * math.pi * (i + 0.5 * row) / n
+            lf = k.sphere(f"acanthus{row}_{i}", s, (math.cos(a) * 0.5, math.sin(a) * 0.5, zz + s * 0.6), clay, seg=12,
+                          scale=(0.45, 0.25, 1.0))
+            lf.rotation_euler = (math.radians(-18) * 0, math.radians(22), a)
+            C.append(lf)
+    for i in range(4):
+        a = math.pi / 4 + i * math.pi / 2
+        C.append(k.sphere(f"volute{i}", 0.13, (math.cos(a) * 0.68, math.sin(a) * 0.68, ztop + 1.0), clay, seg=12, scale=(1, 0.5, 1)))
+    C.append(k.box("abacus", (1.55, 1.55, 0.2), (0, 0, ztop + 1.12), clay))
+    k.tag(k.join(C, "column"), "column")
+    # Edit Mode selection: orange-amber edge loops, selected flute edges and vertex dots
+    om = k.emission("sel_orange", (1.0, 0.42, 0.04), 3.0)
+    wm = k.emission("sel_white", (1.0, 0.85, 0.55), 3.0)
+    S = []
+    for j, zz in enumerate((1.6, 2.9, 4.2)):
+        S.append(k.torus(f"loop{j}", 0.5, 0.016, (0, 0, zz), wm if j == 1 else om, seg=64, minor=4))
+    for i in range(0, nf, 2):
+        a = 2 * math.pi * i / nf
+        if math.cos(a - math.radians(-55)) < 0.2:
+            continue
+        S.append(k.cyl(f"edge{i}", 0.012, 2.6, (math.cos(a) * 0.52, math.sin(a) * 0.52, 1.6), om, seg=4))
+        for zz in (1.6, 2.9, 4.2):
+            S.append(k.sphere(f"vtx{i}_{zz}", 0.03, (math.cos(a) * 0.52, math.sin(a) * 0.52, zz), om, seg=6))
+    sel = k.join(S, "selection")
+    sel.visible_shadow = False
+    k.tag(sel, "selection")
+    # the assembled Sabha: obsidian colonnade receding along +Y into emerald mist, throne at the far end
+    obs = k.mat("obsidian", (0.03, 0.04, 0.035), 0.3, spec=0.6)
+    gold = k.mat("ivory_gold", (0.8, 0.62, 0.3), 0.35, metal=0.8)
+    P = []
+    for i in range(7):
+        for sx in (-1, 1):
+            x, y = sx * 5.5 - 3.0, 10 + i * 6.0
+            P.append(k.cyl(f"bcol{i}{sx}", 0.85, 16, (x, y, 0), obs, seg=20))
+            P.append(k.box(f"bcap{i}{sx}", (2.2, 2.2, 0.6), (x, y, 16.3), obs))
+            P.append(k.torus(f"bring{i}{sx}", 0.9, 0.08, (x, y, 15.4), gold, seg=24, minor=6))
+    P.append(k.box("beam_l", (0.9, 46, 1.2), (-8.5, 28, 17.2), obs))
+    P.append(k.box("beam_r", (0.9, 46, 1.2), (2.5, 28, 17.2), obs))
+    P.append(k.box("dais", (7, 4, 1.2), (-3.0, 52, 0.6), obs))
+    P.append(k.box("throne_seat", (2.2, 1.6, 1.0), (-3.0, 52, 1.7), obs))
+    P.append(k.box("throne_back", (2.4, 0.4, 4.0), (-3.0, 52.8, 3.2), obs))
+    P.append(k.torus("throne_halo", 1.5, 0.1, (-3.0, 52.6, 4.6), gold, rot=(90, 0, 0), seg=40, minor=6))
+    k.tag(k.join(P, "colonnade"), "colonnade")
+    for i in range(5):
+        k.light("POINT", (-3.0, 14 + i * 8, 4), color=(0.15, 1.0, 0.45), energy=1800, size=3)
+    k.light("POINT", (-3.0, 56, 6), color=(0.2, 1.0, 0.5), energy=6000, size=4)
+    # emerald mist bank: soft noise cards between the columns (no volume)
+    fog = A3.noise_emission_mat("emerald_mist", (0.02, 0.25, 0.12), (0.12, 0.7, 0.35), strength=1.0, scale=1.5, alpha=0.45)
+    for i in range(5):
+        f = k.plane(f"mist{i}", 30, 7, (-3.0, 16 + i * 8, 3.0), fog, rot=(90, 0, 0))
+        f.visible_shadow = False
+        k.tag(f, "mist")
+    # crimson-pink lightning cracking overhead
+    lm = k.emission("lightning_m", (1.0, 0.2, 0.45), 3.0)
+    # bolts sit low, in front of the first mist card, left of the column (the pitched-down camera crops anything high)
+    for j, (p0, p1) in enumerate((((-15, 13, 8.5), (-12, 12, 0.5)), ((-10, 14, 8.0), (-8.5, 13, 2.5)), ((-33, 52, 12), (-28, 49, 3.0)))):
+        k.tag(A1.bolt(k, p0, p1, lm, width=0.3, jag=0.14, segs=12, seed=j + 3, branches=3, name=f"bolt{j}",
+                      up=tuple(cam - Vector(p0))), "lightning")
+    k.light("POINT", (-12, 15, 6), color=(1.0, 0.2, 0.4), energy=2500, size=2)
+    # neutral clay viewport key + soft fill on the column (no area light in view)
+    k.light("AREA", (6, -4, 10), color=(1.0, 1.0, 1.0), energy=900, size=5, target=(0, 0, 3))
+    k.light("AREA", (-6, -6, 4), color=(0.85, 0.88, 0.95), energy=250, size=5, target=(0, 0, 3))
+    k.camera(tuple(cam), (-0.6, 3.0, 2.6), lens=30)
+    k.post(mist=(14, 60, (0.06, 0.35, 0.2), 0.45), bloom=0.5, bloom_threshold=1.2, contrast=8, saturation=1.1, vignette=0.25)

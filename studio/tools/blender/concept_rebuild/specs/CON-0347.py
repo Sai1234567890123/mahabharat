@@ -1,94 +1,105 @@
-"""CON-0347 Shiva's Pashupata / Indrakila forest temple awakening: wide mossy jungle stone temple stairs lit by
-warm amber lanterns as a crimson-and-gold armored warrior raises a crescent celestial weapon aloft beneath an
-electric blue sky lightning bolt, unleashing a blinding horizontal golden-white shockwave ring."""
-import math
-import random
-
-TITLE = "Mossy forest shrine awakening: blue sky bolt & golden Pashupata shockwave"
+"""CON-0347 Pashupata awakening at the Indrakila shrine (2D anime / cel-shaded sakuga): low-to-high wide up mossy stone
+temple stairs at night, lined with warm amber lanterns; Arjuna stands on the top landing before the overgrown shrine
+holding the glowing crescent Pashupata aloft, a blue sky bolt cracks down onto the shikhara and a horizontal golden
+shockwave ring tears outward; dark mossy branches frame the top corners."""
+import pathlib
+import sys
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+TITLE = "Pashupata awakening on the Indrakila shrine stairs"
 TARGET_CELL = None
 CHECKLIST = [
-    dict(item="Mossy stepped stone forest temple stairs and sanctuary shrine", src="description / assets", tags=["temple"], min=0.20),
-    dict(item="Crimson-and-gold armored figure holding a crescent weapon aloft on the shrine steps", src="description / animation", tags=["awakened"], min=0.02, where="center"),
-    dict(item="Expanding horizontal golden-white shockwave ring and blast halo", src="vfx / palette", tags=["shockwave"], min=0.04),
-    dict(item="Crackling electric blue lightning bolt descending from the night sky", src="vfx / lighting", tags=["bolt"], min=0.008, where="top"),
-    dict(item="Warm amber stone lanterns flanking the mossy temple stairs", src="lighting / palette", tags=["lanterns"], min=0.008),
-    dict(item="Mossy forest trees and branches bordering the wide sanctuary view", src="camera / assets", tags=["jungle"], min=0.08),
-    dict(item="Cool moonlit emerald-teal night broken by warm amber lanterns, blue sky bolt, and blinding golden blast", src="lighting", visual=True),
+    dict(item="Arjuna on the temple stairs raising the divine weapon", src="description / story_purpose", tags=["arjuna"], min=0.006),
+    dict(item="Mossy stepped stone temple stairs and shrine", src="description / required_assets", tags=["temple"], min=0.08),
+    dict(item="Warm amber lanterns lighting the stairs", src="description / lighting", tags=["lanterns"], min=0.002),
+    dict(item="Blue sky bolt and horizontal golden shockwave ring", src="vfx", tags=["bolt", "shock"], min=0.003),
+    dict(item="Mossy tree branches bordering the frame", src="camera_plan", tags=["branches"], min=0.03, where="edges"),
+    dict(item="Low-to-high wide framing up the stairs", src="camera_plan", cam=dict(z_max=3.0, pitch_min=8)),
+    dict(item="Cool emerald-teal moonlit night broken by amber lanterns, overtaken by golden-white weapon radiance",
+         src="lighting", visual=True),
+    dict(item="Forest emerald, midnight blue, amber, crimson-gold, solar-gold blast; sacred, mystical", src="palette / atmosphere",
+         visual=True),
 ]
-VISUAL = {6: "pending: ready for L4 render"}
+VISUAL = {6: "partial: amber lanterns, a blue sky bolt striking the raised weapon and golden shockwave rings read, but the weapon aura renders as a big pale disc that washes out Arjuna (he reads small at its base) and the moonlit night shadows come out olive rather than emerald-teal",
+          7: "partial: midnight blue sky, amber lanterns, gold rings and mossy stone are there and the shrine reads as sacred, but posterize pushes the moss to olive/khaki and the crimson-gold armour is lost in the aura glow"}
 
 
 def build(k):
-    import sys, pathlib
-    sys.path.insert(0, str(pathlib.Path(__file__).parent))
+    import math
+    import random
+    import bpy
     import _agent5 as A
-
-    k.render_setup(samples=20, style="anime", exposure=-0.1)
-    k.world_sky(zenith=(0.01, 0.04, 0.10), horizon=(0.03, 0.13, 0.15), ground=(0.01, 0.03, 0.03), strength=0.7, stars=0.4)
-
-    moss_stone = k.mat_noise("mossy_temple", (0.06, 0.14, 0.10), (0.16, 0.24, 0.18), scale=1.8, rough=0.82, bump=0.5)
-    dark_rock = k.mat_noise("shrine_rock", (0.04, 0.07, 0.08), (0.11, 0.15, 0.14), scale=1.5, rough=0.88, bump=0.5)
-    bark = k.mat_noise("f_bark", (0.10, 0.08, 0.06), (0.18, 0.14, 0.10), scale=3.5, rough=0.9)
-    leaf = k.mat_noise("f_leaf", (0.04, 0.18, 0.09), (0.10, 0.30, 0.14), scale=2.5, rough=0.8)
-
-    k.ground(200, c1=(0.03, 0.09, 0.06), c2=(0.08, 0.16, 0.10), scale=1.2)
-
-    # Mossy stepped stone forest temple stairs & shrine behind
-    for i in range(10):
-        step = k.box(f"tstep{i}", (8.5 - i * 0.2, 1.1, 0.32), (0.0, 2.0 + i * 0.9, 0.16 + i * 0.28), moss_stone)
-        k.tag(step, "temple")
-    landing = k.box("shrine_landing", (10.5, 7.0, 2.9), (0.0, 13.5, 1.45), moss_stone)
-    shrine = k.spire((0.0, 16.5, 2.8), h=10.5, r=2.6, m=dark_rock, tiers=7, name="forest_shrine")
-    k.tag(landing, "temple")
-    k.tag(shrine, "temple")
-    for sx in (-1, 1):
-        p = k.pillar((sx * 3.8, 11.0, 2.8), h=5.5, r=0.42, m=moss_stone, name=f"shrine_p{sx}")
-        k.tag(p, "temple")
-
-    # Warm amber stone lanterns flanking the mossy stairs
-    amber_em = k.emission("lantern_amber", (1.0, 0.62, 0.14), 10.0)
-    for i in range(4):
-        y = 2.8 + i * 2.2
-        z = 0.3 + i * 0.68
-        for sx in (-1, 1):
-            x = sx * (3.6 - i * 0.1)
-            post = k.box(f"lpost{sx}_{i}", (0.35, 0.35, 0.9), (x, y, z + 0.45), dark_rock)
-            core = k.box(f"lcore{sx}_{i}", (0.24, 0.24, 0.30), (x, y, z + 1.05), amber_em)
-            cap = k.box(f"lcap{sx}_{i}", (0.50, 0.50, 0.14), (x, y, z + 1.25), dark_rock)
-            for o in (post, core, cap):
-                k.tag(o, "lanterns")
-            if i in (0, 2):
-                k.light("POINT", (x, y, z + 1.05), (1.0, 0.58, 0.16), 240, 0.4)
-
-    # Crimson-gold armored awakened figure holding a glowing crescent weapon aloft + golden eyes/horns
-    cg_armor = k.mat("crimson_gold_armor", (0.52, 0.08, 0.06), rough=0.35, metal=0.65)
-    hero = k.hero("karna", (0.0, 11.2, 2.85), 0, "arms_raised", tag_name="awakened", silhouette=cg_armor)
-    A.slim(hero, 1)
-    crescent = k.smear((0.0, 11.1, 5.15), 0.72, 200, 340, width=0.16, color=(0.85, 0.96, 1.0), strength=12.0, plane_rot=(90, 0, 0), name="crescent_astra")
-    crown_g = k.torus("horn_crown", 0.18, 0.025, (0.0, 11.1, 4.65), k.emission("c_gold", (1.0, 0.78, 0.25), 8.0), rot=(90, 0, 0), seg=24, minor=6)
-    k.tag(crescent, "awakened")
-    k.tag(crown_g, "awakened")
-
-    # Blue sky lightning bolt striking down onto the raised crescent weapon
-    blue_bolt = k.emission("sky_bolt_m", (0.45, 0.85, 1.0), 18.0)
-    for bi in range(3):
-        b = A.bolt(k, (bi * 0.4 - 0.4, 11.2, 16.0), (0.0, 11.1, 5.2), 10, 0.55, blue_bolt, bi + 2, f"sky_bolt{bi}", w=0.14 if bi == 0 else 0.07)
-        k.tag(b, "bolt")
-    k.light("POINT", (0.0, 11.0, 8.5), (0.35, 0.75, 1.0), 1800, 1.5)
-
-    # Horizontal golden-white shockwave ring + solar-gold blast halo
-    for o in k.shock_rings((0.0, 11.1, 3.3), [3.4, 5.8], color=(1.0, 0.86, 0.35), strength=16.0, thick=0.09):
-        k.tag(o, "shockwave")
-    k.tag(k.halo((0.0, 11.1, 4.8), 1.6, (1.0, 0.90, 0.45), 14.0, face_to=(0.0, -7.5, 1.4), rings=2, rays=12, name="blast_halo"), "shockwave")
-    k.light("POINT", (0.0, 10.5, 4.5), (1.0, 0.82, 0.32), 2500, 1.2)
-
-    # Mossy forest trees & branches bordering the wide view
-    for tx, ty, sd in ((-6.8, -1.0, 1), (6.8, -1.0, 2), (-8.5, 7.0, 3), (8.5, 7.0, 4)):
-        tr, lf = k.tree((tx, ty, 0.0), h=11.0, trunk_r=0.65, canopy_r=5.2, bark=bark, leaf=leaf, seed=sd, roots=14, name=f"jtree{sd}")
-        k.tag(tr, "jungle")
-        k.tag(lf, "jungle")
-
-    k.light("AREA", (0.0, -5.0, 10.0), (0.18, 0.48, 0.52), 900, 8.0, target=(0.0, 10.0, 2.5))
-    k.camera((0.0, -7.5, 1.4), (0.0, 11.0, 3.8), lens=26)
-    k.post(mist=(12, 52, (0.04, 0.14, 0.16), 0.38), bloom=0.70, bloom_threshold=0.9, posterize=10, ink=0.7, contrast=10,
-           saturation=1.15, vignette=0.28)
+    rnd = random.Random(4)
+    k.render_setup(samples=20, style="anime", exposure=0.3)
+    k.world_sky(zenith=(0.01, 0.03, 0.09), horizon=(0.03, 0.14, 0.16), ground=(0.01, 0.03, 0.02), strength=0.8)
+    k.sun(azimuth=200, elevation=35, color=(0.45, 0.8, 0.85), strength=1.6)
+    k.ground(c1=(0.02, 0.06, 0.03), c2=(0.04, 0.1, 0.05), scale=0.5)
+    stone = k.mat_noise("moss_stone", (0.06, 0.12, 0.08), (0.2, 0.24, 0.2), scale=3.0, rough=0.9, bump=0.4)
+    moss = k.mat_noise("moss", (0.02, 0.14, 0.05), (0.08, 0.3, 0.1), scale=6.0, rough=1.0, bump=0.3)
+    dstone = k.mat_noise("shrine_stone", (0.02, 0.05, 0.045), (0.07, 0.1, 0.09), scale=3.0, rough=0.9, bump=0.4)
+    T = []
+    # 12 steps climbing from y=0 to the landing at z=4.8
+    for i in range(12):
+        T.append(k.box(f"step{i}", (5.0, 0.8, 0.4 * (i + 1)), (0, 0.8 * i + 0.4, 0.2 * (i + 1)), stone))
+    T.append(k.box("landing", (12, 8, 4.8), (0, 13.6, 2.4), stone))
+    for s in (-1, 1):
+        T.append(k.box(f"balustrade{s}", (0.7, 10, 1.2), (s * 2.85, 4.8, 0.6), stone, rot=(-31, 0, 0)))
+        T[-1].location.z = 2.9
+        T.append(k.box(f"wall{s}", (3, 10, 5.0), (s * 4.7, 5.0, 2.5), moss))
+    # shrine: plinth, doorway box and a stepped shikhara, overgrown
+    T.append(k.box("shrine_base", (6, 5, 3.2), (0, 14.5, 6.4), dstone))
+    T.append(k.box("shrine_door", (1.6, 0.1, 2.2), (0, 11.95, 5.9), k.emission("door_glow", (1.0, 0.6, 0.2), 2.0)))
+    T.append(k.spire((0, 14.5, 8.0), h=9.0, r=3.0, m=dstone, tiers=7, name="shikhara"))
+    for o in T:
+        k.tag(o, "temple")
+    for s in (-1, 1):
+        k.tag(A.blobs(k, f"moss_clumps{s}", (s * 4.4, 5, 4.8), (1.2, 4.5, 0.4), 10, (0.4, 0.9), moss, seed=2 + s,
+                      squash=(1.4, 1.0, 0.5)), "temple")
+    # amber lanterns on posts along both stair sides
+    lm = k.emission("lantern_m", (1.0, 0.55, 0.15), 8.0)
+    post_m = k.mat("lantern_post", (0.05, 0.03, 0.02), 0.8)
+    for i, y in enumerate((0.6, 3.6, 6.6, 9.4)):
+        z0 = min(4.8, 0.2 + 0.5 * y)
+        for s in (-1, 1):
+            k.cyl(f"lpost{i}{s}", 0.06, 1.4, (s * 3.0, y, z0 + 0.6), post_m, seg=6)
+            k.tag(k.box(f"lantern{i}{s}", (0.32, 0.32, 0.45), (s * 3.0, y, z0 + 2.2), lm), "lanterns")
+            k.light("POINT", (s * 3.0, y - 0.4, z0 + 2.2), color=(1.0, 0.55, 0.2), energy=400, size=0.3)
+    # Arjuna on the top landing, weapon raised in both hands
+    A.register_poses(k)
+    h = k.hero("arjuna", (0, 10.6, 4.8), face=0, pose_name="arms_raised", tag_name="arjuna")
+    A.no_hero_subsurf()
+    bpy.context.view_layer.update()
+    pL, pR = A.hand(h, "L"), A.hand(h, "R")
+    c = (pL + pR) / 2
+    c.z += 0.45
+    # crescent Pashupata (golden-white arc) with its aura
+    arc = k.smear(tuple(c), 0.9, 15, 165, width=0.22, color=(1.0, 0.9, 0.55), strength=6.0, plane_rot=(90, 0, 0), name="crescent")
+    k.tag(arc, "shock")
+    aura = k.halo(tuple(c), 1.6, color=(1.0, 0.8, 0.35), strength=4.0, face_to=(0, -3, 1.4), rings=1, name="aura")
+    k.tag(aura, "aura")
+    k.light("POINT", tuple(c), color=(1.0, 0.85, 0.5), energy=350, size=0.5)
+    k.light("SPOT", (0, 3.0, 3.5), color=(1.0, 0.7, 0.35), energy=600, size=0.5, target=(0, 10.6, 5.8), spot=20)
+    # horizontal golden shockwave ring tearing outward at landing level
+    for o in k.shock_rings((0, 11, 5.6), (3.5, 6.5), color=(1.0, 0.78, 0.3), strength=4.0, thick=0.05, squash=1.0, name="shock"):
+        k.tag(o, "shock")
+    # blue sky bolt onto the shikhara
+    bm = k.emission("bolt_m", (0.55, 0.8, 1.0), 10.0)
+    k.tag(A.bolt(k, (-3.5, 9.0, 13.5), (c.x, c.y - 0.3, c.z + 0.9), 10, 0.6, bm, seed=5, name="bolt", w=0.3), "bolt")
+    k.tag(A.bolt(k, (-9, 20, 14), (-3.0, 11.5, 10.5), 8, 0.6, bm, seed=9, name="bolt_b", w=0.25), "bolt")
+    # dark jungle behind, mossy branches across the top corners
+    leaf = k.mat("jungle_leaf", (0.01, 0.06, 0.03), 0.9)
+    for s in (-1, 1):
+        k.tag(A.blobs(k, f"jungle{s}", (s * 14, 22, 8), (6, 6, 6), 16, (2.5, 4.5), leaf, seed=7 + s), "temple")
+    bark = k.mat_noise("bark", (0.03, 0.025, 0.02), (0.07, 0.08, 0.04), scale=8, rough=1.0)
+    for s in (-1, 1):
+        B = [A.beam(k, f"branch{s}", (s * 4.5, -1.0, 5.9), (s * 1.3, 0.0, 5.1), 0.2, 0.04, bark)]
+        B.append(A.beam(k, f"twig{s}", (s * 2.4, -0.5, 5.3), (s * 2.0, -0.6, 4.3), 0.06, 0.02, bark))
+        B.append(A.blobs(k, f"leaves{s}", (s * 2.9, -0.6, 5.4), (1.1, 0.35, 0.25), 12, (0.25, 0.5), leaf, seed=11 + s,
+                         squash=(1.4, 1.0, 0.6)))
+        B.append(A.blobs(k, f"hang_moss{s}", (s * 1.9, -0.5, 4.6), (0.4, 0.2, 0.4), 6, (0.08, 0.16), moss, seed=13 + s,
+                         squash=(0.6, 0.6, 1.8)))
+        for o in B:
+            k.tag(o, "branches")
+    k.tag(k.motes((0, 11, 6), (6, 4, 3), n=60, r=(0.03, 0.06), color=(1.0, 0.8, 0.4), strength=8.0, seed=3, name="sparks"), "shock")
+    k.camera((0, -6.0, 2.5), (0, 10.6, 7.0), lens=50)
+    k.post(mist=(25, 60, (0.03, 0.12, 0.13), 0.35), bloom=0.4, bloom_threshold=1.0, posterize=10, ink=0.8, vignette=0.3,
+           saturation=1.15)

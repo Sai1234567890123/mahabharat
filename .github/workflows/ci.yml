@@ -1,0 +1,38 @@
+# Runs the tests and the QA gate on every pull request. Lane rules are checked separately by
+# lane-guard.yml. Rules: docs/TEAM_WORKFLOW.md.
+name: CI
+
+on:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pull-requests: read
+
+concurrency:
+  group: ci-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0       # qa_gate --changed-only diffs against origin/main
+          filter: blob:none    # history without old binaries; only the current tree is downloaded
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - run: pip install pytest
+      - name: Unit tests
+        # The "sheet is up to date" test is skipped here: generated files are rebuilt on main
+        # by the Regenerate workflow after each merge, never in a PR.
+        run: >
+          python -m pytest tools/studio_hub/tests -q
+          --deselect tools/studio_hub/tests/test_progress_sheet.py::test_real_sheet_up_to_date
+      - name: QA gate (no new failures in files this PR touches)
+        run: python tools/studio_hub/qa_gate.py --changed-only --base origin/main
+

@@ -1,70 +1,70 @@
-"""REF-0381 Karna Surya-tej golden Kavach-Kundal hero reveal (9:16 vertical painterly/3D concept reveal): dark-lit
-hero front reveal of crowned golden-armored Karna holding a golden spear with faint solar eye glow and crimson sash
-against deep violet-black twilight shadow."""
+"""REF-0381 Karna's Surya-tej awakening (reel rebuild, original scene, 9:16 anime): tight straight-on eye-level close-up
+of young Karna against a deep crimson backdrop, his face lit red from below, stylised orange-red fire trails streaming
+horizontally from both eyes, a faint golden sun aura behind his head and a crisp gold rim on crown and earrings; violet-
+black falloff at the edges."""
 import math
-
-TITLE = "Karna Surya-tej reveal: golden Kavach-Kundal armor & spear in dark violet"
-TARGET_CELL = (9, 7)
+import pathlib
+import sys
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+TITLE = "Karna's eyes take fire"
+TARGET_CELL = None
 CHECKLIST = [
-    dict(item="Crowned Karna in full-torso front hero pose", src="end_beats / shot_scale", tags=["karna"], min=0.10, where="center"),
-    dict(item="Radiant metallic gold Kavach-Kundal chest armor and solar sunburst", src="blender_tasks / palette", tags=["kavach_armor"], min=0.03),
-    dict(item="Ornate golden war spear held upright beside Karna", src="blender_tasks", tags=["spear"], min=0.015),
-    dict(item="Deep violet-black atmospheric backdrop with warm gold rim light", src="lighting / palette", tags=["backdrop"], min=0.25),
-    dict(item="Slight low-angle heroic medium-full reveal", src="camera_angle", cam=dict(z_min=0.9, z_max=1.8, pitch_min=-2, pitch_max=10)),
-    dict(item="Crisp rim-lit metallic gold armor and subtle solar eye glow against deep violet-black", src="lighting / palette", visual=True),
+    dict(item="Karna close-up portrait, face filling the frame", src="middle_beats / shot_scale", tags=["karna"], min=0.18),
+    dict(item="Orange-red fire trails streaming from both eyes", src="vfx_elements / middle_beats", tags=["flames"], min=0.01),
+    dict(item="Deep red backdrop", src="middle_beats / lighting", tags=["backdrop"], min=0.2),
+    dict(item="Golden sun aura behind his head", src="lighting / vfx_elements", tags=["aura"], min=0.01),
+    dict(item="Straight-on eye-level close-up", src="camera_angle", cam=dict(pitch_min=-8, pitch_max=8)),
+    dict(item="Dramatic red-lit face, self-illuminated eye flames, gold rim light", src="lighting", visual=True),
+    dict(item="Crimson, fiery orange, metallic gold, violet-black; smoldering wrath", src="palette / atmosphere", visual=True),
 ]
-VISUAL = {5: "pending: ready for L4 render"}
+VISUAL = {5: "partial: face hard-lit crimson against a red backdrop, self-lit eye glows with trails streaming sideways, gold aura and rim on the crown; the trails read as smooth peach beams (bloom + posterize flatten them), not ragged flame wisps",
+          6: "pass: crimson, fiery orange and metallic gold with violet-black falloff at the frame edges; smouldering wrath reads (series Karna model, bearded rather than young)"}
 
 
 def build(k):
-    import sys, pathlib
-    sys.path.insert(0, str(pathlib.Path(__file__).parent))
+    import bpy
+    import random
+    from mathutils import Vector
     import _agent5 as A
-    A.register_poses(k)
-
-    k.render_setup(samples=20, style="photoreal", exposure=0.0)
-    k.world_sky(zenith=(0.02, 0.01, 0.04), horizon=(0.08, 0.04, 0.12), ground=(0.015, 0.01, 0.025), strength=0.6)
-
-    # Deep violet-black backdrop & dark ground
-    bd = k.plane("violet_bd", 14.0, 16.0, (0.0, 5.5, 2.2),
-                 A.gradient_emit("v_dark", (0.03, 0.015, 0.05), (0.01, 0.006, 0.02), 0.9, axis="Y", lo=-7, hi=7),
-                 rot=(90, 0, 0))
-    fl = k.plane("dark_fl", 30.0, 30.0, (0.0, 2.0, 0.0), k.mat("v_fl", (0.025, 0.015, 0.035), 0.7))
-    k.tag(bd, "backdrop")
-    k.tag(fl, "backdrop")
-
-    # Crowned Karna in metallic gold armor & crimson sash holding upright spear
-    gold_arm = k.mat("kavach_gold", (0.92, 0.68, 0.18), rough=0.22, metal=0.94)
-    crim_sash = k.mat("k_crim", (0.64, 0.05, 0.06), rough=0.58)
-    ka = k.hero("karna", (0.0, 0.6, 0.0), 0, "hold_staff", tag_name="karna", silhouette=gold_arm)
-    A.slim(ka, 1)
-    k.tag(A.drape(k, "k_sash", 0.68, 0.95, (0.0, 0.70, 0.05), 0, crim_sash, folds=5, depth=0.05), "karna")
-
-    # Radiant solar Kavach chest emblem & glowing Surya eyes
-    sun_em = k.emission("surya_plate", (1.0, 0.76, 0.20), 6.5)
-    kav = k.join([
-        k.disc("kav_sun", 0.13, (0.0, 0.43, 1.38), sun_em, rot=(90, 0, 0), seg=24),
-        k.torus("kav_rim", 0.18, 0.02, (0.0, 0.43, 1.38), gold_arm, rot=(90, 0, 0), seg=32, minor=6),
-    ], "kavach_armor")
-    k.tag(kav, "kavach_armor")
-
-    hw = A.bone_world(ka, "head")
-    eye_fire = k.emission("eye_tej", (1.0, 0.42, 0.06), 10.0)
-    for ex in (-0.035, 0.035):
-        ef = k.sphere(f"efire{ex}", 0.016, (hw.x + ex, hw.y - 0.11, hw.z + 0.02), eye_fire, seg=6)
-        k.tag(ef, "kavach_armor")
-
-    # Upright golden Shakti spear beside Karna
-    sp = k.join([
-        k.cyl("spear_shaft", 0.024, 2.25, (-0.42, 0.46, 0.05), gold_arm, seg=12),
-        k.cyl("spear_tip", 0.055, 0.35, (-0.42, 0.46, 2.30), k.emission("sp_tip", (1.0, 0.84, 0.32), 6.0), seg=8, r2=0.0),
-    ], "shakti_spear")
-    k.tag(sp, "spear")
-
-    # Warm golden rim + subtle violet fill
-    k.light("AREA", (1.6, 1.4, 2.6), (1.0, 0.74, 0.24), 480, 1.2, target=(0.0, 0.6, 1.4))
-    k.light("AREA", (-1.5, -2.0, 2.2), (1.0, 0.78, 0.38), 280, 1.8, target=(0.0, 0.6, 1.4))
-    k.light("AREA", (0.0, 2.2, 2.4), (0.45, 0.25, 0.85), 220, 2.0, target=(0.0, 0.6, 1.4))
-
-    k.camera((0.0, -3.8, 1.35), (0.0, 0.5, 1.45), lens=42)
-    k.post(bloom=0.55, bloom_threshold=0.9, contrast=10, saturation=1.18, vignette=0.30)
+    k.render_setup(samples=20, style="anime", exposure=0.0)
+    k.world_sky(zenith=(0.02, 0.0, 0.02), horizon=(0.05, 0.0, 0.02), ground=(0.01, 0.0, 0.01), strength=0.3)
+    kr = k.hero("karna", (0, 0, 0), face=0, pose_name="stand")
+    bpy.context.view_layer.update()
+    a = A.bone_world(kr, "head")
+    b = A.bone_world(kr, "head", tail=True)
+    hv = b - a
+    eye_c = a + hv * 0.42 + Vector((0, -0.085, -0.03))   # preview 1: 0.42 alone sat on the brow
+    cam = Vector((0, eye_c.y - 0.95, eye_c.z - 0.02))
+    # crimson backdrop with a darker violet-black edge falloff
+    bg = A.gradient_emit("red_bg", (0.08, 0.0, 0.03), (0.55, 0.03, 0.02), strength=1.2, axis="Z", lo=-1.5, hi=1.5)
+    k.tag(k.plane("backdrop", 4, 4, (0, 1.2, eye_c.z), bg, rot=(90, 0, 0)), "backdrop")
+    # golden sun aura behind the head
+    au = k.disc("aura", 0.26, (0, 0.9, eye_c.z + 0.14), k.glow_falloff("aura_m", (1.0, 0.62, 0.15), 1.1, 2.5), rot=(90, 0, 0))
+    au.visible_shadow = False
+    k.tag(au, "aura")
+    # fire trails: wavy tapered ribbons streaming outward and slightly up from each eye
+    core = k.emission("fire_core", (1.0, 0.7, 0.2), 2.5)
+    outer = k.emission("fire_outer", (1.0, 0.28, 0.02), 2.2)
+    rnd = random.Random(5)
+    for sx in (-1, 1):
+        e = eye_c + Vector((sx * 0.033, -0.01, 0.0))
+        for j, (m, w0, amp, ln) in enumerate(((outer, 0.013, 0.02, 0.42), (outer, 0.01, 0.03, 0.34), (core, 0.006, 0.012, 0.3))):
+            ph = rnd.uniform(0, 6)
+            pts, ws = [], []
+            n = 14
+            for i in range(n + 1):
+                t = i / n
+                pts.append((e.x + sx * ln * t, e.y - 0.02 + 0.05 * t, e.z + 0.05 * t * t + amp * t * math.sin(ph + t * 9)))
+                ws.append(w0 * (0.35 + 1.0 * math.sin(math.pi * min(1.0, t * 1.4 + 0.15))) + 0.003)
+            f = k.ribbon(f"flame{sx}_{j}", pts, ws, m, up=(0, 1, 0))
+            f.visible_shadow = False
+            k.tag(f, "flames")
+        g = k.sphere(f"eyeglow{sx}", 0.008, tuple(e), core, seg=10)
+        k.tag(g, "flames")
+        k.light("POINT", tuple(e + Vector((0, -0.06, 0))), (1.0, 0.4, 0.1), 0.6, 0.02)
+    # red key from below-front, gold rim from behind
+    k.light("AREA", (0.3, eye_c.y - 0.8, eye_c.z - 0.5), (1.0, 0.12, 0.06), 40, 0.6, target=tuple(eye_c))
+    for sx in (-1, 1):
+        k.light("AREA", (sx * 0.6, eye_c.y + 0.6, eye_c.z + 0.4), (1.0, 0.7, 0.3), 30, 0.4, target=tuple(eye_c))
+    k.camera(tuple(cam), tuple(eye_c + Vector((0, 0, -0.06))), lens=60)
+    k.post(bloom=0.5, bloom_threshold=0.9, posterize=10, ink=0.8, vignette=0.4, saturation=1.15)

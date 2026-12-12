@@ -1,6 +1,6 @@
-"""CON-0265 Commanding antagonist framing (Duryodhana / Karna / Jarasandha / Ravana): full-body armored warrior gripping
-a massive sword atop a ridge above a vast smoke-filled battlefield plain, backlit sepia storm clouds carving crisp
-specular highlights onto antique bronze armor and dark crimson drapery."""
+"""CON-0265 Duryodhana towering over the smoke-filled Kurukshetra plain before the climax: low-angle monumental framing
+of the armoured king gripping a massive sword, dark crimson drapery, warm backlit sepia storm clouds and dark smoke
+plumes behind him, crisp specular highlights on antique bronze armour. Photoreal mythic character concept."""
 import math
 import os
 import random
@@ -8,76 +8,69 @@ import sys
 
 sys.path.insert(0, os.path.dirname(__file__))
 
-TITLE = "Armored Antagonist Towering Above Smoke-Filled Battlefield"
-TARGET_CELL = None
+TITLE = "Duryodhana above the Smoking Akshauhinis"
 CHECKLIST = [
-    dict(item="Full-body armored antagonist towering at center with crimson drapery", src="original_shot_description / lighting_plan", tags=["antagonist"], min=0.07, where="center"),
-    dict(item="Massive sword gripped in the antagonist's hand", src="camera_plan", tags=["sword"], min=0.005),
-    dict(item="Vast arrayed army silhouettes across the battlefield plain below", src="story_purpose", tags=["army"], min=0.02),
-    dict(item="Scorched battlefield terrain and ridge", src="original_shot_description", tags=["ground"], min=0.08),
-    dict(item="Rising dark ash-sepia smoke plumes", src="lighting_plan", tags=["smoke"], min=0.03),
-    dict(item="Monumental low-angle hero framing looking up", src="camera_plan", cam=dict(z_max=1.2, pitch_min=6)),
-    dict(item="Antique bronze-gold armor, dark crimson drapery, ash-sepia smoke, and dusty ochre backlit sky", src="lighting_plan", visual=True),
+    dict(item="Full-body armoured antagonist towering in the frame", src="description / camera", tags=["duryodhana"], min=0.06),
+    dict(item="Massive sword gripped in front of him", src="camera", tags=["sword"], min=0.004),
+    dict(item="Dark crimson drapery", src="palette", tags=["drapery"], min=0.006),
+    dict(item="Vast battlefield plain with arrayed armies below", src="description / story", tags=["army", "plain"], min=0.01),
+    dict(item="Dark smoke plumes rising behind him", src="lighting / assets", tags=["smoke"], min=0.08),
+    dict(item="Low-angle monumental framing looking up", src="camera", cam=dict(z_max=1.2, pitch_min=8)),
+    dict(item="Warm backlit sepia storm clouds, crisp specular highlights on bronze armour", src="lighting", visual=True),
+    dict(item="Antique bronze-gold, dark crimson, ash-sepia smoke, dusty ochre sky", src="palette", visual=True),
 ]
-VISUAL = {6: "pending: ready for L4 render"}
+TARGET_CELL = None
+VISUAL = {6: "partial: warm sepia backlight with bronze highlights on the armour reads well; the storm clouds are a flat sepia sky and the smoke plumes are smooth cartoon blobs rather than billowing smoke",
+          7: "pass: antique bronze-gold armour, dark crimson cape and sash, ash-sepia smoke and dusty ochre sky (Karna rig stands in for Duryodhana; the planted sword reads as a pale bar)"}
 
 
 def build(k):
+    import bpy
     import _agent4 as a4
-    rnd = random.Random(265)
-    k.render_setup(samples=20, style="3d", exposure=0.1)
-    k.world_sky(zenith=(0.14, 0.1, 0.07), horizon=(0.56, 0.39, 0.22), ground=(0.08, 0.06, 0.04), strength=1.25,
-                sun_dir=(0.22, 0.9, 0.32), sun_color=(1.0, 0.72, 0.36), sun_glow=1.5, glow_size=0.4)
-    k.sun(azimuth=165, elevation=20, color=(1.0, 0.72, 0.36), strength=4.5, angle=5)
-    k.ground(size=350, c1=(0.09, 0.065, 0.04), c2=(0.24, 0.17, 0.1), scale=0.35, bump=0.6)
-    # rocky ridge mound under the antagonist
-    ridge_m = k.mat_noise("ridge_earth", (0.08, 0.06, 0.04), (0.2, 0.14, 0.08), scale=0.8, rough=0.9, bump=0.7)
-    ridge = k.cyl("ridge", 3.6, 0.75, (0, 0.6, -0.35), ridge_m, seg=24, r2=2.2)
-    k.displace(ridge, strength=0.2, size=0.8, seed=265)
-    k.tag(ridge, "ground")
-    # commanding armored antagonist (Karna rig + bronze pauldrons + crimson cape)
-    k.hero("karna", (0.0, 0.5, 0.38), -12, "sword_draw", scale=1.12, tag_name="antagonist")
-    bronze_m = k.mat_noise("antique_bronze", (0.45, 0.28, 0.1), (0.78, 0.55, 0.22), scale=12.0, rough=0.25, metal=0.92, bump=0.25)
-    crim_m = k.mat_noise("crimson_drape", (0.22, 0.015, 0.015), (0.42, 0.04, 0.03), scale=5.0, rough=0.75, bump=0.3)
-    armor = []
-    for sx in (-1, 1):
-        armor.append(k.sphere(f"pauldron{sx}", 0.2, (sx * 0.28, 0.52, 1.98), bronze_m, seg=14, scale=(1.2, 0.95, 0.65)))
-    armor.append(k.torus("collar_plate", 0.21, 0.045, (0.0, 0.5, 1.96), bronze_m, rot=(18, 0, 0), seg=24, minor=8))
-    armor.append(a4.drape(k, -0.42, 0.42, 1.92, 1.55, 0.76, crim_m, folds=6, depth=0.07, name="crimson_cape"))
-    for o in armor:
-        k.tag(o, "antagonist")
-    # massive embossed bronze-steel sword gripped in right hand
-    steel_m = k.mat("sword_steel", (0.65, 0.62, 0.58), rough=0.2, metal=0.95)
-    sw = k.sword((0.46, 0.08, 1.02), length=1.68, m=steel_m, rot=(-28, -22, 12), name="great_sword")
-    guard = k.box("great_guard", (0.34, 0.05, 0.045), (0.46, 0.08, 1.12), bronze_m, rot=(-28, -22, 12))
-    for o in (sw, guard):
-        k.tag(o, "sword")
-    # vast akshauhini silhouettes arrayed on the dusty plain below
-    sil = k.silhouette_mat("army_sil", (0.06, 0.045, 0.035))
-    army = []
-    army += k.soldier_line(-14, 14, 18, 16, "krk_kaurava_soldier", m=sil, seed=1, face=0, tag_name="army")
-    army += k.soldier_line(-18, 18, 28, 18, "krk_pandava_archer", m=sil, seed=2, face=0, tag_name="army")
-    army.append(k.kit("krk_war_elephant", (-7.5, 24, 0), face=25, scale=1.4, m=sil))
-    army.append(k.kit("krk_war_elephant", (8.5, 26, 0), face=-20, scale=1.4, m=sil))
-    army.append(k.kit("krk_rank_chariot", (4.5, 20, 0), face=-15, m=sil))
-    army.append(k.kit("krk_ape_banner", (-4.0, 21, 0), face=10, scale=1.4, m=sil))
-    for o in army:
-        k.tag(o, "army")
-    # dark ash-sepia smoke plumes rising behind him
-    sm_m = k.glow_falloff("sepia_smoke", (0.12, 0.09, 0.07), 0.7, 1.6)
-    smoke = []
-    for i in range(10):
-        x = rnd.uniform(-9, 9)
-        y = rnd.uniform(9, 22)
-        z = rnd.uniform(1.5, 5.5)
-        r = rnd.uniform(2.2, 4.2)
-        s = k.disc(f"smoke_plume{i}", r, (x, y, z), sm_m, rot=(90, 0, rnd.uniform(-20, 20)), seg=24)
-        s.visible_shadow = False
-        smoke.append(s)
-    smoke.append(k.motes((0, 4, 2.0), (5, 5, 2.5), n=140, r=(0.01, 0.025), color=(1.0, 0.55, 0.18), strength=8.0, seed=6))
-    for o in smoke:
-        k.tag(o, "smoke")
-    k.light("AREA", (1.8, -2.5, 2.8), color=(1.0, 0.82, 0.55), energy=320, size=2.0, target=(0, 0.5, 1.6))
-    k.light("AREA", (-1.5, 4.0, 4.2), color=(1.0, 0.68, 0.32), energy=900, size=3.5, target=(0, 0.5, 1.6))
-    k.camera((-0.38, -3.2, 0.72), (0.05, 0.5, 1.52), lens=34, dof_target=(0.0, 0.5, 1.6), fstop=4.0)
-    k.post(mist=(14, 70, (0.46, 0.33, 0.2), 0.62), bloom=0.45, bloom_threshold=1.1, vignette=0.35, contrast=12, saturation=1.05)
+    from mathutils import Vector
+    rnd = random.Random(65)
+    k.render_setup(samples=20, style="photoreal", exposure=0.0)
+    k.world_sky(zenith=(0.22, 0.14, 0.08), horizon=(0.75, 0.5, 0.26), ground=(0.2, 0.14, 0.08), strength=1.2,
+                sun_dir=Vector((0.3, 0.9, 0.3)).normalized(), sun_color=(1.0, 0.7, 0.4), sun_glow=6.0, glow_size=0.06)
+    k.sun(azimuth=160, elevation=20, color=(1.0, 0.7, 0.4), strength=4.5, angle=2.0)
+    g = k.ground(c1=(0.22, 0.15, 0.08), c2=(0.38, 0.27, 0.15), scale=0.6, rough=0.95, bump=0.4)
+    k.tag(g, "plain")
+    # rocky rise he stands on
+    rock = k.sphere("rise", 1.0, (0, 4.0, -1.2), k.mat_noise("rise_m", (0.12, 0.08, 0.05), (0.25, 0.17, 0.1), scale=4, rough=0.9),
+                    seg=48, scale=(5, 4, 2))
+    k.displace(rock, strength=0.3, size=0.8)
+    k.tag(rock, "plain")
+    # Duryodhana (Karna rig as the armoured stand-in), facing the camera
+    D = Vector((0, 4.0, 0.75))
+    h = k.hero("karna", tuple(D), face=-8, pose_name="braced", tag_name="duryodhana")
+    k.light("AREA", tuple(D + Vector((2.5, 3.5, 3.0))), color=(1.0, 0.72, 0.4), energy=2500, size=2, target=tuple(D + Vector((0, 0, 1.2))))
+    k.light("AREA", tuple(D + Vector((-2.5, 3.0, 2.5))), color=(1.0, 0.6, 0.3), energy=1800, size=2, target=tuple(D + Vector((0, 0, 1.2))))
+    k.light("AREA", tuple(D + Vector((1.5, -4.0, 1.0))), color=(0.8, 0.65, 0.5), energy=250, size=3, target=tuple(D + Vector((0, 0, 1.2))))
+    # massive sword planted point-down in front of him, hands on the pommel
+    steel = k.mat("bronze_steel", (0.55, 0.42, 0.25), 0.22, metal=1.0)
+    sw = k.sword(tuple(D + Vector((0.0, -0.5, 1.1))), length=1.1, m=steel, rot=(180, 0, 0), name="great_sword")
+    k.tag(sw, "sword")
+    # dark crimson drapery: a sash cape streaming off his shoulders
+    crimson = k.mat("crimson_drape", (0.22, 0.01, 0.02), 0.6)
+    hp = a4.head_point(h, 0.0)
+    cape = k.ribbon("cape", [hp + Vector((0, 0.2, -0.1)), hp + Vector((-0.4, 0.5, -0.6)), hp + Vector((-0.9, 0.7, -1.1)),
+                             hp + Vector((-1.6, 0.9, -1.4))], [0.55, 0.65, 0.7, 0.5], crimson, up=(0, 1, 0))
+    sash = a4.drape(k, D.x - 0.2, D.x + 0.2, D.z + 0.95, 0.55, D.y - 0.2, crimson, folds=4, depth=0.03, name="sash")
+    k.tag(cape, "drapery"); k.tag(sash, "drapery")
+    # armies arrayed on the plain below
+    k.soldier_line(-60, 60, 35, 120, kind="krk_kaurava_soldier", m=k.silhouette_mat("army", (0.12, 0.08, 0.05)), seed=2,
+                   tag_name="army")
+    k.soldier_line(-80, 80, 70, 90, kind="krk_kaurava_soldier", m=k.silhouette_mat("army2", (0.2, 0.14, 0.08)), seed=3,
+                   tag_name="army")
+    # dark smoke plumes rising behind him (lumpy columns)
+    smoke = k.mat_noise("smoke_m", (0.04, 0.03, 0.025), (0.12, 0.09, 0.06), scale=2, rough=1.0, bump=0.2)
+    for j, (x, y) in enumerate(((-30, 90), (25, 110), (-8, 140), (45, 80))):
+        for i in range(6):
+            r = 6 + i * 2.5
+            s = k.sphere(f"plume{j}_{i}", r, (x + rnd.uniform(-3, 3) + i * 2, y, 4 + i * 9), smoke, seg=24)
+            k.displace(s, strength=r * 0.25, size=r * 0.4, seed=j * 10 + i)
+            s.visible_shadow = False
+            k.tag(s, "smoke")
+    k.motes(tuple(D + Vector((0, 2, 2))), (6, 4, 3), n=150, r=(0.01, 0.03), color=(1.0, 0.7, 0.35), strength=4, seed=7, name="ash")
+    k.camera((0.45, 1.6, 1.05), tuple(D + Vector((0, 0, 1.2))), lens=24)
+    k.post(mist=(20, 150, (0.6, 0.42, 0.24), 0.5), bloom=0.5, bloom_threshold=0.9, vignette=0.35, contrast=10, saturation=0.9)

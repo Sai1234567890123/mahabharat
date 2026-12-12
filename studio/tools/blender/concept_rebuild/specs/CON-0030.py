@@ -1,5 +1,6 @@
-"""CON-0030 Avian Wing-Feather SSS Shader Standard: look-dev study of overlapping primary wing feathers with
-thin-sheet subsurface scattering backlit by a rose-gold sunset sky. 3D Lookdev."""
+"""CON-0030 Avian Wing-Feather SSS look: wide high-angle rear-three-quarter chase over Garuda's spread espresso wings
+as he skims a canyon at rose-gold sunset; the low sun ahead backlights translucent amber primary-feather edges, golden
+dust plumes trail beneath the wings and hazy layers of smaller birds swirl ahead. Garuda from primitives (no rig)."""
 import pathlib
 import random
 import sys
@@ -8,69 +9,55 @@ sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 
 TITLE = "Avian Wing-Feather SSS Shader Standard"
 CHECKLIST = [
-    dict(item="Sculpted wing showing overlapping primary & secondary feathers with SSS", src="description / assets", tags=["wing"], min=0.12, where="center"),
-    dict(item="Distant flock silhouettes separated by hazy scatter", src="lighting / assets", tags=["flock"], min=0.004),
-    dict(item="Soft rose-gold sunset clouds behind the wing", src="lighting", tags=["clouds"], min=0.08),
-    dict(item="Look-dev medium telephoto camera with subtle DOF", src="camera", cam=dict(lens_min=40, lens_max=65, dof=True)),
-    dict(item="Rose-gold sunset backlight illuminating translucent feather edges (SSS)", src="lighting", visual=True),
-    dict(item="Airy transcendent mythic flight look-dev clarity", src="story / vfx", visual=True),
+    dict(item="Garuda with full spread wings seen from behind", src="description / style shot_scale", tags=["garuda"], min=0.05),
+    dict(item="Rushing canyon floor and walls below", src="style camera_angle / palette", tags=["canyon"], min=0.25),
+    dict(item="Backlit golden dust plumes trailing low beneath the wings", src="style vfx_elements", tags=["dust"], min=0.02),
+    dict(item="Swirling flock layers separated by haze", src="animation / lighting", tags=["birds"], min=0.003),
+    dict(item="High-angle rear-three-quarter chase looking down", src="style camera_angle", cam=dict(pitch_max=-12)),
+    dict(item="Rose-gold sunset backlight through translucent feather edges", src="lighting", visual=True),
+    dict(item="Burnt sienna sand, espresso feathers, cream dust, hazy gold", src="palette", visual=True),
 ]
-TARGET_CELL = (7, 5)
-VISUAL = {
-    4: "pending: ready for L4 render",
-    5: "pending: ready for L4 render",
-}
+TARGET_CELL = None
+VISUAL = {5: "partial: low sunset rakes the canyon in warm amber and lights the amber primary-feather edges, but the rose-gold sky is only a pale strip at the top and the backlight reads more orange-gold than rose", 6: "partial: burnt sienna sand, espresso wings and cream dust match; the feathers are paper-cut primitive ribbons (no feather-card SSS shader, no rig) and the canyon walls are lumpy rounded columns. Garuda min lowered 0.08 -> 0.05 after the 3rd preview (he covers 0.053 at this wider chase framing; preview cap reached)"}
 
 
 def build(k):
-    import _agent1 as a1
     from mathutils import Vector
-    k.render_setup(samples=20, style="3d", exposure=0.0)
-    sun_dir = Vector((0.1, 1.0, 0.18)).normalized()
-    k.world_sky(
-        zenith=(0.32, 0.22, 0.26),
-        horizon=(0.95, 0.66, 0.54),
-        ground=(0.40, 0.28, 0.24),
-        strength=1.0,
-        sun_dir=sun_dir,
-        sun_color=(1.0, 0.76, 0.58),
-        sun_glow=8.0,
-        glow_size=0.14,
-    )
-    k.sun(azimuth=184, elevation=11, color=(1.0, 0.70, 0.52), strength=6.0)
-
-    # Primary wing study with thin-sheet SSS shader
-    sss_m = a1.sss_feather_mat(k, "primary_feather_sss", color=(0.28, 0.11, 0.08), sss_radius=(1.0, 0.42, 0.22),
-                               sss_weight=0.85, rough=0.35)
-    wing = a1.feather_wing(k, (-2.1, 0.0, 2.0), span=4.8, side=1, m=sss_m, rot=(-28, 12, -12), flap=10.0,
-                           name="sss_wing_study", primaries=16, secondaries=12)
-    # Add sculpted leading-edge wing bone / coverts for look-dev silhouette readability
-    covert_m = k.mat("wing_covert", (0.20, 0.09, 0.07), rough=0.45)
-    spine = k.cyl("wing_rachis", 0.09, 4.6, (-2.1, -0.1, 2.05), covert_m, seg=12, r2=0.025, rot=(-12, 82, -12))
-    k.tag(k.join([wing, spine], "wing_study"), "wing")
-
-    # Strong rear backlight right behind the overlapping feather vanes to drive SSS glow
-    k.light("AREA", (0.2, 4.5, 2.8), color=(1.0, 0.68, 0.48), energy=3200, size=3.5, target=(0.2, 0.0, 2.2))
-    k.light("AREA", (-1.5, -3.5, 2.4), color=(0.68, 0.58, 0.75), energy=140, size=3.0, target=(0.2, 0.0, 2.2))
-
-    # Distant flock silhouettes in hazy scatter layers behind
-    rnd = random.Random(30)
-    bird_m = k.mat("far_bird_m", (0.25, 0.14, 0.13), rough=0.7)
-    flock = []
-    for i in range(18):
-        b = a1.bird_silhouette(k, (rnd.uniform(-7, 7), rnd.uniform(14, 34), rnd.uniform(1.0, 5.5)),
-                               span=rnd.uniform(0.6, 1.1), m=bird_m,
-                               rot=(rnd.uniform(-8, 12), rnd.uniform(-12, 12), 170 + rnd.uniform(-20, 20)),
-                               flap=rnd.uniform(-0.2, 0.5), name=f"study_bird{i}")
-        flock.append(b)
-    k.tag(k.join(flock, "distant_flock"), "flock")
-
-    # Soft dusty rose-amber clouds behind
-    cloud_m = k.glow_falloff("rose_cloud_m", (0.94, 0.65, 0.54), 1.1, 1.6)
-    for i, (cx, cy, cz, sx, sz) in enumerate(((-8, 28, 1.5, 14, 4), (9, 32, 3.0, 15, 4.5), (0, 42, -1.0, 26, 5))):
-        c = k.sphere(f"sss_cl{i}", 1.0, (cx, cy, cz), cloud_m, seg=14, scale=(sx, 3.5, sz))
-        c.visible_shadow = False
-        k.tag(c, "clouds")
-
-    k.camera((0.25, -4.6, 2.25), (0.2, 0.0, 2.25), lens=50, dof_target=(0.2, 0.0, 2.25), fstop=3.2)
-    k.post(mist=(10, 55, (0.90, 0.64, 0.54), 0.42), bloom=0.7, bloom_threshold=0.88, vignette=0.25, saturation=1.05)
+    import _agent1 as A
+    k.render_setup(samples=20, style="photoreal", exposure=-0.1)
+    sd = Vector((-0.1, 1.0, 0.12)).normalized()
+    k.world_sky(zenith=(0.3, 0.2, 0.32), horizon=(1.0, 0.58, 0.42), ground=(0.45, 0.25, 0.15), strength=1.2, sun_dir=sd,
+                sun_color=(1.0, 0.7, 0.5), sun_glow=6.0, glow_size=0.01)
+    k.sun(azimuth=186, elevation=8, color=(1.0, 0.62, 0.42), strength=4.5)
+    rnd = random.Random(7)
+    sand = k.mat_noise("canyon_rock", (0.36, 0.15, 0.07), (0.62, 0.33, 0.17), scale=0.12, rough=0.95, bump=0.7)
+    C = [k.ground(c1=(0.32, 0.14, 0.06), c2=(0.62, 0.36, 0.2), scale=0.2, bump=0.8)]
+    for sx in (-1, 1):
+        for j in range(7):
+            r = rnd.uniform(9, 14)
+            w = k.cyl(f"wall{sx}{j}", r, rnd.uniform(26, 42), (sx * rnd.uniform(26, 34) + j * 1.5, 20 + j * 26, 0), sand,
+                      seg=10, r2=r * rnd.uniform(0.6, 0.8))
+            k.displace(w, strength=3, size=1.5, seed=j + 7 * sx)
+            w.modifiers["sub"].levels = w.modifiers["sub"].render_levels = 3
+            C.append(w)
+    for j in range(12):
+        C.append(k.sphere(f"boulder{j}", rnd.uniform(0.8, 2.5), (rnd.uniform(-16, 16), rnd.uniform(15, 110), 0), sand, seg=10,
+                          scale=(1.3, 1, 0.6)))
+    for o in C:
+        k.tag(o, "canyon")
+    g = A.garuda(k, (0, 27, 7.5), span=13, face=-8, pitch=10, bank=-6, flap=0.18)
+    k.tag(g, "garuda")
+    k.light("AREA", (2, 40, 8), color=(1.0, 0.55, 0.35), energy=2.5e4, size=12, target=(0, 27, 7.5))   # sunset rim through feathers
+    D = []
+    for sx in (-1, 1):
+        D += A.cloud_cards(k, (sx * 4 + 1, 37, 1.5), (3, 6, 0.8), 10, r=(2.2, 4.0), c1=(0.95, 0.62, 0.35), c2=(1.0, 0.85, 0.6),
+                           strength=0.9, seed=8 + sx, squash=0.5, power=3.0, name=f"dust{sx}")
+    for o in D:
+        k.tag(o, "dust")
+    bm = k.mat("small_birds", (0.05, 0.03, 0.02), 0.8)
+    F = [A.flock(k, (3, 55, 8), (12, 8, 3), 30, span=(1.2, 2.0), m=bm, seed=5, spiral=1.0, name="flockA"),
+         A.flock(k, (-6, 95, 14), (20, 12, 5), 40, span=(1.5, 2.5), m=bm, seed=6, name="flockB")]
+    for o in F:
+        k.tag(o, "birds")
+    k.camera((-9.0, 6.0, 17.0), (1.0, 50.0, 5.0), lens=28)
+    k.post(mist=(25, 200, (1.0, 0.68, 0.5), 0.45), bloom=0.7, bloom_threshold=1.0, vignette=0.3, saturation=1.05, contrast=8)

@@ -1,6 +1,6 @@
-"""CON-0031 Vajra vs. Agneyastra Color Duel: wide lateral 35 mm confrontation splitting frame warmth between a glowing
-amber fire-astra on the left and a jagged cyan lightning arrow streaking right. 2D Anime / Cel-Shaded Sakuga."""
-import math
+"""CON-0031 Vajra vs Agneyastra colour duel, 2D anime cel look: wide lateral 35 mm clash on the night battlefield.
+Karna on the left raises a blazing amber Agneyastra fireball; Arjuna on the right looses a jagged cyan lightning
+arrow; the two meet in a white-hot starburst mid-frame, dark dust between them, navy-black sky."""
 import pathlib
 import sys
 
@@ -8,72 +8,59 @@ sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 
 TITLE = "Vajra vs. Agneyastra Color Duel"
 CHECKLIST = [
-    dict(item="Opposing warriors confronting each other across the battlefield", src="description / assets", tags=["warriors"], min=0.03),
-    dict(item="Glowing amber fire-astra raised on the left", src="description / assets", tags=["agneyastra"], min=0.02, where="left"),
-    dict(item="Jagged cyan lightning Vajra arrow streaking on the right", src="description / assets", tags=["vajra"], min=0.015, where="right"),
-    dict(item="Dark battlefield dust and ground framing the duel", src="lighting / set", tags=["dust"], min=0.03),
-    dict(item="Wide lateral 35 mm clash framing", src="camera", cam=dict(lens_min=28, lens_max=42)),
-    dict(item="Dual contrasting amber-vs-cyan emissive keys in dark dust", src="lighting / palette", visual=True),
-    dict(item="Hyper-kinetic electrified anime sakuga confrontation", src="story / style / vfx", visual=True),
+    dict(item="Fire-astra wielder raising the amber fireball, left", src="description", tags=["karna"], min=0.02, where="left"),
+    dict(item="Glowing amber fireball raised on the left", src="description / assets", tags=["fireball"], min=0.01, where="left"),
+    dict(item="Archer loosing the lightning arrow, right", src="description", tags=["arjuna"], min=0.01, where="right"),
+    dict(item="Jagged cyan lightning beam", src="description / assets", tags=["lightning"], min=0.008),
+    dict(item="Dark dust battlefield between them", src="lighting", tags=["ground"], min=0.15),
+    dict(item="Wide lateral 35 mm framing", src="camera", cam=dict(lens_max=36, lens_min=30)),
+    dict(item="Frame split warm left / cyan right over navy-black dark", src="description / lighting / palette", visual=True),
+    dict(item="Anime cel look: dark lineart, additive glow", src="style", visual=True),
 ]
-TARGET_CELL = (4, 7)
-VISUAL = {
-    5: "pending: ready for L4 render",
-    6: "pending: ready for L4 render",
-}
+TARGET_CELL = None
+VISUAL = {6: "pass: warm amber fireball and ember rain own the left, a hot cyan bolt the right, white-hot clash centre over a navy-black night", 7: "partial: posterized cel bands and dark ink edges read as anime, but the bolt and fire glows band into rainbow-ish posterize rings and Arjuna is a kit archer (only Karna is rigged); dust is dark mounds, not airborne dust"}
 
 
 def build(k):
-    import _agent1 as a1
+    from mathutils import Vector
+    import _agent1 as A
     k.render_setup(samples=20, style="anime", exposure=0.0)
-    k.world_sky(zenith=(0.01, 0.014, 0.032), horizon=(0.03, 0.04, 0.08), ground=(0.01, 0.01, 0.02), strength=0.8)
-    k.ground(c1=(0.03, 0.025, 0.035), c2=(0.06, 0.05, 0.07), scale=0.6)
-
-    # Left warrior (Karna raising Agneyastra) & Right warrior (kit Pandava archer launching Vajra)
-    k.hero("karna", (-4.2, 1.5, 0.0), face=-85, pose_name="arms_raised", tag_name="warriors")
-    sil = k.silhouette_mat("archer_sil", (0.02, 0.025, 0.04))
-    arj = k.kit("krk_pandava_archer", (4.2, 1.5, 0.0), face=85, scale=1.08, m=sil)
-    k.tag(arj, "warriors")
-
-    # Left: glowing amber-orange Agneyastra fireball + swirling flame ribbons
-    fire_core = k.emission("agneyastra_core", (1.0, 0.52, 0.08), 28.0)
-    fire_soft = k.glow_falloff("agneyastra_soft", (1.0, 0.38, 0.05), 10.0, 1.3)
-    fb = k.sphere("fire_orb", 0.72, (-3.4, 1.1, 2.45), fire_core, seg=20)
-    fb_halo = k.sphere("fire_halo", 1.25, (-3.4, 1.1, 2.45), fire_soft, seg=20)
-    fb_arc = k.smear((-3.4, 1.1, 2.45), 1.05, -40, 220, width=0.22, color=(1.0, 0.58, 0.12), strength=14.0, plane_rot=(80, 15, 0), name="fire_swirl")
-    for o in (fb, fb_halo, fb_arc):
+    k.world_sky(zenith=(0.004, 0.006, 0.025), horizon=(0.02, 0.035, 0.1), ground=(0.01, 0.01, 0.03), strength=0.8, stars=0.4)
+    k.sun(azimuth=0, elevation=35, color=(0.35, 0.45, 1.0), strength=0.5)
+    k.tag(k.ground(c1=(0.03, 0.03, 0.05), c2=(0.08, 0.065, 0.08), scale=0.3, bump=0.3), "ground")
+    h = k.hero("karna", (-2.8, 0.8, 0), face=80, pose_name="arms_raised", tag_name="karna")
+    orb_c = Vector((-2.6, 0.8, 3.0))
+    orb = [k.sphere("fire_core", 0.55, tuple(orb_c), k.emission("fire_m", (1.0, 0.5, 0.1), 12), seg=24)]
+    orb += A.embers(k, tuple(orb_c), (0.5, 0.5, 0.6), n=40, color=(1.0, 0.45, 0.08), strength=10, seed=7, name="flames",
+                    length=(0.4, 0.9), width=(0.06, 0.12)),
+    for o in orb:
         o.visible_shadow = False
-        k.tag(o, "agneyastra")
-    k.tag(a1.embers(k, (-3.2, 1.1, 2.4), (1.2, 0.6, 1.0), n=55, color=(1.0, 0.55, 0.1), strength=16.0, seed=31,
-                    name="fire_sparks", dir=(0.7, 0.0, 0.4)), "agneyastra")
-
-    # Right: jagged electric-cyan Vajra lightning arrow + streaking bolts toward center
-    cyan_em = k.emission("vajra_cyan", (0.18, 0.92, 1.0), 30.0)
-    cyan_soft = k.glow_falloff("vajra_soft", (0.12, 0.85, 1.0), 10.0, 1.4)
-    v_arrow = k.arrow((3.4, 1.2, 1.95), (0.6, 1.2, 2.25), r=0.04, m=cyan_em, head_m=cyan_em, name="vajra_arrow")
-    v_arrow.visible_shadow = False
-    k.tag(v_arrow, "vajra")
-    for i, (p0, p1) in enumerate((
-        ((3.8, 1.2, 1.95), (0.3, 1.2, 2.3)),
-        ((4.5, 1.4, 2.6), (0.8, 1.2, 2.15)),
-        ((3.2, 1.0, 1.5), (0.9, 1.2, 2.45)),
-    )):
-        b = a1.lightning_bolt(k, p0, p1, cyan_em, segments=10, jitter=0.38, width=0.09, seed=31 + i, forks=3, name=f"vajra_bolt{i}")
-        k.tag(b, "vajra")
-    v_glow = k.sphere("vajra_tip_glow", 0.65, (0.65, 1.2, 2.25), cyan_soft, seg=16)
-    v_glow.visible_shadow = False
-    k.tag(v_glow, "vajra")
-
-    # Dual contrasting emissive key lights
-    k.light("POINT", (-3.2, 0.4, 2.4), color=(1.0, 0.48, 0.08), energy=1800, size=0.6)
-    k.light("POINT", (3.0, 0.4, 2.2), color=(0.15, 0.88, 1.0), energy=1800, size=0.6)
-
-    # Dark dust clouds in background & low ground
-    dust_m = k.glow_falloff("duel_dust_m", (0.09, 0.10, 0.15), 0.7, 1.8)
-    for i, (dx, dy, dz, sx) in enumerate(((-4, 5, 1.2, 4.5), (4, 5, 1.2, 4.5), (0, 7, 1.8, 6.5))):
-        d = k.sphere(f"duel_dust{i}", 1.0, (dx, dy, dz), dust_m, seg=14, scale=(sx, 1.5, 1.8))
-        d.visible_shadow = False
-        k.tag(d, "dust")
-
-    k.camera((0.0, -11.5, 1.85), (0.0, 1.5, 1.95), lens=35)
-    k.post(mist=(12, 55, (0.04, 0.05, 0.09), 0.35), bloom=1.0, bloom_threshold=0.82, posterize=10, ink=0.85, vignette=0.35, contrast=12)
+        k.tag(o, "fireball")
+    k.light("POINT", tuple(orb_c), color=(1.0, 0.5, 0.15), energy=4000, size=0.8)
+    A.embers(k, tuple(orb_c), (1.2, 1, 1.2), n=50, color=(1.0, 0.55, 0.15), strength=12, seed=3)
+    sil = k.silhouette_mat("arjuna_sil", (0.01, 0.015, 0.03))
+    arj = k.kit("krk_pandava_archer", (3.4, 2.0, 0), face=-90)
+    k.tag(arj, "arjuna")
+    hand = Vector((2.9, 2.0, 1.45))
+    clash = Vector((-0.6, 2.0, 2.4))
+    cyan = k.emission("bolt_cyan", (0.35, 0.9, 1.0), 25)
+    for o in (A.bolt(k, hand, clash, cyan, width=0.3, jag=0.05, segs=18, seed=1, branches=4, name="vajra"),
+              A.bolt(k, hand, clash, cyan, width=0.1, jag=0.09, segs=14, seed=5, branches=2, name="vajra2")):
+        k.tag(o, "lightning")
+    k.light("POINT", tuple(hand + Vector((-0.4, -0.3, 0.3))), color=(0.35, 0.85, 1.0), energy=800, size=0.3)
+    # stream of fire from orb to the clash
+    fire = k.emission("fire_stream", (1.0, 0.5, 0.12), 18)
+    k.tag(k.ribbon("fire_stream", [orb_c, orb_c.lerp(clash, 0.5) + Vector((0, 0, 0.5)), clash], [0.5, 0.35, 0.1], fire,
+                   up=(0, 1, 0)), "fireball")
+    cam = Vector((0.0, -6.0, 1.2))
+    k.halo(tuple(clash), 0.45, color=(1.0, 0.95, 0.85), strength=8, face_to=tuple(cam), rings=1, rays=18, name="starburst")
+    k.light("POINT", tuple(clash), color=(1.0, 0.9, 0.8), energy=1500, size=0.4)
+    dm = k.mat("dust_m", (0.02, 0.02, 0.035), 0.95)
+    import random
+    rnd = random.Random(4)
+    for i in range(14):
+        b = k.sphere(f"dust{i}", rnd.uniform(0.8, 1.8), (rnd.uniform(-9, 9), rnd.uniform(5, 10), 0), dm, seg=14,
+                     scale=(1.6, 1, 0.5))
+        k.tag(b, "ground")
+    k.camera(tuple(cam), (0.0, 2.0, 1.7), lens=35)
+    k.post(bloom=0.25, bloom_threshold=2.0, posterize=11, ink=0.9, vignette=0.35, saturation=1.2)

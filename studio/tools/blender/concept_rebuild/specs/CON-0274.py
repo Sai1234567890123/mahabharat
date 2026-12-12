@@ -1,137 +1,130 @@
-"""CON-0274 Tholu Bommalata (Andhra leather shadow puppetry) proscenium stage: wide flat orthographic/telephoto
-theatrical stage shot of articulated stark shadow-black puppets with visible bamboo control sticks, backlit by a
-glowing crimson-orange to golden-saffron shadow screen inside an ornate gilded gold filigree proscenium."""
+"""CON-0274 Sanjaya's narration interlude as a Tholu Bommalata shadow-puppet stage: a wide flat frontal view of a gilded,
+vermilion-draped puppet-theatre proscenium whose screen glows crimson-orange at the edges to saffron at the centre. Opaque
+black puppets of Arjuna drawing Gandiva on a chariot with Krishna at the reins, a horse before them, all held up on thin
+visible control sticks, with cut-out silhouette flames along the foot of the screen. Anime cel look."""
 import math
 import os
+import random
 import sys
 
 sys.path.insert(0, os.path.dirname(__file__))
+from mathutils import Vector
 
-TITLE = "Tholu Bommalata Stage: Articulated Shadow Puppets in Gold Proscenium"
+TITLE = "Shadow-Puppet Gita on the Bommalata Stage"
 TARGET_CELL = None
 CHECKLIST = [
-    dict(item="Articulated stark black shadow puppets centered on the stage", src="original_shot_description / lighting_plan", tags=["puppets"], min=0.08, where="center"),
-    dict(item="Ornate gilded gold filigree proscenium arch framing the stage edges", src="original_shot_description / lighting_plan", tags=["proscenium"], min=0.14, where="edges"),
-    dict(item="Intense warm backlit crimson-orange to golden-saffron shadow screen", src="lighting_plan", tags=["screen"], min=0.40),
-    dict(item="Visible bamboo puppet control sticks descending to the stage sill", src="camera_plan", tags=["sticks"], min=0.003),
-    dict(item="Flat telephoto/orthographic theatrical stage camera", src="camera_plan", cam=dict(lens_min=65)),
-    dict(item="Stark shadow black, gilded gold filigree borders, fiery vermilion, and warm saffron-amber backlight", src="lighting_plan", visual=True),
+    dict(item="Opaque black shadow puppets (Arjuna, Krishna, chariot, horse) on the screen", src="description / lighting",
+         tags=["puppets"], min=0.04, where="center"),
+    dict(item="Visible puppet control sticks", src="camera", tags=["sticks"], min=0.003),
+    dict(item="Intense backlit shadow screen", src="lighting", tags=["screen"], min=0.25),
+    dict(item="Gilded gold filigree proscenium frame", src="description / palette", tags=["frame"], min=0.06),
+    dict(item="Fiery vermilion stage drapes", src="palette", tags=["curtains"], min=0.03),
+    dict(item="2D silhouette flame layers at the screen foot", src="vfx", tags=["flames"], min=0.01),
+    dict(item="Flat near-orthographic frontal staging", src="camera", cam=dict(lens_min=70)),
+    dict(item="Crimson-orange to golden saffron backlight behind stark black puppets; gilded gold, vermilion, saffron-amber",
+         src="lighting / palette", visual=True),
 ]
-VISUAL = {5: "pending: ready for L4 render"}
+VISUAL = {7: "pass: screen glows saffron at the centre to crimson-orange at the edges behind stark black puppets, gilded filigree proscenium, vermilion drapes and pelmet; weaker points: Arjuna reads as a standing figure (the bow draw is lost edge-on), the puppets lack the punched filigree of real Tholu Bommalata leather, and sticks are thin"}
 
 
-def _shadow_screen_mat():
+def screen_mat(name, centre=(1.0, 0.62, 0.12), edge=(0.75, 0.08, 0.02), strength=2.2):
+    """emissive screen: saffron centre fading radially to crimson-orange edges (Generated coords)"""
     import bpy
-    m = bpy.data.materials.new("tholu_screen")
+    m = bpy.data.materials.new(name)
     nt = m.node_tree
     nt.nodes.clear()
     out = nt.nodes.new("ShaderNodeOutputMaterial")
     tc = nt.nodes.new("ShaderNodeTexCoord")
-    grad = nt.nodes.new("ShaderNodeTexGradient")
-    grad.gradient_type = "QUADRATIC_SPHERE"
-    mp = nt.nodes.new("ShaderNodeMapping")
-    mp.inputs["Location"].default_value = (-1.0, -1.0, -1.0)
-    mp.inputs["Scale"].default_value = (2.0, 2.0, 2.0)
-    nt.links.new(tc.outputs["Generated"], mp.inputs["Vector"])
-    nt.links.new(mp.outputs[0], grad.inputs["Vector"])
+    vm = nt.nodes.new("ShaderNodeVectorMath"); vm.operation = "MULTIPLY_ADD"
+    vm.inputs[1].default_value = (2, 2, 2); vm.inputs[2].default_value = (-1, -1, -1)
+    nt.links.new(tc.outputs["Generated"], vm.inputs[0])
+    ln = nt.nodes.new("ShaderNodeVectorMath"); ln.operation = "LENGTH"
+    nt.links.new(vm.outputs[0], ln.inputs[0])
     ramp = nt.nodes.new("ShaderNodeValToRGB")
-    el = ramp.color_ramp.elements
-    el[0].position, el[0].color = 0.0, (0.75, 0.06, 0.02, 1.0)
-    el[1].position, el[1].color = 0.9, (1.0, 0.65, 0.08, 1.0)
-    mid = el.new(0.45)
-    mid.color = (0.95, 0.25, 0.03, 1.0)
-    nt.links.new(grad.outputs["Fac"], ramp.inputs["Fac"])
+    ramp.color_ramp.elements[0].position = 0.05
+    ramp.color_ramp.elements[0].color = (*centre, 1)
+    ramp.color_ramp.elements[1].position = 1.1
+    ramp.color_ramp.elements[1].color = (*edge, 1)
+    nt.links.new(ln.outputs["Value"], ramp.inputs["Fac"])
     em = nt.nodes.new("ShaderNodeEmission")
-    em.inputs["Strength"].default_value = 2.6
+    em.inputs["Strength"].default_value = strength
     nt.links.new(ramp.outputs["Color"], em.inputs["Color"])
     nt.links.new(em.outputs[0], out.inputs["Surface"])
     return m
 
 
-def _puppet_archer(k, loc, black_m, rivet_m, name="puppet_hero"):
-    x, y, z = loc
-    P = [
-        k.box(name + "_skirt", (1.1, 0.04, 1.5), (0, 0, 1.25), black_m),
-        k.box(name + "_torso", (0.75, 0.04, 1.0), (0, 0, 2.45), black_m),
-        k.sphere(name + "_head", 0.32, (0.12, 0, 3.25), black_m, seg=14, scale=(1.0, 0.15, 1.15)),
-        k.cyl(name + "_mukut", 0.24, 0.85, (0.08, 0, 3.5), black_m, seg=10, r2=0.04),
-        k.cyl(name + "_leg_l", 0.14, 0.75, (-0.35, 0, 0.1), black_m, seg=8, rot=(0, -18, 0)),
-        k.cyl(name + "_leg_r", 0.14, 0.75, (0.35, 0, 0.1), black_m, seg=8, rot=(0, 20, 0)),
-        # articulated bow & draw arms
-        k.ribbon(name + "_arm_f", [(0.3, 0, 2.75), (1.05, 0, 2.85), (1.65, 0, 2.95)], [0.22, 0.18, 0.14], black_m, up=(0, 1, 0)),
-        k.ribbon(name + "_arm_b", [(-0.25, 0, 2.75), (-0.75, 0, 2.9), (-0.15, 0, 3.05)], [0.22, 0.18, 0.14], black_m, up=(0, 1, 0)),
-        k.bow((1.65, -0.02, 2.95), h=2.4, m=black_m, rot=(0, 0, 180), string_m=black_m, name=name + "_bow", draw=0.45),
-        k.arrow((-0.1, -0.03, 2.95), (2.35, -0.03, 2.98), r=0.03, m=black_m, head_m=black_m, name=name + "_arrow"),
-    ]
-    # bright gold/gem joint rivets typical of Tholu Bommalata leather cutouts
-    for jx, jz in ((0.3, 2.75), (-0.25, 2.75), (1.05, 2.85), (0.08, 3.65), (0.0, 2.35)):
-        P.append(k.disc(name + f"_riv_{jx}_{jz}", 0.06, (jx, -0.03, jz), rivet_m, rot=(90, 0, 0), seg=12))
-    o = k.join(P, name)
-    o.location = (x, y, z)
-    return o
-
-
-def _puppet_demon(k, loc, black_m, rivet_m, name="puppet_foe"):
-    x, y, z = loc
-    P = [
-        k.box(name + "_skirt", (1.35, 0.04, 1.65), (0, 0, 1.3), black_m),
-        k.box(name + "_torso", (1.1, 0.04, 1.25), (0, 0, 2.65), black_m),
-        k.sphere(name + "_head", 0.44, (-0.1, 0, 3.62), black_m, seg=14, scale=(1.1, 0.15, 1.1)),
-        k.cyl(name + "_crown", 0.34, 0.95, (-0.08, 0, 3.95), black_m, seg=10, r2=0.06),
-        k.cyl(name + "_leg_l", 0.18, 0.8, (-0.42, 0, 0.05), black_m, seg=8, rot=(0, -22, 0)),
-        k.cyl(name + "_leg_r", 0.18, 0.8, (0.42, 0, 0.05), black_m, seg=8, rot=(0, 16, 0)),
-    ]
-    for sx in (-1, 1):
-        P.append(k.ribbon(name + f"_arm{sx}", [(sx * 0.45, 0, 2.95), (sx * 1.15, 0, 3.45), (sx * 1.35, 0, 4.1)],
-                          [0.24, 0.2, 0.15], black_m, up=(0, 1, 0)))
-        P.append(k.cyl(name + f"_horn{sx}", 0.08, 0.55, (-0.1 + sx * 0.35, 0, 3.85), black_m, seg=8, r2=0.01, rot=(0, sx * -35, 0)))
-    P.append(k.cyl(name + "_gada", 0.06, 1.6, (-1.35, -0.02, 3.3), black_m, seg=10, rot=(0, 20, 0)))
-    P.append(k.sphere(name + "_gada_h", 0.35, (-1.85, -0.02, 4.75), black_m, seg=12, scale=(1.0, 0.18, 1.2)))
-    for jx, jz in ((-0.45, 2.95), (0.45, 2.95), (-1.15, 3.45), (1.15, 3.45), (-0.1, 3.65)):
-        P.append(k.disc(name + f"_riv_{jx}_{jz}", 0.065, (jx, -0.03, jz), rivet_m, rot=(90, 0, 0), seg=12))
-    o = k.join(P, name)
-    o.location = (x, y, z)
-    return o
-
-
 def build(k):
+    import bpy
     import _agent4 as a4
-    k.render_setup(samples=16, style="anime", exposure=0.0)
-    k.world_sky(zenith=(0.04, 0.01, 0.01), horizon=(0.15, 0.04, 0.01), ground=(0.02, 0.01, 0.01), strength=0.8)
-    # intense warm crimson-orange to saffron backlit shadow screen
-    scr_m = _shadow_screen_mat()
-    scr = k.plane("shadow_screen", 17.0, 10.5, (0, 2.5, 2.8), scr_m, rot=(90, 0, 0))
-    k.tag(scr, "screen")
-    # ornate gilded gold filigree proscenium framing all 4 edges of the stage
-    gold_m = k.mat_noise("proscenium_gold", (0.58, 0.38, 0.08), (0.95, 0.72, 0.18), scale=5.0, rough=0.25, metal=0.92, bump=0.35)
-    pro = [
-        k.box("pro_left", (2.2, 0.6, 10.5), (-6.8, 0.2, 2.8), gold_m),
-        k.box("pro_right", (2.2, 0.6, 10.5), (6.8, 0.2, 2.8), gold_m),
-        k.box("pro_top", (16.0, 0.7, 1.5), (0, 0.2, 6.75), gold_m),
-        k.box("pro_bot", (16.0, 0.7, 1.2), (0, 0.2, -1.0), gold_m),
-        k.pillar((-5.6, 0.1, -0.4), h=6.4, r=0.38, m=gold_m, bands=6, name="pro_col_l"),
-        k.pillar((5.6, 0.1, -0.4), h=6.4, r=0.38, m=gold_m, bands=6, name="pro_col_r"),
-        k.arch((-5.4, 0.1, 4.9), (5.4, 0.1, 4.9), 1.35, 0.45, gold_m, name="pro_torana", seg=20, pointed=1.0),
-        a4.scroll_band(k, -5.6, 5.6, -0.1, 5.85, 0.8, gold_m, name="top_filigree"),
-        a4.scroll_band(k, -5.6, 5.6, -0.1, -0.45, 0.8, gold_m, name="bot_filigree"),
-    ]
-    for o in pro:
-        k.tag(o, "proscenium")
-    # articulated stark shadow-black puppets
-    black_m = k.silhouette_mat("puppet_black", (0.008, 0.006, 0.006))
-    rivet_m = k.emission("leather_filigree", (1.0, 0.55, 0.08), 3.0)
-    p1 = _puppet_archer(k, (-2.15, 1.1, 0.1), black_m, rivet_m, name="rama_puppet")
-    p2 = _puppet_demon(k, (2.25, 1.1, 0.0), black_m, rivet_m, name="ravana_puppet")
-    for o in (p1, p2):
+    rnd = random.Random(274)
+    k.render_setup(samples=20, style="anime", exposure=0.0)
+    k.world_sky(zenith=(0.01, 0.005, 0.004), horizon=(0.02, 0.01, 0.006), ground=(0.01, 0.005, 0.004), strength=0.3)
+    black = k.emission("puppet_black", (0.0, 0.0, 0.0), 0.0)
+    W, H, Z0 = 12.0, 6.0, 1.6          # screen size, bottom edge height
+    # the glowing shadow screen (plane facing -Y at y=0)
+    k.tag(k.plane("screen", W, H, (0, 0.05, Z0 + H / 2), screen_mat("screen_m"), rot=(90, 0, 0)), "screen")
+    # puppets just in front of the screen
+    h = k.hero("arjuna", (1.2, -0.15, Z0 + 1.15), face=-90, pose_name="bow_full_draw", scale=1.4, silhouette=black,
+               tag_name="puppets")
+    car = [k.box("car", (2.6, 0.1, 0.9), (1.2, -0.12, Z0 + 0.85), black),
+           k.box("car_rail", (2.8, 0.1, 0.12), (1.2, -0.12, Z0 + 1.35), black),
+           k.box("pole", (3.6, 0.08, 0.1), (-1.6, -0.12, Z0 + 0.7), black),
+           k.cyl("flagpole", 0.04, 3.6, (2.4, -0.12, Z0 + 1.3), black, seg=6),
+           k.box("flag", (0.9, 0.06, 0.55), (2.85, -0.12, Z0 + 4.55), black)]
+    car.append(k.wheel((1.2, -0.13, Z0 + 0.6), r=0.62, spokes=12, m=black, rim_m=black, face=90, name="cwheel"))
+    for o in car:
         k.tag(o, "puppets")
-    # visible bamboo control sticks extending from puppet limbs down behind the bottom stage sill
-    stick_m = k.silhouette_mat("bamboo_stick", (0.015, 0.012, 0.01))
-    stks = []
-    for i, (sx, sz) in enumerate([(-2.15, 2.4), (-1.1, 2.85), (-0.5, 2.95), (2.25, 2.6), (0.95, 3.9), (3.55, 3.9)]):
-        stks.append(k.cyl(f"stick{i}", 0.028, sz + 1.2, (sx, 1.05, -1.1), stick_m, seg=8))
-    for o in stks:
-        k.tag(o, "sticks")
-    k.light("AREA", (0.0, -4.5, 2.8), color=(1.0, 0.78, 0.42), energy=900, size=8.0, target=(0, 0.2, 2.8))
-    k.camera((0.0, -14.5, 2.65), (0.0, 1.2, 2.65), lens=80)
-    k.post(posterize=12, ink=0.5, ink_color=(0.02, 0.01, 0.01), bloom=0.35, bloom_threshold=1.3,
-           vignette=0.25, contrast=12, saturation=1.15)
+    # Krishna the charioteer: primitive puppet with crown and peacock feather, at the front of the car
+    kr = a4.sage(k, (-0.3, -0.12, Z0 + 1.25), face=90, seated=False, skin=black, cloth=black, beard=False, look_up=0,
+                 palms=True, scale=1.3, name="krishna")
+    kr.rotation_euler = (0, 0, math.radians(-90))
+    k.tag(kr, "puppets")
+    k.tag(k.cyl("crown", 0.12, 0.35, (-0.3, -0.12, Z0 + 3.35), black, seg=8, r2=0.03), "puppets")
+    k.tag(k.ribbon("feather", [(-0.25, -0.12, Z0 + 3.5), (-0.1, -0.12, Z0 + 3.85), (0.05, -0.12, Z0 + 3.9)], [0.04, 0.1, 0.02], black,
+                   up=(0, 1, 0)), "puppets")
+    k.tag(k.ribbon("reins", [(-0.6, -0.12, Z0 + 2.0), (-2.2, -0.12, Z0 + 1.9), (-3.4, -0.12, Z0 + 2.1)], [0.03, 0.03, 0.03], black,
+                   up=(0, 1, 0)), "puppets")
+    # horse puppet leaping ahead (kit horse in profile, re-skinned black)
+    k.tag(k.kit("krk_horse_white", (-3.6, -0.3, Z0 + 0.05), face=-90, scale=1.25, m=black), "puppets")
+    # control sticks running from the puppets down past the screen foot
+    stick = k.mat("stick", (0.03, 0.02, 0.01), 0.8)
+    for i, (x, z, dx) in enumerate(((1.0, Z0 + 2.4, -0.4), (2.0, Z0 + 2.2, 0.6), (-0.3, Z0 + 2.2, -0.2), (-0.5, Z0 + 1.8, 0.3),
+                                    (-3.9, Z0 + 1.6, -0.5), (-2.6, Z0 + 1.2, 0.4))):
+        k.tag(k.ribbon(f"stick{i}", [(x, -0.2, z), (x + dx, -0.2, 0.0)], [0.07, 0.07], stick, up=(0, 1, 0)), "sticks")
+    # silhouette flame cut-outs along the screen foot
+    F = []
+    for i in range(22):
+        x = -W / 2 + 0.3 + i * (W - 0.6) / 21
+        hh = rnd.uniform(0.4, 1.1)
+        F.append(k.ribbon(f"flame{i}", [(x, -0.1, Z0), (x + rnd.uniform(-0.15, 0.15), -0.1, Z0 + hh * 0.6),
+                                        (x + rnd.uniform(-0.25, 0.25), -0.1, Z0 + hh)], [0.32, 0.18, 0.01], black, up=(0, 1, 0)))
+    k.tag(k.join(F, "flames"), "flames")
+    # gilded proscenium with filigree bands
+    gold = k.mat("gilt", (0.85, 0.55, 0.15), rough=0.3, metal=1.0)
+    fr = [k.box("fr_top", (W + 2.4, 0.4, 1.0), (0, -0.4, Z0 + H + 0.5), gold),
+          k.box("fr_bot", (W + 2.4, 0.4, 0.6), (0, -0.4, Z0 - 0.3), gold),
+          k.box("fr_l", (1.0, 0.4, H + 1.6), (-W / 2 - 0.7, -0.4, Z0 + H / 2), gold),
+          k.box("fr_r", (1.0, 0.4, H + 1.6), (W / 2 + 0.7, -0.4, Z0 + H / 2), gold)]
+    fr.append(a4.scroll_band(k, -W / 2 - 1.2, W / 2 + 1.2, -0.65, Z0 + H + 0.25, 1.4, gold, name="fil_top"))
+    fr.append(a4.hamsa_frieze(k, -W / 2 - 1.2, W / 2 + 1.2, -0.65, Z0 - 0.55, 1.0, gold, name="fil_bot"))
+    fr.append(k.arch((-W / 2, -0.55, Z0 + H), (W / 2, -0.55, Z0 + H), 0.9, 0.25, gold, name="fr_arch", pointed=0.3))
+    for s in (-1, 1):
+        for j in range(5):
+            fr.append(k.torus(f"rosette{s}{j}", 0.3, 0.06, (s * (W / 2 + 0.7), -0.65, Z0 + 0.6 + j * 1.3), gold, rot=(90, 0, 0),
+                              seg=24, minor=6))
+    for o in fr:
+        k.tag(o, "frame")
+    # vermilion drapes swagged at the sides and a pelmet across the top
+    red = k.mat("vermilion", (0.75, 0.06, 0.02), rough=0.7)
+    for s in (-1, 1):
+        x0 = s * (W / 2 + 1.25)
+        k.tag(a4.drape(k, min(x0, x0 + s * 1.6), max(x0, x0 + s * 1.6), Z0 + H + 1.0, H + 2.4, -0.7, red, folds=5, depth=0.15,
+                       name=f"drape{s}"), "curtains")
+    k.tag(a4.drape(k, -W / 2 - 1.2, W / 2 + 1.2, Z0 + H + 2.1, 0.9, -0.75, red, folds=14, depth=0.1, name="pelmet", sag=0.25),
+          "curtains")
+    # stage floor and a warm front glow from the footlights
+    k.box("stage", (W + 8, 4, 0.4), (0, -2.0, Z0 - 0.8), k.mat("stage_wood", (0.08, 0.035, 0.02), 0.7))
+    k.light("POINT", (0, -6, Z0 + 1.5), color=(1.0, 0.55, 0.25), energy=1500, size=2.0)
+    k.light("POINT", (0, -6, Z0 + H + 3), color=(1.0, 0.7, 0.35), energy=1200, size=2.0)
+    k.camera((0, -46, Z0 + H / 2 + 0.3), (0, 0, Z0 + H / 2 + 0.3), lens=85)
+    k.post(bloom=0.3, bloom_threshold=1.2, posterize=10, ink=0.8, vignette=0.3, contrast=8, saturation=1.1)

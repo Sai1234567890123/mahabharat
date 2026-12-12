@@ -1,92 +1,62 @@
-"""CON-0193 Tight centered FX element study: stylized 3-tier vertical licking flame tongue over dark checkerboard."""
+"""CON-0193 FX element study: one vertical licking flame tongue, centred and isolated over a dark charcoal alpha
+checkerboard, straight-on orthographic sprite view. Flat cel flame in three luminance tiers (cream-white teardrop
+core, sulfur-yellow body, translucent chartreuse-olive outer wisps) with crisp edges and a soft rim bloom, plus a few
+detached ember triangles rising. Reusable recipe for yajna/havan altar flames and Agneyastra arrow-tip fire."""
 import math
 import pathlib
-import random
 import sys
+
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
-TITLE = "Stylized Vertical Flame Tongue FX Study"
+
+TITLE = "FX: The Agni Flame Tongue Sprite"
 TARGET_CELL = None
 CHECKLIST = [
-    dict(item="Centered 3-tier vertical licking flame tongue (core, body, outer wisps)", src="description / lighting", tags=["flame"], min=0.05, where="center"),
-    dict(item="Floating detached triangular ember sparks rising above flame", src="story_purpose / vfx", tags=["embers"], min=0.002),
-    dict(item="Altar/emitter base beneath the flame tongue", src="story_purpose", tags=["base"], min=0.008),
-    dict(item="Dark charcoal alpha-style checkerboard backdrop", src="description / palette", tags=["backdrop"], min=0.40),
-    dict(item="Static centered orthographic-like FX framing", src="camera", cam=dict(lens_min=45)),
-    dict(item="Self-emissive 3-tier cream-white, sulfur-yellow, and chartreuse-olive luminance", src="lighting", visual=True),
-    dict(item="Crisp cel-edged stylized 2D vector/anime flame silhouette", src="style / palette", visual=True),
+    dict(item="Vertical licking flame tongue, tight and centred", src="description / camera", tags=["flame"], min=0.08,
+         where="center"),
+    dict(item="White-hot inner teardrop core", src="lighting / palette", tags=["core"], min=0.01, where="center"),
+    dict(item="Floating detached ember triangles", src="vfx", tags=["embers"], min=0.001),
+    dict(item="Dark charcoal alpha checkerboard backdrop", src="description / palette", tags=["checker"], min=0.4),
+    dict(item="Straight-on locked-off orthographic sprite view", src="camera", cam=dict(pitch_min=-3, pitch_max=3)),
+    dict(item="Three-tier luminance: cream-white core, sulfur-yellow body, chartreuse-olive wisps, crisp rim bloom",
+         src="lighting / palette", visual=True),
+    dict(item="Clean graphic cel-edged flame, zero noisy particle clutter", src="style / vfx", visual=True),
 ]
-VISUAL = {5: "pending: ready for L4 render", 6: "pending: ready for L4 render"}
-
-
-def _flame_layer(k, name, h, max_w, y_off, phase, amp, color, strength):
-    n = 28
-    pts, ws = [], []
-    for i in range(n + 1):
-        t = i / n
-        wave = math.sin(t * 7.5 + phase) * amp * (t ** 1.1) + math.sin(t * 14.0 + phase * 1.7) * amp * 0.25 * t
-        pts.append((wave, y_off, 0.16 + t * h))
-        env = math.sin(math.pi * (t ** 0.65)) * (1.0 - 0.35 * t)
-        ws.append(max(0.01, max_w * env))
-    m = k.emission(name + "_m", color, strength)
-    o = k.ribbon(name, pts, ws, m, up=(0, -1, 0))
-    o.visible_shadow = False
-    return o
+VISUAL = {5: "partial: cream-white core, sulfur-yellow body and olive-chartreuse wisps read as three tiers with a soft rim glow, but the outer wisp is a rounded blob more than licking tongues",
+          6: "pass: flat cel-edged flame on a clean charcoal/grey checkerboard, a handful of detached ember triangles, no particle clutter"}
 
 
 def build(k):
     import bpy
-    import bmesh
-    import _agent3
-    rnd = random.Random(93)
-    k.render_setup(samples=20, style="anime", exposure=-0.1)
-    k.world_sky(zenith=(0.04, 0.04, 0.045), horizon=(0.06, 0.06, 0.065), ground=(0.03, 0.03, 0.035), strength=0.35)
-
-    # Dark charcoal alpha-style checkerboard backdrop & plinth floor
-    chk = _agent3.checker_mat("alpha_grid", (0.045, 0.045, 0.05), (0.105, 0.105, 0.115), scale=10.0, rough=0.95, spec=0.05)
-    bg = k.plane("fx_backdrop", 12, 8, (0.0, 2.5, 1.3), chk, rot=(90, 0, 0))
-    fl = k.plane("fx_floor", 12, 12, (0.0, 0.0, 0.0), k.mat("dark_floor", (0.035, 0.035, 0.04), rough=0.95))
-    k.tag(bg, "backdrop")
-    k.tag(fl, "backdrop")
-
-    # Small dark ritual altar / emitter base
-    base_m = k.mat("altar_base", (0.08, 0.075, 0.07), rough=0.7, metal=0.3)
-    base = k.cyl("emitter_base", 0.38, 0.16, (0.0, 0.0, 0.0), base_m, seg=24, r2=0.28)
-    k.tag(base, "base")
-
-    # 3-tier cel-edged vertical licking flame tongue (outer chartreuse-olive -> mid sulfur-yellow -> inner cream-white)
-    outer_main = _flame_layer(k, "flame_outer", h=1.88, max_w=0.68, y_off=0.04, phase=0.2, amp=0.14,
-                              color=(0.56, 0.86, 0.14), strength=4.5)
-    outer_wisp_l = _flame_layer(k, "wisp_l", h=1.45, max_w=0.24, y_off=0.03, phase=1.4, amp=0.22,
-                                color=(0.52, 0.80, 0.12), strength=4.2)
-    outer_wisp_l.location.x = -0.18
-    outer_wisp_r = _flame_layer(k, "wisp_r", h=1.35, max_w=0.22, y_off=0.03, phase=-1.1, amp=0.20,
-                                color=(0.52, 0.80, 0.12), strength=4.2)
-    outer_wisp_r.location.x = 0.17
-    mid_body = _flame_layer(k, "flame_mid", h=1.48, max_w=0.46, y_off=0.0, phase=0.35, amp=0.10,
-                            color=(0.95, 0.94, 0.18), strength=7.5)
-    inner_core = _flame_layer(k, "flame_core", h=0.98, max_w=0.24, y_off=-0.03, phase=0.5, amp=0.05,
-                              color=(1.0, 0.98, 0.82), strength=13.0)
-    for o in (outer_main, outer_wisp_l, outer_wisp_r, mid_body, inner_core):
-        k.tag(o, "flame")
-
-    # Floating detached triangular ember flecks
-    em_y = k.emission("ember_tri_y", (0.96, 0.95, 0.22), 10.0)
-    em_c = k.emission("ember_tri_c", (0.62, 0.90, 0.18), 7.5)
-    for i in range(14):
-        bm = bmesh.new()
-        s = rnd.uniform(0.03, 0.065)
-        v0 = bm.verts.new((-s * 0.5, 0, 0))
-        v1 = bm.verts.new((s * 0.5, 0, 0))
-        v2 = bm.verts.new((rnd.uniform(-0.02, 0.02), 0, s * 1.9))
-        bm.faces.new((v0, v1, v2))
-        tri = k.mesh_obj(f"ember_tri_{i}", bm, em_y if i % 2 == 0 else em_c)
-        tri.location = (rnd.uniform(-0.48, 0.48), -0.04, rnd.uniform(1.15, 2.22))
-        tri.rotation_euler = (0, math.radians(rnd.uniform(-22, 22)), 0)
-        tri.visible_shadow = False
-        k.tag(tri, "embers")
-
-    # Subtle bounce light on base
-    k.light("POINT", (0.0, -0.35, 0.85), color=(0.92, 0.95, 0.28), energy=45, size=0.3)
-
-    k.camera((0.0, -6.2, 1.25), (0.0, 0.0, 1.25), lens=55)
-    k.post(bloom=0.75, bloom_threshold=0.85, posterize=8, ink=0.7, ink_color=(0.04, 0.05, 0.02), contrast=10, vignette=0.25)
+    import _agent3 as G
+    k.render_setup(samples=20, style="anime", exposure=0.0)
+    k.world_sky(zenith=(0.02, 0.02, 0.02), horizon=(0.02, 0.02, 0.02), ground=(0.02, 0.02, 0.02), strength=0.2)
+    # dark alpha checkerboard (self-lit so it stays a flat charcoal / grey grid)
+    nt_m = G.checker_mat("alpha_grid", (0.09, 0.09, 0.095), (0.2, 0.2, 0.21), scale=14.0)
+    b = nt_m.node_tree.nodes["Principled BSDF"]
+    ck = [n for n in nt_m.node_tree.nodes if n.type == "TEX_CHECKER"][0]
+    nt_m.node_tree.links.new(ck.outputs["Color"], b.inputs["Emission Color"])
+    b.inputs["Emission Strength"].default_value = 1.0
+    bg = k.plane("checker", 16, 9, (0, 0.5, 4.5), nt_m, rot=(90, 0, 0))
+    k.tag(bg, "checker")
+    # three cel tiers, each a flat flame silhouette slightly in front of the last
+    outer = k.emission("flame_outer", (0.55, 0.62, 0.1), 2.0, alpha=0.75)
+    mid = k.emission("flame_mid", (1.0, 0.88, 0.12), 4.0)
+    core = k.emission("flame_core", (1.0, 0.97, 0.82), 9.0)
+    F = [G.flame_shape(k, "wisp_outer", (0.0, 1.0), 5.6, 1.9, outer, sway=0.7, freq=2.4, phase=0.3, y=0.0),
+         G.flame_shape(k, "wisp_l", (-0.55, 2.2), 3.4, 0.9, outer, sway=-0.6, freq=2.0, phase=1.4, lean=-0.4, y=0.01),
+         G.flame_shape(k, "wisp_r", (0.6, 2.0), 3.0, 0.8, outer, sway=0.6, freq=1.8, phase=2.2, lean=0.5, y=0.01),
+         G.flame_shape(k, "body", (0.0, 1.05), 4.6, 1.45, mid, sway=0.55, freq=2.2, phase=0.5, y=-0.02)]
+    k.tag(k.join(F, "flame"), "flame")
+    c = G.flame_shape(k, "core", (0.0, 1.1), 2.4, 0.85, core, sway=0.2, freq=1.5, phase=0.6, y=-0.04)
+    k.tag(c, "core")
+    # glow halo behind (rim bloom), and detached rising ember triangles
+    halo = k.sphere("rim_glow", 1.0, (0, 0.3, 3.6), k.glow_falloff("rim_glow_m", (0.75, 0.8, 0.15), 0.3, 3.0), seg=24,
+                    scale=(1.1, 0.2, 2.4))
+    halo.visible_shadow = False
+    k.tag(halo, "flame_glow")
+    em = k.emission("ember_tri", (1.0, 0.85, 0.2), 6.0)
+    k.tag(G.triangles(k, (0.0, 6.6), (1.5, 0.35), 7, (0.05, 0.12), em, seed=4, name="embers", y=-0.05), "embers")
+    cam = k.camera((0, -12, 4.0), (0, 0, 4.0), lens=50)
+    cam.data.type = "ORTHO"
+    cam.data.ortho_scale = 11.0
+    k.post(bloom=0.6, bloom_threshold=0.9, posterize=8, vignette=0.0, saturation=1.1, contrast=6)

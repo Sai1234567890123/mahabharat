@@ -1,69 +1,104 @@
-"""CON-0196 Night-jungle martial arts sakuga: warrior smashing dark tree trunk with glowing orange campfire uplight."""
+"""CON-0196 STAGING: Karna vs Arjuna, the hand-to-hand break in a night-jungle skirmish. Low-angle medium two-shot:
+Arjuna (rig) whips a high side kick that smashes the sal trunk Karna has just slipped behind; bark splinters burst,
+a crisp sakuga smear trails the leg, a campfire on the ground throws hard orange uplight and drifting embers into deep
+night-jungle black, with a cool cobalt/navy fill and a warm yellow rim. Karna = dark primitive mannequin (one rig per
+scene). 2D anime cel look (anime + posterize + ink)."""
 import math
 import pathlib
 import random
 import sys
+
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
-TITLE = "Night-Jungle Tree-Smash Sakuga Impact"
+
+TITLE = "Staging: The Kick That Splits the Sal Tree"
 TARGET_CELL = None
 CHECKLIST = [
-    dict(item="Warrior executing dynamic upward strike against foreground tree trunk", src="description / style", tags=["warrior"], min=0.05),
-    dict(item="Dark burnt-umber jungle tree trunks and night foliage", src="style (palette)", tags=["jungle"], min=0.25),
-    dict(item="Crisp white-orange strike smear and flying tree-bark splinters", src="style (vfx)", tags=["smear"], min=0.008),
-    dict(item="Glowing orange campfire embers drifting through night air", src="style (vfx/lighting)", tags=["embers"], min=0.002),
-    dict(item="Dynamic low-angle upward action framing", src="camera", cam=dict(lens_max=38, z_max=1.0, pitch_min=5)),
-    dict(item="Dramatic warm orange campfire uplight vs deep night-black and cobalt shadows", src="lighting", visual=True),
-    dict(item="Theatrical 2D cel-shaded sakuga impact feel with kinetic motion energy", src="style", visual=True),
+    dict(item="Arjuna mid high-kick, tight martial-arts pose", src="description / camera_angle", tags=["arjuna"], min=0.04),
+    dict(item="Karna, the rival, in the two-shot", src="hero_focus / shot_scale", tags=["karna"], min=0.01),
+    dict(item="Tree trunk smashed by the kick, bark splinters flying", src="camera_angle / vfx", tags=["tree", "splinters"],
+         min=0.002),
+    dict(item="Campfire with glowing orange embers drifting in the night air", src="lighting / vfx", tags=["fire"], min=0.004),
+    dict(item="Low-angle dynamic camera", src="camera_angle", cam=dict(z_max=1.0, pitch_min=3)),
+    dict(item="Warm orange campfire uplight against deep night-jungle shadows; cobalt/navy cel shadow, yellow rim",
+         src="lighting / palette", visual=True),
+    dict(item="Bold high-contrast anime sakuga look with a crisp motion smear on the kicking leg", src="style / vfx",
+         visual=True),
 ]
-VISUAL = {5: "pending: ready for L4 render", 6: "pending: ready for L4 render"}
+VISUAL = {5: "pass: hard orange campfire uplight bathes the kicker and the trunk against near-black jungle; Karna catches a warm yellow rim, but the cobalt/navy cel shadow reads only faintly in the fern and tree linework",
+          6: "partial: posterized cel bands, ink lines and a crisp smear trailing the kick read as anime sakuga, but the smear is a broad pale crescent and the kick reads more as a stomp toward the trunk than a clean high side kick; Karna is a primitive mannequin (one rig per scene)"}
 
 
 def build(k):
     import bpy
-    import moves
-    import _agent3
-    rnd = random.Random(196)
-    k.render_setup(samples=20, style="anime", exposure=-0.15)
-    k.world_sky(zenith=(0.008, 0.012, 0.025), horizon=(0.025, 0.032, 0.055), ground=(0.006, 0.005, 0.004), strength=0.35)
-
-    # Dark jungle floor & gnarled burnt-umber tree trunks + ferns
-    k.ground(size=120, c1=(0.025, 0.018, 0.012), c2=(0.055, 0.038, 0.024), scale=2.0, rough=0.95, bump=0.4)
-    bark = k.mat_noise("jungle_bark", (0.045, 0.025, 0.015), (0.11, 0.06, 0.03), scale=3.5, rough=0.9, bump=0.6)
-    leaf = k.mat("jungle_leaf", (0.02, 0.05, 0.025), rough=0.8)
-
-    main_trunk = k.cyl("impact_trunk", 0.42, 6.5, (0.92, 0.25, 0.0), bark, seg=14, r2=0.35, rot=(0, -4, 0))
-    k.displace(main_trunk, 0.08, 0.8, 12)
-    k.tag(main_trunk, "jungle")
-    for tx, ty, tr, sd in ((-2.4, 2.8, 0.35, 1), (2.6, 3.4, 0.45, 2), (-0.5, 5.2, 0.5, 3), (1.8, 6.2, 0.38, 4)):
-        tr_o, lf_o = k.tree((tx, ty, 0), h=8.0, trunk_r=tr, canopy_r=3.2, bark=bark, leaf=leaf, seed=sd, name=f"jtree_{sd}")
-        k.tag(tr_o, "jungle"); k.tag(lf_o, "jungle")
-    for fx, fy, rot in ((-1.8, 1.2, (75, 0, -25)), (1.6, 1.8, (75, 0, 30)), (-2.2, 3.8, (80, 0, 10))):
-        k.tag(k.fern_card((fx, fy, 0.1), size=1.4, m=leaf, rot=rot, seed=int(abs(fx * 10)), name=f"jfern_{fx}"), "jungle")
-
-    # Warrior delivering fierce upward strike against the tree trunk
-    arj = k.hero("arjuna", (-0.58, 0.15, 0.0), face=-72, pose_name="sword_draw", tag_name="warrior")
-    moves.arm(arj, "R", (-0.1, -0.45, -0.1), (0.35, -0.65, 0.55), (0.55, -0.7, 0.95))
-    arj.turn("chest", "X", -12, keep=True)
-    arj.key_all(bpy.context.scene.frame_current)
+    import _agent3 as A3
+    rnd = random.Random(7)
+    k.render_setup(samples=20, style="anime", exposure=0.3)
+    k.world_sky(zenith=(0.005, 0.01, 0.03), horizon=(0.02, 0.04, 0.08), ground=(0.01, 0.01, 0.015), strength=0.6)
+    k.ground(size=120, c1=(0.05, 0.035, 0.02), c2=(0.1, 0.07, 0.04), scale=1.5, loc=(0, 0, -0.01))
+    bark = k.mat_noise("bark", (0.08, 0.04, 0.02), (0.22, 0.12, 0.06), scale=6, rough=0.9, bump=0.6)
+    leaf = k.mat("leaf", (0.01, 0.04, 0.03), 0.9)
+    # the struck trunk right of frame, with a burst of splinters at the impact point
+    trunk = k.cyl("struck_trunk", 0.32, 9, (1.35, 0.15, 0), bark, seg=16, r2=0.25)
+    k.tag(trunk, "tree")
+    sm = k.mat("splinter", (0.55, 0.36, 0.18), 0.8)
+    S = []
+    for i in range(22):
+        a, el = rnd.uniform(-1.3, 1.3), rnd.uniform(-0.6, 0.9)
+        d = rnd.uniform(0.25, 0.95)
+        p = (1.1 - 0.4 * d * math.cos(a) * 0.4, 0.15 - d * math.sin(a) * 0.5 - 0.2, 1.15 + d * el)
+        S.append(k.box(f"spl{i}", (rnd.uniform(0.05, 0.16), 0.03, 0.02), p, sm,
+                       rot=(rnd.uniform(0, 180), rnd.uniform(0, 180), rnd.uniform(0, 180))))
+    k.tag(k.join(S, "splinters"), "splinters")
+    # jungle behind: dark trunks, canopy, foreground ferns
+    for i, (x, y) in enumerate([(-3.5, 4), (-1.2, 6.5), (3.8, 5), (5.5, 9), (-6, 8), (1.8, 11)]):
+        t, c = k.tree((x, y, 0), h=12, trunk_r=0.5, canopy_r=4, bark=bark, leaf=leaf, seed=i)
+        k.tag(t, "jungle"); k.tag(c, "jungle")
+    for i, (x, y, s) in enumerate([(-2.4, -0.6, 1.4), (2.7, -0.3, 1.6), (-1.4, 2.0, 1.8), (3.2, 2.2, 2.0)]):
+        k.tag(k.fern_card((x, y, 0), size=s, m=leaf, rot=(0, 0, rnd.uniform(-30, 30)), seed=i), "jungle")
+    # Arjuna: high side kick toward +X (camera at -Y sees him in profile)
+    h = k.hero("arjuna", (0, 0, 0), face=90, pose_name="stand", tag_name="arjuna")
+    from moves import arm
+    h.move("torso", (0, 0.12, -0.12))
+    h.move("foot_ik.R", (0.05, -0.95, 1.05))
+    h.move("foot_ik.L", (0.0, 0.1, 0))
+    h.turn("chest", "X", 12, keep=True)
+    arm(h, "L", (0.3, -0.6, -0.2), (0.1, -0.8, 0.55), (0.05, -0.7, 0.7))
+    arm(h, "R", (0.5, 0.6, -0.5), (0.4, 0.8, -0.2), (0.3, 0.9, -0.1))
+    h.fingers("L", 90); h.fingers("R", 90)
+    h.key_all(bpy.context.scene.frame_current)
     bpy.context.view_layer.update()
-    _agent3.no_hero_subsurf()
-
-    # Motion smear + flying tree-bark splinters
-    sm = k.smear((0.15, 0.12, 1.35), 0.85, -35, 75, width=0.20, color=(1.0, 0.65, 0.25), strength=10.0,
-                 plane_rot=(82, 0, -8), name="strike_smear")
-    k.tag(sm, "smear")
-    for i in range(14):
-        sp = k.box(f"splinter_{i}", (rnd.uniform(0.03, 0.08), 0.02, rnd.uniform(0.12, 0.32)),
-                   (0.65 + rnd.uniform(-0.45, 0.35), 0.1 + rnd.uniform(-0.35, 0.25), 1.35 + rnd.uniform(-0.4, 0.55)),
-                   bark, rot=(rnd.uniform(-60, 60), rnd.uniform(-70, 70), rnd.uniform(0, 180)))
-        k.tag(sp, "smear")
-
-    # Campfire embers & warm orange uplight vs cool cobalt night rim
-    em = k.motes((-0.2, 0.4, 1.1), (2.2, 1.6, 1.2), n=140, r=(0.006, 0.018), color=(1.0, 0.48, 0.10), strength=14.0, seed=9, name="fire_embers")
-    k.tag(em, "embers")
-    k.light("POINT", (-0.95, -0.75, 0.32), color=(1.0, 0.46, 0.08), energy=360, size=0.25)
-    k.light("SPOT", (2.8, 3.2, 3.8), color=(0.18, 0.38, 0.88), energy=950, size=0.8, target=(-0.3, 0.2, 1.3), spot=48)
-
-    k.camera((-0.2, -3.1, 0.72), (0.2, 0.2, 1.35), lens=32, roll=-8)
-    k.post(mist=(6, 30, (0.02, 0.03, 0.06), 0.45), bloom=0.65, bloom_threshold=0.85, posterize=10, ink=0.95,
-           ink_color=(0.015, 0.015, 0.025), contrast=12, vignette=0.4)
+    A3.no_hero_subsurf()
+    # crisp sakuga smear trailing the kicking leg (hip pivot, arc from low-back up to the trunk)
+    k.tag(k.smear((0, -0.12, 0.95), 0.95, -110, 8, width=0.14, color=(1.0, 0.8, 0.45), strength=1.1), "smear")
+    # Karna: dark mannequin ducking back from behind the trunk, fist cocked
+    km = k.mat("karna_m", (0.12, 0.13, 0.25), 0.5)
+    J = dict(pelvis=(2.15, 0.2, 0.82), chest=(2.3, 0.2, 1.25), head=(2.38, 0.15, 1.58),
+             Lsh=(2.3, -0.05, 1.36), Lel=(2.05, -0.2, 1.05), Lwr=(1.9, -0.3, 1.3),
+             Rsh=(2.32, 0.45, 1.36), Rel=(2.6, 0.35, 1.05), Rwr=(2.75, 0.2, 0.85),
+             Lhip=(2.1, 0.05, 0.78), Lkn=(1.85, 0.0, 0.45), Lft=(1.9, -0.05, 0.05),
+             Rhip=(2.15, 0.35, 0.78), Rkn=(2.45, 0.4, 0.42), Rft=(2.7, 0.45, 0.05))
+    k.tag(A3.mannequin(k, J, km, name="karna"), "karna")
+    # campfire on the ground, foreground left: flat cel flames, logs, embers drifting up
+    fx, fy = -0.55, -1.0
+    F = [k.cyl(f"log{i}", 0.06, 0.8, (fx - 0.35, fy + (i - 1) * 0.08, 0.06), bark, seg=8, rot=(0, 90, (i - 1) * 40))
+         for i in range(3)]
+    fo = k.emission("fire_o", (1.0, 0.4, 0.05), 6)
+    fy_ = k.emission("fire_y", (1.0, 0.8, 0.3), 9)
+    for i in range(5):
+        F.append(A3.flame_shape(k, f"flame{i}", (fx - 0.24 + i * 0.12, 0.05), rnd.uniform(0.5, 0.85), 0.24, fo,
+                                phase=i * 1.7, y=fy - 0.01 * i))
+        F.append(A3.flame_shape(k, f"flamey{i}", (fx - 0.16 + i * 0.08, 0.05), rnd.uniform(0.25, 0.45), 0.12, fy_,
+                                phase=i * 1.1, y=fy - 0.06 - 0.01 * i))
+    F.append(A3.triangles(k, (fx + 0.3, 1.5), (0.9, 0.9), 40, (0.01, 0.025), fo, seed=2, y=fy + 0.1))
+    for o in F:
+        k.tag(o, "fire")
+    k.motes((0.3, 0.0, 1.6), (1.6, 1.0, 1.0), n=80, r=(0.01, 0.02), color=(1.0, 0.5, 0.1), strength=10, seed=4,
+            name="embers")
+    # lights: hard orange campfire uplight, cool navy moon fill from behind-left, warm yellow rim from behind-right
+    k.light("POINT", (fx, fy, 0.45), color=(1.0, 0.45, 0.1), energy=900, size=0.3)
+    k.light("SUN", (0, 0, 10), color=(0.25, 0.4, 1.0), energy=0.6, target=(3, -3, 0))
+    k.light("SPOT", (3.5, 3.0, 3.0), color=(1.0, 0.85, 0.35), energy=1800, size=0.3, target=(0.8, 0, 1.2), spot=35)
+    k.light("SPOT", (3.6, -1.2, 2.6), color=(1.0, 0.8, 0.3), energy=900, size=0.3, target=(2.3, 0.2, 1.1), spot=25)
+    k.camera((0.75, -3.9, 0.45), (0.9, 0.0, 1.15), lens=26, roll=4, dof_target=(0.8, 0, 1.1), fstop=5.6)
+    k.post(mist=(6, 20, (0.02, 0.04, 0.09), 0.5), bloom=0.4, bloom_threshold=1.0, posterize=9, ink=0.9, vignette=0.35,
+           saturation=1.2, contrast=14)

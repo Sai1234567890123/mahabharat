@@ -1,78 +1,60 @@
-"""CON-0338 Multi-biome monumental lookdev benchmark: colossal grey-blue ribbed Maya Sabha cathedral cavern pierced
-by volumetric top-shafts, glowing distant portal, drifting cloud banks, and a tiny human scale figure on a stone bridge."""
-import math
-
-TITLE = "Colossal grey-blue ribbed cavern with god-rays, portal & tiny hero"
+"""CON-0338 Submerged Dwaraka lookdev study (multi-biome benchmark, underwater vignette): an extreme-wide, symmetrical
+low-angle view down a drowned processional avenue of colossal architectural ribs toward a giant guardian statue, cold
+cyan god-rays falling from the surface, drifting particulates, magenta coral on the fallen stones, and a tiny Krishna
+figure on the avenue for monumental scale."""
+TITLE = "Submerged Dwaraka: colossal ribs and guardian in cyan god-rays"
 TARGET_CELL = None
 CHECKLIST = [
-    dict(item="Colossal grey-blue ribbed cathedral cavern arches and rock walls", src="description / assets", tags=["cavern"], min=0.25),
-    dict(item="Foreground stone bridge causeway leading toward the abyss", src="description", tags=["bridge"], min=0.08, where="bottom"),
-    dict(item="Tiny lone hero scale figure on the causeway", src="shot scale / description", tags=["hero"], min=0.006),
-    dict(item="Glowing distant portal doorway at the end of the cavern", src="description / lighting", tags=["portal"], min=0.02),
-    dict(item="Extreme wide monumental low-angle vista", src="camera", cam=dict(lens_max=28, z_max=3.0, pitch_min=5)),
-    dict(item="Cold slate cathedral top-shafts and mist contrasting with glowing golden-cyan portal", src="lighting", visual=True),
+    dict(item="Colossal drowned guardian statue at the end of the avenue", src="required_assets / shot_scale", tags=["statue"], min=0.04),
+    dict(item="Monumental architectural ribs / arches", src="required_assets", tags=["ribs"], min=0.15),
+    dict(item="Tiny Krishna figure for human scale", src="hero_focus / style", tags=["krishna"], min=0.0015),
+    dict(item="Volumetric-looking god-rays from the surface", src="vfx / lighting", tags=["rays"], min=0.01),
+    dict(item="Coral scatter (magenta) on the ruins", src="required_assets / palette", tags=["coral"], min=0.004),
+    dict(item="Underwater particulates", src="vfx", tags=["particles"], min=0.0005),
+    dict(item="Wide symmetrical monumental low angle", src="camera", cam=dict(lens_max=28, z_max=3.0, pitch_min=3)),
+    dict(item="Deep ocean cyan with cold top shafts and coral magenta accents; solitude and scale", src="lighting / palette / atmosphere", visual=True),
 ]
-VISUAL = {5: "pending: ready for L4 render"}
+VISUAL = {7: "partial: deep ocean cyan, pale cold shafts from the surface, drifting particulates and magenta coral read with real solitude and scale; one biome only (the underwater Dwaraka vignette of the multi-biome reel), no caustic pattern, and the guardian statue is half lost behind the ribs and in the haze"}
 
 
 def build(k):
-    import sys, pathlib
-    sys.path.insert(0, str(pathlib.Path(__file__).parent))
-    import _agent5 as A
-
-    k.render_setup(samples=20, style="photoreal", exposure=0.0)
-    k.world_sky(zenith=(0.03, 0.06, 0.13), horizon=(0.08, 0.17, 0.28), ground=(0.02, 0.03, 0.05), strength=0.75)
-
-    slate = k.mat_noise("cavern_slate", (0.08, 0.11, 0.16), (0.18, 0.24, 0.33), scale=0.8, rough=0.78, bump=0.5)
-    wet_rock = k.mat_noise("wet_bridge", (0.05, 0.07, 0.10), (0.12, 0.16, 0.22), scale=1.5, rough=0.35, bump=0.45)
-
-    # Colossal ribbed stone cavern arches + cliff walls
-    for i in range(8):
-        y = -2.0 + i * 7.5
+    import random
+    k.render_setup(samples=20, style="photoreal", exposure=0.2)
+    k.world_sky(zenith=(0.05, 0.4, 0.5), horizon=(0.0, 0.1, 0.14), ground=(0.0, 0.03, 0.04), strength=1.0)
+    k.sun(azimuth=20, elevation=75, color=(0.5, 0.95, 1.0), strength=3.0, angle=4.0)
+    k.ground(c1=(0.12, 0.2, 0.18), c2=(0.25, 0.3, 0.25), scale=0.3, bump=0.6)
+    stone = k.mat_noise("drowned_stone", (0.16, 0.24, 0.24), (0.3, 0.36, 0.32), scale=2, rough=0.8, bump=0.5)
+    st = k.guardian_statue((0, 76, 0), h=52, m=stone, face=0, weapon="gada")
+    k.tag(st, "statue")
+    ribs = []
+    for i in range(7):
+        y = 12 + i * 11
+        ribs.append(k.arch((-14, y, 0), (14, y, 0), 26, 2.2, stone, name=f"rib{i}", pointed=1.0))
         for sx in (-1, 1):
-            p = k.pillar((sx * 13.0, y, -4.0), h=20.0, r=1.1, m=slate, bands=4, name=f"rib_p{sx}_{i}")
-            k.tag(p, "cavern")
-        rib = k.arch((-13.0, y, 16.0), (13.0, y, 16.0), 12.0, 1.35, slate, name=f"rib_a{i}", pointed=1.0)
-        k.tag(rib, "cavern")
-    for sx in (-1, 1):
-        cliff = k.mountains((sx * 24.0, 26.0, -6.0), width=65.0, height=34.0, depth=12.0, m=slate, seed=3 + sx, peaks=8, name=f"cliff{sx}")
-        k.tag(cliff, "cavern")
-    roof_slab = k.box("cavern_roof", (40.0, 66.0, 2.0), (0.0, 28.0, 31.0), slate)
-    k.tag(roof_slab, "cavern")
-
-    # Foreground stone bridge causeway
-    bridge = k.box("bridge_deck", (4.6, 56.0, 1.2), (0.0, 20.0, -0.6), wet_rock)
-    k.tag(bridge, "bridge")
-    for i in range(10):
-        y = -4.0 + i * 5.0
-        for sx in (-1, 1):
-            bol = k.box(f"bollard{sx}_{i}", (0.45, 0.45, 1.1), (sx * 2.1, y, 0.55), slate)
-            k.tag(bol, "bridge")
-
-    # Glowing portal at far end
-    p_frame = k.arch((-4.5, 50.0, 0.0), (4.5, 50.0, 0.0), 11.0, 1.1, slate, name="portal_frame", pointed=1.0)
-    k.tag(p_frame, "portal")
-    p_glow = k.halo((0.0, 50.5, 5.5), 4.2, (0.45, 0.85, 1.0), 16.0, face_to=(0.0, -10.5, 1.8), rings=2, rays=8, name="portal_glow")
-    p_core = k.plane("portal_core", 5.5, 9.5, (0.0, 51.0, 4.8), k.emission("p_core_m", (0.75, 0.95, 1.0), 8.0), rot=(90, 0, 0))
-    k.tag(p_glow, "portal")
-    k.tag(p_core, "portal")
-
-    # Tiny lone hero figure on the causeway
-    hero = k.hero("arjuna", (0.0, 1.0, 0.0), 180, "stand", tag_name="hero")
-    A.slim(hero, 1)
-
-    # Volumetric-style god-ray shafts and drifting mist clouds
-    cloud_m = k.mat("cavern_cloud", (0.28, 0.36, 0.48), 0.95)
-    k.tag(A.blobs(k, "mist_bank_l", (-9.0, 24.0, 1.5), (5.0, 10.0, 2.0), 10, (2.2, 4.2), cloud_m, seed=5), "cavern")
-    k.tag(A.blobs(k, "mist_bank_r", (9.0, 26.0, 2.0), (5.0, 10.0, 2.0), 10, (2.2, 4.2), cloud_m, seed=6), "cavern")
-    for r in k.light_rays((-4.0, 18.0, 30.0), (2.0, 22.0, 0.0), n=10, length=34, spread=12, width=(0.8, 2.8),
-                          color=(0.65, 0.82, 1.0), strength=2.6, seed=9):
-        k.tag(r, "portal")
-
-    # Cathedral top-shaft light & portal bounce
-    k.light("SPOT", (-4.0, 16.0, 28.0), (0.68, 0.85, 1.0), 35000, 3.0, target=(0.0, 16.0, 0.0), spot=55.0)
-    k.light("AREA", (0.0, 48.0, 6.0), (0.45, 0.85, 1.0), 6000, 6.0, target=(0.0, 4.0, 1.5))
-    k.light("AREA", (0.0, -4.0, 4.0), (0.25, 0.42, 0.65), 400, 5.0, target=(0.0, 2.0, 1.0))
-
-    k.camera((0.0, -10.5, 1.8), (0.0, 28.0, 10.5), lens=21)
-    k.post(mist=(18, 85, (0.09, 0.17, 0.28), 0.52), bloom=0.55, contrast=10, saturation=1.1, vignette=0.28)
+            ribs.append(k.pillar((sx * 14, y, 0), h=4, r=2.0, m=stone, name=f"ribfoot{i}{sx}"))
+    for o in ribs:
+        k.tag(o, "ribs")
+    rnd = random.Random(4)
+    coral = k.mat_noise("coral", (0.85, 0.05, 0.4), (1.0, 0.25, 0.55), scale=6, rough=0.6)
+    C = []
+    for i in range(40):
+        sx = rnd.choice((-1, 1))
+        p = (sx * rnd.uniform(5, 13), rnd.uniform(4, 70), 0)
+        blk = k.box(f"fallen{i}", (rnd.uniform(1, 3), rnd.uniform(1, 3), rnd.uniform(0.6, 1.8)), p, stone,
+                    rot=(rnd.uniform(-10, 10), rnd.uniform(-10, 10), rnd.uniform(0, 90)))
+        k.tag(blk, "ribs")
+        for j in range(3):
+            C.append(k.sphere(f"coral{i}_{j}", rnd.uniform(0.25, 0.6), (p[0] + rnd.uniform(-0.8, 0.8), p[1] + rnd.uniform(-0.8, 0.8),
+                                                                     rnd.uniform(0.8, 1.6)), coral, seg=10, scale=(1, 1, 0.6)))
+    for o in C:
+        k.tag(o, "coral")
+    k.hero("krishna", (0, 9, 0), face=180, pose_name="stand")
+    for o in k.light_rays((0, 60, 80), (0, 40, 0), n=10, length=90, spread=14, width=(0.8, 3.0), color=(0.4, 0.95, 1.0),
+                          strength=0.5, seed=3) or []:
+        k.tag(o, "rays")
+    p = k.motes((0, 25, 6), (16, 25, 8), n=500, r=(0.02, 0.05), color=(0.7, 1.0, 1.0), strength=3, seed=1, name="particles")
+    k.tag(p, "particles")
+    k.light("SPOT", (0, 8, 3), (0.8, 0.95, 1.0), 6000, 0.3, target=(0, 9, 1), spot=22)     # submersible spotlight cone
+    k.light("AREA", (0, 60, 50), (0.3, 0.9, 1.0), 40000, 30, target=(0, 50, 0))
+    k.camera((0, -6, 1.6), (0, 60, 14), lens=22)
+    k.post(mist=(20, 150, (0.02, 0.25, 0.3), 0.6), bloom=0.6, bloom_threshold=0.8, contrast=8, saturation=1.1, vignette=0.4)

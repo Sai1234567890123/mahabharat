@@ -1,88 +1,71 @@
-"""CON-0116 Karna Kavacha-Kundala Silhouette & Selective-Contrast Framing: Defiant tragic grandeur. Medium shot of
-Karna with outstretched arms and glowing golden Surya kavacha-kundala, flanked by desaturated charcoal/silver
-monochrome warriors, subtle crimson banner accents, and smoky matte cloud flashes."""
-import math
+"""CON-0116 Karna, kavacha and kundala blazing, flings his arms wide at the centre of a smoky greyscale battlefield, flanked
+by charcoal warriors. Selective colour: only Karna holds warm bronze-gold, lit by a hard top rim and the gold sparks
+flaring off his palms; a crimson brush-stroke slash replaces the reel's red text. Cel-shaded war-poster look."""
 import pathlib
 import sys
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 
-TITLE = "Karna Kavacha-Kundala Selective-Contrast Defiant Stance"
+TITLE = "Kavacha-Kundala: Karna Defiant in Selective Gold"
 TARGET_CELL = None
 CHECKLIST = [
-    dict(item="Karna centered with outstretched arms in warm bronze-gold selective color", src="original_shot_description / palette", tags=["karna"], min=0.05, where="center"),
-    dict(item="Glowing Surya Kavach chest emblem and Kundal earrings", src="story_purpose", tags=["kavach"], min=0.004),
-    dict(item="Flanking monochrome charcoal/silver warriors", src="original_shot_description / lighting_plan", tags=["warriors"], min=0.04),
-    dict(item="Golden energy flares and sparks around outstretched palms", src="style vfx_elements", tags=["sparks"], min=0.004),
-    dict(item="Smoky charcoal-silver backdrop clouds", src="style atmosphere", tags=["smoke"], min=0.04),
-    dict(item="Eye-level frontal heroic framing", src="camera_plan / style", cam=dict(lens_min=35, z_min=1.0, z_max=1.6, pitch_min=-5, pitch_max=10)),
-    dict(item="Selective-contrast war-poster palette: desaturated greyscale background vs warm bronze-gold Karna", src="palette / lighting", visual=True),
+    dict(item="Karna medium shot, arms outstretched, centred", src="original_shot_description", tags=["karna"], min=0.04),
+    dict(item="Kavacha and kundala glowing gold on him", src="story_purpose", tags=["kavach"], min=0.002),
+    dict(item="Monochrome warriors flanking him", src="original_shot_description", tags=["warriors"], min=0.03),
+    dict(item="Golden sparks flaring around his hands", src="vfx_elements", tags=["sparks"], min=0.001),
+    dict(item="Smoky dark desaturated background", src="atmosphere", tags=["smoke"], min=0.15),
+    dict(item="Eye-level frontal heroic framing", src="camera_angle", cam=dict(z_max=1.9, pitch_min=-6)),
+    dict(item="Greyscale/charcoal world, warm bronze-gold only on Karna, crimson accent; top rim light", src="lighting_plan / palette", visual=True),
 ]
-VISUAL = {
-    6: "pending: ready for L4 render",
-}
+VISUAL = {6: "partial: grey smoke wall and charcoal flanking warriors against a warm bronze-gold Karna with kavach glow and palm sparks reads as selective colour; the warriors go near-black rather than silver-grey and the crimson brush slash renders as a flat red bar"}
 
 
 def build(k):
+    import bpy
+    from mathutils import Vector
     import _agent2 as A
-
-    k.render_setup(samples=20, style="anime", exposure=0.05)
-    k.world_sky(zenith=(0.07, 0.07, 0.08), horizon=(0.32, 0.32, 0.34), ground=(0.04, 0.04, 0.045), strength=0.95)
-    k.sun(azimuth=175, elevation=58, color=(0.95, 0.94, 0.92), strength=3.2, angle=4.0)
-
-    k.ground(size=200, c1=(0.05, 0.05, 0.055), c2=(0.12, 0.12, 0.13), scale=0.4, bump=0.3)
-
-    # Central Karna with outstretched arms (levitate pose) in warm bronze-gold
-    h = k.hero("karna", (0.0, 0.0, 0.0), face=0, pose_name="levitate", scale=1.0, tag_name="karna")
-
-    # Kavach chest sun-plate & Kundal earrings
-    kav_m = k.mat("kavach_gold", (1.0, 0.72, 0.18), rough=0.22, metal=0.9, emit=(1.0, 0.65, 0.14), emit_strength=3.5)
-    KV = [
-        k.disc("kavach_plate", 0.15, (0.0, -0.17, 1.33), kav_m, rot=(84, 0, 0), seg=24),
-        k.torus("kavach_rim", 0.16, 0.016, (0.0, -0.17, 1.33), kav_m, rot=(84, 0, 0), seg=32, minor=6),
-        k.sphere("kundal_l", 0.032, (-0.11, -0.02, 1.57), kav_m, seg=12),
-        k.sphere("kundal_r", 0.032, (0.11, -0.02, 1.57), kav_m, seg=12),
-    ]
-    kj = k.join(KV, "kavach")
-    k.tag(kj, "kavach")
-
-    # Golden palm flares & sparks around outstretched hands
-    cam = (0.0, -3.1, 1.28)
-    lp, _ = A.hand_pos(h, "L")
-    rp, _ = A.hand_pos(h, "R")
-    hl = k.halo(tuple(lp), 0.28, color=(1.0, 0.72, 0.2), strength=10, face_to=cam, rings=1, rays=8, name="flare_l")
-    hr = k.halo(tuple(rp), 0.28, color=(1.0, 0.72, 0.2), strength=10, face_to=cam, rings=1, rays=8, name="flare_r")
-    sp = A.embers((0.0, -0.1, 1.2), (1.3, 0.3, 0.6), n=95, color=(1.0, 0.7, 0.18), strength=18, seed=116,
-                   streak=0.08, dirn=(0, 0, 1), name="palm_sparks")
-    for o in (hl, hr, sp):
-        k.tag(o, "sparks")
-
-    # Flanking monochrome charcoal/silver warriors + subtle crimson banner accent
-    mono_d = k.mat("mono_dark", (0.11, 0.11, 0.12), rough=0.65)
-    mono_s = k.mat("mono_silver", (0.24, 0.24, 0.25), rough=0.55)
-    WR = [
-        k.kit("krk_kaurava_soldier", (-1.55, 1.8, 0), -25, 1.0, mono_d),
-        k.kit("krk_pandava_archer", (-2.6, 2.8, 0), -18, 1.0, mono_s),
-        k.kit("krk_kaurava_soldier_b", (1.55, 1.8, 0), 25, 1.0, mono_d),
-        k.kit("krk_pandava_archer_b", (2.6, 2.8, 0), 18, 1.0, mono_s),
-        k.kit("krk_kaurava_soldier", (-0.95, 3.6, 0), -10, 1.0, mono_s),
-        k.kit("krk_kaurava_soldier", (0.95, 3.6, 0), 10, 1.0, mono_s),
-    ]
-    crim = k.mat("crimson_accent", (0.58, 0.04, 0.06), rough=0.75)
-    WR.append(k.ribbon("banL", [(-2.2, 4.4, 3.8), (-2.2, 4.3, 2.2), (-2.2, 4.4, 0.9)], [0.35, 0.3, 0.12], crim, up=(0, 1, 0)))
-    WR.append(k.ribbon("banR", [(2.2, 4.4, 3.8), (2.2, 4.3, 2.2), (2.2, 4.4, 0.9)], [0.35, 0.3, 0.12], crim, up=(0, 1, 0)))
-    for o in WR:
-        k.tag(o, "warriors")
-
-    # Monochrome smoke matte flashes behind
-    sm = A.solid_clouds((0.0, 9.0, 2.2), (8.5, 2.0, 1.8), n=12, r=(1.6, 3.4), c1=(0.14, 0.14, 0.15), c2=(0.34, 0.34, 0.36),
-                        seed=7, emit=0.5, name="mono_smoke")
-    k.tag(sm, "smoke")
-
-    # Top-down warm rim & bronze key on Karna; cool flat fill on background
-    k.light("SPOT", (0.0, 1.8, 4.6), color=(1.0, 0.78, 0.38), energy=1200, size=0.4, target=(0, 0, 1.45), spot=38)
-    k.light("AREA", (1.2, -2.5, 1.7), color=(1.0, 0.78, 0.45), energy=140, size=1.4, target=(0, 0, 1.4))
-    k.light("AREA", (0.0, 4.0, 4.0), color=(0.7, 0.72, 0.78), energy=220, size=6.0, target=(0, 2.2, 1.3))
-
-    k.camera(cam, (0.0, 0.2, 1.38), lens=42)
-    k.post(mist=(6, 42, (0.2, 0.2, 0.22), 0.45), bloom=0.7, posterize=10, ink=0.85, contrast=12, saturation=0.95, vignette=0.35)
+    k.render_setup(samples=20, style="anime", exposure=0.0)
+    k.world_sky(zenith=(0.12, 0.12, 0.13), horizon=(0.4, 0.39, 0.37), ground=(0.1, 0.1, 0.1), strength=1.0)
+    k.ground(size=300, c1=(0.12, 0.12, 0.12), c2=(0.2, 0.2, 0.2), scale=0.5, bump=0.3)
+    # smoke wall behind: grey cloud masses
+    sm = k.mat_noise("smoke_m", (0.22, 0.22, 0.23), (0.48, 0.47, 0.45), scale=1.0, rough=1.0, bump=0.2)
+    k.tag(A.cloud_bank((0, 16, 3), (16, 3, 4), n=26, r=(2.5, 5), m=sm, seed=4, name="smoke", disp=1.2), "smoke")
+    # flanking warriors in charcoal grey (two ranks), some raising weapons
+    g1 = k.mat("grey_war", (0.16, 0.16, 0.17), 0.7)
+    g2 = k.mat("grey_war2", (0.3, 0.3, 0.3), 0.8)
+    for side in (-1, 1):
+        k.soldier_line(side * 1.6, side * 4.5, 1.5, 4, kind="krk_kaurava_soldier", m=g1, seed=3 + side, face=side * -12,
+                       jitter=0.3, scale=1.05, tag_name="warriors")
+        k.soldier_line(side * 2.4, side * 7, 5, 6, kind="krk_pandava_archer_b", m=g2, seed=6 + side, face=side * -8,
+                       jitter=0.4, tag_name="warriors")
+    # Karna, full colour, arms wide
+    h = k.hero("karna", (0, 0, 0), face=0, pose_name="arms_wide")
+    bpy.context.view_layer.update()
+    pb = h.pb
+    chest = h.rig.matrix_world @ pb["DEF-spine.003"].head if "DEF-spine.003" in pb else Vector((0, 0, 1.35))
+    head = h.rig.matrix_world @ pb["head"].head if "head" in pb else chest + Vector((0, 0, 0.35))
+    cam = Vector((0, -4.6, 1.45))
+    k.tag(k.halo(tuple(chest + Vector((0, -0.17, 0))), 0.09, color=(1.0, 0.75, 0.3), strength=1.3, face_to=tuple(cam),
+                 rays=8, name="kavach"), "kavach")
+    for s in (-1, 1):
+        k.tag(k.sphere(f"kundal{s}", 0.02, tuple(head + Vector((0.085 * s, 0, 0.05))), k.emission("kundal_m", (1.0, 0.6, 0.15), 25),
+                       seg=8), "kavach")
+    # palm sparks
+    for s in ("L", "R"):
+        p, _ = A.hand_pos(h, s)
+        k.tag(k.halo(tuple(p + Vector((0, -0.05, 0))), 0.08, color=(1.0, 0.8, 0.35), strength=1.3, face_to=tuple(cam), rays=10,
+                     name=f"palm_{s}"), "sparks")
+        k.tag(A.embers(tuple(p), (0.25, 0.15, 0.25), n=40, color=(1.0, 0.75, 0.3), strength=18, seed=1 if s == "L" else 2,
+                       streak=0.06, name=f"spark_{s}"), "sparks")
+        k.light("POINT", tuple(p + Vector((0, -0.15, 0))), color=(1.0, 0.7, 0.3), energy=20, size=0.1)
+    # crimson brush-stroke slash across the smoke (stands in for the reel's red title text)
+    cr = k.emission("crimson_m", (0.75, 0.04, 0.03), 2.0)
+    k.tag(k.ribbon("crimson_slash", [(-3.0, 6, 2.9), (-1.4, 6, 3.15), (0.9, 6, 3.05), (2.8, 6, 3.35)],
+                   [0.04, 0.4, 0.3, 0.0], cr, up=(0, 1, 0)), "crimson")
+    # top-down warm rim on Karna only; cool dim fill
+    k.light("SPOT", (0, 1.2, 5.5), color=(1.0, 0.75, 0.4), energy=900, size=0.3, target=(0, 0, 1.4), spot=35)
+    k.light("SPOT", (-1.5, -3.0, 3.0), color=(1.0, 0.78, 0.5), energy=250, size=0.5, target=(0, 0, 1.3), spot=25)
+    k.light("AREA", (0, -6, 2), color=(0.7, 0.72, 0.75), energy=80, size=6, target=(0, 0, 1.2))
+    k.light("AREA", (0, 9, 9), color=(0.8, 0.8, 0.82), energy=3000, size=10, target=(0, 16, 3))
+    k.camera(tuple(cam), (0, 0, 1.35), lens=40)
+    k.post(mist=(8, 30, (0.25, 0.24, 0.23), 0.4), bloom=0.4, posterize=10, ink=0.9, contrast=14, vignette=0.4)

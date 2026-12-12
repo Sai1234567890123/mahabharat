@@ -1,97 +1,87 @@
-"""CON-0337 Maya Sabha optical-illusion Kerala temple corridor / Ashwatthama's nocturnal Shiva temple invocation:
-symmetrical mirrored corridor of vermilion-and-mossy sandstone pillars over a green reflective pond leading to a
-deep black starry sanctum ablaze with crimson firelight and concentric cosmic arch rings."""
+"""CON-0337 Maya Sabha illusion corridor to a firelit Shiva sanctum (Hastinapur, mystical vision): a dead-centre eye-level
+push down a mirror-symmetrical tunnel of nested vermilion Kerala-style arches standing in a mossy green pond, glowing
+concentric gold arch rings repeating into deep sanctum black, crimson steps rising to a fire-lit linga alcove wreathed in
+incense smoke; a lone warrior (Ashwatthama stand-in, our Arjuna rig) walks the causeway toward the fire."""
 import math
-import random
-
-TITLE = "Optical-symmetry crimson Kerala temple corridor and cosmic sanctum"
+TITLE = "Maya Sabha kaleidoscope corridor to the firelit sanctum"
 TARGET_CELL = None
 CHECKLIST = [
-    dict(item="Symmetrical mirrored vermilion-and-mossy sandstone temple corridor", src="description / assets", tags=["temple"], min=0.25),
-    dict(item="Glowing crimson sanctum alcove with concentric cosmic arch rings", src="description / vfx", tags=["sanctum"], min=0.04, where="center"),
-    dict(item="Ceremonial hero figure centered on the crimson temple steps", src="description / animation", tags=["ritual_hero"], min=0.02, where="center"),
-    dict(item="Reflective mossy green temple pond in the foreground", src="description / palette", tags=["pond"], min=0.06, where="bottom"),
-    dict(item="Tropical mossy jungle foliage framing the outer corridor", src="description / palette", tags=["jungle"], min=0.04),
-    dict(item="Eye-level symmetrical central axis framing", src="camera", cam=dict(lens_max=32, z_min=1.2, z_max=2.4, pitch_min=-6, pitch_max=8)),
-    dict(item="Deep starry sanctum black broken by fiery crimson-amber bounce and mossy jungle green", src="lighting", visual=True),
+    dict(item="Mirror-symmetrical corridor of nested vermilion temple arches", src="description / required_assets", tags=["corridor"], min=0.2),
+    dict(item="Glowing concentric cosmic arch rings", src="vfx", tags=["rings"], min=0.01),
+    dict(item="Green pond water with crimson steps / causeway", src="description / palette", tags=["pond"], min=0.08, where="lower_third"),
+    dict(item="Sanctum fire and idol alcove at the end of the axis", src="vfx / required_assets", tags=["sanctum"], min=0.004, where="center"),
+    dict(item="Lone ritual figure on the causeway", src="hero_focus / animation", tags=["arjuna"], min=0.004),
+    dict(item="Eye-level symmetrical central axis", src="camera", cam=dict(lens_max=30, z_max=2.0, pitch_min=-4, pitch_max=6)),
+    dict(item="Fiery crimson/amber sanctum bounce vs deep black arches; vermilion, moss green, sandstone, gold", src="lighting / palette", visual=True),
+    dict(item="Hypnotic kaleidoscopic symmetry with rising incense smoke", src="vfx / atmosphere", visual=True),
 ]
-VISUAL = {6: "pending: ready for L4 render"}
+VISUAL = {6: "pass: vermilion and mossy green posts over emerald-teal pond water, gold rings, crimson-amber glow from the sanctum, black voids behind the arcade",
+          7: "partial: dead-centre symmetry and concentric gold rings give the tunnel trance; no radial zoom blur or true mirror-fold warp (single frame), incense smoke barely reads and the fire alcove is a small bright point at the vanishing point"}
 
 
 def build(k):
-    import sys, pathlib
-    sys.path.insert(0, str(pathlib.Path(__file__).parent))
-    import _agent5 as A
-
-    k.render_setup(samples=20, style="photoreal", exposure=-0.1)
-    k.world_sky(zenith=(0.012, 0.018, 0.03), horizon=(0.03, 0.07, 0.06), ground=(0.01, 0.015, 0.015),
-                strength=0.65, stars=0.85)
-
-    sand = k.mat_noise("kerala_sand", (0.36, 0.25, 0.16), (0.55, 0.40, 0.24), scale=2.5, rough=0.72, bump=0.5)
-    verm = k.mat_noise("vermilion", (0.48, 0.05, 0.04), (0.68, 0.10, 0.06), scale=3.5, rough=0.65, bump=0.3)
-    moss = k.mat_noise("temple_moss", (0.08, 0.22, 0.08), (0.18, 0.34, 0.12), scale=3.0, rough=0.85, bump=0.4)
-    gold = k.mat("sanctum_gold", (0.85, 0.62, 0.18), rough=0.28, metal=0.9)
-
-    # Reflective mossy green foreground pond + rising crimson steps
-    pond_m = k.mat("pond_green", (0.03, 0.16, 0.09), rough=0.05, metal=0.0, spec=0.9)
-    pond = k.plane("pond", 26.0, 14.0, (0.0, -1.0, 0.0), pond_m)
-    k.tag(pond, "pond")
-
-    # Central causeway & stepped temple approach
-    causeway = k.box("causeway", (3.6, 26.0, 0.35), (0.0, 11.0, 0.175), verm)
-    k.tag(causeway, "temple")
-    for s in range(6):
-        step = k.box(f"step{s}", (6.0 + s * 0.4, 1.4, 0.25), (0.0, 12.0 + s * 1.4, 0.35 + s * 0.22), verm)
-        k.tag(step, "temple")
-
-    # Symmetrical mirrored Kerala temple colonnade & tiered roof eaves
-    for i in range(6):
-        y = 1.0 + i * 3.8
+    import random
+    from mathutils import Vector
+    k.render_setup(samples=20, style="photoreal", exposure=0.0)
+    k.world_sky(zenith=(0.0, 0.0, 0.005), horizon=(0.02, 0.01, 0.01), ground=(0.0, 0.0, 0.0), strength=1.0, stars=0.8)
+    verm = k.mat_noise("vermilion", (0.55, 0.05, 0.03), (0.32, 0.03, 0.02), scale=4, rough=0.6, bump=0.3)
+    moss = k.mat_noise("moss_stone", (0.12, 0.2, 0.05), (0.4, 0.33, 0.22), scale=3, rough=0.85, bump=0.5)
+    gold = k.emission("ring_gold", (1.0, 0.62, 0.15), 5)
+    water = k.mat("pond", (0.03, 0.22, 0.09), 0.12, spec=0.6)
+    P = k.plane("pond_water", 60, 120, (0, 50, 0), water)
+    k.tag(P, "pond")
+    cw = k.box("causeway", (2.2, 60, 0.25), (0, 30, 0.12), verm)
+    k.tag(cw, "pond")
+    rnd = random.Random(7)
+    C = []
+    for i in range(11):
+        y = 4 + i * 5
+        w = 7.0
+        hh = 6.5
         for sx in (-1, 1):
-            p = k.pillar((sx * 4.2, y, 0.2), h=5.5, r=0.42, m=sand, name=f"tp{sx}_{i}")
-            band = k.box(f"tband{sx}_{i}", (1.3, 1.3, 0.5), (sx * 4.2, y, 2.8), verm)
-            k.tag(p, "temple")
-            k.tag(band, "temple")
-            if i > 0:
-                a = k.arch((sx * 4.2, y - 3.8, 6.2), (sx * 4.2, y, 6.2), 1.4, 0.55, verm, name=f"ta{sx}_{i}", pointed=0.8)
-                k.tag(a, "temple")
-        cross = k.arch((-4.2, y, 6.2), (4.2, y, 6.2), 2.2, 0.55, sand, name=f"tx{i}", pointed=1.0)
-        eave_l = k.box(f"eave_l{i}", (2.2, 3.6, 0.25), (-5.0, y, 6.4), moss, rot=(0, -22, 0))
-        eave_r = k.box(f"eave_r{i}", (2.2, 3.6, 0.25), (5.0, y, 6.4), moss, rot=(0, 22, 0))
-        for o in (cross, eave_l, eave_r):
-            k.tag(o, "temple")
-
-    # Deep starry sanctum alcove & glowing concentric cosmic arch rings
-    sanctum_bg = k.plane("sanctum_bg", 9.0, 9.0, (0.0, 23.5, 4.2), k.emission("s_black", (0.01, 0.005, 0.01), 0.2), rot=(90, 0, 0))
-    k.tag(sanctum_bg, "sanctum")
-    ring_em = k.emission("cosmic_ring", (1.0, 0.22, 0.08), 10.0)
-    gold_em = k.emission("cosmic_gold", (1.0, 0.65, 0.18), 12.0)
-    for ri, rad in enumerate((1.6, 2.3, 3.0, 3.7)):
-        rg = k.torus(f"cosmic_r{ri}", rad, 0.055, (0.0, 21.5 - ri * 0.4, 3.8), ring_em if ri % 2 == 0 else gold_em,
-                     rot=(90, 0, 0), seg=72, minor=8)
-        rg.visible_shadow = False
-        k.tag(rg, "sanctum")
-    k.tag(k.halo((0.0, 22.0, 3.6), 1.8, (1.0, 0.25, 0.08), 14.0, face_to=(0.0, -6.5, 1.7), rings=2, rays=12, name="sanctum_halo"), "sanctum")
-    k.tag(k.spire((0.0, 21.5, 1.4), h=4.5, r=1.1, m=gold, tiers=5, name="sanctum_idol"), "sanctum")
-
-    # Ritual performer / Ashwatthama centered on the crimson steps
-    hero = k.hero("arjuna", (0.0, 10.5, 0.35), 180, "arms_raised", tag_name="ritual_hero",
-                  silhouette=k.mat("ritual_robe", (0.58, 0.06, 0.04), 0.65))
-    A.slim(hero, 1)
-
-    # Tropical jungle framing on outer flanks
-    bark = k.mat_noise("j_bark", (0.14, 0.10, 0.07), (0.24, 0.18, 0.12), scale=3.0, rough=0.9)
-    for sx, sd in ((-1, 5), (1, 6)):
-        tr, lf = k.tree((sx * 7.2, 2.0, 0.0), h=9.5, trunk_r=0.45, canopy_r=4.2, bark=bark, leaf=moss, seed=sd, roots=10, name=f"jtree{sd}")
-        k.tag(tr, "jungle")
-        k.tag(lf, "jungle")
-        fc = k.fern_card((sx * 3.8, -2.5, 0.0), size=2.2, m=moss, rot=(90, 0, -sx * 25), seed=sd, name=f"jfern{sd}")
-        k.tag(fc, "jungle")
-
-    # Fiery crimson/amber sanctum lights + cool moonlit fill
-    k.light("AREA", (0.0, 20.0, 4.5), (1.0, 0.22, 0.08), 4500, 4.0, target=(0.0, 6.0, 1.5))
-    k.light("POINT", (0.0, 12.5, 2.2), (1.0, 0.55, 0.15), 400, 0.8)
-    k.light("AREA", (0.0, -4.0, 7.0), (0.35, 0.55, 0.65), 600, 6.0, target=(0.0, 4.0, 1.0))
-
-    k.camera((0.0, -6.5, 1.7), (0.0, 22.0, 2.4), lens=26)
-    k.post(mist=(10, 42, (0.09, 0.02, 0.02), 0.38), bloom=0.65, contrast=10, saturation=1.18, vignette=0.35)
+            C.append(k.box(f"post{i}{sx}", (0.7, 0.7, hh), (sx * w / 2, y, hh / 2), verm if i % 2 else moss))
+            C.append(k.box(f"plinth{i}{sx}", (1.0, 1.0, 0.5), (sx * w / 2, y, 0.25), moss))
+            # tiered sloping roof eaves (Kerala style), mirrored
+            C.append(k.box(f"eave{i}{sx}", (w * 0.45, 1.6, 0.25), (sx * w * 0.3, y, hh + 0.9), verm, rot=(0, sx * 28, 0)))
+        C.append(k.box(f"lintel{i}", (w + 0.8, 0.8, 0.6), (0, y, hh + 0.3), moss if i % 2 else verm))
+        C.append(k.arch((-w / 2 + 0.35, y, hh * 0.72), (w / 2 - 0.35, y, hh * 0.72), 1.4, 0.35, verm, name=f"arch{i}", pointed=0.6))
+    for o in C:
+        k.tag(o, "corridor")
+    # concentric glowing arch rings (half tori) repeating down the axis
+    R = []
+    for i in range(10):
+        y = 6.5 + i * 5
+        r = 2.4 - i * 0.06
+        t = k.torus(f"ring{i}", r, 0.04, (0, y, 3.2), gold, rot=(90, 0, 0), seg=64, minor=6)
+        t.visible_shadow = False
+        R.append(t)
+    for o in R:
+        k.tag(o, "rings")
+    # crimson steps up to the sanctum alcove with fire and linga
+    S = []
+    for j in range(6):
+        S.append(k.box(f"step{j}", (4, 0.6, 0.3 * (j + 1)), (0, 58 + j * 0.6, 0.15 * (j + 1)), verm))
+    S.append(k.box("alcove_back", (6, 0.6, 7), (0, 63, 3.5), k.mat("sanctum_black", (0.01, 0.005, 0.005), 0.9)))
+    stone = k.mat("linga_stone", (0.05, 0.05, 0.05), 0.3)
+    S.append(k.cyl("yoni", 0.9, 0.25, (0, 62, 1.95), stone, seg=24))
+    S.append(k.cyl("linga", 0.35, 1.0, (0, 62, 2.6), stone, seg=24))
+    S.append(k.sphere("linga_top", 0.35, (0, 62, 3.1), stone, seg=16))
+    fire = k.emission("sanctum_fire", (1.0, 0.4, 0.06), 25)
+    for sx in (-1.5, 1.5):
+        S.append(k.cyl(f"lamp{sx}", 0.4, 0.2, (sx, 61.6, 2.0), k.mat("brass", (0.8, 0.55, 0.2), 0.3, metal=1.0), seg=12))
+        S.append(k.cyl(f"flame{sx}", 0.22, 0.7, (sx, 61.6, 2.45), fire, seg=10, r2=0.0))
+        k.light("POINT", (sx, 61.0, 2.8), (1.0, 0.4, 0.1), 1500, 0.3)
+    for o in S:
+        k.tag(o, "sanctum")
+    k.light("AREA", (0, 56, 6), (1.0, 0.25, 0.08), 4000, 6, target=(0, 30, 0))     # crimson bounce down the corridor
+    k.light("AREA", (0, 0, 10), (0.7, 0.8, 0.7), 2500, 10, target=(0, 14, 0))       # faint overcast fill at the mouth
+    # incense smoke: soft rising ribbons in the sanctum light
+    smoke = k.glow_falloff("incense", (0.9, 0.45, 0.25), 1.2, 2.0)
+    for i in range(6):
+        x0 = rnd.uniform(-2.5, 2.5)
+        pts = [Vector((x0 + 0.5 * math.sin(t * 0.9 + i), 60.5 - t * 0.3, 2.2 + t * 0.8)) for t in range(8)]
+        o = k.ribbon(f"smoke{i}", pts, [0.1, 0.3, 0.5, 0.7, 0.9, 1.0, 1.1, 1.2], smoke, up=(0, 1, 0))
+        o.visible_shadow = False
+    k.hero("arjuna", (0, 9.5, 0.25), face=180, pose_name="stand")
+    k.camera((0, -2.0, 1.6), (0, 40, 2.4), lens=26)
+    k.post(bloom=0.8, bloom_threshold=0.8, contrast=12, saturation=1.15, vignette=0.4, grain=0.02)

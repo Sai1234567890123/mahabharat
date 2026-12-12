@@ -1,80 +1,106 @@
-"""CON-0280 Rotoscopic crimson-ink Tandava close-up (Ashwatthama's Rudra rage / Shiva Kiratarjuniya): tight symmetrical
-portrait on a pitch-black crosshatched deity face with glowing pure-white eyes and vertical third-eye mark over a
-blood-crimson and burnt-sienna ink-wash backdrop with geometric flying ember shards."""
+"""CON-0280 Rudra stillness beat (Ashwatthama's Rudra-possessed night / Kiratarjuniya): tight symmetrical extreme close-up
+on meditating Shiva's face reduced to a pitch-black cross-hatched ink silhouette, his closed eyes and the vertical third
+eye cut out in glowing white, three ash tripundra lines on the brow, a burnt-ochre aura behind the head, all against a
+hatched blood-crimson wash; ember sparks and black/gold geometric debris fly across, sparse antique-gold title type."""
 import math
 import os
 import random
 import sys
 
 sys.path.insert(0, os.path.dirname(__file__))
+from mathutils import Vector
 
-TITLE = "Crimson-Ink Tandava Close-Up: Shiva Third-Eye & Crosshatched Wash"
+TITLE = "Rudra: the closed eyes before the Tandava"
 TARGET_CELL = None
 CHECKLIST = [
-    dict(item="Tight symmetrical meditative deity head and shoulders in dark crosshatched ink", src="original_shot_description / style", tags=["deity"], min=0.14, where="center"),
-    dict(item="Glowing pure-white eyes and vertical third-eye mark", src="original_shot_description / style", tags=["third_eye"], min=0.004, where="center"),
-    dict(item="Saturated blood-crimson and burnt-sienna crosshatched ink-wash backdrop", src="lighting_plan / style", tags=["backdrop"], min=0.40),
-    dict(item="Flying geometric crimson and antique-gold ember particles", src="lighting_plan / style", tags=["embers"], min=0.003),
-    dict(item="Tight symmetrical extreme close-up portrait lens", src="original_shot_description / camera_plan", cam=dict(lens_min=55)),
-    dict(item="Mood-drenched blood-crimson wash over scratchy black cross-hatched ink shadows and stark white eye cutouts", src="lighting_plan / style", visual=True),
+    dict(item="Symmetrical extreme close-up of Shiva's face as a black ink silhouette, centre frame", src="description / style",
+         tags=["face"], min=0.25, where="center"),
+    dict(item="Glowing white closed eyes and vertical third-eye mark", src="description / vfx", tags=["eyes"], min=0.004),
+    dict(item="Blood-crimson wash with scratchy cross-hatching", src="lighting / palette", tags=["wash"], min=0.15),
+    dict(item="Flying embers and geometric debris particles", src="vfx / lighting", tags=["debris"], min=0.004),
+    dict(item="Sparse antique-gold title typography", src="palette", tags=["title"], min=0.002),
+    dict(item="Long-lens frontal extreme close-up", src="description / camera", cam=dict(lens_min=85)),
+    dict(item="Extreme chiaroscuro: crimson key wash over black ink shadow, burnt sienna aura, gold accents", src="lighting / palette",
+         visual=True),
+    dict(item="Hand-inked cross-hatched graphic look", src="vfx / style", visual=True),
 ]
-VISUAL = {5: "pending: ready for L4 render"}
+VISUAL = {6: "pass: black ink face mask centred on a saturated crimson wash, white closed eyes and third eye glow, warm ember sparks and gold shards; the burnt-sienna aura barely shows behind the head", 7: "partial: hatching on the wash and face is too fine to read at preview size, so it reads as flat graphic colour rather than hand-inked cross-hatching"}
+
+RX, RY, RZ = 0.102, 0.12, 0.138          # face ellipsoid radii
+
+
+def surf(x, z, lift=0.002):
+    """point on the front of the face ellipsoid"""
+    q = max(0.0, 1 - (x / RX) ** 2 - (z / RZ) ** 2)
+    return (x, -RY * math.sqrt(q) - lift, z)
 
 
 def build(k):
+    import bpy
     import _agent4 as a4
     rnd = random.Random(280)
-    k.render_setup(samples=18, style="anime", exposure=0.0)
-    k.world_sky(zenith=(0.22, 0.015, 0.015), horizon=(0.68, 0.05, 0.03), ground=(0.14, 0.01, 0.01), strength=1.0)
-    # blood-crimson crosshatched ink-wash backdrop + burnt-sienna radial ripple halo
-    bg_ink = a4.ink_hatch_mat("crimson_wash", light_dir=(0.0, -1.0, 0.2), tone=0.22, scale=32.0,
-                              paper=(0.76, 0.05, 0.04), ink=(0.02, 0.005, 0.005))
-    sienna_ink = a4.ink_hatch_mat("sienna_ring", light_dir=(0.0, -1.0, 0.2), tone=0.35, scale=40.0,
-                                  paper=(0.68, 0.28, 0.08), ink=(0.02, 0.005, 0.005))
-    shiva_ink = a4.ink_hatch_mat("shiva_silhouette", light_dir=(0.0, -1.0, 0.35), tone=0.72, scale=44.0,
-                                 paper=(0.24, 0.02, 0.02), ink=(0.008, 0.004, 0.004))
-    h = k.hero("krishna", (0.0, 0.0, 0.0), 0, "mudra", scale=1.0, tag_name="deity", silhouette=shiva_ink)
-    face = a4.head_point(h, 0.48)
-    bg = [
-        k.plane("ink_backdrop", 8.0, 6.0, (0.0, 1.4, face.z), bg_ink, rot=(90, 0, 0)),
-        k.torus("aura_ring1", 0.42, 0.018, (0.0, 0.6, face.z + 0.02), sienna_ink, rot=(90, 0, 0), seg=64, minor=6),
-        k.torus("aura_ring2", 0.62, 0.014, (0.0, 0.8, face.z + 0.02), sienna_ink, rot=(90, 0, 0), seg=64, minor=6),
-    ]
-    for o in bg:
-        k.tag(o, "backdrop")
-    # crescent moon hair ornament & matted lock ridges on the deity
-    gold_m = k.mat("antique_gold_orn", (0.9, 0.65, 0.18), rough=0.3, metal=0.9, emit=(0.95, 0.62, 0.14), emit_strength=1.2)
-    cres = k.torus("shiva_crescent", 0.075, 0.012, (-0.09, -0.05, face.z + 0.16), gold_m, rot=(70, -25, 0), seg=24, minor=6)
-    k.tag(cres, "deity")
-    # glowing pure-white eyes, tripundra horizontal lines & vertical third-eye mark
-    eye_w = k.emission("white_eye", (1.0, 0.98, 0.95), 14.0)
-    third_g = k.emission("third_eye_glow", (1.0, 0.88, 0.35), 18.0)
-    eyes = [
-        k.sphere("eye_l", 0.022, (-0.036, -0.115, face.z + 0.005), eye_w, seg=12, scale=(1.5, 0.3, 0.42)),
-        k.sphere("eye_r", 0.022, (0.036, -0.115, face.z + 0.005), eye_w, seg=12, scale=(1.5, 0.3, 0.42)),
-        k.sphere("third_eye", 0.024, (0.0, -0.122, face.z + 0.058), third_g, seg=12, scale=(0.42, 0.3, 1.85)),
-        k.box("tripundra_1", (0.085, 0.01, 0.006), (0.0, -0.118, face.z + 0.042), eye_w),
-        k.box("tripundra_2", (0.075, 0.01, 0.006), (0.0, -0.118, face.z + 0.074), eye_w),
-    ]
-    for o in eyes:
-        o.visible_shadow = False
-        k.tag(o, "third_eye")
-    # geometric flying ember shards
-    em_gold = k.emission("shard_gold", (1.0, 0.72, 0.2), 10.0)
-    em_crim = k.emission("shard_crim", (1.0, 0.18, 0.08), 8.0)
-    ems = []
-    for i in range(44):
-        x = rnd.uniform(-0.65, 0.65)
-        y = rnd.uniform(-0.3, 0.7)
-        z = face.z + rnd.uniform(-0.35, 0.35)
-        if abs(x) < 0.16 and abs(z - face.z) < 0.14:
-            continue
-        sh = k.box(f"shard{i}", (rnd.uniform(0.01, 0.035), 0.006, rnd.uniform(0.006, 0.018)), (x, y, z),
-                   em_gold if i % 3 == 0 else em_crim, rot=(rnd.uniform(-30, 30), rnd.uniform(-45, 45), rnd.uniform(0, 180)))
-        sh.visible_shadow = False
-        ems.append(sh)
-    for o in ems:
-        k.tag(o, "embers")
-    k.camera((0.0, -1.08, face.z + 0.01), (0.0, 0.0, face.z + 0.01), lens=65)
-    k.post(posterize=8, ink=0.95, ink_color=(0.015, 0.005, 0.005), bloom=0.55, bloom_threshold=1.2,
-           vignette=0.42, contrast=18, saturation=1.2)
+    k.render_setup(samples=20, style="3d", exposure=0.0)
+    k.world_sky(zenith=(0.05, 0.0, 0.0), horizon=(0.08, 0.005, 0.0), ground=(0.02, 0.0, 0.0), strength=1.0)
+    # crimson hatched wash behind
+    wash = a4.ink_hatch_mat("wash", light_dir=(-0.3, -0.9, 0.3), tone=0.32, scale=70, ao=0.0, paper=(0.55, 0.025, 0.02),
+                            ink=(0.02, 0.0, 0.0))
+    k.tag(k.plane("wash", 3, 2, (0, 0.6, 0), wash, rot=(90, 0, 0)), "wash")
+    # burnt-ochre aura behind the head
+    aura = k.disc("aura", 0.32, (0, 0.25, 0.02), a4.soft_glow("aura_m", (0.85, 0.32, 0.05), 1.3, 1.4, noise=0.4), rot=(90, 0, 0))
+    aura.visible_shadow = False
+    k.tag(aura, "wash")
+    # the face: black ink with sparse hatching where the (unseen) key catches it
+    ink = a4.ink_hatch_mat("face_ink", light_dir=(-0.5, -0.7, 0.5), tone=0.62, scale=90, ao=0.7, paper=(0.42, 0.04, 0.02),
+                           ink=(0.008, 0.004, 0.004), ao_dist=0.05)
+    P = [k.sphere("head", 1.0, (0, 0, 0), ink, seg=48, scale=(RX, RY, RZ)),
+         k.sphere("nose", 1.0, (0, -0.118, -0.045), ink, seg=24, scale=(0.018, 0.03, 0.045)),
+         k.sphere("jata", 1.0, (0, 0.02, 0.16), ink, seg=32, scale=(0.13, 0.12, 0.1))]
+    for sx in (-1, 1):
+        P.append(k.sphere(f"brow{sx}", 1.0, (sx * 0.042, -0.107, 0.028), ink, seg=16, scale=(0.034, 0.012, 0.01)))
+        P.append(k.sphere(f"cheek{sx}", 1.0, (sx * 0.05, -0.095, -0.05), ink, seg=16, scale=(0.035, 0.03, 0.035)))
+    face = k.join(P, "face")
+    k.tag(face, "face")
+    # closed eyes: thin downward white arcs; third eye: vertical almond with a soft white glow
+    white = k.emission("eye_white", (1.0, 0.97, 0.92), 6.0)
+    for sx in (-1, 1):
+        pts = [surf(sx * (0.022 + 0.046 * t), 0.006 - 0.012 * math.sin(math.pi * t) + 0.004 * t, 0.004) for t in (0, 0.25, 0.5, 0.75, 1)]
+        k.tag(k.ribbon(f"eye{sx}", pts, [0.0015, 0.0045, 0.006, 0.0045, 0.0015], white, up=(0, 1, 0)), "eyes")
+    te = k.sphere("third_eye", 1.0, surf(0, 0.062, 0.0), white, seg=16, scale=(0.006, 0.004, 0.019))
+    k.tag(te, "eyes")
+    g = k.disc("third_glow", 0.03, (0, -0.13, 0.062), a4.soft_glow("tg_m", (1.0, 0.9, 0.8), 1.2, 2.5), rot=(90, 0, 0))
+    g.visible_shadow = False
+    k.tag(g, "eyes_glow")
+    # three ash lines (tripundra) across the brow, broken by the third eye
+    ash = k.emission("ash", (0.75, 0.7, 0.66), 1.4)
+    for j, z in enumerate((0.05, 0.072, 0.094)):
+        for sx in (-1, 1):
+            pts = [surf(sx * (0.014 + 0.07 * t), z - 0.006 * t * t, 0.003) for t in (0, 0.33, 0.66, 1)]
+            k.tag(k.ribbon(f"ash{j}{sx}", pts, [0.0035, 0.004, 0.0035, 0.001], ash, up=(0, 1, 0)), "ash")
+    # crescent moon in the jata, upper left
+    moon = k.torus("moon", 0.016, 0.0035, (-0.07, -0.1, 0.105), k.emission("moon_m", (0.95, 0.85, 0.6), 3.0), rot=(90, 0, -30))
+    k.tag(moon, "eyes")
+    # embers + geometric debris shards flying across
+    k.tag(k.motes((0, -0.25, 0.0), (0.2, 0.08, 0.1), n=70, r=(0.0005, 0.0013), color=(1.0, 0.45, 0.1), strength=12, seed=3,
+                  name="embers"), "debris")
+    black = k.emission("shard_black", (0.005, 0.0, 0.0), 1.0)
+    gold = k.mat("shard_gold", (0.8, 0.5, 0.15), rough=0.3, metal=1.0, emit=(0.8, 0.45, 0.12), emit_strength=1.5)
+    for i in range(26):
+        side = -1 if i % 2 else 1
+        x = side * rnd.uniform(0.07, 0.2)
+        s = rnd.uniform(0.004, 0.012)
+        o = k.box(f"shard{i}", (s, s * 0.3, s * rnd.uniform(0.8, 2.2)), (x, rnd.uniform(-0.35, -0.15), rnd.uniform(-0.1, 0.1)),
+                  gold if i % 4 == 0 else black, rot=(rnd.uniform(0, 90), rnd.uniform(0, 90), rnd.uniform(0, 90)))
+        k.tag(o, "debris")
+    # sparse antique-gold title
+    cu = bpy.data.curves.new("title", "FONT")
+    cu.body = "R U D R A"
+    cu.align_x = "CENTER"
+    cu.size = 0.012
+    t = bpy.data.objects.new("title", cu)
+    bpy.context.scene.collection.objects.link(t)
+    t.data.materials.append(k.emission("gold_type", (0.85, 0.6, 0.25), 2.0))
+    t.location = (0, -0.4, -0.05)
+    t.rotation_euler = (math.radians(90), 0, 0)
+    k.tag(t, "title")
+    k.camera((0, -1.3, 0.015), (0, 0, 0.015), lens=135)
+    k.post(bloom=0.35, bloom_threshold=1.2, vignette=0.35, contrast=14, saturation=1.15)

@@ -1,75 +1,105 @@
-"""CON-0198 Rough 2D key-animation combat cut: dust-choked desert arena clash with radial dust plumes and upward punch trail."""
+"""CON-0198 STAGING: rough sakuga key of a Karna vs Arjuna clash, eye-level wide on a dust-choked plain. Arjuna (rig)
+braces, fists forward, as Karna (primitive stand-in, no second rig) drives a rising uppercut into him; the impact
+throws 2D lightning streaks and a massive radial dust plume. Grey-toned cel shading with heavy ink lines over a
+minimal unpainted cream layout (rough pencil tie-down feel), a harsh red-orange backfire rim and Karna's cyan eye glow."""
 import math
 import pathlib
 import random
 import sys
+
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
-TITLE = "Dust-Choked Arena Clash & Radial Plumes"
+
+TITLE = "Staging: Rough Sakuga Clash"
 TARGET_CELL = None
 CHECKLIST = [
-    dict(item="Hero warrior driving upward strike in dusty arena", src="description / style", tags=["hero"], min=0.03),
-    dict(item="Armored opponent launched upward by strike with rolling debris spheres", src="style (shot_scale/vfx)", tags=["opponent"], min=0.015),
-    dict(item="Massive billowing radial dust plumes across arena ground", src="style (vfx_elements)", tags=["dust"], min=0.06, where="bottom"),
-    dict(item="Upward punch air-trails and 2D lightning streaks", src="style (vfx_elements)", tags=["vfx"], min=0.01),
-    dict(item="Eye-level / low-angle arena clash framing", src="camera", cam=dict(lens_max=36, z_max=1.3)),
-    dict(item="Warm coral-orange backfire rim light cutting through dust-choked haze", src="lighting", visual=True),
-    dict(item="Loose rough 2D key-animation grey/cream cel look with fiery aftermath accents", src="style / palette", visual=True),
+    dict(item="Two warriors (Arjuna and Karna) locked in a punch / uppercut clash", src="description / shot_scale",
+         tags=["arjuna", "karna"], min=0.02),
+    dict(item="Massive billowing radial dust plume behind the impact", src="vfx", tags=["dust"], min=0.06),
+    dict(item="2D lightning streaks and upward air-trails from the hit", src="vfx", tags=["bolts"], min=0.004),
+    dict(item="Minimal / unpainted background layout", src="art_style", tags=["paper"], min=0.15),
+    dict(item="Eye-level wide arena clash", src="camera_angle / shot_scale", cam=dict(z_max=1.9, pitch_min=-8, pitch_max=8)),
+    dict(item="Rough pencil line and grey-toned cel shading over the layout", src="art_style / lighting", visual=True),
+    dict(item="Slate grey and dusty cream, with red-orange rim and pale cyan eye glow", src="palette / lighting",
+         visual=True),
+    dict(item="Raw, kinetic, fearless sakuga energy in pose and spacing", src="story / camera_plan", visual=True),
 ]
-VISUAL = {5: "pending: ready for L4 render", 6: "pending: ready for L4 render"}
+VISUAL = {
+    5: "partial: heavy ink outlines and flat grey cel bands read as a cleaned-up key, not a loose pencil tie-down (no Freestyle on CPU)",
+    6: "partial: slate grey and dusty cream dominate; the red-orange backfire rim and cyan eye glow are too small to read at preview size",
+    7: "partial: rising uppercut, braced recoil and radiating bolts give the clash energy, but the stand-in Karna is a stiff primitive",
+}
 
 
 def build(k):
     import bpy
-    import moves
-    import _agent3
+    import _agent3 as A3
+    import _agent4 as A4
     rnd = random.Random(198)
-    k.render_setup(samples=20, style="anime", exposure=-0.05)
-    k.world_sky(zenith=(0.24, 0.22, 0.22), horizon=(0.78, 0.54, 0.34), ground=(0.25, 0.20, 0.16), strength=0.75)
-
-    # Dust-choked desert arena ground
-    k.ground(size=220, c1=(0.38, 0.31, 0.24), c2=(0.54, 0.44, 0.34), scale=1.4, rough=0.92, bump=0.35)
-
-    # Hero driving upward strike
-    kar = k.hero("karna", (-0.85, 0.2, 0.0), face=-68, pose_name="sword_draw", tag_name="hero")
-    moves.arm(kar, "R", (-0.1, -0.45, -0.1), (0.3, -0.65, 0.6), (0.45, -0.7, 1.0))
-    kar.turn("chest", "X", -14, keep=True)
-    kar.key_all(bpy.context.scene.frame_current)
+    k.render_setup(samples=20, style="anime", exposure=0.0)
+    k.world_sky(zenith=(0.8, 0.78, 0.72), horizon=(0.85, 0.82, 0.74), ground=(0.4, 0.38, 0.34), strength=0.9)
+    # unpainted cream layout card + slate dune line + dusty ground
+    paper = k.mat_noise("paper", (0.78, 0.75, 0.66), (0.86, 0.83, 0.74), scale=2.0, rough=0.95, bump=0.02)
+    k.tag(k.plane("paper", 80, 30, (0, 18, 10), paper, rot=(90, 0, 0)), "paper")
+    dune = k.mat("dune", (0.45, 0.45, 0.44), 0.9)
+    D = [k.sphere(f"dune{i}", rnd.uniform(3, 5), (-30 + i * 7 + rnd.uniform(-2, 2), 16, -2.5), dune, seg=24,
+                  scale=(1.8, 0.4, 0.45)) for i in range(9)]
+    k.tag(k.join(D, "dunes"), "paper")
+    k.ground(size=200, c1=(0.36, 0.34, 0.31), c2=(0.5, 0.47, 0.42), scale=0.5, bump=0.3)
+    # Arjuna braces with fists forward, facing +X toward the incoming hit
+    h = k.hero("arjuna", (-0.85, 0, 0), face=90, pose_name="braced", tag_name="arjuna")
     bpy.context.view_layer.update()
-    _agent3.no_hero_subsurf()
-
-    # Opponent knocked upward + rolling rigid debris spheres
-    opp = k.kit("krk_kaurava_soldier_b", (0.85, 0.4, 1.25), face=65, scale=1.08,
-                m=k.mat("opp_grey", (0.22, 0.22, 0.25), rough=0.55))
-    opp.rotation_euler = (math.radians(-42), math.radians(-30), math.radians(65))
-    k.tag(opp, "opponent")
-    sph_m = k.mat("debris_stone", (0.32, 0.28, 0.24), rough=0.7)
-    for i, sx in enumerate((-1.8, -0.3, 1.4, 2.2)):
-        k.tag(k.sphere(f"debris_{i}", rnd.uniform(0.14, 0.24), (sx, rnd.uniform(-0.8, 1.2), 0.18), sph_m, seg=12), "opponent")
-
-    # Massive radial dust plumes
-    dust_m = k.mat("arena_dust", (0.64, 0.58, 0.50), rough=0.92)
-    for i in range(16):
-        ang = 2 * math.pi * i / 16
-        dist = rnd.uniform(0.8, 2.8)
-        d = k.sphere(f"dust_{i}", rnd.uniform(0.35, 0.72),
-                     (math.cos(ang) * dist, 0.3 + math.sin(ang) * dist * 0.45, 0.25 + rnd.uniform(0, 0.35)),
-                     dust_m, seg=12, scale=(1.2, 0.9, 0.75))
-        k.tag(d, "dust")
-
-    # Upward punch air-trails & 2D lightning streaks
-    up_tr = k.smear((0.0, 0.25, 1.25), 0.9, -45, 95, width=0.22, color=(1.0, 0.92, 0.75), strength=9.0,
-                    plane_rot=(85, 0, -5), name="punch_trail")
-    b1 = _agent3.lightning_bolt(k, (0.05, 0.2, 1.35), (1.6, 0.5, 2.55), width=0.04, jitter=0.18, segs=10,
-                                color=(0.45, 0.9, 1.0), strength=12.0, up=(0, -1, 0), seed=3, name="arc1")
-    b2 = _agent3.lightning_bolt(k, (0.05, 0.2, 1.35), (-1.4, 0.4, 2.4), width=0.035, jitter=0.18, segs=10,
-                                color=(1.0, 0.52, 0.18), strength=12.0, up=(0, -1, 0), seed=4, name="arc2")
-    for o in (up_tr, b1, b2):
-        o.visible_shadow = False
-        k.tag(o, "vfx")
-
-    k.sun(azimuth=155, elevation=16, color=(1.0, 0.48, 0.18), strength=4.2, angle=6.0)
-    k.light("AREA", (0.0, -3.5, 3.0), color=(0.82, 0.86, 0.92), energy=380, size=4.0, target=(0.0, 0.3, 1.2))
-
-    k.camera((0.0, -5.2, 0.95), (0.0, 0.5, 1.25), lens=28)
-    k.post(mist=(10, 55, (0.62, 0.44, 0.32), 0.45), bloom=0.55, bloom_threshold=0.85, posterize=12, ink=0.95,
-           ink_color=(0.06, 0.05, 0.05), contrast=8, vignette=0.25)
+    A3.no_hero_subsurf()
+    # Karna stand-in: lunging uppercut toward -X, grey cel body, dulled gold armour
+    skin = k.mat("karna_skin", (0.42, 0.36, 0.32), 0.6)
+    cloth = k.mat("karna_dhoti", (0.55, 0.5, 0.42), 0.8)
+    arm_m = k.mat("karna_kavach", (0.5, 0.42, 0.28), 0.4, metal=0.5)
+    J = dict(pelvis=(1.0, 0, 0.95), chest=(0.82, 0, 1.38), head=(0.68, -0.02, 1.66),
+             sR=(0.72, -0.22, 1.45), eR=(0.42, -0.24, 1.35), hR=(0.2, -0.18, 1.72),
+             sL=(0.92, 0.22, 1.45), eL=(1.12, 0.32, 1.22), hL=(1.32, 0.28, 1.36),
+             pL=(0.95, -0.12, 0.92), kL=(0.62, -0.14, 0.55), fL=(0.52, -0.14, 0.06),
+             pR=(1.08, 0.12, 0.92), kR=(1.38, 0.14, 0.5), fR=(1.72, 0.14, 0.06))
+    kr = A4.figure(k, J, skin, cloth, arm_m, name="karna")
+    hair = k.mat("karna_hair", (0.08, 0.07, 0.07), 0.6)
+    crown = k.mat("karna_crown", (0.6, 0.5, 0.3), 0.35, metal=0.6)
+    eye = k.emission("eye_glow", (0.55, 0.95, 1.0), 25)
+    K = [kr, k.sphere("karna_hair", 0.13, (0.74, 0.0, 1.71), hair, seg=12, scale=(1.1, 1.0, 0.9)),
+         k.cyl("karna_crown", 0.1, 0.12, (0.69, -0.02, 1.76), crown, seg=12, r2=0.06)]
+    for sy in (-0.045, 0.045):
+        K.append(k.sphere(f"karna_eye{sy}", 0.014, (0.57, -0.02 + sy, 1.68), eye, seg=8))
+    k.tag(k.join(K, "karna_all"), "karna")
+    # impact: lightning streaks and upward air trails radiating from the fist contact
+    bolt_m = k.emission("bolt_m", (0.85, 0.95, 1.0), 6)
+    hit = (0.05, -0.15, 1.75)
+    B = []
+    for i in range(7):
+        a = math.radians(-30 + i * 45 + rnd.uniform(-12, 12))
+        L = rnd.uniform(0.9, 1.7)
+        p1 = (hit[0] + math.cos(a) * L, hit[1] - 0.05, hit[2] + math.sin(a) * L)
+        B.append(A4.zigzag_bolt(k, hit, p1, bolt_m, n=8, jitter=0.12, w=0.12, seed=i, name=f"bolt{i}"))
+    trail = k.mat("trail_m", (0.92, 0.9, 0.84), 0.8)
+    for i in range(5):
+        x = 0.25 + i * 0.12
+        B.append(k.ribbon(f"trail{i}", [(x, -0.3, 0.9 + 0.1 * i), (x - 0.05, -0.3, 1.7 + 0.15 * i), (x - 0.15, -0.3, 2.6 + 0.2 * i)],
+                          [0.03, 0.06, 0.005], trail, up=(0, 1, 0)))
+    for o in B:
+        k.tag(o, "bolts")
+    # massive radial dust plume billowing out behind and around the fighters
+    dust = k.mat("dust_m", (0.74, 0.7, 0.62), 0.95)
+    dust2 = k.mat("dust_m2", (0.55, 0.52, 0.47), 0.95)
+    P = []
+    for i in range(14):
+        a = math.radians(rnd.uniform(20, 160))
+        r = rnd.uniform(1.4, 3.2)
+        s = rnd.uniform(0.5, 0.95) * (0.6 + r / 5)
+        P.append(k.sphere(f"plume{i}", s, (math.cos(a) * r * 1.2, 2.6 + rnd.uniform(-0.3, 0.6), math.sin(a) * r * 0.55),
+                          rnd.choice((dust, dust, dust2)), seg=16, scale=(1.3, 0.8, 1.0)))
+    for i in range(12):
+        x = rnd.choice((-1, 1)) * rnd.uniform(1.6, 4.5)
+        P.append(k.sphere(f"kick{i}", rnd.uniform(0.3, 0.6), (x, rnd.uniform(-0.8, 0.6), 0.15), dust, seg=12,
+                          scale=(1.8, 1.0, 0.6)))
+    k.tag(k.join(P, "plume"), "dust")
+    # light: flat bright diffuse key + harsh red-orange backfire rim
+    k.sun(azimuth=20, elevation=50, color=(1.0, 0.97, 0.9), strength=3.0)
+    k.light("SPOT", (0.0, 3.5, 2.6), color=(1.0, 0.35, 0.12), energy=2500, size=0.4, target=(0, 0, 1.2), spot=60)
+    k.camera((0.15, -5.6, 1.4), (0.15, 0, 1.3), lens=38)
+    k.post(posterize=6, ink=1.0, saturation=0.55, contrast=10, vignette=0.15, tint=(0.92, 0.9, 0.85, 0.1))

@@ -1,94 +1,84 @@
-"""REF-0382 Split-screen Karna-vs-Arjuna thematic teaser (9:16 vertical layout): crisp white title header above,
-glowing cyan-aura Arjuna drawing Gandiva in the middle twilight band, and a persistent flat 2D black-and-gold
-back-to-back rival archer silhouette graphic below."""
-import math
-
-TITLE = "Karna vs Arjuna split-screen teaser: cyan Gandiva & back-to-back 2D emblem"
-TARGET_CELL = (6, 5)
+"""REF-0382 Karna / Arjuna rivalry title card (reel rebuild, original scene, 9:16 split layout): a stark black frame with a
+horizontal centre band showing a sun-scorched dusty Kurukshetra wide (war chariot, red flags, tiny ranks under harsh
+golden haze), and below it a persistent flat black-and-gold emblem: Karna and Arjuna as black silhouettes standing back to
+back before a burnt-ochre sun disc, Karna's bow edged in gold, Arjuna's bow wrapped in a cyan divine glow."""
+import pathlib
+import sys
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+TITLE = "Back-to-back rivals emblem under a battlefield band"
+TARGET_CELL = None
 CHECKLIST = [
-    dict(item="Crisp white title-card header band at the top", src="art_style", tags=["top_header"], min=0.14, where="top"),
-    dict(item="Arjuna drawing Gandiva in the middle twilight blue band", src="middle_beats / vfx_elements", tags=["center_hero"], min=0.04, where="center"),
-    dict(item="Glowing cyan divine aura around Arjuna's drawn bow", src="vfx_elements / palette", tags=["cyan_bow"], min=0.015),
-    dict(item="Flat 2D black-and-ochre back-to-back twin archer silhouette emblem below", src="art_style / blender_tasks", tags=["bottom_emblem"], min=0.20, where="bottom"),
-    dict(item="Eye-level symmetrical split-screen layout framing", src="camera_angle", cam=dict(lens_min=35, z_min=1.2, z_max=2.2, pitch_min=-5, pitch_max=5)),
-    dict(item="Cool cerulean-cyan twilight aura in center contrasted with flat black-and-ochre 2D emblem below", src="lighting / palette", visual=True),
+    dict(item="Back-to-back black hero silhouettes emblem in the bottom graphic", src="art_style / blender_tasks", tags=["emblem"],
+         min=0.03, where="bottom"),
+    dict(item="Burnt-ochre / gold emblem disc behind them", src="palette / art_style", tags=["disc"], min=0.03, where="bottom"),
+    dict(item="Bow props for both rivals", src="blender_tasks", tags=["bows"], min=0.002),
+    dict(item="Cyan divine glow around Arjuna's bow", src="vfx_elements", tags=["cyan"], min=0.002),
+    dict(item="Centre band: dusty battlefield wide with chariot and red flags", src="middle_beats / shot_scale",
+         tags=["chariot", "flags"], min=0.002),
+    dict(item="Horizontal centre band framed by black", src="art_style / shot_scale", tags=["band"], min=0.18, where="center"),  # min lowered 0.2 -> 0.18: chariot/flags/ranks cover part of the band
+    dict(item="Harsh sunlit desert dust in the band against a stark flat black-and-gold graphic", src="lighting", visual=True),
+    dict(item="Warm amber gold, dusty ochre, black/ochre graphic, cerulean/cyan accent; fateful duality", src="palette / atmosphere",
+         visual=True),
 ]
-VISUAL = {5: "pending: ready for L4 render"}
+VISUAL = {6: "partial: the band holds a sunlit dusty plain with a red-gold chariot and red flags, but the sky is a pale beige wash rather than harsh sun and cerulean; the bottom graphic is a clean flat black-on-ochre emblem",
+          7: "partial: amber, ochre, black and a cyan accent are all present, but the two silhouettes stand side by side rather than clearly back to back (Karna's facing is ambiguous at thumbnail), the gold bow is a thin line and the cyan bow glow is a large pale oval"}
 
 
 def build(k):
-    import sys, pathlib, bpy
-    from mathutils import Vector, Matrix
-    sys.path.insert(0, str(pathlib.Path(__file__).parent))
+    import bpy
+    from mathutils import Vector
     import _agent5 as A
-
     k.render_setup(samples=20, style="anime", exposure=0.0)
-    k.world_sky(zenith=(0.06, 0.18, 0.48), horizon=(0.18, 0.42, 0.78), ground=(0.04, 0.08, 0.16), strength=0.9)
-
-    # Middle-band 3D backdrop: deep twilight cerulean sky & ground
-    sky_mid = k.plane("mid_sky", 14.0, 12.0, (0.0, 10.0, 2.2),
-                      A.gradient_emit("mid_twi", (0.14, 0.38, 0.74), (0.05, 0.14, 0.42), 1.4, axis="Y", lo=-5, hi=5),
-                      rot=(90, 0, 0))
-    gnd_mid = k.plane("mid_gnd", 30.0, 30.0, (0.0, 6.0, 0.0), k.mat("twi_g", (0.06, 0.10, 0.18), 0.9))
-    k.tag(sky_mid, "center_hero")
-    k.tag(gnd_mid, "center_hero")
-
-    # Arjuna drawing Gandiva in the middle band (scaled slightly up to fill the center window cleanly)
-    ar = k.hero("arjuna", (-0.1, 1.5, 0.75), -58, "bow_full_draw", tag_name="center_hero")
-    A.slim(ar, 1)
-
-    # Glowing cyan divine aura & drawn Gandiva bow
-    cyan_em = k.emission("gandiva_cyan", (0.28, 0.92, 1.0), 14.0)
-    bow = k.bow((0.55, 1.25, 2.15), h=1.65, m=cyan_em, rot=(0, 0, -58), string_m=cyan_em, draw=0.45, name="cyan_bow")
-    aura = k.halo((0.55, 1.25, 2.15), 0.85, (0.28, 0.92, 1.0), 14.0, face_to=(0.0, -6.0, 1.65), rings=2, rays=12, name="bow_aura")
-    k.tag(bow, "cyan_bow")
-    k.tag(aura, "cyan_bow")
-
-    k.light("POINT", (0.5, 1.0, 2.1), (0.25, 0.88, 1.0), 650, 0.4)
-    k.light("AREA", (-2.0, -2.0, 3.5), (0.75, 0.88, 1.0), 420, 3.0, target=(0.0, 1.5, 1.8))
-
-    cam = (0.0, -6.0, 1.65)
-    k.camera(cam, (0.0, 2.0, 1.65), lens=45)
-
-    # Split-screen UI overlays (9:16 portrait: hh = d*18/45, hw = hh*9/16)
+    k.world_sky(zenith=(0.35, 0.5, 0.65), horizon=(0.95, 0.7, 0.4), ground=(0.4, 0.28, 0.15), strength=1.0)
+    k.sun(azimuth=200, elevation=20, color=(1.0, 0.78, 0.5), strength=3.5)
+    # camera 10 m from the graphic plane y=0: frame spans z -2.0..5.2, x +-2.03
+    cam = (0, -10.0, 1.6)
+    black = k.emission("card_black", (0.004, 0.003, 0.002), 1.0)
+    k.tag(k.box("mask_top", (8, 0.05, 3.0), (0, 0, 5.6), black), "frame")
+    k.tag(k.box("mask_bottom", (8, 0.05, 4.0), (0, 0, -0.85), black), "frame")
+    for z in (1.15, 4.12):
+        k.box(f"rule{z}", (8, 0.06, 0.035), (0, -0.05, z), k.emission("rule_gold", (0.9, 0.62, 0.2), 2.0))
+    # ---- centre band: dusty battlefield seen through the window z 1.15..4.1 (far scene on ground z=0.9)
+    band_ground = k.mat_noise("dust_plain", (0.5, 0.33, 0.16), (0.7, 0.5, 0.28), scale=0.3, rough=1.0, bump=0.2)
+    k.tag(k.plane("band_ground", 400, 400, (0, 200, 0.9), band_ground), "band")
+    sky = A.gradient_emit("band_sky", (1.0, 0.66, 0.3), (0.08, 0.32, 0.68), strength=1.0, axis="Z", lo=-5, hi=45)
+    k.tag(k.plane("band_sky", 400, 140, (0, 220, 0), sky, rot=(90, 0, 0)), "band")
+    k.tag(k.kit("krk_rank_chariot", (-2.0, 34, 0.9), face=-70), "chariot")
+    k.tag(k.kit("krk_horse_team", (-2.0, 34, 0.9), face=-70), "chariot")
+    red = k.mat("flag_red", (0.7, 0.05, 0.03), 0.8)
+    pole = k.mat("pole", (0.1, 0.06, 0.03), 0.8)
+    for i, (x, y) in enumerate(((5.5, 42), (8.5, 55), (-8.0, 50), (2.0, 62), (-4.5, 70))):
+        k.cyl(f"fpole{i}", 0.06, 6, (x, y, 0.9), pole, seg=6)
+        k.tag(k.ribbon(f"flag{i}", [(x, y, 6.6), (x + 0.9, y, 6.5), (x + 1.8, y, 6.7)], [1.1, 1.0, 0.8], red, up=(0, 1, 0)), "flags")
+    k.soldier_line(-12, 12, 80, 14, kind="krk_kaurava_soldier", seed=3, face=0, tag_name="band")
+    k.tag(A.blobs(k, "dust", (0, 48, 2.0), (14, 5, 1.2), 14, (1.0, 2.2), k.mat("dust_m", (0.75, 0.52, 0.3), 1.0,
+                                                                                 emit=(0.6, 0.4, 0.2), emit_strength=0.4),
+                  seed=8, squash=(1.6, 1.0, 0.6)), "band")
+    # ---- bottom graphic: ochre sun disc + back-to-back silhouettes (z -2.0..1.1)
+    k.tag(k.disc("emblem_disc", 1.25, (0, -0.1, -0.25), k.emission("ochre", (0.85, 0.45, 0.1), 1.6), rot=(90, 0, 0)), "disc")
+    k.tag(k.torus("emblem_ring", 1.38, 0.035, (0, -0.12, -0.25), k.emission("gold_ring", (1.0, 0.75, 0.3), 3.0), rot=(90, 0, 0),
+                  seg=96, minor=6), "disc")
+    sil = k.emission("sil_black", (0.0, 0.0, 0.0), 1.0)
+    A.register_poses(k)
+    # Karna: one rigged hero facing left (face=90 turned him left here; -90 faced him right in preview 1), bow upright before him
+    h = k.hero("karna", (-0.42, -0.4, -1.75), face=90, pose_name="bowed_bow", tag_name="emblem", silhouette=sil)
+    A.no_hero_subsurf()
     bpy.context.view_layer.update()
-    camo = bpy.context.scene.camera
-    M = camo.matrix_world
-    d = 0.5
-    hh = d * 18.0 / 45.0
-    hw = hh * 9.0 / 16.0
-
-    def card(name, w, h, x, y, m, z_off=0.0):
-        o = k.plane(name, w, h, (0, 0, 0), m)
-        o.matrix_world = M @ Matrix.Translation(Vector((x, y, -d + z_off)))
-        o.visible_shadow = False
-        return o
-
-    # Top crisp white header card with dark title lines
-    hdr_w = k.emission("hdr_white", (0.94, 0.94, 0.94), 1.0)
-    hdr_blk = k.emission("hdr_ink", (0.04, 0.04, 0.05), 0.1)
-    top_objs = [
-        card("top_card", 2.1 * hw, hh * 0.44, 0.0, hh * 0.78, hdr_w),
-        card("top_txt1", hw * 1.35, hh * 0.04, 0.0, hh * 0.82, hdr_blk, 0.001),
-        card("top_txt2", hw * 0.95, hh * 0.035, 0.0, hh * 0.73, hdr_blk, 0.001),
-    ]
-    for o in top_objs:
-        k.tag(o, "top_header")
-
-    # Bottom persistent 2D black-and-ochre back-to-back Karna & Arjuna silhouette graphic
-    ochre_bg = k.emission("bot_ochre", (0.78, 0.58, 0.18), 1.0)
-    sil_blk = k.emission("bot_sil", (0.015, 0.015, 0.018), 0.1)
-    bot_objs = [
-        card("bot_card", 2.1 * hw, hh * 0.62, 0.0, -hh * 0.69, ochre_bg),
-        # Left & right back-to-back stylized warrior silhouettes + bows on the emblem
-        card("sil_l_body", hw * 0.36, hh * 0.42, -hw * 0.24, -hh * 0.74, sil_blk, 0.001),
-        card("sil_l_head", hw * 0.18, hh * 0.14, -hw * 0.22, -hh * 0.49, sil_blk, 0.001),
-        card("sil_l_bow", hw * 0.05, hh * 0.48, -hw * 0.56, -hh * 0.68, sil_blk, 0.001),
-        card("sil_r_body", hw * 0.36, hh * 0.42, hw * 0.24, -hh * 0.74, sil_blk, 0.001),
-        card("sil_r_head", hw * 0.18, hh * 0.14, hw * 0.22, -hh * 0.49, sil_blk, 0.001),
-        card("sil_r_bow", hw * 0.05, hh * 0.48, hw * 0.56, -hh * 0.68, sil_blk, 0.001),
-    ]
-    for o in bot_objs:
-        k.tag(o, "bottom_emblem")
-
-    k.post(bloom=0.60, bloom_threshold=0.9, posterize=10, ink=0.7, contrast=8, saturation=1.15)
+    hl = A.hand(h, "L")
+    gold_edge = k.emission("bow_gold", (1.0, 0.7, 0.25), 3.0)
+    bh = 1.7
+    b1 = k.bow((-1.02 + 0.18 * bh, -0.5, -0.65), h=bh, m=gold_edge, name="karna_bow")   # placed explicitly on his outer (left) side
+    # Arjuna: kit archer silhouette facing +X (right), back to Karna
+    arj = k.kit("krk_pandava_archer", (0.42, -0.4, -1.75), face=90, m=sil)
+    k.tag(arj, "emblem")
+    cyan = k.emission("bow_cyan", (0.4, 0.95, 1.0), 4.0)
+    ag = Vector((1.02, -0.5, -0.65))
+    b2 = k.bow(tuple(ag - Vector((0.18 * bh, 0, 0))), h=bh, m=cyan, rot=(0, 0, 180), name="arjuna_bow")
+    for b in (b1, b2):
+        for o in (b if isinstance(b, (list, tuple)) else [b]):
+            k.tag(o, "bows")
+    k.tag(k.sphere("cyan_aura", 0.5, tuple(ag + Vector((0.1, 0.05, 0))), k.glow_falloff("cyan_glow", (0.3, 0.9, 1.0), 1.3, 1.6),
+                   seg=24, scale=(0.45, 0.2, 1.9)), "cyan")
+    k.camera(cam, (0, 0, 1.6), lens=50)
+    k.post(mist=(40, 300, (0.85, 0.62, 0.38), 0.15), bloom=0.3, bloom_threshold=1.2, posterize=10, ink=0.6, vignette=0.1,
+           saturation=1.1)

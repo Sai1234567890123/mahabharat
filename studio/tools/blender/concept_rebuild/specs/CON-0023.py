@@ -1,113 +1,77 @@
-"""CON-0023 Golden Astra Eye-Leading Trail: steep upward 24 mm over-the-shoulder shot behind an aiming hero whose
-glowing golden bowstring/arrow arc leads the eye up into swirling cold storm mist. Photoreal AI Epic Cinema."""
+"""CON-0023 Golden Astra Eye-Leading Trail: steep upward 24 mm over-the-shoulder behind Arjuna drawing Gandiva on a
+sea cliff; his glowing golden astra trail arcs from the bow up into swirling slate storm mist. Cold desaturated slate
+background vs bright gold foreground arc, dark water and jagged cliffs. Photoreal epic cinema."""
 import math
 import pathlib
-import random
 import sys
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 
 TITLE = "Golden Astra Eye-Leading Trail"
 CHECKLIST = [
-    dict(item="Leaping/aiming hero in OTS foreground", src="description / assets", tags=["hero"], min=0.05, where="left"),
-    dict(item="Glowing golden bow and upward arrow arc leading the eye", src="description / assets", tags=["arc"], min=0.01),
-    dict(item="Swirling cold storm clouds and mist above", src="description / vfx", tags=["storm"], min=0.08),
-    dict(item="Dark stormy ground framing the lower edge", src="set", tags=["ground"], min=0.01),
-    dict(item="Steep upward 24 mm OTS camera", src="camera", cam=dict(lens_max=28, pitch_min=15)),
-    dict(item="Cold desaturated slate storm vs bright gold foreground arc", src="lighting / palette", visual=True),
-    dict(item="Apocalyptic mythic boss climax, heroic defiance", src="story / vfx", visual=True),
+    dict(item="Hero seen over the shoulder, drawing the bow", src="description", tags=["hero"], min=0.03),
+    dict(item="Glowing golden bow/arrow trail arcing up into the sky", src="description / assets", tags=["trail"], min=0.01, where="upper_half"),
+    dict(item="Swirling storm mist sky", src="description / assets / vfx", tags=["storm"], min=0.1),
+    dict(item="Jagged cliffs over dark water", src="style atmosphere", tags=["cliffs"], min=0.03),
+    dict(item="Steep upward 24 mm OTS", src="camera", cam=dict(lens_max=26, pitch_min=15)),
+    dict(item="Cold desaturated slate background vs bright gold foreground arc", src="lighting", visual=True),
+    dict(item="Apocalyptic, misty, mythic boss-climax mood", src="vfx / style", visual=True),
 ]
-TARGET_CELL = (0, 2)
-VISUAL = {
-    5: "pending: ready for L4 render",
-    6: "pending: ready for L4 render",
-}
-
-
-def aim_up(h):
-    """Hero aiming bow steeply upward along his left (+X) axis."""
-    import moves
-    moves.bow_draw(h, 1.5)
-    h.turn("chest", "Y", 18, keep=True)
-    h.turn("head", "X", -22, keep=True)
-    moves.arm(h, "L", (0.85, -0.05, 0.55), (0.85, -0.02, 0.60), (0.85, 0.0, 0.62))
-    moves.arm(h, "R", (0.8, 0.25, -0.15), (-0.85, -0.25, -0.25), (-0.85, -0.2, -0.25))
+TARGET_CELL = None
+VISUAL = {5: "pass: cold slate storm sky and dark crags vs a bright gold trail and warm rim on the archer", 6: "partial: misty slate storm reads, but the trail is one hook-shaped stroke rather than a swirling vortex, no water visible from this steep angle and the hero is a small OTS figure at frame bottom"}
 
 
 def build(k):
-    import _agent1 as a1
+    import bpy
     from mathutils import Vector
-    k.POSES["aim_up"] = aim_up
+    import _agent1 as A
     k.render_setup(samples=20, style="photoreal", exposure=0.0)
-    k.world_sky(
-        zenith=(0.035, 0.055, 0.075),
-        horizon=(0.11, 0.16, 0.19),
-        ground=(0.02, 0.03, 0.04),
-        strength=0.9,
-        sun_dir=Vector((0.2, 0.9, 0.45)).normalized(),
-        sun_color=(0.55, 0.72, 0.85),
-        sun_glow=1.2,
-        glow_size=0.25,
-    )
-    k.sun(azimuth=155, elevation=28, color=(0.55, 0.72, 0.88), strength=2.2)
-    k.ground(c1=(0.03, 0.04, 0.05), c2=(0.06, 0.08, 0.09), scale=0.6, rough=0.85)
-
-    # Aiming hero facing +X (face=90 -> his left +X points along +Y away from camera)
-    k.hero("arjuna", (-0.25, 0.0, 0.22), face=90, pose_name="aim_up", tag_name="hero")
-
-    # Glowing golden bow + sweeping upward arrow/bowstring energy arc leading into the storm
-    gold_em = k.emission("astra_gold", (1.0, 0.68, 0.18), 24.0)
-    gold_soft = k.glow_falloff("astra_glow", (1.0, 0.65, 0.15), 8.0, 1.4)
-    b = k.bow((-0.25, 0.65, 1.95), h=1.85, m=gold_em, rot=(0, -32, 90), string_m=gold_em, name="gandiva_bow", draw=0.45)
-    b.visible_shadow = False
-    k.tag(b, "arc")
-
-    arr = k.arrow((-0.25, 0.45, 1.75), (-0.15, 2.5, 3.05), r=0.022, m=gold_em, head_m=gold_em, name="astra_arrow")
-    arr.visible_shadow = False
-    k.tag(arr, "arc")
-
-    # Eye-leading curved golden trail ribbon sweeping upward into the storm vortex
-    pts, ws = [], []
-    for i in range(28):
-        t = i / 27.0
-        x = -0.25 + 0.85 * math.sin(t * math.pi * 0.85)
-        y = 0.55 + t * 14.0
-        z = 1.80 + t * 9.5 + 0.55 * math.sin(t * math.pi)
-        pts.append((x, y, z))
-        ws.append(0.16 * (1.0 - 0.75 * t) + 0.025)
-    trail = k.ribbon("astra_trail", pts, ws, gold_em, up=(0, 0, 1))
-    trail.visible_shadow = False
-    k.tag(trail, "arc")
-
-    ring_arc = k.torus("bow_charge_ring", 0.58, 0.03, (-0.25, 0.68, 1.95), gold_soft, rot=(58, 0, 0), seg=48, minor=8)
-    ring_arc.visible_shadow = False
-    k.tag(ring_arc, "arc")
-
-    # Warm foreground rim light from the golden bow onto hero shoulder/back
-    k.light("POINT", (-0.1, 0.5, 2.0), color=(1.0, 0.68, 0.22), energy=220, size=0.35)
-    k.light("AREA", (1.8, -1.0, 2.2), color=(0.45, 0.65, 0.85), energy=160, size=2.5, target=(-0.25, 0.0, 1.4))
-
-    # Swirling cold desaturated slate storm clouds + mist wisps
-    cloud_m = k.mat_noise("storm_cloud", (0.045, 0.065, 0.08), (0.11, 0.15, 0.18), scale=0.35, rough=1.0, bump=0.4)
-    rnd = random.Random(23)
-    for i in range(18):
-        ang = rnd.uniform(-1.3, 1.3)
-        dist = rnd.uniform(14, 34)
-        p = (math.sin(ang) * dist * 0.7, dist, rnd.uniform(5.5, 19.0))
-        s = k.sphere(f"storm_cl{i}", 1.0, p, cloud_m, seg=16, scale=(rnd.uniform(4.0, 8.5), 3.0, rnd.uniform(2.2, 4.5)))
-        k.displace(s, 1.4, 3.0, seed=i + 23)
-        s.visible_shadow = False
-        k.tag(s, "storm")
-
-    mist_m = k.glow_falloff("storm_mist_m", (0.28, 0.38, 0.44), 0.7, 2.0)
-    for i, (x, y, z, sx, sz) in enumerate(((-2.5, 6, 3.2, 5.5, 1.6), (2.2, 9, 4.8, 6.5, 2.0), (0.0, 13, 7.5, 9.0, 2.5))):
-        mcard = k.sphere(f"storm_mist{i}", 1.0, (x, y, z), mist_m, seg=16, scale=(sx, 1.4, sz))
-        mcard.visible_shadow = False
-        k.tag(mcard, "storm")
-
-    sp = a1.embers(k, (-0.2, 0.8, 1.8), (1.0, 1.2, 1.2), n=65, color=(1.0, 0.72, 0.25), strength=14.0, seed=23,
-                   name="astra_sparks", length=(0.08, 0.28), width=(0.008, 0.018), dir=(0.1, 0.7, 0.6))
-    k.tag(sp, "arc")
-
-    k.camera((0.65, -1.65, 0.70), (-0.10, 6.0, 4.2), lens=24, roll=-6)
-    k.post(mist=(6, 45, (0.10, 0.15, 0.19), 0.42), bloom=0.85, bloom_threshold=0.85, vignette=0.4, contrast=10, saturation=0.95)
+    k.world_sky(zenith=(0.06, 0.08, 0.1), horizon=(0.22, 0.26, 0.3), ground=(0.04, 0.05, 0.06), strength=1.2)
+    k.sun(azimuth=200, elevation=30, color=(0.7, 0.78, 0.85), strength=1.5)
+    # dark water far below and jagged cliffs
+    water = k.mat("water", (0.02, 0.03, 0.035), 0.08)
+    k.tag(k.plane("water", 600, 600, (0, 0, -30), water), "cliffs")
+    rock = k.mat_noise("rock", (0.05, 0.055, 0.06), (0.14, 0.15, 0.16), scale=1.5, rough=0.9, bump=0.8)
+    C = []
+    C.append(k.cyl("ledge", 7.0, 31, (0, 3, -31), rock, seg=9, r2=4.0))
+    for i, (x, y, h, r) in enumerate(((-28, 70, 70, 9), (-14, 90, 55, 7), (30, 80, 80, 10), (16, 110, 50, 8), (-45, 120, 60, 12))):
+        c = k.cyl(f"crag{i}", r, h, (x, y, -30), rock, seg=7, r2=r * 0.15)
+        k.displace(c, strength=r * 0.25, size=r * 0.4, seed=i)
+        c.modifiers["sub"].levels = c.modifiers["sub"].render_levels = 4
+        c.rotation_euler = (math.radians(4 * (-1) ** i), math.radians(6 * (-1) ** i), 0)
+        C.append(c)
+    for o in C:
+        k.tag(o, "cliffs")
+    # hero on the ledge, back to camera, aiming up the storm
+    h = k.hero("arjuna", (0, 0, 0), face=200, pose_name="bow_full_draw", tag_name="hero")
+    h.rig.rotation_euler.x = math.radians(-12)
+    bpy.context.view_layer.update()
+    hand = A.bone_pt(h, ["hand_fk.L"]) or Vector((0.4, 0.6, 1.4))
+    bowm = k.mat("gandiva", (0.25, 0.14, 0.05), 0.4, metal=0.5)
+    # golden astra trail: arcs out of the bow and loops up into the storm
+    gold = k.emission("trail_gold", (1.0, 0.72, 0.25), 25)
+    soft = k.glow_falloff("trail_soft", (1.0, 0.6, 0.2), 6, 1.2)
+    pts, ws, ws2 = [], [], []
+    n = 40
+    for i in range(n + 1):
+        t = i / n
+        a = t * 2.4 * math.pi
+        r = 3 + 6 * t
+        p = hand + Vector((math.sin(a) * r * 0.6 - 6 * t, 9 + 30 * t + math.cos(a) * r * 0.3, 3 + 40 * t ** 0.8 + math.sin(a) * r * 0.5))
+        pts.append(p); ws.append(0.1 + 0.5 * t); ws2.append(0.5 + 2.5 * t)
+    k.tag(k.ribbon("trail_core", pts, ws, gold, up=(0, 1, 0.3)), "trail")
+    sft = k.ribbon("trail_glow", pts, ws2, soft, up=(0, 1, 0.3)); sft.visible_shadow = False
+    k.tag(sft, "trail")
+    k.tag(A.bolt(k, hand, hand + Vector((-0.8, 9, 2.5)), gold, width=0.04, jag=0.04, branches=0, name="arrow_streak"), "trail")
+    k.motes(tuple(hand + Vector((-3, 15, 12))), (8, 15, 12), n=250, color=(1.0, 0.7, 0.3), strength=15, seed=3)
+    k.light("POINT", tuple(hand + Vector((0, 1.0, 0.3))), color=(1.0, 0.65, 0.25), energy=300, size=0.5)
+    k.light("AREA", (-3, 12, 25), color=(1.0, 0.7, 0.3), energy=3e4, size=10, target=(0, 0, 1.2))
+    # swirling storm mist: slate cloud banks
+    S = A.cloud_cards(k, (-5, 80, 50), (70, 25, 25), 22, r=(15, 30), c1=(0.1, 0.12, 0.14), c2=(0.26, 0.3, 0.33),
+                      strength=0.8, seed=2)
+    S += A.cloud_cards(k, (0, 60, 0), (60, 15, 6), 8, r=(10, 20), c1=(0.25, 0.28, 0.3), c2=(0.35, 0.38, 0.4),
+                       strength=0.35, seed=5, name="sea_mist", squash=0.25)
+    for o in S:
+        k.tag(o, "storm")
+    k.camera((0.9, -2.4, 0.9), (-3.0, 20.0, 12.0), lens=24, dof_target=(-3, 25, 15), fstop=8)
+    k.post(mist=(40, 200, (0.3, 0.34, 0.37), 0.35), bloom=0.9, bloom_threshold=0.9, vignette=0.3, saturation=0.9, contrast=8)

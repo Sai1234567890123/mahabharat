@@ -11,7 +11,7 @@ CHECKLIST = [
     dict(item="2D dust kick and wood-splinter streaks", src="vfx", tags=["dust", "splinters"], min=0.003),
 ]
 TARGET_CELL = (4, 5)
-VISUAL = {4: "partial: warm dusty sky, but pale; sun disc reads flat", 5: "partial: warm backlight present, blue fill weak"}
+VISUAL = {4: "partial: warm dusty sky fills the upper half, but pale and the low sun reads as a flat pale disc", 5: "partial: warm backlight rims horses and wheel, blue fill weak; target cell is a letterboxed live-action frame (mostly black), score is rough"}
 
 
 def build(k):
@@ -32,8 +32,8 @@ def build(k):
     k.ground(c1=(0.42, 0.3, 0.18), c2=(0.62, 0.47, 0.3), scale=0.8)
     # sky: bright dusty, sun low behind the team (backlight)
     sun_dir = Vector((0.1, -1.0, 0.18)).normalized()
-    k.world_sky(zenith=(0.18, 0.3, 0.55), horizon=(0.95, 0.66, 0.38), ground=(0.4, 0.3, 0.2), strength=0.5,
-                sun_dir=sun_dir, sun_color=(1.0, 0.75, 0.4), sun_glow=20.0, glow_size=0.004)
+    k.world_sky(zenith=(0.18, 0.3, 0.55), horizon=(0.95, 0.66, 0.38), ground=(0.4, 0.3, 0.2), strength=0.8,
+                sun_dir=sun_dir, sun_color=(1.0, 0.75, 0.4), sun_glow=40.0, glow_size=0.006)
     k.sun(azimuth=180 + 6, elevation=10, color=(1.0, 0.72, 0.42), strength=5.0)
     k.light("AREA", (6, 6, 3), color=(0.45, 0.6, 1.0), energy=1500, size=8, target=(0, -2, 1.5))   # blue fill
     dust = k.dust_kick((-0.5, -5.0, 0.5), (2.2, 1.6, 0.4), n=22, color=(0.85, 0.66, 0.45), density=1.2, seed=3)
@@ -43,11 +43,11 @@ def build(k):
     sp = []
     import random
     rnd = random.Random(5)
-    for i in range(14):
+    for i in range(30):
         p0 = Vector((rnd.uniform(0.5, 2.4), rnd.uniform(-2.5, 0.5), rnd.uniform(0.2, 1.6)))
         p1 = p0 + Vector((rnd.uniform(0.15, 0.4), rnd.uniform(0.1, 0.35), rnd.uniform(-0.05, 0.25)))
-        sp.append(k.ribbon(f"splinter{i}", [p0, p1], [0.025, 0.0], wood_l, up=(1, 1, 0)))
+        sp.append(k.ribbon(f"splinter{i}", [p0, p1], [0.05, 0.0], wood_l, up=(1, 1, 0)))
     for o in sp:
         k.tag(o, "splinters")
-    k.camera((2.5, 2.2, 0.35), (-0.4, -5.0, 3.6), lens=18)
+    k.camera((3.6, 2.4, 0.35), (-0.6, -5.0, 3.4), lens=18)
     k.post(mist=(10, 120, (0.95, 0.7, 0.45), 0.22), bloom=0.6, bloom_threshold=0.9, vignette=0.35)

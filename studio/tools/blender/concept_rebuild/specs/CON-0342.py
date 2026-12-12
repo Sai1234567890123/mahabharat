@@ -1,107 +1,100 @@
-"""CON-0342 Celestial descent through monsoon cumulonimbus cloud canyon (Pushpaka / Astra / Deva plunge): high-angle
-vertical chase perspective looking past a small diving hero toward towering golden-lit cloud peaks, cool shadowed
-slate-blue cloud canyon walls, and emerald-ochre patchwork Bharatavarsha plains far below."""
-import math
-import random
-
-TITLE = "High-altitude celestial plunge through sunlit cumulonimbus cloud canyon"
+"""CON-0342 Divine descent through monsoon cloud towers (Kurukshetra / Bharatavarsha, photoreal aerial): a high-angle
+near top-down chase view past a small diving deva figure, plunging down a rift between towering cumulus walls - warm
+amber-gold sun grazing the cloud crowns, cool slate-blue shadow inside the chasm - toward a sunlit emerald/ochre
+patchwork of fields far below, with a dark visor edge at the bottom of frame."""
+TITLE = "Deva descent down a monsoon cloud rift toward the plains"
 TARGET_CELL = None
 CHECKLIST = [
-    dict(item="Small celestial diver plunging steeply down the cloud rift", src="description / shot scale", tags=["diver"], min=0.015),
-    dict(item="Towering cumulonimbus cloud canyon walls flanking the descent", src="description / assets", tags=["cloud_canyon"], min=0.35),
-    dict(item="Emerald-and-ochre patchwork Bharatavarsha terrain visible below", src="description / palette", tags=["plains"], min=0.12),
-    dict(item="Aerial wind speed streaks and dark bottom frame edge", src="art style / vfx", tags=["speed_vfx"], min=0.01),
-    dict(item="Steep high-angle vertical top-down chase perspective", src="camera", cam=dict(lens_max=28, z_min=8.0, pitch_max=-40)),
-    dict(item="Warm golden-hour cloud peaks shifting to cool slate-blue chasm and sunlit plains below", src="lighting", visual=True),
+    dict(item="Small diving figure (deva / astra rider)", src="description / camera", tags=["diver"], min=0.002),
+    dict(item="Towering cumulus cloud walls", src="description / required_assets", tags=["clouds"], min=0.3),
+    dict(item="Emerald/ochre patchwork terrain below the rift", src="description / palette", tags=["terrain"], min=0.04),
+    dict(item="Dark visor frame edge at bottom", src="style", tags=["visor"], min=0.01, where="bottom"),
+    dict(item="High-angle near top-down chase perspective", src="camera", cam=dict(pitch_max=-45)),
+    dict(item="Warm golden sun on cloud tops vs cool slate-blue rift shadow, bright plains below", src="lighting", visual=True),
+    dict(item="Palette cobalt, amber-gold, slate-blue, emerald/ochre; vast vertigo scale with haze", src="palette / atmosphere / vfx", visual=True),
 ]
-VISUAL = {5: "pending: ready for L4 render"}
-
-
-def _patchwork_mat(name):
-    import bpy
-    m = bpy.data.materials.new(name)
-    nt = m.node_tree
-    b = nt.nodes["Principled BSDF"]
-    b.inputs["Roughness"].default_value = 0.9
-    tc = nt.nodes.new("ShaderNodeTexCoord")
-    vo = nt.nodes.new("ShaderNodeTexVoronoi"); vo.feature = "F1"; vo.inputs["Scale"].default_value = 0.08
-    vo.inputs["Randomness"].default_value = 0.35
-    nt.links.new(tc.outputs["Object"], vo.inputs["Vector"])
-    ramp = nt.nodes.new("ShaderNodeValToRGB")
-    ramp.color_ramp.elements[0].position = 0.15; ramp.color_ramp.elements[0].color = (0.08, 0.32, 0.14, 1)
-    ramp.color_ramp.elements[1].position = 0.85; ramp.color_ramp.elements[1].color = (0.58, 0.44, 0.20, 1)
-    mid = ramp.color_ramp.elements.new(0.5); mid.color = (0.18, 0.46, 0.22, 1)
-    nt.links.new(vo.outputs["Color"], ramp.inputs["Fac"])
-    nt.links.new(ramp.outputs["Color"], b.inputs["Base Color"])
-    return m
+VISUAL = {5: "partial: warm amber sun grazes the cloud-tower crowns and their inner faces fall to slate-blue shade, but the plains below read hazy grey-green rather than bright sunlit daylight",
+          6: "partial: cobalt-to-slate cloud shadows and a vertigo rift down to the plains read; the cumulus are smooth sphere clusters (no volumes, cost), so they look toy-like, and the emerald/ochre patchwork is washed out by haze"}
 
 
 def build(k):
-    import sys, pathlib, bpy
-    from mathutils import Vector, Matrix
-    sys.path.insert(0, str(pathlib.Path(__file__).parent))
-    import _agent5 as A
-
+    import math, random
+    import bpy
+    from mathutils import Vector
     k.render_setup(samples=20, style="photoreal", exposure=0.0)
-    k.world_sky(zenith=(0.06, 0.22, 0.65), horizon=(0.45, 0.68, 0.92), ground=(0.24, 0.34, 0.20), strength=1.1)
-    k.sun(azimuth=105, elevation=26, color=(1.0, 0.78, 0.42), strength=5.0)
-
-    # Patchwork Bharatavarsha plains far below (z = -85)
-    plains = k.plane("bharat_plains", 360.0, 360.0, (0.0, 20.0, -85.0), _patchwork_mat("bharat_patch"))
-    k.tag(plains, "plains")
-
-    # Towering cumulonimbus cloud canyon walls (amber-lit peaks above, slate-blue chasm shadows below)
-    cld_top = k.mat_noise("cld_amber", (0.85, 0.66, 0.42), (0.98, 0.86, 0.68), scale=0.25, rough=0.95, bump=0.2)
-    cld_mid = k.mat_noise("cld_slate", (0.20, 0.28, 0.42), (0.44, 0.54, 0.70), scale=0.25, rough=0.95, bump=0.2)
-    rnd = random.Random(31)
+    k.world_sky(zenith=(0.03, 0.12, 0.5), horizon=(0.25, 0.4, 0.75), ground=(0.15, 0.25, 0.45), strength=0.9)
+    k.sun(azimuth=80, elevation=14, color=(1.0, 0.62, 0.3), strength=6.0, angle=1.0)
+    # patchwork plains
+    rnd = random.Random(7)
+    cols = [(0.04, 0.3, 0.04), (0.12, 0.38, 0.05), (0.5, 0.32, 0.08), (0.6, 0.42, 0.12), (0.06, 0.22, 0.03)]
+    T = [k.ground(size=4000, c1=(0.12, 0.25, 0.07), c2=(0.3, 0.3, 0.1), scale=0.02, bump=0.1)]
+    fm = [k.mat(f"field{i}", c, 0.95) for i, c in enumerate(cols)]
+    for i in range(140):
+        x, y = rnd.uniform(-450, 450), rnd.uniform(-300, 600)
+        T.append(k.box(f"field{i}", (rnd.uniform(20, 70), rnd.uniform(20, 70), 0.3), (x, y, 0.15), fm[i % 5],
+                       rot=(0, 0, rnd.uniform(-20, 20))))
+    T.append(k.box("river", (8, 900, 0.4), (40, 150, 0.2), k.mat("river_m", (0.15, 0.25, 0.35), 0.2), rot=(0, 0, 18)))
+    for o in T:
+        k.tag(o, "terrain")
+    # cloud towers: clusters of soft spheres forming two walls of a rift, crowns high and lit
+    cm = bpy.data.materials.new("cumulus")
+    b = cm.node_tree.nodes["Principled BSDF"]
+    b.inputs["Base Color"].default_value = (0.92, 0.92, 0.95, 1)
+    b.inputs["Roughness"].default_value = 1.0
+    b.inputs["Subsurface Weight"].default_value = 0.4
+    b.inputs["Subsurface Radius"].default_value = (1, 1, 1.1)
+    b.inputs["Subsurface Scale"].default_value = 20.0
+    nt = cm.node_tree
+    nz = nt.nodes.new("ShaderNodeTexNoise"); nz.inputs["Scale"].default_value = 0.08; nz.inputs["Detail"].default_value = 8
+    tcw = nt.nodes.new("ShaderNodeTexCoord"); nt.links.new(tcw.outputs["Object"], nz.inputs["Vector"])
+    bp = nt.nodes.new("ShaderNodeBump"); bp.inputs["Strength"].default_value = 0.9; bp.inputs["Distance"].default_value = 6.0
+    nt.links.new(nz.outputs["Fac"], bp.inputs["Height"]); nt.links.new(bp.outputs["Normal"], b.inputs["Normal"])
+    C = []
     for side in (-1, 1):
-        for zi, z in enumerate((-55.0, -40.0, -24.0, -10.0, 2.0)):
-            x = side * (16.0 + zi * 1.4)
-            y = 14.0 + zi * 1.2
-            m = cld_top if zi >= 3 else cld_mid
-            cb = A.blobs(k, f"cwall{side}_{zi}", (x, y, z), (7.5, 9.0, 6.5), 9, (4.2, 8.2), m, seed=zi * 7 + side, squash=(1.2, 1.2, 0.9))
-            k.tag(cb, "cloud_canyon")
-    # Distant cloud deck rim
-    k.tag(A.blobs(k, "cloud_rim_far", (0.0, 42.0, -35.0), (22.0, 6.0, 12.0), 10, (5.5, 9.5), cld_mid, seed=99), "cloud_canyon")
-
-    # Small diving celestial hero in foreground-midground
-    diver = k.hero("arjuna", (0.0, 1.2, 2.8), 180, "levitate", tag_name="diver")
-    A.slim(diver, 1)
-    diver.rig.rotation_euler = (math.radians(-68), math.radians(12), math.radians(180))
-    # Trailing cloak / celestial ribbon behind diver
-    trail_m = k.mat("diver_cloak", (0.72, 0.14, 0.08), 0.75)
-    tr = k.ribbon("dive_trail", [(0.0, 1.2, 3.0), (-0.15, 0.5, 4.4), (-0.25, -0.3, 5.8)], [0.45, 0.35, 0.08], trail_m, up=(0, 1, 0))
-    k.tag(tr, "diver")
-
-    # Warm amber peak key + cool slate canyon fill
-    k.light("AREA", (25.0, -5.0, 18.0), (1.0, 0.76, 0.38), 18000, 14.0, target=(0.0, 14.0, -10.0))
-    k.light("AREA", (-18.0, 15.0, -20.0), (0.35, 0.55, 0.88), 12000, 18.0, target=(0.0, 18.0, -40.0))
-
-    cam_loc = (0.0, -4.0, 12.0)
-    k.camera(cam_loc, (0.0, 16.0, -30.0), lens=22)
-
-    # Aerial dive wind streaks + dark bottom visor frame edge
+        for j in range(5):
+            cx = side * rnd.uniform(165, 230)
+            cy = 80 + j * 110 + rnd.uniform(-30, 30)
+            top = rnd.uniform(380, 520)
+            for z in range(60, int(top), 32):
+                n = 10
+                for q in range(n):
+                    r = rnd.uniform(22, 48) * (1.15 if z > top - 90 else 1.0)
+                    p = (cx + rnd.uniform(-70, 70) - side * (z / top) * 20, cy + rnd.uniform(-75, 75), z + rnd.uniform(-15, 15))
+                    C.append(k.sphere(f"cl{side}_{j}_{z}_{q}", r, p, cm, seg=16, scale=(1.0, 1.0, 0.85)))
+    # low cloud deck rags around the rift floor
+    for i in range(30):
+        p = (rnd.uniform(-260, 260), rnd.uniform(0, 600), rnd.uniform(120, 170))
+        if abs(p[0]) < 140:
+            continue
+        C.append(k.sphere(f"rag{i}", rnd.uniform(25, 50), p, cm, seg=12, scale=(1.6, 1.4, 0.4)))
+    cl = k.join(C, "clouds")
+    k.tag(cl, "clouds")
+    # diving figure: small primitive deva body, arms swept back, ochre/saffron cloth, seen from above and behind
+    skin = k.mat("deva_skin", (0.45, 0.3, 0.2), 0.6)
+    cloth = k.mat("deva_cloth", (0.9, 0.55, 0.1), 0.7)
+    D = [k.sphere("d_torso", 0.35, (0, 0, 0), cloth, seg=12, scale=(1.0, 2.0, 0.7)),
+         k.sphere("d_head", 0.16, (0, -0.85, 0.05), skin, seg=12),
+         k.cyl("d_crown", 0.1, 0.25, (0, -1.0, 0.05), k.mat("gold", (1.0, 0.7, 0.2), 0.3, metal=1.0), seg=10, rot=(90, 0, 0))]
+    for s in (-1, 1):
+        D.append(k.cyl(f"d_arm{s}", 0.06, 0.75, (s * 0.35, -0.5, 0), skin, seg=8, rot=(-90, 0, s * 40)))
+        D.append(k.cyl(f"d_leg{s}", 0.09, 1.0, (s * 0.15, 0.6, 0), cloth, seg=8, rot=(-90, 0, -s * 12)))
+    D.append(k.ribbon("d_scarf", [(0, 0.2, 0.2), (0.4, 1.2, 0.5), (0.2, 2.4, 0.9), (0.7, 3.4, 1.4)], [0.25, 0.22, 0.15, 0.02],
+                      k.mat("scarf", (0.85, 0.1, 0.05), 0.7)))
+    dv = k.join(D, "diver")
+    dv.location = (1.6, 119, 864)   # moved 12 m closer along the view ray after preview 3 (unrendered)
+    dv.rotation_euler = (math.radians(-55), 0, math.radians(10))
+    dv.scale = (3, 3, 3)        # read at thumbnail size: deva figure ~5 m tall (divine scale)
+    k.tag(dv, "diver")
+    cam = Vector((0, 110, 900))
+    k.camera(tuple(cam), (8, 260, 0), lens=20)
+    # visor edge: dark curved rim close to the lens at the bottom of the frame
+    vm = k.mat("visor", (0.01, 0.01, 0.012), 0.3)
+    cobj = bpy.context.scene.camera
     bpy.context.view_layer.update()
-    camo = bpy.context.scene.camera
-    M = camo.matrix_world
-    d = 0.55
-    hw = d * 18.0 / 22.0
-    hh = hw * 9.0 / 16.0
-    visor_m = k.emission("visor_black", (0.01, 0.012, 0.018), 0.2)
-    visor = k.plane("visor_edge", 2.2 * hw, hh * 0.16, (0, 0, 0), visor_m)
-    visor.matrix_world = M @ Matrix.Translation(Vector((0, -hh * 0.92, -d)))
-    visor.visible_shadow = False
-    k.tag(visor, "speed_vfx")
-
-    streak_m = k.emission("wind_streak", (0.85, 0.92, 1.0), 2.5, alpha=0.55)
-    for si in range(12):
-        sx = rnd.uniform(-4.5, 4.5)
-        if abs(sx) < 1.0:
-            sx = math.copysign(1.5, sx)
-        sy = rnd.uniform(0.0, 6.0)
-        sz = rnd.uniform(-6.0, 6.0)
-        st = k.ribbon(f"streak{si}", [(sx, sy, sz), (sx * 0.95, sy + 1.5, sz - 3.2)], [0.03, 0.005], streak_m, up=(0, 1, 0))
-        st.visible_shadow = False
-        k.tag(st, "speed_vfx")
-
-    k.post(mist=(28, 130, (0.36, 0.54, 0.78), 0.42), bloom=0.35, contrast=8, saturation=1.1, vignette=0.25)
+    mw = cobj.matrix_world
+    v = k.cyl("visor", 2.0, 0.3, (0, 0, 0), vm, seg=48, rot=(0, 0, 0))
+    v.location = mw @ Vector((0, -1.55, -1.0))
+    v.rotation_euler = cobj.rotation_euler
+    v.scale = (1.4, 0.6, 1.0)
+    k.tag(v, "visor")
+    k.post(mist=(200, 700, (0.45, 0.58, 0.85), 0.22), bloom=0.3, bloom_threshold=1.2, contrast=10, saturation=1.1, vignette=0.2)

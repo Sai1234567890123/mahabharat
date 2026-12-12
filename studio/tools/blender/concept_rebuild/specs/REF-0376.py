@@ -1,57 +1,67 @@
-"""REF-0376 Karna glowing solar Kavach warrior reveal (9:16 vertical action montage beat): golden-armored Karna
-standing arms-spread against a bright cerulean-cyan sky with a blazing neon-gold solar chest emblem and fiery
-crimson banner accents."""
-import math
-
-TITLE = "Warrior Karna: blazing solar Kavach emblem against bright cyan sky"
-TARGET_CELL = (8, 2)
+"""REF-0376 Krishna counsels Karna (vertical reel, live-action drama, monochrome dialogue half): an intimate eye-level
+close-up of bearded Karna, anguished, listening, against a soft overcast cloudy sky, with Krishna's crowned head and
+peacock-feather crown soft in the foreground edge, graded to silver-grey / charcoal B&W; a thin saturated gold
+sun-outline glint on Karna's chest armour hints at the colour snap that follows."""
+TITLE = "B&W close-up: Karna listening to Krishna under an overcast sky"
+TARGET_CELL = None
 CHECKLIST = [
-    dict(item="Armored Karna standing arms wide in defiant reveal", src="end_beats / blender_tasks", tags=["karna"], min=0.09, where="center"),
-    dict(item="Glowing neon-gold solar emblem and armor outline on chest", src="vfx_elements / end_beats", tags=["kavach_sun"], min=0.03, where="center"),
-    dict(item="Crimson and gold war banners flanking the horizon", src="end_beats / palette", tags=["banners"], min=0.04),
-    dict(item="Bright cerulean-cyan sky and Kurukshetra dust horizon", src="lighting / palette", tags=["horizon"], min=0.25),
-    dict(item="Heroic low-angle medium-full portrait framing", src="camera_angle", cam=dict(z_min=0.9, z_max=1.8, pitch_min=0, pitch_max=10)),
-    dict(item="Crisp saturated daylight with glowing solar yellow chest burst against cerulean sky", src="lighting / palette", visual=True),
+    dict(item="Karna close-up (CU/ECU dialogue portrait)", src="start_beats / shot_scale", tags=["karna"], min=0.18),
+    dict(item="Krishna crowned, foreground over-the-shoulder", src="start_beats", tags=["krishna"], min=0.04),
+    dict(item="Cloudy overcast sky behind", src="start_beats / lighting", tags=["sky"], min=0.1, where="upper_half"),
+    dict(item="Glowing sun/kavach outline overlay on Karna's chest", src="vfx / blender_tasks", tags=["kavach_glow"], min=0.002),
+    dict(item="Intimate eye-level close-up", src="camera_angle", cam=dict(lens_min=50, pitch_min=-8, pitch_max=8)),
+    dict(item="Soft overcast diffused monochrome light", src="lighting", visual=True),
+    dict(item="Silver-grey/charcoal palette, bittersweet spiritual mood", src="palette / atmosphere", visual=True),
 ]
-VISUAL = {5: "pending: ready for L4 render"}
+VISUAL = {5: "pass: soft even overcast light on Karna's face and armour, gentle grey cloud bank behind, shallow depth of field",
+          6: "partial: clean silver-grey/charcoal B&W; Karna reads stern rather than anguished, Krishna is only an out-of-focus shoulder/crown blur at the right (primitive, no second rig) and the kavach glint sits low on the belly"}
 
 
 def build(k):
+    import math, random
+    import bpy
+    from mathutils import Vector
     import sys, pathlib
     sys.path.insert(0, str(pathlib.Path(__file__).parent))
     import _agent5 as A
-
-    k.render_setup(samples=20, style="photoreal", exposure=0.05)
-    k.world_sky(zenith=(0.14, 0.54, 0.88), horizon=(0.64, 0.86, 0.96), ground=(0.35, 0.28, 0.18), strength=1.05)
-    k.sun(azimuth=-38, elevation=42, color=(1.0, 0.94, 0.82), strength=4.0)
-
-    # Cerulean-cyan sky & warm dusty horizon
-    hor_gnd = k.plane("kuru_horizon", 90.0, 90.0, (0.0, 15.0, 0.0), k.mat_noise("k_dust", (0.34, 0.24, 0.14), (0.52, 0.38, 0.22), scale=1.5, rough=0.9))
-    sky_p = k.plane("cyan_sky", 20.0, 26.0, (0.0, 18.0, 6.0),
-                    A.gradient_emit("c_sky", (0.55, 0.84, 0.96), (0.14, 0.52, 0.88), 1.35, axis="Y", lo=-10, hi=10),
-                    rot=(90, 0, 0))
-    k.tag(hor_gnd, "horizon")
-    k.tag(sky_p, "horizon")
-
-    # Crimson & gold banners flanking
-    crim_m = k.mat("w_crimson", (0.78, 0.06, 0.08), rough=0.55)
-    for sx in (-1, 1):
-        ban = k.kit("krk_ape_banner", (sx * 1.4, 5.2, 0.0), 0, scale=0.9, m=crim_m)
-        k.tag(ban, "banners")
-
-    # Golden-armored Karna arms spread wide
-    gold_arm = k.mat("karna_w_gold", (0.86, 0.62, 0.18), rough=0.28, metal=0.9)
-    ka = k.hero("karna", (0.0, 0.8, 0.0), 0, "arms_raised", tag_name="karna", silhouette=gold_arm)
+    A.register_poses(k); A.register_poses2(k)
+    k.render_setup(samples=20, style="photoreal", exposure=0.0)
+    k.world_sky(zenith=(0.45, 0.47, 0.5), horizon=(0.75, 0.76, 0.78), ground=(0.3, 0.3, 0.3), strength=1.2)
+    k.ground(c1=(0.3, 0.28, 0.25), c2=(0.4, 0.38, 0.33), scale=1.0)
+    ka = k.hero("karna", (0, 0, 0), face=-20, pose_name="tense_turn")
     A.slim(ka, 1)
-    k.tag(A.drape(k, "w_sash", 0.72, 0.92, (0.0, 0.92, 0.05), 0, crim_m, folds=4, depth=0.05), "karna")
-
-    # Glowing neon-gold solar Kavach chest emblem
-    kav = k.halo((0.0, 0.62, 1.38), 0.68, (1.0, 0.88, 0.18), 16.0, face_to=(0.0, -4.4, 1.3), rings=2, rays=12, name="kavach_sun")
-    core = k.disc("kav_disc", 0.16, (0.0, 0.60, 1.38), k.emission("kav_c", (1.0, 0.96, 0.52), 18.0), rot=(90, 0, 0), seg=24)
-    core.visible_shadow = False
-    k.tag(kav, "kavach_sun")
-    k.tag(core, "kavach_sun")
-
-    k.light("POINT", (0.0, 0.2, 1.4), (1.0, 0.82, 0.25), 650, 0.35)
-    k.camera((0.0, -4.4, 1.3), (0.0, 1.0, 1.45), lens=42)
-    k.post(bloom=0.65, bloom_threshold=0.88, contrast=8, saturation=1.18, vignette=0.18)
+    hd = A.bone_world(ka, "head")
+    ch = A.bone_world(ka, "chest")
+    # overcast soft key from above-front, fill from the other side
+    k.light("AREA", (1.5, -3, hd.z + 2.5), (1, 1, 1), 300, 4, target=tuple(hd))
+    k.light("AREA", (-2.5, -2, hd.z), (1, 1, 1), 80, 4, target=tuple(hd))
+    # cloud bank behind: soft grey blob layers on a backdrop plane
+    cm = k.mat("cloud_grey", (0.7, 0.71, 0.73), 1.0)
+    cl = [A.blobs(k, f"cloudbank{i}", (0, 60 + i * 15, 8 + i * 6), (60, 4, 4), 22, (4, 9), cm, seed=i, squash=(1.6, 1.0, 0.7))
+          for i in range(3)]
+    bk = A.gradient_emit("sky_card", (0.62, 0.63, 0.66), (0.32, 0.34, 0.37), strength=1.0, axis="Z", lo=-0.5, hi=0.5,
+                         noise=0.25, noise_scale=2.0)
+    sk = k.plane("sky_card", 300, 120, (0, 110, 40), bk, rot=(90, 0, 0))
+    for o in cl + [sk]:
+        k.tag(o, "sky")
+    # Krishna: foreground shoulder + head + crown silhouette, soft (no second rig)
+    skin = k.mat("krishna_skin", (0.18, 0.22, 0.3), 0.55)
+    gold = k.mat("crown_gold", (0.85, 0.65, 0.3), 0.3, metal=1.0)
+    cloth = k.mat("krishna_cloth", (0.8, 0.6, 0.2), 0.7)
+    kx, ky = hd.x - 0.52, hd.y - 0.9
+    K = [k.sphere("kr_head", 0.12, (kx, ky, hd.z - 0.02), skin, seg=20, scale=(0.9, 1.0, 1.2)),
+         k.sphere("kr_shoulder", 0.25, (kx - 0.05, ky + 0.05, hd.z - 0.33), cloth, seg=20, scale=(1.4, 0.8, 0.6)),
+         k.cyl("kr_crown", 0.11, 0.22, (kx, ky, hd.z + 0.1), gold, seg=20, r2=0.06),
+         k.sphere("kr_finial", 0.04, (kx, ky, hd.z + 0.34), gold, seg=10)]
+    feather = k.mat("feather", (0.1, 0.35, 0.3), 0.5)
+    K.append(k.sphere("kr_feather", 0.06, (kx + 0.04, ky - 0.02, hd.z + 0.36), feather, seg=10, scale=(0.7, 0.3, 1.8)))
+    kr = k.join(K, "krishna")
+    kr.rotation_euler.z = math.radians(25)
+    k.tag(kr, "krishna")
+    # kavach glint: thin glowing sun-outline ring at Karna's chest (the hint of the colour half)
+    cam = Vector((hd.x - 0.35, hd.y - 1.6, hd.z - 0.02))
+    ring = k.halo(tuple(ch + Vector((0, -0.16, -0.02))), 0.09, color=(1.0, 0.75, 0.25), strength=6.0, face_to=tuple(cam), rings=2, rays=12,
+                  name="kavach_sun")
+    k.tag(ring, "kavach_glow")
+    k.camera(tuple(cam), tuple(hd + Vector((0.05, 0, -0.08))), lens=60, dof_target=tuple(hd), fstop=2.0)
+    k.post(saturation=0.0, contrast=14, vignette=0.3, grain=0.04, bloom=0.25, bloom_threshold=1.0)

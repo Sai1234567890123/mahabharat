@@ -1,77 +1,110 @@
-"""CON-0206 Hoysala stone temple interior: precision lathe-turned soapstone pillars, star plinths, and pinpoint ceiling vents."""
+"""CON-0206 LOOK: documentary walkthrough of a Hoysala-style mandapa as reference for the Hastinapura sabha. Low camera
+tilted up between rows of dark lathe-turned soapstone pillars on star-shaped plinths, toward bracket capitals, beams
+carved with a hamsa frieze and a coffered ceiling pierced by crisp white pinpoint apertures. Cool daylight from the
+vents rakes specular rims down the dark ribs; a warm sandstone courtyard glows through the far doorway. A small green
+laser-pointer dot sits on a pillar rib. Photoreal, 16:9."""
 import math
 import pathlib
 import sys
+
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
-TITLE = "Hoysala Temple Lathe-Turned Pillars & Vent Light"
+
+TITLE = "Look: Lathe-Turned Pillars of the Sabha Mandapa"
 TARGET_CELL = None
+# laser dot min 0.0003: it is a pointer dot a few pixels wide by design; aperture min 0.0006 (pinpoints)
 CHECKLIST = [
-    dict(item="Precision lathe-turned Hoysala charcoal soapstone pillars", src="description / style", tags=["pillars"], min=0.18),
-    dict(item="Carved mandapa temple floor, star-plinths, and coffered ceiling", src="description / style", tags=["temple"], min=0.30),
-    dict(item="Bright pinpoint ceiling vents streaming cool daylight onto pillar ribs", src="style (lighting/atmosphere)", tags=["vents"], min=0.004, where="top"),
-    dict(item="Low-angle architectural upward tilt inspecting pillar capitals", src="camera", cam=dict(lens_max=36, pitch_min=5)),
-    dict(item="Cool natural daylight grazing dark chloritic-schist stone ribs in dim hall", src="lighting", visual=True),
-    dict(item="Photorealistic weathered charcoal-grey Hoysala stonework (nakashi)", src="style / palette", visual=True),
+    dict(item="Dark lathe-turned soapstone pillars in a symmetric colonnade", src="description / style",
+         tags=["pillars"], min=0.15),
+    dict(item="Coffered stone ceiling and beams seen from below", src="camera_angle / style", tags=["ceiling"], min=0.1,
+         where="upper_half"),
+    dict(item="Crisp white pinpoint ceiling apertures", src="atmosphere / palette", tags=["apertures"], min=0.0006),
+    dict(item="Dense mythological frieze relief on the beams", src="story_purpose", tags=["frieze"], min=0.008),
+    dict(item="Small green laser-pointer dot on a pillar rib", src="vfx", tags=["laser_dot"], min=0.0003),
+    dict(item="Low-angle upward tilt toward capitals and ceiling", src="camera_angle", cam=dict(pitch_min=12)),
+    dict(item="Cool daylight from upper vents raking specular rims on dark stone, deep shadowed recesses",
+         src="lighting", visual=True),
+    dict(item="Charcoal-grey soapstone, warm sandstone courtyard highlights, white ceiling pinpoints", src="palette",
+         visual=True),
 ]
-VISUAL = {4: "pending: ready for L4 render", 5: "pending: ready for L4 render"}
-
-
-def _hoysala_pillar(k, loc, m, name="hpil"):
-    parts = [
-        k.box(name + "_plinth", (1.25, 1.25, 0.45), (0, 0, 0.225), m),
-        k.box(name + "_star", (1.05, 1.05, 0.32), (0, 0, 0.56), m, rot=(0, 0, 45)),
-        k.cyl(name + "_bell", 0.42, 0.65, (0, 0, 0.72), m, seg=28, r2=0.28),
-        k.cyl(name + "_shaft", 0.26, 2.4, (0, 0, 1.37), m, seg=28, r2=0.25),
-    ]
-    # Precision lathe-turned bell rings and sharp disc ribs
-    for z_off, rad, thick in ((1.55, 0.34, 0.05), (1.82, 0.36, 0.04), (2.25, 0.38, 0.06), (2.65, 0.36, 0.04), (3.05, 0.34, 0.05), (3.45, 0.40, 0.07)):
-        parts.append(k.torus(f"{name}_ring_{z_off:.2f}", rad, thick, (0, 0, z_off), m, seg=32, minor=10))
-    parts.append(k.cyl(name + "_cap", 0.32, 0.45, (0, 0, 3.75), m, seg=24, r2=0.58))
-    parts.append(k.box(name + "_bracket", (1.35, 1.35, 0.32), (0, 0, 4.32), m))
-    p = k.join(parts, name)
-    p.location = loc
-    return p
+VISUAL = {
+    6: "partial: dim stone hall with deep shadowed recesses and bright vent bands; the cool raking rims on the dark pillar ribs are faint, the pillars read mostly as dark silhouettes",
+    7: "pass: charcoal soapstone lathe-turned pillars, crisp white pinpoint apertures in the dark coffered ceiling, warm sandstone glow through the far doorway; side vent sky is a pale grey",
+}
 
 
 def build(k):
     import bpy
-    k.render_setup(samples=20, style="photoreal", exposure=-0.1)
-    k.world_sky(zenith=(0.25, 0.32, 0.40), horizon=(0.45, 0.50, 0.52), ground=(0.04, 0.04, 0.04), strength=0.35)
-
-    # Dark Hoysala chloritic-schist / charcoal soapstone (polished ribs catch specular highlights)
-    soapstone = k.mat_noise("hoysala_stone", (0.06, 0.06, 0.065), (0.14, 0.135, 0.13), scale=3.5, rough=0.32, spec=0.75, bump=0.22)
-    sand_floor = k.mat_noise("mandapa_floor", (0.12, 0.10, 0.085), (0.20, 0.17, 0.14), scale=2.0, rough=0.65, bump=0.25)
-
-    t_objs = [
-        k.plane("mandapa_floor", 32, 48, (0, 12, 0), sand_floor),
-        k.box("mandapa_wall_L", (0.8, 36, 5.2), (-6.2, 10, 2.6), soapstone),
-        k.box("mandapa_wall_R", (0.8, 36, 5.2), (6.2, 10, 2.6), soapstone),
-        k.box("mandapa_back", (14, 0.8, 5.2), (0, 22, 2.6), soapstone),
-        k.box("ceiling_slab", (14, 36, 0.5), (0, 10, 4.85), soapstone),
-    ]
-    # Coffered ceiling beams
-    for y in (-2, 2, 6, 10, 14, 18):
-        t_objs.append(k.box(f"beam_x_{y}", (13, 0.45, 0.45), (0, y, 4.55), soapstone))
-    for x in (-4, -1.5, 1.5, 4):
-        t_objs.append(k.box(f"beam_y_{x}", (0.45, 34, 0.45), (x, 10, 4.55), soapstone))
-    for o in t_objs:
-        k.tag(o, "temple")
-
-    # Grid of precision lathe-turned Hoysala pillars
-    for x in (-2.4, 2.4):
-        for y in (-0.5, 3.2, 6.9, 10.6, 14.3):
-            k.tag(_hoysala_pillar(k, (x, y, 0.0), soapstone, name=f"hpil_{x}_{y}"), "pillars")
-
-    # Bright pinpoint ceiling vents streaming cool daylight onto dark stone ribs
-    vent_m = k.emission("ceiling_vent", (0.94, 0.98, 1.0), 14.0)
-    for i, (vx, vy) in enumerate(((-0.2, 1.4), (0.3, 5.0), (-0.1, 8.8), (2.2, 3.2), (-2.2, 6.8))):
-        v = k.plane(f"vent_{i}", 0.55, 0.55, (vx, vy, 4.58), vent_m)
-        v.visible_shadow = False
-        k.tag(v, "vents")
-        k.light("SPOT", (vx, vy, 4.45), color=(0.86, 0.94, 1.0), energy=1400, size=0.18, target=(vx * 0.8, vy + 0.3, 1.6), spot=42, blend=0.35)
-
-    # Soft cool daylight bounce from courtyard entrance behind camera
-    k.light("AREA", (0.0, -6.5, 2.2), color=(0.82, 0.88, 0.96), energy=320, size=3.5, target=(0.0, 4.0, 2.2))
-
-    k.camera((-0.6, -4.2, 1.1), (0.2, 4.0, 2.5), lens=30)
-    k.post(mist=(6, 30, (0.08, 0.09, 0.11), 0.38), bloom=0.4, bloom_threshold=0.9, contrast=10, vignette=0.35)
+    import _agent3 as G
+    import _agent4 as D
+    k.render_setup(samples=20, style="photoreal", exposure=0.6)
+    k.world_sky(zenith=(0.55, 0.68, 0.9), horizon=(0.85, 0.82, 0.75), ground=(0.6, 0.45, 0.3), strength=1.5)
+    k.sun(azimuth=200, elevation=35, color=(1.0, 0.9, 0.78), strength=4.0)
+    sch = D.schist_mat("soapstone", dark=(0.04, 0.038, 0.036), light=(0.13, 0.12, 0.11), patina=(0.25, 0.17, 0.08))
+    sand = k.mat_noise("sandstone", (0.55, 0.38, 0.22), (0.7, 0.52, 0.32), scale=3, rough=0.9, bump=0.2)
+    k.ground(c1=(0.5, 0.36, 0.22), c2=(0.62, 0.46, 0.3), scale=0.5, bump=0.1, loc=(0, 0, -0.05))
+    k.box("floor", (14, 26, 0.2), (0, 8, 0.0), sch)
+    # pillars: 2 rows either side of the nave, on 16-point star plinths
+    prof = [(0, 0.42), (0.35, 0.42), (0.4, 0.28), (0.85, 0.26), (0.95, 0.38), (1.05, 0.44), (1.15, 0.38), (1.25, 0.25),
+            (1.9, 0.24), (2.0, 0.34), (2.1, 0.4), (2.2, 0.34), (2.3, 0.24), (2.85, 0.22), (2.95, 0.33), (3.08, 0.38),
+            (3.2, 0.3), (3.5, 0.24), (3.62, 0.44), (3.85, 0.5)]
+    P = []
+    for i in range(5):
+        for x in (-4.2, -1.6, 1.6, 4.2):
+            y = 1.5 + i * 3.4
+            for j in range(2):
+                pl = k.cyl(f"star{i}{x}{j}", 0.75, 0.35, (x, y, 0.1), sch, seg=8, smooth=False)
+                pl.rotation_euler = (0, 0, math.radians(22.5 * j))
+                P.append(pl)
+            P.append(G.lathe(k, (x, y, 0.45), [(zz * 1.05, rr * 1.1) for zz, rr in prof], sch, seg=32, name=f"pil{i}{x}"))
+            P.append(k.box(f"brk{i}{x}", (1.2, 1.2, 0.3), (x, y, 4.65), sch))
+    k.tag(k.join(P, "pillars"), "pillars")
+    # beams, coffered ceiling
+    C = []
+    for x in (-4.2, -1.6, 1.6, 4.2):
+        C.append(k.box(f"beamY{x}", (0.7, 17.5, 0.5), (x, 8.3, 5.05), sch))
+    for i in range(5):
+        C.append(k.box(f"beamX{i}", (9.6, 0.6, 0.5), (0, 1.5 + i * 3.4, 5.05), sch))
+    C.append(k.box("roof", (12, 18.5, 0.4), (0, 8.3, 6.15), sch))
+    holes = []
+    for i in range(4):
+        for xi, (xa, xb) in enumerate(((-4.2, -1.6), (-1.6, 1.6), (1.6, 4.2))):
+            cx, cy = (xa + xb) / 2, 1.5 + i * 3.4 + 1.7
+            w, d = xb - xa - 0.7, 2.7
+            for s, zz in ((1.0, 5.5), (0.72, 5.75)):
+                for sy in (-1, 1):
+                    C.append(k.box(f"cof{i}{xi}{zz}{sy}y", (w * s, 0.18, 0.25), (cx, cy + sy * d * s / 2, zz), sch))
+                    C.append(k.box(f"cof{i}{xi}{zz}{sy}x", (0.18, d * s, 0.25), (cx + sy * w * s / 2, cy, zz), sch))
+            C.append(k.sphere(f"rosette{i}{xi}", 0.28, (cx, cy, 5.9), sch, seg=16, scale=(1, 1, 0.5)))
+            # on the far side of each bay, clear of the rosette, so the low camera sees them past the near beam
+            holes.append((cx + 0.5, cy + 0.6, 5.93))
+            if xi == 1:
+                holes.append((cx - 0.5, cy + 0.6, 5.93))
+    k.tag(k.join(C, "ceiling"), "ceiling")
+    # pinpoint apertures: tiny white emissive discs in the roof + narrow cool spots shining down through them
+    am = k.emission("aperture", (1.0, 1.0, 1.0), 12.0)
+    A = [k.disc(f"ap{i}", 0.15, (p[0], p[1], 5.94), am, rot=(0, 0, 0), seg=16) for i, p in enumerate(holes)]
+    k.tag(k.join(A, "apertures"), "apertures")
+    for p in holes:
+        k.light("SPOT", (p[0], p[1], p[2] - 0.05), color=(0.82, 0.9, 1.0), energy=260, size=0.05,
+                target=(p[0] + 0.3, p[1] - 1.0, 0), spot=28)
+    # frieze reliefs on the inner beam faces
+    F = [D.hamsa_frieze(k, -4.0, 4.0, 1.5 + i * 3.4 - 0.32, 4.6, 0.6, sch, name=f"hamsa{i}") for i in range(1, 5)]
+    F += [D.scroll_band(k, -1.3, 1.3, 1.5 + i * 3.4 - 0.32, 5.35, 0.45, sch, name=f"scroll{i}") for i in range(1, 5)]
+    k.tag(k.join(F, "frieze"), "frieze")
+    # far doorway onto a warm sunlit sandstone courtyard
+    W = [k.box("backwall_l", (4.5, 0.5, 5.4), (-3.75, 18.3, 2.7), sch), k.box("backwall_r", (4.5, 0.5, 5.4), (3.75, 18.3, 2.7), sch),
+         k.box("lintel", (3.2, 0.5, 1.6), (0, 18.3, 4.6), sch)]
+    k.join(W, "backwall")
+    # low side walls: the mandapa reads as a dim interior, with an open vent band under the roof
+    for sx in (-1, 1):
+        k.box(f"sidewall{sx}", (0.5, 17.5, 3.8), (sx * 6.2, 8.3, 1.9), sch)
+    k.tag(k.box("courtyard", (30, 20, 0.2), (0, 29, -0.02), sand), "courtyard")
+    k.box("court_wall", (30, 1, 8), (0, 36, 4), sand)
+    # green laser dot on the nearest right pillar rib
+    k.tag(k.sphere("laser_dot", 0.06, (1.6 - 0.075, 1.5 - 0.27, 2.03), k.emission("laser", (0.1, 1.0, 0.15), 40.0), seg=10), "laser_dot")
+    k.light("POINT", (1.6 - 0.1, 1.5 - 0.4, 2.03), color=(0.1, 1.0, 0.2), energy=0.6, size=0.02)
+    # cool side light from the vents grazing pillar rims; faint warm bounce from the courtyard
+    k.light("AREA", (-7.5, 6, 5.0), color=(0.75, 0.85, 1.0), energy=700, size=3, target=(0, 6, 2))
+    k.light("AREA", (0, 17, 1.0), color=(1.0, 0.7, 0.4), energy=300, size=3, target=(0, 4, 3))
+    k.camera((0.3, -3.2, 1.0), (0.0, 6.0, 4.4), lens=22)
+    k.post(bloom=0.3, bloom_threshold=1.3, vignette=0.3, saturation=1.0, contrast=10)

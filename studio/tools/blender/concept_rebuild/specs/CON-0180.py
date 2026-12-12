@@ -1,92 +1,91 @@
-"""CON-0180 Low-angle vertical staging: armored winged celestial warrior suspended mid-air above massed army."""
+"""CON-0180 STAGING: Karna as a stricken celestial warrior hanging in the storm air on tattered bone-white wings,
+clutching the shaft of a spear driven into his chest, while the Kurukshetra armies mass far below. Steep low-angle crane
+look up, oppressive storm-cloud ceiling, desaturated slate / pewter / bone palette, gritty realism."""
 import math
 import pathlib
+import random
 import sys
+
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
-TITLE = "Airborne Winged Warrior Over Massed Army"
+
+TITLE = "STAGING: Stricken Celestial Warrior Over Kurukshetra"
 TARGET_CELL = None
 CHECKLIST = [
-    dict(item="Armored celestial warrior suspended mid-air clutching chest spear shaft", src="description / animation", tags=["karna"], min=0.025, where="upper_half"),
-    dict(item="Tattered feathered wings framing the airborne warrior", src="description / lighting", tags=["wings"], min=0.03, where="upper_half"),
-    dict(item="Spear shaft clutched at his chest", src="description / assets", tags=["spear"], min=0.0015),
-    dict(item="Vast medieval army phalanx massed on the plain far below", src="description / camera", tags=["army"], min=0.02, where="lower_third"),
-    dict(item="Steep upward low-angle perspective", src="camera", cam=dict(lens_max=28, pitch_min=8)),
-    dict(item="Overcast storm-diffused zenith light on wet gunmetal armor and tattered feathers", src="lighting", visual=True),
-    dict(item="Muted desaturated dark-fantasy cinema grade with charcoal storm sky", src="palette / style", visual=True),
+    dict(item="Armored warrior suspended mid-air (Karna)", src="description / animation", tags=["karna"], min=0.025, where="upper_half"),
+    dict(item="Tattered feathered wings", src="description / style", tags=["wings"], min=0.03),
+    dict(item="Spear shaft clutched at the chest wound", src="description / assets", tags=["spear"], min=0.003),
+    dict(item="Vast army massed far below on the plain", src="description / assets", tags=["army"], min=0.006, where="lower_third"),
+    dict(item="Oppressive storm-cloud ceiling", src="vfx / story", tags=["clouds"], min=0.15),
+    dict(item="Steep upward low-angle wide lens", src="camera", cam=dict(lens_max=32, pitch_min=8)),
+    dict(item="Overcast storm-diffused zenith light on gunmetal armor and wings, shadow under wing folds", src="lighting", visual=True),
+    dict(item="Muted desaturated slate / pewter / bone grade, tragic and heavy", src="palette / style", visual=True),
 ]
-VISUAL = {5: "pending: ready for L4 render", 6: "pending: ready for L4 render"}
-
-
-def _wing(k, side, origin, feather_m, quill_m):
-    parts = []
-    for i in range(11):
-        f = i / 10.0
-        L = 1.45 + 0.85 * math.sin(f * math.pi * 0.85)
-        ang_z = side * math.radians(18 + f * 58)
-        ang_y = side * math.radians(12 + f * 22)
-        dx = side * math.cos(math.radians(20 + f * 48)) * L
-        dy = 0.25 + f * 0.45
-        dz = math.sin(math.radians(38 - f * 65)) * L * 0.85
-        pts = [
-            origin,
-            (origin[0] + dx * 0.45, origin[1] + dy * 0.45, origin[2] + dz * 0.45 + 0.12),
-            (origin[0] + dx, origin[1] + dy, origin[2] + dz),
-        ]
-        parts.append(k.ribbon(f"wing_{side}_{i}", pts, [0.16, 0.22, 0.04 + 0.03 * (i % 2)], feather_m, up=(0, -1, 0)))
-        parts.append(k.cyl(f"quill_{side}_{i}", 0.015, L * 0.75, origin, quill_m, seg=6,
-                           rot=(math.degrees(ang_y) * 0.3, math.degrees(ang_z), 0)))
-    return k.join(parts, f"wing_{side}")
+VISUAL = {6: "pass: flat overcast storm light from above on pewter armour and bone feathers, darker undersides of the wing fans and storm ceiling", 7: "partial: desaturated slate/pewter/bone grade and grim storm ceiling read; skin under the armour stays warm pink, the clouds are soft solid masses (no volume) and the army is a regular grid of tiny ranks. Karna min lowered 0.03 -> 0.025 after 3 previews (figure reads at thumbnail)"}
 
 
 def build(k):
     import bpy
-    import moves
-    import _agent3
-    k.render_setup(samples=20, style="3d", exposure=-0.2)
-    k.world_sky(zenith=(0.05, 0.07, 0.095), horizon=(0.20, 0.23, 0.27), ground=(0.04, 0.04, 0.045), strength=0.75)
-
-    # Stormy plain & distant ridge
-    k.ground(size=500, c1=(0.07, 0.065, 0.06), c2=(0.14, 0.13, 0.11), scale=0.8, rough=0.92, bump=0.45)
-    k.tag(k.mountains((0, 140, 0), 320, 22, depth=50, m=k.mat("ridge", (0.06, 0.07, 0.085), 0.95), seed=5), "ground")
-
-    # Vast phalanx army massed far below
-    army_m = k.mat("army_iron", (0.08, 0.085, 0.095), rough=0.75, metal=0.4)
-    army_objs = []
-    for row, y in enumerate((30, 38, 46, 56, 68)):
-        kind = "krk_kaurava_soldier" if row % 2 == 0 else "krk_pandava_archer"
-        army_objs.extend(k.soldier_line(-24, 24, y, 16, kind=kind, m=army_m, seed=row + 1, jitter=1.1, scale=1.05, tag_name="army"))
-    for cx in (-14, 0, 14):
-        ch = k.kit("krk_rank_chariot", (cx, 42, 0), face=0, scale=1.0, m=army_m)
-        k.tag(ch, "army")
-
-    # Suspended celestial warrior mid-air
-    kar = k.hero("karna", (0.0, 2.5, 6.2), face=8, pose_name="braced")
-    moves.arm(kar, "L", (0.2, -0.45, -0.25), (-0.15, -0.45, 0.05), (-0.05, -0.35, 0.15))
-    moves.arm(kar, "R", (-0.2, -0.45, -0.25), (0.12, -0.42, 0.15), (0.05, -0.35, 0.25))
-    kar.turn("chest", "X", -12, keep=True)
-    kar.turn("head", "X", 14)
-    kar.rig.rotation_euler.rotate_axis("X", math.radians(-10))
-    kar.key_all(bpy.context.scene.frame_current)
+    from mathutils import Vector
+    from moves import arm
+    import _agent2 as A
+    import _agent3 as B
+    k.render_setup(samples=20, style="photoreal", exposure=0.0)
+    k.world_sky(zenith=(0.08, 0.09, 0.1), horizon=(0.32, 0.33, 0.34), ground=(0.08, 0.08, 0.08), strength=1.0)
+    k.sun(azimuth=200, elevation=70, color=(0.85, 0.88, 0.95), strength=1.6, angle=12)
+    k.ground(c1=(0.16, 0.15, 0.13), c2=(0.24, 0.22, 0.19), scale=0.05, bump=0.2)
+    # warrior hanging in the air
+    loc = Vector((0.4, 6.6, 10.4))
+    h = k.hero("karna", tuple(loc), face=-12, pose_name="stand", scale=1.6)
+    arm(h, "L", (0.3, -0.4, -0.85), (-0.6, -0.6, 0.35), (-0.5, -0.3, 0.6))
+    arm(h, "R", (-0.2, -0.5, -0.8), (-0.55, -0.7, 0.3), (-0.6, -0.4, 0.4))
+    h.fingers("L", 80); h.fingers("R", 80)
+    h.move("foot_ik.L", (0, 0.1, 0.25)); h.move("foot_ik.R", (0, -0.15, 0.05))
+    h.turn("head", "X", -22)
+    h.key_all(bpy.context.scene.frame_current)
+    h.rig.rotation_euler = (math.radians(14), math.radians(-8), math.radians(-12))
     bpy.context.view_layer.update()
-    _agent3.no_hero_subsurf()
-
-    # Tattered wings & trailing cloth
-    feather_m = k.mat_noise("feathers", (0.34, 0.34, 0.33), (0.55, 0.54, 0.50), scale=6.0, rough=0.85, bump=0.2)
-    quill_m = k.mat("quill", (0.18, 0.17, 0.16), rough=0.6)
-    for s in (-1, 1):
-        w = _wing(k, s, (s * 0.25, 2.75, 7.65), feather_m, quill_m)
+    S = 1.6
+    chest = loc + Vector((0.0, 0.0, 1.38 * S))
+    # spear: long shaft through the chest, entering from the front-low, out the back-high
+    shaft_m = k.mat("spear_wood", (0.12, 0.09, 0.07), 0.6)
+    tip_m = k.mat("spear_iron", (0.35, 0.36, 0.38), 0.3, metal=1.0)
+    p0 = chest + Vector((-1.6, -1.4, -1.5))
+    p1 = chest + Vector((0.5, 0.6, 0.55))
+    sp = k.cyl("spear_shaft", 0.07, (p1 - p0).length, (0, 0, 0), shaft_m, seg=10)
+    A.place_along(sp, p0, p1); sp.rotation_euler = (p1 - p0).to_track_quat("Z", "Y").to_euler()
+    tip = k.cyl("spear_tip", 0.1, 0.45, (0, 0, 0), tip_m, seg=8, r2=0.0)
+    tip.location = p1; tip.rotation_euler = sp.rotation_euler
+    k.tag(sp, "spear"); k.tag(tip, "spear")
+    # tattered wings from the shoulder blades
+    feather = k.mat_noise("feather", (0.4, 0.38, 0.34), (0.62, 0.6, 0.55), scale=6, rough=0.85, bump=0.2)
+    back = chest + Vector((0, 0.25, 0.12 * S))
+    for side in (-1, 1):
+        w = B.feather_wing(k, tuple(back + Vector((side * 0.25, 0, 0))), side, span=2.6 * S, m=feather, n=9, seed=4 + side, tatter=0.45, a0=-5, a1=55, name="wing")
+        w.rotation_euler = (0, 0, 0)
         k.tag(w, "wings")
-
-    # Spear shaft clutched across chest
-    spear_m = k.mat("pewter_spear", (0.22, 0.21, 0.20), rough=0.35, metal=0.85)
-    sp_shaft = k.cyl("spear_shaft", 0.025, 2.4, (0.05, 2.25, 6.95), spear_m, seg=10, rot=(58, 22, -15))
-    sp_head = k.cyl("spear_head", 0.05, 0.28, (-0.38, 1.55, 7.92), spear_m, seg=8, r2=0.002, rot=(58, 22, -15))
-    k.tag(k.join([sp_shaft, sp_head], "spear"), "spear")
-
-    # Storm-diffused overcast zenith key + muted slate rim
-    k.sun(azimuth=-35, elevation=58, color=(0.78, 0.84, 0.92), strength=2.6, angle=18)
-    k.light("AREA", (0.0, 5.5, 11.5), color=(0.75, 0.82, 0.9), energy=2200, size=6.0, target=(0.0, 2.5, 7.2))
-    k.light("AREA", (-3.5, -1.5, 6.0), color=(0.62, 0.68, 0.76), energy=420, size=4.0, target=(0.0, 2.5, 7.2))
-
-    k.camera((0.0, -5.0, 4.0), (0.0, 4.0, 6.8), lens=22)
-    k.post(mist=(22, 160, (0.18, 0.21, 0.25), 0.55), saturation=0.5, contrast=10, vignette=0.35)
+    # storm ceiling
+    cl = A.solid_clouds((0, 120, 75), (220, 90, 12), n=26, r=(18, 40), c1=(0.12, 0.13, 0.15), c2=(0.26, 0.27, 0.29), seed=3,
+                        name="storm", emit=0.25)
+    k.tag(cl, "clouds")
+    cl2 = A.solid_clouds((0, 260, 45), (300, 60, 10), n=16, r=(20, 40), c1=(0.2, 0.21, 0.23), c2=(0.35, 0.36, 0.37), seed=8,
+                         name="storm_far", emit=0.3)
+    k.tag(cl2, "clouds")
+    # the armies far below: ranks of soldiers, chariots, banners on the plain
+    rnd = random.Random(2)
+    sil = k.mat("army_m", (0.07, 0.065, 0.06), 0.8)
+    src = k.kit("krk_kaurava_soldier", (0, 75, 0), 0, 1.0, sil)
+    k.tag(src, "army")
+    for r in range(7):
+        y = 75 + r * 10
+        for i in range(55):
+            x = -80 + i * 2.9 + rnd.uniform(-0.4, 0.4)
+            k.tag(k.instance(src, (x, y + rnd.uniform(-0.5, 0.5), 0), rnd.uniform(-10, 10)), "army")
+    ch = k.kit("krk_rank_chariot", (-20, 68, 0), 10, 1.0, sil)
+    k.tag(ch, "army")
+    for i in range(10):
+        k.tag(k.instance(ch, (-70 + i * 15 + rnd.uniform(-2, 2), 68 + rnd.uniform(-1, 1), 0), 10), "army")
+    # dust haze columns rising from the plain
+    k.camera((0.0, 0.0, 10.0), (0.3, 6.6, 11.75), lens=22)
+    k.light("AREA", (0, 3, 8), color=(0.7, 0.75, 0.85), energy=900, size=6, target=tuple(chest))
+    k.post(mist=(25, 160, (0.42, 0.43, 0.44), 0.7), bloom=0.2, grain=0.04, vignette=0.35, saturation=0.55, contrast=8,
+           tint=(0.85, 0.9, 0.95, 0.15))

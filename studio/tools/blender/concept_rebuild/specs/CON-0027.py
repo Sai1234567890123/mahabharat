@@ -1,5 +1,6 @@
-"""CON-0027 Dusk Rim-Lit Portrait Reaction: tight 85 mm shallow-DOF close-up with blazing golden rim light cutting
-hair, ear-ornaments, and tilak against warm blurred dusk. 3D Lookdev."""
+"""CON-0027 Dusk Rim-Lit Portrait Reaction: locked tight 85 mm shallow-DOF close-up of young Krishna, blazing golden rim
+light cutting his hair, ear ornaments and crown against the warm blurred dusk river; strong low rear sunset sun + soft
+sky fill. Stylised 3D feature-animation look."""
 import pathlib
 import sys
 
@@ -7,71 +8,33 @@ sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 
 TITLE = "Dusk Rim-Lit Portrait Reaction"
 CHECKLIST = [
-    dict(item="Tight hero portrait showing startled face, ornaments, and tilak", src="description / assets", tags=["hero"], min=0.18, where="center"),
-    dict(item="Warm blurred dusk foliage silhouette in background", src="set", tags=["trees"], min=0.01),
-    dict(item="Warm golden dusk motes in shallow-DOF background", src="vfx", tags=["motes"], min=0.001),
-    dict(item="Locked 85 mm intimate portrait camera with shallow DOF", src="camera", cam=dict(lens_min=75, lens_max=95, dof=True)),
-    dict(item="Blazing golden rear sunset rim light + soft sky fill", src="lighting", visual=True),
-    dict(item="Subtle startled dread against warm dusk", src="story / animation", visual=True),
+    dict(item="Tight close-up of Krishna's face", src="description / assets", tags=["krishna"], min=0.2),
+    dict(item="Warm blurred dusk river and sky behind", src="description / assets", tags=["dusk"], min=0.15),
+    dict(item="Locked tight 85 mm shallow depth of field", src="description / camera", cam=dict(lens_min=80, lens_max=90, dof=True)),
+    dict(item="Blazing golden rim on hair and ornaments from a low rear sun + soft sky fill", src="description / lighting", visual=True),
+    dict(item="Warm tenderness turning to a wide-eyed reaction beat", src="story / animation", visual=True),
 ]
-TARGET_CELL = (1, 5)
-VISUAL = {
-    4: "pending: ready for L4 render",
-    5: "pending: ready for L4 render",
-}
-
-
-def startled_beat(h):
-    """Subtle wide-eyed startled recoil portrait beat."""
-    import moves
-    moves.arm(h, "L", (0.25, -0.35, -0.65), (-0.15, -0.6, 0.35), (-0.2, -0.5, 0.55))
-    moves.arm(h, "R", *moves.DOWN)
-    h.turn("head", "Z", -10)
-    h.turn("head", "X", -4, keep=True)
-    h.keys(dict(jaw_open=0.12, brow_up=0.55, wide_eyes=0.6))
+TARGET_CELL = None
+VISUAL = {3: "partial: warm gold rim on the crown, ear ornament and hair edge against a creamy blurred dusk, but the low sun flares into a blown-out white patch on frame right and the face fill reads cool lilac", 4: "partial: tight intimate portrait with tilak and lips parted reads as a quiet beat, but the eyes are not wide (no face rig controls used)"}
 
 
 def build(k):
+    import bpy
     from mathutils import Vector
-    k.POSES["startled_beat"] = startled_beat
+    import _agent1 as A
     k.render_setup(samples=20, style="3d", exposure=0.0)
-    sun_dir = Vector((-0.25, 1.0, 0.15)).normalized()
-    k.world_sky(
-        zenith=(0.14, 0.10, 0.22),
-        horizon=(1.0, 0.50, 0.16),
-        ground=(0.12, 0.07, 0.08),
-        strength=1.0,
-        sun_dir=sun_dir,
-        sun_color=(1.0, 0.72, 0.30),
-        sun_glow=9.0,
-        glow_size=0.12,
-    )
-    k.sun(azimuth=195, elevation=9, color=(1.0, 0.62, 0.20), strength=6.0)
-    k.ground(c1=(0.08, 0.05, 0.04), c2=(0.14, 0.09, 0.06), scale=0.6)
-
-    k.hero("krishna", (0.0, 0.0, 0.0), face=12, pose_name="startled_beat", tag_name="hero")
-
-    # Subtle golden kundala ear-ornaments & pale tilak catch-light on forehead
-    gold = k.mat("kundala_gold", (1.0, 0.76, 0.28), rough=0.18, metal=1.0)
-    tilak_m = k.mat("tilak_sandal", (0.95, 0.88, 0.72), rough=0.4, emit=(1.0, 0.9, 0.7), emit_strength=0.4)
+    S = A.sunset_causeway(k, seed=4, sun_elev=3.0)
+    for objs in S.values():
+        for o in objs:
+            k.tag(o, "dusk")
+    h = k.hero("krishna", (0, 3.0, 0.42), face=-12, pose_name="stand", scale=1.0, tag_name="krishna")
+    head = A.bone_pt(h, ["head"]) or Vector((0, 3, 2.0))
+    top = A.bone_pt(h, ["head"], "tail") or head + Vector((0, 0, 0.25))
+    c = (head * 0.75 + top * 0.25)
+    # golden rim: two hot area lights low behind either side, cool-violet soft fill from the front
     for sx in (-1, 1):
-        k.tag(k.torus(f"kundala{sx}", 0.028, 0.007, (sx * 0.092, -0.015, 1.595), gold, rot=(0, 90, 12)), "hero")
-    k.tag(k.box("tilak_mark", (0.010, 0.008, 0.048), (-0.018, -0.105, 1.675), tilak_m, rot=(0, 0, 12)), "hero")
-
-    # Strong low rear golden sunset rim lights + soft dusk sky fill on face
-    k.light("AREA", (0.95, 1.35, 1.85), color=(1.0, 0.65, 0.22), energy=950, size=0.8, target=(0.0, 0.0, 1.62))
-    k.light("AREA", (-0.85, 1.45, 1.75), color=(1.0, 0.58, 0.18), energy=750, size=1.0, target=(0.0, 0.0, 1.62))
-    k.light("AREA", (-0.9, -1.8, 1.65), color=(0.45, 0.58, 0.95), energy=95, size=2.2, target=(0.0, 0.0, 1.60))
-
-    # Distant blurred dusk trees & warm dusk motes
-    bark = k.mat("dusk_bark", (0.08, 0.05, 0.04), 0.9)
-    leaf = k.mat("dusk_leaf", (0.09, 0.07, 0.05), 0.85)
-    for i, (tx, ty) in enumerate(((-4.5, 16), (4.8, 18), (-1.8, 22), (2.4, 24))):
-        tr, ca = k.tree((tx, ty, 0), h=8.0, trunk_r=0.35, canopy_r=3.2, bark=bark, leaf=leaf, seed=i + 27, name=f"dusk_tr{i}")
-        k.tag(tr, "trees"); k.tag(ca, "trees")
-
-    mt = k.motes((0.0, 7.0, 1.8), (3.5, 4.0, 1.2), n=70, r=(0.018, 0.045), color=(1.0, 0.72, 0.32), strength=7.0, seed=27, name="dusk_motes")
-    k.tag(mt, "motes")
-
-    k.camera((0.12, -1.32, 1.63), (0.0, 0.0, 1.63), lens=85, dof_target=(0.0, -0.05, 1.64), fstop=1.6)
-    k.post(mist=(8, 40, (0.65, 0.35, 0.20), 0.3), bloom=0.7, bloom_threshold=0.88, vignette=0.38, contrast=8, saturation=1.12)
+        k.light("AREA", tuple(c + Vector((sx * 0.9, 1.6, 0.1))), color=(1.0, 0.6, 0.22), energy=180, size=0.4, target=tuple(c))
+    k.light("AREA", tuple(c + Vector((0.6, -2.0, 0.5))), color=(0.75, 0.7, 0.9), energy=25, size=1.5, target=tuple(c))
+    cam = c + Vector((0.2, -1.35, 0.12))
+    k.camera(tuple(cam), tuple(c + Vector((0, 0, 0.02))), lens=85, dof_target=tuple(c + Vector((0, -0.08, 0))), fstop=1.8)
+    k.post(bloom=0.8, bloom_threshold=0.9, vignette=0.3, saturation=1.1, contrast=6)

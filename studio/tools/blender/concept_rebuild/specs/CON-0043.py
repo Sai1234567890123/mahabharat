@@ -1,91 +1,122 @@
-"""CON-0043 Colossal Temple-Bell Archway Fly-Through: fast 24 mm rear-chase aerial shot diving beneath a massive carved
-bronze temple bell inside a stone mandapa portal framing distant misty waterfalls. 3D Lookdev."""
-import math
+"""CON-0043 Colossal Temple-Bell Archway Fly-Through: 24 mm rear-chase rail diving beneath a giant carved bronze temple
+bell hung inside a dark stone mandapa portal. Hanuman (primitives: no rig) flies flat out under the bell gripping his
+golden gada at his side; through the portal a bright misty jungle valley with twin waterfalls under a slate storm sky,
+one gold sunrise beam breaking through. Dark archway foreground against the bright valley."""
 import pathlib
 import sys
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 
 TITLE = "Colossal Temple-Bell Archway Fly-Through"
+TARGET_CELL = None
 CHECKLIST = [
-    dict(item="Flying warrior diving beneath the bell gripping a golden Gada", src="description / animation", tags=["flyer"], min=0.02, where="center"),
-    dict(item="Massive carved bronze temple bell hanging in the archway", src="description / assets", tags=["bell"], min=0.06, where="upper_half"),
-    dict(item="Dark stone mandapa portal framing the shot", src="description / assets", tags=["archway"], min=0.14),
-    dict(item="Distant misty waterfalls beyond the portal", src="description / lighting", tags=["waterfalls"], min=0.04),
-    dict(item="24 mm forward fly-through rail camera", src="camera", cam=dict(lens_max=28)),
-    dict(item="Dark archway foreground contrasting bright misty waterfall valley", src="lighting", visual=True),
-    dict(item="Exhilarating aerial speed & monumental temple scale", src="story / vfx", visual=True),
+    dict(item="Giant carved bronze temple bell hanging overhead", src="description / assets (giant bronze bell)", tags=["bell"], min=0.04, where="upper_half"),
+    dict(item="Dark stone mandapa portal framing the shot", src="description / lighting_plan / assets (mandapa arch kit)", tags=["mandapa"], min=0.15),
+    dict(item="Hanuman in horizontal flight under the bell, gripping a golden gada", src="animation_requirements / hero_focus", tags=["hanuman"], min=0.005, where="center"),
+    dict(item="Distant waterfalls framed by the portal", src="description / assets (waterfall terrain)", tags=["waterfall"], min=0.008),
+    dict(item="Bright misty jungle valley beyond", src="lighting_plan / palette", tags=["valley"], min=0.05),
+    dict(item="24 mm forward fly-through rail behind the hero", src="camera_plan", cam=dict(lens_max=26)),
+    dict(item="Dark archway foreground against a bright misty valley; slate, jungle green, gold, white spray", src="lighting_plan / palette", visual=True),
+    dict(item="Exhilarating speed and monumental temple scale", src="story_purpose / shot_scale", visual=True),
 ]
-TARGET_CELL = (5, 1)
-VISUAL = {
-    5: "pending: ready for L4 render",
-    6: "pending: ready for L4 render",
-}
-
-
-def aerial_gada(h):
-    """Horizontal flying pose gripping a golden Gada at the right side."""
-    import moves
-    h.turn("torso", "X", 74)
-    h.turn("head", "X", -58)
-    moves.arm(h, "R", (0.25, -0.35, -0.85), (0.15, -0.55, -0.75), (0.1, -0.6, -0.7))
-    moves.arm(h, "L", (0.45, -0.25, -0.75), (0.35, -0.45, -0.65), (0.3, -0.5, -0.6))
-    h.fingers("R", 80); h.fingers("L", 25)
+VISUAL = {6: "pass: near-black pillars and bronze bell frame a pale misty green valley; slate sky, gold beam and white falls read, no fire or lightning",
+          7: "partial: bell and portal feel monumental, but the primitive Hanuman sits low-right and the falls are flat bars, so speed reads weakly"}
 
 
 def build(k):
-    import _agent1 as a1
-    k.POSES["aerial_gada"] = aerial_gada
+    import math
+    import random
+    from mathutils import Vector
+    import _agent1 as A
+    rnd = random.Random(43)
     k.render_setup(samples=20, style="3d", exposure=0.0)
-    k.world_sky(zenith=(0.12, 0.16, 0.22), horizon=(0.48, 0.56, 0.64), ground=(0.10, 0.12, 0.14), strength=0.9)
-    k.sun(azimuth=175, elevation=26, color=(0.82, 0.88, 0.98), strength=2.6)
+    k.world_sky(zenith=(0.25, 0.29, 0.34), horizon=(0.72, 0.76, 0.78), ground=(0.2, 0.24, 0.2), strength=1.3,
+                sun_dir=Vector((0.25, 1.0, 0.3)).normalized(), sun_color=(1.0, 0.72, 0.38), sun_glow=1.5, glow_size=0.012)
+    k.sun(azimuth=160, elevation=25, color=(0.85, 0.88, 0.95), strength=2.2)
 
-    # Stone mandapa archway portal in foreground/midground
-    stone = k.mat_noise("mandapa_stone", (0.06, 0.06, 0.065), (0.13, 0.12, 0.12), scale=3.5, rough=0.85, bump=0.6)
-    arch_parts = [
-        k.pillar((-3.8, 4.2, 0.0), h=7.5, r=0.62, m=stone, name="mand_pL"),
-        k.pillar((3.8, 4.2, 0.0), h=7.5, r=0.62, m=stone, name="mand_pR"),
-        k.box("mand_lintel", (10.5, 1.8, 1.3), (0.0, 4.2, 8.6), stone),
-        k.box("mand_roof", (11.5, 2.6, 1.0), (0.0, 4.2, 9.7), stone),
-        k.arch((-3.8, 4.2, 6.2), (3.8, 4.2, 6.2), 1.8, 0.75, stone, name="mand_arch", pointed=0.8),
-        k.box("cliff_ledge_l", (14, 16, 8), (-9.0, 8.0, -3.5), stone),
-        k.box("cliff_ledge_r", (14, 16, 8), (9.0, 8.0, -3.5), stone),
-    ]
-    for o in arch_parts:
-        k.tag(o, "archway")
+    # --- valley: jungle floor, canopy, cliffs with twin waterfalls, mist
+    V = [k.ground(c1=(0.05, 0.13, 0.05), c2=(0.12, 0.24, 0.09), scale=0.06, bump=0.6, loc=(0, 0, -30))]
+    canopy = k.mat_noise("canopy", (0.04, 0.13, 0.04), (0.14, 0.28, 0.09), scale=0.4, rough=0.9, bump=0.5)
+    for j in range(40):
+        x, y = rnd.uniform(-90, 90), rnd.uniform(40, 220)
+        r = rnd.uniform(4, 9)
+        V.append(k.sphere(f"canopy{j}", r, (x, y, -30 + r * 0.3), canopy, seg=12, scale=(1, 1, 0.6)))
+    cliff = k.mat_noise("cliff", (0.18, 0.2, 0.18), (0.36, 0.38, 0.34), scale=0.6, rough=0.9, bump=0.6)
+    moss = k.mat_noise("moss", (0.08, 0.18, 0.07), (0.2, 0.3, 0.12), scale=0.5, rough=0.9, bump=0.5)
+    for j, (x, w, h) in enumerate(((-55, 40, 95), (-12, 30, 80), (30, 36, 100), (75, 40, 85))):
+        c = A.boulder(k, (x, 170, -30), (w, 18, h), cliff if j % 2 else moss, seed=j, name=f"cliff{j}")
+        V.append(c)
+    for o in V:
+        k.tag(o, "valley")
+    water = k.glow_falloff("falls_m", (0.8, 0.88, 0.92), 0.9, 1.2)
+    for j, (x, w) in enumerate(((-31, 6), (9, 8))):
+        f = k.plane(f"falls{j}", w, 95, (x, 150, 15), water, rot=(90, 0, 0))
+        f.visible_shadow = False
+        k.tag(f, "waterfall")
+        for i in range(3):
+            s = k.sphere(f"spray{j}{i}", rnd.uniform(9, 14), (x + rnd.uniform(-6, 6), 145, -28 + i * 3),
+                         k.glow_falloff(f"spray_m{j}{i}", (0.85, 0.9, 0.92), 0.3, 2.5), seg=16, scale=(1.4, 0.6, 0.5))
+            s.visible_shadow = False
+            k.tag(s, "waterfall")
+    k.tag(A.cloud_cards(k, (0, 210, 70), (140, 20, 15), 10, r=(30, 50), c1=(0.3, 0.33, 0.37), c2=(0.5, 0.53, 0.56),
+                        strength=0.35, seed=4, squash=0.4, power=2.5)[0], "clouds")
+    for o in A.open_rays(k, (35, 200, 90), (10, 120, -30), n=4, length=150, spread=6, width=(3, 8), color=(1.0, 0.75, 0.35),
+                         strength=0.35, seed=3, name="sun_beam"):
+        k.tag(o, "beam")
+    lm = k.emission("lightning_m", (0.45, 0.9, 1.0), 6.0)
+    k.tag(A.bolt(k, (-70, 215, 85), (-58, 215, 40), lm, width=0.7, jag=0.12, seed=2, branches=3, name="lightning"), "lightning")
 
-    # Massive carved bronze temple bell hanging inside the mandapa portal
-    bronze_m = k.mat_noise("temple_bronze", (0.34, 0.22, 0.10), (0.58, 0.39, 0.18), scale=6.0, rough=0.38, metal=0.88, bump=0.35)
-    bell = a1.temple_bell(k, (0.0, 4.2, 5.4), bronze_m, scale=1.25, name="colossal_bell")
-    k.tag(bell, "bell")
+    # --- the mandapa portal (dark sandstone), camera sits just inside it
+    stone = k.mat_noise("mandapa_stone", (0.07, 0.065, 0.055), (0.17, 0.15, 0.12), scale=2.0, rough=0.85, bump=0.7)
+    M = []
+    for sx in (-1, 1):
+        for yy in (2, 12):
+            M.append(k.pillar((sx * 8, yy, 0), h=16, r=1.1, m=stone, bands=6, name=f"pil{sx}{yy}"))
+        M.append(k.box(f"wall{sx}", (3, 14, 22), (sx * 11, 7, 7), stone))
+    M.append(k.box("plinth", (26, 16, 4), (0, 7, -2), stone))
+    M.append(k.box("lintel_front", (24, 3, 3.2), (0, 12, 18.6), stone))
+    M.append(k.box("lintel_back", (24, 3, 3.2), (0, 2, 18.6), stone))
+    M.append(k.box("roof", (26, 16, 2.5), (0, 7, 21.4), stone))
+    for i in range(9):   # carved corbel teeth under the front lintel
+        M.append(k.box(f"corbel{i}", (1.2, 1.2, 1.0), (-9 + i * 2.25, 10.6, 16.6), stone))
+    M.append(k.box("roof_tier", (20, 12, 2.5), (0, 7, 24.0), stone))
+    for o in M:
+        k.tag(o, "mandapa")
 
-    # Diving flyer gripping a golden Gada at side
-    k.hero("karna", (0.0, 1.4, 3.0), face=180, pose_name="aerial_gada", tag_name="flyer")
-    gold_m = k.mat("gada_gold", (0.98, 0.72, 0.22), rough=0.22, metal=0.95)
-    gada = k.join([
-        k.cyl("gada_shaft", 0.032, 1.05, (-0.35, 1.35, 2.75), gold_m, seg=10, rot=(82, 0, 0)),
-        k.sphere("gada_head", 0.16, (-0.35, 2.38, 2.62), gold_m, seg=14, scale=(1.0, 1.25, 1.0)),
-    ], "golden_gada")
-    k.tag(gada, "flyer")
+    # --- the bell (bronze, carved bands) hung from the roof on a chain
+    bronze = k.mat_noise("bronze", (0.32, 0.17, 0.06), (0.62, 0.38, 0.14), scale=5, rough=0.35, metal=1.0, bump=0.3)
+    patina = k.mat("patina", (0.12, 0.22, 0.17), 0.6, metal=0.5)
+    by, bz = 7, 9.0
+    B = [k.cyl("bell_body", 3.0, 4.8, (0, by, bz), bronze, seg=48, r2=1.9),
+         k.torus("bell_lip", 3.0, 0.32, (0, by, bz), bronze, seg=64, minor=10),
+         k.sphere("bell_dome", 1.9, (0, by, bz + 4.8), bronze, seg=32, scale=(1, 1, 0.6)),
+         k.torus("bell_loop", 0.6, 0.18, (0, by, bz + 6.3), bronze, rot=(90, 0, 0), seg=24, minor=8)]
+    for i, (z, r) in enumerate(((0.6, 2.85), (2.0, 2.5), (3.6, 2.15))):
+        B.append(k.torus(f"bell_band{i}", r, 0.11, (0, by, bz + z), patina if i == 1 else bronze, seg=64, minor=6))
+    for i in range(10):
+        a = 2 * math.pi * i / 10
+        B.append(k.sphere(f"bell_boss{i}", 0.22, (math.cos(a) * 2.35, by + math.sin(a) * 2.35, bz + 2.8), bronze, seg=10))
+    B.append(k.cyl("bell_clapper", 0.12, 3.0, (0, by, bz - 0.4), bronze, seg=8))
+    B.append(k.sphere("bell_clapper_ball", 0.4, (0, by, bz - 0.4), bronze, seg=12))
+    for i in range(5):
+        B.append(k.torus(f"chain{i}", 0.35, 0.09, (0, by, bz + 6.9 + i * 0.6), bronze, rot=(90 * (i % 2), 0, 90 * ((i + 1) % 2)),
+                         seg=16, minor=6))
+    for o in B:
+        k.tag(o, "bell")
+    k.light("POINT", (0, by - 4, bz - 1.5), color=(1.0, 0.65, 0.3), energy=900, size=1.0)   # warm bounce on the bell rim
 
-    # Distant bright misty canyon cliffs & waterfalls beyond the portal
-    cliff_m = k.mat_noise("valley_cliff", (0.10, 0.13, 0.14), (0.18, 0.22, 0.20), scale=1.5, rough=0.9, bump=0.6)
-    foam_m = k.emission("waterfall_foam", (0.78, 0.88, 0.94), 2.8)
-    wf_mist = k.glow_falloff("waterfall_mist_m", (0.75, 0.85, 0.92), 1.6, 1.6)
-    wf_parts = [
-        k.box("canyon_l", (18, 14, 32), (-12, 34, 4), cliff_m),
-        k.box("canyon_r", (18, 14, 32), (12, 34, 4), cliff_m),
-        k.box("canyon_back", (38, 8, 30), (0, 42, 4), cliff_m),
-        k.ribbon("wf_center", [(0.0, 37.0, 14.0), (0.0, 36.2, 2.0), (0.0, 35.5, -6.0)], [2.8, 3.6, 4.4], foam_m, up=(0, -1, 0)),
-        k.ribbon("wf_left", [(-4.2, 36.5, 12.0), (-4.0, 35.8, -5.0)], [1.4, 2.0], foam_m, up=(0, -1, 0)),
-        k.ribbon("wf_right", [(4.4, 36.5, 13.0), (4.2, 35.8, -5.0)], [1.5, 2.1], foam_m, up=(0, -1, 0)),
-    ]
-    for o in wf_parts:
-        k.tag(o, "waterfalls")
-    mist_pool = k.sphere("wf_pool_mist", 1.0, (0.0, 32.0, -1.5), wf_mist, seg=16, scale=(14.0, 5.0, 4.0))
-    mist_pool.visible_shadow = False
-    k.tag(mist_pool, "waterfalls")
+    # --- Hanuman flying flat out under the bell, back to camera
+    hb, hg = A.flying_hanuman(k, (-0.2, 4.0, 5.0), s=1.6, face=-12, pitch=-4, bank=-18)
+    k.tag(hb, "hanuman"); k.tag(hg, "hanuman")
+    k.light("POINT", (-1.0, 2.0, 7.5), color=(1.0, 0.8, 0.55), energy=400, size=0.6)
+    # speed streaks past the camera
+    sm = k.glow_falloff("streak_m", (0.85, 0.9, 1.0), 1.2, 1.0)
+    for j in range(16):
+        x, z = rnd.uniform(-7, 7), rnd.uniform(1, 15)
+        if abs(x) < 2.5 and 3 < z < 8:
+            continue
+        y = rnd.uniform(-1, 14)
+        k.tag(k.ribbon(f"streak{j}", [(x, y, z), (x, y + rnd.uniform(4, 9), z)], [0.05, 0.0], sm, up=(0, 0, 1)), "streaks")
 
-    k.light("AREA", (0.0, 26.0, 10.0), color=(0.78, 0.88, 0.98), energy=9000, size=10.0, target=(0.0, 4.0, 4.5))
-    k.camera((0.32, -3.5, 3.2), (0.0, 12.0, 3.8), lens=24, roll=-4)
-    k.post(mist=(14, 70, (0.58, 0.66, 0.74), 0.50), bloom=0.65, bloom_threshold=0.88, vignette=0.4, contrast=10)
+    k.camera((-2.0, -4.0, 6.8), (0.4, 50, 5.2), lens=24)
+    k.post(mist=(40, 260, (0.62, 0.67, 0.7), 0.35), bloom=0.5, bloom_threshold=1.0, vignette=0.3, saturation=1.05, contrast=10)

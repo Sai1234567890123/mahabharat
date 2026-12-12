@@ -1,98 +1,90 @@
-"""CON-0111 EP01 Arjuna vs Karna: Rangabhoomi / Kurukshetra Karna archery & glowing Kavach-Kundal benchmark.
-Stylized 3D mythological CGI with warm golden-hour sunlight flooding a grand sandstone arena colonnade, radiant
-Surya chest armor (kavach) and earrings (kundal), and an emerald-green arrow trajectory streak."""
+"""CON-0111 EP01 Arjuna vs Karna: Karna's Rangabhoomi defiance. Low heroic medium-wide on Karna at full draw in the
+golden-hour sandstone tournament arena, his Kavach glowing with solar gold, an emerald-green arrow streak racing to a
+golden solar target flare, tiered sandstone stands and crowd behind, light landing dust."""
 import math
 import pathlib
 import sys
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 
-TITLE = "Karna Kavach-Kundal and Emerald Arrow in Sandstone Arena"
+TITLE = "Rangabhoomi: Karna's Golden Draw"
 TARGET_CELL = None
 CHECKLIST = [
-    dict(item="Karna drawing bow in heroic medium-wide arena stance", src="description / style", tags=["karna"], min=0.03),
-    dict(item="Glowing golden Kavach chest-armor and Kundal earrings", src="style lighting / vfx_elements", tags=["kavach"], min=0.004),
-    dict(item="Grand sandstone colosseum arena tiers and carved pillars behind", src="style art_style", tags=["arena"], min=0.14),
-    dict(item="Emerald-green arrow trajectory streak", src="style palette / vfx_elements", tags=["arrow_streak"], min=0.004),
-    dict(item="Low heroic arena camera angle", src="camera_angle", cam=dict(lens_min=30, z_max=1.35, pitch_min=1)),
-    dict(item="Bright golden-hour sunlight on sandstone with warm bronze rim light and emissive Surya gold", src="lighting", visual=True),
-    dict(item="Palette: warm sandstone gold, bronze skin, royal blue/saffron accents, emerald green arrow", src="palette", visual=True),
+    dict(item="Karna at full bow draw, low heroic medium-wide", src="original_shot_description / camera_plan", tags=["karna"], min=0.05),
+    dict(item="Radiant Surya Kavach glow on his chest", src="art_style / vfx_elements", tags=["kavach"], min=0.003),
+    dict(item="Grand sandstone arena architecture with tiered stands", src="art_style / atmosphere", tags=["arena"], min=0.15),
+    dict(item="Emerald-green arrow trajectory streak", src="vfx_elements", tags=["arrow_streak"], min=0.003),
+    dict(item="Golden solar target flare", src="vfx_elements", tags=["target"], min=0.004),
+    dict(item="Crowd in the stands", src="atmosphere", tags=["crowd"], min=0.01),
+    dict(item="Low heroic angle", src="camera_plan / camera_angle", cam=dict(z_max=1.3, pitch_min=2)),
+    dict(item="Warm dusty golden-hour sandstone, bronze skin, burnt sienna/ochre; gold bloom on the Kavach", src="lighting / palette", visual=True),
 ]
-VISUAL = {
-    5: "pending: ready for L4 render",
-    6: "pending: ready for L4 render",
-}
+VISUAL = {7: "pass: warm dusty golden-hour sandstone arena, bronze Karna in saffron dhoti, gold Kavach glow, emerald streak into a gold target flare; the sky is a flat haze, the crowd is simple coloured posts and the kavach halo sits over his chest like a disc"}
 
 
 def build(k):
+    import random
+    import bpy
+    import moves
+    from bows import Bow
     from mathutils import Vector
     import _agent2 as A
-
-    k.render_setup(samples=20, style="3d", exposure=0.05)
-    k.world_sky(zenith=(0.24, 0.4, 0.64), horizon=(0.94, 0.68, 0.36), ground=(0.4, 0.25, 0.14), strength=1.1,
-                sun_dir=(-0.35, 1.0, 0.28), sun_color=(1.0, 0.8, 0.45), sun_glow=2.4, glow_size=0.18)
-    k.sun(azimuth=-135, elevation=28, color=(1.0, 0.82, 0.5), strength=5.5, angle=2.5)
-
-    k.ground(size=300, c1=(0.45, 0.3, 0.16), c2=(0.62, 0.44, 0.24), scale=0.45, rough=0.88, bump=0.35)
-
-    # Grand sandstone colosseum arena colonnade & stepped tiers behind
-    sand_m = k.mat_noise("sandstone", (0.58, 0.38, 0.18), (0.76, 0.54, 0.28), scale=0.5, rough=0.75, bump=0.45)
-    saffron_b = k.mat("arena_banner", (0.85, 0.28, 0.06), rough=0.7)
-    AR = [
-        k.box("tier1", (36.0, 3.5, 2.4), (0, 12.0, 1.2), sand_m),
-        k.box("tier2", (38.0, 4.0, 3.2), (0, 15.5, 3.4), sand_m),
-        k.box("tier_wall", (40.0, 1.5, 8.0), (0, 18.0, 7.0), sand_m),
-    ]
-    for i in range(-4, 5):
-        px = i * 3.6
-        AR.append(k.pillar((px, 11.2, 2.4), h=5.5, r=0.45, m=sand_m, bands=5, name=f"acol{i}"))
-        if i % 2 == 0:
-            AR.append(k.ribbon(f"aban{i}", [(px + 1.8, 11.0, 7.6), (px + 1.8, 10.9, 5.2), (px + 1.8, 11.0, 3.6)],
-                               [0.65, 0.58, 0.32], saffron_b, up=(0, 1, 0)))
-    AR.append(k.spire((-9.0, 22.0, 6.0), h=14.0, r=2.6, m=sand_m, tiers=7, name="arena_spireL"))
-    AR.append(k.spire((9.5, 22.0, 6.0), h=14.0, r=2.6, m=sand_m, tiers=7, name="arena_spireR"))
-    for o in AR:
-        k.tag(o, "arena")
-
-    # Karna drawing bow in arena foreground
-    h = k.hero("karna", (0.0, 0.0, 0.0), face=15, pose_name="bow_full_draw", scale=1.0, tag_name="karna")
-    L, _ = A.hand_pos(h, "L")
-    R, _ = A.hand_pos(h, "R")
-    d = (L - R).normalized()
-    yaw = math.degrees(math.atan2(-d.y, -d.x))
-    bow_g = k.mat("vijaya_gold", (0.85, 0.62, 0.18), rough=0.25, metal=0.9)
-    bw = k.bow(tuple(L), h=1.65, m=bow_g, rot=(0, 0, yaw), draw=max(0.1, (R - L).length - 0.1), name="vijaya")
-    k.tag(bw, "karna")
-
-    # Glowing Kavach Surya chest-disc & Kundal earrings
-    kav_m = k.emission("surya_kavach", (1.0, 0.78, 0.2), 10.0)
-    kv = [
-        k.disc("kavach_disc", 0.14, (0.04, -0.17, 1.32), kav_m, rot=(82, 0, -15), seg=24),
-        k.torus("kavach_ring", 0.15, 0.016, (0.04, -0.17, 1.32), kav_m, rot=(82, 0, -15), seg=32, minor=6),
-        k.sphere("kundal_l", 0.032, (-0.09, -0.05, 1.57), kav_m, seg=12),
-        k.sphere("kundal_r", 0.032, (0.11, -0.09, 1.57), kav_m, seg=12),
-    ]
-    kj = k.join(kv, "kavach")
-    kj.visible_shadow = False
-    k.tag(kj, "kavach")
-
-    # Emerald-green arrow and glowing trajectory streak
-    em_m = k.emission("emerald_arrow", (0.1, 0.98, 0.36), 16.0)
-    em_soft = k.glow_falloff("emerald_streak", (0.12, 0.95, 0.4), 9.0, 1.0)
-    arr = k.arrow(tuple(R), tuple(L + d * 0.45), r=0.015, m=em_m, head_m=em_m, name="em_arr")
-    st = k.ribbon("em_trail", [tuple(R - d * 0.4), tuple(L + d * 0.2), tuple(L + d * 1.4)],
-                  [0.02, 0.08, 0.0], em_soft, up=(0, 1, 0))
-    st.visible_shadow = False
-    for o in (arr, st):
-        k.tag(o, "arrow_streak")
-
-    # Arena landing dust & golden sunlit motes
-    k.tag(A.haze_card("arena_dust", (0.0, 5.5, 1.2), (16.0, 2.8), color=(0.92, 0.72, 0.45), alpha=0.18, rot=(88, 0, 0), strength=0.7), "ground")
-    k.motes((0.0, 0.8, 1.4), (3.0, 2.0, 1.2), n=90, r=(0.01, 0.025), color=(1.0, 0.84, 0.4), strength=10, seed=111)
-
-    # Warm sandstone bounce & kavach gold light
-    k.light("AREA", (0.0, -2.5, 0.2), color=(1.0, 0.75, 0.42), energy=140, size=2.4, target=(0, 0, 1.3))
-    k.light("POINT", (0.05, -0.35, 1.32), color=(1.0, 0.76, 0.25), energy=55, size=0.2)
-
-    k.camera((-1.15, -3.55, 1.05), (0.1, 0.2, 1.45), lens=38)
-    k.post(mist=(18, 110, (0.78, 0.56, 0.32), 0.28), bloom=0.7, contrast=8, saturation=1.1, vignette=0.2)
+    rnd = random.Random(6)
+    k.render_setup(samples=20, style="3d", exposure=0.0)
+    k.world_sky(zenith=(0.35, 0.45, 0.6), horizon=(1.0, 0.75, 0.45), ground=(0.3, 0.2, 0.12), strength=1.0,
+                sun_dir=(-0.6, 0.6, 0.25), sun_color=(1.0, 0.75, 0.4), sun_glow=4.0)
+    k.ground(size=200, c1=(0.45, 0.3, 0.17), c2=(0.6, 0.42, 0.25), scale=0.6, bump=0.3)
+    k.sun(azimuth=220, elevation=16, color=(1.0, 0.72, 0.42), strength=5.0)
+    # sandstone arena: tiered rings of stands, a pillared gallery and gateway towers
+    sand = k.mat_noise("sand_m", (0.55, 0.36, 0.2), (0.75, 0.55, 0.33), scale=3, bump=0.4)
+    shade = k.mat_noise("sand_d", (0.35, 0.22, 0.12), (0.5, 0.33, 0.18), scale=3, bump=0.4)
+    R = []
+    for i in range(6):
+        t = k.cyl(f"tier{i}", 32.2 + i * 2.2, 1.4 * (i + 1), (0, 12, 0), sand if i % 2 else shade, seg=96)
+        cut = k.cyl(f"tier_cut{i}", 30 + i * 2.2, 12, (0, 12, -1), None, seg=96)
+        bm = t.modifiers.new("cut", "BOOLEAN"); bm.object = cut; bm.operation = "DIFFERENCE"
+        cut.hide_render = True; cut.hide_viewport = True
+        k.tag(t, "arena")
+    for i in range(28):
+        a = math.radians(-20 + 220 * i / 27)
+        p = (math.cos(a) * 43.6, 12 + math.sin(a) * 43.6, 8.4)
+        k.tag(k.pillar(p, h=6, r=0.6, m=sand, name=f"gallery{i}"), "arena")
+    for x in (-14, 14):
+        k.tag(k.spire((x, 52, 0.0), h=16, r=4, m=sand, name=f"gate{x}"), "arena")
+    # crowd silhouettes on the tiers (cheap capsules in sienna / saffron / blue cloth)
+    cols = [(0.5, 0.2, 0.08), (0.85, 0.5, 0.1), (0.15, 0.2, 0.45), (0.6, 0.12, 0.1), (0.9, 0.85, 0.75)]
+    C = []
+    for i in range(900):
+        tier = rnd.randint(0, 5)
+        a = math.radians(rnd.uniform(-25, 205))
+        r = 31.1 + tier * 2.2 + rnd.uniform(-0.5, 0.5)
+        C.append(k.cyl(f"spec{i}", 0.28, 1.2, (math.cos(a) * r, 12 + math.sin(a) * r, tier * 1.4 + 1.4), k.mat(f"cl{i % 5}", cols[i % 5]), seg=6))
+    k.tag(k.join(C, "crowd"), "crowd")
+    # Karna at full draw, arrow toward +X, Kavach glowing
+    f = bpy.context.scene.frame_current
+    h = k.hero("karna", (0, 0, 0), face=0, pose_name="bow_full_draw")
+    bow = Bow.gandiva(); bow.attach(h); bow.draw_to(moves.bow_string_point(h), f)
+    k.tag(bow.obj, "karna")
+    bpy.context.view_layer.update()
+    grip = bow.grip_world(); sp = moves.bow_string_point(h)
+    d = (grip - sp).normalized()
+    cam = Vector((-1.2, -3.4, 0.85))
+    chest = Vector((0.0, -0.12, 1.38))
+    k.tag(k.halo(tuple(chest), 0.14, color=(1.0, 0.7, 0.2), strength=3.5, face_to=tuple(cam), rays=8, name="kavach"), "kavach")
+    k.light("POINT", tuple(chest + Vector((0, -0.3, 0))), color=(1.0, 0.75, 0.3), energy=30, size=0.1)
+    # emerald arrow already loosed: a green streak from the bow toward the far target
+    tgt = Vector((22, 18, 3.2))
+    head = k.mat("emerald_head", (0.1, 0.9, 0.4), rough=0.2, emit=(0.1, 1.0, 0.4), emit_strength=6)
+    k.tag(k.arrow(tuple(sp), tuple(grip + d * 0.35), r=0.007, m=k.mat("shaft", (0.4, 0.28, 0.14)), head_m=head), "karna")
+    p0 = grip + d * 0.6
+    k.tag(k.ribbon("streak", [p0, p0.lerp(tgt, 0.5), tgt], [0.02, 0.6, 0.25], k.glow_falloff("streak_m", (0.15, 1.0, 0.45), 10, 0.8),
+                   up=tuple((cam - p0).normalized())), "arrow_streak")
+    k.tag(k.halo(tuple(tgt), 1.6, color=(1.0, 0.8, 0.3), strength=14, face_to=tuple(cam), rays=16, name="target_flare"), "target")
+    k.tag(k.disc("target_disc", 0.9, tuple(tgt + Vector((0, 0.3, 0))), k.mat("target_m", (0.9, 0.7, 0.2), metal=1.0, rough=0.2),
+                 rot=(90, 0, 0)), "target")
+    # rim and fill
+    k.light("AREA", (-2.5, 3.5, 3), color=(1.0, 0.7, 0.35), energy=600, size=2, target=(0, 0, 1.4))
+    k.light("AREA", (2.0, -4, 2), color=(0.9, 0.75, 0.6), energy=200, size=3, target=(0, 0, 1.3))
+    k.tag(k.motes((0, 1, 0.3), (3, 2, 0.3), n=120, r=(0.01, 0.03), color=(0.9, 0.7, 0.45), strength=1.5, seed=2, name="dust"), "dust")
+    k.camera(tuple(cam), (1.2, 2.0, 1.55), lens=30)
+    k.post(mist=(20, 120, (0.95, 0.72, 0.45), 0.3), bloom=0.6, saturation=1.1, contrast=10, vignette=0.3)

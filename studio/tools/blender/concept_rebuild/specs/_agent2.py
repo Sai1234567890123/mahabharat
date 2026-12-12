@@ -445,3 +445,312 @@ def haze_card(name, loc, size, color=(0.92, 0.95, 1.0), alpha=0.25, rot=(0, 0, 0
     o = k.plane(name, size[0], size[1], loc, m, rot=rot)
     o.visible_shadow = False
     return o
+
+
+# ------------------------------------------------------------------------------------------------- wave 4 helpers
+def cloud_bank(center, spread, n=14, r=(3, 8), m=None, seed=0, name="clouds", squash=0.6, disp=1.2):
+    """solid painted cloud masses: displaced lumpy spheres (cheap stand-in for volume clouds)"""
+    rnd = random.Random(seed)
+    P = []
+    for i in range(n):
+        p = Vector(center) + Vector([rnd.uniform(-s, s) for s in spread])
+        rr = rnd.uniform(*r)
+        s = k.sphere(f"{name}{i}", rr, p, m, seg=20, scale=(1.0, 0.8, squash))
+        P.append(s)
+    o = k.join(P, name)
+    k.displace(o, strength=disp, size=max(0.5, r[0] * 0.4), seed=seed)
+    return o
+
+
+def bolt(p0, p1, n=14, amp=0.6, width=0.12, color=(0.7, 0.9, 1.0), strength=30, seed=0, name="bolt", branches=3, up=(0, 1, 0)):
+    """jagged lightning bolt (emissive ribbon) with a few forks"""
+    rnd = random.Random(seed)
+    p0, p1 = Vector(p0), Vector(p1)
+    d = p1 - p0
+    side = d.cross(Vector(up)).normalized() if d.cross(Vector(up)).length > 1e-6 else Vector((1, 0, 0))
+    pts = [p0 + d * (i / n) + side * (rnd.uniform(-amp, amp) if 0 < i < n else 0) for i in range(n + 1)]
+    m = k.emission(name + "_m", color, strength)
+    P = [k.ribbon(name, pts, [width * (1 - 0.7 * i / n) + 0.005 for i in range(n + 1)], m, up=up)]
+    for b in range(branches):
+        j = rnd.randint(2, n - 3)
+        q0 = pts[j]
+        L = d.length * rnd.uniform(0.15, 0.35)
+        dd = (d.normalized() + side * rnd.uniform(-1.2, 1.2)).normalized()
+        q = [q0 + dd * (L * t / 5) + side * (rnd.uniform(-amp, amp) * 0.5 if t else 0) for t in range(6)]
+        P.append(k.ribbon(f"{name}_f{b}", q, [width * 0.5 * (1 - t / 6) + 0.003 for t in range(6)], m, up=up))
+    o = k.join(P, name)
+    o.visible_shadow = False
+    return o
+
+
+# ------------------------------------------------------------------------------------------------- wave 7 poses
+def _p_palm_thrust(h):
+    """astra release: right arm driven straight out to his side-front, palm open, left fist drawn back at the hip"""
+    from moves import arm
+    h.move("torso", (0, 0, -0.18))
+    h.move("foot_ik.L", (0.3, 0.25, 0)); h.move("foot_ik.R", (-0.3, -0.25, 0))
+    h.turn("chest", "Z", -20, keep=True)
+    arm(h, "R", (0.75, -0.6, 0.15), (0.75, -0.6, 0.15), (0.8, -0.5, 0.35))
+    arm(h, "L", (0.4, 0.4, -0.75), (0.1, -0.7, -0.3), (0.0, -0.8, -0.2))
+    h.fingers("R", 5, spread=25); h.fingers("L", 85)
+    h.turn("head", "Z", -25)
+
+
+def _p_kneel_bow_aloft(h):
+    """one knee down, torso upright, left arm raising a tall bow high, right hand low at the thigh"""
+    from moves import arm
+    k.POSES["kneel"](h)
+    arm(h, "L", (0.35, -0.55, 0.75), (0.15, -0.75, 0.65), (0.05, -1.0, 0.1))
+    arm(h, "R", (0.3, -0.1, -0.95), (0.2, -0.6, -0.75), (0.1, -0.7, -0.6))
+    h.fingers("L", 85); h.fingers("R", 30)
+    h.turn("head", "X", -15)
+
+
+def _p_uppercut(h):
+    """launch of a rising uppercut: right fist driven straight up overhead, left fist pulled to the ribs, knees bent"""
+    from moves import arm
+    h.move("torso", (0, -0.1, -0.3))
+    h.move("foot_ik.L", (0.3, -0.3, 0)); h.move("foot_ik.R", (-0.3, 0.3, 0))
+    h.turn("chest", "X", -15, keep=True)
+    arm(h, "R", (0.2, -0.3, 0.95), (0.05, -0.2, 1.0), (0.0, -0.2, 1.0))
+    arm(h, "L", (0.4, 0.3, -0.8), (0.2, -0.9, 0.3), (0.1, -0.9, 0.3))
+    h.fingers("R", 90); h.fingers("L", 90)
+    h.turn("head", "X", -25)
+
+
+for _f in (_p_palm_thrust, _p_kneel_bow_aloft, _p_uppercut):
+    k.POSES[_f.__name__[3:]] = _f
+
+
+def ink_splats(center, spread, n=30, r=(0.05, 0.6), m=None, seed=0, name="ink", face_to=(0, -1, 0)):
+    """flat 2D ink-blot splatter: clusters of thin discs facing face_to (from center)"""
+    rnd = random.Random(seed)
+    c = Vector(center)
+    P = []
+    for i in range(n):
+        p = c + Vector([rnd.uniform(-s, s) for s in spread])
+        rr = rnd.uniform(*r)
+        for j in range(rnd.randint(1, 5)):
+            q = p + Vector((rnd.uniform(-1.6, 1.6) * rr, 0, rnd.uniform(-1.6, 1.6) * rr))
+            d = k.disc(f"{name}{i}_{j}", rr * (1.0 if j == 0 else rnd.uniform(0.12, 0.4)), (0, 0, 0), m, seg=20)
+            d.location = q
+            d.rotation_euler = (Vector(face_to) - c).to_track_quat("Z", "Y").to_euler()
+            P.append(d)
+    o = k.join(P, name)
+    o.visible_shadow = False
+    return o
+
+
+def reskin_hero(h, m):
+    """put one material on every mesh the hero rig deforms (skinned meshes are not always its children)"""
+    objs = [o for o in h.rig.children_recursive if o.type == "MESH"]
+    objs += [o for o in bpy.data.objects if o.type == "MESH" and any(md.type == "ARMATURE" and md.object == h.rig for md in o.modifiers)]
+    for o in set(objs):
+        if o.name.startswith("WGT"):
+            continue
+        o.data.materials.clear(); o.data.materials.append(m)
+        for p in o.data.polygons:
+            p.material_index = 0
+
+
+# ------------------------------------------------------------------------------------------------- wave 8 poses
+def _p_arms_wide(h):
+    """defiant open stance: both arms flung wide and a little raised, palms open to the front, chin up"""
+    from moves import arm
+    h.move("foot_ik.L", (0.12, 0, 0)); h.move("foot_ik.R", (-0.12, 0, 0))
+    arm(h, "L", (1.0, -0.15, 0.2), (1.0, -0.25, 0.3), (1.0, -0.3, 0.35))
+    arm(h, "R", (1.0, -0.15, 0.2), (1.0, -0.25, 0.3), (1.0, -0.3, 0.35))
+    h.fingers("L", 5, spread=25); h.fingers("R", 5, spread=25)
+    h.turn("head", "X", 8)
+
+
+k.POSES["arms_wide"] = _p_arms_wide
+
+
+# ------------------------------------------------------------------------------------------------- wave 9 poses
+def _p_dash(h):
+    """full sprint mid-stride: torso pitched forward, front knee high, arms pumping"""
+    from moves import arm
+    h.move("torso", (0, -0.12, -0.1))
+    h.move("foot_ik.L", (0.05, -0.45, 0.35)); h.move("foot_ik.R", (-0.05, 0.55, 0.2))
+    h.turn("chest", "X", 18, keep=True)
+    arm(h, "L", (0.2, 0.5, -0.8), (0.1, -0.6, 0.2), (0.0, -0.7, 0.3))
+    arm(h, "R", (0.2, -0.7, -0.5), (0.1, -0.4, 0.8), (0.0, -0.3, 0.9))
+    h.fingers("L", 70); h.fingers("R", 70)
+    h.turn("head", "X", -12)
+
+
+def _p_seated(h):
+    """enthroned: hips dropped to seat height, knees forward, forearms on the armrests, chin level"""
+    from moves import arm
+    h.move("torso", (0, 0.25, -0.48))
+    h.move("foot_ik.L", (0.12, -0.25, 0)); h.move("foot_ik.R", (-0.12, -0.25, 0))
+    arm(h, "L", (0.35, -0.1, -0.9), (0.2, -0.95, 0.0), (0.1, -1.0, 0.0))
+    arm(h, "R", (0.35, -0.1, -0.9), (0.2, -0.95, 0.0), (0.1, -1.0, 0.0))
+    h.fingers("L", 60); h.fingers("R", 60)
+
+
+def _p_lunge_strike(h):
+    """lunging two-handed overhead strike, sword brought down across the body"""
+    from moves import arm
+    h.move("torso", (0, -0.2, -0.3))
+    h.move("foot_ik.L", (0.25, -0.55, 0)); h.move("foot_ik.R", (-0.25, 0.5, 0))
+    h.turn("chest", "X", 15, keep=True)
+    arm(h, "R", (-0.1, -0.7, 0.7), (-0.3, -0.8, 0.5), (-0.3, -0.85, 0.4))
+    arm(h, "L", (-0.1, -0.7, 0.6), (-0.4, -0.8, 0.45), (-0.4, -0.8, 0.4))
+    h.fingers("R", 85); h.fingers("L", 85)
+    h.turn("head", "X", 5)
+
+
+for _f in (_p_dash, _p_seated, _p_lunge_strike):
+    k.POSES[_f.__name__[3:]] = _f
+
+
+# ------------------------------------------------------------------------------------------------- wave 10 helpers
+def fluted_pillar(loc, h=6.0, r=0.42, m=None, name="fpillar", sections=((0.0, 1.5, 8), (0.18, 1.0, 16), (0.45, 0.9, 32),
+                  (0.7, 1.15, 64), (0.86, 1.35, 16)), amp=0.12, ring=192, steps=60):
+    """lathe-turned star/gear-fluted column (Hoysala style): profile radius x flute count change up the shaft.
+    sections = (z fraction, radius factor, flutes); the profile is interpolated and bulged into turned rings."""
+    import bmesh
+    bm = bmesh.new()
+    rows = []
+    for s in range(steps + 1):
+        f = s / steps
+        i = max(j for j, sec in enumerate(sections) if sec[0] <= f)
+        z0, k0, n0 = sections[i]
+        z1, k1 = (sections[i + 1][0], sections[i + 1][1]) if i + 1 < len(sections) else (1.0, k0)
+        u = (f - z0) / max(1e-6, z1 - z0)
+        rad = r * (k0 + (k1 - k0) * u) * (1 + 0.08 * math.sin(u * math.pi * 3) ** 2)   # turned bulges
+        row = []
+        for t in range(ring):
+            a = 2 * math.pi * t / ring
+            tri = abs(((a * n0 / (2 * math.pi)) % 1.0) - 0.5) * 2      # 0..1 triangle wave: sharp star points
+            rr = rad * (1 - amp + amp * tri)
+            row.append(bm.verts.new((math.cos(a) * rr, math.sin(a) * rr, f * h)))
+        rows.append(row)
+    for a, b in zip(rows, rows[1:]):
+        for t in range(ring):
+            bm.faces.new((a[t], a[(t + 1) % ring], b[(t + 1) % ring], b[t]))
+    bm.faces.new(rows[-1]); bm.faces.new(list(reversed(rows[0])))
+    o = k.mesh_obj(name, bm, m)
+    base = k.box(name + "_base", (r * 3.2, r * 3.2, 0.5), (0, 0, -0.25), m)
+    cap = k.box(name + "_cap", (r * 3.6, r * 3.6, 0.35), (0, 0, h + 0.17), m)
+    o = k.join([o, base, cap], name)
+    o.location = loc
+    return o
+
+
+def wing_swarm(center, spread, n=40, span=(1.0, 3.0), m=None, seed=0, name="swarm", face_to=(0, -1, 0)):
+    """flat bat/wyvern silhouettes (body + two jagged wings) scattered in a volume, roughly facing the camera"""
+    import bmesh
+    rnd = random.Random(seed)
+    P = []
+    for i in range(n):
+        s = rnd.uniform(*span)
+        up = rnd.uniform(0.1, 0.6)
+        bm = bmesh.new()
+        pts = [(0, 0, 0.12), (0.35, 0, 0.2 + up * 0.3), (0.7, 0, 0.35 + up), (1.0, 0, 0.15 + up * 0.6), (0.78, 0, 0.02),
+               (0.6, 0, 0.12), (0.42, 0, -0.04), (0.2, 0, 0.0), (0, 0, -0.15)]
+        V = [bm.verts.new((x * s, 0, z * s)) for x, _, z in pts] + [bm.verts.new((-x * s, 0, z * s)) for x, _, z in pts[1:-1]]
+        bm.faces.new(V[:9]); bm.faces.new([V[0]] + V[9:] + [V[8]])
+        o = k.mesh_obj(f"{name}{i}", bm, m)
+        o.location = Vector(center) + Vector([rnd.uniform(-q, q) for q in spread])
+        d = (Vector(face_to) - o.location).normalized()
+        o.rotation_euler = (-d).to_track_quat("Y", "Z").to_euler()
+        o.rotation_euler.rotate_axis("Y", math.radians(rnd.uniform(-35, 35)))
+        P.append(o)
+    o = k.join(P, name)
+    o.visible_shadow = False
+    return o
+
+
+# ------------------------------------------------------------------------------------------------- wave 11 helpers
+def split_mat(name, clay=(0.78, 0.78, 0.8), lit=(0.03, 0.025, 0.025), rim=(1.0, 0.42, 0.08), rim_strength=6.0,
+              slope=1.0, offset=0.0, rim_power=1.0):
+    """before/after diagonal wipe in one material: screen-space (window) split between a matte clay pass
+    (bottom-right) and a dark sooty final look with a fiery fresnel rim (top-left). lit side where y > slope*x + offset."""
+    m = bpy.data.materials.new(name)
+    nt = m.node_tree
+    for n in list(nt.nodes):
+        nt.nodes.remove(n)
+    out = nt.nodes.new("ShaderNodeOutputMaterial")
+    tc = nt.nodes.new("ShaderNodeTexCoord")
+    sep = nt.nodes.new("ShaderNodeSeparateXYZ")
+    nt.links.new(tc.outputs["Window"], sep.inputs[0])
+    mul = nt.nodes.new("ShaderNodeMath"); mul.operation = "MULTIPLY_ADD"
+    mul.inputs[1].default_value = slope; mul.inputs[2].default_value = offset
+    nt.links.new(sep.outputs["X"], mul.inputs[0])
+    gt = nt.nodes.new("ShaderNodeMath"); gt.operation = "GREATER_THAN"
+    nt.links.new(sep.outputs["Y"], gt.inputs[0]); nt.links.new(mul.outputs[0], gt.inputs[1])
+    c = nt.nodes.new("ShaderNodeBsdfPrincipled")
+    c.inputs["Base Color"].default_value = (*clay, 1); c.inputs["Roughness"].default_value = 0.85
+    l = nt.nodes.new("ShaderNodeBsdfPrincipled")
+    l.inputs["Base Color"].default_value = (*lit, 1); l.inputs["Roughness"].default_value = 0.6
+    lw = nt.nodes.new("ShaderNodeLayerWeight"); lw.inputs["Blend"].default_value = 0.35
+    l.inputs["Emission Color"].default_value = (*rim, 1)
+    pw = nt.nodes.new("ShaderNodeMath"); pw.operation = "POWER"; pw.inputs[1].default_value = rim_power
+    sm = nt.nodes.new("ShaderNodeMath"); sm.operation = "MULTIPLY"; sm.inputs[1].default_value = rim_strength
+    nt.links.new(lw.outputs["Facing"], pw.inputs[0]); nt.links.new(pw.outputs[0], sm.inputs[0])
+    nt.links.new(sm.outputs[0], l.inputs["Emission Strength"])
+    mix = nt.nodes.new("ShaderNodeMixShader")
+    nt.links.new(gt.outputs[0], mix.inputs["Fac"])
+    nt.links.new(c.outputs[0], mix.inputs[1]); nt.links.new(l.outputs[0], mix.inputs[2])
+    nt.links.new(mix.outputs[0], out.inputs["Surface"])
+    return m
+
+
+def split_emission(name, a=(0.55, 0.62, 0.72), b=(0.06, 0.02, 0.015), sa=1.0, sb=1.0, slope=1.0, offset=0.0):
+    """emission-only backdrop with the same window-space diagonal split (a = clay side, b = lit side)"""
+    m = bpy.data.materials.new(name)
+    nt = m.node_tree
+    for n in list(nt.nodes):
+        nt.nodes.remove(n)
+    out = nt.nodes.new("ShaderNodeOutputMaterial")
+    tc = nt.nodes.new("ShaderNodeTexCoord")
+    sep = nt.nodes.new("ShaderNodeSeparateXYZ")
+    nt.links.new(tc.outputs["Window"], sep.inputs[0])
+    mul = nt.nodes.new("ShaderNodeMath"); mul.operation = "MULTIPLY_ADD"
+    mul.inputs[1].default_value = slope; mul.inputs[2].default_value = offset
+    nt.links.new(sep.outputs["X"], mul.inputs[0])
+    gt = nt.nodes.new("ShaderNodeMath"); gt.operation = "GREATER_THAN"
+    nt.links.new(sep.outputs["Y"], gt.inputs[0]); nt.links.new(mul.outputs[0], gt.inputs[1])
+    ea = nt.nodes.new("ShaderNodeEmission"); ea.inputs[0].default_value = (*a, 1); ea.inputs[1].default_value = sa
+    eb = nt.nodes.new("ShaderNodeEmission"); eb.inputs[0].default_value = (*b, 1); eb.inputs[1].default_value = sb
+    mix = nt.nodes.new("ShaderNodeMixShader")
+    nt.links.new(gt.outputs[0], mix.inputs["Fac"])
+    nt.links.new(ea.outputs[0], mix.inputs[1]); nt.links.new(eb.outputs[0], mix.inputs[2])
+    nt.links.new(mix.outputs[0], out.inputs["Surface"])
+    return m
+
+
+# ------------------------------------------------------------------------------------------------- wave 12 helpers
+def bake_hero(h):
+    """freeze a posed hero into static meshes (world space, origin at the rig's feet) so it can be shown several times
+    without loading more rigs (turnarounds, crowds of the same hero). Returns a list of mesh datablocks."""
+    bpy.context.view_layer.update()
+    dg = bpy.context.evaluated_depsgraph_get()
+    objs = [o for o in h.rig.children_recursive if o.type == "MESH"]
+    objs += [o for o in bpy.data.objects if o.type == "MESH" and any(md.type == "ARMATURE" and md.object == h.rig for md in o.modifiers)]
+    base = h.rig.matrix_world.translation.copy()
+    out = []
+    for o in set(objs):
+        if o.name.startswith("WGT") or o.hide_render:
+            continue
+        me = bpy.data.meshes.new_from_object(o.evaluated_get(dg), preserve_all_data_layers=True, depsgraph=dg)
+        me.transform(Matrix.Translation(-base) @ o.matrix_world)
+        out.append(me)
+    return out
+
+
+def place_baked(meshes, loc, face=0.0, name="baked", scale=1.0):
+    """an empty at loc/face holding one linked object per baked mesh (shares the mesh data)"""
+    root = bpy.data.objects.new(name, None)
+    bpy.context.scene.collection.objects.link(root)
+    for i, me in enumerate(meshes):
+        o = bpy.data.objects.new(f"{name}_{i}", me)
+        bpy.context.scene.collection.objects.link(o)
+        o.parent = root
+    root.location = loc
+    root.rotation_euler = (0, 0, math.radians(face))
+    root.scale = (scale, scale, scale)
+    return root

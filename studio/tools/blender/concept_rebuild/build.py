@@ -31,10 +31,26 @@ import fcntl  # noqa: E402
 SLOTS = int(os.environ.get("RENDER_SLOTS", "2"))     # renders allowed at once on this box (RAM: heroes ~3 GB each)
 
 
+MIN_FREE_GB = float(os.environ.get("RENDER_MIN_FREE_GB", "7"))
+
+
+def _mem_free_gb():
+    try:
+        for line in open("/proc/meminfo"):
+            if line.startswith("MemAvailable:"):
+                return int(line.split()[1]) / 1e6
+    except OSError:
+        pass
+    return 99.0
+
+
 class render_slot:
     """file-lock semaphore so several agents can share the 4-core / 15 GB cloud box"""
     def __enter__(self):
         while True:
+            if _mem_free_gb() < MIN_FREE_GB:       # another agent's two-hero scene is using the RAM
+                time.sleep(5)
+                continue
             for i in range(SLOTS):
                 f = open(f"/tmp/concept_render_slot_{i}.lock", "w")
                 try:
@@ -100,7 +116,10 @@ def run(cid, samples=None, scale=100, out=OUT, skip_check=False, check_only=Fals
             result["vs_old_frame"] = similarity.score(png, t["old_frame"])
     result["target_cell"] = getattr(mod, "TARGET_CELL", None)
     if result["target_cell"] and t.get("ref_sheet"):
-        result["vs_target_cell"] = similarity.score_cell(png, t["ref_sheet"], tuple(result["target_cell"]))
+        try:
+            result["vs_target_cell"] = similarity.score_cell(png, t["ref_sheet"], tuple(result["target_cell"]))
+        except ValueError as e:                 # TARGET_CELL off the grid: say so instead of scoring 0
+            result["vs_target_cell"] = dict(score=None, note=str(e))
     if not skip_check:
         result["checklist"] = check.score(getattr(mod, "CHECKLIST", []), result["coverage"])
         result["auto_pass"] = sum(1 for c in result["checklist"] if c["auto"] == "pass")

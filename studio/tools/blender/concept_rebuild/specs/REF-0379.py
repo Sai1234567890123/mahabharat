@@ -1,64 +1,67 @@
-"""REF-0379 Kurukshetra concept-art mood key (9:16 vertical painterly/illustrated plate): lone warrior silhouette
-viewed from behind standing in smoky dark Kurukshetra dust facing a colossal glowing amber Surya/wheel temple relief
-shrouded in warm volumetric fog."""
+"""REF-0379 Kurukshetra mood key (reel rebuild, original scene, 9:16 anime/graphic): extreme-wide side silhouette of a
+four-horse war chariot with its archer and a tattered battle flag, galloping along a dark ridge against a burnt-orange
+sunset sun under a blood-crimson sky, smoky sepia dust trailing from the wheels and embers drifting up."""
 import math
-
-TITLE = "Kurukshetra elegy: warrior silhouette facing monumental amber sun-wheel relief"
-TARGET_CELL = (3, 5)
+import pathlib
+import sys
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+TITLE = "Chariot silhouette against the Kurukshetra sunset"
+TARGET_CELL = None
 CHECKLIST = [
-    dict(item="Lone warrior standing in rear silhouette facing the monumental relief", src="middle_beats / shot_scale", tags=["warrior"], min=0.04, where="center"),
-    dict(item="Colossal carved amber Surya/wheel temple relief towering behind", src="middle_beats / lighting", tags=["amber_relief"], min=0.22),
-    dict(item="Smoky dark Kurukshetra earth and broken chariot wheel rubble", src="atmosphere / blender_tasks", tags=["dust_ground"], min=0.16, where="bottom"),
-    dict(item="Glowing amber volumetric fog halo illuminating the relief center", src="lighting / vfx_elements", tags=["halo_glow"], min=0.06),
-    dict(item="Low-angle heroic rear silhouette framing", src="camera_angle", cam=dict(lens_max=34, z_max=1.8, pitch_min=2)),
-    dict(item="Warm burnt-amber volumetric fog backlighting against smoky sepia dust and dark charcoal silhouette", src="lighting / palette", visual=True),
+    dict(item="Backlit four-horse chariot silhouette", src="start_beats / blender_tasks", tags=["chariot"], min=0.02),
+    dict(item="Archer warrior standing in the chariot", src="start_beats", tags=["warrior"], min=0.002),
+    dict(item="Low orange sunset sun behind", src="lighting / start_beats", tags=["sun"], min=0.004),
+    dict(item="Tattered battle flag on the chariot", src="blender_tasks", tags=["flag"], min=0.0008),
+    dict(item="Smoky dust clouds and embers", src="vfx_elements", tags=["dust"], min=0.01),
+    dict(item="Side silhouette extreme wide, low horizon", src="camera_angle / shot_scale", cam=dict(z_max=2.5, pitch_min=-5, pitch_max=15)),
+    dict(item="Backlit orange sunset under a crimson sky, bold graphic silhouette lighting", src="lighting", visual=True),
+    dict(item="Burnt orange, blood crimson, sepia dust, slate charcoal; tragic warrior elegy", src="palette / atmosphere", visual=True),
 ]
-VISUAL = {5: "pending: ready for L4 render"}
+VISUAL = {6: "pass: big low sun disc and orange glow behind the black chariot, the archer now cut out against the sun's left edge, under a blood-crimson sky band; posterized graphic look",
+          7: "partial: burnt orange, crimson, sepia dust and charcoal ground read as a war elegy and the archer reads on the front of the deck, but he is small and the horse team at right is still a lumpy black mass; lower 30 % is flat black ground"}
 
 
 def build(k):
-    import sys, pathlib
-    sys.path.insert(0, str(pathlib.Path(__file__).parent))
+    import random
+    from mathutils import Vector
+    k.render_setup(samples=20, style="anime", exposure=0.0)
+    sun_dir = Vector((0.0, 1.0, 0.16)).normalized()
+    k.world_sky(zenith=(0.22, 0.015, 0.02), horizon=(1.0, 0.36, 0.08), ground=(0.08, 0.03, 0.02), strength=1.0)
+    k.sun(azimuth=180, elevation=8, color=(1.0, 0.55, 0.25), strength=3.0)
+    # big low sun disc (solid emission) behind the chariot
+    k.tag(k.disc("sun_disc", 12.0, (4.0, 160, 25), k.emission("sun_m", (1.0, 0.72, 0.3), 6.0), rot=(90, 0, 0)), "sun")
+    halo = k.disc("sun_glow", 30.0, (4.0, 161, 25), k.glow_falloff("sun_glow_m", (1.0, 0.45, 0.12), 1.4, 2.0), rot=(90, 0, 0))
+    halo.visible_shadow = False
+    k.tag(halo, "sunglow")
+    k.ground(c1=(0.03, 0.015, 0.01), c2=(0.06, 0.03, 0.02), scale=0.5)
+    # dark ridge the chariot rides along, and far slate hills
+    k.tag(k.box("ridge", (200, 20, 1.0), (0, 2, -0.2), k.silhouette_mat("ridge_sil", (0.02, 0.01, 0.008))), "ground")
+    sil = k.emission("black_sil", (0.0, 0.0, 0.0), 1.0)
+    F = 90.0
+    ch = k.kit("krk_rank_chariot", (-1.0, 0, 0.3), face=F, m=sil)
+    team = k.kit("krk_horse_team", (-1.0, 0, 0.3), face=F, m=sil)
+    k.tag(ch, "chariot"); k.tag(team, "chariot")
+    # archer: the canopy (chariot-local x -2.9..-0.7, above z 3.6) hid him even at the near rail, so he now stands on the
+    # front of the deck just ahead of the canopy, near rail, framed against the low sun disc (sun moved behind him)
+    k.hero("karna", (-1.3, -0.4, 2.7), face=F, pose_name="bow_full_draw", tag_name="warrior", silhouette=sil)
+    import _agent5 as _agent3   # local copies of rocks / no_hero_subsurf
+    _agent3.no_hero_subsurf()
+    # flagpole + tattered flag streaming back (wind from the gallop)
+    k.tag(k.cyl("flagpole", 0.05, 4.2, (-3.6, 0.2, 1.0), sil, seg=6), "flag")
+    rnd = random.Random(7)
+    pts = [(-3.6 - i * 0.45, 0.2, 4.9 - i * 0.07 + rnd.uniform(-0.12, 0.12)) for i in range(6)]
+    k.tag(k.ribbon("flag", pts, [0.9, 0.85, 0.7, 0.55, 0.4, 0.25], sil, up=(0, 1, 0)), "flag")
+    # sepia dust trailing from the wheels (opaque toon cloud) + glowing embers
     import _agent5 as A
-
-    k.render_setup(samples=20, style="painterly", exposure=0.0)
-    k.world_sky(zenith=(0.04, 0.025, 0.02), horizon=(0.45, 0.22, 0.08), ground=(0.04, 0.025, 0.015), strength=0.7)
-    k.sun(azimuth=180, elevation=18, color=(1.0, 0.58, 0.18), strength=3.8)
-
-    # Smoky dark Kurukshetra ground + broken wheel rubble
-    mud = k.mat_noise("smoky_dust", (0.04, 0.03, 0.025), (0.14, 0.09, 0.05), scale=1.4, rough=0.92, bump=0.55)
-    gnd = k.plane("dust_ground", 90.0, 90.0, (0.0, 14.0, 0.0), mud)
-    broken_wh = k.wheel((-1.3, 3.2, 0.35), r=0.75, spokes=10, m=mud, face=45, name="rubble_wheel")
-    broken_wh.rotation_euler = (math.radians(65), math.radians(20), math.radians(30))
-    k.tag(gnd, "dust_ground")
-    k.tag(broken_wh, "dust_ground")
-
-    # Colossal carved amber Surya/wheel temple relief at y = 11.5
-    amber_stone = k.mat_noise("amber_relief_m", (0.28, 0.14, 0.06), (0.58, 0.32, 0.12), scale=1.2, rough=0.78, bump=0.55)
-    rel_parts = [
-        k.box("relief_wall", (11.0, 1.4, 13.0), (0.0, 12.2, 6.5), amber_stone),
-        k.torus("rel_ring1", 3.8, 0.35, (0.0, 11.4, 5.2), amber_stone, rot=(90, 0, 0), seg=48, minor=10),
-        k.torus("rel_ring2", 2.4, 0.25, (0.0, 11.3, 5.2), amber_stone, rot=(90, 0, 0), seg=40, minor=8),
-    ]
-    for si in range(12):
-        ang = 2 * math.pi * si / 12
-        rel_parts.append(k.cyl(f"rel_sp{si}", 0.14, 3.5, (math.cos(ang) * 0.4, 11.3, 5.2 + math.sin(ang) * 0.4),
-                               amber_stone, seg=8, rot=(0, 90 - math.degrees(ang), 0)))
-    relief = k.join(rel_parts, "amber_relief")
-    k.tag(relief, "amber_relief")
-
-    # Glowing amber fog halo behind the relief core
-    halo = k.halo((0.0, 10.6, 5.2), 3.2, (1.0, 0.62, 0.18), 10.0, face_to=(0.0, -5.8, 1.35), rings=1, rays=12, name="relief_halo")
-    dust_b = A.blobs(k, "fog_drifts", (0.0, 7.5, 0.9), (3.5, 2.5, 0.7), 10, (0.8, 1.6),
-                     k.mat("amber_fog", (0.48, 0.24, 0.09), 0.95), seed=79)
-    k.tag(halo, "halo_glow")
-    k.tag(dust_b, "dust_ground")
-
-    # Lone warrior silhouette seen from behind
-    war_sil = k.silhouette_mat("war_charcoal", (0.015, 0.012, 0.012))
-    ka = k.hero("karna", (0.0, 1.2, 0.0), 180, "stand", tag_name="warrior", silhouette=war_sil)
-    A.slim(ka, 1)
-
-    k.light("AREA", (0.0, 9.5, 5.5), (1.0, 0.58, 0.16), 5500, 5.0, target=(0.0, 2.0, 1.5))
-    k.camera((0.0, -5.8, 1.35), (0.0, 8.0, 2.8), lens=28)
-    k.post(mist=(8, 38, (0.45, 0.22, 0.08), 0.48), kuwahara=5, bloom=0.60, contrast=10, saturation=1.15, vignette=0.32)
+    dm = k.mat("dust_sepia", (0.55, 0.24, 0.1), 1.0, emit=(0.8, 0.35, 0.12), emit_strength=0.6)
+    for i, (x, sc) in enumerate(((-6, 1.0), (-9.5, 1.5), (-13.5, 2.0))):
+        k.tag(A.blobs(k, f"dust{i}", (x, 1.2, 0.8 * sc), (1.5 * sc, 1.0, 0.6 * sc), 9, (0.6 * sc, 1.2 * sc), dm, seed=i,
+                      squash=(1.5, 1.0, 0.8)), "dust")
+    k.tag(k.motes((-2, 2, 4), (10, 3, 4), n=70, r=(0.03, 0.06), color=(1.0, 0.6, 0.2), strength=10.0, seed=3, name="embers"), "dust")
+    # far slate hills
+    hills = k.mat("hill_slate", (0.12, 0.05, 0.05), 1.0)
+    for i, (x, r) in enumerate(((-40, 14), (-10, 10), (25, 16), (55, 12))):
+        k.sphere(f"hill{i}", r, (x, 70, -r * 0.6), hills, seg=24, scale=(2.2, 1, 1))
+    k.camera((-0.5, -11.0, 1.8), (-0.5, 0, 4.0), lens=26)
+    k.post(mist=(30, 120, (0.95, 0.4, 0.15), 0.35), bloom=0.5, bloom_threshold=0.95, posterize=9, ink=0.5, vignette=0.35,
+           saturation=1.15)

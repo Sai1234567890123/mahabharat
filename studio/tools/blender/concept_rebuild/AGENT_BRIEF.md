@@ -93,7 +93,88 @@ research text and its original, then score it. 722 targets: 392 concepts (CON-xx
 - Props/VFX: `k.wheel`, `k.sword`, `k.arrow`, `k.bow`, `k.halo(center, r, color, face_to=cam_loc, rays=12)`,
   `k.shock_rings`, `k.motes`, `k.light_rays` (cheap fake shafts), `k.smear` (anime blade arc).
 - Materials: `k.mat`, `k.mat_noise`, `k.emission`, `k.glow_falloff`, `k.silhouette_mat`, `k.set_mat`.
+- Gotchas: `k.cyl` puts its BASE at loc (not the centre). `k.tag` keeps one tag per object (last call wins).
+  Sheets cut into 9:16 cells; for 16:9 or sideways reels pick the cell by eye and treat its score as rough.
 - Camera: `k.camera(loc, look_at, lens, roll, dof_target, fstop, shift)`. Tag with `k.tag(obj, "name")`.
 
 ## Final message to the lead (short)
 Per target: id, auto pass x/y, vs_target_cell (and old_vs_reel), one line on what still differs. Then kit bugs.
+
+## Traps found in wave 6 (11 Dec)
+- `k.cyl` puts `loc` at the base, growing up +Z. `k.tree` returns a tuple (tag its first object). `k.grass` and
+  `k.city_blocks` take a 2-tuple centre. `k.bow` puts the grip 0.18*h from `loc` along local X.
+- `k.displace` adds a level-1 Subdivision that shrinks a plain `k.box`: use it on dense meshes only.
+- `kit(..., m=)` re-skins the whole mesh (the war elephant loses its gold howdah).
+- `k.hero` scales after its view-layer update: call `bpy.context.view_layer.update()` before `head_point()`.
+- `moves.arm` mirrors x for the right arm (positive x = outward on both arms).
+- check.py regions: `bottom` and `lower_third` exist, `lower_half` does not. A multi-tag item applies `min` per tag.
+- An AREA light in view renders as a black square; a dome sphere around the scene blocks the world light.
+- Bloom + posterize bands big glows into rainbow rings in anime style.
+- Wait on a build by PID (`kill -0`), not `pgrep -f "build.py X"` (it matches itself).
+- The 4-core, 15 GB box OOM-killed builds with 5 agents; keep one rigged hero per scene and 2 render slots.
+
+## Traps found in wave 7 (12 Dec)
+- check.py fix: a tag that mixes solids and see-through glows now keeps whichever pass covers more (it used to
+  keep only the glows). Still best to give glows their own tag.
+- `k.displace` on a scaled object multiplies the push by the scale: bake the scale into the mesh first.
+- `k.arch` adds thickness upward from the arc, so a camera below a bridge deck can't see who stands on it.
+- `k.hero` takes `face=`, not `face_deg`. `k.wheel(face=0)` is vertical; rotate it to lay it flat.
+- `k.hero(..., silhouette=m)` with anime post renders pale grey: use a black emission material instead.
+- `build.py --check-only` re-scores the old PNG without marking it stale: render again before calling a target done.
+- Keep glow_falloff strength around 1 to 1.6 (5+ blows out), thin emissive bolts at w >= 0.12 under ink + posterize.
+- QA (`qa_concept_rebuild.py`) fails a spec with more than 8 checklist items or a VISUAL key that is not a
+  visual=True item: keep 5 to 8 items, and put notes about lowered mins in a `#` comment, not in VISUAL.
+
+## Traps found in wave 8 (12 Dec)
+- `k.light_rays` returns a list: tag each element. Aimed at the camera it blows out into a blob.
+- `k.fern_card` default rot lays it flat: use `rot=(0, 0, z)` to stand it up. `k.cyl` rims are capped discs (use `k.torus`).
+- `k.cyl` with `rot` then `obj.scale` skews: bake the rotation first. `world_sky(glow_size=...)` above 0.015 gives a huge pale sun.
+- Chariot decks hide heroes: `krk_arjuna_chariot` deck z ~1.07 with panels to 2.2-2.8 m; `krk_rank_chariot` deck z ~2.4
+  under a canopy. Put the hero at the near rail and frame from near-side with a longer lens, or stand him on the ground.
+- `k.hero("krishna")` renders warm skin and a red/saffron costume; re-skin if the shot needs blue skin.
+- `k.hero(..., tag_name=)` tags the rig directly. Ink-hatch materials are emission-only and ignore lights.
+
+## Traps found in wave 9 (12 Dec)
+- `k.ground()` sits at z=0 and z-fights any floor whose top is at z=0 (the floor renders black): lower one of them.
+- A camera inside a `glow_falloff` fog sphere turns the whole frame one colour; glow spheres seen face-on read as flat discs.
+- Posterize turns `k.light_rays` grey-khaki; keep ray widths 0.1-0.45. Gold metal scenes need about a tenth of the usual light energy.
+- The `seated` pose shifts the torso along the rig's local +Y: put the hero ~0.5 m in front of a throne back.
+- Cliffs: a dense sphere with its scale baked in, then `k.displace`, beats `k.mountains` or a faceted cylinder.
+- Text: Blender does no Devanagari shaping; pick words without conjuncts or pre-base matras.
+- The sanity check calls a deliberate white canvas a "white void floor"; give the lower third a dark element.
+- Render slots are not first-in-first-out, and `--check-only` waits in the same queue.
+
+## Traps found in wave 10 (12 Dec)
+- Hero rigs have no separate skin material (`Material_0_detail` bakes skin and costume together). Blue Krishna needs a
+  hue shift on the whole texture (HueSaturation node) or `_agent1.tint_hero`; say so in VISUAL.
+- `k.shock_rings` adds a wide soft torus under each ring that reads as a milky band from low or close cameras.
+- `k.torus(rot, scale)` and `k.cyl(rot, scale)` scale on local axes after rotating: bake rotation first.
+- `k.mountains` ignores the z of `center`. `k.mat_noise` paving under a strength-5 sun washes to near white.
+- No `#` comment inside a CHECKLIST `dict(...)` before its trailing comma (syntax error).
+
+## Traps found in wave 11 (12 Dec)
+- `k.halo` seen face-on renders as a solid filled disc; in dark scenes use thin emission rings instead.
+- A camera outside a cave or dome shell renders black; in a 9:16 `k.hall` the side-wall windows fall outside the frame.
+- Hero objects have no `head_point()`: use `(h.rig.matrix_world @ h.pb["head"].matrix).translation`.
+- Anime style: emission above ~3 clips to grey-white; thin speed-line ribbons go dark under ink.
+- Low chariot shots: the front horse pair hides the charioteer.
+- A 120 m AREA light glares in a shiny ocean (use a small SPOT). `k.mountains` snow goes black under backlight.
+
+## Traps found in wave 12 (12 Dec)
+- `k.box` puts `loc` at the centre (`k.cyl` at the base). `k.stepwell` from above is a solid slab: build open rings.
+- 9:16 at 50 mm is ~40 deg vertical: near-camera cards must sit within ~0.36 x distance of camera height.
+- A `glow_falloff` sphere around a hero becomes a solid egg; use thin emissive ribbons for auras.
+- Dark grids under a spot still show a specular hot-spot: roughness 1, Specular IOR Level 0.
+- Glossy displaced ocean planes show big faceted reflections: use bump on a rougher material.
+- The "render Xs" time in build output can be tiny for simple scenes or queued jobs: check the PNG's mtime.
+- `_agent2.bake_hero` + `place_baked` repeat one posed rig as static meshes (turnarounds, crowds) within the one-rig rule.
+
+## Traps found in wave 14 (12 Dec)
+- `k.hero(pose_name="bow_full_draw")` has no bow: attach one with `_agent1.drawn_bow`. The archer shoots along the
+  hero's +X (face=0 fires to screen right for a camera at -Y; face~90 fires down +Y).
+- `tint_hero(blend="COLOR")` with grey does not desaturate: use `blend="SATURATION"`.
+- `k.light_rays` aimed down at a subject in 9:16 merges into a pale arrow: use flat glow ribbons behind the figure.
+- `krk_horse_team` reaches ~4 m behind its origin; in 9:16 a team and a deck hero rarely fit together.
+- Box-built arena tiers seen from near ground read as one wall. Eyes/ribs placed on a body surface sit inside it in the ID pass.
+- `k.mesh_obj` takes a bmesh. Upright text: height is `scale.y`. Orthographic cameras work (`cam.data.type = "ORTHO"`).
+- With 5 agents the box still OOM-kills builds: queue one rigged-hero build per agent at a time.

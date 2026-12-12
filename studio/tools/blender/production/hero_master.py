@@ -10,9 +10,13 @@ plus face_rig.py's 77 face keys) and turns it into one master file:
    palm and thumb are kept, new fingers (elliptic sections, knuckle and pad bulges, tapered tips, webs between the
    finger roots) are lofted along the new bones, and the union is voxel remeshed and smoothed into one watertight hand.
    Weights: each finger segment rides its own bone with soft blends across the joints, the palm rides the hand and palm
-   bones, the wrist blends into the forearm under the bracer (at most 4 influences). The colour and metal/rough maps
-   are baked from the old lump (so the hand keeps its painted texture), the skin tone is matched to the forearm, nails
-   are painted in, and the hands join the body mesh with the body's own skin material (a copy using the hand maps).
+   bones, the wrist blends into the forearm under the bracer (at most 4 influences). The thumb gets anatomical lengths
+   and its rest joints and rolls are solved (solve_thumb) so that anim_library's thumb curl, the same angle about X at
+   all three joints, wraps it across the front of the closed fingers (50 degrees in a fist or bow grip) and stays out
+   of the fingers and palm on the way. The colour is painted procedurally in object space and baked to the new UVs
+   (the forearm's tone and mottling, darker joints, lighter palm, warmer tips, nails; nothing is transferred from the
+   old lump, whose seams and bracer paint came across as streaks), the metal/rough map is plain skin (no metal), and
+   the hands join the body mesh with the body's own skin material (a copy using the hand maps).
 2. Dhoti. In a deep lunge the cloth between the legs was pulled by near-binary left/right weights and tore into a
    few edges stretched 10-100x. Now the leg share of every vertex between the legs is split left/right by a harmonic
    field over the mesh (fixed on the outer half of each leg, smooth across whatever cloth bridges the legs, so separate
@@ -25,17 +29,20 @@ plus face_rig.py's 77 face keys) and turns it into one master file:
 4. Animation. anim_library.py's main() is called on the refined file (not copied), so the master carries the body rig,
    the face emotions and all 38 clips (one Action each, NLA reel).
 5. Checks. A before/after sheet (the original hero vs the master: fist, bow grip, a lunge, a face close-up, surface
-   detail), an MP4 of bow_draw plus emote_rage at 480 px, numbers in the report, and qa.py on the master.
+   detail), a hands close-up sheet of the master (fist and bow grip from the front, the thumb side and the palm side),
+   an MP4 of bow_draw plus emote_rage at 480 px, numbers in the report (fingertip and thumb-tip distances to the skin),
+   and qa.py on the master.
 
   python3 -I hero_master.py FACE.blend NAME [--before HERO.blend] [--high GLB ...] [--out DIR]
-                            [--stage all|geo|anim|checks] [--geo GEO.blend] [--master MASTER.blend]
+                            [--stage all|geo|anim|checks|hands] [--geo GEO.blend] [--master MASTER.blend]
 
   FACE.blend  the stage-4 face rig output, e.g. /mnt/project-files/production_assets/karna/karna_face.blend
   NAME        asset id (KARNA): objects <NAME>_body, <NAME>_head, <NAME>_rig; files in lower case
   --before    the hero file for the "before" row (default: cast/<name>/model/rig/<name>_hero_v4.blend, else FACE.blend)
   --high      TRELLIS mesh(es) to bake detail from (default: <name>_front_v3_1536_s2.glb then <name>_web_front_1536.glb
               from cast/<name>/model/trellis_out/; the first that lines up is used)
-  --stage     run one part only (geo writes the scratch geo file, anim needs --geo, checks needs --master)
+  --stage     run one part only (geo writes the scratch geo file, anim needs --geo, checks needs --master; hands renders
+              a quick hand close-up sheet of --master, else of the geo file, into the scratch folder)
 
 Outputs (OUT = /mnt/project-files/production_assets/<name>/, never over an existing file, never into git):
   OUT/<name>_master.blend   body + hands + dhoti helpers + normal map, Rigify rig, 77 face keys, every clip
@@ -43,7 +50,8 @@ Outputs (OUT = /mnt/project-files/production_assets/<name>/, never over an exist
                             every clip as a glTF animation
   OUT/<name>_master.json    report: what changed, measured numbers, clip list, timings
   OUT/textures/<name>_master_{body_N,hands_BC,hands_MR}.png
-  OUT/checks/<name>_master_before_after.jpg, OUT/checks/<name>_master_bow_rage.mp4, OUT/qa/<name>_master_qa.*
+  OUT/checks/<name>_master_before_after.jpg, OUT/checks/<name>_master_hands.jpg, OUT/checks/<name>_master_bow_rage.mp4,
+  OUT/qa/<name>_master_qa.*
 Scratch: /tmp/prod/master/<name>/ (geo file, anim_library's own outputs, render frames).
 """
 import json, math, os, pathlib, shutil, subprocess, sys, time
@@ -64,16 +72,19 @@ import common
 REPO = HERE.parents[3]
 T0 = time.time()
 FINGERS = ["f_index", "f_middle", "f_ring", "f_pinky"]
-FAN = {"f_index": -5.0, "f_middle": -1.0, "f_ring": 2.5, "f_pinky": 7.0}          # degrees toward the pinky side
+FAN = {"f_index": -3.0, "f_middle": -0.5, "f_ring": 1.5, "f_pinky": 4.5}          # degrees toward the pinky side
 REST_CURL = (6.0, 9.0, 7.0)                                                          # relaxed bend per joint, degrees
-KNUCKLE_SPAN = 0.84                                                                  # share of the knuckle row width kept
+KNUCKLE_SPAN = 0.80                                                                  # share of the knuckle row width kept
 LEN_K = {"f_index": 0.93, "f_middle": 1.0, "f_ring": 0.96, "f_pinky": 0.76}        # finger length / middle finger
 SEG_FR = (0.45, 0.30, 0.25)                                                          # proximal, middle, distal phalanx
 HALF_W = {"f_index": 0.0098, "f_middle": 0.0101, "f_ring": 0.0094, "f_pinky": 0.0081}   # at the knuckle, 0.104 m palm
 VOXEL = 0.0013
 DHOTI_FIX = 0.01                                                                     # leg owns the cloth past its centre + this (m)
 DHOTI_HELPER = 0.55                                                                  # skirt helper share at the middle of a bridge
-THUMB_TUCK = -0.25                                                                   # thumb curl plane: share toward the back of the hand
+THUMB_LEN = (0.47, 0.34, 0.25)                                                       # thumb metacarpal, proximal, distal / middle finger
+THUMB_FIST = 50.0                                                                    # thumb curl per joint the clips use in a fist
+FIST_POSES = ((90, 50, 1.0), (82, 50, 0.7), (92, 50, 0.5), (88, 45, 0.6))            # (finger curl, thumb curl, weight)
+THUMB_SWEEP = ((65, 40), (75, 40), (30, 30), (28, 15), (45, 25), (10, 10), (20, 5), (90, 55), (0, 0), (60, 30))
 HAND_DECIMATE = 0.4                                                                  # remeshed hand faces kept
 THREADS = int(os.environ.get("MASTER_THREADS", "3"))
 
@@ -161,7 +172,147 @@ def all_deform_names(o):
     return [g.name for g in o.vertex_groups]
 
 
-# ==== 1a. finger bones: re-fit and regenerate =================================================================================
+# ==== 1a. finger bones: re-fit and regenerate ================================================================================
+def _rx(a):
+    c, s = math.cos(a), math.sin(a)
+    return np.array([[1, 0, 0], [0, c, -s], [0, s, c]])
+
+
+def _frames(pts, zhint):
+    """bone frames (columns x, y, z) along a chain, z = zhint made perpendicular"""
+    Ms = []
+    for k in range(len(pts) - 1):
+        y = pts[k + 1] - pts[k]; y = y / np.linalg.norm(y)
+        z = zhint - y * (zhint @ y); z /= np.linalg.norm(z)
+        Ms.append(np.stack([np.cross(y, z), y, z], 1))
+    return Ms
+
+
+def pose_chain(head, Ms, Ls, deg):
+    """joint positions of a connected 3-bone chain whose bones each turn `deg` about their own X (as Poser.fingers does)"""
+    pts = [np.asarray(head)]; P = None; R = _rx(math.radians(deg))
+    for k in range(len(Ms)):
+        P = Ms[k] @ R if k == 0 else P @ Ms[k - 1].T @ Ms[k] @ R
+        pts.append(pts[-1] + P[:, 1] * Ls[k])
+    return np.array(pts), P
+
+
+def solve_thumb(F, scale):
+    """thumb rest joints and bone Z axes so that anim_library's thumb curl (the same angle at all three joints, about X)
+    wraps the thumb across the front of the closed fingers: at 50 degrees with the fingers at 82-92 the IP joint sits on
+    the index finger's middle phalanx and the distal phalanx lies across toward the middle finger; on the way there
+    (the clips' other finger/thumb mixes) it stays out of the fingers and the palm. Lengths are anatomical (share of the
+    middle finger), the CMC joint stays where TRELLIS put it, and the rest directions stay near the TRELLIS thumb."""
+    w, hy, hx, palm = F["w"], F["hy"], F["hx"], F["palm"]
+    old = F["old"]["thumb"]
+    Lt = np.array(THUMB_LEN) * F["mid"]
+    od = np.diff(old, axis=0); od /= np.linalg.norm(od, axis=1, keepdims=True)
+    RF, RT = 0.0088 * scale, 0.0095 * scale
+    fing = {}
+    for f in FINGERS:
+        pts = F["new"][f]; Ms = _frames(pts, palm); Ls = np.linalg.norm(np.diff(pts, axis=0), axis=1)
+        fing[f] = (pts, Ms, Ls)
+    curls = sorted({c for c, _, _ in FIST_POSES} | {c for c, _ in THUMB_SWEEP})
+    fists = {c: {f: pose_chain(v[0][0], v[1], v[2], c)[0] for f, v in fing.items()} for c in curls}
+    pc = (w + F["new"]["f_middle"][0]) / 2
+    tg = {}
+    for c, _, _ in FIST_POSES:
+        mids = []
+        for f in ("f_index", "f_middle"):
+            ch = fists[c][f]; m = (ch[1] + ch[2]) / 2; y = ch[2] - ch[1]; y /= np.linalg.norm(y)
+            n = m - pc; n -= y * (n @ y); n /= np.linalg.norm(n)                  # the outer side of the middle phalanx
+            mids.append(m + n * (RF + RT))
+        T2 = mids[0] - hx * 0.004 * scale
+        dT = mids[1] - T2; dT /= np.linalg.norm(dT)
+        tg[c] = (T2, dT)
+    # the thumb's MCP joint against the palm side of the index metacarpal (no hole between the thumb and the index)
+    k_i = F["new"]["f_index"][0]
+    T1 = k_i - hy * 0.030 * scale - hx * 0.012 * scale + palm * 0.014 * scale
+    fseg = {c: np.concatenate([np.stack([fists[c][f][k], fists[c][f][k + 1]]) [None] for f in FINGERS for k in range(3)]) for c in curls}
+
+    def rest(p):
+        j = [old[0] + 0.01 * scale * p[9:12]]; Ms = []
+        for k in range(3):
+            a = np.cross(od[k], hy); a /= np.linalg.norm(a); b = np.cross(od[k], a)
+            d = od[k] + a * p[3 * k] + b * p[3 * k + 1]; d /= np.linalg.norm(d)
+            j.append(j[-1] + d * Lt[k])
+            z0 = hx - d * (hx @ d); z0 /= np.linalg.norm(z0)
+            ang = p[3 * k + 2]
+            z = z0 * math.cos(ang) + np.cross(d, z0) * math.sin(ang)
+            Ms.append(np.stack([np.cross(d, z), d, z], 1))
+        return np.array(j), Ms
+
+    def pen_fingers(P, c):
+        S = fseg[c]; a = S[:, 0][None]; ab = (S[:, 1] - S[:, 0])[None]
+        t = np.clip(np.einsum("ijk,ijk->ij", P[:, None] - a, ab) / np.einsum("ijk,ijk->ij", ab, ab), 0, 1)
+        dd = np.linalg.norm(P[:, None] - (a + t[..., None] * ab), axis=2).min(1)
+        return np.clip(RF + RT - 0.002 * scale - dd, 0, None)
+
+    def pen_palm(P):
+        rel = P - w; s_ = rel @ hy; v = rel @ palm
+        lim = 0.016 * scale + RT
+        return np.where((s_ > 0.02 * scale) & (s_ < F["plen"]) & (v < lim), lim - np.maximum(v, 0), 0)
+
+    def cost(p, info=None):
+        j, Ms = rest(p); cst = 0.0
+        for c, th, wgt in FIST_POSES:
+            tp, _ = pose_chain(j[0], Ms, Lt, th)
+            T2, dT = tg[c]
+            d3 = (tp[3] - tp[2]) / Lt[2]
+            e2 = np.linalg.norm(tp[2] - T2); e1 = np.linalg.norm(tp[1] - T1)
+            cst += wgt * ((e2 / (0.006 * scale)) ** 2 + 4 * (1 - d3 @ dT) + (e1 / (0.010 * scale)) ** 2)
+            if info is not None:
+                info[f"{c}/{th}"] = dict(ip_err_mm=round(float(e2) * 1000, 1), mcp_err_mm=round(float(e1) * 1000, 1), distal_vs_across_deg=round(math.degrees(math.acos(np.clip(d3 @ dT, -1, 1))), 1))
+        for c, th in [(c, th) for c, th, _ in FIST_POSES] + list(THUMB_SWEEP):
+            tp, _ = pose_chain(j[0], Ms, Lt, th)
+            P = np.concatenate([tp[k] + (tp[k + 1] - tp[k]) * np.linspace(0.15, 1, 6)[:, None] for k in (1, 2)])
+            pf = pen_fingers(P, c); pp = pen_palm(P)
+            cst += 0.3 * (((pf / (0.002 * scale)) ** 2).sum() + ((pp / (0.002 * scale)) ** 2).sum())
+            if info is not None:
+                info.setdefault("worst_overlap_mm", 0.0)
+                info["worst_overlap_mm"] = round(max(info["worst_overlap_mm"], float(max(pf.max(), pp.max())) * 1000), 1)
+        ang = [math.degrees(math.acos(np.clip(((j[k + 1] - j[k]) / Lt[k]) @ od[k], -1, 1))) for k in range(3)]
+        cst += sum((a / 40.0) ** 2 for a in ang)
+        cst += (np.linalg.norm(j[3] - rest_tip) / (0.045 * scale)) ** 2          # a relaxed thumb lies along the index side
+        cst += (np.linalg.norm(p[9:12]) / 1.2) ** 2                              # the CMC joint moves a little at most
+        cst += (max(0.0, (j[1] - w) @ palm - 0.040 * scale) / (0.005 * scale)) ** 2   # rest MCP not far in front of the palm
+        if info is not None:
+            info["rest_turn_deg"] = [round(a, 1) for a in ang]
+            info["rest_tip_off_mm"] = round(float(np.linalg.norm(j[3] - rest_tip)) * 1000, 1)
+            info["cmc_moved_mm"] = round(float(np.linalg.norm(p[9:12]) * 10 * scale), 1)
+        return cst
+
+    def nelder(x0, step, iters):
+        n = len(x0); S = [x0] + [x0 + step * np.eye(n)[i] for i in range(n)]; Fv = [cost(s) for s in S]
+        for _ in range(iters):
+            o = np.argsort(Fv); S = [S[i] for i in o]; Fv = [Fv[i] for i in o]
+            cen = np.mean(S[:-1], 0); xr = 2 * cen - S[-1]; fr = cost(xr)
+            if fr < Fv[0]:
+                xe = 3 * cen - 2 * S[-1]; fe = cost(xe)
+                S[-1], Fv[-1] = (xe, fe) if fe < fr else (xr, fr)
+            elif fr < Fv[-2]:
+                S[-1], Fv[-1] = xr, fr
+            else:
+                xc = 0.5 * (cen + S[-1]); fc = cost(xc)
+                if fc < Fv[-1]:
+                    S[-1], Fv[-1] = xc, fc
+                else:
+                    S = [S[0]] + [0.5 * (S[0] + s) for s in S[1:]]; Fv = [Fv[0]] + [cost(s) for s in S[1:]]
+        i = int(np.argmin(Fv)); return S[i], Fv[i]
+    rest_tip = w + hy * (F["plen"] + 0.010 * scale) - hx * 0.042 * scale + palm * 0.042 * scale
+    rng = np.random.default_rng(7)
+    best = None
+    for _ in range(16):
+        x0 = np.zeros(12); x0[2:9:3] = rng.uniform(-math.pi, math.pi, 3); x0[0:9:3] = rng.normal(0, 0.25, 3); x0[1:9:3] = rng.normal(0, 0.25, 3)
+        x, fx = nelder(x0, 0.4, 700)
+        if best is None or fx < best[1]:
+            best = (x, fx)
+    x, fx = nelder(best[0], 0.08, 2000)
+    info = {}; cost(x, info); info["cost"] = round(float(fx), 3)
+    j, Ms = rest(x)
+    return j, np.array([M[:, 2] for M in Ms]), info
+
+
 def refit_fingers(rig, meta):
     """returns per side: old chains (fitted to the lump), new chains, hand frame"""
     addon_utils.enable("rigify", default_set=True)
@@ -190,13 +341,16 @@ def refit_fingers(rig, meta):
                 dk = d * math.cos(ang) + palm * math.sin(ang)
                 pts.append(pts[-1] + dk * mid * LEN_K[f] * SEG_FR[k])
             new[f] = np.array(pts)
-        new["thumb"] = old["thumb"]
         gaps = [float(min(np.linalg.norm(new[FINGERS[i]][j] - new[FINGERS[i + 1]][j]) for j in range(4))) for i in range(3)]
         old_gaps = [float(min(np.linalg.norm(old[FINGERS[i]][j] - old[FINGERS[i + 1]][j]) for j in range(4))) for i in range(3)]
         info[side] = dict(old=old, new=new, w=w, hy=hy, hx=hx, palm=palm, plen=plen, mid=mid,
                           min_axis_gap_mm=[round(g * 1000, 1) for g in gaps], old_min_axis_gap_mm=[round(g * 1000, 1) for g in old_gaps])
         log(f"fingers {side}: middle length {mid:.3f} m, palm {plen:.3f} m, axis gaps old {info[side]['old_min_axis_gap_mm']} "
             f"new {info[side]['min_axis_gap_mm']} mm")
+        tj, tz, tinfo = solve_thumb(info[side], plen / 0.104)
+        new["thumb"] = tj
+        info[side].update(thumb_zs=tz, thumb_fit=tinfo)
+        log(f"thumb {side}: {tinfo}")
     saved = {k: rig[k] for k in rig.keys() if k.startswith("emotion_")}
     select_only(meta)
     bpy.ops.object.mode_set(mode="EDIT")
@@ -210,16 +364,15 @@ def refit_fingers(rig, meta):
                 yv = (c[k + 1] - c[k]) / np.linalg.norm(c[k + 1] - c[k])
                 zt = F["palm"] - yv * (F["palm"] @ yv)
                 bn.align_roll(Vector(zt / np.linalg.norm(zt)))
-        # thumb: same joints, new roll, so its +X curl swings it across the front of the curled fingers (tested on Karna:
-        # a roll toward the palm buried it in the palm; tilting the curl plane a little toward the back of the hand lays
-        # the tip against the middle phalanges of the index and middle fingers instead of in the palm)
-        tdir = THUMB_TUCK * F["palm"] + F["hx"]; tdir /= np.linalg.norm(tdir)
+        # thumb: anatomical lengths, rest joints and rolls from solve_thumb, so that the clips' equal curl at its three
+        # joints (about X, toward Z) swings it across the front of the closed fingers instead of beside the fist
+        c = F["new"]["thumb"]
         for k in range(3):
             bn = eb[f"thumb.0{k + 1}.{side}"]
-            yv = np.array(bn.tail - bn.head); yv /= np.linalg.norm(yv)
-            zt = tdir - yv * (tdir @ yv)
-            if np.linalg.norm(zt) > 1e-4:
-                bn.align_roll(Vector(zt / np.linalg.norm(zt)))
+            bn.head, bn.tail = Vector(c[k]), Vector(c[k + 1])
+            yv = (c[k + 1] - c[k]) / np.linalg.norm(c[k + 1] - c[k])
+            zt = F["thumb_zs"][k] - yv * (F["thumb_zs"][k] @ yv)
+            bn.align_roll(Vector(zt / np.linalg.norm(zt)))
         for k, f in enumerate(FINGERS):                                 # palm bones end at the new knuckles
             eb[f"palm.0{k + 1}.{side}"].tail = Vector(F["new"][f][0])
     bpy.ops.object.mode_set(mode="OBJECT")
@@ -297,7 +450,13 @@ def finger_geometry(name, chain, zdir, a0, back=0.016, root_fat=0.18, root_thick
     zoff = np.zeros_like(u)
     zoff -= a0 * 0.10 * (np.exp(-((u - sj[0]) / 0.05) ** 2) + np.exp(-((u - sj[1]) / 0.03) ** 2))   # knuckles toward the back
     zoff += a0 * 0.08 * (np.exp(-((u - (sj[0] + sj[1]) / 2) / 0.05) ** 2) + np.exp(-((u - (sj[2] + 1) / 2) / 0.04) ** 2))  # pads
-    zd = np.repeat(zdir[None], len(u), 0)
+    zdir = np.asarray(zdir, np.float64)
+    if zdir.ndim == 1:
+        zd = np.repeat(zdir[None], len(u), 0)
+    else:                                       # one Z per bone (the thumb): blended across each joint
+        j1 = smoothstep(sj[1] - 0.05, sj[1] + 0.05, u); j2 = smoothstep(sj[2] - 0.05, sj[2] + 0.05, u)
+        wts = np.stack([1 - j1, j1 * (1 - j2), j2], 1)
+        zd = wts @ zdir; zd /= np.linalg.norm(zd, axis=1, keepdims=True)
     return loft(name, path, a, b, zd, zoff=zoff, cap_end="point")
 
 
@@ -388,8 +547,6 @@ def build_hands(body, rig, fit, hand_mat_template, NAME, tex_dir, R):
         body_cut[idx[t[idx] > t_brace + 0.004]] = True
         sides[side] = dict(t_brace=t_brace, ax=ax, lump_verts=int(hand.sum()), body_verts_cut=int((t[idx] > t_brace + 0.004).sum()))
         log(f"hand {side}: bracer ends at t={t_brace * 1000:.1f} mm, old lump {hand.sum()} verts")
-    # bake source: the old lumps, with their UVs and texture
-    lump_obj = subset_object(body, lump, f"{NAME}_hand_lump_bake_src")
     hands = []
     for side, sx in (("L", 1), ("R", -1)):
         F = fit[side]
@@ -399,7 +556,7 @@ def build_hands(body, rig, fit, hand_mat_template, NAME, tex_dir, R):
         # palm: cross-sections measured on the old lump (thumb and fingers left out), easing into the knuckle row
         hand = lump & (co[:, 0] * sx > 0)
         P = co[hand]
-        dth = poly_dist(P, F["new"]["thumb"])
+        dth = np.minimum(poly_dist(P, F["new"]["thumb"]), poly_dist(P, F["old"]["thumb"]))   # TRELLIS thumb left out too
         sP = (P - w) @ hy; uP = (P - w) @ hx; vP = (P - w) @ pz
         kn = np.stack([F["new"][f][0] for f in FINGERS])
         sk = float(((kn - w) @ hy).mean())
@@ -420,7 +577,10 @@ def build_hands(body, rig, fit, hand_mat_template, NAME, tex_dir, R):
         for k in range(4):
             ok = ~np.isnan(st[:, k])
             st[:, k] = np.interp(s, s[ok], st[ok, k]) if ok.any() else 0.0
-            st[:, k] = np.convolve(np.pad(st[:, k], 3, mode="edge"), np.ones(7) / 7, mode="valid")
+            # a cubic along the palm: the percentile of each 1 cm slab jumps from slab to slab, and a running mean left
+            # those jumps as ridges across the back of the hand every few mm, which caught the light as bands
+            if ok.sum() >= 6:
+                st[:, k] = np.polyval(np.polyfit(s[ok], st[ok, k], 3), np.clip(s, s[ok].min(), s[ok].max()))
         blend = smoothstep(s_start + 0.65 * (sk - s_start), sk, s)
         u0 = st[:, 0] * (1 - blend) + ui * blend; u1 = st[:, 1] * (1 - blend) + up_ * blend
         thick_k = 1.28 * 0.84 * float(np.mean(list(a0s.values())))
@@ -436,8 +596,7 @@ def build_hands(body, rig, fit, hand_mat_template, NAME, tex_dir, R):
         for f in FINGERS:
             parts.append(finger_geometry(f"MASTER_{f}_{side}", F["new"][f], pz, a0s[f], back=0.016 * scale))
         th = F["new"]["thumb"]
-        tz = 0.5 * pz + hx; tz /= np.linalg.norm(tz)
-        parts.append(finger_geometry(f"MASTER_thumb_{side}", th, tz, 0.0118 * scale, back=0.012 * scale,
+        parts.append(finger_geometry(f"MASTER_thumb_{side}", th, F["thumb_zs"], 0.0118 * scale, back=0.012 * scale,
                                      root_fat=0.35, root_thick=0.4, taper=0.2))
         for i in range(3):
             parts.append(web_geometry(i, F["new"][FINGERS[i]], F["new"][FINGERS[i + 1]], pz, scale, side,
@@ -557,9 +716,9 @@ def build_hands(body, rig, fit, hand_mat_template, NAME, tex_dir, R):
     bpy.ops.uv.smart_project(angle_limit=math.radians(60), island_margin=0.004)
     bpy.ops.object.mode_set(mode="OBJECT")
     bpy.ops.object.shade_smooth()
+    # skin tone of the forearm next to the bracer (sRGB texels of the body map): the hands are painted to match it
     tn = {n.name: n for n in hand_mat_template.node_tree.nodes if n.type == "TEX_IMAGE"}
-    img_bc, img_mr = tn["Image Texture"].image, tn["Image Texture.001"].image
-    # skin tone of the forearm and of the old hands (sRGB texels), for the colour match
+    img_bc = tn["Image Texture"].image
     lv = np.empty(len(me.loops), np.int64); me.loops.foreach_get("vertex_index", lv)
     luv = np.empty(len(me.loops) * 2, np.float32); me.uv_layers["UVMap"].data.foreach_get("uv", luv); luv = luv.reshape(-1, 2)
     TW, TH = img_bc.size
@@ -574,101 +733,122 @@ def build_hands(body, rig, fit, hand_mat_template, NAME, tex_dir, R):
         on = mask[lv]
         return px[np.clip((luv[on, 1] * TH).astype(int), 0, TH - 1), np.clip((luv[on, 0] * TW).astype(int), 0, TW - 1), :3]
     ta, th = texels(arm), texels(lump)
-    ma, sa, mh, sh = ta.mean(0), ta.std(0), th.mean(0), th.std(0)
+    # the median and the middle half of the forearm texels: bright speculars and dark creases painted by TRELLIS left out
+    ma = np.median(ta, 0); lo_, hi_ = np.percentile(ta, 25, 0), np.percentile(ta, 75, 0); sa = (hi_ - lo_) / 1.35
+    mh, sh = th.mean(0), th.std(0)
     del px
     log(f"skin sRGB: forearm {np.round(ma, 3)} +- {np.round(sa, 3)} ({len(ta)} texels), old hands {np.round(mh, 3)} +- {np.round(sh, 3)}")
 
-    # bake cage: every hand vertex looks at its nearest point on the old lump (a nearest-surface transfer, so the
-    # narrower new palm and the spread fingers pick up the paint right under them, with no misses or far hits)
-    lc = vco(lump_obj)
-    lump_obj.data.calc_loop_triangles()
-    lt = np.empty(len(lump_obj.data.loop_triangles) * 3, np.int64); lump_obj.data.loop_triangles.foreach_get("vertices", lt)
-    lbvh = BVHTree.FromPolygons([Vector(p_) for p_ in lc], lt.reshape(-1, 3).tolist())
-    cage = hj.copy(); cage.data = hj.data.copy(); cage.name = cage.data.name = f"{NAME}_hands_cage"
-    bpy.context.scene.collection.objects.link(cage)
-    hc_ = vco(hj, world=False)
-    cg = np.empty_like(hc_)
-    for i_, v_ in enumerate(hc_):
-        loc, nn, _, d_ = lbvh.find_nearest(Vector(v_))
-        loc = np.array(loc)
-        cg[i_] = loc + (np.array(nn) if d_ < 1e-5 else (loc - v_) / d_) * 0.002
-    cage.data.vertices.foreach_set("co", cg.ravel()); cage.data.update()
-
-    def bake_emit(src_img, size, colorspace, label, fill):
-        tgt = bpy.data.images.new(f"{NAME}_master_hands_{label}", size, size, alpha=False)
-        tgt.colorspace_settings.name = colorspace
-        tgt.generated_color = (*fill, 1.0)
-        em = bpy.data.materials.new(f"tmp_emit_{label}"); em.use_nodes = True
-        nt = em.node_tree; nt.nodes.clear()
-        ti = nt.nodes.new("ShaderNodeTexImage"); ti.image = src_img
-        es = nt.nodes.new("ShaderNodeEmission"); out = nt.nodes.new("ShaderNodeOutputMaterial")
-        nt.links.new(ti.outputs["Color"], es.inputs["Color"]); nt.links.new(es.outputs[0], out.inputs[0])
-        lump_obj.data.materials.clear(); lump_obj.data.materials.append(em)
-        bm_ = bpy.data.materials.new(f"tmp_target_{label}"); bm_.use_nodes = True
-        tt = bm_.node_tree.nodes.new("ShaderNodeTexImage"); tt.image = tgt; bm_.node_tree.nodes.active = tt
-        hj.data.materials.clear(); hj.data.materials.append(bm_)
-        select_only(hj, lump_obj); bpy.context.view_layer.objects.active = hj
-        bpy.ops.object.bake(type="EMIT", use_selected_to_active=True, use_cage=True, cage_object=cage.name,
-                            max_ray_distance=0.0, margin=8, use_clear=False)
-        bpy.data.materials.remove(em); bpy.data.materials.remove(bm_)
-        return tgt
-    sc = bpy.context.scene
-    sc.render.engine = "CYCLES"; sc.cycles.device = "CPU"; sc.cycles.samples = 1
-    sc.render.threads_mode = "FIXED"; sc.render.threads = THREADS
-    hbc = bake_emit(img_bc, 2048, "sRGB", "BC", tuple(float(c) for c in mh))
-    hmr = bake_emit(img_mr, 1024, "Non-Color", "MR", (0.0, 0.7, 0.0))
-    bpy.data.objects.remove(cage)
-    # colour match: hands take the forearm's tone (mean and spread per channel), 85 %
-    a = np.empty(2048 * 2048 * 4, np.float32); hbc.pixels.foreach_get(a); a = a.reshape(-1, 4)
-    k = np.clip(sa / np.maximum(sh, 1e-4), 0.7, 1.3)
-    matched = (a[:, :3] - mh) * k + ma
-    a[:, :3] = np.clip(a[:, :3] * 0.15 + matched * 0.85, 0, 1)
-    hbc.pixels.foreach_set(a.ravel())
-    # nails: a mask on the back of each distal phalanx, painted into the colour map through a second bake
+    # The old lump's paint is not transferred any more: its UV seams, the bracer's gold and the dark gaps between the
+    # fused fingers came across as brown streaks and stretched bands, and its metal/rough map made the hands shiny in
+    # glTF. Instead the colour is painted procedurally in object space (so no UV stretch can show): the forearm tone,
+    # two octaves of soft mottling as strong as the forearm's own spread, slightly darker and redder knuckles and
+    # finger joints on the back, a lighter palm side, warmer finger tips and pale nails. It is baked to the hand UVs, so
+    # the glTF carries plain maps.
     Pn = vco(hj, world=False)
-    nail = np.zeros(len(Pn), np.float32)
+    attrs = {k: np.zeros(len(Pn), np.float32) for k in ("nail", "knuckle", "palmar", "tip")}
     for side in "LR":
         F = fit[side]
+        r0 = 0.0095 * F["plen"] / 0.104
+        rel_w = Pn - F["w"]
+        near_hand = np.linalg.norm(rel_w, axis=1) < 0.2
+        pal = np.clip((rel_w @ F["palm"]) / (1.6 * r0), -1, 1)
+        attrs["palmar"] = np.maximum(attrs["palmar"], np.where(near_hand, smoothstep(0.1, 0.9, pal), 0))
         for f in FINGERS + ["thumb"]:
             c = F["new"][f]
+            zs = F["thumb_zs"] if f == "thumb" else [F["palm"]] * 3           # pad side of each bone of this digit
+            zf = zs[2]
             d = (c[3] - c[2]) / np.linalg.norm(c[3] - c[2])
-            zb = F["palm"] if f != "thumb" else 0.5 * F["palm"] + F["hx"]
-            zb = zb - d * (zb @ d); zb /= np.linalg.norm(zb)
+            zb = zf - d * (zf @ d); zb /= np.linalg.norm(zb)
             xb = np.cross(d, zb)
             rel = Pn - c[2]
             along = (rel @ d) / np.linalg.norm(c[3] - c[2])
             lat = np.abs(rel @ xb); up = -(rel @ zb)
-            r = HALF_W.get(f, 0.0095) * F["plen"] / 0.104
+            r = HALF_W.get(f, 0.0105) * F["plen"] / 0.104
             near = np.linalg.norm(rel - np.outer(rel @ d, d), axis=1) < r * 1.6
             m = near & (along > 0.4) & (along < 1.05) & (up > 0.25 * r) & (lat < 0.55 * r)
             soft = 0.85 * smoothstep(0.4, 0.55, along) * (1 - smoothstep(0.38, 0.55, lat / r)) * smoothstep(0.25, 0.5, up / r)
-            nail = np.maximum(nail, np.where(m, soft, 0))
-    at = hj.data.attributes.new("nail", "FLOAT", "POINT"); at.data.foreach_set("value", nail)
-    final_bc = bpy.data.images.new(f"{NAME}_master_hands_BC_final", 2048, 2048, alpha=False)
-    em = bpy.data.materials.new("tmp_nail"); em.use_nodes = True; nt = em.node_tree; nt.nodes.clear()
-    ti = nt.nodes.new("ShaderNodeTexImage"); ti.image = hbc
-    at_n = nt.nodes.new("ShaderNodeAttribute"); at_n.attribute_name = "nail"
-    mixn = nt.nodes.new("ShaderNodeMix"); mixn.data_type = "RGBA"; mixn.blend_type = "MIX"
-    tint = nt.nodes.new("ShaderNodeMix"); tint.data_type = "RGBA"; tint.blend_type = "MIX"
-    tint.inputs[0].default_value = 0.32; tint.inputs[7].default_value = (0.62, 0.42, 0.36, 1)
-    nt.links.new(ti.outputs["Color"], tint.inputs[6])
-    nt.links.new(at_n.outputs["Fac"], mixn.inputs[0])
-    nt.links.new(ti.outputs["Color"], mixn.inputs[6]); nt.links.new(tint.outputs[2], mixn.inputs[7])
-    es = nt.nodes.new("ShaderNodeEmission"); out = nt.nodes.new("ShaderNodeOutputMaterial")
-    nt.links.new(mixn.outputs[2], es.inputs["Color"]); nt.links.new(es.outputs[0], out.inputs[0])
-    tt = nt.nodes.new("ShaderNodeTexImage"); tt.image = final_bc; nt.nodes.active = tt
-    hj.data.materials.clear(); hj.data.materials.append(em)
-    select_only(hj)
-    bpy.ops.object.bake(type="EMIT", use_selected_to_active=False, margin=8, use_clear=True)
-    bpy.data.materials.remove(em)
-    bpy.data.images.remove(hbc)
+            attrs["nail"] = np.maximum(attrs["nail"], np.where(m, soft, 0))
+            dt = np.linalg.norm(Pn - c[3], axis=1)
+            attrs["tip"] = np.maximum(attrs["tip"], np.exp(-(dt / (1.6 * r)) ** 2))
+            for k in range(3):                                               # joints, on the back of the digit
+                jd = np.linalg.norm(Pn - c[k], axis=1)
+                yk = (c[k + 1] - c[k]) / np.linalg.norm(c[k + 1] - c[k])
+                zk = zs[k] - yk * (zs[k] @ yk); zk /= np.linalg.norm(zk)
+                back = smoothstep(0.0, 0.8, -((Pn - c[k]) @ zk) / r)
+                attrs["knuckle"] = np.maximum(attrs["knuckle"], np.exp(-(jd / (1.15 * r)) ** 2) * back * (1.0 if k else 0.8))
+    for k, v in attrs.items():
+        a_ = hj.data.attributes.new(k, "FLOAT", "POINT"); a_.data.foreach_set("value", v.astype(np.float32))
+
+    def lin(c):
+        c = np.asarray(c, np.float64); return np.where(c <= 0.04045, c / 12.92, ((c + 0.055) / 1.055) ** 2.4)
+    base = lin(ma)
+    mott = float(np.clip(np.mean(sa / np.maximum(ma, 1e-3)), 0.03, 0.09))    # forearm's own relative spread
+
+    def paint(label, size, colorspace, mr=False):
+        img = bpy.data.images.new(f"{NAME}_master_hands_{label}", size, size, alpha=False)
+        img.colorspace_settings.name = colorspace
+        mat = bpy.data.materials.new(f"tmp_paint_{label}"); mat.use_nodes = True
+        nt = mat.node_tree; nt.nodes.clear(); N = nt.nodes.new; L = nt.links.new
+        tc = N("ShaderNodeTexCoord")
+        ns = []
+        for sc_, det in ((55.0, 3.0), (420.0, 2.0)):
+            nz = N("ShaderNodeTexNoise"); nz.inputs["Scale"].default_value = sc_; nz.inputs["Detail"].default_value = det
+            L(tc.outputs["Object"], nz.inputs["Vector"]); ns.append(nz)
+        att = {}
+        for k in attrs:
+            an = N("ShaderNodeAttribute"); an.attribute_name = k; att[k] = an.outputs["Fac"]
+        def mrange(src, a, b, c, d):
+            m = N("ShaderNodeMapRange"); m.inputs[1].default_value, m.inputs[2].default_value = a, b
+            m.inputs[3].default_value, m.inputs[4].default_value = c, d; L(src, m.inputs[0]); return m.outputs[0]
+        def mul(a, b):
+            m = N("ShaderNodeMath"); m.operation = "MULTIPLY"; L(a, m.inputs[0])
+            if isinstance(b, float): m.inputs[1].default_value = b
+            else: L(b, m.inputs[1])
+            return m.outputs[0]
+        v1 = mrange(ns[0].outputs["Fac"], 0.3, 0.7, 1 - 1.6 * mott, 1 + 1.6 * mott)
+        v2 = mrange(ns[1].outputs["Fac"], 0.3, 0.7, 1 - 0.6 * mott, 1 + 0.6 * mott)
+        es = N("ShaderNodeEmission"); out = N("ShaderNodeOutputMaterial"); L(es.outputs[0], out.inputs[0])
+        if mr:
+            rough = mrange(ns[1].outputs["Fac"], 0.3, 0.7, 0.50, 0.60)
+            mx = N("ShaderNodeMix"); mx.data_type = "FLOAT"; L(att["nail"], mx.inputs[0]); L(rough, mx.inputs[2])
+            mx.inputs[3].default_value = 0.34
+            cc = N("ShaderNodeCombineColor"); cc.inputs[0].default_value = 1.0; cc.inputs[2].default_value = 0.0
+            L(mx.outputs[0], cc.inputs[1]); L(cc.outputs[0], es.inputs["Color"])
+        else:
+            v = mul(v1, v2)
+            col = N("ShaderNodeMix"); col.data_type = "RGBA"; col.blend_type = "MULTIPLY"; col.inputs[0].default_value = 1.0
+            col.inputs[6].default_value = (*base, 1.0); cv = N("ShaderNodeCombineColor"); L(v, cv.inputs[0]); L(v, cv.inputs[1]); L(v, cv.inputs[2])
+            L(cv.outputs[0], col.inputs[7]); cur = col.outputs[2]
+            for k, fac, tint in (("palmar", 0.55, (1.16, 1.08, 1.02)), ("knuckle", 0.35, (0.84, 0.74, 0.70)),
+                                 ("tip", 0.30, (1.06, 0.90, 0.86))):
+                tm = N("ShaderNodeMix"); tm.data_type = "RGBA"; tm.blend_type = "MULTIPLY"; tm.inputs[0].default_value = 1.0
+                L(cur, tm.inputs[6]); tm.inputs[7].default_value = (*tint, 1.0)
+                mx = N("ShaderNodeMix"); mx.data_type = "RGBA"; L(mul(att[k], fac), mx.inputs[0]); L(cur, mx.inputs[6])
+                L(tm.outputs[2], mx.inputs[7]); cur = mx.outputs[2]
+            nl = N("ShaderNodeMix"); nl.data_type = "RGBA"; nl.inputs[0].default_value = 0.4
+            L(cur, nl.inputs[6]); nl.inputs[7].default_value = (*lin((0.78, 0.60, 0.54)), 1.0)
+            mx = N("ShaderNodeMix"); mx.data_type = "RGBA"; L(att["nail"], mx.inputs[0]); L(cur, mx.inputs[6])
+            L(nl.outputs[2], mx.inputs[7]); L(mx.outputs[2], es.inputs["Color"])
+        tt = N("ShaderNodeTexImage"); tt.image = img; nt.nodes.active = tt
+        hj.data.materials.clear(); hj.data.materials.append(mat)
+        select_only(hj)
+        bpy.ops.object.bake(type="EMIT", use_selected_to_active=False, margin=12, use_clear=True)
+        bpy.data.materials.remove(mat)
+        return img
+    sc = bpy.context.scene
+    sc.render.engine = "CYCLES"; sc.cycles.device = "CPU"; sc.cycles.samples = 1
+    sc.render.threads_mode = "FIXED"; sc.render.threads = THREADS
+    final_bc = paint("BC", 2048, "sRGB")
+    hmr = paint("MR", 1024, "Non-Color", mr=True)
     final_bc.name = f"{NAME}_master_hands_BC"
     tex_dir.mkdir(parents=True, exist_ok=True)
     for img, fn in ((final_bc, f"{NAME.lower()}_master_hands_BC.png"), (hmr, f"{NAME.lower()}_master_hands_MR.png")):
         p = common.no_overwrite(tex_dir / fn)
         img.filepath_raw = str(p); img.file_format = "PNG"; img.save(); img.pack()
         R.setdefault("textures", []).append(str(p))
-    hj.data.attributes.remove(hj.data.attributes["nail"])
+    for k in attrs:
+        hj.data.attributes.remove(hj.data.attributes[k])
     hand_faces = len(hj.data.polygons)
     # material: the body's own skin material, on the hand maps
     hm = hand_mat_template.copy(); hm.name = f"{NAME}_hands_detail"
@@ -685,7 +865,6 @@ def build_hands(body, rig, fit, hand_mat_template, NAME, tex_dir, R):
     for nm, val in (("skin", 1.0), ("steel_zone", 0.0)):
         if nm in body.data.attributes:
             a_ = hj.data.attributes.new(nm, "FLOAT", "POINT"); a_.data.foreach_set("value", np.full(len(hj.data.vertices), val, np.float32))
-    bpy.data.objects.remove(lump_obj)
     # ---- cut the lumps from the body and join the new hands -----------------------------------------------------------------
     bm = bmesh.new(); bm.from_mesh(body.data); bm.verts.ensure_lookup_table()
     bmesh.ops.delete(bm, geom=[bm.verts[i] for i in np.nonzero(body_cut)[0]], context="VERTS")
@@ -698,9 +877,11 @@ def build_hands(body, rig, fit, hand_mat_template, NAME, tex_dir, R):
     bpy.ops.object.join()
     body.data.normals_split_custom_set(np.r_[bn, hn_].reshape(-1, 3).tolist())
     R["hands"] = dict(per_side=sides, weights=wstats, finger_fit={s: dict(old_min_axis_gap_mm=fit[s]["old_min_axis_gap_mm"],
-                      new_min_axis_gap_mm=fit[s]["min_axis_gap_mm"], middle_finger_m=round(fit[s]["mid"], 4)) for s in fit},
+                      new_min_axis_gap_mm=fit[s]["min_axis_gap_mm"], middle_finger_m=round(fit[s]["mid"], 4),
+                      thumb_fit=fit[s]["thumb_fit"]) for s in fit},
                       body_verts_cut=int(body_cut.sum()),
                       skin_srgb_forearm=np.round(ma, 3).tolist(), skin_srgb_old_hands=np.round(mh, 3).tolist(),
+                      hand_paint="procedural (forearm tone, mottling, joints, palm, tips, nails), no transfer from the old lump",
                       voxel_mm=VOXEL * 1000, material=hm.name, hand_faces_both=hand_faces)
     return hm
 
@@ -1036,6 +1217,71 @@ def grip_bow(P, AL):
     return bow
 
 
+FIST = (90, 50)                       # Poser.fingers(side, curl, thumb=...) of the fist the clips use (punch, sword, mace)
+GRIP = (82, 50)                       # and of the bow hand in bow_draw
+
+
+def hand_metrics(P, NAME, side):
+    """posed-hand numbers: fingertips to the palm centre (bone axes, as before), fingertips and thumb tip to the skin
+    of the palm / of the index and middle fingers (the evaluated body mesh), in mm"""
+    body = bpy.data.objects[f"{NAME}_body"]
+    out = {}
+    tips = [P.wp(f"DEF-{f}.03.{side}", tail=True) for f in FINGERS]
+    pc = (P.wp(f"DEF-hand.{side}") + P.wp(f"DEF-f_middle.01.{side}")) / 2
+    out["fist_tip_to_palm_mm"] = round(sum((t - pc).length for t in tips) / 4 * 1000, 1)
+    names = [f"DEF-hand.{side}"] + [f"DEF-palm.0{k}.{side}" for k in range(1, 5)]
+    fn = [f"DEF-{f}.0{k}.{side}" for f in ("f_index", "f_middle") for k in (2, 3)]
+    W = get_weights(body, names + fn)
+    palm_v = W[:, :len(names)].sum(1) > 0.6
+    fing_v = W[:, len(names):].sum(1) > 0.6
+    dg = bpy.context.evaluated_depsgraph_get(); ev = body.evaluated_get(dg); m = ev.to_mesh()
+    X = np.empty(len(m.vertices) * 3); m.vertices.foreach_get("co", X); ev.to_mesh_clear()
+    X = X.reshape(-1, 3) @ np.array(body.matrix_world)[:3, :3].T + np.array(body.matrix_world)[:3, 3]
+    if len(X) == len(palm_v) and palm_v.any():
+        Pv = X[palm_v]
+        out["fist_tip_to_palm_skin_mm"] = round(float(np.mean([np.linalg.norm(Pv - np.array(t), axis=1).min() for t in tips])) * 1000, 1)
+        tt = np.array(P.wp(f"DEF-thumb.03.{side}", tail=True))
+        if fing_v.any():
+            out["thumb_tip_to_index_middle_skin_mm"] = round(float(np.linalg.norm(X[fing_v] - tt, axis=1).min()) * 1000, 1)
+    return out
+
+
+def hands_cells(file_label, NAME, tmp, AL, size=400, samples=16):
+    """close-ups of the left hand: fist and bow grip, each from the front, the side and the top"""
+    rig = bpy.data.objects[f"{NAME}_rig"]
+    if rig.animation_data:
+        rig.animation_data.action = None
+        for tr in rig.animation_data.nla_tracks:
+            tr.mute = True
+    for o in list(bpy.data.objects):
+        if o.type in ("CAMERA", "LIGHT"):
+            bpy.data.objects.remove(o)
+    P = AL.Poser(rig, bpy.data.objects.get(f"{NAME}_head"))
+    sh = Shooter(size, samples)
+    bow = grip_bow(P, AL)
+    cells, nums = [], {}
+    # views in the hand's own frame (the rest hand turned with the posed hand bone): front looks at the knuckles of the
+    # fist, side at its thumb side, top at its palm side (the top of a vertical fist, where the thumb crosses the fingers)
+    B = rig.data.bones
+    palm_r = B["ORG-f_middle.01.L"].matrix_local.col[2].xyz.normalized()
+    thumb_r = (B["ORG-f_index.01.L"].head_local - B["ORG-f_pinky.01.L"].head_local).normalized()
+    for pose, fv, show_bow in (("fist", FIST, False), ("bow grip", GRIP, True)):
+        P.begin(); P.fingers("L", fv[0], thumb=fv[1]); P.apply_face(); bow.hide_render = not show_bow; bpy.context.view_layer.update()
+        nums[pose] = hand_metrics(P, NAME, "L")
+        pb = rig.pose.bones["DEF-hand.L"]
+        Rw = (rig.matrix_world @ pb.matrix).to_3x3().normalized() @ pb.bone.matrix_local.to_3x3().normalized().inverted()
+        hy_w = (P.wp("DEF-f_middle.01.L") - P.wp("DEF-hand.L")).normalized()
+        palm_w = (Rw @ palm_r).normalized(); thumb_w = (Rw @ thumb_r).normalized()
+        t = P.wp("DEF-hand.L") + (P.wp("DEF-f_middle.01.L") - P.wp("DEF-hand.L")) * 0.8 + palm_w * 0.02 * P.s
+        views = (("front", hy_w + 0.25 * thumb_w + 0.2 * palm_w), ("side", thumb_w + 0.15 * palm_w + 0.1 * hy_w),
+                 ("top", palm_w + 0.35 * thumb_w + 0.25 * hy_w))
+        for vn, frm in views:
+            cells.append(sh.shot(tmp / f"{file_label}_hand_{pose.replace(' ', '_')}_{vn}.png", t, frm, 0.36, 85,
+                                 f"{file_label}: {pose}, {vn}"))
+    bpy.data.objects.remove(bow)
+    return cells, nums
+
+
 def pose_cells(file_label, NAME, tmp, AL, size=400, samples=16):
     """render the check cells for the file that is open now; returns png paths and measured numbers"""
     rig = bpy.data.objects.get(f"{NAME}_rig") or next(o for o in bpy.data.objects if o.type == "ARMATURE" and o.name.endswith("_rig"))
@@ -1054,16 +1300,15 @@ def pose_cells(file_label, NAME, tmp, AL, size=400, samples=16):
     sh = Shooter(size, samples)
     cells, nums = [], {}
     bow = grip_bow(P, AL); bow.hide_render = True
-    # fist
-    P.begin(); P.fingers("L", 90, thumb=55); P.apply_face(); bpy.context.view_layer.update()
-    tips = [P.wp(f"DEF-{f}.03.L", tail=True) for f in FINGERS]
-    pc = (P.wp("DEF-hand.L") + P.wp("DEF-f_middle.01.L")) / 2
-    nums["fist_tip_to_palm_mm"] = round(sum((t - pc).length for t in tips) / 4 * 1000, 1)
+    # fist (the clips' own fist: 90 degrees per finger joint, 50 per thumb joint)
+    P.begin(); P.fingers("L", FIST[0], thumb=FIST[1]); P.apply_face(); bpy.context.view_layer.update()
+    nums.update(hand_metrics(P, NAME, "L"))
     t = P.wp("DEF-hand.L", tail=True)
     cells.append(sh.shot(tmp / f"{file_label}_fist.png", t, (1, -0.55, 0.15), 0.42, 85, f"{file_label}: fist"))
     cells.append(sh.shot(tmp / f"{file_label}_fist_front.png", t, (0.15, -1, -0.1), 0.42, 85, f"{file_label}: fist, front"))
     # bow grip
-    P.begin(); P.fingers("L", 82, thumb=50); P.apply_face(); bow.hide_render = False; bpy.context.view_layer.update()
+    P.begin(); P.fingers("L", GRIP[0], thumb=GRIP[1]); P.apply_face(); bow.hide_render = False; bpy.context.view_layer.update()
+    nums.update({f"grip_{k}": v for k, v in hand_metrics(P, NAME, "L").items()})
     cells.append(sh.shot(tmp / f"{file_label}_grip.png", t, (1, -0.7, 0.25), 0.45, 85, f"{file_label}: bow grip"))
     bow.hide_render = True
     # lunge (spear_thrust at full extension)
@@ -1245,6 +1490,15 @@ def main():
         R["master_numbers"] = mesh_numbers(NAME)
         R["actions"] = sorted(a_.name for a_ in bpy.data.actions if a_.users or a_.use_fake_user)
         rep_path.write_text(json.dumps(R, indent=1, default=str))
+    # ---- hands: quick close-up sheet of a geo or master file, into scratch (for tuning) --------------------------------------
+    if stage == "hands":
+        f_ = pathlib.Path(opts["--master"]) if opts["--master"] else geo
+        common.load(f_)
+        cdir = tmp / "cells_hands"; cdir.mkdir(exist_ok=True)
+        h_cells, h_nums = hands_cells(f_.stem, NAME, cdir, AL)
+        common.contact_sheet(h_cells, tmp / f"{f_.stem}_hands.jpg", cols=3)
+        log("hands", h_nums, tmp / f"{f_.stem}_hands.jpg")
+        return
     # ---- checks --------------------------------------------------------------------------------------------------------------
     if stage in ("all", "checks"):
         tc = time.time()
@@ -1258,6 +1512,10 @@ def main():
         sheet.parent.mkdir(parents=True, exist_ok=True)
         common.contact_sheet(b_cells + a_cells, sheet, cols=len(b_cells))
         R["checks"] = dict(sheet=str(sheet), before=b_nums, master=a_nums)
+        h_cells, h_nums = hands_cells("master", NAME, cdir, AL)
+        hs = common.no_overwrite(out / "checks" / f"{name}_master_hands.jpg")
+        common.contact_sheet(h_cells, hs, cols=3)
+        R["checks"].update(hands_sheet=str(hs), hands=h_nums)
         reel = {c["name"]: (c["reel"][0], c["frames"][1]) for c in R["anim"]["clip_list"]}
         H = float(bpy.data.objects[f"{NAME}_rig"].data.bones["DEF-spine.006"].tail_local.z)
         mp, nfr = mp4(NAME, out, tmp, AL, reel, s=H / 1.9)
@@ -1270,6 +1528,7 @@ def main():
         rep_path.write_text(json.dumps(R, indent=1, default=str))
     if stage == "all" or stage == "checks":
         R["seconds_total"] = round(time.time() - T0, 1)
+        R = json.loads(json.dumps(R, default=lambda v: v.tolist() if hasattr(v, "tolist") else str(v)))   # numpy values
         common.report(common.no_overwrite(out / f"{name}_master.json"), R)
 
 

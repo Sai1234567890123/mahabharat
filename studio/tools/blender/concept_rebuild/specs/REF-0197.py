@@ -28,7 +28,10 @@ CHECKLIST = [
               "gold, olive, teal", src="lighting / palette / vfx_elements", visual=True),
 ]
 VISUAL = {
-    7: "partial: soft golden diagonal shafts fall from upper left through the dark pines onto the clear teal pool, with motes and crimson flower pops on mossy olive ground; the glade reads dim olive-yellow rather than bright golden-hour, the pine crowns crop off at the top, the foreground boulders are large plain blobs, the mist over the water is faint and Krishna is a small dark seated figure",
+    7: "partial: soft golden diagonal shafts fall through the dark pine canopy onto the clear teal pool with motes, "
+       "faint mist and crimson flower pops on mossy olive ground, Krishna now reads seated by the pool rim; the glade "
+       "stays olive-yellow rather than bright golden-hour, the pine crowns crop off at the top (canopy underside and a "
+       "pale far meadow show instead of sky) and the foreground boulders are plain blobs",
 }
 
 
@@ -45,8 +48,8 @@ def build(k):
     sun_dir = Vector((-0.55, 0.7, 0.45)).normalized()
     k.world_sky(zenith=(0.25, 0.4, 0.6), horizon=(0.95, 0.78, 0.5), ground=(0.2, 0.2, 0.1), strength=1.0,
                 sun_dir=sun_dir, sun_color=(1.0, 0.8, 0.5), sun_glow=1.0, glow_size=0.008)
-    k.sun(azimuth=215, elevation=32, color=(1.0, 0.8, 0.5), strength=4.5)
-    cam = (9.0, -15.5, 11.0)
+    k.sun(azimuth=215, elevation=32, color=(1.0, 0.8, 0.5), strength=6.0)
+    cam = (6.5, -11.0, 8.5)
 
     # ---------------------------------------------------------------- clearing ground (low mound)
     gm = k.mat_noise("glade", (0.16, 0.2, 0.05), (0.3, 0.3, 0.09), scale=0.4, rough=0.9, bump=0.3)
@@ -138,14 +141,17 @@ def build(k):
     k.tag(seat, "shrine")
     h = k.hero("krishna", (-1.2, 0.8, 0.0), face=-35, pose_name="seated", tag_name="krishna")
     a1.tint_hero(h, (0.15, 0.3, 0.7), fac=0.35, blend="COLOR")
+    kl = k.light("POINT", (0.2, -0.6, 2.2), color=(1.0, 0.82, 0.55), energy=120, size=0.4)
+    kl.visible_camera = False
+    kl.visible_glossy = False
 
     # ---------------------------------------------------------------- diagonal god rays through the canopy
     # soft diagonal shafts: long edge-faded mist cards facing the camera, rolled to fall from upper left
     from mathutils import Quaternion
-    ray_m = a5.mist_card_mat("rays_m", color=(1.0, 0.84, 0.55), alpha=0.32, strength=1.3, scale=0.15)
+    ray_m = a5.mist_card_mat("rays_m", color=(1.0, 0.84, 0.55), alpha=0.2, strength=0.9, scale=0.15)
     for i in range(5):
         c = Vector((-2.5 + i * 1.6 + rnd.uniform(-0.4, 0.4), 5.0 + rnd.uniform(-1.5, 1.5), 5.0))
-        r = k.plane(f"ray{i}", rnd.uniform(0.8, 1.6), 16, (0, 0, 0), ray_m)
+        r = k.plane(f"ray{i}", rnd.uniform(0.8, 1.6), 12, (0, 0, 0), ray_m)
         r.location = c
         q = (Vector(cam) - c).to_track_quat("Z", "Y")
         r.rotation_euler = (q @ Quaternion((0, 0, 1), math.radians(-32))).to_euler()
@@ -153,5 +159,5 @@ def build(k):
         k.tag(r, "rays")
     k.motes((1, 3, 2.5), (6, 5, 2.5), n=160, r=(0.015, 0.035), color=(1.0, 0.85, 0.5), strength=5, seed=2, name="motes")
 
-    k.camera(cam, (-0.2, 2.8, 0.4), lens=44)
+    k.camera(cam, (-0.5, 2.4, 0.6), lens=40)
     k.post(mist=(25, 80, (0.85, 0.72, 0.5), 0.25), bloom=0.4, kuwahara=4, vignette=0.25, saturation=1.1, contrast=8)

@@ -200,3 +200,10 @@ Per target: id, auto pass x/y, vs_target_cell (and old_vs_reel), one line on wha
 - Anime + ink + posterize: a key from azimuth ~150 leaves camera-facing surfaces black (use ~30 or a fill); thick orange emissive tubes ink to dark smudges.
 - Gold metal facing the camera in front of an emissive sun reflects white: roughness ~0.55. Semi-transparent flame-shaped smoke reads as solid pale horns.
 - Radial gradient via a Mapping node centres at -Location/Scale. Displaced ocean grids need smooth shading + Subdivision near camera.
+
+## Traps found in wave 18 (12 Dec)
+- `_agent5.bone_world(h, "chest", tail=True)` sits inside the torso: place chest decals from the head (head centre, y -0.22, z -0.42).
+- 9:16 at 30 mm: a fire wall wider than ~5 m at 11 m covers the frame width; put rim-lit crowds in front of it.
+- A long cape between camera and hero hides his legs in the ID pass; keep capes shoulder-length for shots from behind.
+- Anime style: a dark hero against dark-red smoke vanishes in the ID pass; put a bright sky or glow behind him.
+- The JSON's build/render seconds can be wrong after a re-render: check the PNG mtime.

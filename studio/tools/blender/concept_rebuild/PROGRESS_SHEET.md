@@ -1,6 +1,6 @@
 # Concept rebuild progress sheet
 
-Built (spec + preview render): **514 / 722** targets. Gate passed: **488**.
+Built (spec + preview render): **549 / 722** targets. Gate passed: **523**.
 
 Gate = every auto checklist item passes AND the frame-sanity check is ok (not black, white or flat, no white
 void floor, named subjects cover at least 2 % of the frame, real edges) AND, when originals are mounted,
@@ -21,7 +21,8 @@ closeness to the target cell >= 45.
 | Wave 14 (g42 agent) | 30 | 30 | 185/185 (100%) | 30 | 100% | n/a (originals not mounted) |
 | Wave 16 (g42 agent) | 60 | 60 | 346/346 (100%) | 60 | 100% | n/a (originals not mounted) |
 | Wave 17 (g42 agent) | 30 | 30 | 185/185 (100%) | 30 | 100% | n/a (originals not mounted) |
-| All | 514 | 514 | 3004/3038 (98%) | 488 | 94% | n/a (originals not mounted) |
+| Wave 18 (g42 agent) | 35 | 35 | 219/219 (100%) | 35 | 100% | n/a (originals not mounted) |
+| All | 549 | 549 | 3223/3257 (98%) | 523 | 95% | n/a (originals not mounted) |
 
 Closeness (vs_target_cell, 0-100) needs the original reel contact sheets and concept frames, which live on
 sai's PC and were not mounted in this container. Wave 1's median closeness was 43/100 (scored in the earlier
@@ -363,6 +364,24 @@ container). Wave 2+ is scored on the checklist and the frame-sanity gate only; r
 | REF-0183 | reel | 17 | 2 | 6/6 | ok | pass | High-value technique for massive Hastinapura/Indraprastha palace skyli |
 | REF-0195 | reel | 17 | 2 | 5/5 | ok | pass | Useful scale and lighting transition reference for Pushpaka Vimana or  |
 | REF-0196 | reel | 17 | 2 | 6/6 | ok | pass | Direct pipeline reference for Gaea-to-Blender/UE5 terrain erosion, tal |
+| REF-0197 | reel | 18 | 2 | 7/7 | ok | pass | Strong template for Pandava Vanavasa forest hermitages, Rishi ashram c |
+| REF-0198 | reel | 18 | 2 | 6/6 | ok | pass | Mood/value-contrast reference for bleak post-war Kurukshetra twilight  |
+| REF-0199 | reel | 18 | 2 | 7/7 | ok | pass | Directly inspiring for Mahabharata opening credits, cosmic Vishvarupa/ |
+| REF-0200 | reel | 18 | 2 | 6/6 | ok | pass | Gold-standard UE5 staging blueprint for Kurukshetra Akshauhini army fo |
+| REF-0201 | reel | 18 | 2 | 6/6 | ok | pass | Premier UE5 environment benchmark for Pandava forest sanctuaries, over |
+| REF-0202 | reel | 18 | 2 | 7/7 | ok | pass | Useful visual-motif reference for EP01 Karna hero silhouette, solar ka |
+| REF-0203 | reel | 18 | 2 | 7/7 | ok | pass | Direct FX reference for Agneyastra barrages, burning Kurukshetra chari |
+| REF-0206 | reel | 18 | 2 | 6/6 | ok | pass | Reference for celestial binding astras (Nagapasha/Brahmastra light-rin |
+| REF-0207 | reel | 18 | 2 | 6/6 | ok | pass | Direct tonal and compositional moodboard for Krishna's Vishwaroopa Dar |
+| REF-0208 | reel | 18 | 2 | 6/6 | ok | pass | Exact shot-by-shot blueprint for Mahabharat EP01 climax (Day 17 Karna' |
+| REF-0209 | reel | 18 | 2 | 6/6 | ok | pass | Directly transferable archery staging and close-up bow-mechanics gramm |
+| REF-0210 | reel | 18 | 2 | 6/6 | ok | pass | Direct EP01 emotional reference for Arjuna's tearful reluctance, Krish |
+| REF-0211 | reel | 18 | 2 | 6/6 | ok | pass | Staging reference for colossal divine/asura manifestations (Ghatotkach |
+| REF-0212 | reel | 18 | 2 | 6/6 | ok | pass | Gold-standard reference for character weight, anticipation, overlappin |
+| REF-0213 | reel | 18 | 2 | 7/7 | ok | pass | Direct VFX and combat-choreography inspiration for celestial astra due |
+| REF-0215 | reel | 18 | 2 | 7/7 | ok | pass | Strong stylistic shader benchmark for Arcane-style 3D Mahabharata rend |
+| REF-0216 | reel | 18 | 2 | 5/5 | ok | pass | Minimal direct value; planar shockwave fracturing concept could inspir |
+| REF-0217 | reel | 18 | 2 | 7/7 | ok | pass | Strong blueprint for Astras clashing (e.g., Varunastra water vortex &  |
 | REF-0218 | reel | 1 | 3 | 6/7 | ok | fail | Direct staging & timing reference for EP01 mounted archery: Karna/Arju |
 | REF-0221 | reel | 2+ | 3 | 6/6 | ok | pass | Great reference for Hastinapura Sabha / palace corridor arrivals, sole |
 | REF-0222 | reel | 2+ | 3 | 7/7 | ok | pass | Useful camera-tracking and river-spray reference for young Krishna/Bal |
@@ -393,6 +412,23 @@ container). Wave 2+ is scored on the checklist and the frame-sanity gate only; r
 | REF-0258 | reel | 12 | 3 | 5/5 | ok | pass | Useful mainly for Mahabharata character-intro social promos/shorts (Pa |
 | REF-0259 | reel | 12 | 3 | 5/5 | ok | pass | Optional stylized look-dev inspiration for surreal Maya/illusion seque |
 | REF-0260 | reel | 12 | 3 | 6/6 | ok | pass | Direct blueprint for celestial summons (Indra/Airavata, divine chariot |
+| REF-0261 | reel | 18 | 3 | 6/6 | ok | pass | Strong staging and VFX reference for Arjuna/Karna multi-arrow Astra vo |
+| REF-0262 | reel | 18 | 3 | 6/6 | ok | pass | Pre-vis and combat blocking blueprint for fast melee duels (Bhima vs D |
+| REF-0263 | reel | 18 | 3 | 7/7 | ok | pass | Color-script and trailer-editing inspiration for contrasting Hastinapu |
+| REF-0264 | reel | 18 | 3 | 6/6 | ok | pass | Color and mood inspiration for calm nocturnal riverside beats (e.g., K |
+| REF-0266 | reel | 18 | 3 | 6/6 | ok | pass | Directly applicable rigging workflow for keeping cavalry riders locked |
+| REF-0267 | reel | 18 | 3 | 7/7 | ok | pass | Essential EP01 combat VFX recipe: 2-3 frame inverted B&W/gold impact f |
+| REF-0268 | reel | 18 | 3 | 4/4 | ok | pass | Direct Blender 3D look-dev and anatomy benchmark for Arjuna/Karna/Rama |
+| REF-0269 | reel | 18 | 3 | 7/7 | ok | pass | Direct EP01 Kurukshetra sequence blueprint: blazing sun establisher, K |
+| REF-0270 | reel | 18 | 3 | 6/6 | ok | pass | Minor pose/framing inspiration for EP01 Karna title card or stylized f |
+| REF-0271 | reel | 18 | 3 | 6/6 | ok | pass | Direct environmental, fog, river-shading, and stone-temple framing ref |
+| REF-0272 | reel | 18 | 3 | 7/7 | ok | pass | Strong color-script and 2D/NPR VFX inspiration for Ganga/riverine orig |
+| REF-0273 | reel | 18 | 3 | 5/5 | ok | pass | Top-tier staging, spacing, and silhouette blueprint for Mahabharata gu |
+| REF-0274 | reel | 18 | 3 | 7/7 | ok | pass | Direct pipeline lookdev benchmark for Vana Parva / forest exile sequen |
+| REF-0275 | reel | 18 | 3 | 6/6 | ok | pass | Direct structural & pacing blueprint for S1E01/EP01 Mahabharat teaser  |
+| REF-0276 | reel | 18 | 3 | 6/6 | ok | pass | Karna tragic arc & Kurukshetra Day 17 climax mood progression (Kavach- |
+| REF-0277 | reel | 18 | 3 | 6/6 | ok | pass | Iconic Bhishma-Vadha / Day 9 beat where Krishna breaks his vow and cha |
+| REF-0278 | reel | 18 | 3 | 7/7 | ok | pass | Great inspiration for animated episode title/end-credit craft sequence |
 | REF-0279 | reel | 16 | 3 | 6/6 | ok | pass | Core choreography & lighting target for Arjuna / Karna chariot clash d |
 | REF-0280 | reel | 16 | 3 | 6/6 | ok | pass | Direct shot-blocking and formation blueprint for EP01 Virata/Kurukshet |
 | REF-0281 | reel | 16 | 3 | 6/6 | ok | pass | Premier conceptual reference for Krishna's Vishwaroopa sequence: swirl |

@@ -28,7 +28,8 @@ CHECKLIST = [
               "vermilion, gold, cyan", src="lighting / palette", visual=True),
 ]
 VISUAL = {
-    7: "pending",
+    7: "partial: self-lit painted plates, strong magenta/violet nebula with a cyan bloom, gold rayed halo and cyan aura "
+       "ring read well; Krishna's skin reads grey-mauve rather than clearly blue and his costume stays red",
 }
 
 

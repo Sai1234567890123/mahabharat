@@ -662,3 +662,62 @@ def wing_swarm(center, spread, n=40, span=(1.0, 3.0), m=None, seed=0, name="swar
     o = k.join(P, name)
     o.visible_shadow = False
     return o
+
+
+# ------------------------------------------------------------------------------------------------- wave 11 helpers
+def split_mat(name, clay=(0.78, 0.78, 0.8), lit=(0.03, 0.025, 0.025), rim=(1.0, 0.42, 0.08), rim_strength=6.0,
+              slope=1.0, offset=0.0, rim_power=1.0):
+    """before/after diagonal wipe in one material: screen-space (window) split between a matte clay pass
+    (bottom-right) and a dark sooty final look with a fiery fresnel rim (top-left). lit side where y > slope*x + offset."""
+    m = bpy.data.materials.new(name)
+    nt = m.node_tree
+    for n in list(nt.nodes):
+        nt.nodes.remove(n)
+    out = nt.nodes.new("ShaderNodeOutputMaterial")
+    tc = nt.nodes.new("ShaderNodeTexCoord")
+    sep = nt.nodes.new("ShaderNodeSeparateXYZ")
+    nt.links.new(tc.outputs["Window"], sep.inputs[0])
+    mul = nt.nodes.new("ShaderNodeMath"); mul.operation = "MULTIPLY_ADD"
+    mul.inputs[1].default_value = slope; mul.inputs[2].default_value = offset
+    nt.links.new(sep.outputs["X"], mul.inputs[0])
+    gt = nt.nodes.new("ShaderNodeMath"); gt.operation = "GREATER_THAN"
+    nt.links.new(sep.outputs["Y"], gt.inputs[0]); nt.links.new(mul.outputs[0], gt.inputs[1])
+    c = nt.nodes.new("ShaderNodeBsdfPrincipled")
+    c.inputs["Base Color"].default_value = (*clay, 1); c.inputs["Roughness"].default_value = 0.85
+    l = nt.nodes.new("ShaderNodeBsdfPrincipled")
+    l.inputs["Base Color"].default_value = (*lit, 1); l.inputs["Roughness"].default_value = 0.6
+    lw = nt.nodes.new("ShaderNodeLayerWeight"); lw.inputs["Blend"].default_value = 0.35
+    l.inputs["Emission Color"].default_value = (*rim, 1)
+    pw = nt.nodes.new("ShaderNodeMath"); pw.operation = "POWER"; pw.inputs[1].default_value = rim_power
+    sm = nt.nodes.new("ShaderNodeMath"); sm.operation = "MULTIPLY"; sm.inputs[1].default_value = rim_strength
+    nt.links.new(lw.outputs["Facing"], pw.inputs[0]); nt.links.new(pw.outputs[0], sm.inputs[0])
+    nt.links.new(sm.outputs[0], l.inputs["Emission Strength"])
+    mix = nt.nodes.new("ShaderNodeMixShader")
+    nt.links.new(gt.outputs[0], mix.inputs["Fac"])
+    nt.links.new(c.outputs[0], mix.inputs[1]); nt.links.new(l.outputs[0], mix.inputs[2])
+    nt.links.new(mix.outputs[0], out.inputs["Surface"])
+    return m
+
+
+def split_emission(name, a=(0.55, 0.62, 0.72), b=(0.06, 0.02, 0.015), sa=1.0, sb=1.0, slope=1.0, offset=0.0):
+    """emission-only backdrop with the same window-space diagonal split (a = clay side, b = lit side)"""
+    m = bpy.data.materials.new(name)
+    nt = m.node_tree
+    for n in list(nt.nodes):
+        nt.nodes.remove(n)
+    out = nt.nodes.new("ShaderNodeOutputMaterial")
+    tc = nt.nodes.new("ShaderNodeTexCoord")
+    sep = nt.nodes.new("ShaderNodeSeparateXYZ")
+    nt.links.new(tc.outputs["Window"], sep.inputs[0])
+    mul = nt.nodes.new("ShaderNodeMath"); mul.operation = "MULTIPLY_ADD"
+    mul.inputs[1].default_value = slope; mul.inputs[2].default_value = offset
+    nt.links.new(sep.outputs["X"], mul.inputs[0])
+    gt = nt.nodes.new("ShaderNodeMath"); gt.operation = "GREATER_THAN"
+    nt.links.new(sep.outputs["Y"], gt.inputs[0]); nt.links.new(mul.outputs[0], gt.inputs[1])
+    ea = nt.nodes.new("ShaderNodeEmission"); ea.inputs[0].default_value = (*a, 1); ea.inputs[1].default_value = sa
+    eb = nt.nodes.new("ShaderNodeEmission"); eb.inputs[0].default_value = (*b, 1); eb.inputs[1].default_value = sb
+    mix = nt.nodes.new("ShaderNodeMixShader")
+    nt.links.new(gt.outputs[0], mix.inputs["Fac"])
+    nt.links.new(ea.outputs[0], mix.inputs[1]); nt.links.new(eb.outputs[0], mix.inputs[2])
+    nt.links.new(mix.outputs[0], out.inputs["Surface"])
+    return m

@@ -21,8 +21,8 @@ CHECKLIST = [
     dict(item="Smoky burnt umber, deep amber gold, ember orange, silhouette black; sacred hypnotic dawn ritual",
          src="palette / atmosphere", visual=True),
 ]
-VISUAL = {6: "partial: dense warm amber-brown haze lit by orange flame points, the haloed multi-tier aarti stand and diagonal spotlight shafts reads as the fog benchmark, but the haze is too uniform: the smoke shells and mist flatten the lower half so the crowd silhouettes (scored present) barely read, and the god-rays are hard-edged bars",
-          7: "partial: burnt umber, amber gold and ember orange are right and the mood is hypnotic, but silhouette black is almost missing (the crowd is fogged out) and the lamp line reads as small dots rather than a strong diagonal"}
+VISUAL = {6: "partial: haze cut hard; the frame is dark umber lit almost only by the lamp line, the blazing tiered stand and a warm smoke glow behind the crowd, which is far less than 'ultra-dense' haze; the spotlight shafts at top left still read as thin hard bars",
+          7: "pass: burnt umber steps, amber-gold glow, ember-orange flames and silhouette-black crowd cut against the lit band; the multi-tier aarti stand is the clear subject on the right (crowd figures are simple post-like shapes)"}
 
 
 def build(k):
@@ -31,82 +31,96 @@ def build(k):
     import bpy
     import _agent5 as A
     rnd = random.Random(5)
-    k.render_setup(samples=20, style="photoreal", exposure=0.4)
-    k.world_sky(zenith=(0.05, 0.03, 0.015), horizon=(0.3, 0.16, 0.06), ground=(0.03, 0.02, 0.01), strength=0.9)
-    k.light("AREA", (0, 30, 14), color=(1.0, 0.55, 0.22), energy=6000, size=20, target=(0, 4, 3))   # dawn haze fill from the river
-    # river below the bottom step
-    k.plane("river", 200, 120, (0, 70, -0.6), k.mat("river", (0.02, 0.015, 0.01), 0.1, spec=0.7))
+    k.render_setup(samples=20, style="photoreal", exposure=0.2)
+    k.world_sky(zenith=(0.02, 0.012, 0.006), horizon=(0.12, 0.06, 0.02), ground=(0.01, 0.006, 0.003), strength=0.6)
+    k.light("AREA", (0, 40, 16), color=(1.0, 0.55, 0.22), energy=900, size=20, target=(0, 4, 3))   # faint dawn fill off the river
+    # river below the landing
+    k.plane("river", 200, 120, (0, 80, -0.6), k.mat("river", (0.02, 0.015, 0.01), 0.1, spec=0.7))
     stone = k.mat_noise("ghat_stone", (0.12, 0.08, 0.05), (0.22, 0.15, 0.09), scale=4.0, rough=0.85, bump=0.3)
     S = []
     for i in range(14):   # steps descend toward +Y (river)
         top = 6.5 - i * 0.5
         S.append(k.box(f"step{i}", (40, 1.1, top + 1), (0, i * 1.1, top / 2 - 0.5), stone))
+    S.append(k.box("landing", (40, 6.0, 1.0), (0, 18.4, -0.5), stone))   # flat landing at the water, under the crowd
     for o in S:
         k.tag(o, "ghat")
     brass = k.mat("brass", (0.6, 0.38, 0.12), 0.3, metal=1.0)
-    flame = k.emission("flame", (1.0, 0.45, 0.08), 14.0)
-    halo_m = k.glow_falloff("flame_halo", (1.0, 0.5, 0.15), 1.0, 2.0)
+    flame = k.emission("flame", (1.0, 0.45, 0.08), 18.0)
+    halo_m = k.glow_falloff("flame_halo", (1.0, 0.5, 0.15), 0.9, 3.0)
 
     def top_at(y):
+        if y > 15.4:
+            return 0.0
         i = max(0, min(13, int(y / 1.1)))
         return 6.5 - i * 0.5
 
-    # seven lamp posts on a diagonal across the steps
+    # seven lamp posts on a diagonal climbing the steps (left-front to right-back in frame)
     for j in range(7):
-        x = -5.0 + j * 1.6
-        y = 1.0 + j * 1.25
+        x = 4.5 - j * 1.3
+        y = 11.0 - j * 1.2
         z0 = top_at(y)
-        post = k.cyl(f"lamp_post{j}", 0.05, 1.6, (x, y, z0), brass, seg=10)
-        bowl = k.sphere(f"lamp_bowl{j}", 0.18, (x, y, z0 + 1.65), brass, seg=12, scale=(1, 1, 0.45))
+        post = k.cyl(f"lamp_post{j}", 0.06, 1.7, (x, y, z0), brass, seg=10)
+        bowl = k.sphere(f"lamp_bowl{j}", 0.22, (x, y, z0 + 1.75), brass, seg=12, scale=(1, 1, 0.45))
         k.tag(post, "lamps"); k.tag(bowl, "lamps")
-        f = k.sphere(f"flame{j}", 0.19, (x, y, z0 + 1.85), flame, seg=10, scale=(0.9, 0.9, 1.9))
+        f = k.sphere(f"flame{j}", 0.22, (x, y, z0 + 1.98), flame, seg=10, scale=(0.9, 0.9, 1.9))
         f.visible_shadow = False
         k.tag(f, "flames")
-        hl = k.sphere(f"flame_halo{j}", 0.42, (x, y, z0 + 1.85), halo_m, seg=16)
+        hl = k.sphere(f"flame_halo{j}", 0.45, (x, y, z0 + 1.98), halo_m, seg=16)
         hl.visible_shadow = False
         k.tag(hl, "halos")
-        k.light("POINT", (x, y - 0.2, z0 + 1.9), color=(1.0, 0.45, 0.1), energy=220, size=0.15)
-    # circular multi-tiered aarti stand on the right
-    sx, sy = -5.4, 6.2
+        k.light("POINT", (x, y - 0.2, z0 + 2.0), color=(1.0, 0.45, 0.1), energy=260, size=0.15)
+    # circular multi-tiered aarti stand on the right: the subject, big and close
+    sx, sy = -3.0, 12.6
     sz = top_at(sy)
-    T = [k.cyl("stand_shaft", 0.11, 3.0, (sx, sy, sz), brass, seg=12), k.cyl("stand_foot", 0.45, 0.2, (sx, sy, sz), brass, seg=20)]
-    for t, (r, z) in enumerate(((1.25, 1.5), (0.95, 2.15), (0.65, 2.75), (0.35, 3.2))):
-        T.append(k.torus(f"stand_ring{t}", r, 0.05, (sx, sy, sz + z), brass, seg=48, minor=6))
-        n = int(8 + r * 14)
+    T = [k.cyl("stand_shaft", 0.14, 4.2, (sx, sy, sz), brass, seg=12), k.cyl("stand_foot", 0.6, 0.25, (sx, sy, sz), brass, seg=20),
+         k.sphere("stand_kalash", 0.28, (sx, sy, sz + 4.4), brass, seg=14)]
+    sflame = k.emission("stand_flame", (1.0, 0.42, 0.06), 4.5)
+    for t, (r, z) in enumerate(((1.6, 1.9), (1.25, 2.7), (0.9, 3.4), (0.5, 3.95))):
+        T.append(k.torus(f"stand_ring{t}", r, 0.07, (sx, sy, sz + z), brass, seg=48, minor=6))
+        T.append(k.cyl(f"stand_tray{t}", r, 0.06, (sx, sy, sz + z - 0.06), brass, seg=40))
+        n = int(10 + r * 14)
         for q in range(n):
             a = 2 * math.pi * q / n
-            f = k.sphere(f"stand_flame{t}_{q}", 0.09, (sx + r * math.cos(a), sy + r * math.sin(a), sz + z + 0.1), flame, seg=8,
-                         scale=(0.9, 0.9, 1.9))
+            f = k.sphere(f"stand_flame{t}_{q}", 0.11, (sx + r * math.cos(a), sy + r * math.sin(a), sz + z + 0.14), sflame, seg=8,
+                         scale=(0.9, 0.9, 2.0))
             f.visible_shadow = False
             k.tag(f, "stand")
     for o in T:
         k.tag(o, "stand")
-    sh = k.sphere("stand_halo", 1.6, (sx, sy, sz + 2.3), halo_m, seg=20, scale=(1, 1, 1.2))
+    sh = k.sphere("stand_halo", 2.0, (sx, sy, sz + 3.0), halo_m, seg=20, scale=(1, 1, 1.1))
     sh.visible_shadow = False
     k.tag(sh, "halos")
-    k.light("POINT", (sx, sy - 0.6, sz + 2.2), color=(1.0, 0.5, 0.12), energy=2500, size=0.6)
-    # crowd silhouettes on the lower steps (closest to the river) and along the near edge
-    sil = k.mat("crowd_black", (0.008, 0.006, 0.005), 0.9)
+    k.light("POINT", (sx, sy + 1.2, sz + 3.0), color=(1.0, 0.5, 0.12), energy=1800, size=0.6)
+    # crowd: black silhouettes on the landing and lowest steps, between camera and fire
+    sil = k.emission("crowd_black", (0.004, 0.003, 0.002), 1.0)
     C = []
-    for i in range(110):
-        y = rnd.uniform(10.5, 15.2)
+    for i in range(130):
+        y = rnd.uniform(13.8, 19.5)
         x = rnd.uniform(-9, 9)
+        if (x - sx) ** 2 + (y - sy) ** 2 < 2.5 ** 2:
+            continue
         z = top_at(y)
-        hh = rnd.uniform(1.55, 1.8)
-        C.append(k.cyl(f"cb{i}", 0.25, hh - 0.25, (x, y, z), sil, seg=8, r2=0.21))
+        hh = rnd.uniform(1.55, 1.85)
+        C.append(k.cyl(f"cb{i}", 0.22, hh - 0.35, (x, y, z), sil, seg=8, r2=0.24))
+        C.append(k.sphere(f"cs{i}", 0.3, (x, y, z + hh - 0.38), sil, seg=8, scale=(1, 0.6, 0.38)))   # shoulders
         C.append(k.sphere(f"ch{i}", 0.14, (x, y, z + hh - 0.1), sil, seg=8))
     k.tag(k.join(C, "crowd"), "crowd")
-    # diffuse spotlight halo + god-rays from upper left through the smoke (aimed away from the camera)
-    for o in k.light_rays((-14, 16, 22), (2, 6, 4), n=7, length=26, spread=7, width=(0.08, 0.25), color=(1.0, 0.62, 0.25),
-                          strength=0.6, seed=2, name="godray"):
+    # one diffuse spotlight halo with a few thin soft shafts from upper left (away from the camera)
+    for o in k.light_rays((9, 4, 16), (-1, 10, 2), n=4, length=18, spread=7, width=(0.1, 0.2), color=(1.0, 0.55, 0.2),
+                          strength=0.12, seed=2, name="godray"):
         k.tag(o, "rays")
-    k.light("SPOT", (-14, 16, 22), color=(1.0, 0.6, 0.25), energy=60000, size=2, target=(2, 6, 4), spot=30, blend=0.8)
-    # thick haze: glowing smoke shells hanging over the steps
-    smoke = k.glow_falloff("smoke", (0.6, 0.32, 0.12), 0.35, 2.5)
-    for i in range(6):
-        o = k.sphere(f"smoke{i}", rnd.uniform(4, 6), (rnd.uniform(-6, 6), rnd.uniform(2, 12), rnd.uniform(3, 6)), smoke, seg=16,
-                     scale=(1.6, 1.0, 0.6))
+    k.light("SPOT", (12, 2, 18), color=(1.0, 0.6, 0.25), energy=15000, size=3, target=(0, 10, 2), spot=35, blend=1.0)
+    # warm smoke glow just behind the crowd so the heads cut black against it, plus a faint amber haze high up
+    back = k.glow_falloff("crowd_backglow", (1.0, 0.42, 0.1), 0.8, 2.0)
+    for i, x in enumerate((-6, 0, 6)):
+        o = k.sphere(f"backglow{i}", 3.2, (x, 12.4, 2.2), back, seg=20, scale=(1.4, 0.4, 0.55))
         o.visible_shadow = False
         k.tag(o, "smoke")
-    k.camera((2.0, 19.5, 9.0), (-1.2, 5.0, 5.0), lens=30)
-    k.post(mist=(5, 24, (0.45, 0.26, 0.1), 0.5), bloom=0.6, bloom_threshold=0.9, vignette=0.35, contrast=8, saturation=1.1)
+    k.light("POINT", (0, 12.8, 1.6), color=(1.0, 0.45, 0.12), energy=2500, size=2.0)
+    hz = k.glow_falloff("high_haze", (0.55, 0.26, 0.08), 0.35, 1.5)
+    for i, x in enumerate((-5, 4)):
+        o = k.sphere(f"haze{i}", 6, (x, 0, 11), hz, seg=16, scale=(1.4, 0.6, 0.7))
+        o.visible_shadow = False
+        k.tag(o, "smoke")
+    k.camera((1.5, 25.0, 7.2), (-0.8, 9.0, 3.6), lens=32)
+    k.post(mist=(14, 40, (0.4, 0.2, 0.07), 0.35), bloom=0.5, bloom_threshold=1.2, vignette=0.4, contrast=14, saturation=1.1)

@@ -527,3 +527,77 @@ def rocks(k, center, spread, n, r=(0.6, 1.6), m=None, seed=0, name="rock", flat=
         k.displace(o, rr * 0.35, rr * 0.8, seed + i)
         out.append(o)
     return out
+
+
+# ----------------------------------------------------------------------------------------------- wave 11 helpers
+def register_poses4(k):
+    """wave-11 poses"""
+
+    def arms_spread(h):
+        """surrender: both arms spread wide and a little low, palms open, chin lifted"""
+        from moves import arm
+        for s in "LR":
+            arm(h, s, (0.9, -0.1, -0.35), (0.95, -0.1, -0.2), (0.95, -0.1, -0.15))
+        h.fingers("L", 10, spread=10); h.fingers("R", 10, spread=10)
+        h.turn("head", "X", -12)
+
+    for fn in (arms_spread,):
+        k.POSES[fn.__name__] = fn
+
+
+def shadow_figure(k, name, loc, h, m, eye_m=None, horns=False, face_to=None, eye_r=0.045):
+    """black shadow-crowd figure (tapered body, head, optional horns) with two emissive eyes facing face_to (xy)"""
+    x, y, z = loc
+    P = [k.cyl(name + "_body", 0.26 * h / 1.8, h * 0.78, (0, 0, 0), m, seg=10, r2=0.17 * h / 1.8),
+         k.sphere(name + "_head", 0.15 * h / 1.8, (0, 0, h * 0.86), m, seg=10, scale=(1, 1, 1.15))]
+    if horns:
+        for sx in (-1, 1):
+            P.append(k.cyl(name + f"_horn{sx}", 0.05, 0.3 * h / 1.8, (sx * 0.1, 0, h * 0.92), m, seg=6, r2=0.0, rot=(0, sx * 30, 0)))
+    o = k.join(P, name)
+    o.location = (x, y, z)
+    ang = 0.0
+    if face_to is not None:
+        ang = math.atan2(face_to[0] - x, -(face_to[1] - y))   # rotate local -Y toward face_to
+    o.rotation_euler = (0, 0, ang)
+    eyes = []
+    if eye_m is not None:
+        for sx in (-1, 1):
+            lx, ly = sx * 0.055 * h / 1.8, -0.14 * h / 1.8
+            ca, sa = math.cos(ang), math.sin(ang)
+            e = k.sphere(name + f"_eye{sx}", eye_r, (x + lx * ca - ly * sa, y + lx * sa + ly * ca, z + h * 0.87), eye_m, seg=8,
+                         scale=(1.3, 0.5, 0.7))
+            e.rotation_euler = (0, 0, ang)
+            e.visible_shadow = False
+            eyes.append(e)
+    return o, eyes
+
+
+# ------------------------------------------------------------------ wave 12 helpers (REF-0389)
+def tint_hero(h, color, fac=0.6, blend="COLOR", skip=("FACE_",)):
+    """re-tint a rigged hero whose skin and costume share one baked texture (Material_0_detail): insert a Mix node
+    (blend COLOR keeps the texture's values, takes the hue/sat of `color`) before every Principled Base Color"""
+    done = set()
+    for o in h.rig.children_recursive:
+        if o.type != "MESH":
+            continue
+        for sl in o.material_slots:
+            m = sl.material
+            if m is None or m.name in done or any(m.name.startswith(s) for s in skip) or not m.use_nodes:
+                continue
+            done.add(m.name)
+            nt = m.node_tree
+            for n in list(nt.nodes):
+                if n.type != "BSDF_PRINCIPLED":
+                    continue
+                inp = n.inputs["Base Color"]
+                mx = nt.nodes.new("ShaderNodeMix")
+                mx.data_type = "RGBA"
+                mx.blend_type = blend
+                mx.inputs["Factor"].default_value = fac
+                mx.inputs["B"].default_value = (*color[:3], 1)
+                if inp.is_linked:
+                    nt.links.new(inp.links[0].from_socket, mx.inputs["A"])
+                else:
+                    mx.inputs["A"].default_value = inp.default_value
+                nt.links.new(mx.outputs["Result"], inp)
+    return sorted(done)

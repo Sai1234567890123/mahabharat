@@ -149,3 +149,11 @@ Per target: id, auto pass x/y, vs_target_cell (and old_vs_reel), one line on wha
 - `k.torus(rot, scale)` and `k.cyl(rot, scale)` scale on local axes after rotating: bake rotation first.
 - `k.mountains` ignores the z of `center`. `k.mat_noise` paving under a strength-5 sun washes to near white.
 - No `#` comment inside a CHECKLIST `dict(...)` before its trailing comma (syntax error).
+
+## Traps found in wave 11 (12 Dec)
+- `k.halo` seen face-on renders as a solid filled disc; in dark scenes use thin emission rings instead.
+- A camera outside a cave or dome shell renders black; in a 9:16 `k.hall` the side-wall windows fall outside the frame.
+- Hero objects have no `head_point()`: use `(h.rig.matrix_world @ h.pb["head"].matrix).translation`.
+- Anime style: emission above ~3 clips to grey-white; thin speed-line ribbons go dark under ink.
+- Low chariot shots: the front horse pair hides the charioteer.
+- A 120 m AREA light glares in a shiny ocean (use a small SPOT). `k.mountains` snow goes black under backlight.

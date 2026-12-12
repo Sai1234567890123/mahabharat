@@ -809,3 +809,35 @@ def zigzag_bolt(k, p0, p1, m, n=10, jitter=0.3, w=0.06, seed=0, name="bolt"):
     o = k.join([r1, r2], name)
     o.visible_shadow = False
     return o
+
+
+def wp_color(t):
+    """Blender weight-paint ramp: 0 = cobalt blue, 0.25 cyan, 0.5 green, 0.75 yellow, 1 = red"""
+    stops = [(0.0, (0.02, 0.04, 0.8)), (0.25, (0.0, 0.5, 0.75)), (0.5, (0.05, 0.7, 0.08)), (0.75, (0.85, 0.75, 0.02)),
+             (1.0, (0.85, 0.03, 0.02))]
+    t = max(0.0, min(1.0, t))
+    for (t0, c0), (t1, c1) in zip(stops, stops[1:]):
+        if t <= t1:
+            f = (t - t0) / (t1 - t0)
+            return tuple(a + (b - a) * f for a, b in zip(c0, c1))
+    return stops[-1][1]
+
+
+def cam_overlay(k, cam, rects, d=0.3, name="ui"):
+    """flat emissive screen-space rectangles parented to the camera (viewport UI chrome). rects = list of
+    (x0, y0, x1, y1, rgb, strength) in frame fractions (0,0 = bottom-left). Uses the camera's lens/sensor/aspect."""
+    import bpy
+    sc = bpy.context.scene
+    asp = sc.render.resolution_y / sc.render.resolution_x
+    hw = d * cam.data.sensor_width / 2 / cam.data.lens
+    W, H = 2 * hw, 2 * hw * asp
+    if asp > 1:     # portrait: sensor fits the height
+        H, W = 2 * hw, 2 * hw / asp
+    out = []
+    for i, (x0, y0, x1, y1, col, st) in enumerate(rects):
+        p = k.plane(f"{name}{i}", (x1 - x0) * W, (y1 - y0) * H, (0, 0, 0), k.emission(f"{name}{i}_m", col, st))
+        p.parent = cam
+        p.location = ((x0 + x1) / 2 * W - W / 2, (y0 + y1) / 2 * H - H / 2, -d + i * 1e-5)
+        p.visible_shadow = False
+        out.append(p)
+    return out

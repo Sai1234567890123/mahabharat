@@ -691,3 +691,67 @@ def tint_hero(h, color, fac=0.6, blend="COLOR", skip=("FACE_",)):
                     mx.inputs["A"].default_value = inp.default_value
                 nt.links.new(mx.outputs["Result"], inp)
     return sorted(done)
+
+
+# ------------------------------------------------------------------ wave 11 helpers (CON-0043/0044, REF-0026)
+def gada(k, loc, length, m_gold, dir=(0, 0, 1), name="gada", m_band=None):
+    """golden mace: grip at loc, shaft along dir, fluted ribbed head + finial at the far end"""
+    from mathutils import Vector as V
+    d = V(dir).normalized()
+    L = length
+    P = [k.cyl(name + "_shaft", L * 0.03, L * 0.72, (0, 0, 0), m_gold, seg=10)]
+    P.append(k.sphere(name + "_pommel", L * 0.05, (0, 0, -L * 0.02), m_gold, seg=10))
+    for j, z in enumerate((0.12, 0.3, 0.5, 0.66)):
+        P.append(k.torus(name + f"_band{j}", L * 0.038, L * 0.012, (0, 0, L * z), m_band or m_gold, seg=16, minor=6))
+    P.append(k.sphere(name + "_head", L * 0.17, (0, 0, L * 0.84), m_gold, seg=20, scale=(1, 1, 1.15)))
+    for j in range(8):
+        a = 2 * math.pi * j / 8
+        P.append(k.sphere(name + f"_flute{j}", L * 0.06, (math.cos(a) * L * 0.15, math.sin(a) * L * 0.15, L * 0.84), m_band or m_gold,
+                          seg=10, scale=(1, 1, 2.2)))
+    P.append(k.torus(name + "_collar", L * 0.1, L * 0.025, (0, 0, L * 0.7), m_band or m_gold, seg=24, minor=6))
+    P.append(k.cyl(name + "_finial", L * 0.04, L * 0.14, (0, 0, L * 1.02), m_gold, seg=10, r2=0.0))
+    o = k.join(P, name)
+    o.location = loc
+    o.rotation_euler = d.to_track_quat("Z", "Y").to_euler()
+    return o
+
+
+def flying_hanuman(k, loc, s=1.0, face=0.0, pitch=0.0, bank=0.0, name="hanuman", gada_obj=True):
+    """Hanuman from primitives (no rig) in horizontal Superman flight along local +Y: right fist forward, left hand
+    gripping a golden gada at his side, legs trailing, tail curling up, red dhoti, gold crown and armlets.
+    Returns (body, gada) as separate objects."""
+    from mathutils import Vector as V
+    skin = k.mat_noise(name + "_skin", (0.55, 0.24, 0.07), (0.8, 0.42, 0.14), scale=6, rough=0.55, bump=0.2)
+    red = k.mat(name + "_dhoti", (0.6, 0.05, 0.03), 0.6)
+    gold = k.mat(name + "_gold", (0.95, 0.65, 0.2), 0.25, metal=1.0)
+    P = [k.sphere(name + "_torso", 1.0, (0, 0, 0), skin, seg=16, scale=(0.24 * s, 0.42 * s, 0.19 * s)),
+         k.sphere(name + "_chest", 1.0, (0, 0.24 * s, 0.03 * s), skin, seg=16, scale=(0.32 * s, 0.2 * s, 0.2 * s)),
+         k.sphere(name + "_hips", 1.0, (0, -0.33 * s, 0), red, seg=14, scale=(0.22 * s, 0.17 * s, 0.17 * s)),
+         k.sphere(name + "_head", 0.13 * s, (0, 0.55 * s, 0.14 * s), skin, seg=14),
+         k.sphere(name + "_muzzle", 0.07 * s, (0, 0.64 * s, 0.1 * s), k.mat(name + "_muzzle", (0.85, 0.6, 0.35), 0.6), seg=10)]
+    cr = k.cyl(name + "_crown", 0.1 * s, 0.2 * s, (0, 0, 0), gold, seg=12, r2=0.02 * s)
+    cr.location = (0, 0.5 * s, 0.24 * s)
+    cr.rotation_euler = (math.radians(-55), 0, 0)
+    P.append(cr)
+    P.append(limb(k, (0.27 * s, 0.3 * s, 0.06 * s), (0.3 * s, 0.62 * s, 0.12 * s), (0.22 * s, 0.95 * s, 0.14 * s), skin, r=0.065 * s,
+                  name=name + "_armR"))
+    hand = V((-0.36 * s, -0.12 * s, -0.08 * s))
+    P.append(limb(k, (-0.27 * s, 0.26 * s, 0.02 * s), (-0.38 * s, 0.05 * s, -0.08 * s), tuple(hand), skin, r=0.065 * s,
+                  name=name + "_armL"))
+    for sx in (-1, 1):
+        P.append(limb(k, (sx * 0.11 * s, -0.38 * s, 0), (sx * 0.15 * s, -0.8 * s, 0.05 * s), (sx * 0.13 * s, -1.18 * s, 0.12 * s), skin,
+                      r=0.085 * s, name=name + f"_leg{sx}"))
+        P.append(k.torus(name + f"_armlet{sx}", 0.075 * s, 0.018 * s, (sx * 0.29 * s, 0.38 * s if sx > 0 else 0.17 * s, 0.07 * s),
+                         gold, rot=(90, 0, 0), seg=16, minor=6))
+    tail = [V((0, -0.42 * s, 0.1 * s)), V((0, -0.75 * s, 0.35 * s)), V((0.05 * s, -1.0 * s, 0.7 * s)), V((0.15 * s, -0.95 * s, 1.0 * s)),
+            V((0.05 * s, -0.8 * s, 1.12 * s))]
+    P.append(k.ribbon(name + "_tail", tail, [0.07 * s, 0.06 * s, 0.05 * s, 0.045 * s, 0.03 * s], skin, up=(1, 0, 0)))
+    P[-1].modifiers.new("sol", "SOLIDIFY").thickness = 0.05 * s
+    body = k.join(P, name)
+    g = None
+    if gada_obj:
+        g = gada(k, tuple(hand + V((0, 0.12 * s, 0))), 1.3 * s, gold, dir=(0, -1, 0.05), name=name + "_gada")
+        g.parent = body
+    body.location = loc
+    body.rotation_euler = (math.radians(pitch), math.radians(bank), math.radians(face))
+    return body, g

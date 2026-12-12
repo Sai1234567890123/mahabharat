@@ -678,3 +678,417 @@ def jali_mat(name, color=(0.7, 0.5, 0.26), scale=6.0, hole=0.32, rough=0.8):
     nt.links.new(bs.outputs[0], mx.inputs[1]); nt.links.new(tr.outputs[0], mx.inputs[2])
     nt.links.new(mx.outputs[0], out.inputs["Surface"])
     return m
+
+
+def spectral_mat(name, color=(0.0, 0.9, 1.0), strength=6.0, base=0.12, blend=0.25):
+    """translucent astral-projection skin: transparent body with a bright fresnel rim (outline glow)"""
+    import bpy
+    m = bpy.data.materials.new(name)
+    nt = m.node_tree
+    nt.nodes.clear()
+    out = nt.nodes.new("ShaderNodeOutputMaterial")
+    lw = nt.nodes.new("ShaderNodeLayerWeight"); lw.inputs["Blend"].default_value = blend
+    mr = nt.nodes.new("ShaderNodeMapRange"); mr.inputs["To Min"].default_value = base
+    nt.links.new(lw.outputs["Facing"], mr.inputs["Value"])
+    em = nt.nodes.new("ShaderNodeEmission"); em.inputs["Color"].default_value = (*color[:3], 1)
+    em.inputs["Strength"].default_value = strength
+    tr = nt.nodes.new("ShaderNodeBsdfTransparent")
+    mix = nt.nodes.new("ShaderNodeMixShader")
+    nt.links.new(mr.outputs["Result"], mix.inputs[0]); nt.links.new(tr.outputs[0], mix.inputs[1]); nt.links.new(em.outputs[0], mix.inputs[2])
+    nt.links.new(mix.outputs[0], out.inputs["Surface"])
+    try:
+        m.surface_render_method = "BLENDED"
+    except AttributeError:
+        pass
+    return m
+
+
+def trishul(k, base, h, m, name="trishul"):
+    """upright trident: shaft, cross-bar, three prongs (outer ones curving out), damaru knot"""
+    x, y, z = base
+    P = [k.cyl(name + "_shaft", 0.025 * h / 2.6, h * 0.82, (x, y, z), m, seg=8)]
+    zt = z + h * 0.82
+    P.append(k.box(name + "_bar", (h * 0.18, 0.03, 0.04), (x, y, zt), m))
+    P.append(k.cyl(name + "_mid", 0.02, h * 0.18, (x, y, zt), m, seg=6, r2=0.002))
+    for sx in (-1, 1):
+        P.append(k.ribbon(name + f"_p{sx}", [(x + sx * h * 0.09, y, zt), (x + sx * h * 0.11, y, zt + h * 0.07),
+                                              (x + sx * h * 0.07, y, zt + h * 0.15)], [0.05, 0.04, 0.0], m, up=(0, 1, 0)))
+    P.append(k.sphere(name + "_knot", 0.05, (x, y, zt - h * 0.08), m, seg=10, scale=(1, 1, 1.4)))
+    return k.join(P, name)
+
+
+def lathe_pillar(k, loc, h, m, name="lathe"):
+    """Hoysala lathe-turned bell pillar: square plinth, stacked turned discs/bells, square bracket capital"""
+    x, y, z = loc
+    P = [k.box(name + "_plinth", (0.9, 0.9, 0.4), (x, y, z + 0.2), m)]
+    prof = [(0.36, 0.0), (0.27, 0.15), (0.34, 0.1), (0.22, 0.6), (0.3, 0.15), (0.4, 0.25), (0.3, 0.15), (0.22, 0.9),
+            (0.26, 0.1), (0.36, 0.3), (0.26, 0.1), (0.2, 0.6), (0.42, 0.2), (0.52, 0.25)]
+    zz = z + 0.4
+    sc = (h - 0.4) / sum(p[1] for p in prof)
+    for i, (r, dh) in enumerate(prof):
+        P.append(k.cyl(f"{name}_s{i}", r, dh * sc, (x, y, zz), m, seg=24, r2=prof[min(i + 1, len(prof) - 1)][0]))
+        zz += dh * sc
+    P.append(k.box(name + "_bracket", (1.2, 1.2, 0.25), (x, y, zz + 0.12), m))
+    return k.join(P, name)
+
+
+def gopuram(k, loc, s, m, storeys=8, name="gopuram", face=0.0):
+    """Dravidian gateway tower: base block, receding storeys with cornices and kudu niches, barrel-vault crown,
+    kalasha finials. s = metres per unit (s=1: 24 m wide, ~48 m tall)"""
+    P = [k.box(f"{name}_base", (24 * s, 12 * s, 10 * s), (0, 0, 5 * s), m),
+         k.box(f"{name}_door", (5 * s, 12.4 * s, 8 * s), (0, 0, 4 * s), k.mat(name + "_dark", (0.01, 0.008, 0.006), rough=0.9))]
+    z = 10 * s
+    for i in range(storeys):
+        f = 1 - i / (storeys + 2)
+        hh = 4.2 * s
+        P.append(k.box(f"{name}_t{i}", (22 * s * f, 10 * s * f, hh), (0, 0, z + hh / 2), m))
+        P.append(k.box(f"{name}_c{i}", (23 * s * f, 11 * s * f, 0.5 * s), (0, 0, z + hh), m))
+        for j in range(-2, 3):        # kudu niches / pilasters on the front face
+            P.append(k.box(f"{name}_n{i}_{j}", (1.4 * s * f, 0.6 * s, hh * 0.6), (j * 4.2 * s * f, -5 * s * f - 0.2 * s, z + hh * 0.5), m))
+        z += hh
+    P.append(k.cyl(f"{name}_vault", 2.6 * s, 10 * s, (-5 * s, 0, z + 1.6 * s), m, rot=(0, 90, 0)))
+    for j in range(5):
+        P.append(k.cyl(f"{name}_kal{j}", 0.35 * s, 2.4 * s, (-4 * s + j * 2 * s, 0, z + 3.6 * s), m, r2=0.05))
+    g = k.join(P, name)
+    g.location = loc
+    g.rotation_euler = (0, 0, math.radians(face))
+    return g
+
+
+def flower_meadow(k, center, extent, n, m, r=(0.04, 0.09), seed=0, name="flowers"):
+    """small pale flower heads scattered just above the ground (one mesh)"""
+    import bmesh
+    from mathutils import Matrix
+    rnd = random.Random(seed)
+    bm = bmesh.new()
+    cx, cy = center
+    for _ in range(n):
+        p = Vector((cx + rnd.uniform(-extent[0], extent[0]), cy + rnd.uniform(-extent[1], extent[1]), rnd.uniform(0.15, 0.5)))
+        bmesh.ops.create_icosphere(bm, subdivisions=1, radius=rnd.uniform(*r), matrix=Matrix.Translation(p))
+    return k.mesh_obj(name, bm, m)
+
+
+def figure(k, J, skin, cloth=None, armor=None, name="fig", s=1.0, head_r=0.12, muscle=1.0):
+    """primitive humanoid from a joint dict (local metres, figure ~1.8 m): keys pelvis chest head
+    sL eL hL sR eR hR (shoulder/elbow/hand) pL kL fL pR kR fR (hip/knee/foot). Missing keys are skipped.
+    cloth = dhoti around the pelvis and thighs, armor = breastplate shell. Returns the joined object."""
+    V = {n: Vector(p) * s for n, p in J.items()}
+    cloth = cloth or skin
+    P = []
+    mu = muscle * s
+    if "pelvis" in V and "chest" in V:
+        P.append(tube(k, [V["pelvis"], V["chest"]], 0.16 * mu, 0.2 * mu, armor or skin, name=name + "_torso", seg=14))
+        P.append(k.sphere(name + "_chestb", 0.21 * mu, tuple(V["chest"]), armor or skin, seg=16, scale=(1.25, 0.8, 0.75)))
+        P.append(k.sphere(name + "_hipb", 0.19 * mu, tuple(V["pelvis"]), cloth, seg=16, scale=(1.15, 0.9, 0.8)))
+    if "head" in V:
+        P.append(k.sphere(name + "_head", head_r * s, tuple(V["head"]), skin, seg=16, scale=(0.9, 1.0, 1.1)))
+        if "chest" in V:
+            P.append(tube(k, [V["chest"], V["head"]], 0.07 * mu, 0.06 * mu, skin, name=name + "_neck", seg=10))
+    for a, b, c, r0 in (("sL", "eL", "hL", 0.075), ("sR", "eR", "hR", 0.075), ("pL", "kL", "fL", 0.1), ("pR", "kR", "fR", 0.1)):
+        if a in V and b in V:
+            leg = a.startswith("p")
+            m1 = cloth if leg else skin
+            P.append(tube(k, [V[a], V[b]], r0 * mu, r0 * 0.8 * mu, m1, name=f"{name}_{a}{b}", seg=10))
+            if c in V:
+                P.append(tube(k, [V[b], V[c]], r0 * 0.8 * mu, r0 * 0.55 * mu, skin, name=f"{name}_{b}{c}", seg=10))
+                P.append(k.sphere(f"{name}_{c}x", (0.06 if not leg else 0.07) * mu, tuple(V[c]), skin, seg=10,
+                                  scale=(1, 1.6, 0.7) if leg else (1, 1, 1)))
+            if not leg:
+                P.append(k.sphere(f"{name}_{a}d", 0.1 * mu, tuple(V[a]), armor or skin, seg=12))
+    return k.join(P, name)
+
+
+def zigzag_bolt(k, p0, p1, m, n=10, jitter=0.3, w=0.06, seed=0, name="bolt"):
+    """jagged emissive lightning ribbon from p0 to p1 (seen from any side: two crossed ribbons)"""
+    rnd = random.Random(seed)
+    a, b = Vector(p0), Vector(p1)
+    pts = [a.lerp(b, i / n) + (Vector([rnd.uniform(-jitter, jitter) for _ in range(3)]) if 0 < i < n else Vector()) for i in range(n + 1)]
+    ws = [w * (1 - 0.6 * i / n) for i in range(n + 1)]
+    r1 = k.ribbon(name + "_a", [tuple(p) for p in pts], ws, m, up=(0, 1, 0))
+    r2 = k.ribbon(name + "_b", [tuple(p) for p in pts], ws, m, up=(1, 0, 0))
+    o = k.join([r1, r2], name)
+    o.visible_shadow = False
+    return o
+
+
+def wp_color(t):
+    """Blender weight-paint ramp: 0 = cobalt blue, 0.25 cyan, 0.5 green, 0.75 yellow, 1 = red"""
+    stops = [(0.0, (0.02, 0.04, 0.8)), (0.25, (0.0, 0.5, 0.75)), (0.5, (0.05, 0.7, 0.08)), (0.75, (0.85, 0.75, 0.02)),
+             (1.0, (0.85, 0.03, 0.02))]
+    t = max(0.0, min(1.0, t))
+    for (t0, c0), (t1, c1) in zip(stops, stops[1:]):
+        if t <= t1:
+            f = (t - t0) / (t1 - t0)
+            return tuple(a + (b - a) * f for a, b in zip(c0, c1))
+    return stops[-1][1]
+
+
+def cam_overlay(k, cam, rects, d=0.3, name="ui"):
+    """flat emissive screen-space rectangles parented to the camera (viewport UI chrome). rects = list of
+    (x0, y0, x1, y1, rgb, strength) in frame fractions (0,0 = bottom-left). Uses the camera's lens/sensor/aspect."""
+    import bpy
+    sc = bpy.context.scene
+    asp = sc.render.resolution_y / sc.render.resolution_x
+    hw = d * cam.data.sensor_width / 2 / cam.data.lens
+    W, H = 2 * hw, 2 * hw * asp
+    if asp > 1:     # portrait: sensor fits the height
+        H, W = 2 * hw, 2 * hw / asp
+    out = []
+    for i, (x0, y0, x1, y1, col, st) in enumerate(rects):
+        p = k.plane(f"{name}{i}", (x1 - x0) * W, (y1 - y0) * H, (0, 0, 0), k.emission(f"{name}{i}_m", col, st))
+        p.parent = cam
+        p.location = ((x0 + x1) / 2 * W - W / 2, (y0 + y1) / 2 * H - H / 2, -d + i * 1e-5)
+        p.visible_shadow = False
+        out.append(p)
+    return out
+
+
+def noise_emission_mat(name, c1, c2, strength=2.0, scale=2.0, alpha=1.0, detail=8.0, lo=0.35, hi=0.75):
+    """(copied from _agent3 for REF-0327) emissive cloudy noise (nebula plates, cosmic body): noise -> ramp(c1..c2) -> emission, mixed with transparency
+    by the same noise when alpha < 1"""
+    import bpy
+    m = bpy.data.materials.new(name)
+    m.use_nodes = True
+    nt = m.node_tree
+    nt.nodes.clear()
+    out = nt.nodes.new("ShaderNodeOutputMaterial")
+    nz = nt.nodes.new("ShaderNodeTexNoise")
+    nz.inputs["Scale"].default_value = scale
+    nz.inputs["Detail"].default_value = detail
+    rp = nt.nodes.new("ShaderNodeValToRGB")
+    e = rp.color_ramp.elements
+    e[0].position, e[0].color = lo, (*c1, 1)
+    e[1].position, e[1].color = hi, (*c2, 1)
+    nt.links.new(nz.outputs["Fac"], rp.inputs["Fac"])
+    em = nt.nodes.new("ShaderNodeEmission")
+    em.inputs["Strength"].default_value = strength
+    nt.links.new(rp.outputs["Color"], em.inputs["Color"])
+    if alpha >= 1.0:
+        nt.links.new(em.outputs[0], out.inputs[0])
+        return m
+    tr = nt.nodes.new("ShaderNodeBsdfTransparent")
+    mx = nt.nodes.new("ShaderNodeMixShader")
+    mr = nt.nodes.new("ShaderNodeMapRange")
+    mr.inputs["From Min"].default_value = lo - 0.1
+    mr.inputs["From Max"].default_value = hi + 0.1
+    mr.inputs["To Max"].default_value = alpha
+    nt.links.new(nz.outputs["Fac"], mr.inputs["Value"])
+    nt.links.new(mr.outputs["Result"], mx.inputs["Fac"])
+    nt.links.new(tr.outputs[0], mx.inputs[1])
+    nt.links.new(em.outputs[0], mx.inputs[2])
+    nt.links.new(mx.outputs[0], out.inputs[0])
+    return m
+
+
+def rock_mass(k, name, center, scale, m, disp=0.8, size=2.0, seed=0, seg=48, flat_top=None):
+    """dense sphere with its scale baked in, then displaced (cliffs, canyon walls, ledges). flat_top = local z
+    fraction (0..1) above which the crown is squashed flat"""
+    import bmesh
+    import bpy
+    o = k.sphere(name, 1.0, (0, 0, 0), m, seg=seg)
+    o.scale = scale
+    bpy.context.view_layer.objects.active = o
+    o.data.transform(o.matrix_basis); o.matrix_basis.identity()
+    if flat_top is not None:
+        zc = flat_top * scale[2]
+        bm = bmesh.new(); bm.from_mesh(o.data)
+        for v in bm.verts:
+            if v.co.z > zc:
+                v.co.z = zc + (v.co.z - zc) * 0.03
+        bm.to_mesh(o.data); bm.free()
+    o.location = center
+    k.displace(o, strength=disp, size=size, seed=seed)
+    return o
+
+
+def stripe_mat(name, base=(0.9, 0.88, 0.84), stripe=(0.02, 0.02, 0.025), scale=3.0, width=0.18, rough=0.6):
+    """white-tiger fur: distorted wave bands (Object coords along X)"""
+    import bpy
+    m = bpy.data.materials.new(name)
+    nt = m.node_tree
+    bs = nt.nodes["Principled BSDF"]
+    tc = nt.nodes.new("ShaderNodeTexCoord")
+    wv = nt.nodes.new("ShaderNodeTexWave"); wv.inputs["Scale"].default_value = scale
+    wv.inputs["Distortion"].default_value = 6.0; wv.inputs["Detail"].default_value = 2.0
+    nt.links.new(tc.outputs["Object"], wv.inputs["Vector"])
+    mr = nt.nodes.new("ShaderNodeMapRange"); mr.inputs["From Min"].default_value = width; mr.inputs["From Max"].default_value = width + 0.05
+    nt.links.new(wv.outputs["Fac"], mr.inputs["Value"])
+    mx = nt.nodes.new("ShaderNodeMix"); mx.data_type = "RGBA"
+    mx.inputs["A"].default_value = (*stripe, 1); mx.inputs["B"].default_value = (*base, 1)
+    nt.links.new(mr.outputs["Result"], mx.inputs["Factor"])
+    nt.links.new(mx.outputs["Result"], bs.inputs["Base Color"])
+    bs.inputs["Roughness"].default_value = rough
+    return m
+
+
+def quadruped(k, loc, s, body_m, face=0.0, name="beast", head_m=None, eye_m=None, tail=True, kind="tiger"):
+    """primitive big cat / crocodile body built along +X at origin then placed. s = body length scale (~2.2 m for s=1).
+    kind 'tiger' = tall legs, round head; 'croc' = low, long snout and tail"""
+    head_m = head_m or body_m
+    P = []
+    if kind == "croc":
+        P.append(k.sphere(name + "_body", 1.0, (0, 0, 0.25 * s), body_m, seg=24, scale=(1.3 * s, 0.45 * s, 0.22 * s)))
+        P.append(k.sphere(name + "_head", 1.0, (1.55 * s, 0, 0.25 * s), head_m, seg=20, scale=(0.35 * s, 0.25 * s, 0.14 * s)))
+        P.append(k.sphere(name + "_snout", 1.0, (2.2 * s, 0, 0.22 * s), head_m, seg=16, scale=(0.55 * s, 0.13 * s, 0.08 * s)))
+        P.append(tube(k, [Vector((-1.2 * s, 0, 0.25 * s)), Vector((-2.2 * s, 0.2 * s, 0.2 * s)), Vector((-3.0 * s, 0.5 * s, 0.15 * s))],
+                      0.22 * s, 0.03 * s, body_m, name=name + "_tail"))
+        for sx in (-1, 1):
+            for lx in (0.8, -0.7):
+                P.append(tube(k, [Vector((lx * s, sx * 0.35 * s, 0.2 * s)), Vector((lx * s + 0.1 * s, sx * 0.7 * s, 0.02 * s))],
+                              0.09 * s, 0.06 * s, body_m, name=f"{name}_leg{sx}{lx}"))
+            if eye_m:
+                P.append(k.sphere(f"{name}_eye{sx}", 0.04 * s, (1.5 * s, sx * 0.14 * s, 0.38 * s), eye_m))
+    else:
+        P.append(k.sphere(name + "_body", 1.0, (0, 0, 0.95 * s), body_m, seg=24, scale=(0.95 * s, 0.38 * s, 0.38 * s)))
+        P.append(k.sphere(name + "_chest", 1.0, (0.65 * s, 0, 1.0 * s), body_m, seg=20, scale=(0.45 * s, 0.4 * s, 0.45 * s)))
+        P.append(k.sphere(name + "_head", 1.0, (1.2 * s, 0, 1.3 * s), head_m, seg=20, scale=(0.32 * s, 0.28 * s, 0.27 * s)))
+        P.append(k.sphere(name + "_muzzle", 1.0, (1.45 * s, 0, 1.22 * s), head_m, seg=14, scale=(0.16 * s, 0.16 * s, 0.12 * s)))
+        for sx in (-1, 1):
+            P.append(k.sphere(f"{name}_ear{sx}", 0.08 * s, (1.1 * s, sx * 0.18 * s, 1.55 * s), head_m, scale=(0.6, 1, 1)))
+            for lx in (0.7, -0.65):
+                P.append(tube(k, [Vector((lx * s, sx * 0.22 * s, 0.95 * s)), Vector((lx * s + 0.05 * s, sx * 0.22 * s, 0.45 * s)),
+                                  Vector((lx * s + 0.12 * s, sx * 0.22 * s, 0.05 * s))], 0.13 * s, 0.08 * s, body_m,
+                              name=f"{name}_leg{sx}{lx}"))
+            if eye_m:
+                P.append(k.sphere(f"{name}_eye{sx}", 0.035 * s, (1.47 * s, sx * 0.12 * s, 1.36 * s), eye_m))
+        if tail:
+            P.append(tube(k, [Vector((-0.9 * s, 0, 1.1 * s)), Vector((-1.4 * s, 0, 1.2 * s)), Vector((-1.7 * s, 0, 1.6 * s))],
+                          0.07 * s, 0.04 * s, body_m, name=name + "_tail"))
+    o = k.join(P, name)
+    o.location = loc
+    o.rotation_euler = (0, 0, math.radians(face))
+    return o
+
+
+# ---------------------------------------------------------------------------------------------- wave 13 helpers
+FONT_SERIF_BOLD = "/usr/share/fonts/truetype/freefont/FreeSerifBold.ttf"
+FONT_SANS_BOLD = "/usr/share/fonts/truetype/freefont/FreeSansBold.ttf"
+
+
+def text_mesh(k, body, loc, size, m, name, font=FONT_SERIF_BOLD, extrude=0.0, face=0.0):
+    """flat (or extruded) text mesh standing up, reading toward -Y (copy of REF-0244's helper, plus font/extrude)"""
+    import bpy
+    cu = bpy.data.curves.new(name, "FONT")
+    cu.body = body
+    cu.font = bpy.data.fonts.load(font, check_existing=True)
+    cu.size = size
+    cu.extrude = extrude
+    cu.align_x = "CENTER"
+    cu.align_y = "CENTER"
+    t = bpy.data.objects.new(name + "_crv", cu)
+    k.link(t)
+    t.location = loc
+    t.rotation_euler = (math.pi / 2, 0, math.radians(face))
+    bpy.context.view_layer.update()
+    me = bpy.data.meshes.new_from_object(t.evaluated_get(bpy.context.evaluated_depsgraph_get()))
+    o = bpy.data.objects.new(name, me)
+    k.link(o)
+    o.matrix_world = t.matrix_world.copy()
+    bpy.data.objects.remove(t)
+    o.data.materials.append(m)
+    return o
+
+
+def ramp_mat(name, stops, axis="Z", emit=1.0, rough=0.6, lo=0.0, hi=1.0, space="Generated"):
+    """colour ramp along an object's Generated (or Object) axis: stops = [(pos, (r,g,b)), ...].
+    emit > 0 -> pure emission of that strength (backdrops, weight-paint heatmaps); emit = 0 -> Principled base colour."""
+    import bpy
+    m = bpy.data.materials.new(name)
+    nt = m.node_tree
+    nt.nodes.clear()
+    out = nt.nodes.new("ShaderNodeOutputMaterial")
+    tc = nt.nodes.new("ShaderNodeTexCoord")
+    sep = nt.nodes.new("ShaderNodeSeparateXYZ")
+    nt.links.new(tc.outputs[space], sep.inputs[0])
+    mr = nt.nodes.new("ShaderNodeMapRange")
+    mr.inputs["From Min"].default_value = lo
+    mr.inputs["From Max"].default_value = hi
+    nt.links.new(sep.outputs[axis], mr.inputs["Value"])
+    cr = nt.nodes.new("ShaderNodeValToRGB")
+    el = cr.color_ramp.elements
+    el[0].position, el[0].color = stops[0][0], (*stops[0][1], 1)
+    el[1].position, el[1].color = stops[-1][0], (*stops[-1][1], 1)
+    for p, c in stops[1:-1]:
+        e = el.new(p)
+        e.color = (*c, 1)
+    nt.links.new(mr.outputs["Result"], cr.inputs["Fac"])
+    if emit > 0:
+        sh = nt.nodes.new("ShaderNodeEmission")
+        sh.inputs["Strength"].default_value = emit
+        nt.links.new(cr.outputs["Color"], sh.inputs["Color"])
+    else:
+        sh = nt.nodes.new("ShaderNodeBsdfPrincipled")
+        sh.inputs["Roughness"].default_value = rough
+        nt.links.new(cr.outputs["Color"], sh.inputs["Base Color"])
+    nt.links.new(sh.outputs[0], out.inputs["Surface"])
+    return m
+
+
+def bone_octa(k, p0, p1, m, name="bone"):
+    """Blender-style octahedral armature bone drawn as a mesh from p0 to p1"""
+    from mathutils import Vector as V
+    p0, p1 = V(p0), V(p1)
+    d = p1 - p0
+    L = d.length
+    q = d.to_track_quat("Z", "Y")
+    w = 0.1 * L
+    verts = [(0, 0, 0), (w, 0, w), (0, w, w), (-w, 0, w), (0, -w, w), (0, 0, L)]
+    faces = [(0, 1, 2), (0, 2, 3), (0, 3, 4), (0, 4, 1), (5, 2, 1), (5, 3, 2), (5, 4, 3), (5, 1, 4)]
+    import bpy
+    me = bpy.data.meshes.new(name)
+    me.from_pydata(verts, [], faces)
+    me.update()
+    o = bpy.data.objects.new(name, me)
+    k.link(o)
+    o.data.materials.append(m)
+    o.rotation_euler = q.to_euler()
+    o.location = p0
+    return o
+
+
+def hold_sword(k, h, side="R", length=1.1, m=None, dirn=None, name="sword"):
+    """copy of _agent2.hold_sword: a sword in the hero's hand, blade continuing the forearm line (or along dirn)"""
+    import bpy
+    bpy.context.view_layer.update()
+    pf = h.rig.matrix_world @ h.pb[f"forearm_fk.{side}"].matrix
+    ph = h.rig.matrix_world @ h.pb[f"hand_fk.{side}"].matrix
+    d = Vector(dirn).normalized() if dirn else (ph.translation - pf.translation).normalized()
+    grip = ph.translation + d * 0.08
+    s = k.sword((0, 0, 0), length, m, name=name)
+    s.location = grip
+    s.rotation_euler = d.to_track_quat("Z", "Y").to_euler()
+    return s, grip, grip + d * (length + 0.12)
+
+
+def bake_hero(h):
+    """copy of _agent2.bake_hero: freeze a posed hero into static world-space meshes (origin at the rig's feet)"""
+    import bpy
+    from mathutils import Matrix
+    bpy.context.view_layer.update()
+    dg = bpy.context.evaluated_depsgraph_get()
+    objs = [o for o in h.rig.children_recursive if o.type == "MESH"]
+    objs += [o for o in bpy.data.objects if o.type == "MESH" and any(md.type == "ARMATURE" and md.object == h.rig for md in o.modifiers)]
+    base = h.rig.matrix_world.translation.copy()
+    out = []
+    for o in set(objs):
+        if o.name.startswith("WGT") or o.hide_render:
+            continue
+        me = bpy.data.meshes.new_from_object(o.evaluated_get(dg), preserve_all_data_layers=True, depsgraph=dg)
+        me.transform(Matrix.Translation(-base) @ o.matrix_world)
+        out.append(me)
+    return out
+
+
+def place_baked(meshes, loc, face=0.0, name="baked", scale=1.0):
+    """copy of _agent2.place_baked: an empty at loc/face holding one object per baked mesh"""
+    import bpy
+    root = bpy.data.objects.new(name, None)
+    bpy.context.scene.collection.objects.link(root)
+    for i, me in enumerate(meshes):
+        o = bpy.data.objects.new(f"{name}_{i}", me)
+        bpy.context.scene.collection.objects.link(o)
+        o.parent = root
+    root.location = loc
+    root.rotation_euler = (0, 0, math.radians(face))
+    root.scale = (scale, scale, scale)
+    return root

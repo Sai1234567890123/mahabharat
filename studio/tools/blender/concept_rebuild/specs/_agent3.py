@@ -9,6 +9,7 @@ to /home/user/scratch/cells).
 """
 import math
 import sys
+import random
 
 
 def cells(sheet_path, rows, cols=10):
@@ -221,3 +222,316 @@ def mushroom(k, loc, s=1.0, cap=None, stem=None, name="shroom"):
     x, y, z = loc
     return [k.cyl(name + "_st", 0.05 * s, 0.28 * s, (x, y, z + 0.14 * s), stem, seg=8),
             k.sphere(name + "_cap", 0.16 * s, (x, y, z + 0.28 * s), cap, seg=12, scale=(1, 1, 0.55))]
+
+
+# ----------------------------------------------------------------------------------------------- wave 5 helpers
+def noise_emission_mat(name, c1, c2, strength=2.0, scale=2.0, alpha=1.0, detail=8.0, lo=0.35, hi=0.75):
+    """emissive cloudy noise (nebula plates, cosmic body): noise -> ramp(c1..c2) -> emission, mixed with transparency
+    by the same noise when alpha < 1"""
+    import bpy
+    m = bpy.data.materials.new(name)
+    m.use_nodes = True
+    nt = m.node_tree
+    nt.nodes.clear()
+    out = nt.nodes.new("ShaderNodeOutputMaterial")
+    nz = nt.nodes.new("ShaderNodeTexNoise")
+    nz.inputs["Scale"].default_value = scale
+    nz.inputs["Detail"].default_value = detail
+    rp = nt.nodes.new("ShaderNodeValToRGB")
+    e = rp.color_ramp.elements
+    e[0].position, e[0].color = lo, (*c1, 1)
+    e[1].position, e[1].color = hi, (*c2, 1)
+    nt.links.new(nz.outputs["Fac"], rp.inputs["Fac"])
+    em = nt.nodes.new("ShaderNodeEmission")
+    em.inputs["Strength"].default_value = strength
+    nt.links.new(rp.outputs["Color"], em.inputs["Color"])
+    if alpha >= 1.0:
+        nt.links.new(em.outputs[0], out.inputs[0])
+        return m
+    tr = nt.nodes.new("ShaderNodeBsdfTransparent")
+    mx = nt.nodes.new("ShaderNodeMixShader")
+    mr = nt.nodes.new("ShaderNodeMapRange")
+    mr.inputs["From Min"].default_value = lo - 0.1
+    mr.inputs["From Max"].default_value = hi + 0.1
+    mr.inputs["To Max"].default_value = alpha
+    nt.links.new(nz.outputs["Fac"], mr.inputs["Value"])
+    nt.links.new(mr.outputs["Result"], mx.inputs["Fac"])
+    nt.links.new(tr.outputs[0], mx.inputs[1])
+    nt.links.new(em.outputs[0], mx.inputs[2])
+    nt.links.new(mx.outputs[0], out.inputs[0])
+    return m
+
+
+def checker_mat(name, c1, c2, scale=10.0, rough=0.8):
+    """flat checkerboard (animation test course)"""
+    import bpy
+    m = bpy.data.materials.new(name)
+    m.use_nodes = True
+    nt = m.node_tree
+    b = nt.nodes["Principled BSDF"]
+    b.inputs["Roughness"].default_value = rough
+    ck = nt.nodes.new("ShaderNodeTexChecker")
+    ck.inputs["Scale"].default_value = scale
+    ck.inputs["Color1"].default_value = (*c1, 1)
+    ck.inputs["Color2"].default_value = (*c2, 1)
+    nt.links.new(ck.outputs["Color"], b.inputs["Base Color"])
+    return m
+
+
+def feather_wing(k, root, side, span=3.0, m=None, n=11, seed=0, tatter=0.3, name="wing", a0=-25, a1=75):
+    """tattered feathered wing: a fan of long tapered feather ribbons from root, spreading outward (side=+1 -> +X) and
+    up/back; random feathers shortened or missing (tatter)"""
+    import random
+    from mathutils import Vector
+    rnd = random.Random(seed)
+    root = Vector(root)
+    P = []
+    for i in range(n):
+        t = i / (n - 1)
+        a = math.radians(a0 + (a1 - a0) * t)             # from drooping outward to raised high
+        L = span * (0.5 + 0.5 * t ** 0.7)
+        if rnd.random() < tatter:
+            L *= rnd.uniform(0.45, 0.8)
+        d = Vector((side * math.cos(a), 0.45, math.sin(a))).normalized()
+        base = root + Vector((side * 0.15 * t, 0.05 * t, 0.25 * t))
+        pts = [base + d * L * s + Vector((0, 0.15 * s * s, -0.12 * s * s)) for s in (0, 0.3, 0.65, 1.0)]
+        P.append(k.ribbon(f"{name}{side}_{i}", pts, [w * span / 3.0 for w in (0.35, 0.55, 0.45, 0.04)], m, up=(0, 1, 0.2)))
+    o = k.join(P, f"{name}{side}")
+    return o
+
+
+def strata_mat(name, c1, c2, c3=None, scale=1.2, distort=6.0, rough=0.9, bump=0.4, axis="Z"):
+    """striated sandstone: wave-texture bands along axis, broken up by noise (Badami cliffs)"""
+    import bpy
+    m = bpy.data.materials.new(name)
+    m.use_nodes = True
+    nt = m.node_tree
+    b = nt.nodes["Principled BSDF"]
+    b.inputs["Roughness"].default_value = rough
+    tc = nt.nodes.new("ShaderNodeTexCoord")
+    wv = nt.nodes.new("ShaderNodeTexWave")
+    wv.bands_direction = axis
+    wv.inputs["Scale"].default_value = scale
+    wv.inputs["Distortion"].default_value = distort
+    wv.inputs["Detail"].default_value = 6
+    nt.links.new(tc.outputs["Object"], wv.inputs["Vector"])
+    r = nt.nodes.new("ShaderNodeValToRGB")
+    r.color_ramp.elements[0].color = (*c1, 1)
+    r.color_ramp.elements[1].color = (*c2, 1)
+    if c3 is not None:
+        e = r.color_ramp.elements.new(0.5); e.color = (*c3, 1)
+    nt.links.new(wv.outputs["Fac"], r.inputs["Fac"])
+    nt.links.new(r.outputs["Color"], b.inputs["Base Color"])
+    bp = nt.nodes.new("ShaderNodeBump"); bp.inputs["Strength"].default_value = bump
+    nt.links.new(wv.outputs["Fac"], bp.inputs["Height"])
+    nt.links.new(bp.outputs["Normal"], b.inputs["Normal"])
+    return m
+
+
+def rockcut_pillar(k, loc, h=4.0, w=0.7, m=None, name="rcp"):
+    """Chalukyan rock-cut pillar: square plinth, square shaft with an octagonal mid band, fluted cushion capital,
+    flaring bracket arms under the beam. loc = base centre."""
+    x, y, z = loc
+    P = [k.box(name + "_plinth", (w * 1.25, w * 1.25, h * 0.12), (x, y, z + h * 0.06), m),
+         k.box(name + "_shaft_lo", (w, w, h * 0.3), (x, y, z + h * 0.27), m),
+         k.cyl(name + "_band", w * 0.6, h * 0.16, (x, y, z + h * 0.42), m, seg=8),
+         k.box(name + "_shaft_hi", (w * 0.9, w * 0.9, h * 0.14), (x, y, z + h * 0.65), m),
+         k.sphere(name + "_cushion", w * 0.62, (x, y, z + h * 0.79), m, seg=16, scale=(1, 1, 0.55)),
+         k.box(name + "_abacus", (w * 1.1, w * 1.1, h * 0.05), (x, y, z + h * 0.87), m)]
+    for i in range(8):
+        a = i * math.pi / 4
+        P.append(k.cyl(f"{name}_flute{i}", w * 0.08, h * 0.1, (x + math.cos(a) * w * 0.55, y + math.sin(a) * w * 0.55, z + h * 0.74),
+                       m, seg=6))
+    for sx in (-1, 1):
+        br = k.box(f"{name}_br{sx}", (w * 1.0, w * 0.6, h * 0.08), (x + sx * w * 0.6, y, z + h * 0.92), m)
+        br.rotation_euler = (0, math.radians(sx * -18), 0)
+        P.append(br)
+    return k.join(P, name)
+
+
+def lathe(k, loc, profile, m, seg=32, name="lathe"):
+    """lathe-turned column from a list of (z, r) points: stacked tapered cylinders (Hoysala pillars)"""
+    x, y, z0 = loc
+    P = []
+    for i in range(len(profile) - 1):
+        (za, ra), (zb, rb) = profile[i], profile[i + 1]
+        P.append(k.cyl(f"{name}_{i}", ra, max(zb - za, 0.005), (x, y, z0 + za), m, seg=seg, r2=rb))
+    return k.join(P, name)
+
+
+# ----------------------------------------------------------------------------------------------- wave 9 helpers
+def flame_shape(k, name, base, h, w, m, sway=0.25, freq=2.2, phase=0.0, seg=40, lean=0.0, y=0.0):
+    """flat cel flame tongue in the XZ plane (faces -Y): teardrop outline with a wavy licking sway toward the tip.
+    base = (x, z) of the bottom centre; returns the mesh object"""
+    import bmesh
+    bm = bmesh.new()
+    L, R = [], []
+    for i in range(seg + 1):
+        u = i / seg
+        wid = w * math.sin(math.pi * min(1.0, u * 1.15 + 0.02)) ** 0.6 * (1 - u) ** 0.35 * 0.5
+        cx = base[0] + (sway * math.sin(freq * math.pi * u + phase) + lean) * u ** 1.3 * h * 0.3
+        z = base[1] + u * h
+        L.append(bm.verts.new((cx - wid, y, z)))
+        R.append(bm.verts.new((cx + wid, y, z)))
+    for i in range(seg):
+        bm.faces.new((L[i], R[i], R[i + 1], L[i + 1]))
+    o = k.mesh_obj(name, bm, m)
+    o.visible_shadow = False
+    return o
+
+
+def triangles(k, center, spread, n, size, m, seed=0, name="tris", y=0.0):
+    """detached flat triangle flecks in the XZ plane (cel embers)"""
+    import bmesh
+    rnd = random.Random(seed)
+    bm = bmesh.new()
+    for i in range(n):
+        cx = center[0] + rnd.uniform(-spread[0], spread[0])
+        cz = center[1] + rnd.uniform(-spread[1], spread[1])
+        s = rnd.uniform(*size)
+        a = rnd.uniform(0, 2 * math.pi)
+        vs = [bm.verts.new((cx + math.cos(a + j * 2.094) * s * (1.6 if j == 0 else 1), y - 0.001 * i,
+                            cz + math.sin(a + j * 2.094) * s * (1.6 if j == 0 else 1))) for j in range(3)]
+        bm.faces.new(vs)
+    o = k.mesh_obj(name, bm, m)
+    o.visible_shadow = False
+    return o
+
+
+def mannequin(k, J, m, name="mannequin", s=1.0):
+    """posable blocking mannequin from joint points J (dict: pelvis, chest, head, and for each side L/R: sh, el, wr,
+    hip, kn, ft). Spheres at joints, tapered tubes for limbs."""
+    import _agent4 as D
+    P = [k.sphere(name + "_pelvis", 0.17 * s, J["pelvis"], m, seg=16, scale=(1.2, 0.9, 0.8)),
+         k.sphere(name + "_chest", 0.23 * s, J["chest"], m, seg=18, scale=(1.15, 0.8, 1.1)),
+         k.sphere(name + "_head", 0.12 * s, J["head"], m, seg=16, scale=(0.9, 1.0, 1.15)),
+         D.tube(k, [J["pelvis"], J["chest"]], 0.13 * s, 0.17 * s, m, name=name + "_spine"),
+         D.tube(k, [J["chest"], J["head"]], 0.06 * s, 0.05 * s, m, name=name + "_neck")]
+    for sd in ("L", "R"):
+        P.append(D.tube(k, [J[sd + "sh"], J[sd + "el"], J[sd + "wr"]], 0.06 * s, 0.045 * s, m, name=f"{name}_arm{sd}"))
+        P.append(D.tube(k, [J[sd + "hip"], J[sd + "kn"], J[sd + "ft"]], 0.09 * s, 0.06 * s, m, name=f"{name}_leg{sd}"))
+        P.append(k.sphere(f"{name}_fist{sd}", 0.07 * s, J[sd + "wr"], m, seg=12))
+        for j in ("sh", "el", "kn"):
+            P.append(k.sphere(f"{name}_{j}{sd}", 0.07 * s, J[sd + j], m, seg=10))
+    return k.join(P, name)
+
+
+def starburst(k, center, n, r=(0.4, 1.6), w=0.12, m=None, cam=(0, -10, 1), seed=0, name="burst"):
+    """radial impact-frame spikes around center, flat to the camera"""
+    from mathutils import Vector
+    rnd = random.Random(seed)
+    c = Vector(center)
+    fwd = (Vector(cam) - c).normalized()
+    a1 = fwd.orthogonal().normalized()
+    a2 = fwd.cross(a1).normalized()
+    P = []
+    for i in range(n):
+        a = 2 * math.pi * (i + rnd.uniform(-0.3, 0.3)) / n
+        d = a1 * math.cos(a) + a2 * math.sin(a)
+        L = rnd.uniform(*r)
+        P.append(k.ribbon(f"{name}{i}", [c + d * 0.15, c + d * L * 0.4, c + d * L], [w, w * 0.7, 0.0], m, up=tuple(fwd)))
+    o = k.join(P, name)
+    o.visible_shadow = False
+    return o
+
+
+def sigil(k, center, r, m, face_to=None, spokes=8, poly=6, name="sigil"):
+    """line-art sacred-geometry sigil (no filled disc): three thin rings, an inscribed star polygon and spokes,
+    built in the XZ plane then turned to face face_to"""
+    from mathutils import Vector
+    P = []
+    for i, f in enumerate((1.0, 0.78, 0.36)):
+        P.append(k.torus(f"{name}_ring{i}", r * f, r * (0.045 if i == 0 else 0.028), (0, 0, 0), m, rot=(90, 0, 0), seg=96, minor=6))
+    pts = [(math.cos(2 * math.pi * i / poly + math.pi / 2) * r * 0.78, 0, math.sin(2 * math.pi * i / poly + math.pi / 2) * r * 0.78)
+           for i in range(poly)]
+    for i in range(poly):                       # star polygon: join every second vertex
+        a, b = pts[i], pts[(i + 2) % poly]
+        P.append(k.ribbon(f"{name}_star{i}", [a, b], [r * 0.035, r * 0.035], m, up=(0, 1, 0)))
+    for i in range(spokes):
+        a = 2 * math.pi * (i + 0.5) / spokes
+        P.append(k.ribbon(f"{name}_spoke{i}", [(math.cos(a) * r * 0.36, 0, math.sin(a) * r * 0.36),
+                                                (math.cos(a) * r * 1.12, 0, math.sin(a) * r * 1.12)],
+                          [r * 0.03, r * 0.008], m, up=(0, 1, 0)))
+    o = k.join(P, name)
+    o.location = center
+    if face_to is not None:
+        o.rotation_euler = (Vector(face_to) - Vector(center)).to_track_quat("-Y", "Z").to_euler()
+    o.visible_shadow = False
+    return o
+
+
+def birds(k, center, spread, n, size, m, face_to, seed=0, name="birds"):
+    """flock of flat white V-shaped bird silhouettes facing the camera"""
+    import random
+    from mathutils import Vector
+    rnd = random.Random(seed)
+    P = []
+    c = Vector(center)
+    for i in range(n):
+        s = size * rnd.uniform(0.6, 1.3)
+        p = c + Vector([rnd.uniform(-a, a) for a in spread])
+        up = rnd.uniform(0.15, 0.5)
+        pts = [(-s, 0, s * up), (-s * 0.35, 0, s * 0.12), (0, 0, 0), (s * 0.35, 0, s * 0.12), (s, 0, s * up)]
+        b = k.ribbon(f"{name}{i}", pts, [s * 0.04, s * 0.2, s * 0.28, s * 0.2, s * 0.04], m, up=(0, 1, 0))
+        b.location = p
+        b.rotation_euler = (Vector(face_to) - p).to_track_quat("-Y", "Z").to_euler()
+        P.append(b)
+    o = k.join(P, name)
+    o.visible_shadow = False
+    return o
+
+
+# ------------------------------------------------------------------ wave 13 helpers (REF-0340..0345)
+def tint_hero(h, color, fac=0.6, blend="COLOR", skip=("FACE_",)):
+    """copy of _agent1.tint_hero: mix a hue into every Principled Base Color of a rigged hero (baked skin+costume)"""
+    done = set()
+    for o in h.rig.children_recursive:
+        if o.type != "MESH":
+            continue
+        for sl in o.material_slots:
+            m = sl.material
+            if m is None or m.name in done or any(m.name.startswith(s) for s in skip) or not m.use_nodes:
+                continue
+            done.add(m.name)
+            nt = m.node_tree
+            for n in list(nt.nodes):
+                if n.type != "BSDF_PRINCIPLED":
+                    continue
+                inp = n.inputs["Base Color"]
+                mx = nt.nodes.new("ShaderNodeMix")
+                mx.data_type = "RGBA"
+                mx.blend_type = blend
+                mx.inputs["Factor"].default_value = fac
+                mx.inputs["B"].default_value = (*color[:3], 1)
+                if inp.is_linked:
+                    nt.links.new(inp.links[0].from_socket, mx.inputs["A"])
+                else:
+                    mx.inputs["A"].default_value = inp.default_value
+                nt.links.new(mx.outputs["Result"], inp)
+    return sorted(done)
+
+
+def crag(k, loc, scale, m, seed=0, strength=0.25, size=0.6, name="crag"):
+    """cliff/peak: dense sphere with its scale baked in, then displaced (wave-9 tip)"""
+    import bpy
+    o = k.sphere(name, 1.0, (0, 0, 0), m, seg=48, scale=scale)
+    bpy.context.view_layer.objects.active = o
+    o.select_set(True)
+    bpy.ops.object.transform_apply(location=False, rotation=False, scale=True)
+    o.select_set(False)
+    o.location = loc
+    k.displace(o, strength * max(scale), size * max(scale), seed)
+    return o
+
+
+def waterfall(k, top, bottom_z, w, m, n=7, seed=0, name="falls"):
+    """thin falling-water sheet: a few tapered vertical ribbons (faces -Y) from top down to bottom_z"""
+    rnd = random.Random(seed)
+    P = []
+    for i in range(n):
+        x = top[0] + (i / max(1, n - 1) - 0.5) * w
+        P.append(k.ribbon(f"{name}{i}", [(x, top[1], top[2]), (x + rnd.uniform(-0.3, 0.3) * w, top[1] - 0.5, bottom_z)],
+                          [w / n * 1.3, w / n * 2.0], m, up=(0, 1, 0)))
+    o = k.join(P, name)
+    o.visible_shadow = False
+    return o

@@ -601,3 +601,147 @@ def tint_hero(h, color, fac=0.6, blend="COLOR", skip=("FACE_",)):
                     mx.inputs["A"].default_value = inp.default_value
                 nt.links.new(mx.outputs["Result"], inp)
     return sorted(done)
+
+
+# ----------------------------------------------------------------------------------------------- wave 12 helpers
+def rim_emit(name, base=(0.05, 0.12, 0.9), rim=(0.2, 1.0, 1.0), strength=1.6, rim_strength=3.0, blend=0.35):
+    """self-lit neon figure: royal-blue emission core with a cyan Fresnel rim (layer-weight facing)"""
+    m = bpy.data.materials.new(name)
+    nt = m.node_tree
+    for n in list(nt.nodes):
+        if n.type != "OUTPUT_MATERIAL":
+            nt.nodes.remove(n)
+    out = [n for n in nt.nodes if n.type == "OUTPUT_MATERIAL"][0]
+    lw = nt.nodes.new("ShaderNodeLayerWeight"); lw.inputs["Blend"].default_value = blend
+    e1 = nt.nodes.new("ShaderNodeEmission"); e1.inputs["Color"].default_value = (*base, 1); e1.inputs["Strength"].default_value = strength
+    e2 = nt.nodes.new("ShaderNodeEmission"); e2.inputs["Color"].default_value = (*rim, 1); e2.inputs["Strength"].default_value = rim_strength
+    mx = nt.nodes.new("ShaderNodeMixShader")
+    nt.links.new(lw.outputs["Facing"], mx.inputs[0])
+    nt.links.new(e1.outputs[0], mx.inputs[1]); nt.links.new(e2.outputs[0], mx.inputs[2])
+    nt.links.new(mx.outputs[0], out.inputs["Surface"])
+    return m
+
+
+def vishvarupa(k, loc, scale, m, arms=4, ring_m=None, chakra_m=None, cam=None):
+    """colossal multi-armed cosmic Krishna: the krishna rig re-skinned with `m` (arms_spread pose) plus `arms` extra
+    arm pairs fanned out from the shoulders, two side heads, thin halo rings behind the head and a gold chakra.
+    Returns (hero, dict of tagged object lists: body, arms, halo)"""
+    register_poses4(k)
+    h = k.hero("krishna", loc, face=0, pose_name="arms_spread", scale=scale, silhouette=m, tag_name="vishvarupa")
+    no_hero_subsurf()
+    bpy.context.view_layer.update()
+    sh = {s: bone_world(h, f"upper_arm_fk.{s}") for s in "LR"}
+    head = bone_world(h, "head"); top = bone_world(h, "head", tail=True)
+    out = dict(arms=[], halo=[])
+    L = 0.3 * 1.8 * scale              # upper arm / forearm length
+    r = 0.05 * scale
+    for i in range(arms):
+        ang = math.radians(-30 + i * (95 / max(1, arms - 1)))
+        for s, sx in (("L", 1), ("R", -1)):
+            p0 = sh[s]
+            d = Vector((sx * math.cos(ang), -0.3, math.sin(ang))).normalized()
+            pe = p0 + d * L
+            d2 = Vector((sx * math.cos(ang + math.radians(55)), -0.45, math.sin(ang + math.radians(55)))).normalized()
+            p1 = pe + d2 * L * 0.9
+            out["arms"] += [beam(k, f"vr_upper{s}{i}", tuple(p0), tuple(pe), r, r * 0.8, m, seg=10),
+                            k.sphere(f"vr_elbow{s}{i}", r * 0.8, tuple(pe), m, seg=10),
+                            beam(k, f"vr_fore{s}{i}", tuple(pe), tuple(p1), r * 0.8, r * 0.55, m, seg=10),
+                            k.sphere(f"vr_hand{s}{i}", r * 0.9, tuple(p1 + d2 * r * 0.6), m, seg=10, scale=(0.6, 1, 1.4))]
+    # two side heads
+    hr = (top - head).length * 0.55
+    for sx in (-1, 1):
+        out["arms"].append(k.sphere(f"vr_head{sx}", hr, (head.x + sx * hr * 1.7, head.y + hr * 0.5, head.z + hr * 0.6),
+                                    m, seg=16, scale=(0.85, 0.9, 1.0)))
+    # halo rings (thin tori, upright, facing -Y)
+    ring_m = ring_m or k.emission("vr_ring", (1.0, 0.75, 0.25), 2.5)
+    hc = (head.x, head.y + 0.25 * scale, (head.z + top.z) / 2)
+    for j, rr in enumerate((0.45, 0.75, 1.15)):
+        t = k.torus(f"vr_halo{j}", rr * scale, 0.012 * scale * (1.6 - j * 0.3), hc, ring_m, rot=(90, 0, 0))
+        out["halo"].append(t)
+    chakra_m = chakra_m or k.emission("vr_chakra", (1.0, 0.7, 0.2), 2.5)
+    rh = [o for o in out["arms"] if o.name.startswith("vr_handR")]
+    if rh:
+        p = rh[-1].location
+        c = k.torus("vr_chakra", 0.22 * scale, 0.025 * scale, (p.x, p.y - 0.1 * scale, p.z + 0.25 * scale), chakra_m,
+                    rot=(90, 0, 0))
+        out["halo"].append(c)
+    return h, out
+
+
+def prim_figure(k, name, loc, m, h=1.8, kneel=True, face_deg=0):
+    """tiny primitive figure kneeling with joined palms (bowing), for far shots: returns one joined object"""
+    s = h / 1.8
+    x, y, z = loc
+    P = []
+    if kneel:
+        P.append(k.box(name + "_shin", (0.32 * s, 0.5 * s, 0.14 * s), (x, y + 0.1 * s, z + 0.07 * s)))
+        P.append(k.cyl(name + "_thigh", 0.13 * s, 0.45 * s, (x, y - 0.1 * s, z + 0.1 * s), r2=0.12 * s))
+        tz = z + 0.55 * s
+    else:
+        for sx in (-1, 1):
+            P.append(k.cyl(name + f"_leg{sx}", 0.07 * s, 0.9 * s, (x + sx * 0.1 * s, y, z)))
+        tz = z + 0.9 * s
+    P.append(k.cyl(name + "_torso", 0.17 * s, 0.6 * s, (x, y, tz), r2=0.2 * s, rot=(18, 0, 0)))
+    P.append(k.sphere(name + "_head", 0.11 * s, (x, y - 0.12 * s, tz + 0.7 * s), seg=12))
+    P.append(k.cyl(name + "_crown", 0.08 * s, 0.14 * s, (x, y - 0.12 * s, tz + 0.78 * s), r2=0.03 * s))
+    P.append(k.sphere(name + "_palms", 0.07 * s, (x, y - 0.32 * s, tz + 0.45 * s), seg=8, scale=(0.6, 1, 1.5)))
+    for sx in (-1, 1):
+        P.append(k.sphere(name + f"_arm{sx}", 0.06 * s, (x + sx * 0.12 * s, y - 0.2 * s, tz + 0.42 * s), seg=8,
+                          scale=(1, 2.4, 1)))
+    o = k.join(P, name)
+    k.set_mat(o, m)
+    if face_deg:
+        o.rotation_euler[2] = math.radians(face_deg)
+    return o
+
+
+def vishvarupa_reveal(k, portrait=False):
+    """CON-0356 / REF-0393 shared scene: low-angle scale reveal; tiny golden chariot with Arjuna kneeling in joined palms
+    before it, colossal neon-cyan/royal-blue multi-armed Vishvarupa rising behind in a violet-magenta nebula sky.
+    Tags: chariot, arjuna, vishvarupa, vr_arms, halo, nebula, sky, ground"""
+    import random
+    rnd = random.Random(356)
+    k.render_setup(samples=20, style="anime", exposure=0.0)
+    cam = (0.0, -16.0, 0.9) if not portrait else (0.0, -15.0, 0.9)
+    # violet -> royal-blue sky with magenta/cyan nebula noise
+    cz = 90 if not portrait else 200
+    # panel's local Y is world up (flat_panel tracks Z to the camera, Y up): gradient from the horizon to 80 m up
+    sky = gradient_emit("cosmic_sky", (0.6, 0.18, 0.5), (0.04, 0.04, 0.3), strength=1.0, axis="Y", lo=-cz, hi=80 - cz,
+                        noise=8.0, noise_scale=0.02)
+    sp = flat_panel(k, "sky_panel", 500, 300 if not portrait else 520, (0, 220, cz), cam, sky)
+    k.tag(sp, "sky")
+    k.world_sky(zenith=(0.05, 0.03, 0.2), horizon=(0.3, 0.08, 0.3), ground=(0.02, 0.01, 0.03), strength=0.4)
+    neb = []
+    for i, (c, p, s) in enumerate((((1.0, 0.15, 0.7), (-38, 150, 55), (40, 1, 22)), ((0.2, 0.9, 1.0), (40, 150, 75), (34, 1, 18)),
+                                   ((0.9, 0.1, 0.8), (25, 150, 25), (30, 1, 14)), ((0.3, 0.6, 1.0), (-30, 150, 95), (36, 1, 16)))):
+        g = k.glow_falloff(f"neb_m{i}", c, 1.2, 3.0)
+        o = k.sphere(f"nebula{i}", 1.0, p, g, seg=20, scale=s)
+        o.visible_shadow = False
+        neb.append(o)
+    for o in neb:
+        k.tag(o, "nebula")
+    k.tag(k.motes((0, 150, 70), (120, 2, 70), n=160, r=(0.15, 0.4), color=(1, 1, 1), strength=2.5, seed=4, name="stars"), "nebula")
+    # dark violet battlefield plain
+    gm = k.mat_noise("plain", (0.03, 0.015, 0.04), (0.08, 0.04, 0.08), scale=0.2, rough=0.9, bump=0.0, metal=0.0)
+    k.tag(k.plane("plain", 600, 600, (0, 100, -0.01), gm), "ground")
+    # colossal Vishvarupa (about 55 m tall), self-lit neon blue with cyan rim
+    vm = rim_emit("vishva_m", base=(0.04, 0.1, 0.85), rim=(0.25, 1.0, 1.0), strength=1.4, rim_strength=2.8)
+    h, parts = vishvarupa(k, (0, 75, -20 if not portrait else -32), 40.0 if not portrait else 56.0, vm, arms=3)
+    for o in parts["arms"]:
+        k.tag(o, "vr_arms")
+    for o in parts["halo"]:
+        k.tag(o, "halo")
+    k.light("POINT", (-8, 20, 6), color=(0.3, 0.8, 1.0), energy=2e4, size=4)
+    k.light("POINT", (0, 100, 40), color=(1.0, 0.2, 0.8), energy=8e5, size=10)
+    # tiny golden chariot in the foreground, sunlit yellow, Arjuna kneeling with joined palms before it
+    ch = k.kit("krk_arjuna_chariot", (2.2, 2.0, 0), 35, 1.0)
+    k.tag(ch, "chariot")
+    k.light("SPOT", (-4, -6, 9), color=(1.0, 0.85, 0.4), energy=6000, size=0.5, target=(2, 2, 1.2), spot=35, blend=0.3)
+    armor = k.mat("cyan_armor", (0.1, 0.85, 0.95), 0.35, metal=0.3, emit=(0.15, 0.85, 1.0), emit_strength=1.2)
+    ar = prim_figure(k, "arjuna", (-0.4, 3.0, 0), armor, h=1.8, kneel=False, face_deg=200)
+    k.tag(ar, "arjuna")
+    k.light("POINT", (-0.4, 1.2, 2.4), color=(1.0, 0.9, 0.6), energy=500, size=0.5)
+    look = (0, 40, 15) if not portrait else (0, 40, 30)
+    k.camera(cam, look, lens=22 if not portrait else 20)
+    k.post(bloom=0.45, bloom_threshold=1.2, posterize=10, ink=0.8, vignette=0.3, saturation=1.2, contrast=10)
+    return h

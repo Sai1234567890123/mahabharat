@@ -157,3 +157,12 @@ Per target: id, auto pass x/y, vs_target_cell (and old_vs_reel), one line on wha
 - Anime style: emission above ~3 clips to grey-white; thin speed-line ribbons go dark under ink.
 - Low chariot shots: the front horse pair hides the charioteer.
 - A 120 m AREA light glares in a shiny ocean (use a small SPOT). `k.mountains` snow goes black under backlight.
+
+## Traps found in wave 12 (12 Dec)
+- `k.box` puts `loc` at the centre (`k.cyl` at the base). `k.stepwell` from above is a solid slab: build open rings.
+- 9:16 at 50 mm is ~40 deg vertical: near-camera cards must sit within ~0.36 x distance of camera height.
+- A `glow_falloff` sphere around a hero becomes a solid egg; use thin emissive ribbons for auras.
+- Dark grids under a spot still show a specular hot-spot: roughness 1, Specular IOR Level 0.
+- Glossy displaced ocean planes show big faceted reflections: use bump on a rougher material.
+- The "render Xs" time in build output can be tiny for simple scenes or queued jobs: check the PNG's mtime.
+- `_agent2.bake_hero` + `place_baked` repeat one posed rig as static meshes (turnarounds, crowds) within the one-rig rule.

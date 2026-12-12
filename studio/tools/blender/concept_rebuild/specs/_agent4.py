@@ -841,3 +841,40 @@ def cam_overlay(k, cam, rects, d=0.3, name="ui"):
         p.visible_shadow = False
         out.append(p)
     return out
+
+
+def noise_emission_mat(name, c1, c2, strength=2.0, scale=2.0, alpha=1.0, detail=8.0, lo=0.35, hi=0.75):
+    """(copied from _agent3 for REF-0327) emissive cloudy noise (nebula plates, cosmic body): noise -> ramp(c1..c2) -> emission, mixed with transparency
+    by the same noise when alpha < 1"""
+    import bpy
+    m = bpy.data.materials.new(name)
+    m.use_nodes = True
+    nt = m.node_tree
+    nt.nodes.clear()
+    out = nt.nodes.new("ShaderNodeOutputMaterial")
+    nz = nt.nodes.new("ShaderNodeTexNoise")
+    nz.inputs["Scale"].default_value = scale
+    nz.inputs["Detail"].default_value = detail
+    rp = nt.nodes.new("ShaderNodeValToRGB")
+    e = rp.color_ramp.elements
+    e[0].position, e[0].color = lo, (*c1, 1)
+    e[1].position, e[1].color = hi, (*c2, 1)
+    nt.links.new(nz.outputs["Fac"], rp.inputs["Fac"])
+    em = nt.nodes.new("ShaderNodeEmission")
+    em.inputs["Strength"].default_value = strength
+    nt.links.new(rp.outputs["Color"], em.inputs["Color"])
+    if alpha >= 1.0:
+        nt.links.new(em.outputs[0], out.inputs[0])
+        return m
+    tr = nt.nodes.new("ShaderNodeBsdfTransparent")
+    mx = nt.nodes.new("ShaderNodeMixShader")
+    mr = nt.nodes.new("ShaderNodeMapRange")
+    mr.inputs["From Min"].default_value = lo - 0.1
+    mr.inputs["From Max"].default_value = hi + 0.1
+    mr.inputs["To Max"].default_value = alpha
+    nt.links.new(nz.outputs["Fac"], mr.inputs["Value"])
+    nt.links.new(mr.outputs["Result"], mx.inputs["Fac"])
+    nt.links.new(tr.outputs[0], mx.inputs[1])
+    nt.links.new(em.outputs[0], mx.inputs[2])
+    nt.links.new(mx.outputs[0], out.inputs[0])
+    return m

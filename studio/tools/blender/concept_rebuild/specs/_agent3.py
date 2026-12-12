@@ -433,3 +433,49 @@ def starburst(k, center, n, r=(0.4, 1.6), w=0.12, m=None, cam=(0, -10, 1), seed=
     o = k.join(P, name)
     o.visible_shadow = False
     return o
+
+
+def sigil(k, center, r, m, face_to=None, spokes=8, poly=6, name="sigil"):
+    """line-art sacred-geometry sigil (no filled disc): three thin rings, an inscribed star polygon and spokes,
+    built in the XZ plane then turned to face face_to"""
+    from mathutils import Vector
+    P = []
+    for i, f in enumerate((1.0, 0.78, 0.36)):
+        P.append(k.torus(f"{name}_ring{i}", r * f, r * (0.045 if i == 0 else 0.028), (0, 0, 0), m, rot=(90, 0, 0), seg=96, minor=6))
+    pts = [(math.cos(2 * math.pi * i / poly + math.pi / 2) * r * 0.78, 0, math.sin(2 * math.pi * i / poly + math.pi / 2) * r * 0.78)
+           for i in range(poly)]
+    for i in range(poly):                       # star polygon: join every second vertex
+        a, b = pts[i], pts[(i + 2) % poly]
+        P.append(k.ribbon(f"{name}_star{i}", [a, b], [r * 0.035, r * 0.035], m, up=(0, 1, 0)))
+    for i in range(spokes):
+        a = 2 * math.pi * (i + 0.5) / spokes
+        P.append(k.ribbon(f"{name}_spoke{i}", [(math.cos(a) * r * 0.36, 0, math.sin(a) * r * 0.36),
+                                                (math.cos(a) * r * 1.12, 0, math.sin(a) * r * 1.12)],
+                          [r * 0.03, r * 0.008], m, up=(0, 1, 0)))
+    o = k.join(P, name)
+    o.location = center
+    if face_to is not None:
+        o.rotation_euler = (Vector(face_to) - Vector(center)).to_track_quat("-Y", "Z").to_euler()
+    o.visible_shadow = False
+    return o
+
+
+def birds(k, center, spread, n, size, m, face_to, seed=0, name="birds"):
+    """flock of flat white V-shaped bird silhouettes facing the camera"""
+    import random
+    from mathutils import Vector
+    rnd = random.Random(seed)
+    P = []
+    c = Vector(center)
+    for i in range(n):
+        s = size * rnd.uniform(0.6, 1.3)
+        p = c + Vector([rnd.uniform(-a, a) for a in spread])
+        up = rnd.uniform(0.15, 0.5)
+        pts = [(-s, 0, s * up), (-s * 0.35, 0, s * 0.12), (0, 0, 0), (s * 0.35, 0, s * 0.12), (s, 0, s * up)]
+        b = k.ribbon(f"{name}{i}", pts, [s * 0.04, s * 0.2, s * 0.28, s * 0.2, s * 0.04], m, up=(0, 1, 0))
+        b.location = p
+        b.rotation_euler = (Vector(face_to) - p).to_track_quat("-Y", "Z").to_euler()
+        P.append(b)
+    o = k.join(P, name)
+    o.visible_shadow = False
+    return o

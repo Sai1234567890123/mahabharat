@@ -721,3 +721,36 @@ def split_emission(name, a=(0.55, 0.62, 0.72), b=(0.06, 0.02, 0.015), sa=1.0, sb
     nt.links.new(ea.outputs[0], mix.inputs[1]); nt.links.new(eb.outputs[0], mix.inputs[2])
     nt.links.new(mix.outputs[0], out.inputs["Surface"])
     return m
+
+
+# ------------------------------------------------------------------------------------------------- wave 12 helpers
+def bake_hero(h):
+    """freeze a posed hero into static meshes (world space, origin at the rig's feet) so it can be shown several times
+    without loading more rigs (turnarounds, crowds of the same hero). Returns a list of mesh datablocks."""
+    bpy.context.view_layer.update()
+    dg = bpy.context.evaluated_depsgraph_get()
+    objs = [o for o in h.rig.children_recursive if o.type == "MESH"]
+    objs += [o for o in bpy.data.objects if o.type == "MESH" and any(md.type == "ARMATURE" and md.object == h.rig for md in o.modifiers)]
+    base = h.rig.matrix_world.translation.copy()
+    out = []
+    for o in set(objs):
+        if o.name.startswith("WGT") or o.hide_render:
+            continue
+        me = bpy.data.meshes.new_from_object(o.evaluated_get(dg), preserve_all_data_layers=True, depsgraph=dg)
+        me.transform(Matrix.Translation(-base) @ o.matrix_world)
+        out.append(me)
+    return out
+
+
+def place_baked(meshes, loc, face=0.0, name="baked", scale=1.0):
+    """an empty at loc/face holding one linked object per baked mesh (shares the mesh data)"""
+    root = bpy.data.objects.new(name, None)
+    bpy.context.scene.collection.objects.link(root)
+    for i, me in enumerate(meshes):
+        o = bpy.data.objects.new(f"{name}_{i}", me)
+        bpy.context.scene.collection.objects.link(o)
+        o.parent = root
+    root.location = loc
+    root.rotation_euler = (0, 0, math.radians(face))
+    root.scale = (scale, scale, scale)
+    return root

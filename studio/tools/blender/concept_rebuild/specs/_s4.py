@@ -227,3 +227,26 @@ def register_poses(k):
 
     for fn in (s4_hoist, s4_strike, s4_point, s4_guard):
         k.POSES[fn.__name__] = fn
+
+
+def letterbox(k, cam, ratio=2.39, d=0.5, name="letterbox"):
+    """black bars parented to the camera so a 9:16 reel frame shows a centred widescreen strip (reels that were cut
+    from horizontal footage). ratio = strip width / height. Camera-ray only: no shadows, no light blocking."""
+    sc = bpy.context.scene
+    rx, ry = sc.render.resolution_x, sc.render.resolution_y
+    half_big = d * (cam.data.sensor_width / 2) / cam.data.lens
+    hw, hh = (half_big, half_big * ry / rx) if rx >= ry else (half_big * rx / ry, half_big)
+    sh = min(hh, hw / ratio)
+    m = k.emission(name + "_m", (0, 0, 0), 0.0)
+    out = []
+    for sgn in (1, -1):
+        size = hh - sh + 0.02 * d
+        o = k.plane(f"{name}{sgn}", hw * 2.4, size * 2, (0, 0, 0), m)
+        o.parent = cam
+        o.location = (0, sgn * (sh + size), -d)
+        o.rotation_euler = (0, 0, 0)
+        o.visible_shadow = False
+        for a in ("visible_diffuse", "visible_glossy", "visible_transmission", "visible_volume_scatter"):
+            setattr(o, a, False)
+        out.append(o)
+    return out

@@ -180,3 +180,128 @@ def ribbon_crack(k, p0, p1, m, n=10, w=0.06, seed=3, name="crack"):
             p[0] += rnd.uniform(-0.05, 0.05); p[2] += rnd.uniform(-0.03, 0.03)
         pts.append(tuple(p)); ws.append(w * math.sin(math.pi * t) + 0.004)
     return k.ribbon(name, pts, ws, m, up=(0, 1, 0))
+
+
+def brute(k, loc, h=4.0, m=None, dark=None, face=0.0, name="brute", horns=True, weapon="cleaver", raise_arm=True, wm=None):
+    """towering armoured rakshasa / boss from primitives (faces -Y). weapon: cleaver | mace | axe | none"""
+    s = h / 4.0
+    P = []
+    for sx in (-1, 1):
+        P.append(k.cyl(name + f"_leg{sx}", 0.28 * s, 1.5 * s, (sx * 0.42 * s, 0, 0), dark or m, seg=10, r2=0.36 * s))
+        P.append(k.sphere(name + f"_knee{sx}", 0.3 * s, (sx * 0.42 * s, -0.08 * s, 0.75 * s), m, seg=12))
+    P.append(k.cyl(name + "_skirt", 0.75 * s, 0.8 * s, (0, 0, 1.1 * s), m, seg=12, r2=0.55 * s))
+    P.append(k.cyl(name + "_torso", 0.62 * s, 1.25 * s, (0, 0, 1.85 * s), m, seg=14, r2=0.82 * s))
+    P.append(k.cyl(name + "_gorget", 0.45 * s, 0.25 * s, (0, 0, 3.05 * s), dark or m, seg=12, r2=0.3 * s))
+    for i in range(3):
+        P.append(k.torus(name + f"_band{i}", 0.68 * s + i * 0.05 * s, 0.05 * s, (0, 0, (2.15 + i * 0.3) * s), dark or m, seg=24, minor=6))
+    P.append(k.sphere(name + "_belly", 0.6 * s, (0, -0.05 * s, 2.0 * s), m, seg=14, scale=(1.1, 0.8, 0.9)))
+    for sx in (-1, 1):
+        P.append(k.sphere(name + f"_paul{sx}", 0.42 * s, (sx * 0.85 * s, 0, 3.0 * s), m, seg=14, scale=(1.2, 1, 0.8)))
+    P.append(k.sphere(name + "_head", 0.3 * s, (0, -0.1 * s, 3.4 * s), dark or m, seg=14))
+    P.append(k.box(name + "_mask", (0.45 * s, 0.1 * s, 0.35 * s), (0, -0.38 * s, 3.4 * s), m))
+    if horns:
+        for sx in (-1, 1):
+            hn = k.cyl(name + f"_horn{sx}", 0.09 * s, 0.75 * s, (0, 0, 0), m, seg=8, r2=0.0)
+            hn.location = (sx * 0.22 * s, -0.05 * s, 3.6 * s)
+            hn.rotation_euler = (0, math.radians(sx * 35), 0)
+            P.append(hn)
+    # arms: left hangs, right raised (or both down)
+    for sx in (-1, 1):
+        up = raise_arm and sx == 1
+        d = Vector((sx * 0.55, -0.5, 0.65)) if up else Vector((sx * 0.35, -0.25, -1))
+        d.normalize()
+        a = k.cyl(name + f"_arm{sx}", 0.2 * s, 1.5 * s, (0, 0, 0), dark or m, seg=10, r2=0.16 * s)
+        a.location = (sx * 0.9 * s, 0, 2.95 * s)
+        a.rotation_euler = d.to_track_quat("Z", "Y").to_euler()
+        P.append(a)
+        P.append(k.sphere(name + f"_fist{sx}", 0.2 * s, tuple(Vector(a.location) + d * 1.55 * s), dark or m, seg=10))
+    o = k.join(P, name)
+    w = None
+    if weapon != "none":
+        d = Vector((0.55, -0.5, 0.65)).normalized()
+        hand = Vector((0.9 * s, 0, 2.95 * s)) + d * 1.55 * s
+        wm = wm or k.mat(name + "_steel", (0.5, 0.52, 0.55), rough=0.3, metal=0.9)
+        if weapon == "cleaver":
+            b = k.box(name + "_blade", (0.12 * s, 0.5 * s, 3.2 * s), (0, 0, 0), wm)
+            b.location = hand + Vector((0.1, -0.1, 1.6)) * s
+            b.rotation_euler = (math.radians(-20), math.radians(25), 0)
+            w = b
+        elif weapon == "mace":
+            w = mace(k, hand - Vector((0, 0, 0.4 * s)), hand + Vector((0.6, 0, 2.2)) * s, wm, wm, r=0.4 * s, name=name + "_mace")
+        else:
+            sh = k.cyl(name + "_haft", 0.06 * s, 3.0 * s, (0, 0, 0), wm, seg=8)
+            sh.location = hand - Vector((0, 0, 1.0 * s))
+            bl = k.box(name + "_axe", (0.08 * s, 0.9 * s, 0.7 * s), tuple(hand + Vector((0, -0.4, 1.7)) * s), wm)
+            w = k.join([sh, bl], name + "_axe")
+        # weapon follows the root transform below
+        w.parent = o
+    o.location = loc
+    o.rotation_euler = (0, 0, math.radians(face))
+    return o, w
+
+
+def band(k, cam_obj, f0, f1, m, d=0.6, name="band", aspect=9 / 16, x0=0.0, x1=1.0):
+    """flat card glued to the camera covering the frame rows f0..f1 (fractions from the top) and columns x0..x1:
+    used for the 'reel in a reel' frames (monitor bezels, phone UI bands, letterbox). Assumes sensor fit on height
+    for vertical frames (Blender AUTO = larger side)."""
+    lens = cam_obj.data.lens
+    sens = cam_obj.data.sensor_width
+    if aspect < 1:
+        H = d * sens / lens
+        W = H * aspect
+    else:
+        W = d * sens / lens
+        H = W / aspect
+    sx, sy = cam_obj.data.shift_x, cam_obj.data.shift_y
+    big = max(W, H)
+    cxw = -W / 2 + (x0 + x1) / 2 * W + sx * big
+    cyw = H / 2 - (f0 + f1) / 2 * H + sy * big
+    o = k.plane(name, (x1 - x0) * W * 1.002, (f1 - f0) * H * 1.002, (0, 0, 0), m)
+    o.parent = cam_obj
+    o.location = (cxw, cyw, -d)
+    o.rotation_euler = (0, 0, 0)
+    o.visible_shadow = False
+    return o
+
+
+def tendril(k, p0, p1, m, n=20, amp=1.0, w=0.25, waves=2.0, seed=0, name="tendril", up=(0, 1, 0), lift=0.0):
+    """curling tapered ribbon from p0 to p1 (energy tendril, smoke tongue, cloth streamer); lift arches it up"""
+    rnd = random.Random(seed)
+    p0, p1 = Vector(p0), Vector(p1)
+    ax = (p1 - p0)
+    side = ax.cross(Vector((0, 0, 1)))
+    if side.length < 1e-4:
+        side = Vector((1, 0, 0))
+    side.normalize()
+    ph = rnd.uniform(0, 6.28)
+    pts, ws = [], []
+    for i in range(n + 1):
+        t = i / n
+        p = p0 + ax * t + side * math.sin(t * waves * 6.283 + ph) * amp * math.sin(math.pi * t) \
+            + Vector((0, 0, lift * math.sin(math.pi * t)))
+        pts.append(tuple(p)); ws.append(w * (1 - t) ** 0.8 + 0.005)
+    o = k.ribbon(name, pts, ws, m, up=up)
+    o.visible_shadow = False
+    return o
+
+
+def cow(k, loc, m, face=0.0, s=1.0, name="cow", horn_m=None, head_down=False):
+    """primitive cow / calf (body along local X, head at +X)"""
+    P = [k.sphere(name + "_body", 0.55 * s, (0, 0, 0.95 * s), m, seg=16, scale=(1.7, 0.85, 0.85)),
+         k.sphere(name + "_hump", 0.25 * s, (0.6 * s, 0, 1.38 * s), m, seg=10, scale=(1, 0.8, 0.7))]
+    for i, (lx, ly) in enumerate(((0.65, 0.25), (0.65, -0.25), (-0.65, 0.25), (-0.65, -0.25))):
+        P.append(k.cyl(name + f"_leg{i}", 0.08 * s, 0.75 * s, (lx * s, ly * s, 0), m, seg=8, r2=0.06 * s))
+    hz = 0.85 if head_down else 1.35
+    P.append(k.cyl(name + "_neck", 0.2 * s, 0.6 * s, (0, 0, 0), m, seg=10, r2=0.15 * s, rot=(0, 55 if not head_down else 110, 0)))
+    P[-1].location = (0.75 * s, 0, 1.05 * s)
+    P.append(k.sphere(name + "_head", 0.2 * s, (1.22 * s, 0, hz * s), m, seg=12, scale=(1.5, 0.8, 0.9)))
+    for sy in (-1, 1):
+        P.append(k.sphere(name + f"_ear{sy}", 0.08 * s, (1.1 * s, sy * 0.2 * s, (hz + 0.08) * s), m, seg=8, scale=(0.6, 1.6, 0.4)))
+        hn = k.cyl(name + f"_horn{sy}", 0.03 * s, 0.22 * s, (1.1 * s, sy * 0.1 * s, (hz + 0.15) * s), horn_m or m, seg=6, r2=0.005)
+        hn.rotation_euler = (math.radians(-sy * 30), 0, 0)
+        P.append(hn)
+    P.append(k.cyl(name + "_tail", 0.025 * s, 0.7 * s, (-0.92 * s, 0, 0.5 * s), m, seg=6))
+    o = k.join(P, name)
+    o.location = loc
+    o.rotation_euler = (0, 0, math.radians(face))
+    return o

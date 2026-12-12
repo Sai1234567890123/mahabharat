@@ -243,3 +243,105 @@ def silhouette(h, m):
         o.data.materials.append(m)
         for s in o.material_slots:
             s.link = "OBJECT" if False else s.link
+
+
+# ------------------------------------------------------------------------------------------------ wave 4 helpers
+def _p_point_up(h):
+    """seated-ish low stance, right arm raised pointing at the sky, left hand on the knee"""
+    from moves import arm
+    h.move("torso", (0, 0, -0.35))
+    h.move("foot_ik.L", (0.3, -0.35, 0)); h.move("foot_ik.R", (-0.3, -0.2, 0))
+    arm(h, "R", (-0.1, -0.35, 0.93), (-0.05, -0.3, 0.95), (0.0, -0.25, 0.97))
+    arm(h, "L", (0.35, -0.5, -0.75), (0.1, -0.9, -0.3), (0.0, -0.9, -0.4))
+    h.fingers("R", 80, point=True); h.fingers("L", 30)
+    h.turn("head", "X", -22)
+
+
+def _p_bow_aim_up(h):
+    """standing archer aiming high (bow arm up-forward, draw hand at the cheek)"""
+    from moves import arm
+    h.move("foot_ik.L", (0.25, -0.2, 0)); h.move("foot_ik.R", (-0.25, 0.25, 0))
+    arm(h, "L", (0.15, -0.8, 0.55), (0.1, -0.8, 0.6), (0.1, -0.8, 0.6))
+    arm(h, "R", (-0.55, -0.3, 0.45), (0.5, -0.7, 0.3), (0.3, -0.8, 0.3))
+    h.fingers("L", 80); h.fingers("R", 50)
+    h.turn("head", "X", -10)
+
+
+for _f in (_p_point_up, _p_bow_aim_up):
+    k.POSES[_f.__name__[3:]] = _f
+
+
+def moon(center, r, face_to=None, strength=3.0, c1=(0.55, 0.56, 0.6), c2=(0.95, 0.95, 0.97), name="moon", scale=1.2):
+    """full moon: self-lit sphere with dark maria from a noise texture"""
+    m = bpy.data.materials.new(name + "_m")
+    nt = m.node_tree; nt.nodes.clear()
+    out = nt.nodes.new("ShaderNodeOutputMaterial")
+    em = nt.nodes.new("ShaderNodeEmission"); em.inputs["Strength"].default_value = strength
+    nz = nt.nodes.new("ShaderNodeTexNoise"); nz.inputs["Scale"].default_value = scale; nz.inputs["Detail"].default_value = 8
+    ramp = nt.nodes.new("ShaderNodeValToRGB")
+    el = ramp.color_ramp.elements
+    el[0].position, el[0].color = 0.45, (*c1, 1)
+    el[1].position, el[1].color = 0.56, (*c2, 1)
+    nt.links.new(nz.outputs["Fac"], ramp.inputs[0]); nt.links.new(ramp.outputs[0], em.inputs["Color"])
+    nt.links.new(em.outputs[0], out.inputs["Surface"])
+    o = k.sphere(name, r, center, m, seg=48)
+    o.visible_shadow = False
+    return o
+
+
+def campfire(loc, size=1.0, name="campfire", strength=25.0, light=800.0, seed=0):
+    """log pile + layered emissive flame cones + ember motes + a warm point light; returns list of objects"""
+    rnd = random.Random(seed)
+    x, y, z = loc
+    s = size
+    out = []
+    log = k.mat("log_m", (0.06, 0.035, 0.02), rough=0.9)
+    for i in range(6):
+        a = 360 * i / 6 + rnd.uniform(-15, 15)
+        out.append(k.cyl(f"{name}_log{i}", 0.07 * s, 0.9 * s, (x, y, z + 0.05 * s), log, seg=8,
+                         rot=(70, 0, a)))
+    out.append(k.sphere(f"{name}_coals", 0.35 * s, (x, y, z), k.emission(name + "_coal_m", (1.0, 0.25, 0.03), 6), seg=16,
+                        scale=(1, 1, 0.25)))
+    cols = [((1.0, 0.25, 0.02), 0.45, 1.1), ((1.0, 0.5, 0.08), 0.32, 0.95), ((1.0, 0.8, 0.35), 0.18, 0.7)]
+    for j, (c, r, h) in enumerate(cols):
+        m = k.emission(f"{name}_fl{j}", c, strength * (0.6 + 0.3 * j))
+        for i in range(4):
+            dx, dy = rnd.uniform(-0.15, 0.15) * s, rnd.uniform(-0.15, 0.15) * s
+            o = k.cyl(f"{name}_flame{j}_{i}", r * s * rnd.uniform(0.7, 1.0), h * s * rnd.uniform(0.7, 1.2), (x + dx, y + dy, z),
+                      m, seg=12, r2=0.0, rot=(rnd.uniform(-10, 10), rnd.uniform(-10, 10), 0))
+            o.visible_shadow = False
+            out.append(o)
+    out.append(k.motes((x, y, z + 1.4 * s), (0.6 * s, 0.6 * s, 1.0 * s), n=40, r=(0.008, 0.02), color=(1, 0.5, 0.1),
+                       strength=15, seed=seed, name=name + "_embers"))
+    out.append(k.light("POINT", (x, y, z + 0.6 * s), (1.0, 0.45, 0.12), light, 0.5))
+    return out
+
+
+def figure(loc, face=0.0, h=1.8, seated=False, skin=None, cloth=None, name="fig", head_r=None):
+    """cheap primitive person (torso, head, arms, legs or folded legs); faces -Y before rotation by face deg"""
+    skin = skin or k.mat(name + "_skin", (0.35, 0.18, 0.09), rough=0.6)
+    cloth = cloth or k.mat(name + "_cloth", (0.6, 0.45, 0.25), rough=0.8)
+    s = h / 1.8
+    P = []
+    hip = 0.45 * s if seated else 0.95 * s
+    P.append(k.cyl(name + "_torso", 0.19 * s, 0.6 * s, (0, 0, hip), skin, seg=12, r2=0.23 * s))
+    P.append(k.sphere(name + "_head", head_r or 0.12 * s, (0, -0.02 * s, hip + 0.78 * s), skin, seg=16, scale=(0.9, 1, 1.1)))
+    P.append(k.cyl(name + "_neck", 0.06 * s, 0.12 * s, (0, 0, hip + 0.6 * s), skin, seg=8))
+    if seated:
+        P.append(k.sphere(name + "_lap", 0.3 * s, (0, -0.25 * s, hip - 0.15 * s), cloth, seg=16, scale=(1.4, 1.2, 0.45)))
+    else:
+        for sx in (-1, 1):
+            P.append(k.cyl(name + f"_leg{sx}", 0.08 * s, 0.95 * s, (sx * 0.1 * s, 0, 0), skin, seg=8, r2=0.1 * s))
+        P.append(k.cyl(name + "_dhoti", 0.24 * s, 0.45 * s, (0, 0, 0.55 * s), cloth, seg=12, r2=0.2 * s))
+    for sx in (-1, 1):
+        P.append(k.cyl(name + f"_arm{sx}", 0.055 * s, 0.6 * s, (sx * 0.24 * s, 0, hip + 0.58 * s), skin, seg=8,
+                       rot=(180 - 15 if seated else 180, sx * 12, 0)))
+    o = k.join(P, name)
+    o.location = loc
+    o.rotation_euler = (0, 0, math.radians(face))
+    return o
+
+
+def lights_field(center, spread, n=300, color=(1.0, 0.6, 0.2), strength=20.0, r=(0.03, 0.08), seed=0, name="lights"):
+    """distant settlement / city lights scattered on a plane"""
+    return k.motes(center, spread, n=n, r=r, color=color, strength=strength, seed=seed, name=name)

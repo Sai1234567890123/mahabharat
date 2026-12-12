@@ -40,7 +40,7 @@ ASSET_RULES = (
     "Isolated 3D asset reference for image-to-3D reconstruction. Exactly one object, the whole object inside the frame "
     "with a small margin, centred, three-quarter view from slightly above, transparent background, soft even studio "
     "light, no cast shadow, no ground plane, no other objects, no text. Sculpted, physically plausible proportions, "
-    "painted realistic materials (stone, bronze, gold, wood, cloth), ancient Indian design, original design. 1:1, 2K."
+    "painted realistic materials (stone, bronze, gold, wood, cloth), ancient Indian design, original design. 1:1, 16K."
 )
 
 HEROES = ["arjuna", "karna", "krishna", "bhima", "hanuman", "draupadi", "drona", "bhishma", "duryodhana", "shiva",
@@ -107,7 +107,7 @@ def keyframe_prompt(t):
     body = " ".join(p for p in parts if p)
     if cast:
         body += " Characters (keep exactly): " + " ".join(cast)
-    return f"[{t['id']}] {ar}. {body} {HOUSE_RULES}"
+    return f"[{t['id']}] {ar}, 16K. {body} {HOUSE_RULES}"
 
 
 # ---- 3D assets for TRELLIS.2 (props, architecture pieces, creatures; heroes already have rigs) ---------------------

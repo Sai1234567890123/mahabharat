@@ -28,13 +28,13 @@ Where the whole production stands. The % column is the done share of each measur
 | Shots drafted | 1850 shots in shots.json files (3d 1578, ai 272). | - | studio/episodes/*/shots.json |
 | Cast | 4 locked passports of 162 folders (1 more approved for limited use); 5 rigged. | 2% | studio/cast/ |
 | Worlds | 5 of 11 built; NB3 list: 12 of 22 still new. | 45% | docs/STATUS.md, NB3 prompts |
-| Concept rebuild | 424 of 722 specs (243 CON, 181 REF); wave 1 reported 29 done, median 43/100. | 59% | concept_rebuild/specs/; reported |
+| Concept rebuild | 457 of 722 specs (252 CON, 205 REF); wave 1 reported 29 done, median 43/100. | 63% | concept_rebuild/specs/; reported |
 | Megascans archive | 1,206 of 2,114 megascans_picks.csv rows (batch 26 running); repo files still say 400. | 57% | reported 11 Dec; docs/STATUS.md |
 | Other asset sources | 2,633 stored for 2,633 pick rows (Sketchfab, Freesound, ambientCG, Poly Haven, Smithsonian, Quaternius, Mixamo) per STATUS.md; the bucket file count for Sketchfab disagrees (INVENTORY.md; see Contradictions). | 100% | pick CSVs, STATUS.md |
 | CC-BY credits | 731 pick-list items listed; pick lists and CREDITS.md agree; Mobile Trees Pack 44 (CC-BY 4.0, installed in the forest level) is not credited yet. | check (731 of 732) | CREDITS.md, credits CSVs, world/forest/fab_asset_licences.md |
 | Gates on sai | 4 open of 5. | 20% | docs/NEXT_TASKS.md |
 | Open PRs | 1 open of 38. | - | tools/studio_hub/data/prs_progress_snapshot.json |
-| QA | 9824 pass, 509 fail, 2873 warn, 80 skip in 7 suites | - | tools/studio_hub/qa_results.json |
+| QA | 9890 pass, 509 fail, 2880 warn, 80 skip in 7 suites | - | tools/studio_hub/qa_results.json |
 
 Source dates: docs/STATUS.md 5 December 2026; docs/NEXT_TASKS.md 9 December 2026; INVENTORY.md 4 Dec 2026; PR snapshot 2026-12-11T05:56:33Z. Reported numbers: Megascans per sai's 11:10 IST status on 11 Dec 2026 (not yet in a repo file); wave 1 per the lead's 11 Dec 2026 brief for today's streams (not in PR #37's description or any repo file; the score JSONs are kept outside git).
 
@@ -364,12 +364,12 @@ Targets: 722 = 392 concepts (`studio/refs/library/03_concepts.csv` rows) + 330 r
 
 | Measure | Value | Source |
 |---|---|---|
-| Specs written (targets with a scene) | 424 of 722 (59%) | `studio/tools/blender/concept_rebuild/specs/*.py` (helper files `_agentN.py` not counted) |
-| Concept specs (CON) | 243 of 392 | file names CON-*.py |
-| Reel specs (REF) | 181 of 330 | file names REF-*.py |
-| Specs per builder agent | agent 1: 77, agent 2: 84, agent 3: 78, agent 4: 109, agent 5: 76 | agent split formula in targets.py |
-| Checklist items per spec (median) | 8.0 | CHECKLIST entries in each spec |
-| Visual verdicts written in specs | pass 240, partial 500, fail 7 | VISUAL dicts in each spec |
+| Specs written (targets with a scene) | 457 of 722 (63%) | `studio/tools/blender/concept_rebuild/specs/*.py` (helper files `_agentN.py` not counted) |
+| Concept specs (CON) | 252 of 392 | file names CON-*.py |
+| Reel specs (REF) | 205 of 330 | file names REF-*.py |
+| Specs per builder agent | agent 1: 110, agent 2: 84, agent 3: 78, agent 4: 109, agent 5: 76 | agent split formula in targets.py |
+| Checklist items per spec (median) | 8 | CHECKLIST entries in each spec |
+| Visual verdicts written in specs | pass 256, partial 535, fail 7 | VISUAL dicts in each spec |
 | Wave 1 done (reported) | 29 | per the lead's 11 Dec 2026 brief for today's streams (not in PR #37's description or any repo file; the score JSONs are kept outside git) |
 | Wave 1 median closeness (reported) | 43/100 | per the lead's 11 Dec 2026 brief for today's streams (not in PR #37's description or any repo file; the score JSONs are kept outside git) |
 
@@ -500,8 +500,8 @@ Counts per suite from `tools/studio_hub/qa_results.json` (re-run `python3 tools/
 | d_assets | 234 | 5 | 9 | 6 | 254 |
 | e_library | 65 | 21 | 20 | 3 | 109 |
 | f_prompts | 163 | 32 | 449 | 52 | 696 |
-| g_concept_rebuild | 462 | 395 | 91 | 0 | 948 |
-| all | 9824 | 509 | 2873 | 80 | 13286 |
+| g_concept_rebuild | 528 | 395 | 98 | 0 | 1021 |
+| all | 9890 | 509 | 2880 | 80 | 13359 |
 
 ## Contradictions between repo files
 
@@ -516,7 +516,7 @@ Automatic cross-checks: 11 of 15 differ. Most are snapshots of different dates; 
 | S1E01 sc03 size | 18 shots, 110 s (studio/pipeline.md) | 35 shots, runtime_s 228 (shots.json) | differ |
 | PR #26 | listed under "Open PRs to review" (docs/STATUS.md) | closed, merged 2026-12-05 (PR snapshot) | differ |
 | PR count | "all 25 pull requests are merged" (docs/history.md) | 38 PRs, 36 merged, closed unmerged: #36 (PR snapshot) | differ |
-| Concept rebuild wave 1 | 29 done (reported, not in a repo file) | 424 spec files: 243 CON + 181 REF (REF-0001, REF-0002, REF-0003, REF-0004, REF-0005, REF-0006, REF-0007, REF-0008, REF-0009, REF-0010, REF-0011, REF-0012, REF-0013, REF-0014, REF-0015, REF-0016, REF-0017, REF-0018, REF-0019, REF-0020, REF-0021, REF-0022, REF-0023, REF-0024, REF-0025, REF-0026, REF-0027, REF-0028, REF-0029, REF-0098, REF-0099, REF-0100, REF-0101, REF-0102, REF-0103, REF-0104, REF-0108, REF-0109, REF-0112, REF-0113, REF-0114, REF-0116, REF-0117, REF-0118, REF-0119, REF-0120, REF-0121, REF-0122, REF-0123, REF-0125, REF-0129, REF-0130, REF-0131, REF-0132, REF-0133, REF-0134, REF-0135, REF-0140, REF-0141, REF-0142, REF-0218, REF-0221, REF-0222, REF-0223, REF-0225, REF-0226, REF-0227, REF-0228, REF-0231, REF-0232, REF-0233, REF-0235, REF-0236, REF-0237, REF-0238, REF-0239, REF-0240, REF-0241, REF-0242, REF-0244, REF-0246, REF-0247, REF-0251, REF-0253, REF-0254, REF-0256, REF-0257, REF-0258, REF-0259, REF-0260, REF-0298, REF-0299, REF-0300, REF-0301, REF-0302, REF-0303, REF-0304, REF-0305, REF-0306, REF-0307, REF-0308, REF-0309, REF-0310, REF-0311, REF-0312, REF-0313, REF-0314, REF-0315, REF-0316, REF-0317, REF-0318, REF-0319, REF-0320, REF-0321, REF-0322, REF-0323, REF-0324, REF-0325, REF-0326, REF-0327, REF-0328, REF-0329, REF-0330, REF-0331, REF-0332, REF-0333, REF-0334, REF-0335, REF-0336, REF-0337, REF-0338, REF-0339, REF-0340, REF-0341, REF-0342, REF-0343, REF-0344, REF-0345, REF-0346, REF-0347, REF-0348, REF-0349, REF-0350, REF-0351, REF-0352, REF-0353, REF-0354, REF-0355, REF-0356, REF-0357, REF-0364, REF-0365, REF-0366, REF-0367, REF-0368, REF-0369, REF-0370, REF-0371, REF-0372, REF-0373, REF-0374, REF-0375, REF-0376, REF-0377, REF-0378, REF-0379, REF-0380, REF-0381, REF-0382, REF-0383, REF-0384, REF-0385, REF-0386, REF-0387, REF-0388, REF-0389, REF-0390, REF-0391, REF-0392, REF-0393, REF-0395) (concept_rebuild/specs/) | differ |
+| Concept rebuild wave 1 | 29 done (reported, not in a repo file) | 457 spec files: 252 CON + 205 REF (REF-0001, REF-0002, REF-0003, REF-0004, REF-0005, REF-0006, REF-0007, REF-0008, REF-0009, REF-0010, REF-0011, REF-0012, REF-0013, REF-0014, REF-0015, REF-0016, REF-0017, REF-0018, REF-0019, REF-0020, REF-0021, REF-0022, REF-0023, REF-0024, REF-0025, REF-0026, REF-0027, REF-0028, REF-0029, REF-0030, REF-0031, REF-0032, REF-0034, REF-0035, REF-0036, REF-0041, REF-0042, REF-0043, REF-0044, REF-0046, REF-0049, REF-0050, REF-0054, REF-0057, REF-0059, REF-0062, REF-0063, REF-0066, REF-0068, REF-0069, REF-0072, REF-0076, REF-0078, REF-0098, REF-0099, REF-0100, REF-0101, REF-0102, REF-0103, REF-0104, REF-0108, REF-0109, REF-0112, REF-0113, REF-0114, REF-0116, REF-0117, REF-0118, REF-0119, REF-0120, REF-0121, REF-0122, REF-0123, REF-0125, REF-0129, REF-0130, REF-0131, REF-0132, REF-0133, REF-0134, REF-0135, REF-0140, REF-0141, REF-0142, REF-0218, REF-0221, REF-0222, REF-0223, REF-0225, REF-0226, REF-0227, REF-0228, REF-0231, REF-0232, REF-0233, REF-0235, REF-0236, REF-0237, REF-0238, REF-0239, REF-0240, REF-0241, REF-0242, REF-0244, REF-0246, REF-0247, REF-0251, REF-0253, REF-0254, REF-0256, REF-0257, REF-0258, REF-0259, REF-0260, REF-0298, REF-0299, REF-0300, REF-0301, REF-0302, REF-0303, REF-0304, REF-0305, REF-0306, REF-0307, REF-0308, REF-0309, REF-0310, REF-0311, REF-0312, REF-0313, REF-0314, REF-0315, REF-0316, REF-0317, REF-0318, REF-0319, REF-0320, REF-0321, REF-0322, REF-0323, REF-0324, REF-0325, REF-0326, REF-0327, REF-0328, REF-0329, REF-0330, REF-0331, REF-0332, REF-0333, REF-0334, REF-0335, REF-0336, REF-0337, REF-0338, REF-0339, REF-0340, REF-0341, REF-0342, REF-0343, REF-0344, REF-0345, REF-0346, REF-0347, REF-0348, REF-0349, REF-0350, REF-0351, REF-0352, REF-0353, REF-0354, REF-0355, REF-0356, REF-0357, REF-0364, REF-0365, REF-0366, REF-0367, REF-0368, REF-0369, REF-0370, REF-0371, REF-0372, REF-0373, REF-0374, REF-0375, REF-0376, REF-0377, REF-0378, REF-0379, REF-0380, REF-0381, REF-0382, REF-0383, REF-0384, REF-0385, REF-0386, REF-0387, REF-0388, REF-0389, REF-0390, REF-0391, REF-0392, REF-0393, REF-0395) (concept_rebuild/specs/) | differ |
 | Locked passports | "One locked character passport per hero" (docs/PROJECT_MAP.md) | 4 locked, 1 approved for limited use, 157 draft, 0 none (studio/cast/*/passport.md) | differ |
 | Mobile Trees Pack 44 licence | CC-BY 4.0, credit required, installed (world/forest/fab_asset_licences.md line 30) | no row in CREDITS.md; master_register.csv UE-Mobile_Trees_44 says 'Fab / Epic content licence' | differ |
 | Shalya on screen | approved for A02, A06, A16 (studio/cast/shalya/passport.md) | frame text names Shalya in A03, A11; @shalya in chars of no shot (teaser shots.json) | differ |

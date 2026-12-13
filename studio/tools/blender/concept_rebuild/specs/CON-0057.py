@@ -41,14 +41,14 @@ def build(k):
     # Huge towering architectural vault & deep stone jambs
     vault_m = k.mat_noise("poster_vault_stone", (0.03, 0.06, 0.12), (0.08, 0.14, 0.25), scale=2.5, rough=0.72, bump=0.6)
     vault_parts = [
-        k.pillar((-3.2, 12.0, 0.0), h=14.0, r=0.85, m=vault_m, bands=8, name="vault_jamb_L"),
-        k.pillar((3.2, 12.0, 0.0), h=14.0, r=0.85, m=vault_m, bands=8, name="vault_jamb_R"),
-        k.pillar((-5.2, 11.4, 0.0), h=12.0, r=0.70, m=vault_m, bands=6, name="vault_outer_L"),
-        k.pillar((5.2, 11.4, 0.0), h=12.0, r=0.70, m=vault_m, bands=6, name="vault_outer_R"),
-        k.arch((-3.2, 12.0, 14.0), (3.2, 12.0, 14.0), 3.2, 1.1, vault_m, name="vault_arch", pointed=0.9),
+        k.pillar((-3.2, 12.0, 0.0), h=10.0, r=0.85, m=vault_m, bands=8, name="vault_jamb_L"),
+        k.pillar((3.2, 12.0, 0.0), h=10.0, r=0.85, m=vault_m, bands=8, name="vault_jamb_R"),
+        k.pillar((-5.2, 11.4, 0.0), h=8.5, r=0.70, m=vault_m, bands=6, name="vault_outer_L"),
+        k.pillar((5.2, 11.4, 0.0), h=8.5, r=0.70, m=vault_m, bands=6, name="vault_outer_R"),
+        k.arch((-3.2, 12.0, 10.0), (3.2, 12.0, 10.0), 3.2, 1.1, vault_m, name="vault_arch", pointed=0.9),
         k.box("vault_wall_L", (8.0, 4.0, 20.0), (-7.5, 12.0, 10.0), vault_m),
         k.box("vault_wall_R", (8.0, 4.0, 20.0), (7.5, 12.0, 10.0), vault_m),
-        k.box("vault_crown", (18.0, 4.0, 4.0), (0.0, 12.0, 19.2), vault_m),
+        k.box("vault_crown", (18.0, 4.0, 6.0), (0.0, 12.0, 17.6), vault_m),
         k.sphere("poster_dais", 1.5, (0.0, 11.5, 0.7), vault_m, seg=14, scale=(1.3, 1.0, 0.6)),
     ]
     k.displace(vault_parts[-1], 0.22, 0.6, seed=57)
@@ -61,18 +61,18 @@ def build(k):
     k.tag(k.sword((-0.40, 11.4, 2.95), length=1.10, m=sil, rot=(-10, 16, 0), name="poster_blade"), "hero")
 
     # Blinding cyan core spot behind hero throwing razor rim-light along inner jambs
-    core = k.sphere("poster_cyan_core", 0.9, (0.0, 14.5, 2.3), k.emission("poster_core_em", (0.52, 0.96, 1.0), 12.0), seg=18)
+    core = k.sphere("poster_cyan_core", 1.25, (0.0, 14.5, 2.6), k.emission("poster_core_em", (0.52, 0.96, 1.0), 12.0), seg=18)
     core.visible_shadow = False
     k.tag(core, "rays")
-    for o in a1.open_rays(k, (0.0, 15.5, 2.4), (0.0, -3.0, 8.0), n=14, length=26.0, spread=28.0, width=(0.3, 1.6),
-                          color=(0.30, 0.88, 1.0), strength=0.45, seed=57, name="poster_rays"):
+    for o in a1.open_rays(k, (0.0, 15.5, 2.4), (0.0, -3.0, 8.0), n=10, length=26.0, spread=30.0, width=(0.2, 1.0),
+                          color=(0.30, 0.88, 1.0), strength=0.3, seed=57, name="poster_rays"):
         k.tag(o, "rays")
 
     # spot sits in front of the core sphere (inside it, the sphere blocked it)
     k.light("SPOT", (0.0, 13.3, 2.4), color=(0.32, 0.90, 1.0), energy=1.8e4, size=0.6, target=(0.0, 11.5, 4.5), spot=70)
-    jl = k.light("AREA", (0.0, 13.5, 9.5), color=(0.18, 0.72, 1.0), energy=5000, size=2.5, target=(0.0, 11.8, 8.0))
+    jl = k.light("AREA", (0.0, 13.5, 8.6), color=(0.18, 0.72, 1.0), energy=5000, size=2.5, target=(0.0, 11.8, 8.0))
     jl.visible_camera = False  # an AREA light in view renders as a black square
 
-    # Low camera looking upward so hero stays in the lower third under the towering vault
-    k.camera((0.0, 1.0, 0.6), (0.0, 12.0, 6.45), lens=22)
+    # Low camera looking upward: hero in the lower third, arch crown (springing lowered to 10 m) inside the top edge
+    k.camera((0.0, 1.0, 0.6), (0.0, 12.0, 5.7), lens=22)
     k.post(mist=(10, 50, (0.04, 0.20, 0.40), 0.46), bloom=1.15, bloom_threshold=0.80, vignette=0.45, contrast=14)

@@ -15,7 +15,10 @@ CHECKLIST = [
     dict(item="Neon cyan-emerald vs hot crimson-magenta volumetric-style split backlighting", src="lighting_plan", visual=True),
     dict(item="Sacred-folkloric dark-fantasy fever dream palette", src="style / palette", visual=True),
 ]
-VISUAL = {5: "pending: ready for L4 render", 6: "pending: ready for L4 render"}
+VISUAL = {
+    5: "pass: the frame splits into neon cyan-emerald plumes behind the left figure and hot crimson-magenta behind the right, rim-lighting both pitch-black silhouettes",
+    6: "partial: obsidian figures under crimson-gold mudi crowns with red eyes and drifting embers give the ritual fever-dream mood, but the smoke is soft glowing blobs rather than real volumetric plumes and there is no temple set",
+}
 
 
 def _mudi_crown(k, loc, gold_m, crim_m, idx):
@@ -71,13 +74,14 @@ def build(k):
     k.tag(_mudi_crown(k, (1.05, 2.22, 1.98), gold_m, crim_m, 2), "headdresses")
 
     # Split neon cyan-emerald (left) & crimson-magenta (right) backlit smoke plumes
-    cyan_sm = k.glow_falloff("smoke_cyan", (0.12, 0.95, 0.72), 4.5, 1.4)
-    mag_sm = k.glow_falloff("smoke_mag", (0.95, 0.12, 0.45), 4.5, 1.4)
-    for i in range(12):
-        sx = rnd.uniform(-4.0, -0.2) if i < 6 else rnd.uniform(0.2, 4.0)
-        m = cyan_sm if i < 6 else mag_sm
-        sp = k.sphere(f"nsmoke_{i}", rnd.uniform(0.9, 1.8), (sx, rnd.uniform(3.4, 6.0), rnd.uniform(0.6, 3.8)),
-                      m, seg=12, scale=(1.3, 0.7, 1.0))
+    cyan_sm = k.glow_falloff("smoke_cyan", (0.02, 0.85, 0.55), 0.8, 1.6)
+    mag_sm = k.glow_falloff("smoke_mag", (0.95, 0.03, 0.35), 0.8, 1.6)
+    for i in range(36):
+        left = i < 18
+        sx = rnd.uniform(-4.5, -0.1) if left else rnd.uniform(0.1, 4.5)
+        m = cyan_sm if left else mag_sm
+        sp = k.sphere(f"nsmoke_{i}", rnd.uniform(0.6, 1.3), (sx, rnd.uniform(3.6, 7.0), rnd.uniform(0.3, 4.6)),
+                      m, seg=12, scale=(1.1, 0.6, 1.3))
         sp.visible_shadow = False
         k.tag(sp, "smoke")
 
@@ -90,4 +94,4 @@ def build(k):
     k.light("POINT", (0.0, 0.6, 1.1), color=(1.0, 0.35, 0.08), energy=180, size=0.4)
 
     k.camera((0.2, -3.6, 1.15), (0.05, 2.0, 1.95), lens=28)
-    k.post(mist=(5, 28, (0.06, 0.03, 0.08), 0.45), bloom=0.8, bloom_threshold=0.8, contrast=12, vignette=0.4)
+    k.post(mist=(6, 30, (0.03, 0.015, 0.04), 0.4), bloom=0.6, bloom_threshold=0.85, contrast=14, vignette=0.42)

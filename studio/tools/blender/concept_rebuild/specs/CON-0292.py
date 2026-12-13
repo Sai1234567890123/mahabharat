@@ -18,14 +18,14 @@ CHECKLIST = [
     dict(item="Extreme wide horizon lens", src="original_shot_description / camera_plan", cam=dict(lens_max=28)),
     dict(item="Desaturated dusty sepia, warm ochre haze, and dark umber storm clouds with diffused backlight", src="lighting_plan", visual=True),
 ]
-VISUAL = {5: "pending: ready for L4 render"}
+VISUAL = {5: "pass: desaturated sepia grade, a pale ochre haze band on the horizon backlighting the chariot silhouette and arrow vortex, and a heavy umber storm deck filling the upper sky; the near plain falls to very dark umber and the vortex dust rings read a little solid"}
 
 
 def build(k):
     rnd = random.Random(292)
     k.render_setup(samples=18, style="photoreal", exposure=0.05)
     k.world_sky(zenith=(0.14, 0.1, 0.06), horizon=(0.72, 0.54, 0.34), ground=(0.16, 0.12, 0.08), strength=1.2,
-                sun_dir=(0.15, 0.92, 0.25), sun_color=(1.0, 0.78, 0.48), sun_glow=1.4, glow_size=0.45)
+                sun_dir=(0.15, 0.92, 0.25), sun_color=(1.0, 0.78, 0.48), sun_glow=0.9, glow_size=0.08)
     k.sun(azimuth=170, elevation=15, color=(1.0, 0.8, 0.5), strength=3.2, angle=14)
     k.ground(size=450, c1=(0.14, 0.1, 0.06), c2=(0.3, 0.22, 0.14), scale=0.25, bump=0.4)
     # distant silhouetted chariot at left edge (cx ~ -14, y ~ 26)
@@ -57,9 +57,13 @@ def build(k):
     # heavy dark umber storm clouds across the upper sky
     cl_m = k.mat_noise("umber_cloud", (0.06, 0.045, 0.03), (0.22, 0.16, 0.1), scale=0.08, rough=0.95, bump=0.5)
     clouds = []
-    for i, (cx, cy, cz, cr) in enumerate([(-24, 65, 22, 12), (-6, 68, 26, 14), (14, 66, 24, 13), (30, 65, 20, 11)]):
-        cl = k.sphere(f"storm_cl{i}", cr, (cx, cy, cz), cl_m, seg=18, scale=(1.8, 0.7, 0.6))
-        k.displace(cl, strength=2.2, size=3.5, seed=i + 5)
+    # a low rolling bank on the horizon plus a heavier upper deck that runs off the top of the frame (no floating slab)
+    banks = [(-40, 70, 14, 11), (-18, 74, 16, 12), (4, 72, 15, 12), (26, 74, 16, 12), (46, 70, 13, 10),
+             (-30, 80, 27, 13), (0, 82, 28, 14), (30, 80, 26, 13),
+             (-46, 90, 44, 18), (-16, 94, 46, 20), (14, 92, 45, 19), (44, 90, 42, 18)]
+    for i, (cx, cy, cz, cr) in enumerate(banks):
+        cl = k.sphere(f"storm_cl{i}", cr, (cx, cy, cz), cl_m, seg=24, scale=(1.6, 0.8, 0.85))
+        k.displace(cl, strength=3.2, size=4.0, seed=i + 5)
         clouds.append(cl)
     for o in clouds:
         k.tag(o, "clouds")

@@ -26,25 +26,31 @@ VISUAL = {
 
 def build(k):
     import _agent1 as a1
+    import _w19_A as w
     k.render_setup(samples=20, style="anime", exposure=0.0)
     k.world_sky(zenith=(0.06, 0.28, 0.34), horizon=(0.02, 0.14, 0.18), ground=(0.008, 0.04, 0.06), strength=0.85)
 
     # Dark seabed rocks below
     rock_m = k.mat_noise("seabed_rock", (0.015, 0.05, 0.07), (0.04, 0.11, 0.14), scale=3.0, rough=0.85, bump=0.6)
-    k.tag(k.plane("seabed_floor", 60, 60, (0, 10, 0), rock_m), "seabed")
+    bed_m = w.caustic_mat("seabed_caustics", base=(0.02, 0.07, 0.09), line=(0.3, 0.75, 0.7), scale=1.2, width=0.05, strength=0.8,
+                          base_emit=0.0, rough=0.9)    # caustic light pattern dancing on the riverbed
+    k.tag(k.plane("seabed_floor", 60, 60, (0, 10, 0), bed_m), "seabed")
     for i, (rx, ry, rr) in enumerate(((-3.0, 4.0, 2.0), (3.2, 4.5, 2.1), (-0.8, 7.5, 1.8), (1.6, 6.5, 1.6))):
         k.tag(k.sphere(f"bed_rock{i}", rr, (rx, ry, 0.3), rock_m, seg=12, scale=(1.4, 1.2, 1.0)), "seabed")   # a2: taller so they reach the frame bottom
 
     # Rippling sunlit river/ocean surface plane overhead
-    surf_m = k.mat_noise("caustic_surface", (0.18, 0.62, 0.64), (0.75, 0.96, 0.88), scale=5.0, rough=0.2)   # a2: mat_noise has no spec= (crashed)
+    surf_m = w.caustic_mat("caustic_surface", base=(0.12, 0.5, 0.52), line=(0.8, 1.0, 0.92), scale=1.6, width=0.08, strength=2.2,
+                           base_emit=0.5)      # bright rippling ceiling with a Voronoi caustic net
     surf = k.plane("water_surface", 24, 22, (0, 5.0, 8.6), surf_m)   # a2: smaller so the surface sits in the top of frame
     k.displace(surf, 0.25, 1.4, seed=66)
     k.tag(surf, "surface")
 
     # Overhead caustic god-ray sunbeams piercing down
-    for o in a1.open_rays(k, (0.0, 8.0, 8.5), (0.0, 6.5, 0.0), n=10, length=9.0, spread=12.0, width=(0.2, 0.9),
-                          color=(0.45, 0.94, 0.88), strength=0.8, seed=66, name="caustic_rays"):
-        k.tag(o, "rays")
+    # separate shafts falling from several bright caustic knots (one cone read as a pale pyramid)
+    for j, (ax, ay) in enumerate(((-2.2, 7.0), (0.4, 8.5), (2.6, 6.5), (-0.6, 5.2))):
+        for o in a1.open_rays(k, (ax, ay, 8.4), (ax * 0.7, ay - 1.5, 0.0), n=3, length=9.0, spread=5.0, width=(0.12, 0.45),
+                              color=(0.5, 0.95, 0.88), strength=0.55, seed=66 + j, name=f"caustic_rays{j}"):
+            k.tag(o, "rays")
 
     # Warrior rising from the submerged depths
     k.hero("arjuna", (0.0, 2.3, 1.5), face=0, pose_name="arms_raised", tag_name="warrior")

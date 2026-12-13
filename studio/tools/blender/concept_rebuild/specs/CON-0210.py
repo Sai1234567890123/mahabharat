@@ -15,7 +15,10 @@ CHECKLIST = [
     dict(item="Cool cobalt moonlight rim across clearing contrasted with warm gold armor highlights", src="lighting_plan", visual=True),
     dict(item="Stylized 2D/3D Indian mythological night-clearing look", src="style", visual=True),
 ]
-VISUAL = {5: "pass: cobalt moonlight and a cool moon behind charcoal pines, ivory guru rim-lit cold, warm gold spot on Karna's armour", 6: "partial: clean night-clearing staging with painterly falling motes, but Parashurama is a crude primitive figure (no sage rig) next to the detailed Karna rig"}
+VISUAL = {
+    5: "pass: cobalt moonlight and a cool moon behind charcoal pines, ivory guru rim-lit cold, warm gold spot on Karna's armour",
+    6: "partial: clean night-clearing staging with falling motes and a parashu axe naming the guru, but Parashurama is a crude primitive figure (no sage rig) next to the detailed Karna rig",
+}
 
 
 def _guru_ascetic(k, loc, robe_m, skin_m, wood_m):
@@ -27,7 +30,13 @@ def _guru_ascetic(k, loc, robe_m, skin_m, wood_m):
         k.cyl("gr_beard", 0.09, 0.22, (0, -0.09, 1.36), robe_m, seg=10, r2=0.02),
         k.cyl("gr_armR", 0.05, 0.55, (0.24, -0.08, 1.15), skin_m, seg=8, rot=(32, -18, 0)),
         k.cyl("gr_staff", 0.022, 1.85, (0.34, -0.22, 0.0), wood_m, seg=8),
+        k.cyl("gr_shawl", 0.235, 0.34, (0, 0, 1.08), robe_m, seg=14, r2=0.16),
     ]
+    # Parashu: crescent axe blade bound to the top of the staff
+    axe_m = k.mat("parashu_steel", (0.62, 0.64, 0.68), rough=0.3, metal=0.9)
+    parts.append(k.box("gr_axe_cheek", (0.05, 0.2, 0.12), (0.34, -0.32, 1.68), axe_m))
+    parts.append(k.cyl("gr_axe_blade", 0.17, 0.035, (0.34, -0.46, 1.68), axe_m, seg=20, rot=(0, 90, 0)))
+    parts.append(k.torus("gr_axe_bind", 0.03, 0.012, (0.34, -0.22, 1.6), wood_m, seg=12, minor=6))
     g = k.join(parts, "guru")
     g.location = loc
     g.rotation_euler = (0, 0, math.radians(82))   # local -Y front turned to face +X (toward Karna)

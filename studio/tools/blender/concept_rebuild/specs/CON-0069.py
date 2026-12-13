@@ -31,8 +31,8 @@ def build(k):
     import _agent1 as a1
     k.POSES["run_stride"] = run_stride
     k.render_setup(samples=20, style="3d", exposure=0.0)
-    k.world_sky(zenith=(0.12, 0.22, 0.12), horizon=(0.45, 0.56, 0.28), ground=(0.06, 0.10, 0.04), strength=0.85)
-    k.sun(azimuth=145, elevation=34, color=(1.0, 0.92, 0.68), strength=5.5)
+    k.world_sky(zenith=(0.1, 0.2, 0.1), horizon=(0.42, 0.54, 0.27), ground=(0.06, 0.10, 0.04), strength=0.9)
+    k.sun(azimuth=145, elevation=34, color=(1.0, 0.92, 0.68), strength=8.0)
     k.ground(c1=(0.06, 0.09, 0.04), c2=(0.14, 0.20, 0.07), scale=0.5)
 
     # Huge mossy fallen tree trunk lying across the frame (along X), propped on boulders so a gap opens beneath it
@@ -53,7 +53,7 @@ def build(k):
     r_skin = k.mat_noise("prowl_skin", (0.08, 0.26, 0.16), (0.16, 0.42, 0.24), scale=3.5, rough=0.58, bump=0.45)
     r_tusk = k.mat("prowl_tusk", (0.94, 0.90, 0.78), rough=0.28)
     r_horn = k.mat("prowl_mane", (0.62, 0.10, 0.42), rough=0.68)
-    mon = a1.rakshasa_maw_claws(k, (2.9, 0.7, -0.15), r_skin, r_tusk, r_horn, scale=0.95, rot=(6, 0, -22), name="prowling_rakshasa")
+    mon = a1.rakshasa(k, (3.3, 0.9, -0.5), s=0.85, face=-28, name="prowling_rakshasa", reach=(-2.0, -0.6, 3.3))   # open tusked jaw, eyes, lunging claw
     k.tag(mon, "monster")
 
     # Jungle ferns & dappled sunbeams behind the log
@@ -64,9 +64,16 @@ def build(k):
                           color=(0.98, 0.92, 0.52), strength=0.6, seed=69, name="dappled_beams"):
         k.tag(o, "sunbeams")
 
+    # forest depth behind the clearing: dark trunks and canopy instead of a flat olive haze
+    bgb = k.mat_noise("bg_trunk", (0.04, 0.035, 0.025), (0.09, 0.08, 0.05), scale=3.0, rough=0.9)
+    bgl = k.mat("bg_canopy", (0.05, 0.14, 0.04), rough=0.85)
+    for i, (tx, ty) in enumerate(((-9, 10), (-4.5, 13), (0.5, 11), (5, 14), (9.5, 10.5), (-12, 15), (12, 16))):
+        tr, ca = k.tree((tx, ty, 0.0), h=13, trunk_r=0.6, canopy_r=5.0, bark=bgb, leaf=bgl, seed=690 + i, roots=6, name=f"bg_tree{i}")
+
     # dappled gobo: an unseen leaf-canopy sheet with noise holes high above, so the sun scatters patches over log and runner
     import _agent5 as a5
     gb = k.plane("leaf_gobo", 90, 90, (0, 0, 14), a5.gobo_mat("leaf_gobo_m", scale=0.7, cut=0.48))
     gb.visible_camera = False
+    k.light("AREA", (-1.0, -4.5, 3.5), color=(0.75, 0.85, 0.6), energy=650, size=5.0, target=(0.5, 2.0, 1.5))   # green forest bounce on the shaded log face
     k.camera((0.4, -5.2, 1.3), (0.6, 2.0, 2.3), lens=32, roll=-12)
     k.post(mist=(10, 45, (0.28, 0.38, 0.22), 0.38), bloom=0.55, bloom_threshold=0.88, vignette=0.35)

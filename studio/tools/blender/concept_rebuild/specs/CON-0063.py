@@ -34,7 +34,7 @@ def build(k):
     import _agent1 as a1
     k.POSES["poised_turn"] = poised_turn
     k.render_setup(samples=20, style="painterly", exposure=0.0)
-    k.world_sky(zenith=(0.06, 0.12, 0.24), horizon=(0.14, 0.24, 0.38), ground=(0.05, 0.08, 0.14), strength=0.8)
+    k.world_sky(zenith=(0.06, 0.12, 0.24), horizon=(0.14, 0.24, 0.38), ground=(0.05, 0.08, 0.14), strength=0.45)
 
     # Cool slate-blue palace aquatic backdrop + subtle golden fish motes
     bg_m = k.mat_noise("twilight_lotus_wall", (0.08, 0.16, 0.28), (0.18, 0.30, 0.44), scale=2.0, rough=0.82, bump=0.2)
@@ -44,14 +44,16 @@ def build(k):
 
     import _agent2 as a2
     h = k.hero("krishna", (0.0, 0.0, 0.0), face=18, pose_name="poised_turn", tag_name="hero")
+    import _w19_A as w
+    w.hero_sss(h, weight=0.3, radius=(1.0, 0.45, 0.28), scale=0.02, tint=(0.95, 0.6, 0.42), tint_fac=0.5, skip=())  # rig skin reads blue-white: warm peach tint
     hz = a2.head_pos(h).z   # a2: crown sat as a big bucket above his own crown: seat it on the head, smaller
     gold_m = k.mat("portrait_gold", (0.98, 0.74, 0.22), rough=0.20, metal=0.95)
     gem_m = k.mat("portrait_gem", (0.86, 0.12, 0.14), rough=0.2)
     k.tag(a1.kiritamukuta_crown(k, (0.0, -0.01, hz + 0.24), gold_m, gem_m, scale=0.7, name="portrait_crown"), "crown")
 
     # Luminous diffused golden window side-key wrapping cheek + soft peach fill
-    k.light("AREA", (1.6, -0.85, 1.85), color=(1.0, 0.80, 0.45), energy=200, size=1.6, target=(0.0, 0.0, 1.54))
-    k.light("AREA", (-1.5, -1.6, 1.65), color=(0.45, 0.65, 0.95), energy=85, size=2.4, target=(0.0, 0.0, 1.54))
+    k.light("AREA", (1.6, -0.85, 1.85), color=(1.0, 0.74, 0.42), energy=230, size=1.8, target=(0.0, 0.0, 1.54))
+    k.light("AREA", (-1.5, -1.6, 1.65), color=(0.95, 0.72, 0.6), energy=35, size=2.4, target=(0.0, 0.0, 1.54))
     k.light("AREA", (0.0, 1.4, 2.2), color=(1.0, 0.85, 0.55), energy=140, size=1.2, target=(0.0, 0.0, 1.62))
 
     k.camera((-0.12, -2.1, 1.55), (0.0, 0.0, 1.62), lens=65, dof_target=(0.0, -0.05, 1.6), fstop=2.2)

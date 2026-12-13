@@ -13,7 +13,10 @@ CHECKLIST = [
     dict(item="Stark B&W graphic shrine contrasted with luminous cyan/magenta/gold dancer", src="lighting_plan", visual=True),
     dict(item="Experimental hybrid ink-blueprint architecture and iridescent shader figure", src="style / palette", visual=True),
 ]
-VISUAL = {4: "partial: stark grey-white and ink-black shrine arches and path against a glowing figure reads as graphic dualism, but the figure is mostly pale cyan (magenta/gold only at the rims) and the shrine is mid-grey rather than paper-white", 5: "partial: posterized ink-outlined architecture reads as an ink blueprint and the emissive figure as a shader-driven apparition; no wireframe/UV-grid layer, and the dancer is the Krishna rig in a mudra hold (no female dancer rig exists)"}
+VISUAL = {
+    4: "partial: paper-white shrine arches and path against an ink-black dais and dark ponds read as stark graphic dualism around the glowing dancer, but the dancer stays mostly pale cyan with only thin magenta/gold edges",
+    5: "partial: posterized ink-outlined architecture reads as an ink blueprint and the emissive figure as a shader-driven apparition; no wireframe/UV-grid layer, and the dancer is the Krishna rig in a mudra hold (no female dancer rig exists)",
+}
 
 
 def _iridescent_mat():
@@ -23,17 +26,28 @@ def _iridescent_mat():
     nt.nodes.clear()
     out = nt.nodes.new("ShaderNodeOutputMaterial")
     lw = nt.nodes.new("ShaderNodeLayerWeight")
-    lw.inputs["Blend"].default_value = 0.45
+    lw.inputs["Blend"].default_value = 0.7
     ramp = nt.nodes.new("ShaderNodeValToRGB")
-    ramp.color_ramp.elements[0].position = 0.1
+    ramp.color_ramp.elements[0].position = 0.15
     ramp.color_ramp.elements[0].color = (0.12, 0.92, 1.0, 1)
-    mid = ramp.color_ramp.elements.new(0.5)
+    mid = ramp.color_ramp.elements.new(0.45)
     mid.color = (0.95, 0.20, 0.85, 1)
-    ramp.color_ramp.elements[1].position = 0.85
+    ramp.color_ramp.elements[1].position = 0.75
     ramp.color_ramp.elements[1].color = (1.0, 0.82, 0.25, 1)
     em = nt.nodes.new("ShaderNodeEmission")
     em.inputs["Strength"].default_value = 1.6   # anime style clips emission above ~3 to white
-    nt.links.new(lw.outputs["Facing"], ramp.inputs["Fac"])
+    # spectral gradient up the body (object-space Z of the rig meshes ~0..1.9 m) plus a facing shimmer
+    tc = nt.nodes.new("ShaderNodeTexCoord")
+    sep = nt.nodes.new("ShaderNodeSeparateXYZ")
+    mz = nt.nodes.new("ShaderNodeMath"); mz.operation = "MULTIPLY"; mz.inputs[1].default_value = 0.42
+    mf = nt.nodes.new("ShaderNodeMath"); mf.operation = "MULTIPLY"; mf.inputs[1].default_value = 0.35
+    ad = nt.nodes.new("ShaderNodeMath"); ad.operation = "ADD"; ad.use_clamp = True
+    nt.links.new(tc.outputs["Generated"], sep.inputs[0])
+    nt.links.new(sep.outputs["Z"], mz.inputs[0])
+    nt.links.new(lw.outputs["Facing"], mf.inputs[0])
+    nt.links.new(mz.outputs[0], ad.inputs[0])
+    nt.links.new(mf.outputs[0], ad.inputs[1])
+    nt.links.new(ad.outputs[0], ramp.inputs["Fac"])
     nt.links.new(ramp.outputs["Color"], em.inputs["Color"])
     nt.links.new(em.outputs[0], out.inputs["Surface"])
     return m
@@ -46,8 +60,8 @@ def build(k):
     k.world_sky(zenith=(0.68, 0.70, 0.72), horizon=(0.78, 0.78, 0.80), ground=(0.25, 0.25, 0.26), strength=0.7)
 
     # Monochrome off-white & charcoal-ink shrine architecture + lotus pond path
-    paper_m = k.mat("paper_shrine", (0.72, 0.73, 0.74), rough=0.85, spec=0.1)
-    ink_m = k.mat("ink_stone", (0.16, 0.17, 0.18), rough=0.75, spec=0.2)
+    paper_m = k.mat("paper_shrine", (0.86, 0.86, 0.85), rough=0.85, spec=0.1)
+    ink_m = k.mat("ink_stone", (0.03, 0.03, 0.035), rough=0.75, spec=0.2)
     pond_m = k.mat("ink_pond", (0.09, 0.10, 0.11), rough=0.12, spec=0.8)
 
     hall = k.hall(length=28, width=9.0, h=6.0, spacing=4.5, m=paper_m, wall_m=paper_m, arches=True, back_wall=True, roof=True, name="shrine")

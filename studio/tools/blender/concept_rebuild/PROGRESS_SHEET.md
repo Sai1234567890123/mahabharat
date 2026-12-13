@@ -1,6 +1,6 @@
 # Concept rebuild progress sheet
 
-Built (spec + preview render): **549 / 722** targets. Gate passed: **523**.
+Built (spec + preview render): **554 / 722** targets. Gate passed: **528**.
 
 Gate = every auto checklist item passes AND the frame-sanity check is ok (not black, white or flat, no white
 void floor, named subjects cover at least 2 % of the frame, real edges) AND, when originals are mounted,
@@ -22,7 +22,8 @@ closeness to the target cell >= 45.
 | Wave 16 (g42 agent) | 60 | 60 | 346/346 (100%) | 60 | 100% | n/a (originals not mounted) |
 | Wave 17 (g42 agent) | 30 | 30 | 185/185 (100%) | 30 | 100% | n/a (originals not mounted) |
 | Wave 18 (g42 agent) | 35 | 35 | 219/219 (100%) | 35 | 100% | n/a (originals not mounted) |
-| All | 549 | 549 | 3223/3257 (98%) | 523 | 95% | n/a (originals not mounted) |
+| Wave 19 (last targets, this PR) | 5 | 5 | 24/24 (100%) | 5 | 100% | n/a (originals not mounted) |
+| All | 554 | 554 | 3247/3281 (99%) | 528 | 95% | n/a (originals not mounted) |
 
 Closeness (vs_target_cell, 0-100) needs the original reel contact sheets and concept frames, which live on
 sai's PC and were not mounted in this container. Wave 1's median closeness was 43/100 (scored in the earlier
@@ -79,6 +80,11 @@ container). Wave 2+ is scored on the checklist and the frame-sanity gate only; r
 | CON-0046 | concept | 12 | 1 | 7/7 | ok | pass | Himalayan Fort Roof & Banner Vista |
 | CON-0047 | concept | 12 | 1 | 5/5 | ok | pass | Garuda Worm's-Eye Wingspan Reveal |
 | CON-0048 | concept | 13 | 1 | 6/6 | ok | pass | 2-Frame Graphic Outline Impact Cut |
+| CON-0049 | concept | 19 | 1 | 4/4 | ok | pass | Alambusha / Rakshasa Commander Armor Kit |
+| CON-0050 | concept | 19 | 1 | 5/5 | ok | pass | Aged Indian Bronze + Verdigris Shader |
+| CON-0051 | concept | 19 | 1 | 5/5 | ok | pass | Infantry Guard Chest-Strap Silhouette |
+| CON-0052 | concept | 19 | 1 | 5/5 | ok | pass | Macro War-Elephant Shoulder Grip |
+| CON-0055 | concept | 19 | 1 | 5/5 | ok | pass | Pashupatastra Midnight Torana Portal |
 | CON-0080 | concept | 1 | 2 | 6/6 | ok | pass | Ground-Spike Radial Knockback Beat |
 | CON-0081 | concept | 1 | 2 | 4/4 | ok | pass | Low-Crouch Roar Over Downed Foe |
 | CON-0082 | concept | 1 | 2 | 6/6 | ok | pass | White-Core Flame Blade Diagonal |

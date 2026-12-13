@@ -18,8 +18,8 @@ CHECKLIST = [
 ]
 TARGET_CELL = None
 VISUAL = {
-    5: "partial: soft overcast bounce, mottled grey hide with bump and a verdigris bronze plate with rivets; reads more like rough stone than pored elephant skin, the rope reads pale and smooth, and the dust is only fine grit (the big haze sphere sits behind the hide)",
-    6: "partial: the hide wall fills the frame past a tightly gripping bracer-armed forearm with a tilted 35 mm view, but no motion blur or shake and the fingers are mostly hidden behind the rope, so the kinetic tension is mild",
+    5: "partial: overcast bounce with a cool sky fill; the hide now shows long sinuous wrinkles over a crease net beside a verdigris bronze plate with rivets, but it reads pale grey like weathered clay rather than dark pored elephant skin; the twisted hemp rope reads well",
+    6: "partial: a bracer-armed forearm grips the rope against a hide wall that fills the frame, with handheld shake blur and a tilted 35 mm view; the fingers stay mostly hidden behind the rope and no colossal silhouette edge shows, so the scale contrast is implied rather than seen",
 }
 
 
@@ -31,7 +31,8 @@ def build(k):
 
     # Colossal charging war-elephant shoulder: one huge wrinkled hide wall filling the frame (scale baked, then displaced)
     from mathutils import Matrix, Vector
-    hide_m = k.mat_noise("elephant_hide", (0.05, 0.05, 0.055), (0.27, 0.25, 0.23), scale=5.0, rough=0.7, bump=1.0, detail=14.0)
+    import _w19_A as w
+    hide_m = w.elephant_hide_mat("elephant_hide", crease_scale=8.0, fold_scale=1.4, bump=1.0)
     plate_m = a1.bronze_verdigris_mat(k, "elephant_bronze_plate")
     shoulder = k.sphere("elephant_shoulder", 1.0, (0.6, 3.6, 1.0), hide_m, seg=96)
     shoulder.data.transform(Matrix.Diagonal((4.2, 3.0, 3.6, 1.0)))
@@ -43,7 +44,7 @@ def build(k):
         k.tag(o, "elephant")
 
     # Knotted hemp harness rope running down the hide, just proud of the wrinkled surface
-    rope_m = k.mat_noise("hemp_rope", (0.2, 0.13, 0.07), (0.38, 0.27, 0.15), scale=30.0, rough=0.88, bump=0.7)
+    rope_m = w.rope_mat("hemp_rope")
     rope_pts = [Vector(p) for p in ((0.32, 0.47, 0.2), (0.3, 0.45, 0.8), (0.3, 0.44, 1.35), (0.33, 0.48, 1.9), (0.4, 0.6, 2.6))]
     rope = a1._tube(k, rope_pts, [0.05] * 5, rope_m, Vector((0, 1, 0)), "harness_rope", seg=16)
     knots = [k.torus(f"rope_knot{i}", 0.06, 0.035, (0.3, 0.445, z), rope_m, seg=20, minor=8) for i, z in enumerate((0.95, 1.7))]
@@ -68,5 +69,13 @@ def build(k):
     k.light("AREA", (-1.5, -1.8, 2.4), color=(0.82, 0.86, 0.94), energy=280, size=3.0, target=(0.3, 0.45, 1.35))
     k.light("AREA", (0.5, -1.5, 0.2), color=(0.75, 0.65, 0.52), energy=180, size=3.0, target=(0.3, 0.45, 1.35))
 
-    k.camera((-0.25, -0.95, 1.5), (0.55, 0.6, 1.3), lens=35, roll=-12, dof_target=(0.3, 0.44, 1.35), fstop=4.0)
+    # pulverised dust puffs drifting past the lower frame edge
+    puff_m = k.glow_falloff("dust_puff_m", (0.6, 0.56, 0.5), 0.5, 2.2)
+    for i, (x, z, r) in enumerate(((1.5, 0.55, 0.45), (-0.2, 0.35, 0.35), (2.2, 1.0, 0.5))):
+        pf = k.sphere(f"dust_puff{i}", r, (x, 0.3, z), puff_m, seg=14, scale=(1.6, 0.6, 0.8))
+        pf.visible_shadow = False
+        k.tag(pf, "dust")
+    cam = k.camera((-0.25, -0.95, 1.5), (0.55, 0.6, 1.3), lens=35, roll=-12, dof_target=(0.3, 0.44, 1.35), fstop=4.0)
+    import bpy
+    w.camera_shake(cam, bpy.context.scene.frame_current, amount=(0.5, 0.3, 1.0), shift=0.006)
     k.post(mist=(4, 28, (0.55, 0.53, 0.50), 0.35), bloom=0.3, vignette=0.35, contrast=10)

@@ -15,7 +15,7 @@ CHECKLIST = [
     dict(item="High-saturation jewel-toned gouache palette (vermilion, marigold, emerald, cobalt)", src="lighting_plan / style", visual=True),
     dict(item="Calligraphic ink-and-gouache Chandamama/Bapu editorial aesthetic", src="style", visual=True),
 ]
-VISUAL = {5: "pass: saturated vermilion pillars, marigold columns, emerald floor and cobalt sky, a jewel-toned plate", 6: "partial: brown ink outlines and kuwahara flatten it toward gouache, but it still reads as a 3D render, not calligraphic Bapu linework; a pale cyan band shows under the sky card"}
+VISUAL = {5: "pass: saturated vermilion pillars, marigold columns, emerald floor and cobalt sky, a jewel-toned plate", 6: "partial: brown ink outlines and kuwahara flatten it toward gouache, but it still reads as a 3D render, not calligraphic Bapu linework, and the hero's skin reads cool violet"}
 
 
 def build(k):
@@ -25,7 +25,7 @@ def build(k):
     k.world_sky(zenith=(0.06, 0.16, 0.58), horizon=(0.14, 0.34, 0.78), ground=(0.04, 0.12, 0.08), strength=1.0)
 
     # Saturated cobalt sky backdrop disc/plane so "sky" is taggable in ID pass
-    cobalt_sky = k.plane("cobalt_sky", 36, 18, (0, 10, 11.2),   # bottom edge at z ~2.2, above the floor line
+    cobalt_sky = k.plane("cobalt_sky", 36, 18, (0, 10, 9.0),   # bottom edge at z ~0, meets the floor (no horizon band)
     k.emission("cobalt_m", (0.09, 0.22, 0.66), 1.4), rot=(90, 0, 0))
     cobalt_sky.visible_shadow = False
     k.tag(cobalt_sky, "sky")

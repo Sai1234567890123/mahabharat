@@ -57,9 +57,16 @@ def build(k):
         k.tag(k.sphere(f"q_eye{sx}", 0.011, (sx * 0.034, -0.11, 1.555), eye_m, seg=10, scale=(1.4, 0.6, 0.8)), "queen")
     k.tag(k.sphere("q_bindi", 0.006, (0, -0.122, 1.592), k.mat("q_bindi", (0.7, 0.03, 0.03), 0.4), seg=8), "queen")
 
+    # crimson zari pallu thrown over her right shoulder and falling down the front, gold zari edge along it
+    pallu = k.ribbon("q_pallu", [(-0.13, 0.06, 1.40), (-0.19, -0.1, 1.33), (-0.22, -0.17, 1.15), (-0.24, -0.19, 0.92)],
+                     [0.12, 0.17, 0.21, 0.24], silk_m, up=(0, -1, 0))
+    k.tag(pallu, "queen")
+    k.tag(k.ribbon("q_pallu_zari", [(-0.08, 0.03, 1.40), (-0.1, -0.15, 1.33), (-0.12, -0.21, 1.15), (-0.12, -0.23, 0.92)],
+                   [0.025, 0.03, 0.03, 0.03], gold_m, up=(0, -1, 0)), "queen")
+
     # Warm golden side-key + gentle peach fill
     k.light("AREA", (1.35, -0.95, 1.85), color=(1.0, 0.80, 0.45), energy=130, size=1.4, target=(0.0, 0.0, 1.46))
     k.light("AREA", (-1.4, -1.4, 1.6), color=(0.82, 0.78, 0.92), energy=40, size=2.2, target=(0.0, 0.0, 1.46))
 
-    k.camera((0.25, -3.0, 1.5), (0.0, 0.0, 1.52), lens=85, dof_target=(0.0, -0.08, 1.5), fstop=2.8)
+    k.camera((0.25, -3.7, 1.6), (0.0, 0.0, 1.62), lens=85, dof_target=(0.0, -0.08, 1.5), fstop=2.8)
     k.post(kuwahara=4, bloom=0.45, bloom_threshold=0.88, vignette=0.25, saturation=1.10)

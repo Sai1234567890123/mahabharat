@@ -18,7 +18,7 @@ CHECKLIST = [
     dict(item="Steep low-angle tilt-up emphasizing monumental verticality", src="camera_plan", cam=dict(z_max=1.2, pitch_min=15, lens_max=28)),
     dict(item="High-contrast obsidian black silhouette against pale ash-white foggy sky punctured by magma-red cracks", src="lighting_plan", visual=True),
 ]
-VISUAL = {5: "pending: ready for L4 render"}
+VISUAL = {5: "partial: pale ash-grey fog sky, a horned titan rooted on a jagged mound with a blazing crimson-orange chest fissure and red ember motes read as high contrast; the body is dark red-brown under a dense orange crack web, not pitch black"}
 
 
 def build(k):
@@ -28,10 +28,10 @@ def build(k):
     k.world_sky(zenith=(0.45, 0.47, 0.49), horizon=(0.78, 0.78, 0.76), ground=(0.04, 0.03, 0.03), strength=1.25)
     k.sun(azimuth=175, elevation=30, color=(0.95, 0.94, 0.92), strength=1.6, angle=25)
     # scorched cracked obsidian ground
-    g_m = a4.magma_mat(k, "ground_fissure", rock=(0.008, 0.008, 0.009), lava=(1.0, 0.16, 0.03), strength=5.0, scale=1.2, width=0.035)
+    g_m = a4.magma_mat(k, "ground_fissure", rock=(0.008, 0.008, 0.009), lava=(1.0, 0.16, 0.03), strength=4.0, scale=0.6, width=0.02)
     k.tag(k.plane("obsidian_ground", 220, 220, (0, 25, 0), g_m), "ground")
     # towering jagged obsidian spire/titan silhouette (horned monolith + wings + molten fissures)
-    obs_m = a4.magma_mat(k, "titan_magma", rock=(0.005, 0.005, 0.006), lava=(1.0, 0.14, 0.02), strength=14.0, scale=1.8, width=0.045)
+    obs_m = a4.magma_mat(k, "titan_magma", rock=(0.005, 0.005, 0.006), lava=(1.0, 0.14, 0.02), strength=4.0, scale=1.1, width=0.012)
     eye_m = k.emission("titan_red_eye", (1.0, 0.22, 0.04), 22.0)
     ti = [
         k.cyl("titan_base", 3.6, 10.5, (0.0, 8.0, 0.0), obs_m, seg=10, r2=2.0),
@@ -46,21 +46,40 @@ def build(k):
         ti.append(k.sphere(f"t_eye{sx}", 0.22, (sx * 0.48, 6.25, 13.8), eye_m, seg=10, scale=(1.4, 0.5, 0.6)))
     for o in ti[:3]:
         k.displace(o, strength=0.65, size=1.4, seed=288)
+    # jagged obsidian pedestal mound rooting the titan in the ground (no floating base)
+    import bpy
+    ped = k.sphere("titan_pedestal", 1.0, (0.0, 8.5, 0.0), obs_m, seg=24, scale=(5.2, 3.6, 3.4))
+    bpy.context.view_layer.objects.active = ped
+    ped.select_set(True)
+    bpy.ops.object.transform_apply(location=False, rotation=False, scale=True)
+    ped.select_set(False)
+    k.displace(ped, strength=0.55, size=1.0, seed=2881)
+    ti.append(ped)
     for o in ti:
         k.tag(o, "titan")
+    # jagged scorched obsidian ridge rocks in the foreground, framing the titan's base
+    rock_m = a4.magma_mat(k, "ridge_magma", rock=(0.006, 0.006, 0.007), lava=(1.0, 0.16, 0.03), strength=3.0, scale=0.9, width=0.015)
+    for i, (x, y, r, h) in enumerate([(-5.2, 0.5, 2.2, 1.6), (5.6, 1.5, 2.6, 2.0), (-8.5, 4.0, 3.0, 2.6), (8.8, 5.0, 3.2, 2.4), (-2.6, -2.5, 1.1, 0.6), (3.0, -2.0, 1.2, 0.7)]):
+        r_o = k.sphere(f"ridge{i}", 1.0, (x, y, 0.0), rock_m, seg=20, scale=(r, r * 0.8, h))
+        bpy.context.view_layer.objects.active = r_o
+        r_o.select_set(True)
+        bpy.ops.object.transform_apply(location=False, rotation=False, scale=True)
+        r_o.select_set(False)
+        k.displace(r_o, strength=0.45, size=0.8, seed=288 + i)
+        k.tag(r_o, "ground")
     # intense molten-red core fissure ribbons running down the chest and spire
     fis_m = k.emission("molten_fissure", (1.0, 0.18, 0.03), 18.0)
     fiss = [
-        k.ribbon("chest_fissure", [(0.0, 5.4, 11.8), (-0.4, 5.3, 9.4), (0.3, 5.4, 6.8), (-0.2, 5.6, 3.6)],
-                 [0.14, 0.34, 0.28, 0.16], fis_m, up=(0, 1, 0)),
-        k.ribbon("branch_l", [(-0.4, 5.3, 9.4), (-1.8, 5.6, 10.6), (-2.9, 6.0, 11.2)], [0.16, 0.1, 0.03], fis_m, up=(0, 1, 0)),
-        k.ribbon("branch_r", [(0.3, 5.4, 6.8), (1.9, 5.8, 7.8), (3.1, 6.4, 8.5)], [0.16, 0.1, 0.03], fis_m, up=(0, 1, 0)),
+        k.ribbon("chest_fissure", [(0.0, 5.3, 11.8), (-0.4, 4.85, 9.4), (0.3, 4.7, 6.8), (-0.2, 4.3, 3.6), (0.2, 4.0, 0.4)],
+                 [0.3, 0.72, 0.6, 0.45, 0.2], fis_m, up=(0, 1, 0)),
+        k.ribbon("branch_l", [(-0.4, 4.85, 9.4), (-1.8, 5.0, 10.6), (-2.9, 5.4, 11.2)], [0.36, 0.22, 0.06], fis_m, up=(0, 1, 0)),
+        k.ribbon("branch_r", [(0.3, 4.7, 6.8), (1.9, 4.95, 7.8), (3.1, 5.5, 8.5)], [0.36, 0.22, 0.06], fis_m, up=(0, 1, 0)),
     ]
     for o in fiss:
         o.visible_shadow = False
         k.tag(o, "fissures")
-    em = k.motes((0.0, 5.5, 5.5), (6.5, 4.0, 6.5), n=260, r=(0.015, 0.045), color=(1.0, 0.28, 0.05), strength=14.0, seed=288)
+    em = k.motes((0.0, 5.5, 5.5), (6.5, 4.0, 6.5), n=320, r=(0.04, 0.1), color=(1.0, 0.3, 0.06), strength=9.0, seed=288)
     k.tag(em, "embers")
-    k.light("POINT", (0.0, 4.5, 8.5), color=(1.0, 0.2, 0.04), energy=3500, size=1.5)
-    k.camera((0.0, -9.5, 0.72), (0.0, 7.5, 7.8), lens=22)
-    k.post(mist=(10, 55, (0.76, 0.77, 0.75), 0.62), bloom=0.75, bloom_threshold=1.0, vignette=0.35, contrast=14, saturation=1.15)
+    k.light("POINT", (0.0, 4.5, 8.5), color=(1.0, 0.2, 0.04), energy=300, size=1.5)
+    k.camera((0.0, -11.0, 1.1), (0.0, 7.5, 7.4), lens=20)
+    k.post(mist=(10, 55, (0.76, 0.77, 0.75), 0.62), bloom=0.45, bloom_threshold=1.0, vignette=0.35, contrast=14, saturation=1.15)

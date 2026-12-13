@@ -23,12 +23,12 @@ VISUAL = {
 
 def build(k):
     import _agent1 as a1
-    k.render_setup(samples=20, style="anime", exposure=0.0)
+    k.render_setup(samples=20, style="painterly", exposure=0.0)
     k.world_sky(zenith=(0.08, 0.14, 0.06), horizon=(0.45, 0.54, 0.18), ground=(0.04, 0.06, 0.03), strength=0.85)
     k.ground(c1=(0.06, 0.09, 0.035), c2=(0.14, 0.19, 0.07), scale=0.5)
 
     # Layer 1 (FG): Dark burgundy fern cards & violet wildflowers flanking edges
-    fg_burg = k.emission("mp_burg_fern", (0.22, 0.02, 0.05), 0.6)
+    fg_burg = k.emission("mp_burg_fern", (0.1, 0.012, 0.035), 0.6)
     fg_viol = k.mat("mp_violet_flower", (0.56, 0.18, 0.78), rough=0.65, emit=(0.35, 0.10, 0.50), emit_strength=0.6)
     k.tag(k.fern_card((-1.35, -2.9, -0.2), size=3.0, m=fg_burg, rot=(0, 0, -12), seed=60, name="mp_fern_L"), "fg_foliage")
     k.tag(k.fern_card((1.35, -2.8, -0.2), size=2.9, m=fg_burg, rot=(0, 0, 12), seed=61, name="mp_fern_R"), "fg_foliage")
@@ -47,15 +47,20 @@ def build(k):
                           color=(0.98, 0.94, 0.38), strength=0.9, seed=60, name="mp_beam"):
         k.tag(o, "sunbeam")
 
-    # Layer 3 (BG): 2.5D layered painted canopy & misty forest silhouette planes in depth
-    for i, (y, col, z) in enumerate(((9.5, (0.12, 0.18, 0.06), 3.0), (16.0, (0.24, 0.32, 0.10), 4.0), (24.0, (0.42, 0.50, 0.18), 5.0))):
-        m = k.mat(f"bg_plane_m{i}", col, rough=0.9)
-        k.tag(k.plane(f"bg_card_L{i}", 10, 8, (-5.5 - i * 1.2, y, z), m, rot=(90, 0, 0)), "bg_layers")
-        k.tag(k.plane(f"bg_card_R{i}", 10, 8, (5.5 + i * 1.2, y, z), m, rot=(90, 0, 0)), "bg_layers")
-    tr, ca = k.tree((0.4, 11.5, 0.0), h=10.5, trunk_r=1.1, canopy_r=8.5, bark=moss_m, leaf=k.mat("mp_leaf", (0.16, 0.28, 0.08), 0.85),
+    # Layer 3 (BG): painted 2.5D depth layers: flat-shaded tree silhouettes that lighten into green-gold mist with
+    # distance, in front of a glowing misty backdrop card (was dark rectangles over a black void)
+    for i, (y, col, xs) in enumerate(((10.5, (0.05, 0.09, 0.04), (-6.5, 6.8)), (17.0, (0.12, 0.18, 0.08), (-9.0, -3.0, 4.5, 10.0)),
+                                      (26.0, (0.24, 0.31, 0.13), (-13.0, -6.0, 1.5, 8.0, 14.0)))):
+        lm = k.emission(f"bg_layer_m{i}", col, 1.0)
+        for j, x in enumerate(xs):
+            t, c = k.tree((x, y + rnd.uniform(-1, 1), 0.0), h=rnd.uniform(9, 12), trunk_r=0.7 - i * 0.1, canopy_r=rnd.uniform(4.5, 6.5),
+                          bark=lm, leaf=lm, seed=70 + i * 10 + j, roots=8, name=f"bg_tree{i}_{j}")
+            k.tag(t, "bg_layers"); k.tag(c, "bg_layers")
+    k.plane("bg_mist_card", 90, 30, (0.0, 34.0, 10.0), k.emission("bg_mist_m", (0.38, 0.45, 0.2), 1.0), rot=(90, 0, 0))
+    tr, ca = k.tree((0.4, 11.5, 0.0), h=10.5, trunk_r=1.1, canopy_r=8.5, bark=moss_m, leaf=k.mat("mp_leaf", (0.12, 0.22, 0.06), 0.85),
                     seed=60, roots=18, name="mp_banyan")
     k.tag(tr, "bg_layers"); k.tag(ca, "bg_layers")
 
     k.light("SPOT", (4.0, -1.5, 8.0), color=(1.0, 0.94, 0.45), energy=8000, size=0.6, target=(-0.1, 1.5, 0.9), spot=30)
     k.camera((0.0, -4.6, 1.3), (0.0, 5.5, 1.8), lens=32)
-    k.post(mist=(8, 36, (0.50, 0.58, 0.22), 0.52), bloom=0.75, bloom_threshold=0.85, posterize=10, ink=0.85, vignette=0.35)
+    k.post(mist=(8, 36, (0.42, 0.5, 0.2), 0.45), bloom=0.7, bloom_threshold=0.85, kuwahara=5, vignette=0.35, saturation=1.1)

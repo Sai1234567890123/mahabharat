@@ -23,59 +23,107 @@ VISUAL = {
 
 
 def build(k):
-    import _agent2 as A
+    import random
+    import _s2
+    import _w19_B as W
+    from mathutils import Vector
 
-    k.render_setup(samples=20, style="photoreal", exposure=0.05)
-    k.world_sky(zenith=(0.06, 0.14, 0.24), horizon=(0.45, 0.48, 0.52), ground=(0.04, 0.1, 0.16), strength=1.0,
-                sun_dir=(-0.7, 0.5, 0.5), sun_color=(1.0, 0.85, 0.55), sun_glow=2.0, glow_size=0.2)
-    k.sun(azimuth=-85, elevation=38, color=(1.0, 0.86, 0.56), strength=5.0, angle=2.5)
+    rnd = random.Random(145)
+    k.render_setup(samples=20, style="photoreal", exposure=-0.1)
+    k.world_sky(zenith=(0.05, 0.12, 0.22), horizon=(0.4, 0.44, 0.5), ground=(0.04, 0.1, 0.16), strength=0.8)
+    k.sun(azimuth=-70, elevation=34, color=(1.0, 0.84, 0.55), strength=3.2, angle=1.5)
 
-    # Split floor: warm desert sandstone on left, deep abyssal navy ocean on right
-    sand_m = k.mat_noise("desert_stone", (0.58, 0.42, 0.22), (0.78, 0.58, 0.32), scale=0.35, rough=0.82, bump=0.45)
-    abyss_m = k.mat_noise("abyss_ocean", (0.02, 0.08, 0.16), (0.04, 0.18, 0.28), scale=0.45, rough=0.12, bump=0.25)
-    g1 = k.box("sand_floor", (60.0, 80.0, 0.4), (-29.0, 4.0, -0.2), sand_m)
-    g2 = k.box("ocean_floor", (60.0, 80.0, 0.4), (29.0, 4.0, -0.25), abyss_m)
-    for o in (g1, g2):
+    # Desert floor (carved sandstone ruins) on the left, abyssal ocean + whirlpool on the right
+    sand_m = k.mat_noise("desert_stone", (0.5, 0.34, 0.16), (0.8, 0.6, 0.33), scale=0.25, rough=0.85, bump=0.6)
+    tile_m = k.mat_noise("carved_floor", (0.44, 0.3, 0.15), (0.66, 0.48, 0.26), scale=1.2, rough=0.8, bump=0.8)
+    G = [k.box("sand_floor", (60.0, 90.0, 0.4), (-27.5, 4.0, -0.2), sand_m)]
+    for ix in range(-6, 1):
+        for iy in range(-4, 5):
+            if rnd.random() < 0.8:
+                G.append(k.box(f"tile_{ix}_{iy}", (2.85, 2.85, 0.3), (ix * 3.0 + 0.2, iy * 3.0 + 1.0, -0.05 + rnd.uniform(-0.06, 0.06)),
+                               tile_m, rot=(rnd.uniform(-2, 2), rnd.uniform(-2, 2), rnd.uniform(-3, 3))))
+    for i in range(9):
+        x, y = rnd.uniform(-22, -4), rnd.uniform(-10, 16)
+        G.append(k.pillar((x, y, 0.0), h=rnd.uniform(1.2, 4.5), r=0.6, m=tile_m, bands=2, name=f"ruin{i}"))
+    for i in range(10):
+        G.append(k.box(f"block{i}", (rnd.uniform(1, 2.5), rnd.uniform(1, 2.5), rnd.uniform(0.6, 1.4)),
+                       (rnd.uniform(-24, 0), rnd.uniform(-12, 16), 0.3), tile_m, rot=(0, 0, rnd.uniform(0, 90))))
+
+    VC = (11.5, 2.0, -0.3)
+    zf = lambda r, a: -5.0 * math.exp(-(r - 0.8) / 3.2)
+    ocean_m = k.mat_noise("abyss_ocean", (0.01, 0.06, 0.12), (0.05, 0.22, 0.32), scale=0.35, rough=0.08, bump=0.35)
+    oc = W.radial_surface(k, "ocean", VC, 0.8, 48.0, zf, ocean_m, rings=60, seg=128)
+    G.append(oc)
+    for o in G:
         k.tag(o, "ground")
 
-    # Colossal sandstone earth-giant forearm & fist slamming from the left
-    rock_col = k.mat_noise("earth_colossus", (0.62, 0.44, 0.24), (0.82, 0.6, 0.34), scale=0.3, rough=0.85, bump=0.7)
+    # Massive whirlpool: white foam and electric-cyan spiral arms over the funnel, black abyss eye
+    foam = k.mat("sea_foam", (0.92, 0.96, 1.0), rough=0.5, emit=(0.85, 0.95, 1.0), emit_strength=0.25)
+    cyan = k.emission("cyan_foam", (0.16, 0.82, 1.0), 2.6)
+    teal = k.mat("teal_water", (0.04, 0.4, 0.5), rough=0.08)
+    OV = []
+    for a in range(7):
+        pts = W.spiral_pts(VC, 1.2, 12.5 + rnd.uniform(-1, 1), 1.1, a * 2 * math.pi / 7, zf, n=48)
+        w = [0.25 + 1.1 * (1 - j / 47) for j in range(48)]
+        OV.append(k.ribbon(f"foam_arm{a}", pts, w, foam, up=(0, 0, 1)))
+        pts2 = W.spiral_pts(VC, 1.0, 11.0, 1.1, a * 2 * math.pi / 7 + 0.35, zf, n=48, lift=0.05)
+        OV.append(k.ribbon(f"cyan_arm{a}", pts2, [0.12 + 0.3 * (1 - j / 47) for j in range(48)], cyan if a % 2 else teal, up=(0, 0, 1)))
+    OV.append(k.disc("abyss_eye", 1.2, (VC[0], VC[1], VC[2] - 4.9), k.emission("abyss_m", (0.0, 0.01, 0.02), 1.0)))
+    # helical water ribbons rising off the rim
+    for w in range(3):
+        pts = [(VC[0] + math.cos(t + w * 2.1) * (9 - t * 0.9), VC[1] + math.sin(t + w * 2.1) * (9 - t * 0.9), 0.2 + t * 1.3)
+               for t in [i * 0.4 for i in range(10)]]
+        OV.append(k.ribbon(f"helix_{w}", pts, [0.9 - j * 0.06 for j in range(10)], foam, up=(0, 0, 1)))
+    # shoreline foam where the sand meets the sea
+    sl = [(2.1 + rnd.uniform(-0.4, 0.4), y, 0.02) for y in range(-30, 40, 4)]
+    OV.append(k.ribbon("shore_foam", sl, [0.8] * len(sl), foam, up=(0, 0, 1)))
+    for o in OV:
+        o.visible_shadow = False
+        k.tag(o, "ocean_vortex")
+    k.tag(oc, "ground")
+
+    # Colossal sandstone earth-giant forearm and clenched fist slamming down from the left
+    rock = k.mat_noise("earth_colossus", (0.3, 0.18, 0.08), (0.62, 0.42, 0.22), scale=0.5, rough=0.88, bump=0.9)
+    gold_crack = k.emission("gold_crack", (1.0, 0.78, 0.3), 6.0)
+    F = (-3.2, 0.6, 2.4)
     EG = [
-        k.cyl("giant_forearm", 2.4, 13.0, (-14.5, 4.0, 3.8), rock_col, seg=14, r2=1.9, rot=(0, 84, -12)),
-        k.box("giant_fist", (4.2, 4.4, 3.6), (-3.2, 2.2, 1.8), rock_col, rot=(10, -15, -12)),
+        k.sphere("palm", 2.9, F, rock, seg=24, scale=(1.15, 1.05, 0.95)),
+        W.rod(k, "forearm", (-5.0, 1.0, 3.2), (-30.0, 7.0, 15.0), 2.2, 3.0, rock, seg=20),
+        W.rod(k, "wrist", (-4.2, 0.8, 2.8), (-6.5, 1.3, 3.8), 2.0, 2.2, rock, seg=20),
+        k.sphere("elbow", 3.0, (-30.0, 7.0, 15.0), rock, seg=16),
     ]
     for f in range(4):
-        EG.append(k.box(f"knuckle_{f}", (1.1, 0.9, 1.4), (-1.4, 0.8 + f * 0.95, 1.4), rock_col, rot=(0, 22, -12)))
-    EG.append(A.solid_clouds((-3.5, 2.2, 0.8), (3.0, 2.8, 0.6), n=9, r=(1.1, 2.1), c1=(0.68, 0.5, 0.28),
-                             c2=(0.88, 0.68, 0.4), seed=145, emit=0.45, name="sand_plume"))
+        y = F[1] - 2.1 + f * 1.4
+        EG.append(k.sphere(f"knuckle{f}", 0.9, (F[0] + 2.5, y, F[2] + 0.8), rock, seg=14, scale=(1.0, 0.85, 1.0)))
+        EG.append(k.sphere(f"finger{f}", 0.82, (F[0] + 2.8, y, F[2] - 0.9), rock, seg=14, scale=(1.0, 0.85, 1.1)))
+    EG.append(W.rod(k, "thumb", (F[0] + 0.4, F[1] - 2.8, F[2] - 0.2), (F[0] + 2.6, F[1] - 2.0, F[2] - 0.3), 0.85, 0.7, rock, seg=12))
+    for i in range(6):
+        t0 = rnd.uniform(0.05, 0.8)
+        a = Vector((-5.0, 1.0, 3.2)).lerp(Vector((-30.0, 7.0, 15.0)), t0)
+        pts = [a + Vector((0, -2.3, 0.6)), a + Vector((-1.5, -2.2, 1.6)), a + Vector((-3.0, -2.6, 2.0))]
+        EG.append(k.ribbon(f"crack{i}", [tuple(p) for p in pts], [0.12, 0.09, 0.05], gold_crack, up=(0, -1, 0.3)))
     for o in EG:
         k.tag(o, "earth_giant")
+    plume = _s2.solid_clouds(k, (-6.5, 5.0, 0.4), (3.5, 3.0, 0.3), n=7, r=(0.8, 1.5), c1=(0.42, 0.3, 0.16),
+                             c2=(0.6, 0.45, 0.26), seed=145, emit=0.05, name="sand_plume")
+    k.tag(plume, "sand_plume")
 
-    # Swirling abyssal ocean whirlpool vortex & helical water ribbons on the right
-    foam_em = k.emission("cyan_foam", (0.18, 0.85, 1.0), 8.0)
-    water_r = k.mat_noise("tidal_wave", (0.04, 0.28, 0.42), (0.14, 0.62, 0.78), scale=0.6, rough=0.14, bump=0.35)
-    OV = []
-    for r, z in [(2.2, 0.1), (3.8, 0.25), (5.6, 0.45), (7.6, 0.75)]:
-        OV.append(k.torus(f"vortex_{r}", r, 0.28, (5.5, 2.8, z), water_r, seg=56, minor=8))
-        OV.append(k.torus(f"vfoam_{r}", r * 0.96, 0.09, (5.5, 2.8, z + 0.18), foam_em, seg=56, minor=6))
-    for w in range(4):
-        pts = [(5.5 + math.cos(t + w * 1.5) * (2.5 + t * 1.2), 2.8 + math.sin(t + w * 1.5) * (2.5 + t * 1.2), 0.2 + t * 0.65)
-               for t in [i * 0.45 for i in range(10)]]
-        OV.append(k.ribbon(f"helix_{w}", pts, [0.4 + j * 0.12 for j in range(10)], foam_em if w % 2 else water_r, up=(0, 0, 1)))
-    for o in OV:
-        k.tag(o, "ocean_vortex")
+    # Human-scale warrior bracing a golden rune shield at the impact centre
+    h = k.hero("arjuna", (1.6, -2.4, 0.0), face=-90, pose_name="braced", scale=1.0, tag_name="hero")
+    rd = _s2.rune_disc(k, (0.8, -2.4, 1.4), 1.8, (1.0, 0.8, 0.32), strength=5.0, rings=3, ticks=24, name="rune_shield",
+                       rot=(0, -60, 0))
+    k.tag(rd, "hero")
+    sh = k.cyl("shield_plate", 1.1, 0.08, (0.0, 0.0, 0.0), k.mat("shield_gold", (1.0, 0.75, 0.25), rough=0.3, metal=0.9,
+                emit=(1.0, 0.72, 0.25), emit_strength=1.5), seg=40)
+    sh.location = (0.9, -2.4, 1.4)
+    sh.rotation_euler = (0, math.radians(-60), 0)
+    k.tag(sh, "hero")
+    flare = k.sphere("clash_flare", 0.6, (0.9, 0.6, 1.6), k.glow_falloff("flare_m", (1.0, 0.92, 0.7), 1.5, 2.0), seg=16)
+    flare.visible_shadow = False
+    k.tag(flare, "flare")
 
-    # Human-scale warrior with golden circular rune shield at the impact center
-    h = k.hero("arjuna", (0.5, 2.0, 0.05), face=-75, pose_name="braced", scale=1.0, tag_name="hero")
-    rune_em = k.emission("rune_shield", (1.0, 0.82, 0.34), 14.0)
-    sh1 = k.torus("shield_ring", 1.35, 0.06, (0.5, 2.0, 1.4), rune_em, rot=(45, -35, 0), seg=48, minor=6)
-    sh2 = k.disc("shield_disc", 1.32, (0.5, 2.0, 1.4), k.glow_falloff("rune_fill", (1.0, 0.78, 0.28), 5.0, 1.2), rot=(45, -35, 0), seg=48)
-    sh1.visible_shadow = sh2.visible_shadow = False
-    for o in (sh1, sh2):
-        k.tag(o, "hero")
+    k.light("POINT", (VC[0], VC[1], 3.0), color=(0.16, 0.82, 1.0), energy=6000, size=3.0)
+    k.light("POINT", (1.0, -3.4, 2.4), color=(1.0, 0.8, 0.35), energy=300, size=0.5)
 
-    k.light("POINT", (5.5, 2.8, 3.5), color=(0.18, 0.85, 1.0), energy=1800, size=1.5)
-    k.light("POINT", (0.5, 2.0, 2.0), color=(1.0, 0.8, 0.35), energy=650, size=0.8)
-
-    k.camera((-1.5, -13.5, 17.5), (0.8, 2.5, 0.8), lens=24)
-    k.post(mist=(20, 110, (0.32, 0.42, 0.52), 0.3), bloom=0.75, contrast=10, saturation=1.12, vignette=0.22)
+    k.camera((0.0, -13.0, 17.0), (3.0, 1.0, 0.0), lens=24)
+    k.post(mist=(30, 140, (0.4, 0.42, 0.44), 0.15), bloom=0.6, contrast=12, saturation=1.12, vignette=0.25)

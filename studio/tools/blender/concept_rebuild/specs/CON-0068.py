@@ -30,35 +30,55 @@ def vault_leap(h):
 
 
 def build(k):
+    import random
     import _agent1 as a1
+    import _w19_A as w
     k.POSES["vault_leap"] = vault_leap
     k.render_setup(samples=20, style="3d", exposure=0.0)
-    k.world_sky(zenith=(0.14, 0.22, 0.12), horizon=(0.32, 0.42, 0.22), ground=(0.06, 0.10, 0.04), strength=0.85)
-    k.sun(azimuth=155, elevation=58, color=(1.0, 0.92, 0.70), strength=2.6)
+    k.world_sky(zenith=(0.12, 0.2, 0.1), horizon=(0.28, 0.38, 0.18), ground=(0.05, 0.08, 0.03), strength=0.6)
+    # low warm sun slanting through a canopy gap: rims the hero and throws his shadow far down onto the jaws
+    k.sun(azimuth=120, elevation=40, color=(1.0, 0.86, 0.6), strength=3.6)
 
-    # Lush jungle forest floor & ferns below
-    floor_m = k.mat_noise("jungle_floor", (0.06, 0.10, 0.04), (0.14, 0.22, 0.07), scale=0.8, rough=0.9, bump=0.5)
-    fern_m = k.mat("floor_fern_m", (0.12, 0.26, 0.07), rough=0.75)
-    k.tag(k.plane("forest_floor", 40, 40, (0, 0, 0), floor_m), "floor")
-    k.tag(k.grass((0, 0), (10, 10), n=3000, h=(0.4, 1.0), m=fern_m, seed=68), "floor")
+    # jungle floor: dark loam, grass tufts and standing fern clumps
+    floor_m = k.mat_noise("jungle_floor", (0.03, 0.045, 0.02), (0.09, 0.13, 0.05), scale=0.6, rough=0.92, bump=0.5)
+    fern_m = k.mat("floor_fern_m", (0.06, 0.18, 0.04), rough=0.75)
+    k.tag(k.plane("forest_floor", 60, 60, (0, 0, 0), floor_m), "floor")
+    k.tag(k.grass((0, 0), (14, 10), n=2500, h=(0.3, 0.8), m=fern_m, seed=68), "floor")
+    rnd = random.Random(68)
+    fern2 = k.mat("floor_fern_lit", (0.1, 0.26, 0.05), rough=0.7)
+    for i in range(26):
+        x, y = rnd.uniform(-9, 9), rnd.uniform(-6, 6)
+        if abs(x) < 4.6 and abs(y) < 3.6:
+            continue
+        k.tag(k.fern_card((x, y, 0.0), size=rnd.uniform(1.2, 2.2), m=fern2 if i % 2 else fern_m, rot=(0, 0, rnd.uniform(0, 360)),
+                          seed=680 + i, name=f"floor_fern{i}"), "floor")
 
-    # Giant tusked Rakshasa maw & lunging claws looking straight upward
-    r_skin = k.mat_noise("rakshasa_jungle_skin", (0.08, 0.26, 0.16), (0.16, 0.42, 0.24), scale=3.5, rough=0.58, bump=0.45)
-    r_tusk = k.mat("ivory_tusk", (0.94, 0.90, 0.78), rough=0.28)
-    r_horn = k.mat("magenta_mane", (0.62, 0.10, 0.42), rough=0.68)
-    maw = a1.rakshasa_maw_claws(k, (0.0, 0.5, 0.2), r_skin, r_tusk, r_horn, scale=1.85, rot=(-72, 0, 0), name="giant_maw")
-    k.tag(maw, "maw")
+    # giant rakshasa head below, jaws gaping straight up, claws lunging
+    skin = k.mat_noise("rakshasa_jungle_skin", (0.05, 0.2, 0.13), (0.12, 0.34, 0.2), scale=3.5, rough=0.58, bump=0.5)
+    gum = k.mat_noise("rakshasa_gum", (0.35, 0.05, 0.08), (0.5, 0.1, 0.12), scale=6.0, rough=0.4, bump=0.3)
+    throat = k.mat("rakshasa_throat", (0.06, 0.005, 0.01), rough=0.5)
+    tooth = k.mat("ivory_tusk", (0.86, 0.8, 0.64), rough=0.35)
+    hair = k.mat("magenta_mane", (0.55, 0.06, 0.36), rough=0.68)
+    eye = k.emission("maw_eye", (1.0, 0.7, 0.15), 6.0)
+    k.tag(w.maw_up(k, (0.0, 0.4, 0.6), 1.35, skin, gum, throat, tooth, hair, eye, name="giant_maw", seed=68), "maw")
 
-    # Agile hero vaulting mid-air cleanly above the jaws + flowing speed-smear sash
+    # agile hero vaulting high above the jaws + flowing speed-smear sash
     k.hero("arjuna", (0.0, -0.25, 7.2), face=0, pose_name="vault_leap", tag_name="hero")
-    cloth_m = k.glow_falloff("vault_sash_m", (0.96, 0.68, 0.22), 2.4, 1.2)
-    sash = k.ribbon("vault_cloth", [(0.1, -0.2, 7.2), (0.35, -0.9, 7.1), (0.75, -1.7, 6.9)], [0.22, 0.18, 0.06], cloth_m, up=(0, 0, 1))
+    cloth_m = k.glow_falloff("vault_sash_m", (0.96, 0.6, 0.18), 1.6, 1.2)
+    sash = k.ribbon("vault_cloth", [(0.1, -0.2, 7.2), (0.4, -0.9, 7.15), (0.85, -1.6, 7.0), (1.3, -2.2, 6.8)],
+                    [0.24, 0.2, 0.12, 0.03], cloth_m, up=(0, 0, 1))
     sash.visible_shadow = False
     k.tag(sash, "cloth")
 
-    k.light("AREA", (2.5, -2.5, 9.5), color=(1.0, 0.90, 0.62), energy=2200, size=4.0, target=(0.0, 0.0, 4.5))
-    k.light("AREA", (-3.0, 2.0, 6.0), color=(0.45, 0.85, 0.55), energy=900, size=5.0, target=(0.0, 0.3, 1.2))
+    # canopy rim: dark leaf masses hanging into the frame corners below the lens, and a cool fill from the canopy
+    leaf_dark = k.mat("canopy_dark", (0.02, 0.06, 0.02), rough=0.8)
+    for i, (x, y, z, r) in enumerate(((-6.6, 3.6, 8.6, 2.2), (6.8, -3.4, 8.4, 2.4), (-6.2, -3.8, 8.9, 1.8), (6.4, 3.9, 8.7, 1.9))):
+        c = k.sphere(f"canopy_edge{i}", r, (x, y, z), leaf_dark, seg=16, scale=(1.4, 1.0, 0.4))
+        k.displace(c, 0.5, 0.6, seed=68 + i)
+    k.light("AREA", (-3.0, 2.0, 6.0), color=(0.45, 0.8, 0.5), energy=500, size=5.0, target=(0.0, 0.3, 1.2))
+    rim = k.light("SPOT", (4.0, -3.0, 9.5), color=(1.0, 0.85, 0.55), energy=1500, size=0.3, target=(0.0, -0.25, 7.2), spot=12, blend=0.5)
+    rim.visible_camera = False
 
     # 90-degree straight-down birds-eye camera
     k.camera((0.0, -0.5, 11.4), (0.0, 0.2, 0.0), lens=26)
-    k.post(mist=(6, 28, (0.18, 0.28, 0.16), 0.32), bloom=0.5, bloom_threshold=0.88, vignette=0.35, contrast=10)
+    k.post(mist=(8, 30, (0.12, 0.2, 0.1), 0.2), bloom=0.4, bloom_threshold=0.9, vignette=0.4, contrast=12)

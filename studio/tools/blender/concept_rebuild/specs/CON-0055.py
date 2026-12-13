@@ -81,12 +81,12 @@ def build(k):
     core = k.sphere("celestial_core", 0.8, (0.0, 13.5, 3.3), core_em, seg=18)
     core.visible_shadow = False
     k.tag(core, "rays")
-    for o in a1.open_rays(k, (0.0, 14.5, 3.3), (0.0, -2.0, 6.0), n=14, length=24.0, spread=28.0, width=(0.3, 1.5),
-                          color=(0.35, 0.88, 1.0), strength=0.5, seed=55, name="cyan_portal_rays"):
+    for o in a1.open_rays(k, (0.0, 14.5, 3.3), (0.0, -2.0, 6.0), n=11, length=24.0, spread=30.0, width=(0.25, 1.2),
+                          color=(0.35, 0.88, 1.0), strength=0.32, seed=55, name="cyan_portal_rays"):
         k.tag(o, "rays")
 
     k.light("SPOT", (0.0, 14.2, 3.3), color=(0.35, 0.90, 1.0), energy=1.6e4, size=0.8, target=(0.0, 9.6, 3.0), spot=65)
     k.light("AREA", (0.0, 12.0, 11.0), color=(0.20, 0.72, 1.0), energy=3500, size=3.0, target=(0.0, 9.5, 5.0))  # kept above the view (AREA in view renders black)
 
-    k.camera((0.0, 3.3, 0.45), (0.0, 9.6, 3.3), lens=22)
+    k.camera((0.0, 3.3, 0.45), (0.0, 9.6, 4.3), lens=22)
     k.post(mist=(8, 45, (0.05, 0.22, 0.42), 0.45), bloom=1.1, bloom_threshold=0.80, vignette=0.42, contrast=12)

@@ -1,5 +1,6 @@
 """CON-0064 Arrow-Fletching Depth Lead-In: wide aerial 35 mm track framing a close-up foreground arrow tail in sharp
 focus while distant warriors/chariots descend through sunlit peach sunrise clouds below. 2D Anime."""
+import math
 import pathlib
 import sys
 
@@ -59,24 +60,36 @@ def build(k):
     fl1, fl2 = fl[0], k.join(fl[1:], "fletch_rest")
     k.tag(k.join([arr, fl1, fl2], "hero_arrow_fg"), "arrow")
 
-    # Distant descending chariots & warriors gliding below in the clouds
-    sil = k.silhouette_mat("descend_sil", (0.08, 0.07, 0.09))
-    for i, (cx, cy, cz, fc) in enumerate(((-4.5, 24, -3.0, 165), (1.0, 28, -4.0, 195), (6.0, 32, -2.5, 175), (-1.5, 36, -1.5, 185))):
-        ch = k.kit("krk_rank_chariot", (cx, cy, cz), face=fc, scale=1.0, m=sil)
-        k.tag(ch, "chariots")
-    k.soldier_line(-6.0, 6.0, 26.0, 6, kind="krk_pandava_archer", m=sil, seed=64, face=180, jitter=1.2, scale=0.95, tag_name="chariots")
+    # distant flying chariots with their horse teams, nose-down, descending through gaps in the cloud sea
+    import bpy
+    sil = k.mat("descend_sil", (0.07, 0.05, 0.07), rough=0.45, metal=0.3)   # dark but takes the sunrise rim
+    for i, (cx, cy, cz, fc) in enumerate(((-6.5, 26, -4.2, 58), (3.5, 33, -5.6, -52), (10.5, 42, -3.6, 62), (-3.0, 50, -2.8, -60))):
+        piv = bpy.data.objects.new(f"descent_pivot{i}", None)
+        bpy.context.collection.objects.link(piv)
+        ch = k.kit("krk_rank_chariot", (0, 0, 0), face=0, scale=1.0, m=sil)
+        tm = k.kit("krk_horse_team", (0, -4.6, 0), face=0, scale=1.0, m=sil)
+        for o in (ch, tm):
+            o.parent = piv
+            k.tag(o, "chariots")
+        piv.location = (cx, cy, cz)
+        piv.rotation_euler = (math.radians(14), 0, math.radians(fc))
 
-    # Peach sunrise painted cloud banks
-    cl_light = k.mat("peach_cloud", (0.98, 0.82, 0.72), rough=0.92, emit=(0.95, 0.72, 0.58), emit_strength=0.35)
-    cl_mid = k.mat("slate_cloud", (0.62, 0.52, 0.58), rough=0.95)   # a2: was slate blue (read as flat blue discs)
-    for i, (cx, cy, cz, sx, m) in enumerate((
-        (-9, 18, -4.5, 9, cl_mid), (9, 20, -4.0, 10, cl_mid), (0, 28, -5.5, 16, cl_light),
-        (-12, 32, -0.5, 11, cl_light), (11, 34, 0.0, 12, cl_light), (0, 40, -1.0, 20, cl_light),
-    )):
-        c = k.sphere(f"sunrise_cl{i}", 1.0, (cx, cy, cz), m, seg=14, scale=(sx, 4.5, 2.8))
-        k.displace(c, 1.1, 2.5, seed=64 + i)
-        c.visible_shadow = False
-        k.tag(c, "clouds")
+    # sea of peach sunrise cumulus below: overlapping puff clusters, lavender undersides, peach-lit tops
+    import random
+    rnd = random.Random(64)
+    peach = k.mat("peach_cloud", (0.95, 0.72, 0.6), rough=0.95, emit=(1.0, 0.66, 0.5), emit_strength=0.12)
+    lav = k.mat("lavender_cloud", (0.48, 0.36, 0.5), rough=0.95, emit=(0.4, 0.26, 0.42), emit_strength=0.08)
+    banks = [(-12, 18, -12.0, 8, 7), (10, 20, -12.5, 9, 8), (-1, 30, -13.5, 10, 9), (-18, 38, -11.0, 9, 7), (17, 40, -11.5, 10, 8),
+             (0, 56, -12.0, 18, 11), (-30, 64, -10.0, 12, 8), (30, 66, -10.0, 12, 8), (-12, 85, -10.0, 20, 10), (20, 95, -9.0, 22, 10),
+             (-40, 110, -8.0, 22, 9), (5, 125, -8.0, 30, 12)]
+    for bi, (bx, by, bz, w, n) in enumerate(banks):
+        for j in range(n):
+            r = rnd.uniform(2.2, 4.2) * (1.0 + by / 50)
+            p = (bx + rnd.uniform(-w, w), by + rnd.uniform(-2.5, 2.5), bz + rnd.uniform(-0.6, 1.2) + r * 0.3)
+            c = k.sphere(f"cumulus{bi}_{j}", r, p, peach if j % 3 else lav, seg=16, scale=(1.25, 1.0, 0.72))
+            c.visible_shadow = False
+            k.tag(c, "clouds")
+    k.sun(azimuth=200, elevation=20, color=(1.0, 0.72, 0.55), strength=1.2)    # soft peach front fill on the cloud faces
 
-    k.camera((0.52, -2.65, 1.85), (0.0, 20.0, 0.3), lens=35, dof_target=(0.62, -1.85, 1.70), fstop=2.8)
-    k.post(mist=(14, 60, (0.94, 0.74, 0.62), 0.2), bloom=0.65, bloom_threshold=0.86, posterize=10, ink=0.85, vignette=0.3)
+    k.camera((0.52, -2.65, 1.85), (0.0, 40.0, -4.2), lens=35, dof_target=(0.62, -1.85, 1.70), fstop=5.6)
+    k.post(mist=(20, 80, (0.96, 0.74, 0.6), 0.3), bloom=0.6, bloom_threshold=0.86, posterize=9, ink=0.3, vignette=0.3)

@@ -17,20 +17,20 @@ CHECKLIST = [
     dict(item="High sweeping aerial overview camera", src="original_shot_description / camera_plan", cam=dict(z_min=16.0, pitch_max=-18)),
     dict(item="Crisp daylight architectural scale lighting on sandstone-ochre tiers, teal water ring, and sky blues", src="lighting_plan / style", visual=True),
 ]
-VISUAL = {5: "pending: ready for L4 render"}
+VISUAL = {5: "partial: crisp daylight with soft shadows on ochre-sandstone tiers, a teal water ring and pale graybox city blocks read; the camera looks down so no sky blue shows, and the outer wall and gates stay pale near-white"}
 
 
 def build(k):
-    k.render_setup(samples=20, style="3d", exposure=0.1)
-    k.world_sky(zenith=(0.24, 0.38, 0.62), horizon=(0.74, 0.78, 0.82), ground=(0.24, 0.21, 0.16), strength=1.35)
-    k.sun(azimuth=48, elevation=46, color=(1.0, 0.94, 0.82), strength=3.8, angle=4)
+    k.render_setup(samples=20, style="3d", exposure=-0.35)
+    k.world_sky(zenith=(0.24, 0.38, 0.62), horizon=(0.74, 0.78, 0.82), ground=(0.24, 0.21, 0.16), strength=1.0)
+    k.sun(azimuth=48, elevation=46, color=(1.0, 0.92, 0.78), strength=2.7, angle=4)
     k.ground(size=450, c1=(0.26, 0.22, 0.17), c2=(0.42, 0.36, 0.28), scale=0.25, bump=0.4)
     # outer sandstone city fabric around the stadium
     city_m = k.mat_noise("outer_sandstone", (0.45, 0.38, 0.28), (0.62, 0.54, 0.42), scale=0.3, rough=0.85, bump=0.3)
     k.tag(k.city_blocks((0, 0), (85, 85), n=180, h=(2.5, 7.5), m=city_m, seed=286, avoid=[(0, 0, 38)]), "ground")
     # colossal circular tiered arena
-    sand_m = k.mat_noise("arena_sandstone", (0.48, 0.42, 0.34), (0.66, 0.58, 0.48), scale=0.4, rough=0.78, bump=0.35)
-    trim_m = k.mat("arena_concrete", (0.58, 0.56, 0.52), rough=0.65)
+    sand_m = k.mat_noise("arena_sandstone", (0.44, 0.34, 0.22), (0.6, 0.47, 0.32), scale=0.4, rough=0.78, bump=0.35)
+    trim_m = k.mat("arena_concrete", (0.44, 0.39, 0.32), rough=0.75)
     ar = []
     # 4 rising concentric stadium tiers + outer colonnade + 4 cardinal gates
     for i, (R, z, thick) in enumerate([(19.0, 1.0, 2.2), (22.5, 3.0, 2.2), (26.0, 5.0, 2.2), (29.5, 7.2, 2.4)]):
@@ -62,5 +62,5 @@ def build(k):
     sold = k.soldier_line(-4, 4, 8.5, 8, "krk_kaurava_soldier", face=0, scale=1.1, tag_name="chariots")
     for o in [ch1, tm1, ch2, tm2] + sold:
         k.tag(o, "chariots")
-    k.camera((-28.0, -32.0, 26.0), (0.0, 0.0, 2.0), lens=30)
+    k.camera((-40.0, -46.0, 37.0), (0.0, 0.5, 0.0), lens=33)
     k.post(mist=(40, 220, (0.72, 0.76, 0.8), 0.35), vignette=0.22, contrast=8, saturation=1.06)

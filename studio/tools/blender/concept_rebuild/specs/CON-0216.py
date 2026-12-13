@@ -14,7 +14,7 @@ CHECKLIST = [
     dict(item="Incandescent molten solar rim glow contrasting against deep void black space", src="lighting_plan", visual=True),
     dict(item="Photorealistic epic cosmic CGI with churning solar plasma and white horses", src="style / palette", visual=True),
 ]
-VISUAL = {5: "partial: molten orange solar limb and a bright prominence arc against deep black starfield read as cosmic contrast, but the limb glows a soft peach without an incandescent white-gold rim, and the under-light on the gold car is modest", 6: "partial: white team leading the golden car up over the sun's curve with ember trail reads mythic; the plasma surface is a soft noise rather than churning, the kit chariot keeps its two wheels beside the added Surya wheel, and Surya is the Karna rig"}
+VISUAL = {5: "pending", 6: "pending"}
 
 
 def build(k):
@@ -28,7 +28,7 @@ def build(k):
     sun_m = k.mat_noise("solar_plasma", (0.85, 0.16, 0.01), (1.0, 0.62, 0.14), scale=0.22, rough=0.4)
     sb = sun_m.node_tree.nodes["Principled BSDF"]   # mat_noise has no emit arg: drive emission from its own noise colour
     sun_m.node_tree.links.new(sb.inputs["Base Color"].links[0].from_socket, sb.inputs["Emission Color"])
-    sb.inputs["Emission Strength"].default_value = 1.2
+    sb.inputs["Emission Strength"].default_value = 2.6
     sun_sphere = k.sphere("sun_horizon", 62.0, (0.0, 32.0, -58.5), sun_m, seg=48)
     k.tag(sun_sphere, "sun_horizon")
 
@@ -44,7 +44,7 @@ def build(k):
         k.tag(o, "chariot")
 
     # Team of crisp white steeds pulling diagonally forward-left
-    white_horse = k.mat("white_steeds", (0.96, 0.96, 0.98), rough=0.35, spec=0.7)
+    white_horse = k.mat("white_steeds", (0.97, 0.97, 1.0), rough=0.55, spec=0.4)
     team = k.kit("krk_horse_team", (0.6, 5.5, 2.6), face=308, scale=0.95, m=white_horse)   # team sits ahead of the car origin
     k.tag(team, "steeds")
 
@@ -60,8 +60,11 @@ def build(k):
         k.tag(o, "embers")
 
     # Intense molten solar under-lighting + rim glow
-    k.light("AREA", (0.0, 8.0, -2.0), color=(1.0, 0.62, 0.18), energy=2500, size=10.0, target=(0.0, 5.0, 3.5))
+    k.light("AREA", (0.0, 8.0, -2.0), color=(1.0, 0.7, 0.35), energy=1700, size=10.0, target=(0.0, 5.0, 3.5))
+    # cool-white key from camera side so the steeds read crisp white against the molten glow
+    wk = k.light("AREA", (6.0, -3.0, 6.0), color=(0.92, 0.95, 1.0), energy=900, size=4.0, target=(-1.5, 5.0, 2.8))
+    wk.visible_camera = False
     k.light("SPOT", (-3.5, 10.0, 5.5), color=(1.0, 0.82, 0.42), energy=1200, size=1.5, target=(-0.5, 4.5, 2.8), spot=55)
 
     k.camera((3.8, -4.5, 0.85), (-0.5, 7.0, 3.2), lens=24, roll=10)
-    k.post(bloom=0.7, bloom_threshold=0.9, contrast=12, vignette=0.35)
+    k.post(bloom=0.8, bloom_threshold=0.85, contrast=12, vignette=0.35)

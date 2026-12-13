@@ -14,7 +14,10 @@ CHECKLIST = [
     dict(item="Soft warm natural studio daylight with gentle shadows on birch grain", src="lighting", visual=True),
     dict(item="Birch cream, charcoal black, crimson/vermilion, saffron, brass gold", src="palette", visual=True),
 ]
-VISUAL = {6: "pending", 7: "pending"}
+VISUAL = {
+    6: 'partial: soft even studio light with gentle shadows, but it is neutral-cool grey, not warm, and the birch grain is not visible',
+    7: 'pass: cream panel with charcoal, vermilion, saffron and brass-gold thread; the frame is grey rather than birch',
+}
 
 
 def _threads(k, name, pairs, m, y, w=0.0035):

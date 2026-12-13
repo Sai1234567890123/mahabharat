@@ -17,7 +17,9 @@ CHECKLIST = [
     dict(item="Eye-level / slightly low wide across the plaza", src="camera_angle", cam=dict(z_max=2.0, pitch_min=-10, pitch_max=10)),
     dict(item="Single-source firelight crushing all else to black; crimson / orange / amber / white-yellow cores", src="lighting / palette", visual=True),
 ]
-VISUAL = {7: "pending"}
+VISUAL = {
+    7: "partial: firelight dominates the black night with orange/amber and a white-yellow ring core, but the glowing stick-strewn floor and pink smoke spread light everywhere instead of a single source, and crimson is missing",
+}
 
 
 def build(k):

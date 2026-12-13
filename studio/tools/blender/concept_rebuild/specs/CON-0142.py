@@ -17,7 +17,7 @@ CHECKLIST = [
     dict(item="Fiery scarlet-orange volumetric backlight silhouetting dark foreground shapes with fiery rim edges", src="lighting_plan / palette", visual=True),
 ]
 VISUAL = {
-    4: "pending: ready for L4 render",
+    4: "partial: strong scarlet-orange backlight with fiery rim edges on the beams, but the foreground figure is lit cream instead of a dark silhouette, the burning beams blow out white, and only one grappler reads",
 }
 
 

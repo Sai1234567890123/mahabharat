@@ -16,7 +16,9 @@ CHECKLIST = [
     dict(item="Tight eye-level close-up portrait lens", src="camera_plan / style", cam=dict(lens_min=60)),
     dict(item="Warm golden-amber camera-left beauty key sculpting face, sunburst crown speculars, and deep crimson inlays", src="lighting_plan / style", visual=True),
 ]
-VISUAL = {4: "pending: ready for L4 render"}
+VISUAL = {
+    4: 'partial: warm amber key, crimson inlays and bright crown speculars read, but the key looks near-frontal, not clearly camera-left, and the crown top clips',
+}
 
 
 def build(k):

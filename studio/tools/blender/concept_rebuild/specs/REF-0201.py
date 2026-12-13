@@ -14,7 +14,10 @@ CHECKLIST = [
     dict(item="Crisp daylight, misty valley haze, warm golden bounce on mossy stone", src="lighting", visual=True),
     dict(item="Warm sandstone ochre, deep moss green, misty slate-blue peaks, daylight sky blue", src="palette", visual=True),
 ]
-VISUAL = {6: "pending", 7: "pending"}
+VISUAL = {
+    6: 'partial: crisp daylight and blue sky through the cave mouth, but no misty valley haze or warm golden bounce; ruins are blocky primitives and waterfalls read as flat white slabs',
+    7: 'partial: ochre sandstone towers, slate-blue peaks and sky blue present; moss green only as thin bands, a flat white wall dominates the mid-ground',
+}
 
 
 def build(k):

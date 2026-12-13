@@ -18,7 +18,7 @@ CHECKLIST = [
     dict(item="Split-temperature lighting: warm desert sandstone gold vs abyssal navy and electric cyan", src="style lighting / palette", visual=True),
 ]
 VISUAL = {
-    5: "pending: ready for L4 render",
+    5: 'partial: warm sand left vs electric cyan vortex right splits well, but the sand is pale not gold, the ocean is teal not abyssal navy, and the fist reads as a block',
 }
 
 

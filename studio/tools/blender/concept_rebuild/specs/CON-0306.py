@@ -17,7 +17,9 @@ CHECKLIST = [
     dict(item="High-angle top-down overhead perspective", src="camera_plan", cam=dict(z_min=2.5, pitch_max=-65)),
     dict(item="Radiant solar yellow-gold Kavacha glow against cool nocturnal teal-blue water ripples and woven brown wicker", src="lighting_plan", visual=True),
 ]
-VISUAL = {5: "pending: ready for L4 render"}
+VISUAL = {
+    5: 'fail: abstract frame of a face-on gold halo disc with spikes and blue rings on black; no readable wicker basket, Kavacha or teal river ripples',
+}
 
 
 def build(k):

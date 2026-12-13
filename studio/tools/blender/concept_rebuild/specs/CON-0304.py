@@ -17,7 +17,9 @@ CHECKLIST = [
     dict(item="Slight low-angle heroic framing", src="camera_plan", cam=dict(z_max=1.5, pitch_min=5)),
     dict(item="Warm solar amber-gold under-key from Vijaya bow against deep charcoal-bronze shadows and indigo scarf accent", src="lighting_plan", visual=True),
 ]
-VISUAL = {5: "pending: ready for L4 render"}
+VISUAL = {
+    5: 'partial: amber-gold against charcoal-black with drifting embers is there, but the face-on bow glow floods the left two thirds pale cream, Karna shows only as fragments at the bottom and no indigo scarf reads',
+}
 
 
 def build(k):

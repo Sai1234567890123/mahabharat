@@ -16,7 +16,9 @@ CHECKLIST = [
     dict(item="Static intimate ECU portrait lens", src="camera_plan", cam=dict(lens_min=70)),
     dict(item="Desaturated monochrome grayscale with soft overhead key catching silver tear streaks against charcoal shadows", src="lighting_plan", visual=True),
 ]
-VISUAL = {4: "pending: ready for L4 render"}
+VISUAL = {
+    4: "partial: monochrome grayscale with an overhead key and charcoal edges, but the frame is blown out silver-white on the crown and no tear streaks are visible (the crop shows crown and brows, not the cheeks)",
+}
 
 
 def build(k):

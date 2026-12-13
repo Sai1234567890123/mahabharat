@@ -17,7 +17,9 @@ CHECKLIST = [
     dict(item="Tight eye-level medium two-shot framing chest-to-waist", src="original_shot_description / camera_plan", cam=dict(lens_min=45)),
     dict(item="Low-key emerald-indigo twilight shadow broken only by intense localized cyan-blue emissive glow on arms and chest", src="lighting_plan", visual=True),
 ]
-VISUAL = {5: "pending: ready for L4 render"}
+VISUAL = {
+    5: 'fail: the cyan glow is a giant face-on halo disc filling the frame; no low-key emerald-indigo shadow remains and the arms/chest barely read',
+}
 
 
 def build(k):

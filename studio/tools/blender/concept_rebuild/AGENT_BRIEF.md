@@ -225,3 +225,8 @@ Per target: id, auto pass x/y, vs_target_cell (and old_vs_reel), one line on wha
 - War elephant at scale 1.0 is 6.9 m to the canopy top, back at ~3.0 m; riders stand on the neck at about (0, -1.1, 3.02) local.
 - Post `mist` tints a void/space background. `drawn_bow` at face 5..60 renders edge-on; face ~-30 shows the arc.
 - An OOM-killed build can leave the old JSON: trust a result only when the final summary line printed and the PNG mtime is new.
+- `build.py ID --check-only` WITHOUT `--preview` targets the final renders folder: it full-renders when no final PNG exists, or
+  re-scores a stale final. To record VISUAL on a preview always use `--preview --check-only`.
+- `where=` checks only the tag centre; `min` counts the whole tag. `k.light_rays` reaching the floor pull a "top" centre mid-frame.
+- 9:16 at 30-32 mm sees only about ±17-19 deg horizontally: side props and walls beyond that are off-screen.
+- A face-on glow disc or halo can pass the gate yet make the frame abstract (CON-0224, 0300, 0304, 0306): those need rebuilds.

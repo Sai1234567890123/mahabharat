@@ -13,7 +13,7 @@ CHECKLIST = [
     dict(item="Sweeping low-angle upward architectural hero framing", src="camera", cam=dict(lens_max=30, z_max=2.4, pitch_min=4)),
     dict(item="Bright high-key midday sunlight with crisp shadows and gleaming speculars on marble and gold", src="lighting", visual=True),
 ]
-VISUAL = {5: "pending: ready for L4 render"}
+VISUAL = {5: "partial: bright blue-sky midday with gleaming gold rings and orbs on clean marble, but shadows are soft rather than crisp and the arch apex is cut by the top edge"}
 
 
 def build(k):
@@ -48,12 +48,12 @@ def build(k):
     # White marble & metallic gold clockwork astrolabe arch monument
     mx, my = 0.0, 6.0
     arch_parts = [
-        k.pillar((mx - 2.8, my, 1.05), h=6.5, r=0.48, m=marble, name="astro_pl"),
-        k.pillar((mx + 2.8, my, 1.05), h=6.5, r=0.48, m=marble, name="astro_pr"),
+        k.pillar((mx - 2.8, my, 1.05), h=6.5, r=0.66, m=marble, name="astro_pl"),
+        k.pillar((mx + 2.8, my, 1.05), h=6.5, r=0.66, m=marble, name="astro_pr"),
         k.arch((mx - 2.8, my, 7.8), (mx + 2.8, my, 7.8), 2.8, 0.75, marble, name="astro_top", pointed=0.8),
-        k.torus("astro_ring1", 3.6, 0.14, (mx, my, 5.8), gold, rot=(90, 0, 0), seg=72, minor=10),
-        k.torus("astro_ring2", 2.7, 0.11, (mx, my, 5.8), gold, rot=(72, 28, 15), seg=64, minor=10),
-        k.torus("astro_ring3", 1.8, 0.09, (mx, my, 5.8), gold, rot=(45, -35, 0), seg=56, minor=8),
+        k.torus("astro_ring1", 3.6, 0.22, (mx, my, 5.8), gold, rot=(90, 0, 0), seg=72, minor=10),
+        k.torus("astro_ring2", 2.7, 0.18, (mx, my, 5.8), gold, rot=(72, 28, 15), seg=64, minor=10),
+        k.torus("astro_ring3", 1.8, 0.15, (mx, my, 5.8), gold, rot=(45, -35, 0), seg=56, minor=8),
     ]
     astro = k.join(arch_parts, "astrolabe_arch")
     k.tag(astro, "astrolabe_arch")
@@ -67,8 +67,8 @@ def build(k):
         (2.4, my - 1.5, 8.6, 0.38),
         (0.0, my - 2.4, 2.8, 0.32),
     )):
-        orb = k.sphere(f"yantra_orb{oi}", rad, (ox, oy, oz), gold, seg=24)
+        orb = k.sphere(f"yantra_orb{oi}", rad * 1.45, (ox, oy, oz), gold, seg=24)
         k.tag(orb, "yantra_orbs")
 
-    k.camera((-2.5, -9.5, 1.5), (0.0, 6.0, 4.2), lens=24)
+    k.camera((-2.0, -6.0, 2.3), (0.0, 6.0, 4.6), lens=21)  # closer + wider, a bit higher so the stepped plaza fills the bottom
     k.post(mist=(26, 95, (0.62, 0.78, 0.94), 0.20), bloom=0.45, contrast=8, saturation=1.18, vignette=0.12)

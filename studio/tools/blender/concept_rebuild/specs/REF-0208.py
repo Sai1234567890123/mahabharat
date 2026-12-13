@@ -14,7 +14,7 @@ CHECKLIST = [
     dict(item="Crimson-orange sunset backlight, sharp warm rims, deep shadows", src="lighting", visual=True),
     dict(item="Scorched crimson, burnt amber, soot black, bronze highlights, ivory horses", src="palette", visual=True),
 ]
-VISUAL = {6: "pending", 7: "pending"}
+VISUAL = {6: 'partial: crimson-orange sunset backlight and deep shadows read, but there are no sharp warm rims on Arjuna or Krishna (lost in the dark chariot mass) and large bokeh embers clutter the frame', 7: 'partial: scorched crimson, burnt amber and soot black dominate with bronze wheel highlights, but the ivory horses show only as a pale strip at the left edge'}
 
 
 def build(k):

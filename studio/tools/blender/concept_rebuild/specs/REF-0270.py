@@ -15,7 +15,9 @@ CHECKLIST = [
     dict(item="Eye-level frontal heroic framing", src="camera_angle", cam=dict(pitch_min=-8, pitch_max=8)),
     dict(item="Rim backlight + warm palm glow vs charcoal greyscale; letterboxed like the reel", src="lighting / palette", visual=True),
 ]
-VISUAL = {5: "pending"}
+VISUAL = {
+    5: 'partial: letterbox, charcoal battle backdrop and warm glowing palm orbs read; rim backlight is weak (figure front-lit) and the sky band has a red-orange tint, not greyscale',
+}
 
 
 def build(k):

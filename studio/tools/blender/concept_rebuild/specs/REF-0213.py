@@ -14,7 +14,7 @@ CHECKLIST = [
     dict(item="Moody twilight stone overpowered by neon violet / cyan bursts and magma glow", src="lighting", visual=True),
     dict(item="Charcoal stone, obsidian armour, electric violet, ice-cyan, ember-orange", src="palette", visual=True),
 ]
-VISUAL = {6: "pending", 7: "pending"}
+VISUAL = {6: "partial: violet pillar and cyan blade arc dominate, but the stone washes lilac instead of moody twilight and the magma glow is faint", 7: "partial: electric violet and ice-cyan read strongly; stone is lilac not charcoal, ember-orange is thin threads, obsidian villain is mostly cut by the top edge"}
 
 
 def build(k):
@@ -41,12 +41,12 @@ def build(k):
     # runic arena circle
     vio = k.emission("vio", (0.6, 0.3, 1.0), 10)
     ctr = Vector((0, 8, 0.03))
-    R = [k.torus(f"rune{i}", r, 0.18, tuple(ctr), vio, seg=96, minor=4, scale=(1, 1, 0.1)) for i, r in enumerate((2.0, 3.4, 4.2, 5.2))]
+    R = [k.torus(f"rune{i}", r, 0.28, tuple(ctr), vio, seg=96, minor=4, scale=(1, 1, 0.1)) for i, r in enumerate((2.0, 3.4, 4.2, 5.2))]
     for i in range(12):
         a = i * math.pi / 6
         p0 = ctr + Vector((math.cos(a) * 2.0, math.sin(a) * 2.0, 0.01))
         p1 = ctr + Vector((math.cos(a + 0.5) * 3.4, math.sin(a + 0.5) * 3.4, 0.01))
-        R.append(k.ribbon(f"spoke{i}", [p0, p1], [0.16, 0.16], vio, up=(0, 0, 1)))
+        R.append(k.ribbon(f"spoke{i}", [p0, p1], [0.26, 0.26], vio, up=(0, 0, 1)))
     S.tag_all(k, R, "runes")
     # lava fissures radiating from the strike
     lava = k.emission("lava", (1.0, 0.35, 0.05), 12)
@@ -58,7 +58,7 @@ def build(k):
             pts.append(tuple(p))
             a += rnd.uniform(-0.5, 0.5)
             p = p + Vector((math.cos(a), math.sin(a), 0)) * rnd.uniform(0.6, 1.3)
-        L.append(k.ribbon(f"fis{i}", pts, [0.28 - j * 0.035 for j in range(7)], lava, up=(0, 0, 1)))
+        L.append(k.ribbon(f"fis{i}", pts, [0.42 - j * 0.05 for j in range(7)], lava, up=(0, 0, 1)))
     S.tag_all(k, L, "fissures")
     k.light("POINT", tuple(ctr + Vector((0, -2, 0.5))), color=(1.0, 0.4, 0.1), energy=1500, size=2)
     # lightning pillar

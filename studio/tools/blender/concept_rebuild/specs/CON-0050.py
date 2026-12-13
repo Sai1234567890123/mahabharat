@@ -15,9 +15,7 @@ CHECKLIST = [
     dict(item="Soft directional overhead studio key revealing verdigris recesses & patina", src="lighting", visual=True),
 ]
 TARGET_CELL = (8, 8)
-VISUAL = {
-    5: "pending: ready for L4 render",
-}
+VISUAL = {5: 'partial: soft overhead key on a neutral dark backdrop reads as look-dev, but the verdigris is blotchy pale teal over creamy gold instead of patina settled in recesses; the bronze reads too light'}
 
 
 def build(k):

@@ -14,7 +14,10 @@ CHECKLIST = [
     dict(item="Void isolation lit purely by blazing crimson beam and cobalt filigree speculars", src="lighting_plan", visual=True),
     dict(item="Dark-mythic folkloric grit with glowing sacred geometry", src="style / palette", visual=True),
 ]
-VISUAL = {5: "pending: ready for L4 render", 6: "pending: ready for L4 render"}
+VISUAL = {
+    5: 'partial: crimson beam and cobalt filigree rings light the figure, but the disc washes the centre pink so the void reads only at the edges',
+    6: 'partial: glowing sacred-geometry rings read, but the look is clean neon with no folkloric grit and the hero renders pale blue-white',
+}
 
 
 def _cobalt_filigree_mat():

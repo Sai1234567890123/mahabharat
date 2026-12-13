@@ -18,7 +18,7 @@ CHECKLIST = [
     dict(item="Wide floating cosmic drift framing", src="camera_plan", cam=dict(lens_max=32)),
     dict(item="Golden-solar underglow against deep obsidian-violet nebula and luminous rose-pink lotus petals with crisp ink outlines", src="lighting_plan / style", visual=True),
 ]
-VISUAL = {5: "pending: ready for L4 render"}
+VISUAL = {5: "partial: gold core, gold rays and stardust on black-violet space with luminous rose petals and purple ink rims read well; the nebula is faint (mostly black), and the deity stands with a mudra rather than sitting, in warm red costume"}
 
 
 def build(k):
@@ -38,6 +38,7 @@ def build(k):
     for o in neb:
         o.visible_shadow = False
         k.tag(o, "nebula")
+    # fix (13 Dec, agent1): deity scale 1.15 + lens 30 (deity was 0.003), pink fill on near petals
     # monumental blooming rose-pink lotus (3 concentric tiers of curved petals)
     petal_outer = k.mat_noise("lotus_rose", (0.65, 0.12, 0.34), (0.95, 0.42, 0.62), scale=1.5, rough=0.45)
     petal_inner = k.mat("lotus_pink", (0.92, 0.42, 0.62), rough=0.4, emit=(0.8, 0.3, 0.5), emit_strength=0.45)
@@ -67,9 +68,16 @@ def build(k):
         o.visible_shadow = False
         k.tag(o, "solar_core")
     # tiny levitating meditating figure dwarfed by the monumental lotus
-    k.hero("krishna", (0, 0, 4.3), 0, "mudra", scale=1.0, tag_name="deity")
+    k.hero("krishna", (0, 0, 4.2), 0, "mudra", scale=1.15, tag_name="deity")
     k.light("POINT", (0, 0, 2.6), color=(1.0, 0.76, 0.24), energy=6000, size=1.2)
     k.light("AREA", (0, -6.0, 7.0), color=(0.55, 0.42, 0.95), energy=900, size=6.0, target=(0, 0, 3.5))
-    k.camera(tuple(cam), (0.0, 0.0, 3.7), lens=26)
+    # fill so the near (back-facing) outer petals read rose instead of a black mass
+    fl = k.light("POINT", (0, -6.5, 1.2), color=(1.0, 0.45, 0.7), energy=2500, size=2.0)
+    for o in ([fl] if not isinstance(fl, (list, tuple)) else fl):
+        try:
+            o.visible_camera = False; o.visible_glossy = False
+        except AttributeError:
+            pass
+    k.camera(tuple(cam), (0.0, 0.0, 3.9), lens=30)
     k.post(posterize=10, ink=0.7, ink_color=(0.02, 0.01, 0.03), bloom=0.75, bloom_threshold=1.0,
            vignette=0.35, contrast=12, saturation=1.18)

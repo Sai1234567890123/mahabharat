@@ -18,7 +18,7 @@ CHECKLIST = [
     dict(item="Pitch-black obsidian void lit solely by incandescent white-gold/orange fire and floor reflection", src="style lighting / palette", visual=True),
 ]
 VISUAL = {
-    5: "pending: ready for L4 render",
+    5: 'partial: fire arc, sparks and floor-slash streaks carry all the light, but the void reads smoky brown-grey rather than pitch black and the floor shows streaks, not a reflection',
 }
 
 

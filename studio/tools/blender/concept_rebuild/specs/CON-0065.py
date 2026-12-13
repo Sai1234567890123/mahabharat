@@ -15,7 +15,7 @@ CHECKLIST = [
 ]
 TARGET_CELL = (3, 7)
 VISUAL = {
-    4: "pending: ready for L4 render",
+    4: 'partial: twilight-blue ambient reads at the frame edges, but the bloom is a pale cream-white wash over mukuta and face, not a warm Tripundra glow; strong colour fringing/banding',
 }
 
 

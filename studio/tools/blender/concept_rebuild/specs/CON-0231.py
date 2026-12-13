@@ -13,7 +13,10 @@ CHECKLIST = [
     dict(item="Dark cross-hatched left pillar contrast against sunlit parchment back wall", src="lighting_plan", visual=True),
     dict(item="Strict B&W ink comic/engraving look (Satyavati from primitives; no female rig)", src="style / palette", visual=True),
 ]
-VISUAL = {4: "pending: ready for L4 render", 5: "pending: ready for L4 render"}
+VISUAL = {
+    4: 'fail: the pillar stands on the right and is pale grey, not dark cross-hatched; the back wall is flat light grey with no sunlit parchment tone',
+    5: 'partial: greyscale with ink outlines reads B&W comic, but shading is soft render grey with no hatching; primitive Satyavati reads as a mannequin (no female rig)',
+}
 
 
 def _satyavati(k, loc, sari_m, skin_m):

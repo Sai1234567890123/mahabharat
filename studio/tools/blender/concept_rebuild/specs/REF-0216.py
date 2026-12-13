@@ -15,7 +15,9 @@ CHECKLIST = [
     dict(item="Low belly / 3-4 orbit view", src="camera_angle", cam=dict(z_max=3.0)),
     dict(item="Flat clay/matcap lighting, charcoal + neutral grey with a cyan plasma accent", src="lighting / palette", visual=True),
 ]
-VISUAL = {5: "pending"}
+VISUAL = {
+    5: 'fail: matte clay shading reads, but the frame washes pale grey-cyan with no charcoal mass and the cyan seam does not stand out as an accent',
+}
 
 
 def build(k):

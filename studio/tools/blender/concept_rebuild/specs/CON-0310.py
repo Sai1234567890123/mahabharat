@@ -16,7 +16,7 @@ CHECKLIST = [
     dict(item="Eye-level conspiratorial court medium framing", src="camera_plan", cam=dict(lens_min=38)),
     dict(item="Ultra-low-key deep obsidian-sapphire nocturnal shadow broken by dim antique-gold crown speculars", src="lighting_plan", visual=True),
 ]
-VISUAL = {4: "pending: ready for L4 render"}
+VISUAL = {4: "fail: the frame is near-pure black with no sapphire tones; the crowns render as oversized bright yellow buckets, not dim gold glints, and the royals' faces barely read"}
 
 
 def build(k):

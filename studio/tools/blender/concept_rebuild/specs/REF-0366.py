@@ -15,7 +15,7 @@ CHECKLIST = [
     dict(item="Palette: scorched sepia, hazy ochre-amber, charcoal silhouette, muted bronze, orange fires", src="palette", visual=True),
 ]
 VISUAL = {6: "partial: warm amber dust haze with stark black soldier silhouettes and long shadows toward camera; the sun itself is a flat haze, not a blinding hotspot",
-          7: "pass: scorched sepia ground, hazy ochre-amber sky, charcoal silhouettes, bronze elephant/chariot shapes, small orange fires"}
+          7: "partial: scorched sepia ground, hazy ochre-amber sky, charcoal silhouettes, bronze elephant/chariot shapes; the ground fires read as bright yellow-white cones (one large near centre) rather than small orange flames"}
 
 
 def build(k):
@@ -50,8 +50,8 @@ def build(k):
                    rot=(i * 40, i * 25, i * 15))
         k.tag(sp, "wheel")
     # small orange ground fires with glow
-    for i, (x, y) in enumerate(((-4.5, 1.0), (3.8, 6.0), (-1.5, 9.0), (6.0, 12.0))):
-        fl = k.cyl(f"fire{i}", 0.35, 0.9, (x, y, 0), k.emission(f"fire_m{i}", (1.0, 0.4, 0.05), 25), seg=8, r2=0.02)
+    for i, (x, y) in enumerate(((-3.6, -1.0), (2.2, 1.5), (-1.0, 7.0), (5.0, 9.0), (-6.5, 5.0))):
+        fl = k.cyl(f"fire{i}", 0.5, 1.3, (x, y, 0), k.emission(f"fire_m{i}", (1.0, 0.4, 0.05), 25), seg=8, r2=0.02)
         k.tag(fl, "fires")
         k.light("POINT", (x, y, 0.6), (1.0, 0.45, 0.1), 250, 0.5)
     k.motes((0, 4, 3), (8, 8, 4), 160, (0.01, 0.04), (1.0, 0.7, 0.35), 4.0, seed=6, name="debris")

@@ -13,7 +13,10 @@ CHECKLIST = [
     dict(item="Crisp high-key midday sunlight casting clean courtyard shadows vs dark arch frame", src="lighting_plan", visual=True),
     dict(item="Monumental sunlit sandstone ivory-pink against clear cobalt sky", src="lighting_plan / style", visual=True),
 ]
-VISUAL = {4: "pending: ready for L4 render", 5: "pending: ready for L4 render"}
+VISUAL = {
+    4: "partial: even bright daylight and a clear courtyard, but shadows are weak and soft, and the arch frame (two columns, no visible scallop) is lit grey-pink rather than dark",
+    5: "partial: monumental tiered towers and a pale cobalt-grey sky, but the stone is washed pale grey-pink rather than warm sandstone and the sky is not a clear cobalt",
+}
 
 
 def build(k):

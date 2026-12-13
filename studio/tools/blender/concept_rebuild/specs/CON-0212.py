@@ -15,7 +15,7 @@ CHECKLIST = [
     dict(item="Neon cyan-emerald vs hot crimson-magenta volumetric-style split backlighting", src="lighting_plan", visual=True),
     dict(item="Sacred-folkloric dark-fantasy fever dream palette", src="style / palette", visual=True),
 ]
-VISUAL = {5: "pending: ready for L4 render", 6: "pending: ready for L4 render"}
+VISUAL = {5: 'partial: clear split of cyan-emerald on the left and crimson-magenta on the right behind black figures, but the plumes are flat pastel blobs, not volumetric smoke', 6: 'partial: neon split and black silhouettes give the dark-fantasy feel, but the pastel washed-out plumes and pale floor lighten it; the crowns read as round bronze discs more than palm fronds'}
 
 
 def _mudi_crown(k, loc, gold_m, crim_m, idx):

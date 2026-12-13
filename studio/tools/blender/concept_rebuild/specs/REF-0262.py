@@ -15,7 +15,10 @@ CHECKLIST = [
     dict(item="Unlit high-contrast black-and-white with pure red impact accents", src="lighting", visual=True),
     dict(item="Pure white, black/grey ink, stark crimson", src="palette", visual=True),
 ]
-VISUAL = {6: "pending", 7: "pending"}
+VISUAL = {
+    6: 'pass: unlit flat black silhouettes on a pale page, red impact spikes and ring are the only colour',
+    7: 'partial: white/black/grey/crimson palette as asked, but the page is light grey rather than pure white and the black hill fills the lower half, leaving the floor grid as faint lines at the bottom',
+}
 
 
 def build(k):

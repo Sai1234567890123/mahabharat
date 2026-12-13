@@ -19,7 +19,10 @@ CHECKLIST = [
     dict(item="Crimson / burnt orange / pitch-black contrast with warm floor bounce", src="lighting / palette", visual=True),
     dict(item="Tactile heat dread: deliberate step into an inferno", src="vfx / story", visual=True),
 ]
-VISUAL = {6: "pending", 7: "pending"}
+VISUAL = {
+    6: "partial: crimson/orange flames against pitch black give the contrast, but the warm floor bounce is only a few thin red streaks",
+    7: "fail: the foot and step barely read (dark blob in the centre), flames are soft out-of-focus blobs and a face-like decal in the left flame distracts",
+}
 
 
 def _p_step(h):

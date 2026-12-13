@@ -14,7 +14,10 @@ CHECKLIST = [
     dict(item="Overcast diffused sky light with bright misty horizon backlight", src="lighting", visual=True),
     dict(item="Muted olive grass, slate-grey fog, weathered bronze/gunmetal armour, warm ochre rock accents", src="palette", visual=True),
 ]
-VISUAL = {6: "pending", 7: "pending"}
+VISUAL = {
+    6: 'partial: flat overcast grey sky and soft diffuse light read; the horizon is not brighter than the sky and the fog is a flat white band, so no misty backlight',
+    7: 'partial: olive grass, slate-grey mountains and bronze armour read; the cape is a saturated red-orange, no ochre rock accents, mountains are faceted low-poly',
+}
 
 
 def build(k):

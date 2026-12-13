@@ -19,7 +19,7 @@ CHECKLIST = [
     dict(item="Warm golden palace key light with glowing white-orange foreground energy bloom", src="lighting_plan / palette", visual=True),
 ]
 VISUAL = {
-    5: "pending: ready for L4 render (Hanuman built from sculpted primitives; no Hanuman rig exists)",
+    5: 'partial: warm golden palace key and blown white-orange foreground bloom read, but the bloom washes out the torso; primitive Hanuman reads toy-like (no Hanuman rig)',
 }
 
 

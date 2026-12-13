@@ -18,7 +18,7 @@ CHECKLIST = [
     dict(item="Pure grayscale monochrome high-contrast value grouping: charcoal black, mid-grey, stark white", src="lighting_plan / palette", visual=True),
 ]
 VISUAL = {
-    5: "pending: ready for L4 render",
+    5: 'partial: strictly grayscale with white ribbons and black ink strokes, but the frame sits mostly in mid-grey (fog and clouds); warlords are mid-dark grey rather than deep charcoal, so the three-value grouping is soft',
 }
 
 

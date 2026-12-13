@@ -15,7 +15,7 @@ CHECKLIST = [
     dict(item="Low heroic angle", src="camera_angle", cam=dict(pitch_min=3)),
     dict(item="Dusty golden-amber war backlight; bronze/gold armour, ochre dust, crimson accents; photoreal", src="lighting / palette", visual=True),
 ]
-VISUAL = {6: "pending"}
+VISUAL = {6: "partial: warm golden backlight, gilded wheel, gold-silver armour and a crimson flag read photoreal, but the sky is a pale beige wash with little dusty amber drama, the purple dhoti outweighs the ochre palette and the oversized bow reads flat"}
 
 
 def build(k):
@@ -36,8 +36,8 @@ def build(k):
     hp = (h.rig.matrix_world @ h.pb["hand_fk.L"].matrix).translation
     k.tag(k.bow(tuple(hp), h=1.9, m=k.mat("gandiva", (0.45, 0.25, 0.08), 0.35, metal=0.5), rot=(0, 0, -20), draw=0.5, name="gandiva"), "arjuna")
     pole = k.mat("pole", (0.25, 0.15, 0.06), 0.6)
-    flag = k.mat("flag", (0.85, 0.35, 0.08), 0.8)
-    k.tag(_s5.banner(k, (1.4, 3.0, 0), h=7.0, w=1.0, flag_h=0.8, pole_m=pole, flag_m=flag, seed=3), "banner")
+    flag = k.mat("flag", (0.7, 0.08, 0.05), 0.8)
+    k.tag(_s5.banner(k, (-0.6, 4.5, 0), h=5.0, w=1.0, flag_h=0.9, pole_m=pole, flag_m=flag, seed=3), "banner")
     sun_c = Vector((-2.5, 40, 12))
     _s5.tag_all(k, _s5.sun_disc(k, sun_c, 1.3, cam, color=(1.0, 0.85, 0.55), strength=40, glow=5.0), "sun")
     D = [k.sphere(f"dust{i}", 1.0, (x, 12 + i * 6, 1.5), k.glow_falloff(f"dust_m{i}", (0.95, 0.75, 0.5), 0.8, 1.2), seg=20,

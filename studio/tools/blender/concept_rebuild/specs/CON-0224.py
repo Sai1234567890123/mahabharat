@@ -14,7 +14,10 @@ CHECKLIST = [
     dict(item="Deep obsidian shadows punctured by scarlet-crimson bloom and cyan-teal depth", src="lighting_plan", visual=True),
     dict(item="Arcane-adjacent French 2D/3D hybrid brushwork and chromatic energy look", src="style / palette", visual=True),
 ]
-VISUAL = {5: "pending: ready for L4 render", 6: "pending: ready for L4 render"}
+VISUAL = {
+    5: 'partial: obsidian black masses with scarlet bloom and a cyan-teal area low right, but the face-on halo renders as a big pale pink filled disc that hides most of the lunging warrior',
+    6: 'fail: posterize + ink give a graphic look and chromatic arcs, but there is no brush texture or 2D/3D hybrid painting and the subject reads as an abstract glow disc',
+}
 
 
 def build(k):

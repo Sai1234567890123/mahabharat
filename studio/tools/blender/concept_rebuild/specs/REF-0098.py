@@ -23,10 +23,12 @@ CHECKLIST = [
          visual=True),
     dict(item="Heavy bloom/glare, high-voltage escalation", src="blender_tasks / atmosphere", visual=True),
 ]
-VISUAL = {6: "partial: near-black night lit by green and crimson glows with a green rim on Karna; the wet-ground reflection adds a red-white smear at the bottom", 7: "partial: heavy bloom and crystal-spark storm read as escalation, but the giant is black on black (only its red eyes read) and the red beam is foreshortened behind the clash core"}
+VISUAL = {6: "partial: near-black night lit by the green beam, green sparks and the crimson ring/beam, green rim on Karna; the wet ground shows a red-orange smear and the top third is empty black", 7: "partial: heavy bloom and the spark storm read as escalation and the red beam now drops from the giant onto the clash, but the giant stays black on black (only his red eyes read) and the near wreck panel is lit pale"}
 
 # a3 fix (13 Dec): giant scaled 3.6 -> 4.5 and moved right, red beam starts from his raised side (not foreshortened),
 # two near wrecks, rougher ground.
+# agent1 fix 2: giant recentred to (4, 10.5), red beam from his raised hand at z 6.6 and wider.
+# agent1 fix (13 Dec): the near wreck at (1, 4.5) sat on the camera->giant/beam line and hid both; moved to (3, 3.4).
 
 def build(k):
     import random
@@ -40,7 +42,7 @@ def build(k):
     dark = k.mat("night_sil", (0.012, 0.012, 0.014), rough=0.35, spec=0.6)
     rnd = random.Random(5)
     W = []
-    for i, (x, y, f) in enumerate(((1.0, 4.5, 70), (-6.0, 6.5, 20), (-7, 10, 30), (6.5, 14, -50), (-2, 22, 110), (10, 6, 160), (-11, 18, -20))):
+    for i, (x, y, f) in enumerate(((3.0, 3.4, 70), (-6.0, 6.5, 20), (-7, 10, 30), (6.5, 14, -50), (-2, 22, 110), (10, 6, 160), (-11, 18, -20))):
         W.append(k.kit("krk_chariot_wreck", (x, y, 0), f, 1.0, dark))
     for i in range(8):
         W.append(k.kit("krk_kaurava_soldier" if i % 2 else "krk_pandava_archer", (rnd.uniform(-14, 14), rnd.uniform(16, 34), 0),
@@ -49,23 +51,25 @@ def build(k):
         k.tag(w, "wrecks")
     # Karna (left, nearer) and the giant Ghatotkacha (right, further), symmetrical face-off across the frame
     karna = k.hero("karna", (-2.6, 3.0, 0), face=118, pose_name="braced", scale=1.0, silhouette=dark)
-    giant = k.kit("krk_kaurava_soldier", (5.2, 9.5, 0), -43, 4.5, dark)
+    GX, GY = 4.0, 10.5
+    giant = k.kit("krk_kaurava_soldier", (GX, GY, 0), -43, 4.5, dark)
     k.tag(giant, "ghatotkacha")
     eye = k.emission("eyes_red", (1.0, 0.04, 0.02), 60)
     for s in (-1, 1):
-        k.tag(k.sphere(f"eye{s}", 0.09, (5.2 - 0.68 * 0.4 + 0.73 * 0.15 * s, 9.5 - 0.73 * 0.4 - 0.68 * 0.15 * s, 7.5), eye, seg=8),
+        k.tag(k.sphere(f"eye{s}", 0.09, (GX - 0.68 * 0.4 + 0.73 * 0.15 * s, GY - 0.73 * 0.4 - 0.68 * 0.15 * s, 7.5), eye, seg=8),
               "ghatotkacha")
     # beams: layered glow ribbons, green from Karna's hands, red from the giant's chest, meeting at the clash point
     clash = Vector((0.6, 6.6, 2.6))
     hl, _ = A.hand_pos(karna, "L"); hr, _ = A.hand_pos(karna, "R")
     hc = (hl + hr) / 2
     gpts = A.bezier(hc, (hc + clash) / 2 + Vector((0, 0, 0.4)), clash, n=16)
-    rpts = A.bezier((4.4, 8.6, 5.2), (2.6, 7.4, 3.6), clash, n=16)
+    rpts = A.bezier((3.3, 9.7, 6.6), (2.4, 8.4, 4.6), clash, n=16)
     for name, pts, cols in (("beam_green", gpts, ((0.8, 1.0, 0.85, 40, 0.3), (0.1, 1.0, 0.35, 18, 0.7), (0.0, 0.6, 0.15, 6, 1.0))),
                             ("beam_red", rpts, ((1.0, 0.85, 0.8, 40, 0.3), (1.0, 0.08, 0.05, 18, 0.7), (0.6, 0.0, 0.02, 6, 1.0)))):
-        for o in A.flame_ribbon(pts, 0.75, layers=cols, name=name, up=(0, 0, 1)):
+        bw = 1.05 if name == "beam_red" else 0.75
+        for o in A.flame_ribbon(pts, bw, layers=cols, name=name, up=(0, 0, 1)):
             k.tag(o, name)
-        for o in A.flame_ribbon(pts, 0.75, layers=cols, name=name + "v", up=(1, 0, 0)):
+        for o in A.flame_ribbon(pts, bw, layers=cols, name=name + "v", up=(1, 0, 0)):
             k.tag(o, name)
     # clash: white-hot core, radial shock rings, crystal shards, sparks
     k.tag(k.sphere("clash_core", 0.35, tuple(clash), k.emission("core", (1, 1, 0.95), 50), seg=16), "clash")
@@ -93,9 +97,9 @@ def build(k):
     # emissive spill so the beams rim the silhouettes and gleam on the wet ground
     k.light("POINT", tuple(clash), color=(0.6, 1.0, 0.6), energy=2500, size=0.4)
     k.light("POINT", (-1.4, 4.0, 1.8), color=(0.1, 1.0, 0.3), energy=900, size=0.3)
-    k.light("POINT", (3.6, 8.2, 4.4), color=(1.0, 0.05, 0.03), energy=1600, size=0.3)
+    k.light("POINT", (2.8, 8.9, 5.2), color=(1.0, 0.05, 0.03), energy=1600, size=0.3)
     k.light("SPOT", (6, 16, 6), color=(1.0, 0.08, 0.05), energy=3000, size=0.2, target=(-2.6, 3.0, 1.2), spot=25)
-    k.light("SPOT", (7, 15, 9), color=(1.0, 0.06, 0.04), energy=6000, size=0.3, target=(5.2, 9.5, 5.0), spot=30)
+    k.light("SPOT", (7, 15, 9), color=(1.0, 0.06, 0.04), energy=6000, size=0.3, target=(GX, GY, 5.0), spot=30)
     k.light("SPOT", (-6, 1, 3), color=(0.1, 1.0, 0.35), energy=1500, size=0.2, target=(-2.6, 3.0, 1.2), spot=30)
     k.camera(tuple(camp), (1.4, 8.5, 3.4), lens=24, roll=-8)
     k.post(bloom=0.9, bloom_threshold=0.8, contrast=12, saturation=1.25, vignette=0.4, mist=(10, 40, (0.0, 0.03, 0.02), 0.4))

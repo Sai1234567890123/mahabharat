@@ -17,9 +17,7 @@ CHECKLIST = [
     dict(item="Centered eye-level symmetrical medium-close-up", src="camera_plan", cam=dict(lens_min=38, z_min=1.1, z_max=1.7, pitch_min=-5, pitch_max=8)),
     dict(item="Nocturnal contrast: neon cyan-violet talisman glow vs crimson lanterns and wet slate shadows", src="lighting / palette", visual=True),
 ]
-VISUAL = {
-    5: "pending: ready for L4 render",
-}
+VISUAL = {5: 'partial: neon cyan aura and white-cyan talisman glow dominate, but violet is missing, the crimson lanterns are only faint red edge lines, the halo rings wash over the figure and no wet slate shadows read'}
 
 
 def build(k):

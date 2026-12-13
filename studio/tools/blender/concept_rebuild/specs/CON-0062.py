@@ -17,7 +17,7 @@ CHECKLIST = [
 ]
 TARGET_CELL = (0, 2)
 VISUAL = {
-    5: "pending: ready for L4 render",
+    5: 'partial: brass kalash and gold thali rim show soft specular highlights, but the light is flat pastel pink-white, the divan reads salmon not crimson brocade and the takia is a plain white cylinder, so warm palace intimacy is weak',
 }
 
 

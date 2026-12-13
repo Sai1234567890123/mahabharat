@@ -19,7 +19,7 @@ CHECKLIST = [
     dict(item="Ethereal cosmic violet/magenta nebula glow vs warm saffron-gold and electric-blue rim", src="lighting_plan / palette", visual=True),
 ]
 VISUAL = {
-    6: "pending: ready for L4 render",
+    6: 'partial: violet-magenta and electric-blue nebula masses with a saffron-gold halo behind Krishna and a blue-white one behind Kalki read well; the ground is a pale grey floor and there is little blue rim on the figures',
 }
 
 

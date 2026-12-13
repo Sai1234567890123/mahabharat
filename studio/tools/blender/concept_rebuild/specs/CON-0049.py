@@ -16,8 +16,8 @@ CHECKLIST = [
 ]
 TARGET_CELL = (0, 2)
 VISUAL = {
-    4: "pending: ready for L4 render",
-    5: "pending: ready for L4 render",
+    4: "fail: the harness and medallion read smooth olive-gold, not rough verdigris, and the only firelight is a small orange glow by the helm; no rim glow on the body",
+    5: "fail: the body reads as pale smooth clay/plastic with a red rubber-ring sash, no earthy weight; the crop also cuts off the helm",
 }
 
 

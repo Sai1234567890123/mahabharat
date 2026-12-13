@@ -18,7 +18,7 @@ CHECKLIST = [
     dict(item="Warm golden-hour sunbeams vs deep forest emerald, mossy olive, and teal water", src="lighting / palette", visual=True),
 ]
 VISUAL = {
-    5: "pending: ready for L4 render",
+    5: 'partial: teal pool and green glade read, but the sunbeam renders white not golden and the foliage is bright lime, not deep emerald',
 }
 
 

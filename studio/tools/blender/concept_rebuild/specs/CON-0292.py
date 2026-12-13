@@ -18,7 +18,9 @@ CHECKLIST = [
     dict(item="Extreme wide horizon lens", src="original_shot_description / camera_plan", cam=dict(lens_max=28)),
     dict(item="Desaturated dusty sepia, warm ochre haze, and dark umber storm clouds with diffused backlight", src="lighting_plan", visual=True),
 ]
-VISUAL = {5: "pending: ready for L4 render"}
+VISUAL = {
+    5: 'partial: desaturated sepia and ochre haze with diffused backlight match, but the storm cloud is a flat mid grey-brown slab, not dark umber',
+}
 
 
 def build(k):

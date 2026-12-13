@@ -15,7 +15,10 @@ CHECKLIST = [
     dict(item="Moody chiaroscuro with pale teal sky break and blood-crimson battle rim light", src="lighting", visual=True),
     dict(item="Tactile mixed-media dark-fantasy painterly look", src="style / palette", visual=True),
 ]
-VISUAL = {5: "pending: ready for L4 render", 6: "pending: ready for L4 render"}
+VISUAL = {
+    5: "partial: deep chiaroscuro with a blood-crimson sky and black silhouettes, but there is no pale teal sky break and the dragon reads as a flat black cut-out shape",
+    6: "partial: flat dark silhouettes over a smooth crimson gradient read as dark-fantasy graphic, but no painterly or mixed-media texture shows",
+}
 
 
 def _swoop_dragon(k, loc, body_m, wing_m):

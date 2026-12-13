@@ -19,7 +19,7 @@ CHECKLIST = [
     dict(item="Low-angle rear-three-quarter heroic stance looking up at the shrine", src="camera_plan", cam=dict(z_max=1.4, pitch_min=8)),
     dict(item="Fiery amber-orange torch rim highlights on shoulders against scorched umber sandstone and charcoal sanctum smoke", src="lighting_plan", visual=True),
 ]
-VISUAL = {6: "pending: ready for L4 render"}
+VISUAL = {6: "partial: amber torch glow rings the steps and the shrine reads scorched umber with a charcoal sanctum; the rear warrior is a black silhouette with only a faint orange rim on the shoulders, and there is no visible smoke"}
 
 
 def build(k):
@@ -32,15 +32,15 @@ def build(k):
     sand_m = k.mat_noise("scorched_sandstone", (0.14, 0.085, 0.05), (0.28, 0.17, 0.1), scale=0.6, rough=0.82, bump=0.7)
     dark_vault = k.mat("sanctum_dark", (0.012, 0.01, 0.012), rough=0.95)
     shr = [
-        k.box("shrine_base", (18.0, 8.0, 2.2), (0, 14.0, 1.1), sand_m),
-        k.box("shrine_steps", (8.0, 4.0, 1.2), (0, 9.5, 0.6), sand_m),
-        k.box("sanctum_vault", (5.5, 4.0, 6.2), (0, 13.5, 4.8), dark_vault),
-        a4.pyramid_roof(k, (0.0, 15.0, 8.0), base=13.5, h=14.0, tiers=9, m=sand_m, name="shrine_roof"),
-        k.spire((-7.2, 12.5, 2.2), h=13.5, r=2.4, m=sand_m, tiers=7, name="shrine_wing_l"),
-        k.spire((7.2, 12.5, 2.2), h=13.5, r=2.4, m=sand_m, tiers=7, name="shrine_wing_r"),
+        k.box("shrine_base", (18.0, 8.0, 2.2), (0, 18.0, 1.1), sand_m),
+        k.box("shrine_steps", (8.0, 4.0, 1.2), (0, 13.5, 0.6), sand_m),
+        k.box("sanctum_vault", (5.5, 4.0, 6.2), (0, 17.5, 4.8), dark_vault),
+        a4.pyramid_roof(k, (0.0, 19.0, 8.0), base=13.5, h=14.0, tiers=9, m=sand_m, name="shrine_roof"),
+        k.spire((-7.2, 16.5, 2.2), h=13.5, r=2.4, m=sand_m, tiers=7, name="shrine_wing_l"),
+        k.spire((7.2, 16.5, 2.2), h=13.5, r=2.4, m=sand_m, tiers=7, name="shrine_wing_r"),
         # colossal carved Shiva / deity relief face above the sanctum doorway
-        k.sphere("deity_relief", 2.2, (0.0, 11.4, 7.2), sand_m, seg=24, scale=(0.95, 0.55, 1.18)),
-        k.cyl("deity_jatamukut", 1.4, 2.6, (0.0, 11.4, 9.2), sand_m, seg=14, r2=0.4),
+        k.sphere("deity_relief", 2.2, (0.0, 15.4, 7.2), sand_m, seg=24, scale=(0.95, 0.55, 1.18)),
+        k.cyl("deity_jatamukut", 1.4, 2.6, (0.0, 15.4, 9.2), sand_m, seg=14, r2=0.4),
     ]
     for o in shr:
         k.tag(o, "shrine")
@@ -48,17 +48,22 @@ def build(k):
     flame_m = k.emission("torch_flame", (1.0, 0.46, 0.06), 14.0)
     iron_m = k.mat("brazier_iron", (0.05, 0.04, 0.04), rough=0.5, metal=0.8)
     tor = []
-    for i, (tx, ty, tz) in enumerate([(-4.2, 8.2, 0.0), (4.2, 8.2, 0.0), (-5.8, 10.5, 2.2), (5.8, 10.5, 2.2)]):
+    for i, (tx, ty, tz) in enumerate([(-4.6, 10.8, 0.0), (4.6, 10.8, 0.0), (-5.8, 14.5, 2.2), (5.8, 14.5, 2.2), (-8.5, 12.8, 0.0), (8.5, 12.8, 0.0), (-2.2, 6.5, 0.0), (2.6, 7.0, 0.0)]):
         tor.append(k.cyl(f"t_stand{i}", 0.22, 1.25, (tx, ty, tz), iron_m, seg=10, r2=0.35))
         tor.append(k.cyl(f"t_flame{i}", 0.26, 0.85, (tx, ty, tz + 1.25), flame_m, seg=10, r2=0.02))
-        k.light("POINT", (tx, ty, tz + 1.9), color=(1.0, 0.48, 0.1), energy=950, size=0.45)
+        L = k.light("POINT", (tx, ty, tz + 1.9), color=(1.0, 0.48, 0.1), energy=1400, size=0.45)
+        L.visible_camera = False
     for o in tor:
         k.tag(o, "torches")
     # full-body rear warrior silhouette in foreground facing the shrine (+Y) holding bow low
     k.hero("arjuna", (-0.65, 1.2, 0.0), 165, "stand", scale=1.06, tag_name="warrior")
     bow_m = k.mat("dark_bow", (0.12, 0.08, 0.04), rough=0.4, metal=0.7)
-    bw = k.bow((-0.15, 1.15, 0.88), h=1.7, m=bow_m, rot=(25, 18, 165), string_m=bow_m, name="low_gandiva")
+    bw = k.bow((-0.15, 1.15, 0.88), h=1.9, m=bow_m, rot=(25, 18, 165), string_m=bow_m, name="low_gandiva")
     k.tag(bw, "bow")
-    k.camera((-1.15, -2.5, 0.98), (0.0, 12.5, 4.8), lens=26)
+    # fierce orange rim on the warrior's back and shoulders from braziers ahead of him (hidden from camera)
+    for lx, lz, e in [(1.4, 2.2, 260), (-1.9, 1.8, 200)]:
+        L = k.light("SPOT", (lx, 3.6, lz), color=(1.0, 0.45, 0.1), energy=e, size=0.3, target=(-0.65, 1.2, 1.4), spot=40)
+        L.visible_camera = False
+    k.camera((-1.3, -2.7, 0.6), (0.0, 16.0, 3.6), lens=26)
     k.post(kuwahara=4, mist=(10, 58, (0.14, 0.07, 0.04), 0.58), bloom=0.65, bloom_threshold=1.0,
            vignette=0.38, contrast=12, saturation=1.12)

@@ -906,3 +906,16 @@ def gear(loc, R=1.0, teeth=24, depth=0.12, thick=0.15, m=None, face_to=None, nam
         d = Vector(face_to) - Vector(loc)
         o.rotation_euler = (0, 0, math.atan2(d.x, -d.y))
     return o
+
+
+# ------------------------------------------------------------------------------------------------- fix pass (13 Dec)
+def _p_seated_gesture(h):
+    """seated (as _p_seated) with the right hand raised in an open explaining gesture, left forearm resting"""
+    from moves import arm
+    _p_seated(h)
+    arm(h, "R", (0.35, -0.3, -0.8), (0.3, -0.7, 0.55), (0.2, -0.5, 0.8))
+    h.fingers("R", 12, spread=10)
+    h.turn("head", "Z", -15)
+
+
+k.POSES["seated_gesture"] = _p_seated_gesture

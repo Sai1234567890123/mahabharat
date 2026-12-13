@@ -16,10 +16,10 @@ CHECKLIST = [
     dict(item="Overcast dust bounce & tactile skin/hide micro-speculars", src="lighting", visual=True),
     dict(item="Raw small-vs-colossal kinetic weight and tension", src="story / vfx", visual=True),
 ]
-TARGET_CELL = (4, 1)
+TARGET_CELL = None
 VISUAL = {
-    5: "pending: ready for L4 render",
-    6: "pending: ready for L4 render",
+    5: "partial: soft overcast bounce, mottled grey hide with bump and a verdigris bronze plate with rivets; reads more like rough stone than pored elephant skin, the rope reads pale and smooth, and the dust is only fine grit (the big haze sphere sits behind the hide)",
+    6: "partial: the hide wall fills the frame past a tightly gripping bracer-armed forearm with a tilted 35 mm view, but no motion blur or shake and the fingers are mostly hidden behind the rope, so the kinetic tension is mild",
 }
 
 
@@ -29,28 +29,32 @@ def build(k):
     k.world_sky(zenith=(0.24, 0.28, 0.33), horizon=(0.56, 0.54, 0.50), ground=(0.22, 0.20, 0.18), strength=0.95)
     k.sun(azimuth=135, elevation=32, color=(0.88, 0.90, 0.94), strength=2.4, angle=8.0)
 
-    # Colossal charging war-elephant shoulder & bronze plate filling right/background
-    hide_m = k.mat_noise("elephant_hide", (0.11, 0.11, 0.12), (0.21, 0.20, 0.19), scale=14.0, rough=0.72, bump=0.85, detail=10.0)
+    # Colossal charging war-elephant shoulder: one huge wrinkled hide wall filling the frame (scale baked, then displaced)
+    from mathutils import Matrix, Vector
+    hide_m = k.mat_noise("elephant_hide", (0.05, 0.05, 0.055), (0.27, 0.25, 0.23), scale=5.0, rough=0.7, bump=1.0, detail=14.0)
     plate_m = a1.bronze_verdigris_mat(k, "elephant_bronze_plate")
-    shoulder = k.sphere("elephant_shoulder", 2.4, (1.65, 1.45, 0.95), hide_m, seg=36, scale=(1.15, 1.35, 1.2))
-    k.displace(shoulder, 0.16, 0.45, seed=52)
-    head_mass = k.sphere("elephant_head_mass", 1.8, (2.4, 2.8, 1.8), hide_m, seg=24, scale=(1.1, 1.2, 1.15))
-    plate = k.box("armor_plate", (0.25, 1.6, 1.4), (0.15, 1.15, 1.95), plate_m, rot=(10, -24, 18))
-    rivets = [k.sphere(f"rivet{i}", 0.045, (0.04, 0.7 + i * 0.25, 2.05 - i * 0.12), plate_m, seg=10) for i in range(4)]
-    for o in [shoulder, head_mass, plate] + rivets:
+    shoulder = k.sphere("elephant_shoulder", 1.0, (0.6, 3.6, 1.0), hide_m, seg=96)
+    shoulder.data.transform(Matrix.Diagonal((4.2, 3.0, 3.6, 1.0)))
+    k.displace(shoulder, 0.14, 0.3, seed=52)
+    plate = k.box("armor_plate", (1.1, 0.07, 0.9), (1.45, 0.62, 1.75), plate_m, rot=(4, 0, -8))
+    rivets = [k.sphere(f"rivet{i}", 0.04, (1.0 + i * 0.3, 0.57, 2.12 - i * 0.03), plate_m, seg=10) for i in range(4)]
+    rivets += [k.sphere(f"rivetb{i}", 0.04, (1.0 + i * 0.3, 0.6, 1.38 - i * 0.03), plate_m, seg=10) for i in range(4)]
+    for o in [shoulder, plate] + rivets:
         k.tag(o, "elephant")
 
-    # Knotted hemp harness rope stretched across the elephant hide
-    rope_m = k.mat_noise("hemp_rope", (0.28, 0.21, 0.13), (0.42, 0.32, 0.20), scale=18.0, rough=0.88, bump=0.7)
-    rope_pts = [(-0.2, 0.4, 0.55), (-0.02, 0.12, 1.15), (0.08, 0.0, 1.48), (0.22, -0.15, 1.95), (0.45, -0.3, 2.65)]
-    rope = k.ribbon("harness_rope", rope_pts, [0.11, 0.11, 0.12, 0.11, 0.10], rope_m, up=(-1, 0, 0))
-    knot = k.torus("rope_knot", 0.085, 0.038, (0.04, 0.04, 1.38), rope_m, rot=(68, 18, 0), seg=24, minor=8)
-    k.tag(rope, "rope"); k.tag(knot, "rope")
+    # Knotted hemp harness rope running down the hide, just proud of the wrinkled surface
+    rope_m = k.mat_noise("hemp_rope", (0.2, 0.13, 0.07), (0.38, 0.27, 0.15), scale=30.0, rough=0.88, bump=0.7)
+    rope_pts = [Vector(p) for p in ((0.32, 0.47, 0.2), (0.3, 0.45, 0.8), (0.3, 0.44, 1.35), (0.33, 0.48, 1.9), (0.4, 0.6, 2.6))]
+    rope = a1._tube(k, rope_pts, [0.05] * 5, rope_m, Vector((0, 1, 0)), "harness_rope", seg=16)
+    knots = [k.torus(f"rope_knot{i}", 0.06, 0.035, (0.3, 0.445, z), rope_m, seg=20, minor=8) for i, z in enumerate((0.95, 1.7))]
+    k.tag(rope, "rope")
+    for o in knots:
+        k.tag(o, "rope")
 
-    # Macro Pandava warrior forearm & hand gripping the rope tightly
+    # Macro Pandava warrior forearm & hand reaching in from lower left and gripping the rope
     skin_m = k.mat_noise("warrior_hand_skin", (0.48, 0.28, 0.18), (0.58, 0.36, 0.24), scale=12.0, rough=0.48, bump=0.25)
     sleeve_m = k.mat("pandava_crimson_armor", (0.52, 0.08, 0.07), rough=0.45, metal=0.25)
-    hand = a1.gripping_hand_arm(k, (-0.12, -0.02, 1.42), skin_m, plate_m, sleeve_m, rot=(14, -8, 12), scale=1.15, name="warrior_grip")
+    hand = a1.gripping_hand_arm(k, (0.1, 0.28, 1.28), skin_m, plate_m, sleeve_m, rot=(0, -19, 40), scale=1.4, name="warrior_grip")
     k.tag(hand, "hand")
 
     # Overcast Kurukshetra dust bounce & flying grit
@@ -59,10 +63,10 @@ def build(k):
     d1 = k.sphere("bg_dust", 1.0, (-2.5, 4.5, 1.5), dust_m, seg=14, scale=(4.5, 2.0, 2.8))
     d1.visible_shadow = False
     k.tag(d1, "dust")
-    k.tag(k.motes((-0.3, 0.5, 1.5), (1.2, 1.2, 0.9), n=55, r=(0.008, 0.02), color=(0.75, 0.70, 0.62), strength=1.5, seed=52, name="grit"), "dust")
+    k.tag(k.motes((0.4, 0.25, 1.4), (1.0, 0.2, 0.8), n=120, r=(0.002, 0.005), color=(0.6, 0.55, 0.48), strength=0.8, seed=52, name="grit"), "dust")
 
-    k.light("AREA", (-1.5, -1.8, 2.4), color=(0.82, 0.86, 0.94), energy=280, size=3.0, target=(0.1, 0.2, 1.42))
-    k.light("AREA", (0.5, -1.5, 0.2), color=(0.75, 0.65, 0.52), energy=180, size=3.0, target=(0.2, 0.4, 1.42))
+    k.light("AREA", (-1.5, -1.8, 2.4), color=(0.82, 0.86, 0.94), energy=280, size=3.0, target=(0.3, 0.45, 1.35))
+    k.light("AREA", (0.5, -1.5, 0.2), color=(0.75, 0.65, 0.52), energy=180, size=3.0, target=(0.3, 0.45, 1.35))
 
-    k.camera((-0.68, -1.12, 1.48), (0.32, 0.65, 1.32), lens=35, roll=-12, dof_target=(0.04, 0.02, 1.40), fstop=2.8)
+    k.camera((-0.25, -0.95, 1.5), (0.55, 0.6, 1.3), lens=35, roll=-12, dof_target=(0.3, 0.44, 1.35), fstop=4.0)
     k.post(mist=(4, 28, (0.55, 0.53, 0.50), 0.35), bloom=0.3, vignette=0.35, contrast=10)

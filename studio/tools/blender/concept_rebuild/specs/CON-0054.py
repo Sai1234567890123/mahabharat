@@ -15,10 +15,12 @@ CHECKLIST = [
     dict(item="Fast Dutch-tilted upward whip-pan camera", src="camera", cam=dict(lens_max=28, pitch_min=24)),
     dict(item="Cool overcast diffused daylight with crisp micro-specular highlights", src="lighting", visual=True),
 ]
-TARGET_CELL = (1, 6)
+TARGET_CELL = None
 VISUAL = {
-    5: "pending: ready for L4 render",
+    5: "partial: cool flat overcast daylight reads, soft shadows on the pillars; micro-specular pore/cloth highlights are not visible at this scale and the frame is low-contrast pale grey",
 }
+# a2 fix pass (13 Dec): warrior moved onto the camera axis at (0.4, 0.2, 3.2) in front of the dust (was hidden, 0.009),
+# dust puffs shrunk. Preview: auto 5/5, gate pass.
 
 
 def whip_streak(h):
@@ -64,12 +66,12 @@ def build(k):
     k.tag(k.join(shards, "stone_shards"), "shards")
 
     # Warrior streaking past the cracking pillar
-    k.hero("arjuna", (0.5, 3.2, 3.5), face=-24, pose_name="whip_streak", tag_name="warrior")
+    k.hero("arjuna", (0.4, 0.2, 3.2), face=-24, pose_name="whip_streak", tag_name="warrior")
 
     # Fracture dust wisps
     dust_m = k.glow_falloff("fracture_dust_m", (0.68, 0.66, 0.62), 0.85, 1.8)
-    for i, (dx, dy, dz, sx) in enumerate(((-1.6, 3.6, 4.6, 3.0), (0.8, 4.8, 5.8, 3.5))):
-        d = k.sphere(f"frac_dust{i}", 1.0, (dx, dy, dz), dust_m, seg=14, scale=(sx, 1.5, 2.0))
+    for i, (dx, dy, dz, sx) in enumerate(((-1.8, 4.0, 4.6, 2.0), (1.2, 5.4, 6.2, 2.4))):
+        d = k.sphere(f"frac_dust{i}", 1.0, (dx, dy, dz), dust_m, seg=14, scale=(sx, 1.1, 1.4))
         d.visible_shadow = False
         k.tag(d, "dust")
 

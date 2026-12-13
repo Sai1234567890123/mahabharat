@@ -14,7 +14,7 @@ CHECKLIST = [
     dict(item="Low-angle heroic dark CG silhouette framing", src="camera", cam=dict(lens_max=35, z_max=1.8, pitch_min=1)),
     dict(item="Heavy chiaroscuro pitting cold cyan fog and wet gunmetal speculars against antique gold mandala glow", src="lighting", visual=True),
 ]
-VISUAL = {6: "pending: ready for L4 render"}
+VISUAL = {6: "pass: strong chiaroscuro, a horned black silhouette against a blazing antique-gold mandala, cyan-teal fog with two pale shafts, dark army ranks and gunmetal pillars; the gold glow dominates and the wet floor shows only a soft gold pool, little cyan specular"}
 
 
 def build(k):
@@ -54,7 +54,7 @@ def build(k):
     k.tag(k.halo((0.0, 6.8, 3.0), 3.1, (1.0, 0.68, 0.18), 8.0, face_to=(0.0, -5.8, 1.25), rings=1, rays=0, name="man_glow"), "gold_mandala")
 
     # Foreground horned warrior silhouette
-    karna = k.hero("karna", (0.0, 0.6, 0.0), 0, "sword_draw", tag_name="warrior", silhouette=gunmetal)
+    karna = k.hero("karna", (0.0, -2.2, 0.0), 0, "sword_draw", tag_name="warrior", silhouette=gunmetal)
     A.slim(karna, 1)
     hw = A.bone_world(karna, "head")
     for sx in (-1, 1):
@@ -63,17 +63,22 @@ def build(k):
 
     # Intimidating dark army formation silhouettes in the cyan mist behind
     army_m = k.silhouette_mat("army_obs", (0.02, 0.03, 0.04))
-    for row_y in (10.5, 13.5, 16.5):
+    src = None
+    for row_y in (8.5, 11.0, 13.5, 16.0):
         for sx in (-1, 1):
-            for col_i in range(4):
-                x = sx * (2.6 + col_i * 1.55)
-                s = k.kit("krk_kaurava_soldier_b", (x, row_y, 0.0), 0, scale=1.02, m=army_m)
+            for col_i in range(6):
+                x = sx * (2.2 + col_i * 1.2)
+                if src is None:
+                    src = s = k.kit("krk_kaurava_soldier_b", (x, row_y, 0.0), 0, scale=1.15, m=army_m)
+                else:
+                    s = k.instance(src, (x, row_y, 0.0), 0, 1.15)
                 k.tag(s, "dark_army")
 
     # Cold cyan skylight volumetric-style shafts
-    for r in k.light_rays((0.0, 14.0, 16.0), (0.0, 4.0, 0.0), n=10, length=20, spread=12, width=(0.6, 1.8),
-                          color=(0.35, 0.85, 1.0), strength=2.4, seed=71):
-        k.tag(r, "cyan_shafts")
+    for sx in (-1, 1):
+        for r in k.light_rays((sx * 4.5, 13.0, 11.0), (sx * 3.2, 9.5, 3.5), n=4, length=7, spread=10, width=(0.3, 0.7),
+                              color=(0.35, 0.85, 1.0), strength=1.6, seed=71 + sx):
+            k.tag(r, "cyan_shafts")
 
     k.light("POINT", (0.0, 5.2, 2.8), (1.0, 0.65, 0.18), 2400, 1.2)
     k.light("AREA", (0.0, 12.0, 10.0), (0.28, 0.82, 1.0), 3200, 6.0, target=(0.0, 6.0, 1.5))

@@ -9,14 +9,15 @@ sys.path.insert(0, os.path.dirname(__file__))
 
 TITLE = "Swayamvara Eyeline: Low-Angle Upward Gaze & Gold Jewelry Study"
 TARGET_CELL = None
+# karna min 0.15: the separately tagged necklaces and crown sit on top of him (karna + jewelry cover ~0.31)
 CHECKLIST = [
-    dict(item="Poised Karna chest-to-crown close-up gazing intently upward", src="original_shot_description / story_purpose", tags=["karna"], min=0.18, where="center"),
+    dict(item="Poised Karna chest-to-crown close-up gazing intently upward", src="original_shot_description / story_purpose", tags=["karna"], min=0.15, where="center"),
     dict(item="Heavy layered gold-coil necklaces and pale-gold sunburst crown", src="lighting_plan", tags=["jewelry"], min=0.025),
     dict(item="Terracotta-saffron palace pavilion arches in daylight behind", src="lighting_plan", tags=["pavilion"], min=0.22),
     dict(item="Slight low-angle upward eyeline framing", src="camera_plan", cam=dict(lens_min=45, pitch_min=6)),
     dict(item="Warm golden-daylight palace pavilion lighting on antique gold jewelry, terracotta arches, and bronze skin", src="lighting_plan", visual=True),
 ]
-VISUAL = {4: "pending: ready for L4 render"}
+VISUAL = {4: "partial: warm golden light on pale-gold crown rays, coil necklaces and bronze skin against terracotta pillars; the gold armour reads pale mint-gold and the gaze is only slightly lifted, not locked upward"}
 
 
 def build(k):
@@ -47,11 +48,16 @@ def build(k):
         k.torus("coil_neck_2", 0.19, 0.022, (0.0, -0.04, face.z - 0.3), gold_m, rot=(66, 0, -8), seg=32, minor=8),
         k.torus("coil_neck_3", 0.23, 0.02, (0.0, -0.05, face.z - 0.36), gold_m, rot=(64, 0, -8), seg=32, minor=8),
         k.torus("sun_crown_band", 0.115, 0.022, (crown_pt.x, crown_pt.y, crown_pt.z - 0.04), gold_m, rot=(-10, 0, 0), seg=32, minor=8),
-        k.disc("sun_crown_fan", 0.18, (crown_pt.x, crown_pt.y + 0.04, crown_pt.z + 0.05), gold_m, rot=(80, 0, 0), seg=24),
     ]
+    # pale-gold sunburst rays fanning up behind the crown (a flat disc read as a giant pale plate)
+    for i in range(11):
+        a = math.radians(-75 + 15 * i)
+        jew.append(k.cyl(f"sun_ray{i}", 0.018, 0.13, (crown_pt.x + math.sin(a) * 0.07, crown_pt.y + 0.03,
+                                                      crown_pt.z - 0.02 + math.cos(a) * 0.05),
+                         gold_m, seg=8, r2=0.002, rot=(0, math.degrees(a), 0)))
     for o in jew:
         k.tag(o, "jewelry")
     k.light("AREA", (-1.1, -1.4, face.z + 0.25), color=(1.0, 0.88, 0.68), energy=120, size=1.2, target=face)
     k.light("AREA", (1.2, -1.1, face.z + 0.15), color=(0.95, 0.82, 0.62), energy=75, size=1.4, target=face)
-    k.camera((0.12, -1.35, face.z - 0.35), (0.0, 0.0, face.z - 0.04), lens=55, dof_target=face, fstop=3.2)
+    k.camera((0.11, -1.2, face.z - 0.33), (0.0, 0.0, face.z - 0.04), lens=55, dof_target=face, fstop=3.2)
     k.post(mist=(6, 32, (0.86, 0.72, 0.56), 0.25), bloom=0.35, bloom_threshold=1.2, vignette=0.28, contrast=8, saturation=1.08)

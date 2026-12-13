@@ -19,7 +19,8 @@ CHECKLIST = [
     dict(item="Pure 2-colour graphic override: gold on crimson-black, no mid-tones", src="lighting", visual=True),
     dict(item="Explosive transformation rush reads at thumbnail size", src="vfx", visual=True),
 ]
-VISUAL = {6: "pass: flat gold silhouette and burst on near-black (the crimson arena crushes to black in the posterize), no mid-tones", 7: "partial: transformation flash reads at thumbnail, with pitch-black debris chunks framing the edges and rubble across the bottom corners"}
+VISUAL = {6: "partial: flat gold silhouette, burst lines and white-gold shards on black with no mid-tones; the crimson arena crushes to pure black, so it is gold-on-black rather than gold-on-crimson",
+          7: "partial: the arms-raised flash with radial burst reads instantly at thumbnail, but the pitch-black foreground debris is invisible against the black ground and only shows where it cuts the burst lines"}
 
 
 def build(k):
@@ -28,7 +29,7 @@ def build(k):
     import _agent2 as A
     k.render_setup(samples=20, style="anime", exposure=0.0)
     k.world_sky(zenith=(0.03, 0.0, 0.005), horizon=(0.12, 0.01, 0.02), ground=(0.02, 0.0, 0.0), strength=1.0)
-    gold = k.emission("gold_flat", (1.0, 0.6, 0.06), 2.2)
+    gold = k.emission("gold_flat", (1.0, 0.6, 0.06), 1.4)
     gold_line = k.emission("gold_line", (1.0, 0.55, 0.05), 1.6)
     core = k.emission("gold_core", (1.0, 0.9, 0.55), 5.0)
     black = k.mat("pitch", (0.005, 0.003, 0.003), rough=1.0, spec=0.0)
@@ -50,11 +51,11 @@ def build(k):
     rnd = random.Random(2)
     c = Vector((0, 7.5, 1.5))
     B = []
-    for i in range(40):
-        a = 2 * math.pi * i / 40 + rnd.uniform(-0.05, 0.05)
+    for i in range(56):
+        a = 2 * math.pi * i / 56 + rnd.uniform(-0.05, 0.05)
         d = Vector((math.cos(a), 0, math.sin(a)))
         r0, r1 = rnd.uniform(2.6, 3.4), rnd.uniform(9, 22)
-        B.append(k.ribbon(f"burst{i}", [c + d * r0, c + d * r1], [rnd.uniform(0.08, 0.25), 0.0], gold_line, up=(0, 1, 0)))
+        B.append(k.ribbon(f"burst{i}", [c + d * r0, c + d * r1], [rnd.uniform(0.18, 0.42), 0.0], gold_line, up=(0, 1, 0)))
     bo = k.join(B, "burst"); bo.visible_shadow = False
     k.tag(bo, "burst")
     ring = k.torus("aura_ring", 2.3, 0.03, (0, 7.2, 1.3), gold_line, rot=(90, 0, 0), seg=96, minor=6)

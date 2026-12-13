@@ -14,10 +14,12 @@ CHECKLIST = [
     dict(item="Medium 35 mm low clearing camera", src="camera", cam=dict(lens_min=28, lens_max=45, z_max=1.4)),
     dict(item="Local warm golden point-light bounce on outstretched palms", src="lighting", visual=True),
 ]
-TARGET_CELL = (2, 7)
+TARGET_CELL = None
 VISUAL = {
-    5: "pending: ready for L4 render",
+    5: "partial: the warm sprite light catches his raised palm, cheek and gold jewellery against the dark green grove; the sprite glow reads as a pale disc and the haze cards show hard horizontal bands; Krishna is the adult rig (no child rig), warm-skinned",
 }
+# a2 fix pass (13 Dec): sprite moved onto the palm (hand_pos + 0.2 m), k.halo disc and the egg mist sphere replaced by
+# a small glow and haze cards, camera closer (hero 0.058 -> 0.091), tree pushed back. Preview: auto 5/5, gate pass.
 
 
 def sprite_reach(h):
@@ -38,35 +40,37 @@ def build(k):
     k.ground(c1=(0.04, 0.06, 0.03), c2=(0.08, 0.12, 0.05), scale=0.6)
 
     # Young Krishna reaching gently toward the hovering messenger sprite
-    k.hero("krishna", (-0.15, 1.8, 0.0), face=12, pose_name="sprite_reach", scale=0.88, tag_name="hero")
+    import _agent2 as a2
+    h = k.hero("krishna", (-0.15, 1.8, 0.0), face=12, pose_name="sprite_reach", scale=0.88, tag_name="hero")
+    hp, _ = a2.hand_pos(h, "R")
 
-    # Tiny luminescent golden messenger sprite + soft halo + firefly motes
-    sx, sy, sz = -0.22, 1.15, 1.24
-    sp_orb = k.sphere("sprite_core", 0.045, (sx, sy, sz), k.emission("sprite_em", (1.0, 0.90, 0.38), 28.0), seg=16)
-    sp_halo = k.halo((sx, sy, sz), 0.22, color=(1.0, 0.85, 0.30), strength=6.0, face_to=(0.35, -1.6, 1.05), rings=1, rays=8, name="sprite_halo")
-    sp_motes = k.motes((sx, sy, sz), (0.45, 0.35, 0.35), n=35, r=(0.008, 0.02), color=(1.0, 0.90, 0.40), strength=14.0, seed=59, name="fireflies")
-    for o in (sp_orb, sp_halo, sp_motes):
+    # Tiny luminescent golden messenger sprite just above the palm + small soft glow + firefly motes
+    # (a2: the k.halo disc rendered as a solid face-on plate in front of him: replaced by a small glow sphere)
+    sx, sy, sz = hp.x, hp.y, hp.z + 0.2
+    sp_orb = k.sphere("sprite_core", 0.05, (sx, sy, sz), k.emission("sprite_em", (1.0, 0.90, 0.38), 6.0), seg=16)
+    sp_glow = k.sphere("sprite_glow", 0.14, (sx, sy, sz), k.glow_falloff("sprite_glow_m", (1.0, 0.82, 0.3), 1.4, 1.6), seg=16)
+    sp_motes = k.motes((sx, sy, sz), (0.45, 0.35, 0.35), n=35, r=(0.008, 0.02), color=(1.0, 0.90, 0.40), strength=3.0, seed=59, name="fireflies")
+    for o in (sp_orb, sp_glow, sp_motes):
         o.visible_shadow = False
         k.tag(o, "sprite")
 
     # Local warm point light bouncing golden warmth onto palm and face
-    k.light("POINT", (sx, sy - 0.05, sz + 0.05), color=(1.0, 0.82, 0.32), energy=55, size=0.08)
+    k.light("POINT", (sx, sy - 0.05, sz), color=(1.0, 0.82, 0.32), energy=25, size=0.08)
 
     # Dark mossy forest foliage & ferns framing edges
     bark = k.mat_noise("moss_bark", (0.06, 0.08, 0.04), (0.12, 0.15, 0.07), scale=3.0, rough=0.9)
     leaf = k.mat("dark_foliage", (0.05, 0.09, 0.03), rough=0.85)
-    tr, ca = k.tree((2.4, 5.5, 0.0), h=8.0, trunk_r=0.75, canopy_r=5.5, bark=bark, leaf=leaf, seed=59, roots=10, name="clearing_tree")
+    tr, ca = k.tree((4.2, 7.0, 0.0), h=8.0, trunk_r=0.75, canopy_r=5.5, bark=bark, leaf=leaf, seed=59, roots=10, name="clearing_tree")
     k.tag(tr, "foliage"); k.tag(ca, "foliage")
     fg_dark = k.silhouette_mat("clearing_fern_sil", (0.02, 0.035, 0.015))
     k.tag(k.fern_card((-1.45, -0.4, -0.2), size=1.8, m=fg_dark, rot=(86, 0, -14), seed=59, name="cl_fern_L"), "foliage")
     k.tag(k.fern_card((1.45, -0.2, -0.2), size=1.9, m=fg_dark, rot=(86, 0, 14), seed=60, name="cl_fern_R"), "foliage")
 
     # Clearing mist & soft dappled sunbeam behind
-    mist_m = k.glow_falloff("clearing_mist_m", (0.48, 0.56, 0.22), 0.75, 1.8)
-    mc = k.sphere("clearing_mist", 1.0, (0.0, 6.5, 1.5), mist_m, seg=14, scale=(6.0, 2.0, 2.2))
-    mc.visible_shadow = False
-    k.tag(mc, "mist")
+    # a2: the mist sphere rendered as a giant flat egg: thin stacked haze cards instead
+    for i, (y, z, w, hgt) in enumerate(((4.5, 0.6, 9, 1.4), (6.5, 1.2, 12, 2.2), (9.0, 1.8, 16, 3.0))):
+        k.tag(a2.haze_card(f"clearing_mist{i}", (0.0, y, z), (w, hgt), color=(0.55, 0.62, 0.25), alpha=0.22, rot=(90, 0, 0)), "mist")
     k.light("SPOT", (3.5, 3.0, 6.0), color=(0.75, 0.88, 0.42), energy=1200, size=0.8, target=(-0.15, 1.8, 1.1), spot=45)
 
-    k.camera((0.35, -1.6, 1.05), (-0.15, 1.8, 1.25), lens=35)
+    k.camera((0.3, -0.9, 1.0), (-0.15, 1.8, 1.05), lens=35)
     k.post(mist=(5, 28, (0.28, 0.36, 0.14), 0.42), bloom=0.95, bloom_threshold=0.82, posterize=10, ink=0.85, vignette=0.4)

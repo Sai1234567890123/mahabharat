@@ -14,7 +14,7 @@ CHECKLIST = [
     dict(item="Elevated dynamic pre-vis blocking angle", src="camera", cam=dict(z_min=1.4, z_max=3.2, pitch_min=-15, pitch_max=0)),
     dict(item="Neutral studio clay lighting on safety-orange hero, crimson proxies, and cool grey blocks", src="lighting", visual=True),
 ]
-VISUAL = {6: "pending: ready for L4 render"}
+VISUAL = {6: "pass: soft neutral clay light, safety-orange hero, crimson proxies with yellow bows and cool grey blocks read cleanly; the yellow proxy sword floats across the hero's chest rather than sitting in his hand"}
 
 
 def build(k):
@@ -69,8 +69,8 @@ def build(k):
     k.light("AREA", (-4.0, -4.0, 7.0), (1.0, 0.98, 0.95), 1600, 6.0, target=(0.0, 3.0, 1.2))
     k.light("AREA", (5.0, 1.0, 5.0), (0.75, 0.85, 1.0), 800, 5.0, target=(0.0, 3.0, 1.2))
 
-    cam = (-2.4, -5.2, 2.1)
-    k.camera(cam, (0.4, 2.5, 1.1), lens=28)
+    cam = (-1.5, -2.0, 2.2)
+    k.camera(cam, (0.2, 3.6, 1.05), lens=28)
 
     # Bottom UE5 Sequencer timeline & waveform UI + top-left WASD prompt card
     bpy.context.view_layer.update()

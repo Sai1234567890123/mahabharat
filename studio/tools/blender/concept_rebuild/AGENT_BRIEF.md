@@ -207,3 +207,15 @@ Per target: id, auto pass x/y, vs_target_cell (and old_vs_reel), one line on wha
 - A long cape between camera and hero hides his legs in the ID pass; keep capes shoulder-length for shots from behind.
 - Anime style: a dark hero against dark-red smoke vanishes in the ID pass; put a bright sky or glow behind him.
 - The JSON's build/render seconds can be wrong after a re-render: check the PNG mtime.
+
+## Traps found fixing #70 / #73 / #75 specs (13 Dec)
+- Specs written by another tool often never ran: `k.grass` given a 3-tuple centre (needs 2), `k.mat_noise(spec=)` (no such arg),
+  unregistered poses ("counsel" needs `_agent5.register_poses2(k)`, "seated" needs `_agent2` imported), old TARGET_CELL tuples (set None).
+- Face-on `k.halo` = solid disc; `glow_falloff` on big planes at 5 = white walls (use ~0.6); `world_sky(glow_size>=0.18)` washes the sky white.
+- A SPOT inside an opaque emissive sphere is blocked. `light.visible_camera = False` hides in-view AREA/POINT/SPOT lights.
+- `_agent4.sage` head centre is loc.z + scale*1.62. `_agent1.open_rays` with apex above a low camera fills the frame.
+- `scene.ray_cast` on displaced `_agent2.cliff_wall` hits the viewport level, metres off the render surface.
+- `_agent2.embers(streak<0.25)` scores ~0 coverage. Tag only the screen/base with the parent tag, not art drawn on it.
+- To lay a long prop in the picture plane use `Vector(dir).to_track_quat("Z","Y")`. Camera-relative cards sized d*18/lens must follow lens changes.
+- Wait for >= 7 GB free before a rigged build when 5 agents run; probe scripts outside build.py skip that wait.
+- `--check-only` passes are not marked stale: after changing scene code, always re-render.

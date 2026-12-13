@@ -14,9 +14,9 @@ CHECKLIST = [
     dict(item="90-degree top-down birds-eye tracking camera", src="camera", cam=dict(lens_max=34, z_min=8.0, pitch_max=-75)),
     dict(item="Canopy rim light & vertiginous vertical scale gap", src="lighting / story", visual=True),
 ]
-TARGET_CELL = (2, 7)
+TARGET_CELL = None
 VISUAL = {
-    5: "pending: ready for L4 render",
+    5: "partial: straight-down view with the hero high over the creature reads, but light is flat bright daylight with no canopy rim, the floor is a uniform lime field and the maw reads as a rounded head with tusks rather than open jaws, so the vertical gap feels small",
 }
 
 
@@ -34,13 +34,13 @@ def build(k):
     k.POSES["vault_leap"] = vault_leap
     k.render_setup(samples=20, style="3d", exposure=0.0)
     k.world_sky(zenith=(0.14, 0.22, 0.12), horizon=(0.32, 0.42, 0.22), ground=(0.06, 0.10, 0.04), strength=0.85)
-    k.sun(azimuth=155, elevation=58, color=(1.0, 0.92, 0.70), strength=3.8)
+    k.sun(azimuth=155, elevation=58, color=(1.0, 0.92, 0.70), strength=2.6)
 
     # Lush jungle forest floor & ferns below
     floor_m = k.mat_noise("jungle_floor", (0.06, 0.10, 0.04), (0.14, 0.22, 0.07), scale=0.8, rough=0.9, bump=0.5)
     fern_m = k.mat("floor_fern_m", (0.12, 0.26, 0.07), rough=0.75)
     k.tag(k.plane("forest_floor", 40, 40, (0, 0, 0), floor_m), "floor")
-    k.tag(k.grass((0, 0, 0), (10, 10), n=3000, h=(0.4, 1.0), m=fern_m, seed=68), "floor")
+    k.tag(k.grass((0, 0), (10, 10), n=3000, h=(0.4, 1.0), m=fern_m, seed=68), "floor")
 
     # Giant tusked Rakshasa maw & lunging claws looking straight upward
     r_skin = k.mat_noise("rakshasa_jungle_skin", (0.08, 0.26, 0.16), (0.16, 0.42, 0.24), scale=3.5, rough=0.58, bump=0.45)
@@ -50,9 +50,9 @@ def build(k):
     k.tag(maw, "maw")
 
     # Agile hero vaulting mid-air cleanly above the jaws + flowing speed-smear sash
-    k.hero("arjuna", (0.0, -0.25, 5.5), face=0, pose_name="vault_leap", tag_name="hero")
+    k.hero("arjuna", (0.0, -0.25, 7.2), face=0, pose_name="vault_leap", tag_name="hero")
     cloth_m = k.glow_falloff("vault_sash_m", (0.96, 0.68, 0.22), 2.4, 1.2)
-    sash = k.ribbon("vault_cloth", [(0.1, -0.2, 5.5), (0.35, -0.9, 5.4), (0.75, -1.7, 5.2)], [0.22, 0.18, 0.06], cloth_m, up=(0, 0, 1))
+    sash = k.ribbon("vault_cloth", [(0.1, -0.2, 7.2), (0.35, -0.9, 7.1), (0.75, -1.7, 6.9)], [0.22, 0.18, 0.06], cloth_m, up=(0, 0, 1))
     sash.visible_shadow = False
     k.tag(sash, "cloth")
 

@@ -19,7 +19,8 @@ CHECKLIST = [
     dict(item="Intense warm key + glowing iris emission against crimson-black", src="lighting / palette", visual=True),
     dict(item="Stylized dark-shaded 3D with additive flare (impact-cut energy)", src="style", visual=True),
 ]
-VISUAL = {5: "pending", 6: "pending"}
+VISUAL = {5: "partial: glowing molten-orange iris with a black pupil and gold catchlights, warm key and crimson-brown surround falling to black at the top; the sclera reads as a large yellow bulb and the skin is a flat red-brown slab, not detailed bronze skin",
+          6: "partial: stylized macro eye with additive gold highlights and bloom, but the embers fall like rain streaks rather than rising sparks, and the lids and brow barely read"}
 
 
 def _almond(w=1.25, up=0.62, lo=0.42, n=40, tilt=0.12):
@@ -59,7 +60,7 @@ def _iris_mat(k, name="iris_m"):
     nt.links.new(wave.outputs["Fac"], mix.inputs[0]); mix.inputs[1].default_value = 0.18
     nt.links.new(mr.outputs["Result"], mix.inputs[2])
     nt.links.new(mix.outputs[0], ramp.inputs["Fac"])
-    em = nt.nodes.new("ShaderNodeEmission"); em.inputs["Strength"].default_value = 7.0
+    em = nt.nodes.new("ShaderNodeEmission"); em.inputs["Strength"].default_value = 2.6
     nt.links.new(ramp.outputs["Color"], em.inputs["Color"])
     nt.links.new(em.outputs[0], out.inputs["Surface"])
     return m
@@ -74,7 +75,7 @@ def build(k):
     k.render_setup(samples=20, style="3d", exposure=0.0)
     k.world_sky(zenith=(0.02, 0.0, 0.004), horizon=(0.09, 0.005, 0.012), ground=(0.02, 0.0, 0.0), strength=1.0)
     # eyeball (sclera), iris, pupil, cornea
-    sclera = k.mat("sclera", (0.75, 0.62, 0.5), rough=0.25)
+    sclera = k.mat("sclera", (0.55, 0.42, 0.32), rough=0.3)
     ball = k.sphere("eyeball", 1.5, (0, 0, 0), sclera, seg=48)
     k.tag(ball, "eye")
     iris = k.disc("iris", 0.62, (0, -1.505, 0.05), _iris_mat(k), rot=(90, 0, 0), seg=64)
@@ -92,10 +93,13 @@ def build(k):
     k.tag(k.ribbon("reflect", [Vector((-0.42, -1.78, 0.32)), Vector((-0.1, -1.79, 0.46)), Vector((0.28, -1.78, 0.36))],
                    [0.05, 0.09, 0.03], gold_hi, up=(0, 1, 0)), "iris")
     k.tag(k.sphere("catch2", 0.06, (0.26, -1.8, -0.18), gold_hi, seg=10), "iris")
+    # eyeball brought forward so it fills the almond opening (it sat 1.5 deep and showed the black socket); the glass
+    # cornea renders as a dark lens at preview samples, so it is hidden from render
     for o in (ball, iris, pupil, limbal, cornea):
-        o.location.y += 0.36
+        o.location.y -= 0.10
     for o in [o for o in bpy.context.scene.objects if o.name in ("reflect", "catch2")]:
-        o.location.y += 0.36
+        o.location.y -= 0.10
+    cornea.hide_render = True
     # socket behind the lid opening, skin slab with an almond opening cut through it
     k.sphere("socket", 2.2, (0, 0.9, 0), k.mat("socket_m", (0.05, 0.015, 0.01), rough=0.8), seg=24)
     skin = k.mat_noise("skin", (0.22, 0.09, 0.04), (0.14, 0.055, 0.025), scale=3.0, rough=0.45, bump=0.25)
@@ -130,10 +134,10 @@ def build(k):
     k.tag(k.ribbon("brow", brow, [0.18, 0.32, 0.36, 0.3, 0.12], ink, up=(0, 1, 0)), "face")
     k.tag(k.box("brow_ridge", (4.6, 0.5, 0.5), (-0.1, -1.05, 1.2), lid, rot=(0, -6, 0)), "face")
     # golden aura embers rising across the lens, crimson rim from behind
-    k.tag(A.embers((0, -2.4, 0), (2.2, 0.6, 1.3), n=35, color=(1.0, 0.45, 0.08), strength=30, seed=5, streak=0.07, dirn=(0.3, 0, 1),
+    k.tag(A.embers((0, -2.4, 0), (2.2, 0.6, 1.3), n=90, color=(1.0, 0.45, 0.08), strength=4, seed=5, streak=0.25, dirn=(0.3, 0, 1),
                    name="embers"), "embers")
-    k.light("AREA", (-1.5, -6, -3.0), color=(1.0, 0.68, 0.25), energy=380, size=2.0, target=(0, -1, 0.2))
+    k.light("AREA", (-1.5, -6, -3.0), color=(1.0, 0.68, 0.25), energy=700, size=3.0, target=(0, -1.5, 0.2))
     k.light("AREA", (3.5, 1.5, 2.5), color=(1.0, 0.08, 0.06), energy=500, size=2.0, target=(0, -1, 0.5))
     k.light("POINT", (0, -3.5, 0.6), color=(1.0, 0.75, 0.35), energy=40, size=0.2)
-    k.camera((0.15, -16.0, 0.15), (0, -1.4, 0.15), lens=135, roll=3)
-    k.post(bloom=0.6, bloom_threshold=1.0, contrast=12, saturation=1.2, vignette=0.45)
+    k.camera((0.15, -13.6, 0.15), (0, -1.5, 0.15), lens=135, roll=3)
+    k.post(bloom=0.4, bloom_threshold=1.2, contrast=12, saturation=1.2, vignette=0.45)

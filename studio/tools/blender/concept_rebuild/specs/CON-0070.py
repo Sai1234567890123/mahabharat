@@ -11,13 +11,13 @@ CHECKLIST = [
     dict(item="Hero crouched inside the layered 2D FX card field", src="description", tags=["hero"], min=0.05, where="center"),
     dict(item="Multi-depth angled 2D emissive lightning & energy FX cards", src="description / assets", tags=["fxcards"], min=0.04),
     dict(item="Drifting 2D spark & ember cards across foreground and background", src="animation / vfx", tags=["sparks"], min=0.01),
-    dict(item="Dark stone courtyard grounding the FX layers", src="set", tags=["courtyard"], min=0.20),
+    dict(item="Dark stone courtyard grounding the FX layers", src="description", tags=["courtyard"], min=0.20),
     dict(item="Multi-depth medium-wide camera revealing plane layering", src="camera", cam=dict(lens_min=24, lens_max=42)),
     dict(item="Electric emerald-green emissive cards casting bounce light in dark scene", src="lighting / style", visual=True),
 ]
-TARGET_CELL = (1, 6)
+TARGET_CELL = None
 VISUAL = {
-    5: "pending: ready for L4 render",
+    5: "partial: emerald bolts, spark cards and green bounce light on the crouched hero read; but the whole frame is a bright mint-green wash instead of a dark night lit by the cards, and the aura cards show as flat green panels",
 }
 
 
@@ -39,7 +39,7 @@ def build(k):
     # Multi-depth 2D angled emissive lightning & blast cards (sim-free 2D FX card workflow)
     em_green = k.emission("fx_card_green", (0.20, 1.0, 0.45), 24.0)
     em_pale = k.emission("fx_card_core", (0.82, 1.0, 0.88), 28.0)
-    card_glow = k.glow_falloff("fx_card_glow", (0.18, 0.96, 0.42), 5.0, 1.4)
+    card_glow = k.glow_falloff("fx_card_glow", (0.18, 0.96, 0.42), 0.6, 2.0)  # 5.0 turned the cards into white walls
 
     cards = []
     # Foreground, midground, and background depth cards
@@ -60,10 +60,10 @@ def build(k):
     # Drifting 2D ember/spark cards across depth layers
     rnd = random.Random(70)
     sparks = []
-    for i in range(42):
+    for i in range(80):
         sx, sy, sz = rnd.uniform(-3.2, 3.2), rnd.uniform(0.2, 7.5), rnd.uniform(0.2, 3.6)
         p = k.ribbon(f"spark_card{i}", [(sx, sy, sz), (sx + rnd.uniform(-0.15, 0.15), sy, sz + rnd.uniform(0.1, 0.25))],
-                     [0.035, 0.005], em_green if i % 3 else em_pale, up=(0, -1, 0))
+                     [0.08, 0.02], em_green if i % 3 else em_pale, up=(0, -1, 0))
         p.visible_shadow = False
         sparks.append(p)
     k.tag(k.join(sparks, "ember_cards"), "sparks")
@@ -73,5 +73,5 @@ def build(k):
     k.light("POINT", (1.4, 1.4, 2.0), color=(0.25, 1.0, 0.50), energy=900, size=0.5)
     k.light("POINT", (0.0, 5.5, 3.2), color=(0.18, 0.95, 0.42), energy=1800, size=1.2)
 
-    k.camera((0.55, -4.5, 1.35), (0.0, 3.0, 1.50), lens=32)
+    k.camera((0.4, -1.9, 0.9), (0.0, 2.5, 1.15), lens=32)
     k.post(mist=(8, 36, (0.03, 0.14, 0.08), 0.42), bloom=1.0, bloom_threshold=0.80, vignette=0.4, contrast=12)

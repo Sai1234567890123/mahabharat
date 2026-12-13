@@ -15,11 +15,9 @@ CHECKLIST = [
     dict(item="Deep navy ambient with pale blue dawn moonlight backlight", src="lighting", visual=True),
     dict(item="Epic solitude and post-battle threshold vigil", src="story / vfx", visual=True),
 ]
-TARGET_CELL = (1, 0)
-VISUAL = {
-    4: "pending: ready for L4 render",
-    5: "pending: ready for L4 render",
-}
+TARGET_CELL = None
+VISUAL = {4: "pass: deep navy bastions and a pale-blue moon glow backlighting the gate opening",
+          5: "partial: a lone blade-raised silhouette framed by the shattered gate reads as a solitary vigil; the ground smoke is faint and the broken doors read as plain slabs"}
 
 
 def vigil_blade(h):
@@ -45,7 +43,7 @@ def build(k):
     gate_parts = [
         k.box("bastion_L", (7.0, 3.2, 11.0), (-6.2, 10.5, 5.5), stone),
         k.box("bastion_R", (7.0, 3.2, 11.0), (6.2, 10.5, 5.5), stone),
-        k.box("gate_lintel", (10.0, 2.2, 1.4), (0.0, 10.5, 9.5), stone, rot=(0, -3, 0)),
+        k.box("gate_lintel", (10.0, 2.2, 1.4), (0.0, 10.5, 7.0), stone, rot=(0, -3, 0)),
         k.box("threshold_mound", (6.5, 3.8, 0.9), (0.0, 11.0, 0.45), stone),
         # Broken heavy wooden gate doors & splintered beams leaning inside jambs
         k.box("door_L", (2.1, 0.28, 6.2), (-2.3, 10.0, 3.1), wood, rot=(0, 8, -22)),
@@ -62,18 +60,24 @@ def build(k):
 
     # Solitary survivor silhouetted atop threshold raising blade
     sil = k.silhouette_mat("survivor_sil", (0.008, 0.012, 0.022))
-    k.hero("karna", (0.0, 11.0, 0.90), face=0, pose_name="vigil_blade", silhouette=sil, tag_name="survivor")
-    k.tag(k.sword((-0.44, 10.9, 2.65), length=1.15, m=sil, rot=(-12, 18, 0), name="vigil_sword"), "survivor")
+    k.hero("karna", (0.0, 9.8, 0.90), face=0, pose_name="vigil_blade", silhouette=sil, tag_name="survivor")
+    k.tag(k.sword((-0.44, 9.7, 2.65), length=1.15, m=sil, rot=(-12, 18, 0), name="vigil_sword"), "survivor")
 
     # Pale blue dawn moonlight & smoking ground mist drifting through gate
     glow_disk = k.glow_falloff("dawn_moon_glow", (0.42, 0.80, 1.0), 4.5, 1.4)
     gd = k.disc("moon_aura", 3.6, (0.0, 15.0, 2.8), glow_disk, rot=(90, 0, 0))
     gd.visible_shadow = False
     k.tag(gd, "mist")
-    for o in a1.open_rays(k, (0.0, 15.5, 2.8), (0.0, -3.0, 1.5), n=12, length=20.0, spread=22.0, width=(0.4, 2.2),
-                          color=(0.35, 0.72, 1.0), strength=0.85, seed=56, name="gate_mist_rays"):
-        k.tag(o, "mist")
+    # low smoking ground mist: flat glow sheets kept below the survivor's feet line (rays aimed at the camera blew out)
+    mist_m = k.glow_falloff("ground_mist_m", (0.35, 0.6, 0.85), 1.3, 1.5)
+    for i in range(7):
+        mp = k.plane(f"ground_mist{i}", rnd.uniform(5, 9), rnd.uniform(2.5, 4.5),
+                     (rnd.uniform(-3, 3), rnd.uniform(3.5, 12.5), 0.12 + 0.07 * i), mist_m, rot=(0, 0, rnd.uniform(-20, 20)))
+        mp.visible_shadow = False
+        k.tag(mp, "mist")
 
     k.light("SPOT", (0.0, 15.5, 2.8), color=(0.40, 0.78, 1.0), energy=1.1e4, size=1.2, target=(0.0, 10.5, 2.4), spot=58)
-    k.camera((0.0, -4.5, 1.35), (0.0, 10.5, 3.9), lens=26)
+    # faint navy fill so the shattered bastions read in deep navy instead of pure black
+    k.light("AREA", (0.0, 1.0, 6.0), color=(0.25, 0.4, 0.8), energy=900, size=8.0, target=(0.0, 10.0, 3.5))
+    k.camera((0.0, 0.8, 0.95), (0.0, 10.5, 3.4), lens=32)
     k.post(mist=(10, 48, (0.05, 0.16, 0.30), 0.48), bloom=0.95, bloom_threshold=0.82, vignette=0.45, contrast=12)

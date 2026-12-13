@@ -14,16 +14,16 @@ CHECKLIST = [
     dict(item="90-degree downward tracking camera", src="camera", cam=dict(lens_max=28, z_min=20.0, pitch_max=-75)),
     dict(item="Cool overcast diffused daylight with dizzying altitude scale", src="lighting / story", visual=True),
 ]
-TARGET_CELL = (0, 0)
+TARGET_CELL = None
 VISUAL = {
-    5: "pending: ready for L4 render",
+    5: "partial: cool diffused daylight over warm sandstone ledges, the warrior seen from above falling past the cornices toward hazy rooftops; the drop reads only ~30 m because the cornices crowd the top of frame, there is no radial blur, and the mist is a soft blue-grey bank rather than a deep valley fog",
 }
 
 
 def plunge_dive(h):
     """High-speed head-first plunge pose falling downward along -Z."""
     import moves
-    h.turn("torso", "X", 155)
+    h.turn("torso", "X", 125)
     h.turn("head", "X", -35)
     moves.arm(h, "L", (0.55, -0.2, -0.7), (0.65, -0.3, -0.6), (0.7, -0.35, -0.55))
     moves.arm(h, "R", (0.55, -0.2, -0.7), (0.65, -0.3, -0.6), (0.7, -0.35, -0.55))
@@ -38,8 +38,8 @@ def build(k):
     k.ground(c1=(0.18, 0.20, 0.22), c2=(0.26, 0.28, 0.30), scale=0.4)
 
     # High sandstone citadel fort tower dropping vertically down to the courtyard
-    sand = k.mat_noise("citadel_sandstone", (0.28, 0.23, 0.18), (0.44, 0.36, 0.28), scale=2.5, rough=0.84, bump=0.65)
-    trim = k.mat_noise("citadel_trim", (0.20, 0.17, 0.14), (0.32, 0.26, 0.21), scale=3.5, rough=0.80, bump=0.55)
+    sand = k.mat_noise("citadel_sandstone", (0.4, 0.27, 0.15), (0.6, 0.43, 0.27), scale=2.5, rough=0.84, bump=0.65)
+    trim = k.mat_noise("citadel_trim", (0.3, 0.2, 0.12), (0.46, 0.33, 0.21), scale=3.5, rough=0.80, bump=0.55)
     tower_parts = [
         k.box("citadel_wall", (14.0, 8.0, 34.0), (0.0, 6.2, 17.0), sand),
         k.box("citadel_bastion_l", (5.0, 5.0, 35.0), (-5.5, 4.0, 17.5), trim),
@@ -54,14 +54,14 @@ def build(k):
         k.tag(o, "tower")
 
     # Plunging warrior mid-dive beside the sheer rampart wall
-    k.hero("arjuna", (0.0, -0.35, 22.8), face=0, pose_name="plunge_dive", tag_name="warrior")
+    k.hero("arjuna", (0.0, -0.9, 27.2), face=0, pose_name="plunge_dive", tag_name="warrior")
 
     # City rooftops far below at z=0
     k.tag(k.city_blocks((0, -10), (28, 22), n=120, h=(2.5, 6.5), m=sand, seed=53, avoid=[(0, 6, 9)]), "city")
 
     # Cool valley mist drifting across the drop
-    mist_m = k.glow_falloff("plunge_mist_m", (0.72, 0.78, 0.85), 0.85, 1.7)
-    for i, (mx, my, mz, sx) in enumerate(((-4, -4, 7, 12), (5, -6, 10, 14), (0, -2, 3, 20))):
+    mist_m = k.glow_falloff("plunge_mist_m", (0.72, 0.78, 0.85), 0.22, 2.2)
+    for i, (mx, my, mz, sx) in enumerate(((-6, -7, 5, 10), (7, -8, 7, 9), (0, -12, 2.5, 16))):
         c = k.sphere(f"plunge_mist{i}", 1.0, (mx, my, mz), mist_m, seg=14, scale=(sx, 6.0, 2.5))
         c.visible_shadow = False
         k.tag(c, "mist")

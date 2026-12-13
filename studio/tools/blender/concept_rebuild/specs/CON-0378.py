@@ -13,7 +13,7 @@ CHECKLIST = [
     dict(item="Front-three-quarter character turntable showcase framing", src="camera", cam=dict(z_min=0.9, z_max=2.0, pitch_min=-10, pitch_max=4)),
     dict(item="Studio MatCap/Workbench grey-crimson WIP shading contrasted with vivid violet-purple cel-shaded look", src="lighting", visual=True),
 ]
-VISUAL = {5: "pending: ready for L4 render"}
+VISUAL = {5: "pass: grey clay brute with crimson plates and gold wire ring in studio light beside a vivid violet and white cel-shaded fighter, in a dark viewport with header and dope-sheet bars; the beak visor is small and the turntable floor bands under posterize"}
 
 
 def build(k):
@@ -74,7 +74,7 @@ def build(k):
     k.light("AREA", (-2.5, -3.0, 4.5), (1.0, 0.98, 0.96), 1100, 4.0, target=(0.0, 1.5, 1.0))
     k.light("AREA", (2.8, 2.5, 3.5), (0.78, 0.84, 1.0), 650, 3.5, target=(0.0, 1.5, 1.0))
 
-    cam = (0.0, -5.4, 1.35)
+    cam = (0.0, -3.9, 1.3)
     k.camera(cam, (0.0, 1.5, 1.05), lens=36)
 
     # Dark Blender viewport header & Dope Sheet timeline bar

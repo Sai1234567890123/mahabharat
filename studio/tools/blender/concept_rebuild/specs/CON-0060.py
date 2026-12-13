@@ -15,9 +15,9 @@ CHECKLIST = [
     dict(item="Wide-medium multiplane parallax camera", src="camera", cam=dict(lens_min=24, lens_max=40)),
     dict(item="Storybook multiplane depth separation & burgundy/violet/gold palette", src="lighting / style", visual=True),
 ]
-TARGET_CELL = (1, 4)
+TARGET_CELL = None
 VISUAL = {
-    5: "pending: ready for L4 render",
+    5: "partial: clear three-plane depth (fern cards framing the edges, a lit hero on a mossy clearing in a crisp diagonal gold beam, dark misty trunks and canopy behind); the foreground ferns glow too bright a crimson instead of dark burgundy silhouettes, violet flowers barely show, and the backdrop is near-black rather than a misty painted gradient",
 }
 
 
@@ -28,23 +28,23 @@ def build(k):
     k.ground(c1=(0.06, 0.09, 0.035), c2=(0.14, 0.19, 0.07), scale=0.5)
 
     # Layer 1 (FG): Dark burgundy fern cards & violet wildflowers flanking edges
-    fg_burg = k.silhouette_mat("mp_burg_fern", (0.12, 0.02, 0.04))
+    fg_burg = k.emission("mp_burg_fern", (0.22, 0.02, 0.05), 0.6)
     fg_viol = k.mat("mp_violet_flower", (0.56, 0.18, 0.78), rough=0.65, emit=(0.35, 0.10, 0.50), emit_strength=0.6)
-    k.tag(k.fern_card((-2.5, -2.0, -0.3), size=3.3, m=fg_burg, rot=(86, 0, -12), seed=60, name="mp_fern_L"), "fg_foliage")
-    k.tag(k.fern_card((2.5, -1.8, -0.3), size=3.1, m=fg_burg, rot=(86, 0, 12), seed=61, name="mp_fern_R"), "fg_foliage")
+    k.tag(k.fern_card((-1.35, -2.9, -0.2), size=3.0, m=fg_burg, rot=(0, 0, -12), seed=60, name="mp_fern_L"), "fg_foliage")
+    k.tag(k.fern_card((1.35, -2.8, -0.2), size=2.9, m=fg_burg, rot=(0, 0, 12), seed=61, name="mp_fern_R"), "fg_foliage")
     rnd = random.Random(60)
     for i in range(12):
-        fx = rnd.choice((-1, 1)) * rnd.uniform(1.3, 2.8)
-        k.tag(k.sphere(f"violet_fl{i}", rnd.uniform(0.08, 0.14), (fx, -1.6 + rnd.uniform(-0.3, 0.4), rnd.uniform(0.15, 0.85)),
+        fx = rnd.choice((-1, 1)) * rnd.uniform(0.9, 1.6)
+        k.tag(k.sphere(f"violet_fl{i}", rnd.uniform(0.08, 0.14), (fx, -2.6 + rnd.uniform(-0.3, 0.4), rnd.uniform(0.55, 1.0)),
                        fg_viol, seg=8), "fg_foliage")
 
     # Layer 2 (MG): Hero & mossy grove stone bathed in crisp diagonal sunbeam
     moss_m = k.mat_noise("mp_moss_rock", (0.14, 0.22, 0.08), (0.30, 0.40, 0.12), scale=3.0, rough=0.85, bump=0.5)
     k.tag(k.sphere("mg_moss_mound", 1.4, (0.9, 4.4, 0.2), moss_m, seg=14, scale=(1.3, 1.0, 0.85)), "bg_layers")
-    k.hero("arjuna", (-0.1, 4.0, 0.0), face=-18, pose_name="stand", tag_name="hero")
+    k.hero("arjuna", (-0.1, 1.5, 0.0), face=-18, pose_name="stand", tag_name="hero")
 
-    for o in a1.open_rays(k, (5.5, 4.0, 8.2), (-1.4, 4.0, 0.0), n=10, length=12.5, spread=9.0, width=(0.45, 2.0),
-                          color=(0.98, 0.94, 0.38), strength=1.1, seed=60, name="mp_beam"):
+    for o in a1.open_rays(k, (6.0, 6.5, 9.0), (-1.6, 4.6, 0.0), n=8, length=12.5, spread=5.0, width=(0.15, 0.42),
+                          color=(0.98, 0.94, 0.38), strength=0.9, seed=60, name="mp_beam"):
         k.tag(o, "sunbeam")
 
     # Layer 3 (BG): 2.5D layered painted canopy & misty forest silhouette planes in depth
@@ -56,6 +56,6 @@ def build(k):
                     seed=60, roots=18, name="mp_banyan")
     k.tag(tr, "bg_layers"); k.tag(ca, "bg_layers")
 
-    k.light("SPOT", (5.5, 4.0, 8.2), color=(1.0, 0.94, 0.45), energy=8000, size=0.6, target=(0.0, 4.0, 0.8), spot=36)
-    k.camera((0.0, -5.5, 1.45), (0.0, 5.5, 1.9), lens=32)
+    k.light("SPOT", (4.0, -1.5, 8.0), color=(1.0, 0.94, 0.45), energy=8000, size=0.6, target=(-0.1, 1.5, 0.9), spot=30)
+    k.camera((0.0, -4.6, 1.3), (0.0, 5.5, 1.8), lens=32)
     k.post(mist=(8, 36, (0.50, 0.58, 0.22), 0.52), bloom=0.75, bloom_threshold=0.85, posterize=10, ink=0.85, vignette=0.35)

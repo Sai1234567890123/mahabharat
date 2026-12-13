@@ -5,8 +5,9 @@ import math
 
 TITLE = "Pre-production studio desk: tilted pen-display with 2D comic chariot animatic"
 TARGET_CELL = None
+# tablet_screen min 0.10 (was 0.14): the comic art drawn on the screen is tagged comic_art, so it no longer counts here
 CHECKLIST = [
-    dict(item="Tilted digital pen-display monitor centered on the studio desk", src="description / camera", tags=["tablet_screen"], min=0.14, where="center"),
+    dict(item="Tilted digital pen-display monitor centered on the studio desk", src="description / camera", tags=["tablet_screen"], min=0.10, where="center"),
     dict(item="Vibrant flat-shaded 2D comic-book chariot panel rendered on the screen", src="palette / description", tags=["comic_art"], min=0.06),
     dict(item="Storyboard grid cards and character turnaround sheets on the desk", src="description", tags=["storyboards"], min=0.05),
     dict(item="Neutral grey-white studio desk and backdrop wall", src="palette / lighting", tags=["desk_set"], min=0.22),
@@ -14,7 +15,7 @@ CHECKLIST = [
     dict(item="Over-the-shoulder angled studio desk framing", src="camera", cam=dict(z_min=1.0, z_max=2.2, pitch_min=-18, pitch_max=-2)),
     dict(item="Natural overcast studio daylight illuminating neutral greys against vibrant comic yellow, pink, and cyan", src="lighting", visual=True),
 ]
-VISUAL = {6: "pending: ready for L4 render"}
+VISUAL = {6: "partial: flat overcast grey-white studio light reads; the comic panel colours (yellow, pink, cyan, red) come out pastel under the bright grey grade, the chariots are plain blocks, and the artist is the crowned arjuna rig in pale grey"}
 
 
 def build(k):
@@ -49,16 +50,25 @@ def build(k):
     cy_bg = k.plane("comic_bg", 1.18, 0.68, (0.24, 0.84, 1.05),
                     A.gradient_emit("comic_grad", (1.0, 0.86, 0.12), (0.14, 0.88, 0.96), 1.8, axis="Y", lo=-0.34, hi=0.34),
                     rot=(62, 0, -8))
-    pink_slash = k.box("vs_pink", (0.55, 0.02, 0.56), (0.48, 0.83, 1.05), k.emission("c_pink", (0.98, 0.18, 0.56), 1.8), rot=(-28, 0, -8))
-    red_ch = k.box("c_ratha1", (0.28, 0.03, 0.20), (-0.02, 0.80, 0.98), k.emission("c_red", (0.95, 0.12, 0.12), 1.8), rot=(-28, 0, -8))
-    cyan_ch = k.box("c_ratha2", (0.28, 0.03, 0.20), (0.46, 0.81, 1.02), k.emission("c_cyan", (0.12, 0.92, 1.0), 1.8), rot=(-28, 0, -8))
+    # comic shapes laid on the screen plane in its own local frame (u across, v up the screen, 1.2 cm in front)
+    import bpy
+    bpy.context.view_layer.update()
+    M = cy_bg.matrix_world.copy()
+
+    def on_screen(name, u, v, w, h, m):
+        o = k.box(name, (w, h, 0.01), tuple(M @ __import__("mathutils").Vector((u, v, 0.012))), m, rot=(62, 0, -8))
+        return o
+    comic_parts = [cy_bg,
+                   on_screen("c_ratha1", -0.33, -0.08, 0.42, 0.3, k.emission("c_red", (0.95, 0.12, 0.12), 1.8)),
+                   on_screen("c_ratha2", 0.33, 0.08, 0.42, 0.3, k.emission("c_cyan", (0.05, 0.75, 1.0), 1.8)),
+                   on_screen("vs_pink", 0.0, 0.0, 0.14, 0.66, k.emission("c_pink", (0.98, 0.18, 0.56), 1.8))]
     spd_w = k.emission("c_spd", (1.0, 1.0, 1.0), 2.5)
-    comic_parts = [cy_bg, pink_slash, red_ch, cyan_ch]
     for si in range(6):
-        comic_parts.append(k.box(f"c_line{si}", (0.35, 0.015, 0.015), (0.18, 0.80, 0.88 + si * 0.07), spd_w, rot=(-28, 0, -8)))
+        comic_parts.append(on_screen(f"c_line{si}", -0.3 + (si % 2) * 0.6, -0.28 + si * 0.11, 0.36, 0.02, spd_w))
     for o in comic_parts:
         o.visible_shadow = False
         k.tag(o, "comic_art")
+    k.tag(cy_bg, "tablet_screen")  # the lit screen surface is part of the pen-display; the drawn art stays comic_art
 
     # Storyboard grid cards & turnaround sheets pinned on wall and desk
     paper = A.paper_mat("sb_paper", (0.92, 0.91, 0.88), strength=1.2)
@@ -78,5 +88,5 @@ def build(k):
     A.slim(art, 1)
 
     k.light("AREA", (-1.5, -1.8, 3.2), (0.95, 0.97, 1.0), 650, 3.5, target=(0.2, 0.8, 1.0))
-    k.camera((-1.2, -2.5, 1.55), (0.0, 0.8, 1.0), lens=36)
+    k.camera((-0.9, -1.7, 1.5), (0.15, 0.85, 1.0), lens=36)
     k.post(bloom=0.25, contrast=6, saturation=1.12)

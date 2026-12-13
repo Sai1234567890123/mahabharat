@@ -13,10 +13,12 @@ CHECKLIST = [
     dict(item="Medium 50-85 mm portrait camera with subtle DOF", src="camera", cam=dict(lens_min=50, lens_max=85, dof=True)),
     dict(item="Luminous soft golden window-key wrapping cheek & crown reflection", src="lighting", visual=True),
 ]
-TARGET_CELL = (2, 1)
+TARGET_CELL = None
 VISUAL = {
-    4: "pending: ready for L4 render",
+    4: "partial: warm gold key wraps the crown and shoulder ornaments against a cool slate-blue backdrop with koi motes; the face reads pale grey-white rather than warm peach subsurface",
 }
+# a2 fix pass (13 Dec): never rendered before (empty result); crown re-seated on the head at 0.7 scale (it floated as a
+# bucket above his own crown), key dimmed, camera pulled back. Preview 2: auto 4/4, gate pass.
 
 
 def poised_turn(h):
@@ -40,15 +42,17 @@ def build(k):
     k.tag(k.plane("palace_fl", 20, 20, (0, 0, 0), bg_m), "backdrop")
     k.tag(k.motes((0.0, 2.4, 1.6), (1.4, 0.6, 0.7), n=28, r=(0.015, 0.032), color=(1.0, 0.78, 0.30), strength=4.0, seed=63, name="koi_motes"), "backdrop")
 
-    k.hero("krishna", (0.0, 0.0, 0.0), face=18, pose_name="poised_turn", tag_name="hero")
+    import _agent2 as a2
+    h = k.hero("krishna", (0.0, 0.0, 0.0), face=18, pose_name="poised_turn", tag_name="hero")
+    hz = a2.head_pos(h).z   # a2: crown sat as a big bucket above his own crown: seat it on the head, smaller
     gold_m = k.mat("portrait_gold", (0.98, 0.74, 0.22), rough=0.20, metal=0.95)
     gem_m = k.mat("portrait_gem", (0.86, 0.12, 0.14), rough=0.2)
-    k.tag(a1.kiritamukuta_crown(k, (0.0, -0.02, 1.69), gold_m, gem_m, scale=1.0, name="portrait_crown"), "crown")
+    k.tag(a1.kiritamukuta_crown(k, (0.0, -0.01, hz + 0.24), gold_m, gem_m, scale=0.7, name="portrait_crown"), "crown")
 
     # Luminous diffused golden window side-key wrapping cheek + soft peach fill
-    k.light("AREA", (1.6, -0.85, 1.85), color=(1.0, 0.80, 0.45), energy=340, size=1.6, target=(0.0, 0.0, 1.54))
+    k.light("AREA", (1.6, -0.85, 1.85), color=(1.0, 0.80, 0.45), energy=200, size=1.6, target=(0.0, 0.0, 1.54))
     k.light("AREA", (-1.5, -1.6, 1.65), color=(0.45, 0.65, 0.95), energy=85, size=2.4, target=(0.0, 0.0, 1.54))
     k.light("AREA", (0.0, 1.4, 2.2), color=(1.0, 0.85, 0.55), energy=140, size=1.2, target=(0.0, 0.0, 1.62))
 
-    k.camera((-0.12, -1.75, 1.52), (0.0, 0.0, 1.54), lens=65, dof_target=(0.0, -0.05, 1.58), fstop=2.2)
+    k.camera((-0.12, -2.1, 1.55), (0.0, 0.0, 1.62), lens=65, dof_target=(0.0, -0.05, 1.6), fstop=2.2)
     k.post(kuwahara=4, bloom=0.45, bloom_threshold=0.88, vignette=0.28, saturation=1.08)

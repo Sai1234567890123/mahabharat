@@ -10,12 +10,10 @@ CHECKLIST = [
     dict(item="Crisp paper-white ground of the lower graphic panel", src="palette", tags=["paper"], min=0.15),
     dict(item="Gandiva bow between the brothers", src="assets", tags=["gandiva"], min=0.002),
     dict(item="Eye-level symmetrical profile confrontation", src="camera", cam=dict(lens_min=50, pitch_min=-6, pitch_max=6)),
-    dict(item="Cool ash/graphite cross-hatched light on Arjuna vs dark silhouette laced with golden solar veins on Karna", src="lighting", visual=True),
-    dict(item="Palette: slate-blue sky + pale gold above; paper white, charcoal-slate, obsidian and molten gold below", src="palette", visual=True),
+    dict(item="Cool ash/graphite hatched Arjuna vs obsidian Karna laced with molten-gold solar veins; slate-blue sky + pale gold above, paper white below", src="lighting / palette", visual=True),
 ]
-TARGET_CELL = (5, 3)
-VISUAL = {7: "partial: Arjuna reads cool slate/ash with hatch texture; Karna is dark with glowing gold veins but the posterize lifts him to olive-bronze, not true obsidian",
-          8: "partial: paper white + slate + gold veins below, blue sky + gold-armoured archer above; sky is brighter cerulean than slate, and the reel's band is more saturated blue/cyan"}
+TARGET_CELL = None
+VISUAL = {7: "partial: Arjuna reads cool slate/ash hatching and Karna dark with glowing gold veins on paper white, slate-blue sky with a gold-armoured archer above; posterize lifts Karna to olive-bronze, not true obsidian, and the sky is brighter cerulean than slate"}
 
 
 def build(k):
@@ -41,6 +39,10 @@ def build(k):
     # lights for the busts: cool graphite key on Arjuna (from his front-left), warm gold rim from behind Karna
     k.light("AREA", (-1.8, -2.2, 2.6), (0.7, 0.8, 1.0), 260, 2.0, target=(-0.37, 0, 1.65))
     k.light("AREA", (1.6, 0.9, 2.2), (1.0, 0.65, 0.25), 260, 1.2, target=(0.37, 0, 1.65))
+    # stark black ink band along the foot of the lower graphic (style: black/ochre bottom graphic) with a gold rule
+    band = k.plane("ink_band", 8, 0.44, (0, 0.55, 1.17), k.emission("ink_band_m", (0.012, 0.01, 0.01), 1.0), rot=(90, 0, 0))
+    k.tag(band, "paper")
+    k.plane("band_rule", 8, 0.012, (0, 0.54, 1.395), k.emission("band_rule_m", (1.0, 0.7, 0.25), 3.0), rot=(90, 0, 0))
     # gold hairline between the panels
     k.plane("divider", 8, 0.012, (0, 0.59, 1.8), k.emission("div_m", (1.0, 0.75, 0.3), 3.0), rot=(90, 0, 0))
 
@@ -52,7 +54,8 @@ def build(k):
     tv = k.kit("krk_pandava_archer", (-1.6, 28, -1.5), 25, scale=3.5)
     k.tag(tv, "tv_hero")
     hand = Vector((-0.4, 27.0, 3.0))
-    k.halo(hand, 1.1, (0.45, 0.95, 1.0), 4.0, face_to=cam, rings=1)
+    # thin cyan aura ring (k.halo face-on renders as a solid pale disc)
+    k.torus("bow_aura", 0.9, 0.035, hand, k.emission("aura_m", (0.45, 0.95, 1.0), 2.5), rot=(90, 0, 0), minor=8)
     k.motes(hand, (2.5, 1, 1.2), 50, (0.02, 0.05), (0.6, 1.0, 1.0), 5.0, seed=2)
     k.light("AREA", (6, 18, 9), (1.0, 0.85, 0.6), 4000, 6, target=(-1.6, 28, 3.5))    # pale-gold daylight on armour
     k.light("AREA", (-8, 34, 6), (0.4, 0.8, 1.0), 2500, 6, target=(-1.6, 28, 3.5))    # cyan sky rim

@@ -15,8 +15,10 @@ CHECKLIST = [
     dict(item="Low wide 24 mm behind the soldier line", src="camera", cam=dict(lens_max=26, z_max=2.0, pitch_min=3)),
     dict(item="Golden mist, sepia-umber palette, cel-shaded anime look", src="style / palette", visual=True),
 ]
-TARGET_CELL = (4, 7)
-VISUAL = {6: "pending"}
+TARGET_CELL = None
+VISUAL = {6: "partial: golden mist and sepia-umber palette read, cel posterize + ink look; the fog cards show a hard horizontal edge across mid-frame and Krishna is warm-skinned, not blue"}
+# a2 fix pass (13 Dec): Krishna moved to y 36 and the halo with him (krishna 0.031 -> passes), camera aims a little
+# higher. Preview: auto 6/6, gate pass.
 
 
 def build(k):
@@ -28,10 +30,10 @@ def build(k):
     k.ground(c1=(0.1, 0.06, 0.03), c2=(0.2, 0.13, 0.06), scale=0.5)
     cam_loc = Vector((0.0, -6.0, 1.3))
     # Krishna: towering luminous figure far behind the line, arms opening
-    kr = k.hero("krishna", (0, 46, -1.0), face=0, pose_name="levitate", scale=14.0, tag_name="krishna")
-    k.light("AREA", (0, 30, 20), color=(1.0, 0.8, 0.45), energy=1.5e5, size=12, target=(0, 46, 14))   # soft front glow on him
-    halo_c = Vector((0, 50, 21))
-    h = k.halo(tuple(halo_c), 13, color=(1.0, 0.72, 0.3), strength=10, face_to=tuple(cam_loc), rings=3, rays=24)
+    kr = k.hero("krishna", (0, 36, 0.0), face=0, pose_name="levitate", scale=14.0, tag_name="krishna")
+    k.light("AREA", (0, 30, 20), color=(1.0, 0.8, 0.45), energy=1.5e5, size=12, target=(0, 36, 14))   # soft front glow on him
+    halo_c = Vector((0, 40, 22))
+    h = k.halo(tuple(halo_c), 12, color=(1.0, 0.72, 0.3), strength=10, face_to=tuple(cam_loc), rings=3, rays=24)
     k.tag(h, "halo")
     k.sun(azimuth=180, elevation=14, color=(1.0, 0.72, 0.35), strength=4.0)                         # rear golden backlight
     # fog layers: warm glowing cards stacked in depth, between the line and Krishna
@@ -54,6 +56,6 @@ def build(k):
         f = a1.raised_hands_figure(k, (x, rnd.uniform(0.4, 0.9) if abs(x) < 2 else 2.2, 0), sil, face=180 + rnd.uniform(-10, 10),
                                    h=rnd.uniform(1.7, 1.85), seed=i, name=f"praying{i}")
         k.tag(f, "raised")
-    k.camera(tuple(cam_loc), (0.0, 40.0, 7.5), lens=24)
+    k.camera(tuple(cam_loc), (0.0, 40.0, 8.5), lens=24)
     k.post(mist=(15, 60, (0.85, 0.56, 0.25), 0.5), bloom=0.7, bloom_threshold=0.8, posterize=9, ink=0.9, vignette=0.35,
            saturation=1.1)

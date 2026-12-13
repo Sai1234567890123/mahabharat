@@ -13,7 +13,7 @@ CHECKLIST = [
     dict(item="Eye-level to slight low-angle wildlife telephoto framing", src="camera", cam=dict(lens_min=42, z_min=1.0, z_max=2.0, pitch_min=0, pitch_max=10)),
     dict(item="Diffused overcast monsoon light with white mist behind dark emerald foliage and iridescent plumage", src="lighting", visual=True),
 ]
-VISUAL = {5: "pending: ready for L4 render"}
+VISUAL = {5: "partial: soft overcast light, royal-blue peacock with fanned green-bronze plumage and emerald/lime foliage read; the mist banks are solid pale-grey blobs rather than soft veils and the branch renders pale green, not dark"}
 
 
 def build(k):
@@ -68,6 +68,11 @@ def build(k):
         k.tag(tr, "jungle_trees")
         k.tag(lf, "jungle_trees")
 
+    # foliage clumps inside the telephoto frame: left/right framing bushes and a low hedge behind the bough
+    for nm, c, sp, m, sd in (("fol_left", (-2.3, 3.5, 1.6), (0.5, 0.8, 1.1), emerald, 71),
+                             ("fol_right", (2.4, 4.0, 1.5), (0.5, 0.8, 1.1), lime_leaf, 72),
+                             ("fol_low", (0.0, 4.5, 0.35), (2.6, 0.6, 0.3), emerald, 73)):
+        k.tag(A.blobs(k, nm, c, sp, 14, (0.45, 0.8), m, seed=sd), "jungle_trees")
     # Rolling monsoon white mist cards in upper background
     mist_m = k.mat("monsoon_mist_m", (0.76, 0.82, 0.84), rough=0.95)
     k.tag(A.blobs(k, "mist_upper", (0.0, 16.0, 4.5), (9.0, 3.0, 2.5), 10, (2.2, 4.2), mist_m, seed=67), "monsoon_mist")

@@ -18,7 +18,7 @@ CHECKLIST = [
     dict(item="Grounded eye-level human perspective looking up at the vimana", src="camera_plan", cam=dict(z_max=2.0, pitch_min=5)),
     dict(item="Warm heritage-sepia afternoon sunlight, sun-baked sandstone, turmeric ochre, bronze, and dappled olive shadows", src="lighting_plan", visual=True),
 ]
-VISUAL = {5: "pending: ready for L4 render"}
+VISUAL = {5: "partial: warm sepia sandstone, turmeric and bronze vessels and olive canopies read; light is soft and fairly flat with no clear dappled leaf shadows, and the vimana is a plain stepped mass without carved detail"}
 
 
 def build(k):
@@ -31,19 +31,19 @@ def build(k):
     # towering stepped Dravidian vimana + courtyard walls
     sand_m = k.mat_noise("chola_sandstone", (0.36, 0.26, 0.16), (0.58, 0.44, 0.28), scale=0.6, rough=0.82, bump=0.6)
     vim = [
-        a4.pyramid_roof(k, (0.0, 18.0, 0.0), base=11.0, h=17.5, tiers=11, m=sand_m, name="chola_vimana"),
-        k.box("courtyard_wall_l", (1.2, 22.0, 4.2), (-9.0, 12.0, 2.1), sand_m),
-        k.box("courtyard_wall_r", (1.2, 22.0, 4.2), (9.0, 12.0, 2.1), sand_m),
-        k.pillar((-3.8, 10.5, 0), h=4.2, r=0.35, m=sand_m, bands=4, name="cp_l"),
-        k.pillar((3.8, 10.5, 0), h=4.2, r=0.35, m=sand_m, bands=4, name="cp_r"),
+        a4.pyramid_roof(k, (0.0, 26.0, 0.0), base=14.0, h=19.0, tiers=11, m=sand_m, name="chola_vimana"),
+        k.box("courtyard_wall_l", (1.2, 26.0, 4.2), (-11.0, 16.0, 2.1), sand_m),
+        k.box("courtyard_wall_r", (1.2, 26.0, 4.2), (11.0, 16.0, 2.1), sand_m),
+        k.pillar((-4.5, 17.0, 0), h=4.2, r=0.35, m=sand_m, bands=4, name="cp_l"),
+        k.pillar((4.5, 17.0, 0), h=4.2, r=0.35, m=sand_m, bands=4, name="cp_r"),
     ]
     for o in vim:
         k.tag(o, "vimana")
     # courtyard banyan trees casting dappled shade across the sandstone
     bark_m = k.mat_noise("banyan_bark", (0.14, 0.09, 0.05), (0.24, 0.16, 0.09), scale=2.0, rough=0.9)
     leaf_m = k.mat_noise("olive_foliage", (0.1, 0.18, 0.06), (0.2, 0.28, 0.1), scale=2.0, rough=0.75)
-    t1, c1 = k.tree((-7.2, 5.5, 0), h=10.5, trunk_r=0.75, canopy_r=6.8, bark=bark_m, leaf=leaf_m, seed=296, roots=18, name="cy_tree_l")
-    t2, c2 = k.tree((8.2, 7.5, 0), h=11.0, trunk_r=0.8, canopy_r=7.0, bark=bark_m, leaf=leaf_m, seed=96, roots=14, name="cy_tree_r")
+    t1, c1 = k.tree((-8.5, 9.0, 0), h=9.0, trunk_r=0.7, canopy_r=5.0, bark=bark_m, leaf=leaf_m, seed=296, roots=0, name="cy_tree_l")
+    t2, c2 = k.tree((9.0, 11.0, 0), h=9.5, trunk_r=0.75, canopy_r=5.2, bark=bark_m, leaf=leaf_m, seed=96, roots=0, name="cy_tree_r")
     for o in (t1, c1, t2, c2):
         k.tag(o, "trees")
     # two seated market figures + brass & wicker baskets in lower foreground
@@ -53,14 +53,14 @@ def build(k):
     wicker_m = k.mat_noise("wicker", (0.48, 0.34, 0.16), (0.68, 0.5, 0.25), scale=12.0, rough=0.85, bump=0.4)
     brass_m = k.mat("market_brass", (0.82, 0.6, 0.2), rough=0.25, metal=0.92)
     mkt = [
-        a4.sage(k, (-1.35, 1.4, 0.0), face=-25, seated=True, skin=skin_m, cloth=sari_a, beard=False, look_up=5, palms=False, scale=0.98, name="vendor_a"),
-        a4.sage(k, (1.15, 1.8, 0.0), face=25, seated=True, skin=skin_m, cloth=sari_b, beard=False, look_up=5, palms=False, scale=0.98, name="vendor_b"),
+        a4.sage(k, (-1.05, 1.0, 0.0), face=-25, seated=True, skin=skin_m, cloth=sari_a, beard=False, look_up=5, palms=False, scale=1.1, name="vendor_a"),
+        a4.sage(k, (1.0, 1.2, 0.0), face=25, seated=True, skin=skin_m, cloth=sari_b, beard=False, look_up=5, palms=False, scale=1.1, name="vendor_b"),
     ]
-    for i, (bx, by, br, is_brass) in enumerate([(-0.55, 0.85, 0.28, False), (0.35, 1.05, 0.32, False),
-                                                (-1.95, 0.95, 0.24, True), (1.75, 1.15, 0.22, True)]):
+    for i, (bx, by, br, is_brass) in enumerate([(-0.15, 0.7, 0.3, False), (0.3, 1.5, 0.3, False),
+                                                (-1.75, 0.8, 0.26, True), (1.7, 0.9, 0.24, True)]):
         mkt.append(k.cyl(f"basket{i}", br * 0.8, br * 1.1, (bx, by, 0.0), brass_m if is_brass else wicker_m, seg=14, r2=br * 1.15))
     for o in mkt:
         k.tag(o, "market")
-    k.camera((0.0, -3.6, 1.35), (0.0, 14.0, 5.2), lens=28)
+    k.camera((0.0, -3.6, 1.3), (0.0, 26.0, 4.15), lens=24)
     k.post(mist=(18, 95, (0.78, 0.66, 0.48), 0.42), vignette=0.28, contrast=10, saturation=0.88,
            tint=(1.0, 0.9, 0.74, 0.16))

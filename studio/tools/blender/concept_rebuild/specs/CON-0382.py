@@ -23,7 +23,7 @@ def build(k):
 
     k.render_setup(samples=20, style="photoreal", exposure=0.0)
     k.world_sky(zenith=(0.06, 0.34, 0.86), horizon=(0.62, 0.84, 0.96), ground=(0.14, 0.38, 0.14),
-                strength=1.1, sun_dir=(0.3, 0.9, 0.45), sun_color=(1.0, 0.96, 0.85), sun_glow=0.8, glow_size=0.3)
+                strength=1.1, sun_dir=(0.3, 0.9, 0.45), sun_color=(1.0, 0.96, 0.85), sun_glow=0.8, glow_size=0.012)
     k.sun(azimuth=145, elevation=42, color=(1.0, 0.96, 0.88), strength=4.5)
 
     # Vibrant emerald wildflower slope & lakeside valley
@@ -31,7 +31,8 @@ def build(k):
     hill = k.box("fg_hill", (48.0, 22.0, 3.0), (0.0, 2.0, -1.2), emerald, rot=(-8, 4, 0))
     far_ridge = k.mountains((0.0, 48.0, -2.0), width=110.0, height=12.0, depth=10.0, m=emerald, seed=82, peaks=8, name="far_hills")
     lake = k.plane("valley_lake", 80.0, 34.0, (0.0, 24.0, -0.5), k.mat("lake_teal", (0.12, 0.48, 0.56), rough=0.06, spec=0.9))
-    gr = k.grass((0.0, 0.0, 0.35), (8.0, 5.0), n=2600, h=(0.3, 0.65), m=emerald, seed=8)
+    gr = k.grass((0.0, 0.0), (8.0, 5.0), n=2600, h=(0.3, 0.65), m=emerald, seed=8)
+    gr.location.z = 0.3
     wf_m = k.mat("wf_gold", (0.98, 0.82, 0.14), rough=0.5, emit=(1.0, 0.85, 0.2), emit_strength=0.4)
     fl_pts = k.motes((0.0, 0.5, 0.55), (7.0, 4.5, 0.25), 140, (0.04, 0.08), (1.0, 0.86, 0.18), 1.5, seed=82, name="wildflowers")
     for o in (hill, far_ridge, lake, gr, fl_pts):
@@ -52,7 +53,7 @@ def build(k):
     k.tag(pav, "pavilion")
 
     # Colossal pearlescent ivory spotted sky-whale arching overhead
-    ivory_pearl = k.mat_noise("pearl_whale", (0.86, 0.88, 0.92), (0.96, 0.97, 0.98), scale=0.8, rough=0.25, spec=0.7)
+    ivory_pearl = k.mat_noise("pearl_whale", (0.86, 0.88, 0.92), (0.96, 0.97, 0.98), scale=0.8, rough=0.25)
     spot_m = k.mat("whale_spot", (0.58, 0.66, 0.78), rough=0.35)
     wx, wy, wz = 1.5, 28.0, 14.5
     whale_parts = [
@@ -71,6 +72,6 @@ def build(k):
     k.tag(whale, "sky_whale")
 
     # Midday sun-flare & horizon mist
-    k.tag(k.halo((9.5, 48.0, 22.0), 4.5, (1.0, 0.96, 0.84), 12.0, face_to=(-1.5, -9.5, 1.5), rings=1, rays=12, name="noon_flare"), "sun_flare")
+    k.tag(k.halo((9.5, 48.0, 22.0), 4.5, (1.0, 0.96, 0.84), 3.0, face_to=(-1.5, -9.5, 1.5), rings=1, rays=12, name="noon_flare"), "sun_flare")
     k.camera((-1.5, -9.5, 1.5), (0.5, 20.0, 8.5), lens=24)
     k.post(mist=(24, 95, (0.72, 0.84, 0.92), 0.32), bloom=0.55, bloom_threshold=0.9, contrast=8, saturation=1.18, vignette=0.12)

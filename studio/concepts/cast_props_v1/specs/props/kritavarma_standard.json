@@ -1,0 +1,40 @@
+{
+  "name": "Kritavarma's standard",
+  "owners": [
+    "kritavarma"
+  ],
+  "type": "banner",
+  "length_m": 3.8,
+  "palette": [
+    {
+      "name": "Olive banner",
+      "hex": "#6C6A33"
+    },
+    {
+      "name": "Gold",
+      "hex": "#D9A21B"
+    },
+    {
+      "name": "Pole wood",
+      "hex": "#4A3220"
+    }
+  ],
+  "params": {
+    "cloth": "#6C6A33",
+    "metal": "#D9A21B",
+    "accent": "#A88A3E",
+    "wood": "#4A3220",
+    "emblem": "bull",
+    "ornament": "flag"
+  },
+  "callouts": [
+    "Standard 'decked with gold' (canon)",
+    "Gold Bhoja bull device (design)",
+    "Olive cloth, gold-capped pole"
+  ],
+  "canon": "'Owning a standard decked with gold' (B07 14613); device not described in Ganguli, bull is design.",
+  "sources": [
+    "Ganguli B07-drona 14613"
+  ],
+  "id": "kritavarma_standard"
+}

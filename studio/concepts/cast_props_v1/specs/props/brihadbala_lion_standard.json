@@ -1,0 +1,41 @@
+{
+  "id": "brihadbala_lion_standard",
+  "name": "Kosala lion standard",
+  "owners": [
+    "brihadbala"
+  ],
+  "type": "banner",
+  "length_m": 3.5,
+  "palette": [
+    {
+      "name": "Slate blue",
+      "hex": "#4F5E73"
+    },
+    {
+      "name": "Gold lion",
+      "hex": "#D9A21B"
+    },
+    {
+      "name": "Silver-gold pole",
+      "hex": "#CBB27A"
+    }
+  ],
+  "params": {
+    "cloth": "#4F5E73",
+    "metal": "#CBB27A",
+    "accent": "#D9A21B",
+    "emblem": "lion",
+    "ornament": "flag"
+  },
+  "callouts": [
+    "Walking gold lion on slate blue",
+    "Not Satyaki's seated lion on cloud-white",
+    "Cut down by Abhimanyu, days one and thirteen"
+  ],
+  "canon": "'Prince Vrihadvala, bearing on his standard the device of the lion' (B06 16099-16100).",
+  "sources": [
+    "Ganguli B06 16099-16100",
+    "Ganguli B06 6356-6361",
+    "Ganguli B07 6598-6599"
+  ]
+}

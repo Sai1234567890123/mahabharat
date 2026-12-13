@@ -1,0 +1,40 @@
+{
+  "id": "lakshmana_kumara_standard",
+  "name": "Prince Lakshmana's red banner",
+  "owners": [
+    "lakshmana_kumara"
+  ],
+  "type": "banner",
+  "length_m": 2.5,
+  "palette": [
+    {
+      "name": "Red banner",
+      "hex": "#A8302B"
+    },
+    {
+      "name": "Gold rim",
+      "hex": "#D9A21B"
+    },
+    {
+      "name": "Pole",
+      "hex": "#6E4E34"
+    }
+  ],
+  "params": {
+    "body": "#A8302B",
+    "cloth": "#A8302B",
+    "metal": "#D9A21B",
+    "wood": "#6E4E34",
+    "ornament": "band",
+    "emblem": "flag"
+  },
+  "callouts": [
+    "Small red banner with a gold rim",
+    "Like the sworn princes' red banners",
+    "No emblem (not described)"
+  ],
+  "canon": "His standard is not described; the sworn princes carry 'red banners' (B07 5333).",
+  "sources": [
+    "Ganguli B07 5332-5335"
+  ]
+}

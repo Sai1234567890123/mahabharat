@@ -1,0 +1,40 @@
+{
+  "id": "pandu_kuru_banner",
+  "name": "Pandu's Kuru banner",
+  "owners": [
+    "pandu"
+  ],
+  "type": "banner",
+  "length_m": 4.5,
+  "palette": [
+    {
+      "name": "Deep teal",
+      "hex": "#1F6A6A"
+    },
+    {
+      "name": "Gold border",
+      "hex": "#D9A21B"
+    },
+    {
+      "name": "Pole wood",
+      "hex": "#6E4E34"
+    }
+  ],
+  "params": {
+    "body": "#1F6A6A",
+    "cloth": "#1F6A6A",
+    "metal": "#D9A21B",
+    "wood": "#6E4E34",
+    "ornament": "band",
+    "emblem": "flag"
+  },
+  "callouts": [
+    "Teal banner with a gold border (design)",
+    "Flies on his car in the conquest",
+    "No canon emblem: plain"
+  ],
+  "canon": "Army standards 'of various colours' for the conquest (B01 13498); colour and form are design.",
+  "sources": [
+    "Ganguli B01 13498"
+  ]
+}

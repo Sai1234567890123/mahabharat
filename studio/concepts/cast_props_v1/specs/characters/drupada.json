@@ -1,0 +1,203 @@
+{
+  "tag": "drupada",
+  "name": "Drupada",
+  "title": "King of the Panchalas (Yajnasena)",
+  "stage": "King in his fifties, S2E07 swayamvara host (main descriptor)",
+  "passport": "studio/cast/drupada/passport.md",
+  "kind": "human",
+  "sex": "male",
+  "age": 55,
+  "height_cm": 176,
+  "build": "heavy",
+  "skin": "#9A6A44",
+  "hair": {
+    "style": "short",
+    "color": "#2A2624"
+  },
+  "beard": {
+    "style": "short",
+    "color": "#3A3532"
+  },
+  "headgear": {
+    "type": "crown_tall",
+    "color": "#D9A21B",
+    "accent": "#5B2C6F",
+    "crest": "jewel",
+    "feather": false
+  },
+  "mark": {
+    "type": "vertical_line",
+    "color": "#B0302A"
+  },
+  "upper": {
+    "type": "bare",
+    "color": "#EFE8DA",
+    "accent": "#D9A21B"
+  },
+  "uttariya": {
+    "type": "left_shoulder",
+    "color": "#7A3E7A",
+    "border": "#D9A21B"
+  },
+  "lower": {
+    "type": "dhoti_long",
+    "color": "#EFE8DA",
+    "border": "#7A3E7A",
+    "pattern": "plain"
+  },
+  "girdle": {
+    "type": "sash",
+    "color": "#7A3E7A"
+  },
+  "jewellery": {
+    "metal": "#D9A21B",
+    "collar": "broad",
+    "earrings": "lotus",
+    "armlets": true,
+    "bracelets": "thin",
+    "anklets": false,
+    "necklace": "none",
+    "sacred_thread": false,
+    "garland": "none"
+  },
+  "feet": "sandals",
+  "held": {
+    "right": null,
+    "left": "drupada_bow",
+    "back": null
+  },
+  "extras": [],
+  "pose": "holds_weapon_low",
+  "palette": [
+    {
+      "name": "Orchid violet",
+      "hex": "#7A3E7A"
+    },
+    {
+      "name": "Ivory",
+      "hex": "#EFE8DA"
+    },
+    {
+      "name": "Gold",
+      "hex": "#D9A21B"
+    },
+    {
+      "name": "Amethyst (one stone)",
+      "hex": "#5B2C6F"
+    },
+    {
+      "name": "Skin",
+      "hex": "#9A6A44"
+    }
+  ],
+  "callouts": [
+    "Tall crown, rim of upright lotus petals",
+    "One large amethyst on the crown",
+    "Trimmed black beard going grey at the chin",
+    "Orchid-violet uttariya, ivory dhoti, violet-gold border",
+    "Lotus-bud gold earrings, broad gold collar",
+    "Rings on several fingers (his pride)",
+    "Long dark bow with gold bands",
+    "No turban, no Kuru-style tall gold crown"
+  ],
+  "drift_check": "Lotus-petal crown with a single violet stone, trimmed grey-flecked beard, orchid-violet and ivory, rings. A bare chin, turban, saffron or red cloth means a failed shot.",
+  "tell": "Contracts his brows, eyes redden when his pride is touched; later a far look before he speaks.",
+  "props": [
+    "drupada_bow",
+    "drupada_shakti",
+    "drupada_umbrella",
+    "drupada_conch"
+  ],
+  "variants": [
+    {
+      "label": "War, reverend in years (S5E16-S6E20)",
+      "override": {
+        "upper": {
+          "type": "cuirass",
+          "color": "#EFE8DA",
+          "accent": "#7A3E7A"
+        },
+        "hair": {
+          "style": "short",
+          "color": "#9A968F"
+        },
+        "beard": {
+          "style": "short",
+          "color": "#D8D4CC"
+        }
+      }
+    },
+    {
+      "label": "Boy at the hermitage (S1E05)",
+      "override": {
+        "build": "child",
+        "height_cm": 145,
+        "hair": {
+          "style": "top_knot",
+          "color": "#1A1816"
+        },
+        "beard": {
+          "style": "none",
+          "color": "#1A1816"
+        },
+        "headgear": {
+          "type": "none",
+          "color": "#1A1816",
+          "accent": "#D9A21B",
+          "crest": "none",
+          "feather": false
+        },
+        "mark": {
+          "type": "none",
+          "color": "#B0302A"
+        },
+        "uttariya": {
+          "type": "left_shoulder",
+          "color": "#6B4A30",
+          "border": "#6B4A30"
+        },
+        "lower": {
+          "type": "bark_skirt",
+          "color": "#8A6A48",
+          "border": "#6E5236",
+          "pattern": "plain"
+        },
+        "girdle": {
+          "type": "rope",
+          "color": "#6E5236"
+        },
+        "jewellery": {
+          "metal": "#D9A21B",
+          "collar": "none",
+          "earrings": "none",
+          "armlets": false,
+          "bracelets": "none",
+          "anklets": false,
+          "necklace": "beads",
+          "sacred_thread": false,
+          "garland": "none"
+        },
+        "feet": "bare",
+        "held": {
+          "right": null,
+          "left": null,
+          "back": null
+        },
+        "pose": "stand"
+      }
+    }
+  ],
+  "canon_notes": [
+    "The refusal is words only, no guards (B01 15455-15475).",
+    "Drona keeps the north of the Bhagirathi; the south is returned (B01 16486-16509).",
+    "The sacrifice was for a son; the daughter rose unasked (B01 19066-19092).",
+    "Standard (gold lotus on ivory) is design, pending sai."
+  ],
+  "sources": [
+    "Ganguli B01 15455-15475 (refusal)",
+    "Ganguli B01 16450-16458 (capture, bow cut)",
+    "Ganguli B07 3943-3944 (golden umbrella)",
+    "Ganguli B07 4015-4018 (dark blue steeds)",
+    "Ganguli B07 24936-24943 (iron dart, death)"
+  ]
+}

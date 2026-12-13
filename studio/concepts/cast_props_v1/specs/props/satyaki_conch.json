@@ -1,0 +1,34 @@
+{
+  "id": "satyaki_conch",
+  "name": "Satyaki's conch",
+  "owners": [
+    "satyaki"
+  ],
+  "type": "conch",
+  "length_m": 0.3,
+  "palette": [
+    {
+      "name": "Shell white",
+      "hex": "#F1ECE0"
+    },
+    {
+      "name": "Gold mouth band",
+      "hex": "#C9963A"
+    }
+  ],
+  "params": {
+    "body": "#F1ECE0",
+    "metal": "#C9963A",
+    "accent": "#23443A",
+    "ornament": "band"
+  },
+  "callouts": [
+    "Plain white conch",
+    "Gold mouth band (design)",
+    "Unnamed in Ganguli: no name on screen"
+  ],
+  "canon": "'That unvanquished Satyaki ... severally blew their conches' (B06 3487-3489); no name given.",
+  "sources": [
+    "Ganguli B06 3487-3489"
+  ]
+}

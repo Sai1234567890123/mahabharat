@@ -1,0 +1,47 @@
+{
+  "id": "drona_chariot",
+  "name": "Drona's golden car",
+  "owners": [
+    "drona"
+  ],
+  "type": "chariot",
+  "length_m": 3.0,
+  "palette": [
+    {
+      "name": "Gold",
+      "hex": "#D9A21B"
+    },
+    {
+      "name": "Wood",
+      "hex": "#5A3B26"
+    },
+    {
+      "name": "Red steeds",
+      "hex": "#8A3A22"
+    },
+    {
+      "name": "Gold net",
+      "hex": "#E2B84A"
+    }
+  ],
+  "params": {
+    "body": "#D9A21B",
+    "wood": "#5A3B26",
+    "metal": "#D9A21B",
+    "accent": "#A8321E",
+    "horses": "#8A3A22",
+    "count": 4,
+    "ornament": "filigree"
+  },
+  "callouts": [
+    "'Drona of the golden car'",
+    "Red Sindhu steeds under a net of gold",
+    "No stirrups, no saddle horns",
+    "Flies the altar standard"
+  ],
+  "canon": "Golden car (B07 26076); horses of red hue covered with a net of gold, Sindhu breed (B07 2013-2016).",
+  "sources": [
+    "Ganguli B07 26076",
+    "Ganguli B07 2013-2016"
+  ]
+}

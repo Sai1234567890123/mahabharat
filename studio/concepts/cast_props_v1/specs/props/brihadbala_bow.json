@@ -1,0 +1,38 @@
+{
+  "id": "brihadbala_bow",
+  "name": "Brihadbala's horn bow",
+  "owners": [
+    "brihadbala"
+  ],
+  "type": "bow",
+  "length_m": 1.6,
+  "palette": [
+    {
+      "name": "Dark horn",
+      "hex": "#241F1C"
+    },
+    {
+      "name": "Pale silver-gold",
+      "hex": "#CBB27A"
+    },
+    {
+      "name": "Slate grip",
+      "hex": "#4F5E73"
+    }
+  ],
+  "params": {
+    "body": "#241F1C",
+    "metal": "#CBB27A",
+    "accent": "#4F5E73",
+    "ornament": "band"
+  },
+  "callouts": [
+    "Long dark horn bow",
+    "Pale silver-gold bands at grip and tips",
+    "Barbed arrows (the chest strike on Abhimanyu)"
+  ],
+  "canon": "'Struck Abhimanyu in the chest with a barbed arrow' (B07 6595-6598); bow form is design.",
+  "sources": [
+    "Ganguli B07 6595-6598"
+  ]
+}

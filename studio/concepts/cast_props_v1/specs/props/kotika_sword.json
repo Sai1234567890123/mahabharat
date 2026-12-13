@@ -1,0 +1,39 @@
+{
+  "id": "kotika_sword",
+  "name": "Kotika's sword",
+  "owners": [
+    "kotika"
+  ],
+  "type": "sword",
+  "length_m": 0.85,
+  "palette": [
+    {
+      "name": "Steel",
+      "hex": "#B9BDC2"
+    },
+    {
+      "name": "Gold hilt",
+      "hex": "#D9A21B"
+    },
+    {
+      "name": "Dark brown scabbard",
+      "hex": "#4A3424"
+    }
+  ],
+  "params": {
+    "body": "#B9BDC2",
+    "metal": "#D9A21B",
+    "accent": "#4A3424",
+    "ornament": "band"
+  },
+  "callouts": [
+    "Straight sword in a dark brown scabbard",
+    "Gold hilt band",
+    "Worn at the hip, never drawn (design)"
+  ],
+  "canon": "Design prop; Ganguli says only that he wore a kundala and jumped from his chariot (B03 28029-28031).",
+  "sources": [
+    "kotika passport (design)",
+    "Ganguli B03 28029-28031"
+  ]
+}

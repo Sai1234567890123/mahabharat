@@ -1,0 +1,40 @@
+{
+  "id": "yuyutsu_bow",
+  "name": "Yuyutsu's bow",
+  "owners": [
+    "yuyutsu"
+  ],
+  "type": "longbow",
+  "length_m": 1.8,
+  "palette": [
+    {
+      "name": "Dark wood",
+      "hex": "#4A3A2C"
+    },
+    {
+      "name": "Pewter bands",
+      "hex": "#4D5054"
+    },
+    {
+      "name": "Jade-grey grip",
+      "hex": "#6F8E86"
+    }
+  ],
+  "params": {
+    "body": "#4A3A2C",
+    "wood": "#4A3A2C",
+    "metal": "#4D5054",
+    "accent": "#6F8E86",
+    "ornament": "band"
+  },
+  "callouts": [
+    "Plain long bow, dark wood",
+    "Pewter bands, jade-grey grip wrap",
+    "No gold: set apart from both hosts"
+  ],
+  "canon": "Design; Ganguli calls him a Maharatha (B01 7616) and \"the great bowman Yuyutsu\" (B09 8264).",
+  "sources": [
+    "Ganguli B01 7612-7616",
+    "Ganguli B09 8264"
+  ]
+}

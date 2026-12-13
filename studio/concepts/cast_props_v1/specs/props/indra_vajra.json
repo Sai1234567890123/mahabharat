@@ -1,0 +1,42 @@
+{
+  "id": "indra_vajra",
+  "name": "Vajra (Indra's thunderbolt)",
+  "owners": [
+    "indra"
+  ],
+  "type": "vajra",
+  "length_m": 0.45,
+  "palette": [
+    {
+      "name": "Dark bronze",
+      "hex": "#5A4028"
+    },
+    {
+      "name": "Gold",
+      "hex": "#D9A21B"
+    },
+    {
+      "name": "White-gold strike FX",
+      "hex": "#FFF6DC"
+    }
+  ],
+  "params": {
+    "body": "#5A4028",
+    "metal": "#D9A21B",
+    "accent": "#FFF6DC",
+    "ornament": "lotus",
+    "count": 4
+  },
+  "callouts": [
+    "Short double-headed weapon, about 45 cm",
+    "Waisted grip; each head four curved prongs",
+    "Dark bronze and gold; never glows as a prop",
+    "Not a Tibetan dorje, not a zig-zag bolt",
+    "Hurled: drawn as 2D white-gold lightning"
+  ],
+  "canon": "'His thunderbolt which could never go in vain' (B01 24421-24422); Ganguli gives no shape, design from early Indian sculpture.",
+  "sources": [
+    "Ganguli B01 24421-24422",
+    "Ganguli B03 4862-4863"
+  ]
+}

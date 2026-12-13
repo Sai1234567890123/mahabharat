@@ -1,0 +1,143 @@
+{
+  "tag": "vidura_miner",
+  "name": "Vidura's miner",
+  "title": "'A friend of Vidura's, well-skilled in mining'",
+  "stage": "The secret meeting, S2E06 sc05 E06-05-01 (main descriptor)",
+  "passport": "studio/cast/vidura_miner/passport.md",
+  "kind": "human",
+  "sex": "male",
+  "age": 45,
+  "height_cm": 163,
+  "build": "heavy",
+  "skin": "#5A3A22",
+  "hair": {
+    "style": "short",
+    "color": "#141210"
+  },
+  "beard": {
+    "style": "short",
+    "color": "#2A2622"
+  },
+  "headgear": {
+    "type": "diadem",
+    "color": "#9A7448",
+    "accent": "#9A7448",
+    "crest": "none",
+    "feather": false
+  },
+  "mark": {
+    "type": "none",
+    "color": "#7A6A52"
+  },
+  "upper": {
+    "type": "bare",
+    "color": "#9A7448",
+    "accent": "#7A6A52"
+  },
+  "uttariya": {
+    "type": "none",
+    "color": "#9A7448",
+    "border": "#9A7448"
+  },
+  "lower": {
+    "type": "dhoti_short",
+    "color": "#9A7448",
+    "border": "#7A6A52",
+    "pattern": "plain"
+  },
+  "girdle": {
+    "type": "sash",
+    "color": "#8E4A2E"
+  },
+  "jewellery": {
+    "metal": "#B4693A",
+    "collar": "none",
+    "earrings": "hoops",
+    "armlets": false,
+    "bracelets": "none",
+    "anklets": false,
+    "necklace": "none",
+    "sacred_thread": false,
+    "garland": "none"
+  },
+  "feet": "bare",
+  "held": {
+    "right": "vidura_miner_digging_bar",
+    "left": null,
+    "back": null
+  },
+  "extras": [],
+  "pose": "holds_weapon_low",
+  "palette": [
+    {
+      "name": "Earth ochre",
+      "hex": "#9A7448"
+    },
+    {
+      "name": "Clay red",
+      "hex": "#8E4A2E"
+    },
+    {
+      "name": "Dried mud",
+      "hex": "#7A6A52"
+    },
+    {
+      "name": "Copper",
+      "hex": "#B4693A"
+    },
+    {
+      "name": "Earth-brown skin",
+      "hex": "#5A3A22"
+    }
+  ],
+  "callouts": [
+    "Short, broad, thick-necked, scarred hands",
+    "Hair cropped, bound with an ochre cloth strip",
+    "Short rough black beard flecked with grey",
+    "Single copper ring, LEFT ear only (Vidura's metal)",
+    "Knee-length ochre dhoti tied tight for work",
+    "Clay-red cloth belt with a small leather pouch",
+    "Dried mud to elbows and knees",
+    "No gold, no weapon"
+  ],
+  "drift_check": "Short, broad, muddy, plain. Not a soldier, not a servant in livery. No gold, no weapon.",
+  "tell": "Kneels when he speaks, looks only at the person he addresses, says 'So be it' and starts work.",
+  "props": [
+    "vidura_miner_digging_bar"
+  ],
+  "variants": [
+    {
+      "label": "After the fire (E06-10-02)",
+      "override": {
+        "headgear": {
+          "type": "hood_cloth",
+          "color": "#8A8680",
+          "accent": "#8A8680",
+          "crest": "none",
+          "feather": false
+        },
+        "uttariya": {
+          "type": "over_head",
+          "color": "#8A8680",
+          "border": "#8A8680"
+        },
+        "held": {
+          "right": null,
+          "left": null,
+          "back": null
+        },
+        "pose": "stand"
+      }
+    }
+  ],
+  "canon_notes": [
+    "Unnamed in Ganguli; 'Khanaka' just means digger (B01 17372).",
+    "Separate person from the boatman (B01 17490-17518).",
+    "The miner digs the tunnel, not Bhima (CANON_WARNINGS, B01 17373-17406)."
+  ],
+  "sources": [
+    "Ganguli B01 17372-17383 (credentials)",
+    "Ganguli B01 17399-17402 (the passage)",
+    "Ganguli B01 17555-17559 (covers the hole with ash)"
+  ]
+}

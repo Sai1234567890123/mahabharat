@@ -1,0 +1,133 @@
+{
+  "tag": "purochana",
+  "passport": "studio/cast/purochana/passport.md",
+  "name": "Purochana",
+  "title": "Duryodhana's counsellor, builder of the house of lac",
+  "stage": "Commissioned and host at Varanavata, S2E06 (main descriptor)",
+  "kind": "human",
+  "sex": "male",
+  "age": 45,
+  "height_cm": 176,
+  "build": "slim",
+  "skin": "#966243",
+  "hair": {
+    "style": "short",
+    "color": "#16110E"
+  },
+  "beard": {
+    "style": "short",
+    "color": "#2C2622"
+  },
+  "headgear": {
+    "type": "none",
+    "color": "#16110E",
+    "accent": "#16110E",
+    "crest": "none",
+    "feather": false
+  },
+  "mark": {
+    "type": "none",
+    "color": "#966243"
+  },
+  "upper": {
+    "type": "bare",
+    "color": "#966243",
+    "accent": "#3B332B"
+  },
+  "uttariya": {
+    "type": "both_shoulders",
+    "color": "#3B332B",
+    "border": "#A3281E"
+  },
+  "lower": {
+    "type": "dhoti_long",
+    "color": "#3B332B",
+    "border": "#A3281E",
+    "pattern": "plain"
+  },
+  "girdle": {
+    "type": "rope",
+    "color": "#B8A27A"
+  },
+  "jewellery": {
+    "metal": "#D9A21B",
+    "collar": "none",
+    "earrings": "studs",
+    "armlets": false,
+    "bracelets": "none",
+    "anklets": false,
+    "necklace": "none",
+    "sacred_thread": false,
+    "garland": "none"
+  },
+  "feet": "bare",
+  "held": {
+    "right": null,
+    "left": null,
+    "back": null
+  },
+  "extras": [],
+  "pose": "hands_folded",
+  "palette": [
+    {
+      "name": "Ash umber",
+      "hex": "#3B332B"
+    },
+    {
+      "name": "Lac red thread",
+      "hex": "#A3281E"
+    },
+    {
+      "name": "Gold (signet, studs)",
+      "hex": "#D9A21B"
+    },
+    {
+      "name": "Measuring cord",
+      "hex": "#B8A27A"
+    },
+    {
+      "name": "Skin",
+      "hex": "#966243"
+    }
+  ],
+  "callouts": [
+    "Plain dark ash-umber dhoti and uttariya",
+    "Thin lac-red border: the only red on him",
+    "Uttariya over both shoulders, drawn close",
+    "Knotted builder's measuring cord at the waist",
+    "Close-cropped beard, grey at the chin",
+    "Jaw-length hair combed straight back",
+    "Heavy gold signet ring, right hand",
+    "Bows low; a polite official, not a villain"
+  ],
+  "drift_check": "A plausible, well-mannered official: plain dark clothes, cropped beard, no crown, no weapon. Never marked as foreign or any ethnic type. His death is never shown.",
+  "tell": "Polite to excess; his eyes check the doors and the ceiling while he smiles.",
+  "props": [
+    "purochana_mule_car"
+  ],
+  "variants": [
+    {
+      "label": "On the road (E06-02-04)",
+      "override": {
+        "headgear": {
+          "type": "hood_cloth",
+          "color": "#5A4E42",
+          "accent": "#A3281E",
+          "crest": "none",
+          "feather": false
+        },
+        "pose": "stand"
+      }
+    }
+  ],
+  "canon_notes": [
+    "Bhima sets the fire where Purochana sleeps (B01 17443-17444)",
+    "'Mlechchha' is an insult in narration, never a look",
+    "Duryodhana, not Shakuni, gives him the plan"
+  ],
+  "sources": [
+    "Ganguli B01 16926-16930 (architect of the house of lac)",
+    "Ganguli B01 17134-17168 (the commission, the mule car)",
+    "Ganguli B01 17443-17444 (Bhima fires the house)"
+  ]
+}

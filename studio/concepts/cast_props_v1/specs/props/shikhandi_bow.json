@@ -1,0 +1,43 @@
+{
+  "id": "shikhandi_bow",
+  "name": "Shikhandi's bow",
+  "owners": [
+    "shikhandi"
+  ],
+  "type": "longbow",
+  "length_m": 1.85,
+  "palette": [
+    {
+      "name": "Dark horn",
+      "hex": "#2E2620"
+    },
+    {
+      "name": "Sinew grip",
+      "hex": "#C8A47E"
+    },
+    {
+      "name": "Violet cord",
+      "hex": "#7A3E7A"
+    },
+    {
+      "name": "Clay-buff fletching",
+      "hex": "#C8A47E"
+    }
+  ],
+  "params": {
+    "body": "#2E2620",
+    "wood": "#3E3228",
+    "accent": "#C8A47E",
+    "cloth": "#7A3E7A",
+    "ornament": "band"
+  },
+  "callouts": [
+    "Tall bow of dark horn and wood",
+    "Sinew-wrapped grip",
+    "Arrows fletched clay buff (design)"
+  ],
+  "canon": "His arms against Bhishma on the tenth day (B06 16087-16102).",
+  "sources": [
+    "Ganguli B06 16087-16102"
+  ]
+}

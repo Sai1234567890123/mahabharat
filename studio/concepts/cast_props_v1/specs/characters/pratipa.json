@@ -1,0 +1,155 @@
+{
+  "tag": "pratipa",
+  "name": "Pratipa",
+  "title": "Old king of the Kurus, father of Shantanu",
+  "stage": "Hastinapura, commands Shantanu, S1E02 sc04 (main descriptor)",
+  "passport": "studio/cast/pratipa/passport.md",
+  "kind": "human",
+  "sex": "male",
+  "age": 68,
+  "height_cm": 186,
+  "build": "heroic",
+  "skin": "#8E5A36",
+  "hair": {
+    "style": "shoulder",
+    "color": "#ECE9E2"
+  },
+  "beard": {
+    "style": "long",
+    "color": "#ECE9E2"
+  },
+  "headgear": {
+    "type": "none",
+    "color": "#D9A21B",
+    "accent": "#D9A21B",
+    "crest": "none",
+    "feather": false
+  },
+  "mark": {
+    "type": "none",
+    "color": "#A19C94"
+  },
+  "upper": {
+    "type": "bare",
+    "color": "#A19C94",
+    "accent": "#5B2A4E"
+  },
+  "uttariya": {
+    "type": "left_shoulder",
+    "color": "#A19C94",
+    "border": "#5B2A4E"
+  },
+  "lower": {
+    "type": "dhoti_long",
+    "color": "#A19C94",
+    "border": "#5B2A4E",
+    "pattern": "plain"
+  },
+  "girdle": {
+    "type": "none",
+    "color": "#A19C94"
+  },
+  "jewellery": {
+    "metal": "#D9A21B",
+    "collar": "none",
+    "earrings": "none",
+    "armlets": false,
+    "bracelets": "none",
+    "anklets": false,
+    "necklace": "rudraksha",
+    "sacred_thread": false,
+    "garland": "none"
+  },
+  "feet": "bare",
+  "held": {
+    "right": null,
+    "left": null,
+    "back": null
+  },
+  "extras": [],
+  "pose": "stand",
+  "palette": [
+    {
+      "name": "Dove grey",
+      "hex": "#A19C94"
+    },
+    {
+      "name": "Plum",
+      "hex": "#5B2A4E"
+    },
+    {
+      "name": "Bark brown",
+      "hex": "#6A5641"
+    },
+    {
+      "name": "White hair",
+      "hex": "#ECE9E2"
+    },
+    {
+      "name": "Skin warm brown",
+      "hex": "#8E5A36"
+    }
+  ],
+  "callouts": [
+    "Tall, still powerful; thighs like a sala trunk",
+    "Shantanu's moonlike face, long and lined",
+    "Long white beard; white hair tied at the nape",
+    "Three conch-whorl lines across the throat",
+    "Dove-grey cloth, thin plum border (Shantanu's)",
+    "Rudraksha cord; no crown, no gold at penance",
+    "Usually seated upright on a flat boulder",
+    "Plain gold circlet in court only"
+  ],
+  "drift_check": "Tall, heavy-thighed old king, white beard, white hair tied back, grey cloth with a thin plum border, no crown at the Ganga source. Never frail or shrunken.",
+  "tell": "Measured stillness; refuses Ganga gently, gestures once to his right thigh.",
+  "props": [],
+  "variants": [
+    {
+      "label": "Court: crowns Shantanu (E02-04-02)",
+      "override": {
+        "headgear": {
+          "type": "diadem",
+          "color": "#D9A21B",
+          "accent": "#D9A21B",
+          "crest": "none",
+          "feather": false
+        }
+      }
+    },
+    {
+      "label": "Penance at the Ganga source (sc03)",
+      "override": {
+        "hair": {
+          "style": "long_loose",
+          "color": "#ECE9E2"
+        },
+        "upper": {
+          "type": "bark",
+          "color": "#6A5641",
+          "accent": "#5B2A4E"
+        },
+        "uttariya": {
+          "type": "left_shoulder",
+          "color": "#6A5641",
+          "border": "#6A5641"
+        },
+        "lower": {
+          "type": "bark_skirt",
+          "color": "#6A5641",
+          "border": "#5B2A4E",
+          "pattern": "plain"
+        },
+        "pose": "hands_folded"
+      }
+    }
+  ],
+  "canon_notes": [
+    "One son or three: S1E02 follows the one-son account (B01 11929-11933)",
+    "Ganga on his thigh: staged upright, no embrace on screen"
+  ],
+  "sources": [
+    "Ganguli B01 11880-11891 (penance; thigh like a sala tree)",
+    "B01 11891-11924 (claims Ganga for his son)",
+    "B01 11929-11943 (installs Santanu, retires to the woods)"
+  ]
+}

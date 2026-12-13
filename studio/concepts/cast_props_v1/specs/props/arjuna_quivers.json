@@ -1,0 +1,44 @@
+{
+  "id": "arjuna_quivers",
+  "name": "Arjuna's twin inexhaustible quivers",
+  "owners": [
+    "arjuna"
+  ],
+  "type": "quiver",
+  "length_m": 0.85,
+  "palette": [
+    {
+      "name": "Quiver gold",
+      "hex": "#D4A42A"
+    },
+    {
+      "name": "Green enamel",
+      "hex": "#1F6A45"
+    },
+    {
+      "name": "Fletching",
+      "hex": "#E9E2D0"
+    },
+    {
+      "name": "Shafts",
+      "hex": "#8A6A44"
+    }
+  ],
+  "params": {
+    "body": "#D4A42A",
+    "metal": "#D4A42A",
+    "accent": "#1F6A45",
+    "wood": "#8A6A44",
+    "ornament": "filigree",
+    "count": 2
+  },
+  "callouts": [
+    "A matched pair, worn on the back or on the car",
+    "Gold body with green enamel panels",
+    "Always full of shafts: inexhaustible"
+  ],
+  "canon": "'Varuna also gave two inexhaustible quivers' with Gandiva (B01 24221; 24248).",
+  "sources": [
+    "Ganguli B01 24221, 24248, 24270"
+  ]
+}

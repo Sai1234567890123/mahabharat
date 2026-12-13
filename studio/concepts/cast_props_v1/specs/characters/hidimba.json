@@ -1,0 +1,119 @@
+{
+  "tag": "hidimba",
+  "name": "Hidimba",
+  "title": "Man-eating Rakshasa chief (brother of Hidimbi)",
+  "stage": "On the Sala tree and the dawn fight, S2E06 sc12 (main descriptor)",
+  "passport": "studio/cast/hidimba/passport.md",
+  "kind": "rakshasa",
+  "sex": "male",
+  "age": 40,
+  "height_cm": 280,
+  "build": "heavy",
+  "skin": "#3A4254",
+  "hair": {
+    "style": "wild",
+    "color": "#8E2E1E"
+  },
+  "beard": {
+    "style": "full",
+    "color": "#8E2E1E"
+  },
+  "headgear": {
+    "type": "none",
+    "color": "#8E2E1E",
+    "accent": "#8E2E1E",
+    "crest": "none",
+    "feather": false
+  },
+  "mark": {
+    "type": "none",
+    "color": "#3A4254"
+  },
+  "upper": {
+    "type": "bare",
+    "color": "#3B2A20",
+    "accent": "#3B2A20"
+  },
+  "uttariya": {
+    "type": "none",
+    "color": "#3B2A20",
+    "border": "#3B2A20"
+  },
+  "lower": {
+    "type": "loincloth",
+    "color": "#3B2A20",
+    "border": "#5A4030",
+    "pattern": "plain"
+  },
+  "girdle": {
+    "type": "rope",
+    "color": "#6B5236"
+  },
+  "jewellery": {
+    "metal": "#D8C9A0",
+    "collar": "none",
+    "earrings": "none",
+    "armlets": false,
+    "bracelets": "none",
+    "anklets": false,
+    "necklace": "beads",
+    "sacred_thread": false,
+    "garland": "none"
+  },
+  "feet": "bare",
+  "held": {
+    "right": null,
+    "left": null,
+    "back": null
+  },
+  "extras": [
+    "fangs"
+  ],
+  "pose": "stand",
+  "palette": [
+    {
+      "name": "Storm blue-grey skin",
+      "hex": "#3A4254"
+    },
+    {
+      "name": "Rust-red hair",
+      "hex": "#8E2E1E"
+    },
+    {
+      "name": "Dark hide",
+      "hex": "#3B2A20"
+    },
+    {
+      "name": "Bone-yellow tusks",
+      "hex": "#D8C9A0"
+    },
+    {
+      "name": "Bark rope",
+      "hex": "#6B5236"
+    }
+  ],
+  "callouts": [
+    "Wiry red hair standing stiff; matted red beard",
+    "Storm-cloud blue-grey skin, dull sheen",
+    "Long narrow arrowhead ears",
+    "Huge mouth of long teeth, eight longer",
+    "Small fierce red eyes under a heavy ridge",
+    "Necklace of boar tusks and knotted vines",
+    "Rough hide loin-wrap tied with bark rope",
+    "No weapon: fights bare-handed; no horns"
+  ],
+  "drift_check": "Huge, long-shanked, big-bellied, storm blue-grey skin, wiry red hair and beard, arrow ears, long teeth; no horns, no lower tusks, no green skin, no club, no blood.",
+  "tell": "Scratches his head with fingers pointed upward and yawns with hunger; hair stands erect in rage.",
+  "props": [],
+  "variants": [],
+  "canon_notes": [
+    "Bhima kills him bare-handed, not with a mace (B01 18002-18024)",
+    "Ganguli names him and his sister both 'Hidimva'; @hidimbi is the sister",
+    "No gore: the fight is silhouette only (E06-12-05)"
+  ],
+  "sources": [
+    "Ganguli B01 17729-17746 (red locks, cloud skin, arrow ears, eight teeth)",
+    "Ganguli B01 17828-17833 (coming down)",
+    "Ganguli B01 18003-18020 (whirled and dashed)"
+  ]
+}

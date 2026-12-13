@@ -1,0 +1,124 @@
+{
+  "tag": "karna",
+  "name": "Karna",
+  "title": "Archer-king of Anga, son of Surya",
+  "stage": "War, 17th day (locked sheet, passport v2.1)",
+  "passport": "studio/cast/karna/passport.md",
+  "kind": "human",
+  "sex": "male",
+  "age": 45,
+  "height_cm": 182,
+  "build": "heroic",
+  "skin": "#7A4B30",
+  "hair": {
+    "style": "shoulder",
+    "color": "#141012"
+  },
+  "beard": {
+    "style": "moustache",
+    "color": "#141012"
+  },
+  "headgear": {
+    "type": "crown_low",
+    "color": "#D4A52A",
+    "accent": "#1A1A1A",
+    "crest": "sun_disc",
+    "feather": false
+  },
+  "mark": {
+    "type": "none",
+    "color": "#D4A52A"
+  },
+  "upper": {
+    "type": "cuirass",
+    "color": "#D4A52A",
+    "accent": "#1A1A1A"
+  },
+  "uttariya": {
+    "type": "none",
+    "color": "#1A1A1A",
+    "border": "#D4A52A"
+  },
+  "lower": {
+    "type": "dhoti_long",
+    "color": "#E8891E",
+    "border": "#1A1A1A",
+    "pattern": "stripes"
+  },
+  "girdle": {
+    "type": "sash",
+    "color": "#1A1A1A"
+  },
+  "jewellery": {
+    "metal": "#D4A52A",
+    "collar": "none",
+    "earrings": "none",
+    "armlets": false,
+    "bracelets": "wide",
+    "anklets": false,
+    "necklace": "none",
+    "sacred_thread": false,
+    "garland": "none"
+  },
+  "feet": "sandals",
+  "held": {
+    "right": null,
+    "left": "karna_vijaya_bow",
+    "back": null
+  },
+  "extras": [],
+  "pose": "holds_weapon_low",
+  "palette": [
+    {
+      "name": "Saffron dhoti",
+      "hex": "#E8891E"
+    },
+    {
+      "name": "Carved gold",
+      "hex": "#D4A52A"
+    },
+    {
+      "name": "Black enamel",
+      "hex": "#1A1A1A"
+    },
+    {
+      "name": "Dark warm brown skin",
+      "hex": "#7A4B30"
+    },
+    {
+      "name": "Maroon chariot panel",
+      "hex": "#6E1A22"
+    }
+  ],
+  "callouts": [
+    "Sun-face relief on the gold cuirass chest",
+    "Saffron dhoti, black borders, thin gold stripes",
+    "Black silk sash with gold stripes",
+    "Bare earlobes: no earrings (given to Indra)",
+    "Nothing on his back: no disc, no shield",
+    "Wide carved gold bracers",
+    "Thick black moustache, upturned ends",
+    "Black strap sandals"
+  ],
+  "drift_check": "Saffron dhoti, sun-face relief, no earrings, nothing on his back. Green cloth, earrings, or any disc or shield on his back fails.",
+  "tell": "Touches the bow to his forehead, a salute to the sun, before every major shot.",
+  "props": [
+    "karna_vijaya_bow",
+    "karna_serpent_arrow",
+    "karna_elephant_rope_standard",
+    "karna_chariot"
+  ],
+  "variants": [],
+  "canon_notes": [
+    "LOCKED: sheet.png approved by sai 2026-11-15; back disc removed 2026-11-17",
+    "v3 draft (long hair, beard, crimson sash) NOT used",
+    "No earrings, no natural armour on the 17th day (canon_notes 2026-11-20)",
+    "Dun horses by design so the teams read apart; canon horses white"
+  ],
+  "sources": [
+    "Ganguli B08 3216-3226 (bow Vijaya, from Rama of Bhrigu)",
+    "Ganguli B08 12058-12064 (elephant's-rope standard)",
+    "Ganguli B08 11670-11676 (serpent arrow)",
+    "Ganguli B08 11936 (wheel swallowed)"
+  ]
+}

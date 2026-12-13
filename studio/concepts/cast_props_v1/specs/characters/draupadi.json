@@ -1,0 +1,227 @@
+{
+  "tag": "draupadi",
+  "name": "Draupadi",
+  "title": "Krishnaa, Panchali, queen of Indraprastha",
+  "stage": "Queen of Indraprastha, S2E08-S3E10 (main descriptor)",
+  "passport": "studio/cast/draupadi/passport.md",
+  "kind": "human",
+  "sex": "female",
+  "age": 32,
+  "height_cm": 165,
+  "build": "slim",
+  "skin": "#4A2F2B",
+  "hair": {
+    "style": "braid",
+    "color": "#10121C"
+  },
+  "headgear": {
+    "type": "diadem",
+    "color": "#D9A21B",
+    "accent": "#4C5FA8",
+    "crest": "lotus",
+    "feather": false
+  },
+  "mark": {
+    "type": "none",
+    "color": "#D9A21B"
+  },
+  "upper": {
+    "type": "breast_band",
+    "color": "#9E2F5E",
+    "accent": "#D9A21B"
+  },
+  "uttariya": {
+    "type": "both_shoulders",
+    "color": "#E9D39A",
+    "border": "#D9A21B"
+  },
+  "lower": {
+    "type": "antariya_pleated",
+    "color": "#9E2F5E",
+    "border": "#D9A21B",
+    "pattern": "plain"
+  },
+  "girdle": {
+    "type": "plaque_girdle",
+    "color": "#D9A21B"
+  },
+  "jewellery": {
+    "metal": "#D9A21B",
+    "collar": "none",
+    "earrings": "lotus",
+    "armlets": true,
+    "bracelets": "stacked",
+    "anklets": true,
+    "necklace": "none",
+    "sacred_thread": false,
+    "garland": "none"
+  },
+  "feet": "bare",
+  "held": {
+    "right": null,
+    "left": null,
+    "back": null
+  },
+  "extras": [],
+  "pose": "stand",
+  "palette": [
+    {
+      "name": "Deep dark-brown skin",
+      "hex": "#4A2F2B"
+    },
+    {
+      "name": "Rose madder",
+      "hex": "#9E2F5E"
+    },
+    {
+      "name": "Gold",
+      "hex": "#D9A21B"
+    },
+    {
+      "name": "Blue lotus",
+      "hex": "#4C5FA8"
+    },
+    {
+      "name": "Pale-gold gauze",
+      "hex": "#E9D39A"
+    },
+    {
+      "name": "Blue-black hair",
+      "hex": "#10121C"
+    }
+  ],
+  "callouts": [
+    "Dark skin (Krishnaa): never lighten",
+    "Blue-black curly hair, thick braid with jasmine",
+    "One blue lotus behind the right ear",
+    "Gold chain on parting, small forehead drop",
+    "Rose-madder silk antariya, broad gold border",
+    "Rose-madder breast band; no stitched blouse",
+    "Gold girdle of linked lotus plaques",
+    "No nose ring; nails like burnished copper"
+  ],
+  "drift_check": "Dark skin, never lightened; blue-black curly hair, never straight; no nose ring; no stitched blouse; hair state matches the episode.",
+  "tell": "Looks straight at men who outrank her and asks the question nobody can answer; in anger goes quiet and very upright.",
+  "props": [
+    "draupadi_swayamvara_dish",
+    "draupadi_copper_vessel",
+    "draupadi_golden_lotus",
+    "draupadi_water_pot"
+  ],
+  "variants": [
+    {
+      "label": "Dice hall (S3E10)",
+      "override": {
+        "hair": {
+          "style": "curly_long",
+          "color": "#10121C"
+        },
+        "headgear": {
+          "type": "none",
+          "color": "#D9A21B",
+          "accent": "#D9A21B",
+          "crest": "none",
+          "feather": false
+        },
+        "upper": {
+          "type": "shawl_wrap",
+          "color": "#EFE7D6",
+          "accent": "#EFE7D6"
+        },
+        "uttariya": {
+          "type": "none",
+          "color": "#EFE7D6",
+          "border": "#EFE7D6"
+        },
+        "lower": {
+          "type": "skirt_long",
+          "color": "#EFE7D6",
+          "border": "#EFE7D6",
+          "pattern": "plain"
+        },
+        "girdle": {
+          "type": "none",
+          "color": "#EFE7D6"
+        },
+        "jewellery": {
+          "metal": "#D9A21B",
+          "collar": "none",
+          "earrings": "studs",
+          "armlets": false,
+          "bracelets": "thin",
+          "anklets": false,
+          "necklace": "none",
+          "sacred_thread": false,
+          "garland": "none"
+        }
+      }
+    },
+    {
+      "label": "Forest exile (S4E11-S4E14)",
+      "override": {
+        "hair": {
+          "style": "wild",
+          "color": "#10121C"
+        },
+        "headgear": {
+          "type": "none",
+          "color": "#D9A21B",
+          "accent": "#D9A21B",
+          "crest": "none",
+          "feather": false
+        },
+        "upper": {
+          "type": "deerskin",
+          "color": "#2A2420",
+          "accent": "#A77B4F"
+        },
+        "uttariya": {
+          "type": "none",
+          "color": "#A77B4F",
+          "border": "#A77B4F"
+        },
+        "lower": {
+          "type": "bark_skirt",
+          "color": "#A77B4F",
+          "border": "#9A4E36",
+          "pattern": "plain"
+        },
+        "girdle": {
+          "type": "rope",
+          "color": "#9C8A5A"
+        },
+        "jewellery": {
+          "metal": "#D9A21B",
+          "collar": "none",
+          "earrings": "none",
+          "armlets": false,
+          "bracelets": "thin",
+          "anklets": false,
+          "necklace": "none",
+          "sacred_thread": false,
+          "garland": "none"
+        },
+        "held": {
+          "right": null,
+          "left": "draupadi_water_pot",
+          "back": null
+        }
+      }
+    }
+  ],
+  "canon_notes": [
+    "No hair vow on screen; loose exile hair is dramatised; no blood on her hair",
+    "No 'son of a blind man' taunt (not in Ganguli)",
+    "Dice hall: cloth is Dharma's, unseen; no glowing hand or sari from sky",
+    "Keeps her one line to Karna at the swayamvara (B01 20837-20839)",
+    "Fragrance: faint blue-lotus petal drift FX, never glow on skin"
+  ],
+  "sources": [
+    "Ganguli B01 19078-19103 (dark, lotus eyes, blue curly locks)",
+    "Ganguli B01 8433-8438",
+    "Ganguli B02 6273-6291",
+    "Ganguli B02 6448-6492, 6686-6695",
+    "Ganguli B03 25846-25848 (bark, deer-skins)",
+    "Ganguli B05 10937-10944"
+  ]
+}

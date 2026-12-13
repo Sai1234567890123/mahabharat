@@ -1,0 +1,119 @@
+{
+  "tag": "duhshasana_son",
+  "name": "Son of Duhshasana",
+  "title": "Young Kaurava prince (unnamed in Ganguli)",
+  "stage": "The thirteenth day, the mace fight, S6E19 sc12 (main descriptor)",
+  "kind": "human",
+  "sex": "male",
+  "age": 17,
+  "height_cm": 178,
+  "build": "heroic",
+  "skin": "#8E5A38",
+  "hair": {
+    "style": "top_knot",
+    "color": "#151314"
+  },
+  "beard": {
+    "style": "moustache",
+    "color": "#151314"
+  },
+  "headgear": {
+    "type": "diadem",
+    "color": "#8A4A28",
+    "accent": "#9C3A22",
+    "crest": "jewel",
+    "feather": false
+  },
+  "upper": {
+    "type": "cuirass",
+    "color": "#3A2E28",
+    "accent": "#8A4A28"
+  },
+  "uttariya": {
+    "type": "none",
+    "color": "#3A2E28",
+    "border": "#5A3426"
+  },
+  "lower": {
+    "type": "dhoti_short",
+    "color": "#3A2E28",
+    "border": "#5A3426",
+    "pattern": "plain"
+  },
+  "girdle": {
+    "type": "plaque_girdle",
+    "color": "#2A2220"
+  },
+  "jewellery": {
+    "metal": "#8A4A28",
+    "collar": "none",
+    "earrings": "hoops",
+    "armlets": false,
+    "bracelets": "wide",
+    "anklets": false,
+    "necklace": "none",
+    "sacred_thread": false,
+    "garland": "none"
+  },
+  "feet": "bare",
+  "held": {
+    "right": "duhshasana_son_mace",
+    "left": null,
+    "back": null
+  },
+  "pose": "weapon_shoulder",
+  "palette": [
+    {
+      "name": "Soot brown",
+      "hex": "#3A2E28"
+    },
+    {
+      "name": "Ember brown",
+      "hex": "#5A3426"
+    },
+    {
+      "name": "Dark copper",
+      "hex": "#8A4A28"
+    },
+    {
+      "name": "Carnelian",
+      "hex": "#9C3A22"
+    },
+    {
+      "name": "Iron",
+      "hex": "#3E3C3A"
+    }
+  ],
+  "callouts": [
+    "Reads as a hard silhouette against a low sun",
+    "High tight knot, dark-copper band, two loose locks",
+    "Dark-copper circlet, one carnelian (house stone)",
+    "Smoke-brown lacquered leather cuirass, copper studs",
+    "Soot-brown dhoti girded high, ember border",
+    "Heavy jaw, thin first moustache; no beard",
+    "Iron ribbed mace raised in both hands",
+    "No gold; never land the blow on screen"
+  ],
+  "drift_check": "Young, heavy-jawed, high tight knot, mace overhead, dark brown and dark copper, almost always a silhouette.",
+  "tell": "Shouts before he strikes (\"Wait! Wait!\"); rises fast.",
+  "props": [
+    "duhshasana_son_mace"
+  ],
+  "canon_notes": [
+    "Unnamed in Ganguli: never title him Durmasena or similar",
+    "Mace duel after both fall, not a sword in a ring of seven (B07 6797-6804)",
+    "Cut before the blow lands: dramatised (gore rule)"
+  ],
+  "sources": [
+    "Ganguli B07 6791-6804 (the mace fight)",
+    "Ganguli B07 6654-6658",
+    "Ganguli B08 305-307 (his death)"
+  ],
+  "passport": "studio/cast/duhshasana_son/passport.md",
+  "extras": [],
+  "variants": [],
+  "mark": {
+    "type": "none",
+    "color": "#F2EFE6"
+  }
+}

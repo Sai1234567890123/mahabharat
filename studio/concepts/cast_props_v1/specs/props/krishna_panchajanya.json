@@ -1,0 +1,41 @@
+{
+  "name": "Panchajanya, Krishna's conch",
+  "owners": [
+    "krishna"
+  ],
+  "type": "conch",
+  "length_m": 0.34,
+  "palette": [
+    {
+      "name": "Shell white",
+      "hex": "#F3EEE2"
+    },
+    {
+      "name": "Gold band",
+      "hex": "#D9A21B"
+    },
+    {
+      "name": "Crimson inlay",
+      "hex": "#8E2430"
+    }
+  ],
+  "params": {
+    "body": "#F3EEE2",
+    "metal": "#D9A21B",
+    "accent": "#8E2430",
+    "ornament": "filigree"
+  },
+  "callouts": [
+    "Indian chank: knobbly cone, twisted spire, spout",
+    "Gold filigree mouth band (design)",
+    "Named after the being Panchajana",
+    "Blown after Bhishma, never first"
+  ],
+  "canon": "'Hrishikesa blew (the conch called) Panchajanya' at the start of battle (B06 3481); listed among his things, B05 7534.",
+  "sources": [
+    "Ganguli B06 3478-3482",
+    "Ganguli B06 7429",
+    "Ganguli B05 7534"
+  ],
+  "id": "krishna_panchajanya"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "drupada_conch",
+  "name": "Drupada's conch",
+  "owners": [
+    "drupada"
+  ],
+  "type": "conch",
+  "length_m": 0.3,
+  "palette": [
+    {
+      "name": "Cream shell",
+      "hex": "#EFE6D2"
+    },
+    {
+      "name": "Violet cord",
+      "hex": "#7A3E7A"
+    }
+  ],
+  "params": {
+    "body": "#EFE6D2",
+    "metal": "#D9A21B",
+    "accent": "#7A3E7A",
+    "ornament": "band"
+  },
+  "callouts": [
+    "Plain cream conch, violet cord (design)",
+    "Never named on screen"
+  ],
+  "canon": "Blown at Kurukshetra, not named (B06 3486-3489).",
+  "sources": [
+    "Ganguli B06 3486-3489"
+  ]
+}

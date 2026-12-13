@@ -1,0 +1,49 @@
+{
+  "id": "kubera_pushpaka",
+  "name": "Pushpaka",
+  "owners": [
+    "kubera"
+  ],
+  "type": "chariot",
+  "length_m": 6.0,
+  "palette": [
+    {
+      "name": "Gold",
+      "hex": "#D9A21B"
+    },
+    {
+      "name": "Ruby",
+      "hex": "#9E1B32"
+    },
+    {
+      "name": "Sapphire",
+      "hex": "#2E4A8A"
+    },
+    {
+      "name": "Emerald",
+      "hex": "#1E6B4A"
+    },
+    {
+      "name": "Plum hangings",
+      "hex": "#5A2A4A"
+    }
+  ],
+  "params": {
+    "body": "#D9A21B",
+    "metal": "#D9A21B",
+    "accent": "#9E1B32",
+    "cloth": "#5A2A4A",
+    "count": 0,
+    "ornament": "gems"
+  },
+  "callouts": [
+    "Aerial car built by Viswakarma",
+    "Painted with diverse colours",
+    "No horses: it moves at his will",
+    "His seat at Gandhamadana"
+  ],
+  "canon": "'The elegant Pushpaka, constructed by Viswakarma, painted with diverse colours' (B03 17334-17336).",
+  "sources": [
+    "Ganguli B03 17334-17336"
+  ]
+}

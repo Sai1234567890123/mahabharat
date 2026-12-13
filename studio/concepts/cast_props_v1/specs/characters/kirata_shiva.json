@@ -1,0 +1,194 @@
+{
+  "tag": "kirata_shiva",
+  "name": "Shiva as the Kirata",
+  "title": "Mahadeva disguised as a mountain hunter",
+  "stage": "Hunter, S4E11 E11-07 to E11-12 (main descriptor)",
+  "passport": "studio/cast/kirata_shiva/passport.md",
+  "kind": "deity",
+  "sex": "male",
+  "age": 35,
+  "height_cm": 228,
+  "build": "giant",
+  "skin": "#A8722E",
+  "hair": {
+    "style": "jata",
+    "color": "#6B3A24"
+  },
+  "beard": {
+    "style": "none",
+    "color": "#6B3A24"
+  },
+  "headgear": {
+    "type": "flower_wreath",
+    "color": "#3D5A2A",
+    "accent": "#4F6B2E",
+    "crest": "none",
+    "feather": false
+  },
+  "mark": {
+    "type": "none",
+    "color": "#A8722E"
+  },
+  "upper": {
+    "type": "bare",
+    "color": "#A8722E",
+    "accent": "#4F6B2E"
+  },
+  "uttariya": {
+    "type": "left_shoulder",
+    "color": "#4F6B2E",
+    "border": "#3D5A2A"
+  },
+  "lower": {
+    "type": "bark_skirt",
+    "color": "#4A3424",
+    "border": "#4A3424",
+    "pattern": "plain"
+  },
+  "girdle": {
+    "type": "rope",
+    "color": "#7A5A3A"
+  },
+  "jewellery": {
+    "metal": "#E8DFC8",
+    "collar": "none",
+    "earrings": "none",
+    "armlets": false,
+    "bracelets": "none",
+    "anklets": false,
+    "necklace": "beads",
+    "sacred_thread": false,
+    "garland": "none"
+  },
+  "feet": "bare",
+  "held": {
+    "right": "kirata_shiva_bow",
+    "left": null,
+    "back": null
+  },
+  "extras": [
+    "quiver"
+  ],
+  "pose": "weapon_shoulder",
+  "palette": [
+    {
+      "name": "Bronze-gold skin",
+      "hex": "#A8722E"
+    },
+    {
+      "name": "Dark hide",
+      "hex": "#4A3424"
+    },
+    {
+      "name": "Leaf green",
+      "hex": "#4F6B2E"
+    },
+    {
+      "name": "Vine",
+      "hex": "#3D5A2A"
+    },
+    {
+      "name": "Hair",
+      "hex": "#6B3A24"
+    },
+    {
+      "name": "Tusk ivory",
+      "hex": "#E8DFC8"
+    }
+  ],
+  "callouts": [
+    "Huge, like a second Meru; Arjuna reaches his chest",
+    "Bronze-gold skin, satin sheen, never glowing",
+    "Clean-shaven; hair knot bound with green vine",
+    "Boar-tusk and red-seed necklace",
+    "Dark deer hide at waist, bark-rope tie",
+    "Short cape of green leaves over one shoulder",
+    "Very long dark bow; snake-headed arrows",
+    "No third eye, trident, crescent or metal"
+  ],
+  "drift_check": "Clean-shaven, vine-bound hair knot, hide and leaves, long dark bow, snake-headed arrows, bronze-gold skin with no glow and no wounds. No third eye, trident, crescent, blue throat or tiger skin.",
+  "tell": "Amusement: laughs as Arjuna's arrows vanish, leans on his bow, never defends.",
+  "props": [
+    "kirata_shiva_bow",
+    "kirata_shiva_snake_arrows"
+  ],
+  "variants": [
+    {
+      "label": "With Arjuna's garland (E11-12-04)",
+      "override": {
+        "headgear": {
+          "type": "flower_wreath",
+          "color": "#F2EEDC",
+          "accent": "#E8C547",
+          "crest": "none",
+          "feather": false
+        }
+      }
+    },
+    {
+      "label": "True form (= @shiva, E11-13)",
+      "override": {
+        "skin": "#C6C3BD",
+        "hair": {
+          "style": "jata",
+          "color": "#6B3A24"
+        },
+        "headgear": {
+          "type": "jata_crescent",
+          "color": "#6B3A24",
+          "accent": "#D7DADF",
+          "crest": "crescent",
+          "feather": false
+        },
+        "uttariya": {
+          "type": "none",
+          "color": "#C6C3BD",
+          "border": "#C6C3BD"
+        },
+        "lower": {
+          "type": "tiger_skin",
+          "color": "#C98A3A",
+          "border": "#2A2018",
+          "pattern": "stripes"
+        },
+        "girdle": {
+          "type": "none",
+          "color": "#2A2018"
+        },
+        "jewellery": {
+          "metal": "#D9A21B",
+          "collar": "none",
+          "earrings": "none",
+          "armlets": true,
+          "bracelets": "none",
+          "anklets": false,
+          "necklace": "rudraksha",
+          "sacred_thread": false,
+          "garland": "none"
+        },
+        "extras": [
+          "third_eye",
+          "crescent_moon"
+        ],
+        "held": {
+          "right": "shiva_trishula",
+          "left": null,
+          "back": "shiva_pinaka"
+        },
+        "pose": "stand"
+      }
+    }
+  ],
+  "canon_notes": [
+    "Both arrows hit Muka at the same instant (B03 4282-4283)",
+    "Shiva is never wounded; the sword breaks on his crown (B03 4334, 4369)",
+    "Arjuna is beaten senseless, no win or draw (B03 4386-4392)",
+    "Clay image, not a sand linga (B03 4396)"
+  ],
+  "sources": [
+    "Ganguli B03 4253-4262 (golden tree, second Meru, bow, snake arrows)",
+    "B03 4323-4392 (the fight)",
+    "B03 4394-4404 (garland on the crown)",
+    "B03 4401-4547 (true form, Pashupata)"
+  ]
+}

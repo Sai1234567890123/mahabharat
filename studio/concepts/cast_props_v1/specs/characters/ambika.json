@@ -1,0 +1,177 @@
+{
+  "tag": "ambika",
+  "name": "Ambika",
+  "title": "Princess of Kasi, queen of the Kurus",
+  "stage": "Young queen, S1E03 (main descriptor)",
+  "passport": "studio/cast/ambika/passport.md",
+  "kind": "human",
+  "sex": "female",
+  "age": 17,
+  "height_cm": 166,
+  "build": "athletic",
+  "skin": "#B07D4A",
+  "hair": {
+    "style": "bun",
+    "color": "#121012"
+  },
+  "beard": {
+    "style": "none",
+    "color": "#121012"
+  },
+  "headgear": {
+    "type": "none",
+    "color": "#F4F0E4",
+    "accent": "#F4F0E4",
+    "crest": "none",
+    "feather": false
+  },
+  "mark": {
+    "type": "none",
+    "color": "#B3261E"
+  },
+  "upper": {
+    "type": "breast_band",
+    "color": "#2E3A6E",
+    "accent": "#C9CDD2"
+  },
+  "uttariya": {
+    "type": "left_shoulder",
+    "color": "#2E3A6E",
+    "border": "#C9CDD2"
+  },
+  "lower": {
+    "type": "skirt_long",
+    "color": "#2E3A6E",
+    "border": "#C9CDD2",
+    "pattern": "plain"
+  },
+  "girdle": {
+    "type": "plaque_girdle",
+    "color": "#D9A21B"
+  },
+  "jewellery": {
+    "metal": "#D9A21B",
+    "collar": "none",
+    "earrings": "studs",
+    "armlets": false,
+    "bracelets": "stacked",
+    "anklets": true,
+    "necklace": "beads",
+    "sacred_thread": false,
+    "garland": "none"
+  },
+  "feet": "bare",
+  "held": {
+    "right": null,
+    "left": null,
+    "back": null
+  },
+  "extras": [],
+  "pose": "stand",
+  "palette": [
+    {
+      "name": "Indigo silk",
+      "hex": "#2E3A6E"
+    },
+    {
+      "name": "Silver",
+      "hex": "#C9CDD2"
+    },
+    {
+      "name": "Jasmine white",
+      "hex": "#F4F0E4"
+    },
+    {
+      "name": "Mourning white",
+      "hex": "#EEEAE0"
+    },
+    {
+      "name": "Molten-gold-brown skin",
+      "hex": "#B07D4A"
+    }
+  ],
+  "callouts": [
+    "Deep indigo silk sari, broad silver border",
+    "Heavy low knot of curls, white jasmine in it",
+    "Gold ear drops like small bells",
+    "Gold necklace of round beads (given to the maid)",
+    "Gold bangles stacked on both wrists",
+    "Thin SILVER anklets",
+    "Never pale skin, never a crown",
+    "Defining beat: eyes squeezed shut"
+  ],
+  "drift_check": "Indigo silk with silver, low curly knot, molten-gold-brown skin, round soft face; not Ambalika's green.",
+  "tell": "Looks down and away when afraid; fastens her own gold on the maid with her own hands.",
+  "props": [
+    "ambika_ornaments"
+  ],
+  "variants": [
+    {
+      "label": "Widow, mourning (S1E03 sc09, sc11)",
+      "override": {
+        "upper": {
+          "type": "breast_band",
+          "color": "#EEEAE0",
+          "accent": "#2E3A6E"
+        },
+        "uttariya": {
+          "type": "left_shoulder",
+          "color": "#EEEAE0",
+          "border": "#2E3A6E"
+        },
+        "lower": {
+          "type": "skirt_long",
+          "color": "#EEEAE0",
+          "border": "#2E3A6E",
+          "pattern": "plain"
+        },
+        "jewellery": {
+          "metal": "#C9CDD2",
+          "collar": "none",
+          "earrings": "none",
+          "armlets": false,
+          "bracelets": "none",
+          "anklets": false,
+          "necklace": "none",
+          "sacred_thread": false,
+          "garland": "none"
+        }
+      }
+    },
+    {
+      "label": "Queen-mother (S1E04-S1E05)",
+      "override": {
+        "hair": {
+          "style": "bun",
+          "color": "#35302F"
+        },
+        "uttariya": {
+          "type": "over_head",
+          "color": "#3E4870",
+          "border": "#C9CDD2"
+        },
+        "jewellery": {
+          "metal": "#D9A21B",
+          "collar": "none",
+          "earrings": "studs",
+          "armlets": false,
+          "bracelets": "none",
+          "anklets": false,
+          "necklace": "beads",
+          "sacred_thread": false,
+          "garland": "none"
+        }
+      }
+    }
+  ],
+  "canon_notes": [
+    "Ambika, not Ambalika, sends the maid in her own ornaments (B01 13050-13056)",
+    "Vyasa states consequences, no curse",
+    "Mourning white is a design choice, not Ganguli"
+  ],
+  "sources": [
+    "Ganguli B01 12605-12613 (tall, molten gold, black curly hair)",
+    "Ganguli B01 13007-13013 (closes her eyes)",
+    "Ganguli B01 13049-13056 (sends the maid)"
+  ]
+}

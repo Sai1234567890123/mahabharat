@@ -1,0 +1,118 @@
+{
+  "tag": "matali",
+  "name": "Matali",
+  "title": "Charioteer of Indra",
+  "stage": "S4E11 sc15, the car comes down (main descriptor)",
+  "passport": "studio/cast/matali/passport.md",
+  "kind": "celestial",
+  "sex": "male",
+  "age": 45,
+  "height_cm": 176,
+  "build": "athletic",
+  "skin": "#C49468",
+  "hair": {
+    "style": "top_knot",
+    "color": "#141210"
+  },
+  "beard": {
+    "style": "short",
+    "color": "#3A3632"
+  },
+  "headgear": {
+    "type": "turban",
+    "color": "#F0F0EC",
+    "accent": "#D9A21B",
+    "crest": "none",
+    "feather": false
+  },
+  "mark": {
+    "type": "none",
+    "color": "#F0F0EC"
+  },
+  "upper": {
+    "type": "scale_mail",
+    "color": "#D9A21B",
+    "accent": "#F0F0EC"
+  },
+  "uttariya": {
+    "type": "left_shoulder",
+    "color": "#6E7480",
+    "border": "#6E7480"
+  },
+  "lower": {
+    "type": "dhoti_short",
+    "color": "#F0F0EC",
+    "border": "#D9A21B",
+    "pattern": "plain"
+  },
+  "girdle": {
+    "type": "sash",
+    "color": "#6E7480"
+  },
+  "jewellery": {
+    "metal": "#D9A21B",
+    "collar": "none",
+    "earrings": "hoops",
+    "armlets": false,
+    "bracelets": "wide",
+    "anklets": false,
+    "necklace": "none",
+    "sacred_thread": false,
+    "garland": "none"
+  },
+  "feet": "bare",
+  "held": {
+    "right": "matali_goad",
+    "left": null,
+    "back": null
+  },
+  "extras": [],
+  "pose": "staff",
+  "palette": [
+    {
+      "name": "Gold",
+      "hex": "#D9A21B"
+    },
+    {
+      "name": "Cloud white",
+      "hex": "#F0F0EC"
+    },
+    {
+      "name": "Storm grey",
+      "hex": "#6E7480"
+    },
+    {
+      "name": "Goad wood",
+      "hex": "#3A2A1E"
+    },
+    {
+      "name": "Golden-brown skin",
+      "hex": "#C49468"
+    }
+  ],
+  "callouts": [
+    "Cloud-white turban with a gold band",
+    "Close corselet of small gold scales",
+    "Storm-grey sash crossed over the chest",
+    "Short dark beard shot with silver, curled moustache",
+    "Gold bracers; thick gold rein wristlet (right)",
+    "Long dark-wood goad tipped with gold",
+    "No orange, no silver, no wings or cape"
+  ],
+  "drift_check": "Gold scale corselet, white turban with gold band, grey sash, goad in hand, short beard. Winged helmet, cape, stirrups, lash whip or orange means a failed shot.",
+  "tell": "Bows from the waist as he steps down, then waits motionless at the reins.",
+  "props": [
+    "matali_goad",
+    "indra_chariot"
+  ],
+  "variants": [],
+  "canon_notes": [
+    "Matali comes alone with the car; Indra does not ride down (B03 4707-4713).",
+    "Golden wind-swift horses, no wings (B03 4701)."
+  ],
+  "sources": [
+    "Ganguli B03 4700-4708 (horses of golden hue, 'charioteer decked in gold')",
+    "Ganguli B03 4709-4735",
+    "Ganguli B03 4760-4792 (the road of stars)"
+  ]
+}

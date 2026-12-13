@@ -1,0 +1,39 @@
+{
+  "id": "yama_mace",
+  "name": "Yama's mace (danda)",
+  "owners": [
+    "yama"
+  ],
+  "type": "mace",
+  "length_m": 0.85,
+  "palette": [
+    {
+      "name": "Dark iron",
+      "hex": "#2E2C2A"
+    },
+    {
+      "name": "Gold bands",
+      "hex": "#D9A21B"
+    },
+    {
+      "name": "Madder grip",
+      "hex": "#7E1E1A"
+    }
+  ],
+  "params": {
+    "body": "#2E2C2A",
+    "metal": "#D9A21B",
+    "accent": "#7E1E1A",
+    "ornament": "band"
+  },
+  "callouts": [
+    "Short, heavy, dark iron",
+    "Gold bands (design for shape)",
+    "Given to Arjuna, 'incapable of being baffled'"
+  ],
+  "canon": "'With the mace in hand, came there on his car' (B03 4570); gives Arjuna 'the mace I wield' (B03 4606-4613).",
+  "sources": [
+    "Ganguli B03 4570",
+    "Ganguli B03 4606-4613"
+  ]
+}

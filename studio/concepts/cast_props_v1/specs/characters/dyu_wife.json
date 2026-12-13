@@ -1,0 +1,118 @@
+{
+  "tag": "dyu_wife",
+  "name": "Dyu's wife",
+  "title": "Wife of the Vasu Dyu (unnamed in Ganguli)",
+  "stage": "Points at Nandini, S1E02 E02-09-03 (main descriptor)",
+  "passport": "studio/cast/dyu_wife/passport.md",
+  "kind": "celestial",
+  "sex": "female",
+  "age": 25,
+  "height_cm": 160,
+  "build": "slim",
+  "skin": "#B07A4A",
+  "hair": {
+    "style": "braid",
+    "color": "#141110"
+  },
+  "beard": {
+    "style": "none",
+    "color": "#141110"
+  },
+  "headgear": {
+    "type": "diadem",
+    "color": "#D9A21B",
+    "accent": "#F4F1E6",
+    "crest": "none",
+    "feather": false
+  },
+  "mark": {
+    "type": "none",
+    "color": "#D46A8C"
+  },
+  "upper": {
+    "type": "breast_band",
+    "color": "#F3F1EA",
+    "accent": "#D46A8C"
+  },
+  "uttariya": {
+    "type": "both_shoulders",
+    "color": "#D46A8C",
+    "border": "#D9A21B"
+  },
+  "lower": {
+    "type": "skirt_long",
+    "color": "#F3F1EA",
+    "border": "#D46A8C",
+    "pattern": "plain"
+  },
+  "girdle": {
+    "type": "plaque_girdle",
+    "color": "#D9A21B"
+  },
+  "jewellery": {
+    "metal": "#D9A21B",
+    "collar": "thin",
+    "earrings": "lotus",
+    "armlets": false,
+    "bracelets": "thin",
+    "anklets": true,
+    "necklace": "medallion",
+    "sacred_thread": false,
+    "garland": "none"
+  },
+  "feet": "bare",
+  "held": {
+    "right": null,
+    "left": null,
+    "back": null
+  },
+  "extras": [
+    "halo"
+  ],
+  "pose": "stand",
+  "palette": [
+    {
+      "name": "White silk",
+      "hex": "#F3F1EA"
+    },
+    {
+      "name": "Lotus rose",
+      "hex": "#D46A8C"
+    },
+    {
+      "name": "Gold",
+      "hex": "#D9A21B"
+    },
+    {
+      "name": "Golden-brown skin",
+      "hex": "#B07A4A"
+    },
+    {
+      "name": "Halo rim",
+      "hex": "#E8D7A8"
+    }
+  ],
+  "callouts": [
+    "Slender-waisted, lotus-eyed, kohl-lined",
+    "Loose side braid wound with small white flowers",
+    "Gold ornament at the parting, not a crown",
+    "Gold ear drops shaped like lotus buds",
+    "Fine gold necklace with one rose stone",
+    "White silk sari, broad lotus-rose border",
+    "Lotus-rose scarf; thin painted halo ring",
+    "Pointing hand: shows Dyu the cow Nandini"
+  ],
+  "drift_check": "White sari with lotus-rose border, rose scarf, side braid with white flowers, lotus-bud ear drops, halo ring.",
+  "tell": "A small eager smile; points at what she wants for her friend.",
+  "props": [],
+  "variants": [],
+  "canon_notes": [
+    "Never named in Ganguli: credit as 'Dyu's wife'",
+    "Motive is kindness for her friend Jitavati, not greed",
+    "Halo is energy only, never glow on skin"
+  ],
+  "sources": [
+    "Ganguli B01 12070-12075 (slender-waisted wife; sees Nandini)",
+    "Ganguli B01 12077-12093 (black-eyed, faultless; lotus-eyed)"
+  ]
+}

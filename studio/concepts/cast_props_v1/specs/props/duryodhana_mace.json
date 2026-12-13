@@ -1,0 +1,43 @@
+{
+  "name": "Duryodhana's iron mace",
+  "owners": [
+    "duryodhana"
+  ],
+  "type": "mace",
+  "length_m": 1.4,
+  "palette": [
+    {
+      "name": "Dark iron",
+      "hex": "#2E2C2B"
+    },
+    {
+      "name": "Red-gold bands",
+      "hex": "#B9772F"
+    },
+    {
+      "name": "Leather loop",
+      "hex": "#5A3A22"
+    },
+    {
+      "name": "Black enamel",
+      "hex": "#14110E"
+    }
+  ],
+  "params": {
+    "body": "#2E2C2B",
+    "metal": "#B9772F",
+    "accent": "#5A3A22",
+    "ornament": "band"
+  },
+  "callouts": [
+    "Round head with vertical flutes (never eight-sided)",
+    "Dark iron, red-gold bands",
+    "Leather wrist-loop = Ganguli's 'sling'",
+    "Total length about 140 cm"
+  ],
+  "canon": "'heavy mace ... decked with gold ... mace of iron ... equipped with a sling' (B09 4324-4329).",
+  "sources": [
+    "Ganguli B09-shalya 4322-4329"
+  ],
+  "id": "duryodhana_mace"
+}

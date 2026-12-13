@@ -1,0 +1,43 @@
+{
+  "name": "Draupadi's swayamvara dish and garland",
+  "owners": [
+    "draupadi"
+  ],
+  "type": "vessel",
+  "length_m": 0.36,
+  "palette": [
+    {
+      "name": "Gold dish",
+      "hex": "#D9A21B"
+    },
+    {
+      "name": "White flowers",
+      "hex": "#F4F0E4"
+    },
+    {
+      "name": "Blue flowers",
+      "hex": "#4C5FA8"
+    },
+    {
+      "name": "Leaf green",
+      "hex": "#5E7A3A"
+    }
+  ],
+  "params": {
+    "body": "#D9A21B",
+    "metal": "#D9A21B",
+    "accent": "#4C5FA8",
+    "cloth": "#F4F0E4",
+    "ornament": "lotus"
+  },
+  "callouts": [
+    "Shallow gold dish of arghya offerings",
+    "Garland of white and blue flowers draped over",
+    "Carried in both hands into the arena"
+  ],
+  "canon": "'bearing in her hand a dish of gold ... and a garland of flowers' (B01 20693-20697).",
+  "sources": [
+    "Ganguli B01 20693-20697"
+  ],
+  "id": "draupadi_swayamvara_dish"
+}

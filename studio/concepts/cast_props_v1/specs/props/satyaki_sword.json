@@ -1,0 +1,45 @@
+{
+  "id": "satyaki_sword",
+  "name": "Satyaki's sword",
+  "owners": [
+    "satyaki"
+  ],
+  "type": "sword",
+  "length_m": 0.65,
+  "palette": [
+    {
+      "name": "Bronze-steel blade",
+      "hex": "#8E9196"
+    },
+    {
+      "name": "Dark grip",
+      "hex": "#3A2A20"
+    },
+    {
+      "name": "Gold fittings",
+      "hex": "#C9963A"
+    },
+    {
+      "name": "Pine scabbard",
+      "hex": "#23443A"
+    }
+  ],
+  "params": {
+    "body": "#8E9196",
+    "metal": "#8E9196",
+    "wood": "#3A2A20",
+    "accent": "#C9963A",
+    "cloth": "#23443A",
+    "ornament": "band"
+  },
+  "callouts": [
+    "Short broad blade (design)",
+    "Gold hilt fittings, pine-green scabbard",
+    "Worn on the left hip",
+    "Kills Kritavarma with a sword at Prabhasa (off-screen)"
+  ],
+  "canon": "At Prabhasa he kills Kritavarma with a sword (B16 277-278); shape is design.",
+  "sources": [
+    "Ganguli B16 268-278"
+  ]
+}

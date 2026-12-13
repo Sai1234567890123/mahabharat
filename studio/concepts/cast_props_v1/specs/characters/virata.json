@@ -1,0 +1,156 @@
+{
+  "tag": "virata",
+  "name": "Virata",
+  "title": "Aged king of the Matsyas",
+  "stage": "King at court, S4E15 (main descriptor)",
+  "passport": "studio/cast/virata/passport.md",
+  "kind": "human",
+  "sex": "male",
+  "age": 65,
+  "height_cm": 174,
+  "build": "heavy",
+  "skin": "#9A6A45",
+  "hair": {
+    "style": "short",
+    "color": "#D9D6CF"
+  },
+  "beard": {
+    "style": "full",
+    "color": "#D9D6CF"
+  },
+  "headgear": {
+    "type": "crown_low",
+    "color": "#D9A21B",
+    "accent": "#5E7F8E",
+    "crest": "jewel",
+    "feather": false
+  },
+  "mark": {
+    "type": "none",
+    "color": "#D9A21B"
+  },
+  "upper": {
+    "type": "bare",
+    "color": "#7D97A8",
+    "accent": "#D9A21B"
+  },
+  "uttariya": {
+    "type": "both_shoulders",
+    "color": "#7D97A8",
+    "border": "#D9A21B"
+  },
+  "lower": {
+    "type": "dhoti_long",
+    "color": "#7D97A8",
+    "border": "#D9A21B",
+    "pattern": "plain"
+  },
+  "girdle": {
+    "type": "gold_belt",
+    "color": "#D9A21B"
+  },
+  "jewellery": {
+    "metal": "#D9A21B",
+    "collar": "broad",
+    "earrings": "studs",
+    "armlets": true,
+    "bracelets": "stacked",
+    "anklets": false,
+    "necklace": "none",
+    "sacred_thread": false,
+    "garland": "none"
+  },
+  "feet": "bare",
+  "held": {
+    "right": "virata_dice",
+    "left": null,
+    "back": null
+  },
+  "extras": [],
+  "pose": "stand",
+  "palette": [
+    {
+      "name": "Silver-blue",
+      "hex": "#7D97A8"
+    },
+    {
+      "name": "Gold",
+      "hex": "#D9A21B"
+    },
+    {
+      "name": "Fish enamel",
+      "hex": "#5E7F8E"
+    },
+    {
+      "name": "Grey-white hair",
+      "hex": "#D9D6CF"
+    },
+    {
+      "name": "Medium-brown skin",
+      "hex": "#9A6A45"
+    }
+  ],
+  "callouts": [
+    "Stepped-tower gold crown, kept low (period rule)",
+    "Small blue-grey enamel fish on crown front",
+    "Silver-blue silk dhoti and uttariya, gold borders",
+    "Broad gold collar of tiny suns and circles",
+    "Full rounded grey-white beard, trimmed close",
+    "Gold ear discs, heavy armlets and rings",
+    "Die in hand (Kanka's dice companion)",
+    "Round chest, comfortable paunch; barefoot"
+  ],
+  "drift_check": "Old, round and kindly, not a fool; rounded grey-white beard; silver-blue, never royal navy.",
+  "tell": "Talks with his hands, laughs from the belly, flares up fast and is sorry fast.",
+  "props": [
+    "virata_dice",
+    "virata_sun_disc_standard"
+  ],
+  "variants": [
+    {
+      "label": "War dress (Trigarta battle, S6)",
+      "override": {
+        "headgear": {
+          "type": "helmet",
+          "color": "#D9A21B",
+          "accent": "#5E7F8E",
+          "crest": "plume",
+          "feather": false
+        },
+        "upper": {
+          "type": "scale_mail",
+          "color": "#B08A3A",
+          "accent": "#D9A21B"
+        },
+        "uttariya": {
+          "type": "none",
+          "color": "#7D97A8",
+          "border": "#D9A21B"
+        },
+        "lower": {
+          "type": "dhoti_short",
+          "color": "#7D97A8",
+          "border": "#D9A21B",
+          "pattern": "plain"
+        },
+        "held": {
+          "right": null,
+          "left": null,
+          "back": null
+        },
+        "pose": "stand"
+      }
+    }
+  ],
+  "canon_notes": [
+    "No fish on the Matsya banner: standard is a gold sun/moon disc (B04 2780-2781)",
+    "Dice blow: wide shot only, no blood close-up",
+    "Prince Uttara and his elder brother Sanksha are separate (do not merge)"
+  ],
+  "sources": [
+    "Ganguli B04 63-65 (the aged Virata)",
+    "Ganguli B04 2767-2781 (mail of a hundred suns; gold standard)",
+    "Ganguli B04 5952-5962 (strikes Kanka with a die)",
+    "Ganguli B07 24934-24943 (killed by Drona)"
+  ]
+}

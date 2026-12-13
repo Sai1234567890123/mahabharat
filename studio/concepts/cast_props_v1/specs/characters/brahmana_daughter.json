@@ -1,0 +1,111 @@
+{
+  "tag": "brahmana_daughter",
+  "passport": "studio/cast/brahmana_daughter/passport.md",
+  "name": "The Brahmana's daughter of Ekachakra",
+  "title": "Offers herself to the Rakshasa",
+  "stage": "S2E06 sc14, E06-14-03 (main descriptor)",
+  "kind": "child",
+  "sex": "female",
+  "age": 14,
+  "height_cm": 145,
+  "build": "child",
+  "skin": "#9A6644",
+  "hair": {
+    "style": "braid",
+    "color": "#16110E"
+  },
+  "beard": {
+    "style": "none",
+    "color": "#16110E"
+  },
+  "headgear": {
+    "type": "none",
+    "color": "#16110E",
+    "accent": "#16110E",
+    "crest": "none",
+    "feather": false
+  },
+  "mark": {
+    "type": "none",
+    "color": "#E8E2D2"
+  },
+  "upper": {
+    "type": "shawl_wrap",
+    "color": "#E8E2D2",
+    "accent": "#A9B86A"
+  },
+  "uttariya": {
+    "type": "left_shoulder",
+    "color": "#E8E2D2",
+    "border": "#A9B86A"
+  },
+  "lower": {
+    "type": "antariya_pleated",
+    "color": "#E8E2D2",
+    "border": "#A9B86A",
+    "pattern": "plain"
+  },
+  "girdle": {
+    "type": "sash",
+    "color": "#E8E2D2"
+  },
+  "jewellery": {
+    "metal": "#F1ECE2",
+    "collar": "none",
+    "earrings": "none",
+    "armlets": false,
+    "bracelets": "none",
+    "anklets": false,
+    "necklace": "beads",
+    "sacred_thread": false,
+    "garland": "none"
+  },
+  "feet": "bare",
+  "held": {
+    "right": null,
+    "left": null,
+    "back": null
+  },
+  "extras": [],
+  "pose": "stand",
+  "palette": [
+    {
+      "name": "Worn white",
+      "hex": "#E8E2D2"
+    },
+    {
+      "name": "Pale leaf green border",
+      "hex": "#A9B86A"
+    },
+    {
+      "name": "Seed white",
+      "hex": "#F1ECE2"
+    },
+    {
+      "name": "Hair black",
+      "hex": "#16110E"
+    }
+  ],
+  "callouts": [
+    "Two plaits tied with cotton thread",
+    "Worn white cotton half-sari",
+    "Faded pale leaf-green border only",
+    "One thread of tiny white seeds at the throat",
+    "No other ornaments; bare feet",
+    "Small for fourteen; set, determined mouth",
+    "Not Sahadeva's or Madri's green: paler"
+  ],
+  "drift_check": "Slight girl of fourteen, two plaits, worn white half-sari with a faded pale-green border, eyes wet, mouth set.",
+  "tell": "A child acting grown-up: the set little mouth while the eyes fill.",
+  "props": [],
+  "variants": [],
+  "canon_notes": [
+    "Unnamed in Ganguli",
+    "Her offer is canon and her own words (B01 18436-18476)"
+  ],
+  "sources": [
+    "Ganguli B01 18436-18476 (she offers herself)",
+    "Ganguli B01 18555-18556 (young and helpless)",
+    "research/costume_textiles_jewellery.md rules 1-2 (unstitched antariya and uttariya)"
+  ]
+}

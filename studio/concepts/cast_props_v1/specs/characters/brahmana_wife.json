@@ -1,0 +1,114 @@
+{
+  "tag": "brahmana_wife",
+  "name": "The Brahmana's wife",
+  "title": "Wife of the Brahmana of Ekachakra",
+  "stage": "Ekachakra, S2E06 sc14 (main descriptor, one shot E06-14-03)",
+  "passport": "studio/cast/brahmana_wife/passport.md",
+  "kind": "human",
+  "sex": "female",
+  "age": 38,
+  "height_cm": 158,
+  "build": "slim",
+  "skin": "#8A5A3C",
+  "hair": {
+    "style": "bun",
+    "color": "#1C1714"
+  },
+  "beard": {
+    "style": "none",
+    "color": "#1C1714"
+  },
+  "headgear": {
+    "type": "veil",
+    "color": "#E8E2D2",
+    "accent": "#A8626A",
+    "crest": "none",
+    "feather": false
+  },
+  "mark": {
+    "type": "bindi",
+    "color": "#F1ECE2"
+  },
+  "upper": {
+    "type": "shawl_wrap",
+    "color": "#E8E2D2",
+    "accent": "#A8626A"
+  },
+  "uttariya": {
+    "type": "over_head",
+    "color": "#E8E2D2",
+    "border": "#A8626A"
+  },
+  "lower": {
+    "type": "skirt_long",
+    "color": "#E8E2D2",
+    "border": "#A8626A",
+    "pattern": "plain"
+  },
+  "girdle": {
+    "type": "none",
+    "color": "#E8E2D2"
+  },
+  "jewellery": {
+    "metal": "#F1ECE2",
+    "collar": "none",
+    "earrings": "none",
+    "armlets": false,
+    "bracelets": "thin",
+    "anklets": false,
+    "necklace": "none",
+    "sacred_thread": false,
+    "garland": "none"
+  },
+  "feet": "bare",
+  "held": {
+    "right": null,
+    "left": null,
+    "back": null
+  },
+  "extras": [],
+  "pose": "hands_folded",
+  "palette": [
+    {
+      "name": "Worn white",
+      "hex": "#E8E2D2"
+    },
+    {
+      "name": "Faded madder rose",
+      "hex": "#A8626A"
+    },
+    {
+      "name": "Shell",
+      "hex": "#F1ECE2"
+    },
+    {
+      "name": "Warm brown skin",
+      "hex": "#8A5A3C"
+    },
+    {
+      "name": "Hair black",
+      "hex": "#1C1714"
+    }
+  ],
+  "callouts": [
+    "Worn white cotton sari, end drawn over her head",
+    "Faded madder-rose border only (not Kunti coral)",
+    "Thin plain conch-shell bangles, her only ornament",
+    "Tiny dot of white sandal paste between the brows",
+    "Black hair, a few grey threads, low plain knot",
+    "Eyes red with weeping, but upright",
+    "Bare feet"
+  ],
+  "drift_check": "Worn white sari with faded rose border over her head; shell bangles; upright, in tears; no gold.",
+  "tell": "Upright and steady even in tears; she offers herself first.",
+  "props": [],
+  "variants": [],
+  "canon_notes": [
+    "Unnamed in Ganguli; she offers to die in her husband's place first (B01 18342-18400)",
+    "Her speech is cut in S2E06 for time, not for canon"
+  ],
+  "sources": [
+    "Ganguli B01 18284 (the Brahmana with wife, son and daughter)",
+    "Ganguli B01 18342-18400 (her offer)"
+  ]
+}

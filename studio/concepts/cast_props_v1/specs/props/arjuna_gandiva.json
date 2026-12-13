@@ -1,0 +1,49 @@
+{
+  "id": "arjuna_gandiva",
+  "name": "Gandiva, Arjuna's bow",
+  "owners": [
+    "arjuna",
+    "varuna"
+  ],
+  "type": "longbow",
+  "length_m": 1.95,
+  "palette": [
+    {
+      "name": "Black limbs",
+      "hex": "#141210"
+    },
+    {
+      "name": "Spiral gold bands",
+      "hex": "#D4A42A"
+    },
+    {
+      "name": "Gold tips",
+      "hex": "#E2B84A"
+    },
+    {
+      "name": "Grip leather",
+      "hex": "#5A3A22"
+    }
+  ],
+  "params": {
+    "body": "#141210",
+    "wood": "#141210",
+    "metal": "#D4A42A",
+    "accent": "#E2B84A",
+    "ornament": "band"
+  },
+  "callouts": [
+    "Tall recurve, 1.95 m (matches krk_great_bow)",
+    "Black limbs wrapped in spiral gold bands",
+    "A hundred gold bosses, radiant gold tips (B04)",
+    "Tall slim double curve, small recurved tips",
+    "Carried in the left hand; strung forcibly"
+  ],
+  "canon": "Varuna gives the celestial bow Gandiva, 'variegated with excellent colours', with two inexhaustible quivers (B01 24212-24222); 'a hundred golden bosses' (B04 3659-3676).",
+  "sources": [
+    "Ganguli B01 24212-24222, 24244-24250",
+    "Ganguli B04 3608-3611, 3659-3676",
+    "studio/cast/arjuna/passport.md (locked design)",
+    "world/kurukshetra/game_props/README.md"
+  ]
+}

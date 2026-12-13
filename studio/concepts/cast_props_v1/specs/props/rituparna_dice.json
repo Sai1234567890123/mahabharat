@@ -1,0 +1,40 @@
+{
+  "id": "rituparna_dice",
+  "name": "Rituparna's dice set",
+  "owners": [
+    "rituparna"
+  ],
+  "type": "dice",
+  "length_m": 0.2,
+  "palette": [
+    {
+      "name": "Ivory dice",
+      "hex": "#EDE6D4"
+    },
+    {
+      "name": "Wooden case",
+      "hex": "#6B4E32"
+    },
+    {
+      "name": "Gold",
+      "hex": "#D9A21B"
+    }
+  ],
+  "params": {
+    "body": "#EDE6D4",
+    "wood": "#6B4E32",
+    "metal": "#D9A21B",
+    "ornament": "none",
+    "cloth": "#6B4E32",
+    "accent": "#1A1816"
+  },
+  "callouts": [
+    "Small ivory dice in a wooden case (design)",
+    "His science of dice and numbers",
+    "Case drawn as the dark wood board under the dice"
+  ],
+  "canon": "'Proficient at dice besides being versed in numbers'; trades dice-lore for horse-lore (B03 7522-7530).",
+  "sources": [
+    "Ganguli B03 7522-7530"
+  ]
+}

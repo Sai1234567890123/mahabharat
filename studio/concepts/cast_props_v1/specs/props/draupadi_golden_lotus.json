@@ -1,0 +1,39 @@
+{
+  "name": "Golden lotus of Kubera's lake",
+  "owners": [
+    "draupadi",
+    "bhima"
+  ],
+  "type": "lotus",
+  "length_m": 0.45,
+  "palette": [
+    {
+      "name": "Gold petals",
+      "hex": "#E3B23C"
+    },
+    {
+      "name": "Petal shadow",
+      "hex": "#A8741C"
+    },
+    {
+      "name": "Stem green",
+      "hex": "#4E6B34"
+    }
+  ],
+  "params": {
+    "body": "#E3B23C",
+    "metal": "#A8741C",
+    "accent": "#4E6B34",
+    "ornament": "none"
+  },
+  "callouts": [
+    "Thousand-petalled golden lotus on a long stem",
+    "Fetched by Bhima for her (S4E13)",
+    "Real flower of gold hue, not a metal cast"
+  ],
+  "canon": "Bhima fetches the golden lotuses of Kubera's lake for Draupadi (B03 16361-16488, B03C152-C153).",
+  "sources": [
+    "Ganguli B03-vana 16361-16488"
+  ],
+  "id": "draupadi_golden_lotus"
+}

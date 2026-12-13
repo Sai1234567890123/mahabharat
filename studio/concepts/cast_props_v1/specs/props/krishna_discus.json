@@ -1,0 +1,41 @@
+{
+  "name": "Krishna's discus",
+  "owners": [
+    "krishna"
+  ],
+  "type": "discus",
+  "length_m": 0.42,
+  "palette": [
+    {
+      "name": "Razor steel",
+      "hex": "#C9CDD2"
+    },
+    {
+      "name": "Sun gold",
+      "hex": "#D9A21B"
+    },
+    {
+      "name": "Iron pole",
+      "hex": "#3A3632"
+    }
+  ],
+  "params": {
+    "body": "#C9CDD2",
+    "metal": "#D9A21B",
+    "accent": "#3A3632",
+    "ornament": "sun",
+    "count": 12
+  },
+  "callouts": [
+    "Disc with razor-sharp rim, 'beautiful nave'",
+    "Iron pole through the central hole",
+    "Iron rim may carry a flame edge; no wound motif",
+    "Name not said on screen at Khandava"
+  ],
+  "canon": "Agni gives 'a discus with an iron pole attached to a hole in the centre' (B01 24250-24253); whirled at Bhishma, 'edge sharp as a razor, effulgent as the sun' (B06 8609-8612).",
+  "sources": [
+    "Ganguli B01 24250-24257",
+    "Ganguli B06 8609-8621"
+  ],
+  "id": "krishna_discus"
+}

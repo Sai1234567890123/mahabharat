@@ -1,0 +1,167 @@
+{
+  "tag": "uttara_kumara",
+  "name": "Uttara (Bhuminjaya)",
+  "title": "Prince of the Matsyas",
+  "stage": "Setting out and the flight, S4E15 sc10-11 (main descriptor)",
+  "passport": "studio/cast/uttara_kumara/passport.md",
+  "kind": "human",
+  "sex": "male",
+  "age": 17,
+  "height_cm": 170,
+  "build": "slim",
+  "skin": "#B98654",
+  "hair": {
+    "style": "shoulder",
+    "color": "#121014"
+  },
+  "beard": {
+    "style": "none",
+    "color": "#121014"
+  },
+  "headgear": {
+    "type": "helmet",
+    "color": "#E0B53C",
+    "accent": "#F2EDE3",
+    "crest": "sun_disc",
+    "feather": false
+  },
+  "mark": {
+    "type": "none",
+    "color": "#E0B53C"
+  },
+  "upper": {
+    "type": "scale_mail",
+    "color": "#E0B53C",
+    "accent": "#A9BCCB"
+  },
+  "uttariya": {
+    "type": "none",
+    "color": "#A9BCCB",
+    "border": "#E0B53C"
+  },
+  "lower": {
+    "type": "dhoti_long",
+    "color": "#A9BCCB",
+    "border": "#E0B53C",
+    "pattern": "plain"
+  },
+  "girdle": {
+    "type": "sash",
+    "color": "#7FA7CF"
+  },
+  "jewellery": {
+    "metal": "#E0B53C",
+    "collar": "thin",
+    "earrings": "hoops",
+    "armlets": true,
+    "bracelets": "stacked",
+    "anklets": false,
+    "necklace": "pearls",
+    "sacred_thread": false,
+    "garland": "none"
+  },
+  "feet": "sandals",
+  "held": {
+    "right": null,
+    "left": "uttara_kumara_bow",
+    "back": null
+  },
+  "extras": [
+    "quiver"
+  ],
+  "pose": "holds_weapon_low",
+  "palette": [
+    {
+      "name": "Matsya silver-blue",
+      "hex": "#A9BCCB"
+    },
+    {
+      "name": "Sky blue sash",
+      "hex": "#7FA7CF"
+    },
+    {
+      "name": "Sun gold",
+      "hex": "#E0B53C"
+    },
+    {
+      "name": "River pearl",
+      "hex": "#F2EDE3"
+    },
+    {
+      "name": "Skin light golden-brown",
+      "hex": "#B98654"
+    }
+  ],
+  "callouts": [
+    "Soft, slightly plump youth, narrow shoulders",
+    "Round boyish face, full cheeks, beardless",
+    "Big gold ear-rings set with river pearls",
+    "Gold scale armour of solar effulgence",
+    "Polished gold helmet with a sun-disc crest",
+    "Silver-blue silk dhoti, wide gold border; sky-blue sash",
+    "Oiled curls to the jaw with a jewelled pin",
+    "Gold-embroidered cloth sandals, no curled toes"
+  ],
+  "drift_check": "Soft, round, beardless youth; big pearl-and-gold ear-rings; gold sun armour and helmet; silver-blue and sky blue. No hard warrior face, no beard, no ape banner before sc12.",
+  "tell": "Talks big among women; mouth goes dry at the Kuru host; then a sudden steady competence at the reins.",
+  "props": [
+    "uttara_kumara_bow",
+    "uttara_kumara_lion_standard"
+  ],
+  "variants": [
+    {
+      "label": "Inner apartments (S4E15 sc09-10)",
+      "override": {
+        "headgear": {
+          "type": "none",
+          "color": "#121014",
+          "accent": "#E0B53C",
+          "crest": "none",
+          "feather": false
+        },
+        "upper": {
+          "type": "bare",
+          "color": "#A9BCCB",
+          "accent": "#E0B53C"
+        },
+        "uttariya": {
+          "type": "left_shoulder",
+          "color": "#A9BCCB",
+          "border": "#E0B53C"
+        },
+        "extras": []
+      }
+    },
+    {
+      "label": "At Arjuna's reins (S4E15 sc12-14)",
+      "override": {
+        "headgear": {
+          "type": "none",
+          "color": "#121014",
+          "accent": "#E0B53C",
+          "crest": "none",
+          "feather": false
+        },
+        "held": {
+          "right": null,
+          "left": null,
+          "back": null
+        },
+        "extras": [],
+        "pose": "stand"
+      }
+    }
+  ],
+  "canon_notes": [
+    "Not a coward forever: drives Arjuna's car through the rout and takes the robes (B04 3557 on)",
+    "Killed day one by Shalya's dart (B06 6730-6746); B07 3951 lists him later: follow B06",
+    "Nakula hid the weapons in the Sami; Uttara brings them down (B04 481-484, 3591-3597)",
+    "Tag is the prince; @uttara is the princess"
+  ],
+  "sources": [
+    "Ganguli B04 3305-3316 (solar armour, lion standard, bows)",
+    "Ganguli B04 3419-3421 (ear-rings, flight)",
+    "Ganguli B04 3140-3142 (silvery steeds, golden lion)",
+    "Ganguli B06 6730-6746 (elephant, death)"
+  ]
+}

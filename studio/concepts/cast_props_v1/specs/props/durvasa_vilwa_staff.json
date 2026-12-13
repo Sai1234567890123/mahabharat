@@ -1,0 +1,34 @@
+{
+  "id": "durvasa_vilwa_staff",
+  "name": "Durvasa's vilwa staff",
+  "owners": [
+    "durvasa"
+  ],
+  "type": "staff",
+  "length_m": 2.0,
+  "palette": [
+    {
+      "name": "Pale vilwa wood",
+      "hex": "#B8A27A"
+    },
+    {
+      "name": "Knot shadow",
+      "hex": "#8A7652"
+    }
+  ],
+  "params": {
+    "wood": "#B8A27A",
+    "body": "#B8A27A",
+    "accent": "#8A7652",
+    "ornament": "none"
+  },
+  "callouts": [
+    "Long knotted pale bael wood",
+    "Laid across his knees when seated",
+    "No metal fittings"
+  ],
+  "canon": "'Clad in rags, he had a stick made of the Vilwa tree' (B13 25075).",
+  "sources": [
+    "Ganguli B13 25074-25077"
+  ]
+}

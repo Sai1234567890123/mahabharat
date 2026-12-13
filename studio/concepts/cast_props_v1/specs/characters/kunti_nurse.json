@@ -1,0 +1,118 @@
+{
+  "tag": "kunti_nurse",
+  "name": "Kunti's nurse",
+  "title": "Old nurse of the maiden Pritha",
+  "stage": "Main descriptor, S1E04 sc03-sc04 (night, lamp)",
+  "passport": "studio/cast/kunti_nurse/passport.md",
+  "kind": "human",
+  "sex": "female",
+  "age": 65,
+  "height_cm": 150,
+  "build": "elder_frail",
+  "skin": "#8E5C3C",
+  "hair": {
+    "style": "bun",
+    "color": "#CFC9BE"
+  },
+  "beard": {
+    "style": "none",
+    "color": "#CFC9BE"
+  },
+  "headgear": {
+    "type": "veil",
+    "color": "#E0CFA8",
+    "crest": "none",
+    "feather": false,
+    "accent": "#5E6E86"
+  },
+  "mark": {
+    "type": "none",
+    "color": "#E0CFA8"
+  },
+  "upper": {
+    "type": "shawl_wrap",
+    "color": "#E0CFA8",
+    "accent": "#5E6E86"
+  },
+  "uttariya": {
+    "type": "over_head",
+    "color": "#E0CFA8",
+    "border": "#5E6E86"
+  },
+  "lower": {
+    "type": "antariya_pleated",
+    "color": "#E0CFA8",
+    "border": "#5E6E86",
+    "pattern": "plain"
+  },
+  "girdle": {
+    "type": "none",
+    "color": "#E0CFA8"
+  },
+  "jewellery": {
+    "metal": "#B08A44",
+    "collar": "none",
+    "earrings": "studs",
+    "armlets": false,
+    "bracelets": "none",
+    "anklets": false,
+    "necklace": "beads",
+    "sacred_thread": false,
+    "garland": "none"
+  },
+  "feet": "bare",
+  "held": {
+    "right": "kunti_nurse_lamp",
+    "left": null,
+    "back": null
+  },
+  "extras": [],
+  "pose": "stand",
+  "palette": [
+    {
+      "name": "Turmeric-stained cotton",
+      "hex": "#E0CFA8"
+    },
+    {
+      "name": "Dusk blue (border)",
+      "hex": "#5E6E86"
+    },
+    {
+      "name": "Lamp brass",
+      "hex": "#B08A44"
+    },
+    {
+      "name": "Wood beads",
+      "hex": "#5A4030"
+    },
+    {
+      "name": "Grey-white hair",
+      "hex": "#CFC9BE"
+    }
+  ],
+  "callouts": [
+    "Small, wiry, a little bent; about 65",
+    "Grey-white hair parted, small tight knot",
+    "Turmeric-stained cotton sari, dusk-blue border",
+    "Sari end over the head like a night shawl",
+    "Plain brass ear-rings, one string of wooden beads",
+    "Small brass oil lamp: the only light in her shots",
+    "Unnamed in Ganguli: credit as Kunti's nurse"
+  ],
+  "drift_check": "Old, small, wiry, grey, turmeric and dusk-blue cotton, a lamp. No silk, no gold; not a crone.",
+  "tell": "Keeps watch at doors, head half-turned to listen; never sits while Kunti weeps.",
+  "props": [
+    "kunti_nurse_lamp",
+    "kunti_wicker_box"
+  ],
+  "variants": [],
+  "canon_notes": [
+    "Kunti was not alone: with her nurse, at the river Aswa (B03 32358-32359)",
+    "No name: 'Dhatri' just means nurse"
+  ],
+  "sources": [
+    "Ganguli B03 32304-32311 (only her nurse knew)",
+    "Ganguli B03 32316-32321 (the wicker box)",
+    "Ganguli B03 32356-32364 (the river Aswa)"
+  ]
+}

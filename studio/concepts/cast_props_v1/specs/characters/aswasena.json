@@ -1,0 +1,122 @@
+{
+  "tag": "aswasena",
+  "name": "Aswasena",
+  "title": "Naga prince, son of Takshaka",
+  "stage": "Adult serpent / the serpent arrow, S6E21",
+  "passport": "studio/cast/aswasena/passport.md",
+  "kind": "naga",
+  "sex": "male",
+  "age": 20,
+  "height_cm": 170,
+  "build": "slim",
+  "skin": "#1B1A24",
+  "hair": {
+    "style": "bald",
+    "color": "#1B1A24"
+  },
+  "beard": {
+    "style": "none",
+    "color": "#1B1A24"
+  },
+  "headgear": {
+    "type": "none",
+    "color": "#9C8A5A",
+    "accent": "#9C8A5A",
+    "crest": "jewel",
+    "feather": false
+  },
+  "mark": {
+    "type": "none",
+    "color": "#9C8A5A"
+  },
+  "upper": {
+    "type": "bare",
+    "color": "#1B1A24",
+    "accent": "#9C8A5A"
+  },
+  "uttariya": {
+    "type": "none",
+    "color": "#1B1A24",
+    "border": "#9C8A5A"
+  },
+  "lower": {
+    "type": "loincloth",
+    "color": "#1B1A24",
+    "border": "#9C8A5A",
+    "pattern": "plain"
+  },
+  "girdle": {
+    "type": "none",
+    "color": "#9C8A5A"
+  },
+  "jewellery": {
+    "metal": "#9C8A5A",
+    "collar": "none",
+    "earrings": "none",
+    "armlets": false,
+    "bracelets": "none",
+    "anklets": false,
+    "necklace": "none",
+    "sacred_thread": false,
+    "garland": "none"
+  },
+  "feet": "bare",
+  "held": {
+    "right": null,
+    "left": null,
+    "back": null
+  },
+  "extras": [
+    "tail"
+  ],
+  "pose": "stand",
+  "palette": [
+    {
+      "name": "Soot-indigo black",
+      "hex": "#1B1A24"
+    },
+    {
+      "name": "Blue-violet sheen",
+      "hex": "#3C3557"
+    },
+    {
+      "name": "Ash gold",
+      "hex": "#9C8A5A"
+    },
+    {
+      "name": "Eye green-gold",
+      "hex": "#A8B83A"
+    },
+    {
+      "name": "Smoke",
+      "hex": "#55525A"
+    }
+  ],
+  "callouts": [
+    "True serpent: no human face or limbs",
+    "Length 6 m adult, 2 m at Khandava; forearm-thick",
+    "Green-gold eyes, dark vertical pupils",
+    "Thin ash-gold flank line, pale ash-gold belly",
+    "Ash-gold scale crest at the back of the head",
+    "No hood, no horns, no wings, never glowing",
+    "Arrow form: head at tip, body a smoke coil"
+  ],
+  "drift_check": "Slender blue-black serpent, ash-gold flank line and belly, green-gold eyes; no hood, no limbs, no human face.",
+  "tell": "Stillness, then a strike; the eye opens before anything else moves.",
+  "props": [
+    "karna_serpent_arrow"
+  ],
+  "variants": [],
+  "canon_notes": [
+    "Takshaka's son, not Takshaka; not a hooded or five-headed cobra",
+    "Eye green-gold with an ember rim from the arrow's fire (sai to confirm)",
+    "Cut down by six shafts as smoke fragments, no gore",
+    "Sheet height is the raised head (design); the body is about 6 m long, coiled."
+  ],
+  "sources": [
+    "Ganguli B01 24364-24378 (escape from Khandava)",
+    "Ganguli B08 11646-11682 (enters Karna's arrow)",
+    "Ganguli B08 11794-11796 (cut off with six shafts)"
+  ],
+  "body_form": "serpent"
+}

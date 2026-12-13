@@ -1,0 +1,222 @@
+{
+  "tag": "jayadratha",
+  "passport": "studio/cast/jayadratha/passport.md",
+  "name": "Jayadratha",
+  "title": "King of the Sindhus and Sauviras",
+  "stage": "War, S5E17 to S6E20 (main descriptor)",
+  "kind": "human",
+  "sex": "male",
+  "age": 38,
+  "height_cm": 180,
+  "build": "slim",
+  "skin": "#B08A62",
+  "hair": {
+    "style": "shoulder",
+    "color": "#0E0B0A"
+  },
+  "beard": {
+    "style": "short",
+    "color": "#0E0B0A"
+  },
+  "headgear": {
+    "type": "crown_low",
+    "color": "#C9CDD2",
+    "accent": "#EEF2F2",
+    "crest": "jewel",
+    "feather": false
+  },
+  "mark": {
+    "type": "none",
+    "color": "#B08A62"
+  },
+  "upper": {
+    "type": "scale_mail",
+    "color": "#C9CDD2",
+    "accent": "#2F9C95"
+  },
+  "uttariya": {
+    "type": "both_shoulders",
+    "color": "#2F9C95",
+    "border": "#C9CDD2"
+  },
+  "lower": {
+    "type": "dhoti_long",
+    "color": "#2F9C95",
+    "border": "#C9CDD2",
+    "pattern": "plain"
+  },
+  "girdle": {
+    "type": "none",
+    "color": "#C9CDD2"
+  },
+  "jewellery": {
+    "metal": "#C9CDD2",
+    "collar": "broad",
+    "earrings": "kundala",
+    "armlets": true,
+    "bracelets": "thin",
+    "anklets": false,
+    "necklace": "pearls",
+    "sacred_thread": false,
+    "garland": "none"
+  },
+  "feet": "sandals",
+  "held": {
+    "right": null,
+    "left": "jayadratha_bow",
+    "back": null
+  },
+  "extras": [],
+  "pose": "holds_weapon_low",
+  "palette": [
+    {
+      "name": "Turquoise",
+      "hex": "#2F9C95"
+    },
+    {
+      "name": "Silver",
+      "hex": "#C9CDD2"
+    },
+    {
+      "name": "Crystal white",
+      "hex": "#EEF2F2"
+    },
+    {
+      "name": "Pearl",
+      "hex": "#F2EDE3"
+    },
+    {
+      "name": "Skin",
+      "hex": "#B08A62"
+    }
+  ],
+  "callouts": [
+    "Tiered silver crown with crystal boar (drawn low)",
+    "Large silver ear-rings, turquoise and pearl",
+    "Glossy black waves to the shoulders",
+    "Neat short black beard, thin moustache",
+    "Silver small-plate cuirass, turquoise enamel",
+    "Turquoise uttariya over both shoulders",
+    "Turquoise dhoti, wide silver-and-pearl border",
+    "No gold on the body; ear-rings always on"
+  ],
+  "drift_check": "Tall and slim, long face with a neat short beard, black waves to the shoulder, silver crown with the crystal boar, turquoise and silver, ear-rings always. A gold crown, saffron, a heavy build, or no ear-rings means a failed shot.",
+  "tell": "Glances sideways and at the sky; touches his ear-ring when uneasy; looks back over his shoulder when afraid.",
+  "props": [
+    "jayadratha_bow",
+    "jayadratha_boar_standard",
+    "jayadratha_car",
+    "jayadratha_white_umbrella"
+  ],
+  "variants": [
+    {
+      "label": "Five tufts (S4E13 sc14)",
+      "override": {
+        "hair": {
+          "style": "shaved_tuft",
+          "color": "#0E0B0A"
+        },
+        "headgear": {
+          "type": "none",
+          "color": "#0E0B0A",
+          "accent": "#0E0B0A",
+          "crest": "none",
+          "feather": false
+        },
+        "upper": {
+          "type": "bare",
+          "color": "#B08A62",
+          "accent": "#C9CDD2"
+        },
+        "uttariya": {
+          "type": "none",
+          "color": "#2F9C95",
+          "border": "#C9CDD2"
+        },
+        "jewellery": {
+          "metal": "#C9CDD2",
+          "collar": "none",
+          "earrings": "kundala",
+          "armlets": false,
+          "bracelets": "none",
+          "anklets": false,
+          "necklace": "none",
+          "sacred_thread": false,
+          "garland": "none"
+        },
+        "held": {
+          "right": null,
+          "left": null,
+          "back": null
+        },
+        "pose": "stand"
+      }
+    },
+    {
+      "label": "Penitent at the Ganga (S4E13 sc15)",
+      "override": {
+        "hair": {
+          "style": "shaved_tuft",
+          "color": "#0E0B0A"
+        },
+        "headgear": {
+          "type": "none",
+          "color": "#0E0B0A",
+          "accent": "#0E0B0A",
+          "crest": "none",
+          "feather": false
+        },
+        "mark": {
+          "type": "ash",
+          "color": "#E4E0D8"
+        },
+        "upper": {
+          "type": "bare",
+          "color": "#B08A62",
+          "accent": "#E4E0D8"
+        },
+        "uttariya": {
+          "type": "none",
+          "color": "#E6DCC8",
+          "border": "#E6DCC8"
+        },
+        "lower": {
+          "type": "dhoti_short",
+          "color": "#E6DCC8",
+          "border": "#E6DCC8",
+          "pattern": "plain"
+        },
+        "jewellery": {
+          "metal": "#C9CDD2",
+          "collar": "none",
+          "earrings": "kundala",
+          "armlets": false,
+          "bracelets": "none",
+          "anklets": false,
+          "necklace": "none",
+          "sacred_thread": false,
+          "garland": "none"
+        },
+        "held": {
+          "right": null,
+          "left": null,
+          "back": null
+        },
+        "pose": "hands_folded"
+      }
+    }
+  ],
+  "canon_notes": [
+    "Not Abhimanyu's killer: he held the gate by Shiva's boon",
+    "Boon: check four Pandavas once, Arjuna excepted",
+    "Krishna's darkness is yoga, not the discus over the sun",
+    "No head in frame; Bhima shaves him with a crescent arrow"
+  ],
+  "sources": [
+    "Ganguli B07 18958-18959 (black locks, ear-rings)",
+    "Ganguli B07 12914-12915 (silver boar standard)",
+    "Ganguli B07 6216-6228 (steeds, umbrella, car-fence, bow)",
+    "Ganguli B03 28638-28650 (five tufts)",
+    "research/costume_textiles_jewellery.md rule 4 (human kings: crown_low)"
+  ]
+}

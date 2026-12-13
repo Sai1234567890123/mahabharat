@@ -1,0 +1,192 @@
+{
+  "tag": "drona",
+  "name": "Drona",
+  "title": "Brahmana master of arms, Kuru commander",
+  "stage": "Commander at Kurukshetra, S5E17 to S6E20 (main descriptor)",
+  "passport": "studio/cast/drona/passport.md",
+  "kind": "human",
+  "sex": "male",
+  "age": 85,
+  "height_cm": 178,
+  "build": "athletic",
+  "skin": "#5E3A24",
+  "hair": {
+    "style": "shaved_tuft",
+    "color": "#ECEAE4"
+  },
+  "beard": {
+    "style": "stubble",
+    "color": "#ECEAE4"
+  },
+  "headgear": {
+    "type": "hood_cloth",
+    "color": "#A8321E",
+    "accent": "#E6DDC8",
+    "crest": "none",
+    "feather": false
+  },
+  "mark": {
+    "type": "tripundra",
+    "color": "#F2F0EA"
+  },
+  "upper": {
+    "type": "scale_mail",
+    "color": "#F0ECE2",
+    "accent": "#A8321E"
+  },
+  "uttariya": {
+    "type": "left_shoulder",
+    "color": "#1C1A18",
+    "border": "#1C1A18"
+  },
+  "lower": {
+    "type": "dhoti_long",
+    "color": "#E6DDC8",
+    "border": "#A8321E",
+    "pattern": "plain"
+  },
+  "girdle": {
+    "type": "sash",
+    "color": "#A8321E"
+  },
+  "jewellery": {
+    "metal": "#8C6A3A",
+    "collar": "none",
+    "earrings": "none",
+    "armlets": false,
+    "bracelets": "wide",
+    "anklets": false,
+    "necklace": "none",
+    "sacred_thread": true,
+    "garland": "none"
+  },
+  "feet": "sandals",
+  "held": {
+    "right": null,
+    "left": "drona_bow",
+    "back": "drona_quiver"
+  },
+  "extras": [
+    "quiver"
+  ],
+  "pose": "holds_weapon_low",
+  "palette": [
+    {
+      "name": "Bone white",
+      "hex": "#E6DDC8"
+    },
+    {
+      "name": "Deerskin black",
+      "hex": "#1C1A18"
+    },
+    {
+      "name": "Altar red",
+      "hex": "#A8321E"
+    },
+    {
+      "name": "Bronze",
+      "hex": "#8C6A3A"
+    },
+    {
+      "name": "Gold (bow only)",
+      "hex": "#D9A21B"
+    }
+  ],
+  "callouts": [
+    "White hair cut level at the ears + shikha tuft",
+    "Clean-shaven, white stubble; no beard",
+    "Low altar-red headwrap that leaves the tuft free",
+    "White-lacquered small plates bound with red cord",
+    "Black deerskin over left shoulder, across back",
+    "Bronze bracers: bronze, not gold, on the body",
+    "Gold only on the bow and the car",
+    "Dark brown skin; three ash lines on brow"
+  ],
+  "drift_check": "Dark skin, white hair at the ears with tuft, clean-shaven, bone-white with black deerskin diagonal, white plates; no beard, no gold crown, no turban hiding the tuft.",
+  "tell": "Smiles a little before he shows his skill; does a thing once, perfectly, and waits.",
+  "props": [
+    "drona_bow",
+    "drona_quiver",
+    "drona_vedi_standard",
+    "drona_chariot"
+  ],
+  "variants": [
+    {
+      "label": "Royal teacher (S1E05 to S3E10)",
+      "override": {
+        "upper": {
+          "type": "bare",
+          "color": "#E6DDC8",
+          "accent": "#A8321E"
+        },
+        "uttariya": {
+          "type": "left_shoulder",
+          "color": "#1C1A18",
+          "border": "#1C1A18"
+        },
+        "pose": "stand",
+        "held": {
+          "right": null,
+          "left": "drona_bow",
+          "back": null
+        },
+        "extras": []
+      }
+    },
+    {
+      "label": "Poor Brahmana at the well, ~60 (S1E05)",
+      "override": {
+        "hair": {
+          "style": "shaved_tuft",
+          "color": "#8F8C86"
+        },
+        "beard": {
+          "style": "stubble",
+          "color": "#8F8C86"
+        },
+        "headgear": {
+          "type": "none",
+          "color": "#E6DDC8",
+          "accent": "#E6DDC8",
+          "crest": "none",
+          "feather": false
+        },
+        "upper": {
+          "type": "bare",
+          "color": "#D8CDB4",
+          "accent": "#8A4A36"
+        },
+        "lower": {
+          "type": "dhoti_long",
+          "color": "#D8CDB4",
+          "border": "#8A4A36",
+          "pattern": "plain"
+        },
+        "girdle": {
+          "type": "rope",
+          "color": "#B8A07E"
+        },
+        "feet": "bare",
+        "held": {
+          "right": null,
+          "left": null,
+          "back": null
+        },
+        "extras": [],
+        "pose": "stand"
+      }
+    }
+  ],
+  "canon_notes": [
+    "Artificial vulture, Arjuna sees only its head (B01 15860, 15909-15913)",
+    "Yudhishthira himself adds 'elephant' indistinctly; no conch (B07 26092-26094)",
+    "Death in yoga as light; head cut never shown (B07 25848-25908)",
+    "Grass blades lift the ball, not arrows (B01 15543-15547)"
+  ],
+  "sources": [
+    "Ganguli B07 10616-10620 (white armour, altar and deerskin)",
+    "Ganguli B07 15838-15841 (85, dark, white locks to ears)",
+    "Ganguli B07 3706-3711, 4076-4078 (gold bow, standard)",
+    "Ganguli B07 2013-2016 (red Sindhu steeds)"
+  ]
+}

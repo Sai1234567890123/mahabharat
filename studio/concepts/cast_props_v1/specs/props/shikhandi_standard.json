@@ -1,0 +1,39 @@
+{
+  "id": "shikhandi_standard",
+  "name": "Shikhandi's standard",
+  "owners": [
+    "shikhandi"
+  ],
+  "type": "banner",
+  "length_m": 4.5,
+  "palette": [
+    {
+      "name": "Clay buff",
+      "hex": "#C8A47E"
+    },
+    {
+      "name": "Gold",
+      "hex": "#D9A21B"
+    },
+    {
+      "name": "Orchid violet",
+      "hex": "#7A3E7A"
+    }
+  ],
+  "params": {
+    "cloth": "#C8A47E",
+    "metal": "#D9A21B",
+    "accent": "#7A3E7A",
+    "emblem": "flag",
+    "ornament": "band"
+  },
+  "callouts": [
+    "Buff banner",
+    "Gold crest-feather device (design)",
+    "Not described in Ganguli"
+  ],
+  "canon": "Standard not described in the chapters read; design only.",
+  "sources": [
+    "Ganguli B07 3957-3961 (his car and followers)"
+  ]
+}

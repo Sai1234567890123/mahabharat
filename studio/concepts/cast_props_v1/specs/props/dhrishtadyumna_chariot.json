@@ -1,0 +1,52 @@
+{
+  "id": "dhrishtadyumna_chariot",
+  "name": "Dhrishtadyumna's car with pigeon-hued steeds",
+  "owners": [
+    "dhrishtadyumna"
+  ],
+  "type": "chariot",
+  "length_m": 3.2,
+  "palette": [
+    {
+      "name": "Pigeon white steeds",
+      "hex": "#D8DCDF"
+    },
+    {
+      "name": "Grey dapple",
+      "hex": "#A9AFB5"
+    },
+    {
+      "name": "Gold trappings",
+      "hex": "#D9A21B"
+    },
+    {
+      "name": "Car wood",
+      "hex": "#6E4E34"
+    },
+    {
+      "name": "Red standard",
+      "hex": "#C2411F"
+    }
+  ],
+  "params": {
+    "body": "#6E4E34",
+    "wood": "#6E4E34",
+    "metal": "#D9A21B",
+    "accent": "#C2411F",
+    "horses": "#D8DCDF",
+    "count": 4,
+    "ornament": "flag",
+    "emblem": "flag"
+  },
+  "callouts": [
+    "Car decked with gold, two wheels",
+    "Four steeds white as pigeons, soft grey dapple",
+    "Trappings of gold",
+    "Carries the red kovidara standard"
+  ],
+  "canon": "'Steeds of the hue of pigeons ... trappings of gold' (B07 3927-3929); 'car decked with gold' (B06 7941-7942).",
+  "sources": [
+    "Ganguli B07 3927-3929, 3997-3998",
+    "Ganguli B06 7941-7943"
+  ]
+}

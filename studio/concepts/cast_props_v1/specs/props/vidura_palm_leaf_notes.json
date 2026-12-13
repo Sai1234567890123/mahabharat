@@ -1,0 +1,40 @@
+{
+  "id": "vidura_palm_leaf_notes",
+  "name": "Vidura's palm-leaf notes",
+  "owners": [
+    "vidura"
+  ],
+  "type": "book",
+  "length_m": 0.32,
+  "palette": [
+    {
+      "name": "Palm leaf",
+      "hex": "#D9C48E"
+    },
+    {
+      "name": "Walnut boards",
+      "hex": "#5C4030"
+    },
+    {
+      "name": "Copper stylus",
+      "hex": "#B4693A"
+    }
+  ],
+  "params": {
+    "body": "#D9C48E",
+    "wood": "#5C4030",
+    "metal": "#B4693A",
+    "accent": "#B4693A",
+    "ornament": "none"
+  },
+  "callouts": [
+    "Bundle of palm leaves between plain boards",
+    "Tied with cord",
+    "Copper scribe's stylus tucked in (design)",
+    "No paper, no ink, no quill"
+  ],
+  "canon": "Design; his learning is canon (B01 13241-13244).",
+  "sources": [
+    "Ganguli B01 13241-13244"
+  ]
+}

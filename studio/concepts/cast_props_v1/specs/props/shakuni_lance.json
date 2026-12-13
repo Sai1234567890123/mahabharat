@@ -1,0 +1,43 @@
+{
+  "id": "shakuni_lance",
+  "name": "Shakuni's gold-adorned lance",
+  "owners": [
+    "shakuni"
+  ],
+  "type": "spear",
+  "length_m": 2.6,
+  "palette": [
+    {
+      "name": "Dark shaft",
+      "hex": "#3A2E26"
+    },
+    {
+      "name": "Gold bands",
+      "hex": "#B08A3E"
+    },
+    {
+      "name": "Iron head",
+      "hex": "#5A5A5E"
+    },
+    {
+      "name": "Lapis",
+      "hex": "#26418F"
+    }
+  ],
+  "params": {
+    "body": "#3A2E26",
+    "wood": "#3A2E26",
+    "metal": "#B08A3E",
+    "accent": "#5A5A5E",
+    "ornament": "rings"
+  },
+  "callouts": [
+    "Long lance, gold-banded dark shaft",
+    "Leaf-shaped iron head",
+    "Lapis set in the top ring (design)"
+  ],
+  "canon": "He charges Sahadeva with 'a lance adorned with gold' (B09 3608).",
+  "sources": [
+    "Ganguli B09 3608"
+  ]
+}

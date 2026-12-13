@@ -1,0 +1,40 @@
+{
+  "id": "jarasandha_bull_standard",
+  "name": "Magadha bull standard",
+  "owners": [
+    "jarasandha"
+  ],
+  "type": "banner",
+  "length_m": 5.5,
+  "palette": [
+    {
+      "name": "Raw umber cloth",
+      "hex": "#6B4A30"
+    },
+    {
+      "name": "Verdigris bronze",
+      "hex": "#5E8C74"
+    },
+    {
+      "name": "Iron staff",
+      "hex": "#34302C"
+    }
+  ],
+  "params": {
+    "cloth": "#6B4A30",
+    "metal": "#5E8C74",
+    "wood": "#34302C",
+    "accent": "#34302C",
+    "emblem": "bull",
+    "ornament": "none"
+  },
+  "callouts": [
+    "Bull device in verdigris bronze",
+    "Umber banner on an iron-shod staff",
+    "Stands among the kings' standards (E07-05-04)"
+  ],
+  "canon": "The ruler of the Magadhas bears a bull on his standard in the war (B06 2780-2782, his line); in S2E07 this is design.",
+  "sources": [
+    "Ganguli B06 2780-2782"
+  ]
+}

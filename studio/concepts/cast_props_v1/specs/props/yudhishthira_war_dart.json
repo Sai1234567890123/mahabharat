@@ -1,0 +1,43 @@
+{
+  "id": "yudhishthira_war_dart",
+  "name": "Yudhishthira's war-dart (shakti)",
+  "owners": [
+    "yudhishthira"
+  ],
+  "type": "spear",
+  "length_m": 2.1,
+  "palette": [
+    {
+      "name": "Ash shaft",
+      "hex": "#C2A274"
+    },
+    {
+      "name": "Gold",
+      "hex": "#D8B86A"
+    },
+    {
+      "name": "Coral",
+      "hex": "#D2553E"
+    },
+    {
+      "name": "Steel",
+      "hex": "#B8BEC6"
+    }
+  ],
+  "params": {
+    "wood": "#C2A274",
+    "metal": "#B8BEC6",
+    "accent": "#D2553E",
+    "body": "#D8B86A",
+    "ornament": "gems"
+  },
+  "callouts": [
+    "Ash shaft, gold and coral bands",
+    "Leaf-shaped steel head",
+    "Held upright like a staff at court"
+  ],
+  "canon": "'A dart whose handle was adorned with gold and gems ... effulgent with gems and corals'; kills Shalya (B09 2147-2156).",
+  "sources": [
+    "Ganguli B09 2147-2156"
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "tag": "dwaitavana_brahmana",
+  "name": "Brahmana of Dwaitavana",
+  "title": "Forest ascetic who lost his fire-sticks",
+  "stage": "One shot, S4E14 sc13 E14-13-01 (main descriptor)",
+  "passport": "studio/cast/dwaitavana_brahmana/passport.md",
+  "kind": "sage",
+  "sex": "male",
+  "age": 60,
+  "height_cm": 172,
+  "build": "slim",
+  "skin": "#5E3E26",
+  "hair": {
+    "style": "shaved_tuft",
+    "color": "#9A958C"
+  },
+  "beard": {
+    "style": "long",
+    "color": "#A6A198"
+  },
+  "headgear": {
+    "type": "none",
+    "color": "#A89270",
+    "accent": "#BDB7AA",
+    "crest": "none",
+    "feather": false
+  },
+  "mark": {
+    "type": "tripundra",
+    "color": "#BDB7AA"
+  },
+  "upper": {
+    "type": "deerskin",
+    "color": "#1C1A18",
+    "accent": "#A89270"
+  },
+  "uttariya": {
+    "type": "none",
+    "color": "#A89270",
+    "border": "#A89270"
+  },
+  "lower": {
+    "type": "dhoti_long",
+    "color": "#A89270",
+    "border": "#8E7A5A",
+    "pattern": "plain"
+  },
+  "girdle": {
+    "type": "rope",
+    "color": "#8E7A5A"
+  },
+  "jewellery": {
+    "metal": "#8E7A5A",
+    "collar": "none",
+    "earrings": "none",
+    "armlets": false,
+    "bracelets": "none",
+    "anklets": false,
+    "necklace": "none",
+    "sacred_thread": true,
+    "garland": "none"
+  },
+  "feet": "bare",
+  "held": {
+    "right": null,
+    "left": null,
+    "back": null
+  },
+  "extras": [],
+  "pose": "stand",
+  "palette": [
+    {
+      "name": "Dun cotton",
+      "hex": "#A89270"
+    },
+    {
+      "name": "Ash",
+      "hex": "#BDB7AA"
+    },
+    {
+      "name": "Deer-skin black",
+      "hex": "#1C1A18"
+    },
+    {
+      "name": "Sun-dark skin",
+      "hex": "#5E3E26"
+    }
+  ],
+  "callouts": [
+    "Thin, wiry, about sixty, panting",
+    "Long untidy grey beard, grey crown tuft",
+    "Three ash lines across the forehead",
+    "Black deer-skin over one shoulder only",
+    "Coarse dun cotton dhoti, no gold",
+    "Empty hands: the arani went with the deer"
+  ],
+  "drift_check": "Thin grey ascetic, dun dhoti, small black deer-skin over one shoulder, empty hands, dusty bare feet.",
+  "tell": "Out of breath, pointing off frame right.",
+  "props": [
+    "dwaitavana_brahmana_arani"
+  ],
+  "variants": [],
+  "canon_notes": [
+    "Do not foreshadow that the deer is Dharma (B03 33212-33213).",
+    "All physical detail is design."
+  ],
+  "sources": [
+    "Ganguli B03 32594-32602 (fire-sticks caught in the antlers)",
+    "Ganguli B03 32602-32615 (his plea)"
+  ]
+}

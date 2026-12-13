@@ -1,0 +1,115 @@
+{
+  "tag": "savitri_devi",
+  "name": "The goddess Savitri",
+  "title": "Goddess of Ashwapati's oblations",
+  "stage": "E14-02-03, rising from the Agnihotra fire (one sacred shot)",
+  "passport": "studio/cast/savitri_devi/passport.md",
+  "kind": "celestial",
+  "sex": "female",
+  "age": 30,
+  "height_cm": 176,
+  "build": "slim",
+  "skin": "#F6C45A",
+  "hair": {
+    "style": "wild",
+    "color": "#F2A65A"
+  },
+  "beard": {
+    "style": "none",
+    "color": "#F2A65A"
+  },
+  "headgear": {
+    "type": "none",
+    "color": "#000000",
+    "crest": "none",
+    "feather": false
+  },
+  "mark": {
+    "type": "none",
+    "color": "#FFF3D6"
+  },
+  "upper": {
+    "type": "shawl_wrap",
+    "color": "#F6C45A",
+    "accent": "#FFF3D6"
+  },
+  "uttariya": {
+    "type": "none",
+    "color": "#F6C45A"
+  },
+  "lower": {
+    "type": "skirt_long",
+    "color": "#F6C45A",
+    "border": "#F2A65A",
+    "pattern": "plain"
+  },
+  "girdle": {
+    "type": "none",
+    "color": "#F6C45A"
+  },
+  "jewellery": {
+    "metal": "#F6C45A",
+    "collar": "none",
+    "earrings": "none",
+    "armlets": false,
+    "bracelets": "none",
+    "anklets": false,
+    "necklace": "none",
+    "sacred_thread": false,
+    "garland": "none"
+  },
+  "feet": "bare",
+  "held": {
+    "right": null,
+    "left": null,
+    "back": null
+  },
+  "extras": [
+    "flames"
+  ],
+  "pose": "blessing",
+  "palette": [
+    {
+      "name": "Core warm white",
+      "hex": "#FFF3D6"
+    },
+    {
+      "name": "Body flame gold",
+      "hex": "#F6C45A"
+    },
+    {
+      "name": "Rim rose-saffron",
+      "hex": "#F2A65A"
+    },
+    {
+      "name": "Altar fire",
+      "hex": "#E07A2E"
+    },
+    {
+      "name": "Dusk-violet shadow",
+      "hex": "#5E4E74"
+    }
+  ],
+  "callouts": [
+    "A figure of light only: no skin or body beneath",
+    "Crisp steady outline, soft moving inner fire",
+    "Long hair rising upward like flame",
+    "Two arms only; one hand raised, granting",
+    "Garment of light that becomes the fire at her feet",
+    "No crown, no jewels, no swan, no lotus seat",
+    "Glow allowed on her; Ashwapati only receives light"
+  ],
+  "drift_check": "Calm, two-armed figure of fire and light; no temple-print iconography, no crown or jewels, no extra arms.",
+  "tell": "Serene half-closed eyes and a faint smile; forms in the fire column and sinks back into it.",
+  "props": [],
+  "variants": [],
+  "canon_notes": [
+    "Ganguli gives no iconography: all of her look is design",
+    "She promises a daughter, not sons (B03 30893-30894)",
+    "Tag separate from @savitri the princess"
+  ],
+  "sources": [
+    "Ganguli B03 30872-30878 (rises in embodied form from the Agnihotra fire)",
+    "Ganguli B03 30878-30899 (the boon)"
+  ]
+}

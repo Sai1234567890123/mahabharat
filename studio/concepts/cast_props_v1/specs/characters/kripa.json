@@ -1,0 +1,149 @@
+{
+  "tag": "kripa",
+  "name": "Kripa",
+  "title": "Kripacharya, Kuru teacher of arms",
+  "stage": "Court and tournament, S1E05 to S3E10 (main descriptor)",
+  "passport": "studio/cast/kripa/passport.md",
+  "kind": "human",
+  "sex": "male",
+  "age": 55,
+  "height_cm": 180,
+  "build": "athletic",
+  "skin": "#8E5B3A",
+  "hair": {
+    "style": "top_knot",
+    "color": "#4A4744"
+  },
+  "beard": {
+    "style": "short",
+    "color": "#6E6A64"
+  },
+  "headgear": {
+    "type": "none",
+    "color": "#D8D4C8",
+    "accent": "#7A6A48",
+    "crest": "none",
+    "feather": false
+  },
+  "mark": {
+    "type": "tripundra",
+    "color": "#ECE9E2"
+  },
+  "upper": {
+    "type": "bare",
+    "color": "#D8D4C8",
+    "accent": "#7A6A48"
+  },
+  "uttariya": {
+    "type": "left_shoulder",
+    "color": "#D8D4C8",
+    "border": "#7A6A48"
+  },
+  "lower": {
+    "type": "dhoti_long",
+    "color": "#D8D4C8",
+    "border": "#7A6A48",
+    "pattern": "plain"
+  },
+  "girdle": {
+    "type": "none",
+    "color": "#7A6A48"
+  },
+  "jewellery": {
+    "metal": "#7A6A48",
+    "collar": "none",
+    "earrings": "none",
+    "armlets": false,
+    "bracelets": "none",
+    "anklets": false,
+    "necklace": "none",
+    "sacred_thread": true,
+    "garland": "none"
+  },
+  "feet": "bare",
+  "held": {
+    "right": "kripa_reed_staff",
+    "left": null,
+    "back": null
+  },
+  "extras": [],
+  "pose": "staff",
+  "palette": [
+    {
+      "name": "Grey-white cotton",
+      "hex": "#D8D4C8"
+    },
+    {
+      "name": "Reed brown border",
+      "hex": "#7A6A48"
+    },
+    {
+      "name": "Tiger ochre (war)",
+      "hex": "#C08A3E"
+    },
+    {
+      "name": "Tiger stripe black",
+      "hex": "#1E1A16"
+    },
+    {
+      "name": "Flag dusty blue",
+      "hex": "#4F6B8A"
+    }
+  ],
+  "callouts": [
+    "Grey-streaked black hair in a small tight top knot",
+    "Neatly trimmed grey-and-black beard",
+    "Three ash lines; white sacred thread",
+    "Undyed grey-white cloth, reed-brown border",
+    "Tall plain staff of dark reed-cane",
+    "Leather archer's bracer, left forearm",
+    "No gold, no saffron, no deerskin"
+  ],
+  "drift_check": "Tall, spare, grey-streaked top knot, trimmed beard, grey-white cloth with reed-brown border, reed staff. Drona's deerskin, a waist-long beard or gold means a failed shot.",
+  "tell": "States the rule and waits; his face does not show what he thinks of it.",
+  "props": [
+    "kripa_reed_staff",
+    "kripa_bow",
+    "kripa_bull_standard"
+  ],
+  "variants": [
+    {
+      "label": "War, Virata onward (about seventy)",
+      "override": {
+        "beard": {
+          "style": "short",
+          "color": "#9A968E"
+        },
+        "hair": {
+          "style": "top_knot",
+          "color": "#8A8680"
+        },
+        "upper": {
+          "type": "skins_rough",
+          "color": "#C08A3E",
+          "accent": "#1E1A16"
+        },
+        "held": {
+          "right": null,
+          "left": "kripa_bow",
+          "back": null
+        },
+        "extras": [
+          "quiver"
+        ],
+        "pose": "holds_weapon_low"
+      }
+    }
+  ],
+  "canon_notes": [
+    "Born of 'a clump of heath', not a pot or river reeds (B01 15288-15290)",
+    "Kripa, not Drona, asks Karna's lineage by duel rules (B01 16213-16220)",
+    "Night raid: he objects, then holds the gate with Kritavarma (B10 534-549)"
+  ],
+  "sources": [
+    "Ganguli B01 15270-15315 (birth, named from pity, teacher)",
+    "Ganguli B01 16210-16220 (duel rules)",
+    "Ganguli B04 4733-4736 (tiger-skin coat, blue flag, red steeds)",
+    "Ganguli B07 2731, 12899-12903 (standard)"
+  ]
+}

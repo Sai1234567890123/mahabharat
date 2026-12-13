@@ -1,0 +1,38 @@
+{
+  "id": "dwaitavana_brahmana_arani",
+  "name": "Arani fire-sticks and churning staff",
+  "owners": [
+    "dwaitavana_brahmana"
+  ],
+  "type": "staff",
+  "length_m": 0.9,
+  "palette": [
+    {
+      "name": "Sami wood",
+      "hex": "#8A6A48"
+    },
+    {
+      "name": "Charred tip",
+      "hex": "#3A2A1E"
+    },
+    {
+      "name": "Cord",
+      "hex": "#A89270"
+    }
+  ],
+  "params": {
+    "body": "#8A6A48",
+    "wood": "#8A6A48",
+    "accent": "#3A2A1E",
+    "ornament": "none"
+  },
+  "callouts": [
+    "Fire-drill sticks plus a churning staff",
+    "Plain wood, charred drill tip",
+    "Carried off in a deer's antlers"
+  ],
+  "canon": "The fire-sticks and churning staff 'struck fast into its antlers' (B03 32594-32602).",
+  "sources": [
+    "Ganguli B03 32594-32602"
+  ]
+}

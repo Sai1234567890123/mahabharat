@@ -1,0 +1,127 @@
+{
+  "tag": "kubera",
+  "name": "Kubera (Kuvera)",
+  "title": "Lord of treasures, king of the Yakshas",
+  "stage": "One look in every episode (S4E11, S4E13)",
+  "passport": "studio/cast/kubera/passport.md",
+  "kind": "deity",
+  "sex": "male",
+  "age": 50,
+  "height_cm": 176,
+  "build": "heavy",
+  "skin": "#D6B25E",
+  "hair": {
+    "style": "curly_long",
+    "color": "#141110"
+  },
+  "beard": {
+    "style": "short",
+    "color": "#141110"
+  },
+  "headgear": {
+    "type": "crown_tall",
+    "color": "#D9A21B",
+    "crest": "jewel",
+    "feather": false,
+    "accent": "#9E1B32"
+  },
+  "mark": {
+    "type": "none",
+    "color": "#D6B25E"
+  },
+  "upper": {
+    "type": "bare",
+    "color": "#5A2A4A",
+    "accent": "#D9A21B"
+  },
+  "uttariya": {
+    "type": "both_shoulders",
+    "color": "#5A2A4A",
+    "border": "#D9A21B"
+  },
+  "lower": {
+    "type": "dhoti_long",
+    "color": "#5A2A4A",
+    "border": "#D9A21B",
+    "pattern": "dots"
+  },
+  "girdle": {
+    "type": "gold_belt",
+    "color": "#D9A21B"
+  },
+  "jewellery": {
+    "metal": "#D9A21B",
+    "collar": "layered",
+    "earrings": "kundala",
+    "armlets": true,
+    "bracelets": "stacked",
+    "anklets": true,
+    "necklace": "pearls",
+    "sacred_thread": false,
+    "garland": "none"
+  },
+  "feet": "bare",
+  "held": {
+    "right": null,
+    "left": "kubera_jewel_casket",
+    "back": null
+  },
+  "extras": [],
+  "pose": "stand",
+  "palette": [
+    {
+      "name": "Pale burnished gold skin",
+      "hex": "#D6B25E"
+    },
+    {
+      "name": "Plum silk",
+      "hex": "#5A2A4A"
+    },
+    {
+      "name": "Gold",
+      "hex": "#D9A21B"
+    },
+    {
+      "name": "Ruby",
+      "hex": "#9E1B32"
+    },
+    {
+      "name": "Emerald",
+      "hex": "#1E6B4A"
+    },
+    {
+      "name": "Sapphire",
+      "hex": "#2E4A8A"
+    }
+  ],
+  "callouts": [
+    "Skin like pure gold, satin sheen, no glow",
+    "Handsome, graceful: never pot-bellied or dwarfish",
+    "Biggest ear-rings in the cast, touching the shoulders",
+    "Tall gold crown set with many coloured jewels",
+    "Many strands of pearls and gems; rings on every finger",
+    "Deep plum silk worked with gold",
+    "Almost always seated, foot on a footstool (staging)",
+    "Small closed gold jewel casket on his knee (design)"
+  ],
+  "drift_check": "Pale gold skin, handsome and well-proportioned, seated, big jewelled ear-rings, plum and gold. No mongoose, no money bag, no coins, no three legs, no missing eye.",
+  "tell": "The small knowing smile; gestures with one ringed hand, palm down, as if settling a matter.",
+  "props": [
+    "kubera_jewel_casket",
+    "kubera_pushpaka",
+    "kubera_cloud_car"
+  ],
+  "variants": [],
+  "canon_notes": [
+    "'Of agreeable person', 'possessed of great beauty', 'graceful' (B02 1097; B03 4564; B03 17321-17322)",
+    "Does not fight or curse Bhima: smiles and lets him take the lotuses (B03 16478-16486)",
+    "No mongoose; no coins (coinage too late)",
+    "Alias @kuvera in S4E13"
+  ],
+  "sources": [
+    "Ganguli B02 1096-1099 (robes, ornaments, ear-rings, seat with footstool)",
+    "Ganguli B03 4561-4564 (body like pure gold)",
+    "Ganguli B03 4640-4647 (Antardhana)",
+    "Ganguli B03 17303-17336 (dark-cloud car, Pushpaka)"
+  ]
+}

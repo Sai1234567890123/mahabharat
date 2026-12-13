@@ -1,0 +1,112 @@
+{
+  "tag": "chitravahana",
+  "name": "Chitravahana",
+  "title": "King of Manipura by the eastern sea",
+  "stage": "E08-06-04, one shot",
+  "passport": "studio/cast/chitravahana/passport.md",
+  "kind": "human",
+  "sex": "male",
+  "age": 55,
+  "height_cm": 170,
+  "build": "heavy",
+  "skin": "#A87850",
+  "hair": {
+    "style": "top_knot",
+    "color": "#4A4644"
+  },
+  "beard": {
+    "style": "moustache",
+    "color": "#8A8682"
+  },
+  "headgear": {
+    "type": "crown_low",
+    "color": "#D9A21B",
+    "accent": "#D9A21B",
+    "crest": "palm",
+    "feather": false
+  },
+  "mark": {
+    "type": "none",
+    "color": "#D9A21B"
+  },
+  "upper": {
+    "type": "bare",
+    "color": "#EEEAE0",
+    "accent": "#D9A21B"
+  },
+  "uttariya": {
+    "type": "left_shoulder",
+    "color": "#4E6A62",
+    "border": "#D9A21B"
+  },
+  "lower": {
+    "type": "dhoti_long",
+    "color": "#EEEAE0",
+    "border": "#4E6A62",
+    "pattern": "plain"
+  },
+  "girdle": {
+    "type": "sash",
+    "color": "#4E6A62"
+  },
+  "jewellery": {
+    "metal": "#D9A21B",
+    "collar": "broad",
+    "earrings": "hoops",
+    "armlets": true,
+    "bracelets": "none",
+    "anklets": false,
+    "necklace": "beads",
+    "sacred_thread": false,
+    "garland": "none"
+  },
+  "feet": "bare",
+  "held": {
+    "right": null,
+    "left": null,
+    "back": null
+  },
+  "extras": [],
+  "pose": "stand",
+  "palette": [
+    {
+      "name": "Monsoon slate green",
+      "hex": "#4E6A62"
+    },
+    {
+      "name": "Sea-salt white",
+      "hex": "#EEEAE0"
+    },
+    {
+      "name": "Gold",
+      "hex": "#D9A21B"
+    },
+    {
+      "name": "Conch white",
+      "hex": "#F3EEE6"
+    },
+    {
+      "name": "Coral bead",
+      "hex": "#B8483A"
+    }
+  ],
+  "callouts": [
+    "Low gold crown: a ring of palm leaves",
+    "Gold ear hoops with a coral bead",
+    "Collar of leaf plates (shared with Chitrangada)",
+    "String of large white conch-shell beads",
+    "Clipped grey moustache, no beard",
+    "Seated on a carved timber seat in the shot"
+  ],
+  "drift_check": "Palm-leaf crown, conch beads, slate-green uttariya on sea-salt white; round good-humoured face.",
+  "tell": "States his bargain gently but without give.",
+  "props": [],
+  "variants": [],
+  "canon_notes": [
+    "Manipura is on the sea-shore past Kalinga, not the modern hill state"
+  ],
+  "sources": [
+    "Ganguli B01 23287-23289 (the virtuous Chitravahana)",
+    "Ganguli B01 23294-23315 (Putrika bargain)"
+  ]
+}

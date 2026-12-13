@@ -1,0 +1,138 @@
+{
+  "tag": "vidura",
+  "name": "Vidura",
+  "title": "Counsellor of the Kuru court",
+  "stage": "Counsellor, S3E09 to S5E16 (main descriptor)",
+  "passport": "studio/cast/vidura/passport.md",
+  "kind": "human",
+  "sex": "male",
+  "age": 58,
+  "height_cm": 176,
+  "build": "slim",
+  "skin": "#5E3B26",
+  "hair": {
+    "style": "bun",
+    "color": "#3A3632"
+  },
+  "beard": {
+    "style": "short",
+    "color": "#4A4744"
+  },
+  "headgear": {
+    "type": "none",
+    "color": "#000000",
+    "crest": "none",
+    "feather": false
+  },
+  "mark": {
+    "type": "vertical_line",
+    "color": "#F1ECE0"
+  },
+  "upper": {
+    "type": "bare",
+    "color": "#5C4030",
+    "accent": "#B4693A"
+  },
+  "uttariya": {
+    "type": "both_shoulders",
+    "color": "#5C4030",
+    "border": "#EDE3CF"
+  },
+  "lower": {
+    "type": "dhoti_long",
+    "color": "#5C4030",
+    "border": "#EDE3CF",
+    "pattern": "plain"
+  },
+  "girdle": {
+    "type": "none",
+    "color": "#5C4030"
+  },
+  "jewellery": {
+    "metal": "#B4693A",
+    "collar": "none",
+    "earrings": "studs",
+    "armlets": true,
+    "bracelets": "none",
+    "anklets": false,
+    "necklace": "rudraksha",
+    "sacred_thread": false,
+    "garland": "none"
+  },
+  "feet": "bare",
+  "held": {
+    "right": null,
+    "left": "vidura_palm_leaf_notes",
+    "back": null
+  },
+  "extras": [],
+  "pose": "stand",
+  "palette": [
+    {
+      "name": "Walnut brown",
+      "hex": "#5C4030"
+    },
+    {
+      "name": "Cream border",
+      "hex": "#EDE3CF"
+    },
+    {
+      "name": "Copper",
+      "hex": "#B4693A"
+    },
+    {
+      "name": "Rudraksha",
+      "hex": "#5A2E1E"
+    },
+    {
+      "name": "Dark-brown skin",
+      "hex": "#5E3B26"
+    }
+  ],
+  "callouts": [
+    "No gold at all: copper, rudraksha and cotton",
+    "Walnut-brown cotton shawl over both shoulders",
+    "Walnut dhoti with a thin cream border",
+    "Single vertical line of white sandal paste",
+    "Small plain copper ear-rings; one copper armlet, right arm",
+    "Grey-streaked hair in a small knot; no crown",
+    "Lean, slight forward lean of a close listener",
+    "Bundle of palm-leaf notes tied with cord"
+  ],
+  "drift_check": "No gold, no crown, walnut-brown cotton, copper ear-rings, grey-black short beard. A crown, silk, gold or a long white beard fails.",
+  "tell": "Speaks close and low at Dhritarashtra's ear; when ignored he bows and steps back.",
+  "props": [
+    "vidura_palm_leaf_notes"
+  ],
+  "variants": [
+    {
+      "label": "Young counsellor (S1E04 to S2E06), about 30",
+      "override": {
+        "hair": {
+          "style": "bun",
+          "color": "#141210"
+        },
+        "beard": {
+          "style": "short",
+          "color": "#141210"
+        },
+        "held": {
+          "right": null,
+          "left": null,
+          "back": null
+        }
+      }
+    }
+  ],
+  "canon_notes": [
+    "Never breaks his bow: no such scene in B05",
+    "No banana peels: Kunti serves clean food (B05 12057-12065)",
+    "Warns Yudhishthira in the Mlechchha tongue, not by letter (B01 17226-17232)"
+  ],
+  "sources": [
+    "Ganguli B01 13049-13066 (birth, god of justice)",
+    "Ganguli B01 13241-13246 (first among the virtuous)",
+    "Ganguli B02 5561-5562 (gambling the root of misery)",
+    "Ganguli B05 12030-12065 (Krishna eats at his house)"
+  ]
+}

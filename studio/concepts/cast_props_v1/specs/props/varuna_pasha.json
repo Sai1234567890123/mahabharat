@@ -1,0 +1,42 @@
+{
+  "id": "varuna_pasha",
+  "name": "Varuna's noose (Varuna-pasha)",
+  "owners": [
+    "varuna"
+  ],
+  "type": "noose",
+  "length_m": 1.2,
+  "palette": [
+    {
+      "name": "Pale rope",
+      "hex": "#D8CFB8"
+    },
+    {
+      "name": "Gold whipping",
+      "hex": "#D9A21B"
+    },
+    {
+      "name": "Water-light core",
+      "hex": "#EAFBFF"
+    },
+    {
+      "name": "Water rim",
+      "hex": "#5FB8CC"
+    }
+  ],
+  "params": {
+    "body": "#D8CFB8",
+    "metal": "#D9A21B",
+    "accent": "#5FB8CC",
+    "ornament": "band"
+  },
+  "callouts": [
+    "Coils of pale rope, held in the left hand",
+    "Turns to 2D water-light when cast",
+    "'Incapable of being resisted'"
+  ],
+  "canon": "'My nooses are incapable of being resisted'; the Varuna weapons given to Arjuna (B03 4614-4627).",
+  "sources": [
+    "Ganguli B03 4614-4627"
+  ]
+}

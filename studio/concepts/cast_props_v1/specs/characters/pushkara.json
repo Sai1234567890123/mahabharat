@@ -1,0 +1,166 @@
+{
+  "tag": "pushkara",
+  "name": "Pushkara",
+  "title": "Nala's brother, the gambler",
+  "stage": "King of Nishadha, S4E12 sc07 end (main descriptor, storybook layer)",
+  "kind": "human",
+  "sex": "male",
+  "age": 25,
+  "height_cm": 180,
+  "build": "heavy",
+  "skin": "#B07C48",
+  "hair": {
+    "style": "curly_long",
+    "color": "#151314"
+  },
+  "beard": {
+    "style": "moustache",
+    "color": "#151314"
+  },
+  "headgear": {
+    "type": "crown_low",
+    "color": "#B5913A",
+    "accent": "#3F6E3A",
+    "crest": "jewel",
+    "feather": false
+  },
+  "upper": {
+    "type": "bare",
+    "color": "#A8A833",
+    "accent": "#B5913A"
+  },
+  "uttariya": {
+    "type": "left_shoulder",
+    "color": "#A8A833",
+    "border": "#B5913A"
+  },
+  "lower": {
+    "type": "dhoti_long",
+    "color": "#A8A833",
+    "border": "#B5913A",
+    "pattern": "temple_border"
+  },
+  "girdle": {
+    "type": "plaque_girdle",
+    "color": "#B5913A"
+  },
+  "jewellery": {
+    "metal": "#B5913A",
+    "collar": "layered",
+    "earrings": "hoops",
+    "armlets": true,
+    "bracelets": "stacked",
+    "anklets": false,
+    "necklace": "medallion",
+    "sacred_thread": false,
+    "garland": "none"
+  },
+  "feet": "bare",
+  "held": {
+    "right": null,
+    "left": null,
+    "back": null
+  },
+  "pose": "stand",
+  "palette": [
+    {
+      "name": "Chartreuse olive",
+      "hex": "#A8A833"
+    },
+    {
+      "name": "Brass gold",
+      "hex": "#B5913A"
+    },
+    {
+      "name": "Kohl black",
+      "hex": "#151314"
+    },
+    {
+      "name": "Crown green",
+      "hex": "#3F6E3A"
+    },
+    {
+      "name": "Golden-brown skin",
+      "hex": "#B07C48"
+    }
+  ],
+  "callouts": [
+    "Gold crown, green stones (passport: tall; kept low)",
+    "Loose oiled curls to the shoulders",
+    "Kohl-lined heavy-lidded eyes",
+    "Thin curled moustache, pointed chin tuft",
+    "Three gold necklaces, rings on every finger",
+    "Chartreuse-olive silk, broad brassy border",
+    "Uttariya trails on the floor; brass-studded girdle",
+    "Nala's face gone slack: a spoilt brother"
+  ],
+  "drift_check": "Opposite of Nala: loose curls, kohl and moustache, crowded gold, chartreuse. Not a monster.",
+  "tell": "Laughs before he speaks and leans across the board into the other man's space.",
+  "props": [
+    "pushkara_vrisha_die"
+  ],
+  "canon_notes": [
+    "Nala's brother, not a cousin (B03 7988, 8032)",
+    "Chin tuft is a small pointed beard (schema: moustache only)"
+  ],
+  "sources": [
+    "Ganguli B03 6163-6172 (Kali urges him, the die Vrisha)",
+    "Ganguli B03 6258-6275 (stakes Damayanti, the decree)",
+    "Ganguli B03 8001-8040 (last throw, forgiven)"
+  ],
+  "passport": "studio/cast/pushkara/passport.md",
+  "extras": [],
+  "variants": [
+    {
+      "label": "The first game (E12-06)",
+      "override": {
+        "headgear": {
+          "type": "diadem",
+          "color": "#B5913A",
+          "accent": "#3F6E3A",
+          "crest": "jewel",
+          "feather": false
+        },
+        "jewellery": {
+          "metal": "#B5913A",
+          "collar": "thin",
+          "earrings": "hoops",
+          "armlets": true,
+          "bracelets": "thin",
+          "anklets": false,
+          "necklace": "none",
+          "sacred_thread": false,
+          "garland": "none"
+        }
+      }
+    },
+    {
+      "label": "The last throw (E12-15-03)",
+      "override": {
+        "headgear": {
+          "type": "none",
+          "color": "#151314",
+          "accent": "#151314",
+          "crest": "none",
+          "feather": false
+        },
+        "jewellery": {
+          "metal": "#B5913A",
+          "collar": "none",
+          "earrings": "hoops",
+          "armlets": true,
+          "bracelets": "stacked",
+          "anklets": false,
+          "necklace": "none",
+          "sacred_thread": false,
+          "garland": "none"
+        },
+        "pose": "namaste"
+      }
+    }
+  ],
+  "mark": {
+    "type": "none",
+    "color": "#F2EFE6"
+  }
+}

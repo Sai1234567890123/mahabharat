@@ -1,0 +1,49 @@
+{
+  "id": "yama_car",
+  "name": "Yama's car",
+  "owners": [
+    "yama"
+  ],
+  "type": "chariot",
+  "length_m": 3.0,
+  "palette": [
+    {
+      "name": "Dark car",
+      "hex": "#2A2422"
+    },
+    {
+      "name": "Gold",
+      "hex": "#D9A21B"
+    },
+    {
+      "name": "Aura violet",
+      "hex": "#4E3A86"
+    },
+    {
+      "name": "Red-gold rim",
+      "hex": "#C8843A"
+    },
+    {
+      "name": "Dharma white-gold",
+      "hex": "#F3F0E6"
+    }
+  ],
+  "params": {
+    "body": "#2A2422",
+    "wood": "#2A2422",
+    "metal": "#D9A21B",
+    "accent": "#4E3A86",
+    "count": 0,
+    "ornament": "band"
+  },
+  "callouts": [
+    "Low dark car that floats, no animal drawn",
+    "No buffalo, ever",
+    "White-gold version for Dharma"
+  ],
+  "canon": "'Came there on his car' (B03 4570); Dharma 'in his car resplendent as the Sun' (B01 14415-14416).",
+  "sources": [
+    "Ganguli B03 4570",
+    "Ganguli B01 14415-14416"
+  ]
+}

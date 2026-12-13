@@ -1,0 +1,39 @@
+{
+  "id": "vidura_boatman_pennant",
+  "name": "Pennant of Vidura's boat",
+  "owners": [
+    "vidura_boatman"
+  ],
+  "type": "banner",
+  "length_m": 1.6,
+  "palette": [
+    {
+      "name": "Walnut brown",
+      "hex": "#5C4030"
+    },
+    {
+      "name": "Cream stripe",
+      "hex": "#EDE3CC"
+    },
+    {
+      "name": "Wood pole",
+      "hex": "#7A5A3E"
+    }
+  ],
+  "params": {
+    "cloth": "#5C4030",
+    "accent": "#EDE3CC",
+    "wood": "#7A5A3E",
+    "emblem": "flag",
+    "ornament": "none"
+  },
+  "callouts": [
+    "Narrow stern pennant",
+    "Walnut brown, one cream stripe (design)",
+    "Vidura's colours, no name or mark"
+  ],
+  "canon": "A boat 'with engines and flags ... capable of withstanding wind and wave' (B01 17490-17495).",
+  "sources": [
+    "Ganguli B01 17490-17495"
+  ]
+}

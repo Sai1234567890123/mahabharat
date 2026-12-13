@@ -1,0 +1,136 @@
+{
+  "tag": "shakuntala",
+  "name": "Shakuntala",
+  "title": "Sakuntala, daughter of Menaka, raised by Kanwa",
+  "stage": "Hermitage, first meeting, S1E01 sc02-sc03 (main descriptor)",
+  "passport": "studio/cast/shakuntala/passport.md",
+  "kind": "human",
+  "sex": "female",
+  "age": 23,
+  "height_cm": 162,
+  "build": "slim",
+  "skin": "#9C6A48",
+  "hair": {
+    "style": "long_loose",
+    "color": "#16120F"
+  },
+  "headgear": {
+    "type": "none",
+    "color": "#F4F0E4",
+    "accent": "#E8C547",
+    "crest": "none",
+    "feather": false
+  },
+  "mark": {
+    "type": "none",
+    "color": "#B0302A"
+  },
+  "upper": {
+    "type": "bark",
+    "color": "#8E8676",
+    "accent": "#EFE6D2"
+  },
+  "uttariya": {
+    "type": "none",
+    "color": "#EFE6D2",
+    "border": "#EFE6D2"
+  },
+  "lower": {
+    "type": "skirt_long",
+    "color": "#EFE6D2",
+    "border": "#8E8676",
+    "pattern": "plain"
+  },
+  "girdle": {
+    "type": "rope",
+    "color": "#5E6B3A"
+  },
+  "jewellery": {
+    "metal": "#B06A3C",
+    "collar": "none",
+    "earrings": "studs",
+    "armlets": false,
+    "bracelets": "thin",
+    "anklets": false,
+    "necklace": "none",
+    "sacred_thread": false,
+    "garland": "none"
+  },
+  "feet": "bare",
+  "held": {
+    "right": null,
+    "left": "shakuntala_water_pot",
+    "back": null
+  },
+  "extras": [],
+  "pose": "stand",
+  "palette": [
+    {
+      "name": "Tan-grey bark",
+      "hex": "#8E8676"
+    },
+    {
+      "name": "Cream cotton",
+      "hex": "#EFE6D2"
+    },
+    {
+      "name": "Vine green",
+      "hex": "#5E6B3A"
+    },
+    {
+      "name": "Copper",
+      "hex": "#B06A3C"
+    },
+    {
+      "name": "Warm brown skin",
+      "hex": "#9C6A48"
+    },
+    {
+      "name": "Forest flower",
+      "hex": "#E8C547"
+    }
+  ],
+  "callouts": [
+    "Dark wavy hair loose to the waist",
+    "Single white and yellow flowers tucked in",
+    "Tan-grey bark-cloth robe over cream cotton",
+    "Vine cord at the waist",
+    "Small copper earrings",
+    "River-stone bracelet, left wrist (only ornament)",
+    "No silk, no gold, no ring",
+    "Clay water pot in hand"
+  ],
+  "drift_check": "Bark-cloth over cream cotton, vine cord, loose hair with single flowers, copper earrings, one stone bracelet, bare feet; no silk, no gold, no ring.",
+  "tell": "Held fire: a stillness that costs her something, one breath before she speaks, a voice that never rises to a shout.",
+  "props": [
+    "shakuntala_water_pot"
+  ],
+  "variants": [
+    {
+      "label": "Journey to court, about thirty (sc03 V10-V16)",
+      "override": {
+        "age": 30,
+        "uttariya": {
+          "type": "over_head",
+          "color": "#EFE6D2",
+          "border": "#EFE6D2"
+        },
+        "held": {
+          "right": null,
+          "left": null,
+          "back": null
+        }
+      }
+    }
+  ],
+  "canon_notes": [
+    "No ring, no Durvasa curse, no forgetting (Kalidasa, not Ganguli)",
+    "No friends Anasuya and Priyamvada, no bee, no deer farewell",
+    "'Fairest complexion' is a praise epithet; warm brown skin kept"
+  ],
+  "sources": [
+    "Ganguli B01 8757-8781",
+    "Ganguli B01 8964-8976",
+    "Ganguli B01 9058-9089"
+  ]
+}

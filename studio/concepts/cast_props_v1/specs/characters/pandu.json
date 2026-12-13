@@ -1,0 +1,182 @@
+{
+  "tag": "pandu",
+  "name": "Pandu",
+  "title": "Pandu the pale, king of the Kurus",
+  "stage": "King, swayamvara and conquest, S1E04 (main descriptor)",
+  "passport": "studio/cast/pandu/passport.md",
+  "kind": "human",
+  "sex": "male",
+  "age": 28,
+  "height_cm": 183,
+  "build": "athletic",
+  "skin": "#DCC3A6",
+  "hair": {
+    "style": "shoulder",
+    "color": "#15110F"
+  },
+  "beard": {
+    "style": "short",
+    "color": "#15110F"
+  },
+  "headgear": {
+    "type": "crown_low",
+    "color": "#D9A21B",
+    "accent": "#2E8B6E",
+    "crest": "jewel",
+    "feather": false
+  },
+  "mark": {
+    "type": "none",
+    "color": "#D9A21B"
+  },
+  "upper": {
+    "type": "cuirass",
+    "color": "#D9A21B",
+    "accent": "#1F6A6A"
+  },
+  "uttariya": {
+    "type": "left_shoulder",
+    "color": "#1F6A6A",
+    "border": "#D9A21B"
+  },
+  "lower": {
+    "type": "dhoti_long",
+    "color": "#EFE4CC",
+    "border": "#1F6A6A",
+    "pattern": "plain"
+  },
+  "girdle": {
+    "type": "gold_belt",
+    "color": "#D9A21B"
+  },
+  "jewellery": {
+    "metal": "#D9A21B",
+    "collar": "broad",
+    "earrings": "kundala",
+    "armlets": true,
+    "bracelets": "wide",
+    "anklets": false,
+    "necklace": "none",
+    "sacred_thread": false,
+    "garland": "none"
+  },
+  "feet": "bare",
+  "held": {
+    "right": null,
+    "left": "pandu_bow",
+    "back": "pandu_gold_feathered_arrows"
+  },
+  "extras": [
+    "quiver"
+  ],
+  "pose": "holds_weapon_low",
+  "palette": [
+    {
+      "name": "Pale ivory skin",
+      "hex": "#DCC3A6"
+    },
+    {
+      "name": "Deep teal",
+      "hex": "#1F6A6A"
+    },
+    {
+      "name": "Gold",
+      "hex": "#D9A21B"
+    },
+    {
+      "name": "Cream",
+      "hex": "#EFE4CC"
+    },
+    {
+      "name": "Sea-green jewel",
+      "hex": "#2E8B6E"
+    }
+  ],
+  "callouts": [
+    "Pale ivory skin, cool undertone: never sickly",
+    "Paler than Kunti and Madri in every two-shot",
+    "Gold crown, big sea-green jewel (drawn low)",
+    "Large gold ear-rings; heavy gold necklace",
+    "Gold cuirass with deep teal enamel bands",
+    "Teal uttariya gold border; cream dhoti",
+    "Dark bow with gold tips; gold-feathered arrows",
+    "Short clipped black beard; lion-like carriage"
+  ],
+  "drift_check": "Pale ivory skin paler than his wives, teal and gold, sea-green jewel; never brown, blue cloth or grey sickly face.",
+  "tell": "Breathes out and lowers the bow a finger's width before he draws.",
+  "props": [
+    "pandu_bow",
+    "pandu_gold_feathered_arrows",
+    "pandu_sword",
+    "pandu_kuru_banner"
+  ],
+  "variants": [
+    {
+      "label": "Forest ascetic after the curse (S1E04-E05)",
+      "override": {
+        "hair": {
+          "style": "top_knot",
+          "color": "#15110F"
+        },
+        "beard": {
+          "style": "full",
+          "color": "#15110F"
+        },
+        "headgear": {
+          "type": "none",
+          "color": "#15110F",
+          "accent": "#15110F",
+          "crest": "none",
+          "feather": false
+        },
+        "upper": {
+          "type": "bare",
+          "color": "#DCC3A6",
+          "accent": "#1F6A6A"
+        },
+        "uttariya": {
+          "type": "left_shoulder",
+          "color": "#4E3A2A",
+          "border": "#4E3A2A"
+        },
+        "lower": {
+          "type": "bark_skirt",
+          "color": "#8A6E4E",
+          "border": "#6E5438",
+          "pattern": "plain"
+        },
+        "jewellery": {
+          "metal": "#1F6A6A",
+          "collar": "none",
+          "earrings": "none",
+          "armlets": false,
+          "bracelets": "none",
+          "anklets": false,
+          "necklace": "none",
+          "sacred_thread": false,
+          "garland": "none"
+        },
+        "held": {
+          "right": null,
+          "left": null,
+          "back": null
+        },
+        "extras": [],
+        "pose": "stand"
+      }
+    }
+  ],
+  "canon_notes": [
+    "Pale because Ambalika paled with fear, not from illness",
+    "The deer is the sage Kindama with his mate",
+    "His death in the grove: never show the act",
+    "No deep blue: that is Arjuna's"
+  ],
+  "sources": [
+    "Ganguli B01 13030-13044 (pale; named Pandu)",
+    "Ganguli B01 13411-13418 (proud as the lion, broad-chested)",
+    "Ganguli B01 13570-13571 (sword, arrows, bow, beautiful armour)",
+    "Ganguli B01 13837-13838 (arrows winged with golden feathers)",
+    "Ganguli B01 14006-14027 (bark, skins; gives away jewel, ear-rings)"
+  ]
+}

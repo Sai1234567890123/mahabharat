@@ -1,0 +1,48 @@
+{
+  "id": "balarama_car",
+  "name": "Balarama's car",
+  "owners": [
+    "balarama"
+  ],
+  "type": "chariot",
+  "length_m": 3.2,
+  "palette": [
+    {
+      "name": "Car white",
+      "hex": "#F2EEE4"
+    },
+    {
+      "name": "White gold",
+      "hex": "#E6D7A8"
+    },
+    {
+      "name": "Indigo hangings",
+      "hex": "#3F5A9E"
+    },
+    {
+      "name": "Palmyra green-gold",
+      "hex": "#8C8A3A"
+    }
+  ],
+  "params": {
+    "body": "#F2EEE4",
+    "metal": "#E6D7A8",
+    "accent": "#3F5A9E",
+    "cloth": "#3F5A9E",
+    "wood": "#3B2A20",
+    "emblem": "palm",
+    "count": 4,
+    "horses": "#E9E4D8",
+    "ornament": "band"
+  },
+  "callouts": [
+    "White car with white-gold fittings (design)",
+    "Palmyra-palm standard on the staff",
+    "Four pale steeds (design)",
+    "Spoked wheels, yoke and pole; no stirrups"
+  ],
+  "canon": "Returns from the Sarasvati on 'an excellent car unto which were yoked goodly steeds' (B09 7342-7345); colour is design (E22-08-01).",
+  "sources": [
+    "Ganguli B09 7336-7345"
+  ]
+}

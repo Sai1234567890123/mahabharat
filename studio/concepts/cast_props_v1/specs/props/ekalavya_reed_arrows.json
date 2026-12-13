@@ -1,0 +1,40 @@
+{
+  "id": "ekalavya_reed_arrows",
+  "name": "Ekalavya's reed arrows and quiver",
+  "owners": [
+    "ekalavya"
+  ],
+  "type": "quiver",
+  "length_m": 0.75,
+  "palette": [
+    {
+      "name": "Reed",
+      "hex": "#B8A070"
+    },
+    {
+      "name": "Grey-brown fletch",
+      "hex": "#7A6E60"
+    },
+    {
+      "name": "Bark quiver",
+      "hex": "#5E4A34"
+    }
+  ],
+  "params": {
+    "body": "#5E4A34",
+    "wood": "#B8A070",
+    "metal": "#5A5652",
+    "accent": "#7A6E60",
+    "count": 12,
+    "ornament": "none"
+  },
+  "callouts": [
+    "Reed shafts, grey-brown fletching",
+    "Stone or iron heads",
+    "Bark-and-hide quiver on the back"
+  ],
+  "canon": "The seven arrows shot into the dog's mouth \"almost at the same instant\" (B01 15781-15783).",
+  "sources": [
+    "Ganguli B01-adi 15781-15783"
+  ]
+}

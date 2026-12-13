@@ -1,0 +1,39 @@
+{
+  "name": "Kaumodaki, Krishna's mace",
+  "owners": [
+    "krishna"
+  ],
+  "type": "mace",
+  "length_m": 1.15,
+  "palette": [
+    {
+      "name": "Gold",
+      "hex": "#D9A21B"
+    },
+    {
+      "name": "Gold shadow",
+      "hex": "#9E7414"
+    },
+    {
+      "name": "Crimson grip",
+      "hex": "#8E2430"
+    }
+  ],
+  "params": {
+    "body": "#D9A21B",
+    "metal": "#9E7414",
+    "accent": "#8E2430",
+    "ornament": "lotus"
+  },
+  "callouts": [
+    "Gift of Varuna at Khandava",
+    "Slimmer than Bhima's or Duryodhana's mace",
+    "Gold, round head, lotus collar (design)",
+    "Roars like thunder when hurled"
+  ],
+  "canon": "'Varuna, after this, gave unto Krishna a mace, of name Kaumodaki ... a roar like that of the thunder' (B01 24258-24260).",
+  "sources": [
+    "Ganguli B01 24258-24260"
+  ],
+  "id": "krishna_kaumodaki"
+}

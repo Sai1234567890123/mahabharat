@@ -1,0 +1,38 @@
+{
+  "id": "jayadratha_white_umbrella",
+  "name": "White royal umbrella",
+  "owners": [
+    "jayadratha"
+  ],
+  "type": "umbrella",
+  "length_m": 2.4,
+  "palette": [
+    {
+      "name": "Umbrella white",
+      "hex": "#F4F2EC"
+    },
+    {
+      "name": "Silver",
+      "hex": "#C9CDD2"
+    },
+    {
+      "name": "Pearl fringe",
+      "hex": "#F2EDE3"
+    }
+  ],
+  "params": {
+    "cloth": "#F4F2EC",
+    "metal": "#C9CDD2",
+    "accent": "#F2EDE3",
+    "ornament": "filigree"
+  },
+  "callouts": [
+    "White umbrella of kingship",
+    "Silver staff, pearl fringe (design)",
+    "Paired with yak-tail whisks"
+  ],
+  "canon": "White umbrella and yak-tail fans on his car (B07 6222-6226).",
+  "sources": [
+    "Ganguli B07 6222-6226"
+  ]
+}

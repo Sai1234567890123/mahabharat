@@ -1,0 +1,117 @@
+{
+  "tag": "parnada",
+  "name": "Parnada",
+  "title": "Learned Brahmana of Vidarbha (storybook layer)",
+  "stage": "Back from Ayodhya, S4E12 sc11 E12-11-03 (main descriptor)",
+  "passport": "studio/cast/parnada/passport.md",
+  "kind": "human",
+  "sex": "male",
+  "age": 50,
+  "height_cm": 168,
+  "build": "slim",
+  "skin": "#8C5C3A",
+  "hair": {
+    "style": "shaved_tuft",
+    "color": "#9A9690"
+  },
+  "beard": {
+    "style": "none",
+    "color": "#9A9690"
+  },
+  "headgear": {
+    "type": "none",
+    "color": "#DAD6CC",
+    "accent": "#DAD6CC",
+    "crest": "none",
+    "feather": false
+  },
+  "mark": {
+    "type": "ash",
+    "color": "#EADFC8"
+  },
+  "upper": {
+    "type": "shawl_wrap",
+    "color": "#DAD6CC",
+    "accent": "#B8A07E"
+  },
+  "uttariya": {
+    "type": "left_shoulder",
+    "color": "#DAD6CC",
+    "border": "#B8A07E"
+  },
+  "lower": {
+    "type": "dhoti_long",
+    "color": "#DAD6CC",
+    "border": "#B8A07E",
+    "pattern": "plain"
+  },
+  "girdle": {
+    "type": "none",
+    "color": "#DAD6CC"
+  },
+  "jewellery": {
+    "metal": "#D9A21B",
+    "collar": "none",
+    "earrings": "none",
+    "armlets": false,
+    "bracelets": "none",
+    "anklets": false,
+    "necklace": "none",
+    "sacred_thread": true,
+    "garland": "none"
+  },
+  "feet": "bare",
+  "held": {
+    "right": null,
+    "left": "parnada_umbrella",
+    "back": null
+  },
+  "extras": [],
+  "pose": "staff",
+  "palette": [
+    {
+      "name": "Grey-white cotton",
+      "hex": "#DAD6CC"
+    },
+    {
+      "name": "Road dust",
+      "hex": "#B8A07E"
+    },
+    {
+      "name": "Palm leaf",
+      "hex": "#A89660"
+    },
+    {
+      "name": "Warm brown skin",
+      "hex": "#8C5C3A"
+    },
+    {
+      "name": "Grey hair",
+      "hex": "#9A9690"
+    }
+  ],
+  "callouts": [
+    "Clean-shaven, narrow scholarly face, high brow",
+    "Grey hair: small tuft at the crown, rest close",
+    "Pale line of sandal paste across the brow",
+    "Sacred thread over the left shoulder",
+    "Grey-white dhoti and shawl, dusty to the knees",
+    "Small palm-leaf umbrella under his arm",
+    "Wooden staff; barefoot, thin and stooped",
+    "Older, clean-shaven, grey: never Sudeva's dun"
+  ],
+  "drift_check": "Thin, stooped, clean-shaven, grey tuft, grey-white cotton dusty from the road, palm-leaf umbrella and staff.",
+  "tell": "Repeats Bahuka's words exactly and slowly, as a scholar quotes a text.",
+  "props": [
+    "parnada_umbrella"
+  ],
+  "variants": [],
+  "canon_notes": [
+    "Parnada brings back Bahuka's words; Sudeva carries the false swayamvara message (B03 7368-7375)",
+    "Storybook layer always on"
+  ],
+  "sources": [
+    "Ganguli B03 7314-7347 (Ayodhya and Bahuka's answer)",
+    "Ganguli B03 7357-7363 (rewarded)"
+  ]
+}

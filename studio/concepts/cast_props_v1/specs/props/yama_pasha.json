@@ -1,0 +1,34 @@
+{
+  "id": "yama_pasha",
+  "name": "Yama's noose (pasha)",
+  "owners": [
+    "yama"
+  ],
+  "type": "noose",
+  "length_m": 3.0,
+  "palette": [
+    {
+      "name": "Dark rope",
+      "hex": "#3A2E26"
+    },
+    {
+      "name": "Gold ring",
+      "hex": "#D9A21B"
+    }
+  ],
+  "params": {
+    "body": "#3A2E26",
+    "metal": "#D9A21B",
+    "ornament": "rings"
+  },
+  "callouts": [
+    "Coiled noose of dark rope, left hand",
+    "Draws out a thumb-sized figure: small 2D light only",
+    "Hidden in Dharma aspect"
+  ],
+  "canon": "'Carried a noose in his hand' (B03 31240); binds Satyavan's life (B03 31253-31265).",
+  "sources": [
+    "Ganguli B03 31240",
+    "Ganguli B03 31253-31265"
+  ]
+}

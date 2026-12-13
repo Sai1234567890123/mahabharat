@@ -1,0 +1,174 @@
+{
+  "tag": "dhrishtadyumna",
+  "name": "Dhrishtadyumna",
+  "title": "Panchala prince, commander of the Pandava army",
+  "stage": "Commander and fire-born prince, S2E07 to S6E22 (main descriptor)",
+  "passport": "studio/cast/dhrishtadyumna/passport.md",
+  "kind": "human",
+  "sex": "male",
+  "age": 28,
+  "height_cm": 186,
+  "build": "athletic",
+  "skin": "#A8673E",
+  "hair": {
+    "style": "top_knot",
+    "color": "#141110"
+  },
+  "beard": {
+    "style": "moustache",
+    "color": "#141110"
+  },
+  "headgear": {
+    "type": "crown_low",
+    "color": "#D9A21B",
+    "accent": "#C2411F",
+    "crest": "none",
+    "feather": false
+  },
+  "mark": {
+    "type": "none",
+    "color": "#C2411F"
+  },
+  "upper": {
+    "type": "scale_mail",
+    "color": "#A8783A",
+    "accent": "#8E959C"
+  },
+  "uttariya": {
+    "type": "none",
+    "color": "#C2411F",
+    "border": "#D9A21B"
+  },
+  "lower": {
+    "type": "dhoti_short",
+    "color": "#8E959C",
+    "border": "#C2411F",
+    "pattern": "plain"
+  },
+  "girdle": {
+    "type": "sash",
+    "color": "#C2411F"
+  },
+  "jewellery": {
+    "metal": "#D9A21B",
+    "collar": "none",
+    "earrings": "studs",
+    "armlets": false,
+    "bracelets": "wide",
+    "anklets": false,
+    "necklace": "none",
+    "sacred_thread": false,
+    "garland": "none"
+  },
+  "feet": "bare",
+  "held": {
+    "right": "dhrishtadyumna_sword",
+    "left": null,
+    "back": "dhrishtadyumna_bow"
+  },
+  "extras": [
+    "quiver"
+  ],
+  "pose": "holds_weapon_low",
+  "palette": [
+    {
+      "name": "Pigeon grey",
+      "hex": "#8E959C"
+    },
+    {
+      "name": "Ember vermilion",
+      "hex": "#C2411F"
+    },
+    {
+      "name": "Gold-bronze scales",
+      "hex": "#A8783A"
+    },
+    {
+      "name": "Gold crown and hilt",
+      "hex": "#D9A21B"
+    },
+    {
+      "name": "Copper-brown skin",
+      "hex": "#A8673E"
+    }
+  ],
+  "callouts": [
+    "Low gold crown: a ring of small flames, never tall",
+    "Clipped black moustache, no beard",
+    "Black hair swept back into a high knot",
+    "Gold-bronze scale cuirass, grey lacquer collar",
+    "Pigeon-grey dhoti, vermilion sash and border",
+    "Gold-hilted khadga, worn at the left hip",
+    "Bow across back, grey-fletched arrows",
+    "Unblinking, intent gaze; skin takes fire, no glow"
+  ],
+  "drift_check": "Flame-ring crown, moustache without beard, grey and vermilion, gold-bronze scales, sword at the hip.",
+  "tell": "Looks a little too long at whoever he speaks to; touches the hilt before giving an order.",
+  "props": [
+    "dhrishtadyumna_sword",
+    "dhrishtadyumna_bow",
+    "dhrishtadyumna_kovidara_standard",
+    "dhrishtadyumna_chariot"
+  ],
+  "variants": [
+    {
+      "label": "Herald of the swayamvara (S2E07)",
+      "override": {
+        "uttariya": {
+          "type": "left_shoulder",
+          "color": "#C2411F",
+          "border": "#D9A21B"
+        },
+        "held": {
+          "right": "dhrishtadyumna_sword",
+          "left": null,
+          "back": null
+        },
+        "extras": [],
+        "pose": "stand"
+      }
+    },
+    {
+      "label": "Spy at the potter's house (S2E07 sc14)",
+      "override": {
+        "headgear": {
+          "type": "none",
+          "color": "#141110",
+          "accent": "#141110",
+          "crest": "none",
+          "feather": false
+        },
+        "uttariya": {
+          "type": "over_head",
+          "color": "#4A3626",
+          "border": "#3A2A1E"
+        },
+        "held": {
+          "right": null,
+          "left": null,
+          "back": null
+        },
+        "extras": [],
+        "pose": "stand",
+        "upper": {
+          "type": "shawl_wrap",
+          "color": "#4A3626",
+          "accent": "#3A2A1E"
+        }
+      }
+    }
+  ],
+  "canon_notes": [
+    "Drona had left his body in yoga before the stroke",
+    "His own death is by kicks, not a weapon; silhouette only",
+    "No named conch for him in Ganguli",
+    "No orchid-violet (his father's), no saffron, no beard"
+  ],
+  "sources": [
+    "Ganguli B01 19066-19077 (born crowned, armoured, sword and bow)",
+    "Ganguli B06 7938-7943 (red standard, pigeon-white steeds)",
+    "Ganguli B07 3927-3929, 3996-3998 (pigeon-hued steeds in gold)",
+    "Ganguli B08 12298-12303; B09 395-400 (kovidara standard)",
+    "Ganguli B10 950-981 (death in the night raid)"
+  ]
+}

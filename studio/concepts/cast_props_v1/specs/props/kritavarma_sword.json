@@ -1,0 +1,38 @@
+{
+  "name": "Kritavarma's short sword",
+  "owners": [
+    "kritavarma"
+  ],
+  "type": "sword",
+  "length_m": 0.7,
+  "palette": [
+    {
+      "name": "Iron blade",
+      "hex": "#8E9196"
+    },
+    {
+      "name": "Bronze hilt",
+      "hex": "#A88A3E"
+    },
+    {
+      "name": "Leather scabbard",
+      "hex": "#5A3E28"
+    }
+  ],
+  "params": {
+    "body": "#8E9196",
+    "metal": "#A88A3E",
+    "accent": "#5A3E28",
+    "ornament": "none"
+  },
+  "callouts": [
+    "Short, heavy, straight blade (design)",
+    "Worn on the right hip",
+    "He fights with the bow in Ganguli"
+  ],
+  "canon": "Design: no sword named for him in Ganguli's war chapters.",
+  "sources": [
+    "passport kritavarma (design)"
+  ],
+  "id": "kritavarma_sword"
+}

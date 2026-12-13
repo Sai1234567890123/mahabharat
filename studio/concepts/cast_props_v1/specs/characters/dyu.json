@@ -1,0 +1,123 @@
+{
+  "tag": "dyu",
+  "name": "Dyu",
+  "title": "The Vasu who becomes Bhishma",
+  "stage": "Plea to Ganga and the theft, S1E02 (main descriptor)",
+  "passport": "studio/cast/dyu/passport.md",
+  "kind": "celestial",
+  "sex": "male",
+  "age": 30,
+  "height_cm": 188,
+  "build": "athletic",
+  "skin": "#A0683F",
+  "hair": {
+    "style": "top_knot",
+    "color": "#17130F"
+  },
+  "beard": {
+    "style": "none",
+    "color": "#17130F"
+  },
+  "headgear": {
+    "type": "none",
+    "color": "#D9A21B",
+    "accent": "#D9A21B",
+    "crest": "none",
+    "feather": false
+  },
+  "mark": {
+    "type": "none",
+    "color": "#F3F1EA"
+  },
+  "upper": {
+    "type": "bare",
+    "color": "#F3F1EA",
+    "accent": "#3A78B5"
+  },
+  "uttariya": {
+    "type": "left_shoulder",
+    "color": "#F3F1EA",
+    "border": "#3A78B5"
+  },
+  "lower": {
+    "type": "dhoti_long",
+    "color": "#F3F1EA",
+    "border": "#3A78B5",
+    "pattern": "plain"
+  },
+  "girdle": {
+    "type": "sash",
+    "color": "#3A78B5"
+  },
+  "jewellery": {
+    "metal": "#D9A21B",
+    "collar": "thin",
+    "earrings": "studs",
+    "armlets": true,
+    "bracelets": "none",
+    "anklets": false,
+    "necklace": "none",
+    "sacred_thread": false,
+    "garland": "flowers"
+  },
+  "feet": "bare",
+  "held": {
+    "right": null,
+    "left": null,
+    "back": null
+  },
+  "extras": [
+    "halo"
+  ],
+  "pose": "namaste",
+  "palette": [
+    {
+      "name": "White silk",
+      "hex": "#F3F1EA"
+    },
+    {
+      "name": "Zenith blue",
+      "hex": "#3A78B5"
+    },
+    {
+      "name": "Gold",
+      "hex": "#D9A21B"
+    },
+    {
+      "name": "Sky stone",
+      "hex": "#6F9FD0"
+    },
+    {
+      "name": "Halo core",
+      "hex": "#FFF6DC"
+    },
+    {
+      "name": "Halo rim",
+      "hex": "#E8D7A8"
+    }
+  ],
+  "callouts": [
+    "Bhishma's face, young and clean-shaven",
+    "High hair knot bound with a fine gold band",
+    "Zenith-blue sash and border: the one colour band",
+    "Slim gold collar, one sky-blue stone",
+    "White silk uttariya crossed, tied at left hip",
+    "Garland of small white flowers",
+    "Thin halo ring as FX; dimmed grey after the curse",
+    "Other seven Vasus: same rig, other borders"
+  ],
+  "drift_check": "Bhishma's face, young, white with the one sky-blue band. No crown, armour, bow or beard. Halo only as an FX ring.",
+  "tell": "Hesitates, then gives in: a glance at his wife, a breath, a nod.",
+  "props": [],
+  "variants": [],
+  "canon_notes": [
+    "Ganguli names the thief Vasu Dyu, not Prabhasa (B01 12075, 12091)",
+    "Two reasons for the curse in Ganguli; keep both lines",
+    "Giving the Vasus' plea to Dyu is staging (dramatised)"
+  ],
+  "sources": [
+    "Ganguli B01 11836-11871 (plea to Ganga)",
+    "B01 12067-12097 (Nandini stolen)",
+    "B01 12119-12135 (Dyu lives on earth)"
+  ]
+}

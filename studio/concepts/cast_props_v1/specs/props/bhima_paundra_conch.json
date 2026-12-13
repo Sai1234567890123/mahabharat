@@ -1,0 +1,34 @@
+{
+  "id": "bhima_paundra_conch",
+  "name": "Paundra, Bhima's conch",
+  "owners": [
+    "bhima"
+  ],
+  "type": "conch",
+  "length_m": 0.45,
+  "palette": [
+    {
+      "name": "Cream shell",
+      "hex": "#EFE6D2"
+    },
+    {
+      "name": "Dark bronze band",
+      "hex": "#6E4A2A"
+    }
+  ],
+  "params": {
+    "body": "#EFE6D2",
+    "metal": "#6E4A2A",
+    "accent": "#D9A21B",
+    "ornament": "band"
+  },
+  "callouts": [
+    "The largest conch of the five",
+    "Cream with a dark bronze band (design)"
+  ],
+  "canon": "'Vrikodara of terrible deeds blew the huge conch called Paundra' (B06 3482-3483).",
+  "sources": [
+    "Ganguli B06 3482-3483",
+    "Ganguli B06 7429-7430"
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "id": "gandhari_ghee_pot",
+  "name": "Pot of ghee (one of the hundred)",
+  "owners": [
+    "gandhari"
+  ],
+  "type": "pot",
+  "length_m": 0.5,
+  "palette": [
+    {
+      "name": "Clay",
+      "hex": "#A0623E"
+    },
+    {
+      "name": "Ghee gold",
+      "hex": "#E8C66A"
+    },
+    {
+      "name": "Cloth cover",
+      "hex": "#E8E0CE"
+    }
+  ],
+  "params": {
+    "body": "#A0623E",
+    "cloth": "#E8E0CE",
+    "accent": "#E8C66A",
+    "ornament": "band"
+  },
+  "callouts": [
+    "Covered clay pot of ghee",
+    "Cloth-tied lid; contents never shown",
+    "One of a row of a hundred"
+  ],
+  "canon": "The lump is divided and kept in pots of ghee (B01 13636-13650); shown as covered vessels only (gore rule).",
+  "sources": [
+    "Ganguli B01 13636-13650"
+  ]
+}

@@ -1,0 +1,159 @@
+{
+  "tag": "duryodhana",
+  "name": "Duryodhana",
+  "title": "Suyodhana, Kaurava crown prince",
+  "stage": "War and the mace duel, S5E16-S6E22 (main descriptor)",
+  "passport": "studio/cast/duryodhana/passport.md",
+  "kind": "human",
+  "sex": "male",
+  "age": 38,
+  "height_cm": 186,
+  "build": "heavy",
+  "skin": "#8A5A3C",
+  "hair": {
+    "style": "shoulder",
+    "color": "#121010"
+  },
+  "beard": {
+    "style": "moustache",
+    "color": "#121010"
+  },
+  "headgear": {
+    "type": "crown_tall",
+    "color": "#B9772F",
+    "accent": "#9B1B30",
+    "crest": "lotus",
+    "feather": false
+  },
+  "mark": {
+    "type": "vertical_line",
+    "color": "#B3201F"
+  },
+  "upper": {
+    "type": "cuirass",
+    "color": "#B9772F",
+    "accent": "#14110E"
+  },
+  "uttariya": {
+    "type": "left_shoulder",
+    "color": "#4A1E3A",
+    "border": "#B9772F"
+  },
+  "lower": {
+    "type": "dhoti_long",
+    "color": "#4A1E3A",
+    "border": "#B9772F",
+    "pattern": "plain"
+  },
+  "girdle": {
+    "type": "plaque_girdle",
+    "color": "#B9772F"
+  },
+  "jewellery": {
+    "metal": "#B9772F",
+    "collar": "layered",
+    "earrings": "kundala",
+    "armlets": true,
+    "bracelets": "wide",
+    "anklets": false,
+    "necklace": "pearls",
+    "sacred_thread": false,
+    "garland": "none"
+  },
+  "feet": "bare",
+  "held": {
+    "right": "duryodhana_mace",
+    "left": null,
+    "back": null
+  },
+  "extras": [],
+  "pose": "weapon_shoulder",
+  "palette": [
+    {
+      "name": "Wine-aubergine",
+      "hex": "#4A1E3A"
+    },
+    {
+      "name": "Red-gold",
+      "hex": "#B9772F"
+    },
+    {
+      "name": "Black enamel",
+      "hex": "#14110E"
+    },
+    {
+      "name": "Ruby",
+      "hex": "#9B1B30"
+    },
+    {
+      "name": "Medium-brown skin",
+      "hex": "#8A5A3C"
+    }
+  ],
+  "callouts": [
+    "Thick black moustache curled up, clean chin",
+    "Tall pointed red-gold crown, rayed halo",
+    "Ruby lotus at the brow of the crown",
+    "Red-gold cuirass, black enamel, elephant reliefs",
+    "Wine-aubergine uttariya over left shoulder",
+    "Layered pearl and gold necklaces, ruby pendant",
+    "Round fluted iron mace on right shoulder",
+    "Red-gold, never bright yellow gold"
+  ],
+  "drift_check": "Upturned moustache with clean chin; wine-aubergine cloth (not crimson or maroon); round mace head (eight-sided is Bhima's); tall pointed crown; red-gold, not yellow-gold.",
+  "tell": "Chin up, chest forward, slow head turn; never looks at those who laugh at him; when wounded in pride goes still, then too polite.",
+  "props": [
+    "duryodhana_mace",
+    "duryodhana_elephant_standard"
+  ],
+  "variants": [
+    {
+      "label": "Court prince, S2E06-S3E10",
+      "override": {
+        "upper": {
+          "type": "bare",
+          "color": "#8A5A3C",
+          "accent": "#B9772F"
+        },
+        "uttariya": {
+          "type": "both_shoulders",
+          "color": "#4A1E3A",
+          "border": "#B9772F"
+        },
+        "held": {
+          "right": null,
+          "left": null,
+          "back": null
+        },
+        "pose": "stand"
+      }
+    },
+    {
+      "label": "Mace duel at the lake, S6E22",
+      "override": {
+        "headgear": {
+          "type": "helmet",
+          "color": "#B9772F",
+          "accent": "#14110E",
+          "crest": "plume",
+          "feather": false
+        }
+      }
+    }
+  ],
+  "canon_notes": [
+    "Tall crown kept per passport and 3D model (research rule 4 prefers low)",
+    "Bares his left thigh wordlessly; no 'sit on my thigh' order",
+    "No Draupadi 'blind man's son' taunt in Ganguli",
+    "Thigh scenes in silhouette only; no gore",
+    "War helmet for the duel is design (B09 7393-7395 'head-gear fastened')"
+  ],
+  "sources": [
+    "Ganguli B01 8279-8282",
+    "Ganguli B02 4578-4597",
+    "Ganguli B02 6998-7002",
+    "Ganguli B07 12926-12928 (standard)",
+    "Ganguli B09 4322-4329 (iron mace)",
+    "Ganguli B09 7392-7397"
+  ]
+}

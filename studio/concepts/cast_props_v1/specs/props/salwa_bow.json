@@ -1,0 +1,39 @@
+{
+  "id": "salwa_bow",
+  "name": "Salwa's silver-banded bow",
+  "owners": [
+    "salwa"
+  ],
+  "type": "bow",
+  "length_m": 1.6,
+  "palette": [
+    {
+      "name": "Dark wood",
+      "hex": "#2E2620"
+    },
+    {
+      "name": "Silver bands",
+      "hex": "#C9CDD2"
+    },
+    {
+      "name": "Kingfisher grip",
+      "hex": "#1F7FB4"
+    }
+  ],
+  "params": {
+    "body": "#2E2620",
+    "wood": "#2E2620",
+    "metal": "#C9CDD2",
+    "accent": "#1F7FB4",
+    "ornament": "band"
+  },
+  "callouts": [
+    "Long dark bow with silver bands",
+    "Broken in the defeat (E03-05-05)",
+    "Shafts drawn as 2D streaks"
+  ],
+  "canon": "Covers Bhishma with 'hundreds and thousands of swift-winged shafts' (B01 12557-12559).",
+  "sources": [
+    "Ganguli B01 12557-12559"
+  ]
+}

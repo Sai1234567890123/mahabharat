@@ -1,0 +1,45 @@
+{
+  "name": "Narada's tortoise-shell vina",
+  "owners": [
+    "narada"
+  ],
+  "type": "staff",
+  "length_m": 1.2,
+  "palette": [
+    {
+      "name": "Tortoise-shell",
+      "hex": "#6B4423"
+    },
+    {
+      "name": "Shell highlight",
+      "hex": "#A8763E"
+    },
+    {
+      "name": "Dark bamboo",
+      "hex": "#3A2A1C"
+    },
+    {
+      "name": "Gut strings",
+      "hex": "#D8CDB4"
+    }
+  ],
+  "params": {
+    "body": "#6B4423",
+    "wood": "#3A2A1C",
+    "accent": "#A8763E",
+    "metal": "#D8CDB4",
+    "ornament": "none",
+    "count": 5
+  },
+  "callouts": [
+    "Single tortoise-shell resonator",
+    "Long dark bamboo neck, no frets",
+    "Four or five gut strings",
+    "Never the two-gourd Saraswati veena"
+  ],
+  "canon": "'a beautiful Vina of melodious notes, made of the tortoise-shell' (B09 7288-7289). Schema has no stringed-instrument type: drawn as staff.",
+  "sources": [
+    "Ganguli B09-shalya 7288-7289"
+  ],
+  "id": "narada_vina"
+}

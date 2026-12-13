@@ -1,0 +1,39 @@
+{
+  "id": "sahadeva_bow",
+  "name": "Sahadeva's bow of golden insects",
+  "owners": [
+    "sahadeva"
+  ],
+  "type": "bow",
+  "length_m": 1.6,
+  "palette": [
+    {
+      "name": "Bow wood",
+      "hex": "#4A3A2A"
+    },
+    {
+      "name": "Gold insects",
+      "hex": "#D9A21B"
+    },
+    {
+      "name": "Gems",
+      "hex": "#6E9A3A"
+    }
+  ],
+  "params": {
+    "body": "#4A3A2A",
+    "metal": "#D9A21B",
+    "accent": "#6E9A3A",
+    "ornament": "gems"
+  },
+  "callouts": [
+    "Adorned with golden images of insects",
+    "Set with gems and stones",
+    "Arrows painted in various colours"
+  ],
+  "canon": "'This bow adorned with golden images of insects and set also with gems and stones, belongeth to ... Sahadeva' (B04 3683-3685).",
+  "sources": [
+    "Ganguli B04 3683-3685",
+    "Ganguli B04 3695-3697"
+  ]
+}

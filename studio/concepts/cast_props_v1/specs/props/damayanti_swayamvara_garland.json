@@ -1,0 +1,38 @@
+{
+  "id": "damayanti_swayamvara_garland",
+  "name": "Damayanti's swayamvara garland",
+  "owners": [
+    "damayanti"
+  ],
+  "type": "garland",
+  "length_m": 0.9,
+  "palette": [
+    {
+      "name": "White flowers",
+      "hex": "#F4F1E6"
+    },
+    {
+      "name": "Leaf green",
+      "hex": "#5E7A4A"
+    },
+    {
+      "name": "Gold thread",
+      "hex": "#D9A21B"
+    }
+  ],
+  "params": {
+    "body": "#F4F1E6",
+    "accent": "#5E7A4A",
+    "metal": "#D9A21B",
+    "ornament": "none"
+  },
+  "callouts": [
+    "White flowers only, held in both hands at the waist",
+    "Placed on Nala's neck after she catches his hem",
+    "Storybook layer palette"
+  ],
+  "canon": "She catches the hem of his garment and places the wreath on his neck (B03 6062-6066).",
+  "sources": [
+    "Ganguli B03 6062-6066"
+  ]
+}

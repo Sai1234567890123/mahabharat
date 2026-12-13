@@ -1,0 +1,130 @@
+{
+  "tag": "brahma",
+  "name": "Brahma",
+  "title": "Brahma Parameshthi, Hiranyagarbha, the world's preceptor",
+  "stage": "Blessing at Vyasa's hermitage, S1E01 sc01 (main descriptor)",
+  "passport": "studio/cast/brahma/passport.md",
+  "kind": "deity",
+  "sex": "male",
+  "age": 60,
+  "height_cm": 200,
+  "build": "heroic",
+  "skin": "#D6AE72",
+  "hair": {
+    "style": "long_loose",
+    "color": "#F2F0EA"
+  },
+  "beard": {
+    "style": "long_white_sage",
+    "color": "#F2F0EA"
+  },
+  "headgear": {
+    "type": "crown_tall",
+    "color": "#D9A21B",
+    "accent": "#E8C25A",
+    "crest": "none",
+    "feather": false
+  },
+  "mark": {
+    "type": "none",
+    "color": "#F2F0EA"
+  },
+  "upper": {
+    "type": "bare",
+    "color": "#D6AE72",
+    "accent": "#D9A21B"
+  },
+  "uttariya": {
+    "type": "both_shoulders",
+    "color": "#EEDDB4",
+    "border": "#D9A21B"
+  },
+  "lower": {
+    "type": "dhoti_long",
+    "color": "#F5F2EA",
+    "border": "#D9A21B",
+    "pattern": "plain"
+  },
+  "girdle": {
+    "type": "gold_belt",
+    "color": "#D9A21B"
+  },
+  "jewellery": {
+    "metal": "#D9A21B",
+    "collar": "thin",
+    "earrings": "none",
+    "armlets": true,
+    "bracelets": "wide",
+    "anklets": false,
+    "necklace": "none",
+    "sacred_thread": true,
+    "garland": "none"
+  },
+  "feet": "bare",
+  "held": {
+    "right": "brahma_akshamala",
+    "left": "brahma_kamandalu",
+    "back": null
+  },
+  "extras": [
+    "extra_arms_4",
+    "lotus_seat",
+    "halo"
+  ],
+  "pose": "blessing",
+  "palette": [
+    {
+      "name": "Pale gold skin",
+      "hex": "#D6AE72"
+    },
+    {
+      "name": "White hair and beards",
+      "hex": "#F2F0EA"
+    },
+    {
+      "name": "Cream-gold silk",
+      "hex": "#EEDDB4"
+    },
+    {
+      "name": "Gold",
+      "hex": "#D9A21B"
+    },
+    {
+      "name": "Lotus pink-gold",
+      "hex": "#E8A9A0"
+    },
+    {
+      "name": "Radiance (light only)",
+      "hex": "#FFF1CC"
+    }
+  ],
+  "callouts": [
+    "Four faces, one to each direction; front speaks",
+    "Long white hair and white beards on all faces",
+    "Tall simple gold Vedic mukuta crowns",
+    "Four arms, carved gold bracers",
+    "Veda bundle, akshamala, kamandalu; 4th hand blesses",
+    "Sheer cream-gold uttariya, white upavita",
+    "Seated on open pink-gold lotus, floating",
+    "Radiance is a light behind him; skin never glows"
+  ],
+  "drift_check": "Four faces (three seen from front), white beards on all, four arms, lotus seat, kamandalu, one palm raised.",
+  "tell": "Perfect stillness: never walks or turns; only the light moves, blooming in and withdrawing.",
+  "props": [
+    "brahma_kamandalu",
+    "brahma_akshamala",
+    "brahma_veda_bundle",
+    "brahma_lotus_seat"
+  ],
+  "variants": [],
+  "canon_notes": [
+    "Ganguli: Vyasa has a seat brought; lotus seat is dramatised",
+    "No hamsa vehicle in S1E01; no weapons",
+    "Palm-leaf bundle, never a paper book or scroll"
+  ],
+  "sources": [
+    "Ganguli B01 418-427 (Brahma comes in person; Hiranyagarbha)",
+    "Ganguli B01 450-461 (blessing, counsel on Ganesa, departs)",
+    "Ganguli B01 3854 (the four-faced Padmaja)"
+  ]
+}

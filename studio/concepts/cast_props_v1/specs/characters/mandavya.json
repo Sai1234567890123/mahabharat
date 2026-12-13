@@ -1,0 +1,118 @@
+{
+  "tag": "mandavya",
+  "name": "Mandavya",
+  "title": "Ani-Mandavya, the silent sage",
+  "stage": "Under the tree, vow of silence, S1E03 sc15",
+  "passport": "studio/cast/mandavya/passport.md",
+  "kind": "sage",
+  "sex": "male",
+  "age": 50,
+  "height_cm": 176,
+  "build": "slim",
+  "skin": "#6E4A33",
+  "hair": {
+    "style": "jata",
+    "color": "#4A4642"
+  },
+  "beard": {
+    "style": "full",
+    "color": "#55514D"
+  },
+  "headgear": {
+    "type": "none",
+    "color": "#6F6658",
+    "accent": "#6F6658",
+    "crest": "none",
+    "feather": false
+  },
+  "mark": {
+    "type": "none",
+    "color": "#C6C9CC"
+  },
+  "upper": {
+    "type": "bare",
+    "color": "#6E4A33",
+    "accent": "#B7A98E"
+  },
+  "uttariya": {
+    "type": "none",
+    "color": "#6F6658",
+    "border": "#6F6658"
+  },
+  "lower": {
+    "type": "bark_skirt",
+    "color": "#6F6658",
+    "border": "#6F6658",
+    "pattern": "plain"
+  },
+  "girdle": {
+    "type": "none",
+    "color": "#6F6658"
+  },
+  "jewellery": {
+    "metal": "#C6C9CC",
+    "collar": "none",
+    "earrings": "none",
+    "armlets": false,
+    "bracelets": "none",
+    "anklets": false,
+    "necklace": "none",
+    "sacred_thread": true,
+    "garland": "none"
+  },
+  "feet": "bare",
+  "held": {
+    "right": null,
+    "left": null,
+    "back": null
+  },
+  "extras": [],
+  "pose": "stand",
+  "palette": [
+    {
+      "name": "Bark grey-brown",
+      "hex": "#6F6658"
+    },
+    {
+      "name": "Moon grey",
+      "hex": "#C6C9CC"
+    },
+    {
+      "name": "Dust",
+      "hex": "#B7A98E"
+    },
+    {
+      "name": "Dark brown skin",
+      "hex": "#6E4A33"
+    },
+    {
+      "name": "Grey locks",
+      "hex": "#4A4642"
+    }
+  ],
+  "callouts": [
+    "Both arms raised straight up, palms open",
+    "Gaunt, very thin, long-limbed",
+    "Matted locks fall loose to mid-back",
+    "Thin black-and-grey beard to collarbone",
+    "Single grey-brown bark cloth at waist",
+    "Thin white sacred thread, no ornaments",
+    "Eyes closed; no saturated colour on him",
+    "Stake only as a thin shadow, never on body"
+  ],
+  "drift_check": "Gaunt, arms raised, grey-brown bark cloth, loose black-and-grey locks, eyes closed; no blood, wound or visible stake.",
+  "tell": "Absolute stillness, arms up; when he speaks, he blames himself first.",
+  "props": [],
+  "variants": [],
+  "canon_notes": [
+    "Curses 'the god of justice' (Dharma), born as Vidura",
+    "No impalement on screen (gore rule)",
+    "Insect pierced on a blade of grass, not a dragonfly with a thorn",
+    "Child-act limit: quote 'below fourteen' (B01 13173-13175)"
+  ],
+  "sources": [
+    "Ganguli B01 13092-13101 (arms upraised, vow of silence)",
+    "Ganguli B01 13115-13150",
+    "Ganguli B01 13153-13177"
+  ]
+}

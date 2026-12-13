@@ -1,0 +1,109 @@
+{
+  "tag": "jivala",
+  "name": "Jivala",
+  "title": "Rituparna's stable hand",
+  "stage": "Night stable, S4E12 E12-10-05 (main descriptor, storybook layer)",
+  "kind": "human",
+  "sex": "male",
+  "age": 25,
+  "height_cm": 172,
+  "build": "slim",
+  "skin": "#9A6A48",
+  "hair": {
+    "style": "top_knot",
+    "color": "#15110E"
+  },
+  "beard": {
+    "style": "moustache",
+    "color": "#15110E"
+  },
+  "headgear": {
+    "type": "none",
+    "color": "#CDB57A",
+    "accent": "#CDB57A",
+    "crest": "none",
+    "feather": false
+  },
+  "mark": {
+    "type": "none",
+    "color": "#000000"
+  },
+  "upper": {
+    "type": "bare",
+    "color": "#E4DCCB",
+    "accent": "#CDB57A"
+  },
+  "uttariya": {
+    "type": "left_shoulder",
+    "color": "#CDB57A",
+    "border": "#CDB57A"
+  },
+  "lower": {
+    "type": "dhoti_short",
+    "color": "#E4DCCB",
+    "border": "#E4DCCB",
+    "pattern": "plain"
+  },
+  "girdle": {
+    "type": "rope",
+    "color": "#E39B6A"
+  },
+  "jewellery": {
+    "metal": "#CDB57A",
+    "collar": "none",
+    "earrings": "none",
+    "armlets": false,
+    "bracelets": "none",
+    "anklets": false,
+    "necklace": "none",
+    "sacred_thread": false,
+    "garland": "none"
+  },
+  "feet": "bare",
+  "held": {
+    "right": null,
+    "left": null,
+    "back": null
+  },
+  "extras": [],
+  "pose": "stand",
+  "palette": [
+    {
+      "name": "Undyed cotton",
+      "hex": "#E4DCCB"
+    },
+    {
+      "name": "Straw",
+      "hex": "#CDB57A"
+    },
+    {
+      "name": "Apricot cord",
+      "hex": "#E39B6A"
+    },
+    {
+      "name": "Skin",
+      "hex": "#9A6A48"
+    }
+  ],
+  "callouts": [
+    "Lanky, long arms, big hands",
+    "Untidy loose knot tied with straw cord",
+    "Thin wisp of moustache",
+    "Short undyed dhoti hitched up for work",
+    "Apricot waist cord: Rituparna's household",
+    "Straw bits on feet and shins",
+    "No gold"
+  ],
+  "drift_check": "Lanky, kind, curious; undyed and straw with only the apricot cord; no gold.",
+  "tell": "Curious and kind, never mocking; turns to Bahuka to ask.",
+  "props": [],
+  "variants": [],
+  "canon_notes": [
+    "All physical detail is design; Ganguli gives no look"
+  ],
+  "sources": [
+    "Ganguli B03 7060-7067",
+    "Ganguli B03 7072-7075"
+  ],
+  "passport": "studio/cast/jivala/passport.md"
+}

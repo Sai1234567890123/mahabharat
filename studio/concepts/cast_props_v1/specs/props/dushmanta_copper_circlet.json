@@ -1,0 +1,33 @@
+{
+  "id": "dushmanta_copper_circlet",
+  "name": "Dushmanta's plain copper circlet",
+  "owners": [
+    "dushmanta"
+  ],
+  "type": "crown",
+  "length_m": 0.2,
+  "palette": [
+    {
+      "name": "Hammered copper",
+      "hex": "#B5653A"
+    },
+    {
+      "name": "Shadow copper",
+      "hex": "#8A4A2A"
+    }
+  ],
+  "params": {
+    "body": "#B5653A",
+    "metal": "#B5653A",
+    "accent": "#8A4A2A",
+    "ornament": "none"
+  },
+  "callouts": [
+    "Plain hammered copper, no jewels",
+    "Court only; never a jewelled crown"
+  ],
+  "canon": "Design: Ganguli gives no crown; the passport fixes a plain copper circlet for court (S1E01 sc03).",
+  "sources": [
+    "studio/cast/dushmanta/passport.md"
+  ]
+}

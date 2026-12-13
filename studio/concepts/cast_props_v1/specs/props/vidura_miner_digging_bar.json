@@ -1,0 +1,39 @@
+{
+  "id": "vidura_miner_digging_bar",
+  "name": "Miner's digging bar",
+  "owners": [
+    "vidura_miner"
+  ],
+  "type": "staff",
+  "length_m": 1.3,
+  "palette": [
+    {
+      "name": "Wood handle",
+      "hex": "#6E5236"
+    },
+    {
+      "name": "Bronze blade",
+      "hex": "#A8783A"
+    },
+    {
+      "name": "Mud",
+      "hex": "#7A6A52"
+    }
+  ],
+  "params": {
+    "body": "#6E5236",
+    "wood": "#6E5236",
+    "metal": "#A8783A",
+    "accent": "#7A6A52",
+    "ornament": "none"
+  },
+  "callouts": [
+    "Wooden handle, flat bronze blade",
+    "No iron pickaxe or modern shovel",
+    "Caked with mud"
+  ],
+  "canon": "Design; he digs 'a large subterranean passage' (B01 17399-17402).",
+  "sources": [
+    "Ganguli B01 17399-17402"
+  ]
+}

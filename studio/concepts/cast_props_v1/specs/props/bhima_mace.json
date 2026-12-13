@@ -1,0 +1,43 @@
+{
+  "id": "bhima_mace",
+  "name": "Bhima's mace (gada)",
+  "owners": [
+    "bhima"
+  ],
+  "type": "mace",
+  "length_m": 1.5,
+  "palette": [
+    {
+      "name": "Dark steel",
+      "hex": "#3A3A3C"
+    },
+    {
+      "name": "Gold bands",
+      "hex": "#D9A21B"
+    },
+    {
+      "name": "Leather wrap",
+      "hex": "#5A3A22"
+    }
+  ],
+  "params": {
+    "body": "#3A3A3C",
+    "metal": "#D9A21B",
+    "wood": "#5A3A22",
+    "ornament": "band",
+    "shape": "octagonal"
+  },
+  "callouts": [
+    "Octagonal faceted head, eight sides",
+    "Dark steel embossed with gold bands",
+    "Leather-wrapped shaft, leather wrist-loop",
+    "About chest-high (~150 cm, design)",
+    "Never round-headed (that is Duryodhana's)"
+  ],
+  "canon": "'Terrible mace of his, with eight sides made of steel, and adorned with gold' (B05 8022-8023).",
+  "sources": [
+    "Ganguli B05 8022-8023",
+    "Ganguli B05 8066-8068",
+    "Ganguli B03 28476-28477"
+  ]
+}

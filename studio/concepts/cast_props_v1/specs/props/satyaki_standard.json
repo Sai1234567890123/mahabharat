@@ -1,0 +1,41 @@
+{
+  "id": "satyaki_standard",
+  "name": "Satyaki's lion standard",
+  "owners": [
+    "satyaki"
+  ],
+  "type": "banner",
+  "length_m": 6.0,
+  "palette": [
+    {
+      "name": "Cloud white",
+      "hex": "#F4F3EE"
+    },
+    {
+      "name": "Gold",
+      "hex": "#C9963A"
+    },
+    {
+      "name": "Pine green staff",
+      "hex": "#23443A"
+    }
+  ],
+  "params": {
+    "cloth": "#F4F3EE",
+    "metal": "#C9963A",
+    "wood": "#23443A",
+    "accent": "#C9963A",
+    "emblem": "lion",
+    "ornament": "flag"
+  },
+  "callouts": [
+    "Lion device 'of golden maces' atop a tall staff",
+    "Banners white as clouds, decked with gold",
+    "Silver-white steeds below, golden chains"
+  ],
+  "canon": "'A tall standard bearing a lion of golden maces', 'banners of the hue of white clouds' (B07 13899-13901); lion on his second car (B07 19232).",
+  "sources": [
+    "Ganguli B07 13899-13901",
+    "Ganguli B07 19232"
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "id": "susarman_mace",
+  "name": "Susarman's mace",
+  "owners": [
+    "susarman"
+  ],
+  "type": "mace",
+  "length_m": 1.0,
+  "palette": [
+    {
+      "name": "Iron",
+      "hex": "#45474B"
+    },
+    {
+      "name": "Dark iron",
+      "hex": "#2E3034"
+    },
+    {
+      "name": "Black leather grip",
+      "hex": "#14110E"
+    }
+  ],
+  "params": {
+    "body": "#45474B",
+    "metal": "#2E3034",
+    "accent": "#14110E",
+    "ornament": "rings"
+  },
+  "callouts": [
+    "Heavy iron mace, plain",
+    "Black leather grip",
+    "He fights 'mace in hand' on foot"
+  ],
+  "canon": "He and his younger brother fight 'mace in hand' against Virata (B04 2912-2916).",
+  "sources": [
+    "Ganguli B04 2912-2916"
+  ]
+}

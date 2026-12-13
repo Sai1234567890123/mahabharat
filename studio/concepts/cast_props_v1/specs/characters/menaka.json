@@ -1,0 +1,118 @@
+{
+  "tag": "menaka",
+  "name": "Menaka",
+  "title": "Foremost of celestial Apsaras",
+  "stage": "S1E01 painted flashback, sc02 H09 (main descriptor)",
+  "passport": "studio/cast/menaka/passport.md",
+  "kind": "celestial",
+  "sex": "female",
+  "age": 25,
+  "height_cm": 168,
+  "build": "slim",
+  "skin": "#C89A72",
+  "hair": {
+    "style": "bun",
+    "color": "#141212"
+  },
+  "beard": {
+    "style": "none",
+    "color": "#141212"
+  },
+  "headgear": {
+    "type": "none",
+    "color": "#FAF8F0",
+    "accent": "#E6D3A0",
+    "crest": "none",
+    "feather": false
+  },
+  "mark": {
+    "type": "none",
+    "color": "#F4F2EC"
+  },
+  "upper": {
+    "type": "breast_band",
+    "color": "#F4F2EC",
+    "accent": "#E6D3A0"
+  },
+  "uttariya": {
+    "type": "both_shoulders",
+    "color": "#F4F2EC",
+    "border": "#E6D3A0"
+  },
+  "lower": {
+    "type": "antariya_pleated",
+    "color": "#F4F2EC",
+    "border": "#E6D3A0",
+    "pattern": "plain"
+  },
+  "girdle": {
+    "type": "sash",
+    "color": "#F4F2EC"
+  },
+  "jewellery": {
+    "metal": "#D9A21B",
+    "collar": "none",
+    "earrings": "studs",
+    "armlets": true,
+    "bracelets": "none",
+    "anklets": true,
+    "necklace": "none",
+    "sacred_thread": false,
+    "garland": "none"
+  },
+  "feet": "bare",
+  "held": {
+    "right": null,
+    "left": null,
+    "back": null
+  },
+  "extras": [],
+  "pose": "namaste",
+  "palette": [
+    {
+      "name": "Moon-white silk",
+      "hex": "#F4F2EC"
+    },
+    {
+      "name": "Pale-gold border",
+      "hex": "#E6D3A0"
+    },
+    {
+      "name": "Gold",
+      "hex": "#D9A21B"
+    },
+    {
+      "name": "Jasmine",
+      "hex": "#FAF8F0"
+    },
+    {
+      "name": "Skin",
+      "hex": "#C89A72"
+    }
+  ],
+  "callouts": [
+    "Moon-white silk, pale-gold edge on every border",
+    "Fully covered: chest, waist, upper arms",
+    "Long uttariya veil wrapped over both shoulders",
+    "Ankle-length pleated antariya",
+    "Thick braid coiled at the nape, jasmine buds",
+    "Thin gold armlets, one thin anklet",
+    "Graceful dancer's poise, wary eyes",
+    "Medium or wide framing only"
+  ],
+  "drift_check": "Covered chest, midriff and upper arms, ankle-length antariya, moon-white with pale-gold edges, braid coiled. No transparent cloth anywhere.",
+  "tell": "Fear under grace: professional poise, wary eyes; she looks back once at the infant.",
+  "props": [],
+  "variants": [],
+  "canon_notes": [
+    "Wind beat changed: only the veil end lifts; nothing removed (B01 8879-8884, dramatised).",
+    "The union is never shown (B01 8886-8892 omitted).",
+    "Chaste painted flashback, never a love scene (CANON_WARNINGS S1E01)."
+  ],
+  "sources": [
+    "Ganguli B01 8810-8815 ('first of celestial Apsaras')",
+    "Ganguli B01 8873-8878 ('timid')",
+    "Ganguli B01 8879-8880 (garments white as the Moon)",
+    "Ganguli B01 8885-8896"
+  ]
+}

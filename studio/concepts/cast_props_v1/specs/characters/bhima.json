@@ -1,0 +1,183 @@
+{
+  "tag": "bhima",
+  "name": "Bhima",
+  "title": "Second Pandava, Vrikodara",
+  "stage": "War, S5E17-S6E22 (main descriptor)",
+  "passport": "studio/cast/bhima/passport.md",
+  "kind": "human",
+  "sex": "male",
+  "age": 38,
+  "height_cm": 198,
+  "build": "heavy",
+  "skin": "#A8703A",
+  "hair": {
+    "style": "shoulder",
+    "color": "#141012"
+  },
+  "beard": {
+    "style": "short",
+    "color": "#141012"
+  },
+  "headgear": {
+    "type": "crown_low",
+    "color": "#6E4A2A",
+    "accent": "#D9A21B",
+    "crest": "sun_disc",
+    "feather": false
+  },
+  "mark": {
+    "type": "tilak_u",
+    "color": "#B3261E"
+  },
+  "upper": {
+    "type": "scale_mail",
+    "color": "#6E4A2A",
+    "accent": "#D9A21B"
+  },
+  "uttariya": {
+    "type": "none",
+    "color": "#A4472B",
+    "border": "#6E4A2A"
+  },
+  "lower": {
+    "type": "dhoti_short",
+    "color": "#A4472B",
+    "border": "#6E4A2A",
+    "pattern": "temple_border"
+  },
+  "girdle": {
+    "type": "gold_belt",
+    "color": "#6E4A2A"
+  },
+  "jewellery": {
+    "metal": "#D9A21B",
+    "collar": "layered",
+    "earrings": "kundala",
+    "armlets": true,
+    "bracelets": "wide",
+    "anklets": false,
+    "necklace": "none",
+    "sacred_thread": false,
+    "garland": "none"
+  },
+  "feet": "bare",
+  "held": {
+    "right": "bhima_mace",
+    "left": null,
+    "back": null
+  },
+  "extras": [],
+  "pose": "weapon_shoulder",
+  "palette": [
+    {
+      "name": "Brick terracotta",
+      "hex": "#A4472B"
+    },
+    {
+      "name": "Dark bronze",
+      "hex": "#6E4A2A"
+    },
+    {
+      "name": "Dark steel",
+      "hex": "#3A3A3C"
+    },
+    {
+      "name": "Gold edging",
+      "hex": "#D9A21B"
+    },
+    {
+      "name": "Golden-bronze skin",
+      "hex": "#A8703A"
+    }
+  ],
+  "callouts": [
+    "Biggest figure in any Pandava group",
+    "Eight-sided steel mace, gold bands, on R shoulder",
+    "Brick terracotta dhoti, girded high: never saffron",
+    "Low wide dark-bronze crown, short rayed crest",
+    "Short dense beard plus full moustache",
+    "Bronze scale cuirass over the chest only (war)",
+    "Heavy gold drop earrings, layered gold chains",
+    "Red urdhva tilak; barefoot"
+  ],
+  "drift_check": "Biggest of the brothers; beard plus moustache; terracotta not saffron; eight-sided mace head; low wide crown.",
+  "tell": "Flexes and stretches his arms when angry, bites his lip, knits his brows; eats voraciously in camp.",
+  "props": [
+    "bhima_mace",
+    "bhima_paundra_conch",
+    "bhima_lion_standard",
+    "bhima_sword"
+  ],
+  "variants": [
+    {
+      "label": "Exile (S4E11-S4E14)",
+      "override": {
+        "hair": {
+          "style": "jata",
+          "color": "#141012"
+        },
+        "beard": {
+          "style": "full",
+          "color": "#141012"
+        },
+        "headgear": {
+          "type": "none",
+          "color": "#6E4A2A",
+          "accent": "#D9A21B",
+          "crest": "none",
+          "feather": false
+        },
+        "upper": {
+          "type": "deerskin",
+          "color": "#2A2420",
+          "accent": "#6E4A2A"
+        },
+        "lower": {
+          "type": "loincloth",
+          "color": "#7A4A32",
+          "border": "#5A3A28",
+          "pattern": "plain"
+        },
+        "girdle": {
+          "type": "rope",
+          "color": "#9A8A5A"
+        },
+        "jewellery": {
+          "metal": "#D9A21B",
+          "collar": "none",
+          "earrings": "none",
+          "armlets": true,
+          "bracelets": "none",
+          "anklets": false,
+          "necklace": "none",
+          "sacred_thread": false,
+          "garland": "none"
+        }
+      }
+    },
+    {
+      "label": "Prince, no cuirass (S2E06-S3E09)",
+      "override": {
+        "upper": {
+          "type": "bare",
+          "color": "#A4472B",
+          "accent": "#D9A21B"
+        }
+      }
+    }
+  ],
+  "canon_notes": [
+    "Kills Hidimba, Vaka and Kichaka bare-handed, never with the mace (CANON_WARNINGS)",
+    "No gore: Duhshasana beat by silhouette and faces only",
+    "Round mace head is Duryodhana's; Bhima's is eight-sided",
+    "Height, beard, bronze crown, terracotta: design choices"
+  ],
+  "sources": [
+    "Ganguli B05 8022-8023 (eight-sided steel mace with gold)",
+    "Ganguli B03 28414-28417 (tall as a Sala tree)",
+    "Ganguli B04 6211-6214 (complexion of heated gold)",
+    "Ganguli B07 4079-4080 (silver lion standard, lapis eyes)",
+    "Ganguli B06 3482-3483 (conch Paundra)",
+    "Ganguli B03 16391-16392 (deer-skins, golden armlets)"
+  ]
+}

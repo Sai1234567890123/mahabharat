@@ -1,0 +1,195 @@
+{
+  "tag": "yudhishthira",
+  "name": "Yudhishthira",
+  "title": "Eldest Pandava, Dharmaraja",
+  "stage": "Crown prince and king, S2E06 to S3E10 (main descriptor)",
+  "passport": "studio/cast/yudhishthira/passport.md",
+  "kind": "human",
+  "sex": "male",
+  "age": 38,
+  "height_cm": 178,
+  "build": "athletic",
+  "skin": "#B07A45",
+  "hair": {
+    "style": "shoulder",
+    "color": "#100E0D"
+  },
+  "beard": {
+    "style": "none",
+    "color": "#100E0D"
+  },
+  "headgear": {
+    "type": "crown_low",
+    "color": "#D8B86A",
+    "accent": "#8E2A23",
+    "crest": "lotus",
+    "feather": false
+  },
+  "mark": {
+    "type": "tilak_u",
+    "color": "#B3261E"
+  },
+  "upper": {
+    "type": "bare",
+    "color": "#EFE6D2",
+    "accent": "#D8B86A"
+  },
+  "uttariya": {
+    "type": "left_shoulder",
+    "color": "#EFE6D2",
+    "border": "#D8B86A"
+  },
+  "lower": {
+    "type": "antariya_pleated",
+    "color": "#EFE6D2",
+    "border": "#8E2A23",
+    "pattern": "plain"
+  },
+  "girdle": {
+    "type": "plaque_girdle",
+    "color": "#D8B86A"
+  },
+  "jewellery": {
+    "metal": "#D8B86A",
+    "collar": "broad",
+    "earrings": "kundala",
+    "armlets": true,
+    "bracelets": "wide",
+    "anklets": false,
+    "necklace": "none",
+    "sacred_thread": false,
+    "garland": "none"
+  },
+  "feet": "bare",
+  "held": {
+    "right": "yudhishthira_war_dart",
+    "left": null,
+    "back": null
+  },
+  "extras": [
+    "halo"
+  ],
+  "pose": "staff",
+  "palette": [
+    {
+      "name": "Ivory",
+      "hex": "#EFE6D2"
+    },
+    {
+      "name": "Madder red",
+      "hex": "#8E2A23"
+    },
+    {
+      "name": "Pale gold",
+      "hex": "#D8B86A"
+    },
+    {
+      "name": "Skin golden-wheat",
+      "hex": "#B07A45"
+    },
+    {
+      "name": "Hair black",
+      "hex": "#100E0D"
+    }
+  ],
+  "callouts": [
+    "Tiered gold mukuta, lotus finial (drawn low: period)",
+    "Rayed gold halo ring stands behind the crown",
+    "Red and white urdhva tilak",
+    "Clean-shaven; black hair straight to shoulders",
+    "Ivory pleated dhoti, broad madder-red border",
+    "Ivory uttariya over left shoulder; wide gold belt plaque",
+    "War-dart held upright like a staff, never a bow",
+    "Barefoot; no curled-toe slippers"
+  ],
+  "drift_check": "Ivory dhoti with a madder-red border, clean-shaven, halo ring behind the crown, the dart not a bow. Saffron or red-orange dhoti reads as Karna: failed shot.",
+  "tell": "Stillness; lowers or covers his eyes when angry instead of looking at the person.",
+  "props": [
+    "yudhishthira_war_dart",
+    "yudhishthira_moon_standard",
+    "yudhishthira_anantavijaya",
+    "yudhishthira_chariot"
+  ],
+  "variants": [
+    {
+      "label": "War (S5E17-S6E22)",
+      "override": {
+        "upper": {
+          "type": "scale_mail",
+          "color": "#EFE6D2",
+          "accent": "#D8B86A"
+        }
+      }
+    },
+    {
+      "label": "Exile (S4E11-S4E15)",
+      "override": {
+        "hair": {
+          "style": "jata",
+          "color": "#16120F"
+        },
+        "beard": {
+          "style": "short",
+          "color": "#16120F"
+        },
+        "headgear": {
+          "type": "none",
+          "color": "#16120F",
+          "accent": "#16120F",
+          "crest": "none",
+          "feather": false
+        },
+        "upper": {
+          "type": "deerskin",
+          "color": "#2A2420",
+          "accent": "#6B5A44"
+        },
+        "uttariya": {
+          "type": "none",
+          "color": "#2A2420",
+          "border": "#2A2420"
+        },
+        "lower": {
+          "type": "bark_skirt",
+          "color": "#9C7A55",
+          "border": "#7A5E40",
+          "pattern": "plain"
+        },
+        "girdle": {
+          "type": "rope",
+          "color": "#9A8A5A"
+        },
+        "jewellery": {
+          "metal": "#D8B86A",
+          "collar": "none",
+          "earrings": "none",
+          "armlets": false,
+          "bracelets": "none",
+          "anklets": false,
+          "necklace": "none",
+          "sacred_thread": false,
+          "garland": "none"
+        },
+        "held": {
+          "right": null,
+          "left": null,
+          "back": null
+        },
+        "extras": [],
+        "pose": "stand"
+      }
+    }
+  ],
+  "canon_notes": [
+    "Ivory replaces the model's red-orange dhoti (too close to Karna's saffron)",
+    "Passport tall mukuta drawn as crown_low (research rule 4); halo ring kept",
+    "No curled-toe slippers (front_v1 juttis dropped)",
+    "Plays dice from his vow and the old king's command, not greed (B02 5589-5590)"
+  ],
+  "sources": [
+    "Ganguli B03 28407-28409 and B04 6207-6210 (gold complexion, prominent nose)",
+    "Ganguli B09 2147-2156 (gold and coral dart)",
+    "Ganguli B07 4081-4085 (moon standard, drums)",
+    "Ganguli B06 3483-3484 (Anantavijaya)"
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "id": "shiva_bull_banner",
+  "name": "Shiva's bull banner",
+  "owners": [
+    "shiva"
+  ],
+  "type": "banner",
+  "length_m": 4.0,
+  "palette": [
+    {
+      "name": "Pale ground",
+      "hex": "#ECE6D8"
+    },
+    {
+      "name": "White bull",
+      "hex": "#F4F2EC"
+    },
+    {
+      "name": "Ash-blue rim",
+      "hex": "#A8B8CC"
+    },
+    {
+      "name": "Plain wood",
+      "hex": "#6A5440"
+    }
+  ],
+  "params": {
+    "cloth": "#ECE6D8",
+    "body": "#F4F2EC",
+    "wood": "#6A5440",
+    "accent": "#A8B8CC",
+    "emblem": "bull",
+    "ornament": "none"
+  },
+  "callouts": [
+    "White bull on a tall plain banner",
+    "Seen behind him in reveal frames",
+    "No living bull in close frame"
+  ],
+  "canon": "'The wielder of the Pinaka, having the bull for his sign' (B03 4545-4546).",
+  "sources": [
+    "Ganguli B03 4545-4546"
+  ]
+}

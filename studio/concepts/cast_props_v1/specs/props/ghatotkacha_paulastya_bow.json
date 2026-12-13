@@ -1,0 +1,44 @@
+{
+  "id": "ghatotkacha_paulastya_bow",
+  "name": "The Paulastya, Ghatotkacha's bow",
+  "owners": [
+    "ghatotkacha"
+  ],
+  "type": "longbow",
+  "length_m": 5.4,
+  "palette": [
+    {
+      "name": "Black bow",
+      "hex": "#16141A"
+    },
+    {
+      "name": "Brass bands",
+      "hex": "#B5A642"
+    },
+    {
+      "name": "Gold tips",
+      "hex": "#D9A21B"
+    },
+    {
+      "name": "Hard string",
+      "hex": "#CFC6B0"
+    }
+  ],
+  "params": {
+    "body": "#16141A",
+    "metal": "#B5A642",
+    "accent": "#D9A21B",
+    "ornament": "rings"
+  },
+  "callouts": [
+    "Twelve cubits long, one cubit broad (about 5.4 m)",
+    "Black; very hard string",
+    "Twang like Indra's thunder",
+    "Shafts as thick as a car's axle"
+  ],
+  "canon": "'That celestial and terrible bow called the Paulastya' (B07 4100-4101); 'a dozen cubits in length and one cubit in breadth' (B07 23301-23303).",
+  "sources": [
+    "Ganguli B07 4100-4101",
+    "Ganguli B07 23301-23304"
+  ]
+}

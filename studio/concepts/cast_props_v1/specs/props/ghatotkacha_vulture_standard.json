@@ -1,0 +1,42 @@
+{
+  "id": "ghatotkacha_vulture_standard",
+  "name": "Ghatotkacha's vulture standard",
+  "owners": [
+    "ghatotkacha"
+  ],
+  "type": "banner",
+  "length_m": 12.0,
+  "palette": [
+    {
+      "name": "Vulture blood-red",
+      "hex": "#8A1C1C"
+    },
+    {
+      "name": "Staff dark iron",
+      "hex": "#2A2622"
+    },
+    {
+      "name": "Brass fittings",
+      "hex": "#B5A642"
+    }
+  ],
+  "params": {
+    "body": "#8A1C1C",
+    "metal": "#B5A642",
+    "wood": "#2A2622",
+    "cloth": "#8A1C1C",
+    "ornament": "flag",
+    "emblem": "garuda"
+  },
+  "callouts": [
+    "A blood-red VULTURE, wings spread (not Garuda)",
+    "Sky-high staff, touches the heavens",
+    "Blood-red pennons",
+    "Never a wheel emblem"
+  ],
+  "canon": "'a carnivorous and awful vulture of blood-red body' on a very tall standard (B07 23298-23300; B07 4093).",
+  "sources": [
+    "Ganguli B07 23298-23300",
+    "Ganguli B07 4091-4093, 20348-20350"
+  ]
+}

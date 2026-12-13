@@ -1,0 +1,46 @@
+{
+  "id": "purochana_mule_car",
+  "name": "Purochana's mule car",
+  "owners": [
+    "purochana"
+  ],
+  "type": "chariot",
+  "length_m": 2.6,
+  "palette": [
+    {
+      "name": "Plain wood",
+      "hex": "#7A5A3C"
+    },
+    {
+      "name": "Iron tyre",
+      "hex": "#4A4E54"
+    },
+    {
+      "name": "Mule grey-brown",
+      "hex": "#6E6258"
+    },
+    {
+      "name": "Ash umber cloth",
+      "hex": "#3B332B"
+    }
+  ],
+  "params": {
+    "body": "#7A5A3C",
+    "metal": "#4A4E54",
+    "wood": "#7A5A3C",
+    "cloth": "#3B332B",
+    "horses": "#6E6258",
+    "count": 2,
+    "ornament": "none"
+  },
+  "callouts": [
+    "Small two-wheeled car, no ornament",
+    "Drawn by fleet mules",
+    "No saddles or stirrups"
+  ],
+  "canon": "He goes to Varanavata 'in a car drawn by fleet mules' (B01 17143-17144, 17167-17168).",
+  "sources": [
+    "Ganguli B01 17143-17144",
+    "Ganguli B01 17167-17168"
+  ]
+}

@@ -1,0 +1,125 @@
+{
+  "tag": "gate_guardian",
+  "passport": "studio/cast/gate_guardian/passport.md",
+  "name": "The guardian at the gate",
+  "title": "Being at the Pandava camp gate (unnamed)",
+  "stage": "Night of the raid, S7E23 sc04 (main descriptor)",
+  "kind": "celestial",
+  "sex": "male",
+  "height_cm": 600,
+  "build": "giant",
+  "skin": "#4A3A32",
+  "hair": {
+    "style": "jata",
+    "color": "#2A221E"
+  },
+  "beard": {
+    "style": "none",
+    "color": "#2A221E"
+  },
+  "headgear": {
+    "type": "none",
+    "color": "#2A221E",
+    "accent": "#2A221E",
+    "crest": "none",
+    "feather": false
+  },
+  "mark": {
+    "type": "none",
+    "color": "#4A3A32"
+  },
+  "upper": {
+    "type": "deerskin",
+    "color": "#1C1A18",
+    "accent": "#5F6B5A"
+  },
+  "uttariya": {
+    "type": "none",
+    "color": "#1C1A18",
+    "border": "#1C1A18"
+  },
+  "lower": {
+    "type": "tiger_skin",
+    "color": "#B8742E",
+    "border": "#1A1614",
+    "pattern": "stripes"
+  },
+  "girdle": {
+    "type": "none",
+    "color": "#1C1A18"
+  },
+  "jewellery": {
+    "metal": "#5F6B5A",
+    "collar": "none",
+    "earrings": "none",
+    "armlets": true,
+    "bracelets": "none",
+    "anklets": false,
+    "necklace": "none",
+    "sacred_thread": true,
+    "garland": "none"
+  },
+  "feet": "bare",
+  "held": {
+    "right": "gate_guardian_trident",
+    "left": null,
+    "back": null
+  },
+  "extras": [
+    "extra_arms_4",
+    "flames"
+  ],
+  "pose": "holds_weapon_low",
+  "palette": [
+    {
+      "name": "Basalt umber skin",
+      "hex": "#4A3A32"
+    },
+    {
+      "name": "Tiger tawny",
+      "hex": "#B8742E"
+    },
+    {
+      "name": "Deer-skin black",
+      "hex": "#1C1A18"
+    },
+    {
+      "name": "Snake grey-green",
+      "hex": "#5F6B5A"
+    },
+    {
+      "name": "Flame core",
+      "hex": "#FFF4DA"
+    },
+    {
+      "name": "Flame rim",
+      "hex": "#E8562A"
+    }
+  ],
+  "callouts": [
+    "Three times a man's height; fills the gate",
+    "Matte basalt-umber skin: the body never glows",
+    "Many rows of small eyes on face and brow",
+    "Flame from mouth, nose, ears and eyes",
+    "Plain tiger-skin at loins: no blood",
+    "Black deer-skin; snake thread and snake armlet",
+    "Six arms of uplifted weapons (design)",
+    "Tiny blue four-armed Hrishikeshas in the fire"
+  ],
+  "drift_check": "Dark umber giant, many eyes, plain tiger-skin, black deer-skin, snake thread and armlet, flame from the openings, tiny blue figures. A glowing body, blood, a third eye, crescent moon, blue throat, animal head or horns means a failed shot.",
+  "tell": "He does not move from the gate; he only opens his mouth wider.",
+  "props": [
+    "gate_guardian_trident"
+  ],
+  "variants": [],
+  "canon_notes": [
+    "Not staged as Shiva: no third eye, crescent or Ganga",
+    "'Tiger-skin dripping with blood' (B10 626) shown plain (gore rule)",
+    "The Hrishikeshas are not Krishna in person"
+  ],
+  "sources": [
+    "Ganguli B10 620-638 (the being, eyes, flames, Hrishikeshas)",
+    "Ganguli B10 643-662 (weapons swallowed)",
+    "Ganguli B10 895-903 (Mahadeva's words)"
+  ]
+}

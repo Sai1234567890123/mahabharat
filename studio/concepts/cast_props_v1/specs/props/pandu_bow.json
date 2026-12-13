@@ -1,0 +1,40 @@
+{
+  "id": "pandu_bow",
+  "name": "Pandu's long bow",
+  "owners": [
+    "pandu"
+  ],
+  "type": "longbow",
+  "length_m": 1.9,
+  "palette": [
+    {
+      "name": "Dark wood",
+      "hex": "#3E2A1E"
+    },
+    {
+      "name": "Gold tips",
+      "hex": "#D9A21B"
+    },
+    {
+      "name": "Teal grip",
+      "hex": "#1F6A6A"
+    }
+  ],
+  "params": {
+    "body": "#3E2A1E",
+    "wood": "#3E2A1E",
+    "metal": "#D9A21B",
+    "accent": "#1F6A6A",
+    "ornament": "band"
+  },
+  "callouts": [
+    "Long bow of dark wood, gold-capped tips",
+    "Teal cloth grip (design)",
+    "Wood and horn, never metal"
+  ],
+  "canon": "'Pandu ... excelled all men in archery' (B01 13239-13240); armed with bow in the forest (B01 13570-13571).",
+  "sources": [
+    "Ganguli B01 13239-13240",
+    "Ganguli B01 13570-13571"
+  ]
+}

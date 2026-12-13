@@ -1,0 +1,124 @@
+{
+  "tag": "yaksha",
+  "name": "The Yaksha of the lake",
+  "title": "Dharma in disguise",
+  "stage": "Revealed form on the tree, S4E14 sc14-15 (main descriptor)",
+  "kind": "celestial",
+  "sex": "male",
+  "age": 60,
+  "height_cm": 900,
+  "build": "giant",
+  "skin": "#2F6E5E",
+  "hair": {
+    "style": "wild",
+    "color": "#1A2A2A"
+  },
+  "beard": {
+    "style": "none",
+    "color": "#1A2A2A"
+  },
+  "headgear": {
+    "type": "none",
+    "color": "#EDEBE4",
+    "accent": "#9EA3A8",
+    "crest": "plume",
+    "feather": true
+  },
+  "mark": {
+    "type": "none",
+    "color": "#000000"
+  },
+  "upper": {
+    "type": "bare",
+    "color": "#2F6E5E",
+    "accent": "#1A2A2A"
+  },
+  "uttariya": {
+    "type": "none",
+    "color": "#2F6E5E",
+    "border": "#2F6E5E"
+  },
+  "lower": {
+    "type": "dhoti_short",
+    "color": "#2F6E5E",
+    "border": "#1A2A2A",
+    "pattern": "plain"
+  },
+  "girdle": {
+    "type": "none",
+    "color": "#2F6E5E"
+  },
+  "jewellery": {
+    "metal": "#8A8F86",
+    "collar": "layered",
+    "earrings": "none",
+    "armlets": false,
+    "bracelets": "none",
+    "anklets": false,
+    "necklace": "beads",
+    "sacred_thread": false,
+    "garland": "none"
+  },
+  "feet": "bare",
+  "held": {
+    "right": null,
+    "left": null,
+    "back": null
+  },
+  "extras": [
+    "sun_rays"
+  ],
+  "pose": "stand",
+  "palette": [
+    {
+      "name": "Lake jade",
+      "hex": "#2F6E5E"
+    },
+    {
+      "name": "Deep shadow",
+      "hex": "#1A2A2A"
+    },
+    {
+      "name": "Sun-fire rim",
+      "hex": "#FFB347"
+    },
+    {
+      "name": "Fire orange",
+      "hex": "#E8792E"
+    },
+    {
+      "name": "Crane white",
+      "hex": "#EDEBE4"
+    },
+    {
+      "name": "Eyes pale gold",
+      "hex": "#E8D38A"
+    }
+  ],
+  "callouts": [
+    "Tall as a palmyra palm (about 24 m)",
+    "Unusual eyes: pale gold, round, never blink",
+    "Jade silhouette, sun-fire rim light",
+    "White crane feathers in hair and shoulders",
+    "Collar of river stones and lotus roots",
+    "Stands in the crown of a tall tree",
+    "No horns, tusks, claws or skulls",
+    "Crane form: tall white crane, too still"
+  ],
+  "drift_check": "Not a Rakshasa or monster: no horns, tusks, skull ornaments or claws. Crane form is a real-looking bird.",
+  "tell": "Never moves its feet; only the head turns; voice arrives a beat before the mouth.",
+  "props": [],
+  "variants": [],
+  "canon_notes": [
+    "All four younger brothers fall, shown asleep in blue light",
+    "The lake is not poisoned",
+    "No horns or skull crown; it is Dharma (cut to @yama/@dharma at reveal)",
+    "Height capped at 9 m by schema; true scale 24 m"
+  ],
+  "sources": [
+    "Ganguli B03 32859-32864 (unusual eyes, palmyra-palm, fire or Sun)",
+    "Ganguli B03 32830-32852 (crane, then Yaksha)",
+    "Ganguli B03 33171-33193 (Dharma, the deer and fire-sticks)"
+  ],
+  "passport": "studio/cast/yaksha/passport.md"
+}

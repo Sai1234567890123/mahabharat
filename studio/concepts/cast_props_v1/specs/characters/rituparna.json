@@ -1,0 +1,131 @@
+{
+  "tag": "rituparna",
+  "name": "Rituparna",
+  "title": "King of Ayodhya, master of dice and numbers",
+  "stage": "Court and stables, S4E12 (storybook)",
+  "passport": "studio/cast/rituparna/passport.md",
+  "kind": "human",
+  "sex": "male",
+  "age": 48,
+  "height_cm": 172,
+  "build": "heavy",
+  "skin": "#A06F48",
+  "hair": {
+    "style": "bun",
+    "color": "#141012"
+  },
+  "beard": {
+    "style": "short",
+    "color": "#3A3430"
+  },
+  "headgear": {
+    "type": "crown_low",
+    "color": "#D9A21B",
+    "accent": "#D9A21B",
+    "crest": "sun_disc",
+    "feather": false
+  },
+  "mark": {
+    "type": "none",
+    "color": "#D9A21B"
+  },
+  "upper": {
+    "type": "bare",
+    "color": "#E39B6A",
+    "accent": "#D9A21B"
+  },
+  "uttariya": {
+    "type": "both_shoulders",
+    "color": "#E39B6A",
+    "border": "#4A2E1E"
+  },
+  "lower": {
+    "type": "dhoti_long",
+    "color": "#E39B6A",
+    "border": "#4A2E1E",
+    "pattern": "plain"
+  },
+  "girdle": {
+    "type": "sash",
+    "color": "#4A2E1E"
+  },
+  "jewellery": {
+    "metal": "#D9A21B",
+    "collar": "none",
+    "earrings": "hoops",
+    "armlets": true,
+    "bracelets": "thin",
+    "anklets": false,
+    "necklace": "beads",
+    "sacred_thread": false,
+    "garland": "none"
+  },
+  "feet": "bare",
+  "held": {
+    "right": null,
+    "left": null,
+    "back": null
+  },
+  "extras": [],
+  "pose": "stand",
+  "palette": [
+    {
+      "name": "Apricot silk",
+      "hex": "#E39B6A"
+    },
+    {
+      "name": "Dark brown",
+      "hex": "#4A2E1E"
+    },
+    {
+      "name": "Gold",
+      "hex": "#D9A21B"
+    },
+    {
+      "name": "Medium-brown skin",
+      "hex": "#A06F48"
+    }
+  ],
+  "callouts": [
+    "Gold bead necklace strung like a counting rosary",
+    "Long apricot uttariya that slips easily",
+    "Short gold crown with a small sun-disc (Ikshvaku)",
+    "Short square black beard streaked grey",
+    "Apricot, never saffron",
+    "Round chest, small paunch, restless"
+  ],
+  "drift_check": "Likeable, sharp, impatient king; short square beard; apricot not saffron.",
+  "tell": "Counts under his breath and rolls the necklace beads; leans forward in the car.",
+  "props": [
+    "rituparna_dice"
+  ],
+  "variants": [
+    {
+      "label": "The drive (crown off, uttariya lost)",
+      "override": {
+        "headgear": {
+          "type": "none",
+          "color": "#D9A21B",
+          "accent": "#D9A21B",
+          "crest": "none",
+          "feather": false
+        },
+        "uttariya": {
+          "type": "none",
+          "color": "#E39B6A",
+          "border": "#4A2E1E"
+        }
+      }
+    }
+  ],
+  "canon_notes": [
+    "Storybook layer only (S4E12)",
+    "Bahuka is his horse-master who also cooks, not only a cook",
+    "Ayodhya and Kosala are both right for his city"
+  ],
+  "sources": [
+    "Ganguli B03 7024-7029 (skilled in gambling, Ikshvaku line)",
+    "Ganguli B03 7472-7477 (upper garment falls)",
+    "Ganguli B03 7481-7530 (Vibhitaka count, exchange of sciences)"
+  ]
+}

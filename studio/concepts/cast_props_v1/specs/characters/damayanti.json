@@ -1,0 +1,200 @@
+{
+  "tag": "damayanti",
+  "name": "Damayanti",
+  "title": "Princess of Vidarbha (storybook layer)",
+  "stage": "Princess in the garden, S4E12 sc02-sc04 (main descriptor)",
+  "passport": "studio/cast/damayanti/passport.md",
+  "kind": "human",
+  "sex": "female",
+  "age": 19,
+  "height_cm": 163,
+  "build": "slim",
+  "skin": "#B07A4A",
+  "hair": {
+    "style": "braid",
+    "color": "#141110"
+  },
+  "beard": {
+    "style": "none",
+    "color": "#141110"
+  },
+  "headgear": {
+    "type": "flower_wreath",
+    "color": "#F4F1E6",
+    "accent": "#D9A21B",
+    "crest": "none",
+    "feather": false
+  },
+  "mark": {
+    "type": "bindi",
+    "color": "#7A3A34"
+  },
+  "upper": {
+    "type": "breast_band",
+    "color": "#F3C58C",
+    "accent": "#D9A21B"
+  },
+  "uttariya": {
+    "type": "left_shoulder",
+    "color": "#F4F1E6",
+    "border": "#D9A21B"
+  },
+  "lower": {
+    "type": "antariya_pleated",
+    "color": "#F3C58C",
+    "border": "#D9A21B",
+    "pattern": "plain"
+  },
+  "girdle": {
+    "type": "gold_belt",
+    "color": "#D9A21B"
+  },
+  "jewellery": {
+    "metal": "#D9A21B",
+    "collar": "none",
+    "earrings": "studs",
+    "armlets": false,
+    "bracelets": "thin",
+    "anklets": true,
+    "necklace": "pearls",
+    "sacred_thread": false,
+    "garland": "none"
+  },
+  "feet": "bare",
+  "held": {
+    "right": null,
+    "left": null,
+    "back": null
+  },
+  "extras": [],
+  "pose": "namaste",
+  "palette": [
+    {
+      "name": "Pale saffron-cream",
+      "hex": "#F3C58C"
+    },
+    {
+      "name": "Jasmine white",
+      "hex": "#F4F1E6"
+    },
+    {
+      "name": "Gold",
+      "hex": "#D9A21B"
+    },
+    {
+      "name": "Red-gold bridal silk",
+      "hex": "#B8452E"
+    },
+    {
+      "name": "Lotus mole rose-brown",
+      "hex": "#7A3A34"
+    },
+    {
+      "name": "Swan gold (layer)",
+      "hex": "#F2D27A"
+    }
+  ],
+  "callouts": [
+    "Lotus-shaped birthmark between brows: skin, not bindi",
+    "Knee-length single plait wound with white jasmine",
+    "Swan-head gold earrings (design)",
+    "Thin gold necklace with one pearl",
+    "Pale saffron-cream antariya and breast band",
+    "Ivory gauze uttariya over one shoulder",
+    "Gold anklets with tiny bells; barefoot",
+    "Golden-brown skin, never lightened"
+  ],
+  "drift_check": "Golden-brown skin; lotus mole between brows; straight black plait with jasmine; pale saffron-cream, not orange; no nose ring, no stitched blouse.",
+  "tell": "She reasons, never begs; hands join and eyes close before every great choice.",
+  "props": [
+    "damayanti_swayamvara_garland"
+  ],
+  "variants": [
+    {
+      "label": "Swayamvara bride (S4E12 sc05)",
+      "override": {
+        "upper": {
+          "type": "breast_band",
+          "color": "#B8452E",
+          "accent": "#D9A21B"
+        },
+        "lower": {
+          "type": "antariya_pleated",
+          "color": "#B8452E",
+          "border": "#D9A21B",
+          "pattern": "temple_border"
+        },
+        "uttariya": {
+          "type": "over_head",
+          "color": "#E9C86A",
+          "border": "#D9A21B"
+        },
+        "held": {
+          "right": "damayanti_swayamvara_garland",
+          "left": null,
+          "back": null
+        },
+        "pose": "stand"
+      }
+    },
+    {
+      "label": "Half a cloth, wilderness (sc08-sc11)",
+      "override": {
+        "hair": {
+          "style": "long_loose",
+          "color": "#3A332E"
+        },
+        "headgear": {
+          "type": "none",
+          "color": "#F3C58C",
+          "accent": "#F3C58C",
+          "crest": "none",
+          "feather": false
+        },
+        "upper": {
+          "type": "shawl_wrap",
+          "color": "#D9B07C",
+          "accent": "#B8A07E"
+        },
+        "uttariya": {
+          "type": "none",
+          "color": "#D9B07C",
+          "border": "#D9B07C"
+        },
+        "lower": {
+          "type": "skirt_long",
+          "color": "#D9B07C",
+          "border": "#B8A07E",
+          "pattern": "plain"
+        },
+        "girdle": {
+          "type": "none",
+          "color": "#D9B07C"
+        },
+        "jewellery": {
+          "metal": "#D9A21B",
+          "collar": "none",
+          "earrings": "none",
+          "armlets": false,
+          "bracelets": "none",
+          "anklets": false,
+          "necklace": "none",
+          "sacred_thread": false,
+          "garland": "none"
+        },
+        "pose": "stand"
+      }
+    }
+  ],
+  "canon_notes": [
+    "The mole is a birthmark 'resembling a lotus', never a bindi (B03 7213-7224)",
+    "Nala leaves her asleep in a travellers' shed, not under a tree (B03 6340-6382)",
+    "Storybook layer only: never in a Kamyaka frame shot"
+  ],
+  "sources": [
+    "Ganguli B03 5734-5751 (slender-waisted, large-eyed)",
+    "Ganguli B03 7213-7235 (the lotus mole)",
+    "Ganguli B03 6374-6382 (the half cloth)",
+    "Ganguli B03 6062-6066 (the garland)"
+  ]
+}

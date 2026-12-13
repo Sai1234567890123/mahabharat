@@ -1,0 +1,130 @@
+{
+  "tag": "radha_suta",
+  "name": "Radha",
+  "title": "Adhiratha's wife, Karna's foster mother",
+  "stage": "At the river, S1E04 sc05 (main descriptor)",
+  "passport": "studio/cast/radha_suta/passport.md",
+  "kind": "human",
+  "sex": "female",
+  "age": 30,
+  "height_cm": 158,
+  "build": "heavy",
+  "skin": "#9A6542",
+  "hair": {
+    "style": "bun",
+    "color": "#14110F"
+  },
+  "headgear": {
+    "type": "veil",
+    "color": "#E6DCC8",
+    "accent": "#4E5D86",
+    "crest": "none",
+    "feather": false
+  },
+  "mark": {
+    "type": "none",
+    "color": "#B0302A"
+  },
+  "upper": {
+    "type": "breast_band",
+    "color": "#E6DCC8",
+    "accent": "#E6DCC8"
+  },
+  "uttariya": {
+    "type": "over_head",
+    "color": "#E6DCC8",
+    "border": "#4E5D86"
+  },
+  "lower": {
+    "type": "antariya_pleated",
+    "color": "#E6DCC8",
+    "border": "#4E5D86",
+    "pattern": "plain"
+  },
+  "girdle": {
+    "type": "none",
+    "color": "#E6DCC8"
+  },
+  "jewellery": {
+    "metal": "#A65A2E",
+    "collar": "none",
+    "earrings": "hoops",
+    "armlets": false,
+    "bracelets": "stacked",
+    "anklets": true,
+    "necklace": "none",
+    "sacred_thread": false,
+    "garland": "none"
+  },
+  "feet": "bare",
+  "held": {
+    "right": null,
+    "left": null,
+    "back": null
+  },
+  "extras": [],
+  "pose": "stand",
+  "palette": [
+    {
+      "name": "Undyed cotton",
+      "hex": "#E6DCC8"
+    },
+    {
+      "name": "Faded indigo",
+      "hex": "#4E5D86"
+    },
+    {
+      "name": "Lac red",
+      "hex": "#B0302A"
+    },
+    {
+      "name": "Shell white",
+      "hex": "#F1ECE2"
+    },
+    {
+      "name": "Copper",
+      "hex": "#A65A2E"
+    },
+    {
+      "name": "Warm brown skin",
+      "hex": "#9A6542"
+    }
+  ],
+  "callouts": [
+    "Round beautiful open face, laughing eyes",
+    "Low bun, red thread, white kadamba sprig",
+    "Undyed cotton wrap over shoulder and head",
+    "Faded indigo border (Adhiratha's turban colour)",
+    "Red lac and white shell bangles, both wrists",
+    "Small copper ear rings, copper anklets",
+    "Not Krishna's Radha: no peacock, no flute",
+    "Never shown poor or dirty"
+  ],
+  "drift_check": "Beautiful and warm, plainly dressed; no gold silk, no royal jewellery, no nose ring; never styled as the Vrindavan Radha.",
+  "tell": "She points and acts first; she laughs aloud and cries aloud.",
+  "props": [
+    "kunti_wicker_box"
+  ],
+  "variants": [
+    {
+      "label": "Later years, memory card (about 55)",
+      "override": {
+        "age": 55,
+        "hair": {
+          "style": "bun",
+          "color": "#8A8580"
+        }
+      }
+    }
+  ],
+  "canon_notes": [
+    "Radha sees the box and has it seized; Adhiratha opens it",
+    "Not Krishna's Radha of Vrindavan (not in Ganguli)",
+    "Kunti is coral and gold; Radha is cotton, indigo and lac"
+  ],
+  "sources": [
+    "Ganguli B03 32382-32406",
+    "Ganguli B01 13368-13371",
+    "Ganguli B12 301"
+  ]
+}

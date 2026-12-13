@@ -1,0 +1,109 @@
+{
+  "tag": "vikarna",
+  "name": "Vikarna",
+  "title": "Son of Dhritarashtra, who speaks for Draupadi",
+  "stage": "The appeal in the dice hall, S3E10 sc11 (main descriptor)",
+  "kind": "human",
+  "sex": "male",
+  "age": 20,
+  "height_cm": 178,
+  "build": "slim",
+  "skin": "#A06A44",
+  "hair": {
+    "style": "top_knot",
+    "color": "#151314"
+  },
+  "beard": {
+    "style": "moustache",
+    "color": "#151314"
+  },
+  "headgear": {
+    "type": "diadem",
+    "color": "#D9A21B",
+    "accent": "#D9A21B",
+    "crest": "none",
+    "feather": false
+  },
+  "upper": {
+    "type": "bare",
+    "color": "#E2CFA0",
+    "accent": "#4A1E3A"
+  },
+  "uttariya": {
+    "type": "left_shoulder",
+    "color": "#E2CFA0",
+    "border": "#4A1E3A"
+  },
+  "lower": {
+    "type": "dhoti_long",
+    "color": "#E2CFA0",
+    "border": "#4A1E3A",
+    "pattern": "plain"
+  },
+  "girdle": {
+    "type": "none",
+    "color": "#E2CFA0"
+  },
+  "jewellery": {
+    "metal": "#D9A21B",
+    "collar": "none",
+    "earrings": "studs",
+    "armlets": true,
+    "bracelets": "none",
+    "anklets": false,
+    "necklace": "none",
+    "sacred_thread": false,
+    "garland": "none"
+  },
+  "feet": "bare",
+  "held": {
+    "right": null,
+    "left": null,
+    "back": null
+  },
+  "pose": "stand",
+  "palette": [
+    {
+      "name": "Wheat gold",
+      "hex": "#E2CFA0"
+    },
+    {
+      "name": "Kaurava wine",
+      "hex": "#4A1E3A"
+    },
+    {
+      "name": "Gold",
+      "hex": "#D9A21B"
+    },
+    {
+      "name": "Medium-brown skin",
+      "hex": "#A06A44"
+    }
+  ],
+  "callouts": [
+    "The only one standing among seated brothers",
+    "High knot with a thin gold band; no crown",
+    "Light new moustache, no beard",
+    "Pale wheat-gold silk, narrow wine border",
+    "Wheat-gold uttariya over one shoulder",
+    "Slim gold armlet each arm; gold ear studs",
+    "Kaurava family face, younger and gentler"
+  ],
+  "drift_check": "Young, flushed, steady, never ranting; wheat-gold among the wine brothers; no crown.",
+  "tell": "Open hands to the hall; when he decides, the hands stop and he stands very straight.",
+  "props": [],
+  "canon_notes": [
+    "He speaks, the hall applauds, nothing changes; Karna answers him (B02 6635-6670)"
+  ],
+  "sources": [
+    "Ganguli B02 6603-6640 (\"I regard Draupadi as not won\")",
+    "Ganguli B01 7615"
+  ],
+  "passport": "studio/cast/vikarna/passport.md",
+  "extras": [],
+  "variants": [],
+  "mark": {
+    "type": "none",
+    "color": "#F2EFE6"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "id": "surya_kundala",
+  "name": "Surya's kundala (rayed-disc earrings)",
+  "owners": [
+    "surya"
+  ],
+  "type": "jewel",
+  "length_m": 0.07,
+  "palette": [
+    {
+      "name": "Gold",
+      "hex": "#D9A21B"
+    },
+    {
+      "name": "Saffron-gold",
+      "hex": "#E9A93A"
+    },
+    {
+      "name": "Highlight",
+      "hex": "#FFDFA0"
+    }
+  ],
+  "params": {
+    "body": "#D9A21B",
+    "metal": "#D9A21B",
+    "accent": "#E9A93A",
+    "ornament": "sun"
+  },
+  "callouts": [
+    "Round gold earring shaped as a rayed sun disc",
+    "Same mesh as infant Karna's earrings",
+    "Never glows; reflections only"
+  ],
+  "canon": "'Accoutred in mail and adorned with ear-rings' (B03 32140-32141); Karna is born with them (B01 13357-13358).",
+  "sources": [
+    "Ganguli B03 32140-32141",
+    "Ganguli B01 13357-13358"
+  ]
+}

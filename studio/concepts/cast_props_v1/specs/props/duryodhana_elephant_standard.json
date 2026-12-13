@@ -1,0 +1,48 @@
+{
+  "name": "Duryodhana's elephant standard",
+  "owners": [
+    "duryodhana"
+  ],
+  "type": "banner",
+  "length_m": 4.2,
+  "palette": [
+    {
+      "name": "Wine-aubergine cloth",
+      "hex": "#4A1E3A"
+    },
+    {
+      "name": "Red-gold",
+      "hex": "#B9772F"
+    },
+    {
+      "name": "Ruby",
+      "hex": "#9B1B30"
+    },
+    {
+      "name": "Emerald",
+      "hex": "#2E7D5B"
+    },
+    {
+      "name": "Pole wood",
+      "hex": "#4A2E1C"
+    }
+  ],
+  "params": {
+    "cloth": "#4A1E3A",
+    "metal": "#B9772F",
+    "accent": "#9B1B30",
+    "wood": "#4A2E1C",
+    "emblem": "elephant",
+    "ornament": "gems"
+  },
+  "callouts": [
+    "Gem-adorned elephant device, gold-decked staff",
+    "A hundred small bells along the cloth",
+    "Bells tinkle in every wind"
+  ],
+  "canon": "'On the standard decked with gold, of king Duryodhana, was an elephant adorned with gems. Tinkling with the sound of a hundred bells' (B07 12926-12928).",
+  "sources": [
+    "Ganguli B07-drona 12926-12928"
+  ],
+  "id": "duryodhana_elephant_standard"
+}

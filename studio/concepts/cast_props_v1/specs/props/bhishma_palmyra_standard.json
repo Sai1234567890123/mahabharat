@@ -1,0 +1,45 @@
+{
+  "id": "bhishma_palmyra_standard",
+  "name": "Bhishma's palmyra standard (talaketu)",
+  "owners": [
+    "bhishma"
+  ],
+  "type": "banner",
+  "length_m": 4.5,
+  "palette": [
+    {
+      "name": "Silver staff",
+      "hex": "#C9CDD2"
+    },
+    {
+      "name": "Gold palmyra",
+      "hex": "#D9A21B"
+    },
+    {
+      "name": "White cloth",
+      "hex": "#F2EFE6"
+    }
+  ],
+  "params": {
+    "body": "#F2EFE6",
+    "cloth": "#F2EFE6",
+    "metal": "#C9CDD2",
+    "accent": "#D9A21B",
+    "emblem": "palm",
+    "ornament": "palm",
+    "count": 5
+  },
+  "callouts": [
+    "Tall silver staff",
+    "Gold palmyra emblem with five stars",
+    "White banner cloth; no text",
+    "Tells his car from Arjuna's ape banner"
+  ],
+  "canon": "Gold palmyra standard with five stars on a silver staff (B06 2689, 2760, 6630-6631; five palmyras 8864).",
+  "sources": [
+    "Ganguli B06 2689",
+    "Ganguli B06 2760",
+    "Ganguli B06 6630-6631",
+    "Ganguli B06 8863-8864"
+  ]
+}

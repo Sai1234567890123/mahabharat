@@ -1,0 +1,35 @@
+{
+  "id": "adhiratha_staff",
+  "name": "Adhiratha's staff",
+  "owners": [
+    "adhiratha"
+  ],
+  "type": "staff",
+  "length_m": 1.5,
+  "palette": [
+    {
+      "name": "Plain wood",
+      "hex": "#8A6A44"
+    },
+    {
+      "name": "Worn grip",
+      "hex": "#6B4A2E"
+    }
+  ],
+  "params": {
+    "body": "#8A6A44",
+    "wood": "#8A6A44",
+    "metal": "#A65A2E",
+    "accent": "#6B4A2E",
+    "ornament": "none"
+  },
+  "callouts": [
+    "Plain wooden staff, no carving",
+    "Grip darkened by his hand",
+    "Leans on it, trembling (old age only)"
+  ],
+  "canon": "\"supporting himself on a staff\" as he enters the lists (B01 16255-16257).",
+  "sources": [
+    "Ganguli B01-adi 16255-16257"
+  ]
+}

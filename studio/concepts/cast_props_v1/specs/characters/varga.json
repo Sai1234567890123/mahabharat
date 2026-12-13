@@ -1,0 +1,121 @@
+{
+  "tag": "varga",
+  "name": "Varga",
+  "title": "Apsara of Kubera's court",
+  "stage": "Freed on the beach, S2E08 sc06 E08-06-05 (main descriptor)",
+  "passport": "studio/cast/varga/passport.md",
+  "kind": "celestial",
+  "sex": "female",
+  "age": 20,
+  "height_cm": 168,
+  "build": "slim",
+  "skin": "#C89A72",
+  "hair": {
+    "style": "long_loose",
+    "color": "#141212"
+  },
+  "beard": {
+    "style": "none",
+    "color": "#141212"
+  },
+  "headgear": {
+    "type": "diadem",
+    "color": "#D9A21B",
+    "accent": "#F2EDE3",
+    "crest": "jewel",
+    "feather": false
+  },
+  "mark": {
+    "type": "none",
+    "color": "#DDB8D0"
+  },
+  "upper": {
+    "type": "breast_band",
+    "color": "#DDB8D0",
+    "accent": "#D9A21B"
+  },
+  "uttariya": {
+    "type": "both_shoulders",
+    "color": "#DDB8D0",
+    "border": "#D9A21B"
+  },
+  "lower": {
+    "type": "skirt_long",
+    "color": "#DDB8D0",
+    "border": "#D9A21B",
+    "pattern": "plain"
+  },
+  "girdle": {
+    "type": "none",
+    "color": "#DDB8D0"
+  },
+  "jewellery": {
+    "metal": "#D9A21B",
+    "collar": "none",
+    "earrings": "studs",
+    "armlets": false,
+    "bracelets": "stacked",
+    "anklets": true,
+    "necklace": "pearls",
+    "sacred_thread": false,
+    "garland": "none"
+  },
+  "feet": "bare",
+  "held": {
+    "right": null,
+    "left": null,
+    "back": null
+  },
+  "extras": [
+    "river_waves"
+  ],
+  "pose": "stand",
+  "palette": [
+    {
+      "name": "Pale lilac pink",
+      "hex": "#DDB8D0"
+    },
+    {
+      "name": "Gold",
+      "hex": "#D9A21B"
+    },
+    {
+      "name": "Pearl",
+      "hex": "#F2EDE3"
+    },
+    {
+      "name": "Croc mud olive",
+      "hex": "#4E5A34"
+    },
+    {
+      "name": "Croc belly",
+      "hex": "#C9C0A0"
+    },
+    {
+      "name": "Skin",
+      "hex": "#C89A72"
+    }
+  ],
+  "callouts": [
+    "Very long wet black hair, loose and dripping",
+    "Gold parting ornament with one small pearl",
+    "Pale lilac-pink draped silk, narrow gold border",
+    "Fine gold chains with small pearls",
+    "Thin lilac-pink scarf over the shoulders",
+    "Rises in spray: light is the water's, not hers",
+    "Other form: great mud-olive crocodile",
+    "Not a copy of Menaka's apsara look"
+  ],
+  "drift_check": "Wet loose hair, pale lilac-pink silk with gold border, pearls, modest draping; spray carries the light, skin never glows.",
+  "tell": "A relieved, wondering smile as she rises from the sand.",
+  "props": [],
+  "variants": [],
+  "canon_notes": [
+    "'Shine' is beauty, not light: her skin never emits (B01 23355-23356).",
+    "Arjuna frees all five; S2E08 shows only Varga (compression)."
+  ],
+  "sources": [
+    "Ganguli B01 23346-23356 (crocodile seizes Arjuna, becomes a damsel)",
+    "Ganguli B01 23360-23372 (Varga, dear to Kuvera)"
+  ]
+}

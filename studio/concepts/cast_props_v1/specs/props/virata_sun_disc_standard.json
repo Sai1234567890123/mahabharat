@@ -1,0 +1,39 @@
+{
+  "id": "virata_sun_disc_standard",
+  "name": "Matsya standard",
+  "owners": [
+    "virata"
+  ],
+  "type": "banner",
+  "length_m": 6.0,
+  "palette": [
+    {
+      "name": "Gold disc",
+      "hex": "#D9A21B"
+    },
+    {
+      "name": "Silver-blue cloth",
+      "hex": "#7D97A8"
+    },
+    {
+      "name": "White steeds",
+      "hex": "#EEEAE0"
+    }
+  ],
+  "params": {
+    "metal": "#D9A21B",
+    "cloth": "#7D97A8",
+    "horses": "#EEEAE0",
+    "ornament": "sun",
+    "emblem": "sun"
+  },
+  "callouts": [
+    "Round gold disc like the sun or moon",
+    "NO fish on the standard",
+    "White steeds in mail draw his car"
+  ],
+  "canon": "'Matsya's glorious standard ... decked with gold and resembling the sun or the moon' (B04 2777-2781).",
+  "sources": [
+    "Ganguli B04 2763-2781"
+  ]
+}

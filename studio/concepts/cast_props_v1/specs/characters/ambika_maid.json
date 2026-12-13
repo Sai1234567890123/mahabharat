@@ -1,0 +1,142 @@
+{
+  "tag": "ambika_maid",
+  "passport": "studio/cast/ambika_maid/passport.md",
+  "name": "Ambika's maid",
+  "title": "Mother of Vidura (unnamed in Ganguli)",
+  "stage": "Receiving Vyasa in Ambika's ornaments, S1E03 sc14 (main descriptor)",
+  "kind": "human",
+  "sex": "female",
+  "age": 19,
+  "height_cm": 160,
+  "build": "slim",
+  "skin": "#6B4530",
+  "hair": {
+    "style": "braid",
+    "color": "#16110E"
+  },
+  "beard": {
+    "style": "none",
+    "color": "#16110E"
+  },
+  "headgear": {
+    "type": "none",
+    "color": "#F4F0E4",
+    "accent": "#F4F0E4",
+    "crest": "none",
+    "feather": false
+  },
+  "mark": {
+    "type": "none",
+    "color": "#A85A34"
+  },
+  "upper": {
+    "type": "shawl_wrap",
+    "color": "#E3D9C6",
+    "accent": "#A85A34"
+  },
+  "uttariya": {
+    "type": "left_shoulder",
+    "color": "#E3D9C6",
+    "border": "#A85A34"
+  },
+  "lower": {
+    "type": "antariya_pleated",
+    "color": "#E3D9C6",
+    "border": "#A85A34",
+    "pattern": "plain"
+  },
+  "girdle": {
+    "type": "sash",
+    "color": "#E3D9C6"
+  },
+  "jewellery": {
+    "metal": "#D9A21B",
+    "collar": "none",
+    "earrings": "studs",
+    "armlets": false,
+    "bracelets": "stacked",
+    "anklets": false,
+    "necklace": "beads",
+    "sacred_thread": false,
+    "garland": "none"
+  },
+  "feet": "bare",
+  "held": {
+    "right": null,
+    "left": null,
+    "back": null
+  },
+  "extras": [],
+  "pose": "namaste",
+  "palette": [
+    {
+      "name": "Unbleached cotton",
+      "hex": "#E3D9C6"
+    },
+    {
+      "name": "Rust copper border",
+      "hex": "#A85A34"
+    },
+    {
+      "name": "Ambika's gold (borrowed)",
+      "hex": "#D9A21B"
+    },
+    {
+      "name": "Jasmine white",
+      "hex": "#F4F0E4"
+    },
+    {
+      "name": "Vidura copper link",
+      "hex": "#B4693A"
+    }
+  ],
+  "callouts": [
+    "Plain cotton sari, end over shoulder, tucked",
+    "Thin rust-copper border: Vidura's colour",
+    "Borrowed gold: bell ear drops, bead necklace",
+    "Stacked bangles sit loose: not hers",
+    "Plain plait tied with cotton thread",
+    "Cluster of white jasmine in the hair",
+    "Darker skin than Ambika; not a second princess",
+    "Rises and greets the sage with joined palms"
+  ],
+  "drift_check": "Plain plait, plain cotton, darker skin than Ambika, the gold visibly not hers (slightly too large at the wrist). After she is freed the gold is gone.",
+  "tell": "She rises when the sage enters; joined palms, head bowed, then lifts her eyes and meets his.",
+  "props": [
+    "ambika_maid_oil_lamp"
+  ],
+  "variants": [
+    {
+      "label": "Freed, after Vidura is born (E03-15-04)",
+      "override": {
+        "uttariya": {
+          "type": "over_head",
+          "color": "#E3D9C6",
+          "border": "#A85A34"
+        },
+        "jewellery": {
+          "metal": "#B4693A",
+          "collar": "none",
+          "earrings": "none",
+          "armlets": false,
+          "bracelets": "thin",
+          "anklets": false,
+          "necklace": "none",
+          "sacred_thread": false,
+          "garland": "none"
+        },
+        "pose": "stand"
+      }
+    }
+  ],
+  "canon_notes": [
+    "No name in Ganguli: credit as 'Ambika's maid'",
+    "Ambika sends her, not Satyavati or Ambalika (B01 13050-13053)"
+  ],
+  "sources": [
+    "Ganguli B01 13050-13053 (decked with Ambika's ornaments)",
+    "Ganguli B01 13054-13066 (rises, freed, Vidura)",
+    "Ganguli B01 13068-13069 (a Sudra woman)",
+    "research/costume_textiles_jewellery.md rules 1-2 (unstitched antariya and uttariya)"
+  ]
+}

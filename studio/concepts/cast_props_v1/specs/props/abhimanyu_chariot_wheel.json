@@ -1,0 +1,43 @@
+{
+  "id": "abhimanyu_chariot_wheel",
+  "name": "Abhimanyu's car-wheel",
+  "owners": [
+    "abhimanyu"
+  ],
+  "type": "discus",
+  "length_m": 1.1,
+  "palette": [
+    {
+      "name": "Wheel wood",
+      "hex": "#8A6238"
+    },
+    {
+      "name": "Iron tyre",
+      "hex": "#4A4C50"
+    },
+    {
+      "name": "Gold hub",
+      "hex": "#D9A21B"
+    }
+  ],
+  "params": {
+    "body": "#8A6238",
+    "wood": "#8A6238",
+    "metal": "#4A4C50",
+    "accent": "#D9A21B",
+    "ornament": "band",
+    "count": 8,
+    "shape": "wheel",
+    "spokes": 8
+  },
+  "callouts": [
+    "Spoked wooden wheel from his own car, not a discus",
+    "Iron tyre, eight spokes (design)",
+    "Raised overhead in both hands",
+    "Dust on it, never blood"
+  ],
+  "canon": "'Taking up a car-wheel ... in his upraised arms ... imitating Vasudeva (with his discus)' (B07 6724-6728).",
+  "sources": [
+    "Ganguli B07 6724-6732"
+  ]
+}

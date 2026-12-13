@@ -1,0 +1,41 @@
+{
+  "id": "karna_elephant_rope_standard",
+  "name": "Karna's elephant's-rope standard",
+  "owners": [
+    "karna"
+  ],
+  "type": "banner",
+  "length_m": 6.0,
+  "palette": [
+    {
+      "name": "Maroon cloth",
+      "hex": "#5E1A22"
+    },
+    {
+      "name": "Gold rope",
+      "hex": "#D4A52A"
+    },
+    {
+      "name": "Pearl",
+      "hex": "#F2EDE3"
+    }
+  ],
+  "params": {
+    "cloth": "#5E1A22",
+    "metal": "#D4A52A",
+    "accent": "#F2EDE3",
+    "ornament": "gems",
+    "emblem": "flag"
+  },
+  "callouts": [
+    "Device: a coiled gold elephant's girth-rope",
+    "NOT an elephant figure",
+    "Gold, pearls, gems, diamonds",
+    "Bright as the spotless sun; like Indra's bow"
+  ],
+  "canon": "'Standard ... bearing the device of the costly elephant's rope ... adorned with gold and pearls and gems' (B08 12060-12064).",
+  "sources": [
+    "Ganguli B08 12058-12064",
+    "studio/cast/karna/model/karna_standard_elephant_rope_v1.jpg"
+  ]
+}

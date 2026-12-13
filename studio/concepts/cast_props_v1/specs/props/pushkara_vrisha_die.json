@@ -1,0 +1,46 @@
+{
+  "id": "pushkara_vrisha_die",
+  "name": "Vrisha, the bull-marked principal die",
+  "owners": [
+    "pushkara",
+    "nala"
+  ],
+  "type": "dice",
+  "length_m": 0.06,
+  "palette": [
+    {
+      "name": "Ivory die",
+      "hex": "#E9DFC6"
+    },
+    {
+      "name": "Pip black",
+      "hex": "#1A1816"
+    },
+    {
+      "name": "Board cloth",
+      "hex": "#5A2E3A"
+    },
+    {
+      "name": "Brass",
+      "hex": "#B5913A"
+    }
+  ],
+  "params": {
+    "body": "#E9DFC6",
+    "metal": "#B5913A",
+    "accent": "#1A1816",
+    "cloth": "#5A2E3A",
+    "ornament": "none",
+    "count": 4
+  },
+  "callouts": [
+    "Principal die marked with a bull (design mark)",
+    "Dwapara in disguise",
+    "Belongs to the dice pavilion set",
+    "No glow; Kali shows only in shadow"
+  ],
+  "canon": "Dwapara becomes the principal die called Vrisha (B03 6167-6169).",
+  "sources": [
+    "Ganguli B03 6163-6172"
+  ]
+}

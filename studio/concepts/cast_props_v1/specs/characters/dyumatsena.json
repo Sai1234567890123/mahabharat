@@ -1,0 +1,133 @@
+{
+  "tag": "dyumatsena",
+  "name": "Dyumatsena",
+  "title": "Blind exiled king of the Salwas, Satyavan's father",
+  "stage": "Blind, at the hermitage, S4E14 sc05-sc06 (main descriptor, storybook layer)",
+  "passport": "studio/cast/dyumatsena/passport.md",
+  "kind": "human",
+  "sex": "male",
+  "age": 65,
+  "height_cm": 182,
+  "build": "slim",
+  "skin": "#8A5A3A",
+  "hair": {
+    "style": "bun",
+    "color": "#D8D4CC"
+  },
+  "beard": {
+    "style": "long",
+    "color": "#D8D4CC"
+  },
+  "headgear": {
+    "type": "none",
+    "color": "#000000",
+    "crest": "none",
+    "feather": false
+  },
+  "mark": {
+    "type": "ash",
+    "color": "#E4E0D8"
+  },
+  "upper": {
+    "type": "bare",
+    "color": "#7A6A55",
+    "accent": "#C9B46A"
+  },
+  "uttariya": {
+    "type": "left_shoulder",
+    "color": "#7A6A55",
+    "border": "#6A5C49"
+  },
+  "lower": {
+    "type": "bark_skirt",
+    "color": "#7A6A55",
+    "border": "#6A5C49",
+    "pattern": "plain"
+  },
+  "girdle": {
+    "type": "rope",
+    "color": "#6A5C49"
+  },
+  "jewellery": {
+    "metal": "#C9B46A",
+    "collar": "none",
+    "earrings": "none",
+    "armlets": false,
+    "bracelets": "thin",
+    "anklets": false,
+    "necklace": "none",
+    "sacred_thread": false,
+    "garland": "none"
+  },
+  "feet": "bare",
+  "held": {
+    "right": "dyumatsena_staff",
+    "left": null,
+    "back": null
+  },
+  "extras": [],
+  "pose": "staff",
+  "palette": [
+    {
+      "name": "Bark grey-brown",
+      "hex": "#7A6A55"
+    },
+    {
+      "name": "Ash-white hair",
+      "hex": "#D8D4CC"
+    },
+    {
+      "name": "Kusa straw (wrist cord)",
+      "hex": "#C9B46A"
+    },
+    {
+      "name": "Weathered skin",
+      "hex": "#8A5A3A"
+    },
+    {
+      "name": "Dusk-violet shadow",
+      "hex": "#5E4E74"
+    }
+  ],
+  "callouts": [
+    "Eyes open but pale, milky, unfocused: no blindfold",
+    "Gaze 10-15 degrees off whoever speaks",
+    "Long grey-white hair in a loose knot tied with bark",
+    "Faint ash line on the forehead",
+    "Beaten bark-cloth waist to knee, second over a shoulder",
+    "Kusa-grass cord at the wrist",
+    "Big frame gone lean; still a king in bearing",
+    "Storybook layer: softer values, paper grain"
+  ],
+  "drift_check": "Upright, generous, never pitiful; milky eyes are the only blindness cue; no blindfold, no dark eye shadow, no scars.",
+  "tell": "Blind: head tilts to listen, one hand on the Sala root or the staff. Seeing: looks everywhere, torch held high.",
+  "props": [
+    "dyumatsena_staff"
+  ],
+  "variants": [
+    {
+      "label": "Seeing, the night search (E14-10-03)",
+      "override": {
+        "hair": {
+          "style": "wild",
+          "color": "#D8D4CC"
+        },
+        "held": {
+          "right": null,
+          "left": null,
+          "back": null
+        },
+        "pose": "stand"
+      }
+    }
+  ],
+  "canon_notes": [
+    "Blind 'in course of time' (B03 30984): not Gandhari's blindfold, not Dhritarashtra's look",
+    "No glow when sight returns: acting and scene light only"
+  ],
+  "sources": [
+    "Ganguli B03 30982-30991 (blind, exiled)",
+    "Ganguli B03 31066-31071 (seated on kusa under a Sala tree)",
+    "Ganguli B03 31535-31549 (sight regained, night search)"
+  ]
+}

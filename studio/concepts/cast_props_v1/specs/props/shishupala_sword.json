@@ -1,0 +1,39 @@
+{
+  "id": "shishupala_sword",
+  "name": "Shishupala's sword",
+  "owners": [
+    "shishupala"
+  ],
+  "type": "sword",
+  "length_m": 0.95,
+  "palette": [
+    {
+      "name": "Black scabbard",
+      "hex": "#141214"
+    },
+    {
+      "name": "Silver hilt",
+      "hex": "#BFC3C8"
+    },
+    {
+      "name": "Garnet",
+      "hex": "#7A1F2B"
+    }
+  ],
+  "params": {
+    "body": "#141214",
+    "metal": "#BFC3C8",
+    "accent": "#7A1F2B",
+    "ornament": "band"
+  },
+  "callouts": [
+    "Long straight blade in a black scabbard",
+    "Silver hilt, one garnet (design)",
+    "Worn at left hip; never drawn"
+  ],
+  "canon": "Design ('sword hand on hip', E09-13-01); he never draws it.",
+  "sources": [
+    "Shot E09-13-01",
+    "Ganguli B02 4357-4368"
+  ]
+}

@@ -1,0 +1,167 @@
+{
+  "tag": "surya",
+  "name": "Surya",
+  "title": "The sun god (Vivaswat, Arka)",
+  "stage": "Kunti's roof, S1E04 (main descriptor)",
+  "passport": "studio/cast/surya/passport.md",
+  "kind": "deity",
+  "sex": "male",
+  "age": 30,
+  "height_cm": 192,
+  "build": "heroic",
+  "skin": "#D7A552",
+  "hair": {
+    "style": "shoulder",
+    "color": "#141210"
+  },
+  "beard": {
+    "style": "none",
+    "color": "#141210"
+  },
+  "headgear": {
+    "type": "diadem",
+    "color": "#D9A21B",
+    "accent": "#E9A93A",
+    "crest": "none",
+    "feather": false
+  },
+  "mark": {
+    "type": "none",
+    "color": "#D9A21B"
+  },
+  "upper": {
+    "type": "scale_mail",
+    "color": "#D9A21B",
+    "accent": "#E9A93A"
+  },
+  "uttariya": {
+    "type": "left_shoulder",
+    "color": "#E9A93A",
+    "border": "#D9A21B"
+  },
+  "lower": {
+    "type": "dhoti_long",
+    "color": "#F5F0E2",
+    "border": "#D9A21B",
+    "pattern": "plain"
+  },
+  "girdle": {
+    "type": "sash",
+    "color": "#D9A21B"
+  },
+  "jewellery": {
+    "metal": "#D9A21B",
+    "collar": "none",
+    "earrings": "kundala",
+    "armlets": true,
+    "bracelets": "wide",
+    "anklets": false,
+    "necklace": "none",
+    "sacred_thread": false,
+    "garland": "none"
+  },
+  "feet": "bare",
+  "held": {
+    "right": null,
+    "left": null,
+    "back": null
+  },
+  "extras": [
+    "sun_rays"
+  ],
+  "pose": "stand",
+  "palette": [
+    {
+      "name": "Honey skin",
+      "hex": "#D7A552"
+    },
+    {
+      "name": "Gold",
+      "hex": "#D9A21B"
+    },
+    {
+      "name": "White silk",
+      "hex": "#F5F0E2"
+    },
+    {
+      "name": "Saffron-gold",
+      "hex": "#E9A93A"
+    },
+    {
+      "name": "Disc core",
+      "hex": "#FFF8E1"
+    },
+    {
+      "name": "Disc rim",
+      "hex": "#FFC23A"
+    }
+  ],
+  "callouts": [
+    "Honey-yellow skin; clean-shaven; gentle smile",
+    "Gold diadem ringed with short straight rays",
+    "Rayed sun-disc earrings (Karna's kundala)",
+    "Gold scale mail over the whole torso (Karna's kavacha)",
+    "Three conch-shell lines across the throat",
+    "White silk dhoti, broad gold border",
+    "Only the disc behind blazes; skin never glows",
+    "No sun-face on his chest (Karna has it)"
+  ],
+  "drift_check": "Honey-yellow skin, clean-shaven, ray diadem, rayed-disc earrings, gold scale mail, white dhoti. No sun-face relief, no seven-horse car in Kunti's scenes.",
+  "tell": "A warm, patient smile even when he insists; never closer than an arm's length to Kunti.",
+  "props": [
+    "surya_kundala"
+  ],
+  "variants": [
+    {
+      "label": "Brahmana in Karna's dream",
+      "override": {
+        "upper": {
+          "type": "bare",
+          "color": "#F5F0E2",
+          "accent": "#F5F0E2"
+        },
+        "headgear": {
+          "type": "none",
+          "color": "#141210",
+          "accent": "#141210",
+          "crest": "none",
+          "feather": false
+        },
+        "uttariya": {
+          "type": "left_shoulder",
+          "color": "#F5F0E2",
+          "border": "#F5F0E2"
+        },
+        "lower": {
+          "type": "dhoti_long",
+          "color": "#F5F0E2",
+          "border": "#F5F0E2",
+          "pattern": "plain"
+        },
+        "jewellery": {
+          "metal": "#D9A21B",
+          "collar": "none",
+          "earrings": "none",
+          "armlets": false,
+          "bracelets": "none",
+          "anklets": false,
+          "necklace": "none",
+          "sacred_thread": true,
+          "garland": "none"
+        },
+        "extras": []
+      }
+    }
+  ],
+  "canon_notes": [
+    "Karna's conception by yoga power, not in the flesh (B03 32294-32297).",
+    "No car lands on Kunti's roof (B03 32150-32152).",
+    "Karna is born wearing mail and earrings; Surya only warns him later (B01 13359-13360)."
+  ],
+  "sources": [
+    "Ganguli B03 32140-32150 (mail, ear-rings, honey hue, conch-lined neck, armlets, diadem)",
+    "Ganguli B01 13326-13360",
+    "Ganguli B03 31703-31920 (dream warning)",
+    "Ganguli B06 17080-17082 (car of seven steeds)"
+  ]
+}

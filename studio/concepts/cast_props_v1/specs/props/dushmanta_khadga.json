@@ -1,0 +1,38 @@
+{
+  "id": "dushmanta_khadga",
+  "name": "Dushmanta's heavy sword (khadga)",
+  "owners": [
+    "dushmanta"
+  ],
+  "type": "sword",
+  "length_m": 0.95,
+  "palette": [
+    {
+      "name": "Bronze blade",
+      "hex": "#9C7A4E"
+    },
+    {
+      "name": "Copper hilt",
+      "hex": "#B5653A"
+    },
+    {
+      "name": "Leather grip",
+      "hex": "#4A3020"
+    }
+  ],
+  "params": {
+    "body": "#9C7A4E",
+    "metal": "#B5653A",
+    "accent": "#4A3020",
+    "ornament": "none"
+  },
+  "callouts": [
+    "Heavy straight blade, hand-forged (no machined metal)",
+    "Hunt only: left with the retinue at the hermitage"
+  ],
+  "canon": "'Killed many that were too near with his heavy sword' (B01 8571); left at the hermitage entrance (B01 8752-8753).",
+  "sources": [
+    "Ganguli B01 8571",
+    "Ganguli B01 8752-8753"
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": "drona_bow",
+  "name": "Drona's bow",
+  "owners": [
+    "drona"
+  ],
+  "type": "longbow",
+  "length_m": 1.75,
+  "palette": [
+    {
+      "name": "Dark wood",
+      "hex": "#2E2219"
+    },
+    {
+      "name": "Gold bands",
+      "hex": "#D9A21B"
+    },
+    {
+      "name": "String",
+      "hex": "#E6DDC8"
+    }
+  ],
+  "params": {
+    "body": "#2E2219",
+    "wood": "#2E2219",
+    "metal": "#D9A21B",
+    "accent": "#E6DDC8",
+    "ornament": "band"
+  },
+  "callouts": [
+    "Large long dark bow",
+    "Decked with gold bands",
+    "The only gold he carries in hand"
+  ],
+  "canon": "A large bow 'decked with gold' (B07 3708, 10617-10618); prop SM_drona_bow.",
+  "sources": [
+    "Ganguli B07 3708",
+    "Ganguli B07 10617-10618"
+  ]
+}

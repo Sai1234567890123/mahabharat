@@ -1,0 +1,38 @@
+{
+  "id": "sri_golden_lotus",
+  "name": "Golden lotus from Sri's tears",
+  "owners": [
+    "sri"
+  ],
+  "type": "lotus",
+  "length_m": 0.15,
+  "palette": [
+    {
+      "name": "Gold petal",
+      "hex": "#E8B23A"
+    },
+    {
+      "name": "Deep gold",
+      "hex": "#D9A21B"
+    },
+    {
+      "name": "Water glint",
+      "hex": "#FFF1C8"
+    }
+  ],
+  "params": {
+    "body": "#E8B23A",
+    "metal": "#D9A21B",
+    "accent": "#FFF1C8",
+    "ornament": "lotus"
+  },
+  "callouts": [
+    "Small gold lotus floating on the stream",
+    "One forms from each tear-drop",
+    "2D painted in the vignette"
+  ],
+  "canon": "'The tear-drops she shed, falling on the stream, were being transformed into golden lotuses' (B01 21684-21687).",
+  "sources": [
+    "Ganguli B01 21676-21688"
+  ]
+}

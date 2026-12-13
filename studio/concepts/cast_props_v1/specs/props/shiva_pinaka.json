@@ -1,0 +1,42 @@
+{
+  "id": "shiva_pinaka",
+  "name": "Pinaka, Shiva's bow",
+  "owners": [
+    "shiva",
+    "kirata_shiva"
+  ],
+  "type": "longbow",
+  "length_m": 2.2,
+  "palette": [
+    {
+      "name": "Dark horn and wood",
+      "hex": "#2A2420"
+    },
+    {
+      "name": "Silver bindings",
+      "hex": "#C9CDD2"
+    },
+    {
+      "name": "White-gold energy",
+      "hex": "#FFF7E2"
+    }
+  ],
+  "params": {
+    "body": "#2A2420",
+    "wood": "#2A2420",
+    "metal": "#C9CDD2",
+    "accent": "#FFF7E2",
+    "ornament": "band"
+  },
+  "callouts": [
+    "Long dark horn-and-wood recurve (design)",
+    "Silver bindings, no gold",
+    "Worn over the left shoulder"
+  ],
+  "canon": "'The wielder of the Pinaka' (B03 4254, 4418, 4432; B07 27428).",
+  "sources": [
+    "Ganguli B03 4254",
+    "Ganguli B03 4418",
+    "Ganguli B07 27428"
+  ]
+}

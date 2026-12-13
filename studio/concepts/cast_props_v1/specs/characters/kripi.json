@@ -1,0 +1,122 @@
+{
+  "tag": "kripi",
+  "name": "Kripi",
+  "title": "Wife of Drona, twin of Kripa",
+  "stage": "Drona's poverty, S1E05 sc02-sc03",
+  "passport": "studio/cast/kripi/passport.md",
+  "kind": "human",
+  "sex": "female",
+  "age": 35,
+  "height_cm": 162,
+  "build": "slim",
+  "skin": "#9A6A45",
+  "hair": {
+    "style": "short",
+    "color": "#141012"
+  },
+  "beard": {
+    "style": "none",
+    "color": "#141012"
+  },
+  "headgear": {
+    "type": "none",
+    "color": "#ECE7DA",
+    "accent": "#8E7E5E",
+    "crest": "none",
+    "feather": false
+  },
+  "mark": {
+    "type": "bindi",
+    "color": "#B3261E"
+  },
+  "upper": {
+    "type": "breast_band",
+    "color": "#ECE7DA",
+    "accent": "#8E7E5E"
+  },
+  "uttariya": {
+    "type": "left_shoulder",
+    "color": "#ECE7DA",
+    "border": "#8E7E5E"
+  },
+  "lower": {
+    "type": "skirt_long",
+    "color": "#ECE7DA",
+    "border": "#8E7E5E",
+    "pattern": "plain"
+  },
+  "girdle": {
+    "type": "none",
+    "color": "#8E7E5E"
+  },
+  "jewellery": {
+    "metal": "#6B4E32",
+    "collar": "none",
+    "earrings": "none",
+    "armlets": false,
+    "bracelets": "none",
+    "anklets": false,
+    "necklace": "beads",
+    "sacred_thread": false,
+    "garland": "none"
+  },
+  "feet": "bare",
+  "held": {
+    "right": null,
+    "left": null,
+    "back": null
+  },
+  "extras": [],
+  "pose": "stand",
+  "palette": [
+    {
+      "name": "Worn white",
+      "hex": "#ECE7DA"
+    },
+    {
+      "name": "Faded reed brown",
+      "hex": "#8E7E5E"
+    },
+    {
+      "name": "Tulsi wood",
+      "hex": "#6B4E32"
+    },
+    {
+      "name": "Warm brown skin",
+      "hex": "#9A6A45"
+    }
+  ],
+  "callouts": [
+    "Short black hair cut level at the jaw",
+    "Worn white cotton sari, faded reed-brown border",
+    "No gold, no silk",
+    "Thin cord of tulsi-wood beads",
+    "Small red dot of sacrificial paste",
+    "Her twin Kripa's long face, straight nose"
+  ],
+  "drift_check": "Short hair at the jaw, worn white sari with reed-brown border, no gold. Long hair or jewellery fails.",
+  "tell": "Holds the child and says nothing; her stillness is the reproach.",
+  "props": [
+    "kripi_agnihotra_vessel"
+  ],
+  "variants": [
+    {
+      "label": "Walking to Panchala (E05-03-01)",
+      "override": {
+        "uttariya": {
+          "type": "over_head",
+          "color": "#ECE7DA",
+          "border": "#8E7E5E"
+        }
+      }
+    }
+  ],
+  "canon_notes": [
+    "Short hair per Ganguli; TV long hair kept out (B01 15599)",
+    "Present on the road to Panchala is canon (B01 15628-15629)"
+  ],
+  "sources": [
+    "Ganguli B01 15383-15388 (Agnihotra, austere vows)",
+    "Ganguli B01 15596-15604 (Kripi of short hair)"
+  ]
+}

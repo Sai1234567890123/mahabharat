@@ -1,0 +1,46 @@
+{
+  "id": "parashurama_war_car",
+  "name": "Parashurama's war car",
+  "owners": [
+    "parashurama"
+  ],
+  "type": "chariot",
+  "length_m": 3.8,
+  "palette": [
+    {
+      "name": "Gold decking",
+      "hex": "#D9A21B"
+    },
+    {
+      "name": "Tough hides",
+      "hex": "#8A6A48"
+    },
+    {
+      "name": "Pale steeds",
+      "hex": "#E8E4DA"
+    },
+    {
+      "name": "Wood",
+      "hex": "#5A3E28"
+    }
+  ],
+  "params": {
+    "body": "#5A3E28",
+    "metal": "#D9A21B",
+    "cloth": "#8A6A48",
+    "horses": "#E8E4DA",
+    "count": 4,
+    "ornament": "sun",
+    "emblem": "sun"
+  },
+  "callouts": [
+    "Created by a fiat of his will",
+    "Gold-decked, covered with tough skins",
+    "Standard: sun and moon device",
+    "Celestial pale steeds; driver Akritavrana"
+  ],
+  "canon": "Car 'beautiful like a town ... decked all over with ornaments of gold ... the device of the sun and the moon' (B05 21505-21514).",
+  "sources": [
+    "Ganguli B05 21496-21519"
+  ]
+}

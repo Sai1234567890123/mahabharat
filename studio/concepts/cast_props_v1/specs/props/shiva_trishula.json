@@ -1,0 +1,38 @@
+{
+  "id": "shiva_trishula",
+  "name": "Trishula, Shiva's trident",
+  "owners": [
+    "shiva"
+  ],
+  "type": "trident",
+  "length_m": 2.4,
+  "palette": [
+    {
+      "name": "Dark iron",
+      "hex": "#3A3A3E"
+    },
+    {
+      "name": "Iron highlight",
+      "hex": "#6A6C72"
+    },
+    {
+      "name": "White-gold energy",
+      "hex": "#FFF7E2"
+    }
+  ],
+  "params": {
+    "body": "#3A3A3E",
+    "metal": "#3A3A3E",
+    "accent": "#6A6C72",
+    "ornament": "none"
+  },
+  "callouts": [
+    "Three plain prongs of dark iron",
+    "Tall staff, planted upright at his right",
+    "No damaru tied to it"
+  ],
+  "canon": "'A blazing trident' (B07 27429-27430); matches the India pack trishul.",
+  "sources": [
+    "Ganguli B07 27429-27430"
+  ]
+}

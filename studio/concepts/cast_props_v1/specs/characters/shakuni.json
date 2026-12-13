@@ -1,0 +1,170 @@
+{
+  "tag": "shakuni",
+  "name": "Shakuni",
+  "title": "Prince of Gandhara, son of Suvala (Ganguli: Sakuni)",
+  "stage": "Uncle at Hastinapura and the dice, S1E05 to S3E10 (main descriptor)",
+  "passport": "studio/cast/shakuni/passport.md",
+  "kind": "human",
+  "sex": "male",
+  "age": 58,
+  "height_cm": 172,
+  "build": "slim",
+  "skin": "#A9805A",
+  "hair": {
+    "style": "short",
+    "color": "#7A7672"
+  },
+  "beard": {
+    "style": "short",
+    "color": "#3A3633"
+  },
+  "headgear": {
+    "type": "turban",
+    "color": "#1E2233",
+    "accent": "#B08A3E",
+    "crest": "jewel",
+    "feather": false
+  },
+  "mark": {
+    "type": "none",
+    "color": "#B08A3E"
+  },
+  "upper": {
+    "type": "bare",
+    "color": "#A9805A",
+    "accent": "#26418F"
+  },
+  "uttariya": {
+    "type": "both_shoulders",
+    "color": "#5E6168",
+    "border": "#B08A3E"
+  },
+  "lower": {
+    "type": "dhoti_long",
+    "color": "#5E6168",
+    "border": "#1E2233",
+    "pattern": "plain"
+  },
+  "girdle": {
+    "type": "sash",
+    "color": "#1E2233"
+  },
+  "jewellery": {
+    "metal": "#B08A3E",
+    "collar": "broad",
+    "earrings": "studs",
+    "armlets": true,
+    "bracelets": "wide",
+    "anklets": false,
+    "necklace": "beads",
+    "sacred_thread": false,
+    "garland": "none"
+  },
+  "feet": "bare",
+  "held": {
+    "right": "shakuni_dice",
+    "left": null,
+    "back": null
+  },
+  "extras": [],
+  "pose": "stand",
+  "palette": [
+    {
+      "name": "Smoke slate",
+      "hex": "#5E6168"
+    },
+    {
+      "name": "Indigo-black",
+      "hex": "#1E2233"
+    },
+    {
+      "name": "Lapis",
+      "hex": "#26418F"
+    },
+    {
+      "name": "Antique gold",
+      "hex": "#B08A3E"
+    },
+    {
+      "name": "Olive-brown skin",
+      "hex": "#A9805A"
+    }
+  ],
+  "callouts": [
+    "Narrow lined face, hooked nose, narrowed eyes",
+    "Grey-streaked black pointed beard, thin moustache",
+    "Indigo-black headcloth under small gold crown",
+    "Lapis lazuli on antique gold: collar, cuffs, drops",
+    "Long open grey wool uttariya to the knees",
+    "Uttariya border: gold dots like dice pips",
+    "Two long four-sided ivory dice turning in hand",
+    "No chequerboard, no green cloth, no limp"
+  ],
+  "drift_check": "Grey and indigo cloth with lapis; headcloth under small crown; grey-streaked pointed beard; no chequerboard; long four-sided dice.",
+  "tell": "His hands are never still: the dice turn in his fingers while his face stays still.",
+  "props": [
+    "shakuni_dice",
+    "shakuni_lance",
+    "shakuni_bow",
+    "shakuni_standard"
+  ],
+  "variants": [
+    {
+      "label": "War, about seventy (S5E17-S6E22)",
+      "override": {
+        "beard": {
+          "style": "long",
+          "color": "#8E8A86"
+        },
+        "upper": {
+          "type": "scale_mail",
+          "color": "#34363C",
+          "accent": "#B08A3E"
+        },
+        "uttariya": {
+          "type": "none",
+          "color": "#5E6168",
+          "border": "#B08A3E"
+        },
+        "held": {
+          "right": "shakuni_lance",
+          "left": "shakuni_bow",
+          "back": null
+        },
+        "pose": "holds_weapon_low"
+      }
+    },
+    {
+      "label": "Young prince at the wedding (S1E04)",
+      "override": {
+        "hair": {
+          "style": "short",
+          "color": "#1A1614"
+        },
+        "beard": {
+          "style": "short",
+          "color": "#1A1614"
+        },
+        "held": {
+          "right": null,
+          "left": null,
+          "back": null
+        },
+        "pose": "namaste"
+      }
+    }
+  ],
+  "canon_notes": [
+    "No dice from his father's bones; dice never glow or obey",
+    "No Kuru prison or revenge vow: Suvala consents",
+    "No limp in Ganguli",
+    "Dwapara incarnate (B01 8257-8259); wins by unfair means"
+  ],
+  "sources": [
+    "Ganguli B01 7597-7601 (son of Suvala, brother of Gandhari)",
+    "Ganguli B01 8257-8259 (Dwapara incarnate)",
+    "Ganguli B01 13284-13296 (gives Gandhari away)",
+    "Ganguli B02 4725, 5406-5409, 5809 (dice skill; unfair means)",
+    "Ganguli B09 3590-3617 (lance with gold; slain by Sahadeva)"
+  ]
+}

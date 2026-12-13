@@ -1,0 +1,204 @@
+{
+  "tag": "satyavati",
+  "name": "Satyavati",
+  "title": "Kuru queen-mother (Gandhavati)",
+  "stage": "Queen-mother, S1E03 to S1E05 (main descriptor)",
+  "passport": "studio/cast/satyavati/passport.md",
+  "kind": "human",
+  "sex": "female",
+  "age": 48,
+  "height_cm": 162,
+  "build": "athletic",
+  "skin": "#5A3720",
+  "hair": {
+    "style": "bun",
+    "color": "#120F0D"
+  },
+  "beard": {
+    "style": "none",
+    "color": "#120F0D"
+  },
+  "headgear": {
+    "type": "none",
+    "color": "#D9A21B",
+    "accent": "#D9A21B",
+    "crest": "none",
+    "feather": false
+  },
+  "mark": {
+    "type": "none",
+    "color": "#D8B428"
+  },
+  "upper": {
+    "type": "breast_band",
+    "color": "#D8B428",
+    "accent": "#5E1F24"
+  },
+  "uttariya": {
+    "type": "left_shoulder",
+    "color": "#D8B428",
+    "border": "#5E1F24"
+  },
+  "lower": {
+    "type": "antariya_pleated",
+    "color": "#D8B428",
+    "border": "#5E1F24",
+    "pattern": "plain"
+  },
+  "girdle": {
+    "type": "plaque_girdle",
+    "color": "#D9A21B"
+  },
+  "jewellery": {
+    "metal": "#D9A21B",
+    "collar": "none",
+    "earrings": "studs",
+    "armlets": false,
+    "bracelets": "stacked",
+    "anklets": false,
+    "necklace": "beads",
+    "sacred_thread": false,
+    "garland": "none"
+  },
+  "feet": "bare",
+  "held": {
+    "right": null,
+    "left": null,
+    "back": null
+  },
+  "extras": [],
+  "pose": "stand",
+  "palette": [
+    {
+      "name": "Turmeric yellow",
+      "hex": "#D8B428"
+    },
+    {
+      "name": "Dark maroon",
+      "hex": "#5E1F24"
+    },
+    {
+      "name": "Gold",
+      "hex": "#D9A21B"
+    },
+    {
+      "name": "River pearl",
+      "hex": "#EDE8DE"
+    },
+    {
+      "name": "Dusky skin",
+      "hex": "#5A3720"
+    }
+  ],
+  "callouts": [
+    "Dusky deep-brown skin; direct, measuring gaze",
+    "Strong upright carriage, rower's arms",
+    "One silver streak at the left temple",
+    "Heavy low knot at the nape",
+    "Gold-bead necklace with one river pearl",
+    "Turmeric silk, dark-maroon and gold border",
+    "Slim gold forehead chain; red-stone ear drops",
+    "Only Kuru woman in yellow; no crown"
+  ],
+  "drift_check": "Dusky deep-brown skin, turmeric-yellow sari with dark-maroon border, river pearl at the throat. No pale skin, blue or green cloth, or crown.",
+  "tell": "Weighs people before she answers, then speaks plainly and decides.",
+  "props": [
+    "satyavati_oar"
+  ],
+  "variants": [
+    {
+      "label": "Ferry-maiden, about 17 (S1E02)",
+      "override": {
+        "age": 17,
+        "hair": {
+          "style": "braid",
+          "color": "#120F0D"
+        },
+        "uttariya": {
+          "type": "none",
+          "color": "#C9A43A",
+          "border": "#5E1F24"
+        },
+        "upper": {
+          "type": "breast_band",
+          "color": "#C9A43A",
+          "accent": "#5E1F24"
+        },
+        "lower": {
+          "type": "dhoti_short",
+          "color": "#C9A43A",
+          "border": "#5E1F24",
+          "pattern": "plain"
+        },
+        "jewellery": {
+          "metal": "#C9CDD2",
+          "collar": "none",
+          "earrings": "studs",
+          "armlets": false,
+          "bracelets": "stacked",
+          "anklets": false,
+          "necklace": "pearls",
+          "sacred_thread": false,
+          "garland": "none"
+        },
+        "girdle": {
+          "type": "none",
+          "color": "#C9A43A"
+        },
+        "held": {
+          "right": "satyavati_oar",
+          "left": null,
+          "back": null
+        },
+        "pose": "staff"
+      }
+    },
+    {
+      "label": "Departure to the forest (S1E05)",
+      "override": {
+        "upper": {
+          "type": "breast_band",
+          "color": "#E6DCC8",
+          "accent": "#D8B428"
+        },
+        "uttariya": {
+          "type": "over_head",
+          "color": "#E6DCC8",
+          "border": "#D8B428"
+        },
+        "lower": {
+          "type": "antariya_pleated",
+          "color": "#E6DCC8",
+          "border": "#D8B428",
+          "pattern": "plain"
+        },
+        "girdle": {
+          "type": "none",
+          "color": "#E6DCC8"
+        },
+        "jewellery": {
+          "metal": "#EDE8DE",
+          "collar": "none",
+          "earrings": "none",
+          "armlets": false,
+          "bracelets": "none",
+          "anklets": false,
+          "necklace": "pearls",
+          "sacred_thread": false,
+          "garland": "none"
+        }
+      }
+    }
+  ],
+  "canon_notes": [
+    "Her father, not she, sets the throne condition (B01 12292-12298)",
+    "Father is 'the chief of the fishermen', never Dasharaj",
+    "Fish smell then scent by Parashara's boon; never comic; fog only"
+  ],
+  "sources": [
+    "Ganguli B01 7465-7518 (ferry-maiden, Parashara, Gandhavati)",
+    "B01 12268-12277 (rowing passengers)",
+    "B01 11695 (Gandhakali)",
+    "B01 14975-14996 (to the forest)"
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "id": "brahma_lotus_seat",
+  "name": "Brahma's lotus seat (padma)",
+  "owners": [
+    "brahma"
+  ],
+  "type": "lotus",
+  "length_m": 1.6,
+  "palette": [
+    {
+      "name": "Lotus pink",
+      "hex": "#E8A9A0"
+    },
+    {
+      "name": "Gold edge",
+      "hex": "#E8C25A"
+    },
+    {
+      "name": "Seed pod",
+      "hex": "#D9B44A"
+    },
+    {
+      "name": "Leaf green",
+      "hex": "#5E8A4A"
+    }
+  ],
+  "params": {
+    "body": "#E8A9A0",
+    "metal": "#E8C25A",
+    "accent": "#D9B44A",
+    "ornament": "lotus"
+  },
+  "callouts": [
+    "Open pink-gold lotus, two rings of petals",
+    "Floats a hand's breadth above the floor",
+    "Petals open on arrival, fade on departure"
+  ],
+  "canon": "Dramatised: Ganguli has Vyasa order a seat brought (B01 423); 'four-faced Padmaja' (B01 3854).",
+  "sources": [
+    "Ganguli B01 423-425",
+    "Ganguli B01 3854"
+  ]
+}

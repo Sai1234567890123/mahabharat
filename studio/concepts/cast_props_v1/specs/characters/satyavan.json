@@ -1,0 +1,119 @@
+{
+  "tag": "satyavan",
+  "name": "Satyavan",
+  "title": "Prince of the hermitage, called Chitraswa",
+  "stage": "Hermitage and the fated day, S4E14 (main descriptor, storybook layer)",
+  "kind": "human",
+  "sex": "male",
+  "age": 22,
+  "height_cm": 181,
+  "build": "athletic",
+  "skin": "#A06A44",
+  "hair": {
+    "style": "top_knot",
+    "color": "#151314"
+  },
+  "beard": {
+    "style": "stubble",
+    "color": "#151314"
+  },
+  "headgear": {
+    "type": "none",
+    "color": "#9C7A52",
+    "accent": "#9C7A52",
+    "crest": "none",
+    "feather": false
+  },
+  "upper": {
+    "type": "deerskin",
+    "color": "#3A2E24",
+    "accent": "#9C7A52"
+  },
+  "uttariya": {
+    "type": "none",
+    "color": "#3A2E24",
+    "border": "#3A2E24"
+  },
+  "lower": {
+    "type": "bark_skirt",
+    "color": "#9C7A52",
+    "border": "#8A9478",
+    "pattern": "plain"
+  },
+  "girdle": {
+    "type": "rope",
+    "color": "#A08A5A"
+  },
+  "jewellery": {
+    "metal": "#B0603A",
+    "collar": "none",
+    "earrings": "none",
+    "armlets": false,
+    "bracelets": "none",
+    "anklets": false,
+    "necklace": "medallion",
+    "sacred_thread": false,
+    "garland": "none"
+  },
+  "feet": "bare",
+  "held": {
+    "right": "satyavan_axe",
+    "left": null,
+    "back": null
+  },
+  "pose": "weapon_shoulder",
+  "palette": [
+    {
+      "name": "Bark tan",
+      "hex": "#9C7A52"
+    },
+    {
+      "name": "Lichen grey-green",
+      "hex": "#8A9478"
+    },
+    {
+      "name": "Deer-skin black-tan",
+      "hex": "#3A2E24"
+    },
+    {
+      "name": "Clay terracotta",
+      "hex": "#B0603A"
+    },
+    {
+      "name": "Medium-brown skin",
+      "hex": "#A06A44"
+    }
+  ],
+  "callouts": [
+    "Iron axe, plain haft, on the right shoulder",
+    "Small terracotta clay horse on a cord",
+    "Simple top knot tied with bark",
+    "Light first beard along the jaw",
+    "Tan bark wrap over lichen grey-green cotton",
+    "Black-and-tan deer-skin over one shoulder",
+    "Woven grass fruit wallet at the hip",
+    "Prince, not sadhu: no matted locks"
+  ],
+  "drift_check": "Knot and light beard, axe on shoulder, bark and deer-skin, clay horse; calm and gentle, not a warrior pose.",
+  "tell": "Looks at what he is doing and smiles at it; in pain, presses the heel of his hand to his temple.",
+  "props": [
+    "satyavan_axe"
+  ],
+  "canon_notes": [
+    "Dies of a pain in the head, not a snakebite (B03 31224-31233)",
+    "\"Beautiful like the Moon\" is praise; skin not lightened",
+    "Death: cold desaturated grade, no corpse make-up"
+  ],
+  "sources": [
+    "Ganguli B03 30994-31014 (clay horses, Chitraswa)",
+    "Ganguli B03 31171 (axe on his shoulders)",
+    "Ganguli B03 31222-31234 (fruit, wood, head pain)"
+  ],
+  "passport": "studio/cast/satyavan/passport.md",
+  "extras": [],
+  "variants": [],
+  "mark": {
+    "type": "none",
+    "color": "#F2EFE6"
+  }
+}

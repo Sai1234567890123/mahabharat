@@ -1,0 +1,33 @@
+{
+  "id": "pratikamin_staff",
+  "name": "Pratikamin's staff of office",
+  "owners": [
+    "pratikamin"
+  ],
+  "type": "staff",
+  "length_m": 0.9,
+  "palette": [
+    {
+      "name": "Polished cane",
+      "hex": "#B89A62"
+    },
+    {
+      "name": "Brass cap",
+      "hex": "#B08D3A"
+    }
+  ],
+  "params": {
+    "wood": "#B89A62",
+    "metal": "#B08D3A",
+    "ornament": "band"
+  },
+  "callouts": [
+    "Short polished cane",
+    "Brass cap (design)",
+    "Badge of office, not a weapon"
+  ],
+  "canon": "Design; Ganguli names only 'the Pratikamin in attendance' (B02 6366-6371).",
+  "sources": [
+    "Ganguli B02 6366-6371"
+  ]
+}

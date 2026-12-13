@@ -1,0 +1,188 @@
+{
+  "tag": "jarasandha",
+  "name": "Jarasandha",
+  "title": "King of Magadha at Girivraja",
+  "stage": "Main descriptor, S2E07 suitor and S3E09 king (armoured, with the mace)",
+  "passport": "studio/cast/jarasandha/passport.md",
+  "kind": "human",
+  "sex": "male",
+  "age": 50,
+  "height_cm": 195,
+  "build": "heavy",
+  "skin": "#3E2A1E",
+  "hair": {
+    "style": "bun",
+    "color": "#3A3632"
+  },
+  "beard": {
+    "style": "short",
+    "color": "#3A3632"
+  },
+  "headgear": {
+    "type": "crown_low",
+    "color": "#34302C",
+    "crest": "none",
+    "feather": false,
+    "accent": "#5E8C74"
+  },
+  "mark": {
+    "type": "none",
+    "color": "#3E2A1E"
+  },
+  "upper": {
+    "type": "cuirass",
+    "color": "#34302C",
+    "accent": "#5E8C74"
+  },
+  "uttariya": {
+    "type": "none",
+    "color": "#6B4A30"
+  },
+  "lower": {
+    "type": "dhoti_short",
+    "color": "#6B4A30",
+    "border": "#5E8C74",
+    "pattern": "plain"
+  },
+  "girdle": {
+    "type": "plaque_girdle",
+    "color": "#4A3424"
+  },
+  "jewellery": {
+    "metal": "#5E8C74",
+    "collar": "broad",
+    "earrings": "hoops",
+    "armlets": true,
+    "bracelets": "wide",
+    "anklets": false,
+    "necklace": "none",
+    "sacred_thread": false,
+    "garland": "none"
+  },
+  "feet": "bare",
+  "held": {
+    "right": "jarasandha_gada",
+    "left": null,
+    "back": null
+  },
+  "extras": [],
+  "pose": "holds_weapon_low",
+  "palette": [
+    {
+      "name": "Blackened iron",
+      "hex": "#34302C"
+    },
+    {
+      "name": "Verdigris bronze",
+      "hex": "#5E8C74"
+    },
+    {
+      "name": "Raw umber leather",
+      "hex": "#6B4A30"
+    },
+    {
+      "name": "Very dark skin",
+      "hex": "#3E2A1E"
+    },
+    {
+      "name": "Seam tone",
+      "hex": "#5A4232"
+    }
+  ],
+  "callouts": [
+    "Faint lighter seam down the centre: skin tone only",
+    "Never a scar, stitch or wound on the seam",
+    "Squat crown of iron: ring of bull horns turned inward",
+    "Barrel chest, bull neck; broader than Bhima",
+    "Blackened iron cuirass over umber leather",
+    "Verdigris bronze accents: never gold, never copper",
+    "Pear-headed iron mace, three verdigris bands",
+    "Grizzled square beard, low heavy knot at the nape"
+  ],
+  "drift_check": "Bigger-bodied than every king but Bhima; very dark skin with the centre seam; bull-horn iron crown; iron, umber and verdigris; pear-headed mace. Any gold, a slim body, skin lighter than Bhima's, or visible stitches fails.",
+  "tell": "Stands like a mountain and does not move until he moves all at once; courteous to Brahmanas even when suspicious.",
+  "props": [
+    "jarasandha_gada",
+    "jarasandha_crown",
+    "jarasandha_bull_standard",
+    "jarasandha_car"
+  ],
+  "variants": [
+    {
+      "label": "King at his sacrifice (S3E09 sc06)",
+      "override": {
+        "upper": {
+          "type": "bare",
+          "color": "#3E2A1E",
+          "accent": "#5E8C74"
+        },
+        "mark": {
+          "type": "bindi",
+          "color": "#E2B93B"
+        },
+        "held": {
+          "right": null,
+          "left": null,
+          "back": null
+        },
+        "pose": "stand"
+      }
+    },
+    {
+      "label": "The wrestling (S3E09 sc07-08)",
+      "override": {
+        "headgear": {
+          "type": "none",
+          "color": "#000000",
+          "crest": "none",
+          "feather": false
+        },
+        "upper": {
+          "type": "bare",
+          "color": "#3E2A1E",
+          "accent": "#5E8C74"
+        },
+        "lower": {
+          "type": "loincloth",
+          "color": "#6B4A30",
+          "border": "#6B4A30",
+          "pattern": "plain"
+        },
+        "girdle": {
+          "type": "none",
+          "color": "#6B4A30"
+        },
+        "jewellery": {
+          "metal": "#5E8C74",
+          "collar": "none",
+          "earrings": "none",
+          "armlets": true,
+          "bracelets": "none",
+          "anklets": false,
+          "necklace": "none",
+          "sacred_thread": false,
+          "garland": "none"
+        },
+        "held": {
+          "right": null,
+          "left": null,
+          "back": null
+        },
+        "pose": "stand"
+      }
+    }
+  ],
+  "canon_notes": [
+    "Wrestles with bare arms, never maces (B02 2502-2503)",
+    "No grass-blade signal, no rejoining halves: broken across the knee once (B02 2590-2594); shadows only",
+    "The seam is our design, not Ganguli: keep it subtle",
+    "Passport prop name gada_jarasandha = spec id jarasandha_gada"
+  ],
+  "sources": [
+    "Ganguli B02 1976-1996 (born in two halves, joined by Jara)",
+    "Ganguli B02 2124-2131 (mace hurled to Gadavasan)",
+    "Ganguli B02 2492-2494 (takes off his crown)",
+    "Ganguli B02 2603-2610 (his car)",
+    "Ganguli B06 2780-2782 (Magadha bull standard)"
+  ]
+}

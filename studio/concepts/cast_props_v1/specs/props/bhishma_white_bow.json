@@ -1,0 +1,39 @@
+{
+  "id": "bhishma_white_bow",
+  "name": "Bhishma's white bow",
+  "owners": [
+    "bhishma"
+  ],
+  "type": "longbow",
+  "length_m": 1.9,
+  "palette": [
+    {
+      "name": "Bow white",
+      "hex": "#ECE8DE"
+    },
+    {
+      "name": "Silver bands",
+      "hex": "#C9CDD2"
+    },
+    {
+      "name": "Gold tips",
+      "hex": "#D9A21B"
+    }
+  ],
+  "params": {
+    "body": "#ECE8DE",
+    "metal": "#C9CDD2",
+    "accent": "#D9A21B",
+    "ornament": "band"
+  },
+  "callouts": [
+    "Long white bow wrapped in silver bands",
+    "Small gold tips (design)",
+    "Also carried as regent at Kashi"
+  ],
+  "canon": "\"white bow\" with white steeds (B06 11457); arms bow and sword (B06 3062).",
+  "sources": [
+    "Ganguli B06 11457",
+    "Ganguli B06 3062"
+  ]
+}

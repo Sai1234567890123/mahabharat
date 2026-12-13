@@ -1,0 +1,37 @@
+{
+  "id": "ganesha_lotus_bud",
+  "name": "Padma (closed lotus bud)",
+  "owners": [
+    "ganesha"
+  ],
+  "type": "lotus",
+  "length_m": 0.3,
+  "palette": [
+    {
+      "name": "Lotus pink",
+      "hex": "#E7A3B0"
+    },
+    {
+      "name": "Petal tip",
+      "hex": "#C9687E"
+    },
+    {
+      "name": "Stem green",
+      "hex": "#5C7A34"
+    }
+  ],
+  "params": {
+    "body": "#E7A3B0",
+    "accent": "#C9687E",
+    "wood": "#5C7A34",
+    "ornament": "lotus"
+  },
+  "callouts": [
+    "Closed pink bud on a short stem",
+    "Upper left hand (design)"
+  ],
+  "canon": "Iconographic design; Ganguli gives no description of Ganesha.",
+  "sources": [
+    "Ganguli B01 461-483 (Ganesha passage, no description)"
+  ]
+}

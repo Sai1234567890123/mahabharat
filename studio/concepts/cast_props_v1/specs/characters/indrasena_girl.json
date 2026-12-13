@@ -1,0 +1,122 @@
+{
+  "tag": "indrasena_girl",
+  "name": "Indrasena (daughter)",
+  "title": "Daughter of Nala and Damayanti",
+  "stage": "Sent to Kundina, about seven, S4E12 sc07 (main descriptor, storybook layer)",
+  "kind": "child",
+  "sex": "female",
+  "age": 7,
+  "height_cm": 118,
+  "build": "child",
+  "skin": "#A8743F",
+  "hair": {
+    "style": "braid",
+    "color": "#120E0C"
+  },
+  "beard": {
+    "style": "none",
+    "color": "#120E0C"
+  },
+  "headgear": {
+    "type": "none",
+    "color": "#C9707A",
+    "accent": "#F4F1E6",
+    "crest": "none",
+    "feather": false
+  },
+  "mark": {
+    "type": "none",
+    "color": "#000000"
+  },
+  "upper": {
+    "type": "shawl_wrap",
+    "color": "#F3C58C",
+    "accent": "#C9707A"
+  },
+  "uttariya": {
+    "type": "none",
+    "color": "#F3C58C",
+    "border": "#C9707A"
+  },
+  "lower": {
+    "type": "skirt_long",
+    "color": "#F3C58C",
+    "border": "#C9707A",
+    "pattern": "plain"
+  },
+  "girdle": {
+    "type": "none",
+    "color": "#F3C58C"
+  },
+  "jewellery": {
+    "metal": "#C9CDD2",
+    "collar": "none",
+    "earrings": "studs",
+    "armlets": false,
+    "bracelets": "none",
+    "anklets": false,
+    "necklace": "medallion",
+    "sacred_thread": false,
+    "garland": "none"
+  },
+  "feet": "bare",
+  "held": {
+    "right": null,
+    "left": null,
+    "back": null
+  },
+  "extras": [],
+  "pose": "stand",
+  "palette": [
+    {
+      "name": "Pale saffron-cream",
+      "hex": "#F3C58C"
+    },
+    {
+      "name": "Rose",
+      "hex": "#C9707A"
+    },
+    {
+      "name": "Silver",
+      "hex": "#C9CDD2"
+    },
+    {
+      "name": "Gold studs",
+      "hex": "#D9A21B"
+    }
+  ],
+  "callouts": [
+    "Her mother's large long eyes, small",
+    "One short plait, rose thread, jasmine bud",
+    "Pale saffron-cream: her mother's colour",
+    "Thin silver chain, small swan pendant",
+    "Tiny gold ear studs",
+    "No lotus mole: that is Damayanti's alone",
+    "Storybook grade always on"
+  ],
+  "drift_check": "Same size and face as Indrasena the boy; her colours are her mother's. No lotus mark on her brow.",
+  "tell": "Looks straight up at grown-ups; on Bahuka's lap she watches his face, not the room.",
+  "props": [
+    "indrasena_girl_swan_pendant"
+  ],
+  "variants": [
+    {
+      "label": "About ten, Kundina (E12-13 to 15)",
+      "override": {
+        "age": 10,
+        "height_cm": 134
+      }
+    }
+  ],
+  "canon_notes": [
+    "Both twins are named Indrasena (B03 6105-6106)",
+    "Ages are design, kept small for the lap",
+    "Never give her Damayanti's birthmark"
+  ],
+  "sources": [
+    "Ganguli B03 6105-6106",
+    "Ganguli B03 6232-6245",
+    "Ganguli B03 7806-7813"
+  ],
+  "passport": "studio/cast/indrasena_girl/passport.md"
+}

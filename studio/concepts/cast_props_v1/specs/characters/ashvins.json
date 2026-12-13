@@ -1,0 +1,124 @@
+{
+  "tag": "ashvins",
+  "name": "The Ashvins",
+  "title": "Twin physicians of the gods",
+  "stage": "Madri's summons, S1E04 (only look)",
+  "passport": "studio/cast/ashvins/passport.md",
+  "kind": "deity",
+  "sex": "male",
+  "age": 20,
+  "height_cm": 178,
+  "build": "slim",
+  "skin": "#B9805E",
+  "hair": {
+    "style": "short",
+    "color": "#15110F"
+  },
+  "beard": {
+    "style": "none",
+    "color": "#15110F"
+  },
+  "headgear": {
+    "type": "diadem",
+    "color": "#D9A21B",
+    "accent": "#D9A21B",
+    "crest": "none",
+    "feather": false
+  },
+  "mark": {
+    "type": "none",
+    "color": "#D9A21B"
+  },
+  "upper": {
+    "type": "bare",
+    "color": "#B9805E",
+    "accent": "#D9A21B"
+  },
+  "uttariya": {
+    "type": "left_shoulder",
+    "color": "#E8C07A",
+    "border": "#D9A21B"
+  },
+  "lower": {
+    "type": "dhoti_short",
+    "color": "#D9897A",
+    "border": "#E8C07A",
+    "pattern": "plain"
+  },
+  "girdle": {
+    "type": "sash",
+    "color": "#E8C07A"
+  },
+  "jewellery": {
+    "metal": "#D9A21B",
+    "collar": "thin",
+    "earrings": "hoops",
+    "armlets": true,
+    "bracelets": "none",
+    "anklets": false,
+    "necklace": "none",
+    "sacred_thread": false,
+    "garland": "none"
+  },
+  "feet": "bare",
+  "held": {
+    "right": "ashvins_honey_pot",
+    "left": null,
+    "back": null
+  },
+  "extras": [],
+  "pose": "stand",
+  "palette": [
+    {
+      "name": "Rose-bronze skin",
+      "hex": "#B9805E"
+    },
+    {
+      "name": "Dawn rose",
+      "hex": "#D9897A"
+    },
+    {
+      "name": "Pale saffron-gold",
+      "hex": "#E8C07A"
+    },
+    {
+      "name": "Gold",
+      "hex": "#D9A21B"
+    },
+    {
+      "name": "Leather",
+      "hex": "#7A5434"
+    },
+    {
+      "name": "Dawn core",
+      "hex": "#FFF0E0"
+    }
+  ],
+  "callouts": [
+    "One of a pair: identical, mirrored twins",
+    "Large round burnished gold earrings",
+    "Soft black curls to the nape, gold band",
+    "Dawn-rose short dhoti edged pale gold",
+    "Pale saffron-gold silk uttariya",
+    "Brown leather herb pouch at the waist",
+    "Little lidded gold honey pot",
+    "Human heads only; no horses, wings, weapons"
+  ],
+  "drift_check": "Two figures, identical faces, identical mirrored costumes, round burnished earrings, rose and pale gold dress, herb pouches. No horse heads, no wings, no weapons.",
+  "tell": "They move in unison, half a beat apart at most; they smile at the same moment.",
+  "props": [
+    "ashvins_honey_pot"
+  ],
+  "variants": [],
+  "canon_notes": [
+    "Not horse-headed: young, surpassingly beautiful (B03 13180-13183)",
+    "The two are a matched pair, never different-looking",
+    "Mirror rule: pouch and pot on the outer hip of each twin",
+    "Dawn light around them, never a glow on skin"
+  ],
+  "sources": [
+    "Ganguli B01 2054-2160 (physicians, Upamanyu)",
+    "Ganguli B01 14644-14654 (Madri)",
+    "Ganguli B03 13176-13190 (burnished earrings, same appearance)"
+  ]
+}

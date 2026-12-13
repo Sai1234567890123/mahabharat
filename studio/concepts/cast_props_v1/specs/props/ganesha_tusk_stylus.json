@@ -1,0 +1,37 @@
+{
+  "id": "ganesha_tusk_stylus",
+  "name": "Danta-lekhani (the tusk stylus)",
+  "owners": [
+    "ganesha"
+  ],
+  "type": "staff",
+  "length_m": 0.14,
+  "palette": [
+    {
+      "name": "Ivory",
+      "hex": "#EFE6D2"
+    },
+    {
+      "name": "Worn point",
+      "hex": "#D8CBB0"
+    },
+    {
+      "name": "Break edge",
+      "hex": "#C9BC9E"
+    }
+  ],
+  "params": {
+    "body": "#EFE6D2",
+    "accent": "#D8CBB0",
+    "ornament": "none"
+  },
+  "callouts": [
+    "About 14 cm of ivory: half the right tusk",
+    "Jagged break end worn to a writing point",
+    "Held in the lower right hand from S09"
+  ],
+  "canon": "Added beat, not in Ganguli (kept by sai's decision 2026-11-26); Ganguli's 'pen' is B01 471-472.",
+  "sources": [
+    "Ganguli B01 471-472 (the pen must not cease)"
+  ]
+}

@@ -1,0 +1,113 @@
+{
+  "tag": "jimuta",
+  "name": "Jimuta",
+  "title": "Champion wrestler at Virata's festival",
+  "stage": "The bout, S4E15 sc03 (one shot)",
+  "kind": "human",
+  "sex": "male",
+  "age": 35,
+  "height_cm": 205,
+  "build": "giant",
+  "skin": "#4A2C1C",
+  "hair": {
+    "style": "shaved_tuft",
+    "color": "#151314"
+  },
+  "beard": {
+    "style": "short",
+    "color": "#151314"
+  },
+  "headgear": {
+    "type": "none",
+    "color": "#151314",
+    "accent": "#151314",
+    "crest": "none",
+    "feather": false
+  },
+  "upper": {
+    "type": "bare",
+    "color": "#4A2C1C",
+    "accent": "#45474B"
+  },
+  "uttariya": {
+    "type": "none",
+    "color": "#C79A2E",
+    "border": "#C79A2E"
+  },
+  "lower": {
+    "type": "loincloth",
+    "color": "#C79A2E",
+    "border": "#C79A2E",
+    "pattern": "plain"
+  },
+  "girdle": {
+    "type": "rope",
+    "color": "#7A2A22"
+  },
+  "jewellery": {
+    "metal": "#45474B",
+    "collar": "none",
+    "earrings": "none",
+    "armlets": true,
+    "bracelets": "none",
+    "anklets": false,
+    "necklace": "none",
+    "sacred_thread": false,
+    "garland": "none"
+  },
+  "feet": "bare",
+  "held": {
+    "right": null,
+    "left": null,
+    "back": null
+  },
+  "pose": "stand",
+  "palette": [
+    {
+      "name": "Turmeric yellow",
+      "hex": "#C79A2E"
+    },
+    {
+      "name": "Dark red cord",
+      "hex": "#7A2A22"
+    },
+    {
+      "name": "Iron",
+      "hex": "#45474B"
+    },
+    {
+      "name": "Arena sand",
+      "hex": "#D9C49A"
+    },
+    {
+      "name": "Very dark skin",
+      "hex": "#4A2C1C"
+    }
+  ],
+  "callouts": [
+    "Colossal: Bhima's height, heavier belly and thighs",
+    "Shaved head, short black tuft at the crown",
+    "Short thick black beard, cauliflower ears",
+    "Turmeric-yellow langot, dark red waist cord",
+    "Heavy iron bands on both upper arms",
+    "Oil sheen is specular only, never glow",
+    "Yellow against Vallava's black"
+  ],
+  "drift_check": "Yellow langot against Bhima-Vallava's black; shaved head with tuft; iron arm bands; very dark oiled skin.",
+  "tell": "Towers over the other athletes and challenges them all.",
+  "props": [],
+  "canon_notes": [
+    "He dies in Ganguli (B04 1124-1127); we cut on the throw, no body on screen"
+  ],
+  "sources": [
+    "Ganguli B04 1065-1088 (huge bodies, lion necks, like Vritra)",
+    "Ganguli B04 1118-1127 (whirled a hundred times)"
+  ],
+  "passport": "studio/cast/jimuta/passport.md",
+  "extras": [],
+  "variants": [],
+  "mark": {
+    "type": "none",
+    "color": "#F2EFE6"
+  }
+}

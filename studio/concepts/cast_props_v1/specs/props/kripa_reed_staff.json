@@ -1,0 +1,35 @@
+{
+  "id": "kripa_reed_staff",
+  "name": "Kripa's reed-cane staff",
+  "owners": [
+    "kripa"
+  ],
+  "type": "staff",
+  "length_m": 1.85,
+  "palette": [
+    {
+      "name": "Dark reed-cane",
+      "hex": "#5E4E34"
+    },
+    {
+      "name": "Node rings",
+      "hex": "#7A6A48"
+    }
+  ],
+  "params": {
+    "body": "#5E4E34",
+    "wood": "#5E4E34",
+    "accent": "#7A6A48",
+    "ornament": "rings"
+  },
+  "callouts": [
+    "Tall plain staff, above his shoulder",
+    "Dark reed-cane with visible nodes",
+    "Reed motif: born in a clump of heath (design)"
+  ],
+  "canon": "Design; E05-13-03 'with a staff'. Reed motif from his birth in a clump of heath (B01 15288-15290).",
+  "sources": [
+    "Ganguli B01 15288-15290",
+    "studio/cast/kripa/passport.md"
+  ]
+}

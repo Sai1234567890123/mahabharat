@@ -1,0 +1,41 @@
+{
+  "id": "nakula_sharabha_standard",
+  "name": "Nakula's Sharabha standard",
+  "owners": [
+    "nakula"
+  ],
+  "type": "banner",
+  "length_m": 6.0,
+  "palette": [
+    {
+      "name": "Gold back",
+      "hex": "#D9A21B"
+    },
+    {
+      "name": "Silver-grey beast",
+      "hex": "#B8BCC2"
+    },
+    {
+      "name": "Celadon cloth",
+      "hex": "#A9CDB0"
+    }
+  ],
+  "params": {
+    "metal": "#D9A21B",
+    "body": "#B8BCC2",
+    "cloth": "#A9CDB0",
+    "ornament": "gems",
+    "emblem": "lion"
+  },
+  "callouts": [
+    "Sharabha: mythic beast stronger than a lion",
+    "Its back made of gold",
+    "Lion emblem stands in; draw eight legs if able",
+    "Kamboja steeds with green parrot feathers"
+  ],
+  "canon": "Standard bearing a Sharabha with its back made of gold (B07 4085-4087).",
+  "sources": [
+    "Ganguli B07 4085-4087",
+    "Ganguli B07 3933-3935"
+  ]
+}

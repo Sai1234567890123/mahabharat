@@ -1,0 +1,133 @@
+{
+  "tag": "hidimbi",
+  "name": "Hidimbi",
+  "title": "Rakshasi of the forest, mother of Ghatotkacha",
+  "stage": "Human form in the glade, S2E06 sc12-13 (main descriptor)",
+  "passport": "studio/cast/hidimbi/passport.md",
+  "kind": "rakshasa",
+  "sex": "female",
+  "age": 25,
+  "height_cm": 178,
+  "build": "athletic",
+  "skin": "#4D3A33",
+  "hair": {
+    "style": "long_loose",
+    "color": "#151820"
+  },
+  "beard": {
+    "style": "none",
+    "color": "#151820"
+  },
+  "headgear": {
+    "type": "flower_wreath",
+    "color": "#F2EEDC",
+    "accent": "#B0201E",
+    "crest": "none",
+    "feather": false
+  },
+  "mark": {
+    "type": "none",
+    "color": "#B0201E"
+  },
+  "upper": {
+    "type": "breast_band",
+    "color": "#3F5A2E",
+    "accent": "#E8DFCB"
+  },
+  "uttariya": {
+    "type": "none",
+    "color": "#3F5A2E",
+    "border": "#E8DFCB"
+  },
+  "lower": {
+    "type": "skirt_long",
+    "color": "#3F5A2E",
+    "border": "#E8DFCB",
+    "pattern": "plain"
+  },
+  "girdle": {
+    "type": "gold_belt",
+    "color": "#C9A13B"
+  },
+  "jewellery": {
+    "metal": "#C9A13B",
+    "collar": "broad",
+    "earrings": "none",
+    "armlets": true,
+    "bracelets": "stacked",
+    "anklets": false,
+    "necklace": "none",
+    "sacred_thread": false,
+    "garland": "none"
+  },
+  "feet": "bare",
+  "held": {
+    "right": null,
+    "left": null,
+    "back": null
+  },
+  "extras": [],
+  "pose": "stand",
+  "palette": [
+    {
+      "name": "Deep moss green",
+      "hex": "#3F5A2E"
+    },
+    {
+      "name": "Forest gold",
+      "hex": "#C9A13B"
+    },
+    {
+      "name": "Red seed",
+      "hex": "#B0201E"
+    },
+    {
+      "name": "Bone white",
+      "hex": "#E8DFCB"
+    },
+    {
+      "name": "Blue-black hair",
+      "hex": "#151820"
+    }
+  ],
+  "callouts": [
+    "Chosen human form: tall, strong, graceful",
+    "Dusky skin, faint blue-grey sheen in shadow",
+    "Faint amber ring round the iris",
+    "Ears gently pointed at the tips (subtle)",
+    "Blue-black hair to the waist, sal flowers, red seeds",
+    "Moss-green bark-silk drape, bone-white edge",
+    "Forest-gold collar, arm bands, spiral wrist coils",
+    "Gold and red-seed waist chain; bare feet"
+  ],
+  "drift_check": "Tall, dusky, loose blue-black hair with sal flowers, moss green and forest gold, a hint of pointed ears and amber ring. No fangs, horns, red hair, ogre skin, elf costume or stitching.",
+  "tell": "Slow gliding walk and a long look; kneels with joined palms to Kunti, not to Bhima.",
+  "props": [],
+  "variants": [
+    {
+      "label": "Mother at the birth (S2E06 sc13)",
+      "override": {
+        "jewellery": {
+          "metal": "#C9A13B",
+          "collar": "broad",
+          "earrings": "none",
+          "armlets": true,
+          "bracelets": "stacked",
+          "anklets": false,
+          "necklace": "none",
+          "sacred_thread": false,
+          "garland": "flowers"
+        }
+      }
+    }
+  ],
+  "canon_notes": [
+    "Not the goddess Hidimba of Manali (later regional cult)",
+    "With Bhima by day, back by night; she leaves by choice (B01 18092-18146)",
+    "True form only as a silhouette; Ganguli describes only her brother's"
+  ],
+  "sources": [
+    "Ganguli B01 17772-17775 (excellent human form, celestial ornaments)",
+    "Ganguli B01 18118-18121 (handsomest form, speed of mind)"
+  ]
+}

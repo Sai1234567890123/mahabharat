@@ -1,0 +1,39 @@
+{
+  "id": "gate_guardian_trident",
+  "name": "Guardian's uplifted trident",
+  "owners": [
+    "gate_guardian"
+  ],
+  "type": "trident",
+  "length_m": 7.0,
+  "palette": [
+    {
+      "name": "Dark iron",
+      "hex": "#3A3634"
+    },
+    {
+      "name": "Flame-lit edge",
+      "hex": "#E8562A"
+    },
+    {
+      "name": "Haft umber",
+      "hex": "#4A3A32"
+    }
+  ],
+  "params": {
+    "body": "#3A3634",
+    "metal": "#3A3634",
+    "accent": "#E8562A",
+    "wood": "#4A3A32",
+    "ornament": "none"
+  },
+  "callouts": [
+    "One of 'many kinds of uplifted weapons'",
+    "Plain dark iron, lit only by his flames",
+    "Also axe, bow, club, noose, discus (design)"
+  ],
+  "canon": "'Many kinds of uplifted weapons' in long, massive arms (B10 627-628); the kinds are design.",
+  "sources": [
+    "Ganguli B10 627-628"
+  ]
+}

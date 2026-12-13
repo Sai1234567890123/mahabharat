@@ -1,0 +1,121 @@
+{
+  "tag": "devavrata",
+  "name": "Devavrata",
+  "title": "Son of Ganga, later Bhishma",
+  "stage": "Youth at the river and the vow, S1E02 (main descriptor)",
+  "passport": "studio/cast/devavrata/passport.md",
+  "kind": "human",
+  "sex": "male",
+  "age": 18,
+  "height_cm": 188,
+  "build": "athletic",
+  "skin": "#9E6842",
+  "hair": {
+    "style": "top_knot",
+    "color": "#151314"
+  },
+  "beard": {
+    "style": "none",
+    "color": "#151314"
+  },
+  "headgear": {
+    "type": "diadem",
+    "color": "#D9A21B",
+    "accent": "#F2EFE6",
+    "crest": "none",
+    "feather": false
+  },
+  "mark": {
+    "type": "none",
+    "color": "#F2EFE6"
+  },
+  "upper": {
+    "type": "bare",
+    "color": "#F2EFE6",
+    "accent": "#7FC8C0"
+  },
+  "uttariya": {
+    "type": "left_shoulder",
+    "color": "#F2EFE6",
+    "border": "#F2EFE6"
+  },
+  "lower": {
+    "type": "dhoti_long",
+    "color": "#F2EFE6",
+    "border": "#7FC8C0",
+    "pattern": "plain"
+  },
+  "girdle": {
+    "type": "sash",
+    "color": "#F2EFE6"
+  },
+  "jewellery": {
+    "metal": "#D9A21B",
+    "collar": "thin",
+    "earrings": "studs",
+    "armlets": true,
+    "bracelets": "none",
+    "anklets": false,
+    "necklace": "none",
+    "sacred_thread": false,
+    "garland": "none"
+  },
+  "feet": "bare",
+  "held": {
+    "right": null,
+    "left": "devavrata_black_bow",
+    "back": null
+  },
+  "extras": [
+    "quiver"
+  ],
+  "pose": "holds_weapon_low",
+  "palette": [
+    {
+      "name": "White",
+      "hex": "#F2EFE6"
+    },
+    {
+      "name": "Aquamarine",
+      "hex": "#7FC8C0"
+    },
+    {
+      "name": "Gold",
+      "hex": "#D9A21B"
+    },
+    {
+      "name": "Bow black",
+      "hex": "#1E1C1A"
+    },
+    {
+      "name": "Silver bands",
+      "hex": "#C9CDD2"
+    }
+  ],
+  "callouts": [
+    "High warrior's knot, white cord and thin gold band",
+    "Clean-shaven: no beard ever",
+    "Aquamarine border on white: Ganga's colour",
+    "Only aquamarine on any Kuru man",
+    "Uttariya crossed over chest, tied at left hip",
+    "Leather bracer on the left forearm",
+    "Tall black bow with silver bands; white fletching",
+    "Shares Bhishma's face, younger"
+  ],
+  "drift_check": "Clean-shaven, high knot, white dhoti with an aquamarine border, black-and-silver bow. No crown, beard or white hair.",
+  "tell": "Watches before he speaks; when he decides he answers at once, to the whole court.",
+  "props": [
+    "devavrata_black_bow"
+  ],
+  "variants": [],
+  "canon_notes": [
+    "Vow in the fisher chief's court, not on the Ganga bank (B01 12346-12348)",
+    "Fisher chief never named; no 'Dasharaj'",
+    "River check: celestial weapon, no arrow dam; dramatised",
+    "One age only (youth), Ganga's arm round his shoulders"
+  ],
+  "sources": [
+    "Ganguli B01 12209-12257 (youth, mighty bowman, checks the river)",
+    "Ganguli B01 12393-12411 (the vow, the chariot)"
+  ]
+}

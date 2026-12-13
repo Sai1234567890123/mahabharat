@@ -1,0 +1,208 @@
+{
+  "tag": "kunti",
+  "passport": "studio/cast/kunti/passport.md",
+  "name": "Kunti (Pritha)",
+  "title": "Queen-mother of the Pandavas",
+  "stage": "Widow and queen-mother, S1E05 to S7E24 (main descriptor)",
+  "kind": "human",
+  "sex": "female",
+  "age": 55,
+  "height_cm": 163,
+  "build": "slim",
+  "skin": "#B07A4C",
+  "hair": {
+    "style": "bun",
+    "color": "#2A2420"
+  },
+  "beard": {
+    "style": "none",
+    "color": "#2A2420"
+  },
+  "headgear": {
+    "type": "veil",
+    "color": "#E6DCC8",
+    "accent": "#D9685A",
+    "crest": "none",
+    "feather": false
+  },
+  "mark": {
+    "type": "none",
+    "color": "#B07A4C"
+  },
+  "upper": {
+    "type": "shawl_wrap",
+    "color": "#E6DCC8",
+    "accent": "#D9685A"
+  },
+  "uttariya": {
+    "type": "over_head",
+    "color": "#E6DCC8",
+    "border": "#D9685A"
+  },
+  "lower": {
+    "type": "antariya_pleated",
+    "color": "#E6DCC8",
+    "border": "#D9685A",
+    "pattern": "plain"
+  },
+  "girdle": {
+    "type": "sash",
+    "color": "#E6DCC8"
+  },
+  "jewellery": {
+    "metal": "#D9A21B",
+    "collar": "thin",
+    "earrings": "studs",
+    "armlets": false,
+    "bracelets": "thin",
+    "anklets": false,
+    "necklace": "none",
+    "sacred_thread": false,
+    "garland": "none"
+  },
+  "feet": "bare",
+  "held": {
+    "right": null,
+    "left": null,
+    "back": null
+  },
+  "extras": [],
+  "pose": "stand",
+  "palette": [
+    {
+      "name": "Coral",
+      "hex": "#D9685A"
+    },
+    {
+      "name": "Undyed cotton",
+      "hex": "#E6DCC8"
+    },
+    {
+      "name": "Gold (small)",
+      "hex": "#D9A21B"
+    },
+    {
+      "name": "Skin",
+      "hex": "#B07A4C"
+    },
+    {
+      "name": "Hair, grey temples",
+      "hex": "#2A2420"
+    }
+  ],
+  "callouts": [
+    "Undyed cotton sari, narrow coral-red border",
+    "Sari end over the head, held at the chest",
+    "Grey at the temples, plain low knot",
+    "No forehead ornament, no crown",
+    "Small gold studs, one thin chain, plain bangles",
+    "Coral is hers: cool and pinkish, never orange",
+    "Small and upright beside tall sons"
+  ],
+  "drift_check": "Coral and undyed cotton (widow) or coral silk (maiden), large black eyes, no crown. Saffron or orange cloth, white widow cloth without the coral border, or a gold crown in the widow years means a failed shot.",
+  "tell": "Looks down and to the left before she speaks of anything she hides; stands in Karna's shadow at the Ganga.",
+  "props": [
+    "kunti_wicker_box",
+    "kunti_nuptial_garland"
+  ],
+  "variants": [
+    {
+      "label": "Young queen (S1E04)",
+      "override": {
+        "hair": {
+          "style": "bun",
+          "color": "#16110E"
+        },
+        "headgear": {
+          "type": "diadem",
+          "color": "#D9A21B",
+          "accent": "#D9685A",
+          "crest": "none",
+          "feather": false
+        },
+        "upper": {
+          "type": "shawl_wrap",
+          "color": "#D9685A",
+          "accent": "#D9A21B"
+        },
+        "uttariya": {
+          "type": "left_shoulder",
+          "color": "#D9685A",
+          "border": "#D9A21B"
+        },
+        "lower": {
+          "type": "antariya_pleated",
+          "color": "#D9685A",
+          "border": "#D9A21B",
+          "pattern": "plain"
+        },
+        "jewellery": {
+          "metal": "#D9A21B",
+          "collar": "none",
+          "earrings": "hoops",
+          "armlets": true,
+          "bracelets": "thin",
+          "anklets": false,
+          "necklace": "beads",
+          "sacred_thread": false,
+          "garland": "none"
+        }
+      }
+    },
+    {
+      "label": "Pritha, maiden (S1E04)",
+      "override": {
+        "hair": {
+          "style": "braid",
+          "color": "#16110E"
+        },
+        "headgear": {
+          "type": "diadem",
+          "color": "#D9A21B",
+          "accent": "#D9685A",
+          "crest": "none",
+          "feather": false
+        },
+        "upper": {
+          "type": "shawl_wrap",
+          "color": "#D9685A",
+          "accent": "#D9A21B"
+        },
+        "uttariya": {
+          "type": "left_shoulder",
+          "color": "#D9685A",
+          "border": "#D9A21B"
+        },
+        "lower": {
+          "type": "antariya_pleated",
+          "color": "#D9685A",
+          "border": "#D9A21B",
+          "pattern": "plain"
+        },
+        "jewellery": {
+          "metal": "#D9A21B",
+          "collar": "none",
+          "earrings": "hoops",
+          "armlets": false,
+          "bracelets": "thin",
+          "anklets": false,
+          "necklace": "beads",
+          "sacred_thread": false,
+          "garland": "none"
+        }
+      }
+    }
+  ],
+  "canon_notes": [
+    "Karna set afloat on the Aswa at night with her nurse, not the Ganga",
+    "Widow white is not canon; undyed cotton with coral is design",
+    "Reveals Karna at the water rites, not over his body on day 17"
+  ],
+  "sources": [
+    "Ganguli B01 13312-13336 (Pritha, the mantra, 'black-eyed girl')",
+    "Ganguli B03 32317-32322 (the waxed wicker box)",
+    "Ganguli B01 13418 (nuptial garland)",
+    "Ganguli B05 17313-17330 (Karna's shadow at the Ganga)",
+    "research/costume_textiles_jewellery.md rules 1-2 (unstitched antariya and uttariya)"
+  ]
+}

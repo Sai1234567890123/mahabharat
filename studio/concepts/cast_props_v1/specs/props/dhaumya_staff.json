@@ -1,0 +1,37 @@
+{
+  "id": "dhaumya_staff",
+  "name": "Dhaumya's staff",
+  "owners": [
+    "dhaumya"
+  ],
+  "type": "staff",
+  "length_m": 1.6,
+  "palette": [
+    {
+      "name": "Wood",
+      "hex": "#7A5A3A"
+    },
+    {
+      "name": "Kusa straw",
+      "hex": "#C9B46A"
+    }
+  ],
+  "params": {
+    "body": "#7A5A3A",
+    "wood": "#7A5A3A",
+    "accent": "#C9B46A",
+    "ornament": "none",
+    "metal": "#5E4430"
+  },
+  "callouts": [
+    "Plain wooden staff, no metal fittings",
+    "Wooden knob and foot, same wood darker",
+    "A wrap of kusa straw at the grip (design)",
+    "Raised in E13-12-04"
+  ],
+  "canon": "Design; E13-12-04 'raised staff'. Kusa grass in hand is canon (B02 7822-7824).",
+  "sources": [
+    "Ganguli B02 7822-7824",
+    "Shot E13-12-04"
+  ]
+}

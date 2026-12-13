@@ -1,0 +1,116 @@
+{
+  "tag": "sudeva",
+  "name": "Sudeva",
+  "title": "Brahmana of Vidarbha (storybook)",
+  "stage": "Chedi palace and Ayodhya, S4E12 sc11 (main descriptor)",
+  "passport": "studio/cast/sudeva/passport.md",
+  "kind": "human",
+  "sex": "male",
+  "age": 35,
+  "height_cm": 170,
+  "build": "slim",
+  "skin": "#9A6A48",
+  "hair": {
+    "style": "shaved_tuft",
+    "color": "#161210"
+  },
+  "beard": {
+    "style": "short",
+    "color": "#161210"
+  },
+  "headgear": {
+    "type": "none",
+    "color": "#EEE9DC",
+    "accent": "#5E5A34",
+    "crest": "none",
+    "feather": false
+  },
+  "mark": {
+    "type": "tripundra",
+    "color": "#E3CFA4"
+  },
+  "upper": {
+    "type": "bare",
+    "color": "#EEE9DC",
+    "accent": "#5E5A34"
+  },
+  "uttariya": {
+    "type": "both_shoulders",
+    "color": "#B39B6A",
+    "border": "#5E5A34"
+  },
+  "lower": {
+    "type": "dhoti_short",
+    "color": "#EEE9DC",
+    "border": "#EEE9DC",
+    "pattern": "plain"
+  },
+  "girdle": {
+    "type": "rope",
+    "color": "#B39B6A"
+  },
+  "jewellery": {
+    "metal": "#B39B6A",
+    "collar": "none",
+    "earrings": "none",
+    "armlets": false,
+    "bracelets": "none",
+    "anklets": false,
+    "necklace": "none",
+    "sacred_thread": true,
+    "garland": "none"
+  },
+  "feet": "bare",
+  "held": {
+    "right": "sudeva_bamboo_staff",
+    "left": null,
+    "back": null
+  },
+  "extras": [],
+  "pose": "staff",
+  "palette": [
+    {
+      "name": "White cotton",
+      "hex": "#EEE9DC"
+    },
+    {
+      "name": "Dun shawl",
+      "hex": "#B39B6A"
+    },
+    {
+      "name": "Dark olive border",
+      "hex": "#5E5A34"
+    },
+    {
+      "name": "Sandal paste",
+      "hex": "#E3CFA4"
+    },
+    {
+      "name": "Skin, warm medium brown",
+      "hex": "#9A6A48"
+    }
+  ],
+  "callouts": [
+    "Short neat black beard; tuft at the crown",
+    "Three pale sandal-paste lines; sacred thread",
+    "Dun travelling shawl, dark olive border",
+    "White dhoti tied high for walking",
+    "Palm-leaf bundle tied at the waist",
+    "Bamboo staff: a man of the road"
+  ],
+  "drift_check": "Brahmana of the road: no gold, no silk, no matted locks; beard short and neat.",
+  "tell": "Points with an open hand at what he sees, never touching.",
+  "props": [
+    "sudeva_bamboo_staff"
+  ],
+  "variants": [],
+  "canon_notes": [
+    "Sudeva, not Parnada, carries the second-swayamvara message (B03 7368-7375)",
+    "Storybook grade always on"
+  ],
+  "sources": [
+    "Ganguli B03 7101-7122 (finds Damayanti)",
+    "Ganguli B03 7166-7168, 7214-7216 (the lotus mole)",
+    "Ganguli B03 7348-7407 (to Ayodhya)"
+  ]
+}

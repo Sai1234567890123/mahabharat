@@ -1,0 +1,39 @@
+{
+  "id": "satyaki_bow",
+  "name": "Satyaki's bow",
+  "owners": [
+    "satyaki"
+  ],
+  "type": "bow",
+  "length_m": 1.8,
+  "palette": [
+    {
+      "name": "Dark horn and wood",
+      "hex": "#2E2520"
+    },
+    {
+      "name": "Lion gold bands",
+      "hex": "#C9963A"
+    },
+    {
+      "name": "Ivory string",
+      "hex": "#EFE9DA"
+    }
+  ],
+  "params": {
+    "body": "#2E2520",
+    "wood": "#2E2520",
+    "metal": "#C9963A",
+    "accent": "#EFE9DA",
+    "ornament": "band"
+  },
+  "callouts": [
+    "Long dark horn-and-wood bow",
+    "Gold bands at grip and tips",
+    "Carried on the shoulder with arrows"
+  ],
+  "canon": "'Taking upon his shoulders his bow with arrows ... cased in armour and decked in ornaments' (B07 13913-13915); form is design.",
+  "sources": [
+    "Ganguli B07 13913-13915"
+  ]
+}

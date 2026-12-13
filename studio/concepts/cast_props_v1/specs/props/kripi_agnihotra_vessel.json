@@ -1,0 +1,38 @@
+{
+  "id": "kripi_agnihotra_vessel",
+  "name": "Kripi's Agnihotra fire vessel",
+  "owners": [
+    "kripi"
+  ],
+  "type": "vessel",
+  "length_m": 0.3,
+  "palette": [
+    {
+      "name": "Clay",
+      "hex": "#9A5A3A"
+    },
+    {
+      "name": "Soot",
+      "hex": "#2A2420"
+    },
+    {
+      "name": "Ember",
+      "hex": "#E0592A"
+    }
+  ],
+  "params": {
+    "body": "#9A5A3A",
+    "accent": "#E0592A",
+    "metal": "#2A2420",
+    "ornament": "none"
+  },
+  "callouts": [
+    "Plain clay fire vessel",
+    "Kept in the thatched hut",
+    "Staging prop"
+  ],
+  "canon": "'Ever engaged in virtuous acts and the Agnihotra' (B01 15383-15388).",
+  "sources": [
+    "Ganguli B01 15383-15388"
+  ]
+}

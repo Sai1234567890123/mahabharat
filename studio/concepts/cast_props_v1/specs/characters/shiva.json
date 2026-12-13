@@ -1,0 +1,131 @@
+{
+  "tag": "shiva",
+  "name": "Shiva",
+  "title": "Mahadeva, wielder of the Pinaka (own form)",
+  "stage": "Own form, S4E11 sc13 and S4E13 sc15 (main descriptor)",
+  "passport": "studio/cast/shiva/passport.md",
+  "kind": "deity",
+  "sex": "male",
+  "age": 30,
+  "height_cm": 228,
+  "build": "giant",
+  "skin": "#D3CEC4",
+  "hair": {
+    "style": "jata",
+    "color": "#6B3A24"
+  },
+  "beard": {
+    "style": "none",
+    "color": "#6B3A24"
+  },
+  "headgear": {
+    "type": "jata_crescent",
+    "color": "#6B3A24",
+    "accent": "#E6E8EC",
+    "crest": "crescent",
+    "feather": false
+  },
+  "mark": {
+    "type": "none",
+    "color": "#D3CEC4"
+  },
+  "upper": {
+    "type": "bare",
+    "color": "#D3CEC4",
+    "accent": "#2A3250"
+  },
+  "uttariya": {
+    "type": "none",
+    "color": "#C27A2C",
+    "border": "#C27A2C"
+  },
+  "lower": {
+    "type": "tiger_skin",
+    "color": "#C27A2C",
+    "border": "#1C1A18",
+    "pattern": "stripes"
+  },
+  "girdle": {
+    "type": "rope",
+    "color": "#5A4030"
+  },
+  "jewellery": {
+    "metal": "#D9A21B",
+    "collar": "none",
+    "earrings": "none",
+    "armlets": true,
+    "bracelets": "none",
+    "anklets": false,
+    "necklace": "rudraksha",
+    "sacred_thread": true,
+    "garland": "none"
+  },
+  "feet": "bare",
+  "held": {
+    "right": "shiva_trishula",
+    "left": null,
+    "back": "shiva_pinaka"
+  },
+  "extras": [
+    "third_eye",
+    "crescent_moon",
+    "ash_body"
+  ],
+  "pose": "holds_weapon_low",
+  "palette": [
+    {
+      "name": "Ash skin",
+      "hex": "#D3CEC4"
+    },
+    {
+      "name": "Matted locks",
+      "hex": "#6B3A24"
+    },
+    {
+      "name": "Tiger skin",
+      "hex": "#C27A2C"
+    },
+    {
+      "name": "Throat band",
+      "hex": "#2A3250"
+    },
+    {
+      "name": "Silver moon",
+      "hex": "#E6E8EC"
+    },
+    {
+      "name": "Gold armlets",
+      "hex": "#D9A21B"
+    }
+  ],
+  "callouts": [
+    "Ash-pale skin: never blue, never gold",
+    "Blue only in a narrow band round the throat",
+    "Third eye upright mid-forehead, closed",
+    "Silver crescent above the left temple",
+    "Tallest hair mass in the cast: matted locks",
+    "Slim dark grey snake as his sacred thread",
+    "Tiger skin tied at the hip; gold armlets",
+    "Splendour around him, never a glow on skin"
+  ],
+  "drift_check": "Ash-pale skin, blue only at the throat, closed third eye, crescent above left temple, tiger skin, snake thread, trident and Pinaka; no damaru, no Ganga jet, no tripundra.",
+  "tell": "Stillness and very slow speech; when pleased his half-closed eyes open fully, once.",
+  "props": [
+    "shiva_pinaka",
+    "shiva_trishula",
+    "shiva_bull_banner"
+  ],
+  "variants": [],
+  "canon_notes": [
+    "Blue throat, not blue skin (B03 4424; B13 2131-2132)",
+    "Jayadratha's boon: only four brothers, once, Arjuna excepted (B03 28683-28690)",
+    "Arjuna never wounds him; he stands 'unwounded, immovable' (B03 4334-4335)",
+    "Tripundra stripes omitted: ash-pale skin carries the ash"
+  ],
+  "sources": [
+    "Ganguli B03 4424-4425 (blue throat, matted locks, three eyes)",
+    "Ganguli B07 27425-27434 (Pinaka, trident, moon, tiger-skin, snakes)",
+    "Ganguli B13 2130-2132 (smeared with ashes)",
+    "Ganguli B03 4545-4546 (bull for his sign)"
+  ]
+}

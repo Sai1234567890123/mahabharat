@@ -1,0 +1,113 @@
+{
+  "tag": "kali",
+  "name": "Kali",
+  "title": "Spirit of strife and the dark age (not the goddess Kali)",
+  "stage": "Too late for the swayamvara, S4E12 (storybook)",
+  "passport": "studio/cast/kali/passport.md",
+  "kind": "celestial",
+  "sex": "male",
+  "age": 40,
+  "height_cm": 190,
+  "build": "slim",
+  "skin": "#1E1A1C",
+  "hair": {
+    "style": "long_loose",
+    "color": "#0E0C0D"
+  },
+  "beard": {
+    "style": "none",
+    "color": "#0E0C0D"
+  },
+  "headgear": {
+    "type": "none",
+    "color": "#1E1A1C",
+    "accent": "#4A4648",
+    "crest": "none",
+    "feather": false
+  },
+  "mark": {
+    "type": "none",
+    "color": "#4A4648"
+  },
+  "upper": {
+    "type": "bare",
+    "color": "#1A1718",
+    "accent": "#4A4648"
+  },
+  "uttariya": {
+    "type": "none",
+    "color": "#1A1718",
+    "border": "#4A4648"
+  },
+  "lower": {
+    "type": "dhoti_short",
+    "color": "#1A1718",
+    "border": "#4A4648",
+    "pattern": "plain"
+  },
+  "girdle": {
+    "type": "none",
+    "color": "#4A4648"
+  },
+  "jewellery": {
+    "metal": "#4A4648",
+    "collar": "none",
+    "earrings": "none",
+    "armlets": false,
+    "bracelets": "none",
+    "anklets": false,
+    "necklace": "none",
+    "sacred_thread": false,
+    "garland": "none"
+  },
+  "feet": "bare",
+  "held": {
+    "right": null,
+    "left": null,
+    "back": null
+  },
+  "extras": [],
+  "pose": "stand",
+  "palette": [
+    {
+      "name": "Ash black",
+      "hex": "#1E1A1C"
+    },
+    {
+      "name": "Ember (eyes only)",
+      "hex": "#E0592A"
+    },
+    {
+      "name": "Smoke grey",
+      "hex": "#4A4648"
+    },
+    {
+      "name": "Poison vapour",
+      "hex": "#24332A"
+    }
+  ],
+  "callouts": [
+    "Human shape: tall, very lean, long limbs",
+    "Dull ash-black skin, no shine",
+    "Ember-orange eyes: only warm light",
+    "Hair and hem dissolve into drifting smoke",
+    "Ragged knee-length soot-black wrap",
+    "No jewellery; feet leave no print",
+    "No horns, fangs, claws, tail or wings",
+    "Never the goddess: no tongue, no skulls"
+  ],
+  "drift_check": "Human proportions and face; not a monster, not horned, not blue, not many-armed; others never look at him.",
+  "tell": "Leans in, chin forward, talks too fast; when beaten folds at once, kneels with joined hands.",
+  "props": [],
+  "variants": [],
+  "canon_notes": [
+    "Kali (KUH-lee) is not the goddess Kālī; never mix look, name or sound",
+    "Not horned, not a red demon (CANON_WARNINGS, open question 3)",
+    "Shani did not cause Nala's misfortune: Kali with Dvapara"
+  ],
+  "sources": [
+    "Ganguli B03 6115-6129 (vilest of the celestials)",
+    "Ganguli B03 6146-6162 (vow, enters Nala)",
+    "Ganguli B03 7531-7554 (driven out, Vibhitaka tree)"
+  ]
+}

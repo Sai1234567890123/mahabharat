@@ -1,0 +1,40 @@
+{
+  "id": "yaja_sruva",
+  "name": "Yaja's sacrificial ladle (sruva)",
+  "owners": [
+    "yaja"
+  ],
+  "type": "vessel",
+  "length_m": 0.9,
+  "palette": [
+    {
+      "name": "Carved wood",
+      "hex": "#7A5232"
+    },
+    {
+      "name": "Soot",
+      "hex": "#3A2E26"
+    },
+    {
+      "name": "Ghee gold",
+      "hex": "#E8C45A"
+    }
+  ],
+  "params": {
+    "body": "#7A5232",
+    "wood": "#7A5232",
+    "accent": "#E8C45A",
+    "ornament": "none",
+    "shape": "ladle"
+  },
+  "callouts": [
+    "Long carved wooden ladle with a small bowl",
+    "Ghee and firelight may bloom on it, not his skin",
+    "No metal puja plates"
+  ],
+  "canon": "He pours the sanctified ghee into the fire whether the queen comes or waits (B01 19053, 19066).",
+  "sources": [
+    "Ganguli B01 19053",
+    "Ganguli B01 19061-19066"
+  ]
+}

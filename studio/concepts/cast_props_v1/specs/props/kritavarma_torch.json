@@ -1,0 +1,39 @@
+{
+  "name": "Night-raid reed torch",
+  "owners": [
+    "kritavarma"
+  ],
+  "type": "lamp",
+  "length_m": 0.9,
+  "palette": [
+    {
+      "name": "Reed bundle",
+      "hex": "#9C8A5A"
+    },
+    {
+      "name": "Cord",
+      "hex": "#5A3E28"
+    },
+    {
+      "name": "Flame",
+      "hex": "#F0A03A"
+    }
+  ],
+  "params": {
+    "body": "#9C8A5A",
+    "wood": "#9C8A5A",
+    "accent": "#F0A03A",
+    "metal": "#5A3E28",
+    "ornament": "band"
+  },
+  "callouts": [
+    "Bundled reed torch bound with cord",
+    "Used to fire the camp in three places",
+    "Held with Kripa at the gate"
+  ],
+  "canon": "'those two set fire to the Pandava camp in three places' (B10 1168-1174).",
+  "sources": [
+    "Ganguli B10-sauptika 1168-1174"
+  ],
+  "id": "kritavarma_torch"
+}

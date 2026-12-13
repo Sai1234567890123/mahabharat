@@ -1,0 +1,46 @@
+{
+  "name": "Krishna's Garuda standard",
+  "owners": [
+    "krishna"
+  ],
+  "type": "banner",
+  "length_m": 4.0,
+  "palette": [
+    {
+      "name": "Saffron-gold cloth",
+      "hex": "#E2A63A"
+    },
+    {
+      "name": "Garuda gold",
+      "hex": "#D9A21B"
+    },
+    {
+      "name": "Crimson edge",
+      "hex": "#8E2430"
+    },
+    {
+      "name": "Pole wood",
+      "hex": "#5A3B24"
+    }
+  ],
+  "params": {
+    "cloth": "#E2A63A",
+    "metal": "#D9A21B",
+    "accent": "#8E2430",
+    "wood": "#5A3B24",
+    "emblem": "garuda",
+    "ornament": "flag"
+  },
+  "callouts": [
+    "Garuda device atop the pole",
+    "On Krishna's own car (Dwaraka), not Arjuna's",
+    "Arjuna's war car flies the ape banner"
+  ],
+  "canon": "'Kesava, having Garuda on his banner' (B07 9773); 'Garuda-bannered car' (B02 4457); 'the Garuda-bannered Krishna' (B08 12547).",
+  "sources": [
+    "Ganguli B07 9773",
+    "Ganguli B02 4457",
+    "Ganguli B08 12547"
+  ],
+  "id": "krishna_garuda_standard"
+}

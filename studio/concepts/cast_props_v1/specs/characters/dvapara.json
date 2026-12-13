@@ -1,0 +1,120 @@
+{
+  "tag": "dvapara",
+  "name": "Dvapara",
+  "title": "The personified third age, Kali's companion",
+  "stage": "On the road of cloud with Kali, S4E12 sc06 (main descriptor)",
+  "passport": "studio/cast/dvapara/passport.md",
+  "kind": "celestial",
+  "sex": "male",
+  "age": 40,
+  "height_cm": 190,
+  "build": "slim",
+  "skin": "#CFC8B6",
+  "hair": {
+    "style": "short",
+    "color": "#8F8D88"
+  },
+  "beard": {
+    "style": "none",
+    "color": "#8F8D88"
+  },
+  "headgear": {
+    "type": "none",
+    "color": "#8A8A86",
+    "accent": "#8A8A86",
+    "crest": "none",
+    "feather": false
+  },
+  "mark": {
+    "type": "none",
+    "color": "#CFC8B6"
+  },
+  "upper": {
+    "type": "shawl_wrap",
+    "color": "#8A8A86",
+    "accent": "#55585A"
+  },
+  "uttariya": {
+    "type": "none",
+    "color": "#8A8A86",
+    "border": "#8A8A86"
+  },
+  "lower": {
+    "type": "skirt_long",
+    "color": "#8A8A86",
+    "border": "#8A8A86",
+    "pattern": "plain"
+  },
+  "girdle": {
+    "type": "none",
+    "color": "#55585A"
+  },
+  "jewellery": {
+    "metal": "#E2D9C2",
+    "collar": "none",
+    "earrings": "none",
+    "armlets": false,
+    "bracelets": "none",
+    "anklets": false,
+    "necklace": "beads",
+    "sacred_thread": false,
+    "garland": "none"
+  },
+  "feet": "bare",
+  "held": {
+    "right": null,
+    "left": null,
+    "back": null
+  },
+  "extras": [],
+  "pose": "stand",
+  "palette": [
+    {
+      "name": "Old ivory skin",
+      "hex": "#CFC8B6"
+    },
+    {
+      "name": "Pewter cloth",
+      "hex": "#8A8A86"
+    },
+    {
+      "name": "Lead",
+      "hex": "#55585A"
+    },
+    {
+      "name": "Bone dice",
+      "hex": "#E2D9C2"
+    },
+    {
+      "name": "Pips",
+      "hex": "#1E1A1C"
+    }
+  ],
+  "callouts": [
+    "Tall, thin, ageless; flat old-ivory skin",
+    "Blank oval face, pale grey unblinking eyes",
+    "Close-cropped grey hair, no beard",
+    "Long plain pewter wrap, shoulder to ankle",
+    "Only ornament: a cord of small bone dice",
+    "Cloth edges soften into grey dust",
+    "No horns, fangs, mask or glowing eyes",
+    "Storybook grade; never larger than Kali"
+  ],
+  "drift_check": "Grey, still, blank; no horns, fangs, demon mask or eye glow; never larger than Kali in frame.",
+  "tell": "Never speaks, never moves first: waits behind Kali's shoulder.",
+  "props": [
+    "dvapara_vrisha_die"
+  ],
+  "variants": [],
+  "canon_notes": [
+    "An age of the world, not a demon: no horns",
+    "Kali's partner in a compact, not his servant",
+    "Becomes the principal die Vrisha in Pushkara's hand",
+    "Shakuni is Dvapara incarnate (B01 8257-8259)"
+  ],
+  "sources": [
+    "Ganguli B03 6117-6121 (gods meet Dwapara with Kali)",
+    "Ganguli B03 6145-6155 (enter the dice; the compact)",
+    "Ganguli B03 6167-6168 (the principal die called Vrisha)"
+  ]
+}

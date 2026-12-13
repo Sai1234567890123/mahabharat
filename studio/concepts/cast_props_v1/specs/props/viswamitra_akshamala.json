@@ -1,0 +1,32 @@
+{
+  "id": "viswamitra_akshamala",
+  "name": "Viswamitra's akshamala",
+  "owners": [
+    "viswamitra"
+  ],
+  "type": "rosary",
+  "length_m": 0.6,
+  "palette": [
+    {
+      "name": "Rudraksha",
+      "hex": "#6B3A22"
+    },
+    {
+      "name": "Cord",
+      "hex": "#C9B88E"
+    }
+  ],
+  "params": {
+    "body": "#6B3A22",
+    "accent": "#C9B88E",
+    "ornament": "none"
+  },
+  "callouts": [
+    "Rudraksha beads on a plain cord",
+    "Worn at neck and wrists"
+  ],
+  "canon": "Design, the classic ascetic's beads; not named in Ganguli.",
+  "sources": [
+    "Ganguli B01 8876-8878 (still engaged in penances)"
+  ]
+}

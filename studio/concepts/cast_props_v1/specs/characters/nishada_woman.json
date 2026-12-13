@@ -1,0 +1,115 @@
+{
+  "tag": "nishada_woman",
+  "name": "The Nishada woman",
+  "title": "Mother of five, Varanavata",
+  "stage": "At the feast, S2E06 sc06 E06-06-04 (main descriptor)",
+  "passport": "studio/cast/nishada_woman/passport.md",
+  "kind": "human",
+  "sex": "female",
+  "age": 50,
+  "height_cm": 168,
+  "build": "slim",
+  "skin": "#4A3022",
+  "hair": {
+    "style": "bun",
+    "color": "#3A3532"
+  },
+  "beard": {
+    "style": "none",
+    "color": "#3A3532"
+  },
+  "headgear": {
+    "type": "none",
+    "color": "#3A3532",
+    "accent": "#E9DCC0",
+    "crest": "none",
+    "feather": false
+  },
+  "mark": {
+    "type": "none",
+    "color": "#4A3022"
+  },
+  "upper": {
+    "type": "bark",
+    "color": "#33281F",
+    "accent": "#5A4636"
+  },
+  "uttariya": {
+    "type": "left_shoulder",
+    "color": "#A8763A",
+    "border": "#8A5E2C"
+  },
+  "lower": {
+    "type": "bark_skirt",
+    "color": "#33281F",
+    "border": "#4A3A2C",
+    "pattern": "plain"
+  },
+  "girdle": {
+    "type": "rope",
+    "color": "#8A7A50"
+  },
+  "jewellery": {
+    "metal": "#EDE6D8",
+    "collar": "none",
+    "earrings": "studs",
+    "armlets": false,
+    "bracelets": "none",
+    "anklets": false,
+    "necklace": "beads",
+    "sacred_thread": false,
+    "garland": "none"
+  },
+  "feet": "bare",
+  "held": {
+    "right": null,
+    "left": null,
+    "back": null
+  },
+  "extras": [],
+  "pose": "stand",
+  "palette": [
+    {
+      "name": "Bark black-brown",
+      "hex": "#33281F"
+    },
+    {
+      "name": "Seed red",
+      "hex": "#9A3A2A"
+    },
+    {
+      "name": "Ochre",
+      "hex": "#A8763A"
+    },
+    {
+      "name": "Shell white",
+      "hex": "#EDE6D8"
+    },
+    {
+      "name": "Skin deep brown",
+      "hex": "#4A3022"
+    }
+  ],
+  "callouts": [
+    "About fifty, tall and bony, strong shoulders",
+    "Long tired kind face, high cheekbones",
+    "Grey-streaked knot stuck with a porcupine quill",
+    "Red seed and small shell bead strings",
+    "Wooden ear plugs",
+    "Dark bark-cloth wrap chest to shin, grass rope",
+    "Coarse ochre cotton shawl; bare feet",
+    "Her five sons: crowd variants, same face family"
+  ],
+  "drift_check": "Bark cloth and red seed beads, weathered kind face; poor guests, not villains. Never show bodies after the fire.",
+  "tell": "Sits with her sons round a wine pot; they slump one by one onto the mats.",
+  "props": [],
+  "variants": [],
+  "canon_notes": [
+    "No plan to use her: she comes 'as though impelled by fate' (B01 17436-17438)",
+    "Ganguli calls her innocent (B01 17556)"
+  ],
+  "sources": [
+    "Ganguli B01 17434-17442 (comes to the feast with five sons)",
+    "Ganguli B01 17555-17557 (found burnt)"
+  ]
+}

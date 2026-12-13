@@ -1,0 +1,39 @@
+{
+  "id": "prishati_betel_box",
+  "name": "The queen's betel box",
+  "owners": [
+    "prishati"
+  ],
+  "type": "vessel",
+  "length_m": 0.12,
+  "palette": [
+    {
+      "name": "Silver",
+      "hex": "#C9CDD2"
+    },
+    {
+      "name": "Amethyst",
+      "hex": "#5B2C6F"
+    },
+    {
+      "name": "Saffron",
+      "hex": "#E6BE7A"
+    }
+  ],
+  "params": {
+    "body": "#C9CDD2",
+    "metal": "#C9CDD2",
+    "accent": "#5B2C6F",
+    "ornament": "lotus"
+  },
+  "callouts": [
+    "Small round silver box with a lid",
+    "Lotus on the lid, one amethyst",
+    "Holds saffron and perfumed things"
+  ],
+  "canon": "Design: her mouth is 'yet filled with saffron and other perfumed things' (B01 19056-19058).",
+  "sources": [
+    "Ganguli B01 19056-19058",
+    "prishati passport, Signature items (design)"
+  ]
+}

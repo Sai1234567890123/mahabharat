@@ -1,0 +1,46 @@
+{
+  "id": "vyasa_palm_leaf_bundles",
+  "name": "Vyasa's palm-leaf bundles (tala-patra)",
+  "owners": [
+    "vyasa",
+    "ganesha"
+  ],
+  "type": "book",
+  "length_m": 0.45,
+  "palette": [
+    {
+      "name": "Palm leaf",
+      "hex": "#D8C590"
+    },
+    {
+      "name": "Leaf edge",
+      "hex": "#B39B5E"
+    },
+    {
+      "name": "Cord",
+      "hex": "#7A5A3A"
+    },
+    {
+      "name": "Wooden boards",
+      "hex": "#6A4428"
+    }
+  ],
+  "params": {
+    "body": "#D8C590",
+    "wood": "#6A4428",
+    "accent": "#7A5A3A",
+    "ornament": "none",
+    "count": 3
+  },
+  "callouts": [
+    "Neatly tied bundles of trimmed palm leaves",
+    "Blank before Ganesha writes; inscribed after",
+    "Cord through a hole, plain wooden end boards",
+    "No paper, no bound codex"
+  ],
+  "canon": "Ganguli names only Ganesha's 'pen' (B01 472); palm leaf follows the S1E01 period checklist. 'No writer of this work is to be found on earth' (B01 445-446).",
+  "sources": [
+    "Ganguli B01 445-446, 465-466, 472",
+    "studio/cast/vyasa/passport.md"
+  ]
+}

@@ -1,0 +1,119 @@
+{
+  "tag": "shalya",
+  "name": "Shalya",
+  "title": "King of Madra, Karna's charioteer",
+  "stage": "Charioteer on Karna's car, 17th day (approved v1 build, mid-ground only)",
+  "passport": "studio/cast/shalya/passport.md",
+  "kind": "human",
+  "sex": "male",
+  "age": 62,
+  "height_cm": 178,
+  "build": "athletic",
+  "skin": "#8C5A38",
+  "hair": {
+    "style": "shoulder",
+    "color": "#8E8C88"
+  },
+  "beard": {
+    "style": "full",
+    "color": "#6E6C6A"
+  },
+  "headgear": {
+    "type": "turban",
+    "color": "#EFE9DA",
+    "crest": "none",
+    "feather": false,
+    "accent": "#D9A21B"
+  },
+  "mark": {
+    "type": "none",
+    "color": "#EFE9DA"
+  },
+  "upper": {
+    "type": "cuirass",
+    "color": "#D9A21B",
+    "accent": "#B8861A"
+  },
+  "uttariya": {
+    "type": "none",
+    "color": "#EFE9DA"
+  },
+  "lower": {
+    "type": "dhoti_long",
+    "color": "#EFE9DA",
+    "border": "#D9A21B",
+    "pattern": "plain"
+  },
+  "girdle": {
+    "type": "gold_belt",
+    "color": "#D9A21B"
+  },
+  "jewellery": {
+    "metal": "#D9A21B",
+    "collar": "broad",
+    "earrings": "studs",
+    "armlets": true,
+    "bracelets": "wide",
+    "anklets": false,
+    "necklace": "none",
+    "sacred_thread": false,
+    "garland": "none"
+  },
+  "feet": "bare",
+  "held": {
+    "right": null,
+    "left": null,
+    "back": null
+  },
+  "extras": [],
+  "pose": "stand",
+  "palette": [
+    {
+      "name": "Ivory turban and dhoti",
+      "hex": "#EFE9DA"
+    },
+    {
+      "name": "Gold cuirass",
+      "hex": "#D9A21B"
+    },
+    {
+      "name": "Iron-grey beard",
+      "hex": "#6E6C6A"
+    },
+    {
+      "name": "Grey hair",
+      "hex": "#8E8C88"
+    },
+    {
+      "name": "Warm brown skin",
+      "hex": "#8C5A38"
+    }
+  ],
+  "callouts": [
+    "Older king: iron-grey beard, grey hair to shoulders",
+    "Plain ivory turban with a thin gold band",
+    "Gold cuirass and collar, gold bracers",
+    "Ivory dhoti",
+    "Reins in both hands at the front of Karna's car",
+    "Mid-ground and from behind only: no close-ups",
+    "Own standard: golden ploughshare, corn goddess"
+  ],
+  "drift_check": "Grey-bearded older king in ivory turban and gold cuirass at the front of Karna's car; mid-ground only.",
+  "tell": "Drives under protest and taunts Karna as he drives.",
+  "props": [
+    "shalya_plough_standard",
+    "shalya_mace"
+  ],
+  "variants": [],
+  "canon_notes": [
+    "He asks Karna for another arrow; 'Karna never aimeth an arrow twice' (B08 11683-11688)",
+    "The taunting is canon: Yudhishthira asked him to damp Karna's spirits (B05 2922-2926)",
+    "Amba's Salwa is not Shalya: never tag him there"
+  ],
+  "sources": [
+    "Ganguli B08 11683-11688 (the serpent arrow)",
+    "Ganguli B05 2922-2926 (the pact)",
+    "Ganguli B07 12909-12913 (ploughshare standard)",
+    "Ganguli B09 1429-1430 (iron mace)"
+  ]
+}

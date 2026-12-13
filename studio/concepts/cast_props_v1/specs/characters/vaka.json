@@ -1,0 +1,123 @@
+{
+  "tag": "vaka",
+  "name": "Vaka",
+  "title": "Rakshasa lord near Ekachakra",
+  "stage": "Finds Bhima eating, S2E06 sc15 (main descriptor)",
+  "passport": "studio/cast/vaka/passport.md",
+  "kind": "rakshasa",
+  "sex": "male",
+  "age": 45,
+  "height_cm": 320,
+  "build": "heavy",
+  "skin": "#5E4232",
+  "hair": {
+    "style": "wild",
+    "color": "#B8461E"
+  },
+  "beard": {
+    "style": "long",
+    "color": "#B8461E"
+  },
+  "headgear": {
+    "type": "none",
+    "color": "#B8461E",
+    "accent": "#8C6A3A",
+    "crest": "none",
+    "feather": false
+  },
+  "mark": {
+    "type": "none",
+    "color": "#5E4232"
+  },
+  "upper": {
+    "type": "bare",
+    "color": "#241C16",
+    "accent": "#8C6A3A"
+  },
+  "uttariya": {
+    "type": "left_shoulder",
+    "color": "#241C16",
+    "border": "#3A2E24"
+  },
+  "lower": {
+    "type": "loincloth",
+    "color": "#2E241C",
+    "border": "#241C16",
+    "pattern": "plain"
+  },
+  "girdle": {
+    "type": "rope",
+    "color": "#7A6040"
+  },
+  "jewellery": {
+    "metal": "#8C6A3A",
+    "collar": "broad",
+    "earrings": "none",
+    "armlets": false,
+    "bracelets": "wide",
+    "anklets": false,
+    "necklace": "none",
+    "sacred_thread": false,
+    "garland": "none"
+  },
+  "feet": "bare",
+  "held": {
+    "right": null,
+    "left": null,
+    "back": null
+  },
+  "extras": [],
+  "pose": "stand",
+  "palette": [
+    {
+      "name": "Dusky brown skin",
+      "hex": "#5E4232"
+    },
+    {
+      "name": "Henna red",
+      "hex": "#B8461E"
+    },
+    {
+      "name": "Buffalo-hide black",
+      "hex": "#241C16"
+    },
+    {
+      "name": "Bronze",
+      "hex": "#8C6A3A"
+    }
+  ],
+  "callouts": [
+    "A huge man, not a monster: about 3.2 m",
+    "Henna-red hair, beard to the chest, red eye rims",
+    "Forehead furrowed into three deep lines",
+    "Ear-to-ear mouth, ordinary human teeth",
+    "Ears long, straight up like arrowheads",
+    "Black buffalo-hide cloak over one shoulder",
+    "Twisted bronze collar, bronze wrist cuffs",
+    "Dark hide loin-wrap, bark rope; feet sink in"
+  ],
+  "drift_check": "Brown skin, henna-red hair and beard, three-line frown, wide human mouth, straight ears, bronze and buffalo hide. Horns, fangs, tusks, blue or green skin, claws or a tail: failed shot.",
+  "tell": "Bites his lower lip and widens his eyes before he moves; runs at Bhima with both arms raised.",
+  "props": [],
+  "variants": [
+    {
+      "label": "The tree fight (E06-15-03)",
+      "override": {
+        "uttariya": {
+          "type": "none",
+          "color": "#241C16",
+          "border": "#241C16"
+        }
+      }
+    }
+  ],
+  "canon_notes": [
+    "No horns, fangs or tusks: Ganguli gives red hair, beard, eyes, wide mouth, straight ears (B01 18715-18719)",
+    "Bhima kills him bare-handed after the tree fight, not with a mace",
+    "Subtitles say Vaka, never 'Bakasura'"
+  ],
+  "sources": [
+    "Ganguli B01 18715-18723 (red hair, beard, eyes; ear-to-ear mouth; three-line frown)",
+    "Ganguli B01 18517-18519 (the tribute)"
+  ]
+}

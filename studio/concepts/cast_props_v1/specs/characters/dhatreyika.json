@@ -1,0 +1,110 @@
+{
+  "tag": "dhatreyika",
+  "name": "Dhatreyika",
+  "title": "Draupadi's maid in the forest",
+  "stage": "On the ground, pointing, S4E13 sc13 E13-13-02 (main descriptor)",
+  "passport": "studio/cast/dhatreyika/passport.md",
+  "kind": "human",
+  "sex": "female",
+  "age": 17,
+  "height_cm": 152,
+  "build": "petite",
+  "skin": "#94613C",
+  "hair": {
+    "style": "braid",
+    "color": "#121010"
+  },
+  "beard": {
+    "style": "none",
+    "color": "#121010"
+  },
+  "headgear": {
+    "type": "none",
+    "color": "#121010",
+    "accent": "#121010",
+    "crest": "none",
+    "feather": false
+  },
+  "mark": {
+    "type": "none",
+    "color": "#94613C"
+  },
+  "upper": {
+    "type": "breast_band",
+    "color": "#E6DCC8",
+    "accent": "#9E2F5E"
+  },
+  "uttariya": {
+    "type": "none",
+    "color": "#E6DCC8",
+    "border": "#9E2F5E"
+  },
+  "lower": {
+    "type": "skirt_long",
+    "color": "#E6DCC8",
+    "border": "#9E2F5E",
+    "pattern": "plain"
+  },
+  "girdle": {
+    "type": "sash",
+    "color": "#D8CCB4"
+  },
+  "jewellery": {
+    "metal": "#F1ECE2",
+    "collar": "none",
+    "earrings": "none",
+    "armlets": false,
+    "bracelets": "thin",
+    "anklets": false,
+    "necklace": "none",
+    "sacred_thread": false,
+    "garland": "none"
+  },
+  "feet": "bare",
+  "held": {
+    "right": null,
+    "left": null,
+    "back": null
+  },
+  "extras": [],
+  "pose": "stand",
+  "palette": [
+    {
+      "name": "Undyed cotton",
+      "hex": "#E6DCC8"
+    },
+    {
+      "name": "Rose madder border",
+      "hex": "#9E2F5E"
+    },
+    {
+      "name": "Shell white",
+      "hex": "#F1ECE2"
+    },
+    {
+      "name": "Skin medium brown",
+      "hex": "#94613C"
+    }
+  ],
+  "callouts": [
+    "Slight girl of about seventeen, small and quick",
+    "Round tear-wet face, large frightened eyes",
+    "Black hair coming loose from a plain plait",
+    "Faded undyed cotton wrap: unstitched, no blouse",
+    "Narrow rose-madder border: Draupadi's household",
+    "Cloth end fallen from her shoulder",
+    "Two thin shell bangles, no gold",
+    "Dust on arms and cheek; points down the road"
+  ],
+  "drift_check": "Undyed sari with a narrow rose-madder border, two shell bangles, no gold, tear-wet and dusty, lying on the ground pointing the way Jayadratha went.",
+  "tell": "Lifts her head from the ground and points down the road.",
+  "props": [],
+  "variants": [],
+  "canon_notes": [
+    "Indrasena here is the Pandavas' charioteer, not Nala's child (B03 28309-28331)"
+  ],
+  "sources": [
+    "Ganguli B03 28308-28312 (lying on the ground, sobbing)",
+    "Ganguli B03 28331-28336 (her beautiful face; the broken branches)"
+  ]
+}

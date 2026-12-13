@@ -1,0 +1,35 @@
+{
+  "id": "ashwapati_sruva",
+  "name": "Ashwapati's fire ladle (sruva)",
+  "owners": [
+    "ashwapati"
+  ],
+  "type": "vessel",
+  "length_m": 0.9,
+  "palette": [
+    {
+      "name": "Wood",
+      "hex": "#8A6238"
+    },
+    {
+      "name": "Copper bowl",
+      "hex": "#B06A3A"
+    }
+  ],
+  "params": {
+    "wood": "#8A6238",
+    "body": "#8A6238",
+    "metal": "#B06A3A",
+    "ornament": "none",
+    "shape": "ladle"
+  },
+  "callouts": [
+    "Long-handled wooden sruva",
+    "Copper bowl",
+    "Raised at the square brick fire altar"
+  ],
+  "canon": "Ten thousand oblations a day to the fire for eighteen years (B03 30869-30876); ladle is design (E14-02-02).",
+  "sources": [
+    "Ganguli B03 30869-30876"
+  ]
+}

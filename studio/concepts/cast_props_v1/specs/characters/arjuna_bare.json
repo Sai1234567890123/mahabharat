@@ -1,0 +1,120 @@
+{
+  "tag": "arjuna_bare",
+  "passport": "studio/cast/arjuna_bare/passport.md",
+  "name": "Arjuna (bare-headed)",
+  "title": "Third Pandava, after the crown is lost",
+  "stage": "A14 to the end, locked sheet_v4 (main descriptor)",
+  "kind": "human",
+  "sex": "male",
+  "age": 34,
+  "height_cm": 180,
+  "build": "athletic",
+  "skin": "#7A4B30",
+  "hair": {
+    "style": "shoulder",
+    "color": "#120E0C"
+  },
+  "beard": {
+    "style": "moustache",
+    "color": "#120E0C"
+  },
+  "headgear": {
+    "type": "none",
+    "color": "#120E0C",
+    "accent": "#120E0C",
+    "crest": "none",
+    "feather": false
+  },
+  "mark": {
+    "type": "none",
+    "color": "#7A4B30"
+  },
+  "upper": {
+    "type": "cuirass",
+    "color": "#D9A21B",
+    "accent": "#151515"
+  },
+  "uttariya": {
+    "type": "none",
+    "color": "#1F5A3A",
+    "border": "#D9A21B"
+  },
+  "lower": {
+    "type": "dhoti_long",
+    "color": "#F2EFE6",
+    "border": "#D9A21B",
+    "pattern": "plain"
+  },
+  "girdle": {
+    "type": "sash",
+    "color": "#1F5A3A"
+  },
+  "jewellery": {
+    "metal": "#D9A21B",
+    "collar": "broad",
+    "earrings": "none",
+    "armlets": true,
+    "bracelets": "wide",
+    "anklets": false,
+    "necklace": "none",
+    "sacred_thread": false,
+    "garland": "none"
+  },
+  "feet": "sandals",
+  "held": {
+    "right": null,
+    "left": "arjuna_gandiva",
+    "back": null
+  },
+  "extras": [
+    "quiver"
+  ],
+  "pose": "holds_weapon_low",
+  "palette": [
+    {
+      "name": "Gold",
+      "hex": "#D9A21B"
+    },
+    {
+      "name": "Black enamel",
+      "hex": "#151515"
+    },
+    {
+      "name": "Deep green sash",
+      "hex": "#1F5A3A"
+    },
+    {
+      "name": "Dhoti white",
+      "hex": "#F2EFE6"
+    },
+    {
+      "name": "Gandiva black",
+      "hex": "#1A1A1A"
+    }
+  ],
+  "callouts": [
+    "NO crown, band, earring or tilak: bare head",
+    "Loose black wavy hair to the nape",
+    "Thin upturned black moustache",
+    "Carved gold cuirass, black enamel inlay",
+    "Scorch mark across the right shoulder guard",
+    "Wide gold bracers; gold rings",
+    "Deep green embroidered sash over white dhoti",
+    "Gandiva strung taut; quiver full (fix on v4)"
+  ],
+  "drift_check": "Any crown, cloth band, earring or tilak or gold on the head means a failed shot. No shield. Same face as the locked sheet_v4.",
+  "tell": "Switches the bow to his left hand before a decisive shot.",
+  "props": [
+    "arjuna_gandiva"
+  ],
+  "variants": [],
+  "canon_notes": [
+    "LOCKED: sheet_v4.png approved by sai 2026-11-16; match exactly",
+    "Ganguli has a white cloth binding his locks (B08 11743); left out by sai's choice",
+    "v4 misses: bow unstrung, quiver empty; prompts add both"
+  ],
+  "sources": [
+    "studio/cast/arjuna_bare/sheet_v4.png (locked)",
+    "Ganguli B08 11743 (white cloth on the locks, not used)"
+  ]
+}

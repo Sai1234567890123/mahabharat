@@ -1,0 +1,46 @@
+{
+  "id": "jayadratha_boar_standard",
+  "name": "Silver boar standard of Sindhu",
+  "owners": [
+    "jayadratha"
+  ],
+  "type": "banner",
+  "length_m": 4.0,
+  "palette": [
+    {
+      "name": "Silver",
+      "hex": "#C9CDD2"
+    },
+    {
+      "name": "Crystal white",
+      "hex": "#EEF2F2"
+    },
+    {
+      "name": "Gold chains",
+      "hex": "#D9A21B"
+    },
+    {
+      "name": "Turquoise cloth",
+      "hex": "#2F9C95"
+    }
+  ],
+  "params": {
+    "cloth": "#2F9C95",
+    "metal": "#C9CDD2",
+    "accent": "#D9A21B",
+    "body": "#EEF2F2",
+    "emblem": "boar",
+    "ornament": "gems"
+  },
+  "callouts": [
+    "Silver boar at the standard-top",
+    "Splendour of white crystal",
+    "Decked with golden chains (only gold he shows)"
+  ],
+  "canon": "'A silver boar adorned the standard-top of the ruler of the Sindhus. Decked with golden chains' (B07 12914-12915).",
+  "sources": [
+    "Ganguli B07 12914-12915",
+    "Ganguli B06 2786",
+    "Ganguli B07 6221"
+  ]
+}

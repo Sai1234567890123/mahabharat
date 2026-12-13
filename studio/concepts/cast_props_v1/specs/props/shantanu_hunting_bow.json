@@ -1,0 +1,45 @@
+{
+  "id": "shantanu_hunting_bow",
+  "name": "Shantanu's hunting bow",
+  "owners": [
+    "shantanu"
+  ],
+  "type": "bow",
+  "length_m": 1.6,
+  "palette": [
+    {
+      "name": "Horn",
+      "hex": "#C9B48A"
+    },
+    {
+      "name": "Dark wood",
+      "hex": "#3E2A1C"
+    },
+    {
+      "name": "Gold caps",
+      "hex": "#D9A21B"
+    },
+    {
+      "name": "Plum grip wrap",
+      "hex": "#5B2A4E"
+    }
+  ],
+  "params": {
+    "body": "#3E2A1C",
+    "wood": "#3E2A1C",
+    "accent": "#C9B48A",
+    "metal": "#D9A21B",
+    "cloth": "#5B2A4E",
+    "ornament": "band"
+  },
+  "callouts": [
+    "Recurved bow of horn and dark wood",
+    "Plum-wrapped grip, small gold tip caps (design)",
+    "A hunter's bow, not a war bow"
+  ],
+  "canon": "He hunts deer and buffalo (B01 11943-11945) and follows a deer struck 'with his arrow' along the Ganga (B01 12215-12216).",
+  "sources": [
+    "Ganguli B01 11943-11945",
+    "Ganguli B01 12215-12216"
+  ]
+}

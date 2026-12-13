@@ -1,0 +1,47 @@
+{
+  "id": "lakshmana_kumara_chariot",
+  "name": "Prince Lakshmana's light car",
+  "owners": [
+    "lakshmana_kumara"
+  ],
+  "type": "chariot",
+  "length_m": 2.6,
+  "palette": [
+    {
+      "name": "Gilded wood",
+      "hex": "#C9963E"
+    },
+    {
+      "name": "Red cloth",
+      "hex": "#A8302B"
+    },
+    {
+      "name": "Bay horses",
+      "hex": "#8A5A3A"
+    },
+    {
+      "name": "Red-gold fittings",
+      "hex": "#B9772F"
+    }
+  ],
+  "params": {
+    "body": "#C9963E",
+    "wood": "#C9963E",
+    "metal": "#B9772F",
+    "cloth": "#A8302B",
+    "horses": "#8A5A3A",
+    "count": 2,
+    "ornament": "flag",
+    "emblem": "flag"
+  },
+  "callouts": [
+    "Light two-wheel car, gilded rails",
+    "Two horses, red trappings (design)",
+    "Small red banner with gold rim",
+    "No stirrups or saddles"
+  ],
+  "canon": "A light car (shots E19-03-02, E19-08-03); Ganguli does not describe it (design).",
+  "sources": [
+    "lakshmana_kumara passport v2, Props"
+  ]
+}

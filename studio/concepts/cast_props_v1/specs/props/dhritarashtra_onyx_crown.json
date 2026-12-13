@@ -1,0 +1,34 @@
+{
+  "id": "dhritarashtra_onyx_crown",
+  "name": "Dhritarashtra's crown",
+  "owners": [
+    "dhritarashtra"
+  ],
+  "type": "crown",
+  "length_m": 0.4,
+  "palette": [
+    {
+      "name": "Antique gold",
+      "hex": "#A8873E"
+    },
+    {
+      "name": "Onyx",
+      "hex": "#1A1A1E"
+    }
+  ],
+  "params": {
+    "body": "#A8873E",
+    "metal": "#A8873E",
+    "accent": "#1A1A1E",
+    "ornament": "gems"
+  },
+  "callouts": [
+    "Heavy gold crown, dark onyx inlay",
+    "Passport: tall; figure drawn low (research rule 4)",
+    "Not worn in the old-king variant"
+  ],
+  "canon": "Design: Ganguli gives no crown description; the throne line's antique gold (passport).",
+  "sources": [
+    "studio/cast/dhritarashtra/passport.md (design)"
+  ]
+}

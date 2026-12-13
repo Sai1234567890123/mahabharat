@@ -1,0 +1,40 @@
+{
+  "id": "vichitravirya_cane_bow",
+  "name": "Vichitravirya's cane bow",
+  "owners": [
+    "vichitravirya"
+  ],
+  "type": "bow",
+  "length_m": 1.4,
+  "palette": [
+    {
+      "name": "Cane",
+      "hex": "#C8AE78"
+    },
+    {
+      "name": "Gold bands",
+      "hex": "#D9A21B"
+    },
+    {
+      "name": "Straw target",
+      "hex": "#D9C08A"
+    }
+  ],
+  "params": {
+    "body": "#C8AE78",
+    "wood": "#C8AE78",
+    "metal": "#D9A21B",
+    "accent": "#A77BB5",
+    "ornament": "band"
+  },
+  "callouts": [
+    "Light plain cane bow",
+    "Gold bands (design)",
+    "Practice bow with straw target",
+    "Not a named weapon"
+  ],
+  "canon": "Staging only (E03-01-02); Ganguli gives him \"the prowess of the celestials\" (B01 12615).",
+  "sources": [
+    "Ganguli B01 12615-12616"
+  ]
+}

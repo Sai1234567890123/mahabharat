@@ -1,0 +1,39 @@
+{
+  "id": "pandu_sword",
+  "name": "Pandu's sword",
+  "owners": [
+    "pandu"
+  ],
+  "type": "sword",
+  "length_m": 0.9,
+  "palette": [
+    {
+      "name": "Steel",
+      "hex": "#B8BCC0"
+    },
+    {
+      "name": "Gold hilt",
+      "hex": "#D9A21B"
+    },
+    {
+      "name": "Teal scabbard",
+      "hex": "#1F6A6A"
+    }
+  ],
+  "params": {
+    "body": "#B8BCC0",
+    "metal": "#D9A21B",
+    "cloth": "#1F6A6A",
+    "accent": "#2E8B6E",
+    "ornament": "gems"
+  },
+  "callouts": [
+    "Straight khadga at the left hip",
+    "Gold hilt with a small sea-green stone (design)",
+    "Teal scabbard"
+  ],
+  "canon": "'Armed with sword, arrows, and bow, clad with his beautiful armour' (B01 13570-13571).",
+  "sources": [
+    "Ganguli B01 13570-13571"
+  ]
+}

@@ -1,0 +1,118 @@
+{
+  "tag": "indrasena_boy",
+  "name": "Indrasena (the boy)",
+  "title": "Son of Nala and Damayanti",
+  "stage": "Sent to Kundina, about seven, S4E12 E12-07-01",
+  "passport": "studio/cast/indrasena_boy/passport.md",
+  "kind": "child",
+  "sex": "male",
+  "age": 7,
+  "height_cm": 120,
+  "build": "child",
+  "skin": "#A56F45",
+  "hair": {
+    "style": "top_knot",
+    "color": "#121010"
+  },
+  "beard": {
+    "style": "none",
+    "color": "#121010"
+  },
+  "headgear": {
+    "type": "none",
+    "color": "#4F8FC0",
+    "accent": "#4F8FC0",
+    "crest": "none",
+    "feather": false
+  },
+  "mark": {
+    "type": "none",
+    "color": "#D9A21B"
+  },
+  "upper": {
+    "type": "bare",
+    "color": "#A56F45",
+    "accent": "#D9A21B"
+  },
+  "uttariya": {
+    "type": "both_shoulders",
+    "color": "#F1E8D4",
+    "border": "#4F8FC0"
+  },
+  "lower": {
+    "type": "dhoti_short",
+    "color": "#F1E8D4",
+    "border": "#4F8FC0",
+    "pattern": "plain"
+  },
+  "girdle": {
+    "type": "none",
+    "color": "#4F8FC0"
+  },
+  "jewellery": {
+    "metal": "#D9A21B",
+    "collar": "thin",
+    "earrings": "studs",
+    "armlets": false,
+    "bracelets": "none",
+    "anklets": false,
+    "necklace": "medallion",
+    "sacred_thread": false,
+    "garland": "none"
+  },
+  "feet": "bare",
+  "held": {
+    "right": null,
+    "left": null,
+    "back": null
+  },
+  "extras": [],
+  "pose": "stand",
+  "palette": [
+    {
+      "name": "Golden-brown skin",
+      "hex": "#A56F45"
+    },
+    {
+      "name": "Ivory cream",
+      "hex": "#F1E8D4"
+    },
+    {
+      "name": "Cerulean",
+      "hex": "#4F8FC0"
+    },
+    {
+      "name": "Gold",
+      "hex": "#D9A21B"
+    }
+  ],
+  "callouts": [
+    "His father Nala's face, small",
+    "Top-knot tied with a cerulean thread",
+    "Thin gold chain, small swan pendant",
+    "Ivory dhoti, narrow cerulean border",
+    "Small ivory uttariya knotted across chest",
+    "Twin sister wears the swan in silver"
+  ],
+  "drift_check": "Twins of one size and face; the boy in ivory and cerulean; never older than about ten.",
+  "tell": "Holds his sister's hand in every shot; on Bahuka's lap goes still and stares at the stranger.",
+  "props": [],
+  "variants": [
+    {
+      "label": "About ten, Kundina (E12-13 to E12-15)",
+      "override": {
+        "age": 10,
+        "height_cm": 136
+      }
+    }
+  ],
+  "canon_notes": [
+    "Both twins are named Indrasena; subtitles never name them",
+    "Ages are ours: small enough to sit on a lap"
+  ],
+  "sources": [
+    "Ganguli B03 6104-6106",
+    "Ganguli B03 6232-6245",
+    "Ganguli B03 7804-7813"
+  ]
+}

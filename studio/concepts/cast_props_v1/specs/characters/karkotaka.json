@@ -1,0 +1,117 @@
+{
+  "tag": "karkotaka",
+  "name": "Karkotaka",
+  "title": "King of the Nagas (storybook)",
+  "stage": "In the forest fire, S4E12 sc10 (main descriptor)",
+  "passport": "studio/cast/karkotaka/passport.md",
+  "kind": "naga",
+  "sex": "male",
+  "age": 500,
+  "height_cm": 260,
+  "build": "heroic",
+  "skin": "#13201C",
+  "hair": {
+    "style": "bald",
+    "color": "#13201C"
+  },
+  "beard": {
+    "style": "none",
+    "color": "#13201C"
+  },
+  "headgear": {
+    "type": "cobra_hood",
+    "color": "#13201C",
+    "accent": "#8C8A3A",
+    "crest": "jewel",
+    "feather": false
+  },
+  "mark": {
+    "type": "none",
+    "color": "#8C8A3A"
+  },
+  "upper": {
+    "type": "bare",
+    "color": "#13201C",
+    "accent": "#8C8A3A"
+  },
+  "uttariya": {
+    "type": "none",
+    "color": "#13201C",
+    "border": "#8C8A3A"
+  },
+  "lower": {
+    "type": "skirt_long",
+    "color": "#13201C",
+    "border": "#D9D4C0",
+    "pattern": "stripes"
+  },
+  "girdle": {
+    "type": "none",
+    "color": "#8C8A3A"
+  },
+  "jewellery": {
+    "metal": "#D9A21B",
+    "collar": "none",
+    "earrings": "none",
+    "armlets": true,
+    "bracelets": "none",
+    "anklets": false,
+    "necklace": "none",
+    "sacred_thread": false,
+    "garland": "none"
+  },
+  "feet": "bare",
+  "held": {
+    "right": null,
+    "left": null,
+    "back": null
+  },
+  "extras": [
+    "tail"
+  ],
+  "pose": "namaste",
+  "palette": [
+    {
+      "name": "Obsidian green-black",
+      "hex": "#13201C"
+    },
+    {
+      "name": "Moss gold chevrons",
+      "hex": "#8C8A3A"
+    },
+    {
+      "name": "Opal belly",
+      "hex": "#D9D4C0"
+    },
+    {
+      "name": "Amber eyes",
+      "hex": "#C98A2E"
+    },
+    {
+      "name": "Gold leaf crown",
+      "hex": "#D9A21B"
+    }
+  ],
+  "callouts": [
+    "Below the waist: serpent coils, palm-trunk thick",
+    "One wide flared hood, moss-gold edge",
+    "Low crown of gold leaves, one dark green stone",
+    "Palms joined at the chest (canon)",
+    "Calm human amber eyes, round pupils",
+    "No cloth; thin gold upper-arm bands",
+    "Thumb-sized version: same model, about 6 cm"
+  ],
+  "drift_check": "One hood, two arms, one head; no fangs bared; kind noble face; no bright green, purple or glow on scales.",
+  "tell": "Coils never move while cursed; only the upper body and hands move until the bite.",
+  "props": [],
+  "variants": [],
+  "canon_notes": [
+    "The bite is help and disguise, not a curse (B03 7011-7020)",
+    "No head count in Ganguli: keep ONE hood",
+    "Storybook grade; no dragon legs, wings or horns"
+  ],
+  "sources": [
+    "Ganguli B03 6985-6998 (coils, joined hands, Narada's curse)",
+    "Ganguli B03 7000-7039 (thumb size, bite, cloths, vanishes)"
+  ]
+}

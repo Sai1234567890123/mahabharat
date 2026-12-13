@@ -1,0 +1,52 @@
+{
+  "id": "jayadratha_car",
+  "name": "Jayadratha's war car",
+  "owners": [
+    "jayadratha"
+  ],
+  "type": "chariot",
+  "length_m": 3.2,
+  "palette": [
+    {
+      "name": "Iron fence",
+      "hex": "#4A4E54"
+    },
+    {
+      "name": "Silver",
+      "hex": "#C9CDD2"
+    },
+    {
+      "name": "Pearl",
+      "hex": "#F2EDE3"
+    },
+    {
+      "name": "Gem turquoise",
+      "hex": "#2F9C95"
+    },
+    {
+      "name": "Bay horses",
+      "hex": "#7A4A2A"
+    }
+  ],
+  "params": {
+    "body": "#4A4E54",
+    "metal": "#C9CDD2",
+    "accent": "#F2EDE3",
+    "wood": "#5A4232",
+    "cloth": "#2F9C95",
+    "horses": "#7A4A2A",
+    "count": 4,
+    "ornament": "gems",
+    "emblem": "boar"
+  },
+  "callouts": [
+    "Iron car-fence studded with pearls and gems",
+    "Two-wheel car; tall bay Sindhu steeds",
+    "Silver trappings (design)",
+    "White umbrella and yak-tail whisks aboard"
+  ],
+  "canon": "'Car-fence made of iron ... decked with pearls and diamonds and gems and gold'; Sindhu steeds 'fleet as the wind' (B07 6218-6226).",
+  "sources": [
+    "Ganguli B07 6216-6228"
+  ]
+}

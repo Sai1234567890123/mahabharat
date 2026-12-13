@@ -1,0 +1,38 @@
+{
+  "id": "uma_lotus",
+  "name": "Uma's pink lotus",
+  "owners": [
+    "uma"
+  ],
+  "type": "lotus",
+  "length_m": 0.45,
+  "palette": [
+    {
+      "name": "Lotus pink",
+      "hex": "#E7A3B0"
+    },
+    {
+      "name": "Stem green",
+      "hex": "#4E7A34"
+    },
+    {
+      "name": "Rose madder",
+      "hex": "#B5485A"
+    }
+  ],
+  "params": {
+    "body": "#E7A3B0",
+    "accent": "#B5485A",
+    "wood": "#4E7A34",
+    "ornament": "none"
+  },
+  "callouts": [
+    "A single pink lotus on a short stem",
+    "Held in her right hand",
+    "Her only prop; design"
+  ],
+  "canon": "Design (E11-13-02 'a single lotus'); Ganguli gives her no attribute.",
+  "sources": [
+    "Shot E11-13-02"
+  ]
+}

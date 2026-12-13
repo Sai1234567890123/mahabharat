@@ -1,0 +1,45 @@
+{
+  "id": "kirata_shiva_snake_arrows",
+  "name": "The Kirata's snake-like arrows",
+  "owners": [
+    "kirata_shiva"
+  ],
+  "type": "arrow",
+  "length_m": 1.1,
+  "palette": [
+    {
+      "name": "Dark shaft",
+      "hex": "#2E2620"
+    },
+    {
+      "name": "Head",
+      "hex": "#4A3A30"
+    },
+    {
+      "name": "Fire-gold streak",
+      "hex": "#FFB02E"
+    },
+    {
+      "name": "Streak rim",
+      "hex": "#FF7A1E"
+    }
+  ],
+  "params": {
+    "body": "#2E2620",
+    "wood": "#2E2620",
+    "metal": "#4A3A30",
+    "accent": "#FFB02E",
+    "ornament": "serpent"
+  },
+  "callouts": [
+    "Dark shafts",
+    "Heads with wavy serpentine blades",
+    "In flight: fire-gold 2D streaks",
+    "Arjuna's arrows stay white-blue"
+  ],
+  "canon": "'Arrows resembling snakes of virulent poison' (B03 4257-4258).",
+  "sources": [
+    "Ganguli B03 4257-4258",
+    "B03 4329-4331"
+  ]
+}

@@ -1,0 +1,165 @@
+{
+  "tag": "arjuna",
+  "name": "Arjuna",
+  "title": "Third Pandava, archer of the Gandiva",
+  "stage": "Locked sheet look (passport v2, approved 2026-11-15), main descriptor",
+  "passport": "studio/cast/arjuna/passport.md",
+  "kind": "human",
+  "sex": "male",
+  "age": 34,
+  "height_cm": 180,
+  "build": "athletic",
+  "skin": "#9C653B",
+  "hair": {
+    "style": "shoulder",
+    "color": "#1E1712"
+  },
+  "beard": {
+    "style": "moustache",
+    "color": "#16110E"
+  },
+  "headgear": {
+    "type": "crown_tall",
+    "color": "#D4A42A",
+    "accent": "#B0182A",
+    "crest": "jewel",
+    "feather": false
+  },
+  "mark": {
+    "type": "tilak_u",
+    "color": "#F2EFE6"
+  },
+  "upper": {
+    "type": "cuirass",
+    "color": "#D4A42A",
+    "accent": "#1A120C"
+  },
+  "uttariya": {
+    "type": "none",
+    "color": "#1D5A35",
+    "border": "#D9A21B"
+  },
+  "lower": {
+    "type": "dhoti_long",
+    "color": "#F2EFE6",
+    "border": "#D4A42A",
+    "pattern": "plain"
+  },
+  "girdle": {
+    "type": "sash",
+    "color": "#1D5A35"
+  },
+  "jewellery": {
+    "metal": "#D4A42A",
+    "collar": "layered",
+    "earrings": "hoops",
+    "armlets": true,
+    "bracelets": "wide",
+    "anklets": false,
+    "necklace": "none",
+    "sacred_thread": false,
+    "garland": "none"
+  },
+  "feet": "sandals",
+  "held": {
+    "right": null,
+    "left": "arjuna_gandiva",
+    "back": "arjuna_quivers"
+  },
+  "extras": [
+    "quiver"
+  ],
+  "pose": "holds_weapon_low",
+  "palette": [
+    {
+      "name": "Skin, dark warm brown",
+      "hex": "#9C653B"
+    },
+    {
+      "name": "Carved gold",
+      "hex": "#D4A42A"
+    },
+    {
+      "name": "Black enamel",
+      "hex": "#1A120C"
+    },
+    {
+      "name": "Deep green sash",
+      "hex": "#1D5A35"
+    },
+    {
+      "name": "White dhoti",
+      "hex": "#F2EFE6"
+    },
+    {
+      "name": "Crown gem red",
+      "hex": "#B0182A"
+    }
+  ],
+  "callouts": [
+    "Tall tiered conical gold crown (Kiriti), red brow gem",
+    "Winged gold ear-guard on the crown",
+    "Thin upturned black moustache, clean jaw",
+    "Carved gold cuirass with black enamel inlay",
+    "Deep green silk sash, gold embroidery, over white",
+    "White dhoti with gold border, gold sandals",
+    "Gandiva in left hand: black limbs, spiral gold bands",
+    "White U tilak with a red centre line"
+  ],
+  "drift_check": "Green sash over white dhoti, thin moustache, red gem on the crown. Orange cloth on Arjuna means a failed shot.",
+  "tell": "Switches the bow to his left hand before a decisive shot.",
+  "props": [
+    "arjuna_gandiva",
+    "arjuna_devadatta",
+    "arjuna_chariot",
+    "arjuna_quivers"
+  ],
+  "variants": [
+    {
+      "label": "Web series look (silver-steel, passport_web)",
+      "override": {
+        "headgear": {
+          "type": "crown_tall",
+          "color": "#B9BEC4",
+          "accent": "#B0182A",
+          "crest": "jewel",
+          "feather": false
+        },
+        "upper": {
+          "type": "cuirass",
+          "color": "#B9BEC4",
+          "accent": "#D9A21B"
+        },
+        "lower": {
+          "type": "dhoti_long",
+          "color": "#1F2E5C",
+          "border": "#D9A21B",
+          "pattern": "plain"
+        },
+        "jewellery": {
+          "metal": "#D9A21B",
+          "collar": "thin",
+          "earrings": "hoops",
+          "armlets": true,
+          "bracelets": "wide",
+          "anklets": false,
+          "necklace": "none",
+          "sacred_thread": false,
+          "garland": "none"
+        }
+      }
+    }
+  ],
+  "canon_notes": [
+    "sheet.png is LOCKED (sai 2026-11-15): never contradict it",
+    "Web look: silver-steel armour, deep blue dhoti; gold armour on web Arjuna is a failed shot",
+    "Kiriti is knocked off by the serpent arrow: breakaway crown piece",
+    "No Hanuman listening on the banner (CANON_WARNINGS)"
+  ],
+  "sources": [
+    "Ganguli B01 24212-24250 (Gandiva, two inexhaustible quivers, ape-bannered car, white steeds)",
+    "Ganguli B02 248-249, B03 18081 (Devadatta)",
+    "Ganguli B06 3482 (Devadatta blown)",
+    "studio/cast/canon_notes_2026-11-20.md"
+  ]
+}

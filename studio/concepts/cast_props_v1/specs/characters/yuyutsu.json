@@ -1,0 +1,154 @@
+{
+  "tag": "yuyutsu",
+  "name": "Yuyutsu",
+  "title": "Son of Dhritarashtra by a Vaisya mother",
+  "stage": "The crossing at Kurukshetra, S5E17 sc15 (main descriptor)",
+  "kind": "human",
+  "sex": "male",
+  "age": 35,
+  "height_cm": 181,
+  "build": "athletic",
+  "skin": "#9C6642",
+  "hair": {
+    "style": "bun",
+    "color": "#151314"
+  },
+  "beard": {
+    "style": "short",
+    "color": "#151314"
+  },
+  "headgear": {
+    "type": "diadem",
+    "color": "#D9A21B",
+    "accent": "#D9A21B",
+    "crest": "none",
+    "feather": false
+  },
+  "upper": {
+    "type": "cuirass",
+    "color": "#6F8E86",
+    "accent": "#4D5054"
+  },
+  "uttariya": {
+    "type": "both_shoulders",
+    "color": "#EDE4D0",
+    "border": "#EDE4D0"
+  },
+  "lower": {
+    "type": "dhoti_long",
+    "color": "#EDE4D0",
+    "border": "#6F8E86",
+    "pattern": "plain"
+  },
+  "girdle": {
+    "type": "plaque_girdle",
+    "color": "#4D5054"
+  },
+  "jewellery": {
+    "metal": "#D9A21B",
+    "collar": "none",
+    "earrings": "studs",
+    "armlets": false,
+    "bracelets": "wide",
+    "anklets": false,
+    "necklace": "none",
+    "sacred_thread": false,
+    "garland": "none"
+  },
+  "feet": "sandals",
+  "held": {
+    "right": null,
+    "left": "yuyutsu_bow",
+    "back": null
+  },
+  "extras": [
+    "quiver"
+  ],
+  "pose": "holds_weapon_low",
+  "palette": [
+    {
+      "name": "Cream",
+      "hex": "#EDE4D0"
+    },
+    {
+      "name": "Jade grey",
+      "hex": "#6F8E86"
+    },
+    {
+      "name": "Dark pewter",
+      "hex": "#4D5054"
+    },
+    {
+      "name": "Gold",
+      "hex": "#D9A21B"
+    },
+    {
+      "name": "Medium-brown skin",
+      "hex": "#9C6642"
+    }
+  ],
+  "callouts": [
+    "Reads alone at long range: cream and jade grey",
+    "No crown: thin gold fillet only",
+    "Plain low knot at the nape",
+    "Short neat black beard and moustache",
+    "Jade-grey lacquered leather plates, pewter studs",
+    "Cream dhoti girded for war, jade-grey border",
+    "Cream uttariya knotted across the chest",
+    "Long bow in the left hand; strap sandals"
+  ],
+  "drift_check": "About 35, plain low knot, gold fillet, cream and jade grey, a bow, walking alone; no wine, navy or green.",
+  "tell": "Looks at Yudhishthira, not his brothers; one step forward before he answers.",
+  "props": [
+    "yuyutsu_bow"
+  ],
+  "variants": [
+    {
+      "label": "Regent, about 70 (S7 epilogue)",
+      "override": {
+        "age": 70,
+        "hair": {
+          "style": "bun",
+          "color": "#E8E4DA"
+        },
+        "beard": {
+          "style": "full",
+          "color": "#B8B4AC"
+        },
+        "upper": {
+          "type": "bare",
+          "color": "#EDE4D0",
+          "accent": "#6F8E86"
+        },
+        "girdle": {
+          "type": "sash",
+          "color": "#EDE4D0"
+        },
+        "feet": "bare",
+        "held": {
+          "right": null,
+          "left": null,
+          "back": null
+        },
+        "extras": [],
+        "pose": "stand"
+      }
+    }
+  ],
+  "canon_notes": [
+    "Never subtitle him 'Karna' (caste name, B01 13696-13697)",
+    "Crosses with drums and cymbals (B06 6181-6182); the lone walk is dramatised",
+    "Only Yuyutsu crosses; Vikarna stays with Duryodhana"
+  ],
+  "sources": [
+    "Ganguli B01 13690-13704 (birth, energy and prowess)",
+    "Ganguli B06 6162-6182 (the crossing)",
+    "Ganguli B09 8264 (\"the great bowman\")",
+    "Ganguli B17 86-90 (kingdom made over)"
+  ],
+  "passport": "studio/cast/yuyutsu/passport.md",
+  "mark": {
+    "type": "none",
+    "color": "#F2EFE6"
+  }
+}

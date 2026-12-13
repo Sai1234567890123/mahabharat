@@ -1,0 +1,38 @@
+{
+  "id": "brahma_kamandalu",
+  "name": "Brahma's kamandalu",
+  "owners": [
+    "brahma"
+  ],
+  "type": "kamandalu",
+  "length_m": 0.3,
+  "palette": [
+    {
+      "name": "Bronze",
+      "hex": "#A8783A"
+    },
+    {
+      "name": "Bronze shadow",
+      "hex": "#7A5426"
+    },
+    {
+      "name": "Gold rim",
+      "hex": "#D9A21B"
+    }
+  ],
+  "params": {
+    "body": "#A8783A",
+    "metal": "#D9A21B",
+    "accent": "#7A5426",
+    "ornament": "band"
+  },
+  "callouts": [
+    "Round-bellied bronze water pot",
+    "Spout and loop handle, gold rim band",
+    "Held in a lower hand"
+  ],
+  "canon": "Iconographic design; Ganguli's S1E01 passage gives no held objects (B01 418-461).",
+  "sources": [
+    "brahma passport v2, Props"
+  ]
+}

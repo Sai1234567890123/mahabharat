@@ -1,0 +1,116 @@
+{
+  "tag": "vasishtha",
+  "name": "Vasishtha",
+  "title": "The great Vedic sage, called Apava, son of Varuna",
+  "stage": "The Meru asylum and the curse, S1E02 sc09 (main descriptor)",
+  "passport": "studio/cast/vasishtha/passport.md",
+  "kind": "sage",
+  "sex": "male",
+  "age": 70,
+  "height_cm": 184,
+  "build": "heavy",
+  "skin": "#8E5C3C",
+  "hair": {
+    "style": "top_knot",
+    "color": "#F2F1EC"
+  },
+  "beard": {
+    "style": "long_white_sage",
+    "color": "#F2F1EC"
+  },
+  "headgear": {
+    "type": "none",
+    "color": "#C9B46A",
+    "accent": "#C9B46A",
+    "crest": "none",
+    "feather": false
+  },
+  "mark": {
+    "type": "tripundra",
+    "color": "#F2F0EA"
+  },
+  "upper": {
+    "type": "bare",
+    "color": "#8FA3B0",
+    "accent": "#8FA3B0"
+  },
+  "uttariya": {
+    "type": "left_shoulder",
+    "color": "#8FA3B0",
+    "border": "#7A8E9A"
+  },
+  "lower": {
+    "type": "dhoti_long",
+    "color": "#F2F1EC",
+    "border": "#F2F1EC",
+    "pattern": "plain"
+  },
+  "girdle": {
+    "type": "none",
+    "color": "#F2F1EC"
+  },
+  "jewellery": {
+    "metal": "#C9B46A",
+    "collar": "none",
+    "earrings": "none",
+    "armlets": false,
+    "bracelets": "none",
+    "anklets": false,
+    "necklace": "none",
+    "sacred_thread": true,
+    "garland": "flowers"
+  },
+  "feet": "bare",
+  "held": {
+    "right": null,
+    "left": null,
+    "back": null
+  },
+  "extras": [],
+  "pose": "blessing",
+  "palette": [
+    {
+      "name": "Snow white",
+      "hex": "#F2F1EC"
+    },
+    {
+      "name": "Glacier blue-grey",
+      "hex": "#8FA3B0"
+    },
+    {
+      "name": "Kusa straw",
+      "hex": "#C9B46A"
+    },
+    {
+      "name": "Warm brown skin",
+      "hex": "#8E5C3C"
+    },
+    {
+      "name": "Mountain flower accent",
+      "hex": "#C46A7A"
+    }
+  ],
+  "callouts": [
+    "Snow-white beard combed to a single point",
+    "Smooth tall white coil bound with kusa grass",
+    "Glacier blue-grey wool uttariya, left shoulder",
+    "Garland of small mountain flowers of every season",
+    "Broad, heavyset, deep-chested; not a thin ascetic",
+    "Three ash lines; white sacred thread",
+    "No gold, no saffron",
+    "Nandini the white cow beside him (not a tag)"
+  ],
+  "drift_check": "Broad heavyset frame, pointed white beard, tall smooth white coil, blue-grey uttariya, flower garland; never Durvasa's wild hair, no gold, no saffron.",
+  "tell": "Utter stillness; eyes close to see the past and open hard; quiet, absolute anger.",
+  "props": [],
+  "variants": [],
+  "canon_notes": [
+    "Apava = Vasishtha, son of Varuna: one sage, not two (B01 12046-12047)",
+    "The Vasu who stole the cow and stays on earth is Dyu, not Prabhasa (B01 12121-12126)"
+  ],
+  "sources": [
+    "Ganguli B01 12044-12051 (Apava, Meru, flowers of every season)",
+    "Ganguli B01 12054-12063 (Nandini)",
+    "Ganguli B01 12098-12126 (the curse)"
+  ]
+}

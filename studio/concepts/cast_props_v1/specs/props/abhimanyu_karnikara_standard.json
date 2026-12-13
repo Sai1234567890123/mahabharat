@@ -1,0 +1,42 @@
+{
+  "id": "abhimanyu_karnikara_standard",
+  "name": "Karnikara standard",
+  "owners": [
+    "abhimanyu"
+  ],
+  "type": "banner",
+  "length_m": 4.5,
+  "palette": [
+    {
+      "name": "Karnikara yellow",
+      "hex": "#E8C23A"
+    },
+    {
+      "name": "Gold",
+      "hex": "#D9A21B"
+    },
+    {
+      "name": "Leaf green",
+      "hex": "#4F6B2A"
+    }
+  ],
+  "params": {
+    "cloth": "#E8C23A",
+    "metal": "#D9A21B",
+    "accent": "#4F6B2A",
+    "wood": "#6B4A2A",
+    "emblem": "flag",
+    "ornament": "flag"
+  },
+  "callouts": [
+    "Device of a karnikara (yellow-flowered) tree",
+    "Used on the thirteenth day (S6E19)",
+    "Never with the peacock on one pole",
+    "Golden peacock standard is his other (B07 4091)"
+  ],
+  "canon": "'Cased in golden mail and owning an excellent standard that bore the device of a Karnikara tree' (B07 5520-5523).",
+  "sources": [
+    "Ganguli B07 5520-5523",
+    "Ganguli B07 4091-4093"
+  ]
+}

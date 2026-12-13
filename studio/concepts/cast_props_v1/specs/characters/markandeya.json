@@ -1,0 +1,116 @@
+{
+  "tag": "markandeya",
+  "name": "Markandeya",
+  "title": "The deathless sage of Bhrigu's race",
+  "stage": "With the Pandavas in the forest, S4 (main descriptor)",
+  "passport": "studio/cast/markandeya/passport.md",
+  "kind": "sage",
+  "sex": "male",
+  "age": 25,
+  "height_cm": 174,
+  "build": "slim",
+  "skin": "#9C6A44",
+  "hair": {
+    "style": "long_loose",
+    "color": "#C3C6CA"
+  },
+  "beard": {
+    "style": "none",
+    "color": "#C3C6CA"
+  },
+  "headgear": {
+    "type": "flower_wreath",
+    "color": "#A89A5E",
+    "accent": "#7E7240",
+    "crest": "none",
+    "feather": false
+  },
+  "mark": {
+    "type": "tripundra",
+    "color": "#EEEAE0"
+  },
+  "upper": {
+    "type": "deerskin",
+    "color": "#5A3E2A",
+    "accent": "#7A5A3E"
+  },
+  "uttariya": {
+    "type": "none",
+    "color": "#5A3E2A",
+    "border": "#5A3E2A"
+  },
+  "lower": {
+    "type": "dhoti_long",
+    "color": "#EEEAE0",
+    "border": "#EEEAE0",
+    "pattern": "plain"
+  },
+  "girdle": {
+    "type": "rope",
+    "color": "#A89A5E"
+  },
+  "jewellery": {
+    "metal": "#6B3A26",
+    "collar": "none",
+    "earrings": "none",
+    "armlets": false,
+    "bracelets": "thin",
+    "anklets": false,
+    "necklace": "none",
+    "sacred_thread": true,
+    "garland": "none"
+  },
+  "feet": "bare",
+  "held": {
+    "right": null,
+    "left": null,
+    "back": null
+  },
+  "extras": [],
+  "pose": "stand",
+  "palette": [
+    {
+      "name": "Silver hair",
+      "hex": "#C3C6CA"
+    },
+    {
+      "name": "Undyed white",
+      "hex": "#EEEAE0"
+    },
+    {
+      "name": "Banyan brown",
+      "hex": "#5A3E2A"
+    },
+    {
+      "name": "Warm brown skin",
+      "hex": "#9C6A44"
+    },
+    {
+      "name": "Kusa grass",
+      "hex": "#A89A5E"
+    }
+  ],
+  "callouts": [
+    "Looks twenty-five: smooth, unlined face",
+    "Long straight silver-grey hair, loose to waist",
+    "Clean-shaven: the only beardless great Rishi",
+    "Thin band of twisted kusa grass at the brow",
+    "Three ash lines on the forehead",
+    "Banyan-brown deerskin over the left shoulder",
+    "Plain undyed white antariya; rudraksha at wrist",
+    "No gold, no saffron, no skin glow"
+  ],
+  "drift_check": "Twenty-five-year-old face, silver-grey hair loose, no beard, deerskin and white cloth.",
+  "tell": "Smiles where others grieve, remembering how it turned out before.",
+  "props": [],
+  "variants": [],
+  "canon_notes": [
+    "Not a white-bearded ancient, not the Puranic boy at the linga",
+    "'Old Rishi' means old in years; keep the face young"
+  ],
+  "sources": [
+    "Ganguli B03 2640-2660 (visits the exiles; smiles)",
+    "Ganguli B03 19514-19525 (grown grey; looks twenty-five)",
+    "Ganguli B03 20294-20540 (the dissolution and the child)"
+  ]
+}

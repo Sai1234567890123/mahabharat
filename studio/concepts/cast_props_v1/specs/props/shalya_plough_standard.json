@@ -1,0 +1,41 @@
+{
+  "id": "shalya_plough_standard",
+  "name": "Shalya's ploughshare standard",
+  "owners": [
+    "shalya"
+  ],
+  "type": "banner",
+  "length_m": 5.5,
+  "palette": [
+    {
+      "name": "Flame gold",
+      "hex": "#D9A21B"
+    },
+    {
+      "name": "Ivory cloth",
+      "hex": "#EFE9DA"
+    },
+    {
+      "name": "Corn green-gold",
+      "hex": "#A89A3A"
+    }
+  ],
+  "params": {
+    "cloth": "#EFE9DA",
+    "metal": "#D9A21B",
+    "accent": "#A89A3A",
+    "wood": "#5A4632",
+    "emblem": "plough",
+    "ornament": "flag"
+  },
+  "callouts": [
+    "Golden ploughshare 'like flame of fire'",
+    "Corn-goddess (Sita) image on top: to model",
+    "Ivory banner (design)",
+    "Not Balarama's plough weapon: a standard device"
+  ],
+  "canon": "'Beautiful ploughshare made of gold and looking like flame of fire'; Shalya's standard-top 'an image like the presiding goddess of corn' (B07 12909-12913).",
+  "sources": [
+    "Ganguli B07 12909-12913"
+  ]
+}

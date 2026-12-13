@@ -1,0 +1,193 @@
+{
+  "tag": "shikhandi",
+  "name": "Shikhandi",
+  "title": "Panchala prince, Pandava car-warrior",
+  "stage": "War, S5E17-S6E22 (main descriptor)",
+  "kind": "human",
+  "sex": "male",
+  "age": 35,
+  "height_cm": 178,
+  "build": "athletic",
+  "skin": "#9C6B48",
+  "hair": {
+    "style": "top_knot",
+    "color": "#120E0C"
+  },
+  "beard": {
+    "style": "none",
+    "color": "#120E0C"
+  },
+  "headgear": {
+    "type": "diadem",
+    "color": "#D9A21B",
+    "accent": "#D9A21B",
+    "crest": "none",
+    "feather": false
+  },
+  "mark": {
+    "type": "none",
+    "color": "#000000"
+  },
+  "upper": {
+    "type": "cuirass",
+    "color": "#C8A47E",
+    "accent": "#7A3E7A"
+  },
+  "uttariya": {
+    "type": "none",
+    "color": "#C8A47E",
+    "border": "#7A3E7A"
+  },
+  "lower": {
+    "type": "dhoti_long",
+    "color": "#C8A47E",
+    "border": "#7A3E7A",
+    "pattern": "plain"
+  },
+  "girdle": {
+    "type": "sash",
+    "color": "#5E4530"
+  },
+  "jewellery": {
+    "metal": "#D9A21B",
+    "collar": "none",
+    "earrings": "hoops",
+    "armlets": false,
+    "bracelets": "wide",
+    "anklets": false,
+    "necklace": "none",
+    "sacred_thread": false,
+    "garland": "none"
+  },
+  "feet": "bare",
+  "held": {
+    "right": null,
+    "left": "shikhandi_bow",
+    "back": null
+  },
+  "extras": [
+    "quiver"
+  ],
+  "pose": "holds_weapon_low",
+  "palette": [
+    {
+      "name": "Clay buff",
+      "hex": "#C8A47E"
+    },
+    {
+      "name": "Orchid violet",
+      "hex": "#7A3E7A"
+    },
+    {
+      "name": "Dark horn",
+      "hex": "#2E2620"
+    },
+    {
+      "name": "Gold",
+      "hex": "#D9A21B"
+    },
+    {
+      "name": "Leather",
+      "hex": "#5E4530"
+    }
+  ],
+  "callouts": [
+    "High single tail of hair bound in gold (sikha)",
+    "Plain gold circlet, small gold hoops",
+    "Clean-shaven, fine-boned long face",
+    "Clay-buff lacquered leather cuirass",
+    "Orchid-violet cord and border only",
+    "Tall dark horn bow, full quiver",
+    "Leather bracers, finger guard right hand",
+    "Shown with dignity always; no jokes"
+  ],
+  "drift_check": "High gold-bound crest of hair, clean-shaven, lean, buff clay armour with violet cord, dark horn bow. No beard, crown, mace or saffron.",
+  "tell": "Absolute stillness before a shot, one smooth draw; never shouts; holds his gaze on Bhishma.",
+  "props": [
+    "shikhandi_bow",
+    "shikhandi_conch",
+    "shikhandi_standard",
+    "shikhandi_chariot"
+  ],
+  "variants": [
+    {
+      "label": "Shikhandini, about 15 (S5E18 flashback)",
+      "override": {
+        "sex": "female",
+        "age": 15,
+        "height_cm": 160,
+        "build": "slim",
+        "upper": {
+          "type": "bare",
+          "color": "#C8A47E",
+          "accent": "#7A3E7A"
+        },
+        "uttariya": {
+          "type": "both_shoulders",
+          "color": "#E8DCC4",
+          "border": "#7A3E7A"
+        },
+        "lower": {
+          "type": "dhoti_short",
+          "color": "#C8A47E",
+          "border": "#7A3E7A",
+          "pattern": "plain"
+        },
+        "jewellery": {
+          "metal": "#D9A21B",
+          "collar": "none",
+          "earrings": "hoops",
+          "armlets": false,
+          "bracelets": "none",
+          "anklets": false,
+          "necklace": "none",
+          "sacred_thread": false,
+          "garland": "none"
+        },
+        "held": {
+          "right": null,
+          "left": null,
+          "back": null
+        },
+        "extras": [],
+        "pose": "stand"
+      }
+    },
+    {
+      "label": "Return to Kampilya, about 20",
+      "override": {
+        "age": 20,
+        "upper": {
+          "type": "bare",
+          "color": "#C8A47E",
+          "accent": "#7A3E7A"
+        },
+        "uttariya": {
+          "type": "left_shoulder",
+          "color": "#E8DCC4",
+          "border": "#7A3E7A"
+        },
+        "held": {
+          "right": null,
+          "left": null,
+          "back": null
+        },
+        "extras": [],
+        "pose": "stand"
+      }
+    }
+  ],
+  "canon_notes": [
+    "Not a eunuch or figure of fun: born a daughter, raised a son, given manhood by Sthunakarna",
+    "Arjuna's arrows fell Bhishma, not Shikhandi's",
+    "Amba's rebirth is Bhishma's telling, no on-screen effect",
+    "Death in the night raid by silhouette only"
+  ],
+  "sources": [
+    "Ganguli B05 22308-22344 (birth, raised as son)",
+    "Ganguli B05 22610-22641 (the exchange)",
+    "Ganguli B07 3957-3961 (Tumburu's clay-hued steeds)",
+    "Ganguli B06 16077-16102 (tenth day)"
+  ],
+  "passport": "studio/cast/shikhandi/passport.md"
+}

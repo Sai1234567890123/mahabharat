@@ -1,0 +1,34 @@
+{
+  "id": "nakula_buckler",
+  "name": "Nakula's buckler",
+  "owners": [
+    "nakula"
+  ],
+  "type": "shield",
+  "length_m": 0.6,
+  "palette": [
+    {
+      "name": "Hide",
+      "hex": "#A88458"
+    },
+    {
+      "name": "Bronze boss",
+      "hex": "#8C6A3A"
+    }
+  ],
+  "params": {
+    "body": "#A88458",
+    "metal": "#8C6A3A",
+    "ornament": "none"
+  },
+  "callouts": [
+    "Round hide buckler",
+    "Bronze centre boss",
+    "Never a kite or heater shield"
+  ],
+  "canon": "Swords and bucklers at the tournament (B01 16027-16030).",
+  "sources": [
+    "Ganguli B01 16027-16030",
+    "Ganguli B01 15839-15840"
+  ]
+}

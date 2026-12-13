@@ -1,0 +1,40 @@
+{
+  "id": "lakshmana_kumara_bow",
+  "name": "Prince Lakshmana's gilded bow",
+  "owners": [
+    "lakshmana_kumara"
+  ],
+  "type": "bow",
+  "length_m": 1.5,
+  "palette": [
+    {
+      "name": "Gilded wood",
+      "hex": "#C9963E"
+    },
+    {
+      "name": "Red-gold tips",
+      "hex": "#B9772F"
+    },
+    {
+      "name": "Red cord grip",
+      "hex": "#A8302B"
+    }
+  ],
+  "params": {
+    "body": "#C9963E",
+    "wood": "#C9963E",
+    "metal": "#B9772F",
+    "accent": "#A8302B",
+    "ornament": "filigree"
+  },
+  "callouts": [
+    "Light gilded bow, slim limbs",
+    "Red cord-wrapped grip",
+    "Held out at arm's length, never drawn hard",
+    "Passport prop id: lakshmana_bow"
+  ],
+  "canon": "'Staying near his father with outstretched bow' (B07 6486-6487); look is design.",
+  "sources": [
+    "Ganguli B07 6486-6487"
+  ]
+}

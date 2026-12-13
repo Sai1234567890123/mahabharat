@@ -1,0 +1,37 @@
+{
+  "id": "ambika_maid_oil_lamp",
+  "name": "Clay oil lamp (Vyasa's night)",
+  "owners": [
+    "ambika_maid"
+  ],
+  "type": "lamp",
+  "length_m": 0.12,
+  "palette": [
+    {
+      "name": "Terracotta",
+      "hex": "#A8603A"
+    },
+    {
+      "name": "Flame core",
+      "hex": "#FFF1C8"
+    },
+    {
+      "name": "Ghee wick",
+      "hex": "#E8C77A"
+    }
+  ],
+  "params": {
+    "body": "#A8603A",
+    "accent": "#FFF1C8",
+    "ornament": "none"
+  },
+  "callouts": [
+    "Small hand-pinched clay diya (design)",
+    "Single cotton wick, ghee flame",
+    "Only light source in the chamber shots"
+  ],
+  "canon": "Set-dressing for the chamber scene (design); the meeting itself is B01 13054-13056.",
+  "sources": [
+    "Ganguli B01 13054-13056"
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": "ashvatthama_sword",
+  "name": "Ashvatthama's sword",
+  "owners": [
+    "ashvatthama"
+  ],
+  "type": "sword",
+  "length_m": 1.0,
+  "palette": [
+    {
+      "name": "Polished steel",
+      "hex": "#C4C8CC"
+    },
+    {
+      "name": "Gold hilt",
+      "hex": "#D9A21B"
+    },
+    {
+      "name": "Tawny grip",
+      "hex": "#B07A38"
+    }
+  ],
+  "params": {
+    "body": "#C4C8CC",
+    "metal": "#D9A21B",
+    "accent": "#B07A38",
+    "ornament": "filigree"
+  },
+  "callouts": [
+    "Long, straight, double-edged (no curve)",
+    "Gold-decked hilt",
+    "Worn at left hip in war; drawn in the raid"
+  ],
+  "canon": "'A polished sword' (B10 909); 'celestial sword decked with gold' (B10 1041).",
+  "sources": [
+    "Ganguli B10 909",
+    "Ganguli B10 1041"
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": "dvapara_vrisha_die",
+  "name": "Vrisha, the principal die",
+  "owners": [
+    "dvapara"
+  ],
+  "type": "dice",
+  "length_m": 0.08,
+  "palette": [
+    {
+      "name": "Bone ivory",
+      "hex": "#E2D9C2"
+    },
+    {
+      "name": "Dark pips",
+      "hex": "#1E1A1C"
+    },
+    {
+      "name": "Grey dust",
+      "hex": "#8A8A86"
+    }
+  ],
+  "params": {
+    "body": "#E2D9C2",
+    "accent": "#1E1A1C",
+    "cloth": "#8A8A86",
+    "ornament": "none",
+    "count": 1
+  },
+  "callouts": [
+    "One long four-sided bone-ivory die",
+    "Drilled dark pips, no modern cube layout",
+    "Dvapara's last form, turning in grey dust",
+    "Never glows"
+  ],
+  "canon": "'Dwapara also approached Pushkara, becoming the principal die called Vrisha' (B03 6167-6168).",
+  "sources": [
+    "Ganguli B03 6167-6168"
+  ]
+}

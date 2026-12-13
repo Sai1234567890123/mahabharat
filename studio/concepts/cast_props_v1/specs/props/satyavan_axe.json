@@ -1,0 +1,37 @@
+{
+  "id": "satyavan_axe",
+  "name": "Satyavan's woodcutter's axe",
+  "owners": [
+    "satyavan"
+  ],
+  "type": "axe",
+  "length_m": 0.85,
+  "palette": [
+    {
+      "name": "Dark iron head",
+      "hex": "#4E4E50"
+    },
+    {
+      "name": "Plain wooden haft",
+      "hex": "#8A6A44"
+    }
+  ],
+  "params": {
+    "body": "#4E4E50",
+    "metal": "#4E4E50",
+    "wood": "#8A6A44",
+    "accent": "#6E5A3C",
+    "ornament": "none"
+  },
+  "callouts": [
+    "Dark forged iron head, not steel-bright",
+    "Plain wooden haft",
+    "Carried on the shoulder",
+    "Savitri carries it home (31514)"
+  ],
+  "canon": "\"taking his axe upon his shoulders, set out for the woods\" (B03 31171); she carries it back (31514-31515).",
+  "sources": [
+    "Ganguli B03 31171",
+    "Ganguli B03 31512-31518"
+  ]
+}

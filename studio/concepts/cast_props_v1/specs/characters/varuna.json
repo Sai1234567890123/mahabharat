@@ -1,0 +1,127 @@
+{
+  "tag": "varuna",
+  "name": "Varuna",
+  "title": "Lord of the waters, Lokapala of the west",
+  "stage": "At the Yamuna, Indrakila and the swayamvara (one look, main descriptor)",
+  "passport": "studio/cast/varuna/passport.md",
+  "kind": "deity",
+  "sex": "male",
+  "age": 45,
+  "height_cm": 188,
+  "build": "athletic",
+  "skin": "#34505C",
+  "hair": {
+    "style": "long_loose",
+    "color": "#121414"
+  },
+  "beard": {
+    "style": "long",
+    "color": "#121414"
+  },
+  "headgear": {
+    "type": "crown_low",
+    "color": "#E6E2D6",
+    "accent": "#D9A21B",
+    "crest": "jewel",
+    "feather": false
+  },
+  "mark": {
+    "type": "none",
+    "color": "#F1F0EA"
+  },
+  "upper": {
+    "type": "bare",
+    "color": "#F1F0EA",
+    "accent": "#9CC7B8"
+  },
+  "uttariya": {
+    "type": "both_shoulders",
+    "color": "#F1F0EA",
+    "border": "#9CC7B8"
+  },
+  "lower": {
+    "type": "dhoti_long",
+    "color": "#F1F0EA",
+    "border": "#9CC7B8",
+    "pattern": "plain"
+  },
+  "girdle": {
+    "type": "sash",
+    "color": "#F1F0EA"
+  },
+  "jewellery": {
+    "metal": "#D9A21B",
+    "collar": "layered",
+    "earrings": "studs",
+    "armlets": true,
+    "bracelets": "none",
+    "anklets": false,
+    "necklace": "pearls",
+    "sacred_thread": false,
+    "garland": "none"
+  },
+  "feet": "bare",
+  "held": {
+    "right": null,
+    "left": "varuna_pasha",
+    "back": null
+  },
+  "extras": [
+    "river_waves"
+  ],
+  "pose": "holds_weapon_low",
+  "palette": [
+    {
+      "name": "Rain-cloud slate skin",
+      "hex": "#34505C"
+    },
+    {
+      "name": "White silk",
+      "hex": "#F1F0EA"
+    },
+    {
+      "name": "Water-green border",
+      "hex": "#9CC7B8"
+    },
+    {
+      "name": "Pearl",
+      "hex": "#E6E2D6"
+    },
+    {
+      "name": "Gold",
+      "hex": "#D9A21B"
+    },
+    {
+      "name": "Water-light rim",
+      "hex": "#5FB8CC"
+    }
+  ],
+  "callouts": [
+    "Dark rain-cloud slate-teal skin, never lavender",
+    "Low crown of conch-shell plaques set in gold",
+    "One large pearl at the front of the crown",
+    "Pearl ear drops; many strands of river pearls",
+    "Gold armlets shaped as curling waves",
+    "River-white silk with pale water-green border",
+    "Coiled pale-rope noose in his left hand",
+    "Stands in shallow water; no makara, no trident"
+  ],
+  "drift_check": "Dark slate-teal skin (never Krishna's blue), white robes, shell-and-pearl crown, pearls, noose in the left hand; no crocodile mount, no fish tail, no trident.",
+  "tell": "Unhurried; few words; hands move slowly, as if under water.",
+  "props": [
+    "varuna_pasha",
+    "arjuna_gandiva",
+    "krishna_kaumodaki"
+  ],
+  "variants": [],
+  "canon_notes": [
+    "No makara mount: aquatic creatures, Rivers and Nagas attend him (B03 4556-4560)",
+    "No conch at Khandava: Devadatta comes later from Maya's lake (B02 248-249)",
+    "Skin kept dark slate so Krishna's blue #8C96C8 stays reserved"
+  ],
+  "sources": [
+    "Ganguli B01 24202-24261 (Gandiva, quivers, car, Kaumodaki)",
+    "Ganguli B02 1015-1030 (white hall, celestial robe)",
+    "Ganguli B03 4555-4560, 4613-4627 (lapis splendour, the nooses)"
+  ]
+}

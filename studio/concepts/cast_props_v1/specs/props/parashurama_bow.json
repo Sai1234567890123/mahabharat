@@ -1,0 +1,39 @@
+{
+  "id": "parashurama_bow",
+  "name": "Parashurama's great bow",
+  "owners": [
+    "parashurama"
+  ],
+  "type": "longbow",
+  "length_m": 1.9,
+  "palette": [
+    {
+      "name": "Wood",
+      "hex": "#6E5236"
+    },
+    {
+      "name": "Gut string",
+      "hex": "#D8D2C0"
+    },
+    {
+      "name": "Leather grip",
+      "hex": "#4A3424"
+    }
+  ],
+  "params": {
+    "wood": "#6E5236",
+    "accent": "#D8D2C0",
+    "body": "#4A3424",
+    "ornament": "none"
+  },
+  "callouts": [
+    "Great plain wooden bow",
+    "Leather grip",
+    "Worn on the back with the quiver"
+  ],
+  "canon": "'His bow in hand ... his fingers cased in leathern fences' (B05 21100-21101, 21512-21513).",
+  "sources": [
+    "Ganguli B05 21096-21104",
+    "Ganguli B05 21512-21513"
+  ]
+}

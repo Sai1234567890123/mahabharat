@@ -1,0 +1,116 @@
+{
+  "tag": "vayu",
+  "name": "Vayu",
+  "title": "The wind god",
+  "stage": "Kunti's summons, S1E04 E04-12-01 (one look, gods do not age)",
+  "kind": "deity",
+  "sex": "male",
+  "age": 28,
+  "height_cm": 186,
+  "build": "slim",
+  "skin": "#C29A6C",
+  "hair": {
+    "style": "long_loose",
+    "color": "#120E0C"
+  },
+  "beard": {
+    "style": "none",
+    "color": "#120E0C"
+  },
+  "headgear": {
+    "type": "diadem",
+    "color": "#C9CDD2",
+    "accent": "#C9CDD2",
+    "crest": "none",
+    "feather": false
+  },
+  "mark": {
+    "type": "none",
+    "color": "#000000"
+  },
+  "upper": {
+    "type": "bare",
+    "color": "#EDEBE6",
+    "accent": "#C9CDD2"
+  },
+  "uttariya": {
+    "type": "both_shoulders",
+    "color": "#B9BDC2",
+    "border": "#C9CDD2"
+  },
+  "lower": {
+    "type": "dhoti_short",
+    "color": "#EDEBE6",
+    "border": "#B9BDC2",
+    "pattern": "plain"
+  },
+  "girdle": {
+    "type": "sash",
+    "color": "#B9BDC2"
+  },
+  "jewellery": {
+    "metal": "#C9CDD2",
+    "collar": "thin",
+    "earrings": "hoops",
+    "armlets": true,
+    "bracelets": "none",
+    "anklets": false,
+    "necklace": "none",
+    "sacred_thread": false,
+    "garland": "none"
+  },
+  "feet": "bare",
+  "held": {
+    "right": "vayu_pennant",
+    "left": null,
+    "back": null
+  },
+  "extras": [],
+  "pose": "staff",
+  "palette": [
+    {
+      "name": "Wheat-brown skin",
+      "hex": "#C29A6C"
+    },
+    {
+      "name": "Smoke-white",
+      "hex": "#EDEBE6"
+    },
+    {
+      "name": "Grey-silver",
+      "hex": "#B9BDC2"
+    },
+    {
+      "name": "Silver",
+      "hex": "#C9CDD2"
+    },
+    {
+      "name": "Deer fawn-silver",
+      "hex": "#CDBFA8"
+    }
+  ],
+  "callouts": [
+    "Hair always streaming back in his own wind",
+    "Very long grey-silver scarf in curling ribbons",
+    "Thin silver fillet; only god with silver metal",
+    "Short smoke-white silk dhoti",
+    "Slim white pennant on bamboo staff",
+    "Rides bareback a pale silver-fawn deer",
+    "No wings, no puffed cheeks, nothing glows"
+  ],
+  "drift_check": "Lean (never Bhima's bulk), silver not gold, streaming hair and scarf, the deer. No blue skin, no wings.",
+  "tell": "Cannot be still: hair, scarf and pennant always move; he leans forward as if about to go.",
+  "props": [
+    "vayu_pennant"
+  ],
+  "variants": [],
+  "canon_notes": [
+    "Comes in person 'riding upon a deer', never a cloud with puffed cheeks",
+    "Conception not shown; cut on the light"
+  ],
+  "sources": [
+    "Ganguli B01 14434-14446 (riding upon a deer)",
+    "Ganguli B03 7891-7902 (voice from the sky)"
+  ],
+  "passport": "studio/cast/vayu/passport.md"
+}

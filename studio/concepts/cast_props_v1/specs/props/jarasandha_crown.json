@@ -1,0 +1,34 @@
+{
+  "id": "jarasandha_crown",
+  "name": "Jarasandha's bull-horn crown",
+  "owners": [
+    "jarasandha"
+  ],
+  "type": "crown",
+  "length_m": 0.28,
+  "palette": [
+    {
+      "name": "Blackened iron",
+      "hex": "#34302C"
+    },
+    {
+      "name": "Verdigris bronze",
+      "hex": "#5E8C74"
+    }
+  ],
+  "params": {
+    "body": "#34302C",
+    "metal": "#5E8C74",
+    "ornament": "band"
+  },
+  "callouts": [
+    "Squat ring of iron bull horns turned inward",
+    "Verdigris bronze band at the brow",
+    "No gold, no jewels",
+    "Separate mesh: lifted off before the wrestling"
+  ],
+  "canon": "'Taking off his crown and binding his hair properly' before the fight (B02 2492-2494); the bull form is design.",
+  "sources": [
+    "Ganguli B02 2492-2494"
+  ]
+}

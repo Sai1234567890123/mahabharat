@@ -1,0 +1,123 @@
+{
+  "tag": "sri",
+  "name": "Sri",
+  "title": "Goddess of grace",
+  "stage": "Vyasa's tale, painted vignette S2E07 sc15 E07-15-03 (main descriptor)",
+  "passport": "studio/cast/sri/passport.md",
+  "kind": "deity",
+  "sex": "female",
+  "age": 25,
+  "height_cm": 172,
+  "build": "slim",
+  "skin": "#4A2C1E",
+  "hair": {
+    "style": "long_loose",
+    "color": "#10121C"
+  },
+  "beard": {
+    "style": "none",
+    "color": "#10121C"
+  },
+  "headgear": {
+    "type": "diadem",
+    "color": "#D9A21B",
+    "accent": "#E8B23A",
+    "crest": "lotus",
+    "feather": false
+  },
+  "mark": {
+    "type": "none",
+    "color": "#C8501E"
+  },
+  "upper": {
+    "type": "shawl_wrap",
+    "color": "#E8B23A",
+    "accent": "#C8501E"
+  },
+  "uttariya": {
+    "type": "left_shoulder",
+    "color": "#E8B23A",
+    "border": "#C8501E"
+  },
+  "lower": {
+    "type": "skirt_long",
+    "color": "#E8B23A",
+    "border": "#C8501E",
+    "pattern": "plain"
+  },
+  "girdle": {
+    "type": "none",
+    "color": "#D9A21B"
+  },
+  "jewellery": {
+    "metal": "#D9A21B",
+    "collar": "none",
+    "earrings": "lotus",
+    "armlets": false,
+    "bracelets": "thin",
+    "anklets": false,
+    "necklace": "beads",
+    "sacred_thread": false,
+    "garland": "none"
+  },
+  "feet": "bare",
+  "held": {
+    "right": null,
+    "left": null,
+    "back": null
+  },
+  "extras": [
+    "halo"
+  ],
+  "pose": "stand",
+  "palette": [
+    {
+      "name": "Flame gold",
+      "hex": "#E8B23A"
+    },
+    {
+      "name": "Red-orange border",
+      "hex": "#C8501E"
+    },
+    {
+      "name": "Gold",
+      "hex": "#D9A21B"
+    },
+    {
+      "name": "Aura core",
+      "hex": "#FFF1C8"
+    },
+    {
+      "name": "Aura rim",
+      "hex": "#F07A2A"
+    },
+    {
+      "name": "Deep dark-brown skin",
+      "hex": "#4A2C1E"
+    }
+  ],
+  "callouts": [
+    "Draupadi's face, deep dark-brown skin (never lighter)",
+    "Very long blue-black hair loose to the waist",
+    "Gold lotus ornament at the parting",
+    "Necklace of small gold lotuses; lotus-bud ear drops",
+    "Flame-gold sari, deep red-orange border",
+    "Tears become golden lotuses on the stream",
+    "Ring of flame-light behind her; skin stays matte",
+    "Kneels at a mountain stream (flat painted card)"
+  ],
+  "drift_check": "Draupadi's face and dark skin, loose blue-black hair, flame-gold sari, two arms, tears as golden lotuses. Not four-armed Lakshmi with elephants.",
+  "tell": "Weeping, still, at the edge of the stream.",
+  "props": [
+    "sri_golden_lotus"
+  ],
+  "variants": [],
+  "canon_notes": [
+    "Five Indras, four in the cave before the fifth enters (B01 21716-21752).",
+    "Not the later four-armed Lakshmi on a lotus (B01 21683-21687)."
+  ],
+  "sources": [
+    "Ganguli B01 21676-21688 (woman of fire's splendour, tears to golden lotuses)",
+    "Ganguli B01 21750-21756 (celestial Sri)"
+  ]
+}

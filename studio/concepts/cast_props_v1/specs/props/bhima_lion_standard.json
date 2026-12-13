@@ -1,0 +1,40 @@
+{
+  "id": "bhima_lion_standard",
+  "name": "Bhima's lion standard",
+  "owners": [
+    "bhima"
+  ],
+  "type": "banner",
+  "length_m": 6.0,
+  "palette": [
+    {
+      "name": "Silver",
+      "hex": "#C9CDD2"
+    },
+    {
+      "name": "Lapis lazuli",
+      "hex": "#26619C"
+    },
+    {
+      "name": "Terracotta cloth",
+      "hex": "#A4472B"
+    }
+  ],
+  "params": {
+    "metal": "#C9CDD2",
+    "accent": "#26619C",
+    "cloth": "#A4472B",
+    "ornament": "none",
+    "emblem": "lion"
+  },
+  "callouts": [
+    "Gigantic silver lion",
+    "Eyes of lapis lazuli",
+    "Steeds of dappled antelope hue"
+  ],
+  "canon": "Standard of a gigantic silver lion with eyes of lapis lazuli (B07 4079-4080).",
+  "sources": [
+    "Ganguli B07 4079-4080",
+    "Ganguli B07 3923-3924"
+  ]
+}

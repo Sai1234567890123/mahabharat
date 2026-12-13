@@ -1,0 +1,40 @@
+{
+  "id": "sumitra_goad",
+  "name": "Sumitra's driving goad",
+  "owners": [
+    "sumitra"
+  ],
+  "type": "staff",
+  "length_m": 1.1,
+  "palette": [
+    {
+      "name": "Cane",
+      "hex": "#A88A5A"
+    },
+    {
+      "name": "Gold bands",
+      "hex": "#D9A21B"
+    },
+    {
+      "name": "Leather wrap",
+      "hex": "#694530"
+    }
+  ],
+  "params": {
+    "body": "#A88A5A",
+    "wood": "#A88A5A",
+    "metal": "#D9A21B",
+    "accent": "#694530",
+    "ornament": "band"
+  },
+  "callouts": [
+    "Cane goad tucked at the belt",
+    "Gold-banded grip: Abhimanyu's livery (design)",
+    "Never a weapon"
+  ],
+  "canon": "Design; he urges Abhimanyu's 'three-year old steeds, decked with golden trappings' (B07 5514-5516).",
+  "sources": [
+    "Ganguli B07 5514-5516",
+    "studio/cast/sumitra/passport.md"
+  ]
+}

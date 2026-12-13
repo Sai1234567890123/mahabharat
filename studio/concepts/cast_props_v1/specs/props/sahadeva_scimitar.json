@@ -1,0 +1,41 @@
+{
+  "id": "sahadeva_scimitar",
+  "name": "Sahadeva's huge scimitar",
+  "owners": [
+    "sahadeva"
+  ],
+  "type": "sword",
+  "length_m": 1.1,
+  "palette": [
+    {
+      "name": "Steel",
+      "hex": "#B8BEC4"
+    },
+    {
+      "name": "Gold grip bands",
+      "hex": "#D9A21B"
+    },
+    {
+      "name": "Cow-skin sheath",
+      "hex": "#4A3426"
+    }
+  ],
+  "params": {
+    "body": "#B8BEC4",
+    "metal": "#D9A21B",
+    "cloth": "#4A3426",
+    "ornament": "band",
+    "accent": "#3A2A1E",
+    "wood": "#3A2A1E"
+  },
+  "callouts": [
+    "Broad heavy blade, gentle forward curve",
+    "Gold-banded grip",
+    "Dark brown cow-skin sheath at the left hip",
+    "Never a straight sword"
+  ],
+  "canon": "'This huge scimitar, cased in a sheath of cow-skin, strong and irresistible belongeth to Sahadeva' (B04 3710-3711).",
+  "sources": [
+    "Ganguli B04 3710-3711"
+  ]
+}

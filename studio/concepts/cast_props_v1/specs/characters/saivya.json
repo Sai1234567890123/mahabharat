@@ -1,0 +1,126 @@
+{
+  "tag": "saivya",
+  "name": "Saivya",
+  "title": "Exiled queen of the Salwas, Satyavan's mother",
+  "stage": "Savitri's year, S4E14 (main descriptor; storybook grade)",
+  "passport": "studio/cast/saivya/passport.md",
+  "kind": "human",
+  "sex": "female",
+  "age": 60,
+  "height_cm": 152,
+  "build": "petite",
+  "skin": "#946240",
+  "hair": {
+    "style": "braid",
+    "color": "#A8A49C"
+  },
+  "beard": {
+    "style": "none",
+    "color": "#A8A49C"
+  },
+  "headgear": {
+    "type": "none",
+    "color": "#8E8676",
+    "accent": "#8A5240",
+    "crest": "none",
+    "feather": false
+  },
+  "mark": {
+    "type": "none",
+    "color": "#8E8676"
+  },
+  "upper": {
+    "type": "breast_band",
+    "color": "#8E8676",
+    "accent": "#8A5240"
+  },
+  "uttariya": {
+    "type": "over_head",
+    "color": "#8E8676",
+    "border": "#8A5240"
+  },
+  "lower": {
+    "type": "antariya_pleated",
+    "color": "#8E8676",
+    "border": "#8A5240",
+    "pattern": "plain"
+  },
+  "girdle": {
+    "type": "none",
+    "color": "#8E8676"
+  },
+  "jewellery": {
+    "metal": "#6A2E1E",
+    "collar": "none",
+    "earrings": "none",
+    "armlets": false,
+    "bracelets": "thin",
+    "anklets": false,
+    "necklace": "none",
+    "sacred_thread": false,
+    "garland": "none"
+  },
+  "feet": "bare",
+  "held": {
+    "right": null,
+    "left": null,
+    "back": null
+  },
+  "extras": [],
+  "pose": "stand",
+  "palette": [
+    {
+      "name": "Bark grey",
+      "hex": "#8E8676"
+    },
+    {
+      "name": "Faded madder",
+      "hex": "#8A5240"
+    },
+    {
+      "name": "Seed red-brown",
+      "hex": "#6A2E1E"
+    },
+    {
+      "name": "Grey hair",
+      "hex": "#A8A49C"
+    }
+  ],
+  "callouts": [
+    "Small and slight, about sixty, thin strong arms",
+    "Sweet, careworn face; warm worried eyes",
+    "Long grey hair in one loose plait",
+    "Faded bark-grey cotton sari, end over the head",
+    "Faded madder-brown border only",
+    "No jewellery but a red-brown seed cord",
+    "Sighted (design); only Dyumatsena is blind",
+    "Storybook grade: softer values, paper grain"
+  ],
+  "drift_check": "An old, gentle, sighted mother in forest cotton. Never a queen in silk in any tagged shot.",
+  "tell": "Keeps touching the people she loves: Savitri's hair, her husband's arm, her son's face.",
+  "props": [],
+  "variants": [
+    {
+      "label": "Night search (E14-10-03)",
+      "override": {
+        "hair": {
+          "style": "long_loose",
+          "color": "#A8A49C"
+        },
+        "uttariya": {
+          "type": "left_shoulder",
+          "color": "#8E8676",
+          "border": "#8A5240"
+        }
+      }
+    }
+  ],
+  "canon_notes": [
+    "Ganguli states only Dyumatsena's blindness; she is sighted (flagged for sai)"
+  ],
+  "sources": [
+    "Ganguli B03 30987-30989 (child at her breast)",
+    "B03 31537-31549 (the search)",
+    "B03 31675-31677 (home in a litter)"
+  ]
+}

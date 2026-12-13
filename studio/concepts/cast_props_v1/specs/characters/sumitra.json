@@ -1,0 +1,118 @@
+{
+  "tag": "sumitra",
+  "name": "Sumitra",
+  "title": "Abhimanyu's charioteer",
+  "stage": "The thirteenth day, S6E19 (main descriptor)",
+  "passport": "studio/cast/sumitra/passport.md",
+  "kind": "human",
+  "sex": "male",
+  "age": 55,
+  "height_cm": 166,
+  "build": "athletic",
+  "skin": "#875A3A",
+  "hair": {
+    "style": "short",
+    "color": "#8A8680"
+  },
+  "beard": {
+    "style": "short",
+    "color": "#9A968E"
+  },
+  "headgear": {
+    "type": "turban",
+    "color": "#D8CBB0",
+    "accent": "#4E7C80",
+    "crest": "none",
+    "feather": false
+  },
+  "mark": {
+    "type": "none",
+    "color": "#D8CBB0"
+  },
+  "upper": {
+    "type": "cuirass",
+    "color": "#694530",
+    "accent": "#D8CBB0"
+  },
+  "uttariya": {
+    "type": "none",
+    "color": "#D8CBB0",
+    "border": "#4E7C80"
+  },
+  "lower": {
+    "type": "dhoti_short",
+    "color": "#D8CBB0",
+    "border": "#4E7C80",
+    "pattern": "plain"
+  },
+  "girdle": {
+    "type": "sash",
+    "color": "#694530"
+  },
+  "jewellery": {
+    "metal": "#A88A4E",
+    "collar": "none",
+    "earrings": "studs",
+    "armlets": false,
+    "bracelets": "wide",
+    "anklets": false,
+    "necklace": "none",
+    "sacred_thread": false,
+    "garland": "none"
+  },
+  "feet": "bare",
+  "held": {
+    "right": "sumitra_goad",
+    "left": null,
+    "back": null
+  },
+  "extras": [],
+  "pose": "holds_weapon_low",
+  "palette": [
+    {
+      "name": "Sand cotton",
+      "hex": "#D8CBB0"
+    },
+    {
+      "name": "Dusty teal livery",
+      "hex": "#4E7C80"
+    },
+    {
+      "name": "Leather",
+      "hex": "#694530"
+    },
+    {
+      "name": "Brass studs",
+      "hex": "#A88A4E"
+    },
+    {
+      "name": "Goad gold bands",
+      "hex": "#D9A21B"
+    }
+  ],
+  "callouts": [
+    "About 55: short grey beard and moustache",
+    "Tight sand-coloured cloth turban",
+    "Sand sleeved jacket, dusty-teal border",
+    "Padded leather breast guard laced over it",
+    "Wide leather belt and leather bracers",
+    "Reins of three horses in both fists",
+    "Cane goad with gold-banded grip: Abhimanyu's livery"
+  ],
+  "drift_check": "Fifty-five, grey short beard, sand turban, sand and dusty teal, leather breast guard, reins in both fists. Gold mail, a crown, a bow, a young face or a wound means a failed shot.",
+  "tell": "Shoulders up, eyes forward, mouth tight; one look back, then he drives.",
+  "props": [
+    "sumitra_goad",
+    "abhimanyu_karnikara_standard"
+  ],
+  "variants": [],
+  "canon_notes": [
+    "His fate is not told: never show him killed (B07 6707-6709)",
+    "Three horses is a design choice; Ganguli gives no count",
+    "Drives Abhimanyu's car (shared asset with @abhimanyu)"
+  ],
+  "sources": [
+    "Ganguli B07 5464-5466, 5494-5516 (the warning, three-year-old steeds)",
+    "Ganguli B07 6707-6709 (steeds and flank drivers slain)"
+  ]
+}

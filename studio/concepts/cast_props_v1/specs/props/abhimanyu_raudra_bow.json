@@ -1,0 +1,38 @@
+{
+  "id": "abhimanyu_raudra_bow",
+  "name": "The Raudra bow",
+  "owners": [
+    "abhimanyu"
+  ],
+  "type": "bow",
+  "length_m": 1.8,
+  "palette": [
+    {
+      "name": "Gold band",
+      "hex": "#D9A21B"
+    },
+    {
+      "name": "Teal grip",
+      "hex": "#176079"
+    },
+    {
+      "name": "Horn wood",
+      "hex": "#6B4A2A"
+    }
+  ],
+  "params": {
+    "body": "#6B4A2A",
+    "metal": "#D9A21B",
+    "accent": "#176079",
+    "ornament": "band"
+  },
+  "callouts": [
+    "Long bow with gold bands",
+    "Peacock-teal grip (design)",
+    "Bow IK shared with Arjuna's rig"
+  ],
+  "canon": "'That excellent and best of bows, called the Raudra', given by Balarama (B07 4102-4105).",
+  "sources": [
+    "Ganguli B07 4102-4105"
+  ]
+}

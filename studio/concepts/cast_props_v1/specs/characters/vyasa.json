@@ -1,0 +1,148 @@
+{
+  "tag": "vyasa",
+  "name": "Vyasa",
+  "title": "Krishna-Dwaipayana, author-sage of the Mahabharata",
+  "stage": "The Scribe, S1E01 (main descriptor)",
+  "passport": "studio/cast/vyasa/passport.md",
+  "kind": "sage",
+  "sex": "male",
+  "age": 65,
+  "height_cm": 170,
+  "build": "slim",
+  "skin": "#6E4630",
+  "hair": {
+    "style": "jata",
+    "color": "#7A4A2C"
+  },
+  "beard": {
+    "style": "long",
+    "color": "#4E4038"
+  },
+  "headgear": {
+    "type": "none",
+    "color": "#7A4A2C",
+    "accent": "#B8B2A8",
+    "crest": "none",
+    "feather": false
+  },
+  "mark": {
+    "type": "tripundra",
+    "color": "#F2EFE6"
+  },
+  "upper": {
+    "type": "bare",
+    "color": "#7A4E2A",
+    "accent": "#7A4E2A"
+  },
+  "uttariya": {
+    "type": "left_shoulder",
+    "color": "#7A4E2A",
+    "border": "#7A4E2A"
+  },
+  "lower": {
+    "type": "dhoti_long",
+    "color": "#C0782E",
+    "border": "#C0782E",
+    "pattern": "plain"
+  },
+  "girdle": {
+    "type": "rope",
+    "color": "#A08A5A"
+  },
+  "jewellery": {
+    "metal": "#5A3424",
+    "collar": "none",
+    "earrings": "none",
+    "armlets": false,
+    "bracelets": "thin",
+    "anklets": false,
+    "necklace": "rudraksha",
+    "sacred_thread": false,
+    "garland": "none"
+  },
+  "feet": "bare",
+  "held": {
+    "right": null,
+    "left": "vyasa_palm_leaf_bundles",
+    "back": null
+  },
+  "extras": [
+    "rosary"
+  ],
+  "pose": "blessing",
+  "palette": [
+    {
+      "name": "Skin, dark weather-worn",
+      "hex": "#6E4630"
+    },
+    {
+      "name": "Copper locks",
+      "hex": "#7A4A2C"
+    },
+    {
+      "name": "Silver streaks",
+      "hex": "#B8B2A8"
+    },
+    {
+      "name": "Ochre-brown uttariya",
+      "hex": "#7A4E2A"
+    },
+    {
+      "name": "Saffron-ochre antariya",
+      "hex": "#C0782E"
+    },
+    {
+      "name": "Kusa straw",
+      "hex": "#C9B57A"
+    }
+  ],
+  "callouts": [
+    "High jatamukuta of COPPER matted locks, silver streaks",
+    "Thick rough silver-streaked dark beard to the chest",
+    "Three white ash tripundra lines",
+    "Rudraksha at the neck and wrists",
+    "Bare torso, ochre-brown uttariya on one shoulder",
+    "Saffron-ochre antariya; barefoot",
+    "Seated cross-legged on a kusa mat in most shots",
+    "No crown, no gold anywhere"
+  ],
+  "drift_check": "Copper-and-silver matted topknot (not pure white, not black), three-line tripundra, rudraksha, bare torso with one ochre uttariya, no crown, no gold.",
+  "tell": "Stillness with eyes half-closed; lips move as he dictates, hands stay on his knees.",
+  "props": [
+    "vyasa_palm_leaf_bundles",
+    "vyasa_akshamala"
+  ],
+  "variants": [
+    {
+      "label": "At the niyoga, about forty (S1E03)",
+      "override": {
+        "skin": "#5E3A26",
+        "hair": {
+          "style": "jata",
+          "color": "#8A4A26"
+        },
+        "beard": {
+          "style": "full",
+          "color": "#2A1E18"
+        },
+        "held": {
+          "right": null,
+          "left": null,
+          "back": null
+        },
+        "pose": "stand"
+      }
+    }
+  ],
+  "canon_notes": [
+    "At the niyoga: dark visage, copper locks, blazing eyes, grim beard, not serene white (B01 13010-13013)",
+    "He states consequences, never curses Ambika and Ambalika",
+    "Palm leaves blank until Ganesha writes; tusk break is 'added', not Ganguli",
+    "Ganguli has munis around him when Brahma comes (B01 422)"
+  ],
+  "sources": [
+    "Ganguli B01 414-486 (Brahma, Ganesha, dictation)",
+    "Ganguli B01 6956-6958 (island birth)",
+    "Ganguli B01 13011-13012 (copper locks)"
+  ]
+}

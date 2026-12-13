@@ -1,0 +1,190 @@
+{
+  "tag": "duhshasana",
+  "name": "Duhshasana",
+  "title": "Second Kaurava prince",
+  "stage": "Prince, S2E06-S3E10 (main descriptor, without cuirass)",
+  "kind": "human",
+  "sex": "male",
+  "age": 35,
+  "height_cm": 182,
+  "build": "athletic",
+  "skin": "#5A3A28",
+  "hair": {
+    "style": "top_knot",
+    "color": "#120E0C"
+  },
+  "beard": {
+    "style": "short",
+    "color": "#120E0C"
+  },
+  "headgear": {
+    "type": "crown_low",
+    "color": "#3A2A24",
+    "accent": "#9C3A22",
+    "crest": "jewel",
+    "feather": false
+  },
+  "mark": {
+    "type": "vertical_line",
+    "color": "#B3301E"
+  },
+  "upper": {
+    "type": "bare",
+    "color": "#2B2A2E",
+    "accent": "#A65A2E"
+  },
+  "uttariya": {
+    "type": "left_shoulder",
+    "color": "#2B2A2E",
+    "border": "#7A3B22"
+  },
+  "lower": {
+    "type": "antariya_pleated",
+    "color": "#2B2A2E",
+    "border": "#7A3B22",
+    "pattern": "temple_border"
+  },
+  "girdle": {
+    "type": "gold_belt",
+    "color": "#A65A2E"
+  },
+  "jewellery": {
+    "metal": "#A65A2E",
+    "collar": "thin",
+    "earrings": "studs",
+    "armlets": true,
+    "bracelets": "wide",
+    "anklets": false,
+    "necklace": "beads",
+    "sacred_thread": false,
+    "garland": "none"
+  },
+  "feet": "bare",
+  "held": {
+    "right": "duhshasana_sword",
+    "left": null,
+    "back": null
+  },
+  "extras": [],
+  "pose": "holds_weapon_low",
+  "palette": [
+    {
+      "name": "Charcoal",
+      "hex": "#2B2A2E"
+    },
+    {
+      "name": "Copper",
+      "hex": "#A65A2E"
+    },
+    {
+      "name": "Rust red",
+      "hex": "#7A3B22"
+    },
+    {
+      "name": "Carnelian",
+      "hex": "#9C3A22"
+    },
+    {
+      "name": "Blackened copper",
+      "hex": "#3A2A24"
+    }
+  ],
+  "callouts": [
+    "Small pointed crown, blackened copper, carnelian",
+    "High tight hair-knot",
+    "Thin moustache, short pointed chin beard",
+    "Red tilak streak",
+    "Lean, long dark arms (never Duryodhana's bulk)",
+    "Charcoal silk dhoti, rust-red and copper border",
+    "Carnelian beads and copper plaques",
+    "Copper, never gold"
+  ],
+  "drift_check": "Dark brown skin, lean and long-armed; charcoal and copper, not gold; high hair-knot; thin moustache and chin beard.",
+  "tell": "Restless and loud: moves first, grabs, points, mimics; red-rimmed eyes in anger; dances when he gloats.",
+  "props": [
+    "duhshasana_sword",
+    "duhshasana_bow",
+    "duhshasana_banner"
+  ],
+  "variants": [
+    {
+      "label": "War, copper scale (S6E19-21)",
+      "override": {
+        "upper": {
+          "type": "scale_mail",
+          "color": "#3A2A24",
+          "accent": "#A65A2E"
+        },
+        "uttariya": {
+          "type": "none",
+          "color": "#2B2A2E",
+          "border": "#7A3B22"
+        },
+        "held": {
+          "right": "duhshasana_sword",
+          "left": "duhshasana_bow",
+          "back": null
+        }
+      }
+    },
+    {
+      "label": "Boy prince, about 14 (S1E05)",
+      "override": {
+        "age": 14,
+        "height_cm": 160,
+        "build": "slim",
+        "beard": {
+          "style": "none",
+          "color": "#120E0C"
+        },
+        "headgear": {
+          "type": "none",
+          "color": "#000000",
+          "accent": "#000000",
+          "crest": "none",
+          "feather": false
+        },
+        "uttariya": {
+          "type": "none",
+          "color": "#2B2A2E",
+          "border": "#7A3B22"
+        },
+        "lower": {
+          "type": "dhoti_short",
+          "color": "#2B2A2E",
+          "border": "#7A3B22",
+          "pattern": "plain"
+        },
+        "jewellery": {
+          "metal": "#A65A2E",
+          "collar": "none",
+          "earrings": "studs",
+          "armlets": true,
+          "bracelets": "none",
+          "anklets": false,
+          "necklace": "none",
+          "sacred_thread": false,
+          "garland": "none"
+        },
+        "held": {
+          "right": null,
+          "left": null,
+          "back": null
+        },
+        "pose": "stand"
+      }
+    }
+  ],
+  "canon_notes": [
+    "Draupadi washing hair in his blood: not in Ganguli, never staged",
+    "His hand in Draupadi's hair shown once, wide, from behind or in shadow",
+    "Death by Bhima's mace: no wound, no blood in frame"
+  ],
+  "sources": [
+    "Ganguli B02 6466-6492 (blood-red eyes, drags Draupadi)",
+    "Ganguli B05 10950 ('Dussasana's dark arm')",
+    "Ganguli B08 2315-2325 (sword thrown)",
+    "Ganguli B08 10455-10475 (death)"
+  ],
+  "passport": "studio/cast/duhshasana/passport.md"
+}

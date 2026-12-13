@@ -1,0 +1,179 @@
+{
+  "tag": "amba",
+  "passport": "studio/cast/amba/passport.md",
+  "name": "Amba",
+  "title": "Eldest princess of Kasi",
+  "stage": "Princess at the Kasi self-choice, S1E03 sc02-sc07 (main descriptor)",
+  "kind": "human",
+  "sex": "female",
+  "age": 18,
+  "height_cm": 170,
+  "build": "slim",
+  "skin": "#D8A97E",
+  "hair": {
+    "style": "braid",
+    "color": "#16110E"
+  },
+  "beard": {
+    "style": "none",
+    "color": "#16110E"
+  },
+  "headgear": {
+    "type": "diadem",
+    "color": "#D9A21B",
+    "accent": "#B3263A",
+    "crest": "jewel",
+    "feather": false
+  },
+  "mark": {
+    "type": "none",
+    "color": "#B3263A"
+  },
+  "upper": {
+    "type": "shawl_wrap",
+    "color": "#B3263A",
+    "accent": "#D9A21B"
+  },
+  "uttariya": {
+    "type": "left_shoulder",
+    "color": "#B3263A",
+    "border": "#D9A21B"
+  },
+  "lower": {
+    "type": "antariya_pleated",
+    "color": "#B3263A",
+    "border": "#D9A21B",
+    "pattern": "plain"
+  },
+  "girdle": {
+    "type": "plaque_girdle",
+    "color": "#D9A21B"
+  },
+  "jewellery": {
+    "metal": "#D9A21B",
+    "collar": "broad",
+    "earrings": "hoops",
+    "armlets": false,
+    "bracelets": "thin",
+    "anklets": false,
+    "necklace": "none",
+    "sacred_thread": false,
+    "garland": "none"
+  },
+  "feet": "bare",
+  "held": {
+    "right": "amba_swayamvara_garland",
+    "left": null,
+    "back": null
+  },
+  "extras": [],
+  "pose": "stand",
+  "palette": [
+    {
+      "name": "Safflower red",
+      "hex": "#B3263A"
+    },
+    {
+      "name": "Gold",
+      "hex": "#D9A21B"
+    },
+    {
+      "name": "Jasmine white",
+      "hex": "#F4F0E4"
+    },
+    {
+      "name": "Bark brown (ascetic)",
+      "hex": "#6A5641"
+    },
+    {
+      "name": "Ash (ascetic)",
+      "hex": "#BDB7AA"
+    }
+  ],
+  "callouts": [
+    "Safflower-red silk sari, narrow gold border",
+    "Sari end over left shoulder, lifts as a veil",
+    "One long plait wound with white jasmine",
+    "Thin gold forehead chain, single red stone",
+    "Gold collar of small leaves; gold ear drops",
+    "Fair: lighter than her sisters' molten gold",
+    "Tallest and straightest of the three sisters",
+    "No stitched blouse; never weeping or crumpled"
+  ],
+  "drift_check": "Safflower-red silk, one long jasmine plait, steady eyes, the tallest of the three. Weeping, crumpled poses, a modern stitched blouse, or Draupadi's red means a failed shot.",
+  "tell": "Decides, then acts without looking back; hands still, chin level, a soft smile that does not reach the eyes.",
+  "props": [
+    "amba_swayamvara_garland"
+  ],
+  "variants": [
+    {
+      "label": "In penance (S1E03 sc07, flash-forward)",
+      "override": {
+        "skin": "#B08460",
+        "hair": {
+          "style": "jata",
+          "color": "#2A2420"
+        },
+        "headgear": {
+          "type": "none",
+          "color": "#2A2420",
+          "accent": "#2A2420",
+          "crest": "none",
+          "feather": false
+        },
+        "upper": {
+          "type": "bark",
+          "color": "#6A5641",
+          "accent": "#BDB7AA"
+        },
+        "uttariya": {
+          "type": "none",
+          "color": "#6A5641",
+          "border": "#6A5641"
+        },
+        "lower": {
+          "type": "bark_skirt",
+          "color": "#6A5641",
+          "border": "#6A5641",
+          "pattern": "plain"
+        },
+        "jewellery": {
+          "metal": "#B3263A",
+          "collar": "none",
+          "earrings": "none",
+          "armlets": false,
+          "bracelets": "thin",
+          "anklets": false,
+          "necklace": "none",
+          "sacred_thread": false,
+          "garland": "none"
+        },
+        "held": {
+          "right": null,
+          "left": null,
+          "back": null
+        },
+        "extras": [
+          "ash_body"
+        ],
+        "girdle": {
+          "type": "rope",
+          "color": "#6A5641"
+        }
+      }
+    }
+  ],
+  "canon_notes": [
+    "Fair, 'of the fairest complexion' (B05 22269-22270); molten gold is her sisters'",
+    "She did not garland Salwa: chosen 'at heart' only (B01 12596-12599)",
+    "No ever-fresh lotus garland of Kartikeya (later telling)",
+    "Pyre: firelight and silhouette only, no body in the fire"
+  ],
+  "sources": [
+    "Ganguli B01 12595-12605 (soft smile, Saubha)",
+    "Ganguli B01 12609-12611 (sisters tall, black curly hair)",
+    "Ganguli B05 22152-22160 (penance, matted locks)",
+    "Ganguli B05 22265-22274 (fairest complexion, the pyre)",
+    "research/costume_textiles_jewellery.md rules 1-2 (unstitched antariya and uttariya)"
+  ]
+}

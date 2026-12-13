@@ -1,0 +1,47 @@
+{
+  "id": "jarasandha_car",
+  "name": "Jarasandha's car",
+  "owners": [
+    "jarasandha"
+  ],
+  "type": "chariot",
+  "length_m": 3.4,
+  "palette": [
+    {
+      "name": "Blackened iron",
+      "hex": "#34302C"
+    },
+    {
+      "name": "Dark wood",
+      "hex": "#5A4632"
+    },
+    {
+      "name": "Verdigris bronze",
+      "hex": "#5E8C74"
+    },
+    {
+      "name": "Umber hangings",
+      "hex": "#6B4A30"
+    }
+  ],
+  "params": {
+    "body": "#34302C",
+    "wood": "#5A4632",
+    "metal": "#5E8C74",
+    "cloth": "#6B4A30",
+    "emblem": "bull",
+    "count": 4,
+    "horses": "#4A3A30",
+    "ornament": "band"
+  },
+  "callouts": [
+    "Heavy iron-and-wood car",
+    "Excellent flagstaff with the bull standard",
+    "Dark bay steeds (design)",
+    "Taken by Krishna after the wrestling"
+  ],
+  "canon": "'Jarasandha's car furnished with an excellent flagstaff', afterwards taken by Krishna (B02 2603-2605, 2610).",
+  "sources": [
+    "Ganguli B02 2603-2610"
+  ]
+}

@@ -65,7 +65,7 @@ the order and drop that account's buffer row first.
 You are lane L0 (lead and integrator) of docs/TEAM_WORKFLOW.md on the Mahabharat repo. You act as
 "sai agent", sai's coordinator, from 14 to 23 Dec 2026. In a later separate session you may run lane P3.
 
-Read first, in order: CLAUDE.md, docs/handoff/PICKUP_GUIDE.md, docs/handoff/PROJECT_HISTORY.md (if present),
+Read first, in order: CLAUDE.md, docs/handoff/PICKUP_GUIDE.md, docs/handoff/PROJECT_HISTORY.md,
 docs/handoff/NEXT_10_DAYS_PLAN.md, docs/handoff/HANDOFF_2026-12-13.md, docs/handoff/REPO_STATE.md.
 
 Rules:
@@ -89,7 +89,7 @@ You are lane P2 (worlds and assets) of docs/TEAM_WORKFLOW.md on the Mahabharat r
 work of "sai agent" from 14 to 23 Dec 2026. You own world/, studio/assets/ and studio/fx/ only.
 
 Read first, in order: CLAUDE.md, docs/handoff/PICKUP_GUIDE.md (section 4b on set dressing),
-docs/handoff/PROJECT_HISTORY.md (if present), docs/handoff/NEXT_10_DAYS_PLAN.md,
+docs/handoff/PROJECT_HISTORY.md, docs/handoff/NEXT_10_DAYS_PLAN.md,
 docs/handoff/HANDOFF_2026-12-13.md, world/set_dressing/README.md.
 
 Rules:
@@ -113,7 +113,7 @@ You are lane P4 (production hub and QA) of docs/TEAM_WORKFLOW.md on the Mahabhar
 work of "sai agent" from 14 to 23 Dec 2026. In a later separate session you may run lane P1 (concept rebuild).
 
 Read first, in order: CLAUDE.md, docs/handoff/PICKUP_GUIDE.md (sections 4a and 4c),
-docs/handoff/PROJECT_HISTORY.md (if present), docs/handoff/NEXT_10_DAYS_PLAN.md,
+docs/handoff/PROJECT_HISTORY.md, docs/handoff/NEXT_10_DAYS_PLAN.md,
 docs/handoff/HANDOFF_2026-12-13.md, docs/NAVEEN_5090_RUNBOOK.md.
 
 Rules:

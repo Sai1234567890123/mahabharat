@@ -38,7 +38,7 @@ user unless the row says the page is public.
 | How epic mythological films are made, and the pipeline for EP01 | https://claude.ai/artifact/QvZaycPjDY9ftdQMjHJNPA | Doc | 2026-11-26 02:53 | not saved: Docs type, read refused |
 | Arjuna vs Karna: hand-animated 3D pipeline (revised plan) | https://claude.ai/artifact/JgGeSZT8uu83NfWCjN8QL7 | Doc | 2026-11-16 16:43 | not saved: Docs type, read refused |
 | Arjuna vs Karna trailer: production plan | https://claude.ai/artifact/EA6Y2A3eSLsXtT4urZELCf | Doc | 2026-11-15 10:42 | not saved: Docs type, read refused |
-| Azure for Students: what the $100 can do for Mahabharat | https://claude.ai/artifact/MCFdyym59gT8RuZmnr4upU | Doc | 2026-11-13 15:38 | not saved: Docs type, read refused (also about credit and billing) |
+| Azure for Students note | https://claude.ai/artifact/MCFdyym59gT8RuZmnr4upU | Doc | 2026-11-13 15:38 | not saved: Docs type, read refused (also about credit and billing) |
 | Krishna TRELLIS.2 preview | https://claude.ai/artifact/MH8wYFmbALzTGsd9CpDTUX | Interactive 3D preview of the Krishna TRELLIS.2 mesh | 2026-10-12 15:39 | not saved: too long to copy in this session (3204 lines, embedded mesh) |
 | Mahabharata Series Database | https://claude.ai/artifact/EN5fyWKDFJ3gwBXJFHbEtM | Browse all 18 parvas by chapter, scene and shot, with the series bible | 2026-10-09 20:21 | not saved: too long to copy in this session (216 lines plus data.json, BIBLE.md) |
 | Time Trotter Locations | https://claude.ai/artifact/JvhvUGd2ybmDd3nzFP8CmJ | Varanasi environment kits matched against film stills, iteration 3 | 2026-11-01 04:58 | not saved: not read in this session (time limit) |

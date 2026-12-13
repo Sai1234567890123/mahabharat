@@ -1,0 +1,142 @@
+{
+ "concept_id": "CON-0032",
+ "title": "Impact-Frame Starburst Flash",
+ "build_s": 0.5,
+ "coverage": {
+  "smoke": {
+   "frac": 0.2037,
+   "cx": 0.509,
+   "cy": 0.336,
+   "x0": 0.229,
+   "x1": 0.793,
+   "y0": 0.0,
+   "y1": 0.732
+  },
+  "starburst": {
+   "frac": 0.1194,
+   "cx": 0.489,
+   "cy": 0.368,
+   "x0": 0.138,
+   "x1": 0.79,
+   "y0": 0.0,
+   "y1": 0.866
+  },
+  "arrows": {
+   "frac": 0.0073,
+   "cx": 0.477,
+   "cy": 0.442,
+   "x0": 0.019,
+   "x1": 0.915,
+   "y0": 0.341,
+   "y1": 0.709
+  },
+  "field": {
+   "frac": 0.2838,
+   "cx": 0.592,
+   "cy": 0.844,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.553,
+   "y1": 1.0
+  },
+  "ground": {
+   "frac": 0.0
+  },
+  "_camera": {
+   "lens": 28.0,
+   "z": 3.5,
+   "pitch": 7.8,
+   "dof": false
+  }
+ },
+ "check_s": 0.1,
+ "render_s": 2.1,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 58.7,
+  "colour": 49.4,
+  "light": 74.6,
+  "shape": 51.1,
+  "cell": [
+   8,
+   4
+  ],
+  "median_cell_score": 32.0,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0011_Demr62Ez2-b.jpg"
+ },
+ "old_vs_reel": {
+  "score": 42.6,
+  "colour": 29.5,
+  "light": 61.9,
+  "shape": 35.2,
+  "cell": [
+   4,
+   1
+  ],
+  "median_cell_score": 23.7,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0011_Demr62Ez2-b.jpg"
+ },
+ "vs_old_frame": {
+  "score": 19.7,
+  "colour": 33.5,
+  "light": 13.5,
+  "shape": 10.7,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/concept_frames/CON-0032.jpg"
+ },
+ "target_cell": null,
+ "checklist": [
+  {
+   "item": "Jagged radial starburst shockwave at the collision",
+   "src": "description / assets",
+   "auto": "pass",
+   "why": "starburst 0.119"
+  },
+  {
+   "item": "Two divine arrows meeting mid-air",
+   "src": "description",
+   "auto": "pass",
+   "why": "arrows 0.007"
+  },
+  {
+   "item": "Smoke blooming outward",
+   "src": "description",
+   "auto": "pass",
+   "why": "smoke 0.204"
+  },
+  {
+   "item": "Battlefield below (chariots, ground)",
+   "src": "style shot_scale",
+   "auto": "pass",
+   "why": "field 0.284"
+  },
+  {
+   "item": "Stark white-cyan high-contrast spikes",
+   "src": "lighting",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "Navy-black ambient, white-hot core, orange-gold sparks; dutch-tilted anime impact frame",
+   "src": "palette / camera_angle / style",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 4,
+ "auto_total": 4,
+ "sanity": {
+  "ok": true,
+  "flags": [],
+  "lum_mean": 0.248,
+  "lum_std": 0.34,
+  "edges": 0.178,
+  "subject_cover": 0.41,
+  "tagged_cover": 0.614
+ },
+ "gate": "pass",
+ "visual": {
+  "4": "pass: big white spikes with cyan edging radiate from a white-hot core against near-black",
+  "5": "partial: navy-black, white core and dutch tilt read as an impact frame; orange sparks are tiny, the lit smoke puffs read as a pale grey-blue cloud ring, and the ink pass turns the soldier line into busy toy cut-outs"
+ }
+}

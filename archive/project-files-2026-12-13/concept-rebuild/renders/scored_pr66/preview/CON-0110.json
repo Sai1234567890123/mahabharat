@@ -1,0 +1,177 @@
+{
+ "concept_id": "CON-0110",
+ "title": "Cosmic Chariot: Gandiva Draw with Solar Wheels",
+ "build_s": 1.5,
+ "coverage": {
+  "cosmos": {
+   "frac": 0.5232,
+   "cx": 0.517,
+   "cy": 0.314,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.0,
+   "y1": 0.693
+  },
+  "embers": {
+   "frac": 0.0137,
+   "cx": 0.52,
+   "cy": 0.488,
+   "x0": 0.003,
+   "x1": 1.0,
+   "y0": 0.0,
+   "y1": 1.0
+  },
+  "chariot": {
+   "frac": 0.2923,
+   "cx": 0.528,
+   "cy": 0.644,
+   "x0": 0.219,
+   "x1": 1.0,
+   "y0": 0.0,
+   "y1": 1.0
+  },
+  "arjuna": {
+   "frac": 0.0202,
+   "cx": 0.432,
+   "cy": 0.468,
+   "x0": 0.364,
+   "x1": 0.545,
+   "y0": 0.24,
+   "y1": 0.642
+  },
+  "arrow_fire": {
+   "frac": 0.009,
+   "cx": 0.571,
+   "cy": 0.382,
+   "x0": 0.492,
+   "x1": 0.639,
+   "y0": 0.279,
+   "y1": 0.458
+  },
+  "wheel_glow": {
+   "frac": 0.0448,
+   "cx": 0.649,
+   "cy": 0.772,
+   "x0": 0.495,
+   "x1": 0.793,
+   "y0": 0.564,
+   "y1": 1.0
+  },
+  "ground": {
+   "frac": 0.1485,
+   "cx": 0.391,
+   "cy": 0.874,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.693,
+   "y1": 1.0
+  },
+  "_camera": {
+   "lens": 30.0,
+   "z": 1.45,
+   "pitch": 6.8,
+   "dof": false
+  }
+ },
+ "check_s": 26.9,
+ "render_s": 27.7,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 31.7,
+  "colour": 33.2,
+  "light": 39.0,
+  "shape": 21.6,
+  "cell": [
+   5,
+   7
+  ],
+  "median_cell_score": 17.7,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0096_DgHiq9KS2zP.jpg"
+ },
+ "old_vs_reel": {
+  "score": 46.8,
+  "colour": 50.3,
+  "light": 38.8,
+  "shape": 52.1,
+  "cell": [
+   3,
+   9
+  ],
+  "median_cell_score": 33.3,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0096_DgHiq9KS2zP.jpg"
+ },
+ "vs_old_frame": {
+  "score": 32.6,
+  "colour": 15.9,
+  "light": 53.5,
+  "shape": 27.7,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/concept_frames/CON-0110.jpg"
+ },
+ "target_cell": null,
+ "checklist": [
+  {
+   "item": "Ornate golden chariot at heroic scale",
+   "src": "required_assets / story_purpose",
+   "auto": "pass",
+   "why": "chariot 0.292"
+  },
+  {
+   "item": "Arjuna at full bow draw on the deck",
+   "src": "animation_requirements",
+   "auto": "pass",
+   "why": "arjuna 0.020"
+  },
+  {
+   "item": "Glowing fire arrow tip / meteor projectile",
+   "src": "lighting_plan / vfx_elements",
+   "auto": "pass",
+   "why": "arrow_fire 0.009"
+  },
+  {
+   "item": "Solar / lunar glowing chariot wheels with fiery under-glow",
+   "src": "story_purpose / vfx_elements",
+   "auto": "pass",
+   "why": "wheel_glow 0.045"
+  },
+  {
+   "item": "Volcanic embers and radial speed lines",
+   "src": "vfx_requirements / vfx_elements",
+   "auto": "pass",
+   "why": "embers 0.014"
+  },
+  {
+   "item": "Dark cosmos and slate storm clouds",
+   "src": "lighting_plan / palette",
+   "auto": "pass",
+   "why": "cosmos 0.523"
+  },
+  {
+   "item": "Low heroic angle",
+   "src": "camera_plan",
+   "auto": "pass",
+   "why": "camera z_max ok; camera pitch_min ok"
+  },
+  {
+   "item": "Obsidian black, molten gold rim, fiery orange, ember red; graphic cel look",
+   "src": "lighting_plan palette / art_style",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 7,
+ "auto_total": 7,
+ "sanity": {
+  "ok": true,
+  "flags": [],
+  "lum_mean": 0.166,
+  "lum_std": 0.222,
+  "edges": 0.331,
+  "subject_cover": 0.858,
+  "tagged_cover": 1.052
+ },
+ "gate": "pass",
+ "visual": {
+  "7": "partial: obsidian cosmos, molten-gold chariot, gold/silver wheel rings, fiery ember streaks and a blazing arrow tip read as cosmic cel war; fix: camera swung to the side (still low, z 1.45) and Arjuna moved to the near rear of the deck, so he now reads at full draw under the canopy, but the frame is busy and he stays small against the chariot; red cloud mass reads more ember than slate"
+ }
+}

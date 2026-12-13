@@ -1,0 +1,156 @@
+{
+ "concept_id": "REF-0280",
+ "title": "Arjuna Raises the Gandiva before the Kaurava Host",
+ "build_s": 1.3,
+ "coverage": {
+  "flags": {
+   "frac": 0.0371,
+   "cx": 0.5,
+   "cy": 0.434,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.282,
+   "y1": 0.69
+  },
+  "sky_clouds": {
+   "frac": 0.0695,
+   "cx": 0.504,
+   "cy": 0.403,
+   "x0": 0.006,
+   "x1": 0.933,
+   "y0": 0.313,
+   "y1": 0.533
+  },
+  "arjuna": {
+   "frac": 0.0425,
+   "cx": 0.503,
+   "cy": 0.634,
+   "x0": 0.408,
+   "x1": 0.626,
+   "y0": 0.342,
+   "y1": 0.815
+  },
+  "mountains": {
+   "frac": 0.0504,
+   "cx": 0.322,
+   "cy": 0.516,
+   "x0": 0.0,
+   "x1": 0.849,
+   "y0": 0.37,
+   "y1": 0.621
+  },
+  "army": {
+   "frac": 0.1018,
+   "cx": 0.5,
+   "cy": 0.61,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.411,
+   "y1": 0.712
+  },
+  "ground": {
+   "frac": 0.3058,
+   "cx": 0.5,
+   "cy": 0.845,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.633,
+   "y1": 1.0
+  },
+  "_camera": {
+   "lens": 28.0,
+   "z": 1.0,
+   "pitch": 9.2,
+   "dof": false
+  }
+ },
+ "check_s": 25.6,
+ "render_s": 26.2,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 37.6,
+  "colour": 40.0,
+  "light": 22.5,
+  "shape": 52.4,
+  "cell": [
+   3,
+   3
+  ],
+  "median_cell_score": 26.2,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0280_DeULGUrBXzN.jpg"
+ },
+ "target_cell": [
+  4,
+  6
+ ],
+ "vs_target_cell": {
+  "score": 29.1,
+  "colour": 34.7,
+  "light": 29.5,
+  "shape": 22.0,
+  "cell": [
+   4,
+   6
+  ]
+ },
+ "checklist": [
+  {
+   "item": "Arjuna raising the Gandiva skyward, full figure",
+   "src": "middle_beats",
+   "auto": "fail",
+   "why": "arjuna covers 0.043 < 0.05"
+  },
+  {
+   "item": "Endless massed army ranks behind",
+   "src": "start_beats / middle_beats",
+   "auto": "pass",
+   "why": "army 0.102"
+  },
+  {
+   "item": "Crimson battle flags",
+   "src": "palette",
+   "auto": "pass",
+   "why": "flags 0.037"
+  },
+  {
+   "item": "Warm sandy ochre ground",
+   "src": "palette",
+   "auto": "pass",
+   "why": "ground 0.306"
+  },
+  {
+   "item": "Bright blue sky with clouds and distant mountains",
+   "src": "palette / lighting",
+   "auto": "fail",
+   "why": "sky_clouds covers 0.070 < 0.08; mountains covers 0.050 < 0.08"
+  },
+  {
+   "item": "Eye-level hero medium-wide",
+   "src": "camera_angle",
+   "auto": "pass",
+   "why": "camera pitch_min ok; camera pitch_max ok"
+  },
+  {
+   "item": "High-noon desert sun, warm sand bounce; ochre, sky blue, crimson, gold; anime cel look",
+   "src": "lighting / palette",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 4,
+ "auto_total": 6,
+ "sanity": {
+  "ok": true,
+  "flags": [],
+  "lum_mean": 0.512,
+  "lum_std": 0.213,
+  "edges": 0.233,
+  "subject_cover": 0.181,
+  "tagged_cover": 0.607
+ },
+ "gate": "fail",
+ "visual": {
+  "6": "pending"
+ }
+}

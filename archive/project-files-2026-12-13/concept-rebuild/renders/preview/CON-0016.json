@@ -1,0 +1,145 @@
+{
+ "concept_id": "CON-0016",
+ "title": "Diya-to-Vasavi-Shakti Match Cut",
+ "build_s": 0.1,
+ "coverage": {
+  "smoke": {
+   "frac": 0.0222,
+   "cx": 0.442,
+   "cy": 0.285,
+   "x0": 0.163,
+   "x1": 0.649,
+   "y0": 0.117,
+   "y1": 0.486
+  },
+  "spear": {
+   "frac": 0.0195,
+   "cx": 0.396,
+   "cy": 0.193,
+   "x0": 0.0,
+   "x1": 0.699,
+   "y0": 0.151,
+   "y1": 0.235
+  },
+  "flame": {
+   "frac": 0.017,
+   "cx": 0.523,
+   "cy": 0.63,
+   "x0": 0.489,
+   "x1": 0.558,
+   "y0": 0.475,
+   "y1": 0.793
+  },
+  "diya": {
+   "frac": 0.0728,
+   "cx": 0.32,
+   "cy": 0.842,
+   "x0": 0.141,
+   "x1": 0.511,
+   "y0": 0.704,
+   "y1": 1.0
+  },
+  "_camera": {
+   "lens": 85.0,
+   "z": 1.05,
+   "pitch": -0.3,
+   "dof": true
+  }
+ },
+ "check_s": 0.2,
+ "render_s": 2.5,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 56.4,
+  "colour": 72.3,
+  "light": 74.0,
+  "shape": 17.1,
+  "cell": [
+   5,
+   7
+  ],
+  "median_cell_score": 19.8,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0006_Dfw1Loez37-.jpg"
+ },
+ "old_vs_reel": {
+  "score": 41.5,
+  "colour": 26.2,
+  "light": 67.4,
+  "shape": 29.3,
+  "cell": [
+   0,
+   6
+  ],
+  "median_cell_score": 17.0,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0006_Dfw1Loez37-.jpg"
+ },
+ "vs_old_frame": {
+  "score": 7.4,
+  "colour": 17.0,
+  "light": 4.2,
+  "shape": 0.0,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/concept_frames/CON-0016.jpg"
+ },
+ "target_cell": [
+  5,
+  6
+ ],
+ "vs_target_cell": {
+  "score": 55.0,
+  "colour": 71.8,
+  "light": 74.5,
+  "shape": 12.6,
+  "cell": [
+   5,
+   6
+  ]
+ },
+ "checklist": [
+  {
+   "item": "Gold-trimmed brass diya dead centre",
+   "src": "description / assets",
+   "auto": "pass",
+   "why": "diya 0.073"
+  },
+  {
+   "item": "Diya flame as the single key",
+   "src": "description / lighting",
+   "auto": "pass",
+   "why": "flame 0.017"
+  },
+  {
+   "item": "Curling crimson smoke wisps rising from the flame",
+   "src": "description / animation / assets",
+   "auto": "pass",
+   "why": "smoke 0.022"
+  },
+  {
+   "item": "Karna's glowing Vasavi Shakti spear emerging above",
+   "src": "description / assets",
+   "auto": "pass",
+   "why": "spear 0.019"
+  },
+  {
+   "item": "Macro lock-off: long lens, shallow depth of field",
+   "src": "camera",
+   "auto": "pass",
+   "why": "camera lens_min ok; camera dof ok"
+  },
+  {
+   "item": "Intense orange flame key in pitch darkness",
+   "src": "lighting",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "Abyssal black, candle gold, crimson/magenta omen, clean 3D polish",
+   "src": "style / palette / vfx",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 5,
+ "auto_total": 5,
+ "visual": ""
+}

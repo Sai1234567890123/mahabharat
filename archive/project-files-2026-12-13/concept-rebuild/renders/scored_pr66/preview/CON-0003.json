@@ -1,0 +1,191 @@
+{
+ "concept_id": "CON-0003",
+ "title": "Colossal Vedic Gate Guardian Scale Shot",
+ "build_s": 0.9,
+ "coverage": {
+  "fg_pillar": {
+   "frac": 0.066,
+   "cx": 0.038,
+   "cy": 0.415,
+   "x0": 0.0,
+   "x1": 0.11,
+   "y0": 0.0,
+   "y1": 1.0
+  },
+  "guardians": {
+   "frac": 0.2474,
+   "cx": 0.482,
+   "cy": 0.362,
+   "x0": 0.119,
+   "x1": 0.818,
+   "y0": 0.0,
+   "y1": 0.754
+  },
+  "motes": {
+   "frac": 0.0014,
+   "cx": 0.497,
+   "cy": 0.437,
+   "x0": 0.075,
+   "x1": 0.931,
+   "y0": 0.011,
+   "y1": 0.894
+  },
+  "gate": {
+   "frac": 0.215,
+   "cx": 0.476,
+   "cy": 0.609,
+   "x0": 0.031,
+   "x1": 0.903,
+   "y0": 0.034,
+   "y1": 0.872
+  },
+  "crowd": {
+   "frac": 0.0073,
+   "cx": 0.455,
+   "cy": 0.843,
+   "x0": 0.266,
+   "x1": 0.683,
+   "y0": 0.804,
+   "y1": 0.888
+  },
+  "ground": {
+   "frac": 0.0521,
+   "cx": 0.632,
+   "cy": 0.917,
+   "x0": 0.025,
+   "x1": 1.0,
+   "y0": 0.844,
+   "y1": 1.0
+  },
+  "foliage": {
+   "frac": 0.0736,
+   "cx": 0.47,
+   "cy": 0.949,
+   "x0": 0.025,
+   "x1": 0.928,
+   "y0": 0.866,
+   "y1": 1.0
+  },
+  "_camera": {
+   "lens": 24.0,
+   "z": 1.0,
+   "pitch": 15.8,
+   "dof": false
+  }
+ },
+ "check_s": 0.3,
+ "render_s": 5.4,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 43.0,
+  "colour": 62.3,
+  "light": 42.1,
+  "shape": 21.5,
+  "cell": [
+   9,
+   4
+  ],
+  "median_cell_score": 35.6,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0001_DdbtW3vBZYe.jpg"
+ },
+ "old_vs_reel": {
+  "score": 46.0,
+  "colour": 46.3,
+  "light": 41.9,
+  "shape": 50.6,
+  "cell": [
+   3,
+   2
+  ],
+  "median_cell_score": 37.0,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0001_DdbtW3vBZYe.jpg"
+ },
+ "vs_old_frame": {
+  "score": 28.3,
+  "colour": 18.9,
+  "light": 26.7,
+  "shape": 41.0,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/concept_frames/CON-0003.jpg"
+ },
+ "target_cell": [
+  1,
+  5
+ ],
+ "vs_target_cell": {
+  "score": 34.3,
+  "colour": 54.5,
+  "light": 21.1,
+  "shape": 26.1,
+  "cell": [
+   1,
+   5
+  ]
+ },
+ "checklist": [
+  {
+   "item": "Monumental carved sandstone & bronze Vedic guardians",
+   "src": "description",
+   "auto": "pass",
+   "why": "guardians 0.247"
+  },
+  {
+   "item": "Hastinapur gate between the guardians",
+   "src": "assets",
+   "auto": "pass",
+   "why": "gate 0.215"
+  },
+  {
+   "item": "Foreground foliage / pillar the camera tilts past",
+   "src": "description",
+   "auto": "pass",
+   "why": "foliage 0.074; fg_pillar 0.066"
+  },
+  {
+   "item": "Tiny foreground crowd / guards for scale",
+   "src": "animation",
+   "auto": "pass",
+   "why": "crowd 0.007"
+  },
+  {
+   "item": "24 mm steep upward tilt",
+   "src": "camera",
+   "auto": "pass",
+   "why": "camera lens_max ok; camera pitch_min ok"
+  },
+  {
+   "item": "Cream-blue sky",
+   "src": "camera / palette",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "Crisp morning sun key with soft atmospheric haze",
+   "src": "lighting",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "Light golden dust motes",
+   "src": "vfx",
+   "auto": "pass",
+   "why": "motes 0.001"
+  }
+ ],
+ "auto_pass": 6,
+ "auto_total": 6,
+ "sanity": {
+  "ok": true,
+  "flags": [],
+  "lum_mean": 0.441,
+  "lum_std": 0.232,
+  "edges": 0.172,
+  "subject_cover": 0.609,
+  "tagged_cover": 0.663
+ },
+ "gate": "fail",
+ "visual": {
+  "5": "pass: deep blue zenith fading to cream at the horizon, as in the reel's Bali sky",
+  "6": "partial: side morning key gives some modelling on the statues, haze is light; statues are smooth blob primitives, not carved"
+ }
+}

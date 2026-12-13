@@ -1,0 +1,169 @@
+{
+ "concept_id": "CON-0082",
+ "title": "White-Core Flame Blade Diagonal",
+ "build_s": 0.7,
+ "coverage": {
+  "sword": {
+   "frac": 0.0047,
+   "cx": 0.586,
+   "cy": 0.202,
+   "x0": 0.489,
+   "x1": 0.69,
+   "y0": 0.0,
+   "y1": 0.391
+  },
+  "ash": {
+   "frac": 0.038,
+   "cx": 0.432,
+   "cy": 0.449,
+   "x0": 0.0,
+   "x1": 0.94,
+   "y0": 0.0,
+   "y1": 0.788
+  },
+  "flame": {
+   "frac": 0.1483,
+   "cx": 0.439,
+   "cy": 0.414,
+   "x0": 0.0,
+   "x1": 0.925,
+   "y0": 0.0,
+   "y1": 0.765
+  },
+  "embers": {
+   "frac": 0.0044,
+   "cx": 0.472,
+   "cy": 0.525,
+   "x0": 0.0,
+   "x1": 0.994,
+   "y0": 0.022,
+   "y1": 1.0
+  },
+  "karna": {
+   "frac": 0.0395,
+   "cx": 0.462,
+   "cy": 0.722,
+   "x0": 0.348,
+   "x1": 0.571,
+   "y0": 0.374,
+   "y1": 0.978
+  },
+  "ground": {
+   "frac": 0.2379,
+   "cx": 0.43,
+   "cy": 0.857,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.464,
+   "y1": 1.0
+  },
+  "_camera": {
+   "lens": 35.0,
+   "z": 0.85,
+   "pitch": 5.6,
+   "dof": false
+  }
+ },
+ "check_s": 30.3,
+ "render_s": 65.7,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 43.0,
+  "colour": 43.5,
+  "light": 59.6,
+  "shape": 23.2,
+  "cell": [
+   1,
+   6
+  ],
+  "median_cell_score": 20.0,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0028_DfUPdookSGS.jpg"
+ },
+ "old_vs_reel": {
+  "score": 39.0,
+  "colour": 35.5,
+  "light": 22.3,
+  "shape": 62.6,
+  "cell": [
+   1,
+   2
+  ],
+  "median_cell_score": 18.8,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0028_DfUPdookSGS.jpg"
+ },
+ "vs_old_frame": {
+  "score": 27.2,
+  "colour": 47.5,
+  "light": 11.9,
+  "shape": 21.1,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/concept_frames/CON-0082.jpg"
+ },
+ "target_cell": [
+  1,
+  2
+ ],
+ "vs_target_cell": {
+  "score": 25.8,
+  "colour": 52.2,
+  "light": 21.5,
+  "shape": 0.0,
+  "cell": [
+   1,
+   2
+  ]
+ },
+ "checklist": [
+  {
+   "item": "Sweeping diagonal flame arc across the frame",
+   "src": "description / animation",
+   "auto": "pass",
+   "why": "flame 0.148"
+  },
+  {
+   "item": "Hero (Karna) in an ascending slash follow-through",
+   "src": "description / assets",
+   "auto": "fail",
+   "why": "karna covers 0.040 < 0.04"
+  },
+  {
+   "item": "Hero sword with glowing blade edge",
+   "src": "assets / style vfx",
+   "auto": "pass",
+   "why": "sword 0.005"
+  },
+  {
+   "item": "Dark ash ribbons wrapped around the fire",
+   "src": "description",
+   "auto": "pass",
+   "why": "ash 0.038"
+  },
+  {
+   "item": "Tattered ember trail and incandescent sparks",
+   "src": "animation / vfx",
+   "auto": "pass",
+   "why": "embers 0.004"
+  },
+  {
+   "item": "Wide 35 mm tilted hero camera",
+   "src": "camera",
+   "auto": "pass",
+   "why": "camera lens_max ok; camera lens_min ok"
+  },
+  {
+   "item": "3-tier flame (white core / yellow / orange) against cool slate storm sky",
+   "src": "lighting / palette",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "Warm orange under-light from the blade on the hero",
+   "src": "style lighting",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 5,
+ "auto_total": 6,
+ "visual": ""
+}

@@ -1,0 +1,160 @@
+{
+ "concept_id": "CON-0031",
+ "title": "Vajra vs. Agneyastra Color Duel",
+ "build_s": 0.7,
+ "coverage": {
+  "fireball": {
+   "frac": 0.056,
+   "cx": 0.177,
+   "cy": 0.16,
+   "x0": 0.05,
+   "x1": 0.429,
+   "y0": 0.0,
+   "y1": 0.352
+  },
+  "lightning": {
+   "frac": 0.0295,
+   "cx": 0.658,
+   "cy": 0.457,
+   "x0": 0.426,
+   "x1": 0.859,
+   "y0": 0.285,
+   "y1": 0.581
+  },
+  "arjuna": {
+   "frac": 0.0174,
+   "cx": 0.925,
+   "cy": 0.644,
+   "x0": 0.865,
+   "x1": 0.966,
+   "y0": 0.425,
+   "y1": 0.872
+  },
+  "karna": {
+   "frac": 0.0271,
+   "cx": 0.097,
+   "cy": 0.688,
+   "x0": 0.056,
+   "x1": 0.185,
+   "y0": 0.441,
+   "y1": 0.933
+  },
+  "ground": {
+   "frac": 0.3574,
+   "cx": 0.508,
+   "cy": 0.814,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.62,
+   "y1": 1.0
+  },
+  "_camera": {
+   "lens": 35.0,
+   "z": 1.2,
+   "pitch": 3.6,
+   "dof": false
+  }
+ },
+ "check_s": 24.7,
+ "render_s": 26.8,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 39.1,
+  "colour": 40.9,
+  "light": 45.8,
+  "shape": 29.3,
+  "cell": [
+   5,
+   8
+  ],
+  "median_cell_score": 20.9,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0011_Demr62Ez2-b.jpg"
+ },
+ "old_vs_reel": {
+  "score": 46.7,
+  "colour": 23.6,
+  "light": 77.1,
+  "shape": 38.3,
+  "cell": [
+   7,
+   9
+  ],
+  "median_cell_score": 26.8,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0011_Demr62Ez2-b.jpg"
+ },
+ "vs_old_frame": {
+  "score": 34.1,
+  "colour": 40.6,
+  "light": 39.4,
+  "shape": 20.4,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/concept_frames/CON-0031.jpg"
+ },
+ "target_cell": null,
+ "checklist": [
+  {
+   "item": "Fire-astra wielder raising the amber fireball, left",
+   "src": "description",
+   "auto": "pass",
+   "why": "karna 0.027"
+  },
+  {
+   "item": "Glowing amber fireball raised on the left",
+   "src": "description / assets",
+   "auto": "pass",
+   "why": "fireball 0.056"
+  },
+  {
+   "item": "Archer loosing the lightning arrow, right",
+   "src": "description",
+   "auto": "pass",
+   "why": "arjuna 0.017"
+  },
+  {
+   "item": "Jagged cyan lightning beam",
+   "src": "description / assets",
+   "auto": "pass",
+   "why": "lightning 0.029"
+  },
+  {
+   "item": "Dark dust battlefield between them",
+   "src": "lighting",
+   "auto": "pass",
+   "why": "ground 0.357"
+  },
+  {
+   "item": "Wide lateral 35 mm framing",
+   "src": "camera",
+   "auto": "pass",
+   "why": "camera lens_max ok; camera lens_min ok"
+  },
+  {
+   "item": "Frame split warm left / cyan right over navy-black dark",
+   "src": "description / lighting / palette",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "Anime cel look: dark lineart, additive glow",
+   "src": "style",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 6,
+ "auto_total": 6,
+ "sanity": {
+  "ok": true,
+  "flags": [],
+  "lum_mean": 0.323,
+  "lum_std": 0.305,
+  "edges": 0.189,
+  "subject_cover": 0.13,
+  "tagged_cover": 0.487
+ },
+ "gate": "pass",
+ "visual": {
+  "6": "pass: warm amber fireball and ember rain own the left, a hot cyan bolt the right, white-hot clash centre over a navy-black night",
+  "7": "partial: posterized cel bands and dark ink edges read as anime, but the bolt and fire glows band into rainbow-ish posterize rings and Arjuna is a kit archer (only Karna is rigged); dust is dark mounds, not airborne dust"
+ }
+}

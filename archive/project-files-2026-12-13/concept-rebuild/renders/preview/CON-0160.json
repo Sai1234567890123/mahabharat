@@ -1,0 +1,139 @@
+{
+ "concept_id": "CON-0160",
+ "title": "Over-the-Shoulder Arjuna Above the Moonlit Cloud-Sea, Dwaraka Glowing Far Off",
+ "build_s": 2.3,
+ "coverage": {
+  "arjuna": {
+   "frac": 0.2196,
+   "cx": 0.255,
+   "cy": 0.691,
+   "x0": 0.031,
+   "x1": 0.451,
+   "y0": 0.14,
+   "y1": 1.0
+  },
+  "moon": {
+   "frac": 0.0045,
+   "cx": 0.408,
+   "cy": 0.197,
+   "x0": 0.382,
+   "x1": 0.436,
+   "y0": 0.151,
+   "y1": 0.246
+  },
+  "island": {
+   "frac": 0.0302,
+   "cx": 0.852,
+   "cy": 0.504,
+   "x0": 0.652,
+   "x1": 1.0,
+   "y0": 0.385,
+   "y1": 0.598
+  },
+  "clouds": {
+   "frac": 0.2787,
+   "cx": 0.646,
+   "cy": 0.774,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.542,
+   "y1": 1.0
+  },
+  "_camera": {
+   "lens": 32.0,
+   "z": 1.42,
+   "pitch": 4.7,
+   "dof": false
+  }
+ },
+ "check_s": 3.2,
+ "render_s": 6.9,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 42.0,
+  "colour": 72.9,
+  "light": 43.2,
+  "shape": 4.6,
+  "cell": [
+   2,
+   5
+  ],
+  "median_cell_score": 33.7,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0251_Df9z-DxyA23.jpg"
+ },
+ "old_vs_reel": {
+  "score": 41.4,
+  "colour": 33.4,
+  "light": 53.4,
+  "shape": 36.7,
+  "cell": [
+   0,
+   7
+  ],
+  "median_cell_score": 24.4,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0251_Df9z-DxyA23.jpg"
+ },
+ "vs_old_frame": {
+  "score": 30.2,
+  "colour": 37.3,
+  "light": 24.9,
+  "shape": 27.9,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/concept_frames/CON-0160.jpg"
+ },
+ "target_cell": [
+  9,
+  6
+ ],
+ "vs_target_cell": {
+  "score": 0.0,
+  "note": "no cell (9, 6)"
+ },
+ "checklist": [
+  {
+   "item": "Hero seen over the shoulder from behind, big in the left foreground",
+   "src": "description / camera",
+   "auto": "pass",
+   "why": "arjuna 0.220"
+  },
+  {
+   "item": "Sea of turquoise-teal moonlit clouds below and beyond",
+   "src": "description / palette",
+   "auto": "pass",
+   "why": "clouds 0.279"
+  },
+  {
+   "item": "Distant island city glowing warm amber",
+   "src": "lighting / description",
+   "auto": "pass",
+   "why": "island 0.030"
+  },
+  {
+   "item": "Full moon in the night sky",
+   "src": "description / lighting",
+   "auto": "pass",
+   "why": "moon 0.004"
+  },
+  {
+   "item": "Slight low-angle OTS camera",
+   "src": "camera",
+   "auto": "pass",
+   "why": "camera z_max ok; camera pitch_min ok"
+  },
+  {
+   "item": "Cool silver moon rim on shoulders/crown vs warm amber distant glow",
+   "src": "lighting",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "Midnight indigo / teal / bronze-gold palette, painterly finish",
+   "src": "palette / style",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 5,
+ "auto_total": 5,
+ "visual": ""
+}

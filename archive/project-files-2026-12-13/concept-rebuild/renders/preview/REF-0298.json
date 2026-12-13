@@ -1,0 +1,129 @@
+{
+ "concept_id": "REF-0298",
+ "title": "Shvetatma: Bhishma on the Bed of Arrows (Ink Card)",
+ "build_s": 16.8,
+ "coverage": {
+  "ground": {
+   "frac": 0.7375,
+   "cx": 0.489,
+   "cy": 0.474,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.0,
+   "y1": 1.0
+  },
+  "arrows": {
+   "frac": 0.1702,
+   "cx": 0.482,
+   "cy": 0.619,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.0,
+   "y1": 1.0
+  },
+  "debris": {
+   "frac": 0.0331,
+   "cx": 0.855,
+   "cy": 0.281,
+   "x0": 0.226,
+   "x1": 1.0,
+   "y0": 0.039,
+   "y1": 1.0
+  },
+  "karna": {
+   "frac": 0.0592,
+   "cx": 0.488,
+   "cy": 0.599,
+   "x0": 0.379,
+   "x1": 0.577,
+   "y0": 0.285,
+   "y1": 0.899
+  },
+  "card": {
+   "frac": 0.0
+  },
+  "_camera": {
+   "lens": 30.0,
+   "z": 3.6,
+   "pitch": -47.7,
+   "dof": false
+  }
+ },
+ "check_s": 31.1,
+ "render_s": 32.9,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 83.8,
+  "colour": 82.3,
+  "light": 89.0,
+  "shape": 79.6,
+  "cell": [
+   3,
+   7
+  ],
+  "median_cell_score": 75.6,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0298_DdgbRG-TczE.jpg"
+ },
+ "target_cell": [
+  9,
+  6
+ ],
+ "vs_target_cell": {
+  "score": 78.7,
+  "colour": 75.2,
+  "light": 86.3,
+  "shape": 74.1,
+  "cell": [
+   9,
+   6
+  ]
+ },
+ "checklist": [
+  {
+   "item": "Bhishma lying on the bed of arrows",
+   "src": "end_beats",
+   "auto": "fail",
+   "why": "karna covers 0.059 < 0.06"
+  },
+  {
+   "item": "Hundreds of arrows bristling under and around him",
+   "src": "mahabharata_application",
+   "auto": "pass",
+   "why": "arrows 0.170"
+  },
+  {
+   "item": "Battlefield debris: broken wheel, banners, bows",
+   "src": "atmosphere",
+   "auto": "pass",
+   "why": "debris 0.033"
+  },
+  {
+   "item": "Solemn high-angle framing over the arrow-bed",
+   "src": "camera_angle",
+   "auto": "pass",
+   "why": "camera pitch_max ok"
+  },
+  {
+   "item": "Letterboxed static art-card framing",
+   "src": "camera_movement",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "Pure monochrome ink black / paper white, hatched shadows",
+   "src": "palette / lighting",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "Tragic, stoic mythological gravity",
+   "src": "atmosphere",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 3,
+ "auto_total": 4,
+ "visual": ""
+}

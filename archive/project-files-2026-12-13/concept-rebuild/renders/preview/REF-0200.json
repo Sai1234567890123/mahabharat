@@ -1,0 +1,163 @@
+{
+ "concept_id": "REF-0200",
+ "title": "Karna Before the War Banners at Dusk",
+ "build_s": 0.5,
+ "coverage": {
+  "sky": {
+   "frac": 0.4832,
+   "cx": 0.496,
+   "cy": 0.271,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.0,
+   "y1": 0.643
+  },
+  "banners": {
+   "frac": 0.0529,
+   "cx": 0.643,
+   "cy": 0.324,
+   "x0": 0.0,
+   "x1": 0.994,
+   "y0": 0.085,
+   "y1": 0.715
+  },
+  "commander": {
+   "frac": 0.2502,
+   "cx": 0.424,
+   "cy": 0.735,
+   "x0": 0.151,
+   "x1": 0.693,
+   "y0": 0.273,
+   "y1": 1.0
+  },
+  "army": {
+   "frac": 0.0556,
+   "cx": 0.521,
+   "cy": 0.644,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.442,
+   "y1": 0.768
+  },
+  "torches": {
+   "frac": 0.004,
+   "cx": 0.52,
+   "cy": 0.591,
+   "x0": 0.112,
+   "x1": 0.916,
+   "y0": 0.52,
+   "y1": 0.715
+  },
+  "ground": {
+   "frac": 0.1541,
+   "cx": 0.579,
+   "cy": 0.843,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.646,
+   "y1": 1.0
+  },
+  "_camera": {
+   "lens": 32.0,
+   "z": 1.15,
+   "pitch": 8.8,
+   "dof": false
+  }
+ },
+ "check_s": 26.5,
+ "render_s": 26.3,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 66.5,
+  "colour": 48.8,
+  "light": 88.1,
+  "shape": 62.2,
+  "cell": [
+   2,
+   5
+  ],
+  "median_cell_score": 48.9,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0200_Db0vevgtdGw.jpg"
+ },
+ "target_cell": [
+  0,
+  3
+ ],
+ "vs_target_cell": {
+  "score": 57.6,
+  "colour": 45.0,
+  "light": 78.9,
+  "shape": 47.4,
+  "cell": [
+   0,
+   3
+  ]
+ },
+ "checklist": [
+  {
+   "item": "Crested commander silhouette from behind, centre foreground",
+   "src": "start_beats / camera_angle",
+   "auto": "pass",
+   "why": "commander 0.250"
+  },
+  {
+   "item": "Tall war banners (dhvajas) against the sky",
+   "src": "start_beats / mahabharata_application",
+   "auto": "pass",
+   "why": "banners 0.053"
+  },
+  {
+   "item": "Flickering orange torches and sparks",
+   "src": "lighting / vfx_elements",
+   "auto": "pass",
+   "why": "torches 0.004"
+  },
+  {
+   "item": "Ranks of soldiers in silhouette",
+   "src": "shot_scale",
+   "auto": "pass",
+   "why": "army 0.056"
+  },
+  {
+   "item": "Cool twilight-blue sky",
+   "src": "lighting / palette",
+   "auto": "pass",
+   "why": "sky 0.483"
+  },
+  {
+   "item": "Low angle behind the shoulder",
+   "src": "camera_angle",
+   "auto": "pass",
+   "why": "camera pitch_min ok; camera z_max ok"
+  },
+  {
+   "item": "Cool blue backlight silhouettes, warm torch accents, metallic rim on bronze",
+   "src": "lighting",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "Palette twilight slate-blue, dark bronze, antique gold, charcoal cloaks, ember orange",
+   "src": "palette",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 6,
+ "auto_total": 6,
+ "sanity": {
+  "ok": true,
+  "flags": [],
+  "lum_mean": 0.373,
+  "lum_std": 0.297,
+  "edges": 0.095,
+  "subject_cover": 0.363,
+  "tagged_cover": 1.0
+ },
+ "gate": "pass",
+ "visual": {
+  "6": "partial: blue dusk backlight silhouettes the cloaked commander, banners and ranks, warm torches and sparks dot the line; the sky reads greyer and paler than the cell's saturated twilight blue",
+  "7": "partial: slate-blue, charcoal cloak, ember orange and gold neck/crest read; little bronze rim on the armour (the cloak hides most of it)"
+ }
+}

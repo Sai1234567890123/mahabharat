@@ -1,0 +1,160 @@
+{
+ "concept_id": "CON-0025",
+ "title": "Sunset Yamuna Stone Causeway",
+ "build_s": 0.7,
+ "coverage": {
+  "krishna": {
+   "frac": 0.0227,
+   "cx": 0.493,
+   "cy": 0.516,
+   "x0": 0.451,
+   "x1": 0.536,
+   "y0": 0.291,
+   "y1": 0.743
+  },
+  "causeway": {
+   "frac": 0.1729,
+   "cx": 0.457,
+   "cy": 0.805,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.458,
+   "y1": 1.0
+  },
+  "calf": {
+   "frac": 0.0102,
+   "cx": 0.408,
+   "cy": 0.593,
+   "x0": 0.376,
+   "x1": 0.442,
+   "y0": 0.469,
+   "y1": 0.726
+  },
+  "water": {
+   "frac": 0.2908,
+   "cx": 0.531,
+   "cy": 0.741,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.547,
+   "y1": 1.0
+  },
+  "clouds": {
+   "frac": 0.1785,
+   "cx": 0.359,
+   "cy": 0.222,
+   "x0": 0.0,
+   "x1": 0.881,
+   "y0": 0.0,
+   "y1": 0.43
+  },
+  "_camera": {
+   "lens": 35.0,
+   "z": 1.05,
+   "pitch": 1.4,
+   "dof": false
+  }
+ },
+ "check_s": 27.8,
+ "render_s": 28.3,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 25.7,
+  "colour": 29.1,
+  "light": 23.9,
+  "shape": 23.9,
+  "cell": [
+   2,
+   1
+  ],
+  "median_cell_score": 20.6,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0009_Dcvw9xGz6lh.jpg"
+ },
+ "old_vs_reel": {
+  "score": 34.7,
+  "colour": 53.8,
+  "light": 23.4,
+  "shape": 25.5,
+  "cell": [
+   1,
+   2
+  ],
+  "median_cell_score": 27.9,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0009_Dcvw9xGz6lh.jpg"
+ },
+ "vs_old_frame": {
+  "score": 42.9,
+  "colour": 52.8,
+  "light": 27.5,
+  "shape": 49.3,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/concept_frames/CON-0025.jpg"
+ },
+ "target_cell": null,
+ "checklist": [
+  {
+   "item": "Walker (young Krishna) seen from behind",
+   "src": "description / camera",
+   "auto": "pass",
+   "why": "krishna 0.023"
+  },
+  {
+   "item": "Calf walking alongside",
+   "src": "style palette / beats",
+   "auto": "pass",
+   "why": "calf 0.010"
+  },
+  {
+   "item": "Narrow weathered stone walkway cutting across the water",
+   "src": "description / assets",
+   "auto": "pass",
+   "why": "causeway 0.173"
+  },
+  {
+   "item": "Mirror-still river plane",
+   "src": "description / assets",
+   "auto": "pass",
+   "why": "water 0.291"
+  },
+  {
+   "item": "Violet-gold sunset clouds",
+   "src": "description / lighting",
+   "auto": "pass",
+   "why": "clouds 0.178"
+  },
+  {
+   "item": "Low gentle 35 mm dolly behind the walkers",
+   "src": "camera",
+   "auto": "pass",
+   "why": "camera lens_min ok; camera lens_max ok; camera z_max ok"
+  },
+  {
+   "item": "Golden-hour light with violet-gold water reflection",
+   "src": "lighting / palette",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "Warm nostalgic serenity (before the curse)",
+   "src": "story / vfx",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 6,
+ "auto_total": 6,
+ "sanity": {
+  "ok": true,
+  "flags": [],
+  "lum_mean": 0.517,
+  "lum_std": 0.187,
+  "edges": 0.06,
+  "subject_cover": 0.206,
+  "tagged_cover": 0.675
+ },
+ "gate": "pass",
+ "visual": {
+  "6": "pass: low amber sun ahead, violet-gold cloud banks reflected in the still river, long shadows down the causeway",
+  "7": "partial: warm serene mood reads, but the sun glow is a big pale disc that flattens the sky, the far banks read as blobby dark islands, and the primitive calf is crude (no calf rig)"
+ }
+}

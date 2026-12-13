@@ -1,0 +1,124 @@
+{
+ "concept_id": "REF-0057",
+ "title": "Motion-Comic Title Card: Karna Bust on Dark Teal",
+ "build_s": 0.4,
+ "coverage": {
+  "hero": {
+   "frac": 0.5486,
+   "cx": 0.479,
+   "cy": 0.57,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.0,
+   "y1": 1.0
+  },
+  "brush": {
+   "frac": 0.0444,
+   "cx": 0.256,
+   "cy": 0.262,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.166,
+   "y1": 0.404
+  },
+  "drape": {
+   "frac": 0.1617,
+   "cx": 0.605,
+   "cy": 0.742,
+   "x0": 0.039,
+   "x1": 1.0,
+   "y0": 0.404,
+   "y1": 1.0
+  },
+  "_camera": {
+   "lens": 60.0,
+   "z": 1.5,
+   "pitch": -4.0,
+   "dof": false
+  }
+ },
+ "check_s": 26.7,
+ "render_s": 28.1,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 29.5,
+  "colour": 44.9,
+  "light": 31.8,
+  "shape": 8.8,
+  "cell": [
+   6,
+   3
+  ],
+  "median_cell_score": 26.1,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0057_DfrzayLzfF5.jpg"
+ },
+ "target_cell": [
+  2,
+  3
+ ],
+ "vs_target_cell": {
+  "score": 23.7,
+  "colour": 40.8,
+  "light": 25.3,
+  "shape": 1.9,
+  "cell": [
+   2,
+   3
+  ]
+ },
+ "checklist": [
+  {
+   "item": "Chest-up warrior portrait filling the lower frame",
+   "src": "shot_scale / start_beats",
+   "auto": "pass",
+   "why": "hero 0.549"
+  },
+  {
+   "item": "Crimson drape over the shoulders",
+   "src": "start_beats / palette",
+   "auto": "pass",
+   "why": "drape 0.162"
+  },
+  {
+   "item": "Saffron-orange brush silhouette shape behind the head",
+   "src": "middle_beats / vfx",
+   "auto": "pass",
+   "why": "brush 0.044"
+  },
+  {
+   "item": "Static front-facing medium bust framing",
+   "src": "camera_angle",
+   "auto": "pass",
+   "why": "camera lens_min ok"
+  },
+  {
+   "item": "Stark dark-teal negative space background",
+   "src": "palette / atmosphere",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "Crisp graphic cel lighting: warm key on face, dark flat shadows, ink lines",
+   "src": "lighting / art_style",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 4,
+ "auto_total": 4,
+ "sanity": {
+  "ok": true,
+  "flags": [],
+  "lum_mean": 0.237,
+  "lum_std": 0.144,
+  "edges": 0.242,
+  "subject_cover": 0.755,
+  "tagged_cover": 0.755
+ },
+ "gate": "fail",
+ "visual": {
+  "4": "pending",
+  "5": "pending"
+ }
+}

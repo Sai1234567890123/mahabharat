@@ -1,0 +1,147 @@
+{
+ "concept_id": "REF-0264",
+ "title": "Kunti and Karna among the Ganga River Lanterns",
+ "build_s": 0.6,
+ "coverage": {
+  "water": {
+   "frac": 0.272,
+   "cx": 0.47,
+   "cy": 0.442,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.0,
+   "y1": 1.0
+  },
+  "lanterns": {
+   "frac": 0.7244,
+   "cx": 0.51,
+   "cy": 0.522,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.072,
+   "y1": 1.0
+  },
+  "motes": {
+   "frac": 0.0018,
+   "cx": 0.55,
+   "cy": 0.495,
+   "x0": 0.017,
+   "x1": 1.0,
+   "y0": 0.147,
+   "y1": 0.821
+  },
+  "lotus_lamps": {
+   "frac": 0.0439,
+   "cx": 0.632,
+   "cy": 0.608,
+   "x0": 0.447,
+   "x1": 0.788,
+   "y0": 0.53,
+   "y1": 0.705
+  },
+  "figures": {
+   "frac": 0.0006,
+   "cx": 0.868,
+   "cy": 0.709,
+   "x0": 0.849,
+   "x1": 0.888,
+   "y0": 0.699,
+   "y1": 0.718
+  },
+  "_camera": {
+   "lens": 30.0,
+   "z": 22.0,
+   "pitch": -71.1,
+   "dof": false
+  }
+ },
+ "check_s": 0.4,
+ "render_s": 2.1,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 45.3,
+  "colour": 65.2,
+  "light": 46.6,
+  "shape": 20.4,
+  "cell": [
+   0,
+   5
+  ],
+  "median_cell_score": 32.5,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0264_DgK9kvDSR04.jpg"
+ },
+ "target_cell": [
+  1,
+  4
+ ],
+ "vs_target_cell": {
+  "score": 32.5,
+  "colour": 63.6,
+  "light": 29.3,
+  "shape": 0.0,
+  "cell": [
+   1,
+   4
+  ]
+ },
+ "checklist": [
+  {
+   "item": "Overlapping coloured round lanterns on the water",
+   "src": "start_beats / palette",
+   "auto": "pass",
+   "why": "lanterns 0.724"
+  },
+  {
+   "item": "Glowing golden lotus lamps (krathongs)",
+   "src": "start_beats / lighting",
+   "auto": "pass",
+   "why": "lotus_lamps 0.044"
+  },
+  {
+   "item": "Two tiny figures beside the lamps",
+   "src": "start_beats",
+   "auto": "fail",
+   "why": "figures covers 0.001 < 0.0008"
+  },
+  {
+   "item": "Dark teal-olive water / bank",
+   "src": "palette",
+   "auto": "pass",
+   "why": "water 0.272"
+  },
+  {
+   "item": "Drifting golden sparkle motes",
+   "src": "vfx_elements",
+   "auto": "pass",
+   "why": "motes 0.002"
+  },
+  {
+   "item": "Static high-angle overhead look-down",
+   "src": "camera_angle",
+   "auto": "pass",
+   "why": "camera pitch_max ok"
+  },
+  {
+   "item": "Warm cream-gold lantern glows vs cool muted teal/olive night; painterly",
+   "src": "lighting / palette",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 5,
+ "auto_total": 6,
+ "sanity": {
+  "ok": true,
+  "flags": [],
+  "lum_mean": 0.142,
+  "lum_std": 0.187,
+  "edges": 0.113,
+  "subject_cover": 0.769,
+  "tagged_cover": 1.043
+ },
+ "gate": "fail",
+ "visual": {
+  "6": "pending"
+ }
+}

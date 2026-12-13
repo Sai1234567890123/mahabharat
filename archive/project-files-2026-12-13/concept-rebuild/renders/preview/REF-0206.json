@@ -1,0 +1,145 @@
+{
+ "concept_id": "REF-0206",
+ "title": "Binding astra: light rings tighten in the palace garden",
+ "build_s": 1.1,
+ "coverage": {
+  "blossoms": {
+   "frac": 0.1889,
+   "cx": 0.51,
+   "cy": 0.195,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.0,
+   "y1": 0.577
+  },
+  "pillars": {
+   "frac": 0.0852,
+   "cx": 0.314,
+   "cy": 0.332,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.009,
+   "y1": 0.661
+  },
+  "arjuna": {
+   "frac": 0.1474,
+   "cx": 0.468,
+   "cy": 0.694,
+   "x0": 0.235,
+   "x1": 0.709,
+   "y0": 0.339,
+   "y1": 0.984
+  },
+  "rings": {
+   "frac": 0.1122,
+   "cx": 0.465,
+   "cy": 0.552,
+   "x0": 0.134,
+   "x1": 0.793,
+   "y0": 0.448,
+   "y1": 0.655
+  },
+  "ground": {
+   "frac": 0.331,
+   "cx": 0.527,
+   "cy": 0.778,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.495,
+   "y1": 1.0
+  },
+  "_camera": {
+   "lens": 40.0,
+   "z": 1.35,
+   "pitch": -1.1,
+   "dof": false
+  }
+ },
+ "check_s": 26.1,
+ "render_s": 27.6,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 42.0,
+  "colour": 37.5,
+  "light": 48.6,
+  "shape": 39.4,
+  "cell": [
+   8,
+   6
+  ],
+  "median_cell_score": 26.3,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0206_DfTwHfhN-wZ.jpg"
+ },
+ "target_cell": [
+  3,
+  6
+ ],
+ "vs_target_cell": {
+  "score": 28.9,
+  "colour": 47.6,
+  "light": 35.0,
+  "shape": 0.0,
+  "cell": [
+   3,
+   6
+  ]
+ },
+ "checklist": [
+  {
+   "item": "Gold-armoured warrior bound, centred",
+   "src": "middle_beats",
+   "auto": "pass",
+   "why": "arjuna 0.147"
+  },
+  {
+   "item": "Concentric glowing light bands around torso and wrists",
+   "src": "vfx_elements / middle_beats",
+   "auto": "pass",
+   "why": "rings 0.112"
+  },
+  {
+   "item": "Vermilion-and-gold garden pillars",
+   "src": "start_beats / palette",
+   "auto": "pass",
+   "why": "pillars 0.085"
+  },
+  {
+   "item": "Red-blossomed garden trees",
+   "src": "start_beats",
+   "auto": "pass",
+   "why": "blossoms 0.189"
+  },
+  {
+   "item": "Eye-level theatrical medium framing",
+   "src": "camera_angle",
+   "auto": "pass",
+   "why": "camera pitch_min ok; camera pitch_max ok; camera lens_min ok"
+  },
+  {
+   "item": "Bright warm courtyard daylight with additive bloom around the rings",
+   "src": "lighting",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "Palette: vermilion red, ornate gold, emerald green, white-orange glow",
+   "src": "palette",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 5,
+ "auto_total": 5,
+ "sanity": {
+  "ok": true,
+  "flags": [],
+  "lum_mean": 0.357,
+  "lum_std": 0.299,
+  "edges": 0.059,
+  "subject_cover": 0.534,
+  "tagged_cover": 0.865
+ },
+ "gate": "fail",
+ "visual": {}
+}

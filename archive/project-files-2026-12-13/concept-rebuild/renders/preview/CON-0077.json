@@ -1,0 +1,179 @@
+{
+ "concept_id": "CON-0077",
+ "title": "Color-Coded Multi-Astra Sky Vortex",
+ "build_s": 0.7,
+ "coverage": {
+  "clouds": {
+   "frac": 0.4542,
+   "cx": 0.502,
+   "cy": 0.375,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.084,
+   "y1": 0.693
+  },
+  "vortex": {
+   "frac": 0.0974,
+   "cx": 0.5,
+   "cy": 0.189,
+   "x0": 0.342,
+   "x1": 0.661,
+   "y0": 0.0,
+   "y1": 0.531
+  },
+  "beams": {
+   "frac": 0.1805,
+   "cx": 0.5,
+   "cy": 0.539,
+   "x0": 0.028,
+   "x1": 0.972,
+   "y0": 0.268,
+   "y1": 0.732
+  },
+  "warriors": {
+   "frac": 0.0371,
+   "cx": 0.486,
+   "cy": 0.826,
+   "x0": 0.013,
+   "x1": 1.0,
+   "y0": 0.698,
+   "y1": 0.939
+  },
+  "ground": {
+   "frac": 0.1345,
+   "cx": 0.496,
+   "cy": 0.931,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.855,
+   "y1": 1.0
+  },
+  "ground_cracks": {
+   "frac": 0.0033,
+   "cx": 0.675,
+   "cy": 0.904,
+   "x0": 0.009,
+   "x1": 1.0,
+   "y0": 0.872,
+   "y1": 0.933
+  },
+  "_camera": {
+   "lens": 24.0,
+   "z": 0.8,
+   "pitch": 16.2,
+   "dof": false
+  }
+ },
+ "check_s": 25.7,
+ "render_s": 27.4,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 64.5,
+  "colour": 52.8,
+  "light": 71.4,
+  "shape": 70.1,
+  "cell": [
+   9,
+   6
+  ],
+  "median_cell_score": 34.0,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0026_DgAd2VFtJhD.jpg"
+ },
+ "old_vs_reel": {
+  "score": 60.6,
+  "colour": 73.5,
+  "light": 50.8,
+  "shape": 57.1,
+  "cell": [
+   1,
+   1
+  ],
+  "median_cell_score": 34.2,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0026_DgAd2VFtJhD.jpg"
+ },
+ "vs_old_frame": {
+  "score": 34.3,
+  "colour": 44.9,
+  "light": 17.3,
+  "shape": 41.6,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/concept_frames/CON-0077.jpg"
+ },
+ "target_cell": [
+  7,
+  6
+ ],
+ "vs_target_cell": {
+  "score": 55.6,
+  "colour": 58.6,
+  "light": 57.2,
+  "shape": 50.0,
+  "cell": [
+   7,
+   6
+  ]
+ },
+ "checklist": [
+  {
+   "item": "Line-up of hero warriors along the ground",
+   "src": "description / camera",
+   "auto": "pass",
+   "why": "warriors 0.037"
+  },
+  {
+   "item": "Warm/cool vertical energy shafts rising from the warriors",
+   "src": "description / lighting",
+   "auto": "pass",
+   "why": "beams 0.180"
+  },
+  {
+   "item": "Swirling cloud vortex / celestial convergence overhead",
+   "src": "description / vfx",
+   "auto": "pass",
+   "why": "vortex 0.097"
+  },
+  {
+   "item": "Storm cloud dome",
+   "src": "lighting_plan / atmosphere",
+   "auto": "pass",
+   "why": "clouds 0.454"
+  },
+  {
+   "item": "Cracked glowing earth",
+   "src": "style.atmosphere / vfx",
+   "auto": "pass",
+   "why": "ground_cracks 0.003"
+  },
+  {
+   "item": "Low wide 24 mm line-up camera",
+   "src": "camera_plan",
+   "auto": "pass",
+   "why": "camera lens_max ok; camera z_max ok; camera pitch_min ok"
+  },
+  {
+   "item": "Overdriven multi-colour emissive pillars, rim-lit storm clouds",
+   "src": "lighting",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "Palette storm slate, gold, crimson-orange, cyan, violet-white",
+   "src": "palette",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 6,
+ "auto_total": 6,
+ "sanity": {
+  "ok": true,
+  "flags": [],
+  "lum_mean": 0.604,
+  "lum_std": 0.257,
+  "edges": 0.113,
+  "subject_cover": 0.315,
+  "tagged_cover": 0.907
+ },
+ "gate": "pass",
+ "visual": {}
+}

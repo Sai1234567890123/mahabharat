@@ -1,0 +1,167 @@
+{
+ "concept_id": "CON-0074",
+ "title": "Dual-Tone Cave Fire & Smoke Rim",
+ "build_s": 0.5,
+ "coverage": {
+  "mist": {
+   "frac": 0.3209,
+   "cx": 0.169,
+   "cy": 0.489,
+   "x0": 0.0,
+   "x1": 0.404,
+   "y0": 0.0,
+   "y1": 1.0
+  },
+  "hair": {
+   "frac": 0.0238,
+   "cx": 0.588,
+   "cy": 0.234,
+   "x0": 0.442,
+   "x1": 0.683,
+   "y0": 0.017,
+   "y1": 0.402
+  },
+  "fire": {
+   "frac": 0.2184,
+   "cx": 0.869,
+   "cy": 0.596,
+   "x0": 0.699,
+   "x1": 1.0,
+   "y0": 0.128,
+   "y1": 1.0
+  },
+  "hero": {
+   "frac": 0.1254,
+   "cx": 0.477,
+   "cy": 0.653,
+   "x0": 0.317,
+   "x1": 0.627,
+   "y0": 0.173,
+   "y1": 1.0
+  },
+  "ground": {
+   "frac": 0.0405,
+   "cx": 0.684,
+   "cy": 0.894,
+   "x0": 0.549,
+   "x1": 0.887,
+   "y0": 0.804,
+   "y1": 1.0
+  },
+  "_camera": {
+   "lens": 35.0,
+   "z": 0.95,
+   "pitch": 7.4,
+   "dof": false
+  }
+ },
+ "check_s": 26.4,
+ "render_s": 28.7,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 47.3,
+  "colour": 48.1,
+  "light": 54.9,
+  "shape": 37.3,
+  "cell": [
+   3,
+   6
+  ],
+  "median_cell_score": 22.8,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0025_DcqF1HuoVVK.jpg"
+ },
+ "old_vs_reel": {
+  "score": 56.5,
+  "colour": 55.8,
+  "light": 60.4,
+  "shape": 52.6,
+  "cell": [
+   3,
+   4
+  ],
+  "median_cell_score": 25.9,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0025_DcqF1HuoVVK.jpg"
+ },
+ "vs_old_frame": {
+  "score": 11.6,
+  "colour": 14.0,
+  "light": 4.7,
+  "shape": 17.0,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/concept_frames/CON-0074.jpg"
+ },
+ "target_cell": [
+  6,
+  3
+ ],
+ "vs_target_cell": {
+  "score": 22.8,
+  "colour": 30.1,
+  "light": 21.3,
+  "shape": 15.9,
+  "cell": [
+   6,
+   3
+  ]
+ },
+ "checklist": [
+  {
+   "item": "Dark-skinned hero in a medium shot, centre of frame",
+   "src": "description",
+   "auto": "pass",
+   "why": "hero 0.125"
+  },
+  {
+   "item": "Flying hair cards streaming off the head",
+   "src": "description / assets",
+   "auto": "pass",
+   "why": "hair 0.024"
+  },
+  {
+   "item": "Blazing amber fire on the right",
+   "src": "description / lighting",
+   "auto": "pass",
+   "why": "fire 0.218"
+  },
+  {
+   "item": "Cold blue mist / smoke plane on the left",
+   "src": "description / assets",
+   "auto": "pass",
+   "why": "mist 0.321"
+  },
+  {
+   "item": "Low 35 mm hero medium looking up",
+   "src": "camera",
+   "auto": "pass",
+   "why": "camera lens_max ok; camera lens_min ok; camera pitch_min ok"
+  },
+  {
+   "item": "Dual warm/cool opposing rim light separating the dark skin",
+   "src": "lighting",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "Fiery orange vs icy cyan on deep black palette, painterly",
+   "src": "style / palette",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 5,
+ "auto_total": 5,
+ "sanity": {
+  "ok": true,
+  "flags": [],
+  "lum_mean": 0.238,
+  "lum_std": 0.258,
+  "edges": 0.061,
+  "subject_cover": 0.368,
+  "tagged_cover": 0.729
+ },
+ "gate": "fail",
+ "visual": {
+  "5": "pending",
+  "6": "pending"
+ }
+}

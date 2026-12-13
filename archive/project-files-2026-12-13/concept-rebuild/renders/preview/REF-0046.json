@@ -1,0 +1,159 @@
+{
+ "concept_id": "REF-0046",
+ "title": "Lone Mace-Bearer in the Rose-Haze Gateway",
+ "build_s": 5.5,
+ "coverage": {
+  "gateway": {
+   "frac": 0.5385,
+   "cx": 0.5,
+   "cy": 0.34,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.0,
+   "y1": 0.715
+  },
+  "ash": {
+   "frac": 0.0052,
+   "cx": 0.477,
+   "cy": 0.457,
+   "x0": 0.263,
+   "x1": 0.732,
+   "y0": 0.266,
+   "y1": 0.596
+  },
+  "moon": {
+   "frac": 0.0043,
+   "cx": 0.456,
+   "cy": 0.433,
+   "x0": 0.408,
+   "x1": 0.503,
+   "y0": 0.404,
+   "y1": 0.461
+  },
+  "army": {
+   "frac": 0.0155,
+   "cx": 0.494,
+   "cy": 0.551,
+   "x0": 0.263,
+   "x1": 0.737,
+   "y0": 0.492,
+   "y1": 0.574
+  },
+  "hero": {
+   "frac": 0.0037,
+   "cx": 0.532,
+   "cy": 0.565,
+   "x0": 0.497,
+   "x1": 0.57,
+   "y0": 0.517,
+   "y1": 0.599
+  },
+  "ground": {
+   "frac": 0.2962,
+   "cx": 0.5,
+   "cy": 0.848,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.558,
+   "y1": 1.0
+  },
+  "arjuna": {
+   "frac": 0.0
+  },
+  "_camera": {
+   "lens": 26.0,
+   "z": 1.1,
+   "pitch": 4.2,
+   "dof": false
+  }
+ },
+ "check_s": 24.4,
+ "render_s": 25.5,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 47.6,
+  "colour": 62.1,
+  "light": 69.9,
+  "shape": 4.6,
+  "cell": [
+   5,
+   8
+  ],
+  "median_cell_score": 36.1,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0046_DfpDgXcO_NI.jpg"
+ },
+ "target_cell": [
+  5,
+  5
+ ],
+ "vs_target_cell": {
+  "score": 43.7,
+  "colour": 57.0,
+  "light": 68.0,
+  "shape": 0.0,
+  "cell": [
+   5,
+   5
+  ]
+ },
+ "checklist": [
+  {
+   "item": "Misty dark stone gateway framing the shot",
+   "src": "middle_beats",
+   "auto": "pass",
+   "why": "gateway 0.538"
+  },
+  {
+   "item": "Lone hero silhouette with a heavy gada",
+   "src": "middle_beats / mahabharata_application",
+   "auto": "pass",
+   "why": "hero 0.004"
+  },
+  {
+   "item": "Demon horde / army in the haze",
+   "src": "end_beats / shot_scale",
+   "auto": "pass",
+   "why": "army 0.015"
+  },
+  {
+   "item": "Blood-red moon",
+   "src": "end_beats / palette",
+   "auto": "pass",
+   "why": "moon 0.004"
+  },
+  {
+   "item": "Swirling dark ash / embers",
+   "src": "atmosphere / vfx",
+   "auto": "pass",
+   "why": "ash 0.005"
+  },
+  {
+   "item": "Low camera looking out through the gate",
+   "src": "camera_angle",
+   "auto": "pass",
+   "why": "camera z_max ok"
+  },
+  {
+   "item": "Cold slate stone vs blood-crimson rose haze, apocalyptic mood",
+   "src": "lighting / palette",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 6,
+ "auto_total": 6,
+ "sanity": {
+  "ok": true,
+  "flags": [],
+  "lum_mean": 0.206,
+  "lum_std": 0.189,
+  "edges": 0.069,
+  "subject_cover": 0.567,
+  "tagged_cover": 0.863
+ },
+ "gate": "fail",
+ "visual": {
+  "6": "pass: cold slate gateway frames a rose-crimson haze with red moon and horde; golden energy fist (end beat) not in this frame"
+ }
+}

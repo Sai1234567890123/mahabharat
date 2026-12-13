@@ -1,0 +1,181 @@
+{
+ "concept_id": "CON-0161",
+ "title": "Two Brothers Guard the Yajna Fire in the Forest Canyon",
+ "build_s": 2.0,
+ "coverage": {
+  "forest": {
+   "frac": 0.4756,
+   "cx": 0.52,
+   "cy": 0.324,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.0,
+   "y1": 0.838
+  },
+  "beam": {
+   "frac": 0.1012,
+   "cx": 0.571,
+   "cy": 0.38,
+   "x0": 0.476,
+   "x1": 0.652,
+   "y0": 0.0,
+   "y1": 0.793
+  },
+  "fire": {
+   "frac": 0.0102,
+   "cx": 0.5,
+   "cy": 0.556,
+   "x0": 0.313,
+   "x1": 0.68,
+   "y0": 0.0,
+   "y1": 0.799
+  },
+  "arjuna": {
+   "frac": 0.1105,
+   "cx": 0.169,
+   "cy": 0.772,
+   "x0": 0.019,
+   "x1": 0.304,
+   "y0": 0.369,
+   "y1": 1.0
+  },
+  "bhima": {
+   "frac": 0.0915,
+   "cx": 0.79,
+   "cy": 0.764,
+   "x0": 0.646,
+   "x1": 0.925,
+   "y0": 0.408,
+   "y1": 1.0
+  },
+  "ground": {
+   "frac": 0.1338,
+   "cx": 0.503,
+   "cy": 0.86,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.564,
+   "y1": 1.0
+  },
+  "sage": {
+   "frac": 0.0057,
+   "cx": 0.388,
+   "cy": 0.721,
+   "x0": 0.361,
+   "x1": 0.414,
+   "y0": 0.615,
+   "y1": 0.788
+  },
+  "altar": {
+   "frac": 0.0135,
+   "cx": 0.482,
+   "cy": 0.728,
+   "x0": 0.408,
+   "x1": 0.536,
+   "y0": 0.648,
+   "y1": 0.788
+  },
+  "_camera": {
+   "lens": 30.0,
+   "z": 1.6,
+   "pitch": 1.9,
+   "dof": false
+  }
+ },
+ "check_s": 2.8,
+ "render_s": 5.6,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 43.8,
+  "colour": 42.3,
+  "light": 62.5,
+  "shape": 23.8,
+  "cell": [
+   1,
+   7
+  ],
+  "median_cell_score": 26.0,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0256_DgJb2nJSIkp.jpg"
+ },
+ "old_vs_reel": {
+  "score": 39.6,
+  "colour": 24.3,
+  "light": 29.4,
+  "shape": 69.4,
+  "cell": [
+   2,
+   4
+  ],
+  "median_cell_score": 18.0,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0256_DgJb2nJSIkp.jpg"
+ },
+ "vs_old_frame": {
+  "score": 13.5,
+  "colour": 28.6,
+  "light": 10.0,
+  "shape": 0.0,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/concept_frames/CON-0161.jpg"
+ },
+ "target_cell": [
+  9,
+  6
+ ],
+ "vs_target_cell": {
+  "score": 0.0,
+  "note": "no cell (9, 6)"
+ },
+ "checklist": [
+  {
+   "item": "Warrior 1 (Arjuna) over-the-shoulder, foreground left",
+   "src": "description",
+   "auto": "pass",
+   "why": "arjuna 0.111"
+  },
+  {
+   "item": "Warrior 2 (Bhima stand-in) over-the-shoulder, foreground right",
+   "src": "description",
+   "auto": "pass",
+   "why": "bhima 0.091"
+  },
+  {
+   "item": "Glowing yajna fire altar between them",
+   "src": "description / lighting",
+   "auto": "pass",
+   "why": "altar 0.013; fire 0.010"
+  },
+  {
+   "item": "Sage tending the altar",
+   "src": "description",
+   "auto": "pass",
+   "why": "sage 0.006"
+  },
+  {
+   "item": "Volumetric sunbeam / light pillar piercing the dark canopy",
+   "src": "lighting",
+   "auto": "pass",
+   "why": "beam 0.101"
+  },
+  {
+   "item": "Dark forest canyon walls and trunks",
+   "src": "assets (ancient_forest_biome)",
+   "auto": "pass",
+   "why": "forest 0.476"
+  },
+  {
+   "item": "Eye-level OTS camera",
+   "src": "camera",
+   "auto": "pass",
+   "why": "camera z_min ok; camera z_max ok; camera pitch_min ok"
+  },
+  {
+   "item": "Warm fire-amber against violet-indigo woods, rim-lit warriors",
+   "src": "lighting / palette",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 7,
+ "auto_total": 7,
+ "visual": ""
+}

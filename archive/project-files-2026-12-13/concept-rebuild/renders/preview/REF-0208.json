@@ -1,0 +1,163 @@
+{
+ "concept_id": "REF-0208",
+ "title": "Crimson sunset: Arjuna draws Gandiva on Krishna's chariot",
+ "build_s": 0.9,
+ "coverage": {
+  "ash": {
+   "frac": 0.0012,
+   "cx": 0.506,
+   "cy": 0.431,
+   "x0": 0.011,
+   "x1": 0.994,
+   "y0": 0.11,
+   "y1": 0.702
+  },
+  "chariot": {
+   "frac": 0.1521,
+   "cx": 0.567,
+   "cy": 0.531,
+   "x0": 0.0,
+   "x1": 0.966,
+   "y0": 0.219,
+   "y1": 0.699
+  },
+  "smoke": {
+   "frac": 0.0727,
+   "cx": 0.541,
+   "cy": 0.614,
+   "x0": 0.0,
+   "x1": 0.933,
+   "y0": 0.549,
+   "y1": 0.677
+  },
+  "arjuna": {
+   "frac": 0.0043,
+   "cx": 0.73,
+   "cy": 0.481,
+   "x0": 0.687,
+   "x1": 0.844,
+   "y0": 0.379,
+   "y1": 0.549
+  },
+  "krishna": {
+   "frac": 0.0061,
+   "cx": 0.513,
+   "cy": 0.497,
+   "x0": 0.408,
+   "x1": 0.62,
+   "y0": 0.436,
+   "y1": 0.552
+  },
+  "ground": {
+   "frac": 0.332,
+   "cx": 0.501,
+   "cy": 0.834,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.646,
+   "y1": 1.0
+  },
+  "_camera": {
+   "lens": 30.0,
+   "z": 0.6,
+   "pitch": 9.7,
+   "dof": false
+  }
+ },
+ "check_s": 26.2,
+ "render_s": 26.5,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 34.9,
+  "colour": 60.7,
+  "light": 38.9,
+  "shape": 0.0,
+  "cell": [
+   0,
+   3
+  ],
+  "median_cell_score": 29.1,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0208_DfZDy3dhvoe.jpg"
+ },
+ "target_cell": [
+  0,
+  5
+ ],
+ "vs_target_cell": {
+  "score": 31.9,
+  "colour": 59.6,
+  "light": 31.5,
+  "shape": 0.0,
+  "cell": [
+   0,
+   5
+  ]
+ },
+ "checklist": [
+  {
+   "item": "Krishna's chariot with ivory-white horses in silhouette",
+   "src": "end_beats / palette",
+   "auto": "pass",
+   "why": "chariot 0.152"
+  },
+  {
+   "item": "Arjuna drawing Gandiva on the chariot",
+   "src": "end_beats",
+   "auto": "fail",
+   "why": "arjuna covers 0.004 < 0.01"
+  },
+  {
+   "item": "Krishna at the reins",
+   "src": "end_beats",
+   "auto": "pass",
+   "why": "krishna 0.006"
+  },
+  {
+   "item": "Rolling red-lit smoke plumes and horizon fires",
+   "src": "vfx_elements",
+   "auto": "fail",
+   "why": "smoke covers 0.073 < 0.08"
+  },
+  {
+   "item": "Drifting battlefield ash / embers",
+   "src": "vfx_elements",
+   "auto": "fail",
+   "why": "ash covers 0.001 < 0.002"
+  },
+  {
+   "item": "Low-angle heroic chariot silhouette",
+   "src": "camera_angle",
+   "auto": "pass",
+   "why": "camera z_max ok; camera pitch_min ok"
+  },
+  {
+   "item": "Crimson-orange sunset backlight, sharp warm rims, deep shadows",
+   "src": "lighting",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "Scorched crimson, burnt amber, soot black, bronze highlights, ivory horses",
+   "src": "palette",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 3,
+ "auto_total": 6,
+ "sanity": {
+  "ok": true,
+  "flags": [],
+  "lum_mean": 0.11,
+  "lum_std": 0.167,
+  "edges": 0.067,
+  "subject_cover": 0.164,
+  "tagged_cover": 0.568
+ },
+ "gate": "fail",
+ "visual": {
+  "6": "pending",
+  "7": "pending"
+ }
+}

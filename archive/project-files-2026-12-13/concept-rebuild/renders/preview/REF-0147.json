@@ -1,0 +1,157 @@
+{
+ "concept_id": "REF-0147",
+ "title": "Rudra Ritual Dance: Red Crown in the Jungle Shrine",
+ "build_s": 0.7,
+ "coverage": {
+  "forest": {
+   "frac": 0.4697,
+   "cx": 0.498,
+   "cy": 0.324,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.0,
+   "y1": 0.708
+  },
+  "embers": {
+   "frac": 0.0023,
+   "cx": 0.443,
+   "cy": 0.276,
+   "x0": 0.028,
+   "x1": 0.983,
+   "y0": 0.006,
+   "y1": 0.806
+  },
+  "crown": {
+   "frac": 0.1609,
+   "cx": 0.505,
+   "cy": 0.376,
+   "x0": 0.173,
+   "x1": 0.832,
+   "y0": 0.21,
+   "y1": 0.571
+  },
+  "dancer": {
+   "frac": 0.0678,
+   "cx": 0.499,
+   "cy": 0.576,
+   "x0": 0.341,
+   "x1": 0.665,
+   "y0": 0.37,
+   "y1": 0.749
+  },
+  "ground": {
+   "frac": 0.0026,
+   "cx": 0.523,
+   "cy": 0.708,
+   "x0": 0.039,
+   "x1": 1.0,
+   "y0": 0.708,
+   "y1": 0.708
+  },
+  "shrine": {
+   "frac": 0.287,
+   "cx": 0.5,
+   "cy": 0.857,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.712,
+   "y1": 1.0
+  },
+  "_camera": {
+   "lens": 46.0,
+   "z": 1.4,
+   "pitch": 3.6,
+   "dof": false
+  }
+ },
+ "check_s": 26.1,
+ "render_s": 26.9,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 41.4,
+  "colour": 39.1,
+  "light": 64.3,
+  "shape": 17.3,
+  "cell": [
+   8,
+   2
+  ],
+  "median_cell_score": 20.6,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0147_DJZV16oyNGP.jpg"
+ },
+ "target_cell": [
+  6,
+  2
+ ],
+ "vs_target_cell": {
+  "score": 38.5,
+  "colour": 44.7,
+  "light": 61.2,
+  "shape": 4.8,
+  "cell": [
+   6,
+   2
+  ]
+ },
+ "checklist": [
+  {
+   "item": "Fierce red-crowned dancer mid-dance, full body",
+   "src": "middle_beats",
+   "auto": "pass",
+   "why": "dancer 0.068"
+  },
+  {
+   "item": "Huge red concentric halo headdress",
+   "src": "middle_beats / palette",
+   "auto": "pass",
+   "why": "crown 0.161"
+  },
+  {
+   "item": "Misty teal jungle temple: trunks, roots, carved stone",
+   "src": "start_beats / atmosphere",
+   "auto": "pass",
+   "why": "forest 0.470"
+  },
+  {
+   "item": "Rising fire embers and shrine flame glow",
+   "src": "vfx",
+   "auto": "pass",
+   "why": "embers 0.002"
+  },
+  {
+   "item": "Medium-wide low-ish angle on the shrine",
+   "src": "camera_angle",
+   "auto": "pass",
+   "why": "camera z_max ok; camera lens_max ok"
+  },
+  {
+   "item": "Intense red-orange fire uplight against teal forest shadow",
+   "src": "lighting",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "Infernal crimson-orange vs emerald-teal palette",
+   "src": "palette",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 5,
+ "auto_total": 5,
+ "sanity": {
+  "ok": true,
+  "flags": [],
+  "lum_mean": 0.284,
+  "lum_std": 0.203,
+  "edges": 0.126,
+  "subject_cover": 0.988,
+  "tagged_cover": 0.99
+ },
+ "gate": "fail",
+ "visual": {
+  "5": "partial: red-orange fire uplight on the dancer and platform vs a teal forest, but the back is a flat teal wall and the red crown reads pink under AgX",
+  "6": "partial: crimson crown + emerald teal present; the reel cell is darker and redder overall (vs_target_cell dropped from 44.7 to 38.5 when the teal back was raised); skirt reads pale cream not green-gold"
+ }
+}

@@ -1,0 +1,198 @@
+{
+ "concept_id": "CON-0046",
+ "title": "Himalayan Fort Roof & Banner Vista",
+ "build_s": 2.4,
+ "coverage": {
+  "leaves": {
+   "frac": 0.0041,
+   "cx": 0.48,
+   "cy": 0.313,
+   "x0": 0.016,
+   "x1": 0.918,
+   "y0": 0.05,
+   "y1": 0.944
+  },
+  "valley": {
+   "frac": 0.3136,
+   "cx": 0.507,
+   "cy": 0.322,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.067,
+   "y1": 0.547
+  },
+  "motes": {
+   "frac": 0.0002,
+   "cx": 0.669,
+   "cy": 0.348,
+   "x0": 0.235,
+   "x1": 0.909,
+   "y0": 0.151,
+   "y1": 0.492
+  },
+  "town": {
+   "frac": 0.2655,
+   "cx": 0.525,
+   "cy": 0.682,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.408,
+   "y1": 1.0
+  },
+  "poles": {
+   "frac": 0.0214,
+   "cx": 0.324,
+   "cy": 0.701,
+   "x0": 0.05,
+   "x1": 0.73,
+   "y0": 0.486,
+   "y1": 1.0
+  },
+  "banners": {
+   "frac": 0.1124,
+   "cx": 0.453,
+   "cy": 0.74,
+   "x0": 0.088,
+   "x1": 0.966,
+   "y0": 0.542,
+   "y1": 0.966
+  },
+  "figures": {
+   "frac": 0.0144,
+   "cx": 0.46,
+   "cy": 0.736,
+   "x0": 0.361,
+   "x1": 0.545,
+   "y0": 0.592,
+   "y1": 0.888
+  },
+  "roof": {
+   "frac": 0.1021,
+   "cx": 0.495,
+   "cy": 0.908,
+   "x0": 0.066,
+   "x1": 0.881,
+   "y0": 0.687,
+   "y1": 1.0
+  },
+  "haze": {
+   "frac": 0.1217,
+   "cx": 0.67,
+   "cy": 0.494,
+   "x0": 0.27,
+   "x1": 1.0,
+   "y0": 0.374,
+   "y1": 0.62
+  },
+  "ground": {
+   "frac": 0.0
+  },
+  "_camera": {
+   "lens": 24.0,
+   "z": 6.5,
+   "pitch": -12.1,
+   "dof": false
+  }
+ },
+ "check_s": 0.2,
+ "render_s": 1.7,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 63.2,
+  "colour": 62.2,
+  "light": 76.9,
+  "shape": 48.2,
+  "cell": [
+   3,
+   4
+  ],
+  "median_cell_score": 27.1,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0016_DfKbf3UvhPL.jpg"
+ },
+ "old_vs_reel": {
+  "score": 64.4,
+  "colour": 44.1,
+  "light": 86.5,
+  "shape": 62.4,
+  "cell": [
+   3,
+   6
+  ],
+  "median_cell_score": 26.8,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0016_DfKbf3UvhPL.jpg"
+ },
+ "vs_old_frame": {
+  "score": 56.7,
+  "colour": 40.9,
+  "light": 76.9,
+  "shape": 51.3,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/concept_frames/CON-0046.jpg"
+ },
+ "target_cell": null,
+ "checklist": [
+  {
+   "item": "Fluttering crimson war-banners in the foreground",
+   "src": "description / required_assets (wind-sim banners)",
+   "auto": "pass",
+   "why": "banners 0.112"
+  },
+  {
+   "item": "Slate/sandstone fort roof tiles under the camera",
+   "src": "description / required_assets (roof tiles)",
+   "auto": "pass",
+   "why": "roof 0.102"
+  },
+  {
+   "item": "Tiered Himalayan stone town below",
+   "src": "description",
+   "auto": "pass",
+   "why": "town 0.266"
+  },
+  {
+   "item": "Golden autumn valley and misty ridges",
+   "src": "description / required_assets (terrain valley)",
+   "auto": "pass",
+   "why": "valley 0.314"
+  },
+  {
+   "item": "Figures on the roof ridge seen from behind",
+   "src": "style camera_angle (behind characters on roof ridge)",
+   "auto": "pass",
+   "why": "figures 0.014"
+  },
+  {
+   "item": "Drifting autumn leaves",
+   "src": "animation_requirements / vfx_elements",
+   "auto": "pass",
+   "why": "leaves 0.004"
+  },
+  {
+   "item": "High-angle wide 24 mm panoramic",
+   "src": "camera_plan",
+   "auto": "pass",
+   "why": "camera lens_max ok; camera pitch_max ok"
+  },
+  {
+   "item": "Low warm backlit golden-hour sun, cool slate shadows; amber-gold, slate, autumn crimson",
+   "src": "lighting_plan / palette",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 7,
+ "auto_total": 7,
+ "sanity": {
+  "ok": true,
+  "flags": [],
+  "lum_mean": 0.423,
+  "lum_std": 0.243,
+  "edges": 0.199,
+  "subject_cover": 0.834,
+  "tagged_cover": 0.955
+ },
+ "gate": "pass",
+ "visual": {
+  "7": "partial: low warm sun backlights a gold valley haze with cool slate town roofs and crimson banners; the far ridges read as faceted dome tents rather than Himalayan mountains, and the anime posterize is muddy on the fort roof"
+ }
+}

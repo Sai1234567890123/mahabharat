@@ -1,0 +1,178 @@
+{
+ "concept_id": "CON-0100",
+ "title": "Gallop and Release: All Four Hooves Off the Ground",
+ "build_s": 1.5,
+ "coverage": {
+  "chariot": {
+   "frac": 0.1379,
+   "cx": 0.362,
+   "cy": 0.47,
+   "x0": 0.147,
+   "x1": 0.871,
+   "y0": 0.0,
+   "y1": 0.799
+  },
+  "arjuna": {
+   "frac": 0.0097,
+   "cx": 0.296,
+   "cy": 0.429,
+   "x0": 0.26,
+   "x1": 0.339,
+   "y0": 0.296,
+   "y1": 0.581
+  },
+  "bow": {
+   "frac": 0.0007,
+   "cx": 0.344,
+   "cy": 0.379,
+   "x0": 0.32,
+   "x1": 0.348,
+   "y0": 0.302,
+   "y1": 0.48
+  },
+  "horses": {
+   "frac": 0.0641,
+   "cx": 0.787,
+   "cy": 0.529,
+   "x0": 0.524,
+   "x1": 0.956,
+   "y0": 0.341,
+   "y1": 0.754
+  },
+  "dust": {
+   "frac": 0.1342,
+   "cx": 0.286,
+   "cy": 0.626,
+   "x0": 0.0,
+   "x1": 0.959,
+   "y0": 0.374,
+   "y1": 0.804
+  },
+  "crowd": {
+   "frac": 0.0053,
+   "cx": 0.652,
+   "cy": 0.429,
+   "x0": 0.172,
+   "x1": 0.994,
+   "y0": 0.391,
+   "y1": 0.469
+  },
+  "ground": {
+   "frac": 0.292,
+   "cx": 0.572,
+   "cy": 0.824,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.425,
+   "y1": 1.0
+  },
+  "_camera": {
+   "lens": 40.0,
+   "z": 2.3,
+   "pitch": -2.7,
+   "dof": false
+  }
+ },
+ "check_s": 25.1,
+ "render_s": 25.7,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 48.8,
+  "colour": 36.9,
+  "light": 61.6,
+  "shape": 47.6,
+  "cell": [
+   0,
+   6
+  ],
+  "median_cell_score": 32.5,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0218_DerfwLthEF9.jpg"
+ },
+ "old_vs_reel": {
+  "score": 46.3,
+  "colour": 23.0,
+  "light": 66.6,
+  "shape": 49.8,
+  "cell": [
+   2,
+   5
+  ],
+  "median_cell_score": 31.1,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0218_DerfwLthEF9.jpg"
+ },
+ "vs_old_frame": {
+  "score": 42.6,
+  "colour": 33.3,
+  "light": 59.9,
+  "shape": 33.4,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/concept_frames/CON-0100.jpg"
+ },
+ "target_cell": null,
+ "checklist": [
+  {
+   "item": "War-chariot in side profile",
+   "src": "original_shot_description / required_assets",
+   "auto": "pass",
+   "why": "chariot 0.138"
+  },
+  {
+   "item": "Horse team at full gallop, suspended off the ground",
+   "src": "story_purpose",
+   "auto": "pass",
+   "why": "horses 0.064"
+  },
+  {
+   "item": "Archer at the bow release on the chariot",
+   "src": "story_purpose",
+   "auto": "pass",
+   "why": "arjuna 0.010"
+  },
+  {
+   "item": "Gandiva bow in his hand",
+   "src": "required_assets",
+   "auto": "fail",
+   "why": "bow covers 0.001 < 0.001"
+  },
+  {
+   "item": "Dusty hoof plumes",
+   "src": "vfx_requirements / battlefield_dust_sim",
+   "auto": "pass",
+   "why": "dust 0.134"
+  },
+  {
+   "item": "Lateral eye-level tracking, medium-wide",
+   "src": "camera_plan",
+   "auto": "pass",
+   "why": "camera z_max ok; camera lens_min ok; camera lens_max ok"
+  },
+  {
+   "item": "Crisp late-afternoon sun with long ground shadows; ochre, sand, leather brown, pale sky blue",
+   "src": "lighting_plan / palette",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "Kinetic suspended-animation release beat",
+   "src": "vfx_requirements",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 5,
+ "auto_total": 6,
+ "sanity": {
+  "ok": true,
+  "flags": [],
+  "lum_mean": 0.566,
+  "lum_std": 0.235,
+  "edges": 0.191,
+  "subject_cover": 0.218,
+  "tagged_cover": 0.644
+ },
+ "gate": "fail",
+ "visual": {
+  "6": "partial: crisp late-afternoon sun, sand-ochre ground, pale blue sky and ridge, leather-brown dust plume; shadows read but are not very long",
+  "7": "partial: chariot and white team at full gallop with the team lifted off the ground reads kinetic, but Arjuna is small under the canopy and his bow hides behind the canopy post (bow < 0.1 %, gate fail); the kit chariot's own driver figure also stands in the car"
+ }
+}

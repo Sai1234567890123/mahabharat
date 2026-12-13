@@ -1,0 +1,149 @@
+{
+ "concept_id": "REF-0350",
+ "title": "Krishna Introduction Card on Ivory Parchment",
+ "build_s": 0.4,
+ "coverage": {
+  "backdrop": {
+   "frac": 0.6872,
+   "cx": 0.567,
+   "cy": 0.5,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.0,
+   "y1": 1.0
+  },
+  "crimson_stripe": {
+   "frac": 0.1854,
+   "cx": 0.254,
+   "cy": 0.4,
+   "x0": 0.039,
+   "x1": 0.486,
+   "y0": 0.182,
+   "y1": 0.633
+  },
+  "petals": {
+   "frac": 0.0098,
+   "cx": 0.476,
+   "cy": 0.421,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.213,
+   "y1": 0.762
+  },
+  "krishna": {
+   "frac": 0.0292,
+   "cx": 0.5,
+   "cy": 0.523,
+   "x0": 0.38,
+   "x1": 0.592,
+   "y0": 0.379,
+   "y1": 0.665
+  },
+  "lotus": {
+   "frac": 0.0884,
+   "cx": 0.499,
+   "cy": 0.707,
+   "x0": 0.145,
+   "x1": 0.855,
+   "y0": 0.624,
+   "y1": 0.793
+  },
+  "_camera": {
+   "lens": 40.0,
+   "z": 1.3,
+   "pitch": 1.8,
+   "dof": false
+  }
+ },
+ "check_s": 27.7,
+ "render_s": 28.8,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 37.5,
+  "colour": 52.7,
+  "light": 16.8,
+  "shape": 43.7,
+  "cell": [
+   2,
+   9
+  ],
+  "median_cell_score": 25.8,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0350_DdWGITzJR2M.jpg"
+ },
+ "target_cell": [
+  0,
+  6
+ ],
+ "vs_target_cell": {
+  "score": 23.2,
+  "colour": 39.8,
+  "light": 11.5,
+  "shape": 17.5,
+  "cell": [
+   0,
+   6
+  ]
+ },
+ "checklist": [
+  {
+   "item": "Hero in a heroic pose, centred",
+   "src": "mahabharata_application / camera_angle",
+   "auto": "fail",
+   "why": "krishna covers 0.029 < 0.08"
+  },
+  {
+   "item": "Lotus pedestal",
+   "src": "start_beats",
+   "auto": "pass",
+   "why": "lotus 0.088"
+  },
+  {
+   "item": "Warm ivory parchment backdrop",
+   "src": "palette / lighting",
+   "auto": "pass",
+   "why": "backdrop 0.687"
+  },
+  {
+   "item": "Crimson title stripe (no text)",
+   "src": "palette / vfx",
+   "auto": "pass",
+   "why": "crimson_stripe 0.185"
+  },
+  {
+   "item": "Marigold petals / glowing lotus particles",
+   "src": "vfx_elements",
+   "auto": "pass",
+   "why": "petals 0.010"
+  },
+  {
+   "item": "Eye-level to slight low heroic framing",
+   "src": "camera_angle",
+   "auto": "pass",
+   "why": "camera pitch_min ok; camera pitch_max ok"
+  },
+  {
+   "item": "Clean warm studio rim light on ivory; gold ornaments, marigold, crimson accents",
+   "src": "lighting / palette",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 5,
+ "auto_total": 6,
+ "sanity": {
+  "ok": false,
+  "flags": [
+   "white void floor in the lower third"
+  ],
+  "lum_mean": 0.683,
+  "lum_std": 0.211,
+  "edges": 0.069,
+  "subject_cover": 0.313,
+  "tagged_cover": 1.0
+ },
+ "gate": "fail",
+ "visual": {
+  "6": "pending"
+ }
+}

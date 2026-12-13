@@ -1,0 +1,154 @@
+{
+ "concept_id": "REF-0085",
+ "title": "Exile campfire beneath the giant moon",
+ "build_s": 1.2,
+ "coverage": {
+  "moon": {
+   "frac": 0.1392,
+   "cx": 0.535,
+   "cy": 0.321,
+   "x0": 0.257,
+   "x1": 0.81,
+   "y0": 0.163,
+   "y1": 0.48
+  },
+  "campfire": {
+   "frac": 0.0363,
+   "cx": 0.453,
+   "cy": 0.678,
+   "x0": 0.229,
+   "x1": 0.665,
+   "y0": 0.395,
+   "y1": 0.752
+  },
+  "krishna": {
+   "frac": 0.0265,
+   "cx": 0.822,
+   "cy": 0.634,
+   "x0": 0.726,
+   "x1": 0.972,
+   "y0": 0.492,
+   "y1": 0.746
+  },
+  "group": {
+   "frac": 0.0372,
+   "cx": 0.288,
+   "cy": 0.599,
+   "x0": 0.0,
+   "x1": 0.704,
+   "y0": 0.502,
+   "y1": 0.693
+  },
+  "valley": {
+   "frac": 0.0319,
+   "cx": 0.547,
+   "cy": 0.591,
+   "x0": 0.084,
+   "x1": 1.0,
+   "y0": 0.561,
+   "y1": 0.63
+  },
+  "_camera": {
+   "lens": 30.0,
+   "z": 1.2,
+   "pitch": 2.4,
+   "dof": false
+  }
+ },
+ "check_s": 27.0,
+ "render_s": 29.3,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 52.0,
+  "colour": 56.6,
+  "light": 57.2,
+  "shape": 40.7,
+  "cell": [
+   2,
+   9
+  ],
+  "median_cell_score": 34.1,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0085_DgKpWsON6yA.jpg"
+ },
+ "target_cell": [
+  0,
+  0
+ ],
+ "vs_target_cell": {
+  "score": 33.3,
+  "colour": 49.2,
+  "light": 46.0,
+  "shape": 0.0,
+  "cell": [
+   0,
+   0
+  ]
+ },
+ "checklist": [
+  {
+   "item": "Giant silver-white full moon filling the upper frame",
+   "src": "start_beats / palette",
+   "auto": "pass",
+   "why": "moon 0.139"
+  },
+  {
+   "item": "Crackling campfire with ember glow",
+   "src": "vfx_elements / lighting",
+   "auto": "pass",
+   "why": "campfire 0.036"
+  },
+  {
+   "item": "Hero lit by the fire, pointing up at the moon",
+   "src": "start_beats",
+   "auto": "pass",
+   "why": "krishna 0.026"
+  },
+  {
+   "item": "Camp group gathered round the fire",
+   "src": "start_beats / shot_scale",
+   "auto": "pass",
+   "why": "group 0.037"
+  },
+  {
+   "item": "Distant valley settlements glowing below",
+   "src": "atmosphere",
+   "auto": "pass",
+   "why": "valley 0.032"
+  },
+  {
+   "item": "Eye-level wide campfire establishing",
+   "src": "camera_angle / shot_scale",
+   "auto": "pass",
+   "why": "camera pitch_min ok; camera pitch_max ok; camera lens_max ok"
+  },
+  {
+   "item": "Warm orange fire key from below vs cool slate-blue moonlight rim",
+   "src": "lighting",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "Palette: midnight blue, campfire amber, silver-white moon, bronze skin",
+   "src": "palette",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 6,
+ "auto_total": 6,
+ "sanity": {
+  "ok": true,
+  "flags": [],
+  "lum_mean": 0.244,
+  "lum_std": 0.279,
+  "edges": 0.073,
+  "subject_cover": 0.271,
+  "tagged_cover": 0.271
+ },
+ "gate": "fail",
+ "visual": {
+  "6": "pass: hot orange fire key from below on the group and Krishna, cool slate-blue moonlit night and rim behind",
+  "7": "partial: midnight blue, amber fire, silver-white moon read; companions are crude primitive pegs (no ochre fur cloak or blue sash detail) and Krishna is small in the wide"
+ }
+}

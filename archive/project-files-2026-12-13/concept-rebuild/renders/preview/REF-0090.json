@@ -1,0 +1,157 @@
+{
+ "concept_id": "REF-0090",
+ "title": "Sabha God-Ray Reveal: Radiant Figure in the Slate Hall",
+ "build_s": 0.7,
+ "coverage": {
+  "hall": {
+   "frac": 0.4044,
+   "cx": 0.532,
+   "cy": 0.339,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.0,
+   "y1": 0.696
+  },
+  "dust": {
+   "frac": 0.0015,
+   "cx": 0.518,
+   "cy": 0.445,
+   "x0": 0.006,
+   "x1": 0.972,
+   "y0": 0.144,
+   "y1": 0.646
+  },
+  "rays": {
+   "frac": 0.2799,
+   "cx": 0.476,
+   "cy": 0.363,
+   "x0": 0.235,
+   "x1": 0.737,
+   "y0": 0.0,
+   "y1": 0.73
+  },
+  "king": {
+   "frac": 0.0561,
+   "cx": 0.089,
+   "cy": 0.617,
+   "x0": 0.0,
+   "x1": 0.223,
+   "y0": 0.404,
+   "y1": 0.821
+  },
+  "avatar": {
+   "frac": 0.0074,
+   "cx": 0.497,
+   "cy": 0.555,
+   "x0": 0.425,
+   "x1": 0.57,
+   "y0": 0.489,
+   "y1": 0.63
+  },
+  "ground": {
+   "frac": 0.3569,
+   "cx": 0.526,
+   "cy": 0.814,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.592,
+   "y1": 1.0
+  },
+  "_camera": {
+   "lens": 30.0,
+   "z": 1.2,
+   "pitch": 4.2,
+   "dof": false
+  }
+ },
+ "check_s": 27.1,
+ "render_s": 28.1,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 84.2,
+  "colour": 85.8,
+  "light": 92.7,
+  "shape": 72.5,
+  "cell": [
+   0,
+   7
+  ],
+  "median_cell_score": 67.9,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0090_De-McwLT1ki.jpg"
+ },
+ "target_cell": [
+  0,
+  8
+ ],
+ "vs_target_cell": {
+  "score": 82.7,
+  "colour": 87.9,
+  "light": 92.7,
+  "shape": 65.0,
+  "cell": [
+   0,
+   8
+  ]
+ },
+ "checklist": [
+  {
+   "item": "Radiant golden divine figure standing in the light shaft",
+   "src": "middle_beats",
+   "auto": "pass",
+   "why": "avatar 0.007"
+  },
+  {
+   "item": "Piercing golden god-ray column cutting the dark hall",
+   "src": "lighting / vfx",
+   "auto": "pass",
+   "why": "rays 0.280"
+  },
+  {
+   "item": "Dark slate-blue pillared temple hall",
+   "src": "mahabharata_application / palette",
+   "auto": "pass",
+   "why": "hall 0.404"
+  },
+  {
+   "item": "Dark king silhouette in the foreground facing the light",
+   "src": "start_beats",
+   "auto": "pass",
+   "why": "king 0.056"
+  },
+  {
+   "item": "Heroic low angle looking up the hall",
+   "src": "camera_angle",
+   "auto": "pass",
+   "why": "camera pitch_min ok; camera z_max ok"
+  },
+  {
+   "item": "Warm-vs-cool chiaroscuro: golden shaft against slate-blue shadow",
+   "src": "lighting",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "Burnished gold, charcoal slate blue, ember orange; drifting stone dust",
+   "src": "palette / vfx",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 5,
+ "auto_total": 5,
+ "sanity": {
+  "ok": true,
+  "flags": [],
+  "lum_mean": 0.057,
+  "lum_std": 0.174,
+  "edges": 0.023,
+  "subject_cover": 0.468,
+  "tagged_cover": 1.106
+ },
+ "gate": "pass",
+ "visual": {
+  "5": "pending",
+  "6": "pending"
+ }
+}

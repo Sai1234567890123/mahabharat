@@ -1,0 +1,169 @@
+{
+ "concept_id": "REF-0041",
+ "title": "Karna's Surya Arghya at the Dawn Ghat",
+ "build_s": 0.4,
+ "coverage": {
+  "birds": {
+   "frac": 0.001,
+   "cx": 0.451,
+   "cy": 0.256,
+   "x0": 0.117,
+   "x1": 1.0,
+   "y0": 0.038,
+   "y1": 0.473
+  },
+  "temple": {
+   "frac": 0.0424,
+   "cx": 0.331,
+   "cy": 0.468,
+   "x0": 0.123,
+   "x1": 0.48,
+   "y0": 0.301,
+   "y1": 0.592
+  },
+  "ghat": {
+   "frac": 0.0419,
+   "cx": 0.172,
+   "cy": 0.604,
+   "x0": 0.0,
+   "x1": 0.525,
+   "y0": 0.505,
+   "y1": 0.718
+  },
+  "karna": {
+   "frac": 0.0202,
+   "cx": 0.212,
+   "cy": 0.618,
+   "x0": 0.101,
+   "x1": 0.341,
+   "y0": 0.517,
+   "y1": 0.708
+  },
+  "boat": {
+   "frac": 0.006,
+   "cx": 0.724,
+   "cy": 0.595,
+   "x0": 0.575,
+   "x1": 0.866,
+   "y0": 0.52,
+   "y1": 0.624
+  },
+  "water": {
+   "frac": 0.3614,
+   "cx": 0.527,
+   "cy": 0.818,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.602,
+   "y1": 1.0
+  },
+  "diyas": {
+   "frac": 0.0005,
+   "cx": 0.653,
+   "cy": 0.67,
+   "x0": 0.296,
+   "x1": 0.855,
+   "y0": 0.643,
+   "y1": 0.687
+  },
+  "_camera": {
+   "lens": 26.0,
+   "z": 0.8,
+   "pitch": 7.8,
+   "dof": true
+  }
+ },
+ "check_s": 26.1,
+ "render_s": 26.3,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 45.7,
+  "colour": 60.8,
+  "light": 38.1,
+  "shape": 36.9,
+  "cell": [
+   0,
+   2
+  ],
+  "median_cell_score": 19.4,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0041_Dephki1sP6I.jpg"
+ },
+ "target_cell": [
+  0,
+  3
+ ],
+ "vs_target_cell": {
+  "score": 39.9,
+  "colour": 57.5,
+  "light": 24.6,
+  "shape": 37.0,
+  "cell": [
+   0,
+   3
+  ]
+ },
+ "checklist": [
+  {
+   "item": "Karna offering arghya, waist-deep below the ghat steps (backlit)",
+   "src": "mahabharata_application",
+   "auto": "pass",
+   "why": "karna 0.020"
+  },
+  {
+   "item": "Modular stone ghat steps",
+   "src": "blender_tasks",
+   "auto": "pass",
+   "why": "ghat 0.042"
+  },
+  {
+   "item": "Wooden rowboat with saffron flag silhouetted on the water",
+   "src": "start beats / blender_tasks",
+   "auto": "pass",
+   "why": "boat 0.006"
+  },
+  {
+   "item": "Misty temple spire silhouette",
+   "src": "start beats",
+   "auto": "pass",
+   "why": "temple 0.042"
+  },
+  {
+   "item": "Soaring birds and floating diyas",
+   "src": "start / middle beats",
+   "auto": "pass",
+   "why": "birds 0.001; diyas 0.001"
+  },
+  {
+   "item": "Low river-level angle",
+   "src": "camera_angle",
+   "auto": "pass",
+   "why": "camera z_max ok"
+  },
+  {
+   "item": "Blazing golden-orange sunrise backlight through volumetric dawn haze",
+   "src": "lighting / vfx",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "Molten amber with cool teal shadow notes",
+   "src": "palette",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 6,
+ "auto_total": 6,
+ "sanity": {
+  "ok": true,
+  "flags": [],
+  "lum_mean": 0.449,
+  "lum_std": 0.239,
+  "edges": 0.038,
+  "subject_cover": 0.112,
+  "tagged_cover": 0.473
+ },
+ "gate": "fail",
+ "visual": {}
+}

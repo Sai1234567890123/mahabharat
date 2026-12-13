@@ -1,0 +1,169 @@
+{
+ "concept_id": "CON-0258",
+ "title": "Maya's Mound: The Vimana Rising inside its Earth Ramp",
+ "build_s": 0.4,
+ "coverage": {
+  "paddy": {
+   "frac": 0.3397,
+   "cx": 0.54,
+   "cy": 0.267,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.0,
+   "y1": 1.0
+  },
+  "ground": {
+   "frac": 0.2536,
+   "cx": 0.725,
+   "cy": 0.591,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.0,
+   "y1": 1.0
+  },
+  "hologram": {
+   "frac": 0.0035,
+   "cx": 0.562,
+   "cy": 0.303,
+   "x0": 0.502,
+   "x1": 0.624,
+   "y0": 0.251,
+   "y1": 0.352
+  },
+  "mound": {
+   "frac": 0.2974,
+   "cx": 0.309,
+   "cy": 0.651,
+   "x0": 0.0,
+   "x1": 0.683,
+   "y0": 0.263,
+   "y1": 1.0
+  },
+  "vimana": {
+   "frac": 0.0336,
+   "cx": 0.578,
+   "cy": 0.425,
+   "x0": 0.476,
+   "x1": 0.674,
+   "y0": 0.263,
+   "y1": 0.553
+  },
+  "ramp": {
+   "frac": 0.0724,
+   "cx": 0.272,
+   "cy": 0.697,
+   "x0": 0.0,
+   "x1": 0.545,
+   "y0": 0.346,
+   "y1": 1.0
+  },
+  "_camera": {
+   "lens": 40.0,
+   "z": 115.0,
+   "pitch": -34.8,
+   "dof": false
+  }
+ },
+ "check_s": 0.3,
+ "render_s": 2.0,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 58.9,
+  "colour": 64.9,
+  "light": 39.8,
+  "shape": 74.1,
+  "cell": [
+   7,
+   0
+  ],
+  "median_cell_score": 36.7,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0325_DebfMppiGcG.jpg"
+ },
+ "old_vs_reel": {
+  "score": 49.2,
+  "colour": 46.2,
+  "light": 55.9,
+  "shape": 45.0,
+  "cell": [
+   9,
+   2
+  ],
+  "median_cell_score": 25.8,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0325_DebfMppiGcG.jpg"
+ },
+ "vs_old_frame": {
+  "score": 17.1,
+  "colour": 14.8,
+  "light": 9.5,
+  "shape": 28.7,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/concept_frames/CON-0258.jpg"
+ },
+ "target_cell": [
+  5,
+  5
+ ],
+ "vs_target_cell": {
+  "score": 40.7,
+  "colour": 27.2,
+  "light": 23.9,
+  "shape": 76.1,
+  "cell": [
+   5,
+   5
+  ]
+ },
+ "checklist": [
+  {
+   "item": "Half-built stepped granite vimana in the mound",
+   "src": "description",
+   "auto": "pass",
+   "why": "vimana 0.034"
+  },
+  {
+   "item": "Engineering earth-mound burying the temple",
+   "src": "camera",
+   "auto": "pass",
+   "why": "mound 0.297"
+  },
+  {
+   "item": "Long earthen construction ramp",
+   "src": "description",
+   "auto": "pass",
+   "why": "ramp 0.072"
+  },
+  {
+   "item": "Kaveri delta paddy-field patchwork all around",
+   "src": "camera / palette",
+   "auto": "pass",
+   "why": "paddy 0.340"
+  },
+  {
+   "item": "Cyan schematic UI highlight on the summit",
+   "src": "lighting / vfx",
+   "auto": "pass",
+   "why": "hologram 0.004"
+  },
+  {
+   "item": "Aerial isometric drone view",
+   "src": "camera / style",
+   "auto": "pass",
+   "why": "camera z_min ok; camera pitch_max ok"
+  },
+  {
+   "item": "Warm golden-ochre hazy sunlight over dusty earth",
+   "src": "lighting",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "Terracotta earth, granite ochre, emerald/chartreuse paddies, bright cyan overlay",
+   "src": "palette",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 6,
+ "auto_total": 6,
+ "visual": ""
+}

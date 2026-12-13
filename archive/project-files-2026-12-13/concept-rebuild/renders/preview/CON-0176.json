@@ -1,0 +1,178 @@
+{
+ "concept_id": "CON-0176",
+ "title": "Surya Deva on his chariot wheel before the blazing sun",
+ "build_s": 0.8,
+ "coverage": {
+  "sun": {
+   "frac": 0.7356,
+   "cx": 0.487,
+   "cy": 0.513,
+   "x0": 0.025,
+   "x1": 0.953,
+   "y0": 0.0,
+   "y1": 1.0
+  },
+  "surya": {
+   "frac": 0.042,
+   "cx": 0.673,
+   "cy": 0.471,
+   "x0": 0.567,
+   "x1": 0.978,
+   "y0": 0.173,
+   "y1": 0.687
+  },
+  "reins": {
+   "frac": 0.009,
+   "cx": 0.352,
+   "cy": 0.521,
+   "x0": 0.0,
+   "x1": 0.627,
+   "y0": 0.38,
+   "y1": 0.626
+  },
+  "horses": {
+   "frac": 0.0306,
+   "cx": 0.104,
+   "cy": 0.667,
+   "x0": 0.0,
+   "x1": 0.248,
+   "y0": 0.469,
+   "y1": 0.95
+  },
+  "wheel": {
+   "frac": 0.0309,
+   "cx": 0.629,
+   "cy": 0.855,
+   "x0": 0.545,
+   "x1": 0.721,
+   "y0": 0.654,
+   "y1": 1.0
+  },
+  "smoke": {
+   "frac": 0.3545,
+   "cx": 0.237,
+   "cy": 0.649,
+   "x0": 0.0,
+   "x1": 0.574,
+   "y0": 0.218,
+   "y1": 1.0
+  },
+  "karna": {
+   "frac": 0.0
+  },
+  "_camera": {
+   "lens": 30.0,
+   "z": 1.3,
+   "pitch": 11.7,
+   "dof": false
+  }
+ },
+ "check_s": 1.9,
+ "render_s": 46.9,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 28.6,
+  "colour": 19.4,
+  "light": 32.8,
+  "shape": 34.5,
+  "cell": [
+   0,
+   7
+  ],
+  "median_cell_score": 20.1,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0063_DfuxE3GiPIt.jpg"
+ },
+ "old_vs_reel": {
+  "score": 43.2,
+  "colour": 32.2,
+  "light": 27.1,
+  "shape": 74.7,
+  "cell": [
+   1,
+   1
+  ],
+  "median_cell_score": 19.3,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0063_DfuxE3GiPIt.jpg"
+ },
+ "vs_old_frame": {
+  "score": 12.2,
+  "colour": 6.7,
+  "light": 15.5,
+  "shape": 14.9,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/concept_frames/CON-0176.jpg"
+ },
+ "target_cell": [
+  1,
+  3
+ ],
+ "vs_target_cell": {
+  "score": 14.4,
+  "colour": 24.4,
+  "light": 10.5,
+  "shape": 7.4,
+  "cell": [
+   1,
+   3
+  ]
+ },
+ "checklist": [
+  {
+   "item": "Surya (golden radiant figure) in a striding pose",
+   "src": "description",
+   "auto": "pass",
+   "why": "surya 0.042"
+  },
+  {
+   "item": "Enormous glowing red-amber solar disc behind him",
+   "src": "description / lighting",
+   "auto": "pass",
+   "why": "sun 0.736"
+  },
+  {
+   "item": "Golden chariot wheel under his feet",
+   "src": "description / assets",
+   "auto": "pass",
+   "why": "wheel 0.031"
+  },
+  {
+   "item": "Ghostly white steeds charging left into smoke",
+   "src": "description / camera",
+   "auto": "pass",
+   "why": "horses 0.031"
+  },
+  {
+   "item": "Billowing charcoal-umber smoke around the horses",
+   "src": "vfx",
+   "auto": "pass",
+   "why": "smoke 0.354"
+  },
+  {
+   "item": "Glowing magenta energy reins",
+   "src": "style vfx",
+   "auto": "pass",
+   "why": "reins 0.009"
+  },
+  {
+   "item": "Slight low-angle heroic staging",
+   "src": "camera",
+   "auto": "pass",
+   "why": "camera pitch_min ok"
+  },
+  {
+   "item": "Vermilion/saffron sun, crimson-gold silk, umber voids, lotus-pink accents; warm radial backlight",
+   "src": "lighting / palette",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "Classical Indian painterly oil/gouache look",
+   "src": "style",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 7,
+ "auto_total": 7,
+ "visual": ""
+}

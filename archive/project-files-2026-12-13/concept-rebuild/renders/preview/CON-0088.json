@@ -1,0 +1,154 @@
+{
+ "concept_id": "CON-0088",
+ "title": "Two-Frame Solid-Gold Impact Silhouette",
+ "build_s": 0.8,
+ "coverage": {
+  "sparks": {
+   "frac": 0.0918,
+   "cx": 0.638,
+   "cy": 0.356,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.0,
+   "y1": 0.832
+  },
+  "aura": {
+   "frac": 0.1676,
+   "cx": 0.516,
+   "cy": 0.493,
+   "x0": 0.154,
+   "x1": 0.906,
+   "y0": 0.0,
+   "y1": 0.849
+  },
+  "debris": {
+   "frac": 0.1781,
+   "cx": 0.507,
+   "cy": 0.858,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.268,
+   "y1": 1.0
+  },
+  "karna": {
+   "frac": 0.0403,
+   "cx": 0.539,
+   "cy": 0.568,
+   "x0": 0.423,
+   "x1": 0.63,
+   "y0": 0.307,
+   "y1": 0.827
+  },
+  "ground": {
+   "frac": 0.1445,
+   "cx": 0.564,
+   "cy": 0.745,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.559,
+   "y1": 0.939
+  },
+  "_camera": {
+   "lens": 35.0,
+   "z": 0.9,
+   "pitch": 3.7,
+   "dof": false
+  }
+ },
+ "check_s": 27.1,
+ "render_s": 28.8,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 58.4,
+  "colour": 56.9,
+  "light": 73.7,
+  "shape": 42.2,
+  "cell": [
+   5,
+   4
+  ],
+  "median_cell_score": 26.6,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0030_DgGICr2t6cB.jpg"
+ },
+ "old_vs_reel": {
+  "score": 44.7,
+  "colour": 45.2,
+  "light": 43.3,
+  "shape": 45.8,
+  "cell": [
+   3,
+   1
+  ],
+  "median_cell_score": 23.9,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0030_DgGICr2t6cB.jpg"
+ },
+ "vs_old_frame": {
+  "score": 16.3,
+  "colour": 16.5,
+  "light": 30.2,
+  "shape": 0.0,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/concept_frames/CON-0088.jpg"
+ },
+ "target_cell": [
+  5,
+  8
+ ],
+ "vs_target_cell": {
+  "score": 47.9,
+  "colour": 52.7,
+  "light": 64.2,
+  "shape": 23.4,
+  "cell": [
+   5,
+   8
+  ]
+ },
+ "checklist": [
+  {
+   "item": "Hero flashed into pure flat gold emission (silhouette)",
+   "src": "description",
+   "auto": "pass",
+   "why": "karna 0.040"
+  },
+  {
+   "item": "Sharp spark shards streaking around the hero",
+   "src": "description / vfx",
+   "auto": "pass",
+   "why": "sparks 0.092"
+  },
+  {
+   "item": "Pitch-black foreground debris",
+   "src": "description",
+   "auto": "pass",
+   "why": "debris 0.178"
+  },
+  {
+   "item": "Golden aura flash behind the hero",
+   "src": "vfx",
+   "auto": "pass",
+   "why": "aura 0.168"
+  },
+  {
+   "item": "Locked medium-low impact camera",
+   "src": "camera",
+   "auto": "pass",
+   "why": "camera z_max ok; camera lens_min ok; camera lens_max ok"
+  },
+  {
+   "item": "Pure 2-colour graphic gold / black compositor look",
+   "src": "lighting",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "Deep crimson-black arena behind the gold flash",
+   "src": "palette / style",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 5,
+ "auto_total": 5,
+ "visual": ""
+}

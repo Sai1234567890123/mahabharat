@@ -1,0 +1,169 @@
+{
+ "concept_id": "CON-0008",
+ "title": "Night War-Yajna Torch Line",
+ "build_s": 0.6,
+ "coverage": {
+  "banner": {
+   "frac": 0.0173,
+   "cx": 0.59,
+   "cy": 0.238,
+   "x0": 0.542,
+   "x1": 0.627,
+   "y0": 0.0,
+   "y1": 0.654
+  },
+  "torches": {
+   "frac": 0.0229,
+   "cx": 0.367,
+   "cy": 0.426,
+   "x0": 0.003,
+   "x1": 1.0,
+   "y0": 0.006,
+   "y1": 0.682
+  },
+  "shrine": {
+   "frac": 0.1553,
+   "cx": 0.493,
+   "cy": 0.589,
+   "x0": 0.229,
+   "x1": 0.762,
+   "y0": 0.084,
+   "y1": 0.855
+  },
+  "bearers": {
+   "frac": 0.0989,
+   "cx": 0.487,
+   "cy": 0.826,
+   "x0": 0.028,
+   "x1": 1.0,
+   "y0": 0.425,
+   "y1": 1.0
+  },
+  "ground": {
+   "frac": 0.1217,
+   "cx": 0.491,
+   "cy": 0.916,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.777,
+   "y1": 1.0
+  },
+  "mist": {
+   "frac": 0.3706,
+   "cx": 0.491,
+   "cy": 0.815,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.62,
+   "y1": 1.0
+  },
+  "_camera": {
+   "lens": 28.0,
+   "z": 1.5,
+   "pitch": 10.8,
+   "dof": false
+  }
+ },
+ "check_s": 0.2,
+ "render_s": 4.0,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 45.3,
+  "colour": 44.5,
+  "light": 61.5,
+  "shape": 27.4,
+  "cell": [
+   0,
+   4
+  ],
+  "median_cell_score": 24.5,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0003_DfGsllVuDTf.jpg"
+ },
+ "old_vs_reel": {
+  "score": 38.3,
+  "colour": 40.2,
+  "light": 43.8,
+  "shape": 29.6,
+  "cell": [
+   9,
+   1
+  ],
+  "median_cell_score": 24.4,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0003_DfGsllVuDTf.jpg"
+ },
+ "vs_old_frame": {
+  "score": 12.1,
+  "colour": 16.7,
+  "light": 17.5,
+  "shape": 0.6,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/concept_frames/CON-0008.jpg"
+ },
+ "target_cell": null,
+ "checklist": [
+  {
+   "item": "Foreground priests and warriors framing the shot",
+   "src": "description",
+   "auto": "pass",
+   "why": "bearers 0.099"
+  },
+  {
+   "item": "Flaming mashal torches held up in the row",
+   "src": "description / assets",
+   "auto": "pass",
+   "why": "torches 0.023"
+  },
+  {
+   "item": "Towering war-banner shrine beyond the torch row",
+   "src": "description",
+   "auto": "pass",
+   "why": "shrine 0.155"
+  },
+  {
+   "item": "Pandava (ape) war banner crowning the shrine",
+   "src": "assets",
+   "auto": "pass",
+   "why": "banner 0.017"
+  },
+  {
+   "item": "Thick campfire mist / incense haze between row and shrine",
+   "src": "description / vfx",
+   "auto": "pass",
+   "why": "mist 0.371"
+  },
+  {
+   "item": "Eye-level lateral dolly along the torch row (35 mm)",
+   "src": "camera",
+   "auto": "pass",
+   "why": "camera lens_min ok; camera lens_max ok; camera z_max ok"
+  },
+  {
+   "item": "Dual warm torch fill against amber dawn mist",
+   "src": "lighting",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "Reverent stillness, mortal-vs-divine scale, sepia-umber anime look",
+   "src": "story / style / palette",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 6,
+ "auto_total": 6,
+ "sanity": {
+  "ok": true,
+  "flags": [],
+  "lum_mean": 0.351,
+  "lum_std": 0.205,
+  "edges": 0.214,
+  "subject_cover": 0.294,
+  "tagged_cover": 0.787
+ },
+ "gate": "pass",
+ "visual": {
+  "6": "partial: warm torch flames and fire-pit glow against amber mist read; overall frame brighter/more orange than a night yajna, mist banks blotchy in the sky",
+  "7": "partial: shrine + ape banner tower over small torch bearers (scale gap reads), sepia-umber cel look; nearest bearers cropped at frame bottom, near embers read as big white streaks"
+ }
+}

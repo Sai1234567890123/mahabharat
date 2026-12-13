@@ -1,0 +1,184 @@
+{
+ "concept_id": "CON-0095",
+ "title": "Karna Solar Backlight Heroic Portrait",
+ "build_s": 2.4,
+ "coverage": {
+  "embers": {
+   "frac": 0.046,
+   "cx": 0.512,
+   "cy": 0.506,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.0,
+   "y1": 1.0
+  },
+  "sun": {
+   "frac": 0.0626,
+   "cx": 0.525,
+   "cy": 0.392,
+   "x0": 0.282,
+   "x1": 0.718,
+   "y0": 0.006,
+   "y1": 0.743
+  },
+  "chariot": {
+   "frac": 0.1635,
+   "cx": 0.808,
+   "cy": 0.633,
+   "x0": 0.618,
+   "x1": 1.0,
+   "y0": 0.061,
+   "y1": 1.0
+  },
+  "arrows": {
+   "frac": 0.0149,
+   "cx": 0.333,
+   "cy": 0.489,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.223,
+   "y1": 0.782
+  },
+  "karna": {
+   "frac": 0.0896,
+   "cx": 0.479,
+   "cy": 0.694,
+   "x0": 0.379,
+   "x1": 0.636,
+   "y0": 0.313,
+   "y1": 1.0
+  },
+  "smoke": {
+   "frac": 0.2203,
+   "cx": 0.374,
+   "cy": 0.795,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.514,
+   "y1": 1.0
+  },
+  "ground": {
+   "frac": 0.0055,
+   "cx": 0.859,
+   "cy": 0.987,
+   "x0": 0.624,
+   "x1": 1.0,
+   "y0": 0.955,
+   "y1": 1.0
+  },
+  "_camera": {
+   "lens": 35.0,
+   "z": 0.5,
+   "pitch": 15.5,
+   "dof": true
+  }
+ },
+ "check_s": 35.9,
+ "render_s": 37.0,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 35.3,
+  "colour": 17.4,
+  "light": 38.3,
+  "shape": 52.7,
+  "cell": [
+   1,
+   2
+  ],
+  "median_cell_score": 25.4,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0202_DfHWjset3Vs.jpg"
+ },
+ "old_vs_reel": {
+  "score": 28.3,
+  "colour": 13.3,
+  "light": 51.0,
+  "shape": 19.5,
+  "cell": [
+   0,
+   5
+  ],
+  "median_cell_score": 17.7,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0202_DfHWjset3Vs.jpg"
+ },
+ "vs_old_frame": {
+  "score": 57.2,
+  "colour": 36.7,
+  "light": 69.8,
+  "shape": 66.4,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/concept_frames/CON-0095.jpg"
+ },
+ "target_cell": [
+  1,
+  3
+ ],
+ "vs_target_cell": {
+  "score": 20.7,
+  "colour": 13.1,
+  "light": 23.4,
+  "shape": 26.5,
+  "cell": [
+   1,
+   3
+  ]
+ },
+ "checklist": [
+  {
+   "item": "Karna, medium-wide heroic portrait, centre of frame",
+   "src": "description / story",
+   "auto": "pass",
+   "why": "karna 0.090"
+  },
+  {
+   "item": "Blazing solar disc / kavach glow directly behind him",
+   "src": "lighting",
+   "auto": "pass",
+   "why": "sun 0.063"
+  },
+  {
+   "item": "Karna's chariot framing him",
+   "src": "story / assets (krk_chariot_rig)",
+   "auto": "pass",
+   "why": "chariot 0.164"
+  },
+  {
+   "item": "Arrow overlays streaking through the frame",
+   "src": "vfx / assets (bow_arrow_vfx)",
+   "auto": "pass",
+   "why": "arrows 0.015"
+  },
+  {
+   "item": "Crimson embers drifting",
+   "src": "assets (fire_ember_niagara)",
+   "auto": "pass",
+   "why": "embers 0.046"
+  },
+  {
+   "item": "Battlefield smoke banks behind him",
+   "src": "lighting",
+   "auto": "pass",
+   "why": "smoke 0.220"
+  },
+  {
+   "item": "Low-angle heroic tilt",
+   "src": "camera",
+   "auto": "pass",
+   "why": "camera z_max ok; camera pitch_min ok"
+  },
+  {
+   "item": "Blazing solar backlight + warm rim carving Karna's silhouette against smoke",
+   "src": "lighting",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "Molten gold / burnt orange / crimson / charcoal ash palette, painterly 2.5D look",
+   "src": "palette / style",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 7,
+ "auto_total": 7,
+ "visual": ""
+}

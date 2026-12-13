@@ -1,0 +1,145 @@
+{
+ "concept_id": "CON-0089",
+ "title": "Macro Divine Iris Glow Cut",
+ "build_s": 0.1,
+ "coverage": {
+  "face": {
+   "frac": 0.768,
+   "cx": 0.498,
+   "cy": 0.489,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.0,
+   "y1": 1.0
+  },
+  "embers": {
+   "frac": 0.0003,
+   "cx": 0.614,
+   "cy": 0.319,
+   "x0": 0.0,
+   "x1": 0.978,
+   "y0": 0.006,
+   "y1": 0.961
+  },
+  "iris": {
+   "frac": 0.1788,
+   "cx": 0.5,
+   "cy": 0.546,
+   "x0": 0.32,
+   "x1": 0.68,
+   "y0": 0.229,
+   "y1": 0.86
+  },
+  "eye": {
+   "frac": 0.0528,
+   "cx": 0.536,
+   "cy": 0.509,
+   "x0": 0.201,
+   "x1": 0.806,
+   "y0": 0.307,
+   "y1": 0.682
+  },
+  "_camera": {
+   "lens": 135.0,
+   "z": 0.15,
+   "pitch": 0.0,
+   "dof": false
+  }
+ },
+ "check_s": 0.1,
+ "render_s": 1.8,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 49.2,
+  "colour": 60.5,
+  "light": 50.7,
+  "shape": 34.3,
+  "cell": [
+   6,
+   7
+  ],
+  "median_cell_score": 21.8,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0030_DgGICr2t6cB.jpg"
+ },
+ "old_vs_reel": {
+  "score": 33.6,
+  "colour": 39.6,
+  "light": 33.4,
+  "shape": 26.8,
+  "cell": [
+   2,
+   8
+  ],
+  "median_cell_score": 25.1,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0030_DgGICr2t6cB.jpg"
+ },
+ "vs_old_frame": {
+  "score": 16.1,
+  "colour": 21.6,
+  "light": 6.4,
+  "shape": 21.0,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/concept_frames/CON-0089.jpg"
+ },
+ "target_cell": null,
+ "checklist": [
+  {
+   "item": "Extreme macro eye close-up filling the frame",
+   "src": "description / camera",
+   "auto": "fail",
+   "why": "eye covers 0.053 < 0.08"
+  },
+  {
+   "item": "Molten gold light glowing inside the iris",
+   "src": "description / lighting",
+   "auto": "pass",
+   "why": "iris 0.179"
+  },
+  {
+   "item": "Bronze skin, lids and snarling brow around the eye (hero face)",
+   "src": "assets / shot_scale",
+   "auto": "pass",
+   "why": "face 0.768"
+  },
+  {
+   "item": "Golden aura embers rising past the eye",
+   "src": "vfx_elements",
+   "auto": "fail",
+   "why": "embers covers 0.000 < 0.002"
+  },
+  {
+   "item": "135 mm macro ECU",
+   "src": "camera",
+   "auto": "pass",
+   "why": "camera lens_min ok"
+  },
+  {
+   "item": "Intense warm key + glowing iris emission against crimson-black",
+   "src": "lighting / palette",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "Stylized dark-shaded 3D with additive flare (impact-cut energy)",
+   "src": "style",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 3,
+ "auto_total": 5,
+ "sanity": {
+  "ok": true,
+  "flags": [],
+  "lum_mean": 0.094,
+  "lum_std": 0.148,
+  "edges": 0.032,
+  "subject_cover": 1.0,
+  "tagged_cover": 1.0
+ },
+ "gate": "fail",
+ "visual": {
+  "5": "pending",
+  "6": "pending"
+ }
+}

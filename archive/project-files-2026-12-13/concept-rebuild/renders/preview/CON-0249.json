@@ -1,0 +1,145 @@
+{
+ "concept_id": "CON-0249",
+ "title": "Vanaparva Gorge: Sheer Walls over Emerald Water",
+ "build_s": 0.0,
+ "coverage": {
+  "cliff": {
+   "frac": 0.4698,
+   "cx": 0.692,
+   "cy": 0.394,
+   "x0": 0.348,
+   "x1": 1.0,
+   "y0": 0.0,
+   "y1": 0.765
+  },
+  "far_cliffs": {
+   "frac": 0.1311,
+   "cx": 0.147,
+   "cy": 0.558,
+   "x0": 0.0,
+   "x1": 0.348,
+   "y0": 0.223,
+   "y1": 0.76
+  },
+  "waterfall": {
+   "frac": 0.0011,
+   "cx": 0.425,
+   "cy": 0.675,
+   "x0": 0.404,
+   "x1": 0.442,
+   "y0": 0.296,
+   "y1": 0.76
+  },
+  "water": {
+   "frac": 0.2383,
+   "cx": 0.497,
+   "cy": 0.883,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.76,
+   "y1": 1.0
+  },
+  "_camera": {
+   "lens": 24.0,
+   "z": 1.6,
+   "pitch": 12.2,
+   "dof": false
+  }
+ },
+ "check_s": 0.2,
+ "render_s": 3.1,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 72.7,
+  "colour": 80.9,
+  "light": 80.2,
+  "shape": 54.4,
+  "cell": [
+   9,
+   1
+  ],
+  "median_cell_score": 31.1,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0316_DeSZfoVPpoA.jpg"
+ },
+ "old_vs_reel": {
+  "score": 49.4,
+  "colour": 32.2,
+  "light": 49.0,
+  "shape": 69.8,
+  "cell": [
+   4,
+   9
+  ],
+  "median_cell_score": 44.0,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0316_DeSZfoVPpoA.jpg"
+ },
+ "vs_old_frame": {
+  "score": 20.4,
+  "colour": 36.8,
+  "light": 8.2,
+  "shape": 15.5,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/concept_frames/CON-0249.jpg"
+ },
+ "target_cell": [
+  8,
+  4
+ ],
+ "vs_target_cell": {
+  "score": 70.3,
+  "colour": 79.0,
+  "light": 79.1,
+  "shape": 50.1,
+  "cell": [
+   8,
+   4
+  ]
+ },
+ "checklist": [
+  {
+   "item": "Towering vertical rock wall rising straight out of the water",
+   "src": "description",
+   "auto": "pass",
+   "why": "cliff 0.470"
+  },
+  {
+   "item": "Dark mirror-emerald river water with ripples",
+   "src": "description",
+   "auto": "pass",
+   "why": "water 0.238"
+  },
+  {
+   "item": "Slender plunging waterfall ribbon down the cliff",
+   "src": "vfx",
+   "auto": "fail",
+   "why": "waterfall covers 0.001 < 0.003"
+  },
+  {
+   "item": "Distant gorge walls fading into haze",
+   "src": "description",
+   "auto": "pass",
+   "why": "far_cliffs 0.131"
+  },
+  {
+   "item": "Water-level camera tilted up, wide lens",
+   "src": "camera",
+   "auto": "pass",
+   "why": "camera z_max ok; camera pitch_min ok; camera lens_max ok"
+  },
+  {
+   "item": "Soft even overcast light revealing moss and strata",
+   "src": "lighting",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "Emerald water, moss green, limestone tan-grey, overcast white sky",
+   "src": "palette",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 4,
+ "auto_total": 5,
+ "visual": ""
+}

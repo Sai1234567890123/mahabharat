@@ -1,0 +1,169 @@
+{
+ "concept_id": "CON-0334",
+ "title": "Monochrome vision corridor: Arjuna, broken wheel, 2D fire wisps, flare, mantra bubble",
+ "build_s": 0.5,
+ "coverage": {
+  "corridor": {
+   "frac": 0.8464,
+   "cx": 0.479,
+   "cy": 0.5,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.0,
+   "y1": 1.0
+  },
+  "bubble": {
+   "frac": 0.0259,
+   "cx": 0.235,
+   "cy": 0.305,
+   "x0": 0.154,
+   "x1": 0.332,
+   "y0": 0.207,
+   "y1": 0.402
+  },
+  "wheel": {
+   "frac": 0.0132,
+   "cx": 0.35,
+   "cy": 0.58,
+   "x0": 0.298,
+   "x1": 0.414,
+   "y0": 0.413,
+   "y1": 0.754
+  },
+  "arjuna": {
+   "frac": 0.0139,
+   "cx": 0.506,
+   "cy": 0.617,
+   "x0": 0.473,
+   "x1": 0.539,
+   "y0": 0.436,
+   "y1": 0.782
+  },
+  "flare": {
+   "frac": 0.0131,
+   "cx": 0.5,
+   "cy": 0.466,
+   "x0": 0.15,
+   "x1": 0.85,
+   "y0": 0.458,
+   "y1": 0.475
+  },
+  "fire": {
+   "frac": 0.0128,
+   "cx": 0.48,
+   "cy": 0.695,
+   "x0": 0.335,
+   "x1": 0.649,
+   "y0": 0.525,
+   "y1": 0.799
+  },
+  "_camera": {
+   "lens": 28.0,
+   "z": 1.55,
+   "pitch": -0.4,
+   "dof": false
+  }
+ },
+ "check_s": 27.0,
+ "render_s": 28.4,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 55.4,
+  "colour": 81.3,
+  "light": 43.8,
+  "shape": 38.8,
+  "cell": [
+   5,
+   1
+  ],
+  "median_cell_score": 39.7,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0129_DfiKfyAS84a.jpg"
+ },
+ "old_vs_reel": {
+  "score": 50.7,
+  "colour": 20.0,
+  "light": 81.9,
+  "shape": 50.1,
+  "cell": [
+   8,
+   9
+  ],
+  "median_cell_score": 10.4,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0129_DfiKfyAS84a.jpg"
+ },
+ "vs_old_frame": {
+  "score": 2.8,
+  "colour": 7.9,
+  "light": 0.0,
+  "shape": 0.0,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/concept_frames/CON-0334.jpg"
+ },
+ "target_cell": [
+  5,
+  7
+ ],
+ "vs_target_cell": {
+  "score": 41.9,
+  "colour": 75.8,
+  "light": 20.0,
+  "shape": 27.9,
+  "cell": [
+   5,
+   7
+  ]
+ },
+ "checklist": [
+  {
+   "item": "Greybox stone corridor receding from eye level",
+   "src": "description / camera",
+   "auto": "pass",
+   "why": "corridor 0.846"
+  },
+  {
+   "item": "Arjuna backlit in the corridor",
+   "src": "story (chariot duel)",
+   "auto": "pass",
+   "why": "arjuna 0.014"
+  },
+  {
+   "item": "Broken chariot wheel leaning on the wall",
+   "src": "district / story",
+   "auto": "pass",
+   "why": "wheel 0.013"
+  },
+  {
+   "item": "2D grease-pencil-style fire wisps",
+   "src": "vfx",
+   "auto": "pass",
+   "why": "fire 0.013"
+  },
+  {
+   "item": "Horizontal anamorphic lens flare streak",
+   "src": "vfx / lighting",
+   "auto": "pass",
+   "why": "flare 0.013"
+  },
+  {
+   "item": "Ink speech/mantra bubble overlay",
+   "src": "vfx",
+   "auto": "pass",
+   "why": "bubble 0.026"
+  },
+  {
+   "item": "Eye-level corridor framing",
+   "src": "camera",
+   "auto": "pass",
+   "why": "camera pitch_min ok; camera pitch_max ok"
+  },
+  {
+   "item": "Stark monochrome high-contrast chiaroscuro, bright directional window rim light",
+   "src": "lighting / palette",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 7,
+ "auto_total": 7,
+ "visual": ""
+}

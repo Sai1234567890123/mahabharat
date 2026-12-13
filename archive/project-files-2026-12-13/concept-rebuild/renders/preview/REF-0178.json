@@ -1,0 +1,172 @@
+{
+ "concept_id": "REF-0178",
+ "title": "Vrindavan mural: Krishna's flute, Radha, cows and forest sunbeams",
+ "build_s": 0.6,
+ "coverage": {
+  "forest": {
+   "frac": 0.4157,
+   "cx": 0.49,
+   "cy": 0.265,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.0,
+   "y1": 0.702
+  },
+  "krishna": {
+   "frac": 0.0949,
+   "cx": 0.154,
+   "cy": 0.577,
+   "x0": 0.0,
+   "x1": 0.302,
+   "y0": 0.304,
+   "y1": 0.862
+  },
+  "radha": {
+   "frac": 0.1255,
+   "cx": 0.844,
+   "cy": 0.641,
+   "x0": 0.659,
+   "x1": 1.0,
+   "y0": 0.354,
+   "y1": 0.862
+  },
+  "cows": {
+   "frac": 0.0088,
+   "cx": 0.581,
+   "cy": 0.456,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.398,
+   "y1": 0.533
+  },
+  "ground": {
+   "frac": 0.1847,
+   "cx": 0.518,
+   "cy": 0.824,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.464,
+   "y1": 1.0
+  },
+  "flowers": {
+   "frac": 0.0663,
+   "cx": 0.337,
+   "cy": 0.924,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.828,
+   "y1": 1.0
+  },
+  "sunbeams": {
+   "frac": 0.3135,
+   "cx": 0.595,
+   "cy": 0.26,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.0,
+   "y1": 1.0
+  },
+  "_camera": {
+   "lens": 35.0,
+   "z": 1.3,
+   "pitch": -2.5,
+   "dof": false
+  }
+ },
+ "check_s": 27.0,
+ "render_s": 29.8,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 44.0,
+  "colour": 28.8,
+  "light": 69.8,
+  "shape": 31.6,
+  "cell": [
+   8,
+   0
+  ],
+  "median_cell_score": 27.6,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0178_DEalT58tQoQ.jpg"
+ },
+ "target_cell": [
+  8,
+  1
+ ],
+ "vs_target_cell": {
+  "score": 37.0,
+  "colour": 30.2,
+  "light": 48.5,
+  "shape": 31.5,
+  "cell": [
+   8,
+   1
+  ]
+ },
+ "checklist": [
+  {
+   "item": "Violet-blue Krishna playing the flute",
+   "src": "end_beats / art_style",
+   "auto": "pass",
+   "why": "krishna 0.095"
+  },
+  {
+   "item": "Radha in magenta / turquoise drapery with gold jewellery",
+   "src": "start_beats / middle_beats",
+   "auto": "pass",
+   "why": "radha 0.126"
+  },
+  {
+   "item": "Garlanded cows and calf",
+   "src": "middle_beats / end_beats",
+   "auto": "fail",
+   "why": "cows covers 0.009 < 0.04"
+  },
+  {
+   "item": "Lush wildflowers and lotus",
+   "src": "middle_beats",
+   "auto": "pass",
+   "why": "flowers 0.066"
+  },
+  {
+   "item": "Luminous painted golden forest sunbeams",
+   "src": "lighting / art_style",
+   "auto": "pass",
+   "why": "sunbeams 0.314"
+  },
+  {
+   "item": "Straight-on mural beauty framing",
+   "src": "camera_angle",
+   "auto": "pass",
+   "why": "camera pitch_max ok; camera pitch_min ok"
+  },
+  {
+   "item": "Bright diffuse daylight with painted golden sunbeams",
+   "src": "lighting",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "Turquoise, magenta, emerald, marigold gold, soft violet-blue, cream; saturated acrylic brushwork",
+   "src": "palette / style",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 5,
+ "auto_total": 6,
+ "sanity": {
+  "ok": true,
+  "flags": [],
+  "lum_mean": 0.415,
+  "lum_std": 0.226,
+  "edges": 0.089,
+  "subject_cover": 1.025,
+  "tagged_cover": 1.209
+ },
+ "gate": "fail",
+ "visual": {
+  "6": "pending",
+  "7": "pending"
+ }
+}

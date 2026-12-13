@@ -1,0 +1,154 @@
+{
+ "concept_id": "CON-0087",
+ "title": "Steep Canyon River Vertigo Tilt",
+ "build_s": 2.2,
+ "coverage": {
+  "cliff": {
+   "frac": 0.4299,
+   "cx": 0.545,
+   "cy": 0.22,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.0,
+   "y1": 0.525
+  },
+  "ground": {
+   "frac": 0.3365,
+   "cx": 0.502,
+   "cy": 0.658,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.207,
+   "y1": 1.0
+  },
+  "arjuna": {
+   "frac": 0.0001,
+   "cx": 0.552,
+   "cy": 0.268,
+   "x0": 0.549,
+   "x1": 0.555,
+   "y0": 0.263,
+   "y1": 0.274
+  },
+  "foliage": {
+   "frac": 0.2068,
+   "cx": 0.404,
+   "cy": 0.8,
+   "x0": 0.0,
+   "x1": 0.953,
+   "y0": 0.363,
+   "y1": 1.0
+  },
+  "river": {
+   "frac": 0.0267,
+   "cx": 0.5,
+   "cy": 0.692,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.536,
+   "y1": 0.849
+  },
+  "_camera": {
+   "lens": 24.0,
+   "z": 14.0,
+   "pitch": -76.3,
+   "dof": false
+  }
+ },
+ "check_s": 31.4,
+ "render_s": 32.3,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 40.9,
+  "colour": 58.4,
+  "light": 41.1,
+  "shape": 20.5,
+  "cell": [
+   3,
+   4
+  ],
+  "median_cell_score": 24.4,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0029_Deo7-1ts8AN.jpg"
+ },
+ "old_vs_reel": {
+  "score": 42.6,
+  "colour": 38.5,
+  "light": 34.0,
+  "shape": 57.3,
+  "cell": [
+   6,
+   5
+  ],
+  "median_cell_score": 30.5,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0029_Deo7-1ts8AN.jpg"
+ },
+ "vs_old_frame": {
+  "score": 29.3,
+  "colour": 17.9,
+  "light": 36.6,
+  "shape": 34.1,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/concept_frames/CON-0087.jpg"
+ },
+ "target_cell": [
+  0,
+  6
+ ],
+ "vs_target_cell": {
+  "score": 39.3,
+  "colour": 49.7,
+  "light": 20.0,
+  "shape": 49.8,
+  "cell": [
+   0,
+   6
+  ]
+ },
+ "checklist": [
+  {
+   "item": "Huge sheer canyon stone dominates the frame",
+   "src": "description / assets",
+   "auto": "pass",
+   "why": "cliff 0.430"
+  },
+  {
+   "item": "Bright thin mountain river ribbon in the lower part of frame",
+   "src": "description / assets",
+   "auto": "pass",
+   "why": "river 0.027"
+  },
+  {
+   "item": "Forest-green foliage at the canyon foot / rim",
+   "src": "palette",
+   "auto": "pass",
+   "why": "foliage 0.207"
+  },
+  {
+   "item": "Tiny hero on the face for vertigo scale",
+   "src": "animation",
+   "auto": "pass",
+   "why": "arjuna 0.000"
+  },
+  {
+   "item": "Steep 24 mm downward pan",
+   "src": "camera",
+   "auto": "pass",
+   "why": "camera lens_max ok; camera pitch_max ok"
+  },
+  {
+   "item": "Cool mountain haze deepening toward the canyon floor",
+   "src": "lighting",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "Lavender-slate rock / forest green / sky-blue river palette, flat anime daylight",
+   "src": "palette / style",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 5,
+ "auto_total": 5,
+ "visual": ""
+}

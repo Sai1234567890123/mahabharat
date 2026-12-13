@@ -1,0 +1,169 @@
+{
+ "concept_id": "CON-0088",
+ "title": "Two-Frame Solid-Gold Impact Silhouette",
+ "build_s": 0.5,
+ "coverage": {
+  "arena": {
+   "frac": 0.4747,
+   "cx": 0.533,
+   "cy": 0.272,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.0,
+   "y1": 0.609
+  },
+  "shards": {
+   "frac": 0.0395,
+   "cx": 0.482,
+   "cy": 0.311,
+   "x0": 0.0,
+   "x1": 0.975,
+   "y0": 0.0,
+   "y1": 0.944
+  },
+  "burst": {
+   "frac": 0.0192,
+   "cx": 0.406,
+   "cy": 0.466,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.235,
+   "y1": 0.866
+  },
+  "debris": {
+   "frac": 0.2444,
+   "cx": 0.447,
+   "cy": 0.745,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.263,
+   "y1": 1.0
+  },
+  "karna": {
+   "frac": 0.0452,
+   "cx": 0.5,
+   "cy": 0.592,
+   "x0": 0.401,
+   "x1": 0.608,
+   "y0": 0.307,
+   "y1": 0.905
+  },
+  "ground": {
+   "frac": 0.1243,
+   "cx": 0.484,
+   "cy": 0.851,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.721,
+   "y1": 1.0
+  },
+  "_camera": {
+   "lens": 38.0,
+   "z": 0.6,
+   "pitch": 6.4,
+   "dof": false
+  }
+ },
+ "check_s": 24.9,
+ "render_s": 26.8,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 36.1,
+  "colour": 43.6,
+  "light": 51.4,
+  "shape": 9.6,
+  "cell": [
+   5,
+   2
+  ],
+  "median_cell_score": 18.4,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0030_DgGICr2t6cB.jpg"
+ },
+ "old_vs_reel": {
+  "score": 44.7,
+  "colour": 45.2,
+  "light": 43.3,
+  "shape": 45.8,
+  "cell": [
+   3,
+   1
+  ],
+  "median_cell_score": 23.9,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0030_DgGICr2t6cB.jpg"
+ },
+ "vs_old_frame": {
+  "score": 14.0,
+  "colour": 29.4,
+  "light": 10.5,
+  "shape": 0.0,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/concept_frames/CON-0088.jpg"
+ },
+ "target_cell": null,
+ "checklist": [
+  {
+   "item": "Hero flashed into pure flat gold emission (solid silhouette)",
+   "src": "description",
+   "auto": "pass",
+   "why": "karna 0.045"
+  },
+  {
+   "item": "Sharp spark shards bursting radially around him",
+   "src": "description / vfx",
+   "auto": "pass",
+   "why": "shards 0.040"
+  },
+  {
+   "item": "Pitch-black foreground debris silhouettes",
+   "src": "description",
+   "auto": "pass",
+   "why": "debris 0.244"
+  },
+  {
+   "item": "Radial gold impact-burst lines behind (impact frame node)",
+   "src": "assets / vfx",
+   "auto": "fail",
+   "why": "burst covers 0.019 < 0.03"
+  },
+  {
+   "item": "Dark crimson-black enclosed arena behind",
+   "src": "palette / atmosphere",
+   "auto": "pass",
+   "why": "arena 0.475"
+  },
+  {
+   "item": "Medium-low locked impact framing",
+   "src": "camera / camera_angle",
+   "auto": "pass",
+   "why": "camera z_max ok; camera pitch_min ok; camera lens_min ok; camera lens_max ok"
+  },
+  {
+   "item": "Pure 2-colour graphic override: gold on crimson-black, no mid-tones",
+   "src": "lighting",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "Explosive transformation rush reads at thumbnail size",
+   "src": "vfx",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 5,
+ "auto_total": 6,
+ "sanity": {
+  "ok": true,
+  "flags": [],
+  "lum_mean": 0.089,
+  "lum_std": 0.248,
+  "edges": 0.075,
+  "subject_cover": 0.823,
+  "tagged_cover": 0.947
+ },
+ "gate": "fail",
+ "visual": {
+  "6": "pass: flat gold silhouette and burst on near-black (the crimson arena crushes to black in the posterize), no mid-tones",
+  "7": "partial: transformation flash reads at thumbnail, with pitch-black debris chunks framing the edges and rubble across the bottom corners"
+ }
+}

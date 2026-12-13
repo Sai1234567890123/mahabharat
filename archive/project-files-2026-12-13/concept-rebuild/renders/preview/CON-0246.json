@@ -1,0 +1,154 @@
+{
+ "concept_id": "CON-0246",
+ "title": "Sala and the Yali: Dark Stone Lion against Sunlit Pillars",
+ "build_s": 0.8,
+ "coverage": {
+  "pillars": {
+   "frac": 0.5723,
+   "cx": 0.393,
+   "cy": 0.388,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.0,
+   "y1": 0.994
+  },
+  "yali": {
+   "frac": 0.3257,
+   "cx": 0.764,
+   "cy": 0.619,
+   "x0": 0.498,
+   "x1": 1.0,
+   "y0": 0.0,
+   "y1": 1.0
+  },
+  "sword": {
+   "frac": 0.018,
+   "cx": 0.207,
+   "cy": 0.575,
+   "x0": 0.0,
+   "x1": 0.411,
+   "y0": 0.302,
+   "y1": 0.844
+  },
+  "krishna": {
+   "frac": 0.0687,
+   "cx": 0.264,
+   "cy": 0.748,
+   "x0": 0.163,
+   "x1": 0.411,
+   "y0": 0.408,
+   "y1": 1.0
+  },
+  "ground": {
+   "frac": 0.0152,
+   "cx": 0.282,
+   "cy": 0.94,
+   "x0": 0.0,
+   "x1": 0.552,
+   "y0": 0.877,
+   "y1": 1.0
+  },
+  "_camera": {
+   "lens": 50.0,
+   "z": 1.95,
+   "pitch": 0.7,
+   "dof": true
+  }
+ },
+ "check_s": 30.8,
+ "render_s": 31.6,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 36.9,
+  "colour": 49.1,
+  "light": 42.2,
+  "shape": 16.5,
+  "cell": [
+   4,
+   9
+  ],
+  "median_cell_score": 27.6,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0313_DcC9fxkBrd5.jpg"
+ },
+ "old_vs_reel": {
+  "score": 46.1,
+  "colour": 27.6,
+  "light": 58.9,
+  "shape": 52.7,
+  "cell": [
+   3,
+   5
+  ],
+  "median_cell_score": 27.2,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0313_DcC9fxkBrd5.jpg"
+ },
+ "vs_old_frame": {
+  "score": 31.6,
+  "colour": 45.8,
+  "light": 22.5,
+  "shape": 25.8,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/concept_frames/CON-0246.jpg"
+ },
+ "target_cell": [
+  3,
+  5
+ ],
+ "vs_target_cell": {
+  "score": 30.3,
+  "colour": 42.0,
+  "light": 21.3,
+  "shape": 27.0,
+  "cell": [
+   3,
+   5
+  ]
+ },
+ "checklist": [
+  {
+   "item": "Fierce Yali / lion head with beaded mane fills the right of frame",
+   "src": "description",
+   "auto": "pass",
+   "why": "yali 0.326"
+  },
+  {
+   "item": "Warrior (Sala) striking the lion with a blade",
+   "src": "description",
+   "auto": "pass",
+   "why": "krishna 0.069; sword 0.018"
+  },
+  {
+   "item": "Sunlit sandstone-ochre pillars behind",
+   "src": "camera / lighting",
+   "auto": "pass",
+   "why": "pillars 0.572"
+  },
+  {
+   "item": "Eye-level tight framing, shallow depth of field",
+   "src": "camera",
+   "auto": "pass",
+   "why": "camera dof ok; camera lens_min ok; camera pitch_min ok; camera pitch_max ok"
+  },
+  {
+   "item": "Soft portico shade on the foreground sculpture",
+   "src": "lighting",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "Cool granite grey foreground vs warm beige / umber background",
+   "src": "lighting palette",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "Richly textured heroic craftsmanship",
+   "src": "vfx / story",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 4,
+ "auto_total": 4,
+ "visual": ""
+}

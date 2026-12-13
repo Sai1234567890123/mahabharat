@@ -1,0 +1,129 @@
+{
+ "concept_id": "REF-0180",
+ "title": "Chakravyuha Previs: Abhimanyu 3v1",
+ "build_s": 0.7,
+ "coverage": {
+  "attackers": {
+   "frac": 0.0656,
+   "cx": 0.586,
+   "cy": 0.482,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.0,
+   "y1": 0.89
+  },
+  "arena": {
+   "frac": 0.6509,
+   "cx": 0.499,
+   "cy": 0.633,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.226,
+   "y1": 1.0
+  },
+  "lead": {
+   "frac": 0.04,
+   "cx": 0.481,
+   "cy": 0.548,
+   "x0": 0.335,
+   "x1": 0.698,
+   "y0": 0.335,
+   "y1": 0.674
+  },
+  "dust": {
+   "frac": 0.0115,
+   "cx": 0.163,
+   "cy": 0.629,
+   "x0": 0.0,
+   "x1": 0.363,
+   "y0": 0.608,
+   "y1": 0.655
+  },
+  "ground": {
+   "frac": 0.0
+  },
+  "_camera": {
+   "lens": 26.0,
+   "z": 1.35,
+   "pitch": -3.5,
+   "dof": false
+  }
+ },
+ "check_s": 26.0,
+ "render_s": 25.5,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 41.1,
+  "colour": 57.5,
+  "light": 40.5,
+  "shape": 22.7,
+  "cell": [
+   0,
+   5
+  ],
+  "median_cell_score": 33.6,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0180_De92fsdR8sT.jpg"
+ },
+ "target_cell": null,
+ "checklist": [
+  {
+   "item": "Flat-white lead fighter mid-parry, readable full body",
+   "src": "start_beats / palette",
+   "auto": "pass",
+   "why": "lead 0.040"
+  },
+  {
+   "item": "Three attackers colour-coded peach and light grey",
+   "src": "start_beats / palette",
+   "auto": "pass",
+   "why": "attackers 0.066"
+  },
+  {
+   "item": "Neutral slate-grey arena floor and walls",
+   "src": "palette",
+   "auto": "pass",
+   "why": "arena 0.651"
+  },
+  {
+   "item": "Yellow ground-impact dust puff",
+   "src": "vfx",
+   "auto": "pass",
+   "why": "dust 0.011"
+  },
+  {
+   "item": "Waist/shoulder-level combat angle",
+   "src": "camera_angle",
+   "auto": "pass",
+   "why": "camera z_max ok; camera lens_max ok"
+  },
+  {
+   "item": "Uniform overcast grey light with crisp directional cast shadows",
+   "src": "lighting",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "Cel-shaded flat fills with crisp black ink lines",
+   "src": "art_style",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 5,
+ "auto_total": 5,
+ "sanity": {
+  "ok": true,
+  "flags": [],
+  "lum_mean": 0.417,
+  "lum_std": 0.157,
+  "edges": 0.128,
+  "subject_cover": 0.757,
+  "tagged_cover": 0.768
+ },
+ "gate": "pass",
+ "visual": {
+  "5": "pending",
+  "6": "pending"
+ }
+}

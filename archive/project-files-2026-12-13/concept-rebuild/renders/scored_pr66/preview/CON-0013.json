@@ -1,0 +1,169 @@
+{
+ "concept_id": "CON-0013",
+ "title": "360 Citadel Gopuram Orbit Reveal",
+ "build_s": 6.0,
+ "coverage": {
+  "chakra": {
+   "frac": 0.1803,
+   "cx": 0.209,
+   "cy": 0.321,
+   "x0": 0.0,
+   "x1": 0.47,
+   "y0": 0.0,
+   "y1": 0.737
+  },
+  "gopuram": {
+   "frac": 0.0796,
+   "cx": 0.644,
+   "cy": 0.4,
+   "x0": 0.103,
+   "x1": 0.878,
+   "y0": 0.0,
+   "y1": 0.715
+  },
+  "ground": {
+   "frac": 0.144,
+   "cx": 0.551,
+   "cy": 0.506,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.291,
+   "y1": 0.894
+  },
+  "balcony": {
+   "frac": 0.343,
+   "cx": 0.544,
+   "cy": 0.81,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.307,
+   "y1": 1.0
+  },
+  "army": {
+   "frac": 0.0107,
+   "cx": 0.495,
+   "cy": 0.625,
+   "x0": 0.132,
+   "x1": 0.821,
+   "y0": 0.508,
+   "y1": 0.827
+  },
+  "hero": {
+   "frac": 0.0204,
+   "cx": 0.706,
+   "cy": 0.716,
+   "x0": 0.633,
+   "x1": 0.765,
+   "y0": 0.536,
+   "y1": 0.905
+  },
+  "_camera": {
+   "lens": 20.0,
+   "z": 33.2,
+   "pitch": -22.9,
+   "dof": false
+  }
+ },
+ "check_s": 26.6,
+ "render_s": 29.6,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 15.5,
+  "colour": 18.3,
+  "light": 19.8,
+  "shape": 7.1,
+  "cell": [
+   0,
+   7
+  ],
+  "median_cell_score": 10.8,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0005_De1pbGyBURN.jpg"
+ },
+ "old_vs_reel": {
+  "score": 24.5,
+  "colour": 47.1,
+  "light": 23.0,
+  "shape": 0.0,
+  "cell": [
+   3,
+   2
+  ],
+  "median_cell_score": 20.9,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0005_De1pbGyBURN.jpg"
+ },
+ "vs_old_frame": {
+  "score": 14.8,
+  "colour": 12.9,
+  "light": 29.5,
+  "shape": 0.0,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/concept_frames/CON-0013.jpg"
+ },
+ "target_cell": null,
+ "checklist": [
+  {
+   "item": "Hero on the balustrade in a powerful overhead lift",
+   "src": "description / animation",
+   "auto": "pass",
+   "why": "hero 0.020"
+  },
+  {
+   "item": "Carved sandstone balcony and balustrade",
+   "src": "description / assets",
+   "auto": "pass",
+   "why": "balcony 0.343"
+  },
+  {
+   "item": "Giant Surya-chakra stone lattice window",
+   "src": "description / assets",
+   "auto": "pass",
+   "why": "chakra 0.180"
+  },
+  {
+   "item": "Army of torches far below",
+   "src": "description / assets",
+   "auto": "pass",
+   "why": "army 0.011"
+  },
+  {
+   "item": "Citadel gopuram towers in the distance",
+   "src": "title / district",
+   "auto": "pass",
+   "why": "gopuram 0.080"
+  },
+  {
+   "item": "High crane view on the orbit, looking past the hero and down",
+   "src": "camera",
+   "auto": "pass",
+   "why": "camera pitch_max ok; camera lens_max ok"
+  },
+  {
+   "item": "Warm under-torch up-light vs cool indigo sky",
+   "src": "lighting",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "Grandiose, vertiginous, triumphant mood; cel-shaded anime look",
+   "src": "vfx / style",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 6,
+ "auto_total": 6,
+ "sanity": {
+  "ok": true,
+  "flags": [],
+  "lum_mean": 0.384,
+  "lum_std": 0.224,
+  "edges": 0.296,
+  "subject_cover": 0.634,
+  "tagged_cover": 0.778
+ },
+ "gate": "pass",
+ "visual": {
+  "6": "partial: warm torch up-light on sandstone, chakra and hero reads strongly; sky is purple/violet with flat posterized bands rather than a clean cool indigo, warm side over-dominates",
+  "7": "partial: giant chakra lattice + hero at rail + torch army below reads grand and high; hero lift pose reads weakly (arms not clearly overhead), torch army is a glowing carpet, cel look ok"
+ }
+}

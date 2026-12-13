@@ -1,0 +1,166 @@
+{
+ "concept_id": "CON-0104",
+ "title": "Krishna and Arjuna in the Fire: Warm/Cool Divine Calm",
+ "build_s": 0.9,
+ "coverage": {
+  "arjuna": {
+   "frac": 0.1606,
+   "cx": 0.198,
+   "cy": 0.597,
+   "x0": 0.056,
+   "x1": 0.342,
+   "y0": 0.0,
+   "y1": 1.0
+  },
+  "fire": {
+   "frac": 0.3018,
+   "cx": 0.523,
+   "cy": 0.569,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.101,
+   "y1": 1.0
+  },
+  "krishna": {
+   "frac": 0.0866,
+   "cx": 0.61,
+   "cy": 0.695,
+   "x0": 0.47,
+   "x1": 0.724,
+   "y0": 0.307,
+   "y1": 1.0
+  },
+  "ground": {
+   "frac": 0.1844,
+   "cx": 0.514,
+   "cy": 0.86,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.609,
+   "y1": 1.0
+  },
+  "divine_glow": {
+   "frac": 0.1746,
+   "cx": 0.657,
+   "cy": 0.45,
+   "x0": 0.451,
+   "x1": 1.0,
+   "y0": 0.0,
+   "y1": 0.972
+  },
+  "glitch": {
+   "frac": 0.0456,
+   "cx": 0.503,
+   "cy": 0.494,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.162,
+   "y1": 1.0
+  },
+  "_camera": {
+   "lens": 40.0,
+   "z": 1.15,
+   "pitch": 5.4,
+   "dof": false
+  }
+ },
+ "check_s": 26.2,
+ "render_s": 26.8,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 35.4,
+  "colour": 32.2,
+  "light": 26.6,
+  "shape": 49.5,
+  "cell": [
+   2,
+   9
+  ],
+  "median_cell_score": 20.5,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0254_DfFG2-TK0VG.jpg"
+ },
+ "old_vs_reel": {
+  "score": 39.1,
+  "colour": 16.8,
+  "light": 60.5,
+  "shape": 40.2,
+  "cell": [
+   2,
+   7
+  ],
+  "median_cell_score": 22.4,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0254_DfFG2-TK0VG.jpg"
+ },
+ "vs_old_frame": {
+  "score": 32.1,
+  "colour": 21.6,
+  "light": 9.8,
+  "shape": 70.5,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/concept_frames/CON-0104.jpg"
+ },
+ "target_cell": null,
+ "checklist": [
+  {
+   "item": "Krishna in medium-close heroic framing",
+   "src": "original_shot_description",
+   "auto": "pass",
+   "why": "krishna 0.087"
+  },
+  {
+   "item": "Arjuna beside him (two-shot)",
+   "src": "original_shot_description",
+   "auto": "pass",
+   "why": "arjuna 0.161"
+  },
+  {
+   "item": "Battle fire and embers (crimson/amber under-light source)",
+   "src": "lighting_plan / required_assets",
+   "auto": "pass",
+   "why": "fire 0.302"
+  },
+  {
+   "item": "Cool blue divine glow around Krishna",
+   "src": "lighting_plan",
+   "auto": "pass",
+   "why": "divine_glow 0.175"
+  },
+  {
+   "item": "Red/cyan glitch scanline bars",
+   "src": "style vfx_elements",
+   "auto": "pass",
+   "why": "glitch 0.046"
+  },
+  {
+   "item": "Slight dutch / low angle",
+   "src": "camera_plan",
+   "auto": "pass",
+   "why": "camera z_max ok; camera pitch_min ok; camera lens_min ok"
+  },
+  {
+   "item": "Warm/cool contrast: crimson-gold fire below vs electric Krishna-blue; deep charcoal",
+   "src": "lighting_plan / palette",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "Intense mythic heat-haze battlefield energy",
+   "src": "story_purpose / vfx",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 6,
+ "auto_total": 6,
+ "sanity": {
+  "ok": true,
+  "flags": [],
+  "lum_mean": 0.867,
+  "lum_std": 0.119,
+  "edges": 0.036,
+  "subject_cover": 0.595,
+  "tagged_cover": 0.954
+ },
+ "gate": "pass",
+ "visual": {}
+}

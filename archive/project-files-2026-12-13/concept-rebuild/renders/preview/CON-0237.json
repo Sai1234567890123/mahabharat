@@ -1,0 +1,160 @@
+{
+ "concept_id": "CON-0237",
+ "title": "Inverted Cosmic Portrait of Narayana under a Solar Eclipse",
+ "build_s": 0.5,
+ "coverage": {
+  "obsidian": {
+   "frac": 0.5605,
+   "cx": 0.463,
+   "cy": 0.427,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.0,
+   "y1": 1.0
+  },
+  "krishna": {
+   "frac": 0.1859,
+   "cx": 0.468,
+   "cy": 0.33,
+   "x0": 0.213,
+   "x1": 0.661,
+   "y0": 0.0,
+   "y1": 0.788
+  },
+  "rays": {
+   "frac": 0.0999,
+   "cx": 0.738,
+   "cy": 0.825,
+   "x0": 0.097,
+   "x1": 1.0,
+   "y0": 0.089,
+   "y1": 1.0
+  },
+  "orbit_rings": {
+   "frac": 0.0023,
+   "cx": 0.498,
+   "cy": 0.668,
+   "x0": 0.094,
+   "x1": 0.878,
+   "y0": 0.374,
+   "y1": 1.0
+  },
+  "eclipse": {
+   "frac": 0.1514,
+   "cx": 0.518,
+   "cy": 0.76,
+   "x0": 0.27,
+   "x1": 0.812,
+   "y0": 0.374,
+   "y1": 1.0
+  },
+  "_camera": {
+   "lens": 55.0,
+   "z": 1.55,
+   "pitch": 2.6,
+   "dof": true
+  }
+ },
+ "check_s": 33.0,
+ "render_s": 36.3,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 44.1,
+  "colour": 41.0,
+  "light": 70.0,
+  "shape": 17.5,
+  "cell": [
+   4,
+   4
+  ],
+  "median_cell_score": 36.7,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0304_DdgltBsgSCQ.jpg"
+ },
+ "old_vs_reel": {
+  "score": 38.0,
+  "colour": 48.2,
+  "light": 40.4,
+  "shape": 23.2,
+  "cell": [
+   7,
+   8
+  ],
+  "median_cell_score": 29.9,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0304_DdgltBsgSCQ.jpg"
+ },
+ "vs_old_frame": {
+  "score": 18.5,
+  "colour": 28.6,
+  "light": 24.2,
+  "shape": 0.0,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/concept_frames/CON-0237.jpg"
+ },
+ "target_cell": [
+  4,
+  3
+ ],
+ "vs_target_cell": {
+  "score": 43.7,
+  "colour": 39.5,
+  "light": 70.5,
+  "shape": 17.3,
+  "cell": [
+   4,
+   3
+  ]
+ },
+ "checklist": [
+  {
+   "item": "Tight portrait of Krishna/Narayana's face and golden mukut",
+   "src": "description",
+   "auto": "pass",
+   "why": "krishna 0.186"
+  },
+  {
+   "item": "Solar eclipse corona behind the mukut, sitting below the inverted face",
+   "src": "lighting / style",
+   "auto": "pass",
+   "why": "eclipse 0.151"
+  },
+  {
+   "item": "Vast void of carved obsidian waves around him",
+   "src": "style atmosphere",
+   "auto": "pass",
+   "why": "obsidian 0.560"
+  },
+  {
+   "item": "Tiny floating golden orbital rings",
+   "src": "style vfx",
+   "auto": "pass",
+   "why": "orbit_rings 0.002"
+  },
+  {
+   "item": "Faint volumetric dust rays from the eclipse",
+   "src": "style vfx",
+   "auto": "pass",
+   "why": "rays 0.100"
+  },
+  {
+   "item": "Portrait lens close-up, inverted/tilted celestial framing",
+   "src": "camera",
+   "auto": "pass",
+   "why": "camera lens_min ok"
+  },
+  {
+   "item": "Eclipse rim light behind the mukut, obsidian shadows across the face, skin sheen",
+   "src": "lighting",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "Midnight indigo, antique gold, amber corona, stardust sepia palette",
+   "src": "lighting palette",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 6,
+ "auto_total": 6,
+ "visual": ""
+}

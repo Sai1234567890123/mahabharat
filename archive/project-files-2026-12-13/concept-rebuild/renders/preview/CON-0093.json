@@ -1,0 +1,139 @@
+{
+ "concept_id": "CON-0093",
+ "title": "Monochromatic Crimson Eye-Glow Loom",
+ "build_s": 0.5,
+ "coverage": {
+  "fog": {
+   "frac": 0.6011,
+   "cx": 0.495,
+   "cy": 0.464,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.0,
+   "y1": 1.0
+  },
+  "villain": {
+   "frac": 0.388,
+   "cx": 0.508,
+   "cy": 0.559,
+   "x0": 0.088,
+   "x1": 0.912,
+   "y0": 0.0,
+   "y1": 1.0
+  },
+  "eyes": {
+   "frac": 0.0109,
+   "cx": 0.499,
+   "cy": 0.385,
+   "x0": 0.389,
+   "x1": 0.611,
+   "y0": 0.346,
+   "y1": 0.425
+  },
+  "ground": {
+   "frac": 0.0
+  },
+  "_camera": {
+   "lens": 85.0,
+   "z": 1.56,
+   "pitch": 3.5,
+   "dof": true
+  }
+ },
+ "check_s": 34.4,
+ "render_s": 35.1,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 38.9,
+  "colour": 48.8,
+  "light": 48.1,
+  "shape": 16.5,
+  "cell": [
+   4,
+   8
+  ],
+  "median_cell_score": 23.0,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0031_DfSa6WFzkjo.jpg"
+ },
+ "old_vs_reel": {
+  "score": 45.8,
+  "colour": 41.9,
+  "light": 69.3,
+  "shape": 23.0,
+  "cell": [
+   1,
+   8
+  ],
+  "median_cell_score": 24.5,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0031_DfSa6WFzkjo.jpg"
+ },
+ "vs_old_frame": {
+  "score": 18.8,
+  "colour": 18.1,
+  "light": 12.7,
+  "shape": 26.6,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/concept_frames/CON-0093.jpg"
+ },
+ "target_cell": [
+  6,
+  6
+ ],
+ "vs_target_cell": {
+  "score": 26.8,
+  "colour": 51.8,
+  "light": 24.7,
+  "shape": 0.0,
+  "cell": [
+   6,
+   6
+  ]
+ },
+ "checklist": [
+  {
+   "item": "Villain torso and head looming, only dark contours readable",
+   "src": "description / assets",
+   "auto": "pass",
+   "why": "villain 0.388"
+  },
+  {
+   "item": "Bright white-gold eyes breaking through the haze",
+   "src": "description / lighting",
+   "auto": "pass",
+   "why": "eyes 0.011"
+  },
+  {
+   "item": "Dense red fog (mist pass + crimson haze plate)",
+   "src": "lighting / assets",
+   "auto": "pass",
+   "why": "fog 0.601"
+  },
+  {
+   "item": "Low 85 mm close-up",
+   "src": "camera",
+   "auto": "pass",
+   "why": "camera lens_min ok; camera pitch_min ok"
+  },
+  {
+   "item": "Deep monochromatic crimson haze, dark silhouette contours",
+   "src": "description / palette",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "Dread: eyes are the only bright points",
+   "src": "story / lighting",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "2D cel anime look with ink contours and glow",
+   "src": "style",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 4,
+ "auto_total": 4,
+ "visual": ""
+}

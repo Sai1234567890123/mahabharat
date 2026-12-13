@@ -1,0 +1,169 @@
+{
+ "concept_id": "CON-0091",
+ "title": "Bare-Foot Scorched Gravel Ember Step",
+ "build_s": 1.2,
+ "coverage": {
+  "fire": {
+   "frac": 0.2506,
+   "cx": 0.567,
+   "cy": 0.183,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.0,
+   "y1": 0.447
+  },
+  "arjuna": {
+   "frac": 0.2533,
+   "cx": 0.385,
+   "cy": 0.38,
+   "x0": 0.113,
+   "x1": 0.63,
+   "y0": 0.0,
+   "y1": 0.844
+  },
+  "embers": {
+   "frac": 0.0152,
+   "cx": 0.292,
+   "cy": 0.612,
+   "x0": 0.047,
+   "x1": 0.997,
+   "y0": 0.123,
+   "y1": 0.983
+  },
+  "ground": {
+   "frac": 0.2783,
+   "cx": 0.54,
+   "cy": 0.816,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.564,
+   "y1": 1.0
+  },
+  "stones": {
+   "frac": 0.0976,
+   "cx": 0.523,
+   "cy": 0.739,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.575,
+   "y1": 1.0
+  },
+  "cracks": {
+   "frac": 0.0101,
+   "cx": 0.412,
+   "cy": 0.837,
+   "x0": 0.0,
+   "x1": 0.931,
+   "y0": 0.726,
+   "y1": 1.0
+  },
+  "_camera": {
+   "lens": 50.0,
+   "z": 0.13,
+   "pitch": 1.4,
+   "dof": true
+  }
+ },
+ "check_s": 25.1,
+ "render_s": 26.5,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 37.9,
+  "colour": 47.5,
+  "light": 50.2,
+  "shape": 12.3,
+  "cell": [
+   0,
+   8
+  ],
+  "median_cell_score": 10.8,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0031_DfSa6WFzkjo.jpg"
+ },
+ "old_vs_reel": {
+  "score": 44.8,
+  "colour": 42.2,
+  "light": 70.3,
+  "shape": 18.0,
+  "cell": [
+   1,
+   8
+  ],
+  "median_cell_score": 23.8,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0031_DfSa6WFzkjo.jpg"
+ },
+ "vs_old_frame": {
+  "score": 12.8,
+  "colour": 16.7,
+  "light": 19.7,
+  "shape": 0.0,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/concept_frames/CON-0091.jpg"
+ },
+ "target_cell": null,
+ "checklist": [
+  {
+   "item": "Bare feet mid-step onto the ash (close, ground level)",
+   "src": "description / assets",
+   "auto": "pass",
+   "why": "arjuna 0.253"
+  },
+  {
+   "item": "Dark ash ground strewn with scorched stones",
+   "src": "description",
+   "auto": "pass",
+   "why": "stones 0.098"
+  },
+  {
+   "item": "Glowing molten cracks / hot ash under the step",
+   "src": "lighting (warm floor ember bounce)",
+   "auto": "pass",
+   "why": "cracks 0.010"
+  },
+  {
+   "item": "Orange ember sparks drifting past the lens",
+   "src": "description / assets (ember cards)",
+   "auto": "pass",
+   "why": "embers 0.015"
+  },
+  {
+   "item": "Burning battlefield glow behind",
+   "src": "atmosphere",
+   "auto": "pass",
+   "why": "fire 0.251"
+  },
+  {
+   "item": "Low ground-skimming 50 mm with shallow focus",
+   "src": "camera",
+   "auto": "pass",
+   "why": "camera lens_min ok; camera lens_max ok; camera z_max ok; camera dof ok"
+  },
+  {
+   "item": "Crimson / burnt orange / pitch-black contrast with warm floor bounce",
+   "src": "lighting / palette",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "Tactile heat dread: deliberate step into an inferno",
+   "src": "vfx / story",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 6,
+ "auto_total": 6,
+ "sanity": {
+  "ok": true,
+  "flags": [],
+  "lum_mean": 0.177,
+  "lum_std": 0.296,
+  "edges": 0.136,
+  "subject_cover": 0.627,
+  "tagged_cover": 0.905
+ },
+ "gate": "pass",
+ "visual": {
+  "6": "pending",
+  "7": "pending"
+ }
+}

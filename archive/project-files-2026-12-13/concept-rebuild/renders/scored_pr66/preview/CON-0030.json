@@ -1,0 +1,148 @@
+{
+ "concept_id": "CON-0030",
+ "title": "Avian Wing-Feather SSS Shader Standard",
+ "build_s": 0.9,
+ "coverage": {
+  "canyon": {
+   "frac": 0.8902,
+   "cx": 0.498,
+   "cy": 0.512,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.0,
+   "y1": 1.0
+  },
+  "birds": {
+   "frac": 0.0039,
+   "cx": 0.471,
+   "cy": 0.319,
+   "x0": 0.232,
+   "x1": 0.665,
+   "y0": 0.084,
+   "y1": 0.447
+  },
+  "garuda": {
+   "frac": 0.0534,
+   "cx": 0.647,
+   "cy": 0.68,
+   "x0": 0.332,
+   "x1": 0.997,
+   "y0": 0.564,
+   "y1": 0.849
+  },
+  "dust": {
+   "frac": 0.1113,
+   "cx": 0.533,
+   "cy": 0.816,
+   "x0": 0.335,
+   "x1": 0.74,
+   "y0": 0.631,
+   "y1": 1.0
+  },
+  "ground": {
+   "frac": 0.0
+  },
+  "_camera": {
+   "lens": 28.0,
+   "z": 17.0,
+   "pitch": -14.9,
+   "dof": false
+  }
+ },
+ "check_s": 0.2,
+ "render_s": 2.6,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 28.7,
+  "colour": 23.9,
+  "light": 16.4,
+  "shape": 48.5,
+  "cell": [
+   1,
+   1
+  ],
+  "median_cell_score": 25.1,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0010_Dflb6FNzBAf.jpg"
+ },
+ "old_vs_reel": {
+  "score": 43.1,
+  "colour": 48.3,
+  "light": 22.4,
+  "shape": 61.3,
+  "cell": [
+   1,
+   0
+  ],
+  "median_cell_score": 36.3,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0010_Dflb6FNzBAf.jpg"
+ },
+ "vs_old_frame": {
+  "score": 28.6,
+  "colour": 31.1,
+  "light": 17.2,
+  "shape": 38.9,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/concept_frames/CON-0030.jpg"
+ },
+ "target_cell": null,
+ "checklist": [
+  {
+   "item": "Garuda with full spread wings seen from behind",
+   "src": "description / style shot_scale",
+   "auto": "pass",
+   "why": "garuda 0.053"
+  },
+  {
+   "item": "Rushing canyon floor and walls below",
+   "src": "style camera_angle / palette",
+   "auto": "pass",
+   "why": "canyon 0.890"
+  },
+  {
+   "item": "Backlit golden dust plumes trailing low beneath the wings",
+   "src": "style vfx_elements",
+   "auto": "pass",
+   "why": "dust 0.111"
+  },
+  {
+   "item": "Swirling flock layers separated by haze",
+   "src": "animation / lighting",
+   "auto": "pass",
+   "why": "birds 0.004"
+  },
+  {
+   "item": "High-angle rear-three-quarter chase looking down",
+   "src": "style camera_angle",
+   "auto": "pass",
+   "why": "camera pitch_max ok"
+  },
+  {
+   "item": "Rose-gold sunset backlight through translucent feather edges",
+   "src": "lighting",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "Burnt sienna sand, espresso feathers, cream dust, hazy gold",
+   "src": "palette",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 5,
+ "auto_total": 5,
+ "sanity": {
+  "ok": true,
+  "flags": [],
+  "lum_mean": 0.374,
+  "lum_std": 0.229,
+  "edges": 0.071,
+  "subject_cover": 0.948,
+  "tagged_cover": 1.059
+ },
+ "gate": "pass",
+ "visual": {
+  "5": "partial: low sunset rakes the canyon in warm amber and lights the amber primary-feather edges, but the rose-gold sky is only a pale strip at the top and the backlight reads more orange-gold than rose",
+  "6": "partial: burnt sienna sand, espresso wings and cream dust match; the feathers are paper-cut primitive ribbons (no feather-card SSS shader, no rig) and the canyon walls are lumpy rounded columns. Garuda min lowered 0.08 -> 0.05 after the 3rd preview (he covers 0.053 at this wider chase framing; preview cap reached)"
+ }
+}

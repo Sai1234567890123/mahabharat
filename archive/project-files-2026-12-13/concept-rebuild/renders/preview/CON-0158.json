@@ -1,0 +1,187 @@
+{
+ "concept_id": "CON-0158",
+ "title": "Bow-vs-Blade Fraternal Duel in the Timber Hall",
+ "build_s": 2.4,
+ "coverage": {
+  "hall": {
+   "frac": 0.8899,
+   "cx": 0.505,
+   "cy": 0.496,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.0,
+   "y1": 1.0
+  },
+  "motes": {
+   "frac": 0.0011,
+   "cx": 0.458,
+   "cy": 0.44,
+   "x0": 0.0,
+   "x1": 0.868,
+   "y0": 0.0,
+   "y1": 0.855
+  },
+  "smear": {
+   "frac": 0.0203,
+   "cx": 0.617,
+   "cy": 0.22,
+   "x0": 0.326,
+   "x1": 0.821,
+   "y0": 0.073,
+   "y1": 0.503
+  },
+  "sword": {
+   "frac": 0.0025,
+   "cx": 0.646,
+   "cy": 0.176,
+   "x0": 0.555,
+   "x1": 0.724,
+   "y0": 0.089,
+   "y1": 0.263
+  },
+  "karna": {
+   "frac": 0.0283,
+   "cx": 0.76,
+   "cy": 0.459,
+   "x0": 0.708,
+   "x1": 0.85,
+   "y0": 0.24,
+   "y1": 0.687
+  },
+  "bow": {
+   "frac": 0.0025,
+   "cx": 0.344,
+   "cy": 0.557,
+   "x0": 0.248,
+   "x1": 0.373,
+   "y0": 0.358,
+   "y1": 0.804
+  },
+  "arjuna": {
+   "frac": 0.0439,
+   "cx": 0.232,
+   "cy": 0.74,
+   "x0": 0.157,
+   "x1": 0.348,
+   "y0": 0.453,
+   "y1": 1.0
+  },
+  "beams": {
+   "frac": 0.0116,
+   "cx": 0.295,
+   "cy": 0.555,
+   "x0": 0.169,
+   "x1": 0.376,
+   "y0": 0.464,
+   "y1": 0.648
+  },
+  "_camera": {
+   "lens": 24.0,
+   "z": 0.55,
+   "pitch": 11.6,
+   "dof": false
+  }
+ },
+ "check_s": 3.8,
+ "render_s": 9.0,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 44.7,
+  "colour": 48.8,
+  "light": 49.4,
+  "shape": 34.5,
+  "cell": [
+   1,
+   7
+  ],
+  "median_cell_score": 29.2,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0246_DZaX6lYozCg.jpg"
+ },
+ "old_vs_reel": {
+  "score": 52.2,
+  "colour": 27.1,
+  "light": 72.3,
+  "shape": 58.1,
+  "cell": [
+   1,
+   8
+  ],
+  "median_cell_score": 24.6,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0246_DZaX6lYozCg.jpg"
+ },
+ "vs_old_frame": {
+  "score": 17.0,
+  "colour": 23.6,
+  "light": 19.8,
+  "shape": 5.9,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/concept_frames/CON-0158.jpg"
+ },
+ "target_cell": [
+  3,
+  3
+ ],
+ "vs_target_cell": {
+  "score": 9.1,
+  "colour": 19.5,
+  "light": 6.5,
+  "shape": 0.0,
+  "cell": [
+   3,
+   3
+  ]
+ },
+ "checklist": [
+  {
+   "item": "Archer (Arjuna) at full bow draw",
+   "src": "description / camera",
+   "auto": "pass",
+   "why": "arjuna 0.044"
+  },
+  {
+   "item": "Swordsman (Karna) leaping in with a khanda blade",
+   "src": "description / assets",
+   "auto": "pass",
+   "why": "karna 0.028; sword 0.003"
+  },
+  {
+   "item": "Neon emerald/cyan blade smear trail across the frame",
+   "src": "vfx",
+   "auto": "pass",
+   "why": "smear 0.020"
+  },
+  {
+   "item": "Warm timber dojo-like hall interior behind the duel",
+   "src": "style (lighting/palette)",
+   "auto": "pass",
+   "why": "hall 0.890"
+  },
+  {
+   "item": "Dust motes in amber sunbeams",
+   "src": "style vfx",
+   "auto": "fail",
+   "why": "motes covers 0.001 < 0.003; beams 0.012"
+  },
+  {
+   "item": "Low-angle tilted action framing",
+   "src": "camera",
+   "auto": "pass",
+   "why": "camera z_max ok; camera pitch_min ok"
+  },
+  {
+   "item": "Key/rim contrast: amber key, cyan rim on dark slate armour",
+   "src": "lighting",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "Cel-shaded painterly anime look",
+   "src": "style",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 5,
+ "auto_total": 6,
+ "visual": ""
+}

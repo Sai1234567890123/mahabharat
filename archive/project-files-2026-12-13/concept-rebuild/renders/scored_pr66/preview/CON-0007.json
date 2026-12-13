@@ -1,0 +1,175 @@
+{
+ "concept_id": "CON-0007",
+ "title": "Vishwaroopa Silhouette Crowd Gaze",
+ "build_s": 1.2,
+ "coverage": {
+  "krishna": {
+   "frac": 0.0306,
+   "cx": 0.499,
+   "cy": 0.408,
+   "x0": 0.386,
+   "x1": 0.614,
+   "y0": 0.168,
+   "y1": 0.687
+  },
+  "crowd": {
+   "frac": 0.0855,
+   "cx": 0.473,
+   "cy": 0.707,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.363,
+   "y1": 0.894
+  },
+  "raised": {
+   "frac": 0.0556,
+   "cx": 0.469,
+   "cy": 0.716,
+   "x0": 0.094,
+   "x1": 0.925,
+   "y0": 0.408,
+   "y1": 0.911
+  },
+  "ground": {
+   "frac": 0.2412,
+   "cx": 0.511,
+   "cy": 0.862,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.67,
+   "y1": 1.0
+  },
+  "halo": {
+   "frac": 0.1147,
+   "cx": 0.5,
+   "cy": 0.207,
+   "x0": 0.248,
+   "x1": 0.752,
+   "y0": 0.0,
+   "y1": 0.397
+  },
+  "fog": {
+   "frac": 0.4889,
+   "cx": 0.5,
+   "cy": 0.645,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.402,
+   "y1": 0.888
+  },
+  "_camera": {
+   "lens": 24.0,
+   "z": 1.3,
+   "pitch": 7.7,
+   "dof": false
+  }
+ },
+ "check_s": 37.1,
+ "render_s": 40.2,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 40.1,
+  "colour": 51.7,
+  "light": 61.5,
+  "shape": 1.6,
+  "cell": [
+   0,
+   4
+  ],
+  "median_cell_score": 26.2,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0003_DfGsllVuDTf.jpg"
+ },
+ "old_vs_reel": {
+  "score": 32.9,
+  "colour": 29.4,
+  "light": 16.5,
+  "shape": 56.1,
+  "cell": [
+   4,
+   5
+  ],
+  "median_cell_score": 20.6,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0003_DfGsllVuDTf.jpg"
+ },
+ "vs_old_frame": {
+  "score": 33.2,
+  "colour": 48.0,
+  "light": 30.9,
+  "shape": 18.8,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/concept_frames/CON-0007.jpg"
+ },
+ "target_cell": [
+  4,
+  7
+ ],
+ "vs_target_cell": {
+  "score": 26.6,
+  "colour": 51.7,
+  "light": 16.2,
+  "shape": 9.6,
+  "cell": [
+   4,
+   7
+  ]
+ },
+ "checklist": [
+  {
+   "item": "Horizontal row of silhouetted charioteers and soldiers",
+   "src": "description / assets",
+   "auto": "pass",
+   "why": "crowd 0.086"
+  },
+  {
+   "item": "Raised hands in reverent stillness",
+   "src": "animation",
+   "auto": "pass",
+   "why": "raised 0.056"
+  },
+  {
+   "item": "Krishna towering and expanding luminously in the mist",
+   "src": "description / animation",
+   "auto": "fail",
+   "why": "krishna covers 0.031 < 0.04"
+  },
+  {
+   "item": "Blazing rear golden halo",
+   "src": "lighting / assets",
+   "auto": "pass",
+   "why": "halo 0.115"
+  },
+  {
+   "item": "Volumetric fog layers",
+   "src": "vfx",
+   "auto": "pass",
+   "why": "fog 0.489"
+  },
+  {
+   "item": "Low wide 24 mm behind the soldier line",
+   "src": "camera",
+   "auto": "pass",
+   "why": "camera lens_max ok; camera z_max ok; camera pitch_min ok"
+  },
+  {
+   "item": "Golden mist, sepia-umber palette, cel-shaded anime look",
+   "src": "style / palette",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 5,
+ "auto_total": 6,
+ "sanity": {
+  "ok": true,
+  "flags": [],
+  "lum_mean": 0.45,
+  "lum_std": 0.296,
+  "edges": 0.25,
+  "subject_cover": 0.286,
+  "tagged_cover": 1.016
+ },
+ "gate": "fail",
+ "visual": {
+  "6": "pending"
+ }
+}

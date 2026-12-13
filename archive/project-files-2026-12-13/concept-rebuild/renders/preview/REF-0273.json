@@ -1,0 +1,175 @@
+{
+ "concept_id": "REF-0273",
+ "title": "Golden-hour kash grass: two dhoti-clad warriors clinch before the low sun",
+ "build_s": 0.5,
+ "coverage": {
+  "letterbox": {
+   "frac": 0.6813,
+   "cx": 0.5,
+   "cy": 0.5,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.0,
+   "y1": 1.0
+  },
+  "sun": {
+   "frac": 0.1163,
+   "cx": 0.5,
+   "cy": 0.45,
+   "x0": 0.162,
+   "x1": 0.838,
+   "y0": 0.339,
+   "y1": 0.555
+  },
+  "fighters": {
+   "frac": 0.035,
+   "cx": 0.521,
+   "cy": 0.558,
+   "x0": 0.263,
+   "x1": 0.872,
+   "y0": 0.467,
+   "y1": 0.658
+  },
+  "trees": {
+   "frac": 0.0161,
+   "cx": 0.516,
+   "cy": 0.541,
+   "x0": 0.045,
+   "x1": 1.0,
+   "y0": 0.517,
+   "y1": 0.564
+  },
+  "grass": {
+   "frac": 0.0835,
+   "cx": 0.506,
+   "cy": 0.606,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.52,
+   "y1": 0.658
+  },
+  "ground": {
+   "frac": 0.0052,
+   "cx": 0.428,
+   "cy": 0.608,
+   "x0": 0.0,
+   "x1": 0.989,
+   "y0": 0.552,
+   "y1": 0.658
+  },
+  "dust": {
+   "frac": 0.1278,
+   "cx": 0.5,
+   "cy": 0.639,
+   "x0": 0.106,
+   "x1": 0.894,
+   "y0": 0.536,
+   "y1": 0.743
+  },
+  "arjuna": {
+   "frac": 0.0
+  },
+  "_camera": {
+   "lens": 50.0,
+   "z": 1.25,
+   "pitch": 1.7,
+   "dof": false
+  }
+ },
+ "check_s": 25.7,
+ "render_s": 26.0,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 81.1,
+  "colour": 68.5,
+  "light": 89.2,
+  "shape": 86.3,
+  "cell": [
+   3,
+   3
+  ],
+  "median_cell_score": 80.0,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0273_DeW0tB-hl-7.jpg"
+ },
+ "target_cell": [
+  6,
+  6
+ ],
+ "vs_target_cell": {
+  "score": 79.4,
+  "colour": 70.5,
+  "light": 87.5,
+  "shape": 80.3,
+  "cell": [
+   6,
+   6
+  ]
+ },
+ "checklist": [
+  {
+   "item": "Two dhoti-clad warriors circling / clinching",
+   "src": "middle_beats",
+   "auto": "pass",
+   "why": "fighters 0.035"
+  },
+  {
+   "item": "Chest-high translucent kash-grass plumes",
+   "src": "start_beats / vfx_elements",
+   "auto": "pass",
+   "why": "grass 0.084"
+  },
+  {
+   "item": "Low golden-hour sun centred behind the fighters with radial flare",
+   "src": "lighting / vfx_elements",
+   "auto": "pass",
+   "why": "sun 0.116"
+  },
+  {
+   "item": "Kicked-up golden dust",
+   "src": "vfx_elements",
+   "auto": "pass",
+   "why": "dust 0.128"
+  },
+  {
+   "item": "Cinemascope letterbox framing (black bands)",
+   "src": "camera_angle",
+   "auto": "pass",
+   "why": "letterbox 0.681"
+  },
+  {
+   "item": "Eye-level / slightly low, horizon low",
+   "src": "camera_angle",
+   "auto": "pass",
+   "why": "camera z_max ok; camera pitch_min ok"
+  },
+  {
+   "item": "Warm low sun backlight rimming muscles, dhotis and grass plumes",
+   "src": "lighting",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "Ochre, burnt amber, cream-gold, umber silhouettes, terracotta dhoti accents",
+   "src": "palette",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 6,
+ "auto_total": 6,
+ "sanity": {
+  "ok": true,
+  "flags": [],
+  "lum_mean": 0.266,
+  "lum_std": 0.376,
+  "edges": 0.028,
+  "subject_cover": 0.849,
+  "tagged_cover": 1.065
+ },
+ "gate": "pass",
+ "visual": {
+  "6": "pending",
+  "7": "pending"
+ }
+}

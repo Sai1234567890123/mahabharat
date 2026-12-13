@@ -1,0 +1,145 @@
+{
+ "concept_id": "REF-0078",
+ "title": "Ganesha the Scribe, Storybook Portrait",
+ "build_s": 0.1,
+ "coverage": {
+  "sky": {
+   "frac": 0.0198,
+   "cx": 0.492,
+   "cy": 0.606,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.0,
+   "y1": 0.683
+  },
+  "crown": {
+   "frac": 0.2133,
+   "cx": 0.498,
+   "cy": 0.132,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.0,
+   "y1": 0.649
+  },
+  "pearls": {
+   "frac": 0.009,
+   "cx": 0.628,
+   "cy": 0.589,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.15,
+   "y1": 0.752
+  },
+  "ganesha": {
+   "frac": 0.7564,
+   "cx": 0.499,
+   "cy": 0.6,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.188,
+   "y1": 1.0
+  },
+  "clouds": {
+   "frac": 0.0015,
+   "cx": 0.608,
+   "cy": 0.684,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.671,
+   "y1": 0.696
+  },
+  "_camera": {
+   "lens": 72.0,
+   "z": 1.35,
+   "pitch": 0.0,
+   "dof": false
+  }
+ },
+ "check_s": 0.1,
+ "render_s": 1.5,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 24.3,
+  "colour": 19.7,
+  "light": 28.6,
+  "shape": 24.8,
+  "cell": [
+   1,
+   0
+  ],
+  "median_cell_score": 17.5,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0078_DdS99qnziI9.jpg"
+ },
+ "target_cell": [
+  1,
+  4
+ ],
+ "vs_target_cell": {
+  "score": 24.0,
+  "colour": 19.4,
+  "light": 28.6,
+  "shape": 23.9,
+  "cell": [
+   1,
+   4
+  ]
+ },
+ "checklist": [
+  {
+   "item": "Front-facing crimson Ganesha bust filling the frame",
+   "src": "start beats / shot_scale",
+   "auto": "pass",
+   "why": "ganesha 0.756"
+  },
+  {
+   "item": "Marigold crown and halo behind the head",
+   "src": "start beats / lighting",
+   "auto": "pass",
+   "why": "crown 0.213"
+  },
+  {
+   "item": "Pearl necklace and white flower behind the ear",
+   "src": "start beats",
+   "auto": "pass",
+   "why": "pearls 0.009"
+  },
+  {
+   "item": "Periwinkle backdrop with white cloud shapes",
+   "src": "palette / vfx",
+   "auto": "fail",
+   "why": "clouds covers 0.002 < 0.02"
+  },
+  {
+   "item": "Eye-level straight-on locked portrait",
+   "src": "camera_angle",
+   "auto": "pass",
+   "why": "camera pitch_max ok; camera pitch_min ok"
+  },
+  {
+   "item": "Soft flat storybook light, crimson / marigold / periwinkle / white palette",
+   "src": "lighting / palette",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "Serene attentive expression, painterly 2D feel",
+   "src": "end beats / art_style",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 4,
+ "auto_total": 5,
+ "sanity": {
+  "ok": true,
+  "flags": [],
+  "lum_mean": 0.33,
+  "lum_std": 0.246,
+  "edges": 0.083,
+  "subject_cover": 0.979,
+  "tagged_cover": 1.0
+ },
+ "gate": "fail",
+ "visual": {}
+}

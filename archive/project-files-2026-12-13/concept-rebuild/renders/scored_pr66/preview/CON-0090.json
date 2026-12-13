@@ -1,0 +1,178 @@
+{
+ "concept_id": "CON-0090",
+ "title": "Anamorphic Flare Hand-Charge Beat",
+ "build_s": 0.5,
+ "coverage": {
+  "arena": {
+   "frac": 0.454,
+   "cx": 0.488,
+   "cy": 0.237,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.0,
+   "y1": 0.486
+  },
+  "aura": {
+   "frac": 0.1021,
+   "cx": 0.638,
+   "cy": 0.276,
+   "x0": 0.517,
+   "x1": 0.759,
+   "y0": 0.0,
+   "y1": 0.592
+  },
+  "bow": {
+   "frac": 0.0391,
+   "cx": 0.678,
+   "cy": 0.505,
+   "x0": 0.608,
+   "x1": 0.721,
+   "y0": 0.0,
+   "y1": 1.0
+  },
+  "flare": {
+   "frac": 0.014,
+   "cx": 0.507,
+   "cy": 0.49,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.419,
+   "y1": 1.0
+  },
+  "arrow": {
+   "frac": 0.026,
+   "cx": 0.518,
+   "cy": 0.507,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.441,
+   "y1": 0.559
+  },
+  "ground": {
+   "frac": 0.3592,
+   "cx": 0.57,
+   "cy": 0.781,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.486,
+   "y1": 1.0
+  },
+  "arjuna": {
+   "frac": 0.115,
+   "cx": 0.258,
+   "cy": 0.667,
+   "x0": 0.0,
+   "x1": 0.558,
+   "y0": 0.52,
+   "y1": 0.883
+  },
+  "_camera": {
+   "lens": 85.0,
+   "z": 1.52,
+   "pitch": -3.4,
+   "dof": true
+  }
+ },
+ "check_s": 24.1,
+ "render_s": 26.2,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 55.2,
+  "colour": 70.4,
+  "light": 78.3,
+  "shape": 10.5,
+  "cell": [
+   5,
+   7
+  ],
+  "median_cell_score": 28.8,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0030_DgGICr2t6cB.jpg"
+ },
+ "old_vs_reel": {
+  "score": 39.8,
+  "colour": 37.8,
+  "light": 51.3,
+  "shape": 28.6,
+  "cell": [
+   0,
+   0
+  ],
+  "median_cell_score": 28.0,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0030_DgGICr2t6cB.jpg"
+ },
+ "vs_old_frame": {
+  "score": 17.6,
+  "colour": 28.8,
+  "light": 19.5,
+  "shape": 2.3,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/concept_frames/CON-0090.jpg"
+ },
+ "target_cell": null,
+ "checklist": [
+  {
+   "item": "Bow hand gripping the bow at full draw, close up",
+   "src": "description / camera",
+   "auto": "pass",
+   "why": "arjuna 0.115; bow 0.039"
+  },
+  {
+   "item": "Thin horizontal + vertical anamorphic streak flare from the grip",
+   "src": "description / lighting",
+   "auto": "pass",
+   "why": "flare 0.014"
+  },
+  {
+   "item": "Nocked arrow shaft along the bow",
+   "src": "description",
+   "auto": "pass",
+   "why": "arrow 0.026"
+  },
+  {
+   "item": "Golden aura flames and rising embers round the hand",
+   "src": "vfx_elements",
+   "auto": "pass",
+   "why": "aura 0.102"
+  },
+  {
+   "item": "Dark crimson arena out of focus behind",
+   "src": "palette / atmosphere",
+   "auto": "pass",
+   "why": "arena 0.454"
+  },
+  {
+   "item": "Tight hand/weapon CU with shallow focus",
+   "src": "camera",
+   "auto": "pass",
+   "why": "camera lens_min ok; camera dof ok"
+  },
+  {
+   "item": "Dark crimson-black lit by gold + cyan flare (directional glare)",
+   "src": "lighting / palette",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "Charged, the-frame-before-release tension",
+   "src": "animation",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 6,
+ "auto_total": 6,
+ "sanity": {
+  "ok": true,
+  "flags": [],
+  "lum_mean": 0.288,
+  "lum_std": 0.344,
+  "edges": 0.116,
+  "subject_cover": 0.75,
+  "tagged_cover": 1.109
+ },
+ "gate": "pass",
+ "visual": {
+  "6": "partial: gold + cyan anamorphic streak and embers on dark crimson-teal read",
+  "7": "fail: the bow itself never renders in frame (bow covers 0 %), so the hand reads as an arm in a flare, not a grip at full draw"
+ }
+}

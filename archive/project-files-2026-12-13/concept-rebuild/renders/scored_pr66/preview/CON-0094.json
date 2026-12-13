@@ -1,0 +1,160 @@
+{
+ "concept_id": "CON-0094",
+ "title": "Overgrown Ruins: Swords at Rest by the Lantern",
+ "build_s": 0.9,
+ "coverage": {
+  "forest": {
+   "frac": 0.4978,
+   "cx": 0.508,
+   "cy": 0.519,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.0,
+   "y1": 1.0
+  },
+  "ruins": {
+   "frac": 0.2896,
+   "cx": 0.508,
+   "cy": 0.568,
+   "x0": 0.028,
+   "x1": 0.912,
+   "y0": 0.0,
+   "y1": 1.0
+  },
+  "peaks": {
+   "frac": 0.0819,
+   "cx": 0.517,
+   "cy": 0.435,
+   "x0": 0.006,
+   "x1": 1.0,
+   "y0": 0.168,
+   "y1": 0.62
+  },
+  "swords": {
+   "frac": 0.0111,
+   "cx": 0.582,
+   "cy": 0.845,
+   "x0": 0.345,
+   "x1": 0.887,
+   "y0": 0.687,
+   "y1": 1.0
+  },
+  "lantern": {
+   "frac": 0.0022,
+   "cx": 0.742,
+   "cy": 0.771,
+   "x0": 0.727,
+   "x1": 0.759,
+   "y0": 0.732,
+   "y1": 0.804
+  },
+  "_camera": {
+   "lens": 28.0,
+   "z": 1.3,
+   "pitch": 6.0,
+   "dof": false
+  }
+ },
+ "check_s": 0.6,
+ "render_s": 2.4,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 40.6,
+  "colour": 54.4,
+  "light": 61.5,
+  "shape": 0.0,
+  "cell": [
+   2,
+   1
+  ],
+  "median_cell_score": 30.6,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0201_DfJu5iOA-ep.jpg"
+ },
+ "old_vs_reel": {
+  "score": 24.8,
+  "colour": 41.4,
+  "light": 12.2,
+  "shape": 20.3,
+  "cell": [
+   1,
+   6
+  ],
+  "median_cell_score": 18.7,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0201_DfJu5iOA-ep.jpg"
+ },
+ "vs_old_frame": {
+  "score": 19.3,
+  "colour": 41.1,
+  "light": 6.6,
+  "shape": 8.8,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/concept_frames/CON-0094.jpg"
+ },
+ "target_cell": null,
+ "checklist": [
+  {
+   "item": "Ancient overgrown stone ruins (broken pillars, arches, fallen drums)",
+   "src": "description / art_style",
+   "auto": "pass",
+   "why": "ruins 0.290"
+  },
+  {
+   "item": "Forest reclaiming the site: canopy trees, moss ground, grass",
+   "src": "required_assets / palette",
+   "auto": "pass",
+   "why": "forest 0.498"
+  },
+  {
+   "item": "Swords laid to rest on a stone altar (focal point)",
+   "src": "lighting_plan",
+   "auto": "pass",
+   "why": "swords 0.011"
+  },
+  {
+   "item": "Single warm glowing amber lantern beside the swords",
+   "src": "lighting_plan",
+   "auto": "pass",
+   "why": "lantern 0.002"
+  },
+  {
+   "item": "Misty slate-blue peaks / valley haze behind",
+   "src": "palette / vfx",
+   "auto": "pass",
+   "why": "peaks 0.082"
+  },
+  {
+   "item": "Wide low-to-eye-level push-in",
+   "src": "camera_plan",
+   "auto": "pass",
+   "why": "camera z_max ok; camera lens_max ok"
+  },
+  {
+   "item": "Cool overcast fill with one warm amber focal; moss green, slate-blue mist, wet obsidian stone",
+   "src": "lighting_plan / palette",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "Quiet, misty, reverent: nature reclaims what was left behind",
+   "src": "vfx_requirements / atmosphere",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 6,
+ "auto_total": 6,
+ "sanity": {
+  "ok": true,
+  "flags": [],
+  "lum_mean": 0.281,
+  "lum_std": 0.254,
+  "edges": 0.221,
+  "subject_cover": 0.883,
+  "tagged_cover": 0.883
+ },
+ "gate": "pass",
+ "visual": {
+  "6": "partial: cool grey-green overcast with one amber lantern on the altar reads, but the mist is grey rather than slate-blue and the warm pool on the swords is small; peaks are faint",
+  "7": "partial: quiet misty grove of broken columns and canopy trees; kit pillars read a bit spindly/sci-fi and the arches sit above frame, swords are thin lines at this width"
+ }
+}

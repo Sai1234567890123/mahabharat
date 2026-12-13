@@ -1,0 +1,160 @@
+{
+ "concept_id": "CON-0316",
+ "title": "Pastel-chalk embrace before a lunar halo",
+ "build_s": 1.1,
+ "coverage": {
+  "cosmos": {
+   "frac": 0.5603,
+   "cx": 0.495,
+   "cy": 0.525,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.0,
+   "y1": 1.0
+  },
+  "moon_halo": {
+   "frac": 0.2048,
+   "cx": 0.524,
+   "cy": 0.273,
+   "x0": 0.248,
+   "x1": 0.752,
+   "y0": 0.0,
+   "y1": 0.721
+  },
+  "trishul": {
+   "frac": 0.0223,
+   "cx": 0.765,
+   "cy": 0.38,
+   "x0": 0.68,
+   "x1": 0.85,
+   "y0": 0.0,
+   "y1": 1.0
+  },
+  "arjuna": {
+   "frac": 0.134,
+   "cx": 0.392,
+   "cy": 0.66,
+   "x0": 0.263,
+   "x1": 0.596,
+   "y0": 0.212,
+   "y1": 1.0
+  },
+  "krishna": {
+   "frac": 0.0785,
+   "cx": 0.583,
+   "cy": 0.673,
+   "x0": 0.476,
+   "x1": 0.674,
+   "y0": 0.263,
+   "y1": 1.0
+  },
+  "_camera": {
+   "lens": 78.0,
+   "z": 1.5,
+   "pitch": 0.0,
+   "dof": false
+  }
+ },
+ "check_s": 2.2,
+ "render_s": 3.6,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 34.0,
+  "colour": 26.3,
+  "light": 50.6,
+  "shape": 23.5,
+  "cell": [
+   2,
+   0
+  ],
+  "median_cell_score": 27.5,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0383_C27THA4rhdZ.jpg"
+ },
+ "old_vs_reel": {
+  "score": 47.8,
+  "colour": 58.1,
+  "light": 42.1,
+  "shape": 42.4,
+  "cell": [
+   0,
+   7
+  ],
+  "median_cell_score": 33.5,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0383_C27THA4rhdZ.jpg"
+ },
+ "vs_old_frame": {
+  "score": 23.2,
+  "colour": 40.4,
+  "light": 23.5,
+  "shape": 2.8,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/concept_frames/CON-0316.jpg"
+ },
+ "target_cell": [
+  6,
+  5
+ ],
+ "vs_target_cell": {
+  "score": 28.8,
+  "colour": 35.3,
+  "light": 38.1,
+  "shape": 10.4,
+  "cell": [
+   6,
+   5
+  ]
+ },
+ "checklist": [
+  {
+   "item": "Blue-skinned figure in side profile (Krishna stands in for the blue deity)",
+   "src": "description",
+   "auto": "pass",
+   "why": "krishna 0.079"
+  },
+  {
+   "item": "Terracotta-vermilion figure embracing him, profile to profile",
+   "src": "description",
+   "auto": "pass",
+   "why": "arjuna 0.134"
+  },
+  {
+   "item": "Muted copper trishul upright beside them",
+   "src": "description / palette",
+   "auto": "pass",
+   "why": "trishul 0.022"
+  },
+  {
+   "item": "Pale lavender-ash lunar halo behind their heads",
+   "src": "lighting",
+   "auto": "pass",
+   "why": "moon_halo 0.205"
+  },
+  {
+   "item": "Indigo cosmos backdrop",
+   "src": "lighting / palette",
+   "auto": "pass",
+   "why": "cosmos 0.560"
+  },
+  {
+   "item": "Eye-level tight composition (medium close-up)",
+   "src": "camera",
+   "auto": "pass",
+   "why": "camera lens_min ok; camera pitch_min ok; camera pitch_max ok"
+  },
+  {
+   "item": "Soft diffused moon glow separating dark hair and terracotta skin from the indigo cosmos",
+   "src": "lighting",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "Dry-pastel / oil-chalk look: paper grain, soft blended edges, vermilion against indigo",
+   "src": "style / vfx",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 6,
+ "auto_total": 6,
+ "visual": ""
+}

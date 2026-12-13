@@ -1,0 +1,162 @@
+{
+ "concept_id": "REF-0218",
+ "title": "Arjuna Draws at Full Gallop on the Himalayan Boar (Kirata Hunt)",
+ "build_s": 1.5,
+ "coverage": {
+  "pines": {
+   "frac": 0.4155,
+   "cx": 0.375,
+   "cy": 0.308,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.0,
+   "y1": 0.978
+  },
+  "bow": {
+   "frac": 0.0047,
+   "cx": 0.632,
+   "cy": 0.46,
+   "x0": 0.611,
+   "x1": 0.721,
+   "y0": 0.168,
+   "y1": 0.76
+  },
+  "arjuna": {
+   "frac": 0.0549,
+   "cx": 0.772,
+   "cy": 0.645,
+   "x0": 0.624,
+   "x1": 0.884,
+   "y0": 0.307,
+   "y1": 1.0
+  },
+  "horse": {
+   "frac": 0.1313,
+   "cx": 0.705,
+   "cy": 0.794,
+   "x0": 0.395,
+   "x1": 0.969,
+   "y0": 0.33,
+   "y1": 1.0
+  },
+  "ground": {
+   "frac": 0.2791,
+   "cx": 0.484,
+   "cy": 0.7,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.374,
+   "y1": 1.0
+  },
+  "boar": {
+   "frac": 0.0096,
+   "cx": 0.934,
+   "cy": 0.495,
+   "x0": 0.793,
+   "x1": 1.0,
+   "y0": 0.436,
+   "y1": 0.575
+  },
+  "ribbon": {
+   "frac": 0.0118,
+   "cx": 0.581,
+   "cy": 0.509,
+   "x0": 0.342,
+   "x1": 0.777,
+   "y0": 0.453,
+   "y1": 0.587
+  },
+  "spray": {
+   "frac": 0.1377,
+   "cx": 0.566,
+   "cy": 0.906,
+   "x0": 0.069,
+   "x1": 1.0,
+   "y0": 0.743,
+   "y1": 1.0
+  },
+  "_camera": {
+   "lens": 30.0,
+   "z": 2.3,
+   "pitch": -5.3,
+   "dof": false
+  }
+ },
+ "check_s": 2.3,
+ "render_s": 43.7,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 54.7,
+  "colour": 62.7,
+  "light": 78.4,
+  "shape": 17.8,
+  "cell": [
+   0,
+   4
+  ],
+  "median_cell_score": 36.2,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0218_DerfwLthEF9.jpg"
+ },
+ "target_cell": [
+  6,
+  3
+ ],
+ "vs_target_cell": {
+  "score": 0.0,
+  "note": "no cell (6, 3)"
+ },
+ "checklist": [
+  {
+   "item": "Archer at full draw riding a horse",
+   "src": "middle_beats",
+   "auto": "pass",
+   "why": "arjuna 0.055; bow 0.005"
+  },
+  {
+   "item": "Galloping mount under the archer",
+   "src": "animation_style (gallop-to-release)",
+   "auto": "pass",
+   "why": "horse 0.131"
+  },
+  {
+   "item": "Dark boar charging through the trees ahead",
+   "src": "start/middle beats",
+   "auto": "pass",
+   "why": "boar 0.010"
+  },
+  {
+   "item": "Snowy pine forest: trunks and snow-laden branches",
+   "src": "middle beats / atmosphere",
+   "auto": "pass",
+   "why": "pines 0.415"
+  },
+  {
+   "item": "Snow spray kicked up under the hooves",
+   "src": "vfx_elements",
+   "auto": "pass",
+   "why": "spray 0.138"
+  },
+  {
+   "item": "Scarlet ribbon trailing from the arrows",
+   "src": "vfx_elements / palette",
+   "auto": "pass",
+   "why": "ribbon 0.012"
+  },
+  {
+   "item": "Over-the-shoulder side tracking at rider height",
+   "src": "camera_angle",
+   "auto": "pass",
+   "why": "camera z_min ok; camera z_max ok"
+  },
+  {
+   "item": "High-key winter sun, cobalt snow shadows, cerulean sky",
+   "src": "lighting / palette",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 7,
+ "auto_total": 7,
+ "visual": ""
+}

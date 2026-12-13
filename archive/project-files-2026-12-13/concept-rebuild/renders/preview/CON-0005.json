@@ -1,0 +1,130 @@
+{
+ "concept_id": "CON-0005",
+ "title": "Armor Bracing Under Agneyastra",
+ "build_s": 0.7,
+ "coverage": {
+  "sparks": {
+   "frac": 0.0198,
+   "cx": 0.492,
+   "cy": 0.34,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.0,
+   "y1": 1.0
+  },
+  "karna": {
+   "frac": 0.2268,
+   "cx": 0.475,
+   "cy": 0.589,
+   "x0": 0.097,
+   "x1": 0.853,
+   "y0": 0.034,
+   "y1": 1.0
+  },
+  "heatwave": {
+   "frac": 0.4432,
+   "cx": 0.548,
+   "cy": 0.61,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.123,
+   "y1": 1.0
+  },
+  "_camera": {
+   "lens": 50.0,
+   "z": 1.3,
+   "pitch": 8.5,
+   "dof": true
+  }
+ },
+ "check_s": 32.7,
+ "render_s": 34.2,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 36.1,
+  "colour": 1.9,
+  "light": 53.4,
+  "shape": 55.7,
+  "cell": [
+   9,
+   9
+  ],
+  "median_cell_score": 12.0,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0002_Dd1uP50Pp18.jpg"
+ },
+ "old_vs_reel": {
+  "score": 43.5,
+  "colour": 15.0,
+  "light": 58.1,
+  "shape": 59.6,
+  "cell": [
+   0,
+   5
+  ],
+  "median_cell_score": 12.4,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0002_Dd1uP50Pp18.jpg"
+ },
+ "vs_old_frame": {
+  "score": 41.7,
+  "colour": 56.1,
+  "light": 21.5,
+  "shape": 48.4,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/concept_frames/CON-0005.jpg"
+ },
+ "target_cell": [
+  3,
+  9
+ ],
+ "vs_target_cell": {
+  "score": 6.2,
+  "colour": 17.6,
+  "light": 0.0,
+  "shape": 0.0,
+  "cell": [
+   3,
+   9
+  ]
+ },
+ "checklist": [
+  {
+   "item": "Armored Maharathi (Karna) chest-and-head close-up",
+   "src": "description / assets",
+   "auto": "fail",
+   "why": "karna covers 0.227 < 0.25"
+  },
+  {
+   "item": "Forearm raised shielding the eyes",
+   "src": "description / animation",
+   "auto": "fail",
+   "why": "karna covers 0.227 < 0.25"
+  },
+  {
+   "item": "Blinding golden-orange heat waves washing past",
+   "src": "description",
+   "auto": "pass",
+   "why": "heatwave 0.443"
+  },
+  {
+   "item": "Low 50 mm hero close-up (shake)",
+   "src": "camera",
+   "auto": "pass",
+   "why": "camera lens_min ok; camera lens_max ok; camera pitch_min ok"
+  },
+  {
+   "item": "Intense orange key + blue rim",
+   "src": "lighting",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "Ember sparks streaming past",
+   "src": "vfx",
+   "auto": "pass",
+   "why": "sparks 0.020"
+  }
+ ],
+ "auto_pass": 3,
+ "auto_total": 5,
+ "visual": ""
+}

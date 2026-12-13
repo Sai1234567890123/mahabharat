@@ -1,0 +1,187 @@
+{
+ "concept_id": "CON-0002",
+ "title": "Ghatotkacha Battlefield Silhouette Reveal",
+ "build_s": 0.9,
+ "coverage": {
+  "ash": {
+   "frac": 0.0053,
+   "cx": 0.49,
+   "cy": 0.406,
+   "x0": 0.056,
+   "x1": 0.972,
+   "y0": 0.006,
+   "y1": 0.81
+  },
+  "embers": {
+   "frac": 0.0043,
+   "cx": 0.499,
+   "cy": 0.441,
+   "x0": 0.082,
+   "x1": 0.981,
+   "y0": 0.022,
+   "y1": 0.782
+  },
+  "ghatotkacha": {
+   "frac": 0.0638,
+   "cx": 0.507,
+   "cy": 0.316,
+   "x0": 0.364,
+   "x1": 0.655,
+   "y0": 0.034,
+   "y1": 0.587
+  },
+  "broken_rim": {
+   "frac": 0.078,
+   "cx": 0.123,
+   "cy": 0.623,
+   "x0": 0.0,
+   "x1": 0.442,
+   "y0": 0.229,
+   "y1": 0.911
+  },
+  "wreck": {
+   "frac": 0.0459,
+   "cx": 0.503,
+   "cy": 0.663,
+   "x0": 0.132,
+   "x1": 0.856,
+   "y0": 0.547,
+   "y1": 0.765
+  },
+  "mist": {
+   "frac": 0.0694,
+   "cx": 0.646,
+   "cy": 0.662,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.592,
+   "y1": 0.743
+  },
+  "infantry": {
+   "frac": 0.0121,
+   "cx": 0.576,
+   "cy": 0.701,
+   "x0": 0.147,
+   "x1": 0.865,
+   "y0": 0.598,
+   "y1": 0.754
+  },
+  "ground": {
+   "frac": 0.233,
+   "cx": 0.531,
+   "cy": 0.881,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.749,
+   "y1": 1.0
+  },
+  "_camera": {
+   "lens": 24.0,
+   "z": 0.45,
+   "pitch": 10.9,
+   "dof": false
+  }
+ },
+ "check_s": 29.0,
+ "render_s": 30.4,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 52.9,
+  "colour": 73.1,
+  "light": 48.4,
+  "shape": 34.6,
+  "cell": [
+   7,
+   9
+  ],
+  "median_cell_score": 45.6,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0001_DdbtW3vBZYe.jpg"
+ },
+ "old_vs_reel": {
+  "score": 37.8,
+  "colour": 29.6,
+  "light": 43.0,
+  "shape": 41.2,
+  "cell": [
+   1,
+   5
+  ],
+  "median_cell_score": 17.4,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0001_DdbtW3vBZYe.jpg"
+ },
+ "vs_old_frame": {
+  "score": 10.0,
+  "colour": 27.8,
+  "light": 0.1,
+  "shape": 1.0,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/concept_frames/CON-0002.jpg"
+ },
+ "target_cell": [
+  6,
+  5
+ ],
+ "vs_target_cell": {
+  "score": 51.3,
+  "colour": 70.5,
+  "light": 47.7,
+  "shape": 33.2,
+  "cell": [
+   6,
+   5
+  ]
+ },
+ "checklist": [
+  {
+   "item": "Colossal Ghatotkacha silhouette rising above the battlefield",
+   "src": "description",
+   "auto": "pass",
+   "why": "ghatotkacha 0.064"
+  },
+  {
+   "item": "Broken chariot rim in the near foreground",
+   "src": "description",
+   "auto": "pass",
+   "why": "broken_rim 0.078"
+  },
+  {
+   "item": "Infantry ring around the giant",
+   "src": "description",
+   "auto": "pass",
+   "why": "infantry 0.012"
+  },
+  {
+   "item": "Battlefield wrecks",
+   "src": "assets",
+   "auto": "pass",
+   "why": "wreck 0.046"
+  },
+  {
+   "item": "24 mm low camera locked below the horizon, tilted up",
+   "src": "camera",
+   "auto": "pass",
+   "why": "camera lens_max ok; camera z_max ok; camera pitch_min ok"
+  },
+  {
+   "item": "Bright mist the giant rises out of",
+   "src": "description / lighting",
+   "auto": "pass",
+   "why": "mist 0.069"
+  },
+  {
+   "item": "Cold moonlight / ember rim on a silhouette against bright mist",
+   "src": "lighting",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "2D rising embers and ash splinters",
+   "src": "vfx",
+   "auto": "pass",
+   "why": "embers 0.004; ash 0.005"
+  }
+ ],
+ "auto_pass": 7,
+ "auto_total": 7,
+ "visual": ""
+}

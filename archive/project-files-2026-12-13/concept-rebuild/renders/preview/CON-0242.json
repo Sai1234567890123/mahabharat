@@ -1,0 +1,136 @@
+{
+ "concept_id": "CON-0242",
+ "title": "Carved Sandstone Facade: Stacked Deity Tiers",
+ "build_s": 11.0,
+ "coverage": {
+  "facade": {
+   "frac": 0.7139,
+   "cx": 0.504,
+   "cy": 0.487,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.0,
+   "y1": 1.0
+  },
+  "arches": {
+   "frac": 0.044,
+   "cx": 0.493,
+   "cy": 0.505,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.039,
+   "y1": 0.799
+  },
+  "deities": {
+   "frac": 0.2421,
+   "cx": 0.491,
+   "cy": 0.537,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.039,
+   "y1": 1.0
+  },
+  "_camera": {
+   "lens": 50.0,
+   "z": 2.4,
+   "pitch": 5.7,
+   "dof": false
+  }
+ },
+ "check_s": 0.7,
+ "render_s": 2.3,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 40.5,
+  "colour": 21.8,
+  "light": 56.7,
+  "shape": 43.5,
+  "cell": [
+   8,
+   9
+  ],
+  "median_cell_score": 21.7,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0309_Dbsw1UzMRb1.jpg"
+ },
+ "old_vs_reel": {
+  "score": 35.0,
+  "colour": 22.6,
+  "light": 38.5,
+  "shape": 45.2,
+  "cell": [
+   1,
+   3
+  ],
+  "median_cell_score": 27.1,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0309_Dbsw1UzMRb1.jpg"
+ },
+ "vs_old_frame": {
+  "score": 29.4,
+  "colour": 34.9,
+  "light": 18.4,
+  "shape": 35.8,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/concept_frames/CON-0242.jpg"
+ },
+ "target_cell": [
+  7,
+  3
+ ],
+ "vs_target_cell": {
+  "score": 32.7,
+  "colour": 40.4,
+  "light": 28.4,
+  "shape": 28.7,
+  "cell": [
+   7,
+   3
+  ]
+ },
+ "checklist": [
+  {
+   "item": "Stacked tiers of deity figures in niches fill the frame",
+   "src": "description / camera",
+   "auto": "pass",
+   "why": "deities 0.242"
+  },
+  {
+   "item": "Makara / torana arches crowning the niches",
+   "src": "camera",
+   "auto": "pass",
+   "why": "arches 0.044"
+  },
+  {
+   "item": "Layered cornice mouldings, garlands and wall fabric (zero sky)",
+   "src": "description",
+   "auto": "pass",
+   "why": "facade 0.714"
+  },
+  {
+   "item": "Flat-to-slightly-low perpendicular elevation, frame filled",
+   "src": "camera",
+   "auto": "pass",
+   "why": "camera pitch_min ok; camera pitch_max ok; camera lens_min ok"
+  },
+  {
+   "item": "Harsh raking side sunlight carving razor micro-shadows",
+   "src": "lighting",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "Warm cream sandstone, pale ochre, olive moss flecks, charcoal crevices",
+   "src": "lighting palette",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "Dense hypnotic ornament, 100% sculptural texture",
+   "src": "vfx / story",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 4,
+ "auto_total": 4,
+ "visual": ""
+}

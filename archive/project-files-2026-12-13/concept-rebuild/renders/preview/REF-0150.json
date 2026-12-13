@@ -1,0 +1,181 @@
+{
+ "concept_id": "REF-0150",
+ "title": "Krishna's Temple Dance, Over the Shoulder",
+ "build_s": 0.5,
+ "coverage": {
+  "letterbox": {
+   "frac": 0.5563,
+   "cx": 0.5,
+   "cy": 0.5,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.0,
+   "y1": 1.0
+  },
+  "temple": {
+   "frac": 0.2338,
+   "cx": 0.512,
+   "cy": 0.411,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.279,
+   "y1": 0.721
+  },
+  "motes": {
+   "frac": 0.0019,
+   "cx": 0.559,
+   "cy": 0.468,
+   "x0": 0.011,
+   "x1": 0.989,
+   "y0": 0.301,
+   "y1": 0.708
+  },
+  "krishna": {
+   "frac": 0.0912,
+   "cx": 0.574,
+   "cy": 0.553,
+   "x0": 0.268,
+   "x1": 0.782,
+   "y0": 0.332,
+   "y1": 0.721
+  },
+  "fg_figure": {
+   "frac": 0.0512,
+   "cx": 0.121,
+   "cy": 0.623,
+   "x0": 0.0,
+   "x1": 0.274,
+   "y0": 0.505,
+   "y1": 0.721
+  },
+  "ground": {
+   "frac": 0.0528,
+   "cx": 0.675,
+   "cy": 0.648,
+   "x0": 0.229,
+   "x1": 1.0,
+   "y0": 0.561,
+   "y1": 0.721
+  },
+  "garland": {
+   "frac": 0.0129,
+   "cx": 0.54,
+   "cy": 0.647,
+   "x0": 0.413,
+   "x1": 0.726,
+   "y0": 0.564,
+   "y1": 0.721
+  },
+  "rays": {
+   "frac": 0.5278,
+   "cx": 0.375,
+   "cy": 0.399,
+   "x0": 0.0,
+   "x1": 0.911,
+   "y0": 0.0,
+   "y1": 0.79
+  },
+  "_camera": {
+   "lens": 50.0,
+   "z": 1.55,
+   "pitch": -2.6,
+   "dof": true
+  }
+ },
+ "check_s": 27.2,
+ "render_s": 27.4,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 64.1,
+  "colour": 66.1,
+  "light": 80.8,
+  "shape": 42.3,
+  "cell": [
+   9,
+   3
+  ],
+  "median_cell_score": 60.8,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0150_DgHutmjOd9B.jpg"
+ },
+ "target_cell": [
+  4,
+  6
+ ],
+ "vs_target_cell": {
+  "score": 59.3,
+  "colour": 67.1,
+  "light": 76.6,
+  "shape": 30.1,
+  "cell": [
+   4,
+   6
+  ]
+ },
+ "checklist": [
+  {
+   "item": "Krishna in gold crown, medium close-up",
+   "src": "shot_scale / start_beats",
+   "auto": "pass",
+   "why": "krishna 0.091"
+  },
+  {
+   "item": "Emerald garland on the dancer",
+   "src": "palette",
+   "auto": "pass",
+   "why": "garland 0.013"
+  },
+  {
+   "item": "Dark silhouetted foreground figure (over-the-shoulder)",
+   "src": "lighting / camera_angle",
+   "auto": "pass",
+   "why": "fg_figure 0.051"
+  },
+  {
+   "item": "Drifting golden dust motes",
+   "src": "vfx_elements",
+   "auto": "pass",
+   "why": "motes 0.002"
+  },
+  {
+   "item": "Temple pillars in warm haze behind",
+   "src": "start_beats",
+   "auto": "pass",
+   "why": "temple 0.234"
+  },
+  {
+   "item": "Shallow depth of field",
+   "src": "vfx_elements",
+   "auto": "pass",
+   "why": "camera dof ok"
+  },
+  {
+   "item": "Warm golden volumetric rim/key, dark silhouetted foreground",
+   "src": "lighting",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "Palette temple gold, peach skin, olive-sepia shadows, emerald garland",
+   "src": "palette",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 6,
+ "auto_total": 6,
+ "sanity": {
+  "ok": true,
+  "flags": [],
+  "lum_mean": 0.102,
+  "lum_std": 0.174,
+  "edges": 0.042,
+  "subject_cover": 0.945,
+  "tagged_cover": 1.528
+ },
+ "gate": "pass",
+ "visual": {
+  "6": "pass: dark sepia mandapa, warm gold key from upper left, defocused dark shoulder at left, gold motes, bloom; matches the cell's brightness layout (letterboxed band). The foreground figure was moved after preview 2 (was blocking the centre), checked with --check-only only",
+  "7": "partial: gold crown, olive-sepia shadows and emerald garland read; Krishna's costume carries more orange than the reel's white/peach dancer"
+ }
+}

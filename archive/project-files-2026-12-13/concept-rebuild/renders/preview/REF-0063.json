@@ -1,0 +1,163 @@
+{
+ "concept_id": "REF-0063",
+ "title": "Surya Dev's Sun Chariot",
+ "build_s": 0.6,
+ "coverage": {
+  "sun": {
+   "frac": 0.2428,
+   "cx": 0.721,
+   "cy": 0.359,
+   "x0": 0.397,
+   "x1": 1.0,
+   "y0": 0.088,
+   "y1": 0.646
+  },
+  "horses": {
+   "frac": 0.0271,
+   "cx": 0.114,
+   "cy": 0.4,
+   "x0": 0.0,
+   "x1": 0.279,
+   "y0": 0.26,
+   "y1": 0.671
+  },
+  "reins": {
+   "frac": 0.0113,
+   "cx": 0.528,
+   "cy": 0.498,
+   "x0": 0.078,
+   "x1": 0.944,
+   "y0": 0.348,
+   "y1": 0.555
+  },
+  "surya": {
+   "frac": 0.0247,
+   "cx": 0.906,
+   "cy": 0.542,
+   "x0": 0.816,
+   "x1": 0.983,
+   "y0": 0.398,
+   "y1": 0.68
+  },
+  "lotus": {
+   "frac": 0.0047,
+   "cx": 0.86,
+   "cy": 0.481,
+   "x0": 0.799,
+   "x1": 0.927,
+   "y0": 0.455,
+   "y1": 0.53
+  },
+  "chariot": {
+   "frac": 0.1085,
+   "cx": 0.755,
+   "cy": 0.818,
+   "x0": 0.419,
+   "x1": 1.0,
+   "y0": 0.639,
+   "y1": 1.0
+  },
+  "_camera": {
+   "lens": 26.0,
+   "z": 2.9,
+   "pitch": 0.0,
+   "dof": false
+  }
+ },
+ "check_s": 26.3,
+ "render_s": 27.8,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 36.4,
+  "colour": 27.6,
+  "light": 51.9,
+  "shape": 28.8,
+  "cell": [
+   1,
+   2
+  ],
+  "median_cell_score": 23.5,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0063_DfuxE3GiPIt.jpg"
+ },
+ "target_cell": [
+  1,
+  3
+ ],
+ "vs_target_cell": {
+  "score": 33.1,
+  "colour": 35.6,
+  "light": 19.4,
+  "shape": 46.3,
+  "cell": [
+   1,
+   3
+  ]
+ },
+ "checklist": [
+  {
+   "item": "Surya poised on the chariot, serene, gold armour",
+   "src": "start / end beats",
+   "auto": "pass",
+   "why": "surya 0.025"
+  },
+  {
+   "item": "Giant orange solar disc behind him",
+   "src": "start beats / lighting",
+   "auto": "pass",
+   "why": "sun 0.243"
+  },
+  {
+   "item": "Rearing white horses emerging from dark clouds",
+   "src": "start beats",
+   "auto": "pass",
+   "why": "horses 0.027"
+  },
+  {
+   "item": "Glowing magenta reins",
+   "src": "vfx_elements",
+   "auto": "pass",
+   "why": "reins 0.011"
+  },
+  {
+   "item": "Golden chariot rim / wheel",
+   "src": "start beats",
+   "auto": "pass",
+   "why": "chariot 0.108"
+  },
+  {
+   "item": "Pink lotus props",
+   "src": "start beats / blender_tasks",
+   "auto": "pass",
+   "why": "lotus 0.005"
+  },
+  {
+   "item": "Intense warm radial backlight rim-lighting Surya, pink scatter on horses",
+   "src": "lighting",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "Painterly cadmium orange, saffron-gold, crimson, umber, magenta",
+   "src": "palette / art_style",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 6,
+ "auto_total": 6,
+ "sanity": {
+  "ok": true,
+  "flags": [],
+  "lum_mean": 0.374,
+  "lum_std": 0.241,
+  "edges": 0.089,
+  "subject_cover": 0.419,
+  "tagged_cover": 0.419
+ },
+ "gate": "fail",
+ "visual": {
+  "6": "partial: giant sun disc backlights the chariot and the left horses catch pink fill; Surya himself is lit more from the front than rim-lit",
+  "7": "partial: orange/saffron/umber/magenta read, painterly smoothing; sun is flat golden-orange not blazing cadmium, Surya (Karna rig stand-in) smaller than the reel's figure, horses are one kit mesh pitched up rather than rearing. 16:9 slides cut into tiny 9:16 cells: score rough"
+ }
+}

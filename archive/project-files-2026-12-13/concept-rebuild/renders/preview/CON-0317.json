@@ -1,0 +1,136 @@
+{
+ "concept_id": "CON-0317",
+ "title": "Karna split-lit close-up in the Dyut Sabha",
+ "build_s": 0.7,
+ "coverage": {
+  "sabha": {
+   "frac": 0.5723,
+   "cx": 0.582,
+   "cy": 0.379,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.0,
+   "y1": 0.972
+  },
+  "crowd": {
+   "frac": 0.1485,
+   "cx": 0.201,
+   "cy": 0.709,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.0,
+   "y1": 1.0
+  },
+  "karna": {
+   "frac": 0.2742,
+   "cx": 0.485,
+   "cy": 0.63,
+   "x0": 0.154,
+   "x1": 0.828,
+   "y0": 0.028,
+   "y1": 1.0
+  },
+  "_camera": {
+   "lens": 85.0,
+   "z": 1.7,
+   "pitch": -0.6,
+   "dof": true
+  }
+ },
+ "check_s": 31.3,
+ "render_s": 35.0,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 42.9,
+  "colour": 30.3,
+  "light": 61.1,
+  "shape": 36.4,
+  "cell": [
+   5,
+   0
+  ],
+  "median_cell_score": 27.9,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0384_C4CRADqLpj5.jpg"
+ },
+ "old_vs_reel": {
+  "score": 48.2,
+  "colour": 35.2,
+  "light": 65.1,
+  "shape": 43.6,
+  "cell": [
+   5,
+   0
+  ],
+  "median_cell_score": 26.9,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0384_C4CRADqLpj5.jpg"
+ },
+ "vs_old_frame": {
+  "score": 24.6,
+  "colour": 29.5,
+  "light": 35.2,
+  "shape": 6.6,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/concept_frames/CON-0317.jpg"
+ },
+ "target_cell": [
+  2,
+  4
+ ],
+ "vs_target_cell": {
+  "score": 21.9,
+  "colour": 34.7,
+  "light": 13.5,
+  "shape": 16.8,
+  "cell": [
+   2,
+   4
+  ]
+ },
+ "checklist": [
+  {
+   "item": "Tight close-up portrait of crowned Karna filling the frame",
+   "src": "description",
+   "auto": "pass",
+   "why": "karna 0.274"
+  },
+  {
+   "item": "Crowded royal assembly behind him (courtiers, pillars)",
+   "src": "description / assets",
+   "auto": "pass",
+   "why": "crowd 0.148"
+  },
+  {
+   "item": "Sabha architecture: carved gold pillars in the background",
+   "src": "description",
+   "auto": "pass",
+   "why": "sabha 0.572"
+  },
+  {
+   "item": "Eye-level tense dialogue framing, long lens with shallow focus",
+   "src": "camera",
+   "auto": "pass",
+   "why": "camera lens_min ok; camera pitch_min ok; camera pitch_max ok; camera dof ok"
+  },
+  {
+   "item": "Split/side lighting: warm key on one half, left cheek in deep shadow",
+   "src": "lighting",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "Palette: burnished crown gold, saffron-ochre, umber-black shadow",
+   "src": "lighting / palette",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "Bitter, tense chiaroscuro TV-drama mood",
+   "src": "vfx / style",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 4,
+ "auto_total": 4,
+ "visual": ""
+}

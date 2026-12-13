@@ -1,0 +1,141 @@
+{
+ "concept_id": "REF-0209",
+ "title": "Seven Sal Trees: Arjuna Sights the Corridor",
+ "build_s": 0.7,
+ "coverage": {
+  "sal": {
+   "frac": 0.2285,
+   "cx": 0.514,
+   "cy": 0.215,
+   "x0": 0.134,
+   "x1": 0.877,
+   "y0": 0.0,
+   "y1": 0.652
+  },
+  "forest": {
+   "frac": 0.2881,
+   "cx": 0.482,
+   "cy": 0.364,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.085,
+   "y1": 0.567
+  },
+  "bow": {
+   "frac": 0.003,
+   "cx": 0.281,
+   "cy": 0.536,
+   "x0": 0.235,
+   "x1": 0.307,
+   "y0": 0.423,
+   "y1": 0.627
+  },
+  "archer": {
+   "frac": 0.0717,
+   "cx": 0.239,
+   "cy": 0.768,
+   "x0": 0.112,
+   "x1": 0.352,
+   "y0": 0.498,
+   "y1": 1.0
+  },
+  "ground": {
+   "frac": 0.3649,
+   "cx": 0.551,
+   "cy": 0.783,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.549,
+   "y1": 1.0
+  },
+  "_camera": {
+   "lens": 30.0,
+   "z": 1.7,
+   "pitch": 1.9,
+   "dof": false
+  }
+ },
+ "check_s": 25.3,
+ "render_s": 27.2,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 48.8,
+  "colour": 48.7,
+  "light": 62.7,
+  "shape": 32.7,
+  "cell": [
+   2,
+   8
+  ],
+  "median_cell_score": 31.1,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0209_Dfo935nNcs7.jpg"
+ },
+ "target_cell": null,
+ "checklist": [
+  {
+   "item": "Archer at full draw, bow and arrow readable",
+   "src": "middle_beats",
+   "auto": "pass",
+   "why": "archer 0.072"
+  },
+  {
+   "item": "Bow with nocked arrow",
+   "src": "middle_beats",
+   "auto": "pass",
+   "why": "bow 0.003"
+  },
+  {
+   "item": "Seven aligned dark sal trunks receding down the corridor",
+   "src": "middle_beats / end_beats",
+   "auto": "pass",
+   "why": "sal 0.229"
+  },
+  {
+   "item": "Warm sandy ochre clearing floor",
+   "src": "palette",
+   "auto": "pass",
+   "why": "ground 0.365"
+  },
+  {
+   "item": "Teal-green forest wall behind",
+   "src": "lighting / palette",
+   "auto": "pass",
+   "why": "forest 0.288"
+  },
+  {
+   "item": "Straight-on perspective down the 7-tree corridor",
+   "src": "camera_angle",
+   "auto": "pass",
+   "why": "camera z_max ok"
+  },
+  {
+   "item": "Cool teal canopy shade vs bright warm sunlit clearing, sharp rim highlights",
+   "src": "lighting",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "Flat cel fills, clean graphic shapes",
+   "src": "art_style",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 6,
+ "auto_total": 6,
+ "sanity": {
+  "ok": true,
+  "flags": [],
+  "lum_mean": 0.35,
+  "lum_std": 0.323,
+  "edges": 0.169,
+  "subject_cover": 0.591,
+  "tagged_cover": 0.956
+ },
+ "gate": "pass",
+ "visual": {
+  "6": "pending",
+  "7": "pending"
+ }
+}

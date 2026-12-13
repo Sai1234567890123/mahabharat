@@ -1,0 +1,169 @@
+{
+ "concept_id": "CON-0008",
+ "title": "Night War-Yajna Torch Line",
+ "build_s": 0.5,
+ "coverage": {
+  "torches": {
+   "frac": 0.0624,
+   "cx": 0.144,
+   "cy": 0.327,
+   "x0": 0.0,
+   "x1": 0.752,
+   "y0": 0.0,
+   "y1": 1.0
+  },
+  "banner": {
+   "frac": 0.0075,
+   "cx": 0.558,
+   "cy": 0.063,
+   "x0": 0.495,
+   "x1": 0.636,
+   "y0": 0.0,
+   "y1": 0.14
+  },
+  "shrine": {
+   "frac": 0.1201,
+   "cx": 0.532,
+   "cy": 0.728,
+   "x0": 0.376,
+   "x1": 0.734,
+   "y0": 0.034,
+   "y1": 1.0
+  },
+  "mist": {
+   "frac": 0.0597,
+   "cx": 0.478,
+   "cy": 0.919,
+   "x0": 0.0,
+   "x1": 0.922,
+   "y0": 0.793,
+   "y1": 1.0
+  },
+  "priests": {
+   "frac": 0.0325,
+   "cx": 0.378,
+   "cy": 0.908,
+   "x0": 0.006,
+   "x1": 0.781,
+   "y0": 0.536,
+   "y1": 1.0
+  },
+  "ground": {
+   "frac": 0.0251,
+   "cx": 0.705,
+   "cy": 0.967,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.916,
+   "y1": 1.0
+  },
+  "_camera": {
+   "lens": 26.0,
+   "z": 1.5,
+   "pitch": 18.6,
+   "dof": false
+  }
+ },
+ "check_s": 0.3,
+ "render_s": 81.9,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 34.3,
+  "colour": 14.1,
+  "light": 39.9,
+  "shape": 51.3,
+  "cell": [
+   2,
+   8
+  ],
+  "median_cell_score": 21.6,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0003_DfGsllVuDTf.jpg"
+ },
+ "old_vs_reel": {
+  "score": 38.3,
+  "colour": 40.2,
+  "light": 43.8,
+  "shape": 29.6,
+  "cell": [
+   9,
+   1
+  ],
+  "median_cell_score": 24.4,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0003_DfGsllVuDTf.jpg"
+ },
+ "vs_old_frame": {
+  "score": 13.7,
+  "colour": 12.4,
+  "light": 11.2,
+  "shape": 18.2,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/concept_frames/CON-0008.jpg"
+ },
+ "target_cell": [
+  4,
+  8
+ ],
+ "vs_target_cell": {
+  "score": 21.6,
+  "colour": 40.5,
+  "light": 11.5,
+  "shape": 11.4,
+  "cell": [
+   4,
+   8
+  ]
+ },
+ "checklist": [
+  {
+   "item": "Foreground row of priests/warriors with raised hands",
+   "src": "description / animation",
+   "auto": "fail",
+   "why": "priests covers 0.033 < 0.06"
+  },
+  {
+   "item": "Flaming mashal torches held along the row",
+   "src": "assets",
+   "auto": "pass",
+   "why": "torches 0.062"
+  },
+  {
+   "item": "Towering war-banner shrine centre-frame",
+   "src": "description",
+   "auto": "pass",
+   "why": "shrine 0.120"
+  },
+  {
+   "item": "Pandava (ape) banner flying above the shrine",
+   "src": "assets",
+   "auto": "pass",
+   "why": "banner 0.007"
+  },
+  {
+   "item": "Low lateral dolly framing along the torch row",
+   "src": "camera",
+   "auto": "pass",
+   "why": "camera z_max ok; camera lens_max ok"
+  },
+  {
+   "item": "Dual warm torch fill vs amber dawn mist, shrine backlit",
+   "src": "lighting",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "Hazy incense/battlefield dust with luminous awe, sepia-umber-gold palette",
+   "src": "vfx / palette",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "Painterly digital concept-art finish",
+   "src": "style",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 4,
+ "auto_total": 5,
+ "visual": ""
+}

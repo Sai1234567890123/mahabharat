@@ -1,0 +1,187 @@
+{
+ "concept_id": "CON-0103",
+ "title": "Shastra Uthao Parth: Krishna's Command at the Chariot",
+ "build_s": 2.7,
+ "coverage": {
+  "chariot": {
+   "frac": 0.1537,
+   "cx": 0.541,
+   "cy": 0.487,
+   "x0": 0.313,
+   "x1": 1.0,
+   "y0": 0.0,
+   "y1": 0.855
+  },
+  "embers": {
+   "frac": 0.0038,
+   "cx": 0.47,
+   "cy": 0.563,
+   "x0": 0.0,
+   "x1": 0.991,
+   "y0": 0.045,
+   "y1": 0.989
+  },
+  "arjuna_fig": {
+   "frac": 0.0414,
+   "cx": 0.643,
+   "cy": 0.622,
+   "x0": 0.577,
+   "x1": 0.708,
+   "y0": 0.285,
+   "y1": 0.955
+  },
+  "haze": {
+   "frac": 0.1409,
+   "cx": 0.496,
+   "cy": 0.527,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.369,
+   "y1": 0.693
+  },
+  "krishna": {
+   "frac": 0.0386,
+   "cx": 0.351,
+   "cy": 0.652,
+   "x0": 0.257,
+   "x1": 0.455,
+   "y0": 0.38,
+   "y1": 0.961
+  },
+  "crowd": {
+   "frac": 0.0138,
+   "cx": 0.4,
+   "cy": 0.637,
+   "x0": 0.0,
+   "x1": 0.994,
+   "y0": 0.514,
+   "y1": 0.704
+  },
+  "ground": {
+   "frac": 0.2547,
+   "cx": 0.49,
+   "cy": 0.86,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.67,
+   "y1": 1.0
+  },
+  "halo": {
+   "frac": 0.0501,
+   "cx": 0.371,
+   "cy": 0.399,
+   "x0": 0.216,
+   "x1": 0.492,
+   "y0": 0.145,
+   "y1": 0.67
+  },
+  "_camera": {
+   "lens": 35.0,
+   "z": 0.95,
+   "pitch": 4.6,
+   "dof": false
+  }
+ },
+ "check_s": 28.3,
+ "render_s": 28.4,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 27.5,
+  "colour": 5.9,
+  "light": 37.3,
+  "shape": 41.3,
+  "cell": [
+   0,
+   2
+  ],
+  "median_cell_score": 9.8,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0244_DfwcqYMC7xy.jpg"
+ },
+ "old_vs_reel": {
+  "score": 23.8,
+  "colour": 24.1,
+  "light": 17.7,
+  "shape": 30.4,
+  "cell": [
+   0,
+   0
+  ],
+  "median_cell_score": 22.3,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0244_DfwcqYMC7xy.jpg"
+ },
+ "vs_old_frame": {
+  "score": 18.0,
+  "colour": 11.6,
+  "light": 21.6,
+  "shape": 21.1,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/concept_frames/CON-0103.jpg"
+ },
+ "target_cell": null,
+ "checklist": [
+  {
+   "item": "Krishna commanding in the two-shot",
+   "src": "story_purpose",
+   "auto": "pass",
+   "why": "krishna 0.039"
+  },
+  {
+   "item": "Arjuna beside him",
+   "src": "original_shot_description",
+   "auto": "pass",
+   "why": "arjuna_fig 0.041"
+  },
+  {
+   "item": "Their chariot behind (backlit composition)",
+   "src": "story_purpose / required_assets",
+   "auto": "pass",
+   "why": "chariot 0.154"
+  },
+  {
+   "item": "Glowing divine halo behind Krishna",
+   "src": "lighting_plan",
+   "auto": "pass",
+   "why": "halo 0.050"
+  },
+  {
+   "item": "Ember overlays",
+   "src": "original_shot_description / required_assets",
+   "auto": "pass",
+   "why": "embers 0.004"
+  },
+  {
+   "item": "Slight low heroic angle, medium-wide",
+   "src": "camera_plan",
+   "auto": "pass",
+   "why": "camera z_max ok; camera pitch_min ok; camera lens_min ok; camera lens_max ok"
+  },
+  {
+   "item": "Strong dusk backlight and rim; fiery orange, deep indigo, luminous gold, Krishna-blue",
+   "src": "lighting_plan",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "Sacred urgency, painterly 2.5D illustration look",
+   "src": "vfx_requirements",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 6,
+ "auto_total": 6,
+ "sanity": {
+  "ok": true,
+  "flags": [],
+  "lum_mean": 0.397,
+  "lum_std": 0.265,
+  "edges": 0.133,
+  "subject_cover": 0.301,
+  "tagged_cover": 0.697
+ },
+ "gate": "pass",
+ "visual": {
+  "6": "partial: strong dusk backlight with gold rims, embers and a luminous gold halo; the sky reads fiery orange all over with no deep indigo, and Krishna-blue is lost in the backlight",
+  "7": "partial: Krishna in a raised-arms command pose with a divine halo beside Arjuna at the gilded chariot reads as urgency, painterly kuwahara look; the halo blooms over Krishna's face and Arjuna is a kit figure (one rig per scene)"
+ }
+}

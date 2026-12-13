@@ -1,0 +1,175 @@
+{
+ "concept_id": "REF-0065",
+ "title": "Unequal duel on the monitor: hero parries a vermilion rakshasa in slate fog",
+ "build_s": 0.7,
+ "coverage": {
+  "desk_frame": {
+   "frac": 0.6813,
+   "cx": 0.5,
+   "cy": 0.475,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.0,
+   "y1": 1.0
+  },
+  "ruins": {
+   "frac": 0.0848,
+   "cx": 0.455,
+   "cy": 0.53,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.395,
+   "y1": 0.712
+  },
+  "cyan_flash": {
+   "frac": 0.0148,
+   "cx": 0.41,
+   "cy": 0.451,
+   "x0": 0.313,
+   "x1": 0.508,
+   "y0": 0.382,
+   "y1": 0.555
+  },
+  "rakshasa": {
+   "frac": 0.0739,
+   "cx": 0.73,
+   "cy": 0.519,
+   "x0": 0.503,
+   "x1": 0.95,
+   "y0": 0.395,
+   "y1": 0.687
+  },
+  "embers": {
+   "frac": 0.001,
+   "cx": 0.236,
+   "cy": 0.529,
+   "x0": 0.0,
+   "x1": 0.48,
+   "y0": 0.398,
+   "y1": 0.693
+  },
+  "duelist": {
+   "frac": 0.016,
+   "cx": 0.255,
+   "cy": 0.635,
+   "x0": 0.162,
+   "x1": 0.402,
+   "y0": 0.483,
+   "y1": 0.712
+  },
+  "ground": {
+   "frac": 0.1034,
+   "cx": 0.463,
+   "cy": 0.623,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.511,
+   "y1": 0.712
+  },
+  "arjuna": {
+   "frac": 0.0
+  },
+  "_camera": {
+   "lens": 35.0,
+   "z": 2.1,
+   "pitch": 0.0,
+   "dof": false
+  }
+ },
+ "check_s": 25.2,
+ "render_s": 24.7,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 64.3,
+  "colour": 72.2,
+  "light": 80.1,
+  "shape": 36.5,
+  "cell": [
+   9,
+   4
+  ],
+  "median_cell_score": 62.1,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0065_DfmghWjSZzY.jpg"
+ },
+ "target_cell": [
+  7,
+  2
+ ],
+ "vs_target_cell": {
+  "score": 63.3,
+  "colour": 69.7,
+  "light": 85.1,
+  "shape": 30.4,
+  "cell": [
+   7,
+   2
+  ]
+ },
+ "checklist": [
+  {
+   "item": "Purple-lit desk frame around a widescreen monitor",
+   "src": "art_style",
+   "auto": "pass",
+   "why": "desk_frame 0.681"
+  },
+  {
+   "item": "Towering vermilion-armoured boss (rakshasa) with huge blade",
+   "src": "end_beats / palette",
+   "auto": "pass",
+   "why": "rakshasa 0.074"
+  },
+  {
+   "item": "Nimble duelist (Abhimanyu stand-in) parrying",
+   "src": "middle_beats / mahabharata_application",
+   "auto": "pass",
+   "why": "duelist 0.016"
+  },
+  {
+   "item": "Cyan parry impact flash / sword trail",
+   "src": "vfx_elements",
+   "auto": "pass",
+   "why": "cyan_flash 0.015"
+  },
+  {
+   "item": "Charcoal ruins in slate-blue fog",
+   "src": "atmosphere / palette",
+   "auto": "pass",
+   "why": "ruins 0.085"
+  },
+  {
+   "item": "Glowing orange battle embers",
+   "src": "vfx_elements",
+   "auto": "pass",
+   "why": "embers 0.001"
+  },
+  {
+   "item": "Slate-blue fog ambient vs bright cyan sparks and warm ember glow on red armour",
+   "src": "lighting",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "Steel-blue fog, charcoal ruins, electric cyan, vivid vermilion boss with orange embers; purple desk",
+   "src": "palette",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 6,
+ "auto_total": 6,
+ "sanity": {
+  "ok": true,
+  "flags": [],
+  "lum_mean": 0.377,
+  "lum_std": 0.252,
+  "edges": 0.143,
+  "subject_cover": 0.872,
+  "tagged_cover": 0.975
+ },
+ "gate": "pass",
+ "visual": {
+  "6": "pending",
+  "7": "pending"
+ }
+}

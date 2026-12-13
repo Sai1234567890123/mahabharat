@@ -1,0 +1,157 @@
+{
+ "concept_id": "CON-0033",
+ "title": "Forearm Energy-Gauntlet Framing",
+ "build_s": 0.8,
+ "coverage": {
+  "arjuna": {
+   "frac": 0.5542,
+   "cx": 0.456,
+   "cy": 0.557,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.0,
+   "y1": 1.0
+  },
+  "sparks": {
+   "frac": 0.143,
+   "cx": 0.513,
+   "cy": 0.572,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.0,
+   "y1": 0.944
+  },
+  "sky_bolt": {
+   "frac": 0.0026,
+   "cx": 0.22,
+   "cy": 0.442,
+   "x0": 0.154,
+   "x1": 0.282,
+   "y0": 0.223,
+   "y1": 0.626
+  },
+  "burst": {
+   "frac": 0.1966,
+   "cx": 0.676,
+   "cy": 0.569,
+   "x0": 0.502,
+   "x1": 0.918,
+   "y0": 0.223,
+   "y1": 1.0
+  },
+  "braces": {
+   "frac": 0.266,
+   "cx": 0.5,
+   "cy": 0.739,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.352,
+   "y1": 1.0
+  },
+  "ground": {
+   "frac": 0.0
+  },
+  "_camera": {
+   "lens": 85.0,
+   "z": 1.42,
+   "pitch": 6.5,
+   "dof": true
+  }
+ },
+ "check_s": 25.4,
+ "render_s": 29.5,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 45.9,
+  "colour": 43.3,
+  "light": 66.7,
+  "shape": 24.5,
+  "cell": [
+   1,
+   2
+  ],
+  "median_cell_score": 29.6,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0011_Demr62Ez2-b.jpg"
+ },
+ "old_vs_reel": {
+  "score": 44.8,
+  "colour": 55.2,
+  "light": 37.3,
+  "shape": 41.3,
+  "cell": [
+   0,
+   0
+  ],
+  "median_cell_score": 25.5,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0011_Demr62Ez2-b.jpg"
+ },
+ "vs_old_frame": {
+  "score": 23.9,
+  "colour": 31.5,
+  "light": 22.4,
+  "shape": 16.9,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/concept_frames/CON-0033.jpg"
+ },
+ "target_cell": null,
+ "checklist": [
+  {
+   "item": "Arjuna's lower face in a tight close-up at frame centre",
+   "src": "description",
+   "auto": "pass",
+   "why": "arjuna 0.554"
+  },
+  {
+   "item": "Raised wrists with glowing cyan bow-braces either side of the face",
+   "src": "description / assets",
+   "auto": "pass",
+   "why": "braces 0.266"
+  },
+  {
+   "item": "Jagged cyan wrist spark arcs",
+   "src": "assets (wrist spark particles) / style vfx_elements",
+   "auto": "pass",
+   "why": "sparks 0.143"
+  },
+  {
+   "item": "Warm orange fire burst in the night battle sky behind",
+   "src": "style lighting / palette",
+   "auto": "pass",
+   "why": "burst 0.197"
+  },
+  {
+   "item": "Locked 85 mm low-angle hero close-up",
+   "src": "camera_plan / style camera_angle",
+   "auto": "pass",
+   "why": "camera lens_min ok; camera pitch_min ok"
+  },
+  {
+   "item": "Cyan emissive wrist glow lighting the jawline over a night-blue ambient",
+   "src": "lighting_plan / style lighting",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "Navy-black, electric cyan, white-hot cores, orange-gold accents; crisp cel-shaded anime look",
+   "src": "palette / art_style",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 5,
+ "auto_total": 5,
+ "sanity": {
+  "ok": true,
+  "flags": [],
+  "lum_mean": 0.478,
+  "lum_std": 0.308,
+  "edges": 0.393,
+  "subject_cover": 1.16,
+  "tagged_cover": 1.162
+ },
+ "gate": "pass",
+ "visual": {
+  "5": "pass: navy-black night with the cyan wrist glows and sparks lighting his jaw and cheeks cyan-white from below, a warm orange burst behind one shoulder",
+  "6": "partial: navy-black, electric cyan, white-hot spark cores and orange-gold burst match and posterize + ink give a cel look, but the spark bolts are oversized and cluttered across the lower frame, the fists sit half out of frame at the edges and the face reads mouth-to-brow rather than strictly lower face"
+ }
+}

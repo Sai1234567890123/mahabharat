@@ -1,0 +1,151 @@
+{
+ "concept_id": "REF-0211",
+ "title": "Colossus in the storm vs the tiny golden archer",
+ "build_s": 0.9,
+ "coverage": {
+  "giant": {
+   "frac": 0.3053,
+   "cx": 0.54,
+   "cy": 0.477,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.166,
+   "y1": 0.715
+  },
+  "eyes": {
+   "frac": 0.0032,
+   "cx": 0.491,
+   "cy": 0.239,
+   "x0": 0.358,
+   "x1": 0.637,
+   "y0": 0.229,
+   "y1": 0.251
+  },
+  "bow": {
+   "frac": 0.0027,
+   "cx": 0.075,
+   "cy": 0.601,
+   "x0": 0.0,
+   "x1": 0.201,
+   "y0": 0.517,
+   "y1": 0.746
+  },
+  "karna": {
+   "frac": 0.0687,
+   "cx": 0.125,
+   "cy": 0.782,
+   "x0": 0.0,
+   "x1": 0.268,
+   "y0": 0.549,
+   "y1": 0.997
+  },
+  "clouds": {
+   "frac": 0.2712,
+   "cx": 0.555,
+   "cy": 0.839,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.564,
+   "y1": 1.0
+  },
+  "_camera": {
+   "lens": 24.0,
+   "z": 0.7,
+   "pitch": 23.6,
+   "dof": false
+  }
+ },
+ "check_s": 26.8,
+ "render_s": 26.7,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 45.5,
+  "colour": 49.7,
+  "light": 43.1,
+  "shape": 43.4,
+  "cell": [
+   8,
+   7
+  ],
+  "median_cell_score": 33.6,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0211_DemVNH_hWb1.jpg"
+ },
+ "target_cell": [
+  2,
+  4
+ ],
+ "vs_target_cell": {
+  "score": 33.1,
+  "colour": 49.3,
+  "light": 20.7,
+  "shape": 28.8,
+  "cell": [
+   2,
+   4
+  ]
+ },
+ "checklist": [
+  {
+   "item": "Colossal grimacing giant rising from the clouds",
+   "src": "start_beats / mahabharata_application",
+   "auto": "pass",
+   "why": "giant 0.305"
+  },
+  {
+   "item": "Glowing white eyes",
+   "src": "vfx_elements",
+   "auto": "pass",
+   "why": "eyes 0.003"
+  },
+  {
+   "item": "Tiny hero raising a luminous golden bow",
+   "src": "middle_beats",
+   "auto": "pass",
+   "why": "karna 0.069"
+  },
+  {
+   "item": "Golden bow energy",
+   "src": "vfx_elements / palette",
+   "auto": "fail",
+   "why": "bow covers 0.003 < 0.003"
+  },
+  {
+   "item": "Swirling charcoal / sepia / cream storm clouds",
+   "src": "vfx_elements / palette",
+   "auto": "pass",
+   "why": "clouds 0.271"
+  },
+  {
+   "item": "Dramatic upward low angle",
+   "src": "camera_angle",
+   "auto": "pass",
+   "why": "camera pitch_min ok"
+  },
+  {
+   "item": "Chiaroscuro: cold dark cloud shadow pierced by blazing gold bowlight",
+   "src": "lighting",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "Painterly brushwork; charcoal, sepia, cream, electric gold",
+   "src": "art_style / palette",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 5,
+ "auto_total": 6,
+ "sanity": {
+  "ok": true,
+  "flags": [],
+  "lum_mean": 0.151,
+  "lum_std": 0.2,
+  "edges": 0.042,
+  "subject_cover": 0.38,
+  "tagged_cover": 0.651
+ },
+ "gate": "fail",
+ "visual": {}
+}

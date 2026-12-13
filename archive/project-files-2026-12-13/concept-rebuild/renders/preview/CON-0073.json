@@ -1,0 +1,194 @@
+{
+ "concept_id": "CON-0073",
+ "title": "Symmetrical Sabha Fire-Altar Overhead",
+ "build_s": 0.6,
+ "coverage": {
+  "pillars": {
+   "frac": 0.5055,
+   "cx": 0.5,
+   "cy": 0.447,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.0,
+   "y1": 1.0
+  },
+  "floor": {
+   "frac": 0.3592,
+   "cx": 0.5,
+   "cy": 0.562,
+   "x0": 0.119,
+   "x1": 0.881,
+   "y0": 0.0,
+   "y1": 1.0
+  },
+  "court": {
+   "frac": 0.0388,
+   "cx": 0.5,
+   "cy": 0.499,
+   "x0": 0.342,
+   "x1": 0.658,
+   "y0": 0.0,
+   "y1": 0.933
+  },
+  "carpet": {
+   "frac": 0.0658,
+   "cx": 0.5,
+   "cy": 0.529,
+   "x0": 0.448,
+   "x1": 0.552,
+   "y0": 0.0,
+   "y1": 1.0
+  },
+  "embers": {
+   "frac": 0.0002,
+   "cx": 0.496,
+   "cy": 0.498,
+   "x0": 0.451,
+   "x1": 0.545,
+   "y0": 0.419,
+   "y1": 0.603
+  },
+  "altar": {
+   "frac": 0.0305,
+   "cx": 0.5,
+   "cy": 0.586,
+   "x0": 0.429,
+   "x1": 0.571,
+   "y0": 0.475,
+   "y1": 0.698
+  },
+  "torches": {
+   "frac": 0.0034,
+   "cx": 0.5,
+   "cy": 0.516,
+   "x0": 0.229,
+   "x1": 0.771,
+   "y0": 0.017,
+   "y1": 0.961
+  },
+  "glow": {
+   "frac": 0.0031,
+   "cx": 0.497,
+   "cy": 0.54,
+   "x0": 0.476,
+   "x1": 0.52,
+   "y0": 0.497,
+   "y1": 0.592
+  },
+  "_camera": {
+   "lens": 24.0,
+   "z": 22.0,
+   "pitch": -59.4,
+   "dof": false
+  }
+ },
+ "check_s": 0.3,
+ "render_s": 2.4,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 53.4,
+  "colour": 52.7,
+  "light": 80.4,
+  "shape": 22.9,
+  "cell": [
+   0,
+   0
+  ],
+  "median_cell_score": 24.4,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0025_DcqF1HuoVVK.jpg"
+ },
+ "old_vs_reel": {
+  "score": 44.6,
+  "colour": 53.2,
+  "light": 42.9,
+  "shape": 36.5,
+  "cell": [
+   0,
+   1
+  ],
+  "median_cell_score": 26.4,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0025_DcqF1HuoVVK.jpg"
+ },
+ "vs_old_frame": {
+  "score": 20.9,
+  "colour": 36.0,
+  "light": 11.1,
+  "shape": 14.7,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/concept_frames/CON-0073.jpg"
+ },
+ "target_cell": [
+  0,
+  0
+ ],
+ "vs_target_cell": {
+  "score": 53.4,
+  "colour": 52.7,
+  "light": 80.4,
+  "shape": 22.9,
+  "cell": [
+   0,
+   0
+  ]
+ },
+ "checklist": [
+  {
+   "item": "Crimson carpet bisecting the hall down the centre",
+   "src": "description",
+   "auto": "pass",
+   "why": "carpet 0.066"
+  },
+  {
+   "item": "Central fire altar with live flames",
+   "src": "description / assets",
+   "auto": "pass",
+   "why": "altar 0.030"
+  },
+  {
+   "item": "Seated court in symmetrical rows either side",
+   "src": "animation",
+   "auto": "pass",
+   "why": "court 0.039"
+  },
+  {
+   "item": "Pillared sabha aisles (Sabha kit)",
+   "src": "assets",
+   "auto": "pass",
+   "why": "pillars 0.505"
+  },
+  {
+   "item": "High ~60 degree overhead central crane",
+   "src": "camera",
+   "auto": "pass",
+   "why": "camera pitch_max ok; camera z_min ok"
+  },
+  {
+   "item": "Warm torch key pools vs deep indigo ambient aisles",
+   "src": "lighting",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "Fiery orange / crimson vs icy blue, deep black palette with embers",
+   "src": "style palette / vfx",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 5,
+ "auto_total": 5,
+ "sanity": {
+  "ok": true,
+  "flags": [],
+  "lum_mean": 0.092,
+  "lum_std": 0.172,
+  "edges": 0.069,
+  "subject_cover": 0.644,
+  "tagged_cover": 1.006
+ },
+ "gate": "pass",
+ "visual": {
+  "5": "partial: warm torch pools down both aisles and a hot altar centre; indigo reads on walls/floor but the torch glare is stronger than the text's deep indigo",
+  "6": "partial: crimson carpet, fire orange and indigo-black read; icy cyan only faint (spot from the far end), no lightning since the text is a still ritual"
+ }
+}

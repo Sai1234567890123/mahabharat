@@ -1,0 +1,154 @@
+{
+ "concept_id": "CON-0038",
+ "title": "Ink-Wash Parva Title Sequence",
+ "build_s": 0.1,
+ "coverage": {
+  "paper_layers": {
+   "frac": 0.7734,
+   "cx": 0.472,
+   "cy": 0.431,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.0,
+   "y1": 1.0
+  },
+  "vyasa": {
+   "frac": 0.0197,
+   "cx": 0.255,
+   "cy": 0.505,
+   "x0": 0.185,
+   "x1": 0.323,
+   "y0": 0.324,
+   "y1": 0.609
+  },
+  "aura": {
+   "frac": 0.0416,
+   "cx": 0.26,
+   "cy": 0.383,
+   "x0": 0.138,
+   "x1": 0.401,
+   "y0": 0.101,
+   "y1": 0.642
+  },
+  "vyasa_rock": {
+   "frac": 0.0407,
+   "cx": 0.256,
+   "cy": 0.702,
+   "x0": 0.135,
+   "x1": 0.376,
+   "y0": 0.598,
+   "y1": 0.81
+  },
+  "river": {
+   "frac": 0.135,
+   "cx": 0.738,
+   "cy": 0.84,
+   "x0": 0.329,
+   "x1": 1.0,
+   "y0": 0.648,
+   "y1": 1.0
+  },
+  "_camera": {
+   "lens": 50.0,
+   "z": 1.6,
+   "pitch": -1.9,
+   "dof": false
+  }
+ },
+ "check_s": 0.1,
+ "render_s": 1.9,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 55.3,
+  "colour": 56.4,
+  "light": 40.4,
+  "shape": 71.3,
+  "cell": [
+   1,
+   4
+  ],
+  "median_cell_score": 32.1,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0013_Df4IwpEiCe6.jpg"
+ },
+ "old_vs_reel": {
+  "score": 41.1,
+  "colour": 38.8,
+  "light": 30.6,
+  "shape": 56.0,
+  "cell": [
+   0,
+   7
+  ],
+  "median_cell_score": 32.2,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0013_Df4IwpEiCe6.jpg"
+ },
+ "vs_old_frame": {
+  "score": 36.5,
+  "colour": 44.3,
+  "light": 18.4,
+  "shape": 48.5,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/concept_frames/CON-0038.jpg"
+ },
+ "target_cell": null,
+ "checklist": [
+  {
+   "item": "Rishi Vyasa seated in blessing, left of centre",
+   "src": "description",
+   "auto": "pass",
+   "why": "vyasa 0.020"
+  },
+  {
+   "item": "Ganga river winding through the tableau",
+   "src": "description (Ganga's river blessing) / palette teal",
+   "auto": "pass",
+   "why": "river 0.135"
+  },
+  {
+   "item": "Layered parchment and ink-wash paper cut-out planes",
+   "src": "camera_plan (2.5D layered paper) / assets",
+   "auto": "pass",
+   "why": "paper_layers 0.773"
+  },
+  {
+   "item": "Warm golden aura brush strokes and blessing stream",
+   "src": "lighting_plan / style vfx_elements",
+   "auto": "pass",
+   "why": "aura 0.042"
+  },
+  {
+   "item": "Flat frontal 2.5D framing",
+   "src": "camera_plan / style camera_angle",
+   "auto": "pass",
+   "why": "camera lens_min ok; camera pitch_min ok; camera pitch_max ok"
+  },
+  {
+   "item": "Sandalwood parchment, antique gold, cream and teal process palette",
+   "src": "style palette",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "Serene ink-wash / gouache painterly title-card look",
+   "src": "art_style / vfx_requirements",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 5,
+ "auto_total": 5,
+ "sanity": {
+  "ok": true,
+  "flags": [],
+  "lum_mean": 0.622,
+  "lum_std": 0.089,
+  "edges": 0.181,
+  "subject_cover": 0.875,
+  "tagged_cover": 1.01
+ },
+ "gate": "pass",
+ "visual": {
+  "5": "pass: warm sandalwood parchment ground and hills, cream and gold aura rays, teal-green Ganga and ink-wash bands",
+  "6": "partial: layered paper cut-outs, ink outlines and kuwahara give a serene 2.5D title-card look, but the gold blessing streams render pale cream rather than glowing gold, the far ink-wash hills are flat beige, and Vyasa is a simple primitive figure (no sage rig)"
+ }
+}

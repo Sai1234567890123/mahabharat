@@ -1,0 +1,156 @@
+{
+ "concept_id": "REF-0036",
+ "title": "Violet Ring Slices the Bamboo Clearing",
+ "build_s": 6.4,
+ "coverage": {
+  "bamboo": {
+   "frac": 0.4172,
+   "cx": 0.486,
+   "cy": 0.261,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.0,
+   "y1": 0.627
+  },
+  "table": {
+   "frac": 0.2814,
+   "cx": 0.5,
+   "cy": 0.801,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.386,
+   "y1": 0.94
+  },
+  "arjuna": {
+   "frac": 0.0244,
+   "cx": 0.506,
+   "cy": 0.573,
+   "x0": 0.408,
+   "x1": 0.631,
+   "y0": 0.448,
+   "y1": 0.658
+  },
+  "ground": {
+   "frac": 0.1414,
+   "cx": 0.51,
+   "cy": 0.756,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.502,
+   "y1": 1.0
+  },
+  "ring": {
+   "frac": 0.1115,
+   "cx": 0.5,
+   "cy": 0.774,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.539,
+   "y1": 0.868
+  },
+  "smear": {
+   "frac": 0.0158,
+   "cx": 0.5,
+   "cy": 0.633,
+   "x0": 0.229,
+   "x1": 0.771,
+   "y0": 0.555,
+   "y1": 0.674
+  },
+  "_camera": {
+   "lens": 32.0,
+   "z": 1.3,
+   "pitch": -0.4,
+   "dof": false
+  }
+ },
+ "check_s": 26.8,
+ "render_s": 28.7,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 49.6,
+  "colour": 62.1,
+  "light": 67.0,
+  "shape": 14.7,
+  "cell": [
+   0,
+   2
+  ],
+  "median_cell_score": 30.4,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0036_DfuZDYEyvxv.jpg"
+ },
+ "target_cell": [
+  2,
+  4
+ ],
+ "vs_target_cell": {
+  "score": 29.9,
+  "colour": 54.1,
+  "light": 19.4,
+  "shape": 14.0,
+  "cell": [
+   2,
+   4
+  ]
+ },
+ "checklist": [
+  {
+   "item": "Hero calm at the centre of the clearing after the strike",
+   "src": "end_beats",
+   "auto": "pass",
+   "why": "arjuna 0.024"
+  },
+  {
+   "item": "Expanding violet shockwave ring around him",
+   "src": "vfx_elements / end_beats",
+   "auto": "pass",
+   "why": "ring 0.112"
+  },
+  {
+   "item": "Dense sunlit bamboo grove, some trunks sliced and falling",
+   "src": "blender_tasks / atmosphere",
+   "auto": "pass",
+   "why": "bamboo 0.417"
+  },
+  {
+   "item": "Rustic wooden table / hut set dressing",
+   "src": "art_style / start_beats",
+   "auto": "pass",
+   "why": "table 0.281"
+  },
+  {
+   "item": "Crescent blade smear",
+   "src": "vfx_elements",
+   "auto": "pass",
+   "why": "smear 0.016"
+  },
+  {
+   "item": "Eye-level table staging",
+   "src": "camera_angle",
+   "auto": "pass",
+   "why": "camera z_min ok; camera z_max ok"
+  },
+  {
+   "item": "Airy sage-green daylight, ochre wood, violet slash accent; clean 2D-stylised look",
+   "src": "lighting / palette / style",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 6,
+ "auto_total": 6,
+ "sanity": {
+  "ok": true,
+  "flags": [],
+  "lum_mean": 0.387,
+  "lum_std": 0.199,
+  "edges": 0.341,
+  "subject_cover": 0.85,
+  "tagged_cover": 0.992
+ },
+ "gate": "fail",
+ "visual": {
+  "6": "partial: sage-green bamboo light and ochre wood read, violet ring bright; cel look from posterize, not flat 2D"
+ }
+}

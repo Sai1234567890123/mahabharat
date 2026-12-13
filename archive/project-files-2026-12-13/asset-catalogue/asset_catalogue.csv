@@ -1,0 +1,107 @@
+scope,group,item,count,type,src,search,parvas
+shared,Terrain & ground,"Dust, dry earth, trampled grass, chariot-rut ground surfaces",60,surface,MS,"dry ground, cracked earth, trampled grass","6-9,1,3,5"
+shared,Terrain & ground,"Riverbank mud, sand, pebbles, wet stone",40,surface,MS,"riverbed, wet sand, mud","1,3,9,12,13"
+shared,Terrain & ground,"Forest floor, leaf litter, moss, roots",45,surface,MS,"forest floor, leaves, moss","1,3,4,15"
+shared,Terrain & ground,"Himalayan rock, snow, scree, cliff faces",60,scan,MS,"cliff, granite, snow, scree","3,17,18"
+shared,Rocks,"Boulders, rock formations, river stones",180,scan,MS,"boulder, rock formation, Indian rock",all
+shared,Flora,"Banyan / ficus, peepal, mango, sal, neem-like broadleaf trees",60,plant,MS,"ficus, tropical tree, broadleaf",all
+shared,Flora,"Palms (palmyra for Bhishma's standard), bamboo, plantain",30,plant,MS,"palm, bamboo, banana","1,3,6"
+shared,Flora,"Lotus, lilies, reeds, kusa grass, ferns, shrubs",120,plant,MS,"water lily, reeds, grass, fern, shrub",all
+shared,Flora,"Flowers and garland flowers (marigold, jasmine, ashoka)",60,plant,MS,"flower, marigold, jasmine","1,2,5,12,13"
+shared,Flora,Hero trees and giant forests (cloud only),40,plant,MP,megaplants broadleaf,"1,3,8"
+shared,Architecture,"Sandstone, marble, laterite blocks, carved plinths, steps",220,scan,MS,"stone stairs, carved stone, temple ruin, sandstone wall","1,2,3,5,12,13,14"
+shared,Architecture,"Marble, sandstone, gold-leaf, malachite, plaster, painted stucco",140,surface,ACG,"marble, sandstone, gold, plaster","1,2,5,14,15"
+shared,Architecture,"Wooden beams, thatch, mud walls, bamboo huts (hermitages, villages)",90,scan,MS,"thatch roof, wooden hut, mud wall","1,3,4,12,15"
+shared,Architecture,Ancient Indian heritage scans for reference and kitbash,80,scan,SK,"Indian temple, Hampi, Konark wheel, stepwell","1,2,5,14"
+shared,Props,"Clay pots, water jars, kamandalu, brass vessels, baskets",120,scan,MS,"clay pot, jar, basket, brass",all
+shared,Props,"Wooden furniture: low thrones, stools, beds, chests, lamps",90,scan,PH,"wooden chest, stool, oil lamp","1,2,4,5,12"
+shared,Props,"Fire altars, sacrificial ladles, firewood, kusa mats",40,scan,MS,"firewood, campfire, burnt logs","1,2,12,13,14"
+shared,Props,"Cloth, rugs, cushions, banners (fabric surfaces)",80,surface,ACG,"fabric, silk, carpet",all
+shared,Props,"Museum scans: bronzes, ornaments, conch shells, vessels (reference)",60,scan,SI,"India, conch, bronze, ornament",all
+shared,War,"Kit chariot parts, wheels, harness, poles, yokes",0,own,OWN,(built: chariot_v1),4-9
+shared,War,"Weapons: bows, arrows, quivers, maces, swords, shields, spears, discus",60,own,OWN,(our designs; Megascans metals for surfaces),"1,3,4,5-10"
+shared,War,"Metal surfaces: bronze, gold, iron, rusted iron, leather",60,surface,MS,"bronze, gold, leather, rusted metal",4-10
+shared,War,"Battle debris: broken wheels, shafts, scattered arrows, burnt wood",50,scan,MS,"debris, broken wood, burnt wood",6-11
+shared,Creatures,"Horse, elephant, deer, cow, bull, dog, monkey, snake, birds (base meshes)",40,lowpoly,QK,animal pack,all
+shared,Creatures,"Hero animals rigged (horse, elephant): build on our rigs",4,own,OWN,(Karna's 4 horses exist),4-9
+shared,Characters,Crowd body bases and clothing variations,60,own,OWN,(MetaHuman bases + our costumes),all
+shared,Animation,"Mocap clips: walk, run, fight, fall, sit, bow, pray, mourn",900,anim,MX,Mixamo + Game Animation Sample,all
+shared,Animation,"Game Animation Sample (Epic), locomotion set",1,kit,FAB,Game Animation Sample,all
+shared,Sky & light,"HDRI skies: dawn, dusk, overcast, night, storm, desert sun",120,hdri,PH,"HDRI sunrise, overcast, night",all
+shared,FX,"Smoke, dust, fire, explosion volumes",30,vdb,JG,free VDB,"1,3,6-10,16"
+shared,FX,"Niagara fire, embers, dust, rain packs",15,kit,FAB,free Niagara fire,"1,6-10"
+shared,FX,"Decals: blood, scorch, footprints, wheel ruts, leaves, cracks",120,decal,MS,"decal blood, scorch, footprint","6-11,16"
+shared,Audio,"Battle, horses, elephants, conches, drums, forest, river, fire, crowds",1500,sound,FS,"CC0 battle, horse, conch",all
+P01,1. Adi,Vyasa's cave hermitage on a river (Ganesha scene),25,scan,MS,,1
+P01,1. Adi,Naimisha forest sacrifice ground,15,scan,MS,,1
+P01,1. Adi,Ganga riverbank and Shantanu's hunting forest,20,plant,MS,,1
+P01,1. Adi,"Hastinapura palace (white marble) kit, exists in part",40,own,OWN,,1
+P01,1. Adi,"Tournament arena, stands, targets, the wooden bird",20,own,OWN,,1
+P01,1. Adi,"Varanavata house of lac, tunnel, fire",25,scan,MS,,1
+P01,1. Adi,"Hidimba's and Vaka's forests, cave",20,scan,MS,,1
+P01,1. Adi,"Drupada's swayamvara hall, revolving fish target, bow",25,own,OWN,,1
+P01,1. Adi,"Khandava forest burning (trees, fire, smoke)",30,plant,MP,,1
+P01,1. Adi,"Snakes, nagas, Garuda for Astika frame",8,own,OWN,,1
+P02,2. Sabha,"Maya Sabha: green malachite pillars, crystal water floor, gold capitals",45,own,OWN,,2
+P02,2. Sabha,Water-mirror pool and illusion floors,15,surface,ACG,,2
+P02,2. Sabha,"Dice hall: dice, board, cushions, courtiers' seats",20,own,OWN,,2
+P02,2. Sabha,"Rajasuya sacrifice ground, gifts, tribute props",30,scan,MS,,2
+P02,2. Sabha,Jarasandha's wrestling ground (Girivraja hills),15,scan,MS,,2
+P02,2. Sabha,Indraprastha city kit (exists in part),30,own,OWN,,2
+P03,3. Vana,"Kamyaka and Dvaita forests, forest huts",40,plant,MS,,3
+P03,3. Vana,"Himalayan peaks, Gandhamadana, Badari hermitage",40,scan,MS,,3
+P03,3. Vana,Saugandhika lotus lake,15,plant,MS,,3
+P03,3. Vana,"Kirata hunter's mountain, boar",10,scan,MS,,3
+P03,3. Vana,"Nala-Damayanti: Vidarbha palace, swans, forest, chariot race",35,scan,MS,,3
+P03,3. Vana,"Savitri: forest at dusk, Yama's noose, buffalo",15,own,OWN,,3
+P03,3. Vana,Yaksha's lake and crane,10,plant,MS,,3
+P03,3. Vana,Tirtha pilgrimage river ghats,30,scan,MS,,3
+P03,3. Vana,Indra's heaven (Amaravati) for Arjuna's visit,25,own,OWN,,3
+P04,4. Virata,"Virata's palace, kitchen (Bhima), dance hall (Kichaka)",40,scan,MS,,4
+P04,4. Virata,"Shami tree with hidden weapons, cremation-ground feel",10,plant,MS,,4
+P04,4. Virata,Cattle herds and pasture (cattle raid),15,lowpoly,QK,,4
+P04,4. Virata,"Uttara's chariot, Brihannala costume",8,own,OWN,,4
+P05,5. Udyoga,Dhritarashtra's court and assembly for Krishna's embassy,30,own,OWN,,5
+P05,5. Udyoga,Vishvarupa effect elements,10,own,OWN,,5
+P05,5. Udyoga,"Upaplavya camp, army mustering, war camp tents",40,scan,MS,,5
+P05,5. Udyoga,Riverside where Kunti meets Karna,15,scan,MS,,5
+P06,6. Bhishma,Kurukshetra plain kit (exists: kurukshetra/),30,own,OWN,,6
+P06,6. Bhishma,"Army formations (instanced crowds), standards, umbrellas",40,own,OWN,,6
+P06,6. Bhishma,"Bhishma's bed of arrows, Arjuna's arrow-spring",10,own,OWN,,6
+P06,6. Bhishma,Conches (6 named),6,own,OWN,,6
+P07,7. Drona,Chakravyuha formation layout,10,own,OWN,,7
+P07,7. Drona,"Night battle torches, lamps on elephants",20,kit,FAB,,7
+P07,7. Drona,Ghatotkacha (rakshasa) and his chariot,6,own,OWN,,7
+P07,7. Drona,Sunset sky set for Jayadratha,10,hdri,PH,,7
+P08,8. Karna,"Karna's chariot, Shalya, horses (exists)",0,own,OWN,,8
+P08,8. Karna,"Sinking wheel mud, Karna's fall",10,surface,MS,,8
+P08,8. Karna,"Elephant-rope standard, Hanuman standard (exist)",0,own,OWN,,8
+P09,9. Shalya,"Dvaipayana lake, Duryodhana hiding in the water",20,scan,MS,,9
+P09,9. Shalya,"Samantapanchaka duel ground, Sarasvati tirthas",25,scan,MS,,9
+P09,9. Shalya,Maces (Bhima's and Duryodhana's),2,own,OWN,,9
+P10,10. Sauptika,"Pandava camp at night, tents, sleeping warriors",30,scan,MS,,10
+P10,10. Sauptika,Banyan tree with owl and crows (Ashvatthama's omen),8,plant,MS,,10
+P10,10. Sauptika,"Fire, smoke, Shiva-gate figure",10,own,OWN,,10
+P10,10. Sauptika,Brahmashira weapon FX,5,own,OWN,,10
+P11,11. Stri,"Field of the dead: bodies, vultures, jackals, broken arms",60,scan,MS,,11
+P11,11. Stri,Funeral pyres on the Ganga,20,scan,MS,,11
+P11,11. Stri,Mourning costumes (white),10,own,OWN,,11
+P12,12. Shanti,"Arrow-bed camp by the Oghavati river, sages gathered",20,scan,MS,,12
+P12,12. Shanti,Story vignettes as painted cards (didactic tales),40,own,OWN,,12
+P12,12. Shanti,"Yudhishthira's coronation, Hastinapura re-entry",20,own,OWN,,12
+P13,13. Anushasana,"Cow-gift and charity props (cows, gold, sesame)",20,scan,MS,,13
+P13,13. Anushasana,Story vignettes as painted cards,40,own,OWN,,13
+P13,13. Anushasana,"Bhishma's departure, Ganga's lament",10,scan,MS,,13
+P14,14. Aswamedhika,"Sacrificial horse, its wandering route, Manipura city (Babhruvahana)",30,own,OWN,,14
+P14,14. Aswamedhika,"Ashvamedha altar, yupa posts, gold treasure from the Himalaya",30,scan,MS,,14
+P14,14. Aswamedhika,Anugita: Krishna and Arjuna in the Maya hall,10,own,OWN,,14
+P15,15. Asramavasika,"Forest hermitage, the fire that kills them",30,plant,MS,,15
+P15,15. Asramavasika,Vyasa raises the dead warriors from the Ganga (night),15,own,OWN,,15
+P16,16. Mausala,Dwaraka city kit (exists in part),30,own,OWN,,16
+P16,16. Mausala,"Prabhasa shore, eraka reeds that become clubs",20,plant,MS,,16
+P16,16. Mausala,"Krishna under the tree, the hunter Jara",8,own,OWN,,16
+P16,16. Mausala,Dwaraka sinking into the sea (water FX),15,kit,FAB,,16
+P17,17. Mahaprasthanika,"Snow Himalaya trail, the dog",30,scan,MS,,17
+P17,17. Mahaprasthanika,Mount Meru approach,10,own,OWN,,17
+P18,18. Svargarohana,Indra's heaven (reuse Vana set) and the illusory hell,25,own,OWN,,18
+P18,18. Svargarohana,"Celestial river, divine chariot",10,own,OWN,,18

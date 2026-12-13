@@ -1,0 +1,199 @@
+{
+ "concept_id": "CON-0043",
+ "title": "Colossal Temple-Bell Archway Fly-Through",
+ "build_s": 0.3,
+ "coverage": {
+  "mandapa": {
+   "frac": 0.5056,
+   "cx": 0.456,
+   "cy": 0.563,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.0,
+   "y1": 1.0
+  },
+  "bell": {
+   "frac": 0.1107,
+   "cx": 0.599,
+   "cy": 0.151,
+   "x0": 0.389,
+   "x1": 0.812,
+   "y0": 0.0,
+   "y1": 0.313
+  },
+  "lightning": {
+   "frac": 0.0001,
+   "cx": 0.263,
+   "cy": 0.043,
+   "x0": 0.26,
+   "x1": 0.266,
+   "y0": 0.034,
+   "y1": 0.05
+  },
+  "valley": {
+   "frac": 0.3308,
+   "cx": 0.532,
+   "cy": 0.548,
+   "x0": 0.26,
+   "x1": 0.831,
+   "y0": 0.067,
+   "y1": 0.888
+  },
+  "hanuman": {
+   "frac": 0.019,
+   "cx": 0.588,
+   "cy": 0.766,
+   "x0": 0.52,
+   "x1": 0.661,
+   "y0": 0.464,
+   "y1": 0.894
+  },
+  "clouds": {
+   "frac": 0.0374,
+   "cx": 0.212,
+   "cy": 0.087,
+   "x0": 0.088,
+   "x1": 0.326,
+   "y0": 0.0,
+   "y1": 0.184
+  },
+  "streaks": {
+   "frac": 0.0012,
+   "cx": 0.582,
+   "cy": 0.344,
+   "x0": 0.326,
+   "x1": 0.9,
+   "y0": 0.0,
+   "y1": 0.989
+  },
+  "beam": {
+   "frac": 0.0506,
+   "cx": 0.56,
+   "cy": 0.404,
+   "x0": 0.467,
+   "x1": 0.639,
+   "y0": 0.0,
+   "y1": 0.665
+  },
+  "waterfall": {
+   "frac": 0.0618,
+   "cx": 0.415,
+   "cy": 0.526,
+   "x0": 0.251,
+   "x1": 0.592,
+   "y0": 0.028,
+   "y1": 0.788
+  },
+  "ground": {
+   "frac": 0.0
+  },
+  "_camera": {
+   "lens": 24.0,
+   "z": 6.8,
+   "pitch": -1.7,
+   "dof": false
+  }
+ },
+ "check_s": 0.2,
+ "render_s": 2.2,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 53.1,
+  "colour": 68.9,
+  "light": 68.6,
+  "shape": 16.7,
+  "cell": [
+   3,
+   1
+  ],
+  "median_cell_score": 29.7,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0015_DgCYyshPE7v.jpg"
+ },
+ "old_vs_reel": {
+  "score": 47.9,
+  "colour": 49.5,
+  "light": 34.2,
+  "shape": 61.8,
+  "cell": [
+   9,
+   6
+  ],
+  "median_cell_score": 22.5,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0015_DgCYyshPE7v.jpg"
+ },
+ "vs_old_frame": {
+  "score": 12.4,
+  "colour": 32.5,
+  "light": 0.0,
+  "shape": 3.2,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/concept_frames/CON-0043.jpg"
+ },
+ "target_cell": null,
+ "checklist": [
+  {
+   "item": "Giant carved bronze temple bell hanging overhead",
+   "src": "description / assets (giant bronze bell)",
+   "auto": "pass",
+   "why": "bell 0.111"
+  },
+  {
+   "item": "Dark stone mandapa portal framing the shot",
+   "src": "description / lighting_plan / assets (mandapa arch kit)",
+   "auto": "pass",
+   "why": "mandapa 0.506"
+  },
+  {
+   "item": "Hanuman in horizontal flight under the bell, gripping a golden gada",
+   "src": "animation_requirements / hero_focus",
+   "auto": "pass",
+   "why": "hanuman 0.019"
+  },
+  {
+   "item": "Distant waterfalls framed by the portal",
+   "src": "description / assets (waterfall terrain)",
+   "auto": "pass",
+   "why": "waterfall 0.062"
+  },
+  {
+   "item": "Bright misty jungle valley beyond",
+   "src": "lighting_plan / palette",
+   "auto": "pass",
+   "why": "valley 0.331"
+  },
+  {
+   "item": "24 mm forward fly-through rail behind the hero",
+   "src": "camera_plan",
+   "auto": "pass",
+   "why": "camera lens_max ok"
+  },
+  {
+   "item": "Dark archway foreground against a bright misty valley; slate, jungle green, gold, white spray",
+   "src": "lighting_plan / palette",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "Exhilarating speed and monumental temple scale",
+   "src": "story_purpose / shot_scale",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 6,
+ "auto_total": 6,
+ "sanity": {
+  "ok": true,
+  "flags": [],
+  "lum_mean": 0.18,
+  "lum_std": 0.214,
+  "edges": 0.096,
+  "subject_cover": 1.018,
+  "tagged_cover": 1.117
+ },
+ "gate": "pass",
+ "visual": {
+  "6": "pass: near-black pillars and bronze bell frame a pale misty green valley; slate sky, gold beam and white falls read, no fire or lightning",
+  "7": "partial: bell and portal feel monumental, but the primitive Hanuman sits low-right and the falls are flat bars, so speed reads weakly"
+ }
+}

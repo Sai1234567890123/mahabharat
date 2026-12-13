@@ -1,0 +1,154 @@
+{
+ "concept_id": "REF-0032",
+ "title": "Hastinapura Courtyard Colonnade with Patrolling Guards",
+ "build_s": 0.8,
+ "coverage": {
+  "colonnade": {
+   "frac": 0.3602,
+   "cx": 0.46,
+   "cy": 0.328,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.0,
+   "y1": 0.712
+  },
+  "banners": {
+   "frac": 0.1072,
+   "cx": 0.755,
+   "cy": 0.655,
+   "x0": 0.291,
+   "x1": 1.0,
+   "y0": 0.332,
+   "y1": 0.922
+  },
+  "lions": {
+   "frac": 0.0401,
+   "cx": 0.555,
+   "cy": 0.531,
+   "x0": 0.235,
+   "x1": 0.916,
+   "y0": 0.445,
+   "y1": 0.614
+  },
+  "guards": {
+   "frac": 0.0037,
+   "cx": 0.58,
+   "cy": 0.532,
+   "x0": 0.285,
+   "x1": 0.732,
+   "y0": 0.473,
+   "y1": 0.567
+  },
+  "warrior": {
+   "frac": 0.0117,
+   "cx": 0.769,
+   "cy": 0.8,
+   "x0": 0.721,
+   "x1": 0.816,
+   "y0": 0.702,
+   "y1": 0.893
+  },
+  "_camera": {
+   "lens": 24.0,
+   "z": 4.5,
+   "pitch": -5.5,
+   "dof": false
+  }
+ },
+ "check_s": 24.6,
+ "render_s": 27.9,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 30.9,
+  "colour": 60.3,
+  "light": 21.2,
+  "shape": 8.0,
+  "cell": [
+   0,
+   4
+  ],
+  "median_cell_score": 28.5,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0032_DcwcsI5zcYU.jpg"
+ },
+ "target_cell": [
+  4,
+  5
+ ],
+ "vs_target_cell": {
+  "score": 28.6,
+  "colour": 61.4,
+  "light": 20.2,
+  "shape": 0.0,
+  "cell": [
+   4,
+   5
+  ]
+ },
+ "checklist": [
+  {
+   "item": "Sandstone colonnade with arches receding diagonally",
+   "src": "middle/end beats / blender_tasks",
+   "auto": "pass",
+   "why": "colonnade 0.360"
+  },
+  {
+   "item": "Foreground armoured warrior anchor",
+   "src": "start beats / shot_scale",
+   "auto": "pass",
+   "why": "warrior 0.012"
+  },
+  {
+   "item": "Patrolling guards along the walkway",
+   "src": "middle beats / blender_tasks",
+   "auto": "pass",
+   "why": "guards 0.004"
+  },
+  {
+   "item": "Gilded lion statues",
+   "src": "start beats / blender_tasks",
+   "auto": "pass",
+   "why": "lions 0.040"
+  },
+  {
+   "item": "Crimson and ivory banners",
+   "src": "start beats / palette",
+   "auto": "pass",
+   "why": "banners 0.107"
+  },
+  {
+   "item": "Elevated three-quarter angle looking down the colonnade",
+   "src": "camera_angle",
+   "auto": "pass",
+   "why": "camera z_min ok; camera pitch_max ok"
+  },
+  {
+   "item": "Warm directional afternoon sun, crisp colonnade shadows, dust shafts",
+   "src": "lighting / vfx",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "Palette sandstone ochre, crimson/ivory, bronze-gold, cool slate shadow",
+   "src": "palette",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 6,
+ "auto_total": 6,
+ "sanity": {
+  "ok": true,
+  "flags": [],
+  "lum_mean": 0.41,
+  "lum_std": 0.196,
+  "edges": 0.183,
+  "subject_cover": 0.523,
+  "tagged_cover": 0.523
+ },
+ "gate": "fail",
+ "visual": {
+  "6": "partial: warm afternoon sun with crisp pillar shadows and dust motes; no visible dust shafts, foreground warrior smaller than the reel's anchor",
+  "7": "partial: sandstone ochre, crimson runner and red-ivory banners, gilt lions; sky pale, cool slate shadows weak. Reel sheet is rotated 90 deg so cell scores are rough"
+ }
+}

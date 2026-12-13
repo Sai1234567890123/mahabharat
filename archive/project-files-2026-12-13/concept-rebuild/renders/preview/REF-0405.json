@@ -1,0 +1,156 @@
+{
+ "concept_id": "REF-0405",
+ "title": "Karna Rises as King of Anga in the Golden Hall",
+ "build_s": 0.4,
+ "coverage": {
+  "backdrop_matte": {
+   "frac": 0.5406,
+   "cx": 0.5,
+   "cy": 0.27,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.0,
+   "y1": 0.539
+  },
+  "pillars": {
+   "frac": 0.0174,
+   "cx": 0.5,
+   "cy": 0.603,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.542,
+   "y1": 0.693
+  },
+  "palace": {
+   "frac": 0.4378,
+   "cx": 0.5,
+   "cy": 0.78,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.542,
+   "y1": 1.0
+  },
+  "throne": {
+   "frac": 0.0031,
+   "cx": 0.5,
+   "cy": 0.556,
+   "x0": 0.425,
+   "x1": 0.575,
+   "y0": 0.542,
+   "y1": 0.567
+  },
+  "karna": {
+   "frac": 0.001,
+   "cx": 0.5,
+   "cy": 0.553,
+   "x0": 0.475,
+   "x1": 0.525,
+   "y0": 0.542,
+   "y1": 0.567
+  },
+  "rays": {
+   "frac": 0.2585,
+   "cx": 0.495,
+   "cy": 0.343,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.0,
+   "y1": 0.712
+  },
+  "_camera": {
+   "lens": 24.0,
+   "z": 1.0,
+   "pitch": 7.9,
+   "dof": false
+  }
+ },
+ "check_s": 26.7,
+ "render_s": 26.9,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 56.0,
+  "colour": 49.8,
+  "light": 80.9,
+  "shape": 34.2,
+  "cell": [
+   8,
+   3
+  ],
+  "median_cell_score": 20.2,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/TRIAGE_DcBmeJ1MF5r_DcBmeJ1MF5r.jpg"
+ },
+ "target_cell": [
+  9,
+  5
+ ],
+ "vs_target_cell": {
+  "score": 52.8,
+  "colour": 52.2,
+  "light": 78.2,
+  "shape": 23.9,
+  "cell": [
+   9,
+   5
+  ]
+ },
+ "checklist": [
+  {
+   "item": "Gold-clad king rising before the throne",
+   "src": "end_beats",
+   "auto": "fail",
+   "why": "karna covers 0.001 < 0.01"
+  },
+  {
+   "item": "Diagonal golden god-rays",
+   "src": "vfx_elements / lighting",
+   "auto": "pass",
+   "why": "rays 0.259"
+  },
+  {
+   "item": "Dark pillars rim-lit around him",
+   "src": "lighting",
+   "auto": "fail",
+   "why": "pillars covers 0.017 < 0.03"
+  },
+  {
+   "item": "Terraced terracotta / cream marble palace",
+   "src": "palette / middle_beats",
+   "auto": "pass",
+   "why": "palace 0.438"
+  },
+  {
+   "item": "Throne",
+   "src": "end_beats",
+   "auto": "pass",
+   "why": "throne 0.003"
+  },
+  {
+   "item": "Slight low-angle heroic push-in",
+   "src": "camera_angle",
+   "auto": "pass",
+   "why": "camera pitch_min ok"
+  },
+  {
+   "item": "Golden-hour god-rays in haze; terracotta, sienna, cream marble, antique gold, espresso shadows; painterly",
+   "src": "lighting / palette",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 4,
+ "auto_total": 6,
+ "sanity": {
+  "ok": true,
+  "flags": [],
+  "lum_mean": 0.314,
+  "lum_std": 0.349,
+  "edges": 0.027,
+  "subject_cover": 0.459,
+  "tagged_cover": 1.258
+ },
+ "gate": "fail",
+ "visual": {
+  "6": "pending"
+ }
+}

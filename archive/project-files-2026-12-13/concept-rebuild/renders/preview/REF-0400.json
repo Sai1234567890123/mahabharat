@@ -1,0 +1,150 @@
+{
+ "concept_id": "REF-0400",
+ "title": "Krishna Smiles in the Bright Hastinapura Court",
+ "build_s": 0.4,
+ "coverage": {
+  "backdrop_matte": {
+   "frac": 0.7906,
+   "cx": 0.5,
+   "cy": 0.543,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.0,
+   "y1": 1.0
+  },
+  "drapes": {
+   "frac": 0.1203,
+   "cx": 0.434,
+   "cy": 0.332,
+   "x0": 0.028,
+   "x1": 0.899,
+   "y0": 0.235,
+   "y1": 0.442
+  },
+  "pillars": {
+   "frac": 0.0217,
+   "cx": 0.951,
+   "cy": 0.34,
+   "x0": 0.888,
+   "x1": 1.0,
+   "y0": 0.235,
+   "y1": 0.442
+  },
+  "krishna": {
+   "frac": 0.0257,
+   "cx": 0.513,
+   "cy": 0.369,
+   "x0": 0.413,
+   "x1": 0.62,
+   "y0": 0.282,
+   "y1": 0.442
+  },
+  "prince": {
+   "frac": 0.0028,
+   "cx": 0.146,
+   "cy": 0.429,
+   "x0": 0.095,
+   "x1": 0.196,
+   "y0": 0.414,
+   "y1": 0.442
+  },
+  "_camera": {
+   "lens": 30.0,
+   "z": 1.35,
+   "pitch": -1.5,
+   "dof": false
+  }
+ },
+ "check_s": 27.7,
+ "render_s": 27.5,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 58.5,
+  "colour": 45.0,
+  "light": 63.8,
+  "shape": 68.1,
+  "cell": [
+   3,
+   3
+  ],
+  "median_cell_score": 46.5,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/TRIAGE_DAYWIZUyxCi_DAYWIZUyxCi.jpg"
+ },
+ "target_cell": [
+  4,
+  4
+ ],
+ "vs_target_cell": {
+  "score": 46.5,
+  "colour": 42.9,
+  "light": 38.4,
+  "shape": 60.0,
+  "cell": [
+   4,
+   4
+  ]
+ },
+ "checklist": [
+  {
+   "item": "Crowned Krishna, chest-up portrait",
+   "src": "middle_beats",
+   "auto": "fail",
+   "why": "krishna covers 0.026 < 0.06"
+  },
+  {
+   "item": "Pink / saffron court drapes",
+   "src": "middle_beats / palette",
+   "auto": "pass",
+   "why": "drapes 0.120"
+  },
+  {
+   "item": "Gold court pillars",
+   "src": "palette",
+   "auto": "pass",
+   "why": "pillars 0.022"
+  },
+  {
+   "item": "Young prince beside him (primitive)",
+   "src": "middle_beats",
+   "auto": "fail",
+   "why": "prince covers 0.003 < 0.005"
+  },
+  {
+   "item": "Stark white letterbox borders",
+   "src": "palette",
+   "auto": "pass",
+   "why": "backdrop_matte 0.791"
+  },
+  {
+   "item": "Eye-level portrait framing",
+   "src": "camera_angle",
+   "auto": "pass",
+   "why": "camera pitch_min ok; camera pitch_max ok"
+  },
+  {
+   "item": "High-key saturated TV studio light; gold, vermilion, teal, pink",
+   "src": "lighting / palette",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 4,
+ "auto_total": 6,
+ "sanity": {
+  "ok": false,
+  "flags": [
+   "blown-out white frame",
+   "white void floor in the lower third"
+  ],
+  "lum_mean": 0.943,
+  "lum_std": 0.091,
+  "edges": 0.035,
+  "subject_cover": 0.171,
+  "tagged_cover": 0.961
+ },
+ "gate": "fail",
+ "visual": {
+  "6": "pending"
+ }
+}

@@ -1,0 +1,163 @@
+{
+ "concept_id": "CON-0335",
+ "title": "Sunlit overgrown stone arches (forest ruins nave)",
+ "build_s": 1.0,
+ "coverage": {
+  "arches": {
+   "frac": 0.7854,
+   "cx": 0.493,
+   "cy": 0.441,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.0,
+   "y1": 0.994
+  },
+  "foliage": {
+   "frac": 0.013,
+   "cx": 0.517,
+   "cy": 0.412,
+   "x0": 0.141,
+   "x1": 0.84,
+   "y0": 0.0,
+   "y1": 0.933
+  },
+  "sky": {
+   "frac": 0.0489,
+   "cx": 0.498,
+   "cy": 0.215,
+   "x0": 0.376,
+   "x1": 0.624,
+   "y0": 0.0,
+   "y1": 0.715
+  },
+  "motes": {
+   "frac": 0.0035,
+   "cx": 0.499,
+   "cy": 0.638,
+   "x0": 0.348,
+   "x1": 0.63,
+   "y0": 0.358,
+   "y1": 0.844
+  },
+  "arjuna": {
+   "frac": 0.0013,
+   "cx": 0.5,
+   "cy": 0.741,
+   "x0": 0.492,
+   "x1": 0.508,
+   "y0": 0.698,
+   "y1": 0.788
+  },
+  "ground": {
+   "frac": 0.1478,
+   "cx": 0.536,
+   "cy": 0.911,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.721,
+   "y1": 1.0
+  },
+  "_camera": {
+   "lens": 20.0,
+   "z": 1.6,
+   "pitch": 11.6,
+   "dof": false
+  }
+ },
+ "check_s": 27.0,
+ "render_s": 28.9,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 45.1,
+  "colour": 59.6,
+  "light": 45.0,
+  "shape": 28.5,
+  "cell": [
+   7,
+   0
+  ],
+  "median_cell_score": 31.8,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0131_DgK59JFKVnq.jpg"
+ },
+ "old_vs_reel": {
+  "score": 68.9,
+  "colour": 51.0,
+  "light": 81.8,
+  "shape": 74.6,
+  "cell": [
+   4,
+   9
+  ],
+  "median_cell_score": 42.2,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0131_DgK59JFKVnq.jpg"
+ },
+ "vs_old_frame": {
+  "score": 40.5,
+  "colour": 49.1,
+  "light": 36.3,
+  "shape": 35.2,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/concept_frames/CON-0335.jpg"
+ },
+ "target_cell": [
+  0,
+  4
+ ],
+ "vs_target_cell": {
+  "score": 37.5,
+  "colour": 51.9,
+  "light": 44.0,
+  "shape": 13.0,
+  "cell": [
+   0,
+   4
+  ]
+ },
+ "checklist": [
+  {
+   "item": "Receding nave of tall two-tier stone arches, symmetrical",
+   "src": "description / camera",
+   "auto": "pass",
+   "why": "arches 0.785"
+  },
+  {
+   "item": "Overgrown vines, moss and ferns on the ruins",
+   "src": "description",
+   "auto": "fail",
+   "why": "foliage covers 0.013 < 0.04"
+  },
+  {
+   "item": "Open crisp blue sky above / beyond",
+   "src": "palette",
+   "auto": "pass",
+   "why": "sky 0.049"
+  },
+  {
+   "item": "Arjuna small in the centre of the nave",
+   "src": "hero focus",
+   "auto": "fail",
+   "why": "arjuna covers 0.001 < 0.002"
+  },
+  {
+   "item": "Sun bloom and drifting dust motes",
+   "src": "vfx",
+   "auto": "pass",
+   "why": "motes 0.004"
+  },
+  {
+   "item": "Symmetrical low-to-eye-level corridor view",
+   "src": "camera",
+   "auto": "pass",
+   "why": "camera z_max ok; camera pitch_min ok"
+  },
+  {
+   "item": "Crisp sun on limestone beige vs deep shaded base, sky blue, bloom",
+   "src": "lighting / palette",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 4,
+ "auto_total": 6,
+ "visual": ""
+}

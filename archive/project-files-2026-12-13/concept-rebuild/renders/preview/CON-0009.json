@@ -1,0 +1,178 @@
+{
+ "concept_id": "CON-0009",
+ "title": "Drona Emerging Through Chariot Dust",
+ "build_s": 16.3,
+ "coverage": {
+  "rays": {
+   "frac": 0.1786,
+   "cx": 0.595,
+   "cy": 0.231,
+   "x0": 0.263,
+   "x1": 1.0,
+   "y0": 0.0,
+   "y1": 0.844
+  },
+  "soldiers": {
+   "frac": 0.2544,
+   "cx": 0.673,
+   "cy": 0.569,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.0,
+   "y1": 0.905
+  },
+  "dust": {
+   "frac": 0.2803,
+   "cx": 0.703,
+   "cy": 0.578,
+   "x0": 0.301,
+   "x1": 1.0,
+   "y0": 0.117,
+   "y1": 0.855
+  },
+  "chariot": {
+   "frac": 0.0396,
+   "cx": 0.594,
+   "cy": 0.504,
+   "x0": 0.201,
+   "x1": 0.73,
+   "y0": 0.156,
+   "y1": 0.81
+  },
+  "horses": {
+   "frac": 0.0699,
+   "cx": 0.335,
+   "cy": 0.655,
+   "x0": 0.176,
+   "x1": 0.495,
+   "y0": 0.419,
+   "y1": 0.877
+  },
+  "commander": {
+   "frac": 0.0009,
+   "cx": 0.561,
+   "cy": 0.601,
+   "x0": 0.558,
+   "x1": 0.571,
+   "y0": 0.542,
+   "y1": 0.682
+  },
+  "ground": {
+   "frac": 0.1693,
+   "cx": 0.537,
+   "cy": 0.908,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.704,
+   "y1": 1.0
+  },
+  "_camera": {
+   "lens": 24.0,
+   "z": 0.45,
+   "pitch": 12.6,
+   "dof": false
+  }
+ },
+ "check_s": 3.8,
+ "render_s": 287.3,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 45.1,
+  "colour": 73.6,
+  "light": 55.4,
+  "shape": 0.0,
+  "cell": [
+   9,
+   8
+  ],
+  "median_cell_score": 28.5,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0003_DfGsllVuDTf.jpg"
+ },
+ "old_vs_reel": {
+  "score": 38.8,
+  "colour": 49.8,
+  "light": 36.7,
+  "shape": 28.6,
+  "cell": [
+   9,
+   8
+  ],
+  "median_cell_score": 25.1,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0003_DfGsllVuDTf.jpg"
+ },
+ "vs_old_frame": {
+  "score": 24.2,
+  "colour": 40.4,
+  "light": 26.7,
+  "shape": 2.4,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/concept_frames/CON-0009.jpg"
+ },
+ "target_cell": [
+  3,
+  4
+ ],
+ "vs_target_cell": {
+  "score": 33.6,
+  "colour": 64.0,
+  "light": 23.0,
+  "shape": 10.4,
+  "cell": [
+   3,
+   4
+  ]
+ },
+ "checklist": [
+  {
+   "item": "Backlit commander on his chariot towering centre-frame",
+   "src": "description / assets",
+   "auto": "fail",
+   "why": "commander covers 0.001 < 0.05; chariot covers 0.040 < 0.05"
+  },
+  {
+   "item": "Horse team surging out of the dust",
+   "src": "assets (chariot rig)",
+   "auto": "pass",
+   "why": "horses 0.070"
+  },
+  {
+   "item": "Foot soldiers watching in shadow, hands raised",
+   "src": "description / animation",
+   "auto": "pass",
+   "why": "soldiers 0.254"
+  },
+  {
+   "item": "Layered golden-ochre dust cards swirling around the chariot",
+   "src": "vfx",
+   "auto": "pass",
+   "why": "dust 0.280"
+  },
+  {
+   "item": "Strong rear-sun god-rays",
+   "src": "lighting",
+   "auto": "pass",
+   "why": "rays 0.179"
+  },
+  {
+   "item": "Low slightly tilted hero wide",
+   "src": "camera",
+   "auto": "pass",
+   "why": "camera z_max ok; camera pitch_min ok; camera lens_max ok"
+  },
+  {
+   "item": "Chiaroscuro: dark silhouettes vs golden-amber aura in umber mist",
+   "src": "style lighting / palette",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "Painterly concept-art finish",
+   "src": "style",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 5,
+ "auto_total": 6,
+ "visual": ""
+}

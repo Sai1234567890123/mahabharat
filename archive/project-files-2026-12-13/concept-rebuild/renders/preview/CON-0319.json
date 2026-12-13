@@ -1,0 +1,130 @@
+{
+ "concept_id": "CON-0319",
+ "title": "Karna leaning forward before a sandstone jali, crimson bolsters",
+ "build_s": 0.4,
+ "coverage": {
+  "jali": {
+   "frac": 0.1934,
+   "cx": 0.521,
+   "cy": 0.268,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.0,
+   "y1": 0.765
+  },
+  "karna": {
+   "frac": 0.2968,
+   "cx": 0.459,
+   "cy": 0.601,
+   "x0": 0.232,
+   "x1": 0.68,
+   "y0": 0.0,
+   "y1": 1.0
+  },
+  "cushion": {
+   "frac": 0.2961,
+   "cx": 0.476,
+   "cy": 0.723,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.279,
+   "y1": 1.0
+  },
+  "_camera": {
+   "lens": 50.0,
+   "z": 2.0,
+   "pitch": -17.2,
+   "dof": false
+  }
+ },
+ "check_s": 29.6,
+ "render_s": 30.1,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 29.3,
+  "colour": 28.1,
+  "light": 18.2,
+  "shape": 43.4,
+  "cell": [
+   6,
+   1
+  ],
+  "median_cell_score": 21.6,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0386_CzJUj3eI-xK.jpg"
+ },
+ "old_vs_reel": {
+  "score": 41.5,
+  "colour": 40.7,
+  "light": 24.6,
+  "shape": 62.3,
+  "cell": [
+   2,
+   8
+  ],
+  "median_cell_score": 34.7,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0386_CzJUj3eI-xK.jpg"
+ },
+ "vs_old_frame": {
+  "score": 36.1,
+  "colour": 30.9,
+  "light": 47.1,
+  "shape": 29.4,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/concept_frames/CON-0319.jpg"
+ },
+ "target_cell": [
+  4,
+  2
+ ],
+ "vs_target_cell": {
+  "score": 22.4,
+  "colour": 26.6,
+  "light": 25.0,
+  "shape": 14.4,
+  "cell": [
+   4,
+   2
+  ]
+ },
+ "checklist": [
+  {
+   "item": "Karna medium close-up, leaning forward, centre frame",
+   "src": "description",
+   "auto": "pass",
+   "why": "karna 0.297"
+  },
+  {
+   "item": "Perforated sandstone jali screen behind",
+   "src": "lighting / story",
+   "auto": "pass",
+   "why": "jali 0.193"
+  },
+  {
+   "item": "Royal crimson bolster cushions framing him",
+   "src": "palette / story",
+   "auto": "pass",
+   "why": "cushion 0.296"
+  },
+  {
+   "item": "Slight high-angle three-quarter camera looking down",
+   "src": "camera",
+   "auto": "pass",
+   "why": "camera pitch_max ok; camera lens_min ok"
+  },
+  {
+   "item": "Bright warm interior light, crisp highlights on hair/bangles, sunlit jali glow",
+   "src": "lighting",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "Palette crimson, sandstone yellow, silver trim, charcoal hair; cel anime look",
+   "src": "palette / style",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 4,
+ "auto_total": 4,
+ "visual": ""
+}

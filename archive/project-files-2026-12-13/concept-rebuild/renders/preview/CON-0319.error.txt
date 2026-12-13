@@ -1,0 +1,19 @@
+Traceback (most recent call last):
+  File "/home/user/mahabharat/studio/tools/blender/concept_rebuild/build.py", line 138, in main
+    run(cid, a.samples, a.scale, out)
+    ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/mahabharat/studio/tools/blender/concept_rebuild/build.py", line 73, in run
+    mod.build(kit)
+    ~~~~~~~~~^^^^^
+  File "/home/user/mahabharat/studio/tools/blender/concept_rebuild/specs/CON-0319.py", line 35, in build
+    h = k.hero("karna", (0, 0, 0), face=-18, pose_name="lean_glare")
+  File "/home/user/mahabharat/studio/tools/blender/concept_rebuild/kit.py", line 904, in hero
+    POSES[pose_name](h)
+    ~~~~~~~~~~~~~~~~^^^
+  File "/home/user/mahabharat/studio/tools/blender/concept_rebuild/specs/CON-0319.py", line 30, in lean
+    h.turn("spine", "X", 10)
+    ~~~~~~^^^^^^^^^^^^^^^^^^
+  File "/home/user/mahabharat/studio/tools/blender/anim_lib.py", line 102, in turn
+    pb = self.pb[name]
+         ~~~~~~~^^^^^^
+KeyError: 'bpy_prop_collection[key]: key "spine" not found'

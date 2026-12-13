@@ -1,0 +1,18 @@
+Traceback (most recent call last):
+  File "/home/user/mahabharat/studio/tools/blender/concept_rebuild/build.py", line 138, in main
+    run(cid, a.samples, a.scale, out)
+    ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/mahabharat/studio/tools/blender/concept_rebuild/build.py", line 73, in run
+    mod.build(kit)
+    ~~~~~~~~~^^^^^
+  File "/home/user/mahabharat/studio/tools/blender/concept_rebuild/specs/CON-0018.py", line 36, in build
+    set_.append(k.tree((-9, 14, 0), h=9, trunk_r=0.5, canopy_r=0.01, bark=bark, leaf=bark, seed=3, canopy_blobs=0,
+                ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                       name="dead_tree"))
+                       ^^^^^^^^^^^^^^^^^
+  File "/home/user/mahabharat/studio/tools/blender/concept_rebuild/kit.py", line 635, in tree
+    c = join(C, name + "_canopy")
+  File "/home/user/mahabharat/studio/tools/blender/concept_rebuild/kit.py", line 300, in join
+    with bpy.context.temp_override(active_object=objs[0], selected_editable_objects=objs, object=objs[0]):
+                                                 ~~~~^^^
+IndexError: list index out of range

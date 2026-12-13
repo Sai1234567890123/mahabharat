@@ -1,0 +1,124 @@
+{
+ "concept_id": "CON-0021",
+ "title": "Carved Sandstone Backdrop Depth",
+ "build_s": 0.4,
+ "coverage": {
+  "columns": {
+   "frac": 0.7706,
+   "cx": 0.499,
+   "cy": 0.432,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.0,
+   "y1": 1.0
+  },
+  "speaker": {
+   "frac": 0.1119,
+   "cx": 0.497,
+   "cy": 0.639,
+   "x0": 0.361,
+   "x1": 0.639,
+   "y0": 0.19,
+   "y1": 1.0
+  },
+  "ground": {
+   "frac": 0.1174,
+   "cx": 0.507,
+   "cy": 0.815,
+   "x0": 0.0,
+   "x1": 0.803,
+   "y0": 0.531,
+   "y1": 1.0
+  },
+  "_camera": {
+   "lens": 50.0,
+   "z": 1.55,
+   "pitch": -3.2,
+   "dof": true
+  }
+ },
+ "check_s": 27.3,
+ "render_s": 28.1,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 39.1,
+  "colour": 64.6,
+  "light": 46.0,
+  "shape": 1.5,
+  "cell": [
+   3,
+   4
+  ],
+  "median_cell_score": 20.4,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0007_Dc1BUYGPC9V.jpg"
+ },
+ "old_vs_reel": {
+  "score": 32.0,
+  "colour": 15.9,
+  "light": 25.0,
+  "shape": 59.1,
+  "cell": [
+   5,
+   5
+  ],
+  "median_cell_score": 17.8,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0007_Dc1BUYGPC9V.jpg"
+ },
+ "vs_old_frame": {
+  "score": 9.7,
+  "colour": 9.2,
+  "light": 17.0,
+  "shape": 1.9,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/concept_frames/CON-0021.jpg"
+ },
+ "target_cell": null,
+ "checklist": [
+  {
+   "item": "Royal speaker in medium portrait, centre",
+   "src": "description / camera",
+   "auto": "pass",
+   "why": "speaker 0.112"
+  },
+  {
+   "item": "Deep layered carved lotus sandstone columns behind",
+   "src": "description / assets",
+   "auto": "pass",
+   "why": "columns 0.771"
+  },
+  {
+   "item": "50 mm portrait lens with creamy architectural bokeh",
+   "src": "camera",
+   "auto": "pass",
+   "why": "camera lens_min ok; camera lens_max ok; camera dof ok"
+  },
+  {
+   "item": "Warm molten-gold rim on columns and speaker vs indigo shadow",
+   "src": "lighting",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "Regal splendour, devotional grandeur",
+   "src": "story / vfx",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 3,
+ "auto_total": 3,
+ "sanity": {
+  "ok": true,
+  "flags": [],
+  "lum_mean": 0.315,
+  "lum_std": 0.238,
+  "edges": 0.146,
+  "subject_cover": 0.882,
+  "tagged_cover": 1.0
+ },
+ "gate": "pass",
+ "visual": {
+  "3": "partial: warm molten-gold light on the sandstone columns and on Krishna reads strongly; the indigo shadow side is too weak (frame is almost all warm) and the background blur is mild rather than creamy bokeh",
+  "4": "pass: regal Krishna in a mudra framed medium by layered carved columns reads as a royal-court portrait (lotus carving reads as plain ring bands)"
+ }
+}

@@ -1,0 +1,160 @@
+{
+ "concept_id": "CON-0178",
+ "title": "NPR split: painted cerulean crest orb vs its viewport clay",
+ "build_s": 0.1,
+ "coverage": {
+  "outline": {
+   "frac": 0.0145,
+   "cx": 0.502,
+   "cy": 0.243,
+   "x0": 0.207,
+   "x1": 0.793,
+   "y0": 0.0,
+   "y1": 0.486
+  },
+  "orb": {
+   "frac": 0.4176,
+   "cx": 0.5,
+   "cy": 0.257,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.0,
+   "y1": 0.486
+  },
+  "face": {
+   "frac": 0.0348,
+   "cx": 0.5,
+   "cy": 0.22,
+   "x0": 0.282,
+   "x1": 0.718,
+   "y0": 0.101,
+   "y1": 0.335
+  },
+  "divider": {
+   "frac": 0.0222,
+   "cx": 0.5,
+   "cy": 0.5,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.492,
+   "y1": 0.508
+  },
+  "clay": {
+   "frac": 0.4655,
+   "cx": 0.5,
+   "cy": 0.745,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.514,
+   "y1": 1.0
+  },
+  "_camera": {
+   "lens": 85.0,
+   "z": 0.0,
+   "pitch": 0.0,
+   "dof": false
+  }
+ },
+ "check_s": 0.2,
+ "render_s": 2.2,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 62.9,
+  "colour": 77.8,
+  "light": 43.5,
+  "shape": 68.1,
+  "cell": [
+   1,
+   4
+  ],
+  "median_cell_score": 25.7,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0066_DfaMQq0sOvi.jpg"
+ },
+ "old_vs_reel": {
+  "score": 40.6,
+  "colour": 14.2,
+  "light": 45.8,
+  "shape": 65.2,
+  "cell": [
+   1,
+   4
+  ],
+  "median_cell_score": 18.9,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0066_DfaMQq0sOvi.jpg"
+ },
+ "vs_old_frame": {
+  "score": 26.6,
+  "colour": 13.1,
+  "light": 22.0,
+  "shape": 47.8,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/concept_frames/CON-0178.jpg"
+ },
+ "target_cell": [
+  1,
+  8
+ ],
+ "vs_target_cell": {
+  "score": 60.7,
+  "colour": 75.5,
+  "light": 44.2,
+  "shape": 62.8,
+  "cell": [
+   1,
+   8
+  ]
+ },
+ "checklist": [
+  {
+   "item": "Stylized slate-cerulean orb / head prop in tight close-up (final render, top)",
+   "src": "description",
+   "auto": "pass",
+   "why": "orb 0.418"
+  },
+  {
+   "item": "Chalk-white hand-drawn expressive face 'o = o'",
+   "src": "description",
+   "auto": "pass",
+   "why": "face 0.035"
+  },
+  {
+   "item": "Raw grey Blender viewport geometry matched 1:1 below",
+   "src": "camera",
+   "auto": "pass",
+   "why": "clay 0.466"
+  },
+  {
+   "item": "Torn ink outline around the orb",
+   "src": "description",
+   "auto": "pass",
+   "why": "outline 0.015"
+  },
+  {
+   "item": "Dark divider between render and viewport halves",
+   "src": "camera",
+   "auto": "pass",
+   "why": "divider 0.022"
+  },
+  {
+   "item": "Tight close-up lens",
+   "src": "camera",
+   "auto": "pass",
+   "why": "camera lens_min ok"
+  },
+  {
+   "item": "Slate-cerulean, sage/teal shading, chalk-white highlights, matte grey viewport",
+   "src": "palette",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "Painted halftone/grain, soft daylight rim/key, NPR 2D-in-3D feel",
+   "src": "lighting / style",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 6,
+ "auto_total": 6,
+ "visual": ""
+}

@@ -1,0 +1,145 @@
+{
+ "concept_id": "CON-0026",
+ "title": "Curse Crack Propagation on Stone",
+ "build_s": 0.5,
+ "coverage": {
+  "tiles": {
+   "frac": 0.5624,
+   "cx": 0.506,
+   "cy": 0.529,
+   "x0": 0.078,
+   "x1": 0.865,
+   "y0": 0.0,
+   "y1": 1.0
+  },
+  "dust": {
+   "frac": 0.0012,
+   "cx": 0.512,
+   "cy": 0.491,
+   "x0": 0.157,
+   "x1": 0.752,
+   "y0": 0.045,
+   "y1": 1.0
+  },
+  "cracks": {
+   "frac": 0.0438,
+   "cx": 0.454,
+   "cy": 0.664,
+   "x0": 0.0,
+   "x1": 0.931,
+   "y0": 0.089,
+   "y1": 1.0
+  },
+  "krishna": {
+   "frac": 0.0368,
+   "cx": 0.495,
+   "cy": 0.517,
+   "x0": 0.433,
+   "x1": 0.571,
+   "y0": 0.307,
+   "y1": 0.732
+  },
+  "_camera": {
+   "lens": 28.0,
+   "z": 3.7,
+   "pitch": -58.4,
+   "dof": false
+  }
+ },
+ "check_s": 26.8,
+ "render_s": 27.9,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 30.8,
+  "colour": 26.9,
+  "light": 34.7,
+  "shape": 30.7,
+  "cell": [
+   2,
+   0
+  ],
+  "median_cell_score": 23.5,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0009_Dcvw9xGz6lh.jpg"
+ },
+ "old_vs_reel": {
+  "score": 39.9,
+  "colour": 37.7,
+  "light": 40.5,
+  "shape": 41.8,
+  "cell": [
+   0,
+   9
+  ],
+  "median_cell_score": 23.4,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0009_Dcvw9xGz6lh.jpg"
+ },
+ "vs_old_frame": {
+  "score": 23.9,
+  "colour": 49.2,
+  "light": 18.5,
+  "shape": 0.8,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/concept_frames/CON-0026.jpg"
+ },
+ "target_cell": null,
+ "checklist": [
+  {
+   "item": "Standing figure (young Krishna) whose feet the cracks run under",
+   "src": "description",
+   "auto": "pass",
+   "why": "krishna 0.037"
+  },
+  {
+   "item": "Dark spiderwebbing shadow fissures",
+   "src": "description / assets",
+   "auto": "pass",
+   "why": "cracks 0.044"
+  },
+  {
+   "item": "Pale sandstone floor tiles",
+   "src": "description / assets",
+   "auto": "pass",
+   "why": "tiles 0.562"
+  },
+  {
+   "item": "Subtle dusty wisps",
+   "src": "lighting",
+   "auto": "pass",
+   "why": "dust 0.001"
+  },
+  {
+   "item": "Steep ~60 deg overhead static view",
+   "src": "description / camera",
+   "auto": "pass",
+   "why": "camera pitch_max ok"
+  },
+  {
+   "item": "Warm golden-hour stone vs pitch-black ink cracks",
+   "src": "style lighting / palette",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "Serenity shattered by creeping dark curse",
+   "src": "vfx / story",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 5,
+ "auto_total": 5,
+ "sanity": {
+  "ok": true,
+  "flags": [],
+  "lum_mean": 0.402,
+  "lum_std": 0.236,
+  "edges": 0.184,
+  "subject_cover": 0.643,
+  "tagged_cover": 0.644
+ },
+ "gate": "pass",
+ "visual": {
+  "5": "partial: pitch-black ink fissures read crisply on the tiles, but the sandstone renders pale grey-cream rather than golden, and the river below is flat brown",
+  "6": "pass: spiderweb cracks radiate from under Krishna's feet as he braces, clear danger reveal from above"
+ }
+}

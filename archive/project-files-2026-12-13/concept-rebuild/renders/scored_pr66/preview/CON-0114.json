@@ -1,0 +1,145 @@
+{
+ "concept_id": "CON-0114",
+ "title": "Lookdev: Arjuna's Yajnopavita and the Golden Gandiva",
+ "build_s": 0.9,
+ "coverage": {
+  "arjuna": {
+   "frac": 0.2261,
+   "cx": 0.485,
+   "cy": 0.546,
+   "x0": 0.292,
+   "x1": 0.853,
+   "y0": 0.0,
+   "y1": 1.0
+  },
+  "bow": {
+   "frac": 0.0304,
+   "cx": 0.895,
+   "cy": 0.489,
+   "x0": 0.514,
+   "x1": 0.934,
+   "y0": 0.0,
+   "y1": 1.0
+  },
+  "sparkles": {
+   "frac": 0.0494,
+   "cx": 0.689,
+   "cy": 0.378,
+   "x0": 0.395,
+   "x1": 1.0,
+   "y0": 0.24,
+   "y1": 0.497
+  },
+  "thread": {
+   "frac": 0.0033,
+   "cx": 0.416,
+   "cy": 0.627,
+   "x0": 0.332,
+   "x1": 0.514,
+   "y0": 0.436,
+   "y1": 0.849
+  },
+  "_camera": {
+   "lens": 55.0,
+   "z": 1.25,
+   "pitch": 1.1,
+   "dof": true
+  }
+ },
+ "check_s": 25.6,
+ "render_s": 26.1,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 35.0,
+  "colour": 29.3,
+  "light": 43.6,
+  "shape": 31.7,
+  "cell": [
+   3,
+   6
+  ],
+  "median_cell_score": 29.7,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0268_DfpKhJAKFjN.jpg"
+ },
+ "old_vs_reel": {
+  "score": 38.7,
+  "colour": 15.3,
+  "light": 57.2,
+  "shape": 44.4,
+  "cell": [
+   1,
+   7
+  ],
+  "median_cell_score": 24.0,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0268_DfpKhJAKFjN.jpg"
+ },
+ "vs_old_frame": {
+  "score": 24.6,
+  "colour": 22.9,
+  "light": 46.7,
+  "shape": 0.9,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/concept_frames/CON-0114.jpg"
+ },
+ "target_cell": null,
+ "checklist": [
+  {
+   "item": "Arjuna's torso in close-up / medium close-up",
+   "src": "original_shot_description / shot_scale",
+   "auto": "pass",
+   "why": "arjuna 0.226"
+  },
+  {
+   "item": "Sacred thread draped across the chest",
+   "src": "story_purpose",
+   "auto": "pass",
+   "why": "thread 0.003"
+  },
+  {
+   "item": "Emissive golden bow arc and bowstring",
+   "src": "vfx_elements",
+   "auto": "pass",
+   "why": "bow 0.030"
+  },
+  {
+   "item": "Star-flare sparkles along the arrow shaft",
+   "src": "vfx_elements",
+   "auto": "pass",
+   "why": "sparkles 0.049"
+  },
+  {
+   "item": "Portrait / torso lens, slightly low hero angle",
+   "src": "camera_angle",
+   "auto": "pass",
+   "why": "camera lens_min ok; camera pitch_min ok"
+  },
+  {
+   "item": "Warm bronze-amber chiaroscuro key/rim on pure obsidian black",
+   "src": "lighting / palette",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "Stylized-realistic sculpt detail with jewelry and gold accents (lookdev showcase)",
+   "src": "art_style",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 5,
+ "auto_total": 5,
+ "sanity": {
+  "ok": true,
+  "flags": [],
+  "lum_mean": 0.266,
+  "lum_std": 0.331,
+  "edges": 0.139,
+  "subject_cover": 0.309,
+  "tagged_cover": 0.309
+ },
+ "gate": "pass",
+ "visual": {
+  "5": "pass: warm bronze key and amber rims carve the torso out of pure black; gold bow arc blazes",
+  "6": "partial: stylized-realistic rig with crown, necklace and armour reads as lookdev, sacred thread visible across the chest; the dhoti is the rig's dark green, not saffron-terracotta, the star-flares are oversized, and no clay-to-final split is shown (single final pass)"
+ }
+}

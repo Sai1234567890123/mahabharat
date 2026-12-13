@@ -1,0 +1,165 @@
+{
+ "concept_id": "REF-0092",
+ "title": "Arjuna Receives the Sun's Strength in the Battle Smoke",
+ "build_s": 0.5,
+ "coverage": {
+  "banners": {
+   "frac": 0.0236,
+   "cx": 0.492,
+   "cy": 0.307,
+   "x0": 0.257,
+   "x1": 0.866,
+   "y0": 0.194,
+   "y1": 0.671
+  },
+  "sun": {
+   "frac": 0.0167,
+   "cx": 0.539,
+   "cy": 0.303,
+   "x0": 0.469,
+   "x1": 0.609,
+   "y0": 0.223,
+   "y1": 0.386
+  },
+  "arjuna": {
+   "frac": 0.0354,
+   "cx": 0.499,
+   "cy": 0.619,
+   "x0": 0.408,
+   "x1": 0.592,
+   "y0": 0.464,
+   "y1": 0.768
+  },
+  "wheels": {
+   "frac": 0.0506,
+   "cx": 0.621,
+   "cy": 0.607,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.489,
+   "y1": 0.718
+  },
+  "ground": {
+   "frac": 0.3597,
+   "cx": 0.492,
+   "cy": 0.815,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.586,
+   "y1": 1.0
+  },
+  "smoke": {
+   "frac": 0.4634,
+   "cx": 0.499,
+   "cy": 0.499,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.241,
+   "y1": 0.752
+  },
+  "fire_aura": {
+   "frac": 0.0213,
+   "cx": 0.5,
+   "cy": 0.555,
+   "x0": 0.38,
+   "x1": 0.62,
+   "y0": 0.495,
+   "y1": 0.618
+  },
+  "_camera": {
+   "lens": 30.0,
+   "z": 1.1,
+   "pitch": 5.5,
+   "dof": false
+  }
+ },
+ "check_s": 25.1,
+ "render_s": 26.6,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 35.3,
+  "colour": 68.5,
+  "light": 23.0,
+  "shape": 11.0,
+  "cell": [
+   2,
+   9
+  ],
+  "median_cell_score": 30.8,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0092_DgAhP88N9Bm.jpg"
+ },
+ "target_cell": [
+  2,
+  7
+ ],
+ "vs_target_cell": {
+  "score": 33.1,
+  "colour": 65.9,
+  "light": 24.6,
+  "shape": 4.8,
+  "cell": [
+   2,
+   7
+  ]
+ },
+ "checklist": [
+  {
+   "item": "Hero standing solitary, full figure, centred",
+   "src": "end_beats",
+   "auto": "pass",
+   "why": "arjuna 0.035"
+  },
+  {
+   "item": "Chariot wheels and war banners beside him",
+   "src": "end_beats",
+   "auto": "pass",
+   "why": "wheels 0.051; banners 0.024"
+  },
+  {
+   "item": "Dense layered ashy battle smoke",
+   "src": "vfx_elements",
+   "auto": "pass",
+   "why": "smoke 0.463"
+  },
+  {
+   "item": "Piercing sun / golden sunbeam through the haze",
+   "src": "middle_beats / vfx",
+   "auto": "pass",
+   "why": "sun 0.017"
+  },
+  {
+   "item": "Golden fire-wrap aura on torso and arms",
+   "src": "vfx_elements",
+   "auto": "pass",
+   "why": "fire_aura 0.021"
+  },
+  {
+   "item": "Grounded battle wide at eye level",
+   "src": "camera_angle",
+   "auto": "pass",
+   "why": "camera z_max ok; camera pitch_min ok; camera pitch_max ok"
+  },
+  {
+   "item": "Desaturated storm grey vs radiant solar gold and saffron; stylized 3D lookdev",
+   "src": "lighting / palette",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 6,
+ "auto_total": 6,
+ "sanity": {
+  "ok": true,
+  "flags": [],
+  "lum_mean": 0.451,
+  "lum_std": 0.178,
+  "edges": 0.078,
+  "subject_cover": 0.148,
+  "tagged_cover": 0.971
+ },
+ "gate": "fail",
+ "visual": {
+  "6": "pending"
+ }
+}

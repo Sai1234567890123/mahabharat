@@ -1,0 +1,156 @@
+{
+ "concept_id": "REF-0198",
+ "title": "Ashwatthama's Crag against the Silver Storm Break",
+ "build_s": 0.1,
+ "coverage": {
+  "figure": {
+   "frac": 0.0003,
+   "cx": 0.312,
+   "cy": 0.182,
+   "x0": 0.296,
+   "x1": 0.324,
+   "y0": 0.172,
+   "y1": 0.188
+  },
+  "crag": {
+   "frac": 0.1865,
+   "cx": 0.19,
+   "cy": 0.434,
+   "x0": 0.0,
+   "x1": 0.397,
+   "y0": 0.172,
+   "y1": 0.677
+  },
+  "birds": {
+   "frac": 0.0006,
+   "cx": 0.567,
+   "cy": 0.419,
+   "x0": 0.514,
+   "x1": 0.615,
+   "y0": 0.382,
+   "y1": 0.47
+  },
+  "ground": {
+   "frac": 0.3531,
+   "cx": 0.517,
+   "cy": 0.824,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.63,
+   "y1": 1.0
+  },
+  "clouds": {
+   "frac": 0.4561,
+   "cx": 0.54,
+   "cy": 0.499,
+   "x0": 0.067,
+   "x1": 1.0,
+   "y0": 0.16,
+   "y1": 0.818
+  },
+  "shaft": {
+   "frac": 0.0193,
+   "cx": 0.529,
+   "cy": 0.482,
+   "x0": 0.469,
+   "x1": 0.592,
+   "y0": 0.176,
+   "y1": 0.812
+  },
+  "_camera": {
+   "lens": 24.0,
+   "z": 2.0,
+   "pitch": 10.4,
+   "dof": false
+  }
+ },
+ "check_s": 0.2,
+ "render_s": 1.7,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 50.7,
+  "colour": 84.2,
+  "light": 60.8,
+  "shape": 0.0,
+  "cell": [
+   5,
+   5
+  ],
+  "median_cell_score": 49.8,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0198_DfFPyl0I1dP.jpg"
+ },
+ "target_cell": [
+  4,
+  4
+ ],
+ "vs_target_cell": {
+  "score": 50.3,
+  "colour": 82.4,
+  "light": 61.4,
+  "shape": 0.0,
+  "cell": [
+   4,
+   4
+  ]
+ },
+ "checklist": [
+  {
+   "item": "Dark crag / ruin mass on the left",
+   "src": "start_beats",
+   "auto": "pass",
+   "why": "crag 0.186"
+  },
+  {
+   "item": "Glowing vertical silver mist gap / light shaft",
+   "src": "start_beats / vfx",
+   "auto": "fail",
+   "why": "shaft covers 0.019 < 0.04"
+  },
+  {
+   "item": "Slate storm clouds around the break",
+   "src": "palette",
+   "auto": "pass",
+   "why": "clouds 0.456"
+  },
+  {
+   "item": "Lone silhouette on the crag",
+   "src": "mahabharata_application",
+   "auto": "fail",
+   "why": "figure covers 0.000 < 0.0008"
+  },
+  {
+   "item": "Tiny distant birds crossing the bright shaft",
+   "src": "end_beats",
+   "auto": "pass",
+   "why": "birds 0.001"
+  },
+  {
+   "item": "Low-to-eye-level locked tableau",
+   "src": "camera_angle",
+   "auto": "pass",
+   "why": "camera z_max ok; camera pitch_min ok; camera pitch_max ok"
+  },
+  {
+   "item": "Harsh silver backlight on charcoal rock; charcoal / slate / silver palette",
+   "src": "lighting / palette",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 4,
+ "auto_total": 6,
+ "sanity": {
+  "ok": true,
+  "flags": [],
+  "lum_mean": 0.2,
+  "lum_std": 0.199,
+  "edges": 0.031,
+  "subject_cover": 0.207,
+  "tagged_cover": 1.016
+ },
+ "gate": "fail",
+ "visual": {
+  "6": "pending"
+ }
+}

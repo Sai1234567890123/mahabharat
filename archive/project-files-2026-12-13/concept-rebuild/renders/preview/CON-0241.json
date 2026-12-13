@@ -1,0 +1,160 @@
+{
+ "concept_id": "CON-0241",
+ "title": "Mayasabha Carved Teak Hall with Sweeping Staircase",
+ "build_s": 1.1,
+ "coverage": {
+  "carvings": {
+   "frac": 0.6408,
+   "cx": 0.39,
+   "cy": 0.479,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.0,
+   "y1": 1.0
+  },
+  "tusks": {
+   "frac": 0.0697,
+   "cx": 0.327,
+   "cy": 0.54,
+   "x0": 0.053,
+   "x1": 0.774,
+   "y0": 0.0,
+   "y1": 1.0
+  },
+  "visitors": {
+   "frac": 0.0056,
+   "cx": 0.508,
+   "cy": 0.673,
+   "x0": 0.408,
+   "x1": 0.611,
+   "y0": 0.408,
+   "y1": 0.961
+  },
+  "staircase": {
+   "frac": 0.0845,
+   "cx": 0.553,
+   "cy": 0.775,
+   "x0": 0.351,
+   "x1": 0.727,
+   "y0": 0.469,
+   "y1": 1.0
+  },
+  "haze": {
+   "frac": 1.0,
+   "cx": 0.5,
+   "cy": 0.5,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.0,
+   "y1": 1.0
+  },
+  "_camera": {
+   "lens": 26.0,
+   "z": 11.0,
+   "pitch": -7.6,
+   "dof": false
+  }
+ },
+ "check_s": 0.5,
+ "render_s": 4.5,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 49.0,
+  "colour": 61.5,
+  "light": 44.5,
+  "shape": 39.7,
+  "cell": [
+   0,
+   1
+  ],
+  "median_cell_score": 38.0,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0308_DdN212JzSy6.jpg"
+ },
+ "old_vs_reel": {
+  "score": 14.5,
+  "colour": 24.9,
+  "light": 5.0,
+  "shape": 13.5,
+  "cell": [
+   1,
+   2
+  ],
+  "median_cell_score": 10.5,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0308_DdN212JzSy6.jpg"
+ },
+ "vs_old_frame": {
+  "score": 7.9,
+  "colour": 16.6,
+  "light": 6.0,
+  "shape": 0.0,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/concept_frames/CON-0241.jpg"
+ },
+ "target_cell": [
+  5,
+  4
+ ],
+ "vs_target_cell": {
+  "score": 39.8,
+  "colour": 66.1,
+  "light": 30.5,
+  "shape": 20.0,
+  "cell": [
+   5,
+   4
+  ]
+ },
+ "checklist": [
+  {
+   "item": "Sweeping carved wooden staircase with banisters crossing the frame",
+   "src": "camera",
+   "auto": "pass",
+   "why": "staircase 0.085"
+  },
+  {
+   "item": "Dense carved relief walls, niches and ornate archway",
+   "src": "description / camera",
+   "auto": "pass",
+   "why": "carvings 0.641"
+  },
+  {
+   "item": "Massive carved tusks rising for vertical scale",
+   "src": "description",
+   "auto": "pass",
+   "why": "tusks 0.070"
+  },
+  {
+   "item": "Tiny white-clad visitors for human scale",
+   "src": "description / style palette",
+   "auto": "pass",
+   "why": "visitors 0.006"
+  },
+  {
+   "item": "Interior haze catching the grazing light",
+   "src": "style vfx",
+   "auto": "pass",
+   "why": "haze 1.000"
+  },
+  {
+   "item": "Elevated oblique camera tilting down across the stair",
+   "src": "camera",
+   "auto": "pass",
+   "why": "camera z_min ok; camera pitch_max ok"
+  },
+  {
+   "item": "Moody chiaroscuro: diagonal skylight / tungsten spots on banisters, lower vaults in deep shadow",
+   "src": "lighting",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "Aged teak umber, burnished walnut, honey-ochre highlights, espresso-black shadow",
+   "src": "lighting palette",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 6,
+ "auto_total": 6,
+ "visual": ""
+}

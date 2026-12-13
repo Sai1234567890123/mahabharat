@@ -1,0 +1,145 @@
+{
+ "concept_id": "CON-0250",
+ "title": "Swargarohana: Temple Island above the Cloud Sea",
+ "build_s": 0.3,
+ "coverage": {
+  "cloudsea": {
+   "frac": 0.8855,
+   "cx": 0.499,
+   "cy": 0.491,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.0,
+   "y1": 1.0
+  },
+  "trees": {
+   "frac": 0.0161,
+   "cx": 0.436,
+   "cy": 0.631,
+   "x0": 0.364,
+   "x1": 0.536,
+   "y0": 0.251,
+   "y1": 0.765
+  },
+  "ridge": {
+   "frac": 0.0815,
+   "cx": 0.52,
+   "cy": 0.58,
+   "x0": 0.313,
+   "x1": 0.639,
+   "y0": 0.279,
+   "y1": 0.838
+  },
+  "temple": {
+   "frac": 0.0168,
+   "cx": 0.497,
+   "cy": 0.458,
+   "x0": 0.426,
+   "x1": 0.561,
+   "y0": 0.307,
+   "y1": 0.564
+  },
+  "_camera": {
+   "lens": 40.0,
+   "z": 150.0,
+   "pitch": -33.3,
+   "dof": false
+  }
+ },
+ "check_s": 0.4,
+ "render_s": 3.1,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 65.1,
+  "colour": 73.7,
+  "light": 43.6,
+  "shape": 80.2,
+  "cell": [
+   7,
+   8
+  ],
+  "median_cell_score": 61.5,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0317_DdJSxhjzbif.jpg"
+ },
+ "old_vs_reel": {
+  "score": 39.1,
+  "colour": 22.0,
+  "light": 22.1,
+  "shape": 78.9,
+  "cell": [
+   0,
+   7
+  ],
+  "median_cell_score": 38.4,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0317_DdJSxhjzbif.jpg"
+ },
+ "vs_old_frame": {
+  "score": 41.2,
+  "colour": 25.1,
+  "light": 42.5,
+  "shape": 58.6,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/concept_frames/CON-0250.jpg"
+ },
+ "target_cell": [
+  9,
+  4
+ ],
+ "vs_target_cell": {
+  "score": 63.9,
+  "colour": 72.1,
+  "light": 44.0,
+  "shape": 77.5,
+  "cell": [
+   9,
+   4
+  ]
+ },
+ "checklist": [
+  {
+   "item": "Thick undulating sea of cloud filling the frame",
+   "src": "description",
+   "auto": "pass",
+   "why": "cloudsea 0.885"
+  },
+  {
+   "item": "Ridge / hilltop island piercing the clouds",
+   "src": "description",
+   "auto": "pass",
+   "why": "ridge 0.082"
+  },
+  {
+   "item": "Whitewashed temple courtyard with gilded gopuram spires",
+   "src": "lighting",
+   "auto": "pass",
+   "why": "temple 0.017"
+  },
+  {
+   "item": "Dark pine / palm silhouettes on the ridge",
+   "src": "palette",
+   "auto": "pass",
+   "why": "trees 0.016"
+  },
+  {
+   "item": "High aerial angle looking diagonally down",
+   "src": "camera",
+   "auto": "pass",
+   "why": "camera z_min ok; camera pitch_max ok"
+  },
+  {
+   "item": "Soft diffused dawn light, gentle gold glint on spires",
+   "src": "lighting",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "Silver-lavender mist, cloud white, dark greens, warm gold",
+   "src": "palette",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 5,
+ "auto_total": 5,
+ "visual": ""
+}

@@ -1,0 +1,139 @@
+{
+ "concept_id": "CON-0023",
+ "title": "Golden Astra Eye-Leading Trail",
+ "build_s": 0.4,
+ "coverage": {
+  "arc": {
+   "frac": 0.0579,
+   "cx": 0.446,
+   "cy": 0.424,
+   "x0": 0.354,
+   "x1": 0.611,
+   "y0": 0.05,
+   "y1": 0.771
+  },
+  "hero": {
+   "frac": 0.1868,
+   "cx": 0.747,
+   "cy": 0.628,
+   "x0": 0.577,
+   "x1": 0.918,
+   "y0": 0.168,
+   "y1": 1.0
+  },
+  "ground": {
+   "frac": 0.0082,
+   "cx": 0.401,
+   "cy": 0.997,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.994,
+   "y1": 1.0
+  },
+  "clouds": {
+   "frac": 0.56,
+   "cx": 0.514,
+   "cy": 0.282,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.0,
+   "y1": 0.642
+  },
+  "_camera": {
+   "lens": 24.0,
+   "z": 1.0,
+   "pitch": 22.2,
+   "dof": false
+  }
+ },
+ "check_s": 26.3,
+ "render_s": 69.6,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 51.3,
+  "colour": 36.4,
+  "light": 65.5,
+  "shape": 52.0,
+  "cell": [
+   0,
+   5
+  ],
+  "median_cell_score": 37.0,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0008_DdTgmcXhVrp.jpg"
+ },
+ "old_vs_reel": {
+  "score": 50.6,
+  "colour": 66.0,
+  "light": 31.7,
+  "shape": 54.5,
+  "cell": [
+   8,
+   8
+  ],
+  "median_cell_score": 29.4,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0008_DdTgmcXhVrp.jpg"
+ },
+ "vs_old_frame": {
+  "score": 32.6,
+  "colour": 31.0,
+  "light": 22.8,
+  "shape": 46.0,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/concept_frames/CON-0023.jpg"
+ },
+ "target_cell": [
+  7,
+  3
+ ],
+ "vs_target_cell": {
+  "score": 39.3,
+  "colour": 56.8,
+  "light": 25.8,
+  "shape": 34.5,
+  "cell": [
+   7,
+   3
+  ]
+ },
+ "checklist": [
+  {
+   "item": "Aiming hero seen over the shoulder in the foreground",
+   "src": "description",
+   "auto": "pass",
+   "why": "hero 0.187"
+  },
+  {
+   "item": "Glowing golden arrow/bowstring arc leading the eye upward",
+   "src": "description / assets",
+   "auto": "pass",
+   "why": "arc 0.058"
+  },
+  {
+   "item": "Swirling storm mist overhead",
+   "src": "description / assets",
+   "auto": "pass",
+   "why": "clouds 0.560"
+  },
+  {
+   "item": "Steep upward 24 mm OTS",
+   "src": "camera",
+   "auto": "pass",
+   "why": "camera lens_max ok; camera pitch_min ok"
+  },
+  {
+   "item": "Cold desaturated slate background vs bright gold foreground arc",
+   "src": "lighting",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "Heroic defiance against impossible scale",
+   "src": "story / palette",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 4,
+ "auto_total": 4,
+ "visual": ""
+}

@@ -1,0 +1,214 @@
+{
+ "concept_id": "CON-0042",
+ "title": "Real-Time EEVEE Mist Look-Dev Template",
+ "build_s": 0.7,
+ "coverage": {
+  "tree": {
+   "frac": 0.155,
+   "cx": 0.487,
+   "cy": 0.26,
+   "x0": 0.251,
+   "x1": 0.737,
+   "y0": 0.0,
+   "y1": 0.793
+  },
+  "rings": {
+   "frac": 0.0111,
+   "cx": 0.488,
+   "cy": 0.413,
+   "x0": 0.389,
+   "x1": 0.574,
+   "y0": 0.112,
+   "y1": 0.693
+  },
+  "motes": {
+   "frac": 0.0008,
+   "cx": 0.469,
+   "cy": 0.513,
+   "x0": 0.179,
+   "x1": 0.69,
+   "y0": 0.184,
+   "y1": 0.799
+  },
+  "forest": {
+   "frac": 0.1429,
+   "cx": 0.498,
+   "cy": 0.423,
+   "x0": 0.016,
+   "x1": 0.959,
+   "y0": 0.207,
+   "y1": 0.749
+  },
+  "arjuna": {
+   "frac": 0.0109,
+   "cx": 0.422,
+   "cy": 0.769,
+   "x0": 0.389,
+   "x1": 0.473,
+   "y0": 0.62,
+   "y1": 0.927
+  },
+  "ground": {
+   "frac": 0.0884,
+   "cx": 0.489,
+   "cy": 0.855,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.709,
+   "y1": 0.978
+  },
+  "grass": {
+   "frac": 0.1058,
+   "cx": 0.517,
+   "cy": 0.846,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.726,
+   "y1": 1.0
+  },
+  "ground_rings": {
+   "frac": 0.0776,
+   "cx": 0.498,
+   "cy": 0.893,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.743,
+   "y1": 1.0
+  },
+  "mist": {
+   "frac": 0.3372,
+   "cx": 0.482,
+   "cy": 0.339,
+   "x0": 0.0,
+   "x1": 0.991,
+   "y0": 0.0,
+   "y1": 0.855
+  },
+  "rings_glow": {
+   "frac": 0.0353,
+   "cx": 0.479,
+   "cy": 0.467,
+   "x0": 0.376,
+   "x1": 0.58,
+   "y0": 0.24,
+   "y1": 0.693
+  },
+  "ripple_glow": {
+   "frac": 0.1149,
+   "cx": 0.512,
+   "cy": 0.88,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.754,
+   "y1": 1.0
+  },
+  "_camera": {
+   "lens": 20.0,
+   "z": 1.3,
+   "pitch": 11.5,
+   "dof": false
+  }
+ },
+ "check_s": 24.6,
+ "render_s": 26.6,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 62.5,
+  "colour": 49.5,
+  "light": 76.2,
+  "shape": 61.8,
+  "cell": [
+   1,
+   3
+  ],
+  "median_cell_score": 45.3,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0014_DfhVg4GBH4I.jpg"
+ },
+ "old_vs_reel": {
+  "score": 31.4,
+  "colour": 16.2,
+  "light": 33.7,
+  "shape": 46.3,
+  "cell": [
+   9,
+   0
+  ],
+  "median_cell_score": 19.5,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0014_DfhVg4GBH4I.jpg"
+ },
+ "vs_old_frame": {
+  "score": 13.7,
+  "colour": 12.0,
+  "light": 9.9,
+  "shape": 20.0,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/concept_frames/CON-0042.jpg"
+ },
+ "target_cell": null,
+ "checklist": [
+  {
+   "item": "Huge twisted sacred tree, full trunk and canopy",
+   "src": "style shot_scale (wide full-tree)",
+   "auto": "pass",
+   "why": "tree 0.155"
+  },
+  {
+   "item": "Vertical climbing emissive torus rings around the trunk",
+   "src": "animation / vfx_elements",
+   "auto": "pass",
+   "why": "rings 0.011"
+  },
+  {
+   "item": "Ground-ripple light rings spreading over the grass",
+   "src": "vfx_elements",
+   "auto": "pass",
+   "why": "ground_rings 0.078"
+  },
+  {
+   "item": "Coloured glowing forest mist around the roots and branches",
+   "src": "atmosphere / lighting_plan",
+   "auto": "pass",
+   "why": "mist 0.337"
+  },
+  {
+   "item": "Warrior awakening the power at the roots",
+   "src": "vfx_requirements (sacred power awakening)",
+   "auto": "pass",
+   "why": "arjuna 0.011"
+  },
+  {
+   "item": "Low-angle hero view under the canopy",
+   "src": "style camera_angle",
+   "auto": "pass",
+   "why": "camera lens_max ok; camera pitch_min ok"
+  },
+  {
+   "item": "Near-black night lit only by magenta, cyan and crimson rings bouncing on bark and grass",
+   "src": "lighting / palette",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "Hypnotic mystical forest ritual mood",
+   "src": "story_purpose / vfx_requirements",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 6,
+ "auto_total": 6,
+ "sanity": {
+  "ok": true,
+  "flags": [],
+  "lum_mean": 0.248,
+  "lum_std": 0.308,
+  "edges": 0.144,
+  "subject_cover": 0.32,
+  "tagged_cover": 1.08
+ },
+ "gate": "pass",
+ "visual": {
+  "6": "pass: near-black indigo night, magenta/cyan/crimson rings light the bark, ground rings and mist; warrior lit by the rings",
+  "7": "pass: rings climbing the twisted trunk over a ringed clearing read as a hypnotic ritual; mist is glow banks, not true volume"
+ }
+}

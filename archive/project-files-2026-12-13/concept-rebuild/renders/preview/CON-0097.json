@@ -1,0 +1,169 @@
+{
+ "concept_id": "CON-0097",
+ "title": "Hermitage Forest Archer Draw",
+ "build_s": 1.6,
+ "coverage": {
+  "forest": {
+   "frac": 0.3826,
+   "cx": 0.537,
+   "cy": 0.265,
+   "x0": 0.041,
+   "x1": 1.0,
+   "y0": 0.0,
+   "y1": 0.609
+  },
+  "rays": {
+   "frac": 0.0244,
+   "cx": 0.732,
+   "cy": 0.041,
+   "x0": 0.58,
+   "x1": 0.928,
+   "y0": 0.0,
+   "y1": 0.117
+  },
+  "motes": {
+   "frac": 0.0071,
+   "cx": 0.503,
+   "cy": 0.436,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.006,
+   "y1": 0.972
+  },
+  "bow": {
+   "frac": 0.0143,
+   "cx": 0.571,
+   "cy": 0.452,
+   "x0": 0.304,
+   "x1": 0.639,
+   "y0": 0.011,
+   "y1": 0.883
+  },
+  "arjuna": {
+   "frac": 0.1157,
+   "cx": 0.345,
+   "cy": 0.63,
+   "x0": 0.204,
+   "x1": 0.577,
+   "y0": 0.168,
+   "y1": 1.0
+  },
+  "ground": {
+   "frac": 0.4059,
+   "cx": 0.513,
+   "cy": 0.752,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.402,
+   "y1": 1.0
+  },
+  "_camera": {
+   "lens": 40.0,
+   "z": 1.45,
+   "pitch": -3.4,
+   "dof": false
+  }
+ },
+ "check_s": 26.4,
+ "render_s": 29.6,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 51.0,
+  "colour": 38.6,
+  "light": 68.1,
+  "shape": 45.5,
+  "cell": [
+   0,
+   6
+  ],
+  "median_cell_score": 25.6,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0209_Dfo935nNcs7.jpg"
+ },
+ "old_vs_reel": {
+  "score": 46.1,
+  "colour": 36.9,
+  "light": 58.8,
+  "shape": 42.0,
+  "cell": [
+   2,
+   0
+  ],
+  "median_cell_score": 33.8,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0209_Dfo935nNcs7.jpg"
+ },
+ "vs_old_frame": {
+  "score": 29.1,
+  "colour": 43.4,
+  "light": 11.7,
+  "shape": 32.7,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/concept_frames/CON-0097.jpg"
+ },
+ "target_cell": [
+  1,
+  6
+ ],
+ "vs_target_cell": {
+  "score": 19.8,
+  "colour": 42.2,
+  "light": 14.5,
+  "shape": 0.0,
+  "cell": [
+   1,
+   6
+  ]
+ },
+ "checklist": [
+  {
+   "item": "Archer at full draw, medium framing",
+   "src": "description / animation",
+   "auto": "pass",
+   "why": "arjuna 0.116"
+  },
+  {
+   "item": "Bow and nocked arrow aimed down the trunk line",
+   "src": "assets (bow_arrow_vfx)",
+   "auto": "pass",
+   "why": "bow 0.014"
+  },
+  {
+   "item": "Ancient forest: rows of trunks and canopy behind",
+   "src": "assets (ancient_forest_biome)",
+   "auto": "pass",
+   "why": "forest 0.383"
+  },
+  {
+   "item": "Sunlit sandy clearing floor",
+   "src": "palette",
+   "auto": "pass",
+   "why": "ground 0.406"
+  },
+  {
+   "item": "Crisp god rays and dust motes in the sunbeams",
+   "src": "lighting / vfx",
+   "auto": "fail",
+   "why": "rays 0.024; motes covers 0.007 < 0.01"
+  },
+  {
+   "item": "Eye-level camera",
+   "src": "camera",
+   "auto": "pass",
+   "why": "camera z_min ok; camera z_max ok; camera lens_min ok; camera lens_max ok"
+  },
+  {
+   "item": "Cool teal-green canopy shade vs warm sunlit clearing, sharp rim highlights",
+   "src": "lighting / style",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "Emerald / pine green, sunlit gold, bark brown palette, flat cel look",
+   "src": "palette / style",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 5,
+ "auto_total": 6,
+ "visual": ""
+}

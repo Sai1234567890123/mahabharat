@@ -1,0 +1,172 @@
+{
+ "concept_id": "REF-0146",
+ "title": "Bhairava trio: haloed deities over the blood-red pool in neon temple fog",
+ "build_s": 0.2,
+ "coverage": {
+  "temple": {
+   "frac": 0.5041,
+   "cx": 0.5,
+   "cy": 0.455,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.075,
+   "y1": 0.871
+  },
+  "deities": {
+   "frac": 0.0986,
+   "cx": 0.5,
+   "cy": 0.49,
+   "x0": 0.179,
+   "x1": 0.821,
+   "y0": 0.361,
+   "y1": 0.614
+  },
+  "eyes_fire": {
+   "frac": 0.009,
+   "cx": 0.5,
+   "cy": 0.52,
+   "x0": 0.263,
+   "x1": 0.737,
+   "y0": 0.486,
+   "y1": 0.549
+  },
+  "ground": {
+   "frac": 0.1321,
+   "cx": 0.5,
+   "cy": 0.927,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.602,
+   "y1": 1.0
+  },
+  "pool": {
+   "frac": 0.1281,
+   "cx": 0.5,
+   "cy": 0.69,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.627,
+   "y1": 0.752
+  },
+  "beams": {
+   "frac": 0.2277,
+   "cx": 0.484,
+   "cy": 0.199,
+   "x0": 0.0,
+   "x1": 0.994,
+   "y0": 0.0,
+   "y1": 0.621
+  },
+  "fog": {
+   "frac": 0.1491,
+   "cx": 0.49,
+   "cy": 0.541,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.451,
+   "y1": 0.633
+  },
+  "_camera": {
+   "lens": 30.0,
+   "z": 1.15,
+   "pitch": 3.4,
+   "dof": false
+  }
+ },
+ "check_s": 0.2,
+ "render_s": 2.5,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 54.5,
+  "colour": 46.7,
+  "light": 69.1,
+  "shape": 46.6,
+  "cell": [
+   4,
+   9
+  ],
+  "median_cell_score": 28.0,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0146_DBOcKwayl76.jpg"
+ },
+ "target_cell": [
+  8,
+  9
+ ],
+ "vs_target_cell": {
+  "score": 25.6,
+  "colour": 43.0,
+  "light": 30.1,
+  "shape": 0.0,
+  "cell": [
+   8,
+   9
+  ]
+ },
+ "checklist": [
+  {
+   "item": "Three imposing deity figures with ornate circular halos",
+   "src": "end_beats",
+   "auto": "pass",
+   "why": "deities 0.099"
+  },
+  {
+   "item": "Glowing eyes and chest ember flames",
+   "src": "vfx_elements",
+   "auto": "pass",
+   "why": "eyes_fire 0.009"
+  },
+  {
+   "item": "Prismatic emerald / magenta / cyan god-ray beams behind",
+   "src": "end_beats / vfx_elements",
+   "auto": "pass",
+   "why": "beams 0.228"
+  },
+  {
+   "item": "Blood-red reflecting pool in the foreground",
+   "src": "middle_beats / mahabharata_application",
+   "auto": "pass",
+   "why": "pool 0.128"
+  },
+  {
+   "item": "Mossy stone temple architecture",
+   "src": "art_style / start_beats",
+   "auto": "pass",
+   "why": "temple 0.504"
+  },
+  {
+   "item": "Imposing low symmetrical angle",
+   "src": "camera_angle",
+   "auto": "pass",
+   "why": "camera z_max ok; camera pitch_min ok"
+  },
+  {
+   "item": "High-contrast magenta, crimson and neon emerald volumetric fog with emissive glare",
+   "src": "lighting",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "Mossy stone grey, blood crimson, neon emerald, electric magenta/cyan, white core",
+   "src": "palette",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 6,
+ "auto_total": 6,
+ "sanity": {
+  "ok": true,
+  "flags": [],
+  "lum_mean": 0.368,
+  "lum_std": 0.281,
+  "edges": 0.161,
+  "subject_cover": 0.968,
+  "tagged_cover": 1.249
+ },
+ "gate": "fail",
+ "visual": {
+  "6": "pending",
+  "7": "pending"
+ }
+}

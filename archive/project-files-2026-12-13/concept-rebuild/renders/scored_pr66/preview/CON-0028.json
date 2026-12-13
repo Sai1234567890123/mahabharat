@@ -1,0 +1,133 @@
+{
+ "concept_id": "CON-0028",
+ "title": "Garuda Banking Through Dawn Clouds",
+ "build_s": 0.4,
+ "coverage": {
+  "garuda": {
+   "frac": 0.0906,
+   "cx": 0.47,
+   "cy": 0.524,
+   "x0": 0.0,
+   "x1": 0.962,
+   "y0": 0.19,
+   "y1": 0.816
+  },
+  "birds": {
+   "frac": 0.0116,
+   "cx": 0.606,
+   "cy": 0.853,
+   "x0": 0.063,
+   "x1": 1.0,
+   "y0": 0.559,
+   "y1": 1.0
+  },
+  "clouds": {
+   "frac": 0.5693,
+   "cx": 0.446,
+   "cy": 0.599,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.061,
+   "y1": 1.0
+  },
+  "ground": {
+   "frac": 0.0
+  },
+  "_camera": {
+   "lens": 35.0,
+   "z": 9.0,
+   "pitch": 23.8,
+   "dof": false
+  }
+ },
+ "check_s": 0.2,
+ "render_s": 1.2,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 54.1,
+  "colour": 72.4,
+  "light": 38.1,
+  "shape": 51.3,
+  "cell": [
+   2,
+   0
+  ],
+  "median_cell_score": 49.8,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0010_Dflb6FNzBAf.jpg"
+ },
+ "old_vs_reel": {
+  "score": 49.0,
+  "colour": 57.1,
+  "light": 33.0,
+  "shape": 58.1,
+  "cell": [
+   1,
+   0
+  ],
+  "median_cell_score": 35.4,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0010_Dflb6FNzBAf.jpg"
+ },
+ "vs_old_frame": {
+  "score": 31.5,
+  "colour": 38.5,
+  "light": 17.0,
+  "shape": 40.0,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/concept_frames/CON-0028.jpg"
+ },
+ "target_cell": null,
+ "checklist": [
+  {
+   "item": "Colossal winged Garuda seen from behind, wings beating up",
+   "src": "description / assets",
+   "auto": "pass",
+   "why": "garuda 0.091"
+  },
+  {
+   "item": "Trailing smaller celestial birds",
+   "src": "description / assets / animation",
+   "auto": "pass",
+   "why": "birds 0.012"
+  },
+  {
+   "item": "Rose-gold cloud break / cloud banks",
+   "src": "description / assets",
+   "auto": "pass",
+   "why": "clouds 0.569"
+  },
+  {
+   "item": "35 mm upward chase",
+   "src": "camera",
+   "auto": "pass",
+   "why": "camera lens_min ok; camera lens_max ok; camera pitch_min ok"
+  },
+  {
+   "item": "Warm peach sky backlight through translucent feather edges",
+   "src": "lighting",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "Epic, airy, transcendent sky flight scale",
+   "src": "vfx / story",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 4,
+ "auto_total": 4,
+ "sanity": {
+  "ok": true,
+  "flags": [],
+  "lum_mean": 0.647,
+  "lum_std": 0.144,
+  "edges": 0.052,
+  "subject_cover": 0.102,
+  "tagged_cover": 0.671
+ },
+ "gate": "pass",
+ "visual": {
+  "4": "partial: peach-lilac backlit sky and amber-lit feather edges read, but clouds are soft hazy blobs rather than a defined rose-gold cloud break and the sun is a pale disc",
+  "5": "partial: colossal wingspan over a swirl of small birds gives scale and lift; Garuda is a primitive eagle (no rig), body and crown read crude"
+ }
+}

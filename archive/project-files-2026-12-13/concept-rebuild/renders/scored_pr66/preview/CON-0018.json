@@ -1,0 +1,169 @@
+{
+ "concept_id": "CON-0018",
+ "title": "Crimson Ash Ashwatthama Reveal",
+ "build_s": 4.8,
+ "coverage": {
+  "embers": {
+   "frac": 0.0185,
+   "cx": 0.568,
+   "cy": 0.764,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.0,
+   "y1": 1.0
+  },
+  "weapon": {
+   "frac": 0.0084,
+   "cx": 0.569,
+   "cy": 0.495,
+   "x0": 0.536,
+   "x1": 0.614,
+   "y0": 0.346,
+   "y1": 0.615
+  },
+  "hero": {
+   "frac": 0.0481,
+   "cx": 0.481,
+   "cy": 0.656,
+   "x0": 0.395,
+   "x1": 0.564,
+   "y0": 0.363,
+   "y1": 0.899
+  },
+  "set": {
+   "frac": 0.1493,
+   "cx": 0.46,
+   "cy": 0.647,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.402,
+   "y1": 0.832
+  },
+  "ground": {
+   "frac": 0.2143,
+   "cx": 0.46,
+   "cy": 0.884,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.715,
+   "y1": 1.0
+  },
+  "mist": {
+   "frac": 0.2064,
+   "cx": 0.498,
+   "cy": 0.832,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.676,
+   "y1": 1.0
+  },
+  "_camera": {
+   "lens": 26.0,
+   "z": 0.45,
+   "pitch": 11.1,
+   "dof": false
+  }
+ },
+ "check_s": 26.0,
+ "render_s": 27.6,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 43.4,
+  "colour": 37.0,
+  "light": 68.0,
+  "shape": 22.2,
+  "cell": [
+   2,
+   7
+  ],
+  "median_cell_score": 19.5,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0006_Dfw1Loez37-.jpg"
+ },
+ "old_vs_reel": {
+  "score": 39.8,
+  "colour": 28.4,
+  "light": 60.4,
+  "shape": 29.1,
+  "cell": [
+   0,
+   6
+  ],
+  "median_cell_score": 27.2,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0006_Dfw1Loez37-.jpg"
+ },
+ "vs_old_frame": {
+  "score": 20.0,
+  "colour": 20.0,
+  "light": 16.6,
+  "shape": 24.1,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/concept_frames/CON-0018.jpg"
+ },
+ "target_cell": null,
+ "checklist": [
+  {
+   "item": "Cursed cloaked warrior revealed, centre frame",
+   "src": "description / assets",
+   "auto": "pass",
+   "why": "hero 0.048"
+  },
+  {
+   "item": "Burning weapon in his grip",
+   "src": "description",
+   "auto": "pass",
+   "why": "weapon 0.008"
+  },
+  {
+   "item": "Glowing red embers on the ground and drifting ash",
+   "src": "description / lighting",
+   "auto": "pass",
+   "why": "embers 0.018"
+  },
+  {
+   "item": "Ground-height mist",
+   "src": "lighting",
+   "auto": "pass",
+   "why": "mist 0.206"
+  },
+  {
+   "item": "Ruined battlefield set behind (wrecks, dead trees, ridge)",
+   "src": "story / assets",
+   "auto": "pass",
+   "why": "set 0.149"
+  },
+  {
+   "item": "Low hero angle looking up",
+   "src": "camera",
+   "auto": "pass",
+   "why": "camera z_max ok; camera pitch_min ok; camera lens_max ok"
+  },
+  {
+   "item": "Ground fog and ash under a crimson-black sky",
+   "src": "lighting / palette",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "Ominous supernatural dark-mythic omen, clean polish",
+   "src": "vfx / story",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 6,
+ "auto_total": 6,
+ "sanity": {
+  "ok": true,
+  "flags": [],
+  "lum_mean": 0.164,
+  "lum_std": 0.212,
+  "edges": 0.097,
+  "subject_cover": 0.224,
+  "tagged_cover": 0.645
+ },
+ "gate": "pass",
+ "visual": {
+  "6": "pass: crimson-black sky with a red sun glow, glowing coals, rising embers and ash over a low pink-red ground haze",
+  "7": "partial: low reveal of the warrior with a blazing blade among embers, wreck and dead trees reads as an omen; but the figure is lit too bright and pink by the haze (not a menacing dark form), the primitive cloak barely reads, and the hood reads as a bun (Karna rig stand-in; no Ashwatthama rig)"
+ }
+}

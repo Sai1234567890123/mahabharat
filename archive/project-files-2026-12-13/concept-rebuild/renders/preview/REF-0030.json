@@ -1,0 +1,147 @@
+{
+ "concept_id": "REF-0030",
+ "title": "Karna Charges an Astra in the Crimson Arena",
+ "build_s": 0.6,
+ "coverage": {
+  "arena": {
+   "frac": 0.8781,
+   "cx": 0.5,
+   "cy": 0.501,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.0,
+   "y1": 1.0
+  },
+  "embers": {
+   "frac": 0.0034,
+   "cx": 0.497,
+   "cy": 0.361,
+   "x0": 0.022,
+   "x1": 0.994,
+   "y0": 0.003,
+   "y1": 0.796
+  },
+  "karna": {
+   "frac": 0.0578,
+   "cx": 0.501,
+   "cy": 0.571,
+   "x0": 0.313,
+   "x1": 0.642,
+   "y0": 0.342,
+   "y1": 0.749
+  },
+  "rings": {
+   "frac": 0.0607,
+   "cx": 0.502,
+   "cy": 0.422,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.354,
+   "y1": 0.486
+  },
+  "flare": {
+   "frac": 0.0125,
+   "cx": 0.716,
+   "cy": 0.413,
+   "x0": 0.598,
+   "x1": 0.849,
+   "y0": 0.367,
+   "y1": 0.486
+  },
+  "_camera": {
+   "lens": 28.0,
+   "z": 0.8,
+   "pitch": 3.9,
+   "dof": false
+  }
+ },
+ "check_s": 26.4,
+ "render_s": 27.5,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 51.5,
+  "colour": 45.2,
+  "light": 70.3,
+  "shape": 36.8,
+  "cell": [
+   1,
+   6
+  ],
+  "median_cell_score": 36.3,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0030_DgGICr2t6cB.jpg"
+ },
+ "target_cell": [
+  1,
+  4
+ ],
+ "vs_target_cell": {
+  "score": 50.1,
+  "colour": 46.9,
+  "light": 63.9,
+  "shape": 37.8,
+  "cell": [
+   1,
+   4
+  ]
+ },
+ "checklist": [
+  {
+   "item": "Hero braced, charging power (medium-low framing)",
+   "src": "start_beats / shot_scale",
+   "auto": "pass",
+   "why": "karna 0.058"
+  },
+  {
+   "item": "Expanding cyan/magenta energy rings around the hero",
+   "src": "vfx_elements / blender_tasks",
+   "auto": "pass",
+   "why": "rings 0.061"
+  },
+  {
+   "item": "Dark crimson enclosed arena",
+   "src": "atmosphere / palette",
+   "auto": "pass",
+   "why": "arena 0.878"
+  },
+  {
+   "item": "Starburst flare at the charging hand",
+   "src": "middle_beats / vfx",
+   "auto": "pass",
+   "why": "flare 0.013"
+  },
+  {
+   "item": "Rising embers / sparks",
+   "src": "vfx_elements",
+   "auto": "pass",
+   "why": "embers 0.003"
+  },
+  {
+   "item": "Medium-low camera",
+   "src": "camera_angle",
+   "auto": "pass",
+   "why": "camera z_max ok; camera pitch_min ok"
+  },
+  {
+   "item": "Crimson-black arena lit by cyan + magenta flashes, anime cel look",
+   "src": "lighting / palette / style",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 6,
+ "auto_total": 6,
+ "sanity": {
+  "ok": true,
+  "flags": [],
+  "lum_mean": 0.13,
+  "lum_std": 0.206,
+  "edges": 0.104,
+  "subject_cover": 1.012,
+  "tagged_cover": 1.012
+ },
+ "gate": "pass",
+ "visual": {
+  "6": "pass: crimson-black arena, white/cyan/magenta ring streaks across the frame, posterized cel look; no DAW UI (not ours to copy)"
+ }
+}

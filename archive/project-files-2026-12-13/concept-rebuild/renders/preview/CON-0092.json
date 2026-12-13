@@ -1,0 +1,145 @@
+{
+ "concept_id": "CON-0092",
+ "title": "Radial Fire-Vortex Hand Reach POV",
+ "build_s": 1.1,
+ "coverage": {
+  "vortex": {
+   "frac": 0.4161,
+   "cx": 0.495,
+   "cy": 0.346,
+   "x0": 0.0,
+   "x1": 0.997,
+   "y0": 0.0,
+   "y1": 0.888
+  },
+  "karna": {
+   "frac": 0.0059,
+   "cx": 0.504,
+   "cy": 0.498,
+   "x0": 0.473,
+   "x1": 0.527,
+   "y0": 0.296,
+   "y1": 0.615
+  },
+  "ground": {
+   "frac": 0.3719,
+   "cx": 0.513,
+   "cy": 0.753,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.453,
+   "y1": 1.0
+  },
+  "arjuna": {
+   "frac": 0.043,
+   "cx": 0.511,
+   "cy": 0.898,
+   "x0": 0.0,
+   "x1": 0.84,
+   "y0": 0.687,
+   "y1": 1.0
+  },
+  "_camera": {
+   "lens": 24.0,
+   "z": 1.62,
+   "pitch": -2.8,
+   "dof": false
+  }
+ },
+ "check_s": 33.7,
+ "render_s": 32.8,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 50.0,
+  "colour": 41.2,
+  "light": 68.2,
+  "shape": 39.2,
+  "cell": [
+   2,
+   8
+  ],
+  "median_cell_score": 24.3,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0031_DfSa6WFzkjo.jpg"
+ },
+ "old_vs_reel": {
+  "score": 42.6,
+  "colour": 31.1,
+  "light": 67.2,
+  "shape": 27.2,
+  "cell": [
+   1,
+   5
+  ],
+  "median_cell_score": 23.2,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0031_DfSa6WFzkjo.jpg"
+ },
+ "vs_old_frame": {
+  "score": 46.2,
+  "colour": 38.0,
+  "light": 43.8,
+  "shape": 58.5,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/concept_frames/CON-0092.jpg"
+ },
+ "target_cell": [
+  6,
+  1
+ ],
+ "vs_target_cell": {
+  "score": 39.7,
+  "colour": 34.2,
+  "light": 58.0,
+  "shape": 24.8,
+  "cell": [
+   6,
+   1
+  ]
+ },
+ "checklist": [
+  {
+   "item": "Dark-silhouetted foreground hands reaching into frame (POV)",
+   "src": "description / assets",
+   "auto": "pass",
+   "why": "arjuna 0.043"
+  },
+  {
+   "item": "Blinding radial swirling fire tunnel",
+   "src": "description / assets",
+   "auto": "pass",
+   "why": "vortex 0.416"
+  },
+  {
+   "item": "Enemy silhouette masked inside the fire tunnel",
+   "src": "description",
+   "auto": "pass",
+   "why": "karna 0.006"
+  },
+  {
+   "item": "Subjective POV 24 mm",
+   "src": "camera",
+   "auto": "pass",
+   "why": "camera lens_max ok"
+  },
+  {
+   "item": "Intense radial core backlight turning everything in front to silhouette",
+   "src": "lighting",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "Crimson / burnt orange / cream-white core / pitch-black silhouettes",
+   "src": "palette",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "2D cel anime look with heavy additive glow",
+   "src": "style",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 4,
+ "auto_total": 4,
+ "visual": ""
+}

@@ -1,0 +1,167 @@
+{
+ "concept_id": "CON-0071",
+ "title": "Noise-Driven Bounce Light Sync",
+ "build_s": 0.7,
+ "coverage": {
+  "lightning": {
+   "frac": 0.0852,
+   "cx": 0.357,
+   "cy": 0.236,
+   "x0": 0.056,
+   "x1": 0.592,
+   "y0": 0.0,
+   "y1": 0.508
+  },
+  "snow": {
+   "frac": 0.0016,
+   "cx": 0.568,
+   "cy": 0.486,
+   "x0": 0.016,
+   "x1": 1.0,
+   "y0": 0.0,
+   "y1": 0.933
+  },
+  "set": {
+   "frac": 0.448,
+   "cx": 0.492,
+   "cy": 0.598,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.117,
+   "y1": 0.916
+  },
+  "karna": {
+   "frac": 0.0778,
+   "cx": 0.49,
+   "cy": 0.766,
+   "x0": 0.348,
+   "x1": 0.608,
+   "y0": 0.397,
+   "y1": 1.0
+  },
+  "ground": {
+   "frac": 0.1087,
+   "cx": 0.514,
+   "cy": 0.931,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.844,
+   "y1": 1.0
+  },
+  "_camera": {
+   "lens": 30.0,
+   "z": 0.55,
+   "pitch": 11.0,
+   "dof": false
+  }
+ },
+ "check_s": 28.3,
+ "render_s": 27.7,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 55.4,
+  "colour": 58.6,
+  "light": 70.3,
+  "shape": 34.1,
+  "cell": [
+   2,
+   3
+  ],
+  "median_cell_score": 30.9,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0024_Dfn-cXuxtpd.jpg"
+ },
+ "old_vs_reel": {
+  "score": 38.5,
+  "colour": 43.7,
+  "light": 54.3,
+  "shape": 14.0,
+  "cell": [
+   8,
+   8
+  ],
+  "median_cell_score": 28.7,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0024_Dfn-cXuxtpd.jpg"
+ },
+ "vs_old_frame": {
+  "score": 12.5,
+  "colour": 17.0,
+  "light": 18.6,
+  "shape": 0.0,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/concept_frames/CON-0071.jpg"
+ },
+ "target_cell": [
+  2,
+  0
+ ],
+ "vs_target_cell": {
+  "score": 55.1,
+  "colour": 57.3,
+  "light": 71.4,
+  "shape": 33.7,
+  "cell": [
+   2,
+   0
+  ]
+ },
+ "checklist": [
+  {
+   "item": "Hero rig crouched centre frame (Karna)",
+   "src": "required_assets / shot_scale",
+   "auto": "pass",
+   "why": "karna 0.078"
+  },
+  {
+   "item": "Jagged neon-green lightning energy cards from the grip",
+   "src": "animation / vfx",
+   "auto": "pass",
+   "why": "lightning 0.085"
+  },
+  {
+   "item": "Drifting snow / spark video cards",
+   "src": "animation / vfx",
+   "auto": "pass",
+   "why": "snow 0.002"
+  },
+  {
+   "item": "Night camp lane set behind (tents, cart, wall)",
+   "src": "atmosphere",
+   "auto": "pass",
+   "why": "set 0.448"
+  },
+  {
+   "item": "Low-angle locked hero shot",
+   "src": "camera_plan / camera_angle",
+   "auto": "pass",
+   "why": "camera z_max ok; camera pitch_min ok; camera lens_max ok"
+  },
+  {
+   "item": "Scene lit almost entirely by the green emissive light wrapping onto armour",
+   "src": "lighting",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "Charcoal / slate / snow-white / neon-green palette, heavy green bloom",
+   "src": "palette / vfx",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 5,
+ "auto_total": 5,
+ "sanity": {
+  "ok": true,
+  "flags": [],
+  "lum_mean": 0.261,
+  "lum_std": 0.312,
+  "edges": 0.127,
+  "subject_cover": 0.613,
+  "tagged_cover": 0.721
+ },
+ "gate": "pass",
+ "visual": {
+  "5": "pass: dark lane lit mostly by the green grip light; armour and face catch green wrap",
+  "6": "partial: charcoal/slate/green with bloom and snow flecks; ground reads slate not snow-white, no real snow drifts"
+ }
+}

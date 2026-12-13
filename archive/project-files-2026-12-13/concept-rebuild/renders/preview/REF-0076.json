@@ -1,0 +1,139 @@
+{
+ "concept_id": "REF-0076",
+ "title": "Cosmic Energy Pillar: Krishna in the Nebula Void",
+ "build_s": 2.9,
+ "coverage": {
+  "beam": {
+   "frac": 0.2925,
+   "cx": 0.349,
+   "cy": 0.75,
+   "x0": 0.0,
+   "x1": 0.765,
+   "y0": 0.0,
+   "y1": 1.0
+  },
+  "stardust": {
+   "frac": 0.0022,
+   "cx": 0.489,
+   "cy": 0.524,
+   "x0": 0.0,
+   "x1": 0.994,
+   "y0": 0.006,
+   "y1": 0.994
+  },
+  "hero": {
+   "frac": 0.0825,
+   "cx": 0.639,
+   "cy": 0.656,
+   "x0": 0.369,
+   "x1": 0.983,
+   "y0": 0.429,
+   "y1": 0.909
+  },
+  "nebula": {
+   "frac": 0.6743,
+   "cx": 0.554,
+   "cy": 0.414,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.009,
+   "y1": 1.0
+  },
+  "_camera": {
+   "lens": 30.0,
+   "z": 0.2,
+   "pitch": 17.8,
+   "dof": false
+  }
+ },
+ "check_s": 27.0,
+ "render_s": 28.2,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 45.0,
+  "colour": 55.8,
+  "light": 51.0,
+  "shape": 25.3,
+  "cell": [
+   2,
+   5
+  ],
+  "median_cell_score": 26.5,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0076_Db3Jt0nOeXP.jpg"
+ },
+ "target_cell": [
+  3,
+  1
+ ],
+ "vs_target_cell": {
+  "score": 34.6,
+  "colour": 47.8,
+  "light": 33.5,
+  "shape": 20.5,
+  "cell": [
+   3,
+   1
+  ]
+ },
+ "checklist": [
+  {
+   "item": "Gold-crowned deity figure floating weightless",
+   "src": "start_beats",
+   "auto": "pass",
+   "why": "hero 0.083"
+  },
+  {
+   "item": "Blinding white-cyan energy pillar / beam",
+   "src": "middle_beats / vfx",
+   "auto": "fail",
+   "why": "beam 0.292; beam not upper_half (cx 0.349, cy 0.75)"
+  },
+  {
+   "item": "Violet-blue nebula clouds filling the void",
+   "src": "atmosphere",
+   "auto": "pass",
+   "why": "nebula 0.674"
+  },
+  {
+   "item": "Drifting stardust",
+   "src": "atmosphere",
+   "auto": "pass",
+   "why": "stardust 0.002"
+  },
+  {
+   "item": "Dramatic tilted cosmic angle",
+   "src": "camera_angle",
+   "auto": "pass",
+   "why": "camera pitch_min ok"
+  },
+  {
+   "item": "Self-illuminated cyan-white plasma with warm gold speculars on jewelry",
+   "src": "lighting",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "Deep space black, violet nebula, sapphire blue palette",
+   "src": "palette",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 4,
+ "auto_total": 5,
+ "sanity": {
+  "ok": true,
+  "flags": [],
+  "lum_mean": 0.472,
+  "lum_std": 0.268,
+  "edges": 0.072,
+  "subject_cover": 1.049,
+  "tagged_cover": 1.052
+ },
+ "gate": "fail",
+ "visual": {
+  "5": "pending",
+  "6": "pending"
+ }
+}

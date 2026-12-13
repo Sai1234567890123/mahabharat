@@ -1,0 +1,150 @@
+{
+ "concept_id": "REF-0221",
+ "title": "Homecoming Down the Sabha Nave",
+ "build_s": 0.9,
+ "coverage": {
+  "hall": {
+   "frac": 0.6395,
+   "cx": 0.5,
+   "cy": 0.383,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.0,
+   "y1": 0.955
+  },
+  "banners": {
+   "frac": 0.0723,
+   "cx": 0.5,
+   "cy": 0.211,
+   "x0": 0.078,
+   "x1": 0.922,
+   "y0": 0.0,
+   "y1": 0.497
+  },
+  "doors": {
+   "frac": 0.0114,
+   "cx": 0.5,
+   "cy": 0.496,
+   "x0": 0.464,
+   "x1": 0.536,
+   "y0": 0.369,
+   "y1": 0.631
+  },
+  "guards": {
+   "frac": 0.0449,
+   "cx": 0.515,
+   "cy": 0.729,
+   "x0": 0.235,
+   "x1": 0.771,
+   "y0": 0.536,
+   "y1": 0.966
+  },
+  "carpet": {
+   "frac": 0.0798,
+   "cx": 0.5,
+   "cy": 0.864,
+   "x0": 0.31,
+   "x1": 0.69,
+   "y0": 0.626,
+   "y1": 1.0
+  },
+  "arjuna": {
+   "frac": 0.0027,
+   "cx": 0.5,
+   "cy": 0.75,
+   "x0": 0.486,
+   "x1": 0.514,
+   "y0": 0.682,
+   "y1": 0.821
+  },
+  "_camera": {
+   "lens": 24.0,
+   "z": 3.2,
+   "pitch": 3.0,
+   "dof": false
+  }
+ },
+ "check_s": 2.0,
+ "render_s": 6.2,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 40.1,
+  "colour": 48.3,
+  "light": 53.7,
+  "shape": 14.6,
+  "cell": [
+   1,
+   0
+  ],
+  "median_cell_score": 32.1,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0221_DeuUzx-Mpgv.jpg"
+ },
+ "target_cell": [
+  1,
+  4
+ ],
+ "vs_target_cell": {
+  "score": 34.5,
+  "colour": 54.0,
+  "light": 44.6,
+  "shape": 0.0,
+  "cell": [
+   1,
+   4
+  ]
+ },
+ "checklist": [
+  {
+   "item": "Grand pillared marble hall (Hastinapura Sabha)",
+   "src": "blender_tasks / shot_scale",
+   "auto": "pass",
+   "why": "hall 0.639"
+  },
+  {
+   "item": "Royal sapphire-blue carpet down the nave",
+   "src": "palette / middle_beats",
+   "auto": "pass",
+   "why": "carpet 0.080"
+  },
+  {
+   "item": "Banner array of sapphire and gold",
+   "src": "blender_tasks",
+   "auto": "pass",
+   "why": "banners 0.072"
+  },
+  {
+   "item": "Guards lining both sides of the hall",
+   "src": "start/middle beats",
+   "auto": "pass",
+   "why": "guards 0.045"
+  },
+  {
+   "item": "Returning hero on the carpet",
+   "src": "mahabharata_application",
+   "auto": "pass",
+   "why": "arjuna 0.003"
+  },
+  {
+   "item": "Tall doors open to cool daylight with volumetric beams",
+   "src": "lighting / vfx",
+   "auto": "pass",
+   "why": "doors 0.011"
+  },
+  {
+   "item": "Wide symmetric eye-level establishing framing",
+   "src": "camera_angle",
+   "auto": "pass",
+   "why": "camera lens_max ok"
+  },
+  {
+   "item": "Cool slate/marble white, sapphire blue, obsidian, warm antique gold trim; solemn cool light",
+   "src": "palette / lighting",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 7,
+ "auto_total": 7,
+ "visual": ""
+}

@@ -1,0 +1,139 @@
+{
+ "concept_id": "CON-0159",
+ "title": "Cobalt Mandala Plates, Top-Down Animatic (Sudarshana Chakra Motif)",
+ "build_s": 0.2,
+ "coverage": {
+  "ground": {
+   "frac": 0.2818,
+   "cx": 0.504,
+   "cy": 0.447,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.0,
+   "y1": 1.0
+  },
+  "ink": {
+   "frac": 0.1711,
+   "cx": 0.504,
+   "cy": 0.514,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.0,
+   "y1": 1.0
+  },
+  "plates": {
+   "frac": 0.5022,
+   "cx": 0.496,
+   "cy": 0.525,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.0,
+   "y1": 1.0
+  },
+  "chakra": {
+   "frac": 0.0449,
+   "cx": 0.5,
+   "cy": 0.5,
+   "x0": 0.348,
+   "x1": 0.652,
+   "y0": 0.229,
+   "y1": 0.771
+  },
+  "_camera": {
+   "lens": 60.0,
+   "z": 34.0,
+   "pitch": -90.0,
+   "dof": false
+  }
+ },
+ "check_s": 0.3,
+ "render_s": 2.6,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 36.8,
+  "colour": 34.1,
+  "light": 35.4,
+  "shape": 41.5,
+  "cell": [
+   2,
+   8
+  ],
+  "median_cell_score": 23.4,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0247_Df9xsC0xJNt.jpg"
+ },
+ "old_vs_reel": {
+  "score": 38.4,
+  "colour": 46.4,
+  "light": 36.8,
+  "shape": 31.1,
+  "cell": [
+   0,
+   3
+  ],
+  "median_cell_score": 26.9,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0247_Df9xsC0xJNt.jpg"
+ },
+ "vs_old_frame": {
+  "score": 25.8,
+  "colour": 23.4,
+  "light": 6.7,
+  "shape": 50.8,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/concept_frames/CON-0159.jpg"
+ },
+ "target_cell": [
+  4,
+  6
+ ],
+ "vs_target_cell": {
+  "score": 0.0,
+  "note": "no cell (4, 6)"
+ },
+ "checklist": [
+  {
+   "item": "Round ceramic plates laid flat, overlapping / stacking, filling the frame",
+   "src": "description / animation",
+   "auto": "pass",
+   "why": "plates 0.502"
+  },
+  {
+   "item": "Central plate carries a spoked Sudarshana-chakra mandala",
+   "src": "story purpose",
+   "auto": "pass",
+   "why": "chakra 0.045"
+  },
+  {
+   "item": "Cobalt / indigo ink rings and petal motifs on the plates",
+   "src": "lighting/palette",
+   "auto": "pass",
+   "why": "ink 0.171"
+  },
+  {
+   "item": "Soft lavender-grey wash ground between plates",
+   "src": "palette",
+   "auto": "pass",
+   "why": "ground 0.282"
+  },
+  {
+   "item": "Flat top-down orthographic-style overhead camera",
+   "src": "camera",
+   "auto": "pass",
+   "why": "camera pitch_max ok; camera lens_min ok"
+  },
+  {
+   "item": "Clean flat even storyboard lighting, no hard shadows",
+   "src": "lighting",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "Cobalt/indigo ink on lavender + white porcelain palette",
+   "src": "palette",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 5,
+ "auto_total": 5,
+ "visual": ""
+}

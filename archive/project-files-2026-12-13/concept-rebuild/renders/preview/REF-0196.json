@@ -1,0 +1,163 @@
+{
+ "concept_id": "REF-0196",
+ "title": "Karna in tall olive grass before eroded slate mountains, overcast",
+ "build_s": 0.4,
+ "coverage": {
+  "mountains": {
+   "frac": 0.1401,
+   "cx": 0.598,
+   "cy": 0.451,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.245,
+   "y1": 0.589
+  },
+  "karna": {
+   "frac": 0.0533,
+   "cx": 0.475,
+   "cy": 0.55,
+   "x0": 0.352,
+   "x1": 0.603,
+   "y0": 0.367,
+   "y1": 0.777
+  },
+  "cape": {
+   "frac": 0.0219,
+   "cx": 0.735,
+   "cy": 0.562,
+   "x0": 0.536,
+   "x1": 0.95,
+   "y0": 0.48,
+   "y1": 0.611
+  },
+  "grass": {
+   "frac": 0.2535,
+   "cx": 0.509,
+   "cy": 0.756,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.542,
+   "y1": 1.0
+  },
+  "ground": {
+   "frac": 0.1391,
+   "cx": 0.476,
+   "cy": 0.887,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.589,
+   "y1": 1.0
+  },
+  "fog": {
+   "frac": 0.1383,
+   "cx": 0.54,
+   "cy": 0.588,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.505,
+   "y1": 0.674
+  },
+  "_camera": {
+   "lens": 30.0,
+   "z": 0.85,
+   "pitch": 5.8,
+   "dof": false
+  }
+ },
+ "check_s": 26.3,
+ "render_s": 27.2,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 48.5,
+  "colour": 52.7,
+  "light": 51.7,
+  "shape": 39.8,
+  "cell": [
+   8,
+   5
+  ],
+  "median_cell_score": 21.3,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0196_DfIEYjlMSHH.jpg"
+ },
+ "target_cell": [
+  5,
+  2
+ ],
+ "vs_target_cell": {
+  "score": 34.9,
+  "colour": 44.3,
+  "light": 5.9,
+  "shape": 57.7,
+  "cell": [
+   5,
+   2
+  ]
+ },
+ "checklist": [
+  {
+   "item": "Armoured warrior (Karna) hero placed on the terrain",
+   "src": "start_beats / middle_beats",
+   "auto": "pass",
+   "why": "karna 0.053"
+  },
+  {
+   "item": "Cloth-sim cape / uttariya",
+   "src": "middle_beats / mahabharata_application",
+   "auto": "pass",
+   "why": "cape 0.022"
+  },
+  {
+   "item": "Tall scattered olive-green grass",
+   "src": "middle_beats / palette",
+   "auto": "pass",
+   "why": "grass 0.254"
+  },
+  {
+   "item": "Eroded heightfield mountains / canyon terrain",
+   "src": "start_beats",
+   "auto": "pass",
+   "why": "mountains 0.140"
+  },
+  {
+   "item": "Ground-hugging fog cards",
+   "src": "vfx_elements",
+   "auto": "pass",
+   "why": "fog 0.138"
+  },
+  {
+   "item": "Low-angle vertical hero shot",
+   "src": "camera_angle",
+   "auto": "pass",
+   "why": "camera z_max ok; camera pitch_min ok"
+  },
+  {
+   "item": "Overcast diffused sky light with bright misty horizon backlight",
+   "src": "lighting",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "Muted olive grass, slate-grey fog, weathered bronze/gunmetal armour, warm ochre rock accents",
+   "src": "palette",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 6,
+ "auto_total": 6,
+ "sanity": {
+  "ok": true,
+  "flags": [],
+  "lum_mean": 0.528,
+  "lum_std": 0.204,
+  "edges": 0.161,
+  "subject_cover": 0.075,
+  "tagged_cover": 0.746
+ },
+ "gate": "fail",
+ "visual": {
+  "6": "pending",
+  "7": "pending"
+ }
+}

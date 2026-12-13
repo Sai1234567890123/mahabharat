@@ -1,0 +1,162 @@
+{
+ "concept_id": "REF-0295",
+ "title": "Arjuna Crests the Ridge above the Sea of Clouds (Gandhamadana Trek)",
+ "build_s": 0.6,
+ "coverage": {
+  "flags": {
+   "frac": 0.0201,
+   "cx": 0.157,
+   "cy": 0.202,
+   "x0": 0.061,
+   "x1": 0.257,
+   "y0": 0.053,
+   "y1": 0.52
+  },
+  "sky_clouds": {
+   "frac": 0.0872,
+   "cx": 0.548,
+   "cy": 0.318,
+   "x0": 0.145,
+   "x1": 1.0,
+   "y0": 0.251,
+   "y1": 0.392
+  },
+  "ashram": {
+   "frac": 0.0276,
+   "cx": 0.774,
+   "cy": 0.386,
+   "x0": 0.587,
+   "x1": 0.978,
+   "y0": 0.276,
+   "y1": 0.473
+  },
+  "arjuna": {
+   "frac": 0.0141,
+   "cx": 0.742,
+   "cy": 0.468,
+   "x0": 0.687,
+   "x1": 0.799,
+   "y0": 0.361,
+   "y1": 0.574
+  },
+  "cloud_sea": {
+   "frac": 0.1244,
+   "cx": 0.577,
+   "cy": 0.508,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.42,
+   "y1": 0.643
+  },
+  "slope": {
+   "frac": 0.4329,
+   "cx": 0.469,
+   "cy": 0.782,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.486,
+   "y1": 1.0
+  },
+  "_camera": {
+   "lens": 26.0,
+   "z": 2.6,
+   "pitch": -6.1,
+   "dof": false
+  }
+ },
+ "check_s": 26.0,
+ "render_s": 26.3,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 30.9,
+  "colour": 37.5,
+  "light": 20.6,
+  "shape": 35.3,
+  "cell": [
+   1,
+   9
+  ],
+  "median_cell_score": 22.2,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0295_DdY1hEjIwN0.jpg"
+ },
+ "target_cell": [
+  2,
+  4
+ ],
+ "vs_target_cell": {
+  "score": 18.0,
+  "colour": 34.9,
+  "light": 8.4,
+  "shape": 9.5,
+  "cell": [
+   2,
+   4
+  ]
+ },
+ "checklist": [
+  {
+   "item": "Hero cresting the sunlit cliff edge",
+   "src": "end_beats",
+   "auto": "pass",
+   "why": "arjuna 0.014"
+  },
+  {
+   "item": "Volumetric sea of clouds below",
+   "src": "end_beats / vfx",
+   "auto": "fail",
+   "why": "cloud_sea covers 0.124 < 0.15"
+  },
+  {
+   "item": "Distant hilltop monastery / ashram",
+   "src": "end_beats",
+   "auto": "pass",
+   "why": "ashram 0.028"
+  },
+  {
+   "item": "Sunlit sage-green grassy slope with rocks",
+   "src": "palette",
+   "auto": "pass",
+   "why": "slope 0.433"
+  },
+  {
+   "item": "Crisp blue sky with white cloud banks",
+   "src": "palette",
+   "auto": "pass",
+   "why": "sky_clouds 0.087"
+  },
+  {
+   "item": "Prayer-flag pole on the ridge",
+   "src": "middle_beats",
+   "auto": "pass",
+   "why": "flags 0.020"
+  },
+  {
+   "item": "Scenic side-tracking vista angle",
+   "src": "camera_angle",
+   "auto": "pass",
+   "why": "camera pitch_min ok; camera pitch_max ok"
+  },
+  {
+   "item": "Golden-hour sunbeams + blue-sky rim; sage green, amber, violet, sky blue, white clouds",
+   "src": "lighting / palette",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 6,
+ "auto_total": 7,
+ "sanity": {
+  "ok": true,
+  "flags": [],
+  "lum_mean": 0.647,
+  "lum_std": 0.147,
+  "edges": 0.053,
+  "subject_cover": 0.495,
+  "tagged_cover": 0.706
+ },
+ "gate": "fail",
+ "visual": {
+  "7": "pending"
+ }
+}

@@ -1,0 +1,144 @@
+{
+ "concept_id": "REF-0366",
+ "title": "Kurukshetra: broken chariot wheel soaring over silhouetted soldiers in amber dust",
+ "build_s": 0.3,
+ "coverage": {
+  "debris": {
+   "frac": 0.0054,
+   "cx": 0.476,
+   "cy": 0.388,
+   "x0": 0.141,
+   "x1": 0.768,
+   "y0": 0.006,
+   "y1": 0.771
+  },
+  "wheel": {
+   "frac": 0.0554,
+   "cx": 0.51,
+   "cy": 0.427,
+   "x0": 0.357,
+   "x1": 0.665,
+   "y0": 0.184,
+   "y1": 0.67
+  },
+  "soldiers": {
+   "frac": 0.1761,
+   "cx": 0.421,
+   "cy": 0.799,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.453,
+   "y1": 0.978
+  },
+  "fires": {
+   "frac": 0.009,
+   "cx": 0.461,
+   "cy": 0.889,
+   "x0": 0.0,
+   "x1": 0.934,
+   "y0": 0.821,
+   "y1": 0.933
+  },
+  "ground": {
+   "frac": 0.089,
+   "cx": 0.507,
+   "cy": 0.946,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.849,
+   "y1": 1.0
+  },
+  "dust": {
+   "frac": 0.6239,
+   "cx": 0.515,
+   "cy": 0.687,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.268,
+   "y1": 1.0
+  },
+  "_camera": {
+   "lens": 28.0,
+   "z": 0.9,
+   "pitch": 13.8,
+   "dof": false
+  }
+ },
+ "check_s": 0.5,
+ "render_s": 105.3,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 32.6,
+  "colour": 56.5,
+  "light": 15.1,
+  "shape": 25.3,
+  "cell": [
+   2,
+   6
+  ],
+  "median_cell_score": 29.6,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0366_C_ST21XpnMT.jpg"
+ },
+ "target_cell": [
+  4,
+  3
+ ],
+ "vs_target_cell": {
+  "score": 31.4,
+  "colour": 53.1,
+  "light": 14.9,
+  "shape": 25.3,
+  "cell": [
+   4,
+   3
+  ]
+ },
+ "checklist": [
+  {
+   "item": "Upright broken chariot wheel soaring mid-air",
+   "src": "middle_beats",
+   "auto": "pass",
+   "why": "wheel 0.055"
+  },
+  {
+   "item": "Silhouetted soldiers clashing below",
+   "src": "middle_beats / lighting",
+   "auto": "pass",
+   "why": "soldiers 0.176"
+  },
+  {
+   "item": "Thick amber dust clouds",
+   "src": "vfx_elements / atmosphere",
+   "auto": "pass",
+   "why": "dust 0.624"
+  },
+  {
+   "item": "Airborne dirt and splinter debris",
+   "src": "vfx_elements",
+   "auto": "pass",
+   "why": "debris 0.005"
+  },
+  {
+   "item": "Small bright orange ground fires",
+   "src": "palette / vfx_elements",
+   "auto": "pass",
+   "why": "fires 0.009"
+  },
+  {
+   "item": "Low angle into the backlight",
+   "src": "camera_angle",
+   "auto": "pass",
+   "why": "camera pitch_min ok; camera z_max ok"
+  },
+  {
+   "item": "Blinding warm amber sun backlight through dust, stark charcoal silhouettes, scorched sepia/ochre palette",
+   "src": "lighting / palette",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 6,
+ "auto_total": 6,
+ "visual": ""
+}

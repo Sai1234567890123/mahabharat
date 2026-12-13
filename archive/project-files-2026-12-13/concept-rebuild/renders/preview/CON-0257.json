@@ -1,0 +1,145 @@
+{
+ "concept_id": "CON-0257",
+ "title": "Patala Wrath: The Gada Thrust at the Lens",
+ "build_s": 0.8,
+ "coverage": {
+  "cavern": {
+   "frac": 0.8692,
+   "cx": 0.509,
+   "cy": 0.479,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.0,
+   "y1": 1.0
+  },
+  "embers": {
+   "frac": 0.0012,
+   "cx": 0.587,
+   "cy": 0.442,
+   "x0": 0.028,
+   "x1": 0.991,
+   "y0": 0.0,
+   "y1": 1.0
+  },
+  "arjuna": {
+   "frac": 0.06,
+   "cx": 0.507,
+   "cy": 0.734,
+   "x0": 0.433,
+   "x1": 0.58,
+   "y0": 0.335,
+   "y1": 1.0
+  },
+  "gada": {
+   "frac": 0.0696,
+   "cx": 0.38,
+   "cy": 0.559,
+   "x0": 0.27,
+   "x1": 0.492,
+   "y0": 0.363,
+   "y1": 0.76
+  },
+  "_camera": {
+   "lens": 20.0,
+   "z": 0.45,
+   "pitch": 24.6,
+   "dof": false
+  }
+ },
+ "check_s": 31.1,
+ "render_s": 32.5,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 60.7,
+  "colour": 86.5,
+  "light": 49.7,
+  "shape": 43.3,
+  "cell": [
+   6,
+   6
+  ],
+  "median_cell_score": 26.9,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0324_DbajZaOMzHt.jpg"
+ },
+ "old_vs_reel": {
+  "score": 26.1,
+  "colour": 13.4,
+  "light": 35.3,
+  "shape": 30.3,
+  "cell": [
+   2,
+   6
+  ],
+  "median_cell_score": 17.6,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0324_DbajZaOMzHt.jpg"
+ },
+ "vs_old_frame": {
+  "score": 18.5,
+  "colour": 17.5,
+  "light": 22.0,
+  "shape": 15.4,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/concept_frames/CON-0257.jpg"
+ },
+ "target_cell": [
+  4,
+  6
+ ],
+ "vs_target_cell": {
+  "score": 14.9,
+  "colour": 27.3,
+  "light": 15.3,
+  "shape": 0.0,
+  "cell": [
+   4,
+   6
+  ]
+ },
+ "checklist": [
+  {
+   "item": "Mighty warrior hero lunging toward camera",
+   "src": "description",
+   "auto": "fail",
+   "why": "arjuna covers 0.060 < 0.12"
+  },
+  {
+   "item": "Golden gada thrusting directly toward the lens",
+   "src": "camera",
+   "auto": "pass",
+   "why": "gada 0.070"
+  },
+  {
+   "item": "Pitch-black Patala cavern walls",
+   "src": "lighting",
+   "auto": "pass",
+   "why": "cavern 0.869"
+  },
+  {
+   "item": "Drifting fire embers",
+   "src": "lighting / assets",
+   "auto": "fail",
+   "why": "embers covers 0.001 < 0.002"
+  },
+  {
+   "item": "Extreme foreshortened low-angle wide lens",
+   "src": "camera",
+   "auto": "pass",
+   "why": "camera lens_max ok; camera z_max ok; camera pitch_min ok"
+  },
+  {
+   "item": "Molten-amber and crimson lava underlighting against black stone",
+   "src": "lighting",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "Molten gold, ember orange, blood crimson, bronze, obsidian-umber palette",
+   "src": "palette",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 3,
+ "auto_total": 5,
+ "visual": ""
+}

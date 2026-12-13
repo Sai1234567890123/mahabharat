@@ -1,0 +1,156 @@
+{
+ "concept_id": "REF-0355",
+ "title": "Ashwatthama Enters the Firelit Pandava Camp",
+ "build_s": 0.1,
+ "coverage": {
+  "tents": {
+   "frac": 0.1168,
+   "cx": 0.456,
+   "cy": 0.458,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.307,
+   "y1": 0.574
+  },
+  "embers": {
+   "frac": 0.0009,
+   "cx": 0.547,
+   "cy": 0.429,
+   "x0": 0.006,
+   "x1": 1.0,
+   "y0": 0.32,
+   "y1": 0.549
+  },
+  "raider": {
+   "frac": 0.0518,
+   "cx": 0.8,
+   "cy": 0.537,
+   "x0": 0.553,
+   "x1": 1.0,
+   "y0": 0.339,
+   "y1": 0.712
+  },
+  "warriors": {
+   "frac": 0.0371,
+   "cx": 0.403,
+   "cy": 0.525,
+   "x0": 0.0,
+   "x1": 0.933,
+   "y0": 0.448,
+   "y1": 0.592
+  },
+  "fires": {
+   "frac": 0.0616,
+   "cx": 0.538,
+   "cy": 0.528,
+   "x0": 0.0,
+   "x1": 0.927,
+   "y0": 0.448,
+   "y1": 0.611
+  },
+  "ground": {
+   "frac": 0.4069,
+   "cx": 0.486,
+   "cy": 0.795,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.558,
+   "y1": 1.0
+  },
+  "_camera": {
+   "lens": 28.0,
+   "z": 1.2,
+   "pitch": 0.9,
+   "dof": false
+  }
+ },
+ "check_s": 0.2,
+ "render_s": 1.5,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 55.9,
+  "colour": 46.1,
+  "light": 74.5,
+  "shape": 45.7,
+  "cell": [
+   8,
+   9
+  ],
+  "median_cell_score": 19.8,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0355_DdUOJazgvgK.jpg"
+ },
+ "target_cell": [
+  9,
+  2
+ ],
+ "vs_target_cell": {
+  "score": 51.4,
+  "colour": 40.7,
+  "light": 71.3,
+  "shape": 40.8,
+  "cell": [
+   9,
+   2
+  ]
+ },
+ "checklist": [
+  {
+   "item": "Row of blazing bonfires / braziers",
+   "src": "end_beats / vfx",
+   "auto": "pass",
+   "why": "fires 0.062"
+  },
+  {
+   "item": "Dark warrior silhouettes around the fires",
+   "src": "end_beats",
+   "auto": "pass",
+   "why": "warriors 0.037"
+  },
+  {
+   "item": "War tents of the camp",
+   "src": "mahabharata_application",
+   "auto": "pass",
+   "why": "tents 0.117"
+  },
+  {
+   "item": "Hooded raider with a torch in the foreground",
+   "src": "mahabharata_application / end_beats",
+   "auto": "pass",
+   "why": "raider 0.052"
+  },
+  {
+   "item": "Glowing ember trails",
+   "src": "vfx_elements",
+   "auto": "pass",
+   "why": "embers 0.001"
+  },
+  {
+   "item": "Low-angle firelit hero framing",
+   "src": "camera_angle",
+   "auto": "pass",
+   "why": "camera z_max ok; camera pitch_min ok"
+  },
+  {
+   "item": "Warm orange firelight against deep black-teal night; chiaroscuro",
+   "src": "lighting / palette",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 6,
+ "auto_total": 6,
+ "sanity": {
+  "ok": true,
+  "flags": [],
+  "lum_mean": 0.151,
+  "lum_std": 0.267,
+  "edges": 0.07,
+  "subject_cover": 0.268,
+  "tagged_cover": 0.675
+ },
+ "gate": "pass",
+ "visual": {
+  "6": "pending"
+ }
+}

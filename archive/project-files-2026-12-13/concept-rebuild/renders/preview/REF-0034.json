@@ -1,0 +1,166 @@
+{
+ "concept_id": "REF-0034",
+ "title": "Colossal golden Gada revealed in the skylit temple vault",
+ "build_s": 0.7,
+ "coverage": {
+  "cavern": {
+   "frac": 0.7721,
+   "cx": 0.484,
+   "cy": 0.472,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.0,
+   "y1": 1.0
+  },
+  "gada": {
+   "frac": 0.1159,
+   "cx": 0.48,
+   "cy": 0.425,
+   "x0": 0.24,
+   "x1": 0.721,
+   "y0": 0.172,
+   "y1": 0.639
+  },
+  "dust": {
+   "frac": 0.0006,
+   "cx": 0.362,
+   "cy": 0.588,
+   "x0": 0.011,
+   "x1": 0.922,
+   "y0": 0.182,
+   "y1": 0.947
+  },
+  "embers": {
+   "frac": 0.0033,
+   "cx": 0.305,
+   "cy": 0.845,
+   "x0": 0.0,
+   "x1": 0.978,
+   "y0": 0.386,
+   "y1": 1.0
+  },
+  "figure": {
+   "frac": 0.0639,
+   "cx": 0.788,
+   "cy": 0.911,
+   "x0": 0.52,
+   "x1": 1.0,
+   "y0": 0.752,
+   "y1": 1.0
+  },
+  "rays": {
+   "frac": 0.1771,
+   "cx": 0.443,
+   "cy": 0.558,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.129,
+   "y1": 1.0
+  },
+  "arjuna": {
+   "frac": 0.0
+  },
+  "_camera": {
+   "lens": 20.0,
+   "z": 1.0,
+   "pitch": 43.4,
+   "dof": false
+  }
+ },
+ "check_s": 26.9,
+ "render_s": 27.9,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 59.3,
+  "colour": 84.7,
+  "light": 52.6,
+  "shape": 37.6,
+  "cell": [
+   3,
+   9
+  ],
+  "median_cell_score": 30.4,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0034_DgJ5YGwGgQs.jpg"
+ },
+ "target_cell": [
+  0,
+  1
+ ],
+ "vs_target_cell": {
+  "score": 14.6,
+  "colour": 40.7,
+  "light": 1.0,
+  "shape": 0.0,
+  "cell": [
+   0,
+   1
+  ]
+ },
+ "checklist": [
+  {
+   "item": "Colossal golden gada suspended in the skylight shaft",
+   "src": "start_beats / mahabharata_application",
+   "auto": "pass",
+   "why": "gada 0.116"
+  },
+  {
+   "item": "Robed figure seen from behind gazing up",
+   "src": "start_beats",
+   "auto": "pass",
+   "why": "figure 0.064"
+  },
+  {
+   "item": "Carved cavern walls and skylight ceiling",
+   "src": "blender_tasks",
+   "auto": "pass",
+   "why": "cavern 0.772"
+  },
+  {
+   "item": "Volumetric skylight shafts",
+   "src": "lighting / vfx_elements",
+   "auto": "pass",
+   "why": "rays 0.177"
+  },
+  {
+   "item": "Floor embers and drifting temple dust",
+   "src": "start_beats / vfx_elements",
+   "auto": "pass",
+   "why": "embers 0.003"
+  },
+  {
+   "item": "Extreme low angle looking up at the colossal weapon",
+   "src": "camera_angle",
+   "auto": "pass",
+   "why": "camera pitch_min ok; camera z_max ok"
+  },
+  {
+   "item": "God-rays in dark stone shaft: warm sunlit beams, deep umber shadow",
+   "src": "lighting",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "Burnished antique gold, temple umber, bright sunlit ivory",
+   "src": "palette",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 6,
+ "auto_total": 6,
+ "sanity": {
+  "ok": true,
+  "flags": [],
+  "lum_mean": 0.164,
+  "lum_std": 0.223,
+  "edges": 0.144,
+  "subject_cover": 0.955,
+  "tagged_cover": 1.133
+ },
+ "gate": "fail",
+ "visual": {
+  "6": "partial: warm sky shafts from the skylight onto the gada, deep umber cavern; the vault is much darker than the reel slide and the skylight opening smaller, so the target cell scores low",
+  "7": "partial: burnished gold gada, umber rock, ember orange; ivory sky only in the small opening"
+ }
+}

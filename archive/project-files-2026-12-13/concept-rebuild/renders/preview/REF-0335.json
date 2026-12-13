@@ -1,0 +1,147 @@
+{
+ "concept_id": "REF-0335",
+ "title": "Pashupatastra Wakes: Blue Shockwave Rings around Arjuna, from Above",
+ "build_s": 1.1,
+ "coverage": {
+  "ground": {
+   "frac": 0.7736,
+   "cx": 0.501,
+   "cy": 0.506,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.0,
+   "y1": 1.0
+  },
+  "ruins": {
+   "frac": 0.1216,
+   "cx": 0.497,
+   "cy": 0.46,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.091,
+   "y1": 0.928
+  },
+  "shock": {
+   "frac": 0.4516,
+   "cx": 0.5,
+   "cy": 0.504,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.216,
+   "y1": 0.793
+  },
+  "arjuna": {
+   "frac": 0.0034,
+   "cx": 0.501,
+   "cy": 0.492,
+   "x0": 0.464,
+   "x1": 0.559,
+   "y0": 0.467,
+   "y1": 0.527
+  },
+  "trishul": {
+   "frac": 0.0001,
+   "cx": 0.558,
+   "cy": 0.508,
+   "x0": 0.542,
+   "x1": 0.575,
+   "y0": 0.508,
+   "y1": 0.511
+  },
+  "_camera": {
+   "lens": 30.0,
+   "z": 16.0,
+   "pitch": -87.9,
+   "dof": false
+  }
+ },
+ "check_s": 25.2,
+ "render_s": 27.3,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 39.3,
+  "colour": 55.1,
+  "light": 38.2,
+  "shape": 22.1,
+  "cell": [
+   5,
+   1
+  ],
+  "median_cell_score": 20.9,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0335_Da2f5pjtYDz.jpg"
+ },
+ "target_cell": [
+  2,
+  0
+ ],
+ "vs_target_cell": {
+  "score": 31.0,
+  "colour": 30.3,
+  "light": 46.9,
+  "shape": 13.3,
+  "cell": [
+   2,
+   0
+  ]
+ },
+ "checklist": [
+  {
+   "item": "Warrior at the centre seen from above (crimson cape)",
+   "src": "start_beats",
+   "auto": "fail",
+   "why": "arjuna covers 0.003 < 0.004"
+  },
+  {
+   "item": "Expanding electric-blue shockwave rings",
+   "src": "start_beats / vfx",
+   "auto": "pass",
+   "why": "shock 0.452"
+  },
+  {
+   "item": "Incandescent golden trishul",
+   "src": "palette / start_beats",
+   "auto": "fail",
+   "why": "trishul covers 0.000 < 0.0008"
+  },
+  {
+   "item": "Ash-brown stone ruins / rubble",
+   "src": "start_beats / palette",
+   "auto": "pass",
+   "why": "ruins 0.122"
+  },
+  {
+   "item": "Dusty brown ground",
+   "src": "palette",
+   "auto": "pass",
+   "why": "ground 0.774"
+  },
+  {
+   "item": "Top-down 90-degree aerial",
+   "src": "camera_angle",
+   "auto": "pass",
+   "why": "camera pitch_max ok"
+  },
+  {
+   "item": "Electric cyan-blue energy light on ash brown, midnight-slate shadows, gold accent",
+   "src": "lighting / palette",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 4,
+ "auto_total": 6,
+ "sanity": {
+  "ok": true,
+  "flags": [],
+  "lum_mean": 0.623,
+  "lum_std": 0.391,
+  "edges": 0.033,
+  "subject_cover": 0.577,
+  "tagged_cover": 1.35
+ },
+ "gate": "fail",
+ "visual": {
+  "6": "pending"
+ }
+}

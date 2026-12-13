@@ -1,0 +1,169 @@
+{
+ "concept_id": "CON-0180",
+ "title": "Karna struck, suspended above the massed army",
+ "build_s": 1.4,
+ "coverage": {
+  "storm": {
+   "frac": 0.5619,
+   "cx": 0.465,
+   "cy": 0.388,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.0,
+   "y1": 0.709
+  },
+  "karna": {
+   "frac": 0.006,
+   "cx": 0.5,
+   "cy": 0.282,
+   "x0": 0.455,
+   "x1": 0.545,
+   "y0": 0.184,
+   "y1": 0.38
+  },
+  "spear": {
+   "frac": 0.0024,
+   "cx": 0.41,
+   "cy": 0.384,
+   "x0": 0.323,
+   "x1": 0.524,
+   "y0": 0.207,
+   "y1": 0.52
+  },
+  "wings": {
+   "frac": 0.0119,
+   "cx": 0.521,
+   "cy": 0.28,
+   "x0": 0.395,
+   "x1": 0.649,
+   "y0": 0.207,
+   "y1": 0.363
+  },
+  "crowd": {
+   "frac": 0.028,
+   "cx": 0.551,
+   "cy": 0.886,
+   "x0": 0.003,
+   "x1": 1.0,
+   "y0": 0.816,
+   "y1": 0.927
+  },
+  "ground": {
+   "frac": 0.0973,
+   "cx": 0.494,
+   "cy": 0.953,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.888,
+   "y1": 1.0
+  },
+  "_camera": {
+   "lens": 20.0,
+   "z": 2.2,
+   "pitch": 20.8,
+   "dof": false
+  }
+ },
+ "check_s": 1.9,
+ "render_s": 3.6,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 43.7,
+  "colour": 53.8,
+  "light": 46.3,
+  "shape": 28.9,
+  "cell": [
+   6,
+   1
+  ],
+  "median_cell_score": 31.3,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0069_DexOu7MMHfK.jpg"
+ },
+ "old_vs_reel": {
+  "score": 42.9,
+  "colour": 24.2,
+  "light": 64.1,
+  "shape": 40.2,
+  "cell": [
+   8,
+   0
+  ],
+  "median_cell_score": 21.5,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0069_DexOu7MMHfK.jpg"
+ },
+ "vs_old_frame": {
+  "score": 20.0,
+  "colour": 29.3,
+  "light": 27.6,
+  "shape": 0.3,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/concept_frames/CON-0180.jpg"
+ },
+ "target_cell": [
+  9,
+  2
+ ],
+ "vs_target_cell": {
+  "score": 31.2,
+  "colour": 65.4,
+  "light": 23.8,
+  "shape": 0.0,
+  "cell": [
+   9,
+   2
+  ]
+ },
+ "checklist": [
+  {
+   "item": "Armoured warrior (Karna) suspended mid-air",
+   "src": "description",
+   "auto": "fail",
+   "why": "karna covers 0.006 < 0.03"
+  },
+  {
+   "item": "Spear shaft at his chest (the wound)",
+   "src": "description / assets",
+   "auto": "pass",
+   "why": "spear 0.002"
+  },
+  {
+   "item": "Tattered off-white wing-like cloth behind him",
+   "src": "description / palette",
+   "auto": "fail",
+   "why": "wings covers 0.012 < 0.03"
+  },
+  {
+   "item": "Vast army massed far below with crimson banners",
+   "src": "description / assets",
+   "auto": "pass",
+   "why": "crowd 0.028"
+  },
+  {
+   "item": "Oppressive storm-cloud ceiling",
+   "src": "vfx",
+   "auto": "pass",
+   "why": "storm 0.562"
+  },
+  {
+   "item": "Steep upward low-angle",
+   "src": "camera",
+   "auto": "pass",
+   "why": "camera pitch_min ok"
+  },
+  {
+   "item": "Overcast storm-diffused zenith light, desaturated steel-slate with bronze, bone-white and crimson",
+   "src": "lighting / palette",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "Gritty desaturated live-action dark-fantasy grade",
+   "src": "style",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 4,
+ "auto_total": 6,
+ "visual": ""
+}

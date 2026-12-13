@@ -1,0 +1,142 @@
+{
+ "concept_id": "REF-0195",
+ "title": "Deva Descent Past the Monsoon Cloud Tower",
+ "build_s": 1.1,
+ "coverage": {
+  "sky": {
+   "frac": 0.2115,
+   "cx": 0.497,
+   "cy": 0.106,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.0,
+   "y1": 0.31
+  },
+  "cloud": {
+   "frac": 0.7452,
+   "cx": 0.492,
+   "cy": 0.601,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.194,
+   "y1": 1.0
+  },
+  "plains": {
+   "frac": 0.0429,
+   "cx": 0.643,
+   "cy": 0.695,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.301,
+   "y1": 1.0
+  },
+  "diver": {
+   "frac": 0.0003,
+   "cx": 0.64,
+   "cy": 0.461,
+   "x0": 0.615,
+   "x1": 0.67,
+   "y0": 0.458,
+   "y1": 0.467
+  },
+  "ground": {
+   "frac": 0.0
+  },
+  "_camera": {
+   "lens": 26.0,
+   "z": 210.0,
+   "pitch": -33.1,
+   "dof": false
+  }
+ },
+ "check_s": 0.7,
+ "render_s": 2.2,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 54.4,
+  "colour": 49.5,
+  "light": 69.0,
+  "shape": 43.1,
+  "cell": [
+   9,
+   2
+  ],
+  "median_cell_score": 43.5,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0195_Dc_HiLxDHOS.jpg"
+ },
+ "target_cell": [
+  2,
+  3
+ ],
+ "vs_target_cell": {
+  "score": 49.8,
+  "colour": 47.0,
+  "light": 74.0,
+  "shape": 24.8,
+  "cell": [
+   2,
+   3
+  ]
+ },
+ "checklist": [
+  {
+   "item": "Towering sunlit cumulonimbus filling the frame",
+   "src": "start_beats",
+   "auto": "pass",
+   "why": "cloud 0.745"
+  },
+  {
+   "item": "Tiny dark diver near the cloud crown (scale)",
+   "src": "start_beats / shot_scale",
+   "auto": "pass",
+   "why": "diver 0.000"
+  },
+  {
+   "item": "Deep cobalt sky sliver",
+   "src": "palette",
+   "auto": "pass",
+   "why": "sky 0.211"
+  },
+  {
+   "item": "Patchwork plains far below",
+   "src": "palette / mahabharata_application",
+   "auto": "pass",
+   "why": "plains 0.043"
+  },
+  {
+   "item": "High angle looking down past the diver",
+   "src": "camera_angle",
+   "auto": "pass",
+   "why": "camera pitch_max ok"
+  },
+  {
+   "item": "Golden-hour light on the crowns, cool slate-blue shadow in the rift",
+   "src": "lighting",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "Palette cobalt sky, amber-gold highlights, slate-blue shadows, emerald/ochre ground",
+   "src": "palette",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 5,
+ "auto_total": 5,
+ "sanity": {
+  "ok": true,
+  "flags": [],
+  "lum_mean": 0.446,
+  "lum_std": 0.191,
+  "edges": 0.088,
+  "subject_cover": 0.043,
+  "tagged_cover": 1.0
+ },
+ "gate": "pass",
+ "visual": {
+  "5": "partial: warm golden sun on the upper billows, slate-blue shadowed masses lower down, cobalt sky band; but the billows are lumpy opaque spheres (no volume wisps, kept cheap), and the far plains showed too much brown (cloud deck widened after preview 2, unrendered)",
+  "6": "pass: amber-gold, slate-blue, cobalt sky and a dark ground match the cell; the diver is a sub-pixel speck at preview size (reads only at full size)"
+ }
+}

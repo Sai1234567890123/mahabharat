@@ -1,0 +1,170 @@
+{
+ "concept_id": "CON-0006",
+ "title": "Divya-Drishti Tactical Storm Reveal",
+ "build_s": 0.4,
+ "coverage": {
+  "mandala_frame": {
+   "frac": 0.6873,
+   "cx": 0.5,
+   "cy": 0.5,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.0,
+   "y1": 1.0
+  },
+  "colossi": {
+   "frac": 0.1107,
+   "cx": 0.494,
+   "cy": 0.509,
+   "x0": 0.263,
+   "x1": 0.718,
+   "y0": 0.168,
+   "y1": 0.709
+  },
+  "motes": {
+   "frac": 0.0005,
+   "cx": 0.544,
+   "cy": 0.537,
+   "x0": 0.307,
+   "x1": 0.724,
+   "y0": 0.358,
+   "y1": 0.782
+  },
+  "ground": {
+   "frac": 0.0768,
+   "cx": 0.504,
+   "cy": 0.775,
+   "x0": 0.282,
+   "x1": 0.721,
+   "y0": 0.654,
+   "y1": 0.922
+  },
+  "haze": {
+   "frac": 0.8333,
+   "cx": 0.5,
+   "cy": 0.416,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.0,
+   "y1": 0.832
+  },
+  "smoke": {
+   "frac": 0.076,
+   "cx": 0.551,
+   "cy": 0.882,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.838,
+   "y1": 1.0
+  },
+  "_camera": {
+   "lens": 35.0,
+   "z": 2.5,
+   "pitch": 4.4,
+   "dof": false
+  }
+ },
+ "check_s": 0.4,
+ "render_s": 78.8,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 41.0,
+  "colour": 34.5,
+  "light": 52.4,
+  "shape": 35.3,
+  "cell": [
+   2,
+   2
+  ],
+  "median_cell_score": 20.6,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0002_Dd1uP50Pp18.jpg"
+ },
+ "old_vs_reel": {
+  "score": 35.9,
+  "colour": 28.6,
+  "light": 30.9,
+  "shape": 50.2,
+  "cell": [
+   1,
+   1
+  ],
+  "median_cell_score": 11.9,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0002_Dd1uP50Pp18.jpg"
+ },
+ "vs_old_frame": {
+  "score": 14.2,
+  "colour": 17.6,
+  "light": 23.0,
+  "shape": 0.0,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/concept_frames/CON-0006.jpg"
+ },
+ "target_cell": [
+  8,
+  3
+ ],
+ "vs_target_cell": {
+  "score": 33.3,
+  "colour": 33.9,
+  "light": 61.2,
+  "shape": 0.0,
+  "cell": [
+   8,
+   3
+  ]
+ },
+ "checklist": [
+  {
+   "item": "Centered circular brass / mandala astrolabe vignette",
+   "src": "camera / assets",
+   "auto": "pass",
+   "why": "mandala_frame 0.687"
+  },
+  {
+   "item": "Colossal forms looming in the dust",
+   "src": "description / vfx",
+   "auto": "pass",
+   "why": "colossi 0.111"
+  },
+  {
+   "item": "Smoke-choked night dust",
+   "src": "description",
+   "auto": "pass",
+   "why": "smoke 0.076"
+  },
+  {
+   "item": "Height fog",
+   "src": "assets",
+   "auto": "pass",
+   "why": "haze 0.833"
+  },
+  {
+   "item": "Emerald-gold atmospheric haze",
+   "src": "lighting",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "Obscured storm silhouettes (not lit detail)",
+   "src": "animation / vfx",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 4,
+ "auto_total": 4,
+ "sanity": {
+  "ok": true,
+  "flags": [],
+  "lum_mean": 0.175,
+  "lum_std": 0.28,
+  "edges": 0.072,
+  "subject_cover": 0.798,
+  "tagged_cover": 1.785
+ },
+ "gate": "fail",
+ "visual": {
+  "4": "pass: emerald haze with a gold-white core glow behind the giant; brass rim now catches a warm glint",
+  "5": "partial: elephants, chariot and giant read as dark looming shapes through fog, but the elephant howdahs are still lit grey detail, not pure silhouette"
+ }
+}

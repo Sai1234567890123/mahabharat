@@ -1,0 +1,160 @@
+{
+ "concept_id": "CON-0329",
+ "title": "Campfire beneath the colossal moon (Vanaparva night dialogue)",
+ "build_s": 1.5,
+ "coverage": {
+  "moon": {
+   "frac": 0.2226,
+   "cx": 0.433,
+   "cy": 0.306,
+   "x0": 0.213,
+   "x1": 0.661,
+   "y0": 0.0,
+   "y1": 0.704
+  },
+  "fire": {
+   "frac": 0.0462,
+   "cx": 0.561,
+   "cy": 0.872,
+   "x0": 0.411,
+   "x1": 0.718,
+   "y0": 0.151,
+   "y1": 1.0
+  },
+  "hills": {
+   "frac": 0.1135,
+   "cx": 0.526,
+   "cy": 0.637,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.536,
+   "y1": 0.732
+  },
+  "heroes": {
+   "frac": 0.0835,
+   "cx": 0.501,
+   "cy": 0.824,
+   "x0": 0.0,
+   "x1": 0.906,
+   "y0": 0.57,
+   "y1": 1.0
+  },
+  "ground": {
+   "frac": 0.1808,
+   "cx": 0.487,
+   "cy": 0.845,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.709,
+   "y1": 1.0
+  },
+  "arjuna": {
+   "frac": 0.0
+  },
+  "krishna": {
+   "frac": 0.0
+  },
+  "_camera": {
+   "lens": 30.0,
+   "z": 1.0,
+   "pitch": 7.6,
+   "dof": false
+  }
+ },
+ "check_s": 2.5,
+ "render_s": 3.3,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 44.7,
+  "colour": 54.5,
+  "light": 64.3,
+  "shape": 10.3,
+  "cell": [
+   0,
+   1
+  ],
+  "median_cell_score": 34.8,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0085_DgKpWsON6yA.jpg"
+ },
+ "old_vs_reel": {
+  "score": 42.0,
+  "colour": 38.4,
+  "light": 54.5,
+  "shape": 31.7,
+  "cell": [
+   2,
+   0
+  ],
+  "median_cell_score": 29.4,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0085_DgKpWsON6yA.jpg"
+ },
+ "vs_old_frame": {
+  "score": 27.9,
+  "colour": 36.0,
+  "light": 35.8,
+  "shape": 9.4,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/concept_frames/CON-0329.jpg"
+ },
+ "target_cell": [
+  0,
+  1
+ ],
+ "vs_target_cell": {
+  "score": 44.7,
+  "colour": 54.5,
+  "light": 64.3,
+  "shape": 10.3,
+  "cell": [
+   0,
+   1
+  ]
+ },
+ "checklist": [
+  {
+   "item": "Colossal bright silver-white full moon dominating the sky",
+   "src": "description / palette",
+   "auto": "pass",
+   "why": "moon 0.223"
+  },
+  {
+   "item": "Warm flickering campfire at the group's centre",
+   "src": "description / vfx",
+   "auto": "pass",
+   "why": "fire 0.046"
+  },
+  {
+   "item": "Group of companions seated around the fire (Arjuna pointing at the moon)",
+   "src": "description",
+   "auto": "pass",
+   "why": "heroes 0.084"
+  },
+  {
+   "item": "Distant hills with warm valley settlement lights under night haze",
+   "src": "atmosphere / vfx",
+   "auto": "pass",
+   "why": "hills 0.114"
+  },
+  {
+   "item": "Eye-level wide campfire establishing shot",
+   "src": "camera",
+   "auto": "pass",
+   "why": "camera lens_max ok; camera z_max ok"
+  },
+  {
+   "item": "Warm orange firelight from below vs cool slate-blue moon rim, deep midnight-blue sky",
+   "src": "lighting / palette",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "Stylized animated-feature look with ochre fur cloak, royal blue sash, bronze skin",
+   "src": "style / palette",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 5,
+ "auto_total": 5,
+ "visual": ""
+}

@@ -1,0 +1,148 @@
+{
+ "concept_id": "CON-0093",
+ "title": "Monochromatic Crimson Eye-Glow Loom",
+ "build_s": 0.5,
+ "coverage": {
+  "embers": {
+   "frac": 0.0065,
+   "cx": 0.528,
+   "cy": 0.478,
+   "x0": 0.013,
+   "x1": 1.0,
+   "y0": 0.006,
+   "y1": 1.0
+  },
+  "villain": {
+   "frac": 0.192,
+   "cx": 0.5,
+   "cy": 0.662,
+   "x0": 0.295,
+   "x1": 0.734,
+   "y0": 0.123,
+   "y1": 1.0
+  },
+  "eyes": {
+   "frac": 0.0018,
+   "cx": 0.506,
+   "cy": 0.277,
+   "x0": 0.476,
+   "x1": 0.536,
+   "y0": 0.257,
+   "y1": 0.296
+  },
+  "haze": {
+   "frac": 0.9982,
+   "cx": 0.5,
+   "cy": 0.5,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.0,
+   "y1": 1.0
+  },
+  "ground": {
+   "frac": 0.0
+  },
+  "_camera": {
+   "lens": 85.0,
+   "z": 0.95,
+   "pitch": 6.4,
+   "dof": true
+  }
+ },
+ "check_s": 24.4,
+ "render_s": 23.6,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 31.3,
+  "colour": 52.7,
+  "light": 24.6,
+  "shape": 14.1,
+  "cell": [
+   7,
+   1
+  ],
+  "median_cell_score": 16.8,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0031_DfSa6WFzkjo.jpg"
+ },
+ "old_vs_reel": {
+  "score": 45.8,
+  "colour": 41.9,
+  "light": 69.3,
+  "shape": 23.0,
+  "cell": [
+   1,
+   8
+  ],
+  "median_cell_score": 24.5,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0031_DfSa6WFzkjo.jpg"
+ },
+ "vs_old_frame": {
+  "score": 26.3,
+  "colour": 6.4,
+  "light": 33.1,
+  "shape": 41.7,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/concept_frames/CON-0093.jpg"
+ },
+ "target_cell": null,
+ "checklist": [
+  {
+   "item": "Villain torso and head as dark contours looming in the frame",
+   "src": "description / assets",
+   "auto": "pass",
+   "why": "villain 0.192"
+  },
+  {
+   "item": "Bright white-gold glowing eyes breaking through",
+   "src": "description / lighting",
+   "auto": "pass",
+   "why": "eyes 0.002"
+  },
+  {
+   "item": "Dense monochromatic crimson haze around and behind him",
+   "src": "lighting / assets",
+   "auto": "pass",
+   "why": "haze 0.998"
+  },
+  {
+   "item": "Glowing embers drifting through the haze",
+   "src": "atmosphere",
+   "auto": "pass",
+   "why": "embers 0.006"
+  },
+  {
+   "item": "Low 85 mm close-up looking up",
+   "src": "camera",
+   "auto": "pass",
+   "why": "camera lens_min ok; camera z_max ok; camera pitch_min ok"
+  },
+  {
+   "item": "Monochrome crimson with pitch-black contours and white-gold eye cores only",
+   "src": "lighting / palette",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "Looming dread: the eyes are the only thing that cuts through",
+   "src": "story_purpose / vfx",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 5,
+ "auto_total": 5,
+ "sanity": {
+  "ok": true,
+  "flags": [],
+  "lum_mean": 0.142,
+  "lum_std": 0.088,
+  "edges": 0.09,
+  "subject_cover": 0.2,
+  "tagged_cover": 1.198
+ },
+ "gate": "pass",
+ "visual": {
+  "5": "pass: flat crimson field, near-black contoured torso, only the two white-gold eyes and embers break it (some speckle grain in the haze at 8 samples)",
+  "6": "pass: low looming figure, eyes are the focal point; embers read as streaks rather than soft drifting specks"
+ }
+}

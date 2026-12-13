@@ -1,0 +1,126 @@
+{
+ "concept_id": "REF-0345",
+ "title": "Krishna Rides the Turquoise Yamuna Wave",
+ "build_s": 0.4,
+ "coverage": {
+  "wave": {
+   "frac": 1.0,
+   "cx": 0.5,
+   "cy": 0.5,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.0,
+   "y1": 1.0
+  },
+  "foam": {
+   "frac": 0.0
+  },
+  "krishna": {
+   "frac": 0.0
+  },
+  "canyon": {
+   "frac": 0.0
+  },
+  "motes": {
+   "frac": 0.0
+  },
+  "_camera": {
+   "lens": 26.0,
+   "z": 1.6,
+   "pitch": 2.8,
+   "dof": false
+  }
+ },
+ "check_s": 28.1,
+ "render_s": 29.9,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 19.4,
+  "colour": 6.8,
+  "light": 48.7,
+  "shape": 0.0,
+  "cell": [
+   1,
+   6
+  ],
+  "median_cell_score": 9.2,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0345_Dd-jxh1M5rr.jpg"
+ },
+ "target_cell": [
+  2,
+  8
+ ],
+ "vs_target_cell": {
+  "score": 7.7,
+  "colour": 10.0,
+  "light": 12.1,
+  "shape": 0.0,
+  "cell": [
+   2,
+   8
+  ]
+ },
+ "checklist": [
+  {
+   "item": "Krishna gliding atop the wave",
+   "src": "start_beats",
+   "auto": "fail",
+   "why": "krishna covers 0.000 < 0.02"
+  },
+  {
+   "item": "Luminous turquoise cresting wave",
+   "src": "start_beats / vfx",
+   "auto": "pass",
+   "why": "wave 1.000"
+  },
+  {
+   "item": "Foam ribbons",
+   "src": "vfx_elements",
+   "auto": "fail",
+   "why": "foam covers 0.000 < 0.02"
+  },
+  {
+   "item": "Indigo canyon walls with violet foliage",
+   "src": "middle_beats / palette",
+   "auto": "fail",
+   "why": "canyon covers 0.000 < 0.15"
+  },
+  {
+   "item": "Floating bokeh motes",
+   "src": "vfx_elements",
+   "auto": "fail",
+   "why": "motes covers 0.000 < 0.0008"
+  },
+  {
+   "item": "Low wave-level tracking angle",
+   "src": "camera_angle",
+   "auto": "pass",
+   "why": "camera z_max ok"
+  },
+  {
+   "item": "Cool indigo/turquoise bounce with warm golden rim on blue skin and saffron cloth",
+   "src": "lighting / palette",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 2,
+ "auto_total": 6,
+ "sanity": {
+  "ok": false,
+  "flags": [
+   "flat frame: luminance spread 0.026 < 0.045",
+   "abstract frame: almost no edges (0.000)"
+  ],
+  "lum_mean": 0.758,
+  "lum_std": 0.026,
+  "edges": 0.0,
+  "subject_cover": 1.0,
+  "tagged_cover": 1.0
+ },
+ "gate": "fail",
+ "visual": {
+  "6": "pending"
+ }
+}

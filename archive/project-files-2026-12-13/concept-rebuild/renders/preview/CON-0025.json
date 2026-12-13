@@ -1,0 +1,154 @@
+{
+ "concept_id": "CON-0025",
+ "title": "Sunset Yamuna Stone Causeway",
+ "build_s": 1.7,
+ "coverage": {
+  "walkers": {
+   "frac": 0.0527,
+   "cx": 0.487,
+   "cy": 0.515,
+   "x0": 0.386,
+   "x1": 0.58,
+   "y0": 0.24,
+   "y1": 0.76
+  },
+  "bank": {
+   "frac": 0.0348,
+   "cx": 0.562,
+   "cy": 0.436,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.363,
+   "y1": 0.508
+  },
+  "water": {
+   "frac": 0.3549,
+   "cx": 0.512,
+   "cy": 0.738,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.514,
+   "y1": 1.0
+  },
+  "causeway": {
+   "frac": 0.1076,
+   "cx": 0.465,
+   "cy": 0.855,
+   "x0": 0.219,
+   "x1": 0.683,
+   "y0": 0.52,
+   "y1": 1.0
+  },
+  "clouds": {
+   "frac": 0.3196,
+   "cx": 0.477,
+   "cy": 0.248,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.034,
+   "y1": 0.475
+  },
+  "_camera": {
+   "lens": 35.0,
+   "z": 1.28,
+   "pitch": -0.1,
+   "dof": false
+  }
+ },
+ "check_s": 30.8,
+ "render_s": 70.3,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 41.5,
+  "colour": 65.4,
+  "light": 36.9,
+  "shape": 19.1,
+  "cell": [
+   0,
+   0
+  ],
+  "median_cell_score": 28.1,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0009_Dcvw9xGz6lh.jpg"
+ },
+ "old_vs_reel": {
+  "score": 34.7,
+  "colour": 53.8,
+  "light": 23.4,
+  "shape": 25.5,
+  "cell": [
+   1,
+   2
+  ],
+  "median_cell_score": 27.9,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0009_Dcvw9xGz6lh.jpg"
+ },
+ "vs_old_frame": {
+  "score": 32.5,
+  "colour": 38.3,
+  "light": 26.3,
+  "shape": 32.9,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/concept_frames/CON-0025.jpg"
+ },
+ "target_cell": [
+  0,
+  7
+ ],
+ "vs_target_cell": {
+  "score": 29.3,
+  "colour": 50.4,
+  "light": 24.1,
+  "shape": 10.5,
+  "cell": [
+   0,
+   7
+  ]
+ },
+ "checklist": [
+  {
+   "item": "Walkers seen from behind on the causeway",
+   "src": "description / camera",
+   "auto": "pass",
+   "why": "walkers 0.053"
+  },
+  {
+   "item": "Narrow weathered stone causeway leading away",
+   "src": "description / assets",
+   "auto": "pass",
+   "why": "causeway 0.108"
+  },
+  {
+   "item": "Mirror-still river water reflecting the sky",
+   "src": "description / assets",
+   "auto": "pass",
+   "why": "water 0.355"
+  },
+  {
+   "item": "Violet-gold sunset clouds",
+   "src": "description",
+   "auto": "pass",
+   "why": "clouds 0.320"
+  },
+  {
+   "item": "Low gentle 35 mm dolly behind the walkers",
+   "src": "camera",
+   "auto": "pass",
+   "why": "camera lens_min ok; camera lens_max ok; camera z_max ok"
+  },
+  {
+   "item": "Golden-hour sky light mirrored in the water",
+   "src": "lighting",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "Warm golden-orange sunset against dark silhouettes",
+   "src": "style / palette",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 5,
+ "auto_total": 5,
+ "visual": ""
+}

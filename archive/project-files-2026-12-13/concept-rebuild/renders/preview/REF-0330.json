@@ -1,0 +1,156 @@
+{
+ "concept_id": "REF-0330",
+ "title": "Golden Heaven-Beams Fall on Karna's Final Stand",
+ "build_s": 0.5,
+ "coverage": {
+  "backdrop_matte": {
+   "frac": 0.6188,
+   "cx": 0.5,
+   "cy": 0.5,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.0,
+   "y1": 1.0
+  },
+  "storm": {
+   "frac": 0.1742,
+   "cx": 0.539,
+   "cy": 0.414,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.31,
+   "y1": 0.514
+  },
+  "karna": {
+   "frac": 0.0027,
+   "cx": 0.5,
+   "cy": 0.578,
+   "x0": 0.469,
+   "x1": 0.525,
+   "y0": 0.536,
+   "y1": 0.614
+  },
+  "ground": {
+   "frac": 0.1407,
+   "cx": 0.5,
+   "cy": 0.62,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.549,
+   "y1": 0.69
+  },
+  "impact": {
+   "frac": 0.0092,
+   "cx": 0.5,
+   "cy": 0.611,
+   "x0": 0.313,
+   "x1": 0.687,
+   "y0": 0.599,
+   "y1": 0.624
+  },
+  "beams": {
+   "frac": 0.2267,
+   "cx": 0.503,
+   "cy": 0.331,
+   "x0": 0.268,
+   "x1": 0.732,
+   "y0": 0.0,
+   "y1": 0.652
+  },
+  "_camera": {
+   "lens": 22.0,
+   "z": 1.6,
+   "pitch": 4.1,
+   "dof": false
+  }
+ },
+ "check_s": 26.1,
+ "render_s": 26.5,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 79.2,
+  "colour": 75.9,
+  "light": 92.7,
+  "shape": 67.3,
+  "cell": [
+   6,
+   7
+  ],
+  "median_cell_score": 54.6,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0330_Db8RbP4ifcv.jpg"
+ },
+ "target_cell": [
+  6,
+  4
+ ],
+ "vs_target_cell": {
+  "score": 76.2,
+  "colour": 75.0,
+  "light": 87.7,
+  "shape": 64.3,
+  "cell": [
+   6,
+   4
+  ]
+ },
+ "checklist": [
+  {
+   "item": "Vertical golden heaven-beam columns",
+   "src": "middle_beats / vfx",
+   "auto": "pass",
+   "why": "beams 0.227"
+  },
+  {
+   "item": "Braced warrior under the beams",
+   "src": "middle_beats / mahabharata_application",
+   "auto": "fail",
+   "why": "karna covers 0.003 < 0.005"
+  },
+  {
+   "item": "Grey monochrome battlefield ground",
+   "src": "palette",
+   "auto": "pass",
+   "why": "ground 0.141"
+  },
+  {
+   "item": "Dark storm sky",
+   "src": "lighting",
+   "auto": "pass",
+   "why": "storm 0.174"
+  },
+  {
+   "item": "Golden impact glow / sparks at the base",
+   "src": "vfx_elements",
+   "auto": "pass",
+   "why": "impact 0.009"
+  },
+  {
+   "item": "Steep low reveal / wide",
+   "src": "camera_angle",
+   "auto": "pass",
+   "why": "camera pitch_min ok; camera pitch_max ok"
+  },
+  {
+   "item": "Flat dark grey storm light punctuated by self-lit gold; monochrome charcoal + gold; letterboxed",
+   "src": "lighting / palette",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 5,
+ "auto_total": 6,
+ "sanity": {
+  "ok": true,
+  "flags": [],
+  "lum_mean": 0.164,
+  "lum_std": 0.307,
+  "edges": 0.02,
+  "subject_cover": 0.413,
+  "tagged_cover": 1.172
+ },
+ "gate": "fail",
+ "visual": {
+  "6": "pending"
+ }
+}

@@ -1,0 +1,19 @@
+Traceback (most recent call last):
+  File "/home/user/mahabharat/studio/tools/blender/concept_rebuild/build.py", line 138, in main
+    run(cid, a.samples, a.scale, out)
+    ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/mahabharat/studio/tools/blender/concept_rebuild/build.py", line 82, in run
+    result["coverage"] = check.coverage()
+                         ~~~~~~~~~~~~~~^^
+  File "/home/user/mahabharat/studio/tools/blender/concept_rebuild/check.py", line 58, in coverage
+    by_index, (w, h) = _id_pass(lambda o: o not in vols)
+                       ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/mahabharat/studio/tools/blender/concept_rebuild/check.py", line 128, in _id_pass
+    arr = np.asarray(Image.open(tmp).convert("RGB")).astype(np.int32)
+                     ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^
+  File "/usr/local/lib/python3.13/site-packages/PIL/Image.py", line 1067, in convert
+    self.load()
+    ~~~~~~~~~^^
+  File "/usr/local/lib/python3.13/site-packages/PIL/ImageFile.py", line 444, in load
+    raise _get_oserror(err_code, encoder=False)
+OSError: unrecognized data stream contents when reading image file

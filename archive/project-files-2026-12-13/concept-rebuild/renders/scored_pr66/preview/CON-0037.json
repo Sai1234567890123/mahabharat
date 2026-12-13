@@ -1,0 +1,160 @@
+{
+ "concept_id": "CON-0037",
+ "title": "Kiritamukuta & Pleated Silk Blueprint",
+ "build_s": 0.7,
+ "coverage": {
+  "crown": {
+   "frac": 0.013,
+   "cx": 0.534,
+   "cy": 0.128,
+   "x0": 0.492,
+   "x1": 0.577,
+   "y0": 0.0,
+   "y1": 0.218
+  },
+  "aura": {
+   "frac": 0.1181,
+   "cx": 0.513,
+   "cy": 0.34,
+   "x0": 0.245,
+   "x1": 0.768,
+   "y0": 0.0,
+   "y1": 0.743
+  },
+  "krishna": {
+   "frac": 0.0885,
+   "cx": 0.523,
+   "cy": 0.556,
+   "x0": 0.382,
+   "x1": 0.674,
+   "y0": 0.201,
+   "y1": 1.0
+  },
+  "jewelry": {
+   "frac": 0.0081,
+   "cx": 0.527,
+   "cy": 0.729,
+   "x0": 0.42,
+   "x1": 0.624,
+   "y0": 0.531,
+   "y1": 0.832
+  },
+  "dhoti": {
+   "frac": 0.0317,
+   "cx": 0.51,
+   "cy": 0.895,
+   "x0": 0.433,
+   "x1": 0.605,
+   "y0": 0.749,
+   "y1": 1.0
+  },
+  "_camera": {
+   "lens": 50.0,
+   "z": 1.3,
+   "pitch": -0.5,
+   "dof": false
+  }
+ },
+ "check_s": 27.4,
+ "render_s": 31.3,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 63.7,
+  "colour": 55.6,
+  "light": 64.3,
+  "shape": 72.4,
+  "cell": [
+   1,
+   1
+  ],
+  "median_cell_score": 28.8,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0013_Df4IwpEiCe6.jpg"
+ },
+ "old_vs_reel": {
+  "score": 49.6,
+  "colour": 64.5,
+  "light": 22.2,
+  "shape": 64.0,
+  "cell": [
+   1,
+   1
+  ],
+  "median_cell_score": 28.9,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0013_Df4IwpEiCe6.jpg"
+ },
+ "vs_old_frame": {
+  "score": 44.1,
+  "colour": 54.3,
+  "light": 20.0,
+  "shape": 60.3,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/concept_frames/CON-0037.jpg"
+ },
+ "target_cell": null,
+ "checklist": [
+  {
+   "item": "Royal figure in tribhanga, centred medium shot",
+   "src": "description / animation",
+   "auto": "pass",
+   "why": "krishna 0.088"
+  },
+  {
+   "item": "Tall tapered gold Kiritamukuta crown",
+   "src": "description / assets",
+   "auto": "pass",
+   "why": "crown 0.013"
+  },
+  {
+   "item": "Keyura armlets and pearl mekhala hip-chain",
+   "src": "description / assets (jewelry kit)",
+   "auto": "pass",
+   "why": "jewelry 0.008"
+  },
+  {
+   "item": "Sheer cream pleated silk dhoti",
+   "src": "description / palette",
+   "auto": "pass",
+   "why": "dhoti 0.032"
+  },
+  {
+   "item": "Painted warm gold halo behind the head",
+   "src": "style lighting / atmosphere",
+   "auto": "pass",
+   "why": "aura 0.118"
+  },
+  {
+   "item": "Medium frontal look-dev inspection framing",
+   "src": "camera_plan / style camera_angle",
+   "auto": "pass",
+   "why": "camera lens_min ok; camera pitch_min ok; camera pitch_max ok"
+  },
+  {
+   "item": "Soft diffused ivory light on sandalwood parchment, cream silk and antique gold",
+   "src": "lighting_plan / palette",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "Serene Ajanta-revival painterly look with a blessing hand",
+   "src": "art_style / vfx_requirements / animation",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 6,
+ "auto_total": 6,
+ "sanity": {
+  "ok": true,
+  "flags": [],
+  "lum_mean": 0.678,
+  "lum_std": 0.09,
+  "edges": 0.076,
+  "subject_cover": 0.259,
+  "tagged_cover": 0.259
+ },
+ "gate": "pass",
+ "visual": {
+  "6": "pass: soft even ivory-warm light on a sandalwood parchment wall, cream pleated silk, antique gold crown, armlets and halo rays",
+  "7": "partial: kuwahara gives a gentle gouache feel and the raised blessing hand reads, but the tribhanga hip sway is subtle, the crown tip touches the top edge, the pearl mekhala is barely visible over the dhoti, and the forms read as 3D rather than Ajanta linework"
+ }
+}

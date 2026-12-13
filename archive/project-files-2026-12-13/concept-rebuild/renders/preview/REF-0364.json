@@ -1,0 +1,144 @@
+{
+ "concept_id": "REF-0364",
+ "title": "Karna's backlit reveal: ink-monochrome radial burst and storm",
+ "build_s": 0.6,
+ "coverage": {
+  "storm": {
+   "frac": 0.6207,
+   "cx": 0.471,
+   "cy": 0.401,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.0,
+   "y1": 1.0
+  },
+  "ash": {
+   "frac": 0.0054,
+   "cx": 0.516,
+   "cy": 0.488,
+   "x0": 0.013,
+   "x1": 0.994,
+   "y0": 0.022,
+   "y1": 0.994
+  },
+  "karna": {
+   "frac": 0.1484,
+   "cx": 0.494,
+   "cy": 0.631,
+   "x0": 0.288,
+   "x1": 0.633,
+   "y0": 0.145,
+   "y1": 1.0
+  },
+  "wheel": {
+   "frac": 0.1078,
+   "cx": 0.803,
+   "cy": 0.659,
+   "x0": 0.592,
+   "x1": 1.0,
+   "y0": 0.274,
+   "y1": 1.0
+  },
+  "burst": {
+   "frac": 0.1177,
+   "cx": 0.382,
+   "cy": 0.711,
+   "x0": 0.223,
+   "x1": 0.655,
+   "y0": 0.358,
+   "y1": 1.0
+  },
+  "ground": {
+   "frac": 0.0
+  },
+  "_camera": {
+   "lens": 28.0,
+   "z": 0.55,
+   "pitch": 18.7,
+   "dof": false
+  }
+ },
+ "check_s": 37.6,
+ "render_s": 41.2,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 54.1,
+  "colour": 88.6,
+  "light": 46.2,
+  "shape": 23.0,
+  "cell": [
+   2,
+   7
+  ],
+  "median_cell_score": 37.1,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0364_C9jPlsQpDFK.jpg"
+ },
+ "target_cell": [
+  7,
+  6
+ ],
+ "vs_target_cell": {
+  "score": 53.0,
+  "colour": 85.5,
+  "light": 59.5,
+  "shape": 7.3,
+  "cell": [
+   7,
+   6
+  ]
+ },
+ "checklist": [
+  {
+   "item": "Karna as a full-chested heroic figure filling the frame",
+   "src": "shot_scale / mahabharata_application",
+   "auto": "fail",
+   "why": "karna covers 0.148 < 0.18"
+  },
+  {
+   "item": "Intense white radial light burst behind the hero",
+   "src": "vfx_elements / lighting",
+   "auto": "pass",
+   "why": "burst 0.118"
+  },
+  {
+   "item": "Stormy swirling charcoal sky behind",
+   "src": "atmosphere",
+   "auto": "pass",
+   "why": "storm 0.621"
+  },
+  {
+   "item": "Floating white ash embers",
+   "src": "vfx_elements",
+   "auto": "pass",
+   "why": "ash 0.005"
+  },
+  {
+   "item": "Broken chariot wheel beside him (wheel-defense beat)",
+   "src": "mahabharata_application / blender_tasks",
+   "auto": "pass",
+   "why": "wheel 0.108"
+  },
+  {
+   "item": "Dramatic low-angle hero stance",
+   "src": "camera_angle",
+   "auto": "pass",
+   "why": "camera pitch_min ok"
+  },
+  {
+   "item": "Stark chiaroscuro: white rim and backlight, deep ink shadows",
+   "src": "lighting",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "Pure monochrome black / charcoal / white with ink-comic texture",
+   "src": "palette / art_style",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 5,
+ "auto_total": 6,
+ "visual": ""
+}

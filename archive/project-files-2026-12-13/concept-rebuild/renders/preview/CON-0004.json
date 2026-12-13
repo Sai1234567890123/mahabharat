@@ -1,0 +1,172 @@
+{
+ "concept_id": "CON-0004",
+ "title": "Aerial Agneyastra Descent",
+ "build_s": 0.4,
+ "coverage": {
+  "trail": {
+   "frac": 0.0136,
+   "cx": 0.614,
+   "cy": 0.331,
+   "x0": 0.53,
+   "x1": 0.687,
+   "y0": 0.179,
+   "y1": 0.486
+  },
+  "sparks": {
+   "frac": 0.0004,
+   "cx": 0.581,
+   "cy": 0.437,
+   "x0": 0.492,
+   "x1": 0.655,
+   "y0": 0.307,
+   "y1": 0.564
+  },
+  "astra": {
+   "frac": 0.0024,
+   "cx": 0.505,
+   "cy": 0.516,
+   "x0": 0.483,
+   "x1": 0.539,
+   "y0": 0.464,
+   "y1": 0.553
+  },
+  "army": {
+   "frac": 0.0419,
+   "cx": 0.435,
+   "cy": 0.929,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.704,
+   "y1": 1.0
+  },
+  "storm": {
+   "frac": 0.5002,
+   "cx": 0.479,
+   "cy": 0.428,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.034,
+   "y1": 0.771
+  },
+  "smoke": {
+   "frac": 0.2797,
+   "cx": 0.517,
+   "cy": 0.855,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.631,
+   "y1": 1.0
+  },
+  "ground": {
+   "frac": 0.0
+  },
+  "_camera": {
+   "lens": 24.0,
+   "z": 1.0,
+   "pitch": 23.2,
+   "dof": false
+  }
+ },
+ "check_s": 0.4,
+ "render_s": 147.8,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 41.1,
+  "colour": 39.5,
+  "light": 47.9,
+  "shape": 35.2,
+  "cell": [
+   1,
+   1
+  ],
+  "median_cell_score": 20.2,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0002_Dd1uP50Pp18.jpg"
+ },
+ "old_vs_reel": {
+  "score": 39.5,
+  "colour": 41.7,
+  "light": 36.5,
+  "shape": 40.4,
+  "cell": [
+   1,
+   1
+  ],
+  "median_cell_score": 10.6,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0002_Dd1uP50Pp18.jpg"
+ },
+ "vs_old_frame": {
+  "score": 25.3,
+  "colour": 33.8,
+  "light": 17.3,
+  "shape": 24.7,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/concept_frames/CON-0004.jpg"
+ },
+ "target_cell": [
+  0,
+  5
+ ],
+ "vs_target_cell": {
+  "score": 35.4,
+  "colour": 18.6,
+  "light": 60.2,
+  "shape": 26.2,
+  "cell": [
+   0,
+   5
+  ]
+ },
+ "checklist": [
+  {
+   "item": "Plunging fiery celestial arrow (Agneyastra)",
+   "src": "description / assets",
+   "auto": "fail",
+   "why": "astra covers 0.002 < 0.004"
+  },
+  {
+   "item": "Heavy thermal trail behind the astra",
+   "src": "description",
+   "auto": "fail",
+   "why": "trail covers 0.014 < 0.03"
+  },
+  {
+   "item": "Dark storm clouds the astra tears through",
+   "src": "description / assets",
+   "auto": "pass",
+   "why": "storm 0.500"
+  },
+  {
+   "item": "Kurukshetra battlefield below (obscured silhouettes)",
+   "src": "description / animation",
+   "auto": "pass",
+   "why": "army 0.042"
+  },
+  {
+   "item": "Steep low-to-high camera looking up",
+   "src": "camera",
+   "auto": "pass",
+   "why": "camera z_max ok; camera pitch_min ok"
+  },
+  {
+   "item": "Fiery amber backlight with teal/cyan complementary rim",
+   "src": "lighting / style",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "2D spark streaks",
+   "src": "vfx",
+   "auto": "fail",
+   "why": "sparks covers 0.000 < 0.003"
+  },
+  {
+   "item": "Volumetric smoke",
+   "src": "vfx",
+   "auto": "pass",
+   "why": "smoke 0.280"
+  }
+ ],
+ "auto_pass": 4,
+ "auto_total": 7,
+ "visual": ""
+}

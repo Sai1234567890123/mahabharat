@@ -1,0 +1,141 @@
+{
+ "concept_id": "REF-0299",
+ "title": "Patala Sanctum: Skylight Beam on the Water Mandala",
+ "build_s": 0.1,
+ "coverage": {
+  "cave": {
+   "frac": 0.459,
+   "cx": 0.518,
+   "cy": 0.415,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.0,
+   "y1": 0.872
+  },
+  "pillars": {
+   "frac": 0.2811,
+   "cx": 0.476,
+   "cy": 0.5,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.0,
+   "y1": 1.0
+  },
+  "beam": {
+   "frac": 0.1204,
+   "cx": 0.5,
+   "cy": 0.493,
+   "x0": 0.433,
+   "x1": 0.564,
+   "y0": 0.0,
+   "y1": 0.966
+  },
+  "palms": {
+   "frac": 0.0346,
+   "cx": 0.444,
+   "cy": 0.37,
+   "x0": 0.0,
+   "x1": 0.821,
+   "y0": 0.078,
+   "y1": 0.793
+  },
+  "rings": {
+   "frac": 0.0389,
+   "cx": 0.489,
+   "cy": 0.936,
+   "x0": 0.138,
+   "x1": 0.831,
+   "y0": 0.86,
+   "y1": 1.0
+  },
+  "_camera": {
+   "lens": 22.0,
+   "z": 2.8,
+   "pitch": 10.0,
+   "dof": false
+  }
+ },
+ "check_s": 0.3,
+ "render_s": 5.9,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 38.6,
+  "colour": 69.5,
+  "light": 40.7,
+  "shape": 0.0,
+  "cell": [
+   4,
+   8
+  ],
+  "median_cell_score": 31.5,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0299_DfXB7lFvw5w.jpg"
+ },
+ "target_cell": [
+  2,
+  6
+ ],
+ "vs_target_cell": {
+  "score": 30.9,
+  "colour": 64.3,
+  "light": 23.9,
+  "shape": 0.0,
+  "cell": [
+   2,
+   6
+  ]
+ },
+ "checklist": [
+  {
+   "item": "Stratified limestone cavern walls enclosing the frame",
+   "src": "art_style",
+   "auto": "pass",
+   "why": "cave 0.459"
+  },
+  {
+   "item": "Blazing vertical sunbeam from the roof skylight",
+   "src": "middle_beats",
+   "auto": "pass",
+   "why": "beam 0.120"
+  },
+  {
+   "item": "Concentric carved stone rings in the water floor",
+   "src": "middle_beats",
+   "auto": "pass",
+   "why": "rings 0.039"
+  },
+  {
+   "item": "Torch-lit carved pillars",
+   "src": "lighting",
+   "auto": "pass",
+   "why": "pillars 0.281"
+  },
+  {
+   "item": "Hanging cavern palms / foliage",
+   "src": "palette",
+   "auto": "pass",
+   "why": "palms 0.035"
+  },
+  {
+   "item": "Low reverent camera across the water rings",
+   "src": "camera_angle",
+   "auto": "pass",
+   "why": "camera z_max ok; camera pitch_min ok; camera lens_max ok"
+  },
+  {
+   "item": "Cool blue-teal skylight vs warm amber torchlight",
+   "src": "lighting",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "Dense floor mist, volumetric god-ray, mysterious sacred mood",
+   "src": "vfx_elements",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 6,
+ "auto_total": 6,
+ "visual": ""
+}

@@ -1,0 +1,160 @@
+{
+ "concept_id": "CON-0097",
+ "title": "Forest Arrow-Follow Through the Trunks",
+ "build_s": 4.5,
+ "coverage": {
+  "forest": {
+   "frac": 0.677,
+   "cx": 0.512,
+   "cy": 0.582,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.0,
+   "y1": 1.0
+  },
+  "motes": {
+   "frac": 0.0019,
+   "cx": 0.51,
+   "cy": 0.469,
+   "x0": 0.034,
+   "x1": 1.0,
+   "y0": 0.017,
+   "y1": 0.933
+  },
+  "arjuna": {
+   "frac": 0.011,
+   "cx": 0.262,
+   "cy": 0.686,
+   "x0": 0.232,
+   "x1": 0.285,
+   "y0": 0.508,
+   "y1": 0.849
+  },
+  "rays": {
+   "frac": 0.2822,
+   "cx": 0.434,
+   "cy": 0.529,
+   "x0": 0.0,
+   "x1": 0.928,
+   "y0": 0.0,
+   "y1": 1.0
+  },
+  "arrow": {
+   "frac": 0.0098,
+   "cx": 0.275,
+   "cy": 0.495,
+   "x0": 0.0,
+   "x1": 0.68,
+   "y0": 0.48,
+   "y1": 0.514
+  },
+  "_camera": {
+   "lens": 30.0,
+   "z": 1.65,
+   "pitch": 1.3,
+   "dof": true
+  }
+ },
+ "check_s": 27.2,
+ "render_s": 29.2,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 35.2,
+  "colour": 36.5,
+  "light": 40.0,
+  "shape": 28.1,
+  "cell": [
+   0,
+   2
+  ],
+  "median_cell_score": 20.0,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0209_Dfo935nNcs7.jpg"
+ },
+ "old_vs_reel": {
+  "score": 46.1,
+  "colour": 36.9,
+  "light": 58.8,
+  "shape": 42.0,
+  "cell": [
+   2,
+   0
+  ],
+  "median_cell_score": 33.8,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0209_Dfo935nNcs7.jpg"
+ },
+ "vs_old_frame": {
+  "score": 27.3,
+  "colour": 42.5,
+  "light": 31.4,
+  "shape": 4.8,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/concept_frames/CON-0097.jpg"
+ },
+ "target_cell": null,
+ "checklist": [
+  {
+   "item": "Arrow in flight with a horizontal speed streak (tracked)",
+   "src": "description / vfx",
+   "auto": "pass",
+   "why": "arrow 0.010"
+  },
+  {
+   "item": "Archer at the release, drawn bow (medium-distant)",
+   "src": "description",
+   "auto": "pass",
+   "why": "arjuna 0.011"
+  },
+  {
+   "item": "Ancient forest: tree trunks and canopy",
+   "src": "required_assets / camera_plan",
+   "auto": "pass",
+   "why": "forest 0.677"
+  },
+  {
+   "item": "Crisp volumetric god rays through the canopy",
+   "src": "lighting_plan",
+   "auto": "pass",
+   "why": "rays 0.282"
+  },
+  {
+   "item": "Dust motes glinting in the sunbeams",
+   "src": "vfx_requirements",
+   "auto": "pass",
+   "why": "motes 0.002"
+  },
+  {
+   "item": "Eye-level tracking camera",
+   "src": "camera_plan",
+   "auto": "pass",
+   "why": "camera z_min ok; camera z_max ok; camera pitch_max ok; camera pitch_min ok"
+  },
+  {
+   "item": "Lush emerald green, warm sunlit gold, earthy bark brown; sun-dappled",
+   "src": "lighting_plan / palette",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "Sacred, serene yet immensely powerful",
+   "src": "vfx_requirements",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 6,
+ "auto_total": 6,
+ "sanity": {
+  "ok": true,
+  "flags": [],
+  "lum_mean": 0.372,
+  "lum_std": 0.294,
+  "edges": 0.103,
+  "subject_cover": 0.698,
+  "tagged_cover": 0.982
+ },
+ "gate": "pass",
+ "visual": {
+  "6": "partial: warm god rays, emerald canopy and brown trunks read, but the lower half falls to a near-black forest floor and the rays are heavy cones",
+  "7": "partial: arrow in clean profile with its streak reads and the scale of the trunks is right, but the archer at the release is hard to make out in the dark floor band (passes its share only after the checker fix)"
+ }
+}

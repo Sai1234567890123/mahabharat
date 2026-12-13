@@ -1,0 +1,169 @@
+{
+ "concept_id": "CON-0034",
+ "title": "Luminous Yantra Temple Tapasya",
+ "build_s": 0.8,
+ "coverage": {
+  "colonnade": {
+   "frac": 0.6435,
+   "cx": 0.5,
+   "cy": 0.501,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.0,
+   "y1": 1.0
+  },
+  "guardians": {
+   "frac": 0.2531,
+   "cx": 0.499,
+   "cy": 0.373,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.0,
+   "y1": 0.777
+  },
+  "arjuna": {
+   "frac": 0.0203,
+   "cx": 0.499,
+   "cy": 0.666,
+   "x0": 0.451,
+   "x1": 0.549,
+   "y0": 0.48,
+   "y1": 0.821
+  },
+  "yantra": {
+   "frac": 0.0832,
+   "cx": 0.5,
+   "cy": 0.843,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.765,
+   "y1": 0.911
+  },
+  "shafts": {
+   "frac": 0.3473,
+   "cx": 0.561,
+   "cy": 0.359,
+   "x0": 0.273,
+   "x1": 0.843,
+   "y0": 0.0,
+   "y1": 0.782
+  },
+  "yantra_glow": {
+   "frac": 0.1327,
+   "cx": 0.497,
+   "cy": 0.842,
+   "x0": 0.116,
+   "x1": 0.884,
+   "y0": 0.732,
+   "y1": 0.95
+  },
+  "_camera": {
+   "lens": 35.0,
+   "z": 0.7,
+   "pitch": 4.3,
+   "dof": false
+  }
+ },
+ "check_s": 25.9,
+ "render_s": 28.7,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 41.2,
+  "colour": 42.9,
+  "light": 49.4,
+  "shape": 29.5,
+  "cell": [
+   0,
+   9
+  ],
+  "median_cell_score": 27.7,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0012_DgKb_LXmiEr.jpg"
+ },
+ "old_vs_reel": {
+  "score": 27.9,
+  "colour": 23.8,
+  "light": 29.2,
+  "shape": 31.1,
+  "cell": [
+   7,
+   8
+  ],
+  "median_cell_score": 12.4,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0012_DgKb_LXmiEr.jpg"
+ },
+ "vs_old_frame": {
+  "score": 19.0,
+  "colour": 20.9,
+  "light": 14.6,
+  "shape": 21.9,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/concept_frames/CON-0034.jpg"
+ },
+ "target_cell": null,
+ "checklist": [
+  {
+   "item": "Warrior in meditative stillness at the centre of the yantra",
+   "src": "description",
+   "auto": "pass",
+   "why": "arjuna 0.020"
+  },
+  {
+   "item": "Glowing circular floor yantra",
+   "src": "description / assets (floor yantra)",
+   "auto": "pass",
+   "why": "yantra 0.083"
+  },
+  {
+   "item": "Dark carved stone colonnade",
+   "src": "description / assets (carved pillar hall)",
+   "auto": "pass",
+   "why": "colonnade 0.643"
+  },
+  {
+   "item": "Carved guardian statues flanking him",
+   "src": "description / assets (guardian statues)",
+   "auto": "pass",
+   "why": "guardians 0.253"
+  },
+  {
+   "item": "Teal mist shafts from above",
+   "src": "lighting_plan",
+   "auto": "pass",
+   "why": "shafts 0.347"
+  },
+  {
+   "item": "Smooth low 35 mm frontal symmetrical camera",
+   "src": "camera_plan / style camera_angle",
+   "auto": "pass",
+   "why": "camera lens_min ok; camera lens_max ok; camera z_max ok"
+  },
+  {
+   "item": "Emerald-gold floor emissive key with teal mist, hard top rim",
+   "src": "lighting_plan / style lighting",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "Gunmetal grey, pure black and saturated emerald/cyan-green emissives; austere nocturnal ritual mood",
+   "src": "palette / vfx",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 6,
+ "auto_total": 6,
+ "sanity": {
+  "ok": true,
+  "flags": [],
+  "lum_mean": 0.389,
+  "lum_std": 0.325,
+  "edges": 0.166,
+  "subject_cover": 1.347,
+  "tagged_cover": 1.48
+ },
+ "gate": "pass",
+ "visual": {
+  "6": "partial: the emerald-gold yantra under-lights Arjuna and the guardians' plinths strongly, but the teal mist shafts read as solid opaque cones rather than soft mist and the top rim on him is weak",
+  "7": "pass: gunmetal stone colonnade, black voids and saturated emerald with gold yantra lines; austere and ritual. He kneels in pranam (no seated-lotus pose exists) and is small in frame; the guardians are dark blocky masses"
+ }
+}

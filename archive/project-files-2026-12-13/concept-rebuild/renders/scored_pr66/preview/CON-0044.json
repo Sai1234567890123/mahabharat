@@ -1,0 +1,205 @@
+{
+ "concept_id": "CON-0044",
+ "title": "Gopuram Corridor Earthquake Flight",
+ "build_s": 0.6,
+ "coverage": {
+  "shikhara": {
+   "frac": 0.6557,
+   "cx": 0.472,
+   "cy": 0.511,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.0,
+   "y1": 1.0
+  },
+  "crowns": {
+   "frac": 0.0017,
+   "cx": 0.277,
+   "cy": 0.088,
+   "x0": 0.169,
+   "x1": 0.536,
+   "y0": 0.0,
+   "y1": 0.318
+  },
+  "lightning": {
+   "frac": 0.0043,
+   "cx": 0.405,
+   "cy": 0.194,
+   "x0": 0.313,
+   "x1": 0.508,
+   "y0": 0.0,
+   "y1": 0.43
+  },
+  "debris": {
+   "frac": 0.009,
+   "cx": 0.502,
+   "cy": 0.503,
+   "x0": 0.288,
+   "x1": 0.859,
+   "y0": 0.0,
+   "y1": 0.966
+  },
+  "boulders": {
+   "frac": 0.0876,
+   "cx": 0.426,
+   "cy": 0.522,
+   "x0": 0.317,
+   "x1": 0.646,
+   "y0": 0.056,
+   "y1": 0.983
+  },
+  "hanuman": {
+   "frac": 0.0393,
+   "cx": 0.786,
+   "cy": 0.75,
+   "x0": 0.677,
+   "x1": 0.89,
+   "y0": 0.453,
+   "y1": 0.916
+  },
+  "ground": {
+   "frac": 0.0585,
+   "cx": 0.564,
+   "cy": 0.847,
+   "x0": 0.0,
+   "x1": 0.934,
+   "y0": 0.458,
+   "y1": 1.0
+  },
+  "embers": {
+   "frac": 0.0004,
+   "cx": 0.435,
+   "cy": 0.733,
+   "x0": 0.154,
+   "x1": 0.89,
+   "y0": 0.52,
+   "y1": 1.0
+  },
+  "fissures": {
+   "frac": 0.0024,
+   "cx": 0.511,
+   "cy": 0.858,
+   "x0": 0.433,
+   "x1": 0.665,
+   "y0": 0.704,
+   "y1": 1.0
+  },
+  "clouds": {
+   "frac": 0.0275,
+   "cx": 0.698,
+   "cy": 0.052,
+   "x0": 0.58,
+   "x1": 0.862,
+   "y0": 0.0,
+   "y1": 0.128
+  },
+  "_camera": {
+   "lens": 28.0,
+   "z": 18.5,
+   "pitch": 0.5,
+   "dof": false
+  }
+ },
+ "check_s": 0.2,
+ "render_s": 2.1,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 42.0,
+  "colour": 50.1,
+  "light": 40.3,
+  "shape": 34.5,
+  "cell": [
+   5,
+   2
+  ],
+  "median_cell_score": 25.6,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0015_DgCYyshPE7v.jpg"
+ },
+ "old_vs_reel": {
+  "score": 57.5,
+  "colour": 45.7,
+  "light": 53.5,
+  "shape": 75.8,
+  "cell": [
+   5,
+   3
+  ],
+  "median_cell_score": 24.7,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0015_DgCYyshPE7v.jpg"
+ },
+ "vs_old_frame": {
+  "score": 26.7,
+  "colour": 31.7,
+  "light": 34.7,
+  "shape": 11.4,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/concept_frames/CON-0044.jpg"
+ },
+ "target_cell": null,
+ "checklist": [
+  {
+   "item": "Towering carved sandstone shikharas lining a corridor",
+   "src": "description / assets (shikhara kit)",
+   "auto": "pass",
+   "why": "shikhara 0.656"
+  },
+  {
+   "item": "Hanuman in horizontal flight gripping a golden gada at his side",
+   "src": "animation_requirements / hero_focus",
+   "auto": "pass",
+   "why": "hanuman 0.039"
+  },
+  {
+   "item": "Uprooted stones hovering in the air",
+   "src": "description / assets (debris rocks)",
+   "auto": "pass",
+   "why": "boulders 0.088"
+  },
+  {
+   "item": "Streams of small debris rising between the towers",
+   "src": "description / vfx_elements (asteroid debris)",
+   "auto": "pass",
+   "why": "debris 0.009"
+  },
+  {
+   "item": "Slate thunderclouds with cyan lightning",
+   "src": "description / style lighting",
+   "auto": "pass",
+   "why": "lightning 0.004"
+  },
+  {
+   "item": "Dynamic banked chase camera behind the hero",
+   "src": "camera_plan / style camera_angle",
+   "auto": "pass",
+   "why": "camera lens_max ok"
+  },
+  {
+   "item": "Overcast slate key with bronze crown speculars and orange fire accents",
+   "src": "lighting_plan / palette",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "Exhilarating speed, monumental temple scale, tectonic upheaval",
+   "src": "story_purpose / vfx_requirements",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 6,
+ "auto_total": 6,
+ "sanity": {
+  "ok": true,
+  "flags": [],
+  "lum_mean": 0.332,
+  "lum_std": 0.199,
+  "edges": 0.164,
+  "subject_cover": 0.8,
+  "tagged_cover": 0.886
+ },
+ "gate": "pass",
+ "visual": {
+  "6": "partial: slate sky, cyan lightning, orange fissures and embers read, but the sandstone towers dominate warm and the bronze crowns are barely seen",
+  "7": "pass: banked chase down a towering spire corridor with hovering boulders, debris streams and split earth; Hanuman is primitives (no rig)"
+ }
+}

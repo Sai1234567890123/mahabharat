@@ -1,0 +1,189 @@
+{
+ "concept_id": "CON-0112",
+ "title": "Stillness in the Storm: Krishna's Counsel on the Chariot",
+ "build_s": 1.6,
+ "coverage": {
+  "storm_sky": {
+   "frac": 0.1665,
+   "cx": 0.53,
+   "cy": 0.087,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.0,
+   "y1": 0.235
+  },
+  "chariot": {
+   "frac": 0.3643,
+   "cx": 0.492,
+   "cy": 0.674,
+   "x0": 0.16,
+   "x1": 1.0,
+   "y0": 0.0,
+   "y1": 1.0
+  },
+  "fire": {
+   "frac": 0.0068,
+   "cx": 0.274,
+   "cy": 0.754,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.698,
+   "y1": 0.832
+  },
+  "dust": {
+   "frac": 0.3796,
+   "cx": 0.489,
+   "cy": 0.52,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.128,
+   "y1": 1.0
+  },
+  "krishna": {
+   "frac": 0.0192,
+   "cx": 0.55,
+   "cy": 0.473,
+   "x0": 0.505,
+   "x1": 0.602,
+   "y0": 0.196,
+   "y1": 0.659
+  },
+  "arjuna": {
+   "frac": 0.0257,
+   "cx": 0.42,
+   "cy": 0.49,
+   "x0": 0.376,
+   "x1": 0.47,
+   "y0": 0.285,
+   "y1": 0.698
+  },
+  "ground": {
+   "frac": 0.0139,
+   "cx": 0.56,
+   "cy": 0.974,
+   "x0": 0.235,
+   "x1": 1.0,
+   "y0": 0.899,
+   "y1": 1.0
+  },
+  "wind": {
+   "frac": 0.0077,
+   "cx": 0.596,
+   "cy": 0.483,
+   "x0": 0.119,
+   "x1": 0.95,
+   "y0": 0.145,
+   "y1": 0.978
+  },
+  "crowd": {
+   "frac": 0.0
+  },
+  "_camera": {
+   "lens": 45.0,
+   "z": 1.6,
+   "pitch": 5.0,
+   "dof": false
+  }
+ },
+ "check_s": 26.8,
+ "render_s": 27.1,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 27.5,
+  "colour": 32.1,
+  "light": 36.6,
+  "shape": 11.3,
+  "cell": [
+   1,
+   4
+  ],
+  "median_cell_score": 15.2,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0135_Dbvw54UwTg-.jpg"
+ },
+ "old_vs_reel": {
+  "score": 31.5,
+  "colour": 25.3,
+  "light": 40.9,
+  "shape": 27.7,
+  "cell": [
+   2,
+   7
+  ],
+  "median_cell_score": 20.5,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0135_Dbvw54UwTg-.jpg"
+ },
+ "vs_old_frame": {
+  "score": 16.2,
+  "colour": 14.7,
+  "light": 21.0,
+  "shape": 12.3,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/concept_frames/CON-0112.jpg"
+ },
+ "target_cell": null,
+ "checklist": [
+  {
+   "item": "Chariot carrying the two-shot",
+   "src": "required_assets / original_shot_description",
+   "auto": "pass",
+   "why": "chariot 0.364"
+  },
+  {
+   "item": "Arjuna standing still at the centre of the storm",
+   "src": "story_purpose",
+   "auto": "pass",
+   "why": "arjuna 0.026"
+  },
+  {
+   "item": "Krishna at the reins (yellow drape)",
+   "src": "story_purpose / palette",
+   "auto": "pass",
+   "why": "krishna 0.019"
+  },
+  {
+   "item": "Dark stormy overcast sky",
+   "src": "lighting_plan",
+   "auto": "pass",
+   "why": "storm_sky 0.167"
+  },
+  {
+   "item": "Billowing ochre dust clouds whipped by wind",
+   "src": "vfx_requirements / atmosphere",
+   "auto": "pass",
+   "why": "dust 0.380"
+  },
+  {
+   "item": "Battlefield fires giving warm amber glow",
+   "src": "lighting_plan",
+   "auto": "pass",
+   "why": "fire 0.007"
+  },
+  {
+   "item": "Low front-on chariot angle",
+   "src": "camera_angle",
+   "auto": "pass",
+   "why": "camera z_max ok; camera pitch_min ok"
+  },
+  {
+   "item": "Storm slate vs warm fire-amber, dusty ochre, bronze; cel-shaded",
+   "src": "lighting_plan palette / art_style",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 7,
+ "auto_total": 7,
+ "sanity": {
+  "ok": true,
+  "flags": [],
+  "lum_mean": 0.178,
+  "lum_std": 0.215,
+  "edges": 0.285,
+  "subject_cover": 0.424,
+  "tagged_cover": 0.984
+ },
+ "gate": "pass",
+ "visual": {
+  "7": "partial: crimson ground, burnished-gold chariot, yellow-draped Krishna at the reins and Arjuna standing still under the canopy read as a medium two-shot in a dust storm; the fire up-light tints the storm ceiling ember-red instead of slate, and Krishna is a kit soldier re-skinned yellow (one rigged hero per scene)"
+ }
+}

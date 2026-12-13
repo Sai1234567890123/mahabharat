@@ -1,0 +1,133 @@
+{
+ "concept_id": "REF-0082",
+ "title": "Vishwaroopa: Warrior in the Cosmic Palm",
+ "build_s": 0.2,
+ "coverage": {
+  "stardust": {
+   "frac": 0.0007,
+   "cx": 0.451,
+   "cy": 0.514,
+   "x0": 0.067,
+   "x1": 1.0,
+   "y0": 0.013,
+   "y1": 0.997
+  },
+  "hand": {
+   "frac": 0.3097,
+   "cx": 0.527,
+   "cy": 0.605,
+   "x0": 0.235,
+   "x1": 1.0,
+   "y0": 0.185,
+   "y1": 1.0
+  },
+  "warrior": {
+   "frac": 0.0032,
+   "cx": 0.527,
+   "cy": 0.495,
+   "x0": 0.486,
+   "x1": 0.581,
+   "y0": 0.464,
+   "y1": 0.53
+  },
+  "aura": {
+   "frac": 0.4147,
+   "cx": 0.5,
+   "cy": 0.487,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.232,
+   "y1": 0.74
+  },
+  "_camera": {
+   "lens": 35.0,
+   "z": 10.5,
+   "pitch": -50.3,
+   "dof": false
+  }
+ },
+ "check_s": 0.1,
+ "render_s": 2.5,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 48.6,
+  "colour": 71.5,
+  "light": 54.5,
+  "shape": 15.2,
+  "cell": [
+   9,
+   1
+  ],
+  "median_cell_score": 46.8,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0082_Dd1OQ3rT8z8.jpg"
+ },
+ "target_cell": [
+  7,
+  5
+ ],
+ "vs_target_cell": {
+  "score": 47.6,
+  "colour": 73.0,
+  "light": 50.2,
+  "shape": 15.0,
+  "cell": [
+   7,
+   5
+  ]
+ },
+ "checklist": [
+  {
+   "item": "Colossal starry blue palm opened toward camera",
+   "src": "end_beats",
+   "auto": "pass",
+   "why": "hand 0.310"
+  },
+  {
+   "item": "Tiny warrior silhouette standing on the palm",
+   "src": "end_beats / blender_tasks",
+   "auto": "pass",
+   "why": "warrior 0.003"
+  },
+  {
+   "item": "Twinkling stars and drifting stardust in the void",
+   "src": "atmosphere",
+   "auto": "pass",
+   "why": "stardust 0.001"
+  },
+  {
+   "item": "Colossal scale contrast: palm fills the frame centre, figure a speck",
+   "src": "shot_scale",
+   "auto": "pass",
+   "why": "camera lens_max ok"
+  },
+  {
+   "item": "Cold electric violet-blue internal starlight, white glow on the palm rim",
+   "src": "lighting / vfx",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "Deep void black with sapphire / ultraviolet glow",
+   "src": "palette / atmosphere",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 4,
+ "auto_total": 4,
+ "sanity": {
+  "ok": true,
+  "flags": [],
+  "lum_mean": 0.047,
+  "lum_std": 0.092,
+  "edges": 0.034,
+  "subject_cover": 0.728,
+  "tagged_cover": 0.728
+ },
+ "gate": "pass",
+ "visual": {
+  "4": "pass: cold sapphire-blue palm with white top rim and sparks; skin reads as plain noise, not a true internal starfield",
+  "5": "pass: black void, sapphire glow; fingers are straight capsules, less sculpted than the reel hand"
+ }
+}

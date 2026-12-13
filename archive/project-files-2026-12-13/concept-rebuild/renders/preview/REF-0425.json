@@ -1,0 +1,132 @@
+{
+ "concept_id": "REF-0425",
+ "title": "Indigo Twilight Colour Key: Arjuna on the Cliff before Kurukshetra",
+ "build_s": 0.6,
+ "coverage": {
+  "mountains": {
+   "frac": 0.3838,
+   "cx": 0.498,
+   "cy": 0.191,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.0,
+   "y1": 0.404
+  },
+  "arjuna": {
+   "frac": 0.0028,
+   "cx": 0.833,
+   "cy": 0.58,
+   "x0": 0.799,
+   "x1": 0.866,
+   "y0": 0.545,
+   "y1": 0.611
+  },
+  "cliff": {
+   "frac": 0.3876,
+   "cx": 0.502,
+   "cy": 0.807,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.596,
+   "y1": 1.0
+  },
+  "sky_glow": {
+   "frac": 0.1079,
+   "cx": 0.487,
+   "cy": 0.374,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.32,
+   "y1": 0.429
+  },
+  "_camera": {
+   "lens": 28.0,
+   "z": 4.0,
+   "pitch": -9.0,
+   "dof": false
+  }
+ },
+ "check_s": 26.4,
+ "render_s": 26.6,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 31.2,
+  "colour": 37.6,
+  "light": 50.2,
+  "shape": 1.5,
+  "cell": [
+   2,
+   1
+  ],
+  "median_cell_score": 21.9,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/TRIAGE_DfeKdguuk0W_DfeKdguuk0W.jpg"
+ },
+ "target_cell": [
+  2,
+  7
+ ],
+ "vs_target_cell": {
+  "score": 22.7,
+  "colour": 36.8,
+  "light": 26.9,
+  "shape": 1.5,
+  "cell": [
+   2,
+   7
+  ]
+ },
+ "checklist": [
+  {
+   "item": "Lone traveller on the cliff edge",
+   "src": "end_beats",
+   "auto": "fail",
+   "why": "arjuna covers 0.003 < 0.003"
+  },
+  {
+   "item": "Rocky cliff in the foreground",
+   "src": "end_beats",
+   "auto": "pass",
+   "why": "cliff 0.388"
+  },
+  {
+   "item": "Layered mountain ranges fading into haze",
+   "src": "end_beats / vfx",
+   "auto": "pass",
+   "why": "mountains 0.384"
+  },
+  {
+   "item": "Indigo twilight sky with a peach-violet horizon glow",
+   "src": "palette / lighting",
+   "auto": "pass",
+   "why": "sky_glow 0.108"
+  },
+  {
+   "item": "Vast wide landscape silhouette framing",
+   "src": "camera_angle",
+   "auto": "pass",
+   "why": "camera pitch_min ok; camera pitch_max ok"
+  },
+  {
+   "item": "Indigo / slate twilight with a warm horizon accent; misty atmospheric depth; anime colour key",
+   "src": "lighting / palette",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 4,
+ "auto_total": 5,
+ "sanity": {
+  "ok": true,
+  "flags": [],
+  "lum_mean": 0.116,
+  "lum_std": 0.221,
+  "edges": 0.031,
+  "subject_cover": 0.39,
+  "tagged_cover": 0.882
+ },
+ "gate": "fail",
+ "visual": {
+  "5": "pending"
+ }
+}

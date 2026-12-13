@@ -1,0 +1,136 @@
+{
+ "concept_id": "REF-0183",
+ "title": "Indraprastha violet skyline from the truss bridge",
+ "build_s": 1.5,
+ "coverage": {
+  "crest": {
+   "frac": 0.0011,
+   "cx": 0.369,
+   "cy": 0.275,
+   "x0": 0.335,
+   "x1": 0.402,
+   "y0": 0.257,
+   "y1": 0.295
+  },
+  "city": {
+   "frac": 0.3039,
+   "cx": 0.53,
+   "cy": 0.723,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.288,
+   "y1": 1.0
+  },
+  "bridge": {
+   "frac": 0.2627,
+   "cx": 0.453,
+   "cy": 0.698,
+   "x0": 0.0,
+   "x1": 0.849,
+   "y0": 0.31,
+   "y1": 0.897
+  },
+  "arjuna": {
+   "frac": 0.0066,
+   "cx": 0.438,
+   "cy": 0.66,
+   "x0": 0.402,
+   "x1": 0.475,
+   "y0": 0.596,
+   "y1": 0.724
+  },
+  "_camera": {
+   "lens": 24.0,
+   "z": 7.4,
+   "pitch": 10.5,
+   "dof": false
+  }
+ },
+ "check_s": 26.2,
+ "render_s": 25.9,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 34.4,
+  "colour": 42.3,
+  "light": 47.5,
+  "shape": 10.0,
+  "cell": [
+   2,
+   1
+  ],
+  "median_cell_score": 19.1,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0183_DfkBabviOZZ.jpg"
+ },
+ "target_cell": [
+  2,
+  2
+ ],
+ "vs_target_cell": {
+  "score": 33.3,
+  "colour": 48.1,
+  "light": 47.0,
+  "shape": 0.0,
+  "cell": [
+   2,
+   2
+  ]
+ },
+ "checklist": [
+  {
+   "item": "Dense violet-indigo palace city skyline",
+   "src": "mahabharata_application / palette",
+   "auto": "pass",
+   "why": "city 0.304"
+  },
+  {
+   "item": "Lavender-steel truss bridge sweeping into frame",
+   "src": "start_beats",
+   "auto": "pass",
+   "why": "bridge 0.263"
+  },
+  {
+   "item": "Glowing cyan crest on the tallest tower",
+   "src": "start_beats / vfx",
+   "auto": "fail",
+   "why": "crest covers 0.001 < 0.003"
+  },
+  {
+   "item": "Rim-lit hero on the bridge",
+   "src": "middle_beats",
+   "auto": "fail",
+   "why": "arjuna covers 0.007 < 0.008"
+  },
+  {
+   "item": "Low angle along the bridge",
+   "src": "camera_angle",
+   "auto": "pass",
+   "why": "camera pitch_min ok; camera pitch_max ok"
+  },
+  {
+   "item": "Cool indigo night with magenta / cyan emissive rims",
+   "src": "lighting",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "Palette: violet-indigo, lavender steel, electric cyan, neon magenta",
+   "src": "palette",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 3,
+ "auto_total": 5,
+ "sanity": {
+  "ok": true,
+  "flags": [],
+  "lum_mean": 0.176,
+  "lum_std": 0.184,
+  "edges": 0.068,
+  "subject_cover": 0.574,
+  "tagged_cover": 0.574
+ },
+ "gate": "fail",
+ "visual": {}
+}

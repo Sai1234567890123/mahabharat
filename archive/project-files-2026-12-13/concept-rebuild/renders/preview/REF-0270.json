@@ -1,0 +1,159 @@
+{
+ "concept_id": "REF-0270",
+ "title": "Karna Title Card: Glowing Palms before the Grey Battle",
+ "build_s": 0.5,
+ "coverage": {
+  "backdrop_matte": {
+   "frac": 0.7,
+   "cx": 0.5,
+   "cy": 0.5,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.0,
+   "y1": 1.0
+  },
+  "smoke": {
+   "frac": 0.1176,
+   "cx": 0.526,
+   "cy": 0.419,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.351,
+   "y1": 0.536
+  },
+  "spears": {
+   "frac": 0.0178,
+   "cx": 0.507,
+   "cy": 0.449,
+   "x0": 0.022,
+   "x1": 1.0,
+   "y0": 0.351,
+   "y1": 0.558
+  },
+  "army": {
+   "frac": 0.0299,
+   "cx": 0.474,
+   "cy": 0.503,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.395,
+   "y1": 0.564
+  },
+  "karna": {
+   "frac": 0.037,
+   "cx": 0.5,
+   "cy": 0.543,
+   "x0": 0.218,
+   "x1": 0.782,
+   "y0": 0.408,
+   "y1": 0.649
+  },
+  "ground": {
+   "frac": 0.0956,
+   "cx": 0.48,
+   "cy": 0.592,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.489,
+   "y1": 0.649
+  },
+  "palm_glow": {
+   "frac": 0.0094,
+   "cx": 0.5,
+   "cy": 0.575,
+   "x0": 0.184,
+   "x1": 0.816,
+   "y0": 0.549,
+   "y1": 0.602
+  },
+  "_camera": {
+   "lens": 22.0,
+   "z": 1.5,
+   "pitch": -1.7,
+   "dof": false
+  }
+ },
+ "check_s": 25.5,
+ "render_s": 26.8,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 81.9,
+  "colour": 82.5,
+  "light": 86.5,
+  "shape": 76.0,
+  "cell": [
+   3,
+   2
+  ],
+  "median_cell_score": 76.3,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0270_DfPQ4mfTSs9.jpg"
+ },
+ "target_cell": [
+  2,
+  4
+ ],
+ "vs_target_cell": {
+  "score": 81.8,
+  "colour": 80.7,
+  "light": 89.4,
+  "shape": 74.1,
+  "cell": [
+   2,
+   4
+  ]
+ },
+ "checklist": [
+  {
+   "item": "Warm-lit Karna centred, arms outstretched",
+   "src": "middle_beats",
+   "auto": "pass",
+   "why": "karna 0.037"
+  },
+  {
+   "item": "Golden spark / energy flare at the hands",
+   "src": "vfx_elements",
+   "auto": "pass",
+   "why": "palm_glow 0.009"
+  },
+  {
+   "item": "Desaturated monochrome battle backdrop (warriors, spears)",
+   "src": "middle_beats / palette",
+   "auto": "fail",
+   "why": "army 0.030; spears covers 0.018 < 0.02"
+  },
+  {
+   "item": "Smoke / cloud swirls behind",
+   "src": "vfx_elements",
+   "auto": "pass",
+   "why": "smoke 0.118"
+  },
+  {
+   "item": "Eye-level frontal heroic framing",
+   "src": "camera_angle",
+   "auto": "pass",
+   "why": "camera pitch_min ok; camera pitch_max ok"
+  },
+  {
+   "item": "Rim backlight + warm palm glow vs charcoal greyscale; letterboxed like the reel",
+   "src": "lighting / palette",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 4,
+ "auto_total": 5,
+ "sanity": {
+  "ok": true,
+  "flags": [],
+  "lum_mean": 0.083,
+  "lum_std": 0.186,
+  "edges": 0.095,
+  "subject_cover": 0.085,
+  "tagged_cover": 1.007
+ },
+ "gate": "fail",
+ "visual": {
+  "5": "pending"
+ }
+}

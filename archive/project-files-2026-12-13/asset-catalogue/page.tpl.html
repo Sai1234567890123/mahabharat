@@ -1,0 +1,125 @@
+<title>Mahabharat Asset Catalogue</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Marcellus&family=Source+Sans+3:wght@400;600;700&family=JetBrains+Mono:wght@400&display=swap">
+<style>
+/* Layout: a single reading column, a decision band up top, then evidence, then the full lists in folding sections */
+:root{
+ --bg:#F4F5F2; --panel:#FFFFFF; --fg:#22231F; --muted:#64665C; --line:#DCDDD5;
+ --saffron:#B5561A; --gold:#A97E1C; --own:#6B4FA0; --heat:181,86,26;
+ --display:"Marcellus",Georgia,serif; --body:"Source Sans 3",system-ui,sans-serif; --mono:"JetBrains Mono",ui-monospace,monospace;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#161714;--panel:#1F201C;--fg:#ECEBE4;--muted:#A3A497;--line:#34352F;--saffron:#E8873F;--gold:#D9A532;--own:#A98BE0;--heat:232,135,63;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#161714;--panel:#1F201C;--fg:#ECEBE4;--muted:#A3A497;--line:#34352F;--saffron:#E8873F;--gold:#D9A532;--own:#A98BE0;--heat:232,135,63;color-scheme:dark}
+body{background:var(--bg);color:var(--fg);font:16px/1.55 var(--body)}
+.wrap{max-width:1040px;margin:0 auto;padding-block:32px 64px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+h1,h2{font-family:var(--display);font-weight:400;text-wrap:balance;margin:0}
+h1{font-size:clamp(28px,5vw,44px);line-height:1.1}
+h2{font-size:26px;margin-top:48px;margin-bottom:8px}
+h3{font-size:15px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin:28px 0 8px}
+h3 small{font-weight:400;color:var(--saffron)}
+p{max-width:68ch}
+.eyebrow{font:12px var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--saffron)}
+.lead{font-size:18px;color:var(--muted);max-width:66ch}
+.nums{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin:24px 0}
+.num{background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:14px 16px}
+.num b{display:block;font:30px var(--display);font-variant-numeric:tabular-nums}
+.num span{color:var(--muted);font-size:14px}
+.ask{border-left:3px solid var(--saffron);padding:4px 0 4px 16px;margin:24px 0}
+.ask ol{margin:8px 0;padding-left:20px}
+figure{margin:0}
+.pics{display:grid;grid-template-columns:2fr 1fr;gap:12px;margin-top:16px}
+@media(max-width:640px){.pics{grid-template-columns:1fr}}
+.pics img{width:100%;border-radius:4px;display:block}
+figcaption{font-size:13px;color:var(--muted);margin-top:6px}
+svg{width:100%;height:auto;max-width:680px}
+.lbl,.val{font:13px var(--body);fill:var(--fg)}.val{fill:var(--muted)}
+.bar{fill:var(--saffron)}
+.tw{overflow-x:auto;border:1px solid var(--line);border-radius:6px;background:var(--panel)}
+table{border-collapse:collapse;width:100%}
+.cat th,.cat td{padding:8px 12px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top;font-size:14px}
+.cat th{font-size:12px;text-transform:uppercase;letter-spacing:.05em;color:var(--muted);font-weight:600}
+.cat tr:last-child td{border-bottom:0}
+.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.p{font:12px var(--mono);color:var(--muted);white-space:nowrap}
+.q{font:12px var(--mono);color:var(--muted);margin-top:2px}
+.chip{display:inline-block;font-size:12px;padding:1px 8px;border-radius:99px;border:1px solid var(--line);white-space:nowrap}
+.chip a{color:inherit}
+.s-MS,.s-MP{border-color:var(--saffron);color:var(--saffron)}
+.s-OWN{border-color:var(--own);color:var(--own)}
+tr.own td:first-child{color:var(--muted)}
+details{background:var(--panel);border:1px solid var(--line);border-radius:6px;margin:8px 0}
+summary{padding:10px 14px;cursor:pointer;display:flex;gap:10px;align-items:baseline;flex-wrap:wrap}
+summary span{color:var(--muted);font-size:14px;flex:1;min-width:200px}
+summary em{font-style:normal;font-variant-numeric:tabular-nums;color:var(--saffron)}
+details .tw{border:0;border-top:1px solid var(--line);border-radius:0}
+.heatw{overflow-x:auto}
+.heat{border-collapse:separate;border-spacing:2px;font-size:12px}
+.heat thead th{height:96px;vertical-align:bottom;font-weight:600;color:var(--muted)}
+.heat thead th span{writing-mode:vertical-rl;transform:rotate(180deg);white-space:nowrap}
+.heat tbody th{text-align:left;white-space:nowrap;padding-right:8px;font-weight:400}
+.heat td{width:38px;height:22px;text-align:center;font-variant-numeric:tabular-nums;background:rgba(var(--heat),var(--a));border-radius:2px}
+a{color:var(--saffron)}
+a:focus-visible,summary:focus-visible{outline:2px solid var(--saffron);outline-offset:2px}
+.note{font-size:14px;color:var(--muted)}
+</style>
+<div class="wrap">
+<div class="eyebrow">Draft for sai's review · 29 Nov 2026 · nothing downloaded yet</div>
+<h1>Free assets for all 18 parvas</h1>
+<p class="lead">The whole Mahabharata needs about {{TOTAL}} unique assets, not 20,000. About {{FREE}} of them are free online today. The other {{OWN}} are things no free site has in a canon look (chariots, weapons, heroes, Maya Sabha), so we build them with our own pipeline.</p>
+
+<div class="nums">
+ <div class="num"><b>{{TOTAL}}</b><span>unique assets for the whole epic</span></div>
+ <div class="num"><b>{{FREE}}</b><span>free from 13 sources, licences checked</span></div>
+ <div class="num"><b>~{{GBA}} GB</b><span>on the cloud, 2K with 20% at 4K</span></div>
+ <div class="num"><b>{{COSTA}}/mo</b><span>Google Cloud Standard storage, about {{INRA}}</span></div>
+</div>
+
+<div class="ask">
+<b>What I need from you</b>
+<ol>
+<li>Pick option A (download only what the series needs, about {{GBA}} GB) or option B (mirror all 23,000 Megascans, 0.9 to 2.9 TB). I recommend A.</li>
+<li>Say yes to the first cloud step: a small script that pulls thumbnails for every matched asset into the bucket so you can tick each one before anything big downloads.</li>
+<li>Claim the 3 limited-time Fab packs by hand before <b>1 Dec, 8:29 PM IST</b> (claiming is free and they stay in your library).</li>
+</ol>
+</div>
+
+<div class="pics">
+<figure><img src="{{IMG_FOREST}}" alt="Forest ruins level built from free Megascans trees, rocks and walls with a campfire"><figcaption>What free assets look like in our world: the forest-ruins level, built only from 13 free Megascans pieces plus a free Fab fire (27 Nov).</figcaption></figure>
+<figure><img src="{{IMG_CHARIOT}}" alt="Karna's chariot design"><figcaption>What we build ourselves: Karna's chariot. No free chariot fits canon.</figcaption><img src="{{IMG_KIT}}" alt="Kurukshetra kit sheet" style="margin-top:8px"><figcaption>Our Kurukshetra kit, already built.</figcaption></figure>
+</div>
+
+<h2>Why about 6,000 and not 20,000</h2>
+<p>A film reuses assets. One banyan tree, scanned once, becomes a whole forest; one rock becomes a hillside. Over half the list (sounds, motion clips, skies, rocks, plants, stone, cloth) is shared by every parva. Each parva then adds only its own sets and props. Collecting 20,000 would mean taking all of Megascans, mostly snow, city streets and Nordic forests the story never visits.</p>
+<p>The count per parva below is only the assets new to that parva. Adi and Vana are big because they have the most places. The war parvas are small because Kurukshetra, the chariots and the armies are built once and reused.</p>
+{{CHART}}
+
+<h2>What the text asks for</h2>
+<p>I did not read 500 websites per chapter. That would be about 9,000 pages and mostly blog copies of each other. Instead I read the primary source, all 18 parvas of the Ganguli translation (2,065 chapters, about 2.6 million words), and counted how often each kind of thing appears. Darker cells mean that parva talks about it more for its length. This is what sets the shopping list.</p>
+<div class="heatw">{{HEAT}}</div>
+<p class="note">Counts are word matches, so they include figures of speech ("a lion among men"). They show emphasis, not exact scene counts.</p>
+
+<h2>Shared library, used by every parva</h2>
+{{SHARED}}
+
+<h2>Parva by parva</h2>
+<p>Only what is new in each parva. Purple rows are things we build; the rest come free.</p>
+{{PARVAS}}
+
+<h2>Free sources and licences</h2>
+<p>Checked on 29 Nov 2026. The big change: Epic made the whole Megascans library free again on 5 Nov 2026 (over 23,000 scans: about 8,000 models and plants and 11,000 surfaces), for commercial and film use. So most of our visual list comes from one source with one licence.</p>
+{{SOURCES}}
+<p class="note">Licence rules for us: keep the bucket private (Fab and Sketchfab files can't be shared raw). Every CC-BY item goes in the credits list. Our canon rules still apply: no idols or deity carvings on sets that shouldn't have them, and nothing modern.</p>
+
+<h2>Cloud storage cost</h2>
+<p>Prices are Google Cloud Storage list prices in Tokyo (estimated at [removed] per GB a month for Standard; us-central1 is [removed]). Rupees at about [removed] to the dollar. You pay nothing to move files between the bucket and a cloud VM in the same region. You do pay about [removed] per GB to pull files down to your PC, so the laptop should only ever take the few assets a scene needs.</p>
+{{COST}}
+<p class="note">Your credits (about [removed] left) cover option A for many years. Option B at 4K uses about [removed] a month. Sizes are my estimates per asset type (for example a 2K Megascans model about 60 MB, at 4K about 220 MB); the thumbnail step gives real sizes before anything is downloaded.</p>
+
+<h2>How the download would work</h2>
+<ol>
+<li><b>Thumbnails first (free to tiny):</b> a script lists every matched asset from the Poly Haven and ambientCG APIs and from Fab search, saves thumbnails and sizes to the bucket, and builds a picture sheet per parva for you to tick.</li>
+<li><b>CC0 sites straight to the bucket:</b> Poly Haven, ambientCG and Smithsonian files go cloud to cloud, never through your laptop.</li>
+<li><b>Fab and Megascans on the cloud VM:</b> Fab only downloads into Unreal or the Epic launcher, so the UE 5.9 VM signs in to your Epic account, adds the picked items, and copies them to the bucket. The VM is stopped as soon as each batch ends.</li>
+<li><b>Your PC pulls only one scene at a time</b>, so the 8 GB laptop stays light.</li>
+</ol>
+</div>

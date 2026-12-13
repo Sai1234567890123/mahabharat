@@ -1,0 +1,160 @@
+{
+ "concept_id": "CON-0239",
+ "title": "Magma Titan Lunging through Deep Space toward Cosmic Krishna",
+ "build_s": 1.2,
+ "coverage": {
+  "galaxy": {
+   "frac": 0.2736,
+   "cx": 0.574,
+   "cy": 0.437,
+   "x0": 0.088,
+   "x1": 0.875,
+   "y0": 0.0,
+   "y1": 0.911
+  },
+  "streaks": {
+   "frac": 0.0086,
+   "cx": 0.212,
+   "cy": 0.336,
+   "x0": 0.003,
+   "x1": 0.574,
+   "y0": 0.011,
+   "y1": 0.732
+  },
+  "titan": {
+   "frac": 0.1803,
+   "cx": 0.295,
+   "cy": 0.412,
+   "x0": 0.0,
+   "x1": 0.545,
+   "y0": 0.028,
+   "y1": 0.765
+  },
+  "chakra": {
+   "frac": 0.0325,
+   "cx": 0.539,
+   "cy": 0.506,
+   "x0": 0.448,
+   "x1": 0.639,
+   "y0": 0.279,
+   "y1": 0.693
+  },
+  "krishna": {
+   "frac": 0.0033,
+   "cx": 0.536,
+   "cy": 0.558,
+   "x0": 0.502,
+   "x1": 0.564,
+   "y0": 0.475,
+   "y1": 0.642
+  },
+  "_camera": {
+   "lens": 24.0,
+   "z": 1.0,
+   "pitch": 10.9,
+   "dof": false
+  }
+ },
+ "check_s": 38.2,
+ "render_s": 40.9,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 32.7,
+  "colour": 69.0,
+  "light": 24.5,
+  "shape": 0.0,
+  "cell": [
+   1,
+   2
+  ],
+  "median_cell_score": 16.5,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0306_DcTdNu9ssD4.jpg"
+ },
+ "old_vs_reel": {
+  "score": 44.7,
+  "colour": 58.0,
+  "light": 57.3,
+  "shape": 14.4,
+  "cell": [
+   1,
+   3
+  ],
+  "median_cell_score": 23.0,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0306_DcTdNu9ssD4.jpg"
+ },
+ "vs_old_frame": {
+  "score": 20.3,
+  "colour": 44.3,
+  "light": 13.7,
+  "shape": 0.0,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/concept_frames/CON-0239.jpg"
+ },
+ "target_cell": [
+  1,
+  3
+ ],
+ "vs_target_cell": {
+  "score": 27.4,
+  "colour": 56.2,
+  "light": 22.2,
+  "shape": 0.0,
+  "cell": [
+   1,
+   3
+  ]
+ },
+ "checklist": [
+  {
+   "item": "Colossal dark titan with molten-lava cracks and glowing eyes lunging through space",
+   "src": "camera / lighting",
+   "auto": "pass",
+   "why": "titan 0.180"
+  },
+  {
+   "item": "Blue-skinned Krishna floating in the cosmos ahead of the titan",
+   "src": "style art / shot scale",
+   "auto": "pass",
+   "why": "krishna 0.003"
+  },
+  {
+   "item": "Golden Sudarshana chakra and concentric mandala halo behind Krishna",
+   "src": "style vfx",
+   "auto": "pass",
+   "why": "chakra 0.033"
+  },
+  {
+   "item": "Spiral galaxy, nebula and planetary spheres",
+   "src": "lighting / style atmosphere",
+   "auto": "pass",
+   "why": "galaxy 0.274"
+  },
+  {
+   "item": "Heavy directional motion streaks behind the lunging titan",
+   "src": "camera",
+   "auto": "pass",
+   "why": "streaks 0.009"
+  },
+  {
+   "item": "Low-angle tracking camera looking up at the titan",
+   "src": "camera",
+   "auto": "pass",
+   "why": "camera z_max ok; camera pitch_min ok; camera lens_max ok"
+  },
+  {
+   "item": "Magma-orange titan vs cold cyan-violet galaxy light, gold chakra backlight",
+   "src": "lighting / style lighting",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "Indigo, cosmic violet, cyan, magma orange, solar gold, obsidian palette",
+   "src": "palette",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 6,
+ "auto_total": 6,
+ "visual": ""
+}

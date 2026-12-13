@@ -1,0 +1,148 @@
+{
+ "concept_id": "REF-0044",
+ "title": "Hastinapura Desert City Overlook Between Ruined Pillars",
+ "build_s": 0.5,
+ "coverage": {
+  "pillar_l": {
+   "frac": 0.1617,
+   "cx": 0.115,
+   "cy": 0.506,
+   "x0": 0.0,
+   "x1": 0.274,
+   "y0": 0.0,
+   "y1": 1.0
+  },
+  "cliffs": {
+   "frac": 0.1492,
+   "cx": 0.549,
+   "cy": 0.255,
+   "x0": 0.19,
+   "x1": 0.849,
+   "y0": 0.0,
+   "y1": 0.408
+  },
+  "pillar_r": {
+   "frac": 0.1566,
+   "cx": 0.867,
+   "cy": 0.48,
+   "x0": 0.715,
+   "x1": 1.0,
+   "y0": 0.0,
+   "y1": 1.0
+  },
+  "ground": {
+   "frac": 0.2226,
+   "cx": 0.525,
+   "cy": 0.825,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.373,
+   "y1": 1.0
+  },
+  "city": {
+   "frac": 0.1952,
+   "cx": 0.507,
+   "cy": 0.56,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.376,
+   "y1": 0.724
+  },
+  "_camera": {
+   "lens": 24.0,
+   "z": 55.0,
+   "pitch": -17.0,
+   "dof": false
+  }
+ },
+ "check_s": 0.2,
+ "render_s": 2.4,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 29.6,
+  "colour": 50.8,
+  "light": 23.2,
+  "shape": 12.2,
+  "cell": [
+   9,
+   9
+  ],
+  "median_cell_score": 27.4,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0044_DgMO9RcxvA9.jpg"
+ },
+ "target_cell": [
+  6,
+  5
+ ],
+ "vs_target_cell": {
+  "score": 28.3,
+  "colour": 50.7,
+  "light": 23.2,
+  "shape": 8.2,
+  "cell": [
+   6,
+   5
+  ]
+ },
+ "checklist": [
+  {
+   "item": "Dark foreground ruined pillar framing the left margin",
+   "src": "camera_angle / shot_scale",
+   "auto": "pass",
+   "why": "pillar_l 0.162"
+  },
+  {
+   "item": "Dark foreground ruined pillar framing the right margin",
+   "src": "camera_angle / shot_scale",
+   "auto": "pass",
+   "why": "pillar_r 0.157"
+  },
+  {
+   "item": "Dense sandstone city rooftops and terraced ramparts mid-ground",
+   "src": "middle_beats",
+   "auto": "pass",
+   "why": "city 0.195"
+  },
+  {
+   "item": "Sunlit golden cliffs rising behind the valley",
+   "src": "middle_beats / lighting",
+   "auto": "pass",
+   "why": "cliffs 0.149"
+  },
+  {
+   "item": "High majestic overlook looking down",
+   "src": "camera_angle",
+   "auto": "pass",
+   "why": "camera pitch_max ok"
+  },
+  {
+   "item": "Crisp raking golden sun on cliffs and rooftops, pillars in deep silhouette",
+   "src": "lighting",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "Warm golden haze layering the city tiers (sandstone gold, ochre, olive-grey mist)",
+   "src": "palette / vfx",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 5,
+ "auto_total": 5,
+ "sanity": {
+  "ok": true,
+  "flags": [],
+  "lum_mean": 0.405,
+  "lum_std": 0.219,
+  "edges": 0.101,
+  "subject_cover": 0.663,
+  "tagged_cover": 0.885
+ },
+ "gate": "fail",
+ "visual": {
+  "5": "pending",
+  "6": "pending"
+ }
+}

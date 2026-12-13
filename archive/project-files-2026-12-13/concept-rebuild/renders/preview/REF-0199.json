@@ -1,0 +1,136 @@
+{
+ "concept_id": "REF-0199",
+ "title": "Avatar painting cards drifting through a violet nebula",
+ "build_s": 0.6,
+ "coverage": {
+  "motes": {
+   "frac": 0.0056,
+   "cx": 0.53,
+   "cy": 0.541,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.038,
+   "y1": 0.984
+  },
+  "nebula": {
+   "frac": 0.4462,
+   "cx": 0.465,
+   "cy": 0.629,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.254,
+   "y1": 0.966
+  },
+  "cards": {
+   "frac": 0.2027,
+   "cx": 0.446,
+   "cy": 0.499,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.254,
+   "y1": 0.796
+  },
+  "avatars": {
+   "frac": 0.0409,
+   "cx": 0.407,
+   "cy": 0.494,
+   "x0": 0.034,
+   "x1": 0.855,
+   "y0": 0.279,
+   "y1": 0.765
+  },
+  "_camera": {
+   "lens": 26.0,
+   "z": 0.0,
+   "pitch": 1.2,
+   "dof": false
+  }
+ },
+ "check_s": 0.4,
+ "render_s": 3.0,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 40.9,
+  "colour": 36.8,
+  "light": 63.8,
+  "shape": 18.9,
+  "cell": [
+   8,
+   3
+  ],
+  "median_cell_score": 28.7,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0199_DfEFWAPsU5k.jpg"
+ },
+ "target_cell": [
+  4,
+  4
+ ],
+ "vs_target_cell": {
+  "score": 37.8,
+  "colour": 24.9,
+  "light": 58.8,
+  "shape": 28.4,
+  "cell": [
+   4,
+   4
+  ]
+ },
+ "checklist": [
+  {
+   "item": "Floating painted cards at oblique angles",
+   "src": "start_beats / camera_angle",
+   "auto": "pass",
+   "why": "cards 0.203"
+  },
+  {
+   "item": "Avatar figures with aura halos on the cards",
+   "src": "middle_beats / lighting",
+   "auto": "pass",
+   "why": "avatars 0.041"
+  },
+  {
+   "item": "Glowing violet-magenta nebula clouds",
+   "src": "vfx_elements / palette",
+   "auto": "pass",
+   "why": "nebula 0.446"
+  },
+  {
+   "item": "Golden / white light motes and starfield",
+   "src": "vfx_elements",
+   "auto": "pass",
+   "why": "motes 0.006"
+  },
+  {
+   "item": "Tilted floating camera between card planes",
+   "src": "camera_angle",
+   "auto": "pass",
+   "why": "camera lens_max ok"
+  },
+  {
+   "item": "Self-lit painted cards with magenta blooms and cyan-gold aura rims",
+   "src": "lighting",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "Palette: cosmic violet, magenta, indigo, saffron, vermilion, gold",
+   "src": "palette",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 5,
+ "auto_total": 5,
+ "sanity": {
+  "ok": true,
+  "flags": [],
+  "lum_mean": 0.311,
+  "lum_std": 0.266,
+  "edges": 0.121,
+  "subject_cover": 0.69,
+  "tagged_cover": 0.695
+ },
+ "gate": "fail",
+ "visual": {}
+}

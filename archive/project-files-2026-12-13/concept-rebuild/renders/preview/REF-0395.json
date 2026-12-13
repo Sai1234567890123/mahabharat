@@ -1,0 +1,135 @@
+{
+ "concept_id": "REF-0395",
+ "title": "Bhishma's Counsel: Monochrome Stage Portrait",
+ "build_s": 0.4,
+ "coverage": {
+  "backdrop": {
+   "frac": 0.5633,
+   "cx": 0.486,
+   "cy": 0.349,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.0,
+   "y1": 1.0
+  },
+  "elder": {
+   "frac": 0.3812,
+   "cx": 0.525,
+   "cy": 0.702,
+   "x0": 0.067,
+   "x1": 1.0,
+   "y0": 0.235,
+   "y1": 1.0
+  },
+  "beard": {
+   "frac": 0.0153,
+   "cx": 0.504,
+   "cy": 0.457,
+   "x0": 0.397,
+   "x1": 0.603,
+   "y0": 0.404,
+   "y1": 0.502
+  },
+  "shawl": {
+   "frac": 0.0402,
+   "cx": 0.463,
+   "cy": 0.721,
+   "x0": 0.179,
+   "x1": 0.821,
+   "y0": 0.605,
+   "y1": 0.818
+  },
+  "karna": {
+   "frac": 0.0
+  },
+  "_camera": {
+   "lens": 40.0,
+   "z": 1.38,
+   "pitch": 4.4,
+   "dof": false
+  }
+ },
+ "check_s": 26.9,
+ "render_s": 26.2,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 45.9,
+  "colour": 82.1,
+  "light": 32.9,
+  "shape": 18.9,
+  "cell": [
+   1,
+   7
+  ],
+  "median_cell_score": 36.1,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/TRIAGE_CrTFvktprLA_CrTFvktprLA.jpg"
+ },
+ "target_cell": [
+  3,
+  4
+ ],
+ "vs_target_cell": {
+  "score": 36.6,
+  "colour": 80.5,
+  "light": 21.8,
+  "shape": 2.6,
+  "cell": [
+   3,
+   4
+  ]
+ },
+ "checklist": [
+  {
+   "item": "Chest-up speaker filling the frame",
+   "src": "start_beats / middle_beats",
+   "auto": "pass",
+   "why": "elder 0.381"
+  },
+  {
+   "item": "Grey beard catching the key light",
+   "src": "lighting",
+   "auto": "pass",
+   "why": "beard 0.015"
+  },
+  {
+   "item": "Dark patterned shawl / kurta",
+   "src": "palette",
+   "auto": "fail",
+   "why": "shawl covers 0.040 < 0.05"
+  },
+  {
+   "item": "Pitch-black backdrop",
+   "src": "lighting / palette",
+   "auto": "pass",
+   "why": "backdrop 0.563"
+  },
+  {
+   "item": "Straight-on slightly below eye level",
+   "src": "camera_angle",
+   "auto": "pass",
+   "why": "camera pitch_min ok; camera pitch_max ok"
+  },
+  {
+   "item": "Hard overhead/front key, pure grayscale, crisp white highlights on hair/beard",
+   "src": "lighting / palette",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 4,
+ "auto_total": 5,
+ "sanity": {
+  "ok": true,
+  "flags": [],
+  "lum_mean": 0.143,
+  "lum_std": 0.261,
+  "edges": 0.171,
+  "subject_cover": 0.437,
+  "tagged_cover": 1.0
+ },
+ "gate": "fail",
+ "visual": {
+  "5": "pending"
+ }
+}

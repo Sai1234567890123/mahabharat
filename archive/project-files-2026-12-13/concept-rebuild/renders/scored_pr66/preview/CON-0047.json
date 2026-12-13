@@ -1,0 +1,172 @@
+{
+ "concept_id": "CON-0047",
+ "title": "Garuda Worm's-Eye Wingspan Reveal",
+ "build_s": 0.2,
+ "coverage": {
+  "sparks": {
+   "frac": 0.0056,
+   "cx": 0.505,
+   "cy": 0.416,
+   "x0": 0.006,
+   "x1": 0.991,
+   "y0": 0.0,
+   "y1": 0.844
+  },
+  "garuda": {
+   "frac": 0.2514,
+   "cx": 0.501,
+   "cy": 0.367,
+   "x0": 0.107,
+   "x1": 0.893,
+   "y0": 0.0,
+   "y1": 0.821
+  },
+  "poles": {
+   "frac": 0.0065,
+   "cx": 0.6,
+   "cy": 0.304,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.089,
+   "y1": 0.547
+  },
+  "banners": {
+   "frac": 0.0226,
+   "cx": 0.472,
+   "cy": 0.236,
+   "x0": 0.038,
+   "x1": 0.94,
+   "y0": 0.112,
+   "y1": 0.358
+  },
+  "leaves": {
+   "frac": 0.0014,
+   "cx": 0.373,
+   "cy": 0.693,
+   "x0": 0.047,
+   "x1": 0.897,
+   "y0": 0.52,
+   "y1": 0.81
+  },
+  "roof": {
+   "frac": 0.1567,
+   "cx": 0.45,
+   "cy": 0.922,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.799,
+   "y1": 1.0
+  },
+  "clouds": {
+   "frac": 0.0209,
+   "cx": 0.028,
+   "cy": 0.643,
+   "x0": 0.0,
+   "x1": 0.072,
+   "y0": 0.436,
+   "y1": 0.838
+  },
+  "_camera": {
+   "lens": 28.0,
+   "z": 1.2,
+   "pitch": 42.0,
+   "dof": false
+  }
+ },
+ "check_s": 0.1,
+ "render_s": 1.5,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 37.9,
+  "colour": 56.9,
+  "light": 25.7,
+  "shape": 30.1,
+  "cell": [
+   4,
+   9
+  ],
+  "median_cell_score": 22.9,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0016_DfKbf3UvhPL.jpg"
+ },
+ "old_vs_reel": {
+  "score": 57.9,
+  "colour": 45.2,
+  "light": 71.8,
+  "shape": 56.5,
+  "cell": [
+   4,
+   1
+  ],
+  "median_cell_score": 30.4,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0016_DfKbf3UvhPL.jpg"
+ },
+ "vs_old_frame": {
+  "score": 30.3,
+  "colour": 52.4,
+  "light": 24.9,
+  "shape": 10.7,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/concept_frames/CON-0047.jpg"
+ },
+ "target_cell": null,
+ "checklist": [
+  {
+   "item": "Giant Garuda spreading golden-bronze wings skyward",
+   "src": "description / required_assets (garuda wing rig)",
+   "auto": "pass",
+   "why": "garuda 0.251"
+  },
+  {
+   "item": "Shimmering spark motes around the wings",
+   "src": "description / required_assets (spark motes)",
+   "auto": "pass",
+   "why": "sparks 0.006"
+  },
+  {
+   "item": "Bright cloud dome behind",
+   "src": "description / required_assets (cloud dome)",
+   "auto": "pass",
+   "why": "clouds 0.021"
+  },
+  {
+   "item": "Roof eave and crimson banners framing the bottom for scale",
+   "src": "animation_requirements (banners) / style palette",
+   "auto": "pass",
+   "why": "roof 0.157; banners 0.023"
+  },
+  {
+   "item": "Worm's-eye 28 mm upward reveal",
+   "src": "camera_plan",
+   "auto": "pass",
+   "why": "camera lens_max ok; camera pitch_min ok"
+  },
+  {
+   "item": "Heavenly white-gold cloud backlight rimming the wings",
+   "src": "lighting_plan",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "Mythic awe and scale: amber-gold, bronze, crimson; graphic anime punch",
+   "src": "story_purpose / palette",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 5,
+ "auto_total": 5,
+ "sanity": {
+  "ok": true,
+  "flags": [],
+  "lum_mean": 0.531,
+  "lum_std": 0.234,
+  "edges": 0.251,
+  "subject_cover": 0.444,
+  "tagged_cover": 0.465
+ },
+ "gate": "pass",
+ "visual": {
+  "5": "partial: bright white-gold cloud dome and sun behind, sparks shimmer, but the wings take a warm red-brown under-light rather than a white-gold rim and the clouds posterize grainy",
+  "6": "partial: worm's-eye wingspan over a crimson-bannered eave reads big and mythic; Garuda is primitives (no rig), body reads as a lacquered capsule, the eave band is heavy"
+ }
+}

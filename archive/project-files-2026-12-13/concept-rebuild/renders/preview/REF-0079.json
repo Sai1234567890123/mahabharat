@@ -1,0 +1,193 @@
+{
+ "concept_id": "REF-0079",
+ "title": "Bhima's Mace Charge Past a Tumbling Foe",
+ "build_s": 0.8,
+ "coverage": {
+  "dust": {
+   "frac": 0.2661,
+   "cx": 0.555,
+   "cy": 0.301,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.06,
+   "y1": 0.721
+  },
+  "lightning": {
+   "frac": 0.0218,
+   "cx": 0.687,
+   "cy": 0.497,
+   "x0": 0.196,
+   "x1": 1.0,
+   "y0": 0.201,
+   "y1": 0.771
+  },
+  "speedlines": {
+   "frac": 0.0263,
+   "cx": 0.53,
+   "cy": 0.463,
+   "x0": 0.268,
+   "x1": 0.905,
+   "y0": 0.219,
+   "y1": 0.771
+  },
+  "mace": {
+   "frac": 0.0083,
+   "cx": 0.42,
+   "cy": 0.427,
+   "x0": 0.346,
+   "x1": 0.564,
+   "y0": 0.373,
+   "y1": 0.536
+  },
+  "hero": {
+   "frac": 0.0158,
+   "cx": 0.608,
+   "cy": 0.567,
+   "x0": 0.508,
+   "x1": 0.804,
+   "y0": 0.489,
+   "y1": 0.655
+  },
+  "doorway": {
+   "frac": 0.0282,
+   "cx": 0.226,
+   "cy": 0.594,
+   "x0": 0.123,
+   "x1": 0.341,
+   "y0": 0.498,
+   "y1": 0.708
+  },
+  "foe": {
+   "frac": 0.0352,
+   "cx": 0.165,
+   "cy": 0.739,
+   "x0": 0.0,
+   "x1": 0.615,
+   "y0": 0.602,
+   "y1": 0.89
+  },
+  "ground": {
+   "frac": 0.2713,
+   "cx": 0.54,
+   "cy": 0.861,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.668,
+   "y1": 1.0
+  },
+  "flash": {
+   "frac": 0.0296,
+   "cx": 0.394,
+   "cy": 0.404,
+   "x0": 0.268,
+   "x1": 0.52,
+   "y0": 0.332,
+   "y1": 0.476
+  },
+  "_camera": {
+   "lens": 28.0,
+   "z": 1.0,
+   "pitch": 10.6,
+   "dof": false
+  }
+ },
+ "check_s": 25.2,
+ "render_s": 26.3,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 43.1,
+  "colour": 58.4,
+  "light": 32.0,
+  "shape": 38.3,
+  "cell": [
+   1,
+   7
+  ],
+  "median_cell_score": 20.5,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0079_Df5EEL2xNaY.jpg"
+ },
+ "target_cell": [
+  0,
+  7
+ ],
+ "vs_target_cell": {
+  "score": 26.7,
+  "colour": 56.0,
+  "light": 20.3,
+  "shape": 0.0,
+  "cell": [
+   0,
+   7
+  ]
+ },
+ "checklist": [
+  {
+   "item": "Armoured foe tumbling past the foreground lens",
+   "src": "start_beats / shot_scale",
+   "auto": "fail",
+   "why": "foe covers 0.035 < 0.06"
+  },
+  {
+   "item": "Crimson-caped hero charging with raised mace",
+   "src": "start_beats / mahabharata_application",
+   "auto": "pass",
+   "why": "hero 0.016"
+  },
+  {
+   "item": "Raised gada (mace) in the strike",
+   "src": "vfx_elements / mahabharata_application",
+   "auto": "pass",
+   "why": "mace 0.008"
+  },
+  {
+   "item": "Rolling brown impact dust cloud",
+   "src": "vfx_elements / atmosphere",
+   "auto": "pass",
+   "why": "dust 0.266"
+  },
+  {
+   "item": "Jagged cyan lightning arcs",
+   "src": "vfx_elements",
+   "auto": "pass",
+   "why": "lightning 0.022"
+  },
+  {
+   "item": "Warm amber doorway glow on the left",
+   "src": "lighting",
+   "auto": "pass",
+   "why": "doorway 0.028"
+  },
+  {
+   "item": "Vertical white speed-lines and strike flash",
+   "src": "vfx_elements",
+   "auto": "pass",
+   "why": "speedlines 0.026"
+  },
+  {
+   "item": "Dutch low angle up at the action",
+   "src": "camera_angle",
+   "auto": "pass",
+   "why": "camera pitch_min ok"
+  },
+  {
+   "item": "Dark smoky arena, amber left glow, cyan-white bursts; charcoal/brown/olive/crimson/cyan palette",
+   "src": "lighting / palette",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 7,
+ "auto_total": 8,
+ "sanity": {
+  "ok": true,
+  "flags": [],
+  "lum_mean": 0.433,
+  "lum_std": 0.291,
+  "edges": 0.266,
+  "subject_cover": 0.165,
+  "tagged_cover": 0.703
+ },
+ "gate": "fail",
+ "visual": {}
+}

@@ -1,0 +1,168 @@
+{
+ "concept_id": "CON-0108",
+ "title": "Ganesha the Scribe: Marigold Halo Portrait",
+ "build_s": 0.1,
+ "coverage": {
+  "sky": {
+   "frac": 0.6172,
+   "cx": 0.5,
+   "cy": 0.412,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.0,
+   "y1": 1.0
+  },
+  "ornaments": {
+   "frac": 0.0322,
+   "cx": 0.499,
+   "cy": 0.387,
+   "x0": 0.329,
+   "x1": 0.671,
+   "y0": 0.0,
+   "y1": 0.821
+  },
+  "halo": {
+   "frac": 0.1752,
+   "cx": 0.5,
+   "cy": 0.362,
+   "x0": 0.179,
+   "x1": 0.821,
+   "y0": 0.0,
+   "y1": 0.832
+  },
+  "motes": {
+   "frac": 0.0008,
+   "cx": 0.139,
+   "cy": 0.461,
+   "x0": 0.069,
+   "x1": 0.207,
+   "y0": 0.156,
+   "y1": 0.911
+  },
+  "ganesha": {
+   "frac": 0.2418,
+   "cx": 0.5,
+   "cy": 0.611,
+   "x0": 0.282,
+   "x1": 0.718,
+   "y0": 0.235,
+   "y1": 1.0
+  },
+  "clouds": {
+   "frac": 0.0891,
+   "cx": 0.5,
+   "cy": 0.914,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.737,
+   "y1": 1.0
+  },
+  "_camera": {
+   "lens": 54.0,
+   "z": 1.75,
+   "pitch": -0.6,
+   "dof": false
+  }
+ },
+ "check_s": 0.1,
+ "render_s": 0.8,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 28.1,
+  "colour": 12.7,
+  "light": 39.1,
+  "shape": 33.2,
+  "cell": [
+   2,
+   2
+  ],
+  "median_cell_score": 18.9,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0078_DdS99qnziI9.jpg"
+ },
+ "old_vs_reel": {
+  "score": 22.4,
+  "colour": 5.1,
+  "light": 23.3,
+  "shape": 41.4,
+  "cell": [
+   0,
+   3
+  ],
+  "median_cell_score": 20.4,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0078_DdS99qnziI9.jpg"
+ },
+ "vs_old_frame": {
+  "score": 24.9,
+  "colour": 9.3,
+  "light": 14.4,
+  "shape": 55.3,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/concept_frames/CON-0108.jpg"
+ },
+ "target_cell": null,
+ "checklist": [
+  {
+   "item": "Ganesha chest-up, centred and symmetrical",
+   "src": "original_shot_description / shot_scale",
+   "auto": "pass",
+   "why": "ganesha 0.242"
+  },
+  {
+   "item": "Bright marigold halo glow behind the head",
+   "src": "lighting",
+   "auto": "pass",
+   "why": "halo 0.175"
+  },
+  {
+   "item": "Gold ornaments: mukut crown, armlets, pearl strands",
+   "src": "art_style / palette",
+   "auto": "pass",
+   "why": "ornaments 0.032"
+  },
+  {
+   "item": "Graphic white cloud aura shapes",
+   "src": "vfx_elements / atmosphere",
+   "auto": "pass",
+   "why": "clouds 0.089"
+  },
+  {
+   "item": "Periwinkle violet-blue sky",
+   "src": "art_style / palette",
+   "auto": "pass",
+   "why": "sky 0.617"
+  },
+  {
+   "item": "Floating light motes on the left edge",
+   "src": "vfx_elements",
+   "auto": "pass",
+   "why": "motes 0.001"
+  },
+  {
+   "item": "Eye-level straight-on portrait framing",
+   "src": "camera_angle",
+   "auto": "pass",
+   "why": "camera pitch_min ok; camera pitch_max ok; camera lens_min ok"
+  },
+  {
+   "item": "Warm, intimate devotional serenity: crimson-magenta, marigold, periwinkle, pearl white",
+   "src": "palette / story_purpose",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 7,
+ "auto_total": 7,
+ "sanity": {
+  "ok": true,
+  "flags": [],
+  "lum_mean": 0.605,
+  "lum_std": 0.137,
+  "edges": 0.15,
+  "subject_cover": 0.449,
+  "tagged_cover": 1.156
+ },
+ "gate": "pass",
+ "visual": {
+  "7": "partial: warm storybook portrait with crimson-magenta robe, gold mukut, pearl strands, white clouds on periwinkle; halo reads pale gold rather than deep marigold and the primitive Ganesha is a simple toy-like build (no hands, no modak/stylus)"
+ }
+}

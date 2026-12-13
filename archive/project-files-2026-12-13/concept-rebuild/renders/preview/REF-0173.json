@@ -1,0 +1,147 @@
+{
+ "concept_id": "REF-0173",
+ "title": "Astra clash layout: fire spiral vs ice crystals",
+ "build_s": 0.4,
+ "coverage": {
+  "debris": {
+   "frac": 0.0433,
+   "cx": 0.551,
+   "cy": 0.476,
+   "x0": 0.112,
+   "x1": 0.905,
+   "y0": 0.169,
+   "y1": 0.665
+  },
+  "ice": {
+   "frac": 0.0613,
+   "cx": 0.886,
+   "cy": 0.508,
+   "x0": 0.542,
+   "x1": 1.0,
+   "y0": 0.288,
+   "y1": 0.752
+  },
+  "fire": {
+   "frac": 0.0748,
+   "cx": 0.463,
+   "cy": 0.466,
+   "x0": 0.022,
+   "x1": 0.844,
+   "y0": 0.298,
+   "y1": 0.596
+  },
+  "arjuna": {
+   "frac": 0.0334,
+   "cx": 0.367,
+   "cy": 0.67,
+   "x0": 0.268,
+   "x1": 0.486,
+   "y0": 0.514,
+   "y1": 0.812
+  },
+  "grid": {
+   "frac": 0.2749,
+   "cx": 0.504,
+   "cy": 0.862,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.715,
+   "y1": 1.0
+  },
+  "_camera": {
+   "lens": 18.0,
+   "z": 0.5,
+   "pitch": 22.6,
+   "dof": false
+  }
+ },
+ "check_s": 25.4,
+ "render_s": 25.0,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 57.2,
+  "colour": 56.4,
+  "light": 53.6,
+  "shape": 62.4,
+  "cell": [
+   2,
+   0
+  ],
+  "median_cell_score": 42.5,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0173_De4aJ5ATkAH.jpg"
+ },
+ "target_cell": [
+  0,
+  5
+ ],
+ "vs_target_cell": {
+  "score": 46.2,
+  "colour": 55.5,
+  "light": 34.6,
+  "shape": 49.0,
+  "cell": [
+   0,
+   5
+  ]
+ },
+ "checklist": [
+  {
+   "item": "Line-art warrior bracing in the clash",
+   "src": "start_beats / mahabharata_application",
+   "auto": "pass",
+   "why": "arjuna 0.033"
+  },
+  {
+   "item": "Saturated orange fire spiral / flame slashes",
+   "src": "vfx_elements / palette",
+   "auto": "pass",
+   "why": "fire 0.075"
+  },
+  {
+   "item": "Jagged cyan ice crystal array",
+   "src": "vfx_elements / palette",
+   "auto": "pass",
+   "why": "ice 0.061"
+  },
+  {
+   "item": "Graphite perspective layout grid on paper white",
+   "src": "art_style",
+   "auto": "pass",
+   "why": "grid 0.275"
+  },
+  {
+   "item": "Grey-blocked flying debris",
+   "src": "start_beats",
+   "auto": "pass",
+   "why": "debris 0.043"
+  },
+  {
+   "item": "Wide extreme-perspective layout framing",
+   "src": "camera_angle",
+   "auto": "pass",
+   "why": "camera lens_max ok"
+  },
+  {
+   "item": "Flat layout light, orange / cyan / pink cel-FX colour coding on white",
+   "src": "lighting / palette",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 6,
+ "auto_total": 6,
+ "sanity": {
+  "ok": true,
+  "flags": [],
+  "lum_mean": 0.798,
+  "lum_std": 0.181,
+  "edges": 0.154,
+  "subject_cover": 0.488,
+  "tagged_cover": 0.488
+ },
+ "gate": "pass",
+ "visual": {
+  "6": "pass: flat layout light on off-white paper with a graphite perspective grid; saturated orange/red fire spiral, cyan ice fan and a pink beam colour-code the clash; ink outlines; Arjuna rendered as pale clay line-art (no pencil genga texture)"
+ }
+}

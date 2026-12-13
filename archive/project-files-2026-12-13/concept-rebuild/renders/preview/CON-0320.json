@@ -1,0 +1,148 @@
+{
+ "concept_id": "CON-0320",
+ "title": "Night tent counsel two-shot: Krishna gold, Arjuna silver, indigo canvas",
+ "build_s": 0.8,
+ "coverage": {
+  "tent": {
+   "frac": 0.7534,
+   "cx": 0.501,
+   "cy": 0.428,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.0,
+   "y1": 1.0
+  },
+  "arjuna": {
+   "frac": 0.1294,
+   "cx": 0.735,
+   "cy": 0.718,
+   "x0": 0.599,
+   "x1": 0.881,
+   "y0": 0.268,
+   "y1": 1.0
+  },
+  "krishna": {
+   "frac": 0.1022,
+   "cx": 0.237,
+   "cy": 0.716,
+   "x0": 0.1,
+   "x1": 0.376,
+   "y0": 0.296,
+   "y1": 1.0
+  },
+  "gold": {
+   "frac": 0.015,
+   "cx": 0.232,
+   "cy": 0.754,
+   "x0": 0.141,
+   "x1": 0.326,
+   "y0": 0.648,
+   "y1": 0.827
+  },
+  "ground": {
+   "frac": 0.0
+  },
+  "_camera": {
+   "lens": 50.0,
+   "z": 1.65,
+   "pitch": -1.8,
+   "dof": false
+  }
+ },
+ "check_s": 2.4,
+ "render_s": 5.7,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 37.1,
+  "colour": 45.3,
+  "light": 43.0,
+  "shape": 20.8,
+  "cell": [
+   5,
+   6
+  ],
+  "median_cell_score": 19.9,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0387_Cwb67r6p5qg.jpg"
+ },
+ "old_vs_reel": {
+  "score": 41.3,
+  "colour": 44.3,
+  "light": 51.1,
+  "shape": 26.5,
+  "cell": [
+   7,
+   1
+  ],
+  "median_cell_score": 24.1,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0387_Cwb67r6p5qg.jpg"
+ },
+ "vs_old_frame": {
+  "score": 17.0,
+  "colour": 15.0,
+  "light": 17.3,
+  "shape": 19.0,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/concept_frames/CON-0320.jpg"
+ },
+ "target_cell": [
+  1,
+  2
+ ],
+ "vs_target_cell": {
+  "score": 16.6,
+  "colour": 36.0,
+  "light": 11.3,
+  "shape": 0.0,
+  "cell": [
+   1,
+   2
+  ]
+ },
+ "checklist": [
+  {
+   "item": "Krishna standing frame-left in the two-shot",
+   "src": "description",
+   "auto": "pass",
+   "why": "krishna 0.102"
+  },
+  {
+   "item": "Arjuna standing frame-right, tense",
+   "src": "description",
+   "auto": "pass",
+   "why": "arjuna 0.129"
+  },
+  {
+   "item": "Deep indigo draped canvas tent behind them",
+   "src": "description / palette",
+   "auto": "pass",
+   "why": "tent 0.753"
+  },
+  {
+   "item": "Antique-gold chest plate on Krishna",
+   "src": "lighting / palette",
+   "auto": "pass",
+   "why": "gold 0.015"
+  },
+  {
+   "item": "Eye-level intimate medium two-shot",
+   "src": "camera",
+   "auto": "pass",
+   "why": "camera lens_min ok; camera pitch_min ok; camera pitch_max ok"
+  },
+  {
+   "item": "Cool blue-indigo moonlight wash on drapes, soft fill keeping gold vs silver armour detail",
+   "src": "lighting",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "Palette indigo, antique gold, silver-slate, warm flesh; cel anime look",
+   "src": "palette / style",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 5,
+ "auto_total": 5,
+ "visual": ""
+}

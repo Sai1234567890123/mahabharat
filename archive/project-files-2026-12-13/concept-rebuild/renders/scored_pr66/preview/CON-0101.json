@@ -1,0 +1,169 @@
+{
+ "concept_id": "CON-0101",
+ "title": "The Mercy Beat: Arjuna Kneels in the Smoke",
+ "build_s": 1.8,
+ "coverage": {
+  "smoke": {
+   "frac": 0.4444,
+   "cx": 0.547,
+   "cy": 0.311,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.0,
+   "y1": 0.615
+  },
+  "fire": {
+   "frac": 0.0395,
+   "cx": 0.429,
+   "cy": 0.513,
+   "x0": 0.223,
+   "x1": 1.0,
+   "y0": 0.358,
+   "y1": 0.676
+  },
+  "wrecks": {
+   "frac": 0.0619,
+   "cx": 0.278,
+   "cy": 0.464,
+   "x0": 0.025,
+   "x1": 1.0,
+   "y0": 0.257,
+   "y1": 0.704
+  },
+  "arjuna": {
+   "frac": 0.0568,
+   "cx": 0.515,
+   "cy": 0.688,
+   "x0": 0.436,
+   "x1": 0.589,
+   "y0": 0.346,
+   "y1": 0.989
+  },
+  "ground": {
+   "frac": 0.3306,
+   "cx": 0.53,
+   "cy": 0.808,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.559,
+   "y1": 1.0
+  },
+  "fallen": {
+   "frac": 0.0269,
+   "cx": 0.098,
+   "cy": 0.787,
+   "x0": 0.0,
+   "x1": 0.257,
+   "y0": 0.665,
+   "y1": 0.872
+  },
+  "_camera": {
+   "lens": 40.0,
+   "z": 0.85,
+   "pitch": 1.4,
+   "dof": false
+  }
+ },
+ "check_s": 26.4,
+ "render_s": 28.0,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 36.7,
+  "colour": 49.0,
+  "light": 32.4,
+  "shape": 27.4,
+  "cell": [
+   0,
+   9
+  ],
+  "median_cell_score": 29.4,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0226_Dfw7FAPhtyU.jpg"
+ },
+ "old_vs_reel": {
+  "score": 42.4,
+  "colour": 56.3,
+  "light": 34.9,
+  "shape": 35.0,
+  "cell": [
+   0,
+   6
+  ],
+  "median_cell_score": 31.8,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0226_Dfw7FAPhtyU.jpg"
+ },
+ "vs_old_frame": {
+  "score": 35.5,
+  "colour": 40.8,
+  "light": 20.1,
+  "shape": 47.2,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/concept_frames/CON-0101.jpg"
+ },
+ "target_cell": null,
+ "checklist": [
+  {
+   "item": "Arjuna in a medium heroic/mercy beat (kneeling, still)",
+   "src": "original_shot_description / story_purpose",
+   "auto": "pass",
+   "why": "arjuna 0.057"
+  },
+  {
+   "item": "The fallen warrior beside him",
+   "src": "story_purpose (mercy beat)",
+   "auto": "pass",
+   "why": "fallen 0.027"
+  },
+  {
+   "item": "Battle smoke drifting behind",
+   "src": "lighting_plan",
+   "auto": "pass",
+   "why": "smoke 0.444"
+  },
+  {
+   "item": "Battlefield fires (golden-orange firelight)",
+   "src": "lighting_plan",
+   "auto": "pass",
+   "why": "fire 0.040"
+  },
+  {
+   "item": "Wide battleground behind: wrecks and banners",
+   "src": "original_shot_description",
+   "auto": "pass",
+   "why": "wrecks 0.062"
+  },
+  {
+   "item": "Low angle easing to eye-level medium framing",
+   "src": "camera_plan",
+   "auto": "pass",
+   "why": "camera z_max ok; camera lens_min ok"
+  },
+  {
+   "item": "Warm firelight and sunset rim through smoke; copper, amber-gold, smoky umber, deep shadow",
+   "src": "lighting_plan",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "Poignant battlefield stillness after the fury",
+   "src": "story_purpose",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 6,
+ "auto_total": 6,
+ "sanity": {
+  "ok": true,
+  "flags": [],
+  "lum_mean": 0.429,
+  "lum_std": 0.217,
+  "edges": 0.09,
+  "subject_cover": 0.185,
+  "tagged_cover": 0.96
+ },
+ "gate": "pass",
+ "visual": {
+  "6": "partial: warm copper/amber firelight, smoky umber and deep shadow with a copper rim on Arjuna; the fires bloom into white pillars rather than flame shapes and the smoke bank reads a little solid, like dunes",
+  "7": "pass: Arjuna kneels still beside a fallen warrior with wrecks, a leaning banner and embers behind, a quiet beat after battle"
+ }
+}

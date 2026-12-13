@@ -88,7 +88,18 @@
     "stage": {
      "@devavrata": "left",
      "@satyavati": "right"
-    }
+    },
+    "cam": [
+     0.0,
+     -5.83,
+     1.27
+    ],
+    "target": [
+     0.0,
+     0.0,
+     1.27
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
    }
   },
   {
@@ -127,7 +138,18 @@
     "stage": {
      "@devavrata": "left",
      "@satyavati": "right"
-    }
+    },
+    "cam": [
+     0.0,
+     -1.58,
+     1.0
+    ],
+    "target": [
+     0.0,
+     0.4,
+     1.0
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
    }
   },
   {
@@ -165,7 +187,18 @@
     "stage": {
      "@devavrata": "centre",
      "@satyavati": "centre"
-    }
+    },
+    "cam": [
+     0.0,
+     -18.72,
+     6.36
+    ],
+    "target": [
+     0.0,
+     0.4,
+     1.01
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
    }
   },
   {
@@ -205,7 +238,18 @@
      "@devavrata": "left",
      "@satyavati": "left",
      "@shantanu": "throne"
-    }
+    },
+    "cam": [
+     -1.07,
+     -7.03,
+     1.91
+    ],
+    "target": [
+     -1.07,
+     1.33,
+     0.9
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
    }
   },
   {
@@ -254,7 +298,18 @@
      "@devavrata": "background",
      "@satyavati": "background",
      "@shantanu": "background"
-    }
+    },
+    "cam": [
+     0.0,
+     -7.94,
+     4.86
+    ],
+    "target": [
+     0.0,
+     6.0,
+     0.68
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
    }
   },
   {
@@ -290,7 +345,18 @@
     "at": "throne",
     "stage": {
      "@shantanu": "throne"
-    }
+    },
+    "cam": [
+     0.0,
+     1.46,
+     2.1
+    ],
+    "target": [
+     0.0,
+     4.0,
+     2.1
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
    }
   },
   {
@@ -344,7 +410,18 @@
     "stage": {
      "@shantanu": "centre",
      "@devavrata": "centre"
-    }
+    },
+    "cam": [
+     0.0,
+     -2.16,
+     1.24
+    ],
+    "target": [
+     0.0,
+     0.4,
+     1.24
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
    }
   },
   {
@@ -380,7 +457,18 @@
     "at": "left",
     "stage": {
      "@devavrata": "left"
-    }
+    },
+    "cam": [
+     -0.56,
+     -2.32,
+     1.5
+    ],
+    "target": [
+     -1.6,
+     0.0,
+     1.5
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
    }
   },
   {
@@ -427,7 +515,18 @@
     "stage": {
      "@shantanu": "throne",
      "@satyavati": "throne"
-    }
+    },
+    "cam": [
+     0.0,
+     -0.09,
+     1.62
+    ],
+    "target": [
+     0.0,
+     4.0,
+     1.62
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
    }
   },
   {
@@ -472,7 +571,18 @@
     "at": "left",
     "stage": {
      "@devavrata": "left"
-    }
+    },
+    "cam": [
+     -1.6,
+     -8.37,
+     2.01
+    ],
+    "target": [
+     -1.6,
+     0.0,
+     1.01
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
    }
   }
  ]

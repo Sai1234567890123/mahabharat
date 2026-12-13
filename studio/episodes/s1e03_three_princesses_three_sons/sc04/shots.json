@@ -73,7 +73,18 @@
    "blockout": {
     "set": "GNG",
     "at": "background",
-    "stage": {}
+    "stage": {},
+    "cam": [
+     0.0,
+     -13.12,
+     6.35
+    ],
+    "target": [
+     0.0,
+     6.0,
+     1.0
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
    }
   },
   {
@@ -115,7 +126,18 @@
      "@ambika": "left",
      "@amba": "left",
      "@ambalika": "left"
-    }
+    },
+    "cam": [
+     -1.6,
+     -3.16,
+     1.24
+    ],
+    "target": [
+     -1.6,
+     0.0,
+     1.24
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
    }
   },
   {
@@ -148,7 +170,18 @@
    "blockout": {
     "set": "GNG",
     "at": "sky",
-    "stage": {}
+    "stage": {},
+    "cam": [
+     0.0,
+     -6.0,
+     1.6
+    ],
+    "target": [
+     0.0,
+     9.0,
+     5.5
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
    }
   },
   {
@@ -183,7 +216,18 @@
     "at": "left",
     "stage": {
      "@bhishma": "left"
-    }
+    },
+    "cam": [
+     -0.1,
+     -3.33,
+     0.3
+    ],
+    "target": [
+     -1.6,
+     0.0,
+     1.24
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
    }
   },
   {
@@ -217,7 +261,18 @@
    "blockout": {
     "set": "GNG",
     "at": "sky",
-    "stage": {}
+    "stage": {},
+    "cam": [
+     0.0,
+     -6.0,
+     1.6
+    ],
+    "target": [
+     0.0,
+     9.0,
+     5.5
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
    }
   },
   {
@@ -252,7 +307,18 @@
     "at": "centre",
     "stage": {
      "@bhishma": "centre"
-    }
+    },
+    "cam": [
+     0.0,
+     -6.29,
+     1.81
+    ],
+    "target": [
+     0.0,
+     0.4,
+     1.01
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
    }
   },
   {
@@ -289,7 +355,18 @@
     "at": "left",
     "stage": {
      "@bhishma": "left"
-    }
+    },
+    "cam": [
+     -0.1,
+     -3.33,
+     1.24
+    ],
+    "target": [
+     -1.6,
+     0.0,
+     1.24
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
    }
   },
   {
@@ -325,7 +402,18 @@
     "at": "left",
     "stage": {
      "@bhishma": "left"
-    }
+    },
+    "cam": [
+     -0.1,
+     -3.33,
+     1.24
+    ],
+    "target": [
+     -1.6,
+     0.0,
+     1.24
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
    }
   },
   {
@@ -361,7 +449,18 @@
     "at": "left",
     "stage": {
      "@bhishma": "left"
-    }
+    },
+    "cam": [
+     -0.56,
+     -2.32,
+     1.5
+    ],
+    "target": [
+     -1.6,
+     0.0,
+     1.5
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
    }
   },
   {
@@ -394,7 +493,18 @@
    "blockout": {
     "set": "GNG",
     "at": "ground",
-    "stage": {}
+    "stage": {},
+    "cam": [
+     0.0,
+     -1.41,
+     0.5
+    ],
+    "target": [
+     0.0,
+     -0.6,
+     0.08
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
    }
   },
   {
@@ -426,7 +536,18 @@
    "blockout": {
     "set": "GNG",
     "at": "right",
-    "stage": {}
+    "stage": {},
+    "cam": [
+     1.6,
+     -11.42,
+     9.0
+    ],
+    "target": [
+     1.6,
+     0.0,
+     1.0
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
    }
   },
   {
@@ -462,7 +583,18 @@
     "at": "right",
     "stage": {
      "@bhishma": "left"
-    }
+    },
+    "cam": [
+     -1.6,
+     -13.94,
+     5.19
+    ],
+    "target": [
+     -1.6,
+     0.0,
+     1.01
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
    }
   },
   {
@@ -498,7 +630,18 @@
     "at": "left",
     "stage": {
      "@bhishma": "left"
-    }
+    },
+    "cam": [
+     -0.56,
+     -2.32,
+     1.5
+    ],
+    "target": [
+     -1.6,
+     0.0,
+     1.5
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
    }
   },
   {
@@ -539,7 +682,18 @@
      "@ambika": "left",
      "@amba": "left",
      "@ambalika": "left"
-    }
+    },
+    "cam": [
+     -1.6,
+     -6.69,
+     1.81
+    ],
+    "target": [
+     -1.6,
+     0.0,
+     1.01
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
    }
   }
  ]

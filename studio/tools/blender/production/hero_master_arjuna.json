@@ -1,0 +1,9 @@
+{
+ "_about": "hero_master.py overrides for Arjuna: his TRELLIS hand flares out of the bracer, so the old wrist skin is cut 8 mm inside the bracer end (the new hand starts 14 mm inside), loose skin islands next to the wrist are cut too, and the long arm guard leaves the hands darker than the upper arm, so the tone match may lift the hand map up to 2x.",
+ "high": [
+  "studio/cast/arjuna/model/trellis_out/arjuna_web_front_1536.glb"
+ ],
+ "wrist_keep_mm": -8,
+ "cut_stray_skin": true,
+ "skin_gain_max": 2.0
+}

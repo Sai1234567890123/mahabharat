@@ -1,0 +1,10 @@
+{
+ "_about": "hero_master.py overrides for arjuna_bare (objects ARJUNA_*): the same body mesh and hands as Arjuna, so Arjuna's TRELLIS mesh and wrist settings.",
+ "high": [
+  "studio/cast/arjuna/model/trellis_out/arjuna_web_front_1536.glb"
+ ],
+ "wrist_keep_mm": -8,
+ "cut_stray_skin": true,
+ "skin_gain_max": 2.0,
+ "tag": "ARJUNA"
+}

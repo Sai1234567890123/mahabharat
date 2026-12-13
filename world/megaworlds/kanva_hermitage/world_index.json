@@ -1,0 +1,295 @@
+{
+ "world": "KNV: Kanva's hermitage on the Malini",
+ "slug": "kanva_hermitage",
+ "blend": "/mnt/project-files/megaworlds/kanva_hermitage/kanva_hermitage.blend",
+ "terrain_size_m": 3200.0,
+ "terrain_res": 300,
+ "ashrama_centre": [
+  99.5,
+  0.0
+ ],
+ "pieces": [
+  {
+   "name": "terrain",
+   "tris": 180000,
+   "instances": 1
+  },
+  {
+   "name": "water",
+   "tris": 2,
+   "instances": 1
+  },
+  {
+   "name": "outer_ground",
+   "tris": 96,
+   "instances": 1
+  },
+  {
+   "name": "kadamba_a",
+   "tris": 2988,
+   "instances": 612
+  },
+  {
+   "name": "kadamba_b",
+   "tris": 2988,
+   "instances": 341
+  },
+  {
+   "name": "ashoka_a",
+   "tris": 904,
+   "instances": 294
+  },
+  {
+   "name": "ashoka_b",
+   "tris": 904,
+   "instances": 283
+  },
+  {
+   "name": "mango_a",
+   "tris": 1528,
+   "instances": 291
+  },
+  {
+   "name": "mango_b",
+   "tris": 1528,
+   "instances": 28
+  },
+  {
+   "name": "champaka",
+   "tris": 2020,
+   "instances": 312
+  },
+  {
+   "name": "pinkbloom_a",
+   "tris": 2180,
+   "instances": 568
+  },
+  {
+   "name": "pinkbloom_b",
+   "tris": 2180,
+   "instances": 346
+  },
+  {
+   "name": "sal_a",
+   "tris": 748,
+   "instances": 565
+  },
+  {
+   "name": "sal_b",
+   "tris": 748,
+   "instances": 591
+  },
+  {
+   "name": "far_tree_a",
+   "tris": 76,
+   "instances": 4929
+  },
+  {
+   "name": "far_tree_b",
+   "tris": 76,
+   "instances": 4845
+  },
+  {
+   "name": "far_tree_pink",
+   "tris": 96,
+   "instances": 2446
+  },
+  {
+   "name": "far_tree_orange",
+   "tris": 96,
+   "instances": 2330
+  },
+  {
+   "name": "far_tree_cream",
+   "tris": 96,
+   "instances": 2466
+  },
+  {
+   "name": "bush_pink",
+   "tris": 280,
+   "instances": 260
+  },
+  {
+   "name": "bush_yellow",
+   "tris": 280,
+   "instances": 283
+  },
+  {
+   "name": "bush_orange",
+   "tris": 280,
+   "instances": 282
+  },
+  {
+   "name": "bush_white",
+   "tris": 280,
+   "instances": 282
+  },
+  {
+   "name": "reeds",
+   "tris": 312,
+   "instances": 821
+  },
+  {
+   "name": "petal_carpet",
+   "tris": 600,
+   "instances": 84
+  },
+  {
+   "name": "hut_large",
+   "tris": 144,
+   "instances": 5
+  },
+  {
+   "name": "hut_small",
+   "tris": 144,
+   "instances": 10
+  },
+  {
+   "name": "altar_main",
+   "tris": 152,
+   "instances": 1
+  },
+  {
+   "name": "altar_small",
+   "tris": 152,
+   "instances": 15
+  },
+  {
+   "name": "deer_stand",
+   "tris": 220,
+   "instances": 18
+  },
+  {
+   "name": "deer_graze",
+   "tris": 220,
+   "instances": 27
+  },
+  {
+   "name": "ghat",
+   "tris": 592,
+   "instances": 2
+  },
+  {
+   "name": "channel_seg",
+   "tris": 26,
+   "instances": 11
+  },
+  {
+   "name": "garden_bed_a",
+   "tris": 1692,
+   "instances": 10
+  },
+  {
+   "name": "garden_bed_b",
+   "tris": 1692,
+   "instances": 10
+  },
+  {
+   "name": "lotus_pond",
+   "tris": 2080,
+   "instances": 1
+  },
+  {
+   "name": "swing_bower",
+   "tris": 1384,
+   "instances": 1
+  },
+  {
+   "name": "garland_line",
+   "tris": 912,
+   "instances": 1
+  },
+  {
+   "name": "chariot",
+   "tris": 672,
+   "instances": 1
+  },
+  {
+   "name": "woodpile",
+   "tris": 280,
+   "instances": 1
+  },
+  {
+   "name": "ridge_near",
+   "tris": 240,
+   "instances": 1
+  },
+  {
+   "name": "ridge_mid",
+   "tris": 280,
+   "instances": 1
+  },
+  {
+   "name": "ridge_far",
+   "tris": 320,
+   "instances": 1
+  },
+  {
+   "name": "snow_range",
+   "tris": 360,
+   "instances": 1
+  },
+  {
+   "name": "ridge_east",
+   "tris": 160,
+   "instances": 1
+  },
+  {
+   "name": "ridge_west",
+   "tris": 160,
+   "instances": 1
+  }
+ ],
+ "instance_count": 23382,
+ "unique_tris": 213168,
+ "instanced_tris": 9635368,
+ "stats": {
+  "trees": 21121,
+  "deer": 45,
+  "huts": 15
+ },
+ "cameras": {
+  "establishing": {
+   "loc": [
+    -520.5,
+    -950.0,
+    230
+   ],
+   "target": [
+    119.5,
+    260.0,
+    30
+   ],
+   "lens": 24
+  },
+  "hero": {
+   "loc": [
+    -11.1,
+    -75.0,
+    6.5
+   ],
+   "target": [
+    109.5,
+    25.0,
+    5.0
+   ],
+   "lens": 26
+  }
+ },
+ "build_seconds": 9.4,
+ "renders": [
+  {
+   "view": "establishing",
+   "file": "renders/KNV_establishing.jpg",
+   "seconds": 131.5,
+   "samples": 16
+  },
+  {
+   "view": "hero",
+   "file": "renders/KNV_hero.jpg",
+   "seconds": 102.8,
+   "samples": 16
+  }
+ ],
+ "render_seconds": 234.3
+}

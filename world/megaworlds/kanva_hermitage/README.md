@@ -1,0 +1,10 @@
+# KNV: Kanva's hermitage on the Malini (Adi Parva, Sambhava: Shakuntala and Dushyanta)
+
+- **What:** a 3.2 km x 3.2 km terrain sheet. The Malini leaves a Shivalik gorge in the north and widens into a braided reach with 14 islands at the hermitage. Foothills rise behind, with painted far ranges and a pale snow line beyond.
+- **Ashrama** (east bank, centre ~(99, 0)): 15 thatched leaf huts on clay plinths round a central brick fire altar, a small altar before each hut, two earth-and-timber river ghats, a deer lawn, Shakuntala's hut with 20 flower beds fed by a water channel from the river, a lotus pond, a swing bower, a garland line and a 56-tree mango orchard.
+- **Forest:** about 21,100 instanced trees (kadamba, ashoka, mango, champaka, pink-blossom, sal and light far-trees in flower tints), more than 1,300 flowering bushes, 700+ reeds and 45 deer. The hunting trail climbs from the bare "herbless plain" in the south-east, lined with tall kadamba rows. Dushyanta's empty, unyoked chariot stands where the trail enters the forest.
+- **Numbers:** 23,382 instances of 47 kit meshes, 213k unique tris, about 9.6M instanced tris. Build takes about 9 s. The two 960x540 renders at 16 samples took 234 s (1 thread).
+- **Cameras:** `establishing`, a high view from the south-west over the forest, river and foothills. `hero`, eye level on the river bank by the ghats, looking at the hut ring.
+- **Conventions:** metres, Z up, Y north, kit fronts face -Y. Fire uses `MAT_Fire` (emission). Extra slots are FlowerPink/Orange/Yellow, Blossom, Thatch, Clay, Brick, Deer, Sand, FarRidge, Snow and LeafLight. There is no stone architecture and there are no figures.
+- **Rebuild:** `/home/claude/mwtools/mw_bpy.sh world/megaworlds/kanva_hermitage/build_kanva_hermitage.py -- world/megaworlds/kanva_hermitage [--no-render] [--samples N]`
+- **Output:** the .blend goes to `/mnt/project-files/megaworlds/kanva_hermitage/kanva_hermitage.blend`. `world_index.json` and `renders/KNV_*.jpg` are written to the out dir.

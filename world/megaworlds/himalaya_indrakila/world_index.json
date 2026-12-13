@@ -1,0 +1,241 @@
+{
+ "world": "L_Himalaya: Indrakila and Shatashringa",
+ "slug": "himalaya_indrakila",
+ "nb3": "World 14 (HIM)",
+ "episodes": [
+  "s4e11_the_hunter",
+  "s1e04_born_of_gods",
+  "s3e09_the_hall_of_illusions"
+ ],
+ "terrain_size_m": [
+  4000.0,
+  4000.0
+ ],
+ "far_skirt_m": 40000,
+ "terrain_res": 260,
+ "seed": 14,
+ "pieces": {
+  "terrain": {
+   "tris": 135200,
+   "instances": 1
+  },
+  "far_ranges": {
+   "tris": 96800,
+   "instances": 1
+  },
+  "river": {
+   "tris": 12480,
+   "instances": 1
+  },
+  "deodar0": {
+   "tris": 222,
+   "instances": 1436
+  },
+  "deodar1": {
+   "tris": 222,
+   "instances": 1504
+  },
+  "deodar2": {
+   "tris": 222,
+   "instances": 1455
+  },
+  "bluepine0": {
+   "tris": 130,
+   "instances": 283
+  },
+  "bluepine1": {
+   "tris": 130,
+   "instances": 253
+  },
+  "bluepine2": {
+   "tris": 130,
+   "instances": 256
+  },
+  "birch0": {
+   "tris": 100,
+   "instances": 214
+  },
+  "birch1": {
+   "tris": 100,
+   "instances": 268
+  },
+  "rhodo0": {
+   "tris": 140,
+   "instances": 220
+  },
+  "rhodo1": {
+   "tris": 140,
+   "instances": 201
+  },
+  "rhodo2": {
+   "tris": 140,
+   "instances": 217
+  },
+  "broadleaf0": {
+   "tris": 1500,
+   "instances": 200
+  },
+  "broadleaf1": {
+   "tris": 1500,
+   "instances": 194
+  },
+  "boulder0": {
+   "tris": 40,
+   "instances": 272
+  },
+  "boulder1": {
+   "tris": 40,
+   "instances": 249
+  },
+  "boulder2": {
+   "tris": 40,
+   "instances": 245
+  },
+  "spire0": {
+   "tris": 54,
+   "instances": 36
+  },
+  "spire1": {
+   "tris": 54,
+   "instances": 26
+  },
+  "spire2": {
+   "tris": 54,
+   "instances": 38
+  },
+  "flowers0": {
+   "tris": 100,
+   "instances": 435
+  },
+  "flowers1": {
+   "tris": 100,
+   "instances": 430
+  },
+  "penance_rock": {
+   "tris": 664,
+   "instances": 1
+  },
+  "clay_vedi": {
+   "tris": 620,
+   "instances": 1
+  },
+  "leaf_hut": {
+   "tris": 146,
+   "instances": 9
+  },
+  "rock_shelf": {
+   "tris": 80,
+   "instances": 1
+  }
+ },
+ "piece_count": 28,
+ "instance_count": 8447,
+ "unique_tris": 251148,
+ "instanced_tris": 2176868,
+ "scatter_counts": {
+  "deodar": 4671,
+  "bluepine": 829,
+  "birch": 482,
+  "broadleaf": 394,
+  "rhodo": 638,
+  "boulder": 766,
+  "flowers": 865,
+  "spire": 100
+ },
+ "places": {
+  "penance_rock": [
+   -560,
+   300,
+   356.1
+  ],
+  "clay_image_riverbank": [
+   -256.5,
+   -650.0,
+   28.9
+  ],
+  "shatashringa_glade": [
+   130,
+   -1380,
+   14.8
+  ],
+  "rock_shelf": [
+   225,
+   -1435,
+   12.7
+  ],
+  "flowering_grove": [
+   155,
+   -1255
+  ],
+  "kirata_meadow": [
+   880,
+   -380,
+   501.5235786336827
+  ],
+  "Indrakila": [
+   -1050,
+   380,
+   1983.1
+  ],
+  "Lokapala_E_Pyramid": [
+   1750,
+   450,
+   2681.7
+  ],
+  "Lokapala_N_Dome": [
+   150,
+   1950,
+   2278.1
+  ],
+  "Lokapala_SW_Horn": [
+   -1700,
+   -1250,
+   2706.4
+  ],
+  "Lokapala_SE_Blade": [
+   1650,
+   -1500,
+   2745.1
+  ]
+ },
+ "cameras": {
+  "Wide": {
+   "loc": [
+    432.6,
+    1700.0,
+    1677.2
+   ],
+   "target": [
+    40,
+    -1600,
+    620
+   ],
+   "lens": 26
+  },
+  "Hero": {
+   "loc": [
+    -630,
+    330,
+    505.8
+   ],
+   "target": [
+    40,
+    40,
+    126.1
+   ],
+   "lens": 20
+  }
+ },
+ "build_seconds": 2.4,
+ "renders": {
+  "Wide": {
+   "file": "renders/Himalaya_Indrakila_Wide.jpg",
+   "seconds": 77.7
+  },
+  "Hero": {
+   "file": "renders/Himalaya_Indrakila_Hero.jpg",
+   "seconds": 90.1
+  }
+ },
+ "blend": "/mnt/project-files/megaworlds/himalaya_indrakila/himalaya_indrakila.blend"
+}

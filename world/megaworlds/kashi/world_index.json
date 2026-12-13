@@ -1,0 +1,226 @@
+{
+ "world": "KSH: Kashi and its swayamvara hall",
+ "slug": "kashi",
+ "episode": "s1e03_three_princesses_three_sons",
+ "seed": 1103,
+ "terrain_size_m": [
+  5000.0,
+  5000.0
+ ],
+ "terrain_res": 320,
+ "skirt_m": 40000,
+ "far_ridges_km": [
+  7,
+  16
+ ],
+ "river": {
+  "half_width_m": 280.0,
+  "bank_height_m": 18.0,
+  "centreline": "x = 250 - 300*(1-(y/2200)^2)"
+ },
+ "landmarks": {
+  "hall": [
+   -480.0,
+   0.0,
+   18.1
+  ],
+  "palace": [
+   -500.6,
+   265.0
+  ],
+  "bhishma_chariot": [
+   -620.0,
+   -3.0
+  ]
+ },
+ "pieces": [
+  {
+   "name": "terrain",
+   "tris": 204800,
+   "instances": 1
+  },
+  {
+   "name": "water",
+   "tris": 2,
+   "instances": 1
+  },
+  {
+   "name": "skirt",
+   "tris": 12,
+   "instances": 1
+  },
+  {
+   "name": "hills",
+   "tris": 2048,
+   "instances": 1
+  },
+  {
+   "name": "house_a",
+   "tris": 272,
+   "instances": 2282
+  },
+  {
+   "name": "house_b",
+   "tris": 96,
+   "instances": 3410
+  },
+  {
+   "name": "house_c",
+   "tris": 1240,
+   "instances": 620
+  },
+  {
+   "name": "hut",
+   "tris": 100,
+   "instances": 204
+  },
+  {
+   "name": "tree_sal",
+   "tris": 1500,
+   "instances": 393
+  },
+  {
+   "name": "tree_banyan",
+   "tris": 2484,
+   "instances": 406
+  },
+  {
+   "name": "tree_mango",
+   "tris": 1500,
+   "instances": 868
+  },
+  {
+   "name": "palmyra",
+   "tris": 228,
+   "instances": 561
+  },
+  {
+   "name": "reeds",
+   "tris": 84,
+   "instances": 1100
+  },
+  {
+   "name": "ghat",
+   "tris": 1048,
+   "instances": 41
+  },
+  {
+   "name": "rampart",
+   "tris": 564,
+   "instances": 112
+  },
+  {
+   "name": "tower",
+   "tris": 84,
+   "instances": 18
+  },
+  {
+   "name": "gate",
+   "tris": 1000,
+   "instances": 1
+  },
+  {
+   "name": "boat_ferry",
+   "tris": 64,
+   "instances": 47
+  },
+  {
+   "name": "boat_canopy",
+   "tris": 100,
+   "instances": 67
+  },
+  {
+   "name": "chariot",
+   "tris": 508,
+   "instances": 16
+  },
+  {
+   "name": "chariot_bhishma",
+   "tris": 592,
+   "instances": 1
+  },
+  {
+   "name": "seat_red",
+   "tris": 108,
+   "instances": 36
+  },
+  {
+   "name": "seat_saff",
+   "tris": 108,
+   "instances": 36
+  },
+  {
+   "name": "seat_white",
+   "tris": 108,
+   "instances": 36
+  },
+  {
+   "name": "banner_saff",
+   "tris": 72,
+   "instances": 35
+  },
+  {
+   "name": "banner_red",
+   "tris": 72,
+   "instances": 36
+  },
+  {
+   "name": "banner_indigo",
+   "tris": 72,
+   "instances": 37
+  },
+  {
+   "name": "lamp",
+   "tris": 224,
+   "instances": 28
+  },
+  {
+   "name": "hall",
+   "tris": 9628,
+   "instances": 1
+  },
+  {
+   "name": "palace",
+   "tris": 6012,
+   "instances": 1
+  }
+ ],
+ "instance_count": 10397,
+ "unique_tris": 234730,
+ "instanced_tris": 5232866,
+ "cameras": {
+  "wide": {
+   "loc": [
+    420.0,
+    -1350.0,
+    300.0
+   ],
+   "target": [
+    -700.0,
+    380.0,
+    0.0
+   ],
+   "lens": 26
+  },
+  "hero": {
+   "loc": [
+    -305.0,
+    -150.0,
+    54.117754737627926
+   ],
+   "target": [
+    -495.0,
+    18.0,
+    21.117754737627926
+   ],
+   "lens": 30
+  }
+ },
+ "build_seconds": 1.2,
+ "render_seconds": {
+  "wide": 46.4,
+  "hero": 60.6
+ },
+ "samples": 16,
+ "blend": "/mnt/project-files/megaworlds/kashi/kashi.blend"
+}

@@ -1,0 +1,207 @@
+{
+ "world": "ekachakra_hidimba",
+ "name": "Hidimba's sal forest and Ekachakra",
+ "nb3": "World 7 (VNV, forest parts)",
+ "episodes": [
+  "s2e06_the_house_of_lac",
+  "s2e07_the_swayamvara"
+ ],
+ "terrain_size_m": 4000.0,
+ "far_ridges_radius_m": 7100,
+ "pieces": {
+  "terrain": {
+   "tris": 96800,
+   "instances": 1
+  },
+  "far_ridges": {
+   "tris": 2800,
+   "instances": 1
+  },
+  "lake": {
+   "tris": 2,
+   "instances": 1
+  },
+  "house_0": {
+   "tris": 56,
+   "instances": 74
+  },
+  "house_1": {
+   "tris": 56,
+   "instances": 61
+  },
+  "house_2": {
+   "tris": 56,
+   "instances": 75
+  },
+  "house_3": {
+   "tris": 56,
+   "instances": 66
+  },
+  "round_hut": {
+   "tris": 144,
+   "instances": 55
+  },
+  "wall_seg": {
+   "tris": 24,
+   "instances": 113
+  },
+  "pen": {
+   "tris": 612,
+   "instances": 14
+  },
+  "well": {
+   "tris": 198,
+   "instances": 1
+  },
+  "lamp": {
+   "tris": 72,
+   "instances": 69
+  },
+  "cart": {
+   "tris": 240,
+   "instances": 2
+  },
+  "palisade": {
+   "tris": 172,
+   "instances": 131
+  },
+  "rampart": {
+   "tris": 10,
+   "instances": 131
+  },
+  "gate": {
+   "tris": 68,
+   "instances": 1
+  },
+  "bund": {
+   "tris": 12,
+   "instances": 880
+  },
+  "cow_0": {
+   "tris": 108,
+   "instances": 53
+  },
+  "cow_1": {
+   "tris": 108,
+   "instances": 71
+  },
+  "banyan": {
+   "tris": 3284,
+   "instances": 1
+  },
+  "fallen_tree": {
+   "tris": 196,
+   "instances": 13
+  },
+  "lotus": {
+   "tris": 478,
+   "instances": 90
+  },
+  "reeds": {
+   "tris": 168,
+   "instances": 140
+  },
+  "hidimba_sal": {
+   "tris": 296,
+   "instances": 1
+  },
+  "sal_0": {
+   "tris": 296,
+   "instances": 15700
+  },
+  "sal_1": {
+   "tris": 296,
+   "instances": 15633
+  },
+  "sal_2": {
+   "tris": 296,
+   "instances": 15942
+  },
+  "sal_3": {
+   "tris": 296,
+   "instances": 26886
+  },
+  "shrub": {
+   "tris": 60,
+   "instances": 4578
+  },
+  "cart_track": {
+   "tris": 960,
+   "instances": 1
+  },
+  "trampled": {
+   "tris": 108,
+   "instances": 1
+  }
+ },
+ "instance_count": 80786,
+ "gn_instances": 78739,
+ "linked_duplicates": 2047,
+ "unique_tris": 108328,
+ "instanced_tris": 22487838,
+ "landmarks": {
+  "village": [
+   800.0,
+   -900.0
+  ],
+  "gate": [
+   677.5999755859375,
+   -777.5999755859375
+  ],
+  "vaka_clearing": [
+   150.0,
+   -250.0
+  ],
+  "lake": [
+   -700.0,
+   600.0
+  ],
+  "banyan": [
+   -530.0,
+   470.0
+  ],
+  "hidimba_sal": [
+   -440.0,
+   575.0
+  ],
+  "hero_courtyard": [
+   750.3,
+   -853.9
+  ]
+ },
+ "cameras": {
+  "Wide": {
+   "loc": [
+    1450.0,
+    -1500.0,
+    210.0
+   ],
+   "target": [
+    -350.0,
+    300.0,
+    -10.0
+   ],
+   "lens": 26
+  },
+  "Hero": {
+   "loc": [
+    765.8,
+    -869.5,
+    9.2
+   ],
+   "target": [
+    708.0,
+    -811.4,
+    4.7
+   ],
+   "lens": 24
+  }
+ },
+ "build_seconds": 1.8,
+ "render_seconds": {
+  "Wide": 43.9,
+  "Hero": 46.4
+ },
+ "samples": 16,
+ "blend": "/mnt/project-files/megaworlds/ekachakra_hidimba/ekachakra_hidimba.blend"
+}

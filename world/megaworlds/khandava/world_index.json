@@ -1,0 +1,180 @@
+{
+ "world": "L_Khandava",
+ "slug": "khandava",
+ "state": "both",
+ "seed": 9,
+ "terrain_size_m": {
+  "detailed_tile": [
+   4000.0,
+   4000.0
+  ],
+  "haze_ring": [
+   14000,
+   14000
+  ]
+ },
+ "pieces": {
+  "terrain_inner": {
+   "tris": 80000,
+   "instances": 1
+  },
+  "terrain_outer": {
+   "tris": 39200,
+   "instances": 1
+  },
+  "yamuna_water": {
+   "tris": 2,
+   "instances": 1
+  },
+  "sal_0": {
+   "tris": 1500,
+   "instances": 1848
+  },
+  "sal_1": {
+   "tris": 1500,
+   "instances": 1873
+  },
+  "sal_2": {
+   "tris": 1500,
+   "instances": 1875
+  },
+  "sal_3": {
+   "tris": 1500,
+   "instances": 1828
+  },
+  "kadamba": {
+   "tris": 1500,
+   "instances": 1174
+  },
+  "banyan": {
+   "tris": 2484,
+   "instances": 562
+  },
+  "emergent": {
+   "tris": 1500,
+   "instances": 383
+  },
+  "scorched_0": {
+   "tris": 1500,
+   "instances": 318
+  },
+  "scorched_1": {
+   "tris": 1500,
+   "instances": 291
+  },
+  "bush": {
+   "tris": 100,
+   "instances": 1687
+  },
+  "fern": {
+   "tris": 80,
+   "instances": 1653
+  },
+  "reeds": {
+   "tris": 168,
+   "instances": 1191
+  },
+  "snag_0": {
+   "tris": 80,
+   "instances": 1586
+  },
+  "snag_1": {
+   "tris": 80,
+   "instances": 3420
+  },
+  "snag_2": {
+   "tris": 96,
+   "instances": 1830
+  },
+  "banyan_skeleton": {
+   "tris": 340,
+   "instances": 627
+  },
+  "char_log": {
+   "tris": 40,
+   "instances": 984
+  },
+  "ash_mound": {
+   "tris": 100,
+   "instances": 708
+  },
+  "ember_bed": {
+   "tris": 120,
+   "instances": 313
+  },
+  "char_stump": {
+   "tris": 28,
+   "instances": 847
+  },
+  "smoke_puff": {
+   "tris": 80,
+   "instances": 32
+  },
+  "grove_mansion": {
+   "tris": 524,
+   "instances": 5
+  },
+  "grove_pavilion": {
+   "tris": 432,
+   "instances": 3
+  },
+  "grove_seats": {
+   "tris": 152,
+   "instances": 1
+  },
+  "chariot": {
+   "tris": 196,
+   "instances": 2
+  },
+  "ghat_steps": {
+   "tris": 120,
+   "instances": 1
+  }
+ },
+ "instance_count": 25045,
+ "unique_tris": 136422,
+ "instanced_tris": 17369154,
+ "cameras": {
+  "LivingWide": {
+   "loc": [
+    -1850,
+    -420,
+    430
+   ],
+   "target": [
+    300,
+    1500,
+    -160
+   ],
+   "lens": 24
+  },
+  "AshPlain": {
+   "loc": [
+    250,
+    -240,
+    30
+   ],
+   "target": [
+    -750,
+    -1500,
+    -10
+   ],
+   "lens": 26,
+   "agl": true
+  }
+ },
+ "build_seconds": 10.4,
+ "render_seconds": {
+  "LivingWide": 90.2,
+  "AshPlain": 156.8
+ },
+ "render": {
+  "engine": "CYCLES CPU 1 thread",
+  "res": [
+   960,
+   540
+  ],
+  "samples": 16
+ },
+ "blend": "/mnt/project-files/megaworlds/khandava/khandava.blend"
+}

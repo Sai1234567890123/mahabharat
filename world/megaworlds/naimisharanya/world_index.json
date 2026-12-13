@@ -1,0 +1,225 @@
+{
+ "world": "naimisharanya",
+ "name": "Naimisha forest: the twelve-year sacrifice",
+ "pieces": [
+  {
+   "name": "terrain",
+   "tris": 135200,
+   "instances": 1
+  },
+  {
+   "name": "water",
+   "tris": 480,
+   "instances": 1
+  },
+  {
+   "name": "ridge_ring",
+   "tris": 3200,
+   "instances": 1
+  },
+  {
+   "name": "falcon_altar",
+   "tris": 22556,
+   "instances": 1
+  },
+  {
+   "name": "garhapatya",
+   "tris": 424,
+   "instances": 1
+  },
+  {
+   "name": "ahavaniya",
+   "tris": 104,
+   "instances": 1
+  },
+  {
+   "name": "dakshina",
+   "tris": 144,
+   "instances": 1
+  },
+  {
+   "name": "mahavedi",
+   "tris": 60,
+   "instances": 1
+  },
+  {
+   "name": "dhishnya",
+   "tris": 36,
+   "instances": 6
+  },
+  {
+   "name": "sadas",
+   "tris": 2736,
+   "instances": 1
+  },
+  {
+   "name": "havirdhana",
+   "tris": 760,
+   "instances": 1
+  },
+  {
+   "name": "pracinavamsa",
+   "tris": 352,
+   "instances": 1
+  },
+  {
+   "name": "yupa",
+   "tris": 96,
+   "instances": 11
+  },
+  {
+   "name": "palisade",
+   "tris": 248,
+   "instances": 44
+  },
+  {
+   "name": "gate",
+   "tris": 88,
+   "instances": 4
+  },
+  {
+   "name": "rishi_hall",
+   "tris": 1368,
+   "instances": 10
+  },
+  {
+   "name": "parnashala",
+   "tris": 160,
+   "instances": 723
+  },
+  {
+   "name": "parnashala_l",
+   "tris": 160,
+   "instances": 148
+  },
+  {
+   "name": "round_hut",
+   "tris": 136,
+   "instances": 167
+  },
+  {
+   "name": "cow_white",
+   "tris": 176,
+   "instances": 181
+  },
+  {
+   "name": "cow_brown",
+   "tris": 176,
+   "instances": 74
+  },
+  {
+   "name": "kusha_patch",
+   "tris": 6800,
+   "instances": 90
+  },
+  {
+   "name": "ghat",
+   "tris": 240,
+   "instances": 12
+  },
+  {
+   "name": "fire",
+   "tris": 100,
+   "instances": 3
+  },
+  {
+   "name": "bush_0",
+   "tris": 80,
+   "instances": 66
+  },
+  {
+   "name": "bush_1",
+   "tris": 80,
+   "instances": 75
+  },
+  {
+   "name": "bush_2",
+   "tris": 80,
+   "instances": 62
+  },
+  {
+   "name": "clump_sal",
+   "tris": 13520,
+   "instances": 2903
+  },
+  {
+   "name": "clump_mixed",
+   "tris": 12020,
+   "instances": 2034
+  },
+  {
+   "name": "clump_banyan",
+   "tris": 9488,
+   "instances": 842
+  },
+  {
+   "name": "tree_banyan",
+   "tris": 2504,
+   "instances": 56
+  },
+  {
+   "name": "tree_kadamba",
+   "tris": 1520,
+   "instances": 91
+  }
+ ],
+ "instance_count": 7613,
+ "unique_triangles": 215092,
+ "instanced_triangles": 72995284,
+ "terrain_size_m": 4000.0,
+ "terrain_res": 260,
+ "stats": {
+  "huts": 1038,
+  "cows": 255,
+  "kusha_patches": 76,
+  "ghats": 12,
+  "forest_clumps": 5779,
+  "build_s": 13.9
+ },
+ "cameras": {
+  "establishing": {
+   "loc": [
+    -640.0,
+    -780.0,
+    230.0
+   ],
+   "target": [
+    70.0,
+    60.0,
+    0.0
+   ],
+   "lens": 28
+  },
+  "hero": {
+   "loc": [
+    60.0,
+    -34.0,
+    6.5
+   ],
+   "target": [
+    14.0,
+    4.0,
+    1.5
+   ],
+   "lens": 24
+  }
+ },
+ "renders": [
+  {
+   "view": "establishing",
+   "file": "renders/Naimisharanya_establishing.jpg",
+   "seconds": 97.5,
+   "samples": 16
+  },
+  {
+   "view": "hero",
+   "file": "renders/Naimisharanya_hero.jpg",
+   "seconds": 78.3,
+   "samples": 16
+  }
+ ],
+ "build_seconds": 15.7,
+ "render_seconds": 175.8,
+ "blend": "/mnt/project-files/megaworlds/naimisharanya/naimisharanya.blend",
+ "seed": 1212
+}

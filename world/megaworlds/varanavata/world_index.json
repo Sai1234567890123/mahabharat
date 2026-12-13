@@ -1,0 +1,265 @@
+{
+ "world": "L_Varanavata",
+ "name": "L_Varanavata: the house of lac",
+ "nb3": "World 7 (VNV)",
+ "episode": "s2e06_the_house_of_lac",
+ "seed": 7,
+ "state": "day",
+ "tunnel_lid": false,
+ "terrain_size_m": 3200.0,
+ "town_rampart_ellipse_m": [
+  840.0,
+  640.0
+ ],
+ "pieces": [
+  {
+   "name": "terrain",
+   "tris": 96756,
+   "instances": 1
+  },
+  {
+   "name": "terrain_lid",
+   "tris": 44,
+   "instances": 1
+  },
+  {
+   "name": "water",
+   "tris": 4,
+   "instances": 1
+  },
+  {
+   "name": "outer_plain",
+   "tris": 12,
+   "instances": 1
+  },
+  {
+   "name": "rampart",
+   "tris": 600,
+   "instances": 131
+  },
+  {
+   "name": "watchtower",
+   "tris": 216,
+   "instances": 17
+  },
+  {
+   "name": "gate",
+   "tris": 680,
+   "instances": 1
+  },
+  {
+   "name": "house_brick_0",
+   "tris": 192,
+   "instances": 144
+  },
+  {
+   "name": "house_daub_0",
+   "tris": 44,
+   "instances": 173
+  },
+  {
+   "name": "house_brick_1",
+   "tris": 204,
+   "instances": 154
+  },
+  {
+   "name": "house_daub_1",
+   "tris": 44,
+   "instances": 164
+  },
+  {
+   "name": "house_brick_2",
+   "tris": 192,
+   "instances": 155
+  },
+  {
+   "name": "house_daub_2",
+   "tris": 44,
+   "instances": 137
+  },
+  {
+   "name": "house_court_0",
+   "tris": 1612,
+   "instances": 64
+  },
+  {
+   "name": "stall_0",
+   "tris": 684,
+   "instances": 15
+  },
+  {
+   "name": "house_court_1",
+   "tris": 1612,
+   "instances": 53
+  },
+  {
+   "name": "stall_1",
+   "tris": 684,
+   "instances": 15
+  },
+  {
+   "name": "festival_span",
+   "tris": 848,
+   "instances": 19
+  },
+  {
+   "name": "torana_street",
+   "tris": 540,
+   "instances": 4
+  },
+  {
+   "name": "lamp_pillar",
+   "tris": 552,
+   "instances": 20
+  },
+  {
+   "name": "granary",
+   "tris": 80,
+   "instances": 4
+  },
+  {
+   "name": "arsenal_wall",
+   "tris": 96,
+   "instances": 49
+  },
+  {
+   "name": "lac_palace_day",
+   "tris": 6768,
+   "instances": 1
+  },
+  {
+   "name": "lac_palace_burnt",
+   "tris": 1552,
+   "instances": 1
+  },
+  {
+   "name": "tunnel_seg",
+   "tris": 300,
+   "instances": 33
+  },
+  {
+   "name": "tunnel_mouth",
+   "tris": 204,
+   "instances": 1
+  },
+  {
+   "name": "sal_0",
+   "tris": 168,
+   "instances": 1179
+  },
+  {
+   "name": "sal_1",
+   "tris": 168,
+   "instances": 1206
+  },
+  {
+   "name": "sal_2",
+   "tris": 168,
+   "instances": 1214
+  },
+  {
+   "name": "tree_kadamba",
+   "tris": 1500,
+   "instances": 738
+  },
+  {
+   "name": "tree_banyan",
+   "tris": 2484,
+   "instances": 306
+  },
+  {
+   "name": "haystack",
+   "tris": 92,
+   "instances": 437
+  },
+  {
+   "name": "boat",
+   "tris": 72,
+   "instances": 4
+  },
+  {
+   "name": "ghat",
+   "tris": 2824,
+   "instances": 1
+  },
+  {
+   "name": "reeds",
+   "tris": 360,
+   "instances": 198
+  },
+  {
+   "name": "hamlet_hut",
+   "tris": 88,
+   "instances": 70
+  }
+ ],
+ "instance_count": 6712,
+ "houses": 1068,
+ "trees": 4251,
+ "unique_tris": 122488,
+ "instanced_tris": 3142228,
+ "collections": [
+  "L_Varanavata",
+  "VNV_Arsenal",
+  "VNV_FarBank",
+  "VNV_Festival",
+  "VNV_Fields",
+  "VNV_Forest",
+  "VNV_Ganga",
+  "VNV_LacPalace_Burnt",
+  "VNV_LacPalace_Day",
+  "VNV_LacPalace_Grounds",
+  "VNV_Market",
+  "VNV_Terrain",
+  "VNV_Town",
+  "VNV_Tunnel",
+  "VNV_TunnelLid",
+  "VNV_Walls"
+ ],
+ "toggles": {
+  "VNV_LacPalace_Day/VNV_LacPalace_Burnt": "--state day|burnt",
+  "VNV_TunnelLid": "--tunnel-lid"
+ },
+ "cameras": {
+  "wide": {
+   "loc": [
+    -170.0,
+    -860.0,
+    150.0
+   ],
+   "target": [
+    110.0,
+    230.0,
+    0.0
+   ],
+   "lens": 28
+  },
+  "hero": {
+   "loc": [
+    318.0,
+    -20.0,
+    48.0
+   ],
+   "target": [
+    248.0,
+    160.0,
+    2.0
+   ],
+   "lens": 30
+  }
+ },
+ "build_seconds": 1.7,
+ "renders": [
+  {
+   "view": "wide",
+   "file": "renders/L_Varanavata_wide.jpg",
+   "seconds": 34.8
+  },
+  {
+   "view": "hero",
+   "file": "renders/L_Varanavata_hero.jpg",
+   "seconds": 47.8
+  }
+ ],
+ "blend": "/mnt/project-files/megaworlds/varanavata/varanavata.blend"
+}

@@ -1,0 +1,196 @@
+{
+ "world": "L_MayaSabha",
+ "slug": "maya_sabha",
+ "name": "L_MayaSabha: the hall of illusions",
+ "episodes": [
+  "s3e09_the_hall_of_illusions",
+  "s3e10_the_dice"
+ ],
+ "scale": {
+  "hall_side_m": 1143.0,
+  "hall_perimeter_cubits": 10000,
+  "cubit_m": 0.4572,
+  "bay_m": 21.17,
+  "pillars": 3015,
+  "floor_z": 3.0,
+  "roof_top_z": 26.4
+ },
+ "terrain_size_m": [
+  7000,
+  7000
+ ],
+ "locked_asset": "MYS3D_CrystalTank_LOCKED",
+ "pieces": {
+  "terrain": {
+   "instances": 1,
+   "tris": 115200
+  },
+  "yamuna": {
+   "instances": 1,
+   "tris": 12
+  },
+  "hall_plinth": {
+   "instances": 1,
+   "tris": 24
+  },
+  "hall_floor": {
+   "instances": 1,
+   "tris": 48
+  },
+  "pillar": {
+   "instances": 3015,
+   "tris": 1448
+  },
+  "roof_bay": {
+   "instances": 2588,
+   "tris": 380
+  },
+  "roof_court": {
+   "instances": 328,
+   "tris": 48
+  },
+  "beam": {
+   "instances": 108,
+   "tris": 12
+  },
+  "court_tile": {
+   "instances": 324,
+   "tris": 60
+  },
+  "parapet": {
+   "instances": 216,
+   "tris": 876
+  },
+  "jewel_screen": {
+   "instances": 184,
+   "tris": 684
+  },
+  "hall_stairs": {
+   "instances": 4,
+   "tris": 712
+  },
+  "MYS3D_CrystalTank_LOCKED": {
+   "instances": 1,
+   "tris": 1172
+  },
+  "crystal_door_closed": {
+   "instances": 6,
+   "tris": 156
+  },
+  "crystal_door_open": {
+   "instances": 2,
+   "tris": 168
+  },
+  "jewel_wall_y": {
+   "instances": 14,
+   "tris": 1236
+  },
+  "roof_pavilion": {
+   "instances": 36,
+   "tris": 1292
+  },
+  "crown_pavilion": {
+   "instances": 1,
+   "tris": 3040
+  },
+  "lotus_tank": {
+   "instances": 28,
+   "tris": 2148
+  },
+  "garden_pavilion": {
+   "instances": 28,
+   "tris": 580
+  },
+  "lamp_pillar": {
+   "instances": 120,
+   "tris": 432
+  },
+  "garden_wall": {
+   "instances": 152,
+   "tris": 24
+  },
+  "torana_gate": {
+   "instances": 8,
+   "tris": 916
+  },
+  "tree_kadamba": {
+   "instances": 1139,
+   "tris": 1500
+  },
+  "tree_banyan": {
+   "instances": 672,
+   "tris": 2484
+  },
+  "tree_mango": {
+   "instances": 966,
+   "tris": 1500
+  },
+  "tree_ashoka": {
+   "instances": 948,
+   "tris": 508
+  },
+  "shrub": {
+   "instances": 700,
+   "tris": 180
+  },
+  "house_flat": {
+   "instances": 1839,
+   "tris": 96
+  },
+  "house_barrel": {
+   "instances": 1414,
+   "tris": 108
+  },
+  "house_upper": {
+   "instances": 1361,
+   "tris": 184
+  },
+  "house_long": {
+   "instances": 898,
+   "tris": 144
+  },
+  "prasada": {
+   "instances": 40,
+   "tris": 996
+  },
+  "city_wall": {
+   "instances": 168,
+   "tris": 180
+  },
+  "wall_tower": {
+   "instances": 84,
+   "tris": 72
+  }
+ },
+ "instance_count": 17396,
+ "unique_tris": 138620,
+ "instanced_tris": 12246796,
+ "cameras": {
+  "interior": {
+   "loc": [
+    7.0,
+    -541.0,
+    5.4
+   ],
+   "lens": 20.0,
+   "exposure": 0.9
+  },
+  "exterior": {
+   "loc": [
+    -1350.0,
+    -1700.0,
+    330.0
+   ],
+   "lens": 28.0,
+   "exposure": 0.0
+  }
+ },
+ "sky": "painted",
+ "seed": 1408,
+ "build_seconds": 3.8,
+ "render_seconds": {
+  "interior": 124.0,
+  "exterior": 44.9
+ },
+ "blend": "/mnt/project-files/megaworlds/maya_sabha/maya_sabha.blend"
+}

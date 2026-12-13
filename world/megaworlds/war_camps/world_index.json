@@ -1,0 +1,168 @@
+{
+ "world": "war_camps",
+ "name": "CMP: the Kurukshetra war camps",
+ "nb3_section": "World 19 (CMP)",
+ "episodes": [
+  "s5e18_bed_of_arrows",
+  "s6e19_the_wheel_formation",
+  "s6e21_the_anjalika",
+  "s7e23_the_night_raid"
+ ],
+ "pieces": {
+  "tent_cream": {
+   "tris": 72,
+   "instances": 9345
+  },
+  "tent_lit": {
+   "tris": 72,
+   "instances": 5507
+  },
+  "tent_stripe": {
+   "tris": 132,
+   "instances": 939
+  },
+  "tent_redstripe": {
+   "tris": 132,
+   "instances": 2031
+  },
+  "tent_royal": {
+   "tris": 184,
+   "instances": 5
+  },
+  "tent_commander": {
+   "tris": 94,
+   "instances": 1
+  },
+  "tent_council": {
+   "tris": 70,
+   "instances": 4
+  },
+  "tent_war_red": {
+   "tris": 182,
+   "instances": 1
+  },
+  "tent_kaurava_council": {
+   "tris": 70,
+   "instances": 4
+  },
+  "stockade": {
+   "tris": 378,
+   "instances": 512
+  },
+  "gate": {
+   "tris": 452,
+   "instances": 4
+  },
+  "torch": {
+   "tris": 68,
+   "instances": 258
+  },
+  "fire": {
+   "tris": 180,
+   "instances": 318
+  },
+  "chariot": {
+   "tris": 200,
+   "instances": 1536
+  },
+  "horse": {
+   "tris": 120,
+   "instances": 680
+  },
+  "tether": {
+   "tris": 64,
+   "instances": 136
+  },
+  "elephant": {
+   "tris": 340,
+   "instances": 126
+  },
+  "stall": {
+   "tris": 88,
+   "instances": 126
+  },
+  "heap": {
+   "tris": 100,
+   "instances": 30
+  },
+  "tent_burned": {
+   "tris": 96,
+   "instances": 318
+  },
+  "pavilion_burned": {
+   "tris": 136,
+   "instances": 10
+  },
+  "ashpatch": {
+   "tris": 64,
+   "instances": 260
+  },
+  "mats": {
+   "tris": 72,
+   "instances": 173
+  },
+  "arrow_bed": {
+   "tris": 1448,
+   "instances": 1
+  },
+  "tree0": {
+   "tris": 1500,
+   "instances": 368
+  },
+  "tree1": {
+   "tris": 1500,
+   "instances": 357
+  },
+  "tree2": {
+   "tris": 2484,
+   "instances": 374
+  },
+  "ridge": {
+   "tris": 48,
+   "instances": 36
+  },
+  "terrain": {
+   "tris": 156800,
+   "instances": 1
+  },
+  "river": {
+   "tris": 2,
+   "instances": 1
+  }
+ },
+ "instance_count": 23460,
+ "unique_triangles": 167148,
+ "instanced_triangles": 4425178,
+ "terrain_size_m": 7000.0,
+ "point_lights": 10,
+ "cameras": {
+  "wide": {
+   "loc": [
+    1500.0,
+    -2000.0,
+    260.0
+   ],
+   "lens": 26.0
+  },
+  "hero": {
+   "loc": [
+    -380.0,
+    -1300.0,
+    34.0
+   ],
+   "lens": 30.0
+  }
+ },
+ "build_seconds": 4.2,
+ "render_seconds": {
+  "wide": 62.8,
+  "hero": 72.4
+ },
+ "samples": 16,
+ "blend": "/mnt/project-files/megaworlds/war_camps/war_camps.blend",
+ "renders_note": "renders made before the terrain-rim fix: they show a false central peak on the horizon; the saved .blend and script have the capped rim",
+ "renders": [
+  "renders/WarCamps_wide.jpg",
+  "renders/WarCamps_hero.jpg"
+ ]
+}

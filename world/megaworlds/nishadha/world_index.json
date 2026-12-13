@@ -1,0 +1,343 @@
+{
+ "world": "L_Nishadha",
+ "slug": "nishadha",
+ "nb3": "World 15 (NSD)",
+ "episode": "s4e12_nala_and_damayanti",
+ "terrain_size_m": 3200.0,
+ "far_ridges_radius_m": 7000,
+ "instance_count": 7028,
+ "counts": {
+  "houses": 1230,
+  "forest_clumps": 1772,
+  "single_trees": 1100,
+  "small_cover": 1300
+ },
+ "unique_tris": 111878,
+ "instanced_tris": 3934186,
+ "pieces": [
+  {
+   "name": "terrain",
+   "tris": 80000,
+   "instances": 1
+  },
+  {
+   "name": "ridges",
+   "tris": 1920,
+   "instances": 1
+  },
+  {
+   "name": "lake",
+   "tris": 64,
+   "instances": 1
+  },
+  {
+   "name": "moat",
+   "tris": 8,
+   "instances": 1
+  },
+  {
+   "name": "wall40",
+   "tris": 156,
+   "instances": 36
+  },
+  {
+   "name": "wall37",
+   "tris": 156,
+   "instances": 28
+  },
+  {
+   "name": "tower",
+   "tris": 388,
+   "instances": 60
+  },
+  {
+   "name": "gate",
+   "tris": 2172,
+   "instances": 4
+  },
+  {
+   "name": "bridge",
+   "tris": 324,
+   "instances": 4
+  },
+  {
+   "name": "banner",
+   "tris": 316,
+   "instances": 14
+  },
+  {
+   "name": "palace",
+   "tris": 4876,
+   "instances": 1
+  },
+  {
+   "name": "compound",
+   "tris": 3534,
+   "instances": 1
+  },
+  {
+   "name": "dice_pavilion",
+   "tris": 1404,
+   "instances": 1
+  },
+  {
+   "name": "kitchen",
+   "tris": 336,
+   "instances": 1
+  },
+  {
+   "name": "pot",
+   "tris": 188,
+   "instances": 74
+  },
+  {
+   "name": "jar",
+   "tris": 188,
+   "instances": 8
+  },
+  {
+   "name": "house00",
+   "tris": 44,
+   "instances": 295
+  },
+  {
+   "name": "house01",
+   "tris": 44,
+   "instances": 292
+  },
+  {
+   "name": "house10",
+   "tris": 152,
+   "instances": 183
+  },
+  {
+   "name": "house11",
+   "tris": 152,
+   "instances": 201
+  },
+  {
+   "name": "house20",
+   "tris": 84,
+   "instances": 107
+  },
+  {
+   "name": "house21",
+   "tris": 84,
+   "instances": 88
+  },
+  {
+   "name": "house30",
+   "tris": 164,
+   "instances": 30
+  },
+  {
+   "name": "house31",
+   "tris": 164,
+   "instances": 34
+  },
+  {
+   "name": "street",
+   "tris": 12,
+   "instances": 113
+  },
+  {
+   "name": "road",
+   "tris": 12,
+   "instances": 415
+  },
+  {
+   "name": "tree_sal",
+   "tris": 120,
+   "instances": 473
+  },
+  {
+   "name": "tree_kadamba",
+   "tris": 160,
+   "instances": 429
+  },
+  {
+   "name": "tree_ashoka",
+   "tris": 100,
+   "instances": 317
+  },
+  {
+   "name": "banyan",
+   "tris": 2484,
+   "instances": 1
+  },
+  {
+   "name": "shed",
+   "tris": 224,
+   "instances": 1
+  },
+  {
+   "name": "cart",
+   "tris": 232,
+   "instances": 14
+  },
+  {
+   "name": "awning",
+   "tris": 828,
+   "instances": 7
+  },
+  {
+   "name": "reeds",
+   "tris": 128,
+   "instances": 170
+  },
+  {
+   "name": "lotus",
+   "tris": 440,
+   "instances": 60
+  },
+  {
+   "name": "field0",
+   "tris": 216,
+   "instances": 152
+  },
+  {
+   "name": "field1",
+   "tris": 216,
+   "instances": 128
+  },
+  {
+   "name": "field2",
+   "tris": 216,
+   "instances": 138
+  },
+  {
+   "name": "haystack",
+   "tris": 96,
+   "instances": 72
+  },
+  {
+   "name": "clump0",
+   "tris": 1760,
+   "instances": 350
+  },
+  {
+   "name": "clump1",
+   "tris": 1780,
+   "instances": 358
+  },
+  {
+   "name": "clump2",
+   "tris": 1940,
+   "instances": 338
+  },
+  {
+   "name": "clump3",
+   "tris": 1900,
+   "instances": 354
+  },
+  {
+   "name": "clump4",
+   "tris": 1900,
+   "instances": 372
+  },
+  {
+   "name": "bush0",
+   "tris": 60,
+   "instances": 316
+  },
+  {
+   "name": "bush1",
+   "tris": 60,
+   "instances": 332
+  },
+  {
+   "name": "rock0",
+   "tris": 20,
+   "instances": 106
+  },
+  {
+   "name": "rock1",
+   "tris": 20,
+   "instances": 105
+  },
+  {
+   "name": "grass",
+   "tris": 36,
+   "instances": 441
+  }
+ ],
+ "landmarks": {
+  "city_centre": [
+   0.0,
+   -450.0
+  ],
+  "city_rect_m": [
+   760,
+   560
+  ],
+  "palace": [
+   0,
+   -470
+  ],
+  "dice_pavilion": [
+   62,
+   -418
+  ],
+  "kitchen_courtyard": [
+   -62,
+   -418
+  ],
+  "travellers_shed": [
+   -441.8,
+   664.1
+  ],
+  "lake_centre": [
+   650.0,
+   420.0
+  ],
+  "lake_radii_m": [
+   300.0,
+   170.0
+  ]
+ },
+ "cameras": {
+  "wide": {
+   "loc": [
+    -820.0,
+    -1560.0,
+    430.0
+   ],
+   "target": [
+    60.0,
+    120.0,
+    0.0
+   ],
+   "lens": 24
+  },
+  "shed": {
+   "loc": [
+    -424.76670122146606,
+    645.1242258250713,
+    26.22966325496534
+   ],
+   "target": [
+    -445.76670122146606,
+    670.1242258250713,
+    25.029663254965342
+   ],
+   "lens": 28
+  }
+ },
+ "build_seconds": 1.7,
+ "renders": [
+  {
+   "view": "wide",
+   "file": "renders/Nishadha_wide.jpg",
+   "seconds": 65.2,
+   "samples": 16
+  },
+  {
+   "view": "shed",
+   "file": "renders/Nishadha_shed.jpg",
+   "seconds": 85.7,
+   "samples": 16
+  }
+ ],
+ "blend": "/mnt/project-files/megaworlds/nishadha/nishadha.blend",
+ "rebuild": "/home/claude/mwtools/mw_bpy.sh world/megaworlds/nishadha/build_nishadha.py -- world/megaworlds/nishadha"
+}

@@ -1,0 +1,17 @@
+# L_MayaSabha research notes
+
+- Ganguli (Sabha Parva, repo copy `mahabharat-research/source/B02-sabha.txt`, lines ~280-290) gives the hall's area as five thousand cubits with "columns of gold"; the assignment's measure, ten thousand cubits around, is used. 10,000 / 4 x 0.4572 m makes a **1,143 m square hall**. Design: a full roofed pillar forest of that size, not a small pavilion.
+- The same passage says the hall "shone as if it was on fire" and was built of gems and gold, with materials from lake Vindu. Design: gold beams, capitals and a gold rooftop crown over malachite shafts, with ruby and lapis studs on every band.
+- Ganguli (lines ~297-307): a "peerless tank" with lotuses whose leaves were of gems and stalks of gold, crystal stairs leading into it, its steps overlaid with marble set with pearls, its water so clear that visiting kings "mistook it for land and fell into it". Design: the locked asset `MYS3D_CrystalTank_LOCKED` pairs the real tank (clear water over a bed in the same polished floor pattern, crystal stairs, crystal lotuses on emerald leaves) with the crystal floor that looks like water beside it. The gold border is identical on both, so neither gives itself away.
+- Ganguli (lines 4579-4599) gives Duryodhana's mistakes in order: crystal floor taken for water, crystal lake taken for land, a closed crystal door taken for open, an open one taken for closed. Design: a jewel-walled corridor of eight gold-framed crystal doors that mixes closed panes with swung-open leaves (sc14).
+- Ganguli (lines ~303-310): tall trees all around the hall and "many tanks" with swans, lotus fragrance on the breeze. Design: a 400 m garden band inside a lime-plastered enclosure, with 28 raised lotus tanks, 1,700 kadamba, mango, ashoka and banyan trees, shrubs, pavilions and lamp-pillar avenues.
+- Wikipedia "Mayasabha" (summarising the epic): crystal floors creating the illusion of water, a jewelled tank with golden lotuses, gold columns, gem-set walls. This confirms the kit list (NB3 W7). Water-floor crystal tiles also sit under each of the 324 open courts.
+- Kumhrar, Pataliputra (Wikipedia; ASI excavation): the Mauryan 80-pillar hall had 8 x 10 polished monolithic pillars about 4.57 m apart and about 7 m tall above ground, with timber platforms to the canal. This is the real-world type for an Early Historic pillared assembly hall. Design: an even grid of polished round shafts on square bases, with no arches or domes, scaled up as Maya's "asuric" work (21 m bays, 21 m pillars) so the grid reads as endless.
+- Canon warnings: no stone temples or shrines, no Mughal arches, no glass panes in Hastinapur's dice hall. Design: roofs are Early Historic wagon or barrel vaults (the chaitya form), the city is brick, lime plaster and timber with tiled barrel roofs, and the gates are toranas. Crystal appears only where Ganguli puts it (doors, stairs, lotuses, floor).
+- Indraprastha stood on the Yamuna with the Aravalli (Delhi) ridge to the west. Design: a 7 km terrain with the Yamuna channel to the east, a ridge rising in the west, Indraprastha's house blocks, palace mansions and brick ramparts around the garden enclosure, and groves beyond.
+
+## Sources
+- https://en.wikipedia.org/wiki/Mayasabha
+- https://en.wikipedia.org/wiki/Kumhrar
+- Ganguli translation, Sabha Parva (repo copy `mahabharat-research/source/B02-sabha.txt`; the online edition is listed by mahabharataonline.com/translation/mahabharata_02003.php in search results)
+- studio/episodes/s3e09_the_hall_of_illusions/canon_check.md, studio/episodes/CANON_WARNINGS.md

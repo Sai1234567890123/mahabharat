@@ -1,0 +1,245 @@
+{
+ "world": "Upaplavya and Vrikasthala",
+ "slug": "upaplavya",
+ "episodes": [
+  "s5e16_the_embassy",
+  "s7e23_the_night_raid"
+ ],
+ "terrain_size_m": 3200.0,
+ "far_ridges_radius_m": 4800,
+ "pieces": {
+  "terrain": {
+   "tris": 51200,
+   "instances": 1
+  },
+  "far_ridges": {
+   "tris": 960,
+   "instances": 1
+  },
+  "road": {
+   "tris": 282,
+   "instances": 1
+  },
+  "moat": {
+   "tris": 82,
+   "instances": 1
+  },
+  "rampart": {
+   "tris": 132,
+   "instances": 35
+  },
+  "bastion": {
+   "tris": 394,
+   "instances": 22
+  },
+  "gate": {
+   "tris": 560,
+   "instances": 1
+  },
+  "council_hall": {
+   "tris": 7248,
+   "instances": 1
+  },
+  "courtyard": {
+   "tris": 192,
+   "instances": 1
+  },
+  "fire_altar": {
+   "tris": 412,
+   "instances": 1
+  },
+  "tulsi": {
+   "tris": 32,
+   "instances": 2
+  },
+  "tree_0": {
+   "tris": 1500,
+   "instances": 426
+  },
+  "tree_1": {
+   "tris": 1500,
+   "instances": 279
+  },
+  "tree_2": {
+   "tris": 2484,
+   "instances": 129
+  },
+  "tree_3": {
+   "tris": 1500,
+   "instances": 301
+  },
+  "house_0": {
+   "tris": 120,
+   "instances": 95
+  },
+  "house_1": {
+   "tris": 102,
+   "instances": 41
+  },
+  "house_2": {
+   "tris": 120,
+   "instances": 72
+  },
+  "house_3": {
+   "tris": 112,
+   "instances": 22
+  },
+  "scrub_0": {
+   "tris": 80,
+   "instances": 305
+  },
+  "scrub_1": {
+   "tris": 80,
+   "instances": 268
+  },
+  "scrub_2": {
+   "tris": 80,
+   "instances": 327
+  },
+  "tent_ridge": {
+   "tris": 72,
+   "instances": 1924
+  },
+  "tent_ridge_big": {
+   "tris": 72,
+   "instances": 322
+  },
+  "tent_bell": {
+   "tris": 136,
+   "instances": 1130
+  },
+  "tent_bell_small": {
+   "tris": 136,
+   "instances": 788
+  },
+  "command_tent_0": {
+   "tris": 116,
+   "instances": 2
+  },
+  "banner_0": {
+   "tris": 44,
+   "instances": 11
+  },
+  "command_tent_1": {
+   "tris": 116,
+   "instances": 2
+  },
+  "banner_1": {
+   "tris": 44,
+   "instances": 11
+  },
+  "command_tent_2": {
+   "tris": 116,
+   "instances": 2
+  },
+  "banner_2": {
+   "tris": 44,
+   "instances": 11
+  },
+  "command_tent_3": {
+   "tris": 116,
+   "instances": 1
+  },
+  "banner_3": {
+   "tris": 44,
+   "instances": 10
+  },
+  "command_tent_4": {
+   "tris": 116,
+   "instances": 1
+  },
+  "banner_4": {
+   "tris": 44,
+   "instances": 9
+  },
+  "chariot": {
+   "tris": 284,
+   "instances": 1862
+  },
+  "stockade": {
+   "tris": 664,
+   "instances": 351
+  },
+  "campfire": {
+   "tris": 180,
+   "instances": 179
+  },
+  "rack": {
+   "tris": 192,
+   "instances": 133
+  },
+  "vrik_pavilion": {
+   "tris": 6670,
+   "instances": 1
+  },
+  "rock_0": {
+   "tris": 40,
+   "instances": 161
+  },
+  "rock_1": {
+   "tris": 40,
+   "instances": 171
+  },
+  "rock_2": {
+   "tris": 40,
+   "instances": 168
+  }
+ },
+ "piece_count": 44,
+ "instance_count": 9582,
+ "unique_tris": 78498,
+ "instanced_tris": 3274484,
+ "counts": {
+  "houses": 230,
+  "tents": 4130,
+  "chariots": 1862,
+  "vrik_tents": 34,
+  "trees": 1100,
+  "scrub": 900,
+  "rocks": 500,
+  "camps": 8
+ },
+ "cameras": {
+  "establishing": {
+   "loc": [
+    950.0,
+    -1250.0,
+    330.0
+   ],
+   "target": [
+    -80.0,
+    120.0,
+    0.0
+   ],
+   "lens": 30
+  },
+  "hero": {
+   "loc": [
+    -12.0,
+    -52.0,
+    5.0
+   ],
+   "target": [
+    -44.0,
+    22.0,
+    6.5
+   ],
+   "lens": 26
+  }
+ },
+ "build_seconds": 1.6,
+ "renders": [
+  {
+   "view": "establishing",
+   "file": "renders/Upaplavya_establishing.jpg",
+   "seconds": 62.8
+  },
+  {
+   "view": "hero",
+   "file": "renders/Upaplavya_hero.jpg",
+   "seconds": 60.5
+  }
+ ],
+ "render_seconds": 123.3,
+ "blend": "/mnt/project-files/megaworlds/upaplavya/upaplavya.blend"
+}

@@ -1,0 +1,193 @@
+{
+ "world": "L_Cosmic: Amaravati and the road of star-worlds",
+ "slug": "amaravati",
+ "nb3": "World 21 (CSM)",
+ "episode": "s4e11_the_hunter (Ganguli B03 4763-4856)",
+ "pieces": {
+  "platform": {
+   "tris": 45000,
+   "instances": 1
+  },
+  "cloud_sea": {
+   "tris": 16200,
+   "instances": 1
+  },
+  "puff_0": {
+   "tris": 480,
+   "instances": 191
+  },
+  "puff_1": {
+   "tris": 480,
+   "instances": 187
+  },
+  "puff_2": {
+   "tris": 480,
+   "instances": 202
+  },
+  "lawn": {
+   "tris": 2400,
+   "instances": 1
+  },
+  "avenue": {
+   "tris": 36,
+   "instances": 4
+  },
+  "wall": {
+   "tris": 876,
+   "instances": 84
+  },
+  "tower": {
+   "tris": 4204,
+   "instances": 28
+  },
+  "gateway": {
+   "tris": 6888,
+   "instances": 4
+  },
+  "palace_a": {
+   "tris": 12072,
+   "instances": 217
+  },
+  "palace_b": {
+   "tris": 8416,
+   "instances": 112
+  },
+  "palace_c": {
+   "tris": 1620,
+   "instances": 93
+  },
+  "pavilion": {
+   "tris": 2492,
+   "instances": 212
+  },
+  "vaijayanta": {
+   "tris": 23444,
+   "instances": 1
+  },
+  "lamp": {
+   "tris": 76,
+   "instances": 288
+  },
+  "road_orb": {
+   "tris": 20,
+   "instances": 1800
+  },
+  "star_gold": {
+   "tris": 80,
+   "instances": 1279
+  },
+  "star_cyan": {
+   "tris": 80,
+   "instances": 670
+  },
+  "star_pink": {
+   "tris": 80,
+   "instances": 651
+  },
+  "vimana": {
+   "tris": 1128,
+   "instances": 525
+  },
+  "island_0": {
+   "tris": 2464,
+   "instances": 58
+  },
+  "island_1": {
+   "tris": 1768,
+   "instances": 58
+  },
+  "island_2": {
+   "tris": 8840,
+   "instances": 62
+  },
+  "island_3": {
+   "tris": 1484,
+   "instances": 62
+  },
+  "tree_kalpa": {
+   "tris": 1700,
+   "instances": 625
+  },
+  "tree_parijata": {
+   "tris": 1500,
+   "instances": 585
+  },
+  "tree_celestial": {
+   "tris": 2644,
+   "instances": 294
+  },
+  "pool": {
+   "tris": 2198,
+   "instances": 9
+  },
+  "indra_seat": {
+   "tris": 2864,
+   "instances": 1
+  },
+  "suravithi": {
+   "tris": 1000,
+   "instances": 1
+  }
+ },
+ "instance_count": 8306,
+ "unique_tris": 153014,
+ "instanced_tris": 9310230,
+ "terrain_size_m": {
+  "cloud_platform": 3400,
+  "cloud_sea": 60000,
+  "road_length_m": 10210
+ },
+ "layout": {
+  "road_start": [
+   0,
+   -5200,
+   914
+  ],
+  "city_centre": [
+   0,
+   6000,
+   0
+  ],
+  "city_radius_m": 1150.0,
+  "indra_seat": [
+   0.0,
+   5520.0,
+   0.1
+  ]
+ },
+ "cameras": {
+  "Establishing_wide": {
+   "loc": [
+    -1100.0,
+    900.0,
+    950.0
+   ],
+   "target": [
+    0.0,
+    5500.0,
+    120.0
+   ],
+   "lens": 26
+  },
+  "Indra_seat_hero": {
+   "loc": [
+    13.0,
+    5468.0,
+    7.6
+   ],
+   "target": [
+    -1.0,
+    5526.0,
+    13.1
+   ],
+   "lens": 30
+  }
+ },
+ "render_seconds": {
+  "Establishing_wide": 55.7,
+  "Indra_seat_hero": 85.6
+ },
+ "build_seconds": 1.8,
+ "samples": 16,
+ "blend": "/mnt/project-files/megaworlds/amaravati/amaravati.blend"
+}

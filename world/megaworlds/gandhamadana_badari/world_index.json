@@ -1,0 +1,213 @@
+{
+ "world": "L_Himalaya: Gandhamadana and Badari",
+ "slug": "gandhamadana_badari",
+ "nb3": "World 14 HIM",
+ "episode": "s4e13_bhima_and_hanuman",
+ "terrain_size_m": [
+  4000.0,
+  4000.0
+ ],
+ "terrain_res": 400,
+ "far_peaks_radius_m": 9000,
+ "pieces": [
+  {
+   "name": "terrain",
+   "tris": 320000,
+   "instances": 1
+  },
+  {
+   "name": "river",
+   "tris": 1600,
+   "instances": 1
+  },
+  {
+   "name": "lake",
+   "tris": 48,
+   "instances": 1
+  },
+  {
+   "name": "shelf_path",
+   "tris": 1308,
+   "instances": 1
+  },
+  {
+   "name": "white_cliff",
+   "tris": 2600,
+   "instances": 1
+  },
+  {
+   "name": "cascade",
+   "tris": 1312,
+   "instances": 1
+  },
+  {
+   "name": "peak_0",
+   "tris": 1406,
+   "instances": 1
+  },
+  {
+   "name": "peak_1",
+   "tris": 1406,
+   "instances": 17
+  },
+  {
+   "name": "peak_2",
+   "tris": 1406,
+   "instances": 17
+  },
+  {
+   "name": "plantain_0",
+   "tris": 448,
+   "instances": 539
+  },
+  {
+   "name": "plantain_1",
+   "tris": 620,
+   "instances": 514
+  },
+  {
+   "name": "plantain_2",
+   "tris": 652,
+   "instances": 562
+  },
+  {
+   "name": "conifer_0",
+   "tris": 316,
+   "instances": 953
+  },
+  {
+   "name": "conifer_1",
+   "tris": 252,
+   "instances": 1013
+  },
+  {
+   "name": "conifer_2",
+   "tris": 316,
+   "instances": 1034
+  },
+  {
+   "name": "broadleaf_0",
+   "tris": 1500,
+   "instances": 275
+  },
+  {
+   "name": "broadleaf_1",
+   "tris": 1500,
+   "instances": 275
+  },
+  {
+   "name": "jujube",
+   "tris": 5400,
+   "instances": 1
+  },
+  {
+   "name": "shrub_0",
+   "tris": 80,
+   "instances": 450
+  },
+  {
+   "name": "shrub_1",
+   "tris": 80,
+   "instances": 449
+  },
+  {
+   "name": "shrub_2",
+   "tris": 80,
+   "instances": 403
+  },
+  {
+   "name": "boulder_0",
+   "tris": 80,
+   "instances": 1175
+  },
+  {
+   "name": "boulder_1",
+   "tris": 80,
+   "instances": 705
+  },
+  {
+   "name": "boulder_2",
+   "tris": 80,
+   "instances": 525
+  },
+  {
+   "name": "lotus_pad",
+   "tris": 15,
+   "instances": 580
+  },
+  {
+   "name": "lotus_gold",
+   "tris": 123,
+   "instances": 320
+  },
+  {
+   "name": "leaf_hut",
+   "tris": 294,
+   "instances": 10
+  },
+  {
+   "name": "fire_altar",
+   "tris": 496,
+   "instances": 1
+  }
+ ],
+ "instance_count": 9825,
+ "unique_tris": 343498,
+ "instanced_tris": 3364278,
+ "landmarks": {
+  "badari_hermitage": [
+   38.9,
+   -300.0
+  ],
+  "plantain_shelf": [
+   416.0,
+   560.0,
+   262.0
+  ],
+  "saugandhika_lake": [
+   420.0,
+   1000.0,
+   261.6
+  ],
+  "white_cliff_cascade": [
+   420.0,
+   1088.0,
+   256.0
+  ]
+ },
+ "cameras": {
+  "establishing": {
+   "loc": [
+    260.0,
+    -1850.0,
+    464.5
+   ],
+   "target": [
+    120.0,
+    700.0,
+    260.0
+   ],
+   "lens": 22
+  },
+  "hero_grove": {
+   "loc": [
+    419.6,
+    845.0,
+    266.3
+   ],
+   "target": [
+    425.0,
+    1090.0,
+    307.0
+   ],
+   "lens": 24
+  }
+ },
+ "build_seconds": 1.8,
+ "render_seconds": {
+  "establishing": 102.1,
+  "hero_grove": 158.4
+ },
+ "samples": 16,
+ "blend": "/mnt/project-files/megaworlds/gandhamadana_badari/gandhamadana_badari.blend"
+}

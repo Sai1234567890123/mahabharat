@@ -1,0 +1,157 @@
+{
+ "world": "L_Ganga",
+ "slug": "ganga",
+ "seed": 4242,
+ "terrain_size_m": [
+  4000.0,
+  4000.0
+ ],
+ "terrain_res": 480,
+ "far_plain_m": 16000,
+ "pieces": {
+  "terrain": {
+   "instances": 1,
+   "tris": 460800
+  },
+  "water": {
+   "instances": 1,
+   "tris": 2
+  },
+  "far_plain": {
+   "instances": 1,
+   "tris": 20
+  },
+  "reeds_a": {
+   "instances": 816,
+   "tris": 424
+  },
+  "reeds_b": {
+   "instances": 821,
+   "tris": 452
+  },
+  "reeds_c": {
+   "instances": 839,
+   "tris": 252
+  },
+  "reeds_low": {
+   "instances": 776,
+   "tris": 160
+  },
+  "tuft": {
+   "instances": 868,
+   "tris": 72
+  },
+  "tree_a": {
+   "instances": 565,
+   "tris": 1500
+  },
+  "tree_b": {
+   "instances": 447,
+   "tris": 1500
+  },
+  "tree_c": {
+   "instances": 490,
+   "tris": 1500
+  },
+  "banyan": {
+   "instances": 25,
+   "tris": 2484
+  },
+  "boat": {
+   "instances": 56,
+   "tris": 132
+  },
+  "ferry": {
+   "instances": 1,
+   "tris": 244
+  },
+  "hut_a": {
+   "instances": 20,
+   "tris": 128
+  },
+  "hut_b": {
+   "instances": 20,
+   "tris": 128
+  },
+  "netrack": {
+   "instances": 26,
+   "tris": 108
+  },
+  "jetty": {
+   "instances": 1,
+   "tris": 1484
+  },
+  "awning": {
+   "instances": 13,
+   "tris": 280
+  },
+  "pot": {
+   "instances": 30,
+   "tris": 136
+  },
+  "sage_seat": {
+   "instances": 1,
+   "tris": 636
+  },
+  "log_a": {
+   "instances": 69,
+   "tris": 40
+  },
+  "log_b": {
+   "instances": 83,
+   "tris": 40
+  },
+  "pole": {
+   "instances": 46,
+   "tris": 20
+  }
+ },
+ "instance_count": 6016,
+ "unique_tris": 472542,
+ "instanced_tris": 3923486,
+ "reed_clumps": 3252,
+ "trees": 1526,
+ "cameras": {
+  "wide": {
+   "loc": [
+    -1750.0,
+    -703.6,
+    78.8
+   ],
+   "target": [
+    700.0,
+    140.2,
+    -160.0
+   ],
+   "lens": 26
+  },
+  "hero": {
+   "loc": [
+    -800.0,
+    -546.1,
+    2.3
+   ],
+   "target": [
+    -690.0,
+    -577.2,
+    6.0
+   ],
+   "lens": 32
+  }
+ },
+ "build_seconds": 2.3,
+ "renders": [
+  {
+   "view": "wide",
+   "file": "renders/Ganga_wide.jpg",
+   "seconds": 67.0
+  },
+  {
+   "view": "hero",
+   "file": "renders/Ganga_hero.jpg",
+   "seconds": 68.1
+  }
+ ],
+ "render_seconds": 135.1,
+ "blend": "/mnt/project-files/megaworlds/ganga/ganga.blend"
+}

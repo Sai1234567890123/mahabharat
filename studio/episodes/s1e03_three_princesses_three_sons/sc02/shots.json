@@ -1,0 +1,724 @@
+{
+ "episode": "s1e03_three_princesses_three_sons_sc02",
+ "title": "Three Princesses, Three Sons: The Self-Choice at Kashi (Scene 02)",
+ "runtime_s": 80,
+ "aspect": "16:9 with 2.39:1 letterbox; subject inside the 9:16 centre band for Shorts",
+ "source": "Ganguli, Adi Parva (mahabharat-research/source/B01-adi.txt) lines 12476-12485",
+ "location": "Varanasi (Kashi): the king of Kasi's open-sided swayamvara pavilion on a terrace above the Ganga, timber and cloth, saffron and white awnings, marigold and jasmine garlands, tiers of seated kings; the river road below.",
+ "status": "draft (claude, 2026-12-13); sai approves the scene list and grades",
+ "route_status": "proposed 2026-12-13; sai approves (decision A: AI only for establishing_wide, crowd, sky, water)",
+ "screen_direction": "Kings seated in tiers RIGHT facing left; the three princesses centre; Bhishma enters from LEFT and his chariot stands at the LEFT edge.",
+ "scenes": [
+  {
+   "id": "02",
+   "title": "The Self-Choice at Kashi",
+   "lines": "12476-12485",
+   "verdict": "canon + dramatised",
+   "dur_s": 80,
+   "world_code": "KSH (re-dress of PAN kit)",
+   "matched_ue5_world": "/Game/Unbuilt/L_Panchala",
+   "anchors": [
+    "E03-02-01",
+    "E03-02-02",
+    "E03-02-03",
+    "E03-02-04",
+    "E03-02-05"
+   ]
+  }
+ ],
+ "acts": [
+  {
+   "name": "I. Varanasi",
+   "from": "S01",
+   "to": "S04"
+  },
+  {
+   "name": "II. The three princesses",
+   "from": "S05",
+   "to": "S09"
+  },
+  {
+   "name": "III. These three",
+   "from": "S10",
+   "to": "S14"
+  }
+ ],
+ "shots": [
+  {
+   "id": "S01",
+   "scene": "02",
+   "dur": 7,
+   "chars": [],
+   "beat": "setup",
+   "shot_type": "establishing_wide",
+   "panel": "varanasi_ghats",
+   "camera": "Extreme wide, 24mm, slow push-in across the river",
+   "lens_mm": 24,
+   "camera_move": "push_in",
+   "action": "Varanasi on the Ganga, banners up for the self-choice; the chariots of many kings crowd the river road.",
+   "frame": "Painted morning over Varanasi: ghat steps rising from the Ganga to a great open-sided pavilion hung with saffron and white cloth at centre, small chariots and elephants parked along the bank, smoke of sacrificial fires. Figures under 3 percent of frame.",
+   "motion": [
+    "0-7s: slow push across the water toward the pavilion; boats drift, banners ripple."
+   ],
+   "sound": "River lap (FS-622686), far crowd murmur, temple bells (FS-271626), festive reed motif.",
+   "dialogue": [
+    {
+     "who": "@vyasa",
+     "line": "There Bhishma saw that innumerable monarchs had come from all directions.",
+     "lang": "hi",
+     "lines": "12480-12481",
+     "on_screen": false
+    }
+   ],
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Drive from our Unreal layout render of the swayamvara pavilion (L_Panchala kit re-dressed as Kashi, PLAN-040; depth + first frame). No named character in frame. Nothing 3D is added on top.",
+   "ref": "",
+   "canon": {
+    "lines": "12476-12481",
+    "verdict": "dramatised"
+   },
+   "blockout": {
+    "set": "KSH",
+    "at": "background",
+    "stage": {},
+    "cam": [
+     0.0,
+     -13.12,
+     6.35
+    ],
+    "target": [
+     0.0,
+     6.0,
+     1.0
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S02",
+   "scene": "02",
+   "dur": 6,
+   "chars": [
+    "@bhishma"
+   ],
+   "beat": "setup",
+   "shot_type": "wide",
+   "panel": "bhishma_arrives",
+   "camera": "Wide, 35mm, track left to right with him",
+   "lens_mm": 35,
+   "camera_move": "track",
+   "action": "@bhishma steps down from his single chariot on the river road and walks toward the pavilion.",
+   "frame": "Wide on the river road below the pavilion: @bhishma (Regent, silver-white cuirass, tall silver-banded bow on his back) steps down from his chariot at frame left and walks right, past rows of parked royal chariots and an elephant in soft background.",
+   "motion": [
+    "0-3s: he steps down; the charioteer holds the horses.",
+    "3-6s: track with him as he walks toward frame right."
+   ],
+   "sound": "Festival crowd under cloth, bells, horses blowing.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "12480-12481",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "KSH",
+    "at": "left",
+    "stage": {
+     "@bhishma": "left"
+    },
+    "cam": [
+     -1.6,
+     -8.37,
+     2.01
+    ],
+    "target": [
+     -1.6,
+     0.0,
+     1.01
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S03",
+   "scene": "02",
+   "dur": 7,
+   "chars": [],
+   "beat": "setup",
+   "shot_type": "crowd",
+   "panel": "kings_named",
+   "camera": "Wide, 35mm, slow lateral track along the tiers of kings",
+   "lens_mm": 35,
+   "camera_move": "track",
+   "action": "A herald names each king in turn; the monarchs sit in tiers, jewelled and proud.",
+   "frame": "Inside the pavilion: tiers of seated kings in silks, gold armlets and crowns at frame right facing left, attendants with fly-whisks and parasols; no face closer than mid-ground. Warm light through cloth awnings.",
+   "motion": [
+    "0-7s: track past the tiers; each king lifts his chin as he is named."
+   ],
+   "sound": "Herald voice off-screen (names subtitled in the edit only), crowd murmur (FS-678542 low), bells.",
+   "dialogue": [],
+   "grade": "C",
+   "route": "ai",
+   "route_note": "Image-to-video from our L_Panchala (Kashi re-dress) layout render; kings as instanced PLAN-025 bodies. No named character in frame and nothing 3D on top; Salwa's tier is re-shot in 3D for S08.",
+   "ref": "",
+   "canon": {
+    "lines": "12483",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "KSH",
+    "at": "right",
+    "stage": {},
+    "cam": [
+     1.6,
+     -13.94,
+     5.18
+    ],
+    "target": [
+     1.6,
+     0.0,
+     1.0
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S04",
+   "scene": "02",
+   "dur": 5,
+   "chars": [
+    "@bhishma"
+   ],
+   "beat": "setup",
+   "shot_type": "medium",
+   "panel": "bhishma_waits",
+   "camera": "Medium, 50mm, locked",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "@bhishma stands still at the pavilion edge with hands folded while the names are called.",
+   "frame": "Medium of @bhishma at the edge of the pavilion floor, frame left of centre, facing frame right, hands folded at the waist, a pillar and awning cloth behind him; the tiers a soft blur at frame right.",
+   "motion": [
+    "0-5s: he does not move; only the awning cloth stirs above him."
+   ],
+   "sound": "Herald voice continuing off; bells.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "12481-12483",
+    "verdict": "dramatised",
+    "note": "His passport 'tell': stands absolutely still while others talk."
+   },
+   "blockout": {
+    "set": "KSH",
+    "at": "left",
+    "stage": {
+     "@bhishma": "left"
+    },
+    "cam": [
+     -0.1,
+     -3.33,
+     1.24
+    ],
+    "target": [
+     -1.6,
+     0.0,
+     1.24
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S05",
+   "scene": "02",
+   "dur": 7,
+   "chars": [
+    "@ambika",
+    "@amba",
+    "@ambalika"
+   ],
+   "beat": "setup",
+   "shot_type": "medium",
+   "panel": "three_princesses",
+   "camera": "Medium three-shot, 50mm, slow push-in",
+   "lens_mm": 50,
+   "camera_move": "slow_push",
+   "action": "The three daughters of the king of Kasi walk in together, garlands in hand, to choose.",
+   "frame": "The three princesses side by side at centre: @amba centre (eldest, fairest skin, deep safflower-red silk, jasmine in her plait), @ambika at left (molten-gold skin, deep indigo silk with a silver border), @ambalika at right (youngest, molten-gold skin, pale sprout-green silk). Each holds a marigold-and-jasmine garland. Soft gold key, blue shade.",
+   "motion": [
+    "0-4s: they walk forward in step; anklets chime.",
+    "4-7s: they stop at the centre of the floor; camera eases in."
+   ],
+   "sound": "Anklet chimes, the crowd hushes.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "12476-12478, 12481-12482",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "KSH",
+    "at": "centre",
+    "stage": {
+     "@ambika": "left",
+     "@amba": "centre",
+     "@ambalika": "right"
+    },
+    "cam": [
+     0.0,
+     -5.7,
+     1.24
+    ],
+    "target": [
+     0.0,
+     0.13,
+     1.24
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S06",
+   "scene": "02",
+   "dur": 5,
+   "chars": [
+    "@amba"
+   ],
+   "beat": "setup",
+   "shot_type": "close_up",
+   "panel": "amba_searches",
+   "camera": "Close-up, 85mm, locked",
+   "lens_mm": 85,
+   "camera_move": "locked",
+   "action": "@amba's eyes move along the tiers, looking for one face.",
+   "frame": "Close-up of @amba at centre, three-quarter view facing frame right, steady dark eyes moving along the tiers; the garland soft at the bottom of frame.",
+   "motion": [
+    "0-5s: her eyes travel right along the tiers and stop."
+   ],
+   "sound": "Crowd hush; a soft heartbeat drum begins.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "12596-12598",
+    "verdict": "dramatised",
+    "note": "Staging: she says later she had chosen the king of Saubha 'at heart' (12596-12598)."
+   },
+   "blockout": {
+    "set": "KSH",
+    "at": "centre",
+    "stage": {
+     "@amba": "centre"
+    },
+    "cam": [
+     0.0,
+     -2.14,
+     1.5
+    ],
+    "target": [
+     0.0,
+     0.4,
+     1.5
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S07",
+   "scene": "02",
+   "dur": 6,
+   "chars": [
+    "@amba",
+    "@salwa"
+   ],
+   "beat": "setup",
+   "shot_type": "over_the_shoulder",
+   "panel": "amba_finds_salwa",
+   "camera": "Over-the-shoulder, 85mm, past Amba to the king of Saubha; rack focus",
+   "lens_mm": 85,
+   "camera_move": "locked",
+   "action": "Over @amba's shoulder, the focus finds @salwa in the second tier.",
+   "frame": "Over @amba's shoulder (soft foreground at frame left, red silk, garland) to @salwa in the second tier at frame centre-right: about twenty-eight, short light beard, narrow silver crown with a peacock-feather plume, kingfisher-blue uttariya.",
+   "motion": [
+    "0-3s: focus on her garland.",
+    "3-6s: rack focus to @salwa; he has seen her."
+   ],
+   "sound": "Heartbeat drum (soft), bells.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "12596-12598",
+    "verdict": "dramatised"
+   },
+   "blockout": {
+    "set": "KSH",
+    "at": "two_shot",
+    "stage": {
+     "@amba": "left",
+     "@salwa": "right"
+    },
+    "cam": [
+     -2.05,
+     -0.9,
+     1.6
+    ],
+    "target": [
+     1.6,
+     0.0,
+     1.5
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S08",
+   "scene": "02",
+   "dur": 5,
+   "chars": [
+    "@salwa"
+   ],
+   "beat": "reaction",
+   "shot_type": "close_up",
+   "panel": "salwa_nods",
+   "camera": "Close-up, 85mm, locked",
+   "lens_mm": 85,
+   "camera_move": "locked",
+   "action": "@salwa gives one small private nod and smiles, a little too early.",
+   "frame": "Close-up of @salwa in the tier, facing frame left, peacock plume behind his crown, bright restless eyes; the awning cloth soft and out of focus behind him; no other face in frame.",
+   "motion": [
+    "0-3s: he holds her look.",
+    "3-5s: one small nod; the smile comes."
+   ],
+   "sound": "Heartbeat drum; bells.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "12597-12598",
+    "verdict": "dramatised",
+    "note": "'He had, in his heart, accepted me for his wife' (12597-12598); the nod is our image of it. Nobody else sees."
+   },
+   "blockout": {
+    "set": "KSH",
+    "at": "right",
+    "stage": {
+     "@salwa": "right"
+    },
+    "cam": [
+     0.56,
+     -2.32,
+     1.5
+    ],
+    "target": [
+     1.6,
+     0.0,
+     1.5
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S09",
+   "scene": "02",
+   "dur": 4,
+   "chars": [
+    "@amba"
+   ],
+   "beat": "reaction",
+   "shot_type": "close_up",
+   "panel": "amba_lowers_eyes",
+   "camera": "Close-up, 85mm, locked",
+   "lens_mm": 85,
+   "camera_move": "locked",
+   "action": "@amba lowers her eyes with a soft closed-lip smile.",
+   "frame": "Close-up of @amba at centre facing frame right, eyes lowering, the soft closed-lip smile of her passport; jasmine in her hair catching the light.",
+   "motion": [
+    "0-4s: she lowers her eyes; her fingers tighten on the garland."
+   ],
+   "sound": "Heartbeat drum stops.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "12596-12598",
+    "verdict": "dramatised"
+   },
+   "blockout": {
+    "set": "KSH",
+    "at": "centre",
+    "stage": {
+     "@amba": "centre"
+    },
+    "cam": [
+     0.0,
+     -2.14,
+     1.5
+    ],
+    "target": [
+     0.0,
+     0.4,
+     1.5
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S10",
+   "scene": "02",
+   "dur": 6,
+   "chars": [
+    "@bhishma"
+   ],
+   "beat": "twist",
+   "shot_type": "wide",
+   "panel": "into_the_centre",
+   "camera": "Wide, 35mm, locked",
+   "lens_mm": 35,
+   "camera_move": "locked",
+   "action": "@bhishma walks out from the edge into the open centre of the floor.",
+   "frame": "Wide of the pavilion floor: @bhishma walks in from frame left toward the centre, tall, grey-templed, bow on his back; the three princesses at centre; the tiers of kings at frame right turning their heads.",
+   "motion": [
+    "0-6s: he walks from frame left to the centre and stops before the princesses; heads turn in the tiers."
+   ],
+   "sound": "The herald's voice breaks off; footsteps on the wooden floor.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "12483-12484",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "KSH",
+    "at": "centre",
+    "stage": {
+     "@bhishma": "left"
+    },
+    "cam": [
+     -1.6,
+     -8.37,
+     2.01
+    ],
+    "target": [
+     -1.6,
+     0.0,
+     1.01
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S11",
+   "scene": "02",
+   "dur": 6,
+   "chars": [
+    "@bhishma"
+   ],
+   "beat": "twist",
+   "shot_type": "medium",
+   "panel": "these_three",
+   "camera": "Medium close-up, 50mm, push-in",
+   "lens_mm": 50,
+   "camera_move": "push_in",
+   "action": "@bhishma chooses all three maidens for his brother.",
+   "frame": "Medium close-up of @bhishma at frame left of centre facing frame right, chin lifted, one hand open toward the princesses out of frame right.",
+   "motion": [
+    "0-2s: silence.",
+    "2-6s: he speaks one line; camera pushes in."
+   ],
+   "sound": "Silence, then his voice; one drum.",
+   "dialogue": [
+    {
+     "who": "@bhishma",
+     "line": "These three I choose, for my brother.",
+     "lang": "hi",
+     "lines": "12483-12484",
+     "on_screen": true
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "12483-12484",
+    "verdict": "dramatised",
+    "note": "Ganguli: 'Bhishma chose those maidens (on behalf of his brother)' (12484) as narration; the spoken line is ours."
+   },
+   "blockout": {
+    "set": "KSH",
+    "at": "left",
+    "stage": {
+     "@bhishma": "left"
+    },
+    "cam": [
+     -0.1,
+     -3.33,
+     1.24
+    ],
+    "target": [
+     -1.6,
+     0.0,
+     1.24
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S12",
+   "scene": "02",
+   "dur": 5,
+   "chars": [],
+   "beat": "reaction",
+   "shot_type": "crowd",
+   "panel": "kings_rise",
+   "camera": "Wide, 28mm, locked, front-on to the tiers",
+   "lens_mm": 28,
+   "camera_move": "locked",
+   "action": "The kings rise to their feet in the tiers.",
+   "frame": "Wide front-on of the tiers of kings at frame right of centre: in one wave they rise from their seats, ornaments flashing; no face closer than mid-ground.",
+   "motion": [
+    "0-3s: the wave of rising kings passes along the tiers.",
+    "3-5s: hold on the standing tiers."
+   ],
+   "sound": "Crowd gasp (FS-764102), then silence.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Crowd plate image-to-video from our L_Panchala (Kashi re-dress) layout render, instanced PLAN-025 bodies. No named character in frame. Nothing 3D is added on top.",
+   "ref": "",
+   "canon": {
+    "lines": "12483-12485",
+    "verdict": "dramatised",
+    "note": "Ganguli has the kings rise after his challenge (12509); the first stir here is our staging."
+   },
+   "blockout": {
+    "set": "KSH",
+    "at": "right",
+    "stage": {},
+    "cam": [
+     1.6,
+     -11.15,
+     4.35
+    ],
+    "target": [
+     1.6,
+     0.0,
+     1.0
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S13",
+   "scene": "02",
+   "dur": 6,
+   "chars": [
+    "@bhishma",
+    "@ambika",
+    "@amba",
+    "@ambalika"
+   ],
+   "beat": "payoff",
+   "shot_type": "wide",
+   "panel": "onto_the_chariot",
+   "camera": "Wide, 35mm, slow push-in",
+   "lens_mm": 35,
+   "camera_move": "slow_push",
+   "action": "@bhishma hands the three princesses up onto his chariot at the pavilion edge.",
+   "frame": "Wide at the open edge of the pavilion: @bhishma's chariot at frame left; @bhishma hands @ambika and @ambalika up onto the platform, @amba already at the rail; the tiers a soft blur at frame right.",
+   "motion": [
+    "0-4s: he hands them up one by one; his hand touches only their wrists.",
+    "4-6s: camera eases in on the chariot."
+   ],
+   "sound": "One drum, horses shifting, anklet chimes.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "12484-12485",
+    "verdict": "canon",
+    "note": "'taking them upon his chariot' (12484-12485)."
+   },
+   "blockout": {
+    "set": "KSH",
+    "at": "left",
+    "stage": {
+     "@bhishma": "left",
+     "@ambika": "left",
+     "@amba": "left",
+     "@ambalika": "left"
+    },
+    "cam": [
+     -1.6,
+     -8.37,
+     2.01
+    ],
+    "target": [
+     -1.6,
+     0.0,
+     1.01
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S14",
+   "scene": "02",
+   "dur": 5,
+   "chars": [
+    "@amba"
+   ],
+   "beat": "transition",
+   "shot_type": "close_up",
+   "panel": "amba_looks_back",
+   "camera": "Close-up, 85mm, locked",
+   "lens_mm": 85,
+   "camera_move": "locked",
+   "action": "On the chariot step, @amba looks back over her shoulder toward the tiers.",
+   "frame": "Close-up of @amba at the chariot rail, turning her head back over her shoulder toward frame right; the garland still in her hand.",
+   "motion": [
+    "0-5s: she turns and looks back; she does not cry out."
+   ],
+   "sound": "Silence, the awnings snapping in the wind.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "12484-12485",
+    "verdict": "dramatised"
+   },
+   "blockout": {
+    "set": "KSH",
+    "at": "left",
+    "stage": {
+     "@amba": "left"
+    },
+    "cam": [
+     -0.56,
+     -2.32,
+     1.5
+    ],
+    "target": [
+     -1.6,
+     0.0,
+     1.5
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  }
+ ]
+}

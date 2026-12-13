@@ -1,0 +1,555 @@
+{
+ "episode": "s1e02_the_river_and_the_vow_sc04",
+ "title": "The River and the Vow: A Son Called Santanu (Scene 04)",
+ "runtime_s": 55,
+ "aspect": "16:9 with 2.39:1 letterbox; subject inside the 9:16 centre band for Shorts",
+ "source": "Ganguli, Adi Parva (mahabharat-research/source/B01-adi.txt) lines 11929-11946",
+ "location": "Hastinapura palace court in white marble, morning; Pratipa old, his son Santanu grown; then the forest road out of the city. Timber throne, clay lamps, cotton; no stone temples or idols.",
+ "status": "draft (claude, 2026-12-13); sai approves the scene list and grades",
+ "route_status": "proposed 2026-12-13; sai approves (decision A: AI only for establishing_wide, crowd, sky, water)",
+ "screen_direction": "Pratipa LEFT facing right; Santanu RIGHT facing left; on the hunting road the chariot runs LEFT to RIGHT, toward the river of sc05.",
+ "scenes": [
+  {
+   "id": "04",
+   "title": "A Son Called Santanu",
+   "lines": "11929-11946",
+   "verdict": "canon",
+   "dur_s": 55,
+   "world_code": "HST",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "anchors": [
+    "E02-04-01",
+    "E02-04-02",
+    "E02-04-03",
+    "E02-04-04"
+   ]
+  }
+ ],
+ "acts": [
+  {
+   "name": "I. The birth",
+   "from": "S01",
+   "to": "S03"
+  },
+  {
+   "name": "II. The command",
+   "from": "S04",
+   "to": "S07"
+  },
+  {
+   "name": "III. The crown and the hunt",
+   "from": "S08",
+   "to": "S10"
+  }
+ ],
+ "shots": [
+  {
+   "id": "S01",
+   "scene": "04",
+   "dur": 6,
+   "chars": [],
+   "beat": "transition",
+   "shot_type": "establishing_wide",
+   "panel": "hastinapura_dawn",
+   "camera": "Extreme wide, 24mm, slow push-in on the city",
+   "lens_mm": 24,
+   "camera_move": "slow_push",
+   "action": "Years pass: Hastinapura at dawn, where the old king and his wife keep their austerities for a son.",
+   "frame": "Hastinapura at dawn: white terraces stacked on a hill above the river at frame centre, pastel haze, flowering kadamba branches framing the foreground. No figures.",
+   "motion": [
+    "0-6s: slow push-in; birds cross; the haze lifts."
+   ],
+   "sound": "Dawn birds; far off, a single conch for the birth.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "ai",
+   "route_note": "City establishing plate: image-to-video from our Unreal L_Hastinapur render (white marble re-skin; HST-temple and HST-ganesha_statue kept out of frame). No figures in the AI layer.",
+   "ref": "",
+   "canon": {
+    "lines": "11929-11931",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "HST",
+    "at": "background",
+    "stage": {},
+    "cam": [
+     0.0,
+     -13.12,
+     6.35
+    ],
+    "target": [
+     0.0,
+     6.0,
+     1.0
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S02",
+   "scene": "04",
+   "dur": 5,
+   "chars": [
+    "@pratipa"
+   ],
+   "beat": "setup",
+   "shot_type": "medium",
+   "panel": "the_child_in_white_cloth",
+   "camera": "Medium, 50mm, locked",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "Old @pratipa holds his newborn son, a bundle of white cloth in lamplight.",
+   "frame": "Medium of @pratipa, white-bearded, seated at frame centre-left facing RIGHT, holding a small bundle of white cotton cloth against his chest; a clay lamp beside him; at the frame right edge only the queen's hand and bangles resting on the cloth, her face out of frame.",
+   "motion": [
+    "0-5s: he looks down at the bundle; the lamp flame steadies."
+   ],
+   "sound": "Lamp hiss; a soft conch far away.",
+   "dialogue": [
+    {
+     "who": "@vyasa",
+     "line": "And when they had grown old, a son was born unto them. This was no other than Mahabhisha.",
+     "lang": "hi",
+     "lines": "11931-11932",
+     "on_screen": false
+    }
+   ],
+   "grade": "B",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "11929-11932",
+    "verdict": "canon",
+    "note": "Newborn shown only as cloth and light (bible). Pratipa's queen is unnamed in Ganguli: only her hand is seen, no tag."
+   },
+   "blockout": {
+    "set": "HST",
+    "at": "left",
+    "stage": {
+     "@pratipa": "left"
+    },
+    "cam": [
+     -0.1,
+     -3.33,
+     0.8
+    ],
+    "target": [
+     -1.6,
+     0.0,
+     0.8
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S03",
+   "scene": "04",
+   "dur": 5,
+   "chars": [],
+   "beat": "transition",
+   "shot_type": "insert",
+   "panel": "lamp_to_sunlight",
+   "camera": "Insert, 85mm, locked",
+   "lens_mm": 85,
+   "camera_move": "locked",
+   "action": "The lamp flame beside the child dissolves into morning sun on a marble floor, years later.",
+   "frame": "Insert of the clay lamp's flame at frame centre; it dissolves into a shaft of morning sun falling across white marble at the same place in frame.",
+   "motion": [
+    "0-3s: the flame.",
+    "3-5s: dissolve to sunlight on marble."
+   ],
+   "sound": "Lamp hiss crossfades to doves.",
+   "dialogue": [
+    {
+     "who": "@vyasa",
+     "line": "And the child was called Santanu.",
+     "lang": "hi",
+     "lines": "11932-11933",
+     "on_screen": false
+    }
+   ],
+   "grade": "C",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "11932-11936",
+    "verdict": "canon",
+    "note": "The time jump (11935-11936, 'When Santanu grew up into a youth') is carried by the dissolve."
+   },
+   "blockout": {
+    "set": "HST",
+    "at": "centre",
+    "stage": {},
+    "cam": [
+     0.0,
+     -1.58,
+     1.0
+    ],
+    "target": [
+     0.0,
+     0.4,
+     1.0
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S04",
+   "scene": "04",
+   "dur": 5,
+   "chars": [
+    "@pratipa",
+    "@shantanu"
+   ],
+   "beat": "setup",
+   "shot_type": "wide",
+   "panel": "the_son_grown",
+   "camera": "Wide, 35mm, locked",
+   "lens_mm": 35,
+   "camera_move": "locked",
+   "action": "The grown @shantanu enters the court and kneels before his white-haired father.",
+   "frame": "Wide of the palace court in white marble, morning light through pillars. @pratipa, white-haired, seated LEFT facing right on a low seat; @shantanu enters from frame right and kneels facing LEFT, young and broad-shouldered, plum uttariya, his bow left at the door.",
+   "motion": [
+    "0-3s: he crosses the floor.",
+    "3-5s: he kneels."
+   ],
+   "sound": "Bare feet on marble; a dove.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "11935-11936",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "HST",
+    "at": "two_shot",
+    "stage": {
+     "@pratipa": "left",
+     "@shantanu": "right"
+    },
+    "cam": [
+     0.0,
+     -8.37,
+     1.69
+    ],
+    "target": [
+     0.0,
+     0.0,
+     0.69
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S05",
+   "scene": "04",
+   "dur": 7,
+   "chars": [
+    "@pratipa",
+    "@shantanu"
+   ],
+   "beat": "setup",
+   "shot_type": "two_shot",
+   "panel": "pratipas_command",
+   "camera": "Two-shot, 50mm, locked",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "@pratipa lays a hand on his son's head and tells him of the celestial woman.",
+   "frame": "Two-shot inside the centre band: @pratipa LEFT facing right, his right hand on the head of @shantanu, who kneels RIGHT facing left, eyes up to his father.",
+   "motion": [
+    "0-7s: @pratipa speaks; @shantanu listens, still."
+   ],
+   "sound": "Palace hush; a dove.",
+   "dialogue": [
+    {
+     "who": "@pratipa",
+     "line": "Some time ago, O Santanu, a celestial damsel came to me for thy good. If she solicit thee for children, accept her as thy wife.",
+     "lang": "hi",
+     "lines": "11936-11939",
+     "on_screen": true
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "11936-11939",
+    "verdict": "canon",
+    "note": "Trimmed: 'If thou meetest that fair-complexioned one in secret' (11937-11938)."
+   },
+   "blockout": {
+    "set": "HST",
+    "at": "two_shot",
+    "stage": {
+     "@pratipa": "left",
+     "@shantanu": "right"
+    },
+    "cam": [
+     0.0,
+     -5.83,
+     1.09
+    ],
+    "target": [
+     0.0,
+     0.0,
+     1.09
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S06",
+   "scene": "04",
+   "dur": 6,
+   "chars": [
+    "@pratipa"
+   ],
+   "beat": "twist",
+   "shot_type": "close_up",
+   "panel": "ask_not_who_she_is",
+   "camera": "Close-up, 85mm, locked",
+   "lens_mm": 85,
+   "camera_move": "locked",
+   "action": "@pratipa commands: judge not her acts, and never ask who she is.",
+   "frame": "Close-up of @pratipa facing RIGHT, the side of his face lit by the morning sun, his gaze firm.",
+   "motion": [
+    "0-6s: he speaks the command slowly; his hand stays on his son's head at the frame edge."
+   ],
+   "sound": "The drone enters, low.",
+   "dialogue": [
+    {
+     "who": "@pratipa",
+     "line": "Judge not of the propriety or impropriety of her action, and ask not who she is, or whose or whence, but accept her as thy wife at my command!",
+     "lang": "hi",
+     "lines": "11939-11941",
+     "on_screen": true
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "11939-11941",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "HST",
+    "at": "left",
+    "stage": {
+     "@pratipa": "left"
+    },
+    "cam": [
+     -0.56,
+     -2.32,
+     1.5
+    ],
+    "target": [
+     -1.6,
+     0.0,
+     1.5
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S07",
+   "scene": "04",
+   "dur": 4,
+   "chars": [
+    "@shantanu"
+   ],
+   "beat": "reaction",
+   "shot_type": "close_up",
+   "panel": "santanu_bows",
+   "camera": "Close-up, 85mm, locked",
+   "lens_mm": 85,
+   "camera_move": "locked",
+   "action": "@shantanu bows his head under his father's hand, accepting.",
+   "frame": "Close-up of @shantanu facing LEFT, three faint conch lines at his throat, his father's hand soft at the top of frame; he lowers his eyes.",
+   "motion": [
+    "0-4s: he bows his head."
+   ],
+   "sound": "Silence.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "11941-11942",
+    "verdict": "dramatised",
+    "note": "Ganguli gives Santanu no answer here; the bow is ours."
+   },
+   "blockout": {
+    "set": "HST",
+    "at": "right",
+    "stage": {
+     "@shantanu": "right"
+    },
+    "cam": [
+     0.56,
+     -2.32,
+     1.5
+    ],
+    "target": [
+     1.6,
+     0.0,
+     1.5
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S08",
+   "scene": "04",
+   "dur": 6,
+   "chars": [
+    "@pratipa",
+    "@shantanu"
+   ],
+   "beat": "payoff",
+   "shot_type": "medium",
+   "panel": "the_crown_passes",
+   "camera": "Medium, 35mm, locked",
+   "lens_mm": 35,
+   "camera_move": "locked",
+   "action": "@pratipa installs @shantanu on the throne, setting the stepped gold crown on his head.",
+   "frame": "Medium of the throne: @shantanu seated on a low carved timber throne at frame centre, facing camera; @pratipa standing LEFT of him, lowering the tall stepped gold crown with its deep-purple stone onto his son's head.",
+   "motion": [
+    "0-4s: the crown is lowered.",
+    "4-6s: @pratipa steps back, palms joined."
+   ],
+   "sound": "One conch, close; a soft drum.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "11941-11943",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "HST",
+    "at": "throne",
+    "stage": {
+     "@shantanu": "throne",
+     "@pratipa": "left"
+    },
+    "cam": [
+     -0.8,
+     -2.02,
+     1.32
+    ],
+    "target": [
+     -0.8,
+     2.0,
+     1.32
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S09",
+   "scene": "04",
+   "dur": 5,
+   "chars": [
+    "@pratipa"
+   ],
+   "beat": "transition",
+   "shot_type": "wide",
+   "panel": "pratipa_to_the_woods",
+   "camera": "Wide, 35mm, slow pull-back down the colonnade",
+   "lens_mm": 35,
+   "camera_move": "pull_out",
+   "action": "@pratipa, now in bark cloth, walks away down the colonnade into the daylight and the woods.",
+   "frame": "Wide down the white colonnade: @pratipa small at frame centre in bark cloth, walking away from camera toward a doorway of bright daylight and green trees beyond.",
+   "motion": [
+    "0-5s: he walks into the light; the camera pulls back."
+   ],
+   "sound": "Footsteps on stone fading; birds from outside.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "11942-11943",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "HST",
+    "at": "gate",
+    "stage": {
+     "@pratipa": "background"
+    },
+    "cam": [
+     0.0,
+     -2.37,
+     2.01
+    ],
+    "target": [
+     0.0,
+     6.0,
+     1.01
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S10",
+   "scene": "04",
+   "dur": 6,
+   "chars": [
+    "@shantanu"
+   ],
+   "beat": "transition",
+   "shot_type": "wide",
+   "panel": "king_on_the_hunt",
+   "camera": "Wide, 35mm, tracking alongside the chariot",
+   "lens_mm": 35,
+   "camera_move": "track",
+   "action": "King @shantanu, splendid as Indra, takes to hunting and spends his days in the woods.",
+   "frame": "Wide: @shantanu standing in a light two-horse hunting chariot of timber and leather on a forest road, moving LEFT to RIGHT, recurved bow in his left hand; dust in gold shafts of light. Horses yoked to the pole, no saddles.",
+   "motion": [
+    "0-4s: track alongside the chariot.",
+    "4-6s: he draws and looses one arrow off frame right."
+   ],
+   "sound": "Hooves, wooden wheels, a bowstring; no metal tack jingle.",
+   "dialogue": [
+    {
+     "who": "@vyasa",
+     "line": "And king Santanu, equal unto Indra himself in splendour, became addicted to hunting and passed much of his time in the woods.",
+     "lang": "hi",
+     "lines": "11943-11946",
+     "on_screen": false
+    }
+   ],
+   "grade": "B",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "11943-11946",
+    "verdict": "canon",
+    "note": "'always slew deer and buffaloes' (11945-11946): the arrow flies off frame; no kill is shown."
+   },
+   "blockout": {
+    "set": "HST",
+    "at": "centre",
+    "stage": {
+     "@shantanu": "centre"
+    },
+    "cam": [
+     0.0,
+     -7.96,
+     2.01
+    ],
+    "target": [
+     0.0,
+     0.4,
+     1.01
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  }
+ ]
+}

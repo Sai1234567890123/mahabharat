@@ -1,0 +1,575 @@
+{
+ "episode": "s1e04_born_of_gods_sc03",
+ "title": "Born of Gods: Born in Armour (Scene 03)",
+ "runtime_s": 70,
+ "aspect": "16:9 with 2.39:1 letterbox; subject inside the 9:16 centre band for Shorts",
+ "source": "Ganguli, Adi Parva (mahabharat-research/source/B01-adi.txt) lines 13358-13367; Vana Parva (mahabharat-research/source/B03-vana.txt) lines 32304-32321, cited as 'B03 n-n'",
+ "location": "The maidens' apartments of Kuntibhoja's house at night: lamp light, carved screens, a single bed, the nurse's mat",
+ "status": "draft (claude, 2026-12-13); sai approves the scene list and grades",
+ "route_status": "proposed 2026-12-13; sai approves (decision A: AI only for establishing_wide, crowd, sky, water)",
+ "screen_direction": "Kunti stays LEFT at the bed and the nurse RIGHT by the door; there is no confrontation, and the wicker box is always set down between them.",
+ "scenes": [
+  {
+   "id": "03",
+   "title": "Born in Armour",
+   "lines": "13358-13367; B03 32304-32321",
+   "verdict": "canon",
+   "dur_s": 70,
+   "world_code": "MTH",
+   "matched_ue5_world": "/Game/Unbuilt/L_Mathura",
+   "anchors": [
+    "E04-03-01",
+    "E04-03-02",
+    "E04-03-03",
+    "E04-03-04"
+   ]
+  }
+ ],
+ "acts": [
+  {
+   "name": "I. Hidden",
+   "from": "S01",
+   "to": "S03"
+  },
+  {
+   "name": "II. The son in gold",
+   "from": "S04",
+   "to": "S07"
+  },
+  {
+   "name": "III. The box",
+   "from": "S08",
+   "to": "S11"
+  }
+ ],
+ "shots": [
+  {
+   "id": "S01",
+   "scene": "03",
+   "dur": 6,
+   "chars": [
+    "@kunti",
+    "@kunti_nurse"
+   ],
+   "beat": "hook",
+   "shot_type": "wide",
+   "panel": "the_maidens_rooms",
+   "camera": "Wide, 35mm, slow push-in",
+   "lens_mm": 35,
+   "camera_move": "slow_push",
+   "action": "Night in the maidens' apartments: @kunti sits on her bed with a shawl drawn close; her old nurse keeps watch by the door.",
+   "frame": "Wide on a lamp-lit room of carved screens and a single bed: @kunti (Pritha, girl variant) at frame left on the bed, a plain shawl drawn close round her; @kunti_nurse at frame right by the door, a small brass oil lamp in her hand; moonlight in lattice shapes on the floor between them.",
+   "motion": [
+    "0-6s: slow push-in between the screens; only the lamp flame moves."
+   ],
+   "sound": "Night crickets (FS-594558), lamp flame (FS-680476).",
+   "dialogue": [],
+   "grade": "B",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "B03 32307-32311",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "MTH",
+    "at": "centre",
+    "stage": {
+     "@kunti": "left",
+     "@kunti_nurse": "right"
+    },
+    "cam": [
+     0.0,
+     -8.37,
+     1.83
+    ],
+    "target": [
+     0.0,
+     0.0,
+     0.83
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S02",
+   "scene": "03",
+   "dur": 7,
+   "chars": [
+    "@kunti"
+   ],
+   "beat": "setup",
+   "shot_type": "medium",
+   "panel": "the_months_pass",
+   "camera": "Medium, 50mm, slow lateral track along the screen",
+   "lens_mm": 50,
+   "camera_move": "track",
+   "action": "The months pass in the hidden room, marked by the lamp burning down and the moon changing in the lattice.",
+   "frame": "Medium through a carved screen onto @kunti at frame left of centre on the bed, the shawl close; behind her the lattice window with a moon in it.",
+   "motion": [
+    "0-7s: slow track along the screen; three soft dissolves: the lamp burnt low, a new lamp, the moon thin then full in the lattice."
+   ],
+   "sound": "Crickets fading in and out with each dissolve; a slow drone under (FS-473854).",
+   "dialogue": [],
+   "grade": "B",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "B03 32304-32310",
+    "verdict": "dramatised"
+   },
+   "blockout": {
+    "set": "MTH",
+    "at": "left",
+    "stage": {
+     "@kunti": "left"
+    },
+    "cam": [
+     -0.1,
+     -3.33,
+     0.8
+    ],
+    "target": [
+     -1.6,
+     0.0,
+     0.8
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S03",
+   "scene": "03",
+   "dur": 5,
+   "chars": [
+    "@kunti_nurse"
+   ],
+   "beat": "setup",
+   "shot_type": "medium",
+   "panel": "the_door_barred",
+   "camera": "Medium, 50mm, locked",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "@kunti_nurse slides the wooden bar home across the door and turns back to keep watch.",
+   "frame": "Medium of @kunti_nurse at frame right of centre at the door, the lamp set on a ledge beside her; she slides a wooden bar across and turns her head back toward frame left, listening.",
+   "motion": [
+    "0-3s: the bar slides home.",
+    "3-5s: she turns back toward the bed, head half-turned to the corridor."
+   ],
+   "sound": "A door bar sliding home; a distant night watchman's call.",
+   "dialogue": [],
+   "grade": "C",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "B03 32310-32311",
+    "verdict": "dramatised"
+   },
+   "blockout": {
+    "set": "MTH",
+    "at": "right",
+    "stage": {
+     "@kunti_nurse": "right"
+    },
+    "cam": [
+     0.1,
+     -3.33,
+     1.24
+    ],
+    "target": [
+     1.6,
+     0.0,
+     1.24
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S04",
+   "scene": "03",
+   "dur": 6,
+   "chars": [
+    "@kunti"
+   ],
+   "beat": "accident",
+   "shot_type": "wide",
+   "panel": "gold_in_the_dark",
+   "camera": "Wide, 35mm, locked",
+   "lens_mm": 35,
+   "camera_move": "locked",
+   "action": "In the dark room a soft sun-gold light rises from the bed and fills it; the birth itself is not shown.",
+   "frame": "Wide on the dark room, the lamp out; a soft 2D sun-gold aura blooms at the bed at frame left of centre and spreads across the screens and ceiling; @kunti only a silhouette within it.",
+   "motion": [
+    "0-3s: darkness; one point of gold at the bed.",
+    "3-6s: the gold spreads until it fills the room."
+   ],
+   "sound": "A single high bell tone (FS-671260), then silence.",
+   "dialogue": [],
+   "grade": "S",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "B03 32311-32313; 13358-13359",
+    "verdict": "dramatised"
+   },
+   "blockout": {
+    "set": "MTH",
+    "at": "left",
+    "stage": {
+     "@kunti": "left"
+    },
+    "cam": [
+     -1.6,
+     -8.37,
+     2.01
+    ],
+    "target": [
+     -1.6,
+     0.0,
+     1.01
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S05",
+   "scene": "03",
+   "dur": 7,
+   "chars": [
+    "@kunti",
+    "@karna"
+   ],
+   "beat": "payoff",
+   "shot_type": "medium",
+   "panel": "born_in_armour",
+   "camera": "Locked symmetrical medium, 50mm",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "@kunti holds her newborn son: he shines, born with golden mail and bright earrings.",
+   "frame": "Symmetrical frame: @kunti at centre on the bed holding @karna (infant variant) wrapped in white cotton; a soft golden mail on the baby's chest and two small bright earrings, the same gold scale as Surya's; a 2D sun-gold aura around him (never a glow on his skin) lifts the shadow off her face.",
+   "motion": [
+    "0-4s: the aura settles from the room into the bundle in her arms.",
+    "4-7s: hold; the baby breathes; the earrings catch the light."
+   ],
+   "sound": "Silence and the baby's soft breathing.",
+   "dialogue": [],
+   "grade": "S",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "13358-13360; B03 32312-32316",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "MTH",
+    "at": "centre",
+    "stage": {
+     "@kunti": "centre",
+     "@karna": "centre"
+    },
+    "cam": [
+     0.0,
+     -3.25,
+     0.86
+    ],
+    "target": [
+     0.0,
+     0.4,
+     0.86
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S06",
+   "scene": "03",
+   "dur": 6,
+   "chars": [
+    "@kunti",
+    "@karna"
+   ],
+   "beat": "reaction",
+   "shot_type": "close_up",
+   "panel": "her_face_lit",
+   "camera": "Close-up, 85mm, locked",
+   "lens_mm": 85,
+   "camera_move": "locked",
+   "action": "@kunti looks down at him, astonished, lit by his light.",
+   "frame": "Close-up of @kunti at frame centre, face lit from below by the baby's gold aura, cool blue night from the window behind; the edge of the white cloth and the aura at the bottom of frame.",
+   "motion": [
+    "0-6s: astonishment turns to tenderness; she almost smiles."
+   ],
+   "sound": "The baby's breathing; the night quiet.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "13361-13363",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "MTH",
+    "at": "centre",
+    "stage": {
+     "@kunti": "centre",
+     "@karna": "centre"
+    },
+    "cam": [
+     -0.35,
+     -2.14,
+     1.5
+    ],
+    "target": [
+     -0.35,
+     0.4,
+     1.5
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S07",
+   "scene": "03",
+   "dur": 6,
+   "chars": [
+    "@kunti",
+    "@karna"
+   ],
+   "beat": "twist",
+   "shot_type": "close_up",
+   "panel": "fear_of_relatives",
+   "camera": "Close-up, 85mm, locked",
+   "lens_mm": 85,
+   "camera_move": "locked",
+   "action": "@kunti looks toward the door and the house beyond it; from fear of her relatives she knows she must hide him, and she weeps.",
+   "frame": "Close-up of @kunti at frame left of centre turned toward frame right (the door), gold light from below, tears falling; she presses her lips to the cloth over the child's head.",
+   "motion": [
+    "0-3s: she looks toward the door and the sleeping house beyond.",
+    "3-6s: her face breaks; she presses her lips to the cloth over his head."
+   ],
+   "sound": "Silence; a distant night watchman's call.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "13364-13367",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "MTH",
+    "at": "left",
+    "stage": {
+     "@kunti": "left",
+     "@karna": "left"
+    },
+    "cam": [
+     -0.91,
+     -2.32,
+     1.5
+    ],
+    "target": [
+     -1.95,
+     0.0,
+     1.5
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S08",
+   "scene": "03",
+   "dur": 6,
+   "chars": [
+    "@kunti",
+    "@kunti_nurse"
+   ],
+   "beat": "twist",
+   "shot_type": "two_shot",
+   "panel": "she_consults_her_nurse",
+   "camera": "Two-shot, 50mm, locked, Kunti left, nurse right",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "@kunti whispers to @kunti_nurse; the nurse nods once and goes to fetch the box.",
+   "frame": "Two-shot: @kunti at frame left on the bed with the glowing bundle; @kunti_nurse at frame right bending close to listen, lamp in hand; their heads near, the gold light between them.",
+   "motion": [
+    "0-4s: Kunti whispers; the nurse listens, grave.",
+    "4-6s: the nurse nods once and turns away."
+   ],
+   "sound": "Whispers under the crickets; no words heard.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "B03 32316-32317",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "MTH",
+    "at": "two_shot",
+    "stage": {
+     "@kunti": "left",
+     "@kunti_nurse": "right"
+    },
+    "cam": [
+     0.0,
+     -5.83,
+     1.05
+    ],
+    "target": [
+     0.0,
+     0.0,
+     1.05
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S09",
+   "scene": "03",
+   "dur": 7,
+   "chars": [
+    "@kunti_nurse"
+   ],
+   "beat": "setup",
+   "shot_type": "medium",
+   "panel": "the_wicker_box",
+   "camera": "Medium, 50mm, locked, at waist height",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "@kunti_nurse sets a smooth wicker box on the bed and spreads it with soft sheets and a costly pillow.",
+   "frame": "Medium at waist height: an open, smooth, commodious wicker box at the centre of frame on the bed; @kunti_nurse at frame right smoothing white sheets into it and setting a red silk pillow; the lamp on the ledge.",
+   "motion": [
+    "0-4s: she smooths the white sheets into the box.",
+    "4-7s: she sets the red pillow at its head and steps back."
+   ],
+   "sound": "Wicker creak, cloth on cloth.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "B03 32317-32320",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "MTH",
+    "at": "centre",
+    "stage": {
+     "@kunti_nurse": "right"
+    },
+    "cam": [
+     0.1,
+     -3.33,
+     0.8
+    ],
+    "target": [
+     1.6,
+     0.0,
+     0.8
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S10",
+   "scene": "03",
+   "dur": 7,
+   "chars": [
+    "@kunti",
+    "@karna"
+   ],
+   "beat": "payoff",
+   "shot_type": "medium",
+   "panel": "laid_in_the_box",
+   "camera": "Medium, 50mm, slow push-in",
+   "lens_mm": 50,
+   "camera_move": "slow_push",
+   "action": "@kunti lays her son in the box; his gold light fills it.",
+   "frame": "Medium: @kunti at frame left of centre bending over the open box at the centre, lowering @karna (infant variant) in white cotton onto the sheets; the box fills with his soft 2D gold aura. Hands mid-frame, not close.",
+   "motion": [
+    "0-4s: she lowers him in slowly.",
+    "4-7s: her hands draw back; the light fills the wicker from inside."
+   ],
+   "sound": "The baby's breath; a soft drone (FS-473854).",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "B03 32317-32320",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "MTH",
+    "at": "centre",
+    "stage": {
+     "@kunti": "left",
+     "@karna": "centre"
+    },
+    "cam": [
+     -0.8,
+     -7.01,
+     0.7
+    ],
+    "target": [
+     -0.8,
+     0.2,
+     0.7
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S11",
+   "scene": "03",
+   "dur": 7,
+   "chars": [
+    "@kunti",
+    "@kunti_nurse"
+   ],
+   "beat": "transition",
+   "shot_type": "medium",
+   "panel": "the_waxed_cover",
+   "camera": "Medium, 50mm, locked",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "The waxed cover is drawn over the box; the room goes dark but for the lamp.",
+   "frame": "Medium: @kunti at frame left and @kunti_nurse at frame right draw a rich cloth-covered lid, glossy with wax, over the box between them at the centre; thin seams of gold light show at the edges, then go.",
+   "motion": [
+    "0-4s: together they draw the waxed cover over.",
+    "4-7s: the gold seams fade; only the lamp light remains on their faces."
+   ],
+   "sound": "Wax and cloth, the lamp flame (FS-680476); the drone fades.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "B03 32320-32321",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "MTH",
+    "at": "two_shot",
+    "stage": {
+     "@kunti": "left",
+     "@kunti_nurse": "right"
+    },
+    "cam": [
+     0.0,
+     -5.83,
+     1.24
+    ],
+    "target": [
+     0.0,
+     0.0,
+     1.24
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  }
+ ]
+}

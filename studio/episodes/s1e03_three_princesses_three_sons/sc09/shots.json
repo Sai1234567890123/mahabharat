@@ -1,0 +1,731 @@
+{
+ "episode": "s1e03_three_princesses_three_sons_sc09",
+ "title": "Three Princesses, Three Sons: I Cannot Renounce Truth (Scene 09)",
+ "runtime_s": 85,
+ "aspect": "16:9 with 2.39:1 letterbox; subject inside the 9:16 centre band for Shorts",
+ "source": "Ganguli, Adi Parva (mahabharat-research/source/B01-adi.txt) lines 12636-12694",
+ "location": "Satyavati's inner hall, night, white mourning cloth, oil lamps",
+ "status": "draft (claude, 2026-12-13); sai approves the scene list and grades",
+ "route_status": "proposed 2026-12-13; sai approves (decision A: AI only for establishing_wide, crowd, sky, water)",
+ "screen_direction": "Satyavati LEFT facing right; Bhishma RIGHT facing left; the widows far background LEFT. Bhishma stays RIGHT when he kneels.",
+ "scenes": [
+  {
+   "id": "09",
+   "title": "I Cannot Renounce Truth",
+   "lines": "12636-12694",
+   "verdict": "canon",
+   "dur_s": 85,
+   "world_code": "HST",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "anchors": [
+    "E03-09-01",
+    "E03-09-02",
+    "E03-09-03",
+    "E03-09-04",
+    "E03-09-05"
+   ]
+  }
+ ],
+ "acts": [
+  {
+   "name": "I. The command",
+   "from": "S01",
+   "to": "S05"
+  },
+  {
+   "name": "II. The refusal",
+   "from": "S06",
+   "to": "S08"
+  },
+  {
+   "name": "III. The old usage",
+   "from": "S09",
+   "to": "S13"
+  }
+ ],
+ "shots": [
+  {
+   "id": "S01",
+   "scene": "09",
+   "dur": 6,
+   "chars": [
+    "@satyavati",
+    "@ambika",
+    "@ambalika",
+    "@bhishma"
+   ],
+   "beat": "setup",
+   "shot_type": "wide",
+   "panel": "after_the_rites",
+   "camera": "Wide, 35mm, locked, night",
+   "lens_mm": 35,
+   "camera_move": "locked",
+   "action": "After the rites, in the inner hall at night, @satyavati sits with her weeping daughters-in-law; @bhishma stands apart.",
+   "frame": "Wide of the inner hall at night, one clay lamp on the marble floor at frame centre; far background LEFT @ambika and @ambalika in white, weeping on low cushions, @satyavati in plain white mourning cloth, forehead chain off seated between them; @bhishma RIGHT in white, standing by a pillar, hands folded.",
+   "motion": [
+    "0-6s: nothing moves but the lamp flame and the widows' shoulders."
+   ],
+   "sound": "Lamp flame (FS-734665), soft weeping, crickets outside (FS-848222).",
+   "dialogue": [],
+   "grade": "B",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "12636-12640",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "HST",
+    "at": "background",
+    "stage": {
+     "@satyavati": "background",
+     "@ambika": "background",
+     "@ambalika": "background",
+     "@bhishma": "right"
+    },
+    "cam": [
+     1.6,
+     -8.37,
+     2.01
+    ],
+    "target": [
+     1.6,
+     0.0,
+     1.01
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S02",
+   "scene": "09",
+   "dur": 6,
+   "chars": [
+    "@satyavati",
+    "@ambika",
+    "@ambalika"
+   ],
+   "beat": "setup",
+   "shot_type": "medium",
+   "panel": "she_consoles_them",
+   "camera": "Medium, 50mm, slow push-in",
+   "lens_mm": 50,
+   "camera_move": "slow_push",
+   "action": "@satyavati strokes the widows' hair; then her eyes settle on the lamp and she rises.",
+   "frame": "Medium: @satyavati in plain white mourning cloth, forehead chain off between @ambika and @ambalika, one hand on each bowed head; her face turns from them to the lamp, and hardens.",
+   "motion": [
+    "0-3s: she strokes their hair.",
+    "3-6s: she looks at the lamp; she rises."
+   ],
+   "sound": "Weeping eases; the lamp.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "12638-12641",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "HST",
+    "at": "left",
+    "stage": {
+     "@satyavati": "centre",
+     "@ambika": "left",
+     "@ambalika": "right"
+    },
+    "cam": [
+     0.0,
+     -5.7,
+     1.24
+    ],
+    "target": [
+     0.0,
+     0.13,
+     1.24
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S03",
+   "scene": "09",
+   "dur": 7,
+   "chars": [
+    "@satyavati"
+   ],
+   "beat": "setup",
+   "shot_type": "close_up",
+   "panel": "all_now_depend_on_thee",
+   "camera": "Close-up, 85mm, locked; Satyavati LEFT facing right",
+   "lens_mm": 85,
+   "camera_move": "locked",
+   "action": "@satyavati tells @bhishma that the line of Santanu now depends on him.",
+   "frame": "Close-up of @satyavati in plain white mourning cloth, forehead chain off, LEFT facing right, the lamp below her face, eyes wet, voice steady; the dark hall behind her.",
+   "motion": [
+    "0-7s: she speaks; her eyes never leave him."
+   ],
+   "sound": "Lamp; a low drone.",
+   "dialogue": [
+    {
+     "who": "@satyavati",
+     "line": "The funeral cake, the achievements, and the perpetuation of the line of Santanu, all now depend on thee.",
+     "lang": "hi",
+     "lines": "12641-12643",
+     "on_screen": true
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "12641-12643",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "HST",
+    "at": "left",
+    "stage": {
+     "@satyavati": "left"
+    },
+    "cam": [
+     -0.56,
+     -2.32,
+     1.5
+    ],
+    "target": [
+     -1.6,
+     0.0,
+     1.5
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S04",
+   "scene": "09",
+   "dur": 9,
+   "chars": [
+    "@satyavati"
+   ],
+   "beat": "setup",
+   "shot_type": "close_up",
+   "panel": "raise_offspring",
+   "camera": "Close-up, 85mm, very slow push-in",
+   "lens_mm": 85,
+   "camera_move": "slow_push",
+   "action": "@satyavati commands @bhishma to raise offspring on his brother's widows.",
+   "frame": "Same close-up, the push-in closing on her eyes; her hands rise into frame, palms open, as if handing him the house.",
+   "motion": [
+    "0-5s: she names the dead son.",
+    "5-9s: she gives the command; her hands open."
+   ],
+   "sound": "Lamp; the drone rises.",
+   "dialogue": [
+    {
+     "who": "@satyavati",
+     "line": "My son, thy brother, hath gone childless to heaven. At my command, raise offspring on them for the perpetuation of our line.",
+     "lang": "hi",
+     "lines": "12653-12657",
+     "on_screen": true
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "12652-12657",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "HST",
+    "at": "left",
+    "stage": {
+     "@satyavati": "left"
+    },
+    "cam": [
+     -0.56,
+     -2.32,
+     1.5
+    ],
+    "target": [
+     -1.6,
+     0.0,
+     1.5
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S05",
+   "scene": "09",
+   "dur": 6,
+   "chars": [
+    "@satyavati"
+   ],
+   "beat": "twist",
+   "shot_type": "close_up",
+   "panel": "plunge_not_thy_ancestors",
+   "camera": "Close-up, 85mm, locked",
+   "lens_mm": 85,
+   "camera_move": "locked",
+   "action": "@satyavati ends: take the throne, wed a wife, and do not plunge the ancestors into hell. Her voice breaks once.",
+   "frame": "Tight close-up of @satyavati in plain white mourning cloth, forehead chain off; on the last word her voice breaks and one tear falls; she does not wipe it.",
+   "motion": [
+    "0-4s: she speaks.",
+    "4-6s: her voice breaks once; she holds his eye."
+   ],
+   "sound": "Lamp; drone holds.",
+   "dialogue": [
+    {
+     "who": "@satyavati",
+     "line": "Install thyself on the throne. Wed thou duly a wife. Plunge not thy ancestors into hell.",
+     "lang": "hi",
+     "lines": "12658-12660",
+     "on_screen": true
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "12658-12660",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "HST",
+    "at": "left",
+    "stage": {
+     "@satyavati": "left"
+    },
+    "cam": [
+     -0.56,
+     -2.32,
+     1.5
+    ],
+    "target": [
+     -1.6,
+     0.0,
+     1.5
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S06",
+   "scene": "09",
+   "dur": 5,
+   "chars": [
+    "@bhishma"
+   ],
+   "beat": "reaction",
+   "shot_type": "close_up",
+   "panel": "thou_knowest_my_vow",
+   "camera": "Close-up, 85mm, locked; Bhishma RIGHT facing left",
+   "lens_mm": 85,
+   "camera_move": "locked",
+   "action": "@bhishma answers gently: what she says is virtue, but she knows his vow.",
+   "frame": "Close-up of @bhishma RIGHT facing left in white mourning cloth, lamp-lit from below, blue moonlight from the window behind him; perfectly still, hands folded below frame.",
+   "motion": [
+    "0-5s: he speaks gently; nothing moves."
+   ],
+   "sound": "Lamp only.",
+   "dialogue": [
+    {
+     "who": "@bhishma",
+     "line": "O mother, what thou sayest is certainly sanctioned by virtue. But thou knowest what my vow is.",
+     "lang": "hi",
+     "lines": "12666-12667",
+     "on_screen": true
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "12662-12668",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "HST",
+    "at": "right",
+    "stage": {
+     "@bhishma": "right"
+    },
+    "cam": [
+     0.56,
+     -2.32,
+     1.5
+    ],
+    "target": [
+     1.6,
+     0.0,
+     1.5
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S07",
+   "scene": "09",
+   "dur": 10,
+   "chars": [
+    "@bhishma"
+   ],
+   "beat": "twist",
+   "shot_type": "close_up",
+   "panel": "i_cannot_renounce_truth",
+   "camera": "Close-up, 85mm, very slow push-in to his eyes",
+   "lens_mm": 85,
+   "camera_move": "slow_push",
+   "action": "@bhishma refuses: the earth may give up its scent and the sun its glory, but he cannot renounce truth.",
+   "frame": "Same close-up of @bhishma RIGHT facing left, the push-in ending on his eyes; at the last word he lifts his chin once (his tell); the lamp flame below frame stands straight.",
+   "motion": [
+    "0-7s: he speaks the list, slow and level.",
+    "7-10s: the push-in ends on his eyes; he lifts his chin."
+   ],
+   "sound": "Silence except the lamp; one low gong (FS-257199) after the last word.",
+   "dialogue": [
+    {
+     "who": "@bhishma",
+     "line": "The earth may renounce its scent, the sun his glory, fire its heat; but I cannot renounce truth.",
+     "lang": "hi",
+     "lines": "12671-12676",
+     "on_screen": true
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "12669-12676",
+    "verdict": "canon",
+    "note": "Ganguli's list is longer (water, light, air, moon, space, Indra, the god of justice; 12671-12676); trimmed to three for time."
+   },
+   "blockout": {
+    "set": "HST",
+    "at": "right",
+    "stage": {
+     "@bhishma": "right"
+    },
+    "cam": [
+     0.56,
+     -2.32,
+     1.5
+    ],
+    "target": [
+     1.6,
+     0.0,
+     1.5
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S08",
+   "scene": "09",
+   "dur": 5,
+   "chars": [
+    "@satyavati"
+   ],
+   "beat": "reaction",
+   "shot_type": "close_up",
+   "panel": "bear_the_burden",
+   "camera": "Close-up, 85mm, locked; Satyavati LEFT facing right",
+   "lens_mm": 85,
+   "camera_move": "locked",
+   "action": "@satyavati, weeping, asks again: she knows his truth, but in this emergency he must bear the burden owed to the ancestors.",
+   "frame": "Close-up of @satyavati in plain white mourning cloth, forehead chain off, tears now running, leaning toward frame right, one hand reaching out of frame toward him.",
+   "motion": [
+    "0-5s: she pleads; her hand reaches toward him."
+   ],
+   "sound": "Her breath; the gong's ring dying.",
+   "dialogue": [
+    {
+     "who": "@satyavati",
+     "line": "O thou whose prowess is truth, I know of thy firmness. But considering this emergency, bear thou the burden.",
+     "lang": "hi",
+     "lines": "12678-12681",
+     "on_screen": true
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "12677-12684",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "HST",
+    "at": "left",
+    "stage": {
+     "@satyavati": "left"
+    },
+    "cam": [
+     -0.56,
+     -2.32,
+     1.5
+    ],
+    "target": [
+     -1.6,
+     0.0,
+     1.5
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S09",
+   "scene": "09",
+   "dur": 6,
+   "chars": [
+    "@satyavati",
+    "@bhishma"
+   ],
+   "beat": "reaction",
+   "shot_type": "two_shot",
+   "panel": "he_kneels",
+   "camera": "Two-shot, 50mm, locked; Satyavati LEFT, Bhishma RIGHT",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "@bhishma kneels before the weeping @satyavati, palms joined.",
+   "frame": "Two-shot wide enough to hold both: @satyavati in plain white mourning cloth, forehead chain off LEFT standing, hands open in appeal; @bhishma RIGHT going down on one knee before her, palms joined; the lamp on the floor between them.",
+   "motion": [
+    "0-3s: she pleads, hands open.",
+    "3-6s: he kneels and joins his palms."
+   ],
+   "sound": "Cloth on marble; her breath.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "12684-12686",
+    "verdict": "dramatised",
+    "note": "The kneeling is ours; Ganguli says only that he 'addressed her again' (12685-12686)."
+   },
+   "blockout": {
+    "set": "HST",
+    "at": "two_shot",
+    "stage": {
+     "@satyavati": "left",
+     "@bhishma": "right"
+    },
+    "cam": [
+     0.0,
+     -5.83,
+     0.92
+    ],
+    "target": [
+     0.0,
+     0.0,
+     0.92
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S10",
+   "scene": "09",
+   "dur": 7,
+   "chars": [
+    "@satyavati",
+    "@bhishma"
+   ],
+   "beat": "twist",
+   "shot_type": "over_the_shoulder",
+   "panel": "turn_not_thy_eyes",
+   "camera": "Over-the-shoulder, 50mm, past Satyavati LEFT down to Bhishma kneeling RIGHT",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "Kneeling, @bhishma begs her not to turn her eyes from virtue.",
+   "frame": "Over @satyavati's left shoulder (soft, frame left) down to @bhishma kneeling at frame right, palms joined, looking up at her; the lamp lights his face from below.",
+   "motion": [
+    "0-7s: he speaks up to her, steady and gentle."
+   ],
+   "sound": "Lamp; silence.",
+   "dialogue": [
+    {
+     "who": "@bhishma",
+     "line": "O Queen, turn not thy eyes away from virtue. O, destroy us not. Breach of truth by a Kshatriya is never applauded.",
+     "lang": "hi",
+     "lines": "12686-12688",
+     "on_screen": true
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "12686-12688",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "HST",
+    "at": "two_shot",
+    "stage": {
+     "@satyavati": "left",
+     "@bhishma": "right"
+    },
+    "cam": [
+     -2.05,
+     -0.9,
+     1.6
+    ],
+    "target": [
+     1.6,
+     0.0,
+     1.07
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S11",
+   "scene": "09",
+   "dur": 6,
+   "chars": [
+    "@bhishma"
+   ],
+   "beat": "payoff",
+   "shot_type": "medium",
+   "panel": "the_old_usage",
+   "camera": "Medium, 50mm, locked; Bhishma RIGHT, still kneeling",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "@bhishma promises to tell her the established usage by which Santanu's line need not die.",
+   "frame": "Medium of @bhishma kneeling at frame right, palms parting, one hand lifting a little toward her; moonlight on his shoulder, lamp-light on his face.",
+   "motion": [
+    "0-6s: he speaks; his hand opens toward her."
+   ],
+   "sound": "Lamp; crickets return outside.",
+   "dialogue": [
+    {
+     "who": "@bhishma",
+     "line": "I shall soon tell thee, O Queen, the established Kshatriya usage, so that Santanu's line may not become extinct on earth.",
+     "lang": "hi",
+     "lines": "12688-12690",
+     "on_screen": true
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "12688-12694",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "HST",
+    "at": "right",
+    "stage": {
+     "@bhishma": "right"
+    },
+    "cam": [
+     0.1,
+     -3.33,
+     0.9
+    ],
+    "target": [
+     1.6,
+     0.0,
+     0.9
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S12",
+   "scene": "09",
+   "dur": 5,
+   "chars": [
+    "@satyavati"
+   ],
+   "beat": "reaction",
+   "shot_type": "close_up",
+   "panel": "she_weighs_him",
+   "camera": "Close-up, 85mm, locked; Satyavati LEFT facing right",
+   "lens_mm": 85,
+   "camera_move": "locked",
+   "action": "@satyavati lowers her hands, wipes her eyes and weighs him.",
+   "frame": "Close-up of @satyavati in plain white mourning cloth, forehead chain off, LEFT facing right; she lowers her hands, draws the end of her white cloth across her eyes, and looks at him, measuring.",
+   "motion": [
+    "0-3s: she wipes her eyes.",
+    "3-5s: she looks at him, measuring; she nods once."
+   ],
+   "sound": "Her breath settling; the lamp.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "12690-12694",
+    "verdict": "dramatised",
+    "note": "Her tell: she weighs people before she answers (passport)."
+   },
+   "blockout": {
+    "set": "HST",
+    "at": "left",
+    "stage": {
+     "@satyavati": "left"
+    },
+    "cam": [
+     -0.56,
+     -2.32,
+     1.5
+    ],
+    "target": [
+     -1.6,
+     0.0,
+     1.5
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S13",
+   "scene": "09",
+   "dur": 7,
+   "chars": [],
+   "beat": "transition",
+   "shot_type": "insert",
+   "panel": "lamp_flame",
+   "camera": "Insert, 100mm macro, locked",
+   "lens_mm": 100,
+   "camera_move": "locked",
+   "action": "The lamp flame bends in a draught and rights itself.",
+   "frame": "Macro of a clay oil lamp (deepam) on white marble at frame centre, the flame bending sideways in a draught, then standing straight; the edge of white cloth blurred behind.",
+   "motion": [
+    "0-4s: the flame bends and gutters.",
+    "4-7s: it steadies and stands straight; slow fade toward warm dawn colour."
+   ],
+   "sound": "Lamp crackle (FS-845462), a held drone.",
+   "dialogue": [],
+   "grade": "C",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "12694",
+    "verdict": "dramatised",
+    "note": "Bridge to the remedy. Bhishma's precedents (B01C104, 12699-12835) are skipped here, as in the episode file."
+   },
+   "blockout": {
+    "set": "HST",
+    "at": "centre",
+    "stage": {},
+    "cam": [
+     0.0,
+     -1.92,
+     1.0
+    ],
+    "target": [
+     0.0,
+     0.4,
+     1.0
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  }
+ ]
+}

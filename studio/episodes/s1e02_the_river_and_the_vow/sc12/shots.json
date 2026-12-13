@@ -1,0 +1,716 @@
+{
+ "episode": "s1e02_the_river_and_the_vow_sc12",
+ "title": "The River and the Vow: Scent on the Yamuna (Scene 12)",
+ "runtime_s": 80,
+ "aspect": "16:9 with 2.39:1 letterbox; subject inside the 9:16 centre band for Shorts",
+ "source": "Ganguli, Adi Parva (mahabharat-research/source/B01-adi.txt) lines 12268-12305",
+ "location": "Four years on: the Yamuna (L_Ganga re-dressed: darker, slower water, a bamboo ferry landing, fisherfolk huts of reed and thatch, drying nets, clay matkas). Late afternoon into dusk.",
+ "status": "draft (claude, 2026-12-13); sai approves the scene list and grades",
+ "route_status": "proposed 2026-12-13; sai approves (decision A: AI only for establishing_wide, crowd, sky, water)",
+ "screen_direction": "Shantanu LEFT facing right throughout; Satyavati RIGHT in her boat facing left; the chief of the fishermen RIGHT facing left. Shantanu leaves toward frame left in S13.",
+ "scenes": [
+  {
+   "id": "12",
+   "title": "Scent on the Yamuna",
+   "lines": "12268-12305",
+   "verdict": "canon",
+   "dur_s": 80,
+   "world_code": "GNG",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "anchors": [
+    "E02-12-01",
+    "E02-12-02",
+    "E02-12-03",
+    "E02-12-04",
+    "E02-12-05"
+   ]
+  }
+ ],
+ "acts": [
+  {
+   "name": "I. The scent",
+   "from": "S01",
+   "to": "S07"
+  },
+  {
+   "name": "II. The pledge",
+   "from": "S08",
+   "to": "S11"
+  },
+  {
+   "name": "III. The way home",
+   "from": "S12",
+   "to": "S13"
+  }
+ ],
+ "shots": [
+  {
+   "id": "S01",
+   "scene": "12",
+   "dur": 6,
+   "chars": [
+    "@shantanu"
+   ],
+   "beat": "transition",
+   "shot_type": "water",
+   "panel": "yamuna_four_years_on",
+   "camera": "Extreme wide, 24mm, slow push-in over the water",
+   "lens_mm": 24,
+   "camera_move": "slow_push",
+   "action": "Four years on, @shantanu walks alone in the woods on the bank of the Yamuna.",
+   "frame": "The Yamuna: darker, slower water than the Ganga, reeds along the near bank, a ferry landing of lashed bamboo and reed huts with drying nets on the far bank; @shantanu small on the LEFT bank in his plum-purple uttariya, facing right, inside the centre band.",
+   "motion": [
+    "0-6s: slow push-in across the water; reeds sway; he walks a few steps right along the bank."
+   ],
+   "sound": "Slow river, frogs, a boatman's song far off.",
+   "dialogue": [
+    {
+     "who": "@vyasa",
+     "line": "Four years had thus passed away, when the king one day went into the woods on the bank of the Yamuna.",
+     "lang": "hi",
+     "lines": "12268-12269",
+     "on_screen": false
+    }
+   ],
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Water and far-bank plate only: image-to-video from our L_Ganga render re-dressed as the Yamuna. Shantanu on the bank is 3D, composited.",
+   "ref": "",
+   "canon": {
+    "lines": "12268-12269",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "GNG",
+    "at": "left",
+    "stage": {
+     "@shantanu": "left"
+    },
+    "cam": [
+     -1.6,
+     -15.93,
+     3.88
+    ],
+    "target": [
+     -1.6,
+     0.0,
+     1.01
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S02",
+   "scene": "12",
+   "dur": 5,
+   "chars": [
+    "@shantanu"
+   ],
+   "beat": "hook",
+   "shot_type": "medium",
+   "panel": "a_scent_from_nowhere",
+   "camera": "Medium, 50mm, locked",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "@shantanu stops: a sweet scent reaches him from an unknown direction.",
+   "frame": "Medium of @shantanu among tall reeds, three-quarter view facing frame right, head lifting; a faint drift of tiny pale petals crosses the air from frame right (our visual for the scent).",
+   "motion": [
+    "0-2s: he walks, then stops.",
+    "2-5s: he lifts his head and turns it toward frame right; the petal drift passes his face."
+   ],
+   "sound": "The river drops away; a soft high flute note enters.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "12269-12271",
+    "verdict": "dramatised",
+    "note": "The scent is canon (12270); the petal drift is our way to show it."
+   },
+   "blockout": {
+    "set": "GNG",
+    "at": "left",
+    "stage": {
+     "@shantanu": "left"
+    },
+    "cam": [
+     -0.1,
+     -3.33,
+     1.24
+    ],
+    "target": [
+     -1.6,
+     0.0,
+     1.24
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S03",
+   "scene": "12",
+   "dur": 6,
+   "chars": [
+    "@shantanu"
+   ],
+   "beat": "setup",
+   "shot_type": "wide",
+   "panel": "following_the_scent",
+   "camera": "Wide, 35mm, tracking left to right through the reeds",
+   "lens_mm": 35,
+   "camera_move": "track",
+   "action": "@shantanu follows the scent, wandering this way and that through the reeds toward the water.",
+   "frame": "Wide: @shantanu pushing through head-high kasha reeds from frame left toward the bright open water at frame right; the petal drift ahead of him.",
+   "motion": [
+    "0-6s: camera tracks with him left to right; reeds part; the water opens ahead."
+   ],
+   "sound": "Reeds brushing, his footsteps on damp sand, the flute phrase continues.",
+   "dialogue": [],
+   "grade": "C",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "12270-12272",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "GNG",
+    "at": "left",
+    "stage": {
+     "@shantanu": "left"
+    },
+    "cam": [
+     -1.6,
+     -8.37,
+     2.01
+    ],
+    "target": [
+     -1.6,
+     0.0,
+     1.01
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S04",
+   "scene": "12",
+   "dur": 7,
+   "chars": [
+    "@satyavati"
+   ],
+   "beat": "twist",
+   "shot_type": "close_up",
+   "panel": "the_ferry_maiden",
+   "camera": "Close-up, 85mm, slow push-in",
+   "lens_mm": 85,
+   "camera_move": "slow_push",
+   "action": "In her ferry boat, black-eyed @satyavati looks up from the oar toward the bank.",
+   "frame": "Close-up of @satyavati seated in a small plank boat right of centre, inside the centre band, facing frame left: faded turmeric-yellow cotton sari with a dark-maroon edge tucked up for rowing, a single long plait over one shoulder tied with red thread, a small river pearl on a black cord at her throat, large black eyes; one hand on the steering oar; river light rippling on her face.",
+   "motion": [
+    "0-4s: she draws the oar through the water.",
+    "4-7s: she senses someone and looks up toward frame left; push-in settles on her eyes."
+   ],
+   "sound": "Oar in water, soft flute.",
+   "dialogue": [],
+   "grade": "S",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "12272-12273",
+    "verdict": "canon",
+    "note": "'a black-eyed maiden of celestial beauty, the daughter of a fisherman' (12272-12273)."
+   },
+   "blockout": {
+    "set": "GNG",
+    "at": "right",
+    "stage": {
+     "@satyavati": "right"
+    },
+    "cam": [
+     0.56,
+     -2.32,
+     0.95
+    ],
+    "target": [
+     1.6,
+     0.0,
+     0.95
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S05",
+   "scene": "12",
+   "dur": 5,
+   "chars": [
+    "@shantanu",
+    "@satyavati"
+   ],
+   "beat": "setup",
+   "shot_type": "over_the_shoulder",
+   "panel": "who_are_you",
+   "camera": "Over-the-shoulder, 50mm, locked, from behind Shantanu",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "@shantanu, at the water's edge, asks her who she is.",
+   "frame": "Over @shantanu's right shoulder (frame left, soft) to @satyavati in her boat at frame right, a few lengths out on the dark water, both inside the centre band.",
+   "motion": [
+    "0-5s: he speaks; she holds the boat steady with the oar."
+   ],
+   "sound": "River lapping at the bank.",
+   "dialogue": [
+    {
+     "who": "@shantanu",
+     "line": "Who art thou, and whose daughter? What dost thou do here, O timid one?",
+     "lang": "hi",
+     "lines": "12273-12275",
+     "on_screen": true
+    }
+   ],
+   "grade": "B",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "12273-12275",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "GNG",
+    "at": "two_shot",
+    "stage": {
+     "@shantanu": "left",
+     "@satyavati": "right"
+    },
+    "cam": [
+     -2.05,
+     -0.9,
+     1.6
+    ],
+    "target": [
+     1.6,
+     0.0,
+     1.5
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S06",
+   "scene": "12",
+   "dur": 7,
+   "chars": [
+    "@satyavati"
+   ],
+   "beat": "setup",
+   "shot_type": "close_up",
+   "panel": "daughter_of_the_chief",
+   "camera": "Close-up, 85mm, locked",
+   "lens_mm": 85,
+   "camera_move": "locked",
+   "action": "@satyavati answers plainly: she is the fisher chief's daughter and rows passengers across at his command.",
+   "frame": "Close-up of @satyavati facing frame left, frank and unhurried, the oar across her lap, the far bank's huts soft behind her.",
+   "motion": [
+    "0-7s: she answers, a small polite bow of the head on 'Blest be thou'."
+   ],
+   "sound": "Water, a gull far off.",
+   "dialogue": [
+    {
+     "who": "@satyavati",
+     "line": "Blest be thou! I am the daughter of the chief of the fishermen. At his command, I am engaged in rowing passengers across this river in my boat.",
+     "lang": "hi",
+     "lines": "12275-12277",
+     "on_screen": true
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "12275-12277",
+    "verdict": "canon",
+    "note": "Trimmed: 'for religious merit' dropped for time."
+   },
+   "blockout": {
+    "set": "GNG",
+    "at": "right",
+    "stage": {
+     "@satyavati": "right"
+    },
+    "cam": [
+     0.56,
+     -2.32,
+     1.5
+    ],
+    "target": [
+     1.6,
+     0.0,
+     1.5
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S07",
+   "scene": "12",
+   "dur": 5,
+   "chars": [
+    "@shantanu"
+   ],
+   "beat": "reaction",
+   "shot_type": "close_up",
+   "panel": "the_king_is_lost",
+   "camera": "Close-up, 85mm, locked",
+   "lens_mm": 85,
+   "camera_move": "locked",
+   "action": "@shantanu goes still and looks long at her; he wants her for his wife.",
+   "frame": "Close-up of @shantanu facing frame right, the hunter's stillness, eyes fixed on her, warm gold light on one side of his face.",
+   "motion": [
+    "0-5s: he does not move; only his breath slows. Hold."
+   ],
+   "sound": "The flute holds one note; river under it.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "12277-12279",
+    "verdict": "canon",
+    "note": "Passport tell: he goes quiet and looks long."
+   },
+   "blockout": {
+    "set": "GNG",
+    "at": "left",
+    "stage": {
+     "@shantanu": "left"
+    },
+    "cam": [
+     -0.56,
+     -2.32,
+     1.5
+    ],
+    "target": [
+     -1.6,
+     0.0,
+     1.5
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S08",
+   "scene": "12",
+   "dur": 6,
+   "chars": [
+    "@shantanu",
+    "@fisher_chief"
+   ],
+   "beat": "setup",
+   "shot_type": "wide",
+   "panel": "the_fisher_landing",
+   "camera": "Wide, 35mm, locked",
+   "lens_mm": 35,
+   "camera_move": "locked",
+   "action": "@shantanu comes to the fisher chief's landing; @fisher_chief rises from his nets to receive the king.",
+   "frame": "Wide of the ferry landing: bamboo jetty, reed huts, drying nets, clay matkas; @shantanu enters from frame LEFT; @fisher_chief, broad and grey-bearded with a cord of cowrie shells, rises at frame RIGHT from mending a net and faces left. Fisherfolk only as two or three figures far in the background.",
+   "motion": [
+    "0-3s: the king walks in from frame left.",
+    "3-6s: the chief sets down the net, rises and joins his palms."
+   ],
+   "sound": "Boats knocking, nets, gulls.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "12279-12281",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "GNG",
+    "at": "two_shot",
+    "stage": {
+     "@shantanu": "left",
+     "@fisher_chief": "right"
+    },
+    "cam": [
+     0.0,
+     -8.37,
+     2.01
+    ],
+    "target": [
+     0.0,
+     0.0,
+     1.01
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S09",
+   "scene": "12",
+   "dur": 8,
+   "chars": [
+    "@shantanu",
+    "@fisher_chief"
+   ],
+   "beat": "setup",
+   "shot_type": "two_shot",
+   "panel": "the_pledge_asked",
+   "camera": "Two-shot, 50mm, locked",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "@shantanu asks for her hand; the chief answers that he must first have a pledge.",
+   "frame": "Two-shot at the landing: @shantanu LEFT facing right, @fisher_chief RIGHT facing left, nets hanging behind him; both faces inside the centre band.",
+   "motion": [
+    "0-3s: the king asks (no words heard, the VO carries it).",
+    "3-8s: the chief answers, respectful and unafraid."
+   ],
+   "sound": "Boats knocking, river.",
+   "dialogue": [
+    {
+     "who": "@fisher_chief",
+     "line": "O sinless one, thou art truthful: if thou desirest to obtain this maiden as a gift from me, give me then this pledge.",
+     "lang": "hi",
+     "lines": "12284-12286",
+     "on_screen": true
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "12279-12288",
+    "verdict": "canon",
+    "note": "The king's request is reported, not spoken, in Ganguli (12279-12280); we keep it silent."
+   },
+   "blockout": {
+    "set": "GNG",
+    "at": "two_shot",
+    "stage": {
+     "@shantanu": "left",
+     "@fisher_chief": "right"
+    },
+    "cam": [
+     0.0,
+     -5.83,
+     1.27
+    ],
+    "target": [
+     0.0,
+     0.0,
+     1.27
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S10",
+   "scene": "12",
+   "dur": 6,
+   "chars": [
+    "@shantanu"
+   ],
+   "beat": "setup",
+   "shot_type": "medium",
+   "panel": "first_hear_the_pledge",
+   "camera": "Medium, 50mm, locked, over the chief's shoulder edge",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "@shantanu answers carefully: he will hear the pledge first, then say whether he can grant it.",
+   "frame": "Medium of @shantanu left of centre, inside the centre band, facing right, the edge of the chief's shoulder soft at frame right; the king's hand rests on his bow.",
+   "motion": [
+    "0-6s: he speaks; a small turn of the hand on 'otherwise'."
+   ],
+   "sound": "River; a far boatman's call.",
+   "dialogue": [
+    {
+     "who": "@shantanu",
+     "line": "When I have heard of the pledge thou askest, I shall then say whether I would be able to grant it.",
+     "lang": "hi",
+     "lines": "12292-12294",
+     "on_screen": true
+    }
+   ],
+   "grade": "B",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "12292-12295",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "GNG",
+    "at": "left",
+    "stage": {
+     "@shantanu": "left"
+    },
+    "cam": [
+     -0.1,
+     -3.33,
+     1.24
+    ],
+    "target": [
+     -1.6,
+     0.0,
+     1.24
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S11",
+   "scene": "12",
+   "dur": 7,
+   "chars": [
+    "@fisher_chief",
+    "@satyavati"
+   ],
+   "beat": "twist",
+   "shot_type": "close_up",
+   "panel": "the_condition",
+   "camera": "Close-up, 85mm, locked",
+   "lens_mm": 85,
+   "camera_move": "locked",
+   "action": "@fisher_chief names it plainly: her son must be king after him, and no other.",
+   "frame": "Close-up of @fisher_chief facing frame left, steady shrewd eyes under heavy grey brows, river glare lines at the eyes; behind him, soft, @satyavati's boat drawn up at the landing.",
+   "motion": [
+    "0-7s: he says it without hurry and does not look away."
+   ],
+   "sound": "Drone drops to one low note; the river goes quiet under it.",
+   "dialogue": [
+    {
+     "who": "@fisher_chief",
+     "line": "O king, what I ask of thee is this: the son born of this maiden shall be installed by thee on thy throne, and none else shall thou make thy successor.",
+     "lang": "hi",
+     "lines": "12295-12297",
+     "on_screen": true
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "12295-12297",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "GNG",
+    "at": "right",
+    "stage": {
+     "@fisher_chief": "right",
+     "@satyavati": "background"
+    },
+    "cam": [
+     0.11,
+     -0.22,
+     1.5
+    ],
+    "target": [
+     1.15,
+     2.1,
+     1.5
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S12",
+   "scene": "12",
+   "dur": 6,
+   "chars": [
+    "@shantanu"
+   ],
+   "beat": "reaction",
+   "shot_type": "close_up",
+   "panel": "no_inclination",
+   "camera": "Close-up, 85mm, slow push-in",
+   "lens_mm": 85,
+   "camera_move": "slow_push",
+   "action": "@shantanu cannot give it; he says nothing, though the fire of desire burns in him.",
+   "frame": "Close-up of @shantanu facing frame right; the warm light on his face cools; his jaw sets.",
+   "motion": [
+    "0-4s: the push-in creeps; his eyes drop.",
+    "4-6s: he turns away toward frame left without a word."
+   ],
+   "sound": "The low note holds; a single sad flute phrase.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "12301-12303",
+    "verdict": "canon",
+    "note": "Ganguli gives no spoken refusal (12301-12303): he 'felt no inclination to grant such a boon'. Played silent."
+   },
+   "blockout": {
+    "set": "GNG",
+    "at": "left",
+    "stage": {
+     "@shantanu": "left"
+    },
+    "cam": [
+     -0.56,
+     -2.32,
+     1.5
+    ],
+    "target": [
+     -1.6,
+     0.0,
+     1.5
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S13",
+   "scene": "12",
+   "dur": 6,
+   "chars": [
+    "@shantanu"
+   ],
+   "beat": "transition",
+   "shot_type": "wide",
+   "panel": "the_road_home",
+   "camera": "Wide, 35mm, slow pull-out",
+   "lens_mm": 35,
+   "camera_move": "pull_out",
+   "action": "@shantanu drives his hunting chariot back toward Hastinapura, looking back once at the Yamuna.",
+   "frame": "Wide at dusk: @shantanu in his light two-horse hunting chariot on the river road, heading toward frame LEFT (home), his head turned back over his shoulder to the river at frame right where the small boat is a dot on the water. Horses with simple cloth and cord harness, no stirrups.",
+   "motion": [
+    "0-3s: he looks back.",
+    "3-6s: he faces forward; the chariot pulls away to frame left as the camera pulls out."
+   ],
+   "sound": "Wooden wheels on the road, hooves, the sad flute fades.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "12303-12305",
+    "verdict": "canon",
+    "note": "He returns 'thinking all the way of the fisherman's daughter' (12303-12304). Exits frame left so sc13 opens on him at frame LEFT."
+   },
+   "blockout": {
+    "set": "GNG",
+    "at": "left",
+    "stage": {
+     "@shantanu": "left"
+    },
+    "cam": [
+     -1.6,
+     -8.37,
+     2.01
+    ],
+    "target": [
+     -1.6,
+     0.0,
+     1.01
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  }
+ ]
+}

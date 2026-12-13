@@ -1,0 +1,785 @@
+{
+ "episode": "s1e02_the_river_and_the_vow_sc14",
+ "title": "The River and the Vow: The Terrible Vow (Scene 14)",
+ "runtime_s": 105,
+ "aspect": "16:9 with 2.39:1 letterbox; subject inside the 9:16 centre band for Shorts",
+ "source": "Ganguli, Adi Parva (mahabharat-research/source/B01-adi.txt) lines 12344-12406",
+ "location": "The court of the chief of the fishermen on the Yamuna bank: a raised reed-and-timber hall, nets and boats, the elder Kshatriya chiefs seated behind Devavrata; the open sky over the river.",
+ "status": "draft (claude, 2026-12-13); sai approves the scene list and grades",
+ "route_status": "proposed 2026-12-13; sai approves (decision A: AI only for establishing_wide, crowd, sky, water)",
+ "screen_direction": "Devavrata LEFT facing right with the elder chiefs behind him; the chief of the fishermen RIGHT facing left; Satyavati RIGHT behind her father. Devavrata moves to centre for the second vow (S11) and the naming (S14).",
+ "scenes": [
+  {
+   "id": "14",
+   "title": "The Terrible Vow",
+   "lines": "12344-12406",
+   "verdict": "canon",
+   "dur_s": 105,
+   "world_code": "GNG",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "anchors": [
+    "E02-14-01",
+    "E02-14-02",
+    "E02-14-03",
+    "E02-14-04",
+    "E02-14-05",
+    "E02-14-06"
+   ]
+  }
+ ],
+ "acts": [
+  {
+   "name": "I. The objection",
+   "from": "S01",
+   "to": "S05"
+  },
+  {
+   "name": "II. Two vows",
+   "from": "S06",
+   "to": "S11"
+  },
+  {
+   "name": "III. Bhishma",
+   "from": "S12",
+   "to": "S14"
+  }
+ ],
+ "shots": [
+  {
+   "id": "S01",
+   "scene": "14",
+   "dur": 7,
+   "chars": [
+    "@devavrata"
+   ],
+   "beat": "hook",
+   "shot_type": "crowd",
+   "panel": "arrival_at_fisher_court",
+   "camera": "Extreme wide, 24mm, slow push-in",
+   "lens_mm": 24,
+   "camera_move": "slow_push",
+   "action": "@devavrata arrives at the fisher chief's court with many Kshatriya chiefs of venerable age.",
+   "frame": "The fisher chief's raised reed-and-timber hall on the Yamuna bank, boats drawn up, nets drying, fisherfolk gathered at the edges; a line of chariots halted on the road; @devavrata small at the centre walking in from frame LEFT, grey-haired elder chiefs behind him.",
+   "motion": [
+    "0-7s: slow push-in as the procession reaches the hall steps."
+   ],
+   "sound": "Crowd murmur, horses shifting, river.",
+   "dialogue": [
+    {
+     "who": "@vyasa",
+     "line": "Then Devavrata, accompanied by many Kshatriya chiefs of venerable age, personally repaired to the chief of the fishermen.",
+     "lang": "hi",
+     "lines": "12344-12346",
+     "on_screen": false
+    }
+   ],
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Crowd and riverbank plate: image-to-video from our L_Ganga (Yamuna dressing) render with an instanced fisherfolk crowd. Devavrata and the elder chiefs are 3D, composited.",
+   "ref": "",
+   "canon": {
+    "lines": "12344-12346",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "GNG",
+    "at": "centre",
+    "stage": {
+     "@devavrata": "centre"
+    },
+    "cam": [
+     0.0,
+     -9.16,
+     3.88
+    ],
+    "target": [
+     0.0,
+     0.4,
+     1.01
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S02",
+   "scene": "14",
+   "dur": 6,
+   "chars": [
+    "@devavrata",
+    "@fisher_chief"
+   ],
+   "beat": "setup",
+   "shot_type": "wide",
+   "panel": "received_with_adorations",
+   "camera": "Wide, 35mm, locked",
+   "lens_mm": 35,
+   "camera_move": "locked",
+   "action": "@fisher_chief receives him with due honour and seats him in his court.",
+   "frame": "Wide inside the reed-and-timber hall: @fisher_chief at frame RIGHT, palms joined, bowing; @devavrata at frame LEFT lowering himself onto a seat of woven reed, the elder chiefs seated in a row behind him on the left.",
+   "motion": [
+    "0-3s: the chief bows and offers the seat.",
+    "3-6s: @devavrata sits; the chiefs settle."
+   ],
+   "sound": "Hall hush; reed creak; river outside.",
+   "dialogue": [],
+   "grade": "C",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "12346-12348",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "GNG",
+    "at": "two_shot",
+    "stage": {
+     "@devavrata": "left",
+     "@fisher_chief": "right"
+    },
+    "cam": [
+     0.0,
+     -8.37,
+     1.65
+    ],
+    "target": [
+     0.0,
+     0.0,
+     0.65
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S03",
+   "scene": "14",
+   "dur": 9,
+   "chars": [
+    "@fisher_chief",
+    "@devavrata"
+   ],
+   "beat": "setup",
+   "shot_type": "two_shot",
+   "panel": "the_chief_praises",
+   "camera": "Two-shot, 50mm, locked",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "@fisher_chief praises the prince and the match: even Indra would repent rejecting it.",
+   "frame": "Two-shot: @devavrata LEFT seated facing right, elder chiefs soft behind him; @fisher_chief RIGHT standing facing left, hands open, his cowrie-shell cord catching the light.",
+   "motion": [
+    "0-9s: the chief speaks warmly; @devavrata listens without moving."
+   ],
+   "sound": "Hall hush.",
+   "dialogue": [
+    {
+     "who": "@fisher_chief",
+     "line": "Thou art the first of all wielders of weapons and the only son of Santanu. If the bride's father was Indra himself, even then he would have to repent of rejecting such an exceedingly honourable and desirable proposal of marriage.",
+     "lang": "hi",
+     "lines": "12349-12353",
+     "on_screen": true
+    }
+   ],
+   "grade": "B",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "12349-12359",
+    "verdict": "canon",
+    "note": "Trimmed for time: Satyavati's birth-father's praise and the refusal of the sage Asita (12353-12359)."
+   },
+   "blockout": {
+    "set": "GNG",
+    "at": "two_shot",
+    "stage": {
+     "@devavrata": "left",
+     "@fisher_chief": "right"
+    },
+    "cam": [
+     0.0,
+     -5.83,
+     1.05
+    ],
+    "target": [
+     0.0,
+     0.0,
+     1.05
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S04",
+   "scene": "14",
+   "dur": 9,
+   "chars": [
+    "@devavrata",
+    "@fisher_chief"
+   ],
+   "beat": "twist",
+   "shot_type": "over_the_shoulder",
+   "panel": "the_one_objection",
+   "camera": "Over-the-shoulder, 50mm, slow push-in, from behind Devavrata",
+   "lens_mm": 50,
+   "camera_move": "slow_push",
+   "action": "@fisher_chief names his one objection: a rival in the co-wife's son, and that rival is Devavrata.",
+   "frame": "Over @devavrata's shoulder (frame LEFT, soft) to @fisher_chief at frame RIGHT, now grave, looking straight at the prince.",
+   "motion": [
+    "0-9s: the chief names the objection; the camera eases in on him."
+   ],
+   "sound": "The drone enters, low.",
+   "dialogue": [
+    {
+     "who": "@fisher_chief",
+     "line": "In the matter of the proposed marriage there is one great objection: a rival in the person of a co-wife's son. He hath no security, even if he be an Asura or a Gandharva, who hath a rival in thee.",
+     "lang": "hi",
+     "lines": "12360-12363",
+     "on_screen": true
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "12359-12365",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "GNG",
+    "at": "two_shot",
+    "stage": {
+     "@devavrata": "left",
+     "@fisher_chief": "right"
+    },
+    "cam": [
+     -2.05,
+     -0.9,
+     1.6
+    ],
+    "target": [
+     1.6,
+     0.0,
+     1.5
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S05",
+   "scene": "14",
+   "dur": 4,
+   "chars": [
+    "@satyavati"
+   ],
+   "beat": "reaction",
+   "shot_type": "medium",
+   "panel": "satyavati_in_shadow",
+   "camera": "Medium, 85mm, locked",
+   "lens_mm": 85,
+   "camera_move": "locked",
+   "action": "@satyavati, behind her father in the shadow of the hall, lifts her eyes to the prince.",
+   "frame": "Medium of @satyavati right of centre, inside the centre band, in the shadow of a reed screen behind the chief's seat, in her ferry-maiden cotton with the pearl on its cord, eyes lifting toward frame left.",
+   "motion": [
+    "0-4s: she raises her eyes; hold."
+   ],
+   "sound": "The drone holds.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "12359-12365",
+    "verdict": "added",
+    "note": "Ganguli does not say she is present at the court; we place her there, silent (episode scene direction)."
+   },
+   "blockout": {
+    "set": "GNG",
+    "at": "right",
+    "stage": {
+     "@satyavati": "right"
+    },
+    "cam": [
+     -0.95,
+     -5.66,
+     1.24
+    ],
+    "target": [
+     1.6,
+     0.0,
+     1.24
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S06",
+   "scene": "14",
+   "dur": 6,
+   "chars": [
+    "@devavrata"
+   ],
+   "beat": "setup",
+   "shot_type": "medium",
+   "panel": "devavrata_rises",
+   "camera": "Medium, 35mm, locked",
+   "lens_mm": 35,
+   "camera_move": "locked",
+   "action": "@devavrata rises from his seat and turns so the assembled chiefs can hear him.",
+   "frame": "Medium of @devavrata left of centre, inside the centre band, rising to his full height, facing right toward the chief, the elder chiefs seated soft behind him.",
+   "motion": [
+    "0-4s: he rises.",
+    "4-6s: he glances back once at the chiefs, then faces the fisher chief."
+   ],
+   "sound": "Seat creak, cloth; the drone rises a step.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "12369-12371",
+    "verdict": "canon",
+    "note": "'answered in the hearing of the assembled chiefs' (12371). Passport tell: he speaks to the whole court."
+   },
+   "blockout": {
+    "set": "GNG",
+    "at": "left",
+    "stage": {
+     "@devavrata": "left"
+    },
+    "cam": [
+     -0.55,
+     -2.33,
+     0.8
+    ],
+    "target": [
+     -1.6,
+     0.0,
+     0.8
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S07",
+   "scene": "14",
+   "dur": 10,
+   "chars": [
+    "@devavrata"
+   ],
+   "beat": "payoff",
+   "shot_type": "close_up",
+   "panel": "first_vow",
+   "camera": "Close-up, 85mm, slow push-in",
+   "lens_mm": 85,
+   "camera_move": "slow_push",
+   "action": "The first vow: the son born of this maiden shall be king.",
+   "frame": "Close-up of @devavrata facing frame right, river light on one side of his face, the elder chiefs blurred behind; clean jaw, steady eyes.",
+   "motion": [
+    "0-10s: he speaks, steady; slow push-in; one drum beat on 'king'."
+   ],
+   "sound": "Drone rises; one drum beat on 'king'.",
+   "dialogue": [
+    {
+     "who": "@devavrata",
+     "line": "O foremost of truthful men, listen to the vow I utter! The man has not been or will not be born, who will have the courage to take such a vow!",
+     "lang": "hi",
+     "lines": "12371-12373",
+     "on_screen": true
+    },
+    {
+     "who": "@devavrata",
+     "line": "The son that may be born of this maiden shall be our king.",
+     "lang": "hi",
+     "lines": "12374-12375",
+     "on_screen": true
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "12369-12375",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "GNG",
+    "at": "left",
+    "stage": {
+     "@devavrata": "left"
+    },
+    "cam": [
+     -0.56,
+     -2.32,
+     1.5
+    ],
+    "target": [
+     -1.6,
+     0.0,
+     1.5
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S08",
+   "scene": "14",
+   "dur": 4,
+   "chars": [],
+   "beat": "reaction",
+   "shot_type": "wide",
+   "panel": "the_elders_look",
+   "camera": "Wide, 35mm, locked",
+   "lens_mm": 35,
+   "camera_move": "locked",
+   "action": "The elder Kshatriya chiefs turn to one another.",
+   "frame": "Wide on the row of seated grey-haired chiefs at frame LEFT of the hall, in white and muted cotton; heads turn to one another in silence. Five or six figures only, not a crowd.",
+   "motion": [
+    "0-4s: two of them exchange a look; one lowers his eyes."
+   ],
+   "sound": "Silence after the drum.",
+   "dialogue": [],
+   "grade": "C",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "12371-12375",
+    "verdict": "dramatised",
+    "note": "Their reaction is ours; Ganguli says only that they heard (12371)."
+   },
+   "blockout": {
+    "set": "GNG",
+    "at": "left",
+    "stage": {},
+    "cam": [
+     -1.6,
+     -8.37,
+     2.0
+    ],
+    "target": [
+     -1.6,
+     0.0,
+     1.0
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S09",
+   "scene": "14",
+   "dur": 9,
+   "chars": [
+    "@fisher_chief"
+   ],
+   "beat": "twist",
+   "shot_type": "close_up",
+   "panel": "what_of_your_children",
+   "camera": "Close-up, 85mm, locked",
+   "lens_mm": 85,
+   "camera_move": "locked",
+   "action": "@fisher_chief is not yet satisfied: he trusts the promise, but doubts the children the prince may beget.",
+   "frame": "Close-up of @fisher_chief facing frame left, respectful but unbending; a small apologetic opening of the hands at the bottom of frame.",
+   "motion": [
+    "0-9s: he speaks; on 'children' he opens his hands."
+   ],
+   "sound": "Hall hush; river outside.",
+   "dialogue": [
+    {
+     "who": "@fisher_chief",
+     "line": "The promise thou hast given in the presence of these chiefs hath, indeed, been worthy of thee. I have not the least doubt of its ever being violated by thee. But I have my doubts in respect of the children thou mayst beget.",
+     "lang": "hi",
+     "lines": "12383-12387",
+     "on_screen": true
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "12375-12387",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "GNG",
+    "at": "right",
+    "stage": {
+     "@fisher_chief": "right"
+    },
+    "cam": [
+     0.56,
+     -2.32,
+     1.5
+    ],
+    "target": [
+     1.6,
+     0.0,
+     1.5
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S10",
+   "scene": "14",
+   "dur": 5,
+   "chars": [
+    "@devavrata"
+   ],
+   "beat": "reaction",
+   "shot_type": "extreme_close_up",
+   "panel": "the_second_choice",
+   "camera": "Extreme close-up, 100mm, locked",
+   "lens_mm": 100,
+   "camera_move": "locked",
+   "action": "@devavrata understands, and decides at once.",
+   "frame": "Extreme close-up of @devavrata's eyes and straight brows, facing frame right; river light flickers across them.",
+   "motion": [
+    "0-3s: his eyes hold on the chief.",
+    "3-5s: he lifts his gaze to the assembled kings."
+   ],
+   "sound": "The drone thins to one held note.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "12391-12393",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "GNG",
+    "at": "left",
+    "stage": {
+     "@devavrata": "left"
+    },
+    "cam": [
+     -1.0,
+     -1.33,
+     1.55
+    ],
+    "target": [
+     -1.6,
+     0.0,
+     1.55
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S11",
+   "scene": "14",
+   "dur": 12,
+   "chars": [
+    "@devavrata"
+   ],
+   "beat": "payoff",
+   "shot_type": "medium",
+   "panel": "second_vow",
+   "camera": "Locked symmetrical medium, 35mm; 2-frame white-gold flash at the end",
+   "lens_mm": 35,
+   "camera_move": "locked",
+   "action": "The second vow, before the kings: from this day, brahmacharya for life.",
+   "frame": "Locked symmetrical frame: @devavrata standing at centre, one palm raised to the assembled kings, the chiefs frozen to either side, the river bright through the open hall behind him. On the last word a 2-frame white-gold flash card.",
+   "motion": [
+    "0-10s: he speaks the vow to the kings, steady, not loud.",
+    "10-10.1s: 2-frame white-gold flash (2D FX).",
+    "10.1-12s: total silence; nobody moves."
+   ],
+   "sound": "Drone cuts to silence before the last word; silence after.",
+   "dialogue": [
+    {
+     "who": "@devavrata",
+     "line": "Ye kings, I have already relinquished my right to the throne; I shall now settle the matter of my children.",
+     "lang": "hi",
+     "lines": "12394-12396",
+     "on_screen": true
+    },
+    {
+     "who": "@devavrata",
+     "line": "O fisherman, from this day I adopt the vow of Brahmacharya. If I die sonless, I shall yet attain to regions of perennial bliss in heaven!",
+     "lang": "hi",
+     "lines": "12396-12398",
+     "on_screen": true
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "12391-12398",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "GNG",
+    "at": "centre",
+    "stage": {
+     "@devavrata": "centre"
+    },
+    "cam": [
+     0.0,
+     -2.16,
+     1.24
+    ],
+    "target": [
+     0.0,
+     0.4,
+     1.24
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S12",
+   "scene": "14",
+   "dur": 5,
+   "chars": [
+    "@fisher_chief"
+   ],
+   "beat": "reaction",
+   "shot_type": "close_up",
+   "panel": "i_bestow_my_daughter",
+   "camera": "Close-up, 85mm, locked",
+   "lens_mm": 85,
+   "camera_move": "locked",
+   "action": "The fisher chief, his hair standing on end with joy, gives his daughter.",
+   "frame": "Close-up of @fisher_chief facing frame left, eyes wide, the grey hairs on his forearms lifting as he raises both hands.",
+   "motion": [
+    "0-2s: he stares.",
+    "2-5s: he raises both hands and speaks."
+   ],
+   "sound": "One breath, then his voice in the silence.",
+   "dialogue": [
+    {
+     "who": "@fisher_chief",
+     "line": "I bestow my daughter!",
+     "lang": "hi",
+     "lines": "12403-12404",
+     "on_screen": true
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "12402-12404",
+    "verdict": "canon",
+    "note": "'the hair on the fisherman's body stood on end from glee' (12402-12403)."
+   },
+   "blockout": {
+    "set": "GNG",
+    "at": "right",
+    "stage": {
+     "@fisher_chief": "right"
+    },
+    "cam": [
+     0.56,
+     -2.32,
+     1.5
+    ],
+    "target": [
+     1.6,
+     0.0,
+     1.5
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S13",
+   "scene": "14",
+   "dur": 10,
+   "chars": [],
+   "beat": "payoff",
+   "shot_type": "sky",
+   "panel": "flowers_from_the_firmament",
+   "camera": "Wide, 24mm, slow crane up from the hall roof to the sky",
+   "lens_mm": 24,
+   "camera_move": "crane_up",
+   "action": "The Apsaras, the gods and the Rishis rain flowers from the firmament.",
+   "frame": "From the reed roof of the hall, crane up into a sky of cream and gold over the Yamuna; faint celestial figures in the clouds scatter flowers that fall in a slow rain past camera. No storm, no lightning.",
+   "motion": [
+    "0-6s: crane up past the roof; the first flowers fall past camera.",
+    "6-10s: the sky fills with falling flowers."
+   ],
+   "sound": "Rushing wind, choir swell, conches from the sky.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "12404-12406",
+    "verdict": "canon",
+    "note": "Route 3d (divine figures), though shot_type is sky; the cloud plate could go ai later with the figures and flowers 3D on top."
+   },
+   "blockout": {
+    "set": "GNG",
+    "at": "sky",
+    "stage": {},
+    "cam": [
+     0.0,
+     -6.0,
+     1.6
+    ],
+    "target": [
+     0.0,
+     9.0,
+     5.5
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S14",
+   "scene": "14",
+   "dur": 9,
+   "chars": [
+    "@devavrata"
+   ],
+   "beat": "payoff",
+   "shot_type": "medium",
+   "panel": "this_one_is_bhishma",
+   "camera": "Medium, 50mm, slow push-in",
+   "lens_mm": 50,
+   "camera_move": "slow_push",
+   "action": "Flowers fall on @devavrata's head; the gods cry: this one is Bhishma.",
+   "frame": "Medium of @devavrata standing at centre with his face lifted, white flowers settling on his high knot and white uttariya; the hall and the frozen chiefs soft around him.",
+   "motion": [
+    "0-5s: flowers fall onto his head and shoulders; he does not move.",
+    "5-9s: push-in on his face, calm, as the name is spoken."
+   ],
+   "sound": "The choir holds; the VO in the silence after it.",
+   "dialogue": [
+    {
+     "who": "@vyasa",
+     "line": "And the gods exclaimed: This one is Bhishma, the terrible.",
+     "lang": "hi",
+     "lines": "12404-12406",
+     "on_screen": false
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "12404-12406",
+    "verdict": "canon",
+    "note": "The model stays `@devavrata`; the name 'Bhishma' arrives in the VO and subtitle (episode convention)."
+   },
+   "blockout": {
+    "set": "GNG",
+    "at": "centre",
+    "stage": {
+     "@devavrata": "centre"
+    },
+    "cam": [
+     0.0,
+     -3.25,
+     1.24
+    ],
+    "target": [
+     0.0,
+     0.4,
+     1.24
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  }
+ ]
+}

@@ -1,0 +1,687 @@
+{
+ "episode": "s1e02_the_river_and_the_vow_sc05",
+ "title": "The River and the Vow: The Hunter by the Ganges (Scene 05)",
+ "runtime_s": 80,
+ "aspect": "16:9 with 2.39:1 letterbox; subject inside the 9:16 centre band for Shorts",
+ "source": "Ganguli, Adi Parva (mahabharat-research/source/B01-adi.txt) lines 11943-11961",
+ "location": "Ganga riverbank by a royal forest: white sand, kasha grass in silver bloom, a great banyan with roots in the water, the deep pool. Late afternoon gold. No shrine on the bank.",
+ "status": "draft (claude, 2026-12-13); sai approves the scene list and grades",
+ "route_status": "proposed 2026-12-13; sai approves (decision A: AI only for establishing_wide, crowd, sky, water)",
+ "screen_direction": "Santanu LEFT facing right (forest side); the maiden RIGHT facing left with the river behind her.",
+ "scenes": [
+  {
+   "id": "05",
+   "title": "The Hunter by the Ganges",
+   "lines": "11943-11961",
+   "verdict": "canon",
+   "dur_s": 80,
+   "world_code": "GNG",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "anchors": [
+    "E02-05-01",
+    "E02-05-02",
+    "E02-05-03",
+    "E02-05-04",
+    "E02-05-05"
+   ]
+  }
+ ],
+ "acts": [
+  {
+   "name": "I. The bank",
+   "from": "S01",
+   "to": "S04"
+  },
+  {
+   "name": "II. The gaze",
+   "from": "S05",
+   "to": "S11"
+  },
+  {
+   "name": "III. The ask",
+   "from": "S12",
+   "to": "S13"
+  }
+ ],
+ "shots": [
+  {
+   "id": "S01",
+   "scene": "05",
+   "dur": 7,
+   "chars": [],
+   "beat": "hook",
+   "shot_type": "water",
+   "panel": "ganga_bank_wide",
+   "camera": "Extreme wide, 24mm, slow push-in over the water",
+   "lens_mm": 24,
+   "camera_move": "slow_push",
+   "action": "The Ganga at the edge of the royal forest, late afternoon.",
+   "frame": "Broad jade-green river at late afternoon, mist on the water, white sand banks with kasha grass in silver bloom, a great banyan at frame centre whose roots reach the water. Cranes cross. No figures.",
+   "motion": [
+    "0-7s: slow push-in over the water toward the banyan; mist drifts left to right."
+   ],
+   "sound": "River, cranes, wind in the grass.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "ai",
+   "route_note": "River and bank plate (water): image-to-video from our Unreal L_Ganga render (depth + first frame). The banyan hero tree is 3D and composited.",
+   "ref": "",
+   "canon": {
+    "lines": "11946-11948",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "GNG",
+    "at": "water",
+    "stage": {},
+    "cam": [
+     0.8,
+     -11.73,
+     2.57
+    ],
+    "target": [
+     0.8,
+     4.2,
+     -0.3
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S02",
+   "scene": "05",
+   "dur": 6,
+   "chars": [
+    "@shantanu"
+   ],
+   "beat": "setup",
+   "shot_type": "wide",
+   "panel": "hunter_on_the_bank",
+   "camera": "Wide, 35mm, slow track right",
+   "lens_mm": 35,
+   "camera_move": "track",
+   "action": "@shantanu walks the bank on foot, bow in hand, tracking a deer.",
+   "frame": "Wide: @shantanu at frame centre-left walking LEFT to RIGHT along the white sand among the banyan roots, bow in his left hand, eyes on the ground; his chariot small on the road above in the background.",
+   "motion": [
+    "0-6s: he walks; the camera tracks with him."
+   ],
+   "sound": "Wet sand footsteps; river close.",
+   "dialogue": [
+    {
+     "who": "@vyasa",
+     "line": "And one day, as he was wandering along the bank of the Ganges, he came upon a region frequented by Siddhas and Charanas.",
+     "lang": "hi",
+     "lines": "11946-11948",
+     "on_screen": false
+    }
+   ],
+   "grade": "B",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "11946-11948",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "GNG",
+    "at": "left",
+    "stage": {
+     "@shantanu": "left"
+    },
+    "cam": [
+     -1.6,
+     -8.37,
+     2.01
+    ],
+    "target": [
+     -1.6,
+     0.0,
+     1.01
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S03",
+   "scene": "05",
+   "dur": 5,
+   "chars": [],
+   "beat": "setup",
+   "shot_type": "insert",
+   "panel": "tracks_run_out",
+   "camera": "Insert, 50mm, locked, low on the sand",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "The deer's tracks run out at the water's edge; mist drifts across them.",
+   "frame": "Low insert at sand level: small hoofprints at frame centre lead into the shallows and end; a band of mist slides across the water behind them, lit gold.",
+   "motion": [
+    "0-5s: water laps into the last print; mist passes."
+   ],
+   "sound": "Lapping water; the wind drops.",
+   "dialogue": [],
+   "grade": "C",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "11946-11948",
+    "verdict": "added",
+    "note": "The lost deer is our bridge from the hunt to the meeting; Ganguli says only that he was wandering the bank."
+   },
+   "blockout": {
+    "set": "GNG",
+    "at": "ground",
+    "stage": {},
+    "cam": [
+     0.0,
+     -1.76,
+     0.59
+    ],
+    "target": [
+     0.0,
+     -0.6,
+     0.08
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S04",
+   "scene": "05",
+   "dur": 6,
+   "chars": [
+    "@shantanu"
+   ],
+   "beat": "accident",
+   "shot_type": "medium",
+   "panel": "shantanu_sees",
+   "camera": "Medium, 50mm, slow push-in",
+   "lens_mm": 50,
+   "camera_move": "slow_push",
+   "action": "@shantanu looks up from the tracks and stops: someone stands at the water.",
+   "frame": "Medium of @shantanu at frame centre-left among the banyan roots, facing RIGHT toward the river; light off the water flickers on his face.",
+   "motion": [
+    "0-3s: he looks up.",
+    "3-6s: he stops dead; his breath catches."
+   ],
+   "sound": "His footsteps stop; the river alone.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "11948",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "GNG",
+    "at": "left",
+    "stage": {
+     "@shantanu": "left"
+    },
+    "cam": [
+     -0.1,
+     -3.33,
+     1.24
+    ],
+    "target": [
+     -1.6,
+     0.0,
+     1.24
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S05",
+   "scene": "05",
+   "dur": 7,
+   "chars": [
+    "@ganga"
+   ],
+   "beat": "twist",
+   "shot_type": "close_up",
+   "panel": "ganga_on_the_bank",
+   "camera": "Close-up, 85mm, locked",
+   "lens_mm": 85,
+   "camera_move": "locked",
+   "action": "@ganga stands at the water in human form, a maiden of blazing beauty; she turns her head toward him.",
+   "frame": "Close-up of @ganga at frame centre-right, the river behind her: draped sari of fine translucent white silk woven with pale aquamarine threads, pearl and gold ornaments, long loose black hair threaded with pearls. She turns her head toward frame LEFT.",
+   "motion": [
+    "0-7s: she turns slowly; mist passes between; a faint smile."
+   ],
+   "sound": "One sustained harmonic note over the river.",
+   "dialogue": [
+    {
+     "who": "@vyasa",
+     "line": "There he saw a lovely maiden of blazing beauty and like unto another Sri herself, decked with celestial ornaments.",
+     "lang": "hi",
+     "lines": "11948-11950",
+     "on_screen": false
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "11948-11950",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "GNG",
+    "at": "right",
+    "stage": {
+     "@ganga": "right"
+    },
+    "cam": [
+     0.56,
+     -2.32,
+     1.5
+    ],
+    "target": [
+     1.6,
+     0.0,
+     1.5
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S06",
+   "scene": "05",
+   "dur": 5,
+   "chars": [
+    "@ganga"
+   ],
+   "beat": "setup",
+   "shot_type": "extreme_close_up",
+   "panel": "lotus_filament_silk",
+   "camera": "Extreme close-up, 100mm, locked",
+   "lens_mm": 100,
+   "camera_move": "locked",
+   "action": "The aquamarine threads of her garment catch the light like lotus filaments.",
+   "frame": "Extreme close-up of the edge of @ganga's veil-scarf at frame centre: fine translucent white silk with pale aquamarine threads glinting gold in the low sun, a string of river pearls from her hair crossing it.",
+   "motion": [
+    "0-5s: the wind lifts the silk a little; the threads glint in sequence."
+   ],
+   "sound": "Soft silk; the harmonic note holds.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "11949-11951",
+    "verdict": "canon",
+    "note": "'attired in garments of fine texture that resembled in splendour the filaments of the lotus' (11950-11951)."
+   },
+   "blockout": {
+    "set": "GNG",
+    "at": "right",
+    "stage": {
+     "@ganga": "right"
+    },
+    "cam": [
+     -2.07,
+     -8.17,
+     1.0
+    ],
+    "target": [
+     1.6,
+     0.0,
+     1.0
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S07",
+   "scene": "05",
+   "dur": 5,
+   "chars": [
+    "@shantanu"
+   ],
+   "beat": "reaction",
+   "shot_type": "close_up",
+   "panel": "his_raptures",
+   "camera": "Close-up, 85mm, locked",
+   "lens_mm": 85,
+   "camera_move": "locked",
+   "action": "@shantanu stares, astonished; a shiver runs through him.",
+   "frame": "Close-up of @shantanu facing RIGHT, gold sun on one side of his face and cool river light on the other, eyes wide; the fine hairs on his forearm stand up in the backlight at the frame edge.",
+   "motion": [
+    "0-5s: his eyes widen; a shiver passes over his shoulders."
+   ],
+   "sound": "His breath; the river.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "11951-11953",
+    "verdict": "canon",
+    "note": "'became surprised, and his raptures produced instant horripilation' (11952-11953)."
+   },
+   "blockout": {
+    "set": "GNG",
+    "at": "left",
+    "stage": {
+     "@shantanu": "left"
+    },
+    "cam": [
+     -0.56,
+     -2.32,
+     1.5
+    ],
+    "target": [
+     -1.6,
+     0.0,
+     1.5
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S08",
+   "scene": "05",
+   "dur": 5,
+   "chars": [
+    "@shantanu"
+   ],
+   "beat": "reaction",
+   "shot_type": "insert",
+   "panel": "the_bow_lowers",
+   "camera": "Insert, 85mm, locked",
+   "lens_mm": 85,
+   "camera_move": "locked",
+   "action": "His hand loosens on the hunting bow; its tip sinks to the sand.",
+   "frame": "Insert at frame centre: @shantanu's left hand on the horn-and-dark-wood recurved bow, leather bracer on his forearm; the bow tip lowers until it touches the white sand.",
+   "motion": [
+    "0-5s: the bow lowers slowly and touches the sand."
+   ],
+   "sound": "A soft wood knock on sand.",
+   "dialogue": [],
+   "grade": "C",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "11952-11954",
+    "verdict": "dramatised",
+    "note": "The lowered bow is our image of the hunter forgetting the hunt."
+   },
+   "blockout": {
+    "set": "GNG",
+    "at": "left",
+    "stage": {
+     "@shantanu": "left"
+    },
+    "cam": [
+     -1.6,
+     -1.98,
+     1.0
+    ],
+    "target": [
+     -1.6,
+     0.0,
+     1.0
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S09",
+   "scene": "05",
+   "dur": 7,
+   "chars": [
+    "@shantanu",
+    "@ganga"
+   ],
+   "beat": "reaction",
+   "shot_type": "two_shot",
+   "panel": "the_gaze",
+   "camera": "Two-shot profile, 50mm, locked",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "They gaze and gaze; neither can look away.",
+   "frame": "Profile two-shot across the sand, both faces inside the centre band: @shantanu LEFT facing right, @ganga RIGHT facing left, the banyan roots framing them like pillars, the river behind her.",
+   "motion": [
+    "0-7s: both hold the look; wind moves her veil and the kasha grass."
+   ],
+   "sound": "No music: only wind and water.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "11953-11954",
+    "verdict": "canon",
+    "note": "'With steadfast gaze he seemed to be drinking her charms, but repeated draughts failed to quench his thirst' (11953-11954)."
+   },
+   "blockout": {
+    "set": "GNG",
+    "at": "two_shot",
+    "stage": {
+     "@shantanu": "left",
+     "@ganga": "right"
+    },
+    "cam": [
+     0.0,
+     -5.83,
+     1.27
+    ],
+    "target": [
+     0.0,
+     0.0,
+     1.27
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S10",
+   "scene": "05",
+   "dur": 6,
+   "chars": [
+    "@ganga"
+   ],
+   "beat": "reaction",
+   "shot_type": "close_up",
+   "panel": "she_is_moved",
+   "camera": "Close-up, 85mm, slow push-in",
+   "lens_mm": 85,
+   "camera_move": "slow_push",
+   "action": "@ganga is moved herself; she gazes and gazes at him.",
+   "frame": "Close-up of @ganga facing LEFT, the faint private smile deepening, her eyes held on him; the water-light moves on the river behind her, never on her skin.",
+   "motion": [
+    "0-6s: her smile deepens; she does not look away."
+   ],
+   "sound": "The harmonic note returns, softer.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "11954-11957",
+    "verdict": "canon",
+    "note": "'was moved herself and experienced an affection for him. She gazed and gazed and longed to gaze on him evermore' (11955-11957)."
+   },
+   "blockout": {
+    "set": "GNG",
+    "at": "right",
+    "stage": {
+     "@ganga": "right"
+    },
+    "cam": [
+     0.56,
+     -2.32,
+     1.5
+    ],
+    "target": [
+     1.6,
+     0.0,
+     1.5
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S11",
+   "scene": "05",
+   "dur": 4,
+   "chars": [
+    "@shantanu",
+    "@ganga"
+   ],
+   "beat": "setup",
+   "shot_type": "wide",
+   "panel": "he_steps_forward",
+   "camera": "Wide, 35mm, locked",
+   "lens_mm": 35,
+   "camera_move": "locked",
+   "action": "@shantanu leaves his bow against a banyan root and walks across the sand toward her.",
+   "frame": "Wide: @shantanu walking LEFT to RIGHT across the white sand toward @ganga, who stands RIGHT at the water's edge facing left; his bow leans on a root behind him.",
+   "motion": [
+    "0-4s: he crosses half the distance and stops at a respectful space."
+   ],
+   "sound": "Footsteps in sand; wind.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "11957",
+    "verdict": "dramatised",
+    "note": "Ganguli: he 'moving about in great agitation' (11955); the walk is our staging."
+   },
+   "blockout": {
+    "set": "GNG",
+    "at": "two_shot",
+    "stage": {
+     "@shantanu": "left",
+     "@ganga": "right"
+    },
+    "cam": [
+     0.0,
+     -8.37,
+     2.01
+    ],
+    "target": [
+     0.0,
+     0.0,
+     1.01
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S12",
+   "scene": "05",
+   "dur": 9,
+   "chars": [
+    "@shantanu"
+   ],
+   "beat": "twist",
+   "shot_type": "close_up",
+   "panel": "shantanu_asks",
+   "camera": "Close-up, 85mm, slow push-in",
+   "lens_mm": 85,
+   "camera_move": "slow_push",
+   "action": "@shantanu asks her, whoever she may be, goddess, Danava, Gandharva, Apsara, Yaksha or Naga.",
+   "frame": "Close-up of @shantanu facing RIGHT, gold sun on one side of his face, cool river light on the other; he speaks softly and in a rush.",
+   "motion": [
+    "0-9s: he speaks; the camera pushes in slowly."
+   ],
+   "sound": "The drone low under his line.",
+   "dialogue": [
+    {
+     "who": "@shantanu",
+     "line": "O slender-waisted one, be thou a goddess or the daughter of a Danava, be thou of the race of the Gandharvas, or Apsaras, be thou of the Yakshas or the Nagas,",
+     "lang": "hi",
+     "lines": "11958-11960",
+     "on_screen": true
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "11957-11960",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "GNG",
+    "at": "left",
+    "stage": {
+     "@shantanu": "left"
+    },
+    "cam": [
+     -0.56,
+     -2.32,
+     1.5
+    ],
+    "target": [
+     -1.6,
+     0.0,
+     1.5
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S13",
+   "scene": "05",
+   "dur": 8,
+   "chars": [
+    "@shantanu",
+    "@ganga"
+   ],
+   "beat": "payoff",
+   "shot_type": "over_the_shoulder",
+   "panel": "be_my_wife",
+   "camera": "Over Santanu's shoulder onto Ganga, 50mm, locked",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "@shantanu finishes: he asks her to be his wife; @ganga holds his look and does not yet answer.",
+   "frame": "Over the shoulder of @shantanu (soft, frame left, the plum uttariya and the plum cloth band he hunts in) onto @ganga at frame centre-right facing left, the river behind her turning gold.",
+   "motion": [
+    "0-6s: his line ends.",
+    "6-8s: she holds his look in silence; hold to the last frame."
+   ],
+   "sound": "The drone fades to the river alone.",
+   "dialogue": [
+    {
+     "who": "@shantanu",
+     "line": "or be thou of human origin, O thou of celestial beauty, I solicit thee to be my wife!",
+     "lang": "hi",
+     "lines": "11960-11961",
+     "on_screen": true
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "11960-11961",
+    "verdict": "canon",
+    "note": "Her answer opens sc06 (11973)."
+   },
+   "blockout": {
+    "set": "GNG",
+    "at": "right",
+    "stage": {
+     "@shantanu": "left",
+     "@ganga": "right"
+    },
+    "cam": [
+     -2.05,
+     -0.9,
+     1.6
+    ],
+    "target": [
+     1.6,
+     0.0,
+     1.5
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  }
+ ]
+}

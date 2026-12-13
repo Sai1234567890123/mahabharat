@@ -1,0 +1,869 @@
+{
+ "episode": "s1e04_born_of_gods_sc11",
+ "title": "Born of Gods: The Mass of Flesh (Scene 11)",
+ "runtime_s": 95,
+ "aspect": "16:9 with 2.39:1 letterbox; subject inside the 9:16 centre band for Shorts",
+ "source": "Ganguli, Adi Parva (mahabharat-research/source/B01-adi.txt) lines 13618-13653, 13732-13758",
+ "location": "Gandhari's inner apartments in the Hastinapura palace: sandstone and timber, carved screens, oil lamps, cotton hangings; then a concealed lamplit store room below, low and plain, with rows of sealed clay pots. No stone idols, no paper.",
+ "status": "draft (claude, 2026-12-13); sai approves the scene list and grades",
+ "route_status": "proposed 2026-12-13; sai approves (decision A: AI only for establishing_wide, crowd, sky, water)",
+ "screen_direction": "Vyasa LEFT facing right; Gandhari RIGHT facing left. Vyasa enters from the doorway on frame left in S08 and leaves up the steps on frame left in S16.",
+ "scenes": [
+  {
+   "id": "11",
+   "title": "The Mass of Flesh",
+   "lines": "13618-13653; 13732-13758",
+   "verdict": "dramatised",
+   "dur_s": 95,
+   "world_code": "HST",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "anchors": [
+    "E04-11-01",
+    "E04-11-02",
+    "E04-11-03",
+    "E04-11-04",
+    "E04-11-05"
+   ]
+  }
+ ],
+ "acts": [
+  {
+   "name": "I. The boon",
+   "from": "S01",
+   "to": "S04"
+  },
+  {
+   "name": "II. The blow",
+   "from": "S05",
+   "to": "S10"
+  },
+  {
+   "name": "III. A hundred and one",
+   "from": "S11",
+   "to": "S16"
+  }
+ ],
+ "shots": [
+  {
+   "id": "S01",
+   "scene": "11",
+   "dur": 5,
+   "chars": [
+    "@vyasa"
+   ],
+   "beat": "hook",
+   "shot_type": "establishing_wide",
+   "panel": "the_sage_at_the_gate",
+   "camera": "Extreme wide, 24mm, slow crane down from the palace roofs to the inner court",
+   "lens_mm": 24,
+   "camera_move": "crane_down",
+   "action": "@vyasa, dusty from the road and worn with hunger, comes to Gandhari's door in the Hastinapura palace.",
+   "frame": "Morning over the white sandstone and timber palace of Hastinapura; banners still; in the inner court at frame centre, small, @vyasa walks toward a carved doorway, staff in hand, dust on his ochre cloth.",
+   "motion": [
+    "0-3s: crane down past the roof line.",
+    "3-5s: settle on the small figure at the doorway."
+   ],
+   "sound": "Morning birds, far city murmur, a staff on stone.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Palace and sky plate only, image-to-video from our UE L_Hastinapur render; Vyasa is a small 3D figure composited on top.",
+   "ref": "",
+   "canon": {
+    "lines": "13618-13620",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "HST",
+    "at": "gate",
+    "stage": {
+     "@vyasa": "centre"
+    },
+    "cam": [
+     0.0,
+     -18.72,
+     6.36
+    ],
+    "target": [
+     0.0,
+     0.4,
+     1.01
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S02",
+   "scene": "11",
+   "dur": 6,
+   "chars": [
+    "@vyasa",
+    "@gandhari"
+   ],
+   "beat": "setup",
+   "shot_type": "two_shot",
+   "panel": "gandhari_serves_the_sage",
+   "camera": "Two-shot, 50mm, locked, Vyasa left, Gandhari right",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "Blindfolded, @gandhari sets food and water before the seated @vyasa by touch, without a fumble.",
+   "frame": "@vyasa seated cross-legged on a kusa mat at frame left; @gandhari kneeling at frame right in her maroon-black silk blindfold, placing a leaf plate and a copper water cup before him; both inside the centre band.",
+   "motion": [
+    "0-3s: her hands find the mat edge and set the plate down.",
+    "3-6s: she sets the cup beside it; he lifts it and drinks."
+   ],
+   "sound": "Palace room tone; a copper cup set down; water poured.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "13618-13620",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "HST",
+    "at": "two_shot",
+    "stage": {
+     "@vyasa": "left",
+     "@gandhari": "right"
+    },
+    "cam": [
+     0.0,
+     -5.83,
+     0.87
+    ],
+    "target": [
+     0.0,
+     0.0,
+     0.87
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S03",
+   "scene": "11",
+   "dur": 6,
+   "chars": [
+    "@vyasa",
+    "@gandhari"
+   ],
+   "beat": "setup",
+   "shot_type": "close_up",
+   "panel": "a_century_of_sons",
+   "camera": "Close-up, 85mm, locked",
+   "lens_mm": 85,
+   "camera_move": "locked",
+   "action": "Gratified, @vyasa raises his hand and grants her the boon she asks: a hundred sons.",
+   "frame": "Close-up of @vyasa in three-quarter view facing frame right, his right palm raised in blessing, warm lamplight on his face, @gandhari's shoulder soft in the right edge of frame.",
+   "motion": [
+    "0-2s: he sets down the cup.",
+    "2-6s: he raises his palm and speaks."
+   ],
+   "sound": "Room tone; a low drone begins under his voice.",
+   "dialogue": [
+    {
+     "who": "@vyasa",
+     "line": "Thou shalt have a century of sons, each equal unto thy lord.",
+     "lang": "hi",
+     "lines": "13620-13622",
+     "on_screen": true
+    }
+   ],
+   "grade": "B",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "13620-13622",
+    "verdict": "dramatised",
+    "note": "Ganguli narrates the boon (13620-13622); we give it to Vyasa as speech, as in sound_cues.md."
+   },
+   "blockout": {
+    "set": "HST",
+    "at": "left",
+    "stage": {
+     "@vyasa": "left",
+     "@gandhari": "background"
+    },
+    "cam": [
+     -0.11,
+     -0.22,
+     1.5
+    ],
+    "target": [
+     -1.15,
+     2.1,
+     1.5
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S04",
+   "scene": "11",
+   "dur": 5,
+   "chars": [
+    "@gandhari"
+   ],
+   "beat": "transition",
+   "shot_type": "medium",
+   "panel": "two_long_years",
+   "camera": "Medium, 50mm, slow push-in, locked time-lapse of the light",
+   "lens_mm": 50,
+   "camera_move": "slow_push",
+   "action": "@gandhari waits through two long years, heavy with a burden that is not delivered.",
+   "frame": "Medium of @gandhari seated at a carved window at frame right, facing left, one hand resting on the folds of her sari at her waist, a lamp beside her; the window light swings from day to night and back.",
+   "motion": [
+    "0-5s: the light through the screen sweeps day, night, day, night; she does not move; camera eases in."
+   ],
+   "sound": "Seasons in the window: rain, birds, crickets; the drone holds.",
+   "dialogue": [],
+   "grade": "C",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "13622-13624",
+    "verdict": "canon",
+    "note": "Pregnancy shown only by her stillness and a hand on the sari folds; no body shape emphasis (design)."
+   },
+   "blockout": {
+    "set": "HST",
+    "at": "right",
+    "stage": {
+     "@gandhari": "right"
+    },
+    "cam": [
+     0.1,
+     -3.33,
+     0.8
+    ],
+    "target": [
+     1.6,
+     0.0,
+     0.8
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S05",
+   "scene": "11",
+   "dur": 6,
+   "chars": [
+    "@gandhari"
+   ],
+   "beat": "twist",
+   "shot_type": "close_up",
+   "panel": "news_of_kunti",
+   "camera": "Close-up, 85mm, very slow push-in",
+   "lens_mm": 85,
+   "camera_move": "slow_push",
+   "action": "@gandhari hears that Kunti has borne a son as bright as the morning sun; her face goes still.",
+   "frame": "Close-up of @gandhari facing frame left, blindfold, her head turned toward a maid's voice off screen left; morning light on one cheek.",
+   "motion": [
+    "0-3s: she lifts her head toward the voice.",
+    "3-6s: her face goes still; her lips part."
+   ],
+   "sound": "A maid's voice off, indistinct; then silence.",
+   "dialogue": [
+    {
+     "who": "@vyasa",
+     "line": "It was then that she heard that Kunti had brought forth a son whose splendour was like unto the morning sun.",
+     "lang": "hi",
+     "lines": "13624-13626",
+     "on_screen": false
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "13624-13626",
+    "verdict": "canon",
+    "note": "VO is Vaisampayana's narration (episode convention: @vyasa VO)."
+   },
+   "blockout": {
+    "set": "HST",
+    "at": "right",
+    "stage": {
+     "@gandhari": "right"
+    },
+    "cam": [
+     0.56,
+     -2.32,
+     1.5
+    ],
+    "target": [
+     1.6,
+     0.0,
+     1.5
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S06",
+   "scene": "11",
+   "dur": 5,
+   "chars": [
+    "@gandhari"
+   ],
+   "beat": "accident",
+   "shot_type": "extreme_close_up",
+   "panel": "her_hands_close",
+   "camera": "Extreme close-up, 100mm, locked",
+   "lens_mm": 100,
+   "camera_move": "locked",
+   "action": "Deprived of reason by grief, @gandhari's hands close hard on her robe; we cut away before any blow.",
+   "frame": "Extreme close-up of @gandhari's hands closing on the ash-mauve silk at her lap, silver bangles catching lamplight; her face is out of frame.",
+   "motion": [
+    "0-3s: the hands tighten; the bangles shiver.",
+    "3-4s: her breath shakes.",
+    "4-5s: cut to black on the sound of a clay pot shattering off screen."
+   ],
+   "sound": "Breath; silence; a clay pot breaking off screen.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "13626-13628",
+    "verdict": "dramatised",
+    "note": "Ganguli: 'she struck her womb with great violence' (13627-13628). The blow is not shown (bible; episode open question 8)."
+   },
+   "blockout": {
+    "set": "HST",
+    "at": "right",
+    "stage": {
+     "@gandhari": "right"
+    },
+    "cam": [
+     -1.02,
+     -5.81,
+     0.6
+    ],
+    "target": [
+     1.6,
+     0.0,
+     0.6
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S07",
+   "scene": "11",
+   "dur": 5,
+   "chars": [
+    "@gandhari"
+   ],
+   "beat": "twist",
+   "shot_type": "insert",
+   "panel": "like_an_iron_ball",
+   "camera": "Insert, 50mm, locked, high angle",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "On a low table under a cloth lies a hard dark mass like an iron ball; @gandhari's hand reaches to have it taken away.",
+   "frame": "High angle on a low wooden table at frame centre: a dark, iron-grey rounded shape under a plain cloth, nothing organic visible; @gandhari's hand enters from frame right to draw the cloth over it.",
+   "motion": [
+    "0-3s: lamplight steadies on the covered shape.",
+    "3-5s: her hand reaches in to take it away."
+   ],
+   "sound": "Lamp hiss; a low drone.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "13628-13630",
+    "verdict": "dramatised",
+    "note": "Ganguli: 'a hard mass of flesh like unto an iron ball' (13629-13630). Shown as an iron-grey shape under cloth: no flesh, no blood (episode look checklist)."
+   },
+   "blockout": {
+    "set": "HST",
+    "at": "centre",
+    "stage": {
+     "@gandhari": "right"
+    },
+    "cam": [
+     0.0,
+     -0.55,
+     1.67
+    ],
+    "target": [
+     0.0,
+     0.4,
+     1.0
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S08",
+   "scene": "11",
+   "dur": 5,
+   "chars": [
+    "@vyasa",
+    "@gandhari"
+   ],
+   "beat": "twist",
+   "shot_type": "wide",
+   "panel": "what_hast_thou_done",
+   "camera": "Wide, 35mm, locked, doorway frame left",
+   "lens_mm": 35,
+   "camera_move": "locked",
+   "action": "@vyasa, knowing all by his powers, is suddenly in the doorway and asks what she has done.",
+   "frame": "Wide of the inner room: @vyasa standing in the doorway at frame left, lit from behind; @gandhari kneeling at frame right beside the covered table; the lamps between them.",
+   "motion": [
+    "0-2s: the lamps flare as he appears in the doorway.",
+    "2-5s: he speaks; she turns her face toward him."
+   ],
+   "sound": "Lamps flare; the drone drops.",
+   "dialogue": [
+    {
+     "who": "@vyasa",
+     "line": "What hast thou done?",
+     "lang": "hi",
+     "lines": "13633",
+     "on_screen": true
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "13630-13633",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "HST",
+    "at": "two_shot",
+    "stage": {
+     "@vyasa": "left",
+     "@gandhari": "right"
+    },
+    "cam": [
+     0.0,
+     -8.37,
+     1.87
+    ],
+    "target": [
+     0.0,
+     0.0,
+     0.87
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S09",
+   "scene": "11",
+   "dur": 8,
+   "chars": [
+    "@gandhari",
+    "@vyasa"
+   ],
+   "beat": "reaction",
+   "shot_type": "over_the_shoulder",
+   "panel": "she_hides_nothing",
+   "camera": "Over the shoulder, 50mm, locked, over Vyasa's left shoulder onto Gandhari",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "Without hiding anything, @gandhari tells @vyasa that she struck in grief and that here is only a ball of flesh.",
+   "frame": "Over @vyasa's shoulder in soft focus at frame left onto @gandhari at frame right, kneeling, face lifted to him, her hand resting beside the covered shape.",
+   "motion": [
+    "0-8s: she speaks steadily, then her voice breaks on the last words."
+   ],
+   "sound": "Room tone; her voice close.",
+   "dialogue": [
+    {
+     "who": "@gandhari",
+     "line": "Thou hadst granted me a hundred sons, but here is only a ball of flesh!",
+     "lang": "hi",
+     "lines": "13636-13638",
+     "on_screen": true
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "13633-13638",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "HST",
+    "at": "two_shot",
+    "stage": {
+     "@vyasa": "left",
+     "@gandhari": "right"
+    },
+    "cam": [
+     -2.05,
+     -0.9,
+     1.6
+    ],
+    "target": [
+     1.6,
+     0.0,
+     1.07
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S10",
+   "scene": "11",
+   "dur": 8,
+   "chars": [
+    "@vyasa",
+    "@gandhari"
+   ],
+   "beat": "twist",
+   "shot_type": "close_up",
+   "panel": "my_words_are_never_futile",
+   "camera": "Close-up, 85mm, slow push-in",
+   "lens_mm": 85,
+   "camera_move": "slow_push",
+   "action": "@vyasa answers, firm and gentle: his words are never futile; let a hundred pots of clarified butter be brought.",
+   "frame": "Close-up of @vyasa facing frame right, calm, eyes on her; the edge of @gandhari's blindfold soft at frame right.",
+   "motion": [
+    "0-8s: he speaks; on 'pots' he turns his head toward the door to call for them."
+   ],
+   "sound": "The drone warms; far off, an attendant's quick footsteps.",
+   "dialogue": [
+    {
+     "who": "@vyasa",
+     "line": "My words can never be futile. Let a hundred pots full of clarified butter be brought.",
+     "lang": "hi",
+     "lines": "13638-13641",
+     "on_screen": true
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "13638-13642",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "HST",
+    "at": "left",
+    "stage": {
+     "@vyasa": "left",
+     "@gandhari": "right"
+    },
+    "cam": [
+     0.69,
+     -2.32,
+     1.5
+    ],
+    "target": [
+     -0.35,
+     0.0,
+     1.5
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S11",
+   "scene": "11",
+   "dur": 6,
+   "chars": [
+    "@vyasa"
+   ],
+   "beat": "payoff",
+   "shot_type": "insert",
+   "panel": "water_on_the_mass",
+   "camera": "Insert, 35mm, locked, top-down",
+   "lens_mm": 35,
+   "camera_move": "locked",
+   "action": "@vyasa sprinkles cool water over the dark shape and it divides into points of soft amber light.",
+   "frame": "Top-down, symmetrical: the cloth at frame centre, @vyasa's hand entering from frame left above it, water drops falling; under the drops the dark shape dissolves into many small amber lights the size of a thumb.",
+   "motion": [
+    "0-2s: drops fall.",
+    "2-6s: the dark shape gives way to a cluster of soft amber points of light."
+   ],
+   "sound": "Water drops; a rising bell cluster.",
+   "dialogue": [],
+   "grade": "S",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "13642, 13646-13648, 13733-13735",
+    "verdict": "dramatised",
+    "note": "The hundred and one parts 'each about the size of the thumb' (13647-13648) are shown only as points of light (episode look checklist)."
+   },
+   "blockout": {
+    "set": "HST",
+    "at": "centre",
+    "stage": {
+     "@vyasa": "left"
+    },
+    "cam": [
+     0.0,
+     -0.03,
+     1.69
+    ],
+    "target": [
+     0.0,
+     0.4,
+     1.0
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S12",
+   "scene": "11",
+   "dur": 5,
+   "chars": [
+    "@vyasa"
+   ],
+   "beat": "payoff",
+   "shot_type": "medium",
+   "panel": "into_the_pots",
+   "camera": "Medium, 50mm, slow track right along the pots",
+   "lens_mm": 50,
+   "camera_move": "track",
+   "action": "As @vyasa divides the parts, a palace nurse takes up the lights one by one and sets each into a pot of clarified butter.",
+   "frame": "Medium: @vyasa at frame left still dividing the light; a grey-haired palace nurse at centre lifting one amber light in cupped hands to a clay pot; the row of open pots runs to frame right.",
+   "motion": [
+    "0-5s: the nurse sets one light into a pot, then the next; camera tracks right along the row."
+   ],
+   "sound": "Bell cluster continues; soft ghee sound as each light settles.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "13733-13737",
+    "verdict": "canon",
+    "note": "The nurse is in Ganguli (13735-13736); unnamed and untagged here."
+   },
+   "blockout": {
+    "set": "HST",
+    "at": "centre",
+    "stage": {
+     "@vyasa": "left"
+    },
+    "cam": [
+     -0.1,
+     -3.33,
+     1.24
+    ],
+    "target": [
+     -1.6,
+     0.0,
+     1.24
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S13",
+   "scene": "11",
+   "dur": 7,
+   "chars": [
+    "@gandhari"
+   ],
+   "beat": "twist",
+   "shot_type": "close_up",
+   "panel": "a_wish_for_a_daughter",
+   "camera": "Close-up, 85mm, locked",
+   "lens_mm": 85,
+   "camera_move": "locked",
+   "action": "While the parts are set away, @gandhari wishes within herself for a daughter.",
+   "frame": "Close-up of @gandhari facing frame left, amber light moving across her blindfold, her lips just moving with no sound.",
+   "motion": [
+    "0-7s: her lips move; the amber light drifts across her face."
+   ],
+   "sound": "Her whispered thought, close and dry; the bells soften.",
+   "dialogue": [
+    {
+     "who": "@gandhari",
+     "line": "If I have ever given anything in charity, let a daughter be born unto me.",
+     "lang": "hi",
+     "lines": "13746-13750",
+     "on_screen": false
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "13737-13750",
+    "verdict": "canon",
+    "note": "She thinks it 'within herself' (13739), so the line is an inner voice, not lip-synced. Trimmed from 13746-13750."
+   },
+   "blockout": {
+    "set": "HST",
+    "at": "right",
+    "stage": {
+     "@gandhari": "right"
+    },
+    "cam": [
+     0.56,
+     -2.32,
+     1.5
+    ],
+    "target": [
+     1.6,
+     0.0,
+     1.5
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S14",
+   "scene": "11",
+   "dur": 7,
+   "chars": [
+    "@vyasa",
+    "@gandhari"
+   ],
+   "beat": "payoff",
+   "shot_type": "two_shot",
+   "panel": "one_part_more",
+   "camera": "Two-shot, 50mm, locked, Vyasa left, Gandhari right",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "@vyasa counts a full hundred, then shows her one part more, for a daughter, and sets it in its own pot.",
+   "frame": "@vyasa at frame left holding one amber light apart in his palm; @gandhari at frame right turning toward its warmth; a single new pot between them at centre.",
+   "motion": [
+    "0-4s: he holds up the last light and speaks.",
+    "4-7s: he lowers it into its own pot; she bows her head."
+   ],
+   "sound": "One clear bell; the drone resolves.",
+   "dialogue": [
+    {
+     "who": "@vyasa",
+     "line": "Here are thy hundred sons, and one part more, for a daughter.",
+     "lang": "hi",
+     "lines": "13752-13756",
+     "on_screen": true
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "13751-13758",
+    "verdict": "dramatised",
+    "note": "Vyasa's speech (13753-13756) is compressed to one line, as in sound_cues.md."
+   },
+   "blockout": {
+    "set": "HST",
+    "at": "two_shot",
+    "stage": {
+     "@vyasa": "left",
+     "@gandhari": "right"
+    },
+    "cam": [
+     0.0,
+     -5.83,
+     1.27
+    ],
+    "target": [
+     0.0,
+     0.0,
+     1.27
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S15",
+   "scene": "11",
+   "dur": 6,
+   "chars": [],
+   "beat": "payoff",
+   "shot_type": "establishing_wide",
+   "panel": "the_concealed_room",
+   "camera": "Wide, 24mm, slow crane down over the rows",
+   "lens_mm": 24,
+   "camera_move": "crane_down",
+   "action": "The sealed pots stand in rows in a concealed lamplit room, one set apart, watched with care.",
+   "frame": "Low lamplit store room: 101 sealed clay pots in curving rows, one set apart at frame centre; the palace nurse seated by the door at frame right trimming a lamp.",
+   "motion": [
+    "0-6s: crane down over the rows of sealed pots to the one set apart."
+   ],
+   "sound": "Room hush; a lamp wick crackles.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "13648-13650",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "HST",
+    "at": "centre",
+    "stage": {},
+    "cam": [
+     0.0,
+     -18.72,
+     6.35
+    ],
+    "target": [
+     0.0,
+     0.4,
+     1.0
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S16",
+   "scene": "11",
+   "dur": 5,
+   "chars": [
+    "@vyasa"
+   ],
+   "beat": "transition",
+   "shot_type": "wide",
+   "panel": "two_years_more",
+   "camera": "Wide, 35mm, locked",
+   "lens_mm": 35,
+   "camera_move": "locked",
+   "action": "@vyasa says to open the covers after full two years and leaves up the steps for the Himavat.",
+   "frame": "Wide from inside the room: @vyasa's silhouette at frame left climbing the steps toward daylight; the rows of pots in the warm foreground.",
+   "motion": [
+    "0-3s: he climbs; his shadow lengthens on the wall.",
+    "3-5s: he is gone; the lamplight steadies on the pots."
+   ],
+   "sound": "Footsteps going up stone; then silence.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "13650-13653",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "HST",
+    "at": "left",
+    "stage": {
+     "@vyasa": "left"
+    },
+    "cam": [
+     -1.6,
+     -8.37,
+     2.01
+    ],
+    "target": [
+     -1.6,
+     0.0,
+     1.01
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  }
+ ]
+}

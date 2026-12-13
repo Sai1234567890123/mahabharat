@@ -1,0 +1,601 @@
+{
+ "episode": "s1e04_born_of_gods_sc05",
+ "title": "Born of Gods: The Charioteer's Son (Scene 05)",
+ "runtime_s": 65,
+ "aspect": "16:9 with 2.39:1 letterbox; subject inside the 9:16 centre band for Shorts",
+ "source": "Ganguli, Adi Parva (mahabharat-research/source/B01-adi.txt) lines 13368-13372; Vana Parva (mahabharat-research/source/B03-vana.txt) lines 32380-32405, cited as 'B03 n-n'",
+ "location": "The Ganga at Champa in the morning: a bathing ghat of plain stone steps, reeds, a village above",
+ "status": "draft (claude, 2026-12-13); sai approves the scene list and grades",
+ "route_status": "proposed 2026-12-13; sai approves (decision A: AI only for establishing_wide, crowd, sky, water)",
+ "screen_direction": "Radha is LEFT on the steps facing right toward the river and Adhiratha RIGHT; the basket comes in drifting left to right, as it left the Aswa in sc04.",
+ "scenes": [
+  {
+   "id": "05",
+   "title": "The Charioteer's Son",
+   "lines": "13368-13372; B03 32380-32405",
+   "verdict": "canon",
+   "dur_s": 65,
+   "world_code": "GNG",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "anchors": [
+    "E04-05-01",
+    "E04-05-02",
+    "E04-05-03",
+    "E04-05-04"
+   ]
+  }
+ ],
+ "acts": [
+  {
+   "name": "I. The ghat",
+   "from": "S01",
+   "to": "S03"
+  },
+  {
+   "name": "II. The box",
+   "from": "S04",
+   "to": "S07"
+  },
+  {
+   "name": "III. Vasusena",
+   "from": "S08",
+   "to": "S11"
+  }
+ ],
+ "shots": [
+  {
+   "id": "S01",
+   "scene": "05",
+   "dur": 6,
+   "chars": [
+    "@radha_suta",
+    "@adhiratha"
+   ],
+   "beat": "hook",
+   "shot_type": "establishing_wide",
+   "panel": "champa_ghat",
+   "camera": "Extreme wide, 24mm, slow pan right",
+   "lens_mm": 24,
+   "camera_move": "pan",
+   "action": "Morning on the Ganga at Champa; a charioteer and his wife come down the steps to the river.",
+   "frame": "Painted morning river, wide and bright; a bathing ghat of plain stone steps at frame left of centre, reeds and palms, thatched roofs of a village above; two tiny figures descending the steps.",
+   "motion": [
+    "0-6s: slow pan right along the bank to the steps; the two figures reach the lowest step."
+   ],
+   "sound": "River (FS-251655), morning birds (FS-614404), distant cattle.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Establishing river, ghat and village plate from our UE layout render of L_Ganga (Wan 2.2, depth + first frame). Radha and Adhiratha are tiny 3D figures composited on top; no faces on the AI plate.",
+   "ref": "",
+   "canon": {
+    "lines": "B03 32380-32383",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "GNG",
+    "at": "background",
+    "stage": {
+     "@radha_suta": "background",
+     "@adhiratha": "background"
+    },
+    "cam": [
+     0.0,
+     -13.12,
+     6.36
+    ],
+    "target": [
+     0.0,
+     6.0,
+     1.01
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S02",
+   "scene": "05",
+   "dur": 5,
+   "chars": [
+    "@radha_suta"
+   ],
+   "beat": "setup",
+   "shot_type": "medium",
+   "panel": "radha_at_the_water",
+   "camera": "Medium, 50mm, locked",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "@radha_suta stands on the lowest step at the water, palms full of river water for her morning offering, and looks out over the river.",
+   "frame": "Medium of @radha_suta at frame left of centre on the lowest stone step facing right toward the river: undyed cotton with a faded indigo border drawn over her head, red lac and white shell bangles, water cupped in her palms; the bright river beyond.",
+   "motion": [
+    "0-3s: she lets the water fall from her palms back into the river.",
+    "3-5s: she stays looking out, still; a small wistful look."
+   ],
+   "sound": "Water falling from her hands; bangles; the river.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "B03 32382-32385",
+    "verdict": "dramatised"
+   },
+   "blockout": {
+    "set": "GNG",
+    "at": "left",
+    "stage": {
+     "@radha_suta": "left"
+    },
+    "cam": [
+     -0.1,
+     -3.33,
+     1.24
+    ],
+    "target": [
+     -1.6,
+     0.0,
+     1.24
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S03",
+   "scene": "05",
+   "dur": 6,
+   "chars": [],
+   "beat": "accident",
+   "shot_type": "water",
+   "panel": "the_box_on_the_current",
+   "camera": "Wide, 35mm, locked from the steps",
+   "lens_mm": 35,
+   "camera_move": "locked",
+   "action": "A waxed box comes drifting along the current toward the steps.",
+   "frame": "Wide from the steps over the water: the waxed wicker box in its rich cover at the centre of frame, drifting left to right on the bright current toward the ghat, sun flashing on the wax.",
+   "motion": [
+    "0-6s: the box rides the small waves toward the steps, turning slowly."
+   ],
+   "sound": "The current; a far bird; the box tapping on a wave.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Water plate only: Wan 2.2 water driven from our UE layout render of L_Ganga; the waxed box is a 3D element composited on top. The box is still sealed, so the child is not on screen and no character is on the AI plate.",
+   "ref": "",
+   "canon": {
+    "lines": "B03 32385-32389",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "GNG",
+    "at": "water",
+    "stage": {},
+    "cam": [
+     0.8,
+     -19.04,
+     3.88
+    ],
+    "target": [
+     0.8,
+     4.2,
+     -0.3
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S04",
+   "scene": "05",
+   "dur": 5,
+   "chars": [
+    "@radha_suta",
+    "@adhiratha"
+   ],
+   "beat": "reaction",
+   "shot_type": "two_shot",
+   "panel": "radha_points",
+   "camera": "Two-shot, 50mm, locked, Radha left, Adhiratha right",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "@radha_suta points to the box and calls to her husband; @adhiratha turns to look.",
+   "frame": "Two-shot on the steps: @radha_suta at frame left pointing out to the water, her bangles bright; @adhiratha at frame right in a faded indigo turban and work dhoti, turning toward where she points.",
+   "motion": [
+    "0-2s: she points and calls out (no words heard).",
+    "2-5s: he turns, shading his eyes against the river glare."
+   ],
+   "sound": "Her call under the river; bangles.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "B03 32389-32391",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "GNG",
+    "at": "two_shot",
+    "stage": {
+     "@radha_suta": "left",
+     "@adhiratha": "right"
+    },
+    "cam": [
+     0.0,
+     -5.83,
+     1.27
+    ],
+    "target": [
+     0.0,
+     0.0,
+     1.27
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S05",
+   "scene": "05",
+   "dur": 6,
+   "chars": [
+    "@adhiratha",
+    "@karna"
+   ],
+   "beat": "setup",
+   "shot_type": "wide",
+   "panel": "he_wades_in",
+   "camera": "Wide, 35mm, slow pan right",
+   "lens_mm": 35,
+   "camera_move": "pan",
+   "action": "@adhiratha hitches his dhoti, wades in to his knees and draws the box to the steps.",
+   "frame": "Wide: @adhiratha at frame right of centre wading knee-deep, shawl off, reaching the box on the water and drawing it toward the steps at frame left; the river bright behind.",
+   "motion": [
+    "0-3s: he wades out to the box.",
+    "3-6s: he draws it in to the lowest step; it knocks on the stone."
+   ],
+   "sound": "Wading (FS-623581), the box knocking on stone.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "B03 32389-32392",
+    "verdict": "dramatised"
+   },
+   "blockout": {
+    "set": "GNG",
+    "at": "right",
+    "stage": {
+     "@adhiratha": "right",
+     "@karna": "water"
+    },
+    "cam": [
+     1.2,
+     -6.27,
+     1.86
+    ],
+    "target": [
+     1.2,
+     2.1,
+     0.86
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S06",
+   "scene": "05",
+   "dur": 6,
+   "chars": [
+    "@radha_suta",
+    "@adhiratha",
+    "@karna"
+   ],
+   "beat": "setup",
+   "shot_type": "two_shot",
+   "panel": "opened_with_tools",
+   "camera": "Two-shot, 50mm, locked",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "On the steps @adhiratha prises the waxed cover loose with the iron point of his goad while @radha_suta leans in.",
+   "frame": "Two-shot on the steps: @adhiratha kneeling at frame right working the waxed cover with the iron point of his goad, @radha_suta at frame left leaning in, the box between them at the centre, cover still on.",
+   "motion": [
+    "0-4s: he works the point along the waxed seam; flakes of wax fall.",
+    "4-6s: the cover gives; a line of gold light shows at the seam."
+   ],
+   "sound": "Wax cracking, wicker creak, a held breath.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "B03 32391-32392",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "GNG",
+    "at": "two_shot",
+    "stage": {
+     "@radha_suta": "left",
+     "@adhiratha": "right",
+     "@karna": "centre"
+    },
+    "cam": [
+     0.0,
+     -5.7,
+     1.15
+    ],
+    "target": [
+     0.0,
+     0.13,
+     1.15
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S07",
+   "scene": "05",
+   "dur": 6,
+   "chars": [
+    "@radha_suta",
+    "@adhiratha",
+    "@karna"
+   ],
+   "beat": "payoff",
+   "shot_type": "two_shot",
+   "panel": "boy_like_morning_sun",
+   "camera": "Two-shot, 50mm, slow push-in",
+   "lens_mm": 50,
+   "camera_move": "slow_push",
+   "action": "Gold light spills up from the open box over both their faces: inside is a boy like the morning sun, in golden mail and earrings.",
+   "frame": "Two-shot low over the open box at the bottom centre: @radha_suta at frame left and @adhiratha at frame right lit from below by the soft 2D sun-gold aura of @karna (infant variant), unseen in the box; their eyes wide with wonder.",
+   "motion": [
+    "0-3s: the cover comes away; gold light rises over both faces.",
+    "3-6s: their eyes widen; neither breathes."
+   ],
+   "sound": "A soft bell (FS-671260); the lullaby drone begins under.",
+   "dialogue": [],
+   "grade": "S",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "B03 32392-32397",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "GNG",
+    "at": "two_shot",
+    "stage": {
+     "@radha_suta": "left",
+     "@adhiratha": "right",
+     "@karna": "centre"
+    },
+    "cam": [
+     0.0,
+     -5.7,
+     0.3
+    ],
+    "target": [
+     0.0,
+     0.13,
+     0.9
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S08",
+   "scene": "05",
+   "dur": 7,
+   "chars": [
+    "@adhiratha",
+    "@karna"
+   ],
+   "beat": "twist",
+   "shot_type": "medium",
+   "panel": "the_gods_have_sent_him",
+   "camera": "Medium, 50mm, locked",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "@adhiratha takes the infant on his lap and says the gods have sent him.",
+   "frame": "Medium of @adhiratha at frame right of centre seated on the step, facing left toward his wife, @karna (infant variant) in white cotton on his lap with the gold mail and earrings catching the light; his calloused hands very careful.",
+   "motion": [
+    "0-2s: he lifts the child onto his lap.",
+    "2-7s: he speaks, laughing and astonished, to Radha off frame left."
+   ],
+   "sound": "His voice warm and rough; the drone; the river.",
+   "dialogue": [
+    {
+     "who": "@adhiratha",
+     "line": "Surely, sonless as I am, it is the gods that have sent him unto me!",
+     "lang": "hi",
+     "lines": "B03 32400-32401",
+     "on_screen": true
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "B03 32397-32401",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "GNG",
+    "at": "right",
+    "stage": {
+     "@adhiratha": "right",
+     "@karna": "right"
+    },
+    "cam": [
+     1.6,
+     -4.09,
+     0.48
+    ],
+    "target": [
+     1.6,
+     0.0,
+     0.48
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S09",
+   "scene": "05",
+   "dur": 6,
+   "chars": [
+    "@radha_suta",
+    "@adhiratha",
+    "@karna"
+   ],
+   "beat": "payoff",
+   "shot_type": "two_shot",
+   "panel": "given_to_radha",
+   "camera": "Two-shot, 50mm, locked, Radha left, Adhiratha right",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "@adhiratha gives the infant to @radha_suta.",
+   "frame": "Two-shot on the steps: @adhiratha at frame right holding out @karna (infant variant) in white cotton; @radha_suta at frame left taking him in both arms; the child at the centre between them.",
+   "motion": [
+    "0-3s: he holds the child out to her.",
+    "3-6s: she takes him and draws him in."
+   ],
+   "sound": "Bangles, cloth, the drone.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "B03 32401-32402",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "GNG",
+    "at": "two_shot",
+    "stage": {
+     "@radha_suta": "left",
+     "@adhiratha": "right",
+     "@karna": "centre"
+    },
+    "cam": [
+     0.0,
+     -5.7,
+     1.05
+    ],
+    "target": [
+     0.0,
+     0.13,
+     1.05
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S10",
+   "scene": "05",
+   "dur": 7,
+   "chars": [
+    "@radha_suta",
+    "@karna"
+   ],
+   "beat": "payoff",
+   "shot_type": "close_up",
+   "panel": "vasusena",
+   "camera": "Close-up, 85mm, locked",
+   "lens_mm": 85,
+   "camera_move": "locked",
+   "action": "@radha_suta holds the child to her cheek and whispers the name they give him: Vasusena.",
+   "frame": "Close-up of @radha_suta at frame centre facing right, @karna (infant variant) held to her cheek, the armour's gold light on her skin and on her red lac and white shell bangles; the river bright behind.",
+   "motion": [
+    "0-4s: she holds him close, eyes shut, laughing and crying at once.",
+    "4-7s: she whispers his name; the 2D aura around the child settles to a calm warmth."
+   ],
+   "sound": "A lullaby hum under the drone, then quiet.",
+   "dialogue": [
+    {
+     "who": "@radha_suta",
+     "line": "Vasusena. Born with wealth.",
+     "lang": "hi",
+     "lines": "13370-13372",
+     "on_screen": true
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "13368-13372; B03 32402-32405",
+    "verdict": "dramatised"
+   },
+   "blockout": {
+    "set": "GNG",
+    "at": "centre",
+    "stage": {
+     "@radha_suta": "centre",
+     "@karna": "centre"
+    },
+    "cam": [
+     -0.35,
+     -2.14,
+     1.5
+    ],
+    "target": [
+     -0.35,
+     0.4,
+     1.5
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S11",
+   "scene": "05",
+   "dur": 5,
+   "chars": [
+    "@radha_suta",
+    "@adhiratha",
+    "@karna"
+   ],
+   "beat": "transition",
+   "shot_type": "wide",
+   "panel": "up_the_steps_to_champa",
+   "camera": "Wide, 35mm, slow crane up",
+   "lens_mm": 35,
+   "camera_move": "crane_up",
+   "action": "The three go up the ghat steps toward the village, the child's small gold light between them.",
+   "frame": "Wide from the water: @radha_suta at frame left of centre carrying the child, @adhiratha at her right with the empty box under his arm, climbing the stone steps toward the thatched village; the river bright in the foreground.",
+   "motion": [
+    "0-5s: slow crane up as they climb; at the top step Radha turns the child toward the village."
+   ],
+   "sound": "River, birds, the drone fades out.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "B03 32402-32405; 13368-13370",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "GNG",
+    "at": "centre",
+    "stage": {
+     "@radha_suta": "left",
+     "@adhiratha": "right",
+     "@karna": "left"
+    },
+    "cam": [
+     -0.53,
+     -8.37,
+     2.01
+    ],
+    "target": [
+     -0.53,
+     0.0,
+     1.01
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  }
+ ]
+}

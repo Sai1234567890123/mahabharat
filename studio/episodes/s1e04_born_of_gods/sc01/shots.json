@@ -1,0 +1,642 @@
+{
+ "episode": "s1e04_born_of_gods_sc01",
+ "title": "Born of Gods: Durvasa's Boon (Scene 01)",
+ "runtime_s": 75,
+ "aspect": "16:9 with 2.39:1 letterbox; subject inside the 9:16 centre band for Shorts",
+ "source": "Ganguli, Adi Parva (mahabharat-research/source/B01-adi.txt) lines 13314-13332",
+ "location": "King Kuntibhoja's house: open courtyard of sandstone pillars and carved screens around a guest pavilion, river terraces below, early morning",
+ "status": "draft (claude, 2026-12-13); sai approves the scene list and grades",
+ "route_status": "proposed 2026-12-13; sai approves (decision A: AI only for establishing_wide, crowd, sky, water)",
+ "screen_direction": "Pritha is LEFT facing right as she serves; Durvasa sits RIGHT facing left, and the line between them is never crossed, even in the night shot at the window (she looks frame right, toward the east).",
+ "scenes": [
+  {
+   "id": "01",
+   "title": "Durvasa's Boon",
+   "lines": "13314-13332",
+   "verdict": "canon",
+   "dur_s": 75,
+   "world_code": "MTH",
+   "matched_ue5_world": "/Game/Unbuilt/L_Mathura",
+   "anchors": [
+    "E04-01-01",
+    "E04-01-02",
+    "E04-01-03",
+    "E04-01-04",
+    "E04-01-05"
+   ]
+  }
+ ],
+ "acts": [
+  {
+   "name": "I. The guest",
+   "from": "S01",
+   "to": "S05"
+  },
+  {
+   "name": "II. The foresight",
+   "from": "S06",
+   "to": "S08"
+  },
+  {
+   "name": "III. The mantra",
+   "from": "S09",
+   "to": "S12"
+  }
+ ],
+ "shots": [
+  {
+   "id": "S01",
+   "scene": "01",
+   "dur": 6,
+   "chars": [
+    "@kunti"
+   ],
+   "beat": "hook",
+   "shot_type": "establishing_wide",
+   "panel": "kuntibhoja_house_dawn",
+   "camera": "Extreme wide, 24mm, slow push-in over the river terraces",
+   "lens_mm": 24,
+   "camera_move": "slow_push",
+   "action": "Dawn breaks over King Kuntibhoja's house on its river terraces; smoke from the guest fire rises straight.",
+   "frame": "Painted dawn sky of cream and peach over a sandstone and timber house stepping down river terraces; mist on the river below; a thin line of guest-fire smoke rises straight from the pavilion at the centre of frame; a tiny figure of @kunti (Pritha, girl variant) at the courtyard edge, frame left of centre.",
+   "motion": [
+    "0-4s: slow push-in over the terraces as the mist lifts off the river.",
+    "4-6s: settle on the courtyard; the smoke line holds straight."
+   ],
+   "sound": "River at dawn (FS-251655), early birds (FS-614404), one far bell held low.",
+   "dialogue": [
+    {
+     "who": "@vyasa",
+     "line": "There was amongst the Yadavas a chief named Sura. And he had a daughter called Pritha, who was unrivalled for beauty on earth.",
+     "lang": "hi",
+     "lines": "13314-13316",
+     "on_screen": false
+    }
+   ],
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Establishing plate of house, terraces and river only: Wan 2.2 image-to-video driven from our UE layout render (depth + first frame). Pritha is a tiny 3D figure composited on top; no face on the AI plate.",
+   "ref": "",
+   "canon": {
+    "lines": "13314-13321",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "MTH",
+    "at": "background",
+    "stage": {
+     "@kunti": "background"
+    },
+    "cam": [
+     0.0,
+     -13.12,
+     6.36
+    ],
+    "target": [
+     0.0,
+     6.0,
+     1.01
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S02",
+   "scene": "01",
+   "dur": 6,
+   "chars": [
+    "@kunti"
+   ],
+   "beat": "setup",
+   "shot_type": "wide",
+   "panel": "pritha_crosses_courtyard",
+   "camera": "Wide, 35mm, slow lateral track",
+   "lens_mm": 35,
+   "camera_move": "track",
+   "action": "@kunti crosses the open courtyard from frame left with a brass water vessel on her hip, toward the guest pavilion.",
+   "frame": "Wide on the sandstone courtyard: @kunti (Pritha, girl variant: coral-red silk sari with a fine gold border, one long plait bound with coral beads) walks left to right past carved screens, a brass water vessel on her hip; the guest pavilion's posts at frame right, the guest fire's smoke rising behind them.",
+   "motion": [
+    "0-6s: camera tracks with her left to right at walking pace; her plait swings; she does not hurry."
+   ],
+   "sound": "Bare feet on stone, cloth rustle, birds (FS-614404).",
+   "dialogue": [
+    {
+     "who": "@vyasa",
+     "line": "And Pritha in the house of her adoptive father was engaged in looking after the duties of hospitality to Brahmanas and other guests.",
+     "lang": "hi",
+     "lines": "13319-13321",
+     "on_screen": false
+    }
+   ],
+   "grade": "B",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "13318-13321",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "MTH",
+    "at": "left",
+    "stage": {
+     "@kunti": "left"
+    },
+    "cam": [
+     -1.6,
+     -8.37,
+     2.01
+    ],
+    "target": [
+     -1.6,
+     0.0,
+     1.01
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S03",
+   "scene": "01",
+   "dur": 5,
+   "chars": [
+    "@durvasa"
+   ],
+   "beat": "setup",
+   "shot_type": "medium",
+   "panel": "the_terrible_guest",
+   "camera": "Medium, 50mm, locked",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "@durvasa sits bolt upright on a grass mat in the pavilion, both hands on his staff, and stares frame left.",
+   "frame": "Medium of @durvasa at frame right of centre, seated on a grass mat: emaciated, ash-dusted, wild ash-grey matted locks, long ragged beard, torn bark-cloth rags, the long knotted vilwa staff upright in both hands; red-rimmed eyes hard and unblinking toward frame left; the guest fire low beside him.",
+   "motion": [
+    "0-5s: nothing moves but the fire and one rope of his matted hair in the breeze. He does not blink."
+   ],
+   "sound": "Guest-fire crackle (FS-779877), a low breath.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "13321-13323",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "MTH",
+    "at": "right",
+    "stage": {
+     "@durvasa": "right"
+    },
+    "cam": [
+     0.1,
+     -3.33,
+     0.8
+    ],
+    "target": [
+     1.6,
+     0.0,
+     0.8
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S04",
+   "scene": "01",
+   "dur": 7,
+   "chars": [
+    "@kunti",
+    "@durvasa"
+   ],
+   "beat": "setup",
+   "shot_type": "two_shot",
+   "panel": "pritha_washes_his_feet",
+   "camera": "Two-shot, 50mm, locked, Pritha left, Durvasa right",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "@kunti kneels at frame left and pours water from the brass vessel over @durvasa's feet into a basin; he watches her, unmoving.",
+   "frame": "Two-shot in profile: @kunti kneeling at frame left facing right, eyes lowered, pouring a thin stream of water over the sage's cracked bare feet into a brass basin; @durvasa seated at frame right facing left, staring down at her. Both inside the centre band.",
+   "motion": [
+    "0-4s: she tilts the vessel; the water runs over his feet into the basin.",
+    "4-7s: she sets the vessel down and dries his feet with the end of a cloth; he has not moved."
+   ],
+   "sound": "Water poured into a brass basin (FS-826884), cloth rustle.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "13321-13324",
+    "verdict": "dramatised"
+   },
+   "blockout": {
+    "set": "MTH",
+    "at": "two_shot",
+    "stage": {
+     "@kunti": "left",
+     "@durvasa": "right"
+    },
+    "cam": [
+     0.0,
+     -5.83,
+     0.87
+    ],
+    "target": [
+     0.0,
+     0.0,
+     0.87
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S05",
+   "scene": "01",
+   "dur": 6,
+   "chars": [
+    "@kunti",
+    "@durvasa"
+   ],
+   "beat": "setup",
+   "shot_type": "over_the_shoulder",
+   "panel": "she_waits_without_flinching",
+   "camera": "Over the shoulder, 85mm, locked, over Durvasa's shoulder onto Pritha",
+   "lens_mm": 85,
+   "camera_move": "locked",
+   "action": "@kunti sets a leaf plate of fruit before @durvasa, bows, and waits under his stare without flinching.",
+   "frame": "Over @durvasa's ash-grey shoulder and matted locks (soft, frame right foreground) onto @kunti at frame left of centre, kneeling, setting down a leaf plate of fruit; she bows, then raises her eyes calmly to his.",
+   "motion": [
+    "0-3s: she sets the leaf plate down and bows from the waist.",
+    "3-6s: she sits back on her heels and holds his gaze, steady, patient."
+   ],
+   "sound": "Leaf plate on stone, fire low (FS-779877).",
+   "dialogue": [],
+   "grade": "B",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "13321-13324",
+    "verdict": "dramatised"
+   },
+   "blockout": {
+    "set": "MTH",
+    "at": "left",
+    "stage": {
+     "@kunti": "left",
+     "@durvasa": "right"
+    },
+    "cam": [
+     2.05,
+     -0.9,
+     1.6
+    ],
+    "target": [
+     -1.6,
+     0.0,
+     1.07
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S06",
+   "scene": "01",
+   "dur": 6,
+   "chars": [
+    "@durvasa"
+   ],
+   "beat": "reaction",
+   "shot_type": "close_up",
+   "panel": "the_stare_softens",
+   "camera": "Close-up, 85mm, slow push-in",
+   "lens_mm": 85,
+   "camera_move": "slow_push",
+   "action": "@durvasa's hard stare softens; his jaw unclenches.",
+   "frame": "Close-up of @durvasa facing frame left, firelight from below, cool blue fill behind; the deep lines of his brow ease; his eyes half-close.",
+   "motion": [
+    "0-3s: a long unblinking stare.",
+    "3-6s: the jaw unclenches; the brows lift; the eyes half-close."
+   ],
+   "sound": "Low drone enters (FS-473854); one soft breath.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "13324",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "MTH",
+    "at": "right",
+    "stage": {
+     "@durvasa": "right"
+    },
+    "cam": [
+     0.56,
+     -2.32,
+     1.5
+    ],
+    "target": [
+     1.6,
+     0.0,
+     1.5
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S07",
+   "scene": "01",
+   "dur": 7,
+   "chars": [
+    "@durvasa"
+   ],
+   "beat": "twist",
+   "shot_type": "extreme_close_up",
+   "panel": "durvasa_foresees",
+   "camera": "Extreme close-up on the eyes, 100mm, locked",
+   "lens_mm": 100,
+   "camera_move": "locked",
+   "action": "In @durvasa's half-closed eyes, for a moment, the future he foresees: a deer at a forest edge and a drawn bow.",
+   "frame": "Extreme close-up across @durvasa's eyes, centred; in the wet of his eyes a faint painted 2D reflection of a stag at the edge of a Himalayan glade and a bow drawn back. No arrow flies, nothing is struck.",
+   "motion": [
+    "0-3s: the reflection fades up in both eyes: the stag at the forest edge.",
+    "3-5s: a bow draws back in the reflection; the image trembles.",
+    "5-7s: the reflection fades; he opens his eyes fully."
+   ],
+   "sound": "The drone holds; wind in pines, very far (only in the vision).",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "13324-13327",
+    "verdict": "dramatised"
+   },
+   "blockout": {
+    "set": "MTH",
+    "at": "right",
+    "stage": {
+     "@durvasa": "right"
+    },
+    "cam": [
+     1.0,
+     -1.33,
+     1.55
+    ],
+    "target": [
+     1.6,
+     0.0,
+     1.55
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S08",
+   "scene": "01",
+   "dur": 5,
+   "chars": [
+    "@kunti",
+    "@durvasa"
+   ],
+   "beat": "reaction",
+   "shot_type": "over_the_shoulder",
+   "panel": "he_looks_on_her",
+   "camera": "Over the shoulder, 85mm, locked, over Pritha's shoulder onto Durvasa",
+   "lens_mm": 85,
+   "camera_move": "locked",
+   "action": "@durvasa opens his eyes fully on @kunti; she waits, not knowing what he has seen.",
+   "frame": "Over @kunti's shoulder and coral-beaded plait (soft, frame left foreground) onto @durvasa at frame right of centre; his face now grave and kind, looking straight at her.",
+   "motion": [
+    "0-5s: he looks at her a long moment; she does not move."
+   ],
+   "sound": "Fire, the drone, silence between them.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "13324-13327",
+    "verdict": "dramatised"
+   },
+   "blockout": {
+    "set": "MTH",
+    "at": "right",
+    "stage": {
+     "@kunti": "left",
+     "@durvasa": "right"
+    },
+    "cam": [
+     -2.05,
+     -0.9,
+     1.6
+    ],
+    "target": [
+     1.6,
+     0.0,
+     1.5
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S09",
+   "scene": "01",
+   "dur": 8,
+   "chars": [
+    "@kunti",
+    "@durvasa"
+   ],
+   "beat": "accident",
+   "shot_type": "two_shot",
+   "panel": "the_mantra_given",
+   "camera": "Locked symmetrical two-shot, 35mm, zero camera movement",
+   "lens_mm": 35,
+   "camera_move": "locked",
+   "action": "@durvasa raises one hand and speaks the formula of invocation low; a thin gold thread of light passes from his words to @kunti's joined palms.",
+   "frame": "Strictly symmetrical sacred frame: @durvasa seated at centre-right, @kunti kneeling at centre-left with joined palms, the guest fire exactly between them at the centre line, a calm gold glow; the pavilion posts frame both sides.",
+   "motion": [
+    "0-3s: he raises one hand; the fire flattens and steadies.",
+    "3-8s: his lips move, the formula unheard; a thin 2D gold thread drifts from his lips across the fire to her joined palms."
+   ],
+   "sound": "Fire hush (FS-779877), a chant bed very low (FS-553453), a single sustained tone.",
+   "dialogue": [],
+   "grade": "S",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "13327-13328",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "MTH",
+    "at": "two_shot",
+    "stage": {
+     "@kunti": "left",
+     "@durvasa": "right"
+    },
+    "cam": [
+     0.0,
+     -4.08,
+     0.82
+    ],
+    "target": [
+     0.0,
+     0.0,
+     0.82
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S10",
+   "scene": "01",
+   "dur": 8,
+   "chars": [
+    "@durvasa"
+   ],
+   "beat": "payoff",
+   "shot_type": "close_up",
+   "panel": "what_the_mantra_does",
+   "camera": "Close-up, 85mm, locked, symmetrical",
+   "lens_mm": 85,
+   "camera_move": "locked",
+   "action": "@durvasa tells her what the mantra does.",
+   "frame": "Close-up of @durvasa centred, facing frame left a few degrees, firelight on his face, the gold thread fading in the air before him.",
+   "motion": [
+    "0-8s: he speaks the line slowly, dry and low; on 'children' he lowers his hand."
+   ],
+   "sound": "His voice dry and close; the sustained tone under.",
+   "dialogue": [
+    {
+     "who": "@durvasa",
+     "line": "Those celestials that thou shall summon by this Mantra shall certainly approach thee and give thee children.",
+     "lang": "hi",
+     "lines": "13329-13330",
+     "on_screen": true
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "13328-13330",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "MTH",
+    "at": "right",
+    "stage": {
+     "@durvasa": "right"
+    },
+    "cam": [
+     0.56,
+     -2.32,
+     1.5
+    ],
+    "target": [
+     1.6,
+     0.0,
+     1.5
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S11",
+   "scene": "01",
+   "dur": 6,
+   "chars": [
+    "@kunti"
+   ],
+   "beat": "accident",
+   "shot_type": "insert",
+   "panel": "thread_in_her_palms",
+   "camera": "Insert, 50mm, locked, at chest height",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "The gold thread sinks into @kunti's joined palms and is gone.",
+   "frame": "Medium insert at chest height: @kunti's joined palms at the centre of frame, the coral silk and gold border of her sari behind; the last of the gold thread reaches her fingertips. Hands mid-frame, not a close pick-up.",
+   "motion": [
+    "0-4s: the thread settles into her palms and glows once.",
+    "4-6s: the glow fades into her hands; she bows her head over them."
+   ],
+   "sound": "The tone resolves into fire crackle.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "13327-13330",
+    "verdict": "dramatised"
+   },
+   "blockout": {
+    "set": "MTH",
+    "at": "left",
+    "stage": {
+     "@kunti": "left"
+    },
+    "cam": [
+     -1.6,
+     -1.16,
+     1.0
+    ],
+    "target": [
+     -1.6,
+     0.0,
+     1.0
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S12",
+   "scene": "01",
+   "dur": 5,
+   "chars": [
+    "@kunti"
+   ],
+   "beat": "transition",
+   "shot_type": "close_up",
+   "panel": "pritha_curious",
+   "camera": "Medium close-up, 85mm, locked",
+   "lens_mm": 85,
+   "camera_move": "locked",
+   "action": "That night, alone at a lattice window, @kunti turns the words over in her mind and looks east, curious.",
+   "frame": "Medium close-up of @kunti at a carved lattice window at night, a clay lamp beside her, moonlight through the lattice on her face; she faces frame right toward the east, where the sky is still dark; her lips shape words without sound.",
+   "motion": [
+    "0-3s: her lips move silently over the mantra.",
+    "3-5s: a small curious smile; she decides."
+   ],
+   "sound": "Night crickets (FS-594558), lamp flame (FS-680476).",
+   "dialogue": [],
+   "grade": "B",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "13330-13332",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "MTH",
+    "at": "left",
+    "stage": {
+     "@kunti": "left"
+    },
+    "cam": [
+     -0.56,
+     -2.32,
+     1.5
+    ],
+    "target": [
+     -1.6,
+     0.0,
+     1.5
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  }
+ ]
+}

@@ -1,0 +1,718 @@
+{
+ "episode": "s1e02_the_river_and_the_vow_sc07",
+ "title": "The River and the Vow: Seven Sons to the River (Scene 07)",
+ "runtime_s": 95,
+ "aspect": "16:9 with 2.39:1 letterbox; subject inside the 9:16 centre band for Shorts",
+ "source": "Ganguli, Adi Parva (mahabharat-research/source/B01-adi.txt) lines 11995-12003",
+ "location": "The deep pool below the great banyan on the Ganga, white sand and kasha grass, at seven different times of the year (seven skies, seven seasons); the Kuru palace far off on the bank. One interior: the palace chamber by lamplight (S13-S14).",
+ "status": "draft (claude, 2026-12-13); sai approves the scene list and grades",
+ "route_status": "proposed 2026-12-13; sai approves (decision A: AI only for establishing_wide, crowd, sky, water)",
+ "screen_direction": "Ganga RIGHT at the water, facing into the river with her back to camera; Santanu LEFT on the bank behind her, among the banyan roots, facing right. The same in the palace: Ganga RIGHT, Santanu LEFT.",
+ "scenes": [
+  {
+   "id": "07",
+   "title": "Seven Sons to the River",
+   "lines": "11997-12003",
+   "verdict": "canon + dramatised",
+   "dur_s": 95,
+   "world_code": "GNG",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "anchors": [
+    "E02-07-01",
+    "E02-07-02",
+    "E02-07-03",
+    "E02-07-04",
+    "E02-07-05",
+    "E02-07-06"
+   ]
+  }
+ ],
+ "acts": [
+  {
+   "name": "I. The first son",
+   "from": "S01",
+   "to": "S06"
+  },
+  {
+   "name": "II. The silence",
+   "from": "S07",
+   "to": "S09"
+  },
+  {
+   "name": "III. Seven times",
+   "from": "S10",
+   "to": "S14"
+  }
+ ],
+ "shots": [
+  {
+   "id": "S01",
+   "scene": "07",
+   "dur": 7,
+   "chars": [
+    "@ganga"
+   ],
+   "beat": "hook",
+   "shot_type": "water",
+   "panel": "first_son_dawn",
+   "camera": "Extreme wide, 24mm, locked, dawn",
+   "lens_mm": 24,
+   "camera_move": "locked",
+   "action": "At dawn @ganga carries her first-born son to the deep pool below the banyan.",
+   "frame": "Dawn on the deep pool, mist knee-high, the banyan's root curtain at frame left. @ganga small at the water's edge, right of centre inside the 9:16 band, her back to us, a bundle of white cloth in her arms; her aquamarine veil-scarf trails on the sand behind her.",
+   "motion": [
+    "0-4s: mist drifts across the still pool; one bird calls.",
+    "4-7s: @ganga steps from the sand into the first ripples."
+   ],
+   "sound": "River very quiet (FS-826884); one bird (FS-614404); low drone enters.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "ai",
+   "route_note": "Pool, mist and dawn sky plate (water): image-to-video from our L_Ganga render. Ganga and the bundle are 3D, composited on top; the release itself is the 3D shot S04.",
+   "ref": "",
+   "canon": {
+    "lines": "11997-12000",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "GNG",
+    "at": "water",
+    "stage": {
+     "@ganga": "right"
+    },
+    "cam": [
+     1.6,
+     -15.93,
+     3.88
+    ],
+    "target": [
+     1.6,
+     0.0,
+     1.01
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S02",
+   "scene": "07",
+   "dur": 6,
+   "chars": [
+    "@ganga"
+   ],
+   "beat": "setup",
+   "shot_type": "medium",
+   "panel": "into_the_shallows",
+   "camera": "Medium from behind, 35mm, slow push-in",
+   "lens_mm": 35,
+   "camera_move": "slow_push",
+   "action": "@ganga walks into the shallows, the white bundle held close, and the mist parts round her.",
+   "frame": "Medium from behind and a little to the left: @ganga centred, knee-deep, Ganga's white-and-aquamarine silk, loose knee-length hair, pearls, the white bundle at her chest; her hair floats on the water's surface behind her like a current.",
+   "motion": [
+    "0-6s: she wades forward three steps; the mist opens round her; the camera eases in behind her."
+   ],
+   "sound": "Water round her steps (FS-826884); the drone holds.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "11999-12000",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "GNG",
+    "at": "water",
+    "stage": {
+     "@ganga": "water"
+    },
+    "cam": [
+     0.8,
+     1.64,
+     0.94
+    ],
+    "target": [
+     0.8,
+     4.2,
+     0.94
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S03",
+   "scene": "07",
+   "dur": 6,
+   "chars": [
+    "@ganga"
+   ],
+   "beat": "twist",
+   "shot_type": "close_up",
+   "panel": "the_smile",
+   "camera": "Close-up profile, 85mm, locked",
+   "lens_mm": 85,
+   "camera_move": "locked",
+   "action": "@ganga looks down at the child with a faint, private smile.",
+   "frame": "Close-up of @ganga in profile facing frame right toward the river, eyes lowered to the white cloth at the bottom of frame, a faint private smile; dawn gold on her face, cool blue on the water behind. Only the edge of the cloth is in frame: no infant face.",
+   "motion": [
+    "0-4s: she looks down; the smile comes slowly.",
+    "4-6s: she lifts her eyes to the river."
+   ],
+   "sound": "Silence under the drone; water lapping.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "12000-12001, 12003-12004",
+    "verdict": "dramatised",
+    "note": "Ganguli gives the smile at the eighth birth, 'as before ... smilingly' (12004): 'as before' means she smiled every time."
+   },
+   "blockout": {
+    "set": "GNG",
+    "at": "water",
+    "stage": {
+     "@ganga": "water"
+    },
+    "cam": [
+     0.8,
+     1.66,
+     1.2
+    ],
+    "target": [
+     0.8,
+     4.2,
+     1.2
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S04",
+   "scene": "07",
+   "dur": 6,
+   "chars": [
+    "@ganga"
+   ],
+   "beat": "accident",
+   "shot_type": "insert",
+   "panel": "the_first_release",
+   "camera": "Insert on the water, 50mm, locked",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "@ganga's hands lower the white bundle to the water: 'This is for thy good.'",
+   "frame": "Locked frame on the water surface, centred, and @ganga's hands only from the forearms down, gold bangles catching the dawn; the white bundle touches the surface. No face of the child, no body: only cloth, hands and water.",
+   "motion": [
+    "0-4s: her hands lower the bundle to the surface.",
+    "4-6s: her hands open; the cloth settles on the water."
+   ],
+   "sound": "Ganga VO, quiet and kind; the water.",
+   "dialogue": [
+    {
+     "who": "@ganga",
+     "line": "This is for thy good.",
+     "lang": "hi",
+     "lines": "12000-12001",
+     "on_screen": false
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "11999-12001",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "GNG",
+    "at": "water",
+    "stage": {
+     "@ganga": "water"
+    },
+    "cam": [
+     0.8,
+     3.04,
+     0.7
+    ],
+    "target": [
+     0.8,
+     4.2,
+     0.7
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S05",
+   "scene": "07",
+   "dur": 6,
+   "chars": [],
+   "beat": "accident",
+   "shot_type": "extreme_close_up",
+   "panel": "water_closes",
+   "camera": "Extreme close-up, 100mm, locked, top-down",
+   "lens_mm": 100,
+   "camera_move": "locked",
+   "action": "The water closes over the white cloth; silver rings spread across the pool.",
+   "frame": "Top-down extreme close-up of the pool surface at frame centre: the last fold of white cloth sinking out of sight, concentric silver rings opening outward across the frame.",
+   "motion": [
+    "0-2s: the last fold of cloth slips under.",
+    "2-6s: the rings widen to the frame edges and calm."
+   ],
+   "sound": "Water closing over cloth (Foley); then nothing.",
+   "dialogue": [],
+   "grade": "S",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "12001",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "GNG",
+    "at": "water",
+    "stage": {},
+    "cam": [
+     0.8,
+     3.43,
+     0.94
+    ],
+    "target": [
+     0.8,
+     4.2,
+     -0.3
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S06",
+   "scene": "07",
+   "dur": 6,
+   "chars": [
+    "@ganga"
+   ],
+   "beat": "reaction",
+   "shot_type": "wide",
+   "panel": "the_light_rises",
+   "camera": "Wide, 35mm, slow tilt up",
+   "lens_mm": 35,
+   "camera_move": "tilt_up",
+   "action": "Where the rings were, a thin column of silver light rises out of the pool into the dawn sky.",
+   "frame": "Wide: the calm pool with @ganga standing at right in the water, empty-handed, her back to us; at frame centre a thin column of silver light rises from the water toward the sky.",
+   "motion": [
+    "0-3s: the light lifts from the water.",
+    "3-6s: tilt up with it until it thins into the morning sky."
+   ],
+   "sound": "One high bell as the light rises (FS-671260), the first of seven, each a semitone lower.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "12001, 12020-12022",
+    "verdict": "dramatised",
+    "note": "Ganguli: they 'sank to rise no more' (12001); the rising light is our image of the Vasu set free (12020-12022)."
+   },
+   "blockout": {
+    "set": "GNG",
+    "at": "water",
+    "stage": {
+     "@ganga": "water"
+    },
+    "cam": [
+     0.8,
+     -4.17,
+     1.71
+    ],
+    "target": [
+     0.8,
+     4.2,
+     0.71
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S07",
+   "scene": "07",
+   "dur": 7,
+   "chars": [
+    "@shantanu"
+   ],
+   "beat": "reaction",
+   "shot_type": "close_up",
+   "panel": "the_silence",
+   "camera": "Close-up, 85mm, locked",
+   "lens_mm": 85,
+   "camera_move": "locked",
+   "action": "On the bank, @shantanu starts forward half a step, stops, and lowers his eyes.",
+   "frame": "Close-up of @shantanu at frame left of centre, among the banyan roots, half in shadow, facing right toward the river; plum uttariya, stepped gold crown with the purple stone; jaw tight.",
+   "motion": [
+    "0-3s: he leans forward half a step, mouth opening.",
+    "3-7s: he stops, closes his mouth and lowers his eyes."
+   ],
+   "sound": "His breath; the river (FS-251655).",
+   "dialogue": [],
+   "grade": "S",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "12001-12003",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "GNG",
+    "at": "left",
+    "stage": {
+     "@shantanu": "left"
+    },
+    "cam": [
+     -0.56,
+     -2.32,
+     1.5
+    ],
+    "target": [
+     -1.6,
+     0.0,
+     1.5
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S08",
+   "scene": "07",
+   "dur": 5,
+   "chars": [
+    "@shantanu"
+   ],
+   "beat": "reaction",
+   "shot_type": "insert",
+   "panel": "fist_on_the_root",
+   "camera": "Insert, 100mm, locked",
+   "lens_mm": 100,
+   "camera_move": "locked",
+   "action": "@shantanu's hand closes hard on a banyan root, and slowly opens.",
+   "frame": "Insert at frame centre: @shantanu's hand with its heavy gold armlet and leather bracer gripping a hanging banyan root, knuckles pale.",
+   "motion": [
+    "0-3s: the fist tightens on the root.",
+    "3-5s: the fingers open, one by one."
+   ],
+   "sound": "Bark creak; the river.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "12002-12003",
+    "verdict": "dramatised"
+   },
+   "blockout": {
+    "set": "GNG",
+    "at": "left",
+    "stage": {
+     "@shantanu": "left"
+    },
+    "cam": [
+     -1.6,
+     -2.32,
+     1.0
+    ],
+    "target": [
+     -1.6,
+     0.0,
+     1.0
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S09",
+   "scene": "07",
+   "dur": 7,
+   "chars": [
+    "@shantanu",
+    "@ganga"
+   ],
+   "beat": "twist",
+   "shot_type": "over_the_shoulder",
+   "panel": "she_comes_back_smiling",
+   "camera": "Over-the-shoulder from Santanu onto Ganga, 50mm, locked",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "@ganga walks back up from the water, empty-handed and easy, past @shantanu.",
+   "frame": "Over @shantanu's plum-clad shoulder (frame left, soft) onto @ganga at right of centre walking up out of the shallows toward him, hands empty, hair wet at the ends, calm and smiling.",
+   "motion": [
+    "0-5s: she walks up the sand toward him.",
+    "5-7s: she passes him with a light touch on his arm; he does not turn."
+   ],
+   "sound": "Wet footsteps on sand; the drone thins.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "12001-12003",
+    "verdict": "dramatised"
+   },
+   "blockout": {
+    "set": "GNG",
+    "at": "two_shot",
+    "stage": {
+     "@shantanu": "left",
+     "@ganga": "right"
+    },
+    "cam": [
+     -2.05,
+     -0.9,
+     1.6
+    ],
+    "target": [
+     1.6,
+     0.0,
+     1.5
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S10",
+   "scene": "07",
+   "dur": 8,
+   "chars": [
+    "@ganga"
+   ],
+   "beat": "transition",
+   "shot_type": "wide",
+   "panel": "seasons_one",
+   "camera": "Locked wide, 35mm, same set-up as S01, three repeats",
+   "lens_mm": 35,
+   "camera_move": "locked",
+   "action": "The same walk to the water, three more times: summer haze, monsoon rain, autumn gold.",
+   "frame": "One locked frame of the pool and banyan, @ganga at the water's edge right of centre with a white bundle, repeated under three skies: white summer haze; grey monsoon rain pocking the water; clear autumn gold with kasha grass in flower.",
+   "motion": [
+    "0-3s: summer haze; a light rises.",
+    "3-6s: monsoon rain; a light rises.",
+    "6-8s: autumn gold; a light rises."
+   ],
+   "sound": "Three bell tones, each a semitone lower; rain (FS-387912) under the second; thunder far off (FS-376828).",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "11999-12003",
+    "verdict": "dramatised"
+   },
+   "blockout": {
+    "set": "GNG",
+    "at": "water",
+    "stage": {
+     "@ganga": "water"
+    },
+    "cam": [
+     0.8,
+     -4.17,
+     1.71
+    ],
+    "target": [
+     0.8,
+     4.2,
+     0.71
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S11",
+   "scene": "07",
+   "dur": 8,
+   "chars": [
+    "@ganga"
+   ],
+   "beat": "transition",
+   "shot_type": "wide",
+   "panel": "seasons_two",
+   "camera": "Locked wide, 35mm, same set-up, three repeats",
+   "lens_mm": 35,
+   "camera_move": "locked",
+   "action": "Three more times: early-winter mist, late-winter frost, spring blossom.",
+   "frame": "The same locked frame: blue early-winter mist; pale late-winter frost on the sand; spring, the banyan in new leaf and blossom drifting on the pool. @ganga at the water each time, a white bundle in her arms, her back to us.",
+   "motion": [
+    "0-3s: winter mist; a light rises.",
+    "3-6s: frost; a light rises.",
+    "6-8s: spring blossom; the seventh light rises; then the last bell rings out to silence."
+   ],
+   "sound": "Three more bells, lower each time; silence after the seventh.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "11999-12003",
+    "verdict": "dramatised"
+   },
+   "blockout": {
+    "set": "GNG",
+    "at": "water",
+    "stage": {
+     "@ganga": "water"
+    },
+    "cam": [
+     0.8,
+     -4.17,
+     1.71
+    ],
+    "target": [
+     0.8,
+     4.2,
+     0.71
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S12",
+   "scene": "07",
+   "dur": 8,
+   "chars": [],
+   "beat": "transition",
+   "shot_type": "sky",
+   "panel": "seven_lights",
+   "camera": "Wide, 28mm, slow tilt up",
+   "lens_mm": 28,
+   "camera_move": "tilt_up",
+   "action": "Night: seven calm lights hang in a row in the sky above the river; an eighth place is empty.",
+   "frame": "Tilt from the dark pool to the night sky above the banyan: seven calm points of light in a row at frame centre, a gap where an eighth would be.",
+   "motion": [
+    "0-4s: tilt up from the dark water.",
+    "4-8s: the seven lights pulse once together."
+   ],
+   "sound": "Night insects (FS-268962); a held drone.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Night sky and river plate (sky): image-to-video from our own painted key frame; the seven lights are our 2D FX layer on top.",
+   "ref": "",
+   "canon": {
+    "lines": "12001, 12020-12022",
+    "verdict": "dramatised"
+   },
+   "blockout": {
+    "set": "GNG",
+    "at": "sky",
+    "stage": {},
+    "cam": [
+     0.0,
+     -6.0,
+     1.6
+    ],
+    "target": [
+     0.0,
+     9.0,
+     5.5
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S13",
+   "scene": "07",
+   "dur": 8,
+   "chars": [
+    "@shantanu",
+    "@ganga"
+   ],
+   "beat": "setup",
+   "shot_type": "two_shot",
+   "panel": "the_kept_silence",
+   "camera": "Two-shot, 50mm, locked",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "In the palace by lamplight @ganga laughs and plays as before; @shantanu cannot meet her eyes.",
+   "frame": "Palace chamber by lamplight, a clay deepam between them: @ganga at right of centre, bright and easy, turned toward him; @shantanu at left of centre facing right but turned half away, staring at the flame. Both faces inside the centre band.",
+   "motion": [
+    "0-5s: she speaks and laughs softly (no line); he stares at the lamp.",
+    "5-8s: she touches his shoulder; he does not turn."
+   ],
+   "sound": "Lamp flame (FS-510767), a distant vina; silence between them.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "11995-12003",
+    "verdict": "dramatised"
+   },
+   "blockout": {
+    "set": "HST",
+    "at": "two_shot",
+    "stage": {
+     "@shantanu": "left",
+     "@ganga": "right"
+    },
+    "cam": [
+     0.0,
+     -5.83,
+     1.27
+    ],
+    "target": [
+     0.0,
+     0.0,
+     1.27
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S14",
+   "scene": "07",
+   "dur": 7,
+   "chars": [
+    "@shantanu",
+    "@ganga"
+   ],
+   "beat": "payoff",
+   "shot_type": "close_up",
+   "panel": "he_says_nothing",
+   "camera": "Close-up, 85mm, slow push-in",
+   "lens_mm": 85,
+   "camera_move": "slow_push",
+   "action": "@shantanu stays still, lips pressed shut; he says nothing, lest she leave him.",
+   "frame": "Close-up of @shantanu at frame centre facing right, the lamp flame warm on his face; @ganga soft and out of focus behind him at frame right, still smiling.",
+   "motion": [
+    "0-5s: slow push-in; he does not move at all.",
+    "5-7s: he closes his eyes. Hold to black."
+   ],
+   "sound": "The flame; nothing else. Cut to silence.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "12002-12003",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "HST",
+    "at": "centre",
+    "stage": {
+     "@shantanu": "centre",
+     "@ganga": "background"
+    },
+    "cam": [
+     0.0,
+     -0.18,
+     1.5
+    ],
+    "target": [
+     0.0,
+     2.36,
+     1.5
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  }
+ ]
+}

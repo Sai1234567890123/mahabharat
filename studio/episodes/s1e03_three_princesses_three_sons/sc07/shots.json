@@ -1,0 +1,726 @@
+{
+ "episode": "s1e03_three_princesses_three_sons_sc07",
+ "title": "Three Princesses, Three Sons: Amba's Road (flash-forward) (Scene 07)",
+ "runtime_s": 70,
+ "aspect": "16:9 with 2.39:1 letterbox; subject inside the 9:16 centre band for Shorts",
+ "source": "Ganguli, Udyoga Parva (mahabharat-research/source/B05-udyoga.txt) lines 20725-20828 and 22153-22274 (flash-forward; the Adi Parva text for this episode is mahabharat-research/source/B01-adi.txt)",
+ "location": "Gate of the Salwa king's city, then a forest asylum, then the Yamuna bank at night",
+ "status": "draft (claude, 2026-12-13); sai approves the scene list and grades",
+ "route_status": "proposed 2026-12-13; sai approves (decision A: AI only for establishing_wide, crowd, sky, water)",
+ "screen_direction": "Salwa RIGHT facing left on his gate steps; Amba LEFT facing right below him, and walking away screen-left once the gate shuts; at the pyre she is centred, back to camera.",
+ "scenes": [
+  {
+   "id": "07",
+   "title": "Amba's Road (flash-forward)",
+   "lines": "B05 20718-20828, B05 22153-22274",
+   "verdict": "dramatised",
+   "dur_s": 70,
+   "world_code": "GNG",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "anchors": [
+    "E03-07-01",
+    "E03-07-02",
+    "E03-07-03",
+    "E03-07-04"
+   ]
+  }
+ ],
+ "acts": [
+  {
+   "name": "I. The gate",
+   "from": "S01",
+   "to": "S06"
+  },
+  {
+   "name": "II. Whom shall I blame",
+   "from": "S07",
+   "to": "S09"
+  },
+  {
+   "name": "III. The vow",
+   "from": "S10",
+   "to": "S13"
+  }
+ ],
+ "shots": [
+  {
+   "id": "S01",
+   "scene": "07",
+   "dur": 5,
+   "chars": [],
+   "beat": "hook",
+   "shot_type": "establishing_wide",
+   "panel": "the_city_of_saubha",
+   "camera": "Extreme wide, 24mm, slow push-in, afternoon",
+   "lens_mm": 24,
+   "camera_move": "slow_push",
+   "action": "A small party, a princess with old Brahmanas and her nurse, comes up the road to the walled city of the Salwa king.",
+   "frame": "Afternoon: a walled city of pale stone on a rise above a river plain, one great gate at frame centre-right; on the road from frame left a tiny party of figures in white and one in red climbs toward the gate.",
+   "motion": [
+    "0-5s: slow push toward the gate; the small party moves up the road from left to right."
+   ],
+   "sound": "Wind over the plain, far city noise.",
+   "dialogue": [],
+   "grade": "C",
+   "route": "ai",
+   "route_note": "City, plain and sky plate, image-to-video from our Unreal render (HST gate and wall kit re-dressed, depth + first frame). The party is 3D proxies composited on top; no face readable.",
+   "ref": "",
+   "canon": {
+    "lines": "B05 20725-20729",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "GNG",
+    "at": "gate",
+    "stage": {},
+    "cam": [
+     0.0,
+     -26.12,
+     6.35
+    ],
+    "target": [
+     0.0,
+     -7.0,
+     1.0
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S02",
+   "scene": "07",
+   "dur": 5,
+   "chars": [
+    "@amba",
+    "@salwa"
+   ],
+   "beat": "setup",
+   "shot_type": "wide",
+   "panel": "amba_at_the_gate",
+   "camera": "Wide, 35mm, locked; Salwa RIGHT on the gate steps, Amba LEFT below",
+   "lens_mm": 35,
+   "camera_move": "locked",
+   "action": "At the foot of the gate steps @amba tells @salwa she has come to him, expectant of him.",
+   "frame": "Wide: stone gate steps rising to frame right; @salwa at the top RIGHT in kingfisher blue with his peacock-plumed silver crown; @amba LEFT at the foot of the steps in red, face lifted to him; two old Brahmanas and her nurse waiting behind her.",
+   "motion": [
+    "0-5s: she speaks up to him, palms open; he listens with a smile."
+   ],
+   "sound": "City noise far off; wind.",
+   "dialogue": [
+    {
+     "who": "@amba",
+     "line": "I come, O thou of mighty arms, expectant of thee.",
+     "lang": "hi",
+     "lines": "B05 20729-20731",
+     "on_screen": true
+    }
+   ],
+   "grade": "B",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "B05 20727-20731",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "GNG",
+    "at": "gate",
+    "stage": {
+     "@amba": "left",
+     "@salwa": "right"
+    },
+    "cam": [
+     0.0,
+     -8.37,
+     2.01
+    ],
+    "target": [
+     0.0,
+     0.0,
+     1.01
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S03",
+   "scene": "07",
+   "dur": 6,
+   "chars": [
+    "@salwa"
+   ],
+   "beat": "twist",
+   "shot_type": "close_up",
+   "panel": "salwa_laughs",
+   "camera": "Close-up, 85mm, locked; Salwa RIGHT facing left, looking down",
+   "lens_mm": 85,
+   "camera_move": "locked",
+   "action": "@salwa laughs: he no longer desires her, who was to be wedded to another.",
+   "frame": "Close-up of @salwa RIGHT facing left and down, a quick bright laugh, restless dark eyes, the peacock plume behind his silver crown catching the sun; the dark gate arch behind him.",
+   "motion": [
+    "0-2s: he laughs, too early.",
+    "2-6s: he speaks, still smiling."
+   ],
+   "sound": "His laugh; wind.",
+   "dialogue": [
+    {
+     "who": "@salwa",
+     "line": "I no longer desire to make a wife of thee who wast to be wedded to another.",
+     "lang": "hi",
+     "lines": "B05 20731-20733",
+     "on_screen": true
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "B05 20731-20733",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "GNG",
+    "at": "right",
+    "stage": {
+     "@salwa": "right"
+    },
+    "cam": [
+     0.56,
+     -2.32,
+     1.5
+    ],
+    "target": [
+     1.6,
+     0.0,
+     1.5
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S04",
+   "scene": "07",
+   "dur": 5,
+   "chars": [
+    "@amba",
+    "@salwa"
+   ],
+   "beat": "twist",
+   "shot_type": "over_the_shoulder",
+   "panel": "thou_didst_go_cheerfully",
+   "camera": "Over-the-shoulder, 50mm, past Amba LEFT up to Salwa RIGHT, locked",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "@salwa says she went with Bhishma cheerfully.",
+   "frame": "Over @amba's left shoulder (soft, frame left) up the steps to @salwa RIGHT, half-turned away already, one hand flicking toward the road.",
+   "motion": [
+    "0-5s: he speaks down to her and half-turns."
+   ],
+   "sound": "Wind; a guard's spear-butt on stone.",
+   "dialogue": [
+    {
+     "who": "@salwa",
+     "line": "When Bhishma took thee away, thou didst go with him cheerfully.",
+     "lang": "hi",
+     "lines": "B05 20735-20736",
+     "on_screen": true
+    }
+   ],
+   "grade": "B",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "B05 20734-20736",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "GNG",
+    "at": "two_shot",
+    "stage": {
+     "@amba": "left",
+     "@salwa": "right"
+    },
+    "cam": [
+     -2.05,
+     -0.9,
+     1.6
+    ],
+    "target": [
+     1.6,
+     0.0,
+     1.5
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S05",
+   "scene": "07",
+   "dur": 5,
+   "chars": [
+    "@amba"
+   ],
+   "beat": "reaction",
+   "shot_type": "close_up",
+   "panel": "cheerful_i_was_not",
+   "camera": "Close-up, 85mm, locked; Amba LEFT facing right, looking up",
+   "lens_mm": 85,
+   "camera_move": "locked",
+   "action": "@amba answers that she was not cheerful; she wept all the while.",
+   "frame": "Close-up of @amba LEFT facing right, looking up the steps, eyes bright with tears that do not fall, chin level, the red veil lifted by wind.",
+   "motion": [
+    "0-5s: she speaks; her voice catches once and steadies."
+   ],
+   "sound": "Wind; Amba's theme, sarangi (FS-532428), under the line.",
+   "dialogue": [
+    {
+     "who": "@amba",
+     "line": "Cheerful I was not when taken away by Bhishma. I was weeping all the while.",
+     "lang": "hi",
+     "lines": "B05 20746-20747",
+     "on_screen": true
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "B05 20744-20747",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "GNG",
+    "at": "left",
+    "stage": {
+     "@amba": "left"
+    },
+    "cam": [
+     -0.56,
+     -2.32,
+     1.5
+    ],
+    "target": [
+     -1.6,
+     0.0,
+     1.5
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S06",
+   "scene": "07",
+   "dur": 5,
+   "chars": [
+    "@amba",
+    "@salwa"
+   ],
+   "beat": "payoff",
+   "shot_type": "wide",
+   "panel": "go_go",
+   "camera": "Wide, 35mm, locked; same set-up as S02",
+   "lens_mm": 35,
+   "camera_move": "locked",
+   "action": "@salwa waves her away twice, 'Go, go', and turns inside; the gate closes on @amba.",
+   "frame": "Same wide as S02: @salwa RIGHT at the top of the steps waves her off twice and turns into the dark gate; the great wooden doors swing shut; @amba LEFT alone at the foot of the steps.",
+   "motion": [
+    "0-3s: he waves twice and turns.",
+    "3-5s: the gate doors close; she stands still."
+   ],
+   "sound": "A heavy wooden gate closing; then only wind.",
+   "dialogue": [
+    {
+     "who": "@salwa",
+     "line": "Go, go. I am in terror of Bhishma; thou art Bhishma's capture.",
+     "lang": "hi",
+     "lines": "B05 20777-20779",
+     "on_screen": true
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "B05 20775-20779",
+    "verdict": "canon",
+    "note": "Compresses Amba's long plea (B05 20746-20770). Her last words to him, 'the righteous will be my protectors, for truth is indestructible' (B05 20769-20770), are left for the Udyoga season."
+   },
+   "blockout": {
+    "set": "GNG",
+    "at": "gate",
+    "stage": {
+     "@amba": "left",
+     "@salwa": "right"
+    },
+    "cam": [
+     0.0,
+     -8.37,
+     2.01
+    ],
+    "target": [
+     0.0,
+     0.0,
+     1.01
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S07",
+   "scene": "07",
+   "dur": 5,
+   "chars": [
+    "@amba"
+   ],
+   "beat": "transition",
+   "shot_type": "medium",
+   "panel": "out_of_the_city",
+   "camera": "Medium, 50mm, handheld, walking with her",
+   "lens_mm": 50,
+   "camera_move": "handheld",
+   "action": "@amba walks out of the city alone, grieving, the wind pulling at her veil.",
+   "frame": "Medium, walking with @amba as she leaves the gate behind, moving screen-left along the road; her red veil streams in the wind; the shut gate dark and small behind her at frame right.",
+   "motion": [
+    "0-5s: she walks fast, head down; the camera keeps pace; far off an osprey cries."
+   ],
+   "sound": "Wind (FS-742617), her footsteps on dust, one far osprey cry.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "B05 20779-20781",
+    "verdict": "dramatised",
+    "note": "Ganguli: she left the city 'wailing like a she-osprey' (B05 20780-20781). We keep her face dry and give the cry to a real bird far off."
+   },
+   "blockout": {
+    "set": "GNG",
+    "at": "left",
+    "stage": {
+     "@amba": "left"
+    },
+    "cam": [
+     -0.1,
+     -3.33,
+     1.24
+    ],
+    "target": [
+     -1.6,
+     0.0,
+     1.24
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S08",
+   "scene": "07",
+   "dur": 6,
+   "chars": [
+    "@amba"
+   ],
+   "beat": "twist",
+   "shot_type": "close_up",
+   "panel": "whom_shall_i_blame",
+   "camera": "Close-up, 85mm, handheld, then still",
+   "lens_mm": 85,
+   "camera_move": "handheld",
+   "action": "@amba stops on the road and asks whom she should blame.",
+   "frame": "Close-up of @amba LEFT facing right, stopped on the open road, wind in her hair and veil, the plain behind her; she speaks to herself, eyes searching.",
+   "motion": [
+    "0-4s: she stops; the handheld camera settles.",
+    "4-6s: she asks, and her eyes go still."
+   ],
+   "sound": "Wind; a low drone (FS-473854) begins.",
+   "dialogue": [
+    {
+     "who": "@amba",
+     "line": "Whom then shall I blame? Myself? Or the invincible Bhishma?",
+     "lang": "hi",
+     "lines": "B05 20812-20813",
+     "on_screen": true
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "B05 20808-20813",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "GNG",
+    "at": "left",
+    "stage": {
+     "@amba": "left"
+    },
+    "cam": [
+     -0.56,
+     -2.32,
+     1.5
+    ],
+    "target": [
+     -1.6,
+     0.0,
+     1.5
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S09",
+   "scene": "07",
+   "dur": 5,
+   "chars": [
+    "@amba"
+   ],
+   "beat": "twist",
+   "shot_type": "extreme_close_up",
+   "panel": "her_face_sets",
+   "camera": "Extreme close-up, 100mm, locked on her eyes",
+   "lens_mm": 100,
+   "camera_move": "locked",
+   "action": "@amba settles it: Bhishma is the cause, and her vengeance shall fall on him.",
+   "frame": "Extreme close-up of @amba's eyes and brow, the jasmine gone from her hair; her look hardens and fixes frame right, toward Hastinapura.",
+   "motion": [
+    "0-3s: she speaks low.",
+    "3-5s: her eyes fix and do not move."
+   ],
+   "sound": "The drone rises; the wind drops away.",
+   "dialogue": [
+    {
+     "who": "@amba",
+     "line": "The cause of my affliction is Bhishma. My vengeance should fall upon him.",
+     "lang": "hi",
+     "lines": "B05 20823-20826",
+     "on_screen": true
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "B05 20823-20827",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "GNG",
+    "at": "left",
+    "stage": {
+     "@amba": "left"
+    },
+    "cam": [
+     -1.0,
+     -1.33,
+     1.55
+    ],
+    "target": [
+     -1.6,
+     0.0,
+     1.55
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S10",
+   "scene": "07",
+   "dur": 6,
+   "chars": [
+    "@amba"
+   ],
+   "beat": "transition",
+   "shot_type": "medium",
+   "panel": "penance_like_a_post",
+   "camera": "Medium, 35mm, locked time-lapse",
+   "lens_mm": 35,
+   "camera_move": "locked",
+   "action": "Among the ascetics @amba stands in penance, unmoved like a post, while the seasons pass over her.",
+   "frame": "A forest asylum: @amba at frame centre in bark cloth, hair matted, thin, standing upright and still; around her light, rain and falling leaves cycle by time-lapse; she never moves.",
+   "motion": [
+    "0-3s: sun and shadow race across her; leaves fall.",
+    "3-6s: rain sweeps through; she stays still."
+   ],
+   "sound": "Forest ambience cycling through rain (FS-671409) and birds (FS-653946); slow drone.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "B05 22153-22156",
+    "verdict": "dramatised",
+    "note": "'Without food, emaciated, dry, with matted locks ... for six months she lived on air only, and stood unmoved like a street-post' (B05 22154-22156). Years compressed to one time-lapse."
+   },
+   "blockout": {
+    "set": "HRM",
+    "at": "centre",
+    "stage": {
+     "@amba": "centre"
+    },
+    "cam": [
+     0.0,
+     -2.21,
+     1.24
+    ],
+    "target": [
+     0.0,
+     0.35,
+     1.24
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S11",
+   "scene": "07",
+   "dur": 5,
+   "chars": [
+    "@amba"
+   ],
+   "beat": "transition",
+   "shot_type": "water",
+   "panel": "standing_in_the_yamuna",
+   "camera": "Wide, 35mm, locked, dawn mist on the river",
+   "lens_mm": 35,
+   "camera_move": "locked",
+   "action": "@amba stands for a year in the waters of the Yamuna.",
+   "frame": "Dawn on the wide Yamuna, low mist on still water; @amba a small dark figure at frame centre standing waist-deep, motionless; the far bank lost in haze.",
+   "motion": [
+    "0-5s: mist drifts across the water past her; the light grows from grey to pale gold; she does not move."
+   ],
+   "sound": "Still river (FS-622686), a far bird.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Water, mist and sky plate, image-to-video from our Unreal L_Ganga river render (Yamuna dressing, depth + first frame). Amba is a 3D figure composited on top, small in frame; no close shot in this plate.",
+   "ref": "",
+   "canon": {
+    "lines": "B05 22156-22159",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "GNG",
+    "at": "water",
+    "stage": {
+     "@amba": "water"
+    },
+    "cam": [
+     0.8,
+     -19.04,
+     4.89
+    ],
+    "target": [
+     0.8,
+     4.2,
+     0.71
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S12",
+   "scene": "07",
+   "dur": 7,
+   "chars": [
+    "@amba"
+   ],
+   "beat": "twist",
+   "shot_type": "wide",
+   "panel": "yamuna_pyre",
+   "camera": "Wide, 24mm, locked symmetrical, night",
+   "lens_mm": 24,
+   "camera_move": "locked",
+   "action": "On the Yamuna bank at night @amba has built a great pyre and set fire to it herself.",
+   "frame": "Symmetrical night frame: the dark Yamuna behind, a tall blaze on the bank at frame centre; @amba a black silhouette at frame centre-bottom, small against the flame, standing still, facing it; sparks rising into the dark.",
+   "motion": [
+    "0-4s: the fire takes; sparks climb.",
+    "4-7s: she takes one step toward it and stops."
+   ],
+   "sound": "Fire roar (FS-779877), river at night (FS-658081).",
+   "dialogue": [],
+   "grade": "S",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "B05 22269-22272",
+    "verdict": "dramatised",
+    "note": "She builds and lights the pyre 'in the very sight of those great Rishis' (B05 22270-22272). The Rishis are left out to keep the frame bare; fire and silhouette only."
+   },
+   "blockout": {
+    "set": "GNG",
+    "at": "centre",
+    "stage": {
+     "@amba": "centre"
+    },
+    "cam": [
+     0.0,
+     -5.34,
+     1.7
+    ],
+    "target": [
+     0.0,
+     0.4,
+     1.01
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S13",
+   "scene": "07",
+   "dur": 5,
+   "chars": [
+    "@amba"
+   ],
+   "beat": "payoff",
+   "shot_type": "medium",
+   "panel": "for_bhishmas_destruction",
+   "camera": "Medium, 50mm, locked; silhouette against the flame",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "At the edge of the fire @amba speaks her vow; CUT to black before she reaches the flame.",
+   "frame": "Medium silhouette of @amba from behind at frame centre, black against the orange blaze, veil edge lifting in the heat; nothing of the fire's heart is seen behind her shape.",
+   "motion": [
+    "0-3s: she speaks the vow, not turning.",
+    "3-4s: CUT to black on the crack of the fire.",
+    "4-5s: black; the fire sound carries one second, then silence."
+   ],
+   "sound": "Fire roar; silence on the cut.",
+   "dialogue": [
+    {
+     "who": "@amba",
+     "line": "I do so for Bhishma's destruction!",
+     "lang": "hi",
+     "lines": "B05 22272-22274",
+     "on_screen": true
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "B05 22272-22274",
+    "verdict": "dramatised",
+    "note": "Ganguli: she 'entered that blazing fire ... uttering ... (I do so) for Bhishma's destruction!' (B05 22272-22274). Bible: we cut before she reaches the flame; no body in the fire."
+   },
+   "blockout": {
+    "set": "GNG",
+    "at": "centre",
+    "stage": {
+     "@amba": "centre"
+    },
+    "cam": [
+     0.0,
+     -3.25,
+     1.24
+    ],
+    "target": [
+     0.0,
+     0.4,
+     1.24
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  }
+ ]
+}

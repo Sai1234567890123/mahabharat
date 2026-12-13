@@ -1,0 +1,801 @@
+{
+ "episode": "s1e03_three_princesses_three_sons_sc12",
+ "title": "Three Princesses, Three Sons: The Lamp and the Closed Eyes (Scene 12)",
+ "runtime_s": 85,
+ "aspect": "16:9 with 2.39:1 letterbox; subject inside the 9:16 centre band for Shorts",
+ "source": "Ganguli, Adi Parva (mahabharat-research/source/B01-adi.txt) lines 13001-13026",
+ "location": "Ambika's bed-chamber at night: one tall clay oil lamp burning on a stand, carved wooden screens, a low bed with a white cover, the carved door on the right; then the dark marble corridor outside, lit by one lamp-pillar.",
+ "status": "draft (claude, 2026-12-13); sai approves the scene list and grades",
+ "route_status": "proposed 2026-12-13; sai approves (decision A: AI only for establishing_wide, crowd, sky, water)",
+ "screen_direction": "In the chamber Ambika is LEFT and the door, and Vyasa in it, RIGHT; in the corridor Satyavati is LEFT facing right and Vyasa RIGHT facing left.",
+ "scenes": [
+  {
+   "id": "12",
+   "title": "The Lamp and the Closed Eyes",
+   "lines": "13001-13026",
+   "verdict": "canon",
+   "dur_s": 85,
+   "world_code": "HST",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "anchors": [
+    "E03-12-01",
+    "E03-12-02",
+    "E03-12-03",
+    "E03-12-04",
+    "E03-12-05"
+   ]
+  }
+ ],
+ "acts": [
+  {
+   "name": "I. Waiting",
+   "from": "S01",
+   "to": "S05"
+  },
+  {
+   "name": "II. The door",
+   "from": "S06",
+   "to": "S09"
+  },
+  {
+   "name": "III. He shall be blind",
+   "from": "S10",
+   "to": "S15"
+  }
+ ],
+ "shots": [
+  {
+   "id": "S01",
+   "scene": "12",
+   "dur": 5,
+   "chars": [
+    "@ambika"
+   ],
+   "beat": "setup",
+   "shot_type": "insert",
+   "panel": "the_bath",
+   "camera": "Insert, 50mm, locked, top-down on the basin",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "Water is poured from a copper kalash over @ambika's joined hands to purify her.",
+   "frame": "Top-down insert at centre: a copper kalash tilting, a clear stream falling over @ambika's two joined hands (gold bangles, red-tinted nails) into a wide brass basin; jasmine petals on the water. Hands only.",
+   "motion": [
+    "0-5s: the stream falls; the water in the basin ripples outward."
+   ],
+   "sound": "Water pouring, a bangle chime; crickets begin outside.",
+   "dialogue": [],
+   "grade": "C",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "13001-13003",
+    "verdict": "dramatised",
+    "note": "'purifying her daughter-in-law with a bath' (13002): shown only as water over her hands."
+   },
+   "blockout": {
+    "set": "HST",
+    "at": "centre",
+    "stage": {
+     "@ambika": "centre"
+    },
+    "cam": [
+     0.0,
+     -0.22,
+     1.99
+    ],
+    "target": [
+     0.0,
+     0.4,
+     1.0
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S02",
+   "scene": "12",
+   "dur": 6,
+   "chars": [
+    "@ambika",
+    "@satyavati"
+   ],
+   "beat": "setup",
+   "shot_type": "wide",
+   "panel": "led_to_the_bed",
+   "camera": "Wide, 35mm, locked, night",
+   "lens_mm": 35,
+   "camera_move": "locked",
+   "action": "@satyavati leads @ambika into the bed-chamber and seats her on the bed.",
+   "frame": "Wide of the night chamber: one tall clay lamp burning at centre-left, carved screens, the low bed with white cover LEFT; the carved door RIGHT. @satyavati guides @ambika (fully dressed and ornamented, indigo silk, gold ear drops, jasmine in the knot) to sit on the bed's edge.",
+   "motion": [
+    "0-6s: the two cross from the door at frame right to the bed at frame left; Ambika sits on its edge."
+   ],
+   "sound": "Lamp flame (FS-734665), crickets (FS-450573), anklets.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "13002-13004",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "HST",
+    "at": "two_shot",
+    "stage": {
+     "@ambika": "left",
+     "@satyavati": "right"
+    },
+    "cam": [
+     0.0,
+     -8.37,
+     1.65
+    ],
+    "target": [
+     0.0,
+     0.0,
+     0.65
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S03",
+   "scene": "12",
+   "dur": 7,
+   "chars": [
+    "@ambika",
+    "@satyavati"
+   ],
+   "beat": "setup",
+   "shot_type": "two_shot",
+   "panel": "do_not_sleep",
+   "camera": "Two-shot, 50mm, locked; Ambika LEFT, Satyavati RIGHT",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "@satyavati tells @ambika that her husband's elder brother will come tonight and she must wait awake.",
+   "frame": "Two-shot by lamplight: @ambika LEFT seated upright on the bed, hands in her lap; @satyavati RIGHT standing, one hand on Ambika's shoulder, face lit warm from the lamp.",
+   "motion": [
+    "0-7s: Satyavati speaks softly; Ambika does not look up."
+   ],
+   "sound": "Lamp, crickets.",
+   "dialogue": [
+    {
+     "who": "@satyavati",
+     "line": "Thy husband hath an elder brother. Wait for him tonight without dropping off to sleep.",
+     "lang": "hi",
+     "lines": "13004-13006",
+     "on_screen": true
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "13004-13006",
+    "verdict": "canon",
+    "note": "Trimmed: 'who shall this day enter thy womb as thy child' (13005)."
+   },
+   "blockout": {
+    "set": "HST",
+    "at": "two_shot",
+    "stage": {
+     "@ambika": "left",
+     "@satyavati": "right"
+    },
+    "cam": [
+     0.0,
+     -5.83,
+     1.05
+    ],
+    "target": [
+     0.0,
+     0.0,
+     1.05
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S04",
+   "scene": "12",
+   "dur": 6,
+   "chars": [
+    "@ambika"
+   ],
+   "beat": "setup",
+   "shot_type": "medium",
+   "panel": "thinking_of_the_elders",
+   "camera": "Medium, 50mm, locked",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "Left alone, @ambika lies back on the bed and thinks of Bhishma and the Kuru elders.",
+   "frame": "Medium of @ambika LEFT of centre on the bed, propped on one arm, ornaments catching the lamp; the closed door soft at frame right; her eyes open, turned inward.",
+   "motion": [
+    "0-2s: the door closes behind Satyavati (off-frame right); the lamp leans.",
+    "2-6s: Ambika lowers herself onto the bed, eyes open, thinking."
+   ],
+   "sound": "Door closing, then lamp and crickets only.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "13006-13008",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "HST",
+    "at": "left",
+    "stage": {
+     "@ambika": "left"
+    },
+    "cam": [
+     -0.1,
+     -3.33,
+     0.8
+    ],
+    "target": [
+     -1.6,
+     0.0,
+     0.8
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S05",
+   "scene": "12",
+   "dur": 4,
+   "chars": [],
+   "beat": "setup",
+   "shot_type": "insert",
+   "panel": "the_lamp_burning",
+   "camera": "Insert, 100mm macro, locked",
+   "lens_mm": 100,
+   "camera_move": "locked",
+   "action": "The lamp burns on, steady.",
+   "frame": "Macro of the clay lamp's single flame at centre, a soft blur of the carved screen behind it.",
+   "motion": [
+    "0-4s: the flame stands still; a thread of smoke."
+   ],
+   "sound": "Lamp crackle (FS-734665); no music from here inside the chamber.",
+   "dialogue": [],
+   "grade": "C",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "13010",
+    "verdict": "canon",
+    "note": "'entered her chamber while the lamp was burning' (13010)."
+   },
+   "blockout": {
+    "set": "HST",
+    "at": "centre",
+    "stage": {},
+    "cam": [
+     0.0,
+     -1.92,
+     1.0
+    ],
+    "target": [
+     0.0,
+     0.4,
+     1.0
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S06",
+   "scene": "12",
+   "dur": 6,
+   "chars": [
+    "@vyasa"
+   ],
+   "beat": "accident",
+   "shot_type": "medium",
+   "panel": "the_door_opens",
+   "camera": "Medium, 35mm, from Ambika's eyeline, locked",
+   "lens_mm": 35,
+   "camera_move": "locked",
+   "action": "The door opens and @vyasa stands in it.",
+   "frame": "POV from the bed: the carved door RIGHT of centre swings open on darkness; @vyasa fills it, lit only from below by the lamp. He does not step in yet.",
+   "motion": [
+    "0-3s: the door swings; the lamp flame leans toward it.",
+    "3-6s: he stands still in the doorway."
+   ],
+   "sound": "Door creak, a wind gust, lamp gutter, one soft step.",
+   "dialogue": [],
+   "grade": "S",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "13008-13011",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "HST",
+    "at": "right",
+    "stage": {
+     "@vyasa": "right"
+    },
+    "cam": [
+     0.55,
+     -2.33,
+     0.47
+    ],
+    "target": [
+     1.6,
+     0.0,
+     1.24
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S07",
+   "scene": "12",
+   "dur": 6,
+   "chars": [
+    "@vyasa"
+   ],
+   "beat": "accident",
+   "shot_type": "close_up",
+   "panel": "the_grim_visage",
+   "camera": "Close-up, 85mm, slow push-in, low angle",
+   "lens_mm": 85,
+   "camera_move": "slow_push",
+   "action": "@vyasa's face in the lamplight: dark visage, copper matted locks, blazing eyes, grim beard.",
+   "frame": "Close-up of @vyasa RIGHT of centre from a slightly low angle, lit from below: dark face, copper locks piled high, blazing eyes, grim untrimmed beard. Calm, not monstrous.",
+   "motion": [
+    "0-6s: slow push in; his eyes find her (off-frame left)."
+   ],
+   "sound": "Low drone; lamp.",
+   "dialogue": [],
+   "grade": "S",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "13011-13012",
+    "verdict": "canon",
+    "note": "The look is Ganguli's list (13011-13012); played grim, not monstrous (episode open question 6)."
+   },
+   "blockout": {
+    "set": "HST",
+    "at": "right",
+    "stage": {
+     "@vyasa": "right"
+    },
+    "cam": [
+     0.56,
+     -2.32,
+     1.5
+    ],
+    "target": [
+     1.6,
+     0.0,
+     1.5
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S08",
+   "scene": "12",
+   "dur": 6,
+   "chars": [
+    "@ambika"
+   ],
+   "beat": "reaction",
+   "shot_type": "extreme_close_up",
+   "panel": "closes_her_eyes",
+   "camera": "Extreme close-up, 100mm, locked",
+   "lens_mm": 100,
+   "camera_move": "locked",
+   "action": "@ambika shuts her eyes in fear and will not open them.",
+   "frame": "Extreme close-up of @ambika's eyes and brow at centre in warm lamplight, gold ear drop trembling at frame edge; she shuts her eyes tight; a tear at the lash.",
+   "motion": [
+    "0-2s: her eyes widen.",
+    "2-6s: she shuts them hard and keeps them shut."
+   ],
+   "sound": "Her breath; everything else drops out.",
+   "dialogue": [],
+   "grade": "S",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "13012-13014",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "HST",
+    "at": "centre",
+    "stage": {
+     "@ambika": "centre"
+    },
+    "cam": [
+     0.0,
+     -1.06,
+     1.55
+    ],
+    "target": [
+     0.0,
+     0.4,
+     1.55
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S09",
+   "scene": "12",
+   "dur": 5,
+   "chars": [],
+   "beat": "transition",
+   "shot_type": "insert",
+   "panel": "lamp_cut",
+   "camera": "Insert, 100mm macro, locked",
+   "lens_mm": 100,
+   "camera_move": "locked",
+   "action": "A shadow crosses the wall and the lamp flame dips; cut to black. Nothing of the night is shown.",
+   "frame": "Macro of the lamp flame at centre; behind it a shadow passes across the carved screen.",
+   "motion": [
+    "0-3s: the shadow crosses; the flame dips.",
+    "3-5s: fade to black."
+   ],
+   "sound": "Lamp crackle, then silence (FS-419290 snuff at the cut).",
+   "dialogue": [],
+   "grade": "B",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "13012-13014",
+    "verdict": "dramatised",
+    "note": "Ganguli: 'The Rishi ... knew her' (13013). Not shown: the scene cuts on the lamp (episode rule for sc12-14)."
+   },
+   "blockout": {
+    "set": "HST",
+    "at": "centre",
+    "stage": {},
+    "cam": [
+     0.0,
+     -1.92,
+     1.0
+    ],
+    "target": [
+     0.0,
+     0.4,
+     1.0
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S10",
+   "scene": "12",
+   "dur": 6,
+   "chars": [
+    "@satyavati",
+    "@vyasa"
+   ],
+   "beat": "setup",
+   "shot_type": "wide",
+   "panel": "met_in_the_corridor",
+   "camera": "Wide, 35mm, locked, corridor at night",
+   "lens_mm": 35,
+   "camera_move": "locked",
+   "action": "@vyasa comes out into the corridor and @satyavati, waiting, asks if the princess will have an accomplished son.",
+   "frame": "Wide of the dark marble corridor lit by one lamp-pillar at centre: @satyavati LEFT, a shawl over her plain white mourning cloth, stepping forward; @vyasa RIGHT, just out of the door, facing left.",
+   "motion": [
+    "0-3s: he comes out; she steps toward him.",
+    "3-6s: she asks, hopeful."
+   ],
+   "sound": "Corridor wind (FS-742617), lamp; the drone returns low.",
+   "dialogue": [
+    {
+     "who": "@satyavati",
+     "line": "Shall the princess have an accomplished son?",
+     "lang": "hi",
+     "lines": "13015-13016",
+     "on_screen": true
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "13015-13016",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "HST",
+    "at": "two_shot",
+    "stage": {
+     "@satyavati": "left",
+     "@vyasa": "right"
+    },
+    "cam": [
+     0.0,
+     -8.37,
+     2.01
+    ],
+    "target": [
+     0.0,
+     0.0,
+     1.01
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S11",
+   "scene": "12",
+   "dur": 8,
+   "chars": [
+    "@vyasa"
+   ],
+   "beat": "twist",
+   "shot_type": "close_up",
+   "panel": "ten_thousand_elephants",
+   "camera": "Close-up, 85mm, locked",
+   "lens_mm": 85,
+   "camera_move": "locked",
+   "action": "@vyasa tells her the son will have the might of ten thousand elephants and a hundred sons.",
+   "frame": "Close-up of @vyasa RIGHT third facing left, matter-of-fact, the lamp-pillar warm behind him.",
+   "motion": [
+    "0-8s: he speaks the prophecy plainly, no gesture."
+   ],
+   "sound": "Lamp; the drone holds.",
+   "dialogue": [
+    {
+     "who": "@vyasa",
+     "line": "The son of the princess shall be equal in might unto ten thousand elephants. The high-souled one shall have in his time a century of sons.",
+     "lang": "hi",
+     "lines": "13016-13020",
+     "on_screen": true
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "13016-13020",
+    "verdict": "canon",
+    "note": "Trimmed: 'an illustrious royal sage, possessed of great learning and intelligence and energy' (13018-13019)."
+   },
+   "blockout": {
+    "set": "HST",
+    "at": "right",
+    "stage": {
+     "@vyasa": "right"
+    },
+    "cam": [
+     0.56,
+     -2.32,
+     1.5
+    ],
+    "target": [
+     1.6,
+     0.0,
+     1.5
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S12",
+   "scene": "12",
+   "dur": 5,
+   "chars": [
+    "@vyasa"
+   ],
+   "beat": "twist",
+   "shot_type": "close_up",
+   "panel": "he_shall_be_blind",
+   "camera": "Close-up, 85mm, slow push-in",
+   "lens_mm": 85,
+   "camera_move": "slow_push",
+   "action": "@vyasa adds: from his mother's fault he shall be blind.",
+   "frame": "Same close-up of @vyasa, tighter; the light on his face cools a little.",
+   "motion": [
+    "0-5s: slow push in on the last words."
+   ],
+   "sound": "The drone falls a semitone on 'blind'.",
+   "dialogue": [
+    {
+     "who": "@vyasa",
+     "line": "But from the fault of his mother he shall be blind.",
+     "lang": "hi",
+     "lines": "13020-13021",
+     "on_screen": true
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "13020-13021",
+    "verdict": "canon",
+    "note": "Spoken as a plain consequence, not a curse (episode note)."
+   },
+   "blockout": {
+    "set": "HST",
+    "at": "right",
+    "stage": {
+     "@vyasa": "right"
+    },
+    "cam": [
+     0.56,
+     -2.32,
+     1.5
+    ],
+    "target": [
+     1.6,
+     0.0,
+     1.5
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S13",
+   "scene": "12",
+   "dur": 7,
+   "chars": [
+    "@satyavati"
+   ],
+   "beat": "reaction",
+   "shot_type": "close_up",
+   "panel": "another_king",
+   "camera": "Close-up, 85mm, locked",
+   "lens_mm": 85,
+   "camera_move": "locked",
+   "action": "@satyavati pleads: a blind man cannot be king of the Kurus; give the Kurus another king.",
+   "frame": "Close-up of @satyavati LEFT third facing right, stricken then firm, the shawl at her throat, lamplight on one cheek.",
+   "motion": [
+    "0-3s: she takes the blow.",
+    "3-7s: she pleads, palms rising together."
+   ],
+   "sound": "Corridor wind; her voice breaks once.",
+   "dialogue": [
+    {
+     "who": "@satyavati",
+     "line": "How can one that is blind become a monarch worthy of the Kurus? It behoveth thee to give another king unto the Kurus.",
+     "lang": "hi",
+     "lines": "13021-13025",
+     "on_screen": true
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "13021-13025",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "HST",
+    "at": "left",
+    "stage": {
+     "@satyavati": "left"
+    },
+    "cam": [
+     -0.56,
+     -2.32,
+     1.5
+    ],
+    "target": [
+     -1.6,
+     0.0,
+     1.5
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S14",
+   "scene": "12",
+   "dur": 4,
+   "chars": [
+    "@satyavati",
+    "@vyasa"
+   ],
+   "beat": "payoff",
+   "shot_type": "wide",
+   "panel": "so_be_it",
+   "camera": "Wide, 35mm, locked, corridor",
+   "lens_mm": 35,
+   "camera_move": "locked",
+   "action": "@vyasa says 'So be it' and walks away into the dark.",
+   "frame": "Same wide as S10: @satyavati LEFT; @vyasa RIGHT turning and walking off frame right into the dark beyond the lamp-pillar.",
+   "motion": [
+    "0-1s: 'So be it.'",
+    "1-4s: he walks off right; she stays."
+   ],
+   "sound": "No footsteps for him; wind.",
+   "dialogue": [
+    {
+     "who": "@vyasa",
+     "line": "So be it.",
+     "lang": "hi",
+     "lines": "13025",
+     "on_screen": true
+    }
+   ],
+   "grade": "B",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "13025",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "HST",
+    "at": "two_shot",
+    "stage": {
+     "@satyavati": "left",
+     "@vyasa": "right"
+    },
+    "cam": [
+     0.0,
+     -8.37,
+     2.01
+    ],
+    "target": [
+     0.0,
+     0.0,
+     1.01
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S15",
+   "scene": "12",
+   "dur": 4,
+   "chars": [
+    "@dhritarashtra"
+   ],
+   "beat": "payoff",
+   "shot_type": "insert",
+   "panel": "a_blind_son",
+   "camera": "Insert, 85mm, locked, daylight",
+   "lens_mm": 85,
+   "camera_move": "locked",
+   "action": "In due time a son is born blind: a white swaddled bundle stirs in a shaft of morning light.",
+   "frame": "Insert at centre: a fold of white swaddling cloth in soft morning light; the bundle (@dhritarashtra) stirs once as a shaft of light falls across it. No face, no hand: cloth and light only.",
+   "motion": [
+    "0-4s: the cloth stirs once; the shaft of light settles on it; hold."
+   ],
+   "sound": "Dawn birds; a soft breath; the drone ends.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "13025-13026",
+    "verdict": "canon",
+    "note": "Cloth and light only (bible rule for newborns): no face, no hand."
+   },
+   "blockout": {
+    "set": "HST",
+    "at": "centre",
+    "stage": {
+     "@dhritarashtra": "centre"
+    },
+    "cam": [
+     0.0,
+     -1.58,
+     0.91
+    ],
+    "target": [
+     0.0,
+     0.4,
+     0.2
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  }
+ ]
+}

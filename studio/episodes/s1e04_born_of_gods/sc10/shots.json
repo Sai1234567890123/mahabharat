@@ -1,0 +1,726 @@
+{
+ "episode": "s1e04_born_of_gods_sc10",
+ "title": "Born of Gods: The Mantra Spoken Again (Scene 10)",
+ "runtime_s": 80,
+ "aspect": "16:9 with 2.39:1 letterbox; subject inside the 9:16 centre band for Shorts",
+ "source": "Ganguli, Adi Parva (mahabharat-research/source/B01-adi.txt) lines 14063-14073; 14141-14430",
+ "location": "The hermitage on Shatashringa: thatched huts, a fire altar, rishis' huts on the slopes, high clear light",
+ "status": "draft (claude, 2026-12-13); sai approves the scene list and grades",
+ "route_status": "proposed 2026-12-13; sai approves (decision A: AI only for establishing_wide, crowd, sky, water)",
+ "screen_direction": "Pandu is LEFT facing right and Kunti RIGHT facing left; Dharma appears at centre in a locked symmetrical frame with Kunti then at frame LEFT, and the newborn is held at centre.",
+ "scenes": [
+  {
+   "id": "10",
+   "title": "The Mantra Spoken Again",
+   "lines": "14141-14430",
+   "verdict": "canon",
+   "dur_s": 80,
+   "world_code": "HIM",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "anchors": [
+    "E04-10-01",
+    "E04-10-02",
+    "E04-10-03",
+    "E04-10-04",
+    "E04-10-05"
+   ]
+  }
+ ],
+ "acts": [
+  {
+   "name": "I. The asking",
+   "from": "S01",
+   "to": "S05"
+  },
+  {
+   "name": "II. The god of justice",
+   "from": "S06",
+   "to": "S10"
+  },
+  {
+   "name": "III. Yudhishthira",
+   "from": "S11",
+   "to": "S13"
+  }
+ ],
+ "shots": [
+  {
+   "id": "S01",
+   "scene": "10",
+   "dur": 6,
+   "chars": [],
+   "beat": "hook",
+   "shot_type": "establishing_wide",
+   "panel": "shatashringa_hermitage",
+   "camera": "Extreme wide, 24mm, slow push-in",
+   "lens_mm": 24,
+   "camera_move": "slow_push",
+   "action": "On Shatashringa, the hermitage in high clear light, where Pandu has become a favourite of the Siddhas and Rishis.",
+   "frame": "Painted high hermitage on a mountain shelf: thatched huts, a fire altar at centre with a thin straight column of smoke, rishis' huts on the slopes above, snow peaks behind under clear sky.",
+   "motion": [
+    "0-6s: slow push-in toward the fire altar; a hung cloth at a hut door stirs. No figures larger than a speck."
+   ],
+   "sound": "Mountain wind (FS-109371), a rishi's chant far off (FS-553453).",
+   "dialogue": [],
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Establishing wide from our L_Himalaya layout render (Shatashringa dressing, re-use of SET-hermitage). No hero on screen.",
+   "ref": "",
+   "canon": {
+    "lines": "14063-14073",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "HIM",
+    "at": "background",
+    "stage": {},
+    "cam": [
+     0.0,
+     -13.12,
+     6.35
+    ],
+    "target": [
+     0.0,
+     6.0,
+     1.0
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S02",
+   "scene": "10",
+   "dur": 7,
+   "chars": [
+    "@pandu",
+    "@kunti"
+   ],
+   "beat": "setup",
+   "shot_type": "two_shot",
+   "panel": "pandu_asks",
+   "camera": "Two-shot, 50mm, slow push-in",
+   "lens_mm": 50,
+   "camera_move": "slow_push",
+   "action": "Remembering the curse, @pandu calls @kunti to him in private and asks her to raise offspring.",
+   "frame": "Two-shot before a hut: @pandu (forest-ascetic variant: bark cloth, deerskin, knotted locks, strikingly pale skin) at frame left on a grass mat facing right; @kunti at frame right facing left in a plain coral cotton sari, no ornaments (her forest look); the fire altar between them.",
+   "motion": [
+    "0-3s: he speaks quietly.",
+    "3-7s: she lowers her eyes, thinking."
+   ],
+   "sound": "Wind, fire (FS-410736).",
+   "dialogue": [
+    {
+     "who": "@pandu",
+     "line": "Strive thou to raise offspring at this time of distress.",
+     "lang": "hi",
+     "lines": "14144-14145",
+     "on_screen": true
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "14141-14145",
+    "verdict": "canon",
+    "note": "Pandu's long argument and Kunti's story of Vyushitaswa (14146-14356) are left out for time."
+   },
+   "blockout": {
+    "set": "HIM",
+    "at": "two_shot",
+    "stage": {
+     "@pandu": "left",
+     "@kunti": "right"
+    },
+    "cam": [
+     0.0,
+     -5.83,
+     1.27
+    ],
+    "target": [
+     0.0,
+     0.0,
+     1.27
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S03",
+   "scene": "10",
+   "dur": 8,
+   "chars": [
+    "@kunti"
+   ],
+   "beat": "twist",
+   "shot_type": "medium",
+   "panel": "kunti_reveals_mantra",
+   "camera": "Medium close-up, 50mm, locked",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "@kunti tells Pandu at last of the mantra Durvasa gave her as a girl.",
+   "frame": "Medium close-up of @kunti at frame right of centre facing left, the fire's warm light on one side of her face, her eyes lifting to his as she speaks.",
+   "motion": [
+    "0-8s: she speaks, slowly, the secret she has kept."
+   ],
+   "sound": "Fire; the chant far under.",
+   "dialogue": [
+    {
+     "who": "@kunti",
+     "line": "Pleased with my services, that Brahmana gave me a mantra for calling into my presence any one of the celestials I liked.",
+     "lang": "hi",
+     "lines": "14367-14369",
+     "on_screen": true
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "14360-14378",
+    "verdict": "canon",
+    "note": "Trimmed: 'a boon in the form of' dropped. She does not speak of Karna here, and Ganguli does not have her do so."
+   },
+   "blockout": {
+    "set": "HIM",
+    "at": "right",
+    "stage": {
+     "@kunti": "right"
+    },
+    "cam": [
+     0.1,
+     -3.33,
+     1.24
+    ],
+    "target": [
+     1.6,
+     0.0,
+     1.24
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S04",
+   "scene": "10",
+   "dur": 4,
+   "chars": [
+    "@pandu"
+   ],
+   "beat": "reaction",
+   "shot_type": "close_up",
+   "panel": "hope",
+   "camera": "Close-up, 85mm, locked",
+   "lens_mm": 85,
+   "camera_move": "locked",
+   "action": "@pandu's face lifts with hope.",
+   "frame": "Close-up of @pandu at frame left of centre facing right, firelight on his thin pale face; his eyes widen and soften.",
+   "motion": [
+    "0-4s: his breath catches; a slow smile."
+   ],
+   "sound": "Fire; a soft string.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "14382-14383",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "HIM",
+    "at": "left",
+    "stage": {
+     "@pandu": "left"
+    },
+    "cam": [
+     -0.56,
+     -2.32,
+     1.5
+    ],
+    "target": [
+     -1.6,
+     0.0,
+     1.5
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S05",
+   "scene": "10",
+   "dur": 6,
+   "chars": [
+    "@pandu"
+   ],
+   "beat": "setup",
+   "shot_type": "medium",
+   "panel": "summon_dharma",
+   "camera": "Medium, 50mm, slow push-in",
+   "lens_mm": 50,
+   "camera_move": "slow_push",
+   "action": "@pandu chooses the god of justice.",
+   "frame": "Medium of @pandu at frame left of centre facing right, leaning forward over his joined hands.",
+   "motion": [
+    "0-6s: he speaks; slow push-in."
+   ],
+   "sound": "Fire; wind.",
+   "dialogue": [
+    {
+     "who": "@pandu",
+     "line": "Summon thou the god of justice. He is the most virtuous of the celestials.",
+     "lang": "hi",
+     "lines": "14383-14384",
+     "on_screen": true
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "14382-14392",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "HIM",
+    "at": "left",
+    "stage": {
+     "@pandu": "left"
+    },
+    "cam": [
+     -0.1,
+     -3.33,
+     1.24
+    ],
+    "target": [
+     -1.6,
+     0.0,
+     1.24
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S06",
+   "scene": "10",
+   "dur": 5,
+   "chars": [
+    "@kunti",
+    "@pandu"
+   ],
+   "beat": "setup",
+   "shot_type": "wide",
+   "panel": "kunti_circles_pandu",
+   "camera": "Wide, 35mm, locked",
+   "lens_mm": 35,
+   "camera_move": "locked",
+   "action": "@kunti says 'So be it', bows to @pandu and walks reverently around him.",
+   "frame": "Wide: @pandu seated at centre on his grass mat; @kunti bowing at frame right, then walking around him clockwise, the hut and fire altar behind.",
+   "motion": [
+    "0-2s: she bows.",
+    "2-5s: she circles him once."
+   ],
+   "sound": "Bare feet on earth; fire.",
+   "dialogue": [
+    {
+     "who": "@kunti",
+     "line": "So be it.",
+     "lang": "hi",
+     "lines": "14397",
+     "on_screen": true
+    }
+   ],
+   "grade": "B",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "14396-14398",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "HIM",
+    "at": "centre",
+    "stage": {
+     "@kunti": "right",
+     "@pandu": "centre"
+    },
+    "cam": [
+     0.8,
+     -8.17,
+     1.83
+    ],
+    "target": [
+     0.8,
+     0.2,
+     0.83
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S07",
+   "scene": "10",
+   "dur": 6,
+   "chars": [
+    "@kunti"
+   ],
+   "beat": "setup",
+   "shot_type": "medium",
+   "panel": "kunti_offers",
+   "camera": "Medium, 50mm, slow orbit",
+   "lens_mm": 50,
+   "camera_move": "orbit",
+   "action": "At the fire altar @kunti offers oblations and repeats the formula Durvasa gave her.",
+   "frame": "Medium of @kunti seated at the fire altar at centre, a ghee spoon set down, palms joined, eyes closed, lips moving; the flames rise straight.",
+   "motion": [
+    "0-3s: she pours ghee; the flame flares (no smoke toward camera).",
+    "3-6s: she joins her palms; the flames stand still."
+   ],
+   "sound": "Ghee on fire (FS-779877), a soft chant under, then the wind stops.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "14410-14414",
+    "verdict": "canon",
+    "note": "'when Gandhari's conception had been a full year old' (14410-14411): sc11 picks this up."
+   },
+   "blockout": {
+    "set": "HIM",
+    "at": "centre",
+    "stage": {
+     "@kunti": "centre"
+    },
+    "cam": [
+     0.0,
+     -3.25,
+     0.8
+    ],
+    "target": [
+     0.0,
+     0.4,
+     0.8
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S08",
+   "scene": "10",
+   "dur": 6,
+   "chars": [
+    "@dharma",
+    "@kunti"
+   ],
+   "beat": "accident",
+   "shot_type": "wide",
+   "panel": "dharma_arrives",
+   "camera": "Locked symmetrical wide, 35mm, zero camera movement",
+   "lens_mm": 35,
+   "camera_move": "locked",
+   "action": "Light fills the clearing: @dharma, the god of justice, arrives in a car resplendent as the sun.",
+   "frame": "Strictly symmetrical frame: a car of white-gold light settling at centre; in it @dharma (very dark umber-black skin, white silk with a broad gold border, a white pearl in his gold diadem); @kunti small and seated at frame left, looking up.",
+   "motion": [
+    "0-3s: the light rises from the ground; the car settles without sound.",
+    "3-6s: the light steadies; Dharma stands still."
+   ],
+   "sound": "Riser (FS-819733) into a single clear chord, no drums.",
+   "dialogue": [],
+   "grade": "S",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "14414-14416",
+    "verdict": "canon",
+    "note": "Divine visitor in a locked symmetrical frame; his light is around him and the car, never on his skin (passport)."
+   },
+   "blockout": {
+    "set": "HIM",
+    "at": "centre",
+    "stage": {
+     "@dharma": "centre",
+     "@kunti": "left"
+    },
+    "cam": [
+     -0.8,
+     -8.17,
+     1.83
+    ],
+    "target": [
+     -0.8,
+     0.2,
+     0.83
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S09",
+   "scene": "10",
+   "dur": 7,
+   "chars": [
+    "@dharma",
+    "@kunti"
+   ],
+   "beat": "twist",
+   "shot_type": "two_shot",
+   "panel": "what_shall_i_give",
+   "camera": "Two-shot, 50mm, locked",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "Smiling, @dharma asks what he is to give her; smiling in turn, @kunti asks for a son.",
+   "frame": "Two-shot: @dharma at centre-right in his car of light, smiling, open empty hands; @kunti at frame left seated, smiling up at him; a clear space of light between them.",
+   "motion": [
+    "0-3s: Dharma asks.",
+    "3-7s: Kunti answers; both smile."
+   ],
+   "sound": "The chord holds; no drums.",
+   "dialogue": [
+    {
+     "who": "@dharma",
+     "line": "O Kunti, what am I to give thee?",
+     "lang": "hi",
+     "lines": "14416-14417",
+     "on_screen": true
+    },
+    {
+     "who": "@kunti",
+     "line": "Thou must even give me offspring.",
+     "lang": "hi",
+     "lines": "14417-14418",
+     "on_screen": true
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "14416-14418",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "HIM",
+    "at": "two_shot",
+    "stage": {
+     "@dharma": "centre",
+     "@kunti": "left"
+    },
+    "cam": [
+     -0.8,
+     -4.45,
+     1.05
+    ],
+    "target": [
+     -0.8,
+     0.2,
+     1.05
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S10",
+   "scene": "10",
+   "dur": 5,
+   "chars": [
+    "@dharma",
+    "@kunti"
+   ],
+   "beat": "payoff",
+   "shot_type": "wide",
+   "panel": "light_passes",
+   "camera": "Locked symmetrical wide, 35mm",
+   "lens_mm": 35,
+   "camera_move": "locked",
+   "action": "A soft white light passes from @dharma to @kunti, and the car of light is gone.",
+   "frame": "Same symmetrical frame as S08: one soft band of white light crossing from the car at centre to @kunti at frame left; they do not touch.",
+   "motion": [
+    "0-3s: the band of light crosses and rests on her.",
+    "3-5s: the car fades to nothing; the clearing is ordinary daylight again."
+   ],
+   "sound": "The chord fades to wind.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "14418-14420",
+    "verdict": "dramatised",
+    "note": "Ganguli: 'united ... with the god of justice in his spiritual form' (14418-14419). Shown only as light (episode look checklist)."
+   },
+   "blockout": {
+    "set": "HIM",
+    "at": "centre",
+    "stage": {
+     "@dharma": "centre",
+     "@kunti": "left"
+    },
+    "cam": [
+     -0.8,
+     -8.17,
+     2.01
+    ],
+    "target": [
+     -0.8,
+     0.2,
+     1.01
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S11",
+   "scene": "10",
+   "dur": 7,
+   "chars": [],
+   "beat": "transition",
+   "shot_type": "sky",
+   "panel": "abhijit_noon",
+   "camera": "Wide, 24mm, slow tilt up to the sun at zenith",
+   "lens_mm": 24,
+   "camera_move": "tilt_up",
+   "action": "Noon of an auspicious day in Kartika, the hour called Abhijit: the sun stands at the top of the sky over the hundred peaks.",
+   "frame": "Painted noon sky, the sun high and white over a crown of snow peaks, no clouds, the hermitage tiny at the bottom of frame.",
+   "motion": [
+    "0-7s: tilt up from the peaks to the white sun."
+   ],
+   "sound": "Wind, then a hush.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Sky plate only, image-to-video from our painted key frame; no figures.",
+   "ref": "",
+   "canon": {
+    "lines": "14420-14424",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "HIM",
+    "at": "sky",
+    "stage": {},
+    "cam": [
+     0.0,
+     -6.0,
+     1.6
+    ],
+    "target": [
+     0.0,
+     9.0,
+     5.5
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S12",
+   "scene": "10",
+   "dur": 7,
+   "chars": [
+    "@kunti",
+    "@pandu",
+    "@yudhishthira"
+   ],
+   "beat": "payoff",
+   "shot_type": "medium",
+   "panel": "voice_names_yudhishthira",
+   "camera": "Medium, 50mm, locked",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "@kunti holds her newborn; a voice from the sky names him Yudhishthira, the foremost of the virtuous.",
+   "frame": "@kunti seated at centre holding @yudhishthira (infant variant), only a bundle of white cloth and a small face in soft light; @pandu kneeling at frame left, looking up at the empty sky.",
+   "motion": [
+    "0-4s: the voice begins; Pandu looks up.",
+    "4-7s: the voice ends; Kunti looks down at the child."
+   ],
+   "sound": "The incorporeal voice, deep and warm, with no source; no music.",
+   "dialogue": [
+    {
+     "who": "VO (voice from the sky)",
+     "line": "This child shall be the best of men, the foremost of those that are virtuous, and shall be known by the name of Yudhishthira.",
+     "lang": "hi",
+     "lines": "14425-14429",
+     "on_screen": false
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "14424-14430",
+    "verdict": "canon",
+    "note": "Trimmed: 'Endued with great prowess ... ruler of the earth' (14426-14428) dropped for time."
+   },
+   "blockout": {
+    "set": "HIM",
+    "at": "centre",
+    "stage": {
+     "@kunti": "centre",
+     "@pandu": "left",
+     "@yudhishthira": "centre"
+    },
+    "cam": [
+     -0.53,
+     -3.87,
+     0.3
+    ],
+    "target": [
+     -0.53,
+     0.27,
+     0.87
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S13",
+   "scene": "10",
+   "dur": 6,
+   "chars": [
+    "@pandu",
+    "@yudhishthira"
+   ],
+   "beat": "payoff",
+   "shot_type": "close_up",
+   "panel": "pandus_first_son",
+   "camera": "Close-up, 85mm, slow push-in",
+   "lens_mm": 85,
+   "camera_move": "slow_push",
+   "action": "@pandu reaches toward his first son; birdsong returns to the mountain.",
+   "frame": "Close-up at centre: @pandu's pale hand entering from frame left toward the white cloth bundle of @yudhishthira; the infant's small hand closes on his finger.",
+   "motion": [
+    "0-3s: his hand reaches in.",
+    "3-6s: the tiny hand closes on his finger; hold."
+   ],
+   "sound": "Birdsong returns; the baby's breath.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "14425-14430",
+    "verdict": "dramatised",
+    "note": "The finger-grasp is our staging; Ganguli moves straight on to the voice's blessing."
+   },
+   "blockout": {
+    "set": "HIM",
+    "at": "centre",
+    "stage": {
+     "@pandu": "left",
+     "@yudhishthira": "centre"
+    },
+    "cam": [
+     -0.11,
+     -2.18,
+     1.5
+    ],
+    "target": [
+     -1.15,
+     0.14,
+     1.5
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  }
+ ]
+}

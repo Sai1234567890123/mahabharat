@@ -1,0 +1,685 @@
+{
+ "episode": "s1e03_three_princesses_three_sons_sc14",
+ "title": "Three Princesses, Three Sons: The Maid Who Rose (Scene 14)",
+ "runtime_s": 70,
+ "aspect": "16:9 with 2.39:1 letterbox; subject inside the 9:16 centre band for Shorts",
+ "source": "Ganguli, Adi Parva (mahabharat-research/source/B01-adi.txt) lines 13050-13076",
+ "location": "Ambika's chamber again, at dusk and then by lamplight: carved screens, the low bed with a white cover, one clay lamp, the carved door on the right; the marble corridor at blue dawn with the lamp-pillars guttering.",
+ "status": "draft (claude, 2026-12-13); sai approves the scene list and grades",
+ "route_status": "proposed 2026-12-13; sai approves (decision A: AI only for establishing_wide, crowd, sky, water)",
+ "screen_direction": "The maid is LEFT, rising to face right; Vyasa is RIGHT facing left; Ambika dresses the maid from the RIGHT; in the corridor Satyavati is LEFT facing right and Vyasa RIGHT facing left, as in sc12.",
+ "scenes": [
+  {
+   "id": "14",
+   "title": "The Maid Who Rose",
+   "lines": "13050-13076",
+   "verdict": "canon",
+   "dur_s": 70,
+   "world_code": "HST",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "anchors": [
+    "E03-14-01",
+    "E03-14-02",
+    "E03-14-03",
+    "E03-14-04"
+   ]
+  }
+ ],
+ "acts": [
+  {
+   "name": "I. The ornaments",
+   "from": "S01",
+   "to": "S03"
+  },
+  {
+   "name": "II. She rose",
+   "from": "S04",
+   "to": "S09"
+  },
+  {
+   "name": "III. Deceived",
+   "from": "S10",
+   "to": "S13"
+  }
+ ],
+ "shots": [
+  {
+   "id": "S01",
+   "scene": "14",
+   "dur": 5,
+   "chars": [
+    "@ambika"
+   ],
+   "beat": "twist",
+   "shot_type": "medium",
+   "panel": "she_refuses",
+   "camera": "Medium, 50mm, locked, dusk",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "Asked a second time, @ambika turns away, remembering the Rishi's grim face and odour.",
+   "frame": "Medium of @ambika RIGHT of centre at dusk, in indigo silk and full gold, turning her face away from her mother-in-law's voice off-frame left; the lamp not yet lit.",
+   "motion": [
+    "0-2s: she listens (Satyavati off-frame left, unheard).",
+    "2-5s: she turns her face away and shuts her eyes for a breath."
+   ],
+   "sound": "Dusk birds; a far conch; no music.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "13050-13054",
+    "verdict": "canon",
+    "note": "Satyavati's request is reported in Ganguli (13050-13051); she stays off-frame."
+   },
+   "blockout": {
+    "set": "HST",
+    "at": "right",
+    "stage": {
+     "@ambika": "right"
+    },
+    "cam": [
+     0.1,
+     -3.33,
+     1.24
+    ],
+    "target": [
+     1.6,
+     0.0,
+     1.24
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S02",
+   "scene": "14",
+   "dur": 5,
+   "chars": [
+    "@ambika",
+    "@ambika_maid"
+   ],
+   "beat": "twist",
+   "shot_type": "two_shot",
+   "panel": "the_ornaments",
+   "camera": "Two-shot, 50mm, locked; maid LEFT, Ambika RIGHT",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "@ambika takes off her gold necklace and fastens it on her maid.",
+   "frame": "Two-shot: @ambika_maid LEFT (slim, dark-brown skin, calm eyes, unbleached cotton sari with a rust-copper border) standing still; @ambika RIGHT fastening her own gold bead necklace at the maid's throat. Their eyes meet.",
+   "motion": [
+    "0-2s: Ambika unclasps the necklace from her own neck.",
+    "2-5s: she fastens it on the maid; their eyes meet and hold."
+   ],
+   "sound": "Jewellery chime; cloth.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "13054-13055",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "HST",
+    "at": "two_shot",
+    "stage": {
+     "@ambika_maid": "left",
+     "@ambika": "right"
+    },
+    "cam": [
+     0.0,
+     -5.83,
+     1.27
+    ],
+    "target": [
+     0.0,
+     0.0,
+     1.27
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S03",
+   "scene": "14",
+   "dur": 4,
+   "chars": [
+    "@ambika_maid"
+   ],
+   "beat": "setup",
+   "shot_type": "insert",
+   "panel": "gold_on_her_wrists",
+   "camera": "Insert, 85mm, locked",
+   "lens_mm": 85,
+   "camera_move": "locked",
+   "action": "@ambika_maid's wrists now carry her mistress's gold bangles; jasmine is in her plait.",
+   "frame": "Insert at centre: the maid's dark-brown wrists, already in stacked gold bangles over plain cotton, lowered to her lap; a cluster of white jasmine in her plait above catching the lamp. No hands picking anything up.",
+   "motion": [
+    "0-4s: her wrists settle in her lap; the bangles chime and catch the lamp."
+   ],
+   "sound": "Bangle chimes.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "13055",
+    "verdict": "canon",
+    "note": "'decked with her own ornaments' (13055); the pieces are Ambika's (both passports)."
+   },
+   "blockout": {
+    "set": "HST",
+    "at": "centre",
+    "stage": {
+     "@ambika_maid": "centre"
+    },
+    "cam": [
+     0.0,
+     -1.58,
+     1.0
+    ],
+    "target": [
+     0.0,
+     0.4,
+     1.0
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S04",
+   "scene": "14",
+   "dur": 4,
+   "chars": [
+    "@ambika_maid"
+   ],
+   "beat": "setup",
+   "shot_type": "medium",
+   "panel": "the_maid_waits",
+   "camera": "Medium, 50mm, locked, lamplight",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "@ambika_maid waits alone in the chamber in her mistress's gold.",
+   "frame": "Medium of @ambika_maid LEFT of centre seated on a low stool by the lamp (not on the bed), back straight, hands in her lap; borrowed gold glinting over plain cotton; the door soft at frame right.",
+   "motion": [
+    "0-4s: she breathes; the lamp flame moves; she does not."
+   ],
+   "sound": "Lamp (FS-734665), crickets.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "13055-13056",
+    "verdict": "dramatised",
+    "note": "Her waiting is implied by 'when the Vyasa arrived' (13056)."
+   },
+   "blockout": {
+    "set": "HST",
+    "at": "left",
+    "stage": {
+     "@ambika_maid": "left"
+    },
+    "cam": [
+     -0.1,
+     -3.33,
+     0.8
+    ],
+    "target": [
+     -1.6,
+     0.0,
+     0.8
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S05",
+   "scene": "14",
+   "dur": 5,
+   "chars": [
+    "@ambika_maid",
+    "@vyasa"
+   ],
+   "beat": "reaction",
+   "shot_type": "wide",
+   "panel": "she_rises",
+   "camera": "Wide, 35mm, locked",
+   "lens_mm": 35,
+   "camera_move": "locked",
+   "action": "@vyasa enters and @ambika_maid rises and salutes him with joined palms.",
+   "frame": "Wide of the lamp-lit chamber: the door RIGHT opens and @vyasa stands in it; @ambika_maid LEFT rises to her feet, turns to face right and joins her palms, head bowed.",
+   "motion": [
+    "0-2s: the door opens.",
+    "2-5s: she rises and bows, palms joined."
+   ],
+   "sound": "Door; cloth rustle; the drone warms toward a major chord.",
+   "dialogue": [],
+   "grade": "S",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "13056",
+    "verdict": "canon",
+    "note": "'the maid rose up and saluted him' (13056): the one touch-free gesture the episode allows."
+   },
+   "blockout": {
+    "set": "HST",
+    "at": "two_shot",
+    "stage": {
+     "@ambika_maid": "left",
+     "@vyasa": "right"
+    },
+    "cam": [
+     0.0,
+     -8.37,
+     2.01
+    ],
+    "target": [
+     0.0,
+     0.0,
+     1.01
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S06",
+   "scene": "14",
+   "dur": 7,
+   "chars": [
+    "@ambika_maid",
+    "@vyasa"
+   ],
+   "beat": "setup",
+   "shot_type": "two_shot",
+   "panel": "she_serves_him",
+   "camera": "Two-shot, 50mm, locked; maid LEFT, Vyasa RIGHT",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "@ambika_maid offers @vyasa water and a seat, and sits near him when he asks.",
+   "frame": "Two-shot: @vyasa RIGHT now seated on a low seat; @ambika_maid LEFT offering a small copper vessel of water with both hands, then sitting a little apart, eyes lowered. Fully clothed, no touch.",
+   "motion": [
+    "0-4s: she offers the water; he takes it.",
+    "4-7s: he gestures to the place beside him; she sits, eyes down."
+   ],
+   "sound": "Water poured; lamp; the major chord settles.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "13056-13058",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "HST",
+    "at": "two_shot",
+    "stage": {
+     "@ambika_maid": "left",
+     "@vyasa": "right"
+    },
+    "cam": [
+     0.0,
+     -5.83,
+     0.82
+    ],
+    "target": [
+     0.0,
+     0.0,
+     0.82
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S07",
+   "scene": "14",
+   "dur": 5,
+   "chars": [
+    "@vyasa"
+   ],
+   "beat": "reaction",
+   "shot_type": "close_up",
+   "panel": "well_pleased",
+   "camera": "Close-up, 85mm, locked",
+   "lens_mm": 85,
+   "camera_move": "locked",
+   "action": "@vyasa looks at her and is well pleased.",
+   "frame": "Close-up of @vyasa RIGHT third facing left: the grim face eases; for the first time in the episode his eyes soften.",
+   "motion": [
+    "0-5s: a stillness; the faintest easing at the corners of his eyes."
+   ],
+   "sound": "Lamp; the chord holds.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "13058",
+    "verdict": "canon",
+    "note": "A cut follows; nothing of the night is shown."
+   },
+   "blockout": {
+    "set": "HST",
+    "at": "right",
+    "stage": {
+     "@vyasa": "right"
+    },
+    "cam": [
+     0.56,
+     -2.32,
+     1.5
+    ],
+    "target": [
+     1.6,
+     0.0,
+     1.5
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S08",
+   "scene": "14",
+   "dur": 7,
+   "chars": [
+    "@vyasa"
+   ],
+   "beat": "payoff",
+   "shot_type": "close_up",
+   "panel": "no_longer_a_slave",
+   "camera": "Close-up, 85mm, slow push-in, at the door",
+   "lens_mm": 85,
+   "camera_move": "slow_push",
+   "action": "Rising to go, @vyasa blesses her: she shall no longer be a slave, and her son shall be the foremost of intelligent men.",
+   "frame": "Close-up of @vyasa standing at the door RIGHT of centre, the lamp behind him at frame left, the dark corridor beyond; he speaks to her (off-frame left).",
+   "motion": [
+    "0-7s: slow push in as he speaks; on 'foremost' a single bell."
+   ],
+   "sound": "Single bell (FS-206041) on 'foremost'.",
+   "dialogue": [
+    {
+     "who": "@vyasa",
+     "line": "Amiable one, thou shalt no longer be a slave. Thy child also shall be greatly fortunate and virtuous, and the foremost of all intelligent men on earth!",
+     "lang": "hi",
+     "lines": "13059-13061",
+     "on_screen": true
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "13058-13061",
+    "verdict": "canon",
+    "note": "Stated as a blessing at parting, 'when he rose to go away' (13058-13059)."
+   },
+   "blockout": {
+    "set": "HST",
+    "at": "right",
+    "stage": {
+     "@vyasa": "right"
+    },
+    "cam": [
+     0.56,
+     -2.32,
+     1.5
+    ],
+    "target": [
+     1.6,
+     0.0,
+     1.5
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S09",
+   "scene": "14",
+   "dur": 6,
+   "chars": [
+    "@ambika_maid"
+   ],
+   "beat": "reaction",
+   "shot_type": "close_up",
+   "panel": "her_face_lifts",
+   "camera": "Close-up, 85mm, locked",
+   "lens_mm": 85,
+   "camera_move": "locked",
+   "action": "@ambika_maid lifts her face, in tears and disbelief, as the door closes on the lamp.",
+   "frame": "Close-up of @ambika_maid LEFT of centre facing right, face lifting into the lamplight, tears; behind her the lamp, and at frame right the door's edge closing.",
+   "motion": [
+    "0-4s: her face lifts; tears.",
+    "4-6s: the door closes; the light on her narrows to the lamp alone. Cut."
+   ],
+   "sound": "Door closing; then lamp only.",
+   "dialogue": [],
+   "grade": "S",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "13059-13061",
+    "verdict": "dramatised",
+    "note": "Her reaction is ours; Ganguli gives only his words."
+   },
+   "blockout": {
+    "set": "HST",
+    "at": "left",
+    "stage": {
+     "@ambika_maid": "left"
+    },
+    "cam": [
+     -0.56,
+     -2.32,
+     1.5
+    ],
+    "target": [
+     -1.6,
+     0.0,
+     1.5
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S10",
+   "scene": "14",
+   "dur": 6,
+   "chars": [
+    "@satyavati",
+    "@vyasa"
+   ],
+   "beat": "setup",
+   "shot_type": "wide",
+   "panel": "dawn_corridor",
+   "camera": "Wide, 35mm, locked, blue dawn",
+   "lens_mm": 35,
+   "camera_move": "locked",
+   "action": "At dawn @vyasa meets his mother in the corridor as before.",
+   "frame": "Wide of the marble corridor at blue dawn, lamp-pillars guttering: @satyavati LEFT, shawl over her plain white mourning cloth, waiting; @vyasa RIGHT coming from Ambika's door, facing left.",
+   "motion": [
+    "0-6s: he walks to her and stops; dawn light grows on the marble."
+   ],
+   "sound": "Dawn birds (FS-653946); a breath of wind.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "13066-13067",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "HST",
+    "at": "two_shot",
+    "stage": {
+     "@satyavati": "left",
+     "@vyasa": "right"
+    },
+    "cam": [
+     0.0,
+     -8.37,
+     2.01
+    ],
+    "target": [
+     0.0,
+     0.0,
+     1.01
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S11",
+   "scene": "14",
+   "dur": 8,
+   "chars": [
+    "@satyavati",
+    "@vyasa"
+   ],
+   "beat": "twist",
+   "shot_type": "two_shot",
+   "panel": "i_was_deceived",
+   "camera": "Two-shot, 50mm, locked; Satyavati LEFT, Vyasa RIGHT",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "@vyasa tells @satyavati he was deceived by the eldest princess and has begotten a son on a Sudra woman.",
+   "frame": "Two-shot: @satyavati LEFT, her face falling; @vyasa RIGHT, faintly amused, not angry.",
+   "motion": [
+    "0-8s: he tells her; she takes it in."
+   ],
+   "sound": "Birds; his voice dry and plain.",
+   "dialogue": [
+    {
+     "who": "@vyasa",
+     "line": "I have been deceived by the seniormost of the princesses. I have begotten a son upon a Sudra woman.",
+     "lang": "hi",
+     "lines": "13066-13069",
+     "on_screen": true
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "13066-13069",
+    "verdict": "dramatised",
+    "note": "Reported speech in Ganguli (13066-13069), voiced here. The anchor's 'and he will be wise' is dropped: it is not in these lines."
+   },
+   "blockout": {
+    "set": "HST",
+    "at": "two_shot",
+    "stage": {
+     "@satyavati": "left",
+     "@vyasa": "right"
+    },
+    "cam": [
+     0.0,
+     -5.83,
+     1.27
+    ],
+    "target": [
+     0.0,
+     0.0,
+     1.27
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S12",
+   "scene": "14",
+   "dur": 4,
+   "chars": [
+    "@satyavati"
+   ],
+   "beat": "reaction",
+   "shot_type": "close_up",
+   "panel": "she_closes_her_eyes",
+   "camera": "Close-up, 85mm, locked",
+   "lens_mm": 85,
+   "camera_move": "locked",
+   "action": "@satyavati closes her eyes.",
+   "frame": "Close-up of @satyavati LEFT third facing right in the blue dawn light; she closes her eyes.",
+   "motion": [
+    "0-4s: her eyes close; a slow breath."
+   ],
+   "sound": "Birds; wind.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "13069",
+    "verdict": "dramatised"
+   },
+   "blockout": {
+    "set": "HST",
+    "at": "left",
+    "stage": {
+     "@satyavati": "left"
+    },
+    "cam": [
+     -0.56,
+     -2.32,
+     1.5
+    ],
+    "target": [
+     -1.6,
+     0.0,
+     1.5
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S13",
+   "scene": "14",
+   "dur": 4,
+   "chars": [
+    "@satyavati"
+   ],
+   "beat": "payoff",
+   "shot_type": "wide",
+   "panel": "he_is_gone",
+   "camera": "Wide, 35mm, locked",
+   "lens_mm": 35,
+   "camera_move": "locked",
+   "action": "@satyavati opens her eyes: the corridor is empty where he stood.",
+   "frame": "Same wide as S10: @satyavati LEFT alone; at frame right only the dawn light on the marble where Vyasa stood.",
+   "motion": [
+    "0-4s: she opens her eyes and looks; nobody; hold."
+   ],
+   "sound": "Silence where he was; one bird.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "13069-13070",
+    "verdict": "canon",
+    "note": "'the Rishi disappeared from her sight' (13069-13070): a cut, not an effect. 13074-13076 (the closing summary) is left to the VO plan."
+   },
+   "blockout": {
+    "set": "HST",
+    "at": "left",
+    "stage": {
+     "@satyavati": "left"
+    },
+    "cam": [
+     -1.6,
+     -8.37,
+     2.01
+    ],
+    "target": [
+     -1.6,
+     0.0,
+     1.01
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  }
+ ]
+}

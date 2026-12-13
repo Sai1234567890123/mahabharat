@@ -1,0 +1,786 @@
+{
+ "episode": "s1e03_three_princesses_three_sons_sc10",
+ "title": "Three Princesses, Three Sons: The Island-Born Son (Scene 10)",
+ "runtime_s": 90,
+ "aspect": "16:9 with 2.39:1 letterbox; subject inside the 9:16 centre band for Shorts",
+ "source": "Ganguli, Adi Parva (mahabharat-research/source/B01-adi.txt) lines 12847-12911",
+ "location": "Satyavati's inner hall at dawn; painted flashback of a ferry boat in fog on the Yamuna and a river island",
+ "status": "draft (claude, 2026-12-13); sai approves the scene list and grades",
+ "route_status": "proposed 2026-12-13; sai approves (decision A: AI only for establishing_wide, crowd, sky, water)",
+ "screen_direction": "Satyavati LEFT facing right; Bhishma RIGHT; Vyasa appears RIGHT and stays RIGHT facing left. In the flashback the ferry crosses frame left to right and the sage leaves walking toward frame left.",
+ "scenes": [
+  {
+   "id": "10",
+   "title": "The Island-Born Son",
+   "lines": "12847-12911",
+   "verdict": "canon",
+   "dur_s": 90,
+   "world_code": "HST",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "anchors": [
+    "E03-10-01",
+    "E03-10-02",
+    "E03-10-03",
+    "E03-10-04",
+    "E03-10-05"
+   ]
+  }
+ ],
+ "acts": [
+  {
+   "name": "I. The remedy",
+   "from": "S01",
+   "to": "S03"
+  },
+  {
+   "name": "II. The ferry and the island",
+   "from": "S04",
+   "to": "S09"
+  },
+  {
+   "name": "III. She calls him",
+   "from": "S10",
+   "to": "S14"
+  }
+ ],
+ "shots": [
+  {
+   "id": "S01",
+   "scene": "10",
+   "dur": 6,
+   "chars": [
+    "@satyavati",
+    "@bhishma"
+   ],
+   "beat": "setup",
+   "shot_type": "wide",
+   "panel": "first_light",
+   "camera": "Wide, 35mm, locked; dawn",
+   "lens_mm": 35,
+   "camera_move": "locked",
+   "action": "First light in the same hall: the lamp is nearly out; @satyavati and @bhishma sit facing each other.",
+   "frame": "Wide of the inner hall at first light, cool blue dawn on the marble, the clay lamp at frame centre guttering low; @satyavati in plain white mourning cloth seated LEFT facing right; @bhishma seated RIGHT facing left.",
+   "motion": [
+    "0-6s: the dawn light grows on the floor between them; the lamp gutters."
+   ],
+   "sound": "Dawn birds begin (FS-653946), lamp gutter.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "12840-12847",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "HST",
+    "at": "two_shot",
+    "stage": {
+     "@satyavati": "left",
+     "@bhishma": "right"
+    },
+    "cam": [
+     0.0,
+     -8.37,
+     1.65
+    ],
+    "target": [
+     0.0,
+     0.0,
+     0.65
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S02",
+   "scene": "10",
+   "dur": 6,
+   "chars": [
+    "@bhishma"
+   ],
+   "beat": "setup",
+   "shot_type": "close_up",
+   "panel": "invite_a_brahmana",
+   "camera": "Close-up, 85mm, locked; Bhishma RIGHT facing left",
+   "lens_mm": 85,
+   "camera_move": "locked",
+   "action": "@bhishma gives the remedy: let an accomplished Brahmana be invited to raise offspring on the widows.",
+   "frame": "Close-up of @bhishma RIGHT facing left, the first blue daylight on one side of his face, lamp-gold on the other; calm.",
+   "motion": [
+    "0-6s: he speaks, plain and level."
+   ],
+   "sound": "Birds; the lamp.",
+   "dialogue": [
+    {
+     "who": "@bhishma",
+     "line": "Let an accomplished Brahmana be invited by an offer of wealth, and let him raise offspring upon the wives of Vichitravirya.",
+     "lang": "hi",
+     "lines": "12847-12850",
+     "on_screen": true
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "12847-12850",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "HST",
+    "at": "right",
+    "stage": {
+     "@bhishma": "right"
+    },
+    "cam": [
+     0.56,
+     -2.32,
+     1.5
+    ],
+    "target": [
+     1.6,
+     0.0,
+     1.5
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S03",
+   "scene": "10",
+   "dur": 6,
+   "chars": [
+    "@satyavati"
+   ],
+   "beat": "twist",
+   "shot_type": "close_up",
+   "panel": "smiling_softly",
+   "camera": "Close-up, 85mm, slow push-in; Satyavati LEFT facing right",
+   "lens_mm": 85,
+   "camera_move": "slow_push",
+   "action": "@satyavati smiles softly and, bashful, says she will tell him the way herself.",
+   "frame": "Close-up of @satyavati in plain white mourning cloth, LEFT facing right; a soft, bashful smile, eyes lowered, then lifted to him; the dawn behind her.",
+   "motion": [
+    "0-3s: she smiles and lowers her eyes.",
+    "3-6s: she lifts them and speaks."
+   ],
+   "sound": "Birds; a sarangi (FS-532428) enters, very low.",
+   "dialogue": [
+    {
+     "who": "@satyavati",
+     "line": "In our race thou art Virtue, and thou art Truth. Hearing what I say truly, do what may be proper.",
+     "lang": "hi",
+     "lines": "12859-12861",
+     "on_screen": true
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "12853-12861",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "HST",
+    "at": "left",
+    "stage": {
+     "@satyavati": "left"
+    },
+    "cam": [
+     -0.56,
+     -2.32,
+     1.5
+    ],
+    "target": [
+     -1.6,
+     0.0,
+     1.5
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S04",
+   "scene": "10",
+   "dur": 7,
+   "chars": [
+    "@satyavati",
+    "@parashara"
+   ],
+   "beat": "setup",
+   "shot_type": "water",
+   "panel": "the_ferry_on_the_yamuna",
+   "camera": "Wide, 35mm, slow pan with the boat, painted flashback",
+   "lens_mm": 35,
+   "camera_move": "pan",
+   "action": "Flashback: the young ferry-girl rows the sage Parashara across the Yamuna.",
+   "frame": "Painted-card flashback look: a wide Yamuna at dawn, a small plank ferry with no sail at frame centre; the young ferry-maiden (@satyavati, young variant) standing at the oar in faded turmeric cotton; @parashara seated very straight in the bow; open water all round.",
+   "motion": [
+    "0-7s: the boat glides frame left to right; the girl rows; the pan keeps the boat centred."
+   ],
+   "sound": "River (FS-622686), oar creak; sarangi.",
+   "dialogue": [
+    {
+     "who": "@satyavati",
+     "line": "One day, in the prime of my youth, I went to ply that boat. The Rishi Parasara came, for crossing the Yamuna.",
+     "lang": "hi",
+     "lines": "12865-12868",
+     "on_screen": false
+    }
+   ],
+   "grade": "A",
+   "route": "ai",
+   "route_note": "Water and sky plate, image-to-video from our Unreal L_Ganga river render (Yamuna dressing, depth + first frame) with the painted-card grade (PLAN-088). The boat, the girl and the sage are 3D, small, composited on top; no close shot of either figure in this plate.",
+   "ref": "",
+   "canon": {
+    "lines": "12865-12869",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "GNG",
+    "at": "water",
+    "stage": {
+     "@satyavati": "water",
+     "@parashara": "water"
+    },
+    "cam": [
+     0.8,
+     -19.04,
+     4.71
+    ],
+    "target": [
+     0.8,
+     4.2,
+     0.53
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S05",
+   "scene": "10",
+   "dur": 7,
+   "chars": [
+    "@satyavati",
+    "@parashara"
+   ],
+   "beat": "accident",
+   "shot_type": "water",
+   "panel": "the_fog",
+   "camera": "Wide, 35mm, locked, painted flashback",
+   "lens_mm": 35,
+   "camera_move": "locked",
+   "action": "A thick white fog rolls over the river until the boat is gone.",
+   "frame": "Same painted flashback: the small ferry at frame centre; a wall of thick white fog rolling in from frame right across the water; by the end the frame is only soft white fog.",
+   "motion": [
+    "0-4s: the fog rolls in from the right over the water.",
+    "4-7s: the boat vanishes; hold on white fog."
+   ],
+   "sound": "The fog as a soft breath; the river fades; the sarangi holds one note.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "ai",
+   "route_note": "Water and fog plate, image-to-video from the same L_Ganga render and painted-card grade. The boat is a 3D proxy lost in fog by 4s.",
+   "ref": "",
+   "canon": {
+    "lines": "12873-12875",
+    "verdict": "dramatised",
+    "note": "Ganguli: he 'gratified his desire then and there, having first enveloped the region in a thick fog' (12873-12875). We show only the fog; nothing else."
+   },
+   "blockout": {
+    "set": "GNG",
+    "at": "water",
+    "stage": {
+     "@satyavati": "water",
+     "@parashara": "water"
+    },
+    "cam": [
+     0.8,
+     -19.04,
+     4.89
+    ],
+    "target": [
+     0.8,
+     4.2,
+     0.71
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S06",
+   "scene": "10",
+   "dur": 5,
+   "chars": [
+    "@satyavati"
+   ],
+   "beat": "setup",
+   "shot_type": "close_up",
+   "panel": "still_a_virgin",
+   "camera": "Close-up, 85mm, locked; back in the hall",
+   "lens_mm": 85,
+   "camera_move": "locked",
+   "action": "Back in the hall, @satyavati speaks on, eyes steady: the child would be born on an island and she would remain a maiden.",
+   "frame": "Close-up of @satyavati in plain white mourning cloth, LEFT facing right, dawn light now warmer on her face; she speaks without shame, plainly.",
+   "motion": [
+    "0-5s: she speaks; she does not look away."
+   ],
+   "sound": "Birds; sarangi low.",
+   "dialogue": [
+    {
+     "who": "@satyavati",
+     "line": "The Rishi told me that by bringing forth his child in an island of the river, I would still continue a virgin.",
+     "lang": "hi",
+     "lines": "12877-12879",
+     "on_screen": true
+    }
+   ],
+   "grade": "B",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "12875-12879",
+    "verdict": "canon",
+    "note": "The fishy odour turned to fragrance (12875-12876) is dropped for time."
+   },
+   "blockout": {
+    "set": "HST",
+    "at": "left",
+    "stage": {
+     "@satyavati": "left"
+    },
+    "cam": [
+     -0.56,
+     -2.32,
+     1.5
+    ],
+    "target": [
+     -1.6,
+     0.0,
+     1.5
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S07",
+   "scene": "10",
+   "dur": 7,
+   "chars": [
+    "@satyavati"
+   ],
+   "beat": "setup",
+   "shot_type": "medium",
+   "panel": "the_island_born",
+   "camera": "Medium, 50mm, locked, painted flashback",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "On a sandbar island in the Yamuna the young mother holds her newborn son in the firelight.",
+   "frame": "Painted-card look: a pale sandbar island at frame centre, a small driftwood fire; the young ferry-maiden (@satyavati, young variant) seated, holding a bundle of white cloth to the fire's warmth; only the cloth and the light are seen, no face of the child.",
+   "motion": [
+    "0-7s: she rocks the bundle; the firelight flickers on the cloth."
+   ],
+   "sound": "River, a small fire (FS-779877), sarangi.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "12879-12881",
+    "verdict": "canon",
+    "note": "'the child of Parasara so born of me in my maidenhood ... known by the name of Dwaipayana (the island-born)' (12878-12881). Newborn shown only as cloth and light (bible)."
+   },
+   "blockout": {
+    "set": "GNG",
+    "at": "centre",
+    "stage": {
+     "@satyavati": "centre"
+    },
+    "cam": [
+     0.0,
+     -3.25,
+     0.8
+    ],
+    "target": [
+     0.0,
+     0.4,
+     0.8
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S08",
+   "scene": "10",
+   "dur": 6,
+   "chars": [
+    "@parashara",
+    "@vyasa"
+   ],
+   "beat": "transition",
+   "shot_type": "wide",
+   "panel": "he_went_away_with_his_father",
+   "camera": "Wide, 35mm, locked, painted flashback, dawn",
+   "lens_mm": 35,
+   "camera_move": "locked",
+   "action": "The sage walks away along the sand with the boy beside him; the boy looks back once.",
+   "frame": "Painted-card look: the long sandbar at dawn, river on both sides; two silhouettes walking away from camera toward frame left, the tall @parashara and a small boy-ascetic (@vyasa as a child) beside him; the boy turns his head and looks back once.",
+   "motion": [
+    "0-4s: they walk away along the sand.",
+    "4-6s: the boy looks back; dissolve to the present."
+   ],
+   "sound": "River; a child's voice, as an echo.",
+   "dialogue": [
+    {
+     "who": "@satyavati",
+     "line": "He told me when he went away, 'Mother, think of me when thou art in difficulty.'",
+     "lang": "hi",
+     "lines": "12887-12888",
+     "on_screen": false
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "12884-12888",
+    "verdict": "dramatised",
+    "note": "Ganguli: 'he went away with his father immediately after his birth' (12885). The walking boy is our way of showing that; ages are not stated."
+   },
+   "blockout": {
+    "set": "GNG",
+    "at": "left",
+    "stage": {
+     "@parashara": "left",
+     "@vyasa": "left"
+    },
+    "cam": [
+     -1.6,
+     -8.37,
+     2.01
+    ],
+    "target": [
+     -1.6,
+     0.0,
+     1.01
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S09",
+   "scene": "10",
+   "dur": 6,
+   "chars": [
+    "@satyavati"
+   ],
+   "beat": "twist",
+   "shot_type": "close_up",
+   "panel": "i_will_call_him",
+   "camera": "Close-up, 85mm, slow push-in",
+   "lens_mm": 85,
+   "camera_move": "slow_push",
+   "action": "@satyavati offers to call him, if @bhishma wishes it.",
+   "frame": "Close-up of @satyavati in plain white mourning cloth, LEFT facing right, full morning gold on her face now; a direct, measuring look at him.",
+   "motion": [
+    "0-6s: she speaks; the push-in ends on her eyes."
+   ],
+   "sound": "Birds; the sarangi stops.",
+   "dialogue": [
+    {
+     "who": "@satyavati",
+     "line": "I will now call him up, if thou, O Bhishma of mighty arms, so desirest.",
+     "lang": "hi",
+     "lines": "12888-12889",
+     "on_screen": true
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "12882-12892",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "HST",
+    "at": "left",
+    "stage": {
+     "@satyavati": "left"
+    },
+    "cam": [
+     -0.56,
+     -2.32,
+     1.5
+    ],
+    "target": [
+     -1.6,
+     0.0,
+     1.5
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S10",
+   "scene": "10",
+   "dur": 6,
+   "chars": [
+    "@bhishma"
+   ],
+   "beat": "reaction",
+   "shot_type": "medium",
+   "panel": "with_joined_palms",
+   "camera": "Medium, 50mm, locked; Bhishma RIGHT facing left",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "At the name of the great Rishi, @bhishma joins his palms and approves.",
+   "frame": "Medium of @bhishma seated RIGHT facing left; at the name he joins his palms before his chest and bows his head a little; morning light across him.",
+   "motion": [
+    "0-2s: he joins his palms.",
+    "2-6s: he speaks his approval."
+   ],
+   "sound": "Birds; hall quiet.",
+   "dialogue": [
+    {
+     "who": "@bhishma",
+     "line": "That which hath been said by thee is certainly the best advice, and hath my full approval.",
+     "lang": "hi",
+     "lines": "12899-12902",
+     "on_screen": true
+    }
+   ],
+   "grade": "B",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "12895-12902",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "HST",
+    "at": "right",
+    "stage": {
+     "@bhishma": "right"
+    },
+    "cam": [
+     0.1,
+     -3.33,
+     0.8
+    ],
+    "target": [
+     1.6,
+     0.0,
+     0.8
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S11",
+   "scene": "10",
+   "dur": 6,
+   "chars": [
+    "@satyavati"
+   ],
+   "beat": "setup",
+   "shot_type": "close_up",
+   "panel": "she_thinks_of_him",
+   "camera": "Close-up, 85mm, locked",
+   "lens_mm": 85,
+   "camera_move": "locked",
+   "action": "@satyavati closes her eyes, joins her palms and thinks of her son Dwaipayana.",
+   "frame": "Close-up of @satyavati in plain white mourning cloth, LEFT facing right; she closes her eyes and joins her palms at her lips; the morning light on her face cools slightly to green.",
+   "motion": [
+    "0-3s: she closes her eyes and joins her palms.",
+    "3-6s: a faint green forest light creeps across her face from frame right."
+   ],
+   "sound": "Birds stop; a breath of forest wind inside the hall (FS-441216 low).",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "12902-12904",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "HST",
+    "at": "left",
+    "stage": {
+     "@satyavati": "left"
+    },
+    "cam": [
+     -0.56,
+     -2.32,
+     1.5
+    ],
+    "target": [
+     -1.6,
+     0.0,
+     1.5
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S12",
+   "scene": "10",
+   "dur": 7,
+   "chars": [
+    "@vyasa",
+    "@satyavati"
+   ],
+   "beat": "twist",
+   "shot_type": "wide",
+   "panel": "vyasa_appears",
+   "camera": "Wide, 35mm, locked symmetrical",
+   "lens_mm": 35,
+   "camera_move": "locked",
+   "action": "@vyasa, called from far away, stands in the doorway at once; no one else knows he has come.",
+   "frame": "Symmetrical wide of the hall: the tall doorway at frame right fills with soft forest-green light; @vyasa stands in it (niyoga variant, about forty): dark visage, copper-hued matted locks piled high, grim untrimmed beard, blazing eyes, bare torso with an ochre uttariya, barefoot; @satyavati in plain white mourning cloth LEFT, eyes still closed.",
+   "motion": [
+    "0-3s: the green light fills the doorway.",
+    "3-7s: he is simply there; she opens her eyes."
+   ],
+   "sound": "One bell (FS-206041); no footsteps.",
+   "dialogue": [],
+   "grade": "S",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "12902-12905",
+    "verdict": "canon",
+    "note": "'came instantly unto her without anybody's knowing it' (12904-12905). Grim, not monstrous (episode open question 6)."
+   },
+   "blockout": {
+    "set": "HST",
+    "at": "right",
+    "stage": {
+     "@vyasa": "right",
+     "@satyavati": "left"
+    },
+    "cam": [
+     0.0,
+     -8.37,
+     2.01
+    ],
+    "target": [
+     0.0,
+     0.0,
+     1.01
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S13",
+   "scene": "10",
+   "dur": 7,
+   "chars": [
+    "@satyavati",
+    "@vyasa"
+   ],
+   "beat": "payoff",
+   "shot_type": "two_shot",
+   "panel": "bathing_him_in_tears",
+   "camera": "Two-shot, 50mm, slow push-in; Satyavati LEFT, Vyasa RIGHT",
+   "lens_mm": 50,
+   "camera_move": "slow_push",
+   "action": "@satyavati embraces her son and weeps bitterly after so long a time.",
+   "frame": "Two-shot: @satyavati in plain white mourning cloth LEFT holding @vyasa RIGHT in her arms, her face against the ochre cloth on his shoulder, weeping; he stands still, one hand rising to her back.",
+   "motion": [
+    "0-4s: she embraces him and weeps.",
+    "4-7s: his hand settles on her back."
+   ],
+   "sound": "Her sobs; the drone begins to resolve.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "12905-12908",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "HST",
+    "at": "two_shot",
+    "stage": {
+     "@satyavati": "left",
+     "@vyasa": "right"
+    },
+    "cam": [
+     0.0,
+     -5.83,
+     1.27
+    ],
+    "target": [
+     0.0,
+     0.0,
+     1.27
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S14",
+   "scene": "10",
+   "dur": 8,
+   "chars": [
+    "@vyasa",
+    "@satyavati"
+   ],
+   "beat": "payoff",
+   "shot_type": "two_shot",
+   "panel": "washed_with_cool_water",
+   "camera": "Two-shot, 50mm, locked",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "@vyasa washes his mother's face with cool water, bows, and asks her to command him.",
+   "frame": "Two-shot: @vyasa RIGHT lifts a small wooden water-pot and pours cool water into his palm and washes the face of @satyavati LEFT (plain white mourning cloth); then he bows to her, palms joined.",
+   "motion": [
+    "0-4s: he washes her face; her sobs ease.",
+    "4-8s: he bows and speaks."
+   ],
+   "sound": "Soft water pour; the drone resolves to a major chord.",
+   "dialogue": [
+    {
+     "who": "@vyasa",
+     "line": "I have come, O mother, to fulfil thy wishes. Command me without delay.",
+     "lang": "hi",
+     "lines": "12910-12911",
+     "on_screen": true
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "12908-12911",
+    "verdict": "canon",
+    "note": "Hands over to sc11 (his condition)."
+   },
+   "blockout": {
+    "set": "HST",
+    "at": "two_shot",
+    "stage": {
+     "@vyasa": "right",
+     "@satyavati": "left"
+    },
+    "cam": [
+     0.0,
+     -5.83,
+     1.27
+    ],
+    "target": [
+     0.0,
+     0.0,
+     1.27
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  }
+ ]
+}

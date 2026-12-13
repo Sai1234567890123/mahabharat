@@ -1,0 +1,684 @@
+{
+ "episode": "s1e04_born_of_gods_sc06",
+ "title": "Born of Gods: The Blindfold (Scene 06)",
+ "runtime_s": 80,
+ "aspect": "16:9 with 2.39:1 letterbox; subject inside the 9:16 centre band for Shorts",
+ "source": "Ganguli, Adi Parva (mahabharat-research/source/B01-adi.txt) lines 13282-13302",
+ "location": "Gandhara: King Suvala's hall in a dry, windy highland city of pale stone; then the Kuru palace at Hastinapura for the wedding",
+ "status": "draft (claude, 2026-12-13); sai approves the scene list and grades",
+ "route_status": "proposed 2026-12-13; sai approves (decision A: AI only for establishing_wide, crowd, sky, water)",
+ "screen_direction": "Bhishma's envoys LEFT facing right and King Suvala RIGHT facing left with Shakuni at his shoulder and Gandhari behind a screen; the caravan travels LEFT to RIGHT; at the wedding Shakuni is LEFT, the couple RIGHT.",
+ "scenes": [
+  {
+   "id": "06",
+   "title": "The Blindfold",
+   "lines": "13282-13302",
+   "verdict": "canon",
+   "dur_s": 80,
+   "world_code": "HIL",
+   "matched_ue5_world": "/Game/Unbuilt/L_HillKingdoms",
+   "anchors": [
+    "E04-06-01",
+    "E04-06-02",
+    "E04-06-03",
+    "E04-06-04",
+    "E04-06-05"
+   ]
+  }
+ ],
+ "acts": [
+  {
+   "name": "I. The asking",
+   "from": "S01",
+   "to": "S06"
+  },
+  {
+   "name": "II. The blindfold",
+   "from": "S07",
+   "to": "S10"
+  },
+  {
+   "name": "III. The wedding",
+   "from": "S11",
+   "to": "S13"
+  }
+ ],
+ "shots": [
+  {
+   "id": "S01",
+   "scene": "06",
+   "dur": 6,
+   "chars": [],
+   "beat": "hook",
+   "shot_type": "establishing_wide",
+   "panel": "gandhara_city",
+   "camera": "Extreme wide, 24mm, slow push-in up the road",
+   "lens_mm": 24,
+   "camera_move": "slow_push",
+   "action": "Gandhara: a highland city of pale stone under a wide, wind-swept sky.",
+   "frame": "Painted dry hills and a terraced city of pale stone at centre, banners stiff in the wind, a single road winding up from the plains to the gate. No figures larger than a speck.",
+   "motion": [
+    "0-4s: slow push-in up the road toward the gate; dust lifts off the hills.",
+    "4-6s: settle on the gate; a hawk crosses the sky left to right."
+   ],
+   "sound": "High wind (FS-109371), a hawk, distant horse bells.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Establishing wide of land and city only: image-to-video from our L_HillKingdoms layout render (depth + first frame). No hero on screen; nothing 3D on top.",
+   "ref": "",
+   "canon": {
+    "lines": "13282-13286",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "HIL",
+    "at": "background",
+    "stage": {},
+    "cam": [
+     0.0,
+     -13.12,
+     6.35
+    ],
+    "target": [
+     0.0,
+     6.0,
+     1.0
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S02",
+   "scene": "06",
+   "dur": 6,
+   "chars": [
+    "@gandhari"
+   ],
+   "beat": "setup",
+   "shot_type": "medium",
+   "panel": "gandhari_at_worship",
+   "camera": "Medium, 50mm, locked",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "Young @gandhari sits at a small fire altar at dawn, palms joined, worshipping Hara (Siva).",
+   "frame": "@gandhari (young variant: ash-mauve silk sari, pale-grey Gandhara wool shawl, braid wound with silver thread) seated at centre in three-quarter view facing frame left, palms joined, eyes open and steady; a small brick fire altar in front of her, the first light of dawn from a high window. No idol, no image of the god.",
+   "motion": [
+    "0-3s: the flame rises; she bows her head.",
+    "3-6s: she lifts her eyes; a soft warm light settles on her joined hands."
+   ],
+   "sound": "Fire crackle, wind at the shutters, one low string.",
+   "dialogue": [
+    {
+     "who": "@vyasa",
+     "line": "Gandhari, the amiable daughter of Suvala, having worshipped Hara, had obtained from the deity the boon that she should have a century of sons.",
+     "lang": "hi",
+     "lines": "13282-13285",
+     "on_screen": false
+    }
+   ],
+   "grade": "B",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "13282-13285",
+    "verdict": "dramatised",
+    "note": "Ganguli reports the boon (13283-13285); the worship itself is our staging."
+   },
+   "blockout": {
+    "set": "HIL",
+    "at": "centre",
+    "stage": {
+     "@gandhari": "centre"
+    },
+    "cam": [
+     0.0,
+     -3.25,
+     0.8
+    ],
+    "target": [
+     0.0,
+     0.4,
+     0.8
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S03",
+   "scene": "06",
+   "dur": 6,
+   "chars": [
+    "@suvala",
+    "@shakuni"
+   ],
+   "beat": "setup",
+   "shot_type": "wide",
+   "panel": "envoys_before_suvala",
+   "camera": "Wide, 35mm, slow push-in",
+   "lens_mm": 35,
+   "camera_move": "slow_push",
+   "action": "Bhishma's messengers bow before King @suvala and ask for his daughter for Dhritarashtra.",
+   "frame": "Suvala's hall of pale stone: the backs of three envoys in white at frame left, bowing; @suvala (snow-leopard-grey wool shawl, pine-green cap ringed in old gold, carved walnut staff) on a stone seat at frame right facing left; young @shakuni (smoke-grey uttariya, indigo-black headcloth under a small lapis crown) standing at his shoulder. Wind moves the hangings.",
+   "motion": [
+    "0-3s: the envoys bow low and straighten.",
+    "3-6s: slow push toward Suvala as he listens."
+   ],
+   "sound": "Hall echo, wind at the windows, a murmured petition.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "13285-13286",
+    "verdict": "canon",
+    "note": "Bhishma 'sent messengers unto the king of Gandhara' (13285-13286)."
+   },
+   "blockout": {
+    "set": "HIL",
+    "at": "right",
+    "stage": {
+     "@suvala": "right",
+     "@shakuni": "right"
+    },
+    "cam": [
+     1.6,
+     -8.37,
+     2.01
+    ],
+    "target": [
+     1.6,
+     0.0,
+     1.01
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S04",
+   "scene": "06",
+   "dur": 5,
+   "chars": [
+    "@suvala"
+   ],
+   "beat": "reaction",
+   "shot_type": "close_up",
+   "panel": "suvala_hesitates",
+   "camera": "Close-up, 85mm, locked",
+   "lens_mm": 85,
+   "camera_move": "locked",
+   "action": "@suvala hesitates: the bridegroom is blind.",
+   "frame": "Close-up of @suvala at frame right of the centre band facing left, his long lined face darkening, eyes lowered, one bony hand tightening on the walnut staff.",
+   "motion": [
+    "0-3s: his brow knots; he looks away from the envoys.",
+    "3-5s: his fingers close on the staff."
+   ],
+   "sound": "Wind at the window; the hall goes quiet.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "13286-13287",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "HIL",
+    "at": "right",
+    "stage": {
+     "@suvala": "right"
+    },
+    "cam": [
+     0.56,
+     -2.32,
+     1.5
+    ],
+    "target": [
+     1.6,
+     0.0,
+     1.5
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S05",
+   "scene": "06",
+   "dur": 6,
+   "chars": [
+    "@suvala",
+    "@shakuni"
+   ],
+   "beat": "setup",
+   "shot_type": "two_shot",
+   "panel": "suvala_consents",
+   "camera": "Two-shot, 50mm, locked",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "@suvala looks to @shakuni, weighs the blood, fame and conduct of the Kurus, and nods.",
+   "frame": "Two-shot: @suvala seated at frame right of centre, @shakuni standing at his shoulder, both facing left toward the unseen envoys; Shakuni's face polite and unreadable.",
+   "motion": [
+    "0-3s: Suvala turns his head to his son; Shakuni gives the smallest nod.",
+    "3-6s: Suvala turns back and nods slowly to the envoys."
+   ],
+   "sound": "Wind; a single soft drum.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "13286-13289",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "HIL",
+    "at": "two_shot",
+    "stage": {
+     "@suvala": "right",
+     "@shakuni": "centre"
+    },
+    "cam": [
+     0.8,
+     -4.45,
+     0.82
+    ],
+    "target": [
+     0.8,
+     0.2,
+     0.82
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S06",
+   "scene": "06",
+   "dur": 6,
+   "chars": [
+    "@gandhari",
+    "@suvala"
+   ],
+   "beat": "reaction",
+   "shot_type": "over_the_shoulder",
+   "panel": "gandhari_hears",
+   "camera": "Over the shoulder, 50mm, slow push-in",
+   "lens_mm": 50,
+   "camera_move": "slow_push",
+   "action": "Behind a carved screen, @gandhari hears that her husband is blind and that her parents have consented.",
+   "frame": "Over @gandhari's shoulder at centre: through the holes of a carved wooden screen, the hall beyond, @suvala small and soft in the background nodding. Her profile edge holds still.",
+   "motion": [
+    "0-3s: through the screen, Suvala's nod.",
+    "3-6s: slow push onto her still profile; she lowers her eyes."
+   ],
+   "sound": "Muffled hall voices through the screen; wind.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "13289-13291",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "HIL",
+    "at": "centre",
+    "stage": {
+     "@gandhari": "centre",
+     "@suvala": "background"
+    },
+    "cam": [
+     0.45,
+     -0.5,
+     1.6
+    ],
+    "target": [
+     0.0,
+     6.0,
+     1.5
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S07",
+   "scene": "06",
+   "dur": 8,
+   "chars": [
+    "@gandhari"
+   ],
+   "beat": "setup",
+   "shot_type": "close_up",
+   "panel": "last_look",
+   "camera": "Medium close-up, 85mm, locked",
+   "lens_mm": 85,
+   "camera_move": "locked",
+   "action": "Alone by a window, @gandhari looks out at the hills, the band of silk already in her hands.",
+   "frame": "Medium close-up of @gandhari at centre by a stone window, a broad band of deep maroon-black silk folded in both hands at her waist, wind moving her shawl, clear grey-brown eyes looking out at the hills for the last time.",
+   "motion": [
+    "0-4s: she looks at the hills and the light.",
+    "4-8s: she looks down at her own hands and the silk."
+   ],
+   "sound": "Wind (FS-711106) beginning to fall.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "13289-13292",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "HIL",
+    "at": "centre",
+    "stage": {
+     "@gandhari": "centre"
+    },
+    "cam": [
+     0.0,
+     -2.14,
+     1.5
+    ],
+    "target": [
+     0.0,
+     0.4,
+     1.5
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S08",
+   "scene": "06",
+   "dur": 8,
+   "chars": [
+    "@gandhari"
+   ],
+   "beat": "payoff",
+   "shot_type": "close_up",
+   "panel": "gandhari_binds_eyes",
+   "camera": "Close-up, 85mm, locked",
+   "lens_mm": 85,
+   "camera_move": "locked",
+   "action": "From love and respect for her future husband, @gandhari binds her own eyes, calm, not angry.",
+   "frame": "Close-up of @gandhari at centre raising the maroon-black band to the level of her eyes; her face composed, lips still.",
+   "motion": [
+    "0-4s: she lifts the band to her eyes and holds it there a breath.",
+    "4-8s: she draws it over her eyes and back around her head."
+   ],
+   "sound": "Wind fades to silence; one low string note.",
+   "dialogue": [],
+   "grade": "S",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "13289-13292",
+    "verdict": "canon",
+    "note": "'from love and respect for her future husband, blindfolded her own eyes' (13291-13292). Not anger, not protest."
+   },
+   "blockout": {
+    "set": "HIL",
+    "at": "centre",
+    "stage": {
+     "@gandhari": "centre"
+    },
+    "cam": [
+     0.0,
+     -2.14,
+     1.5
+    ],
+    "target": [
+     0.0,
+     0.4,
+     1.5
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S09",
+   "scene": "06",
+   "dur": 5,
+   "chars": [
+    "@gandhari"
+   ],
+   "beat": "payoff",
+   "shot_type": "insert",
+   "panel": "the_knot",
+   "camera": "Insert, 100mm, locked",
+   "lens_mm": 100,
+   "camera_move": "locked",
+   "action": "@gandhari's hands tie the knot behind her head; the two long tails fall.",
+   "frame": "Insert from behind at centre: her hands tie the folded silk at the back of her head over the silver-wound braid; the two long tails drop toward her waist.",
+   "motion": [
+    "0-3s: the knot is pulled tight.",
+    "3-5s: her hands let go; the tails settle and the wind stills."
+   ],
+   "sound": "Cloth knot, close; silence.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "13291-13292",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "HIL",
+    "at": "centre",
+    "stage": {
+     "@gandhari": "centre"
+    },
+    "cam": [
+     0.0,
+     -1.92,
+     1.0
+    ],
+    "target": [
+     0.0,
+     0.4,
+     1.0
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S10",
+   "scene": "06",
+   "dur": 6,
+   "chars": [
+    "@gandhari"
+   ],
+   "beat": "reaction",
+   "shot_type": "close_up",
+   "panel": "face_to_the_light",
+   "camera": "Close-up, 85mm, very slow push-in",
+   "lens_mm": 85,
+   "camera_move": "slow_push",
+   "action": "Blindfolded, @gandhari turns her face to the light she will not see again.",
+   "frame": "Close-up of @gandhari at centre, the maroon-black band across her eyes, turning her face up toward warm window light; the light lies on the silk and her cheekbones.",
+   "motion": [
+    "0-6s: she turns into the light and breathes out; nothing else moves."
+   ],
+   "sound": "Silence, then a single far bell.",
+   "dialogue": [],
+   "grade": "S",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "13291-13292",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "HIL",
+    "at": "centre",
+    "stage": {
+     "@gandhari": "centre"
+    },
+    "cam": [
+     0.0,
+     -2.14,
+     1.5
+    ],
+    "target": [
+     0.0,
+     0.4,
+     1.5
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S11",
+   "scene": "06",
+   "dur": 7,
+   "chars": [
+    "@shakuni"
+   ],
+   "beat": "transition",
+   "shot_type": "crowd",
+   "panel": "bridal_caravan",
+   "camera": "Extreme wide, 24mm, slow crane down",
+   "lens_mm": 24,
+   "camera_move": "crane_down",
+   "action": "@shakuni brings his sister down from the hills to the Kurus with a long train of gifts and robes.",
+   "frame": "Painted plains at evening: a long caravan of carts, horses and attendants moving left to right toward a white city on the far right horizon; at centre, in the foreground, @shakuni on foot beside the bride's covered cart. Riders sit on cloth pads, no stirrups, no saddles.",
+   "motion": [
+    "0-4s: crane down from the evening sky to the caravan.",
+    "4-7s: the caravan crosses frame left to right; the covered cart passes centre."
+   ],
+   "sound": "Cart wheels and horses (FS-681489), horse bells, wind.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Crowd and land plate driven from our L_HillKingdoms layout render with instanced crowd bases. Shakuni and the bride's covered cart (Gandhari unseen inside) stay 3D in the foreground.",
+   "ref": "",
+   "canon": {
+    "lines": "13292-13294",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "HIL",
+    "at": "centre",
+    "stage": {
+     "@shakuni": "centre"
+    },
+    "cam": [
+     0.0,
+     -9.16,
+     3.88
+    ],
+    "target": [
+     0.0,
+     0.4,
+     1.01
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S12",
+   "scene": "06",
+   "dur": 6,
+   "chars": [
+    "@bhishma",
+    "@shakuni",
+    "@gandhari",
+    "@dhritarashtra"
+   ],
+   "beat": "payoff",
+   "shot_type": "wide",
+   "panel": "gandhari_given",
+   "camera": "Medium wide, 35mm, slow orbit",
+   "lens_mm": 35,
+   "camera_move": "orbit",
+   "action": "In the Kuru palace, under @bhishma's direction, @shakuni formally gives @gandhari to @dhritarashtra.",
+   "frame": "Hastinapura marriage pavilion: a sacred fire at centre; @bhishma (regent variant: white turban with the gold palm crest, short black beard with first grey) standing behind it; @shakuni at frame left placing his sister's hand forward; @gandhari blindfolded and @dhritarashtra (clouded pale grey eyes, slate-violet silk) at frame right.",
+   "motion": [
+    "0-3s: slow orbit right; Shakuni guides her hand toward Dhritarashtra's.",
+    "3-6s: the two hands meet over the fire."
+   ],
+   "sound": "Conch at the threshold (FS-78974), fire (FS-779877), a bell.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "13292-13295",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "HST",
+    "at": "centre",
+    "stage": {
+     "@bhishma": "background",
+     "@shakuni": "left",
+     "@gandhari": "right",
+     "@dhritarashtra": "right"
+    },
+    "cam": [
+     0.53,
+     -8.37,
+     2.01
+    ],
+    "target": [
+     0.53,
+     0.0,
+     1.01
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S13",
+   "scene": "06",
+   "dur": 5,
+   "chars": [
+    "@gandhari",
+    "@dhritarashtra",
+    "@bhishma"
+   ],
+   "beat": "payoff",
+   "shot_type": "two_shot",
+   "panel": "side_by_side",
+   "camera": "Two-shot, 50mm, locked",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "The blind prince and the blindfolded bride stand side by side, neither seeing; behind them @bhishma bows his head.",
+   "frame": "Two-shot at centre: @dhritarashtra and @gandhari side by side facing camera, his eyes open and unfixed, hers bound in maroon-black silk; @bhishma soft in the background behind the fire.",
+   "motion": [
+    "0-3s: firelight moves on both faces; neither turns.",
+    "3-5s: Bhishma bows his head; hold."
+   ],
+   "sound": "Fire, one bell, then quiet.",
+   "dialogue": [],
+   "grade": "S",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "13293-13302",
+    "verdict": "canon",
+    "note": "Nuptials 'with great pomp under Bhishma's directions' (13294-13295); her devotion to her husband (13298-13302)."
+   },
+   "blockout": {
+    "set": "HST",
+    "at": "two_shot",
+    "stage": {
+     "@gandhari": "centre",
+     "@dhritarashtra": "centre",
+     "@bhishma": "background"
+    },
+    "cam": [
+     0.0,
+     -4.25,
+     1.27
+    ],
+    "target": [
+     0.0,
+     0.4,
+     1.27
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  }
+ ]
+}

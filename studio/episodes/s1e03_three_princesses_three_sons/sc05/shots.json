@@ -1,0 +1,738 @@
+{
+ "episode": "s1e03_three_princesses_three_sons_sc05",
+ "title": "Three Princesses, Three Sons: Stay, Stay (Scene 05)",
+ "runtime_s": 85,
+ "aspect": "16:9 with 2.39:1 letterbox; subject inside the 9:16 centre band for Shorts",
+ "source": "Ganguli, Adi Parva (mahabharat-research/source/B01-adi.txt) lines 12544-12576",
+ "location": "The same river road, a halt on a dry river terrace above the Ganga; the beaten kings' chariots watch from the edges.",
+ "status": "draft (claude, 2026-12-13); sai approves the scene list and grades",
+ "route_status": "proposed 2026-12-13; sai approves (decision A: AI only for establishing_wide, crowd, sky, water)",
+ "screen_direction": "Bhishma LEFT facing right; the king of Saubha (Ganguli 'Salya') RIGHT facing left; they never cross the line; Bhishma leaves toward frame LEFT (west).",
+ "scenes": [
+  {
+   "id": "05",
+   "title": "Stay, Stay",
+   "lines": "12544-12576",
+   "verdict": "canon + dramatised",
+   "dur_s": 85,
+   "world_code": "GNG",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "anchors": [
+    "E03-05-01",
+    "E03-05-02",
+    "E03-05-03",
+    "E03-05-04",
+    "E03-05-05"
+   ]
+  }
+ ],
+ "acts": [
+  {
+   "name": "I. Stay, stay",
+   "from": "S01",
+   "to": "S04"
+  },
+  {
+   "name": "II. The duel",
+   "from": "S05",
+   "to": "S09"
+  },
+  {
+   "name": "III. Spared",
+   "from": "S10",
+   "to": "S14"
+  }
+ ],
+ "shots": [
+  {
+   "id": "S01",
+   "scene": "05",
+   "dur": 6,
+   "chars": [
+    "@salwa"
+   ],
+   "beat": "hook",
+   "shot_type": "wide",
+   "panel": "the_charge",
+   "camera": "Wide, 35mm, locked; the chariot charges right to left",
+   "lens_mm": 35,
+   "camera_move": "locked",
+   "action": "From behind, @salwa's chariot breaks out of the dust and charges after Bhishma like a herd-leader elephant.",
+   "frame": "Wide on the road: out of a wall of dust at frame right a silver-trimmed chariot bursts toward frame left, @salwa standing in it with his long dark bow, peacock plume streaming.",
+   "motion": [
+    "0-3s: the dust wall at frame right.",
+    "3-6s: the chariot bursts through it toward frame left."
+   ],
+   "sound": "Hooves, wheels, low brass 'herd-leader' motif in the score.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "12544-12549",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "GNG",
+    "at": "right",
+    "stage": {
+     "@salwa": "right"
+    },
+    "cam": [
+     1.6,
+     -8.37,
+     2.01
+    ],
+    "target": [
+     1.6,
+     0.0,
+     1.01
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S02",
+   "scene": "05",
+   "dur": 6,
+   "chars": [
+    "@salwa"
+   ],
+   "beat": "accident",
+   "shot_type": "close_up",
+   "panel": "stay_stay",
+   "camera": "Close-up, 85mm, track alongside his chariot",
+   "lens_mm": 85,
+   "camera_move": "track",
+   "action": "@salwa rises in his chariot and shouts 'Stay, stay!'",
+   "frame": "Close-up of @salwa at frame right of centre facing frame left, plume streaming, bow raised, mouth open in the shout; the road blurs behind him.",
+   "motion": [
+    "0-3s: track alongside; he rises in the chariot.",
+    "3-6s: he shouts; the shout echoes."
+   ],
+   "sound": "Hooves, wheels, the shout, low brass.",
+   "dialogue": [
+    {
+     "who": "@salwa",
+     "line": "Stay! Stay!",
+     "lang": "hi",
+     "lines": "12549-12550",
+     "on_screen": true
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "12549-12550",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "GNG",
+    "at": "right",
+    "stage": {
+     "@salwa": "right"
+    },
+    "cam": [
+     0.56,
+     -2.32,
+     1.5
+    ],
+    "target": [
+     1.6,
+     0.0,
+     1.5
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S03",
+   "scene": "05",
+   "dur": 6,
+   "chars": [
+    "@bhishma"
+   ],
+   "beat": "reaction",
+   "shot_type": "medium",
+   "panel": "flamed_up",
+   "camera": "Medium close-up, 85mm, locked",
+   "lens_mm": 85,
+   "camera_move": "locked",
+   "action": "@bhishma flames up in wrath like a blazing fire; brow furrowed, bow in hand, he checks his chariot by warrior custom.",
+   "frame": "Medium close-up of @bhishma at frame left facing frame right, brow knotted, the low sun flaring gold on his grey temple, bow in his left hand; the princesses soft behind him.",
+   "motion": [
+    "0-3s: the gold rim light flares up around him like fire.",
+    "3-6s: he raises one hand: halt."
+   ],
+   "sound": "Wheels skidding (FS-480042), horses blowing (FS-336701).",
+   "dialogue": [],
+   "grade": "S",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "12550-12554",
+    "verdict": "canon",
+    "note": "'flamed up in wrath like a blazing fire' (12551) staged as a flare of rim light, not fire on the body."
+   },
+   "blockout": {
+    "set": "GNG",
+    "at": "left",
+    "stage": {
+     "@bhishma": "left"
+    },
+    "cam": [
+     0.95,
+     -5.66,
+     1.24
+    ],
+    "target": [
+     -1.6,
+     0.0,
+     1.24
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S04",
+   "scene": "05",
+   "dur": 6,
+   "chars": [
+    "@bhishma"
+   ],
+   "beat": "setup",
+   "shot_type": "wide",
+   "panel": "he_halts",
+   "camera": "Wide, 35mm, locked",
+   "lens_mm": 35,
+   "camera_move": "locked",
+   "action": "@bhishma's chariot slides to a halt and turns to face the challenger; the kings stop at the edges to watch.",
+   "frame": "Wide on a dry river terrace: @bhishma's chariot at frame left slides to a stop and swings round to face frame right; at the frame edges the halted chariots of the beaten kings as small silhouettes.",
+   "motion": [
+    "0-3s: the chariot skids to a stop; dust rolls past.",
+    "3-6s: it swings round to face right; the watchers rein in."
+   ],
+   "sound": "Skid, horses blowing (FS-336701), then hush.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "12552-12555",
+    "verdict": "canon",
+    "note": "'he stayed on his car ... having checked its course in expectation of the enemy' (12552-12554)."
+   },
+   "blockout": {
+    "set": "GNG",
+    "at": "left",
+    "stage": {
+     "@bhishma": "left"
+    },
+    "cam": [
+     -1.6,
+     -8.37,
+     2.01
+    ],
+    "target": [
+     -1.6,
+     0.0,
+     1.01
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S05",
+   "scene": "05",
+   "dur": 6,
+   "chars": [
+    "@bhishma",
+    "@salwa"
+   ],
+   "beat": "setup",
+   "shot_type": "wide",
+   "panel": "the_duel_line",
+   "camera": "Wide, 35mm, side-on to the line, locked",
+   "lens_mm": 35,
+   "camera_move": "locked",
+   "action": "The two face each other across the terrace like roaring bulls.",
+   "frame": "Side-on duel line: @bhishma on his chariot at frame left facing right, @salwa on his chariot at frame right facing left, a dry river terrace between them; both inside the centre band; watching chariots as silhouettes at the frame edges.",
+   "motion": [
+    "0-6s: both draw; the horses paw the ground; nobody crosses the line."
+   ],
+   "sound": "Dry wind (FS-742617), horses snorting.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "12555-12557",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "GNG",
+    "at": "two_shot",
+    "stage": {
+     "@bhishma": "left",
+     "@salwa": "right"
+    },
+    "cam": [
+     0.0,
+     -8.37,
+     2.01
+    ],
+    "target": [
+     0.0,
+     0.0,
+     1.01
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S06",
+   "scene": "05",
+   "dur": 7,
+   "chars": [
+    "@bhishma",
+    "@salwa"
+   ],
+   "beat": "accident",
+   "shot_type": "wide",
+   "panel": "salwa_covers_him",
+   "camera": "Wide, 35mm, slow push-in from Salwa's side",
+   "lens_mm": 35,
+   "camera_move": "slow_push",
+   "action": "@salwa covers @bhishma with hundreds of swift shafts; @bhishma wards them with his bow.",
+   "frame": "Wide from behind @salwa's chariot at frame right: arrows stream right to left as 2D streaks across the terrace onto @bhishma at frame left, who turns them on his bow and cuirass.",
+   "motion": [
+    "0-7s: @salwa looses again and again, quick and showy; the streaks rain on @bhishma."
+   ],
+   "sound": "Arrow swarm (FS-321554), bow releases (FS-384918).",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "12557-12559",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "GNG",
+    "at": "two_shot",
+    "stage": {
+     "@bhishma": "left",
+     "@salwa": "right"
+    },
+    "cam": [
+     0.0,
+     -8.37,
+     2.01
+    ],
+    "target": [
+     0.0,
+     0.0,
+     1.01
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S07",
+   "scene": "05",
+   "dur": 6,
+   "chars": [],
+   "beat": "reaction",
+   "shot_type": "crowd",
+   "panel": "kings_cheer_salwa",
+   "camera": "Wide, 35mm, locked",
+   "lens_mm": 35,
+   "camera_move": "locked",
+   "action": "The watching kings wonder at his speed and shout applause for @salwa.",
+   "frame": "Wide of the halted kings' chariots at the edge of the terrace, small figures raising bows and shouting; no face closer than mid-ground.",
+   "motion": [
+    "0-6s: the cheer rises along the line of watchers."
+   ],
+   "sound": "Crowd cheer (FS-678542).",
+   "dialogue": [],
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Crowd plate image-to-video from our L_Ganga layout render; the kings as instanced PLAN-025 bodies. No named character in frame. Nothing 3D is added on top.",
+   "ref": "",
+   "canon": {
+    "lines": "12559-12562",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "GNG",
+    "at": "background",
+    "stage": {},
+    "cam": [
+     0.0,
+     -7.94,
+     5.18
+    ],
+    "target": [
+     0.0,
+     6.0,
+     1.0
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S08",
+   "scene": "05",
+   "dur": 7,
+   "chars": [
+    "@bhishma"
+   ],
+   "beat": "twist",
+   "shot_type": "close_up",
+   "panel": "lead_my_car",
+   "camera": "Close-up, 85mm, push-in",
+   "lens_mm": 85,
+   "camera_move": "push_in",
+   "action": "Stung by the cheers, @bhishma says 'Stay, stay' and orders his charioteer to drive at the king.",
+   "frame": "Close-up of @bhishma at frame left of centre facing frame right, jaw set; the charioteer's shoulder soft in the foreground at frame left.",
+   "motion": [
+    "0-3s: he hears the cheers; his jaw sets.",
+    "3-7s: he speaks, low; camera pushes in."
+   ],
+   "sound": "The cheers cut out under his voice.",
+   "dialogue": [
+    {
+     "who": "@bhishma",
+     "line": "Stay, stay.",
+     "lang": "hi",
+     "lines": "12564",
+     "on_screen": true
+    },
+    {
+     "who": "@bhishma",
+     "line": "Lead thou my car to where he is, that I may slay him instantly, as Garuda slays a serpent.",
+     "lang": "hi",
+     "lines": "12564-12566",
+     "on_screen": true
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "12562-12566",
+    "verdict": "canon",
+    "note": "Ganguli: 'to where Salya is' (12565); the subtitle says 'he' so the name 'Salya' never appears (see the Salya/Shalya note)."
+   },
+   "blockout": {
+    "set": "GNG",
+    "at": "left",
+    "stage": {
+     "@bhishma": "left"
+    },
+    "cam": [
+     -0.56,
+     -2.32,
+     1.5
+    ],
+    "target": [
+     -1.6,
+     0.0,
+     1.5
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S09",
+   "scene": "05",
+   "dur": 7,
+   "chars": [
+    "@bhishma",
+    "@salwa"
+   ],
+   "beat": "twist",
+   "shot_type": "extreme_close_up",
+   "panel": "the_varuna_weapon",
+   "camera": "Extreme close-up on the arrowhead, 100mm, locked",
+   "lens_mm": 100,
+   "camera_move": "locked",
+   "action": "@bhishma fixes the Varuna weapon on his bowstring; cold water-blue light wraps the arrowhead.",
+   "frame": "Extreme close-up of the arrowhead on @bhishma's drawn string at centre, cold water-blue light coiling round it; his eye soft beyond it at frame left; @salwa's chariot a dark shape far off at frame right.",
+   "motion": [
+    "0-1s: silence.",
+    "1-5s: blue water-light coils round the arrowhead.",
+    "5-7s: release."
+   ],
+   "sound": "Total silence, then a water-roar whoosh.",
+   "dialogue": [],
+   "grade": "S",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "12566-12568",
+    "verdict": "canon",
+    "note": "Weapon drawn as light (cold water-blue for Varuna), glow on energy only."
+   },
+   "blockout": {
+    "set": "GNG",
+    "at": "centre",
+    "stage": {
+     "@bhishma": "left",
+     "@salwa": "background"
+    },
+    "cam": [
+     2.52,
+     -6.07,
+     1.0
+    ],
+    "target": [
+     -1.15,
+     2.1,
+     1.0
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S10",
+   "scene": "05",
+   "dur": 6,
+   "chars": [
+    "@salwa"
+   ],
+   "beat": "accident",
+   "shot_type": "wide",
+   "panel": "the_horses_struck",
+   "camera": "Wide, 35mm, locked",
+   "lens_mm": 35,
+   "camera_move": "locked",
+   "action": "The blue water-light rolls over @salwa's four horses; they rear and stand stunned behind a wall of spray and dust.",
+   "frame": "Wide on @salwa's chariot at frame right: a wave of blue water-light breaks over the four horses; they rear in silhouette against the sun, then stand still, heads low; no wound.",
+   "motion": [
+    "0-3s: the light-wave breaks over the team.",
+    "3-6s: spray and dust hang; the horses stand stunned in silhouette."
+   ],
+   "sound": "Water crash, a horse's cry cut short under a drum.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "12567-12568",
+    "verdict": "dramatised",
+    "note": "'afflicted the four steeds' (12568). Shown by light and silhouette; no injury on screen."
+   },
+   "blockout": {
+    "set": "GNG",
+    "at": "right",
+    "stage": {
+     "@salwa": "right"
+    },
+    "cam": [
+     1.6,
+     -8.37,
+     2.01
+    ],
+    "target": [
+     1.6,
+     0.0,
+     1.01
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S11",
+   "scene": "05",
+   "dur": 5,
+   "chars": [],
+   "beat": "accident",
+   "shot_type": "insert",
+   "panel": "the_reins_fall",
+   "camera": "Insert, 85mm, locked on the chariot rail",
+   "lens_mm": 85,
+   "camera_move": "locked",
+   "action": "The reins go slack and slide over the rail of @salwa's chariot into the dust: his charioteer is slain.",
+   "frame": "Insert at centre: the front rail of the silver-trimmed chariot; the leather reins go slack and slide off the rail into the dust; a shadow drops away out of frame. No body.",
+   "motion": [
+    "0-2s: the reins taut.",
+    "2-5s: they go slack and slide into the dust."
+   ],
+   "sound": "Arrow hiss, a thud off-screen, silence.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "12568-12569",
+    "verdict": "dramatised",
+    "note": "'slew Salya's charioteer' (12569). Told only by the reins and a shadow (bible: no gore, no falling bodies)."
+   },
+   "blockout": {
+    "set": "GNG",
+    "at": "right",
+    "stage": {},
+    "cam": [
+     1.6,
+     -1.98,
+     0.79
+    ],
+    "target": [
+     1.6,
+     0.0,
+     0.08
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S12",
+   "scene": "05",
+   "dur": 6,
+   "chars": [
+    "@salwa"
+   ],
+   "beat": "payoff",
+   "shot_type": "wide",
+   "panel": "the_aindra_weapon",
+   "camera": "Wide, 35mm, locked",
+   "lens_mm": 35,
+   "camera_move": "locked",
+   "action": "A white-gold Aindra flash strikes @salwa's team; when the dust clears his chariot stands dead still, the traces empty, @salwa on foot beside it.",
+   "frame": "Wide on @salwa's chariot at frame right: a white-gold flash fills the frame; as the dust thins the chariot stands still with the traces lying empty in the dust; @salwa on foot beside it, bow broken.",
+   "motion": [
+    "0-2s: white-gold flash.",
+    "2-6s: dust thins; the empty traces, the still chariot, @salwa on foot."
+   ],
+   "sound": "Thunder drum (FS-679720), then dust settling and wind.",
+   "dialogue": [],
+   "grade": "S",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "12570-12572",
+    "verdict": "dramatised",
+    "note": "'slew with the Aindra weapon the noble steeds' (12571-12572). The horses are not shown falling; the empty traces tell it."
+   },
+   "blockout": {
+    "set": "GNG",
+    "at": "right",
+    "stage": {
+     "@salwa": "right"
+    },
+    "cam": [
+     1.6,
+     -8.37,
+     2.01
+    ],
+    "target": [
+     1.6,
+     0.0,
+     1.01
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S13",
+   "scene": "05",
+   "dur": 6,
+   "chars": [
+    "@bhishma",
+    "@salwa"
+   ],
+   "beat": "payoff",
+   "shot_type": "two_shot",
+   "panel": "spared",
+   "camera": "Two-shot, 50mm, slow push-in; Bhishma LEFT on his chariot, Salwa RIGHT on foot",
+   "lens_mm": 50,
+   "camera_move": "slow_push",
+   "action": "@bhishma lowers his bow and leaves the beaten king his life.",
+   "frame": "Two-shot: @bhishma on his chariot at frame left lowers his bow; @salwa at frame right on foot beside his stopped chariot, head down, broken bow in his hand.",
+   "motion": [
+    "0-3s: the bow lowers; @salwa does not look up.",
+    "3-6s: @bhishma looks at him for a long beat."
+   ],
+   "sound": "Wind; a single low drone note (FS-473854).",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "12572-12573",
+    "verdict": "canon",
+    "note": "'He then vanquished that best of monarchs but left him with his life' (12572-12573)."
+   },
+   "blockout": {
+    "set": "GNG",
+    "at": "two_shot",
+    "stage": {
+     "@bhishma": "left",
+     "@salwa": "right"
+    },
+    "cam": [
+     0.0,
+     -5.83,
+     1.27
+    ],
+    "target": [
+     0.0,
+     0.0,
+     1.27
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S14",
+   "scene": "05",
+   "dur": 5,
+   "chars": [
+    "@bhishma",
+    "@salwa"
+   ],
+   "beat": "transition",
+   "shot_type": "wide",
+   "panel": "all_go_home",
+   "camera": "Wide, 24mm, crane up",
+   "lens_mm": 24,
+   "camera_move": "crane_up",
+   "action": "@bhishma turns his chariot west and goes; @salwa and the other kings go home to their own kingdoms.",
+   "frame": "High wide over the terrace: @bhishma's chariot at frame left rolling away toward frame left; @salwa a small figure at frame right; the kings' chariots drifting off in all directions into the haze.",
+   "motion": [
+    "0-5s: crane up as the chariots scatter; @bhishma's chariot shrinks west."
+   ],
+   "sound": "Wind; the drone resolves.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "12573-12576",
+    "verdict": "canon",
+    "note": "'Salya ... returned to his kingdom ... the other kings also ... returned to their own kingdoms' (12573-12576)."
+   },
+   "blockout": {
+    "set": "GNG",
+    "at": "centre",
+    "stage": {
+     "@bhishma": "left",
+     "@salwa": "right"
+    },
+    "cam": [
+     0.0,
+     -5.74,
+     1.7
+    ],
+    "target": [
+     0.0,
+     0.0,
+     1.01
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  }
+ ]
+}

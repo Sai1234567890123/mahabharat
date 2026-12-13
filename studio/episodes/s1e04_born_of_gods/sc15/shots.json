@@ -1,0 +1,802 @@
+{
+ "episode": "s1e04_born_of_gods_sc15",
+ "title": "Born of Gods: Spring (Scene 15)",
+ "runtime_s": 80,
+ "aspect": "16:9 with 2.39:1 letterbox; subject inside the 9:16 centre band for Shorts",
+ "source": "Ganguli, Adi Parva (mahabharat-research/source/B01-adi.txt) lines 14707-14784, 14856-14859",
+ "location": "A spring grove on the mountain slope below Shatashringa: palasa, tilaka, mango, champaka, ashoka and karnikara in flower, swarms of bees, kokilas in every twig, pools grown over with lotuses; then dusk, and the gold light of an unseen fire.",
+ "status": "draft (claude, 2026-12-13); sai approves the scene list and grades",
+ "route_status": "proposed 2026-12-13; sai approves (decision A: AI only for establishing_wide, crowd, sky, water)",
+ "screen_direction": "Pandu LEFT facing right; Madri RIGHT. In the grief beat: Madri LEFT kneeling, Kunti RIGHT running in from frame right.",
+ "scenes": [
+  {
+   "id": "15",
+   "title": "Spring",
+   "lines": "14707-14784; 14856-14859",
+   "verdict": "changed",
+   "dur_s": 80,
+   "world_code": "HIM",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "anchors": [
+    "E04-15-01",
+    "E04-15-02",
+    "E04-15-03",
+    "E04-15-04",
+    "E04-15-05"
+   ]
+  }
+ ],
+ "acts": [
+  {
+   "name": "I. The grove",
+   "from": "S01",
+   "to": "S04"
+  },
+  {
+   "name": "II. The curse keeps its word",
+   "from": "S05",
+   "to": "S08"
+  },
+  {
+   "name": "III. Madri's choice",
+   "from": "S09",
+   "to": "S15"
+  }
+ ],
+ "shots": [
+  {
+   "id": "S01",
+   "scene": "15",
+   "dur": 5,
+   "chars": [
+    "@pandu"
+   ],
+   "beat": "hook",
+   "shot_type": "medium",
+   "panel": "his_strength_revives",
+   "camera": "Medium, 50mm, slow push-in",
+   "lens_mm": 50,
+   "camera_move": "slow_push",
+   "action": "Watching his five sons grow up on the slope, @pandu feels the might of his arms return.",
+   "frame": "Medium of @pandu at frame left facing right, pale ivory-fair, bark cloth, flexing one hand; the five boys soft and bright out of focus at frame right, playing on the slope.",
+   "motion": [
+    "0-5s: camera eases in; he closes and opens his hand, smiling."
+   ],
+   "sound": "Boys' voices far off; bees beginning.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "14707-14709",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "HIM",
+    "at": "left",
+    "stage": {
+     "@pandu": "left"
+    },
+    "cam": [
+     -0.1,
+     -3.33,
+     1.24
+    ],
+    "target": [
+     -1.6,
+     0.0,
+     1.24
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S02",
+   "scene": "15",
+   "dur": 5,
+   "chars": [],
+   "beat": "setup",
+   "shot_type": "establishing_wide",
+   "panel": "spring_grove",
+   "camera": "Extreme wide, 24mm, slow track through falling blossom",
+   "lens_mm": 24,
+   "camera_move": "track",
+   "action": "Spring, which maddens every creature: every tree in new flower, bees humming, kokilas singing over lotus pools.",
+   "frame": "Painted spring grove: flame-red palasa, gold champaka and karnikara, mango and ashoka in flower, lotus pools; blossom falling; no figures yet.",
+   "motion": [
+    "0-5s: track slowly through falling blossom toward a lotus pool."
+   ],
+   "sound": "Bees, kokila song from every twig, water.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Grove plate driven from our L_Himalaya spring-grove layout render; no characters; foreground blossom is FX.",
+   "ref": "",
+   "canon": {
+    "lines": "14709-14719",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "HIM",
+    "at": "background",
+    "stage": {},
+    "cam": [
+     0.0,
+     -13.12,
+     6.35
+    ],
+    "target": [
+     0.0,
+     6.0,
+     1.0
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S03",
+   "scene": "15",
+   "dur": 5,
+   "chars": [
+    "@pandu",
+    "@madri"
+   ],
+   "beat": "setup",
+   "shot_type": "wide",
+   "panel": "alone_in_the_grove",
+   "camera": "Wide, 35mm, locked",
+   "lens_mm": 35,
+   "camera_move": "locked",
+   "action": "@pandu roves the grove alone with @madri, light-hearted, under the flowering trees.",
+   "frame": "Wide: @pandu at frame left and @madri at frame right walking side by side beneath a blossoming ashoka by a lotus pool, both inside the centre band; Madri in a fine light green cotton sari, opaque, fully dressed (her passport spring-grove look).",
+   "motion": [
+    "0-5s: they walk toward camera; she laughs; petals drift down."
+   ],
+   "sound": "Bees, birdsong, her laugh.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "14719-14722",
+    "verdict": "changed",
+    "note": "Ganguli: Madri 'in semi-transparent attire' (14721-14722). Changed: she is fully dressed in her passport sari (bible)."
+   },
+   "blockout": {
+    "set": "HIM",
+    "at": "two_shot",
+    "stage": {
+     "@pandu": "left",
+     "@madri": "right"
+    },
+    "cam": [
+     0.0,
+     -8.37,
+     2.01
+    ],
+    "target": [
+     0.0,
+     0.0,
+     1.01
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S04",
+   "scene": "15",
+   "dur": 5,
+   "chars": [
+    "@pandu"
+   ],
+   "beat": "twist",
+   "shot_type": "close_up",
+   "panel": "he_forgets",
+   "camera": "Close-up, 85mm, slow push-in",
+   "lens_mm": 85,
+   "camera_move": "slow_push",
+   "action": "Looking at Madri, @pandu forgets the sage's curse.",
+   "frame": "Close-up of @pandu facing frame right, his gaze fixed past camera on her, the old shadow of the curse gone from his face; blossom soft behind him.",
+   "motion": [
+    "0-5s: camera eases in; his face warms; the bird sound thins."
+   ],
+   "sound": "Birdsong thins; one low string.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "14722-14727",
+    "verdict": "dramatised",
+    "note": "Desire is played only as a look and the thinning sound."
+   },
+   "blockout": {
+    "set": "HIM",
+    "at": "left",
+    "stage": {
+     "@pandu": "left"
+    },
+    "cam": [
+     -0.56,
+     -2.32,
+     1.5
+    ],
+    "target": [
+     -1.6,
+     0.0,
+     1.5
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S05",
+   "scene": "15",
+   "dur": 6,
+   "chars": [
+    "@pandu",
+    "@madri"
+   ],
+   "beat": "twist",
+   "shot_type": "two_shot",
+   "panel": "madri_draws_back",
+   "camera": "Two-shot, 50mm, slow push-in, Pandu left, Madri right",
+   "lens_mm": 50,
+   "camera_move": "slow_push",
+   "action": "@pandu reaches for @madri; trembling, she steps back, raises her hand and shakes her head.",
+   "frame": "@pandu at frame left reaching out an open hand; @madri at frame right stepping back under a blossoming branch, one palm raised, frightened.",
+   "motion": [
+    "0-3s: he reaches; she steps back.",
+    "3-6s: she shakes her head, palm up."
+   ],
+   "sound": "The low string; birds falling silent.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "14725-14726",
+    "verdict": "changed",
+    "note": "Ganguli: 'seized her against her will, but Madri trembling in fear resisted him' (14725-14726). We show only the reach and her refusal; nothing more (episode open question 2)."
+   },
+   "blockout": {
+    "set": "HIM",
+    "at": "two_shot",
+    "stage": {
+     "@pandu": "left",
+     "@madri": "right"
+    },
+    "cam": [
+     0.0,
+     -5.83,
+     1.27
+    ],
+    "target": [
+     0.0,
+     0.0,
+     1.27
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S06",
+   "scene": "15",
+   "dur": 4,
+   "chars": [
+    "@pandu",
+    "@madri"
+   ],
+   "beat": "accident",
+   "shot_type": "insert",
+   "panel": "petals_between_them",
+   "camera": "Insert, 100mm, locked",
+   "lens_mm": 100,
+   "camera_move": "locked",
+   "action": "Between @pandu's reaching hand and @madri's raised palm, petals fall; the grove goes silent.",
+   "frame": "Insert: his open hand entering from frame left, her raised palm at frame right, a hand's width apart, petals drifting down between them at centre.",
+   "motion": [
+    "0-4s: the petals fall; every sound stops."
+   ],
+   "sound": "Total silence.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "14727-14730",
+    "verdict": "changed",
+    "note": "The hands never meet on screen."
+   },
+   "blockout": {
+    "set": "HIM",
+    "at": "two_shot",
+    "stage": {
+     "@pandu": "left",
+     "@madri": "right"
+    },
+    "cam": [
+     0.0,
+     -2.32,
+     1.0
+    ],
+    "target": [
+     0.0,
+     0.0,
+     1.0
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S07",
+   "scene": "15",
+   "dur": 7,
+   "chars": [
+    "@pandu",
+    "@madri"
+   ],
+   "beat": "accident",
+   "shot_type": "medium",
+   "panel": "the_curse_keeps",
+   "camera": "Medium wide, 35mm, locked",
+   "lens_mm": 35,
+   "camera_move": "locked",
+   "action": "The sage's curse keeps its word: a pale cold light fills @pandu's outline and he sinks down out of frame.",
+   "frame": "Locked: @pandu's silhouette at frame left filling with pale cold light; @madri at frame right, hands to her mouth; blossoms hang still in the air.",
+   "motion": [
+    "0-3s: the cold light rises through him.",
+    "3-6s: he sinks down out of frame; the light goes out.",
+    "6-7s: hold on the empty blossoms."
+   ],
+   "sound": "Total silence.",
+   "dialogue": [],
+   "grade": "S",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "14730-14734",
+    "verdict": "changed",
+    "note": "Ganguli: he died 'while united in intercourse with his wife' (14733-14734). Death by light, no body on screen (bible)."
+   },
+   "blockout": {
+    "set": "HIM",
+    "at": "two_shot",
+    "stage": {
+     "@pandu": "left",
+     "@madri": "right"
+    },
+    "cam": [
+     0.0,
+     -4.08,
+     1.24
+    ],
+    "target": [
+     0.0,
+     0.0,
+     1.24
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S08",
+   "scene": "15",
+   "dur": 5,
+   "chars": [
+    "@madri"
+   ],
+   "beat": "reaction",
+   "shot_type": "close_up",
+   "panel": "madri_cries_out",
+   "camera": "Close-up, 85mm, locked",
+   "lens_mm": 85,
+   "camera_move": "locked",
+   "action": "@madri, kneeling over her lord out of frame, weeps aloud; the birds burst from the trees.",
+   "frame": "Close-up of @madri at frame left, looking down toward him out of frame below, hands at her mouth, tears; blossom behind her.",
+   "motion": [
+    "0-2s: silence on her face.",
+    "2-5s: her cry breaks it; birds burst away behind her."
+   ],
+   "sound": "Madri's cry; birds bursting from the trees.",
+   "dialogue": [],
+   "grade": "S",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "14738-14739",
+    "verdict": "canon",
+    "note": "From here Madri is frame LEFT, per the scene's grief-beat direction; the axis flips on her cry."
+   },
+   "blockout": {
+    "set": "HIM",
+    "at": "left",
+    "stage": {
+     "@madri": "left"
+    },
+    "cam": [
+     -0.75,
+     -1.9,
+     2.53
+    ],
+    "target": [
+     -1.6,
+     0.0,
+     1.07
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S09",
+   "scene": "15",
+   "dur": 6,
+   "chars": [
+    "@madri"
+   ],
+   "beat": "reaction",
+   "shot_type": "medium",
+   "panel": "come_alone",
+   "camera": "Medium, 50mm, locked",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "@madri, kneeling in the grass, calls to Kunti to come alone and leave the children back.",
+   "frame": "Medium of @madri kneeling at frame left in the grass, turned to frame right toward the path, one hand raised to stop the children; Pandu is out of frame below her.",
+   "motion": [
+    "0-6s: she turns and calls, her voice breaking."
+   ],
+   "sound": "Grove; her voice; far children's voices.",
+   "dialogue": [
+    {
+     "who": "@madri",
+     "line": "Come hither alone, O Kunti, and let the children stay there.",
+     "lang": "hi",
+     "lines": "14741-14742",
+     "on_screen": true
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "14739-14742",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "HIM",
+    "at": "left",
+    "stage": {
+     "@madri": "left"
+    },
+    "cam": [
+     -0.1,
+     -3.33,
+     0.9
+    ],
+    "target": [
+     -1.6,
+     0.0,
+     0.9
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S10",
+   "scene": "15",
+   "dur": 4,
+   "chars": [
+    "@kunti"
+   ],
+   "beat": "reaction",
+   "shot_type": "wide",
+   "panel": "woe_to_me",
+   "camera": "Wide, 35mm, pan with her",
+   "lens_mm": 35,
+   "camera_move": "pan",
+   "action": "@kunti leaves the children on the path and runs to the spot, crying out.",
+   "frame": "Wide: @kunti running in from frame right through the blossom toward frame left; far back on the path, the five boys' small shapes stopped where she left them.",
+   "motion": [
+    "0-4s: she runs in; the camera pans with her."
+   ],
+   "sound": "Running feet on grass; her cry.",
+   "dialogue": [
+    {
+     "who": "@kunti",
+     "line": "Woe to me!",
+     "lang": "hi",
+     "lines": "14743",
+     "on_screen": true
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "14742-14744",
+    "verdict": "canon",
+    "note": "The boys stay far back and out of focus; they never see the body (14741-14743)."
+   },
+   "blockout": {
+    "set": "HIM",
+    "at": "right",
+    "stage": {
+     "@kunti": "right"
+    },
+    "cam": [
+     1.6,
+     -8.37,
+     2.01
+    ],
+    "target": [
+     1.6,
+     0.0,
+     1.01
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S11",
+   "scene": "15",
+   "dur": 6,
+   "chars": [
+    "@madri",
+    "@kunti"
+   ],
+   "beat": "twist",
+   "shot_type": "two_shot",
+   "panel": "i_must_follow",
+   "camera": "Two-shot, 50mm, locked, Madri left, Kunti right",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "On her knees, @kunti claims the right to follow their lord as the elder wife.",
+   "frame": "@madri kneeling at frame left; @kunti on her knees at frame right facing her; Pandu out of frame below; blossoms still.",
+   "motion": [
+    "0-6s: Kunti speaks through tears; Madri shakes her head."
+   ],
+   "sound": "Weeping; the grove quiet.",
+   "dialogue": [
+    {
+     "who": "@kunti",
+     "line": "I am the older of his wedded wives. I must follow our lord.",
+     "lang": "hi",
+     "lines": "14762-14764",
+     "on_screen": true
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "14762-14765",
+    "verdict": "dramatised",
+    "note": "Kunti's line compressed from 14762-14764. Kunti's reproaches (14745-14752) and Madri's reply (14756-14758) are cut for time."
+   },
+   "blockout": {
+    "set": "HIM",
+    "at": "two_shot",
+    "stage": {
+     "@madri": "left",
+     "@kunti": "right"
+    },
+    "cam": [
+     0.0,
+     -5.83,
+     1.09
+    ],
+    "target": [
+     0.0,
+     0.0,
+     1.09
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S12",
+   "scene": "15",
+   "dur": 6,
+   "chars": [
+    "@madri"
+   ],
+   "beat": "payoff",
+   "shot_type": "close_up",
+   "panel": "raise_my_sons",
+   "camera": "Close-up, 85mm, locked",
+   "lens_mm": 85,
+   "camera_move": "locked",
+   "action": "@madri asks Kunti to raise her sons as her own; she will follow him.",
+   "frame": "Close-up of @madri facing frame right, steady now, tears drying, her eyes on Kunti just off frame right.",
+   "motion": [
+    "0-6s: she speaks, calm and final."
+   ],
+   "sound": "Quiet grove; a single kokila far off.",
+   "dialogue": [
+    {
+     "who": "@madri",
+     "line": "Thou, O Kunti, shall be able to bring my sons up as if they were thine.",
+     "lang": "hi",
+     "lines": "14773-14774",
+     "on_screen": true
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "14765-14778",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "HIM",
+    "at": "left",
+    "stage": {
+     "@madri": "left"
+    },
+    "cam": [
+     -0.56,
+     -2.32,
+     1.5
+    ],
+    "target": [
+     -1.6,
+     0.0,
+     1.5
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S13",
+   "scene": "15",
+   "dur": 5,
+   "chars": [
+    "@kunti"
+   ],
+   "beat": "reaction",
+   "shot_type": "close_up",
+   "panel": "kunti_bows",
+   "camera": "Close-up, 85mm, locked",
+   "lens_mm": 85,
+   "camera_move": "locked",
+   "action": "@kunti bows her head and gives her sanction.",
+   "frame": "Close-up of @kunti facing frame left, eyes down and to the left, then her head bowing slowly.",
+   "motion": [
+    "0-5s: she holds Madri's look, then bows her head."
+   ],
+   "sound": "Breath; the kokila stops.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "14776-14778",
+    "verdict": "dramatised",
+    "note": "Madri asks for her sanction (14768, 14776); Ganguli does not narrate Kunti's answer. The bow is ours."
+   },
+   "blockout": {
+    "set": "HIM",
+    "at": "right",
+    "stage": {
+     "@kunti": "right"
+    },
+    "cam": [
+     0.56,
+     -2.32,
+     1.5
+    ],
+    "target": [
+     1.6,
+     0.0,
+     1.5
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S14",
+   "scene": "15",
+   "dur": 6,
+   "chars": [
+    "@kunti",
+    "@madri",
+    "@yudhishthira",
+    "@bhima",
+    "@arjuna",
+    "@nakula",
+    "@sahadeva"
+   ],
+   "beat": "payoff",
+   "shot_type": "medium",
+   "panel": "light_of_the_pyre",
+   "camera": "Locked symmetrical medium, 50mm",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "At dusk the funeral fire is seen only as gold light on the faces of @kunti and the five boys; @madri walks into the light and out of frame.",
+   "frame": "Symmetrical frame: @kunti at centre with the five boys around her, all lit warm gold from an unseen fire in front of them; @madri walking away from camera into the glow at frame centre, small, her back to us.",
+   "motion": [
+    "0-3s: the glow breathes on their faces.",
+    "3-6s: Madri walks into the light and is gone."
+   ],
+   "sound": "Fire roar held low; no music.",
+   "dialogue": [],
+   "grade": "S",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "14782-14784, 14856-14859",
+    "verdict": "dramatised",
+    "note": "The pyre and both bodies are never shown; only light on the living (bible; episode open question 1). No garlands, no crowd, no music swell (episode look checklist)."
+   },
+   "blockout": {
+    "set": "HIM",
+    "at": "centre",
+    "stage": {
+     "@kunti": "centre",
+     "@madri": "background",
+     "@yudhishthira": "left",
+     "@bhima": "left",
+     "@arjuna": "right",
+     "@nakula": "right",
+     "@sahadeva": "right"
+    },
+    "cam": [
+     0.27,
+     -7.33,
+     1.24
+    ],
+    "target": [
+     0.27,
+     0.07,
+     1.24
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S15",
+   "scene": "15",
+   "dur": 5,
+   "chars": [],
+   "beat": "transition",
+   "shot_type": "sky",
+   "panel": "sparks_over_the_peaks",
+   "camera": "Extreme wide, 24mm, slow tilt up",
+   "lens_mm": 24,
+   "camera_move": "tilt_up",
+   "action": "Sparks rise into the night over the hundred peaks; fade to black.",
+   "frame": "Night sky over the dark peaks; a column of gold sparks rising from below frame at centre and thinning into stars.",
+   "motion": [
+    "0-3s: tilt up with the rising sparks.",
+    "3-5s: the sparks thin into stars; fade to black."
+   ],
+   "sound": "A single conch far off; then silence.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Night sky and peaks plate from our L_Himalaya painted key frame; the sparks are FX on top. No characters, no fire source in frame.",
+   "ref": "",
+   "canon": {
+    "lines": "14782-14784",
+    "verdict": "dramatised"
+   },
+   "blockout": {
+    "set": "HIM",
+    "at": "sky",
+    "stage": {},
+    "cam": [
+     0.0,
+     -6.0,
+     1.6
+    ],
+    "target": [
+     0.0,
+     9.0,
+     5.5
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  }
+ ]
+}

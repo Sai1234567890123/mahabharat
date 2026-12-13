@@ -1,0 +1,676 @@
+{
+ "episode": "s1e04_born_of_gods_sc09",
+ "title": "Born of Gods: The King Gives Away His Crown (Scene 09)",
+ "runtime_s": 75,
+ "aspect": "16:9 with 2.39:1 letterbox; subject inside the 9:16 centre band for Shorts",
+ "source": "Ganguli, Adi Parva (mahabharat-research/source/B01-adi.txt) lines 13932-14051",
+ "location": "A forest clearing on the Himavat slope by a camp fire; then the high passes to Shatashringa, the mountain of a hundred peaks",
+ "status": "draft (claude, 2026-12-13); sai approves the scene list and grades",
+ "route_status": "proposed 2026-12-13; sai approves (decision A: AI only for establishing_wide, crowd, sky, water)",
+ "screen_direction": "Pandu is LEFT facing right and Kunti and Madri RIGHT facing left at the fire; the journey moves LEFT to RIGHT and the attendants leave frame LEFT.",
+ "scenes": [
+  {
+   "id": "09",
+   "title": "The King Gives Away His Crown",
+   "lines": "13932-14051",
+   "verdict": "canon",
+   "dur_s": 75,
+   "world_code": "HIM",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "anchors": [
+    "E04-09-01",
+    "E04-09-02",
+    "E04-09-03",
+    "E04-09-04"
+   ]
+  }
+ ],
+ "acts": [
+  {
+   "name": "I. The vow",
+   "from": "S01",
+   "to": "S05"
+  },
+  {
+   "name": "II. The jewels",
+   "from": "S06",
+   "to": "S09"
+  },
+  {
+   "name": "III. Shatashringa",
+   "from": "S10",
+   "to": "S12"
+  }
+ ],
+ "shots": [
+  {
+   "id": "S01",
+   "scene": "09",
+   "dur": 6,
+   "chars": [
+    "@pandu",
+    "@kunti",
+    "@madri"
+   ],
+   "beat": "hook",
+   "shot_type": "wide",
+   "panel": "night_fire",
+   "camera": "Wide, 35mm, slow push-in",
+   "lens_mm": 35,
+   "camera_move": "slow_push",
+   "action": "By a night fire in the forest, @pandu and his wives weep for what has happened.",
+   "frame": "Wide in a forest clearing at night: a small camp fire at centre; @pandu seated at frame left facing right, head bowed; @kunti and @madri at frame right facing left, watching him; blue night and firelight.",
+   "motion": [
+    "0-6s: slow push-in; sparks rise; Madri wipes her eyes."
+   ],
+   "sound": "Campfire (FS-410736), crickets (FS-848222).",
+   "dialogue": [],
+   "grade": "B",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "13932-13933",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "HIM",
+    "at": "centre",
+    "stage": {
+     "@pandu": "left",
+     "@kunti": "right",
+     "@madri": "right"
+    },
+    "cam": [
+     0.53,
+     -8.37,
+     1.89
+    ],
+    "target": [
+     0.53,
+     0.0,
+     0.89
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S02",
+   "scene": "09",
+   "dur": 7,
+   "chars": [
+    "@pandu"
+   ],
+   "beat": "setup",
+   "shot_type": "medium",
+   "panel": "pandu_renounces",
+   "camera": "Medium close-up, 50mm, locked",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "@pandu resolves to give up desire and the wish for children and live as an ascetic.",
+   "frame": "Medium close-up of @pandu at frame left of centre facing right, firelight on his pale face, eyes on the flames, the teal cloth band on his brow.",
+   "motion": [
+    "0-7s: he speaks to the fire, low and certain."
+   ],
+   "sound": "Fire; the night forest.",
+   "dialogue": [
+    {
+     "who": "@pandu",
+     "line": "I shall now adopt the Brahmacharya mode of life and follow in the imperishable wake of my father.",
+     "lang": "hi",
+     "lines": "13943-13945",
+     "on_screen": true
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "13932-13982",
+    "verdict": "canon",
+    "note": "Ganguli's speech runs 13933-13982 (he will shave his head and wander alone, begging); one line kept."
+   },
+   "blockout": {
+    "set": "HIM",
+    "at": "left",
+    "stage": {
+     "@pandu": "left"
+    },
+    "cam": [
+     -0.1,
+     -3.33,
+     1.24
+    ],
+    "target": [
+     -1.6,
+     0.0,
+     1.24
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S03",
+   "scene": "09",
+   "dur": 6,
+   "chars": [
+    "@pandu",
+    "@kunti",
+    "@madri"
+   ],
+   "beat": "setup",
+   "shot_type": "over_the_shoulder",
+   "panel": "tell_hastinapura",
+   "camera": "Over the shoulder, 50mm, locked",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "@pandu turns to his wives: let all at Hastinapura be told that he has gone into the woods.",
+   "frame": "Over @kunti's and @madri's shoulders at frame right: @pandu at centre-left across the fire, lifting his head to them.",
+   "motion": [
+    "0-6s: he lifts his eyes from the fire to his wives and speaks."
+   ],
+   "sound": "Fire; his voice.",
+   "dialogue": [
+    {
+     "who": "@pandu",
+     "line": "Let them be informed that Pandu hath retired into the woods to lead a life of asceticism.",
+     "lang": "hi",
+     "lines": "13988-13992",
+     "on_screen": true
+    }
+   ],
+   "grade": "B",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "13986-13992",
+    "verdict": "canon",
+    "note": "Trimmed: he lists his mother, Vidura, the king, Satyavati, Bhishma, the priests and the citizens (13988-13991)."
+   },
+   "blockout": {
+    "set": "HIM",
+    "at": "left",
+    "stage": {
+     "@pandu": "left",
+     "@kunti": "right",
+     "@madri": "right"
+    },
+    "cam": [
+     1.68,
+     -0.9,
+     1.6
+    ],
+    "target": [
+     -1.6,
+     0.0,
+     1.5
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S04",
+   "scene": "09",
+   "dur": 7,
+   "chars": [
+    "@kunti",
+    "@madri"
+   ],
+   "beat": "reaction",
+   "shot_type": "two_shot",
+   "panel": "wives_refuse",
+   "camera": "Two-shot, 50mm, locked",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "@kunti and @madri refuse to be left behind; they will keep his penances with him.",
+   "frame": "Two-shot at frame right of centre: @kunti and @madri side by side facing left, firm, firelight on their faces; Madri takes Kunti's hand.",
+   "motion": [
+    "0-4s: Kunti speaks.",
+    "4-7s: Madri takes her hand and nods."
+   ],
+   "sound": "Fire; the wives' voices close.",
+   "dialogue": [
+    {
+     "who": "@kunti",
+     "line": "If thou abandonest us, we shall this very day depart from this world.",
+     "lang": "hi",
+     "lines": "14000-14002",
+     "on_screen": true
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "13993-14002",
+    "verdict": "dramatised",
+    "note": "In Ganguli 'both Kunti and Madri' speak (13993-13994); we give the line to Kunti and let Madri join by gesture. Trimmed: 'then ... truly' dropped."
+   },
+   "blockout": {
+    "set": "HIM",
+    "at": "two_shot",
+    "stage": {
+     "@kunti": "right",
+     "@madri": "right"
+    },
+    "cam": [
+     1.6,
+     -4.65,
+     1.27
+    ],
+    "target": [
+     1.6,
+     0.0,
+     1.27
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S05",
+   "scene": "09",
+   "dur": 6,
+   "chars": [
+    "@pandu",
+    "@kunti",
+    "@madri"
+   ],
+   "beat": "payoff",
+   "shot_type": "over_the_shoulder",
+   "panel": "pandu_yields",
+   "camera": "Over the shoulder, 50mm, locked",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "@pandu yields: he will follow the path of his fathers with both of them.",
+   "frame": "Over the wives' shoulders at frame right: @pandu at centre-left, his shoulders dropping, then a small nod.",
+   "motion": [
+    "0-3s: his shoulders drop.",
+    "3-6s: he answers and holds out both hands across the fire."
+   ],
+   "sound": "Fire settles.",
+   "dialogue": [
+    {
+     "who": "@pandu",
+     "line": "Then with you both I shall follow the imperishable path of my fathers.",
+     "lang": "hi",
+     "lines": "14006-14007",
+     "on_screen": true
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "14006-14021",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "HIM",
+    "at": "left",
+    "stage": {
+     "@pandu": "left",
+     "@kunti": "right",
+     "@madri": "right"
+    },
+    "cam": [
+     -2.05,
+     -0.9,
+     1.6
+    ],
+    "target": [
+     1.23,
+     0.0,
+     1.5
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S06",
+   "scene": "09",
+   "dur": 6,
+   "chars": [
+    "@pandu"
+   ],
+   "beat": "setup",
+   "shot_type": "medium",
+   "panel": "the_diadem",
+   "camera": "Medium, 50mm, slow push-in",
+   "lens_mm": 50,
+   "camera_move": "slow_push",
+   "action": "In the morning @pandu takes the gold diadem with its great jewel from its cloth and gives it to a Brahmana.",
+   "frame": "Morning camp: @pandu at centre, the teal cloth band still on his brow, lifting a gold diadem set with one large sea-green jewel out of a folded cloth and placing it in the hands of an old Brahmana at frame right (back to camera, white cloth); pale sunlight.",
+   "motion": [
+    "0-3s: he lifts the diadem out of its cloth.",
+    "3-6s: he places it in the Brahmana's hands; the jewel catches the light."
+   ],
+   "sound": "Morning birds; metal and cloth, close.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "14025-14026",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "HIM",
+    "at": "centre",
+    "stage": {
+     "@pandu": "centre"
+    },
+    "cam": [
+     0.0,
+     -3.25,
+     1.24
+    ],
+    "target": [
+     0.0,
+     0.4,
+     1.24
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S07",
+   "scene": "09",
+   "dur": 5,
+   "chars": [],
+   "beat": "setup",
+   "shot_type": "insert",
+   "panel": "jewels_given",
+   "camera": "Medium insert at chest height, 50mm, locked",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "His gold necklace, bracelets and large ear-rings are laid in the Brahmana's open hands.",
+   "frame": "Medium insert at chest height: an old Brahmana's cupped hands at centre, Pandu's pale hands setting a heavy gold necklace, gold bracelets and large gold ear-rings into them one after another. Hands mid-frame, not a close pick-up.",
+   "motion": [
+    "0-5s: three pieces laid down, one by one."
+   ],
+   "sound": "Gold on gold, close.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "14026-14027",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "HIM",
+    "at": "centre",
+    "stage": {},
+    "cam": [
+     0.0,
+     -0.76,
+     1.0
+    ],
+    "target": [
+     0.0,
+     0.4,
+     1.0
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S08",
+   "scene": "09",
+   "dur": 5,
+   "chars": [
+    "@kunti",
+    "@madri"
+   ],
+   "beat": "setup",
+   "shot_type": "medium",
+   "panel": "wives_ornaments",
+   "camera": "Medium, 50mm, locked",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "@kunti and @madri take off all their ornaments and give them away too.",
+   "frame": "Medium two-figure frame: @kunti at frame left of centre unfastening her coral and gold necklace; @madri beside her sliding her many bangles off her wrist into a Brahmana's bowl; both calm.",
+   "motion": [
+    "0-3s: Kunti's necklace comes off.",
+    "3-5s: Madri's bangles slide into the bowl; she keeps only her anklet bells."
+   ],
+   "sound": "Bangles into the bowl, one soft step of anklet bells, then quiet.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "14027-14028",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "HIM",
+    "at": "centre",
+    "stage": {
+     "@kunti": "centre",
+     "@madri": "centre"
+    },
+    "cam": [
+     0.0,
+     -3.25,
+     1.24
+    ],
+    "target": [
+     0.0,
+     0.4,
+     1.24
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S09",
+   "scene": "09",
+   "dur": 6,
+   "chars": [
+    "@pandu"
+   ],
+   "beat": "transition",
+   "shot_type": "wide",
+   "panel": "attendants_sent_home",
+   "camera": "Wide, 35mm, locked",
+   "lens_mm": 35,
+   "camera_move": "locked",
+   "action": "@pandu sends his attendants back to Hastinapura; they wail and leave with tears, carrying the wealth.",
+   "frame": "Wide: @pandu at frame right of centre with raised palm; at frame left a handful of attendants and two carts turning away toward the plains, faces in their hands.",
+   "motion": [
+    "0-3s: he speaks.",
+    "3-6s: they turn and go out of frame left, weeping."
+   ],
+   "sound": "Wailing attendants; carts moving off (FS-681489).",
+   "dialogue": [
+    {
+     "who": "@pandu",
+     "line": "Return ye to Hastinapura and proclaim unto all that Pandu with his wives hath gone into the woods.",
+     "lang": "hi",
+     "lines": "14029-14031",
+     "on_screen": true
+    }
+   ],
+   "grade": "B",
+   "route": "3d",
+   "ref": "",
+   "canon": {
+    "lines": "14028-14035",
+    "verdict": "canon",
+    "note": "'Oh, we are undone!' (14033). Dhritarashtra's grief at the news (14036-14039) is left out."
+   },
+   "blockout": {
+    "set": "HIM",
+    "at": "right",
+    "stage": {
+     "@pandu": "right"
+    },
+    "cam": [
+     1.6,
+     -8.37,
+     2.01
+    ],
+    "target": [
+     1.6,
+     0.0,
+     1.01
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S10",
+   "scene": "09",
+   "dur": 7,
+   "chars": [
+    "@pandu",
+    "@kunti",
+    "@madri"
+   ],
+   "beat": "transition",
+   "shot_type": "establishing_wide",
+   "panel": "over_the_ridges",
+   "camera": "Extreme wide, 24mm, slow track right",
+   "lens_mm": 24,
+   "camera_move": "track",
+   "action": "Eating fruits and roots, the three cross Nagasata, Chaitraratha, Kalakuta and the Himavat to Gandhamadana.",
+   "frame": "Painted high Himalaya: snow ridges above a sea of cloud; three tiny figures on a ridge path (Pandu in bark cloth, Kunti in plain coral cotton, Madri in plain parrot-green cotton) walking left to right in the centre band.",
+   "motion": [
+    "0-7s: slow track right along the ridge; cloud moves below."
+   ],
+   "sound": "High wind (FS-109371), a slow drone.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Mountain plate from our painted key frame and L_Himalaya layout. The three figures are 3D (Pandu in his forest-ascetic variant) and stay tiny.",
+   "ref": "",
+   "canon": {
+    "lines": "14043-14047",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "HIM",
+    "at": "background",
+    "stage": {
+     "@pandu": "background",
+     "@kunti": "background",
+     "@madri": "background"
+    },
+    "cam": [
+     0.0,
+     -13.12,
+     6.36
+    ],
+    "target": [
+     0.0,
+     6.0,
+     1.01
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S11",
+   "scene": "09",
+   "dur": 7,
+   "chars": [
+    "@pandu",
+    "@kunti",
+    "@madri"
+   ],
+   "beat": "transition",
+   "shot_type": "water",
+   "panel": "lake_of_indradyumna",
+   "camera": "Extreme wide, 24mm, slow push-in",
+   "lens_mm": 24,
+   "camera_move": "slow_push",
+   "action": "They come to the lake of Indradyumna.",
+   "frame": "Painted blue mountain lake still as glass under snow peaks; three tiny figures at the water's edge at centre, reflected.",
+   "motion": [
+    "0-7s: slow push-in; a breath of wind crosses the water and passes."
+   ],
+   "sound": "Lapping water, a far waterfall (FS-760050).",
+   "dialogue": [],
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Water plate from our painted key frame and L_Himalaya layout. The three figures and their reflections are 3D on top.",
+   "ref": "",
+   "canon": {
+    "lines": "14049",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "HIM",
+    "at": "water",
+    "stage": {
+     "@pandu": "background",
+     "@kunti": "background",
+     "@madri": "background"
+    },
+    "cam": [
+     0.0,
+     -9.93,
+     3.88
+    ],
+    "target": [
+     0.0,
+     6.0,
+     1.01
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  },
+  {
+   "id": "S12",
+   "scene": "09",
+   "dur": 7,
+   "chars": [
+    "@pandu",
+    "@kunti",
+    "@madri"
+   ],
+   "beat": "payoff",
+   "shot_type": "establishing_wide",
+   "panel": "shatashringa",
+   "camera": "Extreme wide, 24mm, slow crane down",
+   "lens_mm": 24,
+   "camera_move": "crane_down",
+   "action": "Past Hansakuta they reach Shatashringa, the mountain of a hundred peaks, and stay to practise austerities.",
+   "frame": "Painted crown of many snow peaks at sunset; below, hermit fires and thatched huts on a shelf; three tiny figures arriving at centre.",
+   "motion": [
+    "0-4s: crane down from the peaks.",
+    "4-7s: settle on the hermitage as the three reach the first fire."
+   ],
+   "sound": "Wind falling, a far chant, the drone resolves.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Establishing wide from our painted key frame and L_Himalaya (Shatashringa hermitage dressing). The three figures are 3D on top.",
+   "ref": "",
+   "canon": {
+    "lines": "14049-14051",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "HIM",
+    "at": "background",
+    "stage": {
+     "@pandu": "background",
+     "@kunti": "background",
+     "@madri": "background"
+    },
+    "cam": [
+     0.0,
+     -13.12,
+     6.36
+    ],
+    "target": [
+     0.0,
+     6.0,
+     1.01
+    ],
+    "on": "proxy set (studio/episodes/_series_layout/scene_layout.py)"
+   }
+  }
+ ]
+}

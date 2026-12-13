@@ -1,0 +1,39 @@
+{
+  "id": "vayu_pennant",
+  "name": "Vayu's pennant (dhvaja)",
+  "owners": [
+    "vayu"
+  ],
+  "type": "banner",
+  "length_m": 2.2,
+  "palette": [
+    {
+      "name": "White silk",
+      "hex": "#EDEBE6"
+    },
+    {
+      "name": "Bamboo",
+      "hex": "#C9B27A"
+    },
+    {
+      "name": "Silver cap",
+      "hex": "#C9CDD2"
+    }
+  ],
+  "params": {
+    "cloth": "#EDEBE6",
+    "wood": "#C9B27A",
+    "metal": "#C9CDD2",
+    "emblem": "flag",
+    "ornament": "none"
+  },
+  "callouts": [
+    "Slim white pennant, always streaming",
+    "Light bamboo staff",
+    "Same wind direction as hair and scarf"
+  ],
+  "canon": "Design, from later iconography of the wind god with a banner; not in Ganguli.",
+  "sources": [
+    "Ganguli B01 14438-14439 (context)"
+  ]
+}

@@ -1,0 +1,151 @@
+{
+  "tag": "duhshala",
+  "name": "Duhshala",
+  "title": "Daughter of Dhritarashtra, widow of Jayadratha",
+  "stage": "The widow on the field, S7E24 sc11 (main descriptor)",
+  "passport": "studio/cast/duhshala/passport.md",
+  "kind": "human",
+  "sex": "female",
+  "age": 25,
+  "height_cm": 160,
+  "build": "slim",
+  "skin": "#B88A60",
+  "hair": {
+    "style": "long_loose",
+    "color": "#141110"
+  },
+  "beard": {
+    "style": "none",
+    "color": "#141110"
+  },
+  "headgear": {
+    "type": "none",
+    "color": "#2F9C95",
+    "accent": "#C9CDD2",
+    "crest": "none",
+    "feather": false
+  },
+  "mark": {
+    "type": "none",
+    "color": "#2F9C95"
+  },
+  "upper": {
+    "type": "shawl_wrap",
+    "color": "#2F9C95",
+    "accent": "#C9CDD2"
+  },
+  "uttariya": {
+    "type": "left_shoulder",
+    "color": "#2F9C95",
+    "border": "#C9CDD2"
+  },
+  "lower": {
+    "type": "skirt_long",
+    "color": "#2F9C95",
+    "border": "#A8A094",
+    "pattern": "plain"
+  },
+  "girdle": {
+    "type": "none",
+    "color": "#2F9C95"
+  },
+  "jewellery": {
+    "metal": "#D9A21B",
+    "collar": "none",
+    "earrings": "none",
+    "armlets": false,
+    "bracelets": "thin",
+    "anklets": false,
+    "necklace": "beads",
+    "sacred_thread": false,
+    "garland": "none"
+  },
+  "feet": "bare",
+  "held": {
+    "right": null,
+    "left": null,
+    "back": null
+  },
+  "extras": [],
+  "pose": "hands_folded",
+  "palette": [
+    {
+      "name": "Sindhu turquoise",
+      "hex": "#2F9C95"
+    },
+    {
+      "name": "Silver border",
+      "hex": "#C9CDD2"
+    },
+    {
+      "name": "Dust grey",
+      "hex": "#A8A094"
+    },
+    {
+      "name": "Gold bangle",
+      "hex": "#D9A21B"
+    },
+    {
+      "name": "Drained golden-brown skin",
+      "hex": "#B88A60"
+    }
+  ],
+  "callouts": [
+    "Turquoise silk sari, narrow silver border",
+    "Jayadratha's colours, shared on purpose",
+    "Pallu fallen from her head, trailing",
+    "Hem dragged grey with battlefield dust",
+    "Hair unbound to the waist, tangled, blowing",
+    "One plain gold bangle on the left wrist",
+    "Thin turquoise thread at the throat",
+    "Gandhari's nose and brow; running, searching"
+  ],
+  "drift_check": "About twenty-five, hair unbound, turquoise sari with silver border, dusty hem, one gold bangle, running and searching; no bodies, no head, no crown, no full jewels.",
+  "tell": "Searching eyes and turning head; she never stands still in frame.",
+  "props": [],
+  "variants": [
+    {
+      "label": "Queen-mother of the Sindhus, ~45 (B14, unscheduled)",
+      "override": {
+        "hair": {
+          "style": "bun",
+          "color": "#5A5450"
+        },
+        "headgear": {
+          "type": "veil",
+          "color": "#2F9C95",
+          "accent": "#C9CDD2",
+          "crest": "none",
+          "feather": false
+        },
+        "upper": {
+          "type": "shawl_wrap",
+          "color": "#ECE8DE",
+          "accent": "#2F9C95"
+        },
+        "lower": {
+          "type": "skirt_long",
+          "color": "#ECE8DE",
+          "border": "#2F9C95",
+          "pattern": "plain"
+        },
+        "uttariya": {
+          "type": "over_head",
+          "color": "#2F9C95",
+          "border": "#2F9C95"
+        },
+        "pose": "hands_folded"
+      }
+    }
+  ],
+  "canon_notes": [
+    "Ganguli: she searches for her husband's head; never shown or named (gore rule, B11 1628-1629)",
+    "'Of tender years' (B11 1623): played about 25; sai to confirm",
+    "Suratha dies of fear, not by Arjuna (B14 6632-6640)"
+  ],
+  "sources": [
+    "Ganguli B11 1622-1629 (the widow)",
+    "Ganguli B01 8315-8326 (only daughter, given to Jayadratha)",
+    "Ganguli B14 6616-6632 (queen with grandson)"
+  ]
+}

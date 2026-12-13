@@ -1,0 +1,39 @@
+{
+  "name": "Sunanda's water bowl and cloth",
+  "owners": [
+    "sunanda"
+  ],
+  "type": "vessel",
+  "length_m": 0.18,
+  "palette": [
+    {
+      "name": "Brass",
+      "hex": "#C8A24A"
+    },
+    {
+      "name": "Water",
+      "hex": "#8FB4C8"
+    },
+    {
+      "name": "Wet cloth",
+      "hex": "#F4F0E4"
+    }
+  ],
+  "params": {
+    "body": "#C8A24A",
+    "metal": "#C8A24A",
+    "accent": "#8FB4C8",
+    "cloth": "#F4F0E4",
+    "ornament": "none"
+  },
+  "callouts": [
+    "Small plain brass bowl of water",
+    "Folded white cloth, wetted",
+    "Washes the dust from Damayanti's mole"
+  ],
+  "canon": "'Sunanda washed the dust that covered the mole between Damayanti's eye-brows' (B03 7229-7233).",
+  "sources": [
+    "Ganguli B03-vana 7229-7233"
+  ],
+  "id": "sunanda_water_bowl"
+}

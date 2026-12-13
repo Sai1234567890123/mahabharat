@@ -1,0 +1,33 @@
+{
+  "name": "The blade of grass",
+  "owners": [
+    "brahmana_son"
+  ],
+  "type": "staff",
+  "length_m": 0.4,
+  "palette": [
+    {
+      "name": "Grass green",
+      "hex": "#7EA04A"
+    },
+    {
+      "name": "Pale tip",
+      "hex": "#B8CC7A"
+    }
+  ],
+  "params": {
+    "body": "#7EA04A",
+    "accent": "#B8CC7A",
+    "ornament": "none"
+  },
+  "callouts": [
+    "Single long blade of green grass",
+    "Held up in one fist like a sword",
+    "Two-bone prop for rigging"
+  ],
+  "canon": "'taking up a blade of grass said in glee, With this will I slay the Rakshasa who eateth human beings!' (B01 18486-18487).",
+  "sources": [
+    "Ganguli B01 18481-18490"
+  ],
+  "id": "brahmana_son_grass_blade"
+}

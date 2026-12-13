@@ -1,0 +1,115 @@
+{
+  "tag": "mahabhisha",
+  "name": "Mahabhisha",
+  "title": "Royal sage of the Ikshvaku race (Shantanu's past life)",
+  "stage": "Court of Brahma, S1E02 sc01 (main descriptor)",
+  "passport": "studio/cast/mahabhisha/passport.md",
+  "kind": "human",
+  "sex": "male",
+  "age": 45,
+  "height_cm": 186,
+  "build": "heroic",
+  "skin": "#8E5A3A",
+  "hair": {
+    "style": "shoulder",
+    "color": "#1E1A18"
+  },
+  "beard": {
+    "style": "full",
+    "color": "#1E1A18"
+  },
+  "headgear": {
+    "type": "crown_low",
+    "color": "#D9A21B",
+    "accent": "#9C86B8",
+    "crest": "jewel",
+    "feather": false
+  },
+  "mark": {
+    "type": "none",
+    "color": "#F4F2EC"
+  },
+  "upper": {
+    "type": "bare",
+    "color": "#F4F2EC",
+    "accent": "#D9A21B"
+  },
+  "uttariya": {
+    "type": "left_shoulder",
+    "color": "#F4F2EC",
+    "border": "#8A6A86"
+  },
+  "lower": {
+    "type": "dhoti_long",
+    "color": "#F4F2EC",
+    "border": "#8A6A86",
+    "pattern": "plain"
+  },
+  "girdle": {
+    "type": "sash",
+    "color": "#F4F2EC"
+  },
+  "jewellery": {
+    "metal": "#D9A21B",
+    "collar": "broad",
+    "earrings": "hoops",
+    "armlets": true,
+    "bracelets": "none",
+    "anklets": false,
+    "necklace": "pearls",
+    "sacred_thread": false,
+    "garland": "none"
+  },
+  "feet": "bare",
+  "held": {
+    "right": null,
+    "left": null,
+    "back": null
+  },
+  "extras": [],
+  "pose": "namaste",
+  "palette": [
+    {
+      "name": "Heaven white",
+      "hex": "#F4F2EC"
+    },
+    {
+      "name": "Faded plum",
+      "hex": "#8A6A86"
+    },
+    {
+      "name": "Gold",
+      "hex": "#D9A21B"
+    },
+    {
+      "name": "Pale amethyst",
+      "hex": "#9C86B8"
+    },
+    {
+      "name": "Warm brown skin",
+      "hex": "#8E5A3A"
+    }
+  ],
+  "callouts": [
+    "Shantanu's face, about fifteen years older",
+    "Full black beard squared at chin, grey at mouth",
+    "Black wavy hair to shoulders, grey at temples",
+    "Stepped gold crown, one amethyst (low form, rule 4)",
+    "White silk with narrow faded-plum + gold border",
+    "String of small white crystal beads at throat",
+    "The one raised head among bowed heads"
+  ],
+  "drift_check": "Older Shantanu in white, not a separate face; full square beard; a royal sage whose stare is wonder, then guilt.",
+  "tell": "Absolute stillness, then the stare he cannot break; under the curse his shoulders drop as the gold light drains.",
+  "props": [],
+  "variants": [],
+  "canon_notes": [
+    "Ganga's garment displaced by wind: read only in the bowed heads (B01 11816-11818)",
+    "Ganga on Pratipa's thigh is a separate later episode (B01 11902)"
+  ],
+  "sources": [
+    "Ganguli B01 11805-11810 (Ikshvaku king, won heaven)",
+    "Ganguli B01 11812-11827 (the stare and Brahma's curse)",
+    "Ganguli B01 11829-11832 (born as Pratipa's son)"
+  ]
+}

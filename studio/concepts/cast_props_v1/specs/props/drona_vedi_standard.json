@@ -1,0 +1,47 @@
+{
+  "id": "drona_vedi_standard",
+  "name": "Drona's altar standard (vedi, deerskin, kamandalu)",
+  "owners": [
+    "drona"
+  ],
+  "type": "banner",
+  "length_m": 3.2,
+  "palette": [
+    {
+      "name": "Golden altar",
+      "hex": "#D9A21B"
+    },
+    {
+      "name": "Altar red",
+      "hex": "#A8321E"
+    },
+    {
+      "name": "Black deerskin",
+      "hex": "#1C1A18"
+    },
+    {
+      "name": "Water-pot clay",
+      "hex": "#8C6A3A"
+    }
+  ],
+  "params": {
+    "body": "#D9A21B",
+    "cloth": "#1C1A18",
+    "accent": "#A8321E",
+    "metal": "#8C6A3A",
+    "emblem": "flag",
+    "ornament": "none"
+  },
+  "callouts": [
+    "Golden sacrificial altar (vedi) on the staff",
+    "Black deerskin waving on top",
+    "Water-pot (kamandalu) on the standard",
+    "Red altar read: 'red sacrificial altar'"
+  ],
+  "canon": "Standard bears a golden altar, a black deerskin and a water-pot (B07 3710, 4077-4078, 10619).",
+  "sources": [
+    "Ganguli B07 3710",
+    "Ganguli B07 4077-4078",
+    "Ganguli B07 10619"
+  ]
+}

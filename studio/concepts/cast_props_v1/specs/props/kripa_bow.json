@@ -1,0 +1,44 @@
+{
+  "id": "kripa_bow",
+  "name": "Kripa's long bow",
+  "owners": [
+    "kripa"
+  ],
+  "type": "longbow",
+  "length_m": 1.8,
+  "palette": [
+    {
+      "name": "Horn",
+      "hex": "#C9B48A"
+    },
+    {
+      "name": "Dark wood",
+      "hex": "#3E2A1C"
+    },
+    {
+      "name": "Leather grip",
+      "hex": "#694530"
+    },
+    {
+      "name": "String",
+      "hex": "#E4DCCB"
+    }
+  ],
+  "params": {
+    "body": "#3E2A1C",
+    "wood": "#3E2A1C",
+    "accent": "#C9B48A",
+    "metal": "#694530",
+    "ornament": "none"
+  },
+  "callouts": [
+    "Plain long bow of horn and dark wood",
+    "No gold: a teacher's working weapon",
+    "Leather-wrapped grip"
+  ],
+  "canon": "Saradwat teaches him the four branches of arms (B01 15308-15312); the bow's look is design.",
+  "sources": [
+    "Ganguli B01 15308-15312",
+    "Ganguli B04 4733-4736"
+  ]
+}

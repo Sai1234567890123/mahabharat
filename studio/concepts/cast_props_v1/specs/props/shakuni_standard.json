@@ -1,0 +1,40 @@
+{
+  "id": "shakuni_standard",
+  "name": "Shakuni's standard",
+  "owners": [
+    "shakuni"
+  ],
+  "type": "banner",
+  "length_m": 4.5,
+  "palette": [
+    {
+      "name": "Slate grey",
+      "hex": "#5E6168"
+    },
+    {
+      "name": "Gold border",
+      "hex": "#B08A3E"
+    },
+    {
+      "name": "Pole",
+      "hex": "#3A2E26"
+    }
+  ],
+  "params": {
+    "body": "#5E6168",
+    "cloth": "#5E6168",
+    "metal": "#B08A3E",
+    "wood": "#3A2E26",
+    "ornament": "band",
+    "emblem": "flag"
+  },
+  "callouts": [
+    "Plain slate-grey banner, gold border",
+    "No emblem: the device is not named",
+    "Never a dice emblem"
+  ],
+  "canon": "His standard is cut down by Sahadeva (B09 3602-3603); device not named, so plain (design).",
+  "sources": [
+    "Ganguli B09 3602-3603"
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "id": "varshneya_driving_whip",
+  "name": "Varshneya's driving whip",
+  "owners": [
+    "varshneya"
+  ],
+  "type": "noose",
+  "length_m": 0.9,
+  "palette": [
+    {
+      "name": "Braided leather",
+      "hex": "#8A6A44"
+    },
+    {
+      "name": "Cane handle",
+      "hex": "#A88A5A"
+    },
+    {
+      "name": "Cerulean tassel",
+      "hex": "#4F8FC0"
+    },
+    {
+      "name": "Copper fittings",
+      "hex": "#A65A2E"
+    }
+  ],
+  "params": {
+    "body": "#8A6A44",
+    "wood": "#A88A5A",
+    "accent": "#4F8FC0",
+    "ornament": "none",
+    "metal": "#A65A2E"
+  },
+  "callouts": [
+    "Coiled braided-leather whip, drawn coiled",
+    "Short cane handle, cerulean tassel (design)",
+    "Worn at the belt",
+    "Copper fittings, no gold"
+  ],
+  "canon": "Design; he is Nala's charioteer who yokes the king's favourite horses (B03 6219-6239).",
+  "sources": [
+    "Ganguli B03 6219-6239"
+  ]
+}

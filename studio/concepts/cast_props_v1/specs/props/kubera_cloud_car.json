@@ -1,0 +1,41 @@
+{
+  "id": "kubera_cloud_car",
+  "name": "Kubera's dark-cloud car",
+  "owners": [
+    "kubera"
+  ],
+  "type": "chariot",
+  "length_m": 4.5,
+  "palette": [
+    {
+      "name": "Dark cloud",
+      "hex": "#3A3F55"
+    },
+    {
+      "name": "Gold harness",
+      "hex": "#D9A21B"
+    },
+    {
+      "name": "Plum",
+      "hex": "#5A2A4A"
+    }
+  ],
+  "params": {
+    "body": "#3A3F55",
+    "metal": "#D9A21B",
+    "accent": "#D9A21B",
+    "cloth": "#5A2A4A",
+    "count": 4,
+    "horses": "#8E8A92",
+    "ornament": "gems"
+  },
+  "callouts": [
+    "Car of the hue of dark clouds, high as a peak",
+    "Steeds in golden garments",
+    "Arrives on it at Gandhamadana"
+  ],
+  "canon": "A car 'of the hue of dark clouds, and high as a mountain summit', steeds 'having golden garments' (B03 17305-17306).",
+  "sources": [
+    "Ganguli B03 17303-17306"
+  ]
+}

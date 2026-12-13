@@ -1,0 +1,42 @@
+{
+  "id": "abhimanyu_gem_sword",
+  "name": "Abhimanyu's sword and shield",
+  "owners": [
+    "abhimanyu"
+  ],
+  "type": "sword",
+  "length_m": 0.9,
+  "palette": [
+    {
+      "name": "Steel",
+      "hex": "#B8BEC6"
+    },
+    {
+      "name": "Gold hilt",
+      "hex": "#D9A21B"
+    },
+    {
+      "name": "Gem",
+      "hex": "#1E8C7E"
+    },
+    {
+      "name": "Shield hide",
+      "hex": "#7A5A3A"
+    }
+  ],
+  "params": {
+    "body": "#B8BEC6",
+    "metal": "#D9A21B",
+    "accent": "#1E8C7E",
+    "ornament": "gems"
+  },
+  "callouts": [
+    "Straight sword, gem-set gold hilt",
+    "Round shield of wood and hide, bronze rim",
+    "Break-apart: hilt and blade, shield halves"
+  ],
+  "canon": "'The hilt, decked with gems, of Abhimanyu's sword' cut off by Drona; 'his excellent shield' cut by Karna (B07 6720-6723).",
+  "sources": [
+    "Ganguli B07 6720-6723"
+  ]
+}

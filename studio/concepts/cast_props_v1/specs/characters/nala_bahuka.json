@@ -1,0 +1,132 @@
+{
+  "tag": "nala_bahuka",
+  "name": "Bahuka (Nala changed)",
+  "title": "Royal charioteer and cook of Ayodhya, King Nala in a changed form",
+  "stage": "Stable master in Ayodhya, S4E12 sc10-sc13 (main descriptor, storybook layer)",
+  "passport": "studio/cast/nala_bahuka/passport.md",
+  "kind": "human",
+  "sex": "male",
+  "age": 50,
+  "height_cm": 182,
+  "build": "athletic",
+  "skin": "#A8743F",
+  "hair": {
+    "style": "short",
+    "color": "#3A3632"
+  },
+  "beard": {
+    "style": "short",
+    "color": "#5A5550"
+  },
+  "headgear": {
+    "type": "turban",
+    "color": "#B5A58A",
+    "crest": "none",
+    "feather": false,
+    "accent": "#B5A58A"
+  },
+  "mark": {
+    "type": "none",
+    "color": "#B5A58A"
+  },
+  "upper": {
+    "type": "bare",
+    "color": "#B5A58A",
+    "accent": "#6B4A2E"
+  },
+  "uttariya": {
+    "type": "none",
+    "color": "#B5A58A"
+  },
+  "lower": {
+    "type": "dhoti_short",
+    "color": "#B5A58A",
+    "border": "#B5A58A",
+    "pattern": "plain"
+  },
+  "girdle": {
+    "type": "sash",
+    "color": "#8AA6B8"
+  },
+  "jewellery": {
+    "metal": "#6B4A2E",
+    "collar": "none",
+    "earrings": "none",
+    "armlets": false,
+    "bracelets": "wide",
+    "anklets": false,
+    "necklace": "none",
+    "sacred_thread": false,
+    "garland": "none"
+  },
+  "feet": "bare",
+  "held": {
+    "right": "nala_goad",
+    "left": null,
+    "back": null
+  },
+  "extras": [],
+  "pose": "stand",
+  "palette": [
+    {
+      "name": "Dust hemp",
+      "hex": "#B5A58A"
+    },
+    {
+      "name": "Faded cerulean (rag only)",
+      "hex": "#8AA6B8"
+    },
+    {
+      "name": "Leather brown",
+      "hex": "#6B4A2E"
+    },
+    {
+      "name": "Golden-brown skin (as Nala)",
+      "hex": "#A8743F"
+    }
+  ],
+  "callouts": [
+    "Noticeably short forearms: hands hang at the hip",
+    "Full height: never a dwarf, hunchback or limp",
+    "Nala's own eyes, unchanged and steady",
+    "Skin identical to Nala, never darkened",
+    "Plain twisted headcloth of undyed hemp",
+    "Faded cerulean rag at the waist: Nala's last colour",
+    "Leather forearm guards; coiled rein and goad at hip",
+    "No gold at all"
+  ],
+  "drift_check": "Plain, never grotesque; skin and eyes identical to Nala; full height; short forearms only. If the eyes look like another actor, the shot fails.",
+  "tell": "Each evening he stops working and says the same verse to nobody, looking toward the road; turns his face away when tears come.",
+  "props": [
+    "nala_goad"
+  ],
+  "variants": [
+    {
+      "label": "Just bitten (E12-10-04), no headcloth",
+      "override": {
+        "headgear": {
+          "type": "none",
+          "color": "#000000",
+          "crest": "none",
+          "feather": false
+        },
+        "held": {
+          "right": null,
+          "left": null,
+          "back": null
+        }
+      }
+    }
+  ],
+  "canon_notes": [
+    "'Of unsightly appearance and possessed of short arms' (B03 7326-7327): not a dwarf",
+    "First of all horse-master of Rituparna, also a cook (B03 7047-7058)",
+    "Same skeleton as @nala; forearm bones x0.88"
+  ],
+  "sources": [
+    "Ganguli B03 7007-7036 (Karkotaka's bite, the name Vahuka, the cloths)",
+    "Ganguli B03 7047-7059 (service with Rituparna)",
+    "Ganguli B03 7325-7327 (short arms)",
+    "Ganguli B03 7905-7906 (regains his form)"
+  ]
+}

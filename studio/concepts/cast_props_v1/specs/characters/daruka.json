@@ -1,0 +1,145 @@
+{
+  "tag": "daruka",
+  "name": "Daruka",
+  "title": "Krishna's charioteer",
+  "stage": "Embassy, S5E16 (main descriptor)",
+  "passport": "studio/cast/daruka/passport.md",
+  "kind": "human",
+  "sex": "male",
+  "age": 50,
+  "height_cm": 168,
+  "build": "slim",
+  "skin": "#6B4329",
+  "hair": {
+    "style": "short",
+    "color": "#3E3833"
+  },
+  "beard": {
+    "style": "short",
+    "color": "#8C8680"
+  },
+  "headgear": {
+    "type": "turban",
+    "color": "#E9E1CF",
+    "accent": "#D9A21B",
+    "crest": "jewel",
+    "feather": false
+  },
+  "mark": {
+    "type": "none",
+    "color": "#E9E1CF"
+  },
+  "upper": {
+    "type": "shawl_wrap",
+    "color": "#E9E1CF",
+    "accent": "#B98A3E"
+  },
+  "uttariya": {
+    "type": "none",
+    "color": "#E9E1CF",
+    "border": "#B98A3E"
+  },
+  "lower": {
+    "type": "dhoti_short",
+    "color": "#E9E1CF",
+    "border": "#B98A3E",
+    "pattern": "plain"
+  },
+  "girdle": {
+    "type": "sash",
+    "color": "#B98A3E"
+  },
+  "jewellery": {
+    "metal": "#D9A21B",
+    "collar": "none",
+    "earrings": "studs",
+    "armlets": false,
+    "bracelets": "none",
+    "anklets": false,
+    "necklace": "none",
+    "sacred_thread": false,
+    "garland": "none"
+  },
+  "feet": "bare",
+  "held": {
+    "right": "daruka_goad",
+    "left": null,
+    "back": null
+  },
+  "extras": [],
+  "pose": "staff",
+  "palette": [
+    {
+      "name": "Cream",
+      "hex": "#E9E1CF"
+    },
+    {
+      "name": "Kadamba ochre",
+      "hex": "#B98A3E"
+    },
+    {
+      "name": "Leather brown",
+      "hex": "#6E4E33"
+    },
+    {
+      "name": "Brass",
+      "hex": "#B59A4E"
+    },
+    {
+      "name": "Gold",
+      "hex": "#D9A21B"
+    }
+  ],
+  "callouts": [
+    "Lean, wiry, about fifty; calloused hands",
+    "Cream turban, tail tucked in",
+    "Small gold Garuda badge at the turban front",
+    "Sleeved cream jacket, ochre border (design)",
+    "Cream dhoti girded short; ochre waist-cloth twice",
+    "Leather wrist guard on each forearm",
+    "Cane goad, brass tip; four reins in left fist",
+    "Never armed; ochre browner than Krishna's"
+  ],
+  "drift_check": "Lean, fifty, salt-and-pepper short beard, cream turban with gold Garuda badge, cream and ochre, goad and four reins, barefoot. No armour, crown, bow or yellow silk.",
+  "tell": "Eyes on the horses' ears, never on the great men behind him; a small nod when given an order.",
+  "props": [
+    "daruka_goad",
+    "krishna_chariot"
+  ],
+  "variants": [
+    {
+      "label": "War (S5E17 on, if shown)",
+      "override": {
+        "upper": {
+          "type": "cuirass",
+          "color": "#6E4E33",
+          "accent": "#B98A3E"
+        }
+      }
+    },
+    {
+      "label": "Mausala epilogue (older)",
+      "override": {
+        "beard": {
+          "style": "short",
+          "color": "#E6E3DC"
+        },
+        "hair": {
+          "style": "short",
+          "color": "#D8D4CC"
+        }
+      }
+    }
+  ],
+  "canon_notes": [
+    "Not Arjuna's war charioteer: Krishna drives Arjuna (B07 9719-9722)",
+    "Steed colours not in Ganguli; white steeds are design (fits white car B05 15868)",
+    "Daruka's son and younger brother are other people; do not reuse his face"
+  ],
+  "sources": [
+    "Ganguli B05 11036-11057 (the car, the four steeds)",
+    "B05 15867-15869 (white car with bells)",
+    "B07 19143-19166 (conch signal, his skill)",
+    "B16 205-210, 331-338 (Mausala)"
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "id": "indra_chariot",
+  "name": "Indra's car",
+  "owners": [
+    "indra",
+    "matali"
+  ],
+  "type": "chariot",
+  "length_m": 4.5,
+  "palette": [
+    {
+      "name": "Gold",
+      "hex": "#D9A21B"
+    },
+    {
+      "name": "Cloud white",
+      "hex": "#F0F0EC"
+    },
+    {
+      "name": "Golden horses",
+      "hex": "#D8A848"
+    },
+    {
+      "name": "Vaijayanta emerald-blue",
+      "hex": "#1E6E6A"
+    }
+  ],
+  "params": {
+    "body": "#D9A21B",
+    "metal": "#D9A21B",
+    "accent": "#1E6E6A",
+    "cloth": "#3A4E8A",
+    "horses": "#D8A848",
+    "count": 4,
+    "ornament": "filigree"
+  },
+  "callouts": [
+    "Celestial car driven by Matali",
+    "Steeds of golden hue, wind-swift, NO wings",
+    "Flagstaff Vaijayanta, emerald / blue-lotus hue",
+    "Two wheels; 4 steeds abreast stand for ten thousand",
+    "Indra does not ride down with it"
+  ],
+  "canon": "'Ten thousands of horses of golden hue' and the flagstaff Vaijayanta (B03 4700-4707); Matali alone comes with it.",
+  "sources": [
+    "Ganguli B03 4696-4720"
+  ]
+}

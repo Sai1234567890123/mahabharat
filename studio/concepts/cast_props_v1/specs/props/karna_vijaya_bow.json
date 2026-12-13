@@ -1,0 +1,40 @@
+{
+  "id": "karna_vijaya_bow",
+  "name": "Vijaya, Karna's bow",
+  "owners": [
+    "karna"
+  ],
+  "type": "bow",
+  "length_m": 1.75,
+  "palette": [
+    {
+      "name": "Black limbs",
+      "hex": "#141414"
+    },
+    {
+      "name": "Spiral gold bands",
+      "hex": "#D4A52A"
+    },
+    {
+      "name": "String",
+      "hex": "#D8D2C0"
+    }
+  ],
+  "params": {
+    "body": "#141414",
+    "metal": "#D4A52A",
+    "accent": "#D8D2C0",
+    "ornament": "band"
+  },
+  "callouts": [
+    "Black limbs wrapped in spiral gold bands",
+    "Gold winged ornaments above and below the grip",
+    "Made by Vishvakarman for Indra (canon)",
+    "Gift of his guru Rama of Bhrigu's race"
+  ],
+  "canon": "'My bow, called Vijaya ... made by Viswakarman for Indra ... Bhrigu's son gave to me' (B08 3216-3222).",
+  "sources": [
+    "Ganguli B08 3216-3226",
+    "studio/cast/karna/sheet.png (locked)"
+  ]
+}

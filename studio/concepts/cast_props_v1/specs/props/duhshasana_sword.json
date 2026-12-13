@@ -1,0 +1,38 @@
+{
+  "id": "duhshasana_sword",
+  "name": "Duhshasana's sword",
+  "owners": [
+    "duhshasana"
+  ],
+  "type": "sword",
+  "length_m": 1.05,
+  "palette": [
+    {
+      "name": "Steel",
+      "hex": "#B4B8BC"
+    },
+    {
+      "name": "Blackened copper hilt",
+      "hex": "#3A2A24"
+    },
+    {
+      "name": "Copper",
+      "hex": "#A65A2E"
+    }
+  ],
+  "params": {
+    "body": "#B4B8BC",
+    "metal": "#3A2A24",
+    "accent": "#A65A2E",
+    "ornament": "band"
+  },
+  "callouts": [
+    "Long straight keen-edged blade",
+    "Blackened copper hilt (design)",
+    "Whirled and hurled at Sahadeva"
+  ],
+  "canon": "'With his keen-edged sword ... whirling that sharp sword, Duhshasana quickly hurled it' (B08 2321-2324).",
+  "sources": [
+    "Ganguli B08 2315-2325"
+  ]
+}

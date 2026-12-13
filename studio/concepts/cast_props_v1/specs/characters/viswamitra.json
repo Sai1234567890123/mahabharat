@@ -1,0 +1,124 @@
+{
+  "tag": "viswamitra",
+  "name": "Viswamitra",
+  "title": "Royal sage Kausika",
+  "stage": "Penance, S1E01 sc02 H09 (flashback, one stage)",
+  "kind": "sage",
+  "sex": "male",
+  "age": 55,
+  "height_cm": 182,
+  "build": "athletic",
+  "skin": "#6E4A2E",
+  "hair": {
+    "style": "jata",
+    "color": "#8C7A60"
+  },
+  "beard": {
+    "style": "long",
+    "color": "#4A4642"
+  },
+  "headgear": {
+    "type": "none",
+    "color": "#8C7A60",
+    "accent": "#8C7A60",
+    "crest": "none",
+    "feather": false
+  },
+  "mark": {
+    "type": "tripundra",
+    "color": "#E8E4DA"
+  },
+  "upper": {
+    "type": "deerskin",
+    "color": "#1E1A18",
+    "accent": "#3A3230"
+  },
+  "uttariya": {
+    "type": "none",
+    "color": "#1E1A18",
+    "border": "#1E1A18"
+  },
+  "lower": {
+    "type": "bark_skirt",
+    "color": "#7A5A3A",
+    "border": "#5E4428",
+    "pattern": "plain"
+  },
+  "girdle": {
+    "type": "rope",
+    "color": "#5E4428"
+  },
+  "jewellery": {
+    "metal": "#6B3A22",
+    "collar": "none",
+    "earrings": "none",
+    "armlets": false,
+    "bracelets": "thin",
+    "anklets": false,
+    "necklace": "rudraksha",
+    "sacred_thread": false,
+    "garland": "none"
+  },
+  "feet": "bare",
+  "held": {
+    "right": null,
+    "left": null,
+    "back": null
+  },
+  "extras": [
+    "halo",
+    "rosary",
+    "water_pot"
+  ],
+  "pose": "hands_folded",
+  "palette": [
+    {
+      "name": "Bronze-brown skin",
+      "hex": "#6E4A2E"
+    },
+    {
+      "name": "Tawny-grey jata",
+      "hex": "#8C7A60"
+    },
+    {
+      "name": "Antelope black",
+      "hex": "#1E1A18"
+    },
+    {
+      "name": "Bark cloth",
+      "hex": "#7A5A3A"
+    },
+    {
+      "name": "Tapas gold",
+      "hex": "#E8A23A"
+    }
+  ],
+  "callouts": [
+    "Towering tawny-grey jatamukuta",
+    "Long grey-black beard to the chest",
+    "Thick ash tripundra",
+    "Black antelope-skin over left shoulder",
+    "Old faded scar, left shoulder",
+    "Rudraksha at neck and wrists",
+    "Seated in padmasana on bare rock",
+    "Gold tapas-fire halo behind, never on skin"
+  ],
+  "drift_check": "Tall, broad, lean (not frail), bronze-brown, tawny-grey jata, grey-black beard, black antelope-skin, tripundra, scar, padmasana.",
+  "tell": "Absolute stillness that feels dangerous; the only movement allowed is his eyes opening.",
+  "props": [
+    "viswamitra_kamandalu",
+    "viswamitra_akshamala"
+  ],
+  "variants": [],
+  "canon_notes": [
+    "Menaka scene chaste and painted; never in the same close frame",
+    "Fire is painted behind him, never emitted by skin",
+    "No metal ornament: Vedic ascetic"
+  ],
+  "sources": [
+    "Ganguli B01 8809-8816 (penances, like the Sun)",
+    "Ganguli B01 8824-8829 (short-tempered, Kshatriya born)",
+    "Ganguli B01 8847-8850 (eyes like the Sun and Moon)"
+  ],
+  "passport": "studio/cast/viswamitra/passport.md"
+}

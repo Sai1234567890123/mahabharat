@@ -1,0 +1,39 @@
+{
+  "id": "shakuni_bow",
+  "name": "Shakuni's war bow",
+  "owners": [
+    "shakuni"
+  ],
+  "type": "bow",
+  "length_m": 1.6,
+  "palette": [
+    {
+      "name": "Dark horn-wood",
+      "hex": "#2E2622"
+    },
+    {
+      "name": "Antique gold tips",
+      "hex": "#B08A3E"
+    },
+    {
+      "name": "Indigo grip",
+      "hex": "#1E2233"
+    }
+  ],
+  "params": {
+    "body": "#2E2622",
+    "wood": "#2E2622",
+    "metal": "#B08A3E",
+    "accent": "#1E2233",
+    "ornament": "band"
+  },
+  "callouts": [
+    "Tall horn-wood bow, small curled antique-gold tips",
+    "Indigo-black grip wrap",
+    "Cut down by Sahadeva on day 18"
+  ],
+  "canon": "Sahadeva cuts down 'his umbrella and standard and bow' (B09 3602-3603).",
+  "sources": [
+    "Ganguli B09 3602-3603"
+  ]
+}

@@ -1,0 +1,131 @@
+{
+  "tag": "kanwa",
+  "name": "Kanwa",
+  "title": "Forest sage of the Malini, Shakuntala's foster father",
+  "stage": "Return and blessing, S1E01 sc03 V07-V09",
+  "passport": "studio/cast/kanwa/passport.md",
+  "kind": "sage",
+  "sex": "male",
+  "age": 68,
+  "height_cm": 166,
+  "build": "slim",
+  "skin": "#4A2E1E",
+  "hair": {
+    "style": "jata",
+    "color": "#EDEBE4"
+  },
+  "beard": {
+    "style": "full",
+    "color": "#EDEBE4"
+  },
+  "headgear": {
+    "type": "none",
+    "color": "#EDEBE4",
+    "accent": "#EDEBE4",
+    "crest": "none",
+    "feather": false
+  },
+  "mark": {
+    "type": "tripundra",
+    "color": "#D8D4CC"
+  },
+  "upper": {
+    "type": "bark",
+    "color": "#CFC9BC",
+    "accent": "#A8A090"
+  },
+  "uttariya": {
+    "type": "none",
+    "color": "#CFC9BC",
+    "border": "#A8A090"
+  },
+  "lower": {
+    "type": "bark_skirt",
+    "color": "#CFC9BC",
+    "border": "#A8A090",
+    "pattern": "plain"
+  },
+  "girdle": {
+    "type": "none",
+    "color": "#A8A090"
+  },
+  "jewellery": {
+    "metal": "#6B3A2A",
+    "collar": "none",
+    "earrings": "none",
+    "armlets": false,
+    "bracelets": "none",
+    "anklets": false,
+    "necklace": "rudraksha",
+    "sacred_thread": false,
+    "garland": "none"
+  },
+  "feet": "bare",
+  "held": {
+    "right": "kanwa_water_pot",
+    "left": null,
+    "back": null
+  },
+  "extras": [],
+  "pose": "stand",
+  "palette": [
+    {
+      "name": "Very dark brown skin",
+      "hex": "#4A2E1E"
+    },
+    {
+      "name": "Bark-cloth cream-grey",
+      "hex": "#CFC9BC"
+    },
+    {
+      "name": "White hair",
+      "hex": "#EDEBE4"
+    },
+    {
+      "name": "Ash",
+      "hex": "#D8D4CC"
+    },
+    {
+      "name": "Rudraksha",
+      "hex": "#6B3A2A"
+    }
+  ],
+  "callouts": [
+    "Single white jata tied once at the crown",
+    "Full white beard",
+    "Three ash tripundra lines",
+    "Unstitched cream-grey bark-cloth wrap",
+    "Rudraksha string: his only ornament",
+    "Wooden water pot (kamandalu)",
+    "Healthy, not skeletal; slight stoop"
+  ],
+  "drift_check": "Very dark smooth skin, white beard and single tied jata, tripundra, bark-cloth, rudraksha only; not Vyasa (copper hair).",
+  "tell": "He already knows: never surprised; a slow small smile, then action.",
+  "props": [
+    "kanwa_water_pot"
+  ],
+  "variants": [
+    {
+      "label": "Finding the infant, about 45 (V02-V03)",
+      "override": {
+        "hair": {
+          "style": "jata",
+          "color": "#4A4846"
+        },
+        "beard": {
+          "style": "full",
+          "color": "#2A2624"
+        }
+      }
+    }
+  ],
+  "canon_notes": [
+    "Gone to fetch fruit, not on pilgrimage (B01 8771-8773)",
+    "Returns after Dushmanta has left; blesses him through Shakuntala (B01 8988-9019)"
+  ],
+  "sources": [
+    "Ganguli B01 8682-8688 (Kanwa of Kasyapa's race)",
+    "Ganguli B01 8900-8906 (river ablution, finds the infant)",
+    "Ganguli B01 9011-9012 (load of fruit)"
+  ]
+}

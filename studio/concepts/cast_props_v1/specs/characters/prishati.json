@@ -1,0 +1,119 @@
+{
+  "tag": "prishati",
+  "name": "Drupada's queen",
+  "title": "Queen of Panchala, 'daughter-in-law of Prishata'",
+  "stage": "Yaja's sacrifice, S2E07 sc01 (main descriptor)",
+  "passport": "studio/cast/prishati/passport.md",
+  "kind": "human",
+  "sex": "female",
+  "age": 45,
+  "height_cm": 160,
+  "build": "heavy",
+  "skin": "#9C6842",
+  "hair": {
+    "style": "bun",
+    "color": "#1E1A18"
+  },
+  "beard": {
+    "style": "none",
+    "color": "#1E1A18"
+  },
+  "headgear": {
+    "type": "none",
+    "color": "#D9A21B",
+    "accent": "#5B2C6F",
+    "crest": "none",
+    "feather": false
+  },
+  "mark": {
+    "type": "none",
+    "color": "#E6BE7A"
+  },
+  "upper": {
+    "type": "breast_band",
+    "color": "#E6BE7A",
+    "accent": "#7A3E7A"
+  },
+  "uttariya": {
+    "type": "over_head",
+    "color": "#E6BE7A",
+    "border": "#7A3E7A"
+  },
+  "lower": {
+    "type": "antariya_pleated",
+    "color": "#E6BE7A",
+    "border": "#7A3E7A",
+    "pattern": "plain"
+  },
+  "girdle": {
+    "type": "plaque_girdle",
+    "color": "#D9A21B"
+  },
+  "jewellery": {
+    "metal": "#D9A21B",
+    "collar": "none",
+    "earrings": "lotus",
+    "armlets": false,
+    "bracelets": "stacked",
+    "anklets": true,
+    "necklace": "beads",
+    "sacred_thread": false,
+    "garland": "none"
+  },
+  "feet": "bare",
+  "held": {
+    "right": null,
+    "left": null,
+    "back": null
+  },
+  "extras": [],
+  "pose": "blessing",
+  "palette": [
+    {
+      "name": "Saffron cream",
+      "hex": "#E6BE7A"
+    },
+    {
+      "name": "Orchid violet",
+      "hex": "#7A3E7A"
+    },
+    {
+      "name": "Gold",
+      "hex": "#D9A21B"
+    },
+    {
+      "name": "Amethyst",
+      "hex": "#5B2C6F"
+    },
+    {
+      "name": "Jasmine white",
+      "hex": "#F4F0E4"
+    }
+  ],
+  "callouts": [
+    "Full-figured, gracious, about forty-five",
+    "Lips faintly gold-orange from saffron",
+    "Low heavy knot wound with jasmine and pearls",
+    "Gold parting ornament, small amethyst drop",
+    "Lotus-bud gold ear drops (as Drupada's)",
+    "Saffron-cream silk, orchid-violet and gold border",
+    "Sari end over the hair at the rite",
+    "Raised hand: 'Wait for me a little'"
+  ],
+  "drift_check": "Queenly, warm, saffron-cream and orchid violet, lotus-bud gold, jasmine. Not a girl, not severe; never Draupadi's rose colour.",
+  "tell": "A raised hand to make Yaja wait; then a fierce, possessive calm holding the twins.",
+  "props": [
+    "prishati_betel_box"
+  ],
+  "variants": [],
+  "canon_notes": [
+    "'Prishati' is a file tag only; subtitles say 'Drupada's queen'",
+    "The twins rose from fire and altar; she adopts them (B01 19095-19097)",
+    "No sindoor, mangalsutra or stitched blouse"
+  ],
+  "sources": [
+    "Ganguli B01 19054-19066 (mouth filled with saffron)",
+    "B01 19094-19097 (no mother but me)",
+    "B05 22325 (eyes like lotus-petals)"
+  ]
+}

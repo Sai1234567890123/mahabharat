@@ -1,0 +1,137 @@
+{
+  "tag": "hanuman",
+  "name": "Hanuman",
+  "title": "Aged chief of the monkeys, son of Vayu",
+  "stage": "Old monkey across the path, S4E13 (main descriptor)",
+  "passport": "studio/cast/hanuman/passport.md",
+  "kind": "deity",
+  "sex": "male",
+  "age": 70,
+  "height_cm": 182,
+  "build": "heroic",
+  "skin": "#A9532A",
+  "hair": {
+    "style": "wild",
+    "color": "#D9542A"
+  },
+  "beard": {
+    "style": "short",
+    "color": "#D8D6D0"
+  },
+  "headgear": {
+    "type": "none",
+    "color": "#D8D6D0",
+    "accent": "#D8D6D0",
+    "crest": "none",
+    "feather": false
+  },
+  "mark": {
+    "type": "none",
+    "color": "#D8D6D0"
+  },
+  "upper": {
+    "type": "bare",
+    "color": "#D9A37A",
+    "accent": "#A9532A"
+  },
+  "uttariya": {
+    "type": "none",
+    "color": "#A8442A",
+    "border": "#A8442A"
+  },
+  "lower": {
+    "type": "loincloth",
+    "color": "#A8442A",
+    "border": "#A8442A",
+    "pattern": "plain"
+  },
+  "girdle": {
+    "type": "none",
+    "color": "#A8442A"
+  },
+  "jewellery": {
+    "metal": "#B5703F",
+    "collar": "none",
+    "earrings": "none",
+    "armlets": true,
+    "bracelets": "none",
+    "anklets": true,
+    "necklace": "none",
+    "sacred_thread": false,
+    "garland": "none"
+  },
+  "feet": "bare",
+  "held": {
+    "right": null,
+    "left": null,
+    "back": null
+  },
+  "extras": [
+    "monkey_face",
+    "tail"
+  ],
+  "pose": "stand",
+  "palette": [
+    {
+      "name": "Fur copper",
+      "hex": "#A9532A"
+    },
+    {
+      "name": "Chest copper-cream",
+      "hex": "#D9A37A"
+    },
+    {
+      "name": "Face red-copper",
+      "hex": "#B4462E"
+    },
+    {
+      "name": "Asoka mane",
+      "hex": "#D9542A"
+    },
+    {
+      "name": "Silver head",
+      "hex": "#D8D6D0"
+    },
+    {
+      "name": "Ochre-red cloth",
+      "hex": "#A8442A"
+    }
+  ],
+  "callouts": [
+    "Coppery-red fur, not golden-yellow",
+    "Red ears, small lips, white incisors",
+    "Head and brows moon-pale silver with age",
+    "Mane like a heap of asoka flowers",
+    "Long hairy tail, bent at the tip, raised like a banner",
+    "Huge shoulders, slender waist, short neck",
+    "Plain ochre-red loincloth; copper bands only",
+    "No crown, tilak, gold or mace"
+  ],
+  "drift_check": "Coppery-red fur, red ears, silver head, asoka-red mane, long hairy tail bent at the tip, ochre-red loincloth. No crown, tilak, gold jewellery, mace or glow.",
+  "tell": "Half-lidded amusement; opens his eyes fully only when Bhima bows.",
+  "props": [],
+  "variants": [
+    {
+      "label": "Huge form (E13-08), colossal",
+      "override": {
+        "extras": [
+          "monkey_face",
+          "tail",
+          "sun_rays"
+        ]
+      }
+    }
+  ],
+  "canon_notes": [
+    "No crown, mace or golden-yellow fur: Ganguli's Hanuman is coppery (B03 15838-15850)",
+    "Bhima lifts the tail with his hands, no mace (B03 15932-15939)",
+    "Banner promise made to Bhima here, not from Khandava (B03 16313-16316)",
+    "Model front_v1.png has crown, gold fur: do not follow"
+  ],
+  "sources": [
+    "Ganguli B03 15836-15855 (full description)",
+    "B03 15924-15939 (the tail test)",
+    "B03 16132-16151 (huge form)",
+    "B03 16294-16316 (banner promise)"
+  ]
+}

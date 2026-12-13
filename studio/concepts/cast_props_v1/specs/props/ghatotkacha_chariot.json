@@ -1,0 +1,57 @@
+{
+  "id": "ghatotkacha_chariot",
+  "name": "Ghatotkacha's eight-wheeled car",
+  "owners": [
+    "ghatotkacha"
+  ],
+  "type": "chariot",
+  "length_m": 14.0,
+  "palette": [
+    {
+      "name": "Black iron",
+      "hex": "#232124"
+    },
+    {
+      "name": "Bear-skin hangings",
+      "hex": "#3A2C22"
+    },
+    {
+      "name": "Blood-red banners",
+      "hex": "#8A1C1C"
+    },
+    {
+      "name": "Brass bells",
+      "hex": "#B5A642"
+    },
+    {
+      "name": "Patchwork steeds",
+      "hex": "#6A4A3A"
+    }
+  ],
+  "params": {
+    "body": "#232124",
+    "metal": "#B5A642",
+    "accent": "#8A1C1C",
+    "wood": "#3A2C22",
+    "cloth": "#8A1C1C",
+    "ornament": "rings",
+    "emblem": "garuda",
+    "count": 8,
+    "horses": "#6A4A3A"
+  },
+  "callouts": [
+    "Black iron car, eight wheels, bear-skin covers",
+    "A hundred tinkling bells, many blood-red banners",
+    "Standard: blood-red vulture, wings spread",
+    "Steeds the bulk of elephants, red eyes, long manes",
+    "Rakshasa driver with blazing ear-rings",
+    "Size 'of the measure of a nalwa' (design 14 m)"
+  ],
+  "canon": "'decked with a hundred tinkling bells ... blood-red banners ... covered with bear-skins ... eight wheels' (B07 23286-23291); 'black iron' (B07 20340-20352).",
+  "sources": [
+    "Ganguli B07 23286-23300",
+    "Ganguli B07 20340-20352",
+    "Ganguli B07 4059-4060, 4093-4095",
+    "PLAN-072"
+  ]
+}

@@ -1,0 +1,197 @@
+{
+  "tag": "indra",
+  "name": "Indra",
+  "title": "King of the gods (Sakra, Vasava)",
+  "stage": "Own form, S1E04 to S4E12 (main descriptor)",
+  "passport": "studio/cast/indra/passport.md",
+  "kind": "deity",
+  "sex": "male",
+  "age": 40,
+  "height_cm": 190,
+  "build": "heroic",
+  "skin": "#C49468",
+  "hair": {
+    "style": "curly_long",
+    "color": "#141210"
+  },
+  "beard": {
+    "style": "short",
+    "color": "#141210"
+  },
+  "headgear": {
+    "type": "crown_low",
+    "color": "#D9A21B",
+    "accent": "#E9E4D8",
+    "crest": "lotus",
+    "feather": false
+  },
+  "mark": {
+    "type": "none",
+    "color": "#F4F1E8"
+  },
+  "upper": {
+    "type": "bare",
+    "color": "#F4F1E8",
+    "accent": "#D9A21B"
+  },
+  "uttariya": {
+    "type": "left_shoulder",
+    "color": "#F4F1E8",
+    "border": "#D9A21B"
+  },
+  "lower": {
+    "type": "dhoti_long",
+    "color": "#F4F1E8",
+    "border": "#D9A21B",
+    "pattern": "plain"
+  },
+  "girdle": {
+    "type": "sash",
+    "color": "#D9A21B"
+  },
+  "jewellery": {
+    "metal": "#D9A21B",
+    "collar": "broad",
+    "earrings": "studs",
+    "armlets": true,
+    "bracelets": "thin",
+    "anklets": false,
+    "necklace": "none",
+    "sacred_thread": false,
+    "garland": "flowers"
+  },
+  "feet": "bare",
+  "held": {
+    "right": "indra_vajra",
+    "left": null,
+    "back": null
+  },
+  "extras": [],
+  "pose": "holds_weapon_low",
+  "palette": [
+    {
+      "name": "White silk",
+      "hex": "#F4F1E8"
+    },
+    {
+      "name": "Gold",
+      "hex": "#D9A21B"
+    },
+    {
+      "name": "Pearl",
+      "hex": "#E9E4D8"
+    },
+    {
+      "name": "Golden-brown skin",
+      "hex": "#C49468"
+    },
+    {
+      "name": "White-gold energy",
+      "hex": "#FFF6DC"
+    },
+    {
+      "name": "Pale gold rim",
+      "hex": "#F2C55C"
+    }
+  ],
+  "callouts": [
+    "Broad low gold diadem, one lotus-bud crest",
+    "Pearls and pale rubies on the crown",
+    "Round, full arms; gold armlets high up",
+    "White silk with broad gold border",
+    "Ever-fresh many-coloured garland",
+    "Vajra in the right hand",
+    "White umbrella, gold staff, held behind him (prop)",
+    "Two eyes only; no blue anywhere"
+  ],
+  "drift_check": "White dress with gold border, broad low crown with one lotus crest, round full arms, short black beard, vajra in right hand, golden-brown skin, never blue.",
+  "tell": "Smiles before he speaks; when testing, his eyes stay a beat too long; in anger he lifts the vajra arm.",
+  "props": [
+    "indra_vajra",
+    "indra_umbrella",
+    "indra_chariot",
+    "indra_vaijayanta"
+  ],
+  "variants": [
+    {
+      "label": "Ascetic disguise (S4E11)",
+      "override": {
+        "skin": "#A87A4E",
+        "build": "slim",
+        "hair": {
+          "style": "jata",
+          "color": "#2A2622"
+        },
+        "beard": {
+          "style": "short",
+          "color": "#4A4640"
+        },
+        "headgear": {
+          "type": "none",
+          "color": "#2A2622",
+          "accent": "#2A2622",
+          "crest": "none",
+          "feather": false
+        },
+        "uttariya": {
+          "type": "none",
+          "color": "#8A6A48",
+          "border": "#8A6A48"
+        },
+        "lower": {
+          "type": "bark_skirt",
+          "color": "#8A6A48",
+          "border": "#6E5236",
+          "pattern": "plain"
+        },
+        "girdle": {
+          "type": "rope",
+          "color": "#6E5236"
+        },
+        "jewellery": {
+          "metal": "#6B4A30",
+          "collar": "none",
+          "earrings": "none",
+          "armlets": false,
+          "bracelets": "none",
+          "anklets": false,
+          "necklace": "none",
+          "sacred_thread": true,
+          "garland": "none"
+        },
+        "extras": [
+          "rosary"
+        ],
+        "held": {
+          "right": null,
+          "left": null,
+          "back": null
+        },
+        "pose": "stand"
+      }
+    },
+    {
+      "label": "Khandava battle (S2E08)",
+      "override": {
+        "upper": {
+          "type": "scale_mail",
+          "color": "#D9A21B",
+          "accent": "#F4F1E8"
+        }
+      }
+    }
+  ],
+  "canon_notes": [
+    "Two eyes; 'thousand eyes' is a title only (B03 4124, 4865-4866).",
+    "He tests Arjuna himself; no Apsaras sent (B03 4105-4147).",
+    "He fights at Khandava, not a coward (B01 24420-24520).",
+    "No vajra handover on the mountain (B03 4660-4663)."
+  ],
+  "sources": [
+    "Ganguli B02 860-863 (crown, upper-arm bracelets, white robes, wreaths)",
+    "Ganguli B03 4844-4866 (white umbrella, round arms, thunderbolt marks)",
+    "Ganguli B03 4783-4785 (Airavata)",
+    "Ganguli B01 24421-24422 (vajra)",
+    "Ganguli B03 4106-4108 (ascetic disguise)"
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "id": "shalya_mace",
+  "name": "Shalya's iron mace",
+  "owners": [
+    "shalya"
+  ],
+  "type": "mace",
+  "length_m": 1.4,
+  "palette": [
+    {
+      "name": "Iron",
+      "hex": "#3E3F42"
+    },
+    {
+      "name": "Dark iron band",
+      "hex": "#55575B"
+    },
+    {
+      "name": "Leather grip",
+      "hex": "#5A4030"
+    }
+  ],
+  "params": {
+    "body": "#3E3F42",
+    "metal": "#55575B",
+    "accent": "#5A4030",
+    "ornament": "band"
+  },
+  "callouts": [
+    "'Made wholly of iron'",
+    "Plain round head, no gold (design)",
+    "Used against Bhima in the Shalya Parva duel"
+  ],
+  "canon": "'Quickly took up his mace made wholly of iron and stood immovable as a bull' (B09 1429-1430).",
+  "sources": [
+    "Ganguli B09 1419-1430"
+  ]
+}

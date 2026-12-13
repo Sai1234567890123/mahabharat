@@ -1,0 +1,160 @@
+{
+  "tag": "adhiratha",
+  "name": "Adhiratha",
+  "title": "Suta charioteer, Karna's foster father",
+  "stage": "At the river, S1E04 sc05 (main descriptor, about 35)",
+  "kind": "human",
+  "sex": "male",
+  "age": 35,
+  "height_cm": 172,
+  "build": "athletic",
+  "skin": "#8A5634",
+  "hair": {
+    "style": "short",
+    "color": "#151314"
+  },
+  "beard": {
+    "style": "short",
+    "color": "#151314"
+  },
+  "headgear": {
+    "type": "turban",
+    "color": "#4E5D86",
+    "accent": "#4E5D86",
+    "crest": "none",
+    "feather": false
+  },
+  "upper": {
+    "type": "bare",
+    "color": "#E6DCC8",
+    "accent": "#6B4A2E"
+  },
+  "uttariya": {
+    "type": "left_shoulder",
+    "color": "#E6DCC8",
+    "border": "#E6DCC8"
+  },
+  "lower": {
+    "type": "dhoti_short",
+    "color": "#E6DCC8",
+    "border": "#E6DCC8",
+    "pattern": "plain"
+  },
+  "girdle": {
+    "type": "sash",
+    "color": "#6B4A2E"
+  },
+  "jewellery": {
+    "metal": "#A65A2E",
+    "collar": "none",
+    "earrings": "hoops",
+    "armlets": false,
+    "bracelets": "wide",
+    "anklets": false,
+    "necklace": "none",
+    "sacred_thread": false,
+    "garland": "none"
+  },
+  "feet": "bare",
+  "held": {
+    "right": null,
+    "left": null,
+    "back": null
+  },
+  "pose": "stand",
+  "palette": [
+    {
+      "name": "Undyed cotton",
+      "hex": "#E6DCC8"
+    },
+    {
+      "name": "Faded indigo",
+      "hex": "#4E5D86"
+    },
+    {
+      "name": "Leather",
+      "hex": "#6B4A2E"
+    },
+    {
+      "name": "Copper",
+      "hex": "#A65A2E"
+    },
+    {
+      "name": "Sun-dark skin",
+      "hex": "#8A5634"
+    }
+  ],
+  "callouts": [
+    "Plain wound turban, faded indigo: his one colour",
+    "Undyed knee-length cotton dhoti tied for work",
+    "Broad leather charioteer's belt, strap end at hip",
+    "Leather wrist guards (bracers in drawing)",
+    "Small copper ear rings; no gold, no saffron",
+    "Short full black beard, deep smile lines",
+    "Bare feet; thick forearms, calloused hands",
+    "Indigo shared with Radha's border: one household"
+  ],
+  "drift_check": "Indigo turban, undyed cotton, no gold. A working man, kind and proud, never comic or servile.",
+  "tell": "Shows joy with his whole body: wide eyes, open hands; before the great he shrinks and covers himself.",
+  "props": [
+    "adhiratha_staff"
+  ],
+  "variants": [
+    {
+      "label": "Old, at the tournament (S1E05)",
+      "override": {
+        "age": 60,
+        "build": "elder_frail",
+        "hair": {
+          "style": "short",
+          "color": "#E8E4DA"
+        },
+        "beard": {
+          "style": "short",
+          "color": "#E8E4DA"
+        },
+        "uttariya": {
+          "type": "both_shoulders",
+          "color": "#E6DCC8",
+          "border": "#E6DCC8"
+        },
+        "girdle": {
+          "type": "none",
+          "color": "#E6DCC8"
+        },
+        "jewellery": {
+          "metal": "#A65A2E",
+          "collar": "none",
+          "earrings": "hoops",
+          "armlets": false,
+          "bracelets": "none",
+          "anklets": false,
+          "necklace": "none",
+          "sacred_thread": false,
+          "garland": "none"
+        },
+        "held": {
+          "right": "adhiratha_staff",
+          "left": null,
+          "back": null
+        },
+        "pose": "staff"
+      }
+    }
+  ],
+  "canon_notes": [
+    "Finding is on the Ganga at Champa, not the Yamuna or Hastinapura (B03 32364-32368)",
+    "Radha sees the box; Adhiratha opens it with instruments (B03 32385-32392)",
+    "Tournament: covered feet and embrace, no forbidding speeches (B01 16259-16264)"
+  ],
+  "sources": [
+    "Ganguli B03 32379-32401 (the box, the infant)",
+    "Ganguli B01 16252-16263 (sheet, staff, covered feet)"
+  ],
+  "passport": "studio/cast/adhiratha/passport.md",
+  "extras": [],
+  "mark": {
+    "type": "none",
+    "color": "#F2EFE6"
+  }
+}

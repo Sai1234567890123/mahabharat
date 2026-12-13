@@ -1,0 +1,40 @@
+{
+  "id": "indra_umbrella",
+  "name": "Indra's white umbrella",
+  "owners": [
+    "indra"
+  ],
+  "type": "umbrella",
+  "length_m": 2.4,
+  "palette": [
+    {
+      "name": "White",
+      "hex": "#F4F1E8"
+    },
+    {
+      "name": "Gold staff",
+      "hex": "#D9A21B"
+    },
+    {
+      "name": "Pearl",
+      "hex": "#E9E4D8"
+    }
+  ],
+  "params": {
+    "body": "#F4F1E8",
+    "cloth": "#F4F1E8",
+    "metal": "#D9A21B",
+    "accent": "#E9E4D8",
+    "ornament": "gems"
+  },
+  "callouts": [
+    "White canopy on a golden staff",
+    "Pearl fringe (design)",
+    "'Like the moon amid fleecy clouds'"
+  ],
+  "canon": "'A beautiful white umbrella furnished with a golden staff was held over the chief of the celestials' (B03 4844-4845).",
+  "sources": [
+    "Ganguli B03 4844-4845",
+    "Ganguli B03 4578-4579"
+  ]
+}

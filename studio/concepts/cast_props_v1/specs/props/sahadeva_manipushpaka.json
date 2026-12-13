@@ -1,0 +1,39 @@
+{
+  "id": "sahadeva_manipushpaka",
+  "name": "Manipushpaka (Sahadeva's conch)",
+  "owners": [
+    "sahadeva"
+  ],
+  "type": "conch",
+  "length_m": 0.3,
+  "palette": [
+    {
+      "name": "Shell white",
+      "hex": "#F1ECE0"
+    },
+    {
+      "name": "Silver flower bosses",
+      "hex": "#C8CCD2"
+    },
+    {
+      "name": "Shell pink lip",
+      "hex": "#E8C8B8"
+    }
+  ],
+  "params": {
+    "body": "#F1ECE0",
+    "metal": "#C8CCD2",
+    "accent": "#E8C8B8",
+    "ornament": "band"
+  },
+  "callouts": [
+    "White conch",
+    "Band of small silver flower bosses (design)",
+    "'Jewel-flower': name read into the band"
+  ],
+  "canon": "Sahadeva blew Manipushpaka at the opening of the battle (B06 3484-3485).",
+  "sources": [
+    "Ganguli B06 3484-3485",
+    "Ganguli B06 7431-7432"
+  ]
+}

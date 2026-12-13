@@ -1,0 +1,46 @@
+{
+  "id": "shikhandi_chariot",
+  "name": "Shikhandi's car with Tumburu's steeds",
+  "owners": [
+    "shikhandi"
+  ],
+  "type": "chariot",
+  "length_m": 3.2,
+  "palette": [
+    {
+      "name": "Clay-pink steeds",
+      "hex": "#D8B49C"
+    },
+    {
+      "name": "Darker points",
+      "hex": "#8A6A58"
+    },
+    {
+      "name": "Buff body",
+      "hex": "#C8A47E"
+    },
+    {
+      "name": "Violet",
+      "hex": "#7A3E7A"
+    }
+  ],
+  "params": {
+    "body": "#C8A47E",
+    "wood": "#6B4A30",
+    "metal": "#D9A21B",
+    "accent": "#7A3E7A",
+    "horses": "#D8B49C",
+    "count": 4,
+    "ornament": "band"
+  },
+  "callouts": [
+    "Steeds 'of the hue of unbaked earthen pots'",
+    "Gift of the Gandharva Tumburu",
+    "Pale buff-pink with darker points",
+    "No saddle, no stirrups"
+  ],
+  "canon": "'Excellent steeds, the gift of Tumvuru, of the hue of unbaked earthen pots, bore Sikhandin' (B07 3957-3958).",
+  "sources": [
+    "Ganguli B07 3957-3958"
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "id": "jarasandha_gada",
+  "name": "Jarasandha's mace",
+  "owners": [
+    "jarasandha"
+  ],
+  "type": "mace",
+  "length_m": 1.7,
+  "palette": [
+    {
+      "name": "Dark iron",
+      "hex": "#34302C"
+    },
+    {
+      "name": "Verdigris bronze bands",
+      "hex": "#5E8C74"
+    },
+    {
+      "name": "Umber leather grip",
+      "hex": "#6B4A30"
+    }
+  ],
+  "params": {
+    "body": "#34302C",
+    "metal": "#5E8C74",
+    "accent": "#6B4A30",
+    "ornament": "rings"
+  },
+  "callouts": [
+    "Pear-shaped head of dark iron",
+    "Girdled by three verdigris bronze bands",
+    "Longer shaft than Duryodhana's",
+    "Reads apart from Bhima's 8-sided head",
+    "No spikes: Indian gada, head on a shaft"
+  ],
+  "canon": "Whirled ninety-nine times and hurled from Girivraja to Gadavasan (B02 2124-2131); baffled by Balarama's Sthunakarna (B07 24185-24193).",
+  "sources": [
+    "Ganguli B02 2124-2131",
+    "Ganguli B07 24185-24193"
+  ]
+}

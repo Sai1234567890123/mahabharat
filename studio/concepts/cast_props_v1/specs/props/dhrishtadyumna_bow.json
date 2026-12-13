@@ -1,0 +1,39 @@
+{
+  "id": "dhrishtadyumna_bow",
+  "name": "Dhrishtadyumna's bow",
+  "owners": [
+    "dhrishtadyumna"
+  ],
+  "type": "bow",
+  "length_m": 1.7,
+  "palette": [
+    {
+      "name": "Dark horn-wood",
+      "hex": "#4A3424"
+    },
+    {
+      "name": "Gold tips",
+      "hex": "#D9A21B"
+    },
+    {
+      "name": "Grey fletching",
+      "hex": "#8E959C"
+    }
+  ],
+  "params": {
+    "body": "#4A3424",
+    "wood": "#4A3424",
+    "metal": "#D9A21B",
+    "accent": "#8E959C",
+    "ornament": "band"
+  },
+  "callouts": [
+    "Tall double-curved wood-and-horn bow, gold tips",
+    "Grey-fletched arrows in a back quiver",
+    "Worn across the back over the scales"
+  ],
+  "canon": "Born 'bearing a bow and arrows' (B01 19069-19070); look is design.",
+  "sources": [
+    "Ganguli B01 19069-19070"
+  ]
+}

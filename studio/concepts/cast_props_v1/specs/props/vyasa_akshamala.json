@@ -1,0 +1,34 @@
+{
+  "id": "vyasa_akshamala",
+  "name": "Vyasa's akshamala",
+  "owners": [
+    "vyasa"
+  ],
+  "type": "rosary",
+  "length_m": 0.6,
+  "palette": [
+    {
+      "name": "Rudraksha",
+      "hex": "#5A3424"
+    },
+    {
+      "name": "Cotton cord",
+      "hex": "#D8CDB4"
+    }
+  ],
+  "params": {
+    "body": "#5A3424",
+    "accent": "#D8CDB4",
+    "ornament": "none",
+    "count": 108
+  },
+  "callouts": [
+    "Rudraksha beads on a cotton cord",
+    "Worn at the neck; shorter strands at the wrists",
+    "No gold"
+  ],
+  "canon": "Design; the passport lists the akshamala of rudraksha (not in Ganguli).",
+  "sources": [
+    "studio/cast/vyasa/passport.md"
+  ]
+}

@@ -1,0 +1,180 @@
+{
+  "tag": "bhishma",
+  "name": "Bhishma",
+  "title": "Kuru grandsire",
+  "stage": "Grandsire, S1E05 to S5E16 (main descriptor)",
+  "kind": "human",
+  "sex": "male",
+  "age": 78,
+  "height_cm": 192,
+  "build": "heroic",
+  "skin": "#9A6440",
+  "hair": {
+    "style": "shoulder",
+    "color": "#EDEBE4"
+  },
+  "beard": {
+    "style": "long",
+    "color": "#EDEBE4"
+  },
+  "headgear": {
+    "type": "turban",
+    "color": "#F2EFE6",
+    "accent": "#D9A21B",
+    "crest": "palm",
+    "feather": false
+  },
+  "mark": {
+    "type": "vertical_line",
+    "color": "#F2EFE6"
+  },
+  "upper": {
+    "type": "bare",
+    "color": "#F2EFE6",
+    "accent": "#D9A21B"
+  },
+  "uttariya": {
+    "type": "left_shoulder",
+    "color": "#F2EFE6",
+    "border": "#F2EFE6"
+  },
+  "lower": {
+    "type": "dhoti_long",
+    "color": "#F2EFE6",
+    "border": "#D9A21B",
+    "pattern": "plain"
+  },
+  "girdle": {
+    "type": "none",
+    "color": "#F2EFE6"
+  },
+  "jewellery": {
+    "metal": "#D9A21B",
+    "collar": "broad",
+    "earrings": "studs",
+    "armlets": true,
+    "bracelets": "none",
+    "anklets": false,
+    "necklace": "none",
+    "sacred_thread": false,
+    "garland": "none"
+  },
+  "feet": "bare",
+  "held": {
+    "right": null,
+    "left": null,
+    "back": null
+  },
+  "pose": "hands_folded",
+  "palette": [
+    {
+      "name": "White",
+      "hex": "#F2EFE6"
+    },
+    {
+      "name": "Silver",
+      "hex": "#C9CDD2"
+    },
+    {
+      "name": "Gold",
+      "hex": "#D9A21B"
+    },
+    {
+      "name": "Weathered skin",
+      "hex": "#9A6440"
+    },
+    {
+      "name": "White beard",
+      "hex": "#EDEBE4"
+    }
+  ],
+  "callouts": [
+    "White turban, gold palmyra crest (never a gold crown)",
+    "Narrow gold diadem band under the turban",
+    "Long white beard combed to mid-chest",
+    "Thin vertical white sandal mark",
+    "Broad gold collar; silver armlets edged gold",
+    "White dhoti, narrow gold border; barefoot in hall",
+    "Tallest vertical in any Kuru group (192 cm)",
+    "No blue, saffron or black anywhere"
+  ],
+  "drift_check": "White turban with gold palm crest (not a crown), white beard to mid-chest, white dhoti, bare feet or sandals.",
+  "tell": "Stands absolutely still, hands folded, while others argue; lifts his chin and speaks once.",
+  "props": [
+    "bhishma_white_bow",
+    "bhishma_palmyra_standard",
+    "bhishma_silver_chariot",
+    "bhishma_conch"
+  ],
+  "variants": [
+    {
+      "label": "Regent, about 40 (S1E03-04)",
+      "override": {
+        "age": 40,
+        "hair": {
+          "style": "shoulder",
+          "color": "#1C1A18"
+        },
+        "beard": {
+          "style": "short",
+          "color": "#2A2724"
+        },
+        "held": {
+          "right": null,
+          "left": "bhishma_white_bow",
+          "back": null
+        },
+        "pose": "holds_weapon_low"
+      }
+    },
+    {
+      "label": "Kurukshetra (S5E17-18)",
+      "override": {
+        "upper": {
+          "type": "scale_mail",
+          "color": "#E8E6E0",
+          "accent": "#D9A21B"
+        },
+        "girdle": {
+          "type": "gold_belt",
+          "color": "#D9A21B"
+        },
+        "feet": "sandals",
+        "jewellery": {
+          "metal": "#C9CDD2",
+          "collar": "broad",
+          "earrings": "studs",
+          "armlets": true,
+          "bracelets": "wide",
+          "anklets": false,
+          "necklace": "none",
+          "sacred_thread": false,
+          "garland": "none"
+        },
+        "held": {
+          "right": null,
+          "left": "bhishma_white_bow",
+          "back": null
+        },
+        "extras": [
+          "quiver"
+        ],
+        "pose": "holds_weapon_low"
+      }
+    }
+  ],
+  "canon_notes": [
+    "Vow is only throne and celibacy; never 'bound to the throne' (B01 12395-12398)",
+    "Vow spoken in the fisher chief's court, not on the river bank",
+    "Bed of arrows bloodless: shafts under him, never wounds",
+    "Model front_v1 wrong: gold crown and slippers; use turban, bare feet or sandals"
+  ],
+  "sources": [
+    "Ganguli B06 2687-2691 (white head-gear, umbrella, mail, palmyra, silver car)",
+    "Ganguli B06 3061-3064 (bow and sword, white steeds)",
+    "Ganguli B06 11457 (white bow)",
+    "Ganguli B01 12395-12406 (the vow)"
+  ],
+  "passport": "studio/cast/bhishma/passport.md",
+  "extras": []
+}

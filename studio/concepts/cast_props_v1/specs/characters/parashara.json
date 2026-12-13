@@ -1,0 +1,118 @@
+{
+  "tag": "parashara",
+  "name": "Parashara",
+  "title": "Rishi, father of Vyasa",
+  "stage": "The ferry crossing, S1E03 sc10 E03-10-02 (main descriptor)",
+  "passport": "studio/cast/parashara/passport.md",
+  "kind": "sage",
+  "sex": "male",
+  "age": 40,
+  "height_cm": 174,
+  "build": "slim",
+  "skin": "#5A3C2A",
+  "hair": {
+    "style": "jata",
+    "color": "#8A4B2A"
+  },
+  "beard": {
+    "style": "short",
+    "color": "#2A1E18"
+  },
+  "headgear": {
+    "type": "none",
+    "color": "#8A4B2A",
+    "accent": "#8A4B2A",
+    "crest": "none",
+    "feather": false
+  },
+  "mark": {
+    "type": "tripundra",
+    "color": "#E6E2DA"
+  },
+  "upper": {
+    "type": "deerskin",
+    "color": "#A86E3A",
+    "accent": "#E9DCC0"
+  },
+  "uttariya": {
+    "type": "none",
+    "color": "#A86E3A",
+    "border": "#E9DCC0"
+  },
+  "lower": {
+    "type": "dhoti_short",
+    "color": "#D9CFB8",
+    "border": "#C8BCA2",
+    "pattern": "plain"
+  },
+  "girdle": {
+    "type": "rope",
+    "color": "#9A8A5A"
+  },
+  "jewellery": {
+    "metal": "#8A4B2A",
+    "collar": "none",
+    "earrings": "none",
+    "armlets": false,
+    "bracelets": "none",
+    "anklets": false,
+    "necklace": "beads",
+    "sacred_thread": true,
+    "garland": "none"
+  },
+  "feet": "bare",
+  "held": {
+    "right": null,
+    "left": "parashara_water_pot",
+    "back": null
+  },
+  "extras": [],
+  "pose": "stand",
+  "palette": [
+    {
+      "name": "Copper hair",
+      "hex": "#8A4B2A"
+    },
+    {
+      "name": "Spotted deerskin",
+      "hex": "#A86E3A"
+    },
+    {
+      "name": "Cream spots",
+      "hex": "#E9DCC0"
+    },
+    {
+      "name": "River fog",
+      "hex": "#DCE3E6"
+    },
+    {
+      "name": "Skin dark brown",
+      "hex": "#5A3C2A"
+    }
+  ],
+  "callouts": [
+    "Lean hard man of about forty",
+    "Copper matted locks in a high bundle (like Vyasa)",
+    "Short dark beard; intense eyes",
+    "Three ash lines on the forehead",
+    "Spotted deerskin, left shoulder, tied at waist",
+    "Coarse undyed cotton antariya",
+    "White sacred thread, plain bead cord",
+    "Seated upright in the bow of a plank boat"
+  ],
+  "drift_check": "Copper locks, spotted deerskin, lean forty-year-old in the bow of the boat. No contact, no lingering on Satyavati, no white-bearded old man.",
+  "tell": "Seated upright and still; looks at the far bank, not at the girl, until the fog comes.",
+  "props": [
+    "parashara_water_pot"
+  ],
+  "variants": [],
+  "canon_notes": [
+    "No seduction scene: a dialogue, her conditions and a fog (B01 7478-7518)",
+    "Copper hair borrowed from Vyasa's canon look (design)",
+    "Passport rudraksha drawn as plain beads (research rule 11: Shaiva only)"
+  ],
+  "sources": [
+    "Ganguli B01 7478-7518 (the ferry, the fog)",
+    "Ganguli B01 20384-20390 (like a fourth fire)"
+  ]
+}

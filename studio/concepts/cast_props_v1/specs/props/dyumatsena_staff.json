@@ -1,0 +1,35 @@
+{
+  "id": "dyumatsena_staff",
+  "name": "Dyumatsena's staff",
+  "owners": [
+    "dyumatsena"
+  ],
+  "type": "staff",
+  "length_m": 1.7,
+  "palette": [
+    {
+      "name": "Smooth worn wood",
+      "hex": "#8A6A48"
+    },
+    {
+      "name": "Kusa cord",
+      "hex": "#C9B46A"
+    }
+  ],
+  "params": {
+    "body": "#8A6A48",
+    "wood": "#8A6A48",
+    "accent": "#C9B46A",
+    "ornament": "none"
+  },
+  "callouts": [
+    "Plain smooth forest wood, no carving",
+    "Worn pale where the hand rests",
+    "Kusa twist near the grip (design)"
+  ],
+  "canon": "Design: Ganguli gives the kusa seat and his blindness; Satyavan is 'the crutch of these blind ones' (B03 31477).",
+  "sources": [
+    "Ganguli B03 31066-31068",
+    "Ganguli B03 31477"
+  ]
+}

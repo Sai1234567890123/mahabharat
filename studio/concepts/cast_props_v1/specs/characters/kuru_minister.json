@@ -1,0 +1,109 @@
+{
+  "tag": "kuru_minister",
+  "name": "The old minister",
+  "title": "Shantanu's minister (unnamed in Ganguli)",
+  "stage": "E02-13-05, one shot (main descriptor)",
+  "passport": "studio/cast/kuru_minister/passport.md",
+  "kind": "human",
+  "sex": "male",
+  "age": 70,
+  "height_cm": 166,
+  "build": "elder_frail",
+  "skin": "#8E5E3E",
+  "hair": {
+    "style": "bun",
+    "color": "#E8E4DA"
+  },
+  "beard": {
+    "style": "short",
+    "color": "#ECE8E0"
+  },
+  "headgear": {
+    "type": "none",
+    "color": "#E8DFC9",
+    "accent": "#D9A21B",
+    "crest": "none",
+    "feather": false
+  },
+  "mark": {
+    "type": "vertical_line",
+    "color": "#EDE3CF"
+  },
+  "upper": {
+    "type": "bare",
+    "color": "#E8DFC9",
+    "accent": "#5B2A4E"
+  },
+  "uttariya": {
+    "type": "both_shoulders",
+    "color": "#E8DFC9",
+    "border": "#5B2A4E"
+  },
+  "lower": {
+    "type": "dhoti_long",
+    "color": "#8C9280",
+    "border": "#8C9280",
+    "pattern": "plain"
+  },
+  "girdle": {
+    "type": "none",
+    "color": "#8C9280"
+  },
+  "jewellery": {
+    "metal": "#D9A21B",
+    "collar": "none",
+    "earrings": "studs",
+    "armlets": false,
+    "bracelets": "none",
+    "anklets": false,
+    "necklace": "none",
+    "sacred_thread": false,
+    "garland": "none"
+  },
+  "feet": "bare",
+  "held": {
+    "right": null,
+    "left": null,
+    "back": null
+  },
+  "extras": [],
+  "pose": "hands_folded",
+  "palette": [
+    {
+      "name": "Parchment",
+      "hex": "#E8DFC9"
+    },
+    {
+      "name": "Sage grey",
+      "hex": "#8C9280"
+    },
+    {
+      "name": "Plum border",
+      "hex": "#5B2A4E"
+    },
+    {
+      "name": "Gold",
+      "hex": "#D9A21B"
+    }
+  ],
+  "callouts": [
+    "Thin, slightly stooped, about seventy",
+    "Short white beard; thin white hair in a back knot",
+    "White sandal-paste vertical line",
+    "Parchment uttariya over both shoulders, plum border",
+    "Sage-grey dhoti",
+    "Single gold ring of office, right hand",
+    "Plum border = Shantanu's house colour"
+  ],
+  "drift_check": "Old, thin, stooped; parchment and sage grey with a thin plum border; gold ring and studs only. Not Vidura's or Sanjaya's face.",
+  "tell": "Speaks low and glances at the king's door.",
+  "props": [],
+  "variants": [],
+  "canon_notes": [
+    "Unnamed in Ganguli: credit as 'the old minister'",
+    "Not Vidura and not Sanjaya (neither yet born)"
+  ],
+  "sources": [
+    "Ganguli B01 12340-12344"
+  ]
+}

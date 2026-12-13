@@ -1,0 +1,35 @@
+{
+  "id": "nakula_sughosha_conch",
+  "name": "Sughosha, Nakula's conch",
+  "owners": [
+    "nakula"
+  ],
+  "type": "conch",
+  "length_m": 0.3,
+  "palette": [
+    {
+      "name": "White shell",
+      "hex": "#F3EEE6"
+    },
+    {
+      "name": "Celadon cord",
+      "hex": "#A9CDB0"
+    }
+  ],
+  "params": {
+    "body": "#F3EEE6",
+    "accent": "#A9CDB0",
+    "metal": "#D9A21B",
+    "ornament": "band"
+  },
+  "callouts": [
+    "Slim white conch",
+    "Celadon cord (design)",
+    "Ganguli spelling Sughosa"
+  ],
+  "canon": "'Nakula and Sahadeva blew their conchs called Sughosa and Manipushpaka' (B06 3484-3485).",
+  "sources": [
+    "Ganguli B06 3484-3485",
+    "Ganguli B06 7431-7432"
+  ]
+}

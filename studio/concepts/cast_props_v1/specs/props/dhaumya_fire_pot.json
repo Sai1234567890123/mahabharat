@@ -1,0 +1,37 @@
+{
+  "id": "dhaumya_fire_pot",
+  "name": "Dhaumya's sacred-fire pot",
+  "owners": [
+    "dhaumya"
+  ],
+  "type": "pot",
+  "length_m": 0.3,
+  "palette": [
+    {
+      "name": "Clay",
+      "hex": "#9A5A3A"
+    },
+    {
+      "name": "Ember",
+      "hex": "#E8862A"
+    },
+    {
+      "name": "Ash",
+      "hex": "#BEBAB2"
+    }
+  ],
+  "params": {
+    "body": "#9A5A3A",
+    "accent": "#E8862A",
+    "ornament": "band"
+  },
+  "callouts": [
+    "Clay pot carrying the household sacred fire",
+    "Plain incised band, no metal",
+    "Carried on the road into exile"
+  ],
+  "canon": "He carries the Pandavas' sacred fires (B04 269-400; design for S4).",
+  "sources": [
+    "Ganguli B04 269-400"
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "id": "bhima_sword",
+  "name": "Bhima's sword",
+  "owners": [
+    "bhima"
+  ],
+  "type": "sword",
+  "length_m": 1.0,
+  "palette": [
+    {
+      "name": "Steel",
+      "hex": "#8A8C90"
+    },
+    {
+      "name": "Tiger-pattern leather",
+      "hex": "#C27A2C"
+    },
+    {
+      "name": "Black stripes",
+      "hex": "#2A2420"
+    }
+  ],
+  "params": {
+    "metal": "#8A8C90",
+    "cloth": "#C27A2C",
+    "accent": "#2A2420",
+    "ornament": "none"
+  },
+  "callouts": [
+    "Long blade",
+    "Sheath of tiger-skin: painted leather pattern only",
+    "Never a real pelt"
+  ],
+  "canon": "'Cased in a sheath of tiger-skin, of long blade' (B04 3702-3704).",
+  "sources": [
+    "Ganguli B04 3702-3704"
+  ]
+}

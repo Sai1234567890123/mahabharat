@@ -1,0 +1,38 @@
+{
+  "id": "sudeshna_wine_jar",
+  "name": "Sudeshna's gold wine jar",
+  "owners": [
+    "sudeshna"
+  ],
+  "type": "vessel",
+  "length_m": 0.32,
+  "palette": [
+    {
+      "name": "Gold",
+      "hex": "#D9A21B"
+    },
+    {
+      "name": "Amethyst studs",
+      "hex": "#5E3A8A"
+    },
+    {
+      "name": "Honey-flower wine",
+      "hex": "#B5612A"
+    }
+  ],
+  "params": {
+    "body": "#D9A21B",
+    "metal": "#D9A21B",
+    "accent": "#5E3A8A",
+    "ornament": "gems"
+  },
+  "callouts": [
+    "Gold jar with a lid (design shape)",
+    "Small amethyst studs, the queen's colour",
+    "Handed to Sairindhri for Kichaka's house"
+  ],
+  "canon": "She sends Sairindhri to Kichaka's house for 'wine prepared from the honey flower' (B04 1316-1317, 1328-1347).",
+  "sources": [
+    "Ganguli B04 1311-1347, 1374"
+  ]
+}

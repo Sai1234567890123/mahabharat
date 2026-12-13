@@ -1,0 +1,124 @@
+{
+  "tag": "narada",
+  "name": "Narada",
+  "title": "Celestial wandering Rishi",
+  "stage": "All appearances, S2E08 onward (one look)",
+  "passport": "studio/cast/narada/passport.md",
+  "kind": "sage",
+  "sex": "male",
+  "age": 40,
+  "height_cm": 172,
+  "build": "slim",
+  "skin": "#94603F",
+  "hair": {
+    "style": "jata",
+    "color": "#ECE8E0"
+  },
+  "beard": {
+    "style": "short",
+    "color": "#ECE8E0"
+  },
+  "headgear": {
+    "type": "none",
+    "color": "#E8C25A",
+    "accent": "#E8C25A",
+    "crest": "none",
+    "feather": false
+  },
+  "mark": {
+    "type": "none",
+    "color": "#E8C25A"
+  },
+  "upper": {
+    "type": "bare",
+    "color": "#94603F",
+    "accent": "#E8C25A"
+  },
+  "uttariya": {
+    "type": "left_shoulder",
+    "color": "#E8C25A",
+    "border": "#E8C25A"
+  },
+  "lower": {
+    "type": "dhoti_long",
+    "color": "#9C7A56",
+    "border": "#9C7A56",
+    "pattern": "plain"
+  },
+  "girdle": {
+    "type": "none",
+    "color": "#9C7A56"
+  },
+  "jewellery": {
+    "metal": "#E8C25A",
+    "collar": "none",
+    "earrings": "studs",
+    "armlets": false,
+    "bracelets": "none",
+    "anklets": false,
+    "necklace": "none",
+    "sacred_thread": true,
+    "garland": "none"
+  },
+  "feet": "bare",
+  "held": {
+    "right": "narada_vina",
+    "left": "narada_gold_staff",
+    "back": null
+  },
+  "extras": [
+    "water_pot"
+  ],
+  "pose": "staff",
+  "palette": [
+    {
+      "name": "Bark tan",
+      "hex": "#9C7A56"
+    },
+    {
+      "name": "Ray gold",
+      "hex": "#E8C25A"
+    },
+    {
+      "name": "Tortoise-shell",
+      "hex": "#6B4423"
+    },
+    {
+      "name": "White hair",
+      "hex": "#ECE8E0"
+    },
+    {
+      "name": "Warm brown skin",
+      "hex": "#94603F"
+    }
+  ],
+  "callouts": [
+    "White matted locks, loosely high; young face",
+    "Short neat white beard (never long)",
+    "Tortoise-shell vina neck above right shoulder",
+    "Slim plain gold staff in left hand",
+    "Small gold water pot on a cord at hip",
+    "One narrow pale-gold sash: 'golden rays'",
+    "Bark-tan cotton antariya to the shin",
+    "No crown, no chant, no two-gourd veena"
+  ],
+  "drift_check": "White matted locks loosely high, young unlined face, vina neck above the shoulder, gold staff, bark-tan cloth with one pale-gold sash.",
+  "tell": "Arrives already smiling as if he knows the ending; when he warns, the smile stays and the eyes go grave.",
+  "props": [
+    "narada_vina",
+    "narada_gold_staff",
+    "narada_kamandalu"
+  ],
+  "variants": [],
+  "canon_notes": [
+    "No 'Narayana, Narayana' chant",
+    "Tortoise-shell vina, not the fretted two-gourd veena",
+    "Grave provoker of quarrels, never a clown",
+    "'Attired in golden rays' = rim light and sash, no skin glow"
+  ],
+  "sources": [
+    "Ganguli B09 7284-7290 (matted locks, golden rays, gold staff and pot, tortoise-shell vina)",
+    "Ganguli B02 413-446",
+    "Ganguli B01 22655-22680"
+  ]
+}

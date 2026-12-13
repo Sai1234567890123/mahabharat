@@ -1,0 +1,38 @@
+{
+  "name": "Draupadi's earthen water pot (exile)",
+  "owners": [
+    "draupadi"
+  ],
+  "type": "pot",
+  "length_m": 0.32,
+  "palette": [
+    {
+      "name": "Terracotta",
+      "hex": "#A8623B"
+    },
+    {
+      "name": "Fired dark",
+      "hex": "#6B3A22"
+    },
+    {
+      "name": "Ochre band",
+      "hex": "#C8914E"
+    }
+  ],
+  "params": {
+    "body": "#A8623B",
+    "metal": "#6B3A22",
+    "accent": "#C8914E",
+    "ornament": "band"
+  },
+  "callouts": [
+    "Plain round earthen pot, narrow neck",
+    "Carried on the hip in exile",
+    "Design detail from passport exile variant"
+  ],
+  "canon": "Exile prop from the passport (design); exile garments of bark and deer-skin per B03 25846-25848.",
+  "sources": [
+    "Ganguli B03-vana 25846-25848 (context)"
+  ],
+  "id": "draupadi_water_pot"
+}

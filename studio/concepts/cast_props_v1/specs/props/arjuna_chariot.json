@@ -1,0 +1,58 @@
+{
+  "id": "arjuna_chariot",
+  "name": "Arjuna's ape-bannered war chariot",
+  "owners": [
+    "arjuna",
+    "krishna"
+  ],
+  "type": "chariot",
+  "length_m": 7.8,
+  "palette": [
+    {
+      "name": "Car gold",
+      "hex": "#D4A42A"
+    },
+    {
+      "name": "Black lacquer",
+      "hex": "#1A120C"
+    },
+    {
+      "name": "Green flag",
+      "hex": "#1D5A35"
+    },
+    {
+      "name": "White umbrella",
+      "hex": "#F2EFE6"
+    },
+    {
+      "name": "White steeds",
+      "hex": "#F4F2EE"
+    }
+  ],
+  "params": {
+    "body": "#D4A42A",
+    "metal": "#D4A42A",
+    "accent": "#1A120C",
+    "wood": "#6A4428",
+    "cloth": "#1D5A35",
+    "ornament": "ape",
+    "emblem": "ape",
+    "count": 4,
+    "horses": "#F4F2EE"
+  },
+  "callouts": [
+    "Four wheels, lion-flanked driver's box (KRK_ArjunaRatha)",
+    "Raised archer's seat, white royal umbrella",
+    "Golden flagstaff, green flag with a gold ape",
+    "Four milk-white steeds, golden harness",
+    "7.8 m long, 3.3 m wide, 6.2 m tall with flag",
+    "Ape with a lion-like face and tail; never labelled Hanuman"
+  ],
+  "canon": "Varuna's car made by Viswakarman: flagstaff of golden colour with a fierce celestial ape; steeds white as silver clouds, golden harness (B01 24221-24240).",
+  "sources": [
+    "Ganguli B01 24221-24240",
+    "Ganguli B04 3671-3672 (Swetavahana)",
+    "world/kurukshetra/game_props/README.md (KRK_ArjunaRatha)",
+    "Bhagavad Gita 1.20"
+  ]
+}

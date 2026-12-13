@@ -1,0 +1,42 @@
+{
+  "id": "subhadra_flower_basket",
+  "name": "Subhadra's festival flower basket",
+  "owners": [
+    "subhadra"
+  ],
+  "type": "vessel",
+  "length_m": 0.35,
+  "palette": [
+    {
+      "name": "Woven cane",
+      "hex": "#B08A52"
+    },
+    {
+      "name": "Jasmine white",
+      "hex": "#F4F1E6"
+    },
+    {
+      "name": "Marigold",
+      "hex": "#E39A2A"
+    },
+    {
+      "name": "Gold rim",
+      "hex": "#D9A21B"
+    }
+  ],
+  "params": {
+    "body": "#B08A52",
+    "metal": "#D9A21B",
+    "accent": "#F4F1E6",
+    "ornament": "lotus"
+  },
+  "callouts": [
+    "Shallow woven basket of festival flowers",
+    "Jasmine and marigold heaped (design)",
+    "Carried back from worshipping the hill"
+  ],
+  "canon": "She had worshipped the hill Raivataka and the deities before Arjuna takes her into his car (B01 23597-23600).",
+  "sources": [
+    "Ganguli B01 23597-23604"
+  ]
+}

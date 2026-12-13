@@ -1,0 +1,40 @@
+{
+  "name": "Ashvins' honey pot",
+  "owners": [
+    "ashvins"
+  ],
+  "type": "pot",
+  "length_m": 0.12,
+  "palette": [
+    {
+      "name": "Gold",
+      "hex": "#D9A21B"
+    },
+    {
+      "name": "Honey amber",
+      "hex": "#C88A2A"
+    },
+    {
+      "name": "Leather pouch",
+      "hex": "#7A5434"
+    }
+  ],
+  "params": {
+    "body": "#D9A21B",
+    "metal": "#D9A21B",
+    "accent": "#C88A2A",
+    "cloth": "#7A5434",
+    "ornament": "lotus"
+  },
+  "callouts": [
+    "Small lidded gold pot of honey",
+    "Worn with a soft leather herb pouch",
+    "Design: Vedic Ashvins' link to honey and healing"
+  ],
+  "canon": "Design; Ganguli calls them 'the joint physicians of the gods' (B01 2054; B03 13226).",
+  "sources": [
+    "Ganguli B01 2054",
+    "Ganguli B03 13226"
+  ],
+  "id": "ashvins_honey_pot"
+}

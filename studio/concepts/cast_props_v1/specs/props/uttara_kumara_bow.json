@@ -1,0 +1,39 @@
+{
+  "id": "uttara_kumara_bow",
+  "name": "Prince Uttara's bow",
+  "owners": [
+    "uttara_kumara"
+  ],
+  "type": "bow",
+  "length_m": 1.6,
+  "palette": [
+    {
+      "name": "Lacquer wood",
+      "hex": "#6B4A2A"
+    },
+    {
+      "name": "Gold band",
+      "hex": "#E0B53C"
+    },
+    {
+      "name": "Silver-blue grip",
+      "hex": "#A9BCCB"
+    }
+  ],
+  "params": {
+    "body": "#6B4A2A",
+    "metal": "#E0B53C",
+    "accent": "#A9BCCB",
+    "ornament": "band"
+  },
+  "callouts": [
+    "Costly bow with gold bands",
+    "Arrows with golden wings",
+    "Dropped as he runs (B04 3420)"
+  ],
+  "canon": "'Taking with him many costly bows and a large number of beautiful arrows' (B04 3315-3316); 'arrows of golden wings' (B04 3136).",
+  "sources": [
+    "Ganguli B04 3315-3316",
+    "Ganguli B04 3136"
+  ]
+}

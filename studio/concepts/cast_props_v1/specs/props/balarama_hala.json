@@ -1,0 +1,42 @@
+{
+  "id": "balarama_hala",
+  "name": "Balarama's plough (hala)",
+  "owners": [
+    "balarama"
+  ],
+  "type": "plough",
+  "length_m": 1.9,
+  "palette": [
+    {
+      "name": "Shisham wood",
+      "hex": "#3B2A20"
+    },
+    {
+      "name": "White gold share",
+      "hex": "#E6D7A8"
+    },
+    {
+      "name": "Indigo grip wrap",
+      "hex": "#3F5A9E"
+    }
+  ],
+  "params": {
+    "body": "#3B2A20",
+    "wood": "#3B2A20",
+    "metal": "#E6D7A8",
+    "accent": "#3F5A9E",
+    "ornament": "band"
+  },
+  "callouts": [
+    "Indian ard form, no iron mouldboard",
+    "Dark shisham-coloured shaft, about 190 cm",
+    "Curved share of white gold",
+    "Yoke-peg knob at the top (design)",
+    "Held upright like a staff; raised overhead in E22"
+  ],
+  "canon": "'Who owns the plough for his weapon' (B09 4570; also 4582, 4595, 5038, 7953); form is design.",
+  "sources": [
+    "Ganguli B09 4566-4570",
+    "Ganguli B09 7953-7962"
+  ]
+}

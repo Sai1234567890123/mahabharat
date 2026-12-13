@@ -1,0 +1,38 @@
+{
+  "id": "brahma_veda_bundle",
+  "name": "Palm-leaf Veda bundle (pustaka)",
+  "owners": [
+    "brahma"
+  ],
+  "type": "book",
+  "length_m": 0.4,
+  "palette": [
+    {
+      "name": "Palm leaf",
+      "hex": "#D9C38A"
+    },
+    {
+      "name": "Wooden boards",
+      "hex": "#7A5A3C"
+    },
+    {
+      "name": "Red cord",
+      "hex": "#A8302B"
+    }
+  ],
+  "params": {
+    "body": "#D9C38A",
+    "wood": "#7A5A3C",
+    "accent": "#A8302B",
+    "ornament": "none"
+  },
+  "callouts": [
+    "Stack of long flat palm leaves",
+    "Wooden end-boards tied with a red cord",
+    "A bundle, never a scroll or paper book"
+  ],
+  "canon": "Iconographic design; period rule: palm leaf, no paper (brahma passport v2).",
+  "sources": [
+    "brahma passport v2, Props and Period rules"
+  ]
+}

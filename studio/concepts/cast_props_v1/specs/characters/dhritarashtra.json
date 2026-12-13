@@ -1,0 +1,193 @@
+{
+  "tag": "dhritarashtra",
+  "name": "Dhritarashtra",
+  "title": "The blind Kuru king",
+  "stage": "King, S1E05 to S5E16 (main descriptor)",
+  "passport": "studio/cast/dhritarashtra/passport.md",
+  "kind": "human",
+  "sex": "male",
+  "age": 58,
+  "height_cm": 194,
+  "build": "heavy",
+  "skin": "#8A5A3A",
+  "hair": {
+    "style": "shoulder",
+    "color": "#35302D"
+  },
+  "beard": {
+    "style": "short",
+    "color": "#35302D"
+  },
+  "headgear": {
+    "type": "crown_low",
+    "color": "#A8873E",
+    "accent": "#1A1A1E",
+    "crest": "none",
+    "feather": false
+  },
+  "mark": {
+    "type": "none",
+    "color": "#A8873E"
+  },
+  "upper": {
+    "type": "bare",
+    "color": "#4A4560",
+    "accent": "#A8873E"
+  },
+  "uttariya": {
+    "type": "both_shoulders",
+    "color": "#4A4560",
+    "border": "#A8873E"
+  },
+  "lower": {
+    "type": "dhoti_long",
+    "color": "#4A4560",
+    "border": "#A8873E",
+    "pattern": "plain"
+  },
+  "girdle": {
+    "type": "sash",
+    "color": "#3A3550"
+  },
+  "jewellery": {
+    "metal": "#A8873E",
+    "collar": "broad",
+    "earrings": "hoops",
+    "armlets": true,
+    "bracelets": "wide",
+    "anklets": false,
+    "necklace": "none",
+    "sacred_thread": false,
+    "garland": "none"
+  },
+  "feet": "bare",
+  "held": {
+    "right": null,
+    "left": null,
+    "back": null
+  },
+  "extras": [],
+  "pose": "stand",
+  "palette": [
+    {
+      "name": "Slate violet",
+      "hex": "#4A4560"
+    },
+    {
+      "name": "Antique gold",
+      "hex": "#A8873E"
+    },
+    {
+      "name": "Onyx inlay",
+      "hex": "#1A1A1E"
+    },
+    {
+      "name": "Skin warm brown",
+      "hex": "#8A5A3A"
+    },
+    {
+      "name": "Clouded iris",
+      "hex": "#B9BEC4"
+    }
+  ],
+  "callouts": [
+    "Eyes open, clouded pale grey, never fixing",
+    "Head tilted, listening; hands search",
+    "Tallest, most massive body in the cast",
+    "Heavy gold crown, onyx inlay (drawn low: period)",
+    "Short grey-streaked beard, heavy moustache",
+    "Slate-violet silk over both shoulders",
+    "Antique-gold borders; heavy hoops, armlets",
+    "Often seated forward, hands on knees"
+  ],
+  "drift_check": "Clouded open eyes, slate-violet and dull gold, huge frame, grey-streaked beard. No dark glasses, no blindfold, no closed eyes, no charcoal or wine cloth, no slight build.",
+  "tell": "His hands search: he reaches for faces, armrests and table edges; when moved, he grips.",
+  "props": [
+    "dhritarashtra_onyx_crown"
+  ],
+  "variants": [
+    {
+      "label": "Young, at his wedding (S1E04)",
+      "override": {
+        "hair": {
+          "style": "shoulder",
+          "color": "#121010"
+        },
+        "beard": {
+          "style": "moustache",
+          "color": "#121010"
+        },
+        "uttariya": {
+          "type": "both_shoulders",
+          "color": "#4A4560",
+          "border": "#D9A21B"
+        },
+        "jewellery": {
+          "metal": "#D9A21B",
+          "collar": "broad",
+          "earrings": "hoops",
+          "armlets": true,
+          "bracelets": "wide",
+          "anklets": false,
+          "necklace": "none",
+          "sacred_thread": false,
+          "garland": "flowers"
+        }
+      }
+    },
+    {
+      "label": "Old, after the war (S7E24)",
+      "override": {
+        "hair": {
+          "style": "shoulder",
+          "color": "#ECEAE4"
+        },
+        "beard": {
+          "style": "full",
+          "color": "#ECEAE4"
+        },
+        "headgear": {
+          "type": "none",
+          "color": "#ECEAE4",
+          "accent": "#ECEAE4",
+          "crest": "none",
+          "feather": false
+        },
+        "uttariya": {
+          "type": "both_shoulders",
+          "color": "#6A6677",
+          "border": "#6A6677"
+        },
+        "lower": {
+          "type": "dhoti_long",
+          "color": "#6A6677",
+          "border": "#6A6677",
+          "pattern": "plain"
+        },
+        "jewellery": {
+          "metal": "#A8873E",
+          "collar": "none",
+          "earrings": "studs",
+          "armlets": false,
+          "bracelets": "none",
+          "anklets": false,
+          "necklace": "none",
+          "sacred_thread": false,
+          "garland": "none"
+        }
+      }
+    }
+  ],
+  "canon_notes": [
+    "Strongest man of his generation, never frail (B01 13240; B11 874-875)",
+    "No divine sight in court or for the war (B05 15847; B06 883-904)",
+    "Crushes the iron statue, not the real Bhima (B11 867-875); no blood",
+    "No walking stick at court: Sanjaya or Vidura guides him",
+    "Passport tall crown drawn as crown_low (research rule 4)"
+  ],
+  "sources": [
+    "Ganguli B01 13010-13028 (born blind, might of 10,000 elephants)",
+    "Ganguli B01 13229-13240 (training, strength)",
+    "Ganguli B11 862-893 (the iron statue)"
+  ]
+}

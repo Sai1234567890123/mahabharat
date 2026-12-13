@@ -1,0 +1,110 @@
+{
+  "tag": "pratikamin",
+  "name": "The Pratikamin",
+  "title": "Suta usher of Duryodhana's court",
+  "stage": "Dice hall messenger, S3E10 sc09 (main descriptor)",
+  "kind": "human",
+  "sex": "male",
+  "age": 45,
+  "height_cm": 168,
+  "build": "slim",
+  "skin": "#9A6A48",
+  "hair": {
+    "style": "short",
+    "color": "#3A3430"
+  },
+  "beard": {
+    "style": "none",
+    "color": "#3A3430"
+  },
+  "headgear": {
+    "type": "none",
+    "color": "#000000",
+    "accent": "#000000",
+    "crest": "none",
+    "feather": false
+  },
+  "mark": {
+    "type": "none",
+    "color": "#000000"
+  },
+  "upper": {
+    "type": "bare",
+    "color": "#D8C7A0",
+    "accent": "#4A1E3A"
+  },
+  "uttariya": {
+    "type": "left_shoulder",
+    "color": "#D8C7A0",
+    "border": "#4A1E3A"
+  },
+  "lower": {
+    "type": "dhoti_short",
+    "color": "#D8C7A0",
+    "border": "#4A1E3A",
+    "pattern": "plain"
+  },
+  "girdle": {
+    "type": "sash",
+    "color": "#4A1E3A"
+  },
+  "jewellery": {
+    "metal": "#A65A2E",
+    "collar": "none",
+    "earrings": "studs",
+    "armlets": false,
+    "bracelets": "none",
+    "anklets": false,
+    "necklace": "none",
+    "sacred_thread": false,
+    "garland": "none"
+  },
+  "feet": "bare",
+  "held": {
+    "right": "pratikamin_staff",
+    "left": null,
+    "back": null
+  },
+  "extras": [],
+  "pose": "staff",
+  "palette": [
+    {
+      "name": "Buff cotton",
+      "hex": "#D8C7A0"
+    },
+    {
+      "name": "Kaurava wine",
+      "hex": "#4A1E3A"
+    },
+    {
+      "name": "Brass cap",
+      "hex": "#B08D3A"
+    },
+    {
+      "name": "Copper studs",
+      "hex": "#A65A2E"
+    }
+  ],
+  "callouts": [
+    "Slight forward stoop from years of bowing",
+    "Eyes always lowered",
+    "Hair greying at temples, tied at nape",
+    "Buff livery, narrow wine-dark Kaurava border",
+    "Short cane staff of office, brass cap",
+    "Copper studs only, no weapon"
+  ],
+  "drift_check": "Frightened go-between, not a villain and not a guard; no weapon, armour or jewellery beyond copper studs.",
+  "tell": "Stops at thresholds; never steps fully into Draupadi's room.",
+  "props": [
+    "pratikamin_staff"
+  ],
+  "variants": [],
+  "canon_notes": [
+    "He only carries words; never stage him touching Draupadi"
+  ],
+  "sources": [
+    "Ganguli B02 6366-6380",
+    "Ganguli B02 6383-6460"
+  ],
+  "passport": "studio/cast/pratikamin/passport.md"
+}

@@ -1,0 +1,220 @@
+{
+  "tag": "ashvatthama",
+  "name": "Ashvatthama",
+  "title": "Drona's son, Kuru general",
+  "stage": "War, S5E17-S6E22 (main descriptor)",
+  "kind": "human",
+  "sex": "male",
+  "age": 35,
+  "height_cm": 183,
+  "build": "heroic",
+  "skin": "#B9805E",
+  "hair": {
+    "style": "top_knot",
+    "color": "#17120F"
+  },
+  "beard": {
+    "style": "short",
+    "color": "#17120F"
+  },
+  "headgear": {
+    "type": "none",
+    "color": "#DCE8F0",
+    "accent": "#DCE8F0",
+    "crest": "jewel",
+    "feather": false
+  },
+  "mark": {
+    "type": "tripundra",
+    "color": "#EDEBE4"
+  },
+  "upper": {
+    "type": "cuirass",
+    "color": "#C99A4A",
+    "accent": "#E6DDC8"
+  },
+  "uttariya": {
+    "type": "both_shoulders",
+    "color": "#E6DDC8",
+    "border": "#E6DDC8"
+  },
+  "lower": {
+    "type": "dhoti_short",
+    "color": "#B07A38",
+    "border": "#8C6A3A",
+    "pattern": "plain"
+  },
+  "girdle": {
+    "type": "sash",
+    "color": "#E6DDC8"
+  },
+  "jewellery": {
+    "metal": "#8C6A3A",
+    "collar": "none",
+    "earrings": "none",
+    "armlets": false,
+    "bracelets": "wide",
+    "anklets": false,
+    "necklace": "none",
+    "sacred_thread": true,
+    "garland": "none"
+  },
+  "feet": "sandals",
+  "held": {
+    "right": null,
+    "left": "ashvatthama_sword",
+    "back": null
+  },
+  "extras": [
+    "quiver"
+  ],
+  "pose": "holds_weapon_low",
+  "palette": [
+    {
+      "name": "Tawny ochre",
+      "hex": "#B07A38"
+    },
+    {
+      "name": "Tawny-gold lacquer",
+      "hex": "#C99A4A"
+    },
+    {
+      "name": "Bone white",
+      "hex": "#E6DDC8"
+    },
+    {
+      "name": "Moonstone (gem only)",
+      "hex": "#DCE8F0"
+    },
+    {
+      "name": "Bronze",
+      "hex": "#8C6A3A"
+    }
+  ],
+  "callouts": [
+    "Oval moonstone gem at forehead centre, glows",
+    "High curly knot, lion's-tail plume down back",
+    "Three ash lines under the gem",
+    "Short black beard close to the jaw",
+    "Tawny-gold small-plate cuirass, bone-white cord",
+    "Bone-white uttariya bound crosswise",
+    "Gold-hilted straight sword, left hip; bow, quiver",
+    "Taller, broader, rosier than Drona"
+  ],
+  "drift_check": "High knot with falling lion's-tail plume, forehead gem, close beard, tawny and bone white. No shaved head, crown, forehead wound, saffron or black deerskin.",
+  "tell": "Laughs before an attack; when angry goes completely still and the gem seems brighter.",
+  "props": [
+    "ashvatthama_sword",
+    "ashvatthama_gem",
+    "ashvatthama_lion_tail_standard",
+    "ashvatthama_conch"
+  ],
+  "variants": [
+    {
+      "label": "Pupil, about 17 (S1E05)",
+      "override": {
+        "age": 17,
+        "beard": {
+          "style": "none",
+          "color": "#17120F"
+        },
+        "upper": {
+          "type": "bare",
+          "color": "#B07A38",
+          "accent": "#E6DDC8"
+        },
+        "uttariya": {
+          "type": "left_shoulder",
+          "color": "#E6DDC8",
+          "border": "#E6DDC8"
+        },
+        "lower": {
+          "type": "dhoti_long",
+          "color": "#B07A38",
+          "border": "#E6DDC8",
+          "pattern": "plain"
+        },
+        "feet": "bare",
+        "held": {
+          "right": null,
+          "left": null,
+          "back": null
+        },
+        "extras": [
+          "water_pot"
+        ],
+        "pose": "stand"
+      }
+    },
+    {
+      "label": "Penitent at Vyasa's (S7E23)",
+      "override": {
+        "hair": {
+          "style": "wild",
+          "color": "#17120F"
+        },
+        "beard": {
+          "style": "full",
+          "color": "#17120F"
+        },
+        "mark": {
+          "type": "none",
+          "color": "#EDEBE4"
+        },
+        "upper": {
+          "type": "bare",
+          "color": "#A8A39A",
+          "accent": "#A8A39A"
+        },
+        "uttariya": {
+          "type": "none",
+          "color": "#A8A39A",
+          "border": "#A8A39A"
+        },
+        "lower": {
+          "type": "bark_skirt",
+          "color": "#A8A06A",
+          "border": "#8A8450",
+          "pattern": "plain"
+        },
+        "girdle": {
+          "type": "rope",
+          "color": "#8A8450"
+        },
+        "jewellery": {
+          "metal": "#8C6A3A",
+          "collar": "none",
+          "earrings": "none",
+          "armlets": false,
+          "bracelets": "none",
+          "anklets": false,
+          "necklace": "none",
+          "sacred_thread": false,
+          "garland": "none"
+        },
+        "feet": "bare",
+        "held": {
+          "right": null,
+          "left": null,
+          "back": null
+        },
+        "extras": [],
+        "pose": "stand"
+      }
+    }
+  ],
+  "canon_notes": [
+    "Gem is 'on his head' (B10 1667); forehead placement is design",
+    "He hands the gem over himself; never a gouged wound (CANON_WARNINGS)",
+    "Curse is 3,000 years of wandering, no modern epilogue",
+    "No blood or wounds in the night raid"
+  ],
+  "sources": [
+    "Ganguli B06 2767-2769 (lotus complexion, lion's-tail standard)",
+    "Ganguli B07 12893-12896 (standard decked with gold)",
+    "Ganguli B10 909, 1041 (sword)",
+    "Ganguli B10 1667-1668, 2113-2117 (the gem)",
+    "Ganguli B10 1866-1868 (kusha-grass penitent)"
+  ],
+  "passport": "studio/cast/ashvatthama/passport.md"
+}

@@ -1,0 +1,137 @@
+{
+  "tag": "salwa",
+  "name": "Salwa",
+  "title": "King of Saubha, lord of the Salwas",
+  "stage": "Kasi swayamvara and the chase, S1E03 sc02, sc05 (main descriptor)",
+  "passport": "studio/cast/salwa/passport.md",
+  "kind": "human",
+  "sex": "male",
+  "age": 28,
+  "height_cm": 180,
+  "build": "slim",
+  "skin": "#A87850",
+  "hair": {
+    "style": "shoulder",
+    "color": "#141110"
+  },
+  "beard": {
+    "style": "stubble",
+    "color": "#141110"
+  },
+  "headgear": {
+    "type": "crown_low",
+    "color": "#C9CDD2",
+    "accent": "#1F7FB4",
+    "crest": "peacock_feather",
+    "feather": true
+  },
+  "mark": {
+    "type": "none",
+    "color": "#C9CDD2"
+  },
+  "upper": {
+    "type": "bare",
+    "color": "#1F7FB4",
+    "accent": "#C9CDD2"
+  },
+  "uttariya": {
+    "type": "left_shoulder",
+    "color": "#1F7FB4",
+    "border": "#C9CDD2"
+  },
+  "lower": {
+    "type": "dhoti_long",
+    "color": "#A9ADB2",
+    "border": "#1F7FB4",
+    "pattern": "plain"
+  },
+  "girdle": {
+    "type": "sash",
+    "color": "#C9CDD2"
+  },
+  "jewellery": {
+    "metal": "#C9CDD2",
+    "collar": "thin",
+    "earrings": "hoops",
+    "armlets": true,
+    "bracelets": "thin",
+    "anklets": false,
+    "necklace": "medallion",
+    "sacred_thread": false,
+    "garland": "none"
+  },
+  "feet": "bare",
+  "held": {
+    "right": null,
+    "left": "salwa_bow",
+    "back": null
+  },
+  "extras": [],
+  "pose": "holds_weapon_low",
+  "palette": [
+    {
+      "name": "Kingfisher blue",
+      "hex": "#1F7FB4"
+    },
+    {
+      "name": "Silver",
+      "hex": "#C9CDD2"
+    },
+    {
+      "name": "Silver-grey",
+      "hex": "#A9ADB2"
+    },
+    {
+      "name": "Peacock bronze-green",
+      "hex": "#4E6A3A"
+    },
+    {
+      "name": "Light-brown skin",
+      "hex": "#A87850"
+    }
+  ],
+  "callouts": [
+    "Tall peacock plume at the back of the crown",
+    "Narrow low silver crown rising to one point",
+    "Silver, not gold: no gold anywhere on him",
+    "Silver collar set with three blue stones",
+    "Kingfisher-blue uttariya, silver border",
+    "Pale silver-grey dhoti, kingfisher borders",
+    "Short close beard, thin moustache",
+    "Leather bracer, left forearm; silver-banded bow"
+  ],
+  "drift_check": "Young, slim, silver and kingfisher blue, peacock plume, light beard; never a heavy older king, gold crown or scowl; never @shalya.",
+  "tell": "He smiles too early: a private nod, a laugh and a half-turned back.",
+  "props": [
+    "salwa_bow",
+    "salwa_chariot"
+  ],
+  "variants": [
+    {
+      "label": "Saubha gate (E03-07-01)",
+      "override": {
+        "uttariya": {
+          "type": "both_shoulders",
+          "color": "#1F7FB4",
+          "border": "#C9CDD2"
+        },
+        "held": {
+          "right": null,
+          "left": null,
+          "back": null
+        },
+        "pose": "stand"
+      }
+    }
+  ],
+  "canon_notes": [
+    "Not Shalya of Madra: Ganguli's 'Salya' here is the Salwa king (B01 12544; B05 21019)",
+    "Amba chose him only at heart; no garlanding (B01 12596-12599)",
+    "He refuses Amba 'in terror of Bhishma' too (B05 20778-20779)"
+  ],
+  "sources": [
+    "Ganguli B01 12544-12576 (the chase and defeat)",
+    "Ganguli B05 20726-20779 ('Go, go')",
+    "Ganguli B05 21019 (lord of Saubha)"
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "ganesha_bronze_stylus",
+  "name": "Lekhani (bronze stylus)",
+  "owners": [
+    "ganesha"
+  ],
+  "type": "staff",
+  "length_m": 0.18,
+  "palette": [
+    {
+      "name": "Bronze",
+      "hex": "#A8743A"
+    },
+    {
+      "name": "Bronze highlight",
+      "hex": "#D8A86A"
+    }
+  ],
+  "params": {
+    "body": "#A8743A",
+    "metal": "#D8A86A",
+    "ornament": "band"
+  },
+  "callouts": [
+    "Slim bronze stylus (design)",
+    "Used S07-S08; fails in S08",
+    "Incises the palm leaf, no ink"
+  ],
+  "canon": "'Provided my pen do not for a moment cease writing' (B01 471-472); bronze is design.",
+  "sources": [
+    "Ganguli B01 471-472"
+  ]
+}

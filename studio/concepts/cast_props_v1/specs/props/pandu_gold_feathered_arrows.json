@@ -1,0 +1,44 @@
+{
+  "id": "pandu_gold_feathered_arrows",
+  "name": "Pandu's gold-feathered arrows",
+  "owners": [
+    "pandu"
+  ],
+  "type": "arrow",
+  "length_m": 0.85,
+  "palette": [
+    {
+      "name": "Gold feathers",
+      "hex": "#D9A21B"
+    },
+    {
+      "name": "Reed shaft",
+      "hex": "#B8A070"
+    },
+    {
+      "name": "Iron head",
+      "hex": "#5A5A5E"
+    },
+    {
+      "name": "Teal quiver",
+      "hex": "#1F6A6A"
+    }
+  ],
+  "params": {
+    "body": "#B8A070",
+    "metal": "#5A5A5E",
+    "accent": "#D9A21B",
+    "cloth": "#1F6A6A",
+    "ornament": "none",
+    "count": 5
+  },
+  "callouts": [
+    "Arrows winged with golden feathers",
+    "Five of them strike the deer (silhouette only)",
+    "Carried in a teal-and-gold quiver"
+  ],
+  "canon": "'Five of his sharp and swift arrows winged with golden feathers' (B01 13837-13838).",
+  "sources": [
+    "Ganguli B01 13837-13838"
+  ]
+}

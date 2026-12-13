@@ -1,0 +1,45 @@
+{
+  "id": "salwa_chariot",
+  "name": "Salwa's light chariot",
+  "owners": [
+    "salwa"
+  ],
+  "type": "chariot",
+  "length_m": 2.6,
+  "palette": [
+    {
+      "name": "Pale wood",
+      "hex": "#8A6E50"
+    },
+    {
+      "name": "Silver trim",
+      "hex": "#C9CDD2"
+    },
+    {
+      "name": "Kingfisher cloth",
+      "hex": "#1F7FB4"
+    },
+    {
+      "name": "Horses",
+      "hex": "#9A8470"
+    }
+  ],
+  "params": {
+    "body": "#8A6E50",
+    "wood": "#8A6E50",
+    "metal": "#C9CDD2",
+    "cloth": "#1F7FB4",
+    "horses": "#9A8470",
+    "count": 4,
+    "ornament": "band"
+  },
+  "callouts": [
+    "Light car with silver-trimmed rails",
+    "Four horses; no saddles, no stirrups",
+    "Steeds struck by Bhishma's Varuna weapon"
+  ],
+  "canon": "Bhishma's weapons slay his four steeds and charioteer (B01 12566-12569); no gore on screen.",
+  "sources": [
+    "Ganguli B01 12565-12576"
+  ]
+}

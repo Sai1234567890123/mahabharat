@@ -1,0 +1,34 @@
+{
+  "id": "kichaka_mace",
+  "name": "Kichaka's war mace",
+  "owners": [
+    "kichaka"
+  ],
+  "type": "mace",
+  "length_m": 1.2,
+  "palette": [
+    {
+      "name": "Dark wood",
+      "hex": "#4A3322"
+    },
+    {
+      "name": "Bronze band",
+      "hex": "#B08D3A"
+    }
+  ],
+  "params": {
+    "body": "#4A3322",
+    "wood": "#4A3322",
+    "metal": "#B08D3A",
+    "ornament": "band"
+  },
+  "callouts": [
+    "Bronze-banded war mace (design)",
+    "Kept in his hall, never used on screen",
+    "Not the weapon of his death"
+  ],
+  "canon": "No named weapon in Ganguli's Kichaka chapters; Bhima kills him bare-handed (B04 2089-2156).",
+  "sources": [
+    "studio/cast/kichaka/passport.md (design)"
+  ]
+}

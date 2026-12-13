@@ -1,0 +1,45 @@
+{
+  "id": "dhrishtadyumna_sword",
+  "name": "Dhrishtadyumna's khadga (passport: dhrish_sword)",
+  "owners": [
+    "dhrishtadyumna"
+  ],
+  "type": "sword",
+  "length_m": 0.95,
+  "palette": [
+    {
+      "name": "Steel",
+      "hex": "#B8BCC0"
+    },
+    {
+      "name": "Gold hilt",
+      "hex": "#D9A21B"
+    },
+    {
+      "name": "Vermilion grip",
+      "hex": "#C2411F"
+    },
+    {
+      "name": "Scabbard grey",
+      "hex": "#8E959C"
+    }
+  ],
+  "params": {
+    "body": "#B8BCC0",
+    "metal": "#D9A21B",
+    "accent": "#C2411F",
+    "cloth": "#8E959C",
+    "ornament": "filigree"
+  },
+  "callouts": [
+    "Straight double-edged khadga",
+    "Gold hilt with a flame-shaped pommel (design)",
+    "Vermilion cord-wrapped grip",
+    "Never a curved sabre"
+  ],
+  "canon": "Born 'sword in hand' from Yaja's fire (B01 19069-19070); the flame pommel is design.",
+  "sources": [
+    "Ganguli B01 19069-19070",
+    "dhrishtadyumna passport v2, Props"
+  ]
+}

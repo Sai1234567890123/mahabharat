@@ -1,0 +1,43 @@
+{
+  "id": "kubera_jewel_casket",
+  "name": "Kubera's jewel casket",
+  "owners": [
+    "kubera"
+  ],
+  "type": "vessel",
+  "length_m": 0.22,
+  "palette": [
+    {
+      "name": "Gold",
+      "hex": "#D9A21B"
+    },
+    {
+      "name": "Ruby",
+      "hex": "#9E1B32"
+    },
+    {
+      "name": "Emerald",
+      "hex": "#1E6B4A"
+    },
+    {
+      "name": "Sapphire",
+      "hex": "#2E4A8A"
+    }
+  ],
+  "params": {
+    "body": "#D9A21B",
+    "metal": "#D9A21B",
+    "accent": "#9E1B32",
+    "ornament": "gems"
+  },
+  "callouts": [
+    "Small closed box-shaped casket, not a pot",
+    "Gold set with small ruby, emerald, sapphire",
+    "Rests on his knee; never opened, never spills",
+    "Design: stands for the treasures"
+  ],
+  "canon": "Design, not in Ganguli; stands for the lord of treasures. No coins or money bags.",
+  "sources": [
+    "kubera passport (design)"
+  ]
+}

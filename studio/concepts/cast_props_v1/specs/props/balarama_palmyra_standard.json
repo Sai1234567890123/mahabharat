@@ -1,0 +1,42 @@
+{
+  "id": "balarama_palmyra_standard",
+  "name": "Balarama's palmyra-palm standard",
+  "owners": [
+    "balarama"
+  ],
+  "type": "banner",
+  "length_m": 5.5,
+  "palette": [
+    {
+      "name": "Palmyra green-gold",
+      "hex": "#8C8A3A"
+    },
+    {
+      "name": "White gold",
+      "hex": "#E6D7A8"
+    },
+    {
+      "name": "Indigo",
+      "hex": "#3F5A9E"
+    }
+  ],
+  "params": {
+    "cloth": "#8C8A3A",
+    "metal": "#E6D7A8",
+    "accent": "#3F5A9E",
+    "wood": "#3B2A20",
+    "emblem": "palm",
+    "ornament": "palm"
+  },
+  "callouts": [
+    "Palmyra palm device in white gold",
+    "Green-gold banner: the only place this colour appears",
+    "Tall staff on his white car",
+    "Not Bhishma's palm: no silver, no white flag"
+  ],
+  "canon": "'Bearing on his banner the device of the palmyra palm' (B09 4569-4570; 5003, 5520, 7271).",
+  "sources": [
+    "Ganguli B09 4566-4570",
+    "Ganguli B09 7271"
+  ]
+}

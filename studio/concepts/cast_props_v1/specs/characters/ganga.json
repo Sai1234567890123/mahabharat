@@ -1,0 +1,138 @@
+{
+  "tag": "ganga",
+  "name": "Ganga",
+  "title": "River goddess, daughter of Jahnu",
+  "stage": "Celestial bride on the Ganga bank, S1E02 (main descriptor)",
+  "passport": "studio/cast/ganga/passport.md",
+  "kind": "deity",
+  "sex": "female",
+  "age": 28,
+  "height_cm": 178,
+  "build": "slim",
+  "skin": "#EAD3B5",
+  "hair": {
+    "style": "long_loose",
+    "color": "#15110F"
+  },
+  "beard": {
+    "style": "none",
+    "color": "#15110F"
+  },
+  "headgear": {
+    "type": "none",
+    "color": "#E3C46A",
+    "accent": "#F4F1EA",
+    "crest": "none",
+    "feather": false
+  },
+  "mark": {
+    "type": "none",
+    "color": "#F4F1EA"
+  },
+  "upper": {
+    "type": "breast_band",
+    "color": "#F4F1EA",
+    "accent": "#A8DCD4"
+  },
+  "uttariya": {
+    "type": "both_shoulders",
+    "color": "#A8DCD4",
+    "border": "#E3C46A"
+  },
+  "lower": {
+    "type": "antariya_pleated",
+    "color": "#F4F1EA",
+    "border": "#A8DCD4",
+    "pattern": "plain"
+  },
+  "girdle": {
+    "type": "none",
+    "color": "#E3C46A"
+  },
+  "jewellery": {
+    "metal": "#E3C46A",
+    "collar": "none",
+    "earrings": "studs",
+    "armlets": false,
+    "bracelets": "thin",
+    "anklets": true,
+    "necklace": "pearls",
+    "sacred_thread": false,
+    "garland": "none"
+  },
+  "feet": "bare",
+  "held": {
+    "right": null,
+    "left": null,
+    "back": null
+  },
+  "extras": [],
+  "pose": "stand",
+  "palette": [
+    {
+      "name": "Pearl",
+      "hex": "#F4F1EA"
+    },
+    {
+      "name": "Pale aquamarine",
+      "hex": "#A8DCD4"
+    },
+    {
+      "name": "Soft gold",
+      "hex": "#E3C46A"
+    },
+    {
+      "name": "Warm ivory skin",
+      "hex": "#EAD3B5"
+    },
+    {
+      "name": "Hair black",
+      "hex": "#15110F"
+    }
+  ],
+  "callouts": [
+    "Loose black hair to the knees, threaded with pearls",
+    "Trailing aquamarine scarf, streams like a current",
+    "Translucent white silk, aquamarine threads",
+    "Many-strand pearl necklace, gold clasp",
+    "Pearl ear drops; gold-and-pearl parting ornament",
+    "No crown: pearls and fine gold only",
+    "Divinity in water and light, never skin glow",
+    "Tallest, most elongated figure (1:8)"
+  ],
+  "drift_check": "Loose hair to the knees, white-and-aquamarine silk, pearls, no crown, no glow on skin. No tied-up hair, saturated blue, fish-tail or makara.",
+  "tell": "Smiles when others would weep; never hurries, never raises her voice.",
+  "props": [],
+  "variants": [
+    {
+      "label": "Goddess returning Devavrata",
+      "override": {
+        "jewellery": {
+          "metal": "#E3C46A",
+          "collar": "none",
+          "earrings": "studs",
+          "armlets": true,
+          "bracelets": "thin",
+          "anklets": true,
+          "necklace": "pearls",
+          "sacred_thread": false,
+          "garland": "none"
+        },
+        "extras": [
+          "river_waves"
+        ]
+      }
+    }
+  ],
+  "canon_notes": [
+    "No makara mount in these chapters (kept out)",
+    "Seven sons into the river, not eight; no infant shown submerging",
+    "Sits on Pratipa's right thigh: staged upright and decorous"
+  ],
+  "sources": [
+    "Ganguli B01 11946-11951 (lotus-filament garments)",
+    "B01 11998-12025 (the revelation)",
+    "B01 12236-12241 (fine robes of white)",
+    "B06 16851-16855 (swans to Bhishma)"
+  ]
+}

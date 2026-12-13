@@ -1,0 +1,166 @@
+{
+  "tag": "gandhari",
+  "name": "Gandhari",
+  "title": "Kuru queen, princess of Gandhara",
+  "stage": "Queen in her forties, S1E04 to S5E16 (main descriptor)",
+  "passport": "studio/cast/gandhari/passport.md",
+  "kind": "human",
+  "sex": "female",
+  "age": 45,
+  "height_cm": 170,
+  "build": "slim",
+  "skin": "#B98A64",
+  "hair": {
+    "style": "braid",
+    "color": "#141212"
+  },
+  "beard": {
+    "style": "none",
+    "color": "#141212"
+  },
+  "headgear": {
+    "type": "none",
+    "color": "#2A1418",
+    "accent": "#C9CDD2",
+    "crest": "none",
+    "feather": false
+  },
+  "mark": {
+    "type": "none",
+    "color": "#9C3A22"
+  },
+  "upper": {
+    "type": "shawl_wrap",
+    "color": "#9A8C9E",
+    "accent": "#C9CDD2"
+  },
+  "uttariya": {
+    "type": "both_shoulders",
+    "color": "#C8C4BE",
+    "border": "#C8C4BE"
+  },
+  "lower": {
+    "type": "skirt_long",
+    "color": "#9A8C9E",
+    "border": "#C9CDD2",
+    "pattern": "plain"
+  },
+  "girdle": {
+    "type": "none",
+    "color": "#9A8C9E"
+  },
+  "jewellery": {
+    "metal": "#C9CDD2",
+    "collar": "thin",
+    "earrings": "studs",
+    "armlets": false,
+    "bracelets": "thin",
+    "anklets": false,
+    "necklace": "none",
+    "sacred_thread": false,
+    "garland": "none"
+  },
+  "feet": "bare",
+  "held": {
+    "right": null,
+    "left": null,
+    "back": null
+  },
+  "extras": [
+    "blindfold"
+  ],
+  "pose": "stand",
+  "palette": [
+    {
+      "name": "Ash mauve",
+      "hex": "#9A8C9E"
+    },
+    {
+      "name": "Silver",
+      "hex": "#C9CDD2"
+    },
+    {
+      "name": "Blindfold maroon-black",
+      "hex": "#2A1418"
+    },
+    {
+      "name": "Gandhara wool grey",
+      "hex": "#C8C4BE"
+    },
+    {
+      "name": "Carnelian (one stone)",
+      "hex": "#9C3A22"
+    },
+    {
+      "name": "Skin",
+      "hex": "#B98A64"
+    }
+  ],
+  "callouts": [
+    "Broad maroon-black band, several folds deep",
+    "Band tied behind, two tails to the waist",
+    "Silver, never gold: home jewellery",
+    "Silver collar with a single carnelian",
+    "Ash-mauve silk sari, woven silver border",
+    "Pale-grey Gandhara wool shawl, both shoulders",
+    "Long braid wound with silver thread",
+    "Hand rests on the shoulder of her guide"
+  ],
+  "drift_check": "Blindfold from the wedding on, never pushed up; ash-mauve and silver; long braid. Uncovered eyes, a thin ribbon, gold or red bridal cloth mean a failed shot.",
+  "tell": "Turns her face to the speaker as if she could see; anger shows only in stillness and closing hands.",
+  "props": [
+    "gandhari_ghee_pot"
+  ],
+  "variants": [
+    {
+      "label": "Princess before the band (S1E04)",
+      "override": {
+        "extras": []
+      }
+    },
+    {
+      "label": "Mother of the dead (S7E24)",
+      "override": {
+        "hair": {
+          "style": "braid",
+          "color": "#CFCBC4"
+        },
+        "upper": {
+          "type": "shawl_wrap",
+          "color": "#E8E0CE",
+          "accent": "#9A8C9E"
+        },
+        "lower": {
+          "type": "skirt_long",
+          "color": "#E8E0CE",
+          "border": "#9A8C9E",
+          "pattern": "plain"
+        },
+        "jewellery": {
+          "metal": "#C9CDD2",
+          "collar": "none",
+          "earrings": "studs",
+          "armlets": false,
+          "bracelets": "none",
+          "anklets": false,
+          "necklace": "none",
+          "sacred_thread": false,
+          "garland": "none"
+        }
+      }
+    }
+  ],
+  "canon_notes": [
+    "She binds her eyes in Gandhara on hearing the news, not before the court (B01 13289-13293).",
+    "No iron body for Duryodhana; her only glance through the cloth hurts Yudhishthira's toe (B11 1087-1092).",
+    "She sees the field by spiritual eye; the band stays on (B11 1142-1150).",
+    "Hundred-son boon from both Hara and Vyasa in Ganguli: pick one, log it."
+  ],
+  "sources": [
+    "Ganguli B01 13286-13293 (blindfolds her own eyes)",
+    "Ganguli B01 13615-13650 (the pots of ghee)",
+    "Ganguli B11 1087-1090 (folds of the cloth)",
+    "Ganguli B11 1919-1927 (curse on Krishna)",
+    "Ganguli B15 1211-1212 (bandaged eyes)"
+  ]
+}

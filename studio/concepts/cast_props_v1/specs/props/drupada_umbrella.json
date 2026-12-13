@@ -1,0 +1,39 @@
+{
+  "id": "drupada_umbrella",
+  "name": "Drupada's golden umbrella",
+  "owners": [
+    "drupada"
+  ],
+  "type": "umbrella",
+  "length_m": 2.2,
+  "palette": [
+    {
+      "name": "Gold",
+      "hex": "#D9A21B"
+    },
+    {
+      "name": "Ivory",
+      "hex": "#EFE8DA"
+    },
+    {
+      "name": "Violet",
+      "hex": "#7A3E7A"
+    }
+  ],
+  "params": {
+    "body": "#D9A21B",
+    "metal": "#D9A21B",
+    "cloth": "#D9A21B",
+    "accent": "#7A3E7A",
+    "ornament": "filigree"
+  },
+  "callouts": [
+    "Gold umbrella held over him in battle",
+    "Only Pandava-side elder under one",
+    "Tips as he falls (never show the strike)"
+  ],
+  "canon": "A golden umbrella over his head in battle (B07 3943-3944).",
+  "sources": [
+    "Ganguli B07 3943-3944"
+  ]
+}

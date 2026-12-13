@@ -1,0 +1,114 @@
+{
+  "tag": "forest_hunter",
+  "name": "Forest huntsman",
+  "title": "Huntsman of the deep woods (Damayanti's tale)",
+  "stage": "E12-09-02 only (storybook layer, mostly silhouette)",
+  "passport": "studio/cast/forest_hunter/passport.md",
+  "kind": "human",
+  "sex": "male",
+  "age": 35,
+  "height_cm": 182,
+  "build": "athletic",
+  "skin": "#5A3A26",
+  "hair": {
+    "style": "wild",
+    "color": "#151210"
+  },
+  "beard": {
+    "style": "full",
+    "color": "#151210"
+  },
+  "headgear": {
+    "type": "none",
+    "color": "#000000",
+    "crest": "none",
+    "feather": false
+  },
+  "mark": {
+    "type": "none",
+    "color": "#2A2420"
+  },
+  "upper": {
+    "type": "bare",
+    "color": "#9A6E44",
+    "accent": "#D8CCB0"
+  },
+  "uttariya": {
+    "type": "none",
+    "color": "#9A6E44"
+  },
+  "lower": {
+    "type": "loincloth",
+    "color": "#9A6E44",
+    "border": "#7A5634",
+    "pattern": "plain"
+  },
+  "girdle": {
+    "type": "rope",
+    "color": "#3E3A2A"
+  },
+  "jewellery": {
+    "metal": "#D8CCB0",
+    "collar": "none",
+    "earrings": "none",
+    "armlets": false,
+    "bracelets": "none",
+    "anklets": false,
+    "necklace": "beads",
+    "sacred_thread": false,
+    "garland": "none"
+  },
+  "feet": "bare",
+  "held": {
+    "right": "forest_hunter_knife",
+    "left": null,
+    "back": null
+  },
+  "extras": [],
+  "pose": "holds_weapon_low",
+  "palette": [
+    {
+      "name": "Deer hide",
+      "hex": "#9A6E44"
+    },
+    {
+      "name": "Soot shadow",
+      "hex": "#2A2420"
+    },
+    {
+      "name": "Teeth bone",
+      "hex": "#D8CCB0"
+    },
+    {
+      "name": "Iron",
+      "hex": "#45474B"
+    },
+    {
+      "name": "Dark skin",
+      "hex": "#5A3A26"
+    }
+  ],
+  "callouts": [
+    "Tall, rangy, hard-muscled; dark weathered skin",
+    "Matted black hair tied back with a vine",
+    "Ragged black beard, heavy brow, hooked nose",
+    "Short deer-hide wrap at the waist",
+    "Cord of animal teeth at the throat",
+    "Bow on his back; broad iron hunting knife",
+    "Read mostly as a dark silhouette"
+  ],
+  "drift_check": "Dark silhouette against the light; deer hide, teeth cord, bow and knife. No blood, no wound, no body after the fall.",
+  "tell": "Strikes once in silhouette, then reaches; falls back as a charred trunk-shape at her curse.",
+  "props": [
+    "forest_hunter_knife"
+  ],
+  "variants": [],
+  "canon_notes": [
+    "Serpent's head is cut off in Ganguli (B03 6467): shown as silhouette strike and a white frame",
+    "The fire is Damayanti's anger, not a beam; he falls 'like a tree consumed by fire'"
+  ],
+  "sources": [
+    "Ganguli B03 6463-6470 (cuts off the serpent's head)",
+    "Ganguli B03 6474-6491 (the curse and fall)"
+  ]
+}

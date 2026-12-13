@@ -1,0 +1,38 @@
+{
+  "id": "drupada_shakti",
+  "name": "Drupada's iron dart",
+  "owners": [
+    "drupada"
+  ],
+  "type": "spear",
+  "length_m": 1.9,
+  "palette": [
+    {
+      "name": "Iron",
+      "hex": "#4A4C50"
+    },
+    {
+      "name": "Gold",
+      "hex": "#D9A21B"
+    },
+    {
+      "name": "Lapis lazuli",
+      "hex": "#26619C"
+    }
+  ],
+  "params": {
+    "body": "#4A4C50",
+    "metal": "#D9A21B",
+    "accent": "#26619C",
+    "ornament": "serpent"
+  },
+  "callouts": [
+    "Iron dart shaped like a large snake",
+    "Decked with gold and lapis lazuli stones",
+    "His last throw at Drona"
+  ],
+  "canon": "'A terrible dart made of iron and decked with gold ... resembling a large snake ... stones of lapis lazuli' (B07 24936-24940).",
+  "sources": [
+    "Ganguli B07 24936-24940"
+  ]
+}

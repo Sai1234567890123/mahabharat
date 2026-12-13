@@ -1,0 +1,39 @@
+{
+  "id": "indra_vaijayanta",
+  "name": "Vaijayanta, Indra's flagstaff",
+  "owners": [
+    "indra"
+  ],
+  "type": "banner",
+  "length_m": 4.0,
+  "palette": [
+    {
+      "name": "Emerald",
+      "hex": "#1E7A5A"
+    },
+    {
+      "name": "Blue lotus",
+      "hex": "#3A4E8A"
+    },
+    {
+      "name": "Gold",
+      "hex": "#D9A21B"
+    }
+  ],
+  "params": {
+    "body": "#1E7A5A",
+    "cloth": "#3A4E8A",
+    "metal": "#D9A21B",
+    "accent": "#D9A21B",
+    "ornament": "gems"
+  },
+  "callouts": [
+    "Hue of emerald or the dark-blue lotus",
+    "Decked with golden ornaments",
+    "No text or device on the banner"
+  ],
+  "canon": "The flagstaff Vaijayanta 'resembling in hue the emerald or the dark-blue lotus, and decked with golden ornaments' (B03 4704-4706).",
+  "sources": [
+    "Ganguli B03 4704-4707"
+  ]
+}

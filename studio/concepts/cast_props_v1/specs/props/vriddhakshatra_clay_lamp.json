@@ -1,0 +1,39 @@
+{
+  "id": "vriddhakshatra_clay_lamp",
+  "name": "The clay lamp at the altar",
+  "owners": [
+    "vriddhakshatra"
+  ],
+  "type": "lamp",
+  "length_m": 0.12,
+  "palette": [
+    {
+      "name": "Earthen clay",
+      "hex": "#9A5E3A"
+    },
+    {
+      "name": "Flame",
+      "hex": "#FFB02E"
+    },
+    {
+      "name": "Soot",
+      "hex": "#3A2A22"
+    }
+  ],
+  "params": {
+    "body": "#9A5E3A",
+    "accent": "#FFB02E",
+    "ornament": "none"
+  },
+  "callouts": [
+    "Small earthen oil lamp, pinched spout",
+    "On the edge of the altar fire",
+    "Splits in E20-04-04 for his head",
+    "Glow on the flame only, never on him"
+  ],
+  "canon": "Design stand-in: his head 'cracked into a hundred pieces' (B07 18965) is shown as the lamp splitting.",
+  "sources": [
+    "Ganguli B07 18957-18967",
+    "vriddhakshatra passport (design, E20-04-04)"
+  ]
+}

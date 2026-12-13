@@ -1,0 +1,108 @@
+{
+  "tag": "malavi",
+  "name": "Malavi",
+  "title": "Queen of the Madras, princess of Malava",
+  "stage": "After Savitri's birth, S4E14 E14-02-04 (main descriptor, storybook layer)",
+  "kind": "human",
+  "sex": "female",
+  "age": 40,
+  "height_cm": 160,
+  "build": "heavy",
+  "skin": "#B98A5A",
+  "hair": {
+    "style": "long_loose",
+    "color": "#120E0C"
+  },
+  "beard": {
+    "style": "none",
+    "color": "#120E0C"
+  },
+  "headgear": {
+    "type": "none",
+    "color": "#D9A21B",
+    "accent": "#D9A21B",
+    "crest": "none",
+    "feather": false
+  },
+  "mark": {
+    "type": "none",
+    "color": "#B98A5A"
+  },
+  "upper": {
+    "type": "breast_band",
+    "color": "#D88A9E",
+    "accent": "#D9A21B"
+  },
+  "uttariya": {
+    "type": "left_shoulder",
+    "color": "#D88A9E",
+    "border": "#D9A21B"
+  },
+  "lower": {
+    "type": "antariya_pleated",
+    "color": "#D88A9E",
+    "border": "#D9A21B",
+    "pattern": "plain"
+  },
+  "girdle": {
+    "type": "plaque_girdle",
+    "color": "#D9A21B"
+  },
+  "jewellery": {
+    "metal": "#D9A21B",
+    "collar": "thin",
+    "earrings": "studs",
+    "armlets": false,
+    "bracelets": "thin",
+    "anklets": false,
+    "necklace": "none",
+    "sacred_thread": false,
+    "garland": "none"
+  },
+  "feet": "bare",
+  "held": {
+    "right": null,
+    "left": null,
+    "back": null
+  },
+  "extras": [],
+  "pose": "hands_folded",
+  "palette": [
+    {
+      "name": "Lotus pink",
+      "hex": "#D88A9E"
+    },
+    {
+      "name": "Gold",
+      "hex": "#D9A21B"
+    },
+    {
+      "name": "Swaddle cream",
+      "hex": "#F1EAD8"
+    },
+    {
+      "name": "Skin",
+      "hex": "#B98A5A"
+    }
+  ],
+  "callouts": [
+    "Staging: seated on low bed, newborn (not drawn)",
+    "Lotus-pink silk sari, narrow gold border",
+    "Long black hair loose over one shoulder",
+    "Small gold ear drops, fine gold chain",
+    "One gold bangle each wrist",
+    "Tired, joyful smile; no glow on skin"
+  ],
+  "drift_check": "Soft lotus pink (paler than Draupadi, deeper than Uma); her daughter's red is the strong colour, hers the soft one.",
+  "tell": "Gentle and dignified; her joy is in acting only.",
+  "props": [],
+  "variants": [],
+  "canon_notes": [
+    "All physical detail is design; Ganguli gives no look"
+  ],
+  "sources": [
+    "Ganguli B03 30900-30906",
+    "Ganguli B03 31683-31684"
+  ],
+  "passport": "studio/cast/malavi/passport.md"
+}

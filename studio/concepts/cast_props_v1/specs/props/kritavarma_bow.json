@@ -1,0 +1,43 @@
+{
+  "name": "Kritavarma's gold-decked bow",
+  "owners": [
+    "kritavarma"
+  ],
+  "type": "longbow",
+  "length_m": 1.75,
+  "palette": [
+    {
+      "name": "Horn-wood",
+      "hex": "#5A3E28"
+    },
+    {
+      "name": "Gold bands",
+      "hex": "#D9A21B"
+    },
+    {
+      "name": "Gut string",
+      "hex": "#D8CDB4"
+    },
+    {
+      "name": "Olive grip",
+      "hex": "#6C6A33"
+    }
+  ],
+  "params": {
+    "body": "#5A3E28",
+    "metal": "#D9A21B",
+    "accent": "#6C6A33",
+    "wood": "#5A3E28",
+    "ornament": "band"
+  },
+  "callouts": [
+    "Formidable bow, staff decked with gold bands",
+    "Shafts with golden wings",
+    "Plain composite shape, no animal ends"
+  ],
+  "canon": "'shaking his formidable bow, whose staff was decked with gold ... shafts equipped with golden wings' (B07 14614-14615).",
+  "sources": [
+    "Ganguli B07-drona 14613-14615"
+  ],
+  "id": "kritavarma_bow"
+}

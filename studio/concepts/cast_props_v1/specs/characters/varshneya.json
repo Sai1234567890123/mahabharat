@@ -1,0 +1,133 @@
+{
+  "tag": "varshneya",
+  "name": "Varshneya",
+  "title": "Nala's charioteer (storybook)",
+  "stage": "Nala's palace yard, S4E12 sc07 (main descriptor)",
+  "passport": "studio/cast/varshneya/passport.md",
+  "kind": "human",
+  "sex": "male",
+  "age": 40,
+  "height_cm": 170,
+  "build": "athletic",
+  "skin": "#8E5E3C",
+  "hair": {
+    "style": "bun",
+    "color": "#141010"
+  },
+  "beard": {
+    "style": "moustache",
+    "color": "#141010"
+  },
+  "headgear": {
+    "type": "diadem",
+    "color": "#4F8FC0",
+    "accent": "#4F8FC0",
+    "crest": "none",
+    "feather": false
+  },
+  "mark": {
+    "type": "none",
+    "color": "#4F8FC0"
+  },
+  "upper": {
+    "type": "bare",
+    "color": "#8A6A44",
+    "accent": "#8A6A44"
+  },
+  "uttariya": {
+    "type": "none",
+    "color": "#E4DCCB",
+    "border": "#E4DCCB"
+  },
+  "lower": {
+    "type": "dhoti_short",
+    "color": "#E4DCCB",
+    "border": "#8A6A44",
+    "pattern": "plain"
+  },
+  "girdle": {
+    "type": "sash",
+    "color": "#4F8FC0"
+  },
+  "jewellery": {
+    "metal": "#A65A2E",
+    "collar": "none",
+    "earrings": "hoops",
+    "armlets": false,
+    "bracelets": "wide",
+    "anklets": false,
+    "necklace": "none",
+    "sacred_thread": false,
+    "garland": "none"
+  },
+  "feet": "bare",
+  "held": {
+    "right": null,
+    "left": "varshneya_driving_whip",
+    "back": null
+  },
+  "extras": [],
+  "pose": "stand",
+  "palette": [
+    {
+      "name": "Dun leather",
+      "hex": "#8A6A44"
+    },
+    {
+      "name": "Undyed cotton",
+      "hex": "#E4DCCB"
+    },
+    {
+      "name": "Cerulean livery",
+      "hex": "#4F8FC0"
+    },
+    {
+      "name": "Faded cerulean (sc12)",
+      "hex": "#8AA6B8"
+    },
+    {
+      "name": "Copper",
+      "hex": "#A65A2E"
+    }
+  ],
+  "callouts": [
+    "Thick black moustache, short stubble",
+    "Low tight knot under a cerulean CLOTH band",
+    "Wide dun leather apron-wrap over a short dhoti",
+    "Cerulean sash: Nala's household livery",
+    "Leather wrist guards; small copper ear rings",
+    "Coiled driving whip at the belt",
+    "No gold, no armour"
+  ],
+  "drift_check": "Loyal, plain-spoken servant; moustache, no full beard; no armour; no gold.",
+  "tell": "His eyes go to the horses before the people.",
+  "props": [
+    "varshneya_driving_whip"
+  ],
+  "variants": [
+    {
+      "label": "In Rituparna's service, the drive (sc12)",
+      "override": {
+        "girdle": {
+          "type": "sash",
+          "color": "#8AA6B8"
+        },
+        "headgear": {
+          "type": "diadem",
+          "color": "#8AA6B8",
+          "accent": "#E89A6A",
+          "crest": "none",
+          "feather": false
+        }
+      }
+    }
+  ],
+  "canon_notes": [
+    "He half-guesses Bahuka is Nala but says nothing: no reveal (B03 7441-7458)",
+    "Storybook grade always on"
+  ],
+  "sources": [
+    "Ganguli B03 6219-6250 (takes the twins, serves Rituparna)",
+    "Ganguli B03 7434-7477 (the drive)"
+  ]
+}

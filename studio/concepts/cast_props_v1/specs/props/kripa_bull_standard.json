@@ -1,0 +1,43 @@
+{
+  "id": "kripa_bull_standard",
+  "name": "Kripa's bull standard and blue flag",
+  "owners": [
+    "kripa"
+  ],
+  "type": "banner",
+  "length_m": 4.5,
+  "palette": [
+    {
+      "name": "Dusty blue flag",
+      "hex": "#4F6B8A"
+    },
+    {
+      "name": "Staff wood",
+      "hex": "#5E4E34"
+    },
+    {
+      "name": "Bull emblem bronze",
+      "hex": "#9A7A4A"
+    }
+  ],
+  "params": {
+    "cloth": "#4F6B8A",
+    "body": "#4F6B8A",
+    "wood": "#5E4E34",
+    "accent": "#9A7A4A",
+    "ornament": "flag",
+    "emblem": "bull"
+  },
+  "callouts": [
+    "Bull emblem on the standard (B07 12899-12903)",
+    "Dusty-blue flag below it (B04 4733-4736)",
+    "Flies on his car of red steeds",
+    "Struck down by arrows (B07 2731)"
+  ],
+  "canon": "'cased in coat of tiger-skin and stationed on his car furnished with a blue-flag and drawn by red steeds, is Kripa' (B04 4733-4736); bovine bull on his standard (B07 12899-12903).",
+  "sources": [
+    "Ganguli B04 4733-4736",
+    "Ganguli B07 2731",
+    "Ganguli B07 12899-12903"
+  ]
+}

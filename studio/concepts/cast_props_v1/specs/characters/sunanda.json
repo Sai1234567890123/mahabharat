@@ -1,0 +1,108 @@
+{
+  "tag": "sunanda",
+  "name": "Sunanda",
+  "title": "Princess of Chedi, Damayanti's companion",
+  "stage": "Storybook layer, S4E12 sc09 and sc11",
+  "passport": "studio/cast/sunanda/passport.md",
+  "kind": "human",
+  "sex": "female",
+  "age": 23,
+  "height_cm": 160,
+  "build": "slim",
+  "skin": "#A3714A",
+  "hair": {
+    "style": "long_loose",
+    "color": "#14110F"
+  },
+  "headgear": {
+    "type": "none",
+    "color": "#D9A21B",
+    "accent": "#F4F0E4",
+    "crest": "none",
+    "feather": false
+  },
+  "mark": {
+    "type": "none",
+    "color": "#D9A21B"
+  },
+  "upper": {
+    "type": "breast_band",
+    "color": "#C792B0",
+    "accent": "#D9A21B"
+  },
+  "uttariya": {
+    "type": "left_shoulder",
+    "color": "#C792B0",
+    "border": "#D9A21B"
+  },
+  "lower": {
+    "type": "antariya_pleated",
+    "color": "#C792B0",
+    "border": "#D9A21B",
+    "pattern": "plain"
+  },
+  "girdle": {
+    "type": "none",
+    "color": "#D9A21B"
+  },
+  "jewellery": {
+    "metal": "#D9A21B",
+    "collar": "thin",
+    "earrings": "studs",
+    "armlets": false,
+    "bracelets": "thin",
+    "anklets": false,
+    "necklace": "none",
+    "sacred_thread": false,
+    "garland": "none"
+  },
+  "feet": "bare",
+  "held": {
+    "right": null,
+    "left": "sunanda_water_bowl",
+    "back": null
+  },
+  "extras": [],
+  "pose": "stand",
+  "palette": [
+    {
+      "name": "Rose-lilac",
+      "hex": "#C792B0"
+    },
+    {
+      "name": "Gold",
+      "hex": "#D9A21B"
+    },
+    {
+      "name": "Jasmine white",
+      "hex": "#F4F0E4"
+    },
+    {
+      "name": "Golden-brown skin",
+      "hex": "#A3714A"
+    }
+  ],
+  "callouts": [
+    "Rose-lilac silk sari, narrow gold border",
+    "Sari end over the left shoulder",
+    "Hair half tied, small gold clasp, jasmine",
+    "Small gold ear drops, fine gold chain",
+    "Folded wet cloth and small water bowl",
+    "Same age as Damayanti: never a child"
+  ],
+  "drift_check": "Same age as Damayanti, never a child and never older; kind, a little shy; never the lead in a frame.",
+  "tell": "Looks to her mother before she acts, then acts gently and at once.",
+  "props": [
+    "sunanda_water_bowl"
+  ],
+  "variants": [],
+  "canon_notes": [
+    "Damayanti is her Sairindhri, not a foot-washing maid",
+    "Not Balarama's pestle 'Sunanda' (Puranic name)"
+  ],
+  "sources": [
+    "Ganguli B03 6971-6976",
+    "Ganguli B03 7117-7118, 7182-7184",
+    "Ganguli B03 7229-7233"
+  ]
+}

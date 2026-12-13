@@ -1,0 +1,38 @@
+{
+  "name": "Narada's gold water pot",
+  "owners": [
+    "narada"
+  ],
+  "type": "kamandalu",
+  "length_m": 0.2,
+  "palette": [
+    {
+      "name": "Gold",
+      "hex": "#E8C25A"
+    },
+    {
+      "name": "Gold shadow",
+      "hex": "#A8841E"
+    },
+    {
+      "name": "Cord",
+      "hex": "#9C7A56"
+    }
+  ],
+  "params": {
+    "body": "#E8C25A",
+    "metal": "#A8841E",
+    "accent": "#9C7A56",
+    "ornament": "none"
+  },
+  "callouts": [
+    "Small plain gold kamandalu",
+    "Carried on a cord at the hip",
+    "Same metal as the staff"
+  ],
+  "canon": "'a waterpot made of the same precious metal' (gold) (B09 7286-7287).",
+  "sources": [
+    "Ganguli B09-shalya 7286-7287"
+  ],
+  "id": "narada_kamandalu"
+}

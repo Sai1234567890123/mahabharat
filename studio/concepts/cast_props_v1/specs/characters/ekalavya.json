@@ -1,0 +1,158 @@
+{
+  "tag": "ekalavya",
+  "name": "Ekalavya",
+  "title": "Prince of the Nishadas, forest archer",
+  "stage": "Forest practice, S1E05 sc05-07 (main descriptor)",
+  "kind": "human",
+  "sex": "male",
+  "age": 18,
+  "height_cm": 172,
+  "build": "slim",
+  "skin": "#4A2E1E",
+  "hair": {
+    "style": "jata",
+    "color": "#151314"
+  },
+  "beard": {
+    "style": "moustache",
+    "color": "#151314"
+  },
+  "headgear": {
+    "type": "none",
+    "color": "#6B5A40",
+    "accent": "#6B5A40",
+    "crest": "none",
+    "feather": false
+  },
+  "upper": {
+    "type": "bare",
+    "color": "#201D1A",
+    "accent": "#8E8A80"
+  },
+  "uttariya": {
+    "type": "left_shoulder",
+    "color": "#201D1A",
+    "border": "#201D1A"
+  },
+  "lower": {
+    "type": "loincloth",
+    "color": "#201D1A",
+    "border": "#201D1A",
+    "pattern": "plain"
+  },
+  "girdle": {
+    "type": "rope",
+    "color": "#6B5A40"
+  },
+  "jewellery": {
+    "metal": "#6A2E1E",
+    "collar": "none",
+    "earrings": "none",
+    "armlets": false,
+    "bracelets": "none",
+    "anklets": false,
+    "necklace": "beads",
+    "sacred_thread": false,
+    "garland": "none"
+  },
+  "feet": "bare",
+  "held": {
+    "right": null,
+    "left": "ekalavya_bamboo_bow",
+    "back": "ekalavya_reed_arrows"
+  },
+  "extras": [
+    "quiver"
+  ],
+  "pose": "holds_weapon_low",
+  "palette": [
+    {
+      "name": "Soot black",
+      "hex": "#201D1A"
+    },
+    {
+      "name": "River clay",
+      "hex": "#8E8A80"
+    },
+    {
+      "name": "Bamboo tan",
+      "hex": "#B89A62"
+    },
+    {
+      "name": "Seed red-brown",
+      "hex": "#6A2E1E"
+    },
+    {
+      "name": "Very dark skin",
+      "hex": "#4A2E1E"
+    }
+  ],
+  "callouts": [
+    "Very dark skin, dusted with forest dust",
+    "Matted rope-locks tied back with bark",
+    "Black cloth short at waist, black rag on shoulder",
+    "Grey river clay dried on hands and forearms",
+    "Seed necklace with one boar's tusk",
+    "Long bamboo bow bound with sinew",
+    "Reed arrows, grey-brown fletching",
+    "No gold, no silk, no lacquered bow"
+  ],
+  "drift_check": "Very dark skin, matted rope-locks, black rags, clay on the hands, bamboo bow, bare feet.",
+  "tell": "Total stillness, then speed; bows fully to his teacher and smiles as he gives the thumb.",
+  "props": [
+    "ekalavya_bamboo_bow",
+    "ekalavya_reed_arrows"
+  ],
+  "variants": [
+    {
+      "label": "King of the Nishadas, about 30 (S3E09)",
+      "override": {
+        "age": 30,
+        "beard": {
+          "style": "short",
+          "color": "#151314"
+        },
+        "headgear": {
+          "type": "diadem",
+          "color": "#A65A2E",
+          "accent": "#A65A2E",
+          "crest": "none",
+          "feather": false
+        },
+        "lower": {
+          "type": "dhoti_long",
+          "color": "#201D1A",
+          "border": "#6A1E1A",
+          "pattern": "plain"
+        },
+        "jewellery": {
+          "metal": "#6A2E1E",
+          "collar": "none",
+          "earrings": "none",
+          "armlets": false,
+          "bracelets": "none",
+          "anklets": false,
+          "necklace": "beads",
+          "sacred_thread": false,
+          "garland": "none"
+        }
+      }
+    }
+  ],
+  "canon_notes": [
+    "Clay image of Drona only: no stone idol, temple or garlands (B01 15761-15763)",
+    "Dog: seven arrows, staged in silhouette, no wound",
+    "Thumb given with a cheerful face; cut and wound never shown",
+    "Krishna slew him (B07 24213), not Arjuna or Drona"
+  ],
+  "sources": [
+    "Ganguli B01 15755-15834 (dark hue, black dress, matted locks, the fee)",
+    "Ganguli B02 5257 (shoes at the Rajasuya)",
+    "Ganguli B07 24205-24213 (leather gloves)"
+  ],
+  "passport": "studio/cast/ekalavya/passport.md",
+  "mark": {
+    "type": "none",
+    "color": "#F2EFE6"
+  }
+}

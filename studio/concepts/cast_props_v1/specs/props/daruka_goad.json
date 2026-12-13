@@ -1,0 +1,42 @@
+{
+  "id": "daruka_goad",
+  "name": "Daruka's goad",
+  "owners": [
+    "daruka"
+  ],
+  "type": "staff",
+  "length_m": 1.6,
+  "palette": [
+    {
+      "name": "Cane",
+      "hex": "#B08A55"
+    },
+    {
+      "name": "Leather grip",
+      "hex": "#6E4E33"
+    },
+    {
+      "name": "Brass tip",
+      "hex": "#B59A4E"
+    }
+  ],
+  "params": {
+    "body": "#B08A55",
+    "wood": "#B08A55",
+    "metal": "#B59A4E",
+    "accent": "#6E4E33",
+    "ornament": "band"
+  },
+  "callouts": [
+    "Long cane goad, slightly springy",
+    "Brass tip, brass ferrule band",
+    "Leather-wrapped grip",
+    "Carried in the right hand; reins in the left",
+    "Design: Ganguli names no goad"
+  ],
+  "canon": "Design prop; Daruka drives Krishna's car forwards, backwards and in circles (B07 19160-19166).",
+  "sources": [
+    "Ganguli B07 19160-19166 (his skill)",
+    "daruka passport, Props (design)"
+  ]
+}

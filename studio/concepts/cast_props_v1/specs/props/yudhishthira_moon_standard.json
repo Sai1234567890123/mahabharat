@@ -1,0 +1,41 @@
+{
+  "id": "yudhishthira_moon_standard",
+  "name": "Moon standard with the drums",
+  "owners": [
+    "yudhishthira"
+  ],
+  "type": "banner",
+  "length_m": 5.0,
+  "palette": [
+    {
+      "name": "Moon gold",
+      "hex": "#E2C46A"
+    },
+    {
+      "name": "Ivory",
+      "hex": "#EFE6D2"
+    },
+    {
+      "name": "Madder",
+      "hex": "#8E2A23"
+    }
+  ],
+  "params": {
+    "cloth": "#EFE6D2",
+    "metal": "#E2C46A",
+    "accent": "#8E2A23",
+    "wood": "#6B4A2A",
+    "emblem": "star",
+    "ornament": "flag"
+  },
+  "callouts": [
+    "Golden moon with planets around it",
+    "Two drums tied on: Nanda and Upananda",
+    "Ivory cloth, madder edge (design)"
+  ],
+  "canon": "Standard of a golden moon with planets, drums Nanda and Upananda tied to it (B07 4081-4085).",
+  "sources": [
+    "Ganguli B07 4081-4085",
+    "Ganguli B03 28403-28405"
+  ]
+}

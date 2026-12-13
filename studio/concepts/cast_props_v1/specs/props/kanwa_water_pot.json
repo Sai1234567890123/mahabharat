@@ -1,0 +1,38 @@
+{
+  "id": "kanwa_water_pot",
+  "name": "Kanwa's wooden water pot",
+  "owners": [
+    "kanwa"
+  ],
+  "type": "kamandalu",
+  "length_m": 0.3,
+  "palette": [
+    {
+      "name": "Wood",
+      "hex": "#7A5434"
+    },
+    {
+      "name": "Dark grain",
+      "hex": "#4A3220"
+    },
+    {
+      "name": "Fibre cord",
+      "hex": "#B8A888"
+    }
+  ],
+  "params": {
+    "wood": "#7A5434",
+    "body": "#7A5434",
+    "accent": "#B8A888",
+    "ornament": "none"
+  },
+  "callouts": [
+    "Plain wooden kamandalu (design)",
+    "Fibre carrying cord",
+    "Set down on the river bank (V02)"
+  ],
+  "canon": "He went to the river for his ablution and found the infant guarded by vultures (B01 8900-8902).",
+  "sources": [
+    "Ganguli B01 8900-8902"
+  ]
+}

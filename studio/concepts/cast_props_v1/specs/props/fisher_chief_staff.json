@@ -1,0 +1,41 @@
+{
+  "id": "fisher_chief_staff",
+  "name": "The fisher chief's staff of office",
+  "owners": [
+    "fisher_chief"
+  ],
+  "type": "staff",
+  "length_m": 1.7,
+  "palette": [
+    {
+      "name": "Driftwood brown",
+      "hex": "#7A5E3E"
+    },
+    {
+      "name": "Shell white",
+      "hex": "#EDE7DA"
+    },
+    {
+      "name": "Copper",
+      "hex": "#A65A2E"
+    }
+  ],
+  "params": {
+    "body": "#7A5E3E",
+    "wood": "#7A5E3E",
+    "metal": "#A65A2E",
+    "accent": "#EDE7DA",
+    "ornament": "rings"
+  },
+  "callouts": [
+    "Carved wooden staff, river-fish motif at the head",
+    "Copper binding rings",
+    "A few cowries tied below the head",
+    "No gold (design)"
+  ],
+  "canon": "Design prop: he receives Devavrata 'in the court of the chief' (B01 12347-12348); Ganguli names no staff.",
+  "sources": [
+    "Ganguli B01 12340-12352",
+    "fisher_chief passport, Signature items (design)"
+  ]
+}

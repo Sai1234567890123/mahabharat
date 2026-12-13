@@ -1,0 +1,33 @@
+{
+  "id": "parashara_water_pot",
+  "name": "Parashara's water pot",
+  "owners": [
+    "parashara"
+  ],
+  "type": "kamandalu",
+  "length_m": 0.3,
+  "palette": [
+    {
+      "name": "Turned wood",
+      "hex": "#8A6238"
+    },
+    {
+      "name": "Cord",
+      "hex": "#C8BCA2"
+    }
+  ],
+  "params": {
+    "wood": "#8A6238",
+    "body": "#8A6238",
+    "accent": "#C8BCA2",
+    "ornament": "none"
+  },
+  "callouts": [
+    "Wooden water pot (design)",
+    "No metal: Vedic ascetic"
+  ],
+  "canon": "Design: Ganguli gives Parashara no physical description or props (passport).",
+  "sources": [
+    "studio/cast/parashara/passport.md (design)"
+  ]
+}

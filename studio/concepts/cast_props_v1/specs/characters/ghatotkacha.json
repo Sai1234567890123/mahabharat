@@ -1,0 +1,177 @@
+{
+  "tag": "ghatotkacha",
+  "name": "Ghatotkacha",
+  "title": "Rakshasa son of Bhima",
+  "stage": "Night battle, S6E20 (main descriptor, war form)",
+  "passport": "studio/cast/ghatotkacha/passport.md",
+  "kind": "rakshasa",
+  "sex": "male",
+  "age": 20,
+  "height_cm": 350,
+  "build": "giant",
+  "skin": "#33467E",
+  "hair": {
+    "style": "top_knot",
+    "color": "#3E5A34"
+  },
+  "beard": {
+    "style": "none",
+    "color": "#3E5A34"
+  },
+  "headgear": {
+    "type": "diadem",
+    "color": "#D9A21B",
+    "accent": "#B5A642",
+    "crest": "none",
+    "feather": false
+  },
+  "mark": {
+    "type": "none",
+    "color": "#8A2A22"
+  },
+  "upper": {
+    "type": "cuirass",
+    "color": "#B5A642",
+    "accent": "#D9A21B"
+  },
+  "uttariya": {
+    "type": "none",
+    "color": "#8A1C1C",
+    "border": "#8A1C1C"
+  },
+  "lower": {
+    "type": "loincloth",
+    "color": "#3A2C22",
+    "border": "#8A1C1C",
+    "pattern": "plain"
+  },
+  "girdle": {
+    "type": "rope",
+    "color": "#3A2C22"
+  },
+  "jewellery": {
+    "metal": "#D9A21B",
+    "collar": "layered",
+    "earrings": "kundala",
+    "armlets": true,
+    "bracelets": "none",
+    "anklets": false,
+    "necklace": "none",
+    "sacred_thread": false,
+    "garland": "none"
+  },
+  "feet": "bare",
+  "held": {
+    "right": null,
+    "left": "ghatotkacha_paulastya_bow",
+    "back": null
+  },
+  "extras": [
+    "fangs"
+  ],
+  "pose": "holds_weapon_low",
+  "palette": [
+    {
+      "name": "Rakshasa blue skin",
+      "hex": "#33467E"
+    },
+    {
+      "name": "Neck red",
+      "hex": "#8A2A22"
+    },
+    {
+      "name": "Copper face",
+      "hex": "#B06A3A"
+    },
+    {
+      "name": "Hair green",
+      "hex": "#3E5A34"
+    },
+    {
+      "name": "Brass cuirass",
+      "hex": "#B5A642"
+    },
+    {
+      "name": "Blood-red banners",
+      "hex": "#8A1C1C"
+    }
+  ],
+  "callouts": [
+    "Blue body, RED neck, COPPER face (canon colours)",
+    "Green hair tied straight up in a tall knot",
+    "Arched gold diadem, sunrise-bright ear-rings",
+    "Brass cuirass like a ring of fire",
+    "Ear-to-ear mouth, four high upper fangs",
+    "Arrow-shaped long ears, blood-red eyes",
+    "Arms reach past the knee; tall, not fat",
+    "Bear-skin loin-wrap over blood-red cloth"
+  ],
+  "drift_check": "Gigantic; blue body, red neck, copper face; green upswept hair; arrow ears; four high fangs; brass cuirass; arched gold diadem. No horns, no troll, no fat belly, never comic.",
+  "tell": "Roars and laughs in battle; bows fully to touch his parents' feet.",
+  "props": [
+    "ghatotkacha_paulastya_bow",
+    "ghatotkacha_chariot",
+    "ghatotkacha_vulture_standard"
+  ],
+  "variants": [
+    {
+      "label": "Born and grown in the hour (S2E06)",
+      "override": {
+        "height_cm": 240,
+        "skin": "#4A5670",
+        "hair": {
+          "style": "bald",
+          "color": "#4A5670"
+        },
+        "headgear": {
+          "type": "none",
+          "color": "#D9A21B",
+          "accent": "#D9A21B",
+          "crest": "none",
+          "feather": false
+        },
+        "upper": {
+          "type": "bare",
+          "color": "#4A5670",
+          "accent": "#4A5670"
+        },
+        "lower": {
+          "type": "loincloth",
+          "color": "#7A5A3A",
+          "border": "#7A5A3A",
+          "pattern": "plain"
+        },
+        "jewellery": {
+          "metal": "#D9A21B",
+          "collar": "none",
+          "earrings": "none",
+          "armlets": false,
+          "bracelets": "none",
+          "anklets": false,
+          "necklace": "none",
+          "sacred_thread": false,
+          "garland": "none"
+        },
+        "held": {
+          "right": null,
+          "left": null,
+          "back": null
+        },
+        "pose": "namaste"
+      }
+    }
+  ],
+  "canon_notes": [
+    "Grows to a youth within the hour of birth (B01 18129-18132)",
+    "No Barbarika (not in Ganguli)",
+    "Never comic or cute",
+    "Death: tipping silhouette only, no bodies under him",
+    "No boar tusks, no horns: four high upper teeth"
+  ],
+  "sources": [
+    "Ganguli B01 18122-18151 (birth, bald pot-head)",
+    "Ganguli B07 23268-23303 (war description, car, standard, bow)",
+    "Ganguli B07 4093-4101 (vulture standard, Paulastya)",
+    "Ganguli B07 24008-24030 (death)"
+  ]
+}

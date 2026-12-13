@@ -1,0 +1,138 @@
+{
+  "tag": "parashurama",
+  "name": "Parashurama",
+  "title": "Rama of Bhrigu's race, warrior-sage",
+  "stage": "Teacher in the forest (main descriptor)",
+  "passport": "studio/cast/parashurama/passport.md",
+  "kind": "sage",
+  "sex": "male",
+  "age": 70,
+  "height_cm": 190,
+  "build": "athletic",
+  "skin": "#6E4430",
+  "hair": {
+    "style": "jata",
+    "color": "#EDEBE4"
+  },
+  "beard": {
+    "style": "long_white_sage",
+    "color": "#EDEBE4"
+  },
+  "headgear": {
+    "type": "none",
+    "color": "#EDEBE4",
+    "accent": "#B5AFA4",
+    "crest": "none",
+    "feather": false
+  },
+  "mark": {
+    "type": "ash",
+    "color": "#B5AFA4"
+  },
+  "upper": {
+    "type": "deerskin",
+    "color": "#B07A45",
+    "accent": "#6E4A2A"
+  },
+  "uttariya": {
+    "type": "none",
+    "color": "#B07A45",
+    "border": "#6E4A2A"
+  },
+  "lower": {
+    "type": "bark_skirt",
+    "color": "#6E5236",
+    "border": "#5A4028",
+    "pattern": "plain"
+  },
+  "girdle": {
+    "type": "rope",
+    "color": "#9A8A5A"
+  },
+  "jewellery": {
+    "metal": "#6E5236",
+    "collar": "none",
+    "earrings": "none",
+    "armlets": false,
+    "bracelets": "none",
+    "anklets": false,
+    "necklace": "none",
+    "sacred_thread": false,
+    "garland": "none"
+  },
+  "feet": "bare",
+  "held": {
+    "right": "parashurama_axe",
+    "left": null,
+    "back": "parashurama_bow"
+  },
+  "extras": [
+    "quiver",
+    "ash_body"
+  ],
+  "pose": "weapon_shoulder",
+  "palette": [
+    {
+      "name": "Ash grey",
+      "hex": "#B5AFA4"
+    },
+    {
+      "name": "Iron",
+      "hex": "#45474B"
+    },
+    {
+      "name": "Tawny deer-skin",
+      "hex": "#B07A45"
+    },
+    {
+      "name": "Bark brown",
+      "hex": "#6E5236"
+    },
+    {
+      "name": "Deep warm brown skin",
+      "hex": "#6E4430"
+    }
+  ],
+  "callouts": [
+    "Crescent-bladed iron axe over the R shoulder",
+    "White matted locks piled high, ropes to back",
+    "Long white beard, heavy white brows",
+    "Grey ash on forehead, arms and chest",
+    "Tawny SPOTTED deer-skin, never Drona's black",
+    "Short bark cloth, rope belt",
+    "Great bow and quiver on his back",
+    "Leather finger guards on the right hand"
+  ],
+  "drift_check": "Old but powerful, never frail; white locks and beard; tawny spotted deer-skin; the axe in every standing shot; not blue, no halo.",
+  "tell": "Sits like a stone, rises in one motion; wrath shows as a smile.",
+  "props": [
+    "parashurama_axe",
+    "parashurama_bow",
+    "parashurama_war_car"
+  ],
+  "variants": [
+    {
+      "label": "Battle with Bhishma",
+      "override": {
+        "held": {
+          "right": null,
+          "left": "parashurama_bow",
+          "back": "parashurama_axe"
+        },
+        "pose": "holds_weapon_low"
+      }
+    }
+  ],
+  "canon_notes": [
+    "Curse on Karna is for the lie about his birth, not hatred of Kshatriyas (B12 299-315)",
+    "Called 'Rama' in Ganguli; series name Parashurama",
+    "No metal armour even in battle: his armour is the Vedas (B05 21500-21502)",
+    "No blood on screen (worm bite, blood lakes spoken of only)"
+  ],
+  "sources": [
+    "Ganguli B05 21096-21104 (matted locks, deer-skins, bow, sword, axe)",
+    "Ganguli B05 21496-21519 (war car, finger guards, Akritavrana)",
+    "Ganguli B12 247-315 (Karna's curse)",
+    "Ganguli B05 11145-11160 (meets Krishna)"
+  ]
+}

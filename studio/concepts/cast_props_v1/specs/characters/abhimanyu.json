@@ -1,0 +1,176 @@
+{
+  "tag": "abhimanyu",
+  "name": "Abhimanyu",
+  "title": "Son of Arjuna and Subhadra",
+  "stage": "War, S5E17 to S6E19 (main descriptor)",
+  "passport": "studio/cast/abhimanyu/passport.md",
+  "kind": "human",
+  "sex": "male",
+  "age": 16,
+  "height_cm": 174,
+  "build": "athletic",
+  "skin": "#A8713F",
+  "hair": {
+    "style": "curly_long",
+    "color": "#121014"
+  },
+  "beard": {
+    "style": "none",
+    "color": "#121014"
+  },
+  "headgear": {
+    "type": "crown_low",
+    "color": "#D9A21B",
+    "accent": "#1E8C7E",
+    "crest": "peacock_feather",
+    "feather": false
+  },
+  "mark": {
+    "type": "none",
+    "color": "#D9A21B"
+  },
+  "upper": {
+    "type": "scale_mail",
+    "color": "#D9A21B",
+    "accent": "#176079"
+  },
+  "uttariya": {
+    "type": "none",
+    "color": "#176079",
+    "border": "#D9A21B"
+  },
+  "lower": {
+    "type": "dhoti_short",
+    "color": "#176079",
+    "border": "#D9A21B",
+    "pattern": "plain"
+  },
+  "girdle": {
+    "type": "sash",
+    "color": "#E8C23A"
+  },
+  "jewellery": {
+    "metal": "#D9A21B",
+    "collar": "thin",
+    "earrings": "studs",
+    "armlets": true,
+    "bracelets": "wide",
+    "anklets": false,
+    "necklace": "none",
+    "sacred_thread": false,
+    "garland": "none"
+  },
+  "feet": "bare",
+  "held": {
+    "right": null,
+    "left": "abhimanyu_raudra_bow",
+    "back": null
+  },
+  "extras": [
+    "quiver",
+    "shield"
+  ],
+  "pose": "holds_weapon_low",
+  "palette": [
+    {
+      "name": "Peacock teal",
+      "hex": "#176079"
+    },
+    {
+      "name": "Mail gold",
+      "hex": "#D9A21B"
+    },
+    {
+      "name": "Karnikara yellow",
+      "hex": "#E8C23A"
+    },
+    {
+      "name": "Skin golden-brown",
+      "hex": "#A8713F"
+    },
+    {
+      "name": "Curl black",
+      "hex": "#121014"
+    }
+  ],
+  "callouts": [
+    "Sixteen: beardless round full-moon face",
+    "Jaw-length black curls, loose at the temples",
+    "Small gold peacock-crest crown, one blue-green stone",
+    "Golden scale mail, teal cord lacing at sides",
+    "Teal silk dhoti girded high, gold border",
+    "Karnikara-yellow sash knotted at the hip",
+    "Gold bracers, leather finger guard; bare feet",
+    "Gold where Arjuna is silver; a little shorter"
+  ],
+  "drift_check": "Beardless full-moon face, jaw-length curls, golden mail, peacock-crest crown, teal and gold with a yellow sash. No moustache, no silver armour, no blood.",
+  "tell": "Laughs before danger; chin up when he answers his elders.",
+  "props": [
+    "abhimanyu_raudra_bow",
+    "abhimanyu_chariot_wheel",
+    "abhimanyu_karnikara_standard",
+    "abhimanyu_gem_sword"
+  ],
+  "variants": [
+    {
+      "label": "Bridegroom (S4E15)",
+      "override": {
+        "upper": {
+          "type": "bare",
+          "color": "#176079",
+          "accent": "#D9A21B"
+        },
+        "uttariya": {
+          "type": "left_shoulder",
+          "color": "#176079",
+          "border": "#D9A21B"
+        },
+        "jewellery": {
+          "metal": "#D9A21B",
+          "collar": "thin",
+          "earrings": "studs",
+          "armlets": true,
+          "bracelets": "wide",
+          "anklets": false,
+          "necklace": "none",
+          "sacred_thread": true,
+          "garland": "flowers"
+        },
+        "held": {
+          "right": null,
+          "left": null,
+          "back": null
+        },
+        "extras": [],
+        "pose": "hands_folded"
+      }
+    },
+    {
+      "label": "The wheel, thirteenth day (S6E19)",
+      "override": {
+        "hair": {
+          "style": "curly_long",
+          "color": "#121014"
+        },
+        "held": {
+          "right": "abhimanyu_chariot_wheel",
+          "left": null,
+          "back": null
+        },
+        "extras": [],
+        "pose": "weapon_shoulder"
+      }
+    }
+  ],
+  "canon_notes": [
+    "Two standards in Ganguli (peacock B07 4091, karnikara B07 5521); S6E19 uses karnikara; never both on one pole",
+    "No womb learning: taught by his father (B07 5418-5422)",
+    "Six car-warriors, then a mace blow; bloodless, no ring of swords"
+  ],
+  "sources": [
+    "Ganguli B01 23797-23811 (birth, bull's eyes, moon)",
+    "Ganguli B07 5520-5523 (golden mail, karnikara standard)",
+    "Ganguli B07 4102-4105 (Raudra bow)",
+    "Ganguli B07 6720-6732 (sword, shield, car-wheel)"
+  ]
+}

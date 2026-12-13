@@ -1,0 +1,136 @@
+{
+  "tag": "fisher_chief",
+  "name": "The fisher chief",
+  "title": "Chief of the fishermen, Satyavati's foster father",
+  "stage": "His court, S1E02 sc14 (main descriptor)",
+  "passport": "studio/cast/fisher_chief/passport.md",
+  "kind": "human",
+  "sex": "male",
+  "age": 60,
+  "height_cm": 168,
+  "build": "heavy",
+  "skin": "#5E3B24",
+  "hair": {
+    "style": "top_knot",
+    "color": "#9A958C"
+  },
+  "beard": {
+    "style": "short",
+    "color": "#9A958C"
+  },
+  "headgear": {
+    "type": "none",
+    "color": "#C9A43A",
+    "accent": "#C9A43A",
+    "crest": "none",
+    "feather": false
+  },
+  "mark": {
+    "type": "none",
+    "color": "#EDE7DA"
+  },
+  "upper": {
+    "type": "bare",
+    "color": "#7A5E3E",
+    "accent": "#6E6A5E"
+  },
+  "uttariya": {
+    "type": "left_shoulder",
+    "color": "#C9A43A",
+    "border": "#C9A43A"
+  },
+  "lower": {
+    "type": "dhoti_short",
+    "color": "#7A5E3E",
+    "border": "#6E6A5E",
+    "pattern": "plain"
+  },
+  "girdle": {
+    "type": "none",
+    "color": "#7A5E3E"
+  },
+  "jewellery": {
+    "metal": "#A65A2E",
+    "collar": "none",
+    "earrings": "hoops",
+    "armlets": false,
+    "bracelets": "none",
+    "anklets": false,
+    "necklace": "beads",
+    "sacred_thread": false,
+    "garland": "none"
+  },
+  "feet": "bare",
+  "held": {
+    "right": "fisher_chief_staff",
+    "left": null,
+    "back": null
+  },
+  "extras": [],
+  "pose": "staff",
+  "palette": [
+    {
+      "name": "Net brown",
+      "hex": "#7A5E3E"
+    },
+    {
+      "name": "River-mud grey",
+      "hex": "#6E6A5E"
+    },
+    {
+      "name": "Shell white",
+      "hex": "#EDE7DA"
+    },
+    {
+      "name": "Faded turmeric",
+      "hex": "#C9A43A"
+    },
+    {
+      "name": "Copper",
+      "hex": "#A65A2E"
+    }
+  ],
+  "callouts": [
+    "Barrel chest, heavy shoulders, net-hauler's arms",
+    "Full grey beard cut short and square",
+    "Grey knot tied with faded turmeric cloth",
+    "Cord of white cowries, red clay beads",
+    "Copper rings in the ears; no gold, no silk",
+    "Knee-length net-brown dhoti tied high",
+    "Turmeric shoulder cloth: family link to Satyavati",
+    "Carved wooden staff of office (design)"
+  ],
+  "drift_check": "Broad, grey-bearded, weathered, shells and turmeric, no gold. Shrewd, not greedy; never grovels. No crown, silk or gold.",
+  "tell": "Bargains courteously, smiling a little, eyes never leaving the other man.",
+  "props": [
+    "fisher_chief_staff"
+  ],
+  "variants": [
+    {
+      "label": "The landing (E02-12)",
+      "override": {
+        "uttariya": {
+          "type": "none",
+          "color": "#C9A43A",
+          "border": "#C9A43A"
+        },
+        "held": {
+          "right": null,
+          "left": null,
+          "back": null
+        },
+        "pose": "stand"
+      }
+    }
+  ],
+  "canon_notes": [
+    "Never named: not Dasharaj (B01 12281, 12343, 12347)",
+    "Foster father: Satyavati was fish-born (B01 7446-7477)",
+    "The vow is Devavrata's offer; he never demands celibacy"
+  ],
+  "sources": [
+    "Ganguli B01 7472-7477 (the girl given to the fishermen)",
+    "B01 12279-12297 (pledge asked of Shantanu)",
+    "B01 12340-12403 (court, the vow)"
+  ]
+}

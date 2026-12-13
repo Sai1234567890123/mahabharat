@@ -1,0 +1,32 @@
+{
+  "id": "viswamitra_kamandalu",
+  "name": "Viswamitra's kamandalu",
+  "owners": [
+    "viswamitra"
+  ],
+  "type": "kamandalu",
+  "length_m": 0.3,
+  "palette": [
+    {
+      "name": "Fired clay",
+      "hex": "#8E5A3A"
+    },
+    {
+      "name": "Clay shadow",
+      "hex": "#6A4028"
+    }
+  ],
+  "params": {
+    "body": "#8E5A3A",
+    "accent": "#6A4028",
+    "ornament": "none"
+  },
+  "callouts": [
+    "Plain clay water pot with spout",
+    "Sits beside him on the rock (design)"
+  ],
+  "canon": "Design; Ganguli describes only his penance (B01 8809-8812).",
+  "sources": [
+    "Ganguli B01 8809-8812"
+  ]
+}

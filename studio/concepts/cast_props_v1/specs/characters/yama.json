@@ -1,0 +1,165 @@
+{
+  "tag": "yama",
+  "name": "Yama",
+  "title": "Lord of the dead, god of justice (alias Dharma)",
+  "stage": "Yama, red attire (main descriptor; S4E11, S4E12, Savitri's tale)",
+  "kind": "deity",
+  "sex": "male",
+  "age": 50,
+  "height_cm": 200,
+  "build": "heavy",
+  "skin": "#2F2622",
+  "hair": {
+    "style": "shoulder",
+    "color": "#0E0B0A"
+  },
+  "beard": {
+    "style": "short",
+    "color": "#0E0B0A"
+  },
+  "headgear": {
+    "type": "diadem",
+    "color": "#D9A21B",
+    "accent": "#7E1E1A",
+    "crest": "jewel",
+    "feather": false
+  },
+  "mark": {
+    "type": "none",
+    "color": "#000000"
+  },
+  "upper": {
+    "type": "bare",
+    "color": "#7E1E1A",
+    "accent": "#D9A21B"
+  },
+  "uttariya": {
+    "type": "left_shoulder",
+    "color": "#7E1E1A",
+    "border": "#D9A21B"
+  },
+  "lower": {
+    "type": "dhoti_long",
+    "color": "#7E1E1A",
+    "border": "#D9A21B",
+    "pattern": "plain"
+  },
+  "girdle": {
+    "type": "sash",
+    "color": "#7E1E1A"
+  },
+  "jewellery": {
+    "metal": "#D9A21B",
+    "collar": "broad",
+    "earrings": "hoops",
+    "armlets": true,
+    "bracelets": "none",
+    "anklets": false,
+    "necklace": "none",
+    "sacred_thread": false,
+    "garland": "none"
+  },
+  "feet": "bare",
+  "held": {
+    "right": "yama_mace",
+    "left": "yama_pasha",
+    "back": null
+  },
+  "extras": [],
+  "pose": "holds_weapon_low",
+  "palette": [
+    {
+      "name": "Skin umber-black",
+      "hex": "#2F2622"
+    },
+    {
+      "name": "Madder red",
+      "hex": "#7E1E1A"
+    },
+    {
+      "name": "Gold",
+      "hex": "#D9A21B"
+    },
+    {
+      "name": "Dark rope",
+      "hex": "#3A2E26"
+    },
+    {
+      "name": "Aura violet",
+      "hex": "#4E3A86"
+    },
+    {
+      "name": "Dharma white",
+      "hex": "#F3F0E6"
+    }
+  ],
+  "callouts": [
+    "Tall gold diadem, dark-red stone in front",
+    "Very dark umber skin, never blue or green",
+    "Short square black beard",
+    "Deep red-brown irises, never glowing",
+    "Madder-red silk dhoti and uttariya",
+    "Noose in left hand, mace in right",
+    "No buffalo, horns, fangs or skulls",
+    "Comes on a floating dark car"
+  ],
+  "drift_check": "Very dark skin, dark red irises, square black beard, tall gold diadem. Yama: madder red, noose left, mace right. Dharma: white and gold, empty hands.",
+  "tell": "Absolute stillness and a level gaze; never hurries or raises his voice. As Dharma he smiles slowly; as Yama he does not.",
+  "props": [
+    "yama_mace",
+    "yama_pasha",
+    "yama_car"
+  ],
+  "variants": [
+    {
+      "label": "Dharma, god of justice (S1E03-04)",
+      "override": {
+        "headgear": {
+          "type": "diadem",
+          "color": "#D9A21B",
+          "accent": "#F3F0E6",
+          "crest": "jewel",
+          "feather": false
+        },
+        "upper": {
+          "type": "bare",
+          "color": "#F3F0E6",
+          "accent": "#D9A21B"
+        },
+        "uttariya": {
+          "type": "left_shoulder",
+          "color": "#F3F0E6",
+          "border": "#D9A21B"
+        },
+        "lower": {
+          "type": "dhoti_long",
+          "color": "#F3F0E6",
+          "border": "#D9A21B",
+          "pattern": "temple_border"
+        },
+        "girdle": {
+          "type": "sash",
+          "color": "#D9A21B"
+        },
+        "held": {
+          "right": null,
+          "left": null,
+          "back": null
+        },
+        "pose": "blessing"
+      }
+    }
+  ],
+  "canon_notes": [
+    "No buffalo: he comes 'on his car' (CANON_WARNINGS; fix owed in PLAN-054)",
+    "Of great beauty, not a fanged demon",
+    "Yama and Dharma are one god, one face; only costume changes",
+    "S1E04 summons is smiling and bloodless"
+  ],
+  "sources": [
+    "Ganguli B03 31236-31240 (red attire, diadem, darkish hue, red eyes, noose)",
+    "Ganguli B03 4565-4613 (mace, car, voice)",
+    "Ganguli B01 14415-14416 (Dharma's car resplendent as the Sun)"
+  ],
+  "passport": "studio/cast/yama/passport.md"
+}

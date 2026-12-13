@@ -1,0 +1,174 @@
+{
+  "tag": "balarama",
+  "name": "Balarama",
+  "title": "Elder brother of Krishna, Yadava hero, plough-bearer",
+  "stage": "Main descriptor, S2E07 to S6E22 (Raivataka, universal form, the mace duel)",
+  "passport": "studio/cast/balarama/passport.md",
+  "kind": "human",
+  "sex": "male",
+  "age": 40,
+  "height_cm": 196,
+  "build": "heavy",
+  "skin": "#F3EEE2",
+  "hair": {
+    "style": "top_knot",
+    "color": "#18161A"
+  },
+  "beard": {
+    "style": "short",
+    "color": "#18161A"
+  },
+  "headgear": {
+    "type": "diadem",
+    "color": "#E6D7A8",
+    "crest": "jewel",
+    "feather": false,
+    "accent": "#E6D7A8"
+  },
+  "mark": {
+    "type": "none",
+    "color": "#F3EEE2"
+  },
+  "upper": {
+    "type": "bare",
+    "color": "#F3EEE2",
+    "accent": "#E6D7A8"
+  },
+  "uttariya": {
+    "type": "both_shoulders",
+    "color": "#3F5A9E",
+    "border": "#E6D7A8"
+  },
+  "lower": {
+    "type": "dhoti_long",
+    "color": "#3F5A9E",
+    "border": "#E6D7A8",
+    "pattern": "plain"
+  },
+  "girdle": {
+    "type": "sash",
+    "color": "#3F5A9E"
+  },
+  "jewellery": {
+    "metal": "#E6D7A8",
+    "collar": "broad",
+    "earrings": "kundala",
+    "armlets": true,
+    "bracelets": "wide",
+    "anklets": false,
+    "necklace": "none",
+    "sacred_thread": false,
+    "garland": "flowers"
+  },
+  "feet": "bare",
+  "held": {
+    "right": "balarama_hala",
+    "left": null,
+    "back": null
+  },
+  "extras": [],
+  "pose": "staff",
+  "palette": [
+    {
+      "name": "Indigo silk",
+      "hex": "#3F5A9E"
+    },
+    {
+      "name": "Ivory skin, sandal paste",
+      "hex": "#F3EEE2"
+    },
+    {
+      "name": "White gold",
+      "hex": "#E6D7A8"
+    },
+    {
+      "name": "Palmyra green-gold (banner)",
+      "hex": "#8C8A3A"
+    },
+    {
+      "name": "Black hair",
+      "hex": "#18161A"
+    }
+  ],
+  "callouts": [
+    "Fair ivory skin, never blue: Krishna is the dark one",
+    "Indigo-blue silk, brighter and more violet than Arjuna",
+    "High topknot, white-gold band, coiled-snake ornament",
+    "White-gold ear-rings shaped like palmyra fans",
+    "White sandal-paste on chest and arms",
+    "Wild-flower garland to the knees",
+    "Plough (hala) held upright like a staff",
+    "196 cm, massive, round-shouldered; taller than Krishna"
+  ],
+  "drift_check": "Taller and fairer than Krishna; indigo-blue silk; white-gold plough; palmyra banner; wild-flower garland; topknot with snake ornament. Dark skin, yellow cloth or a Krishna-like crown fails.",
+  "tell": "Big open gestures, both arms raised in anger; laughs loudly; calms when Krishna puts a hand on his chest.",
+  "props": [
+    "balarama_hala",
+    "balarama_palmyra_standard",
+    "balarama_car",
+    "balarama_teaching_mace"
+  ],
+  "variants": [
+    {
+      "label": "Young Balarama, S3E09 painted card (about 16)",
+      "override": {
+        "beard": {
+          "style": "none",
+          "color": "#18161A"
+        },
+        "build": "athletic",
+        "uttariya": {
+          "type": "both_shoulders",
+          "color": "#3F5A9E",
+          "border": "#3F5A9E"
+        },
+        "lower": {
+          "type": "dhoti_short",
+          "color": "#3F5A9E",
+          "border": "#3F5A9E",
+          "pattern": "plain"
+        },
+        "jewellery": {
+          "metal": "#E6D7A8",
+          "collar": "none",
+          "earrings": "studs",
+          "armlets": false,
+          "bracelets": "thin",
+          "anklets": false,
+          "necklace": "none",
+          "sacred_thread": false,
+          "garland": "flowers"
+        },
+        "held": {
+          "right": null,
+          "left": null,
+          "back": null
+        },
+        "pose": "stand"
+      }
+    },
+    {
+      "label": "Mace-teacher flashback (only if an episode needs it)",
+      "override": {
+        "held": {
+          "right": "balarama_teaching_mace",
+          "left": null,
+          "back": null
+        },
+        "pose": "holds_weapon_low"
+      }
+    }
+  ],
+  "canon_notes": [
+    "Fair, in blue robes; Krishna dark: 'like the Sun and the Moon' (B09 7966-7968)",
+    "Owns the plough for his weapon (B09 4570); mace names Saunanda and Sunanda are Puranic: never name a mace",
+    "No Subhadra-for-Duryodhana match in Ganguli (B01 23628-23653)",
+    "Never strikes or curses Bhima: Krishna holds him (B09 7962-7967)"
+  ],
+  "sources": [
+    "Ganguli B01 23628-23630 (white as Kailasa, wild-flower garlands, blue robes)",
+    "Ganguli B09 4566-4607 (palmyra banner, plough, blue robes, fair)",
+    "Ganguli B09 5036-5040 (white sandal-paste)",
+    "Ganguli B09 7962-7969 (rushes with the plough, held by Krishna)"
+  ]
+}

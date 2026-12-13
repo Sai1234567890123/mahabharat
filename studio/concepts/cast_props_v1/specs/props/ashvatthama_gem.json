@@ -1,0 +1,36 @@
+{
+  "id": "ashvatthama_gem",
+  "name": "The gem on Ashvatthama's head",
+  "owners": [
+    "ashvatthama"
+  ],
+  "type": "jewel",
+  "length_m": 0.025,
+  "palette": [
+    {
+      "name": "Moonstone",
+      "hex": "#DCE8F0"
+    },
+    {
+      "name": "Pale glow",
+      "hex": "#F4F8FB"
+    }
+  ],
+  "params": {
+    "body": "#DCE8F0",
+    "accent": "#F4F8FB",
+    "ornament": "none"
+  },
+  "callouts": [
+    "Smooth oval cabochon, thumbnail size",
+    "Set in the skin, no metal mount",
+    "Faint glow on the gem only, never the skin",
+    "Given up in S7E23: small smooth pale mark, no wound"
+  ],
+  "canon": "'Drona's son hath a gem on his head, born with him' (B10 1667-1668); handed over: 'Here is this gem' (B10 2025).",
+  "sources": [
+    "Ganguli B10 1667-1669",
+    "Ganguli B10 2010-2027",
+    "Ganguli B10 2113-2117"
+  ]
+}

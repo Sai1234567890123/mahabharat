@@ -1,0 +1,120 @@
+{
+  "tag": "durvasa",
+  "name": "Durvasa",
+  "title": "The terrible Brahmana of rigid vows",
+  "stage": "Guest in Kuntibhoja's house, S1E04 sc01 (main descriptor)",
+  "passport": "studio/cast/durvasa/passport.md",
+  "kind": "sage",
+  "sex": "male",
+  "age": 100,
+  "height_cm": 196,
+  "build": "elder_frail",
+  "skin": "#7A6848",
+  "hair": {
+    "style": "wild",
+    "color": "#B9B6AE"
+  },
+  "beard": {
+    "style": "long",
+    "color": "#B9B6AE"
+  },
+  "headgear": {
+    "type": "none",
+    "color": "#B9B6AE",
+    "accent": "#B9B6AE",
+    "crest": "none",
+    "feather": false
+  },
+  "mark": {
+    "type": "none",
+    "color": "#B9B6AE"
+  },
+  "upper": {
+    "type": "bark",
+    "color": "#7D7366",
+    "accent": "#5E564C"
+  },
+  "uttariya": {
+    "type": "none",
+    "color": "#7D7366",
+    "border": "#5E564C"
+  },
+  "lower": {
+    "type": "bark_skirt",
+    "color": "#7D7366",
+    "border": "#5E564C",
+    "pattern": "plain"
+  },
+  "girdle": {
+    "type": "rope",
+    "color": "#6A6052"
+  },
+  "jewellery": {
+    "metal": "#7D7366",
+    "collar": "none",
+    "earrings": "none",
+    "armlets": false,
+    "bracelets": "none",
+    "anklets": false,
+    "necklace": "rudraksha",
+    "sacred_thread": false,
+    "garland": "none"
+  },
+  "feet": "bare",
+  "held": {
+    "right": "durvasa_vilwa_staff",
+    "left": null,
+    "back": null
+  },
+  "extras": [
+    "ash_body"
+  ],
+  "pose": "staff",
+  "palette": [
+    {
+      "name": "Rag grey-brown",
+      "hex": "#7D7366"
+    },
+    {
+      "name": "Ash",
+      "hex": "#B9B6AE"
+    },
+    {
+      "name": "Vilwa wood",
+      "hex": "#B8A27A"
+    },
+    {
+      "name": "Skin tawny-olive",
+      "hex": "#7A6848"
+    },
+    {
+      "name": "Ember (firelight only)",
+      "hex": "#D2552A"
+    }
+  ],
+  "callouts": [
+    "Taller than any man near him, emaciated",
+    "All sinew and bone, long thin limbs",
+    "Wild ash-grey matted ropes standing out sideways",
+    "Ragged ash-grey beard to the waist",
+    "Hard staring red-rimmed eyes, heavy brows",
+    "Torn patched bark-cloth rags, knotted",
+    "Long knotted pale vilwa staff",
+    "Only one cord of rudraksha; bare cracked feet"
+  ],
+  "drift_check": "Very tall and very thin, wild ash-grey ropes of hair, long ragged beard, rags, pale knotted staff. No plump grandfather, tidy topknot, saffron, gold or green skin.",
+  "tell": "A long unblinking stare before he speaks, then a sudden softening; sits bolt upright, both hands on the staff.",
+  "props": [
+    "durvasa_vilwa_staff"
+  ],
+  "variants": [],
+  "canon_notes": [
+    "'Green and tawny' complexion played as an olive cast and ash, never green skin (B13 25074)",
+    "Gives the mantra foreseeing Pandu's distress, no test or trick (B01 13324-13327)",
+    "Shakuntala's curse is Kalidasa's; he is not in that story"
+  ],
+  "sources": [
+    "Ganguli B13 25074-25077 (green and tawny, rags, vilwa stick, emaciated, tallest)",
+    "Ganguli B01 13319-13330 (the mantra to Pritha)"
+  ]
+}

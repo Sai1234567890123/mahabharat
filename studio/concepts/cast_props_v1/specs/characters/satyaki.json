@@ -1,0 +1,177 @@
+{
+  "tag": "satyaki",
+  "name": "Satyaki (Yuyudhana)",
+  "title": "Yadava car-warrior of the Vrishnis, Arjuna's pupil",
+  "stage": "Main descriptor, S5E16 to S6E20 (war dress)",
+  "passport": "studio/cast/satyaki/passport.md",
+  "kind": "human",
+  "sex": "male",
+  "age": 40,
+  "height_cm": 182,
+  "build": "athletic",
+  "skin": "#8A5A3A",
+  "hair": {
+    "style": "top_knot",
+    "color": "#141210"
+  },
+  "beard": {
+    "style": "short",
+    "color": "#141210"
+  },
+  "headgear": {
+    "type": "none",
+    "color": "#C9963A",
+    "accent": "#C9963A",
+    "crest": "none",
+    "feather": false
+  },
+  "mark": {
+    "type": "none",
+    "color": "#EFE9DA"
+  },
+  "upper": {
+    "type": "cuirass",
+    "color": "#23443A",
+    "accent": "#C9963A"
+  },
+  "uttariya": {
+    "type": "left_shoulder",
+    "color": "#EFE9DA",
+    "border": "#EFE9DA"
+  },
+  "lower": {
+    "type": "dhoti_short",
+    "color": "#EFE9DA",
+    "border": "#23443A",
+    "pattern": "plain"
+  },
+  "girdle": {
+    "type": "gold_belt",
+    "color": "#C9963A"
+  },
+  "jewellery": {
+    "metal": "#C9963A",
+    "collar": "none",
+    "earrings": "studs",
+    "armlets": false,
+    "bracelets": "wide",
+    "anklets": false,
+    "necklace": "medallion",
+    "sacred_thread": false,
+    "garland": "none"
+  },
+  "feet": "sandals",
+  "held": {
+    "right": null,
+    "left": "satyaki_bow",
+    "back": null
+  },
+  "extras": [
+    "quiver"
+  ],
+  "pose": "stand",
+  "palette": [
+    {
+      "name": "Pine green",
+      "hex": "#23443A"
+    },
+    {
+      "name": "Ivory",
+      "hex": "#EFE9DA"
+    },
+    {
+      "name": "Lion gold",
+      "hex": "#C9963A"
+    },
+    {
+      "name": "Silver-white (steeds, banners only)",
+      "hex": "#D9DCDF"
+    },
+    {
+      "name": "Skin",
+      "hex": "#8A5A3A"
+    }
+  ],
+  "callouts": [
+    "Tall, lean, springy lion-like stride",
+    "Pine-green lacquered leather cuirass, gold rivets",
+    "Gold lion's mask at the centre of the chest",
+    "Gold ear-rings shaped as small lion heads",
+    "High knot bound with a gold cord: no crown",
+    "Ivory dhoti girded high, broad pine-green border",
+    "Long dark bow with gold bands; short broad sword",
+    "Narrow ivory uttariya crossed over the chest"
+  ],
+  "drift_check": "Lean, tall, about forty, short close black beard, high knot with gold cord, pine-green and ivory with gold, lion mask. A crown, silver armour, olive or bronze cloth, a stocky build or a grey beard in S5-S7 fails.",
+  "tell": "Sees it first, eyes moving across faces; laughs while he warns; always at someone's right arm.",
+  "props": [
+    "satyaki_bow",
+    "satyaki_standard",
+    "satyaki_conch",
+    "satyaki_sword"
+  ],
+  "variants": [
+    {
+      "label": "Oghavati night (S7E23), no cuirass",
+      "override": {
+        "upper": {
+          "type": "bare",
+          "color": "#EFE9DA",
+          "accent": "#C9963A"
+        },
+        "extras": [],
+        "held": {
+          "right": "satyaki_sword",
+          "left": null,
+          "back": null
+        }
+      }
+    },
+    {
+      "label": "Prabhasa, 36 years on (S7, if used)",
+      "override": {
+        "hair": {
+          "style": "top_knot",
+          "color": "#E8E4DC"
+        },
+        "beard": {
+          "style": "short",
+          "color": "#E8E4DC"
+        },
+        "upper": {
+          "type": "bare",
+          "color": "#EFE9DA",
+          "accent": "#C9963A"
+        },
+        "extras": [],
+        "jewellery": {
+          "metal": "#C9963A",
+          "collar": "none",
+          "earrings": "studs",
+          "armlets": false,
+          "bracelets": "none",
+          "anklets": false,
+          "necklace": "none",
+          "sacred_thread": false,
+          "garland": "flowers"
+        },
+        "held": {
+          "right": null,
+          "left": null,
+          "back": null
+        }
+      }
+    }
+  ],
+  "canon_notes": [
+    "Steeds silver-white (B07 3925, 14805, 17802); one 'hue of gold' line (B07 13896-13897): passport locks silver",
+    "Ganguli names no conch for him: do not invent a name",
+    "Not Krishna's charioteer: Daruka drives; Satyaki rides beside him"
+  ],
+  "sources": [
+    "Ganguli B07 13899-13915 (lion standard, cloud-white banners, bow, armour)",
+    "Ganguli B07 20250 (lotus eyes, lion teeth)",
+    "Ganguli B07 17869 (sportive tread of the lion)",
+    "Ganguli B06 3487-3489 (blows his conch)"
+  ]
+}

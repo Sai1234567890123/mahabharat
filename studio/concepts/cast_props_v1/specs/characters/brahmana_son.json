@@ -1,0 +1,111 @@
+{
+  "tag": "brahmana_son",
+  "name": "The Brahmana's son",
+  "title": "Little boy of Ekachakra",
+  "stage": "E06-14-03, S2E06 sc14 (one shot)",
+  "passport": "studio/cast/brahmana_son/passport.md",
+  "kind": "child",
+  "sex": "male",
+  "age": 4,
+  "height_cm": 100,
+  "build": "child",
+  "skin": "#9A6644",
+  "hair": {
+    "style": "shaved_tuft",
+    "color": "#141210"
+  },
+  "beard": {
+    "style": "none",
+    "color": "#141210"
+  },
+  "headgear": {
+    "type": "none",
+    "color": "#1E1C1A",
+    "accent": "#1E1C1A",
+    "crest": "none",
+    "feather": false
+  },
+  "mark": {
+    "type": "none",
+    "color": "#1E1C1A"
+  },
+  "upper": {
+    "type": "bare",
+    "color": "#9A6644",
+    "accent": "#1E1C1A"
+  },
+  "uttariya": {
+    "type": "none",
+    "color": "#E3D9C6",
+    "border": "#E3D9C6"
+  },
+  "lower": {
+    "type": "loincloth",
+    "color": "#E3D9C6",
+    "border": "#E3D9C6",
+    "pattern": "plain"
+  },
+  "girdle": {
+    "type": "rope",
+    "color": "#1E1C1A"
+  },
+  "jewellery": {
+    "metal": "#7A5434",
+    "collar": "none",
+    "earrings": "none",
+    "armlets": false,
+    "bracelets": "none",
+    "anklets": false,
+    "necklace": "beads",
+    "sacred_thread": false,
+    "garland": "none"
+  },
+  "feet": "bare",
+  "held": {
+    "right": "brahmana_son_grass_blade",
+    "left": null,
+    "back": null
+  },
+  "extras": [],
+  "pose": "stand",
+  "palette": [
+    {
+      "name": "Warm brown skin",
+      "hex": "#9A6644"
+    },
+    {
+      "name": "Undyed cotton",
+      "hex": "#E3D9C6"
+    },
+    {
+      "name": "Black thread",
+      "hex": "#1E1C1A"
+    },
+    {
+      "name": "Grass green",
+      "hex": "#7EA04A"
+    }
+  ],
+  "callouts": [
+    "About four, chubby cheeks, round belly",
+    "Shaven head, tuft tied with black thread",
+    "Black thread with one wooden bead",
+    "Tiny undyed cotton loincloth",
+    "Blade of grass held up like a sword",
+    "Big bright eyes wide with delight"
+  ],
+  "drift_check": "Small boy of four, shaven head with tuft, undyed loincloth, the green grass blade always in his fist.",
+  "tell": "The only dry eyes in the room: he lisps his line in glee.",
+  "props": [
+    "brahmana_son_grass_blade"
+  ],
+  "variants": [],
+  "canon_notes": [
+    "Unnamed in Ganguli; age is a design choice",
+    "His line turns the scene: joy returns, Kunti steps in"
+  ],
+  "sources": [
+    "Ganguli B01 18481-18490",
+    "Ganguli B01 18554-18555"
+  ]
+}

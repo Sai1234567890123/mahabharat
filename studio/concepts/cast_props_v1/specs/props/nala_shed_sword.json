@@ -1,0 +1,40 @@
+{
+  "id": "nala_shed_sword",
+  "name": "The sword in the shed",
+  "owners": [
+    "nala"
+  ],
+  "type": "sword",
+  "length_m": 0.8,
+  "palette": [
+    {
+      "name": "Iron",
+      "hex": "#6E7074"
+    },
+    {
+      "name": "Moon-line edge",
+      "hex": "#C9D3E6"
+    },
+    {
+      "name": "Plain grip",
+      "hex": "#4A3A2A"
+    }
+  ],
+  "params": {
+    "body": "#6E7074",
+    "metal": "#6E7074",
+    "accent": "#C9D3E6",
+    "wood": "#4A3A2A",
+    "ornament": "none"
+  },
+  "callouts": [
+    "Plain leaf-shaped iron blade",
+    "No hilt jewels",
+    "Always a moon-line silhouette",
+    "Not his: found lying by the shed"
+  ],
+  "canon": "\"a handsome sword lying\" unsheathed by the shed; he cuts half her cloth with it (B03 6379-6382).",
+  "sources": [
+    "Ganguli B03 6374-6382"
+  ]
+}

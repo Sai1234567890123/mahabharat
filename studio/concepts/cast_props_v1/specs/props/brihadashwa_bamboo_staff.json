@@ -1,0 +1,38 @@
+{
+  "id": "brihadashwa_bamboo_staff",
+  "name": "Brihadashwa's bamboo staff",
+  "owners": [
+    "brihadashwa"
+  ],
+  "type": "staff",
+  "length_m": 1.7,
+  "palette": [
+    {
+      "name": "Bamboo",
+      "hex": "#B8A060"
+    },
+    {
+      "name": "Node ring",
+      "hex": "#8A7440"
+    },
+    {
+      "name": "Wet sheen",
+      "hex": "#7E8A8E"
+    }
+  ],
+  "params": {
+    "body": "#B8A060",
+    "wood": "#B8A060",
+    "accent": "#8A7440",
+    "ornament": "rings"
+  },
+  "callouts": [
+    "Plain bamboo, visible nodes",
+    "Shoulder height, no metal tip",
+    "Darkened by rain at the top"
+  ],
+  "canon": "Design; Ganguli gives no description of the Rishi or his things (B03 5654-5662).",
+  "sources": [
+    "brihadashwa passport v2, Props (design)"
+  ]
+}

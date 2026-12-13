@@ -1,0 +1,40 @@
+{
+  "name": "Surya's copper vessel",
+  "owners": [
+    "draupadi",
+    "yudhishthira"
+  ],
+  "type": "vessel",
+  "length_m": 0.28,
+  "palette": [
+    {
+      "name": "Beaten copper",
+      "hex": "#B4673A"
+    },
+    {
+      "name": "Copper shadow",
+      "hex": "#6E3A1E"
+    },
+    {
+      "name": "Rice white",
+      "hex": "#EFE7D6"
+    }
+  ],
+  "params": {
+    "body": "#B4673A",
+    "metal": "#6E3A1E",
+    "accent": "#EFE7D6",
+    "ornament": "none"
+  },
+  "callouts": [
+    "Plain beaten copper bowl, hammer marks",
+    "No glow on the metal",
+    "Feeds all until Panchali has eaten",
+    "'Akshaya patra' is not Ganguli's word"
+  ],
+  "canon": "Surya gives Yudhishthira a copper vessel that yields food for all as long as Panchali has not eaten (B03 596-604).",
+  "sources": [
+    "Ganguli B03-vana 596-604"
+  ],
+  "id": "draupadi_copper_vessel"
+}

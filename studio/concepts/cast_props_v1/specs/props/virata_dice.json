@@ -1,0 +1,38 @@
+{
+  "id": "virata_dice",
+  "name": "Virata's court dice",
+  "owners": [
+    "virata"
+  ],
+  "type": "dice",
+  "length_m": 0.06,
+  "palette": [
+    {
+      "name": "Ivory",
+      "hex": "#EDE6D4"
+    },
+    {
+      "name": "Gold pips",
+      "hex": "#D9A21B"
+    },
+    {
+      "name": "Wood case",
+      "hex": "#6B4E32"
+    }
+  ],
+  "params": {
+    "body": "#EDE6D4",
+    "metal": "#D9A21B",
+    "wood": "#6B4E32",
+    "ornament": "none"
+  },
+  "callouts": [
+    "Court dice set",
+    "The die he strikes Kanka with",
+    "Wide shot only for the blow"
+  ],
+  "canon": "He strikes Yudhishthira (Kanka) in the face with a die (B04 5956-5959).",
+  "sources": [
+    "Ganguli B04 5952-5962"
+  ]
+}

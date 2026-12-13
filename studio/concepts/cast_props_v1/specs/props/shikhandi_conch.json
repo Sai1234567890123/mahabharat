@@ -1,0 +1,33 @@
+{
+  "id": "shikhandi_conch",
+  "name": "Shikhandi's conch",
+  "owners": [
+    "shikhandi"
+  ],
+  "type": "conch",
+  "length_m": 0.32,
+  "palette": [
+    {
+      "name": "Shell white",
+      "hex": "#F1ECE0"
+    },
+    {
+      "name": "Violet cord",
+      "hex": "#7A3E7A"
+    }
+  ],
+  "params": {
+    "body": "#F1ECE0",
+    "accent": "#7A3E7A",
+    "cloth": "#7A3E7A",
+    "ornament": "band"
+  },
+  "callouts": [
+    "Plain conch",
+    "Violet cord (design)"
+  ],
+  "canon": "Blown at Kurukshetra, unnamed (B06 3486).",
+  "sources": [
+    "Ganguli B06 3486"
+  ]
+}

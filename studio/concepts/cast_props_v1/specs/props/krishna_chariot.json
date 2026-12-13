@@ -1,0 +1,62 @@
+{
+  "id": "krishna_chariot",
+  "name": "Krishna's car (Garuda standard)",
+  "owners": [
+    "krishna",
+    "daruka"
+  ],
+  "type": "chariot",
+  "length_m": 3.4,
+  "palette": [
+    {
+      "name": "Car white",
+      "hex": "#F2EEE4"
+    },
+    {
+      "name": "Gold",
+      "hex": "#D9A21B"
+    },
+    {
+      "name": "Tiger-skin cover",
+      "hex": "#C98A3A"
+    },
+    {
+      "name": "Sun-wheel gold",
+      "hex": "#E8B83A"
+    },
+    {
+      "name": "Moon-wheel silver",
+      "hex": "#D7DADF"
+    },
+    {
+      "name": "Steed white",
+      "hex": "#F4F2EC"
+    }
+  ],
+  "params": {
+    "body": "#F2EEE4",
+    "metal": "#D9A21B",
+    "accent": "#D7DADF",
+    "cloth": "#C98A3A",
+    "ornament": "sun",
+    "emblem": "garuda",
+    "count": 4,
+    "horses": "#F4F2EC"
+  },
+  "callouts": [
+    "Two wheels like the sun and the moon",
+    "Moon and fish emblems on the body",
+    "Covered with tiger-skins",
+    "Flagstaff with Garuda perched on it",
+    "Rows of tinkling bells, gold ornaments",
+    "Four steeds: Saivya, Sugriva, Meghapushpa, Valahaka",
+    "Steeds white by design (colours not in Ganguli)",
+    "Driver stands: no seat, yoke and pole"
+  ],
+  "canon": "Wheels like sun and moon, tiger-skin covers, Garuda on the flagstaff (B05 11039-11055); large white car with bells (B05 15867-15869).",
+  "sources": [
+    "Ganguli B05 11036-11057",
+    "B05 15867-15869",
+    "B16 205-210 (car and steeds vanish)"
+  ]
+}

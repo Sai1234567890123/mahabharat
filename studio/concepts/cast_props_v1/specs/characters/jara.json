@@ -1,0 +1,162 @@
+{
+  "tag": "jara",
+  "name": "Jara",
+  "title": "Rakshasi, the household goddess Grihadevi",
+  "stage": "Night form at the crossing, S3E09 sc05 E09-05-04 (main descriptor)",
+  "passport": "studio/cast/jara/passport.md",
+  "kind": "rakshasa",
+  "sex": "female",
+  "age": 30,
+  "height_cm": 220,
+  "build": "slim",
+  "skin": "#2C2634",
+  "hair": {
+    "style": "long_loose",
+    "color": "#0E0C12"
+  },
+  "beard": {
+    "style": "none",
+    "color": "#0E0C12"
+  },
+  "headgear": {
+    "type": "none",
+    "color": "#0E0C12",
+    "accent": "#0E0C12",
+    "crest": "none",
+    "feather": false
+  },
+  "mark": {
+    "type": "none",
+    "color": "#2C2634"
+  },
+  "upper": {
+    "type": "breast_band",
+    "color": "#6E2A20",
+    "accent": "#6E2A20"
+  },
+  "uttariya": {
+    "type": "none",
+    "color": "#6E2A20",
+    "border": "#6E2A20"
+  },
+  "lower": {
+    "type": "skirt_long",
+    "color": "#6E2A20",
+    "border": "#5A2018",
+    "pattern": "plain"
+  },
+  "girdle": {
+    "type": "sash",
+    "color": "#5A2018"
+  },
+  "jewellery": {
+    "metal": "#8C6A3A",
+    "collar": "none",
+    "earrings": "none",
+    "armlets": false,
+    "bracelets": "wide",
+    "anklets": false,
+    "necklace": "none",
+    "sacred_thread": false,
+    "garland": "none"
+  },
+  "feet": "bare",
+  "held": {
+    "right": null,
+    "left": null,
+    "back": null
+  },
+  "extras": [],
+  "pose": "stand",
+  "palette": [
+    {
+      "name": "Night indigo-black",
+      "hex": "#1C1A2A"
+    },
+    {
+      "name": "Wrap red-brown",
+      "hex": "#6E2A20"
+    },
+    {
+      "name": "Card red",
+      "hex": "#8E1E22"
+    },
+    {
+      "name": "Card gold",
+      "hex": "#D9A21B"
+    },
+    {
+      "name": "Revealed skin gold",
+      "hex": "#C99B55"
+    },
+    {
+      "name": "Lotus-filament eye",
+      "hex": "#E6C760"
+    }
+  ],
+  "callouts": [
+    "Tall long-limbed dark figure, kneeling",
+    "Large hands joining two half-lights into one",
+    "Long calm face, eyes wide in wonder",
+    "Black hair loose to the ground",
+    "Dark red-brown wrap knotted at the hip",
+    "Heavy plain bronze bangles",
+    "No tusks, horns, claws or blood",
+    "Shown inside a flat red-and-gold painted card"
+  ],
+  "drift_check": "A household goddess-demoness who saves the child: wonder, not hunger. No fangs, horns, blood or flesh; the child halves are light only.",
+  "tell": "Looks up from the joined child, surprised at what she has made.",
+  "props": [],
+  "variants": [
+    {
+      "label": "Revealed human form (no shot yet)",
+      "override": {
+        "skin": "#C99B55",
+        "height_cm": 165,
+        "headgear": {
+          "type": "flower_wreath",
+          "color": "#F4F1E6",
+          "accent": "#D9A21B",
+          "crest": "none",
+          "feather": false
+        },
+        "upper": {
+          "type": "breast_band",
+          "color": "#8E1E22",
+          "accent": "#D9A21B"
+        },
+        "uttariya": {
+          "type": "left_shoulder",
+          "color": "#8E1E22",
+          "border": "#D9A21B"
+        },
+        "lower": {
+          "type": "skirt_long",
+          "color": "#8E1E22",
+          "border": "#D9A21B",
+          "pattern": "temple_border"
+        },
+        "jewellery": {
+          "metal": "#D9A21B",
+          "collar": "none",
+          "earrings": "none",
+          "armlets": false,
+          "bracelets": "wide",
+          "anklets": false,
+          "necklace": "none",
+          "sacred_thread": false,
+          "garland": "none"
+        }
+      }
+    }
+  ],
+  "canon_notes": [
+    "Not a hag or witch: 'celestial beauty', worshipped in the house (B02 2034-2041)",
+    "She joins the halves, she does not cut (B02 1979-1996)"
+  ],
+  "sources": [
+    "Ganguli B02 1985-1996 (joins the fragments, eyes expanded in wonder)",
+    "Ganguli B02 2005-2019 (complexion of gold, lotus filament)",
+    "Ganguli B02 2029-2041 (Grihadevi)"
+  ]
+}

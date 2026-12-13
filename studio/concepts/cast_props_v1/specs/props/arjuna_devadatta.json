@@ -1,0 +1,42 @@
+{
+  "id": "arjuna_devadatta",
+  "name": "Devadatta, Arjuna's conch",
+  "owners": [
+    "arjuna"
+  ],
+  "type": "conch",
+  "length_m": 0.34,
+  "palette": [
+    {
+      "name": "Shell white",
+      "hex": "#F1ECE0"
+    },
+    {
+      "name": "Gold mouth band",
+      "hex": "#D4A42A"
+    },
+    {
+      "name": "Shell pink lip",
+      "hex": "#E2B9A6"
+    }
+  ],
+  "params": {
+    "body": "#F1ECE0",
+    "metal": "#D4A42A",
+    "accent": "#E2B9A6",
+    "ornament": "band"
+  },
+  "callouts": [
+    "Great white conch, gold mouth band",
+    "Indian chank: knobbly cone, twisted spire, spout",
+    "From Lake Vindu with Bhima's mace, not Khandava",
+    "Blown after Krishna's Panchajanya at the start"
+  ],
+  "canon": "'a large conch-shell called Devadatta of loud sound, that came from Varuna', found in Lake Vindu (B02 248-249); blown at Kurukshetra (B06 3482).",
+  "sources": [
+    "Ganguli B02 248-249",
+    "Ganguli B03 18081, 18116",
+    "Ganguli B06 3476-3486",
+    "Bhagavad Gita 1.15"
+  ]
+}

@@ -1,0 +1,114 @@
+{
+  "tag": "kindama",
+  "name": "Kindama",
+  "title": "Muni in deer form, who curses Pandu",
+  "stage": "Human vision figure, E04-08-04 (main descriptor; translucent in the shot)",
+  "passport": "studio/cast/kindama/passport.md",
+  "kind": "sage",
+  "sex": "male",
+  "age": 30,
+  "height_cm": 178,
+  "build": "slim",
+  "skin": "#8C5E3C",
+  "hair": {
+    "style": "jata",
+    "color": "#16120F"
+  },
+  "beard": {
+    "style": "short",
+    "color": "#16120F"
+  },
+  "headgear": {
+    "type": "none",
+    "color": "#000000",
+    "crest": "none",
+    "feather": false
+  },
+  "mark": {
+    "type": "none",
+    "color": "#5E4A36"
+  },
+  "upper": {
+    "type": "deerskin",
+    "color": "#B5835A",
+    "accent": "#EDE6D8"
+  },
+  "uttariya": {
+    "type": "none",
+    "color": "#B5835A"
+  },
+  "lower": {
+    "type": "bark_skirt",
+    "color": "#5E4A36",
+    "border": "#4A3A2A",
+    "pattern": "plain"
+  },
+  "girdle": {
+    "type": "rope",
+    "color": "#5E4A36"
+  },
+  "jewellery": {
+    "metal": "#5E4A36",
+    "collar": "none",
+    "earrings": "none",
+    "armlets": false,
+    "bracelets": "none",
+    "anklets": false,
+    "necklace": "rudraksha",
+    "sacred_thread": false,
+    "garland": "none"
+  },
+  "feet": "bare",
+  "held": {
+    "right": null,
+    "left": null,
+    "back": null
+  },
+  "extras": [],
+  "pose": "stand",
+  "palette": [
+    {
+      "name": "Deer fawn",
+      "hex": "#B5835A"
+    },
+    {
+      "name": "Bark",
+      "hex": "#5E4A36"
+    },
+    {
+      "name": "Belly white",
+      "hex": "#EDE6D8"
+    },
+    {
+      "name": "Haze (FX only)",
+      "hex": "#E6E2D6"
+    },
+    {
+      "name": "Skin",
+      "hex": "#8C5E3C"
+    }
+  ],
+  "callouts": [
+    "Deer's eyes on a man's face: large, wide-set, long lashes",
+    "Young, lean runner's build; grief, not rage",
+    "Long matted locks gathered loosely at the crown",
+    "Fawn deer-skin over the left shoulder",
+    "Dark bark-cloth from waist to knee",
+    "One string of rudraksha",
+    "Vision: translucent (alpha 0.55), light from haze behind",
+    "Deer form: sambar-like stag, six-tined antlers"
+  ],
+  "drift_check": "Young, lean, gentle, bark and fawn. No wild-eyed old sage, no ash, no trident, no halo, no bloom on skin.",
+  "tell": "Speaks his curse quietly, as a dying man would.",
+  "props": [],
+  "variants": [],
+  "canon_notes": [
+    "No rising spirit in Ganguli: the deer speaks and dies; the human vision is our staging",
+    "Both deer were hit (B01 13836): keep the doe present, unwounded on screen",
+    "Curse wording per Ganguli B01 13909-13914, not 'if you touch a woman'"
+  ],
+  "sources": [
+    "Ganguli B01 13832-13842 (the deer couple, golden-feathered arrows)",
+    "Ganguli B01 13897-13915 (Muni Kindama, the curse)"
+  ]
+}

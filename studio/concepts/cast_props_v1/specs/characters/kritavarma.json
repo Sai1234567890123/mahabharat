@@ -1,0 +1,173 @@
+{
+  "tag": "kritavarma",
+  "name": "Kritavarma",
+  "title": "Hardikya, Yadava chief of the Bhojas",
+  "stage": "War, S5E17-S6E22 (main descriptor)",
+  "passport": "studio/cast/kritavarma/passport.md",
+  "kind": "human",
+  "sex": "male",
+  "age": 55,
+  "height_cm": 172,
+  "build": "heavy",
+  "skin": "#8C5E40",
+  "hair": {
+    "style": "top_knot",
+    "color": "#7E7B78"
+  },
+  "beard": {
+    "style": "short",
+    "color": "#6F6D6A"
+  },
+  "headgear": {
+    "type": "helmet",
+    "color": "#6C6A33",
+    "accent": "#D9A21B",
+    "crest": "none",
+    "feather": false
+  },
+  "mark": {
+    "type": "none",
+    "color": "#6C6A33"
+  },
+  "upper": {
+    "type": "scale_mail",
+    "color": "#A88A3E",
+    "accent": "#6C6A33"
+  },
+  "uttariya": {
+    "type": "none",
+    "color": "#7A7347",
+    "border": "#D9A21B"
+  },
+  "lower": {
+    "type": "dhoti_short",
+    "color": "#7A7347",
+    "border": "#D9A21B",
+    "pattern": "plain"
+  },
+  "girdle": {
+    "type": "sash",
+    "color": "#5A3E28"
+  },
+  "jewellery": {
+    "metal": "#A88A3E",
+    "collar": "none",
+    "earrings": "studs",
+    "armlets": false,
+    "bracelets": "wide",
+    "anklets": false,
+    "necklace": "none",
+    "sacred_thread": false,
+    "garland": "flowers"
+  },
+  "feet": "sandals",
+  "held": {
+    "right": "kritavarma_sword",
+    "left": "kritavarma_bow",
+    "back": null
+  },
+  "extras": [
+    "quiver"
+  ],
+  "pose": "holds_weapon_low",
+  "palette": [
+    {
+      "name": "Olive bronze",
+      "hex": "#6C6A33"
+    },
+    {
+      "name": "Bronze-gold mail",
+      "hex": "#A88A3E"
+    },
+    {
+      "name": "Olive khaki",
+      "hex": "#7A7347"
+    },
+    {
+      "name": "Gold",
+      "hex": "#D9A21B"
+    },
+    {
+      "name": "Iron grey",
+      "hex": "#6F6D6A"
+    },
+    {
+      "name": "Leather",
+      "hex": "#5A3E28"
+    }
+  ],
+  "callouts": [
+    "Stocky, square, thick neck, heavy forearms",
+    "Iron-grey beard cut square, heavy moustache",
+    "Low olive-bronze helmet-cap, short gold finial crest",
+    "Bronze-gold ring mail over olive leather",
+    "Deep olive-khaki dhoti girded for war",
+    "Faded many-coloured Bhoja garland on armour",
+    "Gold-banded bow, gold-winged arrows",
+    "Short heavy sword (design); strap sandals"
+  ],
+  "drift_check": "Stocky, square, iron-grey square beard, olive-bronze helmet-cap with short gold crest, bronze-gold mail, olive khaki; no crown, no white beard, no bright yellow gold.",
+  "tell": "Says little; nods; keeps the torch or the reins while others talk.",
+  "props": [
+    "kritavarma_bow",
+    "kritavarma_standard",
+    "kritavarma_sword",
+    "kritavarma_torch"
+  ],
+  "variants": [
+    {
+      "label": "Kuru hall, S5E16 (no helmet)",
+      "override": {
+        "headgear": {
+          "type": "none",
+          "color": "#6C6A33",
+          "accent": "#D9A21B",
+          "crest": "none",
+          "feather": false
+        },
+        "held": {
+          "right": null,
+          "left": null,
+          "back": null
+        },
+        "extras": [],
+        "pose": "stand"
+      }
+    },
+    {
+      "label": "Night raid, S7E23 (dust-grey, torn)",
+      "override": {
+        "upper": {
+          "type": "scale_mail",
+          "color": "#8C8271",
+          "accent": "#5E5C4A"
+        },
+        "lower": {
+          "type": "dhoti_short",
+          "color": "#7A7566",
+          "border": "#9C8E5E",
+          "pattern": "plain"
+        },
+        "held": {
+          "right": null,
+          "left": "kritavarma_bow",
+          "back": null
+        },
+        "extras": [
+          "quiver"
+        ]
+      }
+    }
+  ],
+  "canon_notes": [
+    "Held the gate with Kripa and set fires; did not kill the sleepers inside",
+    "Golden mail (B07 14614) vs 'bronze armour' shot note: locked bronze-gold",
+    "Death at Prabhasa off-screen; cut on Krishna's face"
+  ],
+  "sources": [
+    "Ganguli B05 2994-2998 (Bhoja garlands)",
+    "Ganguli B07 14612-14618 (golden mail, bow, standard)",
+    "Ganguli B10 933, 1168-1174 (gate, fires)",
+    "Ganguli B16 240-278 (Prabhasa)"
+  ]
+}

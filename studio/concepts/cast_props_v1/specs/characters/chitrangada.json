@@ -1,0 +1,116 @@
+{
+  "tag": "chitrangada",
+  "name": "Chitrangada",
+  "title": "Princess of Manipura by the eastern sea",
+  "stage": "Beside her father, S2E08 E08-06-04 (main descriptor)",
+  "passport": "studio/cast/chitrangada/passport.md",
+  "kind": "human",
+  "sex": "female",
+  "age": 18,
+  "height_cm": 162,
+  "build": "slim",
+  "skin": "#A8743F",
+  "hair": {
+    "style": "bun",
+    "color": "#141110"
+  },
+  "beard": {
+    "style": "none",
+    "color": "#141110"
+  },
+  "headgear": {
+    "type": "flower_wreath",
+    "color": "#F1ECE2",
+    "accent": "#8E2430",
+    "crest": "none",
+    "feather": false
+  },
+  "mark": {
+    "type": "none",
+    "color": "#8E2430"
+  },
+  "upper": {
+    "type": "breast_band",
+    "color": "#8E2430",
+    "accent": "#D9A21B"
+  },
+  "uttariya": {
+    "type": "left_shoulder",
+    "color": "#8E2430",
+    "border": "#D9A21B"
+  },
+  "lower": {
+    "type": "skirt_long",
+    "color": "#8E2430",
+    "border": "#D9A21B",
+    "pattern": "stripes"
+  },
+  "girdle": {
+    "type": "plaque_girdle",
+    "color": "#D9A21B"
+  },
+  "jewellery": {
+    "metal": "#D9A21B",
+    "collar": "broad",
+    "earrings": "hoops",
+    "armlets": true,
+    "bracelets": "none",
+    "anklets": true,
+    "necklace": "none",
+    "sacred_thread": false,
+    "garland": "none"
+  },
+  "feet": "bare",
+  "held": {
+    "right": null,
+    "left": null,
+    "back": null
+  },
+  "extras": [],
+  "pose": "stand",
+  "palette": [
+    {
+      "name": "Deep lac red",
+      "hex": "#8E2430"
+    },
+    {
+      "name": "Gold",
+      "hex": "#D9A21B"
+    },
+    {
+      "name": "Palm green stripe",
+      "hex": "#5E7A3A"
+    },
+    {
+      "name": "Shell white",
+      "hex": "#F1ECE2"
+    },
+    {
+      "name": "Coral bead",
+      "hex": "#B8483A"
+    }
+  ],
+  "callouts": [
+    "Lac-red hand-loom sari, gold and green stripes",
+    "Palm green on the border stripe only",
+    "High knot wound with red-and-white shell strings",
+    "Spray of white palm blossom in the hair",
+    "Gold ear hoops with a small coral bead",
+    "Gold collar of flat leaf-shaped plates",
+    "Direct dark eyes, frank ready smile",
+    "A palace princess: no weapons, no male dress"
+  ],
+  "drift_check": "Lac red and gold sari with striped hand-loom border, shell strings in a high knot, coral ear bead.",
+  "tell": "Looks straight at Arjuna, unhurried and frank.",
+  "props": [],
+  "variants": [],
+  "canon_notes": [
+    "Not Tagore's warrior princess: no weapons, no male dress",
+    "Manipura lies on the sea-shore past Kalinga, not the hill state",
+    "Made a Putrika: her son continues her father's line"
+  ],
+  "sources": [
+    "Ganguli B01 23282-23290 (Manipura on the sea-shore; roving at pleasure)",
+    "Ganguli B01 23300-23315 (Putrika; three years; a son)"
+  ]
+}

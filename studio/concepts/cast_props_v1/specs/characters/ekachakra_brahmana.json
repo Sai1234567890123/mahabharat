@@ -1,0 +1,114 @@
+{
+  "tag": "ekachakra_brahmana",
+  "name": "The Brahmana of Ekachakra",
+  "title": "Host of Kunti and the Pandavas at Ekachakra",
+  "stage": "Main descriptor, S2E06 sc14-sc15",
+  "passport": "studio/cast/ekachakra_brahmana/passport.md",
+  "kind": "human",
+  "sex": "male",
+  "age": 45,
+  "height_cm": 168,
+  "build": "slim",
+  "skin": "#87573A",
+  "hair": {
+    "style": "shaved_tuft",
+    "color": "#1E1B18"
+  },
+  "beard": {
+    "style": "short",
+    "color": "#4A4642"
+  },
+  "headgear": {
+    "type": "none",
+    "color": "#000000",
+    "crest": "none",
+    "feather": false
+  },
+  "mark": {
+    "type": "tripundra",
+    "color": "#F1ECE0"
+  },
+  "upper": {
+    "type": "bare",
+    "color": "#E8E2D2",
+    "accent": "#7E8A6A"
+  },
+  "uttariya": {
+    "type": "both_shoulders",
+    "color": "#E8E2D2",
+    "border": "#DCD5C3"
+  },
+  "lower": {
+    "type": "dhoti_long",
+    "color": "#E8E2D2",
+    "border": "#7E8A6A",
+    "pattern": "plain"
+  },
+  "girdle": {
+    "type": "none",
+    "color": "#E8E2D2"
+  },
+  "jewellery": {
+    "metal": "#4E3A2A",
+    "collar": "none",
+    "earrings": "none",
+    "armlets": false,
+    "bracelets": "none",
+    "anklets": false,
+    "necklace": "beads",
+    "sacred_thread": true,
+    "garland": "none"
+  },
+  "feet": "bare",
+  "held": {
+    "right": null,
+    "left": null,
+    "back": null
+  },
+  "extras": [],
+  "pose": "hands_folded",
+  "palette": [
+    {
+      "name": "Worn white",
+      "hex": "#E8E2D2"
+    },
+    {
+      "name": "Dusty sage (border)",
+      "hex": "#7E8A6A"
+    },
+    {
+      "name": "Sandal white",
+      "hex": "#F1ECE0"
+    },
+    {
+      "name": "Dark wood beads",
+      "hex": "#4E3A2A"
+    },
+    {
+      "name": "Skin",
+      "hex": "#87573A"
+    }
+  ],
+  "callouts": [
+    "Thin, slightly stooped, long nervous hands",
+    "Shaven head with a small crown tuft",
+    "Three horizontal lines of sandal paste",
+    "White sacred thread over the left shoulder",
+    "Worn white cotton, thin dusty-sage border",
+    "Darned shawl, frayed hem, no metal at all",
+    "Unnamed in Ganguli: credit as Brahmana of Ekachakra"
+  ],
+  "drift_check": "Thin, poor, white, sage border, shaven head with tuft. No gold, no silk, no rudraksha display.",
+  "tell": "Wrings his hands; speaks to the sky more than to people; firm when it counts.",
+  "props": [],
+  "variants": [],
+  "canon_notes": [
+    "Not the storyteller of Drupada's sacrifice: that is a lodging Brahmana (B01 18838-18850); S2E07 merge is dramatised",
+    "'I have no wealth to buy a man with' (B01 18537)"
+  ],
+  "sources": [
+    "Ganguli B01 18255-18290",
+    "Ganguli B01 18508-18575",
+    "Ganguli B01 18782-18811"
+  ]
+}

@@ -1,0 +1,142 @@
+{
+  "tag": "brihadashwa",
+  "name": "Brihadashwa",
+  "title": "Wandering storyteller-sage (Ganguli: Vrihadaswa)",
+  "stage": "Out of the Kamyaka rain, S4E12 sc01 (main descriptor)",
+  "passport": "studio/cast/brihadashwa/passport.md",
+  "kind": "sage",
+  "sex": "male",
+  "age": 70,
+  "height_cm": 162,
+  "build": "slim",
+  "skin": "#6E4A30",
+  "hair": {
+    "style": "shaved_tuft",
+    "color": "#EDEBE4"
+  },
+  "beard": {
+    "style": "short",
+    "color": "#EDEBE4"
+  },
+  "headgear": {
+    "type": "none",
+    "color": "#EDEBE4",
+    "accent": "#EDEBE4",
+    "crest": "none",
+    "feather": false
+  },
+  "mark": {
+    "type": "none",
+    "color": "#E4DCCB"
+  },
+  "upper": {
+    "type": "shawl_wrap",
+    "color": "#9C9672",
+    "accent": "#7E8A8E"
+  },
+  "uttariya": {
+    "type": "left_shoulder",
+    "color": "#E4DCCB",
+    "border": "#E4DCCB"
+  },
+  "lower": {
+    "type": "dhoti_short",
+    "color": "#E4DCCB",
+    "border": "#E4DCCB",
+    "pattern": "plain"
+  },
+  "girdle": {
+    "type": "rope",
+    "color": "#9C9672"
+  },
+  "jewellery": {
+    "metal": "#6B3A26",
+    "collar": "none",
+    "earrings": "none",
+    "armlets": false,
+    "bracelets": "none",
+    "anklets": false,
+    "necklace": "rudraksha",
+    "sacred_thread": true,
+    "garland": "none"
+  },
+  "feet": "bare",
+  "held": {
+    "right": "brihadashwa_bamboo_staff",
+    "left": "brihadashwa_clay_pot",
+    "back": null
+  },
+  "extras": [],
+  "pose": "staff",
+  "palette": [
+    {
+      "name": "Grass cape straw-grey",
+      "hex": "#9C9672"
+    },
+    {
+      "name": "Rain grey",
+      "hex": "#7E8A8E"
+    },
+    {
+      "name": "Undyed cotton",
+      "hex": "#E4DCCB"
+    },
+    {
+      "name": "Clay",
+      "hex": "#9A5A3A"
+    },
+    {
+      "name": "Dark brown skin",
+      "hex": "#6E4A30"
+    }
+  ],
+  "callouts": [
+    "Small wiry old man, quick, about seventy",
+    "White hair cropped short, short tuft at crown",
+    "Short trimmed white beard, bushy white brows",
+    "Woven grass and palm-strip rain cape (design)",
+    "Undyed cotton uttariya, knee-length antariya",
+    "Rudraksha cord; white sacred thread",
+    "Bamboo staff and round clay water pot",
+    "Wet with rain; never dice in his hands"
+  ],
+  "drift_check": "Small wiry old man, short white crop and short beard, grass rain cape, clay pot, bamboo staff.",
+  "tell": "Sits only when honoured, warms his hands at the fire, then starts a story with a glint.",
+  "props": [
+    "brihadashwa_bamboo_staff",
+    "brihadashwa_clay_pot"
+  ],
+  "variants": [
+    {
+      "label": "By the fire, cape off (sc01, sc15)",
+      "override": {
+        "upper": {
+          "type": "bare",
+          "color": "#6E4A30",
+          "accent": "#E4DCCB"
+        },
+        "uttariya": {
+          "type": "both_shoulders",
+          "color": "#E4DCCB",
+          "border": "#E4DCCB"
+        },
+        "held": {
+          "right": null,
+          "left": null,
+          "back": null
+        },
+        "pose": "blessing"
+      }
+    }
+  ],
+  "canon_notes": [
+    "Ganguli gives no description: every visual is design",
+    "Dice-lore is taught in words; no dice prop",
+    "Rain is the episode's frame design, not in Ganguli"
+  ],
+  "sources": [
+    "Ganguli B03 5654-5662 (arrives; madhuparka)",
+    "Ganguli B03 5686-5688 (offers Nala's story)",
+    "Ganguli B03 8100-8111 (science of dice; leaves for Hayasirsha)"
+  ]
+}

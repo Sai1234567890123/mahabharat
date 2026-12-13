@@ -1,0 +1,48 @@
+{
+  "id": "yudhishthira_chariot",
+  "name": "Yudhishthira's chariot",
+  "owners": [
+    "yudhishthira"
+  ],
+  "type": "chariot",
+  "length_m": 3.2,
+  "palette": [
+    {
+      "name": "Car wood",
+      "hex": "#7A5636"
+    },
+    {
+      "name": "Pale gold",
+      "hex": "#D8B86A"
+    },
+    {
+      "name": "Ivory steeds",
+      "hex": "#EFE6D2"
+    },
+    {
+      "name": "Black mane",
+      "hex": "#1A1614"
+    }
+  ],
+  "params": {
+    "wood": "#7A5636",
+    "metal": "#D8B86A",
+    "cloth": "#EFE6D2",
+    "horses": "#EFE6D2",
+    "accent": "#1A1614",
+    "count": 4,
+    "emblem": "star",
+    "ornament": "band"
+  },
+  "callouts": [
+    "Ivory steeds with black manes",
+    "Four fingers above the ground until the lie",
+    "FX: thin cushion of light under the wheels",
+    "No stirrups or saddles"
+  ],
+  "canon": "Steeds ivory with black manes (B07 3939-3941); the car touches earth after the Ashvatthama half-truth (B07 25584-25586).",
+  "sources": [
+    "Ganguli B07 3939-3941",
+    "Ganguli B07 25584-25586"
+  ]
+}

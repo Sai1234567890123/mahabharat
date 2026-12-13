@@ -1,0 +1,163 @@
+{
+  "tag": "shantanu",
+  "name": "Shantanu",
+  "title": "King of the Kurus (Ganguli: Santanu)",
+  "stage": "Young king on the Ganga bank, S1E02 (main descriptor)",
+  "passport": "studio/cast/shantanu/passport.md",
+  "kind": "human",
+  "sex": "male",
+  "age": 28,
+  "height_cm": 186,
+  "build": "heroic",
+  "skin": "#8E5A38",
+  "hair": {
+    "style": "shoulder",
+    "color": "#1A1512"
+  },
+  "beard": {
+    "style": "short",
+    "color": "#1A1512"
+  },
+  "headgear": {
+    "type": "crown_low",
+    "color": "#D9A21B",
+    "accent": "#4B1F5E",
+    "crest": "jewel",
+    "feather": false
+  },
+  "mark": {
+    "type": "none",
+    "color": "#D9A21B"
+  },
+  "upper": {
+    "type": "bare",
+    "color": "#EFE4CC",
+    "accent": "#D9A21B"
+  },
+  "uttariya": {
+    "type": "left_shoulder",
+    "color": "#5B2A4E",
+    "border": "#D9A21B"
+  },
+  "lower": {
+    "type": "dhoti_long",
+    "color": "#EFE4CC",
+    "border": "#5B2A4E",
+    "pattern": "temple_border"
+  },
+  "girdle": {
+    "type": "sash",
+    "color": "#5B2A4E"
+  },
+  "jewellery": {
+    "metal": "#D9A21B",
+    "collar": "broad",
+    "earrings": "hoops",
+    "armlets": true,
+    "bracelets": "thin",
+    "anklets": false,
+    "necklace": "none",
+    "sacred_thread": false,
+    "garland": "none"
+  },
+  "feet": "bare",
+  "held": {
+    "right": null,
+    "left": "shantanu_hunting_bow",
+    "back": null
+  },
+  "extras": [],
+  "pose": "holds_weapon_low",
+  "palette": [
+    {
+      "name": "Plum silk",
+      "hex": "#5B2A4E"
+    },
+    {
+      "name": "Cream cotton",
+      "hex": "#EFE4CC"
+    },
+    {
+      "name": "Gold",
+      "hex": "#D9A21B"
+    },
+    {
+      "name": "Purple stone",
+      "hex": "#4B1F5E"
+    },
+    {
+      "name": "Skin, warm brown",
+      "hex": "#8E5A38"
+    }
+  ],
+  "callouts": [
+    "Stepped gold crown, one purple stone (drawn low)",
+    "Short black beard close to the jaw, full moustache",
+    "Three faint conch-lines on the throat (canon)",
+    "Deep plum silk uttariya over the left shoulder",
+    "Cream dhoti with plum and gold borders",
+    "Broad gold bead collar, heavy armlets, ear hoops",
+    "Recurved horn-and-wood hunting bow, left hand",
+    "Leather bracer on the left forearm"
+  ],
+  "drift_check": "Purple uttariya, short black beard, stepped gold crown with one purple stone. Blue, saffron or green cloth, a long beard, or no crown in court means a failed shot.",
+  "tell": "A hunter's stillness: he goes quiet and looks long before he speaks.",
+  "props": [
+    "shantanu_hunting_bow"
+  ],
+  "variants": [
+    {
+      "label": "Older king, Yamuna and the vow (50s)",
+      "override": {
+        "beard": {
+          "style": "short",
+          "color": "#5A5450"
+        },
+        "hair": {
+          "style": "shoulder",
+          "color": "#2E2925"
+        },
+        "held": {
+          "right": null,
+          "left": null,
+          "back": null
+        },
+        "pose": "stand"
+      }
+    },
+    {
+      "label": "Hunting in the woods (plum cloth band)",
+      "override": {
+        "headgear": {
+          "type": "diadem",
+          "color": "#5B2A4E",
+          "accent": "#5B2A4E",
+          "crest": "none",
+          "feather": false
+        },
+        "jewellery": {
+          "metal": "#D9A21B",
+          "collar": "none",
+          "earrings": "hoops",
+          "armlets": true,
+          "bracelets": "none",
+          "anklets": false,
+          "necklace": "none",
+          "sacred_thread": false,
+          "garland": "none"
+        }
+      }
+    }
+  ],
+  "canon_notes": [
+    "Ganga drowning the sons is canon, not a dream: cloth bundle only, no child in water",
+    "The fisher chief, not Satyavati, sets the throne condition",
+    "He grants Bhishma death at will in court (B01 12417-12420)",
+    "Passport says tall stepped crown; drawn crown_low per period research rule"
+  ],
+  "sources": [
+    "Ganguli B01 11926-11963 (birth, hunter, meets Ganga)",
+    "Ganguli B01 12161-12170 (conch-lined neck, broad shoulders)",
+    "Ganguli B01 12267-12310 (Satyavati, lovesick)"
+  ]
+}

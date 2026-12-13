@@ -1,0 +1,48 @@
+{
+  "id": "karna_chariot",
+  "name": "Karna's chariot",
+  "owners": [
+    "karna"
+  ],
+  "type": "chariot",
+  "length_m": 3.6,
+  "palette": [
+    {
+      "name": "Carved gold",
+      "hex": "#D4A52A"
+    },
+    {
+      "name": "Maroon panels",
+      "hex": "#6E1A22"
+    },
+    {
+      "name": "Dun horses",
+      "hex": "#B8936A"
+    },
+    {
+      "name": "Black wheel inlay",
+      "hex": "#1A1A1A"
+    }
+  ],
+  "params": {
+    "body": "#D4A52A",
+    "cloth": "#6E1A22",
+    "metal": "#D4A52A",
+    "accent": "#1A1A1A",
+    "horses": "#B8936A",
+    "count": 4,
+    "ornament": "filigree"
+  },
+  "callouts": [
+    "Carved gold, maroon panels",
+    "Winged griffin-lion prow figures",
+    "Dun horses (design; canon white)",
+    "Left wheel swallowed by the earth (17th day)",
+    "Charioteer Shalya, grey-bearded"
+  ],
+  "canon": "Shalya drives; the left wheel is swallowed by the earth (B08 11936).",
+  "sources": [
+    "Ganguli B08 11936",
+    "studio/cast/karna/model/chariot_v1.png"
+  ]
+}

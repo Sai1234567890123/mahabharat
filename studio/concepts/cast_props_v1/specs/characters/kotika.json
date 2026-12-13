@@ -1,0 +1,114 @@
+{
+  "tag": "kotika",
+  "name": "Kotika",
+  "title": "Prince, son of King Suratha, Jayadratha's envoy",
+  "stage": "At the hermitage door, S4E13 E13-11-04 (main descriptor)",
+  "passport": "studio/cast/kotika/passport.md",
+  "kind": "human",
+  "sex": "male",
+  "age": 28,
+  "height_cm": 172,
+  "build": "slim",
+  "skin": "#9A6440",
+  "hair": {
+    "style": "bun",
+    "color": "#15110E"
+  },
+  "beard": {
+    "style": "moustache",
+    "color": "#15110E"
+  },
+  "headgear": {
+    "type": "none",
+    "color": "#D9A21B",
+    "accent": "#D9A21B",
+    "crest": "none",
+    "feather": false
+  },
+  "mark": {
+    "type": "none",
+    "color": "#A88550"
+  },
+  "upper": {
+    "type": "bare",
+    "color": "#A88550",
+    "accent": "#4A3424"
+  },
+  "uttariya": {
+    "type": "left_shoulder",
+    "color": "#A88550",
+    "border": "#4A3424"
+  },
+  "lower": {
+    "type": "dhoti_long",
+    "color": "#A88550",
+    "border": "#4A3424",
+    "pattern": "plain"
+  },
+  "girdle": {
+    "type": "sash",
+    "color": "#4A3424"
+  },
+  "jewellery": {
+    "metal": "#D9A21B",
+    "collar": "none",
+    "earrings": "kundala",
+    "armlets": true,
+    "bracelets": "none",
+    "anklets": false,
+    "necklace": "none",
+    "sacred_thread": false,
+    "garland": "none"
+  },
+  "feet": "bare",
+  "held": {
+    "right": null,
+    "left": "kotika_sword",
+    "back": null
+  },
+  "extras": [],
+  "pose": "stand",
+  "palette": [
+    {
+      "name": "Jackal tawny",
+      "hex": "#A88550"
+    },
+    {
+      "name": "Dark brown",
+      "hex": "#4A3424"
+    },
+    {
+      "name": "Gold",
+      "hex": "#D9A21B"
+    },
+    {
+      "name": "Skin",
+      "hex": "#9A6440"
+    }
+  ],
+  "callouts": [
+    "Large gold kundala that swing as he moves",
+    "Lean, long-necked, eager forward lean",
+    "Thin curled moustache, sly half-smile",
+    "Oiled black hair in a side knot",
+    "Tawny silk dhoti and uttariya, dark brown border",
+    "Jewelled gold armlet on each arm",
+    "Sword at the hip (design)",
+    "Comes on like a jackal to a tigress"
+  ],
+  "drift_check": "Lean, eager, tawny silk with dark border, swinging gold kundala, side knot, thin moustache.",
+  "tell": "Comes too close, too fast, leaning in.",
+  "props": [
+    "kotika_sword"
+  ],
+  "variants": [],
+  "canon_notes": [
+    "Jayadratha's party is in royal dress, no holy-man disguise",
+    "Kshemankara, not Susarman, is the Trigarta king in the party"
+  ],
+  "sources": [
+    "Ganguli B03 28014-28031 (sent by Jayadratha; wearing a kundala)",
+    "B03 28052 (son of Suratha)",
+    "B03 28520-28527 (killed by Bhima)"
+  ]
+}

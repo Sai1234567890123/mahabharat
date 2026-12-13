@@ -1,0 +1,43 @@
+{
+  "id": "kirata_shiva_bow",
+  "name": "The Kirata's bow (Pinaka in true form)",
+  "owners": [
+    "kirata_shiva"
+  ],
+  "type": "longbow",
+  "length_m": 2.4,
+  "palette": [
+    {
+      "name": "Dark wood",
+      "hex": "#3A2A1E"
+    },
+    {
+      "name": "Leather grip",
+      "hex": "#5A3E2A"
+    },
+    {
+      "name": "Bark-fibre string",
+      "hex": "#B8A27A"
+    }
+  ],
+  "params": {
+    "body": "#3A2A1E",
+    "wood": "#3A2A1E",
+    "accent": "#5A3E2A",
+    "cloth": "#B8A27A",
+    "ornament": "none"
+  },
+  "callouts": [
+    "Very long dark wooden bow",
+    "Longer than Arjuna is tall",
+    "Heavy leather grip (design)",
+    "No metal at all while disguised",
+    "Becomes Pinaka at the reveal"
+  ],
+  "canon": "'A handsome bow' (B03 4257); he snatches Gandiva and the quivers (B03 4359-4364).",
+  "sources": [
+    "Ganguli B03 4253-4262",
+    "B03 4359-4364",
+    "B03 4530-4532 (Gandiva returned)"
+  ]
+}

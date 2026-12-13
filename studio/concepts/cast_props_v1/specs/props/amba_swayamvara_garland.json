@@ -1,0 +1,39 @@
+{
+  "id": "amba_swayamvara_garland",
+  "name": "Amba's self-choice garland",
+  "owners": [
+    "amba"
+  ],
+  "type": "garland",
+  "length_m": 0.9,
+  "palette": [
+    {
+      "name": "Marigold",
+      "hex": "#E8961E"
+    },
+    {
+      "name": "Jasmine white",
+      "hex": "#F4F0E4"
+    },
+    {
+      "name": "Leaf green",
+      "hex": "#5C7A34"
+    }
+  ],
+  "params": {
+    "body": "#E8961E",
+    "accent": "#F4F0E4",
+    "cloth": "#B3263A",
+    "ornament": "none"
+  },
+  "callouts": [
+    "Marigold and jasmine, strung on a red thread (design)",
+    "Held in hand; never placed on Salwa",
+    "Centre of the three sisters at the self-choice"
+  ],
+  "canon": "Design prop for the Kasi self-choice (E03-02-03); the ceremony never reached the choosing (B01 12596-12599).",
+  "sources": [
+    "Ganguli B01 12474-12485",
+    "Ganguli B01 12596-12599"
+  ]
+}

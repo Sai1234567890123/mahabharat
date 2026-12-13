@@ -1,0 +1,161 @@
+{
+  "tag": "dhaumya",
+  "name": "Dhaumya",
+  "title": "Pandavas' household priest (purohita)",
+  "stage": "Household priest, S2E07 to the end (main descriptor, about fifty)",
+  "passport": "studio/cast/dhaumya/passport.md",
+  "kind": "human",
+  "sex": "male",
+  "age": 50,
+  "height_cm": 168,
+  "build": "athletic",
+  "skin": "#8E5E3C",
+  "hair": {
+    "style": "shaved_tuft",
+    "color": "#8A8680"
+  },
+  "beard": {
+    "style": "short",
+    "color": "#55514C"
+  },
+  "headgear": {
+    "type": "none",
+    "color": "#F3F1EA",
+    "accent": "#C9B46A",
+    "crest": "none",
+    "feather": false
+  },
+  "mark": {
+    "type": "tripundra",
+    "color": "#BEBAB2"
+  },
+  "upper": {
+    "type": "bare",
+    "color": "#F3F1EA",
+    "accent": "#C9B46A"
+  },
+  "uttariya": {
+    "type": "left_shoulder",
+    "color": "#F3F1EA",
+    "border": "#C9B46A"
+  },
+  "lower": {
+    "type": "dhoti_long",
+    "color": "#F3F1EA",
+    "border": "#C9B46A",
+    "pattern": "plain"
+  },
+  "girdle": {
+    "type": "rope",
+    "color": "#C9B46A"
+  },
+  "jewellery": {
+    "metal": "#6B3A26",
+    "collar": "none",
+    "earrings": "none",
+    "armlets": false,
+    "bracelets": "none",
+    "anklets": false,
+    "necklace": "rudraksha",
+    "sacred_thread": true,
+    "garland": "none"
+  },
+  "feet": "bare",
+  "held": {
+    "right": "dhaumya_staff",
+    "left": null,
+    "back": null
+  },
+  "extras": [],
+  "pose": "staff",
+  "palette": [
+    {
+      "name": "White cotton",
+      "hex": "#F3F1EA"
+    },
+    {
+      "name": "Kusa straw",
+      "hex": "#C9B46A"
+    },
+    {
+      "name": "Ash",
+      "hex": "#BEBAB2"
+    },
+    {
+      "name": "Wooden staff",
+      "hex": "#7A5A3A"
+    },
+    {
+      "name": "Warm brown skin",
+      "hex": "#8E5E3C"
+    }
+  ],
+  "callouts": [
+    "Shaved head, grey shikha knotted at crown",
+    "Short grey-and-black beard, slight stoop",
+    "Three ash lines and a small red dot on brow",
+    "White cotton, narrow straw-gold border (not metal)",
+    "Kusa grass bundle tucked at the waist",
+    "Rudraksha cord and white sacred thread",
+    "Plain wooden staff; no weapons, no gold",
+    "Not a matted-lock forest sage"
+  ],
+  "drift_check": "Shaved head with a grey shikha, short beard, white cloth with straw border, kusa grass and staff. Matted locks, a long white beard, saffron or gold mean a failed shot.",
+  "tell": "He goes first, steadily, in front of grief; in danger he stands his ground and quotes the law.",
+  "props": [
+    "dhaumya_staff",
+    "dhaumya_fire_pot"
+  ],
+  "variants": [
+    {
+      "label": "Later exile (S4E13 on)",
+      "override": {
+        "hair": {
+          "style": "shaved_tuft",
+          "color": "#EDEBE4"
+        },
+        "beard": {
+          "style": "short",
+          "color": "#E6E3DC"
+        },
+        "lower": {
+          "type": "dhoti_long",
+          "color": "#E9E5DA",
+          "border": "#D8CC9A",
+          "pattern": "plain"
+        }
+      }
+    },
+    {
+      "label": "Wedding fire (S2E07)",
+      "override": {
+        "hair": {
+          "style": "shaved_tuft",
+          "color": "#3A3632"
+        },
+        "beard": {
+          "style": "short",
+          "color": "#2E2A26"
+        },
+        "held": {
+          "right": null,
+          "left": null,
+          "back": null
+        },
+        "pose": "namaste"
+      }
+    }
+  ],
+  "canon_notes": [
+    "Not Ayoda-Dhaumya, teacher of Upamanyu (B01 1942-2164): different sage.",
+    "His age is design; Ganguli gives none.",
+    "Draupadi bows to Dhaumya before Jayadratha's car (CANON_WARNINGS, B03 28257-28262)."
+  ],
+  "sources": [
+    "Ganguli B01 20519-20538 (younger brother of Devala, installed as priest)",
+    "Ganguli B01 21855-21885 (wedding fire)",
+    "Ganguli B02 7820-7824 (kusa grass in hand, Sama hymns of Yama)",
+    "Ganguli B03 28255-28274",
+    "Ganguli B04 269-400 (sacred fires)"
+  ]
+}

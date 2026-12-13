@@ -1,0 +1,37 @@
+{
+  "id": "duhshasana_bow",
+  "name": "Duhshasana's bow",
+  "owners": [
+    "duhshasana"
+  ],
+  "type": "bow",
+  "length_m": 1.6,
+  "palette": [
+    {
+      "name": "Dark wood",
+      "hex": "#3A2C24"
+    },
+    {
+      "name": "Copper bands",
+      "hex": "#A65A2E"
+    },
+    {
+      "name": "String",
+      "hex": "#D8CFB8"
+    }
+  ],
+  "params": {
+    "wood": "#3A2C24",
+    "metal": "#A65A2E",
+    "accent": "#D8CFB8",
+    "ornament": "rings"
+  },
+  "callouts": [
+    "Plain dark recurve",
+    "Copper grip rings (design)"
+  ],
+  "canon": "Fights with bow and dart before Bhima's mace (B08 10455-10458).",
+  "sources": [
+    "Ganguli B08 10455-10458"
+  ]
+}

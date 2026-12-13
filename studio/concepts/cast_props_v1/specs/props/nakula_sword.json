@@ -1,0 +1,40 @@
+{
+  "id": "nakula_sword",
+  "name": "Nakula's sword",
+  "owners": [
+    "nakula"
+  ],
+  "type": "sword",
+  "length_m": 1.05,
+  "palette": [
+    {
+      "name": "Steel",
+      "hex": "#B8BCC2"
+    },
+    {
+      "name": "Gold wire grip",
+      "hex": "#D9A21B"
+    },
+    {
+      "name": "Goat-skin sheath",
+      "hex": "#D8C8A8"
+    }
+  ],
+  "params": {
+    "metal": "#B8BCC2",
+    "accent": "#D9A21B",
+    "cloth": "#D8C8A8",
+    "ornament": "none"
+  },
+  "callouts": [
+    "Long straight double-edged blade",
+    "Gold-wired grip",
+    "Plain pale goat-skin sheath",
+    "Never curved (scimitar is Sahadeva's)"
+  ],
+  "canon": "'This sword of strong blade ... cased in a sheath of goat-skin, belongeth to Nakula' (B04 3708-3710).",
+  "sources": [
+    "Ganguli B04 3708-3710",
+    "Ganguli B03 28437-28439"
+  ]
+}

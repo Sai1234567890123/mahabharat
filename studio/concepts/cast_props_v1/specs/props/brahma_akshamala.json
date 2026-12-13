@@ -1,0 +1,34 @@
+{
+  "id": "brahma_akshamala",
+  "name": "Brahma's akshamala",
+  "owners": [
+    "brahma"
+  ],
+  "type": "rosary",
+  "length_m": 0.5,
+  "palette": [
+    {
+      "name": "Rudraksha brown",
+      "hex": "#6B3A26"
+    },
+    {
+      "name": "Gold bead",
+      "hex": "#D9A21B"
+    }
+  ],
+  "params": {
+    "body": "#6B3A26",
+    "metal": "#D9A21B",
+    "accent": "#D9A21B",
+    "ornament": "gems",
+    "count": 54
+  },
+  "callouts": [
+    "Loop of prayer beads, one gold head bead",
+    "Held in the upper right hand"
+  ],
+  "canon": "Iconographic design (akshamala); not described in Ganguli's S1E01 passage.",
+  "sources": [
+    "brahma passport v2, Props"
+  ]
+}

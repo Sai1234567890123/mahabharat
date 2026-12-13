@@ -1,0 +1,34 @@
+{
+  "name": "Narada's gold staff (danda)",
+  "owners": [
+    "narada"
+  ],
+  "type": "staff",
+  "length_m": 1.5,
+  "palette": [
+    {
+      "name": "Gold",
+      "hex": "#E8C25A"
+    },
+    {
+      "name": "Gold shadow",
+      "hex": "#A8841E"
+    }
+  ],
+  "params": {
+    "body": "#E8C25A",
+    "metal": "#A8841E",
+    "accent": "#E8C25A",
+    "ornament": "none"
+  },
+  "callouts": [
+    "Thin, plain gold staff",
+    "Never jewelled",
+    "Set aside when he sits"
+  ],
+  "canon": "'a staff made of gold' (B09 7286-7287).",
+  "sources": [
+    "Ganguli B09-shalya 7286-7287"
+  ],
+  "id": "narada_gold_staff"
+}

@@ -1,0 +1,140 @@
+{
+  "tag": "ganesha",
+  "passport": "studio/cast/ganesha/passport.md",
+  "name": "Ganesha (Ganesa)",
+  "title": "Obviator of obstacles, scribe of the Bharata",
+  "stage": "Tusk-broken scribe, S1E01 sc01 S09 onward (main descriptor)",
+  "kind": "deity",
+  "sex": "male",
+  "age": 40,
+  "height_cm": 195,
+  "build": "heavy",
+  "skin": "#C4553A",
+  "hair": {
+    "style": "bald",
+    "color": "#C4553A"
+  },
+  "beard": {
+    "style": "none",
+    "color": "#C4553A"
+  },
+  "headgear": {
+    "type": "crown_tall",
+    "color": "#D9A21B",
+    "accent": "#E8D3A8",
+    "crest": "lotus",
+    "feather": false
+  },
+  "mark": {
+    "type": "vertical_line",
+    "color": "#E8D3A8"
+  },
+  "upper": {
+    "type": "bare",
+    "color": "#C4553A",
+    "accent": "#D9A21B"
+  },
+  "uttariya": {
+    "type": "none",
+    "color": "#E39B2A",
+    "border": "#D9A21B"
+  },
+  "lower": {
+    "type": "dhoti_long",
+    "color": "#E39B2A",
+    "border": "#D9A21B",
+    "pattern": "plain"
+  },
+  "girdle": {
+    "type": "sash",
+    "color": "#E39B2A"
+  },
+  "jewellery": {
+    "metal": "#D9A21B",
+    "collar": "broad",
+    "earrings": "none",
+    "armlets": true,
+    "bracelets": "wide",
+    "anklets": false,
+    "necklace": "none",
+    "sacred_thread": true,
+    "garland": "none"
+  },
+  "feet": "bare",
+  "held": {
+    "right": "ganesha_tusk_stylus",
+    "left": "ganesha_palm_leaves",
+    "back": null
+  },
+  "extras": [
+    "elephant_head",
+    "extra_arms_4"
+  ],
+  "pose": "blessing",
+  "palette": [
+    {
+      "name": "Vermilion-terracotta skin",
+      "hex": "#C4553A"
+    },
+    {
+      "name": "Saffron-gold silk",
+      "hex": "#E39B2A"
+    },
+    {
+      "name": "Gold",
+      "hex": "#D9A21B"
+    },
+    {
+      "name": "Sandalwood tilak",
+      "hex": "#E8D3A8"
+    },
+    {
+      "name": "Ivory tusk",
+      "hex": "#EFE6D2"
+    },
+    {
+      "name": "Lotus pink",
+      "hex": "#E7A3B0"
+    }
+  ],
+  "callouts": [
+    "Right tusk snapped at half length from S09",
+    "Snapped tusk-piece is his stylus",
+    "Trunk curls toward his own left",
+    "Upper right: blessing; upper left: lotus bud",
+    "Lower left steadies palm leaves; lower right writes",
+    "Tiered gold Vedic crown with lotus carving",
+    "Sandalwood-and-red tilak; white upavita thread",
+    "Satin sheen on skin, never a glow"
+  ],
+  "drift_check": "Count the tusks: two whole before S09, one whole (left) and a half-length stub (right) from S09. Trunk toward his left. Four arms, two writing hands. No mouse, modak, axe or noose in S1E01.",
+  "tell": "The writing hand never stops; only a dense knot of verse makes the stylus hover.",
+  "props": [
+    "ganesha_tusk_stylus",
+    "ganesha_bronze_stylus",
+    "ganesha_palm_leaves",
+    "ganesha_lotus_bud"
+  ],
+  "variants": [
+    {
+      "label": "Tusk intact (S1E01 S06-S08)",
+      "override": {
+        "held": {
+          "right": "ganesha_bronze_stylus",
+          "left": "ganesha_palm_leaves",
+          "back": null
+        }
+      }
+    }
+  ],
+  "canon_notes": [
+    "Tusk-breaking is ADDED (not in Ganguli), kept by sai 2026-11-26; label S09 'added'",
+    "Ganguli gives no physical description: all iconography is design",
+    "Writes on palm leaves; never paper, ink pen or bound book"
+  ],
+  "sources": [
+    "Ganguli B01 456-457 (Brahma: let Ganesa write)",
+    "Ganguli B01 462-475 (the condition, Om)",
+    "Ganguli B01 484-485 (took a moment to consider)"
+  ]
+}

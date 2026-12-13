@@ -1,0 +1,199 @@
+{
+  "tag": "uttara",
+  "name": "Uttara",
+  "title": "Princess of the Matsyas, Abhimanyu's wife",
+  "stage": "Dance pupil, S4E15 (main descriptor)",
+  "passport": "studio/cast/uttara/passport.md",
+  "kind": "human",
+  "sex": "female",
+  "age": 16,
+  "height_cm": 158,
+  "build": "slim",
+  "skin": "#A8703F",
+  "hair": {
+    "style": "braid",
+    "color": "#141010"
+  },
+  "beard": {
+    "style": "none",
+    "color": "#141010"
+  },
+  "headgear": {
+    "type": "flower_wreath",
+    "color": "#1E6E7E",
+    "accent": "#D9A21B",
+    "crest": "peacock_feather",
+    "feather": true
+  },
+  "mark": {
+    "type": "none",
+    "color": "#C8B4E0"
+  },
+  "upper": {
+    "type": "breast_band",
+    "color": "#C8B4E0",
+    "accent": "#D9A21B"
+  },
+  "uttariya": {
+    "type": "left_shoulder",
+    "color": "#ECEAF0",
+    "border": "#ECEAF0"
+  },
+  "lower": {
+    "type": "antariya_pleated",
+    "color": "#C8B4E0",
+    "border": "#D9A21B",
+    "pattern": "plain"
+  },
+  "girdle": {
+    "type": "plaque_girdle",
+    "color": "#EDE8DE"
+  },
+  "jewellery": {
+    "metal": "#D9A21B",
+    "collar": "thin",
+    "earrings": "studs",
+    "armlets": false,
+    "bracelets": "thin",
+    "anklets": true,
+    "necklace": "none",
+    "sacred_thread": false,
+    "garland": "none"
+  },
+  "feet": "bare",
+  "held": {
+    "right": null,
+    "left": null,
+    "back": null
+  },
+  "extras": [],
+  "pose": "stand",
+  "palette": [
+    {
+      "name": "Pale lilac silk",
+      "hex": "#C8B4E0"
+    },
+    {
+      "name": "Silver-white gauze",
+      "hex": "#ECEAF0"
+    },
+    {
+      "name": "Gold",
+      "hex": "#D9A21B"
+    },
+    {
+      "name": "Peacock teal-blue",
+      "hex": "#1E6E7E"
+    },
+    {
+      "name": "Skin, golden brown",
+      "hex": "#A8703F"
+    }
+  ],
+  "callouts": [
+    "Two plaits looped up, peacock plumes (canon)",
+    "Golden necklace of fine linked plates (canon)",
+    "Girdle of strung pearls at the hips (canon)",
+    "Pale lilac antariya and breast band, thin gold border",
+    "Silver-white gauze uttariya over one shoulder",
+    "Belled gold anklets for dancing",
+    "A girl of sixteen: young face, light jewels",
+    "Prop: a small cloth doll (E15-10-05)"
+  ],
+  "drift_check": "Young face, light jewellery, pale lilac (her mother's amethyst, pale); golden-brown skin never lightened; teacher-and-pupil only with Brihannala.",
+  "tell": "Quick and impulsive: she runs where others walk; as a widow she stops moving altogether.",
+  "props": [],
+  "variants": [
+    {
+      "label": "Bride of Abhimanyu (about seventeen)",
+      "override": {
+        "upper": {
+          "type": "breast_band",
+          "color": "#8A6AB8",
+          "accent": "#D9A21B"
+        },
+        "uttariya": {
+          "type": "over_head",
+          "color": "#D8B86A",
+          "border": "#D9A21B"
+        },
+        "lower": {
+          "type": "antariya_pleated",
+          "color": "#8A6AB8",
+          "border": "#D9A21B",
+          "pattern": "temple_border"
+        },
+        "jewellery": {
+          "metal": "#D9A21B",
+          "collar": "broad",
+          "earrings": "studs",
+          "armlets": false,
+          "bracelets": "stacked",
+          "anklets": true,
+          "necklace": "none",
+          "sacred_thread": false,
+          "garland": "flowers"
+        }
+      }
+    },
+    {
+      "label": "Widow of Abhimanyu (S6-S7)",
+      "override": {
+        "hair": {
+          "style": "long_loose",
+          "color": "#141010"
+        },
+        "headgear": {
+          "type": "none",
+          "color": "#EFEAE0",
+          "accent": "#EFEAE0",
+          "crest": "none",
+          "feather": false
+        },
+        "upper": {
+          "type": "shawl_wrap",
+          "color": "#EFEAE0",
+          "accent": "#EFEAE0"
+        },
+        "uttariya": {
+          "type": "over_head",
+          "color": "#EFEAE0",
+          "border": "#EFEAE0"
+        },
+        "lower": {
+          "type": "skirt_long",
+          "color": "#EFEAE0",
+          "border": "#EFEAE0",
+          "pattern": "plain"
+        },
+        "girdle": {
+          "type": "none",
+          "color": "#EFEAE0"
+        },
+        "jewellery": {
+          "metal": "#EFEAE0",
+          "collar": "none",
+          "earrings": "none",
+          "armlets": false,
+          "bracelets": "none",
+          "anklets": false,
+          "necklace": "none",
+          "sacred_thread": false,
+          "garland": "none"
+        }
+      }
+    }
+  ],
+  "canon_notes": [
+    "Princess @uttara is not her brother prince @uttara_kumara",
+    "No romance with Brihannala: he takes her as daughter-in-law (B04 6296-6314)",
+    "Six-month marriage is canon (B11 1529-1531)",
+    "No discus in the womb for Parikshit (B10 2069-2071)"
+  ],
+  "sources": [
+    "Ganguli B04 3235-3256 (necklace, peacock plumes, zone of pearls)",
+    "Ganguli B04 6300-6385 (daughter-in-law, wedding)",
+    "Ganguli B11 1526-1536 (widow)",
+    "Ganguli B14 5934-6017 (Parikshit)"
+  ]
+}

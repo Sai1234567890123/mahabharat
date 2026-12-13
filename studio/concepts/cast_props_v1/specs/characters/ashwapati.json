@@ -1,0 +1,179 @@
+{
+  "tag": "ashwapati",
+  "name": "Ashwapati (Aswapati)",
+  "title": "King of the Madras, father of Savitri",
+  "stage": "The king and his grown daughter, S4E14 sc03-04 (main descriptor)",
+  "passport": "studio/cast/ashwapati/passport.md",
+  "kind": "human",
+  "sex": "male",
+  "age": 70,
+  "height_cm": 180,
+  "build": "slim",
+  "skin": "#A4703F",
+  "hair": {
+    "style": "top_knot",
+    "color": "#EDEBE4"
+  },
+  "beard": {
+    "style": "full",
+    "color": "#EDEBE4"
+  },
+  "headgear": {
+    "type": "crown_low",
+    "color": "#D9A21B",
+    "accent": "#6E4128",
+    "crest": "jewel",
+    "feather": false
+  },
+  "mark": {
+    "type": "vertical_line",
+    "color": "#E2C9A0"
+  },
+  "upper": {
+    "type": "bare",
+    "color": "#EFE8DA",
+    "accent": "#D9A21B"
+  },
+  "uttariya": {
+    "type": "both_shoulders",
+    "color": "#EFE8DA",
+    "border": "#6E4128"
+  },
+  "lower": {
+    "type": "dhoti_long",
+    "color": "#EFE8DA",
+    "border": "#6E4128",
+    "pattern": "plain"
+  },
+  "girdle": {
+    "type": "sash",
+    "color": "#EFE8DA"
+  },
+  "jewellery": {
+    "metal": "#D9A21B",
+    "collar": "none",
+    "earrings": "studs",
+    "armlets": true,
+    "bracelets": "none",
+    "anklets": false,
+    "necklace": "beads",
+    "sacred_thread": false,
+    "garland": "none"
+  },
+  "feet": "bare",
+  "held": {
+    "right": null,
+    "left": null,
+    "back": null
+  },
+  "extras": [],
+  "pose": "namaste",
+  "palette": [
+    {
+      "name": "Ivory",
+      "hex": "#EFE8DA"
+    },
+    {
+      "name": "Bay brown",
+      "hex": "#6E4128"
+    },
+    {
+      "name": "Gold",
+      "hex": "#D9A21B"
+    },
+    {
+      "name": "Vow white",
+      "hex": "#F2EFE6"
+    },
+    {
+      "name": "Ash",
+      "hex": "#BDB7AA"
+    },
+    {
+      "name": "Skin golden-brown",
+      "hex": "#A4703F"
+    }
+  ],
+  "callouts": [
+    "About seventy, tall, spare, straight back",
+    "Long gentle lined face, heavy white brows",
+    "White beard trimmed square at the chest",
+    "Low gold crown, small gold horse at the front",
+    "Ivory silk, dark bay-brown borders only",
+    "Sandal-paste line on the forehead",
+    "One strand of gold beads, slim armlets",
+    "A king who bows: palms joined; barefoot"
+  ],
+  "drift_check": "Old, gentle, upright, never feeble; square white beard. King: ivory, bay brown, small gold horse crown. Vow-keeper: plain white, matted grey hair, no gold.",
+  "tell": "Looks at his daughter as at a gift he is afraid to lose: a long look, then lowers his eyes.",
+  "props": [
+    "ashwapati_sruva"
+  ],
+  "variants": [
+    {
+      "label": "The vow-keeper (E14-02-02 to 03)",
+      "override": {
+        "hair": {
+          "style": "jata",
+          "color": "#A8A49C"
+        },
+        "beard": {
+          "style": "long",
+          "color": "#A8A49C"
+        },
+        "headgear": {
+          "type": "none",
+          "color": "#A8A49C",
+          "accent": "#A8A49C",
+          "crest": "none",
+          "feather": false
+        },
+        "mark": {
+          "type": "ash",
+          "color": "#BDB7AA"
+        },
+        "upper": {
+          "type": "bare",
+          "color": "#F2EFE6",
+          "accent": "#F2EFE6"
+        },
+        "uttariya": {
+          "type": "both_shoulders",
+          "color": "#F2EFE6",
+          "border": "#F2EFE6"
+        },
+        "lower": {
+          "type": "dhoti_long",
+          "color": "#F2EFE6",
+          "border": "#F2EFE6",
+          "pattern": "plain"
+        },
+        "jewellery": {
+          "metal": "#D9A21B",
+          "collar": "none",
+          "earrings": "none",
+          "armlets": false,
+          "bracelets": "none",
+          "anklets": false,
+          "necklace": "none",
+          "sacred_thread": true,
+          "garland": "none"
+        },
+        "held": {
+          "right": "ashwapati_sruva",
+          "left": null,
+          "back": null
+        },
+        "pose": "stand"
+      }
+    }
+  ],
+  "canon_notes": [
+    "Ganguli spells Aswapati; pick one subtitle spelling and never mix",
+    "He asked for sons; the goddess gives a daughter (B03 30888-30896)"
+  ],
+  "sources": [
+    "Ganguli B03 30860-30876 (childless king, eighteen-year vow)",
+    "Ganguli B03 31060-31077 (on foot to Dyumatsena)"
+  ]
+}

@@ -1,0 +1,118 @@
+{
+  "tag": "vriddhakshatra",
+  "name": "Vriddhakshatra",
+  "title": "Old king of the Sindhus, father of Jayadratha",
+  "stage": "Ascetic at Samantapanchaka, S6E20 sc04 (main descriptor)",
+  "passport": "studio/cast/vriddhakshatra/passport.md",
+  "kind": "sage",
+  "sex": "male",
+  "age": 85,
+  "height_cm": 176,
+  "build": "elder_frail",
+  "skin": "#B48A66",
+  "hair": {
+    "style": "top_knot",
+    "color": "#E2DED4"
+  },
+  "beard": {
+    "style": "long_white_sage",
+    "color": "#E2DED4"
+  },
+  "headgear": {
+    "type": "none",
+    "color": "#E2DED4",
+    "accent": "#E2DED4",
+    "crest": "none",
+    "feather": false
+  },
+  "mark": {
+    "type": "tripundra",
+    "color": "#E2DED4"
+  },
+  "upper": {
+    "type": "bark",
+    "color": "#7A4A32",
+    "accent": "#7A4A32"
+  },
+  "uttariya": {
+    "type": "left_shoulder",
+    "color": "#7A4A32",
+    "border": "#7A4A32"
+  },
+  "lower": {
+    "type": "bark_skirt",
+    "color": "#7A4A32",
+    "border": "#7A4A32",
+    "pattern": "plain"
+  },
+  "girdle": {
+    "type": "none",
+    "color": "#7A4A32"
+  },
+  "jewellery": {
+    "metal": "#B8943E",
+    "collar": "none",
+    "earrings": "hoops",
+    "armlets": false,
+    "bracelets": "none",
+    "anklets": false,
+    "necklace": "rudraksha",
+    "sacred_thread": false,
+    "garland": "none"
+  },
+  "feet": "bare",
+  "held": {
+    "right": null,
+    "left": null,
+    "back": null
+  },
+  "extras": [],
+  "pose": "hands_folded",
+  "palette": [
+    {
+      "name": "Faded bark red-brown",
+      "hex": "#7A4A32"
+    },
+    {
+      "name": "Ash white",
+      "hex": "#E2DED4"
+    },
+    {
+      "name": "Dry kusa",
+      "hex": "#B7A462"
+    },
+    {
+      "name": "Old gold",
+      "hex": "#B8943E"
+    },
+    {
+      "name": "Skin pale tan",
+      "hex": "#B48A66"
+    }
+  ],
+  "callouts": [
+    "Well past eighty, thin, slightly stooped",
+    "Jayadratha's long straight nose on a gaunt face",
+    "Three thin lines of white ash on the forehead",
+    "Long white beard; loose ascetic's knot",
+    "One heavy old gold ear-ring, right ear only",
+    "Faded red-brown bark-cloth, left shoulder",
+    "Thin rudraksha string at the throat",
+    "Seated cross-legged on kusa before a fire"
+  ],
+  "drift_check": "Very old, thin, long white beard and knot, bark red-brown cloth, one old gold ear-ring, seated before a small fire. No crown, silk, turquoise or weapon; nothing seen in his lap.",
+  "tell": "Lips moving in prayer, eyes closed, perfectly still until he rises; never looks at what falls.",
+  "props": [
+    "vriddhakshatra_clay_lamp"
+  ],
+  "variants": [],
+  "canon_notes": [
+    "The head is never shown, in his lap or on the ground (gore rule)",
+    "His own curse acts; Arjuna never strikes him (B07 18927-18931)",
+    "A curse he laid, not a boon from Shiva"
+  ],
+  "sources": [
+    "Ganguli B07 18916-18936 (birth, sky voice, curse, austerities)",
+    "B07 18957-18967 (evening prayers, the fall)"
+  ]
+}

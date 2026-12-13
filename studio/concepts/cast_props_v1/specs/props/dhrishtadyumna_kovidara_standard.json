@@ -1,0 +1,42 @@
+{
+  "id": "dhrishtadyumna_kovidara_standard",
+  "name": "Kovidara standard with red banner (passport: dhrish_kovidara_standard)",
+  "owners": [
+    "dhrishtadyumna"
+  ],
+  "type": "banner",
+  "length_m": 6.0,
+  "palette": [
+    {
+      "name": "Kovidara bark",
+      "hex": "#5A4030"
+    },
+    {
+      "name": "Red banner",
+      "hex": "#C2411F"
+    },
+    {
+      "name": "Gold finial",
+      "hex": "#D9A21B"
+    }
+  ],
+  "params": {
+    "body": "#C2411F",
+    "wood": "#5A4030",
+    "metal": "#D9A21B",
+    "cloth": "#C2411F",
+    "ornament": "flag",
+    "emblem": "flag"
+  },
+  "callouts": [
+    "Tall pole of kovidara wood, bark left on",
+    "Long plain red banner, no emblem",
+    "Gold finial (design)"
+  ],
+  "canon": "'Lofty standard was made of the trunk of a Kovidara' (B08 12302-12303); 'the red standard of Dhrishtadyumna' (B06 7941-7942).",
+  "sources": [
+    "Ganguli B06 7941-7942",
+    "Ganguli B08 12302-12303",
+    "Ganguli B09 399-400"
+  ]
+}

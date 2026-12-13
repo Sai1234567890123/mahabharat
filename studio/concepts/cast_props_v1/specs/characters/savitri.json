@@ -1,0 +1,177 @@
+{
+  "tag": "savitri",
+  "name": "Savitri",
+  "title": "Princess of the Madras, forest wife",
+  "stage": "Forest wife (main descriptor, storybook layer, S4E14)",
+  "kind": "human",
+  "sex": "female",
+  "age": 19,
+  "height_cm": 168,
+  "build": "slim",
+  "skin": "#B5824E",
+  "hair": {
+    "style": "bun",
+    "color": "#120E0C"
+  },
+  "beard": {
+    "style": "none",
+    "color": "#120E0C"
+  },
+  "headgear": {
+    "type": "none",
+    "color": "#7E8C4A",
+    "accent": "#7E8C4A",
+    "crest": "none",
+    "feather": false
+  },
+  "mark": {
+    "type": "none",
+    "color": "#C8402E"
+  },
+  "upper": {
+    "type": "bark",
+    "color": "#9C7A52",
+    "accent": "#C8402E"
+  },
+  "uttariya": {
+    "type": "left_shoulder",
+    "color": "#C8402E",
+    "border": "#C8402E"
+  },
+  "lower": {
+    "type": "skirt_long",
+    "color": "#C8402E",
+    "border": "#9C7A52",
+    "pattern": "plain"
+  },
+  "girdle": {
+    "type": "rope",
+    "color": "#9C7A52"
+  },
+  "jewellery": {
+    "metal": "#C8402E",
+    "collar": "none",
+    "earrings": "none",
+    "armlets": false,
+    "bracelets": "none",
+    "anklets": false,
+    "necklace": "none",
+    "sacred_thread": false,
+    "garland": "none"
+  },
+  "feet": "bare",
+  "held": {
+    "right": null,
+    "left": null,
+    "back": null
+  },
+  "extras": [],
+  "pose": "stand",
+  "palette": [
+    {
+      "name": "Safflower red",
+      "hex": "#C8402E"
+    },
+    {
+      "name": "Bark tan",
+      "hex": "#9C7A52"
+    },
+    {
+      "name": "Grass green",
+      "hex": "#7E8C4A"
+    },
+    {
+      "name": "Gold (princess only)",
+      "hex": "#D9A21B"
+    },
+    {
+      "name": "Skin",
+      "hex": "#B5824E"
+    }
+  ],
+  "callouts": [
+    "Bark wrap over safflower-red cloth",
+    "No jewellery at all after the wedding",
+    "Heavy hair rope coiled low, grass tie",
+    "Thin red thread on right wrist",
+    "Golden sheen in warm light, never lightened",
+    "Long oval face, lotus-leaf eyes",
+    "Carries Satyavan's axe on the walk home"
+  ],
+  "drift_check": "No ornaments; red under bark; hair coiled; golden-brown skin. Not Damayanti (round face, pale saffron).",
+  "tell": "Absolute stillness and a level gaze; walks behind Yama at his pace, never running.",
+  "props": [
+    "satyavan_axe"
+  ],
+  "variants": [
+    {
+      "label": "Princess of the Madras",
+      "override": {
+        "age": 18,
+        "hair": {
+          "style": "braid",
+          "color": "#120E0C"
+        },
+        "upper": {
+          "type": "breast_band",
+          "color": "#C8402E",
+          "accent": "#D9A21B"
+        },
+        "uttariya": {
+          "type": "both_shoulders",
+          "color": "#E8C86A",
+          "border": "#D9A21B"
+        },
+        "lower": {
+          "type": "antariya_pleated",
+          "color": "#C8402E",
+          "border": "#D9A21B",
+          "pattern": "temple_border"
+        },
+        "girdle": {
+          "type": "plaque_girdle",
+          "color": "#D9A21B"
+        },
+        "jewellery": {
+          "metal": "#D9A21B",
+          "collar": "broad",
+          "earrings": "kundala",
+          "armlets": false,
+          "bracelets": "stacked",
+          "anklets": true,
+          "necklace": "none",
+          "sacred_thread": false,
+          "garland": "none"
+        }
+      }
+    },
+    {
+      "label": "Walk home with the axe (S4E14 sc10)",
+      "override": {
+        "hair": {
+          "style": "long_loose",
+          "color": "#120E0C"
+        },
+        "held": {
+          "right": "satyavan_axe",
+          "left": null,
+          "back": null
+        },
+        "pose": "weapon_shoulder"
+      }
+    }
+  ],
+  "canon_notes": [
+    "She follows Yama on foot in a night forest, no underworld",
+    "Satyavan dies of head pain, no snake",
+    "Sala tree, not a banyan; five boons, not three",
+    "No sindoor or modern mangalsutra"
+  ],
+  "sources": [
+    "Ganguli B03 30913-30919 (golden image, lotus-leaf eyes)",
+    "Ganguli B03 31105-31106 (barks and red cloth)",
+    "Ganguli B03 31236-31271 (Yama)",
+    "Ganguli B03 31514-31518 (axe and wallet)"
+  ],
+  "passport": "studio/cast/savitri/passport.md"
+}

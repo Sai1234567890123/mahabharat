@@ -1,0 +1,38 @@
+{
+  "id": "ashvatthama_conch",
+  "name": "Ashvatthama's conch",
+  "owners": [
+    "ashvatthama"
+  ],
+  "type": "conch",
+  "length_m": 0.4,
+  "palette": [
+    {
+      "name": "Cream shell",
+      "hex": "#EFE6D2"
+    },
+    {
+      "name": "Tawny band",
+      "hex": "#B07A38"
+    },
+    {
+      "name": "Bronze",
+      "hex": "#8C6A3A"
+    }
+  ],
+  "params": {
+    "body": "#EFE6D2",
+    "metal": "#8C6A3A",
+    "accent": "#B07A38",
+    "ornament": "band"
+  },
+  "callouts": [
+    "Large cream conch",
+    "Tawny band (design)",
+    "Blown 'joyfully' before attack"
+  ],
+  "canon": "'Blew his huge conch' (B07 27264); unnamed in Ganguli.",
+  "sources": [
+    "Ganguli B07 27264"
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "id": "karna_serpent_arrow",
+  "name": "Karna's serpent arrow (Aswasena)",
+  "owners": [
+    "karna",
+    "aswasena"
+  ],
+  "type": "arrow",
+  "length_m": 1.0,
+  "palette": [
+    {
+      "name": "Shaft",
+      "hex": "#2A2420"
+    },
+    {
+      "name": "Gold",
+      "hex": "#D4A52A"
+    },
+    {
+      "name": "Eye green-gold",
+      "hex": "#A8B83A"
+    },
+    {
+      "name": "Sun-gold fire",
+      "hex": "#FFF1C2"
+    },
+    {
+      "name": "Orange rim",
+      "hex": "#FF8A1E"
+    }
+  ],
+  "params": {
+    "body": "#2A2420",
+    "metal": "#D4A52A",
+    "accent": "#A8B83A",
+    "ornament": "serpent"
+  },
+  "callouts": [
+    "Snake-mouthed head; Aswasena's eye green-gold",
+    "Kept in a golden quiver amid sandal dust",
+    "Fire is 2D energy; the serpent never glows",
+    "Aimed at the neck, takes Arjuna's diadem"
+  ],
+  "canon": "'Snake-mouthed, blazing ... within a golden quiver amid sandal dust' (B08 11670-11676); Aswasena enters it (B08 11681-11682).",
+  "sources": [
+    "Ganguli B08 11646-11682",
+    "Ganguli B08 11724-11736"
+  ]
+}

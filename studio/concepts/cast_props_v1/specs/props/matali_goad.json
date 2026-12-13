@@ -1,0 +1,35 @@
+{
+  "id": "matali_goad",
+  "name": "Matali's goad (pratoda)",
+  "owners": [
+    "matali"
+  ],
+  "type": "staff",
+  "length_m": 1.8,
+  "palette": [
+    {
+      "name": "Dark polished wood",
+      "hex": "#3A2A1E"
+    },
+    {
+      "name": "Gold tip",
+      "hex": "#D9A21B"
+    }
+  ],
+  "params": {
+    "body": "#3A2A1E",
+    "wood": "#3A2A1E",
+    "metal": "#D9A21B",
+    "accent": "#D9A21B",
+    "ornament": "rings"
+  },
+  "callouts": [
+    "Long polished dark-wood goad",
+    "Gold tip and gold rings (design)",
+    "No lash: never a whip"
+  ],
+  "canon": "Goad and reins are design shapes; he drives Indra's car (B03 4700-4735).",
+  "sources": [
+    "Ganguli B03 4700-4735"
+  ]
+}

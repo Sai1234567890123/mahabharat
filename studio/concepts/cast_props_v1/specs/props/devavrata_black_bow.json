@@ -1,0 +1,41 @@
+{
+  "id": "devavrata_black_bow",
+  "name": "Devavrata's black bow",
+  "owners": [
+    "devavrata"
+  ],
+  "type": "longbow",
+  "length_m": 1.85,
+  "palette": [
+    {
+      "name": "Bow black",
+      "hex": "#1E1C1A"
+    },
+    {
+      "name": "Silver bands",
+      "hex": "#C9CDD2"
+    },
+    {
+      "name": "White fletch",
+      "hex": "#F2EFE6"
+    }
+  ],
+  "params": {
+    "body": "#1E1C1A",
+    "wood": "#1E1C1A",
+    "metal": "#C9CDD2",
+    "accent": "#F2EFE6",
+    "ornament": "band"
+  },
+  "callouts": [
+    "Tall black wood-and-horn bow",
+    "Silver bands along the limbs",
+    "Quiver of white-fletched arrows",
+    "Arrows touch only water and stone"
+  ],
+  "canon": "\"Skilled in all weapons and a mighty bowman\" (B01 12247); the bow at the river is our reading of his celestial weapon (B01 12222-12224).",
+  "sources": [
+    "Ganguli B01 12222-12224",
+    "Ganguli B01 12247"
+  ]
+}

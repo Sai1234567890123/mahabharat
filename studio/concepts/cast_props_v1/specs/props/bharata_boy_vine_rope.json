@@ -1,0 +1,37 @@
+{
+  "id": "bharata_boy_vine_rope",
+  "name": "Vine rope (rajju)",
+  "owners": [
+    "bharata_boy"
+  ],
+  "type": "noose",
+  "length_m": 3.0,
+  "palette": [
+    {
+      "name": "Vine green",
+      "hex": "#5E7A3A"
+    },
+    {
+      "name": "Dry fibre",
+      "hex": "#9C8A5A"
+    },
+    {
+      "name": "Leaf",
+      "hex": "#7A9A4A"
+    }
+  ],
+  "params": {
+    "body": "#5E7A3A",
+    "accent": "#9C8A5A",
+    "ornament": "none"
+  },
+  "callouts": [
+    "Twisted forest vine coiled in a loose loop",
+    "A few leaves still on it, frayed ends",
+    "Used to tether beasts to trees, not a lasso"
+  ],
+  "canon": "He binds lions, tigers, bears, buffaloes and elephants to the trees around the hermitage (B01 9048-9051).",
+  "sources": [
+    "Ganguli B01 9048-9051"
+  ]
+}

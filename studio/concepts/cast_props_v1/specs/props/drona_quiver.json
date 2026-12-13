@@ -1,0 +1,39 @@
+{
+  "id": "drona_quiver",
+  "name": "Drona's quiver of red-fletched arrows",
+  "owners": [
+    "drona"
+  ],
+  "type": "quiver",
+  "length_m": 0.85,
+  "palette": [
+    {
+      "name": "Leather",
+      "hex": "#5A3B26"
+    },
+    {
+      "name": "Altar-red fletching",
+      "hex": "#A8321E"
+    },
+    {
+      "name": "Bronze heads",
+      "hex": "#8C6A3A"
+    }
+  ],
+  "params": {
+    "body": "#5A3B26",
+    "accent": "#A8321E",
+    "metal": "#8C6A3A",
+    "ornament": "band",
+    "count": 14
+  },
+  "callouts": [
+    "Red-fletched arrows: altar red accent",
+    "Bronze or iron heads, never modern tips",
+    "Worn on the back"
+  ],
+  "canon": "Design from the descriptor; Vedic arrowheads of bronze or iron (passport period rules).",
+  "sources": [
+    "studio/cast/drona/passport.md"
+  ]
+}

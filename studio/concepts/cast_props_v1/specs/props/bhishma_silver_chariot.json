@@ -1,0 +1,47 @@
+{
+  "id": "bhishma_silver_chariot",
+  "name": "Bhishma's silver chariot",
+  "owners": [
+    "bhishma"
+  ],
+  "type": "chariot",
+  "length_m": 3.2,
+  "palette": [
+    {
+      "name": "Silver",
+      "hex": "#C9CDD2"
+    },
+    {
+      "name": "Gold trim",
+      "hex": "#D9A21B"
+    },
+    {
+      "name": "White steeds",
+      "hex": "#F4F2EC"
+    },
+    {
+      "name": "White umbrella",
+      "hex": "#F2EFE6"
+    }
+  ],
+  "params": {
+    "body": "#C9CDD2",
+    "metal": "#C9CDD2",
+    "accent": "#D9A21B",
+    "wood": "#8A6A44",
+    "horses": "#F4F2EC",
+    "count": 4,
+    "ornament": "palm"
+  },
+  "callouts": [
+    "Car made of silver, gold trim",
+    "Four white steeds; no saddles or stirrups",
+    "White umbrella with gold rim above him",
+    "Silver car vs Arjuna's gold car"
+  ],
+  "canon": "\"car made of silver\" with white steeds and white umbrella (B06 2687-2690, 3063).",
+  "sources": [
+    "Ganguli B06 2687-2690",
+    "Ganguli B06 3061-3064"
+  ]
+}

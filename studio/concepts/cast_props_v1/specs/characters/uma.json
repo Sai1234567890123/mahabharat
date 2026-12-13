@@ -1,0 +1,177 @@
+{
+  "tag": "uma",
+  "name": "Uma",
+  "title": "Mountain goddess, Shiva's consort",
+  "stage": "Own form at the reveal, S4E11 sc13 and S4E13 sc15 (main descriptor)",
+  "passport": "studio/cast/uma/passport.md",
+  "kind": "deity",
+  "sex": "female",
+  "age": 25,
+  "height_cm": 176,
+  "build": "slim",
+  "skin": "#B07A4E",
+  "hair": {
+    "style": "top_knot",
+    "color": "#141212"
+  },
+  "beard": {
+    "style": "none",
+    "color": "#141212"
+  },
+  "headgear": {
+    "type": "flower_wreath",
+    "color": "#F4F0E6",
+    "accent": "#D9A21B",
+    "crest": "none",
+    "feather": false
+  },
+  "mark": {
+    "type": "bindi",
+    "color": "#C8282A"
+  },
+  "upper": {
+    "type": "shawl_wrap",
+    "color": "#B5485A",
+    "accent": "#D9A21B"
+  },
+  "uttariya": {
+    "type": "left_shoulder",
+    "color": "#B5485A",
+    "border": "#D9A21B"
+  },
+  "lower": {
+    "type": "skirt_long",
+    "color": "#B5485A",
+    "border": "#D9A21B",
+    "pattern": "plain"
+  },
+  "girdle": {
+    "type": "none",
+    "color": "#B5485A"
+  },
+  "jewellery": {
+    "metal": "#D9A21B",
+    "collar": "thin",
+    "earrings": "studs",
+    "armlets": false,
+    "bracelets": "thin",
+    "anklets": false,
+    "necklace": "none",
+    "sacred_thread": false,
+    "garland": "none"
+  },
+  "feet": "bare",
+  "held": {
+    "right": "uma_lotus",
+    "left": null,
+    "back": null
+  },
+  "extras": [],
+  "pose": "stand",
+  "palette": [
+    {
+      "name": "Rose madder",
+      "hex": "#B5485A"
+    },
+    {
+      "name": "Gold",
+      "hex": "#D9A21B"
+    },
+    {
+      "name": "White flowers",
+      "hex": "#F4F0E6"
+    },
+    {
+      "name": "Lotus pink",
+      "hex": "#E7A3B0"
+    },
+    {
+      "name": "Skin",
+      "hex": "#B07A4E"
+    },
+    {
+      "name": "Rose-gold light",
+      "hex": "#FFE9DC"
+    }
+  ],
+  "callouts": [
+    "High hair knot wrapped with white mountain flowers",
+    "Small round vermilion mark at the brow",
+    "Plain rose-madder sari, narrow gold border",
+    "One pink lotus in the right hand",
+    "Small gold studs, one fine necklace, thin bangles",
+    "Two arms, no weapons, no lion",
+    "Silent; always at Shiva's left side",
+    "Rose-gold light around her, skin matte"
+  ],
+  "drift_check": "Hair up in a knot, rose silk (never white or aquamarine), one lotus, no weapons, no lion, no extra arms, no speech.",
+  "tell": "She looks at Arjuna, not at the fight; a very small smile when the garland appears.",
+  "props": [
+    "uma_lotus"
+  ],
+  "variants": [
+    {
+      "label": "Kirata woman (S4E11 sc07-09)",
+      "override": {
+        "hair": {
+          "style": "braid",
+          "color": "#141212"
+        },
+        "headgear": {
+          "type": "flower_wreath",
+          "color": "#C83A2A",
+          "accent": "#4E7A34",
+          "crest": "none",
+          "feather": false
+        },
+        "mark": {
+          "type": "none",
+          "color": "#C8282A"
+        },
+        "upper": {
+          "type": "deerskin",
+          "color": "#7A5638",
+          "accent": "#7A5638"
+        },
+        "uttariya": {
+          "type": "none",
+          "color": "#7A5638",
+          "border": "#7A5638"
+        },
+        "lower": {
+          "type": "bark_skirt",
+          "color": "#7A5638",
+          "border": "#5E4028",
+          "pattern": "plain"
+        },
+        "jewellery": {
+          "metal": "#8A2A20",
+          "collar": "none",
+          "earrings": "none",
+          "armlets": false,
+          "bracelets": "none",
+          "anklets": false,
+          "necklace": "beads",
+          "sacred_thread": false,
+          "garland": "flowers"
+        },
+        "held": {
+          "right": null,
+          "left": null,
+          "back": null
+        }
+      }
+    }
+  ],
+  "canon_notes": [
+    "Silent throughout; she does not plead or stop the fight (B03 4260-4261, 4418-4419, 4535).",
+    "No armed many-armed Durga on a lion in these scenes.",
+    "Ganguli gives no physical description: all of her look is design."
+  ],
+  "sources": [
+    "Ganguli B03 4260-4262 (Kirata woman)",
+    "Ganguli B03 4418-4419 (at the reveal)",
+    "Ganguli B03 4535 (rises into the skies)",
+    "Ganguli B03 28675-28679"
+  ]
+}

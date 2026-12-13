@@ -1,0 +1,39 @@
+{
+  "id": "suvala_staff",
+  "name": "Suvala's walnut staff",
+  "owners": [
+    "suvala"
+  ],
+  "type": "staff",
+  "length_m": 1.6,
+  "palette": [
+    {
+      "name": "Walnut",
+      "hex": "#5A4030"
+    },
+    {
+      "name": "Old gold",
+      "hex": "#B08A3E"
+    },
+    {
+      "name": "Carnelian",
+      "hex": "#9C3A22"
+    }
+  ],
+  "params": {
+    "body": "#5A4030",
+    "wood": "#5A4030",
+    "metal": "#B08A3E",
+    "accent": "#9C3A22",
+    "ornament": "band"
+  },
+  "callouts": [
+    "Carved walnut hill-country staff",
+    "Old-gold band below the head",
+    "One carnelian set in the head"
+  ],
+  "canon": "Design prop; Ganguli gives no description of Suvala (B01 13282-13289).",
+  "sources": [
+    "suvala passport (design)"
+  ]
+}

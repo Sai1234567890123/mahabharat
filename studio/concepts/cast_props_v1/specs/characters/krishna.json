@@ -1,0 +1,129 @@
+{
+  "tag": "krishna",
+  "name": "Krishna",
+  "title": "Vasudeva, Arjuna's charioteer",
+  "stage": "Trailer charioteer look, passport v2 (LOCKED sheet 2026-11-15)",
+  "passport": "studio/cast/krishna/passport.md",
+  "kind": "deity",
+  "sex": "male",
+  "age": 28,
+  "height_cm": 172,
+  "build": "athletic",
+  "skin": "#A39FC9",
+  "hair": {
+    "style": "shoulder",
+    "color": "#141018"
+  },
+  "beard": {
+    "style": "none",
+    "color": "#141018"
+  },
+  "headgear": {
+    "type": "crown_flame",
+    "color": "#D9A21B",
+    "accent": "#8E2430",
+    "crest": "jewel",
+    "feather": true
+  },
+  "mark": {
+    "type": "tilak_u",
+    "color": "#F2EFE6"
+  },
+  "upper": {
+    "type": "cuirass",
+    "color": "#D9A21B",
+    "accent": "#8E2430"
+  },
+  "uttariya": {
+    "type": "none",
+    "color": "#8E2430",
+    "border": "#D9A21B"
+  },
+  "lower": {
+    "type": "dhoti_long",
+    "color": "#A8424F",
+    "border": "#D9A21B",
+    "pattern": "floral_border"
+  },
+  "girdle": {
+    "type": "gold_belt",
+    "color": "#D9A21B"
+  },
+  "jewellery": {
+    "metal": "#D9A21B",
+    "collar": "broad",
+    "earrings": "studs",
+    "armlets": true,
+    "bracelets": "wide",
+    "anklets": false,
+    "necklace": "medallion",
+    "sacred_thread": false,
+    "garland": "none"
+  },
+  "feet": "bare",
+  "held": {
+    "right": null,
+    "left": null,
+    "back": null
+  },
+  "extras": [],
+  "pose": "stand",
+  "palette": [
+    {
+      "name": "Lavender-blue skin",
+      "hex": "#A39FC9"
+    },
+    {
+      "name": "Crimson inlay",
+      "hex": "#8E2430"
+    },
+    {
+      "name": "Gold",
+      "hex": "#D9A21B"
+    },
+    {
+      "name": "Rose-crimson dhoti",
+      "hex": "#A8424F"
+    },
+    {
+      "name": "Peacock teal",
+      "hex": "#1F6E5A"
+    },
+    {
+      "name": "Black reins",
+      "hex": "#1A1412"
+    }
+  ],
+  "callouts": [
+    "Soft lavender-blue skin (trailer look)",
+    "One peacock feather, front left of crown",
+    "Tall gold crown of curled flame tiers",
+    "Red and white tilak on the forehead",
+    "Carved gold chest piece, crimson inlay, medallion",
+    "Gold armlets and wide gold bracers",
+    "Crimson and gold dhoti, gold border",
+    "Black leather reins held in both hands"
+  ],
+  "drift_check": "Blue skin, peacock feather at the front left of the crown.",
+  "tell": "Stillness: he moves least in every shot.",
+  "props": [
+    "krishna_panchajanya",
+    "krishna_discus",
+    "krishna_kaumodaki",
+    "krishna_garuda_standard"
+  ],
+  "variants": [],
+  "canon_notes": [
+    "LOCKED: sheet.png approved by sai 2026-11-15; match exactly, never regenerate",
+    "Blue skin is the trailer look only; the October 3D rig keeps brown skin",
+    "No discus at the swayamvara (B01 21099-21103); discus unnamed at Khandava",
+    "No chariot wheel vs Bhishma: day 3 discus, day 9 bare arms and whip",
+    "No sari from his hand in the dice hall; Dharma covers her unseen"
+  ],
+  "sources": [
+    "Ganguli B06 3481 (Panchajanya)",
+    "Ganguli B01 24250-24260 (discus, Kaumodaki)",
+    "Ganguli B06 8609-8612 (discus whirled)",
+    "Ganguli B07 9773, B08 12547 (Garuda banner)"
+  ]
+}

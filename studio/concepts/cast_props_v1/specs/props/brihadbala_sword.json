@@ -1,0 +1,38 @@
+{
+  "id": "brihadbala_sword",
+  "name": "Brihadbala's sword",
+  "owners": [
+    "brihadbala"
+  ],
+  "type": "sword",
+  "length_m": 1.0,
+  "palette": [
+    {
+      "name": "Steel",
+      "hex": "#B8BEC4"
+    },
+    {
+      "name": "Gold lion pommel",
+      "hex": "#D9A21B"
+    },
+    {
+      "name": "Slate grip",
+      "hex": "#4F5E73"
+    }
+  ],
+  "params": {
+    "body": "#B8BEC4",
+    "metal": "#D9A21B",
+    "accent": "#4F5E73",
+    "ornament": "none"
+  },
+  "callouts": [
+    "Long straight blade",
+    "Gold lion pommel (design)",
+    "Slate-blue wrapped grip"
+  ],
+  "canon": "'Took up a sword and wished to sever from Abhimanyu's trunk his beautiful head' (B07 6600-6602).",
+  "sources": [
+    "Ganguli B07 6600-6602"
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "id": "susarman_bow",
+  "name": "Susarman's bow (Samsaptaka)",
+  "owners": [
+    "susarman"
+  ],
+  "type": "bow",
+  "length_m": 1.6,
+  "palette": [
+    {
+      "name": "Dark wood",
+      "hex": "#3A2C24"
+    },
+    {
+      "name": "Iron rings",
+      "hex": "#45474B"
+    },
+    {
+      "name": "Bow-string",
+      "hex": "#D8CFB8"
+    }
+  ],
+  "params": {
+    "wood": "#3A2C24",
+    "metal": "#45474B",
+    "accent": "#D8CFB8",
+    "ornament": "rings"
+  },
+  "callouts": [
+    "Held high in the war car",
+    "Spare bow-string tied as his girdle"
+  ],
+  "canon": "The Trigartas, 'clad in robes of Kusa grass, and with their bow-strings serving as girdles' (B07 3145-3167).",
+  "sources": [
+    "Ganguli B07 3145-3167"
+  ]
+}

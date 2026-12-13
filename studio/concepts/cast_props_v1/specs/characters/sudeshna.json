@@ -1,0 +1,159 @@
+{
+  "tag": "sudeshna",
+  "name": "Sudeshna",
+  "title": "Queen of the Matsyas, Kekaya princess",
+  "stage": "Queen of Matsya, S4E15 (main descriptor)",
+  "passport": "studio/cast/sudeshna/passport.md",
+  "kind": "human",
+  "sex": "female",
+  "age": 45,
+  "height_cm": 167,
+  "build": "athletic",
+  "skin": "#B0805A",
+  "hair": {
+    "style": "bun",
+    "color": "#151111"
+  },
+  "beard": {
+    "style": "none",
+    "color": "#151111"
+  },
+  "headgear": {
+    "type": "none",
+    "color": "#D9A21B",
+    "accent": "#EDE8DE",
+    "crest": "none",
+    "feather": false
+  },
+  "mark": {
+    "type": "none",
+    "color": "#5E3A8A"
+  },
+  "upper": {
+    "type": "breast_band",
+    "color": "#5E3A8A",
+    "accent": "#D9A21B"
+  },
+  "uttariya": {
+    "type": "both_shoulders",
+    "color": "#D8B86A",
+    "border": "#D9A21B"
+  },
+  "lower": {
+    "type": "antariya_pleated",
+    "color": "#5E3A8A",
+    "border": "#D9A21B",
+    "pattern": "temple_border"
+  },
+  "girdle": {
+    "type": "plaque_girdle",
+    "color": "#D9A21B"
+  },
+  "jewellery": {
+    "metal": "#D9A21B",
+    "collar": "broad",
+    "earrings": "kundala",
+    "armlets": false,
+    "bracelets": "wide",
+    "anklets": true,
+    "necklace": "none",
+    "sacred_thread": false,
+    "garland": "none"
+  },
+  "feet": "bare",
+  "held": {
+    "right": null,
+    "left": "sudeshna_wine_jar",
+    "back": null
+  },
+  "extras": [],
+  "pose": "stand",
+  "palette": [
+    {
+      "name": "Amethyst violet",
+      "hex": "#5E3A8A"
+    },
+    {
+      "name": "Pale gold gauze",
+      "hex": "#D8B86A"
+    },
+    {
+      "name": "Gold",
+      "hex": "#D9A21B"
+    },
+    {
+      "name": "Pearl",
+      "hex": "#EDE8DE"
+    },
+    {
+      "name": "Skin, warm light brown",
+      "hex": "#B0805A"
+    }
+  ],
+  "callouts": [
+    "Amethyst-violet silk: bluer than the Kuru purples",
+    "High round coil, gold wire and a pearl string",
+    "One grey streak at the temple; kohl-lined eyes",
+    "Large gold ear discs set with amethyst",
+    "Gold collar with amethyst drops",
+    "Pale-gold gauze uttariya over both shoulders",
+    "Proud upright neck; no nose ring"
+  ],
+  "drift_check": "Amethyst, not rose or plum; kohl eyes and the grey streak; proud, anxious, sometimes kind; never a villain.",
+  "tell": "Sizes people up head to toe before she speaks; touches her collar when afraid.",
+  "props": [
+    "sudeshna_wine_jar"
+  ],
+  "variants": [
+    {
+      "label": "Widow, war and after (design)",
+      "override": {
+        "upper": {
+          "type": "breast_band",
+          "color": "#EFEAE0",
+          "accent": "#5E3A8A"
+        },
+        "uttariya": {
+          "type": "over_head",
+          "color": "#EFEAE0",
+          "border": "#5E3A8A"
+        },
+        "lower": {
+          "type": "antariya_pleated",
+          "color": "#EFEAE0",
+          "border": "#5E3A8A",
+          "pattern": "plain"
+        },
+        "girdle": {
+          "type": "none",
+          "color": "#EFEAE0"
+        },
+        "jewellery": {
+          "metal": "#EFEAE0",
+          "collar": "none",
+          "earrings": "none",
+          "armlets": false,
+          "bracelets": "none",
+          "anklets": false,
+          "necklace": "none",
+          "sacred_thread": false,
+          "garland": "none"
+        },
+        "held": {
+          "right": null,
+          "left": null,
+          "back": null
+        }
+      }
+    }
+  ],
+  "canon_notes": [
+    "Daughter of the Kekaya king and sister of the Suta Kichaka: keep both, explain neither",
+    "She first sees Draupadi from the terrace: stage her high"
+  ],
+  "sources": [
+    "Ganguli B04 760-815 (terrace, Sairindhri)",
+    "Ganguli B04 1305-1347 (the wine errand)",
+    "Ganguli B04 6366-6369 (leads the women to the wedding)"
+  ]
+}

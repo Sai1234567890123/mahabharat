@@ -1,0 +1,38 @@
+{
+  "id": "jayadratha_bow",
+  "name": "Jayadratha's long bow",
+  "owners": [
+    "jayadratha"
+  ],
+  "type": "longbow",
+  "length_m": 1.8,
+  "palette": [
+    {
+      "name": "Dark wood",
+      "hex": "#3A2E26"
+    },
+    {
+      "name": "Silver bands",
+      "hex": "#C9CDD2"
+    },
+    {
+      "name": "Turquoise grip",
+      "hex": "#2F9C95"
+    }
+  ],
+  "params": {
+    "body": "#3A2E26",
+    "metal": "#C9CDD2",
+    "accent": "#2F9C95",
+    "ornament": "band"
+  },
+  "callouts": [
+    "Long bow with silver bands (design)",
+    "Turquoise silk grip (design)",
+    "Drawn at full stretch at the gate"
+  ],
+  "canon": "'Drawing his large bow and scattering countless shafts' (B07 6226-6227).",
+  "sources": [
+    "Ganguli B07 6226-6227"
+  ]
+}

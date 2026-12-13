@@ -1,0 +1,117 @@
+{
+  "tag": "dharma",
+  "name": "Dharma",
+  "title": "God of justice (alias of Yama, Dharma variant)",
+  "stage": "Dharma as giver, S1E04 E04-10-03 (Dharma variant of @yama)",
+  "passport": "studio/cast/dharma/passport.md",
+  "kind": "deity",
+  "sex": "male",
+  "age": 50,
+  "height_cm": 200,
+  "build": "heavy",
+  "skin": "#2F2622",
+  "hair": {
+    "style": "shoulder",
+    "color": "#0E0B0A"
+  },
+  "beard": {
+    "style": "short",
+    "color": "#0E0B0A"
+  },
+  "headgear": {
+    "type": "diadem",
+    "color": "#D9A21B",
+    "accent": "#F3F0E6",
+    "crest": "jewel",
+    "feather": false
+  },
+  "mark": {
+    "type": "none",
+    "color": "#F3F0E6"
+  },
+  "upper": {
+    "type": "bare",
+    "color": "#F3F0E6",
+    "accent": "#D9A21B"
+  },
+  "uttariya": {
+    "type": "left_shoulder",
+    "color": "#F3F0E6",
+    "border": "#D9A21B"
+  },
+  "lower": {
+    "type": "dhoti_long",
+    "color": "#F3F0E6",
+    "border": "#D9A21B",
+    "pattern": "temple_border"
+  },
+  "girdle": {
+    "type": "sash",
+    "color": "#D9A21B"
+  },
+  "jewellery": {
+    "metal": "#D9A21B",
+    "collar": "broad",
+    "earrings": "hoops",
+    "armlets": true,
+    "bracelets": "wide",
+    "anklets": false,
+    "necklace": "none",
+    "sacred_thread": false,
+    "garland": "none"
+  },
+  "feet": "bare",
+  "held": {
+    "right": null,
+    "left": null,
+    "back": null
+  },
+  "extras": [
+    "halo"
+  ],
+  "pose": "blessing",
+  "palette": [
+    {
+      "name": "Umber-black skin",
+      "hex": "#2F2622"
+    },
+    {
+      "name": "White silk",
+      "hex": "#F3F0E6"
+    },
+    {
+      "name": "Gold",
+      "hex": "#D9A21B"
+    },
+    {
+      "name": "Aura violet",
+      "hex": "#4E3A86"
+    },
+    {
+      "name": "Red-gold rim",
+      "hex": "#C8843A"
+    }
+  ],
+  "callouts": [
+    "Same god, face and rig as Yama: white-and-gold costume",
+    "Very dark umber-black skin, never blue or green",
+    "Square-trimmed short black beard",
+    "Tall gold diadem with a plain white pearl",
+    "White silk dhoti and long uttariya, broad gold border",
+    "Empty open hands: no mace, no noose",
+    "Stands in a car of white-gold light",
+    "Light around him, never a glow on his skin"
+  ],
+  "drift_check": "Very dark skin, square black beard, tall gold diadem with pearl, white and gold silk, empty hands; no noose, no mace, no horns.",
+  "tell": "Absolute stillness and a level gaze; as Dharma he smiles, slowly.",
+  "props": [],
+  "variants": [],
+  "canon_notes": [
+    "Alias of @yama: one god, one rig (B03 4566-4570)",
+    "The Yaksha at the lake is Dharma; no horns or skull crown (CANON_WARNINGS)"
+  ],
+  "sources": [
+    "Ganguli B03 4566-4570 (god of justice, son of Surya)",
+    "Ganguli B01 14415-14416 (car resplendent as the Sun)"
+  ]
+}

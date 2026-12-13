@@ -1,0 +1,38 @@
+{
+  "name": "Shakuntala's clay water pot",
+  "owners": [
+    "shakuntala"
+  ],
+  "type": "pot",
+  "length_m": 0.3,
+  "palette": [
+    {
+      "name": "Terracotta",
+      "hex": "#A85E38"
+    },
+    {
+      "name": "Fired dark",
+      "hex": "#6B3A22"
+    },
+    {
+      "name": "Slip cream",
+      "hex": "#E3D2B4"
+    }
+  ],
+  "params": {
+    "body": "#A85E38",
+    "metal": "#6B3A22",
+    "accent": "#E3D2B4",
+    "ornament": "band"
+  },
+  "callouts": [
+    "Plain clay kalasha/matka",
+    "Carried on the hip or in two hands",
+    "Hermitage ware only, no metal"
+  ],
+  "canon": "Design prop (india_pack matka); she welcomes the king with seat, foot-water and arghya (B01 8759-8761).",
+  "sources": [
+    "Ganguli B01 8759-8761 (context)"
+  ],
+  "id": "shakuntala_water_pot"
+}

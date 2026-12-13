@@ -1,0 +1,38 @@
+{
+  "id": "ganesha_palm_leaves",
+  "name": "Tala-patra palm-leaf sheets",
+  "owners": [
+    "ganesha"
+  ],
+  "type": "book",
+  "length_m": 0.4,
+  "palette": [
+    {
+      "name": "Palm leaf",
+      "hex": "#D9C28A"
+    },
+    {
+      "name": "Incised line",
+      "hex": "#6B5432"
+    },
+    {
+      "name": "Binding cord",
+      "hex": "#8A5A2E"
+    }
+  ],
+  "params": {
+    "body": "#D9C28A",
+    "accent": "#6B5432",
+    "cloth": "#8A5A2E",
+    "ornament": "none"
+  },
+  "callouts": [
+    "Long narrow incised palm leaves, loose",
+    "Finished leaves slide aside into a stack",
+    "No readable script; never paper or a codex"
+  ],
+  "canon": "He writes the Bharata at Vyasa's dictation (B01 474-475); palm leaf is the period material (design).",
+  "sources": [
+    "Ganguli B01 474-475"
+  ]
+}

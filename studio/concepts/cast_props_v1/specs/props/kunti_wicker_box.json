@@ -1,0 +1,44 @@
+{
+  "id": "kunti_wicker_box",
+  "name": "Karna's wicker box",
+  "owners": [
+    "kunti"
+  ],
+  "type": "vessel",
+  "length_m": 0.8,
+  "palette": [
+    {
+      "name": "Reed wicker",
+      "hex": "#B89A62"
+    },
+    {
+      "name": "Wax sheen",
+      "hex": "#D8C79A"
+    },
+    {
+      "name": "Coral cover cloth",
+      "hex": "#D9685A"
+    },
+    {
+      "name": "Soft sheet",
+      "hex": "#F1EAD8"
+    }
+  ],
+  "params": {
+    "body": "#B89A62",
+    "accent": "#D8C79A",
+    "cloth": "#D9685A",
+    "ornament": "none"
+  },
+  "callouts": [
+    "Commodious smooth woven reed box",
+    "Surface laid over with wax",
+    "Rich coral-red cover cloth (design)",
+    "Soft sheets and a costly pillow inside"
+  ],
+  "canon": "'A commodious and smooth box made of wicker work ... laid over with wax ... encased in a rich cover' (B03 32317-32321); set on the Aswa at night.",
+  "sources": [
+    "Ganguli B03 32317-32322",
+    "Ganguli B03 32358-32362"
+  ]
+}

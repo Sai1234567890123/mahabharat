@@ -1,0 +1,46 @@
+{
+  "id": "nala_white_car",
+  "name": "Nala's white car",
+  "owners": [
+    "nala"
+  ],
+  "type": "chariot",
+  "length_m": 3.0,
+  "palette": [
+    {
+      "name": "White car",
+      "hex": "#F2EEE4"
+    },
+    {
+      "name": "Swan gold trim",
+      "hex": "#F2D27A"
+    },
+    {
+      "name": "Cerulean cloth",
+      "hex": "#4F8FC0"
+    },
+    {
+      "name": "Lean Sindhu horses",
+      "hex": "#B8A27E"
+    }
+  ],
+  "params": {
+    "body": "#F2EEE4",
+    "metal": "#F2D27A",
+    "accent": "#4F8FC0",
+    "wood": "#8A6A44",
+    "horses": "#F4F2EC",
+    "count": 4,
+    "ornament": "band"
+  },
+  "callouts": [
+    "A single car white in hue",
+    "Swan-gold trim, cerulean awning (design)",
+    "Car horses only: no saddles",
+    "Return to reclaim Nishadha (sc15)"
+  ],
+  "canon": "Returns \"on a single car white in hue\" with sixteen elephants, fifty horses, six hundred foot (B03 7983-7986).",
+  "sources": [
+    "Ganguli B03 7983-7986"
+  ]
+}

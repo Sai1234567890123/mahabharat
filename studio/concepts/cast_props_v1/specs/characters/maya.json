@@ -1,0 +1,133 @@
+{
+  "tag": "maya",
+  "name": "Maya Danava",
+  "title": "Asura master-architect, builder of the Sabha",
+  "stage": "Clean descriptor, S3E09 sc02 (foundation and lake Vindu)",
+  "passport": "studio/cast/maya/passport.md",
+  "kind": "human",
+  "sex": "male",
+  "age": 50,
+  "height_cm": 182,
+  "build": "slim",
+  "skin": "#5E3A24",
+  "hair": {
+    "style": "braid",
+    "color": "#2A2826"
+  },
+  "beard": {
+    "style": "short",
+    "color": "#3A3836"
+  },
+  "headgear": {
+    "type": "none",
+    "color": "#000000",
+    "crest": "none",
+    "feather": false
+  },
+  "mark": {
+    "type": "none",
+    "color": "#3A3430"
+  },
+  "upper": {
+    "type": "bare",
+    "color": "#2FA3A0",
+    "accent": "#C9A13B"
+  },
+  "uttariya": {
+    "type": "none",
+    "color": "#2FA3A0"
+  },
+  "lower": {
+    "type": "dhoti_short",
+    "color": "#2FA3A0",
+    "border": "#2FA3A0",
+    "pattern": "plain"
+  },
+  "girdle": {
+    "type": "sash",
+    "color": "#2FA3A0"
+  },
+  "jewellery": {
+    "metal": "#C9A13B",
+    "collar": "none",
+    "earrings": "studs",
+    "armlets": true,
+    "bracelets": "none",
+    "anklets": false,
+    "necklace": "beads",
+    "sacred_thread": false,
+    "garland": "none"
+  },
+  "feet": "bare",
+  "held": {
+    "right": null,
+    "left": "maya_measuring_cord",
+    "back": null
+  },
+  "extras": [],
+  "pose": "stand",
+  "palette": [
+    {
+      "name": "Turquoise",
+      "hex": "#2FA3A0"
+    },
+    {
+      "name": "Burnished gold",
+      "hex": "#C9A13B"
+    },
+    {
+      "name": "Soot (smudges only)",
+      "hex": "#3A3430"
+    },
+    {
+      "name": "Rock crystal",
+      "hex": "#E6F0F2"
+    },
+    {
+      "name": "Deep-brown skin",
+      "hex": "#5E3A24"
+    }
+  ],
+  "callouts": [
+    "Head shaved at sides and front; one crown braid",
+    "Braid bound with gold rings, down the back",
+    "Heavy gold ear spools set with turquoise",
+    "Turquoise antariya wrapped short, tucked for work",
+    "Gold-knotted measuring cord looped at the sash",
+    "Rock-crystal bead cord at the throat",
+    "Leather roll of bronze tools at the hip",
+    "Human face and body: no horns, fangs or blue skin"
+  ],
+  "drift_check": "Human, deep-brown skin, shaved head with crown braid, turquoise cloth, measuring cord. Horns, fangs, grey or blue skin, claws or a demon mask fail.",
+  "tell": "Looks at walls, joints and spans before people; kneels with joined hands when moved, then talks fast about what he will build.",
+  "props": [
+    "maya_measuring_cord"
+  ],
+  "variants": [
+    {
+      "label": "Fleeing Khandava (S2E08 sc15), heavy soot",
+      "override": {
+        "extras": [
+          "ash_body"
+        ],
+        "held": {
+          "right": null,
+          "left": null,
+          "back": null
+        }
+      }
+    }
+  ],
+  "canon_notes": [
+    "Indraprastha town is built by the Pandavas; Maya builds the Sabha (B01 22559-22586; B02)",
+    "The Sabha takes fourteen months, not one night (B02 316-317)",
+    "Brings Bhima's gold-knobbed club and the conch Devadatta from lake Vindu: gifts, not his weapons",
+    "'Asura' is a lineage, not a creature design"
+  ],
+  "sources": [
+    "Ganguli B01 24553-24565 (spared at Khandava)",
+    "Ganguli B02 73-91 ('a Viswakarma among the Danavas')",
+    "Ganguli B02 128-133 (plot five thousand cubits square)",
+    "Ganguli B02 245-279 (club and Devadatta from Vindu)"
+  ]
+}

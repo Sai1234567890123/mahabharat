@@ -1,0 +1,39 @@
+{
+  "id": "forest_hunter_knife",
+  "name": "Huntsman's knife",
+  "owners": [
+    "forest_hunter"
+  ],
+  "type": "sword",
+  "length_m": 0.45,
+  "palette": [
+    {
+      "name": "Iron",
+      "hex": "#45474B"
+    },
+    {
+      "name": "Horn grip",
+      "hex": "#4A3626"
+    },
+    {
+      "name": "Hide sheath",
+      "hex": "#9A6E44"
+    }
+  ],
+  "params": {
+    "body": "#45474B",
+    "metal": "#45474B",
+    "wood": "#4A3626",
+    "accent": "#9A6E44",
+    "ornament": "none"
+  },
+  "callouts": [
+    "Broad iron-bladed hunting knife",
+    "Horn grip wrapped in hide (design)",
+    "Seen only in silhouette; no blood"
+  ],
+  "canon": "'Cut off its head with his sharp weapon' (B03 6467); the knife form is design.",
+  "sources": [
+    "Ganguli B03 6463-6470"
+  ]
+}

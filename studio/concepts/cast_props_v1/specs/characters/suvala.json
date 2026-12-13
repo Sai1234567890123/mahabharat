@@ -1,0 +1,115 @@
+{
+  "tag": "suvala",
+  "name": "Suvala",
+  "title": "King of Gandhara, father of Gandhari and Shakuni",
+  "stage": "Gives Gandhari away, S1E04 E04-06-02 (main descriptor)",
+  "passport": "studio/cast/suvala/passport.md",
+  "kind": "human",
+  "sex": "male",
+  "age": 70,
+  "height_cm": 182,
+  "build": "elder_frail",
+  "skin": "#B08A62",
+  "hair": {
+    "style": "shoulder",
+    "color": "#EEEBE4"
+  },
+  "beard": {
+    "style": "long",
+    "color": "#EEEBE4"
+  },
+  "headgear": {
+    "type": "turban",
+    "color": "#2F4A3E",
+    "accent": "#B08A3E",
+    "crest": "none",
+    "feather": false
+  },
+  "mark": {
+    "type": "none",
+    "color": "#B8B2A6"
+  },
+  "upper": {
+    "type": "bare",
+    "color": "#B8B2A6",
+    "accent": "#B08A3E"
+  },
+  "uttariya": {
+    "type": "both_shoulders",
+    "color": "#B8B2A6",
+    "border": "#B8B2A6"
+  },
+  "lower": {
+    "type": "dhoti_long",
+    "color": "#2F4A3E",
+    "border": "#B08A3E",
+    "pattern": "plain"
+  },
+  "girdle": {
+    "type": "sash",
+    "color": "#B08A3E"
+  },
+  "jewellery": {
+    "metal": "#B08A3E",
+    "collar": "thin",
+    "earrings": "hoops",
+    "armlets": false,
+    "bracelets": "none",
+    "anklets": false,
+    "necklace": "none",
+    "sacred_thread": false,
+    "garland": "none"
+  },
+  "feet": "bare",
+  "held": {
+    "right": "suvala_staff",
+    "left": null,
+    "back": null
+  },
+  "extras": [],
+  "pose": "staff",
+  "palette": [
+    {
+      "name": "Snow-leopard grey",
+      "hex": "#B8B2A6"
+    },
+    {
+      "name": "Pine green",
+      "hex": "#2F4A3E"
+    },
+    {
+      "name": "Old gold",
+      "hex": "#B08A3E"
+    },
+    {
+      "name": "Carnelian",
+      "hex": "#9C3A22"
+    },
+    {
+      "name": "Olive-brown skin",
+      "hex": "#B08A62"
+    }
+  ],
+  "callouts": [
+    "Tall, bony hill king of about seventy",
+    "Shakuni's hooked nose and high cheekbones, old",
+    "Close pine-green wool cap, old-gold band",
+    "Long white beard to the chest",
+    "Old-gold ear rings and collar, one carnelian each",
+    "Snow-leopard-grey wool shawl, both shoulders",
+    "Pine-green silk dhoti, old-gold border",
+    "Carved walnut staff; felt slippers set aside"
+  ],
+  "drift_check": "Old, bony, white-bearded hill king in grey wool and pine green with old gold and carnelian; seated, frowning.",
+  "tell": "Hesitates, frowning, then consents (no lines).",
+  "props": [
+    "suvala_staff"
+  ],
+  "variants": [],
+  "canon_notes": [
+    "No prison, no starvation, no dice of his bones: he freely consents (B01 13285-13288)"
+  ],
+  "sources": [
+    "Ganguli B01 13282-13289 (hesitates at the blindness, then gives Gandhari)"
+  ]
+}

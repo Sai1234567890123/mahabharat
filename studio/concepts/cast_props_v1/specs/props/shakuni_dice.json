@@ -1,0 +1,42 @@
+{
+  "id": "shakuni_dice",
+  "name": "Shakuni's dice (aksha)",
+  "owners": [
+    "shakuni"
+  ],
+  "type": "dice",
+  "length_m": 0.09,
+  "palette": [
+    {
+      "name": "Ivory",
+      "hex": "#E8DFC8"
+    },
+    {
+      "name": "Drilled pips",
+      "hex": "#1E1A1C"
+    },
+    {
+      "name": "Lapis ring (hand)",
+      "hex": "#26418F"
+    }
+  ],
+  "params": {
+    "body": "#E8DFC8",
+    "accent": "#1E1A1C",
+    "metal": "#B08A3E",
+    "ornament": "none",
+    "count": 2,
+    "cloth": "#1E2233"
+  },
+  "callouts": [
+    "Two long four-sided ivory dice",
+    "Drilled dot pips on the long faces",
+    "Never cubes, never bone, never glowing",
+    "Board: cross-shaped (kit model), not chequered"
+  ],
+  "canon": "'Betting is my bow, the dice are my arrows' (B02 5406-5409); wins 'adopting unfair means' (B02 5809); shape is design.",
+  "sources": [
+    "Ganguli B02 4725, 5406-5409, 5772-5773, 5809",
+    "CANON_WARNINGS: bone dice kept out"
+  ]
+}

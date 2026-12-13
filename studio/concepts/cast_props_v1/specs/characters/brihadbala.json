@@ -1,0 +1,125 @@
+{
+  "tag": "brihadbala",
+  "passport": "studio/cast/brihadbala/passport.md",
+  "name": "Brihadbala (Vrihadvala)",
+  "title": "King of the Kosalas, Kaurava ally",
+  "stage": "Thirteenth day, one of the six, S6E19 sc09 (main descriptor)",
+  "kind": "human",
+  "sex": "male",
+  "age": 45,
+  "height_cm": 180,
+  "build": "heavy",
+  "skin": "#93603F",
+  "hair": {
+    "style": "shoulder",
+    "color": "#16110E"
+  },
+  "beard": {
+    "style": "full",
+    "color": "#16110E"
+  },
+  "headgear": {
+    "type": "turban",
+    "color": "#4F5E73",
+    "accent": "#D9A21B",
+    "crest": "jewel",
+    "feather": false
+  },
+  "mark": {
+    "type": "none",
+    "color": "#93603F"
+  },
+  "upper": {
+    "type": "cuirass",
+    "color": "#4F5E73",
+    "accent": "#CBB27A"
+  },
+  "uttariya": {
+    "type": "none",
+    "color": "#4F5E73",
+    "border": "#CBB27A"
+  },
+  "lower": {
+    "type": "dhoti_short",
+    "color": "#4F5E73",
+    "border": "#CBB27A",
+    "pattern": "plain"
+  },
+  "girdle": {
+    "type": "gold_belt",
+    "color": "#D9A21B"
+  },
+  "jewellery": {
+    "metal": "#D9A21B",
+    "collar": "none",
+    "earrings": "hoops",
+    "armlets": true,
+    "bracelets": "wide",
+    "anklets": false,
+    "necklace": "none",
+    "sacred_thread": false,
+    "garland": "none"
+  },
+  "feet": "sandals",
+  "held": {
+    "right": "brihadbala_sword",
+    "left": "brihadbala_bow",
+    "back": null
+  },
+  "extras": [
+    "quiver"
+  ],
+  "pose": "holds_weapon_low",
+  "palette": [
+    {
+      "name": "Kosala slate blue",
+      "hex": "#4F5E73"
+    },
+    {
+      "name": "Pale silver-gold",
+      "hex": "#CBB27A"
+    },
+    {
+      "name": "Gold",
+      "hex": "#D9A21B"
+    },
+    {
+      "name": "Dark horn",
+      "hex": "#241F1C"
+    },
+    {
+      "name": "Skin",
+      "hex": "#93603F"
+    }
+  ],
+  "callouts": [
+    "Tall slate-blue cloth crown, wrapped on gold frame",
+    "Gold lion's head at the crown front",
+    "Thick black beard cut to a rounded point",
+    "Slate-blue lacquered plates, silver-gold edge",
+    "Wide belt with a gold lion buckle",
+    "Dark horn bow, barbed arrows",
+    "Long straight sword at the left hip",
+    "The only cool car in the arc of six"
+  ],
+  "drift_check": "Forty-five, heavy-shouldered, pointed black beard, slate-blue crown with a gold lion, slate-blue plates with pale silver-gold edging, lion standard. Gold-and-crimson, a white beard, olive, or any wound means a failed shot.",
+  "tell": "Aims long, then commits everything, leaping down sword first.",
+  "props": [
+    "brihadbala_bow",
+    "brihadbala_sword",
+    "brihadbala_lion_standard"
+  ],
+  "variants": [],
+  "canon_notes": [
+    "Falls to an arrow in the chest, not a sword stroke; no wound shown",
+    "One of the six, not 'seven' (B07 6503-6505)",
+    "Not Brihadratha of Magadha"
+  ],
+  "sources": [
+    "Ganguli B06 16099-16100 (lion standard)",
+    "Ganguli B07 6503-6505 (the six)",
+    "Ganguli B07 6595-6607 (barbed arrow, sword, his fall)",
+    "Ganguli B05 20009-20013 (one Ratha)",
+    "research/costume_textiles_jewellery.md rule 4 (wrapped cloth crown drawn as turban)"
+  ]
+}

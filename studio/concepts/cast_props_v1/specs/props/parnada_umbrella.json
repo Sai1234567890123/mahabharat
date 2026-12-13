@@ -1,0 +1,38 @@
+{
+  "id": "parnada_umbrella",
+  "name": "Parnada's palm-leaf umbrella",
+  "owners": [
+    "parnada"
+  ],
+  "type": "umbrella",
+  "length_m": 0.8,
+  "palette": [
+    {
+      "name": "Palm leaf",
+      "hex": "#A89660"
+    },
+    {
+      "name": "Bamboo",
+      "hex": "#C2A872"
+    },
+    {
+      "name": "Road dust",
+      "hex": "#B8A07E"
+    }
+  ],
+  "params": {
+    "body": "#A89660",
+    "wood": "#C2A872",
+    "accent": "#B8A07E",
+    "ornament": "none"
+  },
+  "callouts": [
+    "Small woven palm-leaf canopy, bamboo shaft",
+    "Carried folded under the arm, dusty",
+    "Design: Ganguli gives no look"
+  ],
+  "canon": "Design choice; Parnada's journey to Ayodhya and back (B03 7314-7320).",
+  "sources": [
+    "Ganguli B03 7314-7320"
+  ]
+}

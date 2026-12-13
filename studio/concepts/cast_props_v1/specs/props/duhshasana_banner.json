@@ -1,0 +1,38 @@
+{
+  "id": "duhshasana_banner",
+  "name": "Duhshasana's car banner",
+  "owners": [
+    "duhshasana"
+  ],
+  "type": "banner",
+  "length_m": 4.0,
+  "palette": [
+    {
+      "name": "Charcoal",
+      "hex": "#2B2A2E"
+    },
+    {
+      "name": "Copper border",
+      "hex": "#A65A2E"
+    },
+    {
+      "name": "Rust red",
+      "hex": "#7A3B22"
+    }
+  ],
+  "params": {
+    "cloth": "#2B2A2E",
+    "metal": "#A65A2E",
+    "accent": "#7A3B22",
+    "emblem": "flag",
+    "ornament": "band"
+  },
+  "callouts": [
+    "Charcoal banner, copper border",
+    "Device not named in Ganguli (design)"
+  ],
+  "canon": "Standard and horses not named in the chapters searched; design only.",
+  "sources": [
+    "Ganguli B08 10433-10549 (chapter of his death)"
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "tag": "vidarbha_queen",
+  "passport": "studio/cast/vidarbha_queen/passport.md",
+  "name": "Queen of Vidarbha",
+  "title": "Damayanti's mother (Nala tale)",
+  "stage": "The false message, S4E12 sc11 (main descriptor, storybook layer)",
+  "kind": "human",
+  "sex": "female",
+  "age": 45,
+  "height_cm": 160,
+  "build": "heavy",
+  "skin": "#B07C50",
+  "hair": {
+    "style": "bun",
+    "color": "#241E1A"
+  },
+  "beard": {
+    "style": "none",
+    "color": "#241E1A"
+  },
+  "headgear": {
+    "type": "veil",
+    "color": "#EFE4CC",
+    "accent": "#6E8C5A",
+    "crest": "none",
+    "feather": false
+  },
+  "mark": {
+    "type": "none",
+    "color": "#B07C50"
+  },
+  "upper": {
+    "type": "shawl_wrap",
+    "color": "#EFE4CC",
+    "accent": "#6E8C5A"
+  },
+  "uttariya": {
+    "type": "over_head",
+    "color": "#EFE4CC",
+    "border": "#6E8C5A"
+  },
+  "lower": {
+    "type": "antariya_pleated",
+    "color": "#EFE4CC",
+    "border": "#6E8C5A",
+    "pattern": "plain"
+  },
+  "girdle": {
+    "type": "plaque_girdle",
+    "color": "#D9A21B"
+  },
+  "jewellery": {
+    "metal": "#D9A21B",
+    "collar": "none",
+    "earrings": "studs",
+    "armlets": false,
+    "bracelets": "thin",
+    "anklets": false,
+    "necklace": "medallion",
+    "sacred_thread": false,
+    "garland": "none"
+  },
+  "feet": "bare",
+  "held": {
+    "right": null,
+    "left": null,
+    "back": null
+  },
+  "extras": [],
+  "pose": "stand",
+  "palette": [
+    {
+      "name": "Cream silk",
+      "hex": "#EFE4CC"
+    },
+    {
+      "name": "Lotus-stem green border",
+      "hex": "#6E8C5A"
+    },
+    {
+      "name": "Gold",
+      "hex": "#D9A21B"
+    },
+    {
+      "name": "Pearl",
+      "hex": "#EDE8DE"
+    },
+    {
+      "name": "Skin",
+      "hex": "#B07C50"
+    }
+  ],
+  "callouts": [
+    "Cream silk sari, lotus-stem green border",
+    "Sari end over the head",
+    "Low knot under a fine gold net of small pearls",
+    "Gold necklace with one small lotus pendant",
+    "Gold ear drops and bangles",
+    "Her daughter's very large long eyes",
+    "Sister's face shape (Chedi queen-mother)",
+    "Storybook grade: soft values, paper grain"
+  ],
+  "drift_check": "A mother keeping a secret from her husband: quiet, complicit, a little afraid. Never the speaker in E12-11-04.",
+  "tell": "She watches her daughter, not the messenger.",
+  "props": [],
+  "variants": [],
+  "canon_notes": [
+    "The plan is Damayanti's; the queen consents and keeps it from King Bhima",
+    "No name or physical description in Ganguli"
+  ],
+  "sources": [
+    "Ganguli B03 7235-7238 (daughters of Sudaman)",
+    "Ganguli B03 7348-7368 (in her presence, Sudeva sent)",
+    "research/costume_textiles_jewellery.md rules 1-2 (unstitched antariya and uttariya)"
+  ]
+}

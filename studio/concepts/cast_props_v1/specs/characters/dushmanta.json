@@ -1,0 +1,163 @@
+{
+  "tag": "dushmanta",
+  "name": "Dushmanta",
+  "title": "King of the Puru line",
+  "stage": "Court king, late thirties, S1E01 sc03 V11-V17 (main descriptor)",
+  "passport": "studio/cast/dushmanta/passport.md",
+  "kind": "human",
+  "sex": "male",
+  "age": 38,
+  "height_cm": 182,
+  "build": "heroic",
+  "skin": "#8E5A38",
+  "hair": {
+    "style": "long_loose",
+    "color": "#141110"
+  },
+  "beard": {
+    "style": "none",
+    "color": "#141110"
+  },
+  "headgear": {
+    "type": "crown_low",
+    "color": "#B5653A",
+    "accent": "#D9A21B",
+    "crest": "none",
+    "feather": false
+  },
+  "mark": {
+    "type": "none",
+    "color": "#EFE4CC"
+  },
+  "upper": {
+    "type": "bare",
+    "color": "#7E2320",
+    "accent": "#D9A21B"
+  },
+  "uttariya": {
+    "type": "left_shoulder",
+    "color": "#7E2320",
+    "border": "#D9A21B"
+  },
+  "lower": {
+    "type": "antariya_pleated",
+    "color": "#7E2320",
+    "border": "#D9A21B",
+    "pattern": "plain"
+  },
+  "girdle": {
+    "type": "sash",
+    "color": "#7E2320"
+  },
+  "jewellery": {
+    "metal": "#B5653A",
+    "collar": "none",
+    "earrings": "none",
+    "armlets": false,
+    "bracelets": "none",
+    "anklets": false,
+    "necklace": "none",
+    "sacred_thread": false,
+    "garland": "none"
+  },
+  "feet": "sandals",
+  "held": {
+    "right": null,
+    "left": null,
+    "back": null
+  },
+  "extras": [],
+  "pose": "stand",
+  "palette": [
+    {
+      "name": "Court deep red",
+      "hex": "#7E2320"
+    },
+    {
+      "name": "Hammered copper",
+      "hex": "#B5653A"
+    },
+    {
+      "name": "Gold thread",
+      "hex": "#D9A21B"
+    },
+    {
+      "name": "Cream cotton",
+      "hex": "#EFE4CC"
+    },
+    {
+      "name": "Warm brown skin",
+      "hex": "#8E5A38"
+    }
+  ],
+  "callouts": [
+    "Plain copper circlet, never a jewelled crown",
+    "Long black hair tied back with a gold cord",
+    "Clean-shaven, strong brow; no moustache",
+    "Deep-red cotton with thin gold-thread borders",
+    "No ring on any finger, ever (not Kalidasa)",
+    "Hunt: hammered-copper chest guard and arm-guards",
+    "Copper, not gold or steel, armour",
+    "Hands still and flat while he denies her"
+  ],
+  "drift_check": "Clean-shaven, long black hair tied back with gold cord, copper armour, plain copper circlet, no ring, no turban in the forest, no moustache.",
+  "tell": "His hands: open in the forest, flat and motionless on the throne arms in the denial; they move first when the voice ends.",
+  "props": [
+    "dushmanta_bow",
+    "dushmanta_khadga",
+    "dushmanta_copper_circlet"
+  ],
+  "variants": [
+    {
+      "label": "Young king, hunt and hermitage (~31)",
+      "override": {
+        "headgear": {
+          "type": "none",
+          "color": "#D9A21B",
+          "accent": "#D9A21B",
+          "crest": "none",
+          "feather": false
+        },
+        "upper": {
+          "type": "cuirass",
+          "color": "#B5653A",
+          "accent": "#8A4A2A"
+        },
+        "uttariya": {
+          "type": "none",
+          "color": "#EFE4CC",
+          "border": "#EFE4CC"
+        },
+        "lower": {
+          "type": "dhoti_long",
+          "color": "#EFE4CC",
+          "border": "#B5653A",
+          "pattern": "plain"
+        },
+        "girdle": {
+          "type": "sash",
+          "color": "#B5653A"
+        },
+        "feet": "bare",
+        "held": {
+          "right": null,
+          "left": "dushmanta_bow",
+          "back": null
+        },
+        "extras": [
+          "quiver"
+        ],
+        "pose": "holds_weapon_low"
+      }
+    }
+  ],
+  "canon_notes": [
+    "No ring, no Durvasa curse, no forgetting: he remembers and denies on purpose (B01 9080, 9297-9300)",
+    "No sword inside the hermitage; retinue left at the entrance (B01 8752-8753)"
+  ],
+  "sources": [
+    "Ganguli B01 8523-8533 (lion among men, mighty arms)",
+    "Ganguli B01 8569-8576 (arrows, heavy sword, darts, mace, club)",
+    "Ganguli B01 9080, 9297-9300 (denial and acceptance)"
+  ]
+}

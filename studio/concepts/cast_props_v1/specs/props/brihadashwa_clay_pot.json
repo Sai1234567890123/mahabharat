@@ -1,0 +1,38 @@
+{
+  "id": "brihadashwa_clay_pot",
+  "name": "Brihadashwa's clay water pot",
+  "owners": [
+    "brihadashwa"
+  ],
+  "type": "pot",
+  "length_m": 0.25,
+  "palette": [
+    {
+      "name": "Clay",
+      "hex": "#9A5A3A"
+    },
+    {
+      "name": "Clay shadow",
+      "hex": "#6E3E26"
+    },
+    {
+      "name": "Cord",
+      "hex": "#9C9672"
+    }
+  ],
+  "params": {
+    "body": "#9A5A3A",
+    "accent": "#6E3E26",
+    "cloth": "#9C9672",
+    "ornament": "none"
+  },
+  "callouts": [
+    "Round unglazed clay pot, narrow neck",
+    "Grass cord carrying loop",
+    "No metal (period rule)"
+  ],
+  "canon": "Design (E12-01-03); period rule: clay, no metal pot.",
+  "sources": [
+    "brihadashwa passport v2, Props and Period rules"
+  ]
+}

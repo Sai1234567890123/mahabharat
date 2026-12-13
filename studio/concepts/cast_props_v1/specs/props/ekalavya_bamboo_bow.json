@@ -1,0 +1,39 @@
+{
+  "id": "ekalavya_bamboo_bow",
+  "name": "Ekalavya's bamboo bow",
+  "owners": [
+    "ekalavya"
+  ],
+  "type": "longbow",
+  "length_m": 1.75,
+  "palette": [
+    {
+      "name": "Bamboo tan",
+      "hex": "#B89A62"
+    },
+    {
+      "name": "Sinew binding",
+      "hex": "#7A6248"
+    },
+    {
+      "name": "Handling dark",
+      "hex": "#5E4A30"
+    }
+  ],
+  "params": {
+    "body": "#B89A62",
+    "wood": "#B89A62",
+    "metal": "#7A6248",
+    "accent": "#5E4A30",
+    "ornament": "rings"
+  },
+  "callouts": [
+    "Forest-made long bamboo bow",
+    "Bound with sinew, darkened by handling",
+    "Not lacquered or gilt like the princes' bows"
+  ],
+  "canon": "\"bearing a bow in hand and ceaselessly shooting arrows\" (B01 15811-15812); bamboo is design.",
+  "sources": [
+    "Ganguli B01-adi 15808-15812"
+  ]
+}

@@ -1,0 +1,153 @@
+{
+  "tag": "kichaka",
+  "name": "Kichaka",
+  "title": "Commander of Virata's forces",
+  "stage": "Commander at court, S4E15 (main descriptor)",
+  "passport": "studio/cast/kichaka/passport.md",
+  "kind": "human",
+  "sex": "male",
+  "age": 38,
+  "height_cm": 192,
+  "build": "heavy",
+  "skin": "#8E5E3A",
+  "hair": {
+    "style": "curly_long",
+    "color": "#0F0D0C"
+  },
+  "beard": {
+    "style": "moustache",
+    "color": "#0F0D0C"
+  },
+  "headgear": {
+    "type": "flower_wreath",
+    "color": "#F4F1E6",
+    "accent": "#D4A42A",
+    "crest": "crescent",
+    "feather": false
+  },
+  "mark": {
+    "type": "none",
+    "color": "#E8D9B0"
+  },
+  "upper": {
+    "type": "bare",
+    "color": "#4A4A22",
+    "accent": "#B08D3A"
+  },
+  "uttariya": {
+    "type": "left_shoulder",
+    "color": "#C08A3E",
+    "border": "#5A3E1E"
+  },
+  "lower": {
+    "type": "dhoti_short",
+    "color": "#4A4A22",
+    "border": "#B08D3A",
+    "pattern": "plain"
+  },
+  "girdle": {
+    "type": "plaque_girdle",
+    "color": "#B08D3A"
+  },
+  "jewellery": {
+    "metal": "#D4A42A",
+    "collar": "layered",
+    "earrings": "hoops",
+    "armlets": true,
+    "bracelets": "wide",
+    "anklets": false,
+    "necklace": "none",
+    "sacred_thread": false,
+    "garland": "none"
+  },
+  "feet": "bare",
+  "held": {
+    "right": null,
+    "left": null,
+    "back": null
+  },
+  "extras": [],
+  "pose": "stand",
+  "palette": [
+    {
+      "name": "Dark olive",
+      "hex": "#4A4A22"
+    },
+    {
+      "name": "Brass",
+      "hex": "#B08D3A"
+    },
+    {
+      "name": "Leopard tawny",
+      "hex": "#C08A3E"
+    },
+    {
+      "name": "Jasmine white",
+      "hex": "#F4F1E6"
+    },
+    {
+      "name": "Skin oiled brown",
+      "hex": "#8E5E3A"
+    }
+  ],
+  "callouts": [
+    "Oiled black curls wound with white jasmine",
+    "Small gold crescent pin in the hair",
+    "Thick upturned curled moustache, no beard",
+    "Leopard skin over the left shoulder",
+    "Dark olive dhoti tied high and short",
+    "Brass-studded leather war belt",
+    "Gold torque, two heavy chains, brass hoops",
+    "Sandal-paste streaks; a head shorter than Bhima"
+  ],
+  "drift_check": "Big but not Bhima: oiled, curled, perfumed, olive and brass. Handsome and vain, not a monster; no terracotta, no black, no rose madder.",
+  "tell": "Smiles while he talks to women and does not wait for an answer; stands too close and blocks the doorway.",
+  "props": [
+    "kichaka_mace"
+  ],
+  "variants": [
+    {
+      "label": "Night in the dancing hall (S4E15 sc07)",
+      "override": {
+        "jewellery": {
+          "metal": "#D4A42A",
+          "collar": "layered",
+          "earrings": "hoops",
+          "armlets": true,
+          "bracelets": "wide",
+          "anklets": false,
+          "necklace": "none",
+          "sacred_thread": false,
+          "garland": "flowers"
+        }
+      }
+    },
+    {
+      "label": "Battle dress (backstory)",
+      "override": {
+        "upper": {
+          "type": "kancuka_armour",
+          "color": "#6B4A2A",
+          "accent": "#B08D3A"
+        },
+        "held": {
+          "right": "kichaka_mace",
+          "left": null,
+          "back": null
+        },
+        "pose": "weapon_shoulder"
+      }
+    }
+  ],
+  "canon_notes": [
+    "A man and a Suta's son, not a demon (B04 1279, 1420-1432)",
+    "Bhima kills him bare-handed; no mace, no body shown (B04 2089-2156)",
+    "A hundred and five kinsmen; no 'Upakichakas' (B04 2269-2274)",
+    "Bhima waits in his own clothes, not a woman's dress"
+  ],
+  "sources": [
+    "Ganguli B04 1161-1167 (commander, Sudeshna's brother)",
+    "Ganguli B04 2006-2008, 2089-2090 (garlands in his hair)",
+    "Ganguli B04 2083-2085 (huge as a mountain)"
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": "kunti_nurse_lamp",
+  "name": "The nurse's brass oil lamp",
+  "owners": [
+    "kunti_nurse"
+  ],
+  "type": "lamp",
+  "length_m": 0.14,
+  "palette": [
+    {
+      "name": "Lamp brass",
+      "hex": "#B08A44"
+    },
+    {
+      "name": "Flame",
+      "hex": "#F6C45A"
+    }
+  ],
+  "params": {
+    "body": "#B08A44",
+    "metal": "#B08A44",
+    "accent": "#F6C45A",
+    "ornament": "none"
+  },
+  "callouts": [
+    "Small open brass oil lamp with a spout",
+    "Shielded with one hand at the river",
+    "The flame may bloom; her skin never glows"
+  ],
+  "canon": "Design; the night scenes are B03 32356-32364 ('at dead of night').",
+  "sources": [
+    "Ganguli B03 32356-32364"
+  ]
+}

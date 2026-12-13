@@ -1,0 +1,118 @@
+{
+  "tag": "panchala_charioteer",
+  "name": "The Panchala charioteer",
+  "title": "Dhrishtadyumna's driver, sole survivor",
+  "stage": "Dawn on the Oghavati, S7E23 sc11",
+  "passport": "studio/cast/panchala_charioteer/passport.md",
+  "kind": "human",
+  "sex": "male",
+  "age": 35,
+  "height_cm": 170,
+  "build": "athletic",
+  "skin": "#8E5D3E",
+  "hair": {
+    "style": "wild",
+    "color": "#141210"
+  },
+  "beard": {
+    "style": "short",
+    "color": "#1A1714"
+  },
+  "headgear": {
+    "type": "none",
+    "color": "#E3DACA",
+    "accent": "#C2411F",
+    "crest": "none",
+    "feather": false
+  },
+  "mark": {
+    "type": "ash",
+    "color": "#BAB3A6"
+  },
+  "upper": {
+    "type": "shawl_wrap",
+    "color": "#E3DACA",
+    "accent": "#C2411F"
+  },
+  "uttariya": {
+    "type": "none",
+    "color": "#E3DACA",
+    "border": "#C2411F"
+  },
+  "lower": {
+    "type": "dhoti_short",
+    "color": "#E3DACA",
+    "border": "#CFC4AE",
+    "pattern": "plain"
+  },
+  "girdle": {
+    "type": "sash",
+    "color": "#CFC4AE"
+  },
+  "jewellery": {
+    "metal": "#6A4A33",
+    "collar": "none",
+    "earrings": "none",
+    "armlets": false,
+    "bracelets": "none",
+    "anklets": false,
+    "necklace": "none",
+    "sacred_thread": false,
+    "garland": "none"
+  },
+  "feet": "bare",
+  "held": {
+    "right": null,
+    "left": null,
+    "back": null
+  },
+  "extras": [
+    "ash_body"
+  ],
+  "pose": "stand",
+  "palette": [
+    {
+      "name": "Undyed cotton",
+      "hex": "#E3DACA"
+    },
+    {
+      "name": "Panchala vermilion",
+      "hex": "#C2411F"
+    },
+    {
+      "name": "Soot grey",
+      "hex": "#5A5652"
+    },
+    {
+      "name": "Ash",
+      "hex": "#BAB3A6"
+    },
+    {
+      "name": "Leather",
+      "hex": "#6A4A33"
+    }
+  ],
+  "callouts": [
+    "Soot and ash on face, neck, forearms",
+    "Short black beard singed ragged on one side",
+    "Hair loose from its knot, tangled",
+    "Scorched cotton jacket, half-burnt vermilion border",
+    "Undyed dhoti girded short, torn hem",
+    "Leather wrist guard on left forearm only",
+    "Unarmed, barefoot; kneels palms on the earth",
+    "No blood, burns or wounds: ash is texture"
+  ],
+  "drift_check": "Thirty-five, soot and ash on skin and cloth, ragged beard, scorched cotton with a burnt vermilion border, kneeling, unarmed.",
+  "tell": "Kneels, palms on the earth, and speaks without lifting his eyes until the last words.",
+  "props": [],
+  "variants": [],
+  "canon_notes": [
+    "Dhrishtadyumna's charioteer, not a soldier or spy (B10 1492-1493)",
+    "Escaped Kritavarma, not Ashvatthama (B10 1506-1507)"
+  ],
+  "sources": [
+    "Ganguli B10 1491-1507",
+    "Ganguli B10 1168-1174 (the fire)",
+    "Ganguli B09 8364-8375"
+  ]
+}

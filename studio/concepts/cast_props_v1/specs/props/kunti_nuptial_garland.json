@@ -1,0 +1,36 @@
+{
+  "id": "kunti_nuptial_garland",
+  "name": "Kunti's nuptial garland",
+  "owners": [
+    "kunti"
+  ],
+  "type": "garland",
+  "length_m": 0.9,
+  "palette": [
+    {
+      "name": "White flowers",
+      "hex": "#F4F0E4"
+    },
+    {
+      "name": "Coral blossoms",
+      "hex": "#D9685A"
+    },
+    {
+      "name": "Leaf green",
+      "hex": "#5C7A34"
+    }
+  ],
+  "params": {
+    "body": "#F4F0E4",
+    "accent": "#D9685A",
+    "ornament": "none"
+  },
+  "callouts": [
+    "Placed about Pandu's neck at her swayamvara",
+    "White and coral blossoms (design)"
+  ],
+  "canon": "She places the nuptial garland about Pandu's neck (B01 13418).",
+  "sources": [
+    "Ganguli B01 13404-13418"
+  ]
+}

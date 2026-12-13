@@ -1,0 +1,116 @@
+{
+  "tag": "vidura_boatman",
+  "name": "Vidura's boatman",
+  "title": "Vidura's trusted river man",
+  "stage": "Night crossing of the Ganga, S2E06 sc09 (main descriptor)",
+  "kind": "human",
+  "sex": "male",
+  "age": 35,
+  "height_cm": 172,
+  "build": "slim",
+  "skin": "#5A3C2A",
+  "hair": {
+    "style": "top_knot",
+    "color": "#120E0C"
+  },
+  "beard": {
+    "style": "moustache",
+    "color": "#120E0C"
+  },
+  "headgear": {
+    "type": "none",
+    "color": "#6E7C6A",
+    "accent": "#6E7C6A",
+    "crest": "none",
+    "feather": false
+  },
+  "mark": {
+    "type": "none",
+    "color": "#000000"
+  },
+  "upper": {
+    "type": "bare",
+    "color": "#6E7C6A",
+    "accent": "#4E3A2A"
+  },
+  "uttariya": {
+    "type": "none",
+    "color": "#6E7C6A",
+    "border": "#6E7C6A"
+  },
+  "lower": {
+    "type": "dhoti_short",
+    "color": "#6E7C6A",
+    "border": "#5E6A5A",
+    "pattern": "plain"
+  },
+  "girdle": {
+    "type": "rope",
+    "color": "#8A7356"
+  },
+  "jewellery": {
+    "metal": "#B4693A",
+    "collar": "none",
+    "earrings": "hoops",
+    "armlets": false,
+    "bracelets": "none",
+    "anklets": false,
+    "necklace": "none",
+    "sacred_thread": false,
+    "garland": "none"
+  },
+  "feet": "bare",
+  "held": {
+    "right": null,
+    "left": null,
+    "back": null
+  },
+  "extras": [],
+  "pose": "stand",
+  "palette": [
+    {
+      "name": "Silt green",
+      "hex": "#6E7C6A"
+    },
+    {
+      "name": "Wet umber",
+      "hex": "#4E3A2A"
+    },
+    {
+      "name": "River silver",
+      "hex": "#B9C2C6"
+    },
+    {
+      "name": "Copper",
+      "hex": "#B4693A"
+    },
+    {
+      "name": "Pennant walnut",
+      "hex": "#5C4030"
+    }
+  ],
+  "callouts": [
+    "Lean, sinewy, long ropy arms, wet skin",
+    "Knot tied with a strip of silt-green cloth",
+    "Single copper ring, left ear only",
+    "Short silt-green dhoti tied high for rowing",
+    "Twisted cord belt, small wooden knife sheath",
+    "Not the miner (short, heavy)",
+    "Raised hand and 'Jaya' as he turns back"
+  ],
+  "drift_check": "Lean, wet, quick, silt green. Different body and face from the miner; no gold, no weapon but a small knife.",
+  "tell": "Always moving: hands on the oar or rope even while he speaks; says what he came to say and no more.",
+  "props": [
+    "vidura_boatman_pennant"
+  ],
+  "variants": [],
+  "canon_notes": [
+    "A built boat 'with engines and flags', not a chance fisherman's dinghy",
+    "Nothing mechanical: 'engines' read as rigging"
+  ],
+  "sources": [
+    "Ganguli B01 17484-17497 (boat with engines and flags)",
+    "Ganguli B01 17512-17518 ('Jaya')"
+  ],
+  "passport": "studio/cast/vidura_boatman/passport.md"
+}

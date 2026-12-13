@@ -1,0 +1,39 @@
+{
+  "id": "maya_measuring_cord",
+  "name": "Maya's measuring cord",
+  "owners": [
+    "maya"
+  ],
+  "type": "noose",
+  "length_m": 3.0,
+  "palette": [
+    {
+      "name": "Cotton cord",
+      "hex": "#E8E0C8"
+    },
+    {
+      "name": "Gold knots",
+      "hex": "#C9A13B"
+    },
+    {
+      "name": "Bronze pegs",
+      "hex": "#9A7A4A"
+    }
+  ],
+  "params": {
+    "body": "#E8E0C8",
+    "metal": "#C9A13B",
+    "accent": "#9A7A4A",
+    "ornament": "rings"
+  },
+  "callouts": [
+    "Measuring cord, not a weapon or noose",
+    "Gold knots at even intervals (design)",
+    "Coiled and looped over the turquoise sash",
+    "Stretched to bronze pegs in the foundation rite"
+  ],
+  "canon": "He 'measured out a plot of land five thousand cubits square' (B02 128-133); knots are design.",
+  "sources": [
+    "Ganguli B02 128-133"
+  ]
+}

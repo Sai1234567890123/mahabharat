@@ -1,0 +1,134 @@
+{
+  "tag": "madri",
+  "passport": "studio/cast/madri/passport.md",
+  "name": "Madri",
+  "title": "Princess of Madra, Pandu's second queen",
+  "stage": "Young queen, S1E04 (main descriptor)",
+  "kind": "human",
+  "sex": "female",
+  "age": 20,
+  "height_cm": 166,
+  "build": "slim",
+  "skin": "#C08F64",
+  "hair": {
+    "style": "top_knot",
+    "color": "#16110E"
+  },
+  "beard": {
+    "style": "none",
+    "color": "#16110E"
+  },
+  "headgear": {
+    "type": "none",
+    "color": "#D9A21B",
+    "accent": "#D9A21B",
+    "crest": "none",
+    "feather": false
+  },
+  "mark": {
+    "type": "none",
+    "color": "#C08F64"
+  },
+  "upper": {
+    "type": "shawl_wrap",
+    "color": "#76B83A",
+    "accent": "#F1EAD8"
+  },
+  "uttariya": {
+    "type": "none",
+    "color": "#76B83A",
+    "border": "#F1EAD8"
+  },
+  "lower": {
+    "type": "antariya_pleated",
+    "color": "#76B83A",
+    "border": "#F1EAD8",
+    "pattern": "plain"
+  },
+  "girdle": {
+    "type": "plaque_girdle",
+    "color": "#D9A21B"
+  },
+  "jewellery": {
+    "metal": "#D9A21B",
+    "collar": "layered",
+    "earrings": "hoops",
+    "armlets": false,
+    "bracelets": "stacked",
+    "anklets": true,
+    "necklace": "beads",
+    "sacred_thread": false,
+    "garland": "none"
+  },
+  "feet": "bare",
+  "held": {
+    "right": null,
+    "left": null,
+    "back": null
+  },
+  "extras": [],
+  "pose": "stand",
+  "palette": [
+    {
+      "name": "Parrot green",
+      "hex": "#76B83A"
+    },
+    {
+      "name": "Madra ivory",
+      "hex": "#F1EAD8"
+    },
+    {
+      "name": "Gold",
+      "hex": "#D9A21B"
+    },
+    {
+      "name": "Green glass-paste",
+      "hex": "#4E8E2E"
+    },
+    {
+      "name": "Skin",
+      "hex": "#C08F64"
+    }
+  ],
+  "callouts": [
+    "Bright parrot-green silk, ivory-and-gold border",
+    "Sari end over the RIGHT shoulder (Kunti: left)",
+    "High coiled knot with a gold comb, temple curls",
+    "Long gold ear drops",
+    "Layered gold and green glass-paste beads",
+    "Gold anklets with small bells: heard first",
+    "A little taller than Kunti; lively carriage"
+  ],
+  "drift_check": "Parrot-green sari, ivory border, high knot, sari end over the right shoulder, anklet bells. Deep forest green, coral, a low knot, or the end over the left shoulder means a failed shot.",
+  "tell": "Laughs easily and moves first; in grief she does not collapse but holds on.",
+  "props": [],
+  "variants": [
+    {
+      "label": "Forest with Pandu (S1E04)",
+      "override": {
+        "jewellery": {
+          "metal": "#D9A21B",
+          "collar": "none",
+          "earrings": "none",
+          "armlets": false,
+          "bracelets": "none",
+          "anklets": true,
+          "necklace": "none",
+          "sacred_thread": false,
+          "garland": "none"
+        }
+      }
+    }
+  ],
+  "canon_notes": [
+    "Not the seductress: she resisted Pandu (B01 14727-14731)",
+    "Death place inconsistent in Ganguli; S1E05 logs 'dramatised'",
+    "Spring-grove attire kept opaque on screen"
+  ],
+  "sources": [
+    "Ganguli B01 13453-13475 (Madri, decked in ornaments)",
+    "Ganguli B01 14722-14724 (eyes like lotus-petals)",
+    "Ganguli B01 14760-14783 (follows Pandu)",
+    "research/costume_textiles_jewellery.md rules 1-2 (unstitched antariya and uttariya)"
+  ]
+}

@@ -1,0 +1,119 @@
+{
+  "tag": "bharata_boy",
+  "name": "Bharata (Sarvadamana)",
+  "title": "The subduer of all, son of Shakuntala",
+  "stage": "At six, hermitage and court, S1E01 sc03 (main descriptor)",
+  "passport": "studio/cast/bharata_boy/passport.md",
+  "kind": "child",
+  "sex": "male",
+  "age": 6,
+  "height_cm": 115,
+  "build": "child",
+  "skin": "#9C6A44",
+  "hair": {
+    "style": "shoulder",
+    "color": "#141110"
+  },
+  "beard": {
+    "style": "none",
+    "color": "#141110"
+  },
+  "headgear": {
+    "type": "none",
+    "color": "#141110",
+    "accent": "#141110",
+    "crest": "none",
+    "feather": false
+  },
+  "mark": {
+    "type": "none",
+    "color": "#9C6A44"
+  },
+  "upper": {
+    "type": "bare",
+    "color": "#9C6A44",
+    "accent": "#9C6A44"
+  },
+  "uttariya": {
+    "type": "none",
+    "color": "#8A6E4E",
+    "border": "#8A6E4E"
+  },
+  "lower": {
+    "type": "bark_skirt",
+    "color": "#8A6E4E",
+    "border": "#6E5438",
+    "pattern": "plain"
+  },
+  "girdle": {
+    "type": "rope",
+    "color": "#B49A6E"
+  },
+  "jewellery": {
+    "metal": "#B49A6E",
+    "collar": "none",
+    "earrings": "none",
+    "armlets": false,
+    "bracelets": "none",
+    "anklets": false,
+    "necklace": "none",
+    "sacred_thread": false,
+    "garland": "none"
+  },
+  "feet": "bare",
+  "held": {
+    "right": "bharata_boy_vine_rope",
+    "left": null,
+    "back": null
+  },
+  "extras": [],
+  "pose": "stand",
+  "palette": [
+    {
+      "name": "Warm brown skin",
+      "hex": "#9C6A44"
+    },
+    {
+      "name": "Bark cloth",
+      "hex": "#8A6E4E"
+    },
+    {
+      "name": "Waist cord",
+      "hex": "#B49A6E"
+    },
+    {
+      "name": "Shining black locks",
+      "hex": "#141110"
+    },
+    {
+      "name": "Vine green",
+      "hex": "#5E7A3A"
+    }
+  ],
+  "callouts": [
+    "A real six-year-old: round face, soft belly",
+    "Shining black locks to the jaw, never cropped",
+    "Large lotus-petal eyes, calm and level",
+    "Broad open forehead; pearly teeth when he laughs",
+    "Unstitched bark-cloth wrap to mid-thigh",
+    "Simple cord at the waist; bare chest and feet",
+    "No jewellery, no crown, no weapon"
+  ],
+  "drift_check": "Real six-year-old proportions, shining jaw-length black locks, lotus eyes, bark-cloth wrap, no jewellery.",
+  "tell": "Meets lions, kings and courts at his own eye-level; tilts his head with curiosity, never fear.",
+  "props": [
+    "bharata_boy_vine_rope"
+  ],
+  "variants": [],
+  "canon_notes": [
+    "He binds beasts to trees; never opens a lion's jaws (Kalidasa)",
+    "Sages name him Sarvadamana; 'Bharata' comes from the sky voice",
+    "No blood or wounds on him or the animals"
+  ],
+  "sources": [
+    "Ganguli B01 9045-9046 (pearly teeth, shining locks, broad forehead)",
+    "Ganguli B01 9048-9055 (binds beasts; Sarvadamana)",
+    "Ganguli B01 9067-9069 (lotus-petal eyes)",
+    "Ganguli B01 9292-9294, 9322-9323 (named Bharata, installed)"
+  ]
+}

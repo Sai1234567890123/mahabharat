@@ -1,0 +1,136 @@
+{
+  "tag": "shishupala",
+  "name": "Shishupala",
+  "title": "King of Chedi",
+  "stage": "The Rajasuya, S3E09 sc11-13 (main descriptor)",
+  "passport": "studio/cast/shishupala/passport.md",
+  "kind": "human",
+  "sex": "male",
+  "age": 40,
+  "height_cm": 182,
+  "build": "slim",
+  "skin": "#8E5E3C",
+  "hair": {
+    "style": "short",
+    "color": "#121010"
+  },
+  "beard": {
+    "style": "moustache",
+    "color": "#121010"
+  },
+  "headgear": {
+    "type": "crown_tall",
+    "color": "#2A2A2E",
+    "accent": "#BFC3C8",
+    "crest": "none",
+    "feather": false
+  },
+  "mark": {
+    "type": "none",
+    "color": "#8E5E3C"
+  },
+  "upper": {
+    "type": "cuirass",
+    "color": "#141214",
+    "accent": "#BFC3C8"
+  },
+  "uttariya": {
+    "type": "left_shoulder",
+    "color": "#5A1420",
+    "border": "#141214"
+  },
+  "lower": {
+    "type": "dhoti_long",
+    "color": "#5A1420",
+    "border": "#141214",
+    "pattern": "plain"
+  },
+  "girdle": {
+    "type": "sash",
+    "color": "#141214"
+  },
+  "jewellery": {
+    "metal": "#BFC3C8",
+    "collar": "thin",
+    "earrings": "hoops",
+    "armlets": true,
+    "bracelets": "none",
+    "anklets": false,
+    "necklace": "none",
+    "sacred_thread": false,
+    "garland": "none"
+  },
+  "feet": "sandals",
+  "held": {
+    "right": null,
+    "left": "shishupala_sword",
+    "back": null
+  },
+  "extras": [],
+  "pose": "stand",
+  "palette": [
+    {
+      "name": "Oxblood",
+      "hex": "#5A1420"
+    },
+    {
+      "name": "Black lacquer",
+      "hex": "#141214"
+    },
+    {
+      "name": "Silver",
+      "hex": "#BFC3C8"
+    },
+    {
+      "name": "Garnet",
+      "hex": "#7A1F2B"
+    },
+    {
+      "name": "Skin",
+      "hex": "#8E5E3C"
+    }
+  ],
+  "callouts": [
+    "Tall narrow blackened-silver crown, 3 sharp points",
+    "Thin waxed moustache, narrow pointed chin beard",
+    "Faint smooth hollow at brow centre (no eye)",
+    "Black-lacquer small-plate cuirass, silver edges",
+    "Oxblood silk wound tight, black-silver border",
+    "Long silver drop earrings set with garnets",
+    "Straight sword, black scabbard, silver hilt",
+    "Silver only: never gold, never purple"
+  ],
+  "drift_check": "Lean, tall, narrow pointed face, waxed moustache and pointed beard, three-pointed black-silver crown, oxblood and black, silver metal. Gold, bulk, full beard or purple fail.",
+  "tell": "Grins before he insults; points with the whole arm; throws his head back to laugh.",
+  "props": [
+    "shishupala_sword"
+  ],
+  "variants": [
+    {
+      "label": "Swayamvara suitor (S2E07)",
+      "override": {
+        "upper": {
+          "type": "bare",
+          "color": "#5A1420",
+          "accent": "#BFC3C8"
+        },
+        "held": {
+          "right": null,
+          "left": null,
+          "back": null
+        }
+      }
+    }
+  ],
+  "canon_notes": [
+    "No on-screen hundred-count (B02 4183-4184, 4363-4364).",
+    "No cut finger or sari-strip tale (B02 4357-4376).",
+    "No visible beheading: light arc and silhouette (E09-13-05).",
+    "Third eye and extra arms only in the birth card, as light."
+  ],
+  "sources": [
+    "Ganguli B02 4138-4185 (birth, third eye, four arms, the boon)",
+    "Ganguli B02 4346 (laughed aloud)",
+    "Ganguli B02 4357-4376 (death, the energy)"
+  ]
+}

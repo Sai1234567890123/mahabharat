@@ -1,0 +1,39 @@
+{
+  "id": "sahadeva_swan_standard",
+  "name": "Silver swan standard",
+  "owners": [
+    "sahadeva"
+  ],
+  "type": "banner",
+  "length_m": 3.5,
+  "palette": [
+    {
+      "name": "Silver",
+      "hex": "#C8CCD2"
+    },
+    {
+      "name": "Leaf green cloth",
+      "hex": "#6E9A3A"
+    },
+    {
+      "name": "Bell gold",
+      "hex": "#D9A21B"
+    }
+  ],
+  "params": {
+    "cloth": "#6E9A3A",
+    "metal": "#C8CCD2",
+    "accent": "#D9A21B",
+    "emblem": "flag",
+    "ornament": "flag"
+  },
+  "callouts": [
+    "Silver SWAN at the standard-top",
+    "Hung with small bells",
+    "Leaf-green banner cloth (design)"
+  ],
+  "canon": "Sahadeva's standard: a silver swan with bells and a banner (B07 4087-4089).",
+  "sources": [
+    "Ganguli B07 4087-4089"
+  ]
+}

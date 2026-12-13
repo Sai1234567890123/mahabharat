@@ -1,0 +1,109 @@
+{
+  "tag": "kesini",
+  "name": "Kesini",
+  "title": "Damayanti's maid",
+  "stage": "Questioning and watching Bahuka, S4E12 sc13 (storybook layer)",
+  "kind": "human",
+  "sex": "female",
+  "age": 20,
+  "height_cm": 157,
+  "build": "petite",
+  "skin": "#B07A4A",
+  "hair": {
+    "style": "braid",
+    "color": "#151314"
+  },
+  "headgear": {
+    "type": "none",
+    "color": "#7FB39A",
+    "accent": "#7FB39A",
+    "crest": "none",
+    "feather": false
+  },
+  "upper": {
+    "type": "breast_band",
+    "color": "#7FB39A",
+    "accent": "#F1EAD8"
+  },
+  "uttariya": {
+    "type": "waist_tied",
+    "color": "#7FB39A",
+    "border": "#F1EAD8"
+  },
+  "lower": {
+    "type": "skirt_long",
+    "color": "#7FB39A",
+    "border": "#F1EAD8",
+    "pattern": "plain"
+  },
+  "girdle": {
+    "type": "none",
+    "color": "#7FB39A"
+  },
+  "jewellery": {
+    "metal": "#C9CDD2",
+    "collar": "none",
+    "earrings": "hoops",
+    "armlets": false,
+    "bracelets": "stacked",
+    "anklets": false,
+    "necklace": "none",
+    "sacred_thread": false,
+    "garland": "none"
+  },
+  "feet": "bare",
+  "held": {
+    "right": null,
+    "left": null,
+    "back": null
+  },
+  "pose": "stand",
+  "palette": [
+    {
+      "name": "Jade mint",
+      "hex": "#7FB39A"
+    },
+    {
+      "name": "Ivory",
+      "hex": "#F1EAD8"
+    },
+    {
+      "name": "Silver",
+      "hex": "#C9CDD2"
+    },
+    {
+      "name": "Golden-brown skin",
+      "hex": "#B07A4A"
+    }
+  ],
+  "callouts": [
+    "Single heavy plait to the knees",
+    "Jade-mint tassel at the plait's end",
+    "Jade-mint cotton sari, narrow ivory border",
+    "Tucked up for work, end tucked at the waist",
+    "Small silver ear hoops, a few silver bangles",
+    "Cotton and silver only: no gold",
+    "Storybook layer grade always on"
+  ],
+  "drift_check": "A sharp young servant, not a princess: cotton, silver, no gold. Plait always to the knees.",
+  "tell": "Tilts her head to listen; counts the wonders on her fingers as she reports.",
+  "props": [],
+  "canon_notes": [
+    "She tastes nothing: Damayanti tastes the meat (B03 7800-7803)",
+    "No stitched choli, no glass bangles"
+  ],
+  "sources": [
+    "Ganguli B03 7661-7815 (questions Bahuka, the wonders, the twins)"
+  ],
+  "passport": "studio/cast/kesini/passport.md",
+  "extras": [],
+  "variants": [],
+  "mark": {
+    "type": "none",
+    "color": "#F2EFE6"
+  },
+  "beard": {
+    "style": "none",
+    "color": "#151314"
+  }
+}

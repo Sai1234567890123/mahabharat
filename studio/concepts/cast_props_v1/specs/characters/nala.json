@@ -1,0 +1,168 @@
+{
+  "tag": "nala",
+  "name": "Nala",
+  "title": "King of the Nishadhas, master of horses",
+  "stage": "King of Nishadha, S4E12 sc02-sc06 (main descriptor, storybook layer)",
+  "kind": "human",
+  "sex": "male",
+  "age": 28,
+  "height_cm": 182,
+  "build": "athletic",
+  "skin": "#A8743F",
+  "hair": {
+    "style": "top_knot",
+    "color": "#151314"
+  },
+  "beard": {
+    "style": "none",
+    "color": "#151314"
+  },
+  "headgear": {
+    "type": "diadem",
+    "color": "#F2D27A",
+    "accent": "#FFFFFF",
+    "crest": "plume",
+    "feather": true
+  },
+  "upper": {
+    "type": "bare",
+    "color": "#F1E8D4",
+    "accent": "#F2D27A"
+  },
+  "uttariya": {
+    "type": "left_shoulder",
+    "color": "#4F8FC0",
+    "border": "#4F8FC0"
+  },
+  "lower": {
+    "type": "dhoti_long",
+    "color": "#F1E8D4",
+    "border": "#4F8FC0",
+    "pattern": "plain"
+  },
+  "girdle": {
+    "type": "none",
+    "color": "#F1E8D4"
+  },
+  "jewellery": {
+    "metal": "#F2D27A",
+    "collar": "broad",
+    "earrings": "studs",
+    "armlets": true,
+    "bracelets": "none",
+    "anklets": false,
+    "necklace": "none",
+    "sacred_thread": false,
+    "garland": "none"
+  },
+  "feet": "bare",
+  "held": {
+    "right": "nala_goad",
+    "left": null,
+    "back": null
+  },
+  "pose": "stand",
+  "palette": [
+    {
+      "name": "Ivory cream",
+      "hex": "#F1E8D4"
+    },
+    {
+      "name": "Cerulean",
+      "hex": "#4F8FC0"
+    },
+    {
+      "name": "Swan gold",
+      "hex": "#F2D27A"
+    },
+    {
+      "name": "Golden-brown skin",
+      "hex": "#A8743F"
+    },
+    {
+      "name": "Rose sandstone",
+      "hex": "#D79A82"
+    }
+  ],
+  "callouts": [
+    "High horseman's knot, thin gold band",
+    "One small white swan feather in the knot",
+    "Gold collar of linked swan plaques; swan ear studs",
+    "Ivory silk dhoti, broad cerulean border",
+    "Long cerulean uttariya trails behind him",
+    "Clean-shaven; leather guard on left forearm",
+    "Simple enough to copy five times on the dais",
+    "Never navy, never blue skin, never lightened"
+  ],
+  "drift_check": "Clean-shaven; high knot with one swan feather; cerulean and ivory; golden-brown skin, never lightened.",
+  "tell": "Looks straight at the one he reports to; possessed by Kali, his eyes never leave the dice board.",
+  "props": [
+    "nala_goad",
+    "nala_shed_sword",
+    "nala_white_car",
+    "pushkara_vrisha_die"
+  ],
+  "variants": [
+    {
+      "label": "One cloth, exile (sc07)",
+      "override": {
+        "hair": {
+          "style": "long_loose",
+          "color": "#151314"
+        },
+        "headgear": {
+          "type": "none",
+          "color": "#F1E8D4",
+          "accent": "#F1E8D4",
+          "crest": "none",
+          "feather": false
+        },
+        "uttariya": {
+          "type": "none",
+          "color": "#F1E8D4",
+          "border": "#F1E8D4"
+        },
+        "lower": {
+          "type": "dhoti_short",
+          "color": "#D8CDB4",
+          "border": "#D8CDB4",
+          "pattern": "plain"
+        },
+        "jewellery": {
+          "metal": "#F2D27A",
+          "collar": "none",
+          "earrings": "none",
+          "armlets": false,
+          "bracelets": "none",
+          "anklets": false,
+          "necklace": "none",
+          "sacred_thread": false,
+          "garland": "none"
+        },
+        "held": {
+          "right": null,
+          "left": null,
+          "back": null
+        }
+      }
+    }
+  ],
+  "canon_notes": [
+    "Shed and a found sword, not a tree and a torn cloth (B03 6340-6382)",
+    "Karkotaka's bite is help, not a curse; skin never darkened",
+    "Kali with Dwapara in the die; never Shani",
+    "Storybook layer only, never in a frame-layer shot"
+  ],
+  "sources": [
+    "Ganguli B03 5718-5726 (son of Virasena, horses, dice)",
+    "Ganguli B03 6266-6382 (one cloth, half garment, sword)",
+    "Ganguli B03 7410-7422 (choosing horses)",
+    "Ganguli B03 7983-7986 (single white car)"
+  ],
+  "passport": "studio/cast/nala/passport.md",
+  "extras": [],
+  "mark": {
+    "type": "none",
+    "color": "#F2EFE6"
+  }
+}

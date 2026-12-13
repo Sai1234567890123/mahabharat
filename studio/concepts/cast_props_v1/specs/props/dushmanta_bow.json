@@ -1,0 +1,39 @@
+{
+  "id": "dushmanta_bow",
+  "name": "Dushmanta's hunting bow (dhanus)",
+  "owners": [
+    "dushmanta"
+  ],
+  "type": "bow",
+  "length_m": 1.6,
+  "palette": [
+    {
+      "name": "Dark wood",
+      "hex": "#3A2A1E"
+    },
+    {
+      "name": "Copper bands",
+      "hex": "#B5653A"
+    },
+    {
+      "name": "Sinew string",
+      "hex": "#D8CBB0"
+    }
+  ],
+  "params": {
+    "body": "#3A2A1E",
+    "wood": "#3A2A1E",
+    "metal": "#B5653A",
+    "accent": "#D8CBB0",
+    "ornament": "band"
+  },
+  "callouts": [
+    "Plain recurved hunting bow, copper bands (design)",
+    "Leaned at the hermitage gate (H04)",
+    "Arrows (bana) in a quiver (tunira)"
+  ],
+  "canon": "'Piercing them with his arrows' on the royal hunt (B01 8569).",
+  "sources": [
+    "Ganguli B01 8569"
+  ]
+}

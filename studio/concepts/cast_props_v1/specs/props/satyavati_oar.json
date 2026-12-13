@@ -1,0 +1,40 @@
+{
+  "id": "satyavati_oar",
+  "name": "Satyavati's steering oar",
+  "owners": [
+    "satyavati"
+  ],
+  "type": "staff",
+  "length_m": 2.2,
+  "palette": [
+    {
+      "name": "Weathered wood",
+      "hex": "#8A6A48"
+    },
+    {
+      "name": "Red cotton binding",
+      "hex": "#9C3A2A"
+    },
+    {
+      "name": "Plank boat",
+      "hex": "#6E5638"
+    }
+  ],
+  "params": {
+    "body": "#8A6A48",
+    "wood": "#8A6A48",
+    "accent": "#9C3A2A",
+    "ornament": "band"
+  },
+  "callouts": [
+    "Long wooden steering oar, flat blade",
+    "Red cotton binding at the grip",
+    "Used in a small plank boat",
+    "Design shape; the rowing is canon"
+  ],
+  "canon": "'She plied a boat on the waters of the Yamuna' (B01 7476-7477); 'rowing passengers across this river in my boat' (B01 12276-12277).",
+  "sources": [
+    "Ganguli B01 7476-7477",
+    "B01 12276-12277"
+  ]
+}

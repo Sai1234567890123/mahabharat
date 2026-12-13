@@ -1,0 +1,200 @@
+{
+  "tag": "agni",
+  "name": "Agni",
+  "title": "God of fire, Pavaka, Hutasana, the smoke-bannered",
+  "stage": "Own form, S4E12 Lokapalas (main descriptor)",
+  "passport": "studio/cast/agni/passport.md",
+  "kind": "deity",
+  "sex": "male",
+  "age": 40,
+  "height_cm": 206,
+  "build": "slim",
+  "skin": "#C98236",
+  "hair": {
+    "style": "jata",
+    "color": "#8A3A1E"
+  },
+  "beard": {
+    "style": "long",
+    "color": "#C7C04A"
+  },
+  "headgear": {
+    "type": "none",
+    "color": "#8A3A1E",
+    "accent": "#8A3A1E",
+    "crest": "none",
+    "feather": false
+  },
+  "mark": {
+    "type": "none",
+    "color": "#C2461E"
+  },
+  "upper": {
+    "type": "bare",
+    "color": "#C98236",
+    "accent": "#D9A21B"
+  },
+  "uttariya": {
+    "type": "both_shoulders",
+    "color": "#7E7A76",
+    "border": "#5E5A56"
+  },
+  "lower": {
+    "type": "dhoti_long",
+    "color": "#C2461E",
+    "border": "#7E7A76",
+    "pattern": "plain"
+  },
+  "girdle": {
+    "type": "sash",
+    "color": "#7E7A76"
+  },
+  "jewellery": {
+    "metal": "#D9A21B",
+    "collar": "thin",
+    "earrings": "none",
+    "armlets": true,
+    "bracelets": "none",
+    "anklets": false,
+    "necklace": "none",
+    "sacred_thread": true,
+    "garland": "none"
+  },
+  "feet": "bare",
+  "held": {
+    "right": "agni_sruk",
+    "left": null,
+    "back": null
+  },
+  "extras": [],
+  "pose": "stand",
+  "palette": [
+    {
+      "name": "Molten gold-copper skin",
+      "hex": "#C98236"
+    },
+    {
+      "name": "Yellow-green beard",
+      "hex": "#C7C04A"
+    },
+    {
+      "name": "Tawny-red locks",
+      "hex": "#8A3A1E"
+    },
+    {
+      "name": "Red-orange silk",
+      "hex": "#C2461E"
+    },
+    {
+      "name": "Smoke grey",
+      "hex": "#7E7A76"
+    },
+    {
+      "name": "Flame rim (fire only)",
+      "hex": "#FF7A1E"
+    }
+  ],
+  "callouts": [
+    "Beard bright yellow tinged green: unique in cast",
+    "Tallest figure: as tall as a sala tree (206 cm)",
+    "Tawny-red matted locks piled high, rope coils",
+    "Tawny amber lotus-petal eyes",
+    "Smoke-grey uttariya trails like a banner",
+    "Single gold torque, plain gold armlets",
+    "Dark wood sruk ladle in right hand (design)",
+    "Skin never glows: fire and haze around him"
+  ],
+  "drift_check": "Yellow-green beard; molten-gold-copper skin (no glow); tawny lotus eyes; one head, two arms, no ram.",
+  "tell": "Hunger: leans toward the forest, eyes go to any flame; laughs head back when pleased.",
+  "props": [
+    "agni_sruk",
+    "krishna_discus",
+    "agni_brahmana_staff"
+  ],
+  "variants": [
+    {
+      "label": "Brahmana disguise (S2E08 sc10-12)",
+      "override": {
+        "uttariya": {
+          "type": "left_shoulder",
+          "color": "#A9A49C",
+          "border": "#8E8A84"
+        },
+        "lower": {
+          "type": "dhoti_short",
+          "color": "#A9A49C",
+          "border": "#8E8A84",
+          "pattern": "plain"
+        },
+        "jewellery": {
+          "metal": "#D9A21B",
+          "collar": "none",
+          "earrings": "none",
+          "armlets": false,
+          "bracelets": "none",
+          "anklets": false,
+          "necklace": "none",
+          "sacred_thread": true,
+          "garland": "none"
+        },
+        "held": {
+          "right": "agni_brahmana_staff",
+          "left": null,
+          "back": null
+        },
+        "extras": [],
+        "pose": "staff"
+      }
+    },
+    {
+      "label": "Fire form (S2E08 sc11, sc13-15)",
+      "override": {
+        "uttariya": {
+          "type": "none",
+          "color": "#7E7A76",
+          "border": "#7E7A76"
+        },
+        "lower": {
+          "type": "loincloth",
+          "color": "#7E7A76",
+          "border": "#C8321A",
+          "pattern": "plain"
+        },
+        "jewellery": {
+          "metal": "#D9A21B",
+          "collar": "none",
+          "earrings": "none",
+          "armlets": false,
+          "bracelets": "none",
+          "anklets": false,
+          "necklace": "none",
+          "sacred_thread": false,
+          "garland": "none"
+        },
+        "held": {
+          "right": null,
+          "left": null,
+          "back": null
+        },
+        "extras": [
+          "flames",
+          "sun_rays"
+        ],
+        "pose": "stand"
+      }
+    }
+  ],
+  "canon_notes": [
+    "One face, two arms, no ram, no seven tongues in mouth",
+    "Khandava discus is unnamed: never call it Sudarshana",
+    "Seven flames appear in the fire form only",
+    "Gandiva, quivers and car come from Varuna, not Agni"
+  ],
+  "sources": [
+    "Ganguli B01 23943-23953 (Brahmana, molten gold, yellow-green beard)",
+    "Ganguli B01 24202-24206 (smoke-bannered Hutasana)",
+    "Ganguli B01 24250-24259 (iron-hubbed discus)",
+    "Ganguli B01 24277-24285 (full form, seven flames)",
+    "Ganguli B03 5867-5891, 6052-6062 (Lokapala at swayamvara)"
+  ]
+}

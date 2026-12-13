@@ -1,0 +1,39 @@
+{
+  "id": "parashurama_axe",
+  "name": "Parashurama's battle-axe (parashu)",
+  "owners": [
+    "parashurama"
+  ],
+  "type": "axe",
+  "length_m": 1.4,
+  "palette": [
+    {
+      "name": "Iron",
+      "hex": "#45474B"
+    },
+    {
+      "name": "Dark wood haft",
+      "hex": "#3E2A1C"
+    },
+    {
+      "name": "Rope binding",
+      "hex": "#9A8A5A"
+    }
+  ],
+  "params": {
+    "metal": "#45474B",
+    "wood": "#3E2A1C",
+    "accent": "#9A8A5A",
+    "ornament": "none"
+  },
+  "callouts": [
+    "Broad crescent iron blade",
+    "Dark wooden haft, chest-high",
+    "Carried over the right shoulder",
+    "No bright fantasy steel, never double-headed"
+  ],
+  "canon": "'Bearing also a sword and a battle-axe' (B05 21102-21103).",
+  "sources": [
+    "Ganguli B05 21096-21104"
+  ]
+}

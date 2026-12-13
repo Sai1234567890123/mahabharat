@@ -1,0 +1,185 @@
+{
+  "tag": "susarman",
+  "name": "Susarman",
+  "title": "King of the Trigartas",
+  "stage": "Council at Hastinapura, S4E15 E15-09-01 (main descriptor)",
+  "kind": "human",
+  "sex": "male",
+  "age": 45,
+  "height_cm": 180,
+  "build": "heavy",
+  "skin": "#93613F",
+  "hair": {
+    "style": "top_knot",
+    "color": "#120E0C"
+  },
+  "beard": {
+    "style": "short",
+    "color": "#120E0C"
+  },
+  "headgear": {
+    "type": "crown_low",
+    "color": "#45474B",
+    "accent": "#D9A21B",
+    "crest": "none",
+    "feather": false
+  },
+  "mark": {
+    "type": "none",
+    "color": "#000000"
+  },
+  "upper": {
+    "type": "bare",
+    "color": "#A3243A",
+    "accent": "#14110E"
+  },
+  "uttariya": {
+    "type": "left_shoulder",
+    "color": "#BDB8AE",
+    "border": "#8E8A82"
+  },
+  "lower": {
+    "type": "dhoti_long",
+    "color": "#A3243A",
+    "border": "#14110E",
+    "pattern": "plain"
+  },
+  "girdle": {
+    "type": "gold_belt",
+    "color": "#14110E"
+  },
+  "jewellery": {
+    "metal": "#45474B",
+    "collar": "none",
+    "earrings": "hoops",
+    "armlets": true,
+    "bracelets": "none",
+    "anklets": false,
+    "necklace": "none",
+    "sacred_thread": false,
+    "garland": "none"
+  },
+  "feet": "bare",
+  "held": {
+    "right": "susarman_mace",
+    "left": null,
+    "back": null
+  },
+  "extras": [],
+  "pose": "holds_weapon_low",
+  "palette": [
+    {
+      "name": "Rhododendron crimson",
+      "hex": "#A3243A"
+    },
+    {
+      "name": "Black",
+      "hex": "#14110E"
+    },
+    {
+      "name": "Snow-grey wool",
+      "hex": "#BDB8AE"
+    },
+    {
+      "name": "Iron",
+      "hex": "#45474B"
+    },
+    {
+      "name": "Gold edging",
+      "hex": "#D9A21B"
+    }
+  ],
+  "callouts": [
+    "Low iron crown, three small peaks, gold edging",
+    "Thick moustache curling past the mouth",
+    "Hawk nose, eyes slide sideways",
+    "Crimson silk dhoti, black border",
+    "Snow-grey wool shawl pinned at one shoulder",
+    "Broad black leather belt, iron armlets",
+    "Iron more than gold",
+    "No horned helmet, no fur cape"
+  ],
+  "drift_check": "Proud hill king, sly and resentful, not a cartoon villain; iron more than gold; no horned helmet or fur cape.",
+  "tell": "Sneers before he speaks; watches Karna from the corner of his eye; on the ground cannot meet anyone's eyes.",
+  "props": [
+    "susarman_mace",
+    "susarman_bow"
+  ],
+  "variants": [
+    {
+      "label": "Cattle raid, night battle (E15-09-04)",
+      "override": {
+        "hair": {
+          "style": "wild",
+          "color": "#120E0C"
+        },
+        "headgear": {
+          "type": "none",
+          "color": "#000000",
+          "accent": "#000000",
+          "crest": "none",
+          "feather": false
+        },
+        "upper": {
+          "type": "scale_mail",
+          "color": "#45474B",
+          "accent": "#2E3034"
+        },
+        "uttariya": {
+          "type": "none",
+          "color": "#BDB8AE",
+          "border": "#8E8A82"
+        }
+      }
+    },
+    {
+      "label": "Samsaptaka oath (S6E19)",
+      "override": {
+        "age": 50,
+        "upper": {
+          "type": "bark",
+          "color": "#B8A866",
+          "accent": "#45474B"
+        },
+        "uttariya": {
+          "type": "none",
+          "color": "#B8A866",
+          "border": "#B8A866"
+        },
+        "girdle": {
+          "type": "rope",
+          "color": "#D8CFB8"
+        },
+        "jewellery": {
+          "metal": "#45474B",
+          "collar": "none",
+          "earrings": "hoops",
+          "armlets": true,
+          "bracelets": "none",
+          "anklets": false,
+          "necklace": "none",
+          "sacred_thread": false,
+          "garland": "none"
+        },
+        "held": {
+          "right": null,
+          "left": "susarman_bow",
+          "back": null
+        },
+        "pose": "weapon_shoulder"
+      }
+    }
+  ],
+  "canon_notes": [
+    "Tag spelling is @susarman; S6E19 files still use @susharman",
+    "Bhima leaps down from his own car to seize him (B04 3008-3016)",
+    "Not the Trigarta king in Jayadratha's party (that is Kshemankara)"
+  ],
+  "sources": [
+    "Ganguli B04 2668-2679 ('eyeing Karna in askance')",
+    "Ganguli B04 2912-2916 (mace in hand)",
+    "Ganguli B04 3008-3048 (seized, bound, freed)",
+    "Ganguli B07 3145-3167 (Samsaptaka, kusa robes, bow-string girdles)"
+  ],
+  "passport": "studio/cast/susarman/passport.md"
+}

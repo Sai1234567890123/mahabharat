@@ -1,0 +1,37 @@
+{
+  "id": "sudeva_bamboo_staff",
+  "name": "Sudeva's bamboo staff",
+  "owners": [
+    "sudeva"
+  ],
+  "type": "staff",
+  "length_m": 1.6,
+  "palette": [
+    {
+      "name": "Bamboo",
+      "hex": "#C2A766"
+    },
+    {
+      "name": "Node rings",
+      "hex": "#8A7442"
+    },
+    {
+      "name": "Road dust",
+      "hex": "#B39B6A"
+    }
+  ],
+  "params": {
+    "body": "#C2A766",
+    "wood": "#C2A766",
+    "accent": "#8A7442",
+    "ornament": "rings"
+  },
+  "callouts": [
+    "Plain bamboo walking staff, shoulder high",
+    "Dusty at the foot from the road"
+  ],
+  "canon": "Design: a traveller's staff for the Brahmana sent out to search (B03 7101-7122).",
+  "sources": [
+    "studio/cast/sudeva/passport.md"
+  ]
+}

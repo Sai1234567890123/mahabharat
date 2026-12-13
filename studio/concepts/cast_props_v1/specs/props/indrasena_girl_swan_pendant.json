@@ -1,0 +1,33 @@
+{
+  "id": "indrasena_girl_swan_pendant",
+  "name": "Indrasena's silver swan pendant",
+  "owners": [
+    "indrasena_girl"
+  ],
+  "type": "jewel",
+  "length_m": 0.02,
+  "palette": [
+    {
+      "name": "Silver",
+      "hex": "#C9CDD2"
+    },
+    {
+      "name": "Silver shadow",
+      "hex": "#8E949A"
+    }
+  ],
+  "params": {
+    "body": "#C9CDD2",
+    "metal": "#C9CDD2",
+    "accent": "#8E949A",
+    "ornament": "none"
+  },
+  "callouts": [
+    "Small swan-shaped pendant, thin silver chain",
+    "Twin of her brother's gold swan (design)"
+  ],
+  "canon": "Design only; Ganguli gives no ornament for the twins.",
+  "sources": [
+    "Ganguli B03 6105-6106"
+  ]
+}

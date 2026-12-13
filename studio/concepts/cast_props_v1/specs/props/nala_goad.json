@@ -1,0 +1,41 @@
+{
+  "id": "nala_goad",
+  "name": "Nala's charioteer's goad (pratoda)",
+  "owners": [
+    "nala"
+  ],
+  "type": "staff",
+  "length_m": 1.4,
+  "palette": [
+    {
+      "name": "Bamboo",
+      "hex": "#C2A66A"
+    },
+    {
+      "name": "Iron point",
+      "hex": "#5A5C60"
+    },
+    {
+      "name": "Leather grip",
+      "hex": "#6B4A2E"
+    }
+  ],
+  "params": {
+    "body": "#C2A66A",
+    "wood": "#C2A66A",
+    "metal": "#5A5C60",
+    "accent": "#6B4A2E",
+    "ornament": "rings"
+  },
+  "callouts": [
+    "Plain bamboo shaft",
+    "Small iron point (design shape)",
+    "Leather-wrapped grip",
+    "Also carried as Bahuka"
+  ],
+  "canon": "Master of horses; drives Rituparna's lean Sindhu horses (B03 7410-7432); goad shape is design.",
+  "sources": [
+    "Ganguli B03 5719-5720",
+    "Ganguli B03 7410-7432"
+  ]
+}

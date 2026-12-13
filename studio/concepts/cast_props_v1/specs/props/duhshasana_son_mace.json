@@ -1,0 +1,40 @@
+{
+  "id": "duhshasana_son_mace",
+  "name": "Mace of Duhshasana's son",
+  "owners": [
+    "duhshasana_son"
+  ],
+  "type": "mace",
+  "length_m": 1.1,
+  "palette": [
+    {
+      "name": "Iron head",
+      "hex": "#3E3C3A"
+    },
+    {
+      "name": "Wooden haft",
+      "hex": "#5C4330"
+    },
+    {
+      "name": "Dark copper bands",
+      "hex": "#8A4A28"
+    }
+  ],
+  "params": {
+    "body": "#3E3C3A",
+    "metal": "#3E3C3A",
+    "wood": "#5C4330",
+    "accent": "#8A4A28",
+    "ornament": "rings"
+  },
+  "callouts": [
+    "Heavy iron head with ribs (design)",
+    "Wooden haft with dark-copper bands",
+    "Ribbed head vs Abhimanyu's plain round head",
+    "Held overhead in both hands"
+  ],
+  "canon": "\"taking up his mace, rushed at Abhimanyu, saying, 'Wait, Wait!'\" (B07 6793-6794).",
+  "sources": [
+    "Ganguli B07-drona 6791-6804"
+  ]
+}

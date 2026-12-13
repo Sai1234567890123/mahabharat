@@ -1,0 +1,38 @@
+{
+  "id": "drupada_bow",
+  "name": "Drupada's bow",
+  "owners": [
+    "drupada"
+  ],
+  "type": "longbow",
+  "length_m": 1.75,
+  "palette": [
+    {
+      "name": "Dark limb",
+      "hex": "#2E2422"
+    },
+    {
+      "name": "Gold band",
+      "hex": "#D9A21B"
+    },
+    {
+      "name": "Violet grip",
+      "hex": "#7A3E7A"
+    }
+  ],
+  "params": {
+    "body": "#2E2422",
+    "metal": "#D9A21B",
+    "accent": "#7A3E7A",
+    "ornament": "band"
+  },
+  "callouts": [
+    "Long dark bow with gold bands",
+    "Violet cord grip (house colour, design)",
+    "Cut in two by Arjuna at the capture"
+  ],
+  "canon": "Arjuna cuts his bow and flagstaff and seizes him (B01 16450-16452); shape is design.",
+  "sources": [
+    "Ganguli B01 16450-16458"
+  ]
+}

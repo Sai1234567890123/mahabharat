@@ -1,0 +1,117 @@
+{
+  "tag": "ulupi",
+  "name": "Ulupi",
+  "title": "Naga princess, daughter of Kauravya",
+  "stage": "Under the Ganga and Kauravya's palace, S2E08 sc06",
+  "passport": "studio/cast/ulupi/passport.md",
+  "kind": "naga",
+  "sex": "female",
+  "age": 22,
+  "height_cm": 172,
+  "build": "slim",
+  "skin": "#9C7A52",
+  "hair": {
+    "style": "long_loose",
+    "color": "#101014"
+  },
+  "beard": {
+    "style": "none",
+    "color": "#101014"
+  },
+  "headgear": {
+    "type": "diadem",
+    "color": "#A8843A",
+    "accent": "#F2EDE3",
+    "crest": "jewel",
+    "feather": false
+  },
+  "mark": {
+    "type": "none",
+    "color": "#A8843A"
+  },
+  "upper": {
+    "type": "breast_band",
+    "color": "#E8E2D4",
+    "accent": "#6A5AA8"
+  },
+  "uttariya": {
+    "type": "both_shoulders",
+    "color": "#6A5AA8",
+    "border": "#A8843A"
+  },
+  "lower": {
+    "type": "skirt_long",
+    "color": "#E8E2D4",
+    "border": "#6A5AA8",
+    "pattern": "plain"
+  },
+  "girdle": {
+    "type": "plaque_girdle",
+    "color": "#A8843A"
+  },
+  "jewellery": {
+    "metal": "#A8843A",
+    "collar": "layered",
+    "earrings": "studs",
+    "armlets": true,
+    "bracelets": "thin",
+    "anklets": true,
+    "necklace": "pearls",
+    "sacred_thread": false,
+    "garland": "none"
+  },
+  "feet": "bare",
+  "held": {
+    "right": null,
+    "left": null,
+    "back": null
+  },
+  "extras": [],
+  "pose": "namaste",
+  "palette": [
+    {
+      "name": "Nacre pearl",
+      "hex": "#E8E2D4"
+    },
+    {
+      "name": "Water-hyacinth violet",
+      "hex": "#6A5AA8"
+    },
+    {
+      "name": "Dark gold",
+      "hex": "#A8843A"
+    },
+    {
+      "name": "Pearl white",
+      "hex": "#F2EDE3"
+    },
+    {
+      "name": "Cool olive-brown skin",
+      "hex": "#9C7A52"
+    }
+  ],
+  "callouts": [
+    "Human body: serpent only in her gold",
+    "Dark-gold hooded-serpent ornament at the parting",
+    "Knee-length loose hair with pearls, hyacinths",
+    "Armlets coiled like small serpents",
+    "Nacre silk drape, violet border; violet scarf",
+    "Faint gold ring round the iris",
+    "Pearl ear drops, pearl and scale-plate collar",
+    "No green on her (Arjuna's colour)"
+  ],
+  "drift_check": "Human body, serpent jewellery only. A tail, scales, fangs or a hood on her head fails.",
+  "tell": "Direct and unembarrassed: names who she is and what she wants, keeps her word.",
+  "props": [],
+  "variants": [],
+  "canon_notes": [
+    "No serpent body: Ganguli gives no physical description (B01 23182-23247)",
+    "'I am still unmarried' (B01 23201), not a widow",
+    "No baby Iravat in S2E08"
+  ],
+  "sources": [
+    "Ganguli B01 23175-23186 (drags Arjuna to Kauravya's mansion)",
+    "Ganguli B01 23196-23205 (her words)",
+    "Ganguli B01 23240-23247 (boon over water creatures)"
+  ]
+}

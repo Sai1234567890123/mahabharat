@@ -1,0 +1,34 @@
+{
+  "id": "ambika_ornaments",
+  "name": "Ambika's ornaments (given to the maid)",
+  "owners": [
+    "ambika"
+  ],
+  "type": "rosary",
+  "length_m": 0.5,
+  "palette": [
+    {
+      "name": "Gold",
+      "hex": "#D9A21B"
+    },
+    {
+      "name": "Silver anklet",
+      "hex": "#C9CDD2"
+    }
+  ],
+  "params": {
+    "body": "#D9A21B",
+    "accent": "#B8860B",
+    "metal": "#D9A21B",
+    "ornament": "band"
+  },
+  "callouts": [
+    "Gold necklace of round beads",
+    "Stacked gold bangles, bell ear drops (with set)",
+    "Must match on the maid in E03-14-01"
+  ],
+  "canon": "She sends 'a maid of hers ... decked with her own ornaments' (B01 13053-13056).",
+  "sources": [
+    "Ganguli B01 13049-13056"
+  ]
+}

@@ -1,0 +1,118 @@
+{
+  "tag": "yaja",
+  "name": "Yaja",
+  "title": "Brahmana sacrificial priest of Kasyapa's race",
+  "stage": "Drupada's sacrifice, S2E07 sc01 (main descriptor)",
+  "passport": "studio/cast/yaja/passport.md",
+  "kind": "sage",
+  "sex": "male",
+  "age": 50,
+  "height_cm": 170,
+  "build": "slim",
+  "skin": "#86573A",
+  "hair": {
+    "style": "shaved_tuft",
+    "color": "#2A2622"
+  },
+  "beard": {
+    "style": "short",
+    "color": "#5A5450"
+  },
+  "headgear": {
+    "type": "none",
+    "color": "#B5B06A",
+    "accent": "#B5B06A",
+    "crest": "none",
+    "feather": false
+  },
+  "mark": {
+    "type": "tripundra",
+    "color": "#CFC9BE"
+  },
+  "upper": {
+    "type": "bare",
+    "color": "#946638",
+    "accent": "#CFC9BE"
+  },
+  "uttariya": {
+    "type": "none",
+    "color": "#946638",
+    "border": "#946638"
+  },
+  "lower": {
+    "type": "dhoti_short",
+    "color": "#946638",
+    "border": "#6E4A2A",
+    "pattern": "plain"
+  },
+  "girdle": {
+    "type": "none",
+    "color": "#946638"
+  },
+  "jewellery": {
+    "metal": "#B5B06A",
+    "collar": "none",
+    "earrings": "none",
+    "armlets": false,
+    "bracelets": "none",
+    "anklets": false,
+    "necklace": "rudraksha",
+    "sacred_thread": true,
+    "garland": "none"
+  },
+  "feet": "bare",
+  "held": {
+    "right": "yaja_sruva",
+    "left": null,
+    "back": null
+  },
+  "extras": [],
+  "pose": "holds_weapon_low",
+  "palette": [
+    {
+      "name": "Soot-stained ochre-brown",
+      "hex": "#946638"
+    },
+    {
+      "name": "Ash",
+      "hex": "#CFC9BE"
+    },
+    {
+      "name": "Sacred-thread white",
+      "hex": "#F1ECE0"
+    },
+    {
+      "name": "Darbha green-straw",
+      "hex": "#B5B06A"
+    },
+    {
+      "name": "Warm brown skin",
+      "hex": "#86573A"
+    }
+  ],
+  "callouts": [
+    "Long carved wooden sacrificial ladle (sruva)",
+    "Shaven head, long tuft tied with a darbha ring",
+    "Ragged grey-black beard",
+    "Three bold ash lines; altar ash on forearms",
+    "Knee-length soot-stained ochre-brown dhoti",
+    "Rudraksha string; darbha ring on right hand",
+    "Lean and wiry, slight paunch; no gold",
+    "Not a serene saint, not a villain"
+  ],
+  "drift_check": "Lean, ash-dusted, shaven with tuft, ochre-brown, ladle; grass rings, no gold; not a serene saint in white.",
+  "tell": "He does not wait: a shrug, a half smile, the ladle tips.",
+  "props": [
+    "yaja_sruva"
+  ],
+  "variants": [],
+  "canon_notes": [
+    "Yaja and Upayaja are two brothers: Upayaja refuses, Yaja agrees for cattle (B01 18989-19038)",
+    "Dhrishtadyumna rises from the fire, Draupadi from the altar (B01 19066-19082)"
+  ],
+  "sources": [
+    "Ganguli B01 18982-18986 (Yaja and Upayaja, Kasyapa race)",
+    "Ganguli B01 19000-19038 (the fallen fruit; eighty thousand kine)",
+    "Ganguli B01 19050-19066 (he pours)"
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "id": "uttara_kumara_lion_standard",
+  "name": "Golden lion standard",
+  "owners": [
+    "uttara_kumara"
+  ],
+  "type": "banner",
+  "length_m": 4.5,
+  "palette": [
+    {
+      "name": "Lion gold",
+      "hex": "#E0B53C"
+    },
+    {
+      "name": "Silver-blue",
+      "hex": "#A9BCCB"
+    },
+    {
+      "name": "Pole wood",
+      "hex": "#6B4A2A"
+    }
+  ],
+  "params": {
+    "cloth": "#A9BCCB",
+    "metal": "#E0B53C",
+    "wood": "#6B4A2A",
+    "accent": "#7FA7CF",
+    "emblem": "lion",
+    "ornament": "flag"
+  },
+  "callouts": [
+    "Golden lion on silver-blue",
+    "Taken down at the Sami tree",
+    "Arjuna's ape banner replaces it (sc12)"
+  ],
+  "canon": "'His standard bearing the figure of a lion' (B04 3313); laid at the Sami tree, ape banner raised (B04 3915-3918).",
+  "sources": [
+    "Ganguli B04 3141-3142",
+    "Ganguli B04 3915-3918"
+  ]
+}

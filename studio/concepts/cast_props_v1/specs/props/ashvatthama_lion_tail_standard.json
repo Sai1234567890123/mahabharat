@@ -1,0 +1,49 @@
+{
+  "id": "ashvatthama_lion_tail_standard",
+  "name": "Ashvatthama's lion's-tail standard",
+  "owners": [
+    "ashvatthama"
+  ],
+  "type": "banner",
+  "length_m": 5.0,
+  "palette": [
+    {
+      "name": "Gold",
+      "hex": "#D9A21B"
+    },
+    {
+      "name": "Tawny-gold",
+      "hex": "#C99A4A"
+    },
+    {
+      "name": "Rainbow red",
+      "hex": "#C0453A"
+    },
+    {
+      "name": "Rainbow blue",
+      "hex": "#3E6EA8"
+    },
+    {
+      "name": "Rainbow green",
+      "hex": "#4E8A4A"
+    }
+  ],
+  "params": {
+    "body": "#C99A4A",
+    "metal": "#D9A21B",
+    "cloth": "#C0453A",
+    "accent": "#3E6EA8",
+    "emblem": "lion",
+    "ornament": "flag"
+  },
+  "callouts": [
+    "Gold lion's tail with tuft at the top",
+    "Rainbow-striped banner below (design)",
+    "Effulgence of the rising sun"
+  ],
+  "canon": "'Lion's tail ... effulgence of the rising sun decked with gold ... splendour of the rainbow' (B07 12893-12896).",
+  "sources": [
+    "Ganguli B06 2767-2769",
+    "Ganguli B07 12893-12896"
+  ]
+}

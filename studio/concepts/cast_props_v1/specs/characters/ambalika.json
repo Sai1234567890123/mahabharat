@@ -1,0 +1,177 @@
+{
+  "tag": "ambalika",
+  "name": "Ambalika",
+  "title": "Youngest princess of Kasi, mother of Pandu",
+  "stage": "Princess and young queen, S1E03 (main descriptor)",
+  "passport": "studio/cast/ambalika/passport.md",
+  "kind": "human",
+  "sex": "female",
+  "age": 16,
+  "height_cm": 167,
+  "build": "slim",
+  "skin": "#B5804C",
+  "hair": {
+    "style": "bun",
+    "color": "#151110"
+  },
+  "beard": {
+    "style": "none",
+    "color": "#151110"
+  },
+  "headgear": {
+    "type": "flower_wreath",
+    "color": "#F4F1E6",
+    "accent": "#C5D98E",
+    "crest": "none",
+    "feather": false
+  },
+  "mark": {
+    "type": "none",
+    "color": "#B5804C"
+  },
+  "upper": {
+    "type": "breast_band",
+    "color": "#C5D98E",
+    "accent": "#C9CDD2"
+  },
+  "uttariya": {
+    "type": "left_shoulder",
+    "color": "#C5D98E",
+    "border": "#C9CDD2"
+  },
+  "lower": {
+    "type": "skirt_long",
+    "color": "#C5D98E",
+    "border": "#C9CDD2",
+    "pattern": "plain"
+  },
+  "girdle": {
+    "type": "sash",
+    "color": "#C9CDD2"
+  },
+  "jewellery": {
+    "metal": "#D9A21B",
+    "collar": "thin",
+    "earrings": "studs",
+    "armlets": false,
+    "bracelets": "thin",
+    "anklets": false,
+    "necklace": "pearls",
+    "sacred_thread": false,
+    "garland": "none"
+  },
+  "feet": "bare",
+  "held": {
+    "right": null,
+    "left": null,
+    "back": null
+  },
+  "extras": [],
+  "pose": "hands_folded",
+  "palette": [
+    {
+      "name": "Sprout green",
+      "hex": "#C5D98E"
+    },
+    {
+      "name": "Silver",
+      "hex": "#C9CDD2"
+    },
+    {
+      "name": "Pearl",
+      "hex": "#EDE8DE"
+    },
+    {
+      "name": "Molten-gold brown skin",
+      "hex": "#B5804C"
+    },
+    {
+      "name": "Mourning white",
+      "hex": "#EEEAE0"
+    }
+  ],
+  "callouts": [
+    "Pale sprout-green silk sari, fine silver border",
+    "Small high knot, long black curls behind",
+    "Sprig of white jasmine in the knot",
+    "Heart-shaped face, wide startled dark eyes",
+    "Thin gold chain with one tiny pearl",
+    "Thin silver bangles; small gold ear studs",
+    "Nails high and red-tinted (canon)",
+    "Not Madri's bright parrot green; no crown"
+  ],
+  "drift_check": "Pale sprout-green silk with silver, high knot with long curls, heart-shaped face, molten-gold-brown skin.",
+  "tell": "Wide eyes and a held breath; she freezes rather than flinches.",
+  "props": [],
+  "variants": [
+    {
+      "label": "Widow (S1E03 sc09)",
+      "override": {
+        "upper": {
+          "type": "breast_band",
+          "color": "#EEEAE0",
+          "accent": "#C5D98E"
+        },
+        "uttariya": {
+          "type": "left_shoulder",
+          "color": "#EEEAE0",
+          "border": "#C5D98E"
+        },
+        "lower": {
+          "type": "skirt_long",
+          "color": "#EEEAE0",
+          "border": "#C5D98E",
+          "pattern": "plain"
+        },
+        "jewellery": {
+          "metal": "#C9CDD2",
+          "collar": "none",
+          "earrings": "none",
+          "armlets": false,
+          "bracelets": "none",
+          "anklets": false,
+          "necklace": "none",
+          "sacred_thread": false,
+          "garland": "none"
+        },
+        "headgear": {
+          "type": "none",
+          "color": "#151110",
+          "accent": "#151110",
+          "crest": "none",
+          "feather": false
+        }
+      }
+    },
+    {
+      "label": "Queen-mother (S1E04-E05)",
+      "override": {
+        "hair": {
+          "style": "bun",
+          "color": "#35302F"
+        },
+        "uttariya": {
+          "type": "over_head",
+          "color": "#B4C486",
+          "border": "#C9CDD2"
+        },
+        "lower": {
+          "type": "skirt_long",
+          "color": "#B4C486",
+          "border": "#C9CDD2",
+          "pattern": "plain"
+        }
+      }
+    }
+  ],
+  "canon_notes": [
+    "Pallor is fear, not a curse; skin returns after the scene",
+    "Ambika, not Ambalika, sends the maid",
+    "No sindoor, mangalsutra, glass bangles or stitched choli"
+  ],
+  "sources": [
+    "Ganguli B01 12605-12613 (tall, molten gold, curly hair, red nails)",
+    "Ganguli B01 13030-13046 (pale with fear; Pandu)",
+    "Ganguli B01 14975-14996 (goes to the forest)"
+  ]
+}

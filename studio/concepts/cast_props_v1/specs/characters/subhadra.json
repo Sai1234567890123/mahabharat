@@ -1,0 +1,220 @@
+{
+  "tag": "subhadra",
+  "name": "Subhadra",
+  "title": "Yadava princess, Arjuna's wife (Bhadra)",
+  "stage": "Raivataka festival and wedding, S2E08 (main descriptor)",
+  "passport": "studio/cast/subhadra/passport.md",
+  "kind": "human",
+  "sex": "female",
+  "age": 18,
+  "height_cm": 160,
+  "build": "petite",
+  "skin": "#A8703F",
+  "hair": {
+    "style": "braid",
+    "color": "#141010"
+  },
+  "beard": {
+    "style": "none",
+    "color": "#141010"
+  },
+  "headgear": {
+    "type": "diadem",
+    "color": "#D9A21B",
+    "accent": "#1E6E7E",
+    "crest": "jewel",
+    "feather": false
+  },
+  "mark": {
+    "type": "none",
+    "color": "#B5352B"
+  },
+  "upper": {
+    "type": "breast_band",
+    "color": "#B5352B",
+    "accent": "#D9A21B"
+  },
+  "uttariya": {
+    "type": "left_shoulder",
+    "color": "#B5352B",
+    "border": "#D9A21B"
+  },
+  "lower": {
+    "type": "skirt_long",
+    "color": "#B5352B",
+    "border": "#D9A21B",
+    "pattern": "floral_border"
+  },
+  "girdle": {
+    "type": "gold_belt",
+    "color": "#D9A21B"
+  },
+  "jewellery": {
+    "metal": "#D9A21B",
+    "collar": "thin",
+    "earrings": "studs",
+    "armlets": false,
+    "bracelets": "stacked",
+    "anklets": true,
+    "necklace": "none",
+    "sacred_thread": false,
+    "garland": "none"
+  },
+  "feet": "bare",
+  "held": {
+    "right": "subhadra_flower_basket",
+    "left": null,
+    "back": null
+  },
+  "extras": [],
+  "pose": "stand",
+  "palette": [
+    {
+      "name": "Pomegranate red silk",
+      "hex": "#B5352B"
+    },
+    {
+      "name": "Gold",
+      "hex": "#D9A21B"
+    },
+    {
+      "name": "Cowherd cotton",
+      "hex": "#E3D7BF"
+    },
+    {
+      "name": "Mourning white",
+      "hex": "#F1EEE6"
+    },
+    {
+      "name": "Skin, golden brown",
+      "hex": "#A8703F"
+    }
+  ],
+  "callouts": [
+    "Red silk (canon): pomegranate red, not rose",
+    "Single thick braid with gold beads and jasmine",
+    "Gold maang-tikka with a small peacock pendant",
+    "Peacock ear-rings; peacock-pattern gold border",
+    "Round full-moon face, slightly red-rimmed eyes",
+    "Small, light, quick: younger than Draupadi",
+    "Many fine bangles, waist chain, thin anklets"
+  ],
+  "drift_check": "Small and light, round full-moon face, single beaded braid, pomegranate red and gold with peacock details. Tall, rose or magenta, a crown, or a stitched choli means a failed shot.",
+  "tell": "Quick light steps and a hand to the mouth when she laughs; bows low and first.",
+  "props": [
+    "subhadra_flower_basket"
+  ],
+  "variants": [
+    {
+      "label": "Cowherd woman at Indraprastha (S2E08 sc09)",
+      "override": {
+        "headgear": {
+          "type": "none",
+          "color": "#D9A21B",
+          "accent": "#D9A21B",
+          "crest": "none",
+          "feather": false
+        },
+        "upper": {
+          "type": "breast_band",
+          "color": "#E3D7BF",
+          "accent": "#B5352B"
+        },
+        "uttariya": {
+          "type": "left_shoulder",
+          "color": "#E3D7BF",
+          "border": "#B5352B"
+        },
+        "lower": {
+          "type": "dhoti_short",
+          "color": "#E3D7BF",
+          "border": "#B5352B",
+          "pattern": "plain"
+        },
+        "girdle": {
+          "type": "none",
+          "color": "#E3D7BF"
+        },
+        "jewellery": {
+          "metal": "#A65A2E",
+          "collar": "none",
+          "earrings": "none",
+          "armlets": false,
+          "bracelets": "thin",
+          "anklets": false,
+          "necklace": "beads",
+          "sacred_thread": false,
+          "garland": "none"
+        },
+        "held": {
+          "right": null,
+          "left": null,
+          "back": null
+        },
+        "pose": "namaste"
+      }
+    },
+    {
+      "label": "Mourning Abhimanyu (S6E19)",
+      "override": {
+        "hair": {
+          "style": "long_loose",
+          "color": "#141010"
+        },
+        "headgear": {
+          "type": "none",
+          "color": "#D9A21B",
+          "accent": "#D9A21B",
+          "crest": "none",
+          "feather": false
+        },
+        "upper": {
+          "type": "breast_band",
+          "color": "#F1EEE6",
+          "accent": "#F1EEE6"
+        },
+        "uttariya": {
+          "type": "both_shoulders",
+          "color": "#F1EEE6",
+          "border": "#F1EEE6"
+        },
+        "lower": {
+          "type": "skirt_long",
+          "color": "#F1EEE6",
+          "border": "#F1EEE6",
+          "pattern": "plain"
+        },
+        "girdle": {
+          "type": "none",
+          "color": "#F1EEE6"
+        },
+        "jewellery": {
+          "metal": "#F1EEE6",
+          "collar": "none",
+          "earrings": "none",
+          "armlets": false,
+          "bracelets": "none",
+          "anklets": false,
+          "necklace": "none",
+          "sacred_thread": false,
+          "garland": "none"
+        },
+        "held": {
+          "right": null,
+          "left": null,
+          "back": null
+        }
+      }
+    }
+  ],
+  "canon_notes": [
+    "Arjuna drives in the taking: Subhadra never takes the reins (B01 23600-23604)",
+    "No womb-learning of the Chakravyuha (B07 5420-5422)",
+    "No promised match with Duryodhana"
+  ],
+  "sources": [
+    "Ganguli B01 23535-23553 (Raivataka, decked with every ornament)",
+    "Ganguli B01 23700-23710 (red silk, cowherd garb, red eyes, full-moon face)",
+    "Ganguli B07 4091-4093 (Abhimanyu's peacock standard)"
+  ]
+}

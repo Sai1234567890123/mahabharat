@@ -1,0 +1,110 @@
+{
+  "tag": "chedi_queen",
+  "name": "The queen of Chedi",
+  "title": "Shishupala's mother, Krishna's aunt",
+  "stage": "Painted flashback card, S3E09 sc12",
+  "passport": "studio/cast/chedi_queen/passport.md",
+  "kind": "human",
+  "sex": "female",
+  "age": 30,
+  "height_cm": 160,
+  "build": "heavy",
+  "skin": "#8E5E40",
+  "hair": {
+    "style": "bun",
+    "color": "#14110F"
+  },
+  "headgear": {
+    "type": "veil",
+    "color": "#B86E74",
+    "accent": "#D9A21B",
+    "crest": "none",
+    "feather": false
+  },
+  "mark": {
+    "type": "none",
+    "color": "#D9A21B"
+  },
+  "upper": {
+    "type": "breast_band",
+    "color": "#B86E74",
+    "accent": "#D9A21B"
+  },
+  "uttariya": {
+    "type": "over_head",
+    "color": "#B86E74",
+    "border": "#D9A21B"
+  },
+  "lower": {
+    "type": "antariya_pleated",
+    "color": "#B86E74",
+    "border": "#D9A21B",
+    "pattern": "plain"
+  },
+  "girdle": {
+    "type": "none",
+    "color": "#D9A21B"
+  },
+  "jewellery": {
+    "metal": "#D9A21B",
+    "collar": "thin",
+    "earrings": "hoops",
+    "armlets": false,
+    "bracelets": "stacked",
+    "anklets": false,
+    "necklace": "none",
+    "sacred_thread": false,
+    "garland": "none"
+  },
+  "feet": "bare",
+  "held": {
+    "right": null,
+    "left": null,
+    "back": null
+  },
+  "extras": [],
+  "pose": "namaste",
+  "palette": [
+    {
+      "name": "Dusty rose",
+      "hex": "#B86E74"
+    },
+    {
+      "name": "Ivory",
+      "hex": "#EFE7D6"
+    },
+    {
+      "name": "Gold",
+      "hex": "#D9A21B"
+    },
+    {
+      "name": "Garnet",
+      "hex": "#7A1F2B"
+    },
+    {
+      "name": "Medium-brown skin",
+      "hex": "#8E5E40"
+    }
+  ],
+  "callouts": [
+    "Joined hands: her one gesture",
+    "Gold ear hoops with one garnet drop each",
+    "Sari end drawn over the head",
+    "Heavy low knot wound with jasmine",
+    "Small gold forehead ornament on fine chain",
+    "No crown, no sindoor, no mangalsutra"
+  ],
+  "drift_check": "A frightened, loving aunt, not a schemer; no crown; no red sindoor parting.",
+  "tell": "Never lets go of the child for long; holds out her arms for him even while she pleads.",
+  "props": [],
+  "variants": [],
+  "canon_notes": [
+    "Unnamed in Ganguli: never subtitle 'Shrutashrava'",
+    "Not the Chedi queen-mother of the Nala tale",
+    "Krishna as a boy at this visit is our staging"
+  ],
+  "sources": [
+    "Ganguli B02 4138-4157",
+    "Ganguli B02 4163-4185"
+  ]
+}

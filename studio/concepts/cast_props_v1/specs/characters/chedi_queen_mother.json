@@ -1,0 +1,118 @@
+{
+  "tag": "chedi_queen_mother",
+  "passport": "studio/cast/chedi_queen_mother/passport.md",
+  "name": "Queen-mother of Chedi",
+  "title": "Suvahu's mother, Damayanti's aunt (Nala tale)",
+  "stage": "The terrace and the mole, S4E12 sc09 and sc11 (main descriptor, storybook layer)",
+  "kind": "human",
+  "sex": "female",
+  "age": 50,
+  "height_cm": 165,
+  "build": "heavy",
+  "skin": "#9C6A48",
+  "hair": {
+    "style": "bun",
+    "color": "#2E2A27"
+  },
+  "beard": {
+    "style": "none",
+    "color": "#2E2A27"
+  },
+  "headgear": {
+    "type": "veil",
+    "color": "#EFE4CC",
+    "accent": "#7A3A2A",
+    "crest": "none",
+    "feather": false
+  },
+  "mark": {
+    "type": "none",
+    "color": "#9C6A48"
+  },
+  "upper": {
+    "type": "shawl_wrap",
+    "color": "#EFE4CC",
+    "accent": "#7A3A2A"
+  },
+  "uttariya": {
+    "type": "over_head",
+    "color": "#EFE4CC",
+    "border": "#7A3A2A"
+  },
+  "lower": {
+    "type": "antariya_pleated",
+    "color": "#EFE4CC",
+    "border": "#7A3A2A",
+    "pattern": "plain"
+  },
+  "girdle": {
+    "type": "sash",
+    "color": "#EFE4CC"
+  },
+  "jewellery": {
+    "metal": "#C9CDD2",
+    "collar": "none",
+    "earrings": "studs",
+    "armlets": false,
+    "bracelets": "thin",
+    "anklets": false,
+    "necklace": "pearls",
+    "sacred_thread": false,
+    "garland": "none"
+  },
+  "feet": "bare",
+  "held": {
+    "right": null,
+    "left": null,
+    "back": null
+  },
+  "extras": [],
+  "pose": "stand",
+  "palette": [
+    {
+      "name": "Cream silk",
+      "hex": "#EFE4CC"
+    },
+    {
+      "name": "Henna maroon border",
+      "hex": "#7A3A2A"
+    },
+    {
+      "name": "Pearl",
+      "hex": "#EDE8DE"
+    },
+    {
+      "name": "Silver",
+      "hex": "#C9CDD2"
+    },
+    {
+      "name": "Skin",
+      "hex": "#9C6A48"
+    }
+  ],
+  "callouts": [
+    "Cream silk sari, deep henna-maroon border",
+    "Sari end drawn over the head",
+    "Grey-streaked low knot wound with jasmine",
+    "Small pearl ear drops, one strand of pearls",
+    "Silver and pearl bangles; no heavy gold",
+    "Same face and eyes as her sister (Vidarbha)",
+    "Warm, powerful, upright; not frail",
+    "Storybook grade: soft values, paper grain"
+  ],
+  "drift_check": "A warm, powerful older woman, not a schemer and not frail. Pearls and silver, no heavy gold.",
+  "tell": "Calm and decisive, says yes quickly; hands rise to her mouth when she sees the mole.",
+  "props": [],
+  "variants": [],
+  "canon_notes": [
+    "Not Shishupala's mother (@chedi_queen is a different woman)",
+    "Widowhood is a design choice; Ganguli names husband Viravahu (B03 7238)",
+    "No physical description in Ganguli"
+  ],
+  "sources": [
+    "Ganguli B03 6902-6918 (the terrace)",
+    "Ganguli B03 7229-7238 (the mole, sister's daughter)",
+    "Ganguli B03 7253-7256 (litter home)",
+    "research/costume_textiles_jewellery.md rules 1-2 (unstitched antariya and uttariya)"
+  ]
+}

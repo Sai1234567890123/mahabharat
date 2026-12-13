@@ -2,7 +2,7 @@
 
 python3 -I horse_face_demo.py <rig_dir> <frames_dir> [test|all] [samples]
 Close 3/4 head camera, 3-point light, grey-blue backdrop, Cycles CPU.
-Sequence (12 fps): neutral > alert > fear > anger > curiosity > excitement/snort > calm,
+Sequence (24 fps by default, HORSE_FPS changes it): neutral > alert > fear > anger > curiosity > excitement/snort > calm,
 each eased in/out (smoothstep) then held; flick / snort / blink spikes layered on top.
 """
 import bpy, sys, json, math, os, time
@@ -23,7 +23,8 @@ sc.cycles.samples = SAMPLES; sc.cycles.use_adaptive_sampling = True
 sc.cycles.use_denoising = True; sc.cycles.max_bounces = 3
 sc.render.threads_mode = "FIXED"; sc.render.threads = 3
 sc.render.resolution_x = sc.render.resolution_y = 480; sc.render.resolution_percentage = 100
-sc.render.fps = 12
+FPS = int(os.environ.get("HORSE_FPS", "24")); K = max(1, FPS // 12)
+sc.render.fps = FPS
 sc.render.image_settings.file_format = "PNG"
 sc.view_settings.view_transform = "AgX"; sc.view_settings.look = "AgX - Medium High Contrast"
 
@@ -42,7 +43,7 @@ def look(obj, target):
     obj.rotation_euler = (target - obj.location).to_track_quat("-Z", "Y").to_euler()
 
 cam = bpy.data.objects.new("CAM_face", bpy.data.cameras.new("CAM_face")); sc.collection.objects.link(cam)
-cam.data.lens = 72; cam.location = HEAD + Vector((1.0, -1.15, 0.2)); look(cam, HEAD + Vector((0, -0.06, -0.02)))
+cam.data.lens = 68; cam.location = HEAD + Vector((1.25, -1.55, 0.12)); look(cam, HEAD + Vector((0, -0.02, -0.02)))
 sc.camera = cam
 
 def light(name, kind, loc, energy, size, color=(1, 1, 1)):
@@ -55,7 +56,7 @@ light("rim", "AREA", HEAD + Vector((-0.6, 1.0, 0.9)), 220, 0.5, (0.9, 0.95, 1.0)
 
 # ---- timeline ----
 SEQ = ["neutral", "alert", "fear", "anger", "curiosity", "excitement", "calm"]
-TRANS, HOLD = 5, 7                               # frames: ease, hold
+TRANS, HOLD = 5 * K, 7 * K                               # frames: ease, hold
 SEG = TRANS + HOLD
 NF = SEG * len(SEQ) + 4
 sc.frame_start, sc.frame_end = 1, NF
@@ -75,15 +76,15 @@ for f in range(1, NF + 1):
     wts = {n: (1 - t) * prev.get(n, 0) + t * cur.get(n, 0) for n in names}
     s0 = i * SEG + 1
     if SEQ[i] == "neutral":                       # an idle blink
-        b = spike(f, s0 + 4, 2, 2); wts["eyeBlinkL"] += b; wts["eyeBlinkR"] += b
+        b = spike(f, s0 + 4 * K, 2 * K, 2 * K); wts["eyeBlinkL"] += b; wts["eyeBlinkR"] += b
     if SEQ[i] == "curiosity":                     # one ear flick
-        wts["earFlickR"] = max(wts["earFlickR"], spike(f, s0 + 6, 1, 3))
+        wts["earFlickR"] = max(wts["earFlickR"], spike(f, s0 + 6 * K, 1 * K, 3 * K))
     if SEQ[i] == "excitement":                    # snort: nostrils + jaw pop
-        sn = spike(f, s0 + 6, 1, 3)
+        sn = spike(f, s0 + 6 * K, 1 * K, 3 * K)
         for n in ("nostrilFlareL", "nostrilFlareR"): wts[n] += 0.5 * sn
         wts["jawOpen"] += 0.4 * sn
     if SEQ[i] == "calm":                          # soft slow blink
-        b = spike(f, s0 + 6, 3, 4); wts["eyeBlinkL"] += 0.65 * b; wts["eyeBlinkR"] += 0.65 * b
+        b = spike(f, s0 + 6 * K, 3 * K, 4 * K); wts["eyeBlinkL"] += 0.65 * b; wts["eyeBlinkR"] += 0.65 * b
     for n in names: wts[n] = max(0.0, min(1.0, wts[n]))
     frames[f] = wts
     if local == SEG - 2: still_frame[SEQ[i]] = f
@@ -98,7 +99,7 @@ for i, e in enumerate(SEQ):
     for fr in (i * SEG + 1 + TRANS, (i + 1) * SEG):
         hb.rotation_euler = (math.radians(pitch[e]), 0, 0); hb.keyframe_insert("rotation_euler", frame=fr)
 hb.rotation_euler = (0, 0, 0); hb.keyframe_insert("rotation_euler", frame=1)
-json.dump({"seq": SEQ, "still_frames": still_frame, "nframes": NF, "fps": 12}, open(os.path.join(FR, "timeline.json"), "w"))
+json.dump({"seq": SEQ, "still_frames": still_frame, "nframes": NF, "fps": FPS}, open(os.path.join(FR, "timeline.json"), "w"))
 
 todo = [still_frame["fear"]] if MODE == "test" else (list(still_frame.values()) if MODE == "stills" else range(1, NF + 1))
 t0 = time.time()

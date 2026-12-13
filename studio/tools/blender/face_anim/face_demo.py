@@ -9,7 +9,7 @@ Values are set on the ARKit shape keys straight from the rig's emotions.json and
 clip does not depend on drivers or on the file's scripts being trusted. The input .blend is never saved.
 
 Usage (cloud Blender 5.3 as the bpy module, CPU):
-  python3 -I face_demo.py RIG_DIR NAME OUT_DIR [--tag PREFIX] [--size 360] [--samples 10] [--fps 12] [--threads 2]
+  python3 -I face_demo.py RIG_DIR NAME OUT_DIR [--tag PREFIX] [--size 480] [--samples 16] [--fps 24] [--threads 2]
     RIG_DIR  folder with <name>_face.blend, emotions.json, visemes.json, <name>_face_landmarks.json
   writes OUT_DIR/<name>_expressions.mp4 (H.264) and OUT_DIR/<name>_expressions_sheet.jpg (one still per expression)
 """
@@ -50,42 +50,68 @@ def asym(pose, amt=0.12):
     return out
 
 
+HEAD = {  # degrees: (pitch, turn, tilt) on the head bone; the neck takes 40 % of it. Pitch > 0 lowers the chin.
+    "neutral": (0, 0, 0), "joy": (-2.5, 1.5, 2.5), "anger": (4, -1, 0), "sorrow": (7, 1, -3),
+    "fear": (2, -4, -1.5), "surprise": (-4, 0, 0), "disgust": (-2, 6, 2), "determination": (2.5, 0, 0),
+    "lip sync": (0.5, 0.5, 0)}
+UPPER = ("brow", "eye", "cheek", "nose")
+
+
 def timeline(emos, vis, fps):
-    """list of (label, weights) per frame"""
-    blend, hold = int(0.5 * fps), int(0.75 * fps)
+    """list of (label, key weights, head pose) per frame. Studio timing: the brows and eyes lead the change by a few
+    frames, the mouth follows, a blink rides on the move, holds keep a small settle, the head carries the attitude."""
+    blend, hold = int(0.5 * fps), int(0.8 * fps)
+    lead = max(1, int(0.08 * fps))
     frames = []
-    prev = {}
+    prev, prev_h = {}, HEAD["neutral"]
     for label, key in ORDER:
         tgt = asym(emos.get(key, {}))
-        for i in range(blend):
-            t = ease((i + 1) / blend)
-            w = mix(prev, tgt, t)
-            # the blink leads the change: lids close in the first frames of the move, then open
-            b = math.sin(math.pi * min(1.0, i / max(1, blend * 0.6))) if i < blend * 0.6 else 0.0
+        th = HEAD[label]
+        for i in range(blend + lead):
+            tu = ease((i + 1) / blend)                       # upper face leads
+            tl = ease((i + 1 - lead) / blend)                # mouth follows
+            w = {}
+            for k in set(prev) | set(tgt):
+                t = tu if k.startswith(UPPER) else tl
+                w[k] = prev.get(k, 0.0) * (1 - t) + tgt.get(k, 0.0) * t
+            # the blink rides on the start of the move
+            nb = max(2, int(0.25 * fps))
+            b = math.sin(math.pi * (i + 0.5) / nb) if i < nb and label != "neutral" else 0.0
             w["eyeBlinkLeft"] = max(w.get("eyeBlinkLeft", 0.0), b)
             w["eyeBlinkRight"] = max(w.get("eyeBlinkRight", 0.0), b * 0.95)
-            frames.append((label, w))
+            th_t = ease((i + 1 - lead * 0.5) / blend)
+            h = tuple(a * (1 - th_t) + c * th_t for a, c in zip(prev_h, th))
+            frames.append((label, w, h))
         for i in range(hold):
-            # a tiny settle on the hold so the face is never frozen
             s = 1.0 + 0.04 * math.sin(2 * math.pi * i / max(1, hold))
-            frames.append((label, {k: v * s for k, v in tgt.items()}))
-        prev = tgt
+            frames.append((label, {k: v * s for k, v in tgt.items()}, th))
+        prev, prev_h = tgt, th
     calm = {k: v * 0.4 for k, v in emos.get("serenity", {}).items()}
+    lh = HEAD["lip sync"]
     for i in range(blend):
-        frames.append(("lip sync", mix(prev, calm, ease((i + 1) / blend))))
-    step = max(2, int(0.17 * fps))
+        t = ease((i + 1) / blend)
+        frames.append(("lip sync", mix(prev, calm, t), tuple(a * (1 - t) + c * t for a, c in zip(prev_h, lh))))
+    step = max(2, int(0.13 * fps))
     last = {}
     for ch in VIS_RUN:
         tgt = vis.get(ch, {})
         for i in range(step):
             w = dict(calm)
             for k, v in mix(last, tgt, ease((i + 1) / max(1, step - 1))).items():
-                w[k] = max(w.get(k, 0.0), v) if v > 0 else w.get(k, 0.0)
-            frames.append((f"lip sync {ch}", w))
+                if v > 0:
+                    w[k] = max(w.get(k, 0.0), v)
+            frames.append((f"lip sync {ch}", w, lh))
         last = tgt
     for i in range(blend):
-        frames.append(("neutral", mix(calm, {}, ease((i + 1) / blend))))
-    return frames
+        t = ease((i + 1) / blend)
+        frames.append(("neutral", mix(calm, {}, t), tuple(a * (1 - t) for a in lh)))
+    # idle life on top: slow head drift and a breath, never fully still
+    out = []
+    for n, (lab, w, h) in enumerate(frames):
+        tt = n / fps
+        d = (0.6 * math.sin(2 * math.pi * tt / 3.1), 0.8 * math.sin(2 * math.pi * tt / 4.3 + 1), 0.4 * math.sin(2 * math.pi * tt / 5.7))
+        out.append((lab, w, tuple(a + b for a, b in zip(h, d))))
+    return out
 
 
 def setup(name, tag, L, size, samples, threads):
@@ -127,14 +153,14 @@ def setup(name, tag, L, size, samples, threads):
     ou = nt.nodes.new("ShaderNodeOutputMaterial"); nt.links.new(em.outputs[0], ou.inputs[0])
     tc.materials.append(lm)
     to.parent = cam; to.location = (-0.0305, -0.0295, -0.15)
-    return face, tc
+    return face, rig, tc
 
 
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("rig_dir"); ap.add_argument("name"); ap.add_argument("out")
-    ap.add_argument("--tag"); ap.add_argument("--size", type=int, default=360)
-    ap.add_argument("--samples", type=int, default=10); ap.add_argument("--fps", type=int, default=12)
+    ap.add_argument("--tag"); ap.add_argument("--size", type=int, default=480)
+    ap.add_argument("--samples", type=int, default=16); ap.add_argument("--fps", type=int, default=24)
     ap.add_argument("--threads", type=int, default=2); ap.add_argument("--frames", help="only these, e.g. 0:5")
     a = ap.parse_args(sys.argv[sys.argv.index("--") + 1:] if "--" in sys.argv else sys.argv[1:])
     rd, out = pathlib.Path(a.rig_dir), pathlib.Path(a.out)
@@ -143,7 +169,7 @@ def main():
     vis = json.loads((rd / "visemes.json").read_text())
     L = json.loads((rd / f"{a.name}_face_landmarks.json").read_text())
     bpy.ops.wm.open_mainfile(filepath=str(rd / f"{a.name}_face.blend"))
-    face, label = setup(a.name, a.tag, L, a.size, a.samples, a.threads)
+    face, rig, label = setup(a.name, a.tag, L, a.size, a.samples, a.threads)
     kb = face.data.shape_keys.key_blocks
     frames = timeline(emos, vis, a.fps)
     sel = range(len(frames))
@@ -152,18 +178,24 @@ def main():
     tmp = out / f"_{a.name}_frames"; tmp.mkdir(exist_ok=True)
     stills, seen = [], set()
     for i in sel:
-        lab, w = frames[i]
+        lab, w, h = frames[i]
+        if rig and "head" in rig.pose.bones:
+            for bn, f in (("head", 0.6), ("neck", 0.4)):
+                if bn in rig.pose.bones:
+                    pb = rig.pose.bones[bn]; pb.rotation_mode = "XYZ"
+                    pb.rotation_euler = (math.radians(h[0] * f), math.radians(h[1] * f), math.radians(h[2] * f))
         for k in kb[1:]:
             if not k.name.startswith("emo_"):
                 k.value = 0.0
         for k, v in w.items():
             if k in kb:
                 kb[k].value = max(0.0, min(1.0, v))
-        label.body = f"{a.name}  {lab}"
+        label.body = f"{a.name.replace('_', ' ')} - {lab}"
         face.update_tag(); bpy.context.view_layer.update()
         p = tmp / f"f_{i:04d}.png"
-        bpy.context.scene.render.filepath = str(p)
-        bpy.ops.render.render(write_still=True)
+        if not (p.exists() and p.stat().st_size > 0):        # resumable: frames already rendered are kept
+            bpy.context.scene.render.filepath = str(p)
+            bpy.ops.render.render(write_still=True)
         print("frame", i, "/", len(frames), lab, flush=True)
         # the last frame of each hold goes on the contact sheet
         nxt = frames[i + 1][0] if i + 1 < len(frames) else None

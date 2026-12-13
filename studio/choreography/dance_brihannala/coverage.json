@@ -1,0 +1,452 @@
+{
+ "sequence": "dance_brihannala",
+ "episode": "s4e15_the_year_in_disguise",
+ "scene": "sc03",
+ "fps": 24,
+ "duration_s": 75,
+ "frame_convention": "frame_in = t_in*24, frame_out = t_out*24 - 1 (inclusive). Cuts fall exactly on t_out.",
+ "units": "metres, Z up, formation centre at origin, hall floor 14 x 10 m (x -7..7, y -5..5)",
+ "music_grid": "96 BPM, 8-beat cycle = 5.0 s, beat = 0.625 s; sam at 0,5,...70 s; double speed from 40 s",
+ "axis_of_action": "180-degree line = the world Y axis (Brihannala at (0,3) facing -Y, pupils at y<=0.3 facing +Y). Every camera stays at x < 0 looking toward +X, so +Y is frame-LEFT: Brihannala is always frame-left, the pupils frame-right (matches the episode's sc03 'Teacher LEFT, pupils RIGHT'). Overhead E15-03-01h uses up-vector -X to keep the same left/right.",
+ "bedstead": "proposed at (6.0, 3.8, 0) in the back-left corner as seen from the -X side; floor plan worker may move it (keep it on the +X, +Y quadrant so the final drift works).",
+ "eye_height_m": {
+  "brihannala": 1.68,
+  "uttara": 1.47,
+  "maidens": 1.45
+ },
+ "framing_rule": "teacher and pupil only; full figure, hands and faces; no body-focused or sensual framing of Uttara or the maidens; the only insert below the knee is E15-03-01j (feet and bells of the whole ring).",
+ "shots": [
+  {
+   "id": "E15-03-01a",
+   "anchor": "E15-03-01",
+   "beat": "D1",
+   "t_in": 0.0,
+   "t_out": 5.0,
+   "shot_type": "wide establishing (the big wide)",
+   "lens_mm": 24,
+   "cam_pos": [
+    -6.2,
+    -4.2,
+    3.2
+   ],
+   "cam_target": [
+    1.0,
+    0.8,
+    0.9
+   ],
+   "camera_move": "slow dolly left (toward -Y) 1.0 m",
+   "framing": "High corner angle across the hall: carved pillars, latticed screens, oil lamps, sun stripes on the floor; Brihannala full figure frame-LEFT at (0,3); the five girls in a line frame-RIGHT at y=-1; the wooden bedstead visible small in the back-left corner.",
+   "action": "Stillness; Brihannala gives the first clap on the sam at 0.0 s and recites the syllables.",
+   "sound": "Palm claps on the beat, recited syllables, lamp hiss.",
+   "impact_frames": [],
+   "frame_in": 0,
+   "frame_out": 119,
+   "route": "3d"
+  },
+  {
+   "id": "E15-03-01b",
+   "anchor": "E15-03-01",
+   "beat": "D1",
+   "t_in": 5.0,
+   "t_out": 10.0,
+   "shot_type": "medium wide on the line",
+   "lens_mm": 35,
+   "cam_pos": [
+    -4.5,
+    -1.0,
+    1.4
+   ],
+   "cam_target": [
+    0,
+    -1.0,
+    1.2
+   ],
+   "camera_move": "locked, gentle 2-degree pan with the hands at 7.5 s",
+   "framing": "All five girls full figure to knee, faces and hands readable; Brihannala's clapping hands soft in the frame-left edge.",
+   "action": "Invocation: eyes (5.0), neck glides (6.25), then the hastas rise on beat 5 (7.5 s).",
+   "sound": "Claps, first ankle-bell shimmer, tabla enters on 10.0 s.",
+   "impact_frames": [],
+   "frame_in": 120,
+   "frame_out": 239,
+   "route": "3d"
+  },
+  {
+   "id": "E15-03-01c",
+   "anchor": "E15-03-01",
+   "beat": "D2",
+   "t_in": 10.0,
+   "t_out": 15.0,
+   "shot_type": "full figure on Brihannala",
+   "lens_mm": 35,
+   "cam_pos": [
+    -4.0,
+    2.6,
+    1.3
+   ],
+   "cam_target": [
+    0,
+    3.0,
+    1.0
+   ],
+   "camera_move": "locked",
+   "framing": "Brihannala full figure frame-left-of-centre, facing the pupils (frame-right); the neutral proxy costume (sheet not yet approved).",
+   "action": "Brihannala demonstrates the phrase (cycle 3), clean and precise.",
+   "sound": "Tabla theka, recited syllables.",
+   "impact_frames": [],
+   "frame_in": 240,
+   "frame_out": 359,
+   "route": "3d"
+  },
+  {
+   "id": "E15-03-01d",
+   "anchor": "E15-03-01",
+   "beat": "D2",
+   "t_in": 15.0,
+   "t_out": 20.0,
+   "shot_type": "full figure on Uttara",
+   "lens_mm": 35,
+   "cam_pos": [
+    -4.0,
+    -0.2,
+    1.2
+   ],
+   "cam_target": [
+    0,
+    0.2,
+    0.9
+   ],
+   "camera_move": "locked, slight push in",
+   "framing": "Uttara stepped forward to (0,0.3), full figure frame-right-of-centre, facing Brihannala (frame-left edge); modest full costume; joy and concentration on her face.",
+   "action": "Uttara mirrors the phrase (cycle 4).",
+   "sound": "Tabla, ankle bells.",
+   "impact_frames": [],
+   "frame_in": 360,
+   "frame_out": 479,
+   "route": "3d"
+  },
+  {
+   "id": "E15-03-01e",
+   "anchor": "E15-03-01",
+   "beat": "D2",
+   "t_in": 20.0,
+   "t_out": 25.0,
+   "shot_type": "medium two-shot, teacher and pupil",
+   "lens_mm": 40,
+   "cam_pos": [
+    -3.2,
+    1.0,
+    1.45
+   ],
+   "cam_target": [
+    0,
+    0.8,
+    1.2
+   ],
+   "camera_move": "locked; rack focus from Uttara's arm to Brihannala's face at 22.5 s",
+   "framing": "Brihannala has walked to (0,1.2), Uttara at (0,0.3); both waist-up and facing; Brihannala frame-left.",
+   "action": "The slip on beat 3 (21.25 s): Uttara's arm line drops; Brihannala stops the count on 22.5 s and lifts her own arm to show the line; a quiet correction of the wrist with a light guiding touch at the forearm.",
+   "sound": "Tabla pauses on 22.5 s; one clap restarts it.",
+   "impact_frames": [],
+   "frame_in": 480,
+   "frame_out": 599,
+   "route": "3d"
+  },
+  {
+   "id": "E15-03-01f",
+   "anchor": "E15-03-01",
+   "beat": "D2",
+   "t_in": 25.0,
+   "t_out": 30.0,
+   "shot_type": "full-figure two-shot",
+   "lens_mm": 35,
+   "cam_pos": [
+    -4.5,
+    1.4,
+    1.3
+   ],
+   "cam_target": [
+    0,
+    1.0,
+    1.0
+   ],
+   "camera_move": "locked, tiny push in",
+   "framing": "Teacher frame-left, pupil frame-right, both full figure; the hands land together on the sam at 30.0 s.",
+   "action": "Clean repeat (cycle 6); Brihannala gives a small nod.",
+   "sound": "Tabla resumes, a girl's soft laughter on the landing.",
+   "impact_frames": [],
+   "frame_in": 600,
+   "frame_out": 719,
+   "route": "3d"
+  },
+  {
+   "id": "E15-03-01g",
+   "anchor": "E15-03-01",
+   "beat": "D3",
+   "t_in": 30.0,
+   "t_out": 35.0,
+   "shot_type": "high wide (formation shot)",
+   "lens_mm": 28,
+   "cam_pos": [
+    -6.0,
+    -1.0,
+    5.0
+   ],
+   "cam_target": [
+    0,
+    -1.0,
+    0
+   ],
+   "camera_move": "slow crane up",
+   "framing": "High three-quarter angle so the floor pattern reads; the line re-forms into a V (Uttara apex at (0,-0.2), maidens at (+/-1,-1.0) and (+/-2,-1.8)); Brihannala at (0,3) frame-left keeping time.",
+   "action": "Line -> V (cycle 7).",
+   "sound": "Full tabla theka, ankle bells in unison.",
+   "impact_frames": [],
+   "frame_in": 720,
+   "frame_out": 839,
+   "route": "3d"
+  },
+  {
+   "id": "E15-03-01h",
+   "anchor": "E15-03-01",
+   "beat": "D3",
+   "t_in": 35.0,
+   "t_out": 40.0,
+   "shot_type": "overhead",
+   "lens_mm": 24,
+   "cam_pos": [
+    0,
+    -1.0,
+    9.0
+   ],
+   "cam_target": [
+    0,
+    -1.0,
+    0
+   ],
+   "camera_move": "locked overhead, up-vector = -X so +Y (Brihannala's side) reads frame-left; slow rotation 0",
+   "framing": "Top-down pattern: the V opens into a circle of radius 1.8 m centred (0,-1); five figures read as a mandala on the floor.",
+   "action": "V -> circle (cycle 8).",
+   "sound": "Tabla, bells.",
+   "impact_frames": [],
+   "frame_in": 840,
+   "frame_out": 959,
+   "route": "3d"
+  },
+  {
+   "id": "E15-03-01i",
+   "anchor": "E15-03-01",
+   "beat": "D3",
+   "t_in": 40.0,
+   "t_out": 45.0,
+   "shot_type": "medium wide, low",
+   "lens_mm": 28,
+   "cam_pos": [
+    -4.5,
+    -1.0,
+    0.9
+   ],
+   "cam_target": [
+    0,
+    -1.0,
+    1.1
+   ],
+   "camera_move": "cut exactly on the sam at 40.0 s as the tempo doubles; slow arc left (stays at x<0)",
+   "framing": "The circle turning, full figures; faces flash past in turn; hands in the hasta at shoulder height.",
+   "action": "The phrase at double speed from 40.0 s (cycle 9).",
+   "sound": "Tabla doubles (192 subdivisions), bells quicken.",
+   "impact_frames": [],
+   "frame_in": 960,
+   "frame_out": 1079,
+   "route": "3d"
+  },
+  {
+   "id": "E15-03-01j",
+   "anchor": "E15-03-01",
+   "beat": "D3",
+   "t_in": 45.0,
+   "t_out": 50.0,
+   "shot_type": "floor-level insert on the footwork",
+   "lens_mm": 50,
+   "cam_pos": [
+    -3.0,
+    -1.0,
+    0.15
+   ],
+   "cam_target": [
+    0,
+    -1.0,
+    0.1
+   ],
+   "camera_move": "locked at floor level",
+   "framing": "Feet and anklet bells only, the whole ring at once, floor stripes of sun; frame cuts at the ankle (no body framing).",
+   "action": "Footwork at double speed (cycle 10); stamps land on beats 1 and 5.",
+   "sound": "Ankle bells and stamps lead the mix.",
+   "impact_frames": [],
+   "frame_in": 1080,
+   "frame_out": 1199,
+   "route": "3d"
+  },
+  {
+   "id": "E15-03-01k",
+   "anchor": "E15-03-01",
+   "beat": "D3",
+   "t_in": 50.0,
+   "t_out": 55.0,
+   "shot_type": "medium close-up on Brihannala (hero close-up)",
+   "lens_mm": 85,
+   "cam_pos": [
+    -2.6,
+    2.7,
+    1.65
+   ],
+   "cam_target": [
+    0,
+    3.0,
+    1.68
+   ],
+   "camera_move": "locked; the circle passes soft in the frame-right foreground",
+   "framing": "Brihannala's face and clapping hands; the warmth of a teacher; the dancers out of focus.",
+   "action": "Brihannala keeps the double-time count and smiles once on the sam at 55.0 s.",
+   "sound": "Claps, recited syllables at double speed.",
+   "impact_frames": [],
+   "frame_in": 1200,
+   "frame_out": 1319,
+   "route": "3d"
+  },
+  {
+   "id": "E15-03-01l",
+   "anchor": "E15-03-01",
+   "beat": "D4",
+   "t_in": 55.0,
+   "t_out": 60.0,
+   "shot_type": "full figure tracking on Uttara",
+   "lens_mm": 35,
+   "cam_pos": [
+    -4.0,
+    -0.8,
+    1.2
+   ],
+   "cam_target": [
+    0,
+    -1.0,
+    1.0
+   ],
+   "camera_move": "track along -Y following Uttara; stays at x<0",
+   "framing": "Uttara full figure at the circle front, maidens full figure behind; face and hands, never a body-part crop.",
+   "action": "Rapid footwork (cycle 12).",
+   "sound": "Tabla tihai begins, bells.",
+   "impact_frames": [],
+   "frame_in": 1320,
+   "frame_out": 1439,
+   "route": "3d"
+  },
+  {
+   "id": "E15-03-01m",
+   "anchor": "E15-03-01",
+   "beat": "D4",
+   "t_in": 60.0,
+   "t_out": 65.0,
+   "shot_type": "wide, slow arc",
+   "lens_mm": 28,
+   "cam_pos": [
+    -5.5,
+    -3.0,
+    1.6
+   ],
+   "cam_target": [
+    0,
+    -1.0,
+    1.1
+   ],
+   "camera_move": "slow arc from (-5.5,-3) to (-5.5,1) on the -X side only",
+   "framing": "All five full figure turning; Brihannala frame-left watching.",
+   "action": "Turns (cycle 13): chakkars on beats 1, 3, 5, 7.",
+   "sound": "Tabla, bells, lamp flicker.",
+   "impact_frames": [],
+   "frame_in": 1440,
+   "frame_out": 1559,
+   "route": "3d"
+  },
+  {
+   "id": "E15-03-01n",
+   "anchor": "E15-03-01",
+   "beat": "D4",
+   "t_in": 65.0,
+   "t_out": 70.0,
+   "shot_type": "full-figure group, push in",
+   "lens_mm": 35,
+   "cam_pos": [
+    -5.0,
+    -1.0,
+    1.3
+   ],
+   "cam_target": [
+    0,
+    -1.0,
+    1.0
+   ],
+   "camera_move": "push in 1.5 m, decelerating to rest exactly on 70.0 s",
+   "framing": "Uttara centre, maidens either side, full figure; the final pose lands exactly on the sam at 70.0 s (frame 1680, first frame of the next shot).",
+   "action": "Build to the final pose (cycle 14); tihai resolves on the sam.",
+   "sound": "Tihai x3, the last stroke on the sam.",
+   "impact_frames": [],
+   "frame_in": 1560,
+   "frame_out": 1679,
+   "route": "3d"
+  },
+  {
+   "id": "E15-03-01o",
+   "anchor": "E15-03-01",
+   "beat": "D5",
+   "t_in": 70.0,
+   "t_out": 72.5,
+   "shot_type": "locked symmetrical wide (tableau)",
+   "lens_mm": 35,
+   "cam_pos": [
+    -7.0,
+    0.8,
+    1.5
+   ],
+   "cam_target": [
+    0,
+    0.8,
+    1.1
+   ],
+   "camera_move": "LOCKED",
+   "framing": "Held tableau: the five girls in the final pose frame-right, Brihannala frame-left with palms joined; pillars frame both sides.",
+   "action": "Held tableau; breathing only.",
+   "sound": "Silence, one bell settling.",
+   "impact_frames": [],
+   "frame_in": 1680,
+   "frame_out": 1739,
+   "route": "3d"
+  },
+  {
+   "id": "E15-03-01p",
+   "anchor": "E15-03-01",
+   "beat": "D5",
+   "t_in": 72.5,
+   "t_out": 75.0,
+   "shot_type": "medium close-up on Brihannala, drifting to the bedstead",
+   "lens_mm": 50,
+   "cam_pos": [
+    -3.0,
+    2.0,
+    1.65
+   ],
+   "cam_target": [
+    0,
+    3.0,
+    1.68
+   ],
+   "camera_move": "slow pan left and drift past Brihannala to the bedstead in the back corner at (6.0,3.8,0); ends on the empty bedstead",
+   "framing": "Brihannala's quiet pride (she regards her pupil as a daughter); the frame drifts off her to the heavy wooden bedstead catching a stripe of sun (plant for sc07).",
+   "action": "Pride; the camera lands on the bedstead.",
+   "sound": "Lamp hiss, distant laughter; low drone under the bedstead.",
+   "impact_frames": [],
+   "frame_in": 1740,
+   "frame_out": 1799,
+   "route": "3d"
+  }
+ ]
+}

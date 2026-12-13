@@ -1,0 +1,84 @@
+{
+ "hits": [
+  {
+   "t": 9.0,
+   "frame": 216,
+   "label": "B1 first clash (thunderclap, sparks)",
+   "dist_m": 0.22,
+   "ok": true
+  },
+  {
+   "t": 38.0,
+   "frame": 912,
+   "label": "B3 Duryodhana strikes Bhima's head",
+   "dist_m": 0.1,
+   "ok": true
+  },
+  {
+   "t": 53.5,
+   "frame": 1284,
+   "label": "B4 Duryodhana strikes Bhima's chest",
+   "dist_m": 0.1,
+   "ok": true
+  },
+  {
+   "t": 63.0,
+   "frame": 1512,
+   "label": "B5 Bhima strikes Duryodhana's flank",
+   "dist_m": 0.1,
+   "ok": true
+  },
+  {
+   "t": 68.0,
+   "frame": 1632,
+   "label": "B5 Duryodhana strikes Bhima's forehead",
+   "dist_m": 0.1,
+   "ok": true
+  },
+  {
+   "t": 71.5,
+   "frame": 1716,
+   "label": "B5 Bhima strikes again: Duryodhana falls like an uprooted sala tree",
+   "dist_m": 0.1,
+   "ok": true
+  },
+  {
+   "t": 78.0,
+   "frame": 1872,
+   "label": "B6 Duryodhana knocks Bhima down (coat of mail breaks)",
+   "dist_m": 0.1,
+   "ok": true
+  }
+ ],
+ "ring": {
+  "BHIMA": 7.8,
+  "DURYODHANA": 7.8
+ },
+ "floor": {
+  "BHIMA": {
+   "lowest_foot_joint_z": -0.005,
+   "frame": 97
+  },
+  "DURYODHANA": {
+   "lowest_foot_joint_z": -0.004,
+   "frame": 225
+  }
+ },
+ "handoff_45s": {
+  "bhima": [
+   -1.75,
+   0.0,
+   -0.14
+  ],
+  "duryodhana": [
+   1.75,
+   0.0,
+   -0.1
+  ]
+ },
+ "moves_json": true,
+ "keys": {
+  "BHIMA": 101,
+  "DURYODHANA": 108
+ }
+}

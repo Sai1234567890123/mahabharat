@@ -1,0 +1,1964 @@
+{
+ "scene": "S6E22 sc10 The Mace Duel",
+ "fps": 24,
+ "duration_s": 90,
+ "frames": [
+  0,
+  2160
+ ],
+ "units": "metres, Z up; duel ground centre at origin; ring radius 9 m",
+ "facing_convention": "facing_deg 0 = +X, counter-clockwise seen from above; 180 = -X",
+ "camera_convention": "Default camera on -Y looking +Y, so -X is frame LEFT (Bhima) and +X is frame RIGHT (Duryodhana).",
+ "interpolation": "Root: linear between keys on positions, ease-in/out on facing. Keep impact keys (notes starting CONTACT) as hard keys with 2-frame holds.",
+ "beats": {
+  "B1": [
+   0,
+   15
+  ],
+  "B2": [
+   15,
+   30
+  ],
+  "B3": [
+   30,
+   45
+  ],
+  "B4": [
+   45,
+   60
+  ],
+  "B5": [
+   60,
+   75
+  ],
+  "B6": [
+   75,
+   90
+  ]
+ },
+ "fixed_events": {
+  "first_clash": 9.0,
+  "head_blow": 38.0,
+  "handoff_guard": 45.0,
+  "bhima_hurl": 50.0,
+  "kausika": 51.0,
+  "chest_blow": 53.5,
+  "flank_blow": 63.0,
+  "forehead_blow": 68.0,
+  "duryodhana_falls": 71.5,
+  "duryodhana_rises": 74.0,
+  "bhima_knocked_down": 78.0,
+  "flowers_from": 81.0,
+  "bhima_rises": 88.0
+ },
+ "props": {
+  "gada_bhima": {
+   "length_m": 1.5,
+   "head": "octagonal dark steel, gold edging",
+   "thrown_at": 50.0,
+   "lands": {
+    "t": 51.1,
+    "frame": 1226,
+    "pos": [
+     1.6,
+     0.1,
+     0
+    ]
+   },
+   "picked_up": 59.2
+  },
+  "gada_duryodhana": {
+   "length_m": 1.4,
+   "head": "round fluted iron, red-gold bands"
+  }
+ },
+ "safety": "No blood, no wounds. Every contact lands on armour, crown/helmet, mace or ground. All targets above the navel in sc10 (the thigh blow is sc11).",
+ "mace_states": [
+  "shoulder_rest",
+  "port_diagonal",
+  "overhead_windup",
+  "side_windup",
+  "clash_contact",
+  "strike_follow",
+  "two_hand_guard",
+  "high_block",
+  "whirl_overhead",
+  "one_hand_spin",
+  "thrown_release",
+  "in_flight",
+  "empty",
+  "on_ground",
+  "planted_crutch",
+  "raised_vertical",
+  "low_trail",
+  "lever"
+ ],
+ "poses": {
+  "READY_SHOULDER": "Standing tall, feet hip width, knees soft. Mace shaft resting on the right shoulder, head of the mace behind the shoulder. Right hand on the shaft at the collarbone, left hand on the shaft end at the belt. Chin up, spine straight.",
+  "ROAR_FLEX": "Bhima only. Feet wide, knees bent 15 deg. Mace stays on the right shoulder in the right hand; left arm flexed out to the side, fist at ear height, elbow at shoulder height. Chest lifted, head tilted back 10 deg, jaw wide open (roar).",
+  "TAUNT_SPIN": "Duryodhana only. Weight on the left leg, right foot turned out. Mace held in the right hand alone, spun one full turn at the wrist in front of the body (shaft vertical at start and end). Left hand on the hip. Chin up, slow head turn toward Bhima.",
+  "WALK_STALK": "Slow deliberate walk. Mace on the right shoulder (READY_SHOULDER arms). Torso upright, steps 70 cm (Bhima) or 60 cm (Duryodhana), heel first, knees soft.",
+  "CHARGE_RUN": "Running charge. Torso pitched 20 deg forward. Mace held across the chest in both hands, head up-left above the left shoulder, shaft at 45 deg (port-arms). Elbows bent 90 deg. Full stride, rear foot pushing off.",
+  "ADVANCE": "Closing step in guard. GUARD arms; lead (left) foot slides forward 40-60 cm, rear foot follows; head level, no bob.",
+  "RECEDE": "Retreating step in guard. GUARD arms; rear (right) foot steps back first, lead foot follows; eyes stay on the opponent.",
+  "CIRCLE_STEP": "Mandala step. GUARD arms; side-step along the dust circle, feet never cross; torso and eyes turned to the opponent, hips 20-40 deg off the line of travel.",
+  "GUARD": "Mace two-handed, head up near the right shoulder, knees bent, weight centred. (Brief definition.) Animator keys: right hand on the shaft 15 cm below the head, left hand 35 cm below it; shaft at about 60 deg from the ground, mace head 20 cm out from the right side of the head and level with the ear; elbows bent about 90 deg, close to the ribs; feet 1.2 shoulder-widths apart, left foot slightly forward; knees bent about 20 deg; pelvis level and centred between the feet; chin level, eyes on the opponent.",
+  "GUARD_HIGH_BLOCK": "Feet in GUARD. Shaft raised horizontal 15 cm above the forehead, hands 60 cm apart (right hand near the head of the mace, left near the shaft end), elbows bent 120 deg, knees bend a further 10 deg.",
+  "FEINT_IN": "Lead foot lunges 35 cm, torso starts a half wind-up (mace head goes to the right ear), then the hands stop and pull back to GUARD within 8 frames; hips never commit.",
+  "WHIRL_OVERHEAD": "Feet wide, knees bent 25 deg. Both hands together at the shaft end above the head, arms almost straight; the mace head travels a flat circle 40 cm above the head, radius about 1.3 m. Bhima: one turn per 0.8 s. Duryodhana: one turn per 0.55 s. Torso counter-sways slightly against the mace.",
+  "AMAZED_GUARD": "Duryodhana only. GUARD, but the mace head drops 10 cm and the weight shifts back onto the rear foot; brows raised, chin up.",
+  "REVERSE_PIVOT": "Duryodhana only. A quick pivot on the balls of both feet, 70 deg, changing the direction of his circling; mace stays in GUARD; uttariya swings.",
+  "WINDUP_OVERHEAD_R": "Lead (left) foot forward, weight on the rear (right) leg. Both hands on the grip, raised above and behind the right shoulder, elbows high; mace head hangs behind the upper back pointing down; spine arched back 10 deg; chest open.",
+  "WINDUP_SIDE_R": "Torso coiled 60 deg to the right, weight on the rear leg; both hands at the right hip, mace head out behind at shoulder height, shaft roughly horizontal; eyes on the target.",
+  "CLASH": "Arms extended forward at head height, both hands on the grip, mace head out in front at the meeting point; front knee bent 40 deg, rear leg long; torso leaning in 15 deg. Hold 2 frames on contact.",
+  "STRIKE_OVERHEAD": "Vertical downward blow ending at the target's head or chest height: arms straight forward and down, mace head at the target, front knee bent 35 deg, torso pitched 20 deg forward, rear heel up.",
+  "STRIKE_DIAG_DOWN": "Descending diagonal blow from above the right shoulder to the target's left shoulder or flank: arms crossed in front of the body at the end, hips turned 45 deg left, front knee bent 35 deg.",
+  "STRIKE_HORIZ": "Flat right-to-left blow at flank height: hips and shoulders unwind 90 deg to the left, arms extended at belly-to-chest height, mace head level, front knee bent 30 deg.",
+  "STRIKE_THRUST": "Driving blow at the chest: both hands push the mace head straight forward at chest height (short arc from the hip), lead knee bent 45 deg in a lunge, rear leg straight.",
+  "RECOIL": "Arms thrown back up and outward by the rebound; mace head returns above the head; torso leans back 10 deg; one step or slide back.",
+  "FOLLOW_THROUGH": "End of a swing: mace head past the target and low on the left side, arms crossed, torso turned left; weight on the front foot. Held 4-8 frames before recovery.",
+  "ABSORB_PLANTED": "Bhima only. GUARD held, but the whole body is locked: no root translation, no knee give, no head rotation. Only the eyelids (one slow blink, 6 frames) and the brows (brow_knit) move. A 3-frame micro-shudder of 0.5 deg in the chest bone only, never the root.",
+  "STARE": "Bhima only. GUARD, neck stiff, eyes locked, nostrils flare on a slow breath (chest bone scale up 3 percent over 1 s).",
+  "STILL_PROUD": "Duryodhana only. GUARD, completely still, chin up, jaw clenched (jaw_clench): his tell when his pride is hurt.",
+  "WINDUP_HURL": "Bhima only. Weight rocked back onto the right leg, left foot pointing at the target; both hands at the shaft end, arms extended up and back so the mace head is high behind him at 45 deg; torso arched back 15 deg.",
+  "HURL_RELEASE": "Bhima only. Arms whipped forward to 30 deg above horizontal, hands open at release; left leg braced and straight, right heel lifted, torso pitched 25 deg forward; mouth open (grunt).",
+  "WATCH_EMPTY": "Bhima only. Upright, knees soft, arms half raised, hands empty and open; head turns to track the opponent.",
+  "KAUSIKA_HOP": "Duryodhana only. Sideways jump: both feet off the ground, knees drawn up to 70 deg, mace held vertical close to the right side of the body, torso upright, head level and turned to the falling mace. Root lift 45-60 cm at the apex.",
+  "LAND_CROUCH": "Landing from a hop: knees bent 60 deg, left hand off the shaft for balance then back on it, mace head low behind the right hip, ready to spring.",
+  "HIT_REACT_CHEST": "Struck on the armour of the chest: torso snaps back 15 deg over 4 frames, arms fly out, one foot slides back; head follows the torso (no whiplash).",
+  "STUPEFIED": "Bhima only. Upright but loose: arms hanging slightly out from the body, hands open, head dipped 10 deg, knees soft, a slow sway of the pelvis 3 cm left and right over 2 s; eyes unfocused.",
+  "ANGER_SNAP": "Bhima only. The sway stops; shoulders square; arms flex out (his tell); brow_knit and lip_bite on; weight drops 5 cm.",
+  "RUSH": "Fast heavy run toward a target, torso pitched 25 deg forward, arms pumping (or mace in port-arms if held).",
+  "PICKUP_MACE": "Bhima only. Deep hip hinge and bent knees; right hand grips the shaft near the head, left hand at the shaft end; the mace comes up from the ground to waist height.",
+  "HIT_REACT_FLANK": "Struck on the left flank plate: torso folds sideways 20 deg to the right, left elbow comes in, legs buckle 10 deg.",
+  "KNEEL_MACE_PLANTED": "Duryodhana only. Both knees on the ground, mace head on the ground in front of the right knee, shaft vertical, both hands on top of the shaft; chest heaving.",
+  "KNEEL_GLARE": "Duryodhana only. KNEEL_MACE_PLANTED with the head raised to Bhima, three deep hissing breaths (chest scale 5 percent), sneer_L and sneer_R on, eyes burning.",
+  "RISE_FROM_KNEE": "Duryodhana only. Right foot planted forward, push up on the shaft with both hands, stand in 0.8 s; mace swings up into GUARD at the top.",
+  "HIT_REACT_HEAD": "A blow glancing off the helmet or crown front: head and torso turn 10 deg away together, mace dips; for Bhima this pose is NOT used (he uses ABSORB_PLANTED).",
+  "FALL_SALA": "Duryodhana only. The body stays stiff from heel to crown and topples backward and slightly to his left like a felled tree, pivoting on the heels; arms go out to the sides; the mace stays in the right hand; 0.4 s from upright to the ground.",
+  "LIE_SUPINE": "On the back on the ground, arms out, knees slightly bent, mace beside the right hand; chest rises and falls.",
+  "RISE_ELEPHANT": "Duryodhana only. Roll onto the right side, then to one knee using the mace as a lever, then stand in one heavy surge, shrugging the shoulders like an elephant shedding water. 1.2 s.",
+  "HIT_KNOCKDOWN": "Bhima only. Struck on the chest mail: knees give together, torso folds forward then back, arms drop; the mail-break FX triggers on this frame.",
+  "FALL_BACK": "Falling backward to the ground in stages: knees, then the seat, then the back; hands go back to break the fall; the mace falls from the hands beside the body.",
+  "LIE_PROPPED": "Bhima only. On his back with the shoulders raised on the left elbow, legs out toward the opponent, right hand loose on the chest; head lolls 10 deg; the split mail shows.",
+  "WIPE_FACE": "Bhima only. From LIE_PROPPED: the right forearm sweeps across the brow and down the face from right to left in 1.2 s; the hand comes away clean (no blood is shown).",
+  "RISE_KNEEL": "Bhima only. Rolls to the left knee, the mace head set on the ground as a crutch in the right hand, left hand on the left knee; head down, gathering.",
+  "RISE_STEADY": "Bhima only. Stands up off the crutch in a slow 1.5 s push; at the top the feet are wide, knees soft, mace head resting on the ground at the right foot; eyes roll once, then fix on the opponent.",
+  "ROAR_RAISED": "Duryodhana only. Feet wide, mace raised overhead vertical in both hands, arms straight, chest forward, head tilted back 15 deg, mouth wide (leonine roar).",
+  "STAND_OVER": "Duryodhana only. Upright and proud, mace resting on the right shoulder, chin up, a slow head turn up to the falling flowers then back to Bhima.",
+  "STEADY_HEAVY": "Bhima only. RISE_STEADY held: mace head on the ground, both hands on the shaft end at the belt, deep slow breaths, sway 2 cm."
+ },
+ "keys": {
+  "bhima": [
+   {
+    "t": 0.0,
+    "frame": 0,
+    "pose": "READY_SHOULDER",
+    "pos": [
+     -8.0,
+     0,
+     0
+    ],
+    "facing_deg": 0,
+    "mace": "shoulder_rest",
+    "note": "Enters at the left edge of the duel ground; still, eyes on Duryodhana."
+   },
+   {
+    "t": 1.5,
+    "frame": 36,
+    "pose": "ROAR_FLEX",
+    "pos": [
+     -8.0,
+     0,
+     0
+    ],
+    "facing_deg": 0,
+    "mace": "shoulder_rest",
+    "note": "Flexes his left arm (his tell) and roars from the chest, 1.2 s."
+   },
+   {
+    "t": 2.5,
+    "frame": 60,
+    "pose": "WALK_STALK",
+    "pos": [
+     -7.4,
+     0,
+     0
+    ],
+    "facing_deg": 0,
+    "mace": "shoulder_rest",
+    "note": "First heavy step, left foot; dust puffs on each footfall."
+   },
+   {
+    "t": 4.0,
+    "frame": 96,
+    "pose": "CHARGE_RUN",
+    "pos": [
+     -6.0,
+     0,
+     0
+    ],
+    "facing_deg": 0,
+    "mace": "port_diagonal",
+    "note": "Bull charge: long heavy strides, one step per 0.55 s."
+   },
+   {
+    "t": 6.0,
+    "frame": 144,
+    "pose": "CHARGE_RUN",
+    "pos": [
+     -3.8,
+     0,
+     0
+    ],
+    "facing_deg": 0,
+    "mace": "port_diagonal",
+    "note": "Speed ramp begins (shot motion 6-8 s)."
+   },
+   {
+    "t": 8.0,
+    "frame": 192,
+    "pose": "WINDUP_OVERHEAD_R",
+    "pos": [
+     -2.1,
+     0,
+     0
+    ],
+    "facing_deg": 0,
+    "mace": "overhead_windup",
+    "note": "Last plant of the left foot; mace rises behind the right shoulder."
+   },
+   {
+    "t": 9.0,
+    "frame": 216,
+    "pose": "CLASH",
+    "pos": [
+     -1.55,
+     0,
+     0
+    ],
+    "facing_deg": 0,
+    "mace": "clash_contact",
+    "note": "CONTACT f216: maces meet at (0, 0, 1.9). Thunderclap, sparks. Hold 2 frames."
+   },
+   {
+    "t": 9.5,
+    "frame": 228,
+    "pose": "RECOIL",
+    "pos": [
+     -1.8,
+     0,
+     0
+    ],
+    "facing_deg": 0,
+    "mace": "strike_follow",
+    "note": "Slides back 25 cm with both feet planted (heels drag); he does not step."
+   },
+   {
+    "t": 10.5,
+    "frame": 252,
+    "pose": "GUARD",
+    "pos": [
+     -2.0,
+     0,
+     0
+    ],
+    "facing_deg": 356.3,
+    "mace": "two_hand_guard",
+    "note": "Recovers to guard; long exhale."
+   },
+   {
+    "t": 12.5,
+    "frame": 300,
+    "pose": "CIRCLE_STEP",
+    "pos": [
+     -2.3,
+     1.21,
+     0
+    ],
+    "facing_deg": 0.0,
+    "mace": "two_hand_guard",
+    "note": "Onto his left mandala (centre (-3,0), radius 1.4), counter-clockwise."
+   },
+   {
+    "t": 15.0,
+    "frame": 360,
+    "pose": "CIRCLE_STEP",
+    "pos": [
+     -3.7,
+     1.21,
+     0
+    ],
+    "facing_deg": 357.7,
+    "mace": "two_hand_guard",
+    "note": "Overhead shot: his circle traced in the dust."
+   },
+   {
+    "t": 17.5,
+    "frame": 420,
+    "pose": "CIRCLE_STEP",
+    "pos": [
+     -4.4,
+     0.0,
+     0
+    ],
+    "facing_deg": 354.5,
+    "mace": "two_hand_guard",
+    "note": "Far point of his circle; 8.8 m apart; breath."
+   },
+   {
+    "t": 19.5,
+    "frame": 468,
+    "pose": "CIRCLE_STEP",
+    "pos": [
+     -3.9,
+     -1.0,
+     0
+    ],
+    "facing_deg": 358.1,
+    "mace": "two_hand_guard",
+    "note": "Still counter-clockwise, slow and even."
+   },
+   {
+    "t": 21.2,
+    "frame": 509,
+    "pose": "ADVANCE",
+    "pos": [
+     -1.7,
+     -0.4,
+     0
+    ],
+    "facing_deg": 2.1,
+    "mace": "two_hand_guard",
+    "note": "Closes straight to the inner point of his circle."
+   },
+   {
+    "t": 21.6,
+    "frame": 518,
+    "pose": "GUARD_HIGH_BLOCK",
+    "pos": [
+     -1.7,
+     -0.4,
+     0
+    ],
+    "facing_deg": 2.3,
+    "mace": "high_block",
+    "note": "Reads Duryodhana's feint; raises the shaft; no step."
+   },
+   {
+    "t": 23.2,
+    "frame": 557,
+    "pose": "WHIRL_OVERHEAD",
+    "pos": [
+     -1.8,
+     -0.3,
+     0
+    ],
+    "facing_deg": 12.6,
+    "mace": "whirl_overhead",
+    "note": "Whirls the mace, 3 turns at 0.8 s; the awful whirr (canon 7593-7596)."
+   },
+   {
+    "t": 25.6,
+    "frame": 614,
+    "pose": "GUARD",
+    "pos": [
+     -1.9,
+     -0.2,
+     0
+    ],
+    "facing_deg": 13.2,
+    "mace": "two_hand_guard",
+    "note": "Mace back to guard; stands immovable, waiting for a lapse."
+   },
+   {
+    "t": 26.5,
+    "frame": 636,
+    "pose": "RECEDE",
+    "pos": [
+     -2.0,
+     1.0,
+     0
+    ],
+    "facing_deg": 354.5,
+    "mace": "two_hand_guard",
+    "note": "Recedes along his circle, counter-clockwise."
+   },
+   {
+    "t": 28.0,
+    "frame": 672,
+    "pose": "CIRCLE_STEP",
+    "pos": [
+     -3.0,
+     1.4,
+     0
+    ],
+    "facing_deg": 342.3,
+    "mace": "two_hand_guard",
+    "note": ""
+   },
+   {
+    "t": 30.0,
+    "frame": 720,
+    "pose": "CIRCLE_STEP",
+    "pos": [
+     -4.3,
+     0.5,
+     0
+    ],
+    "facing_deg": 345.5,
+    "mace": "two_hand_guard",
+    "note": "Watches Duryodhana's pivot."
+   },
+   {
+    "t": 32.0,
+    "frame": 768,
+    "pose": "CIRCLE_STEP",
+    "pos": [
+     -3.9,
+     -1.07,
+     0
+    ],
+    "facing_deg": 2.0,
+    "mace": "two_hand_guard",
+    "note": ""
+   },
+   {
+    "t": 34.0,
+    "frame": 816,
+    "pose": "CIRCLE_STEP",
+    "pos": [
+     -2.3,
+     -1.2,
+     0
+    ],
+    "facing_deg": 0.8,
+    "mace": "two_hand_guard",
+    "note": "Coming round to his mark."
+   },
+   {
+    "t": 36.0,
+    "frame": 864,
+    "pose": "GUARD",
+    "pos": [
+     -1.75,
+     0,
+     0
+    ],
+    "facing_deg": 0,
+    "mace": "two_hand_guard",
+    "note": "Plants on his mark (-1.75, 0, 0). From here the root does not move until 50.0 s."
+   },
+   {
+    "t": 37.4,
+    "frame": 898,
+    "pose": "GUARD",
+    "pos": [
+     -1.75,
+     0,
+     0
+    ],
+    "facing_deg": 0,
+    "mace": "two_hand_guard",
+    "note": "Sees the blow coming and chooses not to move."
+   },
+   {
+    "t": 38.0,
+    "frame": 912,
+    "pose": "ABSORB_PLANTED",
+    "pos": [
+     -1.75,
+     0,
+     0
+    ],
+    "facing_deg": 0,
+    "mace": "two_hand_guard",
+    "note": "CONTACT f912: the round mace glances off his crown in sparks. Not an inch: root, knees and neck locked."
+   },
+   {
+    "t": 40.0,
+    "frame": 960,
+    "pose": "STARE",
+    "pos": [
+     -1.75,
+     0,
+     0
+    ],
+    "facing_deg": 0,
+    "mace": "two_hand_guard",
+    "note": "Snap zoom to his unmoved eyes; watchers wonder."
+   },
+   {
+    "t": 43.0,
+    "frame": 1032,
+    "pose": "GUARD",
+    "pos": [
+     -1.75,
+     0,
+     0
+    ],
+    "facing_deg": 0,
+    "mace": "two_hand_guard",
+    "note": "Settles; breath returns."
+   },
+   {
+    "t": 45.0,
+    "frame": 1080,
+    "pose": "GUARD",
+    "pos": [
+     -1.75,
+     0,
+     0
+    ],
+    "facing_deg": 0,
+    "mace": "two_hand_guard",
+    "note": "HANDOFF POSE f1080 (fixed by the brief)."
+   },
+   {
+    "t": 46.0,
+    "frame": 1104,
+    "pose": "WHIRL_OVERHEAD",
+    "pos": [
+     -1.75,
+     0,
+     0
+    ],
+    "facing_deg": 0,
+    "mace": "whirl_overhead",
+    "note": "Begins to whirl; 4 turns at 0.8 s."
+   },
+   {
+    "t": 49.0,
+    "frame": 1176,
+    "pose": "WINDUP_HURL",
+    "pos": [
+     -1.85,
+     0,
+     0
+    ],
+    "facing_deg": 0,
+    "mace": "overhead_windup",
+    "note": "Rocks back onto the right leg; mace high behind him."
+   },
+   {
+    "t": 50.0,
+    "frame": 1200,
+    "pose": "HURL_RELEASE",
+    "pos": [
+     -1.55,
+     0,
+     0
+    ],
+    "facing_deg": 0,
+    "mace": "thrown_release",
+    "note": "RELEASE f1200: the mace flies flat at Duryodhana's chest, one tumble."
+   },
+   {
+    "t": 50.6,
+    "frame": 1214,
+    "pose": "WATCH_EMPTY",
+    "pos": [
+     -1.45,
+     0,
+     0
+    ],
+    "facing_deg": 15.7,
+    "mace": "empty",
+    "note": "Empty hands. The mace lands at (1.6, 0.1, 0) at 51.1 s (f1226): ground boom, the earth trembles."
+   },
+   {
+    "t": 52.5,
+    "frame": 1260,
+    "pose": "WATCH_EMPTY",
+    "pos": [
+     -1.45,
+     0,
+     0
+    ],
+    "facing_deg": 22.7,
+    "mace": "empty",
+    "note": "Head tracks Duryodhana's second hop."
+   },
+   {
+    "t": 53.5,
+    "frame": 1284,
+    "pose": "HIT_REACT_CHEST",
+    "pos": [
+     -1.45,
+     0,
+     0
+    ],
+    "facing_deg": 19.9,
+    "mace": "empty",
+    "note": "CONTACT f1284 on the chest plate (armour, not flesh): heavy thud."
+   },
+   {
+    "t": 54.2,
+    "frame": 1301,
+    "pose": "STUPEFIED",
+    "pos": [
+     -1.9,
+     -0.1,
+     0
+    ],
+    "facing_deg": 23.3,
+    "mace": "empty",
+    "note": "Staggers back 45 cm; for a time knows not what to do."
+   },
+   {
+    "t": 56.0,
+    "frame": 1344,
+    "pose": "STUPEFIED",
+    "pos": [
+     -2.0,
+     -0.1,
+     0
+    ],
+    "facing_deg": 19.4,
+    "mace": "empty",
+    "note": "Sways; the Pandava side groans."
+   },
+   {
+    "t": 57.0,
+    "frame": 1368,
+    "pose": "ANGER_SNAP",
+    "pos": [
+     -1.9,
+     -0.1,
+     0
+    ],
+    "facing_deg": 18.2,
+    "mace": "empty",
+    "note": "Eyes refocus; brows knit; lip bite."
+   },
+   {
+    "t": 58.2,
+    "frame": 1397,
+    "pose": "RUSH",
+    "pos": [
+     -0.2,
+     -0.15,
+     0
+    ],
+    "facing_deg": 27.1,
+    "mace": "empty",
+    "note": "Rushes for his mace like an elephant at an elephant."
+   },
+   {
+    "t": 59.2,
+    "frame": 1421,
+    "pose": "PICKUP_MACE",
+    "pos": [
+     0.85,
+     -0.1,
+     0
+    ],
+    "facing_deg": 36.2,
+    "mace": "on_ground",
+    "note": "Hip hinge; grabs the shaft with both hands."
+   },
+   {
+    "t": 60.0,
+    "frame": 1440,
+    "pose": "GUARD",
+    "pos": [
+     0.8,
+     -0.05,
+     0
+    ],
+    "facing_deg": 25.2,
+    "mace": "two_hand_guard",
+    "note": "Re-armed; mace up into guard."
+   },
+   {
+    "t": 61.0,
+    "frame": 1464,
+    "pose": "WHIRL_OVERHEAD",
+    "pos": [
+     0.7,
+     0.0,
+     0
+    ],
+    "facing_deg": 11.3,
+    "mace": "whirl_overhead",
+    "note": "Whirls, taking aim (canon 7679-7680)."
+   },
+   {
+    "t": 62.2,
+    "frame": 1493,
+    "pose": "WINDUP_SIDE_R",
+    "pos": [
+     0.6,
+     0.1,
+     0
+    ],
+    "facing_deg": 6.9,
+    "mace": "side_windup",
+    "note": "Coils right; weight back."
+   },
+   {
+    "t": 63.0,
+    "frame": 1512,
+    "pose": "STRIKE_HORIZ",
+    "pos": [
+     0.8,
+     0.15,
+     0
+    ],
+    "facing_deg": 5.9,
+    "mace": "strike_follow",
+    "note": "CONTACT f1512 on Duryodhana's left flank plate."
+   },
+   {
+    "t": 63.6,
+    "frame": 1526,
+    "pose": "FOLLOW_THROUGH",
+    "pos": [
+     0.8,
+     0.15,
+     0
+    ],
+    "facing_deg": 6.7,
+    "mace": "low_trail",
+    "note": "Holds the follow-through; Srinjaya roar."
+   },
+   {
+    "t": 64.5,
+    "frame": 1548,
+    "pose": "GUARD",
+    "pos": [
+     0.6,
+     0.1,
+     0
+    ],
+    "facing_deg": 8.1,
+    "mace": "two_hand_guard",
+    "note": "Steps back; he does not strike a kneeling man."
+   },
+   {
+    "t": 67.0,
+    "frame": 1608,
+    "pose": "GUARD",
+    "pos": [
+     0.6,
+     0.1,
+     0
+    ],
+    "facing_deg": 4.1,
+    "mace": "two_hand_guard",
+    "note": "Sees him rise and rush."
+   },
+   {
+    "t": 68.0,
+    "frame": 1632,
+    "pose": "ABSORB_PLANTED",
+    "pos": [
+     0.6,
+     0.1,
+     0
+    ],
+    "facing_deg": 1.4,
+    "mace": "two_hand_guard",
+    "note": "CONTACT f1632 on the brow band of his crown: again he moves not an inch. Dark sheen at the brow only, kept off-light."
+   },
+   {
+    "t": 68.8,
+    "frame": 1651,
+    "pose": "STARE",
+    "pos": [
+     0.6,
+     0.1,
+     0
+    ],
+    "facing_deg": 2.4,
+    "mace": "two_hand_guard",
+    "note": ""
+   },
+   {
+    "t": 69.3,
+    "frame": 1663,
+    "pose": "WHIRL_OVERHEAD",
+    "pos": [
+     0.6,
+     0.1,
+     0
+    ],
+    "facing_deg": 2.4,
+    "mace": "whirl_overhead",
+    "note": "Takes up his hero-slaying mace; 1 fast whirl, thunder sound."
+   },
+   {
+    "t": 70.3,
+    "frame": 1687,
+    "pose": "WINDUP_OVERHEAD_R",
+    "pos": [
+     0.75,
+     0.1,
+     0
+    ],
+    "facing_deg": 2.5,
+    "mace": "overhead_windup",
+    "note": "Steps in."
+   },
+   {
+    "t": 70.9,
+    "frame": 1702,
+    "pose": "STRIKE_DIAG_DOWN",
+    "pos": [
+     1.0,
+     0.15,
+     0
+    ],
+    "facing_deg": 1.4,
+    "mace": "strike_follow",
+    "note": "CONTACT f1702 on Duryodhana's right shoulder plate."
+   },
+   {
+    "t": 71.5,
+    "frame": 1716,
+    "pose": "FOLLOW_THROUGH",
+    "pos": [
+     1.0,
+     0.15,
+     0
+    ],
+    "facing_deg": 3.0,
+    "mace": "low_trail",
+    "note": "Watches him fall; Pandavas shout."
+   },
+   {
+    "t": 72.5,
+    "frame": 1740,
+    "pose": "GUARD",
+    "pos": [
+     1.0,
+     0.1,
+     0
+    ],
+    "facing_deg": 3.9,
+    "mace": "two_hand_guard",
+    "note": ""
+   },
+   {
+    "t": 75.0,
+    "frame": 1800,
+    "pose": "GUARD",
+    "pos": [
+     1.0,
+     0.1,
+     0
+    ],
+    "facing_deg": 5.3,
+    "mace": "two_hand_guard",
+    "note": "Standing before him (canon 7703)."
+   },
+   {
+    "t": 77.0,
+    "frame": 1848,
+    "pose": "GUARD",
+    "pos": [
+     1.0,
+     0.08,
+     0
+    ],
+    "facing_deg": 18.7,
+    "mace": "two_hand_guard",
+    "note": "Turns with Duryodhana's arc, a beat late (he is tired)."
+   },
+   {
+    "t": 78.0,
+    "frame": 1872,
+    "pose": "HIT_KNOCKDOWN",
+    "pos": [
+     0.95,
+     0.05,
+     0
+    ],
+    "facing_deg": 6.5,
+    "mace": "two_hand_guard",
+    "note": "CONTACT f1872 on the chest mail: the mail splits open (only damage drawn)."
+   },
+   {
+    "t": 78.5,
+    "frame": 1884,
+    "pose": "FALL_BACK",
+    "pos": [
+     0.5,
+     0.0,
+     0
+    ],
+    "facing_deg": 4.6,
+    "mace": "empty",
+    "note": "Knees, seat, back; mace falls beside him."
+   },
+   {
+    "t": 78.9,
+    "frame": 1894,
+    "pose": "LIE_PROPPED",
+    "pos": [
+     0.0,
+     0.0,
+     0
+    ],
+    "facing_deg": 4.0,
+    "mace": "on_ground",
+    "note": "Down, frame LEFT, limbs weakened."
+   },
+   {
+    "t": 81.0,
+    "frame": 1944,
+    "pose": "LIE_PROPPED",
+    "pos": [
+     0.0,
+     0.0,
+     0
+    ],
+    "facing_deg": 4.1,
+    "mace": "on_ground",
+    "note": "Flowers begin to fall; Apsaras cry out."
+   },
+   {
+    "t": 84.5,
+    "frame": 2028,
+    "pose": "LIE_PROPPED",
+    "pos": [
+     0.0,
+     0.0,
+     0
+    ],
+    "facing_deg": 2.2,
+    "mace": "on_ground",
+    "note": "Senses return."
+   },
+   {
+    "t": 85.0,
+    "frame": 2040,
+    "pose": "WIPE_FACE",
+    "pos": [
+     0.0,
+     0.0,
+     0
+    ],
+    "facing_deg": 2.2,
+    "mace": "on_ground",
+    "note": "Wipes his face with the right forearm; the hand comes away clean."
+   },
+   {
+    "t": 86.5,
+    "frame": 2076,
+    "pose": "RISE_KNEEL",
+    "pos": [
+     0.1,
+     0.0,
+     0
+    ],
+    "facing_deg": 2.2,
+    "mace": "planted_crutch",
+    "note": "Left knee down, mace head on the ground as a crutch."
+   },
+   {
+    "t": 88.0,
+    "frame": 2112,
+    "pose": "RISE_STEADY",
+    "pos": [
+     0.2,
+     0.0,
+     0
+    ],
+    "facing_deg": 2.2,
+    "mace": "planted_crutch",
+    "note": "Stands with great effort (f2112); eyes roll once, then fix."
+   },
+   {
+    "t": 90.0,
+    "frame": 2160,
+    "pose": "STEADY_HEAVY",
+    "pos": [
+     0.2,
+     0.0,
+     0
+    ],
+    "facing_deg": 2.2,
+    "mace": "planted_crutch",
+    "note": "End of sc10 (f2160); handoff to sc11."
+   }
+  ],
+  "duryodhana": [
+   {
+    "t": 0.0,
+    "frame": 0,
+    "pose": "READY_SHOULDER",
+    "pos": [
+     8.0,
+     0,
+     0
+    ],
+    "facing_deg": 180,
+    "mace": "shoulder_rest",
+    "note": "Enters at the right edge; chin up, slow head turn (his tell)."
+   },
+   {
+    "t": 1.5,
+    "frame": 36,
+    "pose": "TAUNT_SPIN",
+    "pos": [
+     8.0,
+     0,
+     0
+    ],
+    "facing_deg": 180,
+    "mace": "one_hand_spin",
+    "note": "Answers the roar with one wrist spin of the mace and a loud roar."
+   },
+   {
+    "t": 3.0,
+    "frame": 72,
+    "pose": "WALK_STALK",
+    "pos": [
+     7.6,
+     0,
+     0
+    ],
+    "facing_deg": 180,
+    "mace": "shoulder_rest",
+    "note": "Starts half a second after Bhima: lighter steps."
+   },
+   {
+    "t": 4.0,
+    "frame": 96,
+    "pose": "CHARGE_RUN",
+    "pos": [
+     6.6,
+     0,
+     0
+    ],
+    "facing_deg": 180,
+    "mace": "port_diagonal",
+    "note": "Charge: quick strides, one step per 0.4 s."
+   },
+   {
+    "t": 6.0,
+    "frame": 144,
+    "pose": "CHARGE_RUN",
+    "pos": [
+     4.0,
+     0,
+     0
+    ],
+    "facing_deg": 180,
+    "mace": "port_diagonal",
+    "note": "Speed ramp."
+   },
+   {
+    "t": 8.0,
+    "frame": 192,
+    "pose": "WINDUP_SIDE_R",
+    "pos": [
+     2.2,
+     0,
+     0
+    ],
+    "facing_deg": 180,
+    "mace": "side_windup",
+    "note": "Rising diagonal forehand; more hip turn than Bhima."
+   },
+   {
+    "t": 9.0,
+    "frame": 216,
+    "pose": "CLASH",
+    "pos": [
+     1.55,
+     0,
+     0
+    ],
+    "facing_deg": 180,
+    "mace": "clash_contact",
+    "note": "CONTACT f216 at (0, 0, 1.9)."
+   },
+   {
+    "t": 9.4,
+    "frame": 226,
+    "pose": "RECOIL",
+    "pos": [
+     2.3,
+     0.1,
+     0
+    ],
+    "facing_deg": 180,
+    "mace": "strike_follow",
+    "note": "Lighter: bounced back 75 cm in a small hop."
+   },
+   {
+    "t": 10.5,
+    "frame": 252,
+    "pose": "GUARD",
+    "pos": [
+     2.6,
+     -0.3,
+     0
+    ],
+    "facing_deg": 176.3,
+    "mace": "two_hand_guard",
+    "note": "Lands in guard, shakes out the jarred hands once."
+   },
+   {
+    "t": 12.5,
+    "frame": 300,
+    "pose": "CIRCLE_STEP",
+    "pos": [
+     2.3,
+     1.21,
+     0
+    ],
+    "facing_deg": 180.0,
+    "mace": "two_hand_guard",
+    "note": "Onto his right mandala (centre (3,0), radius 1.4), clockwise."
+   },
+   {
+    "t": 14.5,
+    "frame": 348,
+    "pose": "CIRCLE_STEP",
+    "pos": [
+     3.7,
+     1.21,
+     0
+    ],
+    "facing_deg": 180.0,
+    "mace": "two_hand_guard",
+    "note": "Faster than Bhima: 2 loops to his 1.6."
+   },
+   {
+    "t": 16.5,
+    "frame": 396,
+    "pose": "CIRCLE_STEP",
+    "pos": [
+     4.4,
+     0.0,
+     0
+    ],
+    "facing_deg": 176.7,
+    "mace": "two_hand_guard",
+    "note": ""
+   },
+   {
+    "t": 18.0,
+    "frame": 432,
+    "pose": "CIRCLE_STEP",
+    "pos": [
+     3.7,
+     -1.21,
+     0
+    ],
+    "facing_deg": 173.1,
+    "mace": "two_hand_guard",
+    "note": ""
+   },
+   {
+    "t": 19.5,
+    "frame": 468,
+    "pose": "CIRCLE_STEP",
+    "pos": [
+     2.3,
+     -1.21,
+     0
+    ],
+    "facing_deg": 178.1,
+    "mace": "two_hand_guard",
+    "note": ""
+   },
+   {
+    "t": 20.5,
+    "frame": 492,
+    "pose": "ADVANCE",
+    "pos": [
+     1.62,
+     -0.24,
+     0
+    ],
+    "facing_deg": 185.5,
+    "mace": "two_hand_guard",
+    "note": "Closes to his inner point."
+   },
+   {
+    "t": 21.4,
+    "frame": 514,
+    "pose": "FEINT_IN",
+    "pos": [
+     1.3,
+     -0.3,
+     0
+    ],
+    "facing_deg": 181.9,
+    "mace": "overhead_windup",
+    "note": "Feint to the head: lunge 35 cm, half wind-up, pulled."
+   },
+   {
+    "t": 22.2,
+    "frame": 533,
+    "pose": "RECEDE",
+    "pos": [
+     2.0,
+     -0.2,
+     0
+    ],
+    "facing_deg": 182.5,
+    "mace": "two_hand_guard",
+    "note": "Springs back out of range."
+   },
+   {
+    "t": 24.0,
+    "frame": 576,
+    "pose": "AMAZED_GUARD",
+    "pos": [
+     2.3,
+     1.21,
+     0
+    ],
+    "facing_deg": 199.7,
+    "mace": "two_hand_guard",
+    "note": "Pauses, amazed at Bhima's whirl (canon 7595-7596)."
+   },
+   {
+    "t": 25.5,
+    "frame": 612,
+    "pose": "CIRCLE_STEP",
+    "pos": [
+     3.7,
+     1.21,
+     0
+    ],
+    "facing_deg": 194.2,
+    "mace": "two_hand_guard",
+    "note": "Resumes clockwise."
+   },
+   {
+    "t": 27.0,
+    "frame": 648,
+    "pose": "CIRCLE_STEP",
+    "pos": [
+     4.4,
+     0.0,
+     0
+    ],
+    "facing_deg": 170.4,
+    "mace": "two_hand_guard",
+    "note": ""
+   },
+   {
+    "t": 28.5,
+    "frame": 684,
+    "pose": "CIRCLE_STEP",
+    "pos": [
+     3.7,
+     -1.21,
+     0
+    ],
+    "facing_deg": 161.2,
+    "mace": "two_hand_guard",
+    "note": ""
+   },
+   {
+    "t": 30.0,
+    "frame": 720,
+    "pose": "CIRCLE_STEP",
+    "pos": [
+     2.3,
+     -1.21,
+     0
+    ],
+    "facing_deg": 165.5,
+    "mace": "two_hand_guard",
+    "note": ""
+   },
+   {
+    "t": 31.0,
+    "frame": 744,
+    "pose": "CIRCLE_STEP",
+    "pos": [
+     1.79,
+     -0.7,
+     0
+    ],
+    "facing_deg": 176.0,
+    "mace": "two_hand_guard",
+    "note": ""
+   },
+   {
+    "t": 31.5,
+    "frame": 756,
+    "pose": "REVERSE_PIVOT",
+    "pos": [
+     1.79,
+     -0.7,
+     0
+    ],
+    "facing_deg": 179.8,
+    "mace": "two_hand_guard",
+    "note": "Switches to the left mandala (canon 7657), now counter-clockwise: a show of skill."
+   },
+   {
+    "t": 33.0,
+    "frame": 792,
+    "pose": "CIRCLE_STEP",
+    "pos": [
+     2.3,
+     -1.21,
+     0
+    ],
+    "facing_deg": 179.2,
+    "mace": "two_hand_guard",
+    "note": ""
+   },
+   {
+    "t": 34.5,
+    "frame": 828,
+    "pose": "WHIRL_OVERHEAD",
+    "pos": [
+     2.6,
+     -1.1,
+     0
+    ],
+    "facing_deg": 177.6,
+    "mace": "whirl_overhead",
+    "note": "Whirls his own mace at 0.55 s a turn: the wind of it frightens the Pandus."
+   },
+   {
+    "t": 36.0,
+    "frame": 864,
+    "pose": "ADVANCE",
+    "pos": [
+     2.1,
+     -0.6,
+     0
+    ],
+    "facing_deg": 171.1,
+    "mace": "whirl_overhead",
+    "note": "Comes in diagonally from Bhima's front right, still whirling."
+   },
+   {
+    "t": 37.2,
+    "frame": 893,
+    "pose": "WINDUP_OVERHEAD_R",
+    "pos": [
+     1.35,
+     -0.3,
+     0
+    ],
+    "facing_deg": 174.5,
+    "mace": "overhead_windup",
+    "note": "Last step in, left foot forward."
+   },
+   {
+    "t": 38.0,
+    "frame": 912,
+    "pose": "STRIKE_OVERHEAD",
+    "pos": [
+     1.05,
+     -0.15,
+     0
+    ],
+    "facing_deg": 176.9,
+    "mace": "strike_follow",
+    "note": "CONTACT f912 on Bhima's crown: it glances off to Duryodhana's left in sparks."
+   },
+   {
+    "t": 38.4,
+    "frame": 922,
+    "pose": "RECOIL",
+    "pos": [
+     1.25,
+     -0.2,
+     0
+    ],
+    "facing_deg": 176.2,
+    "mace": "strike_follow",
+    "note": "Arms jarred by the rebound."
+   },
+   {
+    "t": 39.5,
+    "frame": 948,
+    "pose": "RECEDE",
+    "pos": [
+     2.0,
+     -0.3,
+     0
+    ],
+    "facing_deg": 175.4,
+    "mace": "two_hand_guard",
+    "note": "Two quick steps back; stares."
+   },
+   {
+    "t": 41.0,
+    "frame": 984,
+    "pose": "STILL_PROUD",
+    "pos": [
+     2.0,
+     -0.3,
+     0
+    ],
+    "facing_deg": 175.4,
+    "mace": "two_hand_guard",
+    "note": "Goes very still, jaw clenched."
+   },
+   {
+    "t": 43.0,
+    "frame": 1032,
+    "pose": "GUARD",
+    "pos": [
+     1.9,
+     -0.1,
+     0
+    ],
+    "facing_deg": 178.4,
+    "mace": "two_hand_guard",
+    "note": "Edges onto his mark."
+   },
+   {
+    "t": 45.0,
+    "frame": 1080,
+    "pose": "GUARD",
+    "pos": [
+     1.75,
+     0,
+     0
+    ],
+    "facing_deg": 180,
+    "mace": "two_hand_guard",
+    "note": "HANDOFF POSE f1080 (fixed by the brief)."
+   },
+   {
+    "t": 47.5,
+    "frame": 1140,
+    "pose": "GUARD",
+    "pos": [
+     1.75,
+     0,
+     0
+    ],
+    "facing_deg": 180,
+    "mace": "two_hand_guard",
+    "note": "Watches the whirl, marking the mace's line (canon 7669-7670)."
+   },
+   {
+    "t": 49.6,
+    "frame": 1190,
+    "pose": "LAND_CROUCH",
+    "pos": [
+     1.75,
+     0,
+     0
+    ],
+    "facing_deg": 180,
+    "mace": "two_hand_guard",
+    "note": "Loads both legs as Bhima's hands go back."
+   },
+   {
+    "t": 50.3,
+    "frame": 1207,
+    "pose": "KAUSIKA_HOP",
+    "pos": [
+     1.85,
+     0.6,
+     0.35
+    ],
+    "facing_deg": 190.2,
+    "mace": "two_hand_guard",
+    "note": "Takes off sideways (+Y) as the mace leaves Bhima's hands."
+   },
+   {
+    "t": 51.0,
+    "frame": 1224,
+    "pose": "KAUSIKA_HOP",
+    "pos": [
+     2.0,
+     1.4,
+     0.55
+    ],
+    "facing_deg": 202.1,
+    "mace": "two_hand_guard",
+    "note": "Apex of the Kausika jump f1224; Bhima's mace passes under his old place and lands at 51.1 s."
+   },
+   {
+    "t": 51.5,
+    "frame": 1236,
+    "pose": "LAND_CROUCH",
+    "pos": [
+     2.0,
+     1.6,
+     0
+    ],
+    "facing_deg": 204.9,
+    "mace": "two_hand_guard",
+    "note": "Lands light."
+   },
+   {
+    "t": 52.2,
+    "frame": 1253,
+    "pose": "KAUSIKA_HOP",
+    "pos": [
+     1.4,
+     1.3,
+     0.4
+    ],
+    "facing_deg": 204.5,
+    "mace": "two_hand_guard",
+    "note": "Second hop, in toward Bhima (repeatedly jumping up, canon 7669)."
+   },
+   {
+    "t": 52.8,
+    "frame": 1267,
+    "pose": "LAND_CROUCH",
+    "pos": [
+     0.95,
+     0.9,
+     0
+    ],
+    "facing_deg": 200.6,
+    "mace": "side_windup",
+    "note": "Lands already coiled."
+   },
+   {
+    "t": 53.5,
+    "frame": 1284,
+    "pose": "STRIKE_THRUST",
+    "pos": [
+     0.9,
+     0.85,
+     0
+    ],
+    "facing_deg": 199.9,
+    "mace": "strike_follow",
+    "note": "CONTACT f1284: driving blow to Bhima's chest plate."
+   },
+   {
+    "t": 54.5,
+    "frame": 1308,
+    "pose": "RECEDE",
+    "pos": [
+     1.8,
+     1.6,
+     0
+    ],
+    "facing_deg": 204.6,
+    "mace": "two_hand_guard",
+    "note": "Backs off fast."
+   },
+   {
+    "t": 56.5,
+    "frame": 1356,
+    "pose": "STAND_OVER",
+    "pos": [
+     2.9,
+     1.5,
+     0
+    ],
+    "facing_deg": 198.3,
+    "mace": "shoulder_rest",
+    "note": "Chin up; lets Bhima re-arm (a fair fight: no blow at an unarmed man)."
+   },
+   {
+    "t": 59.2,
+    "frame": 1421,
+    "pose": "GUARD",
+    "pos": [
+     2.9,
+     1.4,
+     0
+    ],
+    "facing_deg": 216.2,
+    "mace": "two_hand_guard",
+    "note": "Back to guard as Bhima picks up his mace."
+   },
+   {
+    "t": 61.0,
+    "frame": 1464,
+    "pose": "CIRCLE_STEP",
+    "pos": [
+     3.2,
+     0.5,
+     0
+    ],
+    "facing_deg": 191.3,
+    "mace": "two_hand_guard",
+    "note": "Slides clockwise to face Bhima square."
+   },
+   {
+    "t": 62.4,
+    "frame": 1498,
+    "pose": "GUARD",
+    "pos": [
+     3.2,
+     0.4,
+     0
+    ],
+    "facing_deg": 186.4,
+    "mace": "two_hand_guard",
+    "note": "Reads the side wind-up too late."
+   },
+   {
+    "t": 63.0,
+    "frame": 1512,
+    "pose": "HIT_REACT_FLANK",
+    "pos": [
+     3.2,
+     0.4,
+     0
+    ],
+    "facing_deg": 185.9,
+    "mace": "two_hand_guard",
+    "note": "CONTACT f1512 on his left flank plate."
+   },
+   {
+    "t": 63.6,
+    "frame": 1526,
+    "pose": "HIT_REACT_FLANK",
+    "pos": [
+     3.35,
+     0.45,
+     0
+    ],
+    "facing_deg": 186.7,
+    "mace": "two_hand_guard",
+    "note": "Buckles."
+   },
+   {
+    "t": 64.3,
+    "frame": 1543,
+    "pose": "KNEEL_MACE_PLANTED",
+    "pos": [
+     3.4,
+     0.5,
+     0
+    ],
+    "facing_deg": 188.0,
+    "mace": "planted_crutch",
+    "note": "Down on both knees, mace planted; Srinjaya cry."
+   },
+   {
+    "t": 65.2,
+    "frame": 1565,
+    "pose": "KNEEL_GLARE",
+    "pos": [
+     3.4,
+     0.5,
+     0
+    ],
+    "facing_deg": 188.1,
+    "mace": "planted_crutch",
+    "note": "Breathes like a mighty snake; burning glare (canon 7686-7687)."
+   },
+   {
+    "t": 66.0,
+    "frame": 1584,
+    "pose": "RISE_FROM_KNEE",
+    "pos": [
+     3.4,
+     0.5,
+     0
+    ],
+    "facing_deg": 188.1,
+    "mace": "lever",
+    "note": "Rises."
+   },
+   {
+    "t": 66.8,
+    "frame": 1603,
+    "pose": "RUSH",
+    "pos": [
+     3.0,
+     0.3,
+     0
+    ],
+    "facing_deg": 184.8,
+    "mace": "port_diagonal",
+    "note": "Rushes as if to crush his head."
+   },
+   {
+    "t": 67.4,
+    "frame": 1618,
+    "pose": "WINDUP_OVERHEAD_R",
+    "pos": [
+     2.8,
+     0.2,
+     0
+    ],
+    "facing_deg": 182.6,
+    "mace": "overhead_windup",
+    "note": "Short grip, hands 20 cm higher on the shaft."
+   },
+   {
+    "t": 68.0,
+    "frame": 1632,
+    "pose": "STRIKE_OVERHEAD",
+    "pos": [
+     2.7,
+     0.15,
+     0
+    ],
+    "facing_deg": 181.4,
+    "mace": "strike_follow",
+    "note": "CONTACT f1632 on Bhima's forehead band."
+   },
+   {
+    "t": 68.4,
+    "frame": 1642,
+    "pose": "RECOIL",
+    "pos": [
+     2.9,
+     0.2,
+     0
+    ],
+    "facing_deg": 182.5,
+    "mace": "strike_follow",
+    "note": "Rebound."
+   },
+   {
+    "t": 69.2,
+    "frame": 1661,
+    "pose": "GUARD",
+    "pos": [
+     3.0,
+     0.2,
+     0
+    ],
+    "facing_deg": 182.4,
+    "mace": "two_hand_guard",
+    "note": ""
+   },
+   {
+    "t": 70.9,
+    "frame": 1702,
+    "pose": "HIT_REACT_HEAD",
+    "pos": [
+     3.0,
+     0.2,
+     0
+    ],
+    "facing_deg": 181.4,
+    "mace": "two_hand_guard",
+    "note": "CONTACT f1702 on his right shoulder plate."
+   },
+   {
+    "t": 71.1,
+    "frame": 1706,
+    "pose": "FALL_SALA",
+    "pos": [
+     3.15,
+     0.2,
+     0
+    ],
+    "facing_deg": 181.3,
+    "mace": "two_hand_guard",
+    "note": "Stiff and trembling, topples back like a sala tree uprooted by a storm."
+   },
+   {
+    "t": 71.5,
+    "frame": 1716,
+    "pose": "LIE_SUPINE",
+    "pos": [
+     3.9,
+     0.3,
+     0
+    ],
+    "facing_deg": 183.0,
+    "mace": "on_ground",
+    "note": "Ground contact f1716: dust burst, ground boom."
+   },
+   {
+    "t": 72.8,
+    "frame": 1747,
+    "pose": "LIE_SUPINE",
+    "pos": [
+     3.9,
+     0.3,
+     0
+    ],
+    "facing_deg": 183.9,
+    "mace": "on_ground",
+    "note": "Stirs: consciousness returns."
+   },
+   {
+    "t": 73.4,
+    "frame": 1762,
+    "pose": "RISE_ELEPHANT",
+    "pos": [
+     3.75,
+     0.3,
+     0
+    ],
+    "facing_deg": 184.2,
+    "mace": "lever",
+    "note": "Rolls to one knee on the mace."
+   },
+   {
+    "t": 74.0,
+    "frame": 1776,
+    "pose": "RISE_ELEPHANT",
+    "pos": [
+     3.6,
+     0.2,
+     0
+    ],
+    "facing_deg": 182.2,
+    "mace": "lever",
+    "note": "Up like an elephant from a lake f1776: shrugs off dust like water."
+   },
+   {
+    "t": 74.8,
+    "frame": 1795,
+    "pose": "GUARD",
+    "pos": [
+     3.5,
+     0.2,
+     0
+    ],
+    "facing_deg": 182.3,
+    "mace": "two_hand_guard",
+    "note": ""
+   },
+   {
+    "t": 75.8,
+    "frame": 1819,
+    "pose": "CIRCLE_STEP",
+    "pos": [
+     3.9,
+     0.9,
+     0
+    ],
+    "facing_deg": 195.6,
+    "mace": "two_hand_guard",
+    "note": "Careers with great skill: a quick clockwise arc."
+   },
+   {
+    "t": 76.6,
+    "frame": 1838,
+    "pose": "CIRCLE_STEP",
+    "pos": [
+     3.6,
+     1.3,
+     0
+    ],
+    "facing_deg": 205.1,
+    "mace": "two_hand_guard",
+    "note": ""
+   },
+   {
+    "t": 77.3,
+    "frame": 1855,
+    "pose": "WINDUP_OVERHEAD_R",
+    "pos": [
+     3.3,
+     0.6,
+     0
+    ],
+    "facing_deg": 192.9,
+    "mace": "overhead_windup",
+    "note": "Steps in on the diagonal."
+   },
+   {
+    "t": 78.0,
+    "frame": 1872,
+    "pose": "STRIKE_OVERHEAD",
+    "pos": [
+     3.15,
+     0.3,
+     0
+    ],
+    "facing_deg": 186.5,
+    "mace": "strike_follow",
+    "note": "CONTACT f1872 on Bhima's chest mail; the mail breaks."
+   },
+   {
+    "t": 78.4,
+    "frame": 1882,
+    "pose": "FOLLOW_THROUGH",
+    "pos": [
+     3.0,
+     0.2,
+     0
+    ],
+    "facing_deg": 184.5,
+    "mace": "low_trail",
+    "note": ""
+   },
+   {
+    "t": 79.0,
+    "frame": 1896,
+    "pose": "ROAR_RAISED",
+    "pos": [
+     2.8,
+     0.2,
+     0
+    ],
+    "facing_deg": 184.1,
+    "mace": "raised_vertical",
+    "note": "Leonine roar 79.2-80.6 s."
+   },
+   {
+    "t": 81.0,
+    "frame": 1944,
+    "pose": "ROAR_RAISED",
+    "pos": [
+     2.8,
+     0.2,
+     0
+    ],
+    "facing_deg": 184.1,
+    "mace": "raised_vertical",
+    "note": "Flowers fall; Apsaras cry out."
+   },
+   {
+    "t": 82.5,
+    "frame": 1980,
+    "pose": "STAND_OVER",
+    "pos": [
+     2.6,
+     0.1,
+     0
+    ],
+    "facing_deg": 182.2,
+    "mace": "shoulder_rest",
+    "note": "Looks up at the flowers, then back down at Bhima."
+   },
+   {
+    "t": 85.0,
+    "frame": 2040,
+    "pose": "GUARD",
+    "pos": [
+     2.6,
+     0.1,
+     0
+    ],
+    "facing_deg": 182.2,
+    "mace": "two_hand_guard",
+    "note": "Watches him stir."
+   },
+   {
+    "t": 88.0,
+    "frame": 2112,
+    "pose": "GUARD",
+    "pos": [
+     2.8,
+     0.1,
+     0
+    ],
+    "facing_deg": 182.2,
+    "mace": "two_hand_guard",
+    "note": "Half a step back as Bhima rises."
+   },
+   {
+    "t": 90.0,
+    "frame": 2160,
+    "pose": "GUARD",
+    "pos": [
+     2.8,
+     0.1,
+     0
+    ],
+    "facing_deg": 182.2,
+    "mace": "two_hand_guard",
+    "note": "End of sc10."
+   }
+  ]
+ }
+}

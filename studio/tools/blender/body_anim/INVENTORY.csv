@@ -1,0 +1,424 @@
+path,asset_id,cls,demo_group,demo,note
+studio/assets/hastinapur/hst_white_horse_rig.blend,HST_WHITE_HORSE,character,characters,/mnt/project-files/body-anim/characters/HST_WHITE_HORSE/HST_WHITE_HORSE_demo.mp4,"newest rig version; idle, locomotion and signature action"
+studio/cast/arjuna/model/rig/arjuna_hero_v4.blend,ARJUNA,character,characters,/mnt/project-files/body-anim/characters/ARJUNA/ARJUNA_demo.mp4,"newest rig version; idle, locomotion and signature action"
+studio/cast/arjuna_bare/model/rig/arjuna_bare_hero_v1.blend,ARJUNA_BARE,character,characters,/mnt/project-files/body-anim/characters/ARJUNA_BARE/ARJUNA_BARE_demo.mp4,"newest rig version; idle, locomotion and signature action"
+studio/cast/karna/model/rig/karna_hero_v4.blend,KARNA,character,characters,/mnt/project-files/body-anim/characters/KARNA/KARNA_demo.mp4,"newest rig version; idle, locomotion and signature action"
+studio/cast/krishna/model/rig/krishna_hero_v3.blend,KRISHNA,character,characters,/mnt/project-files/body-anim/characters/KRISHNA/KRISHNA_demo.mp4,"newest rig version; idle, locomotion and signature action"
+studio/cast/shalya/model/rig/shalya_hero_v1.blend,SHALYA,character,characters,/mnt/project-files/body-anim/characters/SHALYA/SHALYA_demo.mp4,"newest rig version; idle, locomotion and signature action"
+studio/cast/arjuna/model/rig/arjuna_hero_v1.blend,arjuna_hero_v1,character-superseded,,,older version or work file; the newest version was animated
+studio/cast/arjuna/model/rig/arjuna_hero_v2.blend,arjuna_hero_v2,character-superseded,,,older version or work file; the newest version was animated
+studio/cast/arjuna/model/rig/arjuna_hero_v3.blend,arjuna_hero_v3,character-superseded,,,older version or work file; the newest version was animated
+studio/cast/karna/model/rig/karna_face_v1.blend,karna_face_v1,character-superseded,,,older version or work file; the newest version was animated
+studio/cast/karna/model/rig/karna_fulldraw.blend,karna_fulldraw,character-superseded,,,older version or work file; the newest version was animated
+studio/cast/karna/model/rig/karna_fulldraw_v2.blend,karna_fulldraw_v2,character-superseded,,,older version or work file; the newest version was animated
+studio/cast/karna/model/rig/karna_fulldraw_v3.blend,karna_fulldraw_v3,character-superseded,,,older version or work file; the newest version was animated
+studio/cast/karna/model/rig/karna_fulldraw_v4.blend,karna_fulldraw_v4,character-superseded,,,older version or work file; the newest version was animated
+studio/cast/karna/model/rig/karna_fulldraw_v5.blend,karna_fulldraw_v5,character-superseded,,,older version or work file; the newest version was animated
+studio/cast/karna/model/rig/karna_fulldraw_v6.blend,karna_fulldraw_v6,character-superseded,,,older version or work file; the newest version was animated
+studio/cast/karna/model/rig/karna_fulldraw_v7.blend,karna_fulldraw_v7,character-superseded,,,older version or work file; the newest version was animated
+studio/cast/karna/model/rig/karna_hero_v1.blend,karna_hero_v1,character-superseded,,,older version or work file; the newest version was animated
+studio/cast/karna/model/rig/karna_hero_v2.blend,karna_hero_v2,character-superseded,,,older version or work file; the newest version was animated
+studio/cast/karna/model/rig/karna_hero_v3.blend,karna_hero_v3,character-superseded,,,older version or work file; the newest version was animated
+studio/cast/karna/model/rig/karna_rigged.blend,karna_rigged,character-superseded,,,older version or work file; the newest version was animated
+studio/cast/karna/model/rig/karna_rigged_v2.blend,karna_rigged_v2,character-superseded,,,older version or work file; the newest version was animated
+studio/cast/karna/model/rig/karna_rigged_v3.blend,karna_rigged_v3,character-superseded,,,older version or work file; the newest version was animated
+studio/cast/karna/model/rig/karna_rigged_v4.blend,karna_rigged_v4,character-superseded,,,older version or work file; the newest version was animated
+studio/cast/karna/model/rig/karna_rigged_v5.blend,karna_rigged_v5,character-superseded,,,older version or work file; the newest version was animated
+studio/cast/karna/model/rig/karna_rigged_v6.blend,karna_rigged_v6,character-superseded,,,older version or work file; the newest version was animated
+studio/cast/karna/model/rig/karna_rigged_v7.blend,karna_rigged_v7,character-superseded,,,older version or work file; the newest version was animated
+studio/cast/karna/model/work_t3/karna_work.blend,karna_work,character-superseded,,,older version or work file; the newest version was animated
+studio/cast/karna/model/work_t3/karna_work_v2.blend,karna_work_v2,character-superseded,,,older version or work file; the newest version was animated
+studio/cast/krishna/model/rig/krishna_hero_v1.blend,krishna_hero_v1,character-superseded,,,older version or work file; the newest version was animated
+studio/cast/krishna/model/rig/krishna_hero_v2.blend,krishna_hero_v2,character-superseded,,,older version or work file; the newest version was animated
+world/kurukshetra/game_props/KRK_ArjunaRatha/SM_KRK_ArjunaRatha.blend,KRK_ArjunaRatha,game-prop,props_game,/mnt/project-files/body-anim/props_game/KRK_ArjunaRatha/KRK_ArjunaRatha_demo.mp4,mechanical rig and demo
+world/kurukshetra/game_props/KRK_ArjunaRatha/SM_KRK_ArjunaRatha.fbx,SM_KRK_ArjunaRatha,game-prop,,,FBX export of the .blend that was animated
+world/kurukshetra/game_props/KRK_BhimaGada/SM_KRK_BhimaGada.blend,KRK_BhimaGada,game-prop,props_game,/mnt/project-files/body-anim/props_game/KRK_BhimaGada/KRK_BhimaGada_demo.mp4,mechanical rig and demo
+world/kurukshetra/game_props/KRK_BhimaGada/SM_KRK_BhimaGada.fbx,SM_KRK_BhimaGada,game-prop,,,FBX export of the .blend that was animated
+world/kurukshetra/game_props/KRK_Gandiva/SM_KRK_Gandiva.blend,KRK_Gandiva,game-prop,props_game,/mnt/project-files/body-anim/props_game/KRK_Gandiva/KRK_Gandiva_demo.mp4,mechanical rig and demo
+world/kurukshetra/game_props/KRK_Gandiva/SM_KRK_Gandiva.fbx,SM_KRK_Gandiva,game-prop,,,FBX export of the .blend that was animated
+studio/assets/india_pack/architecture/glb/IPK_Arch_DoorFrame_Teak.glb,IPK_Arch_DoorFrame_Teak,movable-prop,arch,/mnt/project-files/body-anim/arch/IPK_Arch_DoorFrame_Teak/IPK_Arch_DoorFrame_Teak_demo.mp4,mechanical rig and demo
+studio/assets/india_pack/architecture/glb/IPK_Arch_FortGate_Sand.glb,IPK_Arch_FortGate_Sand,movable-prop,arch,/mnt/project-files/body-anim/arch/IPK_Arch_FortGate_Sand/IPK_Arch_FortGate_Sand_demo.mp4,mechanical rig and demo
+studio/assets/india_pack/props_vehicles/glb/IPK_Prop_Dundubhi.glb,IPK_Prop_Dundubhi,movable-prop,props_regalia,/mnt/project-files/body-anim/props_regalia/IPK_Prop_Dundubhi/IPK_Prop_Dundubhi_demo.mp4,mechanical rig and demo
+studio/assets/india_pack/props_vehicles/glb/IPK_Prop_RathaWheel_Broken.glb,IPK_Prop_RathaWheel_Broken,movable-prop,props_carts,/mnt/project-files/body-anim/props_carts/IPK_Prop_RathaWheel_Broken/IPK_Prop_RathaWheel_Broken_demo.mp4,mechanical rig and demo
+studio/assets/india_pack/props_vehicles/glb/IPK_Prop_RathaWheel_Spare.glb,IPK_Prop_RathaWheel_Spare,movable-prop,props_carts,/mnt/project-files/body-anim/props_carts/IPK_Prop_RathaWheel_Spare/IPK_Prop_RathaWheel_Spare_demo.mp4,mechanical rig and demo
+studio/assets/india_pack/props_vehicles/glb/IPK_Prop_TackRack_Harness.glb,IPK_Prop_TackRack_Harness,movable-prop,props_carts,/mnt/project-files/body-anim/props_carts/IPK_Prop_TackRack_Harness/IPK_Prop_TackRack_Harness_demo.mp4,mechanical rig and demo
+studio/assets/india_pack/props_vehicles/glb/IPK_Prop_TempleCartWheel.glb,IPK_Prop_TempleCartWheel,movable-prop,props_carts,/mnt/project-files/body-anim/props_carts/IPK_Prop_TempleCartWheel/IPK_Prop_TempleCartWheel_demo.mp4,mechanical rig and demo
+studio/assets/india_pack/props_vehicles/glb/IPK_Reg_Chamara.glb,IPK_Reg_Chamara,movable-prop,props_regalia,/mnt/project-files/body-anim/props_regalia/IPK_Reg_Chamara/IPK_Reg_Chamara_demo.mp4,mechanical rig and demo
+studio/assets/india_pack/props_vehicles/glb/IPK_Reg_Chhatra_Attendant.glb,IPK_Reg_Chhatra_Attendant,movable-prop,props_regalia,/mnt/project-files/body-anim/props_regalia/IPK_Reg_Chhatra_Attendant/IPK_Reg_Chhatra_Attendant_demo.mp4,mechanical rig and demo
+studio/assets/india_pack/props_vehicles/glb/IPK_Reg_Chhatra_Royal.glb,IPK_Reg_Chhatra_Royal,movable-prop,props_regalia,/mnt/project-files/body-anim/props_regalia/IPK_Reg_Chhatra_Royal/IPK_Reg_Chhatra_Royal_demo.mp4,mechanical rig and demo
+studio/assets/india_pack/props_vehicles/glb/IPK_Reg_Chhatra_Tiered.glb,IPK_Reg_Chhatra_Tiered,movable-prop,props_regalia,/mnt/project-files/body-anim/props_regalia/IPK_Reg_Chhatra_Tiered/IPK_Reg_Chhatra_Tiered_demo.mp4,mechanical rig and demo
+studio/assets/india_pack/props_vehicles/glb/IPK_Reg_Dhvaja_Arjuna.glb,IPK_Reg_Dhvaja_Arjuna,movable-prop,props_banners,/mnt/project-files/body-anim/props_banners/IPK_Reg_Dhvaja_Arjuna/IPK_Reg_Dhvaja_Arjuna_demo.mp4,mechanical rig and demo
+studio/assets/india_pack/props_vehicles/glb/IPK_Reg_Dhvaja_Bhishma.glb,IPK_Reg_Dhvaja_Bhishma,movable-prop,props_banners,/mnt/project-files/body-anim/props_banners/IPK_Reg_Dhvaja_Bhishma/IPK_Reg_Dhvaja_Bhishma_demo.mp4,mechanical rig and demo
+studio/assets/india_pack/props_vehicles/glb/IPK_Reg_Dhvaja_Drona.glb,IPK_Reg_Dhvaja_Drona,movable-prop,props_banners,/mnt/project-files/body-anim/props_banners/IPK_Reg_Dhvaja_Drona/IPK_Reg_Dhvaja_Drona_demo.mp4,mechanical rig and demo
+studio/assets/india_pack/props_vehicles/glb/IPK_Reg_Dhvaja_Duryodhana.glb,IPK_Reg_Dhvaja_Duryodhana,movable-prop,props_banners,/mnt/project-files/body-anim/props_banners/IPK_Reg_Dhvaja_Duryodhana/IPK_Reg_Dhvaja_Duryodhana_demo.mp4,mechanical rig and demo
+studio/assets/india_pack/props_vehicles/glb/IPK_Reg_Dhvaja_Karna.glb,IPK_Reg_Dhvaja_Karna,movable-prop,props_banners,/mnt/project-files/body-anim/props_banners/IPK_Reg_Dhvaja_Karna/IPK_Reg_Dhvaja_Karna_demo.mp4,mechanical rig and demo
+studio/assets/india_pack/props_vehicles/glb/IPK_Reg_Dhvaja_Yudhishthira.glb,IPK_Reg_Dhvaja_Yudhishthira,movable-prop,props_banners,/mnt/project-files/body-anim/props_banners/IPK_Reg_Dhvaja_Yudhishthira/IPK_Reg_Dhvaja_Yudhishthira_demo.mp4,mechanical rig and demo
+studio/assets/india_pack/props_vehicles/glb/IPK_Tgt_ArcheryButt.glb,IPK_Tgt_ArcheryButt,movable-prop,props_regalia,/mnt/project-files/body-anim/props_regalia/IPK_Tgt_ArcheryButt/IPK_Tgt_ArcheryButt_demo.mp4,mechanical rig and demo
+studio/assets/india_pack/props_vehicles/glb/IPK_Tgt_Bird_Branch.glb,IPK_Tgt_Bird_Branch,movable-prop,props_regalia,/mnt/project-files/body-anim/props_regalia/IPK_Tgt_Bird_Branch/IPK_Tgt_Bird_Branch_demo.mp4,mechanical rig and demo
+studio/assets/india_pack/props_vehicles/glb/IPK_Tgt_Swayamvara_Fish.glb,IPK_Tgt_Swayamvara_Fish,movable-prop,props_regalia,/mnt/project-files/body-anim/props_regalia/IPK_Tgt_Swayamvara_Fish/IPK_Tgt_Swayamvara_Fish_demo.mp4,mechanical rig and demo
+studio/assets/india_pack/props_vehicles/glb/IPK_Veh_Doli_Bridal.glb,IPK_Veh_Doli_Bridal,movable-prop,props_carried,/mnt/project-files/body-anim/props_carried/IPK_Veh_Doli_Bridal/IPK_Veh_Doli_Bridal_demo.mp4,mechanical rig and demo
+studio/assets/india_pack/props_vehicles/glb/IPK_Veh_Howdah_Royal.glb,IPK_Veh_Howdah_Royal,movable-prop,props_carried,/mnt/project-files/body-anim/props_carried/IPK_Veh_Howdah_Royal/IPK_Veh_Howdah_Royal_demo.mp4,mechanical rig and demo
+studio/assets/india_pack/props_vehicles/glb/IPK_Veh_Howdah_Silver.glb,IPK_Veh_Howdah_Silver,movable-prop,props_carried,/mnt/project-files/body-anim/props_carried/IPK_Veh_Howdah_Silver/IPK_Veh_Howdah_Silver_demo.mp4,mechanical rig and demo
+studio/assets/india_pack/props_vehicles/glb/IPK_Veh_Howdah_War.glb,IPK_Veh_Howdah_War,movable-prop,props_carried,/mnt/project-files/body-anim/props_carried/IPK_Veh_Howdah_War/IPK_Veh_Howdah_War_demo.mp4,mechanical rig and demo
+studio/assets/india_pack/props_vehicles/glb/IPK_Veh_Palki_Royal.glb,IPK_Veh_Palki_Royal,movable-prop,props_carried,/mnt/project-files/body-anim/props_carried/IPK_Veh_Palki_Royal/IPK_Veh_Palki_Royal_demo.mp4,mechanical rig and demo
+studio/assets/india_pack/props_vehicles/glb/IPK_Veh_Palki_Travel.glb,IPK_Veh_Palki_Travel,movable-prop,props_carried,/mnt/project-files/body-anim/props_carried/IPK_Veh_Palki_Travel/IPK_Veh_Palki_Travel_demo.mp4,mechanical rig and demo
+studio/assets/india_pack/props_vehicles/glb/IPK_Veh_Ratha_Arjuna.glb,IPK_Veh_Ratha_Arjuna,movable-prop,props_rathas,/mnt/project-files/body-anim/props_rathas/IPK_Veh_Ratha_Arjuna/IPK_Veh_Ratha_Arjuna_demo.mp4,mechanical rig and demo
+studio/assets/india_pack/props_vehicles/glb/IPK_Veh_Ratha_Bhishma.glb,IPK_Veh_Ratha_Bhishma,movable-prop,props_rathas,/mnt/project-files/body-anim/props_rathas/IPK_Veh_Ratha_Bhishma/IPK_Veh_Ratha_Bhishma_demo.mp4,mechanical rig and demo
+studio/assets/india_pack/props_vehicles/glb/IPK_Veh_Ratha_Karna.glb,IPK_Veh_Ratha_Karna,movable-prop,props_rathas,/mnt/project-files/body-anim/props_rathas/IPK_Veh_Ratha_Karna/IPK_Veh_Ratha_Karna_demo.mp4,mechanical rig and demo
+studio/assets/india_pack/props_vehicles/glb/IPK_Veh_Ratha_Plain.glb,IPK_Veh_Ratha_Plain,movable-prop,props_rathas,/mnt/project-files/body-anim/props_rathas/IPK_Veh_Ratha_Plain/IPK_Veh_Ratha_Plain_demo.mp4,mechanical rig and demo
+studio/assets/india_pack/props_vehicles/glb/IPK_Veh_Ratha_Processional.glb,IPK_Veh_Ratha_Processional,movable-prop,props_rathas,/mnt/project-files/body-anim/props_rathas/IPK_Veh_Ratha_Processional/IPK_Veh_Ratha_Processional_demo.mp4,mechanical rig and demo
+studio/assets/india_pack/props_vehicles/glb/IPK_Veh_Ratha_Royal.glb,IPK_Veh_Ratha_Royal,movable-prop,props_rathas,/mnt/project-files/body-anim/props_rathas/IPK_Veh_Ratha_Royal/IPK_Veh_Ratha_Royal_demo.mp4,mechanical rig and demo
+studio/assets/india_pack/props_vehicles/glb/IPK_Veh_Ratha_Uttara.glb,IPK_Veh_Ratha_Uttara,movable-prop,props_rathas,/mnt/project-files/body-anim/props_rathas/IPK_Veh_Ratha_Uttara/IPK_Veh_Ratha_Uttara_demo.mp4,mechanical rig and demo
+studio/assets/india_pack/props_vehicles/glb/IPK_Veh_Shakata_Hooded.glb,IPK_Veh_Shakata_Hooded,movable-prop,props_carts,/mnt/project-files/body-anim/props_carts/IPK_Veh_Shakata_Hooded/IPK_Veh_Shakata_Hooded_demo.mp4,mechanical rig and demo
+studio/assets/india_pack/props_vehicles/glb/IPK_Veh_Shakata_Open.glb,IPK_Veh_Shakata_Open,movable-prop,props_carts,/mnt/project-files/body-anim/props_carts/IPK_Veh_Shakata_Open/IPK_Veh_Shakata_Open_demo.mp4,mechanical rig and demo
+studio/assets/india_pack/props_vehicles/glb/IPK_Veh_Yuga_Plain2.glb,IPK_Veh_Yuga_Plain2,movable-prop,props_carts,/mnt/project-files/body-anim/props_carts/IPK_Veh_Yuga_Plain2/IPK_Veh_Yuga_Plain2_demo.mp4,mechanical rig and demo
+studio/assets/india_pack/props_vehicles/glb/IPK_Veh_Yuga_Royal4.glb,IPK_Veh_Yuga_Royal4,movable-prop,props_carts,/mnt/project-files/body-anim/props_carts/IPK_Veh_Yuga_Royal4/IPK_Veh_Yuga_Royal4_demo.mp4,mechanical rig and demo
+studio/assets/india_pack/props_vessels_ritual/glb/IPK_Dice_Pasa_Set3.glb,IPK_Dice_Pasa_Set3,movable-prop,props_ritual,/mnt/project-files/body-anim/props_ritual/IPK_Dice_Pasa_Set3/IPK_Dice_Pasa_Set3_demo.mp4,mechanical rig and demo
+studio/assets/india_pack/props_vessels_ritual/glb/IPK_Dice_Pasa_Shakuni.glb,IPK_Dice_Pasa_Shakuni,movable-prop,props_ritual,/mnt/project-files/body-anim/props_ritual/IPK_Dice_Pasa_Shakuni/IPK_Dice_Pasa_Shakuni_demo.mp4,mechanical rig and demo
+studio/assets/india_pack/props_vessels_ritual/glb/IPK_Dice_Pasa_Single.glb,IPK_Dice_Pasa_Single,movable-prop,props_ritual,/mnt/project-files/body-anim/props_ritual/IPK_Dice_Pasa_Single/IPK_Dice_Pasa_Single_demo.mp4,mechanical rig and demo
+studio/assets/india_pack/props_vessels_ritual/glb/IPK_Hh_ButterChurn.glb,IPK_Hh_ButterChurn,movable-prop,props_ritual,/mnt/project-files/body-anim/props_ritual/IPK_Hh_ButterChurn/IPK_Hh_ButterChurn_demo.mp4,mechanical rig and demo
+studio/assets/india_pack/props_vessels_ritual/glb/IPK_Hh_Chheenka_ButterPot.glb,IPK_Hh_Chheenka_ButterPot,movable-prop,props_ritual,/mnt/project-files/body-anim/props_ritual/IPK_Hh_Chheenka_ButterPot/IPK_Hh_Chheenka_ButterPot_demo.mp4,mechanical rig and demo
+studio/assets/india_pack/props_vessels_ritual/glb/IPK_Hh_Ulukhal_Musal.glb,IPK_Hh_Ulukhal_Musal,movable-prop,props_ritual,/mnt/project-files/body-anim/props_ritual/IPK_Hh_Ulukhal_Musal/IPK_Hh_Ulukhal_Musal_demo.mp4,mechanical rig and demo
+studio/assets/india_pack/props_vessels_ritual/glb/IPK_Hh_Winnow_Soop.glb,IPK_Hh_Winnow_Soop,movable-prop,props_ritual,/mnt/project-files/body-anim/props_ritual/IPK_Hh_Winnow_Soop/IPK_Hh_Winnow_Soop_demo.mp4,mechanical rig and demo
+studio/assets/india_pack/props_vessels_ritual/glb/IPK_Hh_Winnow_Soop_Rice.glb,IPK_Hh_Winnow_Soop_Rice,movable-prop,props_ritual,/mnt/project-files/body-anim/props_ritual/IPK_Hh_Winnow_Soop_Rice/IPK_Hh_Winnow_Soop_Rice_demo.mp4,mechanical rig and demo
+studio/assets/india_pack/props_vessels_ritual/glb/IPK_Rit_AartiThali.glb,IPK_Rit_AartiThali,movable-prop,props_ritual,/mnt/project-files/body-anim/props_ritual/IPK_Rit_AartiThali/IPK_Rit_AartiThali_demo.mp4,mechanical rig and demo
+studio/assets/india_pack/props_vessels_ritual/glb/IPK_Rit_Bansuri_Tassel.glb,IPK_Rit_Bansuri_Tassel,movable-prop,props_ritual,/mnt/project-files/body-anim/props_ritual/IPK_Rit_Bansuri_Tassel/IPK_Rit_Bansuri_Tassel_demo.mp4,mechanical rig and demo
+studio/assets/india_pack/props_vessels_ritual/glb/IPK_Rit_Garland_Hanging.glb,IPK_Rit_Garland_Hanging,movable-prop,props_ritual,/mnt/project-files/body-anim/props_ritual/IPK_Rit_Garland_Hanging/IPK_Rit_Garland_Hanging_demo.mp4,mechanical rig and demo
+studio/assets/india_pack/props_vessels_ritual/glb/IPK_Rit_Ghanta_Hand.glb,IPK_Rit_Ghanta_Hand,movable-prop,props_ritual,/mnt/project-files/body-anim/props_ritual/IPK_Rit_Ghanta_Hand/IPK_Rit_Ghanta_Hand_demo.mp4,mechanical rig and demo
+studio/assets/india_pack/props_vessels_ritual/glb/IPK_Rit_Ghanta_Temple.glb,IPK_Rit_Ghanta_Temple,movable-prop,props_ritual,/mnt/project-files/body-anim/props_ritual/IPK_Rit_Ghanta_Temple/IPK_Rit_Ghanta_Temple_demo.mp4,mechanical rig and demo
+studio/assets/india_pack/props_vessels_ritual/glb/IPK_Rit_HangingLamp.glb,IPK_Rit_HangingLamp,movable-prop,props_ritual,/mnt/project-files/body-anim/props_ritual/IPK_Rit_HangingLamp/IPK_Rit_HangingLamp_demo.mp4,mechanical rig and demo
+studio/assets/india_pack/props_vessels_ritual/glb/IPK_Rit_PeacockFeather.glb,IPK_Rit_PeacockFeather,movable-prop,props_ritual,/mnt/project-files/body-anim/props_ritual/IPK_Rit_PeacockFeather/IPK_Rit_PeacockFeather_demo.mp4,mechanical rig and demo
+studio/assets/india_pack/props_weapons/glb/IPK_Shankha_Anantavijaya.glb,IPK_Shankha_Anantavijaya,movable-prop,props_divine,/mnt/project-files/body-anim/props_divine/IPK_Shankha_Anantavijaya/IPK_Shankha_Anantavijaya_demo.mp4,mechanical rig and demo
+studio/assets/india_pack/props_weapons/glb/IPK_Shankha_Dakshinavarti.glb,IPK_Shankha_Dakshinavarti,movable-prop,props_divine,/mnt/project-files/body-anim/props_divine/IPK_Shankha_Dakshinavarti/IPK_Shankha_Dakshinavarti_demo.mp4,mechanical rig and demo
+studio/assets/india_pack/props_weapons/glb/IPK_Shankha_Devadatta.glb,IPK_Shankha_Devadatta,movable-prop,props_divine,/mnt/project-files/body-anim/props_divine/IPK_Shankha_Devadatta/IPK_Shankha_Devadatta_demo.mp4,mechanical rig and demo
+studio/assets/india_pack/props_weapons/glb/IPK_Shankha_Manipushpaka.glb,IPK_Shankha_Manipushpaka,movable-prop,props_divine,/mnt/project-files/body-anim/props_divine/IPK_Shankha_Manipushpaka/IPK_Shankha_Manipushpaka_demo.mp4,mechanical rig and demo
+studio/assets/india_pack/props_weapons/glb/IPK_Shankha_Panchajanya.glb,IPK_Shankha_Panchajanya,movable-prop,props_divine,/mnt/project-files/body-anim/props_divine/IPK_Shankha_Panchajanya/IPK_Shankha_Panchajanya_demo.mp4,mechanical rig and demo
+studio/assets/india_pack/props_weapons/glb/IPK_Shankha_Paundra.glb,IPK_Shankha_Paundra,movable-prop,props_divine,/mnt/project-files/body-anim/props_divine/IPK_Shankha_Paundra/IPK_Shankha_Paundra_demo.mp4,mechanical rig and demo
+studio/assets/india_pack/props_weapons/glb/IPK_Shankha_Sughosha.glb,IPK_Shankha_Sughosha,movable-prop,props_divine,/mnt/project-files/body-anim/props_divine/IPK_Shankha_Sughosha/IPK_Shankha_Sughosha_demo.mp4,mechanical rig and demo
+studio/assets/india_pack/props_weapons/glb/IPK_Shankha_Temple.glb,IPK_Shankha_Temple,movable-prop,props_divine,/mnt/project-files/body-anim/props_divine/IPK_Shankha_Temple/IPK_Shankha_Temple_demo.mp4,mechanical rig and demo
+studio/assets/india_pack/props_weapons/glb/IPK_Wpn_Ankusha_Mahout.glb,IPK_Wpn_Ankusha_Mahout,movable-prop,props_heavy,/mnt/project-files/body-anim/props_heavy/IPK_Wpn_Ankusha_Mahout/IPK_Wpn_Ankusha_Mahout_demo.mp4,mechanical rig and demo
+studio/assets/india_pack/props_weapons/glb/IPK_Wpn_Ankusha_Royal.glb,IPK_Wpn_Ankusha_Royal,movable-prop,props_heavy,/mnt/project-files/body-anim/props_heavy/IPK_Wpn_Ankusha_Royal/IPK_Wpn_Ankusha_Royal_demo.mp4,mechanical rig and demo
+studio/assets/india_pack/props_weapons/glb/IPK_Wpn_Arrow_Anjalika.glb,IPK_Wpn_Arrow_Anjalika,movable-prop,props_bows,/mnt/project-files/body-anim/props_bows/IPK_Wpn_Arrow_Anjalika/IPK_Wpn_Arrow_Anjalika_demo.mp4,mechanical rig and demo
+studio/assets/india_pack/props_weapons/glb/IPK_Wpn_Arrow_Ardhachandra.glb,IPK_Wpn_Arrow_Ardhachandra,movable-prop,props_bows,/mnt/project-files/body-anim/props_bows/IPK_Wpn_Arrow_Ardhachandra/IPK_Wpn_Arrow_Ardhachandra_demo.mp4,mechanical rig and demo
+studio/assets/india_pack/props_weapons/glb/IPK_Wpn_Arrow_Barbed.glb,IPK_Wpn_Arrow_Barbed,movable-prop,props_bows,/mnt/project-files/body-anim/props_bows/IPK_Wpn_Arrow_Barbed/IPK_Wpn_Arrow_Barbed_demo.mp4,mechanical rig and demo
+studio/assets/india_pack/props_weapons/glb/IPK_Wpn_Arrow_Gold.glb,IPK_Wpn_Arrow_Gold,movable-prop,props_bows,/mnt/project-files/body-anim/props_bows/IPK_Wpn_Arrow_Gold/IPK_Wpn_Arrow_Gold_demo.mp4,mechanical rig and demo
+studio/assets/india_pack/props_weapons/glb/IPK_Wpn_Arrow_Nagastra.glb,IPK_Wpn_Arrow_Nagastra,movable-prop,props_bows,/mnt/project-files/body-anim/props_bows/IPK_Wpn_Arrow_Nagastra/IPK_Wpn_Arrow_Nagastra_demo.mp4,mechanical rig and demo
+studio/assets/india_pack/props_weapons/glb/IPK_Wpn_Arrow_Needle.glb,IPK_Wpn_Arrow_Needle,movable-prop,props_bows,/mnt/project-files/body-anim/props_bows/IPK_Wpn_Arrow_Needle/IPK_Wpn_Arrow_Needle_demo.mp4,mechanical rig and demo
+studio/assets/india_pack/props_weapons/glb/IPK_Wpn_Bow_Bamboo.glb,IPK_Wpn_Bow_Bamboo,movable-prop,props_bows,/mnt/project-files/body-anim/props_bows/IPK_Wpn_Bow_Bamboo/IPK_Wpn_Bow_Bamboo_demo.mp4,mechanical rig and demo
+studio/assets/india_pack/props_weapons/glb/IPK_Wpn_Bow_Composite.glb,IPK_Wpn_Bow_Composite,movable-prop,props_bows,/mnt/project-files/body-anim/props_bows/IPK_Wpn_Bow_Composite/IPK_Wpn_Bow_Composite_demo.mp4,mechanical rig and demo
+studio/assets/india_pack/props_weapons/glb/IPK_Wpn_Bow_Gandiva.glb,IPK_Wpn_Bow_Gandiva,movable-prop,props_bows,/mnt/project-files/body-anim/props_bows/IPK_Wpn_Bow_Gandiva/IPK_Wpn_Bow_Gandiva_demo.mp4,mechanical rig and demo
+studio/assets/india_pack/props_weapons/glb/IPK_Wpn_Chakra_Battle.glb,IPK_Wpn_Chakra_Battle,movable-prop,props_divine,/mnt/project-files/body-anim/props_divine/IPK_Wpn_Chakra_Battle/IPK_Wpn_Chakra_Battle_demo.mp4,mechanical rig and demo
+studio/assets/india_pack/props_weapons/glb/IPK_Wpn_Chakra_Sudarshana.glb,IPK_Wpn_Chakra_Sudarshana,movable-prop,props_divine,/mnt/project-files/body-anim/props_divine/IPK_Wpn_Chakra_Sudarshana/IPK_Wpn_Chakra_Sudarshana_demo.mp4,mechanical rig and demo
+studio/assets/india_pack/props_weapons/glb/IPK_Wpn_Chakram_Ring.glb,IPK_Wpn_Chakram_Ring,movable-prop,props_divine,/mnt/project-files/body-anim/props_divine/IPK_Wpn_Chakram_Ring/IPK_Wpn_Chakram_Ring_demo.mp4,mechanical rig and demo
+studio/assets/india_pack/props_weapons/glb/IPK_Wpn_Dhal_Bronze.glb,IPK_Wpn_Dhal_Bronze,movable-prop,props_blades,/mnt/project-files/body-anim/props_blades/IPK_Wpn_Dhal_Bronze/IPK_Wpn_Dhal_Bronze_demo.mp4,mechanical rig and demo
+studio/assets/india_pack/props_weapons/glb/IPK_Wpn_Dhal_Cane.glb,IPK_Wpn_Dhal_Cane,movable-prop,props_blades,/mnt/project-files/body-anim/props_blades/IPK_Wpn_Dhal_Cane/IPK_Wpn_Dhal_Cane_demo.mp4,mechanical rig and demo
+studio/assets/india_pack/props_weapons/glb/IPK_Wpn_Dhal_Hide.glb,IPK_Wpn_Dhal_Hide,movable-prop,props_blades,/mnt/project-files/body-anim/props_blades/IPK_Wpn_Dhal_Hide/IPK_Wpn_Dhal_Hide_demo.mp4,mechanical rig and demo
+studio/assets/india_pack/props_weapons/glb/IPK_Wpn_Dhal_Royal.glb,IPK_Wpn_Dhal_Royal,movable-prop,props_blades,/mnt/project-files/body-anim/props_blades/IPK_Wpn_Dhal_Royal/IPK_Wpn_Dhal_Royal_demo.mp4,mechanical rig and demo
+studio/assets/india_pack/props_weapons/glb/IPK_Wpn_Gada_Bhima.glb,IPK_Wpn_Gada_Bhima,movable-prop,props_heavy,/mnt/project-files/body-anim/props_heavy/IPK_Wpn_Gada_Bhima/IPK_Wpn_Gada_Bhima_demo.mp4,mechanical rig and demo
+studio/assets/india_pack/props_weapons/glb/IPK_Wpn_Gada_Bronze.glb,IPK_Wpn_Gada_Bronze,movable-prop,props_heavy,/mnt/project-files/body-anim/props_heavy/IPK_Wpn_Gada_Bronze/IPK_Wpn_Gada_Bronze_demo.mp4,mechanical rig and demo
+studio/assets/india_pack/props_weapons/glb/IPK_Wpn_Gada_Duryodhana.glb,IPK_Wpn_Gada_Duryodhana,movable-prop,props_heavy,/mnt/project-files/body-anim/props_heavy/IPK_Wpn_Gada_Duryodhana/IPK_Wpn_Gada_Duryodhana_demo.mp4,mechanical rig and demo
+studio/assets/india_pack/props_weapons/glb/IPK_Wpn_Gada_Kaumodaki.glb,IPK_Wpn_Gada_Kaumodaki,movable-prop,props_heavy,/mnt/project-files/body-anim/props_heavy/IPK_Wpn_Gada_Kaumodaki/IPK_Wpn_Gada_Kaumodaki_demo.mp4,mechanical rig and demo
+studio/assets/india_pack/props_weapons/glb/IPK_Wpn_Gada_Training.glb,IPK_Wpn_Gada_Training,movable-prop,props_heavy,/mnt/project-files/body-anim/props_heavy/IPK_Wpn_Gada_Training/IPK_Wpn_Gada_Training_demo.mp4,mechanical rig and demo
+studio/assets/india_pack/props_weapons/glb/IPK_Wpn_Hala_Balarama.glb,IPK_Wpn_Hala_Balarama,movable-prop,props_heavy,/mnt/project-files/body-anim/props_heavy/IPK_Wpn_Hala_Balarama/IPK_Wpn_Hala_Balarama_demo.mp4,mechanical rig and demo
+studio/assets/india_pack/props_weapons/glb/IPK_Wpn_Khadga_Broad.glb,IPK_Wpn_Khadga_Broad,movable-prop,props_blades,/mnt/project-files/body-anim/props_blades/IPK_Wpn_Khadga_Broad/IPK_Wpn_Khadga_Broad_demo.mp4,mechanical rig and demo
+studio/assets/india_pack/props_weapons/glb/IPK_Wpn_Khadga_Curved.glb,IPK_Wpn_Khadga_Curved,movable-prop,props_blades,/mnt/project-files/body-anim/props_blades/IPK_Wpn_Khadga_Curved/IPK_Wpn_Khadga_Curved_demo.mp4,mechanical rig and demo
+studio/assets/india_pack/props_weapons/glb/IPK_Wpn_Khadga_Nandaka.glb,IPK_Wpn_Khadga_Nandaka,movable-prop,props_blades,/mnt/project-files/body-anim/props_blades/IPK_Wpn_Khadga_Nandaka/IPK_Wpn_Khadga_Nandaka_demo.mp4,mechanical rig and demo
+studio/assets/india_pack/props_weapons/glb/IPK_Wpn_Khadga_Royal.glb,IPK_Wpn_Khadga_Royal,movable-prop,props_blades,/mnt/project-files/body-anim/props_blades/IPK_Wpn_Khadga_Royal/IPK_Wpn_Khadga_Royal_demo.mp4,mechanical rig and demo
+studio/assets/india_pack/props_weapons/glb/IPK_Wpn_Khadga_Straight.glb,IPK_Wpn_Khadga_Straight,movable-prop,props_blades,/mnt/project-files/body-anim/props_blades/IPK_Wpn_Khadga_Straight/IPK_Wpn_Khadga_Straight_demo.mp4,mechanical rig and demo
+studio/assets/india_pack/props_weapons/glb/IPK_Wpn_Parashu_Parashurama.glb,IPK_Wpn_Parashu_Parashurama,movable-prop,props_heavy,/mnt/project-files/body-anim/props_heavy/IPK_Wpn_Parashu_Parashurama/IPK_Wpn_Parashu_Parashurama_demo.mp4,mechanical rig and demo
+studio/assets/india_pack/props_weapons/glb/IPK_Wpn_Parashu_Soldier.glb,IPK_Wpn_Parashu_Soldier,movable-prop,props_heavy,/mnt/project-files/body-anim/props_heavy/IPK_Wpn_Parashu_Soldier/IPK_Wpn_Parashu_Soldier_demo.mp4,mechanical rig and demo
+studio/assets/india_pack/props_weapons/glb/IPK_Wpn_Pasha_Divine.glb,IPK_Wpn_Pasha_Divine,movable-prop,props_divine,/mnt/project-files/body-anim/props_divine/IPK_Wpn_Pasha_Divine/IPK_Wpn_Pasha_Divine_demo.mp4,mechanical rig and demo
+studio/assets/india_pack/props_weapons/glb/IPK_Wpn_Pasha_Rope.glb,IPK_Wpn_Pasha_Rope,movable-prop,props_divine,/mnt/project-files/body-anim/props_divine/IPK_Wpn_Pasha_Rope/IPK_Wpn_Pasha_Rope_demo.mp4,mechanical rig and demo
+studio/assets/india_pack/props_weapons/glb/IPK_Wpn_Spear_Kunta.glb,IPK_Wpn_Spear_Kunta,movable-prop,props_blades,/mnt/project-files/body-anim/props_blades/IPK_Wpn_Spear_Kunta/IPK_Wpn_Spear_Kunta_demo.mp4,mechanical rig and demo
+studio/assets/india_pack/props_weapons/glb/IPK_Wpn_Spear_Shakti.glb,IPK_Wpn_Spear_Shakti,movable-prop,props_blades,/mnt/project-files/body-anim/props_blades/IPK_Wpn_Spear_Shakti/IPK_Wpn_Spear_Shakti_demo.mp4,mechanical rig and demo
+studio/assets/india_pack/props_weapons/glb/IPK_Wpn_Spear_Tomara.glb,IPK_Wpn_Spear_Tomara,movable-prop,props_blades,/mnt/project-files/body-anim/props_blades/IPK_Wpn_Spear_Tomara/IPK_Wpn_Spear_Tomara_demo.mp4,mechanical rig and demo
+studio/assets/india_pack/props_weapons/glb/IPK_Wpn_Spear_Vasavi.glb,IPK_Wpn_Spear_Vasavi,movable-prop,props_blades,/mnt/project-files/body-anim/props_blades/IPK_Wpn_Spear_Vasavi/IPK_Wpn_Spear_Vasavi_demo.mp4,mechanical rig and demo
+studio/assets/india_pack/props_weapons/glb/IPK_Wpn_Trishul_Battle.glb,IPK_Wpn_Trishul_Battle,movable-prop,props_heavy,/mnt/project-files/body-anim/props_heavy/IPK_Wpn_Trishul_Battle/IPK_Wpn_Trishul_Battle_demo.mp4,mechanical rig and demo
+studio/assets/india_pack/props_weapons/glb/IPK_Wpn_Trishul_Shiva.glb,IPK_Wpn_Trishul_Shiva,movable-prop,props_heavy,/mnt/project-files/body-anim/props_heavy/IPK_Wpn_Trishul_Shiva/IPK_Wpn_Trishul_Shiva_demo.mp4,mechanical rig and demo
+studio/assets/india_pack/props_weapons/glb/IPK_Wpn_Vajra_Bronze.glb,IPK_Wpn_Vajra_Bronze,movable-prop,props_heavy,/mnt/project-files/body-anim/props_heavy/IPK_Wpn_Vajra_Bronze/IPK_Wpn_Vajra_Bronze_demo.mp4,mechanical rig and demo
+studio/assets/india_pack/props_weapons/glb/IPK_Wpn_Vajra_Indra.glb,IPK_Wpn_Vajra_Indra,movable-prop,props_heavy,/mnt/project-files/body-anim/props_heavy/IPK_Wpn_Vajra_Indra/IPK_Wpn_Vajra_Indra_demo.mp4,mechanical rig and demo
+world/unbuilt_worlds/hastinapur/kit/SM_HST_banner_pole_0.glb,SM_HST_banner_pole_0,movable-prop,arch,/mnt/project-files/body-anim/arch/SM_HST_banner_pole_0/SM_HST_banner_pole_0_demo.mp4,mechanical rig and demo
+world/unbuilt_worlds/hastinapur/kit/SM_HST_banner_pole_1.glb,SM_HST_banner_pole_1,movable-prop,arch,/mnt/project-files/body-anim/arch/SM_HST_banner_pole_1/SM_HST_banner_pole_1_demo.mp4,mechanical rig and demo
+preproduction/art/krishna/krishna_head_trellis2_1536.glb,krishna_head_trellis2_1536,source-mesh,,,raw generated mesh used to build a hero; animate the rigged hero instead
+preproduction/krishna-rebuild-kit/meshes/krishna_front_trellis2_1536.glb,krishna_front_trellis2_1536,source-mesh,,,raw generated mesh used to build a hero; animate the rigged hero instead
+preproduction/krishna-rebuild-kit/meshes/krishna_head_trellis2_1536.glb,krishna_head_trellis2_1536,source-mesh,,,raw generated mesh used to build a hero; animate the rigged hero instead
+studio/assets/hastinapur/hst_white_horse.glb,hst_white_horse,source-mesh,,,unrigged copy of the horse; the _rig.blend was animated
+studio/cast/arjuna/model/trellis_out/arjuna_web_front_1536.glb,arjuna_web_front_1536,source-mesh,,,raw generated mesh used to build a hero; animate the rigged hero instead
+studio/cast/arjuna/model/trellis_out/arjuna_web_head_1536.glb,arjuna_web_head_1536,source-mesh,,,raw generated mesh used to build a hero; animate the rigged hero instead
+studio/cast/karna/model/trellis_out/karna_bow_1536.glb,karna_bow_1536,source-mesh,,,raw generated mesh used to build a hero; animate the rigged hero instead
+studio/cast/karna/model/trellis_out/karna_front_1536.glb,karna_front_1536,source-mesh,,,raw generated mesh used to build a hero; animate the rigged hero instead
+studio/cast/karna/model/trellis_out/karna_front_v3_1536_s2.glb,karna_front_v3_1536_s2,source-mesh,,,raw generated mesh used to build a hero; animate the rigged hero instead
+studio/cast/karna/model/trellis_out/karna_web_front_1536.glb,karna_web_front_1536,source-mesh,,,raw generated mesh used to build a hero; animate the rigged hero instead
+studio/cast/karna/model/trellis_out/karna_web_head_1024.glb,karna_web_head_1024,source-mesh,,,raw generated mesh used to build a hero; animate the rigged hero instead
+studio/cast/krishna/model/trellis_out/krishna_web_front_1536.glb,krishna_web_front_1536,source-mesh,,,raw generated mesh used to build a hero; animate the rigged hero instead
+studio/cast/krishna/model/trellis_out/krishna_web_head_1024.glb,krishna_web_head_1024,source-mesh,,,raw generated mesh used to build a hero; animate the rigged hero instead
+studio/assets/india_pack/architecture/glb/IPK_Arch_Asana_Low.glb,IPK_Arch_Asana_Low,static,,,architecture kit piece: static
+studio/assets/india_pack/architecture/glb/IPK_Arch_AshramHut_Rect.glb,IPK_Arch_AshramHut_Rect,static,,,architecture kit piece: static
+studio/assets/india_pack/architecture/glb/IPK_Arch_AshramHut_Round.glb,IPK_Arch_AshramHut_Round,static,,,architecture kit piece: static
+studio/assets/india_pack/architecture/glb/IPK_Arch_AshramHut_RoundSmall.glb,IPK_Arch_AshramHut_RoundSmall,static,,,architecture kit piece: static
+studio/assets/india_pack/architecture/glb/IPK_Arch_AshramPavilion_Open.glb,IPK_Arch_AshramPavilion_Open,static,,,architecture kit piece: static
+studio/assets/india_pack/architecture/glb/IPK_Arch_Bastion_Round_Sand.glb,IPK_Arch_Bastion_Round_Sand,static,,,architecture kit piece: static
+studio/assets/india_pack/architecture/glb/IPK_Arch_Beam_3m_Marble.glb,IPK_Arch_Beam_3m_Marble,static,,,architecture kit piece: static
+studio/assets/india_pack/architecture/glb/IPK_Arch_Beam_3m_Sand.glb,IPK_Arch_Beam_3m_Sand,static,,,architecture kit piece: static
+studio/assets/india_pack/architecture/glb/IPK_Arch_Bhadrasana_Teak.glb,IPK_Arch_Bhadrasana_Teak,static,,,architecture kit piece: static
+studio/assets/india_pack/architecture/glb/IPK_Arch_Ceiling_3m_Marble.glb,IPK_Arch_Ceiling_3m_Marble,static,,,architecture kit piece: static
+studio/assets/india_pack/architecture/glb/IPK_Arch_Ceiling_3m_Sand.glb,IPK_Arch_Ceiling_3m_Sand,static,,,architecture kit piece: static
+studio/assets/india_pack/architecture/glb/IPK_Arch_Chhatri_4_Sand.glb,IPK_Arch_Chhatri_4_Sand,static,,,architecture kit piece: static
+studio/assets/india_pack/architecture/glb/IPK_Arch_Chhatri_6_Marble.glb,IPK_Arch_Chhatri_6_Marble,static,,,architecture kit piece: static
+studio/assets/india_pack/architecture/glb/IPK_Arch_DeepaStambha_Sand.glb,IPK_Arch_DeepaStambha_Sand,static,,,architecture kit piece: static
+studio/assets/india_pack/architecture/glb/IPK_Arch_DoorFrame_Sand.glb,IPK_Arch_DoorFrame_Sand,static,,,architecture kit piece: static
+studio/assets/india_pack/architecture/glb/IPK_Arch_Fence_Bamboo.glb,IPK_Arch_Fence_Bamboo,static,,,architecture kit piece: static
+studio/assets/india_pack/architecture/glb/IPK_Arch_Fence_BambooGate.glb,IPK_Arch_Fence_BambooGate,static,,,architecture kit piece: static
+studio/assets/india_pack/architecture/glb/IPK_Arch_Floor_3m_Marble.glb,IPK_Arch_Floor_3m_Marble,static,,,architecture kit piece: static
+studio/assets/india_pack/architecture/glb/IPK_Arch_Floor_3m_Sand.glb,IPK_Arch_Floor_3m_Sand,static,,,architecture kit piece: static
+studio/assets/india_pack/architecture/glb/IPK_Arch_Gateway_Palace_Marble.glb,IPK_Arch_Gateway_Palace_Marble,static,,,architecture kit piece: static
+studio/assets/india_pack/architecture/glb/IPK_Arch_Gateway_Palace_Sand.glb,IPK_Arch_Gateway_Palace_Sand,static,,,architecture kit piece: static
+studio/assets/india_pack/architecture/glb/IPK_Arch_Ghat_Corner.glb,IPK_Arch_Ghat_Corner,static,,,architecture kit piece: static
+studio/assets/india_pack/architecture/glb/IPK_Arch_Ghat_EndCheek.glb,IPK_Arch_Ghat_EndCheek,static,,,architecture kit piece: static
+studio/assets/india_pack/architecture/glb/IPK_Arch_Ghat_InnerCorner.glb,IPK_Arch_Ghat_InnerCorner,static,,,architecture kit piece: static
+studio/assets/india_pack/architecture/glb/IPK_Arch_Ghat_Landing.glb,IPK_Arch_Ghat_Landing,static,,,architecture kit piece: static
+studio/assets/india_pack/architecture/glb/IPK_Arch_Ghat_Straight.glb,IPK_Arch_Ghat_Straight,static,,,architecture kit piece: static
+studio/assets/india_pack/architecture/glb/IPK_Arch_Jali_Geometric.glb,IPK_Arch_Jali_Geometric,static,,,architecture kit piece: static
+studio/assets/india_pack/architecture/glb/IPK_Arch_Jali_LotusGrid.glb,IPK_Arch_Jali_LotusGrid,static,,,architecture kit piece: static
+studio/assets/india_pack/architecture/glb/IPK_Arch_Jali_Rosette_Marble.glb,IPK_Arch_Jali_Rosette_Marble,static,,,architecture kit piece: static
+studio/assets/india_pack/architecture/glb/IPK_Arch_Jali_Star.glb,IPK_Arch_Jali_Star,static,,,architecture kit piece: static
+studio/assets/india_pack/architecture/glb/IPK_Arch_Jharokha_Marble.glb,IPK_Arch_Jharokha_Marble,static,,,architecture kit piece: static
+studio/assets/india_pack/architecture/glb/IPK_Arch_Jharokha_Sand.glb,IPK_Arch_Jharokha_Sand,static,,,architecture kit piece: static
+studio/assets/india_pack/architecture/glb/IPK_Arch_Kund_Corner.glb,IPK_Arch_Kund_Corner,static,,,architecture kit piece: static
+studio/assets/india_pack/architecture/glb/IPK_Arch_Kund_InnerCorner.glb,IPK_Arch_Kund_InnerCorner,static,,,architecture kit piece: static
+studio/assets/india_pack/architecture/glb/IPK_Arch_Kund_Straight.glb,IPK_Arch_Kund_Straight,static,,,architecture kit piece: static
+studio/assets/india_pack/architecture/glb/IPK_Arch_Mancha_Gallery_Marble.glb,IPK_Arch_Mancha_Gallery_Marble,static,,,architecture kit piece: static
+studio/assets/india_pack/architecture/glb/IPK_Arch_Mancha_Gallery_Sand.glb,IPK_Arch_Mancha_Gallery_Sand,static,,,architecture kit piece: static
+studio/assets/india_pack/architecture/glb/IPK_Arch_Mandapa16_Hastina_Marble.glb,IPK_Arch_Mandapa16_Hastina_Marble,static,,,architecture kit piece: static
+studio/assets/india_pack/architecture/glb/IPK_Arch_Mandapa16_Panchala_Sand.glb,IPK_Arch_Mandapa16_Panchala_Sand,static,,,architecture kit piece: static
+studio/assets/india_pack/architecture/glb/IPK_Arch_MandapaRoof_Module_Sand.glb,IPK_Arch_MandapaRoof_Module_Sand,static,,,architecture kit piece: static
+studio/assets/india_pack/architecture/glb/IPK_Arch_PalaceBay_Arcade_Marble.glb,IPK_Arch_PalaceBay_Arcade_Marble,static,,,architecture kit piece: static
+studio/assets/india_pack/architecture/glb/IPK_Arch_PalaceBay_Arcade_Sand.glb,IPK_Arch_PalaceBay_Arcade_Sand,static,,,architecture kit piece: static
+studio/assets/india_pack/architecture/glb/IPK_Arch_PalaceBay_Window_Marble.glb,IPK_Arch_PalaceBay_Window_Marble,static,,,architecture kit piece: static
+studio/assets/india_pack/architecture/glb/IPK_Arch_PalaceBay_Window_Sand.glb,IPK_Arch_PalaceBay_Window_Sand,static,,,architecture kit piece: static
+studio/assets/india_pack/architecture/glb/IPK_Arch_PalaceCorner_Tower_Marble.glb,IPK_Arch_PalaceCorner_Tower_Marble,static,,,architecture kit piece: static
+studio/assets/india_pack/architecture/glb/IPK_Arch_PalaceCorner_Tower_Sand.glb,IPK_Arch_PalaceCorner_Tower_Sand,static,,,architecture kit piece: static
+studio/assets/india_pack/architecture/glb/IPK_Arch_Parapet_Run_Marble.glb,IPK_Arch_Parapet_Run_Marble,static,,,architecture kit piece: static
+studio/assets/india_pack/architecture/glb/IPK_Arch_Parapet_Run_Sand.glb,IPK_Arch_Parapet_Run_Sand,static,,,architecture kit piece: static
+studio/assets/india_pack/architecture/glb/IPK_Arch_PillarBandedKirti_Marble.glb,IPK_Arch_PillarBandedKirti_Marble,static,,,architecture kit piece: static
+studio/assets/india_pack/architecture/glb/IPK_Arch_PillarBandedKirti_Sand.glb,IPK_Arch_PillarBandedKirti_Sand,static,,,architecture kit piece: static
+studio/assets/india_pack/architecture/glb/IPK_Arch_PillarFlutedLotus_Marble.glb,IPK_Arch_PillarFlutedLotus_Marble,static,,,architecture kit piece: static
+studio/assets/india_pack/architecture/glb/IPK_Arch_PillarFlutedLotus_Sand.glb,IPK_Arch_PillarFlutedLotus_Sand,static,,,architecture kit piece: static
+studio/assets/india_pack/architecture/glb/IPK_Arch_PillarPurnaghata_Marble.glb,IPK_Arch_PillarPurnaghata_Marble,static,,,architecture kit piece: static
+studio/assets/india_pack/architecture/glb/IPK_Arch_PillarPurnaghata_Sand.glb,IPK_Arch_PillarPurnaghata_Sand,static,,,architecture kit piece: static
+studio/assets/india_pack/architecture/glb/IPK_Arch_PillarSlender_Marble.glb,IPK_Arch_PillarSlender_Marble,static,,,architecture kit piece: static
+studio/assets/india_pack/architecture/glb/IPK_Arch_PillarSlender_Sand.glb,IPK_Arch_PillarSlender_Sand,static,,,architecture kit piece: static
+studio/assets/india_pack/architecture/glb/IPK_Arch_Plinth_Corner_Marble.glb,IPK_Arch_Plinth_Corner_Marble,static,,,architecture kit piece: static
+studio/assets/india_pack/architecture/glb/IPK_Arch_Plinth_Corner_Sand.glb,IPK_Arch_Plinth_Corner_Sand,static,,,architecture kit piece: static
+studio/assets/india_pack/architecture/glb/IPK_Arch_Plinth_Run_Marble.glb,IPK_Arch_Plinth_Run_Marble,static,,,architecture kit piece: static
+studio/assets/india_pack/architecture/glb/IPK_Arch_Plinth_Run_Sand.glb,IPK_Arch_Plinth_Run_Sand,static,,,architecture kit piece: static
+studio/assets/india_pack/architecture/glb/IPK_Arch_SabhaDais_Marble.glb,IPK_Arch_SabhaDais_Marble,static,,,architecture kit piece: static
+studio/assets/india_pack/architecture/glb/IPK_Arch_SabhaDais_Sand.glb,IPK_Arch_SabhaDais_Sand,static,,,architecture kit piece: static
+studio/assets/india_pack/architecture/glb/IPK_Arch_Shrine_Shikhara_Marble.glb,IPK_Arch_Shrine_Shikhara_Marble,static,,,architecture kit piece: static
+studio/assets/india_pack/architecture/glb/IPK_Arch_Shrine_Shikhara_Sand.glb,IPK_Arch_Shrine_Shikhara_Sand,static,,,architecture kit piece: static
+studio/assets/india_pack/architecture/glb/IPK_Arch_Simhasana_Gold.glb,IPK_Arch_Simhasana_Gold,static,,,architecture kit piece: static
+studio/assets/india_pack/architecture/glb/IPK_Arch_Stair_Balustrade_Marble.glb,IPK_Arch_Stair_Balustrade_Marble,static,,,architecture kit piece: static
+studio/assets/india_pack/architecture/glb/IPK_Arch_Stair_Balustrade_Sand.glb,IPK_Arch_Stair_Balustrade_Sand,static,,,architecture kit piece: static
+studio/assets/india_pack/architecture/glb/IPK_Arch_ThroneCanopy_Gold.glb,IPK_Arch_ThroneCanopy_Gold,static,,,architecture kit piece: static
+studio/assets/india_pack/architecture/glb/IPK_Arch_ThroneDais_Assembled.glb,IPK_Arch_ThroneDais_Assembled,static,,,architecture kit piece: static
+studio/assets/india_pack/architecture/glb/IPK_Arch_ThroneDais_Canopy.glb,IPK_Arch_ThroneDais_Canopy,static,,,architecture kit piece: static
+studio/assets/india_pack/architecture/glb/IPK_Arch_Torana_Kuru3_Marble.glb,IPK_Arch_Torana_Kuru3_Marble,static,,,architecture kit piece: static
+studio/assets/india_pack/architecture/glb/IPK_Arch_Torana_Kuru3_Sand.glb,IPK_Arch_Torana_Kuru3_Sand,static,,,architecture kit piece: static
+studio/assets/india_pack/architecture/glb/IPK_Arch_Torana_Shrine2_Sand.glb,IPK_Arch_Torana_Shrine2_Sand,static,,,architecture kit piece: static
+studio/assets/india_pack/architecture/glb/IPK_Arch_TulsiVrindavan.glb,IPK_Arch_TulsiVrindavan,static,,,architecture kit piece: static
+studio/assets/india_pack/architecture/glb/IPK_Arch_Wall_CornerTower_Sand.glb,IPK_Arch_Wall_CornerTower_Sand,static,,,architecture kit piece: static
+studio/assets/india_pack/architecture/glb/IPK_Arch_Wall_Straight_Marble.glb,IPK_Arch_Wall_Straight_Marble,static,,,architecture kit piece: static
+studio/assets/india_pack/architecture/glb/IPK_Arch_Wall_Straight_Sand.glb,IPK_Arch_Wall_Straight_Sand,static,,,architecture kit piece: static
+studio/assets/india_pack/architecture/glb/IPK_Arch_Well_Stone.glb,IPK_Arch_Well_Stone,static,,,architecture kit piece: static
+studio/assets/india_pack/props_vessels_ritual/glb/IPK_Dice_Bolster_Blue.glb,IPK_Dice_Bolster_Blue,static,,,"vessel, mat, seat or table: static (flames/smoke are FX work, cushions are cloth sim)"
+studio/assets/india_pack/props_vessels_ritual/glb/IPK_Dice_Bolster_Red.glb,IPK_Dice_Bolster_Red,static,,,"vessel, mat, seat or table: static (flames/smoke are FX work, cushions are cloth sim)"
+studio/assets/india_pack/props_vessels_ritual/glb/IPK_Dice_Chaupar_Cloth.glb,IPK_Dice_Chaupar_Cloth,static,,,"vessel, mat, seat or table: static (flames/smoke are FX work, cushions are cloth sim)"
+studio/assets/india_pack/props_vessels_ritual/glb/IPK_Dice_Chaupar_WithPieces.glb,IPK_Dice_Chaupar_WithPieces,static,,,"vessel, mat, seat or table: static (flames/smoke are FX work, cushions are cloth sim)"
+studio/assets/india_pack/props_vessels_ritual/glb/IPK_Dice_Cushion_Green.glb,IPK_Dice_Cushion_Green,static,,,"vessel, mat, seat or table: static (flames/smoke are FX work, cushions are cloth sim)"
+studio/assets/india_pack/props_vessels_ritual/glb/IPK_Dice_Cushion_Red.glb,IPK_Dice_Cushion_Red,static,,,"vessel, mat, seat or table: static (flames/smoke are FX work, cushions are cloth sim)"
+studio/assets/india_pack/props_vessels_ritual/glb/IPK_Dice_Cushion_Saffron.glb,IPK_Dice_Cushion_Saffron,static,,,"vessel, mat, seat or table: static (flames/smoke are FX work, cushions are cloth sim)"
+studio/assets/india_pack/props_vessels_ritual/glb/IPK_Dice_GameTable_Dressed.glb,IPK_Dice_GameTable_Dressed,static,,,"vessel, mat, seat or table: static (flames/smoke are FX work, cushions are cloth sim)"
+studio/assets/india_pack/props_vessels_ritual/glb/IPK_Dice_GameTable_Low.glb,IPK_Dice_GameTable_Low,static,,,"vessel, mat, seat or table: static (flames/smoke are FX work, cushions are cloth sim)"
+studio/assets/india_pack/props_vessels_ritual/glb/IPK_Dice_Seat_Gaddi.glb,IPK_Dice_Seat_Gaddi,static,,,"vessel, mat, seat or table: static (flames/smoke are FX work, cushions are cloth sim)"
+studio/assets/india_pack/props_vessels_ritual/glb/IPK_Dice_Seat_Gaddi_Green.glb,IPK_Dice_Seat_Gaddi_Green,static,,,"vessel, mat, seat or table: static (flames/smoke are FX work, cushions are cloth sim)"
+studio/assets/india_pack/props_vessels_ritual/glb/IPK_Hh_GrainBasket_Empty.glb,IPK_Hh_GrainBasket_Empty,static,,,"vessel, mat, seat or table: static (flames/smoke are FX work, cushions are cloth sim)"
+studio/assets/india_pack/props_vessels_ritual/glb/IPK_Hh_GrainBasket_Lentil.glb,IPK_Hh_GrainBasket_Lentil,static,,,"vessel, mat, seat or table: static (flames/smoke are FX work, cushions are cloth sim)"
+studio/assets/india_pack/props_vessels_ritual/glb/IPK_Hh_GrainBasket_Rice.glb,IPK_Hh_GrainBasket_Rice,static,,,"vessel, mat, seat or table: static (flames/smoke are FX work, cushions are cloth sim)"
+studio/assets/india_pack/props_vessels_ritual/glb/IPK_Hh_GrainBasket_Wheat.glb,IPK_Hh_GrainBasket_Wheat,static,,,"vessel, mat, seat or table: static (flames/smoke are FX work, cushions are cloth sim)"
+studio/assets/india_pack/props_vessels_ritual/glb/IPK_Hh_KhalBatta_Stone.glb,IPK_Hh_KhalBatta_Stone,static,,,"vessel, mat, seat or table: static (flames/smoke are FX work, cushions are cloth sim)"
+studio/assets/india_pack/props_vessels_ritual/glb/IPK_Hh_Ulukhal_Damodara.glb,IPK_Hh_Ulukhal_Damodara,static,,,"vessel, mat, seat or table: static (flames/smoke are FX work, cushions are cloth sim)"
+studio/assets/india_pack/props_vessels_ritual/glb/IPK_Rit_Bansuri.glb,IPK_Rit_Bansuri,static,,,"vessel, mat, seat or table: static (flames/smoke are FX work, cushions are cloth sim)"
+studio/assets/india_pack/props_vessels_ritual/glb/IPK_Rit_Conch_OnStand.glb,IPK_Rit_Conch_OnStand,static,,,"vessel, mat, seat or table: static (flames/smoke are FX work, cushions are cloth sim)"
+studio/assets/india_pack/props_vessels_ritual/glb/IPK_Rit_DhoopDani.glb,IPK_Rit_DhoopDani,static,,,"vessel, mat, seat or table: static (flames/smoke are FX work, cushions are cloth sim)"
+studio/assets/india_pack/props_vessels_ritual/glb/IPK_Rit_DiyaRow7.glb,IPK_Rit_DiyaRow7,static,,,"vessel, mat, seat or table: static (flames/smoke are FX work, cushions are cloth sim)"
+studio/assets/india_pack/props_vessels_ritual/glb/IPK_Rit_Diya_Clay.glb,IPK_Rit_Diya_Clay,static,,,"vessel, mat, seat or table: static (flames/smoke are FX work, cushions are cloth sim)"
+studio/assets/india_pack/props_vessels_ritual/glb/IPK_Rit_Diya_Clay_Unlit.glb,IPK_Rit_Diya_Clay_Unlit,static,,,"vessel, mat, seat or table: static (flames/smoke are FX work, cushions are cloth sim)"
+studio/assets/india_pack/props_vessels_ritual/glb/IPK_Rit_Garland_Offering.glb,IPK_Rit_Garland_Offering,static,,,"vessel, mat, seat or table: static (flames/smoke are FX work, cushions are cloth sim)"
+studio/assets/india_pack/props_vessels_ritual/glb/IPK_Rit_GheePot.glb,IPK_Rit_GheePot,static,,,"vessel, mat, seat or table: static (flames/smoke are FX work, cushions are cloth sim)"
+studio/assets/india_pack/props_vessels_ritual/glb/IPK_Rit_HavanKund_Brick_Lit.glb,IPK_Rit_HavanKund_Brick_Lit,static,,,"vessel, mat, seat or table: static (flames/smoke are FX work, cushions are cloth sim)"
+studio/assets/india_pack/props_vessels_ritual/glb/IPK_Rit_HavanKund_Copper.glb,IPK_Rit_HavanKund_Copper,static,,,"vessel, mat, seat or table: static (flames/smoke are FX work, cushions are cloth sim)"
+studio/assets/india_pack/props_vessels_ritual/glb/IPK_Rit_HavanKund_Large_Lit.glb,IPK_Rit_HavanKund_Large_Lit,static,,,"vessel, mat, seat or table: static (flames/smoke are FX work, cushions are cloth sim)"
+studio/assets/india_pack/props_vessels_ritual/glb/IPK_Rit_HavanKund_Stone_Unlit.glb,IPK_Rit_HavanKund_Stone_Unlit,static,,,"vessel, mat, seat or table: static (flames/smoke are FX work, cushions are cloth sim)"
+studio/assets/india_pack/props_vessels_ritual/glb/IPK_Rit_IncenseStand.glb,IPK_Rit_IncenseStand,static,,,"vessel, mat, seat or table: static (flames/smoke are FX work, cushions are cloth sim)"
+studio/assets/india_pack/props_vessels_ritual/glb/IPK_Rit_IronStylus.glb,IPK_Rit_IronStylus,static,,,"vessel, mat, seat or table: static (flames/smoke are FX work, cushions are cloth sim)"
+studio/assets/india_pack/props_vessels_ritual/glb/IPK_Rit_Kamandalu_Brass.glb,IPK_Rit_Kamandalu_Brass,static,,,"vessel, mat, seat or table: static (flames/smoke are FX work, cushions are cloth sim)"
+studio/assets/india_pack/props_vessels_ritual/glb/IPK_Rit_Kamandalu_Gourd.glb,IPK_Rit_Kamandalu_Gourd,static,,,"vessel, mat, seat or table: static (flames/smoke are FX work, cushions are cloth sim)"
+studio/assets/india_pack/props_vessels_ritual/glb/IPK_Rit_KushaBundle.glb,IPK_Rit_KushaBundle,static,,,"vessel, mat, seat or table: static (flames/smoke are FX work, cushions are cloth sim)"
+studio/assets/india_pack/props_vessels_ritual/glb/IPK_Rit_KushaMat.glb,IPK_Rit_KushaMat,static,,,"vessel, mat, seat or table: static (flames/smoke are FX work, cushions are cloth sim)"
+studio/assets/india_pack/props_vessels_ritual/glb/IPK_Rit_KuthuVilakku.glb,IPK_Rit_KuthuVilakku,static,,,"vessel, mat, seat or table: static (flames/smoke are FX work, cushions are cloth sim)"
+studio/assets/india_pack/props_vessels_ritual/glb/IPK_Rit_Mukut_Morpankh.glb,IPK_Rit_Mukut_Morpankh,static,,,"vessel, mat, seat or table: static (flames/smoke are FX work, cushions are cloth sim)"
+studio/assets/india_pack/props_vessels_ritual/glb/IPK_Rit_Paduka_Royal.glb,IPK_Rit_Paduka_Royal,static,,,"vessel, mat, seat or table: static (flames/smoke are FX work, cushions are cloth sim)"
+studio/assets/india_pack/props_vessels_ritual/glb/IPK_Rit_Paduka_Wood.glb,IPK_Rit_Paduka_Wood,static,,,"vessel, mat, seat or table: static (flames/smoke are FX work, cushions are cloth sim)"
+studio/assets/india_pack/props_vessels_ritual/glb/IPK_Rit_PalmLeaf_Bundle.glb,IPK_Rit_PalmLeaf_Bundle,static,,,"vessel, mat, seat or table: static (flames/smoke are FX work, cushions are cloth sim)"
+studio/assets/india_pack/props_vessels_ritual/glb/IPK_Rit_PalmLeaf_Bundle_Thin.glb,IPK_Rit_PalmLeaf_Bundle_Thin,static,,,"vessel, mat, seat or table: static (flames/smoke are FX work, cushions are cloth sim)"
+studio/assets/india_pack/props_vessels_ritual/glb/IPK_Rit_PalmLeaf_Loose.glb,IPK_Rit_PalmLeaf_Loose,static,,,"vessel, mat, seat or table: static (flames/smoke are FX work, cushions are cloth sim)"
+studio/assets/india_pack/props_vessels_ritual/glb/IPK_Rit_PalmLeaf_Open.glb,IPK_Rit_PalmLeaf_Open,static,,,"vessel, mat, seat or table: static (flames/smoke are FX work, cushions are cloth sim)"
+studio/assets/india_pack/props_vessels_ritual/glb/IPK_Rit_PeacockFeather_Vase.glb,IPK_Rit_PeacockFeather_Vase,static,,,"vessel, mat, seat or table: static (flames/smoke are FX work, cushions are cloth sim)"
+studio/assets/india_pack/props_vessels_ritual/glb/IPK_Rit_Samai_Bronze_Five.glb,IPK_Rit_Samai_Bronze_Five,static,,,"vessel, mat, seat or table: static (flames/smoke are FX work, cushions are cloth sim)"
+studio/assets/india_pack/props_vessels_ritual/glb/IPK_Rit_Samai_Tall_Brass.glb,IPK_Rit_Samai_Tall_Brass,static,,,"vessel, mat, seat or table: static (flames/smoke are FX work, cushions are cloth sim)"
+studio/assets/india_pack/props_vessels_ritual/glb/IPK_Rit_Samai_Tall_Unlit.glb,IPK_Rit_Samai_Tall_Unlit,static,,,"vessel, mat, seat or table: static (flames/smoke are FX work, cushions are cloth sim)"
+studio/assets/india_pack/props_vessels_ritual/glb/IPK_Rit_SamidhBundle.glb,IPK_Rit_SamidhBundle,static,,,"vessel, mat, seat or table: static (flames/smoke are FX work, cushions are cloth sim)"
+studio/assets/india_pack/props_vessels_ritual/glb/IPK_Rit_Sruk.glb,IPK_Rit_Sruk,static,,,"vessel, mat, seat or table: static (flames/smoke are FX work, cushions are cloth sim)"
+studio/assets/india_pack/props_vessels_ritual/glb/IPK_Rit_Sruva.glb,IPK_Rit_Sruva,static,,,"vessel, mat, seat or table: static (flames/smoke are FX work, cushions are cloth sim)"
+studio/assets/india_pack/props_vessels_ritual/glb/IPK_Rit_Vedi_Altar.glb,IPK_Rit_Vedi_Altar,static,,,"vessel, mat, seat or table: static (flames/smoke are FX work, cushions are cloth sim)"
+studio/assets/india_pack/props_vessels_ritual/glb/IPK_Rit_WritingDesk_Dressed.glb,IPK_Rit_WritingDesk_Dressed,static,,,"vessel, mat, seat or table: static (flames/smoke are FX work, cushions are cloth sim)"
+studio/assets/india_pack/props_vessels_ritual/glb/IPK_Rit_WritingDesk_Low.glb,IPK_Rit_WritingDesk_Low,static,,,"vessel, mat, seat or table: static (flames/smoke are FX work, cushions are cloth sim)"
+studio/assets/india_pack/props_vessels_ritual/glb/IPK_Rit_WritingDesk_Slant.glb,IPK_Rit_WritingDesk_Slant,static,,,"vessel, mat, seat or table: static (flames/smoke are FX work, cushions are cloth sim)"
+studio/assets/india_pack/props_vessels_ritual/glb/IPK_Rit_Yupa_Post.glb,IPK_Rit_Yupa_Post,static,,,"vessel, mat, seat or table: static (flames/smoke are FX work, cushions are cloth sim)"
+studio/assets/india_pack/props_vessels_ritual/glb/IPK_Ves_Ghada_Brass.glb,IPK_Ves_Ghada_Brass,static,,,"vessel, mat, seat or table: static (flames/smoke are FX work, cushions are cloth sim)"
+studio/assets/india_pack/props_vessels_ritual/glb/IPK_Ves_Ghada_Copper.glb,IPK_Ves_Ghada_Copper,static,,,"vessel, mat, seat or table: static (flames/smoke are FX work, cushions are cloth sim)"
+studio/assets/india_pack/props_vessels_ritual/glb/IPK_Ves_Jhari_Brass.glb,IPK_Ves_Jhari_Brass,static,,,"vessel, mat, seat or table: static (flames/smoke are FX work, cushions are cloth sim)"
+studio/assets/india_pack/props_vessels_ritual/glb/IPK_Ves_Jhari_Copper.glb,IPK_Ves_Jhari_Copper,static,,,"vessel, mat, seat or table: static (flames/smoke are FX work, cushions are cloth sim)"
+studio/assets/india_pack/props_vessels_ritual/glb/IPK_Ves_Kalash_Abhisheka_Brass.glb,IPK_Ves_Kalash_Abhisheka_Brass,static,,,"vessel, mat, seat or table: static (flames/smoke are FX work, cushions are cloth sim)"
+studio/assets/india_pack/props_vessels_ritual/glb/IPK_Ves_Kalash_Abhisheka_Copper.glb,IPK_Ves_Kalash_Abhisheka_Copper,static,,,"vessel, mat, seat or table: static (flames/smoke are FX work, cushions are cloth sim)"
+studio/assets/india_pack/props_vessels_ritual/glb/IPK_Ves_Kalash_Abhisheka_Gold.glb,IPK_Ves_Kalash_Abhisheka_Gold,static,,,"vessel, mat, seat or table: static (flames/smoke are FX work, cushions are cloth sim)"
+studio/assets/india_pack/props_vessels_ritual/glb/IPK_Ves_Kalash_Plain_Brass.glb,IPK_Ves_Kalash_Plain_Brass,static,,,"vessel, mat, seat or table: static (flames/smoke are FX work, cushions are cloth sim)"
+studio/assets/india_pack/props_vessels_ritual/glb/IPK_Ves_Kalash_Plain_Copper.glb,IPK_Ves_Kalash_Plain_Copper,static,,,"vessel, mat, seat or table: static (flames/smoke are FX work, cushions are cloth sim)"
+studio/assets/india_pack/props_vessels_ritual/glb/IPK_Ves_Kalash_Purna_Brass.glb,IPK_Ves_Kalash_Purna_Brass,static,,,"vessel, mat, seat or table: static (flames/smoke are FX work, cushions are cloth sim)"
+studio/assets/india_pack/props_vessels_ritual/glb/IPK_Ves_Kalash_Purna_Copper.glb,IPK_Ves_Kalash_Purna_Copper,static,,,"vessel, mat, seat or table: static (flames/smoke are FX work, cushions are cloth sim)"
+studio/assets/india_pack/props_vessels_ritual/glb/IPK_Ves_Lota_Brass.glb,IPK_Ves_Lota_Brass,static,,,"vessel, mat, seat or table: static (flames/smoke are FX work, cushions are cloth sim)"
+studio/assets/india_pack/props_vessels_ritual/glb/IPK_Ves_Lota_Copper.glb,IPK_Ves_Lota_Copper,static,,,"vessel, mat, seat or table: static (flames/smoke are FX work, cushions are cloth sim)"
+studio/assets/india_pack/props_vessels_ritual/glb/IPK_Ves_Matka_BlackClay.glb,IPK_Ves_Matka_BlackClay,static,,,"vessel, mat, seat or table: static (flames/smoke are FX work, cushions are cloth sim)"
+studio/assets/india_pack/props_vessels_ritual/glb/IPK_Ves_Matka_Terracotta_A.glb,IPK_Ves_Matka_Terracotta_A,static,,,"vessel, mat, seat or table: static (flames/smoke are FX work, cushions are cloth sim)"
+studio/assets/india_pack/props_vessels_ritual/glb/IPK_Ves_Matka_Terracotta_Painted.glb,IPK_Ves_Matka_Terracotta_Painted,static,,,"vessel, mat, seat or table: static (flames/smoke are FX work, cushions are cloth sim)"
+studio/assets/india_pack/props_vessels_ritual/glb/IPK_Ves_PotRing_Clay.glb,IPK_Ves_PotRing_Clay,static,,,"vessel, mat, seat or table: static (flames/smoke are FX work, cushions are cloth sim)"
+studio/assets/india_pack/props_vessels_ritual/glb/IPK_Ves_PotRing_Rope.glb,IPK_Ves_PotRing_Rope,static,,,"vessel, mat, seat or table: static (flames/smoke are FX work, cushions are cloth sim)"
+studio/assets/india_pack/props_vessels_ritual/glb/IPK_Ves_PotTripod.glb,IPK_Ves_PotTripod,static,,,"vessel, mat, seat or table: static (flames/smoke are FX work, cushions are cloth sim)"
+studio/assets/india_pack/props_vessels_ritual/glb/IPK_Ves_PotTripod_WithMatka.glb,IPK_Ves_PotTripod_WithMatka,static,,,"vessel, mat, seat or table: static (flames/smoke are FX work, cushions are cloth sim)"
+studio/assets/india_pack/props_vessels_ritual/glb/IPK_Ves_StorageJar_Large.glb,IPK_Ves_StorageJar_Large,static,,,"vessel, mat, seat or table: static (flames/smoke are FX work, cushions are cloth sim)"
+studio/assets/india_pack/props_vessels_ritual/glb/IPK_Ves_StorageJar_Lidded.glb,IPK_Ves_StorageJar_Lidded,static,,,"vessel, mat, seat or table: static (flames/smoke are FX work, cushions are cloth sim)"
+studio/assets/india_pack/props_vessels_ritual/glb/IPK_Ves_Thali_Dining.glb,IPK_Ves_Thali_Dining,static,,,"vessel, mat, seat or table: static (flames/smoke are FX work, cushions are cloth sim)"
+studio/assets/india_pack/props_vessels_ritual/glb/IPK_Ves_Thali_Dining_Served.glb,IPK_Ves_Thali_Dining_Served,static,,,"vessel, mat, seat or table: static (flames/smoke are FX work, cushions are cloth sim)"
+studio/assets/india_pack/props_weapons/glb/IPK_Shankha_Stand_Cushion.glb,IPK_Shankha_Stand_Cushion,static,,,"rack, stand, quiver, bundle, debris or broken prop: static"
+studio/assets/india_pack/props_weapons/glb/IPK_Shankha_Stand_Kurma.glb,IPK_Shankha_Stand_Kurma,static,,,"rack, stand, quiver, bundle, debris or broken prop: static"
+studio/assets/india_pack/props_weapons/glb/IPK_Wpn_Arrow_Bundle.glb,IPK_Wpn_Arrow_Bundle,static,,,"rack, stand, quiver, bundle, debris or broken prop: static"
+studio/assets/india_pack/props_weapons/glb/IPK_Wpn_Arrow_Sheaf.glb,IPK_Wpn_Arrow_Sheaf,static,,,"rack, stand, quiver, bundle, debris or broken prop: static"
+studio/assets/india_pack/props_weapons/glb/IPK_Wpn_Arrows_Spent.glb,IPK_Wpn_Arrows_Spent,static,,,"rack, stand, quiver, bundle, debris or broken prop: static"
+studio/assets/india_pack/props_weapons/glb/IPK_Wpn_Bow_Composite_Broken.glb,IPK_Wpn_Bow_Composite_Broken,static,,,"rack, stand, quiver, bundle, debris or broken prop: static"
+studio/assets/india_pack/props_weapons/glb/IPK_Wpn_Bow_Sharanga.glb,IPK_Wpn_Bow_Sharanga,static,,,"rack, stand, quiver, bundle, debris or broken prop: static"
+studio/assets/india_pack/props_weapons/glb/IPK_Wpn_Bow_Vijaya.glb,IPK_Wpn_Bow_Vijaya,static,,,"rack, stand, quiver, bundle, debris or broken prop: static"
+studio/assets/india_pack/props_weapons/glb/IPK_Wpn_Bow_Vijaya_Broken.glb,IPK_Wpn_Bow_Vijaya_Broken,static,,,"rack, stand, quiver, bundle, debris or broken prop: static"
+studio/assets/india_pack/props_weapons/glb/IPK_Wpn_Debris_Kurukshetra.glb,IPK_Wpn_Debris_Kurukshetra,static,,,"rack, stand, quiver, bundle, debris or broken prop: static"
+studio/assets/india_pack/props_weapons/glb/IPK_Wpn_Mudgara.glb,IPK_Wpn_Mudgara,static,,,"rack, stand, quiver, bundle, debris or broken prop: static"
+studio/assets/india_pack/props_weapons/glb/IPK_Wpn_Quiver_ArjunaSteel.glb,IPK_Wpn_Quiver_ArjunaSteel,static,,,"rack, stand, quiver, bundle, debris or broken prop: static"
+studio/assets/india_pack/props_weapons/glb/IPK_Wpn_Quiver_Chariot_Sun.glb,IPK_Wpn_Quiver_Chariot_Sun,static,,,"rack, stand, quiver, bundle, debris or broken prop: static"
+studio/assets/india_pack/props_weapons/glb/IPK_Wpn_Quiver_Chariot_Teak.glb,IPK_Wpn_Quiver_Chariot_Teak,static,,,"rack, stand, quiver, bundle, debris or broken prop: static"
+studio/assets/india_pack/props_weapons/glb/IPK_Wpn_Quiver_EnamelGold.glb,IPK_Wpn_Quiver_EnamelGold,static,,,"rack, stand, quiver, bundle, debris or broken prop: static"
+studio/assets/india_pack/props_weapons/glb/IPK_Wpn_Quiver_Leather.glb,IPK_Wpn_Quiver_Leather,static,,,"rack, stand, quiver, bundle, debris or broken prop: static"
+studio/assets/india_pack/props_weapons/glb/IPK_Wpn_Quiver_LeatherGold.glb,IPK_Wpn_Quiver_LeatherGold,static,,,"rack, stand, quiver, bundle, debris or broken prop: static"
+studio/assets/india_pack/props_weapons/glb/IPK_Wpn_Rack_Gada.glb,IPK_Wpn_Rack_Gada,static,,,"rack, stand, quiver, bundle, debris or broken prop: static"
+studio/assets/india_pack/props_weapons/glb/IPK_Wpn_Rack_Spears.glb,IPK_Wpn_Rack_Spears,static,,,"rack, stand, quiver, bundle, debris or broken prop: static"
+studio/assets/india_pack/props_weapons/glb/IPK_Wpn_Sharashayya.glb,IPK_Wpn_Sharashayya,static,,,"rack, stand, quiver, bundle, debris or broken prop: static"
+studio/assets/india_pack/props_weapons/glb/IPK_Wpn_Spear_Kunta_Broken.glb,IPK_Wpn_Spear_Kunta_Broken,static,,,"rack, stand, quiver, bundle, debris or broken prop: static"
+studio/assets/india_pack/props_weapons/glb/IPK_Wpn_Stand_Bow.glb,IPK_Wpn_Stand_Bow,static,,,"rack, stand, quiver, bundle, debris or broken prop: static"
+studio/assets/india_pack/props_weapons/glb/IPK_Wpn_Stand_Bow_Empty.glb,IPK_Wpn_Stand_Bow_Empty,static,,,"rack, stand, quiver, bundle, debris or broken prop: static"
+studio/assets/india_pack/props_weapons/glb/IPK_Wpn_Stand_Swords.glb,IPK_Wpn_Stand_Swords,static,,,"rack, stand, quiver, bundle, debris or broken prop: static"
+studio/cast/karna/model/work/karna_work.blend,karna_work,static,,,static
+studio/cast/karna/model/work/karna_work_v2.blend,karna_work_v2,static,,,static
+studio/cast/karna/model/work/karna_work_v3.blend,karna_work_v3,static,,,static
+studio/cast/karna/model/work/karna_work_v4.blend,karna_work_v4,static,,,static
+world/hermitage/hermitage_set.blend,hermitage_set,static,,,set file: static
+world/unbuilt_worlds/hastinapur/kit/SM_HST_awning_0.glb,SM_HST_awning_0,static,,,Hastinapur kit piece: static
+world/unbuilt_worlds/hastinapur/kit/SM_HST_awning_1.glb,SM_HST_awning_1,static,,,Hastinapur kit piece: static
+world/unbuilt_worlds/hastinapur/kit/SM_HST_awning_2.glb,SM_HST_awning_2,static,,,Hastinapur kit piece: static
+world/unbuilt_worlds/hastinapur/kit/SM_HST_awning_3.glb,SM_HST_awning_3,static,,,Hastinapur kit piece: static
+world/unbuilt_worlds/hastinapur/kit/SM_HST_barge.glb,SM_HST_barge,static,,,Hastinapur kit piece: static
+world/unbuilt_worlds/hastinapur/kit/SM_HST_bastion.glb,SM_HST_bastion,static,,,Hastinapur kit piece: static
+world/unbuilt_worlds/hastinapur/kit/SM_HST_boat_small.glb,SM_HST_boat_small,static,,,Hastinapur kit piece: static
+world/unbuilt_worlds/hastinapur/kit/SM_HST_bush_0.glb,SM_HST_bush_0,static,,,Hastinapur kit piece: static
+world/unbuilt_worlds/hastinapur/kit/SM_HST_bush_1.glb,SM_HST_bush_1,static,,,Hastinapur kit piece: static
+world/unbuilt_worlds/hastinapur/kit/SM_HST_chhatri_terrace.glb,SM_HST_chhatri_terrace,static,,,Hastinapur kit piece: static
+world/unbuilt_worlds/hastinapur/kit/SM_HST_court_tank.glb,SM_HST_court_tank,static,,,Hastinapur kit piece: static
+world/unbuilt_worlds/hastinapur/kit/SM_HST_dice_board.glb,SM_HST_dice_board,static,,,Hastinapur kit piece: static
+world/unbuilt_worlds/hastinapur/kit/SM_HST_embankment.glb,SM_HST_embankment,static,,,Hastinapur kit piece: static
+world/unbuilt_worlds/hastinapur/kit/SM_HST_far_range_a.glb,SM_HST_far_range_a,static,,,Hastinapur kit piece: static
+world/unbuilt_worlds/hastinapur/kit/SM_HST_far_range_b.glb,SM_HST_far_range_b,static,,,Hastinapur kit piece: static
+world/unbuilt_worlds/hastinapur/kit/SM_HST_fg_branch.glb,SM_HST_fg_branch,static,,,Hastinapur kit piece: static
+world/unbuilt_worlds/hastinapur/kit/SM_HST_fg_burj.glb,SM_HST_fg_burj,static,,,Hastinapur kit piece: static
+world/unbuilt_worlds/hastinapur/kit/SM_HST_fg_chhatri.glb,SM_HST_fg_chhatri,static,,,Hastinapur kit piece: static
+world/unbuilt_worlds/hastinapur/kit/SM_HST_fg_parapet.glb,SM_HST_fg_parapet,static,,,Hastinapur kit piece: static
+world/unbuilt_worlds/hastinapur/kit/SM_HST_fg_parapet_r.glb,SM_HST_fg_parapet_r,static,,,Hastinapur kit piece: static
+world/unbuilt_worlds/hastinapur/kit/SM_HST_fort_wall.glb,SM_HST_fort_wall,static,,,Hastinapur kit piece: static
+world/unbuilt_worlds/hastinapur/kit/SM_HST_garden_pavilion.glb,SM_HST_garden_pavilion,static,,,Hastinapur kit piece: static
+world/unbuilt_worlds/hastinapur/kit/SM_HST_gate_gopura.glb,SM_HST_gate_gopura,static,,,gate doors are one placeholder slab with no leaves: rig after the studio finish pass
+world/unbuilt_worlds/hastinapur/kit/SM_HST_gate_torana.glb,SM_HST_gate_torana,static,,,Hastinapur kit piece: static
+world/unbuilt_worlds/hastinapur/kit/SM_HST_ghat.glb,SM_HST_ghat,static,,,Hastinapur kit piece: static
+world/unbuilt_worlds/hastinapur/kit/SM_HST_ghat_chhatri.glb,SM_HST_ghat_chhatri,static,,,Hastinapur kit piece: static
+world/unbuilt_worlds/hastinapur/kit/SM_HST_ground_north.glb,SM_HST_ground_north,static,,,Hastinapur kit piece: static
+world/unbuilt_worlds/hastinapur/kit/SM_HST_ground_south.glb,SM_HST_ground_south,static,,,Hastinapur kit piece: static
+world/unbuilt_worlds/hastinapur/kit/SM_HST_house_0.glb,SM_HST_house_0,static,,,Hastinapur kit piece: static
+world/unbuilt_worlds/hastinapur/kit/SM_HST_house_1.glb,SM_HST_house_1,static,,,Hastinapur kit piece: static
+world/unbuilt_worlds/hastinapur/kit/SM_HST_house_2.glb,SM_HST_house_2,static,,,Hastinapur kit piece: static
+world/unbuilt_worlds/hastinapur/kit/SM_HST_house_3.glb,SM_HST_house_3,static,,,Hastinapur kit piece: static
+world/unbuilt_worlds/hastinapur/kit/SM_HST_house_4.glb,SM_HST_house_4,static,,,Hastinapur kit piece: static
+world/unbuilt_worlds/hastinapur/kit/SM_HST_house_5.glb,SM_HST_house_5,static,,,Hastinapur kit piece: static
+world/unbuilt_worlds/hastinapur/kit/SM_HST_house_6.glb,SM_HST_house_6,static,,,Hastinapur kit piece: static
+world/unbuilt_worlds/hastinapur/kit/SM_HST_house_7.glb,SM_HST_house_7,static,,,Hastinapur kit piece: static
+world/unbuilt_worlds/hastinapur/kit/SM_HST_house_8.glb,SM_HST_house_8,static,,,Hastinapur kit piece: static
+world/unbuilt_worlds/hastinapur/kit/SM_HST_house_9.glb,SM_HST_house_9,static,,,Hastinapur kit piece: static
+world/unbuilt_worlds/hastinapur/kit/SM_HST_lamp_pillar.glb,SM_HST_lamp_pillar,static,,,Hastinapur kit piece: static
+world/unbuilt_worlds/hastinapur/kit/SM_HST_mannequin.glb,SM_HST_mannequin,static,,,Hastinapur kit piece: static
+world/unbuilt_worlds/hastinapur/kit/SM_HST_mannequin_seated.glb,SM_HST_mannequin_seated,static,,,Hastinapur kit piece: static
+world/unbuilt_worlds/hastinapur/kit/SM_HST_palace_gate.glb,SM_HST_palace_gate,static,,,gate doors are one placeholder slab with no leaves: rig after the studio finish pass
+world/unbuilt_worlds/hastinapur/kit/SM_HST_palace_main.glb,SM_HST_palace_main,static,,,Hastinapur kit piece: static
+world/unbuilt_worlds/hastinapur/kit/SM_HST_palace_wing.glb,SM_HST_palace_wing,static,,,Hastinapur kit piece: static
+world/unbuilt_worlds/hastinapur/kit/SM_HST_palm_0.glb,SM_HST_palm_0,static,,,Hastinapur kit piece: static
+world/unbuilt_worlds/hastinapur/kit/SM_HST_palm_1.glb,SM_HST_palm_1,static,,,Hastinapur kit piece: static
+world/unbuilt_worlds/hastinapur/kit/SM_HST_palm_2.glb,SM_HST_palm_2,static,,,Hastinapur kit piece: static
+world/unbuilt_worlds/hastinapur/kit/SM_HST_river.glb,SM_HST_river,static,,,Hastinapur kit piece: static
+world/unbuilt_worlds/hastinapur/kit/SM_HST_sabha_arch.glb,SM_HST_sabha_arch,static,,,Hastinapur kit piece: static
+world/unbuilt_worlds/hastinapur/kit/SM_HST_sabha_canopy.glb,SM_HST_sabha_canopy,static,,,Hastinapur kit piece: static
+world/unbuilt_worlds/hastinapur/kit/SM_HST_sabha_carpet.glb,SM_HST_sabha_carpet,static,,,Hastinapur kit piece: static
+world/unbuilt_worlds/hastinapur/kit/SM_HST_sabha_chair.glb,SM_HST_sabha_chair,static,,,Hastinapur kit piece: static
+world/unbuilt_worlds/hastinapur/kit/SM_HST_sabha_column.glb,SM_HST_sabha_column,static,,,Hastinapur kit piece: static
+world/unbuilt_worlds/hastinapur/kit/SM_HST_sabha_dais.glb,SM_HST_sabha_dais,static,,,Hastinapur kit piece: static
+world/unbuilt_worlds/hastinapur/kit/SM_HST_sabha_deepa.glb,SM_HST_sabha_deepa,static,,,Hastinapur kit piece: static
+world/unbuilt_worlds/hastinapur/kit/SM_HST_sabha_jali.glb,SM_HST_sabha_jali,static,,,Hastinapur kit piece: static
+world/unbuilt_worlds/hastinapur/kit/SM_HST_sabha_lamp.glb,SM_HST_sabha_lamp,static,,,Hastinapur kit piece: static
+world/unbuilt_worlds/hastinapur/kit/SM_HST_sabha_seat.glb,SM_HST_sabha_seat,static,,,Hastinapur kit piece: static
+world/unbuilt_worlds/hastinapur/kit/SM_HST_sabha_shell.glb,SM_HST_sabha_shell,static,,,Hastinapur kit piece: static
+world/unbuilt_worlds/hastinapur/kit/SM_HST_sabha_throne.glb,SM_HST_sabha_throne,static,,,Hastinapur kit piece: static
+world/unbuilt_worlds/hastinapur/kit/SM_HST_sabha_tier.glb,SM_HST_sabha_tier,static,,,Hastinapur kit piece: static
+world/unbuilt_worlds/hastinapur/kit/SM_HST_stair_L1.glb,SM_HST_stair_L1,static,,,Hastinapur kit piece: static
+world/unbuilt_worlds/hastinapur/kit/SM_HST_stair_L2.glb,SM_HST_stair_L2,static,,,Hastinapur kit piece: static
+world/unbuilt_worlds/hastinapur/kit/SM_HST_stair_L3.glb,SM_HST_stair_L3,static,,,Hastinapur kit piece: static
+world/unbuilt_worlds/hastinapur/kit/SM_HST_stall_0.glb,SM_HST_stall_0,static,,,Hastinapur kit piece: static
+world/unbuilt_worlds/hastinapur/kit/SM_HST_stall_1.glb,SM_HST_stall_1,static,,,Hastinapur kit piece: static
+world/unbuilt_worlds/hastinapur/kit/SM_HST_stall_2.glb,SM_HST_stall_2,static,,,Hastinapur kit piece: static
+world/unbuilt_worlds/hastinapur/kit/SM_HST_stall_3.glb,SM_HST_stall_3,static,,,Hastinapur kit piece: static
+world/unbuilt_worlds/hastinapur/kit/SM_HST_street.glb,SM_HST_street,static,,,Hastinapur kit piece: static
+world/unbuilt_worlds/hastinapur/kit/SM_HST_street_torana.glb,SM_HST_street_torana,static,,,Hastinapur kit piece: static
+world/unbuilt_worlds/hastinapur/kit/SM_HST_temple_marble_L.glb,SM_HST_temple_marble_L,static,,,Hastinapur kit piece: static
+world/unbuilt_worlds/hastinapur/kit/SM_HST_temple_marble_S.glb,SM_HST_temple_marble_S,static,,,Hastinapur kit piece: static
+world/unbuilt_worlds/hastinapur/kit/SM_HST_temple_sand_M.glb,SM_HST_temple_sand_M,static,,,Hastinapur kit piece: static
+world/unbuilt_worlds/hastinapur/kit/SM_HST_terrace_L1.glb,SM_HST_terrace_L1,static,,,Hastinapur kit piece: static
+world/unbuilt_worlds/hastinapur/kit/SM_HST_terrace_L2.glb,SM_HST_terrace_L2,static,,,Hastinapur kit piece: static
+world/unbuilt_worlds/hastinapur/kit/SM_HST_terrace_L3.glb,SM_HST_terrace_L3,static,,,Hastinapur kit piece: static
+world/unbuilt_worlds/hastinapur/kit/SM_HST_terrace_wall.glb,SM_HST_terrace_wall,static,,,Hastinapur kit piece: static
+world/unbuilt_worlds/hastinapur/kit/SM_HST_tree_0.glb,SM_HST_tree_0,static,,,Hastinapur kit piece: static
+world/unbuilt_worlds/hastinapur/kit/SM_HST_tree_1.glb,SM_HST_tree_1,static,,,Hastinapur kit piece: static
+world/unbuilt_worlds/hastinapur/kit/SM_HST_tree_2.glb,SM_HST_tree_2,static,,,Hastinapur kit piece: static
+world/unbuilt_worlds/hastinapur/kit/SM_HST_tree_3.glb,SM_HST_tree_3,static,,,Hastinapur kit piece: static
+world/unbuilt_worlds/hastinapur/kit/SM_HST_tree_banyan.glb,SM_HST_tree_banyan,static,,,Hastinapur kit piece: static
+world/unbuilt_worlds/hastinapur/kit/SM_HST_tree_flower_0.glb,SM_HST_tree_flower_0,static,,,Hastinapur kit piece: static
+world/unbuilt_worlds/hastinapur/kit/SM_HST_tree_flower_1.glb,SM_HST_tree_flower_1,static,,,Hastinapur kit piece: static

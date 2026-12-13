@@ -47,6 +47,15 @@ On the 8 GB PC, build one world per run (pass its name) and save between runs.
 
 ## Checks done in the cloud
 
-- Both scripts compile. `tests/dry_run.py` runs `ue_build_levels.py` against a stand-in `unreal` module and checks
-  the import calls, level names, instance counts and transforms against the layouts.
-- Not run here: Blender export (no Blender in the container) and the real Unreal editor.
+- Both scripts compile.
+- `python3 studio/tools/unreal/levels/tests/dry_run.py` runs `ue_build_levels.py` against a stand-in `unreal`
+  module (`tests/mock_unreal.py`) on a fake export made from the repo's own layouts. It passes: all six levels
+  are created, every layout instance is placed once (Hastinapur 4,517, Mathura 1,459, Panchala 2,267,
+  Hill Kingdoms 3,093, Exile Camps 1,034, Vishvarupa 38), transforms follow the conversion rule, the gallery gets
+  all 285 assets (282 India pack + 3 game props), and a re-run replaces actors instead of doubling them.
+- Known gap: the committed `hastinapur/kit/` has no `fg_pier` GLB (3 instances). The export step rebuilds the
+  Hastinapur kit with `build_hastinapur.py --export-kit` to fill it, and falls back to the committed kit.
+- Worlds without saved cameras (Hill Kingdoms, Exile Camps, Vishvarupa) get one overview camera. Mathura cameras
+  whose height is a note ("pavilion eye") are skipped.
+- Not run here: the Blender export (no Blender in the container) and the real Unreal editor. Property names come
+  from the UE Python API and the repo's working Unreal scripts, but the first real run may need small fixes.

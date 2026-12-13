@@ -66,7 +66,6 @@
    "dialogue": [],
    "grade": "B",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
    "ref": "",
    "canon": {
     "lines": "14707-14709",
@@ -101,7 +100,6 @@
    "grade": "B",
    "route": "ai",
    "route_note": "Grove plate driven from our L_Himalaya spring-grove layout render; no characters; foreground blossom is FX.",
-   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
    "ref": "",
    "canon": {
     "lines": "14709-14719",
@@ -128,7 +126,7 @@
    "lens_mm": 35,
    "camera_move": "locked",
    "action": "@pandu roves the grove alone with @madri, light-hearted, under the flowering trees.",
-   "frame": "Wide: @pandu at frame left and @madri at frame right walking side by side beneath a blossoming ashoka by a lotus pool, both inside the centre band; Madri in her parrot-green sari, fully dressed.",
+   "frame": "Wide: @pandu at frame left and @madri at frame right walking side by side beneath a blossoming ashoka by a lotus pool, both inside the centre band; Madri in a fine light green cotton sari, opaque, fully dressed (her passport spring-grove look).",
    "motion": [
     "0-5s: they walk toward camera; she laughs; petals drift down."
    ],
@@ -136,7 +134,6 @@
    "dialogue": [],
    "grade": "B",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
    "ref": "",
    "canon": {
     "lines": "14719-14722",
@@ -165,7 +162,7 @@
    "camera": "Close-up, 85mm, slow push-in",
    "lens_mm": 85,
    "camera_move": "slow_push",
-   "action": "Looking at @madri, @pandu forgets the sage's curse.",
+   "action": "Looking at Madri, @pandu forgets the sage's curse.",
    "frame": "Close-up of @pandu facing frame right, his gaze fixed past camera on her, the old shadow of the curse gone from his face; blossom soft behind him.",
    "motion": [
     "0-5s: camera eases in; his face warms; the bird sound thins."
@@ -174,7 +171,6 @@
    "dialogue": [],
    "grade": "A",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
    "ref": "",
    "canon": {
     "lines": "14722-14727",
@@ -213,7 +209,6 @@
    "dialogue": [],
    "grade": "A",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
    "ref": "",
    "canon": {
     "lines": "14725-14726",
@@ -252,7 +247,6 @@
    "dialogue": [],
    "grade": "A",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
    "ref": "",
    "canon": {
     "lines": "14727-14730",
@@ -293,7 +287,6 @@
    "dialogue": [],
    "grade": "S",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
    "ref": "",
    "canon": {
     "lines": "14730-14734",
@@ -332,7 +325,6 @@
    "dialogue": [],
    "grade": "S",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
    "ref": "",
    "canon": {
     "lines": "14738-14739",
@@ -377,7 +369,6 @@
    ],
    "grade": "A",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
    "ref": "",
    "canon": {
     "lines": "14739-14742",
@@ -421,7 +412,6 @@
    ],
    "grade": "A",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
    "ref": "",
    "canon": {
     "lines": "14742-14744",
@@ -467,7 +457,6 @@
    ],
    "grade": "A",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
    "ref": "",
    "canon": {
     "lines": "14762-14765",
@@ -496,7 +485,7 @@
    "camera": "Close-up, 85mm, locked",
    "lens_mm": 85,
    "camera_move": "locked",
-   "action": "@madri asks @kunti to raise her sons as her own; she will follow him.",
+   "action": "@madri asks Kunti to raise her sons as her own; she will follow him.",
    "frame": "Close-up of @madri facing frame right, steady now, tears drying, her eyes on Kunti just off frame right.",
    "motion": [
     "0-6s: she speaks, calm and final."
@@ -505,7 +494,7 @@
    "dialogue": [
     {
      "who": "@madri",
-     "line": "Thou, O Kunti, shalt be able to bring my sons up as if they were thine.",
+     "line": "Thou, O Kunti, shall be able to bring my sons up as if they were thine.",
      "lang": "hi",
      "lines": "14773-14774",
      "on_screen": true
@@ -513,7 +502,6 @@
    ],
    "grade": "S",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
    "ref": "",
    "canon": {
     "lines": "14765-14778",
@@ -549,7 +537,6 @@
    "dialogue": [],
    "grade": "A",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
    "ref": "",
    "canon": {
     "lines": "14776-14778",
@@ -593,7 +580,6 @@
    "dialogue": [],
    "grade": "S",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
    "ref": "",
    "canon": {
     "lines": "14782-14784, 14856-14859",
@@ -636,7 +622,6 @@
    "grade": "B",
    "route": "ai",
    "route_note": "Night sky and peaks plate from our L_Himalaya painted key frame; the sparks are FX on top. No characters, no fire source in frame.",
-   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
    "ref": "",
    "canon": {
     "lines": "14782-14784",

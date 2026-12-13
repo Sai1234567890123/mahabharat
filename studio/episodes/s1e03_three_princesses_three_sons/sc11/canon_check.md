@@ -32,10 +32,14 @@ Status: **v1 draft (claude, 2026-12-13)**. Shot by shot against Ganguli; sai sig
 
 ## Questions for sai
 
-1. Satyavati's mourning dress: the episode checklist says white from sc09 to sc14, her passport says she keeps the turmeric sari without the forehead chain. Frames here say only "mourning dress"; which one?
+1. Satyavati's mourning dress: settled in review (2026-12-13) for the episode checklist; S01 now says plain white mourning cloth, forehead chain off (see the sc09 note).
 
 ## Look checklist
 
 - [ ] No text in frame; dialogue is subtitled in the edit only.
 - [ ] Vyasa uses the passport's "Vyasa at the niyoga" age variant (dark visage, copper locks, grim beard), grim, not monstrous.
 - [ ] Clay or bronze oil lamps only; no candles, no glass.
+
+## Review fixes (2026-12-13)
+
+- **Satyavati's dress (S01):** 'mourning dress' -> plain white mourning cloth, forehead chain off, as in sc09-sc10. The episode look checklist (`../canon_check.md`, "Mourning") states the rule: white cloth for the family after Vichitravirya's death, Satyavati in white from sc09 to sc14. Where it speaks it wins over `cast/satyavati/passport.md` (which keeps the turmeric sari after the death); before the death the passport holds.

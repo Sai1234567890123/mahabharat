@@ -19,7 +19,7 @@ Status: **v1 draft (claude, 2026-12-13)**. Shot by shot against Ganguli; sai sig
 | S06 | 6 | He rises to speak before the chiefs. | 12369-12371 | canon |  |
 | S07 | 10 | First vow: her son shall be king. | 12369-12375 | canon | Verbatim, trimmed. |
 | S08 | 4 | The elders look at one another. | 12371-12375 | dramatised | Reaction is ours. |
-| S09 | 9 | The chief's second doubt: your children. | 12375-12387 | canon | Two vows, not one, as in Ganguli. |
+| S09 | 9 | The chief's second doubt: your children. | 12375-12387 | canon | Two vows, not one, as in Ganguli. Chief's line verbatim, trimmed (12383-12387). |
 | S10 | 5 | Devavrata decides. | 12391-12393 | canon |  |
 | S11 | 12 | Second vow: lifelong brahmacharya, before the kings. | 12391-12398 | canon | White-gold flash is 2D FX; no storm. |
 | S12 | 5 | 'I bestow my daughter!' | 12402-12404 | canon |  |

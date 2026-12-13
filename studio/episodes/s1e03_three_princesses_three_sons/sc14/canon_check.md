@@ -12,9 +12,9 @@ Status: **v1 draft (claude, 2026-12-13)**. Shot by shot against Ganguli; sai sig
 
 | Shot | Dur | What we show | Ganguli lines | Verdict | Note |
 |---|---|---|---|---|---|
-| S01 | 5 | Asked a second time, Ambika turns away, remembering the Rishi's grim face and odour. | 13050-13054 | canon | Satyavati's request is reported in Ganguli (13050-13051); she stays off-frame. |
+| S01 | 5 | Asked a second time, Ambika turns away, remembering the Rishi's grim face and odour. | 13050-13054 | canon | Satyavati's request is reported in Ganguli (13050-13051); she stays off-frame left (her voice only). |
 | S02 | 5 | Ambika takes off her gold necklace and fastens it on her maid. | 13054-13055 | canon |  |
-| S03 | 4 | Gold bangles slide onto the maid's wrists and jasmine is set in her plait. | 13055 | canon | 'decked with her own ornaments' (13055); the pieces are Ambika's (both passports). |
+| S03 | 4 | The maid's wrists now carry Ambika's gold bangles; jasmine is in her plait. | 13055 | canon | 'decked with her own ornaments' (13055); the pieces are Ambika's (both passports). |
 | S04 | 4 | The maid waits alone in the chamber in her mistress's gold. | 13055-13056 | dramatised | Her waiting is implied by 'when the Vyasa arrived' (13056). |
 | S05 | 5 | Vyasa enters and the maid rises and salutes him with joined palms. | 13056 | canon | 'the maid rose up and saluted him' (13056): the one touch-free gesture the episode allows. |
 | S06 | 7 | The maid offers Vyasa water and a seat, and sits near him when he asks. | 13056-13058 | canon |  |
@@ -43,3 +43,9 @@ Status: **v1 draft (claude, 2026-12-13)**. Shot by shot against Ganguli; sai sig
 - [ ] Niyoga: fully clothed, no touch beyond the maid's salute and the water vessel; the night is never shown (cut on the lamp or the closed door).
 - [ ] Vyasa uses the passport's "Vyasa at the niyoga" age variant (dark visage, copper locks, grim beard), grim, not monstrous.
 - [ ] Clay or bronze oil lamps only; no candles, no glass.
+
+## Review fixes (2026-12-13)
+
+- **S03:** no longer shows hands sliding bangles on or setting jasmine (bible: no small objects handled in close-up); the insert holds on the finished look.
+- **S01:** the 'door at frame left' is removed; in this chamber the door is RIGHT (S05, sc12).
+- **Satyavati's dress (S10):** 'mourning dress' -> plain white mourning cloth under the shawl. The episode look checklist (`../canon_check.md`, "Mourning") states the rule: white cloth for the family after Vichitravirya's death, Satyavati in white from sc09 to sc14. Where it speaks it wins over `cast/satyavati/passport.md` (which keeps the turmeric sari after the death); before the death the passport holds.

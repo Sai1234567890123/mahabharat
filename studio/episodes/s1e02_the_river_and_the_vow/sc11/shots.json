@@ -67,7 +67,6 @@
    "dialogue": [],
    "grade": "B",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
    "ref": "",
    "canon": {
     "lines": "12236-12237",
@@ -111,7 +110,6 @@
    ],
    "grade": "B",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
    "ref": "",
    "canon": {
     "lines": "12237",
@@ -146,7 +144,6 @@
    "grade": "B",
    "route": "ai",
    "route_note": "Pool surface plate (water): image-to-video from our L_Ganga render; the silver rings are our 2D FX on top.",
-   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
    "ref": "",
    "canon": {
     "lines": "12237-12238",
@@ -182,7 +179,6 @@
    "dialogue": [],
    "grade": "S",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
    "ref": "",
    "canon": {
     "lines": "12237-12240",
@@ -219,7 +215,6 @@
    "dialogue": [],
    "grade": "A",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
    "ref": "",
    "canon": {
     "lines": "12239-12241",
@@ -264,7 +259,6 @@
    ],
    "grade": "S",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
    "ref": "",
    "canon": {
     "lines": "12241-12245",
@@ -310,7 +304,6 @@
    ],
    "grade": "A",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
    "ref": "",
    "canon": {
     "lines": "12245-12246",
@@ -347,7 +340,7 @@
    "dialogue": [
     {
      "who": "@ganga",
-     "line": "Whatever branches of knowledge are known to Usanas, this one knoweth completely, and so all the Sastras that the son of Angiras knoweth.",
+     "line": "Whatever branches of knowledge are known to Usanas, this one knoweth completely. And so is he the master of all those Sastras that the son of Angiras knoweth.",
      "lang": "hi",
      "lines": "12249-12251",
      "on_screen": false
@@ -355,7 +348,6 @@
    ],
    "grade": "B",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
    "ref": "",
    "canon": {
     "lines": "12248-12251",
@@ -399,7 +391,6 @@
    ],
    "grade": "A",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
    "ref": "",
    "canon": {
     "lines": "12246-12256",
@@ -436,7 +427,6 @@
    "dialogue": [],
    "grade": "S",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
    "ref": "",
    "canon": {
     "lines": "12256-12257",
@@ -475,7 +465,6 @@
    "dialogue": [],
    "grade": "A",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
    "ref": "",
    "canon": {
     "lines": "12256-12257",
@@ -504,7 +493,7 @@
    "camera": "Extreme wide, 24mm, slow push-in on the court",
    "lens_mm": 24,
    "camera_move": "slow_push",
-   "action": "In Hastinapura @shantanu summons all the Pauravas and installs @devavrata as heir-apparent.",
+   "action": "In Hastinapura's white throne hall the Pauravas gather for @devavrata's installation as heir-apparent before @shantanu.",
    "frame": "Extreme wide of the white-marble throne hall, Paurava nobles and citizens packed at the edges; at centre, small, @shantanu before the throne and @devavrata kneeling before him; petals falling from the galleries.",
    "motion": [
     "0-7s: slow push-in across the crowd; petals drift."
@@ -514,7 +503,6 @@
    "grade": "B",
    "route": "ai",
    "route_note": "Crowd plate: image-to-video from our L_Hastinapur throne-hall render with an instanced crowd. Shantanu and Devavrata are 3D hero renders composited at centre.",
-   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
    "ref": "",
    "canon": {
     "lines": "12257-12261",
@@ -553,7 +541,6 @@
    "dialogue": [],
    "grade": "A",
    "route": "3d",
-   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
    "ref": "",
    "canon": {
     "lines": "12260-12261",
@@ -599,7 +586,6 @@
    ],
    "grade": "A",
    "route": "3d",
-   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
    "ref": "",
    "canon": {
     "lines": "12261-12264",

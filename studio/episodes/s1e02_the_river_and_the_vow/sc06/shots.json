@@ -67,7 +67,6 @@
    "dialogue": [],
    "grade": "A",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
    "ref": "",
    "canon": {
     "lines": "11973-11975",
@@ -112,7 +111,6 @@
    ],
    "grade": "S",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
    "ref": "",
    "canon": {
     "lines": "11975-11978",
@@ -149,7 +147,7 @@
    "dialogue": [
     {
      "who": "@ganga",
-     "line": "Nor shalt thou ever address me unkindly. I shall certainly leave thee the moment thou interferest with me or speakest to me an unkind word.",
+     "line": "Nor shall thou ever address me unkindly. I shall certainly leave thee the moment thou interferest with me or speakest to me an unkind word.",
      "lang": "hi",
      "lines": "11979-11981",
      "on_screen": true
@@ -157,7 +155,6 @@
    ],
    "grade": "A",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
    "ref": "",
    "canon": {
     "lines": "11979-11981",
@@ -196,7 +193,6 @@
    "dialogue": [],
    "grade": "B",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
    "ref": "",
    "canon": {
     "lines": "11981-11982",
@@ -243,7 +239,6 @@
    ],
    "grade": "A",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
    "ref": "",
    "canon": {
     "lines": "11981-11982",
@@ -280,7 +275,6 @@
    "dialogue": [],
    "grade": "B",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
    "ref": "",
    "canon": {
     "lines": "11982-11984",
@@ -318,7 +312,6 @@
    "dialogue": [],
    "grade": "B",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
    "ref": "",
    "canon": {
     "lines": "11982-11985",
@@ -357,7 +350,6 @@
    "dialogue": [],
    "grade": "B",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
    "ref": "",
    "canon": {
     "lines": "11993-11995",
@@ -396,7 +388,6 @@
    "dialogue": [],
    "grade": "B",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
    "ref": "",
    "canon": {
     "lines": "11984-11988",
@@ -443,7 +434,6 @@
    ],
    "grade": "B",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
    "ref": "",
    "canon": {
     "lines": "11985-11995",
@@ -488,7 +478,6 @@
    "grade": "C",
    "route": "ai",
    "route_note": "Landscape time-lapse (establishing wide): image-to-video from four of our own Unreal renders of L_Ganga in four seasons, used as key frames. No characters.",
-   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
    "ref": "",
    "canon": {
     "lines": "11995-11997",
@@ -523,7 +512,6 @@
    "dialogue": [],
    "grade": "A",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
    "ref": "",
    "canon": {
     "lines": "11973-11975",

@@ -40,3 +40,7 @@ Status: **v1 draft (Claude, 2026-12-13)**. Shot by shot against Ganguli; sai sig
 - [ ] No crowd in any close shot; crowds and kings only in wides.
 - [ ] No gore: arrows strike wood, shields and armour; deaths only by light, silhouette and sound.
 - [ ] No text in frame; names and dialogue subtitled in the edit only.
+
+## Review fixes (2026-12-13)
+
+- **S09, S10, S12 route notes** now say nothing 3D is added on top (Decision A).

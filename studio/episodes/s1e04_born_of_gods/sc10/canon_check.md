@@ -38,7 +38,7 @@ No popular non-Ganguli version touches this scene beyond what `../canon_check.md
 
 ## Questions for sai
 
-1. Kunti's look on Shatashringa: S02 dresses her in plain undyed cloth with no ornaments (she gave them away in sc09, 14027-14028); her young-queen passport has the coral-red silk. Needs a forest variant?
+1. Kunti's look on Shatashringa: her passport already has a forest row (ornaments given away, 14027-14028: plain coral cotton). Review fix: S02 now uses it, as sc12 and sc14 do. Undyed cloth is kept for the widow years.
 
 ## Look checklist
 
@@ -47,3 +47,8 @@ No popular non-Ganguli version touches this scene beyond what `../canon_check.md
 - [ ] No crowds in close shots; crowds only in the `ai` wides.
 - [ ] Vedic-era material culture: timber, lime, thatch, cloth, gold; no stirrups or horned saddles.
 - [ ] Every subject inside the 9:16 centre band for Shorts.
+
+## Review fixes (cross-scene check, 2026-12-13)
+
+- S02: Kunti in a plain coral cotton sari, no ornaments (passport forest row), not undyed cloth.
+- S01: "prayer flags" (a later Himalayan Buddhist custom) replaced by a hung cloth at a hut door (Vedic-era rule).

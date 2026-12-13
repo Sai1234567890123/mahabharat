@@ -47,3 +47,10 @@ No popular non-Ganguli version touches this scene beyond what `../canon_check.md
 - [ ] No crowds in close shots; crowds only in the `ai` wides.
 - [ ] Vedic-era material culture: timber, lime, thatch, cloth, gold; no stirrups or horned saddles.
 - [ ] Every subject inside the 9:16 centre band for Shorts.
+
+## Review fixes (cross-scene check, 2026-12-13)
+
+- S11, S13: Pandu's "hunting dress" is now the passport's hunter-king dress (teal cloth band in place of the crown, gold cuirass), matching sc08 and sc09.
+- S11: "on his right / on his left" (he walks toward camera, so his right is frame left) changed to frame right / frame left, to match the staging.
+- S07: Bhishma is not visible at that size, so the action names him without an `@` tag.
+- S02, S05: the garland is jasmine and white lotus, not marigold (marigold reached India only in the 16th century; Vedic-era rule).

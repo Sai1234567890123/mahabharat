@@ -68,7 +68,6 @@
    "grade": "B",
    "route": "ai",
    "route_note": "Palace and sky plate only, image-to-video from our UE L_Hastinapur render; Vyasa is a small 3D figure composited on top.",
-   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
    "ref": "",
    "canon": {
     "lines": "13618-13620",
@@ -106,7 +105,6 @@
    "dialogue": [],
    "grade": "B",
    "route": "3d",
-   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
    "ref": "",
    "canon": {
     "lines": "13618-13620",
@@ -126,7 +124,8 @@
    "scene": "11",
    "dur": 6,
    "chars": [
-    "@vyasa"
+    "@vyasa",
+    "@gandhari"
    ],
    "beat": "setup",
    "shot_type": "close_up",
@@ -152,7 +151,6 @@
    ],
    "grade": "B",
    "route": "3d",
-   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
    "ref": "",
    "canon": {
     "lines": "13620-13622",
@@ -163,7 +161,8 @@
     "set": "HST",
     "at": "left",
     "stage": {
-     "@vyasa": "left"
+     "@vyasa": "left",
+     "@gandhari": "background"
     }
    }
   },
@@ -189,7 +188,6 @@
    "dialogue": [],
    "grade": "C",
    "route": "3d",
-   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
    "ref": "",
    "canon": {
     "lines": "13622-13624",
@@ -235,7 +233,6 @@
    ],
    "grade": "A",
    "route": "3d",
-   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
    "ref": "",
    "canon": {
     "lines": "13624-13626",
@@ -274,7 +271,6 @@
    "dialogue": [],
    "grade": "A",
    "route": "3d",
-   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
    "ref": "",
    "canon": {
     "lines": "13626-13628",
@@ -312,7 +308,6 @@
    "dialogue": [],
    "grade": "A",
    "route": "3d",
-   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
    "ref": "",
    "canon": {
     "lines": "13628-13630",
@@ -359,7 +354,6 @@
    ],
    "grade": "S",
    "route": "3d",
-   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
    "ref": "",
    "canon": {
     "lines": "13630-13633",
@@ -405,7 +399,6 @@
    ],
    "grade": "A",
    "route": "3d",
-   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
    "ref": "",
    "canon": {
     "lines": "13633-13638",
@@ -451,7 +444,6 @@
    ],
    "grade": "S",
    "route": "3d",
-   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
    "ref": "",
    "canon": {
     "lines": "13638-13642",
@@ -489,7 +481,6 @@
    "dialogue": [],
    "grade": "S",
    "route": "3d",
-   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
    "ref": "",
    "canon": {
     "lines": "13642, 13646-13648, 13733-13735",
@@ -526,7 +517,6 @@
    "dialogue": [],
    "grade": "B",
    "route": "3d",
-   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
    "ref": "",
    "canon": {
     "lines": "13733-13737",
@@ -571,7 +561,6 @@
    ],
    "grade": "A",
    "route": "3d",
-   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
    "ref": "",
    "canon": {
     "lines": "13737-13750",
@@ -618,7 +607,6 @@
    ],
    "grade": "S",
    "route": "3d",
-   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
    "ref": "",
    "canon": {
     "lines": "13751-13758",
@@ -654,7 +642,6 @@
    "dialogue": [],
    "grade": "B",
    "route": "3d",
-   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
    "ref": "",
    "canon": {
     "lines": "13648-13650",
@@ -689,7 +676,6 @@
    "dialogue": [],
    "grade": "B",
    "route": "3d",
-   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
    "ref": "",
    "canon": {
     "lines": "13650-13653",

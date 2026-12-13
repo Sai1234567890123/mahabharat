@@ -72,8 +72,7 @@
    ],
    "grade": "B",
    "route": "ai",
-   "route_note": "Drive from our Unreal L_Hastinapur layout render (depth + first frame, white-marble re-skin). No named character in frame; the terrace figures of S02 are 3D.",
-   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "route_note": "Drive from our Unreal L_Hastinapur layout render (depth + first frame, white-marble re-skin). Nothing 3D is added on top: no named character in frame (the terrace figures of S02 are 3D).",
    "ref": "",
    "canon": {
     "lines": "12432-12459, 12471-12473",
@@ -109,7 +108,6 @@
    "dialogue": [],
    "grade": "C",
    "route": "3d",
-   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
    "ref": "",
    "canon": {
     "lines": "12437, 12455-12459",
@@ -148,7 +146,6 @@
    "dialogue": [],
    "grade": "B",
    "route": "3d",
-   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
    "ref": "",
    "canon": {
     "lines": "12437",
@@ -183,7 +180,6 @@
    "dialogue": [],
    "grade": "C",
    "route": "3d",
-   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
    "ref": "",
    "canon": {
     "lines": "12437",
@@ -227,7 +223,6 @@
    ],
    "grade": "B",
    "route": "3d",
-   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
    "ref": "",
    "canon": {
     "lines": "12473-12475",
@@ -257,7 +252,7 @@
    "lens_mm": 35,
    "camera_move": "locked",
    "action": "@bhishma enters the inner hall and stands before @satyavati with joined palms.",
-   "frame": "Inner hall, carved sandstone pillars, morning light through a lattice: @satyavati (dowager queen in her late forties, dusky skin, a single silver streak at the left temple, heavy low knot, sari with the end over her hair) seated on a low seat at frame left facing right; @bhishma walks in from frame right and stops, palms joined.",
+   "frame": "Inner hall, carved sandstone pillars, morning light through a lattice: @satyavati (dowager queen in her late forties, dusky skin, a single silver streak at the left temple, heavy low knot, turmeric-yellow silk sari with a dark-maroon and gold border, the end over her hair) seated on a low seat at frame left facing right; @bhishma walks in from frame right and stops, palms joined.",
    "motion": [
     "0-4s: @bhishma walks in from frame right and stops.",
     "4-6s: he joins his palms; @satyavati looks up."
@@ -266,7 +261,6 @@
    "dialogue": [],
    "grade": "B",
    "route": "3d",
-   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
    "ref": "",
    "canon": {
     "lines": "12471-12473, 12478-12479",
@@ -311,7 +305,6 @@
    ],
    "grade": "A",
    "route": "3d",
-   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
    "ref": "",
    "canon": {
     "lines": "12475-12480",
@@ -349,7 +342,6 @@
    "dialogue": [],
    "grade": "B",
    "route": "3d",
-   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
    "ref": "",
    "canon": {
     "lines": "12478-12479",
@@ -386,7 +378,6 @@
    "dialogue": [],
    "grade": "B",
    "route": "3d",
-   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
    "ref": "",
    "canon": {
     "lines": "12478-12480",
@@ -424,7 +415,6 @@
    "dialogue": [],
    "grade": "A",
    "route": "3d",
-   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
    "ref": "",
    "canon": {
     "lines": "12479-12480",
@@ -461,7 +451,6 @@
    "dialogue": [],
    "grade": "A",
    "route": "3d",
-   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
    "ref": "",
    "canon": {
     "lines": "12479-12480",
@@ -490,7 +479,7 @@
    "lens_mm": 50,
    "camera_move": "locked",
    "action": "On the terrace @satyavati watches the dust of the one chariot on the road.",
-   "frame": "Medium of @satyavati at the terrace rail at frame left, facing frame right, the end of her sari over her hair; beyond her, soft and far, the gold dust line on the road.",
+   "frame": "Medium of @satyavati at the terrace rail at frame left, facing frame right, the end of her turmeric-yellow sari over her hair; beyond her, soft and far, the gold dust line on the road.",
    "motion": [
     "0-6s: she watches; the wind lifts the end of her sari; she does not move."
    ],
@@ -498,7 +487,6 @@
    "dialogue": [],
    "grade": "B",
    "route": "3d",
-   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
    "ref": "",
    "canon": {
     "lines": "12479-12480",

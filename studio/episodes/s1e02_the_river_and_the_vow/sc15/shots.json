@@ -7,7 +7,7 @@
  "location": "The fisher landing on the Yamuna (S01-S02), the road across the plain, then the Hastinapura throne hall at sunset where Santanu receives them, darkening to night for the coda.",
  "status": "draft (claude, 2026-12-13); sai approves the scene list and grades",
  "route_status": "proposed 2026-12-13; sai approves (decision A: AI only for establishing_wide, crowd, sky, water)",
- "screen_direction": "Devavrata (now named Bhishma) LEFT facing right; Santanu RIGHT on the throne facing left; Satyavati beside Devavrata, then beside Santanu at the throne from S09. The chariot travels left to right toward Hastinapura.",
+ "screen_direction": "Devavrata (now named Bhishma) LEFT facing right; Santanu RIGHT on the throne facing left; Satyavati beside Devavrata, then beside Santanu at the throne from S09. The chariot travels RIGHT to LEFT toward Hastinapura (river to city is right to left, as in sc12 S13; city to river is left to right in sc04 S10 and sc14 S01).",
  "scenes": [
   {
    "id": "15",
@@ -76,7 +76,6 @@
    ],
    "grade": "A",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
    "ref": "",
    "canon": {
     "lines": "12407-12408",
@@ -116,7 +115,6 @@
    "dialogue": [],
    "grade": "B",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
    "ref": "",
    "canon": {
     "lines": "12412-12413",
@@ -147,16 +145,15 @@
    "lens_mm": 24,
    "camera_move": "track",
    "action": "The chariot crosses the plain toward Hastinapura at sunset.",
-   "frame": "A single royal chariot small on a long road across golden plains, travelling left to right; Hastinapura's white terraces on a hill at frame right in soft haze, the sun low behind; a glowing dust trail.",
+   "frame": "A single royal chariot small on a long road across golden plains, travelling right to left; Hastinapura's white terraces on a hill at frame left in soft haze, the sun low behind; a glowing dust trail.",
    "motion": [
-    "0-8s: slow track with the chariot left to right; the city grows on the hill."
+    "0-8s: slow track with the chariot right to left; the city grows on the hill."
    ],
    "sound": "Wheels, hooves, the drone warming.",
    "dialogue": [],
    "grade": "B",
    "route": "ai",
    "route_note": "Landscape and city plate (establishing wide): image-to-video from our L_Hastinapur render. The chariot, horses, Devavrata and Satyavati are 3D, composited.",
-   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
    "ref": "",
    "canon": {
     "lines": "12413",
@@ -195,7 +192,6 @@
    "dialogue": [],
    "grade": "B",
    "route": "3d",
-   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
    "ref": "",
    "canon": {
     "lines": "12413-12414",
@@ -216,7 +212,11 @@
    "id": "S05",
    "scene": "15",
    "dur": 6,
-   "chars": [],
+   "chars": [
+    "@devavrata",
+    "@satyavati",
+    "@shantanu"
+   ],
    "beat": "reaction",
    "shot_type": "crowd",
    "panel": "he_is_really_bhishma",
@@ -224,7 +224,7 @@
    "lens_mm": 35,
    "camera_move": "locked",
    "action": "The assembled kings applaud the deed: he is really Bhishma.",
-   "frame": "Wide across the rows of seated kings in the hall, crowns and white cotton, rising and raising their hands; the throne and the kneeling prince far and soft at frame right.",
+   "frame": "Wide across the rows of seated kings in the hall, crowns and white cotton, rising and raising their hands; far and soft at frame right, @shantanu on the throne, @devavrata kneeling before him and @satyavati behind him.",
    "motion": [
     "0-3s: the first kings rise.",
     "3-6s: applause spreads along the rows."
@@ -242,7 +242,6 @@
    "grade": "B",
    "route": "ai",
    "route_note": "Crowd plate of the kings: image-to-video from our L_Hastinapur throne-hall render with instanced seated kings. No hero in the plate; the throne group is a 3D pass.",
-   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
    "ref": "",
    "canon": {
     "lines": "12414-12416",
@@ -251,7 +250,11 @@
    "blockout": {
     "set": "HST",
     "at": "background",
-    "stage": {}
+    "stage": {
+     "@devavrata": "background",
+     "@satyavati": "background",
+     "@shantanu": "background"
+    }
    }
   },
   {
@@ -268,7 +271,7 @@
    "lens_mm": 85,
    "camera_move": "locked",
    "action": "@shantanu rises from the throne, gratified, and looks at his son.",
-   "frame": "Close-up of @shantanu at frame RIGHT, facing left, rising; pride and sorrow together in his eyes; sunset gold on the plum silk at his shoulder.",
+   "frame": "Close-up of @shantanu right of centre, inside the centre band, facing left, rising; pride and sorrow together in his eyes; sunset gold on the plum silk at his shoulder.",
    "motion": [
     "0-5s: he rises and steps down toward his son."
    ],
@@ -276,7 +279,6 @@
    "dialogue": [],
    "grade": "A",
    "route": "3d",
-   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
    "ref": "",
    "canon": {
     "lines": "12416-12417",
@@ -330,7 +332,6 @@
    ],
    "grade": "S",
    "route": "3d",
-   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
    "ref": "",
    "canon": {
     "lines": "12417-12420",
@@ -360,7 +361,7 @@
    "lens_mm": 85,
    "camera_move": "locked",
    "action": "@devavrata lifts his head, steady, a prince with no throne and no sons who will choose his own death.",
-   "frame": "Close-up of @devavrata at frame LEFT facing right, sunset gold on his face, a white flower still caught in his knot; eyes steady.",
+   "frame": "Close-up of @devavrata left of centre, inside the centre band, facing right, sunset gold on his face, a white flower still caught in his knot; eyes steady.",
    "motion": [
     "0-6s: he raises his head slowly and meets his father's eyes."
    ],
@@ -368,7 +369,6 @@
    "dialogue": [],
    "grade": "S",
    "route": "3d",
-   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
    "ref": "",
    "canon": {
     "lines": "12417-12420",
@@ -407,15 +407,14 @@
    "dialogue": [
     {
      "who": "@vyasa",
-     "line": "Of Satyavati was born to Santanu a son named Chitrangada, and another named Vichitravirya.",
+     "line": "Soon after was born of Satyavati an intelligent and heroic son of Santanu named Chitrangada. The lord Santanu also begat upon Satyavati another son named Vichitravirya.",
      "lang": "hi",
-     "lines": "12432-12437",
+     "lines": "12433-12437",
      "on_screen": false
     }
    ],
    "grade": "B",
    "route": "3d",
-   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
    "ref": "",
    "canon": {
     "lines": "12432-12437",
@@ -454,15 +453,14 @@
    "dialogue": [
     {
      "who": "@vyasa",
-     "line": "And the wise king Santanu realised the inevitable influence of Time, and ascended to heaven.",
+     "line": "Before Vichitravirya attained to majority, the wise king Santanu realised the inevitable influence of Time.",
      "lang": "hi",
-     "lines": "12438-12440",
+     "lines": "12437-12439",
      "on_screen": false
     }
    ],
    "grade": "A",
    "route": "3d",
-   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
    "ref": "",
    "canon": {
     "lines": "12438-12440",

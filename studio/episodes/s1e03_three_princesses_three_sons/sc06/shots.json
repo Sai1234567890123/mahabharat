@@ -66,7 +66,6 @@
    "grade": "C",
    "route": "ai",
    "route_note": "Forest, river and sky plate only, image-to-video from our own Unreal L_Ganga layout render (depth + first frame, painted sky). The chariot is a 3D proxy composited on top; no named character is readable at this size.",
-   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
    "ref": "",
    "canon": {
     "lines": "12582-12585",
@@ -94,8 +93,8 @@
    "camera": "Wide, 35mm, tracking alongside the chariot",
    "lens_mm": 35,
    "camera_move": "track",
-   "action": "@bhishma drives the chariot along the hill road; the three princesses sit behind him under the canopy.",
-   "frame": "Wide side-on: the open chariot moving frame right to left along a dusty hill road, no stirrups, no saddle; @bhishma standing at the front, reins in hand, silver-banded bow upright beside him; behind him under a small cloth canopy @ambalika (sprout-green), @ambika (indigo) and @amba (safflower red) seated, Amba at the rear, looking back the way they came.",
+   "action": "@bhishma rides home along the hill road beside his charioteer; the three princesses sit behind him under the canopy.",
+   "frame": "Wide side-on: the open chariot moving frame right to left along a dusty hill road, no stirrups, no saddle; @bhishma standing at the front beside the charioteer, who holds the reins, his silver-banded bow upright in his left hand; behind him under a small cloth canopy @ambalika (sprout-green), @ambika (indigo) and @amba (safflower red) seated, Amba at the rear, looking back the way they came.",
    "motion": [
     "0-5s: camera tracks with the chariot; wheels throw dust, the canopy cloth flutters.",
     "5-7s: @amba turns her head to look back over the road."
@@ -104,7 +103,6 @@
    "dialogue": [],
    "grade": "B",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
    "ref": "",
    "canon": {
     "lines": "12582-12586",
@@ -146,7 +144,6 @@
    "dialogue": [],
    "grade": "A",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
    "ref": "",
    "canon": {
     "lines": "12586-12588",
@@ -186,7 +183,6 @@
    "dialogue": [],
    "grade": "A",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
    "ref": "",
    "canon": {
     "lines": "12586-12588",
@@ -222,7 +218,6 @@
    "grade": "C",
    "route": "ai",
    "route_note": "City, river and sky plate, image-to-video from our Unreal L_Hastinapur render (depth + first frame). Garlands added as 3D cards; no named character in frame.",
-   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
    "ref": "",
    "canon": {
     "lines": "12591-12594",
@@ -255,7 +250,6 @@
    "dialogue": [],
    "grade": "C",
    "route": "3d",
-   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
    "ref": "",
    "canon": {
     "lines": "12593-12594",
@@ -299,7 +293,6 @@
    ],
    "grade": "B",
    "route": "3d",
-   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
    "ref": "",
    "canon": {
     "lines": "12593-12596; B05 20677-20680",
@@ -340,7 +333,6 @@
    "dialogue": [],
    "grade": "A",
    "route": "3d",
-   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
    "ref": "",
    "canon": {
     "lines": "12594-12596",
@@ -387,7 +379,6 @@
    ],
    "grade": "S",
    "route": "3d",
-   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
    "ref": "",
    "canon": {
     "lines": "12594-12599",
@@ -432,7 +423,6 @@
    ],
    "grade": "A",
    "route": "3d",
-   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
    "ref": "",
    "canon": {
     "lines": "12599-12601",
@@ -468,7 +458,6 @@
    "dialogue": [],
    "grade": "A",
    "route": "3d",
-   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
    "ref": "",
    "canon": {
     "lines": "12601-12603",
@@ -505,7 +494,6 @@
    "dialogue": [],
    "grade": "B",
    "route": "3d",
-   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
    "ref": "",
    "canon": {
     "lines": "12602-12604",
@@ -551,7 +539,6 @@
    ],
    "grade": "A",
    "route": "3d",
-   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
    "ref": "",
    "canon": {
     "lines": "12601-12605",
@@ -590,7 +577,6 @@
    "dialogue": [],
    "grade": "A",
    "route": "3d",
-   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
    "ref": "",
    "canon": {
     "lines": "12604-12605",

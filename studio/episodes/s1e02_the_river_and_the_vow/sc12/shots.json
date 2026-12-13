@@ -75,7 +75,6 @@
    "grade": "B",
    "route": "ai",
    "route_note": "Water and far-bank plate only: image-to-video from our L_Ganga render re-dressed as the Yamuna. Shantanu on the bank is 3D, composited.",
-   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
    "ref": "",
    "canon": {
     "lines": "12268-12269",
@@ -112,7 +111,6 @@
    "dialogue": [],
    "grade": "B",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
    "ref": "",
    "canon": {
     "lines": "12269-12271",
@@ -149,7 +147,6 @@
    "dialogue": [],
    "grade": "C",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
    "ref": "",
    "canon": {
     "lines": "12270-12272",
@@ -177,7 +174,7 @@
    "lens_mm": 85,
    "camera_move": "slow_push",
    "action": "In her ferry boat, black-eyed @satyavati looks up from the oar toward the bank.",
-   "frame": "Close-up of @satyavati seated in a small plank boat on the RIGHT, facing frame left: faded turmeric-yellow cotton sari with a dark-maroon edge tucked up for rowing, a single long plait over one shoulder tied with red thread, a small river pearl on a black cord at her throat, large black eyes; one hand on the steering oar; river light rippling on her face.",
+   "frame": "Close-up of @satyavati seated in a small plank boat right of centre, inside the centre band, facing frame left: faded turmeric-yellow cotton sari with a dark-maroon edge tucked up for rowing, a single long plait over one shoulder tied with red thread, a small river pearl on a black cord at her throat, large black eyes; one hand on the steering oar; river light rippling on her face.",
    "motion": [
     "0-4s: she draws the oar through the water.",
     "4-7s: she senses someone and looks up toward frame left; push-in settles on her eyes."
@@ -186,7 +183,6 @@
    "dialogue": [],
    "grade": "S",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
    "ref": "",
    "canon": {
     "lines": "12272-12273",
@@ -232,7 +228,6 @@
    ],
    "grade": "B",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
    "ref": "",
    "canon": {
     "lines": "12273-12275",
@@ -269,7 +264,7 @@
    "dialogue": [
     {
      "who": "@satyavati",
-     "line": "Blest be thou! I am the daughter of the chief of the fishermen. At his command, I row passengers across this river in my boat.",
+     "line": "Blest be thou! I am the daughter of the chief of the fishermen. At his command, I am engaged in rowing passengers across this river in my boat.",
      "lang": "hi",
      "lines": "12275-12277",
      "on_screen": true
@@ -277,7 +272,6 @@
    ],
    "grade": "A",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
    "ref": "",
    "canon": {
     "lines": "12275-12277",
@@ -314,7 +308,6 @@
    "dialogue": [],
    "grade": "A",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
    "ref": "",
    "canon": {
     "lines": "12277-12279",
@@ -353,7 +346,6 @@
    "dialogue": [],
    "grade": "B",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
    "ref": "",
    "canon": {
     "lines": "12279-12281",
@@ -400,7 +392,6 @@
    ],
    "grade": "A",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
    "ref": "",
    "canon": {
     "lines": "12279-12288",
@@ -430,7 +421,7 @@
    "lens_mm": 50,
    "camera_move": "locked",
    "action": "@shantanu answers carefully: he will hear the pledge first, then say whether he can grant it.",
-   "frame": "Medium of @shantanu at frame LEFT facing right, the edge of the chief's shoulder soft at frame right; the king's hand rests on his bow.",
+   "frame": "Medium of @shantanu left of centre, inside the centre band, facing right, the edge of the chief's shoulder soft at frame right; the king's hand rests on his bow.",
    "motion": [
     "0-6s: he speaks; a small turn of the hand on 'otherwise'."
    ],
@@ -446,7 +437,6 @@
    ],
    "grade": "B",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
    "ref": "",
    "canon": {
     "lines": "12292-12295",
@@ -465,7 +455,8 @@
    "scene": "12",
    "dur": 7,
    "chars": [
-    "@fisher_chief"
+    "@fisher_chief",
+    "@satyavati"
    ],
    "beat": "twist",
    "shot_type": "close_up",
@@ -482,7 +473,7 @@
    "dialogue": [
     {
      "who": "@fisher_chief",
-     "line": "O king, what I ask of thee is this: the son born of this maiden shall be installed by thee on thy throne, and none else shalt thou make thy successor.",
+     "line": "O king, what I ask of thee is this: the son born of this maiden shall be installed by thee on thy throne, and none else shall thou make thy successor.",
      "lang": "hi",
      "lines": "12295-12297",
      "on_screen": true
@@ -490,7 +481,6 @@
    ],
    "grade": "A",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
    "ref": "",
    "canon": {
     "lines": "12295-12297",
@@ -500,7 +490,8 @@
     "set": "GNG",
     "at": "right",
     "stage": {
-     "@fisher_chief": "right"
+     "@fisher_chief": "right",
+     "@satyavati": "background"
     }
    }
   },
@@ -517,7 +508,7 @@
    "camera": "Close-up, 85mm, slow push-in",
    "lens_mm": 85,
    "camera_move": "slow_push",
-   "action": "@shantanu cannot give it: he thinks of Devavrata, and says nothing, though desire burns in him.",
+   "action": "@shantanu cannot give it; he says nothing, though the fire of desire burns in him.",
    "frame": "Close-up of @shantanu facing frame right; the warm light on his face cools; his jaw sets.",
    "motion": [
     "0-4s: the push-in creeps; his eyes drop.",
@@ -527,7 +518,6 @@
    "dialogue": [],
    "grade": "A",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
    "ref": "",
    "canon": {
     "lines": "12301-12303",
@@ -565,7 +555,6 @@
    "dialogue": [],
    "grade": "B",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
    "ref": "",
    "canon": {
     "lines": "12303-12305",

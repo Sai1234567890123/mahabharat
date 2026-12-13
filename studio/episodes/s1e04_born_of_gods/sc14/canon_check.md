@@ -38,3 +38,9 @@ No popular TV or folk version that Ganguli lacks touches this scene.
 ## Questions for sai
 
 1. The Ashvins have one tag and one rig, mirrored left and right (S08). OK, or two rigs with small differences?
+
+## Review fixes (cross-scene check, 2026-12-13)
+
+- S05: Kunti in a plain coral cotton sari (passport forest row), not undyed cotton with a coral border (her widow look).
+- S02: Madri in plain parrot-green cotton with an ivory border (passport forest row).
+- S03: Pandu is off screen in this close-up, so the action names him without an `@` tag.

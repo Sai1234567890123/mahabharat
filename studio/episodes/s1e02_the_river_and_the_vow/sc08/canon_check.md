@@ -24,7 +24,7 @@ Status: **v1 draft (claude, 2026-12-13)**. Shot by shot against Ganguli; sai sig
 | S10 | 7 | Santanu sinks to his knees, staring up at her. | 12011-12013 | dramatised | His reaction is ours. |
 | S11 | 8 | She tells him the seven were the Vasus, and she has freed them. | 12013-12022 | canon | Two sentences of 12013-12022, joined ("The eight illustrious Vasus ... human forms" 12013-12015; "I have thus freed them ... Apava" 12021-12022). |
 | S12 | 7 | "Rear thou this child of rigid vows ... let this child be called Gangadatta." | 12022-12025 | canon | Trimmed from 12023-12025. She says 'rear thou this child' yet takes him with her (12139-12141, sc09): we keep both, as Ganguli does. |
-| S13 | 6 | The infant's hand grips her finger; a faint glow. | 12023-12025 | dramatised | Our image. Only cloth, light and a hand (bible rule for newborns). |
+| S13 | 6 | The white cloth stirs against her hand; a faint glow shows through it. | 12023-12025 | dramatised | Our image. Only cloth and light (bible rule for newborns: no infant hand, face or body; review 2026-12-13 removed the hand). |
 
 ## Notes
 
@@ -44,6 +44,6 @@ Status: **v1 draft (claude, 2026-12-13)**. Shot by shot against Ganguli; sai sig
 
 ## Look checklist
 
-- [ ] No infant face or body: the eighth child is cloth, a hand and light (S13).
+- [ ] No infant face, hand or body: the eighth child is cloth and light only (S13).
 - [ ] Santanu wet, plum uttariya darkened by water; crown stays on.
 - [ ] S08-S09 locked symmetrical frames for Ganga's reveal.

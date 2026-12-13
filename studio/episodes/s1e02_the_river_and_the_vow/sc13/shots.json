@@ -73,7 +73,6 @@
    "grade": "B",
    "route": "ai",
    "route_note": "City and night-sky plate (establishing wide): image-to-video from our L_Hastinapur render, white marble re-skin. No characters; the lit window is a 3D light pass.",
-   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
    "ref": "",
    "canon": {
     "lines": "12304-12305",
@@ -99,7 +98,7 @@
    "lens_mm": 50,
    "camera_move": "slow_push",
    "action": "@shantanu sits alone in his dim chamber, pale and thin, his food untouched.",
-   "frame": "Palace chamber, shutters half-closed, one clay deepam; @shantanu at frame LEFT on a low cushioned seat, facing right but eyes down, crown set aside beside him, a plate of food untouched at his feet.",
+   "frame": "Palace chamber, shutters half-closed, one clay deepam; @shantanu left of centre, inside the centre band, on a low cushioned seat, facing right but eyes down, crown set aside beside him, a plate of food untouched at his feet.",
    "motion": [
     "0-6s: slow push-in; the lamp flame bends in a draught; he does not move."
    ],
@@ -107,7 +106,6 @@
    "dialogue": [],
    "grade": "B",
    "route": "3d",
-   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
    "ref": "",
    "canon": {
     "lines": "12305, 12309-12310",
@@ -146,7 +144,6 @@
    "dialogue": [],
    "grade": "C",
    "route": "3d",
-   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
    "ref": "",
    "canon": {
     "lines": "12305-12306",
@@ -184,7 +181,7 @@
    "dialogue": [
     {
      "who": "@devavrata",
-     "line": "All is prosperity with thee; all chiefs obey thee; then how is it that thou grievest thus? I wish to know the disease thou sufferest from, so that I may apply a remedy.",
+     "line": "All is prosperity with thee; all chiefs obey thee; then how is it that thou grievest thus? I wish to know the disease thou sufferest from, so that I may endeavour to apply a remedy.",
      "lang": "hi",
      "lines": "12306-12311",
      "on_screen": true
@@ -192,7 +189,6 @@
    ],
    "grade": "A",
    "route": "3d",
-   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
    "ref": "",
    "canon": {
     "lines": "12306-12311",
@@ -220,7 +216,7 @@
    "lens_mm": 50,
    "camera_move": "locked",
    "action": "The king's hunting bow hangs unstrung on the wall, dust on its grip.",
-   "frame": "Insert: @shantanu's recurved hunting bow of horn and dark wood hanging unstrung on a wooden peg, a leather bracer below it, the lamp throwing its curve as a shadow on the marble.",
+   "frame": "Insert: the king's recurved hunting bow of horn and dark wood hanging unstrung on a wooden peg, a leather bracer below it, the lamp throwing its curve as a shadow on the marble.",
    "motion": [
     "0-5s: the lamp flickers; the bow's shadow trembles on the wall."
    ],
@@ -228,7 +224,6 @@
    "dialogue": [],
    "grade": "C",
    "route": "3d",
-   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
    "ref": "",
    "canon": {
     "lines": "12309",
@@ -278,7 +273,6 @@
    ],
    "grade": "A",
    "route": "3d",
-   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
    "ref": "",
    "canon": {
     "lines": "12312-12319",
@@ -324,7 +318,6 @@
    ],
    "grade": "S",
    "route": "3d",
-   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
    "ref": "",
    "canon": {
     "lines": "12320",
@@ -353,7 +346,7 @@
    "lens_mm": 85,
    "camera_move": "locked",
    "action": "@devavrata hears it, and sees there is more; he reflects.",
-   "frame": "Close-up of @devavrata at frame RIGHT facing left, the lamp behind his father throwing the king's shadow large on the wall behind him; his straight brows draw together.",
+   "frame": "Close-up of @devavrata right of centre, inside the centre band, facing left, the lamp behind his father throwing the king's shadow large on the wall behind him; his straight brows draw together.",
    "motion": [
     "0-6s: he studies his father in silence; his eyes move once to the door."
    ],
@@ -361,7 +354,6 @@
    "dialogue": [],
    "grade": "A",
    "route": "3d",
-   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
    "ref": "",
    "canon": {
     "lines": "12338-12340",
@@ -398,7 +390,6 @@
    "dialogue": [],
    "grade": "C",
    "route": "3d",
-   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
    "ref": "",
    "canon": {
     "lines": "12340-12341",
@@ -435,7 +426,7 @@
    "dialogue": [
     {
      "who": "@vyasa",
-     "line": "The minister told him about the boon that was demanded by the chief of the fishermen in respect of his daughter Gandhavati.",
+     "line": "When the prince questioned the minister, the latter told him about the boon that was demanded by the chief of the fishermen in respect of his daughter Gandhavati.",
      "lang": "hi",
      "lines": "12341-12344",
      "on_screen": false
@@ -443,7 +434,6 @@
    ],
    "grade": "B",
    "route": "3d",
-   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
    "ref": "",
    "canon": {
     "lines": "12340-12344",
@@ -482,7 +472,6 @@
    "dialogue": [],
    "grade": "A",
    "route": "3d",
-   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
    "ref": "",
    "canon": {
     "lines": "12344",

@@ -13,7 +13,7 @@ Status: **v1 draft (claude, 2026-12-13)**. Shot by shot against Ganguli; sai sig
 | Shot | Dur | What we show | Ganguli lines | Verdict | Note |
 |---|---|---|---|---|---|
 | S01 | 6 | Through forests, rivers and hills, one chariot carries the three princesses home toward Hastinapura. | 12582-12585 | canon |  |
-| S02 | 7 | Bhishma drives the chariot along the hill road; the three princesses sit behind him under the canopy. | 12582-12586 | canon |  |
+| S02 | 7 | Bhishma rides home along the hill road beside his charioteer; the three princesses sit behind him under the canopy. | 12582-12586 | canon |  |
 | S03 | 7 | At the evening halt Bhishma pours water from a clay pot into the cupped hands of Ambalika, then Ambika. | 12586-12588 | dramatised | Ganguli: he brought them 'as tenderly as if they were his daughters-in-law, or younger sisters, or daughters' (12587-12588). The water-pot halt is our staging of that line. |
 | S04 | 5 | Amba sits apart and does not drink; she watches Bhishma, then turns her face to the river. | 12586-12588 | dramatised | Amba's silence on the road is ours; it sets up 12596. |
 | S05 | 5 | Hastinapura on its terraces above the Ganga is dressed for a wedding. | 12591-12594 | dramatised |  |
@@ -51,3 +51,8 @@ Status: **v1 draft (claude, 2026-12-13)**. Shot by shot against Ganguli; sai sig
 - [ ] No text in frame on the garlands or the altar.
 - [ ] Bhishma Regent variant (about forty, grey at the temples), not the white-bearded elder.
 - [ ] No gore, no text in frame, no crowd in a close shot; Vedic material culture.
+
+## Review fixes (2026-12-13)
+
+- **S02:** Bhishma no longer holds the reins; his charioteer drives, as in sc01 S09, sc02 S02 and sc05 S08 (Ganguli 12565, 'commanded his charioteer').
+- **Satyavati's dress (S07):** turmeric silk, from her passport; Vichitravirya is alive, so the episode's mourning rule does not apply yet. The episode look checklist (`../canon_check.md`, "Mourning") states the rule: white cloth for the family after Vichitravirya's death, Satyavati in white from sc09 to sc14. Where it speaks it wins over `cast/satyavati/passport.md` (which keeps the turmeric sari after the death); before the death the passport holds.

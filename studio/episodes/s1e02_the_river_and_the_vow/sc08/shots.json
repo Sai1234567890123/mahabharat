@@ -69,7 +69,6 @@
    "grade": "A",
    "route": "ai",
    "route_note": "Dusk sky and river plate (establishing wide): image-to-video from our L_Ganga render. Both figures are 3D, composited.",
-   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
    "ref": "",
    "canon": {
     "lines": "12003-12004",
@@ -106,7 +105,6 @@
    "dialogue": [],
    "grade": "A",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
    "ref": "",
    "canon": {
     "lines": "12003-12004",
@@ -143,7 +141,6 @@
    "dialogue": [],
    "grade": "S",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
    "ref": "",
    "canon": {
     "lines": "12004-12006",
@@ -180,7 +177,6 @@
    "dialogue": [],
    "grade": "A",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
    "ref": "",
    "canon": {
     "lines": "12005-12006",
@@ -217,7 +213,6 @@
    "dialogue": [],
    "grade": "B",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
    "ref": "",
    "canon": {
     "lines": "12005-12006",
@@ -262,7 +257,6 @@
    ],
    "grade": "S",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
    "ref": "",
    "canon": {
     "lines": "12006-12007",
@@ -308,7 +302,6 @@
    ],
    "grade": "S",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
    "ref": "",
    "canon": {
     "lines": "12007-12008",
@@ -354,7 +347,6 @@
    ],
    "grade": "A",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
    "ref": "",
    "canon": {
     "lines": "12008-12011",
@@ -399,7 +391,6 @@
    ],
    "grade": "S",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
    "ref": "",
    "canon": {
     "lines": "12011-12013",
@@ -436,7 +427,6 @@
    "dialogue": [],
    "grade": "A",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
    "ref": "",
    "canon": {
     "lines": "12011-12013",
@@ -481,7 +471,6 @@
    ],
    "grade": "A",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
    "ref": "",
    "canon": {
     "lines": "12013-12022",
@@ -527,7 +516,6 @@
    ],
    "grade": "A",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
    "ref": "",
    "canon": {
     "lines": "12022-12025",
@@ -550,21 +538,20 @@
    ],
    "beat": "payoff",
    "shot_type": "insert",
-   "panel": "eighth_hand",
+   "panel": "eighth_light",
    "camera": "Insert, 100mm, locked",
    "lens_mm": 100,
    "camera_move": "locked",
-   "action": "The eighth child's small hand, inside white cloth, closes on @ganga's finger.",
-   "frame": "Insert at frame centre: a tiny hand just showing from the white cloth, gripping @ganga's finger with its thin gold ring; a faint white-gold glow in the small palm (the eighth flame from sc02).",
+   "action": "The white cloth stirs against @ganga's hand, and a small light glows through it.",
+   "frame": "Insert at frame centre: @ganga's hand with its thin gold ring resting on the folds of the white cloth bundle; the folds stir once and close around her finger; a faint white-gold glow shows through the cloth (the eighth flame from sc02). No infant hand, face or body.",
    "motion": [
-    "0-4s: the hand grips.",
-    "4-6s: the glow pulses once."
+    "0-4s: the folds stir and close round her finger.",
+    "4-6s: the glow pulses once through the cloth."
    ],
    "sound": "One soft bell, held (FS-671260).",
    "dialogue": [],
    "grade": "A",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
    "ref": "",
    "canon": {
     "lines": "12023-12025",

@@ -69,7 +69,6 @@
    "dialogue": [],
    "grade": "B",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Panchala",
    "ref": "",
    "canon": {
     "lines": "12484-12486",
@@ -116,7 +115,6 @@
    ],
    "grade": "A",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Panchala",
    "ref": "",
    "canon": {
     "lines": "12486-12494",
@@ -161,7 +159,6 @@
    ],
    "grade": "B",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Panchala",
    "ref": "",
    "canon": {
     "lines": "12494-12496",
@@ -205,7 +202,6 @@
    ],
    "grade": "A",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Panchala",
    "ref": "",
    "canon": {
     "lines": "12496-12499",
@@ -244,7 +240,6 @@
    "dialogue": [],
    "grade": "A",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Panchala",
    "ref": "",
    "canon": {
     "lines": "12484-12485",
@@ -291,7 +286,6 @@
    ],
    "grade": "S",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Panchala",
    "ref": "",
    "canon": {
     "lines": "12499-12502",
@@ -332,7 +326,6 @@
    "dialogue": [],
    "grade": "A",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Panchala",
    "ref": "",
    "canon": {
     "lines": "12502-12505",
@@ -375,7 +368,6 @@
    "dialogue": [],
    "grade": "A",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Panchala",
    "ref": "",
    "canon": {
     "lines": "12503-12505",
@@ -411,8 +403,7 @@
    "dialogue": [],
    "grade": "B",
    "route": "ai",
-   "route_note": "Crowd plate image-to-video from our L_Panchala (Kashi re-dress) layout render, instanced PLAN-025 bodies. No named character in frame.",
-   "matched_ue5_world": "/Game/Unbuilt/L_Panchala",
+   "route_note": "Crowd plate image-to-video from our L_Panchala (Kashi re-dress) layout render, instanced PLAN-025 bodies. No named character in frame. Nothing 3D is added on top.",
    "ref": "",
    "canon": {
     "lines": "12509-12510",
@@ -444,8 +435,7 @@
    "dialogue": [],
    "grade": "B",
    "route": "ai",
-   "route_note": "Crowd plate image-to-video from our L_Panchala layout render; the meteor-like flashes are a 2D light pass on top. No named character in frame.",
-   "matched_ue5_world": "/Game/Unbuilt/L_Panchala",
+   "route_note": "Crowd plate image-to-video from our L_Panchala layout render; the meteor-like flashes are a 2D light pass on top; nothing 3D on top. No named character in frame.",
    "ref": "",
    "canon": {
     "lines": "12510-12515",
@@ -478,7 +468,6 @@
    "dialogue": [],
    "grade": "C",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Panchala",
    "ref": "",
    "canon": {
     "lines": "12510-12512",
@@ -510,8 +499,7 @@
    "dialogue": [],
    "grade": "B",
    "route": "ai",
-   "route_note": "Crowd and chariot plate image-to-video from our L_Panchala layout render with instanced chariots (SM_krk_rank_chariot). No named character in frame.",
-   "matched_ue5_world": "/Game/Unbuilt/L_Panchala",
+   "route_note": "Crowd and chariot plate image-to-video from our L_Panchala layout render with instanced chariots (SM_krk_rank_chariot). No named character in frame. Nothing 3D is added on top.",
    "ref": "",
    "canon": {
     "lines": "12515-12518",

@@ -75,7 +75,6 @@
    ],
    "grade": "C",
    "route": "3d",
-   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
    "ref": "",
    "canon": {
     "lines": "12161-12205",
@@ -110,8 +109,7 @@
    "dialogue": [],
    "grade": "C",
    "route": "ai",
-   "route_note": "Two painted landscape plates (establishing wide), image-to-video from our own painted key frames; deer are 3D, composited.",
-   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "route_note": "Landscape plate only: Wan 2.2 image-to-video driven by our own painted key frame from the L_Ganga layout render; deer and village huts are 3D kit elements composited on top.",
    "ref": "",
    "canon": {
     "lines": "12177-12202",
@@ -145,7 +143,6 @@
    "dialogue": [],
    "grade": "B",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
    "ref": "",
    "canon": {
     "lines": "12217-12218",
@@ -182,7 +179,6 @@
    "dialogue": [],
    "grade": "B",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
    "ref": "",
    "canon": {
     "lines": "12218-12219",
@@ -218,7 +214,6 @@
    "dialogue": [],
    "grade": "B",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
    "ref": "",
    "canon": {
     "lines": "12219-12221",
@@ -256,7 +251,6 @@
    "grade": "A",
    "route": "ai",
    "route_note": "River and spray plate (water): image-to-video from our Unreal render of the arrow-dam set. The barrier glow is our 2D FX and Devavrata is 3D, both composited on top.",
-   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
    "ref": "",
    "canon": {
     "lines": "12221-12226",
@@ -293,7 +287,6 @@
    "dialogue": [],
    "grade": "S",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
    "ref": "",
    "canon": {
     "lines": "12222-12224",
@@ -328,7 +321,6 @@
    "dialogue": [],
    "grade": "A",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
    "ref": "",
    "canon": {
     "lines": "12223-12226",
@@ -362,7 +354,6 @@
    "dialogue": [],
    "grade": "A",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
    "ref": "",
    "canon": {
     "lines": "12224-12226",
@@ -399,7 +390,6 @@
    "dialogue": [],
    "grade": "A",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
    "ref": "",
    "canon": {
     "lines": "12226-12230",
@@ -437,7 +427,6 @@
    "dialogue": [],
    "grade": "A",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
    "ref": "",
    "canon": {
     "lines": "12229-12231",
@@ -474,7 +463,6 @@
    "dialogue": [],
    "grade": "A",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
    "ref": "",
    "canon": {
     "lines": "12230-12232",
@@ -511,7 +499,6 @@
    "dialogue": [],
    "grade": "A",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
    "ref": "",
    "canon": {
     "lines": "12231-12232",

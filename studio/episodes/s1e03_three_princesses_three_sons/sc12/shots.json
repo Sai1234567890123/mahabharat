@@ -66,7 +66,6 @@
    "dialogue": [],
    "grade": "C",
    "route": "3d",
-   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
    "ref": "",
    "canon": {
     "lines": "13001-13003",
@@ -98,13 +97,12 @@
    "action": "@satyavati leads @ambika into the bed-chamber and seats her on the bed.",
    "frame": "Wide of the night chamber: one tall clay lamp burning at centre-left, carved screens, the low bed with white cover LEFT; the carved door RIGHT. @satyavati guides @ambika (fully dressed and ornamented, indigo silk, gold ear drops, jasmine in the knot) to sit on the bed's edge.",
    "motion": [
-    "0-6s: the two cross from the door to the bed, left to right then back; Ambika sits."
+    "0-6s: the two cross from the door at frame right to the bed at frame left; Ambika sits on its edge."
    ],
    "sound": "Lamp flame (FS-734665), crickets (FS-450573), anklets.",
    "dialogue": [],
    "grade": "B",
    "route": "3d",
-   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
    "ref": "",
    "canon": {
     "lines": "13002-13004",
@@ -150,7 +148,6 @@
    ],
    "grade": "A",
    "route": "3d",
-   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
    "ref": "",
    "canon": {
     "lines": "13004-13006",
@@ -189,7 +186,6 @@
    "dialogue": [],
    "grade": "B",
    "route": "3d",
-   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
    "ref": "",
    "canon": {
     "lines": "13006-13008",
@@ -223,7 +219,6 @@
    "dialogue": [],
    "grade": "C",
    "route": "3d",
-   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
    "ref": "",
    "canon": {
     "lines": "13010",
@@ -259,7 +254,6 @@
    "dialogue": [],
    "grade": "S",
    "route": "3d",
-   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
    "ref": "",
    "canon": {
     "lines": "13008-13011",
@@ -295,7 +289,6 @@
    "dialogue": [],
    "grade": "S",
    "route": "3d",
-   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
    "ref": "",
    "canon": {
     "lines": "13011-13012",
@@ -333,7 +326,6 @@
    "dialogue": [],
    "grade": "S",
    "route": "3d",
-   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
    "ref": "",
    "canon": {
     "lines": "13012-13014",
@@ -368,7 +360,6 @@
    "dialogue": [],
    "grade": "B",
    "route": "3d",
-   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
    "ref": "",
    "canon": {
     "lines": "13012-13014",
@@ -396,7 +387,7 @@
    "lens_mm": 35,
    "camera_move": "locked",
    "action": "@vyasa comes out into the corridor and @satyavati, waiting, asks if the princess will have an accomplished son.",
-   "frame": "Wide of the dark marble corridor lit by one lamp-pillar at centre: @satyavati LEFT, a shawl over her mourning dress, stepping forward; @vyasa RIGHT, just out of the door, facing left.",
+   "frame": "Wide of the dark marble corridor lit by one lamp-pillar at centre: @satyavati LEFT, a shawl over her plain white mourning cloth, stepping forward; @vyasa RIGHT, just out of the door, facing left.",
    "motion": [
     "0-3s: he comes out; she steps toward him.",
     "3-6s: she asks, hopeful."
@@ -413,7 +404,6 @@
    ],
    "grade": "A",
    "route": "3d",
-   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
    "ref": "",
    "canon": {
     "lines": "13015-13016",
@@ -458,7 +448,6 @@
    ],
    "grade": "A",
    "route": "3d",
-   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
    "ref": "",
    "canon": {
     "lines": "13016-13020",
@@ -503,7 +492,6 @@
    ],
    "grade": "S",
    "route": "3d",
-   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
    "ref": "",
    "canon": {
     "lines": "13020-13021",
@@ -549,7 +537,6 @@
    ],
    "grade": "A",
    "route": "3d",
-   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
    "ref": "",
    "canon": {
     "lines": "13021-13025",
@@ -595,7 +582,6 @@
    ],
    "grade": "B",
    "route": "3d",
-   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
    "ref": "",
    "canon": {
     "lines": "13025",
@@ -623,21 +609,20 @@
    "camera": "Insert, 85mm, locked, daylight",
    "lens_mm": 85,
    "camera_move": "locked",
-   "action": "In due time a son is born blind: a newborn's small hand reaches open from white cloth into the light.",
-   "frame": "Insert at centre: a fold of white swaddling cloth in soft morning light; a newborn's small hand (@dhritarashtra) opens and reaches, searching, into a shaft of light. No face.",
+   "action": "In due time a son is born blind: a white swaddled bundle stirs in a shaft of morning light.",
+   "frame": "Insert at centre: a fold of white swaddling cloth in soft morning light; the bundle (@dhritarashtra) stirs once as a shaft of light falls across it. No face, no hand: cloth and light only.",
    "motion": [
-    "0-4s: the small hand opens and reaches; it does not find anything; hold."
+    "0-4s: the cloth stirs once; the shaft of light settles on it; hold."
    ],
    "sound": "Dawn birds; a soft breath; the drone ends.",
    "dialogue": [],
    "grade": "A",
    "route": "3d",
-   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
    "ref": "",
    "canon": {
     "lines": "13025-13026",
     "verdict": "canon",
-    "note": "Cloth and light only (bible rule for newborns). The open searching hand rhymes with his passport's tell."
+    "note": "Cloth and light only (bible rule for newborns): no face, no hand."
    },
    "blockout": {
     "set": "HST",

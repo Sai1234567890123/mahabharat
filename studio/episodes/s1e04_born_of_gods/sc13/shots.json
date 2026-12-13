@@ -74,7 +74,6 @@
    ],
    "grade": "B",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
    "ref": "",
    "canon": {
     "lines": "14462-14471",
@@ -113,7 +112,6 @@
    "dialogue": [],
    "grade": "C",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
    "ref": "",
    "canon": {
     "lines": "14475-14477",
@@ -151,7 +149,6 @@
    "dialogue": [],
    "grade": "B",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
    "ref": "",
    "canon": {
     "lines": "14477-14479",
@@ -188,7 +185,6 @@
    "dialogue": [],
    "grade": "C",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
    "ref": "",
    "canon": {
     "lines": "14477-14479",
@@ -217,7 +213,7 @@
    "lens_mm": 35,
    "camera_move": "locked",
    "action": "After a long time the clouds part above the shelf and @indra appears, high at frame right, in white-gold light.",
-   "frame": "Low angle wide: @pandu small at frame left, both feet now on the rock, looking up; at frame right above, the clouds open on @indra standing in white-gold light, pearl-and-ruby diadem, the thunderbolt held at rest, garland of celestial flowers.",
+   "frame": "Low angle wide: @pandu small at frame left, still on one leg, looking up; at frame right above, the clouds open on @indra standing in white-gold light, pearl-and-ruby diadem, the thunderbolt held at rest, garland of celestial flowers.",
    "motion": [
     "0-2s: a soft roll of thunder; the clouds part.",
     "2-5s: the light settles; Pandu lowers his raised leg."
@@ -226,7 +222,6 @@
    "dialogue": [],
    "grade": "A",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
    "ref": "",
    "canon": {
     "lines": "14483-14484",
@@ -274,7 +269,6 @@
    ],
    "grade": "A",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
    "ref": "",
    "canon": {
     "lines": "14483-14489",
@@ -313,7 +307,6 @@
    "dialogue": [],
    "grade": "B",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
    "ref": "",
    "canon": {
     "lines": "14489-14490",
@@ -359,7 +352,6 @@
    ],
    "grade": "B",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
    "ref": "",
    "canon": {
     "lines": "14489-14499",
@@ -399,7 +391,6 @@
    "dialogue": [],
    "grade": "A",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
    "ref": "",
    "canon": {
     "lines": "14503-14505",
@@ -438,7 +429,6 @@
    "dialogue": [],
    "grade": "A",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
    "ref": "",
    "canon": {
     "lines": "14505, 14530",
@@ -483,7 +473,6 @@
    "grade": "A",
    "route": "ai",
    "route_note": "Sky plate only, driven from our painted key frame of L_Himalaya; the hermitage at frame bottom is from our UE layout render. No hero on screen.",
-   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
    "ref": "",
    "canon": {
     "lines": "14505-14509",
@@ -516,7 +505,6 @@
    "grade": "B",
    "route": "ai",
    "route_note": "Sky and falling-petal plate from our painted key frame; petals near camera and the roofs are 3D/FX on top.",
-   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
    "ref": "",
    "canon": {
     "lines": "14533-14536",
@@ -549,7 +537,6 @@
    "grade": "B",
    "route": "ai",
    "route_note": "Mountain and sky plate from our L_Himalaya layout render; the peak lights and chariot outlines are FX on top.",
-   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
    "ref": "",
    "canon": {
     "lines": "14536-14576",
@@ -582,7 +569,6 @@
    "dialogue": [],
    "grade": "B",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
    "ref": "",
    "canon": {
     "lines": "14574-14578",
@@ -617,7 +603,6 @@
    "dialogue": [],
    "grade": "B",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
    "ref": "",
    "canon": {
     "lines": "14574-14579",

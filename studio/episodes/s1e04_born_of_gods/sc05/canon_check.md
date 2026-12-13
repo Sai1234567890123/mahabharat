@@ -43,7 +43,7 @@ Status: **v1 draft (claude, 2026-12-13)**. Shot by shot against Ganguli; sai sig
 
 1. **Radha's spoken "Vasusena. Born with wealth." (S10)** is an added line (Ganguli narrates the naming). Keep it, or
    play the moment in silence with the narrator naming him in VO?
-2. **The instrument (S06):** the iron point of Adhiratha's goad, or a small bronze knife?
+2. **The instrument (S06):** the iron point of Adhiratha's goad, or a small bronze knife? (His passport gives him a coiled whip at the hip and no goad; if the goad stays, the passport needs it.)
 
 ## Look checklist
 
@@ -51,3 +51,7 @@ Status: **v1 draft (claude, 2026-12-13)**. Shot by shot against Ganguli; sai sig
 - [ ] Karna's two mothers never look alike: Radha in undyed cotton, faded indigo and red lac; no coral, no gold silk.
 - [ ] The infant only in white cloth and light; gold on the mail and earrings, never a glow on his skin.
 - [ ] The ghat is plain stone steps and a thatched village: no stone temples.
+
+## Review fixes (cross-scene check, 2026-12-13)
+
+- S03: `@karna` taken out of `chars`; the box is still sealed, so no character is on the `ai` water plate.

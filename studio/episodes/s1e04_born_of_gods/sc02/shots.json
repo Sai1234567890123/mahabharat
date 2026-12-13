@@ -68,7 +68,6 @@
    "grade": "B",
    "route": "ai",
    "route_note": "Sky plate only, image-to-video from our own painted key frame. The roof edge and Pritha are 3D, composited on top.",
-   "matched_ue5_world": "/Game/Unbuilt/L_Mathura",
    "ref": "",
    "canon": {
     "lines": "13331-13332",
@@ -104,7 +103,6 @@
    "dialogue": [],
    "grade": "B",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Mathura",
    "ref": "",
    "canon": {
     "lines": "13331-13332",
@@ -141,7 +139,6 @@
    "dialogue": [],
    "grade": "B",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Mathura",
    "ref": "",
    "canon": {
     "lines": "13331-13332",
@@ -178,7 +175,6 @@
    "dialogue": [],
    "grade": "C",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Mathura",
    "ref": "",
    "canon": {
     "lines": "13332",
@@ -216,7 +212,6 @@
    "dialogue": [],
    "grade": "S",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Mathura",
    "ref": "",
    "canon": {
     "lines": "13332-13334",
@@ -254,7 +249,6 @@
    "dialogue": [],
    "grade": "S",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Mathura",
    "ref": "",
    "canon": {
     "lines": "13333-13336",
@@ -290,7 +284,6 @@
    "dialogue": [],
    "grade": "A",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Mathura",
    "ref": "",
    "canon": {
     "lines": "13334-13335",
@@ -334,7 +327,6 @@
    ],
    "grade": "S",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Mathura",
    "ref": "",
    "canon": {
     "lines": "13335-13337",
@@ -380,7 +372,6 @@
    ],
    "grade": "A",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Mathura",
    "ref": "",
    "canon": {
     "lines": "13341-13344",
@@ -426,7 +417,6 @@
    ],
    "grade": "A",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Mathura",
    "ref": "",
    "canon": {
     "lines": "13344-13348",
@@ -464,7 +454,6 @@
    "dialogue": [],
    "grade": "A",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Mathura",
    "ref": "",
    "canon": {
     "lines": "13352-13356",
@@ -503,7 +492,6 @@
    "dialogue": [],
    "grade": "S",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Mathura",
    "ref": "",
    "canon": {
     "lines": "13355-13358; B03 32278-32281, 32294-32297",
@@ -532,7 +520,7 @@
    "lens_mm": 50,
    "camera_move": "locked",
    "action": "@kunti sinks onto the day-bed like a broken creeper; when she opens her eyes the roof is empty and the sun is only the sun.",
-   "frame": "Medium of the shaded day-bed at frame centre under the awning: @kunti lying on her side on the white cotton cover, eyes closed; plain morning light on the stone; at frame right the empty place where @surya stood.",
+   "frame": "Medium of the shaded day-bed at frame centre under the awning: @kunti lying on her side on the white cotton cover, eyes closed; plain morning light on the stone; at frame right the empty place where the sun god stood.",
    "motion": [
     "0-3s: she sinks down onto the day-bed, limp as a creeper.",
     "3-6s: hold; the god's light is gone, the roof ordinary.",
@@ -542,7 +530,6 @@
    "dialogue": [],
    "grade": "A",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Mathura",
    "ref": "",
    "canon": {
     "lines": "B03 32281-32283, 32290-32298; 13363-13364",

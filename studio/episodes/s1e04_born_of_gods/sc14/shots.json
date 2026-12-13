@@ -64,7 +64,6 @@
    "grade": "B",
    "route": "ai",
    "route_note": "Hermitage and mountain plate from our L_Himalaya layout render (SET-hermitage dressing); no characters in frame.",
-   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
    "ref": "",
    "canon": {
     "lines": "14603-14604",
@@ -91,7 +90,7 @@
    "lens_mm": 50,
    "camera_move": "locked",
    "action": "Privately, under the flowering tree, @madri tells @pandu her grief: she and Kunti are equal, yet she alone is childless.",
-   "frame": "@madri at frame left under the flowering tree, parrot-green sari, eyes down; @pandu at frame right in bark cloth, listening; three small boys out of focus far behind.",
+   "frame": "@madri at frame left under the flowering tree, plain parrot-green cotton sari with an ivory border, eyes down; @pandu at frame right in bark cloth, listening; three small boys out of focus far behind.",
    "motion": [
     "0-7s: she speaks, eyes down; a petal falls between them."
    ],
@@ -107,7 +106,6 @@
    ],
    "grade": "B",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
    "ref": "",
    "canon": {
     "lines": "14603-14611",
@@ -135,7 +133,7 @@
    "camera": "Close-up, 85mm, locked",
    "lens_mm": 85,
    "camera_move": "locked",
-   "action": "@madri, too proud to ask her rival herself, asks @pandu to ask Kunti for her.",
+   "action": "@madri, too proud to ask her rival herself, asks Pandu to ask Kunti for her.",
    "frame": "Close-up of @madri facing frame right, lotus-petal eyes lifting to him, her hand closing on the end of her sari.",
    "motion": [
     "0-6s: she lifts her eyes and speaks."
@@ -152,7 +150,6 @@
    ],
    "grade": "B",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
    "ref": "",
    "canon": {
     "lines": "14611-14615",
@@ -198,7 +195,6 @@
    ],
    "grade": "B",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
    "ref": "",
    "canon": {
     "lines": "14619-14623",
@@ -227,7 +223,7 @@
    "lens_mm": 50,
    "camera_move": "slow_push",
    "action": "In private @pandu asks @kunti to give Madri the means of having children.",
-   "frame": "Outside Kunti's hut: @pandu at frame left, @kunti at frame right in undyed cotton with a coral border, listening, her eyes down and to the left.",
+   "frame": "Outside Kunti's hut: @pandu at frame left, @kunti at frame right in a plain coral cotton sari, listening, her eyes down and to the left.",
    "motion": [
     "0-6s: he speaks; she is still, then nods."
    ],
@@ -243,7 +239,6 @@
    ],
    "grade": "B",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
    "ref": "",
    "canon": {
     "lines": "14627-14642",
@@ -290,7 +285,6 @@
    ],
    "grade": "B",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
    "ref": "",
    "canon": {
     "lines": "14646-14648",
@@ -327,7 +321,6 @@
    "dialogue": [],
    "grade": "B",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
    "ref": "",
    "canon": {
     "lines": "14648-14649",
@@ -365,7 +358,6 @@
    "dialogue": [],
    "grade": "A",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
    "ref": "",
    "canon": {
     "lines": "14649-14650",
@@ -413,7 +405,6 @@
    ],
    "grade": "A",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
    "ref": "",
    "canon": {
     "lines": "14650-14654",
@@ -458,7 +449,6 @@
    "dialogue": [],
    "grade": "A",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
    "ref": "",
    "canon": {
     "lines": "14658-14663",
@@ -502,7 +492,6 @@
    "dialogue": [],
    "grade": "B",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
    "ref": "",
    "canon": {
     "lines": "14665-14667",
@@ -543,7 +532,6 @@
    "dialogue": [],
    "grade": "A",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
    "ref": "",
    "canon": {
     "lines": "14667-14669, 14685-14695",

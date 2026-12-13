@@ -66,7 +66,6 @@
    "grade": "B",
    "route": "ai",
    "route_note": "Crowd wide driven from our L_Mathura layout render with instanced crowd bases. Kunti and Pandu are 3D and appear only from S02.",
-   "matched_ue5_world": "/Game/Unbuilt/L_Mathura",
    "ref": "",
    "canon": {
     "lines": "13404-13411",
@@ -92,7 +91,7 @@
    "lens_mm": 50,
    "camera_move": "track",
    "action": "@kunti enters the amphitheatre with the nuptial garland and looks along the kings.",
-   "frame": "@kunti (young queen variant: coral-red silk sari with a gold border, coral and gold beads) at frame left of centre walking right onto the sand, a garland of marigold and jasmine in both hands, eyes moving along the seated kings.",
+   "frame": "@kunti (young queen variant: coral-red silk sari with a gold border, coral and gold beads) at frame left of centre walking right onto the sand, a garland of jasmine and white lotus in both hands, eyes moving along the seated kings.",
    "motion": [
     "0-3s: track with her as she steps onto the sand, left to right.",
     "3-5s: she slows; her eyes stop on one man."
@@ -101,7 +100,6 @@
    "dialogue": [],
    "grade": "B",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Mathura",
    "ref": "",
    "canon": {
     "lines": "13410-13412",
@@ -137,7 +135,6 @@
    "dialogue": [],
    "grade": "A",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Mathura",
    "ref": "",
    "canon": {
     "lines": "13411-13415",
@@ -173,7 +170,6 @@
    "dialogue": [],
    "grade": "A",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Mathura",
    "ref": "",
    "canon": {
     "lines": "13415-13418",
@@ -202,7 +198,7 @@
    "lens_mm": 50,
    "camera_move": "slow_push",
    "action": "Advancing with modesty, @kunti places the nuptial garland about @pandu's neck.",
-   "frame": "Two-shot: @kunti at frame left stepping up to @pandu at frame right, lifting the marigold-and-jasmine garland over his head; he bows his head to receive it.",
+   "frame": "Two-shot: @kunti at frame left stepping up to @pandu at frame right, lifting the jasmine-and-lotus garland over his head; he bows his head to receive it.",
    "motion": [
     "0-3s: she crosses the last steps of sand.",
     "3-6s: the garland settles on his shoulders.",
@@ -212,7 +208,6 @@
    "dialogue": [],
    "grade": "S",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Mathura",
    "ref": "",
    "canon": {
     "lines": "13416-13418",
@@ -248,7 +243,6 @@
    "grade": "B",
    "route": "ai",
    "route_note": "Crowd plate from our L_Mathura layout render with instanced elephants, horses and chariots. No heroes on screen.",
-   "matched_ue5_world": "/Game/Unbuilt/L_Mathura",
    "ref": "",
    "canon": {
     "lines": "13419-13420",
@@ -271,7 +265,7 @@
    "camera": "Extreme wide, 24mm, slow push-in",
    "lens_mm": 24,
    "camera_move": "slow_push",
-   "action": "Some time after, @bhishma comes with a four-fold force, aged councillors, Brahmanas and Rishis to the capital of the king of Madra.",
+   "action": "Some time after, Bhishma comes with a four-fold force, aged councillors, Brahmanas and Rishis to the capital of the king of Madra.",
    "frame": "Painted hill capital of Madra on a ridge in clear morning light; a column of foot, horse, chariots and elephants with white umbrellas winding up to its gate, all small in frame.",
    "motion": [
     "0-5s: slow push-in as the column reaches the gate."
@@ -281,7 +275,6 @@
    "grade": "B",
    "route": "ai",
    "route_note": "Establishing wide from our L_HillKingdoms layout render (Madra dressing) with instanced army; Bhishma is not visible at this size.",
-   "matched_ue5_world": "/Game/Unbuilt/L_HillKingdoms",
    "ref": "",
    "canon": {
     "lines": "13441-13447",
@@ -325,7 +318,6 @@
    ],
    "grade": "A",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_HillKingdoms",
    "ref": "",
    "canon": {
     "lines": "13447-13470",
@@ -362,7 +354,6 @@
    "dialogue": [],
    "grade": "B",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_HillKingdoms",
    "ref": "",
    "canon": {
     "lines": "13470-13474",
@@ -399,7 +390,6 @@
    "dialogue": [],
    "grade": "B",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_HillKingdoms",
    "ref": "",
    "canon": {
     "lines": "13474-13478",
@@ -431,7 +421,7 @@
    "lens_mm": 35,
    "camera_move": "pull_out",
    "action": "@pandu leaves his palace and its soft beds and goes into the woods with @kunti and @madri.",
-   "frame": "Hastinapura palace gate at morning: @pandu at centre walking toward camera in hunting dress with his bow on his shoulder, @kunti on his right, @madri on his left, two laden carts and a few attendants behind them under the arch.",
+   "frame": "Hastinapura palace gate at morning: @pandu at centre walking toward camera in his hunter-king dress (teal cloth band in place of the crown, gold cuirass with teal enamel) with his bow on his shoulder, @kunti at frame right, @madri at frame left, two laden carts and a few attendants behind them under the arch.",
    "motion": [
     "0-6s: pull back as the three pass under the gate arch into open country."
    ],
@@ -439,7 +429,6 @@
    "dialogue": [],
    "grade": "B",
    "route": "3d",
-   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
    "ref": "",
    "canon": {
     "lines": "13546-13565",
@@ -481,7 +470,6 @@
    "grade": "B",
    "route": "ai",
    "route_note": "Forest and mountain plate from our L_Himalaya layout render. Pandu, Kunti and Madri are tiny 3D figures composited on top.",
-   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
    "ref": "",
    "canon": {
     "lines": "13565-13568",
@@ -513,7 +501,7 @@
    "lens_mm": 35,
    "camera_move": "track",
    "action": "@pandu wanders the woods with his two wives in perfect freedom, like Airavata with two she-elephants.",
-   "frame": "Wide among sal trunks at golden light: @pandu at centre in hunting dress with bow and quiver of gold-feathered arrows, @kunti and @madri either side, Madri laughing, all three walking left to right.",
+   "frame": "Wide among sal trunks at golden light: @pandu at centre in his hunter-king dress (teal cloth band, gold cuirass) with bow and quiver of gold-feathered arrows, @kunti and @madri either side, Madri laughing, all three walking left to right.",
    "motion": [
     "0-4s: track alongside them through the trees.",
     "4-7s: Pandu stops and looks up the slope; the wives stop with him."
@@ -522,7 +510,6 @@
    "dialogue": [],
    "grade": "B",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
    "ref": "",
    "canon": {
     "lines": "13567-13569",

@@ -51,3 +51,8 @@ Status: **v1 draft (claude, 2026-12-13)**. Shot by shot against Ganguli; sai sig
 - [ ] No crowds in close shots; crowds only in the `ai` wides.
 - [ ] Vedic-era material culture: timber, lime, thatch, cloth, gold; no stirrups or horned saddles.
 - [ ] Every subject inside the 9:16 centre band for Shorts.
+
+## Review fixes (cross-scene check, 2026-12-13)
+
+- S12: Bhishma now uses the passport's regent variant (short black beard with first grey, white turban with the gold palm crest); the shot had the old grandsire's long white beard.
+- S11: `@gandhari` taken out of `chars`; she is unseen inside the covered cart, so only Shakuni is a character on the `ai` crowd shot.

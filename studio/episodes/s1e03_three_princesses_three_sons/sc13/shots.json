@@ -59,16 +59,15 @@
    "lens_mm": 35,
    "camera_move": "locked",
    "action": "@satyavati, the second princess's assent won, summons @vyasa again; he comes down the corridor to Ambalika's door.",
-   "frame": "Same corridor as sc12 under moonlight: @satyavati LEFT by Ambalika's carved door, palms joined; @vyasa enters from frame right, walking left toward the door.",
+   "frame": "Same corridor as sc12 under moonlight: @satyavati LEFT, palms joined, waiting; Ambalika's carved door at frame right; @vyasa comes in from the dark at frame right and stops at the door, facing left.",
    "motion": [
-    "0-3s: he comes in from the right without a sound.",
-    "3-5s: she bows her head and steps back from the door."
+    "0-3s: he comes in from the right without a sound and stops at the door.",
+    "3-5s: she bows her head; he turns to the door."
    ],
    "sound": "Crickets (FS-450573), corridor wind (FS-742617).",
    "dialogue": [],
    "grade": "B",
    "route": "3d",
-   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
    "ref": "",
    "canon": {
     "lines": "13030-13032",
@@ -105,7 +104,6 @@
    "dialogue": [],
    "grade": "B",
    "route": "3d",
-   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
    "ref": "",
    "canon": {
     "lines": "13031-13033",
@@ -142,7 +140,6 @@
    "dialogue": [],
    "grade": "A",
    "route": "3d",
-   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
    "ref": "",
    "canon": {
     "lines": "13032-13033",
@@ -178,7 +175,6 @@
    "dialogue": [],
    "grade": "S",
    "route": "3d",
-   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
    "ref": "",
    "canon": {
     "lines": "13033-13034",
@@ -224,7 +220,6 @@
    ],
    "grade": "A",
    "route": "3d",
-   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
    "ref": "",
    "canon": {
     "lines": "13034-13037",
@@ -269,7 +264,6 @@
    ],
    "grade": "A",
    "route": "3d",
-   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
    "ref": "",
    "canon": {
     "lines": "13036-13038",
@@ -304,7 +298,6 @@
    "dialogue": [],
    "grade": "C",
    "route": "3d",
-   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
    "ref": "",
    "canon": {
     "lines": "13038",
@@ -332,7 +325,7 @@
    "lens_mm": 35,
    "camera_move": "locked",
    "action": "@vyasa comes out and @satyavati meets him and asks about the child.",
-   "frame": "Same wide as sc12 S10: @satyavati LEFT wrapped in a shawl; @vyasa RIGHT stepping out of the door, facing left.",
+   "frame": "Same wide as sc12 S10: @satyavati LEFT, a shawl over her plain white mourning cloth; @vyasa RIGHT stepping out of the door, facing left.",
    "motion": [
     "0-5s: she steps toward him, asking without words; he stops."
    ],
@@ -340,7 +333,6 @@
    "dialogue": [],
    "grade": "B",
    "route": "3d",
-   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
    "ref": "",
    "canon": {
     "lines": "13038-13040",
@@ -386,7 +378,6 @@
    ],
    "grade": "A",
    "route": "3d",
-   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
    "ref": "",
    "canon": {
     "lines": "13039-13041",
@@ -434,7 +425,6 @@
    ],
    "grade": "A",
    "route": "3d",
-   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
    "ref": "",
    "canon": {
     "lines": "13041-13042",
@@ -473,7 +463,6 @@
    "dialogue": [],
    "grade": "B",
    "route": "3d",
-   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
    "ref": "",
    "canon": {
     "lines": "13043",
@@ -501,21 +490,20 @@
    "camera": "Insert, 85mm, slow push-in",
    "lens_mm": 85,
    "camera_move": "slow_push",
-   "action": "The newborn @pandu's face in white cloth, notably pale, lit by the dawn.",
-   "frame": "Insert at centre: the newborn's sleeping face in folds of white cloth, skin ivory-pale beside the warm-brown hand that holds him; soft window light, no glow effect.",
+   "action": "The newborn @pandu, a white swaddled bundle, lies pale in the dawn light.",
+   "frame": "Insert at centre: folds of white swaddling cloth held close in the dawn window light; the light on the cloth is cool and ivory-pale, the only sign of his pallor. No face, no hand, no glow effect.",
    "motion": [
-    "0-4s: slow push in; he stirs once."
+    "0-4s: slow push in; the cloth stirs once."
    ],
    "sound": "A soft hummed cradle song (FS-545718).",
    "dialogue": [],
    "grade": "A",
    "route": "3d",
-   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
    "ref": "",
    "canon": {
     "lines": "13043-13045",
     "verdict": "canon",
-    "note": "Cloth and light only (bible rule for newborns). 'Blazing with beauty ... all auspicious marks' (13044-13045) is the light, not an effect."
+    "note": "Cloth and light only (bible rule for newborns): his pallor is carried by the pale light on the cloth, no face. 'Blazing with beauty ... all auspicious marks' (13044-13045) is the light, not an effect."
    },
    "blockout": {
     "set": "HST",
@@ -547,7 +535,6 @@
    "dialogue": [],
    "grade": "A",
    "route": "3d",
-   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
    "ref": "",
    "canon": {
     "lines": "13045-13046",

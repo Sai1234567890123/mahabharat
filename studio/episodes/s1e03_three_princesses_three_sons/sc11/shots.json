@@ -58,7 +58,7 @@
    "lens_mm": 35,
    "camera_move": "locked",
    "action": "The family priest worships @vyasa with water and flowers; the Rishi accepts it and takes his seat facing @satyavati.",
-   "frame": "Wide of the white hall by day: @vyasa (niyoga variant: dark visage, copper matted locks piled high, grim untrimmed beard, ochre uttariya) seated RIGHT on a low wooden seat; @satyavati LEFT in mourning dress, seated straight-backed; between them, at centre, the priest's hands set down the offering tray. The window light falls from frame right.",
+   "frame": "Wide of the white hall by day: @vyasa (niyoga variant: dark visage, copper matted locks piled high, grim untrimmed beard, ochre uttariya) seated RIGHT on a low wooden seat; @satyavati LEFT in plain white mourning cloth, forehead chain off, seated straight-backed; between them, at centre, the priest's hands set down the offering tray. The window light falls from frame right.",
    "motion": [
     "0-3s: the priest's hands sprinkle water and lay flowers at Vyasa's feet.",
     "3-6s: Vyasa lifts one palm in acceptance and settles; Satyavati waits."
@@ -67,7 +67,6 @@
    "dialogue": [],
    "grade": "B",
    "route": "3d",
-   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
    "ref": "",
    "canon": {
     "lines": "12912-12915",
@@ -113,7 +112,6 @@
    ],
    "grade": "B",
    "route": "3d",
-   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
    "ref": "",
    "canon": {
     "lines": "12914-12923",
@@ -158,7 +156,6 @@
    ],
    "grade": "B",
    "route": "3d",
-   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
    "ref": "",
    "canon": {
     "lines": "12923-12934",
@@ -204,7 +201,6 @@
    ],
    "grade": "A",
    "route": "3d",
-   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
    "ref": "",
    "canon": {
     "lines": "12938-12944",
@@ -248,7 +244,6 @@
    ],
    "grade": "A",
    "route": "3d",
-   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
    "ref": "",
    "canon": {
     "lines": "12944-12946",
@@ -294,7 +289,6 @@
    ],
    "grade": "A",
    "route": "3d",
-   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
    "ref": "",
    "canon": {
     "lines": "12950-12956",
@@ -331,7 +325,6 @@
    "dialogue": [],
    "grade": "C",
    "route": "3d",
-   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
    "ref": "",
    "canon": {
     "lines": "12952-12954",
@@ -374,7 +367,6 @@
    ],
    "grade": "S",
    "route": "3d",
-   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
    "ref": "",
    "canon": {
     "lines": "12960-12964",
@@ -421,7 +413,6 @@
    ],
    "grade": "A",
    "route": "3d",
-   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
    "ref": "",
    "canon": {
     "lines": "12968-12971",
@@ -461,7 +452,6 @@
    "dialogue": [],
    "grade": "B",
    "route": "3d",
-   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
    "ref": "",
    "canon": {
     "lines": "12971-12973",
@@ -507,7 +497,6 @@
    ],
    "grade": "A",
    "route": "3d",
-   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
    "ref": "",
    "canon": {
     "lines": "12973-12982",
@@ -545,7 +534,6 @@
    "dialogue": [],
    "grade": "A",
    "route": "3d",
-   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
    "ref": "",
    "canon": {
     "lines": "12986-12987",

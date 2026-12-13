@@ -46,7 +46,7 @@ Status: **v1 draft (claude, 2026-12-13)**. Shot by shot against Ganguli; sai sig
 ## Questions for sai
 
 1. **Kunti's prayer** is two short lines from a long lament (B03 32325-32355). Add a third (the lines about the woman
-   who will adopt him, 32343-32353), or keep two for time?
+   who will adopt him, B03 32343-32353), or keep two for time?
 
 ## Look checklist
 
@@ -54,3 +54,7 @@ Status: **v1 draft (claude, 2026-12-13)**. Shot by shot against Ganguli; sai sig
 - [ ] The basket is sealed when on the water; the child is never shown in the water or in danger.
 - [ ] Night is moonlight and lamp only: no torches, no crowd.
 - [ ] AI routes are water plates only; the basket, Kunti and the nurse stay 3D.
+
+## Review fixes (cross-scene check, 2026-12-13)
+
+- S09, S12, S13: `@karna` taken out of `chars`; the box is sealed on the water (look checklist), so no character is on the `ai` water plates, as S14 already had it.

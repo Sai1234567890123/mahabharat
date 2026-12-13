@@ -57,7 +57,7 @@
    "lens_mm": 50,
    "camera_move": "locked",
    "action": "Asked a second time, @ambika turns away, remembering the Rishi's grim face and odour.",
-   "frame": "Medium of @ambika RIGHT of centre at dusk, in indigo silk and full gold, turning her face away from the door at frame left where her mother-in-law's request came from; the lamp not yet lit.",
+   "frame": "Medium of @ambika RIGHT of centre at dusk, in indigo silk and full gold, turning her face away from her mother-in-law's voice off-frame left; the lamp not yet lit.",
    "motion": [
     "0-2s: she listens (Satyavati off-frame left, unheard).",
     "2-5s: she turns her face away and shuts her eyes for a breath."
@@ -66,7 +66,6 @@
    "dialogue": [],
    "grade": "B",
    "route": "3d",
-   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
    "ref": "",
    "canon": {
     "lines": "13050-13054",
@@ -105,7 +104,6 @@
    "dialogue": [],
    "grade": "A",
    "route": "3d",
-   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
    "ref": "",
    "canon": {
     "lines": "13054-13055",
@@ -133,16 +131,15 @@
    "camera": "Insert, 85mm, locked",
    "lens_mm": 85,
    "camera_move": "locked",
-   "action": "Gold bangles slide onto @ambika_maid's wrists and jasmine is set in her plait.",
-   "frame": "Insert at centre: the maid's dark-brown wrists as stacked gold bangles slide on over plain cotton; a cluster of white jasmine pressed into her plait above.",
+   "action": "@ambika_maid's wrists now carry her mistress's gold bangles; jasmine is in her plait.",
+   "frame": "Insert at centre: the maid's dark-brown wrists, already in stacked gold bangles over plain cotton, lowered to her lap; a cluster of white jasmine in her plait above catching the lamp. No hands picking anything up.",
    "motion": [
-    "0-4s: bangles slide down one by one; the jasmine is set."
+    "0-4s: her wrists settle in her lap; the bangles chime and catch the lamp."
    ],
    "sound": "Bangle chimes.",
    "dialogue": [],
    "grade": "B",
    "route": "3d",
-   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
    "ref": "",
    "canon": {
     "lines": "13055",
@@ -179,7 +176,6 @@
    "dialogue": [],
    "grade": "B",
    "route": "3d",
-   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
    "ref": "",
    "canon": {
     "lines": "13055-13056",
@@ -218,7 +214,6 @@
    "dialogue": [],
    "grade": "S",
    "route": "3d",
-   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
    "ref": "",
    "canon": {
     "lines": "13056",
@@ -258,7 +253,6 @@
    "dialogue": [],
    "grade": "A",
    "route": "3d",
-   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
    "ref": "",
    "canon": {
     "lines": "13056-13058",
@@ -295,7 +289,6 @@
    "dialogue": [],
    "grade": "A",
    "route": "3d",
-   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
    "ref": "",
    "canon": {
     "lines": "13058",
@@ -340,7 +333,6 @@
    ],
    "grade": "S",
    "route": "3d",
-   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
    "ref": "",
    "canon": {
     "lines": "13058-13061",
@@ -378,7 +370,6 @@
    "dialogue": [],
    "grade": "S",
    "route": "3d",
-   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
    "ref": "",
    "canon": {
     "lines": "13059-13061",
@@ -408,7 +399,7 @@
    "lens_mm": 35,
    "camera_move": "locked",
    "action": "At dawn @vyasa meets his mother in the corridor as before.",
-   "frame": "Wide of the marble corridor at blue dawn, lamp-pillars guttering: @satyavati LEFT, shawl over her mourning dress, waiting; @vyasa RIGHT coming from Ambika's door, facing left.",
+   "frame": "Wide of the marble corridor at blue dawn, lamp-pillars guttering: @satyavati LEFT, shawl over her plain white mourning cloth, waiting; @vyasa RIGHT coming from Ambika's door, facing left.",
    "motion": [
     "0-6s: he walks to her and stops; dawn light grows on the marble."
    ],
@@ -416,7 +407,6 @@
    "dialogue": [],
    "grade": "B",
    "route": "3d",
-   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
    "ref": "",
    "canon": {
     "lines": "13066-13067",
@@ -462,7 +452,6 @@
    ],
    "grade": "A",
    "route": "3d",
-   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
    "ref": "",
    "canon": {
     "lines": "13066-13069",
@@ -500,7 +489,6 @@
    "dialogue": [],
    "grade": "B",
    "route": "3d",
-   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
    "ref": "",
    "canon": {
     "lines": "13069",
@@ -528,7 +516,7 @@
    "lens_mm": 35,
    "camera_move": "locked",
    "action": "@satyavati opens her eyes: the corridor is empty where he stood.",
-   "frame": "Same wide as S10: @satyavati LEFT alone; at frame right only the dawn light on the marble where @vyasa stood.",
+   "frame": "Same wide as S10: @satyavati LEFT alone; at frame right only the dawn light on the marble where Vyasa stood.",
    "motion": [
     "0-4s: she opens her eyes and looks; nobody; hold."
    ],
@@ -536,7 +524,6 @@
    "dialogue": [],
    "grade": "A",
    "route": "3d",
-   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
    "ref": "",
    "canon": {
     "lines": "13069-13070",

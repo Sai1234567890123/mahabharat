@@ -23,14 +23,14 @@ Status: **v1 draft (claude, 2026-12-13)**. Shot by shot against Ganguli; sai sig
 | S09 | 6 | Madri, kneeling in the grass, calls to Kunti to come alone and leave the children back. Line: "Come hither alone, O Kunti, and let the children stay there." | 14739-14742 | canon |  |
 | S10 | 4 | Kunti leaves the children on the path and runs to the spot, crying out. Line: "Woe to me!" | 14742-14744 | canon | The boys stay far back and out of focus; they never see the body (14741-14743). |
 | S11 | 6 | On her knees, Kunti claims the right to follow their lord as the elder wife. Line: "I am the older of his wedded wives. I must follow our lord." | 14762-14765 | dramatised | Kunti's line compressed from 14762-14764. Kunti's reproaches (14745-14752) and Madri's reply (14756-14758) are cut for time. |
-| S12 | 6 | Madri asks Kunti to raise her sons as her own; she will follow him. Line: "Thou, O Kunti, shalt be able to bring my sons up as if they were thine." | 14765-14778 | canon |  |
+| S12 | 6 | Madri asks Kunti to raise her sons as her own; she will follow him. Line: "Thou, O Kunti, shall be able to bring my sons up as if they were thine." | 14765-14778 | canon |  |
 | S13 | 5 | Kunti bows her head and gives her sanction. | 14776-14778 | dramatised | Madri asks for her sanction (14768, 14776); Ganguli does not narrate Kunti's answer. The bow is ours. |
 | S14 | 6 | At dusk the funeral fire is seen only as gold light on the faces of Kunti and the five boys; Madri walks into the light and out of frame. | 14782-14784, 14856-14859 | dramatised | The pyre and both bodies are never shown; only light on the living (bible; episode open question 1). No garlands, no crowd, no music swell (episode look checklist). |
 | S15 | 5 | Sparks rise into the night over the hundred peaks; fade to black. | 14782-14784 | dramatised |  |
 
 ## Changes from the episode spec
 
-1. **Madri is fully dressed.** Ganguli has her 'in semi-transparent attire' (14721-14722); we keep her passport sari (S03, verdict `changed`).
+1. **Madri is fully dressed.** Ganguli has her 'in semi-transparent attire' (14721-14722); we use her passport's spring-grove look, a fine light green cotton sari, opaque (S03, verdict `changed`).
 2. **The axis flips on Madri's cry (S08).** Up to S07 Pandu is LEFT and Madri RIGHT; from S08 Madri kneels LEFT and Kunti comes in from the RIGHT, as the scene's grief-beat direction says.
 3. **Kunti's 'Woe to me!'** (14743) and her bow of consent (S13) are new shots. Kunti's reproaches (14745-14752) and Madri's answer (14756-14758) are cut for time.
 4. **The scene ends on sparks over the peaks (S15)** instead of holding on the pyre light, so the cut to black has its own shot.
@@ -44,3 +44,9 @@ Status: **v1 draft (claude, 2026-12-13)**. Shot by shot against Ganguli; sai sig
 ## Questions for sai
 
 1. S14 shows Madri walking into the glow and out of frame (episode open question 1). Keep, or cut on Kunti's bow (S13) and leave the pyre to S1E05?
+
+## Review fixes (cross-scene check, 2026-12-13)
+
+- S12: Madri's line now reads "shall", as Ganguli has it (14773), not "shalt".
+- S03: Madri wears the passport's spring-grove sari (fine light green cotton, opaque), not her bright silk.
+- S04, S12: Madri and Kunti are off screen in these close-ups, so the actions name them without `@` tags.

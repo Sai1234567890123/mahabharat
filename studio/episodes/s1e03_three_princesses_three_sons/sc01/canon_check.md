@@ -40,7 +40,7 @@ Status: **v1 draft (Claude, 2026-12-13)**. Shot by shot against Ganguli; sai sig
 
 ## Questions for sai
 
-1. **Satyavati's dress.** The anchor E03-01-03 says cream silk with a deep blue border; her passport says turmeric-yellow with a maroon border; Shantanu is already dead here (12439-12440), while the episode puts her in white only from sc09. Frames here use the passport. Which for sc01?
+1. **Satyavati's dress: settled in review (2026-12-13).** Passport turmeric-yellow silk with the dark-maroon and gold border (S06, S12 now say so). The episode checklist puts her in white only from sc09, so the passport holds here; the anchor's cream-and-blue is dropped.
 2. **Narrator VO** in S01 and S05: keep, or let the pictures carry the recap?
 
 ## Look checklist
@@ -49,3 +49,8 @@ Status: **v1 draft (Claude, 2026-12-13)**. Shot by shot against Ganguli; sai sig
 - [ ] No crowd in any close shot; crowds and kings only in wides.
 - [ ] No gore: arrows strike wood, shields and armour; deaths only by light, silhouette and sound.
 - [ ] No text in frame; names and dialogue subtitled in the edit only.
+
+## Review fixes (2026-12-13)
+
+- **Satyavati's dress (S06, S12):** The episode look checklist (`../canon_check.md`, "Mourning") states the rule: white cloth for the family after Vichitravirya's death, Satyavati in white from sc09 to sc14. Where it speaks it wins over `cast/satyavati/passport.md` (which keeps the turmeric sari after the death); before the death the passport holds. Here: turmeric-yellow sari with the dark-maroon border, as in sc06.
+- **S01 route note** now says nothing 3D is added on top (Decision A).

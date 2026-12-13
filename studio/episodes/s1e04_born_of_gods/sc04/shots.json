@@ -65,7 +65,6 @@
    "grade": "B",
    "route": "ai",
    "route_note": "Water and night sky plate only: Wan 2.2 image-to-video driven from our UE layout render (depth + first frame). No figures on the AI plate.",
-   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
    "ref": "",
    "canon": {
     "lines": "B03 32321-32322, 32358-32361",
@@ -101,7 +100,6 @@
    "dialogue": [],
    "grade": "B",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
    "ref": "",
    "canon": {
     "lines": "B03 32321-32322, 32358-32361",
@@ -140,7 +138,6 @@
    "dialogue": [],
    "grade": "A",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
    "ref": "",
    "canon": {
     "lines": "B03 32322-32327",
@@ -186,7 +183,6 @@
    ],
    "grade": "S",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
    "ref": "",
    "canon": {
     "lines": "B03 32325-32335",
@@ -224,7 +220,6 @@
    "dialogue": [],
    "grade": "B",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
    "ref": "",
    "canon": {
     "lines": "B03 32325-32327",
@@ -270,7 +265,6 @@
    ],
    "grade": "S",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
    "ref": "",
    "canon": {
     "lines": "B03 32340-32341",
@@ -309,7 +303,6 @@
    "dialogue": [],
    "grade": "B",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
    "ref": "",
    "canon": {
     "lines": "B03 32358-32364",
@@ -350,7 +343,6 @@
    "dialogue": [],
    "grade": "S",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
    "ref": "",
    "canon": {
     "lines": "B03 32358-32361",
@@ -370,9 +362,7 @@
    "id": "S09",
    "scene": "04",
    "dur": 6,
-   "chars": [
-    "@karna"
-   ],
+   "chars": [],
    "beat": "transition",
    "shot_type": "water",
    "panel": "drifting_from_the_bank",
@@ -388,8 +378,7 @@
    "dialogue": [],
    "grade": "B",
    "route": "ai",
-   "route_note": "Water plate only: Wan 2.2 water driven from our UE layout render of L_Ganga (depth + first frame); the waxed basket is a 3D element composited on top.",
-   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "route_note": "Water plate only: Wan 2.2 water driven from our UE layout render of L_Ganga (depth + first frame); the waxed basket is a 3D element composited on top. The box is sealed, so the child is not on screen and no character is on the AI plate.",
    "ref": "",
    "canon": {
     "lines": "B03 32358-32364",
@@ -398,9 +387,7 @@
    "blockout": {
     "set": "GNG",
     "at": "water",
-    "stage": {
-     "@karna": "water"
-    }
+    "stage": {}
    }
   },
   {
@@ -427,7 +414,6 @@
    "dialogue": [],
    "grade": "A",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
    "ref": "",
    "canon": {
     "lines": "B03 32359-32364",
@@ -466,7 +452,6 @@
    "dialogue": [],
    "grade": "B",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
    "ref": "",
    "canon": {
     "lines": "B03 32361-32364",
@@ -485,9 +470,7 @@
    "id": "S12",
    "scene": "04",
    "dur": 6,
-   "chars": [
-    "@karna"
-   ],
+   "chars": [],
    "beat": "transition",
    "shot_type": "water",
    "panel": "charmanwati_at_dawn",
@@ -503,8 +486,7 @@
    "dialogue": [],
    "grade": "B",
    "route": "ai",
-   "route_note": "Water plate only: Wan 2.2 water driven from our UE layout render of L_Ganga (depth + first frame); the waxed basket is a 3D element composited on top.",
-   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "route_note": "Water plate only: Wan 2.2 water driven from our UE layout render of L_Ganga (depth + first frame); the waxed basket is a 3D element composited on top. The box is sealed, so the child is not on screen and no character is on the AI plate.",
    "ref": "",
    "canon": {
     "lines": "B03 32364-32365",
@@ -513,18 +495,14 @@
    "blockout": {
     "set": "GNG",
     "at": "water",
-    "stage": {
-     "@karna": "water"
-    }
+    "stage": {}
    }
   },
   {
    "id": "S13",
    "scene": "04",
    "dur": 6,
-   "chars": [
-    "@karna"
-   ],
+   "chars": [],
    "beat": "transition",
    "shot_type": "water",
    "panel": "yamuna_at_noon",
@@ -540,8 +518,7 @@
    "dialogue": [],
    "grade": "B",
    "route": "ai",
-   "route_note": "Water plate only: Wan 2.2 water driven from our UE layout render of L_Ganga (depth + first frame); the waxed basket is a 3D element composited on top.",
-   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "route_note": "Water plate only: Wan 2.2 water driven from our UE layout render of L_Ganga (depth + first frame); the waxed basket is a 3D element composited on top. The box is sealed, so the child is not on screen and no character is on the AI plate.",
    "ref": "",
    "canon": {
     "lines": "B03 32365-32366",
@@ -550,25 +527,21 @@
    "blockout": {
     "set": "GNG",
     "at": "water",
-    "stage": {
-     "@karna": "water"
-    }
+    "stage": {}
    }
   },
   {
    "id": "S14",
    "scene": "04",
    "dur": 7,
-   "chars": [
-    "@karna"
-   ],
+   "chars": [],
    "beat": "transition",
    "shot_type": "water",
    "panel": "the_wide_ganga",
    "camera": "Extreme wide, 24mm, slow crane up",
    "lens_mm": 24,
    "camera_move": "crane_up",
-   "action": "At evening the basket rides the waves of the wide Ganga, a speck of gold, kept alive by its mail, its earrings and destiny.",
+   "action": "At evening the basket drifts on the wide Ganga, a speck of gold carried on by the current.",
    "frame": "Painted extreme wide of the Ganga at evening, gold and rose light, the river wide as a sea; the basket a tiny gold speck at the centre of frame, still drifting right.",
    "motion": [
     "0-7s: slow crane up and back until the basket is only a point of gold on the great river."
@@ -577,8 +550,7 @@
    "dialogue": [],
    "grade": "B",
    "route": "ai",
-   "route_note": "Water plate only: Wan 2.2 water driven from our UE layout render of L_Ganga (depth + first frame); the waxed basket is a 3D element composited on top.",
-   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "route_note": "Water plate only: Wan 2.2 image-to-video driven by our own UE layout render of L_Ganga (depth + first frame); the waxed basket is a 3D element composited on top. The child is not visible at this distance.",
    "ref": "",
    "canon": {
     "lines": "B03 32366-32371",
@@ -587,9 +559,7 @@
    "blockout": {
     "set": "GNG",
     "at": "water",
-    "stage": {
-     "@karna": "water"
-    }
+    "stage": {}
    }
   }
  ]

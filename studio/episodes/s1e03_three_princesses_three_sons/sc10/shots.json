@@ -67,7 +67,6 @@
    "dialogue": [],
    "grade": "B",
    "route": "3d",
-   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
    "ref": "",
    "canon": {
     "lines": "12840-12847",
@@ -112,7 +111,6 @@
    ],
    "grade": "A",
    "route": "3d",
-   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
    "ref": "",
    "canon": {
     "lines": "12847-12850",
@@ -151,13 +149,12 @@
      "who": "@satyavati",
      "line": "In our race thou art Virtue, and thou art Truth. Hearing what I say truly, do what may be proper.",
      "lang": "hi",
-     "lines": "12859-12860",
+     "lines": "12859-12861",
      "on_screen": true
     }
    ],
    "grade": "A",
    "route": "3d",
-   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
    "ref": "",
    "canon": {
     "lines": "12853-12861",
@@ -203,7 +200,6 @@
    "grade": "A",
    "route": "ai",
    "route_note": "Water and sky plate, image-to-video from our Unreal L_Ganga river render (Yamuna dressing, depth + first frame) with the painted-card grade (PLAN-088). The boat, the girl and the sage are 3D, small, composited on top; no close shot of either figure in this plate.",
-   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
    "ref": "",
    "canon": {
     "lines": "12865-12869",
@@ -243,7 +239,6 @@
    "grade": "A",
    "route": "ai",
    "route_note": "Water and fog plate, image-to-video from the same L_Ganga render and painted-card grade. The boat is a 3D proxy lost in fog by 4s.",
-   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
    "ref": "",
    "canon": {
     "lines": "12873-12875",
@@ -289,7 +284,6 @@
    ],
    "grade": "B",
    "route": "3d",
-   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
    "ref": "",
    "canon": {
     "lines": "12875-12879",
@@ -326,7 +320,6 @@
    "dialogue": [],
    "grade": "A",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
    "ref": "",
    "canon": {
     "lines": "12879-12881",
@@ -373,7 +366,6 @@
    ],
    "grade": "A",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
    "ref": "",
    "canon": {
     "lines": "12884-12888",
@@ -419,7 +411,6 @@
    ],
    "grade": "A",
    "route": "3d",
-   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
    "ref": "",
    "canon": {
     "lines": "12882-12892",
@@ -464,7 +455,6 @@
    ],
    "grade": "B",
    "route": "3d",
-   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
    "ref": "",
    "canon": {
     "lines": "12895-12902",
@@ -501,7 +491,6 @@
    "dialogue": [],
    "grade": "A",
    "route": "3d",
-   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
    "ref": "",
    "canon": {
     "lines": "12902-12904",
@@ -539,7 +528,6 @@
    "dialogue": [],
    "grade": "S",
    "route": "3d",
-   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
    "ref": "",
    "canon": {
     "lines": "12902-12905",
@@ -579,7 +567,6 @@
    "dialogue": [],
    "grade": "A",
    "route": "3d",
-   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
    "ref": "",
    "canon": {
     "lines": "12905-12908",
@@ -609,7 +596,7 @@
    "lens_mm": 50,
    "camera_move": "locked",
    "action": "@vyasa washes his mother's face with cool water, bows, and asks her to command him.",
-   "frame": "Two-shot: @vyasa RIGHT lifts a small wooden water-pot and pours cool water into his palm, washing @satyavati in plain white mourning cloth's face; then he bows to her, palms joined.",
+   "frame": "Two-shot: @vyasa RIGHT lifts a small wooden water-pot and pours cool water into his palm and washes the face of @satyavati LEFT (plain white mourning cloth); then he bows to her, palms joined.",
    "motion": [
     "0-4s: he washes her face; her sobs ease.",
     "4-8s: he bows and speaks."
@@ -626,7 +613,6 @@
    ],
    "grade": "A",
    "route": "3d",
-   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
    "ref": "",
    "canon": {
     "lines": "12908-12911",

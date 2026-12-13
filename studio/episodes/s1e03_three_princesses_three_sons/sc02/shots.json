@@ -72,8 +72,7 @@
    ],
    "grade": "B",
    "route": "ai",
-   "route_note": "Drive from our Unreal layout render of the swayamvara pavilion (L_Panchala kit re-dressed as Kashi, PLAN-040; depth + first frame). No named character in frame.",
-   "matched_ue5_world": "/Game/Unbuilt/L_Panchala",
+   "route_note": "Drive from our Unreal layout render of the swayamvara pavilion (L_Panchala kit re-dressed as Kashi, PLAN-040; depth + first frame). No named character in frame. Nothing 3D is added on top.",
    "ref": "",
    "canon": {
     "lines": "12476-12481",
@@ -108,7 +107,6 @@
    "dialogue": [],
    "grade": "B",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Panchala",
    "ref": "",
    "canon": {
     "lines": "12480-12481",
@@ -142,8 +140,7 @@
    "dialogue": [],
    "grade": "C",
    "route": "ai",
-   "route_note": "Image-to-video from our L_Panchala (Kashi re-dress) layout render; kings as instanced PLAN-025 bodies. No named character in frame; Salwa's tier is re-shot in 3D for S08.",
-   "matched_ue5_world": "/Game/Unbuilt/L_Panchala",
+   "route_note": "Image-to-video from our L_Panchala (Kashi re-dress) layout render; kings as instanced PLAN-025 bodies. No named character in frame and nothing 3D on top; Salwa's tier is re-shot in 3D for S08.",
    "ref": "",
    "canon": {
     "lines": "12483",
@@ -177,7 +174,6 @@
    "dialogue": [],
    "grade": "B",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Panchala",
    "ref": "",
    "canon": {
     "lines": "12481-12483",
@@ -217,7 +213,6 @@
    "dialogue": [],
    "grade": "A",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Panchala",
    "ref": "",
    "canon": {
     "lines": "12476-12478, 12481-12482",
@@ -255,7 +250,6 @@
    "dialogue": [],
    "grade": "A",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Panchala",
    "ref": "",
    "canon": {
     "lines": "12596-12598",
@@ -294,7 +288,6 @@
    "dialogue": [],
    "grade": "A",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Panchala",
    "ref": "",
    "canon": {
     "lines": "12596-12598",
@@ -323,7 +316,7 @@
    "lens_mm": 85,
    "camera_move": "locked",
    "action": "@salwa gives one small private nod and smiles, a little too early.",
-   "frame": "Close-up of @salwa in the tier, facing frame left, peacock plume behind his crown, bright restless eyes; the kings beside him soft and out of focus.",
+   "frame": "Close-up of @salwa in the tier, facing frame left, peacock plume behind his crown, bright restless eyes; the awning cloth soft and out of focus behind him; no other face in frame.",
    "motion": [
     "0-3s: he holds her look.",
     "3-5s: one small nod; the smile comes."
@@ -332,7 +325,6 @@
    "dialogue": [],
    "grade": "A",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Panchala",
    "ref": "",
    "canon": {
     "lines": "12597-12598",
@@ -369,7 +361,6 @@
    "dialogue": [],
    "grade": "A",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Panchala",
    "ref": "",
    "canon": {
     "lines": "12596-12598",
@@ -405,7 +396,6 @@
    "dialogue": [],
    "grade": "A",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Panchala",
    "ref": "",
    "canon": {
     "lines": "12483-12484",
@@ -450,7 +440,6 @@
    ],
    "grade": "S",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Panchala",
    "ref": "",
    "canon": {
     "lines": "12483-12484",
@@ -486,8 +475,7 @@
    "dialogue": [],
    "grade": "B",
    "route": "ai",
-   "route_note": "Crowd plate image-to-video from our L_Panchala (Kashi re-dress) layout render, instanced PLAN-025 bodies. No named character in frame.",
-   "matched_ue5_world": "/Game/Unbuilt/L_Panchala",
+   "route_note": "Crowd plate image-to-video from our L_Panchala (Kashi re-dress) layout render, instanced PLAN-025 bodies. No named character in frame. Nothing 3D is added on top.",
    "ref": "",
    "canon": {
     "lines": "12483-12485",
@@ -526,7 +514,6 @@
    "dialogue": [],
    "grade": "A",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Panchala",
    "ref": "",
    "canon": {
     "lines": "12484-12485",
@@ -566,7 +553,6 @@
    "dialogue": [],
    "grade": "A",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Panchala",
    "ref": "",
    "canon": {
     "lines": "12484-12485",

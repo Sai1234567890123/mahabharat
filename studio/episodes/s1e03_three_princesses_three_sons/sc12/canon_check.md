@@ -26,11 +26,11 @@ Status: **v1 draft (claude, 2026-12-13)**. Shot by shot against Ganguli; sai sig
 | S12 | 5 | Vyasa adds: from his mother's fault he shall be blind. | 13020-13021 | canon | Spoken as a plain consequence, not a curse (episode note). Line: Vyasa "But from the fault of his mother he shall be blind." (13020-13021) |
 | S13 | 7 | Satyavati pleads: a blind man cannot be king of the Kurus; give the Kurus another king. | 13021-13025 | canon | Line: Satyavati "How can one that is blind become a monarch worthy of the Kurus? It behoveth thee to give another king unto the Kurus." (13021-13025) |
 | S14 | 4 | Vyasa says 'So be it' and walks away into the dark. | 13025 | canon | Line: Vyasa "So be it." (13025) |
-| S15 | 4 | In due time a son is born blind: a newborn's small hand reaches open from white cloth into the light. | 13025-13026 | canon | Cloth and light only (bible rule for newborns). The open searching hand rhymes with his passport's tell. |
+| S15 | 4 | In due time a son is born blind: a white swaddled bundle stirs in a shaft of morning light. | 13025-13026 | canon | Cloth and light only (bible rule for newborns): no face, no hand. |
 
 ## Changes from the episode spec
 
-1. S01 (the bath, hands and water only) and S15 (the blind newborn, a small hand from white cloth) are added from 13001-13003 and 13025-13026; the anchors start at the bed and end on "So be it".
+1. S01 (the bath, hands and water only) and S15 (the blind newborn, a white bundle in a shaft of light) are added from 13001-13003 and 13025-13026; the anchors start at the bed and end on "So be it".
 2. Ganguli has Ambika lying on the bed (13007); the anchor sat her upright throughout. S04 lets her lie back, fully dressed, eyes open.
 
 ## Kept out
@@ -46,3 +46,9 @@ Status: **v1 draft (claude, 2026-12-13)**. Shot by shot against Ganguli; sai sig
 - [ ] Vyasa uses the passport's "Vyasa at the niyoga" age variant (dark visage, copper locks, grim beard), grim, not monstrous.
 - [ ] Newborns only in cloth and light; never harmed.
 - [ ] Clay or bronze oil lamps only; no candles, no glass.
+
+## Review fixes (2026-12-13)
+
+- **S15:** the newborn's hand is removed; cloth and light only (bible rule for newborns), as in sc13 S12 and sc15 S11.
+- **S02 motion** fixed to the set: the door is RIGHT and the bed LEFT, so they cross right to left.
+- **Satyavati's dress (S10):** 'mourning dress' -> plain white mourning cloth under the shawl, as in sc09-sc11. The episode look checklist (`../canon_check.md`, "Mourning") states the rule: white cloth for the family after Vichitravirya's death, Satyavati in white from sc09 to sc14. Where it speaks it wins over `cast/satyavati/passport.md` (which keeps the turmeric sari after the death); before the death the passport holds.

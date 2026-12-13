@@ -18,7 +18,7 @@ Status: **v1 draft (Claude, 2026-12-13)**. Shot by shot against Ganguli; sai sig
 | S04 | 6 | Bhishma looses so fast his bow blurs, a shower of his own arrows as thick as the down on the body. | 12522-12524 | canon |  |
 | S05 | 5 | His arrows meet theirs in mid-air and check them before they can reach him. | 12522-12524 | canon | Arrows drawn as 2D streaks over the 3D wide (bible: energy and motion drawn, no gore). |
 | S06 | 7 | The kings surround him on every side and rain arrows on him like clouds on a mountain. | 12524-12526 | canon |  |
-| S07 | 6 | Bhishma checks the downpour and pierces each king's chariot with three shafts. | 12526-12527 | canon | Ganguli: 'pierced each of the monarchs with three shafts' (12527). We show the shafts striking shields and wood, never a body. |
+| S07 | 6 | Bhishma checks the downpour and pierces each king's chariot with three shafts. | 12526-12527 | dramatised | Ganguli: 'pierced each of the monarchs with three shafts' (12527). We show the shafts striking shields and wood, never a body. |
 | S08 | 5 | The kings answer with five shafts each; they ring off Bhishma's cuirass and bow. | 12527-12529 | dramatised | Ganguli: they 'pierced Bhishma, each with five shafts' (12528). Shown as arrows turned by his armour (no wound). |
 | S09 | 5 | Bhishma answers each king with two more shafts. | 12528-12530 | canon |  |
 | S10 | 7 | Bows, flagstaffs and coats of mail fall in the dust; the fight is shown by what breaks. | 12533-12535 | dramatised | Ganguli includes 'human heads by hundreds and thousands' (12535). Kept out (bible: no gore); only bows, flagstaffs and mail fall. |
@@ -43,3 +43,8 @@ Status: **v1 draft (Claude, 2026-12-13)**. Shot by shot against Ganguli; sai sig
 - [ ] No crowd in any close shot; crowds and kings only in wides.
 - [ ] No gore: arrows strike wood, shields and armour; deaths only by light, silhouette and sound.
 - [ ] No text in frame; names and dialogue subtitled in the edit only.
+
+## Review fixes (2026-12-13)
+
+- **S07 verdict canon -> dramatised:** Ganguli has the monarchs pierced (12527); we show shields and wood, as S08 already does.
+- **S03, S11 route notes** now say nothing 3D is added on top (Decision A).

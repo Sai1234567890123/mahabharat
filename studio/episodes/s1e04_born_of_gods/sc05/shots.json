@@ -67,7 +67,6 @@
    "grade": "B",
    "route": "ai",
    "route_note": "Establishing river, ghat and village plate from our UE layout render of L_Ganga (Wan 2.2, depth + first frame). Radha and Adhiratha are tiny 3D figures composited on top; no faces on the AI plate.",
-   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
    "ref": "",
    "canon": {
     "lines": "B03 32380-32383",
@@ -105,7 +104,6 @@
    "dialogue": [],
    "grade": "B",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
    "ref": "",
    "canon": {
     "lines": "B03 32382-32385",
@@ -123,9 +121,7 @@
    "id": "S03",
    "scene": "05",
    "dur": 6,
-   "chars": [
-    "@karna"
-   ],
+   "chars": [],
    "beat": "accident",
    "shot_type": "water",
    "panel": "the_box_on_the_current",
@@ -141,8 +137,7 @@
    "dialogue": [],
    "grade": "B",
    "route": "ai",
-   "route_note": "Water plate only: Wan 2.2 water driven from our UE layout render of L_Ganga; the waxed box is a 3D element composited on top.",
-   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "route_note": "Water plate only: Wan 2.2 water driven from our UE layout render of L_Ganga; the waxed box is a 3D element composited on top. The box is still sealed, so the child is not on screen and no character is on the AI plate.",
    "ref": "",
    "canon": {
     "lines": "B03 32385-32389",
@@ -151,9 +146,7 @@
    "blockout": {
     "set": "GNG",
     "at": "water",
-    "stage": {
-     "@karna": "water"
-    }
+    "stage": {}
    }
   },
   {
@@ -180,7 +173,6 @@
    "dialogue": [],
    "grade": "B",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
    "ref": "",
    "canon": {
     "lines": "B03 32389-32391",
@@ -219,7 +211,6 @@
    "dialogue": [],
    "grade": "B",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
    "ref": "",
    "canon": {
     "lines": "B03 32389-32392",
@@ -259,7 +250,6 @@
    "dialogue": [],
    "grade": "B",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
    "ref": "",
    "canon": {
     "lines": "B03 32391-32392",
@@ -300,7 +290,6 @@
    "dialogue": [],
    "grade": "S",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
    "ref": "",
    "canon": {
     "lines": "B03 32392-32397",
@@ -348,7 +337,6 @@
    ],
    "grade": "A",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
    "ref": "",
    "canon": {
     "lines": "B03 32397-32401",
@@ -388,7 +376,6 @@
    "dialogue": [],
    "grade": "A",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
    "ref": "",
    "canon": {
     "lines": "B03 32401-32402",
@@ -436,7 +423,6 @@
    ],
    "grade": "A",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
    "ref": "",
    "canon": {
     "lines": "13368-13372; B03 32402-32405",
@@ -475,7 +461,6 @@
    "dialogue": [],
    "grade": "B",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
    "ref": "",
    "canon": {
     "lines": "B03 32402-32405; 13368-13370",

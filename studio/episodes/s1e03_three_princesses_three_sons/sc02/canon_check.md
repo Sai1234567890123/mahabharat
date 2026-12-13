@@ -49,3 +49,8 @@ Status: **v1 draft (Claude, 2026-12-13)**. Shot by shot against Ganguli; sai sig
 - [ ] No crowd in any close shot; crowds and kings only in wides.
 - [ ] No gore: arrows strike wood, shields and armour; deaths only by light, silhouette and sound.
 - [ ] No text in frame; names and dialogue subtitled in the edit only.
+
+## Review fixes (2026-12-13)
+
+- **S08:** the kings beside Salwa removed from the close-up (bible: no crowds in close shots); only awning cloth behind him.
+- **S01, S03, S12 route notes** now say what stays 3D on top (nothing) (Decision A).

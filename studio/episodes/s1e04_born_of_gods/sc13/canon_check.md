@@ -42,3 +42,7 @@ No popular TV or folk version that Ganguli lacks touches this scene.
 ## Questions for sai
 
 1. Kunti's refusal of a fourth invocation (14583-14591) follows straight after this scene in Ganguli. It stays out for time (episode canon_check); add it as a short tag to S15?
+
+## Review fixes (cross-scene check, 2026-12-13)
+
+- S05: the key frame showed Pandu "both feet now on the rock" while the motion has him lower his raised leg; the frame now has him still on one leg.

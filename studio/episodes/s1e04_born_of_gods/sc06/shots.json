@@ -66,7 +66,6 @@
    "grade": "B",
    "route": "ai",
    "route_note": "Establishing wide of land and city only: image-to-video from our L_HillKingdoms layout render (depth + first frame). No hero on screen; nothing 3D on top.",
-   "matched_ue5_world": "/Game/Unbuilt/L_HillKingdoms",
    "ref": "",
    "canon": {
     "lines": "13282-13286",
@@ -109,7 +108,6 @@
    ],
    "grade": "B",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_HillKingdoms",
    "ref": "",
    "canon": {
     "lines": "13282-13285",
@@ -148,7 +146,6 @@
    "dialogue": [],
    "grade": "B",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_HillKingdoms",
    "ref": "",
    "canon": {
     "lines": "13285-13286",
@@ -187,7 +184,6 @@
    "dialogue": [],
    "grade": "B",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_HillKingdoms",
    "ref": "",
    "canon": {
     "lines": "13286-13287",
@@ -225,7 +221,6 @@
    "dialogue": [],
    "grade": "B",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_HillKingdoms",
    "ref": "",
    "canon": {
     "lines": "13286-13289",
@@ -264,7 +259,6 @@
    "dialogue": [],
    "grade": "A",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_HillKingdoms",
    "ref": "",
    "canon": {
     "lines": "13289-13291",
@@ -302,7 +296,6 @@
    "dialogue": [],
    "grade": "A",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_HillKingdoms",
    "ref": "",
    "canon": {
     "lines": "13289-13292",
@@ -339,7 +332,6 @@
    "dialogue": [],
    "grade": "S",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_HillKingdoms",
    "ref": "",
    "canon": {
     "lines": "13289-13292",
@@ -377,7 +369,6 @@
    "dialogue": [],
    "grade": "A",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_HillKingdoms",
    "ref": "",
    "canon": {
     "lines": "13291-13292",
@@ -413,7 +404,6 @@
    "dialogue": [],
    "grade": "S",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_HillKingdoms",
    "ref": "",
    "canon": {
     "lines": "13291-13292",
@@ -432,8 +422,7 @@
    "scene": "06",
    "dur": 7,
    "chars": [
-    "@shakuni",
-    "@gandhari"
+    "@shakuni"
    ],
    "beat": "transition",
    "shot_type": "crowd",
@@ -452,7 +441,6 @@
    "grade": "B",
    "route": "ai",
    "route_note": "Crowd and land plate driven from our L_HillKingdoms layout render with instanced crowd bases. Shakuni and the bride's covered cart (Gandhari unseen inside) stay 3D in the foreground.",
-   "matched_ue5_world": "/Game/Unbuilt/L_HillKingdoms",
    "ref": "",
    "canon": {
     "lines": "13292-13294",
@@ -462,8 +450,7 @@
     "set": "HIL",
     "at": "centre",
     "stage": {
-     "@shakuni": "centre",
-     "@gandhari": "centre"
+     "@shakuni": "centre"
     }
    }
   },
@@ -484,7 +471,7 @@
    "lens_mm": 35,
    "camera_move": "orbit",
    "action": "In the Kuru palace, under @bhishma's direction, @shakuni formally gives @gandhari to @dhritarashtra.",
-   "frame": "Hastinapura marriage pavilion: a sacred fire at centre; @bhishma (white turban, long white beard) standing behind it; @shakuni at frame left placing his sister's hand forward; @gandhari blindfolded and @dhritarashtra (clouded pale grey eyes, slate-violet silk) at frame right.",
+   "frame": "Hastinapura marriage pavilion: a sacred fire at centre; @bhishma (regent variant: white turban with the gold palm crest, short black beard with first grey) standing behind it; @shakuni at frame left placing his sister's hand forward; @gandhari blindfolded and @dhritarashtra (clouded pale grey eyes, slate-violet silk) at frame right.",
    "motion": [
     "0-3s: slow orbit right; Shakuni guides her hand toward Dhritarashtra's.",
     "3-6s: the two hands meet over the fire."
@@ -493,7 +480,6 @@
    "dialogue": [],
    "grade": "A",
    "route": "3d",
-   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
    "ref": "",
    "canon": {
     "lines": "13292-13295",
@@ -535,7 +521,6 @@
    "dialogue": [],
    "grade": "S",
    "route": "3d",
-   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
    "ref": "",
    "canon": {
     "lines": "13293-13302",

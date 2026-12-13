@@ -67,7 +67,6 @@
    "dialogue": [],
    "grade": "B",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
    "ref": "",
    "canon": {
     "lines": "13932-13933",
@@ -113,7 +112,6 @@
    ],
    "grade": "A",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
    "ref": "",
    "canon": {
     "lines": "13932-13982",
@@ -160,7 +158,6 @@
    ],
    "grade": "B",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
    "ref": "",
    "canon": {
     "lines": "13986-13992",
@@ -209,7 +206,6 @@
    ],
    "grade": "A",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
    "ref": "",
    "canon": {
     "lines": "13993-14002",
@@ -258,7 +254,6 @@
    ],
    "grade": "A",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
    "ref": "",
    "canon": {
     "lines": "14006-14021",
@@ -287,17 +282,16 @@
    "camera": "Medium, 50mm, slow push-in",
    "lens_mm": 50,
    "camera_move": "slow_push",
-   "action": "In the morning @pandu lifts off his diadem with its great jewel and gives it to a Brahmana.",
-   "frame": "Morning camp: @pandu at centre lifting a gold diadem set with one large sea-green jewel off his head and placing it in the hands of an old Brahmana at frame right (back to camera, white cloth); pale sunlight.",
+   "action": "In the morning @pandu takes the gold diadem with its great jewel from its cloth and gives it to a Brahmana.",
+   "frame": "Morning camp: @pandu at centre, the teal cloth band still on his brow, lifting a gold diadem set with one large sea-green jewel out of a folded cloth and placing it in the hands of an old Brahmana at frame right (back to camera, white cloth); pale sunlight.",
    "motion": [
-    "0-3s: he lifts the diadem off.",
+    "0-3s: he lifts the diadem out of its cloth.",
     "3-6s: he places it in the Brahmana's hands; the jewel catches the light."
    ],
    "sound": "Morning birds; metal and cloth, close.",
    "dialogue": [],
    "grade": "A",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
    "ref": "",
    "canon": {
     "lines": "14025-14026",
@@ -319,11 +313,11 @@
    "beat": "setup",
    "shot_type": "insert",
    "panel": "jewels_given",
-   "camera": "Insert, 85mm, locked",
-   "lens_mm": 85,
+   "camera": "Medium insert at chest height, 50mm, locked",
+   "lens_mm": 50,
    "camera_move": "locked",
    "action": "His gold necklace, bracelets and large ear-rings are laid in the Brahmana's open hands.",
-   "frame": "Insert at centre: two old hands cupped, a heavy gold necklace, gold bracelets and large gold ear-rings set into them one after another by pale hands.",
+   "frame": "Medium insert at chest height: an old Brahmana's cupped hands at centre, Pandu's pale hands setting a heavy gold necklace, gold bracelets and large gold ear-rings into them one after another. Hands mid-frame, not a close pick-up.",
    "motion": [
     "0-5s: three pieces laid down, one by one."
    ],
@@ -331,7 +325,6 @@
    "dialogue": [],
    "grade": "B",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
    "ref": "",
    "canon": {
     "lines": "14026-14027",
@@ -361,13 +354,12 @@
    "frame": "Medium two-figure frame: @kunti at frame left of centre unfastening her coral and gold necklace; @madri beside her sliding her many bangles off her wrist into a Brahmana's bowl; both calm.",
    "motion": [
     "0-3s: Kunti's necklace comes off.",
-    "3-5s: Madri's bangles slide into the bowl; her anklet bells are last."
+    "3-5s: Madri's bangles slide into the bowl; she keeps only her anklet bells."
    ],
-   "sound": "Bangles, anklet bells, then quiet.",
+   "sound": "Bangles into the bowl, one soft step of anklet bells, then quiet.",
    "dialogue": [],
    "grade": "B",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
    "ref": "",
    "canon": {
     "lines": "14027-14028",
@@ -413,7 +405,6 @@
    ],
    "grade": "B",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
    "ref": "",
    "canon": {
     "lines": "14028-14035",
@@ -444,7 +435,7 @@
    "lens_mm": 24,
    "camera_move": "track",
    "action": "Eating fruits and roots, the three cross Nagasata, Chaitraratha, Kalakuta and the Himavat to Gandhamadana.",
-   "frame": "Painted high Himalaya: snow ridges above a sea of cloud; three tiny figures in bark cloth on a ridge path walking left to right in the centre band.",
+   "frame": "Painted high Himalaya: snow ridges above a sea of cloud; three tiny figures on a ridge path (Pandu in bark cloth, Kunti in plain coral cotton, Madri in plain parrot-green cotton) walking left to right in the centre band.",
    "motion": [
     "0-7s: slow track right along the ridge; cloud moves below."
    ],
@@ -453,7 +444,6 @@
    "grade": "B",
    "route": "ai",
    "route_note": "Mountain plate from our painted key frame and L_Himalaya layout. The three figures are 3D (Pandu in his forest-ascetic variant) and stay tiny.",
-   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
    "ref": "",
    "canon": {
     "lines": "14043-14047",
@@ -494,7 +484,6 @@
    "grade": "B",
    "route": "ai",
    "route_note": "Water plate from our painted key frame and L_Himalaya layout. The three figures and their reflections are 3D on top.",
-   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
    "ref": "",
    "canon": {
     "lines": "14049",
@@ -536,7 +525,6 @@
    "grade": "B",
    "route": "ai",
    "route_note": "Establishing wide from our painted key frame and L_Himalaya (Shatashringa hermitage dressing). The three figures are 3D on top.",
-   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
    "ref": "",
    "canon": {
     "lines": "14049-14051",

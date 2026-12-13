@@ -44,3 +44,7 @@ Status: **v1 draft (claude, 2026-12-13)**. Shot by shot against Ganguli; sai sig
 ## Questions for sai
 
 1. The tiger: keep it to head and shoulders at the rock edge (S07), or show only its shadow?
+
+## Review fixes (cross-scene check, 2026-12-13)
+
+- S02: Kunti in a plain coral cotton sari, no ornaments (passport forest row); "undyed cotton with a coral border" is her widow look.

@@ -68,7 +68,6 @@
    "grade": "B",
    "route": "ai",
    "route_note": "Mountain and sky plate only, image-to-video from our L_Himalaya layout render; Kunti and Pandu are small 3D figures composited on top.",
-   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
    "ref": "",
    "canon": {
     "lines": "14434",
@@ -98,7 +97,7 @@
    "lens_mm": 50,
    "camera_move": "locked",
    "action": "@pandu asks @kunti to call a god for a son of great strength.",
-   "frame": "@kunti seated at frame left on the rock, young, in undyed cotton with a coral border; @pandu at frame right in bark cloth, pale ivory-fair, turned to her, one open hand raised.",
+   "frame": "@kunti seated at frame left on the rock, young, in a plain coral cotton sari, no ornaments; @pandu at frame right in bark cloth, pale ivory-fair, turned to her, one open hand raised.",
    "motion": [
     "0-6s: he speaks; she lowers her eyes and nods."
    ],
@@ -114,7 +113,6 @@
    ],
    "grade": "B",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
    "ref": "",
    "canon": {
     "lines": "14434-14437",
@@ -155,7 +153,6 @@
    "dialogue": [],
    "grade": "A",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
    "ref": "",
    "canon": {
     "lines": "14437-14439",
@@ -201,7 +198,6 @@
    ],
    "grade": "B",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
    "ref": "",
    "canon": {
     "lines": "14439-14440",
@@ -246,7 +242,6 @@
    ],
    "grade": "A",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
    "ref": "",
    "canon": {
     "lines": "14440-14444",
@@ -292,7 +287,6 @@
    ],
    "grade": "B",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
    "ref": "",
    "canon": {
     "lines": "14444-14446",
@@ -331,7 +325,6 @@
    "dialogue": [],
    "grade": "A",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
    "ref": "",
    "canon": {
     "lines": "14451-14452",
@@ -370,7 +363,6 @@
    "dialogue": [],
    "grade": "S",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
    "ref": "",
    "canon": {
     "lines": "14447-14455",
@@ -410,7 +402,6 @@
    "dialogue": [],
    "grade": "A",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
    "ref": "",
    "canon": {
     "lines": "14453-14455",
@@ -458,7 +449,6 @@
    ],
    "grade": "B",
    "route": "3d",
-   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
    "ref": "",
    "canon": {
     "lines": "13657-13662; 14456-14458",
@@ -497,7 +487,6 @@
    "dialogue": [],
    "grade": "B",
    "route": "3d",
-   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
    "ref": "",
    "canon": {
     "lines": "13666",
@@ -532,7 +521,6 @@
    "grade": "B",
    "route": "ai",
    "route_note": "Sky and city plate only, driven from our UE L_Hastinapur render; birds, wind and fire glow from the plate; no characters.",
-   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
    "ref": "",
    "canon": {
     "lines": "13666-13669",
@@ -576,7 +564,6 @@
    ],
    "grade": "A",
    "route": "3d",
-   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
    "ref": "",
    "canon": {
     "lines": "13669-13675",
@@ -623,7 +610,6 @@
    ],
    "grade": "A",
    "route": "3d",
-   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
    "ref": "",
    "canon": {
     "lines": "13675-13683",
@@ -668,7 +654,6 @@
    ],
    "grade": "A",
    "route": "3d",
-   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
    "ref": "",
    "canon": {
     "lines": "13684-13688",
@@ -706,7 +691,6 @@
    "dialogue": [],
    "grade": "A",
    "route": "3d",
-   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
    "ref": "",
    "canon": {
     "lines": "13688-13690",

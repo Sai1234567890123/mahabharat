@@ -76,7 +76,6 @@
    ],
    "grade": "B",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
    "ref": "",
    "canon": {
     "lines": "12037-12041",
@@ -113,7 +112,7 @@
    "dialogue": [
     {
      "who": "@ganga",
-     "line": "He who was obtained as son by Varuna was called Vasishtha, the Muni who afterwards came to be known as Apava. He had his asylum on the breast of Meru.",
+     "line": "He who was obtained as son by Varuna was called Vasishtha, the Muni who afterwards came to be known as Apava. He had his asylum on the breast of the king of mountains called Meru.",
      "lang": "hi",
      "lines": "12047-12049",
      "on_screen": true
@@ -121,7 +120,6 @@
    ],
    "grade": "B",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
    "ref": "",
    "canon": {
     "lines": "12045-12049",
@@ -158,7 +156,6 @@
    "grade": "B",
    "route": "ai",
    "route_note": "Painted meadow and mountain plate (establishing wide): image-to-video from our own painted key frame. Vasishtha, the hut and his fire are 3D, composited.",
-   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
    "ref": "",
    "canon": {
     "lines": "12049-12053",
@@ -194,7 +191,6 @@
    "dialogue": [],
    "grade": "B",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
    "ref": "",
    "canon": {
     "lines": "12057-12063",
@@ -223,7 +219,7 @@
    "lens_mm": 35,
    "camera_move": "pan",
    "action": "The eight Vasus and their wives wander into the woods from the right, at ease.",
-   "frame": "Wide: the flowered slope; the eight Vasus in white with zenith-blue sashes and their wives enter from frame right in a loose group; @dyu and @dyu_wife at the front, right of centre; thin painted halo rings behind their heads.",
+   "frame": "Wide: the flowered slope; the eight Vasus in white silk, each with a narrow border of a different colour, and their wives enter from frame right in a loose group; @dyu and @dyu_wife at the front, right of centre; thin painted halo rings behind their heads.",
    "motion": [
     "0-6s: they stroll in from the right; the camera pans gently left with them toward the asylum."
    ],
@@ -231,7 +227,6 @@
    "dialogue": [],
    "grade": "B",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
    "ref": "",
    "canon": {
     "lines": "12067-12070",
@@ -270,7 +265,7 @@
    "dialogue": [
     {
      "who": "@dyu",
-     "line": "This excellent cow belongeth to that Rishi whose is this delightful asylum. That mortal who drinketh her milk remaineth in unchanged youth for ten thousand years.",
+     "line": "This excellent cow belongeth to that Rishi whose is this delightful asylum. That mortal who drinketh the sweet milk of this cow remaineth in unchanged youth for ten thousand years.",
      "lang": "hi",
      "lines": "12077-12081",
      "on_screen": true
@@ -278,7 +273,6 @@
    ],
    "grade": "B",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
    "ref": "",
    "canon": {
     "lines": "12070-12081",
@@ -323,7 +317,6 @@
    ],
    "grade": "B",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
    "ref": "",
    "canon": {
     "lines": "12082-12090",
@@ -360,7 +353,6 @@
    "dialogue": [],
    "grade": "A",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
    "ref": "",
    "canon": {
     "lines": "12090-12094",
@@ -396,7 +388,6 @@
    "dialogue": [],
    "grade": "B",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
    "ref": "",
    "canon": {
     "lines": "12091-12096",
@@ -433,7 +424,6 @@
    "dialogue": [],
    "grade": "B",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
    "ref": "",
    "canon": {
     "lines": "12100-12103",
@@ -478,7 +468,6 @@
    ],
    "grade": "S",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
    "ref": "",
    "canon": {
     "lines": "12103-12107",
@@ -516,7 +505,7 @@
    "dialogue": [
     {
      "who": "@vasishtha",
-     "line": "Ye shall be freed from my curse within a year of your birth among men. But Dyu, for whose deed ye have been cursed, shall dwell on earth for a length of time, and shall not beget children.",
+     "line": "Ye shall be freed from my curse within a year of your birth among men. But he for whose deed ye have been cursed by me, Dyu, shall have to dwell on earth for a length of time. Dyu, though dwelling on Earth, shall not beget children.",
      "lang": "hi",
      "lines": "12119-12124",
      "on_screen": true
@@ -524,7 +513,6 @@
    ],
    "grade": "A",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
    "ref": "",
    "canon": {
     "lines": "12111-12126",
@@ -569,7 +557,6 @@
    ],
    "grade": "A",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
    "ref": "",
    "canon": {
     "lines": "12130-12135",
@@ -606,7 +593,6 @@
    "dialogue": [],
    "grade": "A",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
    "ref": "",
    "canon": {
     "lines": "12139-12141",
@@ -650,7 +636,6 @@
    ],
    "grade": "A",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
    "ref": "",
    "canon": {
     "lines": "12141-12147",

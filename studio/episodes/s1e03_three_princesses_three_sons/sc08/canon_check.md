@@ -42,3 +42,9 @@ Status: **v1 draft (claude, 2026-12-13)**. Shot by shot against Ganguli; sai sig
 - [ ] The pyre: glow and smoke only, no body (S11).
 - [ ] Mourning white at the ghat (S11-S12).
 - [ ] No gore, no text in frame, no crowd in a close shot; Vedic material culture.
+
+## Review fixes (2026-12-13)
+
+- **S02 bridal costumes** now follow the passports: Vichitravirya in bridal gold over cream with an orchid border and a marigold string on the fillet; Ambika and Ambalika in bridal red-and-gold with their indigo and sprout-green kept as borders.
+- **S10 route note** now says nothing 3D is added on top (Decision A).
+- **Satyavati's dress:** passport turmeric in the sick-room (S08); plain white at the ghat (S11-S12), where the obsequies start the mourning. The episode look checklist (`../canon_check.md`, "Mourning") states the rule: white cloth for the family after Vichitravirya's death, Satyavati in white from sc09 to sc14. Where it speaks it wins over `cast/satyavati/passport.md` (which keeps the turmeric sari after the death); before the death the passport holds.

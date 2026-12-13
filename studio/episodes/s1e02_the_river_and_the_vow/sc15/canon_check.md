@@ -29,6 +29,8 @@ Status: **v1 draft (claude, 2026-12-13)**. Shot by shot against Ganguli; sai sig
 2. **The kings' acclaim is a crowd shot** (S05, `ai`) separate from Devavrata's report (S04), instead of one two-shot.
 3. **The coda VO is split** over two shots (S09 the sons, S10 Santanu's death), shown only by lamps and the empty seat.
    The coda line was cut at 12440 ("Bhishma, placing himself under the command..."), which opens S1E03.
+4. **Chariot direction (review 2026-12-13):** S03 now travels RIGHT to LEFT toward Hastinapura, matching sc12 S13
+   (river to city is right to left) and sc04 S10 / sc14 S01 (city to river is left to right).
 
 ## Kept out
 

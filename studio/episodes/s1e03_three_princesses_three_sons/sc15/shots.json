@@ -67,7 +67,6 @@
    "dialogue": [],
    "grade": "B",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Hermitage",
    "ref": "",
    "canon": {
     "lines": "13094-13098",
@@ -103,7 +102,6 @@
    "dialogue": [],
    "grade": "B",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Hermitage",
    "ref": "",
    "canon": {
     "lines": "13098-13103",
@@ -140,7 +138,6 @@
    "dialogue": [],
    "grade": "B",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Hermitage",
    "ref": "",
    "canon": {
     "lines": "13103-13108",
@@ -177,7 +174,6 @@
    "dialogue": [],
    "grade": "B",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Hermitage",
    "ref": "",
    "canon": {
     "lines": "13108-13112",
@@ -213,7 +209,6 @@
    "dialogue": [],
    "grade": "A",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Hermitage",
    "ref": "",
    "canon": {
     "lines": "13112-13118",
@@ -259,7 +254,6 @@
    ],
    "grade": "A",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Hermitage",
    "ref": "",
    "canon": {
     "lines": "13118-13138",
@@ -297,7 +291,6 @@
    "dialogue": [],
    "grade": "A",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Vishvarupa",
    "ref": "",
    "canon": {
     "lines": "13152-13157",
@@ -343,7 +336,6 @@
    ],
    "grade": "S",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Vishvarupa",
    "ref": "",
    "canon": {
     "lines": "13161-13168",
@@ -389,7 +381,6 @@
    ],
    "grade": "S",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Vishvarupa",
    "ref": "",
    "canon": {
     "lines": "13168-13177",
@@ -424,8 +415,7 @@
    "dialogue": [],
    "grade": "B",
    "route": "ai",
-   "route_note": "Sky plate only, image-to-video from our own painted key frame (PLAN-088 card style); the falling light is a 2D FX element on top.",
-   "matched_ue5_world": "/Game/Unbuilt/L_Vishvarupa",
+   "route_note": "Sky plate only, image-to-video from our own painted key frame (PLAN-088 card style); the falling light is a 2D FX element on top; nothing 3D on top.",
    "ref": "",
    "canon": {
     "lines": "13181-13182",
@@ -452,21 +442,20 @@
    "camera": "Close-up, 85mm, slow push-in, dawn",
    "lens_mm": 85,
    "camera_move": "slow_push",
-   "action": "Freed, @ambika_maid cradles her newborn son @vidura, whose eyes are open and quiet.",
-   "frame": "Close-up at centre: @ambika_maid in her own unbleached cotton sari with the rust-copper border, the end over her head, no gold, one copper bangle, cradling newborn @vidura in white cloth; his eyes open and calm; dawn light from frame right.",
+   "action": "Freed, @ambika_maid cradles her newborn son @vidura, a white swaddled bundle in the dawn light.",
+   "frame": "Close-up at centre: @ambika_maid in her own unbleached cotton sari with the rust-copper border, the end over her head, no gold, one copper bangle, cradling newborn @vidura, seen only as a bundle of white cloth; dawn light from frame right falls calm and steady on the cloth. No face of the child.",
    "motion": [
-    "0-7s: slow push in from her face to the baby's open eyes."
+    "0-7s: slow push in from her face to the white bundle in the dawn light."
    ],
    "sound": "Dawn birds (FS-653946); a bell's tail.",
    "dialogue": [],
    "grade": "A",
    "route": "3d",
-   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
    "ref": "",
    "canon": {
     "lines": "13061-13066, 13181-13186",
     "verdict": "canon",
-    "note": "Cloth and light only for the newborn (bible). The 'ring of light' in the anchor is dropped: no effect on the child."
+    "note": "Cloth and light only for the newborn (bible): no face. The 'ring of light' in the anchor is dropped: no effect on the child."
    },
    "blockout": {
     "set": "HST",
@@ -497,8 +486,7 @@
    "dialogue": [],
    "grade": "B",
    "route": "ai",
-   "route_note": "Landscape and city plate, image-to-video from our own L_Hastinapur layout render (depth and first frame); no hero characters in frame.",
-   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "route_note": "Landscape and city plate, image-to-video from our own L_Hastinapur layout render (depth and first frame); no hero characters in frame and nothing 3D on top.",
    "ref": "",
    "canon": {
     "lines": "13198-13213",
@@ -531,7 +519,6 @@
    "grade": "B",
    "route": "ai",
    "route_note": "Crowd plate, image-to-video from our own L_Hastinapur ghat render (depth and first frame); boats and foreground props stay 3D.",
-   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
    "ref": "",
    "canon": {
     "lines": "13213-13229",
@@ -576,7 +563,6 @@
    ],
    "grade": "A",
    "route": "3d",
-   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
    "ref": "",
    "canon": {
     "lines": "13229-13249",
@@ -616,7 +602,6 @@
    "dialogue": [],
    "grade": "A",
    "route": "3d",
-   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
    "ref": "",
    "canon": {
     "lines": "13239-13240",
@@ -653,7 +638,6 @@
    "dialogue": [],
    "grade": "A",
    "route": "3d",
-   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
    "ref": "",
    "canon": {
     "lines": "13247-13248",

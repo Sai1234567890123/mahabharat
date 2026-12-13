@@ -22,7 +22,7 @@ Status: **v1 draft (claude, 2026-12-13)**. Shot by shot against Ganguli; sai sig
 | S08 | 6 | The god of justice tells Mandavya his sin: as a child he pierced a little insect on a blade of grass. | 13161-13168 | canon | Ganguli: an insect on a blade of grass, not a dragonfly on a thorn (13161-13162). Line: the god of justice "O thou of ascetic wealth, a little insect was once pierced by thee on a blade of grass. Thou bearest now the consequence of the act." (13161-13163) |
 | S09 | 7 | Mandavya declares a child's act no sin and curses the god to be born among men in the Sudra order. | 13168-13177 | canon | The age limit (twelve, then fourteen: 13168-13169, 13175-13176) is not subtitled (episode note). Line: Mandavya "That shall not be a sin which may be done by a child. Thou shalt, therefore, O god of justice, have to be born among men even in the Sudra order." (13168-13174) |
 | S10 | 5 | The god's light falls from the dark sky toward the earth. | 13181-13182 | dramatised | Our image for 'had his birth as Vidura' (13181-13182). |
-| S11 | 7 | Freed, the maid cradles her newborn son Vidura, whose eyes are open and quiet. | 13061-13066, 13181-13186 | canon | Cloth and light only for the newborn (bible). The 'ring of light' in the anchor is dropped: no effect on the child. |
+| S11 | 7 | Freed, the maid cradles her newborn son Vidura, a white swaddled bundle in the dawn light. | 13061-13066, 13181-13186 | canon | Cloth and light only for the newborn (bible): no face. The 'ring of light' in the anchor is dropped: no effect on the child. |
 | S12 | 8 | The Kuru land prospers: rain in season, full harvests, a shining city. | 13198-13213 | canon |  |
 | S13 | 8 | The people feast and play on the river: 'give' and 'eat' are the only words heard. | 13213-13229 | canon |  |
 | S14 | 6 | Bhishma watches the three boys he raises as his own: Dhritarashtra lifts a heavy mace, Pandu draws a bow, Vidura reads a palm-leaf book. | 13229-13249 | canon | Narrator VO (Vaisampayana; episode convention Vyasa VO, as in S1E02 sc01). It runs over S15-S16. Line: Vyasa VO "Pandu became king, for Dhritarashtra, owing to the blindness, and Vidura, for his birth by a Sudra woman, did not obtain the kingdom." (13247-13249) |
@@ -54,3 +54,8 @@ Status: **v1 draft (claude, 2026-12-13)**. Shot by shot against Ganguli; sai sig
 - [ ] Mandavya's punishment is a shadow only: no body on a stake, no wound.
 - [ ] Crowds only in S13 (wide, ai); no crowd in any close shot.
 - [ ] Clay or bronze oil lamps only; no candles, no glass.
+
+## Review fixes (2026-12-13)
+
+- **S11:** the newborn's open eyes are removed; cloth and light only (bible rule for newborns), as in sc12 S15 and sc13 S12.
+- **S10, S12 route notes** now say nothing 3D is added on top (Decision A).

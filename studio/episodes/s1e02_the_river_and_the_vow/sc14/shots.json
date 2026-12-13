@@ -76,7 +76,6 @@
    "grade": "B",
    "route": "ai",
    "route_note": "Crowd and riverbank plate: image-to-video from our L_Ganga (Yamuna dressing) render with an instanced fisherfolk crowd. Devavrata and the elder chiefs are 3D, composited.",
-   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
    "ref": "",
    "canon": {
     "lines": "12344-12346",
@@ -114,7 +113,6 @@
    "dialogue": [],
    "grade": "C",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
    "ref": "",
    "canon": {
     "lines": "12346-12348",
@@ -152,7 +150,7 @@
    "dialogue": [
     {
      "who": "@fisher_chief",
-     "line": "Thou art the first of all wielders of weapons and the only son of Santanu. If the bride's father was Indra himself, even then he would have to repent of rejecting such a proposal.",
+     "line": "Thou art the first of all wielders of weapons and the only son of Santanu. If the bride's father was Indra himself, even then he would have to repent of rejecting such an exceedingly honourable and desirable proposal of marriage.",
      "lang": "hi",
      "lines": "12349-12353",
      "on_screen": true
@@ -160,7 +158,6 @@
    ],
    "grade": "B",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
    "ref": "",
    "canon": {
     "lines": "12349-12359",
@@ -207,7 +204,6 @@
    ],
    "grade": "A",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
    "ref": "",
    "canon": {
     "lines": "12359-12365",
@@ -236,7 +232,7 @@
    "lens_mm": 85,
    "camera_move": "locked",
    "action": "@satyavati, behind her father in the shadow of the hall, lifts her eyes to the prince.",
-   "frame": "Medium of @satyavati at frame RIGHT in the shadow of a reed screen behind the chief's seat, in her ferry-maiden cotton with the pearl on its cord, eyes lifting toward frame left.",
+   "frame": "Medium of @satyavati right of centre, inside the centre band, in the shadow of a reed screen behind the chief's seat, in her ferry-maiden cotton with the pearl on its cord, eyes lifting toward frame left.",
    "motion": [
     "0-4s: she raises her eyes; hold."
    ],
@@ -244,7 +240,6 @@
    "dialogue": [],
    "grade": "B",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
    "ref": "",
    "canon": {
     "lines": "12359-12365",
@@ -273,7 +268,7 @@
    "lens_mm": 35,
    "camera_move": "locked",
    "action": "@devavrata rises from his seat and turns so the assembled chiefs can hear him.",
-   "frame": "Medium of @devavrata at frame LEFT rising to his full height, facing right toward the chief, the elder chiefs seated soft behind him.",
+   "frame": "Medium of @devavrata left of centre, inside the centre band, rising to his full height, facing right toward the chief, the elder chiefs seated soft behind him.",
    "motion": [
     "0-4s: he rises.",
     "4-6s: he glances back once at the chiefs, then faces the fisher chief."
@@ -282,7 +277,6 @@
    "dialogue": [],
    "grade": "B",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
    "ref": "",
    "canon": {
     "lines": "12369-12371",
@@ -334,7 +328,6 @@
    ],
    "grade": "S",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
    "ref": "",
    "canon": {
     "lines": "12369-12375",
@@ -368,7 +361,6 @@
    "dialogue": [],
    "grade": "C",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
    "ref": "",
    "canon": {
     "lines": "12371-12375",
@@ -403,22 +395,14 @@
    "dialogue": [
     {
      "who": "@fisher_chief",
-     "line": "Those that have daughters, from the very nature of their obligations, must say what I say.",
+     "line": "The promise thou hast given in the presence of these chiefs hath, indeed, been worthy of thee. I have not the least doubt of its ever being violated by thee. But I have my doubts in respect of the children thou mayst beget.",
      "lang": "hi",
-     "lines": "12381-12382",
-     "on_screen": true
-    },
-    {
-     "who": "@fisher_chief",
-     "line": "I have not the least doubt of thy promise ever being violated by thee. But I have my doubts in respect of the children thou mayst beget.",
-     "lang": "hi",
-     "lines": "12385-12387",
+     "lines": "12383-12387",
      "on_screen": true
     }
    ],
    "grade": "A",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
    "ref": "",
    "canon": {
     "lines": "12375-12387",
@@ -455,7 +439,6 @@
    "dialogue": [],
    "grade": "A",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
    "ref": "",
    "canon": {
     "lines": "12391-12393",
@@ -508,7 +491,6 @@
    ],
    "grade": "S",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
    "ref": "",
    "canon": {
     "lines": "12391-12398",
@@ -553,7 +535,6 @@
    ],
    "grade": "A",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
    "ref": "",
    "canon": {
     "lines": "12402-12404",
@@ -589,7 +570,6 @@
    "dialogue": [],
    "grade": "A",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
    "ref": "",
    "canon": {
     "lines": "12404-12406",
@@ -633,7 +613,6 @@
    ],
    "grade": "S",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
    "ref": "",
    "canon": {
     "lines": "12404-12406",

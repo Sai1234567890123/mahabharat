@@ -35,7 +35,7 @@ Status: **v1 draft (claude, 2026-12-13)**. Shot by shot against Ganguli; sai sig
 
 ## Questions for sai
 
-1. Satyavati's mourning dress: the episode checklist says white from sc09 to sc14, but `cast/satyavati/passport.md` (row 'Queen-mother') says she keeps the turmeric sari and only drops the forehead chain. These shots follow the episode (white). Which wins?
+1. Satyavati's mourning dress: settled in review (2026-12-13) for the episode checklist (white, forehead chain off), applied to sc09-sc14. The passport row 'Queen-mother' still says turmeric; its owner should align it, or sai reverses the episode rule.
 
 ## Look checklist
 
@@ -43,3 +43,7 @@ Status: **v1 draft (claude, 2026-12-13)**. Shot by shot against Ganguli; sai sig
 - [ ] Moonlight from the window behind Bhishma; lamp from below.
 - [ ] The widows stay far background LEFT in S01; never a crowd in a close shot.
 - [ ] No gore, no text in frame, no crowd in a close shot; Vedic material culture.
+
+## Review fixes (2026-12-13)
+
+- **Satyavati's dress:** plain white mourning cloth, forehead chain off, as these shots already had. The episode look checklist (`../canon_check.md`, "Mourning") states the rule: white cloth for the family after Vichitravirya's death, Satyavati in white from sc09 to sc14. Where it speaks it wins over `cast/satyavati/passport.md` (which keeps the turmeric sari after the death); before the death the passport holds.

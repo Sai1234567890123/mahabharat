@@ -58,14 +58,13 @@
    "action": "On Shatashringa, the hermitage in high clear light, where Pandu has become a favourite of the Siddhas and Rishis.",
    "frame": "Painted high hermitage on a mountain shelf: thatched huts, a fire altar at centre with a thin straight column of smoke, rishis' huts on the slopes above, snow peaks behind under clear sky.",
    "motion": [
-    "0-6s: slow push-in toward the fire altar; prayer flags of plain cloth stir. No figures larger than a speck."
+    "0-6s: slow push-in toward the fire altar; a hung cloth at a hut door stirs. No figures larger than a speck."
    ],
    "sound": "Mountain wind (FS-109371), a rishi's chant far off (FS-553453).",
    "dialogue": [],
    "grade": "B",
    "route": "ai",
    "route_note": "Establishing wide from our L_Himalaya layout render (Shatashringa dressing, re-use of SET-hermitage). No hero on screen.",
-   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
    "ref": "",
    "canon": {
     "lines": "14063-14073",
@@ -92,7 +91,7 @@
    "lens_mm": 50,
    "camera_move": "slow_push",
    "action": "Remembering the curse, @pandu calls @kunti to him in private and asks her to raise offspring.",
-   "frame": "Two-shot before a hut: @pandu (forest-ascetic variant: bark cloth, deerskin, knotted locks, strikingly pale skin) at frame left on a grass mat facing right; @kunti at frame right facing left in plain undyed cloth, no ornaments; the fire altar between them.",
+   "frame": "Two-shot before a hut: @pandu (forest-ascetic variant: bark cloth, deerskin, knotted locks, strikingly pale skin) at frame left on a grass mat facing right; @kunti at frame right facing left in a plain coral cotton sari, no ornaments (her forest look); the fire altar between them.",
    "motion": [
     "0-3s: he speaks quietly.",
     "3-7s: she lowers her eyes, thinking."
@@ -109,7 +108,6 @@
    ],
    "grade": "A",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
    "ref": "",
    "canon": {
     "lines": "14141-14145",
@@ -155,7 +153,6 @@
    ],
    "grade": "A",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
    "ref": "",
    "canon": {
     "lines": "14360-14378",
@@ -192,7 +189,6 @@
    "dialogue": [],
    "grade": "A",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
    "ref": "",
    "canon": {
     "lines": "14382-14383",
@@ -236,7 +232,6 @@
    ],
    "grade": "A",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
    "ref": "",
    "canon": {
     "lines": "14382-14392",
@@ -282,7 +277,6 @@
    ],
    "grade": "B",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
    "ref": "",
    "canon": {
     "lines": "14396-14398",
@@ -320,7 +314,6 @@
    "dialogue": [],
    "grade": "A",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
    "ref": "",
    "canon": {
     "lines": "14410-14414",
@@ -359,7 +352,6 @@
    "dialogue": [],
    "grade": "S",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
    "ref": "",
    "canon": {
     "lines": "14414-14416",
@@ -414,7 +406,6 @@
    ],
    "grade": "S",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
    "ref": "",
    "canon": {
     "lines": "14416-14418",
@@ -453,7 +444,6 @@
    "dialogue": [],
    "grade": "A",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
    "ref": "",
    "canon": {
     "lines": "14418-14420",
@@ -490,7 +480,6 @@
    "grade": "B",
    "route": "ai",
    "route_note": "Sky plate only, image-to-video from our painted key frame; no figures.",
-   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
    "ref": "",
    "canon": {
     "lines": "14420-14424",
@@ -535,7 +524,6 @@
    ],
    "grade": "S",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
    "ref": "",
    "canon": {
     "lines": "14424-14430",
@@ -576,7 +564,6 @@
    "dialogue": [],
    "grade": "A",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
    "ref": "",
    "canon": {
     "lines": "14425-14430",

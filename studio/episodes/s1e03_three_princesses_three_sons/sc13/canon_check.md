@@ -12,7 +12,7 @@ Status: **v1 draft (claude, 2026-12-13)**. Shot by shot against Ganguli; sai sig
 
 | Shot | Dur | What we show | Ganguli lines | Verdict | Note |
 |---|---|---|---|---|---|
-| S01 | 5 | Satyavati, the second princess's assent won, summons Vyasa again; he comes down the corridor to Ambalika's door. | 13030-13032 | canon |  |
+| S01 | 5 | Satyavati, the second princess's assent won, summons Vyasa again; he comes down the corridor to Ambalika's door (door RIGHT, as in sc12). | 13030-13032 | canon |  |
 | S02 | 5 | Ambalika waits on her bed as her sister did. | 13031-13033 | canon |  |
 | S03 | 6 | Ambalika looks up toward the opening door and sees the Rishi. | 13032-13033 | canon |  |
 | S04 | 4 | The colour drains from Ambalika's face. | 13033-13034 | canon | 'became pale with fear' (13033): the passport's pallor beat (grade shift only). |
@@ -23,7 +23,7 @@ Status: **v1 draft (claude, 2026-12-13)**. Shot by shot against Ganguli; sai sig
 | S09 | 6 | Vyasa tells his mother the child will be pale and named Pandu. | 13039-13041 | dramatised | Ganguli gives this as reported speech (13040-13041); we voice it. Line: Vyasa "The child will be of pale complexion, and known by the name of Pandu." (13040-13041) |
 | S10 | 5 | Satyavati presses her palms together and begs one more child; Vyasa says 'So be it' and leaves. | 13041-13042 | canon | Her plea is reported in Ganguli (13041-13042), so she has no subtitle. Line: Vyasa "So be it." (13042) |
 | S11 | 5 | In time Ambalika holds her newborn son at dawn. | 13043 | canon |  |
-| S12 | 4 | The newborn Pandu's face in white cloth, notably pale, lit by the dawn. | 13043-13045 | canon | Cloth and light only (bible rule for newborns). 'Blazing with beauty ... all auspicious marks' (13044-13045) is the light, not an effect. |
+| S12 | 4 | The newborn Pandu, a white swaddled bundle, pale in the dawn light. | 13043-13045 | canon | Cloth and light only (bible rule for newborns): his pallor is the pale light on the cloth, no face. 'Blazing with beauty ... all auspicious marks' (13044-13045) is the light, not an effect. |
 | S13 | 5 | Ambalika looks down at her son and smiles a little. | 13045-13046 | canon | 'this child ... became the father of those mighty archers, the Pandavas' (13045-13046): left to the VO plan, not subtitled here. |
 
 ## Changes from the episode spec
@@ -44,3 +44,9 @@ Status: **v1 draft (claude, 2026-12-13)**. Shot by shot against Ganguli; sai sig
 - [ ] Vyasa uses the passport's "Vyasa at the niyoga" age variant (dark visage, copper locks, grim beard), grim, not monstrous.
 - [ ] Newborns only in cloth and light; never harmed.
 - [ ] Clay or bronze oil lamps only; no candles, no glass.
+
+## Review fixes (2026-12-13)
+
+- **S12:** the newborn's face is removed; cloth and light only (bible rule for newborns).
+- **S01:** the chamber door moved to frame RIGHT, matching S08, sc12 S10 and the corridor rule (Vyasa RIGHT, by the door).
+- **Satyavati's dress (S08):** plain white mourning cloth under the shawl. The episode look checklist (`../canon_check.md`, "Mourning") states the rule: white cloth for the family after Vichitravirya's death, Satyavati in white from sc09 to sc14. Where it speaks it wins over `cast/satyavati/passport.md` (which keeps the turmeric sari after the death); before the death the passport holds.

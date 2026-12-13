@@ -67,7 +67,6 @@
    "dialogue": [],
    "grade": "A",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
    "ref": "",
    "canon": {
     "lines": "12544-12549",
@@ -112,7 +111,6 @@
    ],
    "grade": "A",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
    "ref": "",
    "canon": {
     "lines": "12549-12550",
@@ -149,7 +147,6 @@
    "dialogue": [],
    "grade": "S",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
    "ref": "",
    "canon": {
     "lines": "12550-12554",
@@ -187,7 +184,6 @@
    "dialogue": [],
    "grade": "A",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
    "ref": "",
    "canon": {
     "lines": "12552-12555",
@@ -225,7 +221,6 @@
    "dialogue": [],
    "grade": "A",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
    "ref": "",
    "canon": {
     "lines": "12555-12557",
@@ -263,7 +258,6 @@
    "dialogue": [],
    "grade": "A",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
    "ref": "",
    "canon": {
     "lines": "12557-12559",
@@ -298,8 +292,7 @@
    "dialogue": [],
    "grade": "B",
    "route": "ai",
-   "route_note": "Crowd plate image-to-video from our L_Ganga layout render; the kings as instanced PLAN-025 bodies. No named character in frame.",
-   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "route_note": "Crowd plate image-to-video from our L_Ganga layout render; the kings as instanced PLAN-025 bodies. No named character in frame. Nothing 3D is added on top.",
    "ref": "",
    "canon": {
     "lines": "12559-12562",
@@ -349,7 +342,6 @@
    ],
    "grade": "A",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
    "ref": "",
    "canon": {
     "lines": "12562-12566",
@@ -369,7 +361,8 @@
    "scene": "05",
    "dur": 7,
    "chars": [
-    "@bhishma"
+    "@bhishma",
+    "@salwa"
    ],
    "beat": "twist",
    "shot_type": "extreme_close_up",
@@ -388,7 +381,6 @@
    "dialogue": [],
    "grade": "S",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
    "ref": "",
    "canon": {
     "lines": "12566-12568",
@@ -399,7 +391,8 @@
     "set": "GNG",
     "at": "centre",
     "stage": {
-     "@bhishma": "left"
+     "@bhishma": "left",
+     "@salwa": "background"
     }
    }
   },
@@ -426,7 +419,6 @@
    "dialogue": [],
    "grade": "A",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
    "ref": "",
    "canon": {
     "lines": "12567-12568",
@@ -462,7 +454,6 @@
    "dialogue": [],
    "grade": "A",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
    "ref": "",
    "canon": {
     "lines": "12568-12569",
@@ -498,7 +489,6 @@
    "dialogue": [],
    "grade": "S",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
    "ref": "",
    "canon": {
     "lines": "12570-12572",
@@ -537,7 +527,6 @@
    "dialogue": [],
    "grade": "A",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
    "ref": "",
    "canon": {
     "lines": "12572-12573",
@@ -576,7 +565,6 @@
    "dialogue": [],
    "grade": "B",
    "route": "3d",
-   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
    "ref": "",
    "canon": {
     "lines": "12573-12576",

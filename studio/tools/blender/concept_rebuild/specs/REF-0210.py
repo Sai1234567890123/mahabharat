@@ -1,11 +1,11 @@
 """REF-0210 Arjuna's reluctant draw: on his chariot at Kurukshetra, Arjuna draws the Gandiva toward Karna in a medium
 low shot, golden dusty backlight flaring behind him, the gilded chariot rail and banner pole beside him, battlefield smoke
-drifting (start beats 017-033: tearful Arjuna drawing the bow). TARGET_CELL (3, 0)."""
+drifting (start beats 017-033: tearful Arjuna drawing the bow)."""
 import pathlib
 import sys
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 TITLE = "Arjuna Draws the Gandiva against Karna, Tears in the Dust"
-TARGET_CELL = (3, 0)
+TARGET_CELL = None
 CHECKLIST = [
     dict(item="Arjuna drawing the bow, medium framing", src="start_beats", tags=["arjuna"], min=0.12),
     dict(item="Gilded chariot rail / wheel behind him", src="start_beats / palette", tags=["chariot"], min=0.03),

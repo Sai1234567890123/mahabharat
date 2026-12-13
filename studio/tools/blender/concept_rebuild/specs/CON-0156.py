@@ -18,7 +18,7 @@ CHECKLIST = [
     dict(item="Soft specular sheen on polished black soapstone vs warm golden-ochre sandstone surround", src="lighting_plan / style", visual=True),
 ]
 VISUAL = {
-    5: "partial: dark recess and soapstone pillars frame the idol against a warm sandstone surround, but the polished idol still reads silver-grey rather than black soapstone, the sandstone washes to pale cream, and the makara-torana crown sits above the frame",
+    5: "partial: the idol now reads near-black soapstone with a soft sheen in a dark recess, but the lathe pillars and pedestal render pale grey, the sandstone walls are flat pale cream with no frieze carving, and the makara-torana crown sits above the frame",
 }
 
 
@@ -33,7 +33,7 @@ def build(k):
     k.tag(fl, "ground")
 
     # Warm sandstone temple surround & carved ceiling frieze
-    sand = k.mat_noise("hoysala_sandstone", (0.44, 0.32, 0.2), (0.6, 0.45, 0.28), scale=1.0, rough=0.72, bump=0.45)
+    sand = k.mat_noise("hoysala_sandstone", (0.36, 0.24, 0.13), (0.5, 0.35, 0.19), scale=1.0, rough=0.72, bump=0.45)
     dark_recess = k.mat("velvet_recess", (0.025, 0.022, 0.022), rough=0.85)
     TM = [
         k.box("wall_back", (12.0, 0.5, 6.0), (0.0, 2.2, 3.0), dark_recess),
@@ -46,7 +46,7 @@ def build(k):
 
     # Polished dark charcoal Hoysala soapstone material (chloritic schist)
     soapstone = k.mat_noise("soapstone_schist", (0.055, 0.058, 0.062), (0.11, 0.115, 0.12), scale=2.0, rough=0.22, bump=0.28)
-    soap_hi = k.mat("soapstone_polished", (0.03, 0.031, 0.034), rough=0.3, spec=0.5)
+    soap_hi = k.mat("soapstone_polished", (0.012, 0.012, 0.014), rough=0.42, spec=0.35)  # darker, less mirror: read black, not silver
 
     # Lathe-turned soapstone pillars, carved pedestal & makara-torana archway
     TR = [

@@ -6,7 +6,7 @@ import pathlib
 import sys
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 TITLE = "Ashwatthama's Crag against the Silver Storm Break"
-TARGET_CELL = (4, 4)
+TARGET_CELL = None
 CHECKLIST = [
     dict(item="Dark crag / ruin mass on the left", src="start_beats", tags=["crag"], min=0.15),
     dict(item="Glowing vertical silver mist gap / light shaft", src="start_beats / vfx", tags=["shaft"], min=0.04),
@@ -16,7 +16,7 @@ CHECKLIST = [
     dict(item="Low-to-eye-level locked tableau", src="camera_angle", cam=dict(z_max=4, pitch_min=-5, pitch_max=15)),
     dict(item="Harsh silver backlight on charcoal rock; charcoal / slate / silver palette", src="lighting / palette", visual=True),
 ]
-VISUAL = {6: "pending"}
+VISUAL = {6: "partial: harsh silver-white break silhouettes the charcoal crag, ruin post and lone figure, slate/silver palette right; the shaft reads as a solid glowing pillar rather than a mist gap and the storm clouds are soft pale blobs; pillarbox bars not built (frame kept full 9:16)"}
 
 
 def build(k):
@@ -35,7 +35,9 @@ def build(k):
     crag.modifiers.move(1, 0)
     C = [crag, k.box("ruin_post", (0.8, 0.8, 3), (-4.6, 8, 21.0), rock), k.box("ruin_beam", (3.0, 0.4, 0.4), (-4.2, 8, 22.3), rock)]
     _s5.tag_all(k, C, "crag")
-    k.tag(_s5.figure(k, (-4.8, 7.0, 19.8), k.silhouette_mat(), h=2.2, cloak=True, name="ashwatthama"), "figure")
+    C.append(k.box("crag_ledge", (2.6, 2.2, 3.0), (-4.6, 4.6, 19.6), rock))  # ledge at the front edge so the low camera sees him
+    _s5.tag_all(k, C, "crag")
+    k.tag(_s5.figure(k, (-4.6, 4.4, 21.1), k.silhouette_mat(), h=2.2, cloak=True, name="ashwatthama"), "figure")
     k.ground(c1=(0.015, 0.015, 0.02), c2=(0.04, 0.04, 0.05), scale=0.4)
     S = [k.sphere("shaft", 1.0, (4.5, 120, 35), k.glow_falloff("shaft_m", (0.85, 0.9, 1.0), 4.0, 1.3), seg=32, scale=(10, 4, 70)),
          k.sphere("shaft_core", 1.0, (4.5, 118, 30), k.glow_falloff("shaft_core_m", (1.0, 1.0, 1.0), 6.0, 2.0), seg=32,
@@ -48,7 +50,7 @@ def build(k):
     for i in range(30):
         side = rnd.choice((-1, 1))
         g = rnd.uniform(0.25, 0.5)
-        CL.append(k.sphere(f"cloud{i}", rnd.uniform(10, 20), (4.5 + side * rnd.uniform(14, 40), rnd.uniform(100, 115), rnd.uniform(-10, 90)),
+        CL.append(k.sphere(f"cloud{i}", rnd.uniform(10, 20), (4.5 + side * rnd.uniform(14, 40), rnd.uniform(128, 145), rnd.uniform(-10, 90)),
                            k.glow_falloff(f"storm_m{i}", (g, g * 1.04, g * 1.1), 0.5, 0.8), seg=16, scale=(1.0, 0.6, 1.3)))
     for o in CL:
         o.visible_shadow = False

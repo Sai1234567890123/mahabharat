@@ -6,7 +6,7 @@ import pathlib
 import sys
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 TITLE = "Kunti and Karna among the Ganga River Lanterns"
-TARGET_CELL = (1, 4)
+TARGET_CELL = None
 CHECKLIST = [
     dict(item="Overlapping coloured round lanterns on the water", src="start_beats / palette", tags=["lanterns"], min=0.3),
     dict(item="Glowing golden lotus lamps (krathongs)", src="start_beats / lighting", tags=["lotus_lamps"], min=0.01),
@@ -37,6 +37,8 @@ def build(k):
     L = []
     for i in range(150):
         x, y = rnd.uniform(-10, 10), rnd.uniform(-9, 14)
+        if (x - 4.6) ** 2 + (y + 4.5) ** 2 < 2.4 ** 2:   # keep the bank spot clear: stacked lanterns hid the two figures
+            continue
         r = rnd.uniform(0.9, 1.8)
         z = 0.2 + i * 0.012
         L.append(k.sphere(f"lantern{i}", r, (x, y, z), mats[i % 5], seg=24, scale=(1, 1, 0.12)))

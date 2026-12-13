@@ -28,7 +28,7 @@ def build(k):
     k.render_setup(samples=18, style="anime", exposure=0.05)
     k.world_sky(zenith=(0.008, 0.004, 0.03), horizon=(0.04, 0.015, 0.09), ground=(0.005, 0.002, 0.02),
                 strength=1.0, stars=3.4, star_color=(1.0, 0.9, 0.78))
-    cam = Vector((0.0, -14.5, 3.6))
+    cam = Vector((0.0, -11.0, 3.0))
     # cosmic obsidian-violet nebula discs & golden stardust embers
     neb = [
         k.disc("neb_violet", 15.0, (0, 14.0, 6.0), a4.soft_glow("neb_v", (0.28, 0.08, 0.62), 1.8, 1.8, noise=0.7), rot=(90, 0, 0)),
@@ -42,32 +42,34 @@ def build(k):
     petal_outer = k.mat_noise("lotus_rose", (0.65, 0.12, 0.34), (0.95, 0.42, 0.62), scale=1.5, rough=0.45)
     petal_inner = k.mat("lotus_pink", (0.92, 0.42, 0.62), rough=0.4, emit=(0.8, 0.3, 0.5), emit_strength=0.45)
     lot = [k.sphere("lotus_pod", 1.8, (0, 0, 0.8), k.emission("gold_pod", (1.0, 0.72, 0.18), 4.0), seg=24, scale=(1.0, 1.0, 0.45))]
-    for tier, (n, r, tilt, h, m) in enumerate([(10, 4.8, 62, 5.8, petal_outer),
-                                               (8, 3.4, 42, 4.8, petal_inner),
-                                               (6, 2.0, 24, 3.6, petal_inner)]):
+    # open bloom: petals thin radially, tilted outward from a ring base (local X = radial)
+    for tier, (n, r, tilt, h, m) in enumerate([(12, 1.6, 66, 2.9, petal_outer),
+                                               (10, 1.2, 44, 2.5, petal_inner),
+                                               (8, 0.8, 22, 2.0, petal_inner)]):
         for i in range(n):
-            a = 2 * math.pi * i / n + tier * 0.32
-            px, py = math.cos(a) * r * 0.45, math.sin(a) * r * 0.45
-            pet = k.sphere(f"petal_{tier}_{i}", 1.0, (px, py, 0.5 + tier * 0.35), m, seg=18,
-                           scale=(1.45 - tier * 0.2, 0.45, h * 0.48))
-            pet.rotation_euler = (math.radians(math.sin(a) * tilt), math.radians(-math.cos(a) * tilt), a)
+            a = 2 * math.pi * i / n + tier * 0.3
+            t = math.radians(tilt)
+            rr = r + math.sin(t) * h * 0.9
+            zz = 0.5 + tier * 0.25 + math.cos(t) * h * 0.9
+            pet = k.sphere(f"petal_{tier}_{i}", 1.0, (math.cos(a) * rr, math.sin(a) * rr, zz), m, seg=18,
+                           scale=(0.3, 1.25 - tier * 0.15, h))
+            pet.rotation_euler = (0.0, t, a)
             lot.append(pet)
     for o in lot:
         k.tag(o, "lotus")
     # emissive golden-solar core radiating upward out of the petals
     sc = [
-        k.sphere("solar_heart", 1.15, (0, 0, 1.7), k.emission("saffron_core", (1.0, 0.78, 0.2), 18.0), seg=24),
-        k.halo((0, 0.3, 2.2), 3.6, color=(1.0, 0.76, 0.22), strength=9.0, face_to=cam, rings=3, rays=14, name="solar_halo"),
+        k.sphere("solar_heart", 1.15, (0, 0, 1.7), k.emission("saffron_core", (1.0, 0.78, 0.2), 3.0), seg=24),
     ]
-    sc += k.light_rays((0, 0, 1.6), (0, 0, 12.0), n=10, length=12, spread=32, width=(0.45, 1.6),
-                       color=(1.0, 0.8, 0.28), strength=2.2, seed=7)
+    sc += k.light_rays((0, 1.5, 1.6), (0, 2.5, 12.0), n=9, length=11, spread=38, width=(0.15, 0.45),
+                       color=(1.0, 0.8, 0.28), strength=1.3, seed=7)
     for o in sc:
         o.visible_shadow = False
         k.tag(o, "solar_core")
     # tiny levitating meditating figure dwarfed by the monumental lotus
-    k.hero("krishna", (0, 0, 3.85), 0, "mudra", scale=0.72, tag_name="deity")
-    k.light("POINT", (0, 0, 2.0), color=(1.0, 0.76, 0.24), energy=14000, size=1.2)
+    k.hero("krishna", (0, 0, 4.3), 0, "mudra", scale=1.0, tag_name="deity")
+    k.light("POINT", (0, 0, 2.6), color=(1.0, 0.76, 0.24), energy=6000, size=1.2)
     k.light("AREA", (0, -6.0, 7.0), color=(0.55, 0.42, 0.95), energy=900, size=6.0, target=(0, 0, 3.5))
-    k.camera(tuple(cam), (0.0, 0.0, 2.8), lens=26)
+    k.camera(tuple(cam), (0.0, 0.0, 3.7), lens=26)
     k.post(posterize=10, ink=0.7, ink_color=(0.02, 0.01, 0.03), bloom=0.75, bloom_threshold=1.0,
            vignette=0.35, contrast=12, saturation=1.18)

@@ -219,3 +219,9 @@ Per target: id, auto pass x/y, vs_target_cell (and old_vs_reel), one line on wha
 - To lay a long prop in the picture plane use `Vector(dir).to_track_quat("Z","Y")`. Camera-relative cards sized d*18/lens must follow lens changes.
 - Wait for >= 7 GB free before a rigged build when 5 agents run; probe scripts outside build.py skip that wait.
 - `--check-only` passes are not marked stale: after changing scene code, always re-render.
+- More tool-written crashes: `k.silhouette_mat(color)` (first arg is the name), `k.city_blocks((x,y,z))` (2-tuple, or `_agent5.city_blocks_z`),
+  `k.mat_noise(emit=)`, `checker_mat(spec=)`. Keep `world_sky(glow_size)` at 0.015 or below.
+- Hero `face=+90` faces +X, -90 faces -X; check two-shot partners face each other. `place_baked(face=)` adds to the baked facing.
+- War elephant at scale 1.0 is 6.9 m to the canopy top, back at ~3.0 m; riders stand on the neck at about (0, -1.1, 3.02) local.
+- Post `mist` tints a void/space background. `drawn_bow` at face 5..60 renders edge-on; face ~-30 shows the arc.
+- An OOM-killed build can leave the old JSON: trust a result only when the final summary line printed and the PNG mtime is new.

@@ -18,7 +18,7 @@ CHECKLIST = [
     dict(item="Straight-on eye-level architectural detail lens", src="camera_plan / style", cam=dict(lens_min=35)),
     dict(item="Crisp directional afternoon sunlight raking across weathered granite to carve deep umber chisel shadows", src="lighting_plan", visual=True),
 ]
-VISUAL = {5: "pending: ready for L4 render"}
+VISUAL = {5: "partial: warm directional afternoon light on buff stone with cast shadows under the figures, but the sun is too frontal for true raking light and crevices read mid-umber, not deep; moss flecks read as flat green pads"}
 
 
 def build(k):
@@ -32,9 +32,9 @@ def build(k):
     terra_m = k.mat_noise("terracotta_soil", (0.24, 0.1, 0.05), (0.42, 0.2, 0.1), scale=1.5, rough=0.92, bump=0.6)
     moss_m = k.mat_noise("olive_moss", (0.12, 0.2, 0.06), (0.22, 0.28, 0.1), scale=6.0, rough=0.85, bump=0.4)
     gr = [k.plane("terra_ground", 60, 60, (0, 0, 0.0), terra_m)]
-    for i in range(18):
-        mx = rnd.uniform(-3.2, 3.2)
-        gr.append(k.sphere(f"moss{i}", rnd.uniform(0.06, 0.16), (mx, -0.25 + rnd.uniform(-0.2, 0.15), 0.04), moss_m, seg=8, scale=(1.6, 1.0, 0.3)))
+    for i in range(26):
+        mx = rnd.uniform(-3.4, 3.4)
+        gr.append(k.sphere(f"moss{i}", rnd.uniform(0.06, 0.16), (mx, -0.95 + rnd.uniform(-0.3, 0.25), 0.04), moss_m, seg=8, scale=(1.6, 1.0, 0.3)))
     for o in gr:
         k.tag(o, "ground")
     # weathered sandstone-buff & granite taupe architectural plinth courses
@@ -66,5 +66,5 @@ def build(k):
         rel.append(a4.yali(k, (sx * 0.86, -0.06, 0.76), 0.55, taupe_m, name=f"yali_{sx}"))
     for o in rel:
         k.tag(o, "reliefs")
-    k.camera((0.0, -4.6, 1.25), (0.0, 0.0, 1.25), lens=36, dof_target=(0.0, -0.05, 1.25), fstop=8.0)
+    k.camera((0.0, -5.4, 1.0), (0.0, 0.0, 1.05), lens=36, dof_target=(0.0, -0.05, 1.2), fstop=8.0)
     k.post(vignette=0.18, contrast=10, saturation=1.05)

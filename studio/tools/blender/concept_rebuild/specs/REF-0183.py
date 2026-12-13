@@ -8,7 +8,7 @@ import sys
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 
 TITLE = "Indraprastha violet skyline from the truss bridge"
-TARGET_CELL = (2, 2)
+TARGET_CELL = None
 CHECKLIST = [
     dict(item="Dense violet-indigo palace city skyline", src="mahabharata_application / palette", tags=["city"], min=0.2),
     dict(item="Lavender-steel truss bridge sweeping into frame", src="start_beats", tags=["bridge"], min=0.08),
@@ -18,8 +18,8 @@ CHECKLIST = [
     dict(item="Cool indigo night with magenta / cyan emissive rims", src="lighting", visual=True),
     dict(item="Palette: violet-indigo, lavender steel, electric cyan, neon magenta", src="palette", visual=True),
 ]
-VISUAL = {5: "pass: cool indigo night with a magenta horizon band, cyan spill on the bridge deck and a glowing cyan crest ring",
-          6: "partial: violet-indigo, lavender steel, electric cyan and magenta all present; posterize bands are coarse and the right truss side reads as a dark blob; Arjuna is a small dark silhouette"}
+VISUAL = {5: "pass: cool indigo night with a magenta horizon band, cyan spill on the bridge deck and a glowing cyan crest emblem on the tallest spire",
+          6: "partial: violet-indigo, lavender steel, electric cyan and magenta all present; the crest bloom posterizes into wide rings, the near right truss reads as a dark blob and Arjuna is a dark silhouette with only faint rims"}
 
 
 def build(k):
@@ -37,9 +37,11 @@ def build(k):
     for i, (x, y, h) in enumerate(((-18, 110, 55), (12, 120, 75), (35, 150, 50), (-40, 160, 60))):
         C.append(k.spire((x, y, 0), h=h, r=h * 0.12, m=tower, tiers=9, name=f"spire{i}"))
     S.tag_all(C, "city")
-    crest = [k.torus("crest_ring", 4.0, 0.6, (12, 118, 79), k.emission("crest_m", (0.1, 0.95, 1.0), 40), rot=(90, 0, 0), seg=48),
+    cm = k.emission("crest_m", (0.1, 0.95, 1.0), 40)
+    crest = [k.torus("crest_ring", 6.0, 1.1, (12, 118, 81), cm, rot=(90, 0, 0), seg=48),
              k.light("POINT", (12, 116, 79), (0.1, 0.9, 1.0), 40000, 3)]
-    S.tag_all(crest[0], "crest")
+    crest.append(k.torus("crest_inner", 2.6, 0.7, (12, 118, 81), cm, rot=(90, 0, 0), seg=32))
+    S.tag_all([crest[0], crest[2]], "crest")
     # truss bridge from lower left to mid right
     steel = k.mat("lavender_steel", (0.55, 0.5, 0.8), rough=0.4, metal=0.6)
     B = []
@@ -64,7 +66,7 @@ def build(k):
     B.append(k.box("deck", (4.6, L, 0.3), (p0[0] + dx / 2, p0[1] + dy / 2, p0[2] - 0.15), steel, rot=(0, 0, -ang)))
     S.tag_all(B, "bridge")
     # hero on the bridge, rim lit cyan / magenta
-    hx, hy = p0[0] + dx * 0.06, p0[1] + dy * 0.06
+    hx, hy = p0[0] + dx * 0.035, p0[1] + dy * 0.035
     h = k.hero("arjuna", (hx, hy, p0[2]), -ang + 180 + 30, "stand")
     k.light("SPOT", (hx + 6, hy + 8, p0[2] + 4), (0.2, 0.9, 1.0), 3000, 0.4, target=(hx, hy, p0[2] + 1), spot=25)
     k.light("SPOT", (hx - 6, hy + 6, p0[2] + 3), (1.0, 0.2, 0.7), 3000, 0.4, target=(hx, hy, p0[2] + 1), spot=25)

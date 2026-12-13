@@ -2,7 +2,7 @@
 diagonal, rendered in Cycles on pure black with a warm bronze-amber key and hard rim light; the bow and bowstring
 glow molten gold and star-flare sparkles run along the arrow shaft. Low hero angle (turntable beauty)."""
 TITLE = "Mid-air full draw on black: molten gold bow, bronze chiaroscuro"
-TARGET_CELL = (6, 4)
+TARGET_CELL = None
 CHECKLIST = [
     dict(item="Full-body mid-air leaping archery pose", src="middle_beats", tags=["archer"], min=0.08, where="center"),
     dict(item="Emissive golden bow and bowstring", src="end_beats / vfx_elements", tags=["gold_bow"], min=0.008),
@@ -57,5 +57,5 @@ def build(k):
     k.light("AREA", (-2.5, 3.0, 3.5), color=(1.0, 0.7, 0.35), energy=1200, size=0.8, target=tuple(tgt))
     k.light("AREA", (2.5, 3.5, 0.5), color=(1.0, 0.5, 0.2), energy=500, size=0.8, target=tuple(tgt))
     k.light("POINT", tuple(lh + Vector((0, -0.3, 0))), color=(1.0, 0.7, 0.3), energy=40, size=0.3)
-    k.camera((0.3, -5.2, 0.8), (0, 0, 2.0), lens=40)
+    k.camera((0.25, -3.6, 0.8), (0, 0, 2.15), lens=45)
     k.post(bloom=0.9, bloom_threshold=0.9, contrast=12, saturation=1.05, vignette=0.3)

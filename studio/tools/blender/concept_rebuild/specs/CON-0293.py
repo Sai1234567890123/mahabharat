@@ -17,7 +17,8 @@ CHECKLIST = [
     dict(item="Intimate medium-close documentary framing", src="camera_plan", cam=dict(lens_min=38)),
     dict(item="16mm analog film texture with warm amber-ochre lamp falloff, soft halation, earthy khaki, and velvety charcoal shadows", src="lighting_plan", visual=True),
 ]
-VISUAL = {5: "pending: ready for L4 render"}
+VISUAL = {5: "partial: warm amber lamp falloff with soft halation on Krishna, khaki walls and deep charcoal shadows read; grain is light and the OTS companion is a soft pale primitive (sage) with its head cut by the top edge"}
+# a3 fix (13 Dec): lamp moved from behind the companion to screen right of Krishna; warm back-wall practical.
 
 
 def build(k):
@@ -48,13 +49,14 @@ def build(k):
     brass_m = k.mat("oil_brass", (0.72, 0.5, 0.18), rough=0.3, metal=0.9)
     flame_m = k.emission("oil_flame", (1.0, 0.58, 0.16), 16.0)
     lamp = [
-        k.cyl("lamp_stand", 0.04, 1.15, (-0.25, 0.65, 0.0), brass_m, seg=10),
-        k.cyl("lamp_bowl", 0.12, 0.08, (-0.25, 0.65, 1.15), brass_m, seg=14, r2=0.16),
-        k.sphere("lamp_flame", 0.055, (-0.25, 0.65, 1.28), flame_m, seg=10, scale=(0.7, 0.7, 1.5)),
+        k.cyl("lamp_stand", 0.04, 1.15, (0.75, 0.9, 0.0), brass_m, seg=10),
+        k.cyl("lamp_bowl", 0.12, 0.08, (0.75, 0.9, 1.15), brass_m, seg=14, r2=0.16),
+        k.sphere("lamp_flame", 0.055, (0.75, 0.9, 1.28), flame_m, seg=10, scale=(0.7, 0.7, 1.5)),
     ]
     for o in lamp:
         k.tag(o, "lamp")
-    k.light("POINT", (-0.25, 0.65, 1.32), color=(1.0, 0.6, 0.2), energy=140, size=0.22)
+    k.light("POINT", (0.7, 0.85, 1.36), color=(1.0, 0.6, 0.2), energy=140, size=0.22)
+    k.light("POINT", (1.3, 4.6, 2.3), color=(1.0, 0.55, 0.2), energy=45, size=0.3)  # a3: shopfront glow on the back walls
     k.light("AREA", (1.2, -0.8, 2.0), color=(0.25, 0.35, 0.55), energy=28, size=2.0, target=(0.28, 1.05, 1.4))
     k.camera((-0.82, -1.65, 1.52), (0.12, 1.05, 1.48), lens=45, dof_target=(0.28, 1.05, 1.5), fstop=2.8)
     k.post(mist=(4, 18, (0.04, 0.03, 0.03), 0.35), bloom=0.65, bloom_threshold=1.0, vignette=0.4,

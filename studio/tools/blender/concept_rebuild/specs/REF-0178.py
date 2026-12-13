@@ -3,7 +3,7 @@ blue Krishna (Krishna rig) playing the flute beside Radha (primitive figure: no 
 drapery with gold jewellery, garlanded cows and a calf around them, wildflowers and lotus in front, luminous golden
 forest sunbeams behind. Heavy kuwahara for a brushed-paint look."""
 TITLE = "Vrindavan mural: Krishna's flute, Radha, cows and forest sunbeams"
-TARGET_CELL = (8, 1)
+TARGET_CELL = None
 CHECKLIST = [
     dict(item="Violet-blue Krishna playing the flute", src="end_beats / art_style", tags=["krishna"], min=0.08),
     dict(item="Radha in magenta / turquoise drapery with gold jewellery", src="start_beats / middle_beats", tags=["radha"], min=0.04),
@@ -14,7 +14,7 @@ CHECKLIST = [
     dict(item="Bright diffuse daylight with painted golden sunbeams", src="lighting", visual=True),
     dict(item="Turquoise, magenta, emerald, marigold gold, soft violet-blue, cream; saturated acrylic brushwork", src="palette / style", visual=True),
 ]
-VISUAL = {6: "partial: bright diffuse daylight and painted golden beams read, but a canopy blob behind is blown to cream", 7: "partial: violet-blue Krishna with flute, magenta/turquoise Radha (primitive), emerald foliage, flowers read with kuwahara brushwork; the tighter framing crops the cows out (cows check fails) and Radha is a crude primitive"}
+VISUAL = {6: "partial: bright diffuse daylight with painted golden beams through an emerald canopy reads; the beams are flat straight strokes and the sky gap is pale cream", 7: "partial: violet-blue Krishna with flute, magenta/turquoise Radha (primitive, no female rig), marigold-garlanded brown cow and cream calf, emerald foliage and flowers with kuwahara brushwork; cows are crude primitives and Krishna's costume stays red/saffron"}
 
 
 def build(k):
@@ -43,7 +43,6 @@ def build(k):
     # golden sunbeams
     B = k.light_rays((1.5, 9, 9), (-0.5, 0, 0), n=9, length=14, spread=16, width=(0.08, 0.3), color=(1.0, 0.85, 0.4),
                      strength=0.6, seed=3)
-    B.append(S.haze(k, "sunglow", (1.2, 8, 6), 6, 6, cam, (1.0, 0.92, 0.6), 0.8, 1.4))
     S.tag_all(k, B, "sunbeams")
     k.sun(165, 40, color=(1.0, 0.9, 0.7), strength=3.0)
     k.light("AREA", (0, -6, 3), color=(1.0, 0.97, 0.9), energy=350, size=6, target=(0, 0, 1))
@@ -71,11 +70,16 @@ def build(k):
     cream = k.mat_noise("cowcream", (0.75, 0.65, 0.5), (0.95, 0.88, 0.75), scale=3, rough=0.7)
     brown = k.mat_noise("cowbrown", (0.4, 0.18, 0.06), (0.7, 0.38, 0.15), scale=3, rough=0.7)
     marig = k.mat("marigold", (1.0, 0.55, 0.02), rough=0.6)
-    C = [S.cow(k, (-2.4, 1.4, 0), cream, face=20, s=1.0, name="cow0"),
-         S.cow(k, (2.5, 1.8, 0), brown, face=160, s=0.95, name="cow1"),
-         S.cow(k, (1.9, -0.6, 0), brown, face=200, s=0.6, name="calf", head_down=True)]
-    for i, (x, y, z) in enumerate(((-1.25, 1.85, 1.2), (1.35, 1.45, 1.15))):
-        C.append(k.torus(f"garland{i}", 0.2, 0.045, (x, y, z), marig, seg=24, minor=6, rot=(0, 70, 0)))
+    # cows sit inside the 9:16 frame: one side-on behind the pair, one behind Krishna, calf in front
+    cows = [((0.15, 2.0, 0), brown, 0, 1.0, "cow0", False), ((-1.2, 3.2, 0), brown, 25, 0.95, "cow1", False),
+            ((0.05, -0.3, 0), cream, 190, 0.42, "calf", True)]
+    C = []
+    for loc, m, f, sc, nm, hd in cows:
+        C.append(S.cow(k, loc, m, face=f, s=sc, name=nm, head_down=hd))
+        a = math.radians(f)
+        lx, lz = 0.95 * sc, (0.95 if hd else 1.25) * sc
+        C.append(k.torus(nm + "_garland", 0.2 * sc, 0.045 * sc, (loc[0] + lx * math.cos(a), loc[1] + lx * math.sin(a), lz),
+                         marig, seg=24, minor=6, rot=(0, 60, f)))
     S.tag_all(k, C, "cows")
     # wildflowers + lotus front
     cols = [(1.0, 0.1, 0.3), (1.0, 0.5, 0.0), (0.6, 0.2, 1.0), (1.0, 0.9, 0.2), (1.0, 0.3, 0.6)]

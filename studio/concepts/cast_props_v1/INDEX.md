@@ -384,7 +384,7 @@ Contact sheets: [cast_contact_01.jpg](contact/cast_contact_01.jpg), [cast_contac
 | Vichitravirya's cane bow | bow | 1.4 m | vichitravirya | [sheet](sheets/props/vichitravirya_cane_bow.jpg) |
 | Vidura's palm-leaf notes | book | 0.32 m | vidura | [sheet](sheets/props/vidura_palm_leaf_notes.jpg) |
 | Vijaya, Karna's bow | bow | 1.75 m | karna | [sheet](sheets/props/karna_vijaya_bow.jpg) |
-| Vine rope (rajju) | noose | 3 m | bharata_boy | [sheet](sheets/props/bharata_boy_vine_rope.jpg) |
+| Vine rope (rajju) | noose | 1.2 m | bharata_boy | [sheet](sheets/props/bharata_boy_vine_rope.jpg) |
 | Virata's court dice | dice | 0.06 m | virata | [sheet](sheets/props/virata_dice.jpg) |
 | Viswamitra's akshamala | rosary | 0.6 m | viswamitra | [sheet](sheets/props/viswamitra_akshamala.jpg) |
 | Viswamitra's kamandalu | kamandalu | 0.3 m | viswamitra | [sheet](sheets/props/viswamitra_kamandalu.jpg) |

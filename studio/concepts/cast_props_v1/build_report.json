@@ -1,10 +1,10 @@
 {
- "built_at": "2026-12-13 13:02:46",
+ "built_at": "2026-12-13 13:09:19",
  "modules": {
   "figure": "real",
   "props": "real"
  },
- "seconds": 65.9,
+ "seconds": 65.7,
  "ok": 387,
  "failed": 0,
  "items": [
@@ -22,7 +22,7 @@
    "ok": true,
    "path": "sheets/characters/adhiratha.jpg",
    "kb": 292,
-   "seconds": 0.85
+   "seconds": 0.84
   },
   {
    "kind": "char",
@@ -30,7 +30,7 @@
    "ok": true,
    "path": "sheets/characters/agni.jpg",
    "kb": 355,
-   "seconds": 1.05
+   "seconds": 1.04
   },
   {
    "kind": "char",
@@ -38,7 +38,7 @@
    "ok": true,
    "path": "sheets/characters/amba.jpg",
    "kb": 301,
-   "seconds": 0.89
+   "seconds": 0.87
   },
   {
    "kind": "char",
@@ -46,7 +46,7 @@
    "ok": true,
    "path": "sheets/characters/ambalika.jpg",
    "kb": 274,
-   "seconds": 0.92
+   "seconds": 0.91
   },
   {
    "kind": "char",
@@ -54,7 +54,7 @@
    "ok": true,
    "path": "sheets/characters/ambika.jpg",
    "kb": 279,
-   "seconds": 0.86
+   "seconds": 0.83
   },
   {
    "kind": "char",
@@ -62,7 +62,7 @@
    "ok": true,
    "path": "sheets/characters/ambika_maid.jpg",
    "kb": 292,
-   "seconds": 0.89
+   "seconds": 0.87
   },
   {
    "kind": "char",
@@ -70,7 +70,7 @@
    "ok": true,
    "path": "sheets/characters/arjuna.jpg",
    "kb": 364,
-   "seconds": 1.25
+   "seconds": 1.2
   },
   {
    "kind": "char",
@@ -78,15 +78,15 @@
    "ok": true,
    "path": "sheets/characters/arjuna_bare.jpg",
    "kb": 309,
-   "seconds": 0.87
+   "seconds": 0.84
   },
   {
    "kind": "char",
    "id": "ashvatthama",
    "ok": true,
    "path": "sheets/characters/ashvatthama.jpg",
-   "kb": 350,
-   "seconds": 0.96
+   "kb": 351,
+   "seconds": 0.95
   },
   {
    "kind": "char",
@@ -94,7 +94,7 @@
    "ok": true,
    "path": "sheets/characters/ashvins.jpg",
    "kb": 285,
-   "seconds": 0.82
+   "seconds": 0.8
   },
   {
    "kind": "char",
@@ -102,15 +102,15 @@
    "ok": true,
    "path": "sheets/characters/ashwapati.jpg",
    "kb": 297,
-   "seconds": 0.86
+   "seconds": 0.85
   },
   {
    "kind": "char",
    "id": "aswasena",
    "ok": true,
    "path": "sheets/characters/aswasena.jpg",
-   "kb": 297,
-   "seconds": 0.78
+   "kb": 301,
+   "seconds": 0.69
   },
   {
    "kind": "char",
@@ -118,23 +118,23 @@
    "ok": true,
    "path": "sheets/characters/balarama.jpg",
    "kb": 387,
-   "seconds": 1.18
+   "seconds": 1.11
   },
   {
    "kind": "char",
    "id": "bharata_boy",
    "ok": true,
    "path": "sheets/characters/bharata_boy.jpg",
-   "kb": 305,
-   "seconds": 0.81
+   "kb": 279,
+   "seconds": 0.79
   },
   {
    "kind": "char",
    "id": "bhima",
    "ok": true,
    "path": "sheets/characters/bhima.jpg",
-   "kb": 370,
-   "seconds": 1.37
+   "kb": 371,
+   "seconds": 1.4
   },
   {
    "kind": "char",
@@ -142,7 +142,7 @@
    "ok": true,
    "path": "sheets/characters/bhishma.jpg",
    "kb": 335,
-   "seconds": 1.21
+   "seconds": 1.19
   },
   {
    "kind": "char",
@@ -150,7 +150,7 @@
    "ok": true,
    "path": "sheets/characters/brahma.jpg",
    "kb": 374,
-   "seconds": 1.04
+   "seconds": 1.03
   },
   {
    "kind": "char",
@@ -158,7 +158,7 @@
    "ok": true,
    "path": "sheets/characters/brahmana_daughter.jpg",
    "kb": 257,
-   "seconds": 0.78
+   "seconds": 0.77
   },
   {
    "kind": "char",
@@ -166,7 +166,7 @@
    "ok": true,
    "path": "sheets/characters/brahmana_son.jpg",
    "kb": 233,
-   "seconds": 0.72
+   "seconds": 0.71
   },
   {
    "kind": "char",
@@ -174,7 +174,7 @@
    "ok": true,
    "path": "sheets/characters/brahmana_wife.jpg",
    "kb": 256,
-   "seconds": 0.76
+   "seconds": 0.78
   },
   {
    "kind": "char",
@@ -182,7 +182,7 @@
    "ok": true,
    "path": "sheets/characters/brihadashwa.jpg",
    "kb": 295,
-   "seconds": 0.83
+   "seconds": 0.85
   },
   {
    "kind": "char",
@@ -190,7 +190,7 @@
    "ok": true,
    "path": "sheets/characters/brihadbala.jpg",
    "kb": 342,
-   "seconds": 0.91
+   "seconds": 0.92
   },
   {
    "kind": "char",
@@ -198,7 +198,7 @@
    "ok": true,
    "path": "sheets/characters/chedi_queen.jpg",
    "kb": 248,
-   "seconds": 0.78
+   "seconds": 0.75
   },
   {
    "kind": "char",
@@ -206,7 +206,7 @@
    "ok": true,
    "path": "sheets/characters/chedi_queen_mother.jpg",
    "kb": 283,
-   "seconds": 0.78
+   "seconds": 0.79
   },
   {
    "kind": "char",
@@ -214,7 +214,7 @@
    "ok": true,
    "path": "sheets/characters/chitrangada.jpg",
    "kb": 268,
-   "seconds": 0.82
+   "seconds": 0.81
   },
   {
    "kind": "char",
@@ -222,7 +222,7 @@
    "ok": true,
    "path": "sheets/characters/chitravahana.jpg",
    "kb": 256,
-   "seconds": 0.81
+   "seconds": 0.8
   },
   {
    "kind": "char",
@@ -230,7 +230,7 @@
    "ok": true,
    "path": "sheets/characters/damayanti.jpg",
    "kb": 300,
-   "seconds": 0.92
+   "seconds": 0.93
   },
   {
    "kind": "char",
@@ -238,7 +238,7 @@
    "ok": true,
    "path": "sheets/characters/daruka.jpg",
    "kb": 307,
-   "seconds": 1.01
+   "seconds": 0.99
   },
   {
    "kind": "char",
@@ -246,7 +246,7 @@
    "ok": true,
    "path": "sheets/characters/devavrata.jpg",
    "kb": 307,
-   "seconds": 0.87
+   "seconds": 0.85
   },
   {
    "kind": "char",
@@ -254,7 +254,7 @@
    "ok": true,
    "path": "sheets/characters/dharma.jpg",
    "kb": 299,
-   "seconds": 0.87
+   "seconds": 0.86
   },
   {
    "kind": "char",
@@ -262,7 +262,7 @@
    "ok": true,
    "path": "sheets/characters/dhatreyika.jpg",
    "kb": 259,
-   "seconds": 0.77
+   "seconds": 0.75
   },
   {
    "kind": "char",
@@ -278,7 +278,7 @@
    "ok": true,
    "path": "sheets/characters/dhrishtadyumna.jpg",
    "kb": 377,
-   "seconds": 1.58
+   "seconds": 1.61
   },
   {
    "kind": "char",
@@ -294,7 +294,7 @@
    "ok": true,
    "path": "sheets/characters/draupadi.jpg",
    "kb": 334,
-   "seconds": 0.88
+   "seconds": 0.9
   },
   {
    "kind": "char",
@@ -302,7 +302,7 @@
    "ok": true,
    "path": "sheets/characters/drona.jpg",
    "kb": 356,
-   "seconds": 1.45
+   "seconds": 1.44
   },
   {
    "kind": "char",
@@ -318,7 +318,7 @@
    "ok": true,
    "path": "sheets/characters/duhshala.jpg",
    "kb": 278,
-   "seconds": 0.81
+   "seconds": 0.8
   },
   {
    "kind": "char",
@@ -326,7 +326,7 @@
    "ok": true,
    "path": "sheets/characters/duhshasana.jpg",
    "kb": 312,
-   "seconds": 1.13
+   "seconds": 1.15
   },
   {
    "kind": "char",
@@ -334,7 +334,7 @@
    "ok": true,
    "path": "sheets/characters/duhshasana_son.jpg",
    "kb": 294,
-   "seconds": 0.83
+   "seconds": 0.86
   },
   {
    "kind": "char",
@@ -342,7 +342,7 @@
    "ok": true,
    "path": "sheets/characters/durvasa.jpg",
    "kb": 298,
-   "seconds": 0.8
+   "seconds": 0.79
   },
   {
    "kind": "char",
@@ -350,7 +350,7 @@
    "ok": true,
    "path": "sheets/characters/duryodhana.jpg",
    "kb": 362,
-   "seconds": 1.17
+   "seconds": 1.21
   },
   {
    "kind": "char",
@@ -366,7 +366,7 @@
    "ok": true,
    "path": "sheets/characters/dvapara.jpg",
    "kb": 272,
-   "seconds": 0.8
+   "seconds": 0.75
   },
   {
    "kind": "char",
@@ -374,7 +374,7 @@
    "ok": true,
    "path": "sheets/characters/dwaitavana_brahmana.jpg",
    "kb": 258,
-   "seconds": 0.75
+   "seconds": 0.74
   },
   {
    "kind": "char",
@@ -414,7 +414,7 @@
    "ok": true,
    "path": "sheets/characters/ekalavya.jpg",
    "kb": 305,
-   "seconds": 0.91
+   "seconds": 0.94
   },
   {
    "kind": "char",
@@ -422,7 +422,7 @@
    "ok": true,
    "path": "sheets/characters/fisher_chief.jpg",
    "kb": 287,
-   "seconds": 0.82
+   "seconds": 0.83
   },
   {
    "kind": "char",
@@ -438,7 +438,7 @@
    "ok": true,
    "path": "sheets/characters/gandhari.jpg",
    "kb": 305,
-   "seconds": 0.85
+   "seconds": 0.87
   },
   {
    "kind": "char",
@@ -446,7 +446,7 @@
    "ok": true,
    "path": "sheets/characters/ganesha.jpg",
    "kb": 367,
-   "seconds": 1.03
+   "seconds": 1.07
   },
   {
    "kind": "char",
@@ -454,7 +454,7 @@
    "ok": true,
    "path": "sheets/characters/ganga.jpg",
    "kb": 281,
-   "seconds": 0.82
+   "seconds": 0.84
   },
   {
    "kind": "char",
@@ -462,15 +462,15 @@
    "ok": true,
    "path": "sheets/characters/gate_guardian.jpg",
    "kb": 362,
-   "seconds": 0.94
+   "seconds": 0.95
   },
   {
    "kind": "char",
    "id": "ghatotkacha",
    "ok": true,
    "path": "sheets/characters/ghatotkacha.jpg",
-   "kb": 345,
-   "seconds": 1.04
+   "kb": 346,
+   "seconds": 0.98
   },
   {
    "kind": "char",
@@ -478,7 +478,7 @@
    "ok": true,
    "path": "sheets/characters/hanuman.jpg",
    "kb": 310,
-   "seconds": 0.85
+   "seconds": 0.87
   },
   {
    "kind": "char",
@@ -486,7 +486,7 @@
    "ok": true,
    "path": "sheets/characters/hidimba.jpg",
    "kb": 300,
-   "seconds": 0.76
+   "seconds": 0.77
   },
   {
    "kind": "char",
@@ -494,7 +494,7 @@
    "ok": true,
    "path": "sheets/characters/hidimbi.jpg",
    "kb": 283,
-   "seconds": 0.86
+   "seconds": 0.88
   },
   {
    "kind": "char",
@@ -502,7 +502,7 @@
    "ok": true,
    "path": "sheets/characters/indra.jpg",
    "kb": 346,
-   "seconds": 1.22
+   "seconds": 1.21
   },
   {
    "kind": "char",
@@ -526,7 +526,7 @@
    "ok": true,
    "path": "sheets/characters/jara.jpg",
    "kb": 276,
-   "seconds": 0.82
+   "seconds": 0.81
   },
   {
    "kind": "char",
@@ -534,7 +534,7 @@
    "ok": true,
    "path": "sheets/characters/jarasandha.jpg",
    "kb": 374,
-   "seconds": 1.11
+   "seconds": 1.09
   },
   {
    "kind": "char",
@@ -542,7 +542,7 @@
    "ok": true,
    "path": "sheets/characters/jayadratha.jpg",
    "kb": 352,
-   "seconds": 1.45
+   "seconds": 1.44
   },
   {
    "kind": "char",
@@ -558,7 +558,7 @@
    "ok": true,
    "path": "sheets/characters/jivala.jpg",
    "kb": 234,
-   "seconds": 0.74
+   "seconds": 0.73
   },
   {
    "kind": "char",
@@ -566,7 +566,7 @@
    "ok": true,
    "path": "sheets/characters/kali.jpg",
    "kb": 265,
-   "seconds": 0.75
+   "seconds": 0.76
   },
   {
    "kind": "char",
@@ -582,7 +582,7 @@
    "ok": true,
    "path": "sheets/characters/karkotaka.jpg",
    "kb": 312,
-   "seconds": 0.83
+   "seconds": 0.86
   },
   {
    "kind": "char",
@@ -590,7 +590,7 @@
    "ok": true,
    "path": "sheets/characters/karna.jpg",
    "kb": 328,
-   "seconds": 0.99
+   "seconds": 0.98
   },
   {
    "kind": "char",
@@ -614,7 +614,7 @@
    "ok": true,
    "path": "sheets/characters/kindama.jpg",
    "kb": 272,
-   "seconds": 0.77
+   "seconds": 0.79
   },
   {
    "kind": "char",
@@ -622,7 +622,7 @@
    "ok": true,
    "path": "sheets/characters/kirata_shiva.jpg",
    "kb": 370,
-   "seconds": 1.09
+   "seconds": 1.05
   },
   {
    "kind": "char",
@@ -630,7 +630,7 @@
    "ok": true,
    "path": "sheets/characters/kotika.jpg",
    "kb": 262,
-   "seconds": 0.77
+   "seconds": 0.76
   },
   {
    "kind": "char",
@@ -638,7 +638,7 @@
    "ok": true,
    "path": "sheets/characters/kripa.jpg",
    "kb": 310,
-   "seconds": 0.87
+   "seconds": 0.9
   },
   {
    "kind": "char",
@@ -646,7 +646,7 @@
    "ok": true,
    "path": "sheets/characters/kripi.jpg",
    "kb": 251,
-   "seconds": 0.76
+   "seconds": 0.77
   },
   {
    "kind": "char",
@@ -654,7 +654,7 @@
    "ok": true,
    "path": "sheets/characters/krishna.jpg",
    "kb": 317,
-   "seconds": 0.94
+   "seconds": 0.93
   },
   {
    "kind": "char",
@@ -662,7 +662,7 @@
    "ok": true,
    "path": "sheets/characters/kritavarma.jpg",
    "kb": 356,
-   "seconds": 1.69
+   "seconds": 1.67
   },
   {
    "kind": "char",
@@ -678,7 +678,7 @@
    "ok": true,
    "path": "sheets/characters/kunti.jpg",
    "kb": 312,
-   "seconds": 0.92
+   "seconds": 0.93
   },
   {
    "kind": "char",
@@ -702,7 +702,7 @@
    "ok": true,
    "path": "sheets/characters/lakshmana_kumara.jpg",
    "kb": 322,
-   "seconds": 1.34
+   "seconds": 1.35
   },
   {
    "kind": "char",
@@ -734,7 +734,7 @@
    "ok": true,
    "path": "sheets/characters/mandavya.jpg",
    "kb": 266,
-   "seconds": 0.77
+   "seconds": 0.81
   },
   {
    "kind": "char",
@@ -749,7 +749,7 @@
    "id": "matali",
    "ok": true,
    "path": "sheets/characters/matali.jpg",
-   "kb": 292,
+   "kb": 293,
    "seconds": 1.26
   },
   {
@@ -757,7 +757,7 @@
    "id": "maya",
    "ok": true,
    "path": "sheets/characters/maya.jpg",
-   "kb": 345,
+   "kb": 319,
    "seconds": 0.87
   },
   {
@@ -766,7 +766,7 @@
    "ok": true,
    "path": "sheets/characters/menaka.jpg",
    "kb": 270,
-   "seconds": 0.77
+   "seconds": 0.76
   },
   {
    "kind": "char",
@@ -774,7 +774,7 @@
    "ok": true,
    "path": "sheets/characters/nakula.jpg",
    "kb": 360,
-   "seconds": 1.21
+   "seconds": 1.2
   },
   {
    "kind": "char",
@@ -790,7 +790,7 @@
    "ok": true,
    "path": "sheets/characters/nala_bahuka.jpg",
    "kb": 312,
-   "seconds": 0.84
+   "seconds": 0.83
   },
   {
    "kind": "char",
@@ -806,7 +806,7 @@
    "ok": true,
    "path": "sheets/characters/nishada_woman.jpg",
    "kb": 258,
-   "seconds": 0.78
+   "seconds": 0.77
   },
   {
    "kind": "char",
@@ -814,7 +814,7 @@
    "ok": true,
    "path": "sheets/characters/panchala_charioteer.jpg",
    "kb": 274,
-   "seconds": 0.78
+   "seconds": 0.77
   },
   {
    "kind": "char",
@@ -822,7 +822,7 @@
    "ok": true,
    "path": "sheets/characters/pandu.jpg",
    "kb": 342,
-   "seconds": 1.07
+   "seconds": 1.03
   },
   {
    "kind": "char",
@@ -830,7 +830,7 @@
    "ok": true,
    "path": "sheets/characters/parashara.jpg",
    "kb": 279,
-   "seconds": 0.81
+   "seconds": 0.79
   },
   {
    "kind": "char",
@@ -838,7 +838,7 @@
    "ok": true,
    "path": "sheets/characters/parashurama.jpg",
    "kb": 346,
-   "seconds": 1.17
+   "seconds": 1.16
   },
   {
    "kind": "char",
@@ -846,7 +846,7 @@
    "ok": true,
    "path": "sheets/characters/parnada.jpg",
    "kb": 278,
-   "seconds": 0.8
+   "seconds": 0.79
   },
   {
    "kind": "char",
@@ -854,7 +854,7 @@
    "ok": true,
    "path": "sheets/characters/pratikamin.jpg",
    "kb": 252,
-   "seconds": 0.75
+   "seconds": 0.74
   },
   {
    "kind": "char",
@@ -862,7 +862,7 @@
    "ok": true,
    "path": "sheets/characters/pratipa.jpg",
    "kb": 295,
-   "seconds": 0.87
+   "seconds": 0.86
   },
   {
    "kind": "char",
@@ -870,7 +870,7 @@
    "ok": true,
    "path": "sheets/characters/prishati.jpg",
    "kb": 284,
-   "seconds": 0.78
+   "seconds": 0.79
   },
   {
    "kind": "char",
@@ -878,7 +878,7 @@
    "ok": true,
    "path": "sheets/characters/purochana.jpg",
    "kb": 286,
-   "seconds": 0.9
+   "seconds": 0.88
   },
   {
    "kind": "char",
@@ -886,7 +886,7 @@
    "ok": true,
    "path": "sheets/characters/pushkara.jpg",
    "kb": 300,
-   "seconds": 0.92
+   "seconds": 0.9
   },
   {
    "kind": "char",
@@ -902,7 +902,7 @@
    "ok": true,
    "path": "sheets/characters/rituparna.jpg",
    "kb": 281,
-   "seconds": 0.85
+   "seconds": 0.84
   },
   {
    "kind": "char",
@@ -910,7 +910,7 @@
    "ok": true,
    "path": "sheets/characters/sahadeva.jpg",
    "kb": 336,
-   "seconds": 0.94
+   "seconds": 0.97
   },
   {
    "kind": "char",
@@ -918,7 +918,7 @@
    "ok": true,
    "path": "sheets/characters/saivya.jpg",
    "kb": 254,
-   "seconds": 0.78
+   "seconds": 0.79
   },
   {
    "kind": "char",
@@ -926,7 +926,7 @@
    "ok": true,
    "path": "sheets/characters/salwa.jpg",
    "kb": 311,
-   "seconds": 1.11
+   "seconds": 1.05
   },
   {
    "kind": "char",
@@ -934,7 +934,7 @@
    "ok": true,
    "path": "sheets/characters/sanjaya.jpg",
    "kb": 290,
-   "seconds": 0.85
+   "seconds": 0.89
   },
   {
    "kind": "char",
@@ -958,7 +958,7 @@
    "ok": true,
    "path": "sheets/characters/satyavati.jpg",
    "kb": 289,
-   "seconds": 0.85
+   "seconds": 0.86
   },
   {
    "kind": "char",
@@ -966,7 +966,7 @@
    "ok": true,
    "path": "sheets/characters/savitri.jpg",
    "kb": 276,
-   "seconds": 0.82
+   "seconds": 0.84
   },
   {
    "kind": "char",
@@ -974,7 +974,7 @@
    "ok": true,
    "path": "sheets/characters/savitri_devi.jpg",
    "kb": 350,
-   "seconds": 0.9
+   "seconds": 0.92
   },
   {
    "kind": "char",
@@ -982,7 +982,7 @@
    "ok": true,
    "path": "sheets/characters/shakuni.jpg",
    "kb": 335,
-   "seconds": 1.07
+   "seconds": 1.08
   },
   {
    "kind": "char",
@@ -1006,15 +1006,15 @@
    "ok": true,
    "path": "sheets/characters/shantanu.jpg",
    "kb": 331,
-   "seconds": 0.97
+   "seconds": 0.98
   },
   {
    "kind": "char",
    "id": "shikhandi",
    "ok": true,
    "path": "sheets/characters/shikhandi.jpg",
-   "kb": 340,
-   "seconds": 1.04
+   "kb": 341,
+   "seconds": 1.06
   },
   {
    "kind": "char",
@@ -1022,7 +1022,7 @@
    "ok": true,
    "path": "sheets/characters/shishupala.jpg",
    "kb": 303,
-   "seconds": 0.94
+   "seconds": 0.97
   },
   {
    "kind": "char",
@@ -1030,7 +1030,7 @@
    "ok": true,
    "path": "sheets/characters/shiva.jpg",
    "kb": 372,
-   "seconds": 0.93
+   "seconds": 0.95
   },
   {
    "kind": "char",
@@ -1038,7 +1038,7 @@
    "ok": true,
    "path": "sheets/characters/sri.jpg",
    "kb": 284,
-   "seconds": 0.83
+   "seconds": 0.85
   },
   {
    "kind": "char",
@@ -1046,7 +1046,7 @@
    "ok": true,
    "path": "sheets/characters/subhadra.jpg",
    "kb": 301,
-   "seconds": 0.86
+   "seconds": 0.87
   },
   {
    "kind": "char",
@@ -1054,7 +1054,7 @@
    "ok": true,
    "path": "sheets/characters/sudeshna.jpg",
    "kb": 281,
-   "seconds": 0.83
+   "seconds": 0.84
   },
   {
    "kind": "char",
@@ -1062,7 +1062,7 @@
    "ok": true,
    "path": "sheets/characters/sudeva.jpg",
    "kb": 259,
-   "seconds": 0.77
+   "seconds": 0.76
   },
   {
    "kind": "char",
@@ -1070,7 +1070,7 @@
    "ok": true,
    "path": "sheets/characters/sumitra.jpg",
    "kb": 284,
-   "seconds": 0.79
+   "seconds": 0.8
   },
   {
    "kind": "char",
@@ -1078,7 +1078,7 @@
    "ok": true,
    "path": "sheets/characters/sunanda.jpg",
    "kb": 251,
-   "seconds": 0.74
+   "seconds": 0.76
   },
   {
    "kind": "char",
@@ -1086,7 +1086,7 @@
    "ok": true,
    "path": "sheets/characters/surya.jpg",
    "kb": 341,
-   "seconds": 1.28
+   "seconds": 1.27
   },
   {
    "kind": "char",
@@ -1094,7 +1094,7 @@
    "ok": true,
    "path": "sheets/characters/susarman.jpg",
    "kb": 319,
-   "seconds": 1.09
+   "seconds": 1.08
   },
   {
    "kind": "char",
@@ -1102,7 +1102,7 @@
    "ok": true,
    "path": "sheets/characters/suvala.jpg",
    "kb": 279,
-   "seconds": 0.79
+   "seconds": 0.81
   },
   {
    "kind": "char",
@@ -1110,7 +1110,7 @@
    "ok": true,
    "path": "sheets/characters/ulupi.jpg",
    "kb": 264,
-   "seconds": 0.82
+   "seconds": 0.8
   },
   {
    "kind": "char",
@@ -1118,7 +1118,7 @@
    "ok": true,
    "path": "sheets/characters/uma.jpg",
    "kb": 280,
-   "seconds": 0.86
+   "seconds": 0.87
   },
   {
    "kind": "char",
@@ -1134,7 +1134,7 @@
    "ok": true,
    "path": "sheets/characters/uttara_kumara.jpg",
    "kb": 353,
-   "seconds": 1.52
+   "seconds": 1.54
   },
   {
    "kind": "char",
@@ -1142,7 +1142,7 @@
    "ok": true,
    "path": "sheets/characters/vaka.jpg",
    "kb": 301,
-   "seconds": 0.8
+   "seconds": 0.81
   },
   {
    "kind": "char",
@@ -1150,7 +1150,7 @@
    "ok": true,
    "path": "sheets/characters/varga.jpg",
    "kb": 280,
-   "seconds": 0.83
+   "seconds": 0.82
   },
   {
    "kind": "char",
@@ -1158,14 +1158,14 @@
    "ok": true,
    "path": "sheets/characters/varshneya.jpg",
    "kb": 269,
-   "seconds": 0.82
+   "seconds": 0.85
   },
   {
    "kind": "char",
    "id": "varuna",
    "ok": true,
    "path": "sheets/characters/varuna.jpg",
-   "kb": 342,
+   "kb": 341,
    "seconds": 0.91
   },
   {
@@ -1190,7 +1190,7 @@
    "ok": true,
    "path": "sheets/characters/vichitravirya.jpg",
    "kb": 286,
-   "seconds": 0.88
+   "seconds": 0.9
   },
   {
    "kind": "char",
@@ -1198,7 +1198,7 @@
    "ok": true,
    "path": "sheets/characters/vidarbha_queen.jpg",
    "kb": 271,
-   "seconds": 0.78
+   "seconds": 0.8
   },
   {
    "kind": "char",
@@ -1206,7 +1206,7 @@
    "ok": true,
    "path": "sheets/characters/vidura.jpg",
    "kb": 287,
-   "seconds": 0.83
+   "seconds": 0.86
   },
   {
    "kind": "char",
@@ -1254,7 +1254,7 @@
    "ok": true,
    "path": "sheets/characters/vriddhakshatra.jpg",
    "kb": 281,
-   "seconds": 0.79
+   "seconds": 0.83
   },
   {
    "kind": "char",
@@ -1270,7 +1270,7 @@
    "ok": true,
    "path": "sheets/characters/yaja.jpg",
    "kb": 276,
-   "seconds": 0.8
+   "seconds": 0.76
   },
   {
    "kind": "char",
@@ -1285,8 +1285,8 @@
    "id": "yama",
    "ok": true,
    "path": "sheets/characters/yama.jpg",
-   "kb": 358,
-   "seconds": 1.04
+   "kb": 334,
+   "seconds": 1.02
   },
   {
    "kind": "char",
@@ -1302,7 +1302,7 @@
    "ok": true,
    "path": "sheets/characters/yuyutsu.jpg",
    "kb": 310,
-   "seconds": 0.93
+   "seconds": 1.0
   },
   {
    "kind": "prop",
@@ -1310,7 +1310,7 @@
    "ok": true,
    "path": "sheets/props/abhimanyu_chariot_wheel.jpg",
    "kb": 167,
-   "seconds": 0.5
+   "seconds": 0.49
   },
   {
    "kind": "prop",
@@ -1326,7 +1326,7 @@
    "ok": true,
    "path": "sheets/props/abhimanyu_karnikara_standard.jpg",
    "kb": 151,
-   "seconds": 0.51
+   "seconds": 0.49
   },
   {
    "kind": "prop",
@@ -1334,7 +1334,7 @@
    "ok": true,
    "path": "sheets/props/abhimanyu_raudra_bow.jpg",
    "kb": 128,
-   "seconds": 0.51
+   "seconds": 0.5
   },
   {
    "kind": "prop",
@@ -1342,7 +1342,7 @@
    "ok": true,
    "path": "sheets/props/adhiratha_staff.jpg",
    "kb": 121,
-   "seconds": 0.46
+   "seconds": 0.47
   },
   {
    "kind": "prop",
@@ -1350,7 +1350,7 @@
    "ok": true,
    "path": "sheets/props/agni_brahmana_staff.jpg",
    "kb": 133,
-   "seconds": 0.47
+   "seconds": 0.48
   },
   {
    "kind": "prop",
@@ -1406,7 +1406,7 @@
    "ok": true,
    "path": "sheets/props/arjuna_gandiva.jpg",
    "kb": 163,
-   "seconds": 0.53
+   "seconds": 0.52
   },
   {
    "kind": "prop",
@@ -1446,7 +1446,7 @@
    "ok": true,
    "path": "sheets/props/ashvatthama_sword.jpg",
    "kb": 135,
-   "seconds": 0.5
+   "seconds": 0.52
   },
   {
    "kind": "prop",
@@ -1454,7 +1454,7 @@
    "ok": true,
    "path": "sheets/props/ashvins_honey_pot.jpg",
    "kb": 153,
-   "seconds": 0.58
+   "seconds": 0.51
   },
   {
    "kind": "prop",
@@ -1462,7 +1462,7 @@
    "ok": true,
    "path": "sheets/props/ashwapati_sruva.jpg",
    "kb": 129,
-   "seconds": 0.47
+   "seconds": 0.48
   },
   {
    "kind": "prop",
@@ -1486,7 +1486,7 @@
    "ok": true,
    "path": "sheets/props/balarama_palmyra_standard.jpg",
    "kb": 157,
-   "seconds": 0.5
+   "seconds": 0.49
   },
   {
    "kind": "prop",
@@ -1494,7 +1494,7 @@
    "ok": true,
    "path": "sheets/props/balarama_teaching_mace.jpg",
    "kb": 155,
-   "seconds": 0.5
+   "seconds": 0.49
   },
   {
    "kind": "prop",
@@ -1518,7 +1518,7 @@
    "ok": true,
    "path": "sheets/props/bhima_mace.jpg",
    "kb": 155,
-   "seconds": 0.5
+   "seconds": 0.51
   },
   {
    "kind": "prop",
@@ -1526,7 +1526,7 @@
    "ok": true,
    "path": "sheets/props/bhima_paundra_conch.jpg",
    "kb": 143,
-   "seconds": 0.48
+   "seconds": 0.49
   },
   {
    "kind": "prop",
@@ -1534,7 +1534,7 @@
    "ok": true,
    "path": "sheets/props/bhima_sword.jpg",
    "kb": 125,
-   "seconds": 0.47
+   "seconds": 0.46
   },
   {
    "kind": "prop",
@@ -1550,7 +1550,7 @@
    "ok": true,
    "path": "sheets/props/bhishma_palmyra_standard.jpg",
    "kb": 159,
-   "seconds": 0.51
+   "seconds": 0.49
   },
   {
    "kind": "prop",
@@ -1558,7 +1558,7 @@
    "ok": true,
    "path": "sheets/props/bhishma_silver_chariot.jpg",
    "kb": 175,
-   "seconds": 0.67
+   "seconds": 0.73
   },
   {
    "kind": "prop",
@@ -1566,7 +1566,7 @@
    "ok": true,
    "path": "sheets/props/bhishma_white_bow.jpg",
    "kb": 131,
-   "seconds": 0.49
+   "seconds": 0.48
   },
   {
    "kind": "prop",
@@ -1574,7 +1574,7 @@
    "ok": true,
    "path": "sheets/props/brahma_akshamala.jpg",
    "kb": 137,
-   "seconds": 0.49
+   "seconds": 0.5
   },
   {
    "kind": "prop",
@@ -1582,7 +1582,7 @@
    "ok": true,
    "path": "sheets/props/brahma_kamandalu.jpg",
    "kb": 148,
-   "seconds": 0.47
+   "seconds": 0.49
   },
   {
    "kind": "prop",
@@ -1590,7 +1590,7 @@
    "ok": true,
    "path": "sheets/props/brahma_lotus_seat.jpg",
    "kb": 151,
-   "seconds": 0.5
+   "seconds": 0.51
   },
   {
    "kind": "prop",
@@ -1598,7 +1598,7 @@
    "ok": true,
    "path": "sheets/props/brahma_veda_bundle.jpg",
    "kb": 156,
-   "seconds": 0.48
+   "seconds": 0.49
   },
   {
    "kind": "prop",
@@ -1606,7 +1606,7 @@
    "ok": true,
    "path": "sheets/props/brahmana_son_grass_blade.jpg",
    "kb": 127,
-   "seconds": 0.48
+   "seconds": 0.5
   },
   {
    "kind": "prop",
@@ -1622,7 +1622,7 @@
    "ok": true,
    "path": "sheets/props/brihadashwa_clay_pot.jpg",
    "kb": 145,
-   "seconds": 0.48
+   "seconds": 0.47
   },
   {
    "kind": "prop",
@@ -1630,7 +1630,7 @@
    "ok": true,
    "path": "sheets/props/brihadbala_bow.jpg",
    "kb": 132,
-   "seconds": 0.5
+   "seconds": 0.51
   },
   {
    "kind": "prop",
@@ -1646,7 +1646,7 @@
    "ok": true,
    "path": "sheets/props/brihadbala_sword.jpg",
    "kb": 132,
-   "seconds": 0.5
+   "seconds": 0.47
   },
   {
    "kind": "prop",
@@ -1654,7 +1654,7 @@
    "ok": true,
    "path": "sheets/props/damayanti_swayamvara_garland.jpg",
    "kb": 153,
-   "seconds": 0.58
+   "seconds": 0.56
   },
   {
    "kind": "prop",
@@ -1678,7 +1678,7 @@
    "ok": true,
    "path": "sheets/props/dhaumya_fire_pot.jpg",
    "kb": 144,
-   "seconds": 0.54
+   "seconds": 0.47
   },
   {
    "kind": "prop",
@@ -1686,7 +1686,7 @@
    "ok": true,
    "path": "sheets/props/dhaumya_staff.jpg",
    "kb": 125,
-   "seconds": 0.51
+   "seconds": 0.47
   },
   {
    "kind": "prop",
@@ -1694,7 +1694,7 @@
    "ok": true,
    "path": "sheets/props/dhrishtadyumna_bow.jpg",
    "kb": 134,
-   "seconds": 0.49
+   "seconds": 0.51
   },
   {
    "kind": "prop",
@@ -1726,7 +1726,7 @@
    "ok": true,
    "path": "sheets/props/dhritarashtra_onyx_crown.jpg",
    "kb": 155,
-   "seconds": 0.55
+   "seconds": 0.57
   },
   {
    "kind": "prop",
@@ -1734,7 +1734,7 @@
    "ok": true,
    "path": "sheets/props/draupadi_copper_vessel.jpg",
    "kb": 169,
-   "seconds": 0.45
+   "seconds": 0.47
   },
   {
    "kind": "prop",
@@ -1750,7 +1750,7 @@
    "ok": true,
    "path": "sheets/props/draupadi_swayamvara_dish.jpg",
    "kb": 184,
-   "seconds": 0.54
+   "seconds": 0.46
   },
   {
    "kind": "prop",
@@ -1758,7 +1758,7 @@
    "ok": true,
    "path": "sheets/props/draupadi_water_pot.jpg",
    "kb": 157,
-   "seconds": 0.51
+   "seconds": 0.48
   },
   {
    "kind": "prop",
@@ -1766,7 +1766,7 @@
    "ok": true,
    "path": "sheets/props/drona_bow.jpg",
    "kb": 125,
-   "seconds": 0.5
+   "seconds": 0.51
   },
   {
    "kind": "prop",
@@ -1774,7 +1774,7 @@
    "ok": true,
    "path": "sheets/props/drona_chariot.jpg",
    "kb": 166,
-   "seconds": 0.66
+   "seconds": 0.65
   },
   {
    "kind": "prop",
@@ -1790,7 +1790,7 @@
    "ok": true,
    "path": "sheets/props/drona_vedi_standard.jpg",
    "kb": 157,
-   "seconds": 0.48
+   "seconds": 0.5
   },
   {
    "kind": "prop",
@@ -1806,7 +1806,7 @@
    "ok": true,
    "path": "sheets/props/drupada_conch.jpg",
    "kb": 133,
-   "seconds": 0.49
+   "seconds": 0.47
   },
   {
    "kind": "prop",
@@ -1814,7 +1814,7 @@
    "ok": true,
    "path": "sheets/props/drupada_shakti.jpg",
    "kb": 131,
-   "seconds": 0.48
+   "seconds": 0.47
   },
   {
    "kind": "prop",
@@ -1822,7 +1822,7 @@
    "ok": true,
    "path": "sheets/props/drupada_umbrella.jpg",
    "kb": 147,
-   "seconds": 0.5
+   "seconds": 0.52
   },
   {
    "kind": "prop",
@@ -1830,7 +1830,7 @@
    "ok": true,
    "path": "sheets/props/duhshasana_banner.jpg",
    "kb": 137,
-   "seconds": 0.47
+   "seconds": 0.48
   },
   {
    "kind": "prop",
@@ -1838,7 +1838,7 @@
    "ok": true,
    "path": "sheets/props/duhshasana_bow.jpg",
    "kb": 123,
-   "seconds": 0.49
+   "seconds": 0.48
   },
   {
    "kind": "prop",
@@ -1846,7 +1846,7 @@
    "ok": true,
    "path": "sheets/props/duhshasana_son_mace.jpg",
    "kb": 147,
-   "seconds": 0.49
+   "seconds": 0.52
   },
   {
    "kind": "prop",
@@ -1870,7 +1870,7 @@
    "ok": true,
    "path": "sheets/props/duryodhana_elephant_standard.jpg",
    "kb": 160,
-   "seconds": 0.51
+   "seconds": 0.49
   },
   {
    "kind": "prop",
@@ -1878,7 +1878,7 @@
    "ok": true,
    "path": "sheets/props/duryodhana_mace.jpg",
    "kb": 149,
-   "seconds": 0.52
+   "seconds": 0.49
   },
   {
    "kind": "prop",
@@ -1886,7 +1886,7 @@
    "ok": true,
    "path": "sheets/props/dushmanta_bow.jpg",
    "kb": 136,
-   "seconds": 0.49
+   "seconds": 0.51
   },
   {
    "kind": "prop",
@@ -1894,7 +1894,7 @@
    "ok": true,
    "path": "sheets/props/dushmanta_copper_circlet.jpg",
    "kb": 157,
-   "seconds": 0.53
+   "seconds": 0.54
   },
   {
    "kind": "prop",
@@ -1902,7 +1902,7 @@
    "ok": true,
    "path": "sheets/props/dushmanta_khadga.jpg",
    "kb": 145,
-   "seconds": 0.47
+   "seconds": 0.48
   },
   {
    "kind": "prop",
@@ -1910,7 +1910,7 @@
    "ok": true,
    "path": "sheets/props/dvapara_vrisha_die.jpg",
    "kb": 165,
-   "seconds": 0.46
+   "seconds": 0.47
   },
   {
    "kind": "prop",
@@ -1918,7 +1918,7 @@
    "ok": true,
    "path": "sheets/props/dwaitavana_brahmana_arani.jpg",
    "kb": 134,
-   "seconds": 0.47
+   "seconds": 0.46
   },
   {
    "kind": "prop",
@@ -1926,7 +1926,7 @@
    "ok": true,
    "path": "sheets/props/dyumatsena_staff.jpg",
    "kb": 129,
-   "seconds": 0.47
+   "seconds": 0.46
   },
   {
    "kind": "prop",
@@ -1942,7 +1942,7 @@
    "ok": true,
    "path": "sheets/props/ekalavya_reed_arrows.jpg",
    "kb": 153,
-   "seconds": 0.5
+   "seconds": 0.49
   },
   {
    "kind": "prop",
@@ -1950,7 +1950,7 @@
    "ok": true,
    "path": "sheets/props/fisher_chief_staff.jpg",
    "kb": 139,
-   "seconds": 0.48
+   "seconds": 0.47
   },
   {
    "kind": "prop",
@@ -1974,7 +1974,7 @@
    "ok": true,
    "path": "sheets/props/ganesha_bronze_stylus.jpg",
    "kb": 126,
-   "seconds": 0.47
+   "seconds": 0.46
   },
   {
    "kind": "prop",
@@ -1982,7 +1982,7 @@
    "ok": true,
    "path": "sheets/props/ganesha_lotus_bud.jpg",
    "kb": 139,
-   "seconds": 0.49
+   "seconds": 0.48
   },
   {
    "kind": "prop",
@@ -1990,7 +1990,7 @@
    "ok": true,
    "path": "sheets/props/ganesha_palm_leaves.jpg",
    "kb": 155,
-   "seconds": 0.47
+   "seconds": 0.48
   },
   {
    "kind": "prop",
@@ -1998,7 +1998,7 @@
    "ok": true,
    "path": "sheets/props/ganesha_tusk_stylus.jpg",
    "kb": 135,
-   "seconds": 0.5
+   "seconds": 0.46
   },
   {
    "kind": "prop",
@@ -2006,7 +2006,7 @@
    "ok": true,
    "path": "sheets/props/gate_guardian_trident.jpg",
    "kb": 137,
-   "seconds": 0.48
+   "seconds": 0.47
   },
   {
    "kind": "prop",
@@ -2022,7 +2022,7 @@
    "ok": true,
    "path": "sheets/props/ghatotkacha_paulastya_bow.jpg",
    "kb": 150,
-   "seconds": 0.51
+   "seconds": 0.52
   },
   {
    "kind": "prop",
@@ -2038,7 +2038,7 @@
    "ok": true,
    "path": "sheets/props/indra_chariot.jpg",
    "kb": 174,
-   "seconds": 0.68
+   "seconds": 0.66
   },
   {
    "kind": "prop",
@@ -2054,7 +2054,7 @@
    "ok": true,
    "path": "sheets/props/indra_vaijayanta.jpg",
    "kb": 145,
-   "seconds": 0.48
+   "seconds": 0.47
   },
   {
    "kind": "prop",
@@ -2062,7 +2062,7 @@
    "ok": true,
    "path": "sheets/props/indra_vajra.jpg",
    "kb": 160,
-   "seconds": 0.5
+   "seconds": 0.49
   },
   {
    "kind": "prop",
@@ -2070,7 +2070,7 @@
    "ok": true,
    "path": "sheets/props/indrasena_girl_swan_pendant.jpg",
    "kb": 160,
-   "seconds": 0.47
+   "seconds": 0.45
   },
   {
    "kind": "prop",
@@ -2078,7 +2078,7 @@
    "ok": true,
    "path": "sheets/props/jarasandha_bull_standard.jpg",
    "kb": 146,
-   "seconds": 0.49
+   "seconds": 0.5
   },
   {
    "kind": "prop",
@@ -2094,7 +2094,7 @@
    "ok": true,
    "path": "sheets/props/jarasandha_crown.jpg",
    "kb": 157,
-   "seconds": 0.55
+   "seconds": 0.54
   },
   {
    "kind": "prop",
@@ -2102,7 +2102,7 @@
    "ok": true,
    "path": "sheets/props/jarasandha_gada.jpg",
    "kb": 156,
-   "seconds": 0.51
+   "seconds": 0.5
   },
   {
    "kind": "prop",
@@ -2110,7 +2110,7 @@
    "ok": true,
    "path": "sheets/props/jayadratha_boar_standard.jpg",
    "kb": 154,
-   "seconds": 0.53
+   "seconds": 0.48
   },
   {
    "kind": "prop",
@@ -2134,7 +2134,7 @@
    "ok": true,
    "path": "sheets/props/jayadratha_white_umbrella.jpg",
    "kb": 143,
-   "seconds": 0.49
+   "seconds": 0.5
   },
   {
    "kind": "prop",
@@ -2158,7 +2158,7 @@
    "ok": true,
    "path": "sheets/props/karna_elephant_rope_standard.jpg",
    "kb": 156,
-   "seconds": 0.49
+   "seconds": 0.52
   },
   {
    "kind": "prop",
@@ -2166,7 +2166,7 @@
    "ok": true,
    "path": "sheets/props/karna_serpent_arrow.jpg",
    "kb": 150,
-   "seconds": 0.48
+   "seconds": 0.51
   },
   {
    "kind": "prop",
@@ -2190,7 +2190,7 @@
    "ok": true,
    "path": "sheets/props/kirata_shiva_bow.jpg",
    "kb": 146,
-   "seconds": 0.51
+   "seconds": 0.5
   },
   {
    "kind": "prop",
@@ -2198,7 +2198,7 @@
    "ok": true,
    "path": "sheets/props/kirata_shiva_snake_arrows.jpg",
    "kb": 135,
-   "seconds": 0.47
+   "seconds": 0.46
   },
   {
    "kind": "prop",
@@ -2206,7 +2206,7 @@
    "ok": true,
    "path": "sheets/props/kotika_sword.jpg",
    "kb": 135,
-   "seconds": 0.48
+   "seconds": 0.5
   },
   {
    "kind": "prop",
@@ -2230,7 +2230,7 @@
    "ok": true,
    "path": "sheets/props/kripa_reed_staff.jpg",
    "kb": 131,
-   "seconds": 0.49
+   "seconds": 0.47
   },
   {
    "kind": "prop",
@@ -2262,7 +2262,7 @@
    "ok": true,
    "path": "sheets/props/krishna_garuda_standard.jpg",
    "kb": 155,
-   "seconds": 0.49
+   "seconds": 0.5
   },
   {
    "kind": "prop",
@@ -2270,7 +2270,7 @@
    "ok": true,
    "path": "sheets/props/krishna_kaumodaki.jpg",
    "kb": 152,
-   "seconds": 0.49
+   "seconds": 0.5
   },
   {
    "kind": "prop",
@@ -2294,7 +2294,7 @@
    "ok": true,
    "path": "sheets/props/kritavarma_standard.jpg",
    "kb": 145,
-   "seconds": 0.49
+   "seconds": 0.48
   },
   {
    "kind": "prop",
@@ -2302,7 +2302,7 @@
    "ok": true,
    "path": "sheets/props/kritavarma_sword.jpg",
    "kb": 133,
-   "seconds": 0.48
+   "seconds": 0.49
   },
   {
    "kind": "prop",
@@ -2310,7 +2310,7 @@
    "ok": true,
    "path": "sheets/props/kritavarma_torch.jpg",
    "kb": 134,
-   "seconds": 0.51
+   "seconds": 0.47
   },
   {
    "kind": "prop",
@@ -2318,7 +2318,7 @@
    "ok": true,
    "path": "sheets/props/kubera_cloud_car.jpg",
    "kb": 169,
-   "seconds": 0.65
+   "seconds": 0.66
   },
   {
    "kind": "prop",
@@ -2326,7 +2326,7 @@
    "ok": true,
    "path": "sheets/props/kubera_jewel_casket.jpg",
    "kb": 173,
-   "seconds": 0.48
+   "seconds": 0.46
   },
   {
    "kind": "prop",
@@ -2334,7 +2334,7 @@
    "ok": true,
    "path": "sheets/props/kubera_pushpaka.jpg",
    "kb": 167,
-   "seconds": 0.66
+   "seconds": 0.65
   },
   {
    "kind": "prop",
@@ -2342,7 +2342,7 @@
    "ok": true,
    "path": "sheets/props/kunti_nuptial_garland.jpg",
    "kb": 142,
-   "seconds": 0.61
+   "seconds": 0.56
   },
   {
    "kind": "prop",
@@ -2350,7 +2350,7 @@
    "ok": true,
    "path": "sheets/props/kunti_nurse_lamp.jpg",
    "kb": 136,
-   "seconds": 0.48
+   "seconds": 0.47
   },
   {
    "kind": "prop",
@@ -2358,7 +2358,7 @@
    "ok": true,
    "path": "sheets/props/kunti_wicker_box.jpg",
    "kb": 170,
-   "seconds": 0.46
+   "seconds": 0.45
   },
   {
    "kind": "prop",
@@ -2366,7 +2366,7 @@
    "ok": true,
    "path": "sheets/props/lakshmana_kumara_bow.jpg",
    "kb": 141,
-   "seconds": 0.57
+   "seconds": 0.55
   },
   {
    "kind": "prop",
@@ -2382,7 +2382,7 @@
    "ok": true,
    "path": "sheets/props/lakshmana_kumara_standard.jpg",
    "kb": 146,
-   "seconds": 0.48
+   "seconds": 0.47
   },
   {
    "kind": "prop",
@@ -2390,15 +2390,15 @@
    "ok": true,
    "path": "sheets/props/matali_goad.jpg",
    "kb": 124,
-   "seconds": 0.47
+   "seconds": 0.46
   },
   {
    "kind": "prop",
    "id": "maya_measuring_cord",
    "ok": true,
    "path": "sheets/props/maya_measuring_cord.jpg",
-   "kb": 153,
-   "seconds": 0.48
+   "kb": 161,
+   "seconds": 0.51
   },
   {
    "kind": "prop",
@@ -2406,7 +2406,7 @@
    "ok": true,
    "path": "sheets/props/nakula_buckler.jpg",
    "kb": 143,
-   "seconds": 0.48
+   "seconds": 0.49
   },
   {
    "kind": "prop",
@@ -2414,7 +2414,7 @@
    "ok": true,
    "path": "sheets/props/nakula_sharabha_standard.jpg",
    "kb": 153,
-   "seconds": 0.49
+   "seconds": 0.48
   },
   {
    "kind": "prop",
@@ -2422,7 +2422,7 @@
    "ok": true,
    "path": "sheets/props/nakula_sughosha_conch.jpg",
    "kb": 145,
-   "seconds": 0.48
+   "seconds": 0.49
   },
   {
    "kind": "prop",
@@ -2430,7 +2430,7 @@
    "ok": true,
    "path": "sheets/props/nakula_sword.jpg",
    "kb": 137,
-   "seconds": 0.47
+   "seconds": 0.48
   },
   {
    "kind": "prop",
@@ -2438,7 +2438,7 @@
    "ok": true,
    "path": "sheets/props/nala_goad.jpg",
    "kb": 134,
-   "seconds": 0.47
+   "seconds": 0.53
   },
   {
    "kind": "prop",
@@ -2446,7 +2446,7 @@
    "ok": true,
    "path": "sheets/props/nala_shed_sword.jpg",
    "kb": 135,
-   "seconds": 0.47
+   "seconds": 0.48
   },
   {
    "kind": "prop",
@@ -2454,7 +2454,7 @@
    "ok": true,
    "path": "sheets/props/nala_white_car.jpg",
    "kb": 169,
-   "seconds": 0.67
+   "seconds": 0.65
   },
   {
    "kind": "prop",
@@ -2478,7 +2478,7 @@
    "ok": true,
    "path": "sheets/props/narada_vina.jpg",
    "kb": 138,
-   "seconds": 0.47
+   "seconds": 0.48
   },
   {
    "kind": "prop",
@@ -2486,7 +2486,7 @@
    "ok": true,
    "path": "sheets/props/pandu_bow.jpg",
    "kb": 131,
-   "seconds": 0.49
+   "seconds": 0.5
   },
   {
    "kind": "prop",
@@ -2494,7 +2494,7 @@
    "ok": true,
    "path": "sheets/props/pandu_gold_feathered_arrows.jpg",
    "kb": 137,
-   "seconds": 0.47
+   "seconds": 0.48
   },
   {
    "kind": "prop",
@@ -2502,7 +2502,7 @@
    "ok": true,
    "path": "sheets/props/pandu_kuru_banner.jpg",
    "kb": 141,
-   "seconds": 0.49
+   "seconds": 0.48
   },
   {
    "kind": "prop",
@@ -2510,7 +2510,7 @@
    "ok": true,
    "path": "sheets/props/pandu_sword.jpg",
    "kb": 132,
-   "seconds": 0.49
+   "seconds": 0.47
   },
   {
    "kind": "prop",
@@ -2534,7 +2534,7 @@
    "ok": true,
    "path": "sheets/props/parashurama_bow.jpg",
    "kb": 132,
-   "seconds": 0.48
+   "seconds": 0.49
   },
   {
    "kind": "prop",
@@ -2542,7 +2542,7 @@
    "ok": true,
    "path": "sheets/props/parashurama_war_car.jpg",
    "kb": 179,
-   "seconds": 0.73
+   "seconds": 0.68
   },
   {
    "kind": "prop",
@@ -2550,7 +2550,7 @@
    "ok": true,
    "path": "sheets/props/parnada_umbrella.jpg",
    "kb": 146,
-   "seconds": 0.55
+   "seconds": 0.48
   },
   {
    "kind": "prop",
@@ -2558,7 +2558,7 @@
    "ok": true,
    "path": "sheets/props/pratikamin_staff.jpg",
    "kb": 125,
-   "seconds": 0.47
+   "seconds": 0.46
   },
   {
    "kind": "prop",
@@ -2566,7 +2566,7 @@
    "ok": true,
    "path": "sheets/props/prishati_betel_box.jpg",
    "kb": 169,
-   "seconds": 0.46
+   "seconds": 0.45
   },
   {
    "kind": "prop",
@@ -2574,7 +2574,7 @@
    "ok": true,
    "path": "sheets/props/purochana_mule_car.jpg",
    "kb": 156,
-   "seconds": 0.63
+   "seconds": 0.61
   },
   {
    "kind": "prop",
@@ -2590,7 +2590,7 @@
    "ok": true,
    "path": "sheets/props/rituparna_dice.jpg",
    "kb": 163,
-   "seconds": 0.46
+   "seconds": 0.45
   },
   {
    "kind": "prop",
@@ -2598,7 +2598,7 @@
    "ok": true,
    "path": "sheets/props/sahadeva_bow.jpg",
    "kb": 142,
-   "seconds": 0.51
+   "seconds": 0.5
   },
   {
    "kind": "prop",
@@ -2606,7 +2606,7 @@
    "ok": true,
    "path": "sheets/props/sahadeva_manipushpaka.jpg",
    "kb": 152,
-   "seconds": 0.49
+   "seconds": 0.48
   },
   {
    "kind": "prop",
@@ -2614,7 +2614,7 @@
    "ok": true,
    "path": "sheets/props/sahadeva_scimitar.jpg",
    "kb": 142,
-   "seconds": 0.48
+   "seconds": 0.47
   },
   {
    "kind": "prop",
@@ -2630,7 +2630,7 @@
    "ok": true,
    "path": "sheets/props/salwa_bow.jpg",
    "kb": 133,
-   "seconds": 0.51
+   "seconds": 0.49
   },
   {
    "kind": "prop",
@@ -2638,7 +2638,7 @@
    "ok": true,
    "path": "sheets/props/salwa_chariot.jpg",
    "kb": 166,
-   "seconds": 0.73
+   "seconds": 0.65
   },
   {
    "kind": "prop",
@@ -2646,7 +2646,7 @@
    "ok": true,
    "path": "sheets/props/satyaki_bow.jpg",
    "kb": 131,
-   "seconds": 0.5
+   "seconds": 0.49
   },
   {
    "kind": "prop",
@@ -2654,7 +2654,7 @@
    "ok": true,
    "path": "sheets/props/satyaki_conch.jpg",
    "kb": 140,
-   "seconds": 0.49
+   "seconds": 0.48
   },
   {
    "kind": "prop",
@@ -2662,7 +2662,7 @@
    "ok": true,
    "path": "sheets/props/satyaki_standard.jpg",
    "kb": 152,
-   "seconds": 0.49
+   "seconds": 0.48
   },
   {
    "kind": "prop",
@@ -2686,7 +2686,7 @@
    "ok": true,
    "path": "sheets/props/satyavati_oar.jpg",
    "kb": 138,
-   "seconds": 0.47
+   "seconds": 0.49
   },
   {
    "kind": "prop",
@@ -2694,7 +2694,7 @@
    "ok": true,
    "path": "sheets/props/shakuni_bow.jpg",
    "kb": 129,
-   "seconds": 0.49
+   "seconds": 0.51
   },
   {
    "kind": "prop",
@@ -2718,7 +2718,7 @@
    "ok": true,
    "path": "sheets/props/shakuni_standard.jpg",
    "kb": 138,
-   "seconds": 0.49
+   "seconds": 0.48
   },
   {
    "kind": "prop",
@@ -2750,7 +2750,7 @@
    "ok": true,
    "path": "sheets/props/shantanu_hunting_bow.jpg",
    "kb": 141,
-   "seconds": 0.49
+   "seconds": 0.52
   },
   {
    "kind": "prop",
@@ -2758,7 +2758,7 @@
    "ok": true,
    "path": "sheets/props/shikhandi_bow.jpg",
    "kb": 129,
-   "seconds": 0.49
+   "seconds": 0.51
   },
   {
    "kind": "prop",
@@ -2782,7 +2782,7 @@
    "ok": true,
    "path": "sheets/props/shikhandi_standard.jpg",
    "kb": 137,
-   "seconds": 0.48
+   "seconds": 0.49
   },
   {
    "kind": "prop",
@@ -2790,7 +2790,7 @@
    "ok": true,
    "path": "sheets/props/shishupala_sword.jpg",
    "kb": 132,
-   "seconds": 0.48
+   "seconds": 0.49
   },
   {
    "kind": "prop",
@@ -2806,7 +2806,7 @@
    "ok": true,
    "path": "sheets/props/shiva_pinaka.jpg",
    "kb": 132,
-   "seconds": 0.49
+   "seconds": 0.56
   },
   {
    "kind": "prop",
@@ -2862,7 +2862,7 @@
    "ok": true,
    "path": "sheets/props/sunanda_water_bowl.jpg",
    "kb": 166,
-   "seconds": 0.47
+   "seconds": 0.45
   },
   {
    "kind": "prop",
@@ -2870,7 +2870,7 @@
    "ok": true,
    "path": "sheets/props/surya_kundala.jpg",
    "kb": 175,
-   "seconds": 0.48
+   "seconds": 0.49
   },
   {
    "kind": "prop",
@@ -2878,7 +2878,7 @@
    "ok": true,
    "path": "sheets/props/susarman_bow.jpg",
    "kb": 132,
-   "seconds": 0.49
+   "seconds": 0.5
   },
   {
    "kind": "prop",
@@ -2902,7 +2902,7 @@
    "ok": true,
    "path": "sheets/props/uma_lotus.jpg",
    "kb": 134,
-   "seconds": 0.49
+   "seconds": 0.48
   },
   {
    "kind": "prop",
@@ -2910,7 +2910,7 @@
    "ok": true,
    "path": "sheets/props/uttara_kumara_bow.jpg",
    "kb": 136,
-   "seconds": 0.5
+   "seconds": 0.49
   },
   {
    "kind": "prop",
@@ -2918,7 +2918,7 @@
    "ok": true,
    "path": "sheets/props/uttara_kumara_lion_standard.jpg",
    "kb": 148,
-   "seconds": 0.5
+   "seconds": 0.49
   },
   {
    "kind": "prop",
@@ -2934,7 +2934,7 @@
    "ok": true,
    "path": "sheets/props/varuna_pasha.jpg",
    "kb": 153,
-   "seconds": 0.5
+   "seconds": 0.48
   },
   {
    "kind": "prop",
@@ -2942,7 +2942,7 @@
    "ok": true,
    "path": "sheets/props/vayu_pennant.jpg",
    "kb": 138,
-   "seconds": 0.47
+   "seconds": 0.48
   },
   {
    "kind": "prop",
@@ -2950,7 +2950,7 @@
    "ok": true,
    "path": "sheets/props/vichitravirya_cane_bow.jpg",
    "kb": 134,
-   "seconds": 0.5
+   "seconds": 0.48
   },
   {
    "kind": "prop",
@@ -2982,7 +2982,7 @@
    "ok": true,
    "path": "sheets/props/virata_dice.jpg",
    "kb": 155,
-   "seconds": 0.48
+   "seconds": 0.46
   },
   {
    "kind": "prop",
@@ -2998,7 +2998,7 @@
    "ok": true,
    "path": "sheets/props/viswamitra_akshamala.jpg",
    "kb": 136,
-   "seconds": 0.51
+   "seconds": 0.5
   },
   {
    "kind": "prop",
@@ -3006,7 +3006,7 @@
    "ok": true,
    "path": "sheets/props/viswamitra_kamandalu.jpg",
    "kb": 141,
-   "seconds": 0.49
+   "seconds": 0.48
   },
   {
    "kind": "prop",
@@ -3014,7 +3014,7 @@
    "ok": true,
    "path": "sheets/props/vriddhakshatra_clay_lamp.jpg",
    "kb": 146,
-   "seconds": 0.49
+   "seconds": 0.48
   },
   {
    "kind": "prop",
@@ -3022,7 +3022,7 @@
    "ok": true,
    "path": "sheets/props/vyasa_akshamala.jpg",
    "kb": 135,
-   "seconds": 0.51
+   "seconds": 0.55
   },
   {
    "kind": "prop",
@@ -3030,7 +3030,7 @@
    "ok": true,
    "path": "sheets/props/vyasa_palm_leaf_bundles.jpg",
    "kb": 175,
-   "seconds": 0.49
+   "seconds": 0.48
   },
   {
    "kind": "prop",
@@ -3038,7 +3038,7 @@
    "ok": true,
    "path": "sheets/props/yaja_sruva.jpg",
    "kb": 133,
-   "seconds": 0.48
+   "seconds": 0.47
   },
   {
    "kind": "prop",
@@ -3046,7 +3046,7 @@
    "ok": true,
    "path": "sheets/props/yama_car.jpg",
    "kb": 164,
-   "seconds": 0.66
+   "seconds": 0.65
   },
   {
    "kind": "prop",
@@ -3061,8 +3061,8 @@
    "id": "yama_pasha",
    "ok": true,
    "path": "sheets/props/yama_pasha.jpg",
-   "kb": 143,
-   "seconds": 0.48
+   "kb": 147,
+   "seconds": 0.49
   },
   {
    "kind": "prop",
@@ -3070,7 +3070,7 @@
    "ok": true,
    "path": "sheets/props/yudhishthira_anantavijaya.jpg",
    "kb": 149,
-   "seconds": 0.5
+   "seconds": 0.48
   },
   {
    "kind": "prop",
@@ -3078,7 +3078,7 @@
    "ok": true,
    "path": "sheets/props/yudhishthira_chariot.jpg",
    "kb": 178,
-   "seconds": 0.68
+   "seconds": 0.67
   },
   {
    "kind": "prop",
@@ -3102,7 +3102,7 @@
    "ok": true,
    "path": "sheets/props/yuyutsu_bow.jpg",
    "kb": 129,
-   "seconds": 0.52
+   "seconds": 0.49
   }
  ],
  "contact": [

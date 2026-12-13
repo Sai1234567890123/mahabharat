@@ -7,7 +7,7 @@
   "kind": "naga",
   "sex": "male",
   "age": 20,
-  "height_cm": 600,
+  "height_cm": 170,
   "build": "slim",
   "skin": "#1B1A24",
   "hair": {
@@ -110,11 +110,13 @@
   "canon_notes": [
     "Takshaka's son, not Takshaka; not a hooded or five-headed cobra",
     "Eye green-gold with an ember rim from the arrow's fire (sai to confirm)",
-    "Cut down by six shafts as smoke fragments, no gore"
+    "Cut down by six shafts as smoke fragments, no gore",
+    "Sheet height is the raised head (design); the body is about 6 m long, coiled."
   ],
   "sources": [
     "Ganguli B01 24364-24378 (escape from Khandava)",
     "Ganguli B08 11646-11682 (enters Karna's arrow)",
     "Ganguli B08 11794-11796 (cut off with six shafts)"
-  ]
+  ],
+  "body_form": "serpent"
 }

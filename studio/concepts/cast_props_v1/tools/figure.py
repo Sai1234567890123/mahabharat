@@ -823,7 +823,9 @@ def _pauldrons(c, side, g):
     cx, cy = S[0] + dx / d * 0.12, S[1] + dy / d * 0.12 - 0.04
     r = 0.21 * c.bf[0] * c.lf ** 0.3
     ang = math.degrees(math.atan2(dy, dx)) - 90
-    out = [c.ellipse(cx, cy, r * 1.05, r * 0.7, c.grad(acc if c.up_type == 'cuirass' else col, 'metal'), outline_of(acc), 0.014, rot=ang)]
+    pc = acc if (c.up_type == 'cuirass' and lum(acc) > 0.22) else col   # a near-black accent reads as a hole, so use the armour colour
+    out = [c.ellipse(cx, cy, r * 1.05, r * 0.7, c.grad(pc, 'metal'), outline_of(pc), 0.014, rot=ang)]
+    out.append(c.ellipse(cx, cy + r * 0.28, r * 0.95, r * 0.42, 'none', outline_of(pc), 0.01, rot=ang))
     out.append(c.ellipse(cx - 0.05, cy - 0.06, r * 0.4, r * 0.22, '#FFF8DC', op=0.35, rot=ang))
     return ''.join(out)
 
@@ -2113,7 +2115,105 @@ def _anchor_dict(c):
     }
 
 
+# ---------------------------------------------------------------- true serpent form (spec "body_form": "serpent")
+
+def _serpent_cols(spec):
+    pal = [okc(x.get('hex'), None) for x in (spec.get('palette') or []) if isinstance(x, dict)]
+    pal = [x for x in pal if x]
+    body = okc(spec.get('skin'), pal[0] if pal else '#1B1A24')
+    sheen = pal[1] if len(pal) > 1 else light_of(body, .3)
+    gold = pal[2] if len(pal) > 2 else '#9C8A5A'
+    eye = pal[3] if len(pal) > 3 else '#A8B83A'
+    return body, sheen, gold, eye
+
+
+def _serpent_anchors(spec, view):
+    h = num(spec.get('height_cm'), 170)
+    hc = (0.0, -h + 10) if view != 'side' else (4.0, -h + 9)
+    return {'head_center': hc, 'head_r': 9.0, 'neck': (0.0, -h + 22), 'shoulder_r': (0.0, -h + 25), 'shoulder_l': (0.0, -h + 25),
+            'elbow_r': hc, 'elbow_l': hc, 'wrist_r': hc, 'wrist_l': hc, 'hand_r': hc, 'hand_l': hc,
+            'hand_r_angle': 0.0, 'hand_l_angle': 0.0, 'hand_r_kind': 'relaxed', 'hand_l_kind': 'relaxed',
+            'hand_r_front': False, 'hand_l_front': False, 'hip': (0.0, -30.0), 'height': h, 'head_units': 1, 'head_h': 20.0,
+            'view': view}
+
+
+def _serpent(spec, view, uid):
+    """A coiled snake with a raised neck and a wedge head; no hood, no limbs. Units cm, feet at y=0."""
+    body, sheen, gold, eye = _serpent_cols(spec)
+    h = num(spec.get('height_cm'), 170)
+    ol = outline_of(body, .6) if lum(body) > .2 else '#05050A'
+    W = 12.0
+    out = ['<ellipse cx="0" cy="0" rx="70" ry="7" fill="#3A2A18" opacity="0.18"/>']
+
+    def tube(d, w=W, cap='round'):
+        return ('<path d="%s" fill="none" stroke="%s" stroke-width="%s" stroke-linecap="%s" stroke-linejoin="round"/>'
+                '<path d="%s" fill="none" stroke="%s" stroke-width="%s" stroke-linecap="%s" stroke-linejoin="round"/>'
+                '<path d="%s" fill="none" stroke="%s" stroke-width="%s" stroke-linecap="round" opacity="0.55" transform="translate(0 %s)"/>'
+                '<path d="%s" fill="none" stroke="%s" stroke-width="%s" stroke-linecap="round" opacity="0.9" transform="translate(0 %s)"/>'
+                % (d, ol, _f(w + 2.2), cap, d, body, _f(w), cap, d, sheen, _f(w * .22), _f(-w * .26), d, gold, _f(w * .1), _f(w * .3)))
+
+    # coils: four loops, widest at the bottom; drawn bottom-up so each sits on the one below
+    loops = [(0, 62, 9), (1, 52, 8), (2, 42, 7), (3, 30, 6)]
+    side = view == 'side'
+    for i, rx, ry in loops:
+        cy = -7 - i * (W - 1.5)
+        rxv = rx * (0.8 if side else 1.0)
+        d = 'M%s,%s A%s,%s 0 1 1 %s,%s A%s,%s 0 1 1 %s,%s' % (_f(-rxv), _f(cy), _f(rxv), _f(ry), _f(rxv), _f(cy), _f(rxv), _f(ry), _f(-rxv), _f(cy))
+        out.append(tube(d))
+    # tail tapering out of the bottom coil
+    tx = 58 if view != 'back' else -58
+    sg = 1 if tx > 0 else -1
+    out.append('<path d="M%s,-6 Q%s,-1 %s,-2 Q%s,-1 %s,-7 Z" fill="%s" stroke="%s" stroke-width="1.2"/>'
+               % (_f(tx * .95), _f(tx + sg * 22), _f(tx + sg * 40), _f(tx + sg * 22), _f(tx * .95), body, ol))
+    # raised neck in an S, from the top coil to the head
+    top = -7 - 3 * (W - 1.5)
+    hy = -h + 10
+    if side:
+        nd = 'M-6,%s C-26,%s 22,%s -2,%s S10,%s 4,%s' % (_f(top), _f(top - 40), _f(top - 60), _f((top + hy) / 2), _f(hy + 24), _f(hy + 6))
+    else:
+        nd = 'M0,%s C-30,%s 26,%s 0,%s S-8,%s 0,%s' % (_f(top), _f(top - 40), _f(top - 62), _f((top + hy) / 2), _f(hy + 26), _f(hy + 8))
+    out.append(tube(nd, W * .92))
+    # head
+    hx = 4.0 if side else 0.0
+    g = []
+    crest = ''.join('<ellipse cx="%s" cy="%s" rx="2.2" ry="1.4" fill="%s" stroke="%s" stroke-width="0.4"/>'
+                    % (_f(x), _f(y), gold, ol, ) for (x, y) in
+                    ((-9 + hx if side else -4, hy - 4), (-11 + hx if side else 0, hy - 6), (-9 + hx if side else 4, hy - 4)))
+    if side:
+        hd = ('M%s,%s C%s,%s %s,%s %s,%s L%s,%s C%s,%s %s,%s %s,%s L%s,%s Z'
+              % (_f(hx - 12), _f(hy - 5), _f(hx - 12), _f(hy - 12), _f(hx + 4), _f(hy - 11), _f(hx + 14), _f(hy - 6),
+                 _f(hx + 22), _f(hy - 1), _f(hx + 24), _f(hy + 1), _f(hx + 22), _f(hy + 3), _f(hx + 18), _f(hy + 3), _f(hx - 10), _f(hy + 6)))
+        g.append('<path d="%s" fill="%s" stroke="%s" stroke-width="1.2"/>' % (hd, body, ol))
+        g.append('<path d="M%s,%s Q%s,%s %s,%s" fill="none" stroke="%s" stroke-width="1.6" opacity="0.6"/>'
+                 % (_f(hx - 8), _f(hy - 8), _f(hx + 6), _f(hy - 11), _f(hx + 18), _f(hy - 4), sheen))
+        g.append('<path d="M%s,%s L%s,%s" stroke="%s" stroke-width="1.1"/>' % (_f(hx - 9), _f(hy + 4), _f(hx + 18), _f(hy + 2), gold))
+        g.append('<circle cx="%s" cy="%s" r="3" fill="%s" stroke="%s" stroke-width="0.6"/>' % (_f(hx + 7), _f(hy - 5), eye, ol))
+        g.append('<ellipse cx="%s" cy="%s" rx="0.7" ry="2.3" fill="#121410"/>' % (_f(hx + 7), _f(hy - 5)))
+        g.append('<circle cx="%s" cy="%s" r="0.8" fill="#FFFFFF" opacity="0.8"/>' % (_f(hx + 6), _f(hy - 6.2)))
+        g.append('<path d="M%s,%s L%s,%s L%s,%s M%s,%s L%s,%s" fill="none" stroke="#5A1A22" stroke-width="0.9" stroke-linecap="round"/>'
+                 % (_f(hx + 23), _f(hy + 1.5), _f(hx + 30), _f(hy + 2.5), _f(hx + 34), _f(hy + .5), _f(hx + 30), _f(hy + 2.5), _f(hx + 34), _f(hy + 5)))
+        g.append(crest)
+    else:
+        hd = ('M0,%s C7,%s 10,%s 9,%s C8,%s 4,%s 0,%s C-4,%s -8,%s -9,%s C-10,%s -7,%s 0,%s Z'
+              % (_f(hy - 12), _f(hy - 12), _f(hy - 6), _f(hy + 1), _f(hy + 7), _f(hy + 12), _f(hy + 13), _f(hy + 12), _f(hy + 7), _f(hy + 1),
+                 _f(hy - 6), _f(hy - 12), _f(hy - 12)))
+        g.append('<path d="%s" fill="%s" stroke="%s" stroke-width="1.2"/>' % (hd, body, ol))
+        if view == 'front':
+            for sx in (-1, 1):
+                g.append('<circle cx="%s" cy="%s" r="2.6" fill="%s" stroke="%s" stroke-width="0.6"/>' % (_f(sx * 6), _f(hy - 3), eye, ol))
+                g.append('<ellipse cx="%s" cy="%s" rx="0.6" ry="2" fill="#121410"/>' % (_f(sx * 6), _f(hy - 3)))
+            g.append('<path d="M-2,%s Q0,%s 2,%s" fill="none" stroke="%s" stroke-width="0.6"/>' % (_f(hy + 10), _f(hy + 11), _f(hy + 10), ol))
+            g.append('<path d="M-3,%s Q0,%s 3,%s" fill="none" stroke="%s" stroke-width="1.4" opacity="0.5"/>' % (_f(hy - 9), _f(hy - 11), _f(hy - 9), sheen))
+        else:
+            g.append(crest)
+            g.append('<path d="M0,%s L0,%s" stroke="%s" stroke-width="1" opacity="0.6"/>' % (_f(hy - 10), _f(hy + 10), sheen))
+    out.extend(g)
+    return '<g>%s</g>' % ''.join(out)
+
+
 def anchors(spec, view):
+    if isinstance(spec, dict) and spec.get('body_form') == 'serpent':
+        return _serpent_anchors(spec, view)
     try:
         c = Ctx(spec, view, 'a')
         return _anchor_dict(c)
@@ -2160,6 +2260,8 @@ def _helpers(c, anc):
 
 
 def render_figure(spec, view, uid="f"):
+    if isinstance(spec, dict) and spec.get('body_form') == 'serpent':
+        return _serpent(spec, view, uid)
     try:
         return _render(spec, view, uid)
     except Exception as e:

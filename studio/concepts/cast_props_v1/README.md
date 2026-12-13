@@ -49,3 +49,15 @@ Edit a spec, not a JPG. The JPGs are build output (about 82 MB of sheets plus 14
 - Some banner emblems from the text (swan, karnikara tree, moon, vulture, altar, sharabha) are drawn with the nearest
   emblem in the set; see `research/weapons_chariots_iconography.md` and `DECISIONS.md`.
 - Chariots are one side view with a schematic team of horses.
+- Long ropes and nooses (Yama's pasha, Maya's measuring cord) are drawn coiled at about 1.1 m, so the length bar on
+  their prop sheet gives the real rope length, not the drawn coil.
+- Aswasena is drawn as a true serpent (`"body_form": "serpent"` in his spec); his sheet height is the raised head and
+  his body is about 6 m long, coiled.
+
+## Checks run
+
+- `validate_specs.py`: every spec against the schema enums, colours and prop links.
+- Palette check against the passports: every spec palette shares its key colours with its passport hex codes
+  (the 15 passports with no hex codes were checked by eye).
+- Drift-check scan of every passport descriptor against the spec for beard, crown, footwear, jewellery and grey hair.
+  The few hits were allowed exceptions in the passport itself (shell bangles, a copper ear-ring, sandals as an option).

@@ -2080,6 +2080,8 @@ def r_plough(ctx, P, L, view):
 
 def r_noose(ctx, P, L, view):
     rope, m = P["body"], P["metal"]
+    coils = 1 if L <= 150 else (2 if L <= 260 else 3)   # a long rope is carried coiled, not as one huge loop
+    L = min(L, 110.0)
     r = L * .14
     ky = -L * .22
     lc = ky - r * .95
@@ -2095,6 +2097,13 @@ def r_noose(ctx, P, L, view):
     g = [P_(path, "none", OUT, w * 1.35), P_(path, "none", ctx.lin([(0, lt(col, .3)), (1, dk(col, .2))], 0, 0, 1, 1, key=("rope", col)), w)]
     g.append(P_(path, "none", dk(col, .45), w * .9, .55, extra=' stroke-dasharray="%s %s"' % (n2(w * .55), n2(w * .65))))
     g.append(P_(path, "none", lt(col, .55), w * .18, .55, extra=' transform="translate(%.2f %.2f)"' % (-w * .2, -w * .2)))
+    for k in range(1, coils):   # extra coils lying inside the main loop
+        rr = r * (1 - .14 * k)
+        cpts = [(rr * math.cos(math.pi / 2 + i / 40 * 2 * math.pi) + r * .04 * k, lc + r * .05 * k + rr * math.sin(math.pi / 2 + i / 40 * 2 * math.pi) * 1.05) for i in range(41)]
+        cd = smooth(cpts, True)
+        g.append(P_(cd, "none", OUT, w * 1.35))
+        g.append(P_(cd, "none", ctx.lin([(0, lt(col, .3)), (1, dk(col, .2))], 0, 0, 1, 1, key=("rope", col)), w))
+        g.append(P_(cd, "none", dk(col, .45), w * .9, .55, extra=' stroke-dasharray="%s %s"' % (n2(w * .55), n2(w * .65))))
     # knot
     g.append(ell(0, ky, w * 1.3, w * 1.6, ctx.softball(col), OUT, ctx.lw * .6))
     g.append(line(-w, ky - w * .5, w, ky + w * .4, dk(col, .5), w * .25, .7))

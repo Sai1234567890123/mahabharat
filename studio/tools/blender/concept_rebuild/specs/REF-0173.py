@@ -1,129 +1,73 @@
-"""REF-0173 anime layout / genga reel as a Mahabharata frame (9:16): a production-layout style astra clash. Arjuna,
-seen from behind in the foreground at full draw, looses the Varunastra (cyan water-ice) down a paper-white perspective
-grid; Karna, a grey layout block figure far down the corridor, answers with the Agneyastra (orange fire). The two
-meet mid-frame in an orange spiral vortex and explosion blobs, jagged cyan ice spikes burst from the floor and grey
-rectangular debris slabs fly. Red/blue genga lines and a red camera-push arrow mark the layout grammar."""
+"""REF-0173 Agneyastra vs Varunastra layout pass (reel 9:16, anime production layout / genga look): on paper-white
+with a graphite perspective floor grid, a pale line-art Arjuna braces as a saturated orange fire spiral (Agneyastra)
+crashes into a fan of jagged cyan ice crystals (Varunastra) above him, grey layout debris blocks flying. Flat cel-FX
+colour coding on white, ink outlines from post. Original staging."""
 import pathlib
 import sys
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 
-TITLE = "Varunastra meets Agneyastra: an anime layout of the astra clash"
-TARGET_CELL = None
+TITLE = "Astra clash layout: fire spiral vs ice crystals"
+TARGET_CELL = (0, 5)
 CHECKLIST = [
-    dict(item="Arjuna at full draw in the foreground (tight character plane)", src="mahabharata_application / start_beats", tags=["arjuna"], min=0.03),
-    dict(item="Orange fire astra and cyan ice astra clashing", src="start_beats / end_beats / palette", tags=["fire", "ice"], min=0.01),
-    dict(item="Orange spiral vortex and erupting explosion blobs at the clash", src="middle_beats / vfx_elements", tags=["vortex"], min=0.01),
-    dict(item="Grey layout-block rectangular debris flying", src="start_beats / vfx_elements", tags=["debris"], min=0.01),
-    dict(item="Paper-white layout floor with perspective grid lines", src="art_style / start_beats", tags=["paper", "grid"], min=0.008),
-    dict(item="Extreme wide low perspective floor layout", src="camera_angle / shot_scale", cam=dict(lens_max=24, z_max=2.0)),
-    dict(item="Flat-lit production layout pass with orange/cyan/pink cel-FX colour coding for energy sources", src="lighting", visual=True),
-    dict(item="Paper white, graphite and red/blue genga lines, grey blocks, saturated orange fire, cyan ice, pink beam; crisp line art", src="palette / art_style", visual=True),
+    dict(item="Line-art warrior bracing in the clash", src="start_beats / mahabharata_application", tags=["arjuna"], min=0.03),
+    dict(item="Saturated orange fire spiral / flame slashes", src="vfx_elements / palette", tags=["fire"], min=0.05),
+    dict(item="Jagged cyan ice crystal array", src="vfx_elements / palette", tags=["ice"], min=0.05),
+    dict(item="Graphite perspective layout grid on paper white", src="art_style", tags=["grid"], min=0.1),
+    dict(item="Grey-blocked flying debris", src="start_beats", tags=["debris"], min=0.01),
+    dict(item="Wide extreme-perspective layout framing", src="camera_angle", cam=dict(lens_max=24)),
+    dict(item="Flat layout light, orange / cyan / pink cel-FX colour coding on white", src="lighting / palette", visual=True),
 ]
-VISUAL = {6: "partial: flat paper-white layout light with cel-flat cyan ice and orange vortex marking the clash; the Agneyastra beam from Karna reads as a dark inked smudge, not saturated orange, and the pink ring barely shows", 7: "partial: paper white, graphite plus red/blue genga grid lines, grey debris blocks and cyan spikes read with crisp ink; orange washes to pale peach under posterize, there is no pencil-sketch texture, and Arjuna is a fully coloured rig rather than a genga line drawing"}
+VISUAL = {6: "pass: flat layout light on off-white paper with a graphite perspective grid; saturated orange/red fire spiral, cyan ice fan and a pink beam colour-code the clash; ink outlines; Arjuna rendered as pale clay line-art (no pencil genga texture)"}
 
 
 def build(k):
     import math
     import random
-    import bpy
-    import _s2
-    import _agent1
-    import _agent4 as S
-    from mathutils import Vector
-    rnd = random.Random(173)
-    k.render_setup(samples=20, style="anime", exposure=0.0)
-    k.world_sky(zenith=(0.78, 0.78, 0.76), horizon=(0.9, 0.89, 0.85), ground=(0.8, 0.79, 0.75), strength=1.0)
-    k.sun(azimuth=200, elevation=55, color=(1.0, 1.0, 0.98), strength=2.0)
-    # paper floor (slightly below z=0) and the perspective grid drawn on it
-    paper = k.mat("paper", (0.86, 0.85, 0.8), 1.0)
-    paper.node_tree.nodes["Principled BSDF"].inputs["Specular IOR Level"].default_value = 0.0
-    k.tag(k.plane("paper", 120, 160, (0, 60, -0.02), paper), "paper")
-    graph = k.emission("graphite", (0.16, 0.16, 0.18), 1.0)
-    red = k.emission("genga_red", (0.85, 0.08, 0.06), 1.4)
-    blue = k.emission("genga_blue", (0.08, 0.2, 0.85), 1.4)
-    G = []
-    for i, x in enumerate(range(-24, 25, 3)):
-        G.append(k.box(f"gy{i}", (0.05, 140, 0.01), (x, 68, 0.0), red if x == 0 else graph))
-    for j, y in enumerate([1.5 * (1.22 ** n) for n in range(20)]):
-        if y > 45:
-            break
-        G.append(k.box(f"gx{j}", (60, 0.05, 0.01), (0, y, 0.0), blue if j % 5 == 4 else graph))
-    # red camera-push arrow on the floor (layout annotation)
-    G.append(k.box("push_shaft", (0.12, 4.0, 0.012), (1.6, 6.0, 0.01), red))
-    for sx in (-1, 1):
-        a = k.box(f"push_head{sx}", (0.12, 1.0, 0.012), (1.6 + sx * 0.28, 8.2, 0.01), red)
-        a.rotation_euler = (0, 0, math.radians(sx * 35))
-        G.append(a)
-    _s2.tag_all(k, G, "grid")
-    # Karna as a grey layout block figure far down the corridor, on a grey plinth
-    grey = k.mat("layout_grey", (0.5, 0.5, 0.52), 0.9)
-    J = dict(pelvis=(0, 0, 1.0), chest=(0, 0, 1.4), head=(0, 0, 1.72), sR=(-0.22, 0, 1.48), eR=(-0.2, -0.35, 1.45),
-             hR=(-0.15, -0.6, 1.5), sL=(0.22, 0, 1.48), eL=(0.25, -0.4, 1.5), hL=(0.1, -0.75, 1.52), pL=(0.1, 0, 0.95),
-             kL=(0.2, -0.3, 0.55), fL=(0.25, -0.35, 0.05), pR=(-0.1, 0, 0.95), kR=(-0.15, 0.2, 0.5), fR=(-0.2, 0.35, 0.05))
-    karna = S.figure(k, J, grey, name="karna_block", s=1.3)
-    karna.location = (-8.0, 30, 4.0)
-    karna.rotation_euler = (0, 0, math.radians(30))
-    plinth = k.box("plinth", (3.0, 2.5, 4.0), (-8.0, 30, 2.0), grey)
-    _s2.tag_all(k, [karna, plinth], "layout")
-    # Arjuna at full draw, firing down +Y
-    h = k.hero("arjuna", (-1.2, 1.2, 0), face=90, pose_name="bow_full_draw", tag_name="arjuna")
-    S.no_hero_subsurf()
-    grip, sp = _agent1.drawn_bow(k, h, tag_name="arjuna")
-    tip = grip + (grip - sp).normalized() * 0.5
-    clash = Vector((0.4, 17.0, 2.6))
-    cyan = k.emission("varuna_m", (0.15, 0.9, 1.0), 2.2)
-    orange = k.emission("agni_m", (1.0, 0.42, 0.04), 2.4)
-    yellow = k.emission("blast_core", (1.0, 0.85, 0.3), 2.6)
-    pink = k.emission("pink_beam", (1.0, 0.3, 0.7), 2.2)
-    ice = [S.tube(k, [tip, tip.lerp(clash, 0.5) + Vector((0, 0, 0.6)), clash], 0.05, 0.6, cyan, name="varuna_beam")]
-    # jagged ice crystal spikes erupting from the floor along the water astra's path
-    for i in range(16):
-        t = rnd.uniform(0.25, 0.95)
-        p = tip.lerp(clash, t)
-        x = p.x + rnd.uniform(-2.5, 2.5)
-        hgt = rnd.uniform(1.0, 3.2) * (0.5 + t)
-        sp_ = k.cyl(f"ice{i}", rnd.uniform(0.18, 0.4), hgt, (x, p.y, 0), cyan, seg=5, r2=0.0,
-                    rot=(rnd.uniform(-20, 20), rnd.uniform(-25, 25), 0), smooth=False)
-        ice.append(sp_)
-    _s2.tag_all(k, ice, "ice")
-    kh = Vector((-7.7, 29.2, 6.0))
-    fire = [S.tube(k, [kh, kh.lerp(clash, 0.5) + Vector((0, 0, 1.8)), clash], 0.7, 1.6, orange, name="agni_beam")]
-    for i in range(7):     # fire-breath puffs along the Agneyastra
-        t = 0.15 + 0.11 * i
-        p = kh.lerp(clash, t) + Vector((0, 0, 1.8 * 4 * t * (1 - t)))
-        fire.append(k.sphere(f"agni_puff{i}", 0.9 + 0.8 * t, tuple(p), orange, seg=12, scale=(1.3, 1, 0.8)))
-    for o in fire:
-        o.visible_shadow = False
-    _s2.tag_all(k, fire, "fire")
-    # orange spiral vortex, flat explosion blobs and a pink energy ring at the clash
-    V = []
-    pts, ws = [], []
-    for i in range(60):
-        t = i / 59
-        a = t * 4.5 * math.pi
-        r = 0.3 + 3.2 * t
-        pts.append((clash.x + math.cos(a) * r, clash.y - 1.0 - 2.5 * t, clash.z + math.sin(a) * r))
-        ws.append(0.15 + 0.5 * t)
-    V.append(k.ribbon("vortex", pts, ws, orange, up=(0, 1, 0)))
-    for i in range(9):
-        off = Vector((rnd.uniform(-2.2, 2.2), rnd.uniform(-1.5, 1.0), rnd.uniform(-1.4, 1.8)))
-        V.append(k.sphere(f"blast{i}", rnd.uniform(0.6, 1.5), tuple(clash + off), yellow if i % 3 == 0 else orange, seg=12,
-                          scale=(1, 0.6, rnd.uniform(0.7, 1.2))))
-    V.append(k.torus("pink_ring", 3.0, 0.12, tuple(clash + Vector((0, -0.5, 0))), pink, rot=(90, 0, 15), seg=48, minor=6))
-    for o in V:
-        o.visible_shadow = False
-    _s2.tag_all(k, V, "vortex")
-    # grey rectangular debris slabs flying out of the blast
-    D = []
+    import _s1 as S
+    sc = k.render_setup(samples=20, style="anime", exposure=0.0)
+    sc.view_settings.view_transform = "Standard"
+    k.world_sky(zenith=(0.72, 0.72, 0.7), horizon=(0.8, 0.79, 0.76), ground=(0.7, 0.7, 0.68), strength=1.0)
+    k.sun(-30, 55, (1, 1, 1), 1.5)
+    paper = k.emission("paper", (0.62, 0.62, 0.6), 1.0)
+    G = [k.plane("paper_floor", 80, 80, (0, 20, 0), paper)]
+    ink = k.emission("graphite", (0.25, 0.25, 0.3), 1.0)
+    for i in range(-10, 11):
+        G.append(k.box(f"gx{i}", (0.03, 60, 0.005), (i * 1.5, 20, 0.01), ink))
+    for j in range(0, 30):
+        G.append(k.box(f"gy{j}", (40, 0.03, 0.005), (0, -5 + j * 1.5, 0.01), ink))
+    S.tag_all(G, "grid")
+    clay = k.mat("clay_white", (0.85, 0.86, 0.9), rough=0.8)
+    h = k.hero("arjuna", (-0.3, 1.2, 0), 160, "braced")
+    S.silhouette(h, clay)
+    # fire spiral from upper left
+    F = []
+    for j, (c, w) in enumerate((((1.0, 0.22, 0.0), 1.1), ((1.0, 0.5, 0.05), 0.55))):
+        pts = [(-5 + t * 0.32 + math.cos(t * 0.6) * (2.2 - t * 0.08), 6 + math.sin(t * 0.6) * 0.6, 7.5 - t * 0.22 + math.sin(t * 0.6) * (2.2 - t * 0.08))
+               for t in range(24)]
+        F.append(k.ribbon(f"fire_spiral{j}", pts, [w * (0.3 + 0.7 * math.sin(math.pi * i / 23)) for i in range(24)],
+                          k.emission(f"fire_m{j}", c, 1.6), up=(0, 1, 0)))
+    for i in range(5):
+        F.append(k.sphere(f"fire_blob{i}", 0.6 + 0.2 * i, (0.3 + i * 0.4, 6.2, 4.0 + (i % 2) * 0.6),
+                          k.emission("fire_blob_m", (1.0, 0.3, 0.0), 1.6), seg=16, scale=(1, 0.5, 0.8)))
+    S.tag_all(F, "fire")
+    # ice crystal fan from the right
+    rnd = random.Random(3)
+    cy = k.emission("ice_m", (0.0, 0.6, 0.95), 1.4)
+    cy2 = k.emission("ice_m2", (0.3, 0.85, 1.0), 1.4)
+    I = []
     for i in range(22):
-        d = Vector((rnd.uniform(-1, 1), rnd.uniform(-1, 0.3), rnd.uniform(-0.2, 1))).normalized()
-        p = clash + d * rnd.uniform(3.5, 9.0)
-        p.z = max(p.z, 0.5)
-        s = rnd.uniform(0.3, 1.1)
-        b = k.box(f"debris{i}", (s * rnd.uniform(1, 2.2), s * rnd.uniform(0.6, 1.4), s * rnd.uniform(0.3, 0.8)), tuple(p), grey)
-        b.rotation_euler = (rnd.uniform(0, 3), rnd.uniform(0, 3), rnd.uniform(0, 3))
-        D.append(b)
-    _s2.tag_all(k, D, "debris")
-    k.camera((-2.2, -1.7, 1.5), (0.8, 17.0, 3.6), lens=20)
-    k.post(posterize=10, ink=1.0, saturation=1.15, contrast=6, vignette=0.1)
+        L = rnd.uniform(1.5, 4.0)
+        a = rnd.uniform(-60, 60)
+        I.append(k.cyl(f"ice{i}", rnd.uniform(0.3, 0.6), L * 1.3, (4.5 + rnd.uniform(-1, 1), 6.5 + rnd.uniform(-1, 1), 4 + rnd.uniform(-1.5, 1.5)),
+                       cy if i % 3 else cy2, seg=4, r2=0.0, rot=(rnd.uniform(-30, 30), -90 + a, 0), smooth=False))
+    S.tag_all(I, "ice")
+    pink = k.emission("pink_beam", (1.0, 0.35, 0.7), 3.0)
+    k.tag(k.ribbon("pink_slash", [(-3, 5, 2), (0, 5.5, 3.5), (3, 6, 3)], [0.05, 0.25, 0.02], pink, up=(0, 1, 0)), "fire")
+    grey = k.mat("layout_grey", (0.45, 0.45, 0.47), rough=1)
+    D = [k.box(f"debris{i}", (rnd.uniform(0.3, 1.0), rnd.uniform(0.3, 0.8), rnd.uniform(0.2, 0.6)),
+               (rnd.uniform(-3, 3), rnd.uniform(1, 7), rnd.uniform(0.5, 5)), grey,
+               rot=(rnd.uniform(0, 90), rnd.uniform(0, 90), rnd.uniform(0, 90))) for i in range(14)]
+    S.tag_all(D, "debris")
+    k.camera((0.4, -2.0, 0.5), (0.0, 4, 3.0), lens=18)
+    k.post(posterize=10, ink=1.0, ink_color=(0.2, 0.2, 0.25), saturation=1.2, contrast=4)

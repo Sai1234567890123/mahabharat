@@ -138,3 +138,128 @@ def rocks(k, center, spread, n, r=(0.5, 1.5), m=None, seed=0, flat=0.6, name="ro
         p = (center[0] + rnd.uniform(-spread[0], spread[0]), center[1] + rnd.uniform(-spread[1], spread[1]), center[2])
         P.append(k.sphere(f"{name}{i}", rr, p, m, seg=8, scale=(1, rnd.uniform(0.7, 1.2), flat), smooth=False))
     return k.join(P, name)
+
+
+def repose(h, fn):
+    """apply extra moves to a loaded hero (fn(h, moves)) and re-key so the pose survives render"""
+    import moves
+    fn(h, moves)
+    h.key_all(bpy.context.scene.frame_current)
+    bpy.context.view_layer.update()
+    return h
+
+
+def arms_wide(h, moves, lift=0.0, fwd=-0.1):
+    """both arms straight out to the sides (energy line between hands); lift >0 raises them"""
+    for s in "LR":
+        d = (1.0, fwd, lift)
+        moves.arm(h, s, d, d, d)
+    h.move("foot_ik.L", (0.15, 0, 0)); h.move("foot_ik.R", (-0.15, 0, 0))
+
+
+def palm(k, loc, h=12.0, trunk_m=None, leaf_m=None, lean=(0.0, 0.0), fronds=12, seed=0, name="palm"):
+    """coconut palm: slightly curved trunk + drooping ribbon fronds"""
+    rnd = random.Random(seed)
+    x, y, z = loc
+    pts, ws = [], []
+    for i in range(7):
+        t = i / 6
+        pts.append((x + lean[0] * t * t * h, y + lean[1] * t * t * h, z + t * h))
+        ws.append(0.35 * (1 - 0.4 * t))
+    P = [k.ribbon(name + "_trunk", pts, ws, trunk_m, up=(0, 1, 0)), k.ribbon(name + "_trunk2", pts, ws, trunk_m, up=(1, 0, 0))]
+    top = Vector(pts[-1])
+    for j in range(fronds):
+        a = 2 * math.pi * j / fronds + rnd.uniform(-0.2, 0.2)
+        L = rnd.uniform(0.35, 0.5) * h
+        rise = rnd.uniform(0.1, 0.35)
+        fp, fw = [], []
+        for i in range(8):
+            t = i / 7
+            fp.append(top + Vector((math.cos(a) * L * t, math.sin(a) * L * t, L * (rise * t - 0.75 * t * t))))
+            fw.append(0.9 * math.sin(math.pi * min(1.0, t * 1.1 + 0.05)) + 0.05)
+        P.append(k.ribbon(f"{name}_frond{j}", fp, fw, leaf_m, up=(0, 0, 1)))
+    return k.join(P, name)
+
+
+def kerala_temple(k, loc, w=12.0, m=None, roof_m=None, tiers=4, h=16.0, name="temple"):
+    """tiered red temple: plinth, pillared base storey, stacked sloping (pyramid) roofs, finial"""
+    x, y, z = loc
+    P = [k.box(name + "_plinth", (w * 1.15, w * 0.9, 1.2), (x, y, z + 0.6), m)]
+    for i in range(5):
+        xx = x - w * 0.45 + i * w * 0.225
+        P.append(k.box(f"{name}_col{i}", (0.5, 0.5, 3.2), (xx, y - w * 0.4, z + 2.8), m))
+    P.append(k.box(name + "_cella", (w * 0.8, w * 0.7, 3.2), (x, y, z + 2.8), m))
+    P.append(k.box(name + "_door", (1.6, 0.2, 2.6), (x, y - w * 0.35 - 0.12, z + 2.5), k.mat(name + "_dark", (0.02, 0.01, 0.01), 1.0)))
+    zz = z + 4.4
+    th = (h - 4.4) / tiers
+    for i in range(tiers):
+        s = w * (1.1 - 0.22 * i)
+        P.append(k.cyl(f"{name}_roof{i}", s * 0.72, th * 0.7, (x, y, zz), roof_m, seg=4, r2=s * 0.3, rot=(0, 0, 45), smooth=False))
+        P.append(k.box(f"{name}_drum{i}", (s * 0.42, s * 0.42, th * 0.35), (x, y, zz + th * 0.7 + th * 0.17), m))
+        zz += th
+    P.append(k.cyl(name + "_finial", 0.35, 2.0, (x, y, zz), roof_m, seg=8, r2=0.0))
+    return k.join(P, name)
+
+
+def emit_noise(name, c1, c2, strength=5.0, scale=4.0, detail=8.0):
+    """emissive material with a noise-mixed colour (churning sun / lava surface)"""
+    m = bpy.data.materials.new(name)
+    nt = m.node_tree
+    nt.nodes.clear()
+    out = nt.nodes.new("ShaderNodeOutputMaterial")
+    em = nt.nodes.new("ShaderNodeEmission")
+    em.inputs["Strength"].default_value = strength
+    nz = nt.nodes.new("ShaderNodeTexNoise")
+    nz.inputs["Scale"].default_value = scale
+    nz.inputs["Detail"].default_value = detail
+    ramp = nt.nodes.new("ShaderNodeValToRGB")
+    el = ramp.color_ramp.elements
+    el[0].position, el[0].color = 0.35, (*c1[:3], 1)
+    el[1].position, el[1].color = 0.65, (*c2[:3], 1)
+    nt.links.new(nz.outputs["Fac"], ramp.inputs["Fac"])
+    nt.links.new(ramp.outputs["Color"], em.inputs["Color"])
+    nt.links.new(em.outputs[0], out.inputs["Surface"])
+    return m
+
+
+def streaks(k, center, spread, n, m, length=(0.1, 0.5), w=0.015, seed=0, z_ground=None, name="streaks"):
+    """many short glowing streak sparks (ballistic embers); z_ground lays them flat on the ground"""
+    import bmesh
+    rnd = random.Random(seed)
+    bm = bmesh.new()
+    for i in range(n):
+        p = Vector(center) + Vector([rnd.uniform(-s, s) for s in spread])
+        if z_ground is not None:
+            p.z = z_ground + rnd.uniform(0.0, 0.03)
+        L = rnd.uniform(*length)
+        a = rnd.uniform(0, 2 * math.pi)
+        d = Vector((math.cos(a), math.sin(a), 0 if z_ground is not None else rnd.uniform(-0.5, 0.8))).normalized() * L
+        side = d.cross(Vector((0, 0, 1)) if z_ground is None else Vector((0, 0, 1))).normalized() * w
+        if side.length == 0:
+            side = Vector((w, 0, 0))
+        if z_ground is None:
+            side = Vector((0, 0, w)) if abs(d.z) < 0.5 * L else Vector((w, 0, 0))
+        vs = [bm.verts.new(p - side), bm.verts.new(p + side), bm.verts.new(p + d + side), bm.verts.new(p + d - side)]
+        bm.faces.new(vs)
+    o = k.mesh_obj(name, bm, m)
+    o.visible_shadow = False
+    return o
+
+
+def letterbox(k, cam_obj, band=0.3, dist=0.3, name="matte", offset=0.0, color=None, strength=1.0):
+    """black letterbox cards parented to the camera: the visible band is `band` of the frame height, centred
+    (for reels that were landscape video letterboxed in 9:16); offset moves the band up (fraction of frame height);
+    color makes the cards a flat emissive colour (white/cream borders). Tagged as background so they occlude honestly."""
+    lens = cam_obj.data.lens
+    hh = dist * cam_obj.data.sensor_width / (2 * lens)          # half of the frame's long side (portrait: height)
+    m = k.mat(name + "_m", (0, 0, 0), 1.0, spec=0.0) if color is None else k.emission(name + "_m", color, strength)
+    out = []
+    for s in (1, -1):
+        p = k.plane(f"{name}_{'top' if s > 0 else 'bot'}", 4 * hh, 2 * hh, (0, 0, 0), m)
+        p.parent = cam_obj
+        p.location = (0, offset * 2 * hh + s * (band * hh + hh), -dist)
+        p.rotation_euler = (0, 0, 0)
+        p.visible_shadow = False
+        k.tag(p, "backdrop_matte")
+        out.append(p)
+    return out

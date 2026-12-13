@@ -1,0 +1,78 @@
+"""CON-0054 Shattering Pillar Whip-Pan: fast Dutch-tilted upward camera whip racing past cracking marble/sandstone
+pillars spraying splintered stone chips. Photoreal AI Epic Cinema."""
+import pathlib
+import random
+import sys
+
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+
+TITLE = "Shattering Pillar Whip-Pan"
+CHECKLIST = [
+    dict(item="Cracking monumental stone pillars tilting at impact", src="description / assets", tags=["pillars"], min=0.22),
+    dict(item="Spraying splintered stone chips & jagged rock shards", src="description / assets", tags=["shards"], min=0.02),
+    dict(item="Warrior streaking past the shattering colonnade", src="animation", tags=["warrior"], min=0.02),
+    dict(item="Stone dust clouds around the fracture zone", src="vfx", tags=["dust"], min=0.03),
+    dict(item="Fast Dutch-tilted upward whip-pan camera", src="camera", cam=dict(lens_max=28, pitch_min=24)),
+    dict(item="Cool overcast diffused daylight with crisp micro-specular highlights", src="lighting", visual=True),
+]
+TARGET_CELL = (1, 6)
+VISUAL = {
+    5: "pending: ready for L4 render",
+}
+
+
+def whip_streak(h):
+    """Dynamic recoiling/leaping warrior pose past shattering stone."""
+    import moves
+    h.turn("torso", "X", 25)
+    h.turn("torso", "Y", -18, keep=True)
+    moves.arm(h, "L", (0.7, -0.3, 0.2), (0.8, -0.4, 0.4), (0.85, -0.4, 0.5))
+    moves.arm(h, "R", (0.4, -0.5, -0.6), (0.3, -0.7, -0.3), (0.2, -0.8, -0.2))
+
+
+def build(k):
+    k.POSES["whip_streak"] = whip_streak
+    k.render_setup(samples=20, style="photoreal", exposure=0.0)
+    k.world_sky(zenith=(0.24, 0.29, 0.36), horizon=(0.56, 0.60, 0.64), ground=(0.20, 0.20, 0.22), strength=0.9)
+    k.sun(azimuth=140, elevation=36, color=(0.88, 0.92, 0.98), strength=2.6, angle=5.0)
+    k.ground(c1=(0.20, 0.18, 0.16), c2=(0.30, 0.27, 0.24), scale=0.5)
+
+    # Cracking sandstone & pale marble pillars tilting mid-fracture
+    marble_m = k.mat_noise("cracked_marble", (0.46, 0.43, 0.39), (0.64, 0.60, 0.54), scale=3.5, rough=0.52, bump=0.55)
+    sand_m = k.mat_noise("cracked_sand", (0.32, 0.26, 0.20), (0.46, 0.38, 0.30), scale=3.0, rough=0.78, bump=0.65)
+    p1_lo = k.pillar((-2.4, 3.8, 0.0), h=4.2, r=0.55, m=marble_m, bands=3, name="shatter_p1_lo")
+    p1_hi = k.pillar((-2.6, 4.1, 4.9), h=5.5, r=0.55, m=marble_m, bands=4, name="shatter_p1_hi")
+    p1_hi.rotation_euler = (0.18, -0.22, 0.15)
+    p2 = k.pillar((2.6, 5.2, 0.0), h=10.5, r=0.58, m=sand_m, bands=6, name="colonnade_p2")
+    p3 = k.pillar((-3.8, 9.5, 0.0), h=11.0, r=0.58, m=sand_m, bands=6, name="colonnade_p3")
+    p4 = k.pillar((3.8, 10.5, 0.0), h=11.0, r=0.58, m=sand_m, bands=6, name="colonnade_p4")
+    lintel = k.box("broken_lintel", (8.5, 1.4, 1.1), (0.2, 5.5, 11.4), sand_m, rot=(4, -10, 6))
+    for o in (p1_lo, p1_hi, p2, p3, p4, lintel):
+        k.tag(o, "pillars")
+
+    # Spraying splintered stone chips & angular marble shards
+    rnd = random.Random(54)
+    shards = []
+    for i in range(65):
+        px = -1.8 + rnd.uniform(-2.2, 3.4)
+        py = 3.2 + rnd.uniform(-2.2, 3.2)
+        pz = 4.6 + rnd.uniform(-2.4, 3.8)
+        m = marble_m if i % 2 == 0 else sand_m
+        s = k.box(f"shard{i}", (rnd.uniform(0.08, 0.38), rnd.uniform(0.06, 0.25), rnd.uniform(0.12, 0.52)),
+                  (px, py, pz), m, rot=(rnd.uniform(0, 180), rnd.uniform(0, 180), rnd.uniform(0, 180)))
+        shards.append(s)
+    k.tag(k.join(shards, "stone_shards"), "shards")
+
+    # Warrior streaking past the cracking pillar
+    k.hero("arjuna", (0.5, 3.2, 3.5), face=-24, pose_name="whip_streak", tag_name="warrior")
+
+    # Fracture dust wisps
+    dust_m = k.glow_falloff("fracture_dust_m", (0.68, 0.66, 0.62), 0.85, 1.8)
+    for i, (dx, dy, dz, sx) in enumerate(((-1.6, 3.6, 4.6, 3.0), (0.8, 4.8, 5.8, 3.5))):
+        d = k.sphere(f"frac_dust{i}", 1.0, (dx, dy, dz), dust_m, seg=14, scale=(sx, 1.5, 2.0))
+        d.visible_shadow = False
+        k.tag(d, "dust")
+
+    k.light("AREA", (-3.5, -2.5, 6.0), color=(0.82, 0.88, 0.96), energy=900, size=4.0, target=(-0.5, 4.0, 5.2))
+    k.camera((1.2, -3.5, 1.5), (-0.4, 3.8, 7.2), lens=22, roll=-24)
+    k.post(mist=(10, 50, (0.58, 0.62, 0.66), 0.42), bloom=0.35, vignette=0.35, contrast=10)

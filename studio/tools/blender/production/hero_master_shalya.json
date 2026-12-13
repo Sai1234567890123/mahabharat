@@ -1,0 +1,7 @@
+{
+ "_about": "hero_master.py overrides for Shalya: there is no Shalya TRELLIS mesh, but his body was built on Krishna's body mesh, so Krishna's TRELLIS mesh is offered for the normal detail (the bake still skips it if the median surface distance is above 1 mm). The wrist settings are Krishna's (same arms).",
+ "high": ["studio/cast/krishna/model/trellis_out/krishna_web_front_1536.glb"],
+ "wrist_keep_mm": -3,
+ "cut_stray_skin": true,
+ "wrist_blend": true
+}

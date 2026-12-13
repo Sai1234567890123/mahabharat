@@ -1,71 +1,59 @@
-"""REF-0096 Kapidhwaja chariot charge (reel rebuild, original Mahabharata scene): side-tracking profile of Krishna and
-Arjuna's golden chariot charging across Kurukshetra, four white horses at the gallop in front, Krishna (primitive,
-blue skin, yellow cloth) driving, Arjuna (rig) at full draw of Gandiva behind him, ape banner on the pole; warm fiery
-under-glow beneath the wheels, stylised dust/cloud billows, horizontal manga speed lines, slate-grey storm sky;
-cel-shaded (anime posterize + ink)."""
-import math
+"""REF-0096 Kapidhwaja chariot charging over storm clouds (reel 9:16, cel-shaded graphic novel): side-tracking low
+profile of Arjuna's ornate golden chariot riding a slate-grey cloud deck, white horses straining ahead, cyan-blue
+Krishna at the reins (primitive figure, one rig per scene), Arjuna drawing Gandiva on the deck, fiery under-glow
+beneath the wheels and a blazing solar-arrow meteor in the storm sky."""
 import pathlib
 import sys
+
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
-TITLE = "Kapidhwaja Charge: Horses, Krishna, Gandiva"
-TARGET_CELL = None
+
+TITLE = "Golden chariot charging the storm clouds"
+TARGET_CELL = (5, 1)
 CHECKLIST = [
-    dict(item="Four white horses galloping ahead of the chariot", src="start_beats / mahabharata_application", tags=["horses"], min=0.04),
-    dict(item="Ornate golden chariot with wheels", src="blender_tasks / art_style", tags=["chariot"], min=0.08),
-    dict(item="Krishna as charioteer (blue skin, at the reins)", src="mahabharata_application / palette", tags=["krishna"], min=0.004),
-    dict(item="Arjuna drawing Gandiva", src="mahabharata_application", tags=["arjuna"], min=0.01),
-    dict(item="Fiery under-glow and cloud billows beneath the wheels", src="lighting / vfx_elements", tags=["underglow"], min=0.01),
-    dict(item="Radial / horizontal manga speed lines", src="vfx_elements / art_style", tags=["speed"], min=0.003),
-    dict(item="Side-tracking profile at chariot-deck height", src="camera_angle", cam=dict(z_max=3.0, lens_max=35, pitch_max=0)),
-    dict(item="Slate-grey storm sky, burnished gold, cyan-blue skin, crimson cloth, fiery orange; cel look", src="palette / lighting / art_style", visual=True),
+    dict(item="Ornate golden chariot riding the clouds", src="start_beats / art_style", tags=["chariot"], min=0.12),
+    dict(item="Arjuna drawing Gandiva on the deck", src="mahabharata_application", tags=["arjuna"], min=0.04),
+    dict(item="Cyan-blue Krishna at the reins", src="mahabharata_application / palette", tags=["krishna"], min=0.008),
+    dict(item="White horses galloping ahead", src="start_beats", tags=["horses"], min=0.02),
+    dict(item="Slate-grey storm cloud deck", src="lighting / palette", tags=["clouds"], min=0.1),
+    dict(item="Side-tracking profile, slight low heroic angle", src="camera_angle", cam=dict(pitch_min=0, pitch_max=20)),
+    dict(item="Warm fiery under-glow under the wheels and a blazing meteor against slate clouds", src="lighting / vfx", visual=True),
+    dict(item="Cel look: bold ink, flat gold / cyan / crimson / slate palette", src="art_style / palette", visual=True),
 ]
-VISUAL = {7: "partial: burnished gold chariot, blue-skinned Krishna in crimson/yellow, fiery orange billows and cel ink read; storm clouds read as slate-grey boulder shapes, Arjuna mostly hidden behind the deck panels, lead horses cropped at frame right"}
-CAM = (1.7, -7.4, 2.4)
+VISUAL = {6: "partial: fiery orange under-glow and a blazing meteor read, but the warm point light floods the whole chariot orange and the slate clouds go cream",
+          7: "fail: posterize + ink give a gold/slate cel look, but Arjuna and Krishna are hidden behind the kit chariot's big front wheel and the horses are lost; reads as a golden carriage, not the archer"}
 
 
 def build(k):
-    import bpy
-    from mathutils import Vector
-    import _agent1, _agent2 as A2, _agent3
+    import _s1 as S
     k.render_setup(samples=20, style="anime", exposure=0.0)
-    k.world_sky(zenith=(0.3, 0.32, 0.36), horizon=(0.55, 0.55, 0.56), ground=(0.12, 0.1, 0.08), strength=1.0)
-    k.sun(azimuth=25, elevation=30, color=(1.0, 0.85, 0.65), strength=3.0)
-    k.ground(size=400, c1=(0.3, 0.22, 0.14), c2=(0.42, 0.32, 0.2), scale=0.4)
-    # slate storm cloud wall behind
-    cm = k.mat_noise("storm_m", (0.2, 0.21, 0.25), (0.36, 0.37, 0.42), scale=0.1, rough=1.0, bump=0.2)
-    k.tag(A2.cloud_bank((0, 45, 14), (40, 6, 12), n=26, r=(6, 12), m=cm, seed=3, name="storm", disp=2.5), "sky")
-    # chariot + team rolling toward +X
-    ch = k.kit("krk_arjuna_chariot", (0, 0, 0), 90, 1.0)
+    k.world_sky(zenith=(0.16, 0.18, 0.21), horizon=(0.3, 0.32, 0.35), ground=(0.15, 0.15, 0.17), strength=1.3)
+    k.sun(-40, 40, (1.0, 0.95, 0.85), 3.0)
+    gold = k.mat("chariot_gold", (1.0, 0.62, 0.12), rough=0.35, metal=0.8)
+    ch = k.kit("krk_arjuna_chariot", (0, 0.8, 0.6), 60, 1.0, m=gold)
     k.tag(ch, "chariot")
-    team = k.kit("krk_horse_team", (0, 0, 0), 90, 1.0)
+    hm = k.mat("horse_white", (0.92, 0.9, 0.85), rough=0.6)
+    team = k.kit("krk_horse_team", (0, 0.8, 0.6), 60, 1.0, m=hm)
     k.tag(team, "horses")
-    ban = k.kit("krk_ape_banner", (-1.3, 0.3, 0.9), 90, 0.55)
-    k.tag(ban, "chariot")
-    # Krishna driving (primitive: no second rig allowed)
-    skin = k.mat("krishna_skin", (0.08, 0.32, 0.75), 0.5)
-    cloth = k.mat("pitambara", (0.95, 0.7, 0.1), 0.6)
-    crown = k.mat("crown_gold", (1.0, 0.7, 0.2), 0.3, metal=1.0)
-    kr = _agent3.charioteer(k, (0.35, 0.0, 1.07), skin, cloth, armor=k.mat("kr_sash", (0.7, 0.06, 0.05), 0.6), crown=crown, s=1.0)
+    ar = k.hero("arjuna", (-0.87, 1.3, 1.67), 75, "bow_full_draw")
+    cyan = k.mat("krishna_cyan", (0.15, 0.55, 0.9), rough=0.5)
+    kr = S.figure((0.17, 0.7, 1.74), 60, 1.4, skin=cyan, cloth=k.mat("crimson_cloth", (0.6, 0.03, 0.03), rough=0.7), name="krishna_fig")
     k.tag(kr, "krishna")
-    # Arjuna at full draw on the rear of the deck, firing ahead (+X)
-    h = k.hero("arjuna", (-0.7, -0.55, 1.07), face=0, pose_name="bow_full_draw", scale=1.15, tag_name="arjuna")
-    _agent3.no_hero_subsurf()
-    grip, sp = _agent1.drawn_bow(k, h, tag_name="arjuna")
-    tip = grip + (grip - sp).normalized() * 0.4
-    k.tag(k.arrow(tuple(sp), tuple(tip), r=0.01, m=k.mat("shaft", (0.4, 0.28, 0.14)), head_m=k.emission("tip_m", (1, 0.7, 0.2), 20)), "arjuna")
-    # fiery under-glow + dust/cloud billows under the wheels
-    gm = k.mat_noise("billow_m", (0.7, 0.36, 0.16), (0.9, 0.55, 0.3), scale=0.3, rough=1.0, bump=0.2)
-    k.tag(A2.cloud_bank((0.0, 0.6, 0.2), (3.2, 1.0, 0.25), n=12, r=(0.45, 0.9), m=gm, seed=7, name="billows", disp=0.15), "underglow")
-    k.tag(A2.cloud_bank((-2.0, -1.5, 0.3), (2.5, 1.2, 0.5), n=10, r=(0.7, 1.4), m=gm, seed=8, name="billows_b", disp=0.2), "underglow")
-    # cloud-sea carpet the team gallops over (fills the lower frame)
-    sea = k.mat_noise("sea_m", (0.32, 0.2, 0.14), (0.55, 0.36, 0.22), scale=0.2, rough=1.0, bump=0.2)
-    k.tag(A2.cloud_bank((2.0, -3.4, -0.5), (7.0, 2.0, 0.3), n=26, r=(0.8, 1.6), m=sea, seed=11, name="cloud_sea", disp=0.25), "sky")
-    for x in (-0.6, 0.6):
-        k.tag(k.sphere(f"underglow{x}", 0.9, (x, -1.2, 0.35), k.glow_falloff(f"ug_m{x}", (1.0, 0.45, 0.08), 1.5, 2), seg=24, scale=(1.6, 0.6, 0.5)), "underglow")
-    k.light("POINT", (0, -1.6, 0.25), color=(1.0, 0.45, 0.1), energy=600, size=0.5)
-    # horizontal speed lines
-    k.tag(A2.speed_lines((-1, -3.0, 0.6), n=14, spread=(5, 0.3), length=(2, 5), dirn=(-1, 0, 0), color=(1.0, 0.95, 0.85), strength=2.0, seed=2), "speed")
-    k.tag(A2.speed_lines((0, 3, 6.5), n=16, spread=(6, 0.5), length=(4, 9), dirn=(-1, 0, 0), color=(0.8, 0.85, 0.95), strength=1.5, seed=4, name="speed_b"), "speed")
-    k.light("AREA", (4, -6, 4), color=(0.9, 0.9, 1.0), energy=1500, size=4, target=(0.5, 0, 1.8))
-    k.camera(CAM, (1.7, 0, 1.6), lens=24)
-    k.post(bloom=0.5, posterize=10, ink=0.9, saturation=1.2, contrast=12, vignette=0.3)
+    cl = S.flat_clouds((0, 8, -2.0), (30, 14, 0.6), n=40, r=(2.5, 5), c1=(0.12, 0.13, 0.15), c2=(0.28, 0.3, 0.33), seed=2, emit=0.4)
+    fg = S.flat_clouds((0, -3, -2.2), (8, 1.2, 0.3), n=10, r=(1.5, 3), c1=(0.15, 0.16, 0.18), c2=(0.32, 0.34, 0.37), seed=4,
+                       name="cloud_fg", emit=0.5)
+    sky = S.flat_clouds((0, 60, 18), (60, 10, 10), n=24, r=(8, 14), c1=(0.1, 0.11, 0.13), c2=(0.22, 0.24, 0.27), seed=6,
+                        name="cloud_sky", emit=0.3)
+    S.tag_all([cl, fg], "clouds")
+    # fiery under-glow beneath the wheels
+    for x in (-1.2, 0.3):
+        g = k.sphere(f"wheel_fire{x}", 0.9, (x, 0.3, 0.3), k.glow_falloff(f"wf{x}", (1.0, 0.45, 0.05), 14, 1.5), seg=24,
+                     scale=(1.4, 1, 0.7))
+        g.visible_shadow = False
+    k.light("POINT", (-0.4, -0.5, 0.4), (1.0, 0.5, 0.1), 900, 1.0)
+    # blazing meteor arrow up-right
+    k.sphere("meteor", 0.7, (5, 14, 13), k.emission("meteor_m", (1.0, 0.75, 0.2), 25), seg=24)
+    k.sphere("meteor_glow", 2.0, (5, 14, 13), k.glow_falloff("meteor_g", (1.0, 0.45, 0.05), 10, 1.5), seg=24)
+    S.streaks((3.5, 14, 11.5), (0.4, 0.3, 0.4), n=12, dirn=(-0.7, 0, -0.7), length=(1.5, 3.0), width=(0.08, 0.2),
+              color=(1, 0.5, 0.1), strength=10, name="meteor_trail")
+    k.camera((-1.2, -4.6, 1.1), (-0.3, 1.3, 2.7), lens=26)
+    k.post(posterize=12, ink=0.9, bloom=0.4, bloom_threshold=0.9, saturation=1.2, contrast=8)

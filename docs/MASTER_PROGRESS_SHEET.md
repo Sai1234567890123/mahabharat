@@ -34,7 +34,7 @@ Where the whole production stands. The % column is the done share of each measur
 | CC-BY credits | 731 pick-list items listed; pick lists and CREDITS.md agree; Mobile Trees Pack 44 (CC-BY 4.0, installed in the forest level) is not credited yet. | check (731 of 732) | CREDITS.md, credits CSVs, world/forest/fab_asset_licences.md |
 | Gates on sai | 4 open of 5. | 20% | docs/NEXT_TASKS.md |
 | Open PRs | 1 open of 38. | - | tools/studio_hub/data/prs_progress_snapshot.json |
-| QA | 10156 pass, 627 fail, 3037 warn, 80 skip in 7 suites | - | tools/studio_hub/qa_results.json |
+| QA | 10156 pass, 627 fail, 3037 warn, 82 skip in 7 suites | - | tools/studio_hub/qa_results.json |
 
 Source dates: docs/STATUS.md 5 December 2026; docs/NEXT_TASKS.md 9 December 2026; INVENTORY.md 4 Dec 2026; PR snapshot 2026-12-11T05:56:33Z. Reported numbers: Megascans per sai's 11:10 IST status on 11 Dec 2026 (not yet in a repo file); wave 1 per the lead's 11 Dec 2026 brief for today's streams (not in PR #37's description or any repo file; the score JSONs are kept outside git).
 
@@ -495,14 +495,14 @@ Counts per suite from `tools/studio_hub/qa_results.json` (re-run `python3 tools/
 
 | Suite | Pass | Fail | Warn | Skip | Total |
 |---|---|---|---|---|---|
-| a_shots | 7313 | 54 | 2047 | 2 | 9416 |
-| b_passports | 830 | 1 | 255 | 17 | 1103 |
+| a_shots | 7313 | 54 | 2047 | 3 | 9417 |
+| b_passports | 830 | 1 | 255 | 18 | 1104 |
 | c_credits | 757 | 1 | 2 | 0 | 760 |
 | d_assets | 234 | 5 | 9 | 6 | 254 |
 | e_library | 65 | 21 | 20 | 3 | 109 |
 | f_prompts | 163 | 32 | 449 | 52 | 696 |
 | g_concept_rebuild | 794 | 513 | 255 | 0 | 1562 |
-| all | 10156 | 627 | 3037 | 80 | 13900 |
+| all | 10156 | 627 | 3037 | 82 | 13902 |
 
 ## Contradictions between repo files
 

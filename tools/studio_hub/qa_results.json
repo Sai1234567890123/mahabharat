@@ -1,6 +1,15 @@
 [
  {
   "suite": "a_shots",
+  "id": "a_shots/archive/project-files-2026-12-13/preproduction/data/_file/legacy",
+  "target": "archive/project-files-2026-12-13/preproduction/data/shots.json",
+  "name": "legacy shot list",
+  "status": "skip",
+  "detail": "legacy format under archive/ (pre-Decision-A schema); not validated",
+  "patch": ""
+ },
+ {
+  "suite": "a_shots",
   "id": "a_shots/archive/studio-cut-b/episodes/ep01/_file/legacy",
   "target": "archive/studio-cut-b/episodes/ep01/shots.json",
   "name": "legacy shot list",
@@ -84741,6 +84750,15 @@
   "name": "shot ids are unique",
   "status": "pass",
   "detail": "76 shots",
+  "patch": ""
+ },
+ {
+  "suite": "b_passports",
+  "id": "b_passports/archive/project-files-2026-12-13/arjuna-karna/_file/legacy",
+  "target": "archive/project-files-2026-12-13/arjuna-karna/frame_prompts.md",
+  "name": "legacy frame prompts",
+  "status": "skip",
+  "detail": "legacy folder; not validated",
   "patch": ""
  },
  {

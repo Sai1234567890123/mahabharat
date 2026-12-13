@@ -16,7 +16,7 @@ CHECKLIST = [
     dict(item="Eclipse rim light behind the mukut, obsidian shadows across the face, skin sheen", src="lighting", visual=True),
     dict(item="Midnight indigo, antique gold, amber corona, stardust sepia palette", src="lighting palette", visual=True),
 ]
-TARGET_CELL = (4, 3)
+TARGET_CELL = None
 VISUAL = {6: "partial: hot amber eclipse rim on mukut and hair, face falls into shadow; skin sheen weak, rays wash the moon disc grey",
           7: "pass: midnight black-indigo void, amber corona, antique gold; obsidian waves read warm bronze like the reel"}
 

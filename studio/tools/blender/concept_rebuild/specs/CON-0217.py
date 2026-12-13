@@ -15,7 +15,7 @@ CHECKLIST = [
     dict(item="Production color-coded lighting (pastel cyan spikes vs coral-pink & orange FX)", src="lighting_plan", visual=True),
     dict(item="Crisp 2D anime layout (LO) aesthetic with red/blue separation lines", src="style / palette", visual=True),
 ]
-VISUAL = {5: "pending: ready for L4 render", 6: "pending: ready for L4 render"}
+VISUAL = {5: "partial: grey layout stage with blue spikes and two FX arcs around an orange-costumed warrior; spikes read navy rather than pastel cyan and the arcs clip to pale pink-white instead of coral/tangerine", 6: "partial: cel-shaded with dark ink outlines on a clean grey grid; no red/blue separation lines are drawn and the warrior stands in a sword-draw pose rather than a lunge"}
 
 
 def build(k):
@@ -26,12 +26,12 @@ def build(k):
     k.world_sky(zenith=(0.64, 0.68, 0.72), horizon=(0.74, 0.76, 0.78), ground=(0.40, 0.42, 0.44), strength=0.85)
 
     # Clean grey production layout grid floor & backdrop
-    grid_m = _agent3.checker_mat("lo_grid", (0.54, 0.56, 0.58), (0.62, 0.64, 0.66), scale=8.0, rough=0.9, spec=0.1)
+    grid_m = _agent3.checker_mat("lo_grid", (0.54, 0.56, 0.58), (0.62, 0.64, 0.66), scale=8.0, rough=0.9)
     k.tag(k.plane("lo_floor", 40, 40, (0, 8, 0), grid_m), "grid")
     k.tag(k.plane("lo_wall", 36, 18, (0, 12, 6), grid_m, rot=(90, 0, 0)), "grid")
 
     # Lunging warrior framed at center
-    war = k.hero("karna", (0.0, 2.2, 0.0), face=-24, pose_name="sword_draw", tag_name="warrior")
+    war = k.hero("karna", (0.0, 0.4, 0.0), face=-24, pose_name="sword_draw", tag_name="warrior")
     war.key_all(bpy.context.scene.frame_current)
     bpy.context.view_layer.update()
     _agent3.no_hero_subsurf()
@@ -60,16 +60,16 @@ def build(k):
         k.tag(a, "arrows")
 
     # Coral-pink & tangerine cel-FX timing impact smears
-    fx1 = k.smear((-0.3, 1.6, 1.45), 1.05, 115, 245, width=0.22, color=(1.0, 0.36, 0.48), strength=7.0,
+    fx1 = k.smear((-0.3, 0.0, 1.45), 1.05, 115, 245, width=0.22, color=(1.0, 0.36, 0.48), strength=7.0,
                   plane_rot=(80, 12, -10), name="fx_coral")
-    fx2 = k.smear((0.35, 1.8, 1.55), 0.95, -55, 75, width=0.18, color=(1.0, 0.56, 0.18), strength=7.5,
+    fx2 = k.smear((0.35, 0.2, 1.55), 0.95, -55, 75, width=0.18, color=(1.0, 0.56, 0.18), strength=7.5,
                   plane_rot=(82, -14, 12), name="fx_tang")
     for o in (fx1, fx2):
         o.visible_shadow = False
         k.tag(o, "fx")
 
     k.sun(azimuth=-30, elevation=48, color=(1.0, 0.98, 0.95), strength=3.0, angle=6.0)
-    k.light("AREA", (0.0, -3.5, 3.0), color=(0.88, 0.94, 1.0), energy=360, size=4.0, target=(0.0, 2.2, 1.3))
+    k.light("AREA", (0.0, -3.5, 3.0), color=(0.88, 0.94, 1.0), energy=360, size=4.0, target=(0.0, 0.4, 1.3))
 
-    k.camera((0.3, -3.2, 0.85), (0.0, 2.2, 1.35), lens=24, roll=-8)
+    k.camera((0.3, -3.0, 0.85), (0.0, 0.4, 1.25), lens=28, roll=-8)
     k.post(bloom=0.35, bloom_threshold=0.9, posterize=14, ink=1.0, ink_color=(0.08, 0.10, 0.18), contrast=6, vignette=0.15)

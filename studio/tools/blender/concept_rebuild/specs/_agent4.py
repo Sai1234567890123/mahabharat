@@ -1151,3 +1151,26 @@ def line_bar(k, p0, p1, w, m, name="line"):
     o.location = (p0 + p1) / 2
     o.visible_shadow = False
     return o
+
+
+def ring_halo(k, center, face_to, radii=((4.6, 0.09), (5.3, 0.05), (6.1, 0.12), (3.9, 0.04)), color=(1.0, 0.82, 0.42),
+              strength=2.4, rays=24, ray_r=6.3, ray_len=(3.6, 2.4), ray_w=0.07, name="halo"):
+    """thin emissive rings + ray spokes facing face_to (a face-on k.halo renders as a solid disc). Returns objects."""
+    from mathutils import Vector
+    hc = Vector(center)
+    q = (Vector(face_to) - hc).to_track_quat("Z", "Y")
+    hm = k.emission(name + "_m", color, strength)
+    out = []
+    for i, (R, w) in enumerate(radii):
+        t = k.torus(f"{name}_ring{i}", R, w, (0, 0, 0), hm, seg=96, minor=6)
+        t.rotation_euler = q.to_euler()
+        t.location = hc
+        out.append(t)
+    for i in range(rays):
+        a = 2 * math.pi * i / rays
+        L = ray_len[i % 2]
+        d = q @ Vector((math.cos(a), math.sin(a), 0))
+        b = k.box(f"{name}_ray{i}", (ray_w, ray_w, L), tuple(hc + d * (ray_r + L / 2)), hm)
+        b.rotation_euler = d.to_track_quat("Z", "Y").to_euler()
+        out.append(b)
+    return out

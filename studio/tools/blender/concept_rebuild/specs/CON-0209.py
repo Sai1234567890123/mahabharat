@@ -14,7 +14,7 @@ CHECKLIST = [
     dict(item="Cool slate-green daylight shafts slicing haze to catch tarnished bronze & patina", src="lighting", visual=True),
     dict(item="Tactile oxidized copper/verdigris and weathered stone lookdev (queen from primitives; no female rig)", src="style / palette", visual=True),
 ]
-VISUAL = {5: "pending: ready for L4 render", 6: "pending: ready for L4 render"}
+VISUAL = {5: "partial: cool slate-green shafts slice diagonally through dark haze with dust motes and catch the queen's bronze; the shafts still read as flat pale planks rather than volumetric light", 6: "partial: verdigris-bronze queen and dark green-stone hall give the oxidized tone, but the limestone walls fall almost black and the king is the stock Karna rig in red and gold, not oxidized; the queen is a primitive cone figure (no female rig)"}
 
 
 def _queen_figure(k, loc, robe_m, bronze_m, skin_m):
@@ -58,13 +58,13 @@ def build(k):
     k.tag(_queen_figure(k, (0.95, 2.5, 0.0), verdigris, k.mat("ant_gold", (0.52, 0.40, 0.16), 0.35, metal=0.85), skin_m), "queen")
 
     # Cool slate-green daylight shafts & dust motes
-    for r in k.light_rays((-5.5, 7.0, 8.2), (2.2, 2.0, 0.0), n=9, length=14, spread=8, width=(0.35, 1.0),
-                          color=(0.45, 0.78, 0.65), strength=1.5, seed=6, name="sanctuary_rays"):
+    for r in k.light_rays((-5.5, 7.0, 8.2), (2.2, 2.0, 0.0), n=9, length=14, spread=8, width=(0.12, 0.4),
+                          color=(0.45, 0.78, 0.65), strength=0.6, seed=6, name="sanctuary_rays"):
         k.tag(r, "shafts")
     k.tag(k.motes((0.0, 2.5, 1.8), (3.5, 3.0, 1.5), n=140, r=(0.006, 0.015), color=(0.55, 0.85, 0.72), strength=7.0, seed=4), "shafts")
 
     k.light("SPOT", (-5.0, 5.5, 6.5), color=(0.52, 0.88, 0.72), energy=2600, size=0.8, target=(0.0, 2.5, 1.3), spot=45)
     k.light("AREA", (2.5, -2.5, 2.5), color=(0.78, 0.68, 0.48), energy=220, size=3.0, target=(0.0, 2.5, 1.4))
 
-    k.camera((0.0, -4.5, 1.35), (0.0, 2.5, 1.55), lens=32)
+    k.camera((0.0, -1.8, 1.35), (0.0, 2.5, 1.15), lens=32)
     k.post(mist=(6, 36, (0.12, 0.20, 0.18), 0.5), bloom=0.45, bloom_threshold=0.85, contrast=10, vignette=0.35)

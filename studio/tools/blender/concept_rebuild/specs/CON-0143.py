@@ -13,11 +13,12 @@ CHECKLIST = [
     dict(item="Cracked stone arena platform with glowing molten magma floor fissures", src="original_shot_description / lighting_plan", tags=["arena"], min=0.22),
     dict(item="Electric-blue lightning warrior streaking across the crater", src="original_shot_description / style", tags=["warrior"], min=0.015),
     dict(item="Supersonic shockwave rings, vertical lightning pillars, and cyan/violet energy trails", src="lighting_plan / vfx_elements", tags=["lightning_fx"], min=0.04),
+    dict(item="Flung stone debris chunks around the impact point", src="atmosphere / vfx_elements", tags=["debris"], min=0.004),
     dict(item="Dutch-tilted extreme high-angle bird's-eye tracking framing", src="camera_plan / original_shot_description", cam=dict(lens_max=34, z_min=8.0, pitch_max=-35.0)),
     dict(item="Moody charcoal stone overpowered by neon cyan/violet plasma and molten orange fissures", src="style lighting / palette", visual=True),
 ]
 VISUAL = {
-    4: "pending: ready for L4 render",
+    5: "partial: neon cyan rings, violet streak and molten-orange fissures dominate as asked; the stone reads teal-blue under posterize rather than charcoal, and the arena is more a glowing disc than a cracked ruin",
 }
 
 
@@ -33,7 +34,7 @@ def build(k):
 
     # Cracked circular stone arena platform with glowing magma fissures & displaced slabs
     stone = k.mat_noise("arena_slate", (0.1, 0.11, 0.14), (0.2, 0.21, 0.24), scale=0.6, rough=0.82, bump=0.6)
-    magma = k.emission("magma_fissure", (1.0, 0.42, 0.06), 14.0)
+    magma = k.emission("magma_fissure", (1.0, 0.42, 0.06), 2.6)
     AR = [
         k.cyl("arena_plat", 9.5, 0.6, (0.0, 0.0, 0.0), stone, seg=48),
         k.torus("arena_rim", 9.6, 0.35, (0.0, 0.0, 0.45), stone, seg=48, minor=8),
@@ -44,27 +45,40 @@ def build(k):
         k.tag(o, "arena")
 
     # Electric-blue lightning warrior streaking diagonally across the crater
-    w_m = k.mat("cyan_armor", (0.06, 0.12, 0.24), rough=0.25, metal=0.85, emit=(0.15, 0.85, 1.0), emit_strength=1.4)
+    w_m = k.mat("cyan_armor", (0.06, 0.12, 0.24), rough=0.25, metal=0.85, emit=(0.15, 0.85, 1.0), emit_strength=0.9)
     h = k.hero("arjuna", (1.8, 1.4, 1.8), face=-125, pose_name="slash_up", scale=1.1, silhouette=w_m, tag_name="warrior")
-    sw, _, _ = A.hold_sword(h, "R", length=1.3, m=k.emission("ice_blade", (0.55, 0.98, 1.0), 18.0), name="plasma_blade")
+    sw, _, _ = A.hold_sword(h, "R", length=1.3, m=k.emission("ice_blade", (0.55, 0.98, 1.0), 2.8), name="plasma_blade")
     k.tag(sw, "warrior")
 
     # Supersonic shockwave rings, lightning pillars & streak trails
-    cyan_em = k.emission("plasma_cyan", (0.14, 0.88, 1.0), 18.0)
-    violet_em = k.emission("plasma_violet", (0.72, 0.22, 1.0), 14.0)
+    cyan_em = k.emission("plasma_cyan", (0.14, 0.88, 1.0), 2.6)
+    violet_em = k.emission("plasma_violet", (0.72, 0.22, 1.0), 2.4)
     FX = [
         k.ribbon("streak_trail", [(-4.5, -2.5, 0.9), (-1.2, -0.4, 1.4), (1.8, 1.4, 1.9)], [0.05, 0.35, 0.12], cyan_em, up=(0, 0, 1)),
         k.ribbon("streak_v", [(-4.2, -2.2, 0.95), (-1.0, -0.2, 1.45), (1.7, 1.3, 1.95)], [0.03, 0.2, 0.06], violet_em, up=(0, 0, 1)),
-        k.smear((1.8, 1.4, 1.8), 1.6, 20, 210, width=0.35, color=(0.35, 0.95, 1.0), strength=12, plane_rot=(20, 10, 0), name="dive_arc"),
-        k.cyl("bolt_pillar", 0.22, 12.0, (0.5, 0.5, 0.6), cyan_em, seg=12, r2=0.05),
+        k.smear((1.8, 1.4, 1.8), 2.3, 20, 210, width=0.35, color=(0.35, 0.95, 1.0), strength=2.6, plane_rot=(20, 10, 0), name="dive_arc"),
+        # pillars stand off to the sides so they never cross between camera and warrior
+        k.cyl("bolt_pillar", 0.16, 9.0, (-5.5, 4.0, 0.6), violet_em, seg=12, r2=0.04),
+        k.cyl("bolt_pillar2", 0.12, 8.0, (5.5, -1.5, 0.6), cyan_em, seg=12, r2=0.03),
     ]
-    FX += k.shock_rings((0.5, 0.5, 0.72), [2.2, 4.2, 6.5], color=(0.2, 0.88, 1.0), strength=16, thick=0.08, name="dive_shock")
+    # thin emissive rings instead of k.shock_rings (its soft under-torus reads as a milky band, wave 10 trap)
+    FX += [k.torus(f"dive_shock{i}", r, 0.07, (0.5, 0.5, 0.72), cyan_em, seg=64, minor=6) for i, r in enumerate((2.2, 4.2, 6.5))]
     for o in FX:
         o.visible_shadow = False
         k.tag(o, "lightning_fx")
 
+    import random
+    rnd = random.Random(1430)
+    DB = []
+    for i in range(10):
+        a = rnd.uniform(0, 6.283); rr = rnd.uniform(1.0, 3.8)
+        DB.append(k.box(f"debris{i}", (rnd.uniform(0.15, 0.35),) * 3, (0.5 + rr * math.cos(a), 0.5 + rr * math.sin(a), rnd.uniform(1.0, 3.0)),
+                        stone, rot=(rnd.uniform(0, 90), rnd.uniform(0, 90), rnd.uniform(0, 90))))
+    for o in DB:
+        k.tag(o, "debris")
+
     k.light("POINT", (1.6, 1.2, 2.2), color=(0.2, 0.88, 1.0), energy=650, size=0.5)
     k.light("POINT", (0.5, 0.5, 1.2), color=(1.0, 0.45, 0.08), energy=350, size=0.6)
 
-    k.camera((-4.2, -6.2, 11.5), (0.4, 0.6, 0.6), lens=26, roll=18)
-    k.post(mist=(18, 95, (0.14, 0.16, 0.24), 0.3), bloom=0.8, posterize=9, ink=0.8, contrast=12, saturation=1.15, vignette=0.22)
+    k.camera((-0.6, -2.6, 8.0), (1.4, 1.1, 1.3), lens=32, roll=18)
+    k.post(mist=(18, 95, (0.14, 0.16, 0.24), 0.3), bloom=0.4, posterize=9, ink=0.8, contrast=12, saturation=1.15, vignette=0.22)

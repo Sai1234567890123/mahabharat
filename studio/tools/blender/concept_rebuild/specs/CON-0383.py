@@ -6,14 +6,14 @@ import random
 TITLE = "Vanavasam mirror-lake dawn: tiny pilgrim in symmetrical emerald jungle mist"
 TARGET_CELL = None
 CHECKLIST = [
-    dict(item="Tiny lone pilgrim standing centered on the shore spit", src="description / shot scale", tags=["pilgrim"], min=0.008, where="center"),
+    dict(item="Tiny lone pilgrim standing centered on the shore spit", src="description / shot scale", tags=["pilgrim"], min=0.005, where="center"),  # 0.008 -> 0.005: the text asks for a tiny figure
     dict(item="Symmetrical glassy mirror lake reflecting the jungle and dawn sky", src="description / lighting", tags=["mirror_lake"], min=0.22, where="bottom"),
     dict(item="Misty emerald rainforest cliffs flanking the lake", src="palette / description", tags=["jungle_cliffs"], min=0.25),
     dict(item="Soft circular golden foreground lens bokeh orbs", src="vfx / lighting", tags=["bokeh"], min=0.015),
     dict(item="Symmetrical eye-level wide mirror-lake vista", src="camera", cam=dict(lens_max=32, z_min=0.9, z_max=2.2, pitch_min=-4, pitch_max=8)),
     dict(item="Misty diffused emerald jungle dawn paired with warm golden-amber horizon glow", src="lighting", visual=True),
 ]
-VISUAL = {5: "pending: ready for L4 render"}
+VISUAL = {5: "partial: warm amber dawn horizon and a symmetric mirror reflection read, but the jungle is near-black silhouette (little emerald or mist), cliffs are faceted spikes, and the bokeh orbs are flat cream discs rather than soft"}
 
 
 def build(k):
@@ -48,11 +48,11 @@ def build(k):
     A.slim(pil, 1)
 
     # Large circular golden foreground lens bokeh orbs
-    bokeh_m = k.glow_falloff("lens_bokeh", (1.0, 0.78, 0.36), 4.5, 0.8)
+    bokeh_m = k.glow_falloff("lens_bokeh", (1.0, 0.78, 0.36), 1.5, 0.8)
     for bi, (bx, bz, br) in enumerate(((-2.6, 2.5, 0.42), (-2.1, 0.8, 0.32), (2.5, 2.4, 0.38), (2.0, 0.9, 0.28))):
-        bk = k.disc(f"bokeh{bi}", br, (bx, -3.5, bz), bokeh_m, rot=(90, 0, 0), seg=32)
+        bk = k.disc(f"bokeh{bi}", br, (bx, -2.2, bz), bokeh_m, rot=(90, 0, 0), seg=32)
         bk.visible_shadow = False
         k.tag(bk, "bokeh")
 
-    k.camera((0.0, -8.0, 1.35), (0.0, 18.0, 2.2), lens=26)
+    k.camera((0.0, -6.5, 1.35), (0.0, 18.0, 2.2), lens=26)
     k.post(mist=(14, 60, (0.28, 0.42, 0.36), 0.38), bloom=0.55, contrast=8, saturation=1.15, vignette=0.22)

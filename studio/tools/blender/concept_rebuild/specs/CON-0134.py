@@ -19,7 +19,7 @@ CHECKLIST = [
     dict(item="Overcast diffused sky light with muted olive grass, slate fog, and warm ochre rock accents", src="style lighting / palette", visual=True),
 ]
 VISUAL = {
-    6: "pending: ready for L4 render",
+    6: "partial: soft overcast light, muted olive grass, slate cliffs and ochre monoliths read; the fog cards are faint and the far peaks are smooth grey blockout cones rather than heightmap ridges",
 }
 
 
@@ -29,7 +29,7 @@ def build(k):
 
     k.render_setup(samples=20, style="3d", exposure=0.0)
     k.world_sky(zenith=(0.36, 0.4, 0.44), horizon=(0.64, 0.68, 0.7), ground=(0.18, 0.2, 0.14), strength=1.05,
-                sun_dir=(0.2, 1.0, 0.3), sun_color=(0.9, 0.92, 0.94), sun_glow=1.4, glow_size=0.22)
+                sun_dir=(0.2, 1.0, 0.3), sun_color=(0.9, 0.92, 0.94), sun_glow=1.0, glow_size=0.01)
     k.sun(azimuth=150, elevation=32, color=(0.92, 0.94, 0.96), strength=3.4, angle=10.0)
 
     # Muted olive-green grass & earth ground
@@ -53,8 +53,9 @@ def build(k):
     rnd = random.Random(134)
     RK = []
     for i, (rx, ry, sx, sy, sz) in enumerate([
-        (-7.5, 6.0, 3.2, 2.8, 4.5), (8.2, 9.0, 3.8, 3.0, 5.2), (-12.0, 18.0, 4.5, 3.6, 6.4),
-        (11.5, 22.0, 4.8, 3.8, 6.8), (1.8, 16.0, 2.8, 2.4, 3.8), (-4.0, 26.0, 5.0, 4.0, 7.5),
+        (-9.5, 4.0, 5.0, 4.2, 7.0), (9.0, 7.0, 5.6, 4.6, 8.0), (-13.0, 17.0, 6.5, 5.2, 9.5),
+        (13.5, 21.0, 7.0, 5.5, 10.0), (2.0, 20.0, 4.2, 3.6, 6.0), (-4.0, 28.0, 7.0, 5.6, 11.0),
+        (-3.5, -3.0, 3.6, 3.0, 5.0),
     ]):
         o = k.box(f"monolith{i}", (sx, sy, sz), (rx, ry, sz * 0.42), ochre_m if i % 2 else slate_m,
                   rot=(rnd.uniform(-8, 8), rnd.uniform(-8, 8), rnd.uniform(0, 60)))
@@ -75,8 +76,9 @@ def build(k):
 
     # Ground-hugging slate-grey fog cards
     FG = [
-        A.haze_card("fog_low1", (0.0, 14.0, 2.2), (38.0, 6.0), color=(0.56, 0.6, 0.64), alpha=0.22, rot=(86, 0, 0), strength=0.85),
-        A.haze_card("fog_low2", (0.0, 28.0, 4.2), (56.0, 10.0), color=(0.6, 0.64, 0.68), alpha=0.26, rot=(86, 0, 0), strength=0.9),
+        # near-flat cards lying just above the valley floor (vertical cards cut the far peaks off at a hard line)
+        A.haze_card("fog_low1", (0.0, 22.0, 1.4), (70.0, 22.0), color=(0.56, 0.6, 0.64), alpha=0.2, rot=(6, 0, 0), strength=0.85),
+        A.haze_card("fog_low2", (0.0, 44.0, 3.0), (110.0, 26.0), color=(0.6, 0.64, 0.68), alpha=0.28, rot=(10, 0, 0), strength=0.9),
     ]
     for o in FG:
         k.tag(o, "fog")

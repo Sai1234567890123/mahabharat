@@ -13,7 +13,8 @@ CHECKLIST = [
     dict(item="Blinding icy-blue/white backlight grazing golden ornaments against obsidian", src="lighting_plan", visual=True),
     dict(item="Transcendent Indian 3D theatrical climax bloom and celestial awe", src="style / palette", visual=True),
 ]
-VISUAL = {4: "pending: ready for L4 render", 5: "pending: ready for L4 render"}
+VISUAL = {4: "partial: icy white-cyan rings and spokes blaze behind the figure against obsidian black and catch his gold armour, but it is a cool rim and halo, not a blinding volumetric blow-out, and his skin stays warm instead of pale celestial blue",
+          5: "partial: a heroic low-angle crowned bust inside concentric light rings with gold dust motes gives the climax beat; there are no real volumetric god-rays and the bloom is moderate"}
 
 
 def build(k):
@@ -39,21 +40,24 @@ def build(k):
     _agent3.no_hero_subsurf()
 
     # Blinding icy-blue/white halo, golden divine chakra ring, and radiating god-rays
-    cam_pos = (0.0, -1.65, 1.25)
-    icy_halo = k.halo((0.0, 2.2, 1.68), 1.35, (0.72, 0.94, 1.0), strength=18.0, face_to=cam_pos, rings=2, rays=16, name="icy_halo")
-    gold_chakra = k.torus("divine_chakra", 0.78, 0.025, (0.0, 1.65, 1.68), k.emission("chakra_gold", (1.0, 0.82, 0.35), 14.0),
+    cam_pos = (0.0, -1.4, 1.0)
+    import _agent4 as B
+    # thin rings + spokes: the face-on k.halo (strength 18) and camera-aimed light_rays blew the frame out to white
+    icy_halo = B.ring_halo(k, (0.0, 2.2, 1.68), cam_pos, radii=((0.46, 0.01), (0.56, 0.018), (0.68, 0.008), (0.8, 0.024)),
+                           color=(0.72, 0.94, 1.0), strength=3.0, rays=20, ray_r=0.88, ray_len=(0.5, 0.3), ray_w=0.014,
+                           name="icy_halo")
+    gold_chakra = k.torus("divine_chakra", 0.6, 0.025, (0.0, 1.65, 1.68), k.emission("chakra_gold", (1.0, 0.82, 0.35), 2.5),
                           rot=(90, 0, 0), seg=64, minor=8)
     gold_chakra.visible_shadow = False
-    k.tag(icy_halo, "radiance"); k.tag(gold_chakra, "radiance")
-    for r in k.light_rays((0.0, 2.6, 1.72), (0.0, -1.0, 1.2), n=12, length=4.5, spread=28, width=(0.12, 0.45),
-                          color=(0.75, 0.95, 1.0), strength=4.5, seed=36, name="divine_rays"):
-        k.tag(r, "radiance")
-    k.tag(k.motes((0.0, 1.4, 1.5), (1.4, 0.8, 0.8), n=110, r=(0.006, 0.016), color=(1.0, 0.86, 0.45), strength=12.0, seed=12), "radiance")
+    for o in icy_halo + [gold_chakra]:
+        o.visible_shadow = False
+        k.tag(o, "radiance")
+    k.tag(k.motes((0.0, 1.4, 1.5), (1.4, 0.8, 0.8), n=110, r=(0.006, 0.016), color=(1.0, 0.86, 0.45), strength=4.0, seed=12), "radiance")
 
     # Blinding icy-cyan backlight + warm golden specular rim on ornaments
-    k.light("AREA", (0.0, 3.2, 1.75), color=(0.72, 0.94, 1.0), energy=3800, size=2.2, target=(0.0, 1.2, 1.55))
+    k.light("AREA", (0.0, 3.2, 1.75), color=(0.72, 0.94, 1.0), energy=700, size=2.2, target=(0.0, 1.2, 1.55)).visible_camera = False
     k.light("SPOT", (-1.8, -0.5, 2.4), color=(1.0, 0.82, 0.42), energy=650, size=0.5, target=(0.0, 1.2, 1.58), spot=38)
     k.light("AREA", (1.5, -1.5, 1.6), color=(0.45, 0.72, 1.0), energy=180, size=2.0, target=(0.0, 1.2, 1.5))
 
-    k.camera(cam_pos, (0.0, 1.2, 1.58), lens=45)
+    k.camera(cam_pos, (0.0, 1.2, 1.5), lens=52)
     k.post(mist=(3, 18, (0.06, 0.14, 0.24), 0.45), bloom=0.85, bloom_threshold=0.76, contrast=12, vignette=0.38)

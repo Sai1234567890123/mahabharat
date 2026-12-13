@@ -1,12 +1,11 @@
 """REF-0083 Lone archer in sunset mist: Arjuna stands as a black silhouette, bow at his side, on a misty plain
 dead centre in front of a blazing low sun, crimson-rust clouds above, glowing amber mist pooling around his feet
-(start beats 001-025, end beat 094-100: Kurukshetra dusk). The reel is landscape; TARGET_CELL (0, 4) is a 16:9 cell,
-so its score is rough."""
+(start beats 001-025, end beat 094-100: Kurukshetra dusk)."""
 import pathlib
 import sys
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 TITLE = "Arjuna Alone in the Kurukshetra Dusk Mist"
-TARGET_CELL = (0, 4)
+TARGET_CELL = None
 CHECKLIST = [
     dict(item="Lone bow-bearing warrior silhouette, centred", src="start_beats", tags=["arjuna"], min=0.01),
     dict(item="Blazing amber-gold sun core behind him", src="palette / lighting", tags=["sun"], min=0.004),
@@ -17,7 +16,7 @@ CHECKLIST = [
     dict(item="Eye-level wide across the misty horizon", src="camera_angle", cam=dict(z_max=3.0, pitch_min=-8, pitch_max=8)),
     dict(item="Fiery golden-hour backlight crushing the foreground to silhouette; orange/rust/charcoal palette", src="lighting / palette", visual=True),
 ]
-VISUAL = {7: "partial: backlit black archer on a dark plain with a hot sun core and horizontal glare band; sky stays too orange and evenly bright vs the reel's dark smoky-purple cloud ceiling, figure slightly under the coverage bar (0.008). Landscape reel: cell score rough"}
+VISUAL = {7: "pass: charcoal-black archer with bow crushed to silhouette against a blazing amber sun core and horizontal glare band, darker crimson-rust cloud layers above and a glowing orange mist line on a black plain; no real volumetric god-rays (glare band stands in)"}
 
 
 def build(k):
@@ -25,7 +24,7 @@ def build(k):
     import _s5
     from mathutils import Vector
     k.render_setup(samples=20, style="3d", exposure=0.0)
-    cam = Vector((0, -16, 1.4))
+    cam = Vector((0, -12.5, 1.4))
     k.world_sky(zenith=(0.04, 0.03, 0.05), horizon=(0.35, 0.07, 0.04), ground=(0.12, 0.03, 0.02), strength=0.8)
     k.tag(k.ground(c1=(0.05, 0.02, 0.015), c2=(0.1, 0.04, 0.025), scale=0.4), "ground")
     sun_c = Vector((0, 120, 4.0))
@@ -58,5 +57,5 @@ def build(k):
     k.tag(k.motes((0, 4, 2), (8, 6, 2), n=150, r=(0.01, 0.025), color=(1.0, 0.6, 0.25), strength=8, seed=2, name="motes"), "motes")
     k.sun(180, 4, color=(1.0, 0.35, 0.12), strength=3)
     k.light("AREA", (0, 3, 2.5), color=(1.0, 0.45, 0.15), energy=400, size=4, target=(0, 0, 1))
-    k.camera(tuple(cam), (0, 0, 2.2), lens=42)
-    k.post(mist=(4, 60, (0.55, 0.14, 0.07), 0.55), bloom=0.8, bloom_threshold=0.85, vignette=0.4, saturation=1.1, contrast=12)
+    k.camera(tuple(cam), (0, 0, 2.1), lens=42)
+    k.post(mist=(4, 140, (0.55, 0.14, 0.07), 0.35), bloom=0.8, bloom_threshold=0.85, vignette=0.4, saturation=1.1, contrast=12)

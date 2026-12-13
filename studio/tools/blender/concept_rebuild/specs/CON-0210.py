@@ -15,7 +15,7 @@ CHECKLIST = [
     dict(item="Cool cobalt moonlight rim across clearing contrasted with warm gold armor highlights", src="lighting_plan", visual=True),
     dict(item="Stylized 2D/3D Indian mythological night-clearing look", src="style", visual=True),
 ]
-VISUAL = {5: "pending: ready for L4 render", 6: "pending: ready for L4 render"}
+VISUAL = {5: "pass: cobalt moonlight and a cool moon behind charcoal pines, ivory guru rim-lit cold, warm gold spot on Karna's armour", 6: "partial: clean night-clearing staging with painterly falling motes, but Parashurama is a crude primitive figure (no sage rig) next to the detailed Karna rig"}
 
 
 def _guru_ascetic(k, loc, robe_m, skin_m, wood_m):
@@ -30,7 +30,7 @@ def _guru_ascetic(k, loc, robe_m, skin_m, wood_m):
     ]
     g = k.join(parts, "guru")
     g.location = loc
-    g.rotation_euler = (0, 0, math.radians(-82))
+    g.rotation_euler = (0, 0, math.radians(82))   # local -Y front turned to face +X (toward Karna)
     return g
 
 
@@ -60,24 +60,25 @@ def build(k):
     ivory = k.mat("ascetic_ivory", (0.82, 0.80, 0.76), rough=0.72)
     skin = k.mat("ascetic_skin", (0.48, 0.34, 0.24), rough=0.6)
     wood = k.mat("staff_wood", (0.14, 0.09, 0.05), rough=0.65)
-    k.tag(_guru_ascetic(k, (-2.1, 2.0, 0.0), ivory, skin, wood), "guru")
+    k.tag(_guru_ascetic(k, (-1.7, 2.0, 0.0), ivory, skin, wood), "guru")
 
-    kar = k.hero("karna", (2.0, 2.0, 0.0), face=84, pose_name="stand", tag_name="karna")
+    # face=-84 turns him toward -X, facing the guru
+    kar = k.hero("karna", (1.7, 2.0, 0.0), face=-84, pose_name="stand", tag_name="karna")
     kar.turn("head", "X", 8)
     kar.key_all(bpy.context.scene.frame_current)
     bpy.context.view_layer.update()
     _agent3.no_hero_subsurf()
 
     # Moon halo & night mist motes
-    cam_pos = (0.0, -5.8, 1.35)
+    cam_pos = (0.0, -3.4, 1.3)
     moon = k.halo((-0.5, 42.0, 9.5), 2.6, (0.72, 0.86, 1.0), strength=10.0, face_to=cam_pos, rings=1, name="moon_halo")
     mist_motes = k.motes((0, 2.5, 1.2), (5.0, 3.0, 1.2), n=120, r=(0.008, 0.02), color=(0.55, 0.78, 1.0), strength=6.0, seed=3)
     k.tag(moon, "moonlight"); k.tag(mist_motes, "moonlight")
 
     # Cool cobalt moonlight rim + warm golden highlight on Karna's armor
     k.sun(azimuth=175, elevation=22, color=(0.38, 0.64, 1.0), strength=3.4, angle=4.0)
-    k.light("SPOT", (3.6, -1.5, 2.6), color=(1.0, 0.75, 0.34), energy=900, size=0.6, target=(2.0, 2.0, 1.3), spot=38)
+    k.light("SPOT", (3.6, -1.5, 2.6), color=(1.0, 0.75, 0.34), energy=900, size=0.6, target=(1.7, 2.0, 1.3), spot=38)
     k.light("AREA", (0.0, -4.0, 4.0), color=(0.30, 0.48, 0.88), energy=320, size=5.0, target=(0.0, 2.0, 1.2))
 
-    k.camera(cam_pos, (0.0, 2.0, 1.45), lens=30)
+    k.camera(cam_pos, (0.0, 2.0, 1.2), lens=30)
     k.post(mist=(10, 60, (0.05, 0.11, 0.24), 0.55), bloom=0.55, bloom_threshold=0.85, contrast=8, vignette=0.3)

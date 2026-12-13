@@ -15,7 +15,7 @@ CHECKLIST = [
     dict(item="Low over-the-shoulder cliff edge framing tilting toward sky and ridges", src="camera", cam=dict(lens_max=30, z_max=2.4, pitch_min=1)),
     dict(item="Bright high-altitude midday sun against deep cobalt sky, dark volcanic ridges, and pale valley mist", src="lighting", visual=True),
 ]
-VISUAL = {7: "pending: ready for L4 render"}
+VISUAL = {7: "partial: deep cobalt zenith, white sun glare and pale mist banks read well; ridges are smooth faceted cones rather than jagged basalt, and the ochre ledge goes brown-grey in shade"}
 
 
 def build(k):
@@ -24,12 +24,12 @@ def build(k):
     import _agent5 as A
     A.register_poses(k)
 
-    k.render_setup(samples=20, style="photoreal", exposure=0.0)
-    k.world_sky(zenith=(0.04, 0.20, 0.72), horizon=(0.56, 0.76, 0.94), ground=(0.24, 0.22, 0.16),
-                strength=1.1, sun_dir=(0.22, 0.92, 0.34), sun_color=(1.0, 0.96, 0.88), sun_glow=0.85, glow_size=0.3)
-    k.sun(azimuth=155, elevation=32, color=(1.0, 0.96, 0.88), strength=4.8)
+    k.render_setup(samples=20, style="photoreal", exposure=-0.3)
+    k.world_sky(zenith=(0.02, 0.10, 0.55), horizon=(0.40, 0.60, 0.86), ground=(0.24, 0.22, 0.16),
+                strength=1.0, sun_dir=(0.22, 0.92, 0.34), sun_color=(1.0, 0.96, 0.88), sun_glow=0.6, glow_size=0.03)
+    k.sun(azimuth=155, elevation=32, color=(1.0, 0.96, 0.88), strength=2.6)
 
-    ochre_rock = k.mat_noise("kokankada_ochre", (0.42, 0.28, 0.14), (0.62, 0.44, 0.24), scale=1.4, rough=0.88, bump=0.55)
+    ochre_rock = k.mat_noise("kokankada_ochre", (0.26, 0.14, 0.05), (0.42, 0.26, 0.11), scale=1.4, rough=0.88, bump=0.55)
     volc_ridge = k.mat_noise("sahyadri_ridge", (0.04, 0.08, 0.05), (0.10, 0.16, 0.10), scale=0.8, rough=0.85, bump=0.55)
 
     # Warm ochre foreground cliff ledge
@@ -40,7 +40,7 @@ def build(k):
 
     # Maroon-cloaked traveler pointing out over the abyss
     maroon = k.mat("maroon_hoodie", (0.38, 0.05, 0.08), rough=0.72)
-    hiker = k.hero("arjuna", (-1.15, -1.6, 1.18), -145, "pointing", tag_name="hiker", silhouette=maroon)
+    hiker = k.hero("arjuna", (-2.6, -1.9, 1.08), 155, "pointing", tag_name="hiker", silhouette=maroon)
     A.slim(hiker, 1)
 
     # Jagged dark volcanic Sahyadri ridges & pale valley mist cloud banks
@@ -49,9 +49,10 @@ def build(k):
     k.tag(r1, "mountain_ridges")
     k.tag(r2, "mountain_ridges")
 
-    mist_m = k.mat("valley_mist_w", (0.82, 0.86, 0.90), rough=0.95)
-    k.tag(A.blobs(k, "val_mist_l", (-12.0, 26.0, -3.5), (12.0, 6.0, 2.5), 12, (3.2, 6.2), mist_m, seed=1), "valley_mist")
-    k.tag(A.blobs(k, "val_mist_r", (14.0, 28.0, -3.0), (12.0, 6.0, 2.5), 12, (3.2, 6.2), mist_m, seed=2), "valley_mist")
+    mist_m = k.mat("valley_mist_w", (0.9, 0.92, 0.95), rough=0.95, emit=(0.8, 0.84, 0.9), emit_strength=0.5)
+    k.tag(A.blobs(k, "val_mist_l", (-12.0, 26.0, -1.8), (12.0, 6.0, 3.0), 12, (3.2, 6.2), mist_m, seed=1), "valley_mist")
+    k.tag(A.blobs(k, "val_mist_r", (14.0, 28.0, -1.6), (12.0, 6.0, 3.0), 12, (3.2, 6.2), mist_m, seed=2), "valley_mist")
+    k.tag(A.blobs(k, "val_mist_c", (2.0, 31.0, -1.5), (16.0, 4.0, 2.5), 14, (3.5, 6.5), mist_m, seed=3), "valley_mist")
 
     # Blazing white high-altitude sun glare & dark eagle circling high in the cobalt sky
     sun_d = k.disc("sun_disc", 3.2, (7.5, 62.0, 24.0), k.emission("sun_white", (1.0, 0.98, 0.92), 16.0), rot=(90, 0, 0), seg=48)
@@ -59,12 +60,9 @@ def build(k):
     k.tag(sun_d, "sun_glare")
     k.tag(sun_h, "sun_glare")
 
+    import _agent1 as A1
     eagle_m = k.silhouette_mat("eagle_blk", (0.02, 0.02, 0.025))
-    eagle = k.join([
-        k.sphere("eg_body", 0.22, (2.4, 24.0, 12.5), eagle_m, seg=10, scale=(0.6, 1.8, 0.5)),
-        k.box("eg_wing_l", (1.4, 0.45, 0.06), (1.7, 24.0, 12.6), eagle_m, rot=(0, -14, 15)),
-        k.box("eg_wing_r", (1.4, 0.45, 0.06), (3.1, 24.0, 12.6), eagle_m, rot=(0, 14, -15)),
-    ], "soaring_eagle")
+    eagle = A1.bird(k, (-0.4, 15.0, 8.2), 3.4, eagle_m, face=60, flap=0.15, pitch=-10, bank=38, name="soaring_eagle", feathers=5)
     k.tag(eagle, "eagle")
 
     k.camera((-1.6, -4.8, 1.65), (1.0, 22.0, 4.8), lens=24)

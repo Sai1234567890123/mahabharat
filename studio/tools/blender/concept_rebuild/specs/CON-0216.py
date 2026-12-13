@@ -14,7 +14,7 @@ CHECKLIST = [
     dict(item="Incandescent molten solar rim glow contrasting against deep void black space", src="lighting_plan", visual=True),
     dict(item="Photorealistic epic cosmic CGI with churning solar plasma and white horses", src="style / palette", visual=True),
 ]
-VISUAL = {5: "pending: ready for L4 render", 6: "pending: ready for L4 render"}
+VISUAL = {5: "partial: molten orange solar limb and a bright prominence arc against deep black starfield read as cosmic contrast, but the limb glows a soft peach without an incandescent white-gold rim, and the under-light on the gold car is modest", 6: "partial: white team leading the golden car up over the sun's curve with ember trail reads mythic; the plasma surface is a soft noise rather than churning, the kit chariot keeps its two wheels beside the added Surya wheel, and Surya is the Karna rig"}
 
 
 def build(k):
@@ -25,17 +25,18 @@ def build(k):
                 strength=0.45, stars=3.0, star_color=(0.9, 0.92, 1.0))
 
     # Giant curved Sun horizon sphere surging below/behind
-    sun_m = k.mat_noise("solar_plasma", (1.0, 0.36, 0.04), (1.0, 0.88, 0.38), scale=0.22, rough=0.4,
-                        emit=(1.0, 0.52, 0.10), emit_strength=4.5)
+    sun_m = k.mat_noise("solar_plasma", (0.85, 0.16, 0.01), (1.0, 0.62, 0.14), scale=0.22, rough=0.4)
+    sb = sun_m.node_tree.nodes["Principled BSDF"]   # mat_noise has no emit arg: drive emission from its own noise colour
+    sun_m.node_tree.links.new(sb.inputs["Base Color"].links[0].from_socket, sb.inputs["Emission Color"])
+    sb.inputs["Emission Strength"].default_value = 1.2
     sun_sphere = k.sphere("sun_horizon", 62.0, (0.0, 32.0, -58.5), sun_m, seg=48)
     k.tag(sun_sphere, "sun_horizon")
 
     # Suryadev's golden single-wheel chariot + prominent glowing spoked wheel + Surya rider
-    gold_ch = k.mat("surya_gold", (0.95, 0.68, 0.14), rough=0.22, metal=0.95)
-    ch = k.kit("krk_rank_chariot", (0.6, 5.5, 2.2), face=128, scale=0.95, m=gold_ch)
-    ch.rotation_euler = (math.radians(-10), math.radians(-12), math.radians(128))
-    single_wheel = k.wheel((0.65, 5.15, 2.25), r=1.15, spokes=12, m=gold_ch, rim_m=gold_ch, face=128, name="surya_wheel")
-    surya = k.hero("karna", (0.75, 5.8, 2.55), face=128, pose_name="arms_raised", scale=0.95, tag_name="chariot")
+    gold_ch = k.mat("surya_gold", (0.95, 0.68, 0.14), rough=0.5, metal=0.95)
+    ch = k.kit("krk_rank_chariot", (0.6, 5.5, 2.2), face=308, scale=0.95, m=gold_ch)   # car and team both run toward screen left
+    single_wheel = k.wheel((0.65, 5.15, 2.25), r=1.15, spokes=12, m=gold_ch, rim_m=gold_ch, face=308, name="surya_wheel")
+    surya = k.hero("karna", (0.75, 5.8, 2.55), face=308, pose_name="arms_raised", scale=0.95, tag_name="chariot")
     surya.key_all(bpy.context.scene.frame_current)
     bpy.context.view_layer.update()
     _agent3.no_hero_subsurf()
@@ -44,13 +45,8 @@ def build(k):
 
     # Team of crisp white steeds pulling diagonally forward-left
     white_horse = k.mat("white_steeds", (0.96, 0.96, 0.98), rough=0.35, spec=0.7)
-    team = k.kit("krk_horse_white", (-1.55, 3.6, 2.35), face=128, scale=1.0, m=white_horse)
-    team.rotation_euler = (math.radians(-12), math.radians(-10), math.radians(128))
+    team = k.kit("krk_horse_team", (0.6, 5.5, 2.6), face=308, scale=0.95, m=white_horse)   # team sits ahead of the car origin
     k.tag(team, "steeds")
-    for hx, hy, hz in ((-2.1, 3.9, 2.45), (-1.1, 3.1, 2.25)):
-        h_extra = k.kit("krk_horse_white", (hx, hy, hz), face=128, scale=0.95, m=white_horse)
-        h_extra.rotation_euler = (math.radians(-12), math.radians(-10), math.radians(128))
-        k.tag(h_extra, "steeds")
 
     # Erupting solar prominence arcs & fiery ember trail
     prom_m = k.glow_falloff("prominence", (1.0, 0.45, 0.08), 10.0, 1.4)
@@ -64,8 +60,8 @@ def build(k):
         k.tag(o, "embers")
 
     # Intense molten solar under-lighting + rim glow
-    k.light("AREA", (0.0, 8.0, -2.0), color=(1.0, 0.62, 0.18), energy=14000, size=10.0, target=(0.0, 5.0, 3.5))
-    k.light("SPOT", (-3.5, 10.0, 5.5), color=(1.0, 0.82, 0.42), energy=5000, size=1.5, target=(-0.5, 4.5, 2.8), spot=55)
+    k.light("AREA", (0.0, 8.0, -2.0), color=(1.0, 0.62, 0.18), energy=2500, size=10.0, target=(0.0, 5.0, 3.5))
+    k.light("SPOT", (-3.5, 10.0, 5.5), color=(1.0, 0.82, 0.42), energy=1200, size=1.5, target=(-0.5, 4.5, 2.8), spot=55)
 
     k.camera((3.8, -4.5, 0.85), (-0.5, 7.0, 3.2), lens=24, roll=10)
-    k.post(mist=(20, 120, (0.92, 0.42, 0.08), 0.35), bloom=0.85, bloom_threshold=0.78, contrast=12, vignette=0.35)
+    k.post(bloom=0.7, bloom_threshold=0.9, contrast=12, vignette=0.35)

@@ -15,7 +15,7 @@ CHECKLIST = [
     dict(item="High-contrast fiery orange-gold emission against deep violet-indigo shadows", src="lighting_plan", visual=True),
     dict(item="Raw Arknights-inspired 2D impasto brushwork and cel flame smears", src="style / palette", visual=True),
 ]
-VISUAL = {5: "pending: ready for L4 render", 6: "pending: ready for L4 render"}
+VISUAL = {5: "pass: hot orange-gold burst and plumes against deep violet-maroon shadow, warrior rim-lit at frame left", 6: "partial: kuwahara + ink give painted cel smears and a hand-drawn spike burst, but no real impasto brush texture; the bow reads only as a thin dark arc"}
 
 
 def build(k):
@@ -23,6 +23,7 @@ def build(k):
     import moves
     from bows import Bow
     import _agent3
+    import _agent5
     rnd = random.Random(234)
     k.render_setup(samples=20, style="painterly", exposure=-0.1)
     k.world_sky(zenith=(0.04, 0.03, 0.11), horizon=(0.18, 0.08, 0.12), ground=(0.02, 0.02, 0.03), strength=0.5)
@@ -49,13 +50,15 @@ def build(k):
     k.tag(bow.obj, "bow")
 
     # Swirling impasto molten amber/saffron/vermilion fire plumes & impact starburst
-    cam_pos = (0.4, -4.8, 1.05)
-    core = k.halo((1.35, 3.2, 1.95), 1.95, (1.0, 0.92, 0.55), strength=16.0, face_to=cam_pos, rings=2, rays=16, name="detonation_core")
-    pl1 = k.smear((1.1, 2.8, 1.85), 1.85, -35, 195, width=0.58, color=(1.0, 0.52, 0.08), strength=12.0,
+    cam_pos = (-0.2, -3.0, 1.1)
+    # radial spike burst + small hot core instead of a face-on k.halo (that rendered as a solid white disc)
+    core = _agent5.starburst(k, "detonation_core", (1.35, 3.2, 1.95), cam_pos, 22, 0.35, 2.6, 0.22,
+                             k.emission("det_core_m", (1.0, 0.78, 0.35), 4.0), seed=234)
+    pl1 = k.smear((1.1, 2.8, 1.85), 1.85, -35, 195, width=0.58, color=(1.0, 0.52, 0.08), strength=4.0,
                   plane_rot=(82, 12, -10), name="impasto_orange")
-    pl2 = k.smear((1.2, 2.9, 1.95), 2.35, 15, 225, width=0.45, color=(0.95, 0.16, 0.06), strength=10.0,
+    pl2 = k.smear((1.2, 2.9, 1.95), 2.35, 15, 225, width=0.45, color=(0.95, 0.16, 0.06), strength=4.0,
                   plane_rot=(78, -18, 12), name="impasto_vermilion")
-    pl3 = k.smear((0.3, 1.8, 1.65), 1.35, 110, 260, width=0.28, color=(1.0, 0.85, 0.25), strength=13.0,
+    pl3 = k.smear((0.9, 2.4, 1.65), 1.35, 110, 260, width=0.28, color=(1.0, 0.85, 0.25), strength=4.5,
                   plane_rot=(86, 8, -5), name="impasto_gold")
     sp = k.motes((0.8, 2.6, 1.9), (3.2, 2.0, 1.8), n=180, r=(0.01, 0.03), color=(1.0, 0.65, 0.14), strength=14.0, seed=34)
     for o in (core, pl1, pl2, pl3, sp):
@@ -65,6 +68,6 @@ def build(k):
     k.light("POINT", (1.2, 2.6, 1.9), color=(1.0, 0.55, 0.10), energy=2600, size=0.6)
     k.light("AREA", (-3.5, -2.0, 3.5), color=(0.25, 0.35, 0.72), energy=280, size=3.5, target=(-0.95, 0.8, 1.2))
 
-    k.camera(cam_pos, (0.0, 1.8, 1.65), lens=26, roll=-10)
-    k.post(mist=(10, 50, (0.18, 0.08, 0.12), 0.4), bloom=0.8, bloom_threshold=0.78, kuwahara=5, ink=0.85,
+    k.camera(cam_pos, (0.3, 1.8, 1.55), lens=26, roll=-10)
+    k.post(mist=(10, 50, (0.18, 0.08, 0.12), 0.4), bloom=0.5, bloom_threshold=0.85, kuwahara=5, ink=0.85,
            ink_color=(0.02, 0.01, 0.02), contrast=12, vignette=0.35)

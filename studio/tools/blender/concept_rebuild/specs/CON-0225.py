@@ -14,7 +14,7 @@ CHECKLIST = [
     dict(item="Low-angle directional sunlight dappled by overhead cloud gobos", src="lighting_plan / style", visual=True),
     dict(item="Rich dark emerald shadows, sunlit moss-gold slopes, and stormy slate sky", src="style / palette", visual=True),
 ]
-VISUAL = {4: "pending: ready for L4 render", 5: "pending: ready for L4 render"}
+VISUAL = {4: "partial: crisp warm side sun gives clean terrain shadows and one cloud-shadow band crosses the far hill, but the gobo dapple is sparse and the valley mist shows as flat pale sheets with hard edges, not a noise volume", 5: "partial: moss-gold sunlit slopes and darker emerald shade read, slate crag is cool grey; the sky is a flat pale blue-grey, not stormy slate"}
 
 
 def build(k):
@@ -43,18 +43,18 @@ def build(k):
     k.tag(cr, "crag")
 
     # Low-lying ground mist layer (soft glowing mist planes) + overhead cloud gobos
-    mist_m = k.glow_falloff("valley_mist", (0.72, 0.78, 0.85), 1.8, 1.8)
+    mist_m = k.glow_falloff("valley_mist", (0.72, 0.78, 0.85), 0.55, 1.8)
     for i in range(6):
         mp = k.plane(f"mist_sheet_{i}", 45, 18, (rnd.uniform(-8, 8), 8 + i * 7.5, 0.85 + i * 0.25), mist_m)
         mp.visible_shadow = False
         k.tag(mp, "mist_layer")
 
     gobo_m = k.mat("cloud_gobo", (0.1, 0.1, 0.12), rough=0.9)
-    for i, (gx, gy) in enumerate(((-12, 6), (8, 14), (-6, 28), (14, 34))):
+    for i, (gx, gy) in enumerate(((-12, 6), (8, 14), (-6, 28), (14, 34), (-22, 20), (24, 4), (2, 44), (-16, 48), (20, 52))):
         k.plane(f"cloud_shadow_{i}", 14, 10, (gx, gy, 24.0), gobo_m, rot=(0, 0, i * 28))
 
     k.sun(azimuth=-55, elevation=24, color=(1.0, 0.88, 0.58), strength=4.6, angle=3.5)
     k.light("AREA", (0.0, -10.0, 16.0), color=(0.55, 0.68, 0.88), energy=1200, size=14.0, target=(0, 14, 2))
 
-    k.camera((-4.5, -18.0, 9.5), (0.0, 12.0, 2.5), lens=28)
+    k.camera((-3.6, -12.0, 8.5), (0.0, 13.0, 3.2), lens=28)
     k.post(mist=(18, 110, (0.52, 0.60, 0.70), 0.52), bloom=0.35, bloom_threshold=0.9, contrast=8, vignette=0.22)

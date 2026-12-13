@@ -1170,3 +1170,12 @@ def chords(pts, n, seed=0, min_skip=3):
         j = (i + rnd.randint(min_skip, max(min_skip, L - min_skip))) % L
         out.append((pts[i], pts[j]))
     return out
+
+
+def city_blocks_z(k, center, extent, **kw):
+    """k.city_blocks takes a 2-tuple centre and builds at z=0; this accepts (x, y, z) and drops the joined mesh to z
+    (k.join leaves the origin at world 0, so a pure translation is safe)"""
+    o = k.city_blocks(tuple(center[:2]), extent, **kw)
+    if len(center) > 2:
+        o.location.z += center[2]
+    return o

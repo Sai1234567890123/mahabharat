@@ -8,7 +8,7 @@ import sys
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 
 TITLE = "Ganesha the Scribe, Storybook Portrait"
-TARGET_CELL = (1, 4)
+TARGET_CELL = None
 CHECKLIST = [
     dict(item="Front-facing crimson Ganesha bust filling the frame", src="start beats / shot_scale", tags=["ganesha"], min=0.35),
     dict(item="Marigold crown and halo behind the head", src="start beats / lighting", tags=["crown"], min=0.04),
@@ -18,7 +18,7 @@ CHECKLIST = [
     dict(item="Soft flat storybook light, crimson / marigold / periwinkle / white palette", src="lighting / palette", visual=True),
     dict(item="Serene attentive expression, painterly 2D feel", src="end beats / art_style", visual=True),
 ]
-VISUAL = {}
+VISUAL = {5: "partial: flat posterized storybook light with crimson body, marigold crown and halo and white inked clouds reads; the backdrop renders saturated royal blue rather than soft periwinkle", 6: "partial: symmetrical front-facing bust with broken tusk reads as a 2D storybook cutout, but the primitive face is blocky, the brow bump makes the gaze stern rather than serene, and the pearl necklace hides behind the trunk and chest"}
 
 
 def build(k):
@@ -35,11 +35,11 @@ def build(k):
     k.tag(bg, "sky")
     white = k.emission("cloud_white", (1, 1, 1), 1.6)
     CL = []
-    for i, (x, z, s) in enumerate(((-1.6, 0.4, 0.5), (-1.9, 1.1, 0.35), (1.7, 0.3, 0.45), (1.9, 2.4, 0.35), (-1.7, 2.6, 0.3))):
+    for i, (x, z, s) in enumerate(((-0.95, 3.2, 0.38), (1.0, 3.35, 0.32), (-1.05, 2.6, 0.28), (1.05, 2.65, 0.3), (-0.85, 3.7, 0.25))):
         for j in range(3):
-            CL.append(k.sphere(f"cloud{i}_{j}", s * (1 - 0.25 * j), (x + (j - 1) * s * 0.8, 2.5, z + (0.15 if j == 1 else 0)), white,
+            CL.append(k.sphere(f"cloud{i}_{j}", s * (1 - 0.25 * j), (x + (j - 1) * s * 0.8, 0.6, z + (0.15 if j == 1 else 0)), white,
                                seg=16, scale=(1, 0.2, 0.8)))
-    CL.append(k.motes((-1.6, 2.0, 1.6), (0.3, 0.2, 1.2), n=20, r=(0.02, 0.04), color=(1, 1, 0.9), strength=4, seed=2))
+    CL.append(k.motes((-1.0, 0.5, 2.9), (0.15, 0.1, 0.6), n=20, r=(0.02, 0.04), color=(1, 1, 0.9), strength=4, seed=2))
     S.tag_all(CL, "clouds")
     crim = k.mat("crimson_skin", (0.6, 0.01, 0.06), rough=0.7)
     crim_d = k.mat("crimson_dark", (0.35, 0.005, 0.04), rough=0.8)
@@ -86,5 +86,5 @@ def build(k):
         PR.append(k.sphere(f"petal{j}", 0.09, (0.95 + math.cos(a) * 0.12, -0.05, 2.25 + math.sin(a) * 0.12), pearl, seg=10,
                            scale=(1, 0.4, 0.6)))
     S.tag_all(PR, "pearls")
-    k.camera((0, -6.0, 1.35), (0, 0, 1.35), lens=72)
+    k.camera((0, -6.0, 1.6), (0, 0, 1.6), lens=50)
     k.post(posterize=8, ink=0.8, saturation=1.25, contrast=6, kuwahara=3)

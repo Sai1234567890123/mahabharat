@@ -19,7 +19,7 @@ CHECKLIST = [
     dict(item="High-altitude slate storm sky vs scarlet-crimson cloak, charcoal iron, and neon violet lightning", src="palette / style", visual=True),
 ]
 VISUAL = {
-    6: "pending: ready for L4 render",
+    6: "partial: slate storm sky, charcoal iron bell, scarlet cloak and two violet bolts read; a pale sun disc sits behind the bell, the far peaks read as floating faceted blobs and the bell has no visible crack",
 }
 
 
@@ -28,8 +28,8 @@ def build(k):
 
     k.render_setup(samples=20, style="anime", exposure=0.05)
     k.world_sky(zenith=(0.08, 0.11, 0.18), horizon=(0.34, 0.38, 0.46), ground=(0.06, 0.07, 0.1), strength=1.0,
-                sun_dir=(0.1, 1.0, 0.18), sun_color=(0.82, 0.88, 1.0), sun_glow=1.6, glow_size=0.18)
-    k.sun(azimuth=165, elevation=24, color=(0.85, 0.9, 1.0), strength=3.6, angle=2.5)
+                sun_dir=(0.1, 1.0, 0.18), sun_color=(0.82, 0.88, 1.0), sun_glow=1.0, glow_size=0.012)
+    k.sun(azimuth=35, elevation=30, color=(0.85, 0.9, 1.0), strength=3.6, angle=2.5)
 
     k.ground(size=300, c1=(0.08, 0.09, 0.12), c2=(0.16, 0.17, 0.2), scale=0.45, rough=0.88, bump=0.45)
 
@@ -69,11 +69,11 @@ def build(k):
     k.tag(rival, "rival")
 
     # Magenta-violet storm lightning bolts & forearm energy sparks
-    mag_em = k.emission("violet_lightning", (0.88, 0.24, 1.0), 26.0)
+    mag_em = k.emission("violet_lightning", (0.88, 0.24, 1.0), 3.0)  # anime: emission > ~3 clips to grey-white
     LT = [
-        k.ribbon("mbolt1", [(-3.8, 14.0, 9.5), (-3.1, 14.0, 6.8), (-3.6, 14.0, 4.2), (-2.9, 14.0, 1.5)], [0.16, 0.1, 0.07, 0.02], mag_em, up=(0, 1, 0)),
-        k.ribbon("mbolt2", [(3.6, 15.0, 10.0), (2.9, 15.0, 7.0), (3.4, 15.0, 4.4), (2.8, 15.0, 1.6)], [0.15, 0.1, 0.06, 0.02], mag_em, up=(0, 1, 0)),
-        A.embers((-1.2, 0.2, 1.3), (0.9, 0.4, 0.6), n=55, color=(0.92, 0.32, 1.0), strength=22, seed=157, streak=0.1),
+        k.ribbon("mbolt1", [(-3.8, 14.0, 9.5), (-3.1, 14.0, 6.8), (-3.6, 14.0, 4.2), (-2.9, 14.0, 1.5)], [0.5, 0.36, 0.26, 0.12], mag_em, up=(0, 1, 0)),
+        k.ribbon("mbolt2", [(3.6, 15.0, 10.0), (2.9, 15.0, 7.0), (3.4, 15.0, 4.4), (2.8, 15.0, 1.6)], [0.48, 0.34, 0.24, 0.12], mag_em, up=(0, 1, 0)),
+        A.embers((-1.2, 0.2, 1.3), (0.9, 0.4, 0.6), n=55, color=(0.92, 0.32, 1.0), strength=3.0, seed=157, streak=0.3),
     ]
     for o in LT:
         o.visible_shadow = False

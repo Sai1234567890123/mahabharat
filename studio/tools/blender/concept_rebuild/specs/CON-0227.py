@@ -14,7 +14,8 @@ CHECKLIST = [
     dict(item="Backlit translucent rice-paper cream/ochre glow behind opaque black ink strokes", src="lighting_plan", visual=True),
     dict(item="Traditional Chinese shui-mo / sumi-e ink-wash martial-philosophical aesthetic", src="style / palette", visual=True),
 ]
-VISUAL = {4: "pending: ready for L4 render", 5: "pending: ready for L4 render"}
+VISUAL = {4: "partial: warm paper glow sits behind opaque black ink strokes and silhouettes, but the paper reads pale grey-cream with little ochre and no visible backlit translucency",
+          5: "partial: diagonal sumi strokes, splatter and an ink-black army read as an ink-wash scroll; the strokes are uniform 3D ribbons without dry-brush texture or wash gradients"}
 
 
 def build(k):
@@ -41,9 +42,9 @@ def build(k):
     # Frame-filling calligraphic sumi-ink brush strokes sweeping diagonally across sky
     grey_ink = k.mat("dry_brush", (0.14, 0.13, 0.12), rough=0.95)
     strokes = [
-        ([(-6.2, 4.0, 0.4), (-1.5, 4.2, 2.1), (3.5, 4.4, 3.6), (7.5, 4.6, 4.6)], [0.08, 0.55, 0.42, 0.05], ink),
-        ([(-5.5, 5.2, 4.2), (-0.8, 5.0, 2.8), (4.2, 4.8, 1.5), (7.2, 4.8, 0.8)], [0.05, 0.42, 0.34, 0.06], ink),
-        ([(-4.5, 5.8, 1.5), (0.5, 5.8, 3.0), (5.5, 5.8, 4.2)], [0.04, 0.28, 0.04], grey_ink),
+        ([(-6.2, 4.0, 0.4), (-1.5, 4.2, 2.1), (3.5, 4.4, 3.6), (7.5, 4.6, 4.6)], [0.1, 0.78, 0.6, 0.07], ink),
+        ([(-5.5, 5.2, 4.2), (-0.8, 5.0, 2.8), (4.2, 4.8, 1.5), (7.2, 4.8, 0.8)], [0.07, 0.6, 0.48, 0.08], ink),
+        ([(-4.5, 5.8, 1.5), (0.5, 5.8, 3.0), (5.5, 5.8, 4.2)], [0.05, 0.36, 0.05], grey_ink),
         ([(-3.5, 6.2, 3.8), (1.0, 6.2, 1.8), (6.0, 6.2, 0.6)], [0.04, 0.24, 0.04], grey_ink),
     ]
     for i, (pts, ws, m) in enumerate(strokes):
@@ -60,4 +61,4 @@ def build(k):
     k.sun(azimuth=175, elevation=25, color=(1.0, 0.90, 0.70), strength=2.6, angle=12.0)
     k.camera((0.0, -7.5, 1.4), (0.0, 4.0, 2.0), lens=28)
     k.post(mist=(12, 55, (0.84, 0.76, 0.60), 0.5), kuwahara=6, ink=0.8, ink_color=(0.02, 0.02, 0.02),
-           saturation=0.35, contrast=14, vignette=0.22)
+           saturation=0.8, contrast=14, vignette=0.22)

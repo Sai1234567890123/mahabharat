@@ -14,7 +14,7 @@ CHECKLIST = [
     dict(item="Pitch-black shadows accented by piercing hot magenta, crimson, and gold bloom", src="lighting_plan / style", visual=True),
     dict(item="High-contrast LAM / Yostar Pictures dark-fantasy anime PV compositing", src="style / palette", visual=True),
 ]
-VISUAL = {4: "pending: ready for L4 render", 5: "pending: ready for L4 render"}
+VISUAL = {4: "pass: pitch-black void with hot magenta coil, violet ring, gold crescent trail and orange sparks", 5: "partial: ink + posterize give a cel-composite look, but the raised arm hides the face, no crown reads, and the obsidian debris is nearly invisible"}
 
 
 def build(k):
@@ -44,18 +44,19 @@ def build(k):
     _agent3.no_hero_subsurf()
 
     # Coiled spectral purple/magenta spiral energy vortex + orange-gold flash sparks
-    mag_m = k.emission("spiral_mag", (0.98, 0.16, 0.68), 14.0)
-    purp_m = k.emission("spiral_purp", (0.55, 0.14, 1.0), 12.0)
+    mag_m = k.emission("spiral_mag", (0.98, 0.16, 0.68), 3.0)
+    purp_m = k.emission("spiral_purp", (0.55, 0.14, 1.0), 3.0)
     pts, ws = [], []
     for i in range(42):
         t = i / 41.0
         a = t * 4.5 * math.pi
         r = 0.55 + t * 1.15
-        pts.append((math.cos(a) * r, 1.2 + math.sin(a) * 0.45, 0.35 + t * 2.2))
+        pts.append((math.cos(a) * r, 1.75 + math.sin(a) * 0.45,   # kept behind the hero (y 0.8) so it does not hide him
+                    0.35 + t * 2.2))
         ws.append(0.03 + 0.11 * math.sin(math.pi * t))
     coil = k.ribbon("vortex_coil", pts, ws, mag_m, up=(0, -1, 0))
-    ring = k.torus("vortex_ring", 1.35, 0.03, (0.0, 1.4, 1.45), purp_m, rot=(78, 12, 0), seg=64, minor=6)
-    sm = k.smear((0.0, 0.6, 1.4), 0.9, 130, 260, width=0.16, color=(1.0, 0.55, 0.14), strength=12.0,
+    ring = k.torus("vortex_ring", 1.35, 0.03, (0.0, 1.8, 1.45), purp_m, rot=(78, 12, 0), seg=64, minor=6)
+    sm = k.smear((0.0, 1.05, 1.4), 0.9, 130, 260, width=0.16, color=(1.0, 0.55, 0.14), strength=3.0,
                  plane_rot=(80, 15, 0), name="hand_trail")
     sp = k.motes((0.0, 0.9, 1.4), (1.8, 1.0, 1.3), n=120, r=(0.008, 0.022), color=(1.0, 0.48, 0.18), strength=14.0, seed=21)
     for o in (coil, ring, sm, sp):
@@ -66,6 +67,6 @@ def build(k):
     k.light("SPOT", (2.2, 1.8, 2.4), color=(1.0, 0.55, 0.14), energy=1400, size=0.5, target=(0.0, 0.8, 1.4), spot=45)
     k.light("AREA", (0.0, -2.5, 2.0), color=(0.45, 0.25, 0.78), energy=180, size=2.5, target=(0.0, 0.8, 1.4))
 
-    k.camera((0.4, -3.2, 0.95), (0.0, 0.8, 1.45), lens=30, roll=7)
+    k.camera((0.35, -2.9, 0.95), (0.0, 0.8, 1.45), lens=30, roll=7)
     k.post(mist=(4, 24, (0.06, 0.01, 0.10), 0.45), bloom=0.85, bloom_threshold=0.78, posterize=10, ink=0.95,
            ink_color=(0.01, 0.005, 0.02), contrast=14, vignette=0.4)

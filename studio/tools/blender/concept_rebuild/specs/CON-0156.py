@@ -18,18 +18,18 @@ CHECKLIST = [
     dict(item="Soft specular sheen on polished black soapstone vs warm golden-ochre sandstone surround", src="lighting_plan / style", visual=True),
 ]
 VISUAL = {
-    5: "pending: ready for L4 render",
+    5: "partial: dark recess and soapstone pillars frame the idol against a warm sandstone surround, but the polished idol still reads silver-grey rather than black soapstone, the sandstone washes to pale cream, and the makara-torana crown sits above the frame",
 }
 
 
 def build(k):
     k.render_setup(samples=20, style="photoreal", exposure=0.05)
     k.world_sky(zenith=(0.24, 0.42, 0.72), horizon=(0.76, 0.74, 0.68), ground=(0.2, 0.16, 0.12), strength=0.95)
-    k.sun(azimuth=30, elevation=48, color=(1.0, 0.92, 0.78), strength=3.6, angle=5.0)
+    k.sun(azimuth=30, elevation=48, color=(1.0, 0.92, 0.78), strength=1.6, angle=5.0)
 
     # Temple floor
     fl_m = k.mat_noise("temple_floor", (0.18, 0.15, 0.12), (0.3, 0.25, 0.2), scale=0.8, rough=0.35, bump=0.2)
-    fl = k.plane("temple_floor", 60, 60, (0, 6, 0), fl_m)
+    fl = k.plane("temple_floor", 60, 60, (0, 6, 0.35), fl_m)  # raised plinth floor so it reads from the eye-level camera
     k.tag(fl, "ground")
 
     # Warm sandstone temple surround & carved ceiling frieze
@@ -46,7 +46,7 @@ def build(k):
 
     # Polished dark charcoal Hoysala soapstone material (chloritic schist)
     soapstone = k.mat_noise("soapstone_schist", (0.055, 0.058, 0.062), (0.11, 0.115, 0.12), scale=2.0, rough=0.22, bump=0.28)
-    soap_hi = k.mat("soapstone_polished", (0.08, 0.082, 0.088), rough=0.14, spec=0.85)
+    soap_hi = k.mat("soapstone_polished", (0.03, 0.031, 0.034), rough=0.3, spec=0.5)
 
     # Lathe-turned soapstone pillars, carved pedestal & makara-torana archway
     TR = [
@@ -63,14 +63,14 @@ def build(k):
         k.tag(o, "torana")
 
     # Intricately carved polished dark soapstone Venugopala (flute-playing Krishna) idol
-    h = k.hero("krishna", (0.0, 1.2, 0.65), face=0, pose_name="mudra", scale=0.95, silhouette=soap_hi, tag_name="idol")
-    flute = k.cyl("venu_flute", 0.016, 0.52, (-0.22, 0.98, 2.02), soap_hi, seg=14, rot=(0, 82, 10))
+    h = k.hero("krishna", (0.0, 1.2, 0.65), face=0, pose_name="mudra", scale=1.0, silhouette=soap_hi, tag_name="idol")
+    flute = k.cyl("venu_flute", 0.016, 0.55, (-0.23, 0.97, 2.09), soap_hi, seg=14, rot=(0, 82, 10))
     k.tag(flute, "idol")
 
     # Cool diffused interior fill + golden-ochre bounced rim on polished soapstone
-    k.light("AREA", (0.0, -2.5, 2.6), color=(0.82, 0.88, 1.0), energy=150, size=3.0, target=(0, 1.2, 1.65))
-    k.light("AREA", (2.2, -1.8, 1.2), color=(1.0, 0.78, 0.42), energy=110, size=2.0, target=(0, 1.2, 1.65))
-    k.light("AREA", (-2.2, -1.8, 1.2), color=(1.0, 0.78, 0.42), energy=110, size=2.0, target=(0, 1.2, 1.65))
+    k.light("AREA", (0.0, -2.5, 2.6), color=(0.82, 0.88, 1.0), energy=150, size=3.0, target=(0, 1.2, 1.65)).visible_camera = False
+    k.light("AREA", (2.2, -1.8, 1.2), color=(1.0, 0.78, 0.42), energy=110, size=2.0, target=(0, 1.2, 1.65)).visible_camera = False
+    k.light("AREA", (-2.2, -1.8, 1.2), color=(1.0, 0.78, 0.42), energy=110, size=2.0, target=(0, 1.2, 1.65)).visible_camera = False
 
-    k.camera((0.0, -3.15, 1.55), (0.0, 1.2, 1.68), lens=42)
+    k.camera((0.0, -3.6, 1.25), (0.0, 1.2, 1.2), lens=36)
     k.post(mist=(10, 50, (0.28, 0.25, 0.22), 0.22), bloom=0.35, contrast=9, saturation=1.02, vignette=0.22)

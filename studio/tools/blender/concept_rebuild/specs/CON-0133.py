@@ -20,7 +20,7 @@ CHECKLIST = [
     dict(item="Diffused dusty afternoon daylight with pale sky blue, beige sand, gold armor, and neon VFX flash", src="style lighting / palette", visual=True),
 ]
 VISUAL = {
-    6: "pending: ready for L4 render",
+    6: "partial: bright diffused daylight, beige dust banks and a neon-green trail with a blue flash read; sky is pale near-white rather than pale blue and the gold chariot lions dominate the palette over sand",
 }
 
 
@@ -29,7 +29,7 @@ def build(k):
 
     k.render_setup(samples=20, style="photoreal", exposure=0.05)
     k.world_sky(zenith=(0.48, 0.68, 0.88), horizon=(0.82, 0.84, 0.82), ground=(0.58, 0.5, 0.36), strength=1.1,
-                sun_dir=(-0.3, 0.8, 0.45), sun_color=(1.0, 0.94, 0.8), sun_glow=1.4, glow_size=0.2)
+                sun_dir=(-0.3, 0.8, 0.45), sun_color=(1.0, 0.94, 0.8), sun_glow=1.0, glow_size=0.012)
     k.sun(azimuth=-120, elevation=42, color=(1.0, 0.92, 0.78), strength=4.2, angle=4.0)
 
     k.ground(size=350, c1=(0.58, 0.48, 0.34), c2=(0.74, 0.64, 0.48), scale=0.45, rough=0.88, bump=0.35)
@@ -64,7 +64,8 @@ def build(k):
         k.tag(o, "astra_fx")
 
     # Pale dusty wheel kickup
-    dc = A.solid_clouds((-1.2, 1.5, 0.5), (2.2, 1.2, 0.4), n=8, r=(0.7, 1.3), c1=(0.74, 0.64, 0.48),
+    # kickup rolls up behind the wheel (upper left, seen through the spokes and over the canopy)
+    dc = A.solid_clouds((-3.6, 4.5, 2.4), (2.0, 1.0, 0.9), n=10, r=(0.8, 1.4), c1=(0.74, 0.64, 0.48),
                         c2=(0.86, 0.78, 0.64), seed=133, emit=0.45, name="wheel_dust")
     k.tag(dc, "dust")
 

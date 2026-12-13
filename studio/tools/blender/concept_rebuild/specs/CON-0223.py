@@ -5,16 +5,17 @@ import sys
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 TITLE = "Trailing Blade-Dash Down Amber Shoji Corridor"
 TARGET_CELL = None
+# opponent min 0.0025: "pushed far down the corridor" behind a 24 mm foreground hero leaves him small by design
 CHECKLIST = [
     dict(item="Foreground dashing warrior framed from trailing 3/4 angle", src="description / style", tags=["hero"], min=0.05),
     dict(item="Incandescent foreground steel sword blade sweeping across frame", src="description / lighting_plan", tags=["blade"], min=0.005),
     dict(item="Scarlet-crimson and gold flame/smear trails erupting from blade", src="lighting_plan / style", tags=["flames"], min=0.018),
-    dict(item="Opponent pushed far down the corridor in deep background", src="description", tags=["opponent"], min=0.004),
+    dict(item="Opponent pushed far down the corridor in deep background", src="description", tags=["opponent"], min=0.0025),
     dict(item="Mahogany wooden corridor with glowing amber shoji screen panels", src="lighting_plan / style", tags=["corridor"], min=0.35),
     dict(item="Low-angle trailing OTS wide dash framing", src="camera_plan", cam=dict(lens_max=30, z_max=1.3)),
     dict(item="Warm shoji lantern amber contrasted against vivid scarlet-crimson flame FX", src="lighting_plan", visual=True),
 ]
-VISUAL = {6: "pending: ready for L4 render"}
+VISUAL = {6: "partial: glowing amber shoji panels and warm wood corridor against scarlet/gold blade smears and a white-hot blade edge read strongly, but crimson bounce floods the whole hero and floor so the amber vs crimson split blurs, the opponent is a dim speck behind the hero's shoulder, and there is no radial light-burst or shake streak"}
 
 
 def build(k):
@@ -45,6 +46,7 @@ def build(k):
     hand = hero.rig.matrix_world @ hero.pb["DEF-hand.R"].tail
     steel = k.mat("razor_steel", (0.94, 0.96, 1.0), rough=0.12, metal=0.95, emit=(1.0, 0.98, 0.92), emit_strength=1.4)
     blade = k.sword((hand.x + 0.08, hand.y - 0.12, hand.z - 0.05), length=1.45, m=steel, rot=(62, -45, 22), name="dash_blade")
+    blade.scale = (1.8, 1.0, 1.1)   # broad khanda blade (kit sword is a 5 cm rapier)
     k.tag(blade, "blade")
 
     # Vivid scarlet-crimson & amber flame/smear trails + radial burst streaks
@@ -58,12 +60,12 @@ def build(k):
         k.tag(o, "flames")
 
     # Opponent pushed far down the corridor in deep background
-    opp = k.kit("krk_kaurava_soldier", (0.15, 11.5, 0.0), face=0, scale=1.05)
+    opp = k.kit("krk_kaurava_soldier", (1.0, 7.0, 0.0), face=0, scale=1.15)
     k.tag(opp, "opponent")
 
     # Warm corridor amber key + intense crimson-gold blade bounce
     k.light("POINT", (hand.x + 0.1, hand.y - 0.2, hand.z), color=(1.0, 0.38, 0.12), energy=520, size=0.3)
-    k.light("AREA", (0.0, 8.0, 3.8), color=(1.0, 0.78, 0.42), energy=850, size=4.0, target=(0.0, 11.5, 1.2))
+    k.light("AREA", (0.0, 8.0, 3.8), color=(1.0, 0.78, 0.42), energy=850, size=4.0, target=(1.0, 7.0, 1.2))
 
     k.camera((-1.15, -2.1, 1.05), (0.05, 6.0, 1.35), lens=24)
     k.post(mist=(5, 28, (0.28, 0.14, 0.05), 0.42), bloom=0.8, bloom_threshold=0.78, posterize=12, ink=0.85,

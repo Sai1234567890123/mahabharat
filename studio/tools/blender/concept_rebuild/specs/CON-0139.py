@@ -18,7 +18,7 @@ CHECKLIST = [
     dict(item="Extreme single-source practical firelight crushing night shadows to deep black", src="lighting_plan / style", visual=True),
 ]
 VISUAL = {
-    5: "pending: ready for L4 render",
+    5: "partial: torch and fire arc are the only light and the night crushes to black; the arc clips mostly white with thin orange edges, and the rim-lit crowd barely reads against the dark",
 }
 
 
@@ -54,12 +54,12 @@ def build(k):
     em1 = A.embers(tuple(torch_tip), (3.4, 1.8, 1.8), n=280, color=(1.0, 0.56, 0.1), strength=26, seed=139,
                    streak=0.22, dirn=(-0.6, 0.1, -0.45), name="ballistic_sparks")
     em2 = A.embers((0.0, 0.4, 0.12), (4.5, 2.8, 0.1), n=180, color=(1.0, 0.42, 0.06), strength=22, seed=2,
-                   streak=0.06, dirn=(0.4, 0, 0.2), name="ground_embers")
+                   streak=0.0, name="ground_embers")
     for o in (em1, em2):
         k.tag(o, "embers")
 
     # Dim crowd silhouettes rim-lit by the firelight
-    sil = k.silhouette_mat((0.02, 0.015, 0.015))
+    sil = k.silhouette_mat("crowd_sil", (0.02, 0.015, 0.015))
     cr = k.soldier_line(-9.0, 9.0, 8.5, 14, kind="krk_kaurava_soldier", m=sil, seed=139)
     for o in cr:
         k.tag(o, "crowd")

@@ -19,7 +19,7 @@ CHECKLIST = [
     dict(item="Warm golden specular weapon flares cutting through cool slate-blue stone shadows", src="style lighting / palette", visual=True),
 ]
 VISUAL = {
-    6: "pending: ready for L4 render",
+    6: "pass: burnished gold hilt, jade core and gold flare rings glow against a blurred cool slate-blue temple; the reaching hand is a crude primitive (no hand rig) and reads pale",
 }
 
 
@@ -29,8 +29,8 @@ def build(k):
 
     k.render_setup(samples=20, style="3d", exposure=0.05)
     k.world_sky(zenith=(0.08, 0.14, 0.24), horizon=(0.24, 0.32, 0.44), ground=(0.06, 0.08, 0.12), strength=1.0,
-                sun_dir=(0.2, 0.9, 0.35), sun_color=(1.0, 0.82, 0.45), sun_glow=1.6, glow_size=0.2)
-    k.sun(azimuth=145, elevation=32, color=(1.0, 0.86, 0.52), strength=3.6, angle=3.0)
+                sun_dir=(0.2, 0.9, 0.35), sun_color=(1.0, 0.82, 0.45), sun_glow=1.0, glow_size=0.02)
+    k.sun(azimuth=145, elevation=32, color=(1.0, 0.86, 0.52), strength=2.2, angle=3.0)
 
     k.ground(size=120, c1=(0.08, 0.1, 0.15), c2=(0.14, 0.18, 0.24), scale=0.6, rough=0.6, bump=0.3)
 
@@ -61,7 +61,7 @@ def build(k):
 
     # Ornate spinning jade-and-gold magical weapon hilt / chakra-pommel at center
     gold = k.mat("relic_gold", (0.98, 0.72, 0.18), rough=0.18, metal=0.95)
-    jade = k.mat("jade_inlay", (0.08, 0.72, 0.42), rough=0.22, emit=(0.08, 0.85, 0.48), emit_strength=2.2)
+    jade = k.mat("jade_inlay", (0.08, 0.72, 0.42), rough=0.22, emit=(0.08, 0.85, 0.48), emit_strength=0.6)
     WP = [
         k.cyl("hilt_grip", 0.034, 0.36, (0.18, 0.0, 1.12), gold, seg=20, r2=0.032, rot=(15, -28, 0)),
         k.torus("guard_ring", 0.14, 0.022, (0.12, -0.02, 1.28), gold, rot=(72, 12, -25), seg=36, minor=8),
@@ -75,12 +75,18 @@ def build(k):
 
     # Radial golden energy trails, crackling arcs & embers
     cam = (-0.28, -1.52, 1.18)
-    gold_em = k.emission("trail_gold", (1.0, 0.76, 0.2), 16.0)
+    gold_em = k.emission("trail_gold", (1.0, 0.76, 0.2), 3.0)
     FX = [
-        k.halo((0.12, -0.02, 1.28), 0.52, color=(1.0, 0.78, 0.24), strength=14, face_to=cam, rings=2, rays=14, name="relic_flare"),
-        k.smear((0.12, -0.02, 1.28), 0.34, 20, 290, width=0.08, color=(1.0, 0.82, 0.28), strength=12, plane_rot=(72, 15, 0), name="spin_trail"),
-        k.smear((0.12, -0.02, 1.28), 0.45, 140, 360, width=0.04, color=(0.25, 0.96, 0.62), strength=10, plane_rot=(65, -20, 10), name="jade_arc"),
+        k.smear((0.12, -0.02, 1.28), 0.34, 20, 290, width=0.05, color=(1.0, 0.82, 0.28), strength=3, plane_rot=(72, 15, 0), name="spin_trail"),
+        k.smear((0.12, -0.02, 1.28), 0.45, 140, 360, width=0.03, color=(0.25, 0.96, 0.62), strength=2.5, plane_rot=(65, -20, 10), name="jade_arc"),
     ]
+    # thin flare rings facing the camera (a face-on k.halo renders as a solid white disc)
+    from mathutils import Vector
+    q = (Vector(cam) - Vector((0.12, -0.02, 1.28))).to_track_quat("Z", "Y").to_euler()
+    for ri, rr in enumerate((0.3, 0.46)):
+        ring = k.torus(f"flare_ring{ri}", rr, 0.006, (0.12, -0.02, 1.28), gold_em, seg=64, minor=6)
+        ring.rotation_euler = q
+        FX.append(ring)
     rnd = random.Random(150)
     for i in range(6):
         a = i * math.pi / 3
@@ -91,11 +97,14 @@ def build(k):
         o.visible_shadow = False
         k.tag(o, "weapon_fx")
 
-    emb = A.embers((0.1, -0.05, 1.25), (0.65, 0.35, 0.55), n=95, color=(1.0, 0.78, 0.25), strength=18, seed=150, streak=0.07)
+    emb = A.embers((0.1, -0.05, 1.25), (0.65, 0.35, 0.55), n=95, color=(1.0, 0.78, 0.25), strength=6, seed=150, streak=0.07)
     k.tag(emb, "embers")
 
-    k.light("POINT", (0.12, -0.18, 1.28), color=(1.0, 0.76, 0.24), energy=140, size=0.18)
-    k.light("POINT", (-0.15, -0.35, 1.15), color=(0.2, 0.95, 0.55), energy=45, size=0.15)
+    # cool slate fill on the backlit temple wall so the courtyard reads behind the DOF
+    fill = k.light("AREA", (0.0, 1.0, 4.5), color=(0.55, 0.68, 1.0), energy=600, size=6.0, target=(0.0, 5.0, 2.5))
+    fill.visible_camera = False
+    k.light("POINT", (0.12, -0.18, 1.28), color=(1.0, 0.76, 0.24), energy=6, size=0.18)
+    k.light("POINT", (-0.15, -0.35, 1.15), color=(0.2, 0.95, 0.55), energy=2, size=0.15)
 
     k.camera(cam, (0.04, 0.0, 1.24), lens=45, roll=14, dof_target=(0.12, -0.02, 1.28), fstop=2.2)
     k.post(mist=(6, 40, (0.16, 0.22, 0.32), 0.32), bloom=0.8, contrast=10, saturation=1.15, vignette=0.24)

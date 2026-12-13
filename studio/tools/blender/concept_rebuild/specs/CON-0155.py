@@ -18,7 +18,7 @@ CHECKLIST = [
     dict(item="Warm terracotta bounce sunlight from cave mouth fading into velvety umber interior shadow", src="lighting_plan / palette", visual=True),
 ]
 VISUAL = {
-    5: "pending: ready for L4 render",
+    5: "partial: warm terracotta bounce from the mouth falls off into deep umber shadow down the colonnade as asked; the light reads saturated orange rather than sunlit sandstone with cool ambient, and the pillars are smooth banded drums without Chalukyan bracket carving",
 }
 
 
@@ -27,7 +27,7 @@ def build(k):
 
     k.render_setup(samples=20, style="photoreal", exposure=0.05)
     k.world_sky(zenith=(0.24, 0.44, 0.68), horizon=(0.74, 0.68, 0.58), ground=(0.2, 0.12, 0.06), strength=1.0,
-                sun_dir=(-0.4, -0.5, 0.55), sun_color=(1.0, 0.84, 0.56), sun_glow=1.6, glow_size=0.2)
+                sun_dir=(-0.4, -0.5, 0.55), sun_color=(1.0, 0.84, 0.56), sun_glow=0.8, glow_size=0.012)
     k.sun(azimuth=-35, elevation=32, color=(1.0, 0.82, 0.52), strength=5.0, angle=3.0)
 
     # Terracotta sandstone floor
@@ -55,6 +55,7 @@ def build(k):
         A.cliff_wall((6.2, 8.0, 3.8), size=(5.5, 24.0, 9.0), m=dark_st, seed=2, name="cave_wallR", strength=1.2, noise=2.5),
         k.box("cave_ceiling", (14.0, 26.0, 2.4), (0.0, 9.5, 7.1), dark_st),
         k.box("cave_back", (12.0, 1.2, 7.5), (0.0, 15.8, 3.5), dark_st),
+        k.box("mouth_overhang", (16.0, 1.6, 3.0), (0.0, -3.4, 6.6), dark_st),  # rock-cut lip over the cave mouth
     ]
     for o in CV:
         k.tag(o, "cave")
@@ -70,5 +71,5 @@ def build(k):
     k.light("AREA", (0.0, -3.5, 0.6), color=(1.0, 0.72, 0.36), energy=320, size=4.5, target=(0, 6.0, 2.5))
     k.light("SPOT", (-2.5, -4.5, 3.2), color=(1.0, 0.84, 0.56), energy=1400, size=0.6, target=(0.0, 4.0, 2.2), spot=50)
 
-    k.camera((0.0, -5.4, 1.55), (0.0, 10.0, 2.2), lens=30)
+    k.camera((0.0, -5.4, 1.55), (0.0, 10.0, 2.25), lens=27)
     k.post(mist=(6, 32, (0.06, 0.035, 0.02), 0.5), bloom=0.3, contrast=10, saturation=1.08, vignette=0.28)

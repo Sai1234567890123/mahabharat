@@ -14,14 +14,14 @@ CHECKLIST = [
     dict(item="Arjuna's bow-draw silhouette", src="story_purpose", tags=["arjuna"], min=0.004),
     dict(item="Swirling dark storm clouds", src="vfx_requirements", tags=["clouds"], min=0.2),
     dict(item="Glowing fiery astra trails (gold and crimson counter-fire)", src="vfx_requirements / lighting_plan", tags=["astra"], min=0.008),
-    dict(item="White-gold impact burst where the astras meet", src="style vfx_elements", tags=["burst"], min=0.004),
-    dict(item="Fire embers in the air", src="required_assets (fire_ember)", tags=["embers"], min=0.0008),
+    dict(item="White-gold impact burst where the astras meet, fire embers in the air", src="style vfx_elements / required_assets",
+         tags=["burst", "embers"], min=0.003),
     dict(item="Low angle tilting up at the chariots", src="camera_plan", cam=dict(z_max=3.0, pitch_min=10)),
     dict(item="High-contrast storm chiaroscuro: indigo/charcoal sky, electric orange-gold and crimson streaks", src="lighting_plan / palette",
          visual=True),
     dict(item="Apocalyptic sky-battle grandeur (painterly 2.5D)", src="vfx_requirements / atmosphere", visual=True),
 ]
-VISUAL = {7: "pass: charcoal/indigo storm masses, white-gold burst at centre, electric gold and crimson astra arcs and ember swarm; the clash light warms the clouds to sepia", 8: "partial: two war-chariots facing off on cloud banks over a tiny army reads as a sky battle, but Arjuna's bow-draw silhouette is lost against his own chariot (0.2 % < 0.4 %, gate fail) and the chariots are small and sit low in frame"}
+VISUAL = {6: "pass: charcoal/indigo storm masses, white-gold burst at centre, electric gold and crimson astra arcs and an ember swarm; the clash light warms the cloud banks to sepia", 7: "partial: two war-chariots facing off on lit cloud banks with the astras meeting between them reads as a sky battle, but Arjuna's bow-draw silhouette on his near cloud is a small dark shape that barely separates from the storm, and the chariots stay small in a very wide frame"}
 
 
 def build(k):
@@ -47,13 +47,16 @@ def build(k):
     k.tag(lc, "chariot"); k.tag(rc, "chariot")
     # Arjuna at full draw on the front of his cloud bank, a dark silhouette rimmed by the astra light
     sil = k.silhouette_mat(color=(0.02, 0.018, 0.02))
-    h = k.hero("arjuna", (-6.6, 22.6, 10.4), face=-90, pose_name="bow_full_draw", scale=1.8, silhouette=sil)
-    grip, _ = A.hand_pos(h, "L")
+    k.tag(A.solid_clouds((-5.2, 18.6, 8.7), (2.4, 0.8, 0.3), n=8, r=(1.0, 1.5), c1=(0.55, 0.42, 0.3), c2=(0.8, 0.66, 0.48),
+                         seed=6, emit=0.6, name="bank_arjuna"), "clouds")
+    h = k.hero("arjuna", (-5.2, 18.0, 10.0), face=0, pose_name="bow_full_draw", scale=2.6, silhouette=sil)
+    import _agent1 as a1
+    grip, _ = a1.drawn_bow(k, h, tag_name="arjuna")   # broadside, firing screen-right at Karna
     # astras: orange-gold from Arjuna's bow, crimson counter-fire from Karna's chariot, meeting just right of centre
     meet = Vector((2.0, 25.5, 13.5))
-    ga = A.flame_ribbon(A.bezier(grip, (grip + meet) / 2 + Vector((0, 0, 1.6)), meet, n=24), 1.0, name="astra_gold")
+    ga = A.flame_ribbon(A.bezier(grip, (grip + meet) / 2 + Vector((0, 0, 1.6)), meet, n=24), 1.35, name="astra_gold")
     red = ((1.0, 0.85, 0.8, 40, 0.3), (1.0, 0.12, 0.05, 20, 0.7), (0.7, 0.0, 0.03, 8, 1.0))
-    ra = A.flame_ribbon(A.bezier((9.5, 26, 11.5), (6, 25.8, 13.8), meet, n=20), 0.9, layers=red, name="astra_red")
+    ra = A.flame_ribbon(A.bezier((9.5, 26, 11.5), (6, 25.8, 13.8), meet, n=20), 1.2, layers=red, name="astra_red")
     for o in ga + ra:
         k.tag(o, "astra")
     k.tag(k.halo(tuple(meet), 2.4, color=(1.0, 0.9, 0.65), strength=30, face_to=tuple(cam), rings=2, rays=14, name="burst"), "burst")

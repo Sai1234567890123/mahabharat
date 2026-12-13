@@ -13,7 +13,7 @@ CHECKLIST = [
     dict(item="Stark B&W graphic shrine contrasted with luminous cyan/magenta/gold dancer", src="lighting_plan", visual=True),
     dict(item="Experimental hybrid ink-blueprint architecture and iridescent shader figure", src="style / palette", visual=True),
 ]
-VISUAL = {4: "pending: ready for L4 render", 5: "pending: ready for L4 render"}
+VISUAL = {4: "partial: stark grey-white and ink-black shrine arches and path against a glowing figure reads as graphic dualism, but the figure is mostly pale cyan (magenta/gold only at the rims) and the shrine is mid-grey rather than paper-white", 5: "partial: posterized ink-outlined architecture reads as an ink blueprint and the emissive figure as a shader-driven apparition; no wireframe/UV-grid layer, and the dancer is the Krishna rig in a mudra hold (no female dancer rig exists)"}
 
 
 def _iridescent_mat():
@@ -32,7 +32,7 @@ def _iridescent_mat():
     ramp.color_ramp.elements[1].position = 0.85
     ramp.color_ramp.elements[1].color = (1.0, 0.82, 0.25, 1)
     em = nt.nodes.new("ShaderNodeEmission")
-    em.inputs["Strength"].default_value = 3.2
+    em.inputs["Strength"].default_value = 1.6   # anime style clips emission above ~3 to white
     nt.links.new(lw.outputs["Facing"], ramp.inputs["Fac"])
     nt.links.new(ramp.outputs["Color"], em.inputs["Color"])
     nt.links.new(em.outputs[0], out.inputs["Surface"])
@@ -74,7 +74,7 @@ def build(k):
 
     # Clean ink-blueprint lighting + neon rim accents on dancer
     k.sun(azimuth=-20, elevation=55, color=(0.95, 0.96, 1.0), strength=2.6, angle=6.0)
-    k.light("AREA", (0.0, -2.5, 3.5), color=(0.92, 0.95, 1.0), energy=350, size=5.0, target=(0, 5.5, 1.4))
+    k.light("AREA", (0.0, -2.5, 3.5), color=(0.92, 0.95, 1.0), energy=700, size=5.0, target=(0, 5.5, 1.4))
 
-    k.camera((0.0, -4.8, 1.45), (0.0, 5.5, 1.5), lens=30)
+    k.camera((0.0, -1.4, 1.4), (0.0, 5.5, 1.45), lens=30)
     k.post(bloom=0.55, bloom_threshold=0.85, posterize=14, ink=1.0, ink_color=(0.02, 0.02, 0.025), contrast=10, vignette=0.22)

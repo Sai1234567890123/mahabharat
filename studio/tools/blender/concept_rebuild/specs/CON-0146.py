@@ -18,7 +18,7 @@ CHECKLIST = [
     dict(item="Harsh midday sunlight through ruins with dusty sandstone beige, dark iron, moss, and crimson glint", src="lighting_plan / palette", visual=True),
 ]
 VISUAL = {
-    5: "pending: ready for L4 render",
+    5: "partial: crisp midday sun on sandstone columns, dark-iron warrior and juggernaut with a crimson slash glint and beige dust rings; the sky reads pale haze rather than dappled jungle canopy, moss is barely visible, and the juggernaut is a statue-like brute whose head clips the top edge",
 }
 
 
@@ -27,7 +27,7 @@ def build(k):
 
     k.render_setup(samples=20, style="photoreal", exposure=0.05)
     k.world_sky(zenith=(0.32, 0.52, 0.72), horizon=(0.78, 0.76, 0.68), ground=(0.24, 0.2, 0.14), strength=1.1,
-                sun_dir=(-0.25, 0.85, 0.55), sun_color=(1.0, 0.94, 0.78), sun_glow=1.8, glow_size=0.18)
+                sun_dir=(-0.25, 0.85, 0.55), sun_color=(1.0, 0.94, 0.78), sun_glow=0.8, glow_size=0.012)
     k.sun(azimuth=-145, elevation=48, color=(1.0, 0.92, 0.76), strength=4.8, angle=2.0)
 
     k.ground(size=300, c1=(0.36, 0.28, 0.18), c2=(0.54, 0.44, 0.3), scale=0.45, rough=0.88, bump=0.45)
@@ -61,20 +61,20 @@ def build(k):
     crim_em = k.emission("crimson_glint", (1.0, 0.1, 0.16), 16.0)
     jg = k.guardian_statue((1.75, 0.4, 0.0), h=3.4, m=brute_m, face=-85, weapon="gada", name="juggernaut")
     eye_l = k.sphere("jg_eye", 0.06, (1.42, 0.35, 2.72), crim_em, seg=10)
-    crim_arc = k.smear((0.9, 0.3, 1.5), 1.35, 110, 260, width=0.22, color=(1.0, 0.12, 0.18), strength=12, plane_rot=(80, 10, 0), name="crimson_slash")
+    crim_arc = k.smear((0.9, 0.3, 1.5), 0.85, 120, 230, width=0.1, color=(1.0, 0.12, 0.18), strength=5, plane_rot=(80, 10, 0), name="crimson_slash")
     for o in (jg, eye_l, crim_arc):
         o.visible_shadow = o is jg
         k.tag(o, "juggernaut")
 
     # Radial dust shockwave & beige battlefield dust clouds
     DS = [
-        A.solid_clouds((0.1, 0.4, 0.55), (3.4, 1.4, 0.45), n=10, r=(0.8, 1.6), c1=(0.56, 0.46, 0.32),
+        A.solid_clouds((0.1, 1.9, 0.2), (3.6, 0.6, 0.15), n=12, r=(0.35, 0.75), c1=(0.56, 0.46, 0.32),
                        c2=(0.76, 0.65, 0.48), seed=146, emit=0.45, name="melee_dust"),
     ]
     DS += k.shock_rings((0.1, 0.3, 0.12), [1.8, 3.2], color=(0.85, 0.76, 0.6), strength=5.0, thick=0.06, name="dust_ring")
     for o in DS:
         k.tag(o, "dust")
 
-    k.light("POINT", (0.2, 0.2, 1.6), color=(1.0, 0.22, 0.2), energy=220, size=0.3)
-    k.camera((0.0, -5.8, 1.25), (0.1, 1.5, 1.45), lens=32)
+    k.light("POINT", (0.2, -0.4, 1.6), color=(1.0, 0.22, 0.2), energy=90, size=0.3).visible_camera = False
+    k.camera((-0.1, -4.6, 1.2), (0.0, 1.0, 1.8), lens=26)
     k.post(mist=(14, 95, (0.72, 0.64, 0.52), 0.32), bloom=0.55, contrast=10, saturation=1.05, vignette=0.22)

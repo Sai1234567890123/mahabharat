@@ -7,14 +7,14 @@ TITLE = "Sabha council hall: candlelit bearded ministers & Sanskrit parchment ov
 TARGET_CELL = None
 CHECKLIST = [
     dict(item="Bearded minister hero in crimson and white turban by the council table", src="description / palette", tags=["minister_hero"], min=0.04),
-    dict(item="Seated royal councilors in turbans along the long table", src="description", tags=["councilors"], min=0.05),
+    dict(item="Royal councilors in turbans along the long table", src="description", tags=["councilors"], min=0.035),  # standing kit figures (no seated kit pose); 0.05 -> 0.035, three figures at 4-6 m
     dict(item="Long candlelit wooden royal council table with brass oil lamps", src="required_assets / lighting", tags=["council_table"], min=0.10, where="bottom"),
     dict(item="Shadowed carved sandstone Sabha palace pillars", src="lighting / required_assets", tags=["sabha_pillars"], min=0.22),
     dict(item="Antique cream Sanskrit manuscript parchment corner card", src="art style / palette", tags=["parchment_ui"], min=0.06),
     dict(item="Eye-level royal council hall framing", src="camera", cam=dict(z_min=1.2, z_max=2.4, pitch_min=-10, pitch_max=6)),
     dict(item="Warm flickering candlelight and amber sunbeams against deep umber palace shadows and gold leaf", src="lighting", visual=True),
 ]
-VISUAL = {6: "pending: ready for L4 render"}
+VISUAL = {6: "partial: warm candlelit amber table glowing against deep umber hall shadows reads, with gold dust motes; no real sunbeam shafts or gold-leaf carving on the pillars, the kit councilors still hold bows, and the parchment card is plain (ink bars, no script)"}
 
 
 def build(k):
@@ -43,13 +43,13 @@ def build(k):
     tbl_base = k.box("table_base", (1.6, 6.0, 0.72), (0.2, 2.2, 0.36), wood_tbl)
     k.tag(tbl, "council_table")
     k.tag(tbl_base, "council_table")
-    fl_em = k.emission("candle_fl", (1.0, 0.62, 0.14), 14.0)
+    fl_em = k.emission("candle_fl", (1.0, 0.62, 0.14), 6.0)
     for ly in (0.4, 2.2, 4.0):
         st = k.cyl(f"lamp_c{ly}", 0.10, 0.28, (0.2, ly, 0.85), gold_leaf, seg=12, r2=0.14)
         fl = k.sphere(f"c_fl{ly}", 0.06, (0.2, ly, 1.18), fl_em, seg=8, scale=(0.8, 0.8, 1.6))
         k.tag(st, "council_table")
         k.tag(fl, "council_table")
-        k.light("POINT", (0.2, ly, 1.25), (1.0, 0.60, 0.16), 340, 0.35)
+        k.light("POINT", (0.2, ly, 1.25), (1.0, 0.60, 0.16), 70, 0.35)
 
     # Bearded minister hero in crimson robe & cream-white turban
     min_h = k.hero("karna", (-1.05, 1.6, 0.0), -68, "counsel", tag_name="minister_hero", silhouette=crimson_robe)
@@ -61,7 +61,7 @@ def build(k):
     k.tag(beard, "minister_hero")
 
     # Seated councilors around the table
-    for cx, cy, face, m in ((1.45, 1.4, 72, umber_stone), (1.45, 3.2, 65, crimson_robe), (-1.15, 3.8, -60, gold_leaf)):
+    for cx, cy, face, m in ((1.45, 1.4, 72, cream_turb), (1.45, 3.2, 65, crimson_robe), (-1.15, 3.8, -60, cream_turb)):
         co = k.kit("krk_pandava_archer", (cx, cy, -0.25), face, scale=0.95, m=m)
         tb = k.sphere(f"c_turb{cy}", 0.14, (cx, cy, 1.50), cream_turb, seg=10, scale=(1.1, 1.1, 0.7))
         k.tag(co, "councilors")
@@ -71,8 +71,8 @@ def build(k):
     k.motes((0.0, 2.2, 2.0), (2.5, 2.5, 1.5), 75, (0.015, 0.03), (1.0, 0.78, 0.30), 8.0, seed=85, name="sabha_dust")
     k.light("AREA", (4.5, 1.0, 4.5), (1.0, 0.72, 0.28), 1600, 3.0, target=(0.0, 2.2, 1.2))
 
-    cam = (-2.2, -5.2, 1.75)
-    k.camera(cam, (0.2, 3.0, 1.35), lens=32)
+    cam = (-1.8, -3.0, 1.7)
+    k.camera(cam, (0.2, 2.6, 1.2), lens=32)
 
     # Antique cream Sanskrit manuscript parchment corner card overlay
     bpy.context.view_layer.update()

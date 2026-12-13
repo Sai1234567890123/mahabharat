@@ -18,7 +18,7 @@ CHECKLIST = [
     dict(item="Cool cerulean/slate sky backlight vs antique bronze armor and incandescent white-gold lightning", src="style lighting / palette", visual=True),
 ]
 VISUAL = {
-    5: "pending: ready for L4 render",
+    5: "partial: cool slate-cerulean sky and clouds against a bronze gada clash with a gold burst read well; the spark streaks look like rain and the ice-blue warrior is a flat kit soldier",
 }
 
 
@@ -26,12 +26,12 @@ def build(k):
     import _agent2 as A
 
     k.render_setup(samples=20, style="3d", exposure=0.0)
-    k.world_sky(zenith=(0.24, 0.42, 0.64), horizon=(0.74, 0.84, 0.92), ground=(0.14, 0.22, 0.34), strength=1.1,
-                sun_dir=(0.0, 1.0, 0.22), sun_color=(1.0, 0.94, 0.82), sun_glow=2.2, glow_size=0.18)
-    k.sun(azimuth=175, elevation=20, color=(0.95, 0.96, 1.0), strength=4.2, angle=2.5)
+    k.world_sky(zenith=(0.14, 0.28, 0.48), horizon=(0.5, 0.62, 0.74), ground=(0.14, 0.22, 0.34), strength=1.1,
+                sun_dir=(0.0, 1.0, 0.22), sun_color=(1.0, 0.94, 0.82), sun_glow=1.0, glow_size=0.02)
+    k.sun(azimuth=175, elevation=20, color=(0.95, 0.96, 1.0), strength=2.4, angle=2.5)
 
     # Dark slate-cerulean stone/cloud arena floor (avoids white void floor)
-    k.ground(size=300, c1=(0.14, 0.2, 0.3), c2=(0.24, 0.32, 0.44), scale=0.45, rough=0.75, bump=0.35)
+    k.ground(size=300, c1=(0.06, 0.08, 0.12), c2=(0.11, 0.14, 0.2), scale=0.45, rough=0.75, bump=0.35)
 
     # Left warrior (rigged) with bronze gada
     bronze = k.mat("clash_bronze", (0.58, 0.42, 0.18), rough=0.3, metal=0.88)
@@ -49,14 +49,14 @@ def build(k):
 
     # Blinding white-gold clash burst, lightning arcs & sparks at (0, 0.45, 1.86)
     cam = (0.0, -5.4, 1.05)
-    spark_em = k.emission("clash_gold", (1.0, 0.92, 0.55), 26.0)
+    spark_em = k.emission("clash_gold", (1.0, 0.92, 0.55), 6.0)
     FX = [
         k.sphere("clash_core", 0.14, (0.0, 0.45, 1.86), spark_em, seg=14),
-        k.halo((0.0, 0.45, 1.86), 0.95, color=(1.0, 0.9, 0.48), strength=16, face_to=cam, rings=2, rays=16, name="clash_halo"),
-        k.smear((0.0, 0.45, 1.86), 1.1, 25, 165, width=0.18, color=(1.0, 0.92, 0.62), strength=14, plane_rot=(85, 0, 0), name="parry_arc"),
-        A.embers((0.0, 0.45, 1.86), (1.8, 0.8, 1.2), n=140, color=(1.0, 0.85, 0.35), strength=24, seed=152, streak=0.14),
+        k.halo((0.0, 0.45, 1.86), 0.7, color=(1.0, 0.9, 0.48), strength=2.0, face_to=cam, rings=2, rays=16, name="clash_halo"),
+        k.smear((0.0, 0.45, 1.86), 1.1, 25, 165, width=0.12, color=(1.0, 0.92, 0.62), strength=3, plane_rot=(85, 0, 0), name="parry_arc"),
+        A.embers((0.0, 0.45, 1.86), (1.8, 0.8, 1.2), n=140, color=(1.0, 0.85, 0.35), strength=6, seed=152, streak=0.3),
     ]
-    FX += k.shock_rings((0.0, 0.5, 0.1), [2.0, 3.6], color=(0.75, 0.88, 1.0), strength=8.0, thick=0.05, name="arena_ring")
+    # (shock_rings dropped: their soft under-torus read as a white void floor)
     for o in FX:
         o.visible_shadow = False
         k.tag(o, "clash_fx")
@@ -69,8 +69,8 @@ def build(k):
     for o in (cl1, cl2):
         k.tag(o, "clouds")
 
-    k.light("POINT", (0.0, 0.25, 1.86), color=(1.0, 0.92, 0.58), energy=480, size=0.25)
+    k.light("POINT", (0.0, 0.25, 1.86), color=(1.0, 0.92, 0.58), energy=40, size=0.25)
     k.light("AREA", (0.0, -4.0, 2.5), color=(0.65, 0.8, 1.0), energy=150, size=3.5, target=(0, 0.6, 1.3))
 
     k.camera(cam, (0.0, 0.8, 1.45), lens=32)
-    k.post(mist=(14, 85, (0.58, 0.7, 0.84), 0.38), bloom=0.75, contrast=10, saturation=1.08, vignette=0.22)
+    k.post(mist=(14, 85, (0.5, 0.62, 0.76), 0.25), bloom=0.75, contrast=10, saturation=1.08, vignette=0.22)

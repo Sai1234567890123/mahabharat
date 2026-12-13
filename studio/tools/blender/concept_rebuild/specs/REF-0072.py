@@ -17,8 +17,8 @@ CHECKLIST = [
     dict(item="Flat cel shadows backlit by fireball orange, cyan flashes, toxic green glow", src="lighting", visual=True),
     dict(item="Palette mustard, slate blue, forest green, crimson cape, cyan, orange", src="palette", visual=True),
 ]
-TARGET_CELL = (1, 1)
-VISUAL = {}
+TARGET_CELL = None
+VISUAL = {6: "partial: flat cel shading with ink, orange fireball blobs, cyan lightning and the toxic green eye glow read; the sky is flat grey (no strong orange backlight) and the hero is still mostly a dark silhouette", 7: "partial: crimson cape, cyan, orange and forest green show; mustard yellow and slate blue are mostly missing (grey sky instead)"}
 
 
 def build(k):
@@ -28,9 +28,9 @@ def build(k):
     k.world_sky(zenith=(0.3, 0.3, 0.32), horizon=(0.6, 0.55, 0.48), ground=(0.2, 0.18, 0.16), strength=1.0)
     k.sun(azimuth=200, elevation=25, color=(1.0, 0.85, 0.65), strength=3.0)
     cam = Vector((0, -10, 0.5))
-    h = k.hero("arjuna", (1.2, -4.0, 3.6), face=200, pose_name="levitate", tag_name="hero")
+    h = k.hero("arjuna", (0.9, -6.2, 2.9), face=200, pose_name="levitate", tag_name="hero")
     cape = k.mat("cape_m", (0.55, 0.04, 0.04), 0.7)
-    cp = k.ribbon("cape", [(1.2, -3.7, 5.0), (1.7, -3.1, 4.2), (2.4, -2.6, 3.2)], [0.6, 0.9, 1.1], cape, up=(1, 0, 0))
+    cp = k.ribbon("cape", [(0.9, -5.9, 4.3), (1.4, -5.3, 3.5), (2.1, -4.8, 2.5)], [0.6, 0.9, 1.1], cape, up=(1, 0, 0))
     k.tag(cp, "hero")
     dark = k.mat("giant_m", (0.05, 0.035, 0.05), 0.6)
     g = _s2.figure(k, (-6, 10, -4), dark, face=150, h=24, pose="arm_fwd", name="giant", crown=True)
@@ -54,5 +54,8 @@ def build(k):
                           name="smoke", emit=0.5)
     k.tag(sm, "smoke")
     k.motes((0, 6, 6), (6, 3, 5), n=60, r=(0.05, 0.12), color=(1.0, 0.7, 0.2), strength=8, seed=3, name="sparks")
+    fill = k.light("POINT", (0.4, -8.4, 2.2), color=(1.0, 0.85, 0.7), energy=250, size=0.5)
+    fill.visible_camera = False
+    fill.visible_glossy = False
     k.camera(tuple(cam), (0, 6, 8.5), lens=24)
     k.post(bloom=0.5, bloom_threshold=1.0, posterize=8, ink=0.9, vignette=0.2, contrast=6)

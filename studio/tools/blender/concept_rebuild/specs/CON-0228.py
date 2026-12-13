@@ -14,7 +14,7 @@ CHECKLIST = [
     dict(item="Slight high-angle cliffside POV looking outward over clouds", src="camera_plan", cam=dict(lens_max=34)),
     dict(item="Low-angle golden-hour raking sunset from screen left sculpting grass & clouds", src="lighting_plan", visual=True),
 ]
-VISUAL = {6: "pending: ready for L4 render"}
+VISUAL = {6: "partial: the sun comes from screen left with long shadows on the ledge and a warm cloud sea, but the sky reads pale grey-cream rather than golden-hour amber, and the peaks are faceted low-poly domes"}
 
 
 def _dog(k, loc, m):
@@ -34,12 +34,18 @@ def _dog(k, loc, m):
     return d
 
 
+def _sink(o, z):
+    """k.mountains ignores the centre z: drop the joined mesh so its base hides under the cloud sea"""
+    o.location.z = z
+    return o
+
+
 def build(k):
     import bpy
     import _agent3
     k.render_setup(samples=20, style="painterly", exposure=-0.1)
     k.world_sky(zenith=(0.14, 0.24, 0.52), horizon=(0.86, 0.62, 0.38), ground=(0.06, 0.08, 0.12),
-                strength=0.9, sun_dir=(-0.75, 0.65, 0.15), sun_color=(1.0, 0.78, 0.42), sun_glow=1.4, glow_size=0.22)
+                strength=0.9, sun_dir=(-0.75, 0.65, 0.15), sun_color=(1.0, 0.78, 0.42), sun_glow=1.4, glow_size=0.015)
 
     # Grassy rocky cliff ledge foreground + prayer flags
     grass_m = k.mat_noise("alpine_grass", (0.12, 0.16, 0.06), (0.38, 0.32, 0.10), scale=2.2, rough=0.85, bump=0.4)
@@ -67,15 +73,17 @@ def build(k):
 
     # Vast Himalayan valley cloud sea & cobalt-indigo peaks
     peak_m = k.mat_noise("cobalt_peaks", (0.06, 0.10, 0.24), (0.16, 0.22, 0.42), scale=0.06, rough=0.88, bump=0.45)
-    cloud_m = k.mat("cumulus_sun", (0.96, 0.86, 0.72), rough=0.9, emit=(0.9, 0.75, 0.55), emit_strength=0.25)
-    k.tag(k.mountains((0, 95, -18), 260, 48, depth=40, m=peak_m, seed=8, peaks=9), "valley")
+    cloud_m = k.mat("cumulus_sun", (1.0, 0.84, 0.62), rough=0.9, emit=(1.0, 0.74, 0.46), emit_strength=0.45)
+    k.tag(_sink(k.mountains((0, 95, -18), 260, 48, depth=40, m=peak_m, seed=8, peaks=9), -18.0), "valley")
     k.tag(k.plane("cloud_sea", 280, 200, (0, 65, -8.5), cloud_m), "valley")
 
     # Distant ivory hilltop monastery on right-third ridge
-    ridge_r = k.box("mon_ridge", (18, 16, 20), (14, 42, -6), peak_m)
+    import _agent4 as B
+    ridge_r = B.rock_mass(k, "mon_ridge", (14, 42, -6), (10, 8, 10.5), peak_m, disp=1.2, size=4.0, seed=5, flat_top=0.7)  # flat crown at z~1.35
     ivory = k.mat("monastery_ivory", (0.88, 0.84, 0.76), rough=0.65)
-    mon_spire = k.spire((13.0, 40.0, 4.0), h=9.5, r=2.2, m=ivory, tiers=6, name="monastery_spire")
-    mon_walls = k.city_blocks((13.0, 40.0, 4.0), (5.0, 4.0), n=12, h=(2.0, 4.2), m=ivory, seed=3)
+    mon_spire = k.spire((13.0, 40.0, 1.2), h=9.5, r=2.2, m=ivory, tiers=6, name="monastery_spire")
+    mon_walls = k.city_blocks((13.0, 40.0), (3.0, 2.5), n=10, h=(2.0, 4.2), m=ivory, seed=3)
+    mon_walls.location.z += 1.2  # city_blocks takes a 2-tuple centre and builds at z=0
     for o in (ridge_r, mon_spire, mon_walls):
         k.tag(o, "monastery")
 
@@ -84,4 +92,4 @@ def build(k):
     k.light("AREA", (4.0, -2.0, 5.0), color=(0.45, 0.62, 0.92), energy=350, size=5.0, target=(-1.5, 1.2, 1.0))
 
     k.camera((-1.0, -3.8, 2.2), (2.0, 14.0, 1.2), lens=26)
-    k.post(mist=(22, 140, (0.78, 0.68, 0.56), 0.45), bloom=0.45, bloom_threshold=0.88, kuwahara=4, ink=0.55, contrast=8, vignette=0.2)
+    k.post(mist=(22, 140, (0.95, 0.7, 0.45), 0.35), bloom=0.45, bloom_threshold=0.88, kuwahara=4, ink=0.55, contrast=8, vignette=0.2)

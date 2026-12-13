@@ -20,7 +20,7 @@ CHECKLIST = [
          visual=True),
     dict(item="Kinetic suspended-animation release beat", src="vfx_requirements", visual=True),
 ]
-VISUAL = {6: "partial: crisp late-afternoon sun, sand-ochre ground, pale blue sky and ridge, leather-brown dust plume; shadows read but are not very long", 7: "partial: chariot and white team at full gallop with the team lifted off the ground reads kinetic, but Arjuna is small under the canopy and his bow hides behind the canopy post (bow < 0.1 %, gate fail); the kit chariot's own driver figure also stands in the car"}
+VISUAL = {6: "partial: crisp low sun, sand-ochre ground, pale blue sky and ridge, leather-brown dust bank behind the car; shadows read but are short and soft, not long raking ones", 7: "partial: chariot and white team at full gallop with the team lifted off the ground reads kinetic and the drawn Gandiva shows as a pale arc at the rear of the car, but Arjuna is small and half hidden by the canopy post, and the kit chariot's own driver figures also stand in the car"}
 
 
 def build(k):
@@ -40,7 +40,7 @@ def build(k):
     tm.rotation_euler.y = math.radians(-4)
     k.tag(tm, "horses")
     # Arjuna on the deck at the release, aiming forward and a little toward the lens
-    h = k.hero("arjuna", (-1.1, -1.05, 1.3), face=60, pose_name="bow_full_draw", scale=1.0)
+    h = k.hero("arjuna", (-1.4, -0.95, 1.3), face=-30, pose_name="bow_full_draw", scale=1.0)   # fires along +X (direction of travel): bow broadside to the lens
     f = bpy.context.scene.frame_current
     bow = Bow.gandiva(); bow.attach(h); bow.draw_to(moves.bow_string_point(h), f)
     k.tag(bow.obj, "bow")
@@ -56,5 +56,5 @@ def build(k):
     # far steppe ridge and a distant enemy line
     k.mountains((0, 160, 0), 500, 18, m=k.mat("ridge", (0.45, 0.5, 0.6), rough=1.0), seed=3)
     k.soldier_line(-40, 40, 55, 24, kind="krk_kaurava_cavalry", m=k.silhouette_mat(color=(0.2, 0.17, 0.14)), seed=6)
-    k.camera((1.0, -12.5, 2.3), (1.0, 0, 1.7), lens=40)
+    k.camera((1.5, -13.0, 2.3), (1.5, 0, 1.8), lens=45)
     k.post(mist=(30, 200, (0.75, 0.75, 0.75), 0.25), saturation=1.05, contrast=8, vignette=0.2)

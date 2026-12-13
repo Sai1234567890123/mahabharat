@@ -15,10 +15,11 @@ CHECKLIST = [
     dict(item="Twilight slate-blue dusk pierced by electric-cyan flame and neon rim lights", src="lighting_plan / style", visual=True),
     dict(item="Stylized 2.5D Arcane/Spider-Verse projection look with warm city pinpoints", src="style / palette", visual=True),
 ]
-VISUAL = {5: "pending: ready for L4 render", 6: "pending: ready for L4 render"}
+VISUAL = {5: "partial: slate-blue dusk sky and an electric-cyan flame with rings below read, but the gantry is a near-black mass and the two navy champions on its deck do not separate from it at thumbnail size", 6: "fail: reads as dark 3D with ink rather than a 2.5D projection look; only a few warm/magenta city pinpoints show and the city blocks are lost in shadow"}
 
 
 def build(k):
+    import _agent5
     import bpy
     import _agent3
     rnd = random.Random(220)
@@ -30,7 +31,7 @@ def build(k):
     ground_m = k.mat("city_ground", (0.025, 0.03, 0.065), rough=0.85)
     c_objs = [
         k.plane("city_floor", 320, 320, (0, 50, -18), ground_m),
-        k.city_blocks((0, 42, -18), (45, 34), n=120, h=(4, 18), m=city_m, avoid=[(0, 26, 12)], seed=9),
+        _agent5.city_blocks_z(k, (0, 50, -18), (45, 28), n=120, h=(4, 18), m=city_m, avoid=[(0, 26, 12)], seed=9),
         k.torus("arena_bowl", 12.5, 2.2, (0, 26, -16.5), city_m, seg=48, minor=10, scale=(1.2, 1.0, 0.6)),
     ]
     # Warm & neon city light pinpoints
@@ -53,6 +54,8 @@ def build(k):
     ]
     for x in range(-10, 12, 2):
         for y_s in (6.4, 8.6):
+            if y_s == 6.4 and -5 <= x <= 3:
+                continue  # open the near side mid-span so the champions on the deck are not hidden behind struts
             g_objs.append(k.box(f"strut_v_{x}_{y_s}", (0.28, 0.28, 4.0), (x, y_s, 1.2), steel))
             g_objs.append(k.box(f"strut_d_{x}_{y_s}", (0.22, 0.22, 4.4), (x + 1.0, y_s, 1.2), steel, rot=(0, 26, 0)))
     for o in g_objs:
@@ -60,17 +63,19 @@ def build(k):
 
     # Two tiny silhouetted champions atop the gantry
     navy_sil = k.silhouette_mat("champ_sil", (0.018, 0.02, 0.045))
-    c1 = k.hero("karna", (-1.8, 7.5, 1.52), face=-90, pose_name="stand", scale=0.88, tag_name="champions", silhouette=navy_sil)
+    c1 = k.hero("karna", (-3.0, 7.5, 1.52), face=-90, pose_name="stand", scale=1.0, tag_name="champions", silhouette=navy_sil)
     c1.key_all(bpy.context.scene.frame_current)
     bpy.context.view_layer.update()
     _agent3.no_hero_subsurf()
-    c2 = k.kit("krk_kaurava_soldier_b", (1.8, 7.5, 1.52), face=90, scale=0.88, m=navy_sil)
+    c2 = k.kit("krk_kaurava_soldier_b", (-1.2, 7.5, 1.52), face=90, scale=1.0, m=navy_sil)
     k.tag(c2, "champions")
 
     # Blazing electric-cyan holographic arena flame erupting from stadium center
-    cam_pos = (-4.5, -5.5, 5.2)
-    cy_halo = k.halo((0, 26, -9.5), 6.5, (0.18, 0.88, 1.0), strength=14.0, face_to=cam_pos, rings=2, rays=12, name="arena_flame")
-    cy_core = k.cyl("flame_pillar", 1.8, 14.0, (0, 26, -16.5), k.glow_falloff("flame_core", (0.25, 0.92, 1.0), 10.0, 1.2), seg=16, r2=0.3)
+    cam_pos = (-3.5, -1.5, 4.6)  # closer so the champions read; they silhouette against the cyan flame below
+    # flat emissive rings round the stadium instead of a face-on k.halo (renders as a solid disc)
+    ring_em = k.emission("arena_ring", (0.18, 0.88, 1.0), 3.0)
+    cy_halo = k.join([k.torus(f"arena_ring{i}", rr, 0.32, (0, 26, -15.5 + i * 1.5), ring_em, seg=64, minor=6) for i, rr in enumerate((5.0, 7.5, 10.0))], "arena_flame")
+    cy_core = k.cyl("flame_pillar", 3.0, 14.0, (0, 26, -16.5), k.glow_falloff("flame_core", (0.25, 0.92, 1.0), 1.6, 1.2), seg=16, r2=0.3)
     cy_core.visible_shadow = False
     k.tag(cy_halo, "flame"); k.tag(cy_core, "flame")
 

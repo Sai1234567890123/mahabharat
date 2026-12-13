@@ -14,7 +14,7 @@ CHECKLIST = [
     dict(item="Locked-off eye-level wide full-body framing", src="camera", cam=dict(z_min=1.0, z_max=2.2, pitch_min=-5, pitch_max=6)),
     dict(item="Flat even overcast daylight with soft shadows across lawn and olive trees", src="lighting", visual=True),
 ]
-VISUAL = {5: "pending: ready for L4 render"}
+VISUAL = {5: "partial: grey overcast sky and soft shadows read as flat daylight, but the canopy renders brighter green than deep olive"}
 
 
 def _polka_mat(name):
@@ -48,7 +48,7 @@ def build(k):
     # Fresh green grass lawn
     lawn_m = k.mat_noise("fresh_lawn", (0.10, 0.34, 0.08), (0.20, 0.50, 0.12), scale=1.5, rough=0.88, bump=0.35)
     lawn = k.plane("green_lawn", 90.0, 90.0, (0.0, 14.0, 0.0), lawn_m)
-    gr = k.grass((0.0, 2.0, 0.0), (10.0, 8.0), n=3200, h=(0.12, 0.28), m=lawn_m, seed=90)
+    gr = k.grass((0.0, 1.0), (9.0, 6.0), n=5000, h=(0.04, 0.09), m=lawn_m, seed=90, lean=0.15)
     k.tag(lawn, "green_lawn")
     k.tag(gr, "green_lawn")
 
@@ -56,7 +56,7 @@ def build(k):
     bark = k.mat_noise("ol_bark", (0.14, 0.11, 0.07), (0.24, 0.18, 0.11), scale=3.5, rough=0.9)
     olive_leaf = k.mat_noise("olive_tree", (0.08, 0.16, 0.05), (0.16, 0.28, 0.08), scale=2.2, rough=0.8)
     for tx, ty, sd in ((-7.5, 11.0, 1), (-2.8, 13.5, 2), (3.2, 13.0, 3), (7.8, 11.5, 4)):
-        tr, lf = k.tree((tx, ty, 0.0), h=9.5, trunk_r=0.45, canopy_r=4.6, bark=bark, leaf=olive_leaf, seed=sd, roots=4, name=f"otree{sd}")
+        tr, lf = k.tree((tx, ty, 0.0), h=6.2, trunk_r=0.38, canopy_r=3.6, bark=bark, leaf=olive_leaf, seed=sd, roots=4, name=f"otree{sd}")
         k.tag(tr, "tree_line")
         k.tag(lf, "tree_line")
 
@@ -64,16 +64,22 @@ def build(k):
     white_sc = k.mat("white_krishna_sc", (0.86, 0.87, 0.88), rough=0.45)
     ped = k.box("sc_ped", (1.8, 1.8, 1.1), (0.0, 9.5, 0.55), white_sc)
     statue = k.guardian_statue((0.0, 9.5, 1.1), h=3.4, m=white_sc, face=0.0, weapon="none", name="white_sculpture")
+    # statue sits ~8 m back; mins below are for a 16:9 full-body duo frame
     k.tag(ped, "white_sculpture")
     k.tag(statue, "white_sculpture")
 
     # Two matching dancers in dark charcoal polka-dot attire performing Raas-leela mudra & stance
     polka = _polka_mat("dance_polka")
-    d1 = k.hero("krishna", (-1.15, 1.6, 0.0), -12, "mudra", tag_name="dancers", silhouette=polka)
+    # one rig, baked and repeated so the duo truly matches (one-rig rule)
+    import bpy, _agent2 as B
+    d1 = k.hero("krishna", (-1.0, 0.0, 0.0), -12, "mudra", tag_name="dancers", silhouette=polka)
     A.slim(d1, 1)
-    d2 = k.kit("krk_pandava_archer", (1.15, 1.6, 0.0), 14, scale=0.96, m=polka)
-    k.tag(d2, "dancers")
+    bpy.context.view_layer.update()
+    meshes = B.bake_hero(d1)
+    d2 = B.place_baked(meshes, (1.0, 0.0, 0.0), face=24, name="dancer2")
+    for o in d2.children:
+        k.tag(o, "dancers")
 
     k.light("AREA", (0.0, -4.0, 8.0), (0.96, 0.98, 1.0), 1400, 8.0, target=(0.0, 3.0, 1.2))
-    k.camera((0.0, -7.2, 1.45), (0.0, 4.0, 1.35), lens=34)
+    k.camera((0.0, -5.6, 1.4), (0.0, 4.0, 1.5), lens=34)
     k.post(contrast=4, saturation=1.08, vignette=0.10)

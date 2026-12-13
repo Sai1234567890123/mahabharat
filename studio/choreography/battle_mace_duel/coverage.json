@@ -1,0 +1,635 @@
+{
+ "sequence": "battle_mace_duel",
+ "episode": "s6e22_the_mace",
+ "scene": "sc10",
+ "fps": 24,
+ "duration_s": 90,
+ "frame_convention": "frame_in = t_in*24, frame_out = t_out*24 - 1 (inclusive; Blender frame 0 = t 0.0). Cuts fall exactly on t_out.",
+ "units": "metres, Z up, duel ground centre at origin, ring radius 9 m",
+ "axis_of_action": "180-degree line = the world X axis (the line between the fighters). Every camera stays at y < 0 looking toward +Y, so +X is frame-right: Bhima (x<0) is always frame-LEFT, Duryodhana (x>0) frame-RIGHT. The overhead (E22-10-02a) uses up-vector +Y to keep the same left/right. Mandalas: Bhima's circle centred (-3,0), Duryodhana's (+3,0).",
+ "eye_height_m": {
+  "bhima": 1.86,
+  "duryodhana": 1.75
+ },
+ "handoff": "45.0 s (frame 1080): both GUARD, Bhima (-1.75,0,0) facing +X, Duryodhana (+1.75,0,0) facing -X; first frame of E22-10-04a.",
+ "impact_frames": "each impact is a cut: the incoming shot opens on 2 flat-colour frames (white then gold or black).",
+ "shots": [
+  {
+   "id": "E22-10-01a",
+   "anchor": "E22-10-01",
+   "beat": "B1",
+   "t_in": 0.0,
+   "t_out": 4.0,
+   "shot_type": "extreme wide (the big wide)",
+   "lens_mm": 24,
+   "cam_pos": [
+    0,
+    -16,
+    5.5
+   ],
+   "cam_target": [
+    0,
+    1,
+    1.0
+   ],
+   "camera_move": "locked, slight crane down",
+   "framing": "Whole duel ground and ring of seated kings; watchers as dark foreground silhouettes along the bottom edge; Balarama seated back centre (+Y); Bhima tiny frame-left at x=-8, Duryodhana frame-right at x=+8. Sky and Sarasvati are painted plates.",
+   "action": "Both raise maces and roar; first steps of the bull-charge.",
+   "sound": "Low wind, the ring murmurs, two roars.",
+   "impact_frames": [],
+   "frame_in": 0,
+   "frame_out": 95,
+   "route": "3d"
+  },
+  {
+   "id": "E22-10-01b",
+   "anchor": "E22-10-01",
+   "beat": "B1",
+   "t_in": 4.0,
+   "t_out": 9.0,
+   "shot_type": "wide action, low tracking",
+   "lens_mm": 32,
+   "cam_pos": [
+    -5.0,
+    -6.0,
+    0.6
+   ],
+   "cam_target": [
+    -3.0,
+    0,
+    1.4
+   ],
+   "camera_move": "truck right along -Y at 0.6 m, whip pan to centre at 7.0 s, speed ramp 7.5-8.9 s",
+   "framing": "Low to the ground, dust kicked at lens; Bhima drives in from frame-left, Duryodhana enters frame-right after the whip pan; both maces cocked high.",
+   "action": "Both charge like bulls and close to the centre; at 8.9 s both maces swing in on the same arc.",
+   "sound": "Charge roars, pounding bare feet, rising whoosh into the ramp.",
+   "impact_frames": [],
+   "frame_in": 96,
+   "frame_out": 215,
+   "route": "3d"
+  },
+  {
+   "id": "E22-10-01c",
+   "anchor": "E22-10-01",
+   "beat": "B1",
+   "t_in": 9.0,
+   "t_out": 15.0,
+   "shot_type": "medium wide two-shot",
+   "lens_mm": 32,
+   "cam_pos": [
+    0,
+    -7.0,
+    1.2
+   ],
+   "cam_target": [
+    0,
+    0,
+    1.6
+   ],
+   "camera_move": "opens on impact frames, then locked with a camera shake on the hit, slow push in",
+   "framing": "Maces crossed at frame centre (origin, ~1.9 m high) in a flare of sparks; Bhima LEFT, Duryodhana RIGHT; 9:16 centre band holds both mace heads.",
+   "action": "IMPACT 9.0 s: frames 216 white flat, 217 gold flat, then sparks and a dust shockwave; both recoil to x=+/-3.0 and begin to circle apart.",
+   "sound": "Iron thunderclap, sparks crackle, ring gasps.",
+   "impact_frames": [
+    216,
+    217
+   ],
+   "frame_in": 216,
+   "frame_out": 359,
+   "route": "3d"
+  },
+  {
+   "id": "E22-10-02a",
+   "anchor": "E22-10-02",
+   "beat": "B2",
+   "t_in": 15.0,
+   "t_out": 22.0,
+   "shot_type": "overhead top-down",
+   "lens_mm": 28,
+   "cam_pos": [
+    0,
+    0,
+    18.0
+   ],
+   "cam_target": [
+    0,
+    0,
+    0
+   ],
+   "camera_move": "locked overhead, camera up-vector = +Y so +X reads frame-right; slow rotation 0",
+   "framing": "Two dust circles drawn by their feet: Bhima's LEFT mandala centred (-3,0), counter-clockwise; Duryodhana's RIGHT mandala centred (+3,0), clockwise; radius ~1.5 m; maces read as two dark lines.",
+   "action": "Circling, advancing, receding; Bhima stays on x<0, Duryodhana on x>0.",
+   "sound": "Footfalls on firm ground, breath, a whirled mace.",
+   "impact_frames": [],
+   "frame_in": 360,
+   "frame_out": 527,
+   "route": "3d"
+  },
+  {
+   "id": "E22-10-02b",
+   "anchor": "E22-10-02",
+   "beat": "B2",
+   "t_in": 22.0,
+   "t_out": 26.0,
+   "shot_type": "descending orbit, wide to medium wide",
+   "lens_mm": 28,
+   "cam_pos": [
+    -6.0,
+    -8.0,
+    6.0
+   ],
+   "cam_target": [
+    0,
+    0,
+    1.2
+   ],
+   "camera_move": "crane down and orbit on the -Y half only: from (-6,-8,6) to (4,-7,1.3); never crosses y=0",
+   "framing": "Both full-figure; ground-level end frame with Bhima LEFT, Duryodhana RIGHT; watchers soft in background.",
+   "action": "Feints and recoveries: Duryodhana feints high at 23.5 s, Bhima checks; Bhima steps in at 25.0 s, Duryodhana recedes.",
+   "sound": "Footfalls, mace whirr, a feint grunt.",
+   "impact_frames": [],
+   "frame_in": 528,
+   "frame_out": 623,
+   "route": "3d"
+  },
+  {
+   "id": "E22-10-02c",
+   "anchor": "E22-10-02",
+   "beat": "B2",
+   "t_in": 26.0,
+   "t_out": 28.0,
+   "shot_type": "over-the-shoulder MCU on Bhima (hero close-up)",
+   "lens_mm": 85,
+   "cam_pos": [
+    2.3,
+    -0.8,
+    1.8
+   ],
+   "cam_target": [
+    -2.3,
+    0,
+    1.86
+   ],
+   "camera_move": "locked, slight drift",
+   "framing": "Duryodhana's right shoulder and mace soft frame-right foreground; Bhima's face and mace head sharp frame-left; eyes on Duryodhana.",
+   "action": "Bhima watches for a lapse; brows draw together.",
+   "sound": "Breath, distant crowd hush.",
+   "impact_frames": [],
+   "frame_in": 624,
+   "frame_out": 671,
+   "route": "3d"
+  },
+  {
+   "id": "E22-10-02d",
+   "anchor": "E22-10-02",
+   "beat": "B2",
+   "t_in": 28.0,
+   "t_out": 30.0,
+   "shot_type": "over-the-shoulder MCU on Duryodhana (hero close-up)",
+   "lens_mm": 85,
+   "cam_pos": [
+    -2.3,
+    -0.8,
+    1.85
+   ],
+   "cam_target": [
+    2.3,
+    0,
+    1.75
+   ],
+   "camera_move": "locked, slight drift; cut on his step in at 30.0 s",
+   "framing": "Bhima's left shoulder and crown soft frame-left foreground; Duryodhana's face sharp frame-right, eyes left.",
+   "action": "Duryodhana smiles, shifts grip, steps in on 30.0 s.",
+   "sound": "Breath, a leather grip creak.",
+   "impact_frames": [],
+   "frame_in": 672,
+   "frame_out": 719,
+   "route": "3d"
+  },
+  {
+   "id": "E22-10-03a",
+   "anchor": "E22-10-03",
+   "beat": "B3",
+   "t_in": 30.0,
+   "t_out": 36.0,
+   "shot_type": "medium two-shot",
+   "lens_mm": 50,
+   "cam_pos": [
+    0,
+    -6.5,
+    1.6
+   ],
+   "cam_target": [
+    0,
+    0,
+    1.6
+   ],
+   "camera_move": "locked",
+   "framing": "Both knee-up; they close to x=-1.75 / +1.6; Duryodhana raises the round mace high over his right shoulder.",
+   "action": "Closing; Duryodhana gathers the head blow (wind-up peaks 37.0 s).",
+   "sound": "Footfalls slow, crowd quiet.",
+   "impact_frames": [],
+   "frame_in": 720,
+   "frame_out": 863,
+   "route": "3d"
+  },
+  {
+   "id": "E22-10-03b",
+   "anchor": "E22-10-03",
+   "beat": "B3",
+   "t_in": 36.0,
+   "t_out": 38.0,
+   "shot_type": "medium close-up on Bhima",
+   "lens_mm": 50,
+   "cam_pos": [
+    -0.9,
+    -3.0,
+    1.85
+   ],
+   "cam_target": [
+    -1.75,
+    0,
+    1.86
+   ],
+   "camera_move": "locked; Duryodhana's mace enters frame-right on the downswing",
+   "framing": "Bhima's head and shoulders frame-left-of-centre, the round mace head streaking in from frame-right.",
+   "action": "The downswing; cut on contact at 38.0 s.",
+   "sound": "Rising whoosh.",
+   "impact_frames": [],
+   "frame_in": 864,
+   "frame_out": 911,
+   "route": "3d"
+  },
+  {
+   "id": "E22-10-03c",
+   "anchor": "E22-10-03",
+   "beat": "B3",
+   "t_in": 38.0,
+   "t_out": 42.0,
+   "shot_type": "medium shot to extreme close-up (hero close-up)",
+   "lens_mm": 50,
+   "cam_pos": [
+    -0.9,
+    -3.2,
+    1.85
+   ],
+   "cam_target": [
+    -1.75,
+    0,
+    1.86
+   ],
+   "camera_move": "locked, then snap zoom 50 mm -> 135 mm at 40.0 s onto Bhima's eyes",
+   "framing": "Opens on impact frames; sparks glance off the crown; Bhima does not move an inch. No blood: a dark sheen at the brow only, kept off-light. Ends on his unmoved eyes.",
+   "action": "IMPACT 38.0 s: frame 912 white flat, 913 black flat; the mace glances off; Bhima stands like a mountain.",
+   "sound": "Crack of iron on bronze, then sudden silence.",
+   "impact_frames": [
+    912,
+    913
+   ],
+   "frame_in": 912,
+   "frame_out": 1007,
+   "route": "3d"
+  },
+  {
+   "id": "E22-10-03d",
+   "anchor": "E22-10-03",
+   "beat": "B3",
+   "t_in": 42.0,
+   "t_out": 45.0,
+   "shot_type": "wide reaction (watchers)",
+   "lens_mm": 35,
+   "cam_pos": [
+    2.0,
+    -12.5,
+    2.2
+   ],
+   "cam_target": [
+    0,
+    0,
+    1.3
+   ],
+   "camera_move": "slow push in, ends locked on the 45.0 s handoff",
+   "framing": "Seated kings and Pandavas soft in foreground, turning to each other; the two fighters in mid ground, Bhima LEFT, Duryodhana RIGHT, settling into GUARD at (-1.75,0,0) and (+1.75,0,0).",
+   "action": "The watchers wonder; both fighters back off and set GUARD (handoff pose, frame 1080 is the first frame of the next shot).",
+   "sound": "Crowd gasp and murmur.",
+   "impact_frames": [],
+   "frame_in": 1008,
+   "frame_out": 1079,
+   "route": "3d"
+  },
+  {
+   "id": "E22-10-04a",
+   "anchor": "E22-10-04",
+   "beat": "B4",
+   "t_in": 45.0,
+   "t_out": 50.0,
+   "shot_type": "medium wide two-shot",
+   "lens_mm": 35,
+   "cam_pos": [
+    0,
+    -7.0,
+    1.4
+   ],
+   "cam_target": [
+    0,
+    0,
+    1.4
+   ],
+   "camera_move": "locked on the guard, then tracking left with Bhima from 48.0 s",
+   "framing": "Symmetrical handoff frame: both in GUARD, maces two-handed, heads up near the right shoulder; Bhima LEFT, Duryodhana RIGHT.",
+   "action": "Bhima rears back and hurls his mace on 50.0 s (cut on the release).",
+   "sound": "Silence, Bhima's roar on the throw.",
+   "impact_frames": [],
+   "frame_in": 1080,
+   "frame_out": 1199,
+   "route": "3d"
+  },
+  {
+   "id": "E22-10-04b",
+   "anchor": "E22-10-04",
+   "beat": "B4",
+   "t_in": 50.0,
+   "t_out": 53.5,
+   "shot_type": "wide action, tracking",
+   "lens_mm": 35,
+   "cam_pos": [
+    -1.0,
+    -6.5,
+    1.0
+   ],
+   "cam_target": [
+    1.5,
+    0,
+    1.2
+   ],
+   "camera_move": "track right with the flying mace, then follow Duryodhana's leap and land",
+   "framing": "The octagonal mace flies frame-left to frame-right; Duryodhana airborne at 51.0 s (Kausika move) jumping aside toward +Y; the mace slams the ground where he stood, earth jumping; he lands at (0.0,1.0), still frame-right of Bhima, and drives in.",
+   "action": "Jump at 51.0 s; mace hits ground 51.25 s (frame 1230 dust burst); Duryodhana lands 52.6 s and swings at Bhima's chest; cut on contact 53.5 s.",
+   "sound": "Whoosh, ground boom, a heavy landing.",
+   "impact_frames": [
+    1230
+   ],
+   "frame_in": 1200,
+   "frame_out": 1283,
+   "route": "3d"
+  },
+  {
+   "id": "E22-10-04c",
+   "anchor": "E22-10-04",
+   "beat": "B4",
+   "t_in": 53.5,
+   "t_out": 57.0,
+   "shot_type": "medium shot on Bhima",
+   "lens_mm": 40,
+   "cam_pos": [
+    -1.4,
+    -3.4,
+    1.5
+   ],
+   "cam_target": [
+    -1.9,
+    0,
+    1.5
+   ],
+   "camera_move": "opens on impact frames, handheld shake, drift back with the stagger",
+   "framing": "Bhima frame-left, chest square to camera at 3/4; the round mace recoiling out frame-right; no wound shown.",
+   "action": "IMPACT 53.5 s: frame 1284 white flat, 1285 gold flat; Bhima staggers back to x=-2.4 and stands stupefied.",
+   "sound": "Heavy thud, a groan from the Pandava side.",
+   "impact_frames": [
+    1284,
+    1285
+   ],
+   "frame_in": 1284,
+   "frame_out": 1367,
+   "route": "3d"
+  },
+  {
+   "id": "E22-10-04d",
+   "anchor": "E22-10-04",
+   "beat": "B4",
+   "t_in": 57.0,
+   "t_out": 60.0,
+   "shot_type": "wide with watchers",
+   "lens_mm": 35,
+   "cam_pos": [
+    -4.0,
+    -12.0,
+    2.0
+   ],
+   "cam_target": [
+    -0.5,
+    0,
+    1.2
+   ],
+   "camera_move": "locked",
+   "framing": "Pandavas at the ring edge frame-left foreground; Bhima recovering mid frame-left; Duryodhana gives ground to x=+2.5, frame-right.",
+   "action": "Bhima shakes off the daze, strides to his mace (lying at (+1.2,-0.6)) and takes it up while Duryodhana gives ground clockwise to (+2.8,1.0); both reset to (-0.8,0) and (+0.8,0) by 60.0 s. Bhima stays left of Duryodhana throughout.",
+   "sound": "Pandava side groans, then silence.",
+   "impact_frames": [],
+   "frame_in": 1368,
+   "frame_out": 1439,
+   "route": "3d"
+  },
+  {
+   "id": "E22-10-05a",
+   "anchor": "E22-10-05",
+   "beat": "B5",
+   "t_in": 60.0,
+   "t_out": 63.0,
+   "shot_type": "medium wide, low angle",
+   "lens_mm": 40,
+   "cam_pos": [
+    0,
+    -5.0,
+    0.4
+   ],
+   "cam_target": [
+    0,
+    0,
+    1.5
+   ],
+   "camera_move": "locked low angle",
+   "framing": "Ground-level camera, both figures towering against painted sky; Bhima LEFT winds a flat swing at Duryodhana's flank.",
+   "action": "Bhima's flank blow; cut on contact at 63.0 s.",
+   "sound": "Srinjaya roar building.",
+   "impact_frames": [],
+   "frame_in": 1440,
+   "frame_out": 1511,
+   "route": "3d"
+  },
+  {
+   "id": "E22-10-05b",
+   "anchor": "E22-10-05",
+   "beat": "B5",
+   "t_in": 63.0,
+   "t_out": 68.0,
+   "shot_type": "medium shot on Duryodhana, low angle",
+   "lens_mm": 40,
+   "cam_pos": [
+    2.0,
+    -3.2,
+    0.35
+   ],
+   "cam_target": [
+    0.9,
+    0,
+    1.0
+   ],
+   "camera_move": "opens on impact frames, tilt up as he rises",
+   "framing": "Duryodhana frame-right on his knees with the mace planted, then rising; only the arc and the impact frame show the hit, never contact on flesh.",
+   "action": "IMPACT 63.0 s: frame 1512 white flat, 1513 black flat; Duryodhana drops to his knees, rises at 65.5 s and swings at Bhima's forehead; cut on contact 68.0 s.",
+   "sound": "Srinjaya roar, iron crack, his breath.",
+   "impact_frames": [
+    1512,
+    1513
+   ],
+   "frame_in": 1512,
+   "frame_out": 1631,
+   "route": "3d"
+  },
+  {
+   "id": "E22-10-05c",
+   "anchor": "E22-10-05",
+   "beat": "B5",
+   "t_in": 68.0,
+   "t_out": 71.5,
+   "shot_type": "medium close-up on Bhima, widening to medium",
+   "lens_mm": 50,
+   "cam_pos": [
+    -0.9,
+    -3.0,
+    1.8
+   ],
+   "cam_target": [
+    -1.75,
+    0,
+    1.7
+   ],
+   "camera_move": "opens on impact frames, locked, then quick pull back to 40 mm framing as Bhima raises his mace",
+   "framing": "Bhima's head snaps a few degrees (no blood, no wound); then he answers with a huge overhead arc.",
+   "action": "IMPACT 68.0 s: frame 1632 white flat, 1633 gold flat; Bhima answers; cut on contact 71.5 s.",
+   "sound": "Iron crack, Bhima's roar.",
+   "impact_frames": [
+    1632,
+    1633
+   ],
+   "frame_in": 1632,
+   "frame_out": 1715,
+   "route": "3d"
+  },
+  {
+   "id": "E22-10-05d",
+   "anchor": "E22-10-05",
+   "beat": "B5",
+   "t_in": 71.5,
+   "t_out": 75.0,
+   "shot_type": "wide, low angle",
+   "lens_mm": 28,
+   "cam_pos": [
+    2.2,
+    -6.5,
+    0.3
+   ],
+   "cam_target": [
+    1.8,
+    0,
+    0.9
+   ],
+   "camera_move": "opens on impact frames, locked, slow push in on the rise",
+   "framing": "Duryodhana falls toward +X like an uprooted sala tree, full length on the ground frame-right; Bhima frame-left in the background; dust lifts.",
+   "action": "IMPACT 71.5 s: frame 1716 white flat, 1717 black flat; the fall; at 74.0 s he rises like an elephant from a lake.",
+   "sound": "Ground boom, then a rising roar.",
+   "impact_frames": [
+    1716,
+    1717
+   ],
+   "frame_in": 1716,
+   "frame_out": 1799,
+   "route": "3d"
+  },
+  {
+   "id": "E22-10-06a",
+   "anchor": "E22-10-06",
+   "beat": "B6",
+   "t_in": 75.0,
+   "t_out": 78.0,
+   "shot_type": "medium wide, tracking",
+   "lens_mm": 35,
+   "cam_pos": [
+    1.5,
+    -4.5,
+    1.2
+   ],
+   "cam_target": [
+    0,
+    0,
+    1.5
+   ],
+   "camera_move": "track left with Duryodhana's charge; cut on contact 78.0 s",
+   "framing": "Duryodhana drives frame-right to frame-left at Bhima; Bhima braces frame-left.",
+   "action": "Duryodhana's charge and blow.",
+   "sound": "Charge, whoosh.",
+   "impact_frames": [],
+   "frame_in": 1800,
+   "frame_out": 1871,
+   "route": "3d"
+  },
+  {
+   "id": "E22-10-06b",
+   "anchor": "E22-10-06",
+   "beat": "B6",
+   "t_in": 78.0,
+   "t_out": 84.5,
+   "shot_type": "locked symmetrical wide (sacred frame)",
+   "lens_mm": 35,
+   "cam_pos": [
+    0,
+    -10.0,
+    1.5
+   ],
+   "cam_target": [
+    0,
+    0,
+    1.1
+   ],
+   "camera_move": "opens on impact frames, then LOCKED",
+   "framing": "Bhima down LEFT at (-2.4,0), bronze scales of his cuirass split open; Duryodhana RIGHT, mace raised, roaring; from 81.0 s a soft shower of flowers drifts across the frame (no glow on skin or armour).",
+   "action": "IMPACT 78.0 s: frame 1872 white flat, 1873 black flat; Bhima falls; roar 79-81 s; flowers fall and the Apsaras cry out from 81.0 s.",
+   "sound": "Thunder-crack, leonine roar, celestial shimmer; the Pandava side silent.",
+   "impact_frames": [
+    1872,
+    1873
+   ],
+   "frame_in": 1872,
+   "frame_out": 2027,
+   "route": "3d"
+  },
+  {
+   "id": "E22-10-06c",
+   "anchor": "E22-10-06",
+   "beat": "B6",
+   "t_in": 84.5,
+   "t_out": 90.0,
+   "shot_type": "medium close-up on Bhima (hero close-up), ending low-angle medium",
+   "lens_mm": 50,
+   "cam_pos": [
+    -1.3,
+    -2.4,
+    0.6
+   ],
+   "cam_target": [
+    -2.4,
+    0,
+    0.6
+   ],
+   "camera_move": "locked on the ground, then tilt up and boom up to 1.7 m as he rises at 88.0 s",
+   "framing": "Bhima on one knee frame-left, flower petals settling; he wipes dust and sweat from his face with the back of his wrist (no blood); rises, steadying himself; ends looking frame-right at Duryodhana.",
+   "action": "Bhima wipes his face, rises at 88.0 s.",
+   "sound": "Petals, breath, silence then a low drum.",
+   "impact_frames": [],
+   "frame_in": 2028,
+   "frame_out": 2159,
+   "route": "3d"
+  }
+ ]
+}

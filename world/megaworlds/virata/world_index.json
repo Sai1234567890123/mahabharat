@@ -1,0 +1,299 @@
+{
+ "world": "L_Virata",
+ "slug": "virata",
+ "name": "L_Virata: the Matsya capital",
+ "nb3": "World 17 (MTS)",
+ "episode": "s4e15_the_year_in_disguise",
+ "seed": 1515,
+ "terrain_size_m": 6000.0,
+ "terrain_res": 400,
+ "terrain_tris": 320000,
+ "far_ridges_radius_m": 11000,
+ "instance_count": 10869,
+ "houses": 1026,
+ "cattle": 1830,
+ "trees_countryside": 3200,
+ "shrubs": 2600,
+ "hill_rocks": 1200,
+ "herds": 32,
+ "hamlets": 9,
+ "unique_tris": 387254,
+ "instanced_tris": 3161242,
+ "pieces": [
+  {
+   "name": "house_tall_p",
+   "tris": 468,
+   "instances": 246
+  },
+  {
+   "name": "house_tall_s",
+   "tris": 432,
+   "instances": 119
+  },
+  {
+   "name": "house_tall3_p",
+   "tris": 744,
+   "instances": 129
+  },
+  {
+   "name": "house_low_p",
+   "tris": 132,
+   "instances": 240
+  },
+  {
+   "name": "house_low_s",
+   "tris": 132,
+   "instances": 115
+  },
+  {
+   "name": "house_court_p",
+   "tris": 456,
+   "instances": 109
+  },
+  {
+   "name": "house_court_s",
+   "tris": 456,
+   "instances": 68
+  },
+  {
+   "name": "palace",
+   "tris": 3424,
+   "instances": 1
+  },
+  {
+   "name": "council_hall",
+   "tris": 3336,
+   "instances": 1
+  },
+  {
+   "name": "dance_hall",
+   "tris": 10508,
+   "instances": 1
+  },
+  {
+   "name": "royal_kitchen",
+   "tris": 9700,
+   "instances": 1
+  },
+  {
+   "name": "zenana",
+   "tris": 3184,
+   "instances": 1
+  },
+  {
+   "name": "wall_seg",
+   "tris": 216,
+   "instances": 138
+  },
+  {
+   "name": "bastion",
+   "tris": 304,
+   "instances": 13
+  },
+  {
+   "name": "bastion_watch",
+   "tris": 376,
+   "instances": 15
+  },
+  {
+   "name": "gatehouse",
+   "tris": 296,
+   "instances": 4
+  },
+  {
+   "name": "tank",
+   "tris": 578,
+   "instances": 1
+  },
+  {
+   "name": "akhada",
+   "tris": 504,
+   "instances": 1
+  },
+  {
+   "name": "khejri_0",
+   "tris": 428,
+   "instances": 1449
+  },
+  {
+   "name": "khejri_1",
+   "tris": 428,
+   "instances": 735
+  },
+  {
+   "name": "khejri_2",
+   "tris": 428,
+   "instances": 78
+  },
+  {
+   "name": "babul",
+   "tris": 228,
+   "instances": 821
+  },
+  {
+   "name": "neem_0",
+   "tris": 1500,
+   "instances": 139
+  },
+  {
+   "name": "neem_1",
+   "tris": 1500,
+   "instances": 72
+  },
+  {
+   "name": "banyan",
+   "tris": 2484,
+   "instances": 1
+  },
+  {
+   "name": "shrub_0",
+   "tris": 80,
+   "instances": 1279
+  },
+  {
+   "name": "shrub_1",
+   "tris": 80,
+   "instances": 1321
+  },
+  {
+   "name": "rock_0",
+   "tris": 100,
+   "instances": 489
+  },
+  {
+   "name": "rock_1",
+   "tris": 100,
+   "instances": 626
+  },
+  {
+   "name": "rock_2",
+   "tris": 100,
+   "instances": 675
+  },
+  {
+   "name": "dead_tree",
+   "tris": 88,
+   "instances": 6
+  },
+  {
+   "name": "hut",
+   "tris": 116,
+   "instances": 112
+  },
+  {
+   "name": "pen",
+   "tris": 660,
+   "instances": 18
+  },
+  {
+   "name": "cow_cream",
+   "tris": 256,
+   "instances": 526
+  },
+  {
+   "name": "cow_cream_graze",
+   "tris": 256,
+   "instances": 730
+  },
+  {
+   "name": "cow_tan_graze",
+   "tris": 256,
+   "instances": 374
+  },
+  {
+   "name": "cow_dark",
+   "tris": 256,
+   "instances": 200
+  },
+  {
+   "name": "shami_hero",
+   "tris": 18220,
+   "instances": 1
+  },
+  {
+   "name": "pyre_platform",
+   "tris": 124,
+   "instances": 13
+  },
+  {
+   "name": "far_ridges",
+   "tris": 4320,
+   "instances": 1
+  }
+ ],
+ "landmarks": {
+  "palace": [
+   60.0,
+   180.0
+  ],
+  "council_hall": [
+   60.0,
+   82.0
+  ],
+  "dance_hall": [
+   210.0,
+   222.0
+  ],
+  "royal_kitchen": [
+   -88.0,
+   222.0
+  ],
+  "zenana": [
+   60.0,
+   290.0
+  ],
+  "north_gate": [
+   -280.0,
+   380.0
+  ],
+  "banyan_by_wall": [
+   -246.0,
+   404.0
+  ],
+  "shami_tree": [
+   200.0,
+   1080.0
+  ],
+  "rock_peak": [
+   430.0,
+   1420.0
+  ],
+  "outer_wall": [
+   -420.0,
+   420.0,
+   -360.0,
+   380.0
+  ]
+ },
+ "cameras": {
+  "wide": {
+   "loc": [
+    -760.0,
+    -1180.0,
+    224.77936340399108
+   ],
+   "target": [
+    140.0,
+    520.0,
+    31.405745680195118
+   ],
+   "lens": 24
+  },
+  "shami": {
+   "loc": [
+    174.0,
+    1043.0,
+    11.640302109617206
+   ],
+   "target": [
+    214.0,
+    1100.0,
+    29.752527449695357
+   ],
+   "lens": 22
+  }
+ },
+ "build_seconds": 12.2,
+ "render_seconds": 112.1,
+ "blend": "/mnt/project-files/megaworlds/virata/virata.blend"
+}

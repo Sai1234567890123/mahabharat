@@ -1,0 +1,229 @@
+{
+ "world": "L_Arena",
+ "slug": "arena",
+ "nb3": "World 6 (ARN)",
+ "episode": "s1e05_the_tournament",
+ "origin": "centre of the tournament field",
+ "units": "m, Z up, Y north",
+ "terrain_size_m": [
+  3200.0,
+  3200.0
+ ],
+ "pieces": [
+  {
+   "name": "terrain",
+   "tris": 80000,
+   "instances": 1
+  },
+  {
+   "name": "river",
+   "tris": 160,
+   "instances": 1
+  },
+  {
+   "name": "skirt",
+   "tris": 8,
+   "instances": 1
+  },
+  {
+   "name": "field",
+   "tris": 952,
+   "instances": 1
+  },
+  {
+   "name": "bay_saffron",
+   "tris": 386,
+   "instances": 19
+  },
+  {
+   "name": "bay_red",
+   "tris": 386,
+   "instances": 16
+  },
+  {
+   "name": "bay_white",
+   "tris": 386,
+   "instances": 17
+  },
+  {
+   "name": "bench_red",
+   "tris": 48,
+   "instances": 832
+  },
+  {
+   "name": "bench_saffron",
+   "tris": 48,
+   "instances": 832
+  },
+  {
+   "name": "royal",
+   "tris": 7608,
+   "instances": 1
+  },
+  {
+   "name": "queens",
+   "tris": 1752,
+   "instances": 1
+  },
+  {
+   "name": "gate",
+   "tris": 424,
+   "instances": 1
+  },
+  {
+   "name": "target",
+   "tris": 204,
+   "instances": 35
+  },
+  {
+   "name": "rack",
+   "tris": 192,
+   "instances": 8
+  },
+  {
+   "name": "marker",
+   "tris": 32,
+   "instances": 52
+  },
+  {
+   "name": "platform",
+   "tris": 300,
+   "instances": 40
+  },
+  {
+   "name": "wallseg",
+   "tris": 210,
+   "instances": 57
+  },
+  {
+   "name": "bastion",
+   "tris": 660,
+   "instances": 30
+  },
+  {
+   "name": "citygate",
+   "tris": 2480,
+   "instances": 1
+  },
+  {
+   "name": "palace",
+   "tris": 17528,
+   "instances": 1
+  },
+  {
+   "name": "banner_saffron",
+   "tris": 60,
+   "instances": 52
+  },
+  {
+   "name": "banner_red",
+   "tris": 60,
+   "instances": 52
+  },
+  {
+   "name": "banner_white",
+   "tris": 60,
+   "instances": 24
+  },
+  {
+   "name": "tent_white",
+   "tris": 116,
+   "instances": 214
+  },
+  {
+   "name": "tent_saffron",
+   "tris": 116,
+   "instances": 98
+  },
+  {
+   "name": "tent_big",
+   "tris": 116,
+   "instances": 2
+  },
+  {
+   "name": "house0",
+   "tris": 928,
+   "instances": 368
+  },
+  {
+   "name": "house1",
+   "tris": 144,
+   "instances": 390
+  },
+  {
+   "name": "house2",
+   "tris": 964,
+   "instances": 379
+  },
+  {
+   "name": "house3",
+   "tris": 96,
+   "instances": 367
+  },
+  {
+   "name": "tree_sal",
+   "tris": 1500,
+   "instances": 501
+  },
+  {
+   "name": "tree_kadamba",
+   "tris": 1500,
+   "instances": 456
+  },
+  {
+   "name": "tree_banyan",
+   "tris": 2484,
+   "instances": 270
+  }
+ ],
+ "instance_count": 5120,
+ "unique_triangles": 121908,
+ "instanced_triangles": 3213502,
+ "stats": {
+  "bays": 52,
+  "benches": 1664,
+  "seats_est": 6656,
+  "tents": 312,
+  "houses": 1504,
+  "trees": 1227
+ },
+ "cameras": {
+  "wide": {
+   "loc": [
+    -430.0,
+    -560.0,
+    210.0
+   ],
+   "target": [
+    40.0,
+    160.0,
+    0.0
+   ],
+   "lens": 24
+  },
+  "hero": {
+   "loc": [
+    -14.0,
+    -42.0,
+    3.0
+   ],
+   "target": [
+    0.0,
+    121.0,
+    10.0
+   ],
+   "lens": 30
+  }
+ },
+ "build_seconds": 0.8,
+ "render_seconds": {
+  "wide": 76.0,
+  "hero": 54.2
+ },
+ "samples": 16,
+ "resolution": [
+  960,
+  540
+ ],
+ "blend": "/mnt/project-files/megaworlds/arena/arena.blend"
+}

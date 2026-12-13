@@ -1,0 +1,131 @@
+{
+ "world": "DVL: Dvaipayana lake and Samantapanchaka",
+ "slug": "dvaipayana_lake",
+ "episode": "s6e22_the_mace",
+ "pieces": [
+  {
+   "name": "terrain",
+   "tris": 180000,
+   "count": 1
+  },
+  {
+   "name": "water",
+   "tris": 2,
+   "count": 1
+  },
+  {
+   "name": "duel_floor",
+   "tris": 188,
+   "count": 1
+  },
+  {
+   "name": "king_seat",
+   "tris": 108,
+   "count": 53
+  },
+  {
+   "name": "balarama_dais",
+   "tris": 564,
+   "count": 1
+  },
+  {
+   "name": "reed_clump",
+   "tris": 272,
+   "count": 2400
+  },
+  {
+   "name": "lotus_cluster",
+   "tris": 444,
+   "count": 650
+  },
+  {
+   "name": "chariot",
+   "tris": 276,
+   "count": 108
+  },
+  {
+   "name": "chariot_broken",
+   "tris": 220,
+   "count": 140
+  },
+  {
+   "name": "pennant",
+   "tris": 32,
+   "count": 42
+  },
+  {
+   "name": "grass_tuft",
+   "tris": 64,
+   "count": 1500
+  },
+  {
+   "name": "tree_sal",
+   "tris": 1500,
+   "count": 921
+  },
+  {
+   "name": "tree_kadamba",
+   "tris": 1500,
+   "count": 977
+  },
+  {
+   "name": "tree_small",
+   "tris": 1500,
+   "count": 902
+  },
+  {
+   "name": "banyan",
+   "tris": 2484,
+   "count": 1
+  }
+ ],
+ "instance_count": 7698,
+ "unique_tris": 189154,
+ "instanced_tris": 5488314,
+ "terrain_size_m": 6000.0,
+ "terrain_res": 300,
+ "cameras": {
+  "wide": {
+   "loc": [
+    820.0,
+    -1320.0,
+    85.0
+   ],
+   "target": [
+    -420.0,
+    380.0,
+    -10.0
+   ],
+   "lens": 24
+  },
+  "hero": {
+   "loc": [
+    335.0,
+    -880.0,
+    24.0
+   ],
+   "target": [
+    295.0,
+    -520.0,
+    0.0
+   ],
+   "lens": 30
+  }
+ },
+ "build_seconds": 1.6,
+ "renders": [
+  {
+   "view": "wide",
+   "file": "renders/DVL_wide.jpg",
+   "seconds": 37.4
+  },
+  {
+   "view": "hero",
+   "file": "renders/DVL_hero.jpg",
+   "seconds": 37.6
+  }
+ ],
+ "samples": 16,
+ "blend": "/mnt/project-files/megaworlds/dvaipayana_lake/dvaipayana_lake.blend",
+ "render_note": "renders made before the dais was turned 180 deg to face the arena (in renders it faces south)"
+}

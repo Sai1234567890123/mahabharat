@@ -1,0 +1,146 @@
+{
+ "world": "savitri_forest",
+ "name": "SAV: Savitri's forest and Yama's road",
+ "episode": "s4e14_savitri",
+ "pieces": {
+  "terrain": {
+   "tris": 204800,
+   "instances": 1
+  },
+  "far_ridges": {
+   "tris": 1200,
+   "instances": 1
+  },
+  "sal_a": {
+   "tris": 364,
+   "instances": 10093
+  },
+  "sal_b": {
+   "tris": 344,
+   "instances": 8663
+  },
+  "sal_c": {
+   "tris": 384,
+   "instances": 5696
+  },
+  "sal_d": {
+   "tris": 264,
+   "instances": 4389
+  },
+  "great_sala": {
+   "tris": 2336,
+   "instances": 1
+  },
+  "palasa_a": {
+   "tris": 1388,
+   "instances": 76
+  },
+  "palasa_b": {
+   "tris": 1388,
+   "instances": 77
+  },
+  "burning_tree": {
+   "tris": 3804,
+   "instances": 1
+  },
+  "shrub_a": {
+   "tris": 100,
+   "instances": 1161
+  },
+  "shrub_b": {
+   "tris": 100,
+   "instances": 1138
+  },
+  "tuft_kusa": {
+   "tris": 108,
+   "instances": 1157
+  },
+  "tuft_grass": {
+   "tris": 108,
+   "instances": 1173
+  },
+  "leaf": {
+   "tris": 2,
+   "instances": 600
+  },
+  "mote": {
+   "tris": 20,
+   "instances": 500
+  },
+  "leaf_hut": {
+   "tris": 202,
+   "instances": 2
+  },
+  "leaf_hut_small": {
+   "tris": 202,
+   "instances": 2
+  },
+  "vedi": {
+   "tris": 1264,
+   "instances": 1
+  },
+  "kusa_seat": {
+   "tris": 540,
+   "instances": 1
+  },
+  "felled_branches": {
+   "tris": 344,
+   "instances": 2
+  },
+  "log_axe": {
+   "tris": 520,
+   "instances": 1
+  },
+  "yama_road": {
+   "tris": 2024,
+   "instances": 1
+  },
+  "earth_path": {
+   "tris": 128,
+   "instances": 1
+  },
+  "fork_path": {
+   "tris": 128,
+   "instances": 1
+  }
+ },
+ "instance_count": 34739,
+ "tree_count": 28841,
+ "unique_tris": 222062,
+ "instanced_tris": 10923228,
+ "terrain_size_m": [
+  4000.0,
+  4000.0
+ ],
+ "terrain_centre": [
+  0,
+  -700.0
+ ],
+ "far_ridges_to_m": 5000,
+ "yama_road_m": 2532.0,
+ "cameras": {
+  "Wide": {
+   "loc": [
+    70.0,
+    330.0,
+    150.0
+   ],
+   "lens": 24.0
+  },
+  "Hero": {
+   "loc": [
+    -3.5,
+    -70.0,
+    1.9
+   ],
+   "lens": 28.0
+  }
+ },
+ "build_seconds": 22.0,
+ "render_seconds": {
+  "Wide": 83.9,
+  "Hero": 109.1
+ },
+ "samples": 16,
+ "blend": "/mnt/project-files/megaworlds/savitri_forest/savitri_forest.blend"
+}

@@ -1,0 +1,16 @@
+# Chakravyuha: research notes
+
+- Ganguli (B07 5326-5353, local copy `mahabharat-research/source/B07-drona.txt`) calls it "the great circular array" and gives positions only: the princes "at the entrance", in red robes with red banners and gold-decked standards (ten thousand bowmen, Lakshmana at their head); Duryodhana "in the midst", under a white umbrella with Karna, Duhshasana and Kripa; Drona "at the head of that army"; Jayadratha with Ashvatthama and the thirty sons, Shakuni, Shalya and Bhurishravas on his flank. Design: a west gate funnel lined with red-bannered cars and red shield walls, Drona's gold car and two tall standards at the head outside the gate, Jayadratha's blue-bannered car and thirty gold cars just inside the gate, a white-umbrella car at the exact centre with three cars around it.
+- Episode canon notes (S6E19 `canon_check.md`, CANON_WARNINGS row on "seven rings") say the seven-ring, one-guard-per-ring version is popular, not Ganguli. Design: the ring count is our own (four mixed bands plus inner rim and centre knot), not seven, and no ring is tied to a named guard.
+- Wikipedia (Chakravyuha) describes the array as a disc or opening lotus seen from above, a maze of defensive layers that turn inward on whoever enters. Design: concentric rings all facing outward with one opening that runs through every ring, so the aerial reads as a wheel with a single spoke-gap.
+- The same page stresses no fixed head count; the size follows the expected resistance. Design: we size it at about 1.5 km across, which holds roughly 2,800 cars, elephants and horses as visible units and still fits inside the 6 x 4 km Kurukshetra plain.
+- World History Encyclopedia (Elephants in Ancient Indian Warfare) lists the Mahabharata elephant's gear: armour, girths, blankets, neck ropes, bells, banners and standards, a seat for the riders. Design: elephant proxy with a coloured caparison, a wooden howdah with gold rail and canopy, and a banner pole; no riders.
+- The same source describes the fourfold (chaturanga) army of chariots, elephants, cavalry and foot. Design: alternating bands of chariots, elephants and cavalry, and foot soldiers shown only as planted shield walls with a spear hedge, per the no-figures rule.
+- Chariots in the epic are light horse cars (four horses in Krishna's and Arjuna's cars elsewhere in the source). Design: two-wheeled car with a pole, yoke, four-horse team and a tall dhvaja banner per car; banner colour varies per ring.
+- S6E19 scene 11 needs "the inner ring of dust where the last fight happens" and S6E20 reuses the set at night. Design: an open ring 120-250 m from the centre painted as pale trodden earth with low dust patches; no lights baked in, so the night rig can be added on top.
+- Kurukshetra world conventions (`world/kurukshetra/README.md`, `layout.py`): flat alluvial plain lifted 1-3 m above zero, Kaurava host at +Y. Design: the same gentle 1-3 m plain, and the array's local frame is centred at (0,0) so it can be dropped onto the Kaurava half.
+
+## Sources
+- https://en.wikipedia.org/wiki/Chakravyuha
+- https://www.worldhistory.org/article/1241/elephants-in-ancient-indian-warfare
+- Ganguli translation, Drona Parva, local copy in the repo (`mahabharat-research/source/B07-drona.txt`, lines 5326-5353)

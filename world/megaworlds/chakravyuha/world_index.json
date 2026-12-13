@@ -1,0 +1,187 @@
+{
+ "world": "chakravyuha",
+ "name": "The Chakravyuha (wheel formation) on Kurukshetra",
+ "episodes": [
+  "s6e19_the_wheel_formation",
+  "s6e20_night_battle"
+ ],
+ "pieces": {
+  "Terrain": {
+   "tris": 96800,
+   "instances": 1
+  },
+  "Chariot_gold": {
+   "tris": 864,
+   "instances": 543
+  },
+  "Chariot_saff": {
+   "tris": 864,
+   "instances": 339
+  },
+  "Chariot_red": {
+   "tris": 864,
+   "instances": 337
+  },
+  "Chariot_blue": {
+   "tris": 864,
+   "instances": 149
+  },
+  "Chariot_white": {
+   "tris": 864,
+   "instances": 384
+  },
+  "Chariot_green": {
+   "tris": 864,
+   "instances": 146
+  },
+  "Chariot_Umbrella": {
+   "tris": 1196,
+   "instances": 1
+  },
+  "Elephant_red": {
+   "tris": 520,
+   "instances": 392
+  },
+  "Elephant_saff": {
+   "tris": 520,
+   "instances": 261
+  },
+  "Elephant_blue": {
+   "tris": 520,
+   "instances": 219
+  },
+  "Cavalry_red": {
+   "tris": 172,
+   "instances": 794
+  },
+  "Cavalry_gold": {
+   "tris": 172,
+   "instances": 1480
+  },
+  "Cavalry_blue": {
+   "tris": 172,
+   "instances": 697
+  },
+  "Cavalry_white": {
+   "tris": 172,
+   "instances": 1414
+  },
+  "ShieldWall_red": {
+   "tris": 696,
+   "instances": 453
+  },
+  "ShieldWall_saff": {
+   "tris": 696,
+   "instances": 310
+  },
+  "ShieldWall_gold": {
+   "tris": 696,
+   "instances": 658
+  },
+  "Standard_gold": {
+   "tris": 132,
+   "instances": 57
+  },
+  "Standard_red": {
+   "tris": 132,
+   "instances": 42
+  },
+  "Standard_white": {
+   "tris": 132,
+   "instances": 43
+  },
+  "Standard_saff": {
+   "tris": 132,
+   "instances": 42
+  },
+  "Standard_Tall": {
+   "tris": 132,
+   "instances": 11
+  },
+  "DrumCart": {
+   "tris": 204,
+   "instances": 6
+  },
+  "Tuft0": {
+   "tris": 56,
+   "instances": 401
+  },
+  "Tuft1": {
+   "tris": 56,
+   "instances": 439
+  },
+  "Tuft2": {
+   "tris": 56,
+   "instances": 457
+  },
+  "Dust0": {
+   "tris": 20,
+   "instances": 120
+  },
+  "Dust1": {
+   "tris": 20,
+   "instances": 128
+  },
+  "Dust2": {
+   "tris": 20,
+   "instances": 102
+  },
+  "Tree0": {
+   "tris": 1500,
+   "instances": 240
+  },
+  "Tree1": {
+   "tris": 1500,
+   "instances": 230
+  },
+  "Tree2": {
+   "tris": 2484,
+   "instances": 278
+  },
+  "FarPlain": {
+   "tris": 128,
+   "instances": 1
+  }
+ },
+ "instance_count": 11175,
+ "unique_tris": 114220,
+ "instanced_tris": 5436820,
+ "terrain_size_m": 4400.0,
+ "array_diameter_m": 1536,
+ "frame": "array centre (0,0); Y north; gate at west (-X); Z up; metres",
+ "cameras": {
+  "AerialWide": {
+   "loc": [
+    -1250.0,
+    -950.0,
+    700.0
+   ],
+   "target": [
+    -100.0,
+    60.0,
+    0.0
+   ],
+   "lens": 24
+  },
+  "WestGate": {
+   "loc": [
+    -935.0,
+    -38.0,
+    3.8
+   ],
+   "target": [
+    -560.0,
+    8.0,
+    12.0
+   ],
+   "lens": 30
+  }
+ },
+ "build_seconds": 1.2,
+ "render_seconds": {
+  "AerialWide": 39.7,
+  "WestGate": 28.7
+ },
+ "samples": 16,
+ "blend": "/mnt/project-files/megaworlds/chakravyuha/chakravyuha.blend"
+}

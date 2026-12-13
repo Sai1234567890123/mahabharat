@@ -1,0 +1,101 @@
+{
+ "world": "raivataka",
+ "name": "Raivataka hill and the Sudharma hall",
+ "nb3": "World 12 (DWK)",
+ "episode": "s2e08_khandava",
+ "terrain_size_m": 4000.0,
+ "terrain_res": 220,
+ "instances": 6250,
+ "pieces": {
+  "terrain": 1,
+  "sea": 1,
+  "sudharma": 1,
+  "gate": 1,
+  "wall": 35,
+  "lamp": 80,
+  "tree_broad0": 281,
+  "tree_broad1": 301,
+  "pavilion_big": 6,
+  "pavilion": 13,
+  "stall_red": 62,
+  "stall_saff": 60,
+  "stall_blue": 18,
+  "banner_saff": 36,
+  "garland": 48,
+  "banner_red": 36,
+  "banner_gold": 16,
+  "arttree": 30,
+  "step": 244,
+  "house0": 83,
+  "house2": 68,
+  "house1": 79,
+  "boat": 46,
+  "ship": 18,
+  "rock1": 141,
+  "clump3": 767,
+  "tree_bamboo3": 565,
+  "clump1": 746,
+  "rock2": 147,
+  "clump0": 758,
+  "clump2": 729,
+  "rock0": 162,
+  "tree_palm4": 58,
+  "tree_tall2": 306,
+  "dw_island": 1,
+  "dw_block3": 58,
+  "dw_tower0": 18,
+  "dw_block1": 60,
+  "dw_block2": 51,
+  "dw_tower1": 14,
+  "dw_block0": 59,
+  "dw_seawall": 30,
+  "causeway": 8,
+  "ridge": 8
+ },
+ "unique_tris": 120492,
+ "instanced_tris": 2920778,
+ "cameras": {
+  "wide": {
+   "loc": [
+    1300.0,
+    -1700.0,
+    640.0
+   ],
+   "target": [
+    -600.0,
+    200.0,
+    0.0
+   ],
+   "lens": 24
+  },
+  "hero": {
+   "loc": [
+    -65.0,
+    -450.0,
+    73.23167815659632
+   ],
+   "target": [
+    650.0,
+    450.0,
+    230.0
+   ],
+   "lens": 30
+  }
+ },
+ "build_seconds": 1.2,
+ "renders": [
+  {
+   "view": "wide",
+   "file": "renders/Raivataka_wide.jpg",
+   "seconds": 80.7
+  },
+  {
+   "view": "hero",
+   "file": "renders/Raivataka_hero.jpg",
+   "seconds": 114.1
+  }
+ ],
+ "render_seconds": 194.8,
+ "blend": "/mnt/project-files/megaworlds/raivataka/raivataka.blend",
+ "seed": 12
+}

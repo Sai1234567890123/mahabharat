@@ -350,6 +350,7 @@ Build folders (files counted under each; large outputs live on sai's PC, not in 
 | `world/forest` | 4 |
 | `world/hermitage` | 17 |
 | `world/kurukshetra` | 97 |
+| `world/set_dressing` | 8 |
 | `world/showcase` | 2 |
 | `world/unbuilt_worlds` | 134 |
 | `studio/assets/hastinapur` | 3 |

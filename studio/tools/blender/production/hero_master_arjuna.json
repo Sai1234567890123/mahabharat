@@ -1,9 +1,14 @@
 {
- "_about": "hero_master.py overrides for Arjuna: his TRELLIS hand flares out of the bracer, so the old wrist skin is cut 8 mm inside the bracer end (the new hand starts 14 mm inside), loose skin islands next to the wrist are cut too, and the long arm guard leaves the hands darker than the upper arm, so the tone match may lift the hand map up to 2x.",
+ "_about": "hero_master.py overrides for Arjuna: his TRELLIS hand flares out of the bracer, so the old wrist skin is cut 8 mm inside the bracer end (the new hand starts 14 mm inside), loose skin islands next to the wrist are cut too, and the long arm guard leaves the hands darker than the upper arm, so the tone match may lift the hand map up to 2x. The right thumb (knuckle row tilted 25 deg) lay 45 deg off across the fist; on that side the distal-across term weighs 16 (default 4) and the rest thumb may turn 55 deg, so it wraps across the index and middle fingers (26 deg off, like the left's 29).",
  "high": [
   "studio/cast/arjuna/model/trellis_out/arjuna_web_front_1536.glb"
  ],
  "wrist_keep_mm": -8,
  "cut_stray_skin": true,
- "skin_gain_max": 2.0
+ "skin_gain_max": 2.0,
+ "thumb_across_weight_R": 16,
+ "thumb_turn_deg_R": 55,
+ "closeups": [
+  "hands"
+ ]
 }

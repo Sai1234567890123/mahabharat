@@ -45,6 +45,9 @@ plus face_rig.py's 77 face keys) and turns it into one master file:
               a quick hand close-up sheet of --master, else of the geo file, into the scratch folder; glb exports --master again)
 
   --tag       object prefix when it differs from NAME (arjuna_bare's objects are ARJUNA_*); files keep NAME
+  --stage closeups   both hands and both wrists of --master into OUT/checks/<name>_master_{hands_LR,wrists}.jpg
+  --stage glbcheck   re-import --glb (default OUT/<name>_master.glb) and render it: OUT/checks/<name>_master_glb_reimport.jpg
+                     (_glb_hair.jpg when the glb carries hair cards)
 
 Per-hero overrides (optional): HERE/hero_master_<name>.json, keys
   tag              object prefix, as --tag (arjuna_bare: ARJUNA)
@@ -57,6 +60,15 @@ Per-hero overrides (optional): HERE/hero_master_<name>.json, keys
   palm_from_knuckles  palm normal square to the knuckle row: true / false / "auto" (default: when the row tilts > 15 deg)
   thumb_turn_deg   soft limit on how far the rest thumb turns away from the TRELLIS thumb (default 40)
   skin_gain_max    the most the tone match may lift a channel of the hand map in total (default 1.6)
+  thumb_across_weight, thumb_turn_deg, thumb_rest_tip_mm   solve_thumb's weights (defaults 4, 40, 45); add _L or _R
+                   for one side only (Arjuna's right thumb: thumb_across_weight_R 16, thumb_turn_deg_R 55)
+  wrist_taper_slope  the palm's wrist sections may not flare out by more than this (mm per mm) toward the arm, with a
+                   C1 continuation past the measured range and a 3 mm smoothing (default none: Karna's palm as before)
+  wrist_match      run the hand map's colour and the material's subsurface into the arm's over 24 mm past the arm end
+                   (default false); wrist_blend also gives the moved arm vertices the hand's normals (wrist_normals)
+  wrist_skin_attr  the `skin` attribute wrist_match eases the hand toward at the seam (default: the median of the arm's
+                   last 30 mm; Shalya 1.0, since there that median mixes bangle and skin and turned his wrist lavender)
+Hair curves on the rig (arjuna_bare) are always turned into skinned mesh cards for the glTF (hair_cards).
 The defaults are Karna's settings.
 
 Outputs (OUT = /mnt/project-files/production_assets/<name>/, never over an existing file, never into git):
@@ -214,7 +226,7 @@ def pose_chain(head, Ms, Ls, deg):
     return np.array(pts), P
 
 
-def solve_thumb(F, scale):
+def solve_thumb(F, scale, side="L"):
     """thumb rest joints and bone Z axes so that anim_library's thumb curl (the same angle at all three joints, about X)
     wraps the thumb across the front of the closed fingers: at 50 degrees with the fingers at 82-92 the IP joint sits on
     the index finger's middle phalanx and the distal phalanx lies across toward the middle finger; on the way there
@@ -222,6 +234,9 @@ def solve_thumb(F, scale):
     middle finger), the CMC joint stays where TRELLIS put it, and the rest directions stay near the TRELLIS thumb."""
     w, hy, hx, palm = F["w"], F["hy"], F["hx"], F["palm"]
     old = F["old"]["thumb"]
+    sv = lambda k, d: float(OVR.get(f"{k}_{side}", OVR.get(k, d)))   # per-hero override, optionally per side (key_R)
+    W_ACROSS = sv("thumb_across_weight", 4.0)                         # weight of the distal phalanx lying across the fist
+    W_REST_TIP = sv("thumb_rest_tip_mm", 45.0)                       # softness of the relaxed thumb tip position (mm)
     Lt = np.array(THUMB_LEN) * F["mid"]
     od = np.diff(old, axis=0); od /= np.linalg.norm(od, axis=1, keepdims=True)
     RF, RT = 0.0088 * scale, 0.0095 * scale
@@ -277,7 +292,7 @@ def solve_thumb(F, scale):
             T2, dT = tg[c]
             d3 = (tp[3] - tp[2]) / Lt[2]
             e2 = np.linalg.norm(tp[2] - T2); e1 = np.linalg.norm(tp[1] - T1)
-            cst += wgt * ((e2 / (0.006 * scale)) ** 2 + 4 * (1 - d3 @ dT) + (e1 / (0.010 * scale)) ** 2)
+            cst += wgt * ((e2 / (0.006 * scale)) ** 2 + W_ACROSS * (1 - d3 @ dT) + (e1 / (0.010 * scale)) ** 2)
             if info is not None:
                 info[f"{c}/{th}"] = dict(ip_err_mm=round(float(e2) * 1000, 1), mcp_err_mm=round(float(e1) * 1000, 1), distal_vs_across_deg=round(math.degrees(math.acos(np.clip(d3 @ dT, -1, 1))), 1))
         for c, th in [(c, th) for c, th, _ in FIST_POSES] + list(THUMB_SWEEP):
@@ -290,7 +305,7 @@ def solve_thumb(F, scale):
                 info["worst_overlap_mm"] = round(max(info["worst_overlap_mm"], float(max(pf.max(), pp.max())) * 1000), 1)
         ang = [math.degrees(math.acos(np.clip(((j[k + 1] - j[k]) / Lt[k]) @ od[k], -1, 1))) for k in range(3)]
         cst += sum((a / TURN) ** 2 for a in ang)
-        cst += (np.linalg.norm(j[3] - rest_tip) / (0.045 * scale)) ** 2          # a relaxed thumb lies along the index side
+        cst += (np.linalg.norm(j[3] - rest_tip) / (W_REST_TIP / 1000 * scale)) ** 2          # a relaxed thumb lies along the index side
         cst += (np.linalg.norm(p[9:12]) / 1.2) ** 2                              # the CMC joint moves a little at most
         cst += (max(0.0, (j[1] - w) @ palm - 0.040 * scale) / (0.005 * scale)) ** 2   # rest MCP not far in front of the palm
         if info is not None:
@@ -317,7 +332,7 @@ def solve_thumb(F, scale):
                     S = [S[0]] + [0.5 * (S[0] + s) for s in S[1:]]; Fv = [Fv[0]] + [cost(s) for s in S[1:]]
         i = int(np.argmin(Fv)); return S[i], Fv[i]
     rest_tip = w + hy * (F["plen"] + 0.010 * scale) - hx * 0.042 * scale + palm * 0.042 * scale
-    TURN = float(OVR.get("thumb_turn_deg", 40.0))     # how far the rest thumb may turn from TRELLIS's (soft limit)
+    TURN = sv("thumb_turn_deg", 40.0)     # how far the rest thumb may turn from TRELLIS's (soft limit)
     rng = np.random.default_rng(7)
     best = None
     for _ in range(16):
@@ -331,9 +346,9 @@ def solve_thumb(F, scale):
     return j, np.array([M[:, 2] for M in Ms]), info
 
 
-def refit_fingers(rig, meta):
-    """returns per side: old chains (fitted to the lump), new chains, hand frame"""
-    addon_utils.enable("rigify", default_set=True)
+def hand_frames(rig):
+    """per side: old chains (fitted to the lump), new finger chains and the hand frame, from the rig's ORG bones
+    (no thumb yet: refit_fingers adds solve_thumb's)"""
     B = rig.data.bones
     info = {}
     for side, sx in (("L", 1), ("R", -1)):
@@ -374,7 +389,16 @@ def refit_fingers(rig, meta):
                           min_axis_gap_mm=[round(g * 1000, 1) for g in gaps], old_min_axis_gap_mm=[round(g * 1000, 1) for g in old_gaps])
         log(f"fingers {side}: knuckle row tilt {tilt:.1f} deg, middle length {mid:.3f} m, palm {plen:.3f} m, axis gaps old {info[side]['old_min_axis_gap_mm']} "
             f"new {info[side]['min_axis_gap_mm']} mm")
-        tj, tz, tinfo = solve_thumb(info[side], plen / 0.104)
+    return info
+
+
+def refit_fingers(rig, meta):
+    """re-fits the finger and thumb bones of the metarig and regenerates the rig; returns hand_frames' info plus the thumb"""
+    addon_utils.enable("rigify", default_set=True)
+    info = hand_frames(rig)
+    for side in ("L", "R"):
+        new = info[side]["new"]
+        tj, tz, tinfo = solve_thumb(info[side], info[side]["plen"] / 0.104, side)
         new["thumb"] = tj
         info[side].update(thumb_zs=tz, thumb_fit=tinfo)
         log(f"thumb {side}: {tinfo}")
@@ -612,6 +636,8 @@ def build_hands(body, rig, fit, hand_mat_template, NAME, tex_dir, R):
         vk = float(((kn - w) @ pz).mean())
         s_start = sides[side]["t_brace"] - 0.014
         s = np.arange(s_start, sk + 0.0061, 0.002)
+        taper = OVR.get("wrist_taper_slope")                              # None: Karna's and Arjuna's palms as before
+        taper = None if taper is None else float(taper)
         stats = []
         for s0 in s:
             m = (np.abs(sP - s0) < 0.005) & (dth > 0.024 * scale) & (sP < sk - 0.006)
@@ -626,7 +652,27 @@ def build_hands(body, rig, fit, hand_mat_template, NAME, tex_dir, R):
             # a cubic along the palm: the percentile of each 1 cm slab jumps from slab to slab, and a running mean left
             # those jumps as ridges across the back of the hand every few mm, which caught the light as bands
             if ok.sum() >= 6:
-                st[:, k] = np.polyval(np.polyfit(s[ok], st[ok, k], 3), np.clip(s, s[ok].min(), s[ok].max()))
+                pf = np.polyfit(s[ok], st[ok, k], 3)
+                lo_s, hi_s = s[ok].min(), s[ok].max()
+                st[:, k] = np.polyval(pf, np.clip(s, lo_s, hi_s))
+                if taper is not None:
+                    # past the measured range the cubic was held constant, a kink that showed as a crease and a
+                    # cuff-like band at the wrist (Krishna, Shalya): continue it with the end slope, easing flat
+                    dp = np.polyder(pf); Lx = 0.006
+                    b_ = s < lo_s; d_ = lo_s - s[b_]
+                    st[b_, k] = np.polyval(pf, lo_s) - np.polyval(dp, lo_s) * Lx * (1 - np.exp(-d_ / Lx))
+                    a_ = s > hi_s; d_ = s[a_] - hi_s
+                    st[a_, k] = np.polyval(pf, hi_s) + np.polyval(dp, hi_s) * Lx * (1 - np.exp(-d_ / Lx))
+        if taper is not None:
+            # the wrist may not flare out of the palm by more than `taper` mm per mm toward the arm (the TRELLIS wrist
+            # bulged 8 mm on the palm side and stood out of the bangle as a band), then a 3 mm Gaussian smooths it
+            ds_ = float(s[1] - s[0])
+            for i in range(len(s) - 2, -1, -1):
+                st[i, 0] = max(st[i, 0], st[i + 1, 0] - taper * ds_); st[i, 2] = max(st[i, 2], st[i + 1, 2] - taper * ds_)
+                st[i, 1] = min(st[i, 1], st[i + 1, 1] + taper * ds_); st[i, 3] = min(st[i, 3], st[i + 1, 3] + taper * ds_)
+            g_ = np.exp(-0.5 * (np.arange(-6, 7) * ds_ / 0.003) ** 2); g_ /= g_.sum()
+            for k in range(4):
+                st[:, k] = np.convolve(np.pad(st[:, k], 6, mode="edge"), g_, mode="valid")
         blend = smoothstep(s_start + 0.65 * (sk - s_start), sk, s)
         u0 = st[:, 0] * (1 - blend) + ui * blend; u1 = st[:, 1] * (1 - blend) + up_ * blend
         thick_k = 1.28 * 0.84 * float(np.mean(list(a0s.values())))
@@ -956,6 +1002,18 @@ def wrist_blend(body, rig, fit, hand_mat, R, reach0=0.025):
     hp = [p for p in me.polygons if p.material_index == hslot]
     hv = np.nonzero(is_hand)[0]; remap = -np.ones(len(co), np.int64); remap[hv] = np.arange(len(hv))
     bvh = BVHTree.FromPolygons([Vector(c) for c in co[hv]], [[int(remap[v]) for v in p.vertices] for p in hp])
+    # custom normals: read now (they are stored relative to the surface, so moving vertices would turn them); the moved
+    # arm vertices then take the hand's smooth normal at the spot they land on, eased in like the move itself, so the
+    # shading runs on across the seam (a stale arm normal showed as a soft light or dark ring)
+    cn = np.empty(len(me.loops) * 3, np.float32); me.corner_normals.foreach_get("vector", cn); cn = cn.reshape(-1, 3)
+    from mathutils.kdtree import KDTree
+    kd = KDTree(len(hv))
+    for j_, v_ in enumerate(hv):
+        kd.insert(Vector(co[v_]), j_)
+    kd.balance()
+    vn = np.zeros((len(co), 3)); np.add.at(vn, lt[np.repeat(pm == hslot, ln)], cn[np.repeat(pm == hslot, ln)])
+    vn /= np.maximum(np.linalg.norm(vn, axis=1, keepdims=True), 1e-9)          # hand vertex normals (mean of corners)
+    new_n = {}
     moved = {}
     for side, sx in (("L", 1), ("R", -1)):
         F = fit[side]; reach = reach0
@@ -980,8 +1038,24 @@ def wrist_blend(body, rig, fit, hand_mat, R, reach0=0.025):
             if (co[i] - tgt) @ np.array(nrm) < 0:
                 continue
             co[i] = co[i] * (1 - k) + tgt * k; n_ += 1
+            if OVR.get("wrist_normals", True):
+                hn = np.zeros(3)
+                for (_, j_, dd) in kd.find_n(Vector(loc), 4):
+                    hn += vn[hv[j_]] / max(dd, 1e-4)
+                new_n[i] = (hn / max(np.linalg.norm(hn), 1e-9), k)
         moved[side] = dict(verts=n_, reach_mm=round(reach * 1000, 1), hand_starts_t_mm=round(t0 * 1000, 1), arm_end_t_mm=round(t_end * 1000, 1))
     me.vertices.foreach_set("co", co.ravel()); me.update()
+    if new_n:
+        idx_ = np.array(list(new_n.keys())); onv = np.zeros(len(co), bool); onv[idx_] = True
+        tgt_n = np.zeros((len(co), 3)); kk = np.zeros(len(co))
+        for i, (n3, k) in new_n.items():
+            tgt_n[i] = n3; kk[i] = k
+        sel_l = onv[lt]
+        mixed = cn[sel_l] * (1 - kk[lt[sel_l]])[:, None] + tgt_n[lt[sel_l]] * kk[lt[sel_l]][:, None]
+        cn[sel_l] = mixed / np.maximum(np.linalg.norm(mixed, axis=1, keepdims=True), 1e-9)
+        me.normals_split_custom_set(cn.tolist()); me.update()
+        for side in moved:
+            moved[side]["normals_set"] = True
     R.setdefault("hands", {})["wrist_blend"] = moved
     log("wrist blend", moved)
 
@@ -1139,6 +1213,124 @@ def skin_match(body, rig, fit, hand_mat, R, tmp, AL, iters=3):
         for nm in ("match_zone", "match_hand"):
             me.attributes.remove(me.attributes[nm])
     R.setdefault("hands", {})["skin_match"] = dict(steps=steps, total_gain=np.round(total, 3).tolist())
+    return img
+
+
+# ==== 1d. wrist colour: the hand map and material run into the arm's at the seam ================================================
+def wrist_match(body, rig, fit, hand_mat, R, span=0.024):
+    """The hand material scatters less than the body's (thin fingers glowed) and skin_match then lifted the hand map by
+    its gain (Krishna about 1.3x) so that the hand renders like the forearm. Both ends were right, but at the seam a
+    lifted map with weak scatter met the arm's plain map with full scatter, which read as a soft colour ring. Over the
+    first `span` m of hand past the arm's open end the hand now becomes the arm's material: its subsurface weight and
+    scale ease to the body's (attribute wrist_mix, 1 at the seam, 0 at `span`) and its map eases back to the unlifted
+    paint (the forearm's own median tone) in step, and its `skin` attribute (which drives the body material's skin or
+    cloth look) runs from the arm's value to 1, so every point of the wrist renders like the forearm. Sampling the
+    arm texels at the seam was tried and dropped: on Krishna they are the shadowed skin under the bangle. The map is
+    changed in place; the caller saves it."""
+    B = rig.data.bones
+    me = body.data
+    co = vco(body, world=False)
+    hslot = next(i for i, s_ in enumerate(body.material_slots) if s_.material is hand_mat)
+    pm = np.empty(len(me.polygons), np.int64); me.polygons.foreach_get("material_index", pm)
+    lt = np.empty(len(me.loops), np.int64); me.loops.foreach_get("vertex_index", lt)
+    ln = np.empty(len(me.polygons), np.int64); me.polygons.foreach_get("loop_total", ln)
+    lm = np.repeat(pm, ln)
+    is_hand = np.zeros(len(co), bool); is_hand[lt[lm == hslot]] = True
+    luv = np.empty(len(me.loops) * 2, np.float32); me.uv_layers["UVMap"].data.foreach_get("uv", luv); luv = luv.reshape(-1, 2)
+    gain = np.array(R.get("hands", {}).get("skin_match", {}).get("total_gain", [1.0, 1.0, 1.0]), np.float32)
+    skin = point_attr(body, "skin").astype(np.float32)
+
+    def lin(c):
+        return np.where(c <= 0.04045, c / 12.92, ((c + 0.055) / 1.055) ** 2.4)
+
+    def srgb(c):
+        c = np.clip(c, 0, 1); return np.where(c <= 0.0031308, c * 12.92, 1.055 * np.power(c, 1 / 2.4) - 0.055)
+    wm = np.zeros(len(co), np.float32)
+    info = {}
+    for side, sx in (("L", 1), ("R", -1)):
+        F = fit[side]
+        ax = F["w"] - np.array(B[f"DEF-forearm.{side}"].head_local); ax /= np.linalg.norm(ax)
+        t = (co - F["w"]) @ ax
+        t_end = float(R["hands"]["per_side"][side]["t_brace"]) + max(float(OVR.get("wrist_keep_mm", 4.0)), 0.0) / 1000 + 0.006
+        hs = np.nonzero(is_hand & (co[:, 0] * sx > 0))[0]
+        wm[hs] = (1 - smoothstep(t_end - 0.002, t_end + span, t[hs])).astype(np.float32)
+        radial = np.linalg.norm((co - F["w"]) - t[:, None] * ax, axis=1)
+        ring = ~is_hand & (t > t_end - 0.03) & (t <= t_end) & (radial < 0.06) & (co[:, 0] * sx > 0.15)
+        s_arm = float(np.median(skin[ring])) if ring.sum() >= 12 else 1.0
+        if "wrist_skin_attr" in OVR:                                   # Shalya: the ring mixes bangle (0) and skin (1)
+            s_arm = float(OVR["wrist_skin_attr"])
+        # the body material switches on the `skin` attribute (saturation, scatter, roughness, skin or cloth bump);
+        # Krishna's forearm is marked cloth (skin 0) by the TRELLIS mask, the new hand skin 1: that switch was the ring.
+        # The hand's skin value now runs from the arm's at the seam to 1 over the same span
+        skin[hs] = s_arm + (1 - s_arm) * (1 - wm[hs])
+        info[side] = dict(arm_end_t_mm=round(t_end * 1000, 1), hand_verts_blended=int((wm[hs] > 0.002).sum()),
+                          arm_skin_attr=round(s_arm, 3))
+    a_ = me.attributes.get("wrist_mix") or me.attributes.new("wrist_mix", "FLOAT", "POINT"); a_.data.foreach_set("value", wm)
+    sa_ = me.attributes.get("skin")
+    if sa_ is not None and sa_.domain == "POINT":
+        sa_.data.foreach_set("value", skin.astype(np.float32))
+    # (1) the map: rasterise the hand's UV triangles that carry any blend; texel scale = 1 - w + w / gain (linear)
+    tn = {n.name: n for n in hand_mat.node_tree.nodes if n.type == "TEX_IMAGE"}
+    img = tn["Image Texture"].image
+    px = np.empty(img.size[0] * img.size[1] * 4, np.float32); img.pixels.foreach_get(px); px = px.reshape(img.size[1], img.size[0], 4)
+    Hh, Wh = px.shape[:2]
+    me.calc_loop_triangles()
+    tri_l = np.empty(len(me.loop_triangles) * 3, np.int64); me.loop_triangles.foreach_get("loops", tri_l); tri_l = tri_l.reshape(-1, 3)
+    tri_p = np.empty(len(me.loop_triangles), np.int64); me.loop_triangles.foreach_get("polygon_index", tri_p)
+    sel_t = np.nonzero((pm[tri_p] == hslot) & (wm[lt[tri_l]].max(1) > 0.002))[0]
+    wsum = np.zeros((Hh, Wh), np.float32); hits = np.zeros((Hh, Wh), np.float32)
+    for ti in sel_t:
+        L3 = tri_l[ti]; P2 = luv[L3] * np.array([Wh, Hh]) - 0.5; vv = lt[L3]
+        x0, y0 = np.floor(P2.min(0) - 2).astype(int); x1, y1 = np.ceil(P2.max(0) + 2).astype(int)
+        x0, y0 = max(x0, 0), max(y0, 0); x1, y1 = min(x1, Wh - 1), min(y1, Hh - 1)
+        if x1 < x0 or y1 < y0:
+            continue
+        Tm = np.array([[P2[1, 0] - P2[0, 0], P2[2, 0] - P2[0, 0]], [P2[1, 1] - P2[0, 1], P2[2, 1] - P2[0, 1]]])
+        det = np.linalg.det(Tm)
+        if abs(det) < 1e-9:
+            continue
+        gx, gy = np.meshgrid(np.arange(x0, x1 + 1), np.arange(y0, y1 + 1))
+        b1, b2 = np.linalg.solve(Tm, np.stack([gx.ravel() - P2[0, 0], gy.ravel() - P2[0, 1]])); b0 = 1 - b1 - b2
+        e_ = 1.5 / max(np.sqrt(abs(det)), 1.0)                            # about 1.5 px of bleed past each edge
+        inside = (b0 > -e_) & (b1 > -e_) & (b2 > -e_)
+        if not inside.any():
+            continue
+        B3 = np.clip(np.stack([b0, b1, b2], 1)[inside], 0, None); B3 /= B3.sum(1, keepdims=True)
+        X = gx.ravel()[inside]; Y = gy.ravel()[inside]
+        np.add.at(wsum, (Y, X), B3 @ wm[vv]); np.add.at(hits, (Y, X), 1)
+    has = hits > 0
+    w2 = np.where(has, wsum / np.maximum(hits, 1), 0)[..., None]                # mean over the triangles that hit a texel
+    scale = 1 - w2 + w2 / np.maximum(gain, 1e-3)[None, None, :]
+    px[..., :3] = np.where(has[..., None], srgb(lin(px[..., :3]) * scale), px[..., :3])
+    img.pixels.foreach_set(px.ravel()); img.update()
+    # (2) the material: subsurface weight and scale run from the hand's to the body's over the same span (build_hands
+    # took the scale x0.4 and the weight's constants x0.6 for the hands; the body's values are those undone)
+    nt = hand_mat.node_tree; hb = next(n for n in nt.nodes if n.type == "BSDF_PRINCIPLED")
+    at = nt.nodes.new("ShaderNodeAttribute"); at.attribute_name = "wrist_mix"; at.name = at.label = "wrist_mix"
+    for sock, undo in (("Subsurface Scale", 1 / 0.4), ("Subsurface Weight", 1 / 0.6)):
+        si = hb.inputs[sock]
+        mix = nt.nodes.new("ShaderNodeMix"); mix.data_type = "FLOAT"; mix.name = mix.label = f"wrist_mix {sock}"
+        nt.links.new(at.outputs["Fac"], mix.inputs[0])
+        if si.links:
+            fn = si.links[0].from_node; fs = si.links[0].from_socket
+            nt.links.new(fs, mix.inputs[2])
+            if fn.type == "MATH":
+                cp = nt.nodes.new("ShaderNodeMath"); cp.operation = fn.operation; cp.use_clamp = fn.use_clamp
+                for k_, ii in enumerate(fn.inputs):
+                    if ii.links:
+                        nt.links.new(ii.links[0].from_socket, cp.inputs[k_])
+                    else:
+                        cp.inputs[k_].default_value = ii.default_value * undo
+                nt.links.new(cp.outputs[0], mix.inputs[3])
+            else:
+                nt.links.new(fs, mix.inputs[3])
+        else:
+            mix.inputs[2].default_value = si.default_value; mix.inputs[3].default_value = si.default_value * undo
+        nt.links.new(mix.outputs[0], si)
+    R.setdefault("hands", {})["wrist_match"] = dict(span_mm=span * 1000, per_side=info, texels_changed=int(has.sum()),
+                                                    gain_undone_at_seam=np.round(gain, 3).tolist(),
+                                                    material="subsurface weight and scale ease to the body's (attribute wrist_mix)")
+    log("wrist match", R["hands"]["wrist_match"])
     return img
 
 
@@ -1408,6 +1600,128 @@ def detail_bake(body, rig, NAME, highs, tex_dir, R):
     log(f"normal map: {hit.mean() * 100:.0f} % of texels, mean tilt {ang.mean():.1f} deg -> {p}")
 
 
+# ==== 3b. hair curves to mesh cards (glTF carries no curves) ====================================================================
+HAIR_CLUMP = 6                                                                       # strands per card (mean)
+
+
+def hair_cards(rig, NAME, tex_dir, R):
+    """Hair curves (a CURVES object, e.g. arjuna_bare's 9500 strands) do not export to glTF: only the hair cap did. Here
+    the strands are grouped into clumps of about HAIR_CLUMP neighbouring roots (k-means on the roots), each clump becomes
+    one card: a ribbon along the clump's mean strand (resampled to the strand's point count), as wide as the clump's
+    spread (4 to 12 mm, narrowing to 45 % at the tip), lying flat on the head (its width is square to the strand and to
+    the direction out from the skull centre). UV: V root to tip, U one of four strand-texture columns. The strand map
+    (512 x 1024, base colour + alpha) is painted here: thin strands of the hair's own dark brown with random tone, alpha
+    fading at the card edges and the tips. The material is a Principled BSDF with an alpha clip (glTF MASK, cut 0.5),
+    double sided. The cards are skinned 100 % to the bone the curves ride (DEF-spine.006, the head) with an Armature
+    modifier, so they export as a skinned mesh. The curves stay in the .blend for Cycles; the cards are hidden in
+    renders there (export_meshes takes them by name)."""
+    out = {}
+    for hc in [o for o in bpy.data.objects if o.type == "CURVES" and o.parent == rig]:
+        cv = hc.data
+        n = len(cv.curves)
+        off = np.empty(n + 1, np.int64); cv.curve_offset_data.foreach_get("value", off)
+        pts = np.empty(len(cv.points) * 3, np.float64); cv.attributes["position"].data.foreach_get("vector", pts)
+        pts = pts.reshape(-1, 3)
+        M = np.array(hc.matrix_world); pts = pts @ M[:3, :3].T + M[:3, 3]
+        npt = int(np.median(np.diff(off)))
+        strands = []
+        for i in range(n):                                     # every strand resampled to npt points by arc length
+            sp = pts[off[i]:off[i + 1]]
+            if len(sp) < 2:
+                continue
+            seg = np.r_[0, np.cumsum(np.linalg.norm(np.diff(sp, axis=0), axis=1))]
+            u = np.linspace(0, seg[-1], npt)
+            strands.append(np.stack([np.interp(u, seg, sp[:, k]) for k in range(3)], 1))
+        S = np.array(strands); roots = S[:, 0]
+        bone = hc.parent_bone or "DEF-spine.006"
+        hb = rig.data.bones[bone]
+        centre = (np.array(rig.matrix_world @ hb.head_local) + np.array(rig.matrix_world @ hb.tail_local)) / 2
+        # k-means on the roots (plus a little of the tip, so strands that part ways stay apart)
+        feat = np.c_[roots, S[:, -1] * 0.3]
+        k = max(n // HAIR_CLUMP, 1)
+        rng = np.random.default_rng(3)
+        C = feat[rng.choice(len(feat), k, replace=False)]
+        for _ in range(12):
+            lab = np.empty(len(feat), np.int64)
+            for a0 in range(0, len(feat), 2000):
+                d = ((feat[a0:a0 + 2000, None, :] - C[None]) ** 2).sum(2); lab[a0:a0 + 2000] = d.argmin(1)
+            cnt = np.bincount(lab, minlength=k)
+            sums = np.zeros_like(C); np.add.at(sums, lab, feat)
+            ok = cnt > 0; C[ok] = sums[ok] / cnt[ok, None]
+        cards = [np.nonzero(lab == j)[0] for j in range(k) if (lab == j).any()]
+        bm = bmesh.new(); uvl = bm.loops.layers.uv.new("UVMap")
+        nquads = 0
+        for ci, mem in enumerate(cards):
+            Cs = S[mem].mean(0)                                         # mean strand of the clump
+            spread = np.sqrt(((S[mem] - Cs[None]) ** 2).sum(2).mean(0)) if len(mem) > 1 else np.zeros(npt)
+            half = np.clip(spread * 1.6, 0.002, 0.006)
+            half *= 1 - 0.55 * np.linspace(0, 1, npt) ** 1.5
+            T = np.gradient(Cs, axis=0); T /= np.maximum(np.linalg.norm(T, axis=1, keepdims=True), 1e-9)
+            out_ = Cs - centre; out_ /= np.maximum(np.linalg.norm(out_, axis=1, keepdims=True), 1e-9)
+            W = np.cross(T, out_); W /= np.maximum(np.linalg.norm(W, axis=1, keepdims=True), 1e-9)
+            col = ci % 4; u0, u1 = col * 0.25 + 0.01, col * 0.25 + 0.24
+            left = [bm.verts.new(Cs[i] - W[i] * half[i]) for i in range(npt)]
+            right = [bm.verts.new(Cs[i] + W[i] * half[i]) for i in range(npt)]
+            for i in range(npt - 1):
+                f = bm.faces.new((left[i], right[i], right[i + 1], left[i + 1]))
+                v_a, v_b = i / (npt - 1), (i + 1) / (npt - 1)
+                for lp, uv in zip(f.loops, ((u0, v_a), (u1, v_a), (u1, v_b), (u0, v_b))):
+                    lp[uvl].uv = uv
+                nquads += 1
+        me = bpy.data.meshes.new(f"{NAME}_hair_cards"); bm.to_mesh(me); bm.free()
+        o = bpy.data.objects.new(f"{NAME}_hair_cards", me); bpy.context.scene.collection.objects.link(o)
+        for p_ in me.polygons:
+            p_.use_smooth = True
+        o.parent = rig; o.matrix_parent_inverse = rig.matrix_world.inverted()
+        g = o.vertex_groups.new(name=bone); g.add(list(range(len(me.vertices))), 1.0, "REPLACE")
+        am = o.modifiers.new("Armature", "ARMATURE"); am.object = rig
+        # strand texture: 4 columns, each a card's width; thin strands of random tone, alpha fades at the edges and tips
+        TWd, THd = 512, 1024
+        hm_ = next((m for m in cv.materials if m), None)
+        base = np.array([0.055, 0.032, 0.020])                     # sRGB of melanin 0.93 hair in the check renders
+        img = np.zeros((THd, TWd, 4), np.float32)
+        x = np.arange(TWd); vv = np.linspace(0, 1, THd)[:, None]
+        rng = np.random.default_rng(11)
+        a = np.zeros((THd, TWd)); tone = np.ones((THd, TWd))
+        for _ in range(420):
+            cx = rng.uniform(0, TWd); w_ = rng.uniform(0.6, 1.6); tl = rng.uniform(0.75, 1.0)
+            wav = rng.uniform(-1.5, 1.5) * np.sin(vv[:, 0] * rng.uniform(3, 8) + rng.uniform(0, 6))
+            prof = np.exp(-((x[None, :] - cx - wav[:, None]) / w_) ** 2) * (vv < tl)
+            a = np.maximum(a, prof * rng.uniform(0.7, 1.0))
+            tone = np.where(prof > 0.3, rng.uniform(0.6, 1.7), tone)
+        colx = (x % 128) / 127.0
+        edge = smoothstep(0.0, 0.18, colx) * smoothstep(0.0, 0.18, 1 - colx)
+        a = np.clip(a * 1.25, 0, 1) * edge[None, :] * (1 - smoothstep(0.82, 1.0, vv))
+        a = np.maximum(a, (smoothstep(0.0, 0.25, colx) * smoothstep(0.0, 0.25, 1 - colx))[None, :] * (1 - smoothstep(0.0, 0.25, vv)) * 0.9)
+        rgb = np.clip(base[None, None, :] * tone[..., None] * (0.85 + 0.3 * vv[..., None]), 0, 1)
+        img[..., :3] = rgb; img[..., 3] = a
+        im = bpy.data.images.new(f"{NAME}_hair_cards_BC", TWd, THd, alpha=True)
+        im.pixels.foreach_set(img.ravel())                          # row 0 = V 0 = the roots
+        tex_dir.mkdir(parents=True, exist_ok=True)
+        pth = common.no_overwrite(tex_dir / f"{FNAME}_master_hair_cards_BC.png")
+        im.filepath_raw = str(pth); im.file_format = "PNG"; im.save(); im.pack()
+        mat = bpy.data.materials.new(f"{NAME}_hair_cards"); mat.use_nodes = True
+        nt = mat.node_tree; bs = nt.nodes["Principled BSDF"]
+        tx = nt.nodes.new("ShaderNodeTexImage"); tx.name = tx.label = "hair_strands_tex"; tx.image = im
+        nt.links.new(tx.outputs["Color"], bs.inputs["Base Color"])
+        rd = nt.nodes.new("ShaderNodeMath"); rd.operation = "ROUND"
+        nt.links.new(tx.outputs["Alpha"], rd.inputs[0]); nt.links.new(rd.outputs[0], bs.inputs["Alpha"])
+        bs.inputs["Roughness"].default_value = 0.5
+        bs.inputs["Specular IOR Level"].default_value = 0.4
+        mat.use_backface_culling = False
+        try:
+            mat.surface_render_method = "DITHERED"
+        except Exception:                                           # noqa: BLE001
+            pass
+        me.materials.append(mat)
+        o.hide_render = True                                        # Cycles keeps the curves; the cards are for glTF
+        out[o.name] = dict(source=hc.name, strands=int(n), points_per_strand=npt, cards=len(cards), quads=nquads,
+                           tris=2 * nquads, verts=len(me.vertices), bone=bone, texture=str(pth),
+                           hair_material_source=hm_.name if hm_ else None)
+        log(f"hair cards: {n} strands -> {len(cards)} cards, {nquads} quads, skinned to {bone}")
+    R["hair_cards"] = out or dict(skipped="no hair curves on the rig")
+
+
 # ==== glTF export with plain PBR materials ===================================================================================
 def gltf_export(path, rig, meshes):
     swaps = []
@@ -1417,6 +1731,19 @@ def gltf_export(path, rig, meshes):
             if m is None or not m.use_nodes:
                 continue
             imgs = {n.name: n for n in m.node_tree.nodes if n.type == "TEX_IMAGE" and n.image}
+            if "Image Texture" not in imgs and o.name.endswith("_hair_cap"):
+                # the hair cap's colour is procedural (object space), which glTF exported as plain white and which
+                # showed between the hair cards: it goes out as the cap's own dark hair colour and roughness
+                bsd = next((n for n in m.node_tree.nodes if n.type == "BSDF_PRINCIPLED"), None)
+                bl = bsd.inputs["Base Color"].links if bsd else ()
+                if bl and bl[0].from_node.type == "MIX":
+                    s = bpy.data.materials.new(m.name + "_gltf"); s.use_nodes = True; bs = s.node_tree.nodes["Principled BSDF"]
+                    bs.inputs["Base Color"].default_value = tuple(bl[0].from_node.inputs[6].default_value)
+                    rl = bsd.inputs["Roughness"].links
+                    bs.inputs["Roughness"].default_value = rl[0].from_node.inputs[2].default_value if rl and rl[0].from_node.type == "MIX" \
+                        else bsd.inputs["Roughness"].default_value
+                    swaps.append((o, i, m, s)); slot.material = s
+                continue
             if "Image Texture" not in imgs:
                 continue
             s = bpy.data.materials.new(m.name + "_gltf"); s.use_nodes = True
@@ -1557,6 +1884,78 @@ def hands_cells(file_label, NAME, tmp, AL, size=400, samples=16):
     return cells, nums
 
 
+def hands_cells_lr(file_label, NAME, tmp, AL, size=360, samples=16):
+    """close-ups of BOTH hands: fist and bow grip from the front (knuckles), the thumb side and the top (where the
+    thumb crosses the fingers); one row per hand and pose. Returns png paths (rows of 3) and the measured numbers."""
+    rig = bpy.data.objects[f"{NAME}_rig"]
+    if rig.animation_data:
+        rig.animation_data.action = None
+        for tr in rig.animation_data.nla_tracks:
+            tr.mute = True
+    for o in list(bpy.data.objects):
+        if o.type in ("CAMERA", "LIGHT"):
+            bpy.data.objects.remove(o)
+    P = AL.Poser(rig, bpy.data.objects.get(f"{NAME}_head"))
+    sh = Shooter(size, samples)
+    sh.sc.render.resolution_x = sh.sc.render.resolution_y = size
+    B = rig.data.bones
+    cells, nums = [], {}
+    for side in ("L", "R"):
+        palm_r = B[f"ORG-f_middle.01.{side}"].matrix_local.col[2].xyz.normalized()
+        thumb_r = (B[f"ORG-f_index.01.{side}"].head_local - B[f"ORG-f_pinky.01.{side}"].head_local).normalized()
+        for pose, fv in (("fist", FIST), ("bow grip", GRIP)):
+            P.begin(); P.fingers(side, fv[0], thumb=fv[1]); P.apply_face(); bpy.context.view_layer.update()
+            nums[f"{side} {pose}"] = hand_metrics(P, NAME, side)
+            pb = rig.pose.bones[f"DEF-hand.{side}"]
+            Rw = (rig.matrix_world @ pb.matrix).to_3x3().normalized() @ pb.bone.matrix_local.to_3x3().normalized().inverted()
+            hy_w = (P.wp(f"DEF-f_middle.01.{side}") - P.wp(f"DEF-hand.{side}")).normalized()
+            palm_w = (Rw @ palm_r).normalized(); thumb_w = (Rw @ thumb_r).normalized()
+            t = P.wp(f"DEF-hand.{side}") + (P.wp(f"DEF-f_middle.01.{side}") - P.wp(f"DEF-hand.{side}")) * 0.8 + palm_w * 0.02 * P.s
+            views = (("front", hy_w + 0.25 * thumb_w + 0.2 * palm_w), ("thumb side", thumb_w + 0.15 * palm_w + 0.1 * hy_w),
+                     ("top", palm_w + 0.35 * thumb_w + 0.25 * hy_w))
+            for vn, frm in views:
+                cells.append(sh.shot(tmp / f"{file_label}_hand{side}_{pose.replace(' ', '_')}_{vn.replace(' ', '_')}.png", t, frm, 0.30, 85,
+                                     f"{side} {pose}, {vn}"))
+    return cells, nums
+
+
+def wrist_cells(file_label, NAME, tmp, AL, size=360, samples=24):
+    """close-ups of both wrists, where the forearm meets the new hand: rest pose and a fist bent at the wrist, from the
+    back of the hand, the thumb side, the palm side and the little-finger side"""
+    rig = bpy.data.objects[f"{NAME}_rig"]
+    if rig.animation_data:
+        rig.animation_data.action = None
+        for tr in rig.animation_data.nla_tracks:
+            tr.mute = True
+    for o in list(bpy.data.objects):
+        if o.type in ("CAMERA", "LIGHT"):
+            bpy.data.objects.remove(o)
+    P = AL.Poser(rig, bpy.data.objects.get(f"{NAME}_head"))
+    sh = Shooter(size, samples)
+    sh.sc.render.resolution_x = sh.sc.render.resolution_y = size
+    B = rig.data.bones
+    cells = []
+    for side in ("L", "R"):
+        palm_r = B[f"ORG-f_middle.01.{side}"].matrix_local.col[2].xyz.normalized()
+        thumb_r = (B[f"ORG-f_index.01.{side}"].head_local - B[f"ORG-f_pinky.01.{side}"].head_local).normalized()
+        for pose in ("rest", "fist"):
+            P.begin()
+            if pose == "fist":
+                P.fingers(side, FIST[0], thumb=FIST[1])
+            P.apply_face(); bpy.context.view_layer.update()
+            pb = rig.pose.bones[f"DEF-hand.{side}"]
+            Rw = (rig.matrix_world @ pb.matrix).to_3x3().normalized() @ pb.bone.matrix_local.to_3x3().normalized().inverted()
+            palm_w = (Rw @ palm_r).normalized(); thumb_w = (Rw @ thumb_r).normalized()
+            ax = (P.wp(f"DEF-hand.{side}") - P.wp(f"DEF-forearm.{side}")).normalized()
+            t = P.wp(f"DEF-hand.{side}") + ax * 0.012 * P.s
+            views = (("back", -palm_w + 0.3 * ax), ("thumb side", thumb_w + 0.3 * ax), ("palm", palm_w + 0.3 * ax),
+                     ("pinky side", -thumb_w + 0.3 * ax))
+            for vn, frm in views:
+                cells.append(sh.shot(tmp / f"{file_label}_wrist{side}_{pose}_{vn.replace(' ', '_')}.png", t, frm, 0.36, 85,
+                                     f"{side} wrist {pose}, {vn}"))
+    return cells
+
+
 def pose_cells(file_label, NAME, tmp, AL, size=400, samples=16):
     """render the check cells for the file that is open now; returns png paths and measured numbers"""
     rig = bpy.data.objects.get(f"{NAME}_rig") or next(o for o in bpy.data.objects if o.type == "ARMATURE" and o.name.endswith("_rig"))
@@ -1652,6 +2051,74 @@ def mp4(NAME, out, tmp, AL, reel, s=1.0):
     return path, i
 
 
+def closeups(name, NAME, master, out, tmp, AL):
+    """both hands (fist, bow grip) and both wrists of the open master, as two sheets in OUT/checks"""
+    cdir = tmp / "cells_close"; shutil.rmtree(cdir, ignore_errors=True); cdir.mkdir(parents=True)
+    res = {}
+    which = OVR.get("closeups", ["hands", "wrists"])                  # per hero: what the fix was about
+    if "hands" in which:
+        h_cells, h_nums = hands_cells_lr("master", NAME, cdir, AL)
+        hs = common.no_overwrite(out / "checks" / f"{name}_master_hands_LR.jpg"); hs.parent.mkdir(parents=True, exist_ok=True)
+        common.contact_sheet(h_cells, hs, cols=3)
+        res["hands_LR_sheet"] = str(hs); res["hands_LR"] = h_nums
+        common.load(master)
+    if "wrists" in which:
+        w_cells = wrist_cells("master", NAME, cdir, AL, size=320, samples=16)
+        ws = common.no_overwrite(out / "checks" / f"{name}_master_wrists.jpg"); ws.parent.mkdir(parents=True, exist_ok=True)
+        common.contact_sheet(w_cells, ws, cols=4)
+        res["wrists_sheet"] = str(ws)
+    return dict(closeups=res)
+
+
+def glb_check(name, glb, out, tmp, size=420, samples=16):
+    """re-import the exported .glb into an empty scene (what a game engine gets: no curves, only meshes) and render
+    the head from the front, the side, the back and three-quarter above, plus the whole figure; reports the imported
+    meshes (vertex and triangle counts, skinned or not, material alpha mode)"""
+    common.load(glb)
+    for o in list(bpy.data.objects):
+        if o.type in ("CAMERA", "LIGHT"):
+            bpy.data.objects.remove(o)
+    meshes = [o for o in bpy.data.objects if o.type == "MESH"]
+    info = {}
+    for o in meshes:
+        o.data.calc_loop_triangles()
+        info[o.name] = dict(verts=len(o.data.vertices), tris=len(o.data.loop_triangles),
+                            skinned=any(m.type == "ARMATURE" for m in o.modifiers), groups=len(o.vertex_groups),
+                            materials=[m.name for m in o.data.materials if m])
+    arm = next((o for o in bpy.data.objects if o.type == "ARMATURE"), None)
+    if arm and arm.animation_data:
+        arm.animation_data.action = None
+    for o in bpy.data.objects:                                      # morph targets at rest
+        if o.type == "MESH" and o.data.shape_keys:
+            if o.data.shape_keys.animation_data:
+                o.data.shape_keys.animation_data.action = None
+            for kb in o.data.shape_keys.key_blocks[1:]:
+                kb.value = 0.0
+    bpy.context.scene.frame_set(1)
+    lo, hi = common.bbox(meshes)
+    Hh = hi.z - lo.z
+    sh = Shooter(size, samples); sh.sc.render.resolution_x = sh.sc.render.resolution_y = size
+    head_c = None
+    if arm is not None:
+        hb = next((b for b in arm.data.bones if b.name.startswith("DEF-spine.006") or b.name == "head"), None)
+        if hb is not None:
+            head_c = arm.matrix_world @ ((hb.head_local + hb.tail_local) / 2)
+    if head_c is None:
+        head_c = Vector(((lo.x + hi.x) / 2, (lo.y + hi.y) / 2, hi.z - 0.11 * Hh))
+    head_c = head_c + Vector((0, 0.01, 0.0))
+    cdir = tmp / "cells_glb"; shutil.rmtree(cdir, ignore_errors=True); cdir.mkdir(parents=True)
+    cells = []
+    for vn, frm in (("front", (0.0, -1, 0.05)), ("side", (1, 0.0, 0.05)), ("back", (0.25, 1, 0.1)), ("above, 3/4 back", (-0.7, 0.7, 0.8))):
+        cells.append(sh.shot(cdir / f"glb_head_{vn.split(',')[0].replace('/', '')}.png", head_c, frm, 0.75 * Hh / 1.9, 85, f"glb re-import: head, {vn}"))
+    for vn, frm in (("figure, back", (0.3, 1, 0.15)), ("figure, 3/4", (0.8, -1, 0.15))):
+        cells.append(sh.shot(cdir / f"glb_{vn.split(',')[1].strip().replace('/', '')}.png", Vector(((lo.x + hi.x) / 2, (lo.y + hi.y) / 2, lo.z + 0.5 * Hh)),
+                             frm, 3.3 * Hh / 1.9, 50, f"glb re-import: {vn}"))
+    kind = "glb_hair" if any(n_.endswith("_hair_cards") for n_ in info) else "glb_reimport"   # arjuna_bare: the hair check
+    p_ = common.no_overwrite(out / "checks" / f"{name}_master_{kind}.jpg"); p_.parent.mkdir(parents=True, exist_ok=True)
+    common.contact_sheet(cells, p_, cols=3)
+    return dict(glb_reimport_sheet=str(p_), glb_checked=str(glb), glb_meshes=info)
+
+
 def mesh_numbers(NAME):
     out = {}
     for o in bpy.data.objects:
@@ -1668,14 +2135,15 @@ def export_meshes(NAME, rig):
     widgets and hidden helpers are left out"""
     out = [bpy.data.objects[n] for n in (f"{NAME}_body", f"{NAME}_head") if n in bpy.data.objects]
     out += sorted((o for o in bpy.data.objects if o.type == "MESH" and o not in out and o.parent == rig
-                   and not o.name.startswith("WGT-") and not o.hide_render), key=lambda o: o.name)
+                   and not o.name.startswith("WGT-") and (not o.hide_render or o.name.endswith("_hair_cards"))),
+                  key=lambda o: o.name)
     return out
 
 
 # ==== main ====================================================================================================================
 def main():
     a = common.argv()
-    opts = {"--before": None, "--out": None, "--stage": "all", "--geo": None, "--master": None, "--tag": None}
+    opts = {"--before": None, "--out": None, "--stage": "all", "--geo": None, "--master": None, "--tag": None, "--glb": None}
     highs = []
     pos = []
     i = 0
@@ -1744,10 +2212,15 @@ def main():
         hm = build_hands(body, rig, fit, hand_tpl, NAME, out / "textures", R)
         if OVR.get("wrist_blend", False):
             wrist_blend(body, rig, fit, hm, R)
+        bc = None
         if OVR.get("skin_match", True):
             bc = skin_match(body, rig, fit, hm, R, tmp, AL)
+        if OVR.get("wrist_match", False):
+            bc = wrist_match(body, rig, fit, hm, R)
+        if bc is not None:
             bc.filepath_raw = next(t_ for t_ in R["textures"] if "_hands_BC" in t_); bc.file_format = "PNG"
             bc.save(); bc.pack()
+        hair_cards(rig, NAME, out / "textures", R)
         bpy.data.materials.remove(hand_tpl)
         P = AL.Poser(rig, head)
         R["dhoti_stretch_after"] = lunge_stretch(body, P, AL, LUNGES)
@@ -1803,6 +2276,17 @@ def main():
         glb = gltf_export(out / f"{name}_master.glb", rig, export_meshes(NAME, rig))
         log(f"glb {glb} {glb.stat().st_size / 1e6:.1f} MB, meshes {[o.name for o in export_meshes(NAME, rig)]}")
         return
+    # ---- closeups: both hands and both wrists of --master into OUT/checks (also run by the checks stage) ---------------------
+    if stage == "closeups":
+        common.load(master)
+        R.update(closeups(name, NAME, master, out, tmp, AL))
+        log("closeups", R.get("closeups"))
+        return
+    # ---- glbcheck: re-import a master .glb (--glb, else OUT/<name>_master.glb) and render it ----------------------------
+    if stage == "glbcheck":
+        g_ = pathlib.Path(opts["--glb"]) if opts.get("--glb") else out / f"{name}_master.glb"
+        log("glb check", glb_check(name, g_, out, tmp))
+        return
     # ---- hands: quick close-up sheet of a geo or master file, into scratch (for tuning) --------------------------------------
     if stage == "hands":
         f_ = pathlib.Path(opts["--master"]) if opts["--master"] else geo
@@ -1829,13 +2313,19 @@ def main():
         hs = common.no_overwrite(out / "checks" / f"{name}_master_hands.jpg")
         common.contact_sheet(h_cells, hs, cols=3)
         R["checks"].update(hands_sheet=str(hs), hands=h_nums)
+        common.load(master)
+        R["checks"].update(closeups(name, NAME, master, out, tmp, AL)["closeups"])
+        if R.get("glb") and isinstance(R.get("hair_cards"), dict) and "skipped" not in R["hair_cards"]:
+            R["checks"].update(glb_check(name, pathlib.Path(R["glb"]), out, tmp))
+        common.load(master)
         reel = {c["name"]: (c["reel"][0], c["frames"][1]) for c in R["anim"]["clip_list"]}
         H = float(bpy.data.objects[f"{NAME}_rig"].data.bones["DEF-spine.006"].tail_local.z)
         mp, nfr = mp4(NAME, out, tmp, AL, reel, s=H / 1.9)
         R["checks"].update(mp4=str(mp), mp4_frames=nfr)
         R["checks_seconds"] = round(time.time() - tc, 1)
         # qa.py on the master (its own process)
-        qa = subprocess.run(["nice", "-n", "10", sys.executable, "-I", str(HERE / "qa.py"), str(master), f"{name}_master", "--out", str(out),
+        pin = ["taskset", "-c", "0,1"] if shutil.which("taskset") else []         # qa.py renders on every core otherwise
+        qa = subprocess.run(pin + ["nice", "-n", "10", sys.executable, "-I", str(HERE / "qa.py"), str(master), f"{name}_master", "--out", str(out),
                              "--tag", NAME, "--views", "4", "--size", "280"], capture_output=True, text=True)
         R["qa"] = dict(exit=qa.returncode, tail=qa.stdout.strip().splitlines()[-12:])
         rep_path.write_text(json.dumps(R, indent=1, default=str))

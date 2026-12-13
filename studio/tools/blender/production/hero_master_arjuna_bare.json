@@ -1,10 +1,15 @@
 {
- "_about": "hero_master.py overrides for arjuna_bare (objects ARJUNA_*): the same body mesh and hands as Arjuna, so Arjuna's TRELLIS mesh and wrist settings.",
+ "_about": "hero_master.py overrides for arjuna_bare (objects ARJUNA_*): the same body mesh and hands as Arjuna, so Arjuna's TRELLIS mesh and wrist settings. Right thumb as Arjuna's (thumb_across_weight_R, thumb_turn_deg_R). Its hair curves become skinned mesh cards for the glTF (hair_cards, automatic for any CURVES object on the rig).",
  "high": [
   "studio/cast/arjuna/model/trellis_out/arjuna_web_front_1536.glb"
  ],
  "wrist_keep_mm": -8,
  "cut_stray_skin": true,
  "skin_gain_max": 2.0,
- "tag": "ARJUNA"
+ "tag": "ARJUNA",
+ "thumb_across_weight_R": 16,
+ "thumb_turn_deg_R": 55,
+ "closeups": [
+  "hands"
+ ]
 }

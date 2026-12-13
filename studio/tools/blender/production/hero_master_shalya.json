@@ -1,7 +1,15 @@
 {
- "_about": "hero_master.py overrides for Shalya: there is no Shalya TRELLIS mesh, but his body was built on Krishna's body mesh, so Krishna's TRELLIS mesh is offered for the normal detail (the bake still skips it if the median surface distance is above 1 mm). The wrist settings are Krishna's (same arms).",
- "high": ["studio/cast/krishna/model/trellis_out/krishna_web_front_1536.glb"],
+ "_about": "hero_master.py overrides for Shalya: there is no Shalya TRELLIS mesh, but his body was built on Krishna's body mesh, so Krishna's TRELLIS mesh is offered for the normal detail (the bake still skips it if the median surface distance is above 1 mm). The wrist settings are Krishna's (same arms). Wrist taper and wrist_match as Krishna's. wrist_skin_attr 1.0: the arm ring next to his wrist mixes bangle (skin 0) and bare skin (1), so its median (0.25) made the material's Krishna-to-Shalya recolour leave the first 15 mm of hand lavender; the hand stays skin.",
+ "high": [
+  "studio/cast/krishna/model/trellis_out/krishna_web_front_1536.glb"
+ ],
  "wrist_keep_mm": -3,
  "cut_stray_skin": true,
- "wrist_blend": true
+ "wrist_blend": true,
+ "wrist_taper_slope": 0.25,
+ "wrist_match": true,
+ "closeups": [
+  "wrists"
+ ],
+ "wrist_skin_attr": 1.0
 }

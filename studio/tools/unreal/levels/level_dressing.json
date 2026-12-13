@@ -1,0 +1,9 @@
+{
+ "_doc": "Extra India pack or game-prop pieces placed into a world level by ue_build_levels.py. One row per piece: asset (India pack name like IPK_Prop_Dundubhi, or game prop like KRK_Gandiva), x, y, z in metres in the world's Blender layout space (Z up), yaw in degrees, optional s. Empty lists are placeholders until sai picks the spots.",
+ "hastinapur": [],
+ "mathura": [],
+ "panchala": [],
+ "hill_kingdoms": [],
+ "exile_camps": [],
+ "vishvarupa": []
+}

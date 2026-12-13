@@ -1,0 +1,142 @@
+{
+ "concept_id": "REF-0268",
+ "title": "Mid-air full draw on black: molten gold bow, bronze chiaroscuro",
+ "build_s": 0.5,
+ "coverage": {
+  "void": {
+   "frac": 0.9511,
+   "cx": 0.501,
+   "cy": 0.5,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.0,
+   "y1": 1.0
+  },
+  "sparks": {
+   "frac": 0.0046,
+   "cx": 0.52,
+   "cy": 0.344,
+   "x0": 0.318,
+   "x1": 0.682,
+   "y0": 0.182,
+   "y1": 0.514
+  },
+  "gold_bow": {
+   "frac": 0.0071,
+   "cx": 0.522,
+   "cy": 0.368,
+   "x0": 0.436,
+   "x1": 0.575,
+   "y0": 0.263,
+   "y1": 0.524
+  },
+  "archer": {
+   "frac": 0.0372,
+   "cx": 0.46,
+   "cy": 0.545,
+   "x0": 0.38,
+   "x1": 0.57,
+   "y0": 0.351,
+   "y1": 0.705
+  },
+  "arjuna": {
+   "frac": 0.0
+  },
+  "_camera": {
+   "lens": 40.0,
+   "z": 0.8,
+   "pitch": 13.0,
+   "dof": false
+  }
+ },
+ "check_s": 26.2,
+ "render_s": 25.7,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 60.2,
+  "colour": 77.7,
+  "light": 64.1,
+  "shape": 35.3,
+  "cell": [
+   6,
+   4
+  ],
+  "median_cell_score": 34.6,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0268_DfpKhJAKFjN.jpg"
+ },
+ "target_cell": [
+  6,
+  4
+ ],
+ "vs_target_cell": {
+  "score": 60.2,
+  "colour": 77.7,
+  "light": 64.1,
+  "shape": 35.3,
+  "cell": [
+   6,
+   4
+  ]
+ },
+ "checklist": [
+  {
+   "item": "Full-body mid-air leaping archery pose",
+   "src": "middle_beats",
+   "auto": "fail",
+   "why": "archer covers 0.037 < 0.08"
+  },
+  {
+   "item": "Emissive golden bow and bowstring",
+   "src": "end_beats / vfx_elements",
+   "auto": "fail",
+   "why": "gold_bow covers 0.007 < 0.008"
+  },
+  {
+   "item": "Star-flare sparkles along the arrow",
+   "src": "end_beats / vfx_elements",
+   "auto": "pass",
+   "why": "sparks 0.005"
+  },
+  {
+   "item": "Pure obsidian black background",
+   "src": "lighting / palette",
+   "auto": "pass",
+   "why": "void 0.951"
+  },
+  {
+   "item": "Low-hero angle",
+   "src": "camera_angle",
+   "auto": "pass",
+   "why": "camera pitch_min ok"
+  },
+  {
+   "item": "Sculptural warm bronze-amber key/rim chiaroscuro on black",
+   "src": "lighting",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "Bronze skin, saffron-terracotta dhoti, molten gold bow/sparks, pure black",
+   "src": "palette",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 3,
+ "auto_total": 5,
+ "sanity": {
+  "ok": true,
+  "flags": [],
+  "lum_mean": 0.064,
+  "lum_std": 0.191,
+  "edges": 0.057,
+  "subject_cover": 1.0,
+  "tagged_cover": 1.0
+ },
+ "gate": "fail",
+ "visual": {
+  "5": "pending",
+  "6": "pending"
+ }
+}

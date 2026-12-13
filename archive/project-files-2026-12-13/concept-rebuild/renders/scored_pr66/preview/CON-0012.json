@@ -1,0 +1,160 @@
+{
+ "concept_id": "CON-0012",
+ "title": "Fortress Parapet Cliffside Plunge",
+ "build_s": 0.9,
+ "coverage": {
+  "clouds": {
+   "frac": 0.5939,
+   "cx": 0.404,
+   "cy": 0.452,
+   "x0": 0.0,
+   "x1": 0.922,
+   "y0": 0.0,
+   "y1": 1.0
+  },
+  "sparks": {
+   "frac": 0.0135,
+   "cx": 0.536,
+   "cy": 0.436,
+   "x0": 0.157,
+   "x1": 0.912,
+   "y0": 0.0,
+   "y1": 0.81
+  },
+  "sentinel": {
+   "frac": 0.0223,
+   "cx": 0.663,
+   "cy": 0.241,
+   "x0": 0.555,
+   "x1": 0.765,
+   "y0": 0.073,
+   "y1": 0.38
+  },
+  "parapet": {
+   "frac": 0.2464,
+   "cx": 0.73,
+   "cy": 0.698,
+   "x0": 0.019,
+   "x1": 1.0,
+   "y0": 0.084,
+   "y1": 1.0
+  },
+  "blade": {
+   "frac": 0.0127,
+   "cx": 0.497,
+   "cy": 0.255,
+   "x0": 0.329,
+   "x1": 0.68,
+   "y0": 0.179,
+   "y1": 0.486
+  },
+  "_camera": {
+   "lens": 24.0,
+   "z": 17.0,
+   "pitch": 42.7,
+   "dof": false
+  }
+ },
+ "check_s": 29.8,
+ "render_s": 29.6,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 39.4,
+  "colour": 50.1,
+  "light": 36.4,
+  "shape": 30.4,
+  "cell": [
+   1,
+   0
+  ],
+  "median_cell_score": 26.0,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0004_DgIYGMptlPV.jpg"
+ },
+ "old_vs_reel": {
+  "score": 38.2,
+  "colour": 28.6,
+  "light": 52.6,
+  "shape": 32.5,
+  "cell": [
+   2,
+   2
+  ],
+  "median_cell_score": 16.3,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0004_DgIYGMptlPV.jpg"
+ },
+ "vs_old_frame": {
+  "score": 18.6,
+  "colour": 40.5,
+  "light": 12.7,
+  "shape": 0.0,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/concept_frames/CON-0012.jpg"
+ },
+ "target_cell": null,
+ "checklist": [
+  {
+   "item": "Defeated sentinel tumbling backward into the sky",
+   "src": "description",
+   "auto": "pass",
+   "why": "sentinel 0.022"
+  },
+  {
+   "item": "Dark sandstone crenellated parapet and cliff wall",
+   "src": "description / assets",
+   "auto": "pass",
+   "why": "parapet 0.246"
+  },
+  {
+   "item": "Sweeping blue-grey storm clouds",
+   "src": "description / assets",
+   "auto": "pass",
+   "why": "clouds 0.594"
+  },
+  {
+   "item": "Falling sparks",
+   "src": "lighting / vfx",
+   "auto": "pass",
+   "why": "sparks 0.013"
+  },
+  {
+   "item": "Dropped sword and slash smear left in the air",
+   "src": "animation",
+   "auto": "pass",
+   "why": "blade 0.013"
+  },
+  {
+   "item": "Low upward tilt from the cliff edge into open sky",
+   "src": "camera",
+   "auto": "pass",
+   "why": "camera pitch_min ok; camera lens_max ok"
+  },
+  {
+   "item": "Large negative sky space; dizzying verticality",
+   "src": "camera / story",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "Stormy blue-grey vs warm spark palette, cel-shaded anime look",
+   "src": "vfx / style",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 6,
+ "auto_total": 6,
+ "sanity": {
+  "ok": true,
+  "flags": [],
+  "lum_mean": 0.288,
+  "lum_std": 0.171,
+  "edges": 0.266,
+  "subject_cover": 0.295,
+  "tagged_cover": 0.889
+ },
+ "gate": "pass",
+ "visual": {
+  "6": "partial: upward tilt fills the frame with storm sky over merlons and tower; sentinel silhouette small and hard to read against the clouds, so the plunge beat is weak",
+  "7": "partial: blue-grey lumpy storm masses vs warm sparks read in cel look; sparks read as oversized stakes, near merlons too warm/bright for dark sandstone"
+ }
+}

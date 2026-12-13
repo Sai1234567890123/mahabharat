@@ -1,0 +1,182 @@
+{
+ "concept_id": "CON-0076",
+ "title": "Over-The-Shoulder Electrified Gada Close-Up",
+ "build_s": 0.6,
+ "coverage": {
+  "storm": {
+   "frac": 0.4978,
+   "cx": 0.407,
+   "cy": 0.293,
+   "x0": 0.0,
+   "x1": 0.918,
+   "y0": 0.0,
+   "y1": 0.654
+  },
+  "sparks": {
+   "frac": 0.0042,
+   "cx": 0.802,
+   "cy": 0.189,
+   "x0": 0.655,
+   "x1": 0.984,
+   "y0": 0.0,
+   "y1": 0.62
+  },
+  "gada": {
+   "frac": 0.0774,
+   "cx": 0.92,
+   "cy": 0.339,
+   "x0": 0.809,
+   "x1": 1.0,
+   "y0": 0.0,
+   "y1": 1.0
+  },
+  "krishna": {
+   "frac": 0.0843,
+   "cx": 0.722,
+   "cy": 0.805,
+   "x0": 0.536,
+   "x1": 0.95,
+   "y0": 0.536,
+   "y1": 1.0
+  },
+  "pillars": {
+   "frac": 0.0495,
+   "cx": 0.692,
+   "cy": 0.318,
+   "x0": 0.433,
+   "x1": 0.944,
+   "y0": 0.0,
+   "y1": 0.626
+  },
+  "ground": {
+   "frac": 0.2856,
+   "cx": 0.429,
+   "cy": 0.811,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.626,
+   "y1": 1.0
+  },
+  "_camera": {
+   "lens": 35.0,
+   "z": 1.73,
+   "pitch": 3.6,
+   "dof": true
+  }
+ },
+ "check_s": 29.7,
+ "render_s": 29.6,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 48.3,
+  "colour": 46.0,
+  "light": 65.8,
+  "shape": 30.6,
+  "cell": [
+   2,
+   9
+  ],
+  "median_cell_score": 16.1,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0026_DgAd2VFtJhD.jpg"
+ },
+ "old_vs_reel": {
+  "score": 54.8,
+  "colour": 64.5,
+  "light": 27.3,
+  "shape": 75.7,
+  "cell": [
+   3,
+   1
+  ],
+  "median_cell_score": 34.3,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0026_DgAd2VFtJhD.jpg"
+ },
+ "vs_old_frame": {
+  "score": 20.9,
+  "colour": 34.9,
+  "light": 12.9,
+  "shape": 13.9,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/concept_frames/CON-0076.jpg"
+ },
+ "target_cell": [
+  2,
+  9
+ ],
+ "vs_target_cell": {
+  "score": 48.3,
+  "colour": 46.0,
+  "light": 65.8,
+  "shape": 30.6,
+  "cell": [
+   2,
+   9
+  ]
+ },
+ "checklist": [
+  {
+   "item": "Engraved golden gada head in the tight foreground",
+   "src": "description / assets",
+   "auto": "pass",
+   "why": "gada 0.077"
+  },
+  {
+   "item": "Hero shoulder/head framing the OTS (Krishna)",
+   "src": "camera_plan",
+   "auto": "pass",
+   "why": "krishna 0.084"
+  },
+  {
+   "item": "Crackling golden sparks / static around the weapon head",
+   "src": "animation / vfx",
+   "auto": "pass",
+   "why": "sparks 0.004"
+  },
+  {
+   "item": "Storm smoke / rim-lit clouds behind",
+   "src": "lighting / atmosphere",
+   "auto": "pass",
+   "why": "storm 0.498"
+  },
+  {
+   "item": "Steady vertical energy pillars in the distance",
+   "src": "animation / vfx",
+   "auto": "pass",
+   "why": "pillars 0.050"
+  },
+  {
+   "item": "35 mm OTS close-up",
+   "src": "camera_plan",
+   "auto": "pass",
+   "why": "camera lens_min ok; camera lens_max ok"
+  },
+  {
+   "item": "Intense spark rim light vs dark storm depth",
+   "src": "lighting",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "Storm slate + lightning gold palette",
+   "src": "palette",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 6,
+ "auto_total": 6,
+ "sanity": {
+  "ok": true,
+  "flags": [],
+  "lum_mean": 0.165,
+  "lum_std": 0.225,
+  "edges": 0.084,
+  "subject_cover": 0.713,
+  "tagged_cover": 0.999
+ },
+ "gate": "pass",
+ "visual": {
+  "6": "partial: gada head and static arcs carry a hot gold rim against dark storm depth; storm clouds read as flat brown blobs",
+  "7": "partial: slate/gold palette holds, but the hero reads only as a crown from behind and the gada head is cropped top-right (OTS framing weak)"
+ }
+}

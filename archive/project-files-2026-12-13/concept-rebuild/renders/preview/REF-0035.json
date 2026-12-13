@@ -1,0 +1,139 @@
+{
+ "concept_id": "REF-0035",
+ "title": "Vanaparva Hidden Ghat: Boat on the Duckweed Pond",
+ "build_s": 8.2,
+ "coverage": {
+  "ruins": {
+   "frac": 0.3202,
+   "cx": 0.452,
+   "cy": 0.19,
+   "x0": 0.0,
+   "x1": 0.944,
+   "y0": 0.0,
+   "y1": 0.536
+  },
+  "foliage": {
+   "frac": 0.1638,
+   "cx": 0.44,
+   "cy": 0.621,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.06,
+   "y1": 1.0
+  },
+  "pond": {
+   "frac": 0.4618,
+   "cx": 0.537,
+   "cy": 0.676,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.169,
+   "y1": 1.0
+  },
+  "boat": {
+   "frac": 0.0412,
+   "cx": 0.55,
+   "cy": 0.586,
+   "x0": 0.263,
+   "x1": 0.832,
+   "y0": 0.52,
+   "y1": 0.649
+  },
+  "_camera": {
+   "lens": 28.0,
+   "z": 7.5,
+   "pitch": -36.5,
+   "dof": false
+  }
+ },
+ "check_s": 0.5,
+ "render_s": 2.5,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 42.0,
+  "colour": 66.4,
+  "light": 22.2,
+  "shape": 36.7,
+  "cell": [
+   0,
+   9
+  ],
+  "median_cell_score": 40.1,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0035_DgMrfcFhEtw.jpg"
+ },
+ "target_cell": [
+  3,
+  0
+ ],
+ "vs_target_cell": {
+  "score": 40.1,
+  "colour": 68.2,
+  "light": 22.6,
+  "shape": 27.7,
+  "cell": [
+   3,
+   0
+  ]
+ },
+ "checklist": [
+  {
+   "item": "Weathered wooden boat moored mid-frame",
+   "src": "end_beats",
+   "auto": "pass",
+   "why": "boat 0.041"
+  },
+  {
+   "item": "Emerald duckweed pond dotted with yellow petals",
+   "src": "start_beats / palette",
+   "auto": "pass",
+   "why": "pond 0.462"
+  },
+  {
+   "item": "Mossy carved stone arches and columns behind",
+   "src": "middle_beats",
+   "auto": "pass",
+   "why": "ruins 0.320"
+  },
+  {
+   "item": "Foreground foliage framing",
+   "src": "shot_scale",
+   "auto": "pass",
+   "why": "foliage 0.164"
+  },
+  {
+   "item": "Elevated three-quarter top-down angle across the water",
+   "src": "camera_angle",
+   "auto": "pass",
+   "why": "camera pitch_max ok"
+  },
+  {
+   "item": "Dappled golden canopy light and god rays on chartreuse algae",
+   "src": "lighting / vfx",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "Serene humid golden-green morning mist",
+   "src": "atmosphere / palette",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 5,
+ "auto_total": 5,
+ "sanity": {
+  "ok": true,
+  "flags": [],
+  "lum_mean": 0.32,
+  "lum_std": 0.195,
+  "edges": 0.145,
+  "subject_cover": 0.987,
+  "tagged_cover": 0.987
+ },
+ "gate": "fail",
+ "visual": {
+  "5": "pending",
+  "6": "pending"
+ }
+}

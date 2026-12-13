@@ -1,0 +1,154 @@
+{
+ "concept_id": "CON-0333",
+ "title": "Blocking playblast: Karna braces against a heavy cyan proxy block",
+ "build_s": 0.5,
+ "coverage": {
+  "ui": {
+   "frac": 0.2896,
+   "cx": 0.462,
+   "cy": 0.596,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.0,
+   "y1": 1.0
+  },
+  "locators": {
+   "frac": 0.009,
+   "cx": 0.54,
+   "cy": 0.309,
+   "x0": 0.031,
+   "x1": 0.812,
+   "y0": 0.095,
+   "y1": 0.771
+  },
+  "karna": {
+   "frac": 0.0307,
+   "cx": 0.399,
+   "cy": 0.572,
+   "x0": 0.285,
+   "x1": 0.517,
+   "y0": 0.313,
+   "y1": 0.777
+  },
+  "block": {
+   "frac": 0.1168,
+   "cx": 0.62,
+   "cy": 0.55,
+   "x0": 0.476,
+   "x1": 0.759,
+   "y0": 0.335,
+   "y1": 0.777
+  },
+  "floor": {
+   "frac": 0.1649,
+   "cx": 0.526,
+   "cy": 0.723,
+   "x0": 0.031,
+   "x1": 1.0,
+   "y0": 0.564,
+   "y1": 0.827
+  },
+  "_camera": {
+   "lens": 30.0,
+   "z": 1.3,
+   "pitch": -3.1,
+   "dof": false
+  }
+ },
+ "check_s": 28.1,
+ "render_s": 31.2,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 48.0,
+  "colour": 42.4,
+  "light": 73.9,
+  "shape": 24.3,
+  "cell": [
+   7,
+   2
+  ],
+  "median_cell_score": 27.8,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0113_DfY8YTXzVfd.jpg"
+ },
+ "old_vs_reel": {
+  "score": 46.4,
+  "colour": 20.7,
+  "light": 58.6,
+  "shape": 62.2,
+  "cell": [
+   7,
+   5
+  ],
+  "median_cell_score": 31.4,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0113_DfY8YTXzVfd.jpg"
+ },
+ "vs_old_frame": {
+  "score": 31.1,
+  "colour": 20.8,
+  "light": 47.9,
+  "shape": 23.5,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/concept_frames/CON-0333.jpg"
+ },
+ "target_cell": [
+  4,
+  6
+ ],
+ "vs_target_cell": {
+  "score": 22.6,
+  "colour": 33.1,
+  "light": 13.0,
+  "shape": 21.7,
+  "cell": [
+   4,
+   6
+  ]
+ },
+ "checklist": [
+  {
+   "item": "Karna braced, leaning into the push",
+   "src": "story / animation",
+   "auto": "pass",
+   "why": "karna 0.031"
+  },
+  {
+   "item": "Large cyan primitive proxy block",
+   "src": "palette / description",
+   "auto": "pass",
+   "why": "block 0.117"
+  },
+  {
+   "item": "Bright yellow floor",
+   "src": "palette",
+   "auto": "pass",
+   "why": "floor 0.165"
+  },
+  {
+   "item": "Rig locator poles with coloured flags/curves",
+   "src": "vfx (rig curves, locators)",
+   "auto": "pass",
+   "why": "locators 0.009"
+  },
+  {
+   "item": "Dark grey software UI framing",
+   "src": "palette / lighting",
+   "auto": "pass",
+   "why": "ui 0.290"
+  },
+  {
+   "item": "Eye-level three-quarter viewport angle",
+   "src": "camera",
+   "auto": "pass",
+   "why": "camera pitch_min ok; camera pitch_max ok; camera lens_max ok"
+  },
+  {
+   "item": "Flat default viewport shading: yellow floor, cyan cube, grey backdrop, dark UI",
+   "src": "lighting / palette",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 6,
+ "auto_total": 6,
+ "visual": ""
+}

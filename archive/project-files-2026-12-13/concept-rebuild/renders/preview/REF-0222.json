@@ -1,0 +1,159 @@
+{
+ "concept_id": "REF-0222",
+ "title": "Krishna Leaf-Surfing the Yamuna Gorge",
+ "build_s": 1.1,
+ "coverage": {
+  "canyon": {
+   "frac": 0.3766,
+   "cx": 0.575,
+   "cy": 0.365,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.0,
+   "y1": 0.771
+  },
+  "waterfall": {
+   "frac": 0.1384,
+   "cx": 0.422,
+   "cy": 0.454,
+   "x0": 0.276,
+   "x1": 0.58,
+   "y0": 0.0,
+   "y1": 0.721
+  },
+  "arch": {
+   "frac": 0.1973,
+   "cx": 0.401,
+   "cy": 0.302,
+   "x0": 0.0,
+   "x1": 0.862,
+   "y0": 0.034,
+   "y1": 0.76
+  },
+  "krishna": {
+   "frac": 0.0135,
+   "cx": 0.511,
+   "cy": 0.689,
+   "x0": 0.48,
+   "x1": 0.561,
+   "y0": 0.492,
+   "y1": 0.849
+  },
+  "spray": {
+   "frac": 0.0387,
+   "cx": 0.833,
+   "cy": 0.806,
+   "x0": 0.608,
+   "x1": 1.0,
+   "y0": 0.508,
+   "y1": 0.922
+  },
+  "river": {
+   "frac": 0.2153,
+   "cx": 0.449,
+   "cy": 0.876,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.726,
+   "y1": 1.0
+  },
+  "leaf": {
+   "frac": 0.0121,
+   "cx": 0.507,
+   "cy": 0.851,
+   "x0": 0.329,
+   "x1": 0.696,
+   "y0": 0.771,
+   "y1": 0.888
+  },
+  "_camera": {
+   "lens": 24.0,
+   "z": 0.7,
+   "pitch": 10.1,
+   "dof": false
+  }
+ },
+ "check_s": 1.7,
+ "render_s": 5.7,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 53.9,
+  "colour": 62.0,
+  "light": 71.8,
+  "shape": 23.4,
+  "cell": [
+   1,
+   5
+  ],
+  "median_cell_score": 28.7,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0222_DewaMZVuASM.jpg"
+ },
+ "target_cell": [
+  1,
+  3
+ ],
+ "vs_target_cell": {
+  "score": 41.7,
+  "colour": 59.2,
+  "light": 42.5,
+  "shape": 20.4,
+  "cell": [
+   1,
+   3
+  ]
+ },
+ "checklist": [
+  {
+   "item": "Young Krishna crouched on a curved leaf-board",
+   "src": "mahabharata_application / start_beats",
+   "auto": "pass",
+   "why": "krishna 0.013; leaf 0.012"
+  },
+  {
+   "item": "Turquoise river water",
+   "src": "palette",
+   "auto": "pass",
+   "why": "river 0.215"
+  },
+  {
+   "item": "Crisp white spray wake off the board",
+   "src": "vfx_elements",
+   "auto": "pass",
+   "why": "spray 0.039"
+  },
+  {
+   "item": "Mossy branch arch over the river",
+   "src": "middle_beats",
+   "auto": "pass",
+   "why": "arch 0.197"
+  },
+  {
+   "item": "Giant waterfall with mist curtain behind",
+   "src": "end_beats / vfx",
+   "auto": "pass",
+   "why": "waterfall 0.138"
+  },
+  {
+   "item": "Mossy canyon walls and spherical tree canopies",
+   "src": "start_beats",
+   "auto": "pass",
+   "why": "canyon 0.377"
+  },
+  {
+   "item": "Low-angle side tracking near the water surface",
+   "src": "camera_angle",
+   "auto": "pass",
+   "why": "camera z_max ok"
+  },
+  {
+   "item": "Bright midday sun through canopy, moss green / turquoise / foam white palette",
+   "src": "lighting / palette",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 7,
+ "auto_total": 7,
+ "visual": ""
+}

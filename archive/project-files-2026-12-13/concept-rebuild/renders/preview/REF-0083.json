@@ -1,0 +1,162 @@
+{
+ "concept_id": "REF-0083",
+ "title": "Arjuna Alone in the Kurukshetra Dusk Mist",
+ "build_s": 0.4,
+ "coverage": {
+  "clouds": {
+   "frac": 0.2422,
+   "cx": 0.45,
+   "cy": 0.338,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.182,
+   "y1": 0.508
+  },
+  "motes": {
+   "frac": 0.0005,
+   "cx": 0.529,
+   "cy": 0.518,
+   "x0": 0.0,
+   "x1": 0.978,
+   "y0": 0.367,
+   "y1": 0.636
+  },
+  "arjuna": {
+   "frac": 0.0099,
+   "cx": 0.503,
+   "cy": 0.587,
+   "x0": 0.453,
+   "x1": 0.598,
+   "y0": 0.508,
+   "y1": 0.661
+  },
+  "sun": {
+   "frac": 0.0129,
+   "cx": 0.5,
+   "cy": 0.491,
+   "x0": 0.358,
+   "x1": 0.642,
+   "y0": 0.455,
+   "y1": 0.539
+  },
+  "ground": {
+   "frac": 0.4276,
+   "cx": 0.5,
+   "cy": 0.786,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.567,
+   "y1": 1.0
+  },
+  "mist": {
+   "frac": 0.186,
+   "cx": 0.5,
+   "cy": 0.613,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.517,
+   "y1": 0.705
+  },
+  "_camera": {
+   "lens": 42.0,
+   "z": 1.4,
+   "pitch": 2.9,
+   "dof": false
+  }
+ },
+ "check_s": 24.2,
+ "render_s": 24.6,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 38.0,
+  "colour": 36.7,
+  "light": 42.5,
+  "shape": 34.3,
+  "cell": [
+   2,
+   9
+  ],
+  "median_cell_score": 28.6,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0083_DfgmYxBMAvw.jpg"
+ },
+ "target_cell": [
+  0,
+  4
+ ],
+ "vs_target_cell": {
+  "score": 28.5,
+  "colour": 48.3,
+  "light": 33.2,
+  "shape": 0.0,
+  "cell": [
+   0,
+   4
+  ]
+ },
+ "checklist": [
+  {
+   "item": "Lone bow-bearing warrior silhouette, centred",
+   "src": "start_beats",
+   "auto": "fail",
+   "why": "arjuna covers 0.010 < 0.01"
+  },
+  {
+   "item": "Blazing amber-gold sun core behind him",
+   "src": "palette / lighting",
+   "auto": "pass",
+   "why": "sun 0.013"
+  },
+  {
+   "item": "Deep crimson-rust cloud bank",
+   "src": "palette",
+   "auto": "pass",
+   "why": "clouds 0.242"
+  },
+  {
+   "item": "Low-lying glowing mist layers",
+   "src": "vfx_elements",
+   "auto": "pass",
+   "why": "mist 0.186"
+  },
+  {
+   "item": "Dark misty plain under him",
+   "src": "shot_scale",
+   "auto": "pass",
+   "why": "ground 0.428"
+  },
+  {
+   "item": "Atmospheric dust motes",
+   "src": "vfx_elements",
+   "auto": "pass",
+   "why": "motes 0.001"
+  },
+  {
+   "item": "Eye-level wide across the misty horizon",
+   "src": "camera_angle",
+   "auto": "pass",
+   "why": "camera z_max ok; camera pitch_min ok; camera pitch_max ok"
+  },
+  {
+   "item": "Fiery golden-hour backlight crushing the foreground to silhouette; orange/rust/charcoal palette",
+   "src": "lighting / palette",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 6,
+ "auto_total": 7,
+ "sanity": {
+  "ok": true,
+  "flags": [],
+  "lum_mean": 0.184,
+  "lum_std": 0.182,
+  "edges": 0.028,
+  "subject_cover": 0.023,
+  "tagged_cover": 0.879
+ },
+ "gate": "fail",
+ "visual": {
+  "7": "pending"
+ }
+}

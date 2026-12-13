@@ -1,0 +1,160 @@
+{
+ "concept_id": "CON-0019",
+ "title": "Hastinapur Sabha Cosmic Reveal",
+ "build_s": 0.6,
+ "coverage": {
+  "hall": {
+   "frac": 0.3262,
+   "cx": 0.5,
+   "cy": 0.383,
+   "x0": 0.025,
+   "x1": 0.975,
+   "y0": 0.0,
+   "y1": 0.777
+  },
+  "halo": {
+   "frac": 0.0671,
+   "cx": 0.5,
+   "cy": 0.467,
+   "x0": 0.094,
+   "x1": 0.897,
+   "y0": 0.084,
+   "y1": 0.771
+  },
+  "weapons": {
+   "frac": 0.0044,
+   "cx": 0.487,
+   "cy": 0.458,
+   "x0": 0.373,
+   "x1": 0.624,
+   "y0": 0.363,
+   "y1": 0.603
+  },
+  "krishna": {
+   "frac": 0.0041,
+   "cx": 0.5,
+   "cy": 0.555,
+   "x0": 0.464,
+   "x1": 0.536,
+   "y0": 0.464,
+   "y1": 0.654
+  },
+  "ground": {
+   "frac": 0.2829,
+   "cx": 0.5,
+   "cy": 0.856,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.67,
+   "y1": 1.0
+  },
+  "_camera": {
+   "lens": 28.0,
+   "z": 0.9,
+   "pitch": 6.7,
+   "dof": false
+  }
+ },
+ "check_s": 31.7,
+ "render_s": 33.0,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 47.6,
+  "colour": 56.5,
+  "light": 71.3,
+  "shape": 9.5,
+  "cell": [
+   9,
+   0
+  ],
+  "median_cell_score": 27.1,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0007_Dc1BUYGPC9V.jpg"
+ },
+ "old_vs_reel": {
+  "score": 43.6,
+  "colour": 55.7,
+  "light": 37.5,
+  "shape": 36.5,
+  "cell": [
+   9,
+   1
+  ],
+  "median_cell_score": 28.8,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0007_Dc1BUYGPC9V.jpg"
+ },
+ "vs_old_frame": {
+  "score": 16.1,
+  "colour": 22.8,
+  "light": 23.3,
+  "shape": 0.0,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/concept_frames/CON-0019.jpg"
+ },
+ "target_cell": [
+  8,
+  6
+ ],
+ "vs_target_cell": {
+  "score": 36.7,
+  "colour": 43.1,
+  "light": 61.7,
+  "shape": 0.0,
+  "cell": [
+   8,
+   6
+  ]
+ },
+ "checklist": [
+  {
+   "item": "Krishna stands/levitates centred at the end of the court",
+   "src": "description",
+   "auto": "fail",
+   "why": "krishna covers 0.004 < 0.008"
+  },
+  {
+   "item": "Blazing solar halo behind Krishna",
+   "src": "description / lighting",
+   "auto": "pass",
+   "why": "halo 0.067"
+  },
+  {
+   "item": "Radiant Sudarshana chakra and gada silhouettes",
+   "src": "description / assets",
+   "auto": "pass",
+   "why": "weapons 0.004"
+  },
+  {
+   "item": "Dim indigo carved-pillar sabha court",
+   "src": "description / assets",
+   "auto": "pass",
+   "why": "hall 0.326"
+  },
+  {
+   "item": "Slow steady low push-in camera",
+   "src": "camera",
+   "auto": "pass",
+   "why": "camera z_max ok; camera pitch_min ok"
+  },
+  {
+   "item": "Court dissolving into a cosmic starfield",
+   "src": "description",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "Cool hall blue shifting to blinding golden cosmic backlight",
+   "src": "lighting",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "Burnished gold vs indigo/violet mythic palette",
+   "src": "palette",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 4,
+ "auto_total": 5,
+ "visual": ""
+}

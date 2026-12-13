@@ -1,0 +1,130 @@
+{
+ "concept_id": "CON-0089",
+ "title": "Macro Divine Iris Glow Cut",
+ "build_s": 0.5,
+ "coverage": {
+  "karna": {
+   "frac": 0.9122,
+   "cx": 0.491,
+   "cy": 0.506,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.0,
+   "y1": 1.0
+  },
+  "embers": {
+   "frac": 0.0635,
+   "cx": 0.612,
+   "cy": 0.44,
+   "x0": 0.16,
+   "x1": 1.0,
+   "y0": 0.0,
+   "y1": 1.0
+  },
+  "iris": {
+   "frac": 0.0243,
+   "cx": 0.538,
+   "cy": 0.443,
+   "x0": 0.467,
+   "x1": 0.602,
+   "y0": 0.324,
+   "y1": 0.564
+  },
+  "_camera": {
+   "lens": 135.0,
+   "z": 1.67,
+   "pitch": -2.6,
+   "dof": true
+  }
+ },
+ "check_s": 28.2,
+ "render_s": 32.3,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 51.7,
+  "colour": 20.9,
+  "light": 50.3,
+  "shape": 89.1,
+  "cell": [
+   4,
+   3
+  ],
+  "median_cell_score": 23.4,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0030_DgGICr2t6cB.jpg"
+ },
+ "old_vs_reel": {
+  "score": 33.6,
+  "colour": 39.6,
+  "light": 33.4,
+  "shape": 26.8,
+  "cell": [
+   2,
+   8
+  ],
+  "median_cell_score": 25.1,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0030_DgGICr2t6cB.jpg"
+ },
+ "vs_old_frame": {
+  "score": 15.6,
+  "colour": 16.2,
+  "light": 0.0,
+  "shape": 33.2,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/concept_frames/CON-0089.jpg"
+ },
+ "target_cell": [
+  7,
+  6
+ ],
+ "vs_target_cell": {
+  "score": 50.8,
+  "colour": 53.4,
+  "light": 25.0,
+  "shape": 77.7,
+  "cell": [
+   7,
+   6
+  ]
+ },
+ "checklist": [
+  {
+   "item": "Extreme macro close-up: Karna's eye region fills the frame",
+   "src": "description / camera",
+   "auto": "pass",
+   "why": "karna 0.912"
+  },
+  {
+   "item": "Iris glowing with molten gold light",
+   "src": "description / lighting",
+   "auto": "pass",
+   "why": "iris 0.024"
+  },
+  {
+   "item": "Rising golden embers of the transformation aura",
+   "src": "vfx",
+   "auto": "pass",
+   "why": "embers 0.064"
+  },
+  {
+   "item": "135 mm macro eye ECU, shallow focus",
+   "src": "camera",
+   "auto": "pass",
+   "why": "camera lens_min ok; camera dof ok"
+  },
+  {
+   "item": "Intense warm key + glowing iris emission",
+   "src": "lighting",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "Anime cel look (flat shading, ink edges), cream-gold / red-iris palette of the reel",
+   "src": "style",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 4,
+ "auto_total": 4,
+ "visual": ""
+}

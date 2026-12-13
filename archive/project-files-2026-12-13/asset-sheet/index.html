@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mahabharat asset sheet</title>
+<meta name="claude:search" content="A searchable visual register of every asset for an animated Mahabharata series: 3D models, materials, plants, skies, FX, sound effects, animation clips and 2D art. Filter by type, status, source and parva, open any card for where it is used, its licence and link, and copy an image prompt for planned assets. Looks like a treasury ledger of thumbnail tiles under a peacock-teal header.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rozha+One&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a working ledger, calm and exact, generous with pictures
+   IDEA: the palace treasury register (bhandara) where every object has a tile, a mark and a place
+   PICTURE: the stacked bar of the whole collection by type, then the wall of tiles itself
+   COLOUR and TYPE: peacock teal field, white ground, saffron accent; Rozha One titles, Source Sans 3 text
+   LAYOUT: teal header band with totals and bar, filter row, responsive tile grid, side drawer for detail */
+:root{color-scheme:light dark;--bg:light-dark(#fbfaf7,#0f1416);--ink:light-dark(#16201f,#e8eeec);--mute:light-dark(#5b6866,#9fb0ad);--teal:light-dark(#0d5b61,#0b3f44);--teal2:light-dark(#e3f0ef,#14292b);--saf:#f2a127;--card:light-dark(#fff,#162022);--line:light-dark(#dfe5e3,#25393b)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(24px,4vw,56px) max(5vw,16px)}
+header.band{background:var(--teal);color:#f3faf8}
+h1{font:400 clamp(32px,5vw,52px)/1.05 "Rozha One",serif;margin:0 0 8px;text-wrap:balance}
+.lede{max-width:70ch;color:#cfe5e2;margin:0 0 22px}
+.big{display:flex;flex-wrap:wrap;gap:28px;align-items:baseline;margin-bottom:18px}
+.big b{font:400 clamp(40px,7vw,72px)/1 "Rozha One",serif;color:var(--saf)}
+.big span{color:#cfe5e2}
+.bar{display:flex;height:34px;border-radius:6px;overflow:hidden;background:#0a3a3f}
+.bar i{display:block;height:100%;cursor:pointer;border-right:1px solid #0d5b61}
+.bar i:hover{filter:brightness(1.15)}
+.legend{display:flex;flex-wrap:wrap;gap:6px 16px;margin-top:10px;font-size:14px;color:#dcecea}
+.legend button{all:unset;cursor:pointer;display:flex;gap:6px;align-items:center;padding:4px 0}
+.legend button:focus-visible{outline:2px solid var(--saf)}
+.legend em{width:12px;height:12px;border-radius:3px;display:inline-block}
+.status{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin-top:20px}
+.status div{background:#0a4a50;border-radius:8px;padding:10px 12px}
+.status b{display:block;font-size:22px;color:#fff}.status small{color:#bcd9d5;font-size:13px}
+.filters{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding:12px max(5vw,16px);display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.filters input[type=search],.filters select{font:inherit;font-size:16px;min-height:44px;padding:8px 12px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink)}
+.filters input[type=search]{flex:1 1 240px}.filters input[type=checkbox]{width:20px;height:20px;min-height:0;accent-color:var(--teal)}
+.filters select{flex:0 1 190px}
+.filters label{font-size:14px;display:flex;gap:6px;align-items:center;min-height:44px}
+.count{font-size:14px;color:var(--mute);padding:10px max(5vw,16px) 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px;padding:12px max(5vw,16px) 24px}
+.card{all:unset;cursor:pointer;background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden;display:flex;flex-direction:column}
+.card:focus-visible{outline:3px solid var(--saf)}
+.card:hover{border-color:var(--teal)}
+.th{aspect-ratio:1;background-repeat:no-repeat;background-size:1000% 1000%;position:relative}
+.ph{display:grid;place-items:center;color:#fff}
+.ph svg{width:44%;height:44%;opacity:.9}
+.tag{position:absolute;left:6px;top:6px;font-size:12px;font-weight:700;padding:1px 7px;border-radius:10px;background:rgba(0,0,0,.62);color:#fff}
+.n{position:absolute;right:6px;bottom:6px;font-size:12px;font-weight:700;padding:1px 7px;border-radius:10px;background:var(--saf);color:#1a1205}
+.cap{padding:8px 10px 10px;font-size:13px;line-height:1.3}
+.cap b{display:block;font-size:14px;overflow:hidden;text-overflow:ellipsis;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
+.cap span{color:var(--mute)}
+.more{display:flex;justify-content:center;padding:0 0 48px}
+button.btn{font:inherit;font-weight:600;min-height:44px;padding:8px 18px;border-radius:8px;border:1px solid var(--teal);background:var(--teal);color:#fff;cursor:pointer}
+button.ghost{background:transparent;color:var(--ink)}
+dialog{border:0;padding:0;margin:0 0 0 auto;height:100%;max-height:100%;width:min(560px,100%);background:var(--card);color:var(--ink)}
+dialog::backdrop{background:rgba(5,15,16,.55)}
+.dw{padding:20px 22px 40px}
+.dw .th{border-radius:10px;max-width:320px}
+.dw h2{font:400 28px/1.1 "Rozha One",serif;margin:14px 0 6px}
+.dw dl{display:grid;grid-template-columns:8.5em 1fr;gap:6px 12px;font-size:15px}
+.dw dt{color:var(--mute)}.dw dd{margin:0;overflow-wrap:anywhere}
+.dw a{color:var(--teal)}:root[data-theme=dark] .dw a{color:#7fd3cf}
+pre{white-space:pre-wrap;background:var(--teal2);padding:12px;border-radius:8px;font-size:13px;line-height:1.45}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.note{font-size:13px;color:var(--mute);max-width:75ch}
+footer.band{border-top:1px solid var(--line);font-size:14px;color:var(--mute)}
+@media(max-width:600px){.filters{position:static}.dw dl{grid-template-columns:1fr}.grid{grid-template-columns:repeat(auto-fill,minmax(120px,1fr));gap:8px}}
+@media(prefers-reduced-motion:no-preference){.card{transition:transform .15s}.card:hover{transform:translateY(-2px)}}
+</style></head><body>
+<header class="band">
+ <h1>Mahabharat asset sheet</h1>
+ <p class="lede">Every asset we have, have picked, or still need for the series: 3D, materials, plants, skies, VFX, 2D FX, sound, animation and 2D art. Open any tile for what it is, where it is used, the source, licence and link. Planned tiles carry a ready Nano Banana 3 prompt.</p>
+ <div class="big"><div><b id="tot">…</b> <span>assets counted</span></div><div><b id="cards" style="font-size:clamp(28px,4vw,40px)">…</b> <span>tiles (packs and planned slots grouped)</span></div><div><b id="imgs" style="font-size:clamp(28px,4vw,40px)">…</b> <span>tiles with a real image</span></div></div>
+ <div class="bar" id="bar" aria-label="Assets by type"></div>
+ <div class="legend" id="legend"></div>
+ <div class="status" id="status"></div>
+</header>
+<div class="filters" role="search">
+ <input id="q" type="search" placeholder="Search name, use, shot (A06), parva, author…" aria-label="Search">
+ <select id="fk" aria-label="Type"></select><select id="fs" aria-label="Status"></select><select id="fsrc" aria-label="Source"></select><select id="fp" aria-label="Parva"></select>
+ <label><input type="checkbox" id="fimg"> Only with image</label>
+ <button class="btn ghost" id="reset" type="button">Clear</button>
+</div>
+<div class="count" id="count" aria-live="polite">Loading the register…</div>
+<div class="grid" id="grid"></div>
+<div class="more"><button class="btn" id="more" type="button" hidden>Show more</button></div>
+<footer class="band">
+ <p><b>How to read the counts.</b> One tile is one asset (Unreal items are meshes, FX, animations, maps and pictured materials; textures are not counted), except the Quaternius pack (the tile shows how many files are inside) and planned rows (the tile shows how many slots are still open). Megascans tiles marked "install batch pending" are picked from the free library and copy into our private bucket batch by batch. Megascans and Fab files stay private: no redistribution of the raw files.</p>
+ <p><b>Images.</b> Our own work shows the real render, frame or the preview saved inside the .blend. Library assets show their own preview (Poly Haven, ambientCG, Sketchfab, Smithsonian, Unreal packs), Freesound shows the waveform, and Megascans already in the bucket show a colour swatch of the scan until the import loop saves a real picture. Assets without any picture show a type icon. Planned assets have no image yet: copy the prompt from the tile into Gemini (Nano Banana 3) and add the result to the concept folder.</p>
+ <p>Built 10 Dec 2026 from the repo, the project files and the pick lists in <code>studio/refs/asset-catalogue/</code>. The same data is in <code>asset_sheet.csv</code>.</p>
+</footer>
+<dialog id="dlg"><div class="dw" id="dw"></div></dialog>
+<script>
+{
+const COL={"3D model":"#35a99f","Material":"#7a5c3a","Plant":"#3f7d3a","Sky (HDRI)":"#4b78a8","Decal":"#8a6d5c","VFX":"#d2552a","FX 2D":"#f2a127","SFX":"#7c4da0","Animation":"#b0407a","Character rig":"#1f6f9c","Character art":"#c27c2c","Concept art":"#a8573a","Key frame":"#9b6a1d","World render":"#46707a","World set":"#2e5d4b","Storyboard / layout":"#6b6b52","Video / animation":"#5a4a7a","Check render":"#7d8784"};
+const ICON={"SFX":'<path d="M3 12h2M7 7v10M11 4v16M15 8v8M19 10v4M21 12h0"/>',"Animation":'<circle cx="12" cy="4" r="2"/><path d="M12 6v7l-4 7M12 13l4 7M6 9l6-1 6 2"/>',"Material":'<rect x="4" y="4" width="16" height="16" rx="2"/><path d="M4 12h16M12 4v16"/>',"Plant":'<path d="M12 21V9M12 13c-5 0-7-4-7-8 5 0 7 4 7 8zM12 11c0-4 2-7 7-7 0 4-2 7-7 7z"/>',"Sky (HDRI)":'<circle cx="12" cy="12" r="4"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M5 19l2-2M17 7l2-2"/>',"VFX":'<path d="M12 2c2 5 6 6 6 12a6 6 0 0 1-12 0c0-3 2-5 3-7 1 3 3 3 3 0z"/>',"Decal":'<path d="M4 20 20 4M8 20l12-12M4 14 14 4"/>',"Character rig":'<circle cx="12" cy="5" r="3"/><path d="M12 8v7M8 22l4-7 4 7M5 11h14"/>'};
+const DEF='<path d="M12 2 3 7v10l9 5 9-5V7z"/><path d="M3 7l9 5 9-5M12 12v10"/>';
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const SRC={MS:"Quixel Megascans (Fab)",MP:"Megaplants (Fab)",FAB:"Fab free / Epic",PH:"Poly Haven",ACG:"ambientCG",SK:"Sketchfab",SI:"Smithsonian 3D",QK:"Quaternius",MX:"Adobe Mixamo",FS:"Freesound",JG:"JangaFX VDB",OWN:"Built by us",UE:"Unreal Fab packs"};
+const PARVAS=["Adi","Sabha","Vana","Virata","Udyoga","Bhishma","Drona","Karna","Shalya","Sauptika","Stri","Shanti","Anushasana","Ashvamedhika","Ashramavasika","Mausala","Mahaprasthanika","Svargarohana"];
+const STYLE="Classical academic oil painting in the style of an Indian epic film concept artist, richly detailed realist canvas, visible oil brushwork, warm gold sunlight from a low sun, luminous cream, peach and soft-blue sky, deeply carved gold with black enamel inlay, saturated silk, warm brown soft-edged shadows. Period: ancient India of the epic (Iron Age kingdoms imagined grandly), no later Mughal or colonial details. Original design. No text, no logos, no watermarks. No cartoon, no cel shading, no plastic 3D look, no real actor likeness.";
+let D=[],F=[],shown=0;const PAGE=120;
+const $=id=>document.getElementById(id);
+function th(r,cls=""){
+  if(r.t){const[a,c]=r.t.split(":").map(Number);const x=(c%10)*100/9,y=Math.floor(c/10)*100/9;
+    return `<div class="th ${cls}" style="background-image:url('atlas/a${String(a).padStart(3,"0")}.jpg');background-position:${x}% ${y}%">`}
+  return `<div class="th ph ${cls}" style="background:${COL[r.k]||"#556"}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ICON[r.k]||DEF}</svg>`}
+function card(r,i){return `<button class="card" data-i="${i}" type="button">${th(r)}<span class="tag">${esc(r.k)}</span>${r.n_>1?`<span class="n">×${r.n_.toLocaleString()}</span>`:""}</div><div class="cap"><b>${esc(r.n)}</b><span>${esc(r.st)} · ${esc(SRC[r.s]||r.s)}</span></div></button>`}
+function prompts(r){
+  const subj=r.n.replace(/\s*\(.*?\)\s*/g," ").trim();
+  if(r.g==="Main cast (planned)"){const who=r.n.split(":")[0];
+    return [["Character model sheet (concept)",`${STYLE}\n\nCharacter model sheet of ${who} from the Mahabharata, as described in the Ganguli translation. Full body, front view, side view, back view and a three-quarter view, standing in a relaxed A-pose on a plain warm-grey studio background, even soft light, same face, costume, jewellery and weapons in every view. Add a row of 4 head close-ups: neutral, speaking, anger, grief. Keep proportions heroic but anatomically real. Use the attached reference images for the series look and for ${who}'s established design if one exists.`],
+      ["TRELLIS.2 input (one clean view)",`${who} from the Mahabharata, single full-body figure, three-quarter front view, A-pose, arms 30 degrees from the body, feet slightly apart, whole silhouette inside the frame with margin, plain flat light-grey background, soft even light with no cast shadow, no motion blur, sharp detail on costume and ornaments, realistic proportions. Same design as the attached model sheet. No text.`]]}
+  const world=/city|palace|hall|court|kit|camp|forest|lake|shore|ground|arena|heaven|meru|river|hermitage|plain|sabha/i.test(r.n);
+  const out=[["Concept painting",`${STYLE}\n\n${world?"Wide establishing concept painting of":"Concept painting of"} ${subj}, for the Mahabharata (${r.u||"series"}). ${world?"Show the full layout from a high three-quarter angle with human figures for scale, then the key landmark in the foreground. Readable architecture or terrain that can be built as a modular kit.":"Show the object clearly as the hero of the frame, with one human figure or hand for scale."} 16:9, 2K.`]];
+  out.push([world?"Kit sheet for 3D (modular pieces)":"TRELLIS.2 input (one clean view)",world?`Asset kit sheet for ${subj} from the Mahabharata, in the same look as the attached concept painting. Lay out 9 to 16 separate modular pieces on a plain light-grey background in a neat grid, each piece whole and unobstructed, three-quarter view, even soft light, no cast shadows: walls, pillars, doors, roofs, steps, railings, props, ground tiles${/forest|tree|lake|shore|river|plain|ground|meru/i.test(subj)?' (for nature sets: hero trees, rock clusters, ground patches, water edges, shrubs instead of walls)':''}. Small label under each piece. 4K.`:`${subj} from the Mahabharata, single object, three-quarter view from slightly above, whole object inside the frame with margin, plain flat light-grey background, soft even light, no cast shadow, sharp material detail (carved wood, bronze, gold, cloth as fits). Same design as the attached concept. No text.`]);
+  return out}
+function open(i){const r=F[i];let h=`${th(r)}</div><h2>${esc(r.n)}</h2><dl>
+  <dt>Type</dt><dd>${esc(r.k)}</dd><dt>Group</dt><dd>${esc(r.g)}</dd><dt>Status</dt><dd>${esc(r.st)}</dd>
+  <dt>Where used</dt><dd>${esc(r.u||"—")}</dd><dt>Source</dt><dd>${esc(SRC[r.s]||r.s)}</dd><dt>Licence</dt><dd>${esc(r.l||"—")}</dd>
+  ${r.n_>1?`<dt>Count</dt><dd>${r.n_.toLocaleString()}</dd>`:""}<dt>Notes</dt><dd>${esc(r.q||"—")}</dd>
+  <dt>Link or path</dt><dd>${/^https?:/.test(r.h)?`<a href="${esc(r.h)}" target="_blank" rel="noopener">${esc(r.h)}</a>`:esc(r.h||"—")}</dd></dl>`;
+  if(r.st==="Planned"){prompts(r).forEach((p,j)=>{h+=`<h3>${esc(p[0])}</h3><pre id="p${j}">${esc(p[1])}</pre><div class="row"><button class="btn" type="button" data-copy="p${j}">Copy prompt</button></div>`});
+    h+=`<p class="note">Paste into Gemini (Nano Banana 3) with 2 to 4 of our approved paintings attached as style references. Free inside your Gemini Pro plan; about $0.05 per 2K image through the API.</p>`}
+  h+=`<p class="row" style="margin-top:22px"><button class="btn ghost" type="button" id="close">Close</button></p>`;
+  $("dw").innerHTML=h;$("dlg").showModal();}
+function render(reset){if(reset){shown=0;$("grid").innerHTML=""}
+  const part=F.slice(shown,shown+PAGE);$("grid").insertAdjacentHTML("beforeend",part.map((r,j)=>card(r,shown+j)).join(""));shown+=part.length;
+  $("more").hidden=shown>=F.length;const n=F.reduce((a,r)=>a+r.n_,0);
+  $("count").textContent=`${F.length.toLocaleString()} tiles, ${n.toLocaleString()} assets match. Showing ${shown.toLocaleString()}.`}
+function apply(){const q=$("q").value.trim().toLowerCase(),k=$("fk").value,s=$("fs").value,src=$("fsrc").value,p=$("fp").value,img=$("fimg").checked;
+  F=D.filter(r=>(!k||r.k===k)&&(!s||r.st===s)&&(!src||r.s===src)&&(!img||r.t)&&(!p||(r.u+" "+r.p).includes(p)||r.u.includes("All 18"))&&(!q||(r.n+" "+r.u+" "+r.g+" "+r.q+" "+r.h).toLowerCase().includes(q)));
+  render(true)}
+function opts(el,label,vals){el.innerHTML=`<option value="">${label}</option>`+vals.map(([v,t])=>`<option value="${esc(v)}">${esc(t)}</option>`).join("")}
+function head(){const by={},st={};D.forEach(r=>{by[r.k]=(by[r.k]||0)+r.n_;st[r.st]=(st[r.st]||0)+r.n_});const tot=Object.values(by).reduce((a,b)=>a+b,0);
+  $("tot").textContent=tot.toLocaleString();$("cards").textContent=D.length.toLocaleString();$("imgs").textContent=D.filter(r=>r.t).length.toLocaleString();
+  const ks=Object.entries(by).sort((a,b)=>b[1]-a[1]);
+  $("bar").innerHTML=ks.map(([k,v])=>`<i title="${esc(k)}: ${v.toLocaleString()}" data-k="${esc(k)}" style="width:${v/tot*100}%;background:${COL[k]||"#889"}"></i>`).join("");
+  $("legend").innerHTML=ks.map(([k,v])=>`<button type="button" data-k="${esc(k)}"><em style="background:${COL[k]||"#889"}"></em>${esc(k)} ${v.toLocaleString()}</button>`).join("");
+  $("status").innerHTML=Object.entries(st).sort((a,b)=>b[1]-a[1]).map(([k,v])=>`<div><b>${v.toLocaleString()}</b><small>${esc(k)}</small></div>`).join("");
+  opts($("fk"),"All types",ks.map(([k,v])=>[k,`${k} (${v.toLocaleString()})`]));
+  opts($("fs"),"All statuses",Object.keys(st).map(k=>[k,k]));
+  opts($("fsrc"),"All sources",[...new Set(D.map(r=>r.s))].map(s=>[s,SRC[s]||s]));
+  opts($("fp"),"All parvas",PARVAS.map((n,i)=>[`P${String(i+1).padStart(2,"0")}`,`P${i+1} ${n}`]));}
+document.addEventListener("click",e=>{const c=e.target.closest(".card");if(c)return open(+c.dataset.i);
+  const k=e.target.closest("[data-k]");if(k){$("fk").value=k.dataset.k;apply();$("count").scrollIntoView({behavior:"smooth"});return}
+  const cp=e.target.closest("[data-copy]");if(cp){navigator.clipboard.writeText($(cp.dataset.copy).textContent).then(()=>cp.textContent="Copied",()=>cp.textContent="Select and copy");return}
+  if(e.target.id==="close"||e.target.id==="dlg")$("dlg").close()});
+["fk","fs","fsrc","fp","fimg"].forEach(id=>$(id).addEventListener("change",apply));
+let tm;$("q").addEventListener("input",()=>{clearTimeout(tm);tm=setTimeout(apply,200)});
+$("reset").addEventListener("click",()=>{["q","fk","fs","fsrc","fp"].forEach(id=>$(id).value="");$("fimg").checked=false;apply()});
+$("more").addEventListener("click",()=>render(false));
+fetch("data.json").then(r=>r.json()).then(j=>{D=j.rows;head();apply()}).catch(()=>{$("count").textContent="The data file did not load. Reload the page."});
+}
+</script></body></html>

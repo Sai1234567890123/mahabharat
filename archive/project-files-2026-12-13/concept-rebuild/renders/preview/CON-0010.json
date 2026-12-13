@@ -1,0 +1,160 @@
+{
+ "concept_id": "CON-0010",
+ "title": "Moonlit Palace Hall Ambush",
+ "build_s": 0.8,
+ "coverage": {
+  "hall": {
+   "frac": 0.7425,
+   "cx": 0.496,
+   "cy": 0.403,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.0,
+   "y1": 0.838
+  },
+  "smear": {
+   "frac": 0.0216,
+   "cx": 0.532,
+   "cy": 0.147,
+   "x0": 0.313,
+   "x1": 0.687,
+   "y0": 0.034,
+   "y1": 0.408
+  },
+  "intruder": {
+   "frac": 0.0059,
+   "cx": 0.564,
+   "cy": 0.319,
+   "x0": 0.476,
+   "x1": 0.621,
+   "y0": 0.201,
+   "y1": 0.408
+  },
+  "sentries": {
+   "frac": 0.0681,
+   "cx": 0.529,
+   "cy": 0.718,
+   "x0": 0.088,
+   "x1": 0.912,
+   "y0": 0.268,
+   "y1": 1.0
+  },
+  "diyas": {
+   "frac": 0.0041,
+   "cx": 0.499,
+   "cy": 0.385,
+   "x0": 0.207,
+   "x1": 0.793,
+   "y0": 0.346,
+   "y1": 0.425
+  },
+  "_camera": {
+   "lens": 24.0,
+   "z": 1.0,
+   "pitch": 11.7,
+   "dof": false
+  }
+ },
+ "check_s": 32.6,
+ "render_s": 39.5,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 32.3,
+  "colour": 48.3,
+  "light": 33.6,
+  "shape": 12.3,
+  "cell": [
+   0,
+   0
+  ],
+  "median_cell_score": 24.1,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0004_DgIYGMptlPV.jpg"
+ },
+ "old_vs_reel": {
+  "score": 48.6,
+  "colour": 46.4,
+  "light": 50.6,
+  "shape": 48.7,
+  "cell": [
+   0,
+   9
+  ],
+  "median_cell_score": 28.1,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0004_DgIYGMptlPV.jpg"
+ },
+ "vs_old_frame": {
+  "score": 27.6,
+  "colour": 54.8,
+  "light": 24.0,
+  "shape": 0.0,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/concept_frames/CON-0010.jpg"
+ },
+ "target_cell": [
+  1,
+  2
+ ],
+ "vs_target_cell": {
+  "score": 28.7,
+  "colour": 62.8,
+  "light": 19.3,
+  "shape": 0.0,
+  "cell": [
+   1,
+   2
+  ]
+ },
+ "checklist": [
+  {
+   "item": "Stone arch hall with tall moonlit arched windows",
+   "src": "description / assets",
+   "auto": "pass",
+   "why": "hall 0.743"
+  },
+  {
+   "item": "Four armed sentries drawing swords",
+   "src": "description / assets",
+   "auto": "pass",
+   "why": "sentries 0.068"
+  },
+  {
+   "item": "Agile intruder dropping from the high arches",
+   "src": "description / animation",
+   "auto": "fail",
+   "why": "intruder covers 0.006 < 0.01"
+  },
+  {
+   "item": "Warm wall diyas making orange lamp pools",
+   "src": "description / lighting",
+   "auto": "pass",
+   "why": "diyas 0.004"
+  },
+  {
+   "item": "Smear blade arc + billowing ribbon",
+   "src": "animation / vfx",
+   "auto": "pass",
+   "why": "smear 0.022"
+  },
+  {
+   "item": "Low wide 24 mm symmetrical hall",
+   "src": "camera",
+   "auto": "pass",
+   "why": "camera lens_max ok; camera z_max ok"
+  },
+  {
+   "item": "Cool indigo moonbeams vs warm orange lamp pools",
+   "src": "lighting",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "Anime cel-shading with heavy bloom, tense nocturnal ambush",
+   "src": "style / vfx",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 5,
+ "auto_total": 6,
+ "visual": ""
+}

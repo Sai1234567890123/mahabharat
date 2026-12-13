@@ -1,0 +1,175 @@
+{
+ "concept_id": "CON-0075",
+ "title": "Sunburst Banner-Forest Army Silhouette",
+ "build_s": 1.9,
+ "coverage": {
+  "banners": {
+   "frac": 0.071,
+   "cx": 0.492,
+   "cy": 0.311,
+   "x0": 0.103,
+   "x1": 0.897,
+   "y0": 0.067,
+   "y1": 0.732
+  },
+  "towers": {
+   "frac": 0.0331,
+   "cx": 0.491,
+   "cy": 0.478,
+   "x0": 0.257,
+   "x1": 0.749,
+   "y0": 0.251,
+   "y1": 0.631
+  },
+  "spears": {
+   "frac": 0.043,
+   "cx": 0.493,
+   "cy": 0.545,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.274,
+   "y1": 0.732
+  },
+  "sun": {
+   "frac": 0.004,
+   "cx": 0.514,
+   "cy": 0.527,
+   "x0": 0.483,
+   "x1": 0.542,
+   "y0": 0.48,
+   "y1": 0.587
+  },
+  "army": {
+   "frac": 0.0882,
+   "cx": 0.508,
+   "cy": 0.634,
+   "x0": 0.0,
+   "x1": 0.981,
+   "y0": 0.542,
+   "y1": 0.721
+  },
+  "ground": {
+   "frac": 0.3137,
+   "cx": 0.499,
+   "cy": 0.844,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.631,
+   "y1": 1.0
+  },
+  "_camera": {
+   "lens": 24.0,
+   "z": 1.2,
+   "pitch": 5.8,
+   "dof": false
+  }
+ },
+ "check_s": 0.3,
+ "render_s": 1.5,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 53.2,
+  "colour": 52.5,
+  "light": 79.3,
+  "shape": 23.4,
+  "cell": [
+   7,
+   6
+  ],
+  "median_cell_score": 25.0,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0025_DcqF1HuoVVK.jpg"
+ },
+ "old_vs_reel": {
+  "score": 46.5,
+  "colour": 64.1,
+  "light": 23.9,
+  "shape": 52.2,
+  "cell": [
+   4,
+   9
+  ],
+  "median_cell_score": 16.1,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0025_DcqF1HuoVVK.jpg"
+ },
+ "vs_old_frame": {
+  "score": 19.2,
+  "colour": 30.7,
+  "light": 12.3,
+  "shape": 13.7,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/concept_frames/CON-0075.jpg"
+ },
+ "target_cell": [
+  7,
+  6
+ ],
+ "vs_target_cell": {
+  "score": 53.2,
+  "colour": 52.5,
+  "light": 79.3,
+  "shape": 23.4,
+  "cell": [
+   7,
+   6
+  ]
+ },
+ "checklist": [
+  {
+   "item": "Dark foreground rows of lifted spears",
+   "src": "description",
+   "auto": "pass",
+   "why": "spears 0.043"
+  },
+  {
+   "item": "Saffron standards / banner forest over the army",
+   "src": "description / assets",
+   "auto": "pass",
+   "why": "banners 0.071"
+  },
+  {
+   "item": "Army silhouette (soldiers with raised hands)",
+   "src": "description / animation",
+   "auto": "pass",
+   "why": "army 0.088"
+  },
+  {
+   "item": "Rising sun on the horizon",
+   "src": "description / lighting",
+   "auto": "pass",
+   "why": "sun 0.004"
+  },
+  {
+   "item": "Distant step-towers behind the army",
+   "src": "description",
+   "auto": "pass",
+   "why": "towers 0.033"
+  },
+  {
+   "item": "Low wide 24 mm horizon camera",
+   "src": "camera",
+   "auto": "pass",
+   "why": "camera lens_max ok; camera z_max ok"
+  },
+  {
+   "item": "Heavy atmospheric haze + sun bloom, orange vs icy blue split",
+   "src": "lighting / palette",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 6,
+ "auto_total": 6,
+ "sanity": {
+  "ok": true,
+  "flags": [],
+  "lum_mean": 0.357,
+  "lum_std": 0.305,
+  "edges": 0.104,
+  "subject_cover": 0.239,
+  "tagged_cover": 0.553
+ },
+ "gate": "pass",
+ "visual": {
+  "6": "partial: orange haze and sun bloom read; icy-blue only in the zenith"
+ }
+}

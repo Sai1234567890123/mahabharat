@@ -1,0 +1,154 @@
+{
+ "concept_id": "CON-0255",
+ "title": "Indrastra Impact: Lightning Rings around Arjuna on a Black Stage",
+ "build_s": 0.6,
+ "coverage": {
+  "ground": {
+   "frac": 0.8387,
+   "cx": 0.5,
+   "cy": 0.468,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.0,
+   "y1": 1.0
+  },
+  "arcs": {
+   "frac": 0.0135,
+   "cx": 0.498,
+   "cy": 0.563,
+   "x0": 0.107,
+   "x1": 0.774,
+   "y0": 0.0,
+   "y1": 0.905
+  },
+  "rings": {
+   "frac": 0.1418,
+   "cx": 0.5,
+   "cy": 0.682,
+   "x0": 0.169,
+   "x1": 0.831,
+   "y0": 0.369,
+   "y1": 0.966
+  },
+  "arjuna": {
+   "frac": 0.006,
+   "cx": 0.5,
+   "cy": 0.513,
+   "x0": 0.47,
+   "x1": 0.52,
+   "y0": 0.408,
+   "y1": 0.62
+  },
+  "smoke": {
+   "frac": 0.2901,
+   "cx": 0.548,
+   "cy": 0.574,
+   "x0": 0.182,
+   "x1": 0.918,
+   "y0": 0.223,
+   "y1": 1.0
+  },
+  "_camera": {
+   "lens": 40.0,
+   "z": 8.0,
+   "pitch": -26.5,
+   "dof": false
+  }
+ },
+ "check_s": 26.1,
+ "render_s": 83.2,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 38.2,
+  "colour": 77.0,
+  "light": 32.1,
+  "shape": 0.0,
+  "cell": [
+   0,
+   5
+  ],
+  "median_cell_score": 30.8,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0322_DegUTTrNRXy.jpg"
+ },
+ "old_vs_reel": {
+  "score": 41.5,
+  "colour": 30.2,
+  "light": 46.7,
+  "shape": 48.8,
+  "cell": [
+   0,
+   5
+  ],
+  "median_cell_score": 24.8,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0322_DegUTTrNRXy.jpg"
+ },
+ "vs_old_frame": {
+  "score": 30.6,
+  "colour": 31.6,
+  "light": 41.6,
+  "shape": 16.7,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/concept_frames/CON-0255.jpg"
+ },
+ "target_cell": [
+  6,
+  4
+ ],
+ "vs_target_cell": {
+  "score": 31.6,
+  "colour": 66.4,
+  "light": 23.8,
+  "shape": 0.0,
+  "cell": [
+   6,
+   4
+  ]
+ },
+ "checklist": [
+  {
+   "item": "Lightning-wreathed warrior at the centre of the impact",
+   "src": "description",
+   "auto": "pass",
+   "why": "arjuna 0.006"
+  },
+  {
+   "item": "Branching white-violet lightning arcs tearing across the floor",
+   "src": "description / vfx",
+   "auto": "pass",
+   "why": "arcs 0.013"
+  },
+  {
+   "item": "Expanding radial ground shockwave rings",
+   "src": "camera / vfx",
+   "auto": "pass",
+   "why": "rings 0.142"
+  },
+  {
+   "item": "Swirling dust / plasma smoke around the strike",
+   "src": "lighting / vfx",
+   "auto": "pass",
+   "why": "smoke 0.290"
+  },
+  {
+   "item": "Elevated three-quarter isometric arena camera",
+   "src": "camera",
+   "auto": "pass",
+   "why": "camera z_min ok; camera pitch_max ok"
+  },
+  {
+   "item": "Pitch-dark floor lit almost only by the bolts",
+   "src": "lighting",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "Charcoal black, electric violet-indigo, cyan-white arcs, ash-grey smoke",
+   "src": "palette",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 5,
+ "auto_total": 5,
+ "visual": ""
+}

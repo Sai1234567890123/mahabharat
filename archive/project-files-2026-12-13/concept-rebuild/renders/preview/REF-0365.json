@@ -1,0 +1,114 @@
+{
+ "concept_id": "REF-0365",
+ "title": "Karna draws his bow on a sea cliff before the giant sun",
+ "build_s": 0.7,
+ "coverage": {
+  "sun": {
+   "frac": 0.0375,
+   "cx": 0.94,
+   "cy": 0.156,
+   "x0": 0.862,
+   "x1": 1.0,
+   "y0": 0.0,
+   "y1": 0.313
+  },
+  "karna": {
+   "frac": 0.025,
+   "cx": 0.457,
+   "cy": 0.52,
+   "x0": 0.373,
+   "x1": 0.511,
+   "y0": 0.285,
+   "y1": 0.687
+  },
+  "cliff": {
+   "frac": 0.2179,
+   "cx": 0.338,
+   "cy": 0.843,
+   "x0": 0.0,
+   "x1": 0.69,
+   "y0": 0.67,
+   "y1": 1.0
+  },
+  "sea": {
+   "frac": 0.0
+  },
+  "_camera": {
+   "lens": 28.0,
+   "z": -0.7,
+   "pitch": 20.9,
+   "dof": false
+  }
+ },
+ "check_s": 32.8,
+ "render_s": 34.2,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 21.8,
+  "colour": 28.1,
+  "light": 13.0,
+  "shape": 24.8,
+  "cell": [
+   5,
+   0
+  ],
+  "median_cell_score": 13.7,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0365_C_23z-lyV-P.jpg"
+ },
+ "target_cell": [
+  7,
+  2
+ ],
+ "vs_target_cell": {
+  "score": 13.6,
+  "colour": 23.0,
+  "light": 4.7,
+  "shape": 12.9,
+  "cell": [
+   7,
+   2
+  ]
+ },
+ "checklist": [
+  {
+   "item": "Karna at full draw on the cliff edge",
+   "src": "end_beats",
+   "auto": "fail",
+   "why": "karna covers 0.025 < 0.03"
+  },
+  {
+   "item": "Giant blazing sun in the sky",
+   "src": "end_beats / vfx_elements",
+   "auto": "pass",
+   "why": "sun 0.037"
+  },
+  {
+   "item": "Rocky cliff with a sheer edge",
+   "src": "end_beats / camera_angle",
+   "auto": "pass",
+   "why": "cliff 0.218"
+  },
+  {
+   "item": "Hazy sea far below",
+   "src": "camera_angle",
+   "auto": "fail",
+   "why": "sea covers 0.000 < 0.02"
+  },
+  {
+   "item": "Low-angle cliff view against the sun",
+   "src": "camera_angle",
+   "auto": "pass",
+   "why": "camera pitch_min ok"
+  },
+  {
+   "item": "Golden-hour sunset flare: molten gold, fiery orange-yellow sky, warm rim on the hero",
+   "src": "lighting / palette",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 3,
+ "auto_total": 5,
+ "visual": ""
+}

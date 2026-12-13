@@ -1,0 +1,14 @@
+Traceback (most recent call last):
+  File "/home/user/mahabharat/studio/tools/blender/concept_rebuild/build.py", line 138, in main
+    run(cid, a.samples, a.scale, out)
+    ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/mahabharat/studio/tools/blender/concept_rebuild/build.py", line 73, in run
+    mod.build(kit)
+    ~~~~~~~~~^^^^^
+  File "/home/user/mahabharat/studio/tools/blender/concept_rebuild/specs/CON-0322.py", line 70, in build
+    k.tag(k.dust_kick((0, 6, 0.2), (5, 4, 0.6), n=30, color=(0.75, 0.62, 0.45), seed=2), "dust")
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/mahabharat/studio/tools/blender/concept_rebuild/kit.py", line 49, in tag
+    objs = [obj] + list(obj.children_recursive)
+                        ^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'list' object has no attribute 'children_recursive'

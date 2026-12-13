@@ -1,0 +1,178 @@
+{
+ "concept_id": "CON-0040",
+ "title": "Shami Tree Weapon Awakening",
+ "build_s": 0.9,
+ "coverage": {
+  "shami_tree": {
+   "frac": 0.1803,
+   "cx": 0.502,
+   "cy": 0.191,
+   "x0": 0.144,
+   "x1": 0.781,
+   "y0": 0.0,
+   "y1": 0.849
+  },
+  "rings": {
+   "frac": 0.0316,
+   "cx": 0.487,
+   "cy": 0.308,
+   "x0": 0.414,
+   "x1": 0.561,
+   "y0": 0.173,
+   "y1": 0.441
+  },
+  "weapons": {
+   "frac": 0.0037,
+   "cx": 0.489,
+   "cy": 0.309,
+   "x0": 0.42,
+   "x1": 0.583,
+   "y0": 0.257,
+   "y1": 0.408
+  },
+  "arjuna": {
+   "frac": 0.0305,
+   "cx": 0.514,
+   "cy": 0.807,
+   "x0": 0.461,
+   "x1": 0.564,
+   "y0": 0.575,
+   "y1": 1.0
+  },
+  "ground_rings": {
+   "frac": 0.0263,
+   "cx": 0.498,
+   "cy": 0.824,
+   "x0": 0.176,
+   "x1": 0.824,
+   "y0": 0.793,
+   "y1": 0.86
+  },
+  "ground": {
+   "frac": 0.0932,
+   "cx": 0.499,
+   "cy": 0.952,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.905,
+   "y1": 1.0
+  },
+  "mist": {
+   "frac": 0.3639,
+   "cx": 0.421,
+   "cy": 0.79,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.542,
+   "y1": 1.0
+  },
+  "_camera": {
+   "lens": 26.0,
+   "z": 0.7,
+   "pitch": 17.2,
+   "dof": true
+  }
+ },
+ "check_s": 26.2,
+ "render_s": 25.3,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 44.2,
+  "colour": 36.9,
+  "light": 72.2,
+  "shape": 20.2,
+  "cell": [
+   3,
+   7
+  ],
+  "median_cell_score": 32.6,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0014_DfhVg4GBH4I.jpg"
+ },
+ "old_vs_reel": {
+  "score": 32.0,
+  "colour": 11.0,
+  "light": 47.1,
+  "shape": 38.8,
+  "cell": [
+   7,
+   7
+  ],
+  "median_cell_score": 14.8,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0014_DfhVg4GBH4I.jpg"
+ },
+ "vs_old_frame": {
+  "score": 7.6,
+  "colour": 21.6,
+  "light": 0.0,
+  "shape": 0.0,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/concept_frames/CON-0040.jpg"
+ },
+ "target_cell": null,
+ "checklist": [
+  {
+   "item": "Gnarled ancient Shami tree centred on its mound",
+   "src": "description / assets (gnarled tree mesh)",
+   "auto": "pass",
+   "why": "shami_tree 0.180"
+  },
+  {
+   "item": "Arjuna approaching the tree",
+   "src": "description",
+   "auto": "pass",
+   "why": "arjuna 0.030"
+  },
+  {
+   "item": "Hidden weapons bundle in the branches above",
+   "src": "description",
+   "auto": "pass",
+   "why": "weapons 0.004"
+  },
+  {
+   "item": "Concentric pale-gold and saffron energy rings around the weapons and trunk",
+   "src": "description / animation / assets (emissive torus)",
+   "auto": "pass",
+   "why": "rings 0.032"
+  },
+  {
+   "item": "Ground-ripple light rings and glowing low mist",
+   "src": "style vfx_elements / atmosphere",
+   "auto": "pass",
+   "why": "ground_rings 0.026; mist 0.364"
+  },
+  {
+   "item": "Slow low push-in camera looking up",
+   "src": "camera_plan / style camera_angle",
+   "auto": "pass",
+   "why": "camera z_max ok; camera pitch_min ok; camera lens_max ok"
+  },
+  {
+   "item": "Near-black twilight lit solely by the rising emissive rings through fog",
+   "src": "lighting_plan / style lighting",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "Midnight indigo with pale gold and saffron glow, natural bark brown",
+   "src": "description / palette",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 6,
+ "auto_total": 6,
+ "sanity": {
+  "ok": true,
+  "flags": [],
+  "lum_mean": 0.147,
+  "lum_std": 0.213,
+  "edges": 0.096,
+  "subject_cover": 0.246,
+  "tagged_cover": 0.73
+ },
+ "gate": "pass",
+ "visual": {
+  "6": "pass: near-black indigo night; the trunk, canopy underside, mound and Arjuna's back are lit only by the gold and saffron rings and their glow; fog is faked with glow cards so there is no real volumetric scatter",
+  "7": "partial: midnight indigo sky with pale-gold and saffron rings reads right, but the lit canopy goes olive-yellow, the gnarled limbs read as straight spikes and the weapon bundle is small and hard to read inside the rings"
+ }
+}

@@ -1,0 +1,165 @@
+{
+ "concept_id": "REF-0285",
+ "title": "Karna, Son of the Sun, Bowed before Surya's Disc",
+ "build_s": 0.6,
+ "coverage": {
+  "backdrop_matte": {
+   "frac": 0.6188,
+   "cx": 0.5,
+   "cy": 0.5,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.0,
+   "y1": 1.0
+  },
+  "embers": {
+   "frac": 0.0018,
+   "cx": 0.448,
+   "cy": 0.485,
+   "x0": 0.011,
+   "x1": 0.989,
+   "y0": 0.317,
+   "y1": 0.608
+  },
+  "sun": {
+   "frac": 0.0316,
+   "cx": 0.484,
+   "cy": 0.412,
+   "x0": 0.285,
+   "x1": 0.693,
+   "y0": 0.345,
+   "y1": 0.586
+  },
+  "karna": {
+   "frac": 0.0147,
+   "cx": 0.558,
+   "cy": 0.54,
+   "x0": 0.508,
+   "x1": 0.615,
+   "y0": 0.442,
+   "y1": 0.636
+  },
+  "army": {
+   "frac": 0.0162,
+   "cx": 0.49,
+   "cy": 0.507,
+   "x0": 0.034,
+   "x1": 0.978,
+   "y0": 0.451,
+   "y1": 0.536
+  },
+  "ground": {
+   "frac": 0.166,
+   "cx": 0.498,
+   "cy": 0.605,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.505,
+   "y1": 0.69
+  },
+  "haze": {
+   "frac": 0.1178,
+   "cx": 0.434,
+   "cy": 0.501,
+   "x0": 0.0,
+   "x1": 0.961,
+   "y0": 0.417,
+   "y1": 0.586
+  },
+  "_camera": {
+   "lens": 22.0,
+   "z": 1.3,
+   "pitch": 0.0,
+   "dof": false
+  }
+ },
+ "check_s": 25.4,
+ "render_s": 24.9,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 72.4,
+  "colour": 80.7,
+  "light": 92.6,
+  "shape": 39.1,
+  "cell": [
+   1,
+   8
+  ],
+  "median_cell_score": 64.2,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0285_DKj1S1cvPD4.jpg"
+ },
+ "target_cell": [
+  0,
+  8
+ ],
+ "vs_target_cell": {
+  "score": 65.2,
+  "colour": 78.4,
+  "light": 88.6,
+  "shape": 22.6,
+  "cell": [
+   0,
+   8
+  ]
+ },
+ "checklist": [
+  {
+   "item": "Karna's bowed silhouette, centred",
+   "src": "start_beats / camera_angle",
+   "auto": "pass",
+   "why": "karna 0.015"
+  },
+  {
+   "item": "Giant glowing sun disc behind him",
+   "src": "vfx_elements",
+   "auto": "pass",
+   "why": "sun 0.032"
+  },
+  {
+   "item": "Dense battlefield embers",
+   "src": "vfx_elements",
+   "auto": "pass",
+   "why": "embers 0.002"
+  },
+  {
+   "item": "Fiery orange haze / cloud turbulence",
+   "src": "vfx_elements / palette",
+   "auto": "pass",
+   "why": "haze 0.118"
+  },
+  {
+   "item": "Distant battle silhouettes",
+   "src": "middle_beats",
+   "auto": "pass",
+   "why": "army 0.016"
+  },
+  {
+   "item": "Centred solar silhouette framing",
+   "src": "camera_angle",
+   "auto": "pass",
+   "why": "camera pitch_min ok; camera pitch_max ok"
+  },
+  {
+   "item": "Monumental amber backlight, charcoal silhouette, cyan-teal accent in the core; letterboxed",
+   "src": "lighting / palette",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 6,
+ "auto_total": 6,
+ "sanity": {
+  "ok": true,
+  "flags": [],
+  "lum_mean": 0.099,
+  "lum_std": 0.206,
+  "edges": 0.059,
+  "subject_cover": 0.064,
+  "tagged_cover": 0.967
+ },
+ "gate": "pass",
+ "visual": {
+  "6": "pending"
+ }
+}

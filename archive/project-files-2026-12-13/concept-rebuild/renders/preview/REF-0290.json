@@ -1,0 +1,147 @@
+{
+ "concept_id": "REF-0290",
+ "title": "Arjuna's Astra Aura Bursts in the Wooden Corridor",
+ "build_s": 0.4,
+ "coverage": {
+  "corridor": {
+   "frac": 0.5383,
+   "cx": 0.494,
+   "cy": 0.272,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.0,
+   "y1": 0.618
+  },
+  "arjuna": {
+   "frac": 0.0344,
+   "cx": 0.337,
+   "cy": 0.54,
+   "x0": 0.246,
+   "x1": 0.503,
+   "y0": 0.386,
+   "y1": 0.705
+  },
+  "floor": {
+   "frac": 0.419,
+   "cx": 0.516,
+   "cy": 0.789,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.536,
+   "y1": 1.0
+  },
+  "aura": {
+   "frac": 0.4302,
+   "cx": 0.421,
+   "cy": 0.483,
+   "x0": 0.0,
+   "x1": 0.922,
+   "y0": 0.204,
+   "y1": 0.768
+  },
+  "smears": {
+   "frac": 0.0067,
+   "cx": 0.322,
+   "cy": 0.755,
+   "x0": 0.212,
+   "x1": 0.469,
+   "y0": 0.668,
+   "y1": 0.796
+  },
+  "_camera": {
+   "lens": 24.0,
+   "z": 0.9,
+   "pitch": 1.7,
+   "dof": false
+  }
+ },
+ "check_s": 25.4,
+ "render_s": 27.0,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 39.0,
+  "colour": 17.5,
+  "light": 62.4,
+  "shape": 36.9,
+  "cell": [
+   6,
+   6
+  ],
+  "median_cell_score": 25.3,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0290_DbjaSwoBQ5z.jpg"
+ },
+ "target_cell": [
+  8,
+  4
+ ],
+ "vs_target_cell": {
+  "score": 35.3,
+  "colour": 20.8,
+  "light": 56.8,
+  "shape": 26.9,
+  "cell": [
+   8,
+   4
+  ]
+ },
+ "checklist": [
+  {
+   "item": "Hero in a low action stance",
+   "src": "end_beats / camera_angle",
+   "auto": "pass",
+   "why": "arjuna 0.034"
+  },
+  {
+   "item": "Blazing amber-gold flame aura / light burst around him",
+   "src": "end_beats / vfx",
+   "auto": "pass",
+   "why": "aura 0.430"
+  },
+  {
+   "item": "Flame / rainbow smear ribbons",
+   "src": "vfx_elements",
+   "auto": "fail",
+   "why": "smears covers 0.007 < 0.01"
+  },
+  {
+   "item": "Wooden corridor with cream paper panels",
+   "src": "palette / camera_angle",
+   "auto": "pass",
+   "why": "corridor 0.538"
+  },
+  {
+   "item": "Polished mahogany floor catching the glow",
+   "src": "vfx_elements",
+   "auto": "pass",
+   "why": "floor 0.419"
+  },
+  {
+   "item": "Low eye-level three-quarter action angle",
+   "src": "camera_angle",
+   "auto": "pass",
+   "why": "camera z_max ok"
+  },
+  {
+   "item": "Warm corridor ambience vs additive yellow-orange rim glow; anime compositing look",
+   "src": "lighting / palette",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 5,
+ "auto_total": 6,
+ "sanity": {
+  "ok": true,
+  "flags": [],
+  "lum_mean": 0.468,
+  "lum_std": 0.252,
+  "edges": 0.193,
+  "subject_cover": 1.01,
+  "tagged_cover": 1.429
+ },
+ "gate": "fail",
+ "visual": {
+  "6": "pending"
+ }
+}

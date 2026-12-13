@@ -1,0 +1,194 @@
+{
+ "concept_id": "CON-0078",
+ "title": "Mist-Separated Prabhamandala Halo",
+ "build_s": 0.5,
+ "coverage": {
+  "clouds": {
+   "frac": 0.5761,
+   "cx": 0.505,
+   "cy": 0.386,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.0,
+   "y1": 0.866
+  },
+  "halo": {
+   "frac": 0.1578,
+   "cx": 0.513,
+   "cy": 0.434,
+   "x0": 0.097,
+   "x1": 0.903,
+   "y0": 0.0,
+   "y1": 0.972
+  },
+  "motes": {
+   "frac": 0.0037,
+   "cx": 0.41,
+   "cy": 0.515,
+   "x0": 0.0,
+   "x1": 0.922,
+   "y0": 0.017,
+   "y1": 1.0
+  },
+  "krishna": {
+   "frac": 0.1043,
+   "cx": 0.505,
+   "cy": 0.676,
+   "x0": 0.257,
+   "x1": 0.746,
+   "y0": 0.251,
+   "y1": 1.0
+  },
+  "static": {
+   "frac": 0.0208,
+   "cx": 0.292,
+   "cy": 0.614,
+   "x0": 0.091,
+   "x1": 0.514,
+   "y0": 0.385,
+   "y1": 0.838
+  },
+  "chakra": {
+   "frac": 0.0103,
+   "cx": 0.291,
+   "cy": 0.619,
+   "x0": 0.223,
+   "x1": 0.367,
+   "y0": 0.48,
+   "y1": 0.754
+  },
+  "ground": {
+   "frac": 0.1271,
+   "cx": 0.513,
+   "cy": 0.927,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.816,
+   "y1": 1.0
+  },
+  "mist": {
+   "frac": 1.0,
+   "cx": 0.5,
+   "cy": 0.5,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.0,
+   "y1": 1.0
+  },
+  "_camera": {
+   "lens": 50.0,
+   "z": 1.5,
+   "pitch": -1.2,
+   "dof": false
+  }
+ },
+ "check_s": 29.4,
+ "render_s": 29.3,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 46.7,
+  "colour": 35.9,
+  "light": 67.7,
+  "shape": 34.9,
+  "cell": [
+   8,
+   0
+  ],
+  "median_cell_score": 21.6,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0026_DgAd2VFtJhD.jpg"
+ },
+ "old_vs_reel": {
+  "score": 62.3,
+  "colour": 70.8,
+  "light": 61.4,
+  "shape": 53.5,
+  "cell": [
+   1,
+   1
+  ],
+  "median_cell_score": 34.7,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0026_DgAd2VFtJhD.jpg"
+ },
+ "vs_old_frame": {
+  "score": 15.6,
+  "colour": 18.6,
+  "light": 20.9,
+  "shape": 6.0,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/concept_frames/CON-0078.jpg"
+ },
+ "target_cell": [
+  5,
+  4
+ ],
+ "vs_target_cell": {
+  "score": 44.7,
+  "colour": 56.3,
+  "light": 58.2,
+  "shape": 15.6,
+  "cell": [
+   5,
+   4
+  ]
+ },
+ "checklist": [
+  {
+   "item": "Divine figure (Krishna) centred, symmetrical",
+   "src": "description / camera",
+   "auto": "pass",
+   "why": "krishna 0.104"
+  },
+  {
+   "item": "Ornate carved brass prabhamandala halo ring behind him",
+   "src": "description / assets",
+   "auto": "pass",
+   "why": "halo 0.158"
+  },
+  {
+   "item": "Glowing cobalt volumetric mist behind the ring",
+   "src": "description / assets",
+   "auto": "pass",
+   "why": "mist 1.000"
+  },
+  {
+   "item": "Crackling static around the weapon head (Sudarshana)",
+   "src": "animation",
+   "auto": "pass",
+   "why": "static 0.021"
+  },
+  {
+   "item": "Symmetrical locked 50 mm",
+   "src": "camera",
+   "auto": "pass",
+   "why": "camera lens_min ok; camera lens_max ok"
+  },
+  {
+   "item": "Rear cool volumetric spot + halo emissive; silhouette separates from the mist",
+   "src": "lighting",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "Storm slate / electric cyan / lightning gold palette",
+   "src": "style palette",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 5,
+ "auto_total": 5,
+ "sanity": {
+  "ok": true,
+  "flags": [],
+  "lum_mean": 0.524,
+  "lum_std": 0.252,
+  "edges": 0.166,
+  "subject_cover": 0.293,
+  "tagged_cover": 2.0
+ },
+ "gate": "fail",
+ "visual": {
+  "5": "pass: cobalt mist glow and brass ring sit behind him, his warm silhouette separates cleanly; rear cool spot rims the crown",
+  "6": "partial: cobalt/electric cyan and gold dominate, storm-slate clouds are mostly hidden by the mist; no crimson"
+ }
+}

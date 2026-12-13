@@ -1,0 +1,148 @@
+{
+ "concept_id": "CON-0094",
+ "title": "The Scribe: Overgrown Ruin Valley Establishing",
+ "build_s": 1.5,
+ "coverage": {
+  "forest": {
+   "frac": 0.6047,
+   "cx": 0.493,
+   "cy": 0.566,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.0,
+   "y1": 1.0
+  },
+  "ruins": {
+   "frac": 0.1145,
+   "cx": 0.737,
+   "cy": 0.365,
+   "x0": 0.445,
+   "x1": 0.915,
+   "y0": 0.0,
+   "y1": 0.76
+  },
+  "peaks": {
+   "frac": 0.17,
+   "cx": 0.341,
+   "cy": 0.491,
+   "x0": 0.044,
+   "x1": 1.0,
+   "y0": 0.151,
+   "y1": 0.687
+  },
+  "swords": {
+   "frac": 0.0022,
+   "cx": 0.57,
+   "cy": 0.81,
+   "x0": 0.549,
+   "x1": 0.596,
+   "y0": 0.704,
+   "y1": 0.911
+  },
+  "ground": {
+   "frac": 0.0
+  },
+  "_camera": {
+   "lens": 24.0,
+   "z": 1.5,
+   "pitch": 9.3,
+   "dof": true
+  }
+ },
+ "check_s": 1.0,
+ "render_s": 4.2,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 40.7,
+  "colour": 47.0,
+  "light": 54.3,
+  "shape": 17.4,
+  "cell": [
+   2,
+   7
+  ],
+  "median_cell_score": 30.2,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0201_DfJu5iOA-ep.jpg"
+ },
+ "old_vs_reel": {
+  "score": 24.8,
+  "colour": 41.4,
+  "light": 12.2,
+  "shape": 20.3,
+  "cell": [
+   1,
+   6
+  ],
+  "median_cell_score": 18.7,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0201_DfJu5iOA-ep.jpg"
+ },
+ "vs_old_frame": {
+  "score": 25.3,
+  "colour": 55.4,
+  "light": 14.8,
+  "shape": 2.3,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/concept_frames/CON-0094.jpg"
+ },
+ "target_cell": [
+  2,
+  3
+ ],
+ "vs_target_cell": {
+  "score": 39.2,
+  "colour": 49.0,
+  "light": 52.9,
+  "shape": 11.7,
+  "cell": [
+   2,
+   3
+  ]
+ },
+ "checklist": [
+  {
+   "item": "Ancient carved ruin towers / domes on the rock, overgrown",
+   "src": "description / style",
+   "auto": "pass",
+   "why": "ruins 0.115"
+  },
+  {
+   "item": "Mossy rock massif and forest reclaiming the ruins",
+   "src": "assets (ancient_forest_biome)",
+   "auto": "pass",
+   "why": "forest 0.605"
+  },
+  {
+   "item": "Misty slate-blue peaks across the valley",
+   "src": "style palette / vfx",
+   "auto": "pass",
+   "why": "peaks 0.170"
+  },
+  {
+   "item": "Resting swords with the warm amber lamp focal point",
+   "src": "lighting",
+   "auto": "pass",
+   "why": "swords 0.002"
+  },
+  {
+   "item": "Low-to-eye-level wide establishing lens",
+   "src": "camera",
+   "auto": "pass",
+   "why": "camera lens_max ok; camera z_max ok"
+  },
+  {
+   "item": "Cool misty daylight fill + single warm amber focal highlight",
+   "src": "lighting",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "Moss green / sandstone ochre / slate-blue mist palette, photoreal UE5 look",
+   "src": "palette / style",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 5,
+ "auto_total": 5,
+ "visual": ""
+}

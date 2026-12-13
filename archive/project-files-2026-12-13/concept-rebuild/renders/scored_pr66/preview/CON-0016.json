@@ -1,0 +1,154 @@
+{
+ "concept_id": "CON-0016",
+ "title": "Diya-to-Vasavi-Shakti Match Cut",
+ "build_s": 0.0,
+ "coverage": {
+  "spear": {
+   "frac": 0.0156,
+   "cx": 0.5,
+   "cy": 0.149,
+   "x0": 0.455,
+   "x1": 0.545,
+   "y0": 0.0,
+   "y1": 0.341
+  },
+  "ground": {
+   "frac": 0.6574,
+   "cx": 0.5,
+   "cy": 0.649,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.302,
+   "y1": 1.0
+  },
+  "flame": {
+   "frac": 0.0089,
+   "cx": 0.5,
+   "cy": 0.517,
+   "x0": 0.476,
+   "x1": 0.524,
+   "y0": 0.408,
+   "y1": 0.642
+  },
+  "diya": {
+   "frac": 0.0331,
+   "cx": 0.5,
+   "cy": 0.737,
+   "x0": 0.411,
+   "x1": 0.589,
+   "y0": 0.587,
+   "y1": 0.916
+  },
+  "smoke": {
+   "frac": 0.0336,
+   "cx": 0.502,
+   "cy": 0.407,
+   "x0": 0.398,
+   "x1": 0.605,
+   "y0": 0.285,
+   "y1": 0.52
+  },
+  "_camera": {
+   "lens": 150.0,
+   "z": 0.3,
+   "pitch": -1.6,
+   "dof": true
+  }
+ },
+ "check_s": 0.1,
+ "render_s": 1.1,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 60.3,
+  "colour": 73.4,
+  "light": 69.0,
+  "shape": 34.9,
+  "cell": [
+   5,
+   7
+  ],
+  "median_cell_score": 30.5,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0006_Dfw1Loez37-.jpg"
+ },
+ "old_vs_reel": {
+  "score": 41.5,
+  "colour": 26.2,
+  "light": 67.4,
+  "shape": 29.3,
+  "cell": [
+   0,
+   6
+  ],
+  "median_cell_score": 17.0,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0006_Dfw1Loez37-.jpg"
+ },
+ "vs_old_frame": {
+  "score": 8.0,
+  "colour": 21.0,
+  "light": 0.0,
+  "shape": 2.2,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/concept_frames/CON-0016.jpg"
+ },
+ "target_cell": null,
+ "checklist": [
+  {
+   "item": "Gold-trimmed brass diya, dead centre",
+   "src": "description / assets",
+   "auto": "pass",
+   "why": "diya 0.033"
+  },
+  {
+   "item": "Diya flame",
+   "src": "description / lighting",
+   "auto": "pass",
+   "why": "flame 0.009"
+  },
+  {
+   "item": "Curling crimson smoke wisps",
+   "src": "description / animation",
+   "auto": "pass",
+   "why": "smoke 0.034"
+  },
+  {
+   "item": "Glowing Vasavi Shakti spear forming from the smoke",
+   "src": "description / assets",
+   "auto": "pass",
+   "why": "spear 0.016"
+  },
+  {
+   "item": "Macro lock-off, long lens, shallow focus",
+   "src": "camera",
+   "auto": "pass",
+   "why": "camera lens_min ok; camera dof ok"
+  },
+  {
+   "item": "Intense orange flame key in pitch darkness",
+   "src": "lighting",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "Ominous dark-mythic omen, clean polish",
+   "src": "vfx / story",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 5,
+ "auto_total": 5,
+ "sanity": {
+  "ok": true,
+  "flags": [],
+  "lum_mean": 0.12,
+  "lum_std": 0.232,
+  "edges": 0.02,
+  "subject_cover": 0.058,
+  "tagged_cover": 0.749
+ },
+ "gate": "pass",
+ "visual": {
+  "5": "pass: single intense orange flame key with a brass diya, glowing spear and crimson smoke in near-total black; warm floor pool keeps it from a void",
+  "6": "partial: diya-to-spear omen reads cleanly centred; the crimson smoke reads as a flat red puff rather than curling wisps, and the diya brass is small/dim"
+ }
+}

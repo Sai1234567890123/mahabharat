@@ -1,0 +1,150 @@
+{
+ "concept_id": "REF-0420",
+ "title": "Arjuna before the Great Waterfall (Vanavasa Pilgrimage)",
+ "build_s": 0.4,
+ "coverage": {
+  "cliffs": {
+   "frac": 0.7784,
+   "cx": 0.507,
+   "cy": 0.516,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.0,
+   "y1": 1.0
+  },
+  "jungle": {
+   "frac": 0.138,
+   "cx": 0.46,
+   "cy": 0.489,
+   "x0": 0.162,
+   "x1": 0.771,
+   "y0": 0.034,
+   "y1": 0.85
+  },
+  "waterfall": {
+   "frac": 0.0533,
+   "cx": 0.5,
+   "cy": 0.498,
+   "x0": 0.453,
+   "x1": 0.547,
+   "y0": 0.147,
+   "y1": 0.821
+  },
+  "arjuna": {
+   "frac": 0.0029,
+   "cx": 0.5,
+   "cy": 0.738,
+   "x0": 0.453,
+   "x1": 0.547,
+   "y0": 0.696,
+   "y1": 0.781
+  },
+  "mist": {
+   "frac": 0.1208,
+   "cx": 0.5,
+   "cy": 0.76,
+   "x0": 0.095,
+   "x1": 0.905,
+   "y0": 0.665,
+   "y1": 0.865
+  },
+  "ground": {
+   "frac": 0.0
+  },
+  "_camera": {
+   "lens": 24.0,
+   "z": 0.8,
+   "pitch": 24.5,
+   "dof": false
+  }
+ },
+ "check_s": 26.1,
+ "render_s": 27.5,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 43.1,
+  "colour": 43.5,
+  "light": 54.9,
+  "shape": 28.8,
+  "cell": [
+   0,
+   8
+  ],
+  "median_cell_score": 23.2,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/TRIAGE_DeO0-LDBKGY_DeO0-LDBKGY.jpg"
+ },
+ "target_cell": [
+  2,
+  2
+ ],
+ "vs_target_cell": {
+  "score": 29.0,
+  "colour": 38.8,
+  "light": 21.1,
+  "shape": 26.6,
+  "cell": [
+   2,
+   2
+  ]
+ },
+ "checklist": [
+  {
+   "item": "Lone figure facing the waterfall",
+   "src": "middle_beats",
+   "auto": "fail",
+   "why": "arjuna covers 0.003 < 0.004"
+  },
+  {
+   "item": "Towering white waterfall",
+   "src": "middle_beats",
+   "auto": "pass",
+   "why": "waterfall 0.053"
+  },
+  {
+   "item": "Brown canyon cliff walls with moss",
+   "src": "palette",
+   "auto": "pass",
+   "why": "cliffs 0.778"
+  },
+  {
+   "item": "Waterfall mist plume",
+   "src": "vfx_elements",
+   "auto": "pass",
+   "why": "mist 0.121"
+  },
+  {
+   "item": "Emerald jungle on the cliffs",
+   "src": "palette",
+   "auto": "pass",
+   "why": "jungle 0.138"
+  },
+  {
+   "item": "Low-angle upward framing",
+   "src": "camera_angle",
+   "auto": "pass",
+   "why": "camera pitch_min ok"
+  },
+  {
+   "item": "Diffuse misty daylight, deep emerald / volcanic brown / cyan-white water",
+   "src": "lighting / palette",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 5,
+ "auto_total": 6,
+ "sanity": {
+  "ok": true,
+  "flags": [],
+  "lum_mean": 0.106,
+  "lum_std": 0.205,
+  "edges": 0.041,
+  "subject_cover": 0.919,
+  "tagged_cover": 1.093
+ },
+ "gate": "fail",
+ "visual": {
+  "6": "pending"
+ }
+}

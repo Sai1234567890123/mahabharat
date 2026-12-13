@@ -1,0 +1,160 @@
+{
+ "concept_id": "CON-0252",
+ "title": "Rudra Surge: Emerald Lightning among the Galaxies",
+ "build_s": 0.7,
+ "coverage": {
+  "galaxy": {
+   "frac": 0.1968,
+   "cx": 0.503,
+   "cy": 0.421,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.0,
+   "y1": 0.883
+  },
+  "aura": {
+   "frac": 0.6853,
+   "cx": 0.508,
+   "cy": 0.513,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.0,
+   "y1": 1.0
+  },
+  "bolts": {
+   "frac": 0.0286,
+   "cx": 0.448,
+   "cy": 0.409,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.0,
+   "y1": 0.989
+  },
+  "asteroids": {
+   "frac": 0.0195,
+   "cx": 0.124,
+   "cy": 0.184,
+   "x0": 0.038,
+   "x1": 0.721,
+   "y0": 0.034,
+   "y1": 0.291
+  },
+  "arjuna": {
+   "frac": 0.0699,
+   "cx": 0.54,
+   "cy": 0.719,
+   "x0": 0.345,
+   "x1": 0.69,
+   "y0": 0.413,
+   "y1": 1.0
+  },
+  "_camera": {
+   "lens": 45.0,
+   "z": 1.1,
+   "pitch": 1.4,
+   "dof": false
+  }
+ },
+ "check_s": 32.2,
+ "render_s": 35.6,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 28.9,
+  "colour": 38.6,
+  "light": 35.2,
+  "shape": 10.4,
+  "cell": [
+   5,
+   2
+  ],
+  "median_cell_score": 15.9,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0319_DcDVUPtvrbd.jpg"
+ },
+ "old_vs_reel": {
+  "score": 48.9,
+  "colour": 61.0,
+  "light": 25.2,
+  "shape": 62.4,
+  "cell": [
+   1,
+   9
+  ],
+  "median_cell_score": 32.6,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0319_DcDVUPtvrbd.jpg"
+ },
+ "vs_old_frame": {
+  "score": 17.3,
+  "colour": 24.8,
+  "light": 24.7,
+  "shape": 0.0,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/concept_frames/CON-0252.jpg"
+ },
+ "target_cell": [
+  6,
+  4
+ ],
+ "vs_target_cell": {
+  "score": 25.3,
+  "colour": 45.7,
+  "light": 23.7,
+  "shape": 3.4,
+  "cell": [
+   6,
+   4
+  ]
+ },
+ "checklist": [
+  {
+   "item": "Hero lunging forward with outstretched glowing hands",
+   "src": "camera",
+   "auto": "pass",
+   "why": "arjuna 0.070"
+  },
+  {
+   "item": "Emerald / jade lightning aura outlining the figure",
+   "src": "lighting",
+   "auto": "pass",
+   "why": "aura 0.685"
+  },
+  {
+   "item": "Crackling cyan-green energy arcs",
+   "src": "vfx",
+   "auto": "pass",
+   "why": "bolts 0.029"
+  },
+  {
+   "item": "Spiral galaxies framing the figure",
+   "src": "description",
+   "auto": "pass",
+   "why": "galaxy 0.197"
+  },
+  {
+   "item": "Floating asteroids / planets",
+   "src": "description",
+   "auto": "pass",
+   "why": "asteroids 0.019"
+  },
+  {
+   "item": "Tilted heroic action framing",
+   "src": "camera",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "Electric emerald vs deep violet-indigo, crimson accents, warm nebula gold",
+   "src": "palette",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "Painterly comic-mythic digital illustration look",
+   "src": "style",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 5,
+ "auto_total": 5,
+ "visual": ""
+}

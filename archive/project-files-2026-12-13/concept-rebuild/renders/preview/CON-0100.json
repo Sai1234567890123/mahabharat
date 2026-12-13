@@ -1,0 +1,139 @@
+{
+ "concept_id": "CON-0100",
+ "title": "Side-Tracking Gallop Release Beat",
+ "build_s": 17.4,
+ "coverage": {
+  "chariot": {
+   "frac": 0.1327,
+   "cx": 0.729,
+   "cy": 0.442,
+   "x0": 0.329,
+   "x1": 0.994,
+   "y0": 0.0,
+   "y1": 0.726
+  },
+  "ground": {
+   "frac": 0.4148,
+   "cx": 0.477,
+   "cy": 0.788,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.531,
+   "y1": 1.0
+  },
+  "dust": {
+   "frac": 0.2001,
+   "cx": 0.621,
+   "cy": 0.65,
+   "x0": 0.172,
+   "x1": 1.0,
+   "y0": 0.441,
+   "y1": 0.81
+  },
+  "horses": {
+   "frac": 0.0
+  },
+  "_camera": {
+   "lens": 40.0,
+   "z": 1.5,
+   "pitch": 0.4,
+   "dof": false
+  }
+ },
+ "check_s": 3.1,
+ "render_s": 109.9,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 45.5,
+  "colour": 36.7,
+  "light": 52.1,
+  "shape": 48.3,
+  "cell": [
+   1,
+   2
+  ],
+  "median_cell_score": 30.5,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0218_DerfwLthEF9.jpg"
+ },
+ "old_vs_reel": {
+  "score": 46.3,
+  "colour": 23.0,
+  "light": 66.6,
+  "shape": 49.8,
+  "cell": [
+   2,
+   5
+  ],
+  "median_cell_score": 31.1,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0218_DerfwLthEF9.jpg"
+ },
+ "vs_old_frame": {
+  "score": 40.7,
+  "colour": 37.9,
+  "light": 39.4,
+  "shape": 45.6,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/concept_frames/CON-0100.jpg"
+ },
+ "target_cell": [
+  1,
+  2
+ ],
+ "vs_target_cell": {
+  "score": 45.5,
+  "colour": 36.7,
+  "light": 52.1,
+  "shape": 48.3,
+  "cell": [
+   1,
+   2
+  ]
+ },
+ "checklist": [
+  {
+   "item": "Galloping war-horse team in side profile (suspension beat)",
+   "src": "description / assets (war_horse_rig)",
+   "auto": "fail",
+   "why": "horses covers 0.000 < 0.08"
+  },
+  {
+   "item": "Karna's chariot with charioteer and archer",
+   "src": "assets (krk_chariot_rig, gandiva_bow_asset)",
+   "auto": "pass",
+   "why": "chariot 0.133"
+  },
+  {
+   "item": "Hoof and wheel dust plumes",
+   "src": "vfx (battlefield_dust_sim)",
+   "auto": "pass",
+   "why": "dust 0.200"
+  },
+  {
+   "item": "Ochre steppe ground with long cast shadows",
+   "src": "lighting / palette",
+   "auto": "pass",
+   "why": "ground 0.415"
+  },
+  {
+   "item": "Lateral tracking camera at medium-wide, side-on",
+   "src": "camera",
+   "auto": "pass",
+   "why": "camera lens_min ok; camera lens_max ok; camera pitch_min ok; camera pitch_max ok"
+  },
+  {
+   "item": "Crisp natural late-afternoon sunlight, long shadows",
+   "src": "lighting",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "Earthy steppe ochre / sunlit sand / leather brown / pale sky blue",
+   "src": "palette",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 4,
+ "auto_total": 5,
+ "visual": ""
+}

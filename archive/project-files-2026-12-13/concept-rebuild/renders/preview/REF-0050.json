@@ -1,0 +1,139 @@
+{
+ "concept_id": "REF-0050",
+ "title": "Agneyastra Palm-Flame Conjuration",
+ "build_s": 0.0,
+ "coverage": {
+  "void": {
+   "frac": 0.8158,
+   "cx": 0.513,
+   "cy": 0.508,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.0,
+   "y1": 1.0
+  },
+  "embers": {
+   "frac": 0.0042,
+   "cx": 0.558,
+   "cy": 0.216,
+   "x0": 0.246,
+   "x1": 0.804,
+   "y0": 0.041,
+   "y1": 0.458
+  },
+  "flame": {
+   "frac": 0.1258,
+   "cx": 0.511,
+   "cy": 0.358,
+   "x0": 0.302,
+   "x1": 0.721,
+   "y0": 0.129,
+   "y1": 0.592
+  },
+  "arm": {
+   "frac": 0.0542,
+   "cx": 0.268,
+   "cy": 0.724,
+   "x0": 0.0,
+   "x1": 0.642,
+   "y0": 0.558,
+   "y1": 0.909
+  },
+  "_camera": {
+   "lens": 50.0,
+   "z": 0.0,
+   "pitch": -0.0,
+   "dof": false
+  }
+ },
+ "check_s": 0.1,
+ "render_s": 1.0,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 45.5,
+  "colour": 48.8,
+  "light": 51.2,
+  "shape": 34.9,
+  "cell": [
+   8,
+   3
+  ],
+  "median_cell_score": 40.3,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0050_DdMGopjhwes.jpg"
+ },
+ "target_cell": [
+  8,
+  3
+ ],
+ "vs_target_cell": {
+  "score": 45.5,
+  "colour": 48.8,
+  "light": 51.2,
+  "shape": 34.9,
+  "cell": [
+   8,
+   3
+  ]
+ },
+ "checklist": [
+  {
+   "item": "Isolated forearm and upturned open palm",
+   "src": "shot_scale / start beats",
+   "auto": "pass",
+   "why": "arm 0.054"
+  },
+  {
+   "item": "Twisting multi-tongue cel flame from the palm",
+   "src": "middle beats / vfx",
+   "auto": "pass",
+   "why": "flame 0.126"
+  },
+  {
+   "item": "Detached floating ember specks",
+   "src": "vfx_elements",
+   "auto": "pass",
+   "why": "embers 0.004"
+  },
+  {
+   "item": "Deep navy-black void backdrop",
+   "src": "atmosphere / palette",
+   "auto": "pass",
+   "why": "void 0.816"
+  },
+  {
+   "item": "Locked side-profile medium close-up",
+   "src": "camera_angle",
+   "auto": "pass",
+   "why": "camera lens_min ok"
+  },
+  {
+   "item": "Self-lit fire casting warm orange bounce on the dark hand",
+   "src": "lighting",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "Stepped cel colours: lemon core, orange mid, crimson-amber edge, bloom",
+   "src": "palette / blender_tasks",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 5,
+ "auto_total": 5,
+ "sanity": {
+  "ok": true,
+  "flags": [],
+  "lum_mean": 0.095,
+  "lum_std": 0.247,
+  "edges": 0.056,
+  "subject_cover": 1.0,
+  "tagged_cover": 1.0
+ },
+ "gate": "pass",
+ "visual": {
+  "5": "pass: flame is the only light, warm orange rim on the fingers and wrist, hand stays dark",
+  "6": "partial: stepped cel bands lemon/orange/crimson with ink edges and bloom; tongues read more cream than lemon, single static frame of the loop"
+ }
+}

@@ -1,0 +1,169 @@
+{
+ "concept_id": "CON-0251",
+ "title": "Vishwaroopam: Krishna's Cosmic Form",
+ "build_s": 3.7,
+ "coverage": {
+  "heads": {
+   "frac": 0.6206,
+   "cx": 0.487,
+   "cy": 0.499,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.0,
+   "y1": 1.0
+  },
+  "deities": {
+   "frac": 0.1058,
+   "cx": 0.57,
+   "cy": 0.309,
+   "x0": 0.125,
+   "x1": 1.0,
+   "y0": 0.006,
+   "y1": 0.737
+  },
+  "halo": {
+   "frac": 0.057,
+   "cx": 0.5,
+   "cy": 0.315,
+   "x0": 0.235,
+   "x1": 0.771,
+   "y0": 0.039,
+   "y1": 0.732
+  },
+  "arms": {
+   "frac": 0.092,
+   "cx": 0.495,
+   "cy": 0.507,
+   "x0": 0.279,
+   "x1": 0.721,
+   "y0": 0.24,
+   "y1": 0.777
+  },
+  "krishna": {
+   "frac": 0.0478,
+   "cx": 0.499,
+   "cy": 0.715,
+   "x0": 0.42,
+   "x1": 0.577,
+   "y0": 0.397,
+   "y1": 1.0
+  },
+  "chariot": {
+   "frac": 0.0051,
+   "cx": 0.611,
+   "cy": 0.641,
+   "x0": 0.552,
+   "x1": 0.639,
+   "y0": 0.536,
+   "y1": 0.698
+  },
+  "_camera": {
+   "lens": 40.0,
+   "z": 1.3,
+   "pitch": 2.7,
+   "dof": true
+  }
+ },
+ "check_s": 34.4,
+ "render_s": 37.4,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 52.4,
+  "colour": 63.6,
+  "light": 60.4,
+  "shape": 30.0,
+  "cell": [
+   1,
+   3
+  ],
+  "median_cell_score": 28.6,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0318_DdMECwRi1H_.jpg"
+ },
+ "old_vs_reel": {
+  "score": 30.5,
+  "colour": 36.3,
+  "light": 34.2,
+  "shape": 19.5,
+  "cell": [
+   0,
+   7
+  ],
+  "median_cell_score": 22.6,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0318_DdMECwRi1H_.jpg"
+ },
+ "vs_old_frame": {
+  "score": 10.3,
+  "colour": 28.8,
+  "light": 0.5,
+  "shape": 0.0,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/concept_frames/CON-0251.jpg"
+ },
+ "target_cell": [
+  1,
+  4
+ ],
+ "vs_target_cell": {
+  "score": 33.6,
+  "colour": 66.1,
+  "light": 18.6,
+  "shape": 13.3,
+  "cell": [
+   1,
+   4
+  ]
+ },
+ "checklist": [
+  {
+   "item": "Krishna centred, crowned, the focus of the tableau",
+   "src": "description",
+   "auto": "pass",
+   "why": "krishna 0.048"
+  },
+  {
+   "item": "Hundreds of crowned deity and king heads flanking him",
+   "src": "description",
+   "auto": "pass",
+   "why": "heads 0.621"
+  },
+  {
+   "item": "Shiva, Ganesha and Narasimha faces embedded in the form",
+   "src": "story",
+   "auto": "pass",
+   "why": "deities 0.106"
+  },
+  {
+   "item": "Many divine arms fanning from the central figure",
+   "src": "story",
+   "auto": "pass",
+   "why": "arms 0.092"
+  },
+  {
+   "item": "Tiny chariot of Arjuna inside the cosmic form",
+   "src": "assets",
+   "auto": "pass",
+   "why": "chariot 0.005"
+  },
+  {
+   "item": "Golden halo key light radiating behind Krishna's crown",
+   "src": "lighting",
+   "auto": "pass",
+   "why": "halo 0.057"
+  },
+  {
+   "item": "Burnished gold, cerulean blue, vermilion, obsidian void with smoky teal",
+   "src": "palette",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "Gilded sculptural chiaroscuro, sacred terror and splendour",
+   "src": "style",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 6,
+ "auto_total": 6,
+ "visual": ""
+}

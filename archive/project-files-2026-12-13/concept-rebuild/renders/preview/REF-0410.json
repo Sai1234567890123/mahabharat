@@ -1,0 +1,165 @@
+{
+ "concept_id": "REF-0410",
+ "title": "Red Sun behind the Temple Gopuram (Exile Memory Motif)",
+ "build_s": 0.1,
+ "coverage": {
+  "backdrop_matte": {
+   "frac": 0.5875,
+   "cx": 0.5,
+   "cy": 0.5,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.0,
+   "y1": 1.0
+  },
+  "gopuram": {
+   "frac": 0.0659,
+   "cx": 0.5,
+   "cy": 0.566,
+   "x0": 0.341,
+   "x1": 0.659,
+   "y0": 0.32,
+   "y1": 0.696
+  },
+  "embers": {
+   "frac": 0.0018,
+   "cx": 0.451,
+   "cy": 0.5,
+   "x0": 0.039,
+   "x1": 0.944,
+   "y0": 0.332,
+   "y1": 0.643
+  },
+  "sky_band": {
+   "frac": 0.2559,
+   "cx": 0.503,
+   "cy": 0.5,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.342,
+   "y1": 0.677
+  },
+  "palms": {
+   "frac": 0.0133,
+   "cx": 0.449,
+   "cy": 0.477,
+   "x0": 0.006,
+   "x1": 1.0,
+   "y0": 0.389,
+   "y1": 0.699
+  },
+  "sun": {
+   "frac": 0.0999,
+   "cx": 0.5,
+   "cy": 0.534,
+   "x0": 0.263,
+   "x1": 0.737,
+   "y0": 0.401,
+   "y1": 0.668
+  },
+  "ground": {
+   "frac": 0.0218,
+   "cx": 0.5,
+   "cy": 0.694,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.68,
+   "y1": 0.705
+  },
+  "_camera": {
+   "lens": 35.0,
+   "z": 2.0,
+   "pitch": 9.9,
+   "dof": false
+  }
+ },
+ "check_s": 0.1,
+ "render_s": 1.2,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 65.1,
+  "colour": 38.7,
+  "light": 85.8,
+  "shape": 71.7,
+  "cell": [
+   0,
+   3
+  ],
+  "median_cell_score": 57.8,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/TRIAGE_DDEVsIsvhUF_DDEVsIsvhUF.jpg"
+ },
+ "target_cell": [
+  6,
+  4
+ ],
+ "vs_target_cell": {
+  "score": 55.2,
+  "colour": 31.6,
+  "light": 82.5,
+  "shape": 50.9,
+  "cell": [
+   6,
+   4
+  ]
+ },
+ "checklist": [
+  {
+   "item": "Temple gopuram tower silhouette",
+   "src": "middle_beats",
+   "auto": "pass",
+   "why": "gopuram 0.066"
+  },
+  {
+   "item": "Huge red sun behind it",
+   "src": "middle_beats / vfx",
+   "auto": "pass",
+   "why": "sun 0.100"
+  },
+  {
+   "item": "Twilight indigo sky",
+   "src": "palette",
+   "auto": "pass",
+   "why": "sky_band 0.256"
+  },
+  {
+   "item": "Floating diya embers / dust",
+   "src": "vfx_elements",
+   "auto": "pass",
+   "why": "embers 0.002"
+  },
+  {
+   "item": "Palm fronds framing the edge",
+   "src": "start_beats",
+   "auto": "pass",
+   "why": "palms 0.013"
+  },
+  {
+   "item": "Low-angle gopuram tilt",
+   "src": "camera_angle",
+   "auto": "pass",
+   "why": "camera pitch_min ok"
+  },
+  {
+   "item": "Sunset silhouette glow, crimson / saffron / indigo, film grain; inset band like the reel",
+   "src": "lighting / palette",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 6,
+ "auto_total": 6,
+ "sanity": {
+  "ok": true,
+  "flags": [],
+  "lum_mean": 0.055,
+  "lum_std": 0.133,
+  "edges": 0.047,
+  "subject_cover": 0.181,
+  "tagged_cover": 1.046
+ },
+ "gate": "pass",
+ "visual": {
+  "6": "pending"
+ }
+}

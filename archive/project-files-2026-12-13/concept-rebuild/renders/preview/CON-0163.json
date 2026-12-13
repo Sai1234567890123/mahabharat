@@ -1,0 +1,154 @@
+{
+ "concept_id": "CON-0163",
+ "title": "Neon-Rimmed Arjuna Draws Gandiva (Warrior Introduction Card)",
+ "build_s": 0.9,
+ "coverage": {
+  "backdrop": {
+   "frac": 0.7667,
+   "cx": 0.48,
+   "cy": 0.473,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.0,
+   "y1": 1.0
+  },
+  "bow": {
+   "frac": 0.0352,
+   "cx": 0.848,
+   "cy": 0.513,
+   "x0": 0.48,
+   "x1": 0.887,
+   "y0": 0.0,
+   "y1": 1.0
+  },
+  "sparks": {
+   "frac": 0.0046,
+   "cx": 0.571,
+   "cy": 0.531,
+   "x0": 0.013,
+   "x1": 0.962,
+   "y0": 0.011,
+   "y1": 1.0
+  },
+  "arjuna": {
+   "frac": 0.1906,
+   "cx": 0.514,
+   "cy": 0.605,
+   "x0": 0.354,
+   "x1": 0.821,
+   "y0": 0.034,
+   "y1": 1.0
+  },
+  "arrow": {
+   "frac": 0.0028,
+   "cx": 0.674,
+   "cy": 0.536,
+   "x0": 0.542,
+   "x1": 0.784,
+   "y0": 0.514,
+   "y1": 0.559
+  },
+  "_camera": {
+   "lens": 50.0,
+   "z": 1.6,
+   "pitch": -5.3,
+   "dof": false
+  }
+ },
+ "check_s": 1.4,
+ "render_s": 3.4,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 46.7,
+  "colour": 56.1,
+  "light": 47.3,
+  "shape": 35.2,
+  "cell": [
+   7,
+   8
+  ],
+  "median_cell_score": 29.4,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0258_DfrBOQDt-Y1.jpg"
+ },
+ "old_vs_reel": {
+  "score": 50.2,
+  "colour": 43.7,
+  "light": 63.1,
+  "shape": 42.6,
+  "cell": [
+   9,
+   4
+  ],
+  "median_cell_score": 10.1,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0258_DfrBOQDt-Y1.jpg"
+ },
+ "vs_old_frame": {
+  "score": 4.7,
+  "colour": 8.3,
+  "light": 1.6,
+  "shape": 4.3,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/concept_frames/CON-0163.jpg"
+ },
+ "target_cell": [
+  9,
+  6
+ ],
+ "vs_target_cell": {
+  "score": 19.2,
+  "colour": 28.4,
+  "light": 17.4,
+  "shape": 10.5,
+  "cell": [
+   9,
+   6
+  ]
+ },
+ "checklist": [
+  {
+   "item": "Arjuna at full draw, arrow aimed toward camera, centred",
+   "src": "description / camera",
+   "auto": "pass",
+   "why": "arjuna 0.191"
+  },
+  {
+   "item": "Gandiva bow and nocked arrow visible",
+   "src": "assets (gandiva_bow_asset)",
+   "auto": "pass",
+   "why": "bow 0.035; arrow 0.003"
+  },
+  {
+   "item": "Golden spark trails and rising embers",
+   "src": "style vfx",
+   "auto": "pass",
+   "why": "sparks 0.005"
+  },
+  {
+   "item": "Pitch-black background",
+   "src": "lighting",
+   "auto": "pass",
+   "why": "backdrop 0.767"
+  },
+  {
+   "item": "Eye-level frontal portrait camera",
+   "src": "camera",
+   "auto": "pass",
+   "why": "camera z_min ok; camera z_max ok; camera lens_min ok"
+  },
+  {
+   "item": "Neon rim lights: gold, electric cyan, crimson",
+   "src": "lighting / palette",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "Saturated painterly portrait finish",
+   "src": "style",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 5,
+ "auto_total": 5,
+ "visual": ""
+}

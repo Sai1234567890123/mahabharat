@@ -1,0 +1,160 @@
+{
+ "concept_id": "CON-0325",
+ "title": "Vana Parva: luminous white stag with flame antlers before Arjuna",
+ "build_s": 0.6,
+ "coverage": {
+  "forest": {
+   "frac": 0.5409,
+   "cx": 0.566,
+   "cy": 0.386,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.0,
+   "y1": 1.0
+  },
+  "embers": {
+   "frac": 0.0027,
+   "cx": 0.466,
+   "cy": 0.305,
+   "x0": 0.031,
+   "x1": 0.962,
+   "y0": 0.0,
+   "y1": 0.961
+  },
+  "stag": {
+   "frac": 0.0325,
+   "cx": 0.497,
+   "cy": 0.568,
+   "x0": 0.379,
+   "x1": 0.602,
+   "y0": 0.162,
+   "y1": 0.922
+  },
+  "arjuna": {
+   "frac": 0.0543,
+   "cx": 0.183,
+   "cy": 0.729,
+   "x0": 0.113,
+   "x1": 0.245,
+   "y0": 0.391,
+   "y1": 1.0
+  },
+  "moss": {
+   "frac": 0.1899,
+   "cx": 0.505,
+   "cy": 0.89,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.732,
+   "y1": 1.0
+  },
+  "_camera": {
+   "lens": 30.0,
+   "z": 1.0,
+   "pitch": 8.0,
+   "dof": false
+  }
+ },
+ "check_s": 33.9,
+ "render_s": 37.3,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 59.9,
+  "colour": 62.4,
+  "light": 70.7,
+  "shape": 44.4,
+  "cell": [
+   1,
+   3
+  ],
+  "median_cell_score": 18.1,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0059_DdjHJV0h9ay.jpg"
+ },
+ "old_vs_reel": {
+  "score": 44.7,
+  "colour": 36.5,
+  "light": 60.4,
+  "shape": 35.9,
+  "cell": [
+   1,
+   1
+  ],
+  "median_cell_score": 23.9,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0059_DdjHJV0h9ay.jpg"
+ },
+ "vs_old_frame": {
+  "score": 30.8,
+  "colour": 54.7,
+  "light": 32.7,
+  "shape": 0.8,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/concept_frames/CON-0325.jpg"
+ },
+ "target_cell": [
+  1,
+  3
+ ],
+ "vs_target_cell": {
+  "score": 59.9,
+  "colour": 62.4,
+  "light": 70.7,
+  "shape": 44.4,
+  "cell": [
+   1,
+   3
+  ]
+ },
+ "checklist": [
+  {
+   "item": "Luminous white stag with burning ember antlers, centre frame",
+   "src": "description / vfx",
+   "auto": "pass",
+   "why": "stag 0.033"
+  },
+  {
+   "item": "Arjuna small in the foreground, watching the spirit",
+   "src": "hero focus / camera",
+   "auto": "pass",
+   "why": "arjuna 0.054"
+  },
+  {
+   "item": "Dark forest trunks framing the glade (moonlit blue woods)",
+   "src": "description / assets",
+   "auto": "pass",
+   "why": "forest 0.541"
+  },
+  {
+   "item": "Floating fireflies and antler embers",
+   "src": "vfx",
+   "auto": "pass",
+   "why": "embers 0.003"
+  },
+  {
+   "item": "Mossy emerald forest floor with ferns",
+   "src": "palette / assets",
+   "auto": "pass",
+   "why": "moss 0.190"
+  },
+  {
+   "item": "Low-angle reveal of the creature",
+   "src": "camera",
+   "auto": "pass",
+   "why": "camera z_max ok; camera pitch_min ok"
+  },
+  {
+   "item": "Midnight-sapphire moonlit shadow with warm amber-fire emissive accents, painterly stylized 3D",
+   "src": "lighting / style",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "Palette: midnight sapphire, mossy emerald, amber-orange fire, warm moonlit cream",
+   "src": "palette",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 6,
+ "auto_total": 6,
+ "visual": ""
+}

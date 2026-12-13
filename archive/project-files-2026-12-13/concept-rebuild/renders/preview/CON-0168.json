@@ -1,0 +1,175 @@
+{
+ "concept_id": "CON-0168",
+ "title": "Karna before the colossal golden Gada",
+ "build_s": 0.8,
+ "coverage": {
+  "gada": {
+   "frac": 0.1062,
+   "cx": 0.523,
+   "cy": 0.354,
+   "x0": 0.401,
+   "x1": 0.639,
+   "y0": 0.0,
+   "y1": 0.978
+  },
+  "cliff": {
+   "frac": 0.3527,
+   "cx": 0.776,
+   "cy": 0.528,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.0,
+   "y1": 1.0
+  },
+  "flare": {
+   "frac": 0.0175,
+   "cx": 0.441,
+   "cy": 0.337,
+   "x0": 0.31,
+   "x1": 0.633,
+   "y0": 0.073,
+   "y1": 0.508
+  },
+  "trails": {
+   "frac": 0.0068,
+   "cx": 0.553,
+   "cy": 0.58,
+   "x0": 0.505,
+   "x1": 0.599,
+   "y0": 0.207,
+   "y1": 0.978
+  },
+  "karna": {
+   "frac": 0.0035,
+   "cx": 0.226,
+   "cy": 0.819,
+   "x0": 0.204,
+   "x1": 0.266,
+   "y0": 0.749,
+   "y1": 0.888
+  },
+  "clouds": {
+   "frac": 0.0435,
+   "cx": 0.495,
+   "cy": 0.936,
+   "x0": 0.078,
+   "x1": 0.73,
+   "y0": 0.872,
+   "y1": 1.0
+  },
+  "_camera": {
+   "lens": 16.0,
+   "z": 1.0,
+   "pitch": 25.5,
+   "dof": false
+  }
+ },
+ "check_s": 2.1,
+ "render_s": 3.0,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 52.6,
+  "colour": 32.9,
+  "light": 75.5,
+  "shape": 49.0,
+  "cell": [
+   1,
+   9
+  ],
+  "median_cell_score": 25.2,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0034_DgJ5YGwGgQs.jpg"
+ },
+ "old_vs_reel": {
+  "score": 55.6,
+  "colour": 35.1,
+  "light": 66.9,
+  "shape": 66.3,
+  "cell": [
+   3,
+   1
+  ],
+  "median_cell_score": 24.3,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0034_DgJ5YGwGgQs.jpg"
+ },
+ "vs_old_frame": {
+  "score": 31.0,
+  "colour": 32.4,
+  "light": 43.6,
+  "shape": 14.8,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/concept_frames/CON-0168.jpg"
+ },
+ "target_cell": [
+  0,
+  1
+ ],
+ "vs_target_cell": {
+  "score": 23.1,
+  "colour": 54.8,
+  "light": 7.7,
+  "shape": 4.2,
+  "cell": [
+   0,
+   1
+  ]
+ },
+ "checklist": [
+  {
+   "item": "Colossal lotus-crowned golden Gada towering into the sky",
+   "src": "description",
+   "auto": "fail",
+   "why": "gada covers 0.106 < 0.12"
+  },
+  {
+   "item": "Tiny robed figure (Karna) on a foreground cliff at bottom-left",
+   "src": "description",
+   "auto": "pass",
+   "why": "karna 0.004"
+  },
+  {
+   "item": "Foreground cliff / framing temple-carved rock",
+   "src": "description / assets",
+   "auto": "pass",
+   "why": "cliff 0.353"
+  },
+  {
+   "item": "Sunlit cloud tops below",
+   "src": "lighting",
+   "auto": "pass",
+   "why": "clouds 0.043"
+  },
+  {
+   "item": "Starburst solar flare behind the mace head",
+   "src": "lighting",
+   "auto": "pass",
+   "why": "flare 0.018"
+  },
+  {
+   "item": "Glowing solar energy trails streaming down from the head",
+   "src": "vfx",
+   "auto": "pass",
+   "why": "trails 0.007"
+  },
+  {
+   "item": "Steep low-angle upward tilt",
+   "src": "camera",
+   "auto": "pass",
+   "why": "camera pitch_min ok"
+  },
+  {
+   "item": "Burnished gold, antique bronze, sandstone ochre, ivory cloud, sepia-amber sky",
+   "src": "palette",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "Hyper-detailed painterly concept art with ornate relief carving",
+   "src": "style",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 6,
+ "auto_total": 7,
+ "visual": ""
+}

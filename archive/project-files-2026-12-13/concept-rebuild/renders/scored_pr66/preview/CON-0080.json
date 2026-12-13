@@ -1,0 +1,191 @@
+{
+ "concept_id": "CON-0080",
+ "title": "Ground-Spike Radial Knockback Beat",
+ "build_s": 0.9,
+ "coverage": {
+  "debris": {
+   "frac": 0.014,
+   "cx": 0.638,
+   "cy": 0.488,
+   "x0": 0.082,
+   "x1": 1.0,
+   "y0": 0.0,
+   "y1": 0.905
+  },
+  "soldiers": {
+   "frac": 0.0349,
+   "cx": 0.49,
+   "cy": 0.206,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.0,
+   "y1": 0.559
+  },
+  "spikes": {
+   "frac": 0.2003,
+   "cx": 0.518,
+   "cy": 0.81,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.123,
+   "y1": 1.0
+  },
+  "hero": {
+   "frac": 0.0222,
+   "cx": 0.509,
+   "cy": 0.772,
+   "x0": 0.448,
+   "x1": 0.58,
+   "y0": 0.575,
+   "y1": 0.955
+  },
+  "mace": {
+   "frac": 0.006,
+   "cx": 0.498,
+   "cy": 0.916,
+   "x0": 0.473,
+   "x1": 0.527,
+   "y0": 0.765,
+   "y1": 0.989
+  },
+  "ground": {
+   "frac": 0.041,
+   "cx": 0.357,
+   "cy": 0.877,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.81,
+   "y1": 1.0
+  },
+  "cracks": {
+   "frac": 0.0122,
+   "cx": 0.473,
+   "cy": 0.968,
+   "x0": 0.1,
+   "x1": 0.74,
+   "y0": 0.894,
+   "y1": 1.0
+  },
+  "_camera": {
+   "lens": 24.0,
+   "z": 0.8,
+   "pitch": 14.3,
+   "dof": false
+  }
+ },
+ "check_s": 25.8,
+ "render_s": 25.2,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 50.0,
+  "colour": 52.1,
+  "light": 61.1,
+  "shape": 34.7,
+  "cell": [
+   3,
+   5
+  ],
+  "median_cell_score": 33.5,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0027_DdEcUI3Spl7.jpg"
+ },
+ "old_vs_reel": {
+  "score": 42.8,
+  "colour": 20.2,
+  "light": 51.3,
+  "shape": 59.4,
+  "cell": [
+   2,
+   8
+  ],
+  "median_cell_score": 27.6,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0027_DdEcUI3Spl7.jpg"
+ },
+ "vs_old_frame": {
+  "score": 40.2,
+  "colour": 29.9,
+  "light": 48.6,
+  "shape": 42.2,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/concept_frames/CON-0080.jpg"
+ },
+ "target_cell": [
+  2,
+  3
+ ],
+ "vs_target_cell": {
+  "score": 32.1,
+  "colour": 54.9,
+  "light": 28.9,
+  "shape": 9.3,
+  "cell": [
+   2,
+   3
+  ]
+ },
+ "checklist": [
+  {
+   "item": "4-6 foot soldiers launched radially airborne",
+   "src": "description",
+   "auto": "pass",
+   "why": "soldiers 0.035"
+  },
+  {
+   "item": "Jagged low-poly earth-shatter spikes around the impact",
+   "src": "description / assets",
+   "auto": "pass",
+   "why": "spikes 0.200"
+  },
+  {
+   "item": "Heavy hero at the centre of the mace strike",
+   "src": "description",
+   "auto": "pass",
+   "why": "hero 0.022"
+  },
+  {
+   "item": "Mace driven into the ground",
+   "src": "description",
+   "auto": "pass",
+   "why": "mace 0.006"
+  },
+  {
+   "item": "Low wide 24 mm push",
+   "src": "camera",
+   "auto": "pass",
+   "why": "camera lens_max ok; camera z_max ok"
+  },
+  {
+   "item": "2D black/white debris shards and radial shatter lines",
+   "src": "style vfx",
+   "auto": "pass",
+   "why": "debris 0.014; cracks 0.012"
+  },
+  {
+   "item": "Crisp airborne pose arcs read against the sky; spikes act as ground blockers",
+   "src": "lighting",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "Neutral greyblock palette with glossy obsidian hero",
+   "src": "palette / style",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 6,
+ "auto_total": 6,
+ "sanity": {
+  "ok": true,
+  "flags": [],
+  "lum_mean": 0.569,
+  "lum_std": 0.247,
+  "edges": 0.37,
+  "subject_cover": 0.29,
+  "tagged_cover": 0.331
+ },
+ "gate": "fail",
+ "visual": {
+  "6": "partial: flung soldiers read as dark tumbling silhouettes against pale blocks, spikes frame the hero; hero pose reads more as a stand than a slam follow-through",
+  "7": "pass: matte grey blockout city, dark glossy hero, white 2D shards; no yellow accents"
+ }
+}

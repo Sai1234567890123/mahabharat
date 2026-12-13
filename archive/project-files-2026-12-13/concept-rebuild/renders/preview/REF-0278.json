@@ -1,0 +1,163 @@
+{
+ "concept_id": "REF-0278",
+ "title": "String-art Karna with golden Surya halo on a birch panel easel",
+ "build_s": 0.2,
+ "coverage": {
+  "studio": {
+   "frac": 0.3109,
+   "cx": 0.5,
+   "cy": 0.431,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.0,
+   "y1": 1.0
+  },
+  "easel": {
+   "frac": 0.0865,
+   "cx": 0.5,
+   "cy": 0.64,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.0,
+   "y1": 1.0
+  },
+  "panel": {
+   "frac": 0.4761,
+   "cx": 0.495,
+   "cy": 0.512,
+   "x0": 0.05,
+   "x1": 0.95,
+   "y0": 0.163,
+   "y1": 0.85
+  },
+  "halo": {
+   "frac": 0.0322,
+   "cx": 0.499,
+   "cy": 0.336,
+   "x0": 0.196,
+   "x1": 0.804,
+   "y0": 0.166,
+   "y1": 0.508
+  },
+  "armour": {
+   "frac": 0.0357,
+   "cx": 0.498,
+   "cy": 0.446,
+   "x0": 0.14,
+   "x1": 0.86,
+   "y0": 0.288,
+   "y1": 0.558
+  },
+  "dhoti": {
+   "frac": 0.0586,
+   "cx": 0.542,
+   "cy": 0.68,
+   "x0": 0.307,
+   "x1": 0.81,
+   "y0": 0.558,
+   "y1": 0.79
+  },
+  "_camera": {
+   "lens": 50.0,
+   "z": 1.25,
+   "pitch": 0.0,
+   "dof": false
+  }
+ },
+ "check_s": 0.1,
+ "render_s": 1.8,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 57.2,
+  "colour": 74.2,
+  "light": 46.2,
+  "shape": 50.2,
+  "cell": [
+   1,
+   6
+  ],
+  "median_cell_score": 49.2,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0278_DdWkOLdPg9v.jpg"
+ },
+ "target_cell": [
+  8,
+  4
+ ],
+ "vs_target_cell": {
+  "score": 49.2,
+  "colour": 58.0,
+  "light": 70.4,
+  "shape": 14.2,
+  "cell": [
+   8,
+   4
+  ]
+ },
+ "checklist": [
+  {
+   "item": "Golden sun-halo ring of brass thread around the head",
+   "src": "end_beats / palette",
+   "auto": "pass",
+   "why": "halo 0.032"
+  },
+  {
+   "item": "Charcoal criss-crossed chest armour threads",
+   "src": "start_beats / middle_beats",
+   "auto": "pass",
+   "why": "armour 0.036"
+  },
+  {
+   "item": "Crimson / rust / saffron thread dhoti drapery",
+   "src": "middle_beats / palette",
+   "auto": "pass",
+   "why": "dhoti 0.059"
+  },
+  {
+   "item": "Birch-wood panel with brass nails",
+   "src": "art_style",
+   "auto": "pass",
+   "why": "panel 0.476"
+  },
+  {
+   "item": "Framed piece on a wooden studio easel",
+   "src": "end_beats / camera_angle",
+   "auto": "pass",
+   "why": "easel 0.086"
+  },
+  {
+   "item": "Straight-on studio easel angle",
+   "src": "camera_angle",
+   "auto": "pass",
+   "why": "camera pitch_min ok; camera pitch_max ok"
+  },
+  {
+   "item": "Soft warm natural studio daylight with gentle shadows on birch grain",
+   "src": "lighting",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "Birch cream, charcoal black, crimson/vermilion, saffron, brass gold",
+   "src": "palette",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 6,
+ "auto_total": 6,
+ "sanity": {
+  "ok": true,
+  "flags": [],
+  "lum_mean": 0.684,
+  "lum_std": 0.184,
+  "edges": 0.192,
+  "subject_cover": 1.0,
+  "tagged_cover": 1.0
+ },
+ "gate": "pass",
+ "visual": {
+  "6": "pending",
+  "7": "pending"
+ }
+}

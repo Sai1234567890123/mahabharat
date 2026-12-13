@@ -1,0 +1,169 @@
+{
+ "concept_id": "REF-0069",
+ "title": "Vasavi Shakti Strikes Ghatotkacha from the Sky",
+ "build_s": 0.6,
+ "coverage": {
+  "ghatotkacha": {
+   "frac": 0.0135,
+   "cx": 0.489,
+   "cy": 0.254,
+   "x0": 0.33,
+   "x1": 0.581,
+   "y0": 0.107,
+   "y1": 0.376
+  },
+  "beam": {
+   "frac": 0.0284,
+   "cx": 0.412,
+   "cy": 0.457,
+   "x0": 0.212,
+   "x1": 0.704,
+   "y0": 0.288,
+   "y1": 0.658
+  },
+  "sky": {
+   "frac": 0.1738,
+   "cx": 0.478,
+   "cy": 0.447,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.288,
+   "y1": 0.599
+  },
+  "citadel": {
+   "frac": 0.1036,
+   "cx": 0.526,
+   "cy": 0.7,
+   "x0": 0.0,
+   "x1": 0.972,
+   "y0": 0.571,
+   "y1": 0.781
+  },
+  "karna": {
+   "frac": 0.0627,
+   "cx": 0.116,
+   "cy": 0.816,
+   "x0": 0.0,
+   "x1": 0.285,
+   "y0": 0.592,
+   "y1": 1.0
+  },
+  "army": {
+   "frac": 0.0109,
+   "cx": 0.564,
+   "cy": 0.757,
+   "x0": 0.045,
+   "x1": 0.994,
+   "y0": 0.68,
+   "y1": 0.799
+  },
+  "ground": {
+   "frac": 0.1795,
+   "cx": 0.582,
+   "cy": 0.893,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.781,
+   "y1": 1.0
+  },
+  "_camera": {
+   "lens": 24.0,
+   "z": 1.1,
+   "pitch": 22.4,
+   "dof": false
+  }
+ },
+ "check_s": 26.3,
+ "render_s": 27.1,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 59.0,
+  "colour": 56.6,
+  "light": 71.7,
+  "shape": 47.1,
+  "cell": [
+   3,
+   1
+  ],
+  "median_cell_score": 38.8,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0069_DexOu7MMHfK.jpg"
+ },
+ "target_cell": [
+  5,
+  2
+ ],
+ "vs_target_cell": {
+  "score": 42.4,
+  "colour": 59.3,
+  "light": 51.6,
+  "shape": 12.0,
+  "cell": [
+   5,
+   2
+  ]
+ },
+ "checklist": [
+  {
+   "item": "Giant warrior hovering high above (Ghatotkacha)",
+   "src": "middle beats / mahabharata_application",
+   "auto": "pass",
+   "why": "ghatotkacha 0.013"
+  },
+  {
+   "item": "Caster in the dark foreground, arm raised (Karna)",
+   "src": "middle beats",
+   "auto": "pass",
+   "why": "karna 0.063"
+  },
+  {
+   "item": "Rising black smoke beam from the caster's hand",
+   "src": "vfx_elements",
+   "auto": "pass",
+   "why": "beam 0.028"
+  },
+  {
+   "item": "Distant fort spires softened by fog",
+   "src": "start beats / atmosphere",
+   "auto": "pass",
+   "why": "citadel 0.104"
+  },
+  {
+   "item": "Army ranks with crimson banners below",
+   "src": "start beats / palette",
+   "auto": "pass",
+   "why": "army 0.011"
+  },
+  {
+   "item": "Low-angle ominous tilt up",
+   "src": "camera_angle",
+   "auto": "pass",
+   "why": "camera z_max ok; camera pitch_min ok"
+  },
+  {
+   "item": "Overcast diffused slate storm light, muted gold rim highlights",
+   "src": "lighting",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "Desaturated slate teal-grey, tarnished gold, crimson, charcoal",
+   "src": "palette",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 6,
+ "auto_total": 6,
+ "sanity": {
+  "ok": true,
+  "flags": [],
+  "lum_mean": 0.374,
+  "lum_std": 0.177,
+  "edges": 0.071,
+  "subject_cover": 0.219,
+  "tagged_cover": 0.572
+ },
+ "gate": "fail",
+ "visual": {}
+}

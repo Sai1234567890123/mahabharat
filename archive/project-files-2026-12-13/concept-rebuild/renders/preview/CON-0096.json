@@ -1,0 +1,169 @@
+{
+ "concept_id": "CON-0096",
+ "title": "Day 17: Karna at the Sunken Wheel",
+ "build_s": 0.9,
+ "coverage": {
+  "chariot": {
+   "frac": 0.1603,
+   "cx": 0.42,
+   "cy": 0.515,
+   "x0": 0.0,
+   "x1": 0.727,
+   "y0": 0.0,
+   "y1": 0.95
+  },
+  "wheel": {
+   "frac": 0.1558,
+   "cx": 0.243,
+   "cy": 0.57,
+   "x0": 0.0,
+   "x1": 0.577,
+   "y0": 0.168,
+   "y1": 1.0
+  },
+  "karna": {
+   "frac": 0.0557,
+   "cx": 0.524,
+   "cy": 0.729,
+   "x0": 0.411,
+   "x1": 0.608,
+   "y0": 0.397,
+   "y1": 1.0
+  },
+  "smoke": {
+   "frac": 0.1277,
+   "cx": 0.785,
+   "cy": 0.626,
+   "x0": 0.009,
+   "x1": 1.0,
+   "y0": 0.43,
+   "y1": 0.827
+  },
+  "arjuna_chariot": {
+   "frac": 0.0113,
+   "cx": 0.889,
+   "cy": 0.764,
+   "x0": 0.793,
+   "x1": 1.0,
+   "y0": 0.615,
+   "y1": 0.832
+  },
+  "ground": {
+   "frac": 0.1101,
+   "cx": 0.588,
+   "cy": 0.925,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.827,
+   "y1": 1.0
+  },
+  "_camera": {
+   "lens": 30.0,
+   "z": 0.45,
+   "pitch": 12.1,
+   "dof": true
+  }
+ },
+ "check_s": 29.0,
+ "render_s": 29.9,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 34.7,
+  "colour": 66.2,
+  "light": 23.5,
+  "shape": 11.0,
+  "cell": [
+   0,
+   9
+  ],
+  "median_cell_score": 31.7,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0208_DfZDy3dhvoe.jpg"
+ },
+ "old_vs_reel": {
+  "score": 12.0,
+  "colour": 18.6,
+  "light": 15.7,
+  "shape": 0.0,
+  "cell": [
+   0,
+   9
+  ],
+  "median_cell_score": 8.6,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0208_DfZDy3dhvoe.jpg"
+ },
+ "vs_old_frame": {
+  "score": 16.4,
+  "colour": 21.1,
+  "light": 25.9,
+  "shape": 0.0,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/concept_frames/CON-0096.jpg"
+ },
+ "target_cell": [
+  0,
+  6
+ ],
+ "vs_target_cell": {
+  "score": 29.0,
+  "colour": 50.6,
+  "light": 23.0,
+  "shape": 10.8,
+  "cell": [
+   0,
+   6
+  ]
+ },
+ "checklist": [
+  {
+   "item": "Karna straining at the wheel, his final stand",
+   "src": "story",
+   "auto": "pass",
+   "why": "karna 0.056"
+  },
+  {
+   "item": "Sunken chariot wheel half-buried in the mud, foreground",
+   "src": "description / camera",
+   "auto": "pass",
+   "why": "wheel 0.156"
+  },
+  {
+   "item": "Karna's tilted, mired chariot",
+   "src": "assets (krk_chariot_rig)",
+   "auto": "pass",
+   "why": "chariot 0.160"
+  },
+  {
+   "item": "Arjuna's chariot with white horses silhouetted on the horizon (impending doom)",
+   "src": "style shot scale / palette",
+   "auto": "pass",
+   "why": "arjuna_chariot 0.011"
+  },
+  {
+   "item": "Heavy battlefield dust and red-lit smoke plumes",
+   "src": "vfx (battlefield_dust_sim)",
+   "auto": "pass",
+   "why": "smoke 0.128"
+  },
+  {
+   "item": "Low-angle dramatic framing",
+   "src": "camera",
+   "auto": "pass",
+   "why": "camera z_max ok; camera pitch_min ok"
+  },
+  {
+   "item": "Dusky haze pierced by golden-amber shafts, crimson sunset backlight rims",
+   "src": "lighting",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "Ash-grey / ochre / bronze / muted crimson palette, fatalistic stillness",
+   "src": "palette / atmosphere",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 6,
+ "auto_total": 6,
+ "visual": ""
+}

@@ -1,0 +1,169 @@
+{
+ "concept_id": "CON-0172",
+ "title": "Dwaraka Basin From the Watchtowers",
+ "build_s": 4.3,
+ "coverage": {
+  "cliffs": {
+   "frac": 0.2167,
+   "cx": 0.524,
+   "cy": 0.292,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.0,
+   "y1": 0.492
+  },
+  "towers": {
+   "frac": 0.2328,
+   "cx": 0.389,
+   "cy": 0.488,
+   "x0": 0.075,
+   "x1": 0.915,
+   "y0": 0.0,
+   "y1": 1.0
+  },
+  "ground": {
+   "frac": 0.0391,
+   "cx": 0.446,
+   "cy": 0.503,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.425,
+   "y1": 0.799
+  },
+  "city": {
+   "frac": 0.2011,
+   "cx": 0.525,
+   "cy": 0.644,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.425,
+   "y1": 0.799
+  },
+  "arena": {
+   "frac": 0.0138,
+   "cx": 0.642,
+   "cy": 0.612,
+   "x0": 0.53,
+   "x1": 0.743,
+   "y0": 0.57,
+   "y1": 0.67
+  },
+  "wall": {
+   "frac": 0.1681,
+   "cx": 0.532,
+   "cy": 0.893,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.76,
+   "y1": 1.0
+  },
+  "_camera": {
+   "lens": 50.0,
+   "z": 65.0,
+   "pitch": -3.6,
+   "dof": false
+  }
+ },
+ "check_s": 0.3,
+ "render_s": 3.3,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 37.4,
+  "colour": 38.2,
+  "light": 41.3,
+  "shape": 31.7,
+  "cell": [
+   9,
+   9
+  ],
+  "median_cell_score": 35.2,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0044_DgMO9RcxvA9.jpg"
+ },
+ "old_vs_reel": {
+  "score": 31.4,
+  "colour": 32.1,
+  "light": 23.4,
+  "shape": 40.0,
+  "cell": [
+   9,
+   9
+  ],
+  "median_cell_score": 29.3,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0044_DgMO9RcxvA9.jpg"
+ },
+ "vs_old_frame": {
+  "score": 38.8,
+  "colour": 47.1,
+  "light": 42.3,
+  "shape": 25.1,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/concept_frames/CON-0172.jpg"
+ },
+ "target_cell": [
+  5,
+  3
+ ],
+ "vs_target_cell": {
+  "score": 35.1,
+  "colour": 36.2,
+  "light": 40.5,
+  "shape": 27.5,
+  "cell": [
+   5,
+   3
+  ]
+ },
+ "checklist": [
+  {
+   "item": "Dark foreground watchtower pillars framing the left margin",
+   "src": "description / style",
+   "auto": "pass",
+   "why": "towers 0.233"
+  },
+  {
+   "item": "Foreground parapet / outer citadel wall",
+   "src": "description",
+   "auto": "pass",
+   "why": "wall 0.168"
+  },
+  {
+   "item": "Dense low-rise city scatter filling the basin",
+   "src": "description",
+   "auto": "pass",
+   "why": "city 0.201"
+  },
+  {
+   "item": "Amphitheater / arena in the mid-ground",
+   "src": "vfx (depth planes)",
+   "auto": "pass",
+   "why": "arena 0.014"
+  },
+  {
+   "item": "Towering sculpted cliff ridges as the backdrop",
+   "src": "description",
+   "auto": "pass",
+   "why": "cliffs 0.217"
+  },
+  {
+   "item": "Elevated telephoto compressed perspective",
+   "src": "camera",
+   "auto": "pass",
+   "why": "camera lens_min ok; camera z_min ok"
+  },
+  {
+   "item": "Raking golden sun on cliff faces and rooftops, foreground pillars in silhouette",
+   "src": "lighting (style)",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "Layered warm desert dust haze separating the depth planes; sandstone gold, ochre, olive-grey mist",
+   "src": "vfx / palette",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 6,
+ "auto_total": 6,
+ "visual": ""
+}

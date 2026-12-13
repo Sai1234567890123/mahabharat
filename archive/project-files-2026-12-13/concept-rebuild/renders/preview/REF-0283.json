@@ -1,0 +1,154 @@
+{
+ "concept_id": "REF-0283",
+ "title": "Airborne Arjuna looses a star-flared divyastra over sunset clouds",
+ "build_s": 0.5,
+ "coverage": {
+  "barrage": {
+   "frac": 0.0314,
+   "cx": 0.592,
+   "cy": 0.134,
+   "x0": 0.492,
+   "x1": 0.726,
+   "y0": 0.0,
+   "y1": 0.329
+  },
+  "dust_ring": {
+   "frac": 0.0214,
+   "cx": 0.502,
+   "cy": 0.867,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.229,
+   "y1": 0.922
+  },
+  "star_arrow": {
+   "frac": 0.0166,
+   "cx": 0.493,
+   "cy": 0.405,
+   "x0": 0.397,
+   "x1": 0.587,
+   "y0": 0.351,
+   "y1": 0.458
+  },
+  "arjuna": {
+   "frac": 0.0045,
+   "cx": 0.461,
+   "cy": 0.501,
+   "x0": 0.413,
+   "x1": 0.503,
+   "y0": 0.414,
+   "y1": 0.558
+  },
+  "clouds": {
+   "frac": 0.1945,
+   "cx": 0.543,
+   "cy": 0.888,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.696,
+   "y1": 1.0
+  },
+  "_camera": {
+   "lens": 28.0,
+   "z": 0.5,
+   "pitch": 30.5,
+   "dof": false
+  }
+ },
+ "check_s": 25.3,
+ "render_s": 26.0,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 53.0,
+  "colour": 58.9,
+  "light": 48.9,
+  "shape": 50.8,
+  "cell": [
+   8,
+   7
+  ],
+  "median_cell_score": 23.5,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0283_DdjJIxmBsuj.jpg"
+ },
+ "target_cell": [
+  9,
+  7
+ ],
+ "vs_target_cell": {
+  "score": 26.9,
+  "colour": 36.7,
+  "light": 23.9,
+  "shape": 19.0,
+  "cell": [
+   9,
+   7
+  ]
+ },
+ "checklist": [
+  {
+   "item": "Airborne archer (Arjuna) drawing the bow",
+   "src": "middle_beats / end_beats",
+   "auto": "fail",
+   "why": "arjuna covers 0.004 < 0.04"
+  },
+  {
+   "item": "Radiant white-gold star-flared arrow",
+   "src": "middle_beats / vfx_elements",
+   "auto": "pass",
+   "why": "star_arrow 0.017"
+  },
+  {
+   "item": "Multi-beam violet / cyan energy barrage",
+   "src": "end_beats / vfx_elements",
+   "auto": "pass",
+   "why": "barrage 0.031"
+  },
+  {
+   "item": "Volumetric sunset cloudbanks",
+   "src": "art_style / palette",
+   "auto": "fail",
+   "why": "clouds covers 0.195 < 0.2"
+  },
+  {
+   "item": "Golden dust ring",
+   "src": "vfx_elements",
+   "auto": "pass",
+   "why": "dust_ring 0.021"
+  },
+  {
+   "item": "Extreme low-angle hero reveal",
+   "src": "camera_angle",
+   "auto": "pass",
+   "why": "camera pitch_min ok"
+  },
+  {
+   "item": "Golden-hour rim light vs cool steel-blue storm shadows, emissive magenta/cyan/gold accents",
+   "src": "lighting",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "Warm sunset amber, slate storm blue, bronze/gold armour, magenta/cyan/white-gold magic",
+   "src": "palette",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 4,
+ "auto_total": 6,
+ "sanity": {
+  "ok": true,
+  "flags": [],
+  "lum_mean": 0.587,
+  "lum_std": 0.2,
+  "edges": 0.045,
+  "subject_cover": 0.052,
+  "tagged_cover": 0.268
+ },
+ "gate": "fail",
+ "visual": {
+  "6": "pending",
+  "7": "pending"
+ }
+}

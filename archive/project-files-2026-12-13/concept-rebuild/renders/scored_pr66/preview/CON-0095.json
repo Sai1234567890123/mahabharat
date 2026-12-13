@@ -1,0 +1,196 @@
+{
+ "concept_id": "CON-0095",
+ "title": "Karna Solar-Backlit Heroic Portrait",
+ "build_s": 1.3,
+ "coverage": {
+  "chariot": {
+   "frac": 0.2243,
+   "cx": 0.764,
+   "cy": 0.611,
+   "x0": 0.52,
+   "x1": 0.981,
+   "y0": 0.0,
+   "y1": 1.0
+  },
+  "embers": {
+   "frac": 0.0051,
+   "cx": 0.385,
+   "cy": 0.529,
+   "x0": 0.006,
+   "x1": 0.984,
+   "y0": 0.017,
+   "y1": 0.994
+  },
+  "bow": {
+   "frac": 0.0031,
+   "cx": 0.538,
+   "cy": 0.58,
+   "x0": 0.467,
+   "x1": 0.552,
+   "y0": 0.302,
+   "y1": 1.0
+  },
+  "sun": {
+   "frac": 0.0741,
+   "cx": 0.471,
+   "cy": 0.44,
+   "x0": 0.298,
+   "x1": 0.643,
+   "y0": 0.156,
+   "y1": 0.726
+  },
+  "karna": {
+   "frac": 0.0573,
+   "cx": 0.475,
+   "cy": 0.717,
+   "x0": 0.404,
+   "x1": 0.545,
+   "y0": 0.374,
+   "y1": 1.0
+  },
+  "smoke": {
+   "frac": 0.2481,
+   "cx": 0.35,
+   "cy": 0.694,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.402,
+   "y1": 0.939
+  },
+  "crowd": {
+   "frac": 0.0023,
+   "cx": 0.9,
+   "cy": 0.857,
+   "x0": 0.809,
+   "x1": 0.956,
+   "y0": 0.76,
+   "y1": 0.916
+  },
+  "ground": {
+   "frac": 0.0566,
+   "cx": 0.474,
+   "cy": 0.966,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.911,
+   "y1": 1.0
+  },
+  "arrows": {
+   "frac": 0.0106,
+   "cx": 0.243,
+   "cy": 0.568,
+   "x0": 0.0,
+   "x1": 0.586,
+   "y0": 0.318,
+   "y1": 0.715
+  },
+  "_camera": {
+   "lens": 32.0,
+   "z": 0.5,
+   "pitch": 13.6,
+   "dof": false
+  }
+ },
+ "check_s": 25.8,
+ "render_s": 25.8,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 29.0,
+  "colour": 10.7,
+  "light": 55.4,
+  "shape": 19.5,
+  "cell": [
+   0,
+   9
+  ],
+  "median_cell_score": 22.4,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0202_DfHWjset3Vs.jpg"
+ },
+ "old_vs_reel": {
+  "score": 28.3,
+  "colour": 13.3,
+  "light": 51.0,
+  "shape": 19.5,
+  "cell": [
+   0,
+   5
+  ],
+  "median_cell_score": 17.7,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0202_DfHWjset3Vs.jpg"
+ },
+ "vs_old_frame": {
+  "score": 34.8,
+  "colour": 30.9,
+  "light": 39.7,
+  "shape": 33.6,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/concept_frames/CON-0095.jpg"
+ },
+ "target_cell": null,
+ "checklist": [
+  {
+   "item": "Karna medium-wide heroic portrait with his bow",
+   "src": "description / story",
+   "auto": "fail",
+   "why": "karna 0.057; bow covers 0.003 < 0.006"
+  },
+  {
+   "item": "Blazing solar disc backlight behind him",
+   "src": "lighting_plan",
+   "auto": "pass",
+   "why": "sun 0.074"
+  },
+  {
+   "item": "Charcoal battlefield smoke behind",
+   "src": "lighting_plan / palette",
+   "auto": "pass",
+   "why": "smoke 0.248"
+  },
+  {
+   "item": "His chariot behind him",
+   "src": "required_assets",
+   "auto": "pass",
+   "why": "chariot 0.224"
+  },
+  {
+   "item": "Crimson embers and arrow-streak overlays",
+   "src": "required_assets / vfx",
+   "auto": "pass",
+   "why": "embers 0.005; arrows 0.011"
+  },
+  {
+   "item": "Low-angle heroic tilt",
+   "src": "camera_plan",
+   "auto": "pass",
+   "why": "camera z_max ok; camera pitch_min ok"
+  },
+  {
+   "item": "Molten gold / burnt orange backlight with warm rim carving the silhouette; charcoal ash",
+   "src": "lighting_plan / palette",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "Charged, tragic-heroic climax (painterly 2.5D)",
+   "src": "vfx_requirements",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 5,
+ "auto_total": 6,
+ "sanity": {
+  "ok": true,
+  "flags": [],
+  "lum_mean": 0.345,
+  "lum_std": 0.284,
+  "edges": 0.079,
+  "subject_cover": 0.377,
+  "tagged_cover": 0.681
+ },
+ "gate": "fail",
+ "visual": {
+  "6": "partial: molten gold/orange backlit field, crimson embers, charcoal chariot and smoke; the sun disc still sits right behind his head and blooms it out, so the warm rim carving is lost",
+  "7": "partial: low heroic framing beside his chariot with arrow streaks, but Karna is small, cut at the shins and the bow hides against his body (bow 0.3 %, gate fail)"
+ }
+}

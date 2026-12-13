@@ -1,0 +1,166 @@
+{
+ "concept_id": "REF-0197",
+ "title": "Vanavasa Glade: Turquoise Pool and Mossy Rock Shrine",
+ "build_s": 0.5,
+ "coverage": {
+  "ground": {
+   "frac": 0.3468,
+   "cx": 0.504,
+   "cy": 0.501,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.0,
+   "y1": 1.0
+  },
+  "pines": {
+   "frac": 0.5209,
+   "cx": 0.508,
+   "cy": 0.49,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.0,
+   "y1": 1.0
+  },
+  "flowers": {
+   "frac": 0.0012,
+   "cx": 0.458,
+   "cy": 0.518,
+   "x0": 0.073,
+   "x1": 0.855,
+   "y0": 0.379,
+   "y1": 0.715
+  },
+  "pool": {
+   "frac": 0.0871,
+   "cx": 0.464,
+   "cy": 0.542,
+   "x0": 0.207,
+   "x1": 0.793,
+   "y0": 0.392,
+   "y1": 0.712
+  },
+  "rocks": {
+   "frac": 0.0433,
+   "cx": 0.439,
+   "cy": 0.53,
+   "x0": 0.045,
+   "x1": 0.872,
+   "y0": 0.395,
+   "y1": 0.693
+  },
+  "figure": {
+   "frac": 0.0007,
+   "cx": 0.587,
+   "cy": 0.624,
+   "x0": 0.553,
+   "x1": 0.609,
+   "y0": 0.605,
+   "y1": 0.636
+  },
+  "rays": {
+   "frac": 0.1091,
+   "cx": 0.268,
+   "cy": 0.256,
+   "x0": 0.0,
+   "x1": 0.598,
+   "y0": 0.0,
+   "y1": 0.533
+  },
+  "_camera": {
+   "lens": 30.0,
+   "z": 18.0,
+   "pitch": -48.4,
+   "dof": false
+  }
+ },
+ "check_s": 0.4,
+ "render_s": 2.8,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 54.3,
+  "colour": 77.7,
+  "light": 54.4,
+  "shape": 26.9,
+  "cell": [
+   8,
+   4
+  ],
+  "median_cell_score": 53.1,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0197_DdhDAjMs9Bq.jpg"
+ },
+ "target_cell": [
+  7,
+  4
+ ],
+ "vs_target_cell": {
+  "score": 53.7,
+  "colour": 77.0,
+  "light": 53.8,
+  "shape": 26.3,
+  "cell": [
+   7,
+   4
+  ]
+ },
+ "checklist": [
+  {
+   "item": "Clear teal-blue pool in the clearing",
+   "src": "end_beats / palette",
+   "auto": "pass",
+   "why": "pool 0.087"
+  },
+  {
+   "item": "Sunlit mossy rock shrine by the pool",
+   "src": "end_beats",
+   "auto": "pass",
+   "why": "rocks 0.043"
+  },
+  {
+   "item": "Dark pine canopy ringing the clearing",
+   "src": "middle_beats",
+   "auto": "pass",
+   "why": "pines 0.521"
+  },
+  {
+   "item": "Resting figure by the rock shrine",
+   "src": "end_beats",
+   "auto": "pass",
+   "why": "figure 0.001"
+  },
+  {
+   "item": "Elevated three-quarter diorama angle",
+   "src": "camera_angle",
+   "auto": "pass",
+   "why": "camera pitch_max ok"
+  },
+  {
+   "item": "Warm golden sunbeams cutting diagonally through dark pines",
+   "src": "lighting / vfx",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "Deep emerald, gold light, teal water, crimson flower pops, light mist",
+   "src": "palette / atmosphere",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 5,
+ "auto_total": 5,
+ "sanity": {
+  "ok": true,
+  "flags": [],
+  "lum_mean": 0.145,
+  "lum_std": 0.125,
+  "edges": 0.109,
+  "subject_cover": 0.653,
+  "tagged_cover": 1.109
+ },
+ "gate": "pass",
+ "visual": {
+  "5": "pending",
+  "6": "pending"
+ }
+}

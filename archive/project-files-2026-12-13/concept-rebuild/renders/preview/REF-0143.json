@@ -1,0 +1,160 @@
+{
+ "concept_id": "REF-0143",
+ "title": "Chandamama-Style Painted Plate: Krishna and Draupadi in the Garden",
+ "build_s": 0.6,
+ "coverage": {
+  "border": {
+   "frac": 0.2193,
+   "cx": 0.5,
+   "cy": 0.5,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.0,
+   "y1": 1.0
+  },
+  "trees": {
+   "frac": 0.1114,
+   "cx": 0.599,
+   "cy": 0.154,
+   "x0": 0.061,
+   "x1": 0.939,
+   "y0": 0.044,
+   "y1": 0.567
+  },
+  "sky": {
+   "frac": 0.3008,
+   "cx": 0.455,
+   "cy": 0.335,
+   "x0": 0.061,
+   "x1": 0.939,
+   "y0": 0.044,
+   "y1": 0.545
+  },
+  "krishna": {
+   "frac": 0.053,
+   "cx": 0.638,
+   "cy": 0.599,
+   "x0": 0.486,
+   "x1": 0.765,
+   "y0": 0.401,
+   "y1": 0.806
+  },
+  "ground": {
+   "frac": 0.258,
+   "cx": 0.555,
+   "cy": 0.774,
+   "x0": 0.061,
+   "x1": 0.939,
+   "y0": 0.549,
+   "y1": 0.956
+  },
+  "draupadi": {
+   "frac": 0.0575,
+   "cx": 0.173,
+   "cy": 0.713,
+   "x0": 0.061,
+   "x1": 0.346,
+   "y0": 0.552,
+   "y1": 0.878
+  },
+  "_camera": {
+   "lens": 40.0,
+   "z": 1.45,
+   "pitch": -1.1,
+   "dof": false
+  }
+ },
+ "check_s": 27.9,
+ "render_s": 26.8,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 22.8,
+  "colour": 21.6,
+  "light": 20.6,
+  "shape": 26.7,
+  "cell": [
+   5,
+   6
+  ],
+  "median_cell_score": 18.3,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0143_DgDtPHmzfBx.jpg"
+ },
+ "target_cell": [
+  4,
+  5
+ ],
+ "vs_target_cell": {
+  "score": 13.4,
+  "colour": 20.9,
+  "light": 17.4,
+  "shape": 0.0,
+  "cell": [
+   4,
+   5
+  ]
+ },
+ "checklist": [
+  {
+   "item": "Crowned Krishna in classical jewellery as the central figure",
+   "src": "mahabharata_application",
+   "auto": "pass",
+   "why": "krishna 0.053"
+  },
+  {
+   "item": "Kneeling woman in a vermilion saree drape",
+   "src": "mahabharata_application",
+   "auto": "pass",
+   "why": "draupadi 0.058"
+  },
+  {
+   "item": "Emerald-green trees framing the scene",
+   "src": "palette",
+   "auto": "pass",
+   "why": "trees 0.111"
+  },
+  {
+   "item": "Cobalt-blue painted sky",
+   "src": "palette",
+   "auto": "pass",
+   "why": "sky 0.301"
+  },
+  {
+   "item": "Vermilion and antique-gold painted border (full-frame plate)",
+   "src": "shot_scale / palette",
+   "auto": "pass",
+   "why": "border 0.219"
+  },
+  {
+   "item": "Straight-on flat framing",
+   "src": "camera_angle",
+   "auto": "pass",
+   "why": "camera pitch_max ok; camera pitch_min ok"
+  },
+  {
+   "item": "High-saturation painted chiaroscuro, warm gold highlights, jewel-toned shadows",
+   "src": "lighting / style",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "Palette vermilion, antique gold, emerald, ochre skin, cobalt sky",
+   "src": "palette",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 6,
+ "auto_total": 6,
+ "sanity": {
+  "ok": true,
+  "flags": [],
+  "lum_mean": 0.412,
+  "lum_std": 0.178,
+  "edges": 0.108,
+  "subject_cover": 0.441,
+  "tagged_cover": 1.0
+ },
+ "gate": "fail",
+ "visual": {}
+}

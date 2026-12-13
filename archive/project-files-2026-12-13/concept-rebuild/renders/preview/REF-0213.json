@@ -1,0 +1,184 @@
+{
+ "concept_id": "REF-0213",
+ "title": "Violet lightning pillar cracks the runic arena; Arjuna braces with a cyan blade",
+ "build_s": 0.5,
+ "coverage": {
+  "pillar_bolt": {
+   "frac": 0.2456,
+   "cx": 0.518,
+   "cy": 0.309,
+   "x0": 0.263,
+   "x1": 0.844,
+   "y0": 0.0,
+   "y1": 0.646
+  },
+  "villain": {
+   "frac": 0.0212,
+   "cx": 0.645,
+   "cy": 0.09,
+   "x0": 0.525,
+   "x1": 0.743,
+   "y0": 0.0,
+   "y1": 0.191
+  },
+  "temple": {
+   "frac": 0.1073,
+   "cx": 0.19,
+   "cy": 0.428,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.088,
+   "y1": 0.712
+  },
+  "smoke": {
+   "frac": 0.0857,
+   "cx": 0.546,
+   "cy": 0.351,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.154,
+   "y1": 0.486
+  },
+  "ground": {
+   "frac": 0.4621,
+   "cx": 0.55,
+   "cy": 0.733,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.379,
+   "y1": 1.0
+  },
+  "fissures": {
+   "frac": 0.0107,
+   "cx": 0.544,
+   "cy": 0.59,
+   "x0": 0.05,
+   "x1": 0.966,
+   "y0": 0.52,
+   "y1": 0.668
+  },
+  "runes": {
+   "frac": 0.014,
+   "cx": 0.608,
+   "cy": 0.593,
+   "x0": 0.196,
+   "x1": 0.927,
+   "y0": 0.533,
+   "y1": 0.649
+  },
+  "hero": {
+   "frac": 0.0135,
+   "cx": 0.262,
+   "cy": 0.712,
+   "x0": 0.0,
+   "x1": 0.391,
+   "y0": 0.649,
+   "y1": 0.865
+  },
+  "arjuna": {
+   "frac": 0.0
+  },
+  "_camera": {
+   "lens": 26.0,
+   "z": 4.2,
+   "pitch": -9.3,
+   "dof": false
+  }
+ },
+ "check_s": 25.7,
+ "render_s": 26.5,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 41.3,
+  "colour": 39.3,
+  "light": 50.1,
+  "shape": 33.5,
+  "cell": [
+   2,
+   3
+  ],
+  "median_cell_score": 31.1,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0213_Df7X3QrOnUX.jpg"
+ },
+ "target_cell": [
+  2,
+  5
+ ],
+ "vs_target_cell": {
+  "score": 26.8,
+  "colour": 40.1,
+  "light": 25.6,
+  "shape": 12.7,
+  "cell": [
+   2,
+   5
+  ]
+ },
+ "checklist": [
+  {
+   "item": "Colossal vertical violet lightning pillar",
+   "src": "middle_beats / end_beats / vfx_elements",
+   "auto": "pass",
+   "why": "pillar_bolt 0.246"
+  },
+  {
+   "item": "Circular runic arena decal",
+   "src": "end_beats / vfx_elements",
+   "auto": "fail",
+   "why": "runes covers 0.014 < 0.02"
+  },
+  {
+   "item": "Glowing ember-orange lava fissures in the floor",
+   "src": "end_beats / palette",
+   "auto": "pass",
+   "why": "fissures 0.011"
+  },
+  {
+   "item": "Hero with crisp ice-cyan blade trail",
+   "src": "start_beats / palette",
+   "auto": "fail",
+   "why": "hero covers 0.013 < 0.03"
+  },
+  {
+   "item": "Armoured villain hovering above the arena",
+   "src": "end_beats",
+   "auto": "pass",
+   "why": "villain 0.021"
+  },
+  {
+   "item": "Ruined temple colonnade and stone",
+   "src": "start_beats / palette",
+   "auto": "pass",
+   "why": "temple 0.107"
+  },
+  {
+   "item": "Moody twilight stone overpowered by neon violet / cyan bursts and magma glow",
+   "src": "lighting",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "Charcoal stone, obsidian armour, electric violet, ice-cyan, ember-orange",
+   "src": "palette",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 4,
+ "auto_total": 6,
+ "sanity": {
+  "ok": true,
+  "flags": [],
+  "lum_mean": 0.55,
+  "lum_std": 0.259,
+  "edges": 0.083,
+  "subject_cover": 0.412,
+  "tagged_cover": 0.96
+ },
+ "gate": "fail",
+ "visual": {
+  "6": "pending",
+  "7": "pending"
+ }
+}

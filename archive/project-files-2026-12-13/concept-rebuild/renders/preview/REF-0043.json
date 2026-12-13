@@ -1,0 +1,163 @@
+{
+ "concept_id": "REF-0043",
+ "title": "Amba's spectral curse: line / flat colour / composite pass stack",
+ "build_s": 0.0,
+ "coverage": {
+  "red_hand": {
+   "frac": 0.0158,
+   "cx": 0.302,
+   "cy": 0.383,
+   "x0": 0.257,
+   "x1": 0.352,
+   "y0": 0.0,
+   "y1": 0.765
+  },
+  "line_pass": {
+   "frac": 0.2305,
+   "cx": 0.48,
+   "cy": 0.15,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.006,
+   "y1": 0.323
+  },
+  "figure": {
+   "frac": 0.2509,
+   "cx": 0.567,
+   "cy": 0.547,
+   "x0": 0.279,
+   "x1": 0.782,
+   "y0": 0.056,
+   "y1": 1.0
+  },
+  "color_pass": {
+   "frac": 0.2263,
+   "cx": 0.473,
+   "cy": 0.486,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.342,
+   "y1": 0.658
+  },
+  "shards": {
+   "frac": 0.0136,
+   "cx": 0.59,
+   "cy": 0.726,
+   "x0": 0.05,
+   "x1": 0.978,
+   "y0": 0.37,
+   "y1": 0.95
+  },
+  "comp_pass": {
+   "frac": 0.2206,
+   "cx": 0.481,
+   "cy": 0.821,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.677,
+   "y1": 0.994
+  },
+  "_camera": {
+   "lens": 50.0,
+   "z": 0.0,
+   "pitch": 0.0,
+   "dof": false
+  }
+ },
+ "check_s": 0.1,
+ "render_s": 0.5,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 40.5,
+  "colour": 46.9,
+  "light": 56.3,
+  "shape": 14.7,
+  "cell": [
+   1,
+   4
+  ],
+  "median_cell_score": 37.4,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0043_Df45MAqzNAj.jpg"
+ },
+ "target_cell": [
+  0,
+  4
+ ],
+ "vs_target_cell": {
+  "score": 39.7,
+  "colour": 46.9,
+  "light": 54.7,
+  "shape": 13.9,
+  "cell": [
+   0,
+   4
+  ]
+ },
+ "checklist": [
+  {
+   "item": "Top strip: parchment-grey pencil line pass",
+   "src": "animation_style / blender_tasks",
+   "auto": "pass",
+   "why": "line_pass 0.231"
+  },
+  {
+   "item": "Middle strip: flat cel colour pass (icy blue, crimson, orange)",
+   "src": "animation_style / palette",
+   "auto": "pass",
+   "why": "color_pass 0.226"
+  },
+  {
+   "item": "Bottom strip: emerald forest composite pass",
+   "src": "animation_style / lighting",
+   "auto": "pass",
+   "why": "comp_pass 0.221"
+  },
+  {
+   "item": "Pale-haired cursed figure raising a hand (medium close-up)",
+   "src": "start_beats / shot_scale",
+   "auto": "pass",
+   "why": "figure 0.251"
+  },
+  {
+   "item": "Crimson-stained reaching hand",
+   "src": "start_beats / atmosphere",
+   "auto": "pass",
+   "why": "red_hand 0.016"
+  },
+  {
+   "item": "Glowing lime shards / petal burst and black ink crack",
+   "src": "middle_beats / vfx_elements",
+   "auto": "pass",
+   "why": "shards 0.014"
+  },
+  {
+   "item": "Flat unlit middle strip vs moody emerald rim light + additive glow in the bottom strip",
+   "src": "lighting",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "Pencil grey; icy blue / crimson / orange; deep emerald with neon lime",
+   "src": "palette",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 6,
+ "auto_total": 6,
+ "sanity": {
+  "ok": true,
+  "flags": [],
+  "lum_mean": 0.422,
+  "lum_std": 0.316,
+  "edges": 0.184,
+  "subject_cover": 0.958,
+  "tagged_cover": 0.958
+ },
+ "gate": "fail",
+ "visual": {
+  "6": "pass: middle strip is flat unlit emission colour; bottom strip has emerald rim lights, glowing lime shards and bloom",
+  "7": "partial: pencil grey / icy blue-white, crimson, orange / emerald + lime all present; the line pass is flat grey shapes with ink edges, not real pencil linework (no Grease Pencil in the cloud)"
+ }
+}

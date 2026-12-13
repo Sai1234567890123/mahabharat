@@ -1,0 +1,160 @@
+{
+ "concept_id": "CON-0245",
+ "title": "Patala Cave: Glowworm Vault and the Lone Torchlit Figure",
+ "build_s": 0.5,
+ "coverage": {
+  "glowworms": {
+   "frac": 0.3215,
+   "cx": 0.436,
+   "cy": 0.372,
+   "x0": 0.0,
+   "x1": 0.903,
+   "y0": 0.0,
+   "y1": 1.0
+  },
+  "cave": {
+   "frac": 0.604,
+   "cx": 0.525,
+   "cy": 0.528,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.0,
+   "y1": 1.0
+  },
+  "alcove": {
+   "frac": 0.0165,
+   "cx": 0.508,
+   "cy": 0.602,
+   "x0": 0.455,
+   "x1": 0.561,
+   "y0": 0.503,
+   "y1": 0.693
+  },
+  "arjuna": {
+   "frac": 0.0012,
+   "cx": 0.502,
+   "cy": 0.61,
+   "x0": 0.495,
+   "x1": 0.508,
+   "y0": 0.553,
+   "y1": 0.676
+  },
+  "stream": {
+   "frac": 0.0569,
+   "cx": 0.59,
+   "cy": 0.899,
+   "x0": 0.204,
+   "x1": 0.887,
+   "y0": 0.782,
+   "y1": 1.0
+  },
+  "_camera": {
+   "lens": 24.0,
+   "z": 1.1,
+   "pitch": 8.5,
+   "dof": false
+  }
+ },
+ "check_s": 0.5,
+ "render_s": 4.4,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 42.3,
+  "colour": 49.6,
+  "light": 52.6,
+  "shape": 21.6,
+  "cell": [
+   2,
+   2
+  ],
+  "median_cell_score": 39.0,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0312_DcGP40IMqzq.jpg"
+ },
+ "old_vs_reel": {
+  "score": 32.6,
+  "colour": 33.8,
+  "light": 43.0,
+  "shape": 19.2,
+  "cell": [
+   8,
+   9
+  ],
+  "median_cell_score": 22.2,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0312_DcGP40IMqzq.jpg"
+ },
+ "vs_old_frame": {
+  "score": 22.0,
+  "colour": 31.7,
+  "light": 31.1,
+  "shape": 0.0,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/concept_frames/CON-0245.jpg"
+ },
+ "target_cell": [
+  7,
+  4
+ ],
+ "vs_target_cell": {
+  "score": 37.7,
+  "colour": 60.0,
+  "light": 36.5,
+  "shape": 13.2,
+  "cell": [
+   7,
+   4
+  ]
+ },
+ "checklist": [
+  {
+   "item": "Soaring cavern vault of wet dark rock fills the frame",
+   "src": "description / camera",
+   "auto": "pass",
+   "why": "cave 0.604"
+  },
+  {
+   "item": "Dense cyan glowworm pinpoints overhead",
+   "src": "lighting",
+   "auto": "pass",
+   "why": "glowworms 0.322"
+  },
+  {
+   "item": "Tiny silhouetted figure centred on a rocky ledge",
+   "src": "description",
+   "auto": "pass",
+   "why": "arjuna 0.001"
+  },
+  {
+   "item": "Warm amber torchlight alcove behind the figure",
+   "src": "lighting",
+   "auto": "pass",
+   "why": "alcove 0.017"
+  },
+  {
+   "item": "Silky long-exposure stream in the foreground",
+   "src": "camera / vfx",
+   "auto": "pass",
+   "why": "stream 0.057"
+  },
+  {
+   "item": "Low river-level wide lens looking up the stream",
+   "src": "camera",
+   "auto": "pass",
+   "why": "camera lens_max ok; camera z_max ok; camera pitch_min ok"
+  },
+  {
+   "item": "Abyssal black, electric cyan, misty teal, pinpoint amber palette",
+   "src": "lighting palette",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "Hushed, otherworldly scale (figure tiny against the vault)",
+   "src": "story / vfx",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 6,
+ "auto_total": 6,
+ "visual": ""
+}

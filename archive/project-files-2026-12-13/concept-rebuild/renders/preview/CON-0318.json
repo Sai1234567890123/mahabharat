@@ -1,0 +1,145 @@
+{
+ "concept_id": "CON-0318",
+ "title": "Pre-dawn ghat aarti: a line of flames through amber fog",
+ "build_s": 0.3,
+ "coverage": {
+  "ghat": {
+   "frac": 0.8737,
+   "cx": 0.462,
+   "cy": 0.546,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.0,
+   "y1": 1.0
+  },
+  "crowd": {
+   "frac": 0.0201,
+   "cx": 0.642,
+   "cy": 0.381,
+   "x0": 0.235,
+   "x1": 1.0,
+   "y0": 0.0,
+   "y1": 0.821
+  },
+  "flames": {
+   "frac": 0.0043,
+   "cx": 0.576,
+   "cy": 0.44,
+   "x0": 0.364,
+   "x1": 0.777,
+   "y0": 0.19,
+   "y1": 0.676
+  },
+  "fog": {
+   "frac": 1.0,
+   "cx": 0.5,
+   "cy": 0.5,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.0,
+   "y1": 1.0
+  },
+  "_camera": {
+   "lens": 40.0,
+   "z": 34.0,
+   "pitch": -39.9,
+   "dof": false
+  }
+ },
+ "check_s": 0.3,
+ "render_s": 4.7,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 49.2,
+  "colour": 50.6,
+  "light": 46.1,
+  "shape": 51.3,
+  "cell": [
+   1,
+   6
+  ],
+  "median_cell_score": 41.8,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0385_C2wCNOBRTuz.jpg"
+ },
+ "old_vs_reel": {
+  "score": 21.7,
+  "colour": 11.1,
+  "light": 0.0,
+  "shape": 59.5,
+  "cell": [
+   1,
+   1
+  ],
+  "median_cell_score": 20.1,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0385_C2wCNOBRTuz.jpg"
+ },
+ "vs_old_frame": {
+  "score": 23.6,
+  "colour": 5.5,
+  "light": 21.4,
+  "shape": 47.3,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/concept_frames/CON-0318.jpg"
+ },
+ "target_cell": [
+  3,
+  6
+ ],
+ "vs_target_cell": {
+  "score": 45.0,
+  "colour": 47.3,
+  "light": 35.3,
+  "shape": 53.7,
+  "cell": [
+   3,
+   6
+  ]
+ },
+ "checklist": [
+  {
+   "item": "A straight line of 7-9 glowing aarti flames through the mist",
+   "src": "camera / description",
+   "auto": "pass",
+   "why": "flames 0.004"
+  },
+  {
+   "item": "Ghat steps nearly dissolved in the fog",
+   "src": "camera",
+   "auto": "pass",
+   "why": "ghat 0.874"
+  },
+  {
+   "item": "Thick volumetric fog over everything",
+   "src": "lighting / vfx",
+   "auto": "pass",
+   "why": "fog 1.000"
+  },
+  {
+   "item": "Worshippers read only as dark silhouettes by the flames",
+   "src": "style",
+   "auto": "pass",
+   "why": "crowd 0.020"
+  },
+  {
+   "item": "Steep high-altitude drone down-angle",
+   "src": "camera",
+   "auto": "pass",
+   "why": "camera pitch_max ok; camera z_min ok"
+  },
+  {
+   "item": "Warm amber/burnt-ochre fog pierced only by pinpoint orange flame blooms",
+   "src": "lighting",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "Palette: smoky burnt umber, saffron-amber fog gradient, incandescent orange-gold points",
+   "src": "palette",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 5,
+ "auto_total": 5,
+ "visual": ""
+}

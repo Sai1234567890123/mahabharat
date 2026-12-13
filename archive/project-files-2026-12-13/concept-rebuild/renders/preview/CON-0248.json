@@ -1,0 +1,148 @@
+{
+ "concept_id": "CON-0248",
+ "title": "Indrakila: Cliff-top Shrine above the Misty Valley",
+ "build_s": 0.4,
+ "coverage": {
+  "clouds": {
+   "frac": 0.0489,
+   "cx": 0.377,
+   "cy": 0.027,
+   "x0": 0.0,
+   "x1": 0.984,
+   "y0": 0.0,
+   "y1": 0.067
+  },
+  "valley": {
+   "frac": 0.6961,
+   "cx": 0.542,
+   "cy": 0.572,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.073,
+   "y1": 1.0
+  },
+  "shrine": {
+   "frac": 0.0029,
+   "cx": 0.288,
+   "cy": 0.583,
+   "x0": 0.257,
+   "x1": 0.326,
+   "y0": 0.52,
+   "y1": 0.615
+  },
+  "crag": {
+   "frac": 0.0943,
+   "cx": 0.278,
+   "cy": 0.811,
+   "x0": 0.103,
+   "x1": 0.436,
+   "y0": 0.553,
+   "y1": 1.0
+  },
+  "ground": {
+   "frac": 0.0
+  },
+  "_camera": {
+   "lens": 30.0,
+   "z": 205.0,
+   "pitch": -13.3,
+   "dof": false
+  }
+ },
+ "check_s": 0.5,
+ "render_s": 3.8,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 45.6,
+  "colour": 67.9,
+  "light": 37.4,
+  "shape": 29.2,
+  "cell": [
+   9,
+   8
+  ],
+  "median_cell_score": 39.9,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0315_DejdRchorSZ.jpg"
+ },
+ "old_vs_reel": {
+  "score": 38.9,
+  "colour": 47.0,
+  "light": 17.2,
+  "shape": 54.8,
+  "cell": [
+   0,
+   9
+  ],
+  "median_cell_score": 34.6,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0315_DejdRchorSZ.jpg"
+ },
+ "vs_old_frame": {
+  "score": 41.3,
+  "colour": 26.0,
+  "light": 49.2,
+  "shape": 49.8,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/concept_frames/CON-0248.jpg"
+ },
+ "target_cell": [
+  8,
+  2
+ ],
+ "vs_target_cell": {
+  "score": 41.8,
+  "colour": 63.7,
+  "light": 32.2,
+  "shape": 27.4,
+  "cell": [
+   8,
+   2
+  ]
+ },
+ "checklist": [
+  {
+   "item": "Sheer charcoal granite crag dominating one side",
+   "src": "description",
+   "auto": "pass",
+   "why": "crag 0.094"
+  },
+  {
+   "item": "Small white cliff-top shrine, dwarfed by the landscape",
+   "src": "description",
+   "auto": "pass",
+   "why": "shrine 0.003"
+  },
+  {
+   "item": "Endless valley plains with forest below",
+   "src": "description",
+   "auto": "pass",
+   "why": "valley 0.696"
+  },
+  {
+   "item": "Golden cloud deck with crepuscular rays",
+   "src": "lighting",
+   "auto": "pass",
+   "why": "clouds 0.049"
+  },
+  {
+   "item": "High-altitude aerial looking down",
+   "src": "camera",
+   "auto": "pass",
+   "why": "camera z_min ok; camera pitch_max ok; camera lens_max ok"
+  },
+  {
+   "item": "Slate-blue valley mist vs warm amber light",
+   "src": "palette",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "Painterly atmospheric perspective, serene isolation",
+   "src": "style",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 5,
+ "auto_total": 5,
+ "visual": ""
+}

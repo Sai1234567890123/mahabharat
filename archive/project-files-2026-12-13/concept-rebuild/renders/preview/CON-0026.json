@@ -1,0 +1,154 @@
+{
+ "concept_id": "CON-0026",
+ "title": "Curse Crack Propagation on Stone",
+ "build_s": 0.5,
+ "coverage": {
+  "tiles": {
+   "frac": 0.8638,
+   "cx": 0.502,
+   "cy": 0.485,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.0,
+   "y1": 1.0
+  },
+  "ground": {
+   "frac": 0.0063,
+   "cx": 0.536,
+   "cy": 0.533,
+   "x0": 0.028,
+   "x1": 0.862,
+   "y0": 0.0,
+   "y1": 1.0
+  },
+  "cracks": {
+   "frac": 0.1135,
+   "cx": 0.48,
+   "cy": 0.623,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.0,
+   "y1": 1.0
+  },
+  "hero": {
+   "frac": 0.0163,
+   "cx": 0.496,
+   "cy": 0.448,
+   "x0": 0.455,
+   "x1": 0.539,
+   "y0": 0.296,
+   "y1": 0.62
+  },
+  "dust": {
+   "frac": 0.5125,
+   "cx": 0.434,
+   "cy": 0.515,
+   "x0": 0.0,
+   "x1": 0.884,
+   "y0": 0.028,
+   "y1": 1.0
+  },
+  "_camera": {
+   "lens": 28.0,
+   "z": 5.3,
+   "pitch": -53.6,
+   "dof": false
+  }
+ },
+ "check_s": 29.2,
+ "render_s": 61.1,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 39.1,
+  "colour": 52.4,
+  "light": 59.5,
+  "shape": 0.0,
+  "cell": [
+   0,
+   9
+  ],
+  "median_cell_score": 26.4,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0009_Dcvw9xGz6lh.jpg"
+ },
+ "old_vs_reel": {
+  "score": 39.9,
+  "colour": 37.7,
+  "light": 40.5,
+  "shape": 41.8,
+  "cell": [
+   0,
+   9
+  ],
+  "median_cell_score": 23.4,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0009_Dcvw9xGz6lh.jpg"
+ },
+ "vs_old_frame": {
+  "score": 28.0,
+  "colour": 23.7,
+  "light": 51.7,
+  "shape": 5.2,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/concept_frames/CON-0026.jpg"
+ },
+ "target_cell": [
+  1,
+  5
+ ],
+ "vs_target_cell": {
+  "score": 25.6,
+  "colour": 44.3,
+  "light": 22.7,
+  "shape": 7.3,
+  "cell": [
+   1,
+   5
+  ]
+ },
+ "checklist": [
+  {
+   "item": "Standing figure whose feet the cracks run beneath",
+   "src": "description",
+   "auto": "pass",
+   "why": "hero 0.016"
+  },
+  {
+   "item": "Dark spider-webbing shadow fissures",
+   "src": "description / assets",
+   "auto": "pass",
+   "why": "cracks 0.114"
+  },
+  {
+   "item": "Pale sandstone floor tiles",
+   "src": "description / assets",
+   "auto": "pass",
+   "why": "tiles 0.864"
+  },
+  {
+   "item": "Subtle dusty wisps",
+   "src": "lighting / vfx",
+   "auto": "pass",
+   "why": "dust 0.512"
+  },
+  {
+   "item": "Static steep ~60 degree overhead camera",
+   "src": "camera",
+   "auto": "pass",
+   "why": "camera pitch_max ok"
+  },
+  {
+   "item": "Warm sunset light turned eerie by the creeping dark curse",
+   "src": "story / lighting",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "Sunset amber-gold vs pitch-black fissures",
+   "src": "palette",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 5,
+ "auto_total": 5,
+ "visual": ""
+}

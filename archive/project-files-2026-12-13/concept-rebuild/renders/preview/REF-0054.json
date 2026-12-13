@@ -1,0 +1,172 @@
+{
+ "concept_id": "REF-0054",
+ "title": "Divine gold eruption: Krishna above the kneeling armies",
+ "build_s": 2.2,
+ "coverage": {
+  "flags": {
+   "frac": 0.025,
+   "cx": 0.266,
+   "cy": 0.277,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.053,
+   "y1": 0.749
+  },
+  "beams": {
+   "frac": 0.1197,
+   "cx": 0.509,
+   "cy": 0.201,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.0,
+   "y1": 0.508
+  },
+  "clouds": {
+   "frac": 0.2236,
+   "cx": 0.493,
+   "cy": 0.407,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.226,
+   "y1": 0.571
+  },
+  "krishna": {
+   "frac": 0.0322,
+   "cx": 0.501,
+   "cy": 0.545,
+   "x0": 0.346,
+   "x1": 0.654,
+   "y0": 0.395,
+   "y1": 0.655
+  },
+  "army": {
+   "frac": 0.0897,
+   "cx": 0.389,
+   "cy": 0.75,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.596,
+   "y1": 0.912
+  },
+  "ground": {
+   "frac": 0.2465,
+   "cx": 0.531,
+   "cy": 0.861,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.683,
+   "y1": 1.0
+  },
+  "aura": {
+   "frac": 0.3748,
+   "cx": 0.496,
+   "cy": 0.532,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.107,
+   "y1": 0.79
+  },
+  "_camera": {
+   "lens": 28.0,
+   "z": 1.0,
+   "pitch": 13.0,
+   "dof": false
+  }
+ },
+ "check_s": 28.6,
+ "render_s": 29.3,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 36.1,
+  "colour": 31.6,
+  "light": 63.5,
+  "shape": 9.6,
+  "cell": [
+   4,
+   7
+  ],
+  "median_cell_score": 27.2,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0054_De591SfR3__.jpg"
+ },
+ "target_cell": [
+  7,
+  4
+ ],
+ "vs_target_cell": {
+  "score": 28.4,
+  "colour": 29.2,
+  "light": 52.0,
+  "shape": 0.0,
+  "cell": [
+   7,
+   4
+  ]
+ },
+ "checklist": [
+  {
+   "item": "Krishna in saffron-gold silk, centred above the army",
+   "src": "middle_beats / end_beats",
+   "auto": "pass",
+   "why": "krishna 0.032"
+  },
+  {
+   "item": "Blinding warm radial aura / halo behind Krishna",
+   "src": "lighting / vfx_elements",
+   "auto": "pass",
+   "why": "aura 0.375"
+  },
+  {
+   "item": "Kneeling / prostrating armies below",
+   "src": "middle_beats / end_beats",
+   "auto": "pass",
+   "why": "army 0.090"
+  },
+  {
+   "item": "Vermilion war flags fluttering",
+   "src": "end_beats / palette",
+   "auto": "pass",
+   "why": "flags 0.025"
+  },
+  {
+   "item": "Volumetric light beams and golden dust motes",
+   "src": "end_beats / vfx_elements",
+   "auto": "pass",
+   "why": "beams 0.120"
+  },
+  {
+   "item": "Wide heroic low angle",
+   "src": "camera_angle",
+   "auto": "pass",
+   "why": "camera z_max ok; camera pitch_min ok"
+  },
+  {
+   "item": "Stormy overcast amber sky into blinding warm radial backlight",
+   "src": "lighting",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "Dusty ochre, bronze-brown, vermilion, saffron-gold, white-gold highlights",
+   "src": "palette",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 6,
+ "auto_total": 6,
+ "sanity": {
+  "ok": true,
+  "flags": [],
+  "lum_mean": 0.49,
+  "lum_std": 0.24,
+  "edges": 0.147,
+  "subject_cover": 0.641,
+  "tagged_cover": 1.111
+ },
+ "gate": "fail",
+ "visual": {
+  "6": "pending",
+  "7": "pending"
+ }
+}

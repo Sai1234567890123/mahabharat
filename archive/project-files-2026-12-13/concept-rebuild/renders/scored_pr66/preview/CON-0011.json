@@ -1,0 +1,169 @@
+{
+ "concept_id": "CON-0011",
+ "title": "Spinning Uttariya Silk Slash Trail",
+ "build_s": 1.1,
+ "coverage": {
+  "attacker": {
+   "frac": 0.0243,
+   "cx": 0.433,
+   "cy": 0.473,
+   "x0": 0.301,
+   "x1": 0.831,
+   "y0": 0.045,
+   "y1": 0.704
+  },
+  "camp": {
+   "frac": 0.1272,
+   "cx": 0.673,
+   "cy": 0.397,
+   "x0": 0.245,
+   "x1": 1.0,
+   "y0": 0.101,
+   "y1": 0.62
+  },
+  "warrior": {
+   "frac": 0.0285,
+   "cx": 0.528,
+   "cy": 0.592,
+   "x0": 0.448,
+   "x1": 0.696,
+   "y0": 0.246,
+   "y1": 0.849
+  },
+  "ground": {
+   "frac": 0.4914,
+   "cx": 0.454,
+   "cy": 0.738,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.33,
+   "y1": 1.0
+  },
+  "silk": {
+   "frac": 0.0134,
+   "cx": 0.518,
+   "cy": 0.479,
+   "x0": 0.348,
+   "x1": 0.699,
+   "y0": 0.33,
+   "y1": 0.609
+  },
+  "arcs": {
+   "frac": 0.0137,
+   "cx": 0.517,
+   "cy": 0.494,
+   "x0": 0.285,
+   "x1": 0.68,
+   "y0": 0.151,
+   "y1": 0.838
+  },
+  "_camera": {
+   "lens": 35.0,
+   "z": 1.5,
+   "pitch": -3.0,
+   "dof": false
+  }
+ },
+ "check_s": 30.0,
+ "render_s": 31.7,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 51.2,
+  "colour": 63.6,
+  "light": 67.9,
+  "shape": 17.2,
+  "cell": [
+   1,
+   6
+  ],
+  "median_cell_score": 29.3,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0004_DgIYGMptlPV.jpg"
+ },
+ "old_vs_reel": {
+  "score": 28.3,
+  "colour": 16.7,
+  "light": 24.2,
+  "shape": 46.8,
+  "cell": [
+   2,
+   1
+  ],
+  "median_cell_score": 15.4,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0004_DgIYGMptlPV.jpg"
+ },
+ "vs_old_frame": {
+  "score": 2.9,
+  "colour": 8.2,
+  "light": 0.0,
+  "shape": 0.0,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/concept_frames/CON-0011.jpg"
+ },
+ "target_cell": null,
+ "checklist": [
+  {
+   "item": "Warrior silhouette mid-dodge at the centre",
+   "src": "description / assets",
+   "auto": "fail",
+   "why": "warrior covers 0.029 < 0.04"
+  },
+  {
+   "item": "Curved silk uttariya trails spiralling round him",
+   "src": "description / animation",
+   "auto": "fail",
+   "why": "silk covers 0.013 < 0.03"
+  },
+  {
+   "item": "Crisp metallic motion arcs (smear blade trails)",
+   "src": "description / animation",
+   "auto": "pass",
+   "why": "arcs 0.014"
+  },
+  {
+   "item": "Attacker's spear thrust he is dodging",
+   "src": "description",
+   "auto": "pass",
+   "why": "attacker 0.024"
+  },
+  {
+   "item": "Night camp behind (tents, distant torches)",
+   "src": "vfx (nocturnal ambush)",
+   "auto": "pass",
+   "why": "camp 0.127"
+  },
+  {
+   "item": "Oblique 35 mm tight follow",
+   "src": "camera",
+   "auto": "pass",
+   "why": "camera lens_min ok; camera lens_max ok"
+  },
+  {
+   "item": "High-contrast rim light on the spinning silk",
+   "src": "lighting",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "Tense, lethal nocturnal energy, cel-shaded anime look",
+   "src": "vfx / style",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 4,
+ "auto_total": 6,
+ "sanity": {
+  "ok": true,
+  "flags": [],
+  "lum_mean": 0.188,
+  "lum_std": 0.233,
+  "edges": 0.151,
+  "subject_cover": 0.207,
+  "tagged_cover": 0.699
+ },
+ "gate": "fail",
+ "visual": {
+  "6": "pending",
+  "7": "pending"
+ }
+}

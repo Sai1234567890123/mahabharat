@@ -1,0 +1,178 @@
+{
+ "concept_id": "CON-0169",
+ "title": "Rowboat Past the Sunken Guardian, Lily Lagoon",
+ "build_s": 2.0,
+ "coverage": {
+  "trunks": {
+   "frac": 0.1063,
+   "cx": 0.375,
+   "cy": 0.173,
+   "x0": 0.144,
+   "x1": 0.655,
+   "y0": 0.0,
+   "y1": 0.453
+  },
+  "arch": {
+   "frac": 0.0261,
+   "cx": 0.597,
+   "cy": 0.233,
+   "x0": 0.52,
+   "x1": 0.683,
+   "y0": 0.0,
+   "y1": 0.453
+  },
+  "water": {
+   "frac": 0.4897,
+   "cx": 0.502,
+   "cy": 0.515,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.061,
+   "y1": 1.0
+  },
+  "statue": {
+   "frac": 0.0494,
+   "cx": 0.44,
+   "cy": 0.397,
+   "x0": 0.357,
+   "x1": 0.514,
+   "y0": 0.184,
+   "y1": 0.592
+  },
+  "foliage": {
+   "frac": 0.2033,
+   "cx": 0.571,
+   "cy": 0.721,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.285,
+   "y1": 1.0
+  },
+  "lily": {
+   "frac": 0.0502,
+   "cx": 0.437,
+   "cy": 0.729,
+   "x0": 0.006,
+   "x1": 1.0,
+   "y0": 0.296,
+   "y1": 1.0
+  },
+  "boat": {
+   "frac": 0.0231,
+   "cx": 0.474,
+   "cy": 0.794,
+   "x0": 0.373,
+   "x1": 0.574,
+   "y0": 0.682,
+   "y1": 0.911
+  },
+  "_camera": {
+   "lens": 26.0,
+   "z": 15.0,
+   "pitch": -27.1,
+   "dof": false
+  }
+ },
+ "check_s": 1.2,
+ "render_s": 6.4,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 28.6,
+  "colour": 45.2,
+  "light": 15.8,
+  "shape": 24.2,
+  "cell": [
+   3,
+   3
+  ],
+  "median_cell_score": 24.8,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0035_DgMrfcFhEtw.jpg"
+ },
+ "old_vs_reel": {
+  "score": 38.0,
+  "colour": 45.3,
+  "light": 17.9,
+  "shape": 52.8,
+  "cell": [
+   9,
+   5
+  ],
+  "median_cell_score": 34.5,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0035_DgMrfcFhEtw.jpg"
+ },
+ "vs_old_frame": {
+  "score": 20.6,
+  "colour": 34.1,
+  "light": 6.6,
+  "shape": 21.1,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/concept_frames/CON-0169.jpg"
+ },
+ "target_cell": [
+  3,
+  1
+ ],
+ "vs_target_cell": {
+  "score": 28.0,
+  "colour": 45.5,
+  "light": 13.9,
+  "shape": 24.2,
+  "cell": [
+   3,
+   1
+  ]
+ },
+ "checklist": [
+  {
+   "item": "Wooden rowboat gliding on the lagoon",
+   "src": "description",
+   "auto": "pass",
+   "why": "boat 0.023"
+  },
+  {
+   "item": "Sunken moss-covered stone guardian statue",
+   "src": "description",
+   "auto": "pass",
+   "why": "statue 0.049"
+  },
+  {
+   "item": "Ruined stone arch over the lagoon",
+   "src": "description",
+   "auto": "pass",
+   "why": "arch 0.026"
+  },
+  {
+   "item": "Jade lagoon water with floating lily pads",
+   "src": "description / palette",
+   "auto": "pass",
+   "why": "water 0.490; lily 0.050"
+  },
+  {
+   "item": "Foreground foliage framing and background tree trunks",
+   "src": "style / vfx",
+   "auto": "pass",
+   "why": "foliage 0.203; trunks 0.106"
+  },
+  {
+   "item": "Elevated ~45-degree crane angle looking down across the water",
+   "src": "camera",
+   "auto": "pass",
+   "why": "camera pitch_max ok"
+  },
+  {
+   "item": "Dappled golden morning sun from upper right with volumetric mist and god rays",
+   "src": "lighting",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "Jade/emerald water, chartreuse foliage, weathered stone, umber boat wood, pink-white lotus accents",
+   "src": "palette",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 6,
+ "auto_total": 6,
+ "visual": ""
+}

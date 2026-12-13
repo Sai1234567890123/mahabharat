@@ -1,0 +1,174 @@
+{
+ "concept_id": "REF-0163",
+ "title": "Surya's Seven-Horse Chariot Charges before the Colossal Sun",
+ "build_s": 0.7,
+ "coverage": {
+  "embers": {
+   "frac": 0.0056,
+   "cx": 0.467,
+   "cy": 0.411,
+   "x0": 0.0,
+   "x1": 0.994,
+   "y0": 0.013,
+   "y1": 0.702
+  },
+  "sun": {
+   "frac": 0.167,
+   "cx": 0.765,
+   "cy": 0.338,
+   "x0": 0.48,
+   "x1": 1.0,
+   "y0": 0.085,
+   "y1": 0.605
+  },
+  "chariot": {
+   "frac": 0.0567,
+   "cx": 0.785,
+   "cy": 0.522,
+   "x0": 0.324,
+   "x1": 0.966,
+   "y0": 0.339,
+   "y1": 0.639
+  },
+  "karna": {
+   "frac": 0.0004,
+   "cx": 0.812,
+   "cy": 0.499,
+   "x0": 0.788,
+   "x1": 0.838,
+   "y0": 0.489,
+   "y1": 0.514
+  },
+  "horses": {
+   "frac": 0.0229,
+   "cx": 0.359,
+   "cy": 0.599,
+   "x0": 0.128,
+   "x1": 0.575,
+   "y0": 0.552,
+   "y1": 0.652
+  },
+  "ground": {
+   "frac": 0.3752,
+   "cx": 0.505,
+   "cy": 0.813,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.596,
+   "y1": 1.0
+  },
+  "dust": {
+   "frac": 0.1288,
+   "cx": 0.585,
+   "cy": 0.625,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.52,
+   "y1": 0.743
+  },
+  "prominences": {
+   "frac": 0.0
+  },
+  "_camera": {
+   "lens": 22.0,
+   "z": 0.7,
+   "pitch": 10.1,
+   "dof": false
+  }
+ },
+ "check_s": 25.6,
+ "render_s": 88.3,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 41.7,
+  "colour": 41.7,
+  "light": 47.8,
+  "shape": 34.6,
+  "cell": [
+   8,
+   5
+  ],
+  "median_cell_score": 33.9,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0163_DfK6tbYSNHd.jpg"
+ },
+ "target_cell": [
+  2,
+  4
+ ],
+ "vs_target_cell": {
+  "score": 31.1,
+  "colour": 46.4,
+  "light": 20.5,
+  "shape": 25.5,
+  "cell": [
+   2,
+   4
+  ]
+ },
+ "checklist": [
+  {
+   "item": "Colossal churning sun sphere filling the sky",
+   "src": "start_beats / vfx",
+   "auto": "fail",
+   "why": "sun covers 0.167 < 0.25"
+  },
+  {
+   "item": "Seven galloping horses",
+   "src": "start_beats",
+   "auto": "fail",
+   "why": "horses covers 0.023 < 0.04"
+  },
+  {
+   "item": "Blazing golden chariot with its rider",
+   "src": "start_beats",
+   "auto": "fail",
+   "why": "chariot 0.057; karna covers 0.000 < 0.01"
+  },
+  {
+   "item": "Hoof / wheel dust plumes",
+   "src": "vfx_elements",
+   "auto": "pass",
+   "why": "dust 0.129"
+  },
+  {
+   "item": "Glowing embers",
+   "src": "vfx_elements",
+   "auto": "pass",
+   "why": "embers 0.006"
+  },
+  {
+   "item": "Solar prominences curling off the sun",
+   "src": "middle_beats",
+   "auto": "fail",
+   "why": "prominences covers 0.000 < 0.005"
+  },
+  {
+   "item": "Low-angle heroic wide",
+   "src": "camera_angle",
+   "auto": "pass",
+   "why": "camera z_max ok; camera pitch_min ok"
+  },
+  {
+   "item": "Molten orange-gold backlight, rim-lit horses and dust, dark slate-indigo sky corner",
+   "src": "lighting / palette",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 3,
+ "auto_total": 7,
+ "sanity": {
+  "ok": true,
+  "flags": [],
+  "lum_mean": 0.276,
+  "lum_std": 0.285,
+  "edges": 0.108,
+  "subject_cover": 0.253,
+  "tagged_cover": 0.757
+ },
+ "gate": "fail",
+ "visual": {
+  "7": "pending"
+ }
+}

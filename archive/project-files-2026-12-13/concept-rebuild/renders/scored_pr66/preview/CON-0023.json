@@ -1,0 +1,145 @@
+{
+ "concept_id": "CON-0023",
+ "title": "Golden Astra Eye-Leading Trail",
+ "build_s": 0.6,
+ "coverage": {
+  "trail": {
+   "frac": 0.0307,
+   "cx": 0.539,
+   "cy": 0.258,
+   "x0": 0.42,
+   "x1": 0.599,
+   "y0": 0.0,
+   "y1": 0.709
+  },
+  "cliffs": {
+   "frac": 0.0592,
+   "cx": 0.834,
+   "cy": 0.762,
+   "x0": 0.386,
+   "x1": 1.0,
+   "y0": 0.374,
+   "y1": 1.0
+  },
+  "hero": {
+   "frac": 0.0555,
+   "cx": 0.347,
+   "cy": 0.829,
+   "x0": 0.122,
+   "x1": 0.498,
+   "y0": 0.581,
+   "y1": 1.0
+  },
+  "storm": {
+   "frac": 0.7352,
+   "cx": 0.498,
+   "cy": 0.442,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.0,
+   "y1": 1.0
+  },
+  "_camera": {
+   "lens": 24.0,
+   "z": 0.9,
+   "pitch": 26.0,
+   "dof": true
+  }
+ },
+ "check_s": 25.7,
+ "render_s": 25.7,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 57.5,
+  "colour": 73.6,
+  "light": 72.5,
+  "shape": 21.3,
+  "cell": [
+   2,
+   4
+  ],
+  "median_cell_score": 38.2,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0008_DdTgmcXhVrp.jpg"
+ },
+ "old_vs_reel": {
+  "score": 50.6,
+  "colour": 66.0,
+  "light": 31.7,
+  "shape": 54.5,
+  "cell": [
+   8,
+   8
+  ],
+  "median_cell_score": 29.4,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0008_DdTgmcXhVrp.jpg"
+ },
+ "vs_old_frame": {
+  "score": 28.8,
+  "colour": 27.6,
+  "light": 22.2,
+  "shape": 38.1,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/concept_frames/CON-0023.jpg"
+ },
+ "target_cell": null,
+ "checklist": [
+  {
+   "item": "Hero seen over the shoulder, drawing the bow",
+   "src": "description",
+   "auto": "pass",
+   "why": "hero 0.056"
+  },
+  {
+   "item": "Glowing golden bow/arrow trail arcing up into the sky",
+   "src": "description / assets",
+   "auto": "pass",
+   "why": "trail 0.031"
+  },
+  {
+   "item": "Swirling storm mist sky",
+   "src": "description / assets / vfx",
+   "auto": "pass",
+   "why": "storm 0.735"
+  },
+  {
+   "item": "Jagged cliffs over dark water",
+   "src": "style atmosphere",
+   "auto": "pass",
+   "why": "cliffs 0.059"
+  },
+  {
+   "item": "Steep upward 24 mm OTS",
+   "src": "camera",
+   "auto": "pass",
+   "why": "camera lens_max ok; camera pitch_min ok"
+  },
+  {
+   "item": "Cold desaturated slate background vs bright gold foreground arc",
+   "src": "lighting",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "Apocalyptic, misty, mythic boss-climax mood",
+   "src": "vfx / style",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 5,
+ "auto_total": 5,
+ "sanity": {
+  "ok": true,
+  "flags": [],
+  "lum_mean": 0.447,
+  "lum_std": 0.18,
+  "edges": 0.059,
+  "subject_cover": 0.881,
+  "tagged_cover": 0.881
+ },
+ "gate": "pass",
+ "visual": {
+  "5": "pass: cold slate storm sky and dark crags vs a bright gold trail and warm rim on the archer",
+  "6": "partial: misty slate storm reads, but the trail is one hook-shaped stroke rather than a swirling vortex, no water visible from this steep angle and the hero is a small OTS figure at frame bottom"
+ }
+}

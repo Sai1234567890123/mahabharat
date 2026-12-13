@@ -1,0 +1,169 @@
+{
+ "concept_id": "CON-0090",
+ "title": "Anamorphic Flare Hand-Charge Beat",
+ "build_s": 0.6,
+ "coverage": {
+  "bow": {
+   "frac": 0.0318,
+   "cx": 0.187,
+   "cy": 0.515,
+   "x0": 0.094,
+   "x1": 0.599,
+   "y0": 0.0,
+   "y1": 1.0
+  },
+  "flare": {
+   "frac": 0.0286,
+   "cx": 0.312,
+   "cy": 0.378,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.0,
+   "y1": 1.0
+  },
+  "krishna": {
+   "frac": 0.1627,
+   "cx": 0.512,
+   "cy": 0.538,
+   "x0": 0.204,
+   "x1": 0.702,
+   "y0": 0.0,
+   "y1": 1.0
+  },
+  "embers": {
+   "frac": 0.0013,
+   "cx": 0.472,
+   "cy": 0.534,
+   "x0": 0.003,
+   "x1": 0.875,
+   "y0": 0.117,
+   "y1": 0.961
+  },
+  "rings": {
+   "frac": 0.0878,
+   "cx": 0.468,
+   "cy": 0.367,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.196,
+   "y1": 0.832
+  },
+  "ground": {
+   "frac": 0.2151,
+   "cx": 0.517,
+   "cy": 0.861,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.721,
+   "y1": 1.0
+  },
+  "_camera": {
+   "lens": 50.0,
+   "z": 0.92,
+   "pitch": 4.8,
+   "dof": true
+  }
+ },
+ "check_s": 36.4,
+ "render_s": 40.8,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 48.5,
+  "colour": 55.8,
+  "light": 62.3,
+  "shape": 23.9,
+  "cell": [
+   3,
+   6
+  ],
+  "median_cell_score": 25.4,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0030_DgGICr2t6cB.jpg"
+ },
+ "old_vs_reel": {
+  "score": 39.8,
+  "colour": 37.8,
+  "light": 51.3,
+  "shape": 28.6,
+  "cell": [
+   0,
+   0
+  ],
+  "median_cell_score": 28.0,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0030_DgGICr2t6cB.jpg"
+ },
+ "vs_old_frame": {
+  "score": 16.8,
+  "colour": 29.2,
+  "light": 18.9,
+  "shape": 0.0,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/concept_frames/CON-0090.jpg"
+ },
+ "target_cell": [
+  2,
+  8
+ ],
+ "vs_target_cell": {
+  "score": 29.9,
+  "colour": 54.3,
+  "light": 31.2,
+  "shape": 0.0,
+  "cell": [
+   2,
+   8
+  ]
+ },
+ "checklist": [
+  {
+   "item": "Krishna at full draw, the frame before release",
+   "src": "description",
+   "auto": "pass",
+   "why": "krishna 0.163"
+  },
+  {
+   "item": "Bow and gripping bow-hand in a tight CU",
+   "src": "description / camera",
+   "auto": "pass",
+   "why": "bow 0.032"
+  },
+  {
+   "item": "Thin horizontal + vertical anamorphic streak flare from the bow grip",
+   "src": "description / lighting",
+   "auto": "pass",
+   "why": "flare 0.029"
+  },
+  {
+   "item": "Cyan / magenta energy rings charging around him",
+   "src": "style vfx",
+   "auto": "pass",
+   "why": "rings 0.088"
+  },
+  {
+   "item": "Rising golden aura embers",
+   "src": "animation / vfx",
+   "auto": "pass",
+   "why": "embers 0.001"
+  },
+  {
+   "item": "Tight hand/weapon CU, medium-low",
+   "src": "camera",
+   "auto": "pass",
+   "why": "camera lens_min ok; camera pitch_min ok"
+  },
+  {
+   "item": "Dark crimson arena lit by cyan/magenta/white flare and golden aura",
+   "src": "lighting / palette",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "Dark-shaded stylised 3D with additive 2D flares (glare compositor)",
+   "src": "style / assets",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 6,
+ "auto_total": 6,
+ "visual": ""
+}

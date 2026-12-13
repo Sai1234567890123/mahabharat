@@ -1,0 +1,166 @@
+{
+ "concept_id": "REF-0155",
+ "title": "Golden dawn fog over Kurukshetra: lone warrior among glowing planted spears",
+ "build_s": 0.5,
+ "coverage": {
+  "trees": {
+   "frac": 0.1279,
+   "cx": 0.578,
+   "cy": 0.33,
+   "x0": 0.073,
+   "x1": 1.0,
+   "y0": 0.0,
+   "y1": 0.627
+  },
+  "markers": {
+   "frac": 0.0196,
+   "cx": 0.419,
+   "cy": 0.603,
+   "x0": 0.061,
+   "x1": 0.899,
+   "y0": 0.524,
+   "y1": 0.734
+  },
+  "warrior": {
+   "frac": 0.004,
+   "cx": 0.543,
+   "cy": 0.589,
+   "x0": 0.514,
+   "x1": 0.57,
+   "y0": 0.536,
+   "y1": 0.643
+  },
+  "ground": {
+   "frac": 0.411,
+   "cx": 0.501,
+   "cy": 0.792,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.555,
+   "y1": 1.0
+  },
+  "petals": {
+   "frac": 0.0052,
+   "cx": 0.52,
+   "cy": 0.693,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.574,
+   "y1": 0.85
+  },
+  "rays": {
+   "frac": 0.4752,
+   "cx": 0.529,
+   "cy": 0.425,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.0,
+   "y1": 0.843
+  },
+  "arjuna": {
+   "frac": 0.0
+  },
+  "_camera": {
+   "lens": 28.0,
+   "z": 1.6,
+   "pitch": 3.6,
+   "dof": false
+  }
+ },
+ "check_s": 25.3,
+ "render_s": 25.8,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 19.5,
+  "colour": 14.0,
+  "light": 39.3,
+  "shape": 2.9,
+  "cell": [
+   0,
+   7
+  ],
+  "median_cell_score": 12.4,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0155_DfSvi3DzJHe.jpg"
+ },
+ "target_cell": [
+  2,
+  5
+ ],
+ "vs_target_cell": {
+  "score": 10.4,
+  "colour": 19.6,
+  "light": 7.8,
+  "shape": 2.9,
+  "cell": [
+   2,
+   5
+  ]
+ },
+ "checklist": [
+  {
+   "item": "Tiny human-scale figure in a vast misty landscape",
+   "src": "shot_scale",
+   "auto": "pass",
+   "why": "warrior 0.004"
+  },
+  {
+   "item": "Planted spears / swords with glowing markers (battlefield graveyard)",
+   "src": "end_beats",
+   "auto": "pass",
+   "why": "markers 0.020"
+  },
+  {
+   "item": "Red petals / ember drift",
+   "src": "vfx_elements / end_beats",
+   "auto": "pass",
+   "why": "petals 0.005"
+  },
+  {
+   "item": "Volumetric god-rays through drifting fog banks",
+   "src": "vfx_elements / lighting",
+   "auto": "pass",
+   "why": "rays 0.475"
+  },
+  {
+   "item": "Dark tree trunks framing the misty field",
+   "src": "end_beats / mahabharata_application",
+   "auto": "pass",
+   "why": "trees 0.128"
+  },
+  {
+   "item": "Wide eye-level misty composition",
+   "src": "camera_angle",
+   "auto": "pass",
+   "why": "camera z_max ok; camera lens_max ok"
+  },
+  {
+   "item": "Warm golden dawn fog lighting",
+   "src": "lighting",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "Golden dawn amber with dark olive trees and red petal accents",
+   "src": "palette",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 6,
+ "auto_total": 6,
+ "sanity": {
+  "ok": true,
+  "flags": [],
+  "lum_mean": 0.373,
+  "lum_std": 0.183,
+  "edges": 0.091,
+  "subject_cover": 0.157,
+  "tagged_cover": 1.043
+ },
+ "gate": "fail",
+ "visual": {
+  "6": "pending",
+  "7": "pending"
+ }
+}

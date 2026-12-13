@@ -1,0 +1,169 @@
+{
+ "concept_id": "CON-0328",
+ "title": "Knockback into counter-attack: Krishna charges through dust and cyan lightning",
+ "build_s": 0.6,
+ "coverage": {
+  "arena": {
+   "frac": 0.4973,
+   "cx": 0.59,
+   "cy": 0.623,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.0,
+   "y1": 1.0
+  },
+  "dust": {
+   "frac": 0.3471,
+   "cx": 0.417,
+   "cy": 0.321,
+   "x0": 0.053,
+   "x1": 0.84,
+   "y0": 0.0,
+   "y1": 0.754
+  },
+  "foe": {
+   "frac": 0.069,
+   "cx": 0.393,
+   "cy": 0.209,
+   "x0": 0.304,
+   "x1": 0.511,
+   "y0": 0.0,
+   "y1": 0.531
+  },
+  "door": {
+   "frac": 0.0326,
+   "cx": 0.032,
+   "cy": 0.769,
+   "x0": 0.0,
+   "x1": 0.085,
+   "y0": 0.453,
+   "y1": 1.0
+  },
+  "krishna": {
+   "frac": 0.0423,
+   "cx": 0.661,
+   "cy": 0.708,
+   "x0": 0.552,
+   "x1": 0.846,
+   "y0": 0.497,
+   "y1": 0.933
+  },
+  "lightning": {
+   "frac": 0.0118,
+   "cx": 0.505,
+   "cy": 0.791,
+   "x0": 0.122,
+   "x1": 0.784,
+   "y0": 0.659,
+   "y1": 1.0
+  },
+  "_camera": {
+   "lens": 26.0,
+   "z": 0.7,
+   "pitch": 12.0,
+   "dof": false
+  }
+ },
+ "check_s": 1.5,
+ "render_s": 4.4,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 51.2,
+  "colour": 47.2,
+  "light": 53.8,
+  "shape": 52.9,
+  "cell": [
+   2,
+   0
+  ],
+  "median_cell_score": 28.1,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0079_Df5EEL2xNaY.jpg"
+ },
+ "old_vs_reel": {
+  "score": 46.5,
+  "colour": 32.6,
+  "light": 67.9,
+  "shape": 37.9,
+  "cell": [
+   2,
+   1
+  ],
+  "median_cell_score": 18.2,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0079_Df5EEL2xNaY.jpg"
+ },
+ "vs_old_frame": {
+  "score": 28.4,
+  "colour": 24.2,
+  "light": 42.2,
+  "shape": 17.2,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/concept_frames/CON-0328.jpg"
+ },
+ "target_cell": [
+  0,
+  8
+ ],
+ "vs_target_cell": {
+  "score": 27.3,
+  "colour": 54.3,
+  "light": 23.6,
+  "shape": 0.0,
+  "cell": [
+   0,
+   8
+  ]
+ },
+ "checklist": [
+  {
+   "item": "Krishna charging with a crimson cape, cyan lightning around him",
+   "src": "hero focus / palette",
+   "auto": "pass",
+   "why": "krishna 0.042"
+  },
+  {
+   "item": "Armoured foe tumbling past the camera in the foreground",
+   "src": "description / camera",
+   "auto": "pass",
+   "why": "foe 0.069"
+  },
+  {
+   "item": "Rolling brown impact dust cloud",
+   "src": "vfx",
+   "auto": "pass",
+   "why": "dust 0.347"
+  },
+  {
+   "item": "Jagged cyan lightning arcs",
+   "src": "vfx",
+   "auto": "pass",
+   "why": "lightning 0.012"
+  },
+  {
+   "item": "Warm amber-orange doorway glow on the left of the dark arena",
+   "src": "lighting",
+   "auto": "pass",
+   "why": "door 0.033"
+  },
+  {
+   "item": "Dark smoky stone arena walls",
+   "src": "description / palette",
+   "auto": "pass",
+   "why": "arena 0.497"
+  },
+  {
+   "item": "Tilted low Dutch angle",
+   "src": "camera",
+   "auto": "pass",
+   "why": "camera z_max ok; camera pitch_min ok"
+  },
+  {
+   "item": "Charcoal arena, earthy brown dust, crimson cape, electric cyan + amber accents, inked cel look",
+   "src": "lighting / palette / style",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 7,
+ "auto_total": 7,
+ "visual": ""
+}

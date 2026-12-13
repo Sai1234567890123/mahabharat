@@ -1,0 +1,156 @@
+{
+ "concept_id": "REF-0275",
+ "title": "Krishna Blows the Panchajanya before the Army",
+ "build_s": 0.9,
+ "coverage": {
+  "banners": {
+   "frac": 0.0685,
+   "cx": 0.524,
+   "cy": 0.399,
+   "x0": 0.05,
+   "x1": 1.0,
+   "y0": 0.276,
+   "y1": 0.696
+  },
+  "krishna": {
+   "frac": 0.089,
+   "cx": 0.475,
+   "cy": 0.739,
+   "x0": 0.263,
+   "x1": 0.637,
+   "y0": 0.48,
+   "y1": 1.0
+  },
+  "conch": {
+   "frac": 0.0022,
+   "cx": 0.497,
+   "cy": 0.547,
+   "x0": 0.464,
+   "x1": 0.531,
+   "y0": 0.53,
+   "y1": 0.564
+  },
+  "army": {
+   "frac": 0.0565,
+   "cx": 0.442,
+   "cy": 0.623,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.542,
+   "y1": 0.708
+  },
+  "ground": {
+   "frac": 0.2808,
+   "cx": 0.512,
+   "cy": 0.834,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.608,
+   "y1": 1.0
+  },
+  "dust": {
+   "frac": 0.1965,
+   "cx": 0.649,
+   "cy": 0.593,
+   "x0": 0.123,
+   "x1": 1.0,
+   "y0": 0.433,
+   "y1": 0.755
+  },
+  "_camera": {
+   "lens": 35.0,
+   "z": 1.35,
+   "pitch": 5.8,
+   "dof": false
+  }
+ },
+ "check_s": 28.5,
+ "render_s": 28.0,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 45.0,
+  "colour": 56.6,
+  "light": 63.4,
+  "shape": 9.8,
+  "cell": [
+   3,
+   0
+  ],
+  "median_cell_score": 30.6,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0275_Ded_zTQzTIT.jpg"
+ },
+ "target_cell": [
+  5,
+  0
+ ],
+ "vs_target_cell": {
+  "score": 29.9,
+  "colour": 53.4,
+  "light": 20.8,
+  "shape": 13.2,
+  "cell": [
+   5,
+   0
+  ]
+ },
+ "checklist": [
+  {
+   "item": "Krishna raising the conch to his lips, medium shot",
+   "src": "start_beats / end_beats",
+   "auto": "pass",
+   "why": "krishna 0.089"
+  },
+  {
+   "item": "White Panchajanya conch",
+   "src": "start_beats",
+   "auto": "pass",
+   "why": "conch 0.002"
+  },
+  {
+   "item": "Massed army phalanx behind",
+   "src": "start_beats",
+   "auto": "pass",
+   "why": "army 0.057"
+  },
+  {
+   "item": "Crimson / blue battle banners",
+   "src": "palette",
+   "auto": "pass",
+   "why": "banners 0.069"
+  },
+  {
+   "item": "Dusty Kurukshetra air / sunset bloom",
+   "src": "vfx_elements",
+   "auto": "pass",
+   "why": "dust 0.197"
+  },
+  {
+   "item": "Eye-level / slightly low heroic",
+   "src": "camera_angle",
+   "auto": "pass",
+   "why": "camera pitch_min ok; camera pitch_max ok"
+  },
+  {
+   "item": "Blazing golden sunset key, sapphire skin, brass gold, ochre dust, charcoal shadows; photoreal",
+   "src": "lighting / palette",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 6,
+ "auto_total": 6,
+ "sanity": {
+  "ok": true,
+  "flags": [],
+  "lum_mean": 0.285,
+  "lum_std": 0.266,
+  "edges": 0.072,
+  "subject_cover": 0.216,
+  "tagged_cover": 0.694
+ },
+ "gate": "fail",
+ "visual": {
+  "6": "pending"
+ }
+}

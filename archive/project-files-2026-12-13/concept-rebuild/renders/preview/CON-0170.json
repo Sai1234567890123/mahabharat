@@ -1,0 +1,169 @@
+{
+ "concept_id": "CON-0170",
+ "title": "Lone Vigil at the Jaali Bonfire, Night Ghat",
+ "build_s": 1.5,
+ "coverage": {
+  "buildings": {
+   "frac": 0.4545,
+   "cx": 0.542,
+   "cy": 0.267,
+   "x0": 0.066,
+   "x1": 1.0,
+   "y0": 0.0,
+   "y1": 0.609
+  },
+  "jaali": {
+   "frac": 0.1388,
+   "cx": 0.479,
+   "cy": 0.598,
+   "x0": 0.129,
+   "x1": 0.834,
+   "y0": 0.43,
+   "y1": 0.81
+  },
+  "crowd": {
+   "frac": 0.0149,
+   "cx": 0.494,
+   "cy": 0.528,
+   "x0": 0.013,
+   "x1": 0.947,
+   "y0": 0.469,
+   "y1": 0.581
+  },
+  "fire": {
+   "frac": 0.004,
+   "cx": 0.533,
+   "cy": 0.606,
+   "x0": 0.508,
+   "x1": 0.558,
+   "y0": 0.531,
+   "y1": 0.648
+  },
+  "arjuna": {
+   "frac": 0.0077,
+   "cx": 0.359,
+   "cy": 0.657,
+   "x0": 0.317,
+   "x1": 0.389,
+   "y0": 0.536,
+   "y1": 0.737
+  },
+  "ground": {
+   "frac": 0.3251,
+   "cx": 0.5,
+   "cy": 0.832,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.553,
+   "y1": 1.0
+  },
+  "_camera": {
+   "lens": 26.0,
+   "z": 1.3,
+   "pitch": 1.5,
+   "dof": false
+  }
+ },
+ "check_s": 2.2,
+ "render_s": 8.2,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 42.9,
+  "colour": 48.1,
+  "light": 50.0,
+  "shape": 28.5,
+  "cell": [
+   1,
+   3
+  ],
+  "median_cell_score": 29.4,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0041_Dephki1sP6I.jpg"
+ },
+ "old_vs_reel": {
+  "score": 45.1,
+  "colour": 41.0,
+  "light": 62.3,
+  "shape": 29.8,
+  "cell": [
+   1,
+   9
+  ],
+  "median_cell_score": 22.4,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0041_Dephki1sP6I.jpg"
+ },
+ "vs_old_frame": {
+  "score": 21.6,
+  "colour": 40.4,
+  "light": 21.4,
+  "shape": 0.0,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/concept_frames/CON-0170.jpg"
+ },
+ "target_cell": [
+  3,
+  3
+ ],
+ "vs_target_cell": {
+  "score": 42.4,
+  "colour": 51.1,
+  "light": 49.0,
+  "shape": 24.7,
+  "cell": [
+   3,
+   3
+  ]
+ },
+ "checklist": [
+  {
+   "item": "Lone seated figure beside the fire",
+   "src": "description",
+   "auto": "pass",
+   "why": "arjuna 0.008"
+  },
+  {
+   "item": "Open ground bonfire, blazing amber core",
+   "src": "description / lighting",
+   "auto": "pass",
+   "why": "fire 0.004"
+  },
+  {
+   "item": "Carved jaali-lattice stone enclosure",
+   "src": "description",
+   "auto": "pass",
+   "why": "jaali 0.139"
+  },
+  {
+   "item": "Pilgrim crowd silhouettes behind",
+   "src": "description",
+   "auto": "pass",
+   "why": "crowd 0.015"
+  },
+  {
+   "item": "Multi-storey ghat buildings receding behind",
+   "src": "description",
+   "auto": "pass",
+   "why": "buildings 0.455"
+  },
+  {
+   "item": "Slightly low eye-level wide framing",
+   "src": "camera",
+   "auto": "pass",
+   "why": "camera z_max ok; camera lens_max ok"
+  },
+  {
+   "item": "Warm fire key from below vs cool cyan-teal streetlamps and indigo shadow",
+   "src": "lighting",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "Rising woodsmoke haze catching lamp beams; cyan-orange night grade",
+   "src": "vfx / palette",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 6,
+ "auto_total": 6,
+ "visual": ""
+}

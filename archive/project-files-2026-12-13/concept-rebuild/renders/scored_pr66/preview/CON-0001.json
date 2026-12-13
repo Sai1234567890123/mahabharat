@@ -1,0 +1,176 @@
+{
+ "concept_id": "CON-0001",
+ "title": "Low-Angle Horse Chariot Surge Behind Wheel",
+ "build_s": 15.9,
+ "coverage": {
+  "chariot": {
+   "frac": 0.376,
+   "cx": 0.78,
+   "cy": 0.481,
+   "x0": 0.367,
+   "x1": 1.0,
+   "y0": 0.0,
+   "y1": 1.0
+  },
+  "warriors": {
+   "frac": 0.0031,
+   "cx": 0.732,
+   "cy": 0.222,
+   "x0": 0.658,
+   "x1": 0.768,
+   "y0": 0.134,
+   "y1": 0.374
+  },
+  "splinters": {
+   "frac": 0.0024,
+   "cx": 0.389,
+   "cy": 0.707,
+   "x0": 0.226,
+   "x1": 0.655,
+   "y0": 0.436,
+   "y1": 0.933
+  },
+  "horses": {
+   "frac": 0.0259,
+   "cx": 0.448,
+   "cy": 0.782,
+   "x0": 0.348,
+   "x1": 0.614,
+   "y0": 0.609,
+   "y1": 0.933
+  },
+  "ground": {
+   "frac": 0.0932,
+   "cx": 0.421,
+   "cy": 0.94,
+   "x0": 0.0,
+   "x1": 0.987,
+   "y0": 0.877,
+   "y1": 1.0
+  },
+  "dust": {
+   "frac": 0.1314,
+   "cx": 0.462,
+   "cy": 0.857,
+   "x0": 0.226,
+   "x1": 0.734,
+   "y0": 0.676,
+   "y1": 1.0
+  },
+  "_camera": {
+   "lens": 18.0,
+   "z": 0.35,
+   "pitch": 22.7,
+   "dof": false
+  }
+ },
+ "check_s": 3.4,
+ "render_s": 54.0,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 36.4,
+  "colour": 50.4,
+  "light": 29.1,
+  "shape": 28.6,
+  "cell": [
+   8,
+   0
+  ],
+  "median_cell_score": 27.4,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0001_DdbtW3vBZYe.jpg"
+ },
+ "old_vs_reel": {
+  "score": 47.3,
+  "colour": 47.3,
+  "light": 42.6,
+  "shape": 52.6,
+  "cell": [
+   3,
+   2
+  ],
+  "median_cell_score": 41.3,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0001_DdbtW3vBZYe.jpg"
+ },
+ "vs_old_frame": {
+  "score": 27.1,
+  "colour": 54.3,
+  "light": 20.1,
+  "shape": 3.5,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/concept_frames/CON-0001.jpg"
+ },
+ "target_cell": [
+  4,
+  5
+ ],
+ "vs_target_cell": {
+  "score": 30.2,
+  "colour": 53.7,
+  "light": 20.8,
+  "shape": 13.8,
+  "cell": [
+   4,
+   5
+  ]
+ },
+ "checklist": [
+  {
+   "item": "Spoked gold chariot wheel looming in the near foreground",
+   "src": "description",
+   "auto": "pass",
+   "why": "chariot 0.376"
+  },
+  {
+   "item": "Surging horse team ahead of the chariot",
+   "src": "description / animation",
+   "auto": "pass",
+   "why": "horses 0.026"
+  },
+  {
+   "item": "Braced warrior (charioteer + archer) on the chariot",
+   "src": "description / animation",
+   "auto": "fail",
+   "why": "warriors covers 0.003 < 0.01"
+  },
+  {
+   "item": "Ground-level 18 mm camera tilted up into the sky",
+   "src": "camera",
+   "auto": "pass",
+   "why": "camera lens_max ok; camera z_max ok; camera pitch_min ok"
+  },
+  {
+   "item": "Bright dusty sky fills the upper frame",
+   "src": "description",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "Warm low-sun backlight with blue shadow fill",
+   "src": "lighting",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "2D dust kick and wood-splinter streaks",
+   "src": "vfx",
+   "auto": "fail",
+   "why": "dust 0.131; splinters covers 0.002 < 0.003"
+  }
+ ],
+ "auto_pass": 3,
+ "auto_total": 5,
+ "sanity": {
+  "ok": true,
+  "flags": [],
+  "lum_mean": 0.429,
+  "lum_std": 0.207,
+  "edges": 0.196,
+  "subject_cover": 0.407,
+  "tagged_cover": 0.632
+ },
+ "gate": "fail",
+ "visual": {
+  "4": "partial: warm dusty sky, but pale; sun disc reads flat",
+  "5": "partial: warm backlight present, blue fill weak"
+ }
+}

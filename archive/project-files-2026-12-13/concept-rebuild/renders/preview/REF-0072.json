@@ -1,0 +1,151 @@
+{
+ "concept_id": "REF-0072",
+ "title": "Aerial Astra Exchange Before a Looming Giant",
+ "build_s": 0.5,
+ "coverage": {
+  "giant": {
+   "frac": 0.1623,
+   "cx": 0.161,
+   "cy": 0.635,
+   "x0": 0.0,
+   "x1": 0.425,
+   "y0": 0.251,
+   "y1": 1.0
+  },
+  "hero": {
+   "frac": 0.014,
+   "cx": 0.727,
+   "cy": 0.447,
+   "x0": 0.592,
+   "x1": 0.888,
+   "y0": 0.348,
+   "y1": 0.58
+  },
+  "lightning": {
+   "frac": 0.0102,
+   "cx": 0.644,
+   "cy": 0.568,
+   "x0": 0.296,
+   "x1": 0.844,
+   "y0": 0.354,
+   "y1": 1.0
+  },
+  "smoke": {
+   "frac": 0.1867,
+   "cx": 0.616,
+   "cy": 0.596,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.382,
+   "y1": 0.821
+  },
+  "fire": {
+   "frac": 0.0864,
+   "cx": 0.586,
+   "cy": 0.611,
+   "x0": 0.218,
+   "x1": 0.944,
+   "y0": 0.417,
+   "y1": 0.812
+  },
+  "_camera": {
+   "lens": 24.0,
+   "z": 0.5,
+   "pitch": 26.6,
+   "dof": false
+  }
+ },
+ "check_s": 25.2,
+ "render_s": 27.7,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 39.9,
+  "colour": 48.4,
+  "light": 31.2,
+  "shape": 40.1,
+  "cell": [
+   1,
+   1
+  ],
+  "median_cell_score": 25.6,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0072_DgIf3qKSP0L.jpg"
+ },
+ "target_cell": [
+  1,
+  1
+ ],
+ "vs_target_cell": {
+  "score": 39.9,
+  "colour": 48.4,
+  "light": 31.2,
+  "shape": 40.1,
+  "cell": [
+   1,
+   1
+  ]
+ },
+ "checklist": [
+  {
+   "item": "Caped hero hovering in the hazy sky",
+   "src": "start beats / shot_scale",
+   "auto": "fail",
+   "why": "hero covers 0.014 < 0.02"
+  },
+  {
+   "item": "Looming giant armoured figure with glowing green eye",
+   "src": "middle/end beats",
+   "auto": "pass",
+   "why": "giant 0.162"
+  },
+  {
+   "item": "Massive orange fireball plumes",
+   "src": "middle beats / vfx",
+   "auto": "pass",
+   "why": "fire 0.086"
+  },
+  {
+   "item": "Jagged cyan lightning bolts",
+   "src": "middle beats / vfx",
+   "auto": "pass",
+   "why": "lightning 0.010"
+  },
+  {
+   "item": "Smoky battle-haze clouds",
+   "src": "atmosphere",
+   "auto": "pass",
+   "why": "smoke 0.187"
+  },
+  {
+   "item": "Low angle looking up at the flyer and giant",
+   "src": "camera_angle",
+   "auto": "pass",
+   "why": "camera pitch_min ok"
+  },
+  {
+   "item": "Flat cel shadows backlit by fireball orange, cyan flashes, toxic green glow",
+   "src": "lighting",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "Palette mustard, slate blue, forest green, crimson cape, cyan, orange",
+   "src": "palette",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 5,
+ "auto_total": 6,
+ "sanity": {
+  "ok": true,
+  "flags": [],
+  "lum_mean": 0.462,
+  "lum_std": 0.217,
+  "edges": 0.169,
+  "subject_cover": 0.273,
+  "tagged_cover": 0.46
+ },
+ "gate": "fail",
+ "visual": {}
+}

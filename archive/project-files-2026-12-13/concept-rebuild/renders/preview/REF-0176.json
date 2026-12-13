@@ -1,0 +1,145 @@
+{
+ "concept_id": "REF-0176",
+ "title": "Krishna Rising From the Cosmic Lotus",
+ "build_s": 0.6,
+ "coverage": {
+  "planets": {
+   "frac": 0.0161,
+   "cx": 0.429,
+   "cy": 0.362,
+   "x0": 0.173,
+   "x1": 0.821,
+   "y0": 0.27,
+   "y1": 0.445
+  },
+  "krishna": {
+   "frac": 0.0285,
+   "cx": 0.5,
+   "cy": 0.532,
+   "x0": 0.291,
+   "x1": 0.709,
+   "y0": 0.408,
+   "y1": 0.674
+  },
+  "lotus": {
+   "frac": 0.0826,
+   "cx": 0.5,
+   "cy": 0.699,
+   "x0": 0.291,
+   "x1": 0.709,
+   "y0": 0.577,
+   "y1": 0.821
+  },
+  "ocean": {
+   "frac": 0.1909,
+   "cx": 0.5,
+   "cy": 0.895,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.586,
+   "y1": 1.0
+  },
+  "galaxy": {
+   "frac": 0.1802,
+   "cx": 0.411,
+   "cy": 0.253,
+   "x0": 0.101,
+   "x1": 0.721,
+   "y0": 0.069,
+   "y1": 0.436
+  },
+  "_camera": {
+   "lens": 30.0,
+   "z": 2.3,
+   "pitch": 6.7,
+   "dof": false
+  }
+ },
+ "check_s": 28.8,
+ "render_s": 28.9,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 45.7,
+  "colour": 64.3,
+  "light": 66.3,
+  "shape": 0.0,
+  "cell": [
+   0,
+   4
+  ],
+  "median_cell_score": 30.3,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0176_Df5BcGYI9O1.jpg"
+ },
+ "target_cell": [
+  0,
+  5
+ ],
+ "vs_target_cell": {
+  "score": 43.1,
+  "colour": 62.4,
+  "light": 60.9,
+  "shape": 0.0,
+  "cell": [
+   0,
+   5
+  ]
+ },
+ "checklist": [
+  {
+   "item": "Giant rose-gold lotus, symmetrical, front on",
+   "src": "start_beats / camera_angle",
+   "auto": "pass",
+   "why": "lotus 0.083"
+  },
+  {
+   "item": "Divine figure in the emissive lotus core",
+   "src": "lighting / mahabharata_application",
+   "auto": "pass",
+   "why": "krishna 0.029"
+  },
+  {
+   "item": "Dark sapphire ocean veined with golden starlight",
+   "src": "start_beats / vfx_elements",
+   "auto": "pass",
+   "why": "ocean 0.191"
+  },
+  {
+   "item": "Spiral galaxy nebula in the sky",
+   "src": "vfx_elements",
+   "auto": "pass",
+   "why": "galaxy 0.180"
+  },
+  {
+   "item": "Floating worlds (planets)",
+   "src": "start_beats",
+   "auto": "pass",
+   "why": "planets 0.016"
+  },
+  {
+   "item": "Emissive pink-gold lotus core, golden horizon glow, cool starlight",
+   "src": "lighting",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "Palette cosmic sapphire, nebula violet, rose-gold, celestial amber",
+   "src": "palette",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 5,
+ "auto_total": 5,
+ "sanity": {
+  "ok": true,
+  "flags": [],
+  "lum_mean": 0.245,
+  "lum_std": 0.302,
+  "edges": 0.127,
+  "subject_cover": 0.307,
+  "tagged_cover": 0.498
+ },
+ "gate": "fail",
+ "visual": {}
+}

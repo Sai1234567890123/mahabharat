@@ -1,0 +1,147 @@
+{
+ "concept_id": "REF-0068",
+ "title": "Arjuna's Vajrastra Lightning Floods the Wooden Hall",
+ "build_s": 0.5,
+ "coverage": {
+  "hall": {
+   "frac": 0.9073,
+   "cx": 0.499,
+   "cy": 0.501,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.0,
+   "y1": 1.0
+  },
+  "sparks": {
+   "frac": 0.004,
+   "cx": 0.475,
+   "cy": 0.45,
+   "x0": 0.006,
+   "x1": 1.0,
+   "y0": 0.194,
+   "y1": 0.693
+  },
+  "lightning": {
+   "frac": 0.038,
+   "cx": 0.513,
+   "cy": 0.405,
+   "x0": 0.089,
+   "x1": 1.0,
+   "y0": 0.282,
+   "y1": 0.545
+  },
+  "arjuna": {
+   "frac": 0.0359,
+   "cx": 0.463,
+   "cy": 0.559,
+   "x0": 0.363,
+   "x1": 0.62,
+   "y0": 0.404,
+   "y1": 0.683
+  },
+  "dust": {
+   "frac": 0.1577,
+   "cx": 0.604,
+   "cy": 0.629,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.489,
+   "y1": 0.74
+  },
+  "_camera": {
+   "lens": 24.0,
+   "z": 0.45,
+   "pitch": 8.2,
+   "dof": false
+  }
+ },
+ "check_s": 26.6,
+ "render_s": 49.3,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 56.8,
+  "colour": 65.2,
+  "light": 61.1,
+  "shape": 42.1,
+  "cell": [
+   8,
+   6
+  ],
+  "median_cell_score": 45.1,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0068_DeR8UxlBG4q.jpg"
+ },
+ "target_cell": [
+  3,
+  5
+ ],
+ "vs_target_cell": {
+  "score": 44.9,
+  "colour": 55.3,
+  "light": 44.9,
+  "shape": 32.6,
+  "cell": [
+   3,
+   5
+  ]
+ },
+ "checklist": [
+  {
+   "item": "Hero crouched for the blitz, sword drawn",
+   "src": "start_beats",
+   "auto": "pass",
+   "why": "arjuna 0.036"
+  },
+  {
+   "item": "Jagged branching cyan lightning arcs across the frame",
+   "src": "vfx_elements / middle_beats",
+   "auto": "pass",
+   "why": "lightning 0.038"
+  },
+  {
+   "item": "Dark wooden corridor / dojo interior",
+   "src": "start_beats / palette",
+   "auto": "pass",
+   "why": "hall 0.907"
+  },
+  {
+   "item": "Impact dust plumes",
+   "src": "vfx_elements",
+   "auto": "pass",
+   "why": "dust 0.158"
+  },
+  {
+   "item": "Golden spark accents (dragon fire hint)",
+   "src": "end_beats / palette",
+   "auto": "pass",
+   "why": "sparks 0.004"
+  },
+  {
+   "item": "Extreme low-angle with Dutch tilt",
+   "src": "camera_angle",
+   "auto": "pass",
+   "why": "camera z_max ok; camera pitch_min ok"
+  },
+  {
+   "item": "Pitch-dark wood strobed by blinding cyan, warm gold accents, anime look",
+   "src": "lighting / palette",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 6,
+ "auto_total": 6,
+ "sanity": {
+  "ok": true,
+  "flags": [],
+  "lum_mean": 0.305,
+  "lum_std": 0.257,
+  "edges": 0.199,
+  "subject_cover": 0.985,
+  "tagged_cover": 1.143
+ },
+ "gate": "fail",
+ "visual": {
+  "6": "pass: pitch-dark wooden hall strobed by cyan bolts, warm gold sparks and floor bounce, posterized anime look"
+ }
+}

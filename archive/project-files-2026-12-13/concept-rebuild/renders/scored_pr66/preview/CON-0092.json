@@ -1,0 +1,169 @@
+{
+ "concept_id": "CON-0092",
+ "title": "Radial Fire-Vortex Hand Reach POV",
+ "build_s": 0.3,
+ "coverage": {
+  "embers": {
+   "frac": 0.0011,
+   "cx": 0.498,
+   "cy": 0.309,
+   "x0": 0.016,
+   "x1": 0.972,
+   "y0": 0.0,
+   "y1": 0.844
+  },
+  "vortex": {
+   "frac": 0.8861,
+   "cx": 0.49,
+   "cy": 0.496,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.0,
+   "y1": 1.0
+  },
+  "figure": {
+   "frac": 0.0029,
+   "cx": 0.498,
+   "cy": 0.53,
+   "x0": 0.483,
+   "x1": 0.517,
+   "y0": 0.385,
+   "y1": 0.609
+  },
+  "core": {
+   "frac": 0.0107,
+   "cx": 0.5,
+   "cy": 0.499,
+   "x0": 0.455,
+   "x1": 0.545,
+   "y0": 0.43,
+   "y1": 0.57
+  },
+  "ground": {
+   "frac": 0.3942,
+   "cx": 0.5,
+   "cy": 0.75,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.52,
+   "y1": 1.0
+  },
+  "hands": {
+   "frac": 0.0797,
+   "cx": 0.5,
+   "cy": 0.83,
+   "x0": 0.15,
+   "x1": 0.85,
+   "y0": 0.603,
+   "y1": 1.0
+  },
+  "_camera": {
+   "lens": 24.0,
+   "z": 1.6,
+   "pitch": 0.2,
+   "dof": false
+  }
+ },
+ "check_s": 0.1,
+ "render_s": 1.3,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 49.9,
+  "colour": 40.7,
+  "light": 64.2,
+  "shape": 44.1,
+  "cell": [
+   1,
+   5
+  ],
+  "median_cell_score": 22.2,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0031_DfSa6WFzkjo.jpg"
+ },
+ "old_vs_reel": {
+  "score": 42.6,
+  "colour": 31.1,
+  "light": 67.2,
+  "shape": 27.2,
+  "cell": [
+   1,
+   5
+  ],
+  "median_cell_score": 23.2,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0031_DfSa6WFzkjo.jpg"
+ },
+ "vs_old_frame": {
+  "score": 58.3,
+  "colour": 45.9,
+  "light": 84.7,
+  "shape": 41.9,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/concept_frames/CON-0092.jpg"
+ },
+ "target_cell": null,
+ "checklist": [
+  {
+   "item": "Dark-silhouetted foreground reaching hands (POV)",
+   "src": "description / assets",
+   "auto": "pass",
+   "why": "hands 0.080"
+  },
+  {
+   "item": "Radial swirling fire tunnel filling the frame",
+   "src": "description / assets",
+   "auto": "pass",
+   "why": "vortex 0.886"
+  },
+  {
+   "item": "Silhouette masked inside the fire tunnel",
+   "src": "description",
+   "auto": "pass",
+   "why": "figure 0.003"
+  },
+  {
+   "item": "Blinding cream-white radial core backlight",
+   "src": "lighting",
+   "auto": "pass",
+   "why": "core 0.011"
+  },
+  {
+   "item": "Glowing embers in the air",
+   "src": "atmosphere / vfx",
+   "auto": "pass",
+   "why": "embers 0.001"
+  },
+  {
+   "item": "Subjective POV 24 mm at eye height",
+   "src": "camera",
+   "auto": "pass",
+   "why": "camera lens_max ok; camera z_max ok"
+  },
+  {
+   "item": "Crimson / burnt orange / cream-white core / pitch-black silhouettes, extreme contrast",
+   "src": "palette / lighting",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "Dread and inescapable inferno immersion",
+   "src": "vfx_requirements",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 6,
+ "auto_total": 6,
+ "sanity": {
+  "ok": true,
+  "flags": [],
+  "lum_mean": 0.655,
+  "lum_std": 0.282,
+  "edges": 0.297,
+  "subject_cover": 0.981,
+  "tagged_cover": 1.375
+ },
+ "gate": "pass",
+ "visual": {
+  "6": "partial: blinding cream/orange spiral tunnel with a black figure on the white core; frame runs cream-heavy, crimson only on the arm edges, and bloom lifts the black POV hands to dark brown",
+  "7": "pass: converging fire tunnel wraps the whole frame around the reaching hands, figure waits at the core"
+ }
+}

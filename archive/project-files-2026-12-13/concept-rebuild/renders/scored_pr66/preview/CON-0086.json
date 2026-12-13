@@ -1,0 +1,172 @@
+{
+ "concept_id": "CON-0086",
+ "title": "Aerial Town-to-Farmland Scale Layering",
+ "build_s": 4.6,
+ "coverage": {
+  "fields": {
+   "frac": 0.7079,
+   "cx": 0.503,
+   "cy": 0.488,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.0,
+   "y1": 1.0
+  },
+  "ground": {
+   "frac": 0.1238,
+   "cx": 0.498,
+   "cy": 0.559,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.0,
+   "y1": 1.0
+  },
+  "river": {
+   "frac": 0.0355,
+   "cx": 0.475,
+   "cy": 0.255,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.0,
+   "y1": 0.369
+  },
+  "walls": {
+   "frac": 0.0365,
+   "cx": 0.508,
+   "cy": 0.574,
+   "x0": 0.32,
+   "x1": 0.677,
+   "y0": 0.318,
+   "y1": 0.793
+  },
+  "town": {
+   "frac": 0.0856,
+   "cx": 0.503,
+   "cy": 0.558,
+   "x0": 0.345,
+   "x1": 0.655,
+   "y0": 0.369,
+   "y1": 0.754
+  },
+  "arjuna": {
+   "frac": 0.0107,
+   "cx": 0.338,
+   "cy": 0.703,
+   "x0": 0.282,
+   "x1": 0.411,
+   "y0": 0.603,
+   "y1": 0.81
+  },
+  "speedlines": {
+   "frac": 0.0035,
+   "cx": 0.393,
+   "cy": 0.317,
+   "x0": 0.0,
+   "x1": 0.994,
+   "y0": 0.0,
+   "y1": 1.0
+  },
+  "_camera": {
+   "lens": 24.0,
+   "z": 235.0,
+   "pitch": -40.9,
+   "dof": false
+  }
+ },
+ "check_s": 26.0,
+ "render_s": 26.5,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 40.0,
+  "colour": 41.2,
+  "light": 24.8,
+  "shape": 56.2,
+  "cell": [
+   6,
+   5
+  ],
+  "median_cell_score": 25.8,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0029_Deo7-1ts8AN.jpg"
+ },
+ "old_vs_reel": {
+  "score": 57.1,
+  "colour": 42.5,
+  "light": 66.4,
+  "shape": 63.3,
+  "cell": [
+   6,
+   4
+  ],
+  "median_cell_score": 31.2,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0029_Deo7-1ts8AN.jpg"
+ },
+ "vs_old_frame": {
+  "score": 29.3,
+  "colour": 19.8,
+  "light": 18.3,
+  "shape": 53.1,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/concept_frames/CON-0086.jpg"
+ },
+ "target_cell": null,
+ "checklist": [
+  {
+   "item": "Densely packed walled settlement (terracotta roofs, city wall)",
+   "src": "description / assets",
+   "auto": "pass",
+   "why": "town 0.086; walls 0.036"
+  },
+  {
+   "item": "Patchwork green farmland fields surrounding the town",
+   "src": "description / palette",
+   "auto": "pass",
+   "why": "fields 0.708"
+  },
+  {
+   "item": "Diving hero in the foreground (distant airborne parallax)",
+   "src": "animation / style",
+   "auto": "pass",
+   "why": "arjuna 0.011"
+  },
+  {
+   "item": "High aerial 24 mm push-down",
+   "src": "camera",
+   "auto": "pass",
+   "why": "camera lens_max ok; camera z_min ok; camera pitch_max ok"
+  },
+  {
+   "item": "Faint white speed lines of the freefall",
+   "src": "vfx",
+   "auto": "pass",
+   "why": "speedlines 0.004"
+  },
+  {
+   "item": "Bright flat anime daylight with atmospheric haze layers; sky-blue, terracotta, forest green",
+   "src": "lighting / palette",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "Dizzying altitude over a grounded city scale",
+   "src": "vfx / atmosphere",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 5,
+ "auto_total": 5,
+ "sanity": {
+  "ok": true,
+  "flags": [],
+  "lum_mean": 0.667,
+  "lum_std": 0.136,
+  "edges": 0.208,
+  "subject_cover": 0.844,
+  "tagged_cover": 1.004
+ },
+ "gate": "pass",
+ "visual": {
+  "5": "partial: bright flat cel daylight, terracotta town and green patchwork read clearly; fields posterize a little pale/cream and the distance haze is thin (mist only, no layered haze cards: they masked the ID pass)",
+  "6": "pass: tiny walled city ringed by farmland under an over-the-shoulder diver, river and horizon give real altitude"
+ }
+}

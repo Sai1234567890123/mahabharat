@@ -1,0 +1,172 @@
+{
+ "concept_id": "CON-0098",
+ "title": "Krishna and Arjuna at the Chariot, Before the Fatal Shot",
+ "build_s": 1.4,
+ "coverage": {
+  "chariot": {
+   "frac": 0.2929,
+   "cx": 0.612,
+   "cy": 0.438,
+   "x0": 0.254,
+   "x1": 1.0,
+   "y0": 0.0,
+   "y1": 0.927
+  },
+  "dust": {
+   "frac": 0.1538,
+   "cx": 0.379,
+   "cy": 0.314,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.0,
+   "y1": 0.944
+  },
+  "krishna": {
+   "frac": 0.0695,
+   "cx": 0.316,
+   "cy": 0.597,
+   "x0": 0.235,
+   "x1": 0.392,
+   "y0": 0.067,
+   "y1": 1.0
+  },
+  "sun": {
+   "frac": 0.0282,
+   "cx": 0.774,
+   "cy": 0.207,
+   "x0": 0.705,
+   "x1": 0.843,
+   "y0": 0.084,
+   "y1": 0.33
+  },
+  "arjuna": {
+   "frac": 0.0944,
+   "cx": 0.744,
+   "cy": 0.656,
+   "x0": 0.658,
+   "x1": 0.837,
+   "y0": 0.212,
+   "y1": 1.0
+  },
+  "ground": {
+   "frac": 0.2534,
+   "cx": 0.394,
+   "cy": 0.815,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.531,
+   "y1": 1.0
+  },
+  "crowd": {
+   "frac": 0.0
+  },
+  "_camera": {
+   "lens": 50.0,
+   "z": 1.45,
+   "pitch": -1.7,
+   "dof": true
+  }
+ },
+ "check_s": 27.1,
+ "render_s": 26.2,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 48.4,
+  "colour": 45.9,
+  "light": 56.8,
+  "shape": 41.6,
+  "cell": [
+   9,
+   0
+  ],
+  "median_cell_score": 30.4,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0210_Def8U2PzkoV.jpg"
+ },
+ "old_vs_reel": {
+  "score": 43.2,
+  "colour": 59.6,
+  "light": 19.9,
+  "shape": 51.4,
+  "cell": [
+   5,
+   5
+  ],
+  "median_cell_score": 30.8,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0210_Def8U2PzkoV.jpg"
+ },
+ "vs_old_frame": {
+  "score": 45.0,
+  "colour": 48.3,
+  "light": 44.5,
+  "shape": 41.8,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/concept_frames/CON-0098.jpg"
+ },
+ "target_cell": null,
+ "checklist": [
+  {
+   "item": "Arjuna in a medium two-shot (dialogue framing)",
+   "src": "original_shot_description",
+   "auto": "pass",
+   "why": "arjuna 0.094"
+  },
+  {
+   "item": "Krishna facing him in the same shot",
+   "src": "story_purpose",
+   "auto": "pass",
+   "why": "krishna 0.070"
+  },
+  {
+   "item": "Their war chariot behind them",
+   "src": "required_assets",
+   "auto": "pass",
+   "why": "chariot 0.293"
+  },
+  {
+   "item": "Drifting battlefield dust / haze",
+   "src": "vfx_requirements / vfx_elements",
+   "auto": "pass",
+   "why": "dust 0.154"
+  },
+  {
+   "item": "Golden sun-flare bloom behind Arjuna",
+   "src": "vfx_elements",
+   "auto": "pass",
+   "why": "sun 0.028"
+  },
+  {
+   "item": "Eye-level / slight low conversational framing",
+   "src": "camera_plan",
+   "auto": "pass",
+   "why": "camera z_min ok; camera z_max ok; camera lens_min ok"
+  },
+  {
+   "item": "Warm golden-hour key with soft dusty rim; amber, saffron, antique gold, dusty sepia",
+   "src": "lighting_plan",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "Reflective moral-dilemma tension amid battlefield haze",
+   "src": "story_purpose / vfx_requirements",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 6,
+ "auto_total": 6,
+ "sanity": {
+  "ok": true,
+  "flags": [],
+  "lum_mean": 0.43,
+  "lum_std": 0.262,
+  "edges": 0.266,
+  "subject_cover": 0.485,
+  "tagged_cover": 0.892
+ },
+ "gate": "pass",
+ "visual": {
+  "6": "pass: warm amber golden-hour backlight, low sun disc and dusty sepia haze, antique-gold chariot; rim is soft rather than crisp",
+  "7": "partial: two figures at their gilded chariot in hazy light read as a pause before battle, but Krishna is a stiff blue kit figure (no second rig) and both stand beside the chariot rather than on its deck, and Arjuna faces the lens more than Krishna"
+ }
+}

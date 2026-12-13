@@ -1,0 +1,175 @@
+{
+ "concept_id": "REF-0074",
+ "title": "Bhima lifts a tree trunk against the charging war elephant",
+ "build_s": 2.2,
+ "coverage": {
+  "slash": {
+   "frac": 0.0243,
+   "cx": 0.428,
+   "cy": 0.648,
+   "x0": 0.0,
+   "x1": 0.799,
+   "y0": 0.502,
+   "y1": 0.702
+  },
+  "trunk": {
+   "frac": 0.07,
+   "cx": 0.471,
+   "cy": 0.414,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.282,
+   "y1": 0.486
+  },
+  "elephant": {
+   "frac": 0.1115,
+   "cx": 0.743,
+   "cy": 0.543,
+   "x0": 0.492,
+   "x1": 0.944,
+   "y0": 0.292,
+   "y1": 0.727
+  },
+  "dust": {
+   "frac": 0.0952,
+   "cx": 0.538,
+   "cy": 0.663,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.602,
+   "y1": 0.724
+  },
+  "bhima": {
+   "frac": 0.0442,
+   "cx": 0.319,
+   "cy": 0.632,
+   "x0": 0.14,
+   "x1": 0.469,
+   "y0": 0.467,
+   "y1": 0.806
+  },
+  "army": {
+   "frac": 0.0015,
+   "cx": 0.438,
+   "cy": 0.67,
+   "x0": 0.385,
+   "x1": 0.547,
+   "y0": 0.643,
+   "y1": 0.705
+  },
+  "ground": {
+   "frac": 0.2722,
+   "cx": 0.504,
+   "cy": 0.864,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.715,
+   "y1": 1.0
+  },
+  "arjuna": {
+   "frac": 0.0
+  },
+  "_camera": {
+   "lens": 24.0,
+   "z": 0.6,
+   "pitch": 15.9,
+   "dof": false
+  }
+ },
+ "check_s": 25.9,
+ "render_s": 26.9,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 37.5,
+  "colour": 48.7,
+  "light": 40.7,
+  "shape": 20.7,
+  "cell": [
+   2,
+   4
+  ],
+  "median_cell_score": 26.9,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0074_DgDL_8XyNyz.jpg"
+ },
+ "target_cell": [
+  2,
+  4
+ ],
+ "vs_target_cell": {
+  "score": 37.5,
+  "colour": 48.7,
+  "light": 40.7,
+  "shape": 20.7,
+  "cell": [
+   2,
+   4
+  ]
+ },
+ "checklist": [
+  {
+   "item": "Hero lifting a giant tree trunk (Bhima stand-in)",
+   "src": "start_beats / mahabharata_application",
+   "auto": "pass",
+   "why": "bhima 0.044"
+  },
+  {
+   "item": "Armoured war elephant charging",
+   "src": "start_beats / shot_scale",
+   "auto": "pass",
+   "why": "elephant 0.112"
+  },
+  {
+   "item": "Giant tree trunk weapon with splinters",
+   "src": "start_beats / vfx_elements",
+   "auto": "pass",
+   "why": "trunk 0.070"
+  },
+  {
+   "item": "Golden slash ribbon and drifting embers",
+   "src": "vfx_elements",
+   "auto": "pass",
+   "why": "slash 0.024"
+  },
+  {
+   "item": "Thick terracotta battle dust and black smoke",
+   "src": "lighting / vfx_elements",
+   "auto": "pass",
+   "why": "dust 0.095"
+  },
+  {
+   "item": "Low heroic angle emphasising elephant scale",
+   "src": "camera_angle",
+   "auto": "pass",
+   "why": "camera z_max ok; camera pitch_min ok"
+  },
+  {
+   "item": "Warm golden-amber sunset rim light cutting through thick dust",
+   "src": "lighting",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "Burnished gold, terracotta dust, charcoal armour, crimson embers, warm ochre sky",
+   "src": "palette",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 6,
+ "auto_total": 6,
+ "sanity": {
+  "ok": true,
+  "flags": [],
+  "lum_mean": 0.362,
+  "lum_std": 0.186,
+  "edges": 0.08,
+  "subject_cover": 0.252,
+  "tagged_cover": 0.619
+ },
+ "gate": "fail",
+ "visual": {
+  "6": "pending",
+  "7": "pending"
+ }
+}

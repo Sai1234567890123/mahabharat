@@ -1,0 +1,175 @@
+{
+ "concept_id": "CON-0315",
+ "title": "Karna-Arjuna duality: slate hatch vs obsidian gold-vein twin profiles",
+ "build_s": 1.1,
+ "coverage": {
+  "tv_panel": {
+   "frac": 0.448,
+   "cx": 0.514,
+   "cy": 0.241,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.0,
+   "y1": 0.497
+  },
+  "tv_hero": {
+   "frac": 0.0486,
+   "cx": 0.365,
+   "cy": 0.306,
+   "x0": 0.285,
+   "x1": 0.442,
+   "y0": 0.0,
+   "y1": 0.497
+  },
+  "karna": {
+   "frac": 0.0783,
+   "cx": 0.675,
+   "cy": 0.753,
+   "x0": 0.561,
+   "x1": 0.79,
+   "y0": 0.43,
+   "y1": 1.0
+  },
+  "paper": {
+   "frac": 0.3425,
+   "cx": 0.503,
+   "cy": 0.738,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.503,
+   "y1": 1.0
+  },
+  "arjuna": {
+   "frac": 0.0755,
+   "cx": 0.319,
+   "cy": 0.795,
+   "x0": 0.194,
+   "x1": 0.455,
+   "y0": 0.503,
+   "y1": 1.0
+  },
+  "gandiva": {
+   "frac": 0.0071,
+   "cx": 0.411,
+   "cy": 0.764,
+   "x0": 0.351,
+   "x1": 0.476,
+   "y0": 0.575,
+   "y1": 1.0
+  },
+  "_camera": {
+   "lens": 95.0,
+   "z": 1.8,
+   "pitch": 0.0,
+   "dof": false
+  }
+ },
+ "check_s": 1.7,
+ "render_s": 3.4,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 41.3,
+  "colour": 36.9,
+  "light": 29.6,
+  "shape": 60.0,
+  "cell": [
+   3,
+   4
+  ],
+  "median_cell_score": 32.4,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0382_C5nHrwUp2fl.jpg"
+ },
+ "old_vs_reel": {
+  "score": 55.2,
+  "colour": 38.5,
+  "light": 65.7,
+  "shape": 62.3,
+  "cell": [
+   3,
+   7
+  ],
+  "median_cell_score": 45.5,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0382_C5nHrwUp2fl.jpg"
+ },
+ "vs_old_frame": {
+  "score": 29.3,
+  "colour": 32.0,
+  "light": 21.1,
+  "shape": 35.7,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/concept_frames/CON-0315.jpg"
+ },
+ "target_cell": [
+  5,
+  3
+ ],
+ "vs_target_cell": {
+  "score": 40.8,
+  "colour": 29.9,
+  "light": 40.7,
+  "shape": 53.9,
+  "cell": [
+   5,
+   3
+  ]
+ },
+ "checklist": [
+  {
+   "item": "Arjuna bust in side profile on the left, head bowed",
+   "src": "description",
+   "auto": "pass",
+   "why": "arjuna 0.075"
+  },
+  {
+   "item": "Karna bust in side profile on the right, facing Arjuna",
+   "src": "description",
+   "auto": "pass",
+   "why": "karna 0.078"
+  },
+  {
+   "item": "Upper band: slate-blue sky panel",
+   "src": "description / palette",
+   "auto": "pass",
+   "why": "tv_panel 0.448"
+  },
+  {
+   "item": "Medium 'TV drama' shot of Arjuna in the upper band",
+   "src": "description",
+   "auto": "pass",
+   "why": "tv_hero 0.049"
+  },
+  {
+   "item": "Crisp paper-white ground of the lower graphic panel",
+   "src": "palette",
+   "auto": "pass",
+   "why": "paper 0.343"
+  },
+  {
+   "item": "Gandiva bow between the brothers",
+   "src": "assets",
+   "auto": "pass",
+   "why": "gandiva 0.007"
+  },
+  {
+   "item": "Eye-level symmetrical profile confrontation",
+   "src": "camera",
+   "auto": "pass",
+   "why": "camera lens_min ok; camera pitch_min ok; camera pitch_max ok"
+  },
+  {
+   "item": "Cool ash/graphite cross-hatched light on Arjuna vs dark silhouette laced with golden solar veins on Karna",
+   "src": "lighting",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "Palette: slate-blue sky + pale gold above; paper white, charcoal-slate, obsidian and molten gold below",
+   "src": "palette",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 7,
+ "auto_total": 7,
+ "visual": ""
+}

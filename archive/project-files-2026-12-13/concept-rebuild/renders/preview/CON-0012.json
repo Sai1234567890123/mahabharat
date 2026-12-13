@@ -1,0 +1,145 @@
+{
+ "concept_id": "CON-0012",
+ "title": "Fortress Parapet Cliffside Plunge",
+ "build_s": 0.9,
+ "coverage": {
+  "parapet": {
+   "frac": 0.4003,
+   "cx": 0.201,
+   "cy": 0.487,
+   "x0": 0.0,
+   "x1": 0.429,
+   "y0": 0.0,
+   "y1": 1.0
+  },
+  "clouds": {
+   "frac": 0.2178,
+   "cx": 0.691,
+   "cy": 0.733,
+   "x0": 0.364,
+   "x1": 1.0,
+   "y0": 0.385,
+   "y1": 1.0
+  },
+  "sparks": {
+   "frac": 0.007,
+   "cx": 0.451,
+   "cy": 0.824,
+   "x0": 0.254,
+   "x1": 0.639,
+   "y0": 0.553,
+   "y1": 1.0
+  },
+  "sentinel": {
+   "frac": 0.0141,
+   "cx": 0.52,
+   "cy": 0.787,
+   "x0": 0.442,
+   "x1": 0.668,
+   "y0": 0.615,
+   "y1": 0.933
+  },
+  "_camera": {
+   "lens": 24.0,
+   "z": 1.5,
+   "pitch": 51.7,
+   "dof": false
+  }
+ },
+ "check_s": 34.7,
+ "render_s": 38.9,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 48.5,
+  "colour": 50.7,
+  "light": 72.2,
+  "shape": 18.5,
+  "cell": [
+   1,
+   9
+  ],
+  "median_cell_score": 27.4,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0004_DgIYGMptlPV.jpg"
+ },
+ "old_vs_reel": {
+  "score": 38.2,
+  "colour": 28.6,
+  "light": 52.6,
+  "shape": 32.5,
+  "cell": [
+   2,
+   2
+  ],
+  "median_cell_score": 16.3,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0004_DgIYGMptlPV.jpg"
+ },
+ "vs_old_frame": {
+  "score": 21.5,
+  "colour": 17.0,
+  "light": 12.9,
+  "shape": 36.9,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/concept_frames/CON-0012.jpg"
+ },
+ "target_cell": [
+  2,
+  6
+ ],
+ "vs_target_cell": {
+  "score": 38.3,
+  "colour": 62.1,
+  "light": 40.7,
+  "shape": 7.7,
+  "cell": [
+   2,
+   6
+  ]
+ },
+ "checklist": [
+  {
+   "item": "Dark sandstone parapet / battlement on the cliff edge",
+   "src": "description / assets",
+   "auto": "pass",
+   "why": "parapet 0.400"
+  },
+  {
+   "item": "Defeated sentinel tumbling backward off it",
+   "src": "description / animation",
+   "auto": "pass",
+   "why": "sentinel 0.014"
+  },
+  {
+   "item": "Sweeping blue-grey storm clouds (storm sky dome)",
+   "src": "description / assets",
+   "auto": "pass",
+   "why": "clouds 0.218"
+  },
+  {
+   "item": "Falling sparks",
+   "src": "lighting",
+   "auto": "pass",
+   "why": "sparks 0.007"
+  },
+  {
+   "item": "Low upward cliff-edge tilt into negative sky space",
+   "src": "camera",
+   "auto": "pass",
+   "why": "camera pitch_min ok; camera z_max ok"
+  },
+  {
+   "item": "Deep blue sky vs near-black cliff, anime cel + bloom",
+   "src": "style / palette",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "Dizzying vertical, tense plunge energy",
+   "src": "story / vfx",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 5,
+ "auto_total": 5,
+ "visual": ""
+}

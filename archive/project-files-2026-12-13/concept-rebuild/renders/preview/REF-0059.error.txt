@@ -1,0 +1,17 @@
+Traceback (most recent call last):
+  File "/home/user/mahabharat/studio/tools/blender/concept_rebuild/build.py", line 149, in main
+    run(cid, a.samples, a.scale, out, check_only=a.check_only)
+    ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/mahabharat/studio/tools/blender/concept_rebuild/build.py", line 73, in run
+    mod.build(kit)
+    ~~~~~~~~~^^^^^
+  File "/home/user/mahabharat/studio/tools/blender/concept_rebuild/specs/REF-0059.py", line 58, in build
+    _s5.tag_all(k, F, "forest")
+    ~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "/home/user/mahabharat/studio/tools/blender/concept_rebuild/specs/_s5.py", line 15, in tag_all
+    k.tag(o, name)
+    ~~~~~^^^^^^^^^
+  File "/home/user/mahabharat/studio/tools/blender/concept_rebuild/kit.py", line 68, in tag
+    objs = [obj] + list(obj.children_recursive)
+                        ^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'tuple' object has no attribute 'children_recursive'

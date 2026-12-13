@@ -1,0 +1,150 @@
+{
+ "concept_id": "REF-0210",
+ "title": "Arjuna Draws the Gandiva against Karna, Tears in the Dust",
+ "build_s": 0.7,
+ "coverage": {
+  "arjuna": {
+   "frac": 0.1599,
+   "cx": 0.544,
+   "cy": 0.73,
+   "x0": 0.324,
+   "x1": 1.0,
+   "y0": 0.238,
+   "y1": 1.0
+  },
+  "chariot": {
+   "frac": 0.0956,
+   "cx": 0.464,
+   "cy": 0.618,
+   "x0": 0.045,
+   "x1": 1.0,
+   "y0": 0.37,
+   "y1": 0.85
+  },
+  "sun": {
+   "frac": 0.0524,
+   "cx": 0.842,
+   "cy": 0.368,
+   "x0": 0.648,
+   "x1": 1.0,
+   "y0": 0.276,
+   "y1": 0.448
+  },
+  "ground": {
+   "frac": 0.2113,
+   "cx": 0.501,
+   "cy": 0.837,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.646,
+   "y1": 1.0
+  },
+  "dust": {
+   "frac": 0.34,
+   "cx": 0.518,
+   "cy": 0.625,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.442,
+   "y1": 0.806
+  },
+  "banner": {
+   "frac": 0.0
+  },
+  "_camera": {
+   "lens": 32.0,
+   "z": 1.15,
+   "pitch": 9.0,
+   "dof": false
+  }
+ },
+ "check_s": 27.2,
+ "render_s": 27.2,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 63.9,
+  "colour": 65.3,
+  "light": 64.8,
+  "shape": 61.3,
+  "cell": [
+   5,
+   6
+  ],
+  "median_cell_score": 32.9,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0210_Def8U2PzkoV.jpg"
+ },
+ "target_cell": [
+  3,
+  0
+ ],
+ "vs_target_cell": {
+  "score": 28.5,
+  "colour": 30.2,
+  "light": 25.2,
+  "shape": 30.4,
+  "cell": [
+   3,
+   0
+  ]
+ },
+ "checklist": [
+  {
+   "item": "Arjuna drawing the bow, medium framing",
+   "src": "start_beats",
+   "auto": "pass",
+   "why": "arjuna 0.160"
+  },
+  {
+   "item": "Gilded chariot rail / wheel behind him",
+   "src": "start_beats / palette",
+   "auto": "pass",
+   "why": "chariot 0.096"
+  },
+  {
+   "item": "Golden sun-flare bloom behind Arjuna",
+   "src": "vfx_elements",
+   "auto": "pass",
+   "why": "sun 0.052"
+  },
+  {
+   "item": "Drifting battlefield smoke / dust",
+   "src": "vfx_elements",
+   "auto": "pass",
+   "why": "dust 0.340"
+  },
+  {
+   "item": "War banner",
+   "src": "start_beats",
+   "auto": "fail",
+   "why": "banner covers 0.000 < 0.003"
+  },
+  {
+   "item": "Low heroic angle",
+   "src": "camera_angle",
+   "auto": "pass",
+   "why": "camera pitch_min ok"
+  },
+  {
+   "item": "Dusty golden-amber war backlight; bronze/gold armour, ochre dust, crimson accents; photoreal",
+   "src": "lighting / palette",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 5,
+ "auto_total": 6,
+ "sanity": {
+  "ok": true,
+  "flags": [],
+  "lum_mean": 0.601,
+  "lum_std": 0.234,
+  "edges": 0.153,
+  "subject_cover": 0.308,
+  "tagged_cover": 0.859
+ },
+ "gate": "fail",
+ "visual": {
+  "6": "pending"
+ }
+}

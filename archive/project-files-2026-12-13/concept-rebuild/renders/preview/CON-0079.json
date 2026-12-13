@@ -1,0 +1,150 @@
+{
+ "concept_id": "CON-0079",
+ "title": "Playblast-First Heavy Wrestling Blocking",
+ "build_s": 0.4,
+ "coverage": {
+  "clay_set": {
+   "frac": 0.9251,
+   "cx": 0.506,
+   "cy": 0.491,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.0,
+   "y1": 1.0
+  },
+  "enemy": {
+   "frac": 0.0327,
+   "cx": 0.42,
+   "cy": 0.418,
+   "x0": 0.229,
+   "x1": 0.586,
+   "y0": 0.313,
+   "y1": 0.503
+  },
+  "hero": {
+   "frac": 0.0423,
+   "cx": 0.42,
+   "cy": 0.764,
+   "x0": 0.348,
+   "x1": 0.492,
+   "y0": 0.397,
+   "y1": 1.0
+  },
+  "_camera": {
+   "lens": 50.0,
+   "z": 1.3,
+   "pitch": 1.2,
+   "dof": false
+  }
+ },
+ "check_s": 25.3,
+ "render_s": 25.3,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 56.8,
+  "colour": 63.0,
+  "light": 46.6,
+  "shape": 61.6,
+  "cell": [
+   1,
+   1
+  ],
+  "median_cell_score": 40.0,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0027_DdEcUI3Spl7.jpg"
+ },
+ "old_vs_reel": {
+  "score": 49.2,
+  "colour": 17.2,
+  "light": 69.3,
+  "shape": 63.1,
+  "cell": [
+   7,
+   5
+  ],
+  "median_cell_score": 31.1,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0027_DdEcUI3Spl7.jpg"
+ },
+ "vs_old_frame": {
+  "score": 38.0,
+  "colour": 20.7,
+  "light": 35.9,
+  "shape": 60.5,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/concept_frames/CON-0079.jpg"
+ },
+ "target_cell": [
+  4,
+  4
+ ],
+ "vs_target_cell": {
+  "score": 33.1,
+  "colour": 55.3,
+  "light": 17.4,
+  "shape": 25.5,
+  "cell": [
+   4,
+   4
+  ]
+ },
+ "checklist": [
+  {
+   "item": "Heavy hero (Bhima stand-in) at the hoist apex, fists high",
+   "src": "description / animation",
+   "auto": "pass",
+   "why": "hero 0.042"
+  },
+  {
+   "item": "Enemy body lifted overhead",
+   "src": "description / assets",
+   "auto": "pass",
+   "why": "enemy 0.033"
+  },
+  {
+   "item": "Flat grey clay ground and blockout set",
+   "src": "lighting / assets",
+   "auto": "pass",
+   "why": "clay_set 0.925"
+  },
+  {
+   "item": "Hard directional cast shadow on the floor",
+   "src": "lighting",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "Side silhouette 50 mm camera",
+   "src": "camera",
+   "auto": "pass",
+   "why": "camera lens_min ok; camera lens_max ok"
+  },
+  {
+   "item": "Flat grey clay viewport look, readable silhouettes",
+   "src": "lighting / style",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "Crushing physical weight and combat clarity",
+   "src": "story_purpose",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 4,
+ "auto_total": 4,
+ "sanity": {
+  "ok": true,
+  "flags": [],
+  "lum_mean": 0.558,
+  "lum_std": 0.135,
+  "edges": 0.13,
+  "subject_cover": 1.0,
+  "tagged_cover": 1.0
+ },
+ "gate": "fail",
+ "visual": {
+  "3": "pending",
+  "5": "pending",
+  "6": "pending"
+ }
+}

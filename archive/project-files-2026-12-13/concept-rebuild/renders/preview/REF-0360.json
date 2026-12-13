@@ -1,0 +1,156 @@
+{
+ "concept_id": "REF-0360",
+ "title": "Saffron Ascetics on the Stone Ghat by the Ganga",
+ "build_s": 0.0,
+ "coverage": {
+  "backdrop_matte": {
+   "frac": 0.5,
+   "cx": 0.5,
+   "cy": 0.5,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.0,
+   "y1": 1.0
+  },
+  "wall": {
+   "frac": 0.2221,
+   "cx": 0.512,
+   "cy": 0.463,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.251,
+   "y1": 0.624
+  },
+  "crowd": {
+   "frac": 0.0188,
+   "cx": 0.113,
+   "cy": 0.315,
+   "x0": 0.006,
+   "x1": 0.229,
+   "y0": 0.251,
+   "y1": 0.379
+  },
+  "sky_band": {
+   "frac": 0.0782,
+   "cx": 0.6,
+   "cy": 0.303,
+   "x0": 0.223,
+   "x1": 1.0,
+   "y0": 0.251,
+   "y1": 0.37
+  },
+  "sadhus": {
+   "frac": 0.0355,
+   "cx": 0.537,
+   "cy": 0.569,
+   "x0": 0.212,
+   "x1": 0.816,
+   "y0": 0.489,
+   "y1": 0.624
+  },
+  "steps": {
+   "frac": 0.1416,
+   "cx": 0.476,
+   "cy": 0.679,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.586,
+   "y1": 0.749
+  },
+  "_camera": {
+   "lens": 22.0,
+   "z": 1.0,
+   "pitch": -0.6,
+   "dof": false
+  }
+ },
+ "check_s": 0.1,
+ "render_s": 1.5,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 73.9,
+  "colour": 72.7,
+  "light": 86.1,
+  "shape": 61.0,
+  "cell": [
+   5,
+   6
+  ],
+  "median_cell_score": 70.5,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0360_DGs-r4uTJLy.jpg"
+ },
+ "target_cell": [
+  4,
+  5
+ ],
+ "vs_target_cell": {
+  "score": 71.2,
+  "colour": 72.6,
+  "light": 81.9,
+  "shape": 56.9,
+  "cell": [
+   4,
+   5
+  ]
+ },
+ "checklist": [
+  {
+   "item": "Saffron-robed ascetics seated by the wall",
+   "src": "middle_beats",
+   "auto": "pass",
+   "why": "sadhus 0.035"
+  },
+  {
+   "item": "Aged stone ghat wall",
+   "src": "middle_beats / mahabharata_application",
+   "auto": "pass",
+   "why": "wall 0.222"
+  },
+  {
+   "item": "Broad ghat steps down to the river",
+   "src": "mahabharata_application",
+   "auto": "pass",
+   "why": "steps 0.142"
+  },
+  {
+   "item": "Hazy cyan sky",
+   "src": "palette",
+   "auto": "pass",
+   "why": "sky_band 0.078"
+  },
+  {
+   "item": "Riverside haze / distant crowd",
+   "src": "vfx_elements",
+   "auto": "pass",
+   "why": "crowd 0.019"
+  },
+  {
+   "item": "Slightly low-angle seated portrait framing",
+   "src": "camera_angle",
+   "auto": "pass",
+   "why": "camera z_max ok; camera pitch_min ok; camera pitch_max ok"
+  },
+  {
+   "item": "Flat overcast daylight, vintage teal sky, saffron ochre, earthy stone, film grain; letterboxed",
+   "src": "lighting / palette",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 6,
+ "auto_total": 6,
+ "sanity": {
+  "ok": true,
+  "flags": [],
+  "lum_mean": 0.25,
+  "lum_std": 0.275,
+  "edges": 0.046,
+  "subject_cover": 0.418,
+  "tagged_cover": 0.996
+ },
+ "gate": "pass",
+ "visual": {
+  "6": "pending"
+ }
+}

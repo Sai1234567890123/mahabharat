@@ -1,0 +1,156 @@
+{
+ "concept_id": "REF-0182",
+ "title": "Hastinapura Sabha Colonnade in Crimson Light",
+ "build_s": 0.1,
+ "coverage": {
+  "backdrop_matte": {
+   "frac": 0.7,
+   "cx": 0.5,
+   "cy": 0.5,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.0,
+   "y1": 1.0
+  },
+  "hall": {
+   "frac": 0.1588,
+   "cx": 0.498,
+   "cy": 0.475,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.351,
+   "y1": 0.636
+  },
+  "canopy": {
+   "frac": 0.0151,
+   "cx": 0.517,
+   "cy": 0.373,
+   "x0": 0.196,
+   "x1": 0.804,
+   "y0": 0.351,
+   "y1": 0.42
+  },
+  "figure": {
+   "frac": 0.0003,
+   "cx": 0.5,
+   "cy": 0.526,
+   "x0": 0.492,
+   "x1": 0.508,
+   "y0": 0.517,
+   "y1": 0.539
+  },
+  "floor": {
+   "frac": 0.0712,
+   "cx": 0.5,
+   "cy": 0.606,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.539,
+   "y1": 0.649
+  },
+  "mist": {
+   "frac": 0.102,
+   "cx": 0.5,
+   "cy": 0.563,
+   "x0": 0.128,
+   "x1": 0.872,
+   "y0": 0.445,
+   "y1": 0.652
+  },
+  "_camera": {
+   "lens": 22.0,
+   "z": 2.2,
+   "pitch": 0.6,
+   "dof": false
+  }
+ },
+ "check_s": 0.2,
+ "render_s": 1.1,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 74.5,
+  "colour": 71.3,
+  "light": 83.7,
+  "shape": 67.4,
+  "cell": [
+   9,
+   9
+  ],
+  "median_cell_score": 58.0,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0182_DfkP7zYvY5N.jpg"
+ },
+ "target_cell": [
+  9,
+  9
+ ],
+ "vs_target_cell": {
+  "score": 74.5,
+  "colour": 71.3,
+  "light": 83.7,
+  "shape": 67.4,
+  "cell": [
+   9,
+   9
+  ]
+ },
+ "checklist": [
+  {
+   "item": "Stone archways / colonnades along the hall",
+   "src": "middle_beats",
+   "auto": "pass",
+   "why": "hall 0.159"
+  },
+  {
+   "item": "Red overhead canopy / foliage",
+   "src": "middle_beats",
+   "auto": "fail",
+   "why": "canopy covers 0.015 < 0.03"
+  },
+  {
+   "item": "Backlit central silhouette at the archway",
+   "src": "end_beats",
+   "auto": "fail",
+   "why": "figure covers 0.000 < 0.0008"
+  },
+  {
+   "item": "Floor walkway down the aisle",
+   "src": "middle_beats",
+   "auto": "pass",
+   "why": "floor 0.071"
+  },
+  {
+   "item": "Red volumetric mist / archway bloom",
+   "src": "vfx_elements",
+   "auto": "pass",
+   "why": "mist 0.102"
+  },
+  {
+   "item": "Eye-level symmetrical one-point perspective",
+   "src": "camera_angle",
+   "auto": "pass",
+   "why": "camera z_max ok; camera pitch_min ok; camera pitch_max ok"
+  },
+  {
+   "item": "Crimson rim light vs cool charcoal stone shadows, letterboxed like the reel",
+   "src": "lighting / palette",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 4,
+ "auto_total": 6,
+ "sanity": {
+  "ok": true,
+  "flags": [],
+  "lum_mean": 0.032,
+  "lum_std": 0.099,
+  "edges": 0.019,
+  "subject_cover": 0.174,
+  "tagged_cover": 1.047
+ },
+ "gate": "fail",
+ "visual": {
+  "6": "partial: letterboxed crimson colonnade, glowing far archway, red mist and canopy match the reel band and palette; the herald silhouette is too small and swallowed by the doorway glow (fails its coverage), canopy reads as blobs and the stone barely shows cool shadows"
+ }
+}

@@ -1,0 +1,169 @@
+{
+ "concept_id": "REF-0086",
+ "title": "Astra Deadlock Over Arjuna's Shoulder",
+ "build_s": 0.8,
+ "coverage": {
+  "lightning": {
+   "frac": 0.0127,
+   "cx": 0.426,
+   "cy": 0.429,
+   "x0": 0.0,
+   "x1": 0.899,
+   "y0": 0.0,
+   "y1": 0.611
+  },
+  "mist": {
+   "frac": 0.1143,
+   "cx": 0.458,
+   "cy": 0.405,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.069,
+   "y1": 0.646
+  },
+  "letterbox": {
+   "frac": 0.3344,
+   "cx": 0.5,
+   "cy": 0.483,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.078,
+   "y1": 0.922
+  },
+  "foe": {
+   "frac": 0.0033,
+   "cx": 0.633,
+   "cy": 0.553,
+   "x0": 0.587,
+   "x1": 0.659,
+   "y0": 0.473,
+   "y1": 0.589
+  },
+  "clash": {
+   "frac": 0.0217,
+   "cx": 0.4,
+   "cy": 0.501,
+   "x0": 0.291,
+   "x1": 0.508,
+   "y0": 0.439,
+   "y1": 0.561
+  },
+  "hero": {
+   "frac": 0.0733,
+   "cx": 0.864,
+   "cy": 0.766,
+   "x0": 0.665,
+   "x1": 1.0,
+   "y0": 0.533,
+   "y1": 1.0
+  },
+  "ground": {
+   "frac": 0.1756,
+   "cx": 0.37,
+   "cy": 0.762,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.552,
+   "y1": 1.0
+  },
+  "_camera": {
+   "lens": 24.0,
+   "z": 1.75,
+   "pitch": 3.2,
+   "dof": false
+  }
+ },
+ "check_s": 25.8,
+ "render_s": 25.5,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 56.4,
+  "colour": 50.5,
+  "light": 69.7,
+  "shape": 47.8,
+  "cell": [
+   0,
+   9
+  ],
+  "median_cell_score": 55.9,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0086_Df7x7rfNWid.jpg"
+ },
+ "target_cell": [
+  3,
+  3
+ ],
+ "vs_target_cell": {
+  "score": 48.1,
+  "colour": 43.8,
+  "light": 61.3,
+  "shape": 37.7,
+  "cell": [
+   3,
+   3
+  ]
+ },
+ "checklist": [
+  {
+   "item": "Crimson-caped hero seen over the shoulder in the foreground",
+   "src": "shot_scale / camera_angle",
+   "auto": "pass",
+   "why": "hero 0.073"
+  },
+  {
+   "item": "Blinding central white lightning impact starburst",
+   "src": "lighting / vfx_elements",
+   "auto": "pass",
+   "why": "clash 0.022"
+  },
+  {
+   "item": "Jagged branching lightning bolts",
+   "src": "vfx_elements",
+   "auto": "fail",
+   "why": "lightning covers 0.013 < 0.015"
+  },
+  {
+   "item": "Churning grey storm mist",
+   "src": "vfx_elements",
+   "auto": "pass",
+   "why": "mist 0.114"
+  },
+  {
+   "item": "Opponent warrior across the clash",
+   "src": "start_beats",
+   "auto": "fail",
+   "why": "foe covers 0.003 < 0.004"
+  },
+  {
+   "item": "Thick black letterbox bars",
+   "src": "art_style",
+   "auto": "pass",
+   "why": "letterbox 0.334"
+  },
+  {
+   "item": "Impact is the key light: violet rims, deep shadow across the foreground cape",
+   "src": "lighting",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "Palette storm purple, electric violet, white core, crimson cape, slate-grey clouds",
+   "src": "palette",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 4,
+ "auto_total": 6,
+ "sanity": {
+  "ok": true,
+  "flags": [],
+  "lum_mean": 0.404,
+  "lum_std": 0.344,
+  "edges": 0.187,
+  "subject_cover": 0.445,
+  "tagged_cover": 0.735
+ },
+ "gate": "fail",
+ "visual": {}
+}

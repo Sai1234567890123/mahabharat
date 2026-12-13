@@ -1,0 +1,132 @@
+{
+ "concept_id": "REF-0216",
+ "title": "Brahmashira Slice Test: Clay Chariot Fractured by a Cyan Seam",
+ "build_s": 0.1,
+ "coverage": {
+  "backdrop": {
+   "frac": 0.5228,
+   "cx": 0.52,
+   "cy": 0.543,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.0,
+   "y1": 1.0
+  },
+  "debris": {
+   "frac": 0.036,
+   "cx": 0.449,
+   "cy": 0.405,
+   "x0": 0.017,
+   "x1": 1.0,
+   "y0": 0.125,
+   "y1": 0.699
+  },
+  "chariot": {
+   "frac": 0.1148,
+   "cx": 0.621,
+   "cy": 0.516,
+   "x0": 0.207,
+   "x1": 0.927,
+   "y0": 0.182,
+   "y1": 0.708
+  },
+  "seam": {
+   "frac": 0.6195,
+   "cx": 0.476,
+   "cy": 0.455,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.11,
+   "y1": 0.796
+  },
+  "_camera": {
+   "lens": 28.0,
+   "z": 1.6,
+   "pitch": 2.7,
+   "dof": false
+  }
+ },
+ "check_s": 0.2,
+ "render_s": 1.4,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 27.0,
+  "colour": 26.7,
+  "light": 34.2,
+  "shape": 19.0,
+  "cell": [
+   0,
+   0
+  ],
+  "median_cell_score": 18.0,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0216_Df7azLgATJt.jpg"
+ },
+ "target_cell": [
+  2,
+  4
+ ],
+ "vs_target_cell": {
+  "score": 18.1,
+  "colour": 29.4,
+  "light": 8.8,
+  "shape": 15.9,
+  "cell": [
+   2,
+   4
+  ]
+ },
+ "checklist": [
+  {
+   "item": "Grey clay war chariot (the fractured hull)",
+   "src": "middle_beats / mahabharata_application",
+   "auto": "pass",
+   "why": "chariot 0.115"
+  },
+  {
+   "item": "Emissive cyan-white fracture seam slicing through it",
+   "src": "vfx_elements",
+   "auto": "pass",
+   "why": "seam 0.620"
+  },
+  {
+   "item": "Rigid-body debris chunks bursting off the cut",
+   "src": "end_beats / vfx",
+   "auto": "pass",
+   "why": "debris 0.036"
+  },
+  {
+   "item": "Neutral grey viewport studio floor/backdrop",
+   "src": "palette",
+   "auto": "pass",
+   "why": "backdrop 0.523"
+  },
+  {
+   "item": "Low belly / 3-4 orbit view",
+   "src": "camera_angle",
+   "auto": "pass",
+   "why": "camera z_max ok"
+  },
+  {
+   "item": "Flat clay/matcap lighting, charcoal + neutral grey with a cyan plasma accent",
+   "src": "lighting / palette",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 5,
+ "auto_total": 5,
+ "sanity": {
+  "ok": true,
+  "flags": [],
+  "lum_mean": 0.73,
+  "lum_std": 0.209,
+  "edges": 0.049,
+  "subject_cover": 0.151,
+  "tagged_cover": 1.293
+ },
+ "gate": "fail",
+ "visual": {
+  "5": "pending"
+ }
+}

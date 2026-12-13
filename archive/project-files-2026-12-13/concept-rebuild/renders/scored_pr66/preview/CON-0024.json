@@ -1,0 +1,148 @@
+{
+ "concept_id": "CON-0024",
+ "title": "Circular Astra-Channeling Stance",
+ "build_s": 0.5,
+ "coverage": {
+  "particles": {
+   "frac": 0.0034,
+   "cx": 0.531,
+   "cy": 0.509,
+   "x0": 0.0,
+   "x1": 0.953,
+   "y0": 0.0,
+   "y1": 1.0
+  },
+  "hero": {
+   "frac": 0.2228,
+   "cx": 0.65,
+   "cy": 0.65,
+   "x0": 0.307,
+   "x1": 0.906,
+   "y0": 0.061,
+   "y1": 1.0
+  },
+  "rings": {
+   "frac": 0.0685,
+   "cx": 0.5,
+   "cy": 0.674,
+   "x0": 0.32,
+   "x1": 0.68,
+   "y0": 0.374,
+   "y1": 0.978
+  },
+  "mist": {
+   "frac": 0.9263,
+   "cx": 0.513,
+   "cy": 0.514,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.0,
+   "y1": 1.0
+  },
+  "ground": {
+   "frac": 0.0
+  },
+  "_camera": {
+   "lens": 50.0,
+   "z": 0.95,
+   "pitch": 15.3,
+   "dof": true
+  }
+ },
+ "check_s": 25.8,
+ "render_s": 27.5,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 60.9,
+  "colour": 63.2,
+  "light": 77.7,
+  "shape": 38.6,
+  "cell": [
+   7,
+   2
+  ],
+  "median_cell_score": 26.3,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0008_DdTgmcXhVrp.jpg"
+ },
+ "old_vs_reel": {
+  "score": 54.0,
+  "colour": 46.0,
+  "light": 53.6,
+  "shape": 63.8,
+  "cell": [
+   9,
+   9
+  ],
+  "median_cell_score": 33.9,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0008_DdTgmcXhVrp.jpg"
+ },
+ "vs_old_frame": {
+  "score": 24.8,
+  "colour": 43.6,
+  "light": 21.6,
+  "shape": 6.6,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/concept_frames/CON-0024.jpg"
+ },
+ "target_cell": null,
+ "checklist": [
+  {
+   "item": "Warrior (hands/forearms) weaving a mudra in close-up",
+   "src": "description / assets",
+   "auto": "pass",
+   "why": "hero 0.223"
+  },
+  {
+   "item": "Concentric glowing gold rings around the hands",
+   "src": "description / style vfx",
+   "auto": "pass",
+   "why": "rings 0.069"
+  },
+  {
+   "item": "Glowing mudra particles",
+   "src": "assets",
+   "auto": "pass",
+   "why": "particles 0.003"
+  },
+  {
+   "item": "Cold dust mist / storm sky behind",
+   "src": "description / vfx",
+   "auto": "pass",
+   "why": "mist 0.926"
+  },
+  {
+   "item": "Low 50 mm hero close-up",
+   "src": "camera",
+   "auto": "pass",
+   "why": "camera lens_min ok; camera lens_max ok; camera z_max ok; camera pitch_min ok"
+  },
+  {
+   "item": "Moody storm backlight + warm glowing palm rim",
+   "src": "lighting",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "Apocalyptic, misty, mythic climax tension before release",
+   "src": "vfx / story",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 5,
+ "auto_total": 5,
+ "sanity": {
+  "ok": true,
+  "flags": [],
+  "lum_mean": 0.411,
+  "lum_std": 0.288,
+  "edges": 0.077,
+  "subject_cover": 0.295,
+  "tagged_cover": 1.221
+ },
+ "gate": "pass",
+ "visual": {
+  "5": "pass: dark slate storm behind, cool rim on helmet and shoulder, warm gold glow from the palms lights the chest",
+  "6": "partial: tense dark mood with gold motes reads, but the bloomed rings hide the hands themselves, so the mudra shape is not legible; no visible dust mist layer"
+ }
+}

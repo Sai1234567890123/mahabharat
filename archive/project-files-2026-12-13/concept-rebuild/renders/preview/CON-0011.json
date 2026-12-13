@@ -1,0 +1,148 @@
+{
+ "concept_id": "CON-0011",
+ "title": "Spinning Uttariya Silk Slash Trail",
+ "build_s": 0.7,
+ "coverage": {
+  "bg": {
+   "frac": 0.732,
+   "cx": 0.466,
+   "cy": 0.472,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.0,
+   "y1": 1.0
+  },
+  "spear": {
+   "frac": 0.0409,
+   "cx": 0.757,
+   "cy": 0.514,
+   "x0": 0.191,
+   "x1": 1.0,
+   "y0": 0.084,
+   "y1": 1.0
+  },
+  "warrior": {
+   "frac": 0.0347,
+   "cx": 0.515,
+   "cy": 0.635,
+   "x0": 0.417,
+   "x1": 0.639,
+   "y0": 0.089,
+   "y1": 1.0
+  },
+  "silk": {
+   "frac": 0.1924,
+   "cx": 0.573,
+   "cy": 0.578,
+   "x0": 0.204,
+   "x1": 0.868,
+   "y0": 0.179,
+   "y1": 1.0
+  },
+  "ground": {
+   "frac": 0.0
+  },
+  "_camera": {
+   "lens": 35.0,
+   "z": 1.25,
+   "pitch": 2.7,
+   "dof": false
+  }
+ },
+ "check_s": 34.3,
+ "render_s": 34.8,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 46.3,
+  "colour": 58.8,
+  "light": 60.0,
+  "shape": 15.6,
+  "cell": [
+   1,
+   9
+  ],
+  "median_cell_score": 25.3,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0004_DgIYGMptlPV.jpg"
+ },
+ "old_vs_reel": {
+  "score": 28.3,
+  "colour": 16.7,
+  "light": 24.2,
+  "shape": 46.8,
+  "cell": [
+   2,
+   1
+  ],
+  "median_cell_score": 15.4,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0004_DgIYGMptlPV.jpg"
+ },
+ "vs_old_frame": {
+  "score": 5.2,
+  "colour": 4.4,
+  "light": 4.9,
+  "shape": 6.7,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/concept_frames/CON-0011.jpg"
+ },
+ "target_cell": [
+  0,
+  1
+ ],
+ "vs_target_cell": {
+  "score": 24.7,
+  "colour": 51.3,
+  "light": 19.3,
+  "shape": 0.0,
+  "cell": [
+   0,
+   1
+  ]
+ },
+ "checklist": [
+  {
+   "item": "Warrior silhouette mid-dodge, close-quarters",
+   "src": "description / assets",
+   "auto": "fail",
+   "why": "warrior covers 0.035 < 0.06"
+  },
+  {
+   "item": "Curved silk uttariya trails spinning around him",
+   "src": "description / assets (cloth ribbon cape)",
+   "auto": "pass",
+   "why": "silk 0.192"
+  },
+  {
+   "item": "Spear thrust + crisp metallic motion arc",
+   "src": "description / animation",
+   "auto": "pass",
+   "why": "spear 0.041"
+  },
+  {
+   "item": "Night setting behind (fog, rocks)",
+   "src": "vfx / atmosphere",
+   "auto": "pass",
+   "why": "bg 0.732"
+  },
+  {
+   "item": "Oblique 35 mm tight follow",
+   "src": "camera",
+   "auto": "pass",
+   "why": "camera lens_min ok; camera lens_max ok"
+  },
+  {
+   "item": "High-contrast rim light on the spinning silk",
+   "src": "lighting",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "Deep teal & cyan with crimson accent, anime cel + bloom",
+   "src": "style / palette",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 4,
+ "auto_total": 5,
+ "visual": ""
+}

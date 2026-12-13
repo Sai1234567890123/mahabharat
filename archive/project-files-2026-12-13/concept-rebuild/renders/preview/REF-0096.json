@@ -1,0 +1,151 @@
+{
+ "concept_id": "REF-0096",
+ "title": "Golden chariot charging the storm clouds",
+ "build_s": 1.5,
+ "coverage": {
+  "chariot": {
+   "frac": 0.3291,
+   "cx": 0.472,
+   "cy": 0.526,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.097,
+   "y1": 0.79
+  },
+  "arjuna": {
+   "frac": 0.0064,
+   "cx": 0.383,
+   "cy": 0.475,
+   "x0": 0.341,
+   "x1": 0.425,
+   "y0": 0.414,
+   "y1": 0.527
+  },
+  "krishna": {
+   "frac": 0.0049,
+   "cx": 0.629,
+   "cy": 0.473,
+   "x0": 0.587,
+   "x1": 0.659,
+   "y0": 0.426,
+   "y1": 0.605
+  },
+  "horses": {
+   "frac": 0.0003,
+   "cx": 0.976,
+   "cy": 0.522,
+   "x0": 0.955,
+   "x1": 1.0,
+   "y0": 0.514,
+   "y1": 0.527
+  },
+  "clouds": {
+   "frac": 0.2564,
+   "cx": 0.487,
+   "cy": 0.871,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.687,
+   "y1": 1.0
+  },
+  "_camera": {
+   "lens": 26.0,
+   "z": 1.1,
+   "pitch": 15.0,
+   "dof": false
+  }
+ },
+ "check_s": 26.5,
+ "render_s": 26.8,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 41.6,
+  "colour": 50.1,
+  "light": 58.0,
+  "shape": 12.7,
+  "cell": [
+   4,
+   8
+  ],
+  "median_cell_score": 29.4,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0096_DgHiq9KS2zP.jpg"
+ },
+ "target_cell": [
+  5,
+  1
+ ],
+ "vs_target_cell": {
+  "score": 30.6,
+  "colour": 37.5,
+  "light": 13.4,
+  "shape": 42.6,
+  "cell": [
+   5,
+   1
+  ]
+ },
+ "checklist": [
+  {
+   "item": "Ornate golden chariot riding the clouds",
+   "src": "start_beats / art_style",
+   "auto": "pass",
+   "why": "chariot 0.329"
+  },
+  {
+   "item": "Arjuna drawing Gandiva on the deck",
+   "src": "mahabharata_application",
+   "auto": "fail",
+   "why": "arjuna covers 0.006 < 0.04"
+  },
+  {
+   "item": "Cyan-blue Krishna at the reins",
+   "src": "mahabharata_application / palette",
+   "auto": "fail",
+   "why": "krishna covers 0.005 < 0.008"
+  },
+  {
+   "item": "White horses galloping ahead",
+   "src": "start_beats",
+   "auto": "fail",
+   "why": "horses covers 0.000 < 0.02"
+  },
+  {
+   "item": "Slate-grey storm cloud deck",
+   "src": "lighting / palette",
+   "auto": "pass",
+   "why": "clouds 0.256"
+  },
+  {
+   "item": "Side-tracking profile, slight low heroic angle",
+   "src": "camera_angle",
+   "auto": "pass",
+   "why": "camera pitch_min ok; camera pitch_max ok"
+  },
+  {
+   "item": "Warm fiery under-glow under the wheels and a blazing meteor against slate clouds",
+   "src": "lighting / vfx",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "Cel look: bold ink, flat gold / cyan / crimson / slate palette",
+   "src": "art_style / palette",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 3,
+ "auto_total": 6,
+ "sanity": {
+  "ok": true,
+  "flags": [],
+  "lum_mean": 0.551,
+  "lum_std": 0.24,
+  "edges": 0.301,
+  "subject_cover": 0.341,
+  "tagged_cover": 0.597
+ },
+ "gate": "fail",
+ "visual": {}
+}

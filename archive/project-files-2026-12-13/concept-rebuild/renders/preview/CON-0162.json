@@ -1,0 +1,178 @@
+{
+ "concept_id": "CON-0162",
+ "title": "Lone Saffron Warrior Ploughs Through the Kaurava Infantry",
+ "build_s": 0.9,
+ "coverage": {
+  "blade": {
+   "frac": 0.011,
+   "cx": 0.37,
+   "cy": 0.122,
+   "x0": 0.235,
+   "x1": 0.549,
+   "y0": 0.0,
+   "y1": 0.279
+  },
+  "horde": {
+   "frac": 0.1457,
+   "cx": 0.562,
+   "cy": 0.651,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.196,
+   "y1": 1.0
+  },
+  "embers": {
+   "frac": 0.0079,
+   "cx": 0.455,
+   "cy": 0.597,
+   "x0": 0.172,
+   "x1": 0.934,
+   "y0": 0.212,
+   "y1": 1.0
+  },
+  "hero": {
+   "frac": 0.0851,
+   "cx": 0.407,
+   "cy": 0.643,
+   "x0": 0.273,
+   "x1": 0.53,
+   "y0": 0.218,
+   "y1": 0.994
+  },
+  "thrown": {
+   "frac": 0.0256,
+   "cx": 0.639,
+   "cy": 0.51,
+   "x0": 0.26,
+   "x1": 1.0,
+   "y0": 0.251,
+   "y1": 0.631
+  },
+  "ground": {
+   "frac": 0.2439,
+   "cx": 0.424,
+   "cy": 0.845,
+   "x0": 0.0,
+   "x1": 0.997,
+   "y0": 0.492,
+   "y1": 1.0
+  },
+  "dust": {
+   "frac": 0.3272,
+   "cx": 0.621,
+   "cy": 0.669,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.218,
+   "y1": 0.978
+  },
+  "_camera": {
+   "lens": 24.0,
+   "z": 0.8,
+   "pitch": 4.5,
+   "dof": false
+  }
+ },
+ "check_s": 2.1,
+ "render_s": 79.9,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 39.7,
+  "colour": 67.5,
+  "light": 24.1,
+  "shape": 25.3,
+  "cell": [
+   9,
+   1
+  ],
+  "median_cell_score": 28.8,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0257_DgHXS__THZn.jpg"
+ },
+ "old_vs_reel": {
+  "score": 48.7,
+  "colour": 43.0,
+  "light": 59.7,
+  "shape": 42.4,
+  "cell": [
+   9,
+   1
+  ],
+  "median_cell_score": 34.2,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0257_DgHXS__THZn.jpg"
+ },
+ "vs_old_frame": {
+  "score": 28.8,
+  "colour": 47.4,
+  "light": 24.6,
+  "shape": 12.0,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/concept_frames/CON-0162.jpg"
+ },
+ "target_cell": [
+  7,
+  4
+ ],
+ "vs_target_cell": {
+  "score": 25.9,
+  "colour": 56.2,
+  "light": 17.9,
+  "shape": 0.0,
+  "cell": [
+   7,
+   4
+  ]
+ },
+ "checklist": [
+  {
+   "item": "Lone saffron-clad hero mid-strike, large in frame",
+   "src": "description",
+   "auto": "pass",
+   "why": "hero 0.085; blade 0.011"
+  },
+  {
+   "item": "Hero big enough to lead the frame",
+   "src": "description / camera",
+   "auto": "pass",
+   "why": "hero 0.085"
+  },
+  {
+   "item": "Dense dark-armoured infantry horde around him",
+   "src": "description / assets (kurukshetra_army_crowd)",
+   "auto": "pass",
+   "why": "horde 0.146"
+  },
+  {
+   "item": "Enemies knocked back / thrown by the blow",
+   "src": "animation",
+   "auto": "pass",
+   "why": "thrown 0.026"
+  },
+  {
+   "item": "Thick battle dust clouds",
+   "src": "vfx (style)",
+   "auto": "pass",
+   "why": "dust 0.327"
+  },
+  {
+   "item": "Ground embers and burning fires",
+   "src": "lighting / vfx",
+   "auto": "pass",
+   "why": "embers 0.008"
+  },
+  {
+   "item": "Dynamic tilted low tracking angle",
+   "src": "camera",
+   "auto": "pass",
+   "why": "camera z_max ok; camera lens_max ok"
+  },
+  {
+   "item": "Dusty overcast bronze-ochre light, saffron accent, charcoal enemies",
+   "src": "lighting / palette",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 7,
+ "auto_total": 7,
+ "visual": ""
+}

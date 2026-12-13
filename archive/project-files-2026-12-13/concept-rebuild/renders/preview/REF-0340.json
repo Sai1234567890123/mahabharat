@@ -1,0 +1,171 @@
+{
+ "concept_id": "REF-0340",
+ "title": "Arjuna Faces the War Elephant in the Sunbeam Forest",
+ "build_s": 1.9,
+ "coverage": {
+  "forest": {
+   "frac": 0.3447,
+   "cx": 0.568,
+   "cy": 0.209,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.0,
+   "y1": 0.649
+  },
+  "elephant": {
+   "frac": 0.0722,
+   "cx": 0.605,
+   "cy": 0.492,
+   "x0": 0.436,
+   "x1": 0.827,
+   "y0": 0.223,
+   "y1": 0.661
+  },
+  "waterfall": {
+   "frac": 0.0214,
+   "cx": 0.396,
+   "cy": 0.438,
+   "x0": 0.358,
+   "x1": 0.436,
+   "y0": 0.288,
+   "y1": 0.624
+  },
+  "arjuna": {
+   "frac": 0.0143,
+   "cx": 0.438,
+   "cy": 0.615,
+   "x0": 0.38,
+   "x1": 0.503,
+   "y0": 0.517,
+   "y1": 0.699
+  },
+  "ground": {
+   "frac": 0.3653,
+   "cx": 0.495,
+   "cy": 0.817,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.618,
+   "y1": 1.0
+  },
+  "sunbeams": {
+   "frac": 0.2433,
+   "cx": 0.287,
+   "cy": 0.282,
+   "x0": 0.0,
+   "x1": 0.609,
+   "y0": 0.0,
+   "y1": 0.743
+  },
+  "dust": {
+   "frac": 0.1433,
+   "cx": 0.583,
+   "cy": 0.637,
+   "x0": 0.073,
+   "x1": 1.0,
+   "y0": 0.533,
+   "y1": 0.768
+  },
+  "_camera": {
+   "lens": 24.0,
+   "z": 0.8,
+   "pitch": 9.6,
+   "dof": false
+  }
+ },
+ "check_s": 26.3,
+ "render_s": 67.9,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 47.0,
+  "colour": 56.5,
+  "light": 64.4,
+  "shape": 15.5,
+  "cell": [
+   1,
+   0
+  ],
+  "median_cell_score": 35.1,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0340_DeQuPmnzhlV.jpg"
+ },
+ "target_cell": [
+  1,
+  5
+ ],
+ "vs_target_cell": {
+  "score": 46.2,
+  "colour": 59.0,
+  "light": 57.1,
+  "shape": 18.6,
+  "cell": [
+   1,
+   5
+  ]
+ },
+ "checklist": [
+  {
+   "item": "Charging war elephant",
+   "src": "middle_beats",
+   "auto": "pass",
+   "why": "elephant 0.072"
+  },
+  {
+   "item": "Warrior facing it",
+   "src": "middle_beats / mahabharata_application",
+   "auto": "pass",
+   "why": "arjuna 0.014"
+  },
+  {
+   "item": "Golden sunbeams piercing the forest dust",
+   "src": "lighting / vfx",
+   "auto": "pass",
+   "why": "sunbeams 0.243"
+  },
+  {
+   "item": "Deep emerald jungle canopy and trunks",
+   "src": "palette",
+   "auto": "pass",
+   "why": "forest 0.345"
+  },
+  {
+   "item": "Dust plumes",
+   "src": "vfx_elements",
+   "auto": "pass",
+   "why": "dust 0.143"
+  },
+  {
+   "item": "Waterfall mist in the background",
+   "src": "vfx_elements",
+   "auto": "pass",
+   "why": "waterfall 0.021"
+  },
+  {
+   "item": "Low hero angle",
+   "src": "camera_angle",
+   "auto": "pass",
+   "why": "camera z_max ok; camera pitch_min ok"
+  },
+  {
+   "item": "Chiaroscuro golden-hour beams through dust; emerald, ochre, warm gold; photoreal",
+   "src": "lighting / palette",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 7,
+ "auto_total": 7,
+ "sanity": {
+  "ok": true,
+  "flags": [],
+  "lum_mean": 0.217,
+  "lum_std": 0.295,
+  "edges": 0.087,
+  "subject_cover": 0.674,
+  "tagged_cover": 1.205
+ },
+ "gate": "pass",
+ "visual": {
+  "7": "pending"
+ }
+}

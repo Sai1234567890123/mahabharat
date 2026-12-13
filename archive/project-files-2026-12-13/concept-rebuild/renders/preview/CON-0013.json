@@ -1,0 +1,154 @@
+{
+ "concept_id": "CON-0013",
+ "title": "360 deg Citadel Gopuram Orbit Reveal",
+ "build_s": 0.9,
+ "coverage": {
+  "balustrade": {
+   "frac": 0.6202,
+   "cx": 0.494,
+   "cy": 0.47,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.0,
+   "y1": 0.888
+  },
+  "chakra": {
+   "frac": 0.1982,
+   "cx": 0.568,
+   "cy": 0.232,
+   "x0": 0.345,
+   "x1": 0.793,
+   "y0": 0.0,
+   "y1": 0.52
+  },
+  "hero": {
+   "frac": 0.0042,
+   "cx": 0.545,
+   "cy": 0.429,
+   "x0": 0.508,
+   "x1": 0.564,
+   "y0": 0.335,
+   "y1": 0.531
+  },
+  "torches": {
+   "frac": 0.0223,
+   "cx": 0.32,
+   "cy": 0.905,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.391,
+   "y1": 1.0
+  },
+  "ground": {
+   "frac": 0.1551,
+   "cx": 0.46,
+   "cy": 0.907,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.765,
+   "y1": 1.0
+  },
+  "_camera": {
+   "lens": 26.0,
+   "z": 8.6,
+   "pitch": -12.2,
+   "dof": false
+  }
+ },
+ "check_s": 35.5,
+ "render_s": 38.5,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 21.8,
+  "colour": 38.4,
+  "light": 24.0,
+  "shape": 0.0,
+  "cell": [
+   0,
+   8
+  ],
+  "median_cell_score": 18.9,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0005_De1pbGyBURN.jpg"
+ },
+ "old_vs_reel": {
+  "score": 24.5,
+  "colour": 47.1,
+  "light": 23.0,
+  "shape": 0.0,
+  "cell": [
+   3,
+   2
+  ],
+  "median_cell_score": 20.9,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0005_De1pbGyBURN.jpg"
+ },
+ "vs_old_frame": {
+  "score": 14.8,
+  "colour": 23.1,
+  "light": 19.3,
+  "shape": 0.0,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/concept_frames/CON-0013.jpg"
+ },
+ "target_cell": [
+  4,
+  2
+ ],
+ "vs_target_cell": {
+  "score": 17.8,
+  "colour": 28.8,
+  "light": 22.0,
+  "shape": 0.0,
+  "cell": [
+   4,
+   2
+  ]
+ },
+ "checklist": [
+  {
+   "item": "Hero atop the balustrade in a powerful overhead lift",
+   "src": "description / animation",
+   "auto": "fail",
+   "why": "hero covers 0.004 < 0.02"
+  },
+  {
+   "item": "Carved sandstone balustrade",
+   "src": "description / assets",
+   "auto": "pass",
+   "why": "balustrade 0.620"
+  },
+  {
+   "item": "Giant Surya-chakra stone lattice window",
+   "src": "description / assets",
+   "auto": "pass",
+   "why": "chakra 0.198"
+  },
+  {
+   "item": "Army of torches below + crowd embers",
+   "src": "description / assets",
+   "auto": "pass",
+   "why": "torches 0.022"
+  },
+  {
+   "item": "High three-quarter crane angle (mid-orbit, toward bird's-eye)",
+   "src": "camera / style angle",
+   "auto": "pass",
+   "why": "camera z_min ok"
+  },
+  {
+   "item": "Warm under-torch up-light vs cool indigo sky",
+   "src": "lighting",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "Cathedral chiaroscuro: burgundy/indigo shadows, rose-magenta spot on the hero",
+   "src": "style lighting / palette",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 4,
+ "auto_total": 5,
+ "visual": ""
+}

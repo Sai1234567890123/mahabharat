@@ -1,0 +1,154 @@
+{
+ "concept_id": "CON-0256",
+ "title": "Monsoon Omen: Palms, Gopurams and the Hill in Rain-Fog",
+ "build_s": 1.5,
+ "coverage": {
+  "rain": {
+   "frac": 0.0163,
+   "cx": 0.522,
+   "cy": 0.482,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.0,
+   "y1": 1.0
+  },
+  "hill": {
+   "frac": 0.1398,
+   "cx": 0.506,
+   "cy": 0.464,
+   "x0": 0.0,
+   "x1": 0.793,
+   "y0": 0.117,
+   "y1": 0.855
+  },
+  "gopurams": {
+   "frac": 0.0935,
+   "cx": 0.489,
+   "cy": 0.599,
+   "x0": 0.232,
+   "x1": 0.746,
+   "y0": 0.33,
+   "y1": 0.888
+  },
+  "palms": {
+   "frac": 0.1934,
+   "cx": 0.482,
+   "cy": 0.841,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.559,
+   "y1": 1.0
+  },
+  "ground": {
+   "frac": 0.0523,
+   "cx": 0.515,
+   "cy": 0.954,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.883,
+   "y1": 1.0
+  },
+  "_camera": {
+   "lens": 32.0,
+   "z": 1.6,
+   "pitch": 13.2,
+   "dof": false
+  }
+ },
+ "check_s": 0.2,
+ "render_s": 1.4,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 70.0,
+  "colour": 67.6,
+  "light": 73.1,
+  "shape": 69.1,
+  "cell": [
+   5,
+   7
+  ],
+  "median_cell_score": 47.2,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0323_DcYdzobRx-b.jpg"
+ },
+ "old_vs_reel": {
+  "score": 49.6,
+  "colour": 58.1,
+  "light": 56.0,
+  "shape": 32.3,
+  "cell": [
+   4,
+   8
+  ],
+  "median_cell_score": 27.5,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0323_DcYdzobRx-b.jpg"
+ },
+ "vs_old_frame": {
+  "score": 30.6,
+  "colour": 37.1,
+  "light": 15.3,
+  "shape": 40.9,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/concept_frames/CON-0256.jpg"
+ },
+ "target_cell": [
+  5,
+  8
+ ],
+ "vs_target_cell": {
+  "score": 65.7,
+  "colour": 65.2,
+  "light": 71.2,
+  "shape": 59.8,
+  "cell": [
+   5,
+   8
+  ]
+ },
+ "checklist": [
+  {
+   "item": "Wind-whipped coconut palms in near-silhouette foreground",
+   "src": "description / lighting",
+   "auto": "pass",
+   "why": "palms 0.193"
+  },
+  {
+   "item": "Towering Arunachala hill washed by mist",
+   "src": "description",
+   "auto": "pass",
+   "why": "hill 0.140"
+  },
+  {
+   "item": "Dravidian gopuram temple silhouettes",
+   "src": "description / assets",
+   "auto": "pass",
+   "why": "gopurams 0.093"
+  },
+  {
+   "item": "Falling monsoon rain streaks",
+   "src": "camera / assets",
+   "auto": "pass",
+   "why": "rain 0.016"
+  },
+  {
+   "item": "Ground-level upward tilt",
+   "src": "camera",
+   "auto": "pass",
+   "why": "camera z_max ok; camera pitch_min ok"
+  },
+  {
+   "item": "Overcast monsoon dusk: sepia-mauve fog washing out the distance",
+   "src": "lighting",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "Palm olive-black, taupe/sepia mist, muted mauve sky, faint wet speculars",
+   "src": "palette",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 5,
+ "auto_total": 5,
+ "visual": ""
+}

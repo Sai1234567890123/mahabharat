@@ -1,0 +1,178 @@
+{
+ "concept_id": "CON-0167",
+ "title": "Viewport rig check: Arjuna locked to a galloping mount",
+ "build_s": 0.7,
+ "coverage": {
+  "ui": {
+   "frac": 0.1889,
+   "cx": 0.5,
+   "cy": 0.5,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.0,
+   "y1": 1.0
+  },
+  "rider": {
+   "frac": 0.0256,
+   "cx": 0.468,
+   "cy": 0.387,
+   "x0": 0.395,
+   "x1": 0.533,
+   "y0": 0.168,
+   "y1": 0.542
+  },
+  "locators": {
+   "frac": 0.0015,
+   "cx": 0.409,
+   "cy": 0.471,
+   "x0": 0.276,
+   "x1": 0.567,
+   "y0": 0.184,
+   "y1": 0.905
+  },
+  "cages": {
+   "frac": 0.0277,
+   "cx": 0.434,
+   "cy": 0.506,
+   "x0": 0.144,
+   "x1": 0.734,
+   "y0": 0.201,
+   "y1": 0.905
+  },
+  "mount": {
+   "frac": 0.1003,
+   "cx": 0.521,
+   "cy": 0.582,
+   "x0": 0.245,
+   "x1": 0.755,
+   "y0": 0.223,
+   "y1": 0.905
+  },
+  "vectors": {
+   "frac": 0.0019,
+   "cx": 0.446,
+   "cy": 0.585,
+   "x0": 0.282,
+   "x1": 0.517,
+   "y0": 0.307,
+   "y1": 0.905
+  },
+  "arjuna": {
+   "frac": 0.0
+  },
+  "_camera": {
+   "lens": 44.0,
+   "z": 1.45,
+   "pitch": -0.4,
+   "dof": false
+  }
+ },
+ "check_s": 0.8,
+ "render_s": 1.6,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 26.9,
+  "colour": 42.4,
+  "light": 34.5,
+  "shape": 0.0,
+  "cell": [
+   8,
+   3
+  ],
+  "median_cell_score": 24.6,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0266_DgBbHu8vjFZ.jpg"
+ },
+ "old_vs_reel": {
+  "score": 18.4,
+  "colour": 29.3,
+  "light": 10.3,
+  "shape": 15.2,
+  "cell": [
+   9,
+   5
+  ],
+  "median_cell_score": 13.9,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0266_DgBbHu8vjFZ.jpg"
+ },
+ "vs_old_frame": {
+  "score": 38.8,
+  "colour": 25.1,
+  "light": 63.5,
+  "shape": 26.0,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/concept_frames/CON-0167.jpg"
+ },
+ "target_cell": [
+  1,
+  4
+ ],
+ "vs_target_cell": {
+  "score": 24.4,
+  "colour": 40.9,
+  "light": 28.9,
+  "shape": 0.0,
+  "cell": [
+   1,
+   4
+  ]
+ },
+ "checklist": [
+  {
+   "item": "Armoured rider seated atop the running mount",
+   "src": "description",
+   "auto": "fail",
+   "why": "rider covers 0.026 < 0.03"
+  },
+  {
+   "item": "Quadruped mount in muted olive/sage clay",
+   "src": "description / palette",
+   "auto": "fail",
+   "why": "mount covers 0.100 < 0.12"
+  },
+  {
+   "item": "Lime-green / yellow wireframe control cages",
+   "src": "style / vfx",
+   "auto": "pass",
+   "why": "cages 0.028"
+  },
+  {
+   "item": "Red constraint / offset vector lines",
+   "src": "vfx",
+   "auto": "pass",
+   "why": "vectors 0.002"
+  },
+  {
+   "item": "Axis locators / pivot gizmos",
+   "src": "vfx",
+   "auto": "pass",
+   "why": "locators 0.002"
+  },
+  {
+   "item": "Dark charcoal UI header and footer",
+   "src": "palette",
+   "auto": "pass",
+   "why": "ui 0.189"
+  },
+  {
+   "item": "Level side-profile viewport camera",
+   "src": "camera",
+   "auto": "pass",
+   "why": "camera pitch_min ok; camera pitch_max ok"
+  },
+  {
+   "item": "Flat neutral viewport clay shading with crisp speculars",
+   "src": "lighting",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "Neutral grey, charcoal UI, lime/yellow cages, red lines",
+   "src": "palette",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 5,
+ "auto_total": 7,
+ "visual": ""
+}

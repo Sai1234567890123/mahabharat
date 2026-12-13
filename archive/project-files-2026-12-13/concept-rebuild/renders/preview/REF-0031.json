@@ -1,0 +1,160 @@
+{
+ "concept_id": "REF-0031",
+ "title": "Ashwatthama Powers Up in the Molten Night",
+ "build_s": 1.0,
+ "coverage": {
+  "burst": {
+   "frac": 0.1048,
+   "cx": 0.489,
+   "cy": 0.388,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.0,
+   "y1": 0.614
+  },
+  "embers": {
+   "frac": 0.0031,
+   "cx": 0.417,
+   "cy": 0.34,
+   "x0": 0.0,
+   "x1": 0.994,
+   "y0": 0.006,
+   "y1": 0.69
+  },
+  "clouds": {
+   "frac": 0.0926,
+   "cx": 0.529,
+   "cy": 0.571,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.458,
+   "y1": 0.646
+  },
+  "core": {
+   "frac": 0.323,
+   "cx": 0.5,
+   "cy": 0.544,
+   "x0": 0.073,
+   "x1": 0.927,
+   "y0": 0.304,
+   "y1": 0.787
+  },
+  "silhouette": {
+   "frac": 0.0261,
+   "cx": 0.499,
+   "cy": 0.596,
+   "x0": 0.385,
+   "x1": 0.615,
+   "y0": 0.47,
+   "y1": 0.687
+  },
+  "ground": {
+   "frac": 0.3489,
+   "cx": 0.5,
+   "cy": 0.826,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.646,
+   "y1": 1.0
+  },
+  "_camera": {
+   "lens": 30.0,
+   "z": 0.5,
+   "pitch": 8.1,
+   "dof": false
+  }
+ },
+ "check_s": 25.0,
+ "render_s": 25.2,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 85.0,
+  "colour": 86.7,
+  "light": 95.8,
+  "shape": 70.4,
+  "cell": [
+   9,
+   6
+  ],
+  "median_cell_score": 75.5,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0031_DfSa6WFzkjo.jpg"
+ },
+ "target_cell": [
+  7,
+  5
+ ],
+ "vs_target_cell": {
+  "score": 79.3,
+  "colour": 79.2,
+  "light": 90.8,
+  "shape": 65.8,
+  "cell": [
+   7,
+   5
+  ]
+ },
+ "checklist": [
+  {
+   "item": "Pitch-black warrior silhouette powering up centre frame",
+   "src": "end_beats / palette",
+   "auto": "pass",
+   "why": "silhouette 0.026"
+  },
+  {
+   "item": "Blinding cream-white radiant core behind the figure",
+   "src": "lighting / palette",
+   "auto": "pass",
+   "why": "core 0.323"
+  },
+  {
+   "item": "Radiating crimson-orange burst lines / energy pillars",
+   "src": "vfx_elements",
+   "auto": "pass",
+   "why": "burst 0.105"
+  },
+  {
+   "item": "Molten fiery clouds",
+   "src": "atmosphere / end_beats",
+   "auto": "pass",
+   "why": "clouds 0.093"
+  },
+  {
+   "item": "Glowing embers rising",
+   "src": "atmosphere",
+   "auto": "pass",
+   "why": "embers 0.003"
+  },
+  {
+   "item": "Low-angle power shot",
+   "src": "camera_angle",
+   "auto": "pass",
+   "why": "camera z_max ok; camera pitch_min ok"
+  },
+  {
+   "item": "Extreme high-contrast silhouette backlighting",
+   "src": "lighting",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "Crimson / burnt orange / cream-white / black palette, anime cel look",
+   "src": "palette / art_style",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 6,
+ "auto_total": 6,
+ "sanity": {
+  "ok": true,
+  "flags": [],
+  "lum_mean": 0.225,
+  "lum_std": 0.341,
+  "edges": 0.169,
+  "subject_cover": 0.457,
+  "tagged_cover": 0.898
+ },
+ "gate": "pass",
+ "visual": {}
+}

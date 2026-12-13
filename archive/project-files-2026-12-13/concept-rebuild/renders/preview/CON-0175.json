@@ -1,0 +1,184 @@
+{
+ "concept_id": "CON-0175",
+ "title": "Naga-loka sanctuary: twin serpent-head monoliths and turquoise falls",
+ "build_s": 0.7,
+ "coverage": {
+  "fern": {
+   "frac": 0.1569,
+   "cx": 0.15,
+   "cy": 0.56,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.0,
+   "y1": 1.0
+  },
+  "rays": {
+   "frac": 0.1936,
+   "cx": 0.388,
+   "cy": 0.514,
+   "x0": 0.169,
+   "x1": 0.759,
+   "y0": 0.0,
+   "y1": 0.905
+  },
+  "monolith": {
+   "frac": 0.1445,
+   "cx": 0.61,
+   "cy": 0.381,
+   "x0": 0.37,
+   "x1": 0.787,
+   "y0": 0.095,
+   "y1": 0.827
+  },
+  "waterfall": {
+   "frac": 0.0207,
+   "cx": 0.587,
+   "cy": 0.53,
+   "x0": 0.288,
+   "x1": 0.746,
+   "y0": 0.307,
+   "y1": 0.888
+  },
+  "mushroom": {
+   "frac": 0.0045,
+   "cx": 0.577,
+   "cy": 0.813,
+   "x0": 0.182,
+   "x1": 0.918,
+   "y0": 0.777,
+   "y1": 0.86
+  },
+  "ledge": {
+   "frac": 0.1095,
+   "cx": 0.589,
+   "cy": 0.89,
+   "x0": 0.125,
+   "x1": 1.0,
+   "y0": 0.782,
+   "y1": 1.0
+  },
+  "ground": {
+   "frac": 0.0292,
+   "cx": 0.444,
+   "cy": 0.931,
+   "x0": 0.125,
+   "x1": 1.0,
+   "y0": 0.799,
+   "y1": 1.0
+  },
+  "_camera": {
+   "lens": 26.0,
+   "z": 2.2,
+   "pitch": 12.1,
+   "dof": false
+  }
+ },
+ "check_s": 0.2,
+ "render_s": 4.9,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 35.2,
+  "colour": 61.4,
+  "light": 37.6,
+  "shape": 1.9,
+  "cell": [
+   0,
+   0
+  ],
+  "median_cell_score": 32.0,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0062_DgI857ahUy0.jpg"
+ },
+ "old_vs_reel": {
+  "score": 30.7,
+  "colour": 41.6,
+  "light": 18.1,
+  "shape": 32.7,
+  "cell": [
+   2,
+   0
+  ],
+  "median_cell_score": 26.0,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0062_DgI857ahUy0.jpg"
+ },
+ "vs_old_frame": {
+  "score": 15.1,
+  "colour": 34.4,
+  "light": 8.8,
+  "shape": 0.0,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/concept_frames/CON-0175.jpg"
+ },
+ "target_cell": [
+  1,
+  0
+ ],
+ "vs_target_cell": {
+  "score": 34.0,
+  "colour": 64.0,
+  "light": 33.3,
+  "shape": 0.0,
+  "cell": [
+   1,
+   0
+  ]
+ },
+ "checklist": [
+  {
+   "item": "Twin colossal carved serpent-head stone monoliths",
+   "src": "description",
+   "auto": "pass",
+   "why": "monolith 0.144"
+  },
+  {
+   "item": "Narrow turquoise-white waterfalls pouring from the monoliths",
+   "src": "description / vfx",
+   "auto": "pass",
+   "why": "waterfall 0.021"
+  },
+  {
+   "item": "Dark mossy foreground ledges",
+   "src": "description / palette",
+   "auto": "pass",
+   "why": "ledge 0.110"
+  },
+  {
+   "item": "Red toadstool mushrooms on the ledges",
+   "src": "description / palette",
+   "auto": "pass",
+   "why": "mushroom 0.004"
+  },
+  {
+   "item": "Warm god-ray shafts from the upper-left canopy",
+   "src": "lighting",
+   "auto": "pass",
+   "why": "rays 0.194"
+  },
+  {
+   "item": "Foreground fern / trunk silhouettes framing the shot",
+   "src": "style camera",
+   "auto": "pass",
+   "why": "fern 0.157"
+  },
+  {
+   "item": "Slight low-angle wide establishing frame",
+   "src": "camera",
+   "auto": "pass",
+   "why": "camera z_max ok; camera pitch_min ok; camera lens_max ok"
+  },
+  {
+   "item": "Celadon-teal mist, mossy greens, lime-gold sun, pine-charcoal foreground, crimson accents",
+   "src": "lighting / palette",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "Lush painterly Ghibli-like brushwork with atmospheric perspective",
+   "src": "style",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 7,
+ "auto_total": 7,
+ "visual": ""
+}

@@ -1,0 +1,163 @@
+{
+ "concept_id": "CON-0015",
+ "title": "Night Camp Banner-Raise Crane",
+ "build_s": 0.7,
+ "coverage": {
+  "pavilion": {
+   "frac": 0.4331,
+   "cx": 0.524,
+   "cy": 0.64,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.0,
+   "y1": 1.0
+  },
+  "banner": {
+   "frac": 0.0095,
+   "cx": 0.53,
+   "cy": 0.4,
+   "x0": 0.495,
+   "x1": 0.552,
+   "y0": 0.0,
+   "y1": 0.939
+  },
+  "ground": {
+   "frac": 0.1197,
+   "cx": 0.508,
+   "cy": 0.612,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.503,
+   "y1": 0.81
+  },
+  "camp": {
+   "frac": 0.018,
+   "cx": 0.22,
+   "cy": 0.703,
+   "x0": 0.0,
+   "x1": 0.734,
+   "y0": 0.587,
+   "y1": 0.866
+  },
+  "firepots": {
+   "frac": 0.0328,
+   "cx": 0.476,
+   "cy": 0.886,
+   "x0": 0.194,
+   "x1": 0.746,
+   "y0": 0.721,
+   "y1": 1.0
+  },
+  "hero": {
+   "frac": 0.0092,
+   "cx": 0.499,
+   "cy": 0.865,
+   "x0": 0.464,
+   "x1": 0.527,
+   "y0": 0.726,
+   "y1": 1.0
+  },
+  "_camera": {
+   "lens": 24.0,
+   "z": 3.4,
+   "pitch": -3.0,
+   "dof": false
+  }
+ },
+ "check_s": 36.8,
+ "render_s": 43.2,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 19.2,
+  "colour": 44.2,
+  "light": 10.6,
+  "shape": 0.0,
+  "cell": [
+   1,
+   9
+  ],
+  "median_cell_score": 16.6,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0005_De1pbGyBURN.jpg"
+ },
+ "old_vs_reel": {
+  "score": 26.1,
+  "colour": 47.6,
+  "light": 23.7,
+  "shape": 3.8,
+  "cell": [
+   3,
+   2
+  ],
+  "median_cell_score": 22.7,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0005_De1pbGyBURN.jpg"
+ },
+ "vs_old_frame": {
+  "score": 36.9,
+  "colour": 35.1,
+  "light": 39.6,
+  "shape": 35.7,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/concept_frames/CON-0015.jpg"
+ },
+ "target_cell": [
+  2,
+  3
+ ],
+ "vs_target_cell": {
+  "score": 19.0,
+  "colour": 43.3,
+  "light": 11.1,
+  "shape": 0.0,
+  "cell": [
+   2,
+   3
+  ]
+ },
+ "checklist": [
+  {
+   "item": "Hero hoisting the Kapi-dhvaja war standard overhead",
+   "src": "description / assets",
+   "auto": "fail",
+   "why": "hero covers 0.009 < 0.04; banner covers 0.009 < 0.04"
+  },
+  {
+   "item": "Circular sacred pavilion behind him",
+   "src": "description",
+   "auto": "pass",
+   "why": "pavilion 0.433"
+  },
+  {
+   "item": "Glowing night camp valley with tent array",
+   "src": "description / assets",
+   "auto": "fail",
+   "why": "camp covers 0.018 < 0.03"
+  },
+  {
+   "item": "Fire-pots lighting the hero",
+   "src": "lighting",
+   "auto": "pass",
+   "why": "firepots 0.033"
+  },
+  {
+   "item": "Orbiting crane, slight high angle",
+   "src": "camera",
+   "auto": "pass",
+   "why": "camera z_min ok; camera pitch_max ok"
+  },
+  {
+   "item": "Warm fire-pot key + moonlit rim",
+   "src": "lighting",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "Burgundy/indigo night, rose-magenta highlight on the hero, triumphant",
+   "src": "style / palette",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 3,
+ "auto_total": 5,
+ "visual": ""
+}

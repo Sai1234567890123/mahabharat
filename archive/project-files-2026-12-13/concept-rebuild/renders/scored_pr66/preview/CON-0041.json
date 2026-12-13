@@ -1,0 +1,169 @@
+{
+ "concept_id": "CON-0041",
+ "title": "Divyastra Ground Shockwave Pulse",
+ "build_s": 0.8,
+ "coverage": {
+  "trees": {
+   "frac": 0.1546,
+   "cx": 0.597,
+   "cy": 0.223,
+   "x0": 0.298,
+   "x1": 0.956,
+   "y0": 0.0,
+   "y1": 0.575
+  },
+  "astra": {
+   "frac": 0.0175,
+   "cx": 0.5,
+   "cy": 0.336,
+   "x0": 0.429,
+   "x1": 0.571,
+   "y0": 0.184,
+   "y1": 0.486
+  },
+  "arjuna": {
+   "frac": 0.014,
+   "cx": 0.5,
+   "cy": 0.59,
+   "x0": 0.436,
+   "x1": 0.561,
+   "y0": 0.43,
+   "y1": 0.81
+  },
+  "ground": {
+   "frac": 0.0847,
+   "cx": 0.488,
+   "cy": 0.753,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.514,
+   "y1": 1.0
+  },
+  "grass": {
+   "frac": 0.2457,
+   "cx": 0.5,
+   "cy": 0.794,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.542,
+   "y1": 1.0
+  },
+  "shock": {
+   "frac": 0.3142,
+   "cx": 0.5,
+   "cy": 0.752,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.564,
+   "y1": 1.0
+  },
+  "_camera": {
+   "lens": 26.0,
+   "z": 1.5,
+   "pitch": 0.0,
+   "dof": false
+  }
+ },
+ "check_s": 24.4,
+ "render_s": 26.4,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 39.3,
+  "colour": 31.6,
+  "light": 56.2,
+  "shape": 28.7,
+  "cell": [
+   6,
+   3
+  ],
+  "median_cell_score": 23.0,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0014_DfhVg4GBH4I.jpg"
+ },
+ "old_vs_reel": {
+  "score": 25.2,
+  "colour": 19.1,
+  "light": 26.7,
+  "shape": 30.6,
+  "cell": [
+   8,
+   7
+  ],
+  "median_cell_score": 15.2,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0014_DfhVg4GBH4I.jpg"
+ },
+ "vs_old_frame": {
+  "score": 26.8,
+  "colour": 19.8,
+  "light": 15.4,
+  "shape": 48.1,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/concept_frames/CON-0041.jpg"
+ },
+ "target_cell": null,
+ "checklist": [
+  {
+   "item": "Hero invoking an Astra, centred",
+   "src": "description",
+   "auto": "pass",
+   "why": "arjuna 0.014"
+  },
+  {
+   "item": "Expanding luminous horizontal shockwave rings skimming the grass",
+   "src": "description / animation / assets (shockwave material)",
+   "auto": "pass",
+   "why": "shock 0.314"
+  },
+  {
+   "item": "Tall grass field filling the foreground",
+   "src": "description / assets (grass scatter)",
+   "auto": "pass",
+   "why": "grass 0.246"
+  },
+  {
+   "item": "Dark twilight trees overhead and behind",
+   "src": "description",
+   "auto": "pass",
+   "why": "trees 0.155"
+  },
+  {
+   "item": "Blazing astra glow over the raised hands",
+   "src": "description / vfx_requirements",
+   "auto": "pass",
+   "why": "astra 0.018"
+  },
+  {
+   "item": "Wide low-horizon camera",
+   "src": "camera_plan",
+   "auto": "pass",
+   "why": "camera lens_max ok; camera z_max ok; camera pitch_min ok; camera pitch_max ok"
+  },
+  {
+   "item": "Near-black twilight lit by the rings with rim bounce on grass and trunks",
+   "src": "lighting_plan / style lighting",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "Midnight indigo, cyan-white and saffron glow, olive grass and bark brown",
+   "src": "style palette / atmosphere",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 6,
+ "auto_total": 6,
+ "sanity": {
+  "ok": true,
+  "flags": [],
+  "lum_mean": 0.406,
+  "lum_std": 0.325,
+  "edges": 0.137,
+  "subject_cover": 0.5,
+  "tagged_cover": 0.831
+ },
+ "gate": "pass",
+ "visual": {
+  "6": "partial: near-black indigo twilight under dark trunks with the rings as the main light, but the soft glow tori read as broad milky bands that wash over the grass instead of crisp rings with rim bounce on the blades",
+  "7": "partial: midnight indigo sky, cyan-white rings and a saffron inner pulse and astra sun; the olive grass and bark brown are mostly lost under the ring glow"
+ }
+}

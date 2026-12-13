@@ -1,0 +1,130 @@
+{
+ "concept_id": "CON-0036",
+ "title": "Monochrome Rim Look-Dev Pass",
+ "build_s": 0.8,
+ "coverage": {
+  "karna": {
+   "frac": 0.147,
+   "cx": 0.501,
+   "cy": 0.643,
+   "x0": 0.323,
+   "x1": 0.677,
+   "y0": 0.168,
+   "y1": 0.916
+  },
+  "lookdev_balls": {
+   "frac": 0.0422,
+   "cx": 0.5,
+   "cy": 0.908,
+   "x0": 0.056,
+   "x1": 0.944,
+   "y0": 0.804,
+   "y1": 1.0
+  },
+  "turntable": {
+   "frac": 0.0779,
+   "cx": 0.5,
+   "cy": 0.934,
+   "x0": 0.182,
+   "x1": 0.818,
+   "y0": 0.816,
+   "y1": 1.0
+  },
+  "_camera": {
+   "lens": 55.0,
+   "z": 1.6,
+   "pitch": -1.2,
+   "dof": true
+  }
+ },
+ "check_s": 26.3,
+ "render_s": 25.4,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 64.3,
+  "colour": 87.2,
+  "light": 63.5,
+  "shape": 38.4,
+  "cell": [
+   1,
+   9
+  ],
+  "median_cell_score": 30.5,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0012_DgKb_LXmiEr.jpg"
+ },
+ "old_vs_reel": {
+  "score": 23.7,
+  "colour": 7.8,
+  "light": 36.2,
+  "shape": 27.6,
+  "cell": [
+   4,
+   0
+  ],
+  "median_cell_score": 10.3,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0012_DgKb_LXmiEr.jpg"
+ },
+ "vs_old_frame": {
+  "score": 4.2,
+  "colour": 6.7,
+  "light": 0.0,
+  "shape": 6.2,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/concept_frames/CON-0036.jpg"
+ },
+ "target_cell": null,
+ "checklist": [
+  {
+   "item": "Armoured hero bust dead centre",
+   "src": "description / assets (hero armor bust)",
+   "auto": "pass",
+   "why": "karna 0.147"
+  },
+  {
+   "item": "Turntable plinth under the bust",
+   "src": "camera_plan (bust turntable)",
+   "auto": "pass",
+   "why": "turntable 0.078"
+  },
+  {
+   "item": "Chrome and grey look-dev reference balls",
+   "src": "description (look-dev pass before texturing)",
+   "auto": "pass",
+   "why": "lookdev_balls 0.042"
+  },
+  {
+   "item": "Locked frontal bust framing at chest height",
+   "src": "camera_plan / style camera_angle",
+   "auto": "pass",
+   "why": "camera lens_min ok; camera pitch_min ok; camera pitch_max ok"
+  },
+  {
+   "item": "Hard 2-point rim lights carving armour edges and shoulder silhouette out of pitch black",
+   "src": "lighting_plan / style lighting",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "Monochrome gunmetal, chrome and pure black, untextured clay look",
+   "src": "description / palette",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 4,
+ "auto_total": 4,
+ "sanity": {
+  "ok": true,
+  "flags": [],
+  "lum_mean": 0.048,
+  "lum_std": 0.176,
+  "edges": 0.08,
+  "subject_cover": 0.267,
+  "tagged_cover": 0.267
+ },
+ "gate": "pass",
+ "visual": {
+  "4": "pass: two hard white rims trace both shoulders, arms and the crown edge, a hard top light catches head and pauldrons, the rest falls to pitch black",
+  "5": "pass: fully desaturated gunmetal clay armour, chrome turntable rim and chrome/grey reference balls on pure black; the reference balls sit at the lower frame edge and the chrome ball reads small (it mirrors black)"
+ }
+}

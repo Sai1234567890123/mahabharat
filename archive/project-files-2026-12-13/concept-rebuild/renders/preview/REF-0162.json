@@ -1,0 +1,147 @@
+{
+ "concept_id": "REF-0162",
+ "title": "Indraprastha Ascent: Pandavas on the Colossal Stairs",
+ "build_s": 1.2,
+ "coverage": {
+  "temples": {
+   "frac": 0.2905,
+   "cx": 0.516,
+   "cy": 0.267,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.0,
+   "y1": 0.455
+  },
+  "vimana": {
+   "frac": 0.0492,
+   "cx": 0.302,
+   "cy": 0.104,
+   "x0": 0.106,
+   "x1": 0.676,
+   "y0": 0.0,
+   "y1": 0.21
+  },
+  "clouds": {
+   "frac": 0.0481,
+   "cx": 0.58,
+   "cy": 0.213,
+   "x0": 0.168,
+   "x1": 0.832,
+   "y0": 0.082,
+   "y1": 0.373
+  },
+  "heroes": {
+   "frac": 0.02,
+   "cx": 0.424,
+   "cy": 0.495,
+   "x0": 0.162,
+   "x1": 0.676,
+   "y0": 0.411,
+   "y1": 0.564
+  },
+  "stairs": {
+   "frac": 0.5414,
+   "cx": 0.504,
+   "cy": 0.728,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.436,
+   "y1": 1.0
+  },
+  "ground": {
+   "frac": 0.0
+  },
+  "crowd": {
+   "frac": 0.0
+  },
+  "_camera": {
+   "lens": 28.0,
+   "z": 3.6,
+   "pitch": 13.5,
+   "dof": false
+  }
+ },
+ "check_s": 25.6,
+ "render_s": 26.3,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 52.8,
+  "colour": 51.7,
+  "light": 62.5,
+  "shape": 42.7,
+  "cell": [
+   1,
+   5
+  ],
+  "median_cell_score": 29.5,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0162_Df73ioZgU4P.jpg"
+ },
+ "target_cell": null,
+ "checklist": [
+  {
+   "item": "Three figures ascending the stairs",
+   "src": "start_beats",
+   "auto": "pass",
+   "why": "heroes 0.020"
+  },
+  {
+   "item": "Colossal stepped temple-palace stairs",
+   "src": "start_beats",
+   "auto": "pass",
+   "why": "stairs 0.541"
+  },
+  {
+   "item": "Towering temple-palace shikharas",
+   "src": "start_beats / mahabharata_application",
+   "auto": "pass",
+   "why": "temples 0.290"
+  },
+  {
+   "item": "Giant flying golden Garuda vimana",
+   "src": "start_beats / vfx",
+   "auto": "pass",
+   "why": "vimana 0.049"
+  },
+  {
+   "item": "Billowing monumental clouds",
+   "src": "vfx",
+   "auto": "pass",
+   "why": "clouds 0.048"
+  },
+  {
+   "item": "Monumental low-angle stair approach",
+   "src": "camera_angle",
+   "auto": "pass",
+   "why": "camera pitch_min ok; camera z_max ok"
+  },
+  {
+   "item": "Warm hazy golden sunlight, sepia-gold vs olive-teal grade",
+   "src": "lighting / palette",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "Mythic, solemn devotional grandeur at scale",
+   "src": "atmosphere",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 6,
+ "auto_total": 6,
+ "sanity": {
+  "ok": true,
+  "flags": [],
+  "lum_mean": 0.286,
+  "lum_std": 0.129,
+  "edges": 0.053,
+  "subject_cover": 0.901,
+  "tagged_cover": 0.949
+ },
+ "gate": "pass",
+ "visual": {
+  "6": "pending",
+  "7": "pending"
+ }
+}

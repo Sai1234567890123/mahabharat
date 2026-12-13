@@ -1,0 +1,154 @@
+{
+ "concept_id": "CON-0247",
+ "title": "103 Years of Patience: Carved Facade Sweep at Golden Hour",
+ "build_s": 2.2,
+ "coverage": {
+  "eaves": {
+   "frac": 0.1745,
+   "cx": 0.323,
+   "cy": 0.4,
+   "x0": 0.0,
+   "x1": 0.824,
+   "y0": 0.0,
+   "y1": 0.793
+  },
+  "facade": {
+   "frac": 0.2452,
+   "cx": 0.401,
+   "cy": 0.636,
+   "x0": 0.0,
+   "x1": 0.846,
+   "y0": 0.0,
+   "y1": 1.0
+  },
+  "jali": {
+   "frac": 0.0672,
+   "cx": 0.261,
+   "cy": 0.342,
+   "x0": 0.0,
+   "x1": 0.746,
+   "y0": 0.034,
+   "y1": 0.721
+  },
+  "niches": {
+   "frac": 0.1354,
+   "cx": 0.268,
+   "cy": 0.819,
+   "x0": 0.0,
+   "x1": 0.818,
+   "y0": 0.559,
+   "y1": 1.0
+  },
+  "ground": {
+   "frac": 0.0252,
+   "cx": 0.904,
+   "cy": 0.945,
+   "x0": 0.727,
+   "x1": 1.0,
+   "y0": 0.849,
+   "y1": 1.0
+  },
+  "_camera": {
+   "lens": 20.0,
+   "z": 0.8,
+   "pitch": 27.2,
+   "dof": false
+  }
+ },
+ "check_s": 0.6,
+ "render_s": 4.4,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 44.3,
+  "colour": 48.5,
+  "light": 74.1,
+  "shape": 4.7,
+  "cell": [
+   1,
+   4
+  ],
+  "median_cell_score": 27.1,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0314_DeC767Fz2UF.jpg"
+ },
+ "old_vs_reel": {
+  "score": 37.4,
+  "colour": 46.6,
+  "light": 48.0,
+  "shape": 14.2,
+  "cell": [
+   6,
+   8
+  ],
+  "median_cell_score": 24.7,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0314_DeC767Fz2UF.jpg"
+ },
+ "vs_old_frame": {
+  "score": 35.3,
+  "colour": 32.2,
+  "light": 48.3,
+  "shape": 23.9,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/concept_frames/CON-0247.jpg"
+ },
+ "target_cell": [
+  1,
+  1
+ ],
+ "vs_target_cell": {
+  "score": 42.4,
+  "colour": 45.8,
+  "light": 75.4,
+  "shape": 0.0,
+  "cell": [
+   1,
+   1
+  ]
+ },
+ "checklist": [
+  {
+   "item": "Row of niches housing carved deity figures",
+   "src": "description",
+   "auto": "pass",
+   "why": "niches 0.135"
+  },
+  {
+   "item": "Pierced jali screens on the upper storey",
+   "src": "description",
+   "auto": "pass",
+   "why": "jali 0.067"
+  },
+  {
+   "item": "Deep overhanging eaves (chajja) casting shadow",
+   "src": "description",
+   "auto": "pass",
+   "why": "eaves 0.174"
+  },
+  {
+   "item": "Ornate tiered wall fills the frame, rising diagonally",
+   "src": "camera",
+   "auto": "pass",
+   "why": "facade 0.245"
+  },
+  {
+   "item": "Dramatic low angle tilted upward, wide lens",
+   "src": "camera",
+   "auto": "pass",
+   "why": "camera pitch_min ok; camera lens_max ok; camera z_max ok"
+  },
+  {
+   "item": "Golden-hour sun raking across carvings, cool slate eave shadows",
+   "src": "lighting",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "Burnished sandstone, slate-charcoal shadows, pale azure sky wedge",
+   "src": "palette",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 5,
+ "auto_total": 5,
+ "visual": ""
+}

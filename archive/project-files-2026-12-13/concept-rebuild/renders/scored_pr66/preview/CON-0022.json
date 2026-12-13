@@ -1,0 +1,154 @@
+{
+ "concept_id": "CON-0022",
+ "title": "Divyastra Radial God-Ray Detonation",
+ "build_s": 0.2,
+ "coverage": {
+  "clouds": {
+   "frac": 0.4454,
+   "cx": 0.45,
+   "cy": 0.288,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.0,
+   "y1": 0.765
+  },
+  "blast": {
+   "frac": 0.0123,
+   "cx": 0.5,
+   "cy": 0.401,
+   "x0": 0.455,
+   "x1": 0.545,
+   "y0": 0.318,
+   "y1": 0.48
+  },
+  "warriors": {
+   "frac": 0.0493,
+   "cx": 0.485,
+   "cy": 0.806,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.648,
+   "y1": 0.933
+  },
+  "ground": {
+   "frac": 0.1973,
+   "cx": 0.503,
+   "cy": 0.896,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.765,
+   "y1": 1.0
+  },
+  "rays": {
+   "frac": 0.7712,
+   "cx": 0.491,
+   "cy": 0.495,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.0,
+   "y1": 1.0
+  },
+  "_camera": {
+   "lens": 24.0,
+   "z": 1.6,
+   "pitch": 12.0,
+   "dof": false
+  }
+ },
+ "check_s": 0.5,
+ "render_s": 2.3,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 45.0,
+  "colour": 45.2,
+  "light": 81.8,
+  "shape": 1.9,
+  "cell": [
+   8,
+   2
+  ],
+  "median_cell_score": 20.9,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0008_DdTgmcXhVrp.jpg"
+ },
+ "old_vs_reel": {
+  "score": 54.4,
+  "colour": 46.5,
+  "light": 47.8,
+  "shape": 71.4,
+  "cell": [
+   5,
+   9
+  ],
+  "median_cell_score": 36.9,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0008_DdTgmcXhVrp.jpg"
+ },
+ "vs_old_frame": {
+  "score": 24.9,
+  "colour": 37.2,
+  "light": 25.5,
+  "shape": 9.9,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/concept_frames/CON-0022.jpg"
+ },
+ "target_cell": null,
+ "checklist": [
+  {
+   "item": "Golden astra detonation core, centre",
+   "src": "description / lighting",
+   "auto": "pass",
+   "why": "blast 0.012"
+  },
+  {
+   "item": "Crisp golden god-rays radiating out",
+   "src": "description",
+   "auto": "pass",
+   "why": "rays 0.771"
+  },
+  {
+   "item": "Black illusion storm clouds around the blast",
+   "src": "description / assets",
+   "auto": "pass",
+   "why": "clouds 0.445"
+  },
+  {
+   "item": "Silhouetted warriors in the foreground",
+   "src": "description",
+   "auto": "pass",
+   "why": "warriors 0.049"
+  },
+  {
+   "item": "Locked wide static frame",
+   "src": "camera",
+   "auto": "pass",
+   "why": "camera lens_max ok"
+  },
+  {
+   "item": "Blinding centre light in misty dark air",
+   "src": "lighting",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "Apocalyptic mythic climax, heroic defiance vs impossible scale",
+   "src": "story / vfx",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 5,
+ "auto_total": 5,
+ "sanity": {
+  "ok": true,
+  "flags": [],
+  "lum_mean": 0.424,
+  "lum_std": 0.249,
+  "edges": 0.109,
+  "subject_cover": 0.062,
+  "tagged_cover": 1.476
+ },
+ "gate": "pass",
+ "visual": {
+  "5": "pass: blinding gold-white core at centre with crisp radial god-rays slicing through dark misty air",
+  "6": "partial: a rank of black warrior silhouettes against the radial blast reads as defiance vs impossible scale; the illusion clouds still read sepia-brown puffballs rather than black storm, and the rays light the ground into a pale sheet"
+ }
+}

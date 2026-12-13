@@ -1,0 +1,193 @@
+{
+ "concept_id": "CON-0099",
+ "title": "Celestial Chariots and Astra Fire in the Storm",
+ "build_s": 2.2,
+ "coverage": {
+  "clouds": {
+   "frac": 0.613,
+   "cx": 0.503,
+   "cy": 0.395,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.0,
+   "y1": 0.838
+  },
+  "embers": {
+   "frac": 0.0048,
+   "cx": 0.459,
+   "cy": 0.482,
+   "x0": 0.038,
+   "x1": 0.972,
+   "y0": 0.14,
+   "y1": 0.799
+  },
+  "chariot": {
+   "frac": 0.0581,
+   "cx": 0.52,
+   "cy": 0.465,
+   "x0": 0.069,
+   "x1": 0.85,
+   "y0": 0.168,
+   "y1": 0.609
+  },
+  "arjuna": {
+   "frac": 0.0017,
+   "cx": 0.339,
+   "cy": 0.476,
+   "x0": 0.329,
+   "x1": 0.351,
+   "y0": 0.408,
+   "y1": 0.542
+  },
+  "crowd": {
+   "frac": 0.0084,
+   "cx": 0.482,
+   "cy": 0.96,
+   "x0": 0.041,
+   "x1": 0.959,
+   "y0": 0.916,
+   "y1": 0.978
+  },
+  "ground": {
+   "frac": 0.0432,
+   "cx": 0.503,
+   "cy": 0.98,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.955,
+   "y1": 1.0
+  },
+  "burst": {
+   "frac": 0.0148,
+   "cx": 0.546,
+   "cy": 0.459,
+   "x0": 0.486,
+   "x1": 0.639,
+   "y0": 0.296,
+   "y1": 0.631
+  },
+  "astra": {
+   "frac": 0.009,
+   "cx": 0.512,
+   "cy": 0.419,
+   "x0": 0.335,
+   "x1": 0.705,
+   "y0": 0.363,
+   "y1": 0.536
+  },
+  "_camera": {
+   "lens": 24.0,
+   "z": 1.6,
+   "pitch": 20.6,
+   "dof": false
+  }
+ },
+ "check_s": 26.9,
+ "render_s": 26.5,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 47.9,
+  "colour": 62.4,
+  "light": 60.1,
+  "shape": 16.8,
+  "cell": [
+   9,
+   9
+  ],
+  "median_cell_score": 29.6,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0211_DemVNH_hWb1.jpg"
+ },
+ "old_vs_reel": {
+  "score": 52.3,
+  "colour": 35.1,
+  "light": 61.4,
+  "shape": 61.9,
+  "cell": [
+   2,
+   9
+  ],
+  "median_cell_score": 43.9,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0211_DemVNH_hWb1.jpg"
+ },
+ "vs_old_frame": {
+  "score": 25.6,
+  "colour": 34.8,
+  "light": 35.3,
+  "shape": 3.7,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/concept_frames/CON-0099.jpg"
+ },
+ "target_cell": null,
+ "checklist": [
+  {
+   "item": "Two opposing war-chariots in the storm sky (wide epic scale)",
+   "src": "original_shot_description",
+   "auto": "pass",
+   "why": "chariot 0.058"
+  },
+  {
+   "item": "Arjuna's bow-draw silhouette",
+   "src": "story_purpose",
+   "auto": "fail",
+   "why": "arjuna covers 0.002 < 0.004"
+  },
+  {
+   "item": "Swirling dark storm clouds",
+   "src": "vfx_requirements",
+   "auto": "pass",
+   "why": "clouds 0.613"
+  },
+  {
+   "item": "Glowing fiery astra trails (gold and crimson counter-fire)",
+   "src": "vfx_requirements / lighting_plan",
+   "auto": "pass",
+   "why": "astra 0.009"
+  },
+  {
+   "item": "White-gold impact burst where the astras meet",
+   "src": "style vfx_elements",
+   "auto": "pass",
+   "why": "burst 0.015"
+  },
+  {
+   "item": "Fire embers in the air",
+   "src": "required_assets (fire_ember)",
+   "auto": "pass",
+   "why": "embers 0.005"
+  },
+  {
+   "item": "Low angle tilting up at the chariots",
+   "src": "camera_plan",
+   "auto": "pass",
+   "why": "camera z_max ok; camera pitch_min ok"
+  },
+  {
+   "item": "High-contrast storm chiaroscuro: indigo/charcoal sky, electric orange-gold and crimson streaks",
+   "src": "lighting_plan / palette",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "Apocalyptic sky-battle grandeur (painterly 2.5D)",
+   "src": "vfx_requirements / atmosphere",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 6,
+ "auto_total": 7,
+ "sanity": {
+  "ok": true,
+  "flags": [],
+  "lum_mean": 0.316,
+  "lum_std": 0.267,
+  "edges": 0.113,
+  "subject_cover": 0.097,
+  "tagged_cover": 0.753
+ },
+ "gate": "fail",
+ "visual": {
+  "7": "pass: charcoal/indigo storm masses, white-gold burst at centre, electric gold and crimson astra arcs and ember swarm; the clash light warms the clouds to sepia",
+  "8": "partial: two war-chariots facing off on cloud banks over a tiny army reads as a sky battle, but Arjuna's bow-draw silhouette is lost against his own chariot (0.2 % < 0.4 %, gate fail) and the chariots are small and sit low in frame"
+ }
+}

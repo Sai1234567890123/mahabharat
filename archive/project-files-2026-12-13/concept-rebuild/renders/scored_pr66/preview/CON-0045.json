@@ -1,0 +1,204 @@
+{
+ "concept_id": "CON-0045",
+ "title": "City-Over-Mist Establish Push",
+ "build_s": 1.4,
+ "coverage": {
+  "ground": {
+   "frac": 0.33,
+   "cx": 0.568,
+   "cy": 0.378,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.0,
+   "y1": 1.0
+  },
+  "spires": {
+   "frac": 0.0363,
+   "cx": 0.367,
+   "cy": 0.653,
+   "x0": 0.216,
+   "x1": 0.574,
+   "y0": 0.212,
+   "y1": 1.0
+  },
+  "city": {
+   "frac": 0.4004,
+   "cx": 0.543,
+   "cy": 0.642,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.218,
+   "y1": 1.0
+  },
+  "arjuna": {
+   "frac": 0.0192,
+   "cx": 0.917,
+   "cy": 0.365,
+   "x0": 0.806,
+   "x1": 1.0,
+   "y0": 0.229,
+   "y1": 0.52
+  },
+  "gada": {
+   "frac": 0.0041,
+   "cx": 0.828,
+   "cy": 0.305,
+   "x0": 0.799,
+   "x1": 0.868,
+   "y0": 0.235,
+   "y1": 0.358
+  },
+  "river": {
+   "frac": 0.0734,
+   "cx": 0.176,
+   "cy": 0.688,
+   "x0": 0.1,
+   "x1": 0.313,
+   "y0": 0.246,
+   "y1": 1.0
+  },
+  "stepwells": {
+   "frac": 0.0359,
+   "cx": 0.476,
+   "cy": 0.796,
+   "x0": 0.263,
+   "x1": 0.687,
+   "y0": 0.408,
+   "y1": 1.0
+  },
+  "clouds": {
+   "frac": 0.0024,
+   "cx": 0.468,
+   "cy": 0.006,
+   "x0": 0.389,
+   "x1": 0.549,
+   "y0": 0.0,
+   "y1": 0.017
+  },
+  "beam": {
+   "frac": 0.0122,
+   "cx": 0.361,
+   "cy": 0.323,
+   "x0": 0.292,
+   "x1": 0.489,
+   "y0": 0.078,
+   "y1": 0.436
+  },
+  "mist": {
+   "frac": 0.6702,
+   "cx": 0.467,
+   "cy": 0.614,
+   "x0": 0.0,
+   "x1": 0.994,
+   "y0": 0.101,
+   "y1": 1.0
+  },
+  "_camera": {
+   "lens": 28.0,
+   "z": 130.3,
+   "pitch": -25.1,
+   "dof": false
+  }
+ },
+ "check_s": 25.5,
+ "render_s": 26.4,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 55.3,
+  "colour": 41.7,
+  "light": 72.5,
+  "shape": 51.1,
+  "cell": [
+   6,
+   2
+  ],
+  "median_cell_score": 32.0,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0015_DgCYyshPE7v.jpg"
+ },
+ "old_vs_reel": {
+  "score": 53.0,
+  "colour": 24.0,
+  "light": 56.7,
+  "shape": 82.4,
+  "cell": [
+   6,
+   3
+  ],
+  "median_cell_score": 22.8,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0015_DgCYyshPE7v.jpg"
+ },
+ "vs_old_frame": {
+  "score": 34.5,
+  "colour": 36.0,
+  "light": 38.3,
+  "shape": 28.4,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/concept_frames/CON-0045.jpg"
+ },
+ "target_cell": null,
+ "checklist": [
+  {
+   "item": "Arjuna in horizontal forward flight",
+   "src": "animation_requirements / hero_focus",
+   "auto": "pass",
+   "why": "arjuna 0.019"
+  },
+  {
+   "item": "Golden gada gripped at his side",
+   "src": "animation_requirements",
+   "auto": "pass",
+   "why": "gada 0.004"
+  },
+  {
+   "item": "Sprawling city blocks below",
+   "src": "description / required_assets (nanite city blocks)",
+   "auto": "pass",
+   "why": "city 0.400"
+  },
+  {
+   "item": "Temple spires rising from the city",
+   "src": "description",
+   "auto": "pass",
+   "why": "spires 0.036"
+  },
+  {
+   "item": "Stepwells in the city fabric",
+   "src": "description",
+   "auto": "pass",
+   "why": "stepwells 0.036"
+  },
+  {
+   "item": "Morning river haze in height tiers",
+   "src": "description / lighting_plan / required_assets",
+   "auto": "pass",
+   "why": "mist 0.670"
+  },
+  {
+   "item": "High-altitude smooth forward drone push from behind",
+   "src": "camera_plan / style camera_angle",
+   "auto": "pass",
+   "why": "camera z_min ok; camera pitch_max ok"
+  },
+  {
+   "item": "Overcast blue-grey storm ambient with a golden sunrise beam; slate, gold, misty white",
+   "src": "style lighting / palette",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 7,
+ "auto_total": 7,
+ "sanity": {
+  "ok": true,
+  "flags": [],
+  "lum_mean": 0.41,
+  "lum_std": 0.146,
+  "edges": 0.186,
+  "subject_cover": 0.508,
+  "tagged_cover": 1.584
+ },
+ "gate": "pass",
+ "visual": {
+  "7": "partial: slate overcast sky, dark storm bank and a golden sunrise beam over a hazy sandstone city read; Arjuna sits clipped at the right edge and the haze banks show faint ring edges"
+ }
+}

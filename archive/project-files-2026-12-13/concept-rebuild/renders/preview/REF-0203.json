@@ -1,0 +1,171 @@
+{
+ "concept_id": "REF-0203",
+ "title": "Fire Rings in the Night Camp (Sauptika Parva)",
+ "build_s": 0.2,
+ "coverage": {
+  "smoke": {
+   "frac": 0.3649,
+   "cx": 0.486,
+   "cy": 0.192,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.0,
+   "y1": 0.392
+  },
+  "embers": {
+   "frac": 0.1627,
+   "cx": 0.484,
+   "cy": 0.735,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.298,
+   "y1": 1.0
+  },
+  "fire_ring": {
+   "frac": 0.0085,
+   "cx": 0.62,
+   "cy": 0.349,
+   "x0": 0.469,
+   "x1": 0.754,
+   "y0": 0.292,
+   "y1": 0.495
+  },
+  "crowd": {
+   "frac": 0.063,
+   "cx": 0.495,
+   "cy": 0.45,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.361,
+   "y1": 0.492
+  },
+  "bearer": {
+   "frac": 0.0072,
+   "cx": 0.578,
+   "cy": 0.457,
+   "x0": 0.497,
+   "x1": 0.654,
+   "y0": 0.373,
+   "y1": 0.536
+  },
+  "ground": {
+   "frac": 0.3498,
+   "cx": 0.507,
+   "cy": 0.749,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.486,
+   "y1": 1.0
+  },
+  "plume": {
+   "frac": 0.1086,
+   "cx": 0.282,
+   "cy": 0.417,
+   "x0": 0.05,
+   "x1": 0.542,
+   "y0": 0.276,
+   "y1": 0.567
+  },
+  "_camera": {
+   "lens": 26.0,
+   "z": 1.7,
+   "pitch": -6.7,
+   "dof": false
+  }
+ },
+ "check_s": 0.2,
+ "render_s": 2.2,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 59.6,
+  "colour": 34.2,
+  "light": 79.4,
+  "shape": 66.2,
+  "cell": [
+   6,
+   8
+  ],
+  "median_cell_score": 41.5,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0203_DdvyAnQPjK0.jpg"
+ },
+ "target_cell": [
+  5,
+  4
+ ],
+ "vs_target_cell": {
+  "score": 39.0,
+  "colour": 33.0,
+  "light": 49.9,
+  "shape": 33.2,
+  "cell": [
+   5,
+   4
+  ]
+ },
+ "checklist": [
+  {
+   "item": "Lone torch bearer at the centre",
+   "src": "start_beats / middle_beats",
+   "auto": "pass",
+   "why": "bearer 0.007"
+  },
+  {
+   "item": "Spinning circular fire ring",
+   "src": "end_beats / vfx",
+   "auto": "pass",
+   "why": "fire_ring 0.009"
+  },
+  {
+   "item": "Turbulent fire plume",
+   "src": "vfx_elements",
+   "auto": "pass",
+   "why": "plume 0.109"
+  },
+  {
+   "item": "Ground strewn with streaking embers",
+   "src": "vfx_elements",
+   "auto": "pass",
+   "why": "embers 0.163"
+  },
+  {
+   "item": "Distant crowd silhouettes with warm rim",
+   "src": "lighting",
+   "auto": "pass",
+   "why": "crowd 0.063"
+  },
+  {
+   "item": "Thick dark smoke above",
+   "src": "vfx_elements",
+   "auto": "pass",
+   "why": "smoke 0.365"
+  },
+  {
+   "item": "Eye-level / slightly low wide across the plaza",
+   "src": "camera_angle",
+   "auto": "pass",
+   "why": "camera z_max ok; camera pitch_min ok; camera pitch_max ok"
+  },
+  {
+   "item": "Single-source firelight crushing all else to black; crimson / orange / amber / white-yellow cores",
+   "src": "lighting / palette",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 7,
+ "auto_total": 7,
+ "sanity": {
+  "ok": true,
+  "flags": [],
+  "lum_mean": 0.614,
+  "lum_std": 0.351,
+  "edges": 0.17,
+  "subject_cover": 0.35,
+  "tagged_cover": 1.065
+ },
+ "gate": "fail",
+ "visual": {
+  "7": "pending"
+ }
+}

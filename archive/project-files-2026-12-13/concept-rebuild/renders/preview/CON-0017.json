@@ -1,0 +1,139 @@
+{
+ "concept_id": "CON-0017",
+ "title": "Shattered Sky Omen Before War",
+ "build_s": 0.1,
+ "coverage": {
+  "ridges": {
+   "frac": 0.306,
+   "cx": 0.652,
+   "cy": 0.61,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.0,
+   "y1": 0.933
+  },
+  "tear": {
+   "frac": 0.0159,
+   "cx": 0.304,
+   "cy": 0.42,
+   "x0": 0.16,
+   "x1": 0.448,
+   "y0": 0.318,
+   "y1": 0.553
+  },
+  "ground": {
+   "frac": 0.1227,
+   "cx": 0.559,
+   "cy": 0.938,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.821,
+   "y1": 1.0
+  },
+  "storm": {
+   "frac": 0.2342,
+   "cx": 0.393,
+   "cy": 0.43,
+   "x0": 0.0,
+   "x1": 0.762,
+   "y0": 0.179,
+   "y1": 0.62
+  },
+  "_camera": {
+   "lens": 24.0,
+   "z": 1.6,
+   "pitch": 16.2,
+   "dof": false
+  }
+ },
+ "check_s": 0.3,
+ "render_s": 55.1,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 43.8,
+  "colour": 72.4,
+  "light": 36.9,
+  "shape": 18.4,
+  "cell": [
+   1,
+   4
+  ],
+  "median_cell_score": 20.9,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0006_Dfw1Loez37-.jpg"
+ },
+ "old_vs_reel": {
+  "score": 36.4,
+  "colour": 36.9,
+  "light": 36.7,
+  "shape": 35.4,
+  "cell": [
+   0,
+   9
+  ],
+  "median_cell_score": 19.5,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0006_Dfw1Loez37-.jpg"
+ },
+ "vs_old_frame": {
+  "score": 22.3,
+  "colour": 18.6,
+  "light": 39.4,
+  "shape": 6.5,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/concept_frames/CON-0017.jpg"
+ },
+ "target_cell": [
+  1,
+  3
+ ],
+ "vs_target_cell": {
+  "score": 39.1,
+  "colour": 62.5,
+  "light": 33.1,
+  "shape": 18.7,
+  "cell": [
+   1,
+   3
+  ]
+ },
+ "checklist": [
+  {
+   "item": "Jagged dark sandstone ridges silhouetted in the foreground",
+   "src": "description / assets",
+   "auto": "pass",
+   "why": "ridges 0.306"
+  },
+  {
+   "item": "Storm-torn crimson/violet horizon tear glowing in the sky",
+   "src": "description / vfx",
+   "auto": "pass",
+   "why": "tear 0.016"
+  },
+  {
+   "item": "Volumetric storm dome of dark cloud",
+   "src": "assets",
+   "auto": "pass",
+   "why": "storm 0.234"
+  },
+  {
+   "item": "Low 24 mm wide establish",
+   "src": "camera",
+   "auto": "pass",
+   "why": "camera lens_max ok; camera z_max ok; camera pitch_min ok"
+  },
+  {
+   "item": "Deep foreground silhouette vs glowing storm sky",
+   "src": "lighting",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "Abyssal black, neon magenta-purple, crimson red; ominous dark-mythic omen",
+   "src": "palette / vfx",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 4,
+ "auto_total": 4,
+ "visual": ""
+}

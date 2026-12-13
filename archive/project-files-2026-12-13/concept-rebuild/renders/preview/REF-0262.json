@@ -1,0 +1,166 @@
+{
+ "concept_id": "REF-0262",
+ "title": "Previs: Bhima vs Duryodhana gada clash on a black ridge, red impact spike",
+ "build_s": 0.5,
+ "coverage": {
+  "page": {
+   "frac": 0.7202,
+   "cx": 0.492,
+   "cy": 0.48,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.0,
+   "y1": 1.0
+  },
+  "red_fx": {
+   "frac": 0.0099,
+   "cx": 0.549,
+   "cy": 0.351,
+   "x0": 0.391,
+   "x1": 0.698,
+   "y0": 0.26,
+   "y1": 0.42
+  },
+  "fighters": {
+   "frac": 0.0069,
+   "cx": 0.502,
+   "cy": 0.396,
+   "x0": 0.346,
+   "x1": 0.732,
+   "y0": 0.332,
+   "y1": 0.502
+  },
+  "ring": {
+   "frac": 0.0031,
+   "cx": 0.355,
+   "cy": 0.402,
+   "x0": 0.285,
+   "x1": 0.425,
+   "y0": 0.364,
+   "y1": 0.442
+  },
+  "smears": {
+   "frac": 0.0084,
+   "cx": 0.5,
+   "cy": 0.321,
+   "x0": 0.313,
+   "x1": 0.687,
+   "y0": 0.295,
+   "y1": 0.373
+  },
+  "hill": {
+   "frac": 0.1805,
+   "cx": 0.549,
+   "cy": 0.604,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.467,
+   "y1": 0.696
+  },
+  "arjuna": {
+   "frac": 0.0
+  },
+  "_camera": {
+   "lens": 30.0,
+   "z": 1.5,
+   "pitch": 6.1,
+   "dof": false
+  }
+ },
+ "check_s": 25.3,
+ "render_s": 24.5,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 35.6,
+  "colour": 44.9,
+  "light": 33.0,
+  "shape": 27.9,
+  "cell": [
+   2,
+   9
+  ],
+  "median_cell_score": 26.6,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0262_DeJXmHOzQ9F.jpg"
+ },
+ "target_cell": [
+  2,
+  0
+ ],
+ "vs_target_cell": {
+  "score": 22.5,
+  "colour": 38.9,
+  "light": 7.1,
+  "shape": 21.2,
+  "cell": [
+   2,
+   0
+  ]
+ },
+ "checklist": [
+  {
+   "item": "Stark black hill silhouette",
+   "src": "end_beats",
+   "auto": "pass",
+   "why": "hill 0.180"
+  },
+  {
+   "item": "Two duelling silhouettes with maces",
+   "src": "mahabharata_application / end_beats",
+   "auto": "fail",
+   "why": "fighters covers 0.007 < 0.01"
+  },
+  {
+   "item": "Jagged crimson impact spikes",
+   "src": "end_beats / vfx_elements",
+   "auto": "pass",
+   "why": "red_fx 0.010"
+  },
+  {
+   "item": "Red tracking / pivot ring",
+   "src": "end_beats / vfx_elements",
+   "auto": "fail",
+   "why": "ring covers 0.003 < 0.004"
+  },
+  {
+   "item": "Grey motion-smear arcs and silhouette dust plumes",
+   "src": "vfx_elements",
+   "auto": "fail",
+   "why": "smears covers 0.008 < 0.01"
+  },
+  {
+   "item": "White page with faint perspective floor grid",
+   "src": "art_style / palette",
+   "auto": "pass",
+   "why": "page 0.720"
+  },
+  {
+   "item": "Unlit high-contrast black-and-white with pure red impact accents",
+   "src": "lighting",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "Pure white, black/grey ink, stark crimson",
+   "src": "palette",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 3,
+ "auto_total": 6,
+ "sanity": {
+  "ok": true,
+  "flags": [],
+  "lum_mean": 0.593,
+  "lum_std": 0.328,
+  "edges": 0.06,
+  "subject_cover": 0.929,
+  "tagged_cover": 0.929
+ },
+ "gate": "fail",
+ "visual": {
+  "6": "pending",
+  "7": "pending"
+ }
+}

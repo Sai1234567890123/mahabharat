@@ -1,0 +1,172 @@
+{
+ "concept_id": "REF-0042",
+ "title": "Ganga Pours into Shiva's Locks",
+ "build_s": 0.6,
+ "coverage": {
+  "torrent": {
+   "frac": 0.1317,
+   "cx": 0.428,
+   "cy": 0.317,
+   "x0": 0.112,
+   "x1": 0.704,
+   "y0": 0.0,
+   "y1": 0.508
+  },
+  "shiva": {
+   "frac": 0.0454,
+   "cx": 0.535,
+   "cy": 0.598,
+   "x0": 0.38,
+   "x1": 0.743,
+   "y0": 0.429,
+   "y1": 0.777
+  },
+  "locks": {
+   "frac": 0.0282,
+   "cx": 0.558,
+   "cy": 0.622,
+   "x0": 0.207,
+   "x1": 0.888,
+   "y0": 0.486,
+   "y1": 0.759
+  },
+  "rocks": {
+   "frac": 0.1578,
+   "cx": 0.537,
+   "cy": 0.91,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.784,
+   "y1": 1.0
+  },
+  "sage": {
+   "frac": 0.0035,
+   "cx": 0.03,
+   "cy": 0.873,
+   "x0": 0.0,
+   "x1": 0.112,
+   "y0": 0.824,
+   "y1": 0.944
+  },
+  "ground": {
+   "frac": 0.0117,
+   "cx": 0.278,
+   "cy": 0.943,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.89,
+   "y1": 1.0
+  },
+  "mist": {
+   "frac": 0.178,
+   "cx": 0.506,
+   "cy": 0.911,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.777,
+   "y1": 1.0
+  },
+  "_camera": {
+   "lens": 24.0,
+   "z": 2.0,
+   "pitch": 29.6,
+   "dof": false
+  }
+ },
+ "check_s": 29.3,
+ "render_s": 26.7,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 52.8,
+  "colour": 55.4,
+  "light": 62.0,
+  "shape": 39.1,
+  "cell": [
+   3,
+   9
+  ],
+  "median_cell_score": 42.0,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0042_DgALuVXyAzE.jpg"
+ },
+ "target_cell": [
+  4,
+  5
+ ],
+ "vs_target_cell": {
+  "score": 47.9,
+  "colour": 54.0,
+  "light": 53.1,
+  "shape": 34.7,
+  "cell": [
+   4,
+   5
+  ]
+ },
+ "checklist": [
+  {
+   "item": "Colossal Shiva figure with uplifted arm, centre",
+   "src": "middle/end beats",
+   "auto": "pass",
+   "why": "shiva 0.045"
+  },
+  {
+   "item": "White cascade pouring vertically from the top of frame",
+   "src": "start beats / lighting",
+   "auto": "pass",
+   "why": "torrent 0.132"
+  },
+  {
+   "item": "Swirling matted locks fanned across the storm",
+   "src": "end beats / vfx",
+   "auto": "pass",
+   "why": "locks 0.028"
+  },
+  {
+   "item": "Tiny vermilion-robed sage kneeling on dark rocks below",
+   "src": "middle/end beats / palette",
+   "auto": "pass",
+   "why": "sage 0.004"
+  },
+  {
+   "item": "Jagged charcoal rocky precipice",
+   "src": "blender_tasks / palette",
+   "auto": "pass",
+   "why": "rocks 0.158"
+  },
+  {
+   "item": "Full-canvas low-angle monumental perspective",
+   "src": "camera_angle",
+   "auto": "pass",
+   "why": "camera pitch_min ok"
+  },
+  {
+   "item": "Top-down heavenly shaft on white foam vs slate mountain shadow",
+   "src": "lighting",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "Painterly oil look, slate-blue / foam white / bronze-umber / vermilion",
+   "src": "palette / art_style",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 6,
+ "auto_total": 6,
+ "sanity": {
+  "ok": true,
+  "flags": [],
+  "lum_mean": 0.519,
+  "lum_std": 0.217,
+  "edges": 0.085,
+  "subject_cover": 0.367,
+  "tagged_cover": 0.556
+ },
+ "gate": "pass",
+ "visual": {
+  "6": "partial: bright white top-down torrent against slate-grey sky and charcoal rock; shaft lacks a radiant mist column and the storm mountains are flat",
+  "7": "partial: kuwahara gives a soft painted look in slate/foam/umber, vermilion sage cut at the left edge; Shiva is a recoloured Krishna rig, smaller in frame than the reel's canvas-filling torso, locks read as dark ribbons"
+ }
+}

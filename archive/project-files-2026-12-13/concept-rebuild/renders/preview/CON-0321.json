@@ -1,0 +1,178 @@
+{
+ "concept_id": "CON-0321",
+ "title": "Hastinapura courtyard colonnade: banners, gilded lions, patrolling guards",
+ "build_s": 1.0,
+ "coverage": {
+  "colonnade": {
+   "frac": 0.3547,
+   "cx": 0.648,
+   "cy": 0.467,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.0,
+   "y1": 1.0
+  },
+  "dust": {
+   "frac": 0.1861,
+   "cx": 0.521,
+   "cy": 0.308,
+   "x0": 0.21,
+   "x1": 0.997,
+   "y0": 0.0,
+   "y1": 0.994
+  },
+  "banners": {
+   "frac": 0.1898,
+   "cx": 0.602,
+   "cy": 0.666,
+   "x0": 0.226,
+   "x1": 1.0,
+   "y0": 0.145,
+   "y1": 1.0
+  },
+  "ground": {
+   "frac": 0.1841,
+   "cx": 0.188,
+   "cy": 0.705,
+   "x0": 0.0,
+   "x1": 0.721,
+   "y0": 0.369,
+   "y1": 1.0
+  },
+  "lions": {
+   "frac": 0.0161,
+   "cx": 0.591,
+   "cy": 0.664,
+   "x0": 0.348,
+   "x1": 0.665,
+   "y0": 0.402,
+   "y1": 0.793
+  },
+  "guards": {
+   "frac": 0.0043,
+   "cx": 0.378,
+   "cy": 0.519,
+   "x0": 0.144,
+   "x1": 0.658,
+   "y0": 0.413,
+   "y1": 0.603
+  },
+  "warrior": {
+   "frac": 0.0043,
+   "cx": 0.452,
+   "cy": 0.836,
+   "x0": 0.433,
+   "x1": 0.47,
+   "y0": 0.737,
+   "y1": 0.939
+  },
+  "_camera": {
+   "lens": 28.0,
+   "z": 6.5,
+   "pitch": -11.0,
+   "dof": false
+  }
+ },
+ "check_s": 0.3,
+ "render_s": 4.0,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 28.0,
+  "colour": 43.3,
+  "light": 20.0,
+  "shape": 19.6,
+  "cell": [
+   7,
+   6
+  ],
+  "median_cell_score": 22.1,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0032_DcwcsI5zcYU.jpg"
+ },
+ "old_vs_reel": {
+  "score": 46.4,
+  "colour": 55.6,
+  "light": 31.1,
+  "shape": 53.7,
+  "cell": [
+   3,
+   9
+  ],
+  "median_cell_score": 41.7,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0032_DcwcsI5zcYU.jpg"
+ },
+ "vs_old_frame": {
+  "score": 32.2,
+  "colour": 39.2,
+  "light": 28.3,
+  "shape": 28.5,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/concept_frames/CON-0321.jpg"
+ },
+ "target_cell": [
+  8,
+  9
+ ],
+ "vs_target_cell": {
+  "score": 25.9,
+  "colour": 44.6,
+  "light": 18.0,
+  "shape": 13.3,
+  "cell": [
+   8,
+   9
+  ]
+ },
+ "checklist": [
+  {
+   "item": "Grand sandstone colonnade with arches receding diagonally",
+   "src": "camera / assets",
+   "auto": "pass",
+   "why": "colonnade 0.355"
+  },
+  {
+   "item": "Red-and-ivory banners hanging between the pillars",
+   "src": "palette / vfx",
+   "auto": "pass",
+   "why": "banners 0.190"
+  },
+  {
+   "item": "Gilded lion statues on plinths",
+   "src": "description / assets",
+   "auto": "pass",
+   "why": "lions 0.016"
+  },
+  {
+   "item": "Armoured guards patrolling the walkway",
+   "src": "description",
+   "auto": "pass",
+   "why": "guards 0.004"
+  },
+  {
+   "item": "Foreground armoured warrior",
+   "src": "description",
+   "auto": "fail",
+   "why": "warrior covers 0.004 < 0.005"
+  },
+  {
+   "item": "Sunlit floating dust and shafts",
+   "src": "vfx / lighting",
+   "auto": "pass",
+   "why": "dust 0.186"
+  },
+  {
+   "item": "Elevated three-quarter angle looking down the colonnade",
+   "src": "camera",
+   "auto": "pass",
+   "why": "camera z_min ok; camera pitch_max ok"
+  },
+  {
+   "item": "Warm directional afternoon sun, crisp colonnade shadows; sandstone ochre, crimson/ivory, bronze-gold, slate shadow",
+   "src": "lighting / palette",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 6,
+ "auto_total": 7,
+ "visual": ""
+}

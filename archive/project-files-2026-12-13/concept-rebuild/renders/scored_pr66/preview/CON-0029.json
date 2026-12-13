@@ -1,0 +1,139 @@
+{
+ "concept_id": "CON-0029",
+ "title": "Kurukshetra Ill-Omen Vulture Swarm",
+ "build_s": 7.0,
+ "coverage": {
+  "flock": {
+   "frac": 0.0258,
+   "cx": 0.498,
+   "cy": 0.254,
+   "x0": 0.188,
+   "x1": 0.806,
+   "y0": 0.0,
+   "y1": 0.603
+  },
+  "chariots": {
+   "frac": 0.1714,
+   "cx": 0.511,
+   "cy": 0.8,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.469,
+   "y1": 1.0
+  },
+  "ground": {
+   "frac": 0.0874,
+   "cx": 0.482,
+   "cy": 0.944,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.849,
+   "y1": 1.0
+  },
+  "clouds": {
+   "frac": 0.4758,
+   "cx": 0.568,
+   "cy": 0.384,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.0,
+   "y1": 0.732
+  },
+  "_camera": {
+   "lens": 24.0,
+   "z": 1.7,
+   "pitch": 15.8,
+   "dof": false
+  }
+ },
+ "check_s": 0.4,
+ "render_s": 1.7,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 43.1,
+  "colour": 65.7,
+  "light": 22.6,
+  "shape": 40.7,
+  "cell": [
+   1,
+   0
+  ],
+  "median_cell_score": 36.8,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0010_Dflb6FNzBAf.jpg"
+ },
+ "old_vs_reel": {
+  "score": 48.8,
+  "colour": 57.2,
+  "light": 29.6,
+  "shape": 61.5,
+  "cell": [
+   1,
+   0
+  ],
+  "median_cell_score": 39.0,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0010_Dflb6FNzBAf.jpg"
+ },
+ "vs_old_frame": {
+  "score": 48.6,
+  "colour": 43.9,
+  "light": 65.9,
+  "shape": 34.0,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/concept_frames/CON-0029.jpg"
+ },
+ "target_cell": null,
+ "checklist": [
+  {
+   "item": "Hundreds of crow/vulture silhouettes spiralling",
+   "src": "description / assets",
+   "auto": "pass",
+   "why": "flock 0.026"
+  },
+  {
+   "item": "Chariots with raised spears below",
+   "src": "description",
+   "auto": "pass",
+   "why": "chariots 0.171"
+  },
+  {
+   "item": "Hazy rose-amber cloud layers",
+   "src": "description / assets",
+   "auto": "pass",
+   "why": "clouds 0.476"
+  },
+  {
+   "item": "Wide upward framing",
+   "src": "camera",
+   "auto": "pass",
+   "why": "camera lens_max ok; camera pitch_min ok"
+  },
+  {
+   "item": "Atmospheric haze layering the flock depth",
+   "src": "lighting",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "Ominous yet epic sky scale over the battlefield",
+   "src": "vfx / story",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 4,
+ "auto_total": 4,
+ "sanity": {
+  "ok": true,
+  "flags": [],
+  "lum_mean": 0.528,
+  "lum_std": 0.237,
+  "edges": 0.16,
+  "subject_cover": 0.197,
+  "tagged_cover": 0.76
+ },
+ "gate": "pass",
+ "visual": {
+  "4": "partial: near birds read dark and crisp, far flock fades pinkish into the mist, but the cloud layers are a flat pale haze rather than distinct rose-amber banks",
+  "5": "pass: a dense spiralling swarm of carrion birds hangs over silhouetted chariot ranks and spears, ominous and wide"
+ }
+}

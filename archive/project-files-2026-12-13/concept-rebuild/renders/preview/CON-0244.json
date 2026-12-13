@@ -1,0 +1,160 @@
+{
+ "concept_id": "CON-0244",
+ "title": "Schist Relief Lookdev: Ganesha and Attendants above Hamsa Friezes",
+ "build_s": 2.2,
+ "coverage": {
+  "friezes": {
+   "frac": 0.6723,
+   "cx": 0.513,
+   "cy": 0.543,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.0,
+   "y1": 1.0
+  },
+  "attendants": {
+   "frac": 0.1526,
+   "cx": 0.403,
+   "cy": 0.416,
+   "x0": 0.0,
+   "x1": 0.915,
+   "y0": 0.0,
+   "y1": 0.698
+  },
+  "ganesha": {
+   "frac": 0.1416,
+   "cx": 0.546,
+   "cy": 0.326,
+   "x0": 0.392,
+   "x1": 0.702,
+   "y0": 0.0,
+   "y1": 0.654
+  },
+  "chariot_relief": {
+   "frac": 0.032,
+   "cx": 0.472,
+   "cy": 0.74,
+   "x0": 0.003,
+   "x1": 1.0,
+   "y0": 0.615,
+   "y1": 0.888
+  },
+  "ground": {
+   "frac": 0.0015,
+   "cx": 0.978,
+   "cy": 0.989,
+   "x0": 0.937,
+   "x1": 1.0,
+   "y0": 0.966,
+   "y1": 1.0
+  },
+  "_camera": {
+   "lens": 30.0,
+   "z": 2.3,
+   "pitch": 0.0,
+   "dof": false
+  }
+ },
+ "check_s": 0.4,
+ "render_s": 2.9,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 54.5,
+  "colour": 67.1,
+  "light": 62.8,
+  "shape": 30.0,
+  "cell": [
+   3,
+   1
+  ],
+  "median_cell_score": 37.1,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0311_De_BsLWzCMl.jpg"
+ },
+ "old_vs_reel": {
+  "score": 42.4,
+  "colour": 13.3,
+  "light": 35.2,
+  "shape": 84.7,
+  "cell": [
+   5,
+   4
+  ],
+  "median_cell_score": 28.0,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0311_De_BsLWzCMl.jpg"
+ },
+ "vs_old_frame": {
+  "score": 20.2,
+  "colour": 13.0,
+  "light": 16.5,
+  "shape": 32.9,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/concept_frames/CON-0244.jpg"
+ },
+ "target_cell": [
+  3,
+  5
+ ],
+ "vs_target_cell": {
+  "score": 48.0,
+  "colour": 71.4,
+  "light": 33.3,
+  "shape": 37.8,
+  "cell": [
+   3,
+   5
+  ]
+ },
+ "checklist": [
+  {
+   "item": "Carved Ganesha deity panel with attendants",
+   "src": "description",
+   "auto": "pass",
+   "why": "ganesha 0.142"
+  },
+  {
+   "item": "Attendant figures flanking the deity",
+   "src": "description",
+   "auto": "pass",
+   "why": "attendants 0.153"
+  },
+  {
+   "item": "Scrolled hamsa / medallion friezes stacked below",
+   "src": "description",
+   "auto": "pass",
+   "why": "friezes 0.672"
+  },
+  {
+   "item": "Chariot-wheel relief band on the plinth",
+   "src": "story / assets",
+   "auto": "pass",
+   "why": "chariot_relief 0.032"
+  },
+  {
+   "item": "Three-quarter eye-level close view along the plinth",
+   "src": "camera",
+   "auto": "pass",
+   "why": "camera pitch_min ok; camera pitch_max ok; camera z_max ok; camera lens_min ok"
+  },
+  {
+   "item": "Grazing daylight with silver-grey specular on polished schist",
+   "src": "lighting",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "Gunmetal grey, silver-slate highlights, warm ochre patina in recesses",
+   "src": "lighting palette",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "Museum-grade deep undercut micro-carving",
+   "src": "vfx / style",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 5,
+ "auto_total": 5,
+ "visual": ""
+}

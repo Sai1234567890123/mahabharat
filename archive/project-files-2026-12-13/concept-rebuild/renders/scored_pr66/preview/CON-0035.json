@@ -1,0 +1,196 @@
+{
+ "concept_id": "CON-0035",
+ "title": "Symmetrical Multi-Arm Vishwaroopa Unfold",
+ "build_s": 0.6,
+ "coverage": {
+  "wall": {
+   "frac": 0.4887,
+   "cx": 0.5,
+   "cy": 0.321,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.0,
+   "y1": 0.693
+  },
+  "bars": {
+   "frac": 0.1214,
+   "cx": 0.5,
+   "cy": 0.344,
+   "x0": 0.031,
+   "x1": 0.969,
+   "y0": 0.0,
+   "y1": 0.698
+  },
+  "lightning": {
+   "frac": 0.0078,
+   "cx": 0.477,
+   "cy": 0.348,
+   "x0": 0.326,
+   "x1": 0.643,
+   "y0": 0.19,
+   "y1": 0.564
+  },
+  "arms": {
+   "frac": 0.0508,
+   "cx": 0.5,
+   "cy": 0.507,
+   "x0": 0.251,
+   "x1": 0.749,
+   "y0": 0.212,
+   "y1": 0.715
+  },
+  "krishna": {
+   "frac": 0.0471,
+   "cx": 0.5,
+   "cy": 0.653,
+   "x0": 0.426,
+   "x1": 0.574,
+   "y0": 0.313,
+   "y1": 1.0
+  },
+  "floor": {
+   "frac": 0.2735,
+   "cx": 0.5,
+   "cy": 0.848,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.698,
+   "y1": 1.0
+  },
+  "portal": {
+   "frac": 0.0107,
+   "cx": 0.5,
+   "cy": 0.931,
+   "x0": 0.207,
+   "x1": 0.793,
+   "y0": 0.877,
+   "y1": 1.0
+  },
+  "arm_halo": {
+   "frac": 0.0535,
+   "cx": 0.5,
+   "cy": 0.519,
+   "x0": 0.273,
+   "x1": 0.727,
+   "y0": 0.268,
+   "y1": 0.693
+  },
+  "portal_glow": {
+   "frac": 0.0761,
+   "cx": 0.5,
+   "cy": 0.937,
+   "x0": 0.176,
+   "x1": 0.824,
+   "y0": 0.849,
+   "y1": 1.0
+  },
+  "_camera": {
+   "lens": 35.0,
+   "z": 1.25,
+   "pitch": 0.6,
+   "dof": false
+  }
+ },
+ "check_s": 26.7,
+ "render_s": 25.6,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 25.5,
+  "colour": 29.5,
+  "light": 29.2,
+  "shape": 16.6,
+  "cell": [
+   1,
+   0
+  ],
+  "median_cell_score": 15.1,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0012_DgKb_LXmiEr.jpg"
+ },
+ "old_vs_reel": {
+  "score": 30.2,
+  "colour": 12.1,
+  "light": 42.4,
+  "shape": 37.1,
+  "cell": [
+   3,
+   0
+  ],
+  "median_cell_score": 12.0,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0012_DgKb_LXmiEr.jpg"
+ },
+ "vs_old_frame": {
+  "score": 35.1,
+  "colour": 15.4,
+  "light": 42.9,
+  "shape": 49.0,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/concept_frames/CON-0035.jpg"
+ },
+ "target_cell": null,
+ "checklist": [
+  {
+   "item": "Single dark silhouette dead centre",
+   "src": "description",
+   "auto": "pass",
+   "why": "krishna 0.047"
+  },
+  {
+   "item": "Six luminous arms unfolding in mirrored pairs",
+   "src": "description / assets (multi-arm deity rig)",
+   "auto": "pass",
+   "why": "arms 0.051"
+  },
+  {
+   "item": "Stark vertical pillars of light behind",
+   "src": "description / assets (vertical light bars)",
+   "auto": "pass",
+   "why": "bars 0.121"
+  },
+  {
+   "item": "Glowing emerald floor portal underfoot",
+   "src": "style lighting / vfx_elements",
+   "auto": "pass",
+   "why": "portal 0.011"
+  },
+  {
+   "item": "Brief white lightning arc behind the torso",
+   "src": "style vfx_elements",
+   "auto": "pass",
+   "why": "lightning 0.008"
+  },
+  {
+   "item": "Locked symmetrical frontal medium-wide",
+   "src": "camera_plan / style camera_angle",
+   "auto": "pass",
+   "why": "camera pitch_min ok; camera pitch_max ok; camera lens_min ok; camera lens_max ok"
+  },
+  {
+   "item": "Crisp monochrome backlight with subtle fog",
+   "src": "lighting_plan",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "Pure black, gunmetal grey, white light and saturated emerald; hypnotic austere stillness",
+   "src": "palette / vfx",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 6,
+ "auto_total": 6,
+ "sanity": {
+  "ok": true,
+  "flags": [],
+  "lum_mean": 0.639,
+  "lum_std": 0.24,
+  "edges": 0.138,
+  "subject_cover": 0.78,
+  "tagged_cover": 1.13
+ },
+ "gate": "pass",
+ "visual": {
+  "6": "pass: stark white light bars backlight the pure-black silhouette, a hard top spot and light grey fog; the emerald portal adds the only colour",
+  "7": "partial: black, gunmetal, white and emerald match, but the six luminous arms are mint-glow primitive tubes with ball hands that read more like bones than divine arms (no multi-arm rig); the lightning arc is a thin white scribble"
+ }
+}

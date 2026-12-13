@@ -1,0 +1,145 @@
+{
+ "concept_id": "CON-0087",
+ "title": "Steep Canyon River Vertigo Tilt",
+ "build_s": 0.5,
+ "coverage": {
+  "cliff": {
+   "frac": 0.905,
+   "cx": 0.488,
+   "cy": 0.531,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.0,
+   "y1": 1.0
+  },
+  "foliage": {
+   "frac": 0.095,
+   "cx": 0.618,
+   "cy": 0.207,
+   "x0": 0.32,
+   "x1": 0.947,
+   "y0": 0.0,
+   "y1": 0.453
+  },
+  "streak": {
+   "frac": 0.0035,
+   "cx": 0.611,
+   "cy": 0.3,
+   "x0": 0.567,
+   "x1": 0.721,
+   "y0": 0.006,
+   "y1": 0.48
+  },
+  "ground": {
+   "frac": 0.0
+  },
+  "river": {
+   "frac": 0.0
+  },
+  "figure": {
+   "frac": 0.0
+  },
+  "_camera": {
+   "lens": 24.0,
+   "z": 42.0,
+   "pitch": -50.8,
+   "dof": false
+  }
+ },
+ "check_s": 1.1,
+ "render_s": 2.0,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 45.8,
+  "colour": 42.4,
+  "light": 41.5,
+  "shape": 54.9,
+  "cell": [
+   7,
+   2
+  ],
+  "median_cell_score": 28.3,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0029_Deo7-1ts8AN.jpg"
+ },
+ "old_vs_reel": {
+  "score": 42.6,
+  "colour": 38.5,
+  "light": 34.0,
+  "shape": 57.3,
+  "cell": [
+   6,
+   5
+  ],
+  "median_cell_score": 30.5,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0029_Deo7-1ts8AN.jpg"
+ },
+ "vs_old_frame": {
+  "score": 19.6,
+  "colour": 17.4,
+  "light": 12.9,
+  "shape": 29.8,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/concept_frames/CON-0087.jpg"
+ },
+ "target_cell": null,
+ "checklist": [
+  {
+   "item": "Huge sheer canyon stone walls dominate the frame",
+   "src": "description / assets",
+   "auto": "pass",
+   "why": "cliff 0.905"
+  },
+  {
+   "item": "Bright thin mountain river ribbon in the lower corner far below",
+   "src": "description / assets",
+   "auto": "fail",
+   "why": "river covers 0.000 < 0.002"
+  },
+  {
+   "item": "Forest-green foliage clinging to the rims and ledges",
+   "src": "palette",
+   "auto": "pass",
+   "why": "foliage 0.095"
+  },
+  {
+   "item": "Tiny warrior braking down the far wall with a white dust-friction plume (scale)",
+   "src": "animation / vfx",
+   "auto": "fail",
+   "why": "streak 0.004; figure covers 0.000 < 0.002"
+  },
+  {
+   "item": "Steep 24 mm downward pan",
+   "src": "camera",
+   "auto": "pass",
+   "why": "camera lens_max ok; camera pitch_max ok"
+  },
+  {
+   "item": "Bright flat anime daylight, crisp crevice shadows, lavender-slate rock, cool mountain haze",
+   "src": "lighting / palette",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "Dizzying vertical altitude",
+   "src": "vfx",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 3,
+ "auto_total": 5,
+ "sanity": {
+  "ok": true,
+  "flags": [],
+  "lum_mean": 0.671,
+  "lum_std": 0.131,
+  "edges": 0.209,
+  "subject_cover": 1.004,
+  "tagged_cover": 1.004
+ },
+ "gate": "fail",
+ "visual": {
+  "5": "fail: lavender-slate rock and white haze dominate but the wall fills the frame at a skewed angle; river is a thin pale line, no crisp crevice read",
+  "6": "fail: frame reads as abstract rock facets; the tiny braking warrior is not visible (needs a re-framed camera, not a tweak)"
+ }
+}

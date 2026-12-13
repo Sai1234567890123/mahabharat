@@ -1,0 +1,154 @@
+{
+ "concept_id": "CON-0083",
+ "title": "Fractured Halo Ring Framing",
+ "build_s": 1.1,
+ "coverage": {
+  "embers": {
+   "frac": 0.0242,
+   "cx": 0.475,
+   "cy": 0.605,
+   "x0": 0.003,
+   "x1": 0.984,
+   "y0": 0.0,
+   "y1": 0.994
+  },
+  "torana": {
+   "frac": 0.2002,
+   "cx": 0.504,
+   "cy": 0.539,
+   "x0": 0.157,
+   "x1": 0.821,
+   "y0": 0.006,
+   "y1": 1.0
+  },
+  "clouds": {
+   "frac": 0.3423,
+   "cx": 0.488,
+   "cy": 0.564,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.235,
+   "y1": 0.832
+  },
+  "warrior": {
+   "frac": 0.039,
+   "cx": 0.51,
+   "cy": 0.813,
+   "x0": 0.433,
+   "x1": 0.608,
+   "y0": 0.352,
+   "y1": 1.0
+  },
+  "ground": {
+   "frac": 0.0144,
+   "cx": 0.484,
+   "cy": 0.986,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.972,
+   "y1": 1.0
+  },
+  "_camera": {
+   "lens": 28.0,
+   "z": 0.5,
+   "pitch": 18.4,
+   "dof": false
+  }
+ },
+ "check_s": 31.5,
+ "render_s": 30.2,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 44.6,
+  "colour": 58.5,
+  "light": 54.6,
+  "shape": 16.8,
+  "cell": [
+   1,
+   1
+  ],
+  "median_cell_score": 23.1,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0028_DfUPdookSGS.jpg"
+ },
+ "old_vs_reel": {
+  "score": 38.9,
+  "colour": 27.1,
+  "light": 32.9,
+  "shape": 59.7,
+  "cell": [
+   1,
+   3
+  ],
+  "median_cell_score": 22.2,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0028_DfUPdookSGS.jpg"
+ },
+ "vs_old_frame": {
+  "score": 28.8,
+  "colour": 44.7,
+  "light": 12.5,
+  "shape": 29.5,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/concept_frames/CON-0083.jpg"
+ },
+ "target_cell": [
+  1,
+  1
+ ],
+ "vs_target_cell": {
+  "score": 44.6,
+  "colour": 58.5,
+  "light": 54.6,
+  "shape": 16.8,
+  "cell": [
+   1,
+   1
+  ]
+ },
+ "checklist": [
+  {
+   "item": "Monumental fractured sandstone torana ring behind the warrior",
+   "src": "description / assets",
+   "auto": "pass",
+   "why": "torana 0.200"
+  },
+  {
+   "item": "Warrior silhouette centred inside the ring",
+   "src": "description",
+   "auto": "pass",
+   "why": "warrior 0.039"
+  },
+  {
+   "item": "Storm-cloud sky",
+   "src": "description / lighting",
+   "auto": "pass",
+   "why": "clouds 0.342"
+  },
+  {
+   "item": "Tattered ember ribbon trails",
+   "src": "animation / vfx",
+   "auto": "pass",
+   "why": "embers 0.024"
+  },
+  {
+   "item": "Low symmetrical 28 mm camera",
+   "src": "camera",
+   "auto": "pass",
+   "why": "camera lens_max ok; camera lens_min ok; camera z_max ok; camera pitch_min ok"
+  },
+  {
+   "item": "Cool overcast clouds + warm ember key light",
+   "src": "lighting",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "Fiery accent piercing a desaturated stormy gloom (molten orange vs slate grey)",
+   "src": "vfx / palette",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 5,
+ "auto_total": 5,
+ "visual": ""
+}

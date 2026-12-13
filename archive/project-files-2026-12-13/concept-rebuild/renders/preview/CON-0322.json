@@ -1,0 +1,178 @@
+{
+ "concept_id": "CON-0322",
+ "title": "Bamboo clearing: Arjuna's blade spin with a violet shockwave ring",
+ "build_s": 5.9,
+ "coverage": {
+  "bamboo": {
+   "frac": 0.1979,
+   "cx": 0.439,
+   "cy": 0.278,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.0,
+   "y1": 0.631
+  },
+  "hut": {
+   "frac": 0.0309,
+   "cx": 0.954,
+   "cy": 0.471,
+   "x0": 0.843,
+   "x1": 1.0,
+   "y0": 0.279,
+   "y1": 0.698
+  },
+  "arjuna": {
+   "frac": 0.007,
+   "cx": 0.46,
+   "cy": 0.618,
+   "x0": 0.436,
+   "x1": 0.505,
+   "y0": 0.492,
+   "y1": 0.721
+  },
+  "ground": {
+   "frac": 0.3016,
+   "cx": 0.495,
+   "cy": 0.786,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.525,
+   "y1": 1.0
+  },
+  "ring": {
+   "frac": 0.1355,
+   "cx": 0.488,
+   "cy": 0.756,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.525,
+   "y1": 0.905
+  },
+  "smear": {
+   "frac": 0.008,
+   "cx": 0.462,
+   "cy": 0.7,
+   "x0": 0.351,
+   "x1": 0.567,
+   "y0": 0.587,
+   "y1": 0.743
+  },
+  "dust": {
+   "frac": 0.3412,
+   "cx": 0.47,
+   "cy": 0.745,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.503,
+   "y1": 1.0
+  },
+  "_camera": {
+   "lens": 26.0,
+   "z": 1.5,
+   "pitch": 0.6,
+   "dof": false
+  }
+ },
+ "check_s": 28.4,
+ "render_s": 97.8,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 40.7,
+  "colour": 35.5,
+  "light": 55.3,
+  "shape": 29.9,
+  "cell": [
+   0,
+   1
+  ],
+  "median_cell_score": 31.3,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0036_DfuZDYEyvxv.jpg"
+ },
+ "old_vs_reel": {
+  "score": 41.4,
+  "colour": 29.2,
+  "light": 29.5,
+  "shape": 69.5,
+  "cell": [
+   0,
+   8
+  ],
+  "median_cell_score": 32.0,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0036_DfuZDYEyvxv.jpg"
+ },
+ "vs_old_frame": {
+  "score": 31.0,
+  "colour": 38.3,
+  "light": 22.3,
+  "shape": 32.6,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/concept_frames/CON-0322.jpg"
+ },
+ "target_cell": [
+  2,
+  5
+ ],
+ "vs_target_cell": {
+  "score": 36.9,
+  "colour": 55.8,
+  "light": 9.9,
+  "shape": 46.2,
+  "cell": [
+   2,
+   5
+  ]
+ },
+ "checklist": [
+  {
+   "item": "Dense sage-green bamboo grove surrounding the clearing",
+   "src": "assets / palette",
+   "auto": "fail",
+   "why": "bamboo covers 0.198 < 0.25"
+  },
+  {
+   "item": "Thatched wooden hut with table at the edge",
+   "src": "description",
+   "auto": "pass",
+   "why": "hut 0.031"
+  },
+  {
+   "item": "Arjuna mid blade spin at the centre of the clearing",
+   "src": "story",
+   "auto": "pass",
+   "why": "arjuna 0.007"
+  },
+  {
+   "item": "Expanding violet shockwave ring",
+   "src": "vfx",
+   "auto": "pass",
+   "why": "ring 0.136"
+  },
+  {
+   "item": "Crimson crescent blade smear",
+   "src": "vfx",
+   "auto": "pass",
+   "why": "smear 0.008"
+  },
+  {
+   "item": "Dust puffs off the clearing floor",
+   "src": "vfx",
+   "auto": "pass",
+   "why": "dust 0.341"
+  },
+  {
+   "item": "Wide eye-level shockwave lock-off",
+   "src": "camera",
+   "auto": "pass",
+   "why": "camera lens_max ok; camera z_max ok"
+  },
+  {
+   "item": "Bright airy daylight filtered through bamboo; sage green, straw ochre, neon violet/crimson accents; cel look",
+   "src": "lighting / palette",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 6,
+ "auto_total": 7,
+ "visual": ""
+}

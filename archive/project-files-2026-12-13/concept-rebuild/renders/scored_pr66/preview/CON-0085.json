@@ -1,0 +1,161 @@
+{
+ "concept_id": "CON-0085",
+ "title": "Blade-Brake Cliff Friction Trails",
+ "build_s": 0.8,
+ "coverage": {
+  "foliage": {
+   "frac": 0.2418,
+   "cx": 0.361,
+   "cy": 0.163,
+   "x0": 0.0,
+   "x1": 0.912,
+   "y0": 0.0,
+   "y1": 0.447
+  },
+  "cliff": {
+   "frac": 0.7439,
+   "cx": 0.55,
+   "cy": 0.614,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.0,
+   "y1": 1.0
+  },
+  "streak": {
+   "frac": 0.0209,
+   "cx": 0.477,
+   "cy": 0.226,
+   "x0": 0.009,
+   "x1": 0.997,
+   "y0": 0.0,
+   "y1": 0.994
+  },
+  "arjuna": {
+   "frac": 0.0063,
+   "cx": 0.501,
+   "cy": 0.519,
+   "x0": 0.451,
+   "x1": 0.545,
+   "y0": 0.391,
+   "y1": 0.598
+  },
+  "ground": {
+   "frac": 0.0
+  },
+  "town": {
+   "frac": 0.0
+  },
+  "_camera": {
+   "lens": 28.0,
+   "z": 13.15,
+   "pitch": -35.0,
+   "dof": false
+  }
+ },
+ "check_s": 26.7,
+ "render_s": 26.0,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 48.5,
+  "colour": 34.5,
+  "light": 42.5,
+  "shape": 71.8,
+  "cell": [
+   3,
+   5
+  ],
+  "median_cell_score": 29.8,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0029_Deo7-1ts8AN.jpg"
+ },
+ "old_vs_reel": {
+  "score": 62.7,
+  "colour": 48.1,
+  "light": 68.5,
+  "shape": 73.1,
+  "cell": [
+   6,
+   4
+  ],
+  "median_cell_score": 32.5,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0029_Deo7-1ts8AN.jpg"
+ },
+ "vs_old_frame": {
+  "score": 29.8,
+  "colour": 6.9,
+  "light": 15.4,
+  "shape": 73.4,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/concept_frames/CON-0085.jpg"
+ },
+ "target_cell": [
+  3,
+  9
+ ],
+ "vs_target_cell": {
+  "score": 36.2,
+  "colour": 23.8,
+  "light": 24.7,
+  "shape": 63.9,
+  "cell": [
+   3,
+   9
+  ]
+ },
+ "checklist": [
+  {
+   "item": "Sheer lavender-slate cliff rock face fills the frame",
+   "src": "description / assets",
+   "auto": "pass",
+   "why": "cliff 0.744"
+  },
+  {
+   "item": "Hero sliding down the face, blade dragged into the rock",
+   "src": "description / assets",
+   "auto": "fail",
+   "why": "arjuna covers 0.006 < 0.01"
+  },
+  {
+   "item": "Bright white dust / spark friction streak behind the blade",
+   "src": "description / lighting",
+   "auto": "pass",
+   "why": "streak 0.021"
+  },
+  {
+   "item": "Forest-green foliage on the cliff edge",
+   "src": "palette",
+   "auto": "pass",
+   "why": "foliage 0.242"
+  },
+  {
+   "item": "Overhead 28 mm camera looking down the drop",
+   "src": "camera",
+   "auto": "pass",
+   "why": "camera lens_max ok; camera lens_min ok; camera pitch_max ok"
+  },
+  {
+   "item": "Crisp cliff shadows + bright flat anime daylight",
+   "src": "lighting / style",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "Dizzying vertical altitude (drop reads below)",
+   "src": "vfx",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 4,
+ "auto_total": 5,
+ "sanity": {
+  "ok": true,
+  "flags": [],
+  "lum_mean": 0.665,
+  "lum_std": 0.1,
+  "edges": 0.087,
+  "subject_cover": 1.013,
+  "tagged_cover": 1.013
+ },
+ "gate": "fail",
+ "visual": {}
+}

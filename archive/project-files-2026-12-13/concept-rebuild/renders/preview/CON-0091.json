@@ -1,0 +1,145 @@
+{
+ "concept_id": "CON-0091",
+ "title": "Bare-Foot Scorched Gravel Ember Step",
+ "build_s": 0.6,
+ "coverage": {
+  "arjuna": {
+   "frac": 0.1746,
+   "cx": 0.459,
+   "cy": 0.406,
+   "x0": 0.298,
+   "x1": 0.671,
+   "y0": 0.0,
+   "y1": 0.922
+  },
+  "embers": {
+   "frac": 0.0031,
+   "cx": 0.48,
+   "cy": 0.489,
+   "x0": 0.056,
+   "x1": 0.922,
+   "y0": 0.0,
+   "y1": 0.899
+  },
+  "fire": {
+   "frac": 0.2013,
+   "cx": 0.754,
+   "cy": 0.214,
+   "x0": 0.461,
+   "x1": 1.0,
+   "y0": 0.0,
+   "y1": 0.682
+  },
+  "ground": {
+   "frac": 0.3314,
+   "cx": 0.662,
+   "cy": 0.777,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.358,
+   "y1": 1.0
+  },
+  "_camera": {
+   "lens": 50.0,
+   "z": 0.16,
+   "pitch": 3.5,
+   "dof": true
+  }
+ },
+ "check_s": 33.2,
+ "render_s": 34.2,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 48.6,
+  "colour": 55.3,
+  "light": 77.1,
+  "shape": 7.6,
+  "cell": [
+   5,
+   1
+  ],
+  "median_cell_score": 27.7,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0031_DfSa6WFzkjo.jpg"
+ },
+ "old_vs_reel": {
+  "score": 44.8,
+  "colour": 42.2,
+  "light": 70.3,
+  "shape": 18.0,
+  "cell": [
+   1,
+   8
+  ],
+  "median_cell_score": 23.8,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0031_DfSa6WFzkjo.jpg"
+ },
+ "vs_old_frame": {
+  "score": 40.1,
+  "colour": 22.5,
+  "light": 56.5,
+  "shape": 41.6,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/concept_frames/CON-0091.jpg"
+ },
+ "target_cell": [
+  5,
+  1
+ ],
+ "vs_target_cell": {
+  "score": 48.6,
+  "colour": 55.3,
+  "light": 77.1,
+  "shape": 7.6,
+  "cell": [
+   5,
+   1
+  ]
+ },
+ "checklist": [
+  {
+   "item": "Bare feet / lower legs of the hero stepping in close-up",
+   "src": "description / assets",
+   "auto": "pass",
+   "why": "arjuna 0.175"
+  },
+  {
+   "item": "Dark ash ground with scorched stones",
+   "src": "description",
+   "auto": "pass",
+   "why": "ground 0.331"
+  },
+  {
+   "item": "Orange ember sparks drifting past the lens",
+   "src": "description / assets",
+   "auto": "pass",
+   "why": "embers 0.003"
+  },
+  {
+   "item": "Low ground-skimming 50 mm macro, shallow DOF",
+   "src": "camera",
+   "auto": "pass",
+   "why": "camera lens_min ok; camera lens_max ok; camera z_max ok; camera dof ok"
+  },
+  {
+   "item": "Burning inferno glow beyond the ash ridge",
+   "src": "atmosphere / lighting",
+   "auto": "pass",
+   "why": "fire 0.201"
+  },
+  {
+   "item": "Warm floor ember bounce + backlit dark silhouette, crimson/orange/black palette",
+   "src": "lighting / palette",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "2D cel anime look with heavy additive glow",
+   "src": "style",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 5,
+ "auto_total": 5,
+ "visual": ""
+}

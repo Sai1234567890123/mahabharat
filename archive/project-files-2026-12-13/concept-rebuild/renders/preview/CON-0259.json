@@ -1,0 +1,178 @@
+{
+ "concept_id": "CON-0259",
+ "title": "After the Eighteenth Day: The Lone Cloaked Warrior",
+ "build_s": 1.4,
+ "coverage": {
+  "citadel": {
+   "frac": 0.1512,
+   "cx": 0.488,
+   "cy": 0.452,
+   "x0": 0.1,
+   "x1": 0.887,
+   "y0": 0.0,
+   "y1": 0.626
+  },
+  "wrecks": {
+   "frac": 0.0994,
+   "cx": 0.506,
+   "cy": 0.667,
+   "x0": 0.0,
+   "x1": 0.937,
+   "y0": 0.391,
+   "y1": 1.0
+  },
+  "weapons": {
+   "frac": 0.0108,
+   "cx": 0.655,
+   "cy": 0.699,
+   "x0": 0.138,
+   "x1": 1.0,
+   "y0": 0.447,
+   "y1": 1.0
+  },
+  "arjuna": {
+   "frac": 0.0103,
+   "cx": 0.378,
+   "cy": 0.631,
+   "x0": 0.345,
+   "x1": 0.429,
+   "y0": 0.497,
+   "y1": 0.788
+  },
+  "ground": {
+   "frac": 0.2159,
+   "cx": 0.489,
+   "cy": 0.839,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.626,
+   "y1": 1.0
+  },
+  "fallen": {
+   "frac": 0.0308,
+   "cx": 0.744,
+   "cy": 0.776,
+   "x0": 0.038,
+   "x1": 1.0,
+   "y0": 0.626,
+   "y1": 0.916
+  },
+  "cape": {
+   "frac": 0.0556,
+   "cx": 0.371,
+   "cy": 0.847,
+   "x0": 0.276,
+   "x1": 0.476,
+   "y0": 0.631,
+   "y1": 1.0
+  },
+  "_camera": {
+   "lens": 35.0,
+   "z": 1.55,
+   "pitch": 3.8,
+   "dof": false
+  }
+ },
+ "check_s": 32.2,
+ "render_s": 27.3,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 54.9,
+  "colour": 57.0,
+  "light": 72.7,
+  "shape": 31.5,
+  "cell": [
+   4,
+   2
+  ],
+  "median_cell_score": 44.7,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0326_Deb2oksOzpL.jpg"
+ },
+ "old_vs_reel": {
+  "score": 24.5,
+  "colour": 20.3,
+  "light": 18.1,
+  "shape": 36.8,
+  "cell": [
+   9,
+   9
+  ],
+  "median_cell_score": 17.0,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0326_Deb2oksOzpL.jpg"
+ },
+ "vs_old_frame": {
+  "score": 36.4,
+  "colour": 21.5,
+  "light": 39.3,
+  "shape": 50.3,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/concept_frames/CON-0259.jpg"
+ },
+ "target_cell": [
+  4,
+  4
+ ],
+ "vs_target_cell": {
+  "score": 53.6,
+  "colour": 52.7,
+  "light": 73.6,
+  "shape": 31.3,
+  "cell": [
+   4,
+   4
+  ]
+ },
+ "checklist": [
+  {
+   "item": "Lone cloaked warrior seen from behind, centred",
+   "src": "description",
+   "auto": "fail",
+   "why": "arjuna covers 0.010 < 0.02; cape 0.056"
+  },
+  {
+   "item": "Fallen corpses strewn across the field",
+   "src": "description",
+   "auto": "pass",
+   "why": "fallen 0.031"
+  },
+  {
+   "item": "Broken siege carts and chariot wrecks",
+   "src": "description",
+   "auto": "pass",
+   "why": "wrecks 0.099"
+  },
+  {
+   "item": "Planted weapons and spears",
+   "src": "description",
+   "auto": "pass",
+   "why": "weapons 0.011"
+  },
+  {
+   "item": "Distant ruined citadel on the horizon",
+   "src": "description / camera",
+   "auto": "pass",
+   "why": "citadel 0.151"
+  },
+  {
+   "item": "Low eye-level behind-the-shoulder view",
+   "src": "camera",
+   "auto": "pass",
+   "why": "camera z_max ok; camera pitch_min ok; camera pitch_max ok"
+  },
+  {
+   "item": "Bleak overcast glow carving grim rim silhouettes",
+   "src": "lighting",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "Ash-grey, weathered iron, mud umber, muted olive clay, chalky fog white",
+   "src": "palette",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 5,
+ "auto_total": 6,
+ "visual": ""
+}

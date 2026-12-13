@@ -1,0 +1,184 @@
+{
+ "concept_id": "CON-0010",
+ "title": "Moonlit Palace Hall Ambush",
+ "build_s": 0.8,
+ "coverage": {
+  "hall": {
+   "frac": 0.7774,
+   "cx": 0.501,
+   "cy": 0.488,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.0,
+   "y1": 0.966
+  },
+  "ribbon": {
+   "frac": 0.0079,
+   "cx": 0.434,
+   "cy": 0.121,
+   "x0": 0.313,
+   "x1": 0.53,
+   "y0": 0.028,
+   "y1": 0.24
+  },
+  "intruder": {
+   "frac": 0.0061,
+   "cx": 0.547,
+   "cy": 0.305,
+   "x0": 0.502,
+   "x1": 0.592,
+   "y0": 0.128,
+   "y1": 0.363
+  },
+  "sentries": {
+   "frac": 0.0386,
+   "cx": 0.49,
+   "cy": 0.817,
+   "x0": 0.197,
+   "x1": 0.799,
+   "y0": 0.486,
+   "y1": 1.0
+  },
+  "diyas": {
+   "frac": 0.0017,
+   "cx": 0.513,
+   "cy": 0.671,
+   "x0": 0.157,
+   "x1": 0.843,
+   "y0": 0.598,
+   "y1": 0.782
+  },
+  "blades": {
+   "frac": 0.0088,
+   "cx": 0.484,
+   "cy": 0.636,
+   "x0": 0.251,
+   "x1": 0.687,
+   "y0": 0.542,
+   "y1": 0.799
+  },
+  "ground": {
+   "frac": 0.0719,
+   "cx": 0.501,
+   "cy": 0.959,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.894,
+   "y1": 1.0
+  },
+  "_camera": {
+   "lens": 24.0,
+   "z": 0.75,
+   "pitch": 16.9,
+   "dof": false
+  }
+ },
+ "check_s": 29.6,
+ "render_s": 33.5,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 37.2,
+  "colour": 57.0,
+  "light": 44.8,
+  "shape": 5.2,
+  "cell": [
+   1,
+   5
+  ],
+  "median_cell_score": 22.9,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0004_DgIYGMptlPV.jpg"
+ },
+ "old_vs_reel": {
+  "score": 48.6,
+  "colour": 46.4,
+  "light": 50.6,
+  "shape": 48.7,
+  "cell": [
+   0,
+   9
+  ],
+  "median_cell_score": 28.1,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0004_DgIYGMptlPV.jpg"
+ },
+ "vs_old_frame": {
+  "score": 21.8,
+  "colour": 42.4,
+  "light": 12.3,
+  "shape": 8.7,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/concept_frames/CON-0010.jpg"
+ },
+ "target_cell": null,
+ "checklist": [
+  {
+   "item": "Four armed sentries drawing swords",
+   "src": "description / assets",
+   "auto": "pass",
+   "why": "sentries 0.039"
+  },
+  {
+   "item": "Drawn blades with smear arcs",
+   "src": "description / animation",
+   "auto": "pass",
+   "why": "blades 0.009"
+  },
+  {
+   "item": "Agile intruder dropping from the high arches",
+   "src": "description / animation",
+   "auto": "pass",
+   "why": "intruder 0.006"
+  },
+  {
+   "item": "Symmetrical stone arch hall",
+   "src": "description / camera / assets",
+   "auto": "pass",
+   "why": "hall 0.777"
+  },
+  {
+   "item": "Warm wall diyas",
+   "src": "description / lighting",
+   "auto": "pass",
+   "why": "diyas 0.002"
+  },
+  {
+   "item": "Billowing cloth ribbon on the intruder",
+   "src": "animation / assets",
+   "auto": "pass",
+   "why": "ribbon 0.008"
+  },
+  {
+   "item": "Low wide 24 mm symmetrical framing",
+   "src": "camera",
+   "auto": "pass",
+   "why": "camera lens_max ok; camera z_max ok; camera pitch_min ok"
+  },
+  {
+   "item": "Cool indigo moonbeams vs warm orange lamp pools",
+   "src": "lighting",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "Tense, lethal nocturnal ambush in cel-shaded anime style",
+   "src": "vfx / style",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 7,
+ "auto_total": 7,
+ "sanity": {
+  "ok": true,
+  "flags": [],
+  "lum_mean": 0.068,
+  "lum_std": 0.135,
+  "edges": 0.172,
+  "subject_cover": 0.841,
+  "tagged_cover": 0.912
+ },
+ "gate": "pass",
+ "visual": {
+  "7": "pass: indigo moonlit sky through open arches vs orange diya pools on the pillars",
+  "8": "partial: symmetrical hall, sentries with cyan smear arcs read; intruder moved closer now passes (0.006) but is still a dark shape at the top under its smear and red ribbon, only just readable at thumbnail size"
+ }
+}

@@ -1,0 +1,154 @@
+{
+ "concept_id": "CON-0086",
+ "title": "Aerial Town-to-Farmland Scale Layering",
+ "build_s": 5.1,
+ "coverage": {
+  "fields": {
+   "frac": 0.1597,
+   "cx": 0.412,
+   "cy": 0.132,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.0,
+   "y1": 0.609
+  },
+  "wall": {
+   "frac": 0.0367,
+   "cx": 0.488,
+   "cy": 0.248,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.067,
+   "y1": 0.682
+  },
+  "town": {
+   "frac": 0.5953,
+   "cx": 0.53,
+   "cy": 0.599,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.117,
+   "y1": 1.0
+  },
+  "ground": {
+   "frac": 0.1494,
+   "cx": 0.492,
+   "cy": 0.654,
+   "x0": 0.006,
+   "x1": 1.0,
+   "y0": 0.156,
+   "y1": 1.0
+  },
+  "arjuna": {
+   "frac": 0.0065,
+   "cx": 0.716,
+   "cy": 0.572,
+   "x0": 0.658,
+   "x1": 0.774,
+   "y0": 0.497,
+   "y1": 0.637
+  },
+  "_camera": {
+   "lens": 24.0,
+   "z": 240.0,
+   "pitch": -46.0,
+   "dof": false
+  }
+ },
+ "check_s": 30.3,
+ "render_s": 28.0,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 40.0,
+  "colour": 48.9,
+  "light": 58.7,
+  "shape": 7.7,
+  "cell": [
+   6,
+   3
+  ],
+  "median_cell_score": 19.7,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0029_Deo7-1ts8AN.jpg"
+ },
+ "old_vs_reel": {
+  "score": 57.1,
+  "colour": 42.5,
+  "light": 66.4,
+  "shape": 63.3,
+  "cell": [
+   6,
+   4
+  ],
+  "median_cell_score": 31.2,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0029_Deo7-1ts8AN.jpg"
+ },
+ "vs_old_frame": {
+  "score": 29.5,
+  "colour": 58.0,
+  "light": 18.2,
+  "shape": 9.6,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/concept_frames/CON-0086.jpg"
+ },
+ "target_cell": [
+  8,
+  6
+ ],
+ "vs_target_cell": {
+  "score": 31.0,
+  "colour": 65.3,
+  "light": 23.1,
+  "shape": 0.0,
+  "cell": [
+   8,
+   6
+  ]
+ },
+ "checklist": [
+  {
+   "item": "Densely packed settlement roofs (terracotta / sandstone) fill most of the frame",
+   "src": "description / palette",
+   "auto": "pass",
+   "why": "town 0.595"
+  },
+  {
+   "item": "Town wall enclosing the settlement",
+   "src": "description",
+   "auto": "pass",
+   "why": "wall 0.037"
+  },
+  {
+   "item": "Patchwork green fields surrounding the town",
+   "src": "description / palette",
+   "auto": "pass",
+   "why": "fields 0.160"
+  },
+  {
+   "item": "Hero in airborne arrival above the town (parallax foreground)",
+   "src": "animation",
+   "auto": "pass",
+   "why": "arjuna 0.006"
+  },
+  {
+   "item": "High aerial 24 mm push-down",
+   "src": "camera",
+   "auto": "pass",
+   "why": "camera lens_max ok; camera pitch_max ok"
+  },
+  {
+   "item": "Bright flat daylight with atmospheric haze planes toward the horizon",
+   "src": "lighting",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "Grounded geographical city scale / dizzying altitude",
+   "src": "vfx",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 5,
+ "auto_total": 5,
+ "visual": ""
+}

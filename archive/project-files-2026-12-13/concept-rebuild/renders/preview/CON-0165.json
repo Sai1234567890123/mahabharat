@@ -1,0 +1,190 @@
+{
+ "concept_id": "CON-0165",
+ "title": "Arjuna's blazing astra across the misty river gorge",
+ "build_s": 1.5,
+ "coverage": {
+  "rocks": {
+   "frac": 0.3664,
+   "cx": 0.679,
+   "cy": 0.595,
+   "x0": 0.288,
+   "x1": 1.0,
+   "y0": 0.0,
+   "y1": 1.0
+  },
+  "river": {
+   "frac": 0.2554,
+   "cx": 0.445,
+   "cy": 0.719,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.313,
+   "y1": 1.0
+  },
+  "embers": {
+   "frac": 0.0026,
+   "cx": 0.544,
+   "cy": 0.466,
+   "x0": 0.404,
+   "x1": 0.671,
+   "y0": 0.346,
+   "y1": 0.592
+  },
+  "arjuna": {
+   "frac": 0.011,
+   "cx": 0.583,
+   "cy": 0.538,
+   "x0": 0.542,
+   "x1": 0.624,
+   "y0": 0.374,
+   "y1": 0.67
+  },
+  "astra": {
+   "frac": 0.0118,
+   "cx": 0.499,
+   "cy": 0.48,
+   "x0": 0.442,
+   "x1": 0.552,
+   "y0": 0.402,
+   "y1": 0.564
+  },
+  "karna": {
+   "frac": 0.0003,
+   "cx": 0.461,
+   "cy": 0.516,
+   "x0": 0.455,
+   "x1": 0.47,
+   "y0": 0.508,
+   "y1": 0.531
+  },
+  "mist": {
+   "frac": 0.1061,
+   "cx": 0.774,
+   "cy": 0.36,
+   "x0": 0.527,
+   "x1": 1.0,
+   "y0": 0.128,
+   "y1": 0.531
+  },
+  "_camera": {
+   "lens": 26.0,
+   "z": 3.4,
+   "pitch": -1.5,
+   "dof": false
+  }
+ },
+ "check_s": 2.3,
+ "render_s": 38.5,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 46.6,
+  "colour": 72.7,
+  "light": 50.7,
+  "shape": 11.4,
+  "cell": [
+   0,
+   6
+  ],
+  "median_cell_score": 34.2,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0261_DgBJlFpAqbk.jpg"
+ },
+ "old_vs_reel": {
+  "score": 37.9,
+  "colour": 30.1,
+  "light": 59.7,
+  "shape": 21.7,
+  "cell": [
+   1,
+   2
+  ],
+  "median_cell_score": 22.2,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0261_DgBJlFpAqbk.jpg"
+ },
+ "vs_old_frame": {
+  "score": 27.3,
+  "colour": 28.4,
+  "light": 19.7,
+  "shape": 34.7,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/concept_frames/CON-0165.jpg"
+ },
+ "target_cell": [
+  1,
+  3
+ ],
+ "vs_target_cell": {
+  "score": 41.6,
+  "colour": 56.6,
+  "light": 44.3,
+  "shape": 21.0,
+  "cell": [
+   1,
+   3
+  ]
+ },
+ "checklist": [
+  {
+   "item": "Blazing high-velocity projectile hurtling diagonally across frame",
+   "src": "description",
+   "auto": "fail",
+   "why": "astra covers 0.012 < 0.02"
+  },
+  {
+   "item": "Ember sparks / trail streaming behind it",
+   "src": "vfx",
+   "auto": "fail",
+   "why": "embers covers 0.003 < 0.003"
+  },
+  {
+   "item": "Arjuna (archer) who loosed it",
+   "src": "hero focus",
+   "auto": "fail",
+   "why": "arjuna covers 0.011 < 0.03"
+  },
+  {
+   "item": "Karna, the target, on a far rock",
+   "src": "hero focus",
+   "auto": "fail",
+   "why": "karna covers 0.000 < 0.002"
+  },
+  {
+   "item": "Misty jade-teal river with white foam",
+   "src": "palette / vfx",
+   "auto": "pass",
+   "why": "river 0.255"
+  },
+  {
+   "item": "Slate rock cliffs / mountains",
+   "src": "palette",
+   "auto": "pass",
+   "why": "rocks 0.366"
+  },
+  {
+   "item": "Dense swirling mist",
+   "src": "vfx",
+   "auto": "pass",
+   "why": "mist 0.106"
+  },
+  {
+   "item": "Dynamic canted tracking angle",
+   "src": "camera",
+   "auto": "pass",
+   "why": "camera lens_max ok"
+  },
+  {
+   "item": "Cool teal-slate ambient pierced by a white-hot orange-gold core",
+   "src": "lighting / palette",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "Polished stylized 3D feature-animation look",
+   "src": "style",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 4,
+ "auto_total": 8,
+ "visual": ""
+}

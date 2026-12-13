@@ -1,0 +1,169 @@
+{
+ "concept_id": "CON-0018",
+ "title": "Crimson Ash Ashwatthama Reveal",
+ "build_s": 0.6,
+ "coverage": {
+  "set": {
+   "frac": 0.2586,
+   "cx": 0.636,
+   "cy": 0.466,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.0,
+   "y1": 0.866
+  },
+  "weapon": {
+   "frac": 0.0184,
+   "cx": 0.559,
+   "cy": 0.436,
+   "x0": 0.545,
+   "x1": 0.577,
+   "y0": 0.028,
+   "y1": 1.0
+  },
+  "embers": {
+   "frac": 0.0039,
+   "cx": 0.478,
+   "cy": 0.521,
+   "x0": 0.019,
+   "x1": 0.978,
+   "y0": 0.039,
+   "y1": 0.989
+  },
+  "hero": {
+   "frac": 0.0688,
+   "cx": 0.477,
+   "cy": 0.643,
+   "x0": 0.401,
+   "x1": 0.552,
+   "y0": 0.263,
+   "y1": 1.0
+  },
+  "ground": {
+   "frac": 0.1754,
+   "cx": 0.493,
+   "cy": 0.905,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.788,
+   "y1": 1.0
+  },
+  "mist": {
+   "frac": 0.2111,
+   "cx": 0.5,
+   "cy": 0.897,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.793,
+   "y1": 1.0
+  },
+  "_camera": {
+   "lens": 30.0,
+   "z": 0.55,
+   "pitch": 10.7,
+   "dof": false
+  }
+ },
+ "check_s": 28.9,
+ "render_s": 30.9,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 39.7,
+  "colour": 52.9,
+  "light": 29.2,
+  "shape": 36.5,
+  "cell": [
+   6,
+   4
+  ],
+  "median_cell_score": 27.6,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0006_Dfw1Loez37-.jpg"
+ },
+ "old_vs_reel": {
+  "score": 39.8,
+  "colour": 28.4,
+  "light": 60.4,
+  "shape": 29.1,
+  "cell": [
+   0,
+   6
+  ],
+  "median_cell_score": 27.2,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0006_Dfw1Loez37-.jpg"
+ },
+ "vs_old_frame": {
+  "score": 20.1,
+  "colour": 12.5,
+  "light": 20.6,
+  "shape": 28.5,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/concept_frames/CON-0018.jpg"
+ },
+ "target_cell": [
+  6,
+  6
+ ],
+ "vs_target_cell": {
+  "score": 38.8,
+  "colour": 44.0,
+  "light": 38.3,
+  "shape": 33.4,
+  "cell": [
+   6,
+   6
+  ]
+ },
+ "checklist": [
+  {
+   "item": "Cursed warrior centred, stepping forward",
+   "src": "description / animation",
+   "auto": "pass",
+   "why": "hero 0.069"
+  },
+  {
+   "item": "Burning weapon gripped in his hand",
+   "src": "description",
+   "auto": "pass",
+   "why": "weapon 0.018"
+  },
+  {
+   "item": "Glowing red embers / drifting ash particles",
+   "src": "description / lighting / assets",
+   "auto": "pass",
+   "why": "embers 0.004"
+  },
+  {
+   "item": "Ground height mist around his feet",
+   "src": "description / lighting",
+   "auto": "pass",
+   "why": "mist 0.211"
+  },
+  {
+   "item": "Crimson wasteland set: dead tree and rock",
+   "src": "style",
+   "auto": "pass",
+   "why": "set 0.259"
+  },
+  {
+   "item": "Slow low hero angle looking up",
+   "src": "camera",
+   "auto": "pass",
+   "why": "camera z_max ok; camera pitch_min ok"
+  },
+  {
+   "item": "Backlit crimson sky with cool magenta/cyan rim on the hero",
+   "src": "style / lighting",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "Menacing dark-mythic omen, crimson/magenta/cyan palette, clean 3D polish",
+   "src": "vfx / palette",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 6,
+ "auto_total": 6,
+ "visual": ""
+}

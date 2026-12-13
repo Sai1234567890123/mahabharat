@@ -1,0 +1,148 @@
+{
+ "concept_id": "REF-0066",
+ "title": "Astra Mudra Plasma: Render over Clay Viewport Split",
+ "build_s": 0.4,
+ "coverage": {
+  "room": {
+   "frac": 0.3539,
+   "cx": 0.534,
+   "cy": 0.202,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.0,
+   "y1": 0.498
+  },
+  "screens": {
+   "frac": 0.057,
+   "cx": 0.323,
+   "cy": 0.332,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.204,
+   "y1": 0.467
+  },
+  "hero": {
+   "frac": 0.053,
+   "cx": 0.474,
+   "cy": 0.382,
+   "x0": 0.196,
+   "x1": 0.754,
+   "y0": 0.204,
+   "y1": 0.498
+  },
+  "plasma": {
+   "frac": 0.0534,
+   "cx": 0.452,
+   "cy": 0.394,
+   "x0": 0.279,
+   "x1": 0.626,
+   "y0": 0.298,
+   "y1": 0.492
+  },
+  "clay_view": {
+   "frac": 0.5,
+   "cx": 0.5,
+   "cy": 0.751,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.502,
+   "y1": 1.0
+  },
+  "_camera": {
+   "lens": 28.0,
+   "z": 0.75,
+   "pitch": 8.5,
+   "dof": false
+  }
+ },
+ "check_s": 26.7,
+ "render_s": 27.0,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 64.4,
+  "colour": 73.8,
+  "light": 78.0,
+  "shape": 37.5,
+  "cell": [
+   5,
+   6
+  ],
+  "median_cell_score": 51.0,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0066_DfaMQq0sOvi.jpg"
+ },
+ "target_cell": [
+  6,
+  7
+ ],
+ "vs_target_cell": {
+  "score": 48.4,
+  "colour": 66.1,
+  "light": 47.1,
+  "shape": 29.2,
+  "cell": [
+   6,
+   7
+  ]
+ },
+ "checklist": [
+  {
+   "item": "Hero channelling energy, low-angle character shot",
+   "src": "end_beats / camera_angle",
+   "auto": "pass",
+   "why": "hero 0.053"
+  },
+  {
+   "item": "Crackling magenta-cyan plasma between the hands",
+   "src": "end_beats / vfx",
+   "auto": "pass",
+   "why": "plasma 0.053"
+  },
+  {
+   "item": "Phosphor-green / red CRT screens lighting the dark teal room",
+   "src": "lighting / middle_beats",
+   "auto": "pass",
+   "why": "screens 0.057"
+  },
+  {
+   "item": "Grey clay viewport breakdown in the lower half",
+   "src": "animation_style",
+   "auto": "pass",
+   "why": "clay_view 0.500"
+  },
+  {
+   "item": "Low angle looking up",
+   "src": "camera_angle",
+   "auto": "pass",
+   "why": "camera pitch_min ok"
+  },
+  {
+   "item": "Neon magenta-cyan rim light against dark charcoal-teal",
+   "src": "lighting / palette",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "Stylised painterly / ink-outline Blender look",
+   "src": "art_style",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 5,
+ "auto_total": 5,
+ "sanity": {
+  "ok": true,
+  "flags": [],
+  "lum_mean": 0.381,
+  "lum_std": 0.298,
+  "edges": 0.082,
+  "subject_cover": 1.017,
+  "tagged_cover": 1.017
+ },
+ "gate": "pass",
+ "visual": {
+  "5": "pending",
+  "6": "pending"
+ }
+}

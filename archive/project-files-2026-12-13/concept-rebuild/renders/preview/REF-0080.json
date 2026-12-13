@@ -1,0 +1,166 @@
+{
+ "concept_id": "REF-0080",
+ "title": "Playblast blockout: young Abhimanyu vaults the grey ramp with wind rings",
+ "build_s": 0.4,
+ "coverage": {
+  "bands": {
+   "frac": 0.5813,
+   "cx": 0.5,
+   "cy": 0.5,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.0,
+   "y1": 1.0
+  },
+  "dome": {
+   "frac": 0.1532,
+   "cx": 0.605,
+   "cy": 0.4,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.292,
+   "y1": 0.536
+  },
+  "staff": {
+   "frac": 0.0057,
+   "cx": 0.495,
+   "cy": 0.328,
+   "x0": 0.039,
+   "x1": 0.81,
+   "y0": 0.292,
+   "y1": 0.392
+  },
+  "hero": {
+   "frac": 0.0206,
+   "cx": 0.431,
+   "cy": 0.408,
+   "x0": 0.246,
+   "x1": 0.642,
+   "y0": 0.31,
+   "y1": 0.486
+  },
+  "rings": {
+   "frac": 0.0524,
+   "cx": 0.313,
+   "cy": 0.459,
+   "x0": 0.0,
+   "x1": 0.704,
+   "y0": 0.317,
+   "y1": 0.608
+  },
+  "blocks": {
+   "frac": 0.1869,
+   "cx": 0.474,
+   "cy": 0.609,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.411,
+   "y1": 0.708
+  },
+  "arjuna": {
+   "frac": 0.0
+  },
+  "_camera": {
+   "lens": 32.0,
+   "z": 2.2,
+   "pitch": 0.0,
+   "dof": false
+  }
+ },
+ "check_s": 25.7,
+ "render_s": 25.1,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 76.2,
+  "colour": 74.2,
+  "light": 88.6,
+  "shape": 64.2,
+  "cell": [
+   0,
+   5
+  ],
+  "median_cell_score": 68.5,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0080_Dfx6YfEBfZN.jpg"
+ },
+ "target_cell": [
+  0,
+  6
+ ],
+ "vs_target_cell": {
+  "score": 75.2,
+  "colour": 74.2,
+  "light": 86.7,
+  "shape": 63.1,
+  "cell": [
+   0,
+   6
+  ]
+ },
+ "checklist": [
+  {
+   "item": "Agile hero mid-vault holding a staff level",
+   "src": "start_beats / mahabharata_application",
+   "auto": "fail",
+   "why": "hero covers 0.021 < 0.03"
+  },
+  {
+   "item": "Brown staff",
+   "src": "palette / blender_tasks",
+   "auto": "pass",
+   "why": "staff 0.006"
+  },
+  {
+   "item": "Greyscale obstacle primitives (curved ramp, pillar)",
+   "src": "art_style / start_beats",
+   "auto": "pass",
+   "why": "blocks 0.187"
+  },
+  {
+   "item": "Stark white concentric wind rings on the vault",
+   "src": "vfx_elements",
+   "auto": "pass",
+   "why": "rings 0.052"
+  },
+  {
+   "item": "Teal-grey checkerboard sky dome",
+   "src": "art_style / palette",
+   "auto": "pass",
+   "why": "dome 0.153"
+  },
+  {
+   "item": "Reel framing bands (green top, charcoal bottom)",
+   "src": "shot_scale",
+   "auto": "pass",
+   "why": "bands 0.581"
+  },
+  {
+   "item": "Flat viewport playblast shading: ambient grey with basic directional light",
+   "src": "lighting",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "Greys, teal-grey checker, mustard/skin/brown hero, stark white rings",
+   "src": "palette",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 5,
+ "auto_total": 6,
+ "sanity": {
+  "ok": true,
+  "flags": [],
+  "lum_mean": 0.354,
+  "lum_std": 0.247,
+  "edges": 0.072,
+  "subject_cover": 1.0,
+  "tagged_cover": 1.0
+ },
+ "gate": "fail",
+ "visual": {
+  "6": "pending",
+  "7": "pending"
+ }
+}

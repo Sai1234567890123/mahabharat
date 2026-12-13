@@ -1,0 +1,169 @@
+{
+ "concept_id": "CON-0014",
+ "title": "Burning Varanavata Parapet Rescue",
+ "build_s": 5.1,
+ "coverage": {
+  "smoke": {
+   "frac": 0.0663,
+   "cx": 0.064,
+   "cy": 0.243,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.0,
+   "y1": 0.648
+  },
+  "ground": {
+   "frac": 0.2482,
+   "cx": 0.414,
+   "cy": 0.278,
+   "x0": 0.041,
+   "x1": 0.878,
+   "y0": 0.0,
+   "y1": 0.782
+  },
+  "flames": {
+   "frac": 0.0593,
+   "cx": 0.409,
+   "cy": 0.238,
+   "x0": 0.028,
+   "x1": 0.915,
+   "y0": 0.0,
+   "y1": 0.631
+  },
+  "terrace": {
+   "frac": 0.5773,
+   "cx": 0.588,
+   "cy": 0.652,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.0,
+   "y1": 1.0
+  },
+  "army": {
+   "frac": 0.0235,
+   "cx": 0.445,
+   "cy": 0.301,
+   "x0": 0.201,
+   "x1": 0.743,
+   "y0": 0.095,
+   "y1": 0.709
+  },
+  "bhima": {
+   "frac": 0.0255,
+   "cx": 0.727,
+   "cy": 0.694,
+   "x0": 0.643,
+   "x1": 0.812,
+   "y0": 0.536,
+   "y1": 0.855
+  },
+  "_camera": {
+   "lens": 22.0,
+   "z": 20.6,
+   "pitch": -47.1,
+   "dof": false
+  }
+ },
+ "check_s": 26.2,
+ "render_s": 30.8,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 52.2,
+  "colour": 31.0,
+  "light": 74.0,
+  "shape": 51.4,
+  "cell": [
+   7,
+   9
+  ],
+  "median_cell_score": 49.1,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0005_De1pbGyBURN.jpg"
+ },
+ "old_vs_reel": {
+  "score": 31.1,
+  "colour": 17.3,
+  "light": 42.1,
+  "shape": 34.2,
+  "cell": [
+   0,
+   8
+  ],
+  "median_cell_score": 27.6,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0005_De1pbGyBURN.jpg"
+ },
+ "vs_old_frame": {
+  "score": 25.8,
+  "colour": 39.8,
+  "light": 23.0,
+  "shape": 12.6,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/concept_frames/CON-0014.jpg"
+ },
+ "target_cell": null,
+ "checklist": [
+  {
+   "item": "Bhima braced on the high terrace",
+   "src": "description / animation",
+   "auto": "pass",
+   "why": "bhima 0.025"
+  },
+  {
+   "item": "Burning palace terrace and parapet",
+   "src": "description / assets",
+   "auto": "pass",
+   "why": "terrace 0.577"
+  },
+  {
+   "item": "Flames on the palace",
+   "src": "assets / lighting",
+   "auto": "pass",
+   "why": "flames 0.059"
+  },
+  {
+   "item": "Soldiers circling with firebrands in the courtyard below",
+   "src": "description / assets",
+   "auto": "pass",
+   "why": "army 0.024"
+  },
+  {
+   "item": "Smoke rising from the terrace",
+   "src": "description",
+   "auto": "pass",
+   "why": "smoke 0.066"
+  },
+  {
+   "item": "High orbit view past the hero, looking down into the courtyard",
+   "src": "camera",
+   "auto": "pass",
+   "why": "camera pitch_max ok; camera lens_max ok"
+  },
+  {
+   "item": "Fiery orange bounce light from ground flames",
+   "src": "lighting",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "Vertiginous, defiant mood; cel-shaded anime look",
+   "src": "vfx / style",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 6,
+ "auto_total": 6,
+ "sanity": {
+  "ok": true,
+  "flags": [],
+  "lum_mean": 0.452,
+  "lum_std": 0.358,
+  "edges": 0.156,
+  "subject_cover": 0.686,
+  "tagged_cover": 1.0
+ },
+ "gate": "pass",
+ "visual": {
+  "6": "partial: fiery orange bounce does light the courtyard and terrace underside, but the courtyard point lights are far too hot: the ground reads blown cream and the flame cones read white, not orange",
+  "7": "partial: gate pass (preview 4); vertiginous look down past braced Bhima (arjuna rig stand-in, dark back-silhouette at the rail) onto a ring of firebrand soldiers reads; overexposed courtyard and cone flames weaken the cel mood (drop the courtyard lights ~4x in the final)"
+ }
+}

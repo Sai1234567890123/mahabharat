@@ -1,0 +1,154 @@
+{
+ "concept_id": "CON-0022",
+ "title": "Divyastra Radial God-Ray Detonation",
+ "build_s": 0.1,
+ "coverage": {
+  "rays": {
+   "frac": 0.5204,
+   "cx": 0.476,
+   "cy": 0.38,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.0,
+   "y1": 0.737
+  },
+  "blast": {
+   "frac": 0.0357,
+   "cx": 0.5,
+   "cy": 0.434,
+   "x0": 0.42,
+   "x1": 0.58,
+   "y0": 0.296,
+   "y1": 0.581
+  },
+  "warriors": {
+   "frac": 0.0327,
+   "cx": 0.477,
+   "cy": 0.738,
+   "x0": 0.0,
+   "x1": 0.969,
+   "y0": 0.665,
+   "y1": 0.81
+  },
+  "ground": {
+   "frac": 0.2518,
+   "cx": 0.503,
+   "cy": 0.875,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.715,
+   "y1": 1.0
+  },
+  "clouds": {
+   "frac": 0.6729,
+   "cx": 0.512,
+   "cy": 0.475,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.028,
+   "y1": 0.905
+  },
+  "_camera": {
+   "lens": 24.0,
+   "z": 1.6,
+   "pitch": 9.5,
+   "dof": false
+  }
+ },
+ "check_s": 0.2,
+ "render_s": 58.1,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 51.7,
+  "colour": 70.0,
+  "light": 58.0,
+  "shape": 23.0,
+  "cell": [
+   6,
+   4
+  ],
+  "median_cell_score": 21.4,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0008_DdTgmcXhVrp.jpg"
+ },
+ "old_vs_reel": {
+  "score": 54.4,
+  "colour": 46.5,
+  "light": 47.8,
+  "shape": 71.4,
+  "cell": [
+   5,
+   9
+  ],
+  "median_cell_score": 36.9,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0008_DdTgmcXhVrp.jpg"
+ },
+ "vs_old_frame": {
+  "score": 29.7,
+  "colour": 42.4,
+  "light": 19.4,
+  "shape": 26.9,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/concept_frames/CON-0022.jpg"
+ },
+ "target_cell": [
+  6,
+  3
+ ],
+ "vs_target_cell": {
+  "score": 51.5,
+  "colour": 69.8,
+  "light": 57.2,
+  "shape": 23.6,
+  "cell": [
+   6,
+   3
+  ]
+ },
+ "checklist": [
+  {
+   "item": "Blinding golden astra detonation core",
+   "src": "description / lighting",
+   "auto": "pass",
+   "why": "blast 0.036"
+  },
+  {
+   "item": "Crisp radial golden god-rays",
+   "src": "description / assets",
+   "auto": "pass",
+   "why": "rays 0.520"
+  },
+  {
+   "item": "Black illusion storm clouds around the blast",
+   "src": "description / assets",
+   "auto": "pass",
+   "why": "clouds 0.673"
+  },
+  {
+   "item": "Silhouetted warriors in the foreground",
+   "src": "description",
+   "auto": "pass",
+   "why": "warriors 0.033"
+  },
+  {
+   "item": "Locked wide static camera",
+   "src": "camera",
+   "auto": "pass",
+   "why": "camera lens_max ok"
+  },
+  {
+   "item": "Slate-blue misty ambient vs bright amber-gold burst",
+   "src": "style / lighting",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "Apocalyptic misty mythic climax",
+   "src": "vfx",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 5,
+ "auto_total": 5,
+ "visual": ""
+}

@@ -1,0 +1,139 @@
+{
+ "concept_id": "CON-0020",
+ "title": "Corridor Gold-Ornament Catch-Lights",
+ "build_s": 0.5,
+ "coverage": {
+  "corridor": {
+   "frac": 0.7859,
+   "cx": 0.506,
+   "cy": 0.414,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.0,
+   "y1": 1.0
+  },
+  "lamps": {
+   "frac": 0.0024,
+   "cx": 0.669,
+   "cy": 0.331,
+   "x0": 0.245,
+   "x1": 0.871,
+   "y0": 0.251,
+   "y1": 0.436
+  },
+  "hero": {
+   "frac": 0.0495,
+   "cx": 0.466,
+   "cy": 0.722,
+   "x0": 0.382,
+   "x1": 0.564,
+   "y0": 0.402,
+   "y1": 0.989
+  },
+  "ground": {
+   "frac": 0.1622,
+   "cx": 0.48,
+   "cy": 0.851,
+   "x0": 0.088,
+   "x1": 0.824,
+   "y0": 0.553,
+   "y1": 1.0
+  },
+  "_camera": {
+   "lens": 35.0,
+   "z": 1.45,
+   "pitch": -1.0,
+   "dof": false
+  }
+ },
+ "check_s": 24.1,
+ "render_s": 25.7,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 37.1,
+  "colour": 46.5,
+  "light": 56.4,
+  "shape": 3.4,
+  "cell": [
+   0,
+   3
+  ],
+  "median_cell_score": 28.2,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0007_Dc1BUYGPC9V.jpg"
+ },
+ "old_vs_reel": {
+  "score": 31.4,
+  "colour": 43.8,
+  "light": 22.5,
+  "shape": 27.3,
+  "cell": [
+   4,
+   1
+  ],
+  "median_cell_score": 15.7,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0007_Dc1BUYGPC9V.jpg"
+ },
+ "vs_old_frame": {
+  "score": 5.4,
+  "colour": 13.8,
+  "light": 1.4,
+  "shape": 0.4,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/concept_frames/CON-0020.jpg"
+ },
+ "target_cell": null,
+ "checklist": [
+  {
+   "item": "Warrior striding down the corridor, readable medium-wide",
+   "src": "description",
+   "auto": "pass",
+   "why": "hero 0.050"
+  },
+  {
+   "item": "Near-dark carved palace corridor (pillars, walls, ceiling)",
+   "src": "description / assets",
+   "auto": "pass",
+   "why": "corridor 0.786"
+  },
+  {
+   "item": "Wall lamps giving grazing warm light",
+   "src": "description / lighting",
+   "auto": "pass",
+   "why": "lamps 0.002"
+  },
+  {
+   "item": "Medium-wide tracking camera at walking height",
+   "src": "camera",
+   "auto": "pass",
+   "why": "camera lens_min ok; camera lens_max ok; camera z_max ok"
+  },
+  {
+   "item": "Extreme low-key indigo shadows catching metallic gold edges",
+   "src": "lighting",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "Stealthy palace tension, regal splendour",
+   "src": "story / vfx",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 4,
+ "auto_total": 4,
+ "sanity": {
+  "ok": true,
+  "flags": [],
+  "lum_mean": 0.161,
+  "lum_std": 0.204,
+  "edges": 0.164,
+  "subject_cover": 0.838,
+  "tagged_cover": 1.0
+ },
+ "gate": "pass",
+ "visual": {
+  "4": "partial: indigo shadows with warm lamp pools and gold catch-lights on the armlets and pillar bands read, but the fix overshot: the corridor is mid-key lavender, not extreme low-key near-dark",
+  "5": "partial: warrior striding down a carved pillared corridor between wall diyas reads with tension (Arjuna rig; his dhoti is the rig's green, not vermilion); halve the lamp/rim energy in the final"
+ }
+}

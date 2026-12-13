@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mahabharat style reference</title>
+<meta name="claude:search" content="A visual style reference for an animated Mahabharata series, built from a study of 330 saved animation and film reels. Browse the style clusters, the target look and demo plan, 392 original shot concepts with their rendered frames, the concept-to-asset map, shots and the full research notes. Looks like a palace treasury ledger of picture tiles under a peacock-teal header, with filters and a side drawer for each entry.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rozha+One&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a working style ledger, calm and exact, generous with pictures (sister page of the asset sheet)
+   IDEA: the palace treasury register: every reel studied and every concept drawn gets a tile, a mark and a place
+   PICTURE: a strip of our rendered concept frames under the header, then the cluster bar and the style grid
+   COLOUR and TYPE: peacock teal field, white ground, saffron accent; Rozha One titles, Source Sans 3 text
+   LAYOUT: teal header band with totals and bar, view tabs, filter row, responsive tile grid, side drawer */
+:root{color-scheme:light dark;--bg:light-dark(#fbfaf7,#0f1416);--ink:light-dark(#16201f,#e8eeec);--mute:light-dark(#5b6866,#9fb0ad);--teal:light-dark(#0d5b61,#0b3f44);--teal2:light-dark(#e3f0ef,#14292b);--saf:#f2a127;--card:light-dark(#fff,#162022);--line:light-dark(#dfe5e3,#25393b)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(24px,4vw,56px) max(5vw,16px)}
+header.band{background:var(--teal);color:#f3faf8;padding-bottom:20px}
+h1{font:400 clamp(32px,5vw,52px)/1.05 "Rozha One",serif;margin:0 0 8px;text-wrap:balance}
+h2{font:400 clamp(26px,3.4vw,34px)/1.1 "Rozha One",serif;margin:0 0 10px}
+h3{font-size:18px;margin:22px 0 6px}
+.lede{max-width:72ch;color:#cfe5e2;margin:0 0 20px}
+.big{display:flex;flex-wrap:wrap;gap:16px 30px;align-items:baseline;margin-bottom:16px}
+.big b{font:400 clamp(34px,6vw,60px)/1 "Rozha One",serif;color:var(--saf)}.big span{color:#cfe5e2}
+.strip{display:flex;gap:8px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 0 12px;margin-bottom:8px}
+.strip button{all:unset;cursor:pointer;flex:0 0 clamp(200px,24vw,300px);scroll-snap-align:start;aspect-ratio:16/9;border-radius:8px;overflow:hidden;background:#0a3a3f;position:relative}
+.strip button:focus-visible{outline:3px solid var(--saf)}
+.strip img{width:100%;height:100%;object-fit:cover;display:block}
+.strip span{position:absolute;left:6px;bottom:6px;font-size:12px;font-weight:700;padding:1px 7px;border-radius:10px;background:rgba(0,0,0,.65);color:#fff;max-width:92%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.empty{display:grid;place-items:center;min-height:120px;border:1px dashed #4e8f92;border-radius:8px;color:#cfe5e2;padding:16px;text-align:center;margin-bottom:12px}
+.bar{display:flex;height:30px;border-radius:6px;overflow:hidden;background:#0a3a3f}
+.bar i{display:block;height:100%;cursor:pointer;border-right:1px solid #0d5b61}.bar i:hover{filter:brightness(1.15)}
+.legend{display:flex;flex-wrap:wrap;gap:4px 16px;margin-top:8px;font-size:14px;color:#dcecea}
+.legend button{all:unset;cursor:pointer;display:flex;gap:6px;align-items:center;padding:6px 0}
+.legend button:focus-visible{outline:2px solid var(--saf)}
+.legend em{width:12px;height:12px;border-radius:3px;display:inline-block}
+nav.tabs{position:sticky;top:0;z-index:6;background:var(--teal);display:flex;gap:4px;overflow-x:auto;padding:0 max(5vw,16px)}
+nav.tabs a{flex:none;color:#cfe5e2;text-decoration:none;font-weight:600;padding:12px 14px;border-bottom:3px solid transparent;min-height:44px}
+nav.tabs a[aria-current=page]{color:#fff;border-color:var(--saf)}
+nav.tabs a:focus-visible{outline:2px solid var(--saf)}
+.view[hidden]{display:none}
+.filters{position:sticky;top:47px;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding:12px max(5vw,16px);display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.filters input[type=search],.filters select{font:inherit;font-size:16px;min-height:44px;padding:8px 12px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink)}
+.filters input[type=search]{flex:1 1 240px}.filters select{flex:0 1 210px}
+.filters label{font-size:14px;display:flex;gap:6px;align-items:center;min-height:44px}
+.filters input[type=checkbox]{width:20px;height:20px;accent-color:var(--teal)}
+.count{font-size:14px;color:var(--mute);padding:10px max(5vw,16px) 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:12px;padding:12px max(5vw,16px) 24px}
+.card{all:unset;cursor:pointer;background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden;display:flex;flex-direction:column}
+.card:focus-visible{outline:3px solid var(--saf)}.card:hover{border-color:var(--teal)}
+.th{aspect-ratio:16/9;position:relative;background:#0a3a3f;overflow:hidden}
+.th img{width:100%;height:100%;object-fit:cover;display:block}
+.sw{display:flex;flex-direction:column;justify-content:flex-end;padding:10px;color:#fff;height:100%}
+.sw b{font:400 30px/1 "Rozha One",serif}.sw small{font-size:13px;opacity:.9}
+.tag{position:absolute;left:6px;top:6px;font-size:12px;font-weight:700;padding:1px 7px;border-radius:10px;background:rgba(0,0,0,.62);color:#fff}
+.n{position:absolute;right:6px;top:6px;font-size:12px;font-weight:700;padding:1px 7px;border-radius:10px;background:var(--saf);color:#1a1205}
+.cap{padding:8px 10px 10px;font-size:13px;line-height:1.3}
+.cap b{display:-webkit-box;font-size:14px;overflow:hidden;-webkit-line-clamp:2;-webkit-box-orient:vertical}
+.cap span{color:var(--mute)}
+.more{display:flex;justify-content:center;padding:0 0 48px}
+button.btn{font:inherit;font-weight:600;min-height:44px;padding:8px 18px;border-radius:8px;border:1px solid var(--teal);background:var(--teal);color:#fff;cursor:pointer}
+button.ghost{background:transparent;color:var(--ink)}
+.wrap{max-width:1240px}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px}
+.pillar{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 16px}
+.pillar b{display:block;font-size:17px;margin-bottom:4px}
+.hm{display:grid;gap:2px;font-size:13px}
+.hm div{padding:6px;border-radius:4px;text-align:right}
+.hm .h{background:none;text-align:left;color:var(--mute);font-weight:600}
+.hm button{all:unset;cursor:pointer;padding:6px;border-radius:4px;text-align:right;font-weight:700}
+.hm button:focus-visible{outline:2px solid var(--saf)}
+.rows div{display:grid;grid-template-columns:minmax(0,14em) 1fr 3em;gap:10px;align-items:center;font-size:14px;margin:4px 0}
+.rows i{display:block;height:14px;border-radius:3px;background:var(--teal)}.rows span:last-child{text-align:right}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{border-bottom:1px solid var(--line);padding:7px 8px;text-align:left;vertical-align:top}th{color:var(--mute);font-weight:600}
+.scroll{overflow-x:auto}
+dialog{border:0;padding:0;margin:0 0 0 auto;height:100%;max-height:100%;width:min(680px,100%);background:var(--card);color:var(--ink)}
+dialog::backdrop{background:rgba(5,15,16,.55)}
+.dw{padding:20px 22px 40px}.dw .th{border-radius:10px;max-height:min(380px,60vh)}
+.dw h2{margin:14px 0 6px}
+.dw dl{display:grid;grid-template-columns:9em 1fr;gap:6px 12px;font-size:15px}
+.dw dt{color:var(--mute)}.dw dd{margin:0;overflow-wrap:anywhere}
+a{color:var(--teal)}:root[data-theme=dark] a,.dark-a a{color:#7fd3cf}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) a{color:#7fd3cf}}
+.chips{display:flex;flex-wrap:wrap;gap:6px}.chips button{font:inherit;font-size:13px;min-height:32px;padding:2px 10px;border-radius:16px;border:1px solid var(--line);background:var(--teal2);color:var(--ink);cursor:pointer}
+.note{font-size:14px;color:var(--mute);max-width:80ch}
+.docs{display:grid;grid-template-columns:minmax(0,260px) minmax(0,1fr);gap:20px}
+.docs ul{list-style:none;margin:0;padding:0;max-height:75vh;overflow:auto}
+.docs li button{all:unset;cursor:pointer;display:block;padding:8px 10px;border-radius:6px;font-size:14px;overflow-wrap:anywhere}
+.docs li button[aria-current=true]{background:var(--teal2);font-weight:700}
+.md{max-width:90ch;overflow-wrap:anywhere}.md table{font-size:13px}.md code{background:var(--teal2);padding:0 4px;border-radius:4px;font-size:.92em}
+.md h1{font-size:34px}.md h2{font-size:26px;margin-top:28px}
+footer.band{border-top:1px solid var(--line);font-size:14px;color:var(--mute)}
+@media(max-width:700px){.docs{grid-template-columns:1fr}.docs ul{max-height:220px}.filters{position:static}.dw dl{grid-template-columns:1fr}.grid{grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:8px}}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mute)}.stack td:empty{display:none}}
+@media(prefers-reduced-motion:no-preference){.card{transition:transform .15s}.card:hover{transform:translateY(-2px)}}
+</style><script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script></head><body>
+<header class="band">
+ <h1>Mahabharat style reference</h1>
+ <p class="lede">Everything the 330-reel style study found, in one place: the style clusters, the target look for the series, 392 original shot concepts with their rendered frames, which real assets each concept uses, the EP01 teaser shots and every research note. Open any tile for the full card.</p>
+ <div class="big"><div><b id="nReels">330</b> <span>reels analysed</span></div><div><b id="nCon">392</b> <span>shot concepts</span></div><div><b id="nImg">…</b> <span>concept frames shown</span></div><div><b id="nHigh">206</b> <span>reels rated 4 or 5 for the demo</span></div></div>
+ <div class="strip" id="strip" aria-label="Concept frames"></div>
+ <div class="bar" id="bar" aria-label="Reels by art style cluster"></div>
+ <div class="legend" id="legend"></div>
+</header>
+<nav class="tabs" aria-label="Views"><a href="#overview">Style bible</a><a href="#concepts">Concepts</a><a href="#reels">Reels</a><a href="#shots">Shots and assets</a><a href="#notes">Research notes</a></nav>
+
+<section class="view band" id="v-overview"><div class="wrap">
+ <h2>Target look: mythic Arcane-realism with sakuga impact</h2>
+ <p class="note">Summary of the Master Style Bible, drawn from the 96 reels rated 5 of 5. The full text is under Research notes.</p>
+ <div class="cols">
+  <div class="pillar"><b>3D core, painted surface</b>Blender and UE5 Lumen geometry, cloth, hair and volumetric dust, surfaced with directional brushwork in roughness and normals. Check every frame in black and white for value contrast first.</div>
+  <div class="pillar"><b>Kurukshetra light and palette</b>Warm molten amber key (2800 to 3500 K) and flickering tent fire against cool slate-blue battle haze, with sapphire and gold divine highlights.</div>
+  <div class="pillar"><b>Hybrid action timing</b>Smooth 24 fps crane, dolly and low 18 mm wheel-level pushes, with stepped holds on 2s for heroic anticipation, animated 2D FX cards for fire, dust and arrow trails, and 1 to 2 frame black-and-white impact flashes on astra strikes.</div>
+ </div>
+ <h3>Demo slice: Kurukshetra chariot surge and divya astra clash (15 to 20 s)</h3>
+ <div class="scroll"><table class="stack"><thead><tr><th>Shot</th><th>Beat</th><th>Reference reels</th><th>Blender</th><th>UE5</th></tr></thead><tbody id="demo"></tbody></table></div>
+ <h3>Art style by animation style (reels)</h3>
+ <p class="note">Each number is how many reels share both styles. Click one to see them.</p>
+ <div class="scroll"><div class="hm" id="hm"></div></div>
+ <div class="cols" style="margin-top:18px">
+  <div><h3>Demo usefulness (1 to 5)</h3><div class="rows" id="use"></div></div>
+  <div><h3>Concepts by Unreal world</h3><div class="rows" id="worlds"></div></div>
+ </div>
+ <h3>Tag dictionary</h3>
+ <div class="scroll"><table class="stack"><thead><tr><th>Group</th><th>Tag</th><th>Meaning</th></tr></thead><tbody id="tags"></tbody></table></div>
+</div></section>
+
+<section class="view" id="v-concepts" hidden>
+ <div class="filters" role="search"><input id="cq" type="search" placeholder="Search title, shot, hero, asset, REF id…" aria-label="Search concepts">
+  <select id="cw" aria-label="World"></select><select id="cr" aria-label="Readiness"></select><select id="ce" aria-label="Episode"></select>
+  <label><input type="checkbox" id="ci"> Only with frame</label><button class="btn ghost" id="creset" type="button">Clear</button></div>
+ <div class="count" id="ccount" aria-live="polite"></div><div class="grid" id="cgrid"></div><div class="more"><button class="btn" id="cmore" type="button" hidden>Show more</button></div>
+</section>
+
+<section class="view" id="v-reels" hidden>
+ <div class="filters" role="search"><input id="rq" type="search" placeholder="Search subject, creator, lighting, use…" aria-label="Search reels">
+  <select id="ra" aria-label="Art style"></select><select id="rn" aria-label="Animation style"></select><select id="ru" aria-label="Usefulness"></select><select id="rt" aria-label="Tag"></select>
+  <button class="btn ghost" id="rreset" type="button">Clear</button></div>
+ <div class="count" id="rcount" aria-live="polite"></div><div class="grid" id="rgrid"></div><div class="more"><button class="btn" id="rmore" type="button" hidden>Show more</button></div>
+</section>
+
+<section class="view band" id="v-shots" hidden><div class="wrap">
+ <h2>EP01 teaser shots</h2><p class="note">From 04_shots.csv. Concept ids open the concept card.</p>
+ <div class="scroll"><table class="stack"><thead><tr><th>Shot</th><th>Scene</th><th>Sec</th><th>Description</th><th>Concepts</th><th>Camera</th><th>Status</th><th>Priority</th></tr></thead><tbody id="shotsT"></tbody></table></div>
+ <h2 style="margin-top:32px">Production assets</h2>
+ <div class="scroll"><table class="stack"><thead><tr><th>Id</th><th>Asset</th><th>Type</th><th>Version</th><th>Rig</th><th>Material</th><th>Status</th><th>Notes</th></tr></thead><tbody id="assetsT"></tbody></table></div>
+ <h2 style="margin-top:32px">Reels not yet analysed</h2><p class="note" id="pendNote"></p>
+ <div class="scroll"><table class="stack"><thead><tr><th>Id</th><th>Subject</th><th>Status</th><th>Tag</th><th>Link</th></tr></thead><tbody id="pendT"></tbody></table></div>
+</div></section>
+
+<section class="view band" id="v-notes" hidden><div class="docs"><ul id="docList"></ul><article class="md" id="doc"></article></div></section>
+
+<footer class="band">
+ <p><b>What the pictures are.</b> Concept tiles show our own Blender and Unreal renders of each concept, made from our own and free library assets. Reel tiles show a colour card for their style cluster, not a frame: frames from other creators' reels stay on the studio PC, are never put online or in the repo, and are never given to an AI model. Every reel links to its original post. Open this page from the studio PC copy to see the local contact sheets and permitted screenshots beside each reel.</p>
+ <p>Built 10 Dec 2026 from <code>studio/refs/library/</code> on main (the Antigravity study, 330 of 330 reels). The concepts are original adaptations: principles only, no copied shots, designs or choreography.</p>
+</footer>
+<dialog id="dlg"><div class="dw" id="dw"></div></dialog>
+<script>if(location.protocol==="file:")document.write('<script src="local_config.js"><\/script><script src="data.js"><\/script><script src="docs.js"><\/script>')</script>
+<script>
+{
+const AC={"3D Lookdev / Blender / UE5 Real-Time":"#35a99f","2D Anime / Cel-Shaded Sakuga":"#d2552a","Photoreal AI Epic Cinema":"#4b78a8","Stylized Painterly / Arcane Hybrid":"#b0407a","Live-Action / Film & Practical Craft":"#7a5c3a","Mixed / Experimental Visual Art":"#7c4da0"};
+const DEMO=[["S01","Dawn battleline and scribe/hero establish","REF-0014 REF-0044 REF-0092 REF-0423 REF-0425","Kitbash ruined stone war-banner pillars and terrain scatter; check silhouette in black and white.","Height fog and volumetric cloud sunset shafts, distant army banner instancing."],["S02","Low-angle four-horse chariot charge and rear","REF-0010 REF-0275 REF-0279 REF-0366","18 to 24 mm wheel-level camera track; loop the gallop into an upward rear-up key.","Niagara wheel-dust ribbons, camera shake, slow-motion curve on the rear peak."],["S03","Krishna conch and spinning wheel divinity hold","REF-0277 REF-0345 REF-0403 REF-0122 REF-0009","Sapphire-skin painterly shader pass, spoked wheel rig, saffron dhoti cloth sim.","Spinning golden Niagara mandala, bloom and exposure flare against storm-blue lightning rim."],["S04","Bow draw and hybrid impact-frame astra strike","REF-0024 REF-0050 REF-0068 REF-0104 REF-0112 REF-0413 REF-0418","Stepped anticipation on 2s, camera snap-zoom, animated 2D FX trail cards.","Two-frame black-and-white post-process flash, spark and ember burst at impact."]];
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const $=id=>document.getElementById(id);
+const LOCAL=window.LOCAL||null;let D,DOCS=[],RI={},CI={};
+const safeUrl=u=>/^https:\/\//.test(u||"")?u:"";
+const frame=c=>c.img?`<img loading="lazy" src="frames/${esc(c.id)}.jpg" alt="${esc(c.t)}">`:"";
+const sheet=r=>LOCAL&&LOCAL.sheets?`${LOCAL.sheets}${encodeURIComponent(r.id+"_"+r.sc)}.jpg`:"";
+function reelTh(r){const s=sheet(r);return s?`<img loading="lazy" src="${esc(s)}" alt="Local contact sheet ${esc(r.id)}">`:`<div class="sw" style="background:${AC[r.ac]||"#556"}"><b>${r.u}/5</b><small>${esc(r.ac)}</small></div>`}
+const dl=rows=>"<dl>"+rows.filter(x=>x[1]).map(([k,v])=>`<dt>${esc(k)}</dt><dd>${v}</dd>`).join("")+"</dl>";
+const refChips=s=>`<div class="chips">${(String(s).match(/REF-\d{4}/g)||[]).map(id=>`<button type="button" data-ref="${id}">${id}</button>`).join("")}</div>`;
+const conChips=a=>`<div class="chips">${a.map(id=>`<button type="button" data-con="${id}">${id}${CI[id]?" "+esc(CI[id].t):""}</button>`).join("")}</div>`;
+function openCon(id){const c=CI[id];if(!c)return;
+ $("dw").innerHTML=`<div class="th">${frame(c)||'<div class="sw"><small>No frame rendered yet</small></div>'}</div><h2>${esc(c.t)}</h2>`+dl([["Concept",esc(c.id)],["Episode / scene",esc(c.ep+" · "+c.scn)],["Shot",esc(c.d)],["Story purpose",esc(c.why)],["Camera",esc(c.cam)],["Animation",esc(c.anim)],["Lighting",esc(c.li)],["VFX",esc(c.vfx)],["Assets needed",esc(c.need)],["Art style",esc(c.ac)],["Animation style",esc(c.an)],["Demo usefulness",esc(c.u)],["Unreal world",esc(c.world)],["Rendered in",esc(c.dist+(c.hero?" · "+c.hero:""))],["Placed in frame",esc(c.placed)],["Real meshes",esc(c.mesh)],["Niagara VFX",esc(c.nia)],["Blender files",esc(c.blend)],["Readiness",esc(c.ready)],["Next action",esc(c.gap)],["Originality",esc(c.orig)],["Approval",esc(c.ap)],["Source reels",refChips(c.refs)]])+close();show()}
+function openRef(id){const r=RI[id];if(!r)return;const s=sheet(r),u=safeUrl(r.url);
+ $("dw").innerHTML=(s?`<div class="th" style="aspect-ratio:auto"><img src="${esc(s)}" alt="Contact sheet"></div><p class="note">Local contact sheet from the studio PC (study only).</p>`:`<div class="th">${reelTh(r)}</div>`)+`<h2>${esc(r.id)} · ${esc(r.sub||r.sc)}</h2>`+dl([["Post",u?`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(r.sc)}</a>`:esc(r.sc)],["Creator",esc(r.cr)],["Demo usefulness",r.u+" of 5 · "+esc(r.tt)],["Art style",esc(r.ac)+"<br>"+esc(r.ast)],["Animation",esc(r.an)+"<br>"+esc(r.anst)],["What happens",esc(r.act)],["Start",esc(r.b1)],["Middle",esc(r.b2)],["End",esc(r.b3)],["Shot scale",esc(r.shot)],["Angle",esc(r.ang)],["Camera move",esc(r.mv)],["Composition",esc(r.comp)],["Lighting",esc(r.li)],["Palette",esc(r.pal)],["Atmosphere",esc(r.atm)],["VFX",esc(r.vfx)],["Feeling",esc(r.emo)],["Blender tasks",esc(r.bl)],["UE5 tasks",esc(r.ue)],["Mahabharata use",esc(r.app)],["Scene ideas",esc(r.uses||r.idea)],["Difficulty / reuse / feasibility",[r.dif,r.reu,r.fea].filter(Boolean).join(" / ")],["Originality cautions",esc(r.caut)],["Concepts from it",r.con.length?conChips(r.con):""]])+close();show()}
+const close=()=>`<p style="margin-top:22px"><button class="btn ghost" type="button" id="close">Close</button></p>`;
+function show(){const d=$("dlg");if(!d.open)d.showModal();$("dw").scrollTop=0;d.scrollTop=0}
+function opts(el,label,vals){el.innerHTML=`<option value="">${label}</option>`+vals.map(([v,t])=>`<option value="${esc(v)}">${esc(t)}</option>`).join("")}
+const cnt=(a,f)=>{const m={};a.forEach(x=>{const k=f(x);m[k]=(m[k]||0)+1});return Object.entries(m).sort((a,b)=>b[1]-a[1])};
+function pager(list,grid,more,count,tile,label){let n=0;const P=96;
+ const draw=reset=>{if(reset){n=0;$(grid).innerHTML=""}const part=list().slice(n,n+P);$(grid).insertAdjacentHTML("beforeend",part.map(tile).join(""));n+=part.length;$(more).hidden=n>=list().length;$(count).textContent=`${list().length} ${label} match. Showing ${n}.`};
+ $(more).addEventListener("click",()=>draw(false));return draw}
+let CF=[],RF=[];
+const cTile=c=>`<button class="card" type="button" data-con="${c.id}"><div class="th">${frame(c)||`<div class="sw" style="background:${AC[c.ac]||"#556"}"><small>Frame not rendered yet</small></div>`}<span class="tag">${esc(c.id)}</span>${c.u?`<span class="n">${esc(c.u)}/5</span>`:""}</div><div class="cap"><b>${esc(c.t)}</b><span>${esc(c.dist||c.world)} · ${esc(c.ep)}</span></div></button>`;
+const rTile=r=>`<button class="card" type="button" data-ref="${r.id}"><div class="th">${reelTh(r)}<span class="tag">${esc(r.id)}</span><span class="n">${esc(r.tt)}</span></div><div class="cap"><b>${esc(r.sub||r.ast)}</b><span>${esc(r.an)}${r.con.length?" · "+r.con.length+" concepts":""}</span></div></button>`;
+let cDraw,rDraw;
+function cApply(){const q=$("cq").value.trim().toLowerCase(),w=$("cw").value,r=$("cr").value,e=$("ce").value,im=$("ci").checked;
+ CF=D.concepts.filter(c=>(!w||c.dist===w)&&(!r||c.ready===r)&&(!e||(e==="bank"?c.ep==="SERIES_BANK":c.ep!=="SERIES_BANK"))&&(!im||c.img)&&(!q||[c.id,c.t,c.d,c.ep,c.scn,c.hero,c.placed,c.refs,c.need,c.mesh].join(" ").toLowerCase().includes(q)));cDraw(true)}
+function rApply(){const q=$("rq").value.trim().toLowerCase(),a=$("ra").value,n=$("rn").value,u=$("ru").value,t=$("rt").value;
+ RF=D.reels.filter(r=>(!a||r.ac===a)&&(!n||r.an===n)&&(!u||String(r.u)===u)&&(!t||r.tt===t)&&(!q||[r.id,r.sc,r.cr,r.sub,r.ast,r.anst,r.li,r.pal,r.app,r.act].join(" ").toLowerCase().includes(q)));
+ RF.sort((x,y)=>y.u-x.u||x.id.localeCompare(y.id));rDraw(true)}
+function md(src){const L=src.replace(/\r/g,"").split("\n");let h="",i=0;
+ const inl=s=>esc(s).replace(/`([^`]+)`/g,"<code>$1</code>").replace(/\*\*([^*]+)\*\*/g,"<b>$1</b>").replace(/\*([^*]+)\*/g,"<i>$1</i>").replace(/\[([^\]]+)\]\((https:[^)\s]+)\)/g,'<a href="$2" target="_blank" rel="noopener">$1</a>').replace(/\[([^\]]+)\]\(([^)]+)\)/g,"$1");
+ while(i<L.length){const l=L[i];
+  if(/^```/.test(l)){let b=[];i++;while(i<L.length&&!/^```/.test(L[i]))b.push(L[i++]);i++;h+=`<pre>${esc(b.join("\n"))}</pre>`;continue}
+  const m=l.match(/^(#{1,4})\s+(.*)/);if(m){h+=`<h${m[1].length}>${inl(m[2])}</h${m[1].length}>`;i++;continue}
+  if(/^\s*\|/.test(l)){let rows=[];while(i<L.length&&/^\s*\|/.test(L[i]))rows.push(L[i++]);rows=rows.filter(r=>!/^\s*\|[\s:|-]+\|\s*$/.test(r)).map(r=>r.trim().replace(/^\||\|$/g,"").split("|"));
+   h+=`<div class="scroll"><table><thead><tr>${rows[0].map(c=>`<th>${inl(c.trim())}</th>`).join("")}</tr></thead><tbody>${rows.slice(1).map(r=>`<tr>${r.map(c=>`<td>${inl(c.trim())}</td>`).join("")}</tr>`).join("")}</tbody></table></div>`;continue}
+  if(/^\s*([-*]|\d+\.)\s+/.test(l)){let it=[];while(i<L.length&&(/^\s*([-*]|\d+\.)\s+/.test(L[i])||/^\s{2,}\S/.test(L[i]))){if(/^\s*([-*]|\d+\.)\s+/.test(L[i]))it.push(L[i].replace(/^\s*([-*]|\d+\.)\s+/,""));else it[it.length-1]+="<br>"+L[i].trim();i++}
+   h+=`<ul>${it.map(x=>`<li>${inl(x).replace(/&lt;br&gt;/g,"<br>")}</li>`).join("")}</ul>`;continue}
+  if(/^---+\s*$/.test(l)){h+="<hr>";i++;continue}
+  if(l.trim()){let p=[];while(i<L.length&&L[i].trim()&&!/^(#|\s*\||```|\s*[-*]\s|\s*\d+\.\s)/.test(L[i]))p.push(L[i++]);if(!p.length)p.push(L[i++]);h+=`<p>${inl(p.join(" "))}</p>`;continue}
+  i++}
+ return h}
+function openDoc(k){const d=DOCS[k];if(!d)return;$("doc").innerHTML=md(d.t);document.querySelectorAll("#docList button").forEach(b=>b.setAttribute("aria-current",b.dataset.doc==k))}
+function overview(){const R=D.reels,C=D.concepts,tot=R.length;
+ $("nReels").textContent=tot;$("nCon").textContent=C.length;$("nImg").textContent=C.filter(c=>c.img).length;$("nHigh").textContent=R.filter(r=>r.u>=4).length;
+ const ks=cnt(R,r=>r.ac);
+ $("bar").innerHTML=ks.map(([k,v])=>`<i title="${esc(k)}: ${v}" data-ac="${esc(k)}" style="width:${v/tot*100}%;background:${AC[k]||"#889"}"></i>`).join("");
+ $("legend").innerHTML=ks.map(([k,v])=>`<button type="button" data-ac="${esc(k)}"><em style="background:${AC[k]||"#889"}"></em>${esc(k)} ${v}</button>`).join("");
+ const pics=C.filter(c=>c.img).sort((a,b)=>(+b.u||0)-(+a.u||0)).slice(0,24);
+ $("strip").innerHTML=pics.length?pics.map(c=>`<button type="button" data-con="${c.id}"><img loading="lazy" src="frames/${esc(c.id)}.jpg" alt="${esc(c.t)}"><span>${esc(c.t)}</span></button>`).join(""):"";
+ if(!pics.length)$("strip").outerHTML=`<div class="empty">Concept frames are not in this version yet. They are on the studio PC and get added in the next update.</div>`;
+ $("demo").innerHTML=DEMO.map(d=>`<tr><td><b>${d[0]}</b></td><td>${esc(d[1])}</td><td>${refChips(d[2])}</td><td>${esc(d[3])}</td><td>${esc(d[4])}</td></tr>`).join("");
+ const ans=cnt(R,r=>r.an).map(x=>x[0]),acs=ks.map(x=>x[0]),mx=Math.max(...acs.flatMap(a=>ans.map(n=>R.filter(r=>r.ac===a&&r.an===n).length)));
+ $("hm").style.gridTemplateColumns=`minmax(12em,1.6fr) repeat(${ans.length},minmax(5.5em,1fr))`;
+ $("hm").innerHTML=`<div class="h"></div>`+ans.map(n=>`<div class="h">${esc(n)}</div>`).join("")+acs.map(a=>`<div class="h">${esc(a)}</div>`+ans.map(n=>{const v=R.filter(r=>r.ac===a&&r.an===n).length,al=v/mx;return v?`<button type="button" data-ac="${esc(a)}" data-an="${esc(n)}" style="background:color-mix(in srgb,${AC[a]} ${Math.round(15+al*85)}%,transparent);color:${al>.45?"#fff":"inherit"}">${v}</button>`:`<div>·</div>`}).join("")).join("");
+ const bars=(el,rows)=>{const m=Math.max(...rows.map(r=>r[1]));$(el).innerHTML=rows.map(([k,v])=>`<div><span>${esc(k)}</span><i style="width:${v/m*100}%"></i><span>${v}</span></div>`).join("")};
+ bars("use",[5,4,3,2,1].map(u=>[u+" of 5",R.filter(r=>r.u===u).length]));bars("worlds",cnt(C,c=>c.dist||"none"));
+ $("tags").innerHTML=D.tags.map(t=>`<tr><td>${esc(t.tag_group)}</td><td>${esc(t.tag)}</td><td>${esc(t.meaning)}</td></tr>`).join("");
+ $("shotsT").innerHTML=D.shots.map(s=>`<tr><td><b>${esc(s.shot_id)}</b></td><td>${esc(s.scene)}</td><td>${esc(s.duration_seconds)}</td><td>${esc(s.shot_description)}</td><td>${conChips((s.concept_ids||"").match(/CON-\d{4}/g)||[])}</td><td>${esc(s.camera_plan)}</td><td>${esc(s.edit_status)}</td><td>${esc(s.priority)}</td></tr>`).join("");
+ $("assetsT").innerHTML=D.assets.map(a=>`<tr><td>${esc(a.asset_id)}</td><td><b>${esc(a.asset_name)}</b></td><td>${esc(a.asset_type)}</td><td>${esc(a.version)}</td><td>${esc(a.rig_status)}</td><td>${esc(a.material_status)}</td><td>${esc(a.status)}</td><td>${esc(a.notes)}</td></tr>`).join("");
+ $("pendNote").textContent=`${D.pending.length} saved posts were triaged out or are still pending; they have a link only.`;
+ $("pendT").innerHTML=D.pending.map(p=>{const u=safeUrl(p.url);return `<tr><td>${esc(p.id)}</td><td>${esc(p.sub)}</td><td>${esc(p.st)}</td><td>${esc(p.tt)}</td><td>${u?`<a href="${esc(u)}" target="_blank" rel="noopener">Open post</a>`:""}</td></tr>`}).join("");
+ opts($("cw"),"All worlds",cnt(C,c=>c.dist).map(([k,v])=>[k,`${k||"none"} (${v})`]));opts($("cr"),"All readiness",cnt(C,c=>c.ready).map(([k,v])=>[k,`${k} (${v})`]));
+ opts($("ce"),"Episodes and bank",[["ep","Placed in an episode"],["bank","Series bank"]]);
+ opts($("ra"),"All art styles",ks.map(([k,v])=>[k,`${k} (${v})`]));opts($("rn"),"All animation styles",cnt(R,r=>r.an).map(([k,v])=>[k,`${k} (${v})`]));
+ opts($("ru"),"Any usefulness",[5,4,3,2,1].map(u=>[u,`${u} of 5`]));opts($("rt"),"All tags",cnt(R,r=>r.tt).map(([k,v])=>[k,`${k} (${v})`]));
+ if(LOCAL&&LOCAL.screens&&LOCAL.screens.length){const s=document.createElement("section");s.className="band";s.innerHTML=`<h2>Permitted screenshots on this PC (${LOCAL.screens.length})</h2><p class="note">Study only. Never upload, commit or give to an AI model.</p><div class="grid" style="padding:0">${LOCAL.screens.map(p=>`<a href="${esc(p)}" target="_blank"><div class="th" style="border-radius:8px"><img loading="lazy" src="${esc(p)}" alt=""></div></a>`).join("")}</div>`;$("v-overview").append(s)}}
+const VIEWS=["overview","concepts","reels","shots","notes"];
+function route(){const v=VIEWS.includes(location.hash.slice(1))?location.hash.slice(1):"overview";
+ VIEWS.forEach(x=>{$("v-"+x).hidden=x!==v});document.querySelectorAll("nav.tabs a").forEach(a=>a.setAttribute("aria-current",a.getAttribute("href")==="#"+v?"page":"false"));
+ if(v==="notes"&&!$("doc").innerHTML)openDoc(0)}
+function go(v){if(location.hash!=="#"+v)location.hash=v;else route();$(v==="reels"?"rcount":"ccount").scrollIntoView({behavior:"smooth"})}
+document.addEventListener("click",e=>{const t=e.target;
+ const c=t.closest("[data-con]");if(c)return openCon(c.dataset.con);
+ const r=t.closest("[data-ref]");if(r)return openRef(r.dataset.ref);
+ const a=t.closest("[data-ac]");if(a){$("rq").value="";$("ru").value="";$("rt").value="";$("ra").value=a.dataset.ac;$("rn").value=a.dataset.an||"";if($("dlg").open)$("dlg").close();rApply();return go("reels")}
+ const d=t.closest("[data-doc]");if(d)return openDoc(+d.dataset.doc);
+ if(t.id==="close"||t.id==="dlg")$("dlg").close()});
+["cw","cr","ce","ci"].forEach(id=>$(id).addEventListener("change",cApply));["ra","rn","ru","rt"].forEach(id=>$(id).addEventListener("change",rApply));
+let tm;const deb=f=>()=>{clearTimeout(tm);tm=setTimeout(f,200)};$("cq").addEventListener("input",deb(cApply));$("rq").addEventListener("input",deb(rApply));
+$("creset").addEventListener("click",()=>{["cq","cw","cr","ce"].forEach(id=>$(id).value="");$("ci").checked=false;cApply()});
+$("rreset").addEventListener("click",()=>{["rq","ra","rn","ru","rt"].forEach(id=>$(id).value="");rApply()});
+window.addEventListener("hashchange",route);
+cDraw=pager(()=>CF,"cgrid","cmore","ccount",cTile,"concepts");rDraw=pager(()=>RF,"rgrid","rmore","rcount",rTile,"reels");
+function start(data,docs){D=data;DOCS=docs;if(LOCAL&&LOCAL.frames){const F=new Set(LOCAL.frames);D.concepts.forEach(c=>{if(F.has(c.id))c.img=true})}D.reels.forEach(r=>RI[r.id]=r);D.concepts.forEach(c=>CI[c.id]=c);
+ $("docList").innerHTML=DOCS.map((d,i)=>`<li><button type="button" data-doc="${i}">${esc(d.n.replace(/\.md$/,"").replace(/_/g," "))}</button></li>`).join("");
+ overview();cApply();rApply();route()}
+if(window.DATA)start(window.DATA,window.DOCS||[]);
+else Promise.all([fetch("data.json").then(r=>r.json()),fetch("docs.json").then(r=>r.json()).catch(()=>[])]).then(([d,x])=>start(d,x)).catch(()=>{$("ccount").textContent="The data file did not load. Reload the page."});
+}
+</script></body></html>

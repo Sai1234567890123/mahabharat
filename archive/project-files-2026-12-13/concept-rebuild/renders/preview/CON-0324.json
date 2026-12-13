@@ -1,0 +1,148 @@
+{
+ "concept_id": "CON-0324",
+ "title": "Motion-comic title card: Karna bust on dark teal",
+ "build_s": 0.4,
+ "coverage": {
+  "teal": {
+   "frac": 0.6828,
+   "cx": 0.523,
+   "cy": 0.446,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.0,
+   "y1": 1.0
+  },
+  "hero": {
+   "frac": 0.1906,
+   "cx": 0.476,
+   "cy": 0.586,
+   "x0": 0.257,
+   "x1": 0.721,
+   "y0": 0.028,
+   "y1": 1.0
+  },
+  "brush": {
+   "frac": 0.0532,
+   "cx": 0.298,
+   "cy": 0.441,
+   "x0": 0.188,
+   "x1": 0.423,
+   "y0": 0.279,
+   "y1": 0.642
+  },
+  "drape": {
+   "frac": 0.0734,
+   "cx": 0.497,
+   "cy": 0.826,
+   "x0": 0.263,
+   "x1": 0.658,
+   "y0": 0.581,
+   "y1": 1.0
+  },
+  "karna": {
+   "frac": 0.0
+  },
+  "_camera": {
+   "lens": 45.0,
+   "z": 1.28,
+   "pitch": 7.1,
+   "dof": false
+  }
+ },
+ "check_s": 33.4,
+ "render_s": 34.2,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 43.3,
+  "colour": 38.6,
+  "light": 63.0,
+  "shape": 25.9,
+  "cell": [
+   7,
+   1
+  ],
+  "median_cell_score": 30.7,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0057_DfrzayLzfF5.jpg"
+ },
+ "old_vs_reel": {
+  "score": 23.4,
+  "colour": 27.2,
+  "light": 34.2,
+  "shape": 6.4,
+  "cell": [
+   8,
+   4
+  ],
+  "median_cell_score": 12.4,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0057_DfrzayLzfF5.jpg"
+ },
+ "vs_old_frame": {
+  "score": 3.2,
+  "colour": 9.1,
+  "light": 0.0,
+  "shape": 0.0,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/concept_frames/CON-0324.jpg"
+ },
+ "target_cell": [
+  2,
+  4
+ ],
+ "vs_target_cell": {
+  "score": 33.4,
+  "colour": 40.8,
+  "light": 37.8,
+  "shape": 19.7,
+  "cell": [
+   2,
+   4
+  ]
+ },
+ "checklist": [
+  {
+   "item": "Warrior chest-up bust filling the frame centre",
+   "src": "shot scale / description",
+   "auto": "pass",
+   "why": "hero 0.191"
+  },
+  {
+   "item": "Crimson drape across the shoulder",
+   "src": "description / palette",
+   "auto": "pass",
+   "why": "drape 0.073"
+  },
+  {
+   "item": "Stark dark-teal flat background",
+   "src": "palette / atmosphere",
+   "auto": "pass",
+   "why": "teal 0.683"
+  },
+  {
+   "item": "Flat saffron-orange graphic brush shape (background mask)",
+   "src": "vfx",
+   "auto": "pass",
+   "why": "brush 0.053"
+  },
+  {
+   "item": "Static heroic slightly-upward medium bust",
+   "src": "camera",
+   "auto": "pass",
+   "why": "camera lens_min ok; camera pitch_min ok"
+  },
+  {
+   "item": "Crisp cel lighting: warm key on face/ornaments, dark flat shadows, poster-like flat colour blocks with ink",
+   "src": "lighting / style",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "Palette: dark teal, crimson, saffron-orange, cream, warm gold/ochre skin",
+   "src": "palette",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 5,
+ "auto_total": 5,
+ "visual": ""
+}

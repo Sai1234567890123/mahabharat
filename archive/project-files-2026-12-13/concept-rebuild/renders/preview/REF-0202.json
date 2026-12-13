@@ -1,0 +1,105 @@
+{
+ "concept_id": "REF-0202",
+ "title": "Karna Teaser: White-Paper Pencil Portrait",
+ "build_s": 0.4,
+ "coverage": {
+  "paper": {
+   "frac": 0.5127,
+   "cx": 0.623,
+   "cy": 0.366,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.0,
+   "y1": 1.0
+  },
+  "karna": {
+   "frac": 0.4873,
+   "cx": 0.371,
+   "cy": 0.641,
+   "x0": 0.0,
+   "x1": 0.788,
+   "y0": 0.11,
+   "y1": 1.0
+  },
+  "halo": {
+   "frac": 0.5476,
+   "cx": 0.429,
+   "cy": 0.319,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.0,
+   "y1": 0.994
+  },
+  "_camera": {
+   "lens": 60.0,
+   "z": 1.45,
+   "pitch": -1.8,
+   "dof": false
+  }
+ },
+ "check_s": 25.7,
+ "render_s": 26.7,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 31.8,
+  "colour": 43.7,
+  "light": 44.0,
+  "shape": 3.8,
+  "cell": [
+   1,
+   2
+  ],
+  "median_cell_score": 20.8,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0202_DfHWjset3Vs.jpg"
+ },
+ "target_cell": null,
+ "checklist": [
+  {
+   "item": "Front-facing Karna portrait bust, crowned and armoured",
+   "src": "start_beats / camera_angle",
+   "auto": "pass",
+   "why": "karna 0.487"
+  },
+  {
+   "item": "Solar kavacha halo glow behind the head",
+   "src": "lighting / mahabharata_application",
+   "auto": "pass",
+   "why": "halo 0.548"
+  },
+  {
+   "item": "Locked frontal portrait framing",
+   "src": "camera_angle",
+   "auto": "pass",
+   "why": "camera lens_min ok"
+  },
+  {
+   "item": "Stark paper white, charcoal pencil greyscale, pure black accents (no colour)",
+   "src": "palette",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "Graphic black-and-white ink contrast, sketch-like lines",
+   "src": "art_style / lighting",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 3,
+ "auto_total": 3,
+ "sanity": {
+  "ok": true,
+  "flags": [],
+  "lum_mean": 0.706,
+  "lum_std": 0.323,
+  "edges": 0.253,
+  "subject_cover": 1.548,
+  "tagged_cover": 1.548
+ },
+ "gate": "pass",
+ "visual": {
+  "3": "pending",
+  "4": "pending"
+ }
+}

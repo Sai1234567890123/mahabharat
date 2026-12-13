@@ -1,0 +1,175 @@
+{
+ "concept_id": "CON-0166",
+ "title": "Krishna and Arjuna beneath the festival parasol tapestry",
+ "build_s": 3.2,
+ "coverage": {
+  "parasols": {
+   "frac": 0.7588,
+   "cx": 0.47,
+   "cy": 0.467,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.0,
+   "y1": 1.0
+  },
+  "ground": {
+   "frac": 0.21,
+   "cx": 0.601,
+   "cy": 0.588,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.0,
+   "y1": 1.0
+  },
+  "motes": {
+   "frac": 0.0022,
+   "cx": 0.558,
+   "cy": 0.433,
+   "x0": 0.06,
+   "x1": 0.997,
+   "y0": 0.028,
+   "y1": 0.994
+  },
+  "lamps": {
+   "frac": 0.0083,
+   "cx": 0.525,
+   "cy": 0.613,
+   "x0": 0.298,
+   "x1": 0.696,
+   "y0": 0.391,
+   "y1": 0.749
+  },
+  "pool": {
+   "frac": 0.0172,
+   "cx": 0.567,
+   "cy": 0.756,
+   "x0": 0.495,
+   "x1": 0.63,
+   "y0": 0.631,
+   "y1": 0.872
+  },
+  "figures": {
+   "frac": 0.0036,
+   "cx": 0.627,
+   "cy": 0.778,
+   "x0": 0.596,
+   "x1": 0.655,
+   "y0": 0.721,
+   "y1": 0.832
+  },
+  "krishna": {
+   "frac": 0.0
+  },
+  "arjuna": {
+   "frac": 0.0
+  },
+  "_camera": {
+   "lens": 32.0,
+   "z": 15.0,
+   "pitch": -36.9,
+   "dof": false
+  }
+ },
+ "check_s": 2.2,
+ "render_s": 4.3,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 35.1,
+  "colour": 60.3,
+  "light": 21.0,
+  "shape": 22.2,
+  "cell": [
+   2,
+   7
+  ],
+  "median_cell_score": 27.9,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0264_DgK9kvDSR04.jpg"
+ },
+ "old_vs_reel": {
+  "score": 42.2,
+  "colour": 40.8,
+  "light": 39.0,
+  "shape": 47.6,
+  "cell": [
+   0,
+   1
+  ],
+  "median_cell_score": 26.8,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0264_DgK9kvDSR04.jpg"
+ },
+ "vs_old_frame": {
+  "score": 21.3,
+  "colour": 42.2,
+  "light": 16.1,
+  "shape": 3.0,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/concept_frames/CON-0166.jpg"
+ },
+ "target_cell": [
+  1,
+  4
+ ],
+ "vs_target_cell": {
+  "score": 27.4,
+  "colour": 58.6,
+  "light": 19.8,
+  "shape": 0.0,
+  "cell": [
+   1,
+   4
+  ]
+ },
+ "checklist": [
+  {
+   "item": "Vast tapestry wall of painted paper parasols filling the frame",
+   "src": "description",
+   "auto": "pass",
+   "why": "parasols 0.759"
+  },
+  {
+   "item": "Two tiny figures in the lower-right foreground",
+   "src": "description",
+   "auto": "pass",
+   "why": "figures 0.004"
+  },
+  {
+   "item": "Warm golden lamp glow blooming through the parasols",
+   "src": "lighting",
+   "auto": "pass",
+   "why": "lamps 0.008"
+  },
+  {
+   "item": "Lamp-lit water with floating lotus lanterns",
+   "src": "style vfx",
+   "auto": "pass",
+   "why": "pool 0.017"
+  },
+  {
+   "item": "Drifting golden motes",
+   "src": "vfx",
+   "auto": "pass",
+   "why": "motes 0.002"
+  },
+  {
+   "item": "Static high-angle three-quarter look-down",
+   "src": "camera",
+   "auto": "pass",
+   "why": "camera pitch_max ok"
+  },
+  {
+   "item": "Jewel tapestry: indigo, violet, crimson, saffron, teal with warm cream-gold highlights",
+   "src": "palette",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "Soft textured 2D storybook painting with bokeh-like circular lanterns",
+   "src": "style",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 6,
+ "auto_total": 6,
+ "visual": ""
+}

@@ -1,0 +1,132 @@
+{
+ "concept_id": "REF-0415",
+ "title": "Rakshasa Brute Idle Lookdev with Spiked Gada",
+ "build_s": 0.2,
+ "coverage": {
+  "backdrop": {
+   "frac": 0.7957,
+   "cx": 0.5,
+   "cy": 0.499,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.0,
+   "y1": 1.0
+  },
+  "helmet": {
+   "frac": 0.0122,
+   "cx": 0.494,
+   "cy": 0.317,
+   "x0": 0.413,
+   "x1": 0.575,
+   "y0": 0.26,
+   "y1": 0.361
+  },
+  "brute": {
+   "frac": 0.1817,
+   "cx": 0.52,
+   "cy": 0.51,
+   "x0": 0.173,
+   "x1": 0.872,
+   "y0": 0.345,
+   "y1": 0.74
+  },
+  "mace": {
+   "frac": 0.0103,
+   "cx": 0.162,
+   "cy": 0.621,
+   "x0": 0.106,
+   "x1": 0.235,
+   "y0": 0.483,
+   "y1": 0.708
+  },
+  "_camera": {
+   "lens": 35.0,
+   "z": 2.2,
+   "pitch": -6.1,
+   "dof": false
+  }
+ },
+ "check_s": 0.1,
+ "render_s": 1.5,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 40.8,
+  "colour": 48.4,
+  "light": 53.7,
+  "shape": 16.8,
+  "cell": [
+   8,
+   8
+  ],
+  "median_cell_score": 34.3,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/TRIAGE_De96HTgtNCR_De96HTgtNCR.jpg"
+ },
+ "target_cell": [
+  6,
+  4
+ ],
+ "vs_target_cell": {
+  "score": 34.3,
+  "colour": 49.8,
+  "light": 42.5,
+  "shape": 6.8,
+  "cell": [
+   6,
+   4
+  ]
+ },
+ "checklist": [
+  {
+   "item": "Bulky brute with crimson belly and ivory-grey armour",
+   "src": "middle_beats / palette",
+   "auto": "pass",
+   "why": "brute 0.182"
+  },
+  {
+   "item": "Beaked helmet / visor",
+   "src": "start_beats",
+   "auto": "pass",
+   "why": "helmet 0.012"
+  },
+  {
+   "item": "Spiked mace in hand",
+   "src": "middle_beats",
+   "auto": "pass",
+   "why": "mace 0.010"
+  },
+  {
+   "item": "Grey studio floor plane and backdrop",
+   "src": "end_beats / palette",
+   "auto": "pass",
+   "why": "backdrop 0.796"
+  },
+  {
+   "item": "Front three-quarter full-character framing",
+   "src": "camera_angle",
+   "auto": "pass",
+   "why": "camera pitch_min ok; camera pitch_max ok"
+  },
+  {
+   "item": "Neutral studio light, studio grey + crimson + ivory, readable bulky silhouette",
+   "src": "lighting / palette",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 5,
+ "auto_total": 5,
+ "sanity": {
+  "ok": true,
+  "flags": [],
+  "lum_mean": 0.482,
+  "lum_std": 0.242,
+  "edges": 0.046,
+  "subject_cover": 0.204,
+  "tagged_cover": 1.0
+ },
+ "gate": "fail",
+ "visual": {
+  "5": "pending"
+ }
+}

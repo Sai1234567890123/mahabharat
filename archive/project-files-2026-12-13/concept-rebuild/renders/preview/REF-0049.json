@@ -1,0 +1,169 @@
+{
+ "concept_id": "REF-0049",
+ "title": "Lantern Path to the Moonlit Ashram Pavilion",
+ "build_s": 2.1,
+ "coverage": {
+  "forest": {
+   "frac": 0.1847,
+   "cx": 0.316,
+   "cy": 0.241,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.0,
+   "y1": 0.68
+  },
+  "pavilion": {
+   "frac": 0.0719,
+   "cx": 0.476,
+   "cy": 0.587,
+   "x0": 0.011,
+   "x1": 0.877,
+   "y0": 0.392,
+   "y1": 0.815
+  },
+  "moon": {
+   "frac": 0.0028,
+   "cx": 0.546,
+   "cy": 0.415,
+   "x0": 0.508,
+   "x1": 0.587,
+   "y0": 0.392,
+   "y1": 0.439
+  },
+  "lanterns": {
+   "frac": 0.0089,
+   "cx": 0.451,
+   "cy": 0.525,
+   "x0": 0.101,
+   "x1": 0.788,
+   "y0": 0.489,
+   "y1": 0.561
+  },
+  "banners": {
+   "frac": 0.0105,
+   "cx": 0.495,
+   "cy": 0.552,
+   "x0": 0.346,
+   "x1": 0.648,
+   "y0": 0.505,
+   "y1": 0.602
+  },
+  "ground": {
+   "frac": 0.3691,
+   "cx": 0.508,
+   "cy": 0.811,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.583,
+   "y1": 1.0
+  },
+  "krishna": {
+   "frac": 0.0042,
+   "cx": 0.501,
+   "cy": 0.648,
+   "x0": 0.464,
+   "x1": 0.536,
+   "y0": 0.599,
+   "y1": 0.696
+  },
+  "_camera": {
+   "lens": 28.0,
+   "z": 1.6,
+   "pitch": 5.6,
+   "dof": false
+  }
+ },
+ "check_s": 28.2,
+ "render_s": 27.8,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 54.0,
+  "colour": 47.3,
+  "light": 64.4,
+  "shape": 49.7,
+  "cell": [
+   6,
+   5
+  ],
+  "median_cell_score": 33.2,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0049_DgKz2knB1dk.jpg"
+ },
+ "target_cell": [
+  5,
+  2
+ ],
+ "vs_target_cell": {
+  "score": 44.1,
+  "colour": 54.5,
+  "light": 53.4,
+  "shape": 20.9,
+  "cell": [
+   5,
+   2
+  ]
+ },
+ "checklist": [
+  {
+   "item": "Modular wooden pavilion with ribbed dome",
+   "src": "start beats / blender_tasks",
+   "auto": "pass",
+   "why": "pavilion 0.072"
+  },
+  {
+   "item": "Warm hanging lanterns along the path",
+   "src": "middle beats / lighting",
+   "auto": "pass",
+   "why": "lanterns 0.009"
+  },
+  {
+   "item": "Navy crest banners hanging from the pavilion",
+   "src": "middle beats / blender_tasks",
+   "auto": "pass",
+   "why": "banners 0.011"
+  },
+  {
+   "item": "Kneeling robed figure on the lantern path",
+   "src": "middle beats (063)",
+   "auto": "pass",
+   "why": "krishna 0.004"
+  },
+  {
+   "item": "Misty moonlit forest framing",
+   "src": "atmosphere / end beats",
+   "auto": "pass",
+   "why": "forest 0.185"
+  },
+  {
+   "item": "Moon through the branches",
+   "src": "end beats / vfx",
+   "auto": "pass",
+   "why": "moon 0.003"
+  },
+  {
+   "item": "Eye-level pathway shot",
+   "src": "camera_angle",
+   "auto": "pass",
+   "why": "camera z_min ok; camera z_max ok"
+  },
+  {
+   "item": "Cool blue moonlight vs warm amber lanterns, night fog",
+   "src": "lighting / palette",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 7,
+ "auto_total": 7,
+ "sanity": {
+  "ok": true,
+  "flags": [],
+  "lum_mean": 0.142,
+  "lum_std": 0.157,
+  "edges": 0.106,
+  "subject_cover": 0.283,
+  "tagged_cover": 0.652
+ },
+ "gate": "fail",
+ "visual": {}
+}

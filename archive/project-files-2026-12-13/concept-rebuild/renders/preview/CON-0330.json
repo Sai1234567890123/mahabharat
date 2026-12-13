@@ -1,0 +1,169 @@
+{
+ "concept_id": "CON-0330",
+ "title": "Night astra clash: crimson vs emerald beams over a black battlefield",
+ "build_s": 0.8,
+ "coverage": {
+  "clash": {
+   "frac": 0.0593,
+   "cx": 0.502,
+   "cy": 0.5,
+   "x0": 0.16,
+   "x1": 0.859,
+   "y0": 0.028,
+   "y1": 0.799
+  },
+  "field": {
+   "frac": 0.3538,
+   "cx": 0.497,
+   "cy": 0.815,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.279,
+   "y1": 1.0
+  },
+  "arjuna": {
+   "frac": 0.0165,
+   "cx": 0.887,
+   "cy": 0.583,
+   "x0": 0.828,
+   "x1": 0.925,
+   "y0": 0.374,
+   "y1": 0.799
+  },
+  "karna": {
+   "frac": 0.0199,
+   "cx": 0.121,
+   "cy": 0.628,
+   "x0": 0.066,
+   "x1": 0.191,
+   "y0": 0.43,
+   "y1": 0.804
+  },
+  "beam_red": {
+   "frac": 0.024,
+   "cx": 0.33,
+   "cy": 0.511,
+   "x0": 0.194,
+   "x1": 0.464,
+   "y0": 0.469,
+   "y1": 0.553
+  },
+  "beam_green": {
+   "frac": 0.0237,
+   "cx": 0.671,
+   "cy": 0.511,
+   "x0": 0.536,
+   "x1": 0.806,
+   "y0": 0.469,
+   "y1": 0.553
+  },
+  "_camera": {
+   "lens": 30.0,
+   "z": 0.7,
+   "pitch": 6.1,
+   "dof": false
+  }
+ },
+ "check_s": 3.3,
+ "render_s": 3.3,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 48.1,
+  "colour": 27.6,
+  "light": 80.6,
+  "shape": 34.0,
+  "cell": [
+   8,
+   0
+  ],
+  "median_cell_score": 34.5,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0098_DgKKpJIycV2.jpg"
+ },
+ "old_vs_reel": {
+  "score": 43.4,
+  "colour": 22.6,
+  "light": 51.6,
+  "shape": 58.1,
+  "cell": [
+   7,
+   6
+  ],
+  "median_cell_score": 17.3,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0098_DgKKpJIycV2.jpg"
+ },
+ "vs_old_frame": {
+  "score": 26.8,
+  "colour": 24.8,
+  "light": 41.9,
+  "shape": 11.5,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/concept_frames/CON-0330.jpg"
+ },
+ "target_cell": [
+  5,
+  5
+ ],
+ "vs_target_cell": {
+  "score": 26.0,
+  "colour": 30.7,
+  "light": 21.7,
+  "shape": 25.5,
+  "cell": [
+   5,
+   5
+  ]
+ },
+ "checklist": [
+  {
+   "item": "Karna silhouette firing from frame left",
+   "src": "story",
+   "auto": "pass",
+   "why": "karna 0.020"
+  },
+  {
+   "item": "Arjuna silhouette firing from frame right",
+   "src": "story",
+   "auto": "pass",
+   "why": "arjuna 0.017"
+  },
+  {
+   "item": "Crimson energy beam",
+   "src": "vfx / palette",
+   "auto": "pass",
+   "why": "beam_red 0.024"
+  },
+  {
+   "item": "Emerald-green energy beam",
+   "src": "vfx / palette",
+   "auto": "pass",
+   "why": "beam_green 0.024"
+  },
+  {
+   "item": "Clash burst with radial shockwave and flying shards at centre",
+   "src": "vfx",
+   "auto": "pass",
+   "why": "clash 0.059"
+  },
+  {
+   "item": "Dark wet battlefield with wreck silhouettes",
+   "src": "assets / story",
+   "auto": "pass",
+   "why": "field 0.354"
+  },
+  {
+   "item": "Low symmetrical face-off angle",
+   "src": "camera",
+   "auto": "pass",
+   "why": "camera z_max ok; camera pitch_min ok"
+  },
+  {
+   "item": "Pitch-black night lit almost solely by neon emerald and crimson emissive light, sharp rim lights, heavy glare",
+   "src": "lighting / palette",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 7,
+ "auto_total": 7,
+ "visual": ""
+}

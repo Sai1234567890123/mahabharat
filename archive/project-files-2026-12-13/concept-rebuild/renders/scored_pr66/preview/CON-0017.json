@@ -1,0 +1,154 @@
+{
+ "concept_id": "CON-0017",
+ "title": "Shattered Sky Omen Before War",
+ "build_s": 0.6,
+ "coverage": {
+  "storm": {
+   "frac": 0.274,
+   "cx": 0.455,
+   "cy": 0.24,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.0,
+   "y1": 0.598
+  },
+  "ridges": {
+   "frac": 0.3511,
+   "cx": 0.485,
+   "cy": 0.802,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.492,
+   "y1": 1.0
+  },
+  "sentinel": {
+   "frac": 0.0028,
+   "cx": 0.348,
+   "cy": 0.625,
+   "x0": 0.332,
+   "x1": 0.37,
+   "y0": 0.503,
+   "y1": 0.682
+  },
+  "ground": {
+   "frac": 0.0163,
+   "cx": 0.706,
+   "cy": 0.986,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.939,
+   "y1": 1.0
+  },
+  "tear": {
+   "frac": 0.0876,
+   "cx": 0.487,
+   "cy": 0.343,
+   "x0": 0.05,
+   "x1": 0.947,
+   "y0": 0.218,
+   "y1": 0.441
+  },
+  "_camera": {
+   "lens": 24.0,
+   "z": 1.6,
+   "pitch": 18.9,
+   "dof": false
+  }
+ },
+ "check_s": 3.1,
+ "render_s": 3.5,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 40.4,
+  "colour": 44.6,
+  "light": 64.6,
+  "shape": 7.2,
+  "cell": [
+   6,
+   1
+  ],
+  "median_cell_score": 31.9,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0006_Dfw1Loez37-.jpg"
+ },
+ "old_vs_reel": {
+  "score": 36.4,
+  "colour": 36.9,
+  "light": 36.7,
+  "shape": 35.4,
+  "cell": [
+   0,
+   9
+  ],
+  "median_cell_score": 19.5,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0006_Dfw1Loez37-.jpg"
+ },
+ "vs_old_frame": {
+  "score": 10.4,
+  "colour": 19.2,
+  "light": 10.3,
+  "shape": 0.0,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/concept_frames/CON-0017.jpg"
+ },
+ "target_cell": null,
+ "checklist": [
+  {
+   "item": "Jagged dark sandstone ridges in foreground silhouette",
+   "src": "description / assets",
+   "auto": "pass",
+   "why": "ridges 0.351"
+  },
+  {
+   "item": "Storm clouds torn open across the sky",
+   "src": "description / assets",
+   "auto": "pass",
+   "why": "storm 0.274"
+  },
+  {
+   "item": "Crimson-violet horizon tear glowing through the storm",
+   "src": "description / lighting",
+   "auto": "pass",
+   "why": "tear 0.088"
+  },
+  {
+   "item": "Lone sentinel on the crest for scale",
+   "src": "animation",
+   "auto": "pass",
+   "why": "sentinel 0.003"
+  },
+  {
+   "item": "Low 24 mm wide establishing camera",
+   "src": "camera",
+   "auto": "pass",
+   "why": "camera lens_max ok; camera z_max ok"
+  },
+  {
+   "item": "Deep foreground silhouette vs glowing storm sky",
+   "src": "lighting",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "Ominous dark-mythic dread, clean polish",
+   "src": "vfx / story",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 5,
+ "auto_total": 5,
+ "sanity": {
+  "ok": true,
+  "flags": [],
+  "lum_mean": 0.13,
+  "lum_std": 0.241,
+  "edges": 0.059,
+  "subject_cover": 0.716,
+  "tagged_cover": 0.732
+ },
+ "gate": "pass",
+ "visual": {
+  "5": "pass: black jagged ridges hard against a glowing crimson/magenta sky with a white-hot violet tear; strong silhouette contrast",
+  "6": "partial: gate pass (preview 4); dread and colour read, but the storm clouds are still smooth lozenge blobs (displacement too weak to show) and the tear is two flat glowing strips; the lone sentinel is too small to see at preview size"
+ }
+}

@@ -1,0 +1,154 @@
+{
+ "concept_id": "CON-0081",
+ "title": "Low-Crouch Roar Over Downed Foe",
+ "build_s": 1.0,
+ "coverage": {
+  "city": {
+   "frac": 0.7343,
+   "cx": 0.458,
+   "cy": 0.386,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.0,
+   "y1": 0.899
+  },
+  "hero": {
+   "frac": 0.0805,
+   "cx": 0.745,
+   "cy": 0.628,
+   "x0": 0.536,
+   "x1": 0.922,
+   "y0": 0.313,
+   "y1": 0.911
+  },
+  "ground": {
+   "frac": 0.0902,
+   "cx": 0.481,
+   "cy": 0.891,
+   "x0": 0.0,
+   "x1": 1.0,
+   "y0": 0.704,
+   "y1": 1.0
+  },
+  "foe": {
+   "frac": 0.0797,
+   "cx": 0.598,
+   "cy": 0.892,
+   "x0": 0.279,
+   "x1": 1.0,
+   "y0": 0.737,
+   "y1": 1.0
+  },
+  "fx": {
+   "frac": 0.0152,
+   "cx": 0.849,
+   "cy": 0.966,
+   "x0": 0.345,
+   "x1": 1.0,
+   "y0": 0.905,
+   "y1": 1.0
+  },
+  "_camera": {
+   "lens": 35.0,
+   "z": 0.5,
+   "pitch": 9.1,
+   "dof": false
+  }
+ },
+ "check_s": 29.5,
+ "render_s": 34.5,
+ "samples": 8,
+ "scale": 50,
+ "vs_reel": {
+  "score": 51.8,
+  "colour": 57.8,
+  "light": 37.4,
+  "shape": 61.7,
+  "cell": [
+   0,
+   0
+  ],
+  "median_cell_score": 34.3,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0027_DdEcUI3Spl7.jpg"
+ },
+ "old_vs_reel": {
+  "score": 47.2,
+  "colour": 33.6,
+  "light": 56.5,
+  "shape": 52.3,
+  "cell": [
+   7,
+   6
+  ],
+  "median_cell_score": 30.3,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/contact_sheets/REF-0027_DdEcUI3Spl7.jpg"
+ },
+ "vs_old_frame": {
+  "score": 31.0,
+  "colour": 25.7,
+  "light": 16.4,
+  "shape": 54.4,
+  "ref": "/mnt/user-data/uploads/concept-rebuild-originals/concept_frames/CON-0081.jpg"
+ },
+ "target_cell": [
+  4,
+  0
+ ],
+ "vs_target_cell": {
+  "score": 25.3,
+  "colour": 44.7,
+  "light": 1.9,
+  "shape": 30.0,
+  "cell": [
+   4,
+   0
+  ]
+ },
+ "checklist": [
+  {
+   "item": "Heavy victorious hero crouched, placed right of frame",
+   "src": "description",
+   "auto": "pass",
+   "why": "hero 0.081"
+  },
+  {
+   "item": "Defeated foe sprawled along foreground left",
+   "src": "description",
+   "auto": "fail",
+   "why": "foe 0.080; foe not left (cx 0.598, cy 0.892)"
+  },
+  {
+   "item": "Low 35 mm wide asymmetric diagonal camera",
+   "src": "camera",
+   "auto": "pass",
+   "why": "camera lens_max ok; camera lens_min ok; camera z_max ok"
+  },
+  {
+   "item": "Greyblock battle-space backdrop",
+   "src": "style atmosphere",
+   "auto": "pass",
+   "why": "city 0.734"
+  },
+  {
+   "item": "Strong silhouette pose contrast (dark hero vs pale backdrop)",
+   "src": "lighting",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "Asymmetric dominance diagonal from foe (low left) to hero (high right)",
+   "src": "description / camera",
+   "auto": "visual",
+   "why": ""
+  },
+  {
+   "item": "Neutral greys, glossy obsidian hero, crimson mouth / white FX accents",
+   "src": "palette",
+   "auto": "visual",
+   "why": ""
+  }
+ ],
+ "auto_pass": 3,
+ "auto_total": 4,
+ "visual": ""
+}

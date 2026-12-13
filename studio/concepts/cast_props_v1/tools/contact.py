@@ -95,7 +95,7 @@ def cast_page(args):
                        S.ACCENT if n else S.INK_SOFT, "middle"))
     out.append("</svg>")
     path = OUT / f"cast_contact_{idx:02d}.jpg"
-    return S.rasterise("".join(out), wpx, hpx, path, quality=84, max_kb=1600)
+    return S.rasterise("".join(out), wpx, hpx, path, quality=84, max_kb=1600, light=0.5)
 
 
 def props_page(args):
@@ -114,7 +114,7 @@ def props_page(args):
         out.append(S.prop_thumb(ps, x0 + 5, y0 + 5, PROP_CELL - 10, PROP_CELL - 10, f"{uid}_{i}", size=15))
     out.append("</svg>")
     path = OUT / f"props_contact_{idx:02d}.jpg"
-    return S.rasterise("".join(out), wpx, hpx, path, quality=84, max_kb=1600)
+    return S.rasterise("".join(out), wpx, hpx, path, quality=84, max_kb=1600, light=0.5)
 
 
 def heroes_lineup():
@@ -150,7 +150,7 @@ def heroes_lineup():
         out.append(S.T(cx, ground + 36, S.fit_line(sp.get("name", ""), step - 12, 22, "serif", True), 22, "serif", True, S.INK, "middle"))
         out.append(S.T(cx, ground + 62, f"{h:g} cm" + (f" ({S.ratio_label(n)})" if n else ""), 16, "sans", False, S.INK_SOFT, "middle"))
     out.append("</svg>")
-    return S.rasterise("".join(out), wpx, hpx, OUT / "heroes_lineup.jpg", quality=86, max_kb=1600)
+    return S.rasterise("".join(out), wpx, hpx, OUT / "heroes_lineup.jpg", quality=86, max_kb=1600, light=0.6)
 
 
 def make_thumb(args):

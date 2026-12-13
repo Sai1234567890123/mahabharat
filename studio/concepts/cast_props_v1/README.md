@@ -32,7 +32,7 @@ and the Ganguli text lines the passports cite, plus the research notes in `resea
 ## Rebuild
 
 ```
-pip install cairosvg pillow
+pip install cairosvg pillow numpy
 cd studio/concepts/cast_props_v1
 python3 tools/validate_specs.py          # 0 errors expected
 python3 tools/build_all.py               # all sheets + contact sheets (about 90 s on 4 cores)

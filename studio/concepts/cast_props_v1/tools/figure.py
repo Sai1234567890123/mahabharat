@@ -535,6 +535,10 @@ def _legs(c):
             knee = (dx + 0.07, c.yknee)
             ank = (dx - 0.01, c.yank)
             out.append(_skin_limb(c, hip, knee, rt, rk, 0.02, 0.35, dark=not near))
+            ln = c.yank - c.yknee
+            ccol = shade_of(c.skin, 0.18) if not near else c.skin
+            out.append(c.ellipse(dx + 0.07 - rk * 0.45, c.yknee + ln * 0.3, rk * 0.6, ln * 0.2, c.fill_for(ccol, 'skin'),
+                                 outline_of(ccol, c.line_k), None, rot=8))
             out.append(_skin_limb(c, knee, ank, rk, ra, 0.035, 0.3, dark=not near))
             out.append(_foot(c, ank, near=near, dark=not near))
         return ''.join(out)
@@ -544,6 +548,9 @@ def _legs(c):
         knee = (s * (fx + 0.03), c.yknee)
         ank = (s * fx, c.yank)
         out.append(_skin_limb(c, hip, knee, rt, rk, 0.0, 0.3))
+        ln = c.yank - c.yknee
+        out.append(c.ellipse(s * (fx + 0.03 + rk * 0.42), c.yknee + ln * 0.3, rk * 0.62, ln * 0.2, c.fill_for(c.skin, 'skin'),
+                             outline_of(c.skin, c.line_k), None, rot=-s * 6))
         out.append(_skin_limb(c, knee, ank, rk, ra, 0.04, 0.28))
         if v == 'front':
             out.append(c.line(c.smooth([(s * (fx + 0.02), c.yknee - 0.05), (s * (fx + 0.05), c.yknee + 0.02), (s * (fx + 0.02), c.yknee + 0.08)], closed=False), outline_of(c.skin), 0.01, 0.45))
@@ -1469,7 +1476,13 @@ def _hand(c, g, dark=False):
            (W[0] + ux * L * 0.8 - nx * w * 0.75, W[1] + uy * L * 0.8 - ny * w * 0.75), (W[0] + ux * L * 0.35 - nx * w * 1.2, W[1] + uy * L * 0.35 - ny * w * 1.2),
            (W[0] - nx * w * 0.95, W[1] - ny * w * 0.95)]
     out.append(c.shape(c.smooth(pts), col, 'skin'))
-    out.append(c.line(c.poly([(W[0] + ux * L * 0.5, W[1] + uy * L * 0.5), (W[0] + ux * L * 0.88, W[1] + uy * L * 0.88)], closed=False), ol, 0.007, 0.45))
+    for f in (-0.45, 0.0, 0.45):   # three finger separations near the tip
+        o = f * w * 0.75
+        out.append(c.line(c.poly([(W[0] + ux * L * 0.55 + nx * o, W[1] + uy * L * 0.55 + ny * o),
+                                  (W[0] + ux * L * 0.86 + nx * o * 0.7, W[1] + uy * L * 0.86 + ny * o * 0.7)], closed=False), ol, 0.006, 0.45))
+    out.append(c.line(c.smooth([(W[0] + ux * L * 0.3 + nx * w * 0.6, W[1] + uy * L * 0.3 + ny * w * 0.6),
+                                (W[0] + ux * L * 0.36, W[1] + uy * L * 0.36),
+                                (W[0] + ux * L * 0.3 - nx * w * 0.6, W[1] + uy * L * 0.3 - ny * w * 0.6)], closed=False), ol, 0.005, 0.3))
     # thumb on the inner (front) side
     inx = 1.0 if c.view == 'side' else -g.get('sgn', 1)
     sgn_n = 1 if nx * inx > 0 else -1

@@ -235,9 +235,77 @@ def section_title(x, y, s, w):
             f'<line x1="{x}" y1="{y+7}" x2="{x+w}" y2="{y+7}" stroke="{RULE}" stroke-width="1"/>')
 
 
-def rasterise(svg, wpx, hpx, path, quality=86, max_kb=400):
+# ---------------------------------------------------------------------------------------------------------------
+# Painted lighting pass. Every figure (with its held props) is wrapped in <!--FIG--> markers by figure_group. The
+# sheet is rendered twice, with and without figures; the difference is the figures' silhouette mask. From that mask
+# we paint a warm gold rim light on the key side (left and top edges), a cool blue shadow on the far side, soft
+# form shading toward every silhouette edge (reads as roundness) and a faint brush grain, matching the passports'
+# "warm gold key light and cool blue shadow, soft brush texture". Set CASTPROPS_LIGHTING=0 to switch it off.
+LIGHTING = os.environ.get("CASTPROPS_LIGHTING", "1") != "0"
+KEY_WARM = (255, 224, 150)
+SHADOW_COOL = (62, 84, 150)
+
+
+def _blur(a, r):
+    from PIL import ImageFilter
+    import numpy as np
+    im = Image.fromarray(np.clip(a * 255, 0, 255).astype("uint8"), "L").filter(ImageFilter.GaussianBlur(max(0.5, r)))
+    return np.asarray(im, dtype="float32") / 255.0
+
+
+def _shift(a, dx, dy):
+    import numpy as np
+    out = np.zeros_like(a)
+    h, w = a.shape
+    xs0, xs1 = max(0, -dx), min(w, w - dx)
+    ys0, ys1 = max(0, -dy), min(h, h - dy)
+    out[ys0 + dy:ys1 + dy, xs0 + dx:xs1 + dx] = a[ys0:ys1, xs0:xs1]
+    return out
+
+
+def paint_light(im, im_bg, k=1.0):
+    """im: sheet with figures, im_bg: same sheet without figures (both RGB, same size). k scales kernel sizes."""
+    import numpy as np
+    a = np.asarray(im, dtype="float32")
+    b = np.asarray(im_bg, dtype="float32")
+    A = (np.abs(a - b).max(axis=2) > 5).astype("float32")
+    if A.sum() < 50:
+        return im
+    A = _blur(A, .6 * k)
+    px = lambda v: max(1, int(round(v * k)))
+    # warm rim: pixels whose left / upper neighbour is empty
+    rim = np.clip(A - _shift(A, px(5), 0), 0, 1) + .55 * np.clip(A - _shift(A, 0, px(5)), 0, 1)
+    rim = np.clip(_blur(rim, 1.8 * k) * 1.5, 0, 1) * A
+    # cool shadow: a band along the right edge (light comes from the left)
+    sh = np.clip(A - _shift(A, -px(24), 0), 0, 1)
+    sh = _blur(sh, 9 * k) * A
+    # form shading: darker toward any silhouette edge, so limbs and cloth read round
+    occ = np.clip((1 - _blur(A, 11 * k)) * 1.7, 0, 1) * A
+    shade = np.clip(np.maximum(sh * .85, occ * .45), 0, 1)[..., None]
+    cool = np.array(SHADOW_COOL, dtype="float32") / 255.0
+    a = a * (1 - shade * .42) + a * cool * (shade * .42)
+    warm = np.array(KEY_WARM, dtype="float32")
+    r = (rim * .5)[..., None]
+    a = 255 - (255 - a) * (1 - r * warm / 255.0)
+    # brush grain: soft, low-amplitude noise inside the figures only
+    rng = np.random.default_rng(7)
+    n = rng.normal(0, 1, A.shape).astype("float32")
+    n = (_blur((n * .12 + .5), 1.1 * k) - .5) * 26
+    a = a + (n * A)[..., None]
+    return Image.fromarray(np.clip(a, 0, 255).astype("uint8"), "RGB")
+
+
+def rasterise(svg, wpx, hpx, path, quality=86, max_kb=400, light=1.0):
     png = cairosvg.svg2png(bytestring=svg.encode("utf-8"), output_width=wpx, output_height=hpx)
     im = Image.open(io.BytesIO(png)).convert("RGB")
+    if LIGHTING and light and "<!--FIG-->" in svg:
+        import re as _re
+        try:
+            bg = _re.sub(r"<!--FIG-->.*?<!--/FIG-->", "", svg, flags=_re.S)
+            png_bg = cairosvg.svg2png(bytestring=bg.encode("utf-8"), output_width=wpx, output_height=hpx)
+            im = paint_light(im, Image.open(io.BytesIO(png_bg)).convert("RGB"), light)
+        except Exception as e:
+            print(f"[sheet] lighting pass skipped: {e!r}", file=sys.stderr)
     path = pathlib.Path(path)
     path.parent.mkdir(parents=True, exist_ok=True)
     q = quality
@@ -368,8 +436,8 @@ def figure_group(spec, view, uid, x, ground_y, ppc, with_held=True):
     behind = front = ""
     if with_held and view in ("front", "side", "back"):
         behind, front = held_layer(spec, view, uid, which=("right", "left") if view != "back" else ())
-    return (f'<g transform="translate({x:.1f},{ground_y:.1f}) scale({ppc:.4f})">'
-            f'{behind}{body}{front}</g>')
+    return (f'<!--FIG--><g transform="translate({x:.1f},{ground_y:.1f}) scale({ppc:.4f})">'
+            f'{behind}{body}{front}</g><!--/FIG-->')
 
 
 def swatches(x, y, w, palette, sw_h=56, size=15, max_n=6):

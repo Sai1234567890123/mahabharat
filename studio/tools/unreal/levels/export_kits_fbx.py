@@ -172,9 +172,25 @@ def convert_glbs(world, items, kit_dir):
 
 
 def export_hastinapur():
+    """Rebuilds the kit with build_hastinapur.py --export-kit (the committed kit/ lacks fg_pier); falls back to it."""
     src = os.path.join(REPO, "world", "unbuilt_worlds", "hastinapur")
-    man = json.load(open(os.path.join(src, "kit", "kit_manifest.json"), encoding="utf8"))
-    items = [(os.path.join(src, "kit", r["glb"]), f"SM_HST_{r['piece']}", r["piece"], r.get("group", "city"))
+    kit_src = os.path.join(src, "kit")
+    scratch = tempfile.mkdtemp(prefix="lvl_hastinapur_")
+    old_argv, old_path = sys.argv, list(sys.path)
+    sys.argv = [os.path.join(src, "build_hastinapur.py"), scratch, "--no-render", "--export-kit",
+                os.path.join(scratch, "kit"), "--blend", os.path.join(scratch, "hastinapur.blend")]
+    sys.path.insert(0, src)
+    sys.path.insert(0, os.path.join(REPO, "world", "cities"))
+    try:
+        runpy.run_path(sys.argv[0], run_name="__main__")
+        if os.path.exists(os.path.join(scratch, "kit", "kit_manifest.json")):
+            kit_src = os.path.join(scratch, "kit")
+    except Exception as exc:  # fall back to the committed GLBs
+        print("hastinapur rebuild failed, using committed kit:", exc, flush=True)
+    finally:
+        sys.argv, sys.path = old_argv, old_path
+    man = json.load(open(os.path.join(kit_src, "kit_manifest.json"), encoding="utf8"))
+    items = [(os.path.join(kit_src, r["glb"]), f"SM_HST_{r['piece']}", r["piece"], r.get("group", "city"))
              for r in man]
     convert_glbs("hastinapur", items, os.path.join(OUT, "hastinapur", "kit"))
     shutil.copy(os.path.join(src, "layout.json"), os.path.join(OUT, "hastinapur", "layout.json"))

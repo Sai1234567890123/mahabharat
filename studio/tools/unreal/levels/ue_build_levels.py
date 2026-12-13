@@ -306,6 +306,11 @@ def environment(title, idx):
     cams = idx.get("cameras") or {}
     if isinstance(cams, list):
         cams = {c.get("name", f"cam{i}"): c for i, c in enumerate(cams)}
+    if not cams and idx.get("_extent"):
+        # no saved cameras: one overview camera from the south, looking at the middle of the layout
+        (x0, y0, x1, y1, zt) = idx["_extent"]
+        cx, cy, span = (x0 + x1) / 2, (y0 + y1) / 2, max(x1 - x0, y1 - y0, 50.0)
+        cams = {"overview": {"loc": [cx, cy - 0.9 * span, zt + 0.35 * span], "target": [cx, cy, zt], "lens": 24}}
     for name, c in cams.items():
         loc, tgt = c.get("loc"), c.get("target")
         if not (isinstance(loc, list) and isinstance(tgt, list) and len(loc) == 3 and len(tgt) == 3):
@@ -361,6 +366,10 @@ def build_world(world, dressing, extra_kits):
             grp = items[0].get("group", "world")
             spawn_instanced(f"{PREFIX}{title}_{piece}", f"{title}/{grp}", mesh, [ue_transform(p) for p in items])
             placed += len(items)
+    pts = [p for p in (lay.get("placements") or lay.get("instances") or []) if abs(p["x"]) < 5000 and abs(p["y"]) < 5000]
+    if pts:
+        idx["_extent"] = (min(p["x"] for p in pts), min(p["y"] for p in pts), max(p["x"] for p in pts),
+                          max(p["y"] for p in pts), sorted(p["z"] for p in pts)[len(pts) // 2])
     environment(title, idx)
     dressed = dress(world, title, dressing, extra_kits)
     level_sub.save_current_level()

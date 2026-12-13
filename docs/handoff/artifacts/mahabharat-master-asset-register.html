@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mahabharat master asset register</title>
+<meta name="claude:search" content="A searchable register of every 3D model, scan, material, plant, sky, sound, animation clip, VFX pack, character and planned asset for an animated Mahabharata series. Filter by kind, world, episode, source or status and read where each asset is used and stored. Looks like a museum catalogue ledger in marble white, gold and deep red.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: calm production ledger, exact and complete
+   IDEA: a palace treasury inventory: every object counted, shelved by world
+   PICTURE: one large stacked bar per world, coloured by kind, clickable as a filter
+   COLOUR and TYPE: marble white, ink, gold #B8841C dominant accent, Kaurava red for planned; Marcellus + Inter
+   LAYOUT: title + key totals, world chart full width, filter bar, paged table */
+:root{color-scheme:light dark;--bg:light-dark(#F8F5EE,#15130F);--card:light-dark(#FFFFFF,#1E1B16);--ink:light-dark(#1D1A16,#EEE8DC);--mute:light-dark(#6B6356,#A79F90);--line:light-dark(#E4DCCB,#3A342A);--gold:#B8841C;--red:light-dark(#7A1A12,#E0705F)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(24px,4vw,56px) max(5vw,16px);max-width:1340px;margin:auto}
+h1,h2{font-family:Marcellus,Georgia,serif;font-weight:400;line-height:1.05;text-wrap:balance;margin:0 0 12px}
+h1{font-size:clamp(32px,5vw,50px)}h2{font-size:26px;margin-top:8px}
+.lede{color:var(--mute);max-width:70ch;margin:0}
+.tot{display:flex;flex-wrap:wrap;gap:12px 36px;margin:22px 0 0}
+.tot div b{display:block;font:400 clamp(26px,4vw,38px)/1 Marcellus,serif;color:var(--gold)}
+.tot div span{font-size:13px;color:var(--mute)}
+.wl{display:grid;gap:7px;margin-top:18px}
+.wr{display:grid;grid-template-columns:minmax(0,170px) minmax(0,1fr) 70px;gap:10px;align-items:center;cursor:pointer;background:none;border:0;color:inherit;font:inherit;text-align:left;padding:3px 4px;border-radius:6px;min-height:34px}
+.wr:hover,.wr:focus-visible{background:var(--card);outline:2px solid var(--gold)}
+.wr.on{background:var(--card);box-shadow:inset 3px 0 0 var(--gold)}
+.wr .bar{display:flex;height:20px;border-radius:3px;overflow:hidden;background:var(--line)}
+.wr .bar i{display:block;height:100%}
+.wr .n{text-align:right;font-variant-numeric:tabular-nums;font-size:14px}
+.leg{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:13px;color:var(--mute);margin-top:14px}
+.leg i{display:inline-block;width:11px;height:11px;border-radius:2px;margin-right:5px;vertical-align:-1px}
+.flt{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px;margin:14px 0}
+.flt input,.flt select{width:100%;font:16px Inter,sans-serif;padding:10px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink);min-height:44px}
+.flt input:focus,.flt select:focus{outline:2px solid var(--gold)}
+.meta{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;align-items:center;font-size:14px;color:var(--mute)}
+.pg button{font:14px Inter;min-height:40px;min-width:44px;padding:0 12px;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:8px;cursor:pointer}
+.pg button:disabled{opacity:.4;cursor:default}
+table{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden;margin-top:10px;font-size:14px}
+th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-weight:600;font-size:13px;color:var(--mute);background:light-dark(#F1EBDD,#24201A)}
+td.q{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+td small{display:block;color:var(--mute);font-size:12px;overflow-wrap:anywhere}
+.k{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:6px;vertical-align:0}
+.st{white-space:nowrap}.st.plan{color:var(--red);font-weight:600}
+a{color:var(--gold)}
+.note{font-size:13px;color:var(--mute);margin-top:18px;max-width:80ch}
+.load{color:var(--mute);font-size:14px}
+pre,.scroll{overflow-x:auto}code{overflow-wrap:anywhere}
+@media(max-width:600px){.wr{grid-template-columns:minmax(0,110px) minmax(0,1fr) 54px}table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mute)}.stack td:empty{display:none}}
+</style><script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script></head><body>
+<div class="band">
+<h1>Every asset for the Mahabharat, in one register</h1>
+<p class="lede">All 3D models, scans, materials, plants, skies, sounds, animation clips, VFX packs, characters, our 2D FX and the assets still to build, with the world and episodes each one serves and where it is stored. Built from the repo's pick lists by <code>tools/asset_register/build_register.py</code> on 10 Dec 2026.</p>
+<div class="tot" id="tot"><span class="load" id="prog">Loading the register…</span></div>
+</div>
+<div class="band" style="padding-top:0">
+<h2>By world</h2>
+<p class="lede">Each bar is one world, coloured by kind of asset. Click a world to filter the table. "Shared" holds assets that fit every world (sounds, generic ground, animation).</p>
+<div class="wl" id="wl"></div><div class="leg" id="leg"></div>
+</div>
+<div class="band" style="padding-top:0">
+<h2>The register</h2>
+<div class="flt">
+<input id="q" type="search" placeholder="Search name, id, search term" aria-label="Search">
+<select id="fk" aria-label="Kind"></select><select id="fw" aria-label="World"></select>
+<select id="fe" aria-label="Episode"></select><select id="fs" aria-label="Status"></select><select id="fo" aria-label="Source"></select>
+</div>
+<div class="meta"><span id="cnt"></span><span class="pg"><button id="prev">Previous</button> <span id="pno"></span> <button id="next">Next</button></span></div>
+<div class="scroll"><table class="stack"><thead><tr><th>Asset</th><th>Kind</th><th>Worlds</th><th>Episodes</th><th>Status</th><th>Qty</th><th>Source and licence</th></tr></thead><tbody id="tb"></tbody></table></div>
+<p class="note">Pictures: library assets link to their source page; real thumbnails will be rendered from the bucket and planned assets get Nano Banana 3 asset sheets (see <code>world/concepts_nb3/NB3_WORLD_CONCEPT_PROMPTS.md</code>, part 5). Unreal pack rows count .uasset files (meshes, textures and materials together), so they read higher than the number of distinct objects. Episodes follow the 24-episode series plan; "later" means parvas 12 to 18.</p>
+</div>
+<script>
+{
+const W={VYC:"Vyasa's hermitage",KNV:"Kanva's hermitage",HST:"Hastinapur",GNG:"Ganga bank",KSH:"Kashi",ARN:"Arena",VNV:"Varanavata",PNC:"Kampilya",KHD:"Khandava",IND:"Indraprastha",MYS:"Maya Sabha",DWK:"Dwaraka",KMY:"Forests of exile",HIM:"Himalaya",NSD:"Nishadha",SAV:"Savitri's forest",MTS:"Matsya",KRK:"Kurukshetra",CMP:"War camps",DVL:"Dvaipayana lake",CSM:"Cosmic",VRN:"Vrindavan",ALL:"Shared"};
+const GROUP=k=>/SFX/.test(k)?"Sound":/animation/i.test(k)?"Animation":/VFX|FX/.test(k)?"FX and VFX":/material|decal|HDRI/.test(k)?"Material, decal, sky":/plant/.test(k)?"Plant":/planned/.test(k)?"Planned (we build)":/character/.test(k)?"Character":/built|world set/.test(k)?"Our built 3D":"3D scan or pack";
+const COL={"3D scan or pack":"#B8841C","Our built 3D":"#2E6B3F","Character":"#8C96C8","Material, decal, sky":"#C9B89A","Plant":"#7FA35A","Sound":"#3E5A86","Animation":"#5FA8A0","FX and VFX":"#E8871E","Planned (we build)":"#7A1A12"};
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+let R=[],F=[],page=0;const PER=100;
+const fmt=n=>n.toLocaleString("en-IN");
+function opts(sel,label,vals){sel.innerHTML=`<option value="">${label}: all</option>`+vals.map(([v,t])=>`<option value="${esc(v)}">${esc(t)}</option>`).join("")}
+function apply(){
+ const q=$("q").value.trim().toLowerCase(),k=$("fk").value,w=$("fw").value,e=$("fe").value,s=$("fs").value,o=$("fo").value;
+ F=R.filter(r=>(!q||(r[0]+" "+r[1]+" "+r[3]+" "+r[11]).toLowerCase().includes(q))&&(!k||GROUP(r[2])===k)&&(!w||r[9].split(";").includes(w))&&(!e||r[8].split(";").includes(e))&&(!s||r[10]===s)&&(!o||r[4]===o));
+ page=0;draw();
+ for(const b of document.querySelectorAll(".wr"))b.classList.toggle("on",b.dataset.w===w);
+}
+function draw(){
+ const n=F.length,pages=Math.max(1,Math.ceil(n/PER));page=Math.min(page,pages-1);
+ const q=F.reduce((a,r)=>a+r[6],0);
+ $("cnt").textContent=`${fmt(n)} rows, ${fmt(q)} assets`;$("pno").textContent=`${page+1} of ${pages}`;
+ $("prev").disabled=page===0;$("next").disabled=page>=pages-1;
+ $("tb").innerHTML=F.slice(page*PER,page*PER+PER).map(r=>{const g=GROUP(r[2]);const link=r[12]?` <a href="${esc(r[12])}" target="_blank" rel="noopener">page</a>`:"";
+ return `<tr><td>${esc(r[1])}<small>${esc(r[0])}${r[3]?" · "+esc(r[3]):""}${r[13]?" · sheet: "+esc(r[13]):""}</small><small>${esc(r[11])}</small></td><td><i class="k" style="background:${COL[g]}"></i>${esc(r[2].replace(/ \[.*\]/,""))}</td><td>${r[9].split(";").map(x=>esc(W[x]||x)).join(", ")}</td><td>${esc(r[8].replace(/;/g,", "))}</td><td class="st${r[10]==="planned"?" plan":""}">${esc(r[10])}</td><td class="q">${fmt(r[6])}</td><td>${esc(r[4])}<small>${esc(r[5])}${link}</small></td></tr>`}).join("")||`<tr><td colspan="7">No assets match these filters.</td></tr>`;
+}
+function build(){
+ const tq=R.reduce((a,r)=>a+r[6],0),built=R.filter(r=>/built|rigged|design/.test(r[10])).length,plan=R.filter(r=>r[10]==="planned").reduce((a,r)=>a+r[6],0),snd=R.filter(r=>/SFX/.test(r[2])).length;
+ $("tot").innerHTML=[[fmt(tq),"assets counted (packs by file)"],[fmt(R.length),"register rows"],[fmt(built),"built by us (models, sets, cast, FX)"],[fmt(plan),"still to build"],[fmt(snd),"sound effects"]].map(([a,b])=>`<div><b>${a}</b><span>${b}</span></div>`).join("");
+ const per={};for(const r of R)for(const w of r[9].split(";")){(per[w]??={t:0,g:{}});per[w].t+=r[6];const g=GROUP(r[2]);per[w].g[g]=(per[w].g[g]||0)+r[6]}
+ const ws=Object.entries(per).sort((a,b)=>b[1].t-a[1].t),mx=Math.max(...ws.filter(([w])=>w!=="ALL").map(([,v])=>v.t));
+ $("wl").innerHTML=ws.map(([w,v])=>{const scale=w==="ALL"?100:v.t/mx*100;return `<button class="wr" data-w="${esc(w)}"><span>${esc(W[w]||w)}</span><span class="bar" style="width:${Math.max(scale,2)}%">${Object.keys(COL).filter(g=>v.g[g]).map(g=>`<i title="${esc(g)}: ${fmt(v.g[g])}" style="width:${v.g[g]/v.t*100}%;background:${COL[g]}"></i>`).join("")}</span><span class="n">${fmt(v.t)}</span></button>`}).join("");
+ $("leg").innerHTML=Object.entries(COL).map(([g,c])=>`<span><i style="background:${c}"></i>${g}</span>`).join("")+"<span>Shared bar is not to scale with the others.</span>";
+ for(const b of document.querySelectorAll(".wr"))b.addEventListener("click",()=>{$("fw").value=$("fw").value===b.dataset.w?"":b.dataset.w;apply()});
+ const uniq=i=>[...new Set(R.flatMap(r=>String(r[i]).split(";")))].filter(Boolean).sort();
+ opts($("fk"),"Kind",Object.keys(COL).map(g=>[g,g]));
+ opts($("fw"),"World",uniq(9).map(w=>[w,W[w]||w]));
+ opts($("fe"),"Episode",uniq(8).sort((a,b)=>parseInt(a)-parseInt(b)||a.localeCompare(b)).map(e=>[e,e==="later"?"later (parvas 12-18)":"Ep "+e]));
+ opts($("fs"),"Status",uniq(10).map(s=>[s,s]));opts($("fo"),"Source",uniq(4).map(s=>[s,s]));
+ for(const id of ["fk","fw","fe","fs","fo"])$(id).addEventListener("change",apply);
+ let t;$("q").addEventListener("input",()=>{clearTimeout(t);t=setTimeout(apply,180)});
+ $("prev").addEventListener("click",()=>{page--;draw()});$("next").addEventListener("click",()=>{page++;draw()});
+ apply();
+}
+(async()=>{try{const res=await fetch("register.json");const rd=res.body.getReader();let got=0,chunks=[];for(;;){const {done,value}=await rd.read();if(done)break;chunks.push(value);got+=value.length;$("prog").textContent=`Loading the register… ${(got/1e6).toFixed(1)} MB`}
+ const txt=new TextDecoder().decode(await new Blob(chunks).arrayBuffer());R=JSON.parse(txt);build()}catch(e){$("prog").textContent="The register could not load. Open master_register.csv in the repo instead."}})();
+}
+</script>
+</body></html>

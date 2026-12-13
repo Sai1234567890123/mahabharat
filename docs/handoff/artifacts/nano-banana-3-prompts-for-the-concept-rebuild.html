@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Nano Banana 3 prompts for the concept rebuild</title>
+<meta name="claude:search" content="A prompt list with copy buttons for making images in the Gemini app: 76 single-object asset prompts for image-to-3D and 722 keyframe prompts, one per concept or reel. Each card has a Copy button and a done tick saved in the browser. Gold and night-blue design.">
+<link href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fbf7ec,#0e2347);--ink:light-dark(#1b1a17,#f3ebc7);--card:light-dark(#fff,#16305c);--line:light-dark(#e4dac0,#2b4778);--gold:#d9a532;--acc:#e8871e}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Overpass,system-ui,sans-serif;overflow-x:clip}
+header{background:#0e2347;color:#f3ebc7;padding:28px 16px}
+header div,main{max-width:1240px;margin:0 auto}
+h1{font-weight:800;font-size:clamp(30px,5vw,48px);line-height:1.05;margin:0 0 10px;color:#d9a532}
+header p{margin:6px 0;max-width:70ch}
+ol{margin:8px 0;padding-left:20px;max-width:80ch}
+main{padding:16px}
+.bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:12px 0;position:sticky;top:0;background:var(--bg);padding:8px 0;z-index:2}
+button,select,input{font:inherit;font-size:16px;min-height:44px;border-radius:8px;border:1px solid var(--line);background:var(--card);color:var(--ink);padding:0 14px}
+button.on{background:var(--gold);color:#1b1a17;border-color:var(--gold)}
+input[type=search]{flex:1 1 220px}
+.count{font-weight:800}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,360px),1fr));gap:12px}
+.c{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px;display:flex;flex-direction:column;gap:8px}
+.c.done{opacity:.55}
+.c h3{margin:0;font-size:17px}.c h3 span{color:var(--acc);margin-right:6px}
+.c p{margin:0;font-size:14px;max-height:9.5em;overflow:auto;white-space:pre-wrap}
+.row{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+label{display:flex;gap:6px;align-items:center;min-height:44px}
+.style{background:var(--card);border-left:4px solid var(--gold);padding:12px;border-radius:6px;font-size:14px}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+</style></head><body>
+<header><div>
+<h1>Nano Banana 3 prompts: concept rebuild</h1>
+<p>Make the images in the Gemini app, then save them on your PC so the cloud builds and TRELLIS.2 can use them.</p>
+<ol>
+<li>Create a Gem called <b>Mahabharat Concept Rebuild</b> and paste the style lock (Copy below) into its instructions.</li>
+<li><b>Assets first</b> (for TRELLIS.2): transparent background, 1:1, 2K. Save as <code>claude projects\concept-rebuild-nb3\assets\A001.png</code>. Batch 1 is A001-A086 (76, done); batch 2 is A101-A200 (100 new).</li>
+<li><b>Keyframes</b>: concepts at 16:9, reels at 9:16. Save as <code>claude projects\concept-rebuild-nb3\keyframes\CON-0001.png</code>.</li>
+<li>Attach only our own images as references, never reel screenshots.</li>
+</ol>
+</div></header>
+<main>
+<div class="style"><div class="row"><b>Style lock (Gem instructions)</b><button id="cs">Copy</button></div><p id="sl"></p></div>
+<div class="bar">
+<button id="tA" class="on">Assets for TRELLIS.2</button><button id="tK">Keyframes</button>
+<select id="kind" aria-label="Kind"><option value="">All kinds</option><option value="concept">Concepts</option><option value="reel">Reels</option></select>
+<select id="hide" aria-label="Show"><option value="">All</option><option value="todo">Not done</option></select>
+<input type="search" id="q" placeholder="Search id or words">
+<span class="count" id="n"></span>
+</div>
+<div class="grid" id="g">Loading prompts…</div>
+</main>
+<script>
+{
+let D=null,tab='A';const K='nb3done';let done={};try{done=JSON.parse(localStorage.getItem(K)||'{}')}catch(e){}
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const $=id=>document.getElementById(id);
+function list(){if(!D)return[];const q=$('q').value.toLowerCase(),k=$('kind').value,h=$('hide').value;
+ let L=tab==='A'?D.assets.map(a=>({id:a.id,title:a.name,prompt:a.prompt,kind:'asset'})):D.keyframes;
+ return L.filter(x=>(!k||tab==='A'||x.kind===k)&&(!h||!done[x.id])&&(!q||(x.id+' '+x.title+' '+x.prompt).toLowerCase().includes(q)))}
+function draw(){const L=list();$('n').textContent=L.length+' shown, '+Object.keys(done).length+' done';
+ $('g').innerHTML=L.slice(0,400).map(x=>`<div class="c ${done[x.id]?'done':''}"><h3><span>${esc(x.id)}</span>${esc(x.title).slice(0,90)}</h3><p>${esc(x.prompt)}</p><div class="row"><button data-c="${esc(x.id)}">Copy</button><label><input type="checkbox" data-d="${esc(x.id)}" ${done[x.id]?'checked':''}> Done</label></div></div>`).join('')+(L.length>400?'<p>Showing the first 400. Search or filter to see the rest.</p>':'')}
+$('g').addEventListener('click',async e=>{const id=e.target.dataset.c;if(!id)return;const x=(tab==='A'?D.assets:D.keyframes).find(v=>v.id===id);
+ try{await navigator.clipboard.writeText(x.prompt);e.target.textContent='Copied'}catch(_){e.target.textContent='Select the text to copy'}});
+$('g').addEventListener('change',e=>{const id=e.target.dataset.d;if(!id)return;if(e.target.checked)done[id]=1;else delete done[id];try{localStorage.setItem(K,JSON.stringify(done))}catch(_){};draw()});
+$('tA').onclick=()=>{tab='A';$('tA').classList.add('on');$('tK').classList.remove('on');draw()};
+$('tK').onclick=()=>{tab='K';$('tK').classList.add('on');$('tA').classList.remove('on');draw()};
+['q','kind','hide'].forEach(i=>$(i).addEventListener('input',draw));
+$('cs').onclick=async()=>{try{await navigator.clipboard.writeText(D.style_lock+' '+D.house_rules);$('cs').textContent='Copied'}catch(_){}}
+fetch('prompts.json').then(r=>r.json()).then(j=>{D=j;$('sl').textContent=j.style_lock+' '+j.house_rules;draw()}).catch(()=>{$('g').textContent='Could not load prompts.json'});
+}
+</script>
+</body></html>

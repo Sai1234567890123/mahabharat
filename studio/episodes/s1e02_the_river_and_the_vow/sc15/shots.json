@@ -1,0 +1,481 @@
+{
+ "episode": "s1e02_the_river_and_the_vow_sc15",
+ "title": "The River and the Vow: Death at His Command (Scene 15)",
+ "runtime_s": 75,
+ "aspect": "16:9 with 2.39:1 letterbox; subject inside the 9:16 centre band for Shorts",
+ "source": "Ganguli, Adi Parva (mahabharat-research/source/B01-adi.txt) lines 12407-12440",
+ "location": "The fisher landing on the Yamuna (S01-S02), the road across the plain, then the Hastinapura throne hall at sunset where Santanu receives them, darkening to night for the coda.",
+ "status": "draft (claude, 2026-12-13); sai approves the scene list and grades",
+ "route_status": "proposed 2026-12-13; sai approves (decision A: AI only for establishing_wide, crowd, sky, water)",
+ "screen_direction": "Devavrata (now named Bhishma) LEFT facing right; Santanu RIGHT on the throne facing left; Satyavati beside Devavrata, then beside Santanu at the throne from S09. The chariot travels left to right toward Hastinapura.",
+ "scenes": [
+  {
+   "id": "15",
+   "title": "Death at His Command",
+   "lines": "12407-12440",
+   "verdict": "canon",
+   "dur_s": 75,
+   "world_code": "HST",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "anchors": [
+    "E02-15-01",
+    "E02-15-02",
+    "E02-15-03",
+    "E02-15-04",
+    "E02-15-05"
+   ]
+  }
+ ],
+ "acts": [
+  {
+   "name": "I. Mother, ascend",
+   "from": "S01",
+   "to": "S03"
+  },
+  {
+   "name": "II. The boon",
+   "from": "S04",
+   "to": "S08"
+  },
+  {
+   "name": "III. Coda",
+   "from": "S09",
+   "to": "S10"
+  }
+ ],
+ "shots": [
+  {
+   "id": "S01",
+   "scene": "15",
+   "dur": 10,
+   "chars": [
+    "@devavrata",
+    "@satyavati"
+   ],
+   "beat": "setup",
+   "shot_type": "two_shot",
+   "panel": "mother_ascend",
+   "camera": "Two-shot, 50mm, locked",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "@devavrata calls the ferry maiden 'mother' and asks her to ascend his chariot.",
+   "frame": "At the fisher landing: @devavrata at frame LEFT beside his royal chariot, bowing slightly, one hand offered, flowers still caught in his knot; @satyavati at frame RIGHT, surprised at being called mother by this tall prince. Both faces in the centre band.",
+   "motion": [
+    "0-6s: he bows and speaks, offering his hand.",
+    "6-10s: she looks at the hand, then at him."
+   ],
+   "sound": "Horses shifting, river, a last petal or two falling.",
+   "dialogue": [
+    {
+     "who": "@devavrata",
+     "line": "O mother, ascend this chariot, and let us go unto our house.",
+     "lang": "hi",
+     "lines": "12407-12408",
+     "on_screen": true
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "ref": "",
+   "canon": {
+    "lines": "12407-12408",
+    "verdict": "canon",
+    "note": "The scene opens at the Yamuna landing (L_Ganga), right after sc14."
+   },
+   "blockout": {
+    "set": "GNG",
+    "at": "two_shot",
+    "stage": {
+     "@devavrata": "left",
+     "@satyavati": "right"
+    }
+   }
+  },
+  {
+   "id": "S02",
+   "scene": "15",
+   "dur": 5,
+   "chars": [
+    "@devavrata",
+    "@satyavati"
+   ],
+   "beat": "transition",
+   "shot_type": "insert",
+   "panel": "her_hand_in_his",
+   "camera": "Insert, 85mm, locked",
+   "lens_mm": 85,
+   "camera_move": "locked",
+   "action": "@satyavati puts her hand in his and steps up onto the chariot.",
+   "frame": "Insert: her hand with shell and red-bead bangles laid in @devavrata's hand above the wooden step of the chariot; her bare foot rises onto the step.",
+   "motion": [
+    "0-3s: her hand settles in his.",
+    "3-5s: she steps up and out of frame."
+   ],
+   "sound": "Wood creak of the step; a horse snorts.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "ref": "",
+   "canon": {
+    "lines": "12412-12413",
+    "verdict": "canon",
+    "note": "'Bhishma helped the beautiful maiden into his chariot' (12412-12413)."
+   },
+   "blockout": {
+    "set": "GNG",
+    "at": "centre",
+    "stage": {
+     "@devavrata": "left",
+     "@satyavati": "right"
+    }
+   }
+  },
+  {
+   "id": "S03",
+   "scene": "15",
+   "dur": 8,
+   "chars": [
+    "@devavrata",
+    "@satyavati"
+   ],
+   "beat": "transition",
+   "shot_type": "establishing_wide",
+   "panel": "road_to_hastinapura",
+   "camera": "Extreme wide, 24mm, slow track left to right",
+   "lens_mm": 24,
+   "camera_move": "track",
+   "action": "The chariot crosses the plain toward Hastinapura at sunset.",
+   "frame": "A single royal chariot small on a long road across golden plains, travelling left to right; Hastinapura's white terraces on a hill at frame right in soft haze, the sun low behind; a glowing dust trail.",
+   "motion": [
+    "0-8s: slow track with the chariot left to right; the city grows on the hill."
+   ],
+   "sound": "Wheels, hooves, the drone warming.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Landscape and city plate (establishing wide): image-to-video from our L_Hastinapur render. The chariot, horses, Devavrata and Satyavati are 3D, composited.",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "ref": "",
+   "canon": {
+    "lines": "12413",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "HST",
+    "at": "centre",
+    "stage": {
+     "@devavrata": "centre",
+     "@satyavati": "centre"
+    }
+   }
+  },
+  {
+   "id": "S04",
+   "scene": "15",
+   "dur": 7,
+   "chars": [
+    "@devavrata",
+    "@satyavati",
+    "@shantanu"
+   ],
+   "beat": "setup",
+   "shot_type": "wide",
+   "panel": "he_tells_his_father",
+   "camera": "Wide, 35mm, slow push-in",
+   "lens_mm": 35,
+   "camera_move": "slow_push",
+   "action": "In the sunset court, @devavrata kneels before @shantanu and tells him everything that happened.",
+   "frame": "Throne hall at sunset, white marble gold with low light: @devavrata at frame LEFT kneeling, facing right, @satyavati standing just behind him; @shantanu at frame RIGHT on the throne, facing left, leaning forward. Kings seated at the edges, soft.",
+   "motion": [
+    "0-7s: @devavrata speaks (unheard); @shantanu's hands tighten on the armrests."
+   ],
+   "sound": "Hall murmur dies away; his low voice under it.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "ref": "",
+   "canon": {
+    "lines": "12413-12414",
+    "verdict": "canon",
+    "note": "Ganguli: 'he told Santanu everything as it had happened' (12413-12414); no direct speech, so he is not heard."
+   },
+   "blockout": {
+    "set": "HST",
+    "at": "two_shot",
+    "stage": {
+     "@devavrata": "left",
+     "@satyavati": "left",
+     "@shantanu": "throne"
+    }
+   }
+  },
+  {
+   "id": "S05",
+   "scene": "15",
+   "dur": 6,
+   "chars": [],
+   "beat": "reaction",
+   "shot_type": "crowd",
+   "panel": "he_is_really_bhishma",
+   "camera": "Wide, 35mm, locked, across the seated kings",
+   "lens_mm": 35,
+   "camera_move": "locked",
+   "action": "The assembled kings applaud the deed: he is really Bhishma.",
+   "frame": "Wide across the rows of seated kings in the hall, crowns and white cotton, rising and raising their hands; the throne and the kneeling prince far and soft at frame right.",
+   "motion": [
+    "0-3s: the first kings rise.",
+    "3-6s: applause spreads along the rows."
+   ],
+   "sound": "Hand-clap applause (not modern cheering), conches.",
+   "dialogue": [
+    {
+     "who": "@vyasa",
+     "line": "And the assembled kings applauded his act and said: He is really Bhishma, the terrible!",
+     "lang": "hi",
+     "lines": "12414-12416",
+     "on_screen": false
+    }
+   ],
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Crowd plate of the kings: image-to-video from our L_Hastinapur throne-hall render with instanced seated kings. No hero in the plate; the throne group is a 3D pass.",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "ref": "",
+   "canon": {
+    "lines": "12414-12416",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "HST",
+    "at": "background",
+    "stage": {}
+   }
+  },
+  {
+   "id": "S06",
+   "scene": "15",
+   "dur": 5,
+   "chars": [
+    "@shantanu"
+   ],
+   "beat": "reaction",
+   "shot_type": "close_up",
+   "panel": "the_father_rises",
+   "camera": "Close-up, 85mm, locked",
+   "lens_mm": 85,
+   "camera_move": "locked",
+   "action": "@shantanu rises from the throne, gratified, and looks at his son.",
+   "frame": "Close-up of @shantanu at frame RIGHT, facing left, rising; pride and sorrow together in his eyes; sunset gold on the plum silk at his shoulder.",
+   "motion": [
+    "0-5s: he rises and steps down toward his son."
+   ],
+   "sound": "The hall falls silent again.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "ref": "",
+   "canon": {
+    "lines": "12416-12417",
+    "verdict": "canon",
+    "note": "'became highly gratified' (12416-12417). The sorrow under it is ours."
+   },
+   "blockout": {
+    "set": "HST",
+    "at": "throne",
+    "stage": {
+     "@shantanu": "throne"
+    }
+   }
+  },
+  {
+   "id": "S07",
+   "scene": "15",
+   "dur": 12,
+   "chars": [
+    "@shantanu",
+    "@devavrata"
+   ],
+   "beat": "payoff",
+   "shot_type": "medium",
+   "panel": "the_boon",
+   "camera": "Locked symmetrical medium, 35mm",
+   "lens_mm": 35,
+   "camera_move": "locked",
+   "action": "@shantanu gives the boon: death shall come to his son only at his son's command.",
+   "frame": "Symmetrical frame: @shantanu standing at centre before the throne steps, both hands on @devavrata's bowed head; a faint white-gold ring of light around them; the sun setting through the doorway behind.",
+   "motion": [
+    "0-10s: he speaks the boon; the ring of light closes around them.",
+    "10-12s: the ring fades; hold."
+   ],
+   "sound": "One deep bell; held drone.",
+   "dialogue": [
+    {
+     "who": "@shantanu",
+     "line": "Death shall never come to thee as long as thou desirest to live.",
+     "lang": "hi",
+     "lines": "12418-12419",
+     "on_screen": true
+    },
+    {
+     "who": "@shantanu",
+     "line": "Truly death shall approach thee, O sinless one, having first obtained thy command.",
+     "lang": "hi",
+     "lines": "12419-12420",
+     "on_screen": true
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "ref": "",
+   "canon": {
+    "lines": "12417-12420",
+    "verdict": "canon",
+    "note": "The boon of death at will is Santanu's, in court (12417-12420); it pays off on the bed of arrows (S5E18)."
+   },
+   "blockout": {
+    "set": "HST",
+    "at": "throne",
+    "stage": {
+     "@shantanu": "centre",
+     "@devavrata": "centre"
+    }
+   }
+  },
+  {
+   "id": "S08",
+   "scene": "15",
+   "dur": 6,
+   "chars": [
+    "@devavrata"
+   ],
+   "beat": "reaction",
+   "shot_type": "close_up",
+   "panel": "he_lifts_his_head",
+   "camera": "Close-up, 85mm, locked",
+   "lens_mm": 85,
+   "camera_move": "locked",
+   "action": "@devavrata lifts his head, steady, a prince with no throne and no sons who will choose his own death.",
+   "frame": "Close-up of @devavrata at frame LEFT facing right, sunset gold on his face, a white flower still caught in his knot; eyes steady.",
+   "motion": [
+    "0-6s: he raises his head slowly and meets his father's eyes."
+   ],
+   "sound": "The drone softens.",
+   "dialogue": [],
+   "grade": "S",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "ref": "",
+   "canon": {
+    "lines": "12417-12420",
+    "verdict": "dramatised",
+    "note": "His face here is ours; Ganguli moves on at once to the next section."
+   },
+   "blockout": {
+    "set": "HST",
+    "at": "left",
+    "stage": {
+     "@devavrata": "left"
+    }
+   }
+  },
+  {
+   "id": "S09",
+   "scene": "15",
+   "dur": 9,
+   "chars": [
+    "@shantanu",
+    "@satyavati"
+   ],
+   "beat": "transition",
+   "shot_type": "medium",
+   "panel": "the_new_queen",
+   "camera": "Medium, 50mm, slow push-in",
+   "lens_mm": 50,
+   "camera_move": "slow_push",
+   "action": "After the wedding, @satyavati stands beside @shantanu at the throne as his queen; two lamps are lit in the niche behind them.",
+   "frame": "Medium at the throne at dusk: @shantanu seated at frame RIGHT; @satyavati beside him in the new queen look (turmeric-yellow silk, dark-maroon border, fresh gold, the river pearl at her throat); two clay deepams burning side by side in a wall niche between them.",
+   "motion": [
+    "0-4s: she takes her place beside him.",
+    "4-9s: push-in on the two lamps as the VO names the two sons."
+   ],
+   "sound": "Soft tanpura drone; the VO.",
+   "dialogue": [
+    {
+     "who": "@vyasa",
+     "line": "Of Satyavati was born to Santanu a son named Chitrangada, and another named Vichitravirya.",
+     "lang": "hi",
+     "lines": "12432-12437",
+     "on_screen": false
+    }
+   ],
+   "grade": "B",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "ref": "",
+   "canon": {
+    "lines": "12432-12437",
+    "verdict": "dramatised",
+    "note": "The two lamps stand for the two sons; no children on screen (bible). Satyavati switches to the passport's 'new queen' look here."
+   },
+   "blockout": {
+    "set": "HST",
+    "at": "throne",
+    "stage": {
+     "@shantanu": "throne",
+     "@satyavati": "throne"
+    }
+   }
+  },
+  {
+   "id": "S10",
+   "scene": "15",
+   "dur": 7,
+   "chars": [
+    "@devavrata"
+   ],
+   "beat": "transition",
+   "shot_type": "wide",
+   "panel": "the_empty_seat",
+   "camera": "Wide, 35mm, slow pull-out to black",
+   "lens_mm": 35,
+   "camera_move": "pull_out",
+   "action": "Years later, @devavrata stands alone by Santanu's empty seat as the hall darkens.",
+   "frame": "Wide of the dark throne hall: Santanu's seat empty at frame right with one lamp burning beside it; @devavrata standing alone at frame LEFT, facing it, the last blue light through the doorway.",
+   "motion": [
+    "0-5s: slow pull-out; the hall darkens around him.",
+    "5-7s: fade to black; the lamp is the last thing to go."
+   ],
+   "sound": "Drone resolves to the tonic; faint river under black; the VO ends.",
+   "dialogue": [
+    {
+     "who": "@vyasa",
+     "line": "And the wise king Santanu realised the inevitable influence of Time, and ascended to heaven.",
+     "lang": "hi",
+     "lines": "12438-12440",
+     "on_screen": false
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "ref": "",
+   "canon": {
+    "lines": "12438-12440",
+    "verdict": "dramatised",
+    "note": "Death by light (bible): only the empty seat and lamp. Same young model; the S1E03 regent look starts next episode."
+   },
+   "blockout": {
+    "set": "HST",
+    "at": "left",
+    "stage": {
+     "@devavrata": "left"
+    }
+   }
+  }
+ ]
+}

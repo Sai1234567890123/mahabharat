@@ -1,0 +1,501 @@
+{
+ "episode": "s1e02_the_river_and_the_vow_sc13",
+ "title": "The River and the Vow: One Son Is No Son (Scene 13)",
+ "runtime_s": 70,
+ "aspect": "16:9 with 2.39:1 letterbox; subject inside the 9:16 centre band for Shorts",
+ "source": "Ganguli, Adi Parva (mahabharat-research/source/B01-adi.txt) lines 12305-12344",
+ "location": "Santanu's private chamber in the Hastinapura palace at night, dim, one clay lamp; a white marble colonnade with lamp pillars where Devavrata finds the old minister.",
+ "status": "draft (claude, 2026-12-13); sai approves the scene list and grades",
+ "route_status": "proposed 2026-12-13; sai approves (decision A: AI only for establishing_wide, crowd, sky, water)",
+ "screen_direction": "Santanu LEFT facing right; Devavrata RIGHT facing left in the chamber; in the colonnade Devavrata LEFT facing right and the old minister RIGHT facing left. Devavrata exits frame right in S11.",
+ "scenes": [
+  {
+   "id": "13",
+   "title": "One Son Is No Son",
+   "lines": "12305-12344",
+   "verdict": "canon",
+   "dur_s": 70,
+   "world_code": "HST",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "anchors": [
+    "E02-13-01",
+    "E02-13-02",
+    "E02-13-03",
+    "E02-13-04",
+    "E02-13-05"
+   ]
+  }
+ ],
+ "acts": [
+  {
+   "name": "I. The wasting king",
+   "from": "S01",
+   "to": "S05"
+  },
+  {
+   "name": "II. Half the truth",
+   "from": "S06",
+   "to": "S08"
+  },
+  {
+   "name": "III. The minister",
+   "from": "S09",
+   "to": "S11"
+  }
+ ],
+ "shots": [
+  {
+   "id": "S01",
+   "scene": "13",
+   "dur": 6,
+   "chars": [],
+   "beat": "transition",
+   "shot_type": "establishing_wide",
+   "panel": "palace_at_night",
+   "camera": "Extreme wide, 24mm, slow push-in",
+   "lens_mm": 24,
+   "camera_move": "slow_push",
+   "action": "Night over the white palace of Hastinapura; one window still lit.",
+   "frame": "Hastinapura's white marble terraces under a deep blue night sky, the city dark; a single warm lamp-lit window high in the palace at the centre of frame.",
+   "motion": [
+    "0-6s: slow push-in toward the lit window; a few lamps go out in the lower city."
+   ],
+   "sound": "Night insects, a far palace bell.",
+   "dialogue": [
+    {
+     "who": "@vyasa",
+     "line": "Having returned home, the monarch passed his time in sorrowful meditation.",
+     "lang": "hi",
+     "lines": "12304-12305",
+     "on_screen": false
+    }
+   ],
+   "grade": "B",
+   "route": "ai",
+   "route_note": "City and night-sky plate (establishing wide): image-to-video from our L_Hastinapur render, white marble re-skin. No characters; the lit window is a 3D light pass.",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "ref": "",
+   "canon": {
+    "lines": "12304-12305",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "HST",
+    "at": "background",
+    "stage": {}
+   }
+  },
+  {
+   "id": "S02",
+   "scene": "13",
+   "dur": 6,
+   "chars": [
+    "@shantanu"
+   ],
+   "beat": "setup",
+   "shot_type": "medium",
+   "panel": "king_wasting",
+   "camera": "Medium, 50mm, slow push-in",
+   "lens_mm": 50,
+   "camera_move": "slow_push",
+   "action": "@shantanu sits alone in his dim chamber, pale and thin, his food untouched.",
+   "frame": "Palace chamber, shutters half-closed, one clay deepam; @shantanu at frame LEFT on a low cushioned seat, facing right but eyes down, crown set aside beside him, a plate of food untouched at his feet.",
+   "motion": [
+    "0-6s: slow push-in; the lamp flame bends in a draught; he does not move."
+   ],
+   "sound": "Lamp flame, room tone, silence.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "ref": "",
+   "canon": {
+    "lines": "12305, 12309-12310",
+    "verdict": "canon",
+    "note": "'thou lookest pale and emaciated' (12309-12310)."
+   },
+   "blockout": {
+    "set": "HST",
+    "at": "left",
+    "stage": {
+     "@shantanu": "left"
+    }
+   }
+  },
+  {
+   "id": "S03",
+   "scene": "13",
+   "dur": 5,
+   "chars": [
+    "@devavrata",
+    "@shantanu"
+   ],
+   "beat": "setup",
+   "shot_type": "wide",
+   "panel": "the_son_comes_in",
+   "camera": "Wide, 35mm, locked",
+   "lens_mm": 35,
+   "camera_move": "locked",
+   "action": "@devavrata comes in through the doorway at frame right and stops when he sees his father.",
+   "frame": "Wide of the chamber: @devavrata in the doorway at frame RIGHT, tall, high warrior's knot, white with the aquamarine border, his silver-banded bow in his left hand; @shantanu small on his seat at frame LEFT.",
+   "motion": [
+    "0-3s: he enters, then stops.",
+    "3-5s: he leans the bow against the door post and walks to his father."
+   ],
+   "sound": "Footsteps on marble, the lamp.",
+   "dialogue": [],
+   "grade": "C",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "ref": "",
+   "canon": {
+    "lines": "12305-12306",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "HST",
+    "at": "two_shot",
+    "stage": {
+     "@devavrata": "right",
+     "@shantanu": "left"
+    }
+   }
+  },
+  {
+   "id": "S04",
+   "scene": "13",
+   "dur": 8,
+   "chars": [
+    "@devavrata",
+    "@shantanu"
+   ],
+   "beat": "setup",
+   "shot_type": "two_shot",
+   "panel": "son_asks",
+   "camera": "Two-shot, 50mm, locked",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "@devavrata kneels by his father and asks what sickness this is.",
+   "frame": "Two-shot: @devavrata at frame RIGHT kneeling by the seat, facing left; @shantanu at frame LEFT, not meeting his eyes; both faces in the centre band, the lamp between them.",
+   "motion": [
+    "0-8s: @devavrata asks; his father turns his face toward the lamp."
+   ],
+   "sound": "Room tone.",
+   "dialogue": [
+    {
+     "who": "@devavrata",
+     "line": "All is prosperity with thee; all chiefs obey thee; then how is it that thou grievest thus? I wish to know the disease thou sufferest from, so that I may apply a remedy.",
+     "lang": "hi",
+     "lines": "12306-12311",
+     "on_screen": true
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "ref": "",
+   "canon": {
+    "lines": "12306-12311",
+    "verdict": "canon",
+    "note": "Trimmed: 12308-12310 (the silence, no riding, pale) are shown in S02 and S05 instead."
+   },
+   "blockout": {
+    "set": "HST",
+    "at": "two_shot",
+    "stage": {
+     "@devavrata": "right",
+     "@shantanu": "left"
+    }
+   }
+  },
+  {
+   "id": "S05",
+   "scene": "13",
+   "dur": 5,
+   "chars": [],
+   "beat": "reaction",
+   "shot_type": "insert",
+   "panel": "the_unused_bow",
+   "camera": "Insert, 50mm, locked",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "The king's hunting bow hangs unstrung on the wall, dust on its grip.",
+   "frame": "Insert: @shantanu's recurved hunting bow of horn and dark wood hanging unstrung on a wooden peg, a leather bracer below it, the lamp throwing its curve as a shadow on the marble.",
+   "motion": [
+    "0-5s: the lamp flickers; the bow's shadow trembles on the wall."
+   ],
+   "sound": "Lamp, a far horse whinnies once.",
+   "dialogue": [],
+   "grade": "C",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "ref": "",
+   "canon": {
+    "lines": "12309",
+    "verdict": "dramatised",
+    "note": "'Thou goest not out on horse-back now' (12309); the unstrung bow is our image."
+   },
+   "blockout": {
+    "set": "HST",
+    "at": "background",
+    "stage": {}
+   }
+  },
+  {
+   "id": "S06",
+   "scene": "13",
+   "dur": 8,
+   "chars": [
+    "@shantanu"
+   ],
+   "beat": "twist",
+   "shot_type": "close_up",
+   "panel": "only_scion",
+   "camera": "Close-up, 85mm, locked",
+   "lens_mm": 85,
+   "camera_move": "locked",
+   "action": "@shantanu gives half the truth: you are my only son; if danger takes you, we are sonless; I do not wish to wed again.",
+   "frame": "Close-up of @shantanu by lamplight, facing frame right, eyes wet; the three conch-lines on his throat catch the light.",
+   "motion": [
+    "0-8s: he speaks; on 'wed again' his eyes slide away from his son."
+   ],
+   "sound": "A single low string note enters.",
+   "dialogue": [
+    {
+     "who": "@shantanu",
+     "line": "Thou art the only scion of this our large race. If any danger overtake thee, O child of Ganga, the result is that we become sonless.",
+     "lang": "hi",
+     "lines": "12313-12317",
+     "on_screen": true
+    },
+    {
+     "who": "@shantanu",
+     "line": "Truly thou alone art to me as a century of sons. I do not, therefore, desire to wed again.",
+     "lang": "hi",
+     "lines": "12317-12318",
+     "on_screen": true
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "ref": "",
+   "canon": {
+    "lines": "12312-12319",
+    "verdict": "canon",
+    "note": "He never names Satyavati (12312-12334). Played as shame, not a lie (episode canon check)."
+   },
+   "blockout": {
+    "set": "HST",
+    "at": "left",
+    "stage": {
+     "@shantanu": "left"
+    }
+   }
+  },
+  {
+   "id": "S07",
+   "scene": "13",
+   "dur": 6,
+   "chars": [
+    "@shantanu"
+   ],
+   "beat": "twist",
+   "shot_type": "close_up",
+   "panel": "one_son_no_son",
+   "camera": "Close-up, 85mm, slow push-in",
+   "lens_mm": 85,
+   "camera_move": "slow_push",
+   "action": "@shantanu: the wise say that he that has one son has no son.",
+   "frame": "Tighter close-up of @shantanu, the lamp flame soft in the foreground; he looks away from frame right toward the dark on the left.",
+   "motion": [
+    "0-4s: he speaks the line.",
+    "4-6s: he looks away; hold."
+   ],
+   "sound": "The low string note alone.",
+   "dialogue": [
+    {
+     "who": "@shantanu",
+     "line": "The wise say that he that hath one son hath no son.",
+     "lang": "hi",
+     "lines": "12320",
+     "on_screen": true
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "ref": "",
+   "canon": {
+    "lines": "12320",
+    "verdict": "canon",
+    "note": "Dropped for time: the merit of sons and the fear he will die in battle (12320-12334). The line is the scene's title."
+   },
+   "blockout": {
+    "set": "HST",
+    "at": "left",
+    "stage": {
+     "@shantanu": "left"
+    }
+   }
+  },
+  {
+   "id": "S08",
+   "scene": "13",
+   "dur": 6,
+   "chars": [
+    "@devavrata"
+   ],
+   "beat": "reaction",
+   "shot_type": "close_up",
+   "panel": "devavrata_reflects",
+   "camera": "Close-up, 85mm, locked",
+   "lens_mm": 85,
+   "camera_move": "locked",
+   "action": "@devavrata hears it, and sees there is more; he reflects.",
+   "frame": "Close-up of @devavrata at frame RIGHT facing left, the lamp behind his father throwing the king's shadow large on the wall behind him; his straight brows draw together.",
+   "motion": [
+    "0-6s: he studies his father in silence; his eyes move once to the door."
+   ],
+   "sound": "Lamp, a held breath.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "ref": "",
+   "canon": {
+    "lines": "12338-12340",
+    "verdict": "canon",
+    "note": "'reflected within himself for a while' (12338-12340). Passport tell: he watches before he speaks."
+   },
+   "blockout": {
+    "set": "HST",
+    "at": "right",
+    "stage": {
+     "@devavrata": "right"
+    }
+   }
+  },
+  {
+   "id": "S09",
+   "scene": "13",
+   "dur": 6,
+   "chars": [
+    "@devavrata"
+   ],
+   "beat": "setup",
+   "shot_type": "wide",
+   "panel": "the_colonnade",
+   "camera": "Wide, 35mm, tracking left to right",
+   "lens_mm": 35,
+   "camera_move": "track",
+   "action": "@devavrata walks out along the night colonnade to find the old minister.",
+   "frame": "Wide of a white marble colonnade at night, lamp pillars at intervals; @devavrata walks from frame LEFT toward a small lamp-lit figure waiting at frame right.",
+   "motion": [
+    "0-6s: camera tracks with him left to right past the pillars; his shadow sweeps across each one."
+   ],
+   "sound": "Footsteps on marble, night insects.",
+   "dialogue": [],
+   "grade": "C",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "ref": "",
+   "canon": {
+    "lines": "12340-12341",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "HST",
+    "at": "left",
+    "stage": {
+     "@devavrata": "left"
+    }
+   }
+  },
+  {
+   "id": "S10",
+   "scene": "13",
+   "dur": 8,
+   "chars": [
+    "@devavrata",
+    "@kuru_minister"
+   ],
+   "beat": "payoff",
+   "shot_type": "over_the_shoulder",
+   "panel": "the_old_minister",
+   "camera": "Over-the-shoulder, 50mm, locked, from behind Devavrata",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "The old minister tells him the truth: the chief of the fishermen asked a boon for his daughter Gandhavati.",
+   "frame": "Over @devavrata's shoulder (frame LEFT, soft) to @kuru_minister at frame RIGHT, thin, white-haired, sandal-paste line on the brow, speaking low and glancing toward the king's door.",
+   "motion": [
+    "0-8s: the minister speaks low; we do not hear him; the VO carries it."
+   ],
+   "sound": "Night insects; the minister's murmur under the VO.",
+   "dialogue": [
+    {
+     "who": "@vyasa",
+     "line": "The minister told him about the boon that was demanded by the chief of the fishermen in respect of his daughter Gandhavati.",
+     "lang": "hi",
+     "lines": "12341-12344",
+     "on_screen": false
+    }
+   ],
+   "grade": "B",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "ref": "",
+   "canon": {
+    "lines": "12340-12344",
+    "verdict": "canon",
+    "note": "Ganguli reports the minister's answer; no direct speech, so VO only."
+   },
+   "blockout": {
+    "set": "HST",
+    "at": "two_shot",
+    "stage": {
+     "@devavrata": "left",
+     "@kuru_minister": "right"
+    }
+   }
+  },
+  {
+   "id": "S11",
+   "scene": "13",
+   "dur": 6,
+   "chars": [
+    "@devavrata"
+   ],
+   "beat": "payoff",
+   "shot_type": "close_up",
+   "panel": "resolve",
+   "camera": "Close-up, 85mm, slow push-in",
+   "lens_mm": 85,
+   "camera_move": "slow_push",
+   "action": "@devavrata's face hardens into resolve; he turns toward the gate.",
+   "frame": "Close-up of @devavrata in the colonnade lamplight, three-quarter view facing frame right; his jaw sets.",
+   "motion": [
+    "0-4s: push-in; his eyes harden.",
+    "4-6s: he turns his head toward frame right (the road to the Yamuna) and walks out of frame."
+   ],
+   "sound": "The low string resolves upward; first hint of the sc14 drone.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "ref": "",
+   "canon": {
+    "lines": "12344",
+    "verdict": "dramatised",
+    "note": "The decision is shown by his act in 12344-12346; the face is ours. He exits frame right, toward sc14 where he is LEFT facing right."
+   },
+   "blockout": {
+    "set": "HST",
+    "at": "left",
+    "stage": {
+     "@devavrata": "left"
+    }
+   }
+  }
+ ]
+}

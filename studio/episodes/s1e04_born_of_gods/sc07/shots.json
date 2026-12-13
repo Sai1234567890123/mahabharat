@@ -1,0 +1,542 @@
+{
+ "episode": "s1e04_born_of_gods_sc07",
+ "title": "Born of Gods: Two Brides for Pandu (Scene 07)",
+ "runtime_s": 75,
+ "aspect": "16:9 with 2.39:1 letterbox; subject inside the 9:16 centre band for Shorts",
+ "source": "Ganguli, Adi Parva (mahabharat-research/source/B01-adi.txt) lines 13404-13478; 13546-13569",
+ "location": "Kuntibhoja's swayamvara amphitheatre; then Madra; then the sal forests on the southern slope of the Himavat",
+ "status": "draft (claude, 2026-12-13); sai approves the scene list and grades",
+ "route_status": "proposed 2026-12-13; sai approves (decision A: AI only for establishing_wide, crowd, sky, water)",
+ "screen_direction": "At the swayamvara Kunti is LEFT walking right toward Pandu RIGHT; in Madra Bhishma is LEFT and Shalya RIGHT; in the forest the three walk LEFT to RIGHT.",
+ "scenes": [
+  {
+   "id": "07",
+   "title": "Two Brides for Pandu",
+   "lines": "13404-13425; 13434-13484; 13553-13569",
+   "verdict": "dramatised",
+   "dur_s": 75,
+   "world_code": "MTH",
+   "matched_ue5_world": "/Game/Unbuilt/L_Mathura",
+   "anchors": [
+    "E04-07-01",
+    "E04-07-02",
+    "E04-07-03",
+    "E04-07-04",
+    "E04-07-05"
+   ]
+  }
+ ],
+ "acts": [
+  {
+   "name": "I. The swayamvara",
+   "from": "S01",
+   "to": "S06"
+  },
+  {
+   "name": "II. Madra",
+   "from": "S07",
+   "to": "S10"
+  },
+  {
+   "name": "III. To the forest",
+   "from": "S11",
+   "to": "S13"
+  }
+ ],
+ "shots": [
+  {
+   "id": "S01",
+   "scene": "07",
+   "dur": 6,
+   "chars": [],
+   "beat": "hook",
+   "shot_type": "crowd",
+   "panel": "swayamvara_kings",
+   "camera": "Extreme wide, 24mm, slow crane up over the tiers",
+   "lens_mm": 24,
+   "camera_move": "crane_up",
+   "action": "No king has asked for Pritha's hand, so Kuntibhoja calls the kings of other lands to an assembly where she will choose.",
+   "frame": "Painted open amphitheatre of tiered seats of timber and lime filled with kings and retinues under cloth canopies, banners on poles, a clear sandy floor at the centre.",
+   "motion": [
+    "0-4s: crane up over the tiers as the kings settle.",
+    "4-6s: hold on the empty sand at centre."
+   ],
+   "sound": "Festival crowd (FS-703642), conch at the gate (FS-78974), banners in wind.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Crowd wide driven from our L_Mathura layout render with instanced crowd bases. Kunti and Pandu are 3D and appear only from S02.",
+   "matched_ue5_world": "/Game/Unbuilt/L_Mathura",
+   "ref": "",
+   "canon": {
+    "lines": "13404-13411",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "MTH",
+    "at": "background",
+    "stage": {}
+   }
+  },
+  {
+   "id": "S02",
+   "scene": "07",
+   "dur": 5,
+   "chars": [
+    "@kunti"
+   ],
+   "beat": "setup",
+   "shot_type": "medium",
+   "panel": "kunti_enters",
+   "camera": "Medium, 50mm, track",
+   "lens_mm": 50,
+   "camera_move": "track",
+   "action": "@kunti enters the amphitheatre with the nuptial garland and looks along the kings.",
+   "frame": "@kunti (young queen variant: coral-red silk sari with a gold border, coral and gold beads) at frame left of centre walking right onto the sand, a garland of marigold and jasmine in both hands, eyes moving along the seated kings.",
+   "motion": [
+    "0-3s: track with her as she steps onto the sand, left to right.",
+    "3-5s: she slows; her eyes stop on one man."
+   ],
+   "sound": "The murmur drops; bare feet on sand; a single tabla stroke (FS-754070).",
+   "dialogue": [],
+   "grade": "B",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Mathura",
+   "ref": "",
+   "canon": {
+    "lines": "13410-13412",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "MTH",
+    "at": "left",
+    "stage": {
+     "@kunti": "left"
+    }
+   }
+  },
+  {
+   "id": "S03",
+   "scene": "07",
+   "dur": 5,
+   "chars": [
+    "@pandu"
+   ],
+   "beat": "setup",
+   "shot_type": "medium",
+   "panel": "pandu_like_indra",
+   "camera": "Medium, 50mm, slow push-in",
+   "lens_mm": 50,
+   "camera_move": "slow_push",
+   "action": "Among the crowned heads sits @pandu, proud as a lion, broad-chested, outshining every king like another Indra.",
+   "frame": "@pandu at frame right of centre, seated forward on a low royal seat facing left, broad-chested and calm, strikingly pale ivory-fair skin, tall gold crown with a sea-green jewel, teal uttariya; sunlight finds him, the kings either side are softer and dimmer.",
+   "motion": [
+    "0-5s: slow push-in; he lifts his eyes to meet hers."
+   ],
+   "sound": "Crowd hushed; a held drone.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Mathura",
+   "ref": "",
+   "canon": {
+    "lines": "13411-13415",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "MTH",
+    "at": "right",
+    "stage": {
+     "@pandu": "right"
+    }
+   }
+  },
+  {
+   "id": "S04",
+   "scene": "07",
+   "dur": 4,
+   "chars": [
+    "@kunti"
+   ],
+   "beat": "reaction",
+   "shot_type": "close_up",
+   "panel": "kunti_quivers",
+   "camera": "Close-up, 85mm, locked",
+   "lens_mm": 85,
+   "camera_move": "locked",
+   "action": "@kunti, much agitated, quivers with feeling; the garland trembles in her hands.",
+   "frame": "Close-up of @kunti at centre facing right, large black eyes lowered then lifted, the jasmine of the garland trembling in the bottom of frame.",
+   "motion": [
+    "0-4s: her breath catches; she lowers her eyes and lifts them again."
+   ],
+   "sound": "Her breath; the drone holds.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Mathura",
+   "ref": "",
+   "canon": {
+    "lines": "13415-13418",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "MTH",
+    "at": "centre",
+    "stage": {
+     "@kunti": "centre"
+    }
+   }
+  },
+  {
+   "id": "S05",
+   "scene": "07",
+   "dur": 7,
+   "chars": [
+    "@kunti",
+    "@pandu"
+   ],
+   "beat": "payoff",
+   "shot_type": "two_shot",
+   "panel": "garland_for_pandu",
+   "camera": "Two-shot, 50mm, slow push-in",
+   "lens_mm": 50,
+   "camera_move": "slow_push",
+   "action": "Advancing with modesty, @kunti places the nuptial garland about @pandu's neck.",
+   "frame": "Two-shot: @kunti at frame left stepping up to @pandu at frame right, lifting the marigold-and-jasmine garland over his head; he bows his head to receive it.",
+   "motion": [
+    "0-3s: she crosses the last steps of sand.",
+    "3-6s: the garland settles on his shoulders.",
+    "6-7s: he rises."
+   ],
+   "sound": "A single drum; the crowd sighs.",
+   "dialogue": [],
+   "grade": "S",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Mathura",
+   "ref": "",
+   "canon": {
+    "lines": "13416-13418",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "MTH",
+    "at": "two_shot",
+    "stage": {
+     "@kunti": "left",
+     "@pandu": "right"
+    }
+   }
+  },
+  {
+   "id": "S06",
+   "scene": "07",
+   "dur": 5,
+   "chars": [],
+   "beat": "transition",
+   "shot_type": "crowd",
+   "panel": "kings_depart",
+   "camera": "Extreme wide, 24mm, slow pan right",
+   "lens_mm": 24,
+   "camera_move": "pan",
+   "action": "The other kings, seeing Kunti choose Pandu, go back to their kingdoms on elephants, horses and cars, as they had come.",
+   "frame": "Painted wide outside the amphitheatre at late afternoon: lines of elephants, horses ridden on cloth pads (no stirrups) and chariots leaving in several directions, dust gold in the low sun.",
+   "motion": [
+    "0-5s: slow pan right across the departing retinues."
+   ],
+   "sound": "Elephant rumble (FS-818986), hooves, wheels, fading crowd.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Crowd plate from our L_Mathura layout render with instanced elephants, horses and chariots. No heroes on screen.",
+   "matched_ue5_world": "/Game/Unbuilt/L_Mathura",
+   "ref": "",
+   "canon": {
+    "lines": "13419-13420",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "MTH",
+    "at": "background",
+    "stage": {}
+   }
+  },
+  {
+   "id": "S07",
+   "scene": "07",
+   "dur": 5,
+   "chars": [],
+   "beat": "setup",
+   "shot_type": "establishing_wide",
+   "panel": "madra_capital",
+   "camera": "Extreme wide, 24mm, slow push-in",
+   "lens_mm": 24,
+   "camera_move": "slow_push",
+   "action": "Some time after, @bhishma comes with a four-fold force, aged councillors, Brahmanas and Rishis to the capital of the king of Madra.",
+   "frame": "Painted hill capital of Madra on a ridge in clear morning light; a column of foot, horse, chariots and elephants with white umbrellas winding up to its gate, all small in frame.",
+   "motion": [
+    "0-5s: slow push-in as the column reaches the gate."
+   ],
+   "sound": "Conch, wind, distant elephants.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Establishing wide from our L_HillKingdoms layout render (Madra dressing) with instanced army; Bhishma is not visible at this size.",
+   "matched_ue5_world": "/Game/Unbuilt/L_HillKingdoms",
+   "ref": "",
+   "canon": {
+    "lines": "13441-13447",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "HIL",
+    "at": "gate",
+    "stage": {}
+   }
+  },
+  {
+   "id": "S08",
+   "scene": "07",
+   "dur": 7,
+   "chars": [
+    "@bhishma",
+    "@shalya"
+   ],
+   "beat": "setup",
+   "shot_type": "two_shot",
+   "panel": "madra_custom",
+   "camera": "Two-shot, 50mm, locked",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "Seated on a white carpet, @bhishma asks for Madri for Pandu; @shalya answers with his family's custom.",
+   "frame": "Two-shot in the Madra hall: @bhishma at frame left on a white carpet seat facing right, hands folded; @shalya at frame right facing left in an ivory turban with a thin gold band, one open hand raised as he speaks. A water vessel for the feet beside Bhishma.",
+   "motion": [
+    "0-4s: Shalya speaks; Bhishma listens, still.",
+    "4-7s: Bhishma inclines his head in assent."
+   ],
+   "sound": "Hall echo, a fly-whisk, wind.",
+   "dialogue": [
+    {
+     "who": "@shalya",
+     "line": "There is a custom in our family observed by our ancestors, which, be it good or bad, I am incapable of transgressing.",
+     "lang": "hi",
+     "lines": "13459-13461",
+     "on_screen": true
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_HillKingdoms",
+   "ref": "",
+   "canon": {
+    "lines": "13447-13470",
+    "verdict": "canon",
+    "note": "White carpet seat and water for the feet (13448-13449). Bhishma: 'There is no fault to find with it' (13466-13470)."
+   },
+   "blockout": {
+    "set": "HIL",
+    "at": "two_shot",
+    "stage": {
+     "@bhishma": "left",
+     "@shalya": "right"
+    }
+   }
+  },
+  {
+   "id": "S09",
+   "scene": "07",
+   "dur": 5,
+   "chars": [],
+   "beat": "setup",
+   "shot_type": "insert",
+   "panel": "bride_price",
+   "camera": "Insert, 50mm, slow tilt up",
+   "lens_mm": 50,
+   "camera_move": "tilt_up",
+   "action": "Gold coined and uncoined, gems of many colours, pearls and corals are poured out on the white carpet.",
+   "frame": "Insert at centre: open chests on the white carpet, coined and uncoined gold, coloured stones, pearls and coral spilling between them; elephants' legs pass in the bright doorway behind.",
+   "motion": [
+    "0-3s: coins and gems pour into frame.",
+    "3-5s: slow tilt up from the gold to the doorway as an elephant passes."
+   ],
+   "sound": "Gold and gems poured, close; an elephant outside (FS-818986).",
+   "dialogue": [],
+   "grade": "B",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_HillKingdoms",
+   "ref": "",
+   "canon": {
+    "lines": "13470-13474",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "HIL",
+    "at": "centre",
+    "stage": {}
+   }
+  },
+  {
+   "id": "S10",
+   "scene": "07",
+   "dur": 5,
+   "chars": [
+    "@madri",
+    "@shalya",
+    "@bhishma"
+   ],
+   "beat": "payoff",
+   "shot_type": "medium",
+   "panel": "madri_given",
+   "camera": "Medium wide, 35mm, slow push-in",
+   "lens_mm": 35,
+   "camera_move": "slow_push",
+   "action": "With a cheerful heart @shalya gives his sister @madri, decked in ornaments, to @bhishma.",
+   "frame": "@madri (parrot-green silk sari with an ivory-and-gold border, gold and green-bead necklace, many bangles) stepping out from behind a carved screen at centre; @shalya at frame right gesturing her forward, smiling; @bhishma at frame left rising.",
+   "motion": [
+    "0-3s: Madri steps out; her anklet bells sound.",
+    "3-5s: Bhishma rises and bows to her."
+   ],
+   "sound": "Anklet bells, a conch outside.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_HillKingdoms",
+   "ref": "",
+   "canon": {
+    "lines": "13474-13478",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "HIL",
+    "at": "centre",
+    "stage": {
+     "@madri": "centre",
+     "@shalya": "right",
+     "@bhishma": "left"
+    }
+   }
+  },
+  {
+   "id": "S11",
+   "scene": "07",
+   "dur": 6,
+   "chars": [
+    "@pandu",
+    "@kunti",
+    "@madri"
+   ],
+   "beat": "transition",
+   "shot_type": "wide",
+   "panel": "pandu_leaves_palace",
+   "camera": "Wide, 35mm, slow pull-out",
+   "lens_mm": 35,
+   "camera_move": "pull_out",
+   "action": "@pandu leaves his palace and its soft beds and goes into the woods with @kunti and @madri.",
+   "frame": "Hastinapura palace gate at morning: @pandu at centre walking toward camera in hunting dress with his bow on his shoulder, @kunti on his right, @madri on his left, two laden carts and a few attendants behind them under the arch.",
+   "motion": [
+    "0-6s: pull back as the three pass under the gate arch into open country."
+   ],
+   "sound": "Palace bustle fading to birdsong (FS-429048).",
+   "dialogue": [],
+   "grade": "B",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "ref": "",
+   "canon": {
+    "lines": "13546-13565",
+    "verdict": "dramatised",
+    "note": "Ganguli: he first shares his war wealth with Bhishma, Satyavati, his mothers and Vidura (13546-13557), then retires to the woods (13561-13565). The gate is our staging; the sharing of wealth is left out for time."
+   },
+   "blockout": {
+    "set": "HST",
+    "at": "gate",
+    "stage": {
+     "@pandu": "centre",
+     "@kunti": "right",
+     "@madri": "left"
+    }
+   }
+  },
+  {
+   "id": "S12",
+   "scene": "07",
+   "dur": 8,
+   "chars": [
+    "@pandu",
+    "@kunti",
+    "@madri"
+   ],
+   "beat": "setup",
+   "shot_type": "establishing_wide",
+   "panel": "himavat_sal_forest",
+   "camera": "Extreme wide, 24mm, slow track right",
+   "lens_mm": 24,
+   "camera_move": "track",
+   "action": "On the southern slope of the Himavat, among huge sal trees, @pandu makes his home with his two wives.",
+   "frame": "Painted hilly forest of tall sal trees on a slope, snow peaks far above in haze; three tiny figures walking left to right in the lower centre band.",
+   "motion": [
+    "0-8s: slow track right through the trunks; the figures stay small against the slope."
+   ],
+   "sound": "Mountain wind, dawn chorus (FS-429048), a stream (FS-588179).",
+   "dialogue": [],
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Forest and mountain plate from our L_Himalaya layout render. Pandu, Kunti and Madri are tiny 3D figures composited on top.",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "ref": "",
+   "canon": {
+    "lines": "13565-13568",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "HIM",
+    "at": "background",
+    "stage": {
+     "@pandu": "background",
+     "@kunti": "background",
+     "@madri": "background"
+    }
+   }
+  },
+  {
+   "id": "S13",
+   "scene": "07",
+   "dur": 7,
+   "chars": [
+    "@pandu",
+    "@kunti",
+    "@madri"
+   ],
+   "beat": "payoff",
+   "shot_type": "wide",
+   "panel": "roaming_free",
+   "camera": "Wide, 35mm, track",
+   "lens_mm": 35,
+   "camera_move": "track",
+   "action": "@pandu wanders the woods with his two wives in perfect freedom, like Airavata with two she-elephants.",
+   "frame": "Wide among sal trunks at golden light: @pandu at centre in hunting dress with bow and quiver of gold-feathered arrows, @kunti and @madri either side, Madri laughing, all three walking left to right.",
+   "motion": [
+    "0-4s: track alongside them through the trees.",
+    "4-7s: Pandu stops and looks up the slope; the wives stop with him."
+   ],
+   "sound": "Birds, leaves underfoot, the stream.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "ref": "",
+   "canon": {
+    "lines": "13567-13569",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "HIM",
+    "at": "centre",
+    "stage": {
+     "@pandu": "centre",
+     "@kunti": "right",
+     "@madri": "left"
+    }
+   }
+  }
+ ]
+}

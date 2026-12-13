@@ -1,0 +1,724 @@
+{
+ "episode": "s1e04_born_of_gods_sc12",
+ "title": "Born of Gods: Two Births in One Day (Scene 12)",
+ "runtime_s": 85,
+ "aspect": "16:9 with 2.39:1 letterbox; subject inside the 9:16 centre band for Shorts",
+ "source": "Ganguli, Adi Parva (mahabharat-research/source/B01-adi.txt) lines 14434-14458, 13657-13690",
+ "location": "Shatashringa, the mountain of a hundred peaks: a bare rock shelf on the mountain breast below thatched hermitage huts, pines and snow peaks; cross-cut to Hastinapura: the concealed lamplit room of pots, the white city under a dusk sky, and the throne hall at night.",
+ "status": "draft (claude, 2026-12-13); sai approves the scene list and grades",
+ "route_status": "proposed 2026-12-13; sai approves (decision A: AI only for establishing_wide, crowd, sky, water)",
+ "screen_direction": "On the mountain: Kunti LEFT, the tiger RIGHT; Pandu RIGHT of Kunti. In Hastinapura: Dhritarashtra LEFT on the throne facing right; Vidura RIGHT facing left.",
+ "scenes": [
+  {
+   "id": "12",
+   "title": "Two Births in One Day",
+   "lines": "14434-14458; 13657-13690",
+   "verdict": "canon",
+   "dur_s": 85,
+   "world_code": "HIM",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "anchors": [
+    "E04-12-01",
+    "E04-12-02",
+    "E04-12-03",
+    "E04-12-04",
+    "E04-12-05"
+   ]
+  }
+ ],
+ "acts": [
+  {
+   "name": "I. The wind god",
+   "from": "S01",
+   "to": "S05"
+  },
+  {
+   "name": "II. The rock",
+   "from": "S06",
+   "to": "S09"
+  },
+  {
+   "name": "III. The other birth",
+   "from": "S10",
+   "to": "S16"
+  }
+ ],
+ "shots": [
+  {
+   "id": "S01",
+   "scene": "12",
+   "dur": 4,
+   "chars": [
+    "@kunti",
+    "@pandu"
+   ],
+   "beat": "hook",
+   "shot_type": "establishing_wide",
+   "panel": "the_hundred_peaks",
+   "camera": "Extreme wide, 24mm, slow crane down to the rock shelf",
+   "lens_mm": 24,
+   "camera_move": "crane_down",
+   "action": "Morning on Shatashringa: @kunti and @pandu sit on the rock shelf below the hermitage huts.",
+   "frame": "Snow peaks and pine slopes; thatched huts on a ledge; on the bare rock shelf at frame centre two small figures, @kunti at left, @pandu at right; thin smoke from a fire altar.",
+   "motion": [
+    "0-4s: crane down through thin cloud to the shelf."
+   ],
+   "sound": "Mountain wind, far birds.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Mountain and sky plate only, image-to-video from our L_Himalaya layout render; Kunti and Pandu are small 3D figures composited on top.",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "ref": "",
+   "canon": {
+    "lines": "14434",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "HIM",
+    "at": "centre",
+    "stage": {
+     "@kunti": "left",
+     "@pandu": "right"
+    }
+   }
+  },
+  {
+   "id": "S02",
+   "scene": "12",
+   "dur": 6,
+   "chars": [
+    "@kunti",
+    "@pandu"
+   ],
+   "beat": "setup",
+   "shot_type": "two_shot",
+   "panel": "a_son_of_strength",
+   "camera": "Two-shot, 50mm, locked, Kunti left, Pandu right",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "@pandu asks @kunti to call a god for a son of great strength.",
+   "frame": "@kunti seated at frame left on the rock, young, in undyed cotton with a coral border; @pandu at frame right in bark cloth, pale ivory-fair, turned to her, one open hand raised.",
+   "motion": [
+    "0-6s: he speaks; she lowers her eyes and nods."
+   ],
+   "sound": "Wind in the pines.",
+   "dialogue": [
+    {
+     "who": "@pandu",
+     "line": "A Kshatriya must be endued with strength. Ask thou for an offspring of superior strength.",
+     "lang": "hi",
+     "lines": "14435-14437",
+     "on_screen": true
+    }
+   ],
+   "grade": "B",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "ref": "",
+   "canon": {
+    "lines": "14434-14437",
+    "verdict": "canon",
+    "note": "Trimmed from 14435-14437."
+   },
+   "blockout": {
+    "set": "HIM",
+    "at": "two_shot",
+    "stage": {
+     "@kunti": "left",
+     "@pandu": "right"
+    }
+   }
+  },
+  {
+   "id": "S03",
+   "scene": "12",
+   "dur": 5,
+   "chars": [
+    "@vayu",
+    "@kunti",
+    "@pandu"
+   ],
+   "beat": "accident",
+   "shot_type": "wide",
+   "panel": "vayu_rides_a_deer",
+   "camera": "Locked symmetrical wide, 35mm",
+   "lens_mm": 35,
+   "camera_move": "locked",
+   "action": "@kunti invokes Vayu; the wind god comes riding upon a deer, the pines bending away from him.",
+   "frame": "Symmetrical wide: @vayu at centre on a pale deer, his hair and long silver scarf streaming in his own wind, the pines bending outward; @kunti seated at frame left, @pandu at frame right, small.",
+   "motion": [
+    "0-2s: the pines bend; leaves stream across frame.",
+    "2-5s: Vayu rides in and halts; the wind falls to a breeze."
+   ],
+   "sound": "A rising wind, then stillness; a soft chord.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "ref": "",
+   "canon": {
+    "lines": "14437-14439",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "HIM",
+    "at": "centre",
+    "stage": {
+     "@vayu": "centre",
+     "@kunti": "left",
+     "@pandu": "right"
+    }
+   }
+  },
+  {
+   "id": "S04",
+   "scene": "12",
+   "dur": 4,
+   "chars": [
+    "@vayu"
+   ],
+   "beat": "setup",
+   "shot_type": "medium",
+   "panel": "what_shall_i_give",
+   "camera": "Medium, 50mm, locked",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "@vayu leans forward from the deer and asks Kunti what is in her heart.",
+   "frame": "Medium of @vayu at centre on the deer, leaning toward frame left, smiling, scarf still lifting behind him.",
+   "motion": [
+    "0-4s: he leans in and speaks; his scarf curls."
+   ],
+   "sound": "Breeze; the chord holds.",
+   "dialogue": [
+    {
+     "who": "@vayu",
+     "line": "What, O Kunti, am I to give thee? Tell me what is in thy heart.",
+     "lang": "hi",
+     "lines": "14439-14440",
+     "on_screen": true
+    }
+   ],
+   "grade": "B",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "ref": "",
+   "canon": {
+    "lines": "14439-14440",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "HIM",
+    "at": "centre",
+    "stage": {
+     "@vayu": "centre"
+    }
+   }
+  },
+  {
+   "id": "S05",
+   "scene": "12",
+   "dur": 6,
+   "chars": [
+    "@kunti"
+   ],
+   "beat": "payoff",
+   "shot_type": "close_up",
+   "panel": "kunti_asks",
+   "camera": "Close-up, 85mm, locked",
+   "lens_mm": 85,
+   "camera_move": "locked",
+   "action": "Smiling in modesty, @kunti asks for a child of great strength; a band of wind-light passes over her and the god is gone.",
+   "frame": "Close-up of @kunti facing frame right, a small modest smile, eyes lowered; at the end a soft band of pale wind-light crosses her face and the breeze drops.",
+   "motion": [
+    "0-4s: she speaks.",
+    "4-6s: the band of light passes; her cloth settles."
+   ],
+   "sound": "Her voice; a breath of wind; silence.",
+   "dialogue": [
+    {
+     "who": "@kunti",
+     "line": "Give me a child endued with great strength and largeness of limbs.",
+     "lang": "hi",
+     "lines": "14440-14442",
+     "on_screen": true
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "ref": "",
+   "canon": {
+    "lines": "14440-14444",
+    "verdict": "dramatised",
+    "note": "Trimmed from 14440-14442. The begetting (14442-14444) is only a band of light: divine visitors never touch the women (episode look checklist)."
+   },
+   "blockout": {
+    "set": "HIM",
+    "at": "left",
+    "stage": {
+     "@kunti": "left"
+    }
+   }
+  },
+  {
+   "id": "S06",
+   "scene": "12",
+   "dur": 5,
+   "chars": [
+    "@kunti",
+    "@bhima"
+   ],
+   "beat": "setup",
+   "shot_type": "medium",
+   "panel": "foremost_in_strength",
+   "camera": "Medium, 50mm, slow push-in",
+   "lens_mm": 50,
+   "camera_move": "slow_push",
+   "action": "@kunti sits on the rock shelf with the infant @bhima asleep in white cloth on her lap; a voice from the sky blesses him.",
+   "frame": "Medium of @kunti seated at frame left of centre on the bare rock, the sleeping infant @bhima wrapped in white cotton on her lap, sun on the cloth.",
+   "motion": [
+    "0-5s: camera eases in; she looks down at him and smiles."
+   ],
+   "sound": "The voice from the sky, deep and calm; wind.",
+   "dialogue": [
+    {
+     "who": "VO (voice from the sky)",
+     "line": "This child shall be the foremost of all endued with strength.",
+     "lang": "hi",
+     "lines": "14445-14446",
+     "on_screen": false
+    }
+   ],
+   "grade": "B",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "ref": "",
+   "canon": {
+    "lines": "14444-14446",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "HIM",
+    "at": "left",
+    "stage": {
+     "@kunti": "left",
+     "@bhima": "left"
+    }
+   }
+  },
+  {
+   "id": "S07",
+   "scene": "12",
+   "dur": 4,
+   "chars": [
+    "@kunti",
+    "@bhima"
+   ],
+   "beat": "accident",
+   "shot_type": "wide",
+   "panel": "the_tiger",
+   "camera": "Wide, 35mm, locked",
+   "lens_mm": 35,
+   "camera_move": "locked",
+   "action": "A tiger's head and shoulders rise at the edge of the rock; frightened, @kunti starts up.",
+   "frame": "Wide: @kunti at frame left rising from the rock, the infant's white cloth at her lap; at frame right a tiger's head and shoulders above the rock edge, nothing more of it.",
+   "motion": [
+    "0-2s: the tiger rises into view.",
+    "2-4s: she starts up suddenly."
+   ],
+   "sound": "A low growl; a gasp.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "ref": "",
+   "canon": {
+    "lines": "14451-14452",
+    "verdict": "canon",
+    "note": "The tiger shows only head and shoulders (episode look checklist)."
+   },
+   "blockout": {
+    "set": "HIM",
+    "at": "left",
+    "stage": {
+     "@kunti": "left",
+     "@bhima": "left"
+    }
+   }
+  },
+  {
+   "id": "S08",
+   "scene": "12",
+   "dur": 4,
+   "chars": [
+    "@bhima"
+   ],
+   "beat": "accident",
+   "shot_type": "insert",
+   "panel": "the_rock_breaks",
+   "camera": "Insert, 35mm, snap push-in on the rock",
+   "lens_mm": 35,
+   "camera_move": "push_in",
+   "action": "The white cloth bundle slips from her lap onto the mountain breast, and the rock beneath it breaks into a hundred fragments.",
+   "frame": "Insert on the bare grey rock at frame centre: the white cloth bundle of @bhima settling on it as cracks run outward from beneath it in a ring; grey dust lifts.",
+   "motion": [
+    "0-1s: the cloth slides into frame and settles.",
+    "1-4s: snap push-in as the rock splits outward in a ring of dust."
+   ],
+   "sound": "A heavy crack, falling gravel.",
+   "dialogue": [],
+   "grade": "S",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "ref": "",
+   "canon": {
+    "lines": "14447-14455",
+    "verdict": "canon",
+    "note": "No fall or impact on the child is shown: the cloth settles and the rock breaks (bible: infants only cloth and light, never shown harmed)."
+   },
+   "blockout": {
+    "set": "HIM",
+    "at": "ground",
+    "stage": {
+     "@bhima": "centre"
+    }
+   }
+  },
+  {
+   "id": "S09",
+   "scene": "12",
+   "dur": 6,
+   "chars": [
+    "@pandu",
+    "@kunti",
+    "@bhima"
+   ],
+   "beat": "payoff",
+   "shot_type": "medium",
+   "panel": "pandu_wonders",
+   "camera": "Medium, 50mm, locked",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "The dust clears: the infant sleeps unhurt on the shattered stone; @pandu kneels in wonder and @kunti lifts him.",
+   "frame": "Medium: the white-wrapped infant @bhima asleep at centre on a ring of broken stone; @kunti kneeling at frame left reaching for him; @pandu kneeling at frame right, staring.",
+   "motion": [
+    "0-3s: dust clears; the baby sighs in his sleep.",
+    "3-6s: Kunti lifts him; Pandu touches a broken stone, amazed."
+   ],
+   "sound": "Settling gravel; a baby's sleepy sigh; wind.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "ref": "",
+   "canon": {
+    "lines": "14453-14455",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "HIM",
+    "at": "centre",
+    "stage": {
+     "@pandu": "right",
+     "@kunti": "left",
+     "@bhima": "centre"
+    }
+   }
+  },
+  {
+   "id": "S10",
+   "scene": "12",
+   "dur": 6,
+   "chars": [
+    "@gandhari",
+    "@duryodhana"
+   ],
+   "beat": "twist",
+   "shot_type": "medium",
+   "panel": "the_first_pot_opens",
+   "camera": "Medium, 50mm, slow push-in",
+   "lens_mm": 50,
+   "camera_move": "slow_push",
+   "action": "That same day in Hastinapura the first pot is opened and @duryodhana is born.",
+   "frame": "The concealed lamplit room: the palace nurse lifting the lid of one pot at centre; @gandhari at frame right, blindfolded, turning toward it; a dark-gold glow rising from the pot, the infant @duryodhana inside, unseen.",
+   "motion": [
+    "0-3s: the lid lifts.",
+    "3-6s: the dark-gold glow spills out; Gandhari reaches toward it."
+   ],
+   "sound": "Lid scrape; lamp hiss.",
+   "dialogue": [
+    {
+     "who": "@vyasa",
+     "line": "The day that Duryodhana was born was also the birth-day of Bhima of mighty arms.",
+     "lang": "hi",
+     "lines": "13660-13662",
+     "on_screen": false
+    }
+   ],
+   "grade": "B",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "ref": "",
+   "canon": {
+    "lines": "13657-13662; 14456-14458",
+    "verdict": "canon",
+    "note": "Ganguli says twice that the two share a birthday (13660-13662, 14456-14458). VO is Vaisampayana's narration (@vyasa VO). Duryodhana is first; the rest come 'within a month' (13690-13692)."
+   },
+   "blockout": {
+    "set": "HST",
+    "at": "centre",
+    "stage": {
+     "@gandhari": "right",
+     "@duryodhana": "centre"
+    }
+   }
+  },
+  {
+   "id": "S11",
+   "scene": "12",
+   "dur": 4,
+   "chars": [
+    "@gandhari"
+   ],
+   "beat": "reaction",
+   "shot_type": "close_up",
+   "panel": "he_brays",
+   "camera": "Close-up, 85mm, locked",
+   "lens_mm": 85,
+   "camera_move": "locked",
+   "action": "As soon as he is born the infant cries out like an ass; @gandhari's hand stops in the air and the lamps gutter.",
+   "frame": "Close-up of @gandhari facing frame left, her hand frozen mid-reach, lamp flames bending behind her.",
+   "motion": [
+    "0-2s: the harsh cry.",
+    "2-4s: the lamps gutter; she does not move."
+   ],
+   "sound": "A harsh braying infant cry; lamps gutter.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "ref": "",
+   "canon": {
+    "lines": "13666",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "HST",
+    "at": "right",
+    "stage": {
+     "@gandhari": "right"
+    }
+   }
+  },
+  {
+   "id": "S12",
+   "scene": "12",
+   "dur": 7,
+   "chars": [],
+   "beat": "reaction",
+   "shot_type": "sky",
+   "panel": "omens_over_hastinapura",
+   "camera": "Extreme wide, 24mm, locked",
+   "lens_mm": 24,
+   "camera_move": "locked",
+   "action": "Asses, vultures, jackals and crows answer the cry; violent winds rise and fires flare on the horizon.",
+   "frame": "Dusk sky over the white city of Hastinapura: dark birds wheeling, banners torn by wind, red fire-glow on the horizon at several points.",
+   "motion": [
+    "0-7s: birds wheel and scatter; banners whip; far fires pulse."
+   ],
+   "sound": "Crows, distant howls and braying, violent wind.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Sky and city plate only, driven from our UE L_Hastinapur render; birds, wind and fire glow from the plate; no characters.",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "ref": "",
+   "canon": {
+    "lines": "13666-13669",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "HST",
+    "at": "sky",
+    "stage": {}
+   }
+  },
+  {
+   "id": "S13",
+   "scene": "12",
+   "dur": 7,
+   "chars": [
+    "@dhritarashtra",
+    "@bhishma",
+    "@vidura"
+   ],
+   "beat": "setup",
+   "shot_type": "wide",
+   "panel": "what_is_lawful",
+   "camera": "Wide, 35mm, locked, throne left",
+   "lens_mm": 35,
+   "camera_move": "locked",
+   "action": "In great fear @dhritarashtra summons @bhishma, @vidura and the Brahmanas and asks if this son born after Yudhishthira shall be king.",
+   "frame": "Throne hall at night: @dhritarashtra on the throne at frame left, young, blind eyes lifted, hands gripping the armrests; @bhishma standing at centre background; @vidura standing at frame right facing left; a few Brahmanas soft in the background by the lamps.",
+   "motion": [
+    "0-7s: the king speaks, voice thin; nobody moves."
+   ],
+   "sound": "Hall echo; wind outside; a lamp hissing.",
+   "dialogue": [
+    {
+     "who": "@dhritarashtra",
+     "line": "Shall this my son born after him become king? Tell me truly what is lawful and right.",
+     "lang": "hi",
+     "lines": "13674-13675",
+     "on_screen": true
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "ref": "",
+   "canon": {
+    "lines": "13669-13675",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "HST",
+    "at": "throne",
+    "stage": {
+     "@dhritarashtra": "throne",
+     "@bhishma": "background",
+     "@vidura": "right"
+    }
+   }
+  },
+  {
+   "id": "S14",
+   "scene": "12",
+   "dur": 6,
+   "chars": [
+    "@vidura"
+   ],
+   "beat": "twist",
+   "shot_type": "medium",
+   "panel": "nine_and_ninety",
+   "camera": "Medium, 50mm, locked",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "Jackals howl outside; @vidura answers that if the king abandons this child, ninety-nine sons remain.",
+   "frame": "Medium of @vidura at frame right facing left toward the throne, grave and quiet, lamplight on one side of his face.",
+   "motion": [
+    "0-2s: a howl outside; he waits for it to pass.",
+    "2-6s: he speaks."
+   ],
+   "sound": "Jackals howling outside; then his voice, low.",
+   "dialogue": [
+    {
+     "who": "@vidura",
+     "line": "If thou abandonest him, there remain yet thy nine and ninety sons.",
+     "lang": "hi",
+     "lines": "13682-13683",
+     "on_screen": true
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "ref": "",
+   "canon": {
+    "lines": "13675-13683",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "HST",
+    "at": "right",
+    "stage": {
+     "@vidura": "right"
+    }
+   }
+  },
+  {
+   "id": "S15",
+   "scene": "12",
+   "dur": 6,
+   "chars": [
+    "@dhritarashtra",
+    "@vidura"
+   ],
+   "beat": "twist",
+   "shot_type": "over_the_shoulder",
+   "panel": "cast_off_for_the_family",
+   "camera": "Over the shoulder, 50mm, locked, over Dhritarashtra's shoulder onto Vidura",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "@vidura gives the old saying: an individual should be cast off for the sake of the family.",
+   "frame": "Over @dhritarashtra's shoulder and crown in soft focus at frame left onto @vidura at frame right, standing, hands joined.",
+   "motion": [
+    "0-6s: Vidura speaks; the king's head turns a little away."
+   ],
+   "sound": "Hall echo; a far howl.",
+   "dialogue": [
+    {
+     "who": "@vidura",
+     "line": "An individual should be cast off for the sake of the family.",
+     "lang": "hi",
+     "lines": "13685-13686",
+     "on_screen": true
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "ref": "",
+   "canon": {
+    "lines": "13684-13688",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "HST",
+    "at": "two_shot",
+    "stage": {
+     "@dhritarashtra": "left",
+     "@vidura": "right"
+    }
+   }
+  },
+  {
+   "id": "S16",
+   "scene": "12",
+   "dur": 5,
+   "chars": [
+    "@dhritarashtra"
+   ],
+   "beat": "reaction",
+   "shot_type": "close_up",
+   "panel": "he_cannot",
+   "camera": "Close-up, 85mm, slow push-in",
+   "lens_mm": 85,
+   "camera_move": "slow_push",
+   "action": "Out of love for his son, @dhritarashtra has not the heart to follow the advice; he turns his face away, silent.",
+   "frame": "Close-up of @dhritarashtra facing frame right, clouded eyes resting on nothing, then turning his face away toward frame left; his hand grips the armrest.",
+   "motion": [
+    "0-3s: he listens, jaw tight.",
+    "3-5s: he turns his face away and grips the armrest."
+   ],
+   "sound": "Silence; one lamp hiss; a howl, far off.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "ref": "",
+   "canon": {
+    "lines": "13688-13690",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "HST",
+    "at": "throne",
+    "stage": {
+     "@dhritarashtra": "throne"
+    }
+   }
+  }
+ ]
+}

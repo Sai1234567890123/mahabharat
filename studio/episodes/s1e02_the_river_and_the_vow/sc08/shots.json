@@ -1,0 +1,582 @@
+{
+ "episode": "s1e02_the_river_and_the_vow_sc08",
+ "title": "The River and the Vow: Kill It Not (Scene 08)",
+ "runtime_s": 90,
+ "aspect": "16:9 with 2.39:1 letterbox; subject inside the 9:16 centre band for Shorts",
+ "source": "Ganguli, Adi Parva (mahabharat-research/source/B01-adi.txt) lines 12003-12025",
+ "location": "The deep pool below the great banyan at dusk, orange sky going violet, river mist at knee height; the eighth birth.",
+ "status": "draft (claude, 2026-12-13); sai approves the scene list and grades",
+ "route_status": "proposed 2026-12-13; sai approves (decision A: AI only for establishing_wide, crowd, sky, water)",
+ "screen_direction": "Santanu LEFT facing right; Ganga RIGHT, first with her back to him facing the river, then turned to face left toward him with the river behind her. Santanu runs LEFT to RIGHT into the water.",
+ "scenes": [
+  {
+   "id": "08",
+   "title": "Kill It Not",
+   "lines": "12003-12025",
+   "verdict": "canon",
+   "dur_s": 90,
+   "world_code": "GNG",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "anchors": [
+    "E02-08-01",
+    "E02-08-02",
+    "E02-08-03",
+    "E02-08-04",
+    "E02-08-05",
+    "E02-08-06"
+   ]
+  }
+ ],
+ "acts": [
+  {
+   "name": "I. The eighth",
+   "from": "S01",
+   "to": "S05"
+  },
+  {
+   "name": "II. Kill it not",
+   "from": "S06",
+   "to": "S07"
+  },
+  {
+   "name": "III. I am Ganga",
+   "from": "S08",
+   "to": "S13"
+  }
+ ],
+ "shots": [
+  {
+   "id": "S01",
+   "scene": "08",
+   "dur": 7,
+   "chars": [
+    "@ganga",
+    "@shantanu"
+   ],
+   "beat": "hook",
+   "shot_type": "establishing_wide",
+   "panel": "eighth_child_dusk",
+   "camera": "Extreme wide, 24mm, slow push-in, dusk",
+   "lens_mm": 24,
+   "camera_move": "slow_push",
+   "action": "The eighth child: at dusk @ganga walks to the water with the white bundle; @shantanu follows far behind.",
+   "frame": "Dusk, orange sky behind the banyan, river mist; @ganga at right of centre at the water's edge with the white bundle, her back to us; @shantanu small at far left on the sand, following.",
+   "motion": [
+    "0-7s: slow push-in; she steps into the shallows; he stops at the edge of the roots."
+   ],
+   "sound": "Low drone; crows going home (FS-661261); the river (FS-251655).",
+   "dialogue": [],
+   "grade": "A",
+   "route": "ai",
+   "route_note": "Dusk sky and river plate (establishing wide): image-to-video from our L_Ganga render. Both figures are 3D, composited.",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "ref": "",
+   "canon": {
+    "lines": "12003-12004",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "GNG",
+    "at": "water",
+    "stage": {
+     "@ganga": "water",
+     "@shantanu": "left"
+    }
+   }
+  },
+  {
+   "id": "S02",
+   "scene": "08",
+   "dur": 6,
+   "chars": [
+    "@ganga"
+   ],
+   "beat": "setup",
+   "shot_type": "close_up",
+   "panel": "as_before_smiling",
+   "camera": "Close-up profile, 85mm, locked",
+   "lens_mm": 85,
+   "camera_move": "locked",
+   "action": "@ganga lifts the bundle a little over the water, smiling as before.",
+   "frame": "Close-up of @ganga in profile facing right, dusk orange on her face, the faint private smile; at the bottom of frame the edge of the white cloth raised over the water. No infant face.",
+   "motion": [
+    "0-6s: she raises the bundle a hand's breadth; the smile does not change."
+   ],
+   "sound": "The drone; water lapping.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "ref": "",
+   "canon": {
+    "lines": "12003-12004",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "GNG",
+    "at": "water",
+    "stage": {
+     "@ganga": "water"
+    }
+   }
+  },
+  {
+   "id": "S03",
+   "scene": "08",
+   "dur": 6,
+   "chars": [
+    "@shantanu"
+   ],
+   "beat": "twist",
+   "shot_type": "close_up",
+   "panel": "he_decides",
+   "camera": "Close-up, 85mm, slow push-in",
+   "lens_mm": 85,
+   "camera_move": "slow_push",
+   "action": "@shantanu's sorrowful face hardens: this time he will not keep silent.",
+   "frame": "Close-up of @shantanu at left of centre facing right, dusk light on him, eyes wet; his jaw sets.",
+   "motion": [
+    "0-4s: push-in; he breathes in.",
+    "4-6s: his eyes lift and fix on her."
+   ],
+   "sound": "Drone rising.",
+   "dialogue": [],
+   "grade": "S",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "ref": "",
+   "canon": {
+    "lines": "12004-12006",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "GNG",
+    "at": "left",
+    "stage": {
+     "@shantanu": "left"
+    }
+   }
+  },
+  {
+   "id": "S04",
+   "scene": "08",
+   "dur": 8,
+   "chars": [
+    "@shantanu"
+   ],
+   "beat": "accident",
+   "shot_type": "wide",
+   "panel": "shantanu_runs",
+   "camera": "Wide, 35mm, tracking with him",
+   "lens_mm": 35,
+   "camera_move": "track",
+   "action": "@shantanu runs into the shallows after her.",
+   "frame": "Wide, camera tracking with @shantanu as he splashes through knee-deep water LEFT to RIGHT, his plum uttariya darkening with water, one hand reaching; spray gold in the dusk light.",
+   "motion": [
+    "0-6s: he runs; spray flies.",
+    "6-8s: he slows, the water dragging at him."
+   ],
+   "sound": "Splashing (FS-826884), hard breath, drone rising.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "ref": "",
+   "canon": {
+    "lines": "12005-12006",
+    "verdict": "dramatised"
+   },
+   "blockout": {
+    "set": "GNG",
+    "at": "water",
+    "stage": {
+     "@shantanu": "water"
+    }
+   }
+  },
+  {
+   "id": "S05",
+   "scene": "08",
+   "dur": 5,
+   "chars": [
+    "@shantanu",
+    "@ganga"
+   ],
+   "beat": "setup",
+   "shot_type": "two_shot",
+   "panel": "an_arms_length",
+   "camera": "Two-shot, 50mm, locked",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "@shantanu stops an arm's length behind @ganga; she holds still, the bundle against her.",
+   "frame": "Two-shot in the water, both faces inside the centre band: @shantanu at left facing right, chest heaving; @ganga at right, still with her back half to him, the white bundle against her shoulder.",
+   "motion": [
+    "0-5s: he stops; the ripples from his run reach her and pass."
+   ],
+   "sound": "Ripples; his breath.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "ref": "",
+   "canon": {
+    "lines": "12005-12006",
+    "verdict": "dramatised"
+   },
+   "blockout": {
+    "set": "GNG",
+    "at": "two_shot",
+    "stage": {
+     "@shantanu": "left",
+     "@ganga": "right"
+    }
+   }
+  },
+  {
+   "id": "S06",
+   "scene": "08",
+   "dur": 8,
+   "chars": [
+    "@shantanu"
+   ],
+   "beat": "twist",
+   "shot_type": "close_up",
+   "panel": "kill_it_not",
+   "camera": "Close-up, 85mm, locked",
+   "lens_mm": 85,
+   "camera_move": "locked",
+   "action": "@shantanu breaks his promise: 'Kill it not! Who art thou and whose? Why dost thou kill thy own children?'",
+   "frame": "Close-up of @shantanu at frame centre facing right, wet, sorrowful and fierce at once, dusk orange on his face.",
+   "motion": [
+    "0-8s: he speaks; his voice cracks on 'children'."
+   ],
+   "sound": "Silence under the voice.",
+   "dialogue": [
+    {
+     "who": "@shantanu",
+     "line": "Kill it not! Who art thou and whose? Why dost thou kill thy own children?",
+     "lang": "hi",
+     "lines": "12006-12007",
+     "on_screen": true
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "ref": "",
+   "canon": {
+    "lines": "12006-12007",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "GNG",
+    "at": "left",
+    "stage": {
+     "@shantanu": "left"
+    }
+   }
+  },
+  {
+   "id": "S07",
+   "scene": "08",
+   "dur": 6,
+   "chars": [
+    "@shantanu",
+    "@ganga"
+   ],
+   "beat": "twist",
+   "shot_type": "over_the_shoulder",
+   "panel": "murderess",
+   "camera": "Over-the-shoulder from Ganga onto Santanu, 50mm, locked",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "@shantanu cries out: 'Murderess of thy sons, the load of thy sins is great!'",
+   "frame": "Over @ganga's wet shoulder and loose hair (frame right, soft) onto @shantanu at left of centre facing right, arm flung toward the bundle.",
+   "motion": [
+    "0-5s: he speaks.",
+    "5-6s: one drum hit on the last word; he stands shaking."
+   ],
+   "sound": "One drum hit on 'great' (FS-624844).",
+   "dialogue": [
+    {
+     "who": "@shantanu",
+     "line": "Murderess of thy sons, the load of thy sins is great!",
+     "lang": "hi",
+     "lines": "12007-12008",
+     "on_screen": true
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "ref": "",
+   "canon": {
+    "lines": "12007-12008",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "GNG",
+    "at": "two_shot",
+    "stage": {
+     "@shantanu": "left",
+     "@ganga": "right"
+    }
+   }
+  },
+  {
+   "id": "S08",
+   "scene": "08",
+   "dur": 7,
+   "chars": [
+    "@ganga"
+   ],
+   "beat": "twist",
+   "shot_type": "medium",
+   "panel": "she_turns",
+   "camera": "Locked symmetrical medium, 35mm",
+   "lens_mm": 35,
+   "camera_move": "locked",
+   "action": "@ganga turns to face him, calm: 'I shall not destroy this child of thine. But according to our agreement, the period of my stay with thee is at an end.'",
+   "frame": "Locked symmetrical medium: @ganga centred, now facing left toward him and the camera, the white bundle safe in her arms, the dark river behind her.",
+   "motion": [
+    "0-3s: she turns, unhurried.",
+    "3-7s: she speaks, gentle and final."
+   ],
+   "sound": "The drone drops to a hush.",
+   "dialogue": [
+    {
+     "who": "@ganga",
+     "line": "I shall not destroy this child of thine. But according to our agreement, the period of my stay with thee is at an end.",
+     "lang": "hi",
+     "lines": "12010-12011",
+     "on_screen": true
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "ref": "",
+   "canon": {
+    "lines": "12008-12011",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "GNG",
+    "at": "centre",
+    "stage": {
+     "@ganga": "centre"
+    }
+   }
+  },
+  {
+   "id": "S09",
+   "scene": "08",
+   "dur": 9,
+   "chars": [
+    "@ganga"
+   ],
+   "beat": "payoff",
+   "shot_type": "wide",
+   "panel": "i_am_ganga",
+   "camera": "Locked symmetrical wide, 35mm",
+   "lens_mm": 35,
+   "camera_move": "locked",
+   "action": "The river rises behind her in a still silver arch: 'I am Ganga, the daughter of Jahnu.'",
+   "frame": "Locked symmetrical wide: @ganga centred, waist-deep, the river lifting behind her into a still silver arch of water and light, her white silk flowing like water, her aquamarine veil-scarf spreading on the surface. The light is on the water around her, never on her skin.",
+   "motion": [
+    "0-5s: the water rises behind her into the arch.",
+    "5-9s: she speaks; the arch holds, shimmering."
+   ],
+   "sound": "Water rising (FS-760050); a deep harmonic chord (FS-436421).",
+   "dialogue": [
+    {
+     "who": "@ganga",
+     "line": "I am Ganga, the daughter of Jahnu.",
+     "lang": "hi",
+     "lines": "12011-12012",
+     "on_screen": true
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "ref": "",
+   "canon": {
+    "lines": "12011-12013",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "GNG",
+    "at": "centre",
+    "stage": {
+     "@ganga": "centre"
+    }
+   }
+  },
+  {
+   "id": "S10",
+   "scene": "08",
+   "dur": 7,
+   "chars": [
+    "@shantanu"
+   ],
+   "beat": "reaction",
+   "shot_type": "close_up",
+   "panel": "he_knows_her",
+   "camera": "Close-up, 85mm, locked",
+   "lens_mm": 85,
+   "camera_move": "locked",
+   "action": "@shantanu sinks to his knees in the water, staring up at her.",
+   "frame": "Close-up of @shantanu at left of centre, lower in frame now, facing right and up; silver light from the arch on his wet face; his anger gone to awe.",
+   "motion": [
+    "0-4s: his knees give; he sinks into the water.",
+    "4-7s: he stares up, lips parted."
+   ],
+   "sound": "The chord holds; water.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "ref": "",
+   "canon": {
+    "lines": "12011-12013",
+    "verdict": "dramatised"
+   },
+   "blockout": {
+    "set": "GNG",
+    "at": "water",
+    "stage": {
+     "@shantanu": "water"
+    }
+   }
+  },
+  {
+   "id": "S11",
+   "scene": "08",
+   "dur": 8,
+   "chars": [
+    "@shantanu",
+    "@ganga"
+   ],
+   "beat": "twist",
+   "shot_type": "over_the_shoulder",
+   "panel": "the_vasus_freed",
+   "camera": "Over-the-shoulder from Santanu onto Ganga, 50mm, locked",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "@ganga tells him the seven were the Vasus under Vasishtha's curse, and she has freed them.",
+   "frame": "Over @shantanu's wet shoulder and crown (frame left, soft) onto @ganga at right of centre, the silver arch settling behind her, the bundle in her arms.",
+   "motion": [
+    "0-8s: she speaks; behind her, seven faint lights show for a moment in the arch and fade."
+   ],
+   "sound": "Drone; river.",
+   "dialogue": [
+    {
+     "who": "@ganga",
+     "line": "The eight illustrious Vasus had, from Vasishtha's curse, to assume human forms. I have thus freed them from the curse of the Rishi Apava.",
+     "lang": "hi",
+     "lines": "12013-12022",
+     "on_screen": true
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "ref": "",
+   "canon": {
+    "lines": "12013-12022",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "GNG",
+    "at": "two_shot",
+    "stage": {
+     "@shantanu": "left",
+     "@ganga": "right"
+    }
+   }
+  },
+  {
+   "id": "S12",
+   "scene": "08",
+   "dur": 7,
+   "chars": [
+    "@ganga"
+   ],
+   "beat": "payoff",
+   "shot_type": "medium",
+   "panel": "gangadatta",
+   "camera": "Medium, 50mm, slow push-in",
+   "lens_mm": 50,
+   "camera_move": "slow_push",
+   "action": "@ganga holds the child out a little toward him: 'Rear thou this child of rigid vows. And let this child be called Gangadatta.'",
+   "frame": "Medium of @ganga centred, facing left, the white bundle held out a little toward frame left, then drawn back to her breast as she looks down at it.",
+   "motion": [
+    "0-4s: she holds the bundle out a little.",
+    "4-7s: she says the name and draws it back, looking down."
+   ],
+   "sound": "Drone; the river softening.",
+   "dialogue": [
+    {
+     "who": "@ganga",
+     "line": "Rear thou this child of rigid vows. And let this child be called Gangadatta.",
+     "lang": "hi",
+     "lines": "12023-12025",
+     "on_screen": true
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "ref": "",
+   "canon": {
+    "lines": "12022-12025",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "GNG",
+    "at": "centre",
+    "stage": {
+     "@ganga": "centre"
+    }
+   }
+  },
+  {
+   "id": "S13",
+   "scene": "08",
+   "dur": 6,
+   "chars": [
+    "@ganga"
+   ],
+   "beat": "payoff",
+   "shot_type": "insert",
+   "panel": "eighth_hand",
+   "camera": "Insert, 100mm, locked",
+   "lens_mm": 100,
+   "camera_move": "locked",
+   "action": "The eighth child's small hand, inside white cloth, closes on @ganga's finger.",
+   "frame": "Insert at frame centre: a tiny hand just showing from the white cloth, gripping @ganga's finger with its thin gold ring; a faint white-gold glow in the small palm (the eighth flame from sc02).",
+   "motion": [
+    "0-4s: the hand grips.",
+    "4-6s: the glow pulses once."
+   ],
+   "sound": "One soft bell, held (FS-671260).",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "ref": "",
+   "canon": {
+    "lines": "12023-12025",
+    "verdict": "dramatised"
+   },
+   "blockout": {
+    "set": "GNG",
+    "at": "water",
+    "stage": {
+     "@ganga": "water"
+    }
+   }
+  }
+ ]
+}

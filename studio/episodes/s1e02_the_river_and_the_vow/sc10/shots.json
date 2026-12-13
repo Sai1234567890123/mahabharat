@@ -1,0 +1,529 @@
+{
+ "episode": "s1e02_the_river_and_the_vow_sc10",
+ "title": "The River and the Vow: The River Runs Shallow (Scene 10)",
+ "runtime_s": 85,
+ "aspect": "16:9 with 2.39:1 letterbox; subject inside the 9:16 centre band for Shorts",
+ "source": "Ganguli, Adi Parva (mahabharat-research/source/B01-adi.txt) lines 12161-12232",
+ "location": "Montage of Santanu's reign (Hastinapura sacrifice, the peaceful kingdom); then, years later, a narrower stretch of the Ganga in the royal forest at midday, the river suddenly low over pale stones, and upstream a young archer on a rock before the held water.",
+ "status": "draft (claude, 2026-12-13); sai approves the scene list and grades",
+ "route_status": "proposed 2026-12-13; sai approves (decision A: AI only for establishing_wide, crowd, sky, water)",
+ "screen_direction": "The river flows RIGHT to LEFT. Santanu LEFT, downstream, facing right; Devavrata RIGHT, upstream, facing left. Santanu moves LEFT to RIGHT along the bank.",
+ "scenes": [
+  {
+   "id": "10",
+   "title": "The River Runs Shallow",
+   "lines": "12161-12232",
+   "verdict": "dramatised",
+   "dur_s": 85,
+   "world_code": "GNG",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "anchors": [
+    "E02-10-01",
+    "E02-10-02",
+    "E02-10-03",
+    "E02-10-04",
+    "E02-10-05",
+    "E02-10-06"
+   ]
+  }
+ ],
+ "acts": [
+  {
+   "name": "I. The just king",
+   "from": "S01",
+   "to": "S02"
+  },
+  {
+   "name": "II. The held river",
+   "from": "S03",
+   "to": "S09"
+  },
+  {
+   "name": "III. The son who hides",
+   "from": "S10",
+   "to": "S13"
+  }
+ ],
+ "shots": [
+  {
+   "id": "S01",
+   "scene": "10",
+   "dur": 8,
+   "chars": [
+    "@shantanu"
+   ],
+   "beat": "transition",
+   "shot_type": "medium",
+   "panel": "the_just_king",
+   "camera": "Medium, 35mm, slow track (painted montage)",
+   "lens_mm": 35,
+   "camera_move": "track",
+   "action": "@shantanu, king of kings, pours an offering at a sacrifice in Hastinapura.",
+   "frame": "Medium, warm painted light: @shantanu at frame centre before a square brick fire-altar, facing right, pouring ghee from a wooden ladle; priests soft behind him. Grey begins at his temples.",
+   "motion": [
+    "0-8s: slow track; the flames lift as the ghee falls."
+   ],
+   "sound": "Warm drone, distant chant (FS-553453), Vyasa VO.",
+   "dialogue": [
+    {
+     "who": "@vyasa",
+     "line": "While Santanu ruled the earth, no deer, boars, birds, or other animals were needlessly slain.",
+     "lang": "hi",
+     "lines": "12194-12196",
+     "on_screen": false
+    }
+   ],
+   "grade": "C",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "ref": "",
+   "canon": {
+    "lines": "12161-12205",
+    "verdict": "dramatised"
+   },
+   "blockout": {
+    "set": "HST",
+    "at": "centre",
+    "stage": {
+     "@shantanu": "centre"
+    }
+   }
+  },
+  {
+   "id": "S02",
+   "scene": "10",
+   "dur": 7,
+   "chars": [],
+   "beat": "transition",
+   "shot_type": "establishing_wide",
+   "panel": "the_peaceful_kingdom",
+   "camera": "Extreme wide, 24mm, slow lateral drift (painted montage)",
+   "lens_mm": 24,
+   "camera_move": "track",
+   "action": "The kingdom at peace: deer graze unafraid by the river road; a village sleeps under the stars.",
+   "frame": "Painted extreme wide: a river road at dawn with deer grazing unafraid at centre, dissolving to a thatched river village asleep under stars.",
+   "motion": [
+    "0-4s: deer by the road; one lifts its head and grazes on.",
+    "4-7s: dissolve to the sleeping village."
+   ],
+   "sound": "Birdsong, then night insects; the drone.",
+   "dialogue": [],
+   "grade": "C",
+   "route": "ai",
+   "route_note": "Two painted landscape plates (establishing wide), image-to-video from our own painted key frames; deer are 3D, composited.",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "ref": "",
+   "canon": {
+    "lines": "12177-12202",
+    "verdict": "dramatised"
+   },
+   "blockout": {
+    "set": "GNG",
+    "at": "background",
+    "stage": {}
+   }
+  },
+  {
+   "id": "S03",
+   "scene": "10",
+   "dur": 6,
+   "chars": [
+    "@shantanu"
+   ],
+   "beat": "setup",
+   "shot_type": "wide",
+   "panel": "chasing_the_deer",
+   "camera": "Wide, 35mm, tracking",
+   "lens_mm": 35,
+   "camera_move": "track",
+   "action": "Years later, @shantanu runs along the riverbank after a deer he has struck.",
+   "frame": "Wide, midday forest light: @shantanu on foot moving LEFT to RIGHT along a narrow stretch of the Ganga, horn bow in his left hand, eyes on the deer's tracks; the deer is out of frame ahead.",
+   "motion": [
+    "0-6s: track with him along the bank, upstream."
+   ],
+   "sound": "Footsteps on stones (FS-252802); his breath.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "ref": "",
+   "canon": {
+    "lines": "12217-12218",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "GNG",
+    "at": "left",
+    "stage": {
+     "@shantanu": "left"
+    }
+   }
+  },
+  {
+   "id": "S04",
+   "scene": "10",
+   "dur": 6,
+   "chars": [
+    "@shantanu"
+   ],
+   "beat": "accident",
+   "shot_type": "medium",
+   "panel": "river_shallow",
+   "camera": "Medium, 35mm, locked",
+   "lens_mm": 35,
+   "camera_move": "locked",
+   "action": "@shantanu stops: the great river has gone shallow over pale stones.",
+   "frame": "Medium: @shantanu at left of centre facing right, stopped on the bank; at his feet the water strangely low over pale stones, small fish flapping in thin pools.",
+   "motion": [
+    "0-3s: he stops.",
+    "3-6s: he looks down at the low water, then upstream."
+   ],
+   "sound": "The river's sound oddly faint (FS-132048).",
+   "dialogue": [],
+   "grade": "B",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "ref": "",
+   "canon": {
+    "lines": "12218-12219",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "GNG",
+    "at": "left",
+    "stage": {
+     "@shantanu": "left"
+    }
+   }
+  },
+  {
+   "id": "S05",
+   "scene": "10",
+   "dur": 5,
+   "chars": [
+    "@shantanu"
+   ],
+   "beat": "setup",
+   "shot_type": "close_up",
+   "panel": "why_so_low",
+   "camera": "Close-up, 85mm, locked",
+   "lens_mm": 85,
+   "camera_move": "locked",
+   "action": "@shantanu wonders why the first of rivers runs so low.",
+   "frame": "Close-up of @shantanu at frame centre facing right, brows drawn, squinting upstream into the light.",
+   "motion": [
+    "0-5s: he looks upstream; a faint roar reaches him."
+   ],
+   "sound": "A low roar begins far upstream.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "ref": "",
+   "canon": {
+    "lines": "12219-12221",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "GNG",
+    "at": "left",
+    "stage": {
+     "@shantanu": "left"
+    }
+   }
+  },
+  {
+   "id": "S06",
+   "scene": "10",
+   "dur": 9,
+   "chars": [
+    "@devavrata"
+   ],
+   "beat": "twist",
+   "shot_type": "water",
+   "panel": "the_held_river",
+   "camera": "Extreme wide, 24mm, slow push-in upstream",
+   "lens_mm": 24,
+   "camera_move": "slow_push",
+   "action": "Upstream, the river is held back where a celestial weapon stands across the flow; a youth stands on a rock beside it.",
+   "frame": "Narrow river gorge: a curved barrier of white-gold light across the water, the river piled up behind it in a glassy bulge, spray in the sun; @devavrata small on a rock at the RIGHT bank, inside the centre band.",
+   "motion": [
+    "0-5s: push-in toward the barrier; spray drifts.",
+    "5-9s: light pulses along the barrier."
+   ],
+   "sound": "Roar of held water (FS-760050); a humming tone in the barrier.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "ai",
+   "route_note": "River and spray plate (water): image-to-video from our Unreal render of the arrow-dam set. The barrier glow is our 2D FX and Devavrata is 3D, both composited on top.",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "ref": "",
+   "canon": {
+    "lines": "12221-12226",
+    "verdict": "dramatised"
+   },
+   "blockout": {
+    "set": "GNG",
+    "at": "water",
+    "stage": {
+     "@devavrata": "right"
+    }
+   }
+  },
+  {
+   "id": "S07",
+   "scene": "10",
+   "dur": 8,
+   "chars": [
+    "@devavrata"
+   ],
+   "beat": "payoff",
+   "shot_type": "medium",
+   "panel": "devavrata_holds_the_river",
+   "camera": "Medium close, 50mm, slow quarter orbit",
+   "lens_mm": 50,
+   "camera_move": "orbit",
+   "action": "@devavrata holds the river with his weapon, bow drawn, calm.",
+   "frame": "Medium close of @devavrata on the rock at frame centre, facing left, the tall black silver-banded bow at full draw, a last arrow glowing white-gold; high hair knot and white uttariya lifted by the spray-wind; the held water towering behind him.",
+   "motion": [
+    "0-5s: quarter orbit round him at full draw.",
+    "5-8s: he looses; the arrow streaks into the barrier."
+   ],
+   "sound": "Bowstring creak (FS-141580), release (FS-534940), thrum.",
+   "dialogue": [],
+   "grade": "S",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "ref": "",
+   "canon": {
+    "lines": "12222-12224",
+    "verdict": "dramatised"
+   },
+   "blockout": {
+    "set": "GNG",
+    "at": "right",
+    "stage": {
+     "@devavrata": "right"
+    }
+   }
+  },
+  {
+   "id": "S08",
+   "scene": "10",
+   "dur": 6,
+   "chars": [],
+   "beat": "payoff",
+   "shot_type": "insert",
+   "panel": "the_weapon_holds",
+   "camera": "Insert, 100mm, locked",
+   "lens_mm": 100,
+   "camera_move": "locked",
+   "action": "The arrow joins the barrier; the light pulses along it and the held water shudders.",
+   "frame": "Insert at frame centre: the glowing barrier where the new arrow strikes in, white-gold light running along it in both directions, water pressing glassy behind it.",
+   "motion": [
+    "0-2s: the arrow strikes into the barrier.",
+    "2-6s: a pulse of light runs along it; the water shudders and holds."
+   ],
+   "sound": "Thrum; the humming tone rises a step.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "ref": "",
+   "canon": {
+    "lines": "12223-12226",
+    "verdict": "dramatised"
+   },
+   "blockout": {
+    "set": "GNG",
+    "at": "water",
+    "stage": {}
+   }
+  },
+  {
+   "id": "S09",
+   "scene": "10",
+   "dur": 6,
+   "chars": [
+    "@shantanu"
+   ],
+   "beat": "reaction",
+   "shot_type": "close_up",
+   "panel": "the_king_wonders",
+   "camera": "Close-up, 85mm, locked",
+   "lens_mm": 85,
+   "camera_move": "locked",
+   "action": "@shantanu stares at the held river and the youth, astonished.",
+   "frame": "Close-up of @shantanu at left of centre facing right, spray light flickering on his face, mouth slightly open.",
+   "motion": [
+    "0-6s: he takes a step forward and stops, staring."
+   ],
+   "sound": "Held-water roar.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "ref": "",
+   "canon": {
+    "lines": "12224-12226",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "GNG",
+    "at": "left",
+    "stage": {
+     "@shantanu": "left"
+    }
+   }
+  },
+  {
+   "id": "S10",
+   "scene": "10",
+   "dur": 6,
+   "chars": [
+    "@devavrata",
+    "@shantanu"
+   ],
+   "beat": "twist",
+   "shot_type": "over_the_shoulder",
+   "panel": "son_knows_father",
+   "camera": "Over-the-shoulder from Devavrata onto Shantanu, 85mm, rack focus",
+   "lens_mm": 85,
+   "camera_move": "locked",
+   "action": "The youth sees his father and knows him at once; the king does not know his son.",
+   "frame": "Over @devavrata's shoulder and high knot (frame right, soft) onto @shantanu far down the bank at left of centre, shading his eyes.",
+   "motion": [
+    "0-6s: rack focus from @devavrata's ear to @shantanu's face."
+   ],
+   "sound": "The roar softens.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "ref": "",
+   "canon": {
+    "lines": "12226-12230",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "GNG",
+    "at": "two_shot",
+    "stage": {
+     "@devavrata": "right",
+     "@shantanu": "left"
+    }
+   }
+  },
+  {
+   "id": "S11",
+   "scene": "10",
+   "dur": 5,
+   "chars": [
+    "@devavrata"
+   ],
+   "beat": "reaction",
+   "shot_type": "close_up",
+   "panel": "he_does_not_call",
+   "camera": "Close-up, 85mm, locked",
+   "lens_mm": 85,
+   "camera_move": "locked",
+   "action": "@devavrata's face: recognition, a breath, and a choice not to call out.",
+   "frame": "Close-up of @devavrata at right of centre facing left, clear dark eyes on his father; the barrier light on one side of his face.",
+   "motion": [
+    "0-3s: recognition; his lips part.",
+    "3-5s: he closes them and lowers the bow."
+   ],
+   "sound": "Silence under the roar.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "ref": "",
+   "canon": {
+    "lines": "12229-12231",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "GNG",
+    "at": "right",
+    "stage": {
+     "@devavrata": "right"
+    }
+   }
+  },
+  {
+   "id": "S12",
+   "scene": "10",
+   "dur": 6,
+   "chars": [
+    "@devavrata"
+   ],
+   "beat": "twist",
+   "shot_type": "medium",
+   "panel": "the_illusion",
+   "camera": "Medium, 50mm, locked",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "@devavrata lifts a hand and a veil of shimmering mist rolls over him and the rock.",
+   "frame": "Medium of @devavrata on the rock at frame centre, facing left, one hand raised; a veil of shimmering mist rolls in from the water and covers him.",
+   "motion": [
+    "0-2s: his hand lifts.",
+    "2-6s: the mist rolls over him and the rock."
+   ],
+   "sound": "A whisper of wind (FS-711106).",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "ref": "",
+   "canon": {
+    "lines": "12230-12232",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "GNG",
+    "at": "right",
+    "stage": {
+     "@devavrata": "right"
+    }
+   }
+  },
+  {
+   "id": "S13",
+   "scene": "10",
+   "dur": 7,
+   "chars": [
+    "@shantanu"
+   ],
+   "beat": "payoff",
+   "shot_type": "wide",
+   "panel": "the_vanishing",
+   "camera": "Wide, 35mm, locked",
+   "lens_mm": 35,
+   "camera_move": "locked",
+   "action": "The mist clears: the rock is empty and the river runs again; @shantanu stands alone.",
+   "frame": "Wide: @shantanu at left of centre on the bank, small, facing right toward the empty rock; the barrier gone; the river surging back over the pale stones from right to left.",
+   "motion": [
+    "0-3s: the mist thins: empty rock.",
+    "3-7s: the river floods back over the stones toward him; he does not move."
+   ],
+   "sound": "The river's full roar returns (FS-251655); the drone drops.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "ref": "",
+   "canon": {
+    "lines": "12231-12232",
+    "verdict": "dramatised"
+   },
+   "blockout": {
+    "set": "GNG",
+    "at": "left",
+    "stage": {
+     "@shantanu": "left"
+    }
+   }
+  }
+ ]
+}

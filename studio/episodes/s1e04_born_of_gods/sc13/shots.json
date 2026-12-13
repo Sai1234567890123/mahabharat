@@ -1,0 +1,636 @@
+{
+ "episode": "s1e04_born_of_gods_sc13",
+ "title": "Born of Gods: Indra's Son (Scene 13)",
+ "runtime_s": 85,
+ "aspect": "16:9 with 2.39:1 letterbox; subject inside the 9:16 centre band for Shorts",
+ "source": "Ganguli, Adi Parva (mahabharat-research/source/B01-adi.txt) lines 14462-14579",
+ "location": "Shatashringa: a bare rock shelf above the hermitage under the snow peaks, Kunti's thatched hut with its fire altar, then the hermitage slope under an evening sky full of unseen celestials. Bark cloth, thatch, clay and fire only.",
+ "status": "draft (claude, 2026-12-13); sai approves the scene list and grades",
+ "route_status": "proposed 2026-12-13; sai approves (decision A: AI only for establishing_wide, crowd, sky, water)",
+ "screen_direction": "Pandu LEFT facing right; Indra RIGHT, above, in light. In the hut Pandu LEFT, Kunti RIGHT.",
+ "scenes": [
+  {
+   "id": "13",
+   "title": "Indra's Son",
+   "lines": "14462-14579",
+   "verdict": "canon",
+   "dur_s": 85,
+   "world_code": "HIM",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "anchors": [
+    "E04-13-01",
+    "E04-13-02",
+    "E04-13-03",
+    "E04-13-04",
+    "E04-13-05"
+   ]
+  }
+ ],
+ "acts": [
+  {
+   "name": "I. A year on one leg",
+   "from": "S01",
+   "to": "S04"
+  },
+  {
+   "name": "II. Indra's promise",
+   "from": "S05",
+   "to": "S08"
+  },
+  {
+   "name": "III. The voice like clouds",
+   "from": "S09",
+   "to": "S15"
+  }
+ ],
+ "shots": [
+  {
+   "id": "S01",
+   "scene": "13",
+   "dur": 6,
+   "chars": [
+    "@pandu"
+   ],
+   "beat": "hook",
+   "shot_type": "close_up",
+   "panel": "how_to_win_indra",
+   "camera": "Close-up, 85mm, slow push-in",
+   "lens_mm": 85,
+   "camera_move": "slow_push",
+   "action": "@pandu looks up at the peaks and resolves to win from Indra, chief of the gods, a son greater than all.",
+   "frame": "Close-up of @pandu at frame left facing right, pale ivory-fair, matted locks, bark cloth, evening light on his face; the snow peaks soft behind him.",
+   "motion": [
+    "0-6s: camera eases in; his eyes lift toward the summit and settle."
+   ],
+   "sound": "Evening wind; a fire altar crackles behind.",
+   "dialogue": [
+    {
+     "who": "@pandu",
+     "line": "Gratifying Indra with my asceticism, I shall obtain from him a son of great strength.",
+     "lang": "hi",
+     "lines": "14467-14468",
+     "on_screen": false
+    }
+   ],
+   "grade": "B",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "ref": "",
+   "canon": {
+    "lines": "14462-14471",
+    "verdict": "canon",
+    "note": "Inner voice, trimmed from 14465-14468."
+   },
+   "blockout": {
+    "set": "HIM",
+    "at": "left",
+    "stage": {
+     "@pandu": "left"
+    }
+   }
+  },
+  {
+   "id": "S02",
+   "scene": "13",
+   "dur": 5,
+   "chars": [
+    "@pandu",
+    "@kunti"
+   ],
+   "beat": "setup",
+   "shot_type": "two_shot",
+   "panel": "a_vow_for_a_year",
+   "camera": "Two-shot, 50mm, locked, Pandu left, Kunti right",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "Having taken counsel with the rishis, @pandu asks @kunti to keep an auspicious vow for a full year; she bows and lights a lamp.",
+   "frame": "Outside Kunti's hut at dusk: @pandu at frame left, @kunti at frame right with a small clay lamp, bowing her head; two old rishis in bark cloth soft in the background.",
+   "motion": [
+    "0-3s: he speaks quietly.",
+    "3-5s: she bows and kindles the lamp."
+   ],
+   "sound": "Fire altar; low voices of rishis behind.",
+   "dialogue": [],
+   "grade": "C",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "ref": "",
+   "canon": {
+    "lines": "14475-14477",
+    "verdict": "dramatised",
+    "note": "The counsel and the command are narrated (14475-14477); staged without dialogue."
+   },
+   "blockout": {
+    "set": "HIM",
+    "at": "two_shot",
+    "stage": {
+     "@pandu": "left",
+     "@kunti": "right"
+    }
+   }
+  },
+  {
+   "id": "S03",
+   "scene": "13",
+   "dur": 6,
+   "chars": [
+    "@pandu"
+   ],
+   "beat": "setup",
+   "shot_type": "wide",
+   "panel": "one_leg_a_year",
+   "camera": "Wide, 35mm, locked time-lapse",
+   "lens_mm": 35,
+   "camera_move": "locked",
+   "action": "From morning to evening @pandu stands upon one leg, rapt in meditation, and the seasons turn around him.",
+   "frame": "Wide: @pandu at frame left of centre on the bare rock shelf, standing on one leg, palms joined overhead, facing right toward the peaks; sky and snow behind.",
+   "motion": [
+    "0-6s: locked time-lapse: the sun arcs, rain sweeps, snow comes and goes, flowers open and fall; he does not move."
+   ],
+   "sound": "Wind through the seasons: rain, snow hush, spring birds.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "ref": "",
+   "canon": {
+    "lines": "14477-14479",
+    "verdict": "canon",
+    "note": "The time-lapse is our image of 'one full year' (14476)."
+   },
+   "blockout": {
+    "set": "HIM",
+    "at": "left",
+    "stage": {
+     "@pandu": "left"
+    }
+   }
+  },
+  {
+   "id": "S04",
+   "scene": "13",
+   "dur": 5,
+   "chars": [
+    "@pandu"
+   ],
+   "beat": "transition",
+   "shot_type": "insert",
+   "panel": "the_one_foot",
+   "camera": "Insert, 100mm, locked",
+   "lens_mm": 100,
+   "camera_move": "locked",
+   "action": "Frost, rain and petals pass over the rock around @pandu's one bare foot, which never moves.",
+   "frame": "Insert at ground level: one bare pale foot planted on grey rock at frame centre; frost forms round it, melts to rain, then petals drift across.",
+   "motion": [
+    "0-5s: frost, rain, petals in turn; the foot stays still."
+   ],
+   "sound": "Ice ticking, rain, then birdsong.",
+   "dialogue": [],
+   "grade": "C",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "ref": "",
+   "canon": {
+    "lines": "14477-14479",
+    "verdict": "dramatised"
+   },
+   "blockout": {
+    "set": "HIM",
+    "at": "ground",
+    "stage": {
+     "@pandu": "centre"
+    }
+   }
+  },
+  {
+   "id": "S05",
+   "scene": "13",
+   "dur": 5,
+   "chars": [
+    "@pandu",
+    "@indra"
+   ],
+   "beat": "accident",
+   "shot_type": "wide",
+   "panel": "the_clouds_part",
+   "camera": "Wide, 35mm, locked, low angle",
+   "lens_mm": 35,
+   "camera_move": "locked",
+   "action": "After a long time the clouds part above the shelf and @indra appears, high at frame right, in white-gold light.",
+   "frame": "Low angle wide: @pandu small at frame left, both feet now on the rock, looking up; at frame right above, the clouds open on @indra standing in white-gold light, pearl-and-ruby diadem, the thunderbolt held at rest, garland of celestial flowers.",
+   "motion": [
+    "0-2s: a soft roll of thunder; the clouds part.",
+    "2-5s: the light settles; Pandu lowers his raised leg."
+   ],
+   "sound": "A distant thunder roll that resolves into a chord.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "ref": "",
+   "canon": {
+    "lines": "14483-14484",
+    "verdict": "canon",
+    "note": "Ganguli says only that Indra 'approached Pandu' (14483-14484). No elephant: Airavata is not in this passage."
+   },
+   "blockout": {
+    "set": "HIM",
+    "at": "two_shot",
+    "stage": {
+     "@pandu": "left",
+     "@indra": "sky"
+    }
+   }
+  },
+  {
+   "id": "S06",
+   "scene": "13",
+   "dur": 8,
+   "chars": [
+    "@pandu",
+    "@indra"
+   ],
+   "beat": "payoff",
+   "shot_type": "over_the_shoulder",
+   "panel": "indra_promises",
+   "camera": "Over the shoulder, 50mm, locked, over Pandu's left shoulder up to Indra",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "@indra promises @pandu a son celebrated in the three worlds, the smiter of the wicked and the delight of friends.",
+   "frame": "Over @pandu's shoulder in soft focus at frame left, up to @indra at frame right in white-gold light, smiling before he speaks.",
+   "motion": [
+    "0-1s: Indra smiles.",
+    "1-8s: he speaks, calm and warm."
+   ],
+   "sound": "The chord holds; a low hum of light.",
+   "dialogue": [
+    {
+     "who": "@indra",
+     "line": "I shall give thee, O king, a son who will be celebrated all over the three worlds, the smiter of the wicked and the delight of friends.",
+     "lang": "hi",
+     "lines": "14484-14488",
+     "on_screen": true
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "ref": "",
+   "canon": {
+    "lines": "14483-14489",
+    "verdict": "canon",
+    "note": "Trimmed from 14484-14488."
+   },
+   "blockout": {
+    "set": "HIM",
+    "at": "two_shot",
+    "stage": {
+     "@pandu": "left",
+     "@indra": "right"
+    }
+   }
+  },
+  {
+   "id": "S07",
+   "scene": "13",
+   "dur": 4,
+   "chars": [
+    "@pandu"
+   ],
+   "beat": "reaction",
+   "shot_type": "medium",
+   "panel": "pandu_bows",
+   "camera": "Medium, 50mm, locked",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "@pandu bows to the ground; the white-gold light withdraws upward from the rock.",
+   "frame": "Medium of @pandu at frame left of centre bowing forehead to the rock, the white-gold light sliding up off him and out of frame top right.",
+   "motion": [
+    "0-2s: he bows.",
+    "2-4s: the light lifts away; the rock is grey again."
+   ],
+   "sound": "The chord fades to wind.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "ref": "",
+   "canon": {
+    "lines": "14489-14490",
+    "verdict": "dramatised",
+    "note": "The bow and the light's going are ours."
+   },
+   "blockout": {
+    "set": "HIM",
+    "at": "left",
+    "stage": {
+     "@pandu": "left"
+    }
+   }
+  },
+  {
+   "id": "S08",
+   "scene": "13",
+   "dur": 6,
+   "chars": [
+    "@pandu",
+    "@kunti"
+   ],
+   "beat": "setup",
+   "shot_type": "two_shot",
+   "panel": "thy_vow_hath_succeeded",
+   "camera": "Two-shot, 50mm, locked, Pandu left, Kunti right",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "In the hut @pandu tells @kunti that her vow has succeeded and Indra will give a son.",
+   "frame": "Inside the thatched hut by lamplight: @pandu at frame left kneeling, @kunti at frame right seated, her face lifting to him.",
+   "motion": [
+    "0-6s: he speaks; she smiles, then lowers her eyes."
+   ],
+   "sound": "Lamp, wind on thatch.",
+   "dialogue": [
+    {
+     "who": "@pandu",
+     "line": "O fortunate one, thy vow hath become successful. The lord of the celestials hath been gratified.",
+     "lang": "hi",
+     "lines": "14490-14492",
+     "on_screen": true
+    }
+   ],
+   "grade": "B",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "ref": "",
+   "canon": {
+    "lines": "14489-14499",
+    "verdict": "canon",
+    "note": "Trimmed from 14490-14499."
+   },
+   "blockout": {
+    "set": "HIM",
+    "at": "two_shot",
+    "stage": {
+     "@pandu": "left",
+     "@kunti": "right"
+    }
+   }
+  },
+  {
+   "id": "S09",
+   "scene": "13",
+   "dur": 6,
+   "chars": [
+    "@kunti"
+   ],
+   "beat": "accident",
+   "shot_type": "medium",
+   "panel": "kunti_invokes_sakra",
+   "camera": "Medium, 50mm, locked",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "@kunti invokes Sakra; a white light fills the hut and fades.",
+   "frame": "Medium of @kunti at frame centre seated in the hut, eyes closed, palms joined; a white light swells from frame right until the walls vanish in it, then ebbs.",
+   "motion": [
+    "0-2s: she closes her eyes.",
+    "2-5s: white light floods the hut.",
+    "5-6s: it fades."
+   ],
+   "sound": "A rising hum of light; silence.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "ref": "",
+   "canon": {
+    "lines": "14503-14505",
+    "verdict": "canon",
+    "note": "The begetting (14504-14505) is shown only as light: no figure, no touch (episode look checklist)."
+   },
+   "blockout": {
+    "set": "HIM",
+    "at": "centre",
+    "stage": {
+     "@kunti": "centre"
+    }
+   }
+  },
+  {
+   "id": "S10",
+   "scene": "13",
+   "dur": 6,
+   "chars": [
+    "@kunti",
+    "@arjuna"
+   ],
+   "beat": "payoff",
+   "shot_type": "close_up",
+   "panel": "arjuna_born",
+   "camera": "Close-up, 85mm, locked",
+   "lens_mm": 85,
+   "camera_move": "locked",
+   "action": "@kunti lies in the room with her newborn son @arjuna wrapped in white beside her.",
+   "frame": "Close-up: @kunti lying at frame right, turning her head toward the infant @arjuna at frame centre, wrapped in white cotton; a soft blue-white glow fading from the walls.",
+   "motion": [
+    "0-4s: she turns to the child.",
+    "4-6s: outside, the sky begins to speak; she lifts her eyes."
+   ],
+   "sound": "Light hum fading; the first deep word of the voice from the sky.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "ref": "",
+   "canon": {
+    "lines": "14505, 14530",
+    "verdict": "canon",
+    "note": "Arjuna is a locked hero: the infant variant waits on sai (episode open question 5)."
+   },
+   "blockout": {
+    "set": "HIM",
+    "at": "centre",
+    "stage": {
+     "@kunti": "right",
+     "@arjuna": "centre"
+    }
+   }
+  },
+  {
+   "id": "S11",
+   "scene": "13",
+   "dur": 8,
+   "chars": [],
+   "beat": "payoff",
+   "shot_type": "sky",
+   "panel": "voice_like_clouds",
+   "camera": "Extreme wide, 24mm, slow crane up",
+   "lens_mm": 24,
+   "camera_move": "crane_up",
+   "action": "A voice loud and deep as the clouds fills the whole sky over the hundred peaks.",
+   "frame": "Painted evening sky over the hundred peaks, great slow clouds lit gold from below; the hermitage tiny at frame bottom centre.",
+   "motion": [
+    "0-8s: crane up as the clouds roll on each phrase of the voice."
+   ],
+   "sound": "The great voice; invisible kettle-drums under it.",
+   "dialogue": [
+    {
+     "who": "VO (voice from the sky)",
+     "line": "This child of thine, O Kunti, will be equal unto Kartavirya in energy and Siva in prowess.",
+     "lang": "hi",
+     "lines": "14508-14509",
+     "on_screen": false
+    }
+   ],
+   "grade": "A",
+   "route": "ai",
+   "route_note": "Sky plate only, driven from our painted key frame of L_Himalaya; the hermitage at frame bottom is from our UE layout render. No hero on screen.",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "ref": "",
+   "canon": {
+    "lines": "14505-14509",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "HIM",
+    "at": "sky",
+    "stage": {}
+   }
+  },
+  {
+   "id": "S12",
+   "scene": "13",
+   "dur": 5,
+   "chars": [],
+   "beat": "payoff",
+   "shot_type": "sky",
+   "panel": "flowers_from_nowhere",
+   "camera": "Wide, 24mm, crane down through falling petals to the hermitage",
+   "lens_mm": 24,
+   "camera_move": "crane_down",
+   "action": "Invisible drums sound and the whole region is covered with flowers showered down by unseen hands.",
+   "frame": "Gold evening light; flowers of many colours falling out of an empty sky onto the thatched roofs and the slope at frame centre.",
+   "motion": [
+    "0-5s: crane down through the falling petals to the roofs."
+   ],
+   "sound": "Invisible drums, distant shouts of joy, wind full of petals.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Sky and falling-petal plate from our painted key frame; petals near camera and the roofs are 3D/FX on top.",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "ref": "",
+   "canon": {
+    "lines": "14533-14536",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "HIM",
+    "at": "sky",
+    "stage": {}
+   }
+  },
+  {
+   "id": "S13",
+   "scene": "13",
+   "dur": 5,
+   "chars": [],
+   "beat": "payoff",
+   "shot_type": "establishing_wide",
+   "panel": "lights_on_the_peaks",
+   "camera": "Extreme wide, 24mm, slow pan right across the summits",
+   "lens_mm": 24,
+   "camera_move": "pan",
+   "action": "The celestials come to honour the child: shown only as points of light settling on every summit and faint shining cars in the sky.",
+   "frame": "The hundred peaks at dusk; on each summit a small point of light kindles; faint shining outlines of chariots in the sky above; no figures.",
+   "motion": [
+    "0-5s: pan right as the lights kindle peak by peak."
+   ],
+   "sound": "Far singing in chorus, propitiatory chant, a harp-like melody.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Mountain and sky plate from our L_Himalaya layout render; the peak lights and chariot outlines are FX on top.",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "ref": "",
+   "canon": {
+    "lines": "14536-14576",
+    "verdict": "dramatised",
+    "note": "Ganguli lists Gandharvas, Apsaras, Adityas, Rudras, Nagas and rishis by name (14537-14574); we show them as lights, as the episode canon_check says."
+   },
+   "blockout": {
+    "set": "HIM",
+    "at": "sky",
+    "stage": {}
+   }
+  },
+  {
+   "id": "S14",
+   "scene": "13",
+   "dur": 5,
+   "chars": [],
+   "beat": "reaction",
+   "shot_type": "medium",
+   "panel": "only_the_rishis_see",
+   "camera": "Medium, 50mm, slow pan left along the faces",
+   "lens_mm": 50,
+   "camera_move": "pan",
+   "action": "Only the great rishis of the mountain see the celestials in their cars; they look up amazed.",
+   "frame": "Medium along three old rishis in bark cloth on the slope, faces lifted to frame right, lit by the light from the peaks; the shining chariot outlines faint above them.",
+   "motion": [
+    "0-5s: pan along their upturned, amazed faces."
+   ],
+   "sound": "Rishis' murmured blessings; wind.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "ref": "",
+   "canon": {
+    "lines": "14574-14578",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "HIM",
+    "at": "centre",
+    "stage": {}
+   }
+  },
+  {
+   "id": "S15",
+   "scene": "13",
+   "dur": 5,
+   "chars": [
+    "@pandu"
+   ],
+   "beat": "transition",
+   "shot_type": "medium",
+   "panel": "pandu_sees_nothing",
+   "camera": "Medium, 50mm, locked",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "@pandu looks where the rishis look and sees only sky; he smiles and turns toward Kunti's hut.",
+   "frame": "Medium of @pandu at frame left facing right, looking up past camera at an empty evening sky; the hut's lamplight warm at frame right.",
+   "motion": [
+    "0-3s: he searches the sky.",
+    "3-5s: he smiles and turns toward the hut."
+   ],
+   "sound": "Wind; the chant fades.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "ref": "",
+   "canon": {
+    "lines": "14574-14579",
+    "verdict": "dramatised",
+    "note": "Ganguli: 'only great Rishis ... and not others saw those celestials' (14574-14576). That Pandu sees nothing is our reading of that line."
+   },
+   "blockout": {
+    "set": "HIM",
+    "at": "left",
+    "stage": {
+     "@pandu": "left"
+    }
+   }
+  }
+ ]
+}

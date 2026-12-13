@@ -1,0 +1,517 @@
+{
+ "episode": "s1e03_three_princesses_three_sons_sc01",
+ "title": "Three Princesses, Three Sons: One Chariot to Varanasi (Scene 01)",
+ "runtime_s": 70,
+ "aspect": "16:9 with 2.39:1 letterbox; subject inside the 9:16 centre band for Shorts",
+ "source": "Ganguli, Adi Parva (mahabharat-research/source/B01-adi.txt) lines 12432-12480",
+ "location": "Hastinapura at dawn: white-marble palace terraces above the Ganga, the inner hall with carved sandstone pillars and lattice light, the courtyard, the east gate and the empty road east.",
+ "status": "draft (claude, 2026-12-13); sai approves the scene list and grades",
+ "route_status": "proposed 2026-12-13; sai approves (decision A: AI only for establishing_wide, crowd, sky, water)",
+ "screen_direction": "Satyavati LEFT facing right; Bhishma RIGHT facing left in the hall; his chariot exits LEFT to RIGHT (east, toward Kashi).",
+ "scenes": [
+  {
+   "id": "01",
+   "title": "One Chariot to Varanasi",
+   "lines": "12432-12459, 12471-12480",
+   "verdict": "canon + dramatised",
+   "dur_s": 70,
+   "world_code": "HST",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "anchors": [
+    "E03-01-01",
+    "E03-01-02",
+    "E03-01-03",
+    "E03-01-04"
+   ]
+  }
+ ],
+ "acts": [
+  {
+   "name": "I. The young king",
+   "from": "S01",
+   "to": "S05"
+  },
+  {
+   "name": "II. The command",
+   "from": "S06",
+   "to": "S08"
+  },
+  {
+   "name": "III. One chariot",
+   "from": "S09",
+   "to": "S12"
+  }
+ ],
+ "shots": [
+  {
+   "id": "S01",
+   "scene": "01",
+   "dur": 6,
+   "chars": [],
+   "beat": "hook",
+   "shot_type": "establishing_wide",
+   "panel": "hastinapura_dawn",
+   "camera": "Extreme wide, 24mm, slow crane down from sky to the palace terraces",
+   "lens_mm": 24,
+   "camera_move": "crane_down",
+   "action": "Hastinapura wakes: white-marble terraces stacked above the Ganga; one conch note from the palace.",
+   "frame": "Painted dawn over Hastinapura: tiered white-marble palace on terraces, gate arches dark against a peach sky, the Ganga a pale ribbon in haze, kadamba branches framing the foreground. The palace terrace sits in the centre band. No figure larger than 3 percent of frame.",
+   "motion": [
+    "0-4s: crane down through haze; birds cross left to right.",
+    "4-6s: settle on the palace terrace; a lamp-pillar still burning from the night."
+   ],
+   "sound": "Dawn birds, distant conch (FS-78974), dawn drone (FS-473854) enters, wind on the terraces (FS-653946).",
+   "dialogue": [
+    {
+     "who": "@vyasa",
+     "line": "After Chitrangada was slain, his successor Vichitravirya being a minor, Bhishma ruled the kingdom, placing himself under the command of Satyavati.",
+     "lang": "hi",
+     "lines": "12471-12473",
+     "on_screen": false
+    }
+   ],
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Drive from our Unreal L_Hastinapur layout render (depth + first frame, white-marble re-skin). No named character in frame; the terrace figures of S02 are 3D.",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "ref": "",
+   "canon": {
+    "lines": "12432-12459, 12471-12473",
+    "verdict": "dramatised",
+    "note": "Recap of Chitrangada's death (12451-12455) is told only by the VO; nothing of the Gandharva fight is shown."
+   },
+   "blockout": {
+    "set": "HST",
+    "at": "background",
+    "stage": {}
+   }
+  },
+  {
+   "id": "S02",
+   "scene": "01",
+   "dur": 6,
+   "chars": [
+    "@vichitravirya",
+    "@bhishma"
+   ],
+   "beat": "setup",
+   "shot_type": "wide",
+   "panel": "terrace_practice",
+   "camera": "Wide, 35mm, slow track left to right along the terrace",
+   "lens_mm": 35,
+   "camera_move": "track",
+   "action": "@vichitravirya steps up to a straw target on the palace terrace, bow in hand, while @bhishma watches from a step behind.",
+   "frame": "Palace terrace in gold morning light: @vichitravirya (about eighteen, slim, orchid-lilac uttariya, cream dhoti, thin gold fillet, leather finger guard) at centre with a light bow; a straw target far frame right; @bhishma (Regent: about forty, very tall, short black beard, grey at the temples, white turban on a narrow gold diadem band) a step behind at frame left, arms folded.",
+   "motion": [
+    "0-6s: track slowly right as @vichitravirya walks to his mark and sets an arrow; @bhishma stays still."
+   ],
+   "sound": "Birds, soft footsteps on marble, the drone holds.",
+   "dialogue": [],
+   "grade": "C",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "ref": "",
+   "canon": {
+    "lines": "12437, 12455-12459",
+    "verdict": "dramatised",
+    "note": "Our staging of 'a mighty bowman' (12437) and 'adored ... Bhishma' (12457-12458)."
+   },
+   "blockout": {
+    "set": "HST",
+    "at": "centre",
+    "stage": {
+     "@vichitravirya": "centre",
+     "@bhishma": "left"
+    }
+   }
+  },
+  {
+   "id": "S03",
+   "scene": "01",
+   "dur": 5,
+   "chars": [
+    "@vichitravirya"
+   ],
+   "beat": "setup",
+   "shot_type": "medium",
+   "panel": "young_king_draws",
+   "camera": "Medium close-up, 50mm, locked",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "@vichitravirya draws the bow to his ear and looses.",
+   "frame": "Medium close-up of @vichitravirya in three-quarter view facing frame right, bow at full draw, eager bright eyes on the target, gold key light from frame right.",
+   "motion": [
+    "0-3s: he draws to the ear, holds a breath.",
+    "3-5s: he looses; the string snaps forward."
+   ],
+   "sound": "Bow release (FS-384918).",
+   "dialogue": [],
+   "grade": "B",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "ref": "",
+   "canon": {
+    "lines": "12437",
+    "verdict": "dramatised"
+   },
+   "blockout": {
+    "set": "HST",
+    "at": "centre",
+    "stage": {
+     "@vichitravirya": "centre"
+    }
+   }
+  },
+  {
+   "id": "S04",
+   "scene": "01",
+   "dur": 4,
+   "chars": [],
+   "beat": "payoff",
+   "shot_type": "insert",
+   "panel": "arrow_in_straw",
+   "camera": "Insert, 85mm, locked on the straw target",
+   "lens_mm": 85,
+   "camera_move": "locked",
+   "action": "The arrow strikes the centre of the straw target.",
+   "frame": "Insert: a round straw target bound with cord, centred; the arrow thuds into its heart and quivers.",
+   "motion": [
+    "0-1s: target still.",
+    "1-4s: the arrow arrives from frame left and quivers in the centre."
+   ],
+   "sound": "Arrow into straw (FS-534956).",
+   "dialogue": [],
+   "grade": "C",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "ref": "",
+   "canon": {
+    "lines": "12437",
+    "verdict": "dramatised"
+   },
+   "blockout": {
+    "set": "HST",
+    "at": "right",
+    "stage": {}
+   }
+  },
+  {
+   "id": "S05",
+   "scene": "01",
+   "dur": 6,
+   "chars": [
+    "@vichitravirya",
+    "@bhishma"
+   ],
+   "beat": "setup",
+   "shot_type": "two_shot",
+   "panel": "the_nod",
+   "camera": "Two-shot, 50mm, slow push-in",
+   "lens_mm": 50,
+   "camera_move": "slow_push",
+   "action": "@vichitravirya turns, smiling, to @bhishma, who gives one small approving nod: the boy has come of age.",
+   "frame": "Two-shot on the terrace: @vichitravirya at frame right turning back toward frame left, proud and smiling; @bhishma at frame left, arms folded, the faint start of a smile. Both inside the centre band.",
+   "motion": [
+    "0-3s: @vichitravirya turns to look at him.",
+    "3-6s: @bhishma nods once; camera eases in."
+   ],
+   "sound": "Birds; the drone warms.",
+   "dialogue": [
+    {
+     "who": "@vyasa",
+     "line": "When he saw that his brother attained to majority, Bhishma set his heart upon marrying Vichitravirya.",
+     "lang": "hi",
+     "lines": "12473-12475",
+     "on_screen": false
+    }
+   ],
+   "grade": "B",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "ref": "",
+   "canon": {
+    "lines": "12473-12475",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "HST",
+    "at": "two_shot",
+    "stage": {
+     "@vichitravirya": "right",
+     "@bhishma": "left"
+    }
+   }
+  },
+  {
+   "id": "S06",
+   "scene": "01",
+   "dur": 6,
+   "chars": [
+    "@satyavati",
+    "@bhishma"
+   ],
+   "beat": "setup",
+   "shot_type": "wide",
+   "panel": "the_inner_hall",
+   "camera": "Wide, 35mm, locked; Satyavati LEFT, Bhishma enters RIGHT",
+   "lens_mm": 35,
+   "camera_move": "locked",
+   "action": "@bhishma enters the inner hall and stands before @satyavati with joined palms.",
+   "frame": "Inner hall, carved sandstone pillars, morning light through a lattice: @satyavati (dowager queen in her late forties, dusky skin, a single silver streak at the left temple, heavy low knot, sari with the end over her hair) seated on a low seat at frame left facing right; @bhishma walks in from frame right and stops, palms joined.",
+   "motion": [
+    "0-4s: @bhishma walks in from frame right and stops.",
+    "4-6s: he joins his palms; @satyavati looks up."
+   ],
+   "sound": "Room tone, a far bird, footsteps on marble.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "ref": "",
+   "canon": {
+    "lines": "12471-12473, 12478-12479",
+    "verdict": "dramatised"
+   },
+   "blockout": {
+    "set": "HST",
+    "at": "two_shot",
+    "stage": {
+     "@satyavati": "left",
+     "@bhishma": "right"
+    }
+   }
+  },
+  {
+   "id": "S07",
+   "scene": "01",
+   "dur": 7,
+   "chars": [
+    "@satyavati"
+   ],
+   "beat": "setup",
+   "shot_type": "medium",
+   "panel": "mother_commands",
+   "camera": "Medium close-up, 50mm, locked, over the edge of the lattice light",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "@satyavati tells @bhishma that the three daughters of Kasi will choose their husbands on one day, and bids him go.",
+   "frame": "Medium close-up of @satyavati at frame centre-left facing frame right, calm and certain, the direct measuring gaze of her passport, lattice light across her shoulder.",
+   "motion": [
+    "0-7s: she speaks plainly, once; her hands stay still in her lap."
+   ],
+   "sound": "Room tone; her voice.",
+   "dialogue": [
+    {
+     "who": "@satyavati",
+     "line": "The three daughters of Kasi will choose their husbands on one day. Go, for your brother.",
+     "lang": "hi",
+     "lines": "12475-12480",
+     "on_screen": true
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "ref": "",
+   "canon": {
+    "lines": "12475-12480",
+    "verdict": "dramatised",
+    "note": "Ganguli gives the command as narration ('at the command of his mother', 12479); her words are ours."
+   },
+   "blockout": {
+    "set": "HST",
+    "at": "left",
+    "stage": {
+     "@satyavati": "left"
+    }
+   }
+  },
+  {
+   "id": "S08",
+   "scene": "01",
+   "dur": 5,
+   "chars": [
+    "@bhishma"
+   ],
+   "beat": "reaction",
+   "shot_type": "close_up",
+   "panel": "bhishma_bows",
+   "camera": "Close-up, 85mm, locked",
+   "lens_mm": 85,
+   "camera_move": "locked",
+   "action": "@bhishma bows his head once and turns to go.",
+   "frame": "Close-up of @bhishma in three-quarter view facing frame left, palms joined, eyes lowered; gold rim light on the grey at his temple.",
+   "motion": [
+    "0-3s: he bows his head once.",
+    "3-5s: he lifts his chin and turns out of frame right."
+   ],
+   "sound": "Silence; one soft drum beat.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "ref": "",
+   "canon": {
+    "lines": "12478-12479",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "HST",
+    "at": "right",
+    "stage": {
+     "@bhishma": "right"
+    }
+   }
+  },
+  {
+   "id": "S09",
+   "scene": "01",
+   "dur": 6,
+   "chars": [
+    "@bhishma"
+   ],
+   "beat": "setup",
+   "shot_type": "wide",
+   "panel": "single_chariot_yoked",
+   "camera": "Wide, 35mm, slow push-in across the palace courtyard",
+   "lens_mm": 35,
+   "camera_move": "slow_push",
+   "action": "In the courtyard a charioteer holds four horses yoked to one chariot; @bhishma, now in his silver-white cuirass, steps up with his great bow. No army waits.",
+   "frame": "Wide courtyard at the foot of the palace steps: one two-wheeled chariot with four horses and a palmyra banner at centre; the charioteer at the yoke; @bhishma (silver-white cuirass of small plates, quiver of white-fletched arrows, tall silver-banded bow) stepping up onto the platform. Empty paving all round.",
+   "motion": [
+    "0-4s: @bhishma steps up; the horses shift.",
+    "4-6s: the charioteer gathers the reins; camera eases in."
+   ],
+   "sound": "Horses blowing, harness jingle, the drone rises.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "ref": "",
+   "canon": {
+    "lines": "12478-12480",
+    "verdict": "canon",
+    "note": "Palmyra banner is a design choice (his later standard); chariot without stirrups or horned saddles."
+   },
+   "blockout": {
+    "set": "HST",
+    "at": "centre",
+    "stage": {
+     "@bhishma": "centre"
+    }
+   }
+  },
+  {
+   "id": "S10",
+   "scene": "01",
+   "dur": 7,
+   "chars": [
+    "@bhishma"
+   ],
+   "beat": "payoff",
+   "shot_type": "wide",
+   "panel": "through_the_gate",
+   "camera": "Wide, 35mm, low angle at the east gate; pan with the chariot left to right",
+   "lens_mm": 35,
+   "camera_move": "pan",
+   "action": "@bhishma's chariot bursts through the east gate shadow into the light, heading for Varanasi.",
+   "frame": "Low wide at the east gate arch of Hastinapura, low sun ahead of the chariot: the chariot with @bhishma standing tall, bow in hand, passes camera from frame left to frame right; gate shadow behind it.",
+   "motion": [
+    "0-3s: hooves and wheels in the dark of the gate.",
+    "3-7s: the chariot breaks into the light; pan with it to frame right."
+   ],
+   "sound": "Horse gallop (FS-675421), wheel rumble (FS-480042), drone swells.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "ref": "",
+   "canon": {
+    "lines": "12479-12480",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "HST",
+    "at": "gate",
+    "stage": {
+     "@bhishma": "centre"
+    }
+   }
+  },
+  {
+   "id": "S11",
+   "scene": "01",
+   "dur": 6,
+   "chars": [
+    "@bhishma"
+   ],
+   "beat": "transition",
+   "shot_type": "wide",
+   "panel": "the_empty_road",
+   "camera": "Wide, 28mm, locked on the road, chariot exits right",
+   "lens_mm": 28,
+   "camera_move": "locked",
+   "action": "The single chariot shrinks down the empty road toward the east; no army follows.",
+   "frame": "Wide on the empty road east of the gate: the chariot small at centre-right moving away to frame right, a long tail of gold dust hanging behind it; nothing else on the road.",
+   "motion": [
+    "0-4s: the chariot shrinks toward frame right.",
+    "4-6s: the dust hangs in the gold light."
+   ],
+   "sound": "Gallop fading, wind, the drone holds.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "ref": "",
+   "canon": {
+    "lines": "12479-12480",
+    "verdict": "canon",
+    "note": "'went to the city of Varanasi in a single chariot' (12479-12480)."
+   },
+   "blockout": {
+    "set": "HST",
+    "at": "centre",
+    "stage": {
+     "@bhishma": "right"
+    }
+   }
+  },
+  {
+   "id": "S12",
+   "scene": "01",
+   "dur": 6,
+   "chars": [
+    "@satyavati"
+   ],
+   "beat": "transition",
+   "shot_type": "medium",
+   "panel": "she_watches",
+   "camera": "Medium, 50mm, locked, on the terrace rail",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "On the terrace @satyavati watches the dust of the one chariot on the road.",
+   "frame": "Medium of @satyavati at the terrace rail at frame left, facing frame right, the end of her sari over her hair; beyond her, soft and far, the gold dust line on the road.",
+   "motion": [
+    "0-6s: she watches; the wind lifts the end of her sari; she does not move."
+   ],
+   "sound": "Wind on the terrace; the drone settles.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "ref": "",
+   "canon": {
+    "lines": "12479-12480",
+    "verdict": "added",
+    "note": "Not in Ganguli; a closing look that keeps her command in the story."
+   },
+   "blockout": {
+    "set": "HST",
+    "at": "left",
+    "stage": {
+     "@satyavati": "left"
+    }
+   }
+  }
+ ]
+}

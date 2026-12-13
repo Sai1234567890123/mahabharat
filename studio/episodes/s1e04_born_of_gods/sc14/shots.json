@@ -1,0 +1,566 @@
+{
+ "episode": "s1e04_born_of_gods_sc14",
+ "title": "Born of Gods: Madri's Twins (Scene 14)",
+ "runtime_s": 70,
+ "aspect": "16:9 with 2.39:1 letterbox; subject inside the 9:16 centre band for Shorts",
+ "source": "Ganguli, Adi Parva (mahabharat-research/source/B01-adi.txt) lines 14603-14695",
+ "location": "The Shatashringa hermitage: thatched huts and fire altars on a mountain ledge, a quiet corner behind the huts under a flowering tree, then the open slope with the rishis and a lotus pool. Bark cloth, cotton, thatch and clay only.",
+ "status": "draft (claude, 2026-12-13); sai approves the scene list and grades",
+ "route_status": "proposed 2026-12-13; sai approves (decision A: AI only for establishing_wide, crowd, sky, water)",
+ "screen_direction": "Madri LEFT facing right; Pandu RIGHT. Pandu LEFT, Kunti RIGHT when he asks her. Kunti RIGHT handing the mantra to Madri LEFT. At the naming the rishis stand RIGHT, the family LEFT.",
+ "scenes": [
+  {
+   "id": "14",
+   "title": "Madri's Twins",
+   "lines": "14603-14695",
+   "verdict": "canon",
+   "dur_s": 70,
+   "world_code": "HIM",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "anchors": [
+    "E04-14-01",
+    "E04-14-02",
+    "E04-14-03",
+    "E04-14-04"
+   ]
+  }
+ ],
+ "acts": [
+  {
+   "name": "I. Madri's grief",
+   "from": "S01",
+   "to": "S04"
+  },
+  {
+   "name": "II. The mantra shared",
+   "from": "S05",
+   "to": "S09"
+  },
+  {
+   "name": "III. The five named",
+   "from": "S10",
+   "to": "S12"
+  }
+ ],
+ "shots": [
+  {
+   "id": "S01",
+   "scene": "14",
+   "dur": 5,
+   "chars": [],
+   "beat": "hook",
+   "shot_type": "establishing_wide",
+   "panel": "hermitage_morning",
+   "camera": "Extreme wide, 24mm, slow track right along the ledge",
+   "lens_mm": 24,
+   "camera_move": "track",
+   "action": "Morning on Shatashringa; Kunti's sons are born and the hermitage is full of small voices.",
+   "frame": "Thatched huts on a mountain ledge in morning sun, smoke from fire altars, a flowering tree behind the last hut at frame centre; snow peaks behind.",
+   "motion": [
+    "0-5s: track right along the ledge toward the flowering tree."
+   ],
+   "sound": "Morning birds; children's laughter far off.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Hermitage and mountain plate from our L_Himalaya layout render (SET-hermitage dressing); no characters in frame.",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "ref": "",
+   "canon": {
+    "lines": "14603-14604",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "HIM",
+    "at": "background",
+    "stage": {}
+   }
+  },
+  {
+   "id": "S02",
+   "scene": "14",
+   "dur": 7,
+   "chars": [
+    "@madri",
+    "@pandu"
+   ],
+   "beat": "setup",
+   "shot_type": "two_shot",
+   "panel": "madris_grief",
+   "camera": "Two-shot, 50mm, locked, Madri left, Pandu right",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "Privately, under the flowering tree, @madri tells @pandu her grief: she and Kunti are equal, yet she alone is childless.",
+   "frame": "@madri at frame left under the flowering tree, parrot-green sari, eyes down; @pandu at frame right in bark cloth, listening; three small boys out of focus far behind.",
+   "motion": [
+    "0-7s: she speaks, eyes down; a petal falls between them."
+   ],
+   "sound": "Birds; children's laughter far off.",
+   "dialogue": [
+    {
+     "who": "@madri",
+     "line": "This is my great grief, that while Kunti and I are equal, I should be childless.",
+     "lang": "hi",
+     "lines": "14609-14611",
+     "on_screen": true
+    }
+   ],
+   "grade": "B",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "ref": "",
+   "canon": {
+    "lines": "14603-14611",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "HIM",
+    "at": "two_shot",
+    "stage": {
+     "@madri": "left",
+     "@pandu": "right"
+    }
+   }
+  },
+  {
+   "id": "S03",
+   "scene": "14",
+   "dur": 6,
+   "chars": [
+    "@madri"
+   ],
+   "beat": "setup",
+   "shot_type": "close_up",
+   "panel": "ask_her_for_me",
+   "camera": "Close-up, 85mm, locked",
+   "lens_mm": 85,
+   "camera_move": "locked",
+   "action": "@madri, too proud to ask her rival herself, asks @pandu to ask Kunti for her.",
+   "frame": "Close-up of @madri facing frame right, lotus-petal eyes lifting to him, her hand closing on the end of her sari.",
+   "motion": [
+    "0-6s: she lifts her eyes and speaks."
+   ],
+   "sound": "Birds; a breeze in the blossoms.",
+   "dialogue": [
+    {
+     "who": "@madri",
+     "line": "She being my rival, I feel a delicacy in soliciting any favour of her. Ask her to grant my desire.",
+     "lang": "hi",
+     "lines": "14613-14615",
+     "on_screen": true
+    }
+   ],
+   "grade": "B",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "ref": "",
+   "canon": {
+    "lines": "14611-14615",
+    "verdict": "canon",
+    "note": "Trimmed from 14613-14615."
+   },
+   "blockout": {
+    "set": "HIM",
+    "at": "left",
+    "stage": {
+     "@madri": "left"
+    }
+   }
+  },
+  {
+   "id": "S04",
+   "scene": "14",
+   "dur": 5,
+   "chars": [
+    "@pandu"
+   ],
+   "beat": "reaction",
+   "shot_type": "medium",
+   "panel": "kunti_will_not_refuse",
+   "camera": "Medium, 50mm, locked",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "@pandu looks back toward Kunti's hut and promises that, asked by him, Kunti will not refuse.",
+   "frame": "Medium of @pandu at frame right, turning to look back over his shoulder toward the huts at frame left, then back to Madri.",
+   "motion": [
+    "0-2s: he looks toward the huts.",
+    "2-5s: he turns back and speaks."
+   ],
+   "sound": "Breeze; a fire altar crackles far off.",
+   "dialogue": [
+    {
+     "who": "@pandu",
+     "line": "I think that, asked by me, Kunti will not refuse.",
+     "lang": "hi",
+     "lines": "14622-14623",
+     "on_screen": true
+    }
+   ],
+   "grade": "B",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "ref": "",
+   "canon": {
+    "lines": "14619-14623",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "HIM",
+    "at": "right",
+    "stage": {
+     "@pandu": "right"
+    }
+   }
+  },
+  {
+   "id": "S05",
+   "scene": "14",
+   "dur": 6,
+   "chars": [
+    "@pandu",
+    "@kunti"
+   ],
+   "beat": "setup",
+   "shot_type": "two_shot",
+   "panel": "rescue_her_as_by_a_raft",
+   "camera": "Two-shot, 50mm, slow push-in, Pandu left, Kunti right",
+   "lens_mm": 50,
+   "camera_move": "slow_push",
+   "action": "In private @pandu asks @kunti to give Madri the means of having children.",
+   "frame": "Outside Kunti's hut: @pandu at frame left, @kunti at frame right in undyed cotton with a coral border, listening, her eyes down and to the left.",
+   "motion": [
+    "0-6s: he speaks; she is still, then nods."
+   ],
+   "sound": "Hut threshold: wind on thatch; a lamp.",
+   "dialogue": [
+    {
+     "who": "@pandu",
+     "line": "Rescue this Madri as by a raft, and achieve thou imperishable fame by making her a mother of children.",
+     "lang": "hi",
+     "lines": "14640-14642",
+     "on_screen": true
+    }
+   ],
+   "grade": "B",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "ref": "",
+   "canon": {
+    "lines": "14627-14642",
+    "verdict": "canon",
+    "note": "Trimmed from Pandu's long plea (14627-14642)."
+   },
+   "blockout": {
+    "set": "HIM",
+    "at": "two_shot",
+    "stage": {
+     "@pandu": "left",
+     "@kunti": "right"
+    }
+   }
+  },
+  {
+   "id": "S06",
+   "scene": "14",
+   "dur": 6,
+   "chars": [
+    "@kunti",
+    "@madri"
+   ],
+   "beat": "payoff",
+   "shot_type": "two_shot",
+   "panel": "think_of_a_celestial",
+   "camera": "Two-shot, 50mm, slow push-in, Madri left, Kunti right",
+   "lens_mm": 50,
+   "camera_move": "slow_push",
+   "action": "@kunti readily takes @madri's hands and tells her to think of a god at once.",
+   "frame": "Morning light outside the hut: @kunti at frame right taking the hands of @madri at frame left; Madri's face opening.",
+   "motion": [
+    "0-6s: Kunti speaks; Madri's face opens."
+   ],
+   "sound": "Morning birds, a breeze.",
+   "dialogue": [
+    {
+     "who": "@kunti",
+     "line": "Think thou, without loss of time, of some celestial.",
+     "lang": "hi",
+     "lines": "14647-14648",
+     "on_screen": true
+    }
+   ],
+   "grade": "B",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "ref": "",
+   "canon": {
+    "lines": "14646-14648",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "HIM",
+    "at": "two_shot",
+    "stage": {
+     "@kunti": "right",
+     "@madri": "left"
+    }
+   }
+  },
+  {
+   "id": "S07",
+   "scene": "14",
+   "dur": 5,
+   "chars": [
+    "@madri"
+   ],
+   "beat": "setup",
+   "shot_type": "close_up",
+   "panel": "madri_reflects",
+   "camera": "Close-up, 85mm, locked",
+   "lens_mm": 85,
+   "camera_move": "locked",
+   "action": "Reflecting for a few moments, @madri closes her eyes and thinks of the twin Ashvins.",
+   "frame": "Close-up of @madri facing frame right, eyes closed, lips parted; two faint warm lights begin on her cheeks from beyond frame.",
+   "motion": [
+    "0-5s: she closes her eyes; two faint lights touch her face."
+   ],
+   "sound": "Two bell tones a fifth apart, very soft.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "ref": "",
+   "canon": {
+    "lines": "14648-14649",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "HIM",
+    "at": "left",
+    "stage": {
+     "@madri": "left"
+    }
+   }
+  },
+  {
+   "id": "S08",
+   "scene": "14",
+   "dur": 6,
+   "chars": [
+    "@ashvins",
+    "@madri"
+   ],
+   "beat": "payoff",
+   "shot_type": "wide",
+   "panel": "the_ashvins",
+   "camera": "Locked symmetrical wide, 35mm",
+   "lens_mm": 35,
+   "camera_move": "locked",
+   "action": "The twin @ashvins come to her with speed in the dawn light, mirror-placed, and fade.",
+   "frame": "Strictly symmetrical wide: the twin @ashvins, two identical young gods in dawn-rose and saffron-gold silk, one at frame left and one at frame right, each rim-lit with a dawn aura; @madri seated at centre between them, palms joined.",
+   "motion": [
+    "0-3s: two lights rise like twin morning stars and take form.",
+    "3-6s: they turn their heads together, smile, and fade."
+   ],
+   "sound": "Twin bell tones a fifth apart; a rising chord.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "ref": "",
+   "canon": {
+    "lines": "14649-14650",
+    "verdict": "canon",
+    "note": "The begetting is not shown; the twins never touch her (episode look checklist; ashvins passport). Blockout: the passport is one rig, mirrored left and right."
+   },
+   "blockout": {
+    "set": "HIM",
+    "at": "centre",
+    "stage": {
+     "@ashvins": "left",
+     "@madri": "centre"
+    }
+   }
+  },
+  {
+   "id": "S09",
+   "scene": "14",
+   "dur": 6,
+   "chars": [
+    "@madri",
+    "@nakula",
+    "@sahadeva"
+   ],
+   "beat": "payoff",
+   "shot_type": "medium",
+   "panel": "twins_of_beauty",
+   "camera": "Medium, 50mm, slow push-in",
+   "lens_mm": 50,
+   "camera_move": "slow_push",
+   "action": "@madri holds her twin sons @nakula and @sahadeva, and a voice from the sky says they will surpass the Ashvins.",
+   "frame": "Medium of @madri at frame centre holding two infants wrapped in white, @nakula and @sahadeva, a soft glow on the cloth that lights the hut wall.",
+   "motion": [
+    "0-6s: camera eases in; she laughs and cries at once."
+   ],
+   "sound": "The voice from the sky; the bells resolve.",
+   "dialogue": [
+    {
+     "who": "VO (voice from the sky)",
+     "line": "In energy and beauty these twins shall transcend even the twin Ashvins themselves.",
+     "lang": "hi",
+     "lines": "14652-14653",
+     "on_screen": false
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "ref": "",
+   "canon": {
+    "lines": "14650-14654",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "HIM",
+    "at": "centre",
+    "stage": {
+     "@madri": "centre",
+     "@nakula": "centre",
+     "@sahadeva": "centre"
+    }
+   }
+  },
+  {
+   "id": "S10",
+   "scene": "14",
+   "dur": 6,
+   "chars": [
+    "@pandu",
+    "@kunti",
+    "@madri",
+    "@yudhishthira",
+    "@bhima",
+    "@arjuna",
+    "@nakula",
+    "@sahadeva"
+   ],
+   "beat": "setup",
+   "shot_type": "wide",
+   "panel": "the_rishis_name_them",
+   "camera": "Wide, 35mm, locked",
+   "lens_mm": 35,
+   "camera_move": "locked",
+   "action": "The rishis of the hundred peaks bless the children and give them their names: Yudhishthira, Bhimasena, Arjuna, Nakula and Sahadeva.",
+   "frame": "Hermitage slope: @pandu, @kunti and @madri at frame left with the children, @yudhishthira a small boy, @bhima and @arjuna toddlers, @nakula and @sahadeva infants in Madri's arms; three old rishis at frame right, one touching each small head in turn.",
+   "motion": [
+    "0-6s: the rishi's hand moves from head to head along the row."
+   ],
+   "sound": "Light chant of blessing; birds.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "ref": "",
+   "canon": {
+    "lines": "14658-14663",
+    "verdict": "canon",
+    "note": "The naming comes 'after all the children were born' (14658-14660), a year apart (14663-14664), so the five are still small. Arjuna is a locked hero: the toddler variant waits on sai."
+   },
+   "blockout": {
+    "set": "HIM",
+    "at": "two_shot",
+    "stage": {
+     "@pandu": "left",
+     "@kunti": "left",
+     "@madri": "left",
+     "@yudhishthira": "left",
+     "@bhima": "left",
+     "@arjuna": "left",
+     "@nakula": "left",
+     "@sahadeva": "left"
+    }
+   }
+  },
+  {
+   "id": "S11",
+   "scene": "14",
+   "dur": 5,
+   "chars": [
+    "@pandu"
+   ],
+   "beat": "reaction",
+   "shot_type": "close_up",
+   "panel": "pandu_rejoices",
+   "camera": "Close-up, 85mm, locked",
+   "lens_mm": 85,
+   "camera_move": "locked",
+   "action": "@pandu, beholding his children, rejoices exceedingly.",
+   "frame": "Close-up of @pandu facing frame right, pale ivory-fair, his face breaking into open joy; the children soft and bright out of focus at frame right.",
+   "motion": [
+    "0-5s: his face opens into a laugh."
+   ],
+   "sound": "Children's laughter; chant fading.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "ref": "",
+   "canon": {
+    "lines": "14665-14667",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "HIM",
+    "at": "left",
+    "stage": {
+     "@pandu": "left"
+    }
+   }
+  },
+  {
+   "id": "S12",
+   "scene": "14",
+   "dur": 7,
+   "chars": [
+    "@yudhishthira",
+    "@bhima",
+    "@arjuna",
+    "@nakula",
+    "@sahadeva"
+   ],
+   "beat": "transition",
+   "shot_type": "wide",
+   "panel": "a_cluster_of_lotuses",
+   "camera": "Wide, 35mm, slow pull-back over the lotus pool",
+   "lens_mm": 35,
+   "camera_move": "pull_out",
+   "action": "The five grow up on the mountain, favourites of the rishis; the boys run together along the edge of a lotus pool.",
+   "frame": "Wide: a lotus pool in the foreground, pink lotuses in a cluster; behind it the five boys of graded ages (boy variants) running along the bank from frame left to frame right, the hermitage above.",
+   "motion": [
+    "0-3s: the boys run along the bank.",
+    "3-7s: pull back over the lotuses as they run on."
+   ],
+   "sound": "Boys' laughter; water; birds.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "ref": "",
+   "canon": {
+    "lines": "14667-14669, 14685-14695",
+    "verdict": "dramatised",
+    "note": "Time compressed. Ganguli's 'cluster of lotuses in a lake' (14694-14695) covers the five and the hundred sons of Dhritarashtra together; we show only the five here."
+   },
+   "blockout": {
+    "set": "HIM",
+    "at": "background",
+    "stage": {
+     "@yudhishthira": "background",
+     "@bhima": "background",
+     "@arjuna": "background",
+     "@nakula": "background",
+     "@sahadeva": "background"
+    }
+   }
+  }
+ ]
+}

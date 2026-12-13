@@ -1,0 +1,542 @@
+{
+ "episode": "s1e02_the_river_and_the_vow_sc06",
+ "title": "The River and the Vow: Never Ask, Never Judge (Scene 06)",
+ "runtime_s": 75,
+ "aspect": "16:9 with 2.39:1 letterbox; subject inside the 9:16 centre band for Shorts",
+ "source": "Ganguli, Adi Parva (mahabharat-research/source/B01-adi.txt) lines 11973-11997",
+ "location": "Same riverbank under the banyan, then a montage of the years on the palace terrace and on the timber-edged river steps by lamplight. Thatch, timber, cotton, clay lamps; no stone shrines.",
+ "status": "draft (claude, 2026-12-13); sai approves the scene list and grades",
+ "route_status": "proposed 2026-12-13; sai approves (decision A: AI only for establishing_wide, crowd, sky, water)",
+ "screen_direction": "Santanu LEFT facing right; Ganga RIGHT facing left (she always keeps the river side, also in the montage).",
+ "scenes": [
+  {
+   "id": "06",
+   "title": "Never Ask, Never Judge",
+   "lines": "11973-11997",
+   "verdict": "canon (montage dramatised)",
+   "dur_s": 75,
+   "world_code": "GNG",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "anchors": [
+    "E02-06-01",
+    "E02-06-02",
+    "E02-06-03",
+    "E02-06-04",
+    "E02-06-05"
+   ]
+  }
+ ],
+ "acts": [
+  {
+   "name": "I. The condition",
+   "from": "S01",
+   "to": "S03"
+  },
+  {
+   "name": "II. Be it so",
+   "from": "S04",
+   "to": "S07"
+  },
+  {
+   "name": "III. The years",
+   "from": "S08",
+   "to": "S12"
+  }
+ ],
+ "shots": [
+  {
+   "id": "S01",
+   "scene": "06",
+   "dur": 5,
+   "chars": [
+    "@ganga"
+   ],
+   "beat": "setup",
+   "shot_type": "close_up",
+   "panel": "remembering_the_vasus",
+   "camera": "Close-up, 85mm, locked",
+   "lens_mm": 85,
+   "camera_move": "locked",
+   "action": "Before she answers, @ganga glances down at the river, remembering her promise to the Vasus.",
+   "frame": "Close-up of @ganga at frame centre-right facing LEFT; she looks down to the water at her feet, where a faint ring of eight small lights glints on the surface and fades.",
+   "motion": [
+    "0-3s: she looks down; the eight lights glint in the water.",
+    "3-5s: they fade; she looks up again."
+   ],
+   "sound": "The river hushes; eight tiny bell tones, very far off (callback to sc02).",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "ref": "",
+   "canon": {
+    "lines": "11973-11975",
+    "verdict": "dramatised",
+    "note": "'remembering her promise to the Vasus' (11974). The eight lights in the water are our callback to sc02 S12."
+   },
+   "blockout": {
+    "set": "GNG",
+    "at": "right",
+    "stage": {
+     "@ganga": "right"
+    }
+   }
+  },
+  {
+   "id": "S02",
+   "scene": "06",
+   "dur": 8,
+   "chars": [
+    "@ganga"
+   ],
+   "beat": "setup",
+   "shot_type": "close_up",
+   "panel": "gangas_condition",
+   "camera": "Close-up, 85mm, locked",
+   "lens_mm": 85,
+   "camera_move": "locked",
+   "action": "@ganga gives her condition: she will be his wife, but he must never interfere with anything she does.",
+   "frame": "Close-up of @ganga facing LEFT, silver light from the river beneath her chin; her eyes serious now.",
+   "motion": [
+    "0-8s: she speaks slowly, one clause at a time."
+   ],
+   "sound": "A single sustained note under her line.",
+   "dialogue": [
+    {
+     "who": "@ganga",
+     "line": "O king, I shall become thy wife and obey thy commands. But thou must not interfere with me in anything I do, be it agreeable or disagreeable.",
+     "lang": "hi",
+     "lines": "11976-11978",
+     "on_screen": true
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "ref": "",
+   "canon": {
+    "lines": "11975-11978",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "GNG",
+    "at": "right",
+    "stage": {
+     "@ganga": "right"
+    }
+   }
+  },
+  {
+   "id": "S03",
+   "scene": "06",
+   "dur": 8,
+   "chars": [
+    "@shantanu",
+    "@ganga"
+   ],
+   "beat": "twist",
+   "shot_type": "over_the_shoulder",
+   "panel": "never_unkindly",
+   "camera": "Over Santanu's shoulder onto Ganga, 50mm, locked",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "@ganga goes on: nor may he ever speak to her unkindly; the moment he does, she leaves.",
+   "frame": "Over the shoulder of @shantanu (soft, frame left) onto @ganga at frame centre-right facing left, the river behind her; she does not blink.",
+   "motion": [
+    "0-8s: she speaks; on 'leave thee' the wind stops and the river goes still behind her."
+   ],
+   "sound": "The note holds; the wind drops out on the last words.",
+   "dialogue": [
+    {
+     "who": "@ganga",
+     "line": "Nor shalt thou ever address me unkindly. I shall certainly leave thee the moment thou interferest with me or speakest to me an unkind word.",
+     "lang": "hi",
+     "lines": "11979-11981",
+     "on_screen": true
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "ref": "",
+   "canon": {
+    "lines": "11979-11981",
+    "verdict": "canon",
+    "note": "Trimmed: 'As long as thou shalt behave kindly I promise to live with thee' (11979-11980)."
+   },
+   "blockout": {
+    "set": "GNG",
+    "at": "right",
+    "stage": {
+     "@shantanu": "left",
+     "@ganga": "right"
+    }
+   }
+  },
+  {
+   "id": "S04",
+   "scene": "06",
+   "dur": 4,
+   "chars": [
+    "@shantanu",
+    "@ganga"
+   ],
+   "beat": "reaction",
+   "shot_type": "two_shot",
+   "panel": "the_pause",
+   "camera": "Two-shot profile, 50mm, locked",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "A long beat: @shantanu weighs her words; the river runs between them.",
+   "frame": "Profile two-shot inside the centre band: @shantanu LEFT facing right, @ganga RIGHT facing left, the still river behind her; neither moves.",
+   "motion": [
+    "0-4s: stillness; one crane crosses far behind them."
+   ],
+   "sound": "Silence; the river.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "ref": "",
+   "canon": {
+    "lines": "11981-11982",
+    "verdict": "dramatised",
+    "note": "The pause is ours; Ganguli goes straight to his answer."
+   },
+   "blockout": {
+    "set": "GNG",
+    "at": "two_shot",
+    "stage": {
+     "@shantanu": "left",
+     "@ganga": "right"
+    }
+   }
+  },
+  {
+   "id": "S05",
+   "scene": "06",
+   "dur": 5,
+   "chars": [
+    "@shantanu"
+   ],
+   "beat": "twist",
+   "shot_type": "close_up",
+   "panel": "be_it_so",
+   "camera": "Close-up, 85mm, locked",
+   "lens_mm": 85,
+   "camera_move": "locked",
+   "action": "@shantanu answers: 'Be it so.'",
+   "frame": "Close-up of @shantanu facing RIGHT, a beat of thought, then a nod and a smile.",
+   "motion": [
+    "0-3s: he considers.",
+    "3-5s: he answers and smiles."
+   ],
+   "sound": "Silence, then the birds return.",
+   "dialogue": [
+    {
+     "who": "@shantanu",
+     "line": "Be it so.",
+     "lang": "hi",
+     "lines": "11982",
+     "on_screen": true
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "ref": "",
+   "canon": {
+    "lines": "11981-11982",
+    "verdict": "canon",
+    "note": "The same words Ganga said to the Vasus in sc02 S07 (11847)."
+   },
+   "blockout": {
+    "set": "GNG",
+    "at": "left",
+    "stage": {
+     "@shantanu": "left"
+    }
+   }
+  },
+  {
+   "id": "S06",
+   "scene": "06",
+   "dur": 5,
+   "chars": [
+    "@ganga"
+   ],
+   "beat": "payoff",
+   "shot_type": "medium",
+   "panel": "she_is_pleased",
+   "camera": "Medium, 50mm, locked",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "@ganga, having won that king for her husband, is pleased; she smiles and holds out her hand.",
+   "frame": "Medium of @ganga at frame centre-right facing LEFT, smiling openly for the first time, her right hand held out toward him; the river glints behind her.",
+   "motion": [
+    "0-5s: the smile opens; she holds out her hand."
+   ],
+   "sound": "A warm drone swell; birds.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "ref": "",
+   "canon": {
+    "lines": "11982-11984",
+    "verdict": "canon",
+    "note": "'the damsel obtaining that excellent monarch ... for her husband, became highly pleased' (11982-11984). The held-out hand is ours."
+   },
+   "blockout": {
+    "set": "GNG",
+    "at": "right",
+    "stage": {
+     "@ganga": "right"
+    }
+   }
+  },
+  {
+   "id": "S07",
+   "scene": "06",
+   "dur": 7,
+   "chars": [
+    "@shantanu",
+    "@ganga"
+   ],
+   "beat": "transition",
+   "shot_type": "wide",
+   "panel": "walk_to_the_city",
+   "camera": "Wide, 35mm, slow crane up",
+   "lens_mm": 35,
+   "camera_move": "crane_up",
+   "action": "Hand in hand, @shantanu and @ganga walk up the sand bank toward the chariot and the city.",
+   "frame": "Wide: @shantanu and @ganga walk away from camera up the white sand bank, hand in hand, she on the river side (frame right); the chariot waits on the road above; Hastinapura's white terraces faint in the haze beyond.",
+   "motion": [
+    "0-7s: crane up as they walk; the river opens below."
+   ],
+   "sound": "River; a horse snorts at the chariot; the warm drone.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "ref": "",
+   "canon": {
+    "lines": "11982-11985",
+    "verdict": "dramatised",
+    "note": "The walk is ours; Ganguli moves straight to their life together."
+   },
+   "blockout": {
+    "set": "GNG",
+    "at": "centre",
+    "stage": {
+     "@shantanu": "left",
+     "@ganga": "right"
+    }
+   }
+  },
+  {
+   "id": "S08",
+   "scene": "06",
+   "dur": 6,
+   "chars": [
+    "@shantanu",
+    "@ganga"
+   ],
+   "beat": "setup",
+   "shot_type": "medium",
+   "panel": "dance_on_the_river_steps",
+   "camera": "Medium, 35mm, slow track left to right",
+   "lens_mm": 35,
+   "camera_move": "track",
+   "action": "Night on the palace river steps: @ganga dances among clay lamps while @shantanu watches.",
+   "frame": "Medium: @ganga dancing at frame centre-right on timber-edged river steps lit by a row of clay lamps, her veil-scarf swinging like a current; @shantanu seated soft at frame left, watching.",
+   "motion": [
+    "0-6s: she turns through the dance; the lamps flicker; the camera tracks with her."
+   ],
+   "sound": "Vina and tabla love motif enters (light, 6/8); a few small anklet bells.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "ref": "",
+   "canon": {
+    "lines": "11993-11995",
+    "verdict": "canon",
+    "note": "'by her music and dance' (11994). Steps, lamps and night are our staging."
+   },
+   "blockout": {
+    "set": "GNG",
+    "at": "right",
+    "stage": {
+     "@ganga": "right",
+     "@shantanu": "left"
+    }
+   }
+  },
+  {
+   "id": "S09",
+   "scene": "06",
+   "dur": 6,
+   "chars": [
+    "@shantanu",
+    "@ganga"
+   ],
+   "beat": "setup",
+   "shot_type": "two_shot",
+   "panel": "monsoon_terrace",
+   "camera": "Two-shot, 50mm, locked",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "Under a thatched eave, the two watch the monsoon rain on the river, side by side.",
+   "frame": "Two-shot inside the centre band: @shantanu LEFT and @ganga RIGHT seated under a thatched eave on a palace terrace, the river grey-green beyond a curtain of rain; her head on his shoulder.",
+   "motion": [
+    "0-6s: rain falls; she leans her head on his shoulder; he laughs softly."
+   ],
+   "sound": "Rain on thatch; the motif continues under it.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "ref": "",
+   "canon": {
+    "lines": "11984-11988",
+    "verdict": "dramatised",
+    "note": "'enjoyed to the full the pleasure of her company' (11984-11985). The monsoon vignette is ours."
+   },
+   "blockout": {
+    "set": "GNG",
+    "at": "two_shot",
+    "stage": {
+     "@shantanu": "left",
+     "@ganga": "right"
+    }
+   }
+  },
+  {
+   "id": "S10",
+   "scene": "06",
+   "dur": 6,
+   "chars": [
+    "@ganga",
+    "@shantanu"
+   ],
+   "beat": "setup",
+   "shot_type": "medium",
+   "panel": "her_music",
+   "camera": "Medium, 50mm, slow push-in",
+   "lens_mm": 50,
+   "camera_move": "slow_push",
+   "action": "@ganga plays a vina and sings; @shantanu laughs, and asks her nothing.",
+   "frame": "Medium: @ganga at frame centre-right seated with a vina across her lap, singing; @shantanu LEFT reclining on a cotton cushion, laughing, lamplight between them.",
+   "motion": [
+    "0-6s: she plucks and sings; he laughs and settles back."
+   ],
+   "sound": "Vina pluck close; the motif.",
+   "dialogue": [
+    {
+     "who": "@vyasa",
+     "line": "And adhering to his promise, he refrained from asking her anything.",
+     "lang": "hi",
+     "lines": "11985-11986",
+     "on_screen": false
+    }
+   ],
+   "grade": "B",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "ref": "",
+   "canon": {
+    "lines": "11985-11995",
+    "verdict": "dramatised",
+    "note": "Ganguli says 'music'; the vina is our choice of instrument."
+   },
+   "blockout": {
+    "set": "GNG",
+    "at": "right",
+    "stage": {
+     "@ganga": "right",
+     "@shantanu": "left"
+    }
+   }
+  },
+  {
+   "id": "S11",
+   "scene": "06",
+   "dur": 9,
+   "chars": [],
+   "beat": "transition",
+   "shot_type": "establishing_wide",
+   "panel": "seasons_timelapse",
+   "camera": "Extreme wide, 24mm, locked time-lapse",
+   "lens_mm": 24,
+   "camera_move": "locked",
+   "action": "Months, seasons and years roll on without the king knowing.",
+   "frame": "The banyan and the river in one locked frame, the banyan at frame centre; sky and season change across it: spring, summer haze, monsoon, autumn clear. A tiny palace on the far bank.",
+   "motion": [
+    "0-9s: time-lapse of light and weather; leaves fall and return."
+   ],
+   "sound": "Seasonal ambience cross-fading: birds, rain, crickets; the motif thins out.",
+   "dialogue": [
+    {
+     "who": "@vyasa",
+     "line": "And the monarch was so enraptured with his beautiful wife that months, seasons, and years rolled on without his being conscious of them.",
+     "lang": "hi",
+     "lines": "11995-11997",
+     "on_screen": false
+    }
+   ],
+   "grade": "C",
+   "route": "ai",
+   "route_note": "Landscape time-lapse (establishing wide): image-to-video from four of our own Unreal renders of L_Ganga in four seasons, used as key frames. No characters.",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "ref": "",
+   "canon": {
+    "lines": "11995-11997",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "GNG",
+    "at": "background",
+    "stage": {}
+   }
+  },
+  {
+   "id": "S12",
+   "scene": "06",
+   "dur": 6,
+   "chars": [
+    "@ganga"
+   ],
+   "beat": "twist",
+   "shot_type": "medium",
+   "panel": "she_looks_at_the_river",
+   "camera": "Medium, 50mm, locked, hold to the last frame",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "At dawn, @ganga stands alone at the water's edge and looks down at the river; the eight small lights glint once more.",
+   "frame": "Medium of @ganga at frame centre-right on the river steps at dawn, facing LEFT along the bank, then looking down at the water, where the faint ring of eight lights glints and is gone. Her face is calm and unreadable.",
+   "motion": [
+    "0-3s: she stands still in the dawn haze.",
+    "3-6s: she looks down; the lights glint; hold to the last frame."
+   ],
+   "sound": "The motif is gone; only the river and one far bell.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "ref": "",
+   "canon": {
+    "lines": "11973-11975",
+    "verdict": "dramatised",
+    "note": "Callback to S01 (her promise to the Vasus, 11974); hands over to sc07, where the first son is born (11997-11999)."
+   },
+   "blockout": {
+    "set": "GNG",
+    "at": "right",
+    "stage": {
+     "@ganga": "right"
+    }
+   }
+  }
+ ]
+}

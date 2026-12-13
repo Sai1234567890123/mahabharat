@@ -1,0 +1,601 @@
+{
+ "episode": "s1e02_the_river_and_the_vow_sc02",
+ "title": "The River and the Vow: The Vasus on the Road (Scene 02)",
+ "runtime_s": 65,
+ "aspect": "16:9 with 2.39:1 letterbox; subject inside the 9:16 centre band for Shorts",
+ "source": "Ganguli, Adi Parva (mahabharat-research/source/B01-adi.txt) lines 11834-11871",
+ "location": "Painted prologue. A sky road of cloud and pale gold light below Brahma's court, the earth faint and blue far beneath. No architecture: only cloud, light and silk.",
+ "status": "draft (claude, 2026-12-13); sai approves the scene list and grades",
+ "route_status": "proposed 2026-12-13; sai approves (decision A: AI only for establishing_wide, crowd, sky, water)",
+ "screen_direction": "Ganga LEFT facing right (she keeps travelling left to right, as in sc01); the eight Vasus RIGHT facing left.",
+ "scenes": [
+  {
+   "id": "02",
+   "title": "The Vasus on the Road",
+   "lines": "11834-11871",
+   "verdict": "canon + dramatised",
+   "dur_s": 65,
+   "world_code": "CSM",
+   "matched_ue5_world": "/Game/Unbuilt/L_Vishvarupa",
+   "anchors": [
+    "E02-02-01",
+    "E02-02-02",
+    "E02-02-03",
+    "E02-02-04"
+   ]
+  }
+ ],
+ "acts": [
+  {
+   "name": "I. The road",
+   "from": "S01",
+   "to": "S03"
+  },
+  {
+   "name": "II. The plea",
+   "from": "S04",
+   "to": "S07"
+  },
+  {
+   "name": "III. The pact",
+   "from": "S08",
+   "to": "S13"
+  }
+ ],
+ "shots": [
+  {
+   "id": "S01",
+   "scene": "02",
+   "dur": 5,
+   "chars": [
+    "@ganga"
+   ],
+   "beat": "hook",
+   "shot_type": "sky",
+   "panel": "the_sky_road",
+   "camera": "Extreme wide, 24mm, slow lateral track with Ganga",
+   "lens_mm": 24,
+   "camera_move": "track",
+   "action": "Leaving the court, @ganga travels the sky road of cloud below it, thinking of the king.",
+   "frame": "Painted sky road of pale gold cloud curving across the frame, the earth blue and tiny far below. @ganga small at frame centre-left, walking LEFT to RIGHT, her pale aquamarine veil-scarf trailing behind her like a current.",
+   "motion": [
+    "0-5s: the camera tracks right with her; cloud layers slide past in parallax."
+   ],
+   "sound": "Wind on the sky road; the low drone carried over from the court.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Cloud road and earth-below plate only (sky), image-to-video from our own painted key frame. Ganga is a 3D render composited on top.",
+   "matched_ue5_world": "/Game/Unbuilt/L_Vishvarupa",
+   "ref": "",
+   "canon": {
+    "lines": "11833-11835",
+    "verdict": "canon",
+    "note": "Picks up from sc01 M12: 'went away, thinking of him wishfully. And on her way...' (11834-11835)."
+   },
+   "blockout": {
+    "set": "CSM",
+    "at": "sky",
+    "stage": {
+     "@ganga": "left"
+    }
+   }
+  },
+  {
+   "id": "S02",
+   "scene": "02",
+   "dur": 4,
+   "chars": [
+    "@dyu"
+   ],
+   "beat": "setup",
+   "shot_type": "wide",
+   "panel": "eight_dim_figures",
+   "camera": "Wide, 35mm, locked",
+   "lens_mm": 35,
+   "camera_move": "locked",
+   "action": "Ahead on the same path stand the eight Vasus, heads bowed, their haloes dimmed.",
+   "frame": "Wide: eight tall celestial men in white silk with zenith-blue sashes stand in a loose group at frame right of centre on the cloud road, heads bowed, the thin halo rings behind their heads dull grey-gold. @dyu stands nearest camera, facing LEFT.",
+   "motion": [
+    "0-4s: they do not move; only their garlands and sashes stir in the wind."
+   ],
+   "sound": "The drone drops; a faint chant, very low.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Vishvarupa",
+   "ref": "",
+   "canon": {
+    "lines": "11834-11836",
+    "verdict": "canon",
+    "note": "The Vasus are a group, not tags; only Dyu speaks (episode convention)."
+   },
+   "blockout": {
+    "set": "CSM",
+    "at": "right",
+    "stage": {
+     "@dyu": "right"
+    }
+   }
+  },
+  {
+   "id": "S03",
+   "scene": "02",
+   "dur": 4,
+   "chars": [
+    "@ganga"
+   ],
+   "beat": "setup",
+   "shot_type": "medium",
+   "panel": "ganga_slows",
+   "camera": "Medium, 50mm, locked",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "@ganga sees them in their trouble and slows to a stop.",
+   "frame": "Medium of @ganga at frame centre-left in three-quarter view facing RIGHT, her steps slowing, her calm face turning to concern; soft water-light under her feet on the cloud.",
+   "motion": [
+    "0-2s: she walks, then slows.",
+    "2-4s: she stops; her head tilts."
+   ],
+   "sound": "Small bells at her ankles stop with her steps.",
+   "dialogue": [],
+   "grade": "C",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Vishvarupa",
+   "ref": "",
+   "canon": {
+    "lines": "11835-11836",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "CSM",
+    "at": "left",
+    "stage": {
+     "@ganga": "left"
+    }
+   }
+  },
+  {
+   "id": "S04",
+   "scene": "02",
+   "dur": 5,
+   "chars": [
+    "@ganga",
+    "@dyu"
+   ],
+   "beat": "setup",
+   "shot_type": "two_shot",
+   "panel": "why_so_dejected",
+   "camera": "Two-shot, 50mm, slow push-in",
+   "lens_mm": 50,
+   "camera_move": "slow_push",
+   "action": "@ganga asks the Vasus why they look so dejected.",
+   "frame": "Two-shot inside the centre band: @ganga LEFT facing right, @dyu RIGHT facing left with the other Vasus soft behind him, their dim haloes in a row.",
+   "motion": [
+    "0-5s: she asks, one hand lifted a little; camera eases in."
+   ],
+   "sound": "Drone; wind.",
+   "dialogue": [
+    {
+     "who": "@ganga",
+     "line": "Why look ye so dejected? Ye dwellers in heaven, is everything right with you?",
+     "lang": "hi",
+     "lines": "11836-11837",
+     "on_screen": true
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Vishvarupa",
+   "ref": "",
+   "canon": {
+    "lines": "11836-11837",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "CSM",
+    "at": "two_shot",
+    "stage": {
+     "@ganga": "left",
+     "@dyu": "right"
+    }
+   }
+  },
+  {
+   "id": "S05",
+   "scene": "02",
+   "dur": 6,
+   "chars": [
+    "@dyu"
+   ],
+   "beat": "setup",
+   "shot_type": "medium",
+   "panel": "cursed_by_vasishtha",
+   "camera": "Medium close-up, 50mm, locked",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "@dyu answers for the eight: Vasishtha has cursed them in anger to be born among men.",
+   "frame": "Medium close-up of @dyu facing LEFT, palms joined in appeal at the chest, his thin halo ring dull behind his head; two Vasus soft over his shoulder at frame right.",
+   "motion": [
+    "0-6s: he speaks, eyes lowered; on the curse he glances down toward the earth."
+   ],
+   "sound": "A faint chant under his line.",
+   "dialogue": [
+    {
+     "who": "@dyu",
+     "line": "O queen of rivers, we have been cursed by the illustrious Vasishtha in anger, saying, 'Be ye born among men!'",
+     "lang": "hi",
+     "lines": "11838-11843",
+     "on_screen": true
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Vishvarupa",
+   "ref": "",
+   "canon": {
+    "lines": "11838-11843",
+    "verdict": "canon",
+    "note": "Trimmed: the twilight-adorations cause (11840-11842) is left out; open question 1 in ../episode.md keeps the line general."
+   },
+   "blockout": {
+    "set": "CSM",
+    "at": "right",
+    "stage": {
+     "@dyu": "right"
+    }
+   }
+  },
+  {
+   "id": "S06",
+   "scene": "02",
+   "dur": 5,
+   "chars": [
+    "@ganga",
+    "@dyu"
+   ],
+   "beat": "setup",
+   "shot_type": "over_the_shoulder",
+   "panel": "be_our_mother",
+   "camera": "Over Ganga's shoulder onto Dyu, 50mm, locked",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "@dyu asks @ganga to become a human woman and bear them as her children.",
+   "frame": "Over the shoulder of @ganga (soft, frame left, her pearl-threaded hair) onto @dyu at frame centre-right facing left, looking straight at her.",
+   "motion": [
+    "0-5s: he speaks; on 'thy children' he bows his head."
+   ],
+   "sound": "Drone; a far trickle of water under Ganga.",
+   "dialogue": [
+    {
+     "who": "@dyu",
+     "line": "Therefore, O river, thyself becoming a human female, make us the Vasus thy children.",
+     "lang": "hi",
+     "lines": "11844-11846",
+     "on_screen": true
+    }
+   ],
+   "grade": "B",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Vishvarupa",
+   "ref": "",
+   "canon": {
+    "lines": "11844-11846",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "CSM",
+    "at": "right",
+    "stage": {
+     "@ganga": "left",
+     "@dyu": "right"
+    }
+   }
+  },
+  {
+   "id": "S07",
+   "scene": "02",
+   "dur": 6,
+   "chars": [
+    "@ganga"
+   ],
+   "beat": "reaction",
+   "shot_type": "close_up",
+   "panel": "who_will_be_your_father",
+   "camera": "Close-up, 85mm, locked",
+   "lens_mm": 85,
+   "camera_move": "locked",
+   "action": "@ganga agrees and asks who on earth they will make their father.",
+   "frame": "Close-up of @ganga facing RIGHT, warm gold key from the right, cool blue on the shadow side; a faint private smile as she agrees.",
+   "motion": [
+    "0-2s: she nods once.",
+    "2-6s: she asks, her eyes searching his."
+   ],
+   "sound": "The drone warms by a semitone.",
+   "dialogue": [
+    {
+     "who": "@ganga",
+     "line": "Be it so. On earth, who is that foremost of men whom ye will make your father?",
+     "lang": "hi",
+     "lines": "11847-11848",
+     "on_screen": true
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Vishvarupa",
+   "ref": "",
+   "canon": {
+    "lines": "11846-11848",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "CSM",
+    "at": "left",
+    "stage": {
+     "@ganga": "left"
+    }
+   }
+  },
+  {
+   "id": "S08",
+   "scene": "02",
+   "dur": 6,
+   "chars": [
+    "@ganga"
+   ],
+   "beat": "twist",
+   "shot_type": "medium",
+   "panel": "santanu_named",
+   "camera": "Medium, 50mm, slow push-in",
+   "lens_mm": 50,
+   "camera_move": "slow_push",
+   "action": "The Vasus name Santanu, son of Pratipa; behind @ganga the cloud opens on a river and a white city far below.",
+   "frame": "Medium of @ganga at frame centre facing RIGHT; behind her the cloud parts onto a painted vision of the earth: a silver river and a small white city on its bank. Silver water-light rises round her feet.",
+   "motion": [
+    "0-3s: the cloud behind her parts on the vision of earth.",
+    "3-6s: she hears the name and smiles."
+   ],
+   "sound": "A water trickle rises under the drone.",
+   "dialogue": [
+    {
+     "who": "@dyu",
+     "line": "On earth, unto Pratipa shall be born a son, Santanu, who will be a king of world-wide fame.",
+     "lang": "hi",
+     "lines": "11852-11853",
+     "on_screen": false
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Vishvarupa",
+   "ref": "",
+   "canon": {
+    "lines": "11852-11856",
+    "verdict": "dramatised",
+    "note": "Event canon; the vision of the earth in the cloud is our image. Ganga's 'that is exactly my wish' (11853-11854) is played as the smile."
+   },
+   "blockout": {
+    "set": "CSM",
+    "at": "centre",
+    "stage": {
+     "@ganga": "centre"
+    }
+   }
+  },
+  {
+   "id": "S09",
+   "scene": "02",
+   "dur": 5,
+   "chars": [
+    "@dyu"
+   ],
+   "beat": "twist",
+   "shot_type": "close_up",
+   "panel": "throw_us_into_the_water",
+   "camera": "Close-up, 85mm, locked",
+   "lens_mm": 85,
+   "camera_move": "locked",
+   "action": "@dyu asks her to throw each child into the water at birth so they are freed at once.",
+   "frame": "Close-up of @dyu facing LEFT, his face grave, the dull halo ring behind him; the pale gold of the sky road soft behind.",
+   "motion": [
+    "0-5s: he speaks steadily; he does not look away."
+   ],
+   "sound": "Water trickle; the drone holds.",
+   "dialogue": [
+    {
+     "who": "@dyu",
+     "line": "It behoveth thee to throw thy children after birth into the water, so that we may be rescued soon.",
+     "lang": "hi",
+     "lines": "11856-11859",
+     "on_screen": true
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Vishvarupa",
+   "ref": "",
+   "canon": {
+    "lines": "11856-11859",
+    "verdict": "canon",
+    "note": "Trimmed: 'O thou of three courses' and the rest of 11858-11859."
+   },
+   "blockout": {
+    "set": "CSM",
+    "at": "right",
+    "stage": {
+     "@dyu": "right"
+    }
+   }
+  },
+  {
+   "id": "S10",
+   "scene": "02",
+   "dur": 5,
+   "chars": [
+    "@ganga"
+   ],
+   "beat": "twist",
+   "shot_type": "close_up",
+   "panel": "one_son_must_live",
+   "camera": "Close-up, 85mm, locked",
+   "lens_mm": 85,
+   "camera_move": "locked",
+   "action": "@ganga agrees, and asks that one son at least may live.",
+   "frame": "Close-up of @ganga facing RIGHT; the vision of the earth now soft and far behind her; her eyes steady.",
+   "motion": [
+    "0-2s: a breath.",
+    "2-5s: she speaks the condition."
+   ],
+   "sound": "Silence under her line, then one soft bell.",
+   "dialogue": [
+    {
+     "who": "@ganga",
+     "line": "I shall do what ye desire. But provide ye that one son at least may live.",
+     "lang": "hi",
+     "lines": "11859-11861",
+     "on_screen": true
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Vishvarupa",
+   "ref": "",
+   "canon": {
+    "lines": "11859-11861",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "CSM",
+    "at": "left",
+    "stage": {
+     "@ganga": "left"
+    }
+   }
+  },
+  {
+   "id": "S11",
+   "scene": "02",
+   "dur": 5,
+   "chars": [
+    "@dyu"
+   ],
+   "beat": "payoff",
+   "shot_type": "medium",
+   "panel": "an_eighth_part",
+   "camera": "Medium, 50mm, locked",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "@dyu lays his palm on his chest: each Vasu will give an eighth part of his energy.",
+   "frame": "Medium of @dyu at frame centre facing LEFT, right palm flat on his chest; behind him, soft, the other Vasus raise their palms to their chests the same way.",
+   "motion": [
+    "0-5s: he speaks; one by one the palms behind him go to the chests."
+   ],
+   "sound": "Cloth rustle; a first soft bell tone.",
+   "dialogue": [
+    {
+     "who": "@dyu",
+     "line": "We shall each contribute an eighth part of our respective energies.",
+     "lang": "hi",
+     "lines": "11862-11863",
+     "on_screen": true
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Vishvarupa",
+   "ref": "",
+   "canon": {
+    "lines": "11862-11863",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "CSM",
+    "at": "right",
+    "stage": {
+     "@dyu": "centre"
+    }
+   }
+  },
+  {
+   "id": "S12",
+   "scene": "02",
+   "dur": 5,
+   "chars": [
+    "@dyu"
+   ],
+   "beat": "payoff",
+   "shot_type": "wide",
+   "panel": "eight_lights_merge",
+   "camera": "Locked symmetrical wide, 35mm",
+   "lens_mm": 35,
+   "camera_move": "locked",
+   "action": "Eight small lights leave the eight chests and fuse into one steady white-gold flame: the son who will live, childless.",
+   "frame": "Locked symmetrical wide: the eight Vasus in a ring on the cloud, @dyu at the near centre of the ring with his back three-quarter to camera; eight small lights drift to the centre of the ring and fuse into one white-gold flame at frame centre.",
+   "motion": [
+    "0-3s: eight lights leave the eight chests and drift inward.",
+    "3-5s: they fuse into one steady flame."
+   ],
+   "sound": "Eight soft bell tones, then one deeper tone.",
+   "dialogue": [
+    {
+     "who": "@dyu",
+     "line": "That son of thine, endued with great energy, shall be childless.",
+     "lang": "hi",
+     "lines": "11865-11866",
+     "on_screen": false
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Vishvarupa",
+   "ref": "",
+   "canon": {
+    "lines": "11862-11866",
+    "verdict": "dramatised",
+    "note": "The pact is canon; the eight lights fusing are our image of 'the sum thereof' (11863)."
+   },
+   "blockout": {
+    "set": "CSM",
+    "at": "centre",
+    "stage": {
+     "@dyu": "centre"
+    }
+   }
+  },
+  {
+   "id": "S13",
+   "scene": "02",
+   "dur": 4,
+   "chars": [],
+   "beat": "transition",
+   "shot_type": "sky",
+   "panel": "the_flame_falls",
+   "camera": "Wide, 24mm, tilt down after the flame",
+   "lens_mm": 24,
+   "camera_move": "crane_down",
+   "action": "The flame drops away toward the earth like a falling star; the Vasus are gone.",
+   "frame": "Wide down through a gap in the cloud: a single white-gold spark falling toward the silver river and the far white city at frame centre. The cloud road above is empty.",
+   "motion": [
+    "0-4s: the camera cranes down after the falling spark; the cloud closes above."
+   ],
+   "sound": "The deep tone fades into wind; far below, river sound.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Cloud gap and earth below as a sky plate from our own painted key frame; the falling spark is an FX element added in comp. No characters.",
+   "matched_ue5_world": "/Game/Unbuilt/L_Vishvarupa",
+   "ref": "",
+   "canon": {
+    "lines": "11870-11871",
+    "verdict": "dramatised",
+    "note": "'went away without waiting to the place they liked' (11870-11871). The falling flame is ours and hands over to sc03."
+   },
+   "blockout": {
+    "set": "CSM",
+    "at": "sky",
+    "stage": {}
+   }
+  }
+ ]
+}

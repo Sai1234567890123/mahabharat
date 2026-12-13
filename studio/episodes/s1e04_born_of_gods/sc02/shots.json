@@ -1,0 +1,560 @@
+{
+ "episode": "s1e04_born_of_gods_sc02",
+ "title": "Born of Gods: The Sun Answers (Scene 02)",
+ "runtime_s": 85,
+ "aspect": "16:9 with 2.39:1 letterbox; subject inside the 9:16 centre band for Shorts",
+ "source": "Ganguli, Adi Parva (mahabharat-research/source/B01-adi.txt) lines 13331-13358; Vana Parva (mahabharat-research/source/B03-vana.txt) lines 32134-32152 and 32278-32298, cited as 'B03 n-n'",
+ "location": "Flat roof terrace of Kuntibhoja's house at sunrise, facing east over the river plain",
+ "status": "draft (claude, 2026-12-13); sai approves the scene list and grades",
+ "route_status": "proposed 2026-12-13; sai approves (decision A: AI only for establishing_wide, crowd, sky, water)",
+ "screen_direction": "Kunti is LEFT facing right (east); Surya is RIGHT with the rising sun behind him, and no shot crosses the line between them.",
+ "scenes": [
+  {
+   "id": "02",
+   "title": "The Sun Answers",
+   "lines": "13331-13358; B03 32290-32298",
+   "verdict": "canon + dramatised",
+   "dur_s": 85,
+   "world_code": "MTH",
+   "matched_ue5_world": "/Game/Unbuilt/L_Mathura",
+   "anchors": [
+    "E04-02-01",
+    "E04-02-02",
+    "E04-02-03",
+    "E04-02-04",
+    "E04-02-05"
+   ]
+  }
+ ],
+ "acts": [
+  {
+   "name": "I. The test",
+   "from": "S01",
+   "to": "S04"
+  },
+  {
+   "name": "II. The god on the roof",
+   "from": "S05",
+   "to": "S10"
+  },
+  {
+   "name": "III. The light",
+   "from": "S11",
+   "to": "S13"
+  }
+ ],
+ "shots": [
+  {
+   "id": "S01",
+   "scene": "02",
+   "dur": 6,
+   "chars": [
+    "@kunti"
+   ],
+   "beat": "hook",
+   "shot_type": "sky",
+   "panel": "sunrise_over_roof",
+   "camera": "Wide, 24mm, slow crane down from sky to roof",
+   "lens_mm": 24,
+   "camera_move": "crane_down",
+   "action": "The sun breaks the eastern horizon over the river plain; on the roof a girl stands alone facing it.",
+   "frame": "Painted sunrise sky of cream and gold cloud, the sun's white-gold disc just clearing the horizon at frame right of centre over the river plain; a small 3D figure of @kunti on the roof terrace at lower left, facing right.",
+   "motion": [
+    "0-4s: crane down through layered cream and gold cloud to the roofline.",
+    "4-6s: hold as the disc clears the horizon."
+   ],
+   "sound": "Dawn chorus swells (FS-429048); wind across the roof (FS-711106).",
+   "dialogue": [],
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Sky plate only, image-to-video from our own painted key frame. The roof edge and Pritha are 3D, composited on top.",
+   "matched_ue5_world": "/Game/Unbuilt/L_Mathura",
+   "ref": "",
+   "canon": {
+    "lines": "13331-13332",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "MTH",
+    "at": "sky",
+    "stage": {
+     "@kunti": "left"
+    }
+   }
+  },
+  {
+   "id": "S02",
+   "scene": "02",
+   "dur": 6,
+   "chars": [
+    "@kunti"
+   ],
+   "beat": "setup",
+   "shot_type": "wide",
+   "panel": "pritha_on_the_roof",
+   "camera": "Wide, 35mm, locked",
+   "lens_mm": 35,
+   "camera_move": "locked",
+   "action": "@kunti stands at the roof's edge facing the rising sun, the wind in her coral silk.",
+   "frame": "Wide on the flat sandstone roof: @kunti (Pritha, girl variant) at frame left of centre facing right toward the low disc; a low cane day-bed with a white cotton cover under a cloth awning behind her at frame left; the river plain far below to the east.",
+   "motion": [
+    "0-6s: she gazes at the disc; the end of her sari and her plait lift in the morning wind."
+   ],
+   "sound": "Wind on the roof (FS-711106), birds (FS-429048).",
+   "dialogue": [],
+   "grade": "B",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Mathura",
+   "ref": "",
+   "canon": {
+    "lines": "13331-13332",
+    "verdict": "dramatised"
+   },
+   "blockout": {
+    "set": "MTH",
+    "at": "left",
+    "stage": {
+     "@kunti": "left"
+    }
+   }
+  },
+  {
+   "id": "S03",
+   "scene": "02",
+   "dur": 6,
+   "chars": [
+    "@kunti"
+   ],
+   "beat": "setup",
+   "shot_type": "medium",
+   "panel": "kunti_speaks_mantra",
+   "camera": "Medium, 50mm, slow orbit left of her, never past the line",
+   "lens_mm": 50,
+   "camera_move": "orbit",
+   "action": "@kunti joins her palms to the sun, draws breath and speaks the mantra under her breath, to test it.",
+   "frame": "Medium of @kunti facing frame right, joined palms at her chest, eyes closed, face lit gold from frame right; the disc a soft bloom off frame right.",
+   "motion": [
+    "0-3s: a slow small orbit on her left side; she draws one long breath.",
+    "3-6s: her lips move over the mantra; no words are heard."
+   ],
+   "sound": "Wind; one held breath.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Mathura",
+   "ref": "",
+   "canon": {
+    "lines": "13331-13332",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "MTH",
+    "at": "left",
+    "stage": {
+     "@kunti": "left"
+    }
+   }
+  },
+  {
+   "id": "S04",
+   "scene": "02",
+   "dur": 5,
+   "chars": [
+    "@kunti"
+   ],
+   "beat": "setup",
+   "shot_type": "insert",
+   "panel": "the_wind_stops",
+   "camera": "Insert, 50mm, locked, at waist height",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "The wind stops: the end of @kunti's sari falls still.",
+   "frame": "Medium insert at waist height: the coral silk end of @kunti's sari and the tail of her plait at the centre of frame, lifted by the wind; gold light from frame right.",
+   "motion": [
+    "0-2s: the cloth lifts in the wind.",
+    "2-5s: the wind dies; the cloth falls and hangs still."
+   ],
+   "sound": "The wind drops to silence.",
+   "dialogue": [],
+   "grade": "C",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Mathura",
+   "ref": "",
+   "canon": {
+    "lines": "13332",
+    "verdict": "dramatised"
+   },
+   "blockout": {
+    "set": "MTH",
+    "at": "left",
+    "stage": {
+     "@kunti": "left"
+    }
+   }
+  },
+  {
+   "id": "S05",
+   "scene": "02",
+   "dur": 7,
+   "chars": [
+    "@kunti",
+    "@surya"
+   ],
+   "beat": "accident",
+   "shot_type": "wide",
+   "panel": "the_disc_divides",
+   "camera": "Locked symmetrical wide, 35mm, zero camera movement",
+   "lens_mm": 35,
+   "camera_move": "locked",
+   "action": "The sun's disc brightens and a figure forms inside its light: by yoga, Surya divides himself in two, one self staying in the sky.",
+   "frame": "Strictly symmetrical sacred frame from behind and left of @kunti (small, frame left, back to camera): the disc at frame right of centre, a man-shaped light forming inside it; a second, fainter disc stays high in the sky above, still burning.",
+   "motion": [
+    "0-3s: the disc swells to white-gold; the shape of @surya forms within it.",
+    "3-7s: the light divides: one disc stays in the sky, the figure stands clear of it."
+   ],
+   "sound": "A pure rising chord (FS-819733); heat-shimmer hiss; no drums.",
+   "dialogue": [],
+   "grade": "S",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Mathura",
+   "ref": "",
+   "canon": {
+    "lines": "13332-13334",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "MTH",
+    "at": "right",
+    "stage": {
+     "@kunti": "left",
+     "@surya": "right"
+    }
+   }
+  },
+  {
+   "id": "S06",
+   "scene": "02",
+   "dur": 7,
+   "chars": [
+    "@surya"
+   ],
+   "beat": "accident",
+   "shot_type": "medium",
+   "panel": "surya_steps_onto_the_roof",
+   "camera": "Medium, 50mm, locked",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "@surya steps out of the light onto the roof and stops more than an arm's length from her, smiling.",
+   "frame": "Medium of @surya at frame right of centre facing left: honey-yellow skin, gold diadem with standing rays, rayed sun-disc earrings, gold scale mail, white silk dhoti with a gold border, the disc's light behind him; the stone under his bare feet lit gold.",
+   "motion": [
+    "0-4s: he steps forward out of the light onto the stone; the light spills across the roof.",
+    "4-7s: he stops, smiling, hands open and low."
+   ],
+   "sound": "The chord holds; a fire hum from the disc.",
+   "dialogue": [],
+   "grade": "S",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Mathura",
+   "ref": "",
+   "canon": {
+    "lines": "13333-13336",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "MTH",
+    "at": "right",
+    "stage": {
+     "@surya": "right"
+    }
+   }
+  },
+  {
+   "id": "S07",
+   "scene": "02",
+   "dur": 5,
+   "chars": [
+    "@kunti"
+   ],
+   "beat": "reaction",
+   "shot_type": "close_up",
+   "panel": "pritha_overcome",
+   "camera": "Close-up, 85mm, locked",
+   "lens_mm": 85,
+   "camera_move": "locked",
+   "action": "@kunti, overcome with surprise, steps back a pace.",
+   "frame": "Close-up of @kunti facing frame right, gold light full on her face, eyes very wide, lips parted; she draws back a little.",
+   "motion": [
+    "0-5s: she draws back half a step; her joined hands come apart."
+   ],
+   "sound": "The chord thins to a hum.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Mathura",
+   "ref": "",
+   "canon": {
+    "lines": "13334-13335",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "MTH",
+    "at": "left",
+    "stage": {
+     "@kunti": "left"
+    }
+   }
+  },
+  {
+   "id": "S08",
+   "scene": "02",
+   "dur": 7,
+   "chars": [
+    "@surya"
+   ],
+   "beat": "twist",
+   "shot_type": "medium",
+   "panel": "here_i_am",
+   "camera": "Medium close-up, 50mm, slow push-in",
+   "lens_mm": 50,
+   "camera_move": "slow_push",
+   "action": "@surya speaks to her, warm and smiling.",
+   "frame": "Medium close-up of @surya facing frame left, his rays soft, a warm patient smile; the disc a bloom behind his head.",
+   "motion": [
+    "0-7s: slow push-in as he speaks; the light moves with his open hand, his body does not."
+   ],
+   "sound": "His voice warm and dry, close; the hum under.",
+   "dialogue": [
+    {
+     "who": "@surya",
+     "line": "Here I am, O black-eyed girl! Tell me what I am to do for thee.",
+     "lang": "hi",
+     "lines": "13336-13337",
+     "on_screen": true
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Mathura",
+   "ref": "",
+   "canon": {
+    "lines": "13335-13337",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "MTH",
+    "at": "right",
+    "stage": {
+     "@surya": "right"
+    }
+   }
+  },
+  {
+   "id": "S09",
+   "scene": "02",
+   "dur": 7,
+   "chars": [
+    "@kunti",
+    "@surya"
+   ],
+   "beat": "reaction",
+   "shot_type": "two_shot",
+   "panel": "kunti_begs_pardon",
+   "camera": "Two-shot, 50mm, locked, Kunti left, Surya right",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "@kunti kneels, palms joined, and begs his pardon.",
+   "frame": "Two-shot: @kunti kneeling at frame left facing right, palms joined, head bowed; @surya standing at frame right, his light softened to a warm glow, more than an arm's length away.",
+   "motion": [
+    "0-2s: she sinks to her knees on the stone.",
+    "2-7s: she speaks, eyes down."
+   ],
+   "sound": "Roof room tone, her knees on stone; faint fire hum.",
+   "dialogue": [
+    {
+     "who": "@kunti",
+     "line": "I have summoned thee only to test its efficacy. For this offence I bow to thee.",
+     "lang": "hi",
+     "lines": "13342-13343",
+     "on_screen": true
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Mathura",
+   "ref": "",
+   "canon": {
+    "lines": "13341-13344",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "MTH",
+    "at": "two_shot",
+    "stage": {
+     "@kunti": "left",
+     "@surya": "right"
+    }
+   }
+  },
+  {
+   "id": "S10",
+   "scene": "02",
+   "dur": 6,
+   "chars": [
+    "@kunti",
+    "@surya"
+   ],
+   "beat": "twist",
+   "shot_type": "over_the_shoulder",
+   "panel": "it_must_bear_fruit",
+   "camera": "Over the shoulder, 85mm, locked, over Kunti's shoulder onto Surya",
+   "lens_mm": 85,
+   "camera_move": "locked",
+   "action": "@surya answers that his coming cannot be in vain.",
+   "frame": "Over @kunti's bowed head and shoulder (soft, frame left foreground) onto @surya at frame right of centre, calm and immovable; the light behind him pulses once.",
+   "motion": [
+    "0-6s: he answers quietly; on 'fruit' the light behind him pulses once."
+   ],
+   "sound": "His voice; the pulse is a soft low swell.",
+   "dialogue": [
+    {
+     "who": "@surya",
+     "line": "Amiable one, my approach cannot be futile; it must bear fruit.",
+     "lang": "hi",
+     "lines": "13346-13347",
+     "on_screen": true
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Mathura",
+   "ref": "",
+   "canon": {
+    "lines": "13344-13348",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "MTH",
+    "at": "right",
+    "stage": {
+     "@kunti": "left",
+     "@surya": "right"
+    }
+   }
+  },
+  {
+   "id": "S11",
+   "scene": "02",
+   "dur": 7,
+   "chars": [
+    "@kunti"
+   ],
+   "beat": "reaction",
+   "shot_type": "close_up",
+   "panel": "modesty_and_fear",
+   "camera": "Close-up, 85mm, locked",
+   "lens_mm": 85,
+   "camera_move": "locked",
+   "action": "@kunti, from modesty and fear of her relatives, does not consent; she looks down and to the left, then back to the light.",
+   "frame": "Close-up of @kunti facing frame right, head bowed, gold light on one cheek and cool blue shadow on the other; tears stand in her eyes.",
+   "motion": [
+    "0-4s: she looks down and to the left, toward the house below.",
+    "4-7s: she lifts her eyes to the light again, afraid."
+   ],
+   "sound": "Silence but for the hum.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Mathura",
+   "ref": "",
+   "canon": {
+    "lines": "13352-13356",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "MTH",
+    "at": "left",
+    "stage": {
+     "@kunti": "left"
+    }
+   }
+  },
+  {
+   "id": "S12",
+   "scene": "02",
+   "dur": 8,
+   "chars": [
+    "@kunti",
+    "@surya"
+   ],
+   "beat": "payoff",
+   "shot_type": "close_up",
+   "panel": "light_enters",
+   "camera": "Close-up, 85mm, slow push-in",
+   "lens_mm": 85,
+   "camera_move": "slow_push",
+   "action": "@surya's light folds into one point and enters her by yoga power; there is no touch.",
+   "frame": "Close-up of @kunti at frame centre facing right, eyes closing; @surya is only a soft defocused glow behind her at frame right; a single warm point of light settles at her brow.",
+   "motion": [
+    "0-3s: the glow behind her gathers into one bright point.",
+    "3-6s: the point drifts in and rests at her brow.",
+    "6-8s: her eyes close; the light goes into her."
+   ],
+   "sound": "The chord returns, pure, and resolves.",
+   "dialogue": [],
+   "grade": "S",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Mathura",
+   "ref": "",
+   "canon": {
+    "lines": "13355-13358; B03 32278-32281, 32294-32297",
+    "verdict": "dramatised"
+   },
+   "blockout": {
+    "set": "MTH",
+    "at": "left",
+    "stage": {
+     "@kunti": "left",
+     "@surya": "right"
+    }
+   }
+  },
+  {
+   "id": "S13",
+   "scene": "02",
+   "dur": 8,
+   "chars": [
+    "@kunti"
+   ],
+   "beat": "transition",
+   "shot_type": "medium",
+   "panel": "like_a_broken_creeper",
+   "camera": "Medium, 50mm, locked",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "@kunti sinks onto the day-bed like a broken creeper; when she opens her eyes the roof is empty and the sun is only the sun.",
+   "frame": "Medium of the shaded day-bed at frame centre under the awning: @kunti lying on her side on the white cotton cover, eyes closed; plain morning light on the stone; at frame right the empty place where @surya stood.",
+   "motion": [
+    "0-3s: she sinks down onto the day-bed, limp as a creeper.",
+    "3-6s: hold; the god's light is gone, the roof ordinary.",
+    "6-8s: her eyes open."
+   ],
+   "sound": "The chord cuts to plain morning birds (FS-614404).",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Mathura",
+   "ref": "",
+   "canon": {
+    "lines": "B03 32281-32283, 32290-32298; 13363-13364",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "MTH",
+    "at": "centre",
+    "stage": {
+     "@kunti": "centre"
+    }
+   }
+  }
+ ]
+}

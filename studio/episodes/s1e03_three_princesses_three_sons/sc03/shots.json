@@ -1,0 +1,527 @@
+{
+ "episode": "s1e03_three_princesses_three_sons_sc03",
+ "title": "Three Princesses, Three Sons: I Stand Here Resolved to Fight (Scene 03)",
+ "runtime_s": 75,
+ "aspect": "16:9 with 2.39:1 letterbox; subject inside the 9:16 centre band for Shorts",
+ "source": "Ganguli, Adi Parva (mahabharat-research/source/B01-adi.txt) lines 12484-12518",
+ "location": "The Kashi pavilion: Bhishma's chariot at the open edge of the floor, the tiers of kings, the red and saffron awnings in the wind; outside, the yard where the kings' chariots are yoked.",
+ "status": "draft (claude, 2026-12-13); sai approves the scene list and grades",
+ "route_status": "proposed 2026-12-13; sai approves (decision A: AI only for establishing_wide, crowd, sky, water)",
+ "screen_direction": "Bhishma on his chariot LEFT facing right; the assembled kings RIGHT facing left; the chariot leaves frame LEFT and the pursuers stream RIGHT to LEFT.",
+ "scenes": [
+  {
+   "id": "03",
+   "title": "I Stand Here Resolved to Fight",
+   "lines": "12485-12518",
+   "verdict": "canon + dramatised",
+   "dur_s": 75,
+   "world_code": "KSH (re-dress of PAN kit)",
+   "matched_ue5_world": "/Game/Unbuilt/L_Panchala",
+   "anchors": [
+    "E03-03-01",
+    "E03-03-02",
+    "E03-03-03",
+    "E03-03-04"
+   ]
+  }
+ ],
+ "acts": [
+  {
+   "name": "I. The speech",
+   "from": "S01",
+   "to": "S05"
+  },
+  {
+   "name": "II. The challenge",
+   "from": "S06",
+   "to": "S08"
+  },
+  {
+   "name": "III. The kings arm",
+   "from": "S09",
+   "to": "S12"
+  }
+ ],
+ "shots": [
+  {
+   "id": "S01",
+   "scene": "03",
+   "dur": 6,
+   "chars": [
+    "@bhishma",
+    "@ambika",
+    "@amba",
+    "@ambalika"
+   ],
+   "beat": "setup",
+   "shot_type": "wide",
+   "panel": "chariot_at_the_edge",
+   "camera": "Wide, 35mm, locked, side-on to the pavilion edge",
+   "lens_mm": 35,
+   "camera_move": "locked",
+   "action": "@bhishma stands on his chariot platform at the pavilion edge and turns to address the kings; the princesses sit at the rail behind him.",
+   "frame": "Wide side-on: @bhishma's chariot at frame left, @bhishma standing on the platform facing frame right with his bow, @ambika, @amba and @ambalika seated at the rail behind him; the standing tiers of kings as a soft mass at frame right; awning cloth snapping in the wind.",
+   "motion": [
+    "0-4s: wind lifts the awnings; he turns toward the kings.",
+    "4-6s: he plants his bow; silence falls."
+   ],
+   "sound": "Wind snapping the awnings; the festive motif cut to silence.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Panchala",
+   "ref": "",
+   "canon": {
+    "lines": "12484-12486",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "KSH",
+    "at": "left",
+    "stage": {
+     "@bhishma": "left",
+     "@ambika": "left",
+     "@amba": "left",
+     "@ambalika": "left"
+    }
+   }
+  },
+  {
+   "id": "S02",
+   "scene": "03",
+   "dur": 8,
+   "chars": [
+    "@bhishma"
+   ],
+   "beat": "setup",
+   "shot_type": "medium",
+   "panel": "the_forms_of_marriage",
+   "camera": "Medium, 50mm, low angle, locked",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "@bhishma names the ways a maiden may be wed, his voice deep as the roar of the clouds.",
+   "frame": "Low-angle medium of @bhishma on the chariot platform at frame left of centre, facing frame right, bow upright in his left hand, the awning a red blur above.",
+   "motion": [
+    "0-8s: he speaks steadily, one hand open; the awning cloth snaps behind him."
+   ],
+   "sound": "Thunder roll under the voice (FS-242015, low), wind.",
+   "dialogue": [
+    {
+     "who": "@bhishma",
+     "line": "Some take away maidens by force. Some wed with the consent of the maidens, some by going unto the maidens' parents and obtaining their sanction.",
+     "lang": "hi",
+     "lines": "12490-12493",
+     "on_screen": true
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Panchala",
+   "ref": "",
+   "canon": {
+    "lines": "12486-12494",
+    "verdict": "canon",
+    "note": "The eight forms (12486-12494) cut to one line; trimmed: 'some by drugging them into consent' (12492). The full list is not staged (episode open question 5)."
+   },
+   "blockout": {
+    "set": "KSH",
+    "at": "left",
+    "stage": {
+     "@bhishma": "left"
+    }
+   }
+  },
+  {
+   "id": "S03",
+   "scene": "03",
+   "dur": 6,
+   "chars": [
+    "@bhishma"
+   ],
+   "beat": "setup",
+   "shot_type": "over_the_shoulder",
+   "panel": "to_the_kings",
+   "camera": "Over-the-shoulder, 35mm, past Bhishma to the standing kings",
+   "lens_mm": 35,
+   "camera_move": "locked",
+   "action": "Past @bhishma's shoulder, the kings listen in their tiers.",
+   "frame": "Over @bhishma's right shoulder (soft foreground at frame left, silver-white cuirass, white turban) to the tiers of standing kings at frame right, mid-ground only, faces too small to read, ornaments glinting.",
+   "motion": [
+    "0-6s: he speaks on; a ripple of anger moves through the tiers."
+   ],
+   "sound": "His voice; a low murmur from the tiers.",
+   "dialogue": [
+    {
+     "who": "@bhishma",
+     "line": "Kings, however, speak highly of the self-choice, and themselves wed according to it.",
+     "lang": "hi",
+     "lines": "12495-12496",
+     "on_screen": false
+    }
+   ],
+   "grade": "B",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Panchala",
+   "ref": "",
+   "canon": {
+    "lines": "12494-12496",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "KSH",
+    "at": "left",
+    "stage": {
+     "@bhishma": "left"
+    }
+   }
+  },
+  {
+   "id": "S04",
+   "scene": "03",
+   "dur": 7,
+   "chars": [
+    "@bhishma"
+   ],
+   "beat": "setup",
+   "shot_type": "close_up",
+   "panel": "dearly_prized",
+   "camera": "Close-up, 85mm, slow push-in, low angle",
+   "lens_mm": 85,
+   "camera_move": "slow_push",
+   "action": "@bhishma says the sages prize the wife taken by force from among assembled kings.",
+   "frame": "Close-up of @bhishma at frame left of centre facing frame right, calm, a gold rim of light on the grey at his temple; the princesses a soft blur behind him.",
+   "motion": [
+    "0-7s: he speaks; camera pushes slowly toward his eyes."
+   ],
+   "sound": "Thunder under the voice, low.",
+   "dialogue": [
+    {
+     "who": "@bhishma",
+     "line": "But the sages have said that that wife is dearly to be prized who is taken away by force from amidst the concourse of princes and kings.",
+     "lang": "hi",
+     "lines": "12496-12499",
+     "on_screen": true
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Panchala",
+   "ref": "",
+   "canon": {
+    "lines": "12496-12499",
+    "verdict": "canon",
+    "note": "Trimmed for time: 'after the slaughter of opponents' and 'invited to a self-choice ceremony' (12497-12499)."
+   },
+   "blockout": {
+    "set": "KSH",
+    "at": "left",
+    "stage": {
+     "@bhishma": "left"
+    }
+   }
+  },
+  {
+   "id": "S05",
+   "scene": "03",
+   "dur": 5,
+   "chars": [
+    "@ambika",
+    "@amba",
+    "@ambalika"
+   ],
+   "beat": "reaction",
+   "shot_type": "medium",
+   "panel": "princesses_listen",
+   "camera": "Medium three-shot, 50mm, locked, from the chariot rail",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "At the chariot rail @ambika and @ambalika hold each other; @amba sits still, looking toward the tiers.",
+   "frame": "Medium of the three princesses at the rail: @ambika at left and @ambalika at right clutching each other's hands, @amba at centre very still, eyes on the tiers at frame right.",
+   "motion": [
+    "0-5s: @ambalika's breath catches; @amba does not move."
+   ],
+   "sound": "Wind; his voice continuing, distant.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Panchala",
+   "ref": "",
+   "canon": {
+    "lines": "12484-12485",
+    "verdict": "dramatised"
+   },
+   "blockout": {
+    "set": "KSH",
+    "at": "left",
+    "stage": {
+     "@ambika": "left",
+     "@amba": "centre",
+     "@ambalika": "right"
+    }
+   }
+  },
+  {
+   "id": "S06",
+   "scene": "03",
+   "dur": 9,
+   "chars": [
+    "@bhishma"
+   ],
+   "beat": "twist",
+   "shot_type": "extreme_close_up",
+   "panel": "resolved_to_fight",
+   "camera": "Extreme close-up, 100mm, locked",
+   "lens_mm": 100,
+   "camera_move": "locked",
+   "action": "@bhishma gives the challenge without raising his voice: vanquish me, or be vanquished.",
+   "frame": "Extreme close-up of @bhishma's eyes and brow, calm and absolute, at the centre of frame; behind him the blurred red awning.",
+   "motion": [
+    "0-8s: he says the challenge, steady.",
+    "8-9s: the thunder drum hits on the last word."
+   ],
+   "sound": "Silence under the voice, then thunder drum (FS-679720).",
+   "dialogue": [
+    {
+     "who": "@bhishma",
+     "line": "Therefore, ye monarchs, I bear away these maidens hence by force. Strive ye to vanquish me or to be vanquished. Ye monarchs, I stand here resolved to fight!",
+     "lang": "hi",
+     "lines": "12499-12502",
+     "on_screen": true
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Panchala",
+   "ref": "",
+   "canon": {
+    "lines": "12499-12502",
+    "verdict": "canon",
+    "note": "Trimmed: 'to the best of your might' (12500)."
+   },
+   "blockout": {
+    "set": "KSH",
+    "at": "centre",
+    "stage": {
+     "@bhishma": "centre"
+    }
+   }
+  },
+  {
+   "id": "S07",
+   "scene": "03",
+   "dur": 5,
+   "chars": [
+    "@bhishma",
+    "@ambika",
+    "@amba",
+    "@ambalika"
+   ],
+   "beat": "payoff",
+   "shot_type": "wide",
+   "panel": "chariot_speeds_away",
+   "camera": "Wide, 28mm, locked; the chariot pulls out frame left",
+   "lens_mm": 28,
+   "camera_move": "locked",
+   "action": "@bhishma's chariot speeds away from the pavilion, @bhishma looking back at the kings, bow raised.",
+   "frame": "Wide at the pavilion edge: the chariot pulls out toward frame left, horses at full stretch, @bhishma standing facing back toward frame right with his bow raised, the princesses at the rail; the pavilion and tiers behind at frame right.",
+   "motion": [
+    "0-2s: the charioteer shakes the reins.",
+    "2-5s: the chariot surges out toward frame left; dust kicks up."
+   ],
+   "sound": "Wheel lurch, horses (FS-675421), wheel rumble (FS-480042).",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Panchala",
+   "ref": "",
+   "canon": {
+    "lines": "12502-12505",
+    "verdict": "canon",
+    "note": "'he sped his chariot away, challenging the invited kings to a fight' (12504-12505)."
+   },
+   "blockout": {
+    "set": "KSH",
+    "at": "left",
+    "stage": {
+     "@bhishma": "left",
+     "@ambika": "left",
+     "@amba": "left",
+     "@ambalika": "left"
+    }
+   }
+  },
+  {
+   "id": "S08",
+   "scene": "03",
+   "dur": 5,
+   "chars": [
+    "@ambika",
+    "@amba",
+    "@ambalika"
+   ],
+   "beat": "reaction",
+   "shot_type": "medium",
+   "panel": "garlands_fall",
+   "camera": "Medium, 50mm, handheld, on the chariot",
+   "lens_mm": 50,
+   "camera_move": "handheld",
+   "action": "The princesses grip the rail as the chariot lurches; their garlands fall into the dust; @amba looks back.",
+   "frame": "Medium on the moving chariot: @ambika and @ambalika gripping the rail at left and right, @amba at centre turning back toward frame right; marigold garlands slipping over the rail.",
+   "motion": [
+    "0-3s: the chariot lurches; garlands fall from their hands.",
+    "3-5s: @amba looks back, searching for one face."
+   ],
+   "sound": "Wheels, horses, a garland hitting dust.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Panchala",
+   "ref": "",
+   "canon": {
+    "lines": "12503-12505",
+    "verdict": "dramatised"
+   },
+   "blockout": {
+    "set": "KSH",
+    "at": "centre",
+    "stage": {
+     "@ambika": "left",
+     "@amba": "centre",
+     "@ambalika": "right"
+    }
+   }
+  },
+  {
+   "id": "S09",
+   "scene": "03",
+   "dur": 6,
+   "chars": [],
+   "beat": "accident",
+   "shot_type": "crowd",
+   "panel": "kings_stand_up",
+   "camera": "Wide, 28mm, slow push-in across the pavilion",
+   "lens_mm": 28,
+   "camera_move": "slow_push",
+   "action": "The challenged kings stand up all together, slapping their arms in wrath.",
+   "frame": "The pavilion seen from mid-distance: the tiers of kings on their feet, arms raised and slapping, garlands torn off; no face closer than mid-ground. Warm light through the awnings.",
+   "motion": [
+    "0-6s: push in on the uproar as the kings surge down from the tiers."
+   ],
+   "sound": "Crowd commotion (FS-764265), war drums begin.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Crowd plate image-to-video from our L_Panchala (Kashi re-dress) layout render, instanced PLAN-025 bodies. No named character in frame.",
+   "matched_ue5_world": "/Game/Unbuilt/L_Panchala",
+   "ref": "",
+   "canon": {
+    "lines": "12509-12510",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "KSH",
+    "at": "centre",
+    "stage": {}
+   }
+  },
+  {
+   "id": "S10",
+   "scene": "03",
+   "dur": 6,
+   "chars": [],
+   "beat": "accident",
+   "shot_type": "crowd",
+   "panel": "meteoric_flashes",
+   "camera": "Wide, 35mm, locked",
+   "lens_mm": 35,
+   "camera_move": "locked",
+   "action": "The kings cast off their ornaments and buckle on armour; the flashing metal looks like meteors in the sky.",
+   "frame": "Wide of the pavilion floor in turmoil: kings stripping off ornaments and buckling on armour, attendants running with cuirasses and bows; sun catches the metal in bright streaks across the frame; no face closer than mid-ground.",
+   "motion": [
+    "0-6s: flashes of gold and silver streak across the frame like falling stars."
+   ],
+   "sound": "Armour clank (FS-791127), crowd din (FS-764265).",
+   "dialogue": [],
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Crowd plate image-to-video from our L_Panchala layout render; the meteor-like flashes are a 2D light pass on top. No named character in frame.",
+   "matched_ue5_world": "/Game/Unbuilt/L_Panchala",
+   "ref": "",
+   "canon": {
+    "lines": "12510-12515",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "KSH",
+    "at": "centre",
+    "stage": {}
+   }
+  },
+  {
+   "id": "S11",
+   "scene": "03",
+   "dur": 6,
+   "chars": [],
+   "beat": "setup",
+   "shot_type": "insert",
+   "panel": "armour_buckled",
+   "camera": "Insert, 50mm, locked, hands only",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "Hands throw a gold garland to the floor and pull tight the strap of a breastplate.",
+   "frame": "Insert at centre: a king's hands (no face) dropping a jewelled garland onto the wooden floor and hauling a breastplate strap tight; an armlet flashes.",
+   "motion": [
+    "0-3s: the garland drops.",
+    "3-6s: the strap is pulled tight."
+   ],
+   "sound": "Armour clank (FS-791127), a buckle snapping shut.",
+   "dialogue": [],
+   "grade": "C",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Panchala",
+   "ref": "",
+   "canon": {
+    "lines": "12510-12512",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "KSH",
+    "at": "ground",
+    "stage": {}
+   }
+  },
+  {
+   "id": "S12",
+   "scene": "03",
+   "dur": 6,
+   "chars": [],
+   "beat": "transition",
+   "shot_type": "crowd",
+   "panel": "chariots_pursue",
+   "camera": "Wide, 28mm, locked, chariots cross right to left",
+   "lens_mm": 28,
+   "camera_move": "locked",
+   "action": "Charioteers bring up the cars; the kings mount with weapons raised and pour out after Bhishma.",
+   "frame": "Wide outside the open side of the pavilion: many chariots wheel out from frame right toward frame left, warriors standing with bows raised; dust rising; figures small.",
+   "motion": [
+    "0-6s: chariots stream from frame right to frame left; dust fills the frame."
+   ],
+   "sound": "Horses, wheels (FS-480042), war drums at full pace.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Crowd and chariot plate image-to-video from our L_Panchala layout render with instanced chariots (SM_krk_rank_chariot). No named character in frame.",
+   "matched_ue5_world": "/Game/Unbuilt/L_Panchala",
+   "ref": "",
+   "canon": {
+    "lines": "12515-12518",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "KSH",
+    "at": "right",
+    "stage": {}
+   }
+  }
+ ]
+}

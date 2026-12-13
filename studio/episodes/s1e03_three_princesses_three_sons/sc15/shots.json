@@ -1,0 +1,672 @@
+{
+ "episode": "s1e03_three_princesses_three_sons_sc15",
+ "title": "Three Princesses, Three Sons: The Stake and the Three Sons (Scene 15)",
+ "runtime_s": 90,
+ "aspect": "16:9 with 2.39:1 letterbox; subject inside the 9:16 centre band for Shorts",
+ "source": "Ganguli, Adi Parva (mahabharat-research/source/B01-adi.txt) lines 13094-13186, 13198-13249",
+ "location": "Painted-card vignette (flat painted layers, PLAN-088): Mandavya's hermitage at the foot of a tree at night, then the hall of the god of justice as a painted cosmic plate; then Hastinapura in its golden age and the palace practice ground by day. Clay, wood, thatch and cotton; no stone idols.",
+ "status": "draft (claude, 2026-12-13); sai approves the scene list and grades",
+ "route_status": "proposed 2026-12-13; sai approves (decision A: AI only for establishing_wide, crowd, sky, water)",
+ "screen_direction": "Mandavya is LEFT facing right and the god of justice RIGHT on his throne; the guards come in from the RIGHT; at the end Bhishma is centre with the three boys before him, Dhritarashtra LEFT, Pandu centre, Vidura RIGHT.",
+ "scenes": [
+  {
+   "id": "15",
+   "title": "The Stake and the Three Sons",
+   "lines": "13088-13186, 13198-13248",
+   "verdict": "dramatised",
+   "dur_s": 90,
+   "world_code": "HRM",
+   "matched_ue5_world": "/Game/Unbuilt/L_Hermitage",
+   "anchors": [
+    "E03-15-01",
+    "E03-15-02",
+    "E03-15-03",
+    "E03-15-04",
+    "E03-15-05",
+    "E03-15-06"
+   ]
+  }
+ ],
+ "acts": [
+  {
+   "name": "I. The silent sage",
+   "from": "S01",
+   "to": "S06"
+  },
+  {
+   "name": "II. The god of justice",
+   "from": "S07",
+   "to": "S11"
+  },
+  {
+   "name": "III. The golden age and the three sons",
+   "from": "S12",
+   "to": "S16"
+  }
+ ],
+ "shots": [
+  {
+   "id": "S01",
+   "scene": "15",
+   "dur": 6,
+   "chars": [
+    "@mandavya"
+   ],
+   "beat": "hook",
+   "shot_type": "wide",
+   "panel": "the_silent_sage",
+   "camera": "Wide, 35mm, locked, painted-card",
+   "lens_mm": 35,
+   "camera_move": "locked",
+   "action": "@mandavya sits silent at the foot of his tree, arms raised in the vow of silence.",
+   "frame": "Painted-card vignette: a hermitage at night, a great tree, a thatched hut behind; @mandavya LEFT of centre seated at its foot, gaunt, both arms raised straight above his head, palms open, eyes closed, bark cloth at the waist. Flat painted layers with gentle parallax.",
+   "motion": [
+    "0-6s: the painted layers drift slowly; he does not move."
+   ],
+   "sound": "Night crickets (FS-848222); the end-section drone enters.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Hermitage",
+   "ref": "",
+   "canon": {
+    "lines": "13094-13098",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "HRM",
+    "at": "left",
+    "stage": {
+     "@mandavya": "left"
+    }
+   }
+  },
+  {
+   "id": "S02",
+   "scene": "15",
+   "dur": 5,
+   "chars": [
+    "@mandavya"
+   ],
+   "beat": "setup",
+   "shot_type": "wide",
+   "panel": "robbers_hide",
+   "camera": "Wide, 35mm, locked, painted-card",
+   "lens_mm": 35,
+   "camera_move": "locked",
+   "action": "Robbers laden with spoil slip into the asylum, hide their booty and themselves.",
+   "frame": "Painted-card vignette: same hermitage; dark silhouettes of a few robbers with bundles slip in from frame right behind @mandavya and crouch behind the hut. He sits on, arms raised.",
+   "motion": [
+    "0-5s: the silhouettes slide in right to left and vanish behind the hut."
+   ],
+   "sound": "Running feet on earth; bundles dropped; crickets stop.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Hermitage",
+   "ref": "",
+   "canon": {
+    "lines": "13098-13103",
+    "verdict": "canon",
+    "note": "Robbers are painted silhouettes, not tags."
+   },
+   "blockout": {
+    "set": "HRM",
+    "at": "left",
+    "stage": {
+     "@mandavya": "left"
+    }
+   }
+  },
+  {
+   "id": "S03",
+   "scene": "15",
+   "dur": 5,
+   "chars": [
+    "@mandavya"
+   ],
+   "beat": "setup",
+   "shot_type": "medium",
+   "panel": "he_says_nothing",
+   "camera": "Medium, 50mm, locked, painted-card",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "The guards question @mandavya about the thieves; he says not a word.",
+   "frame": "Painted-card vignette: medium on @mandavya LEFT of centre, eyes closed, arms raised; torchlight sweeping across him from frame right, the guards' shadows on the tree.",
+   "motion": [
+    "0-5s: torchlight swings across him; a guard's shadow leans in; he does not answer."
+   ],
+   "sound": "Torches (UE-TorchFire hiss); a guard's question as walla only.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Hermitage",
+   "ref": "",
+   "canon": {
+    "lines": "13103-13108",
+    "verdict": "canon",
+    "note": "The guard's question (13105-13107) plays as walla, not subtitled."
+   },
+   "blockout": {
+    "set": "HRM",
+    "at": "left",
+    "stage": {
+     "@mandavya": "left"
+    }
+   }
+  },
+  {
+   "id": "S04",
+   "scene": "15",
+   "dur": 4,
+   "chars": [
+    "@mandavya"
+   ],
+   "beat": "accident",
+   "shot_type": "wide",
+   "panel": "seized_with_the_thieves",
+   "camera": "Wide, 35mm, locked, painted-card",
+   "lens_mm": 35,
+   "camera_move": "locked",
+   "action": "The guards find the robbers and the plunder and seize @mandavya with them.",
+   "frame": "Painted-card vignette: wide; torches RIGHT; the robbers dragged out from behind the hut; two guard silhouettes lift @mandavya by the arms, his arms still half raised.",
+   "motion": [
+    "0-4s: the guards pull the robbers out and take the sage with them toward frame right."
+   ],
+   "sound": "Shouts as walla, scuffle, torches.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Hermitage",
+   "ref": "",
+   "canon": {
+    "lines": "13108-13112",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "HRM",
+    "at": "left",
+    "stage": {
+     "@mandavya": "left"
+    }
+   }
+  },
+  {
+   "id": "S05",
+   "scene": "15",
+   "dur": 5,
+   "chars": [
+    "@mandavya"
+   ],
+   "beat": "accident",
+   "shot_type": "wide",
+   "panel": "the_long_shadow",
+   "camera": "Wide, 24mm, locked, painted-card, moonlight",
+   "lens_mm": 24,
+   "camera_move": "locked",
+   "action": "Wrongly sentenced, the sage lives on in meditation; the punishment is shown only as a long vertical shadow.",
+   "frame": "Painted-card vignette: moonlit hermitage ground; @mandavya's calm face and shoulders high in the frame against the stars, eyes closed; on the ground below, only a long thin vertical shadow cast by the moon. No body below the shoulders, no wound.",
+   "motion": [
+    "0-5s: the moon moves; the long shadow turns slowly across the ground; his face stays calm."
+   ],
+   "sound": "Night river (FS-658081); silence under it.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Hermitage",
+   "ref": "",
+   "canon": {
+    "lines": "13112-13118",
+    "verdict": "dramatised",
+    "note": "The impalement (13113-13114) is shown only as a shadow (bible: no gore)."
+   },
+   "blockout": {
+    "set": "HRM",
+    "at": "left",
+    "stage": {
+     "@mandavya": "left"
+    }
+   }
+  },
+  {
+   "id": "S06",
+   "scene": "15",
+   "dur": 5,
+   "chars": [
+    "@mandavya"
+   ],
+   "beat": "reaction",
+   "shot_type": "wide",
+   "panel": "birds_at_night",
+   "camera": "Wide, 35mm, locked, painted-card",
+   "lens_mm": 35,
+   "camera_move": "locked",
+   "action": "The sages come at night as birds and ask his sin; @mandavya says he blames no one but himself.",
+   "frame": "Painted-card vignette: a ring of great white birds landing on the moonlit ground around the long shadow; @mandavya's face high at frame left, eyes opening.",
+   "motion": [
+    "0-3s: the birds land in a ring.",
+    "3-5s: he answers them, calm."
+   ],
+   "sound": "Wing flaps (FS-843855, FS-676456); a soft chorus for the birds.",
+   "dialogue": [
+    {
+     "who": "@mandavya",
+     "line": "Whom shall I blame for this? None else hath offended against me!",
+     "lang": "hi",
+     "lines": "13137-13138",
+     "on_screen": true
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Hermitage",
+   "ref": "",
+   "canon": {
+    "lines": "13118-13138",
+    "verdict": "canon",
+    "note": "The birds' question (13121-13124) is the soft chorus, not subtitled. Not staged: the king's plea and the stake cut off (13138-13152)."
+   },
+   "blockout": {
+    "set": "HRM",
+    "at": "left",
+    "stage": {
+     "@mandavya": "left"
+    }
+   }
+  },
+  {
+   "id": "S07",
+   "scene": "15",
+   "dur": 5,
+   "chars": [
+    "@mandavya",
+    "@yama"
+   ],
+   "beat": "setup",
+   "shot_type": "wide",
+   "panel": "hall_of_justice",
+   "camera": "Wide, 35mm, locked, symmetrical, painted-card",
+   "lens_mm": 35,
+   "camera_move": "locked",
+   "action": "Ani-Mandavya walks into the abode of the god of justice, seated on his throne.",
+   "frame": "Painted-card vignette: painted cosmic hall of deep blue and dark gold; @yama (the god of justice) RIGHT on a dark throne, calm, very dark skin, white-and-gold silk; @mandavya enters from frame left and stops, upright.",
+   "motion": [
+    "0-5s: Mandavya walks left to right and stops before the throne."
+   ],
+   "sound": "Low gong (FS-257199); reverb room.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Vishvarupa",
+   "ref": "",
+   "canon": {
+    "lines": "13152-13157",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "CSM",
+    "at": "two_shot",
+    "stage": {
+     "@mandavya": "left",
+     "@yama": "throne"
+    }
+   }
+  },
+  {
+   "id": "S08",
+   "scene": "15",
+   "dur": 6,
+   "chars": [
+    "@mandavya",
+    "@yama"
+   ],
+   "beat": "twist",
+   "shot_type": "two_shot",
+   "panel": "the_insect",
+   "camera": "Two-shot, 35mm, locked, painted-card",
+   "lens_mm": 35,
+   "camera_move": "locked",
+   "action": "The god of justice tells @mandavya his sin: as a child he pierced a little insect on a blade of grass.",
+   "frame": "Painted-card vignette: @mandavya LEFT, @yama RIGHT on the throne; between them, small at centre, a painted insect on a blade of grass, glowing softly.",
+   "motion": [
+    "0-6s: the god speaks; the little painted image glows between them."
+   ],
+   "sound": "Reverb voice, light; a high thin note on 'insect'.",
+   "dialogue": [
+    {
+     "who": "@yama",
+     "line": "O thou of ascetic wealth, a little insect was once pierced by thee on a blade of grass. Thou bearest now the consequence of the act.",
+     "lang": "hi",
+     "lines": "13161-13163",
+     "on_screen": true
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Vishvarupa",
+   "ref": "",
+   "canon": {
+    "lines": "13161-13168",
+    "verdict": "canon",
+    "note": "Ganguli: an insect on a blade of grass, not a dragonfly on a thorn (13161-13162)."
+   },
+   "blockout": {
+    "set": "CSM",
+    "at": "two_shot",
+    "stage": {
+     "@mandavya": "left",
+     "@yama": "throne"
+    }
+   }
+  },
+  {
+   "id": "S09",
+   "scene": "15",
+   "dur": 7,
+   "chars": [
+    "@mandavya"
+   ],
+   "beat": "twist",
+   "shot_type": "close_up",
+   "panel": "born_a_sudra",
+   "camera": "Close-up, 85mm, locked, painted-card",
+   "lens_mm": 85,
+   "camera_move": "locked",
+   "action": "@mandavya declares a child's act no sin and curses the god to be born among men in the Sudra order.",
+   "frame": "Painted-card vignette: close-up of @mandavya LEFT third facing right, eyes open now, steady and stern; the hall dims behind him.",
+   "motion": [
+    "0-7s: he speaks the law and the curse; the hall's gold dims on the last word."
+   ],
+   "sound": "Gong (FS-257199) at the end; reverb.",
+   "dialogue": [
+    {
+     "who": "@mandavya",
+     "line": "That shall not be a sin which may be done by a child. Thou shalt, therefore, O god of justice, have to be born among men even in the Sudra order.",
+     "lang": "hi",
+     "lines": "13168-13174",
+     "on_screen": true
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Vishvarupa",
+   "ref": "",
+   "canon": {
+    "lines": "13168-13177",
+    "verdict": "canon",
+    "note": "The age limit (twelve, then fourteen: 13168-13169, 13175-13176) is not subtitled (episode note)."
+   },
+   "blockout": {
+    "set": "CSM",
+    "at": "left",
+    "stage": {
+     "@mandavya": "left"
+    }
+   }
+  },
+  {
+   "id": "S10",
+   "scene": "15",
+   "dur": 5,
+   "chars": [],
+   "beat": "transition",
+   "shot_type": "sky",
+   "panel": "dharma_descends",
+   "camera": "Wide, 24mm, slow crane down with the light, painted sky",
+   "lens_mm": 24,
+   "camera_move": "crane_down",
+   "action": "The god's light falls from the dark sky toward the earth.",
+   "frame": "A painted night sky at centre: a single point of white-gold light falling slowly from top of frame toward the dark curve of the earth and a far silver river.",
+   "motion": [
+    "0-5s: the light falls; the camera cranes down with it from the stars to the earth."
+   ],
+   "sound": "A long held note; a bell (FS-206041) as it reaches the earth.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Sky plate only, image-to-video from our own painted key frame (PLAN-088 card style); the falling light is a 2D FX element on top.",
+   "matched_ue5_world": "/Game/Unbuilt/L_Vishvarupa",
+   "ref": "",
+   "canon": {
+    "lines": "13181-13182",
+    "verdict": "dramatised",
+    "note": "Our image for 'had his birth as Vidura' (13181-13182)."
+   },
+   "blockout": {
+    "set": "CSM",
+    "at": "sky",
+    "stage": {}
+   }
+  },
+  {
+   "id": "S11",
+   "scene": "15",
+   "dur": 7,
+   "chars": [
+    "@ambika_maid",
+    "@vidura"
+   ],
+   "beat": "payoff",
+   "shot_type": "close_up",
+   "panel": "dharma_born",
+   "camera": "Close-up, 85mm, slow push-in, dawn",
+   "lens_mm": 85,
+   "camera_move": "slow_push",
+   "action": "Freed, @ambika_maid cradles her newborn son @vidura, whose eyes are open and quiet.",
+   "frame": "Close-up at centre: @ambika_maid in her own unbleached cotton sari with the rust-copper border, the end over her head, no gold, one copper bangle, cradling newborn @vidura in white cloth; his eyes open and calm; dawn light from frame right.",
+   "motion": [
+    "0-7s: slow push in from her face to the baby's open eyes."
+   ],
+   "sound": "Dawn birds (FS-653946); a bell's tail.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "ref": "",
+   "canon": {
+    "lines": "13061-13066, 13181-13186",
+    "verdict": "canon",
+    "note": "Cloth and light only for the newborn (bible). The 'ring of light' in the anchor is dropped: no effect on the child."
+   },
+   "blockout": {
+    "set": "HST",
+    "at": "centre",
+    "stage": {
+     "@ambika_maid": "centre",
+     "@vidura": "centre"
+    }
+   }
+  },
+  {
+   "id": "S12",
+   "scene": "15",
+   "dur": 8,
+   "chars": [],
+   "beat": "payoff",
+   "shot_type": "establishing_wide",
+   "panel": "golden_age",
+   "camera": "Extreme wide, 24mm, slow crane up",
+   "lens_mm": 24,
+   "camera_move": "crane_up",
+   "action": "The Kuru land prospers: rain in season, full harvests, a shining city.",
+   "frame": "Painted Hastinapura in full bloom at centre: white palace terraces above the Ganga, green fields to the horizon, rows of sacrificial stakes, festival banners, boats on the river. Figures tiny.",
+   "motion": [
+    "0-8s: crane up from ripe fields to the shining city; warm season light."
+   ],
+   "sound": "Soft festival drums; bells (FS-271626).",
+   "dialogue": [],
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Landscape and city plate, image-to-video from our own L_Hastinapur layout render (depth and first frame); no hero characters in frame.",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "ref": "",
+   "canon": {
+    "lines": "13198-13213",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "HST",
+    "at": "background",
+    "stage": {}
+   }
+  },
+  {
+   "id": "S13",
+   "scene": "15",
+   "dur": 8,
+   "chars": [],
+   "beat": "payoff",
+   "shot_type": "crowd",
+   "panel": "give_and_eat",
+   "camera": "Wide, 35mm, slow track along the riverside",
+   "lens_mm": 35,
+   "camera_move": "track",
+   "action": "The people feast and play on the river: 'give' and 'eat' are the only words heard.",
+   "frame": "Wide of a riverside ghat and street in festival: people sharing food from brass plates, children running, boats with garlands on the water, banners. No faces close; figures under a tenth of frame height.",
+   "motion": [
+    "0-8s: track left to right along the ghat; food passed hand to hand."
+   ],
+   "sound": "Distant crowd cheer (FS-678542), bells, river.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Crowd plate, image-to-video from our own L_Hastinapur ghat render (depth and first frame); boats and foreground props stay 3D.",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "ref": "",
+   "canon": {
+    "lines": "13213-13229",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "HST",
+    "at": "ground",
+    "stage": {}
+   }
+  },
+  {
+   "id": "S14",
+   "scene": "15",
+   "dur": 6,
+   "chars": [
+    "@bhishma",
+    "@dhritarashtra",
+    "@pandu",
+    "@vidura"
+   ],
+   "beat": "payoff",
+   "shot_type": "medium",
+   "panel": "three_sons",
+   "camera": "Medium, 50mm, locked; Bhishma centre, the three boys before him",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "@bhishma watches the three boys he raises as his own: @dhritarashtra lifts a heavy mace, @pandu draws a bow, @vidura reads a palm-leaf book.",
+   "frame": "Palace practice ground by day: @bhishma (Regent variant: about forty, short dark beard grey at the temples, white turban with the gold palmyra crest) centre-back; before him three boys of about twelve: @dhritarashtra LEFT, very tall for his age, eyes open and unfocused, lifting a heavy mace with ease; @pandu centre, notably pale, drawing a bow; @vidura RIGHT, slight, reading a palm-leaf book. Bhishma's hands rest on two shoulders.",
+   "motion": [
+    "0-6s: each boy in his art; Bhishma looks from one to the next."
+   ],
+   "sound": "Practice-ground birds; a mace thud; VO over it.",
+   "dialogue": [
+    {
+     "who": "@vyasa",
+     "line": "Pandu became king, for Dhritarashtra, owing to the blindness, and Vidura, for his birth by a Sudra woman, did not obtain the kingdom.",
+     "lang": "hi",
+     "lines": "13247-13249",
+     "on_screen": false
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "ref": "",
+   "canon": {
+    "lines": "13229-13249",
+    "verdict": "canon",
+    "note": "Narrator VO (Vaisampayana; episode convention @vyasa VO, as in S1E02 sc01). It runs over S15-S16."
+   },
+   "blockout": {
+    "set": "HST",
+    "at": "two_shot",
+    "stage": {
+     "@bhishma": "background",
+     "@dhritarashtra": "left",
+     "@pandu": "centre",
+     "@vidura": "right"
+    }
+   }
+  },
+  {
+   "id": "S15",
+   "scene": "15",
+   "dur": 4,
+   "chars": [
+    "@pandu"
+   ],
+   "beat": "payoff",
+   "shot_type": "close_up",
+   "panel": "pandu_draws",
+   "camera": "Close-up, 85mm, locked",
+   "lens_mm": 85,
+   "camera_move": "locked",
+   "action": "@pandu draws the bow to his ear.",
+   "frame": "Close-up of the boy @pandu at centre, pale face set and calm, bowstring at his cheek, eye on a target off-frame right.",
+   "motion": [
+    "0-4s: the draw holds; a breath."
+   ],
+   "sound": "Bow creak; the VO ends; silence.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "ref": "",
+   "canon": {
+    "lines": "13239-13240",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "HST",
+    "at": "centre",
+    "stage": {
+     "@pandu": "centre"
+    }
+   }
+  },
+  {
+   "id": "S16",
+   "scene": "15",
+   "dur": 4,
+   "chars": [
+    "@pandu"
+   ],
+   "beat": "payoff",
+   "shot_type": "insert",
+   "panel": "the_release",
+   "camera": "Insert, 100mm, locked",
+   "lens_mm": 100,
+   "camera_move": "locked",
+   "action": "@pandu's arrow leaves the string; cut to black on the release.",
+   "frame": "Insert at centre: the boy's fingers on the string and the arrow's fletching; the string snaps forward.",
+   "motion": [
+    "0-2s: the release.",
+    "2-4s: black; the end drone."
+   ],
+   "sound": "Bow release (FS-384918), then silence; end drone over black.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "ref": "",
+   "canon": {
+    "lines": "13247-13248",
+    "verdict": "canon",
+    "note": "Ends the episode; S1E04 starts from 13249."
+   },
+   "blockout": {
+    "set": "HST",
+    "at": "centre",
+    "stage": {
+     "@pandu": "centre"
+    }
+   }
+  }
+ ]
+}

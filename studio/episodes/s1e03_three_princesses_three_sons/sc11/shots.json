@@ -1,0 +1,564 @@
+{
+ "episode": "s1e03_three_princesses_three_sons_sc11",
+ "title": "Three Princesses, Three Sons: His Condition (Scene 11)",
+ "runtime_s": 75,
+ "aspect": "16:9 with 2.39:1 letterbox; subject inside the 9:16 centre band for Shorts",
+ "source": "Ganguli, Adi Parva (mahabharat-research/source/B01-adi.txt) lines 12912-12989",
+ "location": "Hastinapura palace by day. Satyavati's hall: white marble floor, timber pillars, cotton curtains, one tall window on the river side, an offering tray of flowers, water and rice on a low stand; then Ambika's private chamber with white curtains and a low cushioned seat. Clay lamps unlit by day; no idols, no glass.",
+ "status": "draft (claude, 2026-12-13); sai approves the scene list and grades",
+ "route_status": "proposed 2026-12-13; sai approves (decision A: AI only for establishing_wide, crowd, sky, water)",
+ "screen_direction": "In the hall Satyavati is LEFT facing right and Vyasa RIGHT facing left; in Ambika's chamber Ambika is LEFT facing right and Satyavati RIGHT facing left.",
+ "scenes": [
+  {
+   "id": "11",
+   "title": "His Condition",
+   "lines": "12912-12989",
+   "verdict": "canon",
+   "dur_s": 75,
+   "world_code": "HST",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "anchors": [
+    "E03-11-01",
+    "E03-11-02",
+    "E03-11-03",
+    "E03-11-04"
+   ]
+  }
+ ],
+ "acts": [
+  {
+   "name": "I. The request",
+   "from": "S01",
+   "to": "S03"
+  },
+  {
+   "name": "II. The condition",
+   "from": "S04",
+   "to": "S09"
+  },
+  {
+   "name": "III. Ambika's assent",
+   "from": "S10",
+   "to": "S12"
+  }
+ ],
+ "shots": [
+  {
+   "id": "S01",
+   "scene": "11",
+   "dur": 6,
+   "chars": [
+    "@vyasa",
+    "@satyavati"
+   ],
+   "beat": "setup",
+   "shot_type": "wide",
+   "panel": "vyasa_is_honoured",
+   "camera": "Wide, 35mm, locked, eye level across the hall",
+   "lens_mm": 35,
+   "camera_move": "locked",
+   "action": "The family priest worships @vyasa with water and flowers; the Rishi accepts it and takes his seat facing @satyavati.",
+   "frame": "Wide of the white hall by day: @vyasa (niyoga variant: dark visage, copper matted locks piled high, grim untrimmed beard, ochre uttariya) seated RIGHT on a low wooden seat; @satyavati LEFT in mourning dress, seated straight-backed; between them, at centre, the priest's hands set down the offering tray. The window light falls from frame right.",
+   "motion": [
+    "0-3s: the priest's hands sprinkle water and lay flowers at Vyasa's feet.",
+    "3-6s: Vyasa lifts one palm in acceptance and settles; Satyavati waits."
+   ],
+   "sound": "Room tone, birds outside (FS-653946); a murmured mantra under the breath.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "ref": "",
+   "canon": {
+    "lines": "12912-12915",
+    "verdict": "canon",
+    "note": "The family priest is not a tag (hands only)."
+   },
+   "blockout": {
+    "set": "HST",
+    "at": "two_shot",
+    "stage": {
+     "@vyasa": "right",
+     "@satyavati": "left"
+    }
+   }
+  },
+  {
+   "id": "S02",
+   "scene": "11",
+   "dur": 6,
+   "chars": [
+    "@satyavati"
+   ],
+   "beat": "setup",
+   "shot_type": "medium",
+   "panel": "my_eldest_son",
+   "camera": "Medium close-up, 50mm, locked",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "@satyavati tells @vyasa that he is her eldest son as Vichitravirya was her youngest.",
+   "frame": "Medium close-up of @satyavati LEFT third of frame turned toward frame right, deep-brown face, single silver streak at the left temple, eyes steady and measuring; soft window light from frame right.",
+   "motion": [
+    "0-6s: she speaks evenly; on 'youngest' her lips press together once."
+   ],
+   "sound": "Room tone; birds.",
+   "dialogue": [
+    {
+     "who": "@satyavati",
+     "line": "As thou art, indeed, my eldest son according to the ordinance, so is Vichitravirya my youngest son.",
+     "lang": "hi",
+     "lines": "12919-12921",
+     "on_screen": true
+    }
+   ],
+   "grade": "B",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "ref": "",
+   "canon": {
+    "lines": "12914-12923",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "HST",
+    "at": "left",
+    "stage": {
+     "@satyavati": "left"
+    }
+   }
+  },
+  {
+   "id": "S03",
+   "scene": "11",
+   "dur": 7,
+   "chars": [
+    "@vyasa",
+    "@satyavati"
+   ],
+   "beat": "setup",
+   "shot_type": "over_the_shoulder",
+   "panel": "beget_for_your_brother",
+   "camera": "Over-the-shoulder, 50mm, past Vyasa's copper locks to Satyavati, locked",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "@satyavati asks @vyasa to beget children on his brother's two widows for the line.",
+   "frame": "Over @vyasa's shoulder and copper locks at frame right (soft) to @satyavati at centre-left, leaning a little forward, one hand open on her knee; the offering tray between them.",
+   "motion": [
+    "0-7s: she speaks; he does not move; the window light shifts a little on the marble."
+   ],
+   "sound": "Room tone, birds.",
+   "dialogue": [
+    {
+     "who": "@satyavati",
+     "line": "Thy younger brother hath left two widows. Thou art the fittest person to be appointed. Therefore beget upon them children worthy of our race.",
+     "lang": "hi",
+     "lines": "12930-12934",
+     "on_screen": true
+    }
+   ],
+   "grade": "B",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "ref": "",
+   "canon": {
+    "lines": "12923-12934",
+    "verdict": "canon",
+    "note": "Trimmed: her long list of reasons (12925-12929) is dropped for time."
+   },
+   "blockout": {
+    "set": "HST",
+    "at": "two_shot",
+    "stage": {
+     "@vyasa": "right",
+     "@satyavati": "left"
+    }
+   }
+  },
+  {
+   "id": "S04",
+   "scene": "11",
+   "dur": 6,
+   "chars": [
+    "@vyasa"
+   ],
+   "beat": "twist",
+   "shot_type": "close_up",
+   "panel": "like_mitra_and_varuna",
+   "camera": "Close-up, 85mm, locked",
+   "lens_mm": 85,
+   "camera_move": "locked",
+   "action": "@vyasa agrees, for virtue's sake, to give his brother sons like Mitra and Varuna.",
+   "frame": "Close-up of @vyasa RIGHT third of frame looking frame left: dark face, blazing but calm eyes, copper locks catching the window light, grim beard; the hall soft behind him.",
+   "motion": [
+    "0-6s: he speaks plainly; nothing moves but his mouth and the light in his eyes."
+   ],
+   "sound": "Silence; a single bowed drone enters (FS-473854).",
+   "dialogue": [
+    {
+     "who": "@vyasa",
+     "line": "At thy command, making virtue my motive, I shall do what thou desirest. I shall give unto my brother children that shall be like unto Mitra and Varuna.",
+     "lang": "hi",
+     "lines": "12940-12944",
+     "on_screen": true
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "ref": "",
+   "canon": {
+    "lines": "12938-12944",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "HST",
+    "at": "right",
+    "stage": {
+     "@vyasa": "right"
+    }
+   }
+  },
+  {
+   "id": "S05",
+   "scene": "11",
+   "dur": 6,
+   "chars": [
+    "@vyasa"
+   ],
+   "beat": "twist",
+   "shot_type": "close_up",
+   "panel": "one_full_year",
+   "camera": "Close-up, 85mm, slow push-in",
+   "lens_mm": 85,
+   "camera_move": "slow_push",
+   "action": "@vyasa sets his condition: the ladies must keep his vow for one full year.",
+   "frame": "Same close-up of @vyasa, a little tighter; his eyes hold steady on her (off-frame left).",
+   "motion": [
+    "0-6s: slow push in as he names the year-long vow."
+   ],
+   "sound": "The drone holds.",
+   "dialogue": [
+    {
+     "who": "@vyasa",
+     "line": "Let the ladies then duly observe for one full year the vow I indicate. They shall then be purified.",
+     "lang": "hi",
+     "lines": "12944-12945",
+     "on_screen": true
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "ref": "",
+   "canon": {
+    "lines": "12944-12946",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "HST",
+    "at": "right",
+    "stage": {
+     "@vyasa": "right"
+    }
+   }
+  },
+  {
+   "id": "S06",
+   "scene": "11",
+   "dur": 7,
+   "chars": [
+    "@satyavati",
+    "@vyasa"
+   ],
+   "beat": "twist",
+   "shot_type": "two_shot",
+   "panel": "a_kingdom_without_a_king",
+   "camera": "Two-shot, 50mm, locked; Satyavati LEFT, Vyasa RIGHT",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "@satyavati rises: she cannot wait a year, for a kingdom without a king perishes.",
+   "frame": "Two-shot, both now standing: @satyavati LEFT, urgent, one hand reaching toward him; @vyasa RIGHT, unmoved, turned a little toward the door at frame right.",
+   "motion": [
+    "0-2s: she rises from her seat.",
+    "2-7s: she argues, hand out; he listens without answering."
+   ],
+   "sound": "Wind at the window; the drone under her.",
+   "dialogue": [
+    {
+     "who": "@satyavati",
+     "line": "In a kingdom where there is no king, the people perish from want of protection. Therefore, see thou that the ladies conceive.",
+     "lang": "hi",
+     "lines": "12951-12956",
+     "on_screen": true
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "ref": "",
+   "canon": {
+    "lines": "12950-12956",
+    "verdict": "canon",
+    "note": "Trimmed: 'sacrifices ... suspended; the clouds send no showers; and the gods disappear' (12952-12954) and Bhishma watching over the wombs (12955-12956) dropped for time."
+   },
+   "blockout": {
+    "set": "HST",
+    "at": "two_shot",
+    "stage": {
+     "@satyavati": "left",
+     "@vyasa": "right"
+    }
+   }
+  },
+  {
+   "id": "S07",
+   "scene": "11",
+   "dur": 5,
+   "chars": [],
+   "beat": "transition",
+   "shot_type": "insert",
+   "panel": "dry_clouds",
+   "camera": "Insert, 50mm, locked on the window",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "Dry clouds pass over the sun outside the window and the hall light dims, with no rain.",
+   "frame": "Insert of the tall timber window at centre: a white cotton curtain stirring, beyond it a pale sky over the river with high grey clouds sliding over the sun. No figures.",
+   "motion": [
+    "0-3s: a cloud covers the sun; the light on the sill goes grey.",
+    "3-5s: distant thunder; no rain falls."
+   ],
+   "sound": "Distant thunder (FS-242015), wind; no rain.",
+   "dialogue": [],
+   "grade": "C",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "ref": "",
+   "canon": {
+    "lines": "12952-12954",
+    "verdict": "dramatised",
+    "note": "Our image of her words 'the clouds send no showers' (12953)."
+   },
+   "blockout": {
+    "set": "HST",
+    "at": "background",
+    "stage": {}
+   }
+  },
+  {
+   "id": "S08",
+   "scene": "11",
+   "dur": 7,
+   "chars": [
+    "@vyasa"
+   ],
+   "beat": "twist",
+   "shot_type": "close_up",
+   "panel": "bear_my_ugliness",
+   "camera": "Close-up, 85mm, locked",
+   "lens_mm": 85,
+   "camera_move": "locked",
+   "action": "@vyasa answers: if the sons must come now, the ladies must bear his ugliness as their penance.",
+   "frame": "Close-up of @vyasa RIGHT third in the dimmed grey light, turned back toward frame left; the grim face plain and unsoftened, no glow.",
+   "motion": [
+    "0-7s: he speaks slowly; on 'ugliness' his gaze does not waver."
+   ],
+   "sound": "Distant thunder low under the voice (FS-242015); the drone.",
+   "dialogue": [
+    {
+     "who": "@vyasa",
+     "line": "If I am to give unto my brother children so unseasonably, then let the ladies bear my ugliness. That in itself shall be the austerest of penances.",
+     "lang": "hi",
+     "lines": "12960-12962",
+     "on_screen": true
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "ref": "",
+   "canon": {
+    "lines": "12960-12964",
+    "verdict": "canon",
+    "note": "Dropped from the subtitle: 'my strong odour, my ugly and grim visage, my attire and body' (12962-12963); kept for the VO director."
+   },
+   "blockout": {
+    "set": "HST",
+    "at": "right",
+    "stage": {
+     "@vyasa": "right"
+    }
+   }
+  },
+  {
+   "id": "S09",
+   "scene": "11",
+   "dur": 6,
+   "chars": [
+    "@vyasa",
+    "@satyavati"
+   ],
+   "beat": "payoff",
+   "shot_type": "two_shot",
+   "panel": "he_is_gone",
+   "camera": "Two-shot, 50mm, locked; Satyavati LEFT, Vyasa RIGHT",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "@vyasa says the princess must wait for him in her bed-chamber, clean-clad and ornamented, and is gone.",
+   "frame": "Same two-shot as S06: @satyavati LEFT; @vyasa RIGHT by the door. On the cut, the place where he stood is empty and the curtain still moves.",
+   "motion": [
+    "0-4s: he gives his instruction.",
+    "4-6s: a straight cut: he is gone; she alone turns toward the empty space."
+   ],
+   "sound": "No footstep; the curtain rustles; silence.",
+   "dialogue": [
+    {
+     "who": "@vyasa",
+     "line": "Let the princess, clad in clean attire and decked with ornaments, wait for me in her bed-chamber.",
+     "lang": "hi",
+     "lines": "12968-12970",
+     "on_screen": true
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "ref": "",
+   "canon": {
+    "lines": "12968-12971",
+    "verdict": "canon",
+    "note": "'Saying this, the Rishi disappeared' (12971): a cut, not an effect. Ganguli's 'princess of Kosala' is not subtitled (episode note)."
+   },
+   "blockout": {
+    "set": "HST",
+    "at": "two_shot",
+    "stage": {
+     "@vyasa": "right",
+     "@satyavati": "left"
+    }
+   }
+  },
+  {
+   "id": "S10",
+   "scene": "11",
+   "dur": 6,
+   "chars": [
+    "@ambika",
+    "@satyavati"
+   ],
+   "beat": "setup",
+   "shot_type": "wide",
+   "panel": "in_private",
+   "camera": "Wide, 35mm, locked",
+   "lens_mm": 35,
+   "camera_move": "locked",
+   "action": "@satyavati goes to @ambika in her private chamber.",
+   "frame": "Wide of Ambika's chamber by day, white curtains drawn: @ambika LEFT on a low cushioned seat in mourning white with a narrow indigo border, no gold, head down; @satyavati enters from frame right and stops.",
+   "motion": [
+    "0-3s: Satyavati comes in from the right and the curtain falls shut behind her.",
+    "3-6s: Ambika looks up, then down again."
+   ],
+   "sound": "Curtain rustle, birds; no music.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "ref": "",
+   "canon": {
+    "lines": "12971-12973",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "HST",
+    "at": "two_shot",
+    "stage": {
+     "@ambika": "left",
+     "@satyavati": "right"
+    }
+   }
+  },
+  {
+   "id": "S11",
+   "scene": "11",
+   "dur": 8,
+   "chars": [
+    "@ambika",
+    "@satyavati"
+   ],
+   "beat": "setup",
+   "shot_type": "two_shot",
+   "panel": "restore_the_line",
+   "camera": "Two-shot, 50mm, slow push-in; Ambika LEFT, Satyavati RIGHT",
+   "lens_mm": 50,
+   "camera_move": "slow_push",
+   "action": "@satyavati kneels and holds @ambika's hands, asking her to restore the lost line of the Bharatas.",
+   "frame": "Two-shot: @ambika LEFT seated, eyes lowered; @satyavati RIGHT kneeling before her, holding both her hands in her own, face close and soft.",
+   "motion": [
+    "0-8s: slow push in while Satyavati speaks quietly."
+   ],
+   "sound": "Curtain rustle; her voice low; no music.",
+   "dialogue": [
+    {
+     "who": "@satyavati",
+     "line": "Accomplish it, O daughter, and restore the lost line of the Bharatas. He shall bear the onerous burden of this our hereditary kingdom.",
+     "lang": "hi",
+     "lines": "12978-12982",
+     "on_screen": true
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "ref": "",
+   "canon": {
+    "lines": "12973-12982",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "HST",
+    "at": "two_shot",
+    "stage": {
+     "@ambika": "left",
+     "@satyavati": "right"
+    }
+   }
+  },
+  {
+   "id": "S12",
+   "scene": "11",
+   "dur": 5,
+   "chars": [
+    "@ambika"
+   ],
+   "beat": "payoff",
+   "shot_type": "close_up",
+   "panel": "the_smallest_nod",
+   "camera": "Close-up, 85mm, locked",
+   "lens_mm": 85,
+   "camera_move": "locked",
+   "action": "With great difficulty @ambika gives her assent: the smallest nod, eyes still lowered.",
+   "frame": "Close-up of @ambika LEFT of centre: round soft face, large dark eyes lowered, curls loose at the temple; Satyavati's hand on hers at frame bottom right.",
+   "motion": [
+    "0-3s: a long stillness.",
+    "3-5s: she nods once, barely, without lifting her eyes."
+   ],
+   "sound": "Birds; silence.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "ref": "",
+   "canon": {
+    "lines": "12986-12987",
+    "verdict": "canon",
+    "note": "Not staged: the feeding of Brahmanas and guests (12988-12989)."
+   },
+   "blockout": {
+    "set": "HST",
+    "at": "left",
+    "stage": {
+     "@ambika": "left"
+    }
+   }
+  }
+ ]
+}

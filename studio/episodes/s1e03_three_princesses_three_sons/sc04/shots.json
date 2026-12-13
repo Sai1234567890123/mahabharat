@@ -1,0 +1,560 @@
+{
+ "episode": "s1e03_three_princesses_three_sons_sc04",
+ "title": "Three Princesses, Three Sons: One Against All Kings (Scene 04)",
+ "runtime_s": 90,
+ "aspect": "16:9 with 2.39:1 letterbox; subject inside the 9:16 centre band for Shorts",
+ "source": "Ganguli, Adi Parva (mahabharat-research/source/B01-adi.txt) lines 12509-12540",
+ "location": "Open road along the Ganga west of Varanasi: kusa grass and dust, late morning, the river a silver band beyond.",
+ "status": "draft (claude, 2026-12-13); sai approves the scene list and grades",
+ "route_status": "proposed 2026-12-13; sai approves (decision A: AI only for establishing_wide, crowd, sky, water)",
+ "screen_direction": "Bhishma LEFT facing right (looking back at pursuers); kings' chariots RIGHT, closing from right to left; his chariot travels toward frame LEFT (west, home).",
+ "scenes": [
+  {
+   "id": "04",
+   "title": "One Against All Kings",
+   "lines": "12509-12540",
+   "verdict": "dramatised",
+   "dur_s": 90,
+   "world_code": "GNG",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "anchors": [
+    "E03-04-01",
+    "E03-04-02",
+    "E03-04-03",
+    "E03-04-04",
+    "E03-04-05"
+   ]
+  }
+ ],
+ "acts": [
+  {
+   "name": "I. The pursuit",
+   "from": "S01",
+   "to": "S05"
+  },
+  {
+   "name": "II. One against all",
+   "from": "S06",
+   "to": "S10"
+  },
+  {
+   "name": "III. The applause",
+   "from": "S11",
+   "to": "S14"
+  }
+ ],
+ "shots": [
+  {
+   "id": "S01",
+   "scene": "04",
+   "dur": 7,
+   "chars": [],
+   "beat": "hook",
+   "shot_type": "establishing_wide",
+   "panel": "pursuit_wide",
+   "camera": "Extreme wide, 24mm, high angle, slow track",
+   "lens_mm": 24,
+   "camera_move": "track",
+   "action": "On the river road one chariot runs west; a host of kings' chariots pours after it.",
+   "frame": "Painted plain beside the Ganga, kusa grass and dust: one small chariot at frame left running toward frame left, a wide fan of pursuing chariots at frame right closing in; dust layers in pale gold; the river a silver band at the top of frame.",
+   "motion": [
+    "0-7s: slow track; the fan of chariots closes the gap; dust rolls toward camera."
+   ],
+   "sound": "Massed hooves and wheels (FS-675421, FS-480042), war cries far off, wind (FS-742617).",
+   "dialogue": [],
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Plain and river plate image-to-video from our L_Ganga layout render; all chariots are 3D proxies placed in that render. Bhishma's chariot is re-shot 3D in S02.",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "ref": "",
+   "canon": {
+    "lines": "12516-12520",
+    "verdict": "dramatised"
+   },
+   "blockout": {
+    "set": "GNG",
+    "at": "background",
+    "stage": {}
+   }
+  },
+  {
+   "id": "S02",
+   "scene": "04",
+   "dur": 6,
+   "chars": [
+    "@bhishma",
+    "@ambika",
+    "@amba",
+    "@ambalika"
+   ],
+   "beat": "setup",
+   "shot_type": "medium",
+   "panel": "he_looks_back",
+   "camera": "Medium, 35mm, track alongside the chariot",
+   "lens_mm": 35,
+   "camera_move": "track",
+   "action": "@bhishma turns on his running chariot to face the pursuers and sets an arrow; the princesses crouch behind the rail.",
+   "frame": "Medium alongside the running chariot: @bhishma at frame left of centre turned to face frame right, bow up, drawing an arrow from his quiver; @ambika, @amba and @ambalika crouched low at the rail behind him; dust streaming.",
+   "motion": [
+    "0-3s: he turns to face back.",
+    "3-6s: he nocks the arrow; the princesses duck below the rail."
+   ],
+   "sound": "Wheels, horses, wind.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "ref": "",
+   "canon": {
+    "lines": "12519-12520",
+    "verdict": "dramatised"
+   },
+   "blockout": {
+    "set": "GNG",
+    "at": "left",
+    "stage": {
+     "@bhishma": "left",
+     "@ambika": "left",
+     "@amba": "left",
+     "@ambalika": "left"
+    }
+   }
+  },
+  {
+   "id": "S03",
+   "scene": "04",
+   "dur": 6,
+   "chars": [],
+   "beat": "accident",
+   "shot_type": "sky",
+   "panel": "ten_thousand_arrows",
+   "camera": "Wide, 24mm, looking up, locked",
+   "lens_mm": 24,
+   "camera_move": "locked",
+   "action": "The kings loose ten thousand arrows at once; the sky darkens from the right.",
+   "frame": "Pale gold sky over the road; a dark cloud of arrows rises from frame right and arcs across toward frame left, thick as rain.",
+   "motion": [
+    "0-2s: clear sky.",
+    "2-6s: the arrow cloud sweeps in from frame right and darkens the frame."
+   ],
+   "sound": "Arrow rattle swarm (FS-321554), swelling.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "ai",
+   "route_note": "Sky plate image-to-video from our own painted key frame; the arrows are 2D streaks composited on top. No character in frame.",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "ref": "",
+   "canon": {
+    "lines": "12520-12521",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "GNG",
+    "at": "sky",
+    "stage": {}
+   }
+  },
+  {
+   "id": "S04",
+   "scene": "04",
+   "dur": 6,
+   "chars": [
+    "@bhishma"
+   ],
+   "beat": "twist",
+   "shot_type": "medium",
+   "panel": "his_answer",
+   "camera": "Medium, 50mm, low angle, locked",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "@bhishma looses so fast his bow blurs, a shower of his own arrows as thick as the down on the body.",
+   "frame": "Low-angle medium of @bhishma on the chariot at centre-left facing frame right, drawing and loosing in a blur; white-fletched arrows leave his bow in a fan.",
+   "motion": [
+    "0-6s: draw, loose, draw, loose; the bow becomes a blur of silver bands."
+   ],
+   "sound": "Bow releases in a rapid chain (FS-384918).",
+   "dialogue": [],
+   "grade": "S",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "ref": "",
+   "canon": {
+    "lines": "12522-12524",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "GNG",
+    "at": "left",
+    "stage": {
+     "@bhishma": "left"
+    }
+   }
+  },
+  {
+   "id": "S05",
+   "scene": "04",
+   "dur": 5,
+   "chars": [],
+   "beat": "payoff",
+   "shot_type": "wide",
+   "panel": "arrows_meet",
+   "camera": "Wide, 28mm, locked",
+   "lens_mm": 28,
+   "camera_move": "locked",
+   "action": "His arrows meet theirs in mid-air and check them before they can reach him.",
+   "frame": "Wide of the sky above the road: white streaks from frame left meet dark streaks from frame right at centre; sparks; the dark arrows tumble and fall short.",
+   "motion": [
+    "0-3s: the two showers meet at centre in sparks.",
+    "3-4s: one white impact frame.",
+    "4-5s: the dark arrows fall away into the dust."
+   ],
+   "sound": "One second of silence, then the impact; arrows rattling to the ground (FS-534940).",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "ref": "",
+   "canon": {
+    "lines": "12522-12524",
+    "verdict": "canon",
+    "note": "Arrows drawn as 2D streaks over the 3D wide (bible: energy and motion drawn, no gore)."
+   },
+   "blockout": {
+    "set": "GNG",
+    "at": "sky",
+    "stage": {}
+   }
+  },
+  {
+   "id": "S06",
+   "scene": "04",
+   "dur": 7,
+   "chars": [
+    "@bhishma"
+   ],
+   "beat": "accident",
+   "shot_type": "wide",
+   "panel": "surrounded",
+   "camera": "Wide, 28mm, orbit around the chariot",
+   "lens_mm": 28,
+   "camera_move": "orbit",
+   "action": "The kings surround him on every side and rain arrows on him like clouds on a mountain.",
+   "frame": "Wide: @bhishma's chariot halted at centre in a ring of kings' chariots, arrows falling on it from all sides like rain on a rock; @bhishma upright at the centre.",
+   "motion": [
+    "0-7s: the camera orbits the ring; arrows pour in from every side."
+   ],
+   "sound": "Arrow swarm (FS-321554), hooves circling.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "ref": "",
+   "canon": {
+    "lines": "12524-12526",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "GNG",
+    "at": "centre",
+    "stage": {
+     "@bhishma": "centre"
+    }
+   }
+  },
+  {
+   "id": "S07",
+   "scene": "04",
+   "dur": 6,
+   "chars": [
+    "@bhishma"
+   ],
+   "beat": "twist",
+   "shot_type": "medium",
+   "panel": "three_shafts_each",
+   "camera": "Medium, 50mm, pan from king to king",
+   "lens_mm": 50,
+   "camera_move": "pan",
+   "action": "@bhishma checks the downpour and pierces each king's chariot with three shafts.",
+   "frame": "Medium of @bhishma at frame left firing to frame right; the pan follows his triplets of arrows thudding into a shield, a chariot rail and a flagstaff of the nearest kings.",
+   "motion": [
+    "0-3s: three arrows leave his bow.",
+    "3-6s: pan to the right; the triplet lands in shield and flagstaff."
+   ],
+   "sound": "Arrow impacts on wood (FS-534956) in threes.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "ref": "",
+   "canon": {
+    "lines": "12526-12527",
+    "verdict": "canon",
+    "note": "Ganguli: 'pierced each of the monarchs with three shafts' (12527). We show the shafts striking shields and wood, never a body."
+   },
+   "blockout": {
+    "set": "GNG",
+    "at": "left",
+    "stage": {
+     "@bhishma": "left"
+    }
+   }
+  },
+  {
+   "id": "S08",
+   "scene": "04",
+   "dur": 5,
+   "chars": [
+    "@bhishma"
+   ],
+   "beat": "accident",
+   "shot_type": "medium",
+   "panel": "five_shafts_back",
+   "camera": "Medium close-up, 50mm, locked",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "The kings answer with five shafts each; they ring off @bhishma's cuirass and bow.",
+   "frame": "Medium close-up of @bhishma at frame left facing right; arrows from frame right glance off his silver-white cuirass plates and the silver bands of his bow in sparks; he does not flinch.",
+   "motion": [
+    "0-5s: arrows strike and glance away in fives; sparks; his face stays calm."
+   ],
+   "sound": "Metal pings on plate, sparks.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "ref": "",
+   "canon": {
+    "lines": "12527-12529",
+    "verdict": "dramatised",
+    "note": "Ganguli: they 'pierced Bhishma, each with five shafts' (12528). Shown as arrows turned by his armour (no wound)."
+   },
+   "blockout": {
+    "set": "GNG",
+    "at": "left",
+    "stage": {
+     "@bhishma": "left"
+    }
+   }
+  },
+  {
+   "id": "S09",
+   "scene": "04",
+   "dur": 5,
+   "chars": [
+    "@bhishma"
+   ],
+   "beat": "payoff",
+   "shot_type": "close_up",
+   "panel": "two_again",
+   "camera": "Close-up, 85mm, locked",
+   "lens_mm": 85,
+   "camera_move": "locked",
+   "action": "@bhishma answers each king with two more shafts.",
+   "frame": "Close-up of @bhishma's hands and face at frame left: two arrows nocked together on the string, his eye along the shaft toward frame right.",
+   "motion": [
+    "0-3s: he draws the two arrows.",
+    "3-5s: release."
+   ],
+   "sound": "A double bow release (FS-384918).",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "ref": "",
+   "canon": {
+    "lines": "12528-12530",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "GNG",
+    "at": "left",
+    "stage": {
+     "@bhishma": "left"
+    }
+   }
+  },
+  {
+   "id": "S10",
+   "scene": "04",
+   "dur": 7,
+   "chars": [],
+   "beat": "payoff",
+   "shot_type": "insert",
+   "panel": "what_breaks",
+   "camera": "Insert, 35mm, ground level, locked; slow-motion ramp",
+   "lens_mm": 35,
+   "camera_move": "locked",
+   "action": "Bows, flagstaffs and coats of mail fall in the dust; the fight is shown by what breaks.",
+   "frame": "Ground level at centre: a snapped bow, a fallen silk banner drifting down across lens, a dented breastplate rolling in the dust; hooves pass in silhouette against the sun.",
+   "motion": [
+    "0-4s: slow motion as the banner falls across lens.",
+    "4-7s: back to speed; chariots wheel away toward frame right."
+   ],
+   "sound": "Slow-motion whoosh, a single drum, metal on earth (FS-718749).",
+   "dialogue": [],
+   "grade": "B",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "ref": "",
+   "canon": {
+    "lines": "12533-12535",
+    "verdict": "dramatised",
+    "note": "Ganguli includes 'human heads by hundreds and thousands' (12535). Kept out (bible: no gore); only bows, flagstaffs and mail fall."
+   },
+   "blockout": {
+    "set": "GNG",
+    "at": "ground",
+    "stage": {}
+   }
+  },
+  {
+   "id": "S11",
+   "scene": "04",
+   "dur": 7,
+   "chars": [],
+   "beat": "reaction",
+   "shot_type": "crowd",
+   "panel": "watchers_afraid",
+   "camera": "Wide, 35mm, locked",
+   "lens_mm": 35,
+   "camera_move": "locked",
+   "action": "Men who took no part watch from a rise at the roadside, struck with fear by the sight.",
+   "frame": "Wide from behind a group of onlookers on a grassy rise at frame right (small figures, backs to camera, attendants and charioteers), looking down at the dust storm of the fight on the road at centre.",
+   "motion": [
+    "0-7s: the onlookers step back; one covers his eyes; the dust storm churns below."
+   ],
+   "sound": "Distant din of battle, wind.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Crowd plate image-to-video from our L_Ganga layout render; onlookers as instanced PLAN-025 bodies. No named character in frame.",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "ref": "",
+   "canon": {
+    "lines": "12530-12533",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "GNG",
+    "at": "right",
+    "stage": {}
+   }
+  },
+  {
+   "id": "S12",
+   "scene": "04",
+   "dur": 8,
+   "chars": [
+    "@bhishma"
+   ],
+   "beat": "payoff",
+   "shot_type": "crowd",
+   "panel": "enemies_applaud",
+   "camera": "Wide, 35mm, slow push-in",
+   "lens_mm": 35,
+   "camera_move": "slow_push",
+   "action": "The beaten kings, though his enemies, applaud his lightness of hand.",
+   "frame": "Wide: the scattered kings' chariots halted in a loose ring at frame right, figures raising bows and hands in salute; @bhishma's chariot small at frame left of centre, still.",
+   "motion": [
+    "0-8s: applause rises from the halted ring; camera eases in."
+   ],
+   "sound": "Applause (FS-678542), wind, the drone holds.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Crowd and chariot plate image-to-video from our L_Ganga layout render; Bhishma, his chariot and the princesses are 3D, composited on top.",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "ref": "",
+   "canon": {
+    "lines": "12535-12538",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "GNG",
+    "at": "right",
+    "stage": {
+     "@bhishma": "left"
+    }
+   }
+  },
+  {
+   "id": "S13",
+   "scene": "04",
+   "dur": 7,
+   "chars": [
+    "@bhishma"
+   ],
+   "beat": "reaction",
+   "shot_type": "close_up",
+   "panel": "no_triumph",
+   "camera": "Close-up, 85mm, locked",
+   "lens_mm": 85,
+   "camera_move": "locked",
+   "action": "@bhishma lowers his bow; no triumph in his face; he looks back to see the princesses are unhurt.",
+   "frame": "Close-up of @bhishma at frame left of centre: he lowers the bow, breathes once, and turns his head to look down toward the rail behind him.",
+   "motion": [
+    "0-4s: the bow lowers; one breath.",
+    "4-7s: he glances back toward the princesses."
+   ],
+   "sound": "Applause far off; his breath.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "ref": "",
+   "canon": {
+    "lines": "12536-12539",
+    "verdict": "dramatised"
+   },
+   "blockout": {
+    "set": "GNG",
+    "at": "left",
+    "stage": {
+     "@bhishma": "left"
+    }
+   }
+  },
+  {
+   "id": "S14",
+   "scene": "04",
+   "dur": 8,
+   "chars": [
+    "@bhishma",
+    "@ambika",
+    "@amba",
+    "@ambalika"
+   ],
+   "beat": "transition",
+   "shot_type": "wide",
+   "panel": "on_toward_hastinapura",
+   "camera": "Wide, 28mm, locked; the chariot crosses to frame left",
+   "lens_mm": 28,
+   "camera_move": "locked",
+   "action": "@bhishma drives on toward the capital of the Bharatas with the maidens.",
+   "frame": "Wide on the river road: @bhishma's chariot with the three princesses at the rail moves away toward frame left into the haze; behind it at frame right the halted kings' chariots shrink.",
+   "motion": [
+    "0-8s: the chariot rolls out toward frame left; dust hangs in the gold light."
+   ],
+   "sound": "Hooves and wheels fading; wind.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "ref": "",
+   "canon": {
+    "lines": "12538-12540",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "GNG",
+    "at": "left",
+    "stage": {
+     "@bhishma": "left",
+     "@ambika": "left",
+     "@amba": "left",
+     "@ambalika": "left"
+    }
+   }
+  }
+ ]
+}

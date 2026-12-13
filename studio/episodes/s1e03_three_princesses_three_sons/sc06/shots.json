@@ -1,0 +1,609 @@
+{
+ "episode": "s1e03_three_princesses_three_sons_sc06",
+ "title": "Three Princesses, Three Sons: Amba's Truth (Scene 06)",
+ "runtime_s": 90,
+ "aspect": "16:9 with 2.39:1 letterbox; subject inside the 9:16 centre band for Shorts",
+ "source": "Ganguli, Adi Parva (mahabharat-research/source/B01-adi.txt) lines 12580-12606; Satyavati's blessing from Udyoga Parva (B05-udyoga.txt) lines 20677-20680",
+ "location": "Forests, rivers and hills on the road home, then the Hastinapura hall of Brahmanas before the wedding",
+ "status": "draft (claude, 2026-12-13); sai approves the scene list and grades",
+ "route_status": "proposed 2026-12-13; sai approves (decision A: AI only for establishing_wide, crowd, sky, water)",
+ "screen_direction": "Bhishma RIGHT facing left; Amba LEFT facing right; the Brahmanas behind Bhishma; the chariot travels frame right to left toward Hastinapura, and Amba leaves the hall walking screen-left.",
+ "scenes": [
+  {
+   "id": "06",
+   "title": "Amba's Truth",
+   "lines": "12580-12606",
+   "verdict": "canon",
+   "dur_s": 90,
+   "world_code": "HST",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "anchors": [
+    "E03-06-01",
+    "E03-06-02",
+    "E03-06-03",
+    "E03-06-04",
+    "E03-06-05"
+   ]
+  }
+ ],
+ "acts": [
+  {
+   "name": "I. The road home",
+   "from": "S01",
+   "to": "S04"
+  },
+  {
+   "name": "II. The wedding prepared",
+   "from": "S05",
+   "to": "S07"
+  },
+  {
+   "name": "III. Amba's truth",
+   "from": "S08",
+   "to": "S14"
+  }
+ ],
+ "shots": [
+  {
+   "id": "S01",
+   "scene": "06",
+   "dur": 6,
+   "chars": [],
+   "beat": "hook",
+   "shot_type": "establishing_wide",
+   "panel": "road_home",
+   "camera": "Extreme wide, 24mm, slow crane down over the canopy",
+   "lens_mm": 24,
+   "camera_move": "crane_down",
+   "action": "Through forests, rivers and hills, one chariot carries the three princesses home toward Hastinapura.",
+   "frame": "Painted aerial at golden hour: green sal forest, a shallow river ford, low hills in haze; one tiny chariot with white horses crossing the ford at frame centre, moving toward frame left.",
+   "motion": [
+    "0-4s: crane down through the haze over the canopy.",
+    "4-6s: settle on the tiny chariot splashing through the ford, travelling frame left."
+   ],
+   "sound": "Wind over trees, birds, river ford splash (FS-441216), far morning birds (FS-653946).",
+   "dialogue": [],
+   "grade": "C",
+   "route": "ai",
+   "route_note": "Forest, river and sky plate only, image-to-video from our own Unreal L_Ganga layout render (depth + first frame, painted sky). The chariot is a 3D proxy composited on top; no named character is readable at this size.",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "ref": "",
+   "canon": {
+    "lines": "12582-12585",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "GNG",
+    "at": "centre",
+    "stage": {}
+   }
+  },
+  {
+   "id": "S02",
+   "scene": "06",
+   "dur": 7,
+   "chars": [
+    "@bhishma",
+    "@amba",
+    "@ambika",
+    "@ambalika"
+   ],
+   "beat": "setup",
+   "shot_type": "wide",
+   "panel": "the_chariot_on_the_hill_road",
+   "camera": "Wide, 35mm, tracking alongside the chariot",
+   "lens_mm": 35,
+   "camera_move": "track",
+   "action": "@bhishma drives the chariot along the hill road; the three princesses sit behind him under the canopy.",
+   "frame": "Wide side-on: the open chariot moving frame right to left along a dusty hill road, no stirrups, no saddle; @bhishma standing at the front, reins in hand, silver-banded bow upright beside him; behind him under a small cloth canopy @ambalika (sprout-green), @ambika (indigo) and @amba (safflower red) seated, Amba at the rear, looking back the way they came.",
+   "motion": [
+    "0-5s: camera tracks with the chariot; wheels throw dust, the canopy cloth flutters.",
+    "5-7s: @amba turns her head to look back over the road."
+   ],
+   "sound": "Wheels on dry earth, hooves, harness bells, wind.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "ref": "",
+   "canon": {
+    "lines": "12582-12586",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "GNG",
+    "at": "centre",
+    "stage": {
+     "@bhishma": "left",
+     "@amba": "right",
+     "@ambika": "centre",
+     "@ambalika": "centre"
+    }
+   }
+  },
+  {
+   "id": "S03",
+   "scene": "06",
+   "dur": 7,
+   "chars": [
+    "@bhishma",
+    "@ambika",
+    "@ambalika"
+   ],
+   "beat": "setup",
+   "shot_type": "medium",
+   "panel": "like_daughters",
+   "camera": "Medium, 50mm, slow push-in, evening halt by the river",
+   "lens_mm": 50,
+   "camera_move": "slow_push",
+   "action": "At the evening halt @bhishma pours water from a clay pot into the cupped hands of @ambalika, then @ambika.",
+   "frame": "Evening halt under a tree by the river, the chariot unyoked behind; @bhishma RIGHT, kneeling on one knee, tilting a clay water-pot; @ambalika and @ambika LEFT of him, seated, holding out cupped hands; low gold light, fire smoke drifting.",
+   "motion": [
+    "0-4s: he pours into @ambalika's hands; she drinks.",
+    "4-7s: he turns the pot to @ambika; she lowers her eyes and drinks."
+   ],
+   "sound": "River, crickets (FS-848222), small fire crackle (FS-779877).",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "ref": "",
+   "canon": {
+    "lines": "12586-12588",
+    "verdict": "dramatised",
+    "note": "Ganguli: he brought them 'as tenderly as if they were his daughters-in-law, or younger sisters, or daughters' (12587-12588). The water-pot halt is our staging of that line."
+   },
+   "blockout": {
+    "set": "GNG",
+    "at": "two_shot",
+    "stage": {
+     "@bhishma": "right",
+     "@ambika": "left",
+     "@ambalika": "centre"
+    }
+   }
+  },
+  {
+   "id": "S04",
+   "scene": "06",
+   "dur": 5,
+   "chars": [
+    "@amba"
+   ],
+   "beat": "reaction",
+   "shot_type": "close_up",
+   "panel": "amba_apart",
+   "camera": "Close-up, 85mm, locked; Amba LEFT facing right",
+   "lens_mm": 85,
+   "camera_move": "locked",
+   "action": "@amba sits apart and does not drink; she watches @bhishma, then turns her face to the river.",
+   "frame": "Close-up of @amba LEFT, seated on a tree root a little apart, hands still in her lap, chin level, the red veil over her left shoulder; firelight on one cheek, the river soft behind her.",
+   "motion": [
+    "0-3s: she watches him, unblinking.",
+    "3-5s: she turns her face toward the river."
+   ],
+   "sound": "River; the fire; no music.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "ref": "",
+   "canon": {
+    "lines": "12586-12588",
+    "verdict": "dramatised",
+    "note": "Amba's silence on the road is ours; it sets up 12596."
+   },
+   "blockout": {
+    "set": "GNG",
+    "at": "left",
+    "stage": {
+     "@amba": "left"
+    }
+   }
+  },
+  {
+   "id": "S05",
+   "scene": "06",
+   "dur": 5,
+   "chars": [],
+   "beat": "transition",
+   "shot_type": "establishing_wide",
+   "panel": "hastinapura_garlanded",
+   "camera": "Extreme wide, 24mm, slow push-in at morning",
+   "lens_mm": 24,
+   "camera_move": "slow_push",
+   "action": "Hastinapura on its terraces above the Ganga is dressed for a wedding.",
+   "frame": "White-marble palace terraces above the Ganga at morning; marigold garlands strung along the gate towers and terraces; small figures carrying pots on the ghat steps; the palace at frame centre.",
+   "motion": [
+    "0-5s: slow push toward the palace gate; garlands stir in the river wind."
+   ],
+   "sound": "Far conch, bells, river wind, crowd murmur far off.",
+   "dialogue": [],
+   "grade": "C",
+   "route": "ai",
+   "route_note": "City, river and sky plate, image-to-video from our Unreal L_Hastinapur render (depth + first frame). Garlands added as 3D cards; no named character in frame.",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "ref": "",
+   "canon": {
+    "lines": "12591-12594",
+    "verdict": "dramatised"
+   },
+   "blockout": {
+    "set": "HST",
+    "at": "centre",
+    "stage": {}
+   }
+  },
+  {
+   "id": "S06",
+   "scene": "06",
+   "dur": 6,
+   "chars": [],
+   "beat": "setup",
+   "shot_type": "wide",
+   "panel": "the_hall_is_dressed",
+   "camera": "Wide, 35mm, locked, the hall front-on",
+   "lens_mm": 35,
+   "camera_move": "locked",
+   "action": "In the palace hall attendants hang garlands and build a brick fire altar for the wedding.",
+   "frame": "Wide front-on of the hall: sandstone pillars, white marble floor, attendants on low stools hanging marigold garlands between the pillars; at frame centre a square fire altar of bricks being laid; Brahmanas seated in a row at frame right.",
+   "motion": [
+    "0-4s: garlands rise between the pillars; bricks are set on the altar.",
+    "4-6s: a Brahmana sprinkles water on the altar."
+   ],
+   "sound": "Hall bustle, soft chant low (FS-454666), bells (FS-271626).",
+   "dialogue": [],
+   "grade": "C",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "ref": "",
+   "canon": {
+    "lines": "12593-12594",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "HST",
+    "at": "centre",
+    "stage": {}
+   }
+  },
+  {
+   "id": "S07",
+   "scene": "06",
+   "dur": 7,
+   "chars": [
+    "@satyavati",
+    "@bhishma"
+   ],
+   "beat": "setup",
+   "shot_type": "two_shot",
+   "panel": "by_good_luck",
+   "camera": "Two-shot, 50mm, locked; Satyavati LEFT, Bhishma RIGHT",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "@satyavati smells @bhishma's head in blessing and settles the wedding with him, happy.",
+   "frame": "Two-shot in the dressed hall: @satyavati LEFT in turmeric silk, eyes wet, her hands on either side of @bhishma's head as he bows; @bhishma RIGHT, bowing, Brahmanas soft behind him; garlands between the pillars.",
+   "motion": [
+    "0-3s: he bows; she draws his head down and smells it.",
+    "3-7s: she lets go, smiling, and speaks."
+   ],
+   "sound": "Hall hush; bells (FS-271626).",
+   "dialogue": [
+    {
+     "who": "@satyavati",
+     "line": "By good luck it is, O child, that thou hast triumphed!",
+     "lang": "hi",
+     "lines": "B05 20679-20680",
+     "on_screen": true
+    }
+   ],
+   "grade": "B",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "ref": "",
+   "canon": {
+    "lines": "12593-12596; B05 20677-20680",
+    "verdict": "dramatised",
+    "note": "Adi says only that the wedding was settled 'in consultation with Satyavati' (12594-12595). The blessing and her line are from Bhishma's own retelling in Udyoga (B05 20677-20680)."
+   },
+   "blockout": {
+    "set": "HST",
+    "at": "two_shot",
+    "stage": {
+     "@satyavati": "left",
+     "@bhishma": "right"
+    }
+   }
+  },
+  {
+   "id": "S08",
+   "scene": "06",
+   "dur": 5,
+   "chars": [
+    "@amba",
+    "@ambika",
+    "@ambalika"
+   ],
+   "beat": "twist",
+   "shot_type": "medium",
+   "panel": "amba_steps_forward",
+   "camera": "Medium, 50mm, locked; Amba LEFT facing right",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "Before the Brahmanas, @amba steps out from between her sisters with a soft smile.",
+   "frame": "Medium: the three sisters standing in a line at frame left in their wedding silks; @amba (red) steps forward out of the line toward frame right; @ambika and @ambalika behind her turn their heads to watch, startled.",
+   "motion": [
+    "0-3s: @amba steps forward, chin level.",
+    "3-5s: she stops and smiles softly; her sisters look at each other."
+   ],
+   "sound": "Anklets on marble; the hall goes quiet.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "ref": "",
+   "canon": {
+    "lines": "12594-12596",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "HST",
+    "at": "left",
+    "stage": {
+     "@amba": "left",
+     "@ambika": "background",
+     "@ambalika": "background"
+    }
+   }
+  },
+  {
+   "id": "S09",
+   "scene": "06",
+   "dur": 10,
+   "chars": [
+    "@amba"
+   ],
+   "beat": "twist",
+   "shot_type": "close_up",
+   "panel": "amba_soft_smile",
+   "camera": "Close-up, 85mm, slow push-in; Amba LEFT facing right",
+   "lens_mm": 85,
+   "camera_move": "slow_push",
+   "action": "@amba tells @bhishma that at heart she had chosen the king of Saubha, and he her.",
+   "frame": "Close-up of @amba LEFT facing right, standing very straight, a soft closed-lip smile that does not reach her eyes; jasmine in her plait, the wedding garlands soft behind her.",
+   "motion": [
+    "0-6s: she speaks quietly, not pleading.",
+    "6-10s: slow push in; her eyes stay steady on him."
+   ],
+   "sound": "Silence under the voice; Amba's theme, solo sarangi (FS-532428), very low.",
+   "dialogue": [
+    {
+     "who": "@amba",
+     "line": "At heart I had chosen the king of Saubha for my husband. He had, in his heart, accepted me for his wife. This was also approved by my father.",
+     "lang": "hi",
+     "lines": "12596-12599",
+     "on_screen": true
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "ref": "",
+   "canon": {
+    "lines": "12594-12599",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "HST",
+    "at": "left",
+    "stage": {
+     "@amba": "left"
+    }
+   }
+  },
+  {
+   "id": "S10",
+   "scene": "06",
+   "dur": 6,
+   "chars": [
+    "@amba"
+   ],
+   "beat": "twist",
+   "shot_type": "close_up",
+   "panel": "do_as_thou_likest",
+   "camera": "Close-up, 85mm, locked",
+   "lens_mm": 85,
+   "camera_move": "locked",
+   "action": "@amba ends: he knows the law; let him do as he likes. She holds his gaze.",
+   "frame": "Tighter close-up of @amba, the smile gone, eyes level and dry, the red veil still on her shoulder.",
+   "motion": [
+    "0-4s: she speaks the last line.",
+    "4-6s: she holds his gaze; she does not look down."
+   ],
+   "sound": "One bell (FS-271626) after her last word; then silence.",
+   "dialogue": [
+    {
+     "who": "@amba",
+     "line": "Thou art conversant with all the dictates of virtue. Knowing all this, do as thou likest.",
+     "lang": "hi",
+     "lines": "12600-12601",
+     "on_screen": true
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "ref": "",
+   "canon": {
+    "lines": "12599-12601",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "HST",
+    "at": "left",
+    "stage": {
+     "@amba": "left"
+    }
+   }
+  },
+  {
+   "id": "S11",
+   "scene": "06",
+   "dur": 5,
+   "chars": [
+    "@bhishma"
+   ],
+   "beat": "reaction",
+   "shot_type": "close_up",
+   "panel": "bhishma_reflects",
+   "camera": "Close-up, 85mm, locked; Bhishma RIGHT facing left",
+   "lens_mm": 85,
+   "camera_move": "locked",
+   "action": "@bhishma stands still with his hands folded and reflects on what should be done.",
+   "frame": "Close-up of @bhishma RIGHT facing left, Regent look, grey at the temples, hands folded at his waist below frame; the Brahmanas soft behind him; his face unreadable.",
+   "motion": [
+    "0-5s: he does not move; only his eyes lower once, then lift."
+   ],
+   "sound": "Silence; the far river through the windows.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "ref": "",
+   "canon": {
+    "lines": "12601-12603",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "HST",
+    "at": "right",
+    "stage": {
+     "@bhishma": "right"
+    }
+   }
+  },
+  {
+   "id": "S12",
+   "scene": "06",
+   "dur": 6,
+   "chars": [
+    "@bhishma"
+   ],
+   "beat": "reaction",
+   "shot_type": "medium",
+   "panel": "the_brahmanas_consent",
+   "camera": "Medium, 50mm, slow pan from Bhishma to the Brahmanas",
+   "lens_mm": 50,
+   "camera_move": "pan",
+   "action": "@bhishma turns to the Brahmanas who have mastered the Vedas; they consult and nod.",
+   "frame": "Medium: @bhishma at frame right turns to the row of white-clad Brahmanas seated behind him; the eldest speaks softly; heads nod one by one.",
+   "motion": [
+    "0-2s: he turns to them.",
+    "2-6s: pan along the row; the eldest speaks; the others nod."
+   ],
+   "sound": "Low murmur of the Brahmanas; hall hush.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "ref": "",
+   "canon": {
+    "lines": "12602-12604",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "HST",
+    "at": "right",
+    "stage": {
+     "@bhishma": "right"
+    }
+   }
+  },
+  {
+   "id": "S13",
+   "scene": "06",
+   "dur": 8,
+   "chars": [
+    "@bhishma",
+    "@amba"
+   ],
+   "beat": "payoff",
+   "shot_type": "over_the_shoulder",
+   "panel": "permitted_to_go",
+   "camera": "Over-the-shoulder, 50mm, past Bhishma RIGHT to Amba LEFT, locked",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "@bhishma permits @amba to go and do as she likes.",
+   "frame": "Over @bhishma's right shoulder (frame right, soft): @amba LEFT facing right in sharp focus, her sisters soft behind her; he speaks, and she bows once, palms joined.",
+   "motion": [
+    "0-4s: he speaks one line.",
+    "4-8s: she joins her palms and bows once."
+   ],
+   "sound": "Hall hush.",
+   "dialogue": [
+    {
+     "who": "@bhishma",
+     "line": "Go, daughter of Kasi, and do as thou likest.",
+     "lang": "hi",
+     "lines": "12604-12605",
+     "on_screen": true
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "ref": "",
+   "canon": {
+    "lines": "12601-12605",
+    "verdict": "dramatised",
+    "note": "Ganguli gives no words: he 'permitted Amba ... to do as she liked' (12604-12605). The line turns that into his speech, echoing hers."
+   },
+   "blockout": {
+    "set": "HST",
+    "at": "two_shot",
+    "stage": {
+     "@bhishma": "right",
+     "@amba": "left"
+    }
+   }
+  },
+  {
+   "id": "S14",
+   "scene": "06",
+   "dur": 7,
+   "chars": [
+    "@amba"
+   ],
+   "beat": "payoff",
+   "shot_type": "wide",
+   "panel": "amba_walks_out",
+   "camera": "Wide, 35mm, locked, hold to the last frame",
+   "lens_mm": 35,
+   "camera_move": "locked",
+   "action": "@amba turns and walks out alone under the hanging garlands into bright daylight.",
+   "frame": "Wide down the length of the hall: @amba small in red at centre, walking away toward the bright open doorway just left of centre, drifting screen-left, garlands hanging between the pillars over her; the light swallows her.",
+   "motion": [
+    "0-5s: she walks steadily toward the doorway, not looking back.",
+    "5-7s: she passes into the white daylight; the doorway is empty."
+   ],
+   "sound": "Her anklets on marble, fading; Amba's theme ends on one held note.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Hastinapur/L_Hastinapur",
+   "ref": "",
+   "canon": {
+    "lines": "12604-12605",
+    "verdict": "canon",
+    "note": "Hands over to sc07 (Salwa's gate)."
+   },
+   "blockout": {
+    "set": "HST",
+    "at": "centre",
+    "stage": {
+     "@amba": "centre"
+    }
+   }
+  }
+ ]
+}

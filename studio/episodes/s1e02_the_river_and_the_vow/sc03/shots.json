@@ -1,0 +1,605 @@
+{
+ "episode": "s1e02_the_river_and_the_vow_sc03",
+ "title": "The River and the Vow: The Right Thigh (Scene 03)",
+ "runtime_s": 75,
+ "aspect": "16:9 with 2.39:1 letterbox; subject inside the 9:16 centre band for Shorts",
+ "source": "Ganguli, Adi Parva (mahabharat-research/source/B01-adi.txt) lines 11883-11925",
+ "location": "The source of the Ganga in the high Himalaya: a cold clear pool under snow peaks, a flat boulder seat with a small fire altar, Pratipa in penance. No buildings, no shrine.",
+ "status": "draft (claude, 2026-12-13); sai approves the scene list and grades",
+ "route_status": "proposed 2026-12-13; sai approves (decision A: AI only for establishing_wide, crowd, sky, water)",
+ "screen_direction": "Pratipa LEFT facing right; Ganga rises from the pool RIGHT and faces left; seated on his right thigh she stays on the camera side, facing left.",
+ "scenes": [
+  {
+   "id": "03",
+   "title": "The Right Thigh",
+   "lines": "11883-11925",
+   "verdict": "canon",
+   "dur_s": 75,
+   "world_code": "HIM",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "anchors": [
+    "E02-03-01",
+    "E02-03-02",
+    "E02-03-03",
+    "E02-03-04",
+    "E02-03-05"
+   ]
+  }
+ ],
+ "acts": [
+  {
+   "name": "I. The penance",
+   "from": "S01",
+   "to": "S04"
+  },
+  {
+   "name": "II. The refusal",
+   "from": "S05",
+   "to": "S10"
+  },
+  {
+   "name": "III. The condition",
+   "from": "S11",
+   "to": "S13"
+  }
+ ],
+ "shots": [
+  {
+   "id": "S01",
+   "scene": "03",
+   "dur": 7,
+   "chars": [
+    "@pratipa"
+   ],
+   "beat": "hook",
+   "shot_type": "establishing_wide",
+   "panel": "source_of_ganga",
+   "camera": "Extreme wide, 24mm, slow push-in across the pool",
+   "lens_mm": 24,
+   "camera_move": "slow_push",
+   "action": "King @pratipa sits in long penance at the source of the Ganga.",
+   "frame": "High Himalayan source: snow peaks against a pale sky, a clear cold pool feeding a thin bright stream, mist on the water. A flat boulder seat with a small fire altar at frame centre-left; @pratipa tiny on it, seated still, facing RIGHT toward the pool.",
+   "motion": [
+    "0-7s: slow push-in across the pool; mist drifts; the stream glitters."
+   ],
+   "sound": "Mountain wind, the thin cold stream, a crow far off.",
+   "dialogue": [
+    {
+     "who": "@vyasa",
+     "line": "There was a king of the name of Pratipa, who was kind to all creatures. He spent many years in ascetic penances at the source of the river Ganga.",
+     "lang": "hi",
+     "lines": "11883-11885",
+     "on_screen": false
+    }
+   ],
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Mountain and pool establishing plate: image-to-video from our Unreal L_Himalaya layout render (depth + first frame). Pratipa and the fire altar are 3D renders composited on top.",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "ref": "",
+   "canon": {
+    "lines": "11883-11885",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "HIM",
+    "at": "background",
+    "stage": {
+     "@pratipa": "left"
+    }
+   }
+  },
+  {
+   "id": "S02",
+   "scene": "03",
+   "dur": 4,
+   "chars": [
+    "@pratipa"
+   ],
+   "beat": "setup",
+   "shot_type": "medium",
+   "panel": "pratipa_in_penance",
+   "camera": "Medium, 50mm, locked",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "@pratipa sits upright, eyes closed, beside his small fire.",
+   "frame": "Medium of @pratipa in three-quarter view facing RIGHT on his flat boulder: long white beard, dove-grey uttariya, rudraksha cord, eyes closed, hands on his knees; the small fire at frame left, breath mist in the cold air.",
+   "motion": [
+    "0-4s: one slow breath; the fire flickers; nothing else moves."
+   ],
+   "sound": "Fire crackle; wind.",
+   "dialogue": [],
+   "grade": "C",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "ref": "",
+   "canon": {
+    "lines": "11883-11885",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "HIM",
+    "at": "left",
+    "stage": {
+     "@pratipa": "left"
+    }
+   }
+  },
+  {
+   "id": "S03",
+   "scene": "03",
+   "dur": 5,
+   "chars": [],
+   "beat": "accident",
+   "shot_type": "water",
+   "panel": "the_pool_stirs",
+   "camera": "Wide, 35mm, locked on the pool",
+   "lens_mm": 35,
+   "camera_move": "locked",
+   "action": "Silver rings spread across the still pool; a light rises from beneath.",
+   "frame": "Wide on the cold pool at frame centre, snow peaks reflected in it; silver rings spread from its middle and a pale light rises under the surface. No figure yet.",
+   "motion": [
+    "0-2s: the surface is still.",
+    "2-5s: silver rings spread outward; the light under the water brightens."
+   ],
+   "sound": "A deep water swell; a harmonic tone rising.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Water plate only: image-to-video from our L_Himalaya pool render as first frame; the rising light is a comp FX layer. Ganga's rise is the next shot, all 3D.",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "ref": "",
+   "canon": {
+    "lines": "11885-11886",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "HIM",
+    "at": "water",
+    "stage": {}
+   }
+  },
+  {
+   "id": "S04",
+   "scene": "03",
+   "dur": 6,
+   "chars": [
+    "@ganga"
+   ],
+   "beat": "accident",
+   "shot_type": "wide",
+   "panel": "ganga_rises",
+   "camera": "Locked wide, 35mm",
+   "lens_mm": 35,
+   "camera_move": "locked",
+   "action": "@ganga rises from the water as a beautiful woman and walks across the stones toward the king.",
+   "frame": "Locked wide: @ganga rising from the pool at frame right, dry as she leaves the water, moon-white and aquamarine silk falling straight, pearl-threaded hair heavy down her back; she faces LEFT toward the king's boulder, which sits soft at frame left.",
+   "motion": [
+    "0-3s: she rises out of the silver rings.",
+    "3-6s: she steps onto the stones and walks left toward him."
+   ],
+   "sound": "Water rising (reversed drip), then bare feet on stone.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "ref": "",
+   "canon": {
+    "lines": "11885-11888",
+    "verdict": "canon",
+    "note": "She leaves the water dry: no wet cloth (look checklist in ../canon_check.md)."
+   },
+   "blockout": {
+    "set": "HIM",
+    "at": "right",
+    "stage": {
+     "@ganga": "right"
+    }
+   }
+  },
+  {
+   "id": "S05",
+   "scene": "03",
+   "dur": 6,
+   "chars": [
+    "@pratipa",
+    "@ganga"
+   ],
+   "beat": "accident",
+   "shot_type": "two_shot",
+   "panel": "on_his_right_thigh",
+   "camera": "Two-shot, 35mm, locked",
+   "lens_mm": 35,
+   "camera_move": "locked",
+   "action": "@ganga sits upon the king's right thigh; @pratipa opens his eyes and asks what she desires.",
+   "frame": "Two-shot inside the centre band: @pratipa seated LEFT facing right on his boulder; @ganga seated upright and decorous on his right thigh, the one nearest camera, facing LEFT toward him. The fire small at frame left.",
+   "motion": [
+    "0-2s: she sits.",
+    "2-6s: he opens his eyes and speaks, calm."
+   ],
+   "sound": "Fire crackle; the harmonic tone settles.",
+   "dialogue": [
+    {
+     "who": "@pratipa",
+     "line": "O amiable one, what dost thou desire? What shall I do?",
+     "lang": "hi",
+     "lines": "11890-11891",
+     "on_screen": true
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "ref": "",
+   "canon": {
+    "lines": "11887-11891",
+    "verdict": "canon",
+    "note": "Staged upright and decorous (open question 6 in ../episode.md)."
+   },
+   "blockout": {
+    "set": "HIM",
+    "at": "two_shot",
+    "stage": {
+     "@pratipa": "left",
+     "@ganga": "right"
+    }
+   }
+  },
+  {
+   "id": "S06",
+   "scene": "03",
+   "dur": 5,
+   "chars": [
+    "@pratipa",
+    "@ganga"
+   ],
+   "beat": "setup",
+   "shot_type": "over_the_shoulder",
+   "panel": "be_mine",
+   "camera": "Over Pratipa's shoulder onto Ganga, 50mm, locked",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "@ganga asks the king to be her husband.",
+   "frame": "Over the shoulder of @pratipa (soft white hair, frame left) onto @ganga at frame centre-right facing left, confident, a faint private smile.",
+   "motion": [
+    "0-5s: she speaks, holding his look."
+   ],
+   "sound": "Wind; quiet fire.",
+   "dialogue": [
+    {
+     "who": "@ganga",
+     "line": "I desire thee, O king, for my husband! O foremost one of the Kurus, be mine!",
+     "lang": "hi",
+     "lines": "11892-11893",
+     "on_screen": true
+    }
+   ],
+   "grade": "B",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "ref": "",
+   "canon": {
+    "lines": "11891-11893",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "HIM",
+    "at": "right",
+    "stage": {
+     "@pratipa": "left",
+     "@ganga": "right"
+    }
+   }
+  },
+  {
+   "id": "S07",
+   "scene": "03",
+   "dur": 6,
+   "chars": [
+    "@pratipa"
+   ],
+   "beat": "twist",
+   "shot_type": "close_up",
+   "panel": "my_virtuous_vow",
+   "camera": "Close-up, 85mm, locked",
+   "lens_mm": 85,
+   "camera_move": "locked",
+   "action": "@pratipa refuses her: it is his vow.",
+   "frame": "Close-up of @pratipa facing RIGHT, his lined face calm and unmoved, warm firelight from frame left, cold blue snow light from frame right.",
+   "motion": [
+    "0-6s: he answers evenly; his hands do not leave his knees."
+   ],
+   "sound": "Fire crackle under the line.",
+   "dialogue": [
+    {
+     "who": "@pratipa",
+     "line": "I never go in unto others' wives or women that are not of my order. This, indeed, is my virtuous vow.",
+     "lang": "hi",
+     "lines": "11894-11896",
+     "on_screen": true
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "ref": "",
+   "canon": {
+    "lines": "11893-11896",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "HIM",
+    "at": "left",
+    "stage": {
+     "@pratipa": "left"
+    }
+   }
+  },
+  {
+   "id": "S08",
+   "scene": "03",
+   "dur": 5,
+   "chars": [
+    "@ganga"
+   ],
+   "beat": "setup",
+   "shot_type": "close_up",
+   "panel": "refuse_me_not",
+   "camera": "Close-up, 85mm, locked",
+   "lens_mm": 85,
+   "camera_move": "locked",
+   "action": "@ganga presses him: she is a celestial maiden; he should not refuse her.",
+   "frame": "Close-up of @ganga facing LEFT, silver light from the pool below her chin, pearl ear drops catching the light.",
+   "motion": [
+    "0-5s: she speaks, leaning in a little."
+   ],
+   "sound": "A thin bansuri over the drone.",
+   "dialogue": [
+    {
+     "who": "@ganga",
+     "line": "I am a celestial maiden of rare beauty; I desire thee for my husband. Refuse me not, O king.",
+     "lang": "hi",
+     "lines": "11897-11898",
+     "on_screen": true
+    }
+   ],
+   "grade": "B",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "ref": "",
+   "canon": {
+    "lines": "11896-11898",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "HIM",
+    "at": "right",
+    "stage": {
+     "@ganga": "right"
+    }
+   }
+  },
+  {
+   "id": "S09",
+   "scene": "03",
+   "dur": 8,
+   "chars": [
+    "@pratipa",
+    "@ganga"
+   ],
+   "beat": "twist",
+   "shot_type": "two_shot",
+   "panel": "right_and_left_lap",
+   "camera": "Two-shot, 50mm, slow push-in",
+   "lens_mm": 50,
+   "camera_move": "slow_push",
+   "action": "@pratipa lays his palm open toward his right thigh: this is the seat for daughters and daughters-in-law.",
+   "frame": "Two-shot: @pratipa LEFT facing right, his open palm turned toward his right thigh where @ganga sits; @ganga RIGHT looks down at his hand, then back up at him.",
+   "motion": [
+    "0-5s: he explains, palm open.",
+    "5-8s: she looks down, then back at him; the push-in settles."
+   ],
+   "sound": "The drone holds; wind drops.",
+   "dialogue": [
+    {
+     "who": "@pratipa",
+     "line": "Thou hast embraced me, sitting on my right thigh. But know that this is the seat for daughters and daughters-in-law. The left lap is for the wife.",
+     "lang": "hi",
+     "lines": "11901-11904",
+     "on_screen": true
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "ref": "",
+   "canon": {
+    "lines": "11899-11904",
+    "verdict": "canon",
+    "note": "The right-lap and left-lap rule is the point of the scene (../canon_check.md). 'If I break my vow, sin will overwhelm and kill me' (11900-11901) dropped for time."
+   },
+   "blockout": {
+    "set": "HIM",
+    "at": "two_shot",
+    "stage": {
+     "@pratipa": "left",
+     "@ganga": "right"
+    }
+   }
+  },
+  {
+   "id": "S10",
+   "scene": "03",
+   "dur": 5,
+   "chars": [
+    "@pratipa"
+   ],
+   "beat": "twist",
+   "shot_type": "close_up",
+   "panel": "be_my_daughter_in_law",
+   "camera": "Close-up, 85mm, locked",
+   "lens_mm": 85,
+   "camera_move": "locked",
+   "action": "@pratipa accepts her for his son.",
+   "frame": "Close-up of @pratipa facing RIGHT, the first small warmth in his eyes.",
+   "motion": [
+    "0-5s: he speaks; a slight smile at the end."
+   ],
+   "sound": "One soft bell.",
+   "dialogue": [
+    {
+     "who": "@pratipa",
+     "line": "Be my daughter-in-law. I accept thee for my son!",
+     "lang": "hi",
+     "lines": "11904-11905",
+     "on_screen": true
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "ref": "",
+   "canon": {
+    "lines": "11904-11905",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "HIM",
+    "at": "left",
+    "stage": {
+     "@pratipa": "left"
+    }
+   }
+  },
+  {
+   "id": "S11",
+   "scene": "03",
+   "dur": 5,
+   "chars": [
+    "@ganga",
+    "@pratipa"
+   ],
+   "beat": "reaction",
+   "shot_type": "medium",
+   "panel": "let_it_be_as_thou_sayest",
+   "camera": "Medium, 50mm, locked",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "@ganga rises from his thigh, stands before him and bows her head in assent.",
+   "frame": "Medium: @ganga standing at frame centre-right, facing LEFT, bowing her head to @pratipa, who is seated soft at frame left edge.",
+   "motion": [
+    "0-2s: she rises and steps back.",
+    "2-5s: she bows her head and speaks."
+   ],
+   "sound": "Cloth rustle; wind.",
+   "dialogue": [
+    {
+     "who": "@ganga",
+     "line": "O virtuous one, let it be as thou sayest. Let me be united with thy son.",
+     "lang": "hi",
+     "lines": "11909-11910",
+     "on_screen": true
+    }
+   ],
+   "grade": "B",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "ref": "",
+   "canon": {
+    "lines": "11909-11910",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "HIM",
+    "at": "right",
+    "stage": {
+     "@ganga": "right",
+     "@pratipa": "left"
+    }
+   }
+  },
+  {
+   "id": "S12",
+   "scene": "03",
+   "dur": 8,
+   "chars": [
+    "@ganga"
+   ],
+   "beat": "payoff",
+   "shot_type": "close_up",
+   "panel": "the_first_condition",
+   "camera": "Close-up, 85mm, locked",
+   "lens_mm": 85,
+   "camera_move": "locked",
+   "action": "@ganga gives her one condition: his son shall not judge her acts.",
+   "frame": "Close-up of @ganga facing LEFT, silver light from the water below her face; her eyes serious now, the smile gone.",
+   "motion": [
+    "0-8s: she speaks the condition slowly, one clause at a time."
+   ],
+   "sound": "The bansuri drops out; a single sustained note.",
+   "dialogue": [
+    {
+     "who": "@ganga",
+     "line": "When I become thy daughter-in-law, thy son shall not be able to judge of the propriety of my acts. Living thus with thy son, I shall do good to him.",
+     "lang": "hi",
+     "lines": "11915-11917",
+     "on_screen": true
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "ref": "",
+   "canon": {
+    "lines": "11914-11919",
+    "verdict": "canon",
+    "note": "Her praise of the Bharata race (11910-11914) and 'he shall finally attain to heaven' (11917-11919) dropped for time."
+   },
+   "blockout": {
+    "set": "HIM",
+    "at": "right",
+    "stage": {
+     "@ganga": "right"
+    }
+   }
+  },
+  {
+   "id": "S13",
+   "scene": "03",
+   "dur": 5,
+   "chars": [
+    "@pratipa"
+   ],
+   "beat": "transition",
+   "shot_type": "wide",
+   "panel": "she_is_gone",
+   "camera": "Wide, 35mm, locked",
+   "lens_mm": 35,
+   "camera_move": "locked",
+   "action": "@ganga vanishes into water-light; @pratipa is alone by his fire, looking at the pool, waiting.",
+   "frame": "Wide: the place at frame right where she stood is empty; silver ripples fade on the pool. @pratipa seated LEFT on his boulder, facing RIGHT toward the water, the fire small beside him.",
+   "motion": [
+    "0-2s: she dissolves into water-light that slides back into the pool.",
+    "2-5s: ripples fade; he keeps looking at the water."
+   ],
+   "sound": "A single bell; water settles; wind.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "ref": "",
+   "canon": {
+    "lines": "11923-11925",
+    "verdict": "canon",
+    "note": "'the celestial damsel disappeared then and there. And the king, too, waited for the birth of his son' (11923-11925)."
+   },
+   "blockout": {
+    "set": "HIM",
+    "at": "left",
+    "stage": {
+     "@pratipa": "left"
+    }
+   }
+  }
+ ]
+}

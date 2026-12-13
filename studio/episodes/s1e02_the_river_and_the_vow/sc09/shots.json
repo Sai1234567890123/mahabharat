@@ -1,0 +1,668 @@
+{
+ "episode": "s1e02_the_river_and_the_vow_sc09",
+ "title": "The River and the Vow: Why the Vasus Fell (Scene 09)",
+ "runtime_s": 90,
+ "aspect": "16:9 with 2.39:1 letterbox; subject inside the 9:16 centre band for Shorts",
+ "source": "Ganguli, Adi Parva (mahabharat-research/source/B01-adi.txt) lines 12037-12147",
+ "location": "Ganga's telling: blue dusk on the riverbank by the banyan (S01-S02, S13-S15); in between, a painted flashback of Vasishtha's (Apava's) asylum on the breast of Meru, a high meadow where flowers of every season bloom at once, a thatched hut and a homa fire, the cow Nandini and her calf (S03-S12, L_Himalaya).",
+ "status": "draft (claude, 2026-12-13); sai approves the scene list and grades",
+ "route_status": "proposed 2026-12-13; sai approves (decision A: AI only for establishing_wide, crowd, sky, water)",
+ "screen_direction": "Present: Santanu LEFT facing right; Ganga RIGHT in the shallows with the child. Flashback: Apava's asylum on the LEFT; the Vasus enter from the RIGHT and lead the cow away to the RIGHT.",
+ "scenes": [
+  {
+   "id": "09",
+   "title": "Why the Vasus Fell",
+   "lines": "12037-12146",
+   "verdict": "canon",
+   "dur_s": 90,
+   "world_code": "GNG",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "anchors": [
+    "E02-09-01",
+    "E02-09-02",
+    "E02-09-03",
+    "E02-09-04",
+    "E02-09-05",
+    "E02-09-06"
+   ]
+  }
+ ],
+ "acts": [
+  {
+   "name": "I. The question",
+   "from": "S01",
+   "to": "S02"
+  },
+  {
+   "name": "II. Meru",
+   "from": "S03",
+   "to": "S12"
+  },
+  {
+   "name": "III. The river takes him",
+   "from": "S13",
+   "to": "S15"
+  }
+ ],
+ "shots": [
+  {
+   "id": "S01",
+   "scene": "09",
+   "dur": 7,
+   "chars": [
+    "@shantanu",
+    "@ganga"
+   ],
+   "beat": "setup",
+   "shot_type": "two_shot",
+   "panel": "santanu_asks_why",
+   "camera": "Two-shot, 50mm, locked",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "@shantanu asks what the Vasus' fault was, and who Apava is.",
+   "frame": "Blue dusk: @shantanu at left on the sand facing right, still wet; @ganga at right in the shallows with the white bundle, the silver arch gone. Both faces inside the centre band.",
+   "motion": [
+    "0-7s: he asks; she looks away toward the north."
+   ],
+   "sound": "River; crickets begin (FS-268962).",
+   "dialogue": [
+    {
+     "who": "@shantanu",
+     "line": "What was the fault of the Vasus, and who was Apava, through whose curse the Vasus had to be born among men?",
+     "lang": "hi",
+     "lines": "12037-12039",
+     "on_screen": true
+    }
+   ],
+   "grade": "B",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "ref": "",
+   "canon": {
+    "lines": "12037-12041",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "GNG",
+    "at": "two_shot",
+    "stage": {
+     "@shantanu": "left",
+     "@ganga": "right"
+    }
+   }
+  },
+  {
+   "id": "S02",
+   "scene": "09",
+   "dur": 5,
+   "chars": [
+    "@ganga"
+   ],
+   "beat": "transition",
+   "shot_type": "close_up",
+   "panel": "ganga_remembers",
+   "camera": "Close-up, 85mm, slow push-in",
+   "lens_mm": 85,
+   "camera_move": "slow_push",
+   "action": "@ganga begins: the son of Varuna, Vasishtha, called Apava, had his asylum on Meru.",
+   "frame": "Close-up of @ganga at right of centre facing left, eyes lifted to the far north; the blue dusk on her face starts to warm into painted gold (the dissolve to Meru).",
+   "motion": [
+    "0-5s: push-in as she speaks; the colour warms."
+   ],
+   "sound": "Flute enters for the flashback.",
+   "dialogue": [
+    {
+     "who": "@ganga",
+     "line": "He who was obtained as son by Varuna was called Vasishtha, the Muni who afterwards came to be known as Apava. He had his asylum on the breast of Meru.",
+     "lang": "hi",
+     "lines": "12047-12049",
+     "on_screen": true
+    }
+   ],
+   "grade": "B",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "ref": "",
+   "canon": {
+    "lines": "12045-12049",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "GNG",
+    "at": "right",
+    "stage": {
+     "@ganga": "right"
+    }
+   }
+  },
+  {
+   "id": "S03",
+   "scene": "09",
+   "dur": 6,
+   "chars": [
+    "@vasishtha"
+   ],
+   "beat": "setup",
+   "shot_type": "establishing_wide",
+   "panel": "meru_asylum",
+   "camera": "Extreme wide, 24mm, slow push-in (painted flashback)",
+   "lens_mm": 24,
+   "camera_move": "slow_push",
+   "action": "The asylum on the breast of Meru, where flowers of every season bloom at once.",
+   "frame": "Painted flashback: a high mountain meadow on Meru's slope, flowers of every season in bloom together, snow peaks behind; a small thatched asylum at left of centre, @vasishtha tiny at his homa fire beside it.",
+   "motion": [
+    "0-6s: slow push-in over the flowers; the painted layers part."
+   ],
+   "sound": "Mountain birds (FS-614404); Ganga VO tail; flute.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "ai",
+   "route_note": "Painted meadow and mountain plate (establishing wide): image-to-video from our own painted key frame. Vasishtha, the hut and his fire are 3D, composited.",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "ref": "",
+   "canon": {
+    "lines": "12049-12053",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "HIM",
+    "at": "left",
+    "stage": {
+     "@vasishtha": "left"
+    }
+   }
+  },
+  {
+   "id": "S04",
+   "scene": "09",
+   "dur": 6,
+   "chars": [
+    "@vasishtha"
+   ],
+   "beat": "setup",
+   "shot_type": "medium",
+   "panel": "nandini_at_the_homa",
+   "camera": "Medium, 50mm, locked",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "@vasishtha tends his homa fire while Nandini, the white cow of plenty, grazes nearby with her calf.",
+   "frame": "Medium: @vasishtha at left of centre seated at a small clay fire-altar, glacier blue-grey uttariya, pointed white beard, flower garland; beyond him at right a white cow with large eyes and a fine tail and her calf graze unafraid in the flowers.",
+   "motion": [
+    "0-6s: he pours ghee into the fire; the cow lifts her head, then grazes on."
+   ],
+   "sound": "Fire crackle (FS-510767); cow bell (FS-514734).",
+   "dialogue": [],
+   "grade": "B",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "ref": "",
+   "canon": {
+    "lines": "12057-12063",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "HIM",
+    "at": "left",
+    "stage": {
+     "@vasishtha": "left"
+    }
+   }
+  },
+  {
+   "id": "S05",
+   "scene": "09",
+   "dur": 6,
+   "chars": [
+    "@dyu",
+    "@dyu_wife"
+   ],
+   "beat": "setup",
+   "shot_type": "wide",
+   "panel": "the_vasus_arrive",
+   "camera": "Wide, 35mm, slow pan left",
+   "lens_mm": 35,
+   "camera_move": "pan",
+   "action": "The eight Vasus and their wives wander into the woods from the right, at ease.",
+   "frame": "Wide: the flowered slope; the eight Vasus in white with zenith-blue sashes and their wives enter from frame right in a loose group; @dyu and @dyu_wife at the front, right of centre; thin painted halo rings behind their heads.",
+   "motion": [
+    "0-6s: they stroll in from the right; the camera pans gently left with them toward the asylum."
+   ],
+   "sound": "Light laughter, footsteps on grass (FS-252802), flute.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "ref": "",
+   "canon": {
+    "lines": "12067-12070",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "HIM",
+    "at": "right",
+    "stage": {
+     "@dyu": "right",
+     "@dyu_wife": "right"
+    }
+   }
+  },
+  {
+   "id": "S06",
+   "scene": "09",
+   "dur": 6,
+   "chars": [
+    "@dyu",
+    "@dyu_wife"
+   ],
+   "beat": "setup",
+   "shot_type": "two_shot",
+   "panel": "she_shows_the_cow",
+   "camera": "Two-shot, 50mm, locked (painted flashback)",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "@dyu_wife sees Nandini and shows her to @dyu, who tells her whose cow it is and what her milk gives.",
+   "frame": "Two-shot: @dyu_wife at right of centre pointing toward the cow off frame left; @dyu beside her, looking where she points, admiring.",
+   "motion": [
+    "0-2s: she points.",
+    "2-6s: he speaks, admiring the cow."
+   ],
+   "sound": "Birds; flute.",
+   "dialogue": [
+    {
+     "who": "@dyu",
+     "line": "This excellent cow belongeth to that Rishi whose is this delightful asylum. That mortal who drinketh her milk remaineth in unchanged youth for ten thousand years.",
+     "lang": "hi",
+     "lines": "12077-12081",
+     "on_screen": true
+    }
+   ],
+   "grade": "B",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "ref": "",
+   "canon": {
+    "lines": "12070-12081",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "HIM",
+    "at": "two_shot",
+    "stage": {
+     "@dyu": "centre",
+     "@dyu_wife": "right"
+    }
+   }
+  },
+  {
+   "id": "S07",
+   "scene": "09",
+   "dur": 7,
+   "chars": [
+    "@dyu_wife"
+   ],
+   "beat": "accident",
+   "shot_type": "close_up",
+   "panel": "dyus_wife_asks",
+   "camera": "Close-up, 85mm, locked (painted flashback)",
+   "lens_mm": 85,
+   "camera_move": "locked",
+   "action": "@dyu_wife asks him to bring the cow for her friend Jitavati.",
+   "frame": "Close-up of @dyu_wife at right of centre facing left, kohl-lined lotus eyes bright, small eager smile, white flowers in her side braid.",
+   "motion": [
+    "0-7s: she asks, sweetly and certain of a yes."
+   ],
+   "sound": "Flute phrase.",
+   "dialogue": [
+    {
+     "who": "@dyu_wife",
+     "line": "Bring that cow, so that my friend Jitavati, drinking of her milk, may alone become on earth free from disease and decrepitude.",
+     "lang": "hi",
+     "lines": "12083-12090",
+     "on_screen": true
+    }
+   ],
+   "grade": "B",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "ref": "",
+   "canon": {
+    "lines": "12082-12090",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "HIM",
+    "at": "right",
+    "stage": {
+     "@dyu_wife": "right"
+    }
+   }
+  },
+  {
+   "id": "S08",
+   "scene": "09",
+   "dur": 4,
+   "chars": [
+    "@dyu"
+   ],
+   "beat": "twist",
+   "shot_type": "close_up",
+   "panel": "dyu_gives_in",
+   "camera": "Close-up, 85mm, locked (painted flashback)",
+   "lens_mm": 85,
+   "camera_move": "locked",
+   "action": "@dyu hesitates, glances at his wife, breathes, and nods.",
+   "frame": "Close-up of @dyu at left of centre facing right toward her: Bhishma's face, young, clean-shaven, high knot with a gold band, thin halo ring behind his head.",
+   "motion": [
+    "0-2s: he glances toward the asylum, hesitating.",
+    "2-4s: a breath; he nods."
+   ],
+   "sound": "The flute stops.",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "ref": "",
+   "canon": {
+    "lines": "12090-12094",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "HIM",
+    "at": "left",
+    "stage": {
+     "@dyu": "left"
+    }
+   }
+  },
+  {
+   "id": "S09",
+   "scene": "09",
+   "dur": 6,
+   "chars": [
+    "@dyu"
+   ],
+   "beat": "accident",
+   "shot_type": "wide",
+   "panel": "the_theft",
+   "camera": "Wide, 35mm, tracking (painted flashback)",
+   "lens_mm": 35,
+   "camera_move": "track",
+   "action": "The Vasus lead Nandini and her calf away from the empty asylum.",
+   "frame": "Wide: @dyu leading the white cow by a garland rope across the flowered slope LEFT to RIGHT, the calf trotting behind, his brothers following and glancing back toward the empty asylum at frame left.",
+   "motion": [
+    "0-6s: track with them left to right; the asylum recedes behind them."
+   ],
+   "sound": "Cow bell receding (FS-514734); hurried footsteps on grass (FS-252802).",
+   "dialogue": [],
+   "grade": "B",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "ref": "",
+   "canon": {
+    "lines": "12091-12096",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "HIM",
+    "at": "centre",
+    "stage": {
+     "@dyu": "centre"
+    }
+   }
+  },
+  {
+   "id": "S10",
+   "scene": "09",
+   "dur": 6,
+   "chars": [
+    "@vasishtha"
+   ],
+   "beat": "setup",
+   "shot_type": "wide",
+   "panel": "the_empty_meadow",
+   "camera": "Wide, 35mm, slow pan",
+   "lens_mm": 35,
+   "camera_move": "pan",
+   "action": "In the evening @vasishtha returns with fruit and finds the cow and calf gone; he searches the woods.",
+   "frame": "Wide, evening light: @vasishtha at left of centre with a basket of fruit, standing by the empty grazing ground; trampled flowers lead off frame right.",
+   "motion": [
+    "0-3s: he sets the basket down.",
+    "3-6s: he looks round; the camera pans with his search across the empty meadow."
+   ],
+   "sound": "Evening birds; silence where the cow bell was.",
+   "dialogue": [],
+   "grade": "B",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "ref": "",
+   "canon": {
+    "lines": "12100-12103",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "HIM",
+    "at": "left",
+    "stage": {
+     "@vasishtha": "left"
+    }
+   }
+  },
+  {
+   "id": "S11",
+   "scene": "09",
+   "dur": 8,
+   "chars": [
+    "@vasishtha"
+   ],
+   "beat": "twist",
+   "shot_type": "close_up",
+   "panel": "apavas_curse",
+   "camera": "Close-up, 85mm, slow push-in (painted flashback)",
+   "lens_mm": 85,
+   "camera_move": "slow_push",
+   "action": "@vasishtha sees the theft by his ascetic vision and curses the Vasus.",
+   "frame": "Close-up of @vasishtha at frame centre, eyes closed in vision, then opening hard; the painted sky behind him darkens.",
+   "motion": [
+    "0-3s: eyes closed; push-in.",
+    "3-8s: eyes open; he speaks the curse; the sky darkens."
+   ],
+   "sound": "Thunder far off (FS-376828), then silence for the curse.",
+   "dialogue": [
+    {
+     "who": "@vasishtha",
+     "line": "Because the Vasus have stolen my cow of sweet milk and handsome tail, therefore shall they certainly be born on earth!",
+     "lang": "hi",
+     "lines": "12105-12107",
+     "on_screen": true
+    }
+   ],
+   "grade": "S",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "ref": "",
+   "canon": {
+    "lines": "12103-12107",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "HIM",
+    "at": "centre",
+    "stage": {
+     "@vasishtha": "centre"
+    }
+   }
+  },
+  {
+   "id": "S12",
+   "scene": "09",
+   "dur": 7,
+   "chars": [
+    "@vasishtha",
+    "@dyu"
+   ],
+   "beat": "payoff",
+   "shot_type": "medium",
+   "panel": "dyu_must_stay",
+   "camera": "Medium, 50mm, locked (painted flashback)",
+   "lens_mm": 50,
+   "camera_move": "locked",
+   "action": "The Vasus come back and beg; @vasishtha softens the curse for the others, but not for @dyu.",
+   "frame": "Medium: @vasishtha at left, seated again in meditation, facing right; @dyu kneeling at right with joined palms, head bowed, the other Vasus kneeling soft behind him.",
+   "motion": [
+    "0-3s: the Vasus kneel and beg.",
+    "3-7s: he speaks without anger; Dyu's halo ring dims."
+   ],
+   "sound": "Wind; the flute returns, very low.",
+   "dialogue": [
+    {
+     "who": "@vasishtha",
+     "line": "Ye shall be freed from my curse within a year of your birth among men. But Dyu, for whose deed ye have been cursed, shall dwell on earth for a length of time, and shall not beget children.",
+     "lang": "hi",
+     "lines": "12119-12124",
+     "on_screen": true
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Himalaya",
+   "ref": "",
+   "canon": {
+    "lines": "12111-12126",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "HIM",
+    "at": "two_shot",
+    "stage": {
+     "@vasishtha": "left",
+     "@dyu": "right"
+    }
+   }
+  },
+  {
+   "id": "S13",
+   "scene": "09",
+   "dur": 5,
+   "chars": [
+    "@ganga"
+   ],
+   "beat": "twist",
+   "shot_type": "close_up",
+   "panel": "this_one_is_dyu",
+   "camera": "Close-up, 85mm, locked",
+   "lens_mm": 85,
+   "camera_move": "locked",
+   "action": "Back at dusk, @ganga looks down at the child: this one, Dyu himself, is to live on earth.",
+   "frame": "Close-up of @ganga at right of centre in the blue dusk, looking down at the white bundle; only the edge of the cloth in frame.",
+   "motion": [
+    "0-5s: she looks down at the child and speaks."
+   ],
+   "sound": "Crickets; river.",
+   "dialogue": [
+    {
+     "who": "@ganga",
+     "line": "From the Rishi's curse, this one only, Dyu himself, is to live on earth for some time.",
+     "lang": "hi",
+     "lines": "12134-12135",
+     "on_screen": true
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "ref": "",
+   "canon": {
+    "lines": "12130-12135",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "GNG",
+    "at": "right",
+    "stage": {
+     "@ganga": "right"
+    }
+   }
+  },
+  {
+   "id": "S14",
+   "scene": "09",
+   "dur": 6,
+   "chars": [
+    "@ganga"
+   ],
+   "beat": "transition",
+   "shot_type": "medium",
+   "panel": "ganga_departs",
+   "camera": "Medium wide, 35mm, locked",
+   "lens_mm": 35,
+   "camera_move": "locked",
+   "action": "@ganga walks into the deep river with the child and is gone in a silver glow.",
+   "frame": "Medium wide, blue dusk: @ganga at right of centre stepping into deep water with the white bundle, her hair and veil-scarf spreading on the surface; the river closes over her in a soft silver glow.",
+   "motion": [
+    "0-4s: she walks into the deep water.",
+    "4-6s: the glow closes over her; rings spread."
+   ],
+   "sound": "The river swallows the sound; one bell (FS-671260).",
+   "dialogue": [],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "ref": "",
+   "canon": {
+    "lines": "12139-12141",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "GNG",
+    "at": "water",
+    "stage": {
+     "@ganga": "water"
+    }
+   }
+  },
+  {
+   "id": "S15",
+   "scene": "09",
+   "dur": 5,
+   "chars": [
+    "@shantanu"
+   ],
+   "beat": "payoff",
+   "shot_type": "wide",
+   "panel": "the_lone_king",
+   "camera": "Wide, 35mm, slow pull-out",
+   "lens_mm": 35,
+   "camera_move": "pull_out",
+   "action": "@shantanu stands alone on the sand by the empty river.",
+   "frame": "Wide: @shantanu small at left of centre among the banyan roots, facing the empty river at right; the rings on the water fading.",
+   "motion": [
+    "0-5s: pull out; he does not move."
+   ],
+   "sound": "Silence, then the river; Vyasa VO.",
+   "dialogue": [
+    {
+     "who": "@vyasa",
+     "line": "That child of Santanu was named both Gangeya and Devavrata. Santanu returned to his capital with a sorrowful heart.",
+     "lang": "hi",
+     "lines": "12141-12147",
+     "on_screen": false
+    }
+   ],
+   "grade": "A",
+   "route": "3d",
+   "matched_ue5_world": "/Game/Unbuilt/L_Ganga",
+   "ref": "",
+   "canon": {
+    "lines": "12141-12147",
+    "verdict": "canon"
+   },
+   "blockout": {
+    "set": "GNG",
+    "at": "left",
+    "stage": {
+     "@shantanu": "left"
+    }
+   }
+  }
+ ]
+}

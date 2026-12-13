@@ -1,0 +1,9 @@
+{
+ "_about": "hero_master.py overrides for Krishna: he wears thin bangles, not bracers, so the seam between the kept forearm skin and the new hand showed as a ring past the bangle; the old skin is cut 3 mm inside the bangle so the seam hides under it. His forearm is bare skin (the TRELLIS mask calls it cloth), so the forearm's open end is also drawn onto the new wrist (wrist_blend).",
+ "high": [
+  "studio/cast/krishna/model/trellis_out/krishna_web_front_1536.glb"
+ ],
+ "wrist_keep_mm": -3,
+ "cut_stray_skin": true,
+ "wrist_blend": true
+}

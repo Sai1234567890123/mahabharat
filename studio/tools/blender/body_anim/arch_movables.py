@@ -83,6 +83,16 @@ def part_verts(ob, mats, box):
             ra, rb = find(vs[0]), find(vs[k])
             if ra != rb:
                 par[ra] = rb
+    # the kit meshes are often exported face by face with split vertices: join vertices that share a position
+    seen = {}
+    for v in me.vertices:
+        key = (round(v.co.x, 4), round(v.co.y, 4), round(v.co.z, 4))
+        if key in seen:
+            ra, rb = find(v.index), find(seen[key])
+            if ra != rb:
+                par[ra] = rb
+        else:
+            seen[key] = v.index
     good, bad, members = set(), set(), {}
     for p in me.polygons:
         r = find(p.vertices[0])

@@ -1,8 +1,8 @@
 path,asset_id,cls,demo_group,demo,note
 studio/assets/hastinapur/hst_white_horse_rig.blend,HST_WHITE_HORSE,character,characters,/mnt/project-files/body-anim/characters/HST_WHITE_HORSE/HST_WHITE_HORSE_demo.mp4,"newest rig version; idle, locomotion and signature action"
-studio/cast/arjuna/model/rig/arjuna_hero_v4.blend,ARJUNA,character,characters,,"newest rig version; idle, locomotion and signature action; DEMO MISSING"
+studio/cast/arjuna/model/rig/arjuna_hero_v4.blend,ARJUNA,character,characters,/mnt/project-files/body-anim/characters/ARJUNA/ARJUNA_demo.mp4,"newest rig version; idle, locomotion and signature action"
 studio/cast/arjuna_bare/model/rig/arjuna_bare_hero_v1.blend,ARJUNA_BARE,character,characters,/mnt/project-files/body-anim/characters/ARJUNA_BARE/ARJUNA_BARE_demo.mp4,"newest rig version; idle, locomotion and signature action"
-studio/cast/karna/model/rig/karna_hero_v4.blend,KARNA,character,characters,,"newest rig version; idle, locomotion and signature action; DEMO MISSING"
+studio/cast/karna/model/rig/karna_hero_v4.blend,KARNA,character,characters,/mnt/project-files/body-anim/characters/KARNA/KARNA_demo.mp4,"newest rig version; idle, locomotion and signature action"
 studio/cast/krishna/model/rig/krishna_hero_v3.blend,KRISHNA,character,characters,/mnt/project-files/body-anim/characters/KRISHNA/KRISHNA_demo.mp4,"newest rig version; idle, locomotion and signature action"
 studio/cast/shalya/model/rig/shalya_hero_v1.blend,SHALYA,character,characters,/mnt/project-files/body-anim/characters/SHALYA/SHALYA_demo.mp4,"newest rig version; idle, locomotion and signature action"
 studio/cast/arjuna/model/rig/arjuna_hero_v1.blend,arjuna_hero_v1,character-superseded,,,older version or work file; the newest version was animated
@@ -36,15 +36,17 @@ world/kurukshetra/game_props/KRK_BhimaGada/SM_KRK_BhimaGada.blend,KRK_BhimaGada,
 world/kurukshetra/game_props/KRK_BhimaGada/SM_KRK_BhimaGada.fbx,SM_KRK_BhimaGada,game-prop,,,FBX export of the .blend that was animated
 world/kurukshetra/game_props/KRK_Gandiva/SM_KRK_Gandiva.blend,KRK_Gandiva,game-prop,props_game,/mnt/project-files/body-anim/props_game/KRK_Gandiva/KRK_Gandiva_demo.mp4,mechanical rig and demo
 world/kurukshetra/game_props/KRK_Gandiva/SM_KRK_Gandiva.fbx,SM_KRK_Gandiva,game-prop,,,FBX export of the .blend that was animated
+studio/assets/india_pack/architecture/glb/IPK_Arch_DoorFrame_Teak.glb,IPK_Arch_DoorFrame_Teak,movable-prop,arch,/mnt/project-files/body-anim/arch/IPK_Arch_DoorFrame_Teak/IPK_Arch_DoorFrame_Teak_demo.mp4,mechanical rig and demo
+studio/assets/india_pack/architecture/glb/IPK_Arch_FortGate_Sand.glb,IPK_Arch_FortGate_Sand,movable-prop,arch,/mnt/project-files/body-anim/arch/IPK_Arch_FortGate_Sand/IPK_Arch_FortGate_Sand_demo.mp4,mechanical rig and demo
 studio/assets/india_pack/props_vehicles/glb/IPK_Prop_Dundubhi.glb,IPK_Prop_Dundubhi,movable-prop,props_regalia,/mnt/project-files/body-anim/props_regalia/IPK_Prop_Dundubhi/IPK_Prop_Dundubhi_demo.mp4,mechanical rig and demo
 studio/assets/india_pack/props_vehicles/glb/IPK_Prop_RathaWheel_Broken.glb,IPK_Prop_RathaWheel_Broken,movable-prop,props_carts,/mnt/project-files/body-anim/props_carts/IPK_Prop_RathaWheel_Broken/IPK_Prop_RathaWheel_Broken_demo.mp4,mechanical rig and demo
 studio/assets/india_pack/props_vehicles/glb/IPK_Prop_RathaWheel_Spare.glb,IPK_Prop_RathaWheel_Spare,movable-prop,props_carts,/mnt/project-files/body-anim/props_carts/IPK_Prop_RathaWheel_Spare/IPK_Prop_RathaWheel_Spare_demo.mp4,mechanical rig and demo
 studio/assets/india_pack/props_vehicles/glb/IPK_Prop_TackRack_Harness.glb,IPK_Prop_TackRack_Harness,movable-prop,props_carts,/mnt/project-files/body-anim/props_carts/IPK_Prop_TackRack_Harness/IPK_Prop_TackRack_Harness_demo.mp4,mechanical rig and demo
 studio/assets/india_pack/props_vehicles/glb/IPK_Prop_TempleCartWheel.glb,IPK_Prop_TempleCartWheel,movable-prop,props_carts,/mnt/project-files/body-anim/props_carts/IPK_Prop_TempleCartWheel/IPK_Prop_TempleCartWheel_demo.mp4,mechanical rig and demo
-studio/assets/india_pack/props_vehicles/glb/IPK_Reg_Chamara.glb,IPK_Reg_Chamara,movable-prop,props_regalia,,mechanical rig and demo; DEMO MISSING
-studio/assets/india_pack/props_vehicles/glb/IPK_Reg_Chhatra_Attendant.glb,IPK_Reg_Chhatra_Attendant,movable-prop,props_regalia,,mechanical rig and demo; DEMO MISSING
-studio/assets/india_pack/props_vehicles/glb/IPK_Reg_Chhatra_Royal.glb,IPK_Reg_Chhatra_Royal,movable-prop,props_regalia,,mechanical rig and demo; DEMO MISSING
-studio/assets/india_pack/props_vehicles/glb/IPK_Reg_Chhatra_Tiered.glb,IPK_Reg_Chhatra_Tiered,movable-prop,props_regalia,,mechanical rig and demo; DEMO MISSING
+studio/assets/india_pack/props_vehicles/glb/IPK_Reg_Chamara.glb,IPK_Reg_Chamara,movable-prop,props_regalia,/mnt/project-files/body-anim/props_regalia/IPK_Reg_Chamara/IPK_Reg_Chamara_demo.mp4,mechanical rig and demo
+studio/assets/india_pack/props_vehicles/glb/IPK_Reg_Chhatra_Attendant.glb,IPK_Reg_Chhatra_Attendant,movable-prop,props_regalia,/mnt/project-files/body-anim/props_regalia/IPK_Reg_Chhatra_Attendant/IPK_Reg_Chhatra_Attendant_demo.mp4,mechanical rig and demo
+studio/assets/india_pack/props_vehicles/glb/IPK_Reg_Chhatra_Royal.glb,IPK_Reg_Chhatra_Royal,movable-prop,props_regalia,/mnt/project-files/body-anim/props_regalia/IPK_Reg_Chhatra_Royal/IPK_Reg_Chhatra_Royal_demo.mp4,mechanical rig and demo
+studio/assets/india_pack/props_vehicles/glb/IPK_Reg_Chhatra_Tiered.glb,IPK_Reg_Chhatra_Tiered,movable-prop,props_regalia,/mnt/project-files/body-anim/props_regalia/IPK_Reg_Chhatra_Tiered/IPK_Reg_Chhatra_Tiered_demo.mp4,mechanical rig and demo
 studio/assets/india_pack/props_vehicles/glb/IPK_Reg_Dhvaja_Arjuna.glb,IPK_Reg_Dhvaja_Arjuna,movable-prop,props_banners,/mnt/project-files/body-anim/props_banners/IPK_Reg_Dhvaja_Arjuna/IPK_Reg_Dhvaja_Arjuna_demo.mp4,mechanical rig and demo
 studio/assets/india_pack/props_vehicles/glb/IPK_Reg_Dhvaja_Bhishma.glb,IPK_Reg_Dhvaja_Bhishma,movable-prop,props_banners,/mnt/project-files/body-anim/props_banners/IPK_Reg_Dhvaja_Bhishma/IPK_Reg_Dhvaja_Bhishma_demo.mp4,mechanical rig and demo
 studio/assets/india_pack/props_vehicles/glb/IPK_Reg_Dhvaja_Drona.glb,IPK_Reg_Dhvaja_Drona,movable-prop,props_banners,/mnt/project-files/body-anim/props_banners/IPK_Reg_Dhvaja_Drona/IPK_Reg_Dhvaja_Drona_demo.mp4,mechanical rig and demo
@@ -54,12 +56,12 @@ studio/assets/india_pack/props_vehicles/glb/IPK_Reg_Dhvaja_Yudhishthira.glb,IPK_
 studio/assets/india_pack/props_vehicles/glb/IPK_Tgt_ArcheryButt.glb,IPK_Tgt_ArcheryButt,movable-prop,props_regalia,/mnt/project-files/body-anim/props_regalia/IPK_Tgt_ArcheryButt/IPK_Tgt_ArcheryButt_demo.mp4,mechanical rig and demo
 studio/assets/india_pack/props_vehicles/glb/IPK_Tgt_Bird_Branch.glb,IPK_Tgt_Bird_Branch,movable-prop,props_regalia,/mnt/project-files/body-anim/props_regalia/IPK_Tgt_Bird_Branch/IPK_Tgt_Bird_Branch_demo.mp4,mechanical rig and demo
 studio/assets/india_pack/props_vehicles/glb/IPK_Tgt_Swayamvara_Fish.glb,IPK_Tgt_Swayamvara_Fish,movable-prop,props_regalia,/mnt/project-files/body-anim/props_regalia/IPK_Tgt_Swayamvara_Fish/IPK_Tgt_Swayamvara_Fish_demo.mp4,mechanical rig and demo
-studio/assets/india_pack/props_vehicles/glb/IPK_Veh_Doli_Bridal.glb,IPK_Veh_Doli_Bridal,movable-prop,props_carried,,mechanical rig and demo; DEMO MISSING
-studio/assets/india_pack/props_vehicles/glb/IPK_Veh_Howdah_Royal.glb,IPK_Veh_Howdah_Royal,movable-prop,props_carried,,mechanical rig and demo; DEMO MISSING
-studio/assets/india_pack/props_vehicles/glb/IPK_Veh_Howdah_Silver.glb,IPK_Veh_Howdah_Silver,movable-prop,props_carried,,mechanical rig and demo; DEMO MISSING
-studio/assets/india_pack/props_vehicles/glb/IPK_Veh_Howdah_War.glb,IPK_Veh_Howdah_War,movable-prop,props_carried,,mechanical rig and demo; DEMO MISSING
+studio/assets/india_pack/props_vehicles/glb/IPK_Veh_Doli_Bridal.glb,IPK_Veh_Doli_Bridal,movable-prop,props_carried,/mnt/project-files/body-anim/props_carried/IPK_Veh_Doli_Bridal/IPK_Veh_Doli_Bridal_demo.mp4,mechanical rig and demo
+studio/assets/india_pack/props_vehicles/glb/IPK_Veh_Howdah_Royal.glb,IPK_Veh_Howdah_Royal,movable-prop,props_carried,/mnt/project-files/body-anim/props_carried/IPK_Veh_Howdah_Royal/IPK_Veh_Howdah_Royal_demo.mp4,mechanical rig and demo
+studio/assets/india_pack/props_vehicles/glb/IPK_Veh_Howdah_Silver.glb,IPK_Veh_Howdah_Silver,movable-prop,props_carried,/mnt/project-files/body-anim/props_carried/IPK_Veh_Howdah_Silver/IPK_Veh_Howdah_Silver_demo.mp4,mechanical rig and demo
+studio/assets/india_pack/props_vehicles/glb/IPK_Veh_Howdah_War.glb,IPK_Veh_Howdah_War,movable-prop,props_carried,/mnt/project-files/body-anim/props_carried/IPK_Veh_Howdah_War/IPK_Veh_Howdah_War_demo.mp4,mechanical rig and demo
 studio/assets/india_pack/props_vehicles/glb/IPK_Veh_Palki_Royal.glb,IPK_Veh_Palki_Royal,movable-prop,props_carried,/mnt/project-files/body-anim/props_carried/IPK_Veh_Palki_Royal/IPK_Veh_Palki_Royal_demo.mp4,mechanical rig and demo
-studio/assets/india_pack/props_vehicles/glb/IPK_Veh_Palki_Travel.glb,IPK_Veh_Palki_Travel,movable-prop,props_carried,,mechanical rig and demo; DEMO MISSING
+studio/assets/india_pack/props_vehicles/glb/IPK_Veh_Palki_Travel.glb,IPK_Veh_Palki_Travel,movable-prop,props_carried,/mnt/project-files/body-anim/props_carried/IPK_Veh_Palki_Travel/IPK_Veh_Palki_Travel_demo.mp4,mechanical rig and demo
 studio/assets/india_pack/props_vehicles/glb/IPK_Veh_Ratha_Arjuna.glb,IPK_Veh_Ratha_Arjuna,movable-prop,props_rathas,/mnt/project-files/body-anim/props_rathas/IPK_Veh_Ratha_Arjuna/IPK_Veh_Ratha_Arjuna_demo.mp4,mechanical rig and demo
 studio/assets/india_pack/props_vehicles/glb/IPK_Veh_Ratha_Bhishma.glb,IPK_Veh_Ratha_Bhishma,movable-prop,props_rathas,/mnt/project-files/body-anim/props_rathas/IPK_Veh_Ratha_Bhishma/IPK_Veh_Ratha_Bhishma_demo.mp4,mechanical rig and demo
 studio/assets/india_pack/props_vehicles/glb/IPK_Veh_Ratha_Karna.glb,IPK_Veh_Ratha_Karna,movable-prop,props_rathas,/mnt/project-files/body-anim/props_rathas/IPK_Veh_Ratha_Karna/IPK_Veh_Ratha_Karna_demo.mp4,mechanical rig and demo
@@ -88,7 +90,7 @@ studio/assets/india_pack/props_vessels_ritual/glb/IPK_Rit_HangingLamp.glb,IPK_Ri
 studio/assets/india_pack/props_vessels_ritual/glb/IPK_Rit_PeacockFeather.glb,IPK_Rit_PeacockFeather,movable-prop,props_ritual,/mnt/project-files/body-anim/props_ritual/IPK_Rit_PeacockFeather/IPK_Rit_PeacockFeather_demo.mp4,mechanical rig and demo
 studio/assets/india_pack/props_weapons/glb/IPK_Shankha_Anantavijaya.glb,IPK_Shankha_Anantavijaya,movable-prop,props_divine,/mnt/project-files/body-anim/props_divine/IPK_Shankha_Anantavijaya/IPK_Shankha_Anantavijaya_demo.mp4,mechanical rig and demo
 studio/assets/india_pack/props_weapons/glb/IPK_Shankha_Dakshinavarti.glb,IPK_Shankha_Dakshinavarti,movable-prop,props_divine,/mnt/project-files/body-anim/props_divine/IPK_Shankha_Dakshinavarti/IPK_Shankha_Dakshinavarti_demo.mp4,mechanical rig and demo
-studio/assets/india_pack/props_weapons/glb/IPK_Shankha_Devadatta.glb,IPK_Shankha_Devadatta,movable-prop,props_divine,,mechanical rig and demo; DEMO MISSING
+studio/assets/india_pack/props_weapons/glb/IPK_Shankha_Devadatta.glb,IPK_Shankha_Devadatta,movable-prop,props_divine,/mnt/project-files/body-anim/props_divine/IPK_Shankha_Devadatta/IPK_Shankha_Devadatta_demo.mp4,mechanical rig and demo
 studio/assets/india_pack/props_weapons/glb/IPK_Shankha_Manipushpaka.glb,IPK_Shankha_Manipushpaka,movable-prop,props_divine,/mnt/project-files/body-anim/props_divine/IPK_Shankha_Manipushpaka/IPK_Shankha_Manipushpaka_demo.mp4,mechanical rig and demo
 studio/assets/india_pack/props_weapons/glb/IPK_Shankha_Panchajanya.glb,IPK_Shankha_Panchajanya,movable-prop,props_divine,/mnt/project-files/body-anim/props_divine/IPK_Shankha_Panchajanya/IPK_Shankha_Panchajanya_demo.mp4,mechanical rig and demo
 studio/assets/india_pack/props_weapons/glb/IPK_Shankha_Paundra.glb,IPK_Shankha_Paundra,movable-prop,props_divine,/mnt/project-files/body-anim/props_divine/IPK_Shankha_Paundra/IPK_Shankha_Paundra_demo.mp4,mechanical rig and demo
@@ -105,10 +107,10 @@ studio/assets/india_pack/props_weapons/glb/IPK_Wpn_Arrow_Needle.glb,IPK_Wpn_Arro
 studio/assets/india_pack/props_weapons/glb/IPK_Wpn_Bow_Bamboo.glb,IPK_Wpn_Bow_Bamboo,movable-prop,props_bows,/mnt/project-files/body-anim/props_bows/IPK_Wpn_Bow_Bamboo/IPK_Wpn_Bow_Bamboo_demo.mp4,mechanical rig and demo
 studio/assets/india_pack/props_weapons/glb/IPK_Wpn_Bow_Composite.glb,IPK_Wpn_Bow_Composite,movable-prop,props_bows,/mnt/project-files/body-anim/props_bows/IPK_Wpn_Bow_Composite/IPK_Wpn_Bow_Composite_demo.mp4,mechanical rig and demo
 studio/assets/india_pack/props_weapons/glb/IPK_Wpn_Bow_Gandiva.glb,IPK_Wpn_Bow_Gandiva,movable-prop,props_bows,/mnt/project-files/body-anim/props_bows/IPK_Wpn_Bow_Gandiva/IPK_Wpn_Bow_Gandiva_demo.mp4,mechanical rig and demo
-studio/assets/india_pack/props_weapons/glb/IPK_Wpn_Chakra_Battle.glb,IPK_Wpn_Chakra_Battle,movable-prop,props_divine,,mechanical rig and demo; DEMO MISSING
+studio/assets/india_pack/props_weapons/glb/IPK_Wpn_Chakra_Battle.glb,IPK_Wpn_Chakra_Battle,movable-prop,props_divine,/mnt/project-files/body-anim/props_divine/IPK_Wpn_Chakra_Battle/IPK_Wpn_Chakra_Battle_demo.mp4,mechanical rig and demo
 studio/assets/india_pack/props_weapons/glb/IPK_Wpn_Chakra_Sudarshana.glb,IPK_Wpn_Chakra_Sudarshana,movable-prop,props_divine,/mnt/project-files/body-anim/props_divine/IPK_Wpn_Chakra_Sudarshana/IPK_Wpn_Chakra_Sudarshana_demo.mp4,mechanical rig and demo
 studio/assets/india_pack/props_weapons/glb/IPK_Wpn_Chakram_Ring.glb,IPK_Wpn_Chakram_Ring,movable-prop,props_divine,/mnt/project-files/body-anim/props_divine/IPK_Wpn_Chakram_Ring/IPK_Wpn_Chakram_Ring_demo.mp4,mechanical rig and demo
-studio/assets/india_pack/props_weapons/glb/IPK_Wpn_Dhal_Bronze.glb,IPK_Wpn_Dhal_Bronze,movable-prop,props_blades,,mechanical rig and demo; DEMO MISSING
+studio/assets/india_pack/props_weapons/glb/IPK_Wpn_Dhal_Bronze.glb,IPK_Wpn_Dhal_Bronze,movable-prop,props_blades,/mnt/project-files/body-anim/props_blades/IPK_Wpn_Dhal_Bronze/IPK_Wpn_Dhal_Bronze_demo.mp4,mechanical rig and demo
 studio/assets/india_pack/props_weapons/glb/IPK_Wpn_Dhal_Cane.glb,IPK_Wpn_Dhal_Cane,movable-prop,props_blades,/mnt/project-files/body-anim/props_blades/IPK_Wpn_Dhal_Cane/IPK_Wpn_Dhal_Cane_demo.mp4,mechanical rig and demo
 studio/assets/india_pack/props_weapons/glb/IPK_Wpn_Dhal_Hide.glb,IPK_Wpn_Dhal_Hide,movable-prop,props_blades,/mnt/project-files/body-anim/props_blades/IPK_Wpn_Dhal_Hide/IPK_Wpn_Dhal_Hide_demo.mp4,mechanical rig and demo
 studio/assets/india_pack/props_weapons/glb/IPK_Wpn_Dhal_Royal.glb,IPK_Wpn_Dhal_Royal,movable-prop,props_blades,/mnt/project-files/body-anim/props_blades/IPK_Wpn_Dhal_Royal/IPK_Wpn_Dhal_Royal_demo.mp4,mechanical rig and demo
@@ -116,12 +118,12 @@ studio/assets/india_pack/props_weapons/glb/IPK_Wpn_Gada_Bhima.glb,IPK_Wpn_Gada_B
 studio/assets/india_pack/props_weapons/glb/IPK_Wpn_Gada_Bronze.glb,IPK_Wpn_Gada_Bronze,movable-prop,props_heavy,/mnt/project-files/body-anim/props_heavy/IPK_Wpn_Gada_Bronze/IPK_Wpn_Gada_Bronze_demo.mp4,mechanical rig and demo
 studio/assets/india_pack/props_weapons/glb/IPK_Wpn_Gada_Duryodhana.glb,IPK_Wpn_Gada_Duryodhana,movable-prop,props_heavy,/mnt/project-files/body-anim/props_heavy/IPK_Wpn_Gada_Duryodhana/IPK_Wpn_Gada_Duryodhana_demo.mp4,mechanical rig and demo
 studio/assets/india_pack/props_weapons/glb/IPK_Wpn_Gada_Kaumodaki.glb,IPK_Wpn_Gada_Kaumodaki,movable-prop,props_heavy,/mnt/project-files/body-anim/props_heavy/IPK_Wpn_Gada_Kaumodaki/IPK_Wpn_Gada_Kaumodaki_demo.mp4,mechanical rig and demo
-studio/assets/india_pack/props_weapons/glb/IPK_Wpn_Gada_Training.glb,IPK_Wpn_Gada_Training,movable-prop,props_heavy,,mechanical rig and demo; DEMO MISSING
+studio/assets/india_pack/props_weapons/glb/IPK_Wpn_Gada_Training.glb,IPK_Wpn_Gada_Training,movable-prop,props_heavy,/mnt/project-files/body-anim/props_heavy/IPK_Wpn_Gada_Training/IPK_Wpn_Gada_Training_demo.mp4,mechanical rig and demo
 studio/assets/india_pack/props_weapons/glb/IPK_Wpn_Hala_Balarama.glb,IPK_Wpn_Hala_Balarama,movable-prop,props_heavy,/mnt/project-files/body-anim/props_heavy/IPK_Wpn_Hala_Balarama/IPK_Wpn_Hala_Balarama_demo.mp4,mechanical rig and demo
 studio/assets/india_pack/props_weapons/glb/IPK_Wpn_Khadga_Broad.glb,IPK_Wpn_Khadga_Broad,movable-prop,props_blades,/mnt/project-files/body-anim/props_blades/IPK_Wpn_Khadga_Broad/IPK_Wpn_Khadga_Broad_demo.mp4,mechanical rig and demo
 studio/assets/india_pack/props_weapons/glb/IPK_Wpn_Khadga_Curved.glb,IPK_Wpn_Khadga_Curved,movable-prop,props_blades,/mnt/project-files/body-anim/props_blades/IPK_Wpn_Khadga_Curved/IPK_Wpn_Khadga_Curved_demo.mp4,mechanical rig and demo
 studio/assets/india_pack/props_weapons/glb/IPK_Wpn_Khadga_Nandaka.glb,IPK_Wpn_Khadga_Nandaka,movable-prop,props_blades,/mnt/project-files/body-anim/props_blades/IPK_Wpn_Khadga_Nandaka/IPK_Wpn_Khadga_Nandaka_demo.mp4,mechanical rig and demo
-studio/assets/india_pack/props_weapons/glb/IPK_Wpn_Khadga_Royal.glb,IPK_Wpn_Khadga_Royal,movable-prop,props_blades,,mechanical rig and demo; DEMO MISSING
+studio/assets/india_pack/props_weapons/glb/IPK_Wpn_Khadga_Royal.glb,IPK_Wpn_Khadga_Royal,movable-prop,props_blades,/mnt/project-files/body-anim/props_blades/IPK_Wpn_Khadga_Royal/IPK_Wpn_Khadga_Royal_demo.mp4,mechanical rig and demo
 studio/assets/india_pack/props_weapons/glb/IPK_Wpn_Khadga_Straight.glb,IPK_Wpn_Khadga_Straight,movable-prop,props_blades,/mnt/project-files/body-anim/props_blades/IPK_Wpn_Khadga_Straight/IPK_Wpn_Khadga_Straight_demo.mp4,mechanical rig and demo
 studio/assets/india_pack/props_weapons/glb/IPK_Wpn_Parashu_Parashurama.glb,IPK_Wpn_Parashu_Parashurama,movable-prop,props_heavy,/mnt/project-files/body-anim/props_heavy/IPK_Wpn_Parashu_Parashurama/IPK_Wpn_Parashu_Parashurama_demo.mp4,mechanical rig and demo
 studio/assets/india_pack/props_weapons/glb/IPK_Wpn_Parashu_Soldier.glb,IPK_Wpn_Parashu_Soldier,movable-prop,props_heavy,/mnt/project-files/body-anim/props_heavy/IPK_Wpn_Parashu_Soldier/IPK_Wpn_Parashu_Soldier_demo.mp4,mechanical rig and demo
@@ -135,6 +137,8 @@ studio/assets/india_pack/props_weapons/glb/IPK_Wpn_Trishul_Battle.glb,IPK_Wpn_Tr
 studio/assets/india_pack/props_weapons/glb/IPK_Wpn_Trishul_Shiva.glb,IPK_Wpn_Trishul_Shiva,movable-prop,props_heavy,/mnt/project-files/body-anim/props_heavy/IPK_Wpn_Trishul_Shiva/IPK_Wpn_Trishul_Shiva_demo.mp4,mechanical rig and demo
 studio/assets/india_pack/props_weapons/glb/IPK_Wpn_Vajra_Bronze.glb,IPK_Wpn_Vajra_Bronze,movable-prop,props_heavy,/mnt/project-files/body-anim/props_heavy/IPK_Wpn_Vajra_Bronze/IPK_Wpn_Vajra_Bronze_demo.mp4,mechanical rig and demo
 studio/assets/india_pack/props_weapons/glb/IPK_Wpn_Vajra_Indra.glb,IPK_Wpn_Vajra_Indra,movable-prop,props_heavy,/mnt/project-files/body-anim/props_heavy/IPK_Wpn_Vajra_Indra/IPK_Wpn_Vajra_Indra_demo.mp4,mechanical rig and demo
+world/unbuilt_worlds/hastinapur/kit/SM_HST_banner_pole_0.glb,SM_HST_banner_pole_0,movable-prop,arch,/mnt/project-files/body-anim/arch/SM_HST_banner_pole_0/SM_HST_banner_pole_0_demo.mp4,mechanical rig and demo
+world/unbuilt_worlds/hastinapur/kit/SM_HST_banner_pole_1.glb,SM_HST_banner_pole_1,movable-prop,arch,/mnt/project-files/body-anim/arch/SM_HST_banner_pole_1/SM_HST_banner_pole_1_demo.mp4,mechanical rig and demo
 preproduction/art/krishna/krishna_head_trellis2_1536.glb,krishna_head_trellis2_1536,source-mesh,,,raw generated mesh used to build a hero; animate the rigged hero instead
 preproduction/krishna-rebuild-kit/meshes/krishna_front_trellis2_1536.glb,krishna_front_trellis2_1536,source-mesh,,,raw generated mesh used to build a hero; animate the rigged hero instead
 preproduction/krishna-rebuild-kit/meshes/krishna_head_trellis2_1536.glb,krishna_head_trellis2_1536,source-mesh,,,raw generated mesh used to build a hero; animate the rigged hero instead
@@ -163,12 +167,10 @@ studio/assets/india_pack/architecture/glb/IPK_Arch_Chhatri_4_Sand.glb,IPK_Arch_C
 studio/assets/india_pack/architecture/glb/IPK_Arch_Chhatri_6_Marble.glb,IPK_Arch_Chhatri_6_Marble,static,,,architecture kit piece: static
 studio/assets/india_pack/architecture/glb/IPK_Arch_DeepaStambha_Sand.glb,IPK_Arch_DeepaStambha_Sand,static,,,architecture kit piece: static
 studio/assets/india_pack/architecture/glb/IPK_Arch_DoorFrame_Sand.glb,IPK_Arch_DoorFrame_Sand,static,,,architecture kit piece: static
-studio/assets/india_pack/architecture/glb/IPK_Arch_DoorFrame_Teak.glb,IPK_Arch_DoorFrame_Teak,static,,,architecture kit piece: static
 studio/assets/india_pack/architecture/glb/IPK_Arch_Fence_Bamboo.glb,IPK_Arch_Fence_Bamboo,static,,,architecture kit piece: static
 studio/assets/india_pack/architecture/glb/IPK_Arch_Fence_BambooGate.glb,IPK_Arch_Fence_BambooGate,static,,,architecture kit piece: static
 studio/assets/india_pack/architecture/glb/IPK_Arch_Floor_3m_Marble.glb,IPK_Arch_Floor_3m_Marble,static,,,architecture kit piece: static
 studio/assets/india_pack/architecture/glb/IPK_Arch_Floor_3m_Sand.glb,IPK_Arch_Floor_3m_Sand,static,,,architecture kit piece: static
-studio/assets/india_pack/architecture/glb/IPK_Arch_FortGate_Sand.glb,IPK_Arch_FortGate_Sand,static,,,architecture kit piece: static
 studio/assets/india_pack/architecture/glb/IPK_Arch_Gateway_Palace_Marble.glb,IPK_Arch_Gateway_Palace_Marble,static,,,architecture kit piece: static
 studio/assets/india_pack/architecture/glb/IPK_Arch_Gateway_Palace_Sand.glb,IPK_Arch_Gateway_Palace_Sand,static,,,architecture kit piece: static
 studio/assets/india_pack/architecture/glb/IPK_Arch_Ghat_Corner.glb,IPK_Arch_Ghat_Corner,static,,,architecture kit piece: static
@@ -340,8 +342,6 @@ world/unbuilt_worlds/hastinapur/kit/SM_HST_awning_0.glb,SM_HST_awning_0,static,,
 world/unbuilt_worlds/hastinapur/kit/SM_HST_awning_1.glb,SM_HST_awning_1,static,,,Hastinapur kit piece: static
 world/unbuilt_worlds/hastinapur/kit/SM_HST_awning_2.glb,SM_HST_awning_2,static,,,Hastinapur kit piece: static
 world/unbuilt_worlds/hastinapur/kit/SM_HST_awning_3.glb,SM_HST_awning_3,static,,,Hastinapur kit piece: static
-world/unbuilt_worlds/hastinapur/kit/SM_HST_banner_pole_0.glb,SM_HST_banner_pole_0,static,,,Hastinapur kit piece: static
-world/unbuilt_worlds/hastinapur/kit/SM_HST_banner_pole_1.glb,SM_HST_banner_pole_1,static,,,Hastinapur kit piece: static
 world/unbuilt_worlds/hastinapur/kit/SM_HST_barge.glb,SM_HST_barge,static,,,Hastinapur kit piece: static
 world/unbuilt_worlds/hastinapur/kit/SM_HST_bastion.glb,SM_HST_bastion,static,,,Hastinapur kit piece: static
 world/unbuilt_worlds/hastinapur/kit/SM_HST_boat_small.glb,SM_HST_boat_small,static,,,Hastinapur kit piece: static
@@ -360,7 +360,7 @@ world/unbuilt_worlds/hastinapur/kit/SM_HST_fg_parapet.glb,SM_HST_fg_parapet,stat
 world/unbuilt_worlds/hastinapur/kit/SM_HST_fg_parapet_r.glb,SM_HST_fg_parapet_r,static,,,Hastinapur kit piece: static
 world/unbuilt_worlds/hastinapur/kit/SM_HST_fort_wall.glb,SM_HST_fort_wall,static,,,Hastinapur kit piece: static
 world/unbuilt_worlds/hastinapur/kit/SM_HST_garden_pavilion.glb,SM_HST_garden_pavilion,static,,,Hastinapur kit piece: static
-world/unbuilt_worlds/hastinapur/kit/SM_HST_gate_gopura.glb,SM_HST_gate_gopura,static,,,Hastinapur kit piece: static
+world/unbuilt_worlds/hastinapur/kit/SM_HST_gate_gopura.glb,SM_HST_gate_gopura,static,,,gate doors are one placeholder slab with no leaves: rig after the studio finish pass
 world/unbuilt_worlds/hastinapur/kit/SM_HST_gate_torana.glb,SM_HST_gate_torana,static,,,Hastinapur kit piece: static
 world/unbuilt_worlds/hastinapur/kit/SM_HST_ghat.glb,SM_HST_ghat,static,,,Hastinapur kit piece: static
 world/unbuilt_worlds/hastinapur/kit/SM_HST_ghat_chhatri.glb,SM_HST_ghat_chhatri,static,,,Hastinapur kit piece: static
@@ -379,7 +379,7 @@ world/unbuilt_worlds/hastinapur/kit/SM_HST_house_9.glb,SM_HST_house_9,static,,,H
 world/unbuilt_worlds/hastinapur/kit/SM_HST_lamp_pillar.glb,SM_HST_lamp_pillar,static,,,Hastinapur kit piece: static
 world/unbuilt_worlds/hastinapur/kit/SM_HST_mannequin.glb,SM_HST_mannequin,static,,,Hastinapur kit piece: static
 world/unbuilt_worlds/hastinapur/kit/SM_HST_mannequin_seated.glb,SM_HST_mannequin_seated,static,,,Hastinapur kit piece: static
-world/unbuilt_worlds/hastinapur/kit/SM_HST_palace_gate.glb,SM_HST_palace_gate,static,,,Hastinapur kit piece: static
+world/unbuilt_worlds/hastinapur/kit/SM_HST_palace_gate.glb,SM_HST_palace_gate,static,,,gate doors are one placeholder slab with no leaves: rig after the studio finish pass
 world/unbuilt_worlds/hastinapur/kit/SM_HST_palace_main.glb,SM_HST_palace_main,static,,,Hastinapur kit piece: static
 world/unbuilt_worlds/hastinapur/kit/SM_HST_palace_wing.glb,SM_HST_palace_wing,static,,,Hastinapur kit piece: static
 world/unbuilt_worlds/hastinapur/kit/SM_HST_palm_0.glb,SM_HST_palm_0,static,,,Hastinapur kit piece: static

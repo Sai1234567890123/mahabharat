@@ -297,6 +297,21 @@ def do_asset(aid):
                 amp = math.radians(0.9) * math.exp(-0.7 * j) * (1 if j % 2 == 0 else -1)
                 kp = fc.keyframe_points.insert(f, base[f] + amp)
                 kp.interpolation = "SINE"
+    # contact lock: once the head lands it pivots about the contact point instead of skidding along the ground.
+    # Track the lowest vertex at impact and key a world-XY counter-translation of the root on every hold frame.
+    sc.frame_set(T["imp"])
+    lock_v = min(range(len(body.data.vertices)), key=lambda i: (body.matrix_world @ body.data.vertices[i].co).z)
+    lock_p0 = body.matrix_world @ body.data.vertices[lock_v].co
+    for _ in range(2):
+        for f in range(T["imp"] + 1, T["hend"] + 1):
+            sc.frame_set(f)
+            d = (body.matrix_world @ body.data.vertices[lock_v].co) - lock_p0
+            d.z = 0.0
+            if d.length < 1e-5:
+                continue
+            pb.matrix = Matrix.Translation(-(arm.matrix_world.inverted().to_3x3() @ d)) @ pb.matrix
+            bpy.context.view_layer.update()
+            pb.keyframe_insert("location", frame=f)
     # ensure the impact still touches after the vibration keys (measure)
     tip_imp, ev = min_z(T["imp"])
     tip_over, _ = min_z(T["over"])

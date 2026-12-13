@@ -24,6 +24,9 @@ def walk_nums(d, pred, path=""):
     if isinstance(d, dict):
         for k, v in d.items():
             yield from walk_nums(v, pred, f"{path}.{k}" if path else k)
+    elif isinstance(d, list):
+        for v in d:
+            yield from walk_nums(v, pred, path)
     elif isinstance(d, (int, float)) and not isinstance(d, bool):
         if pred(path):
             yield path, d
@@ -70,7 +73,8 @@ def headline(group, d):
             return "string off nock", mm(d["string_contact_err_max_m"])
         return "tip slide after stick", mm(d["tip_slide_after_stick_m"])
     if group == "props_heavy":
-        return "head slide while held", mm(d["head_slide_over_hold_m"])
+        xy = d.get("head_slide_xy_over_hold_m", d["head_slide_over_hold_m"])
+        return "head skid on the ground after impact", f"{mm(xy)} (dig {mm(d.get('overshoot_dig_m', 0))})"
     if group == "props_divine":
         v = worst(d, "rest_slide", "grip_slide", "pivot_contact_error")
         return "rest or grip drift", mm(v) if v is not None else "see report"
@@ -78,8 +82,10 @@ def headline(group, d):
         return "body lag (measured)", f"{d['body_lag_frames_measured']} frames"
     if group == "props_blades":
         m = d.get("metrics", {})
-        v = m.get("hold_grip_drift_m")
-        return "grip drift on hold", mm(v) if v is not None else "see report"
+        if "end_vs_start_grip_m" not in m:
+            return "end pose vs start", "see report"
+        return ("end pose vs start (hand-held, no ground)",
+                f"{mm(m['end_vs_start_grip_m'])} off start, tip peak {m.get('peak_tip_speed_mps', '?')} m/s")
     if group == "props_ritual":
         v = worst(d.get("metrics", {}), "penetration", "slide", "drift")
         return "ground contact", mm(v) if v is not None else "see report"

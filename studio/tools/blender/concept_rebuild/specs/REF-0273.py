@@ -14,7 +14,10 @@ CHECKLIST = [
     dict(item="Warm low sun backlight rimming muscles, dhotis and grass plumes", src="lighting", visual=True),
     dict(item="Ochre, burnt amber, cream-gold, umber silhouettes, terracotta dhoti accents", src="palette", visual=True),
 ]
-VISUAL = {6: "pending", 7: "pending"}
+VISUAL = {
+    6: "fail: the frame is a letterboxed band with black above and below, the sun backlight is a flat cream wash and the two warriors are tiny shapes with no rim on muscles or dhotis",
+    7: "partial: ochre, cream-gold and umber silhouettes are present, but no terracotta dhoti accents read and half the frame is black bars",
+}
 
 
 def build(k):

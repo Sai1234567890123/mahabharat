@@ -11,9 +11,9 @@ CHECKLIST = [
     dict(item="Warm amber/burnt-ochre fog pierced only by pinpoint orange flame blooms", src="lighting", visual=True),
     dict(item="Palette: smoky burnt umber, saffron-amber fog gradient, incandescent orange-gold points", src="palette", visual=True),
 ]
-TARGET_CELL = (3, 6)
-VISUAL = {5: "pass: thick amber volumetric fog, a diagonal of eight orange flame points with a warm haze bloom behind the priests; ghat steps, chhatri umbrellas and boats dissolve into the mist",
-          6: "partial: burnt-umber corners, saffron-amber fog gradient, orange-gold points; the worshipper silhouettes read only as faint stippling at preview size, fog a touch lighter than the reel's smoky panels"}
+TARGET_CELL = None
+VISUAL = {5: "pass: thick amber volumetric fog over everything, a straight diagonal of eight orange flame blooms with a warm haze glow behind them; ghat steps and moored boats dissolve into the mist",
+          6: "partial: burnt-umber corners, saffron-amber fog gradient and orange-gold points read; the silhouette worshippers and chhatris are lost in the fog at preview size, so no black silhouette accents"}
 
 
 def build(k):
@@ -62,9 +62,9 @@ def build(k):
     lamps = []
     for i in range(8):
         p = Vector((-12.25 + i * 3.5, -0.3, 2.9))
-        lamps.append(k.sphere(f"flame{i}", 0.18, p, flame_m, seg=12, scale=(1.3, 1.3, 1.6)))
+        lamps.append(k.sphere(f"flame{i}", 0.3, p, flame_m, seg=12, scale=(1.3, 1.3, 1.6)))
         k.light("POINT", tuple(p + Vector((0, -0.2, 0.2))), (1.0, 0.4, 0.1), 500, 0.2)
-        d = k.disc(f"flame_halo{i}", 0.45, (0, 0, 0), halo_m)
+        d = k.disc(f"flame_halo{i}", 0.75, (0, 0, 0), halo_m)
         d.location = p
         d.rotation_euler = (cam - p).to_track_quat("Z", "Y").to_euler()
         d.visible_shadow = False

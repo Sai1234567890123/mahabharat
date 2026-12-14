@@ -8,7 +8,7 @@ import sys
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 
 TITLE = "Rudra's ember dance in the ruin courtyard"
-TARGET_CELL = (2, 1)
+TARGET_CELL = None
 CHECKLIST = [
     dict(item="Fiery crimson-skirted dancer centred in the courtyard", src="start_beats", tags=["rudra"], min=0.06, where="center"),
     dict(item="Misty ruin courtyard walls and lamps", src="start_beats / lighting", tags=["ruins"], min=0.2),
@@ -18,8 +18,8 @@ CHECKLIST = [
     dict(item="Crimson ember glow against misty overcast ruin light", src="lighting", visual=True),
     dict(item="Palette: neon crimson, electric green, deep cyan, molten orange", src="palette", visual=True),
 ]
-VISUAL = {5: "partial: hot crimson ember glow and a falling ember rain read, but the red key washes the whole frame; the misty teal ruin daylight is lost",
-          6: "partial: crimson, molten orange and neon green trails present; deep cyan missing and the skirt renders pale pink (lampshade cone), crown is a plain cone"}
+VISUAL = {5: "partial: crimson ember glow and a dense molten ember rain read against dark ruin walls with teal-grey mist at the edges, but the red floor glow still dominates and the overcast daylight feel is weak",
+          6: "partial: neon crimson, electric green trails and molten orange embers present; deep cyan only as a faint mist tint, skirt still renders pinkish (flared cone) and the crown is a plain cone"}
 
 
 def build(k):
@@ -43,7 +43,7 @@ def build(k):
     S.tag_all(R, "ruins")
     # dancer: Arjuna rig in a crimson flared skirt, green fringe, red crown; fiery halo
     h = k.hero("arjuna", (0, 3.6, 0), 0, "arms_raised", tag_name="rudra")
-    red = k.mat("crimson_skirt", (0.7, 0.02, 0.03), rough=0.5, emit=(0.6, 0.02, 0.02), emit_strength=1.5)
+    red = k.mat("crimson_skirt", (0.7, 0.02, 0.03), rough=0.5, emit=(0.6, 0.02, 0.02), emit_strength=0.5)
     D = [k.cyl("skirt", 0.22, 0.55, (0, 3.6, 0.65), red, seg=32, r2=0.7),
          k.cyl("crown", 0.14, 0.3, (0, 3.62, 1.78), red, seg=16, r2=0.04)]
     D[0].scale.z = -1; D[0].location.z = 1.15
@@ -52,8 +52,9 @@ def build(k):
     S.tag_all(D, "rudra")
     halo = S.rune_ring((0, 4.4, 2.0), 1.2, face_to=(0, -2.4, 0.9), color=(1.0, 0.15, 0.03), strength=12, name="fire_halo")
     S.tag_all(halo, "rudra")
-    k.light("POINT", (0, 2.6, 1.2), (1.0, 0.1, 0.05), 400, 0.5)
-    k.light("SPOT", (0, 1, 7), (1.0, 0.35, 0.1), 900, 0.5, target=(0, 3.6, 0), spot=40)
+    k.light("POINT", (0, 2.6, 1.2), (1.0, 0.1, 0.05), 150, 0.5)
+    k.light("AREA", (0, -1.5, 5), (0.3, 0.75, 0.8), 300, 6, target=(0, 4, 1))  # misty cyan overcast fill
+    k.light("SPOT", (0, 1, 7), (1.0, 0.35, 0.1), 400, 0.5, target=(0, 3.6, 0), spot=40)
     # embers raining from above
     E = [S.streaks((0, 4.5, 5.5), (2.2, 2.0, 2.8), n=260, dirn=(0, 0, -1), length=(0.15, 0.5), width=(0.015, 0.035),
                    color=(1.0, 0.35, 0.05), strength=25, seed=5, name="ember_rain"),
@@ -63,8 +64,8 @@ def build(k):
     T = []
     for j, (c, r0, ph) in enumerate((((0.1, 1.0, 0.2), 0.9, 0.0), ((1.0, 0.05, 0.1), 1.1, 2.5))):
         pts = [(math.cos(ph + t * 0.4) * r0 * (1 + 0.04 * t), 3.6 + math.sin(ph + t * 0.4) * r0 * 0.5, 0.3 + t * 0.12) for t in range(16)]
-        T.append(k.ribbon(f"trail{j}", pts, [0.16 * math.sin(math.pi * i / 15) + 0.005 for i in range(16)],
+        T.append(k.ribbon(f"trail{j}", pts, [0.26 * math.sin(math.pi * i / 15) + 0.02 for i in range(16)],
                           k.emission(f"trail_m{j}", c, 18), up=(0, 0, 1)))
     S.tag_all(T, "trails")
     k.camera((0, -2.4, 0.9), (0, 3.6, 2.0), lens=30)
-    k.post(mist=(3, 12, (0.12, 0.2, 0.2), 0.45), bloom=0.6, bloom_threshold=0.8, contrast=12, saturation=1.25, vignette=0.35, tint=(1.0, 0.85, 0.85, 0.1))
+    k.post(mist=(3, 12, (0.15, 0.32, 0.34), 0.45), bloom=0.6, bloom_threshold=0.8, contrast=12, saturation=1.25, vignette=0.35, tint=(1.0, 0.85, 0.85, 0.1))

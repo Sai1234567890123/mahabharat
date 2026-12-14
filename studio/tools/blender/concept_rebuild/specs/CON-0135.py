@@ -18,69 +18,110 @@ CHECKLIST = [
     dict(item="Warm golden-hour sunbeams vs deep forest emerald, mossy olive, and teal water", src="lighting / palette", visual=True),
 ]
 VISUAL = {
-    5: "pending: ready for L4 render",
+    5: "partial: warm golden late sun in a haze over a teal pool, deep emerald grass and dark pine canopy, and a mossy fallen crowned stone head read; the sun haze is grainy and boxy between the trunks instead of clean diagonal shafts, and the banyan's branch reads as a grey pipe top right",
 }
+
+
+def pine(k, loc, h, m_leaf, m_bark, name="pine", tiers=5):
+    """dark conifer: trunk + stacked drooping cones"""
+    x, y, z = loc
+    P = [k.cyl(name + "_trunk", h * 0.025, h * 0.5, (x, y, z), m_bark, seg=8)]
+    for t in range(tiers):
+        f = t / max(1, tiers - 1)
+        r = h * (0.26 - 0.18 * f)
+        P.append(k.cyl(f"{name}_tier{t}", r, h * 0.3, (x, y, z + h * (0.22 + 0.55 * f)), m_leaf, seg=12, r2=r * 0.08))
+    return P
+
+
+def colossal_head(k, loc, s, m, crown_m, name="colossus_head"):
+    """giant crowned yaksha head lying on its right cheek (face toward -Y, crown toward +X)"""
+    import bpy
+    P = [k.sphere(name + "_skull", 1.0 * s, (0, 0, 0), m, seg=32, scale=(0.82, 0.9, 1.05)),
+         k.box(name + "_nose", (0.28 * s, 0.4 * s, 0.5 * s), (0, -0.86 * s, -0.05 * s), m, rot=(-8, 0, 0)),
+         k.box(name + "_brow", (1.2 * s, 0.25 * s, 0.16 * s), (0, -0.78 * s, 0.32 * s), m),
+         k.box(name + "_lips", (0.55 * s, 0.2 * s, 0.14 * s), (0, -0.8 * s, -0.48 * s), m),
+         k.sphere(name + "_chin", 0.38 * s, (0, -0.55 * s, -0.78 * s), m, seg=16, scale=(1.2, 0.9, 0.8))]
+    for sx in (-1, 1):
+        P.append(k.box(f"{name}_eyelid{sx}", (0.36 * s, 0.1 * s, 0.07 * s), (sx * 0.34 * s, -0.86 * s, 0.16 * s), m))
+        P.append(k.sphere(f"{name}_ear{sx}", 0.25 * s, (sx * 0.85 * s, -0.05 * s, -0.2 * s), m, seg=12, scale=(0.4, 0.8, 1.9)))
+    for t in range(4):   # tall tiered crown (karanda mukuta)
+        r = s * (0.78 - 0.15 * t)
+        P.append(k.cyl(f"{name}_crown{t}", r, 0.42 * s, (0, 0.05 * s, (0.75 + 0.42 * t) * s), crown_m, seg=20, r2=r * 0.85))
+    o = k.join(P, name)
+    o.rotation_euler = (math.radians(-12), math.radians(-84), math.radians(-25))   # fallen onto its cheek
+    o.location = loc
+    return o
 
 
 def build(k):
     import random
+    import _agent1 as a1
     import _agent2 as A
 
-    k.render_setup(samples=20, style="3d", exposure=0.05)
-    k.world_sky(zenith=(0.24, 0.48, 0.62), horizon=(0.82, 0.86, 0.72), ground=(0.1, 0.16, 0.08), strength=1.1,
-                sun_dir=(-0.35, 0.85, 0.42), sun_color=(1.0, 0.88, 0.56), sun_glow=2.2, glow_size=0.18)
-    k.sun(azimuth=-135, elevation=34, color=(1.0, 0.86, 0.52), strength=4.8, angle=3.0)
+    k.render_setup(samples=20, style="3d", exposure=0.35)
+    k.world_sky(zenith=(0.26, 0.42, 0.58), horizon=(0.86, 0.74, 0.50), ground=(0.10, 0.14, 0.06), strength=1.1)
+    k.sun(azimuth=-150, elevation=36, color=(1.0, 0.76, 0.42), strength=4.5, angle=2.0)   # warm late sun, back-left
 
-    k.ground(size=300, c1=(0.08, 0.18, 0.07), c2=(0.2, 0.34, 0.12), scale=0.45, rough=0.9, bump=0.5)
+    k.ground(size=300, c1=(0.025, 0.07, 0.025), c2=(0.07, 0.14, 0.04), scale=0.45, rough=0.9, bump=0.5)
 
-    # Clear teal-blue glade pool
-    pool_m = k.mat_noise("glade_pool", (0.04, 0.34, 0.38), (0.12, 0.52, 0.52), scale=0.9, rough=0.06, bump=0.08)
-    pool = k.disc("glade_pool", 5.8, (1.2, 2.5, 0.06), pool_m, seg=48)
+    # clear teal pool, right of centre
+    pool_m = k.mat("glade_pool", (0.02, 0.17, 0.19), rough=0.05)
+    pool = k.disc("glade_pool", 5.0, (3.6, 3.2, 0.04), pool_m, seg=64)
     k.tag(pool, "pool")
 
-    # Fallen overgrown colossal Yaksha/Asura guardian statue resting amidst moss
-    moss_st = k.mat_noise("ruin_moss", (0.2, 0.28, 0.16), (0.36, 0.42, 0.24), scale=0.7, rough=0.88, bump=0.65)
-    statue = k.guardian_statue((-1.8, 3.8, 1.4), h=11.0, m=moss_st, face=-30, weapon="gada", name="fallen_colossus")
-    statue.rotation_euler = (math.radians(52), math.radians(-24), math.radians(-30))
-    ruin_p1 = k.pillar((-4.8, 5.5, 0.0), h=4.5, r=0.55, m=moss_st, bands=4, name="ruin_col1")
-    ruin_p2 = k.pillar((4.8, 6.2, 0.0), h=3.8, r=0.55, m=moss_st, bands=3, name="ruin_col2")
-    ruin_p2.rotation_euler = (math.radians(22), math.radians(15), 0)
-    for o in (statue, ruin_p1, ruin_p2):
+    # the fallen colossus: grey stone gone green with moss; crowned head on its cheek, an upturned hand, broken columns
+    moss_st = k.mat_noise("ruin_moss", (0.10, 0.19, 0.06), (0.40, 0.38, 0.32), scale=1.3, rough=0.9, bump=0.9)
+    head = colossal_head(k, (-4.0, 4.6, 2.3), 2.9, moss_st, moss_st)
+    k.displace(head, 0.05, 0.6, seed=135)
+    ruin = [head]
+    # a giant stone shoulder-and-arm fragment half sunk behind the pool (a free-standing hand read as a pipe)
+    arm = k.sphere("colossus_shoulder", 2.2, (6.5, 9.5, 0.4), moss_st, seg=32, scale=(1.4, 1.0, 0.8))
+    k.displace(arm, 0.25, 0.8, seed=7)
+    ruin.append(arm)
+    ruin.append(k.pillar((-9.0, 11.0, 0.0), h=5.5, r=0.6, m=moss_st, bands=4, name="ruin_col1"))
+    p2 = k.pillar((-7.5, -3.0, 0.6), h=5.0, r=0.6, m=moss_st, bands=3, name="ruin_col2")   # toppled column in the grass
+    p2.rotation_euler = (0, math.radians(86), math.radians(12))
+    ruin.append(p2)
+    ruin.append(k.box("ruin_plinth", (3.0, 2.2, 0.9), (-8.0, 1.5, 0.3), moss_st, rot=(0, 6, 20)))
+    for o in ruin:
         k.tag(o, "ruin")
 
-    # Lush emerald trees, mossy rocks, ferns, grass, and tiny crimson wildflowers
-    bark = k.mat_noise("bark_dark", (0.16, 0.12, 0.08), (0.28, 0.2, 0.13), scale=1.2, rough=0.9, bump=0.6)
-    leaf = k.mat_noise("emerald_canopy", (0.08, 0.28, 0.1), (0.2, 0.48, 0.15), scale=0.8, rough=0.75, bump=0.3)
-    FR = [
-        k.grass((0, 2), (14, 10), n=5000, h=(0.35, 0.85), m=leaf, seed=135, name="glade_grass", lean=0.25),
-    ]
-    for loc, h, cr, sd in [
-        ((-8.5, 4.5, 0), 14.0, 6.8, 1), ((8.5, 5.5, 0), 15.0, 7.2, 2),
-        ((-6.5, 13.5, 0), 16.0, 7.8, 3), ((6.5, 14.0, 0), 15.5, 7.5, 4),
-        ((0.0, 17.5, 0), 17.0, 8.5, 5),
-    ]:
-        t, c = k.tree(loc, h=h, trunk_r=0.85, canopy_r=cr, bark=bark, leaf=leaf, seed=sd, roots=12, name=f"tr_{sd}")
-        FR += [t, c]
+    # deep emerald glade: dark pines ringing the BACK of the clearing (none between camera and ruin), banyan, rocks, ferns
+    bark = k.mat_noise("bark_dark", (0.07, 0.05, 0.035), (0.17, 0.12, 0.08), scale=1.2, rough=0.9, bump=0.6)
+    pine_m = k.mat_noise("pine_needles", (0.01, 0.05, 0.025), (0.035, 0.12, 0.05), scale=2.0, rough=0.8, bump=0.5)
+    leaf = k.mat_noise("emerald_canopy", (0.02, 0.10, 0.03), (0.07, 0.22, 0.06), scale=0.8, rough=0.75, bump=0.3)
+    grass_m = k.mat_noise("glade_grass_m", (0.03, 0.10, 0.025), (0.10, 0.22, 0.04), scale=0.6, rough=0.8)
+    FR = [k.grass((0, 3), (16, 12), n=7000, h=(0.25, 0.6), m=grass_m, seed=135, name="glade_grass", lean=0.25)]
     rnd = random.Random(135)
-    for i in range(6):
+    for j, (x, y, h) in enumerate(((-15.0, 6.0, 16), (-13.0, 14.0, 18), (-6.0, 19.0, 19), (1.0, 21.0, 18), (8.0, 19.0, 19),
+                                   (14.0, 14.0, 17), (17.0, 6.0, 15), (-17.0, -2.0, 15), (19.0, -3.0, 14), (-3.0, 27.0, 20),
+                                   (12.0, 26.0, 20), (-11.0, 23.0, 18))):
+        FR += pine(k, (x, y, 0.0), h, pine_m, bark, name=f"pine{j}")
+    t, c = k.tree((12.5, 7.0, 0.0), h=9.0, trunk_r=0.8, canopy_r=4.5, bark=bark, leaf=leaf, seed=5, roots=14, name="banyan")
+    FR += [t, c]
+    for i in range(8):
         ang = rnd.uniform(0, 2 * math.pi)
-        rr = rnd.uniform(4.8, 7.5)
-        b = k.sphere(f"moss_rock{i}", rnd.uniform(0.9, 1.8), (math.cos(ang) * rr, 2.5 + math.sin(ang) * rr, 0.5),
-                     moss_st, seg=10, scale=(1.3, 1.0, 0.7))
-        k.displace(b, 0.25, 1.4, i + 1)
-        FR.append(b)
-    fl_m = k.emission("wildflower_red", (0.95, 0.15, 0.18), 1.8)
-    for i in range(28):
-        FR.append(k.sphere(f"flower{i}", 0.08, (rnd.uniform(-6.5, 6.5), rnd.uniform(-2.5, 6.0), 0.35), fl_m, seg=6))
+        FR.append(a1.boulder(k, (3.6 + math.cos(ang) * 5.3, 3.2 + math.sin(ang) * 5.3, 0.0),
+                             (rnd.uniform(0.5, 0.9), rnd.uniform(0.5, 0.8), rnd.uniform(0.35, 0.6)), moss_st, seed=i,
+                             name=f"moss_rock{i}"))
+    fern_m = k.mat("fern_m", (0.04, 0.16, 0.03), rough=0.6)
+    for j in range(16):
+        FR.append(k.fern_card((rnd.uniform(-10, 10), rnd.uniform(-3, 10), 0.0), size=rnd.uniform(0.8, 1.4), m=fern_m,
+                              rot=(0, 0, rnd.uniform(0, 360)), seed=j, name=f"fern{j}"))
+    fl_m = k.mat("wildflower_red", (0.75, 0.04, 0.05), rough=0.5, emit=(0.8, 0.05, 0.05), emit_strength=0.3)
+    for i in range(40):
+        FR.append(k.sphere(f"flower{i}", 0.09, (rnd.uniform(-9, 9), rnd.uniform(-3.5, 9.0), 0.42), fl_m, seg=6))
     for o in FR:
         k.tag(o, "forest")
 
-    # Diagonal golden-hour sunbeams & light water mist
-    rays = k.light_rays((-9.0, 11.0, 14.0), (1.5, 1.5, 0.2), n=10, length=24, spread=7.0, width=(0.7, 2.0),
-                        color=(1.0, 0.88, 0.52), strength=3.4, seed=135)
-    hz = A.haze_card("pool_mist", (1.2, 2.5, 0.75), (9.0, 3.0), color=(0.88, 0.94, 0.88), alpha=0.18, rot=(78, 0, 0), strength=0.8)
-    for o in rays + [hz]:
+    # real diagonal golden god-rays: sun scattering in a thin haze volume, striped by the pine trunks and crowns,
+    # plus a low mist sheet over the pool
+    fog = k.volume_box((36.0, 24.0, 14.0), (0.0, 6.0, 7.0), density=0.006, color=(1.0, 0.85, 0.6), anisotropy=0.55,
+                       name="sun_haze")
+    hz = A.haze_card("pool_mist", (3.6, 3.2, 0.35), (9.0, 8.0), color=(0.85, 0.9, 0.8), alpha=0.10, rot=(0, 0, 0), strength=0.5)
+    for o in (fog, hz):
         k.tag(o, "sunbeams")
 
-    k.camera((-7.2, -12.5, 6.4), (0.4, 3.5, 1.4), lens=28)
-    k.post(mist=(16, 100, (0.68, 0.76, 0.65), 0.32), bloom=0.45, contrast=9, saturation=1.12, vignette=0.2)
+    k.camera((-5.0, -17.0, 9.5), (0.5, 4.0, 1.2), lens=30)
+    k.post(mist=(20, 90, (0.62, 0.56, 0.36), 0.25), bloom=0.3, bloom_threshold=0.9, contrast=8, saturation=1.05,
+           vignette=0.3)

@@ -55,11 +55,15 @@ def build(k):
             b, hp = a1.torch_bearer(k, (x, y, 0), sil, face=180 + rnd.uniform(-10, 10), h=rnd.uniform(1.65, 1.85), seed=i,
                                     name=f"dev{i}", hand="R" if x < 0 else "L", robe=True)
             pole, flame = a1.mashal(k, tuple(hp + Vector((0, 0, 0.5))), pole_m, flame_m, h=1.1, name=f"lamp{i}", energy=60)
+            # enlarge the flame about its base (k.join leaves the origin at world 0, so transform the mesh)
+            from mathutils import Matrix
+            tb = hp + Vector((0, 0, 0.55))
+            flame.data.transform(Matrix.Translation(tb) @ Matrix.Diagonal((1.5, 1.5, 1.4, 1.0)) @ Matrix.Translation(-tb))
             k.tag(pole, "devotees"); k.tag(flame, "lamps")
         else:
             b = a1.raised_hands_figure(k, (x, y, 0), sil, face=180 + rnd.uniform(-10, 10), h=rnd.uniform(1.65, 1.85), seed=i,
                                        name=f"dev{i}")
         k.tag(b, "devotees")
     k.soldier_line(-6, 6, 3.0, 9, kind="krk_pandava_archer", m=sil, seed=3, face=180, jitter=0.5, tag_name="devotees")
-    k.camera(tuple(cam), (0.0, 27.0, 13.5), lens=24)
+    k.camera(tuple(cam), (0.0, 27.0, 11.8), lens=24)
     k.post(mist=(12, 50, (0.85, 0.56, 0.25), 0.45), bloom=0.7, bloom_threshold=0.85, kuwahara=6, vignette=0.35, saturation=1.1)

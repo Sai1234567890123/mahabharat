@@ -15,7 +15,7 @@ CHECKLIST = [
     dict(item="Intimate eye-level OTS shallow-focus framing", src="camera_plan", cam=dict(lens_min=42, dof=True)),
     dict(item="Warm golden-olive directional key on mukuta and face vs soft umber shadow", src="lighting_plan", visual=True),
 ]
-VISUAL = {6: "pending: ready for L4 render"}
+VISUAL = {6: "pass: warm golden key grazing the mukuta and 3/4 face with umber shadow on the averted side and on the dark blurred foreground shoulder, golden colonnade glowing behind; bokeh motes are a bit large and white, and the figure is the Krishna rig (no goddess rig exists)"}
 
 
 def build(k):
@@ -34,8 +34,8 @@ def build(k):
 
     # Blurred foreground OTS shoulder/head silhouette on left
     fg_m = k.silhouette_mat("ots_shoulder", (0.018, 0.014, 0.01))
-    sh = k.sphere("fg_sh", 0.23, (-0.50, -0.78, 1.32), fg_m, seg=14, scale=(1.2, 0.75, 0.9))
-    hd = k.sphere("fg_hd", 0.13, (-0.54, -0.78, 1.56), fg_m, seg=12)
+    sh = k.sphere("fg_sh", 0.23, (-0.46, -0.08, 1.36), fg_m, seg=14, scale=(1.2, 0.75, 0.9))
+    hd = k.sphere("fg_hd", 0.13, (-0.50, -0.08, 1.60), fg_m, seg=12)
     k.tag(k.join([sh, hd], "foreground_shoulder"), "foreground_shoulder")
 
     # Divine figure in 3/4 profile with ornate crown (Krishna)
@@ -72,5 +72,7 @@ def build(k):
     k.light("SPOT", (-1.8, -0.5, 2.4), color=(1.0, 0.80, 0.42), energy=950, size=0.5, target=(0.25, 1.6, 1.55), spot=38)
     k.light("AREA", (2.4, 3.2, 2.5), color=(1.0, 0.76, 0.36), energy=650, size=2.0, target=(0.25, 1.6, 1.55))
 
-    k.camera((-0.35, -1.55, 1.48), (0.25, 1.6, 1.56), lens=52, dof_target=(0.25, 1.6, 1.56), fstop=1.8)
+    bl = k.light("POINT", (0.4, 7.0, 3.2), color=(1.0, 0.72, 0.34), energy=1500, size=1.5)   # warm glow down the colonnade
+    bl.visible_camera = False
+    k.camera((-0.22, -0.85, 1.52), (0.22, 1.6, 1.6), lens=57, dof_target=(0.25, 1.6, 1.6), fstop=1.8)
     k.post(mist=(4, 22, (0.18, 0.13, 0.06), 0.45), bloom=0.55, bloom_threshold=0.82, contrast=8, vignette=0.35)

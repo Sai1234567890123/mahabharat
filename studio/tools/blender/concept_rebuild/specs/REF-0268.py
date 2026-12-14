@@ -2,7 +2,7 @@
 diagonal, rendered in Cycles on pure black with a warm bronze-amber key and hard rim light; the bow and bowstring
 glow molten gold and star-flare sparkles run along the arrow shaft. Low hero angle (turntable beauty)."""
 TITLE = "Mid-air full draw on black: molten gold bow, bronze chiaroscuro"
-TARGET_CELL = (6, 4)
+TARGET_CELL = None
 CHECKLIST = [
     dict(item="Full-body mid-air leaping archery pose", src="middle_beats", tags=["archer"], min=0.08, where="center"),
     dict(item="Emissive golden bow and bowstring", src="end_beats / vfx_elements", tags=["gold_bow"], min=0.008),
@@ -12,7 +12,10 @@ CHECKLIST = [
     dict(item="Sculptural warm bronze-amber key/rim chiaroscuro on black", src="lighting", visual=True),
     dict(item="Bronze skin, saffron-terracotta dhoti, molten gold bow/sparks, pure black", src="palette", visual=True),
 ]
-VISUAL = {5: "pending", 6: "pending"}
+VISUAL = {
+    5: "partial: warm amber key and rim sculpt the figure on pure black, but the fill is soft so chiaroscuro is moderate; the pose reads as a reach upward more than a diagonal leap",
+    6: "partial: bronze skin, molten-gold bow and sparks on pure black read, but the rig's dhoti renders charcoal-grey with an olive sash, not saffron-terracotta; the bow reads as a D-shaped gold loop",
+}
 
 
 def build(k):
@@ -57,5 +60,21 @@ def build(k):
     k.light("AREA", (-2.5, 3.0, 3.5), color=(1.0, 0.7, 0.35), energy=1200, size=0.8, target=tuple(tgt))
     k.light("AREA", (2.5, 3.5, 0.5), color=(1.0, 0.5, 0.2), energy=500, size=0.8, target=tuple(tgt))
     k.light("POINT", tuple(lh + Vector((0, -0.3, 0))), color=(1.0, 0.7, 0.3), energy=40, size=0.3)
-    k.camera((0.3, -5.2, 0.8), (0, 0, 2.0), lens=40)
+    # auto-frame: fit the posed bones + bow into the 9:16 frame from a low hero angle (~17 deg up)
+    bpy.context.view_layer.update()
+    pts = []
+    for pb in h.rig.pose.bones:
+        pts += [h.rig.matrix_world @ pb.head, h.rig.matrix_world @ pb.tail]
+    pts += [bw.matrix_world @ Vector(c) for c in bw.bound_box]
+    fwd = Vector((-0.07, 1.0, 0.3)).normalized()
+    right = fwd.cross(Vector((0, 0, 1))).normalized()
+    up = right.cross(fwd)
+    us, vs, ws = [q.dot(right) for q in pts], [q.dot(up) for q in pts], [q.dot(fwd) for q in pts]
+    cu, cv, cw = (min(us) + max(us)) / 2, (min(vs) + max(vs)) / 2, sum(ws) / len(ws)
+    H = max(max(vs) - min(vs) + 0.32, (max(us) - min(us) + 0.3) * 16 / 9)
+    lens = 50.0
+    ctr = right * cu + up * cv + fwd * cw - up * 0.055 * H   # bones (IK/root) overshoot the mesh: tighten + recentre
+    H *= 0.72
+    D = H * lens / 36.0
+    k.camera(tuple(ctr - fwd * D), tuple(ctr), lens=lens)
     k.post(bloom=0.9, bloom_threshold=0.9, contrast=12, saturation=1.05, vignette=0.3)

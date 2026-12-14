@@ -14,7 +14,7 @@ CHECKLIST = [
     dict(item="Eye-level front-three-quarter full-body combat framing", src="camera", cam=dict(z_min=1.0, z_max=2.0, pitch_min=-8, pitch_max=6)),
     dict(item="High-contrast directional studio key light carving clay form and crisp floor shadow against black void", src="lighting", visual=True),
 ]
-VISUAL = {6: "pending: ready for L4 render"}
+VISUAL = {6: "partial: matte grey clay against a pitch-black void with a crisp floor shadow reads, but the key is fairly soft on the figure (little carved form) and the club sits on the raised hand by the head, so the swing reads stiff"}
 
 
 def build(k):
@@ -54,12 +54,14 @@ def build(k):
     # Massive heavy clay log/gada swung diagonally
     hp = A.hand(bhima, "R")
     gada = k.join([
-        k.cyl("log_shaft", 0.075, 1.85, (0.0, 0.0, 0.0), clay_m, seg=14, r2=0.14),
-        k.torus("log_band1", 0.13, 0.025, (0.0, 0.0, 1.45), clay_m, seg=20, minor=6),
-        k.torus("log_band2", 0.14, 0.025, (0.0, 0.0, 1.72), clay_m, seg=20, minor=6),
+        k.cyl("log_shaft", 0.09, 1.85, (0.0, 0.0, 0.0), clay_m, seg=14, r2=0.21),
+        k.torus("log_band1", 0.18, 0.03, (0.0, 0.0, 1.45), clay_m, seg=20, minor=6),
+        k.torus("log_band2", 0.2, 0.03, (0.0, 0.0, 1.72), clay_m, seg=20, minor=6),
     ], "heavy_gada")
     gada.location = tuple(hp)
-    gada.rotation_euler = (math.radians(-68), math.radians(48), math.radians(-20))
+    # lay the club in the picture plane (up and to screen right) so it is not foreshortened toward the lens
+    from mathutils import Vector
+    gada.rotation_euler = Vector((0.82, -0.26, 0.5)).to_track_quat("Z", "Y").to_euler()
     k.tag(gada, "heavy_gada")
 
     # Directional motion-blur streak along swing arc
@@ -71,5 +73,5 @@ def build(k):
     k.light("AREA", (-3.8, -3.2, 5.2), (1.0, 0.98, 0.95), 1600, 1.4, target=(-0.2, 1.2, 1.0))
     k.light("AREA", (3.5, 2.5, 3.8), (0.72, 0.78, 0.86), 320, 3.0, target=(-0.2, 1.2, 1.0))
 
-    k.camera((-1.8, -4.6, 1.45), (0.0, 1.2, 1.2), lens=32)
+    k.camera((-1.3, -3.2, 1.4), (0.0, 1.2, 1.08), lens=34)
     k.post(contrast=12, saturation=0.0, vignette=0.20)

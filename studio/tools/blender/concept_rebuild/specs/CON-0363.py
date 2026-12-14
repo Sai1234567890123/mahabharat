@@ -15,7 +15,7 @@ CHECKLIST = [
     dict(item="Eye-level portrait/two-shot court framing", src="camera", cam=dict(z_min=1.0, z_max=2.2, pitch_min=-6, pitch_max=6)),
     dict(item="Saturated royal court lighting with gold, vermilion red, teal-blue silk, and stark white borders", src="lighting", visual=True),
 ]
-VISUAL = {7: "pending: ready for L4 render"}
+VISUAL = {7: "pass: high-key saturated court light with gold pillars, vermilion back wall, teal and royal-blue silk and stark white side bars; the golden crest emblem below is faint and the dice aura is two thin rings rather than a radiant glow"}
 
 
 def build(k):
@@ -25,7 +25,7 @@ def build(k):
     import _agent5 as A
     A.register_poses2(k)
 
-    k.render_setup(samples=20, style="photoreal", exposure=0.05)
+    k.render_setup(samples=20, style="photoreal", exposure=-0.2)
     k.world_sky(zenith=(0.24, 0.14, 0.08), horizon=(0.45, 0.22, 0.10), ground=(0.14, 0.06, 0.04), strength=0.85)
 
     gold_wall = k.mat_noise("court_gold", (0.58, 0.40, 0.14), (0.82, 0.62, 0.22), scale=3.0, rough=0.45, bump=0.3)
@@ -52,7 +52,7 @@ def build(k):
     # Crowned royal hero (Krishna/prince) + counselor courtier beside the dice table
     kr = k.hero("krishna", (-0.65, 2.2, 0.0), -18, "counsel", tag_name="royal_hero")
     A.slim(kr, 1)
-    k.tag(k.cyl("hero_crown", 0.12, 0.30, (-0.65, 2.2, 1.82), gold_wall, seg=14, r2=0.05), "royal_hero")
+    k.tag(k.cyl("hero_crown", 0.1, 0.2, (-0.65, 2.2, 1.8), gold_wall, seg=14, r2=0.03), "royal_hero")
     k.tag(A.drape(k, "verm_sash", 0.55, 0.9, (-0.65, 2.28, 0.45), -18, verm_mat, folds=4, depth=0.05), "royal_hero")
 
     courtier = k.kit("krk_kaurava_soldier", (0.85, 2.4, 0.0), 22, scale=0.98, m=k.mat("shakuni_robe", (0.24, 0.05, 0.06), 0.65))
@@ -63,24 +63,28 @@ def build(k):
     ped = k.box("dice_table", (0.9, 0.7, 0.72), (0.12, 1.65, 0.36), gold_wall)
     d1 = k.box("die1", (0.09, 0.20, 0.09), (0.04, 1.62, 0.78), ivory, rot=(0, 0, 22))
     d2 = k.box("die2", (0.09, 0.20, 0.09), (0.20, 1.68, 0.78), ivory, rot=(0, 0, -18))
-    aura = k.halo((0.12, 1.65, 0.95), 0.68, (1.0, 0.78, 0.24), 8.0, face_to=(0.0, -4.2, 1.55), rings=1, rays=10, name="dice_glow")
-    for o in (ped, d1, d2, aura):
+    # thin emissive rings (a face-on k.halo renders as a solid disc that hides the hero)
+    ring_m = k.emission("dice_ring_m", (1.0, 0.78, 0.24), 2.5)
+    rings = [k.torus(f"dice_ring{i}", r, 0.012, (0.12, 1.75, 1.0), ring_m, rot=(90, 0, 0)) for i, r in enumerate((0.32, 0.46))]
+    glow = k.light("POINT", (0.12, 1.55, 1.05), (1.0, 0.75, 0.3), 60, 0.1)
+    glow.visible_camera = False
+    for o in (ped, d1, d2, *rings):
         k.tag(o, "dice_aura")
 
-    k.light("AREA", (0.0, -1.8, 3.2), (1.0, 0.92, 0.78), 1800, 4.0, target=(0.0, 2.2, 1.3))
-    k.light("AREA", (2.5, 1.5, 2.5), (1.0, 0.68, 0.28), 800, 2.5, target=(-0.6, 2.2, 1.4))
+    k.light("AREA", (0.0, -1.8, 3.2), (1.0, 0.92, 0.78), 700, 4.0, target=(0.0, 2.2, 1.3))
+    k.light("AREA", (2.5, 1.5, 2.5), (1.0, 0.68, 0.28), 350, 2.5, target=(-0.6, 2.2, 1.4))
 
     cam = (0.0, -4.2, 1.55)
-    k.camera(cam, (0.0, 2.5, 1.45), lens=40)
+    k.camera(cam, (0.0, 2.5, 1.35), lens=50)
 
     # Stark white vertical side letterbox bars + golden trophy/crest emblem at bottom center
     bpy.context.view_layer.update()
     camo = bpy.context.scene.camera
     M = camo.matrix_world
     d = 0.5
-    hw = d * 18.0 / 40.0
+    hw = d * 18.0 / 50.0
     hh = hw * 9.0 / 16.0
-    white_bar = k.emission("tv_white", (0.92, 0.92, 0.92), 1.0)
+    white_bar = k.emission("tv_white", (0.95, 0.95, 0.95), 2.5)
     gold_emb = k.emission("tv_gold_emb", (0.95, 0.72, 0.16), 2.0)
 
     def card(name, w, h, x, y, m):

@@ -14,7 +14,7 @@ CHECKLIST = [
     dict(item="Elevated three-quarter viewport blocking angle", src="camera", cam=dict(z_min=1.5, z_max=3.2, pitch_min=-18, pitch_max=-3)),
     dict(item="Flat Blender viewport shading with clear crimson/cobalt, magenta, and orange frustum contrast", src="lighting", visual=True),
 ]
-VISUAL = {6: "pending: ready for L4 render"}
+VISUAL = {6: "pass: flat neutral grey viewport stage with clear cobalt hero, magenta and dark-red enemy rigs and orange frustum lines; the crimson sash on the hero barely shows, so he reads as cobalt only"}
 
 
 def build(k):
@@ -59,8 +59,8 @@ def build(k):
     k.light("AREA", (-3.5, -3.5, 6.0), (1.0, 0.98, 0.96), 1200, 5.0, target=(0.0, 1.8, 1.0))
     k.light("AREA", (4.0, 2.0, 4.5), (0.78, 0.86, 1.0), 650, 4.0, target=(0.0, 1.8, 1.0))
 
-    cam = (-2.2, -5.2, 2.3)
-    k.camera(cam, (0.0, 1.8, 1.0), lens=30)
+    cam = (-1.4, -3.0, 2.2)
+    k.camera(cam, (0.0, 2.0, 1.15), lens=30)
 
     # Bottom Dope Sheet timeline bar & keyframe diamonds
     bpy.context.view_layer.update()

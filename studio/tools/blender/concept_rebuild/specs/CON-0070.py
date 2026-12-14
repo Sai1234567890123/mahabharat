@@ -1,5 +1,5 @@
-"""CON-0070 Card-Based Astra & Ember Layering: multi-depth 2D angled emissive alpha planes replacing heavy particle
-sims for crackling lightning strikes and drifting spark/ash cards around an action hero. 3D Lookdev."""
+"""CON-0070 Card-Based Astra & Ember Layering: angled 2D emissive alpha cards (lightning, sparks, snow) at several
+depths around a crouched hero casting an Astra in a snow-dusted night lane. Stylized 3D lookdev."""
 import pathlib
 import random
 import sys
@@ -8,70 +8,66 @@ sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 
 TITLE = "Card-Based Astra & Ember Layering"
 CHECKLIST = [
-    dict(item="Hero crouched inside the layered 2D FX card field", src="description", tags=["hero"], min=0.05, where="center"),
-    dict(item="Multi-depth angled 2D emissive lightning & energy FX cards", src="description / assets", tags=["fxcards"], min=0.04),
-    dict(item="Drifting 2D spark & ember cards across foreground and background", src="animation / vfx", tags=["sparks"], min=0.01),
-    dict(item="Dark stone courtyard grounding the FX layers", src="set", tags=["courtyard"], min=0.20),
-    dict(item="Multi-depth medium-wide camera revealing plane layering", src="camera", cam=dict(lens_min=24, lens_max=42)),
-    dict(item="Electric emerald-green emissive cards casting bounce light in dark scene", src="lighting / style", visual=True),
+    dict(item="Hero crouched centre frame, casting the Astra", src="description / shot_scale", tags=["hero"], min=0.04, where="center"),
+    dict(item="Jagged neon-green lightning cards at foreground, mid and back depths", src="description / vfx", tags=["fxcards"], min=0.012),
+    dict(item="Drifting spark and snow video cards", src="animation / vfx", tags=["sparks"], min=0.003),
+    dict(item="Snow-dusted night lane: slate paving and charcoal walls", src="atmosphere / palette", tags=["lane"], min=0.2),
+    dict(item="Low-angle hero camera, medium full shot", src="camera_angle", cam=dict(lens_min=24, lens_max=42, z_max=1.0)),
+    dict(item="Dark cool night lit almost entirely by the green cards, heavy green bloom", src="lighting", visual=True),
+    dict(item="Charcoal, slate grey, snow white and radioactive green palette", src="palette", visual=True),
 ]
-TARGET_CELL = (1, 6)
+TARGET_CELL = None
 VISUAL = {
-    5: "pending: ready for L4 render",
+    5: "pass: black night lane between charcoal stone walls, lit almost only by the three green lightning cards and the discharge at Arjuna's raised hand; green wrap and bloom on him, a faint cool moon keeps the walls readable",
+    6: "partial: charcoal, slate and neon green read, fine white snow drifts through every depth and the paving is snow-covered; under the bolt light the near snow turns pale mint rather than pure white, and the far torana gate is lost in the dark",
 }
 
 
 def build(k):
+    import bpy
     import _agent1 as a1
+    import _agent2  # noqa: F401  (registers crouch_cast)
     k.render_setup(samples=20, style="3d", exposure=0.0)
-    k.world_sky(zenith=(0.01, 0.025, 0.02), horizon=(0.025, 0.07, 0.05), ground=(0.01, 0.018, 0.015), strength=0.7)
+    k.world_sky(zenith=(0.008, 0.01, 0.02), horizon=(0.02, 0.025, 0.04), ground=(0.01, 0.01, 0.012), strength=0.35)
 
-    # Dark stone courtyard floor & ruined pillars
-    stone = k.mat_noise("fx_courtyard_stone", (0.04, 0.05, 0.055), (0.09, 0.11, 0.11), scale=3.0, rough=0.55, bump=0.5)
-    k.tag(k.plane("courtyard_floor", 40, 40, (0, 8, 0), stone), "courtyard")
-    for px, py in ((-4.2, 5.5), (4.2, 5.5), (-5.5, 10.5), (5.5, 10.5)):
-        k.tag(k.pillar((px, py, 0), h=6.5, r=0.48, m=stone, bands=4, name=f"fx_pil_{px}"), "courtyard")
-    k.tag(k.box("courtyard_back", (22, 0.8, 7), (0, 14, 3.5), stone), "courtyard")
+    g, walls = a1.snow_lane(k, y0=-4.0, y1=22.0, half_w=2.8, seed=70)
+    g.data.materials[0] = a1.snow_ground_mat("lane_snow2", slate=(0.06, 0.065, 0.075), snow=(0.8, 0.83, 0.88), cover=0.4, scale=1.5)
+    k.tag(g, "lane")
+    # far gateway: carved stone torana pillars and arch closing the lane (old hill-fort town)
+    gate_m = k.mat_noise("gate_stone", (0.05, 0.05, 0.055), (0.12, 0.12, 0.13), scale=4, rough=0.9, bump=0.5)
+    for x in (-2.1, 2.1):
+        walls.append(k.pillar((x, 19.5, 0), 4.6, 0.32, gate_m, name=f"gate_p{x:+.0f}"))
+    walls.append(k.arch((-2.1, 19.5, 4.6), (2.1, 19.5, 4.6), 1.3, 0.45, gate_m, name="torana", pointed=0.4))
+    for o in walls:
+        k.tag(o, "lane")
 
-    # Hero crouched in action amidst the FX cards
-    k.hero("arjuna", (0.0, 2.5, 0.0), face=12, pose_name="sword_draw", tag_name="hero")
+    h = k.hero("arjuna", (0.0, 2.6, 0.0), face=-10, pose_name="crouch_cast", tag_name="hero")
+    h.key_all(bpy.context.scene.frame_current)
+    bpy.context.view_layer.update()
+    hand = a1.bone_pt(h, ["DEF-hand.R", "ORG-hand.R", "hand_fk.R"], end="tail")
 
-    # Multi-depth 2D angled emissive lightning & blast cards (sim-free 2D FX card workflow)
-    em_green = k.emission("fx_card_green", (0.20, 1.0, 0.45), 24.0)
-    em_pale = k.emission("fx_card_core", (0.82, 1.0, 0.88), 28.0)
-    card_glow = k.glow_falloff("fx_card_glow", (0.18, 0.96, 0.42), 5.0, 1.4)
-
-    cards = []
-    # Foreground, midground, and background depth cards
-    for i, (cx, cy, cz, rx, rz, p0, p1) in enumerate((
-        (-1.6, 0.8, 1.8, 0, 18, (-2.2, 0.8, 0.4), (-1.1, 0.8, 2.8)),
-        (1.5, 1.2, 1.9, 0, -22, (2.3, 1.2, 0.5), (1.0, 1.2, 3.1)),
-        (-0.8, 3.8, 2.4, 0, 10, (-1.8, 3.8, 0.3), (-0.2, 3.8, 4.0)),
-        (1.0, 4.4, 2.5, 0, -14, (2.0, 4.4, 0.4), (0.3, 4.4, 4.2)),
-        (0.0, 6.5, 3.0, 0, 0, (-1.2, 6.5, 0.5), (1.2, 6.5, 4.8)),
-    )):
-        c_plane = k.plane(f"fx_aura_card{i}", 1.8, 2.8, (cx, cy, cz), card_glow, rot=(90 + rx, 0, rz))
-        c_plane.visible_shadow = False
-        cards.append(c_plane)
-        cards.append(a1.lightning_bolt(k, p0, p1, em_green if i % 2 == 0 else em_pale, segments=10, jitter=0.35, width=0.075, seed=70 + i, forks=3, name=f"card_bolt{i}"))
-    for o in cards:
-        k.tag(o, "fxcards")
-
-    # Drifting 2D ember/spark cards across depth layers
+    green = k.emission("astra_green", (0.22, 1.0, 0.32), 5.0)
+    core = k.emission("astra_core", (0.75, 1.0, 0.8), 5.5)
     rnd = random.Random(70)
-    sparks = []
-    for i in range(42):
-        sx, sy, sz = rnd.uniform(-3.2, 3.2), rnd.uniform(0.2, 7.5), rnd.uniform(0.2, 3.6)
-        p = k.ribbon(f"spark_card{i}", [(sx, sy, sz), (sx + rnd.uniform(-0.15, 0.15), sy, sz + rnd.uniform(0.1, 0.25))],
-                     [0.035, 0.005], em_green if i % 3 else em_pale, up=(0, -1, 0))
-        p.visible_shadow = False
-        sparks.append(p)
-    k.tag(k.join(sparks, "ember_cards"), "sparks")
+    bolts = [
+        a1.lightning_bolt(k, hand, (1.6, 7.0, 9.5), core, segments=14, jitter=0.55, width=0.09, seed=1, forks=4, name="bolt_cast"),
+        a1.lightning_bolt(k, (-2.2, 2.2, 3.8), (-1.7, 2.4, 0.0), green, segments=10, jitter=0.4, width=0.03, seed=2, forks=3, name="bolt_fg"),
+        a1.lightning_bolt(k, (2.0, 6.0, 6.0), (1.4, 6.4, 0.0), green, segments=12, jitter=0.5, width=0.08, seed=3, forks=3, name="bolt_mg"),
+        a1.lightning_bolt(k, (-0.8, 15.0, 8.5), (0.4, 15.0, 0.0), green, segments=14, jitter=0.6, width=0.12, seed=4, forks=4, name="bolt_bg"),
+    ]
+    for o in bolts:
+        k.tag(o, "fxcards")
+    sp = a1.embers(k, tuple(hand), (0.3, 0.3, 0.35), n=28, color=(0.35, 1.0, 0.4), strength=4.0, seed=70, name="astra_sparks",
+                   length=(0.02, 0.06))
+    for o in (sp if isinstance(sp, (list, tuple)) else [sp]):
+        k.tag(o, "sparks")
+    k.tag(a1.snow_flakes(k, (0, 9.0, 3.0), (3.0, 6.5, 3.0), n=1400, seed=70, size=(0.006, 0.013), streak=0.025, strength=0.55), "sparks")
+    k.tag(a1.snow_flakes(k, (0, 0.0, 1.0), (1.2, 0.8, 0.8), n=60, seed=71, size=(0.004, 0.008), streak=0.015, strength=0.5, name="snow_fg"), "sparks")
 
-    # Electric green lights matching the FX card layers
-    k.light("POINT", (-1.4, 1.0, 1.8), color=(0.20, 1.0, 0.45), energy=900, size=0.5)
-    k.light("POINT", (1.4, 1.4, 2.0), color=(0.25, 1.0, 0.50), energy=900, size=0.5)
-    k.light("POINT", (0.0, 5.5, 3.2), color=(0.18, 0.95, 0.42), energy=1800, size=1.2)
+    for loc, e in ((tuple(hand), 160), ((-1.8, 2.0, 1.2), 50), ((1.6, 6.2, 1.5), 120), ((0.0, 14.5, 3.0), 300), ((0.5, 1.2, 0.5), 30)):
+        L = k.light("POINT", loc, color=(0.25, 1.0, 0.35), energy=e, size=0.3)
+        L.visible_camera = False
 
-    k.camera((0.55, -4.5, 1.35), (0.0, 3.0, 1.50), lens=32)
-    k.post(mist=(8, 36, (0.03, 0.14, 0.08), 0.42), bloom=1.0, bloom_threshold=0.80, vignette=0.4, contrast=12)
+    k.sun(170, 30, color=(0.55, 0.65, 0.9), strength=0.35)   # faint cool moon: slate walls and snow read, green still dominates
+    k.camera((0.25, -2.0, 0.45), (0.0, 2.6, 1.3), lens=30)
+    k.post(bloom=0.7, bloom_threshold=1.0, vignette=0.4, contrast=12, grain=0.02)

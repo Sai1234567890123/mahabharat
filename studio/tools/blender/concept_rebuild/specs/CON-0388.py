@@ -14,7 +14,7 @@ CHECKLIST = [
     dict(item="Eye-level locked hero framing", src="camera", cam=dict(z_min=1.0, z_max=2.2, pitch_min=-5, pitch_max=8)),
     dict(item="Left-half pure grayscale value readability vs right-half warm amber sunset and cyan glow", src="lighting", visual=True),
 ]
-VISUAL = {5: "pending: ready for L4 render"}
+VISUAL = {5: "partial: left half reads as clean grayscale values and the hero is split grey/colour on the wipe; the right half is warm amber with cyan sparks but washes to pale peach rather than a rich sunset, and the arch top is out of frame"}
 
 
 def _bw_color_split(name, color, rough=0.6, metal=0.0, emit_col=None, emit_str=0.0):
@@ -80,13 +80,13 @@ def build(k):
 
     # Hero centered on the wipe axis (split B&W on left, amber/crimson/cyan on right)
     hero_m = _bw_color_split("split_hero", (0.72, 0.24, 0.14), rough=0.5)
-    ar = k.hero("karna", (0.0, 2.0, 0.0), -15, "arms_raised", tag_name="hero", silhouette=hero_m)
+    ar = k.hero("karna", (0.0, -1.2, 0.0), -15, "arms_raised", tag_name="hero", silhouette=hero_m)
     A.slim(ar, 1)
 
     # Fiery amber forge glow & electric cyan sparks on the color half (right)
     cyan_em = k.emission("ws_cyan", (0.20, 0.92, 1.0), 12.0)
     amber_em = k.emission("ws_amber", (1.0, 0.52, 0.10), 12.0)
-    h1 = k.halo((1.8, 2.0, 1.4), 0.95, (1.0, 0.56, 0.12), 10.0, face_to=(0.0, -5.8, 1.55), rings=1, rays=10, name="forge_halo")
+    h1 = k.halo((1.8, 2.0, 1.4), 0.95, (1.0, 0.56, 0.12), 10.0, face_to=(0.0, -5.8, 1.2), rings=1, rays=10, name="forge_halo")
     m1 = k.motes((1.8, 2.0, 1.8), (1.6, 1.0, 1.4), 70, (0.025, 0.055), (0.25, 0.92, 1.0), 12.0, seed=88, name="cyan_sparks")
     for o in (h1, m1):
         k.tag(o, "spark_vfx")
@@ -94,15 +94,15 @@ def build(k):
     k.light("AREA", (-3.5, -2.0, 4.5), (0.95, 0.95, 0.96), 900, 4.0, target=(-1.0, 2.5, 1.4))
     k.light("POINT", (1.8, 1.8, 1.4), (1.0, 0.52, 0.12), 1400, 0.8)
 
-    cam = (0.0, -5.8, 1.55)
-    k.camera(cam, (0.0, 4.0, 1.8), lens=30)
+    cam = (0.0, -5.8, 1.2)
+    k.camera(cam, (0.0, 4.0, 1.35), lens=35)
 
     # Crisp vertical white wipe divider line at center (X = 0.50)
     bpy.context.view_layer.update()
     camo = bpy.context.scene.camera
     M = camo.matrix_world
     d = 0.5
-    hw = d * 18.0 / 30.0
+    hw = d * 18.0 / 35.0
     hh = hw * 9.0 / 16.0
     wipe = k.plane("wipe_bar", 0.008, 2.0 * hh, (0, 0, 0), k.emission("wipe_w", (0.98, 0.98, 1.0), 4.0))
     wipe.matrix_world = M @ Matrix.Translation(Vector((0, 0, -d)))

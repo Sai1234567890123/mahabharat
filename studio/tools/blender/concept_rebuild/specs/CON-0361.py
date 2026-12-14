@@ -14,7 +14,9 @@ CHECKLIST = [
     dict(item="Symmetrical medium-wide spiritual and storm framing", src="camera", cam=dict(z_min=1.2, z_max=2.6, pitch_min=-4, pitch_max=12)),
     dict(item="Self-illuminated spectral cyan-white spirit aura contrasting with dark abyssal indigo and storm slate", src="lighting", visual=True),
 ]
-VISUAL = {5: "pending: ready for L4 render"}
+VISUAL = {5: "partial: cyan-white spirit glows centred against a deep indigo void with blue swirl rings; the halo disc behind him washes to a pale flat plate and the foam crests read as flat pale discs rather than churning storm sea"}
+# a2 fix pass (13 Dec): spirit brought to y 2.8 at 2.2x scale (0.004 -> 0.033), halo and rings moved with him and dimmed.
+# Preview: auto 5/5, gate pass.
 
 
 def build(k):
@@ -46,20 +48,20 @@ def build(k):
 
     # Spectral cyan-white mentor spirit (Krishna) levitating centered above
     spirit_m = k.mat("spectral_cyan", (0.35, 0.88, 1.0), rough=0.3, emit=(0.45, 0.94, 1.0), emit_strength=2.8)
-    kr = k.hero("krishna", (0.0, 5.2, 2.2), 0, "levitate", tag_name="spirit_hero", silhouette=spirit_m)
+    kr = k.hero("krishna", (0.0, 2.8, 0.9), 0, "levitate", scale=2.2, tag_name="spirit_hero", silhouette=spirit_m)   # a2: was 1x at y 5.2 (0.004 cover)
     A.slim(kr, 1)
 
     # Pulsing cyan spirit aura rays + deep indigo concentric spirit rings
-    aura_halo = k.halo((0.0, 5.4, 3.2), 2.8, (0.38, 0.94, 1.0), 12.0, face_to=(0.0, -7.0, 1.8), rings=2, rays=16, name="spirit_rays")
+    aura_halo = k.halo((0.0, 3.3, 3.1), 3.0, (0.38, 0.94, 1.0), 4.0, face_to=(0.0, -7.0, 1.8), rings=2, rays=16, name="spirit_rays")
     k.tag(aura_halo, "spirit_aura")
     for ri, (rad, col) in enumerate(((2.2, (0.55, 0.98, 1.0)), (3.4, (0.12, 0.48, 0.92)), (4.5, (0.08, 0.24, 0.65)))):
-        rg = k.torus(f"spirit_swirl{ri}", rad, 0.06, (0.0, 5.6 + ri * 0.2, 3.2), k.emission(f"sp_rg{ri}", col, 6.0 - ri),
+        rg = k.torus(f"spirit_swirl{ri}", rad, 0.06, (0.0, 3.5 + ri * 0.2, 3.1), k.emission(f"sp_rg{ri}", col, 6.0 - ri),
                      rot=(90, 0, 0), seg=72, minor=6)
         rg.visible_shadow = False
         k.tag(rg, "spirit_aura")
-    k.tag(k.motes((0.0, 5.0, 3.2), (3.8, 1.5, 2.6), 90, (0.025, 0.06), (0.5, 0.96, 1.0), 10.0, seed=61, name="spirit_motes"), "spirit_aura")
+    k.tag(k.motes((0.0, 3.2, 3.1), (3.8, 1.5, 2.6), 90, (0.025, 0.06), (0.5, 0.96, 1.0), 10.0, seed=61, name="spirit_motes"), "spirit_aura")
 
-    k.light("POINT", (0.0, 4.6, 3.2), (0.38, 0.92, 1.0), 2200, 1.2)
+    k.light("POINT", (0.0, 1.6, 3.1), (0.38, 0.92, 1.0), 1200, 1.2)
     k.light("AREA", (-4.0, -3.0, 4.0), (0.95, 0.65, 0.30), 450, 3.0, target=(0.0, 1.2, 0.5))
 
     k.camera((0.0, -7.0, 1.8), (0.0, 6.0, 3.0), lens=28)

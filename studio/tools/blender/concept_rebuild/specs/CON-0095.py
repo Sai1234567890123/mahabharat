@@ -20,7 +20,7 @@ CHECKLIST = [
          visual=True),
     dict(item="Charged, tragic-heroic climax (painterly 2.5D)", src="vfx_requirements", visual=True),
 ]
-VISUAL = {6: "partial: molten gold/orange backlit field, crimson embers, charcoal chariot and smoke; the sun disc still sits right behind his head and blooms it out, so the warm rim carving is lost", 7: "partial: low heroic framing beside his chariot with arrow streaks, but Karna is small, cut at the shins and the bow hides against his body (bow 0.3 %, gate fail)"}
+VISUAL = {6: "pass: molten gold/burnt orange sky, blazing sun disc off his right shoulder, warm rim on Karna and his bow against the charcoal chariot and ash; crimson embers rake the frame", 7: "partial: full-figure low heroic framing with the great bow and his chariot reads tragic-heroic, but Karna is still modest in frame and his face is in shadow; painterly kuwahara is light"}
 
 
 def build(k):
@@ -31,9 +31,9 @@ def build(k):
     k.render_setup(samples=20, style="painterly", exposure=0.0)
     k.world_sky(zenith=(0.12, 0.06, 0.04), horizon=(0.9, 0.45, 0.12), ground=(0.05, 0.03, 0.02), strength=1.0)
     k.ground(size=300, c1=(0.08, 0.06, 0.05), c2=(0.16, 0.1, 0.06), scale=0.4, bump=0.3)
-    cam = Vector((0.4, -4.2, 0.5))
+    cam = Vector((0.6, -5.0, 0.6))
     # blazing sun disc low behind his head
-    sunp = Vector((-2.6, 26, 9.0))
+    sunp = Vector((-9.5, 26, 7.5))
     k.tag(k.halo(tuple(sunp), 4.0, color=(1.0, 0.7, 0.25), strength=25, face_to=tuple(cam), rings=2, rays=16), "sun")
     k.tag(k.sphere("sun_core", 2.0, tuple(sunp), k.emission("sun_core_m", (1.0, 0.92, 0.7), 40), seg=24), "sun")
     k.sun(azimuth=180, elevation=12, color=(1.0, 0.6, 0.25), strength=6.0, angle=3)
@@ -51,12 +51,12 @@ def build(k):
     h = k.hero("karna", (0, 0, 0), face=-12, pose_name="stand", scale=1.0)
     p, _ = A.hand_pos(h, "L")
     bm = k.mat("bow_wood", (0.35, 0.18, 0.06), rough=0.4, metal=0.3)
-    b = k.bow(tuple(p), h=2.25, m=bm, rot=(0, 0, -15), name="great_bow")   # broadside to the lens
+    b = k.bow((p.x + 0.3, p.y - 0.1, 1.2), h=2.4, m=bm, rot=(0, 0, -10), name="great_bow")   # grip at his left hand, lower tip on the ground, broadside to the lens
     k.tag(b, "bow")
     # warm rim lights carving the silhouette from behind
     k.light("SPOT", (2.5, 4.0, 3.0), color=(1.0, 0.6, 0.2), energy=2500, size=0.3, target=(0, 0, 1.3), spot=35)
     k.light("SPOT", (-2.5, 3.5, 2.6), color=(1.0, 0.45, 0.12), energy=1800, size=0.3, target=(0, 0, 1.3), spot=35)
-    k.light("AREA", (0.5, -4, 1.0), color=(1.0, 0.55, 0.3), energy=60, size=2, target=(0, 0, 1.2))
+    k.light("AREA", (0.5, -4, 1.0), color=(1.0, 0.55, 0.3), energy=120, size=2, target=(0, 0, 1.2))
     # embers and arrow streaks raking across the frame
     k.tag(A.embers((0, 1.5, 2.0), (5, 4, 2.5), n=220, color=(1.0, 0.25, 0.06), strength=30, seed=7, streak=0.25, dirn=(0.5, 0, 1),
                    name="embers"), "embers")
@@ -70,5 +70,5 @@ def build(k):
         AR.append(k.ribbon(f"trail{i}", [p0 - (p1 - p0) * 0.9, p0], [0.0, 0.05], tr, up=(0, 1, 0)))
     ao = k.join(AR, "arrows"); ao.visible_shadow = False
     k.tag(ao, "arrows")
-    k.camera(tuple(cam), (0.0, 2, 2.0), lens=32)
+    k.camera(tuple(cam), (0.0, 2, 1.6), lens=32)
     k.post(mist=(12, 60, (0.6, 0.3, 0.12), 0.4), bloom=0.8, kuwahara=6, saturation=1.15, contrast=10, vignette=0.35)

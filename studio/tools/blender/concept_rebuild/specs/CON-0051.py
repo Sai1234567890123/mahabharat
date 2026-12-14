@@ -16,7 +16,7 @@ CHECKLIST = [
 ]
 TARGET_CELL = (9, 1)
 VISUAL = {
-    5: "pending: ready for L4 render",
+    5: 'pass: soft overhead key models terracotta skin and bronze harness; dark backdrop keeps the guards readable',
 }
 
 

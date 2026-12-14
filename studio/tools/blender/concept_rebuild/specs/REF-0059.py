@@ -1,12 +1,12 @@
 """REF-0059 Amrita ritual in the forest: a sunken circular mandala basin brims with luminous golden elixir in a dark
 mossy grove; Krishna stands at the rim as a vertical gold beam rises (middle/end beats).
-The reel is landscape; TARGET_CELL (2, 8) is a 9:16 strip of stacked gold-pool/mandala frames, so its score is rough."""
+Built from the research text only (originals not mounted)."""
 import math
 import pathlib
 import sys
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 TITLE = "Golden Amrita Mandala Basin in the Night Grove"
-TARGET_CELL = (2, 8)
+TARGET_CELL = None
 CHECKLIST = [
     dict(item="Sunken circular mandala basin of golden liquid", src="middle_beats / end_beats", tags=["basin"], min=0.15),
     dict(item="Figure at the rim tending the elixir", src="middle_beats", tags=["krishna"], min=0.008),
@@ -16,7 +16,7 @@ CHECKLIST = [
     dict(item="High over-the-shoulder wide view of the circular arena", src="camera_angle", cam=dict(pitch_max=-20)),
     dict(item="Midnight blue shadows vs luminous celestial gold bounce", src="lighting / palette", visual=True),
 ]
-VISUAL = {6: "partial: luminous gold mandala pool and beam vs midnight-blue grove edges; Krishna reads only as a dark rim silhouette. Cell score rough (landscape reel)"}
+VISUAL = {6: "partial: luminous gold mandala pool, beam and motes against near-black midnight-blue grove; mossy green barely reads and Krishna is only a small dark rim silhouette"}
 
 
 def build(k):

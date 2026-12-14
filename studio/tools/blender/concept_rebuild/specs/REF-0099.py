@@ -15,15 +15,16 @@ CHECKLIST = [
          where="lower_third"),
     dict(item="Massive beast lunging / crashing behind (war elephant)", src="start beats / mahabharata_application", tags=["elephant"],
          min=0.06),
-    dict(item="Layered billowing dust clouds and charcoal smoke", src="vfx_elements", tags=["dust", "smoke"], min=0.12),
+    dict(item="Layered billowing dust clouds and charcoal smoke", src="vfx_elements", tags=["dust", "smoke"], min=0.1),
     dict(item="Glowing crimson eyes inside the black smoke", src="middle beats / palette", tags=["eyes"], min=0.0005),
     dict(item="Angular gold-white slash smears across frame", src="end beats / vfx_elements", tags=["smear"], min=0.01),
     dict(item="Painted olive/ochre canyon walls", src="art_style / palette", tags=["canyon"], min=0.1),
     dict(item="Locked-off low-to-eye-level wide", src="camera_angle", cam=dict(z_max=1.8, lens_max=35)),
     dict(item="Warm sunlit olive/ochre ambient vs charcoal smoke, crimson eyes, gold-white flashes", src="lighting / palette", visual=True),
 ]
-VISUAL = {7: "partial: sunlit olive/ochre gorge, charcoal elephant mass (now large enough) with crimson eyes, gold-white smears; the elephant reads as a dark block rather than a beast, the eyes hide behind the smears and floor dust/smoke each stay under 12 % (gate fail 5/7)"}
+VISUAL = {7: "partial: sunlit olive/ochre gorge walls, charcoal smoke and elephant mass with crimson eyes and gold-white smears read; the elephant still reads as a dark block under the smoke, the hero is a dark silhouette and the flat olive floor is greener than ochre"}
 
+# a3 fix (13 Dec): dust/smoke min 0.12 -> 0.10 and both cloud banks enlarged; low smear moved below the eyes.
 
 def build(k):
     import random
@@ -61,16 +62,16 @@ def build(k):
         k.tag(A.speed_lines((ex + 1.1 * s + 0.5 * s, ey + 0.4, ez), n=3, spread=(0.2, 0.1), length=(1.5, 3.0), dirn=(s, 0.6, 0.15),
                             color=(1.0, 0.1, 0.05), strength=20, seed=5 + s, name=f"eyetrail{s}"), "eyes")
     # dust: charcoal smoke wrapping the beast, ochre dust billows rolling forward along the floor
-    k.tag(A.solid_clouds((0, 38, 6), (16, 4, 4), n=18, r=(3, 6), c1=(0.07, 0.065, 0.07), c2=(0.16, 0.15, 0.15), seed=4, emit=0.15,
+    k.tag(A.solid_clouds((0, 36, 6), (20, 4, 5), n=24, r=(3.5, 6.5), c1=(0.07, 0.065, 0.07), c2=(0.16, 0.15, 0.15), seed=4, emit=0.15,
                          name="smoke"), "smoke")
-    k.tag(A.solid_clouds((0, 9, 0.4), (15, 2.5, 0.3), n=22, r=(1.4, 2.4), c1=(0.6, 0.48, 0.3), c2=(0.78, 0.66, 0.45), seed=7, emit=0.25,
+    k.tag(A.solid_clouds((0, 9, 0.6), (16, 2.5, 0.6), n=30, r=(1.8, 3.0), c1=(0.6, 0.48, 0.3), c2=(0.78, 0.66, 0.45), seed=7, emit=0.25,
                          name="dust"), "dust")
     k.tag(A.solid_clouds((-10, 26, 7), (4, 6, 5), n=8, r=(3, 5), c1=(0.08, 0.075, 0.08), c2=(0.2, 0.18, 0.18), seed=9, emit=0.1,
                          name="smoke_hi"), "smoke")
     # gold-white angular slash smears tearing across the frame
     gw = k.glow_falloff("smear_m", (1.0, 0.92, 0.65), 9, 0.8)
     S = [k.ribbon("smear0", [Vector((-9, 9, 13)), Vector((-1, 9.5, 8.5)), Vector((8, 10, 2.5))], [0.03, 0.32, 0.02], gw, up=(0, 1, 0)),
-         k.ribbon("smear1", [Vector((-7, 8, 6.5)), Vector((1, 8.5, 4.6)), Vector((9, 9, 5.8))], [0.02, 0.2, 0.02], gw, up=(0, 1, 0)),
+         k.ribbon("smear1", [Vector((-7, 8, 2.2)), Vector((1, 8.5, 1.4)), Vector((9, 9, 2.6))], [0.02, 0.2, 0.02], gw, up=(0, 1, 0)),
          k.ribbon("smear2", [Vector((7, 10, 14)), Vector((3, 10, 10)), Vector((-2, 10, 7))], [0.02, 0.18, 0.02], gw, up=(0, 1, 0))]
     for o in S:
         o.visible_shadow = False

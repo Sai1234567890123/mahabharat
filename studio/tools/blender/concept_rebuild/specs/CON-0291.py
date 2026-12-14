@@ -18,7 +18,7 @@ CHECKLIST = [
     dict(item="Ground-level low-angle upward tilt from inside the crowd", src="camera_plan", cam=dict(z_max=1.5, pitch_min=10)),
     dict(item="Deep monsoon slate-indigo dusk sky vs. vivid magenta gulal powder and single pinpoint golden brow highlight", src="lighting_plan", visual=True),
 ]
-VISUAL = {5: "pending: ready for L4 render"}
+VISUAL = {5: "partial: deep blue dusk sky against vivid magenta gulal reads, but the golden ray lands as a broad overexposed yellow patch on the idol's head, not a pinpoint brow highlight; the sky is royal blue more than monsoon slate"}
 
 
 def build(k):

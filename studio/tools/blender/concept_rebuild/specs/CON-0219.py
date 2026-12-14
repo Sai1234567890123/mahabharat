@@ -14,10 +14,11 @@ CHECKLIST = [
     dict(item="Clean uniform overcast rooftop daylight separating white vs peach/grey values", src="lighting_plan / style", visual=True),
     dict(item="Stylized cel-shaded 3D previs look with crisp black outlines", src="style / palette", visual=True),
 ]
-VISUAL = {5: "pending: ready for L4 render", 6: "pending: ready for L4 render"}
+VISUAL = {5: "pass: even overcast light, white hero clearly separated from two peach and one cool-grey attacker on slate concrete", 6: "pass: cel-shaded previs with crisp black ink outlines and flat values; the yellow dust splashes read as pale flat discs"}
 
 
 def build(k):
+    import _agent5
     import bpy
     import _agent3
     k.render_setup(samples=20, style="anime", exposure=-0.05)
@@ -31,7 +32,7 @@ def build(k):
         k.box("parapet_back", (26, 0.6, 1.1), (0, 8.5, 0.55), parapet),
         k.box("parapet_L", (0.6, 20, 1.1), (-11, 2, 0.55), parapet),
         k.box("parapet_R", (0.6, 20, 1.1), (11, 2, 0.55), parapet),
-        k.city_blocks((0, 34, -14), (24, 14), n=28, h=(8, 22), m=k.mat("dist_city", (0.26, 0.28, 0.32), 0.9), seed=4),
+        _agent5.city_blocks_z(k, (0, 34, -14), (24, 14), n=28, h=(8, 22), m=k.mat("dist_city", (0.26, 0.28, 0.32), 0.9), seed=4),
     ]
     for o in roof_objs:
         k.tag(o, "rooftop")
@@ -46,7 +47,7 @@ def build(k):
     # Three surrounding attackers in muted warm peach and cool light-grey uniforms
     peach_m = k.mat("attacker_peach", (0.68, 0.46, 0.38), rough=0.7)
     grey_m = k.mat("attacker_grey", (0.42, 0.45, 0.49), rough=0.7)
-    for (ax, ay, af, m) in ((-2.4, 0.9, -78, peach_m), (2.4, 1.2, 82, grey_m), (0.6, 3.8, 165, peach_m)):
+    for (ax, ay, af, m) in ((-1.9, 1.0, -78, peach_m), (1.9, 1.3, 82, grey_m), (0.6, 3.6, 165, peach_m)):
         att = k.kit("krk_kaurava_soldier", (ax, ay, 0.0), face=af, scale=1.02, m=m)
         k.tag(att, "attackers")
 
@@ -61,5 +62,5 @@ def build(k):
     k.sun(azimuth=-42, elevation=56, color=(0.98, 0.98, 1.0), strength=2.8, angle=10.0)
     k.light("AREA", (0.0, -4.0, 6.0), color=(0.86, 0.90, 0.95), energy=500, size=6.0, target=(0.0, 1.5, 1.0))
 
-    k.camera((0.4, -6.8, 2.8), (0.0, 1.5, 0.9), lens=28)
+    k.camera((0.3, -3.0, 2.4), (0.0, 1.6, 0.9), lens=28)
     k.post(bloom=0.2, bloom_threshold=0.95, posterize=14, ink=1.0, ink_color=(0.03, 0.03, 0.04), contrast=6, vignette=0.15)

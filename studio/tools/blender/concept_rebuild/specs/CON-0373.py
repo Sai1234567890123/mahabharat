@@ -15,7 +15,7 @@ CHECKLIST = [
     dict(item="Warm sepia sandstone temple courtyard floor and colonnade", src="description", tags=["courtyard"], min=0.20),
     dict(item="Warm golden-amber diya glow against deep crimson-saffron sunset backlight and emerald saree", src="lighting", visual=True),
 ]
-VISUAL = {6: "pending: ready for L4 render"}
+VISUAL = {6: "partial: deep crimson-saffron sun disc backlights the dark gopuram and warm diya glow lights the pink lotus basket; the devotee is a flat emerald silhouette with a slab-like crimson pallu, not a draped saree, and the halo rays read as thin graphic lines"}
 
 
 def build(k):
@@ -48,16 +48,16 @@ def build(k):
     gop = k.spire((0.2, 18.5, 0.0), h=13.5, r=3.4, m=dark_gop, tiers=8, name="gopuram_tower")
     k.tag(gop, "gopuram")
     sun_disc = k.disc("sunset_disc", 5.5, (0.2, 26.0, 7.2), k.emission("red_sun", (1.0, 0.28, 0.08), 8.0), rot=(90, 0, 0), seg=64)
-    sun_halo = k.halo((0.2, 25.8, 7.2), 7.5, (1.0, 0.45, 0.12), 8.0, face_to=(0.0, -6.5, 1.45), rings=1, rays=12, name="sun_h")
+    sun_halo = k.halo((0.2, 25.8, 7.2), 7.5, (1.0, 0.45, 0.12), 8.0, face_to=(0.2, -3.6, 1.4), rings=1, rays=12, name="sun_h")
     k.tag(sun_disc, "sunset_disc")
     k.tag(sun_halo, "sunset_disc")
 
     # Devotee in emerald green & deep crimson saree-like drapes
     emerald_m = k.mat("emerald_saree", (0.04, 0.42, 0.18), rough=0.58)
     crimson_m = k.mat("crimson_silk", (0.68, 0.06, 0.08), rough=0.55)
-    dev = k.hero("krishna", (-1.1, 1.8, 0.0), -35, "cupped_water", tag_name="devotee", silhouette=emerald_m)
+    dev = k.hero("krishna", (-1.05, 1.0, 0.0), -35, "cupped_water", tag_name="devotee", silhouette=emerald_m)
     A.slim(dev, 1)
-    k.tag(A.drape(k, "saree_pallu", 0.75, 1.25, (-1.1, 1.9, 0.45), -35, crimson_m, folds=5, depth=0.06), "devotee")
+    k.tag(A.drape(k, "saree_pallu", 0.75, 1.25, (-1.05, 1.1, 0.45), -35, crimson_m, folds=5, depth=0.06), "devotee")
 
     # Overflowing pink lotus basket on foreground carved stone pedestal
     ped = k.box("lotus_ped", (1.3, 1.0, 0.65), (0.65, 1.2, 0.325), sand)
@@ -77,11 +77,11 @@ def build(k):
     # Brass diya oil lamps
     fl_em = k.emission("diya_flame", (1.0, 0.58, 0.10), 14.0)
     for di, (dx, dy, dz) in enumerate(((1.55, 0.9, 0.0), (-0.15, 1.1, 0.65), (1.3, 1.4, 0.65))):
-        stand = k.cyl(f"diya_st{di}", 0.12, 0.25, (dx, dy, dz), brass, seg=14, r2=0.18)
+        stand = k.cyl(f"diya_st{di}", 0.15, 0.25, (dx, dy, dz), brass, seg=14, r2=0.22)
         fl = k.sphere(f"diya_fl{di}", 0.06, (dx, dy, dz + 0.32), fl_em, seg=8, scale=(0.8, 0.8, 1.6))
         k.tag(stand, "diya_lamps")
         k.tag(fl, "diya_lamps")
         k.light("POINT", (dx, dy, dz + 0.38), (1.0, 0.55, 0.12), 260, 0.3)
 
-    k.camera((0.0, -6.5, 1.45), (0.0, 12.0, 2.6), lens=30)
+    k.camera((0.2, -3.6, 1.4), (0.0, 12.0, 3.2), lens=30)
     k.post(mist=(14, 52, (0.58, 0.22, 0.14), 0.30), kuwahara=4, bloom=0.55, contrast=10, saturation=1.18, vignette=0.25)

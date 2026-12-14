@@ -1,15 +1,12 @@
 """REF-0218 Mounted archery at full gallop: Arjuna on a galloping horse draws on a charging boar through a snowy
-Himalayan pine forest (the Kirata hunt), high-key winter sun, cobalt snow shadows, scarlet ribbon.
-The reel's sheet holds landscape frames (10 x 10 grid); TARGET_CELL uses that true grid (see specs/_agent3.py:
-build.py's vs_target_cell splits it as 9:16 cells and crops the wrong strip)."""
+Himalayan pine forest (the Kirata hunt), high-key winter sun, cobalt snow shadows, scarlet ribbon."""
 import math
 import pathlib
 import random
 import sys
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 TITLE = "Arjuna Draws at Full Gallop on the Himalayan Boar (Kirata Hunt)"
-TARGET_CELL = (6, 3)
-TARGET_ROWS = 10
+TARGET_CELL = None
 CHECKLIST = [
     dict(item="Archer at full draw riding a horse", src="middle_beats", tags=["arjuna", "bow"], min=0.003),
     dict(item="Galloping mount under the archer", src="animation_style (gallop-to-release)", tags=["horse"], min=0.04),
@@ -20,7 +17,8 @@ CHECKLIST = [
     dict(item="Over-the-shoulder side tracking at rider height", src="camera_angle", cam=dict(z_min=1.4, z_max=2.8)),
     dict(item="High-key winter sun, cobalt snow shadows, cerulean sky", src="lighting / palette", visual=True),
 ]
-VISUAL = {7: "pending"}
+VISUAL = {7: "pass: high-key winter sun, long cobalt snow shadows, cerulean sky and blue-snow pines; Arjuna is cut by the right edge and the horse rump dominates the lower frame"}
+# a3 fix (13 Dec): boars were off frame right (x 8-13); moved into the view lane at y ~14, scale 1.1 -> 1.4.
 
 
 def build(k):
@@ -43,7 +41,7 @@ def build(k):
     P = []
     for i in range(46):
         x, y = rnd.uniform(-14, 26), rnd.uniform(3, 40)
-        if abs(y - 8) < 1.5 and -2 < x < 14:     # keep the boar lane open
+        if abs(y - 14) < 1.8 and -2 < x < 14:     # keep the boar lane open
             continue
         P.append(_agent3.pine(k, (x, y, 0), h=rnd.uniform(12, 20), r=rnd.uniform(1.8, 3.0), bark=bark, needle=needle, snow=snow,
                               seed=i, name=f"pine{i}"))
@@ -52,8 +50,8 @@ def build(k):
         k.tag(o, "pines")
     # boars ahead, charging along +X through the trees
     bm = k.mat("boar_fur", (0.04, 0.035, 0.04), 0.8)
-    for i, (x, y) in enumerate(((8.5, 8.6), (11.0, 9.4), (13.0, 8.2))):
-        k.tag(_agent3.boar(k, (x, y, 0), face=90 + rnd.uniform(-8, 8), m=bm, s=1.1, name=f"boar{i}"), "boar")
+    for i, (x, y) in enumerate(((4.0, 14.0), (6.0, 13.4), (2.6, 14.6))):
+        k.tag(_agent3.boar(k, (x, y, 0), face=90 + rnd.uniform(-8, 8), m=bm, s=1.4, name=f"boar{i}"), "boar")
     # horse galloping along +X at the airborne apex
     horse = horse_team._rigged_horse("bay", "mount")
     horse.location = (0, 0, 0); horse.rotation_euler = (0, 0, math.radians(90))

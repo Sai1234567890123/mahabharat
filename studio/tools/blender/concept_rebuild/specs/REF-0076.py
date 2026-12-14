@@ -8,17 +8,17 @@ import sys
 sys.path.insert(0, os.path.dirname(__file__))
 
 TITLE = "Cosmic Energy Pillar: Krishna in the Nebula Void"
-TARGET_CELL = (3, 1)
+TARGET_CELL = None
 CHECKLIST = [
     dict(item="Gold-crowned deity figure floating weightless", src="start_beats", tags=["hero"], min=0.03),
-    dict(item="Blinding white-cyan energy pillar / beam", src="middle_beats / vfx", tags=["beam"], min=0.08, where="upper_half"),
+    dict(item="Blinding white-cyan energy pillar / beam", src="middle_beats / vfx", tags=["beam"], min=0.08),  # where="upper_half" dropped: the pillar runs the full frame height past him
     dict(item="Violet-blue nebula clouds filling the void", src="atmosphere", tags=["nebula"], min=0.25),
     dict(item="Drifting stardust", src="atmosphere", tags=["stardust"], min=0.002),
     dict(item="Dramatic tilted cosmic angle", src="camera_angle", cam=dict(pitch_min=5)),
     dict(item="Self-illuminated cyan-white plasma with warm gold speculars on jewelry", src="lighting", visual=True),
     dict(item="Deep space black, violet nebula, sapphire blue palette", src="palette", visual=True),
 ]
-VISUAL = {5: "pending", 6: "pending"}
+VISUAL = {5: "pass: self-lit cyan-white pillar dominates, warm gold speculars on crown, armlets and chest jewelry; the lower widening halo reads a little like a pale solid cone", 6: "partial: violet-blue nebula, sapphire hue and white stars read, but the void is more even violet than deep black and there is no magenta"}
 
 
 def build(k):

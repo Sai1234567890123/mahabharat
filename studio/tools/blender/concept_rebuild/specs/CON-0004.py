@@ -16,11 +16,10 @@ CHECKLIST = [
     dict(item="2D spark streaks", src="vfx", tags=["sparks"], min=0.003),
     dict(item="Volumetric smoke", src="vfx", tags=["smoke"], min=0.02),
 ]
-TARGET_CELL = (0, 5)
-VISUAL = {5: "partial: strong amber fire glow and a cool teal storm rim on the left clouds; clouds read as soft puffs, not a dark storm wall"}
-# Preview 3 (35.4 vs target cell, 4/7 auto): astra 0.002, trail 0.014, sparks 0.000 failed on size only. After it the
-# trail ribbons were turned to face the camera and widened, the astra and sparks enlarged, the fire core shrunk.
-# Those last changes are NOT previewed (3-preview budget).
+TARGET_CELL = None
+VISUAL = {5: "partial: amber fire core and trail backlight the clouds, teal rim only on the upper-left cloud; storm masses read as soft amber puffs more than a dark wall"}
+# a2 fix pass (13 Dec): removed the cloud_fire glow egg, widened the trail ribbons, darker/denser storm, dimmer teal
+# and amber fills. Preview: auto 7/7, gate pass.
 
 
 def build(k):
@@ -40,7 +39,7 @@ def build(k):
     k.tag(k.sphere("astra_flare", 1.6, head, k.glow_falloff("astra_flare_m", (1.0, 0.7, 0.3), 40.0, 1.5), seg=16), "astra")
     # thermal trail: nested tapered ribbons (white core -> amber -> red) + soft glow tube
     pts = [head - d * 5 + (tail - head) * t for t in (0.0, 0.2, 0.45, 0.7, 1.0)]
-    for i, (w, col, st) in enumerate([(1.0, (1.0, 0.9, 0.7), 40.0), (3.5, (1.0, 0.55, 0.15), 18.0), (8.0, (0.9, 0.25, 0.05), 6.0)]):
+    for i, (w, col, st) in enumerate([(1.6, (1.0, 0.9, 0.7), 30.0), (5.0, (1.0, 0.55, 0.15), 14.0), (11.0, (0.9, 0.25, 0.05), 5.0)]):
         widths = [w * f for f in (0.3, 0.8, 1.0, 1.2, 1.4)]
         r = k.ribbon(f"trail{i}", pts, widths, k.glow_falloff(f"trail_m{i}", col, st, 1.2), up=(0.3, 0.8, 0.5))
         r.visible_shadow = False
@@ -52,13 +51,11 @@ def build(k):
     glow.visible_shadow = False                  # untagged on purpose: a tagged wrapper hides the astra in the ID pass
     # lights: the astra throws amber light down; teal storm flash from the left
     k.light("POINT", tuple(head), color=(1.0, 0.55, 0.2), energy=4.0e5, size=3.0)
-    k.light("POINT", tuple(head + (tail - head) * 0.35), color=(1.0, 0.45, 0.12), energy=6.0e5, size=6.0)
-    k.light("AREA", (-60, 60, 40), color=(0.2, 0.65, 1.0), energy=1.2e6, size=30, target=(0, 40, 30))
+    k.light("POINT", tuple(head + (tail - head) * 0.35), color=(1.0, 0.45, 0.12), energy=3.0e5, size=6.0)
+    k.light("AREA", (-60, 60, 40), color=(0.2, 0.65, 1.0), energy=4.0e5, size=30, target=(0, 40, 30))
     # storm clouds: dark billowing volume masses around the hole the astra tears
-    clouds = k.cloud_blobs((5, 68, 38), (55, 10, 16), 34, r=(7, 14), color=(0.1, 0.07, 0.1), density=0.5, seed=4, name="storm")
-    inner = k.sphere("cloud_fire", 10, tuple(head + (tail - head) * 0.55), k.glow_falloff("cloud_fire_m", (1.0, 0.38, 0.08), 7.0, 2.0),
-                     seg=24, scale=(1.6, 1, 1))
-    inner.visible_shadow = False
+    clouds = k.cloud_blobs((5, 68, 38), (55, 10, 16), 34, r=(7, 14), color=(0.06, 0.05, 0.07), density=0.9, seed=4, name="storm")
+    # a2: the big cloud_fire glow sphere rendered as a flat pale egg and hid the trail: removed
     for c in clouds:
         k.tag(c, "storm")
     # volumetric smoke low over the battlefield, lit amber

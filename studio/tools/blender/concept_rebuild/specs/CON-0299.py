@@ -19,14 +19,14 @@ CHECKLIST = [
     dict(item="Slight low-angle wide heroic frame", src="camera_plan", cam=dict(z_max=1.5, pitch_min=5)),
     dict(item="Blinding golden-ochre sun halo backlight through thick battlefield smoke turning warrior and wheel into iconic silhouette", src="lighting_plan / style", visual=True),
 ]
-VISUAL = {6: "pending: ready for L4 render"}
+VISUAL = {6: "pass: low wide frame, warrior and wheel read as charcoal silhouettes against a bright amber sun halo; smoky bronze haze; wheel is whole (not visibly shattered) and floats slightly above the raised hands"}
 
 
 def build(k):
     rnd = random.Random(299)
     k.render_setup(samples=20, style="photoreal", exposure=0.05)
-    k.world_sky(zenith=(0.14, 0.09, 0.05), horizon=(0.86, 0.58, 0.24), ground=(0.1, 0.07, 0.04), strength=1.35,
-                sun_dir=(0.0, 0.96, 0.22), sun_color=(1.0, 0.78, 0.3), sun_glow=2.2, glow_size=0.4)
+    k.world_sky(zenith=(0.14, 0.09, 0.05), horizon=(0.86, 0.58, 0.24), ground=(0.1, 0.07, 0.04), strength=1.0,
+                sun_dir=(0.0, 0.85, 0.53), sun_color=(1.0, 0.72, 0.28), sun_glow=1.6, glow_size=0.03)
     k.sun(azimuth=180, elevation=14, color=(1.0, 0.78, 0.3), strength=4.5, angle=8)
     k.ground(size=350, c1=(0.09, 0.065, 0.04), c2=(0.22, 0.16, 0.09), scale=0.35, bump=0.6)
     # central warrior hoisting the chariot wheel overhead
@@ -38,9 +38,9 @@ def build(k):
     wh.rotation_euler[1] = math.radians(12)
     k.tag(wh, "wheel")
     # glowing sun halo directly behind the hoisted wheel
-    sun_h = k.halo((0.0, 16.0, 3.6), 4.2, color=(1.0, 0.78, 0.32), strength=8.0, face_to=(0, -3.5, 0.9), rings=1, rays=10, name="sun_mandala")
+    sun_h = k.halo((0.0, 16.0, 11.6), 6.0, color=(1.0, 0.74, 0.3), strength=6.0, face_to=(0, -1.6, 0.6), rings=1, rays=10, name="sun_mandala")
     sun_h.visible_shadow = False
-    k.tag(sun_h, "wheel")
+    k.tag(sun_h, "sun")  # own tag: the big halo dragged the wheel centroid down
     # fallen soldiers & broken chariot wreck on the ground
     src = k.kit("krk_kaurava_soldier", (1.6, 2.5, 0.16), 0, m=sil)
     src.rotation_euler = (math.radians(-90), 0, math.radians(30))
@@ -60,6 +60,5 @@ def build(k):
         arrs.append(k.arrow((ax + 0.65, ay + 0.2, az + 0.95), (ax, ay, az), r=0.015, m=arr_m, head_m=head_m, name=f"rain_a{i}"))
     for o in arrs:
         k.tag(o, "arrows")
-    k.light("AREA", (0.0, 9.0, 4.5), color=(1.0, 0.75, 0.28), energy=4000, size=5.0, target=(0, 1.5, 1.8))
-    k.camera((0.0, -3.6, 0.88), (0.0, 2.0, 1.85), lens=26)
-    k.post(mist=(6, 48, (0.68, 0.48, 0.22), 0.66), bloom=0.7, bloom_threshold=1.0, vignette=0.35, contrast=12, saturation=1.08)
+    k.camera((0.0, -1.6, 0.6), (0.0, 2.0, 1.75), lens=20)
+    k.post(mist=(6, 48, (0.58, 0.4, 0.18), 0.6), bloom=0.7, bloom_threshold=1.0, vignette=0.35, contrast=12, saturation=1.08)

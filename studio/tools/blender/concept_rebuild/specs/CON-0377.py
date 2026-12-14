@@ -15,7 +15,7 @@ CHECKLIST = [
     dict(item="Low-angle heroic upward sunset framing", src="camera", cam=dict(lens_max=30, z_max=1.8, pitch_min=1)),
     dict(item="Scorching sunset orange backlighting creating intense golden rim light and dusty amber haze", src="lighting", visual=True),
 ]
-VISUAL = {6: "pending: ready for L4 render"}
+VISUAL = {6: "partial: a huge orange sun backlights dark army and banner silhouettes and a gold hero crouches in a golden shockwave ring; the frame is washed to pale amber with little rim contrast, the comet gada blooms to a pale white shape, and the crimson cloth is a flat slab behind the hero"}
 
 
 def build(k):
@@ -31,10 +31,8 @@ def build(k):
     k.ground(240, c1=(0.14, 0.08, 0.04), c2=(0.28, 0.16, 0.08), scale=1.2)
 
     # Colossal blazing orange sunset orb on horizon
-    sun_orb = k.disc("sunset_orb", 14.0, (0.0, 68.0, 12.0), k.emission("sun_orange", (1.0, 0.48, 0.08), 10.0), rot=(90, 0, 0), seg=64)
-    sun_h = k.halo((0.0, 67.5, 12.0), 18.0, (1.0, 0.58, 0.16), 8.0, face_to=(0.0, -8.5, 1.15), rings=1, rays=14, name="orb_halo")
+    sun_orb = k.disc("sunset_orb", 13.0, (0.0, 68.0, 19.0), k.emission("sun_orange", (1.0, 0.48, 0.08), 6.0), rot=(90, 0, 0), seg=64)
     k.tag(sun_orb, "sunset_orb")
-    k.tag(sun_h, "sunset_orb")
 
     # Silhouetted armies & war banners on the sunset horizon
     umber_sil = k.silhouette_mat("umber_army", (0.04, 0.02, 0.015))
@@ -54,26 +52,28 @@ def build(k):
     k.tag(A.drape(k, "crimson_uttariya", 0.95, 1.15, (0.0, 2.35, 0.15), 0, crimson, folds=5, depth=0.07), "hero")
 
     # Blazing golden gada streaking down from the fiery sky above the hero
-    gada_em = k.mat("sky_gada", (1.0, 0.72, 0.18), rough=0.22, metal=0.9, emit=(1.0, 0.68, 0.16), emit_strength=3.5)
-    gada = k.kit("krk_gada", (0.85, 2.6, 3.6), 0, scale=1.55, m=gada_em)
+    gada_em = k.mat("sky_gada", (1.0, 0.72, 0.18), rough=0.22, metal=0.9, emit=(1.0, 0.68, 0.16), emit_strength=1.2)
+    gada = k.kit("krk_gada", (0.75, 2.6, 2.1), 0, scale=1.9, m=gada_em)
     gada.rotation_euler = (math.radians(165), math.radians(18), 0)
-    streak = k.ribbon("gada_comet", [(0.85, 2.6, 3.8), (1.3, 3.2, 7.5), (1.9, 4.0, 12.5)], [0.24, 0.55, 0.95],
-                      k.glow_falloff("comet_g", (1.0, 0.72, 0.20), 12.0, 1.4), up=(0, 1, 0))
+    streak = k.ribbon("gada_comet", [(0.75, 2.6, 2.3), (1.3, 3.2, 5.5), (1.9, 4.0, 10.0)], [0.24, 0.55, 0.95],
+                      k.glow_falloff("comet_g", (1.0, 0.72, 0.20), 2.0, 1.4), up=(0, 1, 0))
     streak.visible_shadow = False
     k.tag(gada, "falling_gada")
     k.tag(streak, "falling_gada")
 
     # Huge expanding circular golden dust shockwave ring flattening the field
     dust_m = k.mat("amber_dust", (0.68, 0.44, 0.18), rough=0.92)
-    for sr in k.shock_rings((0.0, 2.2, 0.18), [3.2, 5.4], color=(1.0, 0.72, 0.22), strength=10.0, thick=0.09, name="gada_shock"):
+    for sr in k.shock_rings((0.0, 2.2, 0.18), [2.0, 3.6], color=(1.0, 0.72, 0.22), strength=3.0, thick=0.09, name="gada_shock"):
         k.tag(sr, "dust_shockwave")
     for ang_i in range(18):
         ang = 2 * math.pi * ang_i / 18
-        rx = math.cos(ang) * 4.4
-        ry = 2.2 + math.sin(ang) * 4.4
-        puff = k.sphere(f"dpuff{ang_i}", 0.75, (rx, ry, 0.35), dust_m, seg=10, scale=(1.5, 1.2, 0.65))
+        rx = math.cos(ang) * 2.9
+        ry = 2.2 + math.sin(ang) * 2.9
+        if math.sin(ang) < -0.25:
+            continue   # keep the near side of the ring low and open so the puffs do not hide the hero
+        puff = k.sphere(f"dpuff{ang_i}", 0.75, (rx, ry, 0.2), dust_m, seg=10, scale=(1.5, 1.2, 0.5))
         k.tag(puff, "dust_shockwave")
 
     k.light("AREA", (0.0, 10.0, 6.0), (1.0, 0.60, 0.16), 4500, 6.0, target=(0.0, 2.2, 1.2))
-    k.camera((0.0, -8.5, 1.15), (0.0, 14.0, 3.2), lens=24)
+    k.camera((0.0, -2.0, 1.05), (0.0, 14.0, 1.5), lens=28)
     k.post(mist=(16, 68, (0.85, 0.42, 0.14), 0.38), bloom=0.65, bloom_threshold=0.9, contrast=10, saturation=1.18, vignette=0.22)

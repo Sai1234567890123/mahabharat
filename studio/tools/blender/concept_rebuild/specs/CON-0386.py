@@ -14,7 +14,7 @@ CHECKLIST = [
     dict(item="Grand low-angle upward wide temple hall vista", src="camera", cam=dict(lens_max=28, z_max=2.4, pitch_min=4)),
     dict(item="Brooding slate-teal volumetric fog pierced by crisp overhead light shafts and specular water bounce", src="lighting", visual=True),
 ]
-VISUAL = {6: "pending: ready for L4 render"}
+VISUAL = {6: "partial: slate-teal palette and a bright overhead shaft cluster read, but the shafts are a short pale bundle at the top rather than long diagonal beams through fog, no volumetric fog shows and the water bounce is a small patch"}
 
 
 def build(k):
@@ -32,7 +32,7 @@ def build(k):
     # Dark shallow flooded mirror floor + broken stepping slabs
     water = k.plane("flooded_floor", 140.0, 140.0, (0.0, 22.0, 0.0), k.mat("flood_mirror", (0.015, 0.04, 0.045), rough=0.04, spec=0.95))
     k.tag(water, "flooded_floor")
-    for sy in (2.0, 6.0, 11.0):
+    for sy in (-4.0, 3.0, 9.0):
         slab = k.box(f"slab_{sy}", (3.4, 2.2, 0.14), (0.0, sy, 0.04), dark_stone)
         k.tag(slab, "flooded_floor")
 
@@ -55,17 +55,17 @@ def build(k):
     k.tag(prang_r, "temple_ruins")
 
     # Colossal guardian statue inside the far nave
-    statue = k.guardian_statue((0.0, 28.0, 0.0), h=14.0, m=moss_stone, face=0.0, weapon="gada", name="statue_ruin")
+    statue = k.guardian_statue((0.0, 23.0, 0.0), h=20.0, m=moss_stone, face=0.0, weapon="gada", name="statue_ruin")
     k.tag(statue, "statue_ruin")
 
     # Tiny lone silhouette on foreground slab
-    hero = k.hero("arjuna", (0.0, 2.0, 0.11), 180, "stand", tag_name="silhouette",
+    hero = k.hero("arjuna", (0.0, -4.0, 0.11), 180, "stand", tag_name="silhouette",
                   silhouette=k.silhouette_mat("ruin_sil", (0.015, 0.02, 0.025)))
     A.slim(hero, 1)
 
     # Piercing overhead volumetric-style god-rays
-    for r in k.light_rays((-6.0, 14.0, 26.0), (2.0, 14.0, 0.0), n=12, length=30, spread=10, width=(0.6, 2.2),
-                          color=(0.72, 0.94, 0.98), strength=2.8, seed=86):
+    for r in k.light_rays((-9.0, 16.0, 28.0), (-1.0, 18.0, 4.0), n=9, length=20, spread=9, width=(0.35, 1.2),
+                          color=(0.72, 0.94, 0.98), strength=1.4, seed=86):
         k.tag(r, "god_rays")
 
     k.light("SPOT", (-6.0, 14.0, 24.0), (0.72, 0.94, 0.98), 32000, 3.0, target=(0.0, 14.0, 0.0), spot=50.0)

@@ -178,3 +178,64 @@ Per target: id, auto pass x/y, vs_target_cell (and old_vs_reel), one line on wha
 - Box-built arena tiers seen from near ground read as one wall. Eyes/ribs placed on a body surface sit inside it in the ID pass.
 - `k.mesh_obj` takes a bmesh. Upright text: height is `scale.y`. Orthographic cameras work (`cam.data.type = "ORTHO"`).
 - With 5 agents the box still OOM-kills builds: queue one rigged-hero build per agent at a time.
+
+## Traps found in wave 15 (12 Dec)
+- `k.post(tint=)` needs 4 values (r, g, b, amount). `_agent1.streaked_stone` goes grey under cool sky light.
+- The world sky can't be tagged: a sky checklist item has to be `visual=True`, not a tag.
+
+## Traps found in wave 16 (12 Dec)
+- Light-shaft cones or cylinders near the camera or seen side-on render as solid slabs, and their caps reflect in water.
+- A SPOT outside a closed hall wall is blocked: put it inside. Point lights show in camera and glossy unless
+  `visible_camera` / `visible_glossy` are False.
+- A pose change after `k.hero` must be re-keyed with `h.key_all(frame)`. `h.turn("head", "X", +deg, keep=True)` bows the head.
+- `k.ribbon` needs one width per point. `_agent5.terrain` takes hill positions in local grid coordinates.
+
+## Traps found in wave 17 (12 Dec)
+- `_agent1.woman` / `k.tree` with no leaf material render pale white canopies: always pass `leaf=`. `_agent3.rocks` returns a list: tag each.
+- `_agent2.bw_wipe` greys everything left of the split: keep the rigged hero outside it. `_agent2.cliff_wall` hides anyone >0.5 m back from its front edge from a low camera.
+- `_agent1.boulder` size is a radius (top at loc.z + size.z). `_agent1.colossal_hand`'s wrist cylinder runs back from the wrist: keep the camera clear.
+- `k.join` leaves the origin at world origin, so scaling afterwards drags the object toward it: transform the mesh instead.
+- `world_to_camera_view` needs `bpy.context.view_layer.update()` after `k.camera` for correct numbers (cheap framing check).
+- Mist cards between a low camera and the subject wash it out: keep them below the feet line. A glow sphere the size of its object smothers its ID coverage.
+- Anime + ink + posterize: a key from azimuth ~150 leaves camera-facing surfaces black (use ~30 or a fill); thick orange emissive tubes ink to dark smudges.
+- Gold metal facing the camera in front of an emissive sun reflects white: roughness ~0.55. Semi-transparent flame-shaped smoke reads as solid pale horns.
+- Radial gradient via a Mapping node centres at -Location/Scale. Displaced ocean grids need smooth shading + Subdivision near camera.
+
+## Traps found in wave 18 (12 Dec)
+- `_agent5.bone_world(h, "chest", tail=True)` sits inside the torso: place chest decals from the head (head centre, y -0.22, z -0.42).
+- 9:16 at 30 mm: a fire wall wider than ~5 m at 11 m covers the frame width; put rim-lit crowds in front of it.
+- A long cape between camera and hero hides his legs in the ID pass; keep capes shoulder-length for shots from behind.
+- Anime style: a dark hero against dark-red smoke vanishes in the ID pass; put a bright sky or glow behind him.
+- The JSON's build/render seconds can be wrong after a re-render: check the PNG mtime.
+
+## Traps found fixing #70 / #73 / #75 specs (13 Dec)
+- Specs written by another tool often never ran: `k.grass` given a 3-tuple centre (needs 2), `k.mat_noise(spec=)` (no such arg),
+  unregistered poses ("counsel" needs `_agent5.register_poses2(k)`, "seated" needs `_agent2` imported), old TARGET_CELL tuples (set None).
+- Face-on `k.halo` = solid disc; `glow_falloff` on big planes at 5 = white walls (use ~0.6); `world_sky(glow_size>=0.18)` washes the sky white.
+- A SPOT inside an opaque emissive sphere is blocked. `light.visible_camera = False` hides in-view AREA/POINT/SPOT lights.
+- `_agent4.sage` head centre is loc.z + scale*1.62. `_agent1.open_rays` with apex above a low camera fills the frame.
+- `scene.ray_cast` on displaced `_agent2.cliff_wall` hits the viewport level, metres off the render surface.
+- `_agent2.embers(streak<0.25)` scores ~0 coverage. Tag only the screen/base with the parent tag, not art drawn on it.
+- To lay a long prop in the picture plane use `Vector(dir).to_track_quat("Z","Y")`. Camera-relative cards sized d*18/lens must follow lens changes.
+- Wait for >= 7 GB free before a rigged build when 5 agents run; probe scripts outside build.py skip that wait.
+- `--check-only` passes are not marked stale: after changing scene code, always re-render.
+- More tool-written crashes: `k.silhouette_mat(color)` (first arg is the name), `k.city_blocks((x,y,z))` (2-tuple, or `_agent5.city_blocks_z`),
+  `k.mat_noise(emit=)`, `checker_mat(spec=)`. Keep `world_sky(glow_size)` at 0.015 or below.
+- Hero `face=+90` faces +X, -90 faces -X; check two-shot partners face each other. `place_baked(face=)` adds to the baked facing.
+- War elephant at scale 1.0 is 6.9 m to the canopy top, back at ~3.0 m; riders stand on the neck at about (0, -1.1, 3.02) local.
+- Post `mist` tints a void/space background. `drawn_bow` at face 5..60 renders edge-on; face ~-30 shows the arc.
+- An OOM-killed build can leave the old JSON: trust a result only when the final summary line printed and the PNG mtime is new.
+- `build.py ID --check-only` WITHOUT `--preview` targets the final renders folder: it full-renders when no final PNG exists, or
+  re-scores a stale final. To record VISUAL on a preview always use `--preview --check-only`.
+- `where=` checks only the tag centre; `min` counts the whole tag. `k.light_rays` reaching the floor pull a "top" centre mid-frame.
+- 9:16 at 30-32 mm sees only about ±17-19 deg horizontally: side props and walls beyond that are off-screen.
+- A face-on glow disc or halo can pass the gate yet make the frame abstract (CON-0224, 0300, 0304, 0306): those need rebuilds.
+
+## Traps found in the look redo (14 Dec)
+- `_agent2.flame_ribbon` default strengths blow out frames: pass `layers=` at 2-5. Random, swept flame tongues, never evenly spaced.
+- `_agent1.snow_flakes`: size ~(0.005, 0.012), streak <= 0.02. `k.displace` rounds faceted rocks (use disp=0). Stack mist at alpha ~0.14.
+- Under `post(ink=)` use fully transparent + additive emission shafts (`_agent3.soft_shaft(add=True)`); mist darkens far see-through shafts.
+- One rig, two characters: pose, `_agent2.bake_hero`, place copy (`_agent3.mirror_baked`), `h.reset()`, re-pose, `h.key_all(frame)`.
+- Low camera under a towering figure: props >0.1 m in front of the body ride over the face. `lit_windows_mat(scale~0.15)` for far cities.
+- `_agent5.vishvarupa` renders blue streaks from the hands. `k.join` drops modifiers of all but the first object.
+- Rig bones: `upper_arm_fk.L/R`, `thigh_fk.L`, `shin_fk.L`, `foot_fk.L`, `head`, `neck`, `chest` (no `spine`).

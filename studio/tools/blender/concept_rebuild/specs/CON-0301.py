@@ -17,7 +17,9 @@ CHECKLIST = [
     dict(item="Eye-level observational profile with razor-shallow depth of field", src="camera_plan", cam=dict(lens_min=55, dof=True)),
     dict(item="Flat overcast Himalayan daylight with desaturated slate-grey, muted olive foliage, pale mist, and earthy tones", src="lighting_plan", visual=True),
 ]
-VISUAL = {4: "pending: ready for L4 render"}
+VISUAL = {
+    4: "partial: flat overcast light, pale misty background and desaturated grey slab match, but there is no olive foliage and the figure's orange hair and purple costume break the muted palette; the blade and hand are soft and pale",
+}
 
 
 def build(k):

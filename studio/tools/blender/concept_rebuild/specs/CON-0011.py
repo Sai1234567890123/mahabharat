@@ -20,7 +20,9 @@ CHECKLIST = [
     dict(item="Tense, lethal nocturnal energy, cel-shaded anime look", src="vfx / style", visual=True),
 ]
 TARGET_CELL = None
-VISUAL = {6: "pending", 7: "pending"}
+VISUAL = {6: "partial: cold rim catches the silk edges and the blade arcs read crisp white, but the saffron/crimson silk is half lost in the busy middle", 7: "partial: dark night camp with torches and ink/posterize cel look, tense; a pale washed patch on the ground behind him and the cluttered silhouette make the dodge pose hard to read at thumbnail"}
+# a2 fix pass (13 Dec): removed the rig tilt, camera closer (2.5, -3.9), wider silk ribbons, tents pushed back,
+# narrower torch spot, dimmer rim, darker ground. Preview 2: auto 6/6, gate pass.
 
 
 def helix(k, name, c, r0, r1, z0, z1, turns, w0, w1, m, phase=0.0, n=60):
@@ -43,10 +45,9 @@ def build(k):
     from mathutils import Vector
     k.render_setup(samples=20, style="anime", exposure=0.0)
     k.world_sky(zenith=(0.005, 0.008, 0.025), horizon=(0.05, 0.05, 0.1), ground=(0.02, 0.015, 0.02), strength=0.5, stars=0.5)
-    k.ground(c1=(0.06, 0.045, 0.035), c2=(0.11, 0.08, 0.06), scale=0.6)
+    k.ground(c1=(0.03, 0.025, 0.02), c2=(0.06, 0.045, 0.035), scale=0.6)
     # hero mid-spin, leaning out of the thrust
     h = k.hero("arjuna", (0, 0, 0), face=-35, pose_name="sword_draw", tag_name="warrior")
-    h.rig.rotation_euler = (math.radians(-8), math.radians(14), math.radians(-35))
     bpy.context.view_layer.update()
     blade = k.mat("blade", (0.85, 0.88, 0.95), 0.15, metal=1.0)
     k.tag(k.sword((0.45, -0.45, 1.75), length=1.0, m=blade, rot=(-50, 55, 0), name="hero_sword"), "warrior")
@@ -56,10 +57,10 @@ def build(k):
     b = silk.node_tree.nodes["Principled BSDF"]
     b.inputs["Base Color"].default_value = (0.95, 0.35, 0.05, 1)
     b.inputs["Roughness"].default_value = 0.35
-    b.inputs["Sheen Weight"].default_value = 1.0
+    b.inputs["Sheen Weight"].default_value = 0.3
     silk2 = k.mat("silk2", (0.7, 0.04, 0.06), 0.35)
-    for o in (helix(k, "silk_a", (0, 0, 0), 0.5, 1.4, 1.45, 0.9, 1.3, 0.16, 0.32, silk, phase=0.3),
-              helix(k, "silk_b", (0, 0, 0), 0.6, 1.2, 1.25, 1.9, 0.9, 0.1, 0.22, silk2, phase=2.6)):
+    for o in (helix(k, "silk_a", (0, 0, 0), 0.55, 1.5, 1.5, 0.8, 1.3, 0.3, 0.55, silk, phase=0.3),
+              helix(k, "silk_b", (0, 0, 0), 0.65, 1.3, 1.2, 2.0, 0.9, 0.22, 0.4, silk2, phase=2.6)):
         k.tag(o, "silk")
     # metallic motion arcs: crisp cyan-white smears around the body
     for i, (r, a0, a1_, rot, w) in enumerate(((1.15, -20, 160, (80, 10, 0), 0.07), (1.45, 150, 300, (60, -20, 30), 0.05))):
@@ -79,8 +80,8 @@ def build(k):
     tip.rotation_euler = sp.rotation_euler
     k.tag(tip, "attacker")
     # night camp behind: tents, torches, embers
-    tent = k.kit("krk_war_tent", (-9, 20, 0), face=20, m=k.silhouette_mat("tent_sil", (0.03, 0.025, 0.04)))
-    tents = [tent, k.instance(tent, (2, 24, 0), -15), k.instance(tent, (12, 28, 0), -30), k.instance(tent, (-20, 26, 0), 30)]
+    tent = k.kit("krk_war_tent", (-12, 30, 0), face=20, m=k.silhouette_mat("tent_sil", (0.03, 0.025, 0.04)))
+    tents = [tent, k.instance(tent, (3, 34, 0), -15), k.instance(tent, (15, 38, 0), -30), k.instance(tent, (-26, 36, 0), 30)]
     for t in tents:
         k.tag(t, "camp")
     pole_m = k.mat("pole_m", (0.12, 0.07, 0.03), 0.8)
@@ -90,9 +91,9 @@ def build(k):
         k.tag(pole, "camp"); k.tag(flame, "camp")
     k.tag(a1.embers(k, (-3, 17, 2.5), (9, 3, 2), n=60, seed=3, name="camp_embers", strength=12), "camp")
     # lights: hard cold rim from behind, warm torch key from the side, faint blue fill
-    k.light("AREA", (-1.5, 4.5, 3.0), color=(0.6, 0.75, 1.0), energy=1800, size=1.0, target=(0, 0, 1.3))
-    k.light("SPOT", (3.5, -1.0, 2.6), color=(1.0, 0.55, 0.2), energy=1200, size=0.3, target=(0, 0, 1.2), spot=40)
+    k.light("AREA", (-1.0, 3.5, 3.2), color=(0.6, 0.75, 1.0), energy=500, size=0.6, target=(0, 0, 1.4))   # a2: was 1800, washed ground + silk white
+    k.light("SPOT", (3.5, -1.0, 2.6), color=(1.0, 0.55, 0.2), energy=700, size=0.3, target=(0, 0, 1.3), spot=22)
     k.light("AREA", (2, -5, 2), color=(0.3, 0.4, 0.9), energy=60, size=4, target=(0, 0, 1.2))
-    k.camera((3.3, -5.3, 1.5), (-0.2, 0.3, 1.15), lens=35, roll=6)
+    k.camera((2.5, -3.9, 1.45), (-0.3, 0.3, 1.2), lens=35, roll=6)
     k.post(mist=(8, 30, (0.05, 0.06, 0.14), 0.4), bloom=0.9, bloom_threshold=0.8, posterize=9, ink=0.9, vignette=0.4,
            saturation=1.15)

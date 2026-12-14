@@ -16,9 +16,9 @@ CHECKLIST = [
     dict(item="Warm sodium floodlight on cornices vs cool silver moonlight + faint blue beam", src="lighting", visual=True),
     dict(item="Burnished gold stone, charcoal clouds, silver moon, white flag, deep black", src="palette", visual=True),
 ]
-TARGET_CELL = (6, 4)   # this 4:5-cell sheet is split on a 9:16 grid: (6, 4) spans the moon-behind-spire frames
-VISUAL = {6: "partial: warm sodium floodlight grazes every cornice and bloom reads well; silver moonlight on the stone and blue beam barely visible",
-          7: "partial: burnished gold stone, silver moon, white flag, deep black sky; charcoal clouds too faint to read, spire lit too warm/flat"}
+TARGET_CELL = None
+VISUAL = {6: "partial: warm sodium floodlight grazes every cornice and the bloom reads well; silver moonlight on the stone and the blue beam are barely visible",
+          7: "partial: burnished gold stone, silver moon, white flag and a deep black sky; the charcoal clouds and palm silhouettes vanish into the black, and the spire is lit warm and flat"}
 
 
 def build(k):
@@ -30,9 +30,9 @@ def build(k):
     dark = k.mat_noise("deul_stone", (0.12, 0.11, 0.1), (0.25, 0.23, 0.21), scale=2, rough=0.8, bump=0.6)
     jm = a4.pyramid_roof(k, (0, -6, 0), base=34, h=40, tiers=16, m=stone)
     k.tag(jm, "jagmohan")
-    sp = k.spire((0, 18, 0), h=64, r=12, m=dark, tiers=16)
+    sp = k.spire((0, 18, 0), h=70, r=14, m=dark, tiers=16)  # taller/wider so more of it clears the jagmohan
     k.tag(sp, "shikhara")
-    top = Vector((0, 18, 64 * 0.92 + 12 * 0.35))
+    top = Vector((0, 18, 70 * 0.92 + 14 * 0.35))
     # neel chakra + flag on the summit
     ch = k.torus("neel_chakra", 1.0, 0.12, top + Vector((0, 0, 1.0)), k.mat("chakra_m", (0.5, 0.55, 0.6), rough=0.3, metal=1), rot=(90, 0, 0))
     pole = k.cyl("flagpole", 0.08, 5.0, top + Vector((0, 0, 3.0)), k.mat("pole", (0.3, 0.3, 0.3)))
@@ -58,10 +58,10 @@ def build(k):
     # warm sodium floodlights grazing the cornices from below
     for x in (-14, 0, 14):
         k.light("SPOT", (x, -75, 2), color=(1.0, 0.6, 0.22), energy=300000, size=1, target=(x * 0.4, -6, 34), spot=30, blend=0.5)
-    k.light("SPOT", (0, -60, 2), color=(1.0, 0.62, 0.25), energy=250000, size=1, target=(0, 18, 58), spot=25, blend=0.5)
+    k.light("SPOT", (0, -60, 2), color=(1.0, 0.62, 0.25), energy=250000, size=1, target=(0, 18, 66), spot=25, blend=0.5)
     # cool silver moonlight from behind-left; faint blue beam
     k.sun(azimuth=170, elevation=35, color=(0.6, 0.7, 1.0), strength=0.6)
     k.light("SPOT", (12, 30, 0.5), color=(0.3, 0.5, 1.0), energy=400000, size=0.2, target=(30, 160, 400), spot=3, blend=0.2)
     k.volume_box((120, 120, 220), (0, 60, 110), density=0.0004, color=(0.8, 0.85, 1.0))
-    k.camera(cam, Vector((0, 0, 44)), lens=70)
+    k.camera(cam, Vector((0, 0, 48)), lens=70)
     k.post(bloom=0.6, bloom_threshold=0.9, vignette=0.3, contrast=10)

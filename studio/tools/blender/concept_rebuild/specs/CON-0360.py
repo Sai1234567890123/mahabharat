@@ -15,7 +15,7 @@ CHECKLIST = [
     dict(item="Slightly low dynamic training ring angle", src="camera", cam=dict(z_min=0.9, z_max=1.8, pitch_min=-5, pitch_max=10)),
     dict(item="Classic cel-shaded flat daylight contrast with primary red, clean white wraps, and ochre-yellow walls", src="palette", visual=True),
 ]
-VISUAL = {6: "pending: ready for L4 render"}
+VISUAL = {6: "partial: flat sunny ochre hall, primary-red warrior with ink outline and bold white smear arcs read as cel anime; the white wraps are grey balls and the speed lines render as grey rods, not crisp white strokes"}
 
 
 def build(k):
@@ -80,5 +80,5 @@ def build(k):
         k.tag(ln, "speed_lines")
 
     k.light("AREA", (-2.0, -2.5, 4.5), (1.0, 0.96, 0.88), 1600, 4.0, target=(0.0, 1.4, 1.3))
-    k.camera((-1.3, -4.4, 1.25), (0.2, 1.5, 1.45), lens=32)
+    k.camera((-0.9, -2.7, 1.2), (0.15, 1.5, 1.4), lens=32)
     k.post(posterize=8, ink=0.95, contrast=10, saturation=1.12, vignette=0.15)

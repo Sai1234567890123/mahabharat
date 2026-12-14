@@ -15,7 +15,7 @@ CHECKLIST = [
     dict(item="Eye-level wide arena perspective tracking angle", src="camera", cam=dict(z_min=1.0, z_max=2.4, pitch_min=-6, pitch_max=8)),
     dict(item="Clean paper grey-white tone with black ink lines, pale ice-blue fills, and lavender/magenta accents", src="palette", visual=True),
 ]
-VISUAL = {6: "pending: ready for L4 render"}
+VISUAL = {6: "pass: paper grey-white floor and lavender-grey wall with black ink grid, pale ice-blue hero and dark ink foe, magenta tether and card symbol; crimson slash reads more pink-red than deep crimson, and the ceiling grid bands into noisy ink streaks"}
 
 
 def build(k):
@@ -56,28 +56,28 @@ def build(k):
         k.box("card_in", (0.32, 0.025, 0.50), (0.0, 0.0, 0.0), card_w),
         k.box("card_sym", (0.14, 0.03, 0.14), (0.0, 0.0, 0.0), k.emission("c_mag", (0.92, 0.12, 0.45), 3.0), rot=(0, 45, 0)),
     ], "spinning_card")
-    card.location = (-1.15, -1.8, 1.35)
+    card.location = (-1.25, -0.4, 1.25)
     card.rotation_euler = (math.radians(22), math.radians(-28), math.radians(18))
     card.visible_shadow = False
     k.tag(card, "card_prop")
 
     # Pink energy tether & crimson impact splatter slash
-    pink_em = k.emission("pink_tether", (0.98, 0.28, 0.72), 6.0)
-    teth = A.beam(k, "tether_beam", (-0.8, 2.0, 1.45), (1.0, 2.7, 1.55), 0.028, 0.022, pink_em, seg=10)
+    pink_em = k.emission("pink_tether", (0.98, 0.28, 0.72), 2.5)
+    teth = A.beam(k, "tether_beam", (-0.8, 2.0, 1.45), (1.0, 2.7, 1.55), 0.06, 0.05, pink_em, seg=10)
     k.tag(teth, "tether_fx")
 
-    crim = k.emission("crimson_slash", (0.98, 0.08, 0.18), 8.0)
-    slash = k.smear((0.1, 2.4, 1.5), 1.35, -30, 145, width=0.22, color=(0.98, 0.08, 0.18), strength=8.0, plane_rot=(72, 18, 0), name="imp_slash")
+    crim = k.emission("crimson_slash", (0.98, 0.08, 0.18), 2.5)
+    slash = k.smear((0.1, 2.4, 1.5), 1.35, -30, 145, width=0.3, color=(0.98, 0.08, 0.18), strength=2.5, plane_rot=(72, 18, 0), name="imp_slash")
     k.tag(slash, "impact_slash")
     rnd = random.Random(79)
     for si in range(8):
         ang = 2 * math.pi * si / 8 + rnd.uniform(-0.1, 0.1)
         L = rnd.uniform(0.6, 1.2)
         sp = k.ribbon(f"splat{si}", [(0.1, 2.4, 1.5), (0.1 + math.cos(ang) * L, 2.4 + math.sin(ang) * 0.3, 1.5 + math.sin(ang) * L)],
-                      [0.08, 0.005], crim, up=(0, 1, 0))
+                      [0.14, 0.01], crim, up=(0, 1, 0))
         sp.visible_shadow = False
         k.tag(sp, "impact_slash")
 
     k.light("AREA", (-3.0, -3.5, 6.0), (0.95, 0.96, 1.0), 1200, 5.0, target=(0.0, 2.4, 1.2))
-    k.camera((-0.8, -5.5, 1.5), (0.2, 4.0, 1.6), lens=28)
+    k.camera((-0.3, -2.6, 1.5), (0.1, 3.0, 1.45), lens=28)
     k.post(posterize=6, ink=1.0, contrast=12, saturation=1.1, vignette=0.1)

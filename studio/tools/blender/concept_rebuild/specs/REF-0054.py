@@ -14,7 +14,10 @@ CHECKLIST = [
     dict(item="Stormy overcast amber sky into blinding warm radial backlight", src="lighting", visual=True),
     dict(item="Dusty ochre, bronze-brown, vermilion, saffron-gold, white-gold highlights", src="palette", visual=True),
 ]
-VISUAL = {6: "pending", 7: "pending"}
+VISUAL = {
+    6: 'pass: amber sky with dark cloud masses opening into a blinding radial gold backlight behind Krishna',
+    7: 'pass: ochre ground, bronze-brown silhouettes, vermilion banners, saffron-gold and white-gold rays',
+}
 
 
 def build(k):

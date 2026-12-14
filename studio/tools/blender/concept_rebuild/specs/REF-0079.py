@@ -20,11 +20,11 @@ CHECKLIST = [
     dict(item="Dark smoky arena, amber left glow, cyan-white bursts; charcoal/brown/olive/crimson/cyan palette",
          src="lighting / palette", visual=True),
 ]
-TARGET_CELL = (0, 7)
+TARGET_CELL = None
 VISUAL = {
-    7: "partial: preview 2 read too bright (cyan point light washed the floor, flash and speed lines too big); lights, "
-       "flash and lines cut after it, not re-rendered. Amber left door, brown dust band, cyan bolts and crimson cape "
-       "are there; Bhima is an Arjuna-rig proxy (no Bhima rig)",
+    7: "fail: dark arena, amber left doorway, cyan bolts and white strike flash are present, but posterize turns the lit dust "
+       "into big khaki/teal bands, the speed lines read as grey poles, and the Bhima proxy (Arjuna rig) is too small to read; "
+       "the foe is a dark olive silhouette at lower left",
 }
 
 
@@ -40,12 +40,12 @@ def build(k):
     k.box("wall", (40, 2, 18), (0, 22, 9), stone)
     for x in (-8, 4, 12):
         k.pillar((x, 18, 0), h=16, r=0.9, m=stone, name=f"pillar{x}")
-    door = _s2.card(k, "doorway", (-6.5, 20.8, 3.5), (3.2, 7.0), (1.0, 0.55, 0.15), strength=12.0)
+    door = _s2.card(k, "doorway", (-6.5, 20.8, 4.25), (4.2, 8.5), (1.0, 0.55, 0.15), strength=12.0)
     k.tag(door, "doorway")
     k.light("AREA", (-6.5, 19.5, 3.5), color=(1.0, 0.55, 0.18), energy=2500, size=4, target=(0, 0, 1))
     # brown dust cloud rolling through the upper frame and around the impact
     dust = _s2.solid_clouds(k, (0, 15, 12.5), (9, 2, 2.5), n=16, r=(2, 3.5), c1=(0.22, 0.14, 0.08), c2=(0.45, 0.3, 0.17),
-                            seed=3, name="dust_hi", emit=0.2)
+                            seed=3, name="dust_hi", emit=0.08)
     dust2 = _s2.solid_clouds(k, (3.2, 5, 0.4), (2.5, 1, 0.4), n=9, r=(0.8, 1.4), c1=(0.25, 0.16, 0.09),
                              c2=(0.5, 0.33, 0.18), seed=5, name="dust_lo", emit=0.35)
     _s2.tag_all(k, [dust, dust2], "dust")
@@ -62,7 +62,7 @@ def build(k):
     k.tag(cp, "hero")
     # Kaurava foe knocked tumbling past the lens (kit soldier, olive armour)
     olive = k.mat("olive_m", (0.32, 0.33, 0.2), 0.45, metal=0.5)
-    foe = k.kit("krk_kaurava_soldier", (-1.4, -2.2, 0.6), face=20, scale=0.9, m=olive)
+    foe = k.kit("krk_kaurava_soldier", (-1.2, -2.8, 0.7), face=20, scale=0.9, m=olive)
     foe.rotation_euler = (math.radians(15), math.radians(62), math.radians(30))
     k.tag(foe, "foe")
     # cyan astra lightning arcing off the impact, white strike flash and speed lines
@@ -70,7 +70,7 @@ def build(k):
     L = _s2.bolt(k, (2.8, 4.5, 6.5), (0.6, 3.2, 0.1), 10, 0.5, cy, 1, "bolt_a", w=0.22, branches=3)
     L += _s2.bolt(k, (-3, 4, 0.2), (3.5, 4.5, 0.5), 12, 0.6, cy, 2, "bolt_b", w=0.18, branches=2)
     _s2.tag_all(k, L, "lightning")
-    k.light("POINT", (1.0, 1.5, 1.5), color=(0.5, 0.95, 1.0), energy=250, size=0.5)
+    k.light("POINT", (1.0, 1.5, 1.5), color=(0.5, 0.95, 1.0), energy=120, size=0.5)
     fl = k.sphere("strike_flash", 0.45, tuple(top + Vector((0, -0.3, 0))), k.glow_falloff("flash_m", (1, 1, 1), 12, 1.5))
     k.tag(fl, "flash")
     sp = _s2.streaks(k, (0.6, 2.6, 3.8), (1.6, 0.3, 2.0), 18, (0, 0, -1), 4.0, (1, 1, 1), 8.0, seed=7,

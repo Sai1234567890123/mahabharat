@@ -1092,3 +1092,322 @@ def place_baked(meshes, loc, face=0.0, name="baked", scale=1.0):
     root.rotation_euler = (0, 0, math.radians(face))
     root.scale = (scale, scale, scale)
     return root
+
+
+# ---------------------------------------------------------------------------------------------- wave 15 helpers
+def register_namaste(k):
+    """(copied from _agent5.register_poses3) 'namaste' pose: palms pressed before the chest, head slightly bowed"""
+
+    def namaste(h):
+        from moves import arm
+        for s in "LR":
+            arm(h, s, (0.3, -0.35, -0.88), (-0.62, -0.55, 0.55), (-0.25, -0.3, 0.92))
+        h.fingers("L", 5); h.fingers("R", 5)
+        h.turn("head", "X", 10)
+
+    k.POSES["namaste"] = namaste
+
+
+def no_hero_subsurf():
+    """(copied from _agent5) drop hero render subsurf to save RAM"""
+    import bpy
+    for o in bpy.data.objects:
+        for md in getattr(o, "modifiers", []):
+            if md.type == "SUBSURF" and o.name.split("_")[0] in ("ARJUNA", "KARNA", "KRISHNA"):
+                md.render_levels = 0
+
+
+# ---------------------------------------------------------------------------------------------- wave 18 helpers
+def wire_box(k, name, size, loc, m, thick=0.02, rot=(0, 0, 0)):
+    """wireframe cube (rig control box / bounding-box gizmo): a box with a Wireframe modifier, applied"""
+    import bpy
+    o = k.box(name, size, loc, m, rot=rot)
+    md = o.modifiers.new("wire", "WIREFRAME")
+    md.thickness = thick
+    md.use_replace = True
+    o.visible_shadow = False
+    return o
+
+
+def axis_locator(k, loc, size=0.3, w=0.012, name="locator"):
+    """RGB tri-axis empty drawn as three thin emissive bars (red X, green Y, blue Z), one mesh"""
+    P = []
+    for i, (ax, col) in enumerate((((1, 0, 0), (1.0, 0.1, 0.1)), ((0, 1, 0), (0.2, 1.0, 0.2)), ((0, 0, 1), (0.2, 0.4, 1.0)))):
+        sz = [w, w, w]
+        sz[i] = size
+        c = [loc[j] + ax[j] * size / 2 for j in range(3)]
+        P.append(k.box(f"{name}{i}", tuple(sz), tuple(c), k.emission(f"{name}_m{i}", col, 2.0)))
+    o = k.join(P, name)
+    o.visible_shadow = False
+    return o
+
+
+def line_bar(k, p0, p1, w, m, name="line"):
+    """thin square bar from p0 to p1 (vector / constraint lines)"""
+    p0, p1 = Vector(p0), Vector(p1)
+    d = p1 - p0
+    o = k.box(name, (w, w, d.length), (0, 0, 0), m)
+    o.rotation_euler = d.to_track_quat("Z", "Y").to_euler()
+    o.location = (p0 + p1) / 2
+    o.visible_shadow = False
+    return o
+
+
+def ring_halo(k, center, face_to, radii=((4.6, 0.09), (5.3, 0.05), (6.1, 0.12), (3.9, 0.04)), color=(1.0, 0.82, 0.42),
+              strength=2.4, rays=24, ray_r=6.3, ray_len=(3.6, 2.4), ray_w=0.07, name="halo"):
+    """thin emissive rings + ray spokes facing face_to (a face-on k.halo renders as a solid disc). Returns objects."""
+    from mathutils import Vector
+    hc = Vector(center)
+    q = (Vector(face_to) - hc).to_track_quat("Z", "Y")
+    hm = k.emission(name + "_m", color, strength)
+    out = []
+    for i, (R, w) in enumerate(radii):
+        t = k.torus(f"{name}_ring{i}", R, w, (0, 0, 0), hm, seg=96, minor=6)
+        t.rotation_euler = q.to_euler()
+        t.location = hc
+        out.append(t)
+    for i in range(rays):
+        a = 2 * math.pi * i / rays
+        L = ray_len[i % 2]
+        d = q @ Vector((math.cos(a), math.sin(a), 0))
+        b = k.box(f"{name}_ray{i}", (ray_w, ray_w, L), tuple(hc + d * (ray_r + L / 2)), hm)
+        b.rotation_euler = d.to_track_quat("Z", "Y").to_euler()
+        out.append(b)
+    return out
+
+
+# ------------------------------------------------------------------ redo helpers (a4, 14 Dec)
+def hollow_tube(k, y0, y1, r, m, center=(0.0, 1.5), sx=1.2, rings=28, seg=56, rough=0.28, mouth=0.35, seed=0,
+                name="hollow", furrow=0.0):
+    """open hollow trunk along +Y from y0 to y1: noisy, gnarled wall (radius r, x stretched by sx), ragged flared
+    mouth at y1. Seen from inside it frames the view out of the mouth. Smooth-shaded, no faceted ribs."""
+    import bmesh
+    from mathutils import noise
+    rnd = random.Random(seed)
+    off = Vector((rnd.uniform(0, 50), rnd.uniform(0, 50), rnd.uniform(0, 50)))
+    bm = bmesh.new()
+    grid = []
+    for i in range(rings + 1):
+        t = i / rings
+        y = y0 + (y1 - y0) * t
+        row = []
+        for j in range(seg):
+            a = 2 * math.pi * j / seg
+            p = Vector((math.cos(a) * 1.6, y * 0.35, math.sin(a) * 1.6)) + off
+            n = noise.noise(p) * rough + noise.noise(p * 3.1) * rough * 0.35
+            if furrow:  # bark furrows running along the trunk
+                n += furrow * noise.noise(Vector((math.cos(a) * 7.0, y * 0.45, math.sin(a) * 7.0)) + off)
+            flare = mouth * (t ** 6) * (1.0 + 0.8 * noise.noise(p * 2.0))
+            rr = r * (1.0 + n + flare)
+            row.append(bm.verts.new((center[0] + math.cos(a) * rr * sx, y, center[1] + math.sin(a) * rr)))
+        grid.append(row)
+    for i in range(rings):
+        for j in range(seg):
+            bm.faces.new((grid[i][j], grid[i][(j + 1) % seg], grid[i + 1][(j + 1) % seg], grid[i + 1][j]))
+    return k.mesh_obj(name, bm, m, smooth=True)
+
+
+def gobo_mat(name, color=(0.04, 0.08, 0.03), scale=0.25, hole=0.55):
+    """leaf-canopy gobo: opaque where noise is high, fully transparent in the gaps (dappled sun through leaves)"""
+    import bpy
+    m = bpy.data.materials.new(name)
+    nt = m.node_tree
+    nt.nodes.clear()
+    out = nt.nodes.new("ShaderNodeOutputMaterial")
+    b = nt.nodes.new("ShaderNodeBsdfDiffuse")
+    b.inputs["Color"].default_value = (*color, 1)
+    tr = nt.nodes.new("ShaderNodeBsdfTransparent")
+    mx = nt.nodes.new("ShaderNodeMixShader")
+    tc = nt.nodes.new("ShaderNodeTexCoord")
+    nz = nt.nodes.new("ShaderNodeTexNoise")
+    nz.inputs["Scale"].default_value = scale
+    nz.inputs["Detail"].default_value = 8.0
+    r = nt.nodes.new("ShaderNodeValToRGB")
+    r.color_ramp.interpolation = "CONSTANT"
+    r.color_ramp.elements[1].position = hole
+    r.color_ramp.elements[0].color = (1, 1, 1, 1)   # gaps: transparent
+    r.color_ramp.elements[1].color = (0, 0, 0, 1)   # leaves: opaque
+    nt.links.new(tc.outputs["Object"], nz.inputs["Vector"])
+    nt.links.new(nz.outputs["Fac"], r.inputs["Fac"])
+    nt.links.new(r.outputs["Color"], mx.inputs[0])
+    nt.links.new(b.outputs[0], mx.inputs[1])
+    nt.links.new(tr.outputs[0], mx.inputs[2])
+    nt.links.new(mx.outputs[0], out.inputs["Surface"])
+    return m
+
+
+def caustic_mat(name, deep=(0.05, 0.35, 0.40), line=(0.75, 1.0, 0.92), strength=3.0, scale=1.2, width=0.06):
+    """water surface seen from below: teal base with bright Voronoi caustic web (emission on the cell edges)"""
+    import bpy
+    m = bpy.data.materials.new(name)
+    nt = m.node_tree
+    nt.nodes.clear()
+    out = nt.nodes.new("ShaderNodeOutputMaterial")
+    tc = nt.nodes.new("ShaderNodeTexCoord")
+    v = nt.nodes.new("ShaderNodeTexVoronoi")
+    v.feature = "DISTANCE_TO_EDGE"
+    v.inputs["Scale"].default_value = scale
+    r = nt.nodes.new("ShaderNodeValToRGB")
+    r.color_ramp.elements[0].position = 0.0
+    r.color_ramp.elements[1].position = width
+    r.color_ramp.elements[0].color = (*line, 1)
+    r.color_ramp.elements[1].color = (*deep, 1)
+    em = nt.nodes.new("ShaderNodeEmission")
+    em.inputs["Strength"].default_value = strength
+    nt.links.new(tc.outputs["Object"], v.inputs["Vector"])
+    nt.links.new(v.outputs["Distance"], r.inputs["Fac"])
+    nt.links.new(r.outputs["Color"], em.inputs["Color"])
+    nt.links.new(em.outputs[0], out.inputs["Surface"])
+    return m
+
+
+def fire_trail(k, pts, width, seed=0, name="fire", strength=(5.0, 3.2, 1.8), fade=True, up=(0, 1, 0)):
+    """torch-swing fire trail: many short overlapping flame licks along pts (yellow core, orange, deep red edge),
+    alpha-blended plain emission (no white glow_falloff rims), thinning and dimming toward the old end (pts[0])"""
+    rnd = random.Random(seed)
+    P = [Vector(p) for p in pts]
+    layers = (((1.0, 0.78, 0.32), strength[0], 0.85, 0.3), ((1.0, 0.42, 0.06), strength[1], 0.55, 0.65),
+              ((0.75, 0.12, 0.02), strength[2], 0.3, 1.0))
+    mats = [k.emission(f"{name}_m{i}", c, s, alpha=a) for i, (c, s, a, _) in enumerate(layers)]
+    out = []
+    n = len(P)
+    for i in range(1, n - 1):   # each lick spans its neighbours, so licks overlap into one continuous trail
+        t = i / (n - 1) if fade else 1.0
+        a, c, b = P[i - 1], P[i], P[i + 1]
+        for li, (_, _, _, ws) in enumerate(layers):
+            w = width * ws * (0.25 + 0.75 * t) * rnd.uniform(0.85, 1.1)
+            jit = Vector([rnd.uniform(-0.015, 0.015) for _ in range(3)])
+            o = k.ribbon(f"{name}_{i}_{li}", [a, c + jit, b], [w * 0.7, w, w * 0.7], mats[li], up=up)
+            o.visible_shadow = False
+            out.append(o)
+    return out
+
+
+def dragon(k, loc, s, body_m, wing_m, bone_m=None, rot=(0, 0, 0), name="dragon", wing_up=35.0, jaw=25.0):
+    """winged dragon from primitives, head toward local -Y: chain-of-spheres S-curved neck, horned head with open jaw,
+    tapering tail, bat wings (finger spars + triangle-fan membrane) raised by wing_up deg, tucked hind legs.
+    Returns one joined object (mesh transformed in place, so it rotates about loc)."""
+    import bmesh
+    from mathutils import Euler, Matrix
+    bone_m = bone_m or body_m
+    V = Vector
+    P = [k.sphere(name + "_body", 1.0, (0, 0, 0), body_m, seg=24, scale=(0.75 * s, 1.7 * s, 0.7 * s))]
+    # neck: S-curve forward and down to the head
+    neck = [V((0, -1.3, 0.25)), V((0, -2.0, 0.65)), V((0, -2.7, 0.7)), V((0, -3.3, 0.35)), V((0, -3.7, -0.1))]
+    for i in range(16):
+        t = i / 15
+        seg = min(int(t * 4), 3)
+        f = t * 4 - seg
+        p = neck[seg].lerp(neck[seg + 1], f)
+        P.append(k.sphere(f"{name}_n{i}", 0.42 * s * (1 - 0.45 * t), tuple(p * s), body_m, seg=14))
+    hp = neck[-1] + V((0, -0.45, -0.1))
+    P.append(k.sphere(name + "_skull", 0.36 * s, tuple(hp * s), body_m, seg=16, scale=(0.85, 1.5, 0.7)))
+    jw = k.box(name + "_jaw", (0.4 * s, 0.85 * s, 0.12 * s), (0, 0, 0), body_m)
+    jw.data.transform(Matrix.Translation((0, -0.42 * s, 0)))
+    jw.rotation_euler = (math.radians(jaw), 0, 0)
+    jw.location = tuple((hp + V((0, 0.15, -0.22))) * s)
+    P.append(jw)
+    for sx in (-1, 1):
+        hn = k.cyl(f"{name}_horn{sx}", 0.09 * s, 0.9 * s, (0, 0, 0), bone_m, seg=8, r2=0.0)
+        hn.rotation_euler = V((sx * 0.35, 0.9, 0.5)).to_track_quat("Z", "Y").to_euler()
+        hn.location = tuple((hp + V((sx * 0.18, 0.3, 0.18))) * s)
+        P.append(hn)
+    # tail
+    tail = [V((0, 1.5, 0.0)), V((0, 2.8, 0.3)), V((0.4, 4.0, 0.9)), V((1.1, 4.8, 0.7)), V((1.5, 5.4, 0.1))]
+    for i in range(22):
+        t = i / 21
+        seg = min(int(t * 4), 3)
+        f = t * 4 - seg
+        p = tail[seg].lerp(tail[seg + 1], f)
+        P.append(k.sphere(f"{name}_t{i}", 0.5 * s * (1 - 0.85 * t) + 0.03 * s, tuple(p * s), body_m, seg=12))
+    # hind legs tucked back
+    for sx in (-1, 1):
+        P.append(k.sphere(f"{name}_thigh{sx}", 0.38 * s, (sx * 0.55 * s, 0.9 * s, -0.35 * s), body_m, seg=14, scale=(0.8, 1.3, 1.0)))
+        P.append(k.cyl(f"{name}_shin{sx}", 0.14 * s, 1.0 * s, (sx * 0.6 * s, 1.1 * s, -0.5 * s), body_m, seg=10, r2=0.07 * s,
+                       rot=(-120, 0, 0)))
+    # wings: shoulder, 3 finger tips, trailing hip point; membrane as triangle fan
+    wl = math.radians(wing_up)
+    for sx in (-1, 1):
+        sh = V((sx * 0.55, -0.9, 0.45))
+        elbow = sh + V((sx * 2.0 * math.cos(wl), 0.5, 2.0 * math.sin(wl)))
+        tips = [elbow + V((sx * 2.4 * math.cos(wl * 1.2), -1.1, 2.4 * math.sin(wl * 1.2))),
+                elbow + V((sx * 3.4 * math.cos(wl * 0.8), 0.4, 3.4 * math.sin(wl * 0.8))),
+                elbow + V((sx * 3.0 * math.cos(wl * 0.3), 1.9, 3.0 * math.sin(wl * 0.3))),
+                elbow + V((sx * 1.8 * math.cos(-wl * 0.2), 2.9, 1.8 * math.sin(-wl * 0.2)))]
+        hip = V((sx * 0.5, 1.2, 0.2))
+        import _agent5 as a5
+        P.append(a5.beam(k, f"{name}_arm{sx}", tuple(sh * s), tuple(elbow * s), 0.16 * s, 0.11 * s, bone_m, seg=10))
+        P.append(k.sphere(f"{name}_elbow{sx}", 0.13 * s, tuple(elbow * s), bone_m, seg=10))
+        for j, tp in enumerate(tips):
+            P.append(a5.beam(k, f"{name}_finger{sx}{j}", tuple(elbow * s), tuple(tp * s), 0.08 * s, 0.02 * s, bone_m, seg=8))
+        bm = bmesh.new()
+        pts = [sh, elbow] + tips + [hip]
+        vs = [bm.verts.new(tuple(p * s)) for p in pts]
+        # fan around the elbow between consecutive tips, plus shoulder-elbow-first tip and last tip-hip-shoulder
+        bm.faces.new((vs[0], vs[1], vs[2]))
+        for j in range(2, 5):
+            mid = (pts[j] + pts[j + 1]) / 2
+            sag = pts[1].lerp(mid, 0.82)     # scalloped trailing edge between fingers
+            vm = bm.verts.new(tuple(sag * s))
+            bm.faces.new((vs[1], vs[j], vm))
+            bm.faces.new((vs[1], vm, vs[j + 1]))
+        bm.faces.new((vs[1], vs[5], vs[6]))
+        bm.faces.new((vs[1], vs[6], vs[0]))
+        P.append(k.mesh_obj(f"{name}_wing{sx}", bm, wing_m, smooth=True))   # (join drops modifiers: single-sided)
+    o = k.join(P, name)
+    o.data.transform(Euler(tuple(math.radians(a) for a in rot)).to_matrix().to_4x4())
+    o.data.transform(Matrix.Translation(V(loc)))
+    return o
+
+
+def crag_peak(k, loc, r, h, m, seed=0, name="peak", jag=0.18, lean=(0.0, 0.0)):
+    """jagged mountain peak: a dense sphere remapped into a cone (base radius r at loc.z, apex at loc.z + h) with ridged
+    noise pushed along the radius, so it reads as a sharp crag rather than a dome or a faceted crystal"""
+    import bmesh
+    from mathutils import noise
+    bm = bmesh.new()
+    bmesh.ops.create_icosphere(bm, subdivisions=5, radius=1.0)
+    off = Vector((seed * 7.31, seed * 3.17, seed * 1.93))
+    for v in bm.verts:
+        t = (v.co.z + 1.0) / 2.0                      # 0 base .. 1 apex
+        d = Vector((v.co.x, v.co.y, 0.0))
+        if d.length > 1e-6:
+            d.normalize()
+        rad = r * (1.0 - t) ** 1.15
+        n = noise.noise(v.co * 2.2 + off) * 0.6 + noise.noise(v.co * 6.0 + off) * 0.25
+        rad *= 1.0 + jag * n * 2.0
+        v.co = Vector((d.x * rad + lean[0] * t * h, d.y * rad + lean[1] * t * h, t * h + jag * h * 0.15 * n))
+    o = k.mesh_obj(name, bm, m, smooth=False)
+    o.location = loc
+    return o
+
+
+def rim_mat(name, body=(0.03, 0.02, 0.035), rim=(1.0, 0.3, 0.06), strength=6.0, power=3.0, rough=0.7):
+    """opaque dark body with an emissive Fresnel contour rim (silhouette lit from inside its edges, solid for the ID pass)"""
+    import bpy
+    m = bpy.data.materials.new(name)
+    nt = m.node_tree
+    nt.nodes.clear()
+    out = nt.nodes.new("ShaderNodeOutputMaterial")
+    bs = nt.nodes.new("ShaderNodeBsdfPrincipled")
+    bs.inputs["Base Color"].default_value = (*body[:3], 1)
+    bs.inputs["Roughness"].default_value = rough
+    lw = nt.nodes.new("ShaderNodeLayerWeight"); lw.inputs["Blend"].default_value = 0.5
+    pw = nt.nodes.new("ShaderNodeMath"); pw.operation = "POWER"; pw.inputs[1].default_value = power
+    nt.links.new(lw.outputs["Facing"], pw.inputs[0])     # Facing = 0 toward the camera, 1 at grazing edges
+    em = nt.nodes.new("ShaderNodeEmission")
+    em.inputs["Color"].default_value = (*rim[:3], 1); em.inputs["Strength"].default_value = strength
+    mix = nt.nodes.new("ShaderNodeMixShader")
+    nt.links.new(pw.outputs[0], mix.inputs[0]); nt.links.new(bs.outputs[0], mix.inputs[1]); nt.links.new(em.outputs[0], mix.inputs[2])
+    nt.links.new(mix.outputs[0], out.inputs["Surface"])
+    return m
+
+
+def cam_space_pt(cam_loc, look_at, sx, sy, d, lens=24.0, aspect=16 / 9):
+    """world point at depth d in front of a camera whose screen spans sx, sy in -1..1 (sensor 36 mm wide)"""
+    c, t = Vector(cam_loc), Vector(look_at)
+    f = (t - c).normalized()
+    r = f.cross(Vector((0, 0, 1))).normalized()
+    u = r.cross(f).normalized()
+    hw = 18.0 / lens
+    return c + f * d + r * (sx * hw * d) + u * (sy * hw / aspect * d)

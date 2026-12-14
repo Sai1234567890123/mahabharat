@@ -15,7 +15,7 @@ CHECKLIST = [
     dict(item="Eye-level / slightly low heroic", src="camera_angle", cam=dict(pitch_min=-5, pitch_max=15)),
     dict(item="Blazing golden sunset key, sapphire skin, brass gold, ochre dust, charcoal shadows; photoreal", src="lighting / palette", visual=True),
 ]
-VISUAL = {6: "pending"}
+VISUAL = {6: "partial: golden sunset key, charcoal shadows and crimson banners read, but Krishna's skin is warm brown, not sapphire, the sun bloom is a dull ochre wash and the conch is a glowing white blob"}
 
 
 def build(k):

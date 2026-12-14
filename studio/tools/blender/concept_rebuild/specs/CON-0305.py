@@ -17,14 +17,14 @@ CHECKLIST = [
     dict(item="Eye-level close-up portrait lens with shallow depth of field", src="camera_plan / style", cam=dict(lens_min=55, dof=True)),
     dict(item="Warm skin peach-amber vs. cool desaturated ice-cyan/silver forest mist and subtle warm bokeh flecks", src="lighting_plan / style", visual=True),
 ]
-VISUAL = {4: "pending: ready for L4 render"}
+VISUAL = {4: "partial: warm peach skin key against cool slate-cyan haze with warm orange bokeh reads well; forest trunks blur to near-flat haze, and the arjuna rig wears a silver crown although the text asks for an uncrowned youth"}
 
 
 def build(k):
     import _agent4 as a4
     rnd = random.Random(305)
     k.render_setup(samples=24, style="photoreal", exposure=0.15)
-    k.world_sky(zenith=(0.24, 0.44, 0.56), horizon=(0.68, 0.86, 0.92), ground=(0.12, 0.22, 0.28), strength=1.4)
+    k.world_sky(zenith=(0.24, 0.44, 0.56), horizon=(0.5, 0.7, 0.78), ground=(0.08, 0.16, 0.2), strength=0.75)
     k.sun(azimuth=155, elevation=25, color=(0.7, 0.92, 1.0), strength=1.6, angle=30)
     # misty cool-cyan woodland trees & warm distant foliage bokeh
     bark_m = k.mat_noise("cool_bark", (0.08, 0.14, 0.18), (0.16, 0.26, 0.32), scale=2.0, rough=0.9)
@@ -36,10 +36,10 @@ def build(k):
     for o in forest:
         k.tag(o, "forest")
     # bright cool ice-cyan mist planes + subtle warm amber out-of-focus bokeh dots
-    mist_m = k.glow_falloff("ice_cyan_mist", (0.62, 0.88, 0.96), 2.2, 1.4)
+    mist_m = k.glow_falloff("ice_cyan_mist", (0.5, 0.78, 0.88), 0.9, 1.4)
     mg = [
         k.disc("mist_wall_1", 6.5, (0.0, 4.5, 1.6), mist_m, rot=(90, 0, 0), seg=28),
-        k.motes((0.0, 3.8, 1.6), (2.4, 1.5, 1.2), n=45, r=(0.018, 0.04), color=(1.0, 0.58, 0.22), strength=5.0, seed=305),
+        k.motes((0.0, 3.8, 1.6), (2.4, 1.5, 1.2), n=70, r=(0.025, 0.06), color=(1.0, 0.55, 0.2), strength=6.0, seed=305),
     ]
     for o in mg:
         o.visible_shadow = False
@@ -50,5 +50,5 @@ def build(k):
     # soft warm peach-amber frontal key light on face
     k.light("AREA", (-0.75, -1.25, face.z + 0.15), color=(1.0, 0.78, 0.58), energy=85, size=1.0, target=face)
     k.light("AREA", (0.85, 0.8, face.z + 0.25), color=(0.55, 0.88, 1.0), energy=110, size=1.4, target=face)
-    k.camera((0.12, -1.15, face.z - 0.03), (0.0, 0.0, face.z - 0.02), lens=65, dof_target=face, fstop=2.2)
-    k.post(mist=(2.5, 14.0, (0.62, 0.84, 0.9), 0.58), bloom=0.45, bloom_threshold=1.1, vignette=0.3, contrast=6, saturation=1.08)
+    k.camera((0.15, -2.0, face.z - 0.08), (0.0, 0.0, face.z - 0.12), lens=65, dof_target=face, fstop=2.2)
+    k.post(mist=(3.0, 14.0, (0.5, 0.72, 0.8), 0.5), bloom=0.45, bloom_threshold=1.1, vignette=0.3, contrast=6, saturation=1.08)

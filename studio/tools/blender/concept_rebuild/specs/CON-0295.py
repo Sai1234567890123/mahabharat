@@ -18,7 +18,7 @@ CHECKLIST = [
     dict(item="Elevated wide aerial drone pullback perspective", src="camera_plan", cam=dict(z_min=8.0, lens_max=32)),
     dict(item="Soft overcast monsoon skylight with pale granite cream, charcoal rock striations, deep emerald canopy, and slate-silver clouds", src="lighting_plan", visual=True),
 ]
-VISUAL = {5: "pending: ready for L4 render"}
+VISUAL = {5: "partial: soft overcast light, pale cream ledge, emerald canopy and grey sky read; monolith is uniform grey with no visible charcoal streaks and the sky is flat, no slate cloud forms"}
 
 
 def build(k):
@@ -42,18 +42,19 @@ def build(k):
     # colossal rounded granite batholith monolith with vertical water streaks (axis_scale Z stretch)
     mono_m = k.mat_noise("batholith_granite", (0.12, 0.11, 0.11), (0.48, 0.44, 0.39), scale=0.15, rough=0.68, bump=0.75)
     mono = [
-        k.sphere("monolith_dome", 22.0, (4.0, 56.0, -4.0), mono_m, seg=36, scale=(1.45, 1.0, 1.35)),
-        k.sphere("monolith_shoulder", 14.0, (-16.0, 58.0, -9.0), mono_m, seg=24, scale=(1.2, 1.0, 0.9)),
+        k.sphere("monolith_dome", 22.0, (4.0, 56.0, -8.0), mono_m, seg=36, scale=(1.45, 1.0, 1.35)),
+        k.sphere("monolith_shoulder", 14.0, (-16.0, 58.0, -12.0), mono_m, seg=24, scale=(1.2, 1.0, 0.9)),
     ]
     for o in mono:
         k.displace(o, strength=1.2, size=4.0, seed=295)
         k.tag(o, "monolith")
     # pale granite foreground ledge
     pale_m = k.mat_noise("pale_granite", (0.48, 0.45, 0.4), (0.72, 0.68, 0.6), scale=0.6, rough=0.75, bump=0.5)
-    ledge = k.sphere("fg_granite_ledge", 7.5, (-3.5, 2.5, -2.2), pale_m, seg=24, scale=(1.5, 1.1, 0.4))
-    k.displace(ledge, strength=0.35, size=1.4, seed=9)
+    import _agent4 as a4
+    ledge = a4.rock_mass(k, "fg_granite_ledge", (-3.0, -3.5, 1.6), (10.0, 7.0, 3.0), pale_m, disp=0.25, size=1.4,
+                         seed=9, seg=48, flat_top=0.7)
     k.tag(ledge, "ledge")
-    # tiny lone figure standing on the pale granite ledge
-    k.hero("arjuna", (-3.2, 2.2, 0.65), 140, "stand", scale=1.0, tag_name="figure")
-    k.camera((-7.5, -12.5, 10.5), (0.5, 38.0, 4.5), lens=24)
+    # tiny lone figure standing on the pale granite ledge (ledge crown ~z 3.7)
+    k.hero("arjuna", (-1.5, -2.0, 3.7), 150, "stand", scale=1.0, tag_name="figure")
+    k.camera((-7.5, -15.0, 10.5), (0.5, 38.0, 0.0), lens=24)
     k.post(mist=(28, 150, (0.64, 0.68, 0.72), 0.48), bloom=0.2, bloom_threshold=1.3, vignette=0.22, contrast=8, saturation=1.08)

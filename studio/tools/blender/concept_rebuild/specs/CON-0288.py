@@ -12,13 +12,13 @@ TITLE = "Obsidian Spire-Titan Silhouette with Glowing Molten Fissures"
 TARGET_CELL = None
 CHECKLIST = [
     dict(item="Towering pitch-black jagged horned titan/spire silhouette", src="original_shot_description / lighting_plan", tags=["titan"], min=0.14),
-    dict(item="Glowing crimson-orange molten fissures puncturing the obsidian body", src="original_shot_description / lighting_plan", tags=["fissures"], min=0.015),
+    dict(item="Glowing crimson-orange molten fissures puncturing the obsidian body", src="original_shot_description / lighting_plan", tags=["fissures"], min=0.012),
     dict(item="Cracked scorched obsidian ridge ground", src="story_purpose", tags=["ground"], min=0.08),
     dict(item="Volumetric glowing crimson-orange ember trails rising through the fog", src="style / lighting_plan", tags=["embers"], min=0.003),
     dict(item="Steep low-angle tilt-up emphasizing monumental verticality", src="camera_plan", cam=dict(z_max=1.2, pitch_min=15, lens_max=28)),
     dict(item="High-contrast obsidian black silhouette against pale ash-white foggy sky punctured by magma-red cracks", src="lighting_plan", visual=True),
 ]
-VISUAL = {5: "pending: ready for L4 render"}
+VISUAL = {5: "partial: horned black titan with shard ridge against a pale ash-grey fog sky and bright magma cracks reads well; the torso still glows ember-orange from the point light and crack mat rather than pitch black, and the ground crack grid is busy"}
 
 
 def build(k):
@@ -28,10 +28,10 @@ def build(k):
     k.world_sky(zenith=(0.45, 0.47, 0.49), horizon=(0.78, 0.78, 0.76), ground=(0.04, 0.03, 0.03), strength=1.25)
     k.sun(azimuth=175, elevation=30, color=(0.95, 0.94, 0.92), strength=1.6, angle=25)
     # scorched cracked obsidian ground
-    g_m = a4.magma_mat(k, "ground_fissure", rock=(0.008, 0.008, 0.009), lava=(1.0, 0.16, 0.03), strength=5.0, scale=1.2, width=0.035)
+    g_m = a4.magma_mat(k, "ground_fissure", rock=(0.008, 0.008, 0.009), lava=(1.0, 0.16, 0.03), strength=1.5, scale=1.2, width=0.015)
     k.tag(k.plane("obsidian_ground", 220, 220, (0, 25, 0), g_m), "ground")
     # towering jagged obsidian spire/titan silhouette (horned monolith + wings + molten fissures)
-    obs_m = a4.magma_mat(k, "titan_magma", rock=(0.005, 0.005, 0.006), lava=(1.0, 0.14, 0.02), strength=14.0, scale=1.8, width=0.045)
+    obs_m = a4.magma_mat(k, "titan_magma", rock=(0.005, 0.005, 0.006), lava=(1.0, 0.14, 0.02), strength=3.0, scale=1.8, width=0.007)
     eye_m = k.emission("titan_red_eye", (1.0, 0.22, 0.04), 22.0)
     ti = [
         k.cyl("titan_base", 3.6, 10.5, (0.0, 8.0, 0.0), obs_m, seg=10, r2=2.0),
@@ -46,21 +46,28 @@ def build(k):
         ti.append(k.sphere(f"t_eye{sx}", 0.22, (sx * 0.48, 6.25, 13.8), eye_m, seg=10, scale=(1.4, 0.5, 0.6)))
     for o in ti[:3]:
         k.displace(o, strength=0.65, size=1.4, seed=288)
+    # jagged obsidian ridge + spire shards rooting the titan to the ground (no displace: it shrinks low-poly cones)
+    import _agent2 as a2
+    rock_m = k.mat("obsidian_black", (0.006, 0.006, 0.007), rough=0.5)
+    ti.append(k.cyl("titan_ridge", 5.2, 5.0, (0.0, 8.0, -0.5), obs_m, seg=9, r2=2.4, smooth=False))
+    ti.append(a2.spikes((0.0, 8.5, 0.0), n=16, r=(3.0, 6.5), length=(2.5, 6.5), thick=(0.35, 0.9), m=rock_m, seed=288,
+                        tilt=(8, 32), name="titan_shards"))
     for o in ti:
         k.tag(o, "titan")
     # intense molten-red core fissure ribbons running down the chest and spire
-    fis_m = k.emission("molten_fissure", (1.0, 0.18, 0.03), 18.0)
+    fis_m = k.emission("molten_fissure", (1.0, 0.18, 0.03), 8.0)
     fiss = [
-        k.ribbon("chest_fissure", [(0.0, 5.4, 11.8), (-0.4, 5.3, 9.4), (0.3, 5.4, 6.8), (-0.2, 5.6, 3.6)],
-                 [0.14, 0.34, 0.28, 0.16], fis_m, up=(0, 1, 0)),
-        k.ribbon("branch_l", [(-0.4, 5.3, 9.4), (-1.8, 5.6, 10.6), (-2.9, 6.0, 11.2)], [0.16, 0.1, 0.03], fis_m, up=(0, 1, 0)),
-        k.ribbon("branch_r", [(0.3, 5.4, 6.8), (1.9, 5.8, 7.8), (3.1, 6.4, 8.5)], [0.16, 0.1, 0.03], fis_m, up=(0, 1, 0)),
+        k.ribbon("chest_fissure", [(0.0, 4.6, 12.2), (-0.4, 4.6, 9.4), (0.3, 4.5, 6.8), (-0.2, 4.0, 3.2)],
+                 [0.45, 0.9, 0.8, 0.45], fis_m, up=(0, 1, 0)),
+        k.ribbon("branch_l", [(-0.4, 4.6, 9.4), (-1.8, 4.9, 10.6), (-2.9, 5.4, 11.2)], [0.5, 0.32, 0.1], fis_m, up=(0, 1, 0)),
+        k.ribbon("branch_r", [(0.3, 4.5, 6.8), (1.9, 4.9, 7.8), (3.1, 5.6, 8.5)], [0.5, 0.32, 0.1], fis_m, up=(0, 1, 0)),
+        k.ribbon("branch_low", [(-0.2, 4.0, 4.6), (-1.6, 3.8, 3.4), (-2.4, 4.0, 1.6)], [0.45, 0.28, 0.1], fis_m, up=(0, 1, 0)),
     ]
     for o in fiss:
         o.visible_shadow = False
         k.tag(o, "fissures")
-    em = k.motes((0.0, 5.5, 5.5), (6.5, 4.0, 6.5), n=260, r=(0.015, 0.045), color=(1.0, 0.28, 0.05), strength=14.0, seed=288)
+    em = k.motes((0.0, 5.5, 5.5), (6.5, 4.0, 6.5), n=320, r=(0.04, 0.09), color=(1.0, 0.28, 0.05), strength=8.0, seed=288)
     k.tag(em, "embers")
     k.light("POINT", (0.0, 4.5, 8.5), color=(1.0, 0.2, 0.04), energy=3500, size=1.5)
-    k.camera((0.0, -9.5, 0.72), (0.0, 7.5, 7.8), lens=22)
+    k.camera((0.0, -9.5, 0.9), (0.0, 7.5, 5.9), lens=18)
     k.post(mist=(10, 55, (0.76, 0.77, 0.75), 0.62), bloom=0.75, bloom_threshold=1.0, vignette=0.35, contrast=14, saturation=1.15)

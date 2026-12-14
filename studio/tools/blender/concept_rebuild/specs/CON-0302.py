@@ -19,7 +19,7 @@ CHECKLIST = [
     dict(item="Sweeping panoramic wide battle camera", src="camera_plan", cam=dict(lens_max=30)),
     dict(item="Storm-break golden-amber clouds and dusty bronze-crimson smoke contrasting with piercing cyan-white bow flare", src="lighting_plan", visual=True),
 ]
-VISUAL = {6: "pending: ready for L4 render"}
+VISUAL = {6: 'partial: dusty golden-amber haze with a bronze-crimson army and a crisp cyan-white star flare, but the sky is a flat amber gradient with no storm-break clouds and the flare is a big disc behind the rider rather than at the bowtip'}
 
 
 def build(k):

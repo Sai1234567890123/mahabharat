@@ -9,7 +9,7 @@ import sys
 sys.path.insert(0, os.path.dirname(__file__))
 
 TITLE = "Seven Sal Trees: Arjuna Sights the Corridor"
-TARGET_CELL = (0, 5)  # best-scoring cell of the preview (set by the lead; the agent left it open)
+TARGET_CELL = None
 CHECKLIST = [
     dict(item="Archer at full draw, bow and arrow readable", src="middle_beats", tags=["archer"], min=0.06),
     dict(item="Bow with nocked arrow", src="middle_beats", tags=["bow"], min=0.002),
@@ -20,7 +20,8 @@ CHECKLIST = [
     dict(item="Cool teal canopy shade vs bright warm sunlit clearing, sharp rim highlights", src="lighting", visual=True),
     dict(item="Flat cel fills, clean graphic shapes", src="art_style", visual=True),
 ]
-VISUAL = {6: "pending", 7: "pending"}
+VISUAL = {6: "partial: warm sunlit sandy clearing against a cool teal sky and teal-green trunks behind, but the sal crowns ink to near-black stacked discs, so the canopy reads dark rather than teal shade; rims are faint",
+          7: "partial: flat posterized cel fills and clean silhouettes; the aligned trunks stack into one dominant dark column (the corridor reads from the lone trunk line, not seven distinct trees) and a red smear sits on the near trunk"}
 
 
 def build(k):

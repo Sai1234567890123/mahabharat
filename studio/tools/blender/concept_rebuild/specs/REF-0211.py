@@ -8,7 +8,7 @@ import sys
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 
 TITLE = "Colossus in the storm vs the tiny golden archer"
-TARGET_CELL = (2, 4)
+TARGET_CELL = None
 CHECKLIST = [
     dict(item="Colossal grimacing giant rising from the clouds", src="start_beats / mahabharata_application", tags=["giant"], min=0.15),
     dict(item="Glowing white eyes", src="vfx_elements", tags=["eyes"], min=0.002),
@@ -42,16 +42,16 @@ def build(k):
     E = [k.sphere(f"eye{s}", 1.5, (s * 4.5, 37.6, 41.5), eye, seg=16, scale=(1.3, 0.5, 0.7)) for s in (-1, 1)]
     S.tag_all(E, "eyes")
     for s in (-1, 1):
-        k.sphere(f"eye_glow{s}", 3.0, (s * 4.5, 37.0, 41.5), k.glow_falloff(f"eg{s}", (1.0, 0.95, 0.8), 6, 1.5), seg=16)
+        k.sphere(f"eye_glow{s}", 3.0, (s * 4.5, 37.0, 41.5), k.glow_falloff(f"eg{s}", (1.0, 0.95, 0.8), 1.6, 1.5), seg=16)
     C = [S.flat_clouds((0, 45, 4), (45, 12, 6), n=40, r=(6, 12), c1=(0.12, 0.1, 0.08), c2=(0.6, 0.5, 0.36), seed=2, emit=0.2,
                        name="storm_clouds"),
          S.flat_clouds((0, 20, -2), (25, 8, 2), n=20, r=(3, 6), c1=(0.15, 0.12, 0.09), c2=(0.75, 0.66, 0.5), seed=5, emit=0.25,
                        name="cloud_floor")]
     S.tag_all(C, "clouds")
-    ka = k.hero("karna", (0, 0, 0), 180, "bow_aim_up")
+    ka = k.hero("karna", (0.55, 0, 0), 180, "bow_aim_up")  # off the left edge so the bow stays in frame
     hp = S.hand_pos(ka, "L")
     gm = k.emission("gold_bow", (1.0, 0.78, 0.25), 25)
-    bw = k.bow(tuple(hp), h=1.9, m=gm, rot=(-35, 0, 0), name="bow")
+    bw = k.bow(tuple(hp), h=2.1, m=gm, rot=(-35, 0, 0), name="bow")
     S.tag_all([bw] + list(bw.children_recursive), "bow")
     burst = k.sphere("bow_burst", 0.12, tuple(hp), k.glow_falloff("burst_g", (1.0, 0.85, 0.4), 12, 1.2), seg=24)
     k.light("POINT", tuple(hp), (1.0, 0.75, 0.3), 900, 0.3)

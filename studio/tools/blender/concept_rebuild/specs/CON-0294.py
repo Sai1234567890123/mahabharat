@@ -18,47 +18,49 @@ CHECKLIST = [
     dict(item="Wide heroic over-the-cliff establishing lens", src="camera_plan", cam=dict(lens_max=32)),
     dict(item="Blazing low-horizon solar-gold sunset wrapping fluttering saffron-crimson cloak and misty bronze city silhouettes", src="lighting_plan", visual=True),
 ]
-VISUAL = {5: "pending: ready for L4 render"}
+VISUAL = {5: "partial: blazing low gold sun sits behind the spires and the city reads as misty bronze silhouettes; the saffron cloak renders as a thin rim-lit streak rather than a full fluttering cloak, and the river is only a faint gleam"}
 
 
 def build(k):
+    import bpy
     import _agent4 as a4
-    rnd = random.Random(294)
-    k.render_setup(samples=20, style="painterly", exposure=0.05)
-    k.world_sky(zenith=(0.14, 0.12, 0.2), horizon=(0.98, 0.6, 0.18), ground=(0.16, 0.1, 0.06), strength=1.35,
-                sun_dir=(0.0, 0.96, 0.14), sun_color=(1.0, 0.78, 0.32), sun_glow=2.4, glow_size=0.45)
-    k.sun(azimuth=180, elevation=9, color=(1.0, 0.72, 0.26), strength=4.5, angle=5)
-    # foreground rocky cliff ledge (right & bottom)
-    cliff_m = k.mat_noise("cliff_rock", (0.08, 0.055, 0.04), (0.2, 0.14, 0.09), scale=0.4, rough=0.88, bump=0.7)
-    cliffs = [
-        k.box("fg_ledge", (16.0, 9.0, 4.0), (2.0, 0.5, -1.6), cliff_m),
-        k.box("cliff_drop", (14.0, 8.0, 8.0), (3.5, 4.5, -4.2), cliff_m),
-    ]
-    for o in cliffs:
-        k.displace(o, strength=0.4, size=1.2, seed=294)
+    k.render_setup(samples=20, style="painterly", exposure=0.0)
+    k.world_sky(zenith=(0.16, 0.1, 0.16), horizon=(1.0, 0.5, 0.14), ground=(0.16, 0.08, 0.05), strength=1.1,
+                sun_dir=(0.0, 0.98, 0.06), sun_color=(1.0, 0.72, 0.3), sun_glow=3.0, glow_size=0.012)
+    k.sun(azimuth=180, elevation=6, color=(1.0, 0.62, 0.22), strength=4.0, angle=4)
+    # foreground rocky cliff ledge (bottom + right), dense displaced rock mass, top at z ~0
+    cliff_m = k.mat_noise("cliff_rock", (0.09, 0.05, 0.035), (0.24, 0.13, 0.08), scale=0.4, rough=0.9, bump=0.7)
+    ledge = a4.rock_mass(k, "fg_ledge", (2.5, 1.0, -3.0), (7.5, 5.0, 3.2), cliff_m, disp=0.5, size=1.5, seed=294, flat_top=0.9)
+    crag = a4.rock_mass(k, "cliff_crag", (6.5, 4.0, -2.0), (3.0, 3.0, 3.0), cliff_m, disp=0.7, size=1.2, seed=295)
+    for o in (ledge, crag):
         k.tag(o, "cliff")
-    # winding river below in the valley
-    river_m = k.mat("sunset_river", (0.18, 0.14, 0.12), rough=0.08, spec=0.95)
-    k.tag(k.plane("valley_river", 260, 260, (0, 65, -7.5), river_m), "river")
-    # sprawling riverine temple spire city across the valley (y=36..75)
-    city_m = k.mat_noise("city_bronze", (0.14, 0.09, 0.06), (0.34, 0.22, 0.13), scale=0.35, rough=0.75, bump=0.4)
-    city = [
-        k.box("city_terrace", (68, 36, 4.0), (-4, 52, -5.8), city_m),
-        k.city_blocks((-6, 52), (28, 16), n=120, h=(2.0, 5.5), m=city_m, seed=294),
-    ]
-    for i, (sx, sy, h, r) in enumerate([(-16, 46, 18, 3.2), (-6, 50, 24, 4.2), (4, 48, 16, 2.8), (-11, 56, 20, 3.5), (10, 54, 15, 2.6)]):
-        city.append(k.spire((sx, sy, -3.8), h=h, r=r, m=city_m, tiers=8, name=f"city_spire{i}"))
-    city.append(a4.pyramid_roof(k, (-1, 44, -3.8), base=8.5, h=11.0, tiers=8, m=city_m, name="dravida_mandapa"))
+    # river in the valley far below
+    river_m = k.mat("sunset_river", (0.3, 0.2, 0.12), rough=0.06, spec=0.95)
+    k.tag(k.plane("valley_river", 300, 16, (0, 57, -23.9), river_m, rot=(0, 0, -5)), "river")
+    k.tag(k.plane("valley_river2", 14, 200, (-62, 90, -23.9), river_m, rot=(0, 0, 25)), "river")
+    k.box("valley_floor", (400, 400, 1.0), (0, 150, -25.0), k.mat("valley", (0.12, 0.07, 0.04), rough=0.9))
+    # sprawling temple spire city across the valley
+    city_m = k.mat_noise("city_bronze", (0.14, 0.08, 0.05), (0.32, 0.19, 0.11), scale=0.35, rough=0.75, bump=0.4)
+    city = [k.box("city_terrace", (150, 70, 6.0), (-10, 100, -22.0), city_m),
+            k.city_blocks((-10, 100), (60, 28), n=260, h=(3.0, 9.0), m=city_m, seed=294)]
+    city[1].location.z = -19.0
+    spires = [(-40, 92, 22, 4.5), (-22, 100, 32, 6), (-6, 88, 25, 5), (8, 104, 38, 7), (24, 94, 26, 5), (40, 110, 22, 4.5),
+              (-30, 120, 20, 4.5), (16, 124, 24, 4.5), (-55, 112, 16, 3.5)]
+    for i, (sx, sy, h, r) in enumerate(spires):
+        city.append(k.spire((sx, sy, -19.0), h=h, r=r, m=city_m, tiers=8, name=f"city_spire{i}"))
+    city.append(a4.pyramid_roof(k, (-14, 84, -19.0), base=12, h=15.0, tiers=8, m=city_m, name="dravida_mandapa"))
+    city.append(a4.gopuram(k, (30, 82, -19.0), 0.6, city_m, storeys=6, name="dravida_gopuram"))
     for o in city:
         k.tag(o, "city")
-    # cloaked staff-bearer in right-midground overlooking the city
-    tr = k.hero("arjuna", (2.1, 1.8, 0.4), 155, "stand", scale=1.04, tag_name="traveler")
-    cloak_m = k.mat("saffron_crimson_cloak", (0.72, 0.14, 0.04), rough=0.65)
-    cloak = k.ribbon("flutter_cloak", [(2.1, 1.9, 1.85), (1.35, 2.4, 1.65), (0.55, 2.9, 1.35)], [0.35, 0.55, 0.18], cloak_m, up=(0, 0, 1))
-    staff = k.cyl("travel_staff", 0.025, 2.15, (2.48, 1.55, 0.4), k.mat("staff_wood", (0.18, 0.1, 0.05)), seg=8, rot=(6, -8, 0))
+    # cloaked staff-bearer, back three-quarter, right midground on the ledge
+    tr = k.hero("arjuna", (2.3, 1.8, -0.1), 165, "stand", scale=1.0, tag_name="traveler")
+    cloak_m = k.mat("saffron_crimson_cloak", (0.75, 0.13, 0.03), rough=0.6)
+    cloak = k.ribbon("flutter_cloak", [(2.3, 1.92, 1.5), (1.85, 2.2, 1.05), (1.3, 2.5, 0.6)], [0.5, 0.6, 0.35], cloak_m, up=(0, 0, 1))
+    staff = k.cyl("travel_staff", 0.03, 2.1, (2.72, 1.65, -0.1), k.mat("staff_wood", (0.18, 0.1, 0.05)), seg=8, rot=(6, -8, 0))
     for o in (cloak, staff):
         k.tag(o, "traveler")
-    k.light("AREA", (0.0, 24.0, 10.0), color=(1.0, 0.72, 0.28), energy=15000, size=12.0, target=(2.1, 1.8, 1.5))
-    k.camera((-1.4, -3.2, 2.25), (0.0, 42.0, 3.0), lens=26)
-    k.post(kuwahara=4, mist=(18, 110, (0.88, 0.52, 0.22), 0.55), bloom=0.65, bloom_threshold=1.0,
-           vignette=0.32, contrast=10, saturation=1.15)
+    # warm rim on the traveler from the sun side
+    k.light("SPOT", (3.0, 9.0, 3.0), color=(1.0, 0.6, 0.25), energy=3000, size=1.0, target=(2.3, 1.8, 1.0), spot=40)
+    k.camera((0.4, -3.4, 2.5), (0.0, 60.0, -14.0), lens=28)
+    k.post(kuwahara=4, mist=(25, 160, (0.9, 0.5, 0.2), 0.5), bloom=0.6, bloom_threshold=1.0,
+           vignette=0.3, contrast=10, saturation=1.15)

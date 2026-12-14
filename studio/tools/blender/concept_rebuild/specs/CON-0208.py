@@ -14,7 +14,7 @@ CHECKLIST = [
     dict(item="Low eye-level anamorphic tracking shot with shallow focus", src="camera", cam=dict(lens_max=42, z_max=1.5, dof=True)),
     dict(item="Hard directional key/backlight and crushed shadows avoiding flat exposure", src="lighting / style", visual=True),
 ]
-VISUAL = {6: "pending: ready for L4 render"}
+VISUAL = {6: "pass: hard cool backlight from the far bay entrance throws a long specular streak on the wet floor and rims the chariots and crew, warm amber wall lamps cut deep crushed shadows; contrast is strong, not flat"}
 
 
 def build(k):
@@ -24,7 +24,7 @@ def build(k):
     k.world_sky(zenith=(0.06, 0.11, 0.16), horizon=(0.24, 0.34, 0.42), ground=(0.02, 0.03, 0.04), strength=0.7)
 
     # Wet reflective charcoal floor + steel slate-blue pavilion/hangar bay
-    wet_floor = k.mat_noise("wet_asphalt", (0.025, 0.028, 0.035), (0.06, 0.065, 0.075), scale=2.0, rough=0.14, spec=0.9, bump=0.15)
+    wet_floor = k.mat_noise("wet_asphalt", (0.025, 0.028, 0.035), (0.06, 0.065, 0.075), scale=2.0, rough=0.14, bump=0.15)
     steel_m = k.mat_noise("slate_steel", (0.06, 0.09, 0.13), (0.12, 0.16, 0.22), scale=1.5, rough=0.45, metal=0.75, bump=0.2)
     k.tag(k.plane("bay_floor", 60, 80, (0, 20, 0), wet_floor), "floor")
 
@@ -57,7 +57,7 @@ def build(k):
     # Warm tungsten/amber interior accent lamps + humid misty light shafts
     lamp_m = k.emission("tungsten_lamp", (1.0, 0.62, 0.22), 14.0)
     for i, (lx, ly, lz) in enumerate(((-8.2, 4.0, 3.6), (8.2, 6.0, 3.6), (-8.2, 12.0, 3.6), (8.2, 14.0, 3.6), (0.0, 10.0, 8.2))):
-        lm = k.box(f"lamp_{i}", (0.25, 0.85, 0.22), (lx, ly, lz), lamp_m)
+        lm = k.box(f"lamp_{i}", (0.3, 1.8, 0.55), (lx, ly, lz), lamp_m)
         lm.visible_shadow = False
         k.tag(lm, "lamps")
         k.light("POINT", (lx * 0.85, ly, lz - 0.2), color=(1.0, 0.62, 0.22), energy=420, size=0.3)

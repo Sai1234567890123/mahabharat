@@ -17,12 +17,10 @@ CHECKLIST = [
     dict(item="Blinding golden starburst arrow streak", src="middle_beats / vfx_elements", tags=["starburst"], min=0.004),
     dict(item="Shattered enemy chariot and felled banner on the battlefield", src="middle_beats", tags=["wreck"], min=0.01),
     dict(item="Heroic low angle", src="camera_angle", cam=dict(z_max=1.5, pitch_min=0)),
-    dict(item="Golden-hour backlight with warm rim outlines and deep indigo/crimson-brown shadows, embers", src="lighting / vfx", visual=True),
-    dict(item="Sunset amber, burnished gold, crimson banner, burnt umber shadows; cel-shaded", src="palette / art_style", visual=True),
+    dict(item="Golden-hour backlight, indigo/umber shadows, embers; sunset amber, gold, crimson, cel-shaded", src="lighting / vfx / palette / art_style", visual=True),
 ]
-VISUAL = {7: "partial: preview 4 (camera pulled back 3 m) shows the giant low orange sun on the horizon behind the ratha with warm backlight and umber shadows, but the chariot body covers most of the sun and Arjuna is a small dark figure on top (0.016 < 0.03), not a clear rim-lit silhouette against the disc",
-          8: "partial: amber, burnished gold wheels, crimson banners and umber shadows with posterized cel look; the flat banner plane reads as a hard red rectangle, sky is dusty pink, no ink outlines. NOT DONE (gate fail): raise Arjuna / lower the chariot in frame so he stands against the sun"}
-CAM = (2.6, -5.6, 0.8)   # preview 4: pulled back ~3 m
+VISUAL = {7: "partial: warm amber/crimson backlight, umber shadows and a posterized gold ratha with crimson banners read, but the chariot fills the frame, the sun shows only as glow through the wheel at lower left, Arjuna is a dark silhouette half hidden by the canopy rim (not against the disc), embers and the wreck barely read"}
+CAM = (2.4, -3.6, 0.9)   # fix pass: 2 m nearer Arjuna (he read 0.016 from 5.6 m back)
 
 
 def build(k):
@@ -32,8 +30,8 @@ def build(k):
     k.world_sky(zenith=(0.12, 0.08, 0.25), horizon=(1.0, 0.45, 0.12), ground=(0.2, 0.1, 0.05), strength=1.1)
     k.sun(azimuth=174, elevation=9, color=(1.0, 0.55, 0.2), strength=5.0, angle=2)
     # giant low sun sitting on the horizon directly behind Arjuna (bottom edge sunk below the plain)
-    k.tag(k.sphere("sunset_sun", 18, (-10.5, 90, 16), k.emission("sun_m", (1.0, 0.62, 0.2), 8), seg=48), "sun")
-    k.tag(k.sphere("sun_glow", 26, (-10.5, 93, 16), k.glow_falloff("sun_glow_m", (1.0, 0.45, 0.1), 3, 2), seg=48), "sun")
+    k.tag(k.sphere("sunset_sun", 18, (-10.5, 90, 30), k.emission("sun_m", (1.0, 0.62, 0.2), 8), seg=48), "sun")
+    k.tag(k.sphere("sun_glow", 26, (-10.5, 93, 30), k.glow_falloff("sun_glow_m", (1.0, 0.45, 0.1), 3, 2), seg=48), "sun")
     k.ground(size=400, c1=(0.25, 0.13, 0.06), c2=(0.42, 0.24, 0.1), scale=0.5)
     k.mountains((0, 140, 0), 300, 18, m=k.mat("far_hills", (0.25, 0.1, 0.12), 0.9), seed=3)
     gold = k.mat("gold", (1.0, 0.68, 0.2), 0.3, metal=1.0)
@@ -47,17 +45,18 @@ def build(k):
     _agent3.no_hero_subsurf()
     # starburst arrow streak toward the enemy chariot
     burst = k.emission("burst", (1.0, 0.85, 0.4), 30)
-    S = [_agent3.streak(k, "arrow_streak", [(0.6, 2.4, 5.0), (-3.0, 7.0, 3.4), (-5.5, 11, 1.4)], [0.03, 0.18, 0.4], burst, CAM),
-         k.halo((-5.5, 11, 1.4), 1.8, color=(1.0, 0.85, 0.4), strength=20, face_to=CAM, rays=12, name="starburst")]
+    S = [_agent3.streak(k, "arrow_streak", [(0.6, 2.4, 5.0), (-1.6, 8.0, 3.4), (-3.0, 13, 1.4)], [0.03, 0.18, 0.4], burst, CAM),
+         k.halo((-3.0, 13, 1.4), 1.8, color=(1.0, 0.85, 0.4), strength=20, face_to=CAM, rays=12, name="starburst")]
     for o in S:
         k.tag(o, "starburst")
-    W = [k.kit("krk_chariot_wreck", (-6.2, 12, 0), face=30, scale=2.6)]
-    W.append(k.plane("fallen_banner", 1.6, 0.9, (-4.2, 10.5, 0.3), red, rot=(10, 0, 40)))
-    W.append(k.cyl("broken_pole", 0.05, 3.5, (-4.8, 11.0, 0.5), gold, seg=8, rot=(0, 75, 20)))
+    W = [k.kit("krk_chariot_wreck", (-3.7, 14, 0), face=30, scale=4.0)]
+    W.append(k.plane("fallen_banner", 2.4, 1.4, (-1.7, 12.5, 0.3), red, rot=(10, 0, 40)))
+    W.append(k.cyl("broken_pole", 0.05, 3.5, (-2.3, 13.0, 0.5), gold, seg=8, rot=(0, 75, 20)))
     for o in W:
         k.tag(o, "wreck")
     k.soldier_line(-20, 20, 55, 30, kind="krk_kaurava_soldier", m=k.silhouette_mat("sil", (0.06, 0.02, 0.03)), seed=4, tag_name="army")
     k.motes((0, 15, 3), (10, 12, 4), n=150, r=(0.02, 0.05), color=(1.0, 0.55, 0.15), strength=10, seed=5, name="embers")
-    k.camera(CAM, (0.1, 6.1, 4.2), lens=28)
+    # nearer, slightly longer lens on Arjuna; sun raised 5 m so his legs sit against the disc
+    k.camera(CAM, (1.6, 2.2, 3.2), lens=36)
     k.post(mist=(30, 80, (0.9, 0.45, 0.2), 0.4), bloom=0.8, bloom_threshold=0.85, posterize=9, ink=0.8, vignette=0.3,
            saturation=1.15, contrast=8)

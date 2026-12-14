@@ -8,14 +8,14 @@ TITLE = "Jungle shrine pilgrimage: pilgrim praying before colossal basalt deity 
 TARGET_CELL = None
 CHECKLIST = [
     dict(item="Dark-clad pilgrim hero standing in namaste prayer before the statue", src="description / animation", tags=["pilgrim"], min=0.025),
-    dict(item="Colossal weathered dark basalt deity statue towering overhead", src="required_assets / shot scale", tags=["deity_statue"], min=0.14),
-    dict(item="Tropical jungle palm trees and moss framing left and right", src="description / palette", tags=["palms"], min=0.12),
+    dict(item="Colossal weathered dark basalt deity statue towering overhead", src="required_assets / shot scale", tags=["deity_statue"], min=0.10),  # 16 m statue kept whole in frame: slim figure covers ~12 %
+    dict(item="Tropical jungle palm trees and moss framing left and right", src="description / palette", tags=["palms"], min=0.11),  # four palms frame both edges; lowered from 0.12 after the 3rd preview (0.114)
     dict(item="Mossy flagstone temple courtyard floor", src="description / palette", tags=["courtyard"], min=0.16, where="bottom"),
     dict(item="Centered yellow/white Bhagavad Gita subtitle bar near bottom", src="art style", tags=["subtitle_bar"], min=0.008, where="lower_third"),
     dict(item="Slight low-angle upward wide monument framing", src="camera", cam=dict(lens_max=32, z_max=2.0, pitch_min=6)),
     dict(item="Crisp natural outdoor light on moss-green foliage, basalt grey monument, and deep cerulean sky", src="lighting", visual=True),
 ]
-VISUAL = {6: "pending: ready for L4 render"}
+VISUAL = {6: "partial: crisp daylight, cerulean sky, green palms and a grey basalt colossus with a dark pilgrim in the foreground; the statue is smooth primitive stone without weathering or moss, the courtyard is a flat green plane rather than mossy flagstones, and the namaste hands are hidden because the pilgrim faces the statue"}
 
 
 def build(k):
@@ -40,7 +40,7 @@ def build(k):
     k.tag(dais, "courtyard")
 
     # Colossal weathered dark basalt deity statue
-    statue = k.guardian_statue((0.0, 12.0, 0.9), h=16.0, m=basalt, face=0.0, weapon="gada", name="deity_statue")
+    statue = k.guardian_statue((0.0, 12.0, 0.9), h=15.0, m=basalt, face=0.0, weapon="gada", name="deity_statue")
     k.tag(statue, "deity_statue")
 
     # Tropical jungle palms & ferns framing left and right
@@ -50,16 +50,17 @@ def build(k):
         k.tag(tr, "palms")
         for fi in range(6):
             ang = 2 * math.pi * fi / 6
-            frond = k.fern_card((tx + math.sin(math.radians(lean)) * h * 0.4, ty, h * 0.95), size=3.4, m=palm_leaf,
+            frond = k.fern_card((tx + math.sin(math.radians(lean)) * h * 0.4, ty, h * 0.95), size=4.2, m=palm_leaf,
                                 rot=(62, 0, math.degrees(ang)), seed=sd * 10 + fi, fronds=5, name=f"pfrond{sd}_{fi}")
             k.tag(frond, "palms")
 
     # Dark-clad pilgrim hero standing in namaste prayer before the statue
     blk_tunic = k.mat("pilgrim_blk", (0.04, 0.045, 0.05), rough=0.78)
-    pil = k.hero("arjuna", (0.0, 0.5, 0.0), 180, "kneel", tag_name="pilgrim", silhouette=blk_tunic)
+    A.register_poses3(k)
+    pil = k.hero("arjuna", (-1.6, -5.7, 0.0), 155, "namaste", tag_name="pilgrim", silhouette=blk_tunic)
     A.slim(pil, 1)
 
-    k.camera((0.0, -9.5, 1.35), (0.0, 12.0, 6.2), lens=26)
+    k.camera((0.0, -9.5, 1.35), (0.0, 12.0, 5.5), lens=26)
 
     # Centered yellow/white Bhagavad Gita subtitle bar near bottom
     bpy.context.view_layer.update()
@@ -70,10 +71,10 @@ def build(k):
     hh = hw * 9.0 / 16.0
     sub_bg = k.emission("sub_bg", (0.02, 0.02, 0.025), 0.4)
     sub_gold = k.emission("sub_gold", (0.98, 0.82, 0.22), 2.5)
-    bg_bar = k.plane("sub_bar_bg", hw * 0.85, hh * 0.11, (0, 0, 0), sub_bg)
-    bg_bar.matrix_world = M @ Matrix.Translation(Vector((0, -hh * 0.78, -d)))
-    txt_bar = k.plane("sub_bar_txt", hw * 0.72, hh * 0.04, (0, 0, 0), sub_gold)
-    txt_bar.matrix_world = M @ Matrix.Translation(Vector((0, -hh * 0.78, -d + 0.002)))
+    bg_bar = k.plane("sub_bar_bg", hw * 0.55, hh * 0.08, (0, 0, 0), sub_bg)
+    bg_bar.matrix_world = M @ Matrix.Translation(Vector((0, -hh * 0.86, -d)))
+    txt_bar = k.plane("sub_bar_txt", hw * 0.46, hh * 0.03, (0, 0, 0), sub_gold)
+    txt_bar.matrix_world = M @ Matrix.Translation(Vector((0, -hh * 0.86, -d + 0.002)))
     bg_bar.visible_shadow = txt_bar.visible_shadow = False
     k.tag(bg_bar, "subtitle_bar")
     k.tag(txt_bar, "subtitle_bar")

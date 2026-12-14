@@ -14,7 +14,7 @@ CHECKLIST = [
     dict(item="Slight low-angle heroic push-in framing", src="camera", cam=dict(z_min=1.0, z_max=2.2, pitch_min=1)),
     dict(item="Warm terracotta, cream marble, antique gold, and sunlit amber god-rays against deep espresso shadows", src="palette", visual=True),
 ]
-VISUAL = {6: "pending: ready for L4 render"}
+VISUAL = {6: "partial: warm terracotta king before a gold throne, amber haze and cream-gold terraces read as a storybook plate; the columns light to ochre rather than deep espresso, the god-ray reads as one pale slab, and the crown is a crude gold cone"}
 
 
 def build(k):
@@ -48,7 +48,7 @@ def build(k):
     for i in range(4):
         y = 0.0 + i * 4.2
         for sx in (-1, 1):
-            p = k.pillar((sx * 4.4, y, 0.0), h=7.5, r=0.52, m=espresso, name=f"ep_col{sx}_{i}")
+            p = k.pillar((sx * 3.2, y, 0.0), h=7.5, r=0.52, m=espresso, name=f"ep_col{sx}_{i}")
             k.tag(p, "columns")
 
     # Bearded crowned hero king rising before the throne with glowing white eyes
@@ -64,13 +64,14 @@ def build(k):
 
     # Drifting sunlit cloud layers behind terrace
     cld_m = k.mat("sb_clouds", (0.90, 0.72, 0.44), rough=0.92)
-    k.tag(A.blobs(k, "cld_back", (0.0, 26.0, 9.5), (14.0, 4.0, 3.0), 12, (2.6, 5.2), cld_m, seed=68), "cloud_layers")
+    k.tag(A.blobs(k, "cld_back", (0.0, 26.0, 12.0), (14.0, 4.0, 3.0), 12, (2.6, 5.2), cld_m, seed=68), "cloud_layers")
 
     # Diagonal golden-hour god-rays pouring across the terrace
-    for r in k.light_rays((8.0, 14.0, 15.0), (-2.0, 2.0, 0.0), n=10, length=24, spread=9, width=(0.5, 1.5),
-                          color=(1.0, 0.80, 0.36), strength=2.6, seed=8):
+    for r in k.light_rays((8.0, 14.0, 15.0), (-3.0, 6.0, 0.0), n=10, length=24, spread=9, width=(0.3, 0.9),
+                          color=(1.0, 0.80, 0.36), strength=0.8, seed=8):
         k.tag(r, "sun_shafts")
 
-    k.light("AREA", (6.0, 10.0, 8.0), (1.0, 0.76, 0.34), 4500, 5.0, target=(0.0, 4.2, 1.8))
-    k.camera((0.0, -7.2, 1.45), (0.0, 6.0, 2.6), lens=30)
+    al = k.light("AREA", (6.0, 10.0, 8.0), (1.0, 0.76, 0.34), 4500, 5.0, target=(0.0, 4.2, 1.8))
+    al.visible_camera = False  # in view: would render as a black square
+    k.camera((0.0, -0.5, 1.3), (0.0, 4.2, 2.2), lens=28)
     k.post(mist=(14, 58, (0.82, 0.56, 0.28), 0.36), kuwahara=4, bloom=0.55, contrast=10, saturation=1.15, vignette=0.22)

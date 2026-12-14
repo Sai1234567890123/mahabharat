@@ -18,7 +18,9 @@ CHECKLIST = [
     dict(item="Eye-level theatrical two-shot camera", src="camera_plan", cam=dict(z_max=1.8)),
     dict(item="Cool cyan-indigo forest moonlight balanced with warm campfire amber bounce on white dhotis and bronze skin", src="story_purpose / lighting_plan", visual=True),
 ]
-VISUAL = {5: "pending: ready for L4 render"}
+VISUAL = {
+    5: "partial: cool indigo moonlight on the trunks and a warm campfire with embers between the two figures; the amber bounce barely reaches them (Karna dim, guru's dhoti reads pink-red, not white) and the flame is a hard white cone",
+}
 
 
 def build(k):

@@ -535,3 +535,429 @@ def waterfall(k, top, bottom_z, w, m, n=7, seed=0, name="falls"):
     o = k.join(P, name)
     o.visible_shadow = False
     return o
+
+
+# ------------------------------------------------------------------ copies of _agent1 helpers (wave 15)
+try:
+    from mathutils import Vector
+except ImportError:   # CLI use outside Blender
+    Vector = None
+
+
+def open_rays(k, apex, target, n=12, length=60, spread=8.0, width=(0.5, 4.0), color=(1, 0.8, 0.4), strength=3.0, seed=0,
+              name="rays"):
+    """like k.light_rays but open-ended cones (no cap disc at the wide end, which reads as a flat disc facing the camera)"""
+    import bmesh
+    from mathutils import Matrix
+    rnd = random.Random(seed)
+    apex, target = Vector(apex), Vector(target)
+    axis = (target - apex).normalized()
+    m = k.glow_falloff(name + "_m", color, strength, 2.5)
+    out = []
+    for i in range(n):
+        d = (axis + Vector([rnd.uniform(-1, 1) for _ in range(3)]) * math.tan(math.radians(spread))).normalized()
+        L = length * rnd.uniform(0.6, 1.0)
+        bm = bmesh.new()
+        bmesh.ops.create_cone(bm, cap_ends=False, cap_tris=False, segments=16, radius1=rnd.uniform(*width), radius2=0.02,
+                              depth=L, matrix=Matrix.Translation((0, 0, L / 2)))
+        o = k.mesh_obj(f"{name}{i}", bm, m, smooth=True)
+        o.location = apex + d * L
+        o.rotation_euler = (-d).to_track_quat("Z", "Y").to_euler()
+        o.visible_shadow = False
+        out.append(o)
+    return out
+
+
+
+def bone_pt(h, names, end="head"):
+    """world position of the first pose bone found in names (head or tail)"""
+    import bpy
+    bpy.context.view_layer.update()
+    for n in names:
+        pb = h.pb.get(n) if hasattr(h.pb, "get") else None
+        if pb is not None:
+            return h.rig.matrix_world @ (pb.head if end == "head" else pb.tail)
+    return None
+
+
+
+def cloud_cards(k, center, spread, n, r=(4, 10), c1=(0.9, 0.6, 0.5), c2=(1.0, 0.85, 0.7), strength=0.6, seed=0,
+                name="clouds", squash=0.35, power=1.6):
+    """cheap cloud banks: flattened soft-glow spheres (no volume)"""
+    rnd = random.Random(seed)
+    out = []
+    for i in range(n):
+        p = Vector(center) + Vector([rnd.uniform(-x, x) for x in spread])
+        rr = rnd.uniform(*r)
+        t = rnd.random()
+        col = tuple(c1[j] * (1 - t) + c2[j] * t for j in range(3))
+        s = k.sphere(f"{name}{i}", rr, tuple(p), k.glow_falloff(f"{name}_m{i}", col, strength, power), seg=20,
+                     scale=(1.0, 1.0, squash))
+        s.visible_shadow = False
+        out.append(s)
+    return out
+
+
+
+def flute_pose(h):
+    """Krishna's venu pose: both hands raised to the mouth, flute held out to his right (world -x for face=0).
+    Call after k.hero(..., pose_name="stand"); keys the pose."""
+    import bpy
+    from moves import arm
+    arm(h, "L", (0.25, -0.55, -0.75), (-0.75, -0.55, 0.45), (-0.9, -0.3, 0.1))
+    arm(h, "R", (0.55, -0.25, -0.75), (0.35, -0.75, 0.6), (0.8, -0.35, 0.1))
+    h.fingers("L", 25, spread=8); h.fingers("R", 25, spread=8)
+    h.turn("head", "Z", -10)
+    h.key_all(bpy.context.scene.frame_current)
+    bpy.context.view_layer.update()
+
+
+def flute(k, h, m, extra=0.18, name="flute"):
+    """bamboo flute through both hands, extended past the right hand; returns the object"""
+    l = bone_pt(h, ["hand_fk.L"], "tail") or bone_pt(h, ["hand.L"], "tail")
+    r = bone_pt(h, ["hand_fk.R"], "tail") or bone_pt(h, ["hand.R"], "tail")
+    if l is None or r is None:
+        return None
+    d = (r - l).normalized()
+    p0, p1 = l - d * 0.12, r + d * extra
+    o = k.cyl(name, 0.014, (p1 - p0).length, (0, 0, 0), m, seg=10)
+    o.location = p0
+    o.rotation_euler = d.to_track_quat("Z", "Y").to_euler()
+    return o
+
+
+def serpent_neck(k, pts, radii, m, name="neck", seg=14):
+    """thick tapered serpent body through pts (list of Vectors) with radii per point: cones + joint spheres, joined"""
+    P = []
+    for i in range(len(pts) - 1):
+        a, b = Vector(pts[i]), Vector(pts[i + 1])
+        d = b - a
+        c = k.cyl(f"{name}_s{i}", radii[i], d.length, (0, 0, 0), m, seg=seg, r2=radii[i + 1])
+        c.location = a
+        c.rotation_euler = d.to_track_quat("Z", "Y").to_euler()
+        P.append(c)
+        P.append(k.sphere(f"{name}_j{i}", radii[i + 1], tuple(b), m, seg=seg))
+    return k.join(P, name)
+
+
+def naga_hood(k, base, top, r, m, belly_m, eye_m, face_to, name="hood", seed=0):
+    """one cobra head: neck from base to top (Vectors), a wide flat hood fanned behind the head, a pale belly plate
+    on the front, a blunt head leaning forward with two glowing slit eyes. Faces face_to. Returns (body, eyes)."""
+    base, top = Vector(base), Vector(top)
+    neck = serpent_neck(k, [base, base.lerp(top, 0.35) + Vector((0, 0.3 * r, 0)), base.lerp(top, 0.75), top],
+                        [r * 0.8, r * 0.7, r * 0.6, r * 0.55], m, name=name + "_neck")
+    fwd = (Vector(face_to) - top)
+    fwd.z = 0
+    fwd = fwd.normalized()
+    hood = k.sphere(name + "_hood", 1.0, (0, 0, 0), m, seg=24, scale=(r * 1.8, r * 0.3, r * 2.1))
+    belly = k.sphere(name + "_belly", 1.0, (0, 0, 0), belly_m, seg=16, scale=(r * 0.7, r * 0.2, r * 1.5))
+    head = k.sphere(name + "_head", 1.0, (0, 0, 0), m, seg=18, scale=(r * 0.95, r * 1.5, r * 0.6))
+    rot = fwd.to_track_quat("-Y", "Z")
+    hood.location = top + Vector((0, 0, r * 1.3)) - fwd * r * 0.3
+    hood.rotation_euler = rot.to_euler()
+    belly.location = top + Vector((0, 0, r * 0.9)) + fwd * r * 0.05
+    belly.rotation_euler = rot.to_euler()
+    hc = top + Vector((0, 0, r * 2.5)) + fwd * r * 0.9
+    head.location = hc
+    head.rotation_euler = rot.to_euler()
+    side = fwd.cross(Vector((0, 0, 1))).normalized()
+    eyes = []
+    for sx in (-1, 1):
+        e = k.sphere(f"{name}_eye{sx}", r * 0.16, tuple(hc + side * sx * r * 0.5 + fwd * r * 0.9 + Vector((0, 0, r * 0.4))),
+                     eye_m, seg=10, scale=(1.0, 0.6, 0.45))
+        eyes.append(e)
+    body = k.join([neck, hood, belly, head], name)
+    return body, k.join(eyes, name + "_eyes")
+
+
+def peacock_feather(k, base, h=0.32, lean=(0.15, 0.05), name="feather"):
+    """small emerald/blue peacock feather with an eye, standing up from base (crown)"""
+    base = Vector(base)
+    tip = base + Vector((lean[0] * h, lean[1] * h, h))
+    vane = k.ribbon(name + "_vane", [base, base.lerp(tip, 0.6), tip], [0.01, 0.07, 0.03],
+                    k.mat(name + "_vm", (0.05, 0.4, 0.2), 0.4, emit=(0.05, 0.4, 0.2), emit_strength=0.5), up=(0, 1, 0))
+    eye = k.sphere(name + "_eye", 0.03, tuple(base.lerp(tip, 0.82) + Vector((0, -0.01, 0))),
+                   k.mat(name + "_em", (0.02, 0.1, 0.6), 0.3, emit=(0.05, 0.2, 0.9), emit_strength=1.0), seg=8, scale=(1, 0.4, 1.3))
+    return k.join([vane, eye], name)
+
+
+
+def charioteer(k, loc, skin, cloth, armor=None, crown=None, s=1.0, fwd=1.0, name="driver"):
+    """primitive standing charioteer facing +X (fwd=-1 faces -X), both arms reaching forward-down to the reins.
+    Used where the one-rig rule leaves the second hero (e.g. Krishna driving Arjuna) as primitives."""
+    import _agent4 as A4
+    f = fwd
+    J = dict(pelvis=(0, 0, 1.0), chest=(0.04 * f, 0, 1.38), head=(0.08 * f, 0, 1.66),
+             sL=(0.04 * f, 0.2, 1.45), eL=(0.26 * f, 0.24, 1.22), hL=(0.52 * f, 0.18, 1.12),
+             sR=(0.04 * f, -0.2, 1.45), eR=(0.26 * f, -0.24, 1.22), hR=(0.52 * f, -0.18, 1.12),
+             pL=(0, 0.1, 0.95), kL=(0.08 * f, 0.12, 0.5), fL=(0.05 * f, 0.12, 0.05),
+             pR=(0, -0.1, 0.95), kR=(-0.02 * f, -0.12, 0.5), fR=(-0.06 * f, -0.12, 0.05))
+    body = A4.figure(k, J, skin, cloth=cloth, armor=armor, name=name, s=s)
+    P = [body]
+    if crown is not None:
+        P.append(k.cyl(name + "_crown", 0.1 * s, 0.22 * s, (0.08 * f * s, 0, 1.74 * s), crown, seg=12, r2=0.05 * s))
+    o = k.join(P, name) if len(P) > 1 else body
+    o.location = loc
+    return o
+
+
+# ----------------------------------------------------------------------------------------------- wave 17 helpers
+def theyyam(k, loc, skin, skirt, gold, halo_m=None, eye_m=None, fire_m=None, s=1.0, arms="wide", cam=None,
+            halo_r=0.95, name="theyyam", fire_scale=1.0):
+    """primitive Theyyam performer facing -Y: flared red skirt, painted torso, gold breastplate, tall crown and a big
+    circular mudi halo of thin rings + spokes behind the head (never a filled disc), optional chest fire tongue and
+    glowing eyes. arms: wide | up | dance. Returns dict(body, halo, fire, eyes) of object lists (world placed)."""
+    import _agent4 as A4
+    from mathutils import Vector
+    if arms == "up":
+        aL, aR = ((0.32, 0, 1.75), (0.42, 0, 2.15)), ((-0.32, 0, 1.75), (-0.42, 0, 2.15))
+    elif arms == "dance":
+        aL, aR = ((0.45, -0.05, 1.3), (0.72, -0.1, 1.55)), ((-0.35, -0.1, 1.2), (-0.2, -0.25, 1.45))
+    else:
+        aL, aR = ((0.48, 0, 1.28), (0.82, -0.05, 1.32)), ((-0.48, 0, 1.28), (-0.82, -0.05, 1.32))
+    J = dict(pelvis=(0, 0, 0.98), chest=(0, 0, 1.36), head=(0, 0, 1.66), sL=(0.2, 0, 1.45), eL=aL[0], hL=aL[1],
+             sR=(-0.2, 0, 1.45), eR=aR[0], hR=aR[1], pL=(0.1, 0, 0.95), kL=(0.14, 0, 0.5), fL=(0.15, -0.05, 0.05),
+             pR=(-0.1, 0, 0.95), kR=(-0.14, 0, 0.5), fR=(-0.15, -0.05, 0.05))
+    x, y, z = loc
+    body = [A4.figure(k, J, skin, cloth=skirt, armor=gold, name=name + "_fig", s=s)]
+    body.append(k.cyl(name + "_skirt", 0.62 * s, 0.62 * s, (0, 0, 0.42 * s), skirt, seg=24, r2=0.2 * s))
+    body.append(k.cyl(name + "_crown", 0.13 * s, 0.38 * s, (0, 0, 1.74 * s), gold, seg=12, r2=0.05 * s))
+    b = k.join(body, name)
+    b.location = loc
+    out = dict(body=[b], halo=[], fire=[], eyes=[])
+    face_to = cam if cam is not None else (x, y - 10, z + 1.7 * s)
+    hc = (x, y + 0.2 * s, z + 1.8 * s)
+    if halo_m is not None:
+        out["halo"].append(sigil(k, hc, halo_r * s, halo_m, face_to=face_to, spokes=18, poly=9, name=name + "_halo"))
+    if fire_m is not None:
+        f = flame_shape(k, name + "_fire", (0, 0), 0.42 * s * fire_scale, 0.22 * s * fire_scale, fire_m)
+        f.location = (x, y - 0.24 * s, z + 1.18 * s)
+        f.visible_shadow = False
+        out["fire"].append(f)
+    if eye_m is not None:
+        for sx in (-1, 1):
+            e = k.sphere(name + f"_eye{sx}", 0.025 * s, (x + sx * 0.045 * s, y - 0.11 * s, z + 1.69 * s), eye_m, seg=8,
+                         scale=(1.4, 0.5, 0.8))
+            e.visible_shadow = False
+            out["eyes"].append(e)
+    return out
+
+
+# ----------------------------------------------------------------------------------------------- redo helpers
+def register_receive(k):
+    """pose 'receive': standing, both forearms held forward at chest height, palms up (taking a mantra / astra)"""
+    def _p_receive(h):
+        from moves import arm
+        arm(h, "L", (0.25, -0.45, -0.85), (0.15, -0.95, 0.2), (0.0, -1.0, 0.1), palm=(0, 0, 1))
+        arm(h, "R", (0.25, -0.45, -0.85), (0.15, -0.95, 0.2), (0.0, -1.0, 0.1), palm=(0, 0, 1))
+        h.fingers("L", 20); h.fingers("R", 20)
+        h.turn("head", "X", 10)
+    k.POSES["receive"] = _p_receive
+
+
+def arc_bolts(k, p0s, p1, m, n=8, jag=0.035, w=0.008, seed=0, name="arc"):
+    """thin jagged energy filaments from each point in p0s to p1 (ribbons in 3D, never a disc)"""
+    from mathutils import Vector
+    rnd = random.Random(seed)
+    out = []
+    for j, p0 in enumerate(p0s):
+        a, b = Vector(p0), Vector(p1)
+        for s in range(2):
+            pts = []
+            for i in range(n + 1):
+                t = i / n
+                p = a.lerp(b, t)
+                if 0 < i < n:
+                    p += Vector((rnd.uniform(-jag, jag), rnd.uniform(-jag, jag), rnd.uniform(-jag, jag)))
+                pts.append(tuple(p))
+            out.append(k.ribbon(f"{name}{j}_{s}", pts, [w] * len(pts), m, up=(0, 1, 0)))
+    return out
+
+
+def queen_bust(k, loc, face, skin, silk, blouse, gold, pearl, bangle, hair, ruby, name="queen"):
+    """primitive royal woman, waist up, facing -Y (before face): sculpted face (jaw, nose, almond eyes, lips, brows),
+    centre-parted hair with bun, emerald blouse, crimson pallu over the left shoulder with a gold zari border, a mukuta
+    crown of upright gold petals, choker, long haram, maang-tikka, pearl nath, jhumkas, a raised hand with green
+    bangles holding the pallu. Returns dict(queen, crown, jewelry) of world-placed objects."""
+    from mathutils import Matrix, Vector
+    dark = k.mat(name + "_kohl", (0.015, 0.01, 0.01), rough=0.4)
+    white = k.mat(name + "_eyewhite", (0.75, 0.7, 0.65), rough=0.3)
+    lip = k.mat(name + "_lip", (0.45, 0.06, 0.07), rough=0.35)
+    sind = k.mat(name + "_sindoor", (0.75, 0.04, 0.03), rough=0.5)
+    Q, C, J = [], [], []
+    S = lambda nm, r, p, m, sc=(1, 1, 1), seg=20: k.sphere(f"{name}_{nm}", r, p, m, seg=seg, scale=sc)
+    # face and head
+    Q += [S("head", 0.1, (0, 0, 1.52), skin, (0.78, 0.9, 1.08), 28), S("jaw", 0.06, (0, -0.035, 1.447), skin, (1.0, 0.95, 0.85)),
+          S("nose", 0.018, (0, -0.09, 1.508), skin, (0.65, 1.1, 1.5)), S("lips", 0.02, (0, -0.08, 1.466), lip, (1.4, 0.6, 0.42)),
+          S("neck", 0.045, (0, 0.0, 1.4), skin, (1.0, 1.0, 1.6))]
+    for sx in (-1, 1):
+        Q += [S(f"eye{sx}", 0.016, (sx * 0.033, -0.077, 1.54), white, (1.5, 0.45, 0.62), 14),
+              S(f"iris{sx}", 0.0075, (sx * 0.031, -0.084, 1.539), dark, (1, 0.6, 1), 10),
+              k.ribbon(f"{name}_lid{sx}", [(sx * 0.01, -0.085, 1.546), (sx * 0.033, -0.087, 1.551), (sx * 0.058, -0.075, 1.546)],
+                       [0.004, 0.005, 0.003], dark, up=(0, -1, 0)),
+              k.ribbon(f"{name}_brow{sx}", [(sx * 0.014, -0.086, 1.565), (sx * 0.036, -0.087, 1.573), (sx * 0.062, -0.07, 1.566)],
+                       [0.005, 0.006, 0.003], dark, up=(0, -1, 0)),
+              S(f"ear{sx}", 0.02, (sx * 0.077, 0.0, 1.515), skin, (0.5, 0.8, 1.3), 10)]
+    Q += [S("hair_cap", 0.104, (0, 0.03, 1.558), hair, (0.84, 0.9, 1.0), 24), S("bun", 0.062, (0, 0.11, 1.49), hair, (1.1, 0.9, 1.0)),
+          S("hair_sides", 0.09, (0, 0.04, 1.46), hair, (0.95, 0.7, 0.9)),
+          k.ribbon(f"{name}_parting", [(0, -0.07, 1.62), (0, -0.02, 1.645), (0, 0.03, 1.66)], [0.006, 0.006, 0.006], sind, up=(0, 0, 1)),
+          S("bindi", 0.006, (0, -0.088, 1.578), sind, (1, 0.4, 1), 8)]
+    # body: shoulders + bust in the emerald blouse, crimson saree below, pallu over the left shoulder
+    Q += [S("shoulders", 0.19, (0, 0.0, 1.3), blouse, (1.12, 0.55, 0.42), 24), S("bust", 0.17, (0, -0.02, 1.17), blouse, (1.0, 0.72, 1.0), 24),
+          k.cyl(f"{name}_waist", 0.15, 0.34, (0, 0, 0.78), silk, seg=24, r2=0.16)]
+    for sx in (-1, 1):
+        Q.append(S(f"sleeve{sx}", 0.06, (sx * 0.2, 0.0, 1.22), blouse, (0.9, 0.9, 1.3)))
+        Q.append(k.cyl(f"{name}_uarm{sx}", 0.038, 0.26, (sx * 0.21, 0.0, 0.98), skin, seg=12, r2=0.042))
+    pallu = [(-0.16, 0.09, 1.38), (-0.15, -0.06, 1.33), (-0.04, -0.13, 1.18), (0.1, -0.13, 1.02), (0.17, -0.08, 0.86)]
+    Q.append(k.ribbon(f"{name}_pallu", pallu, [0.16, 0.2, 0.22, 0.22, 0.2], silk, up=(0, -1, 0)))
+    edge = [(p[0] + 0.085, p[1] - 0.006, p[2] + 0.06) for p in pallu]
+    Q.append(k.ribbon(f"{name}_zari", edge, [0.03] * len(edge), gold, up=(0, -1, 0)))
+    Q.append(k.ribbon(f"{name}_zari2", [(p[0] - 0.09, p[1] - 0.006, p[2] - 0.06) for p in pallu], [0.022] * len(edge), gold, up=(0, -1, 0)))
+    # raised right hand at the chest holding the pallu edge, green glass bangles
+    Q += [k.cyl(f"{name}_farm", 0.032, 0.24, (0.0, 0.0, 0.0), skin, seg=12, r2=0.028)]
+    fa = Q[-1]
+    p0, p1 = Vector((-0.2, -0.04, 0.98)), Vector((-0.07, -0.16, 1.16))
+    fa.location = p0
+    fa.rotation_euler = (p1 - p0).to_track_quat("Z", "Y").to_euler()
+    Q.append(S("hand", 0.038, (-0.05, -0.17, 1.2), skin, (0.6, 0.45, 1.2), 12))
+    for b in range(5):
+        p = p0.lerp(p1, 0.72 + b * 0.04)
+        t = k.torus(f"{name}_bangle{b}", 0.034, 0.005, tuple(p), bangle, seg=20, minor=5)
+        t.rotation_euler = (p1 - p0).to_track_quat("Z", "Y").to_euler()
+        J.append(t)
+    # mukuta crown: gold band with rubies, tiered cone, upright petals
+    C += [k.torus(f"{name}_crown_band", 0.083, 0.012, (0, 0.02, 1.615), gold, seg=32, minor=6),
+          k.cyl(f"{name}_crown_cone", 0.07, 0.13, (0, 0.03, 1.615), gold, seg=20, r2=0.02),
+          S("crown_finial", 0.016, (0, 0.03, 1.76), gold, (1, 1, 1.6), 10)]
+    for j, (x, tilt, h) in enumerate(((0, 0, 1.0), (-0.04, -18, 0.75), (0.04, 18, 0.75), (-0.068, -35, 0.55), (0.068, 35, 0.55))):
+        pt = S(f"crown_petal{j}", 0.045, (x, -0.055 + abs(x) * 0.5, 1.64 + 0.03 * h), gold, (0.55, 0.18, 1.3 * h), 14)
+        pt.rotation_euler = (math.radians(-10), math.radians(tilt), 0)
+        C.append(pt)
+        C.append(S(f"crown_ruby{j}", 0.008, (x, -0.066 + abs(x) * 0.5, 1.625 + 0.02 * h), ruby, (1, 0.6, 1), 8))
+    # jewellery
+    J += [k.torus(f"{name}_choker", 0.05, 0.009, (0, -0.005, 1.375), gold, rot=(14, 0, 0), seg=28, minor=6),
+          k.torus(f"{name}_haram", 0.105, 0.01, (0, -0.06, 1.24), gold, rot=(38, 0, 0), seg=32, minor=6),
+          S("haram_pendant", 0.022, (0, -0.135, 1.18), ruby, (1, 0.5, 1.3), 10),
+          S("tikka", 0.01, (0, -0.088, 1.6), gold, (1, 0.6, 1.3), 10),
+          k.torus(f"{name}_nath", 0.02, 0.0028, (0.016, -0.09, 1.488), pearl, rot=(0, 80, 10), seg=20, minor=5),
+          S("nath_pearl", 0.006, (0.018, -0.094, 1.47), pearl, (1, 1, 1), 8)]
+    for sx in (-1, 1):
+        J += [k.cyl(f"{name}_jhumka{sx}", 0.018, 0.028, (sx * 0.08, -0.005, 1.46), gold, seg=12, r2=0.004),
+              S(f"jhumka_top{sx}", 0.008, (sx * 0.08, -0.005, 1.497), gold, (1, 1, 1), 8)]
+    import bpy
+    bpy.context.view_layer.update()   # matrix_world is stale until the view layer updates
+    R = Matrix.Rotation(math.radians(face), 4, "Z")
+    T = Matrix.Translation(Vector(loc))
+    for o in Q + C + J:
+        o.matrix_world = T @ R @ o.matrix_world
+    return dict(queen=Q, crown=C, jewelry=J)
+
+
+def soft_shaft(k, name, top, bottom, w0, w1, color=(0.6, 1.0, 0.9), strength=1.5, alpha=0.35, cam=(0, -10, 1),
+               power=1.6, fade_top=0.08, fade_end=1.0, seg=8, add=False):
+    """camera-facing light shaft with soft edges: alpha falls off across the width (power) and fades toward the
+    bottom, so it reads as a beam, not a solid bar. UV u = across, v = top->bottom. add=True: fully transparent plus
+    additive emission (strength * alpha * falloff), so it writes nothing to the normal/mist passes: use it under post ink,
+    where a mixed see-through shaft turns into a speckled dark spike."""
+    import bpy
+    from mathutils import Vector
+    t, b, c = Vector(top), Vector(bottom), Vector(cam)
+    d = (b - t).normalized()
+    side = d.cross(c - (t + b) * 0.5).normalized()
+    verts, uvs = [], []
+    for i in range(seg + 1):
+        f = i / seg
+        p = t.lerp(b, f)
+        w = (w0 + (w1 - w0) * f) * 0.5
+        verts += [tuple(p - side * w), tuple(p + side * w)]
+        uvs += [(0.0, f), (1.0, f)]
+    faces = [(2 * i, 2 * i + 1, 2 * i + 3, 2 * i + 2) for i in range(seg)]
+    me = bpy.data.meshes.new(name)
+    me.from_pydata(verts, [], faces)
+    uvl = me.uv_layers.new(name="UVMap")
+    for poly in me.polygons:
+        for li in poly.loop_indices:
+            uvl.data[li].uv = uvs[me.loops[li].vertex_index]
+    o = bpy.data.objects.new(name, me)
+    k.link(o)
+    m = bpy.data.materials.new(name + "_m")
+    nt = m.node_tree
+    nt.nodes.clear()
+    out = nt.nodes.new("ShaderNodeOutputMaterial")
+    uv = nt.nodes.new("ShaderNodeUVMap")
+    sep = nt.nodes.new("ShaderNodeSeparateXYZ")
+    nt.links.new(uv.outputs["UV"], sep.inputs[0])
+    # across: 1 - |2u - 1|, ^power
+    a1 = nt.nodes.new("ShaderNodeMath"); a1.operation = "MULTIPLY_ADD"; a1.inputs[1].default_value = 2.0; a1.inputs[2].default_value = -1.0
+    nt.links.new(sep.outputs["X"], a1.inputs[0])
+    a2 = nt.nodes.new("ShaderNodeMath"); a2.operation = "ABSOLUTE"; nt.links.new(a1.outputs[0], a2.inputs[0])
+    a3 = nt.nodes.new("ShaderNodeMath"); a3.operation = "SUBTRACT"; a3.inputs[0].default_value = 1.0; nt.links.new(a2.outputs[0], a3.inputs[1])
+    a4 = nt.nodes.new("ShaderNodeMath"); a4.operation = "POWER"; a4.inputs[1].default_value = power; nt.links.new(a3.outputs[0], a4.inputs[0])
+    # along: fade in over fade_top, fade out toward fade_end
+    fi = nt.nodes.new("ShaderNodeMapRange"); fi.inputs["From Min"].default_value = 0.0; fi.inputs["From Max"].default_value = max(fade_top, 1e-3)
+    nt.links.new(sep.outputs["Y"], fi.inputs["Value"])
+    fo = nt.nodes.new("ShaderNodeMapRange"); fo.inputs["From Min"].default_value = fade_end; fo.inputs["From Max"].default_value = 0.0
+    nt.links.new(sep.outputs["Y"], fo.inputs["Value"])
+    m1 = nt.nodes.new("ShaderNodeMath"); m1.operation = "MULTIPLY"; nt.links.new(fi.outputs["Result"], m1.inputs[0]); nt.links.new(fo.outputs["Result"], m1.inputs[1])
+    m2 = nt.nodes.new("ShaderNodeMath"); m2.operation = "MULTIPLY"; nt.links.new(m1.outputs[0], m2.inputs[0]); nt.links.new(a4.outputs[0], m2.inputs[1])
+    fa = nt.nodes.new("ShaderNodeMath"); fa.operation = "MULTIPLY"; fa.inputs[1].default_value = alpha; fa.use_clamp = True
+    nt.links.new(m2.outputs[0], fa.inputs[0])
+    em = nt.nodes.new("ShaderNodeEmission"); em.inputs["Color"].default_value = (*color[:3], 1); em.inputs["Strength"].default_value = strength
+    tr = nt.nodes.new("ShaderNodeBsdfTransparent")
+    if add:
+        st = nt.nodes.new("ShaderNodeMath"); st.operation = "MULTIPLY"; st.inputs[1].default_value = strength
+        nt.links.new(fa.outputs[0], st.inputs[0]); nt.links.new(st.outputs[0], em.inputs["Strength"])
+        mix = nt.nodes.new("ShaderNodeAddShader")
+        nt.links.new(tr.outputs[0], mix.inputs[0]); nt.links.new(em.outputs[0], mix.inputs[1])
+    else:
+        mix = nt.nodes.new("ShaderNodeMixShader")
+        nt.links.new(fa.outputs[0], mix.inputs[0]); nt.links.new(tr.outputs[0], mix.inputs[1]); nt.links.new(em.outputs[0], mix.inputs[2])
+    nt.links.new(mix.outputs[0], out.inputs["Surface"])
+    try:
+        m.surface_render_method = "BLENDED"
+    except AttributeError:
+        pass
+    o.data.materials.append(m)
+    o.visible_shadow = False
+    return o
+
+
+def mirror_baked(meshes, loc, name="mirror", tint=None, fac=0.6, blend="COLOR"):
+    """place baked hero meshes (_agent2.bake_hero) mirrored in X at loc (a facing partner for a symmetric two-shot,
+    still one rig). tint: per-object material copies with a Mix(blend) before each Principled Base Color, so the
+    original rig keeps its colours. Returns the child objects."""
+    import bpy
+    root = bpy.data.objects.new(name, None)
+    bpy.context.scene.collection.objects.link(root)
+    out, cache = [], {}
+    for i, me in enumerate(meshes):
+        o = bpy.data.objects.new(f"{name}_{i}", me)
+        bpy.context.scene.collection.objects.link(o)
+        o.parent = root
+        if tint is not None:
+            for sl in o.material_slots:
+                m = sl.material
+                if m is None or not m.use_nodes:
+                    continue
+                if m.name not in cache:
+                    m2 = m.copy()
+                    nt = m2.node_tree
+                    for n in list(nt.nodes):
+                        if n.type != "BSDF_PRINCIPLED":
+                            continue
+                        inp = n.inputs["Base Color"]
+                        mx = nt.nodes.new("ShaderNodeMix"); mx.data_type = "RGBA"; mx.blend_type = blend
+                        mx.inputs["Factor"].default_value = fac
+                        mx.inputs["B"].default_value = (*tint[:3], 1)
+                        if inp.is_linked:
+                            nt.links.new(inp.links[0].from_socket, mx.inputs["A"])
+                        else:
+                            mx.inputs["A"].default_value = inp.default_value
+                        nt.links.new(mx.outputs["Result"], inp)
+                    cache[m.name] = m2
+                sl.link = "OBJECT"
+                sl.material = cache[m.name]
+        out.append(o)
+    root.location = loc
+    root.scale = (-1, 1, 1)
+    return out

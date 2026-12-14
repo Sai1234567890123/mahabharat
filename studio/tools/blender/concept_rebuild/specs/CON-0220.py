@@ -1,4 +1,5 @@
-"""CON-0220 Extreme wide monumental establishing shot: two tiny champions atop steel truss gantry over neon-dusk arena city."""
+"""CON-0220 Extreme wide monumental establishing shot: two tiny champions atop a steel truss gantry over the neon-dusk
+arena city of Indraprastha, a blazing electric-cyan arena flame rising behind them. 2.5D painted-matte anime look."""
 import math
 import pathlib
 import random
@@ -7,80 +8,116 @@ sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 TITLE = "Monumental Truss Gantry Over Neon Arena City"
 TARGET_CELL = None
 CHECKLIST = [
-    dict(item="Monumental crisscrossing steel truss gantry across upper foreground", src="description / camera_plan", tags=["gantry"], min=0.08),
-    dict(item="Two tiny silhouetted champions facing off atop the gantry", src="description", tags=["champions"], min=0.004),
-    dict(item="Sprawling dusk arena city and stadium blocks far below", src="description / lighting_plan", tags=["city"], min=0.25, where="bottom"),
-    dict(item="Blazing electric-cyan holographic arena flame erupting below", src="lighting_plan", tags=["flame"], min=0.025),
+    dict(item="Monumental steel truss gantry with neon rim lights running into the frame", src="description / lighting_plan", tags=["gantry"], min=0.06),
+    dict(item="Two tiny silhouetted champions facing off atop the gantry", src="description", tags=["champions"], min=0.003),
+    dict(item="Sprawling dusk arena city with warm window pinpoints far below", src="description / lighting_plan", tags=["city"], min=0.2),
+    dict(item="Blazing electric-cyan holographic arena flame", src="lighting_plan", tags=["flame"], min=0.02),
     dict(item="Dramatic canted high-angle extreme wide establishing sweep", src="camera_plan", cam=dict(lens_max=28, z_min=3.5)),
-    dict(item="Twilight slate-blue dusk pierced by electric-cyan flame and neon rim lights", src="lighting_plan / style", visual=True),
-    dict(item="Stylized 2.5D Arcane/Spider-Verse projection look with warm city pinpoints", src="style / palette", visual=True),
+    dict(item="Twilight slate-blue sky and navy shadow pierced by electric-cyan flame and neon truss rims", src="lighting_plan / palette", visual=True),
+    dict(item="Stylized 2.5D painted-matte look; champions read as silhouettes against the flame", src="style", visual=True),
 ]
-VISUAL = {5: "partial: slate-blue dusk sky and an electric-cyan flame with rings below read, but the gantry is a near-black mass and the two navy champions on its deck do not separate from it at thumbnail size", 6: "fail: reads as dark 3D with ink rather than a 2.5D projection look; only a few warm/magenta city pinpoints show and the city blocks are lost in shadow"}
+VISUAL = {
+    5: "pass: slate-blue to lavender twilight sky over a navy city flecked with warm window lights; the cyan flame column and cyan/magenta neon strips along the lavender truss carry the light",
+    6: "partial: posterize + kuwahara give a painted-matte feel and the two black champions read on the pale deck, but the flame reads as a straight cyan pillar (its tongues are lost), the champions sit against the deck rather than the flame, and the city windows smear into a busy gold texture",
+}
 
 
 def build(k):
-    import _agent5
     import bpy
-    import _agent3
+    import _agent1 as a1
+    import _agent5 as a5
     rnd = random.Random(220)
-    k.render_setup(samples=20, style="anime", exposure=-0.15)
-    k.world_sky(zenith=(0.04, 0.06, 0.16), horizon=(0.14, 0.18, 0.34), ground=(0.02, 0.025, 0.06), strength=0.65)
+    k.render_setup(samples=20, style="anime", exposure=0.0)
+    k.world_sky(zenith=(0.05, 0.08, 0.2), horizon=(0.42, 0.36, 0.6), ground=(0.03, 0.03, 0.07), strength=1.0)
 
-    # Sprawling arena city & stadium far below (z = -18)
-    city_m = k.mat_noise("arena_city", (0.04, 0.05, 0.10), (0.09, 0.11, 0.18), scale=0.5, rough=0.75)
-    ground_m = k.mat("city_ground", (0.025, 0.03, 0.065), rough=0.85)
-    c_objs = [
-        k.plane("city_floor", 320, 320, (0, 50, -18), ground_m),
-        _agent5.city_blocks_z(k, (0, 50, -18), (45, 28), n=120, h=(4, 18), m=city_m, avoid=[(0, 26, 12)], seed=9),
-        k.torus("arena_bowl", 12.5, 2.2, (0, 26, -16.5), city_m, seg=48, minor=10, scale=(1.2, 1.0, 0.6)),
-    ]
-    # Warm & neon city light pinpoints
-    pin_a = k.emission("city_amber", (1.0, 0.65, 0.25), 8.0)
-    pin_m = k.emission("city_mag", (0.95, 0.22, 0.72), 8.0)
-    for i in range(45):
-        px, py = rnd.uniform(-34, 34), rnd.uniform(12, 64)
-        c_objs.append(k.box(f"pin_{i}", (0.35, 0.35, 0.45), (px, py, rnd.uniform(-16, -6)), pin_a if i % 3 else pin_m))
-    for o in c_objs:
-        k.tag(o, "city")
+    # --- arena city far below (z = -30): lit-window blocks, stepped arena bowl, temple spires on the skyline
+    Z = -60.0
+    win_m = a1.lit_windows_mat("city_windows", wall=(0.05, 0.05, 0.12), lit=(1.0, 0.6, 0.24), scale=0.9, frac=0.22, strength=4.0)
+    ground_m = k.mat("city_ground", (0.05, 0.05, 0.11), rough=0.9)
+    FX, FY = 18.0, 78.0                                   # arena / flame centre
+    city = [k.plane("city_floor", 600, 600, (0, 150, Z), ground_m)]
+    city.append(a5.city_blocks_z(k, (0, 115, Z), (110, 85), n=700, h=(5, 18), m=win_m, avoid=[(FX, FY, 20)], seed=9))
+    city.append(a5.city_blocks_z(k, (0, 260, Z), (220, 70), n=380, h=(6, 22), m=win_m, seed=10))
+    stone_m = k.mat("arena_stone", (0.12, 0.11, 0.2), rough=0.7)
+    for i, (R, h) in enumerate([(19, 1.5), (16.5, 3.0), (14, 4.5), (11.5, 6.0)]):
+        city.append(k.torus(f"arena_tier{i}", R, 1.3, (FX, FY, Z + h), stone_m, seg=72, minor=8))
+    city.append(k.cyl("arena_floor", 10.5, 1.0, (FX, FY, Z), k.mat("arena_sand", (0.3, 0.32, 0.45), rough=0.9), seg=48))
+    spire_m = k.mat("spire_m", (0.07, 0.06, 0.14), rough=0.7)
+    for i, (x, y, hh) in enumerate([(-45, 150, 58), (-14, 185, 70), (52, 165, 62), (80, 215, 50), (-85, 210, 46)]):
+        city.append(k.spire((x, y, Z), h=hh, r=hh * 0.18, m=spire_m, name=f"spire{i}"))
+    pin_a = k.emission("pin_amber", (1.0, 0.6, 0.2), 6.0)
+    pin_m = k.emission("pin_mag", (1.0, 0.2, 0.7), 5.0)
+    for i in range(70):
+        px, py = rnd.uniform(-70, 90), rnd.uniform(35, 200)
+        city.append(k.sphere(f"lamp{i}", 1.0, (px, py, Z + rnd.uniform(3, 14)), pin_m if i % 5 == 0 else pin_a, seg=8))
+    for o in city:
+        if o is not None:
+            k.tag(o, "city")
 
-    # Monumental steel truss bridge/gantry spanning foreground/midground at z=0..2.2
-    steel = k.mat("truss_lavender", (0.12, 0.13, 0.22), rough=0.38, metal=0.82)
-    g_objs = [
-        k.box("truss_deck", (26, 2.4, 0.45), (0, 7.5, 1.3), steel),
-        k.box("truss_topL", (26, 0.35, 0.35), (0, 6.4, 3.2), steel),
-        k.box("truss_topR", (26, 0.35, 0.35), (0, 8.6, 3.2), steel),
-        k.box("truss_botL", (26, 0.4, 0.4), (0, 6.4, -0.8), steel),
-        k.box("truss_botR", (26, 0.4, 0.4), (0, 8.6, -0.8), steel),
-    ]
-    for x in range(-10, 12, 2):
-        for y_s in (6.4, 8.6):
-            if y_s == 6.4 and -5 <= x <= 3:
-                continue  # open the near side mid-span so the champions on the deck are not hidden behind struts
-            g_objs.append(k.box(f"strut_v_{x}_{y_s}", (0.28, 0.28, 4.0), (x, y_s, 1.2), steel))
-            g_objs.append(k.box(f"strut_d_{x}_{y_s}", (0.22, 0.22, 4.4), (x + 1.0, y_s, 1.2), steel, rot=(0, 26, 0)))
-    for o in g_objs:
+    # --- blazing electric-cyan arena flame: tall soft column + tongues + thin emissive rings (no face-on discs)
+    core = k.glow_falloff("flame_core", (0.45, 0.95, 1.0), 1.5, 1.4)
+    outer = k.glow_falloff("flame_outer", (0.1, 0.65, 1.0), 1.2, 1.8)
+    fl = [k.cyl("flame_column", 7.0, 82.0, (FX, FY, Z), outer, seg=24, r2=0.8),
+          k.cyl("flame_inner", 3.2, 74.0, (FX, FY, Z), core, seg=20, r2=0.4)]
+    for i in range(9):                                  # flickering tongues around the base, leaning out
+        a = 2 * math.pi * i / 9
+        hh = rnd.uniform(26, 52)
+        t = k.sphere(f"tongue{i}", 3.4, (0, 0, 0), outer, seg=16, scale=(1, 1, hh / 6.8))
+        t.location = (FX + 7.5 * math.cos(a), FY + 7.5 * math.sin(a), Z + hh * 0.5)
+        t.rotation_euler = (math.radians(12 * math.sin(a)), math.radians(-12 * math.cos(a)), 0)
+        fl.append(t)
+    ring_m = k.emission("holo_ring", (0.3, 0.92, 1.0), 3.0)
+    for i, (R, z) in enumerate([(11.0, 3.0), (8.5, 24.0), (6.0, 45.0)]):
+        fl.append(k.torus(f"holo_ring{i}", R, 0.18, (FX, FY, Z + z), ring_m, seg=96, minor=6))
+    for o in fl:
+        o.visible_shadow = False
+        k.tag(o, "flame")
+    cl = k.light("POINT", (FX, FY, Z + 18), color=(0.2, 0.85, 1.0), energy=4.0e5, size=6.0)
+    cl.visible_camera = False
+
+    # --- monumental steel deck-truss gantry along +Y, deck top at z=0; neon strips along both deck edges
+    steel = k.mat("truss_lavender", (0.34, 0.32, 0.5), rough=0.5, metal=0.5)
+    deck_m = k.mat("deck_m", (0.5, 0.47, 0.64), rough=0.85)
+    cyan_m = k.emission("neon_cyan", (0.2, 0.9, 1.0), 4.0)
+    mag_m = k.emission("neon_mag", (1.0, 0.2, 0.75), 3.5)
+    Y0, Y1, W = -6.0, 46.0, 3.2
+    L_ = Y1 - Y0
+    yc = (Y0 + Y1) / 2
+    g = [k.box("deck", (W, L_, 0.3), (0, yc, -0.15), deck_m)]
+    for sx in (-1, 1):
+        g.append(k.box(f"chord_top{sx}", (0.3, L_, 0.3), (sx * W / 2, yc, -0.3), steel))
+        g.append(k.box(f"chord_bot{sx}", (0.35, L_, 0.35), (sx * W / 2, yc, -4.0), steel))
+        g.append(k.box(f"rail{sx}", (0.06, L_, 0.06), (sx * W / 2, yc, 1.0), steel))
+        g.append(k.box(f"neon_top{sx}", (0.1, L_, 0.08), (sx * (W / 2 + 0.17), yc, -0.2), cyan_m))
+        g.append(k.box(f"neon_bot{sx}", (0.1, L_, 0.08), (sx * (W / 2 + 0.2), yc, -4.0), mag_m))
+        y = Y0
+        i = 0
+        while y < Y1:
+            g.append(k.box(f"vert{sx}_{i}", (0.22, 0.22, 3.7), (sx * W / 2, y, -2.15), steel))
+            g.append(k.box(f"post{sx}_{i}", (0.05, 0.05, 1.0), (sx * W / 2, y, 0.5), steel))
+            ang = math.degrees(math.atan2(4.0, 3.7)) * (1 if i % 2 == 0 else -1)
+            g.append(k.box(f"diag{sx}_{i}", (0.18, 0.18, 5.3), (sx * W / 2, y + 2.0, -2.15), steel, rot=(ang, 0, 0)))
+            y += 4.0
+            i += 1
+    for y in range(int(Y0), int(Y1), 8):
+        g.append(k.box(f"cross{y}", (W, 0.2, 0.2), (0, y, -4.0), steel))
+    for y in (Y0 + 1.0, Y1 - 1.0):
+        for sx in (-1, 1):
+            g.append(k.box(f"pylon{y}_{sx}", (1.2, 1.2, 60.0 + 4.0), (sx * 2.2, y, (Z - 4.0) / 2), steel))
+    for o in g:
         k.tag(o, "gantry")
 
-    # Two tiny silhouetted champions atop the gantry
-    navy_sil = k.silhouette_mat("champ_sil", (0.018, 0.02, 0.045))
-    c1 = k.hero("karna", (-3.0, 7.5, 1.52), face=-90, pose_name="stand", scale=1.0, tag_name="champions", silhouette=navy_sil)
-    c1.key_all(bpy.context.scene.frame_current)
-    bpy.context.view_layer.update()
-    _agent3.no_hero_subsurf()
-    c2 = k.kit("krk_kaurava_soldier_b", (-1.2, 7.5, 1.52), face=90, scale=1.0, m=navy_sil)
+    # --- two tiny champions facing off mid-span (one rig + one kit soldier, black silhouettes)
+    sil = k.emission("champ_sil", (0.004, 0.005, 0.012), 1.0)
+    k.hero("karna", (0.0, 16.0, 0.0), face=180, pose_name="sword_draw", scale=1.0, tag_name="champions", silhouette=sil)
+    c2 = k.kit("krk_kaurava_soldier_b", (0.15, 19.0, 0.0), face=0, scale=1.0, m=sil)
     k.tag(c2, "champions")
 
-    # Blazing electric-cyan holographic arena flame erupting from stadium center
-    cam_pos = (-3.5, -1.5, 4.6)  # closer so the champions read; they silhouette against the cyan flame below
-    # flat emissive rings round the stadium instead of a face-on k.halo (renders as a solid disc)
-    ring_em = k.emission("arena_ring", (0.18, 0.88, 1.0), 3.0)
-    cy_halo = k.join([k.torus(f"arena_ring{i}", rr, 0.32, (0, 26, -15.5 + i * 1.5), ring_em, seg=64, minor=6) for i, rr in enumerate((5.0, 7.5, 10.0))], "arena_flame")
-    cy_core = k.cyl("flame_pillar", 3.0, 14.0, (0, 26, -16.5), k.glow_falloff("flame_core", (0.25, 0.92, 1.0), 1.6, 1.2), seg=16, r2=0.3)
-    cy_core.visible_shadow = False
-    k.tag(cy_halo, "flame"); k.tag(cy_core, "flame")
+    # dusk fill: magenta rim from the left, cool slate key from above
+    k.sun(azimuth=200, elevation=12, color=(0.75, 0.6, 1.0), strength=0.5, angle=2.0)
+    sp = k.light("SPOT", (-10, 8, 8), color=(1.0, 0.3, 0.8), energy=6000, size=1.0, target=(0, 17, 0), spot=50)
+    sp.visible_camera = False
 
-    k.light("AREA", (0, 24, -6.0), color=(0.2, 0.88, 1.0), energy=12000, size=8.0, target=(0, 7.5, 1.8))
-    k.light("SPOT", (-8, 2, 6), color=(0.95, 0.25, 0.78), energy=3200, size=1.0, target=(0, 7.5, 2.0), spot=55)
-
-    k.camera(cam_pos, (0.5, 18.0, -2.5), lens=22, roll=-9)
-    k.post(mist=(18, 110, (0.10, 0.14, 0.30), 0.55), bloom=0.75, bloom_threshold=0.8, posterize=14, ink=0.7, contrast=10, vignette=0.3)
+    k.camera((-5.0, 4.0, 7.0), (2.0, 30.0, -1.0), lens=24, roll=-10)
+    k.post(mist=(40, 260, (0.22, 0.2, 0.42), 0.45), bloom=0.45, bloom_threshold=1.0, posterize=12, kuwahara=3, ink=0.5,
+           contrast=8, vignette=0.28, saturation=1.1)

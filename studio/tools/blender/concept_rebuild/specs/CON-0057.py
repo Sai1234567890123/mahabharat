@@ -17,8 +17,8 @@ CHECKLIST = [
 ]
 TARGET_CELL = None
 VISUAL = {
-    4: "pass: deep cobalt-black vault pierced by a hard cyan-white core and fanned shafts that rim the inner jambs; the shafts read as hard-edged planks more than soft volume",
-    5: "partial: tiny black vow silhouette at the bottom under towering jambs gives the poster solitude, but he sits at the very bottom edge against the core glow and the arch crown is out of frame",
+    4: 'pass: monochrome midnight-cobalt megalithic walls and banded jambs, pierced by a blinding cyan-white doorway of light whose glow rims the inner jambs with a razor cyan edge',
+    5: 'partial: a tiny black vow silhouette with raised blade stands in the lit doorway in the lower third under towering jambs, a strong solitary key-art read; the pointed arch crown is cut by the top edge and the faint ray cones only show as a soft cyan bloom',
 }
 
 
@@ -35,44 +35,47 @@ def build(k):
     import _agent1 as a1
     k.POSES["vow_raise"] = vow_raise
     k.render_setup(samples=20, style="3d", exposure=0.0)
-    k.world_sky(zenith=(0.005, 0.012, 0.036), horizon=(0.015, 0.045, 0.11), ground=(0.004, 0.008, 0.022), strength=0.65)
+    k.world_sky(zenith=(0.004, 0.01, 0.03), horizon=(0.012, 0.035, 0.09), ground=(0.004, 0.008, 0.022), strength=1.3)
     k.ground(c1=(0.012, 0.024, 0.055), c2=(0.025, 0.05, 0.10), scale=0.6)
 
-    # Huge towering architectural vault & deep stone jambs
-    vault_m = k.mat_noise("poster_vault_stone", (0.03, 0.06, 0.12), (0.08, 0.14, 0.25), scale=2.5, rough=0.72, bump=0.6)
+    # huge weathered megalithic vault: twin jambs, pointed arch, massive flanking walls, a back wall with a narrow lit doorway
+    vault_m = k.mat_noise("poster_vault_stone", (0.025, 0.05, 0.1), (0.07, 0.12, 0.22), scale=2.5, rough=0.72, bump=0.6)
     vault_parts = [
         k.pillar((-3.2, 12.0, 0.0), h=14.0, r=0.85, m=vault_m, bands=8, name="vault_jamb_L"),
         k.pillar((3.2, 12.0, 0.0), h=14.0, r=0.85, m=vault_m, bands=8, name="vault_jamb_R"),
-        k.pillar((-5.2, 11.4, 0.0), h=12.0, r=0.70, m=vault_m, bands=6, name="vault_outer_L"),
-        k.pillar((5.2, 11.4, 0.0), h=12.0, r=0.70, m=vault_m, bands=6, name="vault_outer_R"),
-        k.arch((-3.2, 12.0, 14.0), (3.2, 12.0, 14.0), 3.2, 1.1, vault_m, name="vault_arch", pointed=0.9),
-        k.box("vault_wall_L", (8.0, 4.0, 20.0), (-7.5, 12.0, 10.0), vault_m),
-        k.box("vault_wall_R", (8.0, 4.0, 20.0), (7.5, 12.0, 10.0), vault_m),
-        k.box("vault_crown", (18.0, 4.0, 4.0), (0.0, 12.0, 19.2), vault_m),
-        k.sphere("poster_dais", 1.5, (0.0, 11.5, 0.7), vault_m, seg=14, scale=(1.3, 1.0, 0.6)),
+        k.arch((-3.2, 12.0, 14.0), (3.2, 12.0, 14.0), 3.4, 1.1, vault_m, name="vault_arch", pointed=0.9),
+        k.box("vault_wall_L", (16.0, 4.0, 26.0), (-12.0, 12.0, 13.0), vault_m),
+        k.box("vault_wall_R", (16.0, 4.0, 26.0), (12.0, 12.0, 13.0), vault_m),
+        k.box("vault_crown", (8.0, 4.0, 6.0), (0.0, 12.0, 22.0), vault_m),
+        k.box("back_wall_L", (6.0, 1.0, 18.0), (-4.0, 17.0, 9.0), vault_m),
+        k.box("back_wall_R", (6.0, 1.0, 18.0), (4.0, 17.0, 9.0), vault_m),
+        k.box("back_wall_top", (2.2, 1.0, 12.0), (0.0, 17.0, 12.0), vault_m),
+        k.box("poster_dais", (3.0, 2.4, 0.5), (0.0, 9.0, 0.25), vault_m),
+        k.box("poster_step", (4.0, 3.0, 0.25), (0.0, 8.8, 0.125), vault_m),
     ]
-    k.displace(vault_parts[-1], 0.22, 0.6, seed=57)
     for o in vault_parts:
         k.tag(o, "vault")
 
-    # Tiny hero silhouette at lower third raising blade
+    # tiny hero silhouette on the dais, blade raised in his vow
     sil = k.silhouette_mat("poster_hero_sil", (0.006, 0.012, 0.026))
-    k.hero("arjuna", (0.0, 11.5, 1.40), face=0, pose_name="vow_raise", scale=0.95, silhouette=sil, tag_name="hero")
-    k.tag(k.sword((-0.40, 11.4, 2.95), length=1.10, m=sil, rot=(-10, 16, 0), name="poster_blade"), "hero")
+    k.hero("arjuna", (0.0, 9.0, 0.5), face=0, pose_name="vow_raise", scale=1.12, silhouette=sil, tag_name="hero")
+    k.tag(k.sword((-0.47, 8.9, 2.3), length=1.2, m=sil, rot=(-10, 16, 0), name="poster_blade"), "hero")
 
-    # Blinding cyan core spot behind hero throwing razor rim-light along inner jambs
-    core = k.sphere("poster_cyan_core", 0.9, (0.0, 14.5, 2.3), k.emission("poster_core_em", (0.52, 0.96, 1.0), 12.0), seg=18)
+    # blinding cyan-white core: a narrow doorway of light in the back wall right behind him
+    core = k.plane("poster_cyan_core", 2.0, 6.0, (0.0, 17.6, 3.0), k.emission("poster_core_em", (0.6, 0.97, 1.0), 9.0), rot=(90, 0, 0))
     core.visible_shadow = False
     k.tag(core, "rays")
-    for o in a1.open_rays(k, (0.0, 15.5, 2.4), (0.0, -3.0, 8.0), n=14, length=26.0, spread=28.0, width=(0.3, 1.6),
-                          color=(0.30, 0.88, 1.0), strength=0.45, seed=57, name="poster_rays"):
+    for o in a1.open_rays(k, (0.0, 17.4, 2.6), (0.0, 0.0, 1.2), n=12, length=14.0, spread=12.0, width=(0.3, 1.4),
+                          color=(0.3, 0.85, 1.0), strength=0.3, seed=57, name="poster_rays"):
         k.tag(o, "rays")
+    # razor rim light along the inner jambs + a cyan pool on the floor
+    k.light("SPOT", (0.0, 16.9, 3.0), color=(0.35, 0.9, 1.0), energy=3.0e4, size=0.4, target=(0.0, 10.0, 3.0), spot=85, blend=0.15)
+    jl = k.light("AREA", (0.0, 16.5, 12.0), color=(0.2, 0.7, 1.0), energy=4000, size=1.5, target=(0.0, 12.0, 14.0))
+    jl.visible_camera = False
+    # faint cobalt moon wash so the megalithic walls read as stone mass, not void
+    wl = k.light("AREA", (0.0, 0.0, 14.0), color=(0.12, 0.25, 0.7), energy=6000, size=10.0, target=(0.0, 12.0, 8.0))
+    wl.visible_camera = False
 
-    # spot sits in front of the core sphere (inside it, the sphere blocked it)
-    k.light("SPOT", (0.0, 13.3, 2.4), color=(0.32, 0.90, 1.0), energy=1.8e4, size=0.6, target=(0.0, 11.5, 4.5), spot=70)
-    jl = k.light("AREA", (0.0, 13.5, 9.5), color=(0.18, 0.72, 1.0), energy=5000, size=2.5, target=(0.0, 11.8, 8.0))
-    jl.visible_camera = False  # an AREA light in view renders as a black square
-
-    # Low camera looking upward so hero stays in the lower third under the towering vault
-    k.camera((0.0, 1.0, 0.6), (0.0, 12.0, 6.45), lens=22)
-    k.post(mist=(10, 50, (0.04, 0.20, 0.40), 0.46), bloom=1.15, bloom_threshold=0.80, vignette=0.45, contrast=14)
+    # pulled-back low camera: the whole vault and its arch crown, hero small in the lower third
+    k.camera((0.0, -4.0, 1.2), (0.0, 12.0, 7.6), lens=22)
+    k.post(mist=(14, 50, (0.03, 0.12, 0.28), 0.4), bloom=0.9, bloom_threshold=0.9, vignette=0.45, contrast=14)

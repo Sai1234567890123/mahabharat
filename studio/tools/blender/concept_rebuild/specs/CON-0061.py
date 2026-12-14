@@ -17,49 +17,40 @@ CHECKLIST = [
 ]
 TARGET_CELL = None
 VISUAL = {
-    5: "partial: warm golden side-key from screen right with a soft cool fill, peach-tan skin, deep emerald blouse, gold crown, haram, green glass bangles and lotus-pink backdrop read; primitive bust with a simple face, the crimson zari saree shows only as a small drape and the skin SSS glow is faint",
+    5: 'partial: warm golden side-key from screen right on peach skin against a dusky lotus-pink backdrop; she reads at thumbnail as a crowned royal lady in an emerald blouse with a crimson zari-bordered pallu, green glass bangles, jhumkas, choker and haram; still a primitive figure (no female rig): a doll-like face, the pallu is a flat band with a pale fold at the shoulder, and the skin SSS glow is faint',
 }
 
 
 def build(k):
     import _agent1 as a1
-    k.render_setup(samples=20, style="painterly", exposure=-0.35)
-    k.world_sky(zenith=(0.58, 0.44, 0.46), horizon=(0.76, 0.56, 0.52), ground=(0.35, 0.24, 0.24), strength=0.6)
+    import _agent3 as a3
+    k.render_setup(samples=20, style="painterly", exposure=-0.2)
+    k.world_sky(zenith=(0.2, 0.12, 0.14), horizon=(0.3, 0.18, 0.2), ground=(0.12, 0.07, 0.08), strength=0.35)
 
-    # Soft painterly lotus-pink palace backdrop
-    bg_m = k.mat_noise("palace_lotus_bg", (0.48, 0.34, 0.38), (0.78, 0.56, 0.56), scale=2.2, rough=0.85, bump=0.2)
-    k.tag(k.plane("portrait_bg", 8, 6, (0, 2.2, 1.5), bg_m, rot=(90, 0, 0)), "backdrop")
+    # dusky lotus-pink painterly palace backdrop with a deep teal-indigo pool glow low behind her
+    bg_m = k.mat_noise("palace_lotus_bg", (0.42, 0.18, 0.27), (0.68, 0.38, 0.46), scale=1.6, rough=0.85, bump=0.2)
+    k.tag(k.plane("portrait_bg", 8, 6, (0, 1.6, 1.5), bg_m, rot=(90, 0, 0)), "backdrop")
     k.tag(k.plane("portrait_floor", 20, 20, (0, 0, 0), bg_m), "backdrop")
 
-    # Sculpted classical queen bust (no female rig in kit; built from sculpted primitives)
-    skin_m = a1.sss_feather_mat(k, "queen_peach_sss", color=(0.55, 0.3, 0.18), sss_radius=(1.0, 0.52, 0.35), sss_weight=0.65, rough=0.45)
-    silk_m = k.mat_noise("crimson_zari", (0.62, 0.04, 0.05), (0.80, 0.09, 0.07), scale=12.0, rough=0.48, bump=0.25)
-    blouse_m = k.mat("emerald_blouse", (0.008, 0.11, 0.045), rough=0.5)
-    gold_m = k.mat("royal_zari_gold", (0.98, 0.72, 0.20), rough=0.22, metal=0.95)
-    pearl_m = k.mat("nath_pearl", (0.98, 0.96, 0.90), rough=0.18, spec=0.85)
-    bangle_m = k.mat("glass_bangle", (0.06, 0.58, 0.24), rough=0.14, spec=0.9)
-    hair_m = k.mat("queen_hair", (0.03, 0.025, 0.03), rough=0.72)
+    # sculpted royal lady from primitives (no female rig in the kit)
+    skin_m = a1.sss_feather_mat(k, "queen_peach_sss", color=(0.62, 0.36, 0.24), sss_radius=(1.0, 0.5, 0.32), sss_weight=0.35, rough=0.45)
+    silk_m = k.mat_noise("crimson_zari", (0.45, 0.015, 0.03), (0.65, 0.05, 0.05), scale=40.0, rough=0.7, bump=0.3)
+    blouse_m = k.mat_noise("emerald_blouse", (0.005, 0.09, 0.04), (0.02, 0.16, 0.07), scale=30.0, rough=0.45, bump=0.2)
+    gold_m = k.mat("royal_zari_gold", (0.9, 0.62, 0.18), rough=0.3, metal=1.0)
+    pearl_m = k.mat("nath_pearl", (0.95, 0.93, 0.88), rough=0.15, spec=0.9)
+    bangle_m = k.mat("glass_bangle", (0.03, 0.5, 0.18), rough=0.08, spec=0.9)
+    hair_m = k.mat("queen_hair", (0.02, 0.015, 0.015), rough=0.55)
+    ruby_m = k.mat("q_ruby", (0.6, 0.02, 0.04), rough=0.15)
+    q = a3.queen_bust(k, (0, 0, 0), 14, skin_m, silk_m, blouse_m, gold_m, pearl_m, bangle_m, hair_m, ruby_m, name="queen")
+    for key, tag in (("queen", "queen"), ("crown", "crown"), ("jewelry", "jewelry")):
+        for o in q[key]:
+            k.tag(o, tag)
 
-    devi = a1.royal_devi_portrait(k, (0.0, 0.0, 0.0), silk_m, blouse_m, skin_m, gold_m, pearl_m, bangle_m, hair_m, name="queen_bust")
-    k.tag(devi, "queen")
-    # Also add separate tagged crown & wrist jewelry accents so checklist tags read independently
-    k.tag(a1.kiritamukuta_crown(k, (0.0, -0.01, 1.635), gold_m, k.mat("q_ruby", (0.88, 0.1, 0.12), 0.2), scale=0.97, name="queen_crown"), "crown")
-    for b in range(4):
-        k.tag(k.torus(f"q_bangle{b}", 0.044, 0.007, (0.275, -0.125, 1.43 + b * 0.016), bangle_m, rot=(12, 0, 0), seg=24, minor=6), "jewelry")
-    k.tag(k.torus("q_nath", 0.026, 0.005, (-0.028, -0.108, 1.515), pearl_m, rot=(0, 82, 12), seg=24, minor=6), "jewelry")
+    # warm golden side-key from screen right, faint teal-indigo fill from the left, warm hair rim from behind
+    k.light("AREA", (1.1, -0.9, 1.75), color=(1.0, 0.75, 0.42), energy=70, size=0.8, target=(0.0, 0.0, 1.45))
+    k.light("AREA", (-1.3, -1.2, 1.4), color=(0.35, 0.5, 0.7), energy=10, size=2.0, target=(0.0, 0.0, 1.4))
+    rim = k.light("SPOT", (-0.6, 0.9, 2.0), color=(1.0, 0.7, 0.45), energy=40, size=0.2, target=(0.0, 0.0, 1.5), spot=40)
+    rim.visible_camera = False
 
-    # extra tagged gold haram/choker and maang-tikka over the bust's own, plus simple eyes and a bindi
-    k.tag(k.torus("q_haram", 0.125, 0.02, (0, -0.06, 1.28), gold_m, rot=(32, 0, 0), seg=28, minor=8), "jewelry")
-    k.tag(k.torus("q_choker", 0.076, 0.016, (0, -0.03, 1.38), gold_m, rot=(18, 0, 0), seg=24, minor=6), "jewelry")
-    k.tag(k.sphere("q_tikka", 0.014, (0, -0.118, 1.625), gold_m, seg=10), "jewelry")
-    eye_m = k.mat("q_eye", (0.02, 0.015, 0.012), rough=0.3)
-    for sx in (-1, 1):
-        k.tag(k.sphere(f"q_eye{sx}", 0.011, (sx * 0.034, -0.11, 1.555), eye_m, seg=10, scale=(1.4, 0.6, 0.8)), "queen")
-    k.tag(k.sphere("q_bindi", 0.006, (0, -0.122, 1.592), k.mat("q_bindi", (0.7, 0.03, 0.03), 0.4), seg=8), "queen")
-
-    # Warm golden side-key + gentle peach fill
-    k.light("AREA", (1.35, -0.95, 1.85), color=(1.0, 0.80, 0.45), energy=130, size=1.4, target=(0.0, 0.0, 1.46))
-    k.light("AREA", (-1.4, -1.4, 1.6), color=(0.82, 0.78, 0.92), energy=40, size=2.2, target=(0.0, 0.0, 1.46))
-
-    k.camera((0.25, -3.0, 1.5), (0.0, 0.0, 1.52), lens=85, dof_target=(0.0, -0.08, 1.5), fstop=2.8)
-    k.post(kuwahara=4, bloom=0.45, bloom_threshold=0.88, vignette=0.25, saturation=1.10)
+    k.camera((0.45, -2.7, 1.47), (0.02, 0.0, 1.41), lens=85, dof_target=(0.03, -0.08, 1.54), fstop=2.8)
+    k.post(kuwahara=6, bloom=0.3, bloom_threshold=0.95, vignette=0.35, saturation=1.1, contrast=8)

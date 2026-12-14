@@ -919,3 +919,87 @@ def _p_seated_gesture(h):
 
 
 k.POSES["seated_gesture"] = _p_seated_gesture
+
+
+# ------------------------------------------------------------------------------------------------- redo pass (14 Dec)
+def slope_mat(name, top=(0.05, 0.14, 0.04), top2=(0.11, 0.22, 0.07), side=(0.22, 0.21, 0.18), side2=(0.36, 0.33, 0.27),
+              cut=0.55, soft=0.12, scale=0.3, rough=0.85, bump=0.5, wet=0.0):
+    """moss/grass on up-facing faces, weathered stone on steep faces (geometry normal Z drives the mix).
+    Each side gets its own noise colour pair; wet > 0 lowers stone roughness (rain-dark sheen)."""
+    m = bpy.data.materials.new(name)
+    nt = m.node_tree
+    nt.nodes.clear()
+    out = nt.nodes.new("ShaderNodeOutputMaterial")
+    bs = nt.nodes.new("ShaderNodeBsdfPrincipled")
+    nt.links.new(bs.outputs[0], out.inputs[0])
+    geo = nt.nodes.new("ShaderNodeNewGeometry")
+    sep = nt.nodes.new("ShaderNodeSeparateXYZ")
+    nt.links.new(geo.outputs["Normal"], sep.inputs[0])
+    tc = nt.nodes.new("ShaderNodeTexCoord")
+    nz = nt.nodes.new("ShaderNodeTexNoise")
+    nz.inputs["Scale"].default_value = scale
+    nz.inputs["Detail"].default_value = 8
+    nt.links.new(tc.outputs["Object"], nz.inputs["Vector"])
+    # break the slope edge up with the noise so moss creeps down in patches
+    add = nt.nodes.new("ShaderNodeMath"); add.operation = "ADD"
+    nt.links.new(sep.outputs["Z"], add.inputs[0])
+    mul = nt.nodes.new("ShaderNodeMath"); mul.operation = "MULTIPLY_ADD"
+    nt.links.new(nz.outputs["Fac"], mul.inputs[0]); mul.inputs[1].default_value = 0.5; mul.inputs[2].default_value = -0.25
+    nt.links.new(mul.outputs[0], add.inputs[1])
+    ramp = nt.nodes.new("ShaderNodeValToRGB")
+    ramp.color_ramp.elements[0].position = cut - soft
+    ramp.color_ramp.elements[1].position = cut + soft
+    nt.links.new(add.outputs[0], ramp.inputs["Fac"])
+
+    def pair(c1, c2):
+        r = nt.nodes.new("ShaderNodeValToRGB")
+        r.color_ramp.elements[0].color = (*c1, 1)
+        r.color_ramp.elements[1].color = (*c2, 1)
+        r.color_ramp.elements[0].position = 0.3
+        r.color_ramp.elements[1].position = 0.7
+        nt.links.new(nz.outputs["Fac"], r.inputs["Fac"])
+        return r.outputs["Color"]
+    mix = nt.nodes.new("ShaderNodeMix"); mix.data_type = "RGBA"
+    nt.links.new(ramp.outputs["Color"], mix.inputs["Factor"])
+    nt.links.new(pair(side, side2), mix.inputs[6])
+    nt.links.new(pair(top, top2), mix.inputs[7])
+    nt.links.new(mix.outputs[2], bs.inputs["Base Color"])
+    rmix = nt.nodes.new("ShaderNodeMapRange")
+    nt.links.new(ramp.outputs["Color"], rmix.inputs["Value"])
+    rmix.inputs["To Min"].default_value = max(0.05, rough - wet)
+    rmix.inputs["To Max"].default_value = rough
+    nt.links.new(rmix.outputs["Result"], bs.inputs["Roughness"])
+    if bump:
+        b = nt.nodes.new("ShaderNodeBump")
+        b.inputs["Strength"].default_value = bump
+        nz2 = nt.nodes.new("ShaderNodeTexNoise"); nz2.inputs["Scale"].default_value = scale * 12; nz2.inputs["Detail"].default_value = 6
+        nt.links.new(tc.outputs["Object"], nz2.inputs["Vector"])
+        nt.links.new(nz2.outputs["Fac"], b.inputs["Height"])
+        nt.links.new(b.outputs["Normal"], bs.inputs["Normal"])
+    return m
+
+
+def scatter_on(k, height_fn, center, extent, n, r=(2, 4), m=None, seed=0, avoid=(), name="canopy", min_z=None, max_slope=None, subdiv=1):
+    """canopy_blobs that follow a height function: icosphere tree crowns at height_fn(x, y)"""
+    import bmesh
+    rnd = random.Random(seed)
+    bm = bmesh.new()
+    placed = tries = 0
+    while placed < n and tries < n * 8:
+        tries += 1
+        x = center[0] + rnd.uniform(-extent[0], extent[0])
+        y = center[1] + rnd.uniform(-extent[1], extent[1])
+        if any((x - ax) ** 2 + (y - ay) ** 2 < ar ** 2 for ax, ay, ar in avoid):
+            continue
+        z = height_fn(x, y)
+        if min_z is not None and z < min_z:
+            continue
+        if max_slope is not None:
+            g = max(abs(height_fn(x + 1, y) - z), abs(height_fn(x, y + 1) - z))
+            if g > max_slope:
+                continue
+        rr = rnd.uniform(*r)
+        bmesh.ops.create_icosphere(bm, subdivisions=subdiv, radius=rr,
+                                   matrix=Matrix.Translation((x, y, z + rr * 0.35)) @ Matrix.Diagonal((1, 1, 0.75, 1)))
+        placed += 1
+    return k.mesh_obj(name, bm, m)

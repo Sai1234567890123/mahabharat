@@ -7,7 +7,7 @@ import sys
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 
 TITLE = "Over-The-Shoulder Electrified Gada Close-Up"
-TARGET_CELL = (2, 9)
+TARGET_CELL = None
 CHECKLIST = [
     dict(item="Engraved golden gada head in the tight foreground", src="description / assets", tags=["gada"], min=0.06),
     dict(item="Hero shoulder/head framing the OTS (Krishna)", src="camera_plan", tags=["krishna"], min=0.05),
@@ -18,22 +18,33 @@ CHECKLIST = [
     dict(item="Intense spark rim light vs dark storm depth", src="lighting", visual=True),
     dict(item="Storm slate + lightning gold palette", src="palette", visual=True),
 ]
-VISUAL = {6: "partial: gada head and static arcs carry a hot gold rim against dark storm depth; storm clouds read as flat brown blobs", 7: "partial: slate/gold palette holds, but the hero reads only as a crown from behind and the gada head is cropped top-right (OTS framing weak)"}
+VISUAL = {
+    6: "pass: hot gold static arcs and falling sparks rim the engraved, flanged gada head against a dark storm sky, with gold spill on Krishna's crown and raised forearm in the OTS foreground",
+    7: "partial: storm slate and lightning gold dominate, but the far light pillars sit behind the cloud bank and an empty dark plain fills the middle third, so the storm depth reads flat",
+}
 
 
 def build(k):
     import bpy
+    import math
     import _s1 as S
     from mathutils import Vector
     from moves import arm
     k.render_setup(samples=20, style="3d", exposure=0.0)
     k.world_sky(zenith=(0.05, 0.06, 0.08), horizon=(0.25, 0.2, 0.15), ground=(0.05, 0.05, 0.05), strength=0.8)
-    k.ground(c1=(0.08, 0.07, 0.06), c2=(0.16, 0.13, 0.1), scale=0.3, bump=0.8)
-    storm = [S.flat_clouds((0, -60, 25), (60, 10, 12), n=20, r=(8, 16), c1=(0.05, 0.055, 0.07), c2=(0.16, 0.16, 0.18), seed=1,
-                           emit=0.08, name="storm"),
-             S.flat_clouds((10, -45, 8), (40, 6, 4), n=10, r=(5, 9), c1=(0.1, 0.09, 0.08), c2=(0.4, 0.28, 0.14), seed=2,
-                           emit=0.2, name="smoke")]
+    k.ground(c1=(0.03, 0.03, 0.035), c2=(0.08, 0.075, 0.08), scale=0.3, bump=0.8)
+    storm = [S.flat_clouds((0, -60, 16), (70, 12, 10), n=30, r=(8, 16), c1=(0.035, 0.04, 0.055), c2=(0.12, 0.13, 0.17), seed=1,
+                           emit=0.05, name="storm"),
+             S.flat_clouds((-5, -40, 9), (40, 8, 4), n=12, r=(4, 8), c1=(0.05, 0.05, 0.06), c2=(0.22, 0.2, 0.22), seed=2,
+                           emit=0.12, name="smoke")]
     S.tag_all(storm, "storm")
+    # sky lightning forks behind the clouds and a gold storm-light rim from the pillars
+    sky = []
+    for i, (x0, x1) in enumerate(((-24, -14), (18, 26))):
+        sky += S.bolt(Vector((x0, -62, 34)), Vector((x1, -58, 6)), seg=12, amp=2.0, width=0.25, color=(0.75, 0.85, 1.0),
+                      strength=6, seed=40 + i, branches=2, name=f"sky_bolt{i}")
+    S.tag_all(sky, "storm")
+    k.light("AREA", (0, -55, 20), color=(0.6, 0.7, 1.0), energy=1.5e4, size=30, target=(0, -30, 15))
     pil = []
     for i, (x, y) in enumerate(((-30, -150), (8, -170), (40, -140))):
         pil += S.pillar_beam((x, y, 0), 150, 2.0, color=(1.0, 0.8, 0.45), strength=4, name=f"pillar{i}")
@@ -53,6 +64,12 @@ def build(k):
     for i in range(5):
         P.append(k.torus(f"gada_band{i}", 0.245 - abs(i - 2) * 0.03, 0.02, (0, 0, L + 0.1 + (i - 2) * 0.1), gold, seg=32, minor=6))
     P.append(k.cyl("gada_spike", 0.06, 0.22, (0, 0, L + 0.38), gold, seg=10, r2=0.0))
+    for i in range(8):                                   # engraved meridian flanges around the head
+        P.append(k.torus(f"gada_flange{i}", 0.262, 0.016, (0, 0, L + 0.1), gold, rot=(90, 0, i * 22.5), seg=40, minor=6,
+                         scale=(1, 1, 1)))
+    for i in range(12):
+        a = i * math.pi / 6
+        P.append(k.sphere(f"gada_boss{i}", 0.03, (math.cos(a) * 0.255, math.sin(a) * 0.255, L + 0.1), gold, seg=10))
     P.append(k.torus("gada_collar", 0.07, 0.03, (0, 0, L - 0.18), gold, seg=24, minor=6))
     gada = k.join(P, "gada")
     gada.location = hp
@@ -71,6 +88,10 @@ def build(k):
     S.tag_all(sp, "sparks")
     k.light("POINT", tuple(head + Vector((0.2, 0.3, 0.1))), color=(1.0, 0.75, 0.35), energy=60, size=0.3)
     k.light("AREA", (-3, -8, 4), color=(0.5, 0.6, 0.8), energy=600, size=6, target=(0, 0, 1.5))  # cool storm back-rim
-    cam = head + Vector((0.55, 2.3, -0.5))
-    k.camera(tuple(cam), tuple(head + Vector((1.6, -2.4, -0.2))), lens=35, dof_target=tuple(head), fstop=4)
-    k.post(mist=(20, 120, (0.3, 0.27, 0.24), 0.3), bloom=0.8, bloom_threshold=0.9, vignette=0.3, contrast=10)
+    # redo a5: true OTS: camera just behind his right shoulder, back of head + shoulder at frame left, gada head upper right
+    hd = S.bone_pos(h, "head")
+    cam = hd + Vector((-0.32, 1.9, 0.7))
+    look = head * 0.5 + (hd + Vector((0, 0, 0.1))) * 0.5
+    c = k.camera(tuple(cam), tuple(look), lens=35, dof_target=tuple(head), fstop=4)
+    bpy.context.view_layer.update()
+    k.post(mist=(20, 120, (0.08, 0.09, 0.11), 0.15), bloom=0.8, bloom_threshold=0.9, vignette=0.3, contrast=10)

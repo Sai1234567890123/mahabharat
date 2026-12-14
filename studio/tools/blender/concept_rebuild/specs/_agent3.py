@@ -741,3 +741,113 @@ def theyyam(k, loc, skin, skirt, gold, halo_m=None, eye_m=None, fire_m=None, s=1
             e.visible_shadow = False
             out["eyes"].append(e)
     return out
+
+
+# ----------------------------------------------------------------------------------------------- redo helpers
+def register_receive(k):
+    """pose 'receive': standing, both forearms held forward at chest height, palms up (taking a mantra / astra)"""
+    def _p_receive(h):
+        from moves import arm
+        arm(h, "L", (0.25, -0.45, -0.85), (0.15, -0.95, 0.2), (0.0, -1.0, 0.1), palm=(0, 0, 1))
+        arm(h, "R", (0.25, -0.45, -0.85), (0.15, -0.95, 0.2), (0.0, -1.0, 0.1), palm=(0, 0, 1))
+        h.fingers("L", 20); h.fingers("R", 20)
+        h.turn("head", "X", 10)
+    k.POSES["receive"] = _p_receive
+
+
+def arc_bolts(k, p0s, p1, m, n=8, jag=0.035, w=0.008, seed=0, name="arc"):
+    """thin jagged energy filaments from each point in p0s to p1 (ribbons in 3D, never a disc)"""
+    from mathutils import Vector
+    rnd = random.Random(seed)
+    out = []
+    for j, p0 in enumerate(p0s):
+        a, b = Vector(p0), Vector(p1)
+        for s in range(2):
+            pts = []
+            for i in range(n + 1):
+                t = i / n
+                p = a.lerp(b, t)
+                if 0 < i < n:
+                    p += Vector((rnd.uniform(-jag, jag), rnd.uniform(-jag, jag), rnd.uniform(-jag, jag)))
+                pts.append(tuple(p))
+            out.append(k.ribbon(f"{name}{j}_{s}", pts, [w] * len(pts), m, up=(0, 1, 0)))
+    return out
+
+
+def queen_bust(k, loc, face, skin, silk, blouse, gold, pearl, bangle, hair, ruby, name="queen"):
+    """primitive royal woman, waist up, facing -Y (before face): sculpted face (jaw, nose, almond eyes, lips, brows),
+    centre-parted hair with bun, emerald blouse, crimson pallu over the left shoulder with a gold zari border, a mukuta
+    crown of upright gold petals, choker, long haram, maang-tikka, pearl nath, jhumkas, a raised hand with green
+    bangles holding the pallu. Returns dict(queen, crown, jewelry) of world-placed objects."""
+    from mathutils import Matrix, Vector
+    dark = k.mat(name + "_kohl", (0.015, 0.01, 0.01), rough=0.4)
+    white = k.mat(name + "_eyewhite", (0.75, 0.7, 0.65), rough=0.3)
+    lip = k.mat(name + "_lip", (0.45, 0.06, 0.07), rough=0.35)
+    sind = k.mat(name + "_sindoor", (0.75, 0.04, 0.03), rough=0.5)
+    Q, C, J = [], [], []
+    S = lambda nm, r, p, m, sc=(1, 1, 1), seg=20: k.sphere(f"{name}_{nm}", r, p, m, seg=seg, scale=sc)
+    # face and head
+    Q += [S("head", 0.1, (0, 0, 1.52), skin, (0.78, 0.9, 1.08), 28), S("jaw", 0.06, (0, -0.035, 1.447), skin, (1.0, 0.95, 0.85)),
+          S("nose", 0.018, (0, -0.09, 1.508), skin, (0.65, 1.1, 1.5)), S("lips", 0.02, (0, -0.08, 1.466), lip, (1.4, 0.6, 0.42)),
+          S("neck", 0.045, (0, 0.0, 1.4), skin, (1.0, 1.0, 1.6))]
+    for sx in (-1, 1):
+        Q += [S(f"eye{sx}", 0.016, (sx * 0.033, -0.077, 1.54), white, (1.5, 0.45, 0.62), 14),
+              S(f"iris{sx}", 0.0075, (sx * 0.031, -0.084, 1.539), dark, (1, 0.6, 1), 10),
+              k.ribbon(f"{name}_lid{sx}", [(sx * 0.01, -0.085, 1.546), (sx * 0.033, -0.087, 1.551), (sx * 0.058, -0.075, 1.546)],
+                       [0.004, 0.005, 0.003], dark, up=(0, -1, 0)),
+              k.ribbon(f"{name}_brow{sx}", [(sx * 0.014, -0.086, 1.565), (sx * 0.036, -0.087, 1.573), (sx * 0.062, -0.07, 1.566)],
+                       [0.005, 0.006, 0.003], dark, up=(0, -1, 0)),
+              S(f"ear{sx}", 0.02, (sx * 0.077, 0.0, 1.515), skin, (0.5, 0.8, 1.3), 10)]
+    Q += [S("hair_cap", 0.104, (0, 0.03, 1.558), hair, (0.84, 0.9, 1.0), 24), S("bun", 0.062, (0, 0.11, 1.49), hair, (1.1, 0.9, 1.0)),
+          S("hair_sides", 0.09, (0, 0.04, 1.46), hair, (0.95, 0.7, 0.9)),
+          k.ribbon(f"{name}_parting", [(0, -0.07, 1.62), (0, -0.02, 1.645), (0, 0.03, 1.66)], [0.006, 0.006, 0.006], sind, up=(0, 0, 1)),
+          S("bindi", 0.006, (0, -0.088, 1.578), sind, (1, 0.4, 1), 8)]
+    # body: shoulders + bust in the emerald blouse, crimson saree below, pallu over the left shoulder
+    Q += [S("shoulders", 0.19, (0, 0.0, 1.3), blouse, (1.12, 0.55, 0.42), 24), S("bust", 0.17, (0, -0.02, 1.17), blouse, (1.0, 0.72, 1.0), 24),
+          k.cyl(f"{name}_waist", 0.15, 0.34, (0, 0, 0.78), silk, seg=24, r2=0.16)]
+    for sx in (-1, 1):
+        Q.append(S(f"sleeve{sx}", 0.06, (sx * 0.2, 0.0, 1.22), blouse, (0.9, 0.9, 1.3)))
+        Q.append(k.cyl(f"{name}_uarm{sx}", 0.038, 0.26, (sx * 0.21, 0.0, 0.98), skin, seg=12, r2=0.042))
+    pallu = [(-0.16, 0.09, 1.38), (-0.15, -0.06, 1.33), (-0.04, -0.13, 1.18), (0.1, -0.13, 1.02), (0.17, -0.08, 0.86)]
+    Q.append(k.ribbon(f"{name}_pallu", pallu, [0.16, 0.2, 0.22, 0.22, 0.2], silk, up=(0, -1, 0)))
+    edge = [(p[0] + 0.085, p[1] - 0.006, p[2] + 0.06) for p in pallu]
+    Q.append(k.ribbon(f"{name}_zari", edge, [0.03] * len(edge), gold, up=(0, -1, 0)))
+    Q.append(k.ribbon(f"{name}_zari2", [(p[0] - 0.09, p[1] - 0.006, p[2] - 0.06) for p in pallu], [0.022] * len(edge), gold, up=(0, -1, 0)))
+    # raised right hand at the chest holding the pallu edge, green glass bangles
+    Q += [k.cyl(f"{name}_farm", 0.032, 0.24, (0.0, 0.0, 0.0), skin, seg=12, r2=0.028)]
+    fa = Q[-1]
+    p0, p1 = Vector((-0.2, -0.04, 0.98)), Vector((-0.07, -0.16, 1.16))
+    fa.location = p0
+    fa.rotation_euler = (p1 - p0).to_track_quat("Z", "Y").to_euler()
+    Q.append(S("hand", 0.038, (-0.05, -0.17, 1.2), skin, (0.6, 0.45, 1.2), 12))
+    for b in range(5):
+        p = p0.lerp(p1, 0.72 + b * 0.04)
+        t = k.torus(f"{name}_bangle{b}", 0.034, 0.005, tuple(p), bangle, seg=20, minor=5)
+        t.rotation_euler = (p1 - p0).to_track_quat("Z", "Y").to_euler()
+        J.append(t)
+    # mukuta crown: gold band with rubies, tiered cone, upright petals
+    C += [k.torus(f"{name}_crown_band", 0.083, 0.012, (0, 0.02, 1.615), gold, seg=32, minor=6),
+          k.cyl(f"{name}_crown_cone", 0.07, 0.13, (0, 0.03, 1.615), gold, seg=20, r2=0.02),
+          S("crown_finial", 0.016, (0, 0.03, 1.76), gold, (1, 1, 1.6), 10)]
+    for j, (x, tilt, h) in enumerate(((0, 0, 1.0), (-0.04, -18, 0.75), (0.04, 18, 0.75), (-0.068, -35, 0.55), (0.068, 35, 0.55))):
+        pt = S(f"crown_petal{j}", 0.045, (x, -0.055 + abs(x) * 0.5, 1.64 + 0.03 * h), gold, (0.55, 0.18, 1.3 * h), 14)
+        pt.rotation_euler = (math.radians(-10), math.radians(tilt), 0)
+        C.append(pt)
+        C.append(S(f"crown_ruby{j}", 0.008, (x, -0.066 + abs(x) * 0.5, 1.625 + 0.02 * h), ruby, (1, 0.6, 1), 8))
+    # jewellery
+    J += [k.torus(f"{name}_choker", 0.05, 0.009, (0, -0.005, 1.375), gold, rot=(14, 0, 0), seg=28, minor=6),
+          k.torus(f"{name}_haram", 0.105, 0.01, (0, -0.06, 1.24), gold, rot=(38, 0, 0), seg=32, minor=6),
+          S("haram_pendant", 0.022, (0, -0.135, 1.18), ruby, (1, 0.5, 1.3), 10),
+          S("tikka", 0.01, (0, -0.088, 1.6), gold, (1, 0.6, 1.3), 10),
+          k.torus(f"{name}_nath", 0.02, 0.0028, (0.016, -0.09, 1.488), pearl, rot=(0, 80, 10), seg=20, minor=5),
+          S("nath_pearl", 0.006, (0.018, -0.094, 1.47), pearl, (1, 1, 1), 8)]
+    for sx in (-1, 1):
+        J += [k.cyl(f"{name}_jhumka{sx}", 0.018, 0.028, (sx * 0.08, -0.005, 1.46), gold, seg=12, r2=0.004),
+              S(f"jhumka_top{sx}", 0.008, (sx * 0.08, -0.005, 1.497), gold, (1, 1, 1), 8)]
+    import bpy
+    bpy.context.view_layer.update()   # matrix_world is stale until the view layer updates
+    R = Matrix.Rotation(math.radians(face), 4, "Z")
+    T = Matrix.Translation(Vector(loc))
+    for o in Q + C + J:
+        o.matrix_world = T @ R @ o.matrix_world
+    return dict(queen=Q, crown=C, jewelry=J)

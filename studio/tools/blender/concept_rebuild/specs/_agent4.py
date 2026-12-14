@@ -1174,3 +1174,110 @@ def ring_halo(k, center, face_to, radii=((4.6, 0.09), (5.3, 0.05), (6.1, 0.12), 
         b.rotation_euler = d.to_track_quat("Z", "Y").to_euler()
         out.append(b)
     return out
+
+
+# ------------------------------------------------------------------ redo helpers (a4, 14 Dec)
+def hollow_tube(k, y0, y1, r, m, center=(0.0, 1.5), sx=1.2, rings=28, seg=56, rough=0.28, mouth=0.35, seed=0,
+                name="hollow", furrow=0.0):
+    """open hollow trunk along +Y from y0 to y1: noisy, gnarled wall (radius r, x stretched by sx), ragged flared
+    mouth at y1. Seen from inside it frames the view out of the mouth. Smooth-shaded, no faceted ribs."""
+    import bmesh
+    from mathutils import noise
+    rnd = random.Random(seed)
+    off = Vector((rnd.uniform(0, 50), rnd.uniform(0, 50), rnd.uniform(0, 50)))
+    bm = bmesh.new()
+    grid = []
+    for i in range(rings + 1):
+        t = i / rings
+        y = y0 + (y1 - y0) * t
+        row = []
+        for j in range(seg):
+            a = 2 * math.pi * j / seg
+            p = Vector((math.cos(a) * 1.6, y * 0.35, math.sin(a) * 1.6)) + off
+            n = noise.noise(p) * rough + noise.noise(p * 3.1) * rough * 0.35
+            if furrow:  # bark furrows running along the trunk
+                n += furrow * noise.noise(Vector((math.cos(a) * 7.0, y * 0.45, math.sin(a) * 7.0)) + off)
+            flare = mouth * (t ** 6) * (1.0 + 0.8 * noise.noise(p * 2.0))
+            rr = r * (1.0 + n + flare)
+            row.append(bm.verts.new((center[0] + math.cos(a) * rr * sx, y, center[1] + math.sin(a) * rr)))
+        grid.append(row)
+    for i in range(rings):
+        for j in range(seg):
+            bm.faces.new((grid[i][j], grid[i][(j + 1) % seg], grid[i + 1][(j + 1) % seg], grid[i + 1][j]))
+    return k.mesh_obj(name, bm, m, smooth=True)
+
+
+def gobo_mat(name, color=(0.04, 0.08, 0.03), scale=0.25, hole=0.55):
+    """leaf-canopy gobo: opaque where noise is high, fully transparent in the gaps (dappled sun through leaves)"""
+    import bpy
+    m = bpy.data.materials.new(name)
+    nt = m.node_tree
+    nt.nodes.clear()
+    out = nt.nodes.new("ShaderNodeOutputMaterial")
+    b = nt.nodes.new("ShaderNodeBsdfDiffuse")
+    b.inputs["Color"].default_value = (*color, 1)
+    tr = nt.nodes.new("ShaderNodeBsdfTransparent")
+    mx = nt.nodes.new("ShaderNodeMixShader")
+    tc = nt.nodes.new("ShaderNodeTexCoord")
+    nz = nt.nodes.new("ShaderNodeTexNoise")
+    nz.inputs["Scale"].default_value = scale
+    nz.inputs["Detail"].default_value = 8.0
+    r = nt.nodes.new("ShaderNodeValToRGB")
+    r.color_ramp.interpolation = "CONSTANT"
+    r.color_ramp.elements[1].position = hole
+    r.color_ramp.elements[0].color = (1, 1, 1, 1)   # gaps: transparent
+    r.color_ramp.elements[1].color = (0, 0, 0, 1)   # leaves: opaque
+    nt.links.new(tc.outputs["Object"], nz.inputs["Vector"])
+    nt.links.new(nz.outputs["Fac"], r.inputs["Fac"])
+    nt.links.new(r.outputs["Color"], mx.inputs[0])
+    nt.links.new(b.outputs[0], mx.inputs[1])
+    nt.links.new(tr.outputs[0], mx.inputs[2])
+    nt.links.new(mx.outputs[0], out.inputs["Surface"])
+    return m
+
+
+def caustic_mat(name, deep=(0.05, 0.35, 0.40), line=(0.75, 1.0, 0.92), strength=3.0, scale=1.2, width=0.06):
+    """water surface seen from below: teal base with bright Voronoi caustic web (emission on the cell edges)"""
+    import bpy
+    m = bpy.data.materials.new(name)
+    nt = m.node_tree
+    nt.nodes.clear()
+    out = nt.nodes.new("ShaderNodeOutputMaterial")
+    tc = nt.nodes.new("ShaderNodeTexCoord")
+    v = nt.nodes.new("ShaderNodeTexVoronoi")
+    v.feature = "DISTANCE_TO_EDGE"
+    v.inputs["Scale"].default_value = scale
+    r = nt.nodes.new("ShaderNodeValToRGB")
+    r.color_ramp.elements[0].position = 0.0
+    r.color_ramp.elements[1].position = width
+    r.color_ramp.elements[0].color = (*line, 1)
+    r.color_ramp.elements[1].color = (*deep, 1)
+    em = nt.nodes.new("ShaderNodeEmission")
+    em.inputs["Strength"].default_value = strength
+    nt.links.new(tc.outputs["Object"], v.inputs["Vector"])
+    nt.links.new(v.outputs["Distance"], r.inputs["Fac"])
+    nt.links.new(r.outputs["Color"], em.inputs["Color"])
+    nt.links.new(em.outputs[0], out.inputs["Surface"])
+    return m
+
+
+def fire_trail(k, pts, width, seed=0, name="fire", strength=(5.0, 3.2, 1.8), fade=True, up=(0, 1, 0)):
+    """torch-swing fire trail: many short overlapping flame licks along pts (yellow core, orange, deep red edge),
+    alpha-blended plain emission (no white glow_falloff rims), thinning and dimming toward the old end (pts[0])"""
+    rnd = random.Random(seed)
+    P = [Vector(p) for p in pts]
+    layers = (((1.0, 0.78, 0.32), strength[0], 0.85, 0.3), ((1.0, 0.42, 0.06), strength[1], 0.55, 0.65),
+              ((0.75, 0.12, 0.02), strength[2], 0.3, 1.0))
+    mats = [k.emission(f"{name}_m{i}", c, s, alpha=a) for i, (c, s, a, _) in enumerate(layers)]
+    out = []
+    n = len(P)
+    for i in range(1, n - 1):   # each lick spans its neighbours, so licks overlap into one continuous trail
+        t = i / (n - 1) if fade else 1.0
+        a, c, b = P[i - 1], P[i], P[i + 1]
+        for li, (_, _, _, ws) in enumerate(layers):
+            w = width * ws * (0.25 + 0.75 * t) * rnd.uniform(0.85, 1.1)
+            jit = Vector([rnd.uniform(-0.015, 0.015) for _ in range(3)])
+            o = k.ribbon(f"{name}_{i}_{li}", [a, c + jit, b], [w * 0.7, w, w * 0.7], mats[li], up=up)
+            o.visible_shadow = False
+            out.append(o)
+    return out

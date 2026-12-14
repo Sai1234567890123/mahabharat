@@ -594,12 +594,14 @@ def tint_hero(h, color, fac=0.6, blend="COLOR", skip=("FACE_",)):
                 mx.data_type = "RGBA"
                 mx.blend_type = blend
                 mx.inputs["Factor"].default_value = fac
-                mx.inputs["B"].default_value = (*color[:3], 1)
+                ca, cb = [i for i in mx.inputs if i.type == "RGBA"][:2]
+                co = [o for o in mx.outputs if o.type == "RGBA"][0]
+                cb.default_value = (*color[:3], 1)
                 if inp.is_linked:
-                    nt.links.new(inp.links[0].from_socket, mx.inputs["A"])
+                    nt.links.new(inp.links[0].from_socket, ca)
                 else:
-                    mx.inputs["A"].default_value = inp.default_value
-                nt.links.new(mx.outputs["Result"], inp)
+                    ca.default_value = inp.default_value
+                nt.links.new(co, inp)
     return sorted(done)
 
 
@@ -1179,3 +1181,264 @@ def city_blocks_z(k, center, extent, **kw):
     if len(center) > 2:
         o.location.z += center[2]
     return o
+
+
+# ---------------------------------------------------------------- redo wave (agent 5, 14 Dec)
+def aged_bronze_mat(name, bronze=(0.32, 0.17, 0.065), verd=(0.10, 0.36, 0.29), ao_dist=0.06, hammer=40.0,
+                    rough=0.36, verd_amount=0.55, noise_scale=7.0):
+    """Dark hammered bronze (metal) with teal verdigris settled in crevices: AO mask x noise mixes a matte patina BSDF."""
+    import bpy
+    m = bpy.data.materials.new(name)
+    nt = m.node_tree
+    nt.nodes.clear()
+    N = nt.nodes.new
+    L = nt.links.new
+    out = N("ShaderNodeOutputMaterial")
+    tc = N("ShaderNodeTexCoord")
+    # hammer dents
+    vor = N("ShaderNodeTexVoronoi"); vor.inputs["Scale"].default_value = hammer
+    L(tc.outputs["Object"], vor.inputs["Vector"])
+    bp = N("ShaderNodeBump"); bp.inputs["Strength"].default_value = 0.35; bp.inputs["Distance"].default_value = 0.02
+    L(vor.outputs["Distance"], bp.inputs["Height"])
+    # scratches: stretched noise
+    mp = N("ShaderNodeMapping"); mp.inputs["Scale"].default_value = (60.0, 2.0, 2.0)
+    L(tc.outputs["Object"], mp.inputs["Vector"])
+    sn = N("ShaderNodeTexNoise"); sn.inputs["Scale"].default_value = 3.0; sn.inputs["Detail"].default_value = 4.0
+    L(mp.outputs["Vector"], sn.inputs["Vector"])
+    sr = N("ShaderNodeMapRange"); sr.inputs["From Min"].default_value = 0.55; sr.inputs["From Max"].default_value = 0.7
+    sr.inputs["To Min"].default_value = rough; sr.inputs["To Max"].default_value = rough * 0.4
+    L(sn.outputs["Fac"], sr.inputs["Value"])
+    # base bronze with tonal variation
+    vn = N("ShaderNodeTexNoise"); vn.inputs["Scale"].default_value = noise_scale; vn.inputs["Detail"].default_value = 8.0
+    L(tc.outputs["Object"], vn.inputs["Vector"])
+    cr = N("ShaderNodeValToRGB")
+    cr.color_ramp.elements[0].color = (bronze[0] * 0.55, bronze[1] * 0.5, bronze[2] * 0.5, 1)
+    cr.color_ramp.elements[1].color = (min(1, bronze[0] * 1.5), min(1, bronze[1] * 1.45), min(1, bronze[2] * 1.3), 1)
+    L(vn.outputs["Fac"], cr.inputs["Fac"])
+    b1 = N("ShaderNodeBsdfPrincipled")
+    b1.inputs["Metallic"].default_value = 1.0
+    L(cr.outputs["Color"], b1.inputs["Base Color"])
+    L(sr.outputs["Result"], b1.inputs["Roughness"])
+    L(bp.outputs["Normal"], b1.inputs["Normal"])
+    # verdigris crust
+    b2 = N("ShaderNodeBsdfPrincipled")
+    vr = N("ShaderNodeValToRGB")
+    vr.color_ramp.elements[0].color = (verd[0] * 0.6, verd[1] * 0.6, verd[2] * 0.6, 1)
+    vr.color_ramp.elements[1].color = (min(1, verd[0] * 1.6), min(1, verd[1] * 1.35), min(1, verd[2] * 1.35), 1)
+    L(vor.outputs["Distance"], vr.inputs["Fac"])
+    L(vr.outputs["Color"], b2.inputs["Base Color"])
+    b2.inputs["Roughness"].default_value = 0.9
+    b2.inputs["Specular IOR Level"].default_value = 0.2
+    # mask = (1 - AO) boosted, plus noise patches
+    ao = N("ShaderNodeAmbientOcclusion"); ao.inputs["Distance"].default_value = ao_dist; ao.samples = 8
+    am = N("ShaderNodeMapRange"); am.inputs["From Min"].default_value = 0.92; am.inputs["From Max"].default_value = 0.55
+    L(ao.outputs["AO"], am.inputs["Value"])
+    pn = N("ShaderNodeTexNoise"); pn.inputs["Scale"].default_value = noise_scale * 1.7; pn.inputs["Detail"].default_value = 10.0
+    L(tc.outputs["Object"], pn.inputs["Vector"])
+    pm = N("ShaderNodeMapRange")
+    pm.inputs["From Min"].default_value = 1.0 - verd_amount * 0.55; pm.inputs["From Max"].default_value = 1.0 - verd_amount * 0.3
+    L(pn.outputs["Fac"], pm.inputs["Value"])
+    mx = N("ShaderNodeMath"); mx.operation = "MAXIMUM"; mx.use_clamp = True
+    L(am.outputs["Result"], mx.inputs[0]); L(pm.outputs["Result"], mx.inputs[1])
+    ms = N("ShaderNodeMixShader")
+    L(mx.outputs[0], ms.inputs[0]); L(b1.outputs[0], ms.inputs[1]); L(b2.outputs[0], ms.inputs[2])
+    L(ms.outputs[0], out.inputs["Surface"])
+    return m
+
+
+def cyc_backdrop(k, name, width, depth, height, radius, m, y0=0.0, z0=0.0, seg=16):
+    """Studio cyclorama: floor from y0-depth to y0, curving up (radius) into a back wall of height. Faces -Y."""
+    import bmesh
+    bm = bmesh.new()
+    prof = [(y0 - depth, z0), (y0 - radius, z0)]
+    for i in range(1, seg + 1):
+        a = math.pi / 2 * i / seg
+        prof.append((y0 - radius + radius * math.sin(a), z0 + radius - radius * math.cos(a)))
+    prof.append((y0, z0 + height))
+    rows = []
+    for x in (-width / 2, width / 2):
+        rows.append([bm.verts.new((x, y, z)) for y, z in prof])
+    for i in range(len(prof) - 1):
+        bm.faces.new((rows[0][i], rows[1][i], rows[1][i + 1], rows[0][i + 1]))
+    bmesh.ops.recalc_face_normals(bm, faces=bm.faces)
+    return k.mesh_obj(name, bm, m, smooth=True)
+
+
+def spiral_horn(k, name, base, side, m, length=0.5, r0=0.07, turns=0.9, n=18, lift=0.35):
+    """Curled ram/buffalo horn: tube that sweeps outward (side=+-1), curls back and down, tapering."""
+    import _agent1 as a1
+    from mathutils import Vector
+    pts, rad = [], []
+    for i in range(n):
+        t = i / (n - 1)
+        a = t * turns * 2 * math.pi
+        rr = length * (0.25 + 0.55 * t)
+        pts.append(Vector((base[0] + side * (length * 0.9 * t + 0.1 * math.sin(a) * t),
+                           base[1] + rr * 0.6 * (1 - math.cos(a)) * 0.6,
+                           base[2] + lift * math.sin(a) * (1 - 0.4 * t) + 0.08 * t)))
+        rad.append(r0 * (1 - 0.88 * t) + 0.004)
+    return a1._tube(k, pts, rad, m, Vector((0, 1, 0)), name, seg=14)
+
+
+def elephant_skin_mat(name, base=(0.15, 0.135, 0.125), crack=(0.035, 0.03, 0.03), dust=(0.42, 0.37, 0.31),
+                      scale=6.0, wrinkle=14.0, bump=0.9, dust_amount=0.45):
+    """Elephant hide: voronoi crack network (distance to edge) + horizontal fold wrinkles, dusty ridges, dark creases."""
+    import bpy
+    m = bpy.data.materials.new(name)
+    nt = m.node_tree
+    nt.nodes.clear()
+    N = nt.nodes.new
+    L = nt.links.new
+    out = N("ShaderNodeOutputMaterial")
+    b = N("ShaderNodeBsdfPrincipled")
+    b.inputs["Specular IOR Level"].default_value = 0.15
+    tc = N("ShaderNodeTexCoord")
+    vor = N("ShaderNodeTexVoronoi"); vor.feature = "DISTANCE_TO_EDGE"; vor.inputs["Scale"].default_value = scale
+    nz = N("ShaderNodeTexNoise"); nz.inputs["Scale"].default_value = 3.0; nz.inputs["Detail"].default_value = 6.0
+    L(tc.outputs["Object"], nz.inputs["Vector"])
+    # warp voronoi with noise
+    warp = N("ShaderNodeVectorMath"); warp.operation = "ADD"
+    sc = N("ShaderNodeVectorMath"); sc.operation = "SCALE"; sc.inputs["Scale"].default_value = 0.12
+    L(nz.outputs["Color"], sc.inputs[0])
+    L(tc.outputs["Object"], warp.inputs[0]); L(sc.outputs[0], warp.inputs[1])
+    L(warp.outputs[0], vor.inputs["Vector"])
+    cr = N("ShaderNodeMapRange"); cr.inputs["From Min"].default_value = 0.0; cr.inputs["From Max"].default_value = 0.08
+    L(vor.outputs["Distance"], cr.inputs["Value"])  # 0 in cracks, 1 on plates
+    # fold wrinkles: wave bands along Z
+    wv = N("ShaderNodeTexWave"); wv.wave_type = "BANDS"; wv.bands_direction = "Z"
+    wv.inputs["Scale"].default_value = wrinkle; wv.inputs["Distortion"].default_value = 6.0; wv.inputs["Detail"].default_value = 3.0
+    L(warp.outputs[0], wv.inputs["Vector"])
+    wr = N("ShaderNodeMapRange"); wr.inputs["From Min"].default_value = 0.0; wr.inputs["From Max"].default_value = 0.35
+    wr.inputs["To Min"].default_value = 0.78
+    L(wv.outputs["Fac"], wr.inputs["Value"])
+    h = N("ShaderNodeMath"); h.operation = "MULTIPLY"
+    L(cr.outputs["Result"], h.inputs[0]); L(wr.outputs["Result"], h.inputs[1])
+    # fine pores
+    pv = N("ShaderNodeTexNoise"); pv.inputs["Scale"].default_value = 160.0; pv.inputs["Detail"].default_value = 2.0
+    L(tc.outputs["Object"], pv.inputs["Vector"])
+    h2 = N("ShaderNodeMath"); h2.operation = "MULTIPLY_ADD"; h2.inputs[1].default_value = 0.15
+    L(pv.outputs["Fac"], h2.inputs[0]); L(h.outputs[0], h2.inputs[2])
+    bp = N("ShaderNodeBump"); bp.inputs["Strength"].default_value = bump; bp.inputs["Distance"].default_value = 0.03
+    L(h2.outputs[0], bp.inputs["Height"]); L(bp.outputs["Normal"], b.inputs["Normal"])
+    # colour: crack dark -> base, dusty ridge tops
+    def rgba_mix():
+        n = N("ShaderNodeMix"); n.data_type = "RGBA"
+        ins = [i for i in n.inputs if i.type == "RGBA"]
+        out_ = [o for o in n.outputs if o.type == "RGBA"][0]
+        return n, ins[0], ins[1], out_
+    c1, c1a, c1b, c1o = rgba_mix()
+    c1a.default_value = (*crack, 1); c1b.default_value = (*base, 1)
+    L(h.outputs[0], c1.inputs["Factor"])
+    dm = N("ShaderNodeMapRange"); dm.inputs["From Min"].default_value = 0.55; dm.inputs["From Max"].default_value = 1.0
+    dm.inputs["To Max"].default_value = dust_amount
+    dn = N("ShaderNodeTexNoise"); dn.inputs["Scale"].default_value = 1.5; dn.inputs["Detail"].default_value = 4.0
+    L(tc.outputs["Object"], dn.inputs["Vector"])
+    dmul = N("ShaderNodeMath"); dmul.operation = "MULTIPLY"
+    L(h.outputs[0], dm.inputs["Value"]); L(dm.outputs["Result"], dmul.inputs[0]); L(dn.outputs["Fac"], dmul.inputs[1])
+    dmul2 = N("ShaderNodeMath"); dmul2.operation = "MULTIPLY"; dmul2.inputs[1].default_value = 2.0; dmul2.use_clamp = True
+    L(dmul.outputs[0], dmul2.inputs[0])
+    c2, c2a, c2b, c2o = rgba_mix()
+    c2b.default_value = (*dust, 1)
+    L(c1o, c2a); L(dmul2.outputs[0], c2.inputs["Factor"])
+    L(c2o, b.inputs["Base Color"])
+    rr = N("ShaderNodeMapRange"); rr.inputs["To Min"].default_value = 0.95; rr.inputs["To Max"].default_value = 0.7
+    L(h.outputs[0], rr.inputs["Value"]); L(rr.outputs["Result"], b.inputs["Roughness"])
+    L(b.outputs[0], out.inputs["Surface"])
+    return m
+
+
+def twisted_rope(k, name, pts, r, m, strands=3, twist=0.05, seg_per_m=60):
+    """Hemp rope: `strands` helical tubes around a polyline (pts list of Vectors), pitch `twist` m per strand turn."""
+    import _agent1 as a1
+    from mathutils import Vector
+    # resample polyline
+    dense = []
+    for i in range(len(pts) - 1):
+        a, b = Vector(pts[i]), Vector(pts[i + 1])
+        n = max(2, int((b - a).length * seg_per_m))
+        for j in range(n):
+            dense.append(a.lerp(b, j / n))
+    dense.append(Vector(pts[-1]))
+    objs = []
+    s_acc = [0.0]
+    for i in range(1, len(dense)):
+        s_acc.append(s_acc[-1] + (dense[i] - dense[i - 1]).length)
+    up = Vector((0.0, 0.0, 1.0))
+    for st in range(strands):
+        path = []
+        for i, p in enumerate(dense):
+            t = (dense[min(i + 1, len(dense) - 1)] - dense[max(i - 1, 0)]).normalized()
+            u0 = up if abs(t.dot(up)) < 0.9 else Vector((1, 0, 0))
+            side = t.cross(u0).normalized()
+            u = side.cross(t).normalized()
+            a = 2 * math.pi * (s_acc[i] / twist + st / strands)
+            path.append(p + (u * math.cos(a) + side * math.sin(a)) * r * 0.55)
+        objs.append(a1._tube(k, path, [r * 0.55] * len(path), m, Vector((0.3, 0.2, 1)).normalized(), f"{name}_s{st}", seg=8))
+    return k.join(objs, name)
+
+
+def ashlar_mat(name, c1=(0.48, 0.32, 0.18), c2=(0.62, 0.45, 0.28), mortar=(0.22, 0.15, 0.09), u="Y", v="Z",
+               brick=(0.9, 0.45), scale=1.0, rough=0.88, bump=0.6, grime=0.5):
+    """Sandstone ashlar coursing via Brick texture on world axes u (along course) and v (up); noise grime streaks."""
+    import bpy
+    m = bpy.data.materials.new(name)
+    nt = m.node_tree
+    b = nt.nodes["Principled BSDF"]
+    N = nt.nodes.new
+    L = nt.links.new
+    tc = N("ShaderNodeTexCoord")
+    sep = N("ShaderNodeSeparateXYZ")
+    L(tc.outputs["Object"], sep.inputs[0])
+    comb = N("ShaderNodeCombineXYZ")
+    L(sep.outputs[u], comb.inputs["X"]); L(sep.outputs[v], comb.inputs["Y"])
+    br = N("ShaderNodeTexBrick")
+    br.inputs["Scale"].default_value = scale
+    br.inputs["Brick Width"].default_value = brick[0]
+    br.inputs["Row Height"].default_value = brick[1]
+    br.inputs["Mortar Size"].default_value = 0.025
+    br.inputs["Color1"].default_value = (*c1, 1); br.inputs["Color2"].default_value = (*c2, 1)
+    br.inputs["Mortar"].default_value = (*mortar, 1)
+    L(comb.outputs[0], br.inputs["Vector"])
+    # vertical grime streaks
+    mp = N("ShaderNodeMapping"); mp.inputs["Scale"].default_value = (1.0, 0.08, 1.0)
+    L(comb.outputs[0], mp.inputs["Vector"])
+    gn = N("ShaderNodeTexNoise"); gn.inputs["Scale"].default_value = 1.2; gn.inputs["Detail"].default_value = 8.0
+    L(mp.outputs["Vector"], gn.inputs["Vector"])
+    gm = N("ShaderNodeMapRange"); gm.inputs["From Min"].default_value = 0.45; gm.inputs["From Max"].default_value = 0.75
+    gm.inputs["To Min"].default_value = 1.0; gm.inputs["To Max"].default_value = 1.0 - grime
+    L(gn.outputs["Fac"], gm.inputs["Value"])
+    mul = N("ShaderNodeMix"); mul.data_type = "RGBA"; mul.blend_type = "MULTIPLY"; mul.inputs["Factor"].default_value = 1.0
+    mul_in = [i for i in mul.inputs if i.type == "RGBA"]
+    mul_out = [o for o in mul.outputs if o.type == "RGBA"][0]
+    L(br.outputs["Color"], mul_in[0])
+    cmb = N("ShaderNodeCombineColor")
+    L(gm.outputs["Result"], cmb.inputs[0]); L(gm.outputs["Result"], cmb.inputs[1]); L(gm.outputs["Result"], cmb.inputs[2])
+    L(cmb.outputs[0], mul_in[1])
+    L(mul_out, b.inputs["Base Color"])
+    b.inputs["Roughness"].default_value = rough
+    b.inputs["Specular IOR Level"].default_value = 0.3
+    fn = N("ShaderNodeTexNoise"); fn.inputs["Scale"].default_value = 14.0; fn.inputs["Detail"].default_value = 6.0
+    L(tc.outputs["Object"], fn.inputs["Vector"])
+    hm = N("ShaderNodeMath"); hm.operation = "MULTIPLY_ADD"; hm.inputs[1].default_value = 0.3
+    L(fn.outputs["Fac"], hm.inputs[0]); L(br.outputs["Fac"], hm.inputs[2])
+    bp = N("ShaderNodeBump"); bp.inputs["Strength"].default_value = bump; bp.inputs["Distance"].default_value = 0.05
+    L(hm.outputs[0], bp.inputs["Height"]); L(bp.outputs["Normal"], b.inputs["Normal"])
+    return m
+
+
+def surface_hit(origin, direction, skip_prefix=("WGT",), max_hops=6):
+    """scene ray cast on evaluated geometry (deformed rigs too), skipping widget meshes; returns (loc, normal) or None"""
+    import bpy
+    from mathutils import Vector
+    bpy.context.view_layer.update()
+    dg = bpy.context.evaluated_depsgraph_get()
+    o = Vector(origin); d = Vector(direction).normalized()
+    for _ in range(max_hops):
+        hit, loc, nor, _i, obj, _m = bpy.context.scene.ray_cast(dg, o, d)
+        if not hit:
+            return None
+        if obj is not None and (obj.name.startswith(skip_prefix) or obj.hide_render):
+            o = loc + d * 1e-4
+            continue
+        return loc, nor
+    return None

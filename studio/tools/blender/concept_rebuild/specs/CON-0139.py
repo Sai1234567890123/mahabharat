@@ -25,48 +25,53 @@ VISUAL = {
 def build(k):
     from mathutils import Vector
     import _agent2 as A
+    import _agent4 as a4
 
     k.render_setup(samples=20, style="photoreal", exposure=0.0)
-    k.world_sky(zenith=(0.012, 0.01, 0.014), horizon=(0.045, 0.02, 0.012), ground=(0.01, 0.008, 0.008), strength=0.7)
+    k.world_sky(zenith=(0.002, 0.002, 0.003), horizon=(0.008, 0.004, 0.003), ground=(0.002, 0.002, 0.002), strength=0.5)
+    # trampled earth plaza with ash and stones, catching the torchlight
+    k.ground(size=250, c1=(0.03, 0.022, 0.016), c2=(0.09, 0.06, 0.04), scale=1.4, rough=0.75, bump=0.8)
 
-    k.ground(size=250, c1=(0.02, 0.015, 0.012), c2=(0.05, 0.03, 0.02), scale=0.45, rough=0.82, bump=0.4)
-
-    # Central performer swinging blazing torch overhead
-    dark_cloth = k.mat("night_warrior", (0.04, 0.028, 0.022), rough=0.55)
+    # performer swinging the blazing torch overhead
+    dark_cloth = k.mat("night_warrior", (0.05, 0.03, 0.022), rough=0.5)
     h = k.hero("arjuna", (0.0, 0.2, 0.0), face=25, pose_name="slash_up", scale=1.0, silhouette=dark_cloth, tag_name="performer")
     hp, _ = A.hand_pos(h, "R")
     torch_tip = hp + Vector((-0.65, -0.15, 0.75))
-    staff = k.cyl("torch_staff", 0.03, (torch_tip - hp).length, tuple(hp), k.mat("wood_t", (0.14, 0.08, 0.04), rough=0.7), seg=8)
+    staff = k.cyl("torch_staff", 0.035, (torch_tip - hp).length, tuple(hp), k.mat("wood_t", (0.14, 0.08, 0.04), rough=0.7), seg=8)
     staff.rotation_euler = (torch_tip - hp).to_track_quat("Z", "Y").to_euler()
     k.tag(staff, "performer")
 
-    # Sweeping circular fire arc + turbulent torch flame plume
-    FA = A.flame_ribbon([tuple(torch_tip), tuple(torch_tip + Vector((-0.4, 0.0, 0.35))),
-                         tuple(torch_tip + Vector((-0.75, 0.1, 0.75)))], 0.45, name="torch_plume", up=(0, 1, 0))
+    # the sweep: a fading trail of flame licks behind the torch + the live plume climbing off the torch head
     arc_pts = [Vector((0.0, 0.1, 1.5)) + Vector((math.cos(math.radians(a)) * 1.55, 0.0, math.sin(math.radians(a)) * 1.35))
-               for a in range(15, 195, 15)]
-    FA += A.flame_ribbon(arc_pts, 0.34, name="fire_sweep", up=(0, 1, 0))
-    FA.append(k.sphere("torch_core", 0.14, tuple(torch_tip), k.emission("core_w", (1.0, 0.94, 0.6), 28.0), seg=12))
+               for a in range(10, 125, 4)]
+    arc_pts.append(torch_tip)
+    FA = a4.fire_trail(k, arc_pts, 0.42, seed=139, name="fire_sweep")
+    plume = [torch_tip + Vector((-0.08 * j + 0.04 * math.sin(j * 1.7), 0.0, 0.11 * j)) for j in range(10)]
+    FA += a4.fire_trail(k, plume[::-1], 0.5, seed=140, name="torch_plume", strength=(7.0, 4.0, 2.2))
+    FA.append(k.sphere("torch_core", 0.09, tuple(torch_tip), k.emission("core_w", (1.0, 0.82, 0.45), 10.0), seg=12))
     for o in FA:
         k.tag(o, "fire_arc")
 
-    # Dense ballistic sparks & bouncing ground embers
-    em1 = A.embers(tuple(torch_tip), (3.4, 1.8, 1.8), n=280, color=(1.0, 0.56, 0.1), strength=26, seed=139,
-                   streak=0.22, dirn=(-0.6, 0.1, -0.45), name="ballistic_sparks")
-    em2 = A.embers((0.0, 0.4, 0.12), (4.5, 2.8, 0.1), n=180, color=(1.0, 0.42, 0.06), strength=22, seed=2,
+    # sparks thrown off the swing (thin streaks) and embers bouncing on the ground
+    em1 = A.embers(tuple(torch_tip + Vector((-0.8, 0, -0.2))), (1.8, 1.0, 1.0), n=90, color=(1.0, 0.5, 0.1), strength=6,
+                   seed=139, streak=0.3, dirn=(-0.6, 0.1, -0.45), name="ballistic_sparks")
+    em2 = A.embers((0.0, 0.6, 0.03), (3.5, 2.2, 0.02), n=160, color=(1.0, 0.36, 0.05), strength=5, seed=2,
                    streak=0.0, name="ground_embers")
     for o in (em1, em2):
         k.tag(o, "embers")
 
-    # Dim crowd silhouettes rim-lit by the firelight
-    sil = k.silhouette_mat("crowd_sil", (0.02, 0.015, 0.015))
-    cr = k.soldier_line(-9.0, 9.0, 8.5, 14, kind="krk_kaurava_soldier", m=sil, seed=139)
+    # ring of onlookers close enough to catch a warm rim from the torch
+    sil = k.mat("crowd_sil", (0.03, 0.022, 0.018), rough=0.45)
+    cr = k.soldier_line(-6.5, 6.5, 5.0, 11, kind="krk_kaurava_soldier", m=sil, seed=139)
     for o in cr:
         k.tag(o, "crowd")
 
-    # Practical firelight source
-    k.light("POINT", tuple(torch_tip + Vector((0, -0.2, 0))), color=(1.0, 0.52, 0.12), energy=950, size=0.35)
-    k.light("POINT", (0.0, -0.4, 1.2), color=(1.0, 0.42, 0.08), energy=280, size=0.6)
+    # smoke haze that the torch light blooms in
+    k.volume_box((16.0, 12.0, 5.0), (0.0, 3.0, 2.5), density=0.025, color=(0.6, 0.45, 0.35), anisotropy=0.4)
+
+    # the only light is the fire
+    k.light("POINT", tuple(torch_tip + Vector((0, -0.2, 0))), color=(1.0, 0.5, 0.12), energy=1800, size=0.35)
+    k.light("POINT", (-0.6, 0.1, 2.4), color=(1.0, 0.38, 0.06), energy=500, size=0.8)
 
     k.camera((0.0, -5.2, 1.15), (0.0, 0.5, 1.55), lens=30)
-    k.post(mist=(10, 65, (0.04, 0.02, 0.015), 0.35), bloom=0.85, contrast=16, saturation=1.18, vignette=0.35)
+    k.post(mist=(10, 65, (0.02, 0.01, 0.008), 0.3), bloom=0.5, bloom_threshold=0.95, contrast=16, saturation=1.1, vignette=0.4)

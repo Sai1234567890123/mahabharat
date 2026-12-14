@@ -1592,3 +1592,248 @@ def hollow_trunk_frame(k, loc, bark_m, moss_m, name="hollow_trunk"):
     o = k.join(P, name)
     o.location = loc
     return o
+
+
+# ------------------------------------------------------------------ redo helpers (14 Dec)
+def body_front(h, x, z, y0=-2.0, default=-0.12):
+    """y of the hero's front surface at world (x, z): ray-cast toward +Y onto the posed meshes (hero faces -Y)"""
+    import bpy
+    bpy.context.view_layer.update()
+    dg = bpy.context.evaluated_depsgraph_get()
+    hit, loc, nrm, idx, ob, mtx = bpy.context.scene.ray_cast(dg, Vector((x, y0, z)), Vector((0, 1, 0)))
+    return loc.y if hit else default
+
+
+def fitted_rakshasa_kit(k, h, bronze_m, sash_m, horn_m, eye_m=None, name="kit", off=0.018):
+    """rakshasa armour fitted to a posed hero facing -Y (build it before any other geometry: it ray-casts the body):
+    cross-chest straps hugging the chest, carved medallion, layered left pauldron, open-face horned helm, cloth sash.
+    Returns (armor_parts, eye_objs)."""
+    import bpy
+    from mathutils import Matrix
+    bpy.context.view_layer.update()
+    hd = h.rig.matrix_world @ h.pb["head"].head
+    sc = h.rig.scale[0]
+    zc, zsh, zw = 1.2 * sc, 1.42 * sc, 1.0 * sc
+    P = []
+
+    def strap(a, b, w, nm, n=9):
+        pts = []
+        for i in range(n):
+            t = i / (n - 1)
+            x = a[0] + (b[0] - a[0]) * t
+            z = a[1] + (b[1] - a[1]) * t
+            pts.append((x, body_front(h, x, z) - off, z))
+        o = k.ribbon(nm, pts, [w] * n, bronze_m, up=(0, -1, 0))
+        md = o.modifiers.new("solid", "SOLIDIFY")
+        md.thickness = 0.014
+        return o
+
+    P.append(strap((-0.19 * sc, zsh - 0.02), (0.17 * sc, zw), 0.075 * sc, name + "_strapA"))
+    P.append(strap((0.19 * sc, zsh - 0.02), (-0.17 * sc, zw), 0.075 * sc, name + "_strapB"))
+    # studs along straps
+    for sx in (-1, 1):
+        for i in range(1, 6):
+            t = i / 6
+            x = -sx * 0.19 * sc + (sx * 0.17 * sc + sx * 0.19 * sc) * t
+            z = (zsh - 0.02) + (zw - zsh + 0.02) * t
+            if abs(x) < 0.05:
+                continue
+            P.append(k.sphere(f"{name}_stud{sx}{i}", 0.012 * sc, (x, body_front(h, x, z) - off - 0.014, z), bronze_m, seg=8))
+    # medallion at the crossing
+    zm = (zsh - 0.02 + zw) / 2
+    ym = body_front(h, 0.0, zm) - off - 0.02
+    P.append(k.cyl(name + "_med", 0.10 * sc, 0.03, (0, ym + 0.02, zm), bronze_m, seg=32, rot=(90, 0, 0)))
+    P.append(k.torus(name + "_med_rim", 0.10 * sc, 0.016 * sc, (0, ym - 0.012, zm), bronze_m, rot=(90, 0, 0), seg=32, minor=8))
+    # carved boar face on the medallion: snout + brow + tusks
+    P.append(k.sphere(name + "_snout", 0.034 * sc, (0, ym - 0.025, zm - 0.015), bronze_m, seg=12, scale=(1.0, 0.8, 0.8)))
+    P.append(k.sphere(name + "_brow", 0.05 * sc, (0, ym - 0.016, zm + 0.035), bronze_m, seg=12, scale=(1.3, 0.5, 0.45)))
+    for sx in (-1, 1):
+        P.append(curled_horn(k, (sx * 0.025 * sc, ym - 0.03, zm - 0.03), (sx * 0.6, -0.3, 0.7), horn_m, r0=0.012 * sc,
+                             L=0.07 * sc, curl=1.6, n=5, name=f"{name}_tusk{sx}"))
+    # layered pauldron on the hero's left shoulder (+X)
+    for i in range(3):
+        P.append(k.sphere(f"{name}_paul{i}", (0.15 - 0.022 * i) * sc, (0.24 * sc + 0.02 * i, 0.0, zsh + 0.02 - 0.075 * i),
+                          bronze_m, seg=20, scale=(1.0, 1.05, 0.55)))
+    for j in range(3):
+        P.append(k.cyl(f"{name}_spike{j}", 0.022 * sc, 0.13 * sc, (0.22 * sc + 0.06 * j, -0.02 + 0.03 * (j - 1), zsh + 0.07),
+                       bronze_m, seg=8, r2=0.003, rot=(0, 30 + 12 * j, 0)))
+    # right shoulder: a single strap buckle only (asymmetric)
+    P.append(k.sphere(name + "_rbuckle", 0.04 * sc, (-0.19 * sc, body_front(h, -0.19 * sc, zsh - 0.02) - off - 0.01, zsh - 0.02),
+                      bronze_m, seg=12, scale=(1, 0.5, 1)))
+    # open-face helm: dome above the brow, brow ridge, cheek plates, crest, curled horns
+    hz = hd.z + 0.20 * sc
+    P.append(k.sphere(name + "_helm", 0.135 * sc, (hd.x, hd.y + 0.01, hz + 0.02), bronze_m, seg=28, scale=(1.0, 1.1, 0.78)))
+    yb = body_front(h, 0.0, hz - 0.05, default=hd.y - 0.11)
+    P.append(k.torus(name + "_brow_ridge", 0.13 * sc, 0.02 * sc, (hd.x, hd.y + 0.005, hz - 0.045), bronze_m, seg=32, minor=8,
+                     scale=(1.0, 1.12, 1.0)))
+    P.append(k.ribbon(name + "_crest", [(0, hd.y + 0.14, hz + 0.08), (0, hd.y + 0.02, hz + 0.14), (0, yb - 0.02, hz + 0.02)],
+                      [0.02, 0.05, 0.03], bronze_m, up=(1, 0, 0)))
+    P[-1].modifiers.new("solid", "SOLIDIFY").thickness = 0.03
+    for sx in (-1, 1):
+        P.append(curled_horn(k, (sx * 0.11 * sc, hd.y + 0.0, hz + 0.02), (sx * 0.85, -0.1, 0.5), horn_m, r0=0.05 * sc,
+                             L=0.46 * sc, curl=2.6, n=12, name=f"{name}_horn{sx}"))
+    # sash: crimson cloth band around the waist + two hanging tails
+    band = []
+    rx, ry = 0.17 * sc, 0.0
+    yf = body_front(h, 0.0, zw - 0.02)
+    ry = abs(yf) + 0.03
+    for i in range(33):
+        a = 2 * math.pi * i / 32
+        band.append((math.sin(a) * (rx + 0.03), -math.cos(a) * ry, zw - 0.03 + 0.015 * math.sin(3 * a)))
+    sash = k.ribbon(name + "_sash", band, [0.11 * sc] * 33, sash_m, up=(0, 0, 1))
+    sash.modifiers.new("solid", "SOLIDIFY").thickness = 0.02
+    tails = []
+    for j, x in enumerate((-0.06, 0.03)):
+        pts = [(x * sc, yf - 0.05, zw - 0.06), (x * sc - 0.02, yf - 0.07, zw - 0.3), (x * sc - 0.035 + 0.02 * j, yf - 0.08, zw - 0.55)]
+        t = k.ribbon(f"{name}_tail{j}", pts, [0.1 * sc, 0.12 * sc, 0.13 * sc], sash_m, up=(0, -1, 0))
+        t.modifiers.new("solid", "SOLIDIFY").thickness = 0.012
+        tails.append(t)
+    eyes = []
+    if eye_m is not None:
+        for sx in (-1, 1):
+            ex, ez = sx * 0.035 * sc, hd.z + 0.10 * sc
+            eyes.append(k.sphere(f"{name}_eye{sx}", 0.013 * sc, (ex, body_front(h, ex, ez, default=hd.y - 0.1) - 0.006, ez), eye_m, seg=10,
+                                 scale=(1.3, 0.6, 0.7)))
+    return P + [sash] + tails, eyes
+
+
+def moss_top_mat(name, bark=((0.07, 0.05, 0.03), (0.17, 0.12, 0.07)), moss=((0.06, 0.2, 0.04), (0.2, 0.42, 0.08)),
+                 up=0.15, soft=0.35, scale=6.0, bump=0.6):
+    """bark everywhere, cushion moss on up-facing surfaces (geometry normal z above `up`), noisy border"""
+    import bpy
+    m = bpy.data.materials.new(name)
+    nt = m.node_tree
+    b = nt.nodes["Principled BSDF"]
+    b.inputs["Roughness"].default_value = 0.92
+    L = nt.links.new
+    tc = nt.nodes.new("ShaderNodeTexCoord")
+    geo = nt.nodes.new("ShaderNodeNewGeometry")
+    sep = nt.nodes.new("ShaderNodeSeparateXYZ")
+    L(geo.outputs["Normal"], sep.inputs[0])
+    nz = nt.nodes.new("ShaderNodeTexNoise"); nz.inputs["Scale"].default_value = scale; nz.inputs["Detail"].default_value = 8
+    L(tc.outputs["Object"], nz.inputs["Vector"])
+    add = nt.nodes.new("ShaderNodeMath"); add.operation = "ADD"
+    mul = nt.nodes.new("ShaderNodeMath"); mul.operation = "MULTIPLY"; mul.inputs[1].default_value = 0.5
+    L(nz.outputs["Fac"], mul.inputs[0]); L(sep.outputs["Z"], add.inputs[0]); L(mul.outputs[0], add.inputs[1])
+    mr = nt.nodes.new("ShaderNodeMapRange")
+    mr.inputs["From Min"].default_value = up + 0.25; mr.inputs["From Max"].default_value = up + 0.25 + soft
+    L(add.outputs[0], mr.inputs["Value"])
+    rb = nt.nodes.new("ShaderNodeValToRGB")
+    rb.color_ramp.elements[0].color = (*bark[0], 1); rb.color_ramp.elements[1].color = (*bark[1], 1)
+    rm = nt.nodes.new("ShaderNodeValToRGB")
+    rm.color_ramp.elements[0].color = (*moss[0], 1); rm.color_ramp.elements[1].color = (*moss[1], 1)
+    nz2 = nt.nodes.new("ShaderNodeTexNoise"); nz2.inputs["Scale"].default_value = scale * 5; nz2.inputs["Detail"].default_value = 6
+    L(tc.outputs["Object"], nz2.inputs["Vector"])
+    L(nz2.outputs["Fac"], rb.inputs["Fac"]); L(nz2.outputs["Fac"], rm.inputs["Fac"])
+    mx = nt.nodes.new("ShaderNodeMix"); mx.data_type = "RGBA"
+    L(mr.outputs["Result"], mx.inputs["Factor"]); L(rb.outputs["Color"], mx.inputs["A"]); L(rm.outputs["Color"], mx.inputs["B"])
+    L(mx.outputs["Result"], b.inputs["Base Color"])
+    bp = nt.nodes.new("ShaderNodeBump"); bp.inputs["Strength"].default_value = bump
+    L(nz2.outputs["Fac"], bp.inputs["Height"]); L(bp.outputs["Normal"], b.inputs["Normal"])
+    return m
+
+
+def lit_windows_mat(name, wall=(0.12, 0.12, 0.22), lit=(1.0, 0.62, 0.25), scale=0.7, frac=0.35, strength=2.5, seed_scale=3.0):
+    """night city facade: wall colour + a grid of small emissive windows, about `frac` of them lit (object coords)"""
+    import bpy
+    m = bpy.data.materials.new(name)
+    nt = m.node_tree
+    b = nt.nodes["Principled BSDF"]
+    b.inputs["Base Color"].default_value = (*wall, 1)
+    b.inputs["Roughness"].default_value = 0.8
+    L = nt.links.new
+    tc = nt.nodes.new("ShaderNodeTexCoord")
+    br = nt.nodes.new("ShaderNodeTexBrick")
+    br.inputs["Scale"].default_value = scale
+    br.inputs["Mortar Size"].default_value = 0.08
+    br.inputs["Row Height"].default_value = 0.35
+    br.inputs["Color1"].default_value = (1, 1, 1, 1); br.inputs["Color2"].default_value = (1, 1, 1, 1)
+    br.inputs["Mortar"].default_value = (0, 0, 0, 1)
+    L(tc.outputs["Object"], br.inputs["Vector"])
+    vo = nt.nodes.new("ShaderNodeTexVoronoi"); vo.inputs["Scale"].default_value = scale * seed_scale
+    L(tc.outputs["Object"], vo.inputs["Vector"])
+    gt = nt.nodes.new("ShaderNodeMath"); gt.operation = "LESS_THAN"; gt.inputs[1].default_value = frac
+    L(vo.outputs["Color"], gt.inputs[0])
+    mul = nt.nodes.new("ShaderNodeMath"); mul.operation = "MULTIPLY"
+    L(br.outputs["Color"], mul.inputs[0]); L(gt.outputs[0], mul.inputs[1])
+    sm = nt.nodes.new("ShaderNodeMath"); sm.operation = "MULTIPLY"; sm.inputs[1].default_value = strength
+    L(mul.outputs[0], sm.inputs[0])
+    b.inputs["Emission Color"].default_value = (*lit, 1)
+    L(sm.outputs[0], b.inputs["Emission Strength"])
+    return m
+
+
+def snow_ground_mat(name, slate=(0.05, 0.055, 0.065), snow=(0.55, 0.58, 0.62), cover=0.45, scale=1.2):
+    """slate paving dusted with snow: noise patches of rough white over dark wet stone"""
+    import bpy
+    m = bpy.data.materials.new(name)
+    nt = m.node_tree
+    b = nt.nodes["Principled BSDF"]
+    L = nt.links.new
+    tc = nt.nodes.new("ShaderNodeTexCoord")
+    nz = nt.nodes.new("ShaderNodeTexNoise"); nz.inputs["Scale"].default_value = scale; nz.inputs["Detail"].default_value = 10
+    L(tc.outputs["Object"], nz.inputs["Vector"])
+    rp = nt.nodes.new("ShaderNodeValToRGB")
+    rp.color_ramp.elements[0].position = cover; rp.color_ramp.elements[1].position = cover + 0.08
+    rp.color_ramp.elements[0].color = (*slate, 1); rp.color_ramp.elements[1].color = (*snow, 1)
+    L(nz.outputs["Fac"], rp.inputs["Fac"]); L(rp.outputs["Color"], b.inputs["Base Color"])
+    rr = nt.nodes.new("ShaderNodeMapRange"); rr.inputs["To Min"].default_value = 0.35; rr.inputs["To Max"].default_value = 0.9
+    rr.inputs["From Min"].default_value = cover; rr.inputs["From Max"].default_value = cover + 0.08
+    L(nz.outputs["Fac"], rr.inputs["Value"]); L(rr.outputs["Result"], b.inputs["Roughness"])
+    bp = nt.nodes.new("ShaderNodeBump"); bp.inputs["Strength"].default_value = 0.3
+    L(nz.outputs["Fac"], bp.inputs["Height"]); L(bp.outputs["Normal"], b.inputs["Normal"])
+    return m
+
+
+def snow_lane(k, y0=-3.0, y1=24.0, half_w=2.8, h=(5.5, 8.0), seed=0, lamp=True):
+    """narrow snow-dusted night lane of an old town: slate paving with snow, charcoal stone house walls both sides with
+    dark doors, wooden balconies and snow on ledges, a faint cool lamp at the far end. Returns (ground, [wall parts])."""
+    rnd = random.Random(seed)
+    g = k.plane("lane_ground", 2 * half_w + 8, y1 - y0 + 10, (0, (y0 + y1) / 2, 0), snow_ground_mat("lane_snow"))
+    wall_m = k.mat_noise("lane_wall", (0.035, 0.035, 0.04), (0.08, 0.08, 0.09), scale=2.5, rough=0.9, bump=0.6)
+    wood_m = k.mat_noise("lane_wood", (0.04, 0.03, 0.022), (0.09, 0.065, 0.045), scale=8, rough=0.8, bump=0.3)
+    snow_m = k.mat("lane_snow_ledge", (0.62, 0.65, 0.7), rough=0.9)
+    door_m = k.mat("lane_door", (0.012, 0.012, 0.015), rough=0.9)
+    P = []
+    for sx in (-1, 1):
+        y = y0
+        while y < y1:
+            w = rnd.uniform(3.5, 6.0)
+            hh = rnd.uniform(*h)
+            x = sx * (half_w + 1.5 + rnd.uniform(-0.15, 0.15))
+            P.append(k.box(f"house{sx}_{y:.0f}", (3.0, w - 0.1, hh), (x, y + w / 2, hh / 2), wall_m))
+            P.append(k.box(f"roofsnow{sx}_{y:.0f}", (3.2, w, 0.12), (x, y + w / 2, hh + 0.06), snow_m))
+            P.append(k.box(f"door{sx}_{y:.0f}", (0.08, 1.0, 2.1), (sx * (half_w - 0.02), y + w * 0.4, 1.05), door_m))
+            if rnd.random() < 0.6:
+                bz = rnd.uniform(2.6, 3.4)
+                P.append(k.box(f"balc{sx}_{y:.0f}", (0.7, w * 0.6, 0.12), (sx * (half_w - 0.35), y + w / 2, bz), wood_m))
+                P.append(k.box(f"balcsnow{sx}_{y:.0f}", (0.7, w * 0.6, 0.05), (sx * (half_w - 0.35), y + w / 2, bz + 0.085), snow_m))
+                P.append(k.box(f"rail{sx}_{y:.0f}", (0.05, w * 0.6, 0.6), (sx * (half_w - 0.68), y + w / 2, bz + 0.36), wood_m))
+            y += w
+    P.append(k.box("lane_end", (2 * half_w + 6, 1.0, 9.0), (0, y1 + 0.5, 4.5), wall_m))
+    if lamp:
+        lm = k.emission("lane_lamp", (0.55, 0.7, 1.0), 4.0)
+        P.append(k.sphere("lane_lamp", 0.12, (half_w - 0.4, y1 - 1.0, 3.2), lm, seg=10))
+        L = k.light("POINT", (half_w - 0.6, y1 - 1.2, 3.1), color=(0.5, 0.65, 1.0), energy=120, size=0.3)
+        L.visible_camera = False
+    return g, P
+
+
+def snow_flakes(k, center, spread, n=200, seed=0, size=(0.012, 0.03), streak=0.06, strength=0.9, name="snow"):
+    """falling snow as tiny camera-facing streak cards (one mesh), soft white emission so they read in the dark"""
+    import bmesh
+    rnd = random.Random(seed)
+    bm = bmesh.new()
+    for i in range(n):
+        x = center[0] + rnd.uniform(-spread[0], spread[0])
+        y = center[1] + rnd.uniform(-spread[1], spread[1])
+        z = center[2] + rnd.uniform(-spread[2], spread[2])
+        w = rnd.uniform(*size)
+        hgt = w + streak * rnd.uniform(0.3, 1.0)
+        dx = rnd.uniform(-0.3, 0.3) * hgt
+        vs = [bm.verts.new((x - w / 2, y, z)), bm.verts.new((x + w / 2, y, z)),
+              bm.verts.new((x + w / 2 + dx, y, z + hgt)), bm.verts.new((x - w / 2 + dx, y, z + hgt))]
+        bm.faces.new(vs)
+    o = k.mesh_obj(name, bm, k.emission(name + "_m", (0.9, 0.95, 1.0), strength))
+    o.visible_shadow = False
+    return o

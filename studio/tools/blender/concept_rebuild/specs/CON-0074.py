@@ -6,7 +6,7 @@ import sys
 sys.path.insert(0, os.path.dirname(__file__))
 
 TITLE = "Dual-Tone Cave Fire & Smoke Rim"
-TARGET_CELL = (6, 3)
+TARGET_CELL = None
 CHECKLIST = [
     dict(item="Dark-skinned hero in a medium shot, centre of frame", src="description", tags=["hero"], min=0.08, where="center"),
     dict(item="Flying hair cards streaming off the head", src="description / assets", tags=["hair"], min=0.004),
@@ -32,37 +32,38 @@ def build(k):
     k.tag(hair, "hair")
     # rims: amber fire right-back, icy blue left-back, almost no front fill
     k.light("SPOT", (2.6, 1.8, 2.0), (1.0, 0.42, 0.1), 2600, size=0.4, target=head, spot=40)
-    k.light("SPOT", (-2.6, 1.8, 2.0), (0.25, 0.6, 1.0), 2200, size=0.4, target=head, spot=40)
+    k.light("SPOT", (-2.6, 1.8, 2.0), (0.25, 0.6, 1.0), 3200, size=0.4, target=head, spot=40)
     k.light("AREA", (0, -3, 0.5), (0.5, 0.45, 0.5), 30, size=3, target=head)
     # cave floor and back wall
     k.ground(size=40, c1=(0.02, 0.018, 0.016), c2=(0.05, 0.04, 0.035), scale=2.0)
     rock = k.mat_noise("cave", (0.01, 0.01, 0.012), (0.04, 0.035, 0.035), scale=1.5, bump=0.8)
     s.rocks(k, "cave_wall", (0, 7, 2), (8, 1, 4), 26, (1.5, 3.0), rock, seed=4)
-    # fire on the right: flame tongues + embers + glow
-    fire_m = k.emission("fire", (1.0, 0.3, 0.04), 5)
-    core_m = k.emission("fire_core", (1.0, 0.65, 0.2), 8)
-    fl = []
+    # fire on the right: stone brazier with layered cel flame tongues (flat, facing the camera), embers, warm light
     import random
+    import _agent3
     rnd = random.Random(3)
-    for i in range(18):
-        x, y = rnd.uniform(1.2, 3.0), rnd.uniform(1.0, 3.5)
-        hh = rnd.uniform(0.8, 2.6)
-        fl.append(k.cyl(f"flame{i}", rnd.uniform(0.12, 0.3), hh, (x, y, 0), fire_m if i % 3 else core_m, seg=10, r2=0.0,
-                        rot=(rnd.uniform(-10, 10), rnd.uniform(-15, 5), 0)))
-    fire = k.join(fl, "fire")
+    bowl_m = k.mat_noise("brazier", (0.05, 0.035, 0.03), (0.12, 0.08, 0.06), scale=4, rough=0.7, bump=0.4)
+    F = [k.cyl("brazier_foot", 0.25, 0.55, (1.75, 2.4, 0), bowl_m, seg=16, r2=0.18),
+         k.cyl("brazier_bowl", 0.35, 0.3, (1.75, 2.4, 0.55), bowl_m, seg=20, r2=0.7)]
+    layers = ((k.emission("fl_out", (1.0, 0.22, 0.03), 3.0), 1.0, 0.75, 1.62),
+              (k.emission("fl_mid", (1.0, 0.45, 0.08), 4.0), 0.75, 0.5, 1.58),
+              (k.emission("fl_core", (1.0, 0.78, 0.35), 4.0), 0.45, 0.28, 1.54))
+    for li, (m, hs, ws, yy) in enumerate(layers):
+        for t in range(5):
+            x = 1.75 + (t - 2) * 0.11 * ws / 0.5
+            F.append(_agent3.flame_shape(k, f"fl{li}{t}", (x, 0.8), hs * rnd.uniform(0.7, 1.15), ws * rnd.uniform(0.45, 0.65), m,
+                                         sway=0.3, phase=rnd.uniform(0, 6), lean=-0.4, y=yy + 0.8 - t * 0.01))
+    fire = k.join(F, "fire")
     k.tag(fire, "fire")
-    em = s.embers(k, (1.8, 0.5, 1.8), (1.4, 1.2, 1.4), n=60, seed=5, color=(1.0, 0.5, 0.12), dir=(-0.3, 0, 1), length=(0.05, 0.15), width=(0.01, 0.025))
+    em = s.embers(k, (1.5, 1.4, 2.2), (0.9, 0.6, 1.2), n=50, seed=5, color=(1.0, 0.5, 0.12), dir=(-0.3, 0, 1), length=(0.05, 0.12), width=(0.01, 0.02))
     k.tag(em, "fire")
-    glow = k.sphere("fire_glow", 1.4, (2.4, 2.6, 1.2), k.glow_falloff("fire_gm", (1.0, 0.3, 0.05), 0.5, 2.5), seg=24)
-    k.tag(glow, "fire")
-    k.light("POINT", (2.4, 1.6, 1.0), (1.0, 0.4, 0.1), 900, size=1.0)
-    # blue mist / smoke plane on the left
-    mist_m = k.glow_falloff("mist_m", (0.12, 0.4, 1.0), 0.5, 2.5)
-    mist = s.blobs(k, "mist", (-2.0, 2.2, 1.2), (1.0, 1.0, 1.2), 12, (0.4, 0.9), mist_m, seed=7)
-    k.tag(mist, "mist")
-    smoke = s.panel(k, "smoke_plane", 4.0, 4.0, (-2.0, 2.5, 1.8), cam, s.gradient_emit("smoke_g", (0.0, 0.01, 0.03), (0.03, 0.12, 0.3), 1.0, "Y", -2, 2))
-    k.tag(smoke, "mist")
-    bolt_m = k.emission("bolt", (0.6, 0.85, 1.0), 12)
-    k.tag(s.bolt(k, (-1.8, 2.8, 3.6), (-2.4, 2.6, 0.6), 9, 0.25, bolt_m, 2, "bolt", w=0.05), "mist")
+    pl = k.light("POINT", (1.7, 2.0, 1.5), (1.0, 0.4, 0.1), 700, size=0.6)
+    pl.visible_camera = False
+    # cold blue mist on the left: a real volume lit from behind by a moonlight spot
+    fog = k.volume_box((3.6, 4.0, 4.0), (-2.4, 2.6, 2.0), density=0.05, color=(0.55, 0.75, 1.0), anisotropy=0.5, name="cold_mist")
+    k.tag(fog, "mist")
+    s.rocks(k, "mist_rocks", (-2.3, 3.0, 0.6), (1.2, 1.2, 1.0), 9, (0.35, 0.9), rock, seed=9)   # stalagmites inside the fog
+    k.light("SPOT", (-4.6, 1.2, 4.2), (0.3, 0.6, 1.0), 1300, size=0.5, target=(-1.2, 3.8, 0.4), spot=55)
+    k.light("AREA", (-0.6, -2.4, 1.4), (0.9, 0.75, 0.6), 8, size=1.0, target=head)
     k.camera(cam, (0.05, 0, 1.25), lens=35)
     k.post(bloom=0.7, bloom_threshold=0.8, kuwahara=5, vignette=0.4, contrast=12, saturation=1.15)

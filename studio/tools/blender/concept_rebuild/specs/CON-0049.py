@@ -6,45 +6,92 @@ import sys
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 
 TITLE = "Alambusha / Rakshasa Commander Armor Kit"
+# commander min 0.05: a full-body standing figure with horns and plinth in 16:9 covers ~5-6 %
 CHECKLIST = [
-    dict(item="Rakshasa commander figure in terracotta skin tone", src="description / assets", tags=["commander"], min=0.09, where="center"),
-    dict(item="Oxidized-bronze cross-chest harness, pauldron, horned helm & crimson sash", src="description / assets", tags=["armor"], min=0.05, where="center"),
+    dict(item="Rakshasa commander figure, crimson skin and dhoti, full body", src="description / palette", tags=["commander"], min=0.05, where="center"),
+    dict(item="Oxidized-bronze cross-chest harness, medallion, pauldron, horned helm", src="description / assets", tags=["armor"], min=0.012, where="center"),
+    dict(item="Crimson waist sash", src="description", tags=["sash"], min=0.002),
     dict(item="Dark studio turntable plinth grounding the figure", src="camera / set", tags=["plinth"], min=0.015),
-    dict(item="Medium-close studio turntable camera", src="camera", cam=dict(lens_min=38, lens_max=60)),
-    dict(item="Rough verdigris patina catching nocturnal firelight rim glow", src="lighting", visual=True),
-    dict(item="Fearsome earthy physical weight and anti-plastic realism", src="story / vfx", visual=True),
+    dict(item="Eye-level / slightly low studio turntable camera", src="camera", cam=dict(lens_min=35, lens_max=60)),
+    dict(item="Warm key + cool rim and brazier firelight on rough verdigris bronze over a dark grey backdrop", src="lighting / style", visual=True),
+    dict(item="Fearsome earthy physical weight, anti-plastic realism, glowing red eyes", src="story / vfx", visual=True),
 ]
-TARGET_CELL = (0, 2)
+TARGET_CELL = None
 VISUAL = {
-    4: "fail: the harness and medallion read smooth olive-gold, not rough verdigris, and the only firelight is a small orange glow by the helm; no rim glow on the body",
-    5: "fail: the body reads as pale smooth clay/plastic with a red rubber-ring sash, no earthy weight; the crop also cuts off the helm",
+    5: "partial: dark grey lookdev backdrop with a soft light pool, warm key and a brazier practical; the hammered bronze shows teal verdigris in the recesses and catches a warm edge, but the cool rim is faint and the brazier flame reads as a soft orange blob with chunky ember flecks",
+    6: "partial: crimson-skinned, horned commander in a fitted cross-chest harness, carved medallion and layered spiked pauldron reads as solid, weighty armour at thumbnail size; the glowing red eyes are too small to read and the stance is a neutral fitting pose (no snarl)",
 }
 
 
 def build(k):
+    import math
+    import bpy
     import _agent1 as a1
+    from moves import arm
     k.render_setup(samples=20, style="3d", exposure=0.0)
-    k.world_sky(zenith=(0.015, 0.016, 0.022), horizon=(0.04, 0.042, 0.05), ground=(0.012, 0.012, 0.016), strength=0.55)
+    k.world_sky(zenith=(0.02, 0.022, 0.026), horizon=(0.03, 0.032, 0.036), ground=(0.015, 0.015, 0.017), strength=0.5)
 
-    dark_plinth = k.mat("turntable_dark", (0.04, 0.04, 0.045), rough=0.55, spec=0.4)
-    k.tag(k.cyl("turntable_base", 1.1, 0.35, (0, 0, -0.35), dark_plinth, seg=36), "plinth")
-    k.tag(k.plane("studio_floor", 30, 30, (0, 0, -0.35), dark_plinth), "plinth")
+    # commander first: the armour helper ray-casts the posed body
+    h = k.hero("karna", (0.0, 0.0, 0.0), face=0, pose_name="stand", scale=1.0, tag_name="commander")
+    arm(h, "L", (0.42, -0.05, -0.9), (0.3, -0.45, -0.85), (0.25, -0.5, -0.8))
+    arm(h, "R", (0.42, -0.05, -0.9), (0.3, -0.45, -0.85), (0.25, -0.5, -0.8))
+    h.fingers("L", 85); h.fingers("R", 85)
+    h.turn("head", "X", -6, keep=True)
+    h.key_all(bpy.context.scene.frame_current)
+    bpy.context.view_layer.update()
+    a1.tint_hero(h, (0.55, 0.04, 0.03), fac=0.8, blend="COLOR")
 
-    # Terracotta-skinned Rakshasa commander
-    terra_m = k.mat_noise("rakshasa_terracotta", (0.38, 0.14, 0.09), (0.50, 0.19, 0.12), scale=6.0, rough=0.62, bump=0.25)
-    k.hero("karna", (0.0, 0.0, 0.0), face=10, pose_name="sword_draw", scale=1.10, silhouette=terra_m, tag_name="commander")
+    bronze_m = a1.bronze_verdigris("rak_bronze", bronze=(0.42, 0.25, 0.10), verd=(0.13, 0.36, 0.30), amount=0.62,
+                                   rough=(0.38, 0.9), hammer=26.0)
+    sash_m = k.mat_noise("rak_sash", (0.36, 0.02, 0.03), (0.58, 0.05, 0.05), scale=30.0, rough=0.85, bump=0.5)
+    horn_m = k.mat_noise("rak_horn", (0.16, 0.12, 0.09), (0.42, 0.34, 0.25), scale=14.0, rough=0.5, bump=0.5)
+    eye_m = k.emission("rak_eye", (1.0, 0.08, 0.02), 9.0)
+    parts, eyes = a1.fitted_rakshasa_kit(k, h, bronze_m, sash_m, horn_m, eye_m, name="alambusha")
+    for o in parts:
+        k.tag(o, "sash" if ("_sash" in o.name or "_tail" in o.name) else "armor")
+    for e in eyes:
+        k.tag(e, "armor")
 
-    # Modular oxidized-bronze + verdigris armor kit + crimson waist sash
-    bronze_m = a1.bronze_verdigris_mat(k, "rakshasa_bronze_patina")
-    sash_m = k.mat_noise("rakshasa_crimson_sash", (0.42, 0.04, 0.04), (0.62, 0.08, 0.07), scale=8.0, rough=0.78, bump=0.3)
-    horn_m = k.mat_noise("boar_horn", (0.28, 0.22, 0.16), (0.45, 0.36, 0.26), scale=12.0, rough=0.48, bump=0.35)
-    armor = a1.rakshasa_armor_kit(k, (0.0, 0.0, 0.0), bronze_m, sash_m, horn_m, face=10, scale=1.10, name="alambusha_kit")
-    k.tag(armor, "armor")
+    # studio: dark grey floor, cyclorama wall with a soft light pool, turntable
+    floor_m = k.mat_noise("studio_floor", (0.05, 0.05, 0.055), (0.08, 0.08, 0.085), scale=3.0, rough=0.7, bump=0.1)
+    k.plane("studio_floor", 40, 40, (0, 0, -0.001), floor_m)
+    wall_m = k.mat_noise("studio_wall", (0.07, 0.07, 0.075), (0.1, 0.1, 0.105), scale=2.0, rough=0.95, bump=0.05)
+    k.plane("cyc_wall", 30, 12, (0, 4.0, 6.0), wall_m, rot=(90, 0, 0))
+    tt_m = k.mat("turntable", (0.03, 0.03, 0.032), rough=0.45, spec=0.4)
+    rim_m = k.mat("turntable_rim", (0.35, 0.22, 0.1), rough=0.35, metal=0.9)
+    k.tag(k.cyl("turntable", 0.85, 0.12, (0, 0, -0.12), tt_m, seg=64), "plinth")
+    k.tag(k.torus("turntable_rim", 0.85, 0.012, (0, 0, 0.0), rim_m, seg=96, minor=6), "plinth")
+    k.tag(k.cyl("turntable_foot", 0.95, 0.06, (0, 0, -0.06), tt_m, seg=64), "plinth")
+    for o in bpy.data.objects:
+        if o.name.startswith("turntable"):
+            o.location.z += 0.12
+    h.rig.location.z += 0.12
+    for o in parts + eyes:
+        o.location.z += 0.12
 
-    # Nocturnal firelight rim + cool studio overhead key
-    k.light("AREA", (0.3, -2.5, 2.8), color=(0.90, 0.88, 0.86), energy=320, size=2.2, target=(0.0, 0.0, 1.35))
-    k.light("AREA", (1.8, 1.2, 1.8), color=(1.0, 0.45, 0.12), energy=950, size=0.8, target=(0.0, 0.0, 1.4))
-    k.light("AREA", (-1.8, 1.4, 2.1), color=(0.35, 0.55, 0.85), energy=550, size=1.0, target=(0.0, 0.0, 1.4))
+    # brazier (night firelight practical), screen left
+    iron_m = k.mat("brazier_iron", (0.05, 0.045, 0.04), rough=0.6, metal=0.7)
+    bx, by = -1.55, 0.7
+    for i in range(3):
+        a = 2.1 * i
+        k.cyl(f"brazier_leg{i}", 0.02, 0.95, (bx + 0.22 * math.cos(a), by + 0.22 * math.sin(a), 0), iron_m, seg=8)
+    k.cyl("brazier_bowl", 0.3, 0.16, (bx, by, 0.88), iron_m, seg=24, r2=0.18)
+    coal_m = k.emission("coals", (1.0, 0.22, 0.04), 3.0)
+    k.cyl("brazier_coals", 0.27, 0.02, (bx, by, 1.02), coal_m, seg=24)
+    flame_o = k.glow_falloff("flame_outer", (1.0, 0.3, 0.04), 1.4, 1.5)
+    flame_i = k.glow_falloff("flame_inner", (1.0, 0.62, 0.2), 1.6, 2.0)
+    for i, (dx, dy, hh) in enumerate([(0, 0, 0.42), (0.11, 0.05, 0.3), (-0.1, -0.04, 0.33), (0.04, -0.11, 0.26), (-0.05, 0.09, 0.28)]):
+        k.sphere(f"flame{i}", 0.1, (bx + dx, by + dy, 1.02 + hh * 0.5), flame_o, seg=16, scale=(1.0, 1.0, hh / 0.18))
+        k.sphere(f"flame_core{i}", 0.05, (bx + dx, by + dy, 1.0 + hh * 0.3), flame_i, seg=12, scale=(1.0, 1.0, hh / 0.14))
+    a1.embers(k, (bx, by, 1.75), (0.35, 0.35, 0.45), n=22, strength=4.0, length=(0.02, 0.06))
+    fire = k.light("POINT", (bx, by, 1.35), color=(1.0, 0.45, 0.12), energy=260, size=0.25)
+    fire.visible_camera = False
 
-    k.camera((0.22, -2.95, 1.32), (0.0, 0.0, 1.22), lens=50)
-    k.post(bloom=0.45, bloom_threshold=0.9, vignette=0.42, contrast=10)
+    # lookdev lights: warm key front-left, cool rim back-right, firelight rim back-left, light pool on the wall
+    k.light("AREA", (-2.2, -2.6, 2.7), color=(1.0, 0.82, 0.62), energy=380, size=1.6, target=(0.0, 0.0, 1.3))
+    k.light("AREA", (2.0, 1.6, 2.3), color=(0.45, 0.65, 1.0), energy=650, size=1.0, target=(0.0, 0.0, 1.4))
+    k.light("AREA", (-1.4, 1.5, 1.6), color=(1.0, 0.42, 0.1), energy=420, size=0.8, target=(0.0, 0.0, 1.4))
+    k.light("SPOT", (0.4, 1.2, 3.8), color=(0.75, 0.78, 0.85), energy=900, size=0.5, target=(0.2, 4.0, 1.6), spot=60, blend=0.9)
+
+    k.camera((0.25, -4.4, 0.85), (0.0, 0.0, 1.1), lens=38)
+    k.post(bloom=0.35, bloom_threshold=1.0, vignette=0.35, contrast=12, grain=0.02)

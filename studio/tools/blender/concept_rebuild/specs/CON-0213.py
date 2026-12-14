@@ -13,68 +13,107 @@ CHECKLIST = [
     dict(item="Stark B&W graphic shrine contrasted with luminous cyan/magenta/gold dancer", src="lighting_plan", visual=True),
     dict(item="Experimental hybrid ink-blueprint architecture and iridescent shader figure", src="style / palette", visual=True),
 ]
-VISUAL = {4: "partial: stark grey-white and ink-black shrine arches and path against a glowing figure reads as graphic dualism, but the figure is mostly pale cyan (magenta/gold only at the rims) and the shrine is mid-grey rather than paper-white", 5: "partial: posterized ink-outlined architecture reads as an ink blueprint and the emissive figure as a shader-driven apparition; no wireframe/UV-grid layer, and the dancer is the Krishna rig in a mudra hold (no female dancer rig exists)"}
+VISUAL = {4: "pass: paper-white hatched stone and ink-black sanctum door, pond and outlines frame a dancer banded in cyan, violet, magenta and gold; strong graphic dualism at thumbnail size",
+          5: "partial: ink-hatched pillars with black wire overlay and blueprint ashlar lines read as a drawn shrine and the figure as a shader apparition; the dancer is the Krishna rig in a built aramandi pose (no female dancer rig), and the pillar hatching blotches a little under posterize"}
 
 
 def _iridescent_mat():
+    """spectral bands: facing angle + vertical waves sweep cyan -> violet -> magenta -> gold over the figure"""
     import bpy
     m = bpy.data.materials.new("irid_dancer")
     nt = m.node_tree
     nt.nodes.clear()
     out = nt.nodes.new("ShaderNodeOutputMaterial")
-    lw = nt.nodes.new("ShaderNodeLayerWeight")
-    lw.inputs["Blend"].default_value = 0.45
+    lw = nt.nodes.new("ShaderNodeLayerWeight"); lw.inputs["Blend"].default_value = 0.4
+    tc = nt.nodes.new("ShaderNodeTexCoord")
+    wv = nt.nodes.new("ShaderNodeTexWave"); wv.inputs["Scale"].default_value = 1.6
+    wv.inputs["Distortion"].default_value = 3.0; wv.wave_type = "BANDS"; wv.bands_direction = "Z"
+    nt.links.new(tc.outputs["Object"], wv.inputs["Vector"])
+    mix = nt.nodes.new("ShaderNodeMath"); mix.operation = "MULTIPLY_ADD"; mix.inputs[1].default_value = 0.55
+    nt.links.new(wv.outputs["Fac"], mix.inputs[0]); nt.links.new(lw.outputs["Facing"], mix.inputs[2])
+    fr = nt.nodes.new("ShaderNodeMath"); fr.operation = "FRACT"
+    nt.links.new(mix.outputs[0], fr.inputs[0])
     ramp = nt.nodes.new("ShaderNodeValToRGB")
-    ramp.color_ramp.elements[0].position = 0.1
-    ramp.color_ramp.elements[0].color = (0.12, 0.92, 1.0, 1)
-    mid = ramp.color_ramp.elements.new(0.5)
-    mid.color = (0.95, 0.20, 0.85, 1)
-    ramp.color_ramp.elements[1].position = 0.85
-    ramp.color_ramp.elements[1].color = (1.0, 0.82, 0.25, 1)
-    em = nt.nodes.new("ShaderNodeEmission")
-    em.inputs["Strength"].default_value = 1.6   # anime style clips emission above ~3 to white
-    nt.links.new(lw.outputs["Facing"], ramp.inputs["Fac"])
+    cols = [(0.0, (0.0, 0.75, 1.0)), (0.3, (0.3, 0.05, 1.0)), (0.55, (1.0, 0.0, 0.55)), (0.8, (1.0, 0.6, 0.0)), (1.0, (0.0, 0.75, 1.0))]
+    ramp.color_ramp.elements[0].position = cols[0][0]; ramp.color_ramp.elements[0].color = (*cols[0][1], 1)
+    ramp.color_ramp.elements[1].position = cols[-1][0]; ramp.color_ramp.elements[1].color = (*cols[-1][1], 1)
+    for p, c in cols[1:-1]:
+        e = ramp.color_ramp.elements.new(p); e.color = (*c, 1)
+    nt.links.new(fr.outputs[0], ramp.inputs["Fac"])
+    em = nt.nodes.new("ShaderNodeEmission"); em.inputs["Strength"].default_value = 1.25
     nt.links.new(ramp.outputs["Color"], em.inputs["Color"])
     nt.links.new(em.outputs[0], out.inputs["Surface"])
     return m
 
 
+def _dance(h):
+    """Bharatanatyam aramandi: half-sit, knees out, one arm stretched in pataka, the other raised over the head"""
+    from moves import arm
+    h.move("torso", (0, 0, -0.16))
+    h.move("foot_ik.L", (0.22, 0.02, 0)); h.move("foot_ik.R", (-0.22, 0.02, 0))
+    arm(h, "L", (1, -0.05, 0.05), (1, -0.1, 0.08), (0.6, -0.1, 0.8))
+    arm(h, "R", (0.75, -0.1, 0.6), (-0.55, -0.15, 0.8), (-0.9, -0.1, 0.25))
+    h.fingers("L", 5); h.fingers("R", 10)
+    h.turn("head", "Y", -10)
+    h.turn("chest", "Y", 5, keep=True)
+
+
 def build(k):
     import bpy
     import _agent3
-    k.render_setup(samples=20, style="anime", exposure=-0.05)
-    k.world_sky(zenith=(0.68, 0.70, 0.72), horizon=(0.78, 0.78, 0.80), ground=(0.25, 0.25, 0.26), strength=0.7)
+    import _agent5
+    k.POSES["a5_dance"] = _dance
+    k.render_setup(samples=20, style="anime", exposure=0.0)
+    k.world_sky(zenith=(0.86, 0.86, 0.84), horizon=(0.93, 0.92, 0.89), ground=(0.3, 0.3, 0.3), strength=0.9)
 
-    # Monochrome off-white & charcoal-ink shrine architecture + lotus pond path
-    paper_m = k.mat("paper_shrine", (0.72, 0.73, 0.74), rough=0.85, spec=0.1)
-    ink_m = k.mat("ink_stone", (0.16, 0.17, 0.18), rough=0.75, spec=0.2)
-    pond_m = k.mat("ink_pond", (0.09, 0.10, 0.11), rough=0.12, spec=0.8)
+    # paper-white stone with ink cross-hatching, ink-black wire overlay = blueprint shrine
+    paper_m = _agent5.hatch_mat("paper_hatch", light=(0.9, 0.89, 0.86), dark=(0.06, 0.06, 0.07), scale=45.0)
+    ink_m = k.mat("ink_stone", (0.03, 0.03, 0.035), rough=0.8, spec=0.1)
+    wire_m = k.emission("ink_wire", (0.0, 0.0, 0.0), 1.0)
+    pond_m = k.mat("ink_pond", (0.01, 0.012, 0.015), rough=0.06, spec=0.9)
+    lotus_m = k.mat("lotus_paper", (0.92, 0.9, 0.86), rough=0.7)
 
-    hall = k.hall(length=28, width=9.0, h=6.0, spacing=4.5, m=paper_m, wall_m=paper_m, arches=True, back_wall=True, roof=True, name="shrine")
+    hall = k.hall(length=24, width=8.0, h=5.0, spacing=4.0, m=paper_m, wall_m=paper_m, arches=True, back_wall=False, roof=False, name="shrine")
     for o in hall:
         k.tag(o, "shrine")
-    # Axial stone path down center
-    for i in range(12):
-        k.tag(k.box(f"path_slab_{i}", (2.2, 1.1, 0.12), (0, -2.0 + i * 1.25, 0.06), paper_m), "shrine")
-    k.tag(k.box("dancer_dais", (3.2, 3.2, 0.24), (0, 5.5, 0.12), ink_m), "shrine")
+        if "_p" in o.name or "_x" in o.name:
+            k.tag(_agent5.wire_overlay(o, wire_m, thick=0.012), "shrine")
+    # dark sanctum doorway behind the dancer so she glows against ink-black
+    wall_m = k.mat("paper_wall", (0.84, 0.83, 0.8), rough=0.9, spec=0.05)
+    k.tag(k.box("sanctum_wall", (12.0, 0.8, 9.0), (0, 13.0, 4.5), wall_m), "shrine")
+    for r in range(9):  # ink ashlar courses + joints = blueprint lines on the wall
+        z = 0.5 + r * 0.95
+        k.tag(k.box(f"course_{r}", (12.0, 0.05, 0.035), (0, 12.58, z), wire_m), "shrine")
+        for c in range(9):
+            x = -6.0 + c * 1.5 + (0.75 if r % 2 else 0.0)
+            if abs(x) > 1.7 and abs(x) < 6.0:
+                k.tag(k.box(f"joint_{r}_{c}", (0.035, 0.05, 0.95), (x, 12.58, z + 0.475), wire_m), "shrine")
+    k.tag(k.box("sanctum_door", (2.8, 0.2, 4.4), (0, 12.55, 2.4), ink_m), "shrine")
+    k.tag(k.arch((-1.4, 12.4, 4.4), (1.4, 12.4, 4.4), 1.0, 0.35, paper_m, name="door_arch", pointed=1.0), "shrine")
+    # axial stone path (alternating slabs)
+    for i in range(13):
+        k.tag(k.box(f"path_slab_{i}", (2.0, 0.95, 0.12), (0, -1.0 + i * 1.0, 0.06), paper_m), "shrine")
+    k.tag(k.box("dancer_dais", (2.8, 2.4, 0.3), (0, 8.6, 0.15), ink_m), "shrine")
+    k.tag(k.box("floor_ink", (30, 40, 0.2), (0, 6, -0.2), ink_m), "shrine")
 
-    # Lotus pond flanking both sides of the stone path
+    # lotus pond: ink-black mirror water both sides, paper lotus pads and buds
     for side in (-1, 1):
-        k.tag(k.plane(f"pond_{side}", 3.5, 18.0, (side * 3.0, 4.0, 0.02), pond_m), "pond")
-        for j in range(6):
-            lx, ly = side * (2.2 + (j % 2) * 0.9), -0.5 + j * 1.6
-            k.tag(k.disc(f"lpad_{side}_{j}", 0.34, (lx, ly, 0.04), ink_m, seg=18), "pond")
-            k.tag(k.sphere(f"lbud_{side}_{j}", 0.11, (lx, ly, 0.11), paper_m, seg=10), "pond")
+        k.tag(k.plane(f"pond_{side}", 2.6, 16.0, (side * 2.4, 4.0, 0.03), pond_m), "pond")
+        k.tag(k.box(f"pond_rim_{side}", (0.18, 16.0, 0.16), (side * 1.12, 4.0, 0.08), paper_m), "pond")
+        for j in range(7):
+            lx, ly = side * (1.7 + (j % 2) * 1.2), -0.3 + j * 1.5
+            k.tag(k.disc(f"lpad_{side}_{j}", 0.32, (lx, ly, 0.05), paper_m, seg=18), "pond")
+            k.tag(k.cyl(f"lbud_{side}_{j}", 0.11, 0.3, (lx + 0.1, ly, 0.05), lotus_m, seg=8, r2=0.01), "pond")
 
-    # Iridescent classical dancer centered at vanishing point
-    dancer = k.hero("krishna", (0.0, 5.5, 0.24), face=0, pose_name="mudra", scale=1.15, tag_name="dancer", silhouette=_iridescent_mat())
+    # iridescent dancer at the vanishing point
+    dancer = k.hero("krishna", (0.0, 8.6, 0.3), face=0, pose_name="a5_dance", scale=1.2, tag_name="dancer", silhouette=_iridescent_mat())
     dancer.key_all(bpy.context.scene.frame_current)
     bpy.context.view_layer.update()
     _agent3.no_hero_subsurf()
 
-    # Clean ink-blueprint lighting + neon rim accents on dancer
-    k.sun(azimuth=-20, elevation=55, color=(0.95, 0.96, 1.0), strength=2.6, angle=6.0)
-    k.light("AREA", (0.0, -2.5, 3.5), color=(0.92, 0.95, 1.0), energy=700, size=5.0, target=(0, 5.5, 1.4))
+    # flat graphic key so the paper reads white, hatch carries the ink
+    k.sun(azimuth=-25, elevation=50, color=(1.0, 1.0, 0.98), strength=3.2, angle=4.0)
+    k.light("POINT", (0.0, 7.0, 1.6), color=(0.7, 0.3, 1.0), energy=20, size=0.3).visible_camera = False
 
-    k.camera((0.0, -1.4, 1.4), (0.0, 5.5, 1.45), lens=30)
-    k.post(bloom=0.55, bloom_threshold=0.85, posterize=14, ink=1.0, ink_color=(0.02, 0.02, 0.025), contrast=10, vignette=0.22)
+    k.camera((0.0, 0.0, 1.4), (0.0, 8.6, 1.15), lens=36)
+    k.post(bloom=0.45, bloom_threshold=0.9, posterize=12, ink=1.0, ink_color=(0.01, 0.01, 0.015), contrast=12, vignette=0.2)

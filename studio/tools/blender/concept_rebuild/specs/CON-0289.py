@@ -24,22 +24,23 @@ VISUAL = {5: "partial: warm directional afternoon light on buff stone with cast 
 def build(k):
     import _agent4 as a4
     rnd = random.Random(289)
-    k.render_setup(samples=24, style="photoreal", exposure=0.15)
-    k.world_sky(zenith=(0.24, 0.46, 0.78), horizon=(0.8, 0.75, 0.64), ground=(0.26, 0.14, 0.08), strength=1.35)
+    k.render_setup(samples=24, style="photoreal", exposure=-0.1)
+    k.world_sky(zenith=(0.24, 0.46, 0.78), horizon=(0.8, 0.75, 0.64), ground=(0.26, 0.14, 0.08), strength=0.35)
     # crisp directional afternoon sunlight raking diagonally to carve deep undercut shadows
-    k.sun(azimuth=62, elevation=32, color=(1.0, 0.9, 0.72), strength=5.0, angle=1.2)
+    k.sun(azimuth=76, elevation=40, color=(1.0, 0.84, 0.6), strength=5.5, angle=0.6)   # grazes the wall face from the side
     # terracotta courtyard ground + olive moss flecks
     terra_m = k.mat_noise("terracotta_soil", (0.24, 0.1, 0.05), (0.42, 0.2, 0.1), scale=1.5, rough=0.92, bump=0.6)
     moss_m = k.mat_noise("olive_moss", (0.12, 0.2, 0.06), (0.22, 0.28, 0.1), scale=6.0, rough=0.85, bump=0.4)
     gr = [k.plane("terra_ground", 60, 60, (0, 0, 0.0), terra_m)]
-    for i in range(26):
+    for i in range(90):   # tiny olive moss flecks, clustered toward the plinth foot and the base step
         mx = rnd.uniform(-3.4, 3.4)
-        gr.append(k.sphere(f"moss{i}", rnd.uniform(0.06, 0.16), (mx, -0.95 + rnd.uniform(-0.3, 0.25), 0.04), moss_m, seg=8, scale=(1.6, 1.0, 0.3)))
+        my = -0.62 - abs(rnd.gauss(0, 0.35))
+        gr.append(k.sphere(f"moss{i}", rnd.uniform(0.012, 0.04), (mx, my, 0.005), moss_m, seg=6, scale=(1.5, 1.0, 0.35)))
     for o in gr:
         k.tag(o, "ground")
     # weathered sandstone-buff & granite taupe architectural plinth courses
-    stone_m = k.mat_noise("sandstone_granite", (0.34, 0.26, 0.18), (0.62, 0.49, 0.34), scale=4.5, rough=0.82, bump=0.75)
-    taupe_m = k.mat_noise("granite_taupe", (0.26, 0.22, 0.17), (0.48, 0.4, 0.3), scale=6.0, rough=0.85, bump=0.8)
+    stone_m = k.mat_noise("sandstone_granite", (0.3, 0.21, 0.13), (0.58, 0.45, 0.3), scale=7.0, rough=0.88, bump=1.0)
+    taupe_m = k.mat_noise("granite_taupe", (0.22, 0.18, 0.14), (0.44, 0.37, 0.28), scale=9.0, rough=0.9, bump=1.0)
     plinth = [
         k.box("plinth_core", (12.0, 1.6, 3.6), (0, 0.75, 1.8), stone_m),
         k.box("base_step", (12.0, 2.2, 0.32), (0, 0.5, 0.16), taupe_m),
@@ -66,5 +67,5 @@ def build(k):
         rel.append(a4.yali(k, (sx * 0.86, -0.06, 0.76), 0.55, taupe_m, name=f"yali_{sx}"))
     for o in rel:
         k.tag(o, "reliefs")
-    k.camera((0.0, -5.4, 1.0), (0.0, 0.0, 1.05), lens=36, dof_target=(0.0, -0.05, 1.2), fstop=8.0)
-    k.post(vignette=0.18, contrast=10, saturation=1.05)
+    k.camera((0.45, -5.2, 1.0), (0.25, 0.0, 0.95), lens=38, dof_target=(0.0, -0.05, 1.2), fstop=8.0)
+    k.post(vignette=0.22, contrast=14, saturation=1.08)

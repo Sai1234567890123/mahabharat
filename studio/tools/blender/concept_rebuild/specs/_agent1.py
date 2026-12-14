@@ -1968,3 +1968,321 @@ def mudi_crown(k, w, h, gold, crim, frond, name="mudi", n_fronds=44, seed=0):
     P.append(k.sphere(f"{name}_boss", w * 0.09, (0, -0.02, cz), gold, seg=16, scale=(1, 0.5, 1)))
     P.append(k.cyl(f"{name}_spire", w * 0.05, h * 0.2, (0, 0, h * 1.02), gold, seg=10, r2=0.0))
     return k.join(P, name)
+
+
+# ------------------------------------------------------------------ look redo 2 helpers (CON-0227..)
+def wash_mat(name, top=(0.08, 0.08, 0.09), bottom=(0.86, 0.79, 0.64), strength=1.0, fade=(0.0, 0.7), streak=0.0,
+             axis="Z"):
+    """emission-only ink wash: Generated-coord gradient along axis from `bottom` (paper/mist) to `top` (ink), with
+    optional noise streaks (dry wash). Light-independent: use for ink ridges, paper, washes."""
+    import bpy
+    m = bpy.data.materials.new(name)
+    nt = m.node_tree
+    nt.nodes.clear()
+    out = nt.nodes.new("ShaderNodeOutputMaterial")
+    tc = nt.nodes.new("ShaderNodeTexCoord")
+    sep = nt.nodes.new("ShaderNodeSeparateXYZ")
+    nt.links.new(tc.outputs["Generated"], sep.inputs[0])
+    g = sep.outputs[axis]
+    if streak > 0:
+        n = nt.nodes.new("ShaderNodeTexNoise")
+        n.inputs["Scale"].default_value = 6.0
+        n.inputs["Detail"].default_value = 8.0
+        mp = nt.nodes.new("ShaderNodeMapping")
+        mp.inputs["Scale"].default_value = (1.0, 1.0, 14.0) if axis != "Z" else (14.0, 1.0, 1.0)
+        nt.links.new(tc.outputs["Generated"], mp.inputs[0])
+        nt.links.new(mp.outputs[0], n.inputs["Vector"])
+        add = nt.nodes.new("ShaderNodeMath"); add.operation = "MULTIPLY_ADD"
+        nt.links.new(n.outputs["Fac"], add.inputs[0]); add.inputs[1].default_value = streak
+        nt.links.new(g, add.inputs[2])
+        sub = nt.nodes.new("ShaderNodeMath"); sub.operation = "SUBTRACT"
+        nt.links.new(add.outputs[0], sub.inputs[0]); sub.inputs[1].default_value = streak * 0.5
+        g = sub.outputs[0]
+    mr = nt.nodes.new("ShaderNodeMapRange")
+    mr.inputs["From Min"].default_value = fade[0]
+    mr.inputs["From Max"].default_value = fade[1]
+    nt.links.new(g, mr.inputs["Value"])
+    r = nt.nodes.new("ShaderNodeValToRGB")
+    r.color_ramp.elements[0].color = (*bottom[:3], 1)
+    r.color_ramp.elements[1].color = (*top[:3], 1)
+    nt.links.new(mr.outputs["Result"], r.inputs["Fac"])
+    em = nt.nodes.new("ShaderNodeEmission")
+    em.inputs["Strength"].default_value = strength
+    nt.links.new(r.outputs["Color"], em.inputs["Color"])
+    nt.links.new(em.outputs[0], out.inputs["Surface"])
+    return m
+
+
+def radial_paper_mat(name, center_uv=(0.7, 0.62), inner=(1.0, 0.82, 0.52), outer=(0.80, 0.73, 0.60), radius=0.55,
+                     strength=1.0, grain=0.04):
+    """emission backdrop: warm soft radial glow (no hard edge) over cream rice paper with faint fibre grain;
+    centre in Generated XY of the plane (0..1)"""
+    import bpy
+    m = bpy.data.materials.new(name)
+    nt = m.node_tree
+    nt.nodes.clear()
+    out = nt.nodes.new("ShaderNodeOutputMaterial")
+    tc = nt.nodes.new("ShaderNodeTexCoord")
+    sub = nt.nodes.new("ShaderNodeVectorMath"); sub.operation = "SUBTRACT"
+    sub.inputs[1].default_value = (center_uv[0], center_uv[1], 0.5)
+    nt.links.new(tc.outputs["Generated"], sub.inputs[0])
+    mul = nt.nodes.new("ShaderNodeVectorMath"); mul.operation = "MULTIPLY"
+    mul.inputs[1].default_value = (1.0, 0.56, 0.0)
+    nt.links.new(sub.outputs[0], mul.inputs[0])
+    ln = nt.nodes.new("ShaderNodeVectorMath"); ln.operation = "LENGTH"
+    nt.links.new(mul.outputs[0], ln.inputs[0])
+    mr = nt.nodes.new("ShaderNodeMapRange")
+    mr.inputs["From Max"].default_value = radius
+    mr.interpolation_type = "SMOOTHSTEP"
+    nt.links.new(ln.outputs["Value"], mr.inputs["Value"])
+    r = nt.nodes.new("ShaderNodeValToRGB")
+    r.color_ramp.elements[0].color = (*inner[:3], 1)
+    r.color_ramp.elements[1].color = (*outer[:3], 1)
+    nt.links.new(mr.outputs["Result"], r.inputs["Fac"])
+    n = nt.nodes.new("ShaderNodeTexNoise")
+    n.inputs["Scale"].default_value = 90.0
+    n.inputs["Detail"].default_value = 4.0
+    nt.links.new(tc.outputs["Generated"], n.inputs["Vector"])
+    mx = nt.nodes.new("ShaderNodeMix"); mx.data_type = "RGBA"; mx.blend_type = "MULTIPLY"
+    mx.inputs["Factor"].default_value = grain
+    nt.links.new(r.outputs["Color"], mx.inputs["A"])
+    nt.links.new(n.outputs["Fac"], mx.inputs["B"])
+    em = nt.nodes.new("ShaderNodeEmission")
+    em.inputs["Strength"].default_value = strength
+    nt.links.new(mx.outputs["Result"], em.inputs["Color"])
+    nt.links.new(em.outputs[0], out.inputs["Surface"])
+    return m
+
+
+def brush_stroke(k, ctrl, width, mats, y=None, bristles=14, seed=0, name="stroke", taper=(0.15, 0.35), dry=0.45,
+                 n=40):
+    """calligraphic dry-brush stroke in the XZ plane (faces -Y): a smooth curve through `ctrl` points, built from
+    many bristle ribbons offset across the width; each bristle starts/ends at random so the tail breaks into
+    dry-brush streaks. `mats` = list of materials (dark core first). Returns the list of ribbons."""
+    rnd = random.Random(seed)
+    P = [Vector(c) for c in ctrl]
+    if y is not None:
+        P = [Vector((p.x, y, p.z)) for p in P]
+
+    def cr(t):
+        s = t * (len(P) - 1)
+        i = min(int(s), len(P) - 2)
+        f = s - i
+        p0, p1, p2, p3 = P[max(i - 1, 0)], P[i], P[i + 1], P[min(i + 2, len(P) - 1)]
+        return 0.5 * ((2 * p1) + (-p0 + p2) * f + (2 * p0 - 5 * p1 + 4 * p2 - p3) * f * f + (-p0 + 3 * p1 - 3 * p2 + p3) * f ** 3)
+
+    curve = [cr(i / n) for i in range(n + 1)]
+    out = []
+    for b in range(bristles):
+        off = (b + 0.5) / bristles - 0.5           # -0.5..0.5 across the brush
+        core = abs(off) < 0.32
+        t0 = rnd.uniform(0, taper[0]) * (1.0 if core else 2.0)
+        t1 = 1.0 - rnd.uniform(0, dry) * (abs(off) * 2 + 0.2)
+        pts, ws = [], []
+        for i in range(n + 1):
+            t = i / n
+            if t < t0 or t > t1:
+                continue
+            p = curve[i]
+            tg = (curve[min(i + 1, n)] - curve[max(i - 1, 0)]).normalized()
+            nrm = Vector((-tg.z, 0, tg.x))
+            # pressure: swell in the first third, thin to the tail
+            press = math.sin(min(1.0, t / taper[1]) * math.pi / 2) * (1.0 - 0.88 * max(0.0, (t - 0.45) / 0.55))
+            pts.append(p + nrm * off * width * press)
+            ws.append(max(0.004, width / bristles * rnd.uniform(0.7, 1.7) * (0.5 + 0.5 * press)))
+        if len(pts) < 2:
+            continue
+        m = mats[0] if core or len(mats) == 1 else mats[rnd.randrange(len(mats))]
+        rb = k.ribbon(f"{name}_b{b}", pts, ws, m, up=(0, -1, 0))
+        rb.visible_shadow = False
+        rb.location.y -= b * 0.002
+        out.append(rb)
+    return out
+
+
+def snow_peak_mat(name, rock=(0.05, 0.08, 0.2), rock2=(0.12, 0.15, 0.3), snow=(0.92, 0.94, 1.0), line=0.55, soft=0.08,
+                  noise_amt=0.18, scale=3.0, rough=0.85):
+    """mountain material: cobalt rock below, snow above `line` (Generated Z, 0 base .. 1 top) with a ragged noisy
+    snowline and a little bump; lit (Principled), so a low sun rakes it"""
+    import bpy
+    m = bpy.data.materials.new(name)
+    nt = m.node_tree
+    b = nt.nodes["Principled BSDF"]
+    b.inputs["Roughness"].default_value = rough
+    b.inputs["Specular IOR Level"].default_value = 0.2
+    tc = nt.nodes.new("ShaderNodeTexCoord")
+    sep = nt.nodes.new("ShaderNodeSeparateXYZ")
+    nt.links.new(tc.outputs["Generated"], sep.inputs[0])
+    n = nt.nodes.new("ShaderNodeTexNoise")
+    n.inputs["Scale"].default_value = scale
+    n.inputs["Detail"].default_value = 10.0
+    nt.links.new(tc.outputs["Generated"], n.inputs["Vector"])
+    add = nt.nodes.new("ShaderNodeMath"); add.operation = "MULTIPLY_ADD"
+    nt.links.new(n.outputs["Fac"], add.inputs[0]); add.inputs[1].default_value = noise_amt
+    nt.links.new(sep.outputs["Z"], add.inputs[2])
+    mr = nt.nodes.new("ShaderNodeMapRange")
+    mr.inputs["From Min"].default_value = line + noise_amt * 0.5 - soft
+    mr.inputs["From Max"].default_value = line + noise_amt * 0.5 + soft
+    nt.links.new(add.outputs[0], mr.inputs["Value"])
+    rr = nt.nodes.new("ShaderNodeValToRGB")
+    rr.color_ramp.elements[0].color = (*rock[:3], 1)
+    rr.color_ramp.elements[1].color = (*rock2[:3], 1)
+    nt.links.new(n.outputs["Fac"], rr.inputs["Fac"])
+    mx = nt.nodes.new("ShaderNodeMix"); mx.data_type = "RGBA"
+    nt.links.new(mr.outputs["Result"], mx.inputs["Factor"])
+    nt.links.new(rr.outputs["Color"], mx.inputs["A"])
+    mx.inputs["B"].default_value = (*snow[:3], 1)
+    nt.links.new(mx.outputs["Result"], b.inputs["Base Color"])
+    bp = nt.nodes.new("ShaderNodeBump"); bp.inputs["Strength"].default_value = 0.35
+    nt.links.new(n.outputs["Fac"], bp.inputs["Height"])
+    nt.links.new(bp.outputs["Normal"], b.inputs["Normal"])
+    return m
+
+
+def prayer_flags(k, p0, p1, n=16, sag=0.5, size=(0.26, 0.34), name="lungta", seed=0,
+                 colors=((0.1, 0.25, 0.75), (0.9, 0.9, 0.85), (0.8, 0.1, 0.08), (0.1, 0.5, 0.2), (0.95, 0.75, 0.1))):
+    """a sagging cord of five-colour prayer flags between two points; returns [cord, flags...]"""
+    rnd = random.Random(seed)
+    p0, p1 = Vector(p0), Vector(p1)
+    pts = []
+    for i in range(n + 1):
+        t = i / n
+        pts.append(p0.lerp(p1, t) - Vector((0, 0, sag * 4 * t * (1 - t))))
+    cord_m = k.mat(name + "_cord", (0.25, 0.2, 0.15), rough=0.9)
+    out = [k.ribbon(name + "_cord", pts, [0.025] * len(pts), cord_m, up=(0, -1, 0))]
+    mats = [k.mat(f"{name}_c{j}", c, rough=0.8) for j, c in enumerate(colors)]
+    d = (p1 - p0).normalized()
+    for i in range(1, n):
+        top = pts[i]
+        w, h = size
+        a = top - d * w * 0.5
+        b = top + d * w * 0.5
+        sw = Vector((rnd.uniform(-0.06, 0.06), rnd.uniform(-0.08, 0.08), 0))
+        f = k.ribbon(f"{name}_f{i}", [(a + b) / 2, (a + b) / 2 - Vector((0, 0, h)) + sw], [w, w * 0.95],
+                     mats[i % len(mats)], up=(d.y, -d.x, 0) if abs(d.z) < 0.9 else (0, -1, 0))
+        out.append(f)
+    return out
+
+
+def height_mesh(k, name, fn, x0, x1, y0, y1, nx, ny, m=None):
+    """smooth-shaded grid terrain z = fn(x, y) in world coordinates (no modifiers, no hidden scale)"""
+    import bpy
+    verts = []
+    for j in range(ny + 1):
+        y = y0 + (y1 - y0) * j / ny
+        for i in range(nx + 1):
+            x = x0 + (x1 - x0) * i / nx
+            verts.append((x, y, fn(x, y)))
+    faces = []
+    for j in range(ny):
+        for i in range(nx):
+            a = j * (nx + 1) + i
+            faces.append((a, a + 1, a + nx + 2, a + nx + 1))
+    me = bpy.data.meshes.new(name)
+    me.from_pydata(verts, [], faces)
+    me.shade_smooth()
+    o = bpy.data.objects.new(name, me)
+    bpy.context.scene.collection.objects.link(o)
+    if m is not None:
+        o.data.materials.append(m)
+    return o
+
+
+def slope_mat(name, flat=((0.05, 0.14, 0.03), (0.16, 0.26, 0.06)), steep=((0.07, 0.07, 0.075), (0.22, 0.21, 0.19)),
+              lo=0.55, hi=0.8, scale=0.04, strata=0.0, rough=0.9, bump=0.5):
+    """terrain material by slope: steep faces (normal z < lo) get streaked basalt, gentle ones (z > hi) mottled
+    green; noise in world space (scale per metre); strata > 0 adds horizontal basalt banding on the cliffs"""
+    import bpy
+    m = bpy.data.materials.new(name)
+    nt = m.node_tree
+    b = nt.nodes["Principled BSDF"]
+    b.inputs["Roughness"].default_value = rough
+    b.inputs["Specular IOR Level"].default_value = 0.15
+    geo = nt.nodes.new("ShaderNodeNewGeometry")
+    sep = nt.nodes.new("ShaderNodeSeparateXYZ")
+    nt.links.new(geo.outputs["Normal"], sep.inputs[0])
+    sl = nt.nodes.new("ShaderNodeMapRange")
+    sl.inputs["From Min"].default_value = lo; sl.inputs["From Max"].default_value = hi
+    sl.interpolation_type = "SMOOTHSTEP"
+    tc = nt.nodes.new("ShaderNodeTexCoord")
+    n1 = nt.nodes.new("ShaderNodeTexNoise"); n1.inputs["Scale"].default_value = scale; n1.inputs["Detail"].default_value = 12
+    nt.links.new(geo.outputs["Position"], n1.inputs["Vector"])
+    n2 = nt.nodes.new("ShaderNodeTexNoise"); n2.inputs["Scale"].default_value = scale * 12; n2.inputs["Detail"].default_value = 6
+    nt.links.new(geo.outputs["Position"], n2.inputs["Vector"])
+    # perturb the slope mask so the cliff/grass edge is ragged
+    pert = nt.nodes.new("ShaderNodeMath"); pert.operation = "MULTIPLY_ADD"
+    nt.links.new(n2.outputs["Fac"], pert.inputs[0]); pert.inputs[1].default_value = 0.25
+    nt.links.new(sep.outputs["Z"], pert.inputs[2])
+    nt.links.new(pert.outputs[0], sl.inputs["Value"])
+    rg = nt.nodes.new("ShaderNodeValToRGB")
+    rg.color_ramp.elements[0].color = (*flat[0][:3], 1); rg.color_ramp.elements[1].color = (*flat[1][:3], 1)
+    nt.links.new(n2.outputs["Fac"], rg.inputs["Fac"])
+    rs = nt.nodes.new("ShaderNodeValToRGB")
+    rs.color_ramp.elements[0].color = (*steep[0][:3], 1); rs.color_ramp.elements[1].color = (*steep[1][:3], 1)
+    if strata > 0:
+        mp = nt.nodes.new("ShaderNodeMapping"); mp.inputs["Scale"].default_value = (0.15, 0.15, 6.0)
+        nt.links.new(geo.outputs["Position"], mp.inputs[0])
+        n3 = nt.nodes.new("ShaderNodeTexNoise"); n3.inputs["Scale"].default_value = scale * 6; n3.inputs["Detail"].default_value = 8
+        nt.links.new(mp.outputs[0], n3.inputs["Vector"])
+        mx0 = nt.nodes.new("ShaderNodeMix"); mx0.data_type = "FLOAT"; mx0.inputs["Factor"].default_value = strata
+        nt.links.new(n1.outputs["Fac"], mx0.inputs["A"]); nt.links.new(n3.outputs["Fac"], mx0.inputs["B"])
+        nt.links.new(mx0.outputs["Result"], rs.inputs["Fac"])
+        hgt = mx0.outputs["Result"]
+    else:
+        nt.links.new(n1.outputs["Fac"], rs.inputs["Fac"])
+        hgt = n1.outputs["Fac"]
+    mx = nt.nodes.new("ShaderNodeMix"); mx.data_type = "RGBA"
+    nt.links.new(sl.outputs["Result"], mx.inputs["Factor"])
+    nt.links.new(rs.outputs["Color"], mx.inputs["A"])
+    nt.links.new(rg.outputs["Color"], mx.inputs["B"])
+    nt.links.new(mx.outputs["Result"], b.inputs["Base Color"])
+    bp = nt.nodes.new("ShaderNodeBump"); bp.inputs["Strength"].default_value = bump
+    add = nt.nodes.new("ShaderNodeMath"); add.operation = "ADD"
+    nt.links.new(hgt, add.inputs[0]); nt.links.new(n2.outputs["Fac"], add.inputs[1])
+    nt.links.new(add.outputs[0], bp.inputs["Height"])
+    nt.links.new(bp.outputs["Normal"], b.inputs["Normal"])
+    return m
+
+
+def blob_trees(k, pts, r=(2.0, 4.0), m=None, seed=0, name="trees", seg=8):
+    """one mesh of squashed low-poly canopy blobs at the given ground points (cheap forest scatter for aerials)"""
+    import bmesh
+    from mathutils import Matrix
+    rnd = random.Random(seed)
+    bm = bmesh.new()
+    for (x, y, z) in pts:
+        rr = rnd.uniform(*r)
+        mat = Matrix.Translation((x, y, z + rr * 0.8)) @ Matrix.Diagonal((rr, rr, rr * rnd.uniform(0.8, 1.2), 1))
+        bmesh.ops.create_icosphere(bm, subdivisions=1, radius=1.0, matrix=mat)
+    o = k.mesh_obj(name, bm, m)
+    return o
+
+
+def palm_tree(k, loc, h, bark_m, leaf_m, seed=0, name="palm", fronds=11, lean=(0.0, 0.0)):
+    """coconut palm: slightly curved tapering trunk and drooping arched fronds (each a folded ribbon)"""
+    rnd = random.Random(seed)
+    x, y, z = loc
+    pts, rs = [], []
+    for i in range(9):
+        t = i / 8
+        pts.append(Vector((x + lean[0] * h * t * t, y + lean[1] * h * t * t, z + h * t)))
+        rs.append(0.018 * h * (1.0 - 0.45 * t))
+    P = []
+    for i in range(8):
+        a, b = pts[i], pts[i + 1]
+        c = k.cyl(f"{name}_t{i}", rs[i], (b - a).length, (0, 0, 0), bark_m, seg=7, r2=rs[i + 1], smooth=True)
+        c.rotation_euler = (b - a).to_track_quat("Z", "Y").to_euler()
+        c.location = a
+        P.append(c)
+    top = pts[-1]
+    L = h * 0.36
+    for j in range(fronds):
+        a = 2 * math.pi * j / fronds + rnd.uniform(-0.2, 0.2)
+        up = rnd.uniform(-0.1, 0.5)
+        d = Vector((math.cos(a), math.sin(a), 0))
+        fp = []
+        for s in range(6):
+            t = s / 5
+            fp.append(top + d * L * t + Vector((0, 0, L * (up * t - 0.9 * t * t))))
+        P.append(k.ribbon(f"{name}_f{j}", fp, [0.05 * L, 0.24 * L, 0.26 * L, 0.2 * L, 0.12 * L, 0.01], leaf_m, up=(0, 0, 1)))
+    return k.join(P, name)

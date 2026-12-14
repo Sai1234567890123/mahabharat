@@ -1380,3 +1380,34 @@ def crag_peak(k, loc, r, h, m, seed=0, name="peak", jag=0.18, lean=(0.0, 0.0)):
     o = k.mesh_obj(name, bm, m, smooth=False)
     o.location = loc
     return o
+
+
+def rim_mat(name, body=(0.03, 0.02, 0.035), rim=(1.0, 0.3, 0.06), strength=6.0, power=3.0, rough=0.7):
+    """opaque dark body with an emissive Fresnel contour rim (silhouette lit from inside its edges, solid for the ID pass)"""
+    import bpy
+    m = bpy.data.materials.new(name)
+    nt = m.node_tree
+    nt.nodes.clear()
+    out = nt.nodes.new("ShaderNodeOutputMaterial")
+    bs = nt.nodes.new("ShaderNodeBsdfPrincipled")
+    bs.inputs["Base Color"].default_value = (*body[:3], 1)
+    bs.inputs["Roughness"].default_value = rough
+    lw = nt.nodes.new("ShaderNodeLayerWeight"); lw.inputs["Blend"].default_value = 0.5
+    pw = nt.nodes.new("ShaderNodeMath"); pw.operation = "POWER"; pw.inputs[1].default_value = power
+    nt.links.new(lw.outputs["Facing"], pw.inputs[0])     # Facing = 0 toward the camera, 1 at grazing edges
+    em = nt.nodes.new("ShaderNodeEmission")
+    em.inputs["Color"].default_value = (*rim[:3], 1); em.inputs["Strength"].default_value = strength
+    mix = nt.nodes.new("ShaderNodeMixShader")
+    nt.links.new(pw.outputs[0], mix.inputs[0]); nt.links.new(bs.outputs[0], mix.inputs[1]); nt.links.new(em.outputs[0], mix.inputs[2])
+    nt.links.new(mix.outputs[0], out.inputs["Surface"])
+    return m
+
+
+def cam_space_pt(cam_loc, look_at, sx, sy, d, lens=24.0, aspect=16 / 9):
+    """world point at depth d in front of a camera whose screen spans sx, sy in -1..1 (sensor 36 mm wide)"""
+    c, t = Vector(cam_loc), Vector(look_at)
+    f = (t - c).normalized()
+    r = f.cross(Vector((0, 0, 1))).normalized()
+    u = r.cross(f).normalized()
+    hw = 18.0 / lens
+    return c + f * d + r * (sx * hw * d) + u * (sy * hw / aspect * d)

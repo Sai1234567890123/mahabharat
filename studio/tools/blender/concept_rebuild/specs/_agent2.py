@@ -1018,3 +1018,30 @@ def _p_crouch_cast(h):
 
 
 k.POSES["crouch_cast"] = _p_crouch_cast
+
+
+# ------------------------------------------------------------------------------------------------- look-redo helpers
+def lathe_profile(center, profile, m=None, seg=96, name="lathe"):
+    """revolve an (r, z) polyline around a vertical axis at center (x, y): stepped stadium bowls, ring walls, plinths.
+    The profile is open; give it a closed outline (start and end at z=0) for a solid ring."""
+    import bmesh
+    bm = bmesh.new()
+    vs = [bm.verts.new((r, 0.0, z)) for r, z in profile]
+    es = [bm.edges.new((vs[i], vs[i + 1])) for i in range(len(vs) - 1)]
+    bmesh.ops.spin(bm, geom=vs + es, cent=(0, 0, 0), axis=(0, 0, 1), angle=2 * math.pi, steps=seg, use_duplicate=False)
+    bmesh.ops.remove_doubles(bm, verts=bm.verts, dist=1e-4)
+    o = k.mesh_obj(name, bm, m)
+    o.location = (center[0], center[1], 0)
+    return o
+
+
+def stair_profile(r_in, r_out, z_in, z_out, steps):
+    """(r, z) outline of a seating bowl rising outward in equal steps, closed down to z=0 on both sides"""
+    pts = [(r_in, 0.0)]
+    for i in range(steps):
+        r0 = r_in + (r_out - r_in) * i / steps
+        r1 = r_in + (r_out - r_in) * (i + 1) / steps
+        z = z_in + (z_out - z_in) * i / max(1, steps - 1)
+        pts += [(r0, z), (r1, z)]
+    pts.append((r_out, 0.0))
+    return pts

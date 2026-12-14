@@ -230,3 +230,12 @@ Per target: id, auto pass x/y, vs_target_cell (and old_vs_reel), one line on wha
 - `where=` checks only the tag centre; `min` counts the whole tag. `k.light_rays` reaching the floor pull a "top" centre mid-frame.
 - 9:16 at 30-32 mm sees only about ±17-19 deg horizontally: side props and walls beyond that are off-screen.
 - A face-on glow disc or halo can pass the gate yet make the frame abstract (CON-0224, 0300, 0304, 0306): those need rebuilds.
+
+## Traps found in the look redo (14 Dec)
+- `_agent2.flame_ribbon` default strengths blow out frames: pass `layers=` at 2-5. Random, swept flame tongues, never evenly spaced.
+- `_agent1.snow_flakes`: size ~(0.005, 0.012), streak <= 0.02. `k.displace` rounds faceted rocks (use disp=0). Stack mist at alpha ~0.14.
+- Under `post(ink=)` use fully transparent + additive emission shafts (`_agent3.soft_shaft(add=True)`); mist darkens far see-through shafts.
+- One rig, two characters: pose, `_agent2.bake_hero`, place copy (`_agent3.mirror_baked`), `h.reset()`, re-pose, `h.key_all(frame)`.
+- Low camera under a towering figure: props >0.1 m in front of the body ride over the face. `lit_windows_mat(scale~0.15)` for far cities.
+- `_agent5.vishvarupa` renders blue streaks from the hands. `k.join` drops modifiers of all but the first object.
+- Rig bones: `upper_arm_fk.L/R`, `thigh_fk.L`, `shin_fk.L`, `foot_fk.L`, `head`, `neck`, `chest` (no `spine`).

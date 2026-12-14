@@ -15,7 +15,10 @@ CHECKLIST = [
     dict(item="Neon cyan-emerald vs hot crimson-magenta volumetric-style split backlighting", src="lighting_plan", visual=True),
     dict(item="Sacred-folkloric dark-fantasy fever dream palette", src="style / palette", visual=True),
 ]
-VISUAL = {5: 'partial: clear split of cyan-emerald on the left and crimson-magenta on the right behind black figures, but the plumes are flat pastel blobs, not volumetric smoke', 6: 'partial: neon split and black silhouettes give the dark-fantasy feel, but the pastel washed-out plumes and pale floor lighten it; the crowns read as round bronze discs more than palm fronds'}
+VISUAL = {
+    5: "pass: hard split of saturated cyan-emerald plumes on the left and crimson-magenta on the right behind two pitch-black silhouettes, with pure black gaps and ember flecks; the plumes are soft-edged emissive lobes rather than true volumetric smoke and the coloured rims on the robes are faint",
+    6: "partial: towering black figures with ember eyes under tall pierced palm-frond mudi crowns (gold and crimson bead rings, pale frond spokes) read as a folkloric fever dream at thumbnail size; the second figure is a primitive robe build, there is no visible temple/forest ground, and the embers are a little large and evenly scattered",
+}
 
 
 def _mudi_crown(k, loc, gold_m, crim_m, idx):
@@ -50,44 +53,60 @@ def _second_ritual_figure(k, loc, robe_m, eye_m):
 
 def build(k):
     import bpy
+    from mathutils import Vector
+    import _agent1 as a1
     import _agent3
     rnd = random.Random(212)
-    k.render_setup(samples=20, style="3d", exposure=-0.15)
-    k.world_sky(zenith=(0.01, 0.01, 0.02), horizon=(0.04, 0.02, 0.05), ground=(0.008, 0.008, 0.01), strength=0.35)
-    k.ground(size=120, c1=(0.015, 0.015, 0.02), c2=(0.04, 0.03, 0.035), scale=1.5, rough=0.92, bump=0.3)
+    k.render_setup(samples=20, style="3d", exposure=-0.1)
+    k.world_sky(zenith=(0.004, 0.004, 0.008), horizon=(0.012, 0.008, 0.016), ground=(0.004, 0.004, 0.005), strength=0.3)
+    k.ground(size=120, c1=(0.01, 0.01, 0.012), c2=(0.025, 0.02, 0.022), scale=1.5, rough=0.92, bump=0.3)
 
-    pitch = k.silhouette_mat("obsidian_robe", (0.012, 0.012, 0.015))
-    gold_m = k.mat("mudi_gold", (0.65, 0.42, 0.10), rough=0.3, metal=0.9)
-    crim_m = k.mat("mudi_crim", (0.48, 0.04, 0.06), rough=0.45, metal=0.4)
-    eye_m = k.emission("glow_eyes", (1.0, 0.15, 0.08), 14.0)
+    pitch = k.emission("obsidian_robe", (0.004, 0.004, 0.006), 1.0)
+    gold_m = k.mat("mudi_gold", (0.7, 0.42, 0.1), rough=0.35, metal=0.9)
+    crim_m = k.mat("mudi_crim", (0.55, 0.03, 0.04), rough=0.45)
+    frond_m = k.mat("mudi_frond", (0.82, 0.7, 0.38), rough=0.6, emit=(0.95, 0.78, 0.42), emit_strength=0.7)
+    eye_m = k.emission("glow_eyes", (1.0, 0.12, 0.05), 18.0)
 
-    # Figure 1 (Karna in dark obsidian robes + glowing crimson eyes) + towering mudi crown
-    f1 = k.hero("karna", (-0.95, 1.8, 0.0), face=-16, pose_name="stand", tag_name="figures", silhouette=pitch)
+    # figure 1: rigged hero as a pitch-black silhouette with ember eyes; figure 2: primitive robed figure
+    f1 = k.hero("karna", (-0.75, 1.8, 0.0), face=-14, pose_name="stand", tag_name="figures", silhouette=pitch)
     f1.key_all(bpy.context.scene.frame_current)
     bpy.context.view_layer.update()
     _agent3.no_hero_subsurf()
-    k.tag(_second_ritual_figure(k, (1.05, 2.2, 0.0), pitch, eye_m), "figures")
-    k.tag(_mudi_crown(k, (-0.95, 1.82, 1.82), gold_m, crim_m, 1), "headdresses")
-    k.tag(_mudi_crown(k, (1.05, 2.22, 1.98), gold_m, crim_m, 2), "headdresses")
+    hd = (f1.rig.matrix_world @ f1.pb["head"].matrix).translation
+    for sx in (-1, 1):
+        k.tag(k.sphere(f"f1_eye{sx}", 0.016, (hd.x + sx * 0.04, hd.y - 0.12, hd.z + 0.08), eye_m, seg=8), "figures")
+    k.tag(_second_ritual_figure(k, (0.95, 2.1, 0.0), pitch, eye_m), "figures")
 
-    # Split neon cyan-emerald (left) & crimson-magenta (right) backlit smoke plumes
-    cyan_sm = k.glow_falloff("smoke_cyan", (0.12, 0.95, 0.72), 4.5, 1.4)
-    mag_sm = k.glow_falloff("smoke_mag", (0.95, 0.12, 0.45), 4.5, 1.4)
-    for i in range(12):
-        sx = rnd.uniform(-4.0, -0.2) if i < 6 else rnd.uniform(0.2, 4.0)
-        m = cyan_sm if i < 6 else mag_sm
-        sp = k.sphere(f"nsmoke_{i}", rnd.uniform(0.9, 1.8), (sx, rnd.uniform(3.4, 6.0), rnd.uniform(0.6, 3.8)),
-                      m, seg=12, scale=(1.3, 0.7, 1.0))
+    # tall pierced palm-frond mudi crowns standing behind each head (bottom at the shoulders, face stays clear)
+    for i, (cx, cy, z0, face) in enumerate([(hd.x, hd.y + 0.2, hd.z - 0.32, -14), (0.95 + 0.05, 2.1 + 0.25, 1.4, 22)]):
+        c = a1.mudi_crown(k, 1.1, 1.45, gold_m, crim_m, frond_m, name=f"mudi{i}", seed=212 + i)
+        c.location = (cx, cy, z0)
+        c.rotation_euler = (0, 0, math.radians(face))
+        k.tag(c, "headdresses")
+
+    # split smoke: many tall overlapping plume lobes, cyan-emerald left, crimson-magenta right, dark gaps between
+    cyan_sm = [k.glow_falloff(f"smoke_cyan{j}", c, st, 1.6) for j, (c, st) in
+               enumerate([((0.03, 0.85, 0.6), 1.1), ((0.05, 0.6, 0.75), 0.8)])]
+    mag_sm = [k.glow_falloff(f"smoke_mag{j}", c, st, 1.6) for j, (c, st) in
+              enumerate([((0.95, 0.04, 0.32), 1.1), ((0.85, 0.08, 0.12), 0.8)])]
+    for i in range(44):
+        left = i % 2 == 0
+        sx = rnd.uniform(-4.2, -0.3) if left else rnd.uniform(0.3, 4.2)
+        r = rnd.uniform(0.22, 0.6)
+        sp = k.sphere(f"nsmoke_{i}", r, (sx, rnd.uniform(3.6, 6.5), rnd.uniform(0.3, 3.4)),
+                      rnd.choice(cyan_sm if left else mag_sm), seg=14, scale=(1.0, 0.7, rnd.uniform(1.5, 3.2)))
+        sp.rotation_euler = (0, math.radians(rnd.uniform(-30, 30)), 0)
         sp.visible_shadow = False
         k.tag(sp, "smoke")
 
-    em = k.motes((0.0, 1.6, 1.6), (2.8, 1.5, 1.5), n=140, r=(0.008, 0.022), color=(1.0, 0.38, 0.08), strength=14.0, seed=11)
+    em = k.motes((0.0, 2.6, 1.6), (2.8, 1.2, 1.4), n=130, r=(0.01, 0.024), color=(1.0, 0.38, 0.08), strength=12.0, seed=11)
     k.tag(em, "embers")
 
-    # Split neon backlight + warm chest ember glow
-    k.light("AREA", (-2.6, 4.5, 2.5), color=(0.15, 0.95, 0.75), energy=2600, size=3.0, target=(-0.8, 1.8, 1.8))
-    k.light("AREA", (2.6, 4.5, 2.5), color=(1.0, 0.16, 0.48), energy=2600, size=3.0, target=(0.8, 2.0, 1.8))
-    k.light("POINT", (0.0, 0.6, 1.1), color=(1.0, 0.35, 0.08), energy=180, size=0.4)
+    # split neon rims on the black robes + low ember glow
+    for x, col in ((-2.4, (0.1, 0.95, 0.7)), (2.4, (1.0, 0.12, 0.45))):
+        L = k.light("AREA", (x, 4.0, 2.4), color=col, energy=1400, size=2.0, target=(-x * 0.3, 2.0, 1.8))
+        L.visible_camera = False
+    k.light("POINT", (0.1, 1.2, 0.4), color=(1.0, 0.35, 0.08), energy=60, size=0.3).visible_camera = False
 
-    k.camera((0.2, -3.6, 1.15), (0.05, 2.0, 1.95), lens=28)
-    k.post(mist=(5, 28, (0.06, 0.03, 0.08), 0.45), bloom=0.8, bloom_threshold=0.8, contrast=12, vignette=0.4)
+    k.camera((0.1, -1.9, 0.95), (0.1, 2.0, 1.95), lens=30)
+    k.post(mist=(6, 30, (0.02, 0.01, 0.03), 0.3), bloom=0.5, bloom_threshold=1.0, contrast=12, vignette=0.4, saturation=1.15)

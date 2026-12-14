@@ -1281,3 +1281,102 @@ def fire_trail(k, pts, width, seed=0, name="fire", strength=(5.0, 3.2, 1.8), fad
             o.visible_shadow = False
             out.append(o)
     return out
+
+
+def dragon(k, loc, s, body_m, wing_m, bone_m=None, rot=(0, 0, 0), name="dragon", wing_up=35.0, jaw=25.0):
+    """winged dragon from primitives, head toward local -Y: chain-of-spheres S-curved neck, horned head with open jaw,
+    tapering tail, bat wings (finger spars + triangle-fan membrane) raised by wing_up deg, tucked hind legs.
+    Returns one joined object (mesh transformed in place, so it rotates about loc)."""
+    import bmesh
+    from mathutils import Euler, Matrix
+    bone_m = bone_m or body_m
+    V = Vector
+    P = [k.sphere(name + "_body", 1.0, (0, 0, 0), body_m, seg=24, scale=(0.75 * s, 1.7 * s, 0.7 * s))]
+    # neck: S-curve forward and down to the head
+    neck = [V((0, -1.3, 0.25)), V((0, -2.0, 0.65)), V((0, -2.7, 0.7)), V((0, -3.3, 0.35)), V((0, -3.7, -0.1))]
+    for i in range(16):
+        t = i / 15
+        seg = min(int(t * 4), 3)
+        f = t * 4 - seg
+        p = neck[seg].lerp(neck[seg + 1], f)
+        P.append(k.sphere(f"{name}_n{i}", 0.42 * s * (1 - 0.45 * t), tuple(p * s), body_m, seg=14))
+    hp = neck[-1] + V((0, -0.45, -0.1))
+    P.append(k.sphere(name + "_skull", 0.36 * s, tuple(hp * s), body_m, seg=16, scale=(0.85, 1.5, 0.7)))
+    jw = k.box(name + "_jaw", (0.4 * s, 0.85 * s, 0.12 * s), (0, 0, 0), body_m)
+    jw.data.transform(Matrix.Translation((0, -0.42 * s, 0)))
+    jw.rotation_euler = (math.radians(jaw), 0, 0)
+    jw.location = tuple((hp + V((0, 0.15, -0.22))) * s)
+    P.append(jw)
+    for sx in (-1, 1):
+        hn = k.cyl(f"{name}_horn{sx}", 0.09 * s, 0.9 * s, (0, 0, 0), bone_m, seg=8, r2=0.0)
+        hn.rotation_euler = V((sx * 0.35, 0.9, 0.5)).to_track_quat("Z", "Y").to_euler()
+        hn.location = tuple((hp + V((sx * 0.18, 0.3, 0.18))) * s)
+        P.append(hn)
+    # tail
+    tail = [V((0, 1.5, 0.0)), V((0, 2.8, 0.3)), V((0.4, 4.0, 0.9)), V((1.1, 4.8, 0.7)), V((1.5, 5.4, 0.1))]
+    for i in range(22):
+        t = i / 21
+        seg = min(int(t * 4), 3)
+        f = t * 4 - seg
+        p = tail[seg].lerp(tail[seg + 1], f)
+        P.append(k.sphere(f"{name}_t{i}", 0.5 * s * (1 - 0.85 * t) + 0.03 * s, tuple(p * s), body_m, seg=12))
+    # hind legs tucked back
+    for sx in (-1, 1):
+        P.append(k.sphere(f"{name}_thigh{sx}", 0.38 * s, (sx * 0.55 * s, 0.9 * s, -0.35 * s), body_m, seg=14, scale=(0.8, 1.3, 1.0)))
+        P.append(k.cyl(f"{name}_shin{sx}", 0.14 * s, 1.0 * s, (sx * 0.6 * s, 1.1 * s, -0.5 * s), body_m, seg=10, r2=0.07 * s,
+                       rot=(-120, 0, 0)))
+    # wings: shoulder, 3 finger tips, trailing hip point; membrane as triangle fan
+    wl = math.radians(wing_up)
+    for sx in (-1, 1):
+        sh = V((sx * 0.55, -0.9, 0.45))
+        elbow = sh + V((sx * 2.0 * math.cos(wl), 0.5, 2.0 * math.sin(wl)))
+        tips = [elbow + V((sx * 2.4 * math.cos(wl * 1.2), -1.1, 2.4 * math.sin(wl * 1.2))),
+                elbow + V((sx * 3.4 * math.cos(wl * 0.8), 0.4, 3.4 * math.sin(wl * 0.8))),
+                elbow + V((sx * 3.0 * math.cos(wl * 0.3), 1.9, 3.0 * math.sin(wl * 0.3))),
+                elbow + V((sx * 1.8 * math.cos(-wl * 0.2), 2.9, 1.8 * math.sin(-wl * 0.2)))]
+        hip = V((sx * 0.5, 1.2, 0.2))
+        import _agent5 as a5
+        P.append(a5.beam(k, f"{name}_arm{sx}", tuple(sh * s), tuple(elbow * s), 0.16 * s, 0.11 * s, bone_m, seg=10))
+        P.append(k.sphere(f"{name}_elbow{sx}", 0.13 * s, tuple(elbow * s), bone_m, seg=10))
+        for j, tp in enumerate(tips):
+            P.append(a5.beam(k, f"{name}_finger{sx}{j}", tuple(elbow * s), tuple(tp * s), 0.08 * s, 0.02 * s, bone_m, seg=8))
+        bm = bmesh.new()
+        pts = [sh, elbow] + tips + [hip]
+        vs = [bm.verts.new(tuple(p * s)) for p in pts]
+        # fan around the elbow between consecutive tips, plus shoulder-elbow-first tip and last tip-hip-shoulder
+        bm.faces.new((vs[0], vs[1], vs[2]))
+        for j in range(2, 5):
+            mid = (pts[j] + pts[j + 1]) / 2
+            sag = pts[1].lerp(mid, 0.82)     # scalloped trailing edge between fingers
+            vm = bm.verts.new(tuple(sag * s))
+            bm.faces.new((vs[1], vs[j], vm))
+            bm.faces.new((vs[1], vm, vs[j + 1]))
+        bm.faces.new((vs[1], vs[5], vs[6]))
+        bm.faces.new((vs[1], vs[6], vs[0]))
+        P.append(k.mesh_obj(f"{name}_wing{sx}", bm, wing_m, smooth=True))   # (join drops modifiers: single-sided)
+    o = k.join(P, name)
+    o.data.transform(Euler(tuple(math.radians(a) for a in rot)).to_matrix().to_4x4())
+    o.data.transform(Matrix.Translation(V(loc)))
+    return o
+
+
+def crag_peak(k, loc, r, h, m, seed=0, name="peak", jag=0.18, lean=(0.0, 0.0)):
+    """jagged mountain peak: a dense sphere remapped into a cone (base radius r at loc.z, apex at loc.z + h) with ridged
+    noise pushed along the radius, so it reads as a sharp crag rather than a dome or a faceted crystal"""
+    import bmesh
+    from mathutils import noise
+    bm = bmesh.new()
+    bmesh.ops.create_icosphere(bm, subdivisions=5, radius=1.0)
+    off = Vector((seed * 7.31, seed * 3.17, seed * 1.93))
+    for v in bm.verts:
+        t = (v.co.z + 1.0) / 2.0                      # 0 base .. 1 apex
+        d = Vector((v.co.x, v.co.y, 0.0))
+        if d.length > 1e-6:
+            d.normalize()
+        rad = r * (1.0 - t) ** 1.15
+        n = noise.noise(v.co * 2.2 + off) * 0.6 + noise.noise(v.co * 6.0 + off) * 0.25
+        rad *= 1.0 + jag * n * 2.0
+        v.co = Vector((d.x * rad + lean[0] * t * h, d.y * rad + lean[1] * t * h, t * h + jag * h * 0.15 * n))
+    o = k.mesh_obj(name, bm, m, smooth=False)
+    o.location = loc
+    return o

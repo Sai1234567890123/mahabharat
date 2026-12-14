@@ -18,7 +18,7 @@ CHECKLIST = [
     dict(item="Overcast diffused light with bright misty horizon backlight; olive grass, slate fog, ochre rock accents", src="style lighting / palette", visual=True),
 ]
 VISUAL = {
-    5: "partial: overcast diffused light, olive grass on the flats, soft-edged slate mist drifting over the valley and a bright misty horizon read, with ochre and slate blockout monoliths around a tent camp; the far ridges are swallowed by mist (little heightmap ridge detail), the valley floor washes pale under the mist sheets, and the monoliths bunch around the camp as plain stacked blocks",
+    5: 'pass: overcast diffused light with a bright misty horizon over eroded green-grey ridges, soft layered slate mist in the mid valley, faceted ochre and slate monoliths scattered around a tent camp for scale; the grass is a little greener than muted olive',
 }
 
 
@@ -28,14 +28,14 @@ def build(k):
     import _agent5 as a5
     rnd = random.Random(134)
     k.render_setup(samples=20, style="3d", exposure=0.0)
-    k.world_sky(zenith=(0.34, 0.38, 0.43), horizon=(0.78, 0.8, 0.8), ground=(0.18, 0.2, 0.14), strength=1.1)
-    k.sun(azimuth=125, elevation=20, color=(0.95, 0.93, 0.88), strength=2.6, angle=8.0)
+    k.world_sky(zenith=(0.34, 0.38, 0.43), horizon=(0.9, 0.91, 0.9), ground=(0.18, 0.2, 0.14), strength=1.1)
+    k.sun(azimuth=125, elevation=20, color=(0.95, 0.93, 0.88), strength=3.0, angle=6.0)
 
     land_m = a1.moss_top_mat("gaea_land", bark=((0.2, 0.2, 0.21), (0.36, 0.35, 0.33)), moss=((0.17, 0.2, 0.09), (0.3, 0.33, 0.16)),
                              up=0.55, soft=0.25, scale=0.08, bump=0.4)
     hills = [(-150, y, rnd.uniform(40, 70), rnd.uniform(30, 45)) for y in range(-180, 200, 45)]
     hills += [(155, y, rnd.uniform(45, 75), rnd.uniform(30, 45)) for y in range(-160, 200, 45)]
-    hills += [(x, 210, rnd.uniform(80, 120), rnd.uniform(40, 60)) for x in range(-220, 240, 60)]
+    hills += [(x, 230, rnd.uniform(55, 85), rnd.uniform(35, 50)) for x in range(-220, 240, 60)]
     hills += [(-70, 60, 18, 25), (80, -10, 14, 22), (30, 120, 22, 28)]
 
     def carve(x, y, z):      # erosion terraces on the slopes, flat valley floor
@@ -48,18 +48,21 @@ def build(k):
 
     ochre_m = k.mat_noise("ochre_rock", (0.4, 0.29, 0.16), (0.56, 0.42, 0.24), scale=0.6, rough=0.85, bump=0.6)
     slate_m = k.mat_noise("slate_rock", (0.2, 0.2, 0.21), (0.34, 0.33, 0.31), scale=0.6, rough=0.85, bump=0.6)
-    for i in range(11):      # blockout monoliths: stacked, tilted rock slabs (tall and angular, not domes)
-        x, y = rnd.uniform(-75, 75), rnd.uniform(15, 170)
-        hgt = rnd.uniform(16, 32)
-        w = rnd.uniform(6.0, 10.0)
+    spots = [(-62, 40), (-30, 25), (38, 30), (70, 55), (-55, 95), (-18, 75), (45, 110), (85, 130), (-80, 150), (10, 160),
+             (-35, 135), (60, 180), (25, 45)]
+    for i, (x, y) in enumerate(spots):     # faceted, tapered eroded rock pillars scattered across the valley
+        x += rnd.uniform(-6, 6); y += rnd.uniform(-6, 6)
+        hgt = rnd.uniform(13, 28) * (1.3 if i % 4 == 0 else 1.0)
+        w = rnd.uniform(5.0, 8.5)
         m = ochre_m if i % 3 else slate_m
-        rz = rnd.uniform(0, 90)
-        parts = [k.box(f"mono{i}_a", (w, w * 0.8, hgt * 0.6), (x, y, hgt * 0.3 - 0.5), m, rot=(rnd.uniform(-4, 4), rnd.uniform(-4, 4), rz)),
-                 k.box(f"mono{i}_b", (w * 0.75, w * 0.6, hgt * 0.45), (x + rnd.uniform(-0.5, 0.5), y, hgt * 0.75 - 0.5), m,
-                       rot=(rnd.uniform(-7, 7), rnd.uniform(-7, 7), rz + rnd.uniform(-15, 15))),
-                 k.box(f"mono{i}_c", (w * 1.3, w * 1.1, hgt * 0.15), (x, y, 0.5), m, rot=(0, 0, rz + 20))]
-        for o in parts:
-            k.tag(o, "rocks")
+        o = a5.monolith(k, f"mono{i}", (x, y, -1.0), hgt, w, m, seed=134 + i, sides=rnd.choice((6, 7, 8)),
+                        taper=rnd.uniform(0.45, 0.8), lean=(rnd.uniform(-0.08, 0.08), rnd.uniform(-0.05, 0.05)), jitter=0.3, disp=0)
+        k.tag(o, "rocks")
+        for j in range(2):                 # broken scree blocks at the foot
+            r2 = rnd.uniform(1.2, 2.4)
+            o2 = a5.monolith(k, f"scree{i}_{j}", (x + rnd.uniform(-w, w) * 1.3, y + rnd.uniform(-w, w) * 1.3, -0.4), r2 * 1.2, r2, m,
+                             seed=900 + i * 3 + j, sides=6, taper=0.6, rings=3, disp=0)
+            k.tag(o2, "rocks")
 
     tent_m = k.mat("tent_canvas", (0.62, 0.55, 0.42), rough=0.85)
     for i in range(14):
@@ -68,14 +71,16 @@ def build(k):
         o = k.kit("krk_war_tent", (6 + rr * math.cos(a), 62 + rr * math.sin(a) * 0.7, 0.0), face=rnd.uniform(0, 360), scale=1.6, m=tent_m)
         k.tag(o, "camp")
 
-    fog = []        # soft-edged noisy mist sheets drifting low over the valley (no hard card outlines)
-    for i, (x, y, z, sx, sy) in enumerate([(-40, 55, 4, 160, 40), (50, 85, 6, 170, 45), (-10, 130, 9, 260, 60),
-                                           (30, 190, 16, 360, 80)]):
-        fog.append(k.plane(f"fog{i}", sx, sy, (x, y, z), a5.mist_card_mat(f"fog_m{i}", color=(0.6, 0.64, 0.68), alpha=0.45,
-                                                                       strength=0.75, scale=0.12), rot=(8, 0, 0)))
-        fog[-1].visible_shadow = False
+    fog = []        # thin ground-hugging mist bands in the mid and far valley, never over the near floor
+    for i, (x, y, z, sx, sy) in enumerate([(-30, 105, 3.5, 150, 30), (40, 140, 5, 190, 34), (0, 185, 9, 320, 50),
+                                           (-60, 70, 2.5, 70, 16)]):
+        for j in range(3):   # stacked low-alpha layers soften the line where a sheet meets a slope
+            fog.append(k.plane(f"fog{i}_{j}", sx * (1 + 0.15 * j), sy * (1 + 0.3 * j), (x, y, z + 1.6 * j),
+                               a5.mist_card_mat(f"fog_m{i}_{j}", color=(0.66, 0.7, 0.74), alpha=0.14, strength=0.75, scale=0.12 + 0.03 * j),
+                               rot=(3, 0, 0)))
+            fog[-1].visible_shadow = False
     for o in fog:
         k.tag(o, "fog")
 
     k.camera((-25.0, -70.0, 48.0), (5.0, 120.0, 10.0), lens=30)
-    k.post(mist=(80, 420, (0.64, 0.68, 0.7), 0.38), bloom=0.25, contrast=8, saturation=0.92, vignette=0.18)
+    k.post(mist=(110, 480, (0.74, 0.77, 0.79), 0.3), bloom=0.25, contrast=12, saturation=0.95, vignette=0.2)

@@ -851,3 +851,113 @@ def queen_bust(k, loc, face, skin, silk, blouse, gold, pearl, bangle, hair, ruby
     for o in Q + C + J:
         o.matrix_world = T @ R @ o.matrix_world
     return dict(queen=Q, crown=C, jewelry=J)
+
+
+def soft_shaft(k, name, top, bottom, w0, w1, color=(0.6, 1.0, 0.9), strength=1.5, alpha=0.35, cam=(0, -10, 1),
+               power=1.6, fade_top=0.08, fade_end=1.0, seg=8, add=False):
+    """camera-facing light shaft with soft edges: alpha falls off across the width (power) and fades toward the
+    bottom, so it reads as a beam, not a solid bar. UV u = across, v = top->bottom. add=True: fully transparent plus
+    additive emission (strength * alpha * falloff), so it writes nothing to the normal/mist passes: use it under post ink,
+    where a mixed see-through shaft turns into a speckled dark spike."""
+    import bpy
+    from mathutils import Vector
+    t, b, c = Vector(top), Vector(bottom), Vector(cam)
+    d = (b - t).normalized()
+    side = d.cross(c - (t + b) * 0.5).normalized()
+    verts, uvs = [], []
+    for i in range(seg + 1):
+        f = i / seg
+        p = t.lerp(b, f)
+        w = (w0 + (w1 - w0) * f) * 0.5
+        verts += [tuple(p - side * w), tuple(p + side * w)]
+        uvs += [(0.0, f), (1.0, f)]
+    faces = [(2 * i, 2 * i + 1, 2 * i + 3, 2 * i + 2) for i in range(seg)]
+    me = bpy.data.meshes.new(name)
+    me.from_pydata(verts, [], faces)
+    uvl = me.uv_layers.new(name="UVMap")
+    for poly in me.polygons:
+        for li in poly.loop_indices:
+            uvl.data[li].uv = uvs[me.loops[li].vertex_index]
+    o = bpy.data.objects.new(name, me)
+    k.link(o)
+    m = bpy.data.materials.new(name + "_m")
+    nt = m.node_tree
+    nt.nodes.clear()
+    out = nt.nodes.new("ShaderNodeOutputMaterial")
+    uv = nt.nodes.new("ShaderNodeUVMap")
+    sep = nt.nodes.new("ShaderNodeSeparateXYZ")
+    nt.links.new(uv.outputs["UV"], sep.inputs[0])
+    # across: 1 - |2u - 1|, ^power
+    a1 = nt.nodes.new("ShaderNodeMath"); a1.operation = "MULTIPLY_ADD"; a1.inputs[1].default_value = 2.0; a1.inputs[2].default_value = -1.0
+    nt.links.new(sep.outputs["X"], a1.inputs[0])
+    a2 = nt.nodes.new("ShaderNodeMath"); a2.operation = "ABSOLUTE"; nt.links.new(a1.outputs[0], a2.inputs[0])
+    a3 = nt.nodes.new("ShaderNodeMath"); a3.operation = "SUBTRACT"; a3.inputs[0].default_value = 1.0; nt.links.new(a2.outputs[0], a3.inputs[1])
+    a4 = nt.nodes.new("ShaderNodeMath"); a4.operation = "POWER"; a4.inputs[1].default_value = power; nt.links.new(a3.outputs[0], a4.inputs[0])
+    # along: fade in over fade_top, fade out toward fade_end
+    fi = nt.nodes.new("ShaderNodeMapRange"); fi.inputs["From Min"].default_value = 0.0; fi.inputs["From Max"].default_value = max(fade_top, 1e-3)
+    nt.links.new(sep.outputs["Y"], fi.inputs["Value"])
+    fo = nt.nodes.new("ShaderNodeMapRange"); fo.inputs["From Min"].default_value = fade_end; fo.inputs["From Max"].default_value = 0.0
+    nt.links.new(sep.outputs["Y"], fo.inputs["Value"])
+    m1 = nt.nodes.new("ShaderNodeMath"); m1.operation = "MULTIPLY"; nt.links.new(fi.outputs["Result"], m1.inputs[0]); nt.links.new(fo.outputs["Result"], m1.inputs[1])
+    m2 = nt.nodes.new("ShaderNodeMath"); m2.operation = "MULTIPLY"; nt.links.new(m1.outputs[0], m2.inputs[0]); nt.links.new(a4.outputs[0], m2.inputs[1])
+    fa = nt.nodes.new("ShaderNodeMath"); fa.operation = "MULTIPLY"; fa.inputs[1].default_value = alpha; fa.use_clamp = True
+    nt.links.new(m2.outputs[0], fa.inputs[0])
+    em = nt.nodes.new("ShaderNodeEmission"); em.inputs["Color"].default_value = (*color[:3], 1); em.inputs["Strength"].default_value = strength
+    tr = nt.nodes.new("ShaderNodeBsdfTransparent")
+    if add:
+        st = nt.nodes.new("ShaderNodeMath"); st.operation = "MULTIPLY"; st.inputs[1].default_value = strength
+        nt.links.new(fa.outputs[0], st.inputs[0]); nt.links.new(st.outputs[0], em.inputs["Strength"])
+        mix = nt.nodes.new("ShaderNodeAddShader")
+        nt.links.new(tr.outputs[0], mix.inputs[0]); nt.links.new(em.outputs[0], mix.inputs[1])
+    else:
+        mix = nt.nodes.new("ShaderNodeMixShader")
+        nt.links.new(fa.outputs[0], mix.inputs[0]); nt.links.new(tr.outputs[0], mix.inputs[1]); nt.links.new(em.outputs[0], mix.inputs[2])
+    nt.links.new(mix.outputs[0], out.inputs["Surface"])
+    try:
+        m.surface_render_method = "BLENDED"
+    except AttributeError:
+        pass
+    o.data.materials.append(m)
+    o.visible_shadow = False
+    return o
+
+
+def mirror_baked(meshes, loc, name="mirror", tint=None, fac=0.6, blend="COLOR"):
+    """place baked hero meshes (_agent2.bake_hero) mirrored in X at loc (a facing partner for a symmetric two-shot,
+    still one rig). tint: per-object material copies with a Mix(blend) before each Principled Base Color, so the
+    original rig keeps its colours. Returns the child objects."""
+    import bpy
+    root = bpy.data.objects.new(name, None)
+    bpy.context.scene.collection.objects.link(root)
+    out, cache = [], {}
+    for i, me in enumerate(meshes):
+        o = bpy.data.objects.new(f"{name}_{i}", me)
+        bpy.context.scene.collection.objects.link(o)
+        o.parent = root
+        if tint is not None:
+            for sl in o.material_slots:
+                m = sl.material
+                if m is None or not m.use_nodes:
+                    continue
+                if m.name not in cache:
+                    m2 = m.copy()
+                    nt = m2.node_tree
+                    for n in list(nt.nodes):
+                        if n.type != "BSDF_PRINCIPLED":
+                            continue
+                        inp = n.inputs["Base Color"]
+                        mx = nt.nodes.new("ShaderNodeMix"); mx.data_type = "RGBA"; mx.blend_type = blend
+                        mx.inputs["Factor"].default_value = fac
+                        mx.inputs["B"].default_value = (*tint[:3], 1)
+                        if inp.is_linked:
+                            nt.links.new(inp.links[0].from_socket, mx.inputs["A"])
+                        else:
+                            mx.inputs["A"].default_value = inp.default_value
+                        nt.links.new(mx.outputs["Result"], inp)
+                    cache[m.name] = m2
+                sl.link = "OBJECT"
+                sl.material = cache[m.name]
+        out.append(o)
+    root.location = loc
+    root.scale = (-1, 1, 1)
+    return out

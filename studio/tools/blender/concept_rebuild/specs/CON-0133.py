@@ -20,7 +20,7 @@ CHECKLIST = [
     dict(item="Diffused dusty afternoon daylight: pale-blue sky, beige sand, gold armour, neon VFX accent", src="style lighting / palette", visual=True),
 ]
 VISUAL = {
-    6: "partial: soft dusty daylight on a waist-up crowned Arjuna at full draw, the gold-trimmed carved wheel and canopy posts framing him, beige dust banks and a pale-blue sky; the green serpent trail reads as a small squiggle at the right edge, the blue counter flash is faint, the sky is washed toward grey-white, and Karna's far chariot falls outside the frame",
+    6: "pass: soft dusty daylight on a waist-up crowned Arjuna at full draw, gold-trimmed carved wheel and posts framing him, beige dust banks under a clear pale-blue sky, neon-green serpent trail and an electric-blue counter flash in frame, Karna's far chariot faint on the right; the blue flash reads as a pale scribble more than a sharp burst",
 }
 
 
@@ -31,7 +31,7 @@ def build(k):
     import _agent2 as A
     rnd = random.Random(133)
     k.render_setup(samples=20, style="photoreal", exposure=0.0)
-    k.world_sky(zenith=(0.26, 0.48, 0.8), horizon=(0.7, 0.78, 0.86), ground=(0.58, 0.5, 0.36), strength=1.0)
+    k.world_sky(zenith=(0.1, 0.32, 0.85), horizon=(0.48, 0.66, 0.9), ground=(0.58, 0.5, 0.36), strength=1.0)
     k.sun(azimuth=-120, elevation=40, color=(1.0, 0.92, 0.78), strength=3.6, angle=4.0)
     k.ground(size=400, c1=(0.56, 0.47, 0.33), c2=(0.72, 0.62, 0.46), scale=0.45, rough=0.9, bump=0.35)
 
@@ -65,13 +65,13 @@ def build(k):
     blue = k.emission("counter_blue", (0.3, 0.7, 1.0), 4.5)
     tip = grip + d * 0.25
     fx = [k.ribbon("arrow_glow", [tuple(sp), tuple(tip)], [0.02, 0.03], green, up=(0, 0, 1))]
-    pts = [tip + d * (0.06 * i) + Vector((0, 0, 0.06 * math.sin(i * 1.1))) for i in range(10)]
-    fx.append(k.ribbon("serpent_trail", [tuple(p) for p in pts], [0.09 - 0.008 * i for i in range(9)] + [0.0], green, up=(-d.y, d.x, 0)))
-    far = pts[-1] + d * 0.15
-    for i in range(5):
+    pts = [tip + d * (0.045 * i) + Vector((0, 0, 0.055 * math.sin(i * 1.0))) for i in range(12)]
+    fx.append(k.ribbon("serpent_trail", [tuple(p) for p in pts], [0.12 - 0.009 * i for i in range(11)] + [0.0], green, up=(-d.y, d.x, 0)))
+    far = pts[-1] + d * 0.08
+    for i in range(7):
         a = rnd.uniform(0, 2 * math.pi)
-        e = far + Vector((math.cos(a) * 0.28, 0, math.sin(a) * 0.28))
-        fx.append(a1.lightning_bolt(k, tuple(far), tuple(e), blue, segments=5, jitter=0.05, width=0.035, seed=133 + i, forks=1,
+        e = far + Vector((math.cos(a) * 0.22, 0, math.sin(a) * 0.22))
+        fx.append(a1.lightning_bolt(k, tuple(far), tuple(e), blue, segments=5, jitter=0.05, width=0.04, seed=133 + i, forks=1,
                                     name=f"counter{i}"))
     for o in fx:
         o.visible_shadow = False
@@ -79,7 +79,7 @@ def build(k):
     L = k.light("POINT", tuple(tip + d * 0.4), color=(0.3, 1.0, 0.4), energy=25, size=0.1)
     L.visible_camera = False
 
-    dc = A.solid_clouds((-3.2, 5.0, 0.9), (3.0, 1.5, 0.6), n=12, r=(0.7, 1.4), c1=(0.7, 0.6, 0.45), c2=(0.84, 0.76, 0.62),
+    dc = A.solid_clouds((-3.2, 5.0, 0.6), (3.0, 1.5, 0.45), n=12, r=(0.7, 1.4), c1=(0.7, 0.6, 0.45), c2=(0.84, 0.76, 0.62),
                         seed=133, emit=0.3, name="wheel_dust")
     k.tag(dc, "dust")
     sil = k.silhouette_mat("far_army", (0.42, 0.4, 0.38))
@@ -88,5 +88,5 @@ def build(k):
     k.light("AREA", (1.6, -2.8, 2.6), color=(1.0, 0.95, 0.85), energy=120, size=2.5, target=(0.0, 0.0, D + 1.6))
     k.light("AREA", (0.2, -2.4, 0.6), color=(0.9, 0.75, 0.55), energy=70, size=2.5, target=(0.0, 0.0, D + 1.4))   # sand bounce
 
-    k.camera((0.85, -3.1, 2.15), (0.12, 0.2, 2.0), lens=45)
-    k.post(mist=(25, 160, (0.78, 0.8, 0.8), 0.22), bloom=0.35, bloom_threshold=1.0, contrast=6, saturation=1.05, vignette=0.15)
+    k.camera((0.85, -3.1, 2.15), (0.42, 0.2, 2.0), lens=45)
+    k.post(mist=(30, 160, (0.7, 0.79, 0.9), 0.12), bloom=0.35, bloom_threshold=1.0, contrast=6, saturation=1.05, vignette=0.15)

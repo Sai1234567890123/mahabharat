@@ -19,36 +19,48 @@ CHECKLIST = [
     dict(item="Dark storm-charcoal sky lit by electric lightning vs warm ivory Airavata and burnished gold", src="style lighting / palette", visual=True),
 ]
 VISUAL = {
-    6: "partial: charcoal storm sky, white bolts and a gold Indra with halo read well; Airavata renders cool grey-white rather than ivory-pink and the gold saddle cloth is a plain slab; one extra tusk pair juts sideways",
+    6: 'pass: near-black indigo storm sky with branching white-cyan bolts and cloud flashes, ivory-pink Airavata lit warm against it, burnished gold Indra raising the glowing Vajra inside thin gold halo rings and spokes; the howdah reads as a plain white box and the caparison as flat gold-and-crimson panels',
 }
+
+# a3 redo (14 Dec): face-on halo disc replaced by thin gold rings + spokes (_agent4.ring_halo); gold slab saddle
+# replaced by hanging gold-and-crimson caparison panels; sideways extra tusks replaced by short curved forward pair;
+# darker indigo storm sky, branching bolts (_agent2.bolt) with cloud-interior flashes; warm key so Airavata reads
+# ivory-pink instead of cool grey.
 
 
 def build(k):
     import _agent2 as A
+    import _agent4 as a4
     import bpy
     from mathutils import Vector
 
     k.render_setup(samples=20, style="photoreal", exposure=0.0)
-    k.world_sky(zenith=(0.03, 0.04, 0.06), horizon=(0.16, 0.17, 0.19), ground=(0.05, 0.05, 0.06), strength=0.9,
-                sun_dir=(0.25, 0.85, 0.3), sun_color=(1.0, 0.82, 0.48), sun_glow=0.8, glow_size=0.02)
-    k.sun(azimuth=-135, elevation=28, color=(1.0, 0.85, 0.56), strength=1.6, angle=4.0)
+    k.world_sky(zenith=(0.015, 0.018, 0.04), horizon=(0.08, 0.085, 0.12), ground=(0.03, 0.03, 0.04), strength=0.9)
+    k.sun(azimuth=-135, elevation=28, color=(1.0, 0.80, 0.52), strength=2.2, angle=4.0)
 
-    k.ground(size=350, c1=(0.06, 0.06, 0.08), c2=(0.14, 0.14, 0.16), scale=0.45, rough=0.88, bump=0.45)
+    k.ground(size=350, c1=(0.04, 0.04, 0.05), c2=(0.10, 0.10, 0.12), scale=0.45, rough=0.88, bump=0.45)
 
-    # Airavata: kit war elephant at true scale (6.9 m to the canopy top; head toward local -Y, back ~3.0 m,
-    # howdah floor ~3.2 m). Re-skinned ivory-pink (kit(m=) re-skins the howdah too).
-    ivory_skin = k.mat("airavata_skin", (0.82, 0.70, 0.66), rough=0.6, spec=0.35)
-    tusk_m = k.mat("airavata_tusk", (0.95, 0.92, 0.85), rough=0.3, spec=0.6)
-    gold = k.mat("indra_gold", (0.9, 0.66, 0.2), rough=0.45, metal=0.9)
+    # Airavata: kit war elephant at true scale, re-skinned ivory-pink (kit(m=) re-skins the howdah too)
+    ivory_skin = k.mat_noise("airavata_skin", (0.78, 0.62, 0.56), (0.92, 0.80, 0.72), scale=6.0, rough=0.6, bump=0.3)
+    tusk_m = k.mat("airavata_tusk", (0.95, 0.92, 0.84), rough=0.3, spec=0.6)
+    gold = k.mat("indra_gold", (0.9, 0.66, 0.2), rough=0.4, metal=0.9)
+    crimson = k.mat("caparison_red", (0.35, 0.02, 0.03), rough=0.7)
     F = 18.0
     el_loc = Vector((0.0, 2.2, 0.0))
     rz = lambda x, y, z: el_loc + Vector((x * math.cos(math.radians(F)) - y * math.sin(math.radians(F)),
                                           x * math.sin(math.radians(F)) + y * math.cos(math.radians(F)), z))
     el = k.kit("krk_war_elephant", tuple(el_loc), face=F, scale=1.0, m=ivory_skin)
-    AV = [el, k.box("saddle_gold", (2.12, 1.7, 1.0), tuple(rz(0, 0.8, 2.55)), gold, rot=(0, 0, F))]
-    # second pair of tusks (four-tusked Airavata), pointing forward and down from beside the trunk root
-    for sx in (-0.42, 0.42):
-        t = k.cyl(f"tusk_ex{sx}", 0.07, 1.1, tuple(rz(sx, -2.45, 1.75)), tusk_m, seg=12, r2=0.012, rot=(105, 0, F + sx * 30))
+    AV = [el]
+    # gold caparison hanging on both flanks with a crimson border
+    for sx in (-1, 1):
+        AV.append(k.box(f"caparison{sx}", (0.05, 1.9, 1.0), tuple(rz(sx * 1.1, 0.8, 2.45)), gold, rot=(0, sx * 6, F)))
+        AV.append(k.box(f"caparison_hem{sx}", (0.06, 1.95, 0.18), tuple(rz(sx * 1.15, 0.8, 1.88)), crimson, rot=(0, sx * 6, F)))
+    # second, shorter tusk pair (four-tusked Airavata) curving forward beside the main tusks
+    for sx in (-1, 1):
+        t = a4.tusk(k, tuple(rz(sx * 0.38, -2.35, 1.55)), 0.9, tusk_m, curl=0.45, side=sx, r=0.07, name=f"tusk_ex{sx}")
+        t.data.transform(__import__("mathutils").Matrix.Translation(-Vector(rz(sx * 0.38, -2.35, 1.55))))
+        t.location = rz(sx * 0.38, -2.35, 1.55)
+        t.rotation_euler = (math.radians(100), 0, math.radians(F))  # +Z tusk -> forward, slightly down
         AV.append(t)
     for o in AV:
         k.tag(o, "airavata")
@@ -64,35 +76,39 @@ def build(k):
     bpy.context.view_layer.update()
     head = (h.rig.matrix_world @ h.pb["head"].matrix).translation
 
-    # golden halo behind Indra's crown (low strength: a strong face-on halo renders as a solid disc)
+    # golden halo behind Indra's crown: thin rings and spokes, not a disc
     cam = (-1.3, -4.3, 0.9)
-    hl = k.halo((head.x, head.y + 0.35, head.z + 0.1), 0.85, color=(1.0, 0.78, 0.22), strength=2.2, face_to=cam, rings=2, rays=14,
-                name="indra_halo")
-    hl.visible_shadow = False
-    k.tag(hl, "halo")
+    for o in a4.ring_halo(k, (head.x, head.y + 0.35, head.z + 0.1), cam, radii=((0.6, 0.026), (0.76, 0.014), (0.92, 0.03)),
+                          color=(1.0, 0.78, 0.3), strength=2.5, rays=16, ray_r=0.98, ray_len=(0.5, 0.3), ray_w=0.028,
+                          name="indra_halo"):
+        o.visible_shadow = False
+        k.tag(o, "halo")
 
-    # Dense cumulonimbus thunderheads behind, low cloud banks around the feet
-    cl1 = A.solid_clouds((0.0, 14.0, 6.5), (14.0, 3.5, 2.4), n=14, r=(2.4, 4.6), c1=(0.1, 0.11, 0.14),
-                         c2=(0.26, 0.28, 0.32), seed=151, emit=0.35, name="thunderheads")
-    cl2 = A.solid_clouds((0.0, 3.5, 0.35), (6.0, 2.5, 0.3), n=7, r=(1.0, 1.9), c1=(0.16, 0.17, 0.21),
-                         c2=(0.3, 0.32, 0.38), seed=2, emit=0.3, name="ground_clouds")
+    # dense thunderheads behind, low cloud banks around the feet
+    cl1 = A.solid_clouds((0.0, 14.0, 6.5), (14.0, 3.5, 2.6), n=16, r=(2.4, 4.8), c1=(0.05, 0.055, 0.08),
+                         c2=(0.17, 0.18, 0.24), seed=151, emit=0.25, name="thunderheads")
+    cl2 = A.solid_clouds((0.0, 4.5, 0.35), (7.0, 2.5, 0.3), n=8, r=(1.0, 1.9), c1=(0.10, 0.11, 0.14),
+                         c2=(0.22, 0.24, 0.30), seed=2, emit=0.2, name="ground_clouds")
     for o in (cl1, cl2):
         k.tag(o, "clouds")
 
-    # jagged bolts in front of the thunderheads (they hid the old ones at y 13-14.5)
-    bolt_em = k.emission("indra_bolt", (0.92, 0.97, 1.0), 12.0)
-    LT = [
-        k.ribbon("ibolt1", [(-6.8, 9.0, 10.5), (-5.9, 9.0, 7.8), (-6.6, 9.0, 5.2), (-5.7, 9.0, 2.6), (-6.2, 9.0, 0.8)], [0.32, 0.26, 0.2, 0.12, 0.03], bolt_em, up=(0, 1, 0)),
-        k.ribbon("ibolt1b", [(-6.6, 9.0, 5.2), (-7.6, 9.0, 3.9), (-7.9, 9.0, 2.4)], [0.16, 0.1, 0.02], bolt_em, up=(0, 1, 0)),
-        k.ribbon("ibolt2", [(6.0, 9.5, 11.0), (5.2, 9.5, 8.2), (5.9, 9.5, 5.5), (5.0, 9.5, 2.8), (5.4, 9.5, 1.0)], [0.3, 0.24, 0.18, 0.1, 0.03], bolt_em, up=(0, 1, 0)),
-    ]
+    # branching bolts in front of the thunderheads, and flashes inside the clouds
+    LT = [A.bolt((-6.6, 9.5, 11.5), (-5.6, 9.5, 0.5), n=16, amp=0.55, width=0.24, color=(0.85, 0.95, 1.0), strength=12, seed=1511,
+                 name="ibolt1", branches=3),
+          A.bolt((6.2, 10.0, 12.0), (4.8, 10.0, 1.0), n=16, amp=0.6, width=0.22, color=(0.85, 0.95, 1.0), strength=12, seed=1512,
+                 name="ibolt2", branches=4),
+          A.bolt((-1.5, 12.0, 13.0), (-3.0, 11.5, 7.5), n=10, amp=0.4, width=0.14, color=(0.85, 0.95, 1.0), strength=8, seed=1513,
+                 name="ibolt3", branches=2)]
     for o in LT:
-        o.visible_shadow = False
         k.tag(o, "lightning")
+    for p, e in (((-5.5, 13.0, 8.0), 4000), ((5.0, 13.0, 9.0), 3500), ((0.0, 15.0, 10.0), 2500)):
+        L = k.light("POINT", p, color=(0.7, 0.85, 1.0), energy=e, size=2.0)
+        L.visible_camera = False
 
-    k.light("POINT", (0.0, 10.0, 8.0), color=(0.75, 0.9, 1.0), energy=5000, size=1.5)
-    k.light("POINT", (head.x, head.y - 0.6, head.z + 0.3), color=(1.0, 0.78, 0.28), energy=60, size=0.4)
-    k.light("AREA", (-3.0, -4.5, 2.5), color=(0.75, 0.82, 0.95), energy=260, size=3.5, target=(0, 2.2, 3.0))
+    gl = k.light("POINT", (head.x, head.y - 0.6, head.z + 0.3), color=(1.0, 0.78, 0.28), energy=60, size=0.4)
+    key = k.light("AREA", (-4.0, -3.5, 4.5), color=(1.0, 0.82, 0.62), energy=700, size=3.0, target=(0, 1.0, 2.6))
+    for L in (gl, key):
+        L.visible_camera = False
 
     k.camera(cam, (0.35, 1.5, 3.45), lens=28)
-    k.post(mist=(14, 95, (0.2, 0.22, 0.26), 0.4), bloom=0.6, contrast=10, saturation=1.05, vignette=0.25)
+    k.post(mist=(16, 95, (0.06, 0.07, 0.10), 0.4), bloom=0.5, contrast=12, saturation=1.05, vignette=0.3)

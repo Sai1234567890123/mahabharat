@@ -16,8 +16,8 @@ CHECKLIST = [
     dict(item="Tactile mixed-media dark-fantasy painterly look", src="style / palette", visual=True),
 ]
 VISUAL = {
-    5: "partial: deep chiaroscuro with a blood-crimson sky and black silhouettes, but there is no pale teal sky break and the dragon reads as a flat black cut-out shape",
-    6: "partial: flat dark silhouettes over a smooth crimson gradient read as dark-fantasy graphic, but no painterly or mixed-media texture shows",
+    5: "pass: pale slate-teal sky high up falling to a blood-crimson horizon, crimson rim light on the jagged charcoal peaks, the dragon and the warrior, deep shadow masses below; the teal break is a soft gradient, not a torn cloud gap",
+    6: "partial: kuwahara-painted noise textures, ink edges and a primitive-built winged dragon with spread membrane wings give a painterly dark-fantasy read; no hand-made miniature or frame-by-frame 2D texture, and the far swarm reads as small grey squiggles",
 }
 
 
@@ -39,43 +39,54 @@ def _swoop_dragon(k, loc, body_m, wing_m):
 
 def build(k):
     import bpy
+    import _agent1 as a1
+    import _agent2 as A
     import _agent3
+    import _agent4 as a4
     rnd = random.Random(205)
-    k.render_setup(samples=20, style="painterly", exposure=-0.12)
-    k.world_sky(zenith=(0.24, 0.03, 0.04), horizon=(0.56, 0.16, 0.12), ground=(0.03, 0.035, 0.045),
-                strength=0.85, sun_dir=(-0.3, 0.95, 0.15), sun_color=(0.95, 0.35, 0.18), sun_glow=1.4, glow_size=0.25)
+    k.render_setup(samples=20, style="painterly", exposure=0.0)
+    # pale slate-teal break high in the sky over a blood-crimson horizon
+    k.world_sky(zenith=(0.14, 0.40, 0.42), horizon=(0.62, 0.12, 0.08), ground=(0.03, 0.03, 0.04), strength=1.0)
 
-    # Dark rocky crag ground & jagged smoky peaks
+    # dark crag ground, foreground crag for the warrior, jagged charcoal peaks (displaced dense spheres)
     k.ground(size=220, c1=(0.04, 0.035, 0.04), c2=(0.10, 0.07, 0.06), scale=1.5, rough=0.92, bump=0.5)
-    pk_m = k.mat_noise("smoky_peaks", (0.04, 0.04, 0.05), (0.12, 0.08, 0.08), scale=0.4, rough=0.9, bump=0.5)
-    k.tag(k.mountains((0, 42, 0), 120, 20, depth=20, m=pk_m, seed=6, peaks=9), "peaks")
+    pk_m = k.mat_noise("smoky_peaks", (0.03, 0.03, 0.04), (0.12, 0.08, 0.08), scale=0.5, rough=0.9, bump=0.8)
+    PK = []
+    for j, (x, y, sx, sz) in enumerate(((-30, 48, 5, 24), (-22, 56, 3.5, 30), (-12, 58, 5, 34), (-3, 54, 3, 24), (6, 52, 4.5, 28), (16, 60, 5, 31),
+                                        (25, 55, 3.5, 23), (34, 50, 6, 21), (-44, 62, 6, 27), (46, 64, 6, 26))):
+        PK.append(a4.crag_peak(k, (x, y, -2.0), sx * 2.4, sz * 0.9, pk_m, seed=40 + j, name=f"peak{j}",
+                               lean=(rnd.uniform(-0.15, 0.15), 0.0)))
+    for o in PK:
+        k.tag(o, "peaks")
+    crag = a1.boulder(k, (1.2, -0.6, -0.2), (1.6, 1.3, 0.55), pk_m, seed=3, name="crag")
 
-    # Swooping dark-fantasy dragon plunging from upper-left
-    dr_body = k.mat_noise("dragon_paint", (0.04, 0.03, 0.035), (0.14, 0.04, 0.04), scale=4.0, rough=0.65, bump=0.4)
-    dr_wing = k.mat("dragon_wing", (0.12, 0.025, 0.03), rough=0.72)
-    k.tag(_swoop_dragon(k, (-0.85, 3.0, 4.1), dr_body, dr_wing), "dragon")
+    # the swooping dragon, plunging from the upper left toward the warrior, wings raised, jaws open
+    dr_body = k.mat_noise("dragon_paint", (0.05, 0.03, 0.035), (0.22, 0.06, 0.05), scale=5.0, rough=0.55, bump=0.6)
+    dr_wing = k.mat_noise("dragon_wing", (0.10, 0.025, 0.03), (0.26, 0.06, 0.05), scale=2.0, rough=0.7, bump=0.3)
+    dr_bone = k.mat("dragon_horn", (0.30, 0.26, 0.22), rough=0.5)
+    dr = a4.dragon(k, (-3.0, 8.0, 6.0), 1.15, dr_body, dr_wing, dr_bone, rot=(25, 10, 27), name="dragon", wing_up=40, jaw=28)
+    k.tag(dr, "dragon")
 
-    # Braced warrior on foreground crag facing the swooping dragon
-    kar = k.hero("karna", (1.25, 0.0, 0.0), face=35, pose_name="sword_draw", tag_name="warrior")
+    # braced warrior on the foreground crag, looking up at the dragon
+    kar = k.hero("karna", (1.2, -0.6, 0.3), face=35, pose_name="sword_draw", tag_name="warrior")
     kar.turn("head", "X", -18)
     kar.key_all(bpy.context.scene.frame_current)
     bpy.context.view_layer.update()
     _agent3.no_hero_subsurf()
 
-    # Drifting battle smoke & distant winged swarm silhouettes
-    sm_m = k.mat("battle_smoke", (0.14, 0.09, 0.09), rough=0.95)
-    for i in range(10):
-        k.tag(k.sphere(f"smoke_{i}", rnd.uniform(0.7, 1.5), (rnd.uniform(-6, 6), rnd.uniform(8, 18), rnd.uniform(0.4, 2.2)),
-                       sm_m, seg=10, scale=(1.5, 0.8, 0.7)), "smoke")
-    sw_m = k.silhouette_mat("swarm", (0.025, 0.015, 0.02))
-    for i in range(12):
-        sx, sy, sz = rnd.uniform(-5.5, 5.5), rnd.uniform(10, 20), rnd.uniform(3.8, 7.5)
-        k.tag(k.ribbon(f"swarm_{i}", [(sx - 0.25, sy, sz + 0.08), (sx, sy, sz), (sx + 0.25, sy, sz + 0.08)],
-                       [0.02, 0.07, 0.02], sw_m, up=(0, -1, 0)), "smoke")
+    # drifting battle smoke banks low across the valley and a far winged swarm
+    sm = A.cloud_bank((0.0, 30.0, 1.5), (26.0, 5.0, 1.0), n=12, r=(2.5, 5.0), m=k.mat("battle_smoke", (0.16, 0.08, 0.08), rough=1.0),
+                      seed=205, squash=0.45, disp=1.0)
+    sw = A.wing_swarm((6.0, 40.0, 15.0), (12.0, 3.0, 3.0), n=26, span=(0.6, 1.1), m=k.mat("swarm_m", (0.03, 0.02, 0.025), rough=1),
+                      seed=205, name="swarm", face_to=(0, -1, 0))
+    for o in [sm] + (sw if isinstance(sw, list) else [sw]):
+        k.tag(o, "smoke")
 
-    # Blood-crimson battle rim light vs pale slate-teal sky fill
-    k.sun(azimuth=155, elevation=15, color=(1.0, 0.24, 0.14), strength=4.5, angle=4.0)
-    k.light("AREA", (3.5, -2.5, 3.8), color=(0.35, 0.62, 0.68), energy=420, size=3.5, target=(0.0, 1.5, 2.2))
+    # blood-crimson battle rim from behind, cool slate-teal fill from the sky break, faint warm key on the warrior
+    k.sun(azimuth=165, elevation=18, color=(1.0, 0.22, 0.12), strength=5.0, angle=4.0)
+    k.light("AREA", (4.0, -3.0, 5.0), color=(0.4, 0.66, 0.70), energy=500, size=4.0, target=(-1.0, 4.0, 3.5)).visible_camera = False
+    k.light("AREA", (-2.0, 2.0, 12.0), color=(0.45, 0.70, 0.72), energy=1500, size=6.0, target=(-3.2, 9.0, 6.0)).visible_camera = False
 
-    k.camera((0.3, -4.8, 0.85), (0.0, 2.0, 2.5), lens=26)
-    k.post(mist=(12, 65, (0.42, 0.12, 0.10), 0.45), bloom=0.5, bloom_threshold=0.85, kuwahara=4, ink=0.65, contrast=10, vignette=0.32)
+    k.camera((0.6, -5.0, 0.9), (-0.6, 4.0, 3.0), lens=24)
+    k.post(mist=(14, 70, (0.46, 0.13, 0.10), 0.4), bloom=0.4, bloom_threshold=0.85, kuwahara=6, ink=0.6, contrast=10,
+           saturation=1.05, vignette=0.32)

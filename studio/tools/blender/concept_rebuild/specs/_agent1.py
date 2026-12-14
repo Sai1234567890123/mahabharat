@@ -1837,3 +1837,134 @@ def snow_flakes(k, center, spread, n=200, seed=0, size=(0.012, 0.03), streak=0.0
     o = k.mesh_obj(name, bm, k.emission(name + "_m", (0.9, 0.95, 1.0), strength))
     o.visible_shadow = False
     return o
+
+
+# ---------------------------------------------------------------- redo wave (agent 1, 14 Dec)
+def lathe_pillar(k, loc, h, r, m, name="lathe", seed=0):
+    """Hoysala lathe-turned pillar: square plinth, then stacked bells, discs and cushions (one joined mesh, base at loc)"""
+    x, y, z = loc
+    P = [k.box(name + "_plinth", (r * 2.6, r * 2.6, h * 0.08), (x, y, z + h * 0.04), m)]
+    zc = z + h * 0.08
+    # (kind, height fraction, radius factor)
+    prof = [("cyl", 0.06, 1.15), ("tor", 0.0, 1.1), ("bell", 0.14, 0.75), ("disc", 0.03, 1.2), ("cush", 0.08, 1.15),
+            ("cyl", 0.16, 0.62), ("tor", 0.0, 0.7), ("disc", 0.03, 1.05), ("bell", 0.12, 0.7), ("cush", 0.07, 1.25),
+            ("disc", 0.025, 1.0), ("cyl", 0.08, 0.6), ("disc", 0.03, 1.3), ("bell", 0.06, 0.95), ("box", 0.05, 1.6)]
+    for i, (kind, hf, rf) in enumerate(prof):
+        hh = hf * h
+        rr = rf * r
+        if kind == "cyl":
+            P.append(k.cyl(f"{name}_c{i}", rr, hh, (x, y, zc), m, seg=32))
+        elif kind == "bell":
+            P.append(k.cyl(f"{name}_b{i}", rr * 1.35, hh, (x, y, zc), m, seg=32, r2=rr * 0.7))
+        elif kind == "disc":
+            P.append(k.cyl(f"{name}_d{i}", rr, hh, (x, y, zc), m, seg=40))
+        elif kind == "cush":
+            P.append(k.sphere(f"{name}_s{i}", rr, (x, y, zc + hh / 2), m, seg=32, scale=(1, 1, hh / (2 * rr))))
+        elif kind == "tor":
+            P.append(k.torus(f"{name}_t{i}", rr, r * 0.07, (x, y, zc), m, seg=40, minor=8))
+        elif kind == "box":
+            P.append(k.box(f"{name}_cap{i}", (rr * 2, rr * 2, hh), (x, y, zc + hh / 2), m))
+        zc += hh
+    return k.join(P, name)
+
+
+def frieze_wall(k, cx, w, y, z0, z1, m, m_relief, name="frieze", seed=0, depth=0.5):
+    """stone wall block (front face at y) carved with horizontal Hoysala bands: protruding mouldings and rows of
+    small relief figures / beads that throw micro-shadows under grazing light. Returns one joined mesh."""
+    rnd = random.Random(seed)
+    P = [k.box(name + "_core", (w, depth, z1 - z0), (cx, y + depth / 2, (z0 + z1) / 2), m)]
+    z = z0
+    band = 0
+    while z < z1 - 0.15:
+        bh = rnd.choice((0.16, 0.22, 0.3, 0.38))
+        bh = min(bh, z1 - z)
+        P.append(k.box(f"{name}_mould{band}", (w, 0.06, 0.04), (cx, y - 0.03, z + 0.02), m))
+        kind = band % 3
+        n = int(w / (0.14 if kind == 0 else 0.22))
+        for j in range(n):
+            xx = cx - w / 2 + (j + 0.5) * w / n
+            if kind == 0:          # bead / scroll row
+                P.append(k.sphere(f"{name}_bead{band}_{j}", bh * 0.3, (xx, y - 0.02, z + bh * 0.5), m_relief, seg=10,
+                                  scale=(1, 0.5, 1)))
+            elif kind == 1:        # figure row: body + head in a shallow niche
+                fh = bh * 0.72
+                P.append(k.box(f"{name}_fig{band}_{j}", (0.07, 0.05, fh * 0.7), (xx, y - 0.025, z + 0.05 + fh * 0.35), m_relief))
+                P.append(k.sphere(f"{name}_head{band}_{j}", 0.04, (xx, y - 0.03, z + 0.05 + fh * 0.8), m_relief, seg=8))
+            else:                  # elephant / horse frieze: blocky beasts
+                P.append(k.box(f"{name}_beast{band}_{j}", (0.16, 0.06, bh * 0.45), (xx, y - 0.03, z + bh * 0.45), m_relief))
+                P.append(k.box(f"{name}_leg{band}_{j}", (0.12, 0.05, bh * 0.2), (xx, y - 0.025, z + bh * 0.13), m_relief))
+        P.append(k.box(f"{name}_lip{band}", (w, 0.08, 0.03), (cx, y - 0.04, z + bh - 0.015), m))
+        z += bh
+        band += 1
+    return k.join(P, name)
+
+
+def chalukya_pillar(k, loc, h, w, m, m_relief=None, name="chalukya", face_y=-1):
+    """Badami-style rock-cut pillar: square carved base block with a relief panel, octagonal shaft, bead band,
+    square medallion block, squashed kalasha cushion, abacus, and a wide bracket capital with angled corbels.
+    Base at loc; returns one joined mesh."""
+    m_relief = m_relief or m
+    x, y, z = loc
+    P = []
+    zc = z
+
+    def blk(nm, sx, sy, hh, mm=m):
+        nonlocal zc
+        P.append(k.box(f"{name}_{nm}", (sx, sy, hh), (x, y, zc + hh / 2), mm))
+        zc += hh
+    blk("plinth", w * 1.15, w * 1.15, h * 0.05)
+    z_panel = zc
+    blk("base", w, w, h * 0.3)
+    for sx, sy in ((0, face_y), (1, 0), (-1, 0)):      # inset relief panels on three faces: frame + figure
+        fx, fy = x + sx * (w / 2 + 0.01), y + sy * (w / 2 + 0.01)
+        along = (0.7 * w, 0.03) if sx == 0 else (0.03, 0.7 * w)
+        for dz in (0.06, h * 0.3 - 0.06):
+            P.append(k.box(f"{name}_pf{sx}{sy}{dz:.2f}", (along[0], along[1], 0.04), (fx, fy, z_panel + dz), m_relief))
+        P.append(k.box(f"{name}_fig{sx}{sy}", (along[0] * 0.25 + 0.03, along[1] * 0.25 + 0.03, h * 0.16),
+                       (fx, fy, z_panel + h * 0.13), m_relief))
+        P.append(k.sphere(f"{name}_fh{sx}{sy}", w * 0.06, (fx, fy, z_panel + h * 0.235), m_relief, seg=10))
+    P.append(k.cyl(f"{name}_oct", w * 0.46, h * 0.2, (x, y, zc), m, seg=8, smooth=False))
+    zc += h * 0.2
+    P.append(k.torus(f"{name}_beads", w * 0.47, w * 0.05, (x, y, zc), m_relief, seg=16, minor=6))
+    blk("med", w * 0.9, w * 0.9, h * 0.12)
+    for sx, sy in ((0, face_y), (1, 0), (-1, 0)):
+        rot = (90, 0, 0) if sx == 0 else (0, 90, 0)
+        P.append(k.cyl(f"{name}_medal{sx}{sy}", w * 0.3, 0.04, (x + sx * w * 0.45, y + sy * w * 0.45 - (0.02 if sx == 0 else 0), zc - h * 0.06),
+                       m_relief, seg=20, rot=rot))
+    P.append(k.sphere(f"{name}_kalasha", w * 0.62, (x, y, zc + h * 0.05), m, seg=24, scale=(1, 1, 0.45)))
+    zc += h * 0.1
+    blk("abacus", w * 1.1, w * 1.1, h * 0.05)
+    # bracket: corbels angled out along +-X (along the colonnade beam) and a top block
+    for sx in (-1, 1):
+        P.append(k.box(f"{name}_corbel{sx}", (w * 0.9, w * 0.7, h * 0.07), (x + sx * w * 0.55, y, zc + h * 0.035), m,
+                       rot=(0, -sx * 18, 0)))
+    zc += h * 0.07
+    blk("cap", w * 2.2, w * 0.8, h * 0.06)
+    return k.join(P, name)
+
+
+def mudi_crown(k, w, h, gold, crim, frond, name="mudi", n_fronds=44, seed=0):
+    """Theyyam-style tall oval mudi headdress built in the XZ plane (faces -Y) around the origin, bottom edge at z=0:
+    bead ellipses in gold and crimson, radiating pale palm-frond strips with gaps (never a solid disc), a fringe of
+    frond tips past the rim, a centre boss and a short spire. Returns one joined mesh at the origin (set .location)."""
+    rnd = random.Random(seed)
+    P = []
+    cz = h / 2
+    def ell(rx, rz, n, r, m, tag):
+        for i in range(n):
+            a = 2 * math.pi * i / n
+            P.append(k.sphere(f"{name}_{tag}{i}", r, (rx * math.cos(a), 0.0, cz + rz * math.sin(a)), m, seg=8))
+    ell(w * 0.5, h * 0.5, 64, w * 0.022, gold, "rim")
+    ell(w * 0.36, h * 0.36, 44, w * 0.026, crim, "mid")
+    ell(w * 0.2, h * 0.2, 26, w * 0.022, gold, "in")
+    for i in range(n_fronds):
+        a = 2 * math.pi * (i + 0.5) / n_fronds
+        p0 = Vector((w * 0.2 * math.cos(a), 0.01, cz + h * 0.2 * math.sin(a)))
+        ext = rnd.uniform(1.06, 1.2)
+        p1 = Vector((w * 0.5 * ext * math.cos(a), 0.01, cz + h * 0.5 * ext * math.sin(a)))
+        if p1.z < h * 0.12:          # leave the bottom open where the head sits
+            continue
+        P.append(k.ribbon(f"{name}_frond{i}", [p0, (p0 + p1) / 2, p1], [w * 0.03, w * 0.026, w * 0.004], frond, up=(0, 1, 0)))
+    P.append(k.sphere(f"{name}_boss", w * 0.09, (0, -0.02, cz), gold, seg=16, scale=(1, 0.5, 1)))
+    P.append(k.cyl(f"{name}_spire", w * 0.05, h * 0.2, (0, 0, h * 1.02), gold, seg=10, r2=0.0))
+    return k.join(P, name)

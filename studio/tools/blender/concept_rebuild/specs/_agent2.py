@@ -1003,3 +1003,18 @@ def scatter_on(k, height_fn, center, extent, n, r=(2, 4), m=None, seed=0, avoid=
                                    matrix=Matrix.Translation((x, y, z + rr * 0.35)) @ Matrix.Diagonal((1, 1, 0.75, 1)))
         placed += 1
     return k.mesh_obj(name, bm, m)
+
+
+def _p_crouch_cast(h):
+    """low hero crouch rising: knees deep and wide, torso tipped forward, right arm thrust up casting, left palm near the ground"""
+    from moves import arm
+    h.move("torso", (0, -0.12, -0.42))
+    h.move("foot_ik.L", (0.32, -0.25, 0)); h.move("foot_ik.R", (-0.3, 0.3, 0))
+    h.turn("chest", "X", 18, keep=True)
+    arm(h, "R", (0.35, -0.45, 0.8), (0.25, -0.35, 0.9), (0.15, -0.3, 0.95))
+    arm(h, "L", (0.55, -0.45, -0.7), (0.45, -0.6, -0.6), (0.35, -0.6, -0.65))
+    h.fingers("R", 10, spread=12); h.fingers("L", 5, spread=25)
+    h.turn("head", "X", -18)
+
+
+k.POSES["crouch_cast"] = _p_crouch_cast

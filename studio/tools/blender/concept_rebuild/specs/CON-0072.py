@@ -7,29 +7,29 @@ sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 
 TITLE = "Multi-Depth VFX Card Sandwich"
 CHECKLIST = [
-    dict(item="Hero crouching / rising, centred, medium full shot", src="style.shot_scale / camera_angle", tags=["hero"], min=0.04, where="center"),
+    dict(item="Hero crouching / rising, centred, medium full shot", src="style / camera", tags=["hero"], min=0.04, where="center"),
     dict(item="Jagged neon-green lightning bolts (2D card loop)", src="animation / vfx", tags=["lightning"], min=0.008),
     dict(item="Snow / spark cards staggered fg, mg and bg in Z", src="description / required_assets", tags=["cards"], min=0.006),
     dict(item="Wrecked chariot on a snowy night battlefield behind", src="hero_focus / description", tags=["set"], min=0.05),
-    dict(item="Low-angle camera on the crouching hero", src="style.camera_angle", cam=dict(z_max=1.0, pitch_min=0)),
+    dict(item="Low-angle camera on the crouching hero", src="style / camera", cam=dict(z_max=1.0, pitch_min=0)),
     dict(item="Dark cool night lit almost entirely by neon-green emissive light + bloom", src="lighting", visual=True),
     dict(item="Palette charcoal, slate grey, snow white, radioactive green; depth layers read", src="palette / description", visual=True),
 ]
 TARGET_CELL = None
 VISUAL = {
-    5: "pass: black night lit almost only by the green strikes behind and the discharge at his hand; Arjuna, the wrecked chariot and broken wheel pick up green rim and bloom",
-    6: "partial: charcoal, green and snow-white read and the three snow layers (soft near flakes, mid snow, fine far snow) give clear depth; the snowfield turns mint-green under the lights, so slate grey is missing, and the far snow is a busy speckle",
+    5: "pass: black snowy night lit almost only by the green strikes behind and the discharge at Arjuna's raised hand; he crouches low rising into the cast, the wrecked chariot and broken wheel pick up green rim and bloom",
+    6: "partial: charcoal, neon green and snow white read and the three snow layers (fine near, mid, soft far) give depth without the old chunky flakes; the lit snowfield still goes pale mint rather than slate, and the far war-tent ridge barely separates from the night sky",
 }
 
 
 def build(k):
     import bpy
     import _agent1 as a1
-    from moves import arm
+    import _agent2  # noqa: F401  (registers crouch_cast)
     k.render_setup(samples=20, style="3d", exposure=0.0)
-    k.world_sky(zenith=(0.012, 0.015, 0.025), horizon=(0.04, 0.045, 0.06), ground=(0.01, 0.01, 0.012), strength=0.5)
+    k.world_sky(zenith=(0.012, 0.015, 0.025), horizon=(0.1, 0.12, 0.16), ground=(0.01, 0.01, 0.012), strength=0.6)
 
-    gnd = k.plane("field", 120, 120, (0, 30, 0), a1.snow_ground_mat("field_snow", cover=0.38, scale=0.6))
+    gnd = k.plane("field", 120, 120, (0, 30, 0), a1.snow_ground_mat("field_snow", slate=(0.06, 0.065, 0.075), snow=(0.8, 0.83, 0.88), cover=0.42, scale=0.6))
     k.tag(gnd, "set")
     wreck_m = k.mat_noise("wreck_m", (0.05, 0.045, 0.04), (0.12, 0.1, 0.08), scale=6, rough=0.75, bump=0.4)
     wreck = k.kit("krk_chariot_wreck", (2.6, 6.0, 0), face=40, m=wreck_m)
@@ -43,9 +43,7 @@ def build(k):
     for i, x in enumerate((-14, -6, 4, 12)):
         k.kit("krk_war_tent", (x, 26, 0), face=10 * i, m=sil)
 
-    h = k.hero("arjuna", (0.0, 2.4, 0.0), face=-8, pose_name="sword_draw", tag_name="hero")
-    arm(h, "R", (0.5, -0.35, 0.3), (0.45, -0.6, 0.55), (0.35, -0.6, 0.6))
-    arm(h, "L", (0.5, -0.2, -0.6), (0.4, -0.5, -0.5), (0.3, -0.6, -0.4))
+    h = k.hero("arjuna", (0.0, 2.4, 0.0), face=-8, pose_name="crouch_cast", tag_name="hero")
     h.key_all(bpy.context.scene.frame_current)
     bpy.context.view_layer.update()
     hand = a1.bone_pt(h, ["DEF-hand.R", "ORG-hand.R", "hand_fk.R"], end="tail")
@@ -57,17 +55,18 @@ def build(k):
         k.tag(a1.lightning_bolt(k, p0, p1, m, segments=12, jitter=0.5, width=w, seed=72 + i, forks=3, name=f"bolt{i}"), "lightning")
 
     # three Z-staggered card layers: big soft near flakes, mid snow + green sparks, fine far snow
-    k.tag(a1.snow_flakes(k, (0.0, -0.6, 1.0), (1.4, 0.3, 0.8), n=22, seed=72, size=(0.01, 0.018), streak=0.03, strength=0.5,
+    k.tag(a1.snow_flakes(k, (0.0, -0.6, 1.0), (1.4, 0.3, 0.8), n=30, seed=72, size=(0.005, 0.009), streak=0.015, strength=0.45,
                          name="snow_fg"), "cards")
-    k.tag(a1.snow_flakes(k, (0.0, 3.0, 2.0), (3.0, 1.5, 2.0), n=260, seed=73, strength=0.7, name="snow_mg"), "cards")
-    k.tag(a1.snow_flakes(k, (0.0, 11.0, 4.0), (9.0, 4.0, 4.0), n=600, seed=74, size=(0.02, 0.04), streak=0.1, strength=0.55,
+    k.tag(a1.snow_flakes(k, (0.0, 3.0, 2.0), (3.0, 1.5, 2.0), n=500, seed=73, size=(0.008, 0.016), streak=0.03, strength=0.55, name="snow_mg"), "cards")
+    k.tag(a1.snow_flakes(k, (0.0, 11.0, 4.0), (9.0, 4.0, 4.0), n=300, seed=74, size=(0.02, 0.035), streak=0.025, strength=0.3,
                          name="snow_bg"), "cards")
     k.tag(a1.embers(k, tuple(hand), (0.5, 0.4, 0.4), n=40, color=(0.4, 1.0, 0.45), strength=4.0, seed=72, name="sparks",
                     length=(0.04, 0.12), width=(0.01, 0.025)), "cards")
 
-    for loc, e in ((tuple(hand), 140), ((-0.8, 9.2, 2.0), 500), ((3.0, 12.2, 2.0), 450), ((-4.6, 15.0, 2.0), 500), ((2.0, 4.6, 1.6), 160), ((0.4, 1.0, 0.6), 60)):
+    for loc, e in ((tuple(hand), 140), ((-0.8, 9.2, 2.0), 500), ((3.0, 12.2, 2.0), 450), ((-4.6, 15.0, 2.0), 500), ((2.0, 4.6, 1.6), 110)):
         L = k.light("POINT", loc, color=(0.25, 1.0, 0.35), energy=e, size=0.3)
         L.visible_camera = False
 
-    k.camera((0.3, -2.2, 0.55), (0.0, 2.4, 1.4), lens=32, dof_target=(0.0, 2.4, 1.2), fstop=4.0)
+    k.sun(165, 28, color=(0.55, 0.65, 0.9), strength=0.4)   # cool moon: slate snowfield and wreck read, green stays the key
+    k.camera((0.3, -2.2, 0.5), (0.0, 2.4, 1.25), lens=32, dof_target=(0.0, 2.4, 1.2), fstop=4.0)
     k.post(bloom=0.7, bloom_threshold=1.0, vignette=0.4, contrast=12, grain=0.02)

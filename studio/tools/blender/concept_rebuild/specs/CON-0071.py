@@ -17,8 +17,8 @@ CHECKLIST = [
 ]
 TARGET_CELL = None
 VISUAL = {
-    5: "pass: Karna at full draw in black night, the crackling green arrowhead and grip arcs plus two noise-flickered point lights wrap green onto his bow arm, armour and bow; a far green strike lights the snowy ground",
-    6: "partial: charcoal / neon-green with bloom and white snow cards; his face stays mostly in shadow, the lane walls behind fall to black, and slate grey / snow-white ground reads only at the bottom right",
+    5: "pass: Karna at full draw in a black snowy lane; the crackling green arrowhead and grip arcs plus the flickered point lights wrap green onto his face, bow arm, armour and Vijaya; a far green strike lights the snowy paving",
+    6: "partial: charcoal, slate walls, fine white snow and neon green with bloom all read; he sits left of centre with lead room toward the arrow, and the left third of the frame is near-black lane wall",
 }
 
 
@@ -42,6 +42,7 @@ def build(k):
     k.world_sky(zenith=(0.008, 0.01, 0.02), horizon=(0.02, 0.025, 0.04), ground=(0.01, 0.01, 0.012), strength=0.35)
 
     g, walls = a1.snow_lane(k, y0=-1.0, y1=26.0, half_w=3.0, seed=71)
+    g.data.materials[0] = a1.snow_ground_mat("lane_snow2", slate=(0.06, 0.065, 0.075), snow=(0.8, 0.83, 0.88), cover=0.4, scale=1.5)
     k.tag(g, "set")
     for o in walls:
         k.tag(o, "set")
@@ -70,10 +71,10 @@ def build(k):
     for i, (p0, p1, w, s) in enumerate(arcs):
         k.tag(a1.lightning_bolt(k, tuple(p0), tuple(p1), core if i in (0, 2) else green, segments=8, jitter=0.07, width=w,
                                 seed=71 + s, forks=2, name=f"arc{i}"), "lightning")
-    k.tag(a1.embers(k, tuple(tip), (0.25, 0.25, 0.25), n=30, color=(0.4, 1.0, 0.45), strength=4.0, seed=71, name="grip_sparks",
-                    length=(0.03, 0.09), width=(0.01, 0.02)), "lightning")
-    k.tag(a1.snow_flakes(k, (0.0, 6.0, 2.0), (3.0, 4.5, 1.8), n=420, seed=71, size=(0.01, 0.022), streak=0.04, strength=0.7), "snow")
-    k.tag(a1.snow_flakes(k, (0.6, -0.9, 1.4), (0.7, 0.3, 0.6), n=30, seed=72, size=(0.008, 0.016), streak=0.03, strength=0.6,
+    k.tag(a1.embers(k, tuple(tip), (0.25, 0.25, 0.25), n=18, color=(0.4, 1.0, 0.45), strength=4.0, seed=71, name="grip_sparks",
+                    length=(0.015, 0.04), width=(0.006, 0.012)), "lightning")
+    k.tag(a1.snow_flakes(k, (0.0, 6.0, 2.0), (3.0, 4.5, 1.8), n=1100, seed=71, size=(0.005, 0.011), streak=0.02, strength=0.5), "snow")
+    k.tag(a1.snow_flakes(k, (0.6, -0.9, 1.4), (0.7, 0.3, 0.6), n=40, seed=72, size=(0.003, 0.006), streak=0.012, strength=0.45,
                          name="snow_fg"), "snow")
 
     for loc, e, sd in ((tip + d * 0.1 - side * 0.1, 90, 0), (grip - side * 0.12, 45, 7)):
@@ -81,11 +82,14 @@ def build(k):
         L.visible_camera = False
         flicker(L, e, seed=sd)
     k.light("AREA", (-2.5, 3.0, 3.5), color=(0.45, 0.55, 0.75), energy=60, size=3.0, target=(0, 0, 1.4))   # faint cool rim
-    k.light("AREA", (2.2, -2.0, 2.2), color=(0.45, 0.6, 0.8), energy=18, size=1.5, target=(0, 0, 1.6))     # faint moon fill on the face
+    k.light("AREA", (2.2, -2.0, 2.2), color=(0.45, 0.6, 0.8), energy=30, size=1.5, target=(0, 0, 1.6))     # faint moon fill on the face
+    fl = k.light("POINT", (0.55, -0.55, 1.45), color=(0.3, 1.0, 0.4), energy=40, size=0.2)            # green spill from the bow onto his face
+    fl.visible_camera = False
+    k.sun(200, 30, color=(0.55, 0.65, 0.9), strength=0.5)   # cool moon so slate walls and snow read
     bg = k.light("POINT", (0.0, 11.0, 2.2), color=(0.25, 1.0, 0.35), energy=260, size=0.4)                   # far discharge lights the lane
     bg.visible_camera = False
-    k.tag(a1.lightning_bolt(k, (-0.6, 11.5, 7.0), (0.3, 11.5, 0.0), green, segments=12, jitter=0.5, width=0.1, seed=79, forks=3,
+    k.tag(a1.lightning_bolt(k, (-0.6, 11.5, 7.0), (0.3, 11.5, 0.0), green, segments=12, jitter=0.5, width=0.07, seed=79, forks=3,
                             name="far_bolt"), "lightning")
 
-    k.camera((1.7, -2.7, 1.1), (0.3, 0.0, 1.45), lens=40, dof_target=(0.05, 0.0, 1.6), fstop=4.0)
+    k.camera((1.0, -3.1, 1.05), (0.6, 0.0, 1.4), lens=42, dof_target=(0.05, 0.0, 1.6), fstop=4.0)
     k.post(bloom=0.75, bloom_threshold=1.0, vignette=0.4, contrast=12, grain=0.02)

@@ -20,9 +20,12 @@ CHECKLIST = [
 ]
 TARGET_CELL = None
 VISUAL = {
-    5: "partial: dappled canopy light pools over a dark fern-and-root floor and a warm sun rim on the vaulting hero above a gaping teal maw ringed with teeth, tusks, amber eyes and a magenta mane; the creature still reads as a stylised blob head, and the drop from hero to jaws feels a few metres rather than vertiginous",
+    5: 'partial: warm sun rims the hero laid full-length in a face-down vault straight above a gaping teal rakshasa maw (crimson throat, ivory teeth and tusks, magenta mane, amber eyes) over a dark dappled jungle floor, so the hero-to-jaws-to-floor depth now reads; the creature is still a primitive-built head and the saffron sash reads as a stiff bright zigzag',
 }
 
+# a3 redo (14 Dec): hero rig laid flat face-down and stretched in a diving vault (arms forward, head up-frame) so he
+# reads full length from above, placed over the dark crimson throat for contrast with a warm key; maw scaled 1.5x and
+# sunk lower, camera raised, deeper floor mist, so the drop from hero to jaws to floor reads as a real gap.
 # a4 redo (14 Dec): canopy gobo for dappled light, dark loam floor with flat ferns and roots, open-jaw maw built from
 # primitives (teeth ring, tusks, mane locks, clawed hands, eyes), saffron sash.
 
@@ -44,7 +47,7 @@ def build(k):
     k.world_sky(zenith=(0.10, 0.18, 0.10), horizon=(0.22, 0.32, 0.16), ground=(0.04, 0.07, 0.03), strength=0.6)
     k.sun(azimuth=150, elevation=55, color=(1.0, 0.86, 0.58), strength=6.5, angle=1.0)  # warm low-ish sun: rims + dapple
     # leaf canopy above the camera casts dappled pools of light on the floor (camera looks down, never sees it)
-    gobo = k.plane("canopy_gobo", 90, 90, (0, 0, 17.0), a4.gobo_mat("canopy_gobo_m", scale=0.75, hole=0.5))
+    gobo = k.plane("canopy_gobo", 90, 90, (0, 0, 19.0), a4.gobo_mat("canopy_gobo_m", scale=0.75, hole=0.5))
 
     # jungle floor: dark loam and moss, fallen leaves, root tubes, ferns laid flat
     floor_m = k.mat_noise("jungle_floor", (0.03, 0.035, 0.015), (0.10, 0.14, 0.05), scale=0.6, rough=0.9, bump=0.7)
@@ -100,21 +103,33 @@ def build(k):
         p2 = (math.cos(a) * (r0 + 1.3), -math.sin(a) * (r0 + 1.3) + 0.9, 1.6 + rnd.uniform(-0.3, 0.3))
         p1 = ((p0[0] + p2[0]) / 2, (p0[1] + p2[1]) / 2, 2.7)
         maw.append(a4.tube(k, [p0, p1, p2], rnd.uniform(0.14, 0.22), 0.02, mane_m, name=f"mane{j}", seg=6))
-    eye_m = k.emission("rk_eye_m", (1.0, 0.55, 0.08), 3.0)
+    eye_m = k.emission("rk_eye_m", (1.0, 0.45, 0.04), 1.2)
     for sx in (-1, 1):  # burning amber eyes staring up past the hero
         maw.append(k.sphere(f"rk_brow{sx}", 0.5, (sx * 0.85, -1.45, 2.75), skin, seg=14, scale=(1.3, 0.8, 0.6)))
         maw.append(k.sphere(f"rk_eye{sx}", 0.2, (sx * 0.85, -1.62, 3.02), eye_m, seg=12, scale=(1.3, 0.8, 0.6)))
+    import bpy
+    from mathutils import Matrix
+    bpy.context.view_layer.update()
+    S = Matrix.Diagonal((1.5, 1.5, 1.5, 1.0))
     for o in maw:
+        o.matrix_world = S @ o.matrix_world
         k.tag(o, "maw")
+    pit = k.sphere("rk_gullet", 1.0, (0.0, -0.15, 4.35), k.mat("gullet_m", (0.03, 0.0, 0.005), rough=0.9), seg=20,
+                   scale=(1.6, 1.3, 0.3))
+    k.tag(pit, "maw")
 
     # agile hero vaulting high above the jaws, saffron sash smearing behind
-    k.hero("arjuna", (0.0, -0.25, 7.2), face=0, pose_name="vault_leap", tag_name="hero")
-    cloth_m = k.mat("vault_sash_m", (0.75, 0.28, 0.04), rough=0.7)
-    sash = k.ribbon("vault_cloth", [(0.1, -0.2, 7.2), (0.5, -0.9, 7.0), (1.0, -1.6, 6.8), (1.7, -2.1, 6.6)],
-                    [0.24, 0.2, 0.14, 0.04], cloth_m, up=(0, 0, 1))
+    # laid flat face-down, head toward +Y (top of frame), arms stretched forward over the jaws
+    h = k.hero("arjuna", (0.3, -1.1, 10.6), face=0, pose_name="arms_raised", tag_name="hero")
+    h.rig.rotation_euler = (math.radians(80), 0.0, math.radians(180))
+    cloth_m = k.mat("vault_sash_m", (0.45, 0.12, 0.02), rough=0.8)
+    sash = k.ribbon("vault_cloth", [(0.3, -0.4, 10.7), (0.55, -1.0, 10.85), (0.35, -1.6, 10.8), (0.75, -2.2, 10.6),
+                                    (1.2, -2.7, 10.4)], [0.22, 0.2, 0.16, 0.1, 0.03], cloth_m, up=(0, 0, 1))
     k.tag(sash, "cloth")
 
     fill = k.light("AREA", (-4.0, 3.0, 9.0), color=(0.45, 0.75, 0.5), energy=500, size=6.0, target=(0.0, 0.0, 3.0))
     fill.visible_camera = False
-    k.camera((0.0, -0.5, 11.4), (0.0, 0.2, 0.0), lens=26)
-    k.post(mist=(4, 14, (0.06, 0.10, 0.05), 0.3), bloom=0.3, bloom_threshold=0.9, vignette=0.45, contrast=14)
+    key = k.light("SPOT", (2.5, -3.0, 15.0), color=(1.0, 0.78, 0.45), energy=900, size=0.5, target=(0.3, -0.3, 10.6), spot=18)
+    key.visible_camera = False
+    k.camera((0.0, -0.4, 15.0), (0.0, 0.2, 0.0), lens=26)
+    k.post(mist=(6, 16, (0.05, 0.09, 0.05), 0.45), bloom=0.3, bloom_threshold=0.9, vignette=0.45, contrast=14)

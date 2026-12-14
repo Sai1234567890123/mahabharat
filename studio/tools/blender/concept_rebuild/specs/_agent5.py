@@ -1442,3 +1442,74 @@ def surface_hit(origin, direction, skip_prefix=("WGT",), max_hops=6):
             continue
         return loc, nor
     return None
+
+
+# ----------------------------------------------------------------------------------------------- redo helpers (14 Dec)
+def monolith(k, name, loc, h, w, m, seed=0, sides=7, taper=0.55, lean=(0.0, 0.0), rings=5, jitter=0.22, disp=0.08):
+    """faceted, tapered rock pillar (eroded monolith / blockout outcrop), base at loc, scale baked into the mesh"""
+    import random
+    import bmesh
+    rnd = random.Random(seed)
+    bm = bmesh.new()
+    loops = []
+    for r in range(rings):
+        t = r / (rings - 1)
+        rad = w * (1.0 - (1.0 - taper) * t)
+        z = h * t
+        ring = []
+        for s in range(sides):
+            a = 2 * math.pi * s / sides + rnd.uniform(-0.15, 0.15)
+            rr = rad * rnd.uniform(1.0 - jitter, 1.0 + jitter)
+            ring.append(bm.verts.new((rr * math.cos(a) + lean[0] * t * h, rr * math.sin(a) * 0.8 + lean[1] * t * h,
+                                      z + rnd.uniform(-0.04, 0.04) * h * (0 < r < rings - 1))))
+        loops.append(ring)
+    for r in range(rings - 1):
+        for s in range(sides):
+            bm.faces.new((loops[r][s], loops[r][(s + 1) % sides], loops[r + 1][(s + 1) % sides], loops[r + 1][s]))
+    bm.faces.new(loops[-1])
+    bm.faces.new(list(reversed(loops[0])))
+    bmesh.ops.recalc_face_normals(bm, faces=bm.faces)
+    o = k.mesh_obj(name, bm, m, smooth=False)
+    o.location = loc
+    if disp:
+        k.displace(o, w * disp, w * 0.5, seed)
+    return o
+
+
+def whirlpool(k, name, center, R, depth, m, rings=40, segs=96, twist=2.5, ripple=0.06, seed=0):
+    """ocean funnel mesh: polar grid sinking toward the centre (z = -depth * (1 - r/R)^2.2), with spiral ripples"""
+    import random
+    import bmesh
+    rnd = random.Random(seed)
+    bm = bmesh.new()
+    grid = []
+    for i in range(rings + 1):
+        t = i / rings                       # 0 = rim, 1 = centre
+        r = R * (1 - t) + 0.25 * t
+        row = []
+        for j in range(segs):
+            a = 2 * math.pi * j / segs + twist * t * t
+            z = -depth * t ** 2.2 + ripple * R * 0.1 * math.sin(7 * a - 18 * t) * (1 - t)
+            row.append(bm.verts.new((center[0] + r * math.cos(a), center[1] + r * math.sin(a), center[2] + z)))
+        grid.append(row)
+    for i in range(rings):
+        for j in range(segs):
+            bm.faces.new((grid[i][j], grid[i][(j + 1) % segs], grid[i + 1][(j + 1) % segs], grid[i + 1][j]))
+    bm.faces.new(list(reversed(grid[-1])))
+    bmesh.ops.recalc_face_normals(bm, faces=bm.faces)
+    for f in bm.faces:
+        f.normal_update()
+    o = k.mesh_obj(name, bm, m, smooth=True)
+    return o
+
+
+def spiral_pts(center, R, depth, turns=1.6, n=40, phase=0.0, r_in=0.6, lift=0.05, twist=2.5):
+    """points on the whirlpool surface following an inward spiral (for foam ribbons)"""
+    pts = []
+    for i in range(n):
+        t = (i / (n - 1)) * (1 - r_in / R)
+        r = R * (1 - t) + 0.25 * t
+        a = phase + 2 * math.pi * turns * (i / (n - 1)) + twist * t * t
+        z = -depth * t ** 2.2 + lift
+        pts.append((center[0] + r * math.cos(a), center[1] + r * math.sin(a), center[2] + z))
+    return pts

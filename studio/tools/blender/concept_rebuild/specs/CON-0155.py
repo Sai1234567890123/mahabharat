@@ -18,34 +18,34 @@ CHECKLIST = [
     dict(item="Warm terracotta bounce sunlight from cave mouth fading into velvety umber interior shadow", src="lighting_plan / palette", visual=True),
 ]
 VISUAL = {
-    5: "partial: warm terracotta bounce from the mouth falls off into deep umber shadow down the colonnade as asked; the light reads saturated orange rather than sunlit sandstone with cool ambient, and the pillars are smooth banded drums without Chalukyan bracket carving",
+    5: "partial: harsh warm sun from the mouth lays a bright ochre patch across the floor and the near pillars, falling off into deep umber down the colonnade to a dim relief shrine; the square Badami-style pillars now show base relief panels, medallion blocks, kalasha cushions and bracket capitals, but the carving is blocky and shallow, the cool interior ambient barely reads and the near pillar faces are a little flat",
 }
 
 
 def build(k):
     import _agent2 as A
+    import _agent1 as a1
 
-    k.render_setup(samples=20, style="photoreal", exposure=0.05)
+    k.render_setup(samples=20, style="photoreal", exposure=-0.35)
     k.world_sky(zenith=(0.24, 0.44, 0.68), horizon=(0.74, 0.68, 0.58), ground=(0.2, 0.12, 0.06), strength=1.0,
                 sun_dir=(-0.4, -0.5, 0.55), sun_color=(1.0, 0.84, 0.56), sun_glow=0.8, glow_size=0.012)
-    k.sun(azimuth=-35, elevation=32, color=(1.0, 0.82, 0.52), strength=5.0, angle=3.0)
+    k.sun(azimuth=-30, elevation=26, color=(1.0, 0.8, 0.5), strength=8.0, angle=1.5)
 
     # Terracotta sandstone floor
-    terra_fl = k.mat_noise("terracotta_floor", (0.42, 0.24, 0.12), (0.58, 0.34, 0.18), scale=0.6, rough=0.82, bump=0.45)
+    terra_fl = k.mat_noise("terracotta_floor", (0.36, 0.23, 0.14), (0.52, 0.35, 0.22), scale=0.6, rough=0.82, bump=0.45)
     fl = k.plane("cave_floor", 60, 80, (0, 12, 0), terra_fl)
     k.tag(fl, "ground")
 
     # Monolithic Chalukyan rock-cut pillars with wide carved bracket capitals
-    terra_st = k.mat_noise("chalukya_sandstone", (0.48, 0.26, 0.13), (0.68, 0.38, 0.18), scale=0.8, rough=0.78, bump=0.55)
+    terra_st = k.mat_noise("chalukya_sandstone", (0.5, 0.28, 0.15), (0.66, 0.42, 0.24), scale=0.8, rough=0.78, bump=0.55)
+    relief_st = k.mat_noise("chalukya_relief", (0.42, 0.23, 0.12), (0.58, 0.35, 0.19), scale=5.0, rough=0.8, bump=0.8)
     dark_st = k.mat_noise("umber_rock", (0.14, 0.08, 0.05), (0.28, 0.15, 0.08), scale=0.7, rough=0.85, bump=0.65)
     PL = []
     for side in (-1, 1):
         for i, y in enumerate((0.0, 3.8, 7.6, 11.4)):
             px = side * 2.6
-            PL.append(k.pillar((px, y, 0.0), h=4.4, r=0.48, m=terra_st, bands=6, name=f"rc_{side}_{i}"))
-            # Chalukyan wide bracket capital
-            PL.append(k.box(f"br_{side}_{i}", (1.9, 1.35, 0.55), (px, y, 5.15), terra_st))
-            PL.append(k.box(f"bm_{side}_{i}", (0.85, 3.8, 0.75), (px, y + 1.9, 5.75), terra_st))
+            PL.append(a1.chalukya_pillar(k, (px, y, 0.0), 5.4, 0.85, terra_st, relief_st, name=f"rc_{side}_{i}"))
+            PL.append(k.box(f"bm_{side}_{i}", (0.85, 3.8, 0.55), (px, y + 1.9, 5.68), terra_st))
     for o in PL:
         k.tag(o, "pillars")
 
@@ -68,8 +68,9 @@ def build(k):
         k.tag(o, "shrine")
 
     # Warm bounce sunlight from cave mouth fading inward
-    k.light("AREA", (0.0, -3.5, 0.6), color=(1.0, 0.72, 0.36), energy=320, size=4.5, target=(0, 6.0, 2.5))
+    k.light("AREA", (0.0, -3.5, 0.6), color=(1.0, 0.8, 0.58), energy=110, size=4.5, target=(0, 6.0, 2.5)).visible_camera = False
+    k.light("AREA", (0.0, 2.0, 6.2), color=(0.55, 0.66, 0.88), energy=90, size=6.0, target=(0, 4.0, 0.0)).visible_camera = False
     k.light("SPOT", (-2.5, -4.5, 3.2), color=(1.0, 0.84, 0.56), energy=1400, size=0.6, target=(0.0, 4.0, 2.2), spot=50)
 
     k.camera((0.0, -5.4, 1.55), (0.0, 10.0, 2.25), lens=27)
-    k.post(mist=(6, 32, (0.06, 0.035, 0.02), 0.5), bloom=0.3, contrast=10, saturation=1.08, vignette=0.28)
+    k.post(mist=(6, 32, (0.06, 0.035, 0.02), 0.5), bloom=0.3, contrast=12, saturation=1.18, vignette=0.28)

@@ -17,8 +17,8 @@ CHECKLIST = [
     dict(item="Stylized 2.5D painted-matte look; champions read as silhouettes against the flame", src="style", visual=True),
 ]
 VISUAL = {
-    5: "pass: slate-blue to lavender twilight sky over a navy city flecked with warm window lights; the cyan flame column and cyan/magenta neon strips along the lavender truss carry the light",
-    6: "partial: posterize + kuwahara give a painted-matte feel and the two black champions read on the pale deck, but the flame reads as a straight cyan pillar (its tongues are lost), the champions sit against the deck rather than the flame, and the city windows smear into a busy gold texture",
+    5: "pass: slate-blue to lavender twilight sky over a navy city with sparse warm window pinpoints far below; the swaying electric-cyan flame column and the cyan/magenta neon strips along the truss carry the light",
+    6: "partial: posterize + kuwahara give a painted-matte feel, the far champion is silhouetted against the base of the cyan flame and the near one against the lit deck; the flame column reads as one smooth swaying tongue (a little tentacle-like, no flicker detail) and the gantry dominates more than an extreme-wide would",
 }
 
 
@@ -32,9 +32,9 @@ def build(k):
 
     # --- arena city far below (z = -30): lit-window blocks, stepped arena bowl, temple spires on the skyline
     Z = -60.0
-    win_m = a1.lit_windows_mat("city_windows", wall=(0.05, 0.05, 0.12), lit=(1.0, 0.6, 0.24), scale=0.9, frac=0.22, strength=4.0)
+    win_m = a1.lit_windows_mat("city_windows", wall=(0.05, 0.05, 0.12), lit=(1.0, 0.6, 0.24), scale=0.15, frac=0.16, strength=3.0)
     ground_m = k.mat("city_ground", (0.05, 0.05, 0.11), rough=0.9)
-    FX, FY = 18.0, 78.0                                   # arena / flame centre
+    FX, FY = 23.0, 78.0                                   # arena / flame centre
     city = [k.plane("city_floor", 600, 600, (0, 150, Z), ground_m)]
     city.append(a5.city_blocks_z(k, (0, 115, Z), (110, 85), n=700, h=(5, 18), m=win_m, avoid=[(FX, FY, 20)], seed=9))
     city.append(a5.city_blocks_z(k, (0, 260, Z), (220, 70), n=380, h=(6, 22), m=win_m, seed=10))
@@ -44,7 +44,7 @@ def build(k):
     city.append(k.cyl("arena_floor", 10.5, 1.0, (FX, FY, Z), k.mat("arena_sand", (0.3, 0.32, 0.45), rough=0.9), seg=48))
     spire_m = k.mat("spire_m", (0.07, 0.06, 0.14), rough=0.7)
     for i, (x, y, hh) in enumerate([(-45, 150, 58), (-14, 185, 70), (52, 165, 62), (80, 215, 50), (-85, 210, 46)]):
-        city.append(k.spire((x, y, Z), h=hh, r=hh * 0.18, m=spire_m, name=f"spire{i}"))
+        city.append(k.spire((x, y, Z), h=hh, r=hh * 0.09, m=spire_m, name=f"spire{i}"))
     pin_a = k.emission("pin_amber", (1.0, 0.6, 0.2), 6.0)
     pin_m = k.emission("pin_mag", (1.0, 0.2, 0.7), 5.0)
     for i in range(70):
@@ -57,8 +57,14 @@ def build(k):
     # --- blazing electric-cyan arena flame: tall soft column + tongues + thin emissive rings (no face-on discs)
     core = k.glow_falloff("flame_core", (0.45, 0.95, 1.0), 1.5, 1.4)
     outer = k.glow_falloff("flame_outer", (0.1, 0.65, 1.0), 1.2, 1.8)
-    fl = [k.cyl("flame_column", 7.0, 82.0, (FX, FY, Z), outer, seg=24, r2=0.8),
-          k.cyl("flame_inner", 3.2, 74.0, (FX, FY, Z), core, seg=20, r2=0.4)]
+    fl = []
+    for j in range(32):                                 # wavering stacked column: tapering, swaying lobes
+        zz = 3.0 + j * 2.6
+        f = max(0.18, 1.0 - zz / 95.0) ** 0.7
+        sway = 2.8 * math.sin(zz / 11.0) + rnd.uniform(-0.8, 0.8)
+        fl.append(k.sphere(f"flame_lobe{j}", 9.0 * f, (FX + sway, FY, Z + zz), outer, seg=20, scale=(1, 1, 1.8)))
+        if zz < 70:
+            fl.append(k.sphere(f"flame_core{j}", 3.6 * f, (FX + sway * 0.8, FY - 2.5, Z + zz), core, seg=16, scale=(1, 1, 2.2)))
     for i in range(9):                                  # flickering tongues around the base, leaning out
         a = 2 * math.pi * i / 9
         hh = rnd.uniform(26, 52)
@@ -119,5 +125,5 @@ def build(k):
     sp.visible_camera = False
 
     k.camera((-5.0, 4.0, 7.0), (2.0, 30.0, -1.0), lens=24, roll=-10)
-    k.post(mist=(40, 260, (0.22, 0.2, 0.42), 0.45), bloom=0.45, bloom_threshold=1.0, posterize=12, kuwahara=3, ink=0.5,
+    k.post(mist=(40, 220, (0.24, 0.24, 0.46), 0.55), bloom=0.45, bloom_threshold=1.0, posterize=12, kuwahara=3, ink=0.5,
            contrast=8, vignette=0.28, saturation=1.1)

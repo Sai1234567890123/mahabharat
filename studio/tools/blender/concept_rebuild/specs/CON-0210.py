@@ -15,35 +15,29 @@ CHECKLIST = [
     dict(item="Cool cobalt moonlight rim across clearing contrasted with warm gold armor highlights", src="lighting_plan", visual=True),
     dict(item="Stylized 2D/3D Indian mythological night-clearing look", src="style", visual=True),
 ]
-VISUAL = {5: "pass: cobalt moonlight and a cool moon behind charcoal pines, ivory guru rim-lit cold, warm gold spot on Karna's armour", 6: "partial: clean night-clearing staging with painterly falling motes, but Parashurama is a crude primitive figure (no sage rig) next to the detailed Karna rig"}
+VISUAL = {
+    5: "pass: cobalt moonlit clearing with charcoal pines, a small cold moon and faint blue ground fog; the ash-ivory guru is rim-lit cool on the left while a warm gold key catches Karna's armour on the right",
+    6: "partial: clean, readable night-clearing two-shot with a frosted floor and fine snow; Parashurama is a mirrored, ivory-tinted bake of the Karna body with added beard, jata and parashu (no sage rig), so his build and crown echo Karna's",
+}
 
-
-def _guru_ascetic(k, loc, robe_m, skin_m, wood_m):
-    parts = [
-        k.cyl("gr_dhoti", 0.28, 0.92, (0, 0, 0), robe_m, seg=14, r2=0.18),
-        k.cyl("gr_torso", 0.18, 0.52, (0, 0, 0.90), robe_m, seg=14, r2=0.21),
-        k.sphere("gr_head", 0.13, (0, 0, 1.56), skin_m, seg=14),
-        k.sphere("gr_knot", 0.08, (-0.04, 0.06, 1.72), robe_m, seg=10),
-        k.cyl("gr_beard", 0.09, 0.22, (0, -0.09, 1.36), robe_m, seg=10, r2=0.02),
-        k.cyl("gr_armR", 0.05, 0.55, (0.24, -0.08, 1.15), skin_m, seg=8, rot=(32, -18, 0)),
-        k.cyl("gr_staff", 0.022, 1.85, (0.34, -0.22, 0.0), wood_m, seg=8),
-    ]
-    g = k.join(parts, "guru")
-    g.location = loc
-    g.rotation_euler = (0, 0, math.radians(82))   # local -Y front turned to face +X (toward Karna)
-    return g
+# a3 redo (14 Dec): the cylinder guru is replaced by a bake of the hero rig in a blessing (mudra) pose, mirrored to
+# face Karna and tinted ash-ivory (_agent3.mirror_baked; still one rig), with a white beard, matted jata bun and his
+# parashu axe; the rig is then re-posed standing as Karna. Moon is a small crisp sphere, cobalt ground fog cards
+# between the pines, frosted moonlit clearing floor, fewer and finer snow motes.
 
 
 def build(k):
     import bpy
+    from mathutils import Vector
+    import _agent2 as A
     import _agent3
     rnd = random.Random(210)
-    k.render_setup(samples=20, style="3d", exposure=-0.12)
+    k.render_setup(samples=20, style="3d", exposure=-0.05)
     k.world_sky(zenith=(0.015, 0.035, 0.10), horizon=(0.05, 0.11, 0.24), ground=(0.015, 0.025, 0.045),
                 strength=0.65, stars=2.0, star_color=(0.8, 0.9, 1.0))
 
-    # Moonlit pine forest clearing
-    k.ground(size=200, c1=(0.02, 0.035, 0.06), c2=(0.05, 0.075, 0.11), scale=1.5, rough=0.9, bump=0.35)
+    # moonlit pine forest clearing: frosted floor, charcoal pines
+    k.ground(size=200, c1=(0.04, 0.06, 0.10), c2=(0.12, 0.17, 0.26), scale=1.5, rough=0.85, bump=0.35)
     bark = k.mat("pine_bark", (0.025, 0.02, 0.025), rough=0.9)
     needle = k.mat("pine_needle", (0.018, 0.038, 0.055), rough=0.82)
     snow = k.mat("moon_frost", (0.32, 0.42, 0.55), rough=0.7)
@@ -56,29 +50,48 @@ def build(k):
                          snow=snow, seed=i, name=f"cpine_{i}")
         k.tag(p, "clearing")
 
-    # Guru Parashurama on screen left (ivory robes) vs Karna on screen right (antique gold armor)
-    ivory = k.mat("ascetic_ivory", (0.82, 0.80, 0.76), rough=0.72)
-    skin = k.mat("ascetic_skin", (0.48, 0.34, 0.24), rough=0.6)
+    # one rig: pose it as the blessing guru, bake, mirror to screen left; then re-pose it as Karna
+    kar = k.hero("karna", (1.7, 2.0, 0.0), face=-84, pose_name="mudra", tag_name="karna")
+    bpy.context.view_layer.update()
+    head = (kar.rig.matrix_world @ kar.pb["head"].matrix).translation.copy()
+    meshes = A.bake_hero(kar)
+    G = _agent3.mirror_baked(meshes, (-1.7, 2.0, 0.0), name="parashurama", tint=(0.86, 0.84, 0.78), fac=0.8)
+    gh = Vector((-1.7 - (head.x - 1.7), head.y, head.z))   # guru head (mirrored)
+    hair = k.mat("guru_hair", (0.42, 0.41, 0.4), rough=0.8)
     wood = k.mat("staff_wood", (0.14, 0.09, 0.05), rough=0.65)
-    k.tag(_guru_ascetic(k, (-1.7, 2.0, 0.0), ivory, skin, wood), "guru")
-
-    # face=-84 turns him toward -X, facing the guru
-    kar = k.hero("karna", (1.7, 2.0, 0.0), face=-84, pose_name="stand", tag_name="karna")
+    steel = k.mat("parashu_steel", (0.09, 0.1, 0.11), rough=0.55, metal=0.6)
+    G += [k.sphere("guru_jata", 0.08, tuple(gh + Vector((-0.03, 0, 0.25))), hair, seg=14, scale=(1.0, 1.0, 1.25)),
+          k.cyl("guru_beard", 0.07, 0.24, tuple(gh + Vector((0.07, 0, 0.04))), hair, seg=10, r2=0.012, rot=(180, -15, 0)),
+          k.cyl("parashu_haft", 0.025, 1.9, (-1.25, 1.75, 0.0), wood, seg=8),
+          k.sphere("parashu_blade", 0.15, (-1.15, 1.75, 1.7), steel, seg=16, scale=(0.8, 0.08, 0.9))]
+    for o in G:
+        k.tag(o, "guru")
+    kar.reset()
+    k.POSES["stand"](kar)
     kar.turn("head", "X", 8)
     kar.key_all(bpy.context.scene.frame_current)
     bpy.context.view_layer.update()
     _agent3.no_hero_subsurf()
 
-    # Moon halo & night mist motes
-    cam_pos = (0.0, -3.4, 1.3)
-    moon = k.halo((-0.5, 42.0, 9.5), 2.6, (0.72, 0.86, 1.0), strength=10.0, face_to=cam_pos, rings=1, name="moon_halo")
-    mist_motes = k.motes((0, 2.5, 1.2), (5.0, 3.0, 1.2), n=120, r=(0.008, 0.02), color=(0.55, 0.78, 1.0), strength=6.0, seed=3)
-    k.tag(moon, "moonlight"); k.tag(mist_motes, "moonlight")
+    # small crisp moon, cobalt ground fog between the pines, fine snow motes
+    cam_pos = (0.0, -3.6, 1.3)
+    moon = k.sphere("moon", 1.3, (-4.0, 60.0, 15.0), k.emission("moon_m", (0.82, 0.9, 1.0), 6.0), seg=24)
+    import _agent5 as a5
+    fog_m = a5.mist_card_mat("moon_fog_m", color=(0.35, 0.55, 0.95), alpha=0.3, strength=0.5, scale=0.08, axis_fade="Z")
+    fogs = [k.plane(f"moon_fog{j}", w, 2.4, (x, y, 1.1), fog_m, rot=(90, 0, 0))
+            for j, (x, y, w) in enumerate(((-4.0, 8.0, 10.0), (5.0, 10.0, 12.0), (0.0, 14.0, 26.0)))]
+    for o in fogs:
+        o.visible_shadow = False
+    mist_motes = k.motes((0, 2.5, 1.4), (5.0, 3.0, 1.4), n=60, r=(0.006, 0.012), color=(0.7, 0.85, 1.0), strength=3.0, seed=3)
+    for o in [moon, mist_motes] + fogs:
+        k.tag(o, "moonlight")
 
-    # Cool cobalt moonlight rim + warm golden highlight on Karna's armor
+    # cool cobalt moonlight rim + warm golden highlight on Karna's armour
     k.sun(azimuth=175, elevation=22, color=(0.38, 0.64, 1.0), strength=3.4, angle=4.0)
-    k.light("SPOT", (3.6, -1.5, 2.6), color=(1.0, 0.75, 0.34), energy=900, size=0.6, target=(1.7, 2.0, 1.3), spot=38)
-    k.light("AREA", (0.0, -4.0, 4.0), color=(0.30, 0.48, 0.88), energy=320, size=5.0, target=(0.0, 2.0, 1.2))
+    for L in (k.light("SPOT", (3.6, -1.5, 2.6), color=(1.0, 0.75, 0.34), energy=900, size=0.6, target=(1.7, 2.0, 1.3), spot=38),
+              k.light("SPOT", (-3.2, -1.0, 3.0), color=(0.55, 0.7, 1.0), energy=500, size=0.8, target=(-1.7, 2.0, 1.2), spot=35),
+              k.light("AREA", (0.0, -4.0, 4.0), color=(0.30, 0.48, 0.88), energy=320, size=5.0, target=(0.0, 2.0, 1.2))):
+        L.visible_camera = False
 
-    k.camera(cam_pos, (0.0, 2.0, 1.2), lens=30)
-    k.post(mist=(10, 60, (0.05, 0.11, 0.24), 0.55), bloom=0.55, bloom_threshold=0.85, contrast=8, vignette=0.3)
+    k.camera(cam_pos, (0.0, 2.0, 1.25), lens=30)
+    k.post(mist=(10, 60, (0.05, 0.11, 0.24), 0.5), bloom=0.45, bloom_threshold=0.9, contrast=8, vignette=0.3)

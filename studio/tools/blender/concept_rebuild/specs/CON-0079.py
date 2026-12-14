@@ -19,8 +19,8 @@ CHECKLIST = [
     dict(item="Crushing physical weight and combat clarity", src="story_purpose", visual=True),
 ]
 VISUAL = {
-    5: "pass: flat matte-grey clay hero, floor and city blockout under one hard sun; his cast shadow and the slab shadows fall sharp on the floor",
-    6: "partial: the glossy obsidian enemy held belly-up overhead, the lunging clay lifter, black/white 2D debris spikes and floor shatter lines read as one clear side-silhouette beat; the hero's head is hidden behind the enemy and the legs read as a narrow twisted lunge rather than a wide power stance",
+    5: 'pass: flat matte-grey clay lifter, floor and dark-grey city blockout under one hard sun; sharp cast shadows from the lifter and the floor slabs',
+    6: 'pass: the lifter faces camera in a wide squat with both arms locked overhead and his head clear, the glossy obsidian enemy held belly-up across the frame, black/white 2D debris spikes and floor cracks; the dhoti hides his legs as a bell shape, so the stance reads through the skirt rather than bare legs',
 }
 
 
@@ -34,9 +34,9 @@ def build(k):
     rnd = random.Random(79)
     k.render_setup(samples=20, style="3d", exposure=0.0)
     k.world_sky(zenith=(0.36, 0.38, 0.42), horizon=(0.52, 0.53, 0.55), ground=(0.2, 0.2, 0.2), strength=0.8)
-    clay = k.mat("clay", (0.34, 0.34, 0.34), rough=0.6)
-    clay_b = k.mat("clay_b", (0.26, 0.26, 0.27), rough=0.6)
-    hero_clay = k.mat("hero_clay", (0.42, 0.42, 0.42), rough=0.45, spec=0.5)
+    clay = k.mat("clay", (0.11, 0.11, 0.12), rough=0.6)
+    clay_b = k.mat("clay_b", (0.08, 0.08, 0.09), rough=0.6)
+    hero_clay = k.mat("hero_clay", (0.6, 0.6, 0.6), rough=0.45, spec=0.5)
     enemy_m = k.mat("enemy_obsidian", (0.03, 0.03, 0.035), rough=0.18, spec=0.8)
 
     g = k.plane("floor", 160, 160, (0, 0, 0), k.mat("floor", (0.3, 0.3, 0.3), rough=0.9))
@@ -54,16 +54,18 @@ def build(k):
     bpy.context.view_layer.update()
     meshes = a2.bake_hero(h)
     h.reset()
-    h.move("torso", (0, 0, -0.16))
-    h.move("foot_ik.L", (0.12, -0.42, 0)); h.move("foot_ik.R", (-0.12, 0.42, 0))   # lunge along Y reads in side view
-    arm(h, "L", (0.22, -0.28, 0.93), (0.12, -0.2, 0.97), (0.05, -0.1, 1.0))
-    arm(h, "R", (0.22, 0.28, 0.93), (0.12, 0.2, 0.97), (0.05, 0.1, 1.0))
+    h.rig.rotation_euler.z = math.radians(-90)      # lifter turns to the camera: his wide stance reads across the screen
+    bpy.context.view_layer.update()
+    h.move("torso", (0, 0, -0.26))
+    h.move("foot_ik.L", (0.42, -0.05, 0)); h.move("foot_ik.R", (-0.42, 0.05, 0))   # wide sumo power stance
+    arm(h, "L", (0.5, -0.05, 0.86), (0.3, -0.05, 0.95), (0.1, 0.0, 1.0))
+    arm(h, "R", (0.5, -0.05, 0.86), (0.3, -0.05, 0.95), (0.1, 0.0, 1.0))
     h.fingers("L", 60); h.fingers("R", 60)
-    h.turn("head", "X", -10, keep=True)
+    h.turn("head", "X", -22, keep=True)
     h.key_all(bpy.context.scene.frame_current)
     bpy.context.view_layer.update()
     hz = max(a1.bone_pt(h, ["DEF-hand.L", "ORG-hand.L"], end="tail").z, a1.bone_pt(h, ["DEF-hand.R", "ORG-hand.R"], end="tail").z)
-    enemy = a2.place_baked(meshes, (0.0, -0.95, hz + 0.24), name="enemy", scale=1.0)
+    enemy = a2.place_baked(meshes, (0.0, -0.95, hz + 0.34), name="enemy", scale=1.0)
     enemy.rotation_euler = (math.radians(-90), 0, 0)
     for o in enemy.children:
         o.data.materials.clear()
@@ -92,5 +94,5 @@ def build(k):
         k.tag(o, "fx")
 
     k.sun(azimuth=-125, elevation=38, color=(1, 1, 1), strength=4.0, angle=0.3)
-    k.camera((-8.8, -0.3, 0.95), (0, -0.15, 1.3), lens=50)
+    k.camera((-9.4, -0.3, 0.75), (0, -0.1, 1.45), lens=50)
     k.post(ink=0.5, contrast=8, vignette=0.15)

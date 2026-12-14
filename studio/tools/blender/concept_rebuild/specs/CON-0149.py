@@ -18,60 +18,65 @@ CHECKLIST = [
     dict(item="Pure grayscale monochrome high-contrast value grouping: charcoal black, mid-grey, stark white", src="lighting_plan / palette", visual=True),
 ]
 VISUAL = {
-    5: 'partial: strictly grayscale with white ribbons and black ink strokes, but the frame sits mostly in mid-grey (fog and clouds); warlords are mid-dark grey rather than deep charcoal, so the three-value grouping is soft',
+    5: 'partial: a clean three-value study: near-black warlords in a diagonal recession against a pale white cloud bank over a mid-grey ground, with black ink strokes swept across the foreground and grey aerial fade on the far figures; the white sashes sit low and read as pale ground streaks, and the white armour planes are only faint rims',
 }
+
+# a3 redo (14 Dec): rebuilt as a real three-value study: bright pale-white cloud backdrop, warlords in a diagonal
+# recession (hero front-left, kit warriors stepping back right, far silhouettes) as near-black masses carved by a hard
+# white backlight rim, stark white sashes streaming from their shoulders in the wind (no more slashes across bodies),
+# black ink brush strokes laid on the mid-grey ground instead of floating spikes.
 
 
 def build(k):
     import random
     import _agent2 as A
 
-    k.render_setup(samples=20, style="painterly", exposure=0.05)
-    k.world_sky(zenith=(0.24, 0.24, 0.25), horizon=(0.74, 0.74, 0.75), ground=(0.06, 0.06, 0.065), strength=1.05,
-                sun_dir=(-0.6, 0.6, 0.5), sun_color=(1.0, 1.0, 1.0), sun_glow=1.4, glow_size=0.2)
-    k.sun(azimuth=-55, elevation=38, color=(1.0, 1.0, 1.0), strength=4.5, angle=2.0)
+    k.render_setup(samples=20, style="painterly", exposure=0.0)
+    k.world_sky(zenith=(0.55, 0.55, 0.56), horizon=(0.92, 0.92, 0.92), ground=(0.2, 0.2, 0.2), strength=1.0)
+    k.sun(azimuth=115, elevation=30, color=(1.0, 1.0, 1.0), strength=7.0, angle=1.0)  # hard side-back light: white armour planes
 
-    k.ground(size=250, c1=(0.05, 0.05, 0.055), c2=(0.18, 0.18, 0.19), scale=0.45, rough=0.88, bump=0.45)
+    k.ground(size=250, c1=(0.05, 0.05, 0.05), c2=(0.11, 0.11, 0.11), scale=0.45, rough=0.9, bump=0.45)
 
-    # Diagonal group of monochrome charcoal-armored warlords
-    charcoal = k.mat("charcoal_val", (0.035, 0.035, 0.04), rough=0.55, spec=0.4)
-    mid_grey = k.mat("mid_grey_val", (0.16, 0.16, 0.17), rough=0.5, spec=0.5)
-    h = k.hero("karna", (-0.2, -0.2, 0.0), face=20, pose_name="calm_stance", scale=1.05, silhouette=charcoal, tag_name="warlords")
-    w_l = k.kit("krk_kaurava_soldier", (-1.55, 1.1, 0.0), face=-10, scale=1.0, m=mid_grey)
-    w_r = k.kit("krk_pandava_archer", (1.45, 1.45, 0.0), face=28, scale=1.02, m=charcoal)
-    for o in (w_l, w_r):
+    # diagonal group of warlords: near-black armour with glossy planes that catch the rim as crisp white
+    charcoal = k.mat("charcoal_val", (0.035, 0.035, 0.037), rough=0.2, spec=1.0)
+    h = k.hero("karna", (-1.4, -0.2, 0.0), face=25, pose_name="calm_stance", scale=1.05, silhouette=charcoal, tag_name="warlords")
+    W = [k.kit("krk_kaurava_soldier", (1.0, 1.9, 0.0), face=15, scale=1.0, m=charcoal),
+         k.kit("krk_pandava_archer", (3.1, 4.1, 0.0), face=20, scale=1.0, m=charcoal),
+         k.kit("krk_kaurava_soldier", (5.0, 6.6, 0.0), face=10, scale=1.0, m=charcoal),
+         k.kit("krk_kaurava_soldier", (6.8, 9.4, 0.0), face=25, scale=1.0, m=charcoal)]
+    for o in W:
         k.tag(o, "warlords")
 
-    # Stark-white impasto ribbon/cloak planes catching harsh value highlight
-    white_imp = k.mat("stark_white_imp", (0.96, 0.96, 0.96), rough=0.4, emit=(0.95, 0.95, 0.95), emit_strength=0.6)
-    RB = [
-        k.ribbon("rib_center", [(-0.45, -0.35, 1.48), (-0.1, -0.4, 1.25), (0.35, -0.3, 0.88), (0.85, -0.1, 0.45)],
-                 [0.14, 0.22, 0.26, 0.12], white_imp, up=(0, 1, 0)),
-        k.ribbon("rib_left", [(-1.75, 0.95, 1.52), (-1.45, 0.85, 1.15), (-1.15, 0.9, 0.65)],
-                 [0.12, 0.18, 0.08], white_imp, up=(0, 1, 0)),
-        k.ribbon("rib_right", [(1.25, 1.25, 1.55), (1.65, 1.2, 1.22), (2.15, 1.35, 0.72)],
-                 [0.12, 0.16, 0.06], white_imp, up=(0, 1, 0)),
-    ]
+    # stark white sashes streaming from each warlord's shoulders, blown to screen left
+    white = k.emission("stark_white_sash", (1.0, 1.0, 1.0), 1.1)
+    RB = []
+    for j, (x, y, z, L) in enumerate(((-1.25, -0.05, 1.05, 2.4), (1.1, 2.0, 1.0, 2.0), (3.2, 4.2, 1.0, 1.7), (5.1, 6.7, 1.0, 1.5))):
+        pts = [(x, y, z), (x - L * 0.3, y + 0.1, z + 0.18), (x - L * 0.62, y + 0.05, z - 0.02), (x - L, y + 0.15, z + 0.16)]
+        RB.append(k.ribbon(f"sash{j}", pts, [0.14, 0.3, 0.26, 0.05], white, up=(0, 1, 0)))
+        RB.append(k.ribbon(f"sash{j}b", [(x, y + 0.02, z - 0.15), (x - L * 0.3, y + 0.1, z - 0.42), (x - L * 0.6, y + 0.2, z - 0.36)],
+                           [0.1, 0.18, 0.02], white, up=(0, 1, 0)))
     for o in RB:
+        o.visible_shadow = False
         k.tag(o, "ribbons")
 
-    # Mid-grey atmospheric fog clouds separating planes
-    fg = A.solid_clouds((0.0, 7.5, 2.2), (6.5, 2.5, 1.5), n=12, r=(1.4, 3.0), c1=(0.24, 0.24, 0.25),
-                        c2=(0.58, 0.58, 0.6), seed=149, emit=0.5, name="mono_fog")
+    # pale mist banks behind the group (the white value mass)
+    fg = A.solid_clouds((0.0, 16.0, 2.6), (12.0, 3.0, 2.0), n=14, r=(2.0, 4.0), c1=(0.62, 0.62, 0.63),
+                        c2=(0.92, 0.92, 0.92), seed=149, emit=0.8, name="mono_fog")
     k.tag(fg, "fog")
 
-    # Expressive black ink-wash splatter strokes
-    ink_m = k.emission("ink_stroke", (0.01, 0.01, 0.01), 0.0)
+    # black ink brush strokes swept across the ground in front of the group
+    ink_m = k.emission("ink_stroke", (0.005, 0.005, 0.005), 0.0)
     rnd = random.Random(149)
     IK = []
-    for i in range(18):
-        p0 = (rnd.uniform(-2.6, 2.6), rnd.uniform(-0.5, 2.5), rnd.uniform(0.3, 2.4))
-        p1 = (p0[0] + rnd.uniform(0.3, 1.1), p0[1], p0[2] + rnd.uniform(-0.3, 0.5))
-        IK.append(k.ribbon(f"ink_{i}", [p0, p1], [rnd.uniform(0.03, 0.09), 0.0], ink_m, up=(0, 1, 0)))
+    for i in range(9):
+        x0 = rnd.uniform(-3.5, 1.5)
+        y0 = rnd.uniform(-1.6, 1.0)
+        L = rnd.uniform(1.2, 3.2)
+        pts = [(x0, y0, 0.012), (x0 + L * 0.5, y0 + rnd.uniform(-0.2, 0.3), 0.012), (x0 + L, y0 + rnd.uniform(0.0, 0.6), 0.012)]
+        IK.append(k.ribbon(f"ink_{i}", pts, [rnd.uniform(0.05, 0.16), rnd.uniform(0.08, 0.2), 0.0], ink_m, up=(0, 0, 1)))
     ikj = k.join(IK, "ink")
     ikj.visible_shadow = False
     k.tag(ikj, "ink")
 
-    k.light("AREA", (-2.8, -3.2, 2.6), color=(1.0, 1.0, 1.0), energy=280, size=2.2, target=(0.0, 0.5, 1.35))
-    k.camera((-0.6, -4.6, 1.25), (0.1, 0.6, 1.35), lens=38)
-    k.post(mist=(8, 60, (0.46, 0.46, 0.48), 0.45), bloom=0.35, kuwahara=6, saturation=0.0, contrast=16, vignette=0.25)
+    k.camera((-2.6, -4.4, 1.25), (0.6, 2.0, 1.45), lens=34)
+    k.post(mist=(10, 30, (0.86, 0.86, 0.86), 0.5), bloom=0.2, kuwahara=6, saturation=0.0, contrast=22, vignette=0.2)

@@ -1,0 +1,952 @@
+[
+ {
+  "ref": 1,
+  "kind": "serial",
+  "src": "C:\\Users\\dharm\\.gemini\\antigravity\\brain\\e5d2a741-ff14-4964-9ff7-ed3769a8187f\\scratch\\ref_moodboards\\draupadi\\raw\\01.jpg"
+ },
+ {
+  "ref": 2,
+  "kind": "serial",
+  "src": "C:\\Users\\dharm\\.gemini\\antigravity\\brain\\e5d2a741-ff14-4964-9ff7-ed3769a8187f\\scratch\\ref_moodboards\\draupadi\\raw\\02.jpg"
+ },
+ {
+  "ref": 3,
+  "kind": "serial",
+  "src": "C:\\Users\\dharm\\.gemini\\antigravity\\brain\\e5d2a741-ff14-4964-9ff7-ed3769a8187f\\scratch\\ref_moodboards\\draupadi\\raw\\03.jpg"
+ },
+ {
+  "ref": 4,
+  "kind": "serial",
+  "src": "C:\\Users\\dharm\\.gemini\\antigravity\\brain\\e5d2a741-ff14-4964-9ff7-ed3769a8187f\\scratch\\ref_moodboards\\draupadi\\raw\\04.jpg"
+ },
+ {
+  "ref": 5,
+  "kind": "serial",
+  "src": "C:\\Users\\dharm\\.gemini\\antigravity\\brain\\e5d2a741-ff14-4964-9ff7-ed3769a8187f\\scratch\\ref_moodboards\\draupadi\\raw\\05.jpg"
+ },
+ {
+  "ref": 6,
+  "kind": "serial",
+  "src": "C:\\Users\\dharm\\.gemini\\antigravity\\brain\\e5d2a741-ff14-4964-9ff7-ed3769a8187f\\scratch\\ref_moodboards\\draupadi\\raw\\06.jpg"
+ },
+ {
+  "ref": 7,
+  "kind": "serial",
+  "src": "C:\\Users\\dharm\\.gemini\\antigravity\\brain\\e5d2a741-ff14-4964-9ff7-ed3769a8187f\\scratch\\ref_moodboards\\draupadi\\raw\\07.jpg"
+ },
+ {
+  "ref": 8,
+  "kind": "serial",
+  "src": "C:\\Users\\dharm\\.gemini\\antigravity\\brain\\e5d2a741-ff14-4964-9ff7-ed3769a8187f\\scratch\\ref_moodboards\\draupadi\\raw\\08.jpg"
+ },
+ {
+  "ref": 9,
+  "kind": "serial",
+  "src": "C:\\Users\\dharm\\.gemini\\antigravity\\brain\\e5d2a741-ff14-4964-9ff7-ed3769a8187f\\scratch\\ref_moodboards\\draupadi\\raw\\09.jpg"
+ },
+ {
+  "ref": 10,
+  "kind": "serial",
+  "src": "C:\\Users\\dharm\\.gemini\\antigravity\\brain\\e5d2a741-ff14-4964-9ff7-ed3769a8187f\\scratch\\ref_moodboards\\draupadi\\raw\\10.jpg"
+ },
+ {
+  "ref": 11,
+  "kind": "concept",
+  "named": true,
+  "q": 10,
+  "adds": "intricate gold jewelry and regal posture",
+  "url": "https://images.nightcafe.studio/jobs/001BbK7PRKaSRkUqzyBJ/001BbK7PRKaSRkUqzyBJ--1--pkyvz.jpg?tr=w-1600,c-at_max",
+  "title": "Draupadi - AI Generated Artwork - NightCafe Creator",
+  "cand": 130
+ },
+ {
+  "ref": 12,
+  "kind": "concept",
+  "named": true,
+  "q": 10,
+  "adds": "full body orange saree draping reference",
+  "url": "https://img.freepik.com/premium-psd/draupadi-indian-illustration-realistic_1279578-8550.jpg?w=996",
+  "title": "Draupadi indian illustration realistic | Premium AI-generated PSD",
+  "cand": 308
+ },
+ {
+  "ref": 13,
+  "kind": "concept",
+  "named": true,
+  "q": 10,
+  "adds": "elegant red saree drape and pose",
+  "url": "https://img.freepik.com/premium-psd/draupadi-indian-illustration-realistic_1279578-8269.jpg?w=996",
+  "title": "Draupadi indian illustration realistic | Premium AI-generated PSD",
+  "cand": 319
+ },
+ {
+  "ref": 14,
+  "kind": "concept",
+  "named": true,
+  "q": 10,
+  "adds": "Warrior aesthetic with bow and facial jewelry",
+  "url": "https://i.pinimg.com/736x/3c/56/90/3c5690f6b4bdc3fe0fdb66d55c2db3de.jpg",
+  "title": "Pin on Draupadi \ud83d\udcab\ud83e\udeb7",
+  "cand": 100
+ },
+ {
+  "ref": 15,
+  "kind": "concept",
+  "named": true,
+  "q": 10,
+  "adds": "dark skin, orange sari, gold jewelry",
+  "url": "https://i.pinimg.com/736x/76/36/55/763655fe109d5f2e66bf20ae4048d532.jpg",
+  "title": "ArtStation - Draupadi from MahaBharat, wknexcqwnhipsk | Traditional ...",
+  "cand": 155
+ },
+ {
+  "ref": 16,
+  "kind": "concept",
+  "named": true,
+  "q": 10,
+  "adds": "Layered necklaces and detailed temple jewelry.",
+  "url": "https://i.pinimg.com/736x/43/79/f9/4379f9d146036bae8a23eaab19a73a96.jpg",
+  "title": "Draupadi \u2013 The Unyielding Queen of the Mahabharata | Embodiment of ...",
+  "cand": 9
+ },
+ {
+  "ref": 17,
+  "kind": "concept",
+  "named": true,
+  "q": 10,
+  "adds": "High-fidelity jewelry and rich fabric textures",
+  "url": "https://files.idyllic.app/files/static/2815383?width=640&optimizer=image",
+  "title": "Draupadi: The Embodiment of Beauty & Grace",
+  "cand": 29
+ },
+ {
+  "ref": 18,
+  "kind": "concept",
+  "named": true,
+  "q": 10,
+  "adds": "Seated pose with detailed jewelry and sari",
+  "url": "https://files.idyllic.app/files/static/3444844?width=640&optimizer=image",
+  "title": "Surviving Adversity | Draupadi of the Mahabharata",
+  "cand": 37
+ },
+ {
+  "ref": 19,
+  "kind": "concept",
+  "named": true,
+  "q": 9,
+  "adds": "Realistic facial features, intricate gold jewelry",
+  "url": "https://img.freepik.com/premium-psd/draupadi-indian-illustration-realistic_1279578-8554.jpg?w=2000",
+  "title": "Draupadi indian illustration realistic | Premium AI-generated PSD",
+  "cand": 296
+ },
+ {
+  "ref": 20,
+  "kind": "concept",
+  "named": true,
+  "q": 9,
+  "adds": "intricate necklace, long braid, realistic skin",
+  "url": "https://img.freepik.com/premium-psd/draupadi-indian-illustration-realistic_1279578-8449.jpg?w=2000",
+  "title": "Draupadi indian illustration realistic | Premium AI-generated PSD",
+  "cand": 414
+ },
+ {
+  "ref": 21,
+  "kind": "concept",
+  "named": true,
+  "q": 9,
+  "adds": "intricate gold headpiece, detailed profile",
+  "url": "https://cdna.artstation.com/p/assets/images/images/001/227/842/large/bathara-putra-drupadi-f.jpg?1442571323",
+  "title": "ArtStation - Draupadi The Fire Born Princess",
+  "cand": 150
+ },
+ {
+  "ref": 22,
+  "kind": "concept",
+  "named": true,
+  "q": 9,
+  "adds": "fire-born theme, warrior-like jewelry",
+  "url": "https://cdnb.artstation.com/p/assets/images/images/017/142/749/large/shiv-kumar-1551355778623-silpa-character.jpg?1554808741",
+  "title": "ArtStation - Draupadi Concept Art",
+  "cand": 151
+ },
+ {
+  "ref": 23,
+  "kind": "concept",
+  "named": true,
+  "q": 9,
+  "adds": "Realistic facial features and traditional hair ornaments",
+  "url": "https://img.freepik.com/premium-photo/painting-of-a-draupadi_635702-1242.jpg?w=2000",
+  "title": "Premium AI Image | painting_of_a_Draupadi",
+  "cand": 433
+ },
+ {
+  "ref": 24,
+  "kind": "concept",
+  "named": true,
+  "q": 9,
+  "adds": "Vibrant orange silk sari with gold embroidery.",
+  "url": "https://image.lexica.art/full_webp/30169e34-fbfc-4f77-832c-24abae339d8c",
+  "title": "Lexica - Humiliation of princess Draupadi, Mahabharata",
+  "cand": 10
+ },
+ {
+  "ref": 25,
+  "kind": "concept",
+  "named": true,
+  "q": 9,
+  "adds": "Classic red sari with gold border detail.",
+  "url": "https://i.pinimg.com/originals/4d/6c/d9/4d6cd9dd993a78a78fd67c2e3f75b1fc.jpg",
+  "title": "The birth of our favorite Mahabharata character \"DRAUPADI\", Keya Mahata ...",
+  "cand": 2
+ },
+ {
+  "ref": 26,
+  "kind": "concept",
+  "named": true,
+  "q": 9,
+  "adds": "Elegant blue and gold saree, temple setting",
+  "url": "https://i.pinimg.com/originals/5b/1b/41/5b1b41f0e44727f82cb28aafef5562f7.jpg",
+  "title": "Draupadi | Pencil drawing images, Female protagonist, Vedic art",
+  "cand": 423
+ },
+ {
+  "ref": 27,
+  "kind": "concept",
+  "named": true,
+  "q": 9,
+  "adds": "Detailed jewelry, orange silk saree, regal posture",
+  "url": "https://i.pinimg.com/originals/33/97/2e/33972eb41b117d660c06f6030dcd423b.jpg",
+  "title": "Maharani Draupadi | Pencil drawing images, Hinduism art, Portrait art",
+  "cand": 64
+ },
+ {
+  "ref": 28,
+  "kind": "concept",
+  "named": true,
+  "q": 9,
+  "adds": "Detailed silk saree and heavy bridal jewelry",
+  "url": "https://files.idyllic.app/files/static/4217011",
+  "title": "Stunning AI Art of Draupadi from the Mahabharata | Idyllic Creations",
+  "cand": 48
+ },
+ {
+  "ref": 29,
+  "kind": "concept",
+  "named": true,
+  "q": 9,
+  "adds": "Simple orange saree and prominent gold necklace",
+  "url": "https://files.idyllic.app/files/static/1931508",
+  "title": "Surviving Adversity | Draupadi of the Mahabharata",
+  "cand": 97
+ },
+ {
+  "ref": 30,
+  "kind": "concept",
+  "named": true,
+  "q": 9,
+  "adds": "elegant sari draping and gold jewelry",
+  "url": "https://files.idyllic.app/files/static/3444845?width=3840&optimizer=image",
+  "title": "Draupadi: The Legendary Queen of Mahabharata",
+  "cand": 123
+ },
+ {
+  "ref": 31,
+  "kind": "concept",
+  "named": true,
+  "q": 9,
+  "adds": "Realistic facial features and traditional bindi",
+  "url": "https://i.pinimg.com/originals/5d/df/8b/5ddf8b5b036cc80cfab5217d8b541130.jpg",
+  "title": "Draupadi | Durga digital art, Draupadi illustration",
+  "cand": 231
+ },
+ {
+  "ref": 32,
+  "kind": "concept",
+  "named": true,
+  "q": 9,
+  "adds": "Realistic facial features and detailed nose ring",
+  "url": "https://i.pinimg.com/originals/7d/c7/19/7dc7194907ad4207838cf2ddbb84deb3.jpg",
+  "title": "Draupadi | Goddess art, Peace illustration, Female art painting",
+  "cand": 247
+ },
+ {
+  "ref": 33,
+  "kind": "concept",
+  "named": true,
+  "q": 9,
+  "adds": "Detailed archer costume with heavy jewelry.",
+  "url": "https://i.pinimg.com/originals/5e/f1/f7/5ef1f7831ac515206e411156b5dd51e5.jpg",
+  "title": "Draupadi | Indian princess, Female warrior illustration, Beauty images",
+  "cand": 337
+ },
+ {
+  "ref": 34,
+  "kind": "concept",
+  "named": true,
+  "q": 9,
+  "adds": "Detailed facial features and traditional gold jewelry",
+  "url": "https://i.pinimg.com/originals/fa/ef/b9/faefb98229656b84a8d5337fc3884342.jpg",
+  "title": "Draupadi | Indian fantasy art, Hindu fantasy art, Draupadi aesthetic",
+  "cand": 356
+ },
+ {
+  "ref": 35,
+  "kind": "concept",
+  "named": true,
+  "q": 9,
+  "adds": "Detailed pearl necklaces and lotus pond",
+  "url": "https://i.pinimg.com/originals/3b/0a/1d/3b0a1d5d7a8e0808ef3b1377d7e73ed0.png",
+  "title": "Princess Draupadi in 2025 | Indian women painting, Ap studio art, Woman ...",
+  "cand": 518
+ },
+ {
+  "ref": 36,
+  "kind": "concept",
+  "named": true,
+  "q": 9,
+  "adds": "detailed gold jewelry, silk sari",
+  "url": "https://i.pinimg.com/originals/5b/a9/50/5ba9507f30e50abc5f9d56a4e65b7fe5.png",
+  "title": "Draupadi in 2025 | Art painting images, Beautiful women pictures, Cute ...",
+  "cand": 576
+ },
+ {
+  "ref": 37,
+  "kind": "concept",
+  "named": true,
+  "q": 9,
+  "adds": "Highly detailed jewelry and facial features",
+  "url": "https://mahabharatainspace.com/wp-content/uploads/2025/05/Draupadi-matsya-desh-large-768x1279.png",
+  "title": "home - mahabharatainspace.com",
+  "cand": 379
+ },
+ {
+  "ref": 38,
+  "kind": "concept",
+  "named": true,
+  "q": 9,
+  "adds": "Long unkempt hair as a character trait.",
+  "url": "https://i.pinimg.com/736x/3a/a4/88/3aa48851566b0291ca29d57a41486de6.jpg",
+  "title": "Draupadi wallpapers | Draupadi aesthetic, Draupadi art, Mahabharata",
+  "cand": 13
+ },
+ {
+  "ref": 39,
+  "kind": "concept",
+  "named": true,
+  "q": 9,
+  "adds": "Blue skin tone and ornate pearl jewelry",
+  "url": "https://i.pinimg.com/736x/6b/1d/96/6b1d96ea549f7ef09c69eccab34e2d9f.jpg",
+  "title": "Pithambari Draupadi | Dropadi mahabharata, Kali indian goddess ...",
+  "cand": 34
+ },
+ {
+  "ref": 40,
+  "kind": "concept",
+  "named": true,
+  "q": 9,
+  "adds": "Rich silk saree and layered temple jewelry",
+  "url": "https://i.pinimg.com/736x/6c/27/d0/6c27d0719aa9979404fea5ae86e67033.jpg",
+  "title": "Draupadi | Royal beauty, Bengali bridal makeup, Beautiful art pictures",
+  "cand": 58
+ },
+ {
+  "ref": 41,
+  "kind": "concept",
+  "named": true,
+  "q": 9,
+  "adds": "heavy flower garland and red sari",
+  "url": "https://i.pinimg.com/736x/f1/ca/59/f1ca5909cc37152087f47840b42f200b.jpg",
+  "title": "Draupadi | Hanuman photos, Bridal outfits, Character design inspiration",
+  "cand": 137
+ },
+ {
+  "ref": 42,
+  "kind": "concept",
+  "named": true,
+  "q": 9,
+  "adds": "Intricate jewelry and detailed fabric textures",
+  "url": "https://i.pinimg.com/736x/82/db/aa/82dbaa3c53d9683538796ff56fa780bc.jpg",
+  "title": "Maharani Draupadi | Mahabharat artwork, Indian historical aesthetic ...",
+  "cand": 162
+ },
+ {
+  "ref": 43,
+  "kind": "concept",
+  "named": true,
+  "q": 9,
+  "adds": "Intricate jewelry and floral hair ornaments",
+  "url": "https://i.pinimg.com/736x/61/21/fa/6121fa2ccdc263109124d671b07f77de.jpg",
+  "title": "Princess Draupadi of Panchal | Indian contemporary art, Amazing art ...",
+  "cand": 228
+ },
+ {
+  "ref": 44,
+  "kind": "concept",
+  "named": true,
+  "q": 9,
+  "adds": "Detailed gold jewelry and warm lighting",
+  "url": "https://i.pinimg.com/736x/75/6b/9f/756b9f4bc5d484b3e47ce7c598acb0dd.jpg",
+  "title": "Draupadi | Girly art, Female art, Pencil drawing images",
+  "cand": 236
+ },
+ {
+  "ref": 45,
+  "kind": "concept",
+  "named": true,
+  "q": 9,
+  "adds": "Detailed gold necklace and warm skin tones",
+  "url": "https://i.pinimg.com/736x/99/68/32/996832828fc92f20051e57911149423c.jpg",
+  "title": "draupadi in 2025 | Female portrait, India beauty, Female art",
+  "cand": 255
+ },
+ {
+  "ref": 46,
+  "kind": "concept",
+  "named": true,
+  "q": 9,
+  "adds": "Elegant blue saree and layered gold jewelry",
+  "url": "https://i.pinimg.com/736x/b1/b4/35/b1b43558e16c775e94a1b9ed1480fa86.jpg",
+  "title": "Maharani Draupadi | Pencil drawing images, Heaven art, Buddha artwork",
+  "cand": 259
+ },
+ {
+  "ref": 47,
+  "kind": "concept",
+  "named": true,
+  "q": 9,
+  "adds": "dark skin tone and lotus background",
+  "url": "https://i.pinimg.com/736x/a1/fc/47/a1fc47976c03074c3d3403403fad5837.jpg",
+  "title": "ArtStation - Draupadi from MahaBharat | Character portraits, Ancient ...",
+  "cand": 276
+ },
+ {
+  "ref": 48,
+  "kind": "concept",
+  "named": true,
+  "q": 9,
+  "adds": "Close-up of archer with ornate jewelry.",
+  "url": "https://i.pinimg.com/736x/89/19/8f/89198f52871eec934993663c5ce246fe.jpg",
+  "title": "Draupadi aesthetic | Spiritual warrior woman art, Draupadi art, Draupadi ai",
+  "cand": 339
+ },
+ {
+  "ref": 49,
+  "kind": "concept",
+  "named": true,
+  "q": 9,
+  "adds": "Dark skin tone, orange silk, fire background",
+  "url": "https://i.pinimg.com/736x/e2/7e/9f/e27e9ff36fbc0973e8583e88236d9494.jpg",
+  "title": "Draupadi's birth | Pencil drawing images, Goddess artwork, Art ...",
+  "cand": 349
+ },
+ {
+  "ref": 50,
+  "kind": "concept",
+  "named": true,
+  "q": 9,
+  "adds": "layered gold necklaces, blue and orange silk",
+  "url": "https://i.pinimg.com/736x/03/a6/2e/03a62e9a906b18296887f4cd3cf1093a.jpg",
+  "title": "Draupadi | Draupadi drawing, Draupadi wallpapers, Draupadi amman images",
+  "cand": 461
+ },
+ {
+  "ref": 51,
+  "kind": "concept",
+  "named": true,
+  "q": 9,
+  "adds": "ornate jewelry, headpiece, dark skin, saree",
+  "url": "https://i.pinimg.com/736x/86/9d/36/869d3661ecdc24bf963aa8823e6d592f.jpg",
+  "title": "Draupadi | Royalty aesthetic, Character portraits, Female art painting",
+  "cand": 490
+ },
+ {
+  "ref": 52,
+  "kind": "concept",
+  "named": true,
+  "q": 9,
+  "adds": "Detailed nose ring and flower bracelets",
+  "url": "https://i.pinimg.com/736x/f5/13/e8/f513e82caeb689a49d7ba21ca47a1f32.jpg",
+  "title": "Draupadi | Indian queen painting, Indian women traditional makeup ...",
+  "cand": 534
+ },
+ {
+  "ref": 53,
+  "kind": "concept",
+  "named": true,
+  "q": 9,
+  "adds": "intricate gold jewelry and dark skin tone",
+  "url": "https://i.pinimg.com/736x/88/31/95/883195be1dd17211464dab1e5c617e77.jpg",
+  "title": "Queen Draupadi",
+  "cand": 541
+ },
+ {
+  "ref": 54,
+  "kind": "concept",
+  "named": true,
+  "q": 9,
+  "adds": "realistic facial features and heavy necklace",
+  "url": "https://i.pinimg.com/736x/f1/c3/3d/f1c33d5d39831ceb4abf46e630844f93.jpg",
+  "title": "Draupadi | Aesthetic art, Garden shot, Beauty",
+  "cand": 554
+ },
+ {
+  "ref": 55,
+  "kind": "concept",
+  "named": true,
+  "q": 9,
+  "adds": "simple ascetic robes and prayer pose",
+  "url": "https://i.pinimg.com/originals/6a/c8/56/6ac8561c3d244a4c7622862ed6c46349.jpg",
+  "title": "Pranam pose | Draupadi wallpapers, Draupadi aesthetic, Draupadi art",
+  "cand": 560
+ },
+ {
+  "ref": 56,
+  "kind": "concept",
+  "named": true,
+  "q": 9,
+  "adds": "Full red sari with gold belt",
+  "url": "https://i.pinimg.com/736x/a3/04/3e/a3043ec213514c7b634a7eb5aa07077d.jpg",
+  "title": "Draupadi \ud83d\udd25\ud83d\udd25 Mahabharat \ufe0f | Draupadi krishna, Mahabharat draupadi art ...",
+  "cand": 387
+ },
+ {
+  "ref": 57,
+  "kind": "concept",
+  "named": true,
+  "q": 9,
+  "adds": "Rich red saree, heavy gold jewelry, lamp",
+  "url": "https://i.pinimg.com/736x/76/11/c6/7611c6a2458f234bc9b42a4a7e2eeede.jpg",
+  "title": "Draupadi drawing | Draupadi krishna, Draupadi illustration, Draupadi amman",
+  "cand": 72
+ },
+ {
+  "ref": 58,
+  "kind": "concept",
+  "named": true,
+  "q": 9,
+  "adds": "Intricate gold jewelry and realistic facial features",
+  "url": "https://image.cdn2.seaart.me/2024-09-15/crje065e878c73aro340/1eb9be80e9736e74e46af533de8f6451_high.webp",
+  "title": "Draupadi, in the Mahabharata, is described as extraordinarily beautiful ...",
+  "cand": 23
+ },
+ {
+  "ref": 59,
+  "kind": "concept",
+  "named": true,
+  "q": 9,
+  "adds": "Intricate gold jewelry and fire background.",
+  "url": "https://www.sagasofindia.in/wp-content/uploads/2024/03/cropped-draupadi.png",
+  "title": "5 Sons of Draupadi : A Simple Story from Mahabharata - Sagas of India",
+  "cand": 332
+ },
+ {
+  "ref": 60,
+  "kind": "concept",
+  "named": true,
+  "q": 9,
+  "adds": "intricate gold necklace, headpiece, side profile",
+  "url": "https://neural.love/cdn/thumbnails/1edcf0e2-dacf-63a6-b831-c906ad151730/28bca65f-c7c7-5a21-bf5f-331c0f0aec0e.webp?Expires=2019686399&Signature=nXGlqv9MW5xVxUghmSjovevTvayrKG3UmSh~a-R51cn9Qj4InsVwLeDBBI0VJh2Jn4A20KA~ul4pB1Rqy4jdRe90coAA6d~JyhsMh6gQzHvDgcI2-eBw6wtPI7H8mFddEvaeiB4dqfDdr2-iTp7VFxyIbd2AtftRiR~RTnd~2JUCnxH5r2Duqit3Hk4tUWjLb-jCkxZcrqA-NG2TatNcVJQGT~LZd9TiIPBXFdlWiTJsLV913OvO4ZcJ1mswnh6mOihEZPxBGoxYoFsZi8O9ePkEDufNqf-rjApzfDBBU9ScNh6jangWiD1Q0DklZqLoMSQv5VrrlxEzP5R2iAwQCQ__&Key-Pair-Id=K2RFTOXRBNSROX",
+  "title": "Draupadi from mahabharat | Free AI Art Generator",
+  "cand": 189
+ },
+ {
+  "ref": 61,
+  "kind": "concept",
+  "named": true,
+  "q": 9,
+  "adds": "Ornate red saree with heavy gold embroidery",
+  "url": "https://i.pinimg.com/736x/00/ad/44/00ad44ae69439bac1fa724047566d437.jpg",
+  "title": "Draupdi vastradharn | Dropadi mahabharata, Draupadi wallpapers ...",
+  "cand": 342
+ },
+ {
+  "ref": 62,
+  "kind": "concept",
+  "named": true,
+  "q": 9,
+  "adds": "Intricate gold necklace and ornate head jewelry",
+  "url": "https://neural.love/cdn/thumbnails/1ee53209-67ca-6cdc-a1f0-d5093d40a8e8/8e8907b7-0fa7-5969-9fca-a730ccafd19f.webp?Expires=2019686399&Signature=sMbUniRUEDteWm~j44KJXRvblCYZzxZbaQYFV8Fkm3Q16G29oN9QsZ~-5-1-PY4dNJtOxkbjew9ADn3F7VL5wFVLc0Yejv~IupK58mKyprHxbfzTCITzXmBcagEF05ZcNvCOnFRnGvfa5wuhXdemlLZOoHQyeD0DhetjbWp5bjojUyD9xEuGWLCWzZV4zucNyx67yD-d~AH1YWazOe38CTBvPRKvKSGSr5U323J9Q9goEGxEodfGEY37HsHpK~PzzvedZRIvYQ7RVD0ktFd8-~-VanJ1yklQBbfUtL3811bRng4MNcA0eIAUUZSViF-y6LYqzAcG~oTizkTZh~TWpw__&Key-Pair-Id=K2RFTOXRBNSROX",
+  "title": "Aishwarya rai as draupadi | Free AI Art Generator",
+  "cand": 435
+ },
+ {
+  "ref": 63,
+  "kind": "concept",
+  "named": true,
+  "q": 9,
+  "adds": "Detailed maang tikka and layered gold necklaces",
+  "url": "https://neural.love/cdn/thumbnails/1ee53209-67ca-6cdc-a1f0-d5093d40a8e8/2f63f32f-1be9-5bad-9d1c-60c3825ae60b.webp?Expires=1830297599&Signature=6PgqB5CoipC-mP~XT~QevfABqB6HAU6rZp9-BvWc59Nnxg5p9yi0KvxJA8vd904WZvojin-VbExLwdJWJx5bnIzJE7~jjbx2T-OAHEp5kAk8-HrbAUY86dSVkEugdnykbwT6GKfgeRsiesTeGI77ulmT1MLFWvO7JhDejFIDfTUmBMUZaJQFzILl4oUlSCuIj-hkJyr2Ly35F5esLi3KEjCfG4UwIjb3NnJgKH9w903O-tCUhkySBaYHSujUzUQTWokALvCf8hX-KCsFv6x7cDXrqgxmWRIWj3ScVa0KXLxCyVap5oDLaR1XpTW-xxR7fRsUoqK1ggCx~mbsBqxgBQ__&Key-Pair-Id=K2RFTOXRBNSROX",
+  "title": "Aishwarya rai as draupadi | Free AI Art Generator",
+  "cand": 436
+ },
+ {
+  "ref": 64,
+  "kind": "concept",
+  "named": true,
+  "q": 9,
+  "adds": "Regal expression and heavy traditional jewelry set",
+  "url": "https://neural.love/cdn/ai-photostock/1ee53209-67ca-6cdc-a1f0-d5093d40a8e8/3.jpg?Expires=2019686399&Signature=qzpx58ykLKA-QNMmRYO3t4Dlh7uEBZp0hbrKDEUk2XYgiu3y8vkyNpV4rCrcZTTNqh9CSSYtvKOuf6KUmoLrqbGwlteYLjvNemCYYvK05wmsXIGsfFRUgKiCXthMc7FubFewcpR2KonK7bK~DxfW-b7N4eRDWVasIFFpMOeWncwZoejFh3HrFAtlvmg5GiTfbbLhzParUwizUePZDGS8JBN4XgwCW0O5ufsOcrLqFpJHmLqb4eCRuje2rNBHxEe-qQ0WKjZppEB9B5VR-BtUcUKrnikOJUwxNb8NsW7ZGXBFnd6iytNCYGzCHZHUNItFF9ueRjcvZglQ~~ec8W0DlA__&Key-Pair-Id=K2RFTOXRBNSROX",
+  "title": "Aishwarya rai as draupadi | Free AI Art Generator",
+  "cand": 438
+ },
+ {
+  "ref": 65,
+  "kind": "concept",
+  "named": true,
+  "q": 8,
+  "adds": "elegant red sari, relaxed pose",
+  "url": "https://cdnb.artstation.com/p/assets/images/images/046/895/175/large/keya-mahata-draupadi.jpg?1646242029",
+  "title": "ArtStation - Draupadi's love for Arjuna....",
+  "cand": 149
+ },
+ {
+  "ref": 66,
+  "kind": "concept",
+  "named": true,
+  "q": 8,
+  "adds": "Detailed jewelry and draped white/gold saree",
+  "url": "https://img.freepik.com/premium-psd/draupadi-realistic_1022134-14919.jpg?w=1480",
+  "title": "Draupadi realistic | Premium AI-generated PSD",
+  "cand": 422
+ },
+ {
+  "ref": 67,
+  "kind": "concept",
+  "named": true,
+  "q": 8,
+  "adds": "dramatic red saree, fire background, walking pose",
+  "url": "https://i.pinimg.com/originals/43/a7/c6/43a7c6e15da2bd6a9dc0836f592c4c00.jpg",
+  "title": "Devi Draupadi ji | Dropadi and krishna, Dropadi paintings, Draupadi ...",
+  "cand": 184
+ },
+ {
+  "ref": 68,
+  "kind": "concept",
+  "named": true,
+  "q": 8,
+  "adds": "Regal crown and fiery aura",
+  "url": "https://i.pinimg.com/originals/59/cd/01/59cd010b6615e8a212b3a322b8652e82.webp",
+  "title": "Draupadi Mahabharat Illustration | South indian woman character design ...",
+  "cand": 237
+ },
+ {
+  "ref": 69,
+  "kind": "concept",
+  "named": true,
+  "q": 8,
+  "adds": "Realistic facial features and modern jewelry style.",
+  "url": "https://i.pinimg.com/originals/9f/c2/9c/9fc29c7adae61ef0b5b8dab5707dd0ea.jpg",
+  "title": "Pooja sharma: 35 draupadi ideas to save today | the mahabharata ...",
+  "cand": 15
+ },
+ {
+  "ref": 70,
+  "kind": "concept",
+  "named": true,
+  "q": 8,
+  "adds": "fire aura, long hair, orange saree",
+  "url": "https://i.pinimg.com/originals/2e/1a/7b/2e1a7bf357c256759246c692fe8653c4.jpg",
+  "title": "Aditi Mondal on Instagram: \u201cBirth of Draupadi Collaboration with this ...",
+  "cand": 200
+ },
+ {
+  "ref": 71,
+  "kind": "concept",
+  "named": true,
+  "q": 8,
+  "adds": "warrior-like attire and determined expression",
+  "url": "https://i.pinimg.com/originals/ea/03/a0/ea03a0e1d9fef5c8b9d12d7dab434278.jpg",
+  "title": "Draupadi | Draupadi wallpapers, Draupadi illustration, Draupadi art",
+  "cand": 558
+ },
+ {
+  "ref": 72,
+  "kind": "concept",
+  "named": true,
+  "q": 8,
+  "adds": "Intricate nose ring and layered gold necklaces",
+  "url": "https://i.pinimg.com/originals/b2/b7/3d/b2b73dc7881a6c64da891555a70f067b.jpg",
+  "title": "Draupadi | Mahabharat draupadi art, Radha rani digital art, Draupadi ...",
+  "cand": 42
+ },
+ {
+  "ref": 73,
+  "kind": "concept",
+  "named": true,
+  "q": 8,
+  "adds": "Vibrant red saree and elaborate gold ornaments",
+  "url": "https://pics.craiyon.com/2024-03-06/QHbDPqJ1STq0-qLcyRDVuQ.webp",
+  "title": "Draupadi on Craiyon",
+  "cand": 56
+ },
+ {
+  "ref": 74,
+  "kind": "concept",
+  "named": true,
+  "q": 8,
+  "adds": "Blue and gold saree with ornate staff",
+  "url": "https://exploreindiantrails.com/wp-content/uploads/2023/08/draupadi.jpg",
+  "title": "Unraveling Draupadi\u2019s Role in the Mahabharata: A Multi-Dimensional ...",
+  "cand": 92
+ },
+ {
+  "ref": 75,
+  "kind": "concept",
+  "named": true,
+  "q": 8,
+  "adds": "sheer veil and layered bead necklaces",
+  "url": "https://media.krishnaverse.com/media/draupadi-avatar.jpg",
+  "title": "Dronacharya \u2014 The Royal Guru of the Mahabharata",
+  "cand": 133
+ },
+ {
+  "ref": 76,
+  "kind": "concept",
+  "named": true,
+  "q": 8,
+  "adds": "Rustic forest attire and layered jewelry",
+  "url": "https://files.idyllic.app/files/static/3648336",
+  "title": "Draupadi and the Pandavas: A Majestic Depiction of Mahabharata's Epic ...",
+  "cand": 250
+ },
+ {
+  "ref": 77,
+  "kind": "concept",
+  "named": true,
+  "q": 8,
+  "adds": "blue skin tone and floral hair accessories",
+  "url": "https://i.pinimg.com/originals/fe/3c/75/fe3c75a099c2321e9a8883f01146f861.jpg",
+  "title": "Draupadi | Draupadi drawing, Draupadi aesthetic, Draupadi illustration",
+  "cand": 315
+ },
+ {
+  "ref": 78,
+  "kind": "concept",
+  "named": true,
+  "q": 8,
+  "adds": "Regal pose with ornate gold jewelry.",
+  "url": "https://files.idyllic.app/files/static/1931505?width=3840&optimizer=image",
+  "title": "Surviving Adversity | Draupadi of the Mahabharata",
+  "cand": 335
+ },
+ {
+  "ref": 79,
+  "kind": "concept",
+  "named": true,
+  "q": 8,
+  "adds": "Red and gold saree with long train",
+  "url": "https://files.idyllic.app/files/static/4216945?width=3840&optimizer=image",
+  "title": "Epic Love: The Marriage of Draupadi",
+  "cand": 351
+ },
+ {
+  "ref": 80,
+  "kind": "concept",
+  "named": true,
+  "q": 8,
+  "adds": "Richly detailed jewelry and colorful saree.",
+  "url": "https://static.langimg.com/vk/thumb/122291292/draupadi.jpg?imgsize=1820877&width=1600&height=900&resizemode=75",
+  "title": "Mahabharata Story,\u0ca6\u0ccd\u0cb0\u0ccc\u0caa\u0ca6\u0cbf \u0ca4\u0ca8\u0ccd\u0ca8 \u0cb8\u0ccd\u0cb5\u0c82\u0ca4 \u0cae\u0c97\u0cb3\u0ca8\u0ccd\u0ca8\u0cc7 \u0cb0\u0cb9\u0cb8\u0ccd\u0caf\u0cb5\u0cbe\u0c97\u0cbf\u0c9f\u0ccd\u0c9f\u0cbf\u0ca6\u0ccd\u0ca6\u0cc7\u0c95\u0cc6.? \u0cae\u0c97\u0cb3 ...",
+  "cand": 331
+ },
+ {
+  "ref": 81,
+  "kind": "concept",
+  "named": true,
+  "q": 8,
+  "adds": "Flowing red fabric and cosmic jewelry",
+  "url": "https://i.pinimg.com/originals/14/73/51/147351a2488c8ba735643072940099ea.jpg",
+  "title": "Draupadi \ud83d\udd25 | Indian goddess art, Draupadi drawing, Draupadi painting easy",
+  "cand": 374
+ },
+ {
+  "ref": 82,
+  "kind": "concept",
+  "named": true,
+  "q": 8,
+  "adds": "Fire aura and glowing character lighting",
+  "url": "https://d2al04l58v9bun.cloudfront.net/blog/wp-content/uploads/2024/09/14153119/The-Birth-of-Draupadi_-Born-From-The-Holy-Fire-Of-Yagna.jpg",
+  "title": "The Birth of Draupadi: Born From The Holy Fire Of Yagna!",
+  "cand": 180
+ },
+ {
+  "ref": 83,
+  "kind": "concept",
+  "named": true,
+  "q": 8,
+  "adds": "Symbolic dice and narrative hair design",
+  "url": "https://www.artzolo.com/cdn/shop/files/draupadi-artzolo-com.jpg?v=1715690555&width=800",
+  "title": "Draupadi (The Cosmic Game) - Blue-Green Acrylic Surrealist \u2013 ArtZolo.com",
+  "cand": 230
+ },
+ {
+  "ref": 84,
+  "kind": "concept",
+  "named": true,
+  "q": 8,
+  "adds": "Simple white mourning sari with minimal jewelry.",
+  "url": "https://i.pinimg.com/736x/f1/41/e8/f141e809f356e147720865de88cfcf6e.jpg",
+  "title": "Mahabharat digital art | Draupadi wallpapers, Draupadi art, Indian art",
+  "cand": 12
+ },
+ {
+  "ref": 85,
+  "kind": "concept",
+  "named": true,
+  "q": 8,
+  "adds": "Tearful expression, ornate jewelry, red saree",
+  "url": "https://i.pinimg.com/736x/2c/bd/82/2cbd82502a4c206e2b7bfa6eb0540fb1.jpg",
+  "title": "DRAUPADI | My photo gallery, Hindu art, Animal drawings",
+  "cand": 77
+ },
+ {
+  "ref": 86,
+  "kind": "concept",
+  "named": true,
+  "q": 8,
+  "adds": "Floral hair ornaments and vibrant green saree",
+  "url": "https://i.pinimg.com/736x/e3/7d/eb/e37debbf3ac69d5a711440405ee0bb44.jpg",
+  "title": "Draupadi | Indian art, Beautiful art paintings, Hindu art",
+  "cand": 167
+ },
+ {
+  "ref": 87,
+  "kind": "concept",
+  "named": true,
+  "q": 8,
+  "adds": "Elegant pose and layered gold jewelry",
+  "url": "https://i.pinimg.com/736x/a8/ef/b7/a8efb762dfba43df9f4ccc9060820400.jpg",
+  "title": "Draupadi illustration | Traditional indian goddess illustration ...",
+  "cand": 170
+ },
+ {
+  "ref": 88,
+  "kind": "concept",
+  "named": true,
+  "q": 8,
+  "adds": "detailed head jewelry, nose ring, yellow attire",
+  "url": "https://i.pinimg.com/736x/c2/7d/4b/c27d4bc45aec10a55701441cb3a5f29d.jpg",
+  "title": "Yagyaseni Draupadi \ud83d\udd25\ud83d\udd25 Mahabharat \ufe0f | Draupadi drawing, Draupadi ...",
+  "cand": 186
+ },
+ {
+  "ref": 89,
+  "kind": "concept",
+  "named": true,
+  "q": 8,
+  "adds": "dark complexion, large nose ring, warm lighting",
+  "url": "https://i.pinimg.com/736x/dd/89/53/dd89538b8e723201b9117eb354ccdf89.jpg",
+  "title": "Draupadi | Buddhist art drawing, Spiritual art painting, Pencil drawing ...",
+  "cand": 197
+ },
+ {
+  "ref": 90,
+  "kind": "concept",
+  "named": true,
+  "q": 8,
+  "adds": "Full body, red sari, fire background",
+  "url": "https://i.pinimg.com/736x/92/78/54/927854695266519d8e9dcea86cf27a86.jpg",
+  "title": "Draupadi Devi Draupadi #mahabharata | Indian women painting, Woman ...",
+  "cand": 219
+ },
+ {
+  "ref": 91,
+  "kind": "concept",
+  "named": true,
+  "q": 8,
+  "adds": "detailed nose ring and head jewelry",
+  "url": "https://i.pinimg.com/736x/d2/e8/06/d2e806584a414b1ee446266640ccf7c1.jpg",
+  "title": "Draupadi | Zelda characters, Fictional characters, Princess zelda",
+  "cand": 269
+ },
+ {
+  "ref": 92,
+  "kind": "concept",
+  "named": true,
+  "q": 8,
+  "adds": "multiple arms and fiery orange saree",
+  "url": "https://i.pinimg.com/736x/62/66/20/626620379ecc6fb35a2493511b31f0db.jpg",
+  "title": "Draupadi X Indrani in 2024 | Caricature from photo, God illustrations ...",
+  "cand": 275
+ },
+ {
+  "ref": 93,
+  "kind": "concept",
+  "named": true,
+  "q": 8,
+  "adds": "Elegant sari drape, floral garland, water setting",
+  "url": "https://i.pinimg.com/736x/38/df/3c/38df3c1ce9496e0f8897fc904f09ab7c.jpg",
+  "title": "Dropadi mahabharata | Draupadi drawing, Draupadi illustration, Indian ...",
+  "cand": 289
+ },
+ {
+  "ref": 94,
+  "kind": "concept",
+  "named": true,
+  "q": 8,
+  "adds": "Dynamic pose with flowing hair and saree.",
+  "url": "https://i.pinimg.com/736x/d7/2e/c3/d72ec3d2a508ff16c8f465cb83b2d3fc.jpg",
+  "title": "princess Draupadi | Female warrior illustration, Hindu art, Full length ...",
+  "cand": 336
+ },
+ {
+  "ref": 95,
+  "kind": "concept",
+  "named": true,
+  "q": 8,
+  "adds": "Blue skin tone, peacock feather, swan companion",
+  "url": "https://i.pinimg.com/736x/80/74/d3/8074d39a56285e1246ff40fcb4bcb24d.jpg",
+  "title": "Draupadi | Draupadi drawing, Radha krishna realistic painting, Draupadi ...",
+  "cand": 428
+ },
+ {
+  "ref": 96,
+  "kind": "concept",
+  "named": true,
+  "q": 8,
+  "adds": "Warrior queen aesthetic with sword",
+  "url": "https://i.pinimg.com/736x/c5/23/b0/c523b0155b4a6c0448dc5e7fcf5fb582.jpg",
+  "title": "Rudrama Devi - Character Portrait | Mahabaratham characters, Draupadi ...",
+  "cand": 458
+ },
+ {
+  "ref": 97,
+  "kind": "concept",
+  "named": true,
+  "q": 8,
+  "adds": "Dynamic pose and long loose hair",
+  "url": "https://i.pinimg.com/736x/7e/ce/eb/7eceebf320f0de2515d2c2f9a2ffeb1a.jpg",
+  "title": "Draupadi | Draupadi wallpapers, Draupadi aesthetic, Draupadi art",
+  "cand": 460
+ },
+ {
+  "ref": 98,
+  "kind": "concept",
+  "named": true,
+  "q": 8,
+  "adds": "Floral hair accessories and layered necklaces",
+  "url": "https://i.pinimg.com/736x/4f/e3/35/4fe335990860fc9892ac3dfb6d7e07c5.jpg",
+  "title": "Princess Draupadi | Draupadi drawing, Draupadi sketch, Draupadi art",
+  "cand": 504
+ },
+ {
+  "ref": 99,
+  "kind": "concept",
+  "named": true,
+  "q": 8,
+  "adds": "Jasmine hair garland and colorful saree",
+  "url": "https://i.pinimg.com/736x/89/46/21/8946210234cf5193e5af1c4b16e6659e.jpg",
+  "title": "Draupadi | Draupadi drawing, Draupadi art, Draupadi illustration",
+  "cand": 509
+ },
+ {
+  "ref": 100,
+  "kind": "concept",
+  "named": true,
+  "q": 8,
+  "adds": "Fierce expression and heavy bronze jewelry",
+  "url": "https://i.pinimg.com/736x/13/70/8e/13708e58e3135305995fd82896f9f62d.jpg",
+  "title": "Queen Draupadi | Illustration, Krishna art, Kvinnor",
+  "cand": 535
+ }
+]

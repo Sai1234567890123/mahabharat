@@ -18,5 +18,5 @@ done
 [ -f "$B/${ch}_nb3_c1_front.png" ] || python "$FUSE" --out "$B/${ch}_nb3_c1_front.png" --refs $RR --prompt-file $V/front_prompt.txt || exit 1
 sleep 15
 for v in back left; do [ -f "$B/${ch}_nb3_c1_$v.png" ] && continue; python "$FUSE" --out "$B/${ch}_nb3_c1_$v.png" --refs "$B/${ch}_nb3_c1_front.png" $V/raw/011.jpg --prompt-file $V/${v}_prompt.txt; sleep 15; done
-mkdir -p "$C/$ch/model/tripo_in/c1_concept"; for v in front back left; do cp -f "$B/${ch}_nb3_c1_$v.png" "$C/$ch/model/tripo_in/v2_concept/${ch}_c1_$v.png" 2>/dev/null; done
+mkdir -p "$C/$ch/model/tripo_in/c1_concept"; for v in front back left; do cp -f "$B/${ch}_nb3_c1_$v.png" "$C/$ch/model/tripo_in/c1_concept/${ch}_c1_$v.png" 2>/dev/null; done
 echo "NB3C1_DONE $ch"

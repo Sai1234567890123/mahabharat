@@ -24,18 +24,21 @@ def tok():
     g = shutil.which("gcloud") or shutil.which("gcloud.cmd")
     return subprocess.run([g, "auth", "print-access-token"], capture_output=True, text=True, shell=False).stdout.strip()
 
+TOKEN = [None]
 def gemini(prompt, jpg_bytes, t):
+    t = TOKEN[0] or t
     body = {"contents": [{"role": "user", "parts": [{"inlineData": {"mimeType": "image/jpeg", "data": base64.b64encode(jpg_bytes).decode()}}, {"text": prompt}]}],
             "generationConfig": {"responseMimeType": "application/json", "temperature": 0.1}}
     u = f"https://aiplatform.googleapis.com/v1/projects/{PROJ}/locations/global/publishers/google/models/gemini-3-flash-preview:generateContent"
     for a in range(6):
         try:
-            r = urllib.request.urlopen(urllib.request.Request(u, json.dumps(body).encode(), {"Authorization": "Bearer " + t, "x-goog-user-project": PROJ, "Content-Type": "application/json"}), timeout=180)
+            r = urllib.request.urlopen(urllib.request.Request(u, json.dumps(body).encode(), {"Authorization": "Bearer " + (TOKEN[0] or t), "x-goog-user-project": PROJ, "Content-Type": "application/json"}), timeout=180)
             res = json.loads(r.read())
             txt = "".join(p.get("text", "") for p in res["candidates"][0]["content"]["parts"] if not p.get("thought"))
             return json.loads(txt)
         except urllib.error.HTTPError as e:
             if e.code in (429, 500, 503): time.sleep(30 * (a + 1)); continue
+            if e.code == 401: t = tok(); TOKEN[0] = t; continue
             print("gemini http", e.code, e.read()[:300]); return []
         except Exception as e:
             print("gemini err", e); time.sleep(10)

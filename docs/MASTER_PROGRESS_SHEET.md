@@ -26,7 +26,7 @@ Where the whole production stands. The % column is the done share of each measur
 | Episodes (canon) | 2 of 25 canon-locked (24 episodes plus the teaser); 24 episode folder(s) so far. | 8% | canon_check.md, series_plan.md |
 | Teaser pipeline | 1 of 12 steps done, 9 in progress, 2 not started. | 8% | studio/pipeline.md |
 | Shots drafted | 1850 shots in shots.json files (3d 1578, ai 272). | - | studio/episodes/*/shots.json |
-| Cast | 4 locked passports of 162 folders (1 more approved for limited use); 5 rigged. | 2% | studio/cast/ |
+| Cast | 4 locked passports of 163 folders (1 more approved for limited use); 5 rigged. | 2% | studio/cast/ |
 | Worlds | 5 of 11 built; NB3 list: 12 of 22 still new. | 45% | docs/STATUS.md, NB3 prompts |
 | Concept rebuild | 649 of 722 specs (392 CON, 257 REF); wave 1 reported 29 done, median 43/100. | 90% | concept_rebuild/specs/; reported |
 | Megascans archive | 1,206 of 2,114 megascans_picks.csv rows (batch 26 running); repo files still say 400. | 57% | reported 11 Dec; docs/STATUS.md |
@@ -127,6 +127,7 @@ One row per folder in `studio/cast/` (except `checks/`). Passport is "locked" wh
 
 | Character | Passport | Sheets | Model sheets | 3D files | Newest rig | Shots that use them | Folder |
 |---|---|---|---|---|---|---|---|
+| @_refs_c1 | none | 0 | 0 | none | none | 0 | studio/cast/_refs_c1 |
 | @abhimanyu | draft | 0 | 0 | none | none | 32 | studio/cast/abhimanyu |
 | @adhiratha | draft | 0 | 0 | none | none | 3 | studio/cast/adhiratha |
 | @agni | draft | 0 | 0 | none | none | 19 | studio/cast/agni |
@@ -163,10 +164,10 @@ One row per folder in `studio/cast/` (except `checks/`). Passport is "locked" wh
 | @dhrishtadyumna | draft | 0 | 0 | none | none | 12 | studio/cast/dhrishtadyumna |
 | @dhritarashtra | draft | 0 | 0 | none | none | 55 | studio/cast/dhritarashtra |
 | @draupadi | draft | 0 | 0 | none | none | 90 | studio/cast/draupadi |
-| @drona | draft | 0 | 0 | none | none | 79 | studio/cast/drona |
+| @drona | draft | 0 | 0 | 1 .glb | none | 79 | studio/cast/drona |
 | @drupada | draft | 0 | 0 | none | none | 19 | studio/cast/drupada |
 | @duhshala | draft | 0 | 0 | none | none | 1 | studio/cast/duhshala |
-| @duhshasana | draft | 0 | 0 | none | none | 20 | studio/cast/duhshasana |
+| @duhshasana | draft | 0 | 0 | 1 .glb | none | 20 | studio/cast/duhshasana |
 | @duhshasana_son | draft | 0 | 0 | none | none | 3 | studio/cast/duhshasana_son |
 | @durvasa | draft | 0 | 0 | none | none | 3 | studio/cast/durvasa |
 | @duryodhana | draft | 0 | 1 | none | none | 122 | studio/cast/duryodhana |
@@ -292,7 +293,7 @@ One row per folder in `studio/cast/` (except `checks/`). Passport is "locked" wh
 
 "Shots that use them" counts the `chars` field of every `studio/episodes/**/shots.json`. Characters named in shots with no cast folder: @arjuna_boy (1).
 
-Totals: 162 folders, 4 locked passports, 1 approved for limited use, 157 drafts, 0 with no passport, 5 rigged (files present), 5 with any 3D file.
+Totals: 163 folders, 4 locked passports, 1 approved for limited use, 157 drafts, 1 with no passport, 5 rigged (files present), 7 with any 3D file.
 
 ## Worlds
 
@@ -518,7 +519,7 @@ Automatic cross-checks: 11 of 15 differ. Most are snapshots of different dates; 
 | PR #26 | listed under "Open PRs to review" (docs/STATUS.md) | closed, merged 2026-12-05 (PR snapshot) | differ |
 | PR count | "all 25 pull requests are merged" (docs/history.md) | 38 PRs, 36 merged, closed unmerged: #36 (PR snapshot) | differ |
 | Concept rebuild wave 1 | 29 done (reported, not in a repo file) | 649 spec files: 392 CON + 257 REF (REF-0001, REF-0002, REF-0003, REF-0004, REF-0005, REF-0006, REF-0007, REF-0008, REF-0009, REF-0010, REF-0011, REF-0012, REF-0013, REF-0014, REF-0015, REF-0016, REF-0017, REF-0018, REF-0019, REF-0020, REF-0021, REF-0022, REF-0023, REF-0024, REF-0025, REF-0026, REF-0027, REF-0028, REF-0029, REF-0030, REF-0031, REF-0032, REF-0034, REF-0035, REF-0036, REF-0041, REF-0042, REF-0043, REF-0044, REF-0046, REF-0049, REF-0050, REF-0054, REF-0057, REF-0059, REF-0062, REF-0063, REF-0065, REF-0066, REF-0068, REF-0069, REF-0072, REF-0074, REF-0076, REF-0077, REF-0078, REF-0079, REF-0080, REF-0082, REF-0083, REF-0085, REF-0086, REF-0088, REF-0090, REF-0092, REF-0096, REF-0098, REF-0099, REF-0100, REF-0101, REF-0102, REF-0103, REF-0104, REF-0108, REF-0109, REF-0112, REF-0113, REF-0114, REF-0116, REF-0117, REF-0118, REF-0119, REF-0120, REF-0121, REF-0122, REF-0123, REF-0125, REF-0129, REF-0130, REF-0131, REF-0132, REF-0133, REF-0134, REF-0135, REF-0140, REF-0141, REF-0142, REF-0143, REF-0146, REF-0147, REF-0148, REF-0149, REF-0150, REF-0155, REF-0162, REF-0163, REF-0173, REF-0176, REF-0178, REF-0180, REF-0182, REF-0183, REF-0195, REF-0196, REF-0197, REF-0198, REF-0199, REF-0200, REF-0201, REF-0202, REF-0203, REF-0206, REF-0207, REF-0208, REF-0209, REF-0210, REF-0211, REF-0213, REF-0216, REF-0218, REF-0221, REF-0222, REF-0223, REF-0225, REF-0226, REF-0227, REF-0228, REF-0231, REF-0232, REF-0233, REF-0235, REF-0236, REF-0237, REF-0238, REF-0239, REF-0240, REF-0241, REF-0242, REF-0244, REF-0246, REF-0247, REF-0251, REF-0253, REF-0254, REF-0256, REF-0257, REF-0258, REF-0259, REF-0260, REF-0262, REF-0264, REF-0268, REF-0270, REF-0273, REF-0275, REF-0278, REF-0298, REF-0299, REF-0300, REF-0301, REF-0302, REF-0303, REF-0304, REF-0305, REF-0306, REF-0307, REF-0308, REF-0309, REF-0310, REF-0311, REF-0312, REF-0313, REF-0314, REF-0315, REF-0316, REF-0317, REF-0318, REF-0319, REF-0320, REF-0321, REF-0322, REF-0323, REF-0324, REF-0325, REF-0326, REF-0327, REF-0328, REF-0329, REF-0330, REF-0331, REF-0332, REF-0333, REF-0334, REF-0335, REF-0336, REF-0337, REF-0338, REF-0339, REF-0340, REF-0341, REF-0342, REF-0343, REF-0344, REF-0345, REF-0346, REF-0347, REF-0348, REF-0349, REF-0350, REF-0351, REF-0352, REF-0353, REF-0354, REF-0355, REF-0356, REF-0357, REF-0364, REF-0365, REF-0366, REF-0367, REF-0368, REF-0369, REF-0370, REF-0371, REF-0372, REF-0373, REF-0374, REF-0375, REF-0376, REF-0377, REF-0378, REF-0379, REF-0380, REF-0381, REF-0382, REF-0383, REF-0384, REF-0385, REF-0386, REF-0387, REF-0388, REF-0389, REF-0390, REF-0391, REF-0392, REF-0393, REF-0395) (concept_rebuild/specs/) | differ |
-| Locked passports | "One locked character passport per hero" (docs/PROJECT_MAP.md) | 4 locked, 1 approved for limited use, 157 draft, 0 none (studio/cast/*/passport.md) | differ |
+| Locked passports | "One locked character passport per hero" (docs/PROJECT_MAP.md) | 4 locked, 1 approved for limited use, 157 draft, 1 none (studio/cast/*/passport.md) | differ |
 | Mobile Trees Pack 44 licence | CC-BY 4.0, credit required, installed (world/forest/fab_asset_licences.md line 30) | no row in CREDITS.md; master_register.csv UE-Mobile_Trees_44 says 'Fab / Epic content licence' | differ |
 | Shalya on screen | approved for A02, A06, A16 (studio/cast/shalya/passport.md) | frame text names Shalya in A03, A11; @shalya in chars of no shot (teaser shots.json) | differ |
 | Megascans picks | 2,116 rows (megascans + megaplants pick CSVs) | 2,116 rows (master_register SUMMARY.md) | agree |

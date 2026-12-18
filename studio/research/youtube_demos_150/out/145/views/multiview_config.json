@@ -1,0 +1,13 @@
+{
+  "azimuths": "0,180,90,-90",
+  "elevations": "0,0,0,0",
+  "fov": 20.0,
+  "fov_unit": "deg",
+  "images_in_order": [
+    "view_0_az0.png",
+    "view_1_az180.png",
+    "view_2_az90.png",
+    "view_3_az-90.png"
+  ],
+  "note": "paint over these, then pack_views.py; keep the order"
+}

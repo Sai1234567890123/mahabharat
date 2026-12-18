@@ -1,0 +1,300 @@
+{
+ "1_blue_dawn": {
+  "vyasa": {
+   "skin": {
+    "base": "#7A4A2E",
+    "lit": "#683013",
+    "shadow": "#523626",
+    "highlight": "#8E542D"
+   },
+   "beard": {
+    "base": "#5B5550",
+    "lit": "#4D3721",
+    "shadow": "#3D3E42",
+    "highlight": "#7A5A37"
+   },
+   "uttariya": {
+    "base": "#8A5A2B",
+    "lit": "#753A11",
+    "shadow": "#5D4123",
+    "highlight": "#985C2C"
+   },
+   "antariya": {
+    "base": "#C07A2C",
+    "lit": "#A34F12",
+    "shadow": "#815824",
+    "highlight": "#BA6C2C"
+   },
+   "ash_marks": {
+    "base": "#D8D2C4",
+    "lit": "#B88850",
+    "shadow": "#9298A1",
+    "highlight": "#C9965A"
+   }
+  }
+ },
+ "2_gold_visitation": {
+  "vyasa": {
+   "skin": {
+    "base": "#7A4A2E",
+    "lit": "#864A21",
+    "shadow": "#3E2B20",
+    "highlight": "#B78A57"
+   },
+   "beard": {
+    "base": "#5B5550",
+    "lit": "#64553A",
+    "shadow": "#2E3137",
+    "highlight": "#A29066"
+   },
+   "uttariya": {
+    "base": "#8A5A2B",
+    "lit": "#985A1F",
+    "shadow": "#46341E",
+    "highlight": "#C19356"
+   },
+   "antariya": {
+    "base": "#C07A2C",
+    "lit": "#D37B20",
+    "shadow": "#62471E",
+    "highlight": "#E5A756"
+   },
+   "ash_marks": {
+    "base": "#D8D2C4",
+    "lit": "#EED38E",
+    "shadow": "#6E7A88",
+    "highlight": "#F5DC98"
+   }
+  },
+  "brahma": {
+   "skin": {
+    "base": "#D9B26A",
+    "lit": "#EFB34D",
+    "shadow": "#6E6749",
+    "highlight": "#F5C971"
+   },
+   "hair": {
+    "base": "#EEEAE0",
+    "lit": "#FFEBA2",
+    "shadow": "#79889B",
+    "highlight": "#FFEAA5"
+   },
+   "uttariya": {
+    "base": "#E8D3A0",
+    "lit": "#FFD474",
+    "shadow": "#767A6F",
+    "highlight": "#FFDC89"
+   },
+   "dhoti": {
+    "base": "#F1ECE0",
+    "lit": "#FFEDA2",
+    "shadow": "#7A899B",
+    "highlight": "#FFECA5"
+   },
+   "gold": {
+    "base": "#D9A21B",
+    "lit": "#EFA314",
+    "shadow": "#6E5E13",
+    "highlight": "#F5BF4F"
+   }
+  }
+ },
+ "4_ganesha_arrives": {
+  "vyasa": {
+   "skin": {
+    "base": "#7A4A2E",
+    "lit": "#752509",
+    "shadow": "#3E2B20",
+    "highlight": "#973E14"
+   },
+   "beard": {
+    "base": "#5B5550",
+    "lit": "#572A0F",
+    "shadow": "#2E3137",
+    "highlight": "#824218"
+   },
+   "uttariya": {
+    "base": "#8A5A2B",
+    "lit": "#842D08",
+    "shadow": "#46341E",
+    "highlight": "#A24414"
+   },
+   "antariya": {
+    "base": "#C07A2C",
+    "lit": "#B73D08",
+    "shadow": "#62471E",
+    "highlight": "#C64F14"
+   },
+   "ash_marks": {
+    "base": "#D8D2C4",
+    "lit": "#CE6925",
+    "shadow": "#6E7A88",
+    "highlight": "#D66E28"
+   }
+  },
+  "ganesha": {
+   "skin": {
+    "base": "#C0563A",
+    "lit": "#B72B0B",
+    "shadow": "#623228",
+    "highlight": "#C64215"
+   },
+   "dhoti": {
+    "base": "#D88A3A",
+    "lit": "#CE450B",
+    "shadow": "#6E5028",
+    "highlight": "#D65415"
+   },
+   "gold": {
+    "base": "#D9A21B",
+    "lit": "#CF5105",
+    "shadow": "#6E5E13",
+    "highlight": "#D75D11"
+   },
+   "tusk": {
+    "base": "#F2EAD6",
+    "lit": "#E77529",
+    "shadow": "#7B8894",
+    "highlight": "#E7762A"
+   },
+   "upavita": {
+    "base": "#EDE6D6",
+    "lit": "#E27329",
+    "shadow": "#788594",
+    "highlight": "#E4752A"
+   }
+  }
+ },
+ "5_the_work": {
+  "vyasa": {
+   "skin": {
+    "base": "#7A4A2E",
+    "lit": "#7A3816",
+    "shadow": "#3E2B20",
+    "highlight": "#A26234"
+   },
+   "beard": {
+    "base": "#5B5550",
+    "lit": "#5B4126",
+    "shadow": "#2E3137",
+    "highlight": "#8C673F"
+   },
+   "uttariya": {
+    "base": "#8A5A2B",
+    "lit": "#8A4415",
+    "shadow": "#46341E",
+    "highlight": "#AD6A33"
+   },
+   "antariya": {
+    "base": "#C07A2C",
+    "lit": "#C05D15",
+    "shadow": "#62471E",
+    "highlight": "#D37B33"
+   },
+   "ash_marks": {
+    "base": "#D8D2C4",
+    "lit": "#D8A05E",
+    "shadow": "#6E7A88",
+    "highlight": "#E4AA66"
+   }
+  },
+  "ganesha": {
+   "skin": {
+    "base": "#C0563A",
+    "lit": "#C0411C",
+    "shadow": "#623228",
+    "highlight": "#D36838"
+   },
+   "dhoti": {
+    "base": "#D88A3A",
+    "lit": "#D8691C",
+    "shadow": "#6E5028",
+    "highlight": "#E48438"
+   },
+   "gold": {
+    "base": "#D9A21B",
+    "lit": "#D97B0D",
+    "shadow": "#6E5E13",
+    "highlight": "#E4902E"
+   },
+   "tusk": {
+    "base": "#F2EAD6",
+    "lit": "#F2B266",
+    "shadow": "#7B8894",
+    "highlight": "#F6B76C"
+   },
+   "upavita": {
+    "base": "#EDE6D6",
+    "lit": "#EDAF66",
+    "shadow": "#788594",
+    "highlight": "#F2B56C"
+   }
+  }
+ },
+ "6_the_lamp": {
+  "vyasa": {
+   "skin": {
+    "base": "#7A4A2E",
+    "lit": "#8C3B0A",
+    "shadow": "#311D12",
+    "highlight": "#C0701A"
+   },
+   "beard": {
+    "base": "#5B5550",
+    "lit": "#694311",
+    "shadow": "#24211F",
+    "highlight": "#AC741E"
+   },
+   "uttariya": {
+    "base": "#8A5A2B",
+    "lit": "#9F4709",
+    "shadow": "#372311",
+    "highlight": "#CA761A"
+   },
+   "antariya": {
+    "base": "#C07A2C",
+    "lit": "#DD6109",
+    "shadow": "#4D3011",
+    "highlight": "#EC841A"
+   },
+   "ash_marks": {
+    "base": "#D8D2C4",
+    "lit": "#F8A729",
+    "shadow": "#57534C",
+    "highlight": "#FBAB2B"
+   }
+  },
+  "ganesha": {
+   "skin": {
+    "base": "#C0563A",
+    "lit": "#DD440C",
+    "shadow": "#4D2216",
+    "highlight": "#EC751B"
+   },
+   "dhoti": {
+    "base": "#D88A3A",
+    "lit": "#F86E0C",
+    "shadow": "#573616",
+    "highlight": "#FB8B1B"
+   },
+   "gold": {
+    "base": "#D9A21B",
+    "lit": "#FA8106",
+    "shadow": "#57400A",
+    "highlight": "#FC9618"
+   },
+   "tusk": {
+    "base": "#F2EAD6",
+    "lit": "#FFBA2C",
+    "shadow": "#615C53",
+    "highlight": "#FFB52D"
+   },
+   "upavita": {
+    "base": "#EDE6D6",
+    "lit": "#FFB72C",
+    "shadow": "#5F5A53",
+    "highlight": "#FFB42D"
+   }
+  }
+ }
+}

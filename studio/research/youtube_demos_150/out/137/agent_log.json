@@ -1,0 +1,30 @@
+[
+  {
+    "round": 1,
+    "exposure": 0.05,
+    "subject": 0.288,
+    "background": 0.312,
+    "pass": false
+  },
+  {
+    "round": 2,
+    "exposure": 0.372,
+    "subject": 0.32,
+    "background": 0.348,
+    "pass": false
+  },
+  {
+    "round": 3,
+    "exposure": 0.543,
+    "subject": 0.337,
+    "background": 0.368,
+    "pass": false
+  },
+  {
+    "round": 4,
+    "exposure": 0.638,
+    "subject": 0.347,
+    "background": 0.379,
+    "pass": true
+  }
+]

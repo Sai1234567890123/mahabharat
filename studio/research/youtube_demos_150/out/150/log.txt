@@ -1,0 +1,16 @@
+[b53_compat] compositor property aliases installed
+00:42:12 | INFO: Data are loaded, start creating Blender stuff
+00:42:12 | INFO: Blender create Mesh node KRISHNA_body
+00:42:12 | INFO: Blender create Mesh node geometry_0
+00:42:13 | INFO: glTF import finished in 0.42s
+00:02.781  blend            | Read blend: "C:\Users\dharm\MahabharatBuild\youtube_demos\fixtures\fx_hero.blend"
+[d150] krishna: 1.796 m -> 1.75 m (x0.974); no armature; OK
+[d150] fx: 1.800 m -> 1.75 m (x0.972); armature 1.732 m (99% of body) ok; OK
+[d150] report -> C:\Users\dharm\MahabharatBuild\youtube_demos\fixtures\scale_report.csv
+Info: Saved copy as "result.blend"
+YD_SAVED
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+scripts disabled for "C:\Users\dharm\MahabharatBuild\youtube_demos\fixtures\fx_hero.blend", skipping 'rig_ui.py'
+
+Blender quit
+EXIT 0

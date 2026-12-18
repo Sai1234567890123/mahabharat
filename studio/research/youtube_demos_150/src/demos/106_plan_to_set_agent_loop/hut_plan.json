@@ -1,0 +1,20 @@
+{
+  "name": "kusa_hut",
+  "world_position": [-4.9, -2.0, 0.0],
+  "world_rotation_deg": 18,
+  "footprint": {"width_x": 4.2, "depth_y": 3.2},
+  "wall": {"height": 1.9, "thickness": 0.22, "material": "MAT_Sandstone", "note": "mud and wattle, painted ochre in the shader"},
+  "door": {"wall": "front", "width": 0.85, "height": 1.55, "offset_x": 0.0},
+  "windows": [
+    {"wall": "left",  "width": 0.45, "height": 0.4, "sill": 1.0, "offset": 0.3},
+    {"wall": "right", "width": 0.45, "height": 0.4, "sill": 1.0, "offset": -0.3}
+  ],
+  "posts": {"radius": 0.07, "height": 2.05, "material": "MAT_Wood"},
+  "roof": {"type": "hip", "rise": 1.35, "overhang": 0.5, "thickness": 0.18, "material": "MAT_Saffron", "note": "kusa thatch, dry gold"},
+  "floor": {"material": "MAT_Sandstone", "raise": 0.08},
+  "props": [
+    {"name": "fire_pit", "type": "ring", "pos": [0.9, 0.6], "radius": 0.28, "material": "MAT_Red"},
+    {"name": "mat", "type": "box", "pos": [-0.9, 0.5], "size": [1.2, 0.7, 0.02], "material": "MAT_Wood"}
+  ],
+  "rules": "No glass, no paper, no idols (sc01 set_cameras.md). Real metres, Z up, base at Z=0, front faces -Y."
+}

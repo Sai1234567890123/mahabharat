@@ -1,0 +1,10 @@
+{
+  "rows": [
+    [["Head", ["head"]], ["Neck", ["neck"]]],
+    [["Arm FK R", ["upper_arm_fk.R", "forearm_fk.R", "hand_fk.R"]], ["Chest", ["chest"]], ["Arm FK L", ["upper_arm_fk.L", "forearm_fk.L", "hand_fk.L"]]],
+    [["Hand IK R", ["hand_ik.R"]], ["Torso", ["torso"]], ["Hand IK L", ["hand_ik.L"]]],
+    [["Fingers R", ["f_index.01_master.R", "f_middle.01_master.R", "f_ring.01_master.R", "f_pinky.01_master.R", "thumb.01_master.R"]], ["Hips", ["hips"]], ["Fingers L", ["f_index.01_master.L", "f_middle.01_master.L", "f_ring.01_master.L", "f_pinky.01_master.L", "thumb.01_master.L"]]],
+    [["Leg FK R", ["thigh_fk.R", "shin_fk.R", "foot_fk.R"]], ["Root", ["root"]], ["Leg FK L", ["thigh_fk.L", "shin_fk.L", "foot_fk.L"]]],
+    [["Foot IK R", ["foot_ik.R", "foot_heel_ik.R"]], ["All body", ["torso", "hips", "chest", "head", "neck", "hand_ik.L", "hand_ik.R", "foot_ik.L", "foot_ik.R"]], ["Foot IK L", ["foot_ik.L", "foot_heel_ik.L"]]]
+  ]
+}

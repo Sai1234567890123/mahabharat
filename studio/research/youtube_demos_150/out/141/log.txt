@@ -1,0 +1,53 @@
+00:03.437  blend            | Read blend: "C:\Users\dharm\MahabharatBuild\youtube_demos\fixtures\fx_shot.blend"
+RLSP: enter __init__
+RLSP: exit __init__
+LOADED UPDATER!
+Error: LZ4 module didn't load. Unsupported OS or Python version!
+Traceback (most recent call last):
+  File "C:\Users\dharm\AppData\Roaming\Blender Foundation\Blender\5.3\scripts\addons\rokoko-studio-live-blender-1-4-4\core\login_manager.py", line 27, in <module>
+    import boto3
+ModuleNotFoundError: No module named 'boto3'
+
+
+### Loading Rokoko Studio Live for Blender...
+### Loaded Rokoko Studio Live for Blender successfully!
+
+[b53_compat] compositor property aliases installed
+C:\Users\dharm\MahabharatBuild\youtube_demos\src\demos\141_gp_sketch_over_set\gp_sketch_setup.py:83: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+  world_bg = sc.world.node_tree.nodes.get("Background") if sc.world and sc.world.use_nodes else None
+00:11.625  render           | Saved: 'C:\Users\dharm\MahabharatBuild\youtube_demos\out\141\S01_dawn_gold.png'
+00:16.203  render           | Saved: 'C:\Users\dharm\MahabharatBuild\youtube_demos\out\141\S06_dawn_gold.png'
+00:20.734  render           | Saved: 'C:\Users\dharm\MahabharatBuild\youtube_demos\out\141\S10_dawn_gold.png'
+00:26.203  render           | Saved: 'C:\Users\dharm\MahabharatBuild\youtube_demos\out\141\S11_dawn_gold.png'
+00:31.968  render           | Saved: 'C:\Users\dharm\MahabharatBuild\youtube_demos\out\141\S01_noon_flat.png'
+00:36.062  render           | Saved: 'C:\Users\dharm\MahabharatBuild\youtube_demos\out\141\S06_noon_flat.png'
+00:40.109  render           | Saved: 'C:\Users\dharm\MahabharatBuild\youtube_demos\out\141\S10_noon_flat.png'
+00:45.062  render           | Saved: 'C:\Users\dharm\MahabharatBuild\youtube_demos\out\141\S11_noon_flat.png'
+00:52.531  render           | Saved: 'C:\Users\dharm\MahabharatBuild\youtube_demos\out\141\S01_night_fire.png'
+00:57.234  render           | Saved: 'C:\Users\dharm\MahabharatBuild\youtube_demos\out\141\S06_night_fire.png'
+01:01.937  render           | Saved: 'C:\Users\dharm\MahabharatBuild\youtube_demos\out\141\S10_night_fire.png'
+01:07.297  render           | Saved: 'C:\Users\dharm\MahabharatBuild\youtube_demos\out\141\S11_night_fire.png'
+Info: Saved copy as "fx_shot_gp_sketch.blend"
+Info: Saved copy as "result.blend"
+YD_SAVED
+Traceback (most recent call last):
+  File "C:\Program Files\Blender Foundation\Blender 5.3\5.3\scripts\modules\addon_utils.py", line 601, in disable
+    mod.unregister()
+    ~~~~~~~~~~~~~~^^
+  File "C:\Users\dharm\AppData\Roaming\Blender Foundation\Blender\5.3\scripts\addons\Expy-Kit-main\__init__.py", line 49, in unregister
+    ui.unregister_classes()
+    ~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\dharm\AppData\Roaming\Blender Foundation\Blender\5.3\scripts\addons\Expy-Kit-main\ui.py", line 1151, in unregister_classes
+    bpy.utils.unregister_class(VIEW3D_PT_EditArmPanel)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: unregister_class(...):, missing bl_rna attribute from '_RNAMeta' instance (may not be registered)
+Removed console handler from 0 loggers.
+### Unloading Rokoko Studio Live for Blender...
+### Unloaded Rokoko Studio Live for Blender successfully!
+
+Exception in module unregister(): 'C:\\Users\\dharm\\AppData\\Roaming\\Blender Foundation\\Blender\\5.3\\scripts\\addons\\Expy-Kit-main\\__init__.py'
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+scripts disabled for "C:\Users\dharm\MahabharatBuild\youtube_demos\fixtures\fx_shot.blend", skipping 'rig_ui.py'
+
+Blender quit
+EXIT 0

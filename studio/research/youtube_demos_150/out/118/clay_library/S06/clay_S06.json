@@ -1,0 +1,11 @@
+{
+  "name": "S06",
+  "source": "C:\\Users\\dharm\\MahabharatBuild\\youtube_demos\\fixtures\\fx_shot.blend",
+  "camera": "CAM_S06_ganesha_arrives",
+  "frames": [
+    1,
+    3
+  ],
+  "fps": 24,
+  "use": "paintover / colour script / motion reuse"
+}

@@ -1,0 +1,3 @@
+file,hero,measured_m,target_m,factor,armature,flag
+C:/Users/dharm/MahabharatBuild/youtube_demos/fixtures/krishna_lo.glb,krishna,1.796,1.75,0.9741,no armature,OK
+C:/Users/dharm/MahabharatBuild/youtube_demos/fixtures/fx_hero.blend,fx,1.800,1.75,0.9722,armature 1.732 m (99% of body) ok,OK

@@ -1,0 +1,12 @@
+{
+  "_note": "24 fps. Ranges are shot-local frames. Grades from studio/episodes/s1e01_the_scribe/sc01/shots.md: S/A get uneven charts with ones on the key action, B runs on twos, C holds + breath. Edit freely; frame numbers are first-pass guesses until the animatic timing freeze.",
+  "S01": {"grade": "B", "dur_s": 6, "ranges": "1-144:2", "why": "Vyasa still; only fire and camera move. Twos everywhere, camera stays smooth (not stepped)."},
+  "S02": {"grade": "C", "dur_s": 5, "ranges": "1-60:hold,61-72:2,73-120:hold", "why": "Hold, the eye-open on twos (12 frames), hold the thought."},
+  "S03": {"grade": "A", "dur_s": 7, "ranges": "1-24:hold,25-60:2,61-72:1,73-120:2,121-168:3", "why": "Brahma appears (hold), Vyasa rises on twos, the bow itself on ones, the walk-around on threes (Ghibli-style glide)."},
+  "S06": {"grade": "A", "dur_s": 6, "ranges": "1-36:hold,37-48:1,49-96:2,97-144:hold", "why": "Eyes closed hold, Ganesha's manifestation on ones, settling on twos, ready-to-write hold."},
+  "S08": {"grade": "A", "dur_s": 5, "ranges": "1-120:2", "why": "Stylus insert on twos; leaves stacking reads as rhythm."},
+  "S09": {"grade": "S", "dur_s": 6, "ranges": "1-30:2,31-38:hold,39-44:1,45-48:hold,49-144:2", "why": "Pen fails (twos), anticipation hold 8 frames (step 8 rule: 4-8), the snap on ones, 2-frame impact hold under the white-gold flash, writing resumes on twos."},
+  "S10": {"grade": "A", "dur_s": 6, "ranges": "1-48:2,49-84:hold,85-144:2", "why": "Ganesha pauses to ponder: a long held drawing is the beat."},
+  "S11": {"grade": "S", "dur_s": 6, "ranges": "1-144:2", "why": "Characters on twos, the crane camera and the light swell stay smooth."},
+  "S12": {"grade": "C", "dur_s": 6, "ranges": "1-144:hold", "why": "Locked final hold; only the flame (FX library, already on twos) moves."}
+}

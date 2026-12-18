@@ -1,0 +1,29 @@
+{
+  "order": [
+    "front",
+    "back",
+    "right",
+    "left"
+  ],
+  "files": [
+    "front.png",
+    "back.png",
+    "right.png",
+    "left.png"
+  ],
+  "azimuths": [
+    0,
+    180,
+    90,
+    -90
+  ],
+  "elevations": [
+    0,
+    0,
+    0,
+    0
+  ],
+  "fov": 20,
+  "source": "sheet_in.png",
+  "consistent": false
+}

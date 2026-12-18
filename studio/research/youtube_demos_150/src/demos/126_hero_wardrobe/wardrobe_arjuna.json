@@ -1,0 +1,14 @@
+{
+  "rig": "arjuna_rig",
+  "body": "arjuna_body",
+  "rigid": {"arjuna_crown": "DEF-spine.006", "arjuna_earrings": "DEF-spine.006",
+            "arjuna_armlet.L": "DEF-upper_arm.L", "arjuna_armlet.R": "DEF-upper_arm.R",
+            "arjuna_bracer.L": "DEF-forearm.L"},
+  "slots": {
+    "torso": [{"name": "armour", "objects": ["arjuna_armour", "arjuna_belt"], "hides": "skin_chest"},
+              {"name": "bare", "objects": ["arjuna_uttariya"], "hides": ""}],
+    "head":  [{"name": "crown", "objects": ["arjuna_crown", "arjuna_earrings"], "hides": "skin_scalp"},
+              {"name": "none", "objects": [], "hides": ""}]
+  },
+  "holdables": {"arjuna_quiver_arrow": "DEF-hand.R"}
+}

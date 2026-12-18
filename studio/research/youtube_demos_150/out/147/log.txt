@@ -1,0 +1,19 @@
+21:58:56 | INFO: Data are loaded, start creating Blender stuff
+21:58:56 | INFO: Blender create Mesh node KRISHNA_body
+21:58:57 | INFO: Blender create Mesh node geometry_0
+21:58:58 | INFO: glTF import finished in 1.44s
+00:11.594  render           | Saved: 'C:\Users\dharm\MahabharatBuild\youtube_demos\out\147\_tile_front.png'
+00:12.031  render           | Saved: 'C:\Users\dharm\MahabharatBuild\youtube_demos\out\147\_tile_back.png'
+00:12.422  render           | Saved: 'C:\Users\dharm\MahabharatBuild\youtube_demos\out\147\_tile_left.png'
+00:12.750  render           | Saved: 'C:\Users\dharm\MahabharatBuild\youtube_demos\out\147\_tile_right.png'
+[d147] front rendered
+[d147] back rendered
+[d147] left rendered
+[d147] right rendered
+[d147] Pillow not in Blender Python: compare the _tile_*.png files with views/ by eye
+Info: Saved copy as "result.blend"
+YD_SAVED
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+EXIT 0

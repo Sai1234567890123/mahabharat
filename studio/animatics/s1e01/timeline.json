@@ -1,0 +1,1400 @@
+{
+ "fps": 24,
+ "width": 640,
+ "height": 360,
+ "total_s": 385.0,
+ "shots": [
+  {
+   "id": "S01",
+   "sc_folder": "sc01",
+   "scene": "01",
+   "scene_title": "The Poem With No Writer",
+   "start": 0.0,
+   "end": 6.0,
+   "dur": 6.0,
+   "shot_type": "establishing_wide",
+   "camera_move": "push_in",
+   "lens_mm": 24,
+   "set": "hermitage",
+   "chars": [
+    "vyasa"
+   ],
+   "action": "In a quiet forest hermitage at dawn, @vyasa sits still before the sacred fire, holding the entire epic in his mind.",
+   "sound": "Forest river bed, early dawn birds, faint crackle of the fire altar.",
+   "dialogue": []
+  },
+  {
+   "id": "S02",
+   "sc_folder": "sc01",
+   "scene": "01",
+   "scene_title": "The Poem With No Writer",
+   "start": 6.0,
+   "end": 11.0,
+   "dur": 5.0,
+   "shot_type": "hero_closeup",
+   "camera_move": "locked",
+   "lens_mm": 46,
+   "set": "hermitage",
+   "chars": [
+    "vyasa"
+   ],
+   "action": "@vyasa opens his eyes, wondering who on earth can write down the vast poem he has composed.",
+   "sound": "Low tanpura drone enters gently; quiet breath.",
+   "dialogue": []
+  },
+  {
+   "id": "S03",
+   "sc_folder": "sc01",
+   "scene": "02",
+   "scene_title": "Brahma Comes",
+   "start": 11.0,
+   "end": 18.0,
+   "dur": 7.0,
+   "shot_type": "wide",
+   "camera_move": "locked",
+   "lens_mm": 35,
+   "set": "hermitage",
+   "chars": [
+    "brahma",
+    "vyasa"
+   ],
+   "action": "The four-faced @brahma appears in soft golden light above a lotus seat; @vyasa rises with joined palms, bows, and walks around him.",
+   "sound": "Pure harmonic chord swells softly; footsteps on packed earth.",
+   "dialogue": []
+  },
+  {
+   "id": "S04",
+   "sc_folder": "sc01",
+   "scene": "02",
+   "scene_title": "Brahma Comes",
+   "start": 18.0,
+   "end": 26.0,
+   "dur": 8.0,
+   "shot_type": "two_shot",
+   "camera_move": "slow_push",
+   "lens_mm": 35,
+   "set": "hermitage",
+   "chars": [
+    "vyasa",
+    "brahma"
+   ],
+   "action": "@vyasa speaks of all his poem contains—stars, oceans, dharma, and war—and says no writer exists on earth.",
+   "sound": "Vyasa VO (lines 428-446 trimmed); brief distant ocean swell and war drum echo under the montage.",
+   "dialogue": [
+    {
+     "in": 18.3,
+     "out": 21.6,
+     "who": "vyasa",
+     "text": "O divine Brahma, by me a poem hath been composed. (Ganguli 428-429, trimmed)"
+    },
+    {
+     "in": 24.0,
+     "out": 26.0,
+     "who": "",
+     "text": "No writer of this work is to be found on earth."
+    }
+   ]
+  },
+  {
+   "id": "S05",
+   "sc_folder": "sc01",
+   "scene": "03",
+   "scene_title": "Think of Ganesa",
+   "start": 26.0,
+   "end": 31.0,
+   "dur": 5.0,
+   "shot_type": "medium",
+   "camera_move": "locked",
+   "lens_mm": 40,
+   "set": "hermitage",
+   "chars": [
+    "brahma",
+    "vyasa"
+   ],
+   "action": "@brahma names Vyasa's work a true poem and counsels him: 'Think of Ganesa to write it,' then vanishes in light.",
+   "sound": "Brahma VO: 'Let Ganesa be thought of, O Muni, for the purpose of writing the poem.' Single soft bell.",
+   "dialogue": [
+    {
+     "in": 26.4,
+     "out": 30.2,
+     "who": "brahma",
+     "text": "Let Ganesa be thought of, O Muni, for the purpose of writing the poem."
+    }
+   ]
+  },
+  {
+   "id": "S06",
+   "sc_folder": "sc01",
+   "scene": "04",
+   "scene_title": "The Condition",
+   "start": 31.0,
+   "end": 37.0,
+   "dur": 6.0,
+   "shot_type": "wide",
+   "camera_move": "locked",
+   "lens_mm": 35,
+   "set": "hermitage",
+   "chars": [
+    "vyasa",
+    "ganesha"
+   ],
+   "action": "@vyasa closes his eyes and calls @ganesha in thought; @ganesha appears before him and sits ready to write.",
+   "sound": "Deep warm conch-like resonance, subtle chime as @ganesha manifests.",
+   "dialogue": [
+    {
+     "in": 34.2,
+     "out": 36.8,
+     "who": "vyasa",
+     "text": "O guide of the Ganas! be thou the writer of the Bharata. (465-466, trimmed)"
+    }
+   ]
+  },
+  {
+   "id": "S07",
+   "sc_folder": "sc01",
+   "scene": "04",
+   "scene_title": "The Condition",
+   "start": 37.0,
+   "end": 43.0,
+   "dur": 6.0,
+   "shot_type": "two_shot",
+   "camera_move": "locked",
+   "lens_mm": 45,
+   "set": "hermitage",
+   "chars": [
+    "ganesha",
+    "vyasa"
+   ],
+   "action": "@ganesha states his condition that his pen never stop; @vyasa answers that he must not write what he has not understood. @ganesha says 'Om'.",
+   "sound": "Ganesha VO & Vyasa VO (lines 471-475); low resonant 'Om' vibrates softly.",
+   "dialogue": []
+  },
+  {
+   "id": "S08",
+   "sc_folder": "sc01",
+   "scene": "04",
+   "scene_title": "The Condition",
+   "start": 43.0,
+   "end": 48.0,
+   "dur": 5.0,
+   "shot_type": "insert",
+   "camera_move": "track",
+   "lens_mm": 85,
+   "set": "hermitage",
+   "chars": [
+    "ganesha"
+   ],
+   "action": "The stylus glides rapidly across incised palm-leaf strips, etching Sanskrit lines without pause as leaves stack up.",
+   "sound": "Rhythmic crisp scratch of stylus on dry palm leaf, steady heartbeat pace.",
+   "dialogue": []
+  },
+  {
+   "id": "S09",
+   "sc_folder": "sc01",
+   "scene": "04",
+   "scene_title": "The Condition",
+   "start": 48.0,
+   "end": 54.0,
+   "dur": 6.0,
+   "shot_type": "medium",
+   "camera_move": "locked",
+   "lens_mm": 42,
+   "set": "hermitage",
+   "chars": [
+    "ganesha"
+   ],
+   "action": "His pen failing mid-verse, @ganesha immediately snaps off his right tusk and writes on without missing a beat.",
+   "sound": "Sharp ivory crack, brief 2D flash hush, then immediate steady stylus scratching resuming.",
+   "dialogue": []
+  },
+  {
+   "id": "S10",
+   "sc_folder": "sc01",
+   "scene": "05",
+   "scene_title": "The Knots",
+   "start": 54.0,
+   "end": 60.0,
+   "dur": 6.0,
+   "shot_type": "two_shot",
+   "camera_move": "push_in",
+   "lens_mm": 48,
+   "set": "hermitage",
+   "chars": [
+    "vyasa",
+    "ganesha"
+   ],
+   "action": "@vyasa knits a dense verse; even the omniscient @ganesha pauses briefly to ponder it while @vyasa composes ahead with a quiet smile.",
+   "sound": "Stylus scratching stops abruptly; warm silence, quiet smile-breath from Vyasa, then writing resumes.",
+   "dialogue": []
+  },
+  {
+   "id": "S11",
+   "sc_folder": "sc01",
+   "scene": "06",
+   "scene_title": "The Lamp",
+   "start": 60.0,
+   "end": 66.0,
+   "dur": 6.0,
+   "shot_type": "crane",
+   "camera_move": "crane_up",
+   "lens_mm": 30,
+   "set": "hermitage",
+   "chars": [
+    "ganesha",
+    "vyasa"
+   ],
+   "action": "Over the first verses of the Bharata, the light of the sacred fire swells like a lamp dispelling darkness across the earth.",
+   "sound": "Warm tanpura drone swells into a luminous harmonic chord; fire crackle.",
+   "dialogue": []
+  },
+  {
+   "id": "S12",
+   "sc_folder": "sc01",
+   "scene": "06",
+   "scene_title": "The Lamp",
+   "start": 66.0,
+   "end": 72.0,
+   "dur": 6.0,
+   "shot_type": "insert",
+   "camera_move": "locked",
+   "lens_mm": 90,
+   "set": "hermitage",
+   "chars": [],
+   "action": "The golden lamp flame settles at center as the darkness clears; the title card 'THE SCRIBE' fades in over the glow.",
+   "sound": "One deep distant temple-conch resonance, drone fades gently to stillness.",
+   "dialogue": []
+  },
+  {
+   "id": "H01",
+   "sc_folder": "sc02",
+   "scene": "07",
+   "scene_title": "The Hunter King",
+   "start": 72.0,
+   "end": 79.0,
+   "dur": 7.0,
+   "shot_type": "establishing_wide",
+   "camera_move": "slow crane down",
+   "lens_mm": 24,
+   "set": "city_gate",
+   "chars": [
+    "dushmanta"
+   ],
+   "action": "Dushmanta's four-fold force (foot, chariots, horse, elephants) pours out of the city gate; women on the terraces shower flowers on the king riding a great elephant.",
+   "sound": "Conchs, drums, chariot wheels, elephant calls, horses, a far cheer from the terraces.",
+   "dialogue": []
+  },
+  {
+   "id": "H02",
+   "sc_folder": "sc02",
+   "scene": "07",
+   "scene_title": "The Hunter King",
+   "start": 79.0,
+   "end": 84.0,
+   "dur": 5.0,
+   "shot_type": "medium",
+   "camera_move": "tracking alongside",
+   "lens_mm": 50,
+   "set": "forest_road",
+   "chars": [
+    "dushmanta"
+   ],
+   "action": "@dushmanta mounts his chariot 'of winged speed' and drives into the forest, bow in hand, the rattle of the wheels filling the air.",
+   "sound": "Chariot wheels on stony earth, hooves, the king's short breath, wind.",
+   "dialogue": []
+  },
+  {
+   "id": "H03",
+   "sc_folder": "sc02",
+   "scene": "07",
+   "scene_title": "The Hunter King",
+   "start": 84.0,
+   "end": 90.0,
+   "dur": 6.0,
+   "shot_type": "establishing_wide",
+   "camera_move": "slow push-in",
+   "lens_mm": 24,
+   "set": "forest_road",
+   "chars": [],
+   "action": "The chariot crosses a vast waterless forest of vilwa, arka, khadira, wood-apple and dhava trees, its ground strewn with stone blocks fallen from the cliffs.",
+   "sound": "Wind over dry stone, far hooves, cicadas.",
+   "dialogue": []
+  },
+  {
+   "id": "H04",
+   "sc_folder": "sc02",
+   "scene": "07",
+   "scene_title": "The Hunter King",
+   "start": 90.0,
+   "end": 97.0,
+   "dur": 7.0,
+   "shot_type": "action",
+   "camera_move": "whip pan",
+   "lens_mm": 35,
+   "set": "forest_road",
+   "chars": [
+    "dushmanta"
+   ],
+   "action": "@dushmanta and his warriors 'agitate the forest': arrows fly, lions desert it, herds without leaders flee crying in all directions, wild elephants run with trunks raised.",
+   "sound": "Bowstring snaps, arrows hiss, animal cries, elephant trumpet, hooves, then wind. No impact sounds.",
+   "dialogue": []
+  },
+  {
+   "id": "H05",
+   "sc_folder": "sc02",
+   "scene": "08",
+   "scene_title": "Kanwa's Hermitage",
+   "start": 97.0,
+   "end": 103.0,
+   "dur": 6.0,
+   "shot_type": "establishing_wide",
+   "camera_move": "slow push-in",
+   "lens_mm": 24,
+   "set": "hermitage",
+   "chars": [],
+   "action": "Past a herbless desert, hungry and thirsty, the king comes on another forest: every tree in bloom, soft green grass, bees, kokila song, flowers raining down in the breeze.",
+   "sound": "Wind drops; kokila and bees rise; leaves stir.",
+   "dialogue": []
+  },
+  {
+   "id": "H06",
+   "sc_folder": "sc02",
+   "scene": "08",
+   "scene_title": "Kanwa's Hermitage",
+   "start": 103.0,
+   "end": 109.0,
+   "dur": 6.0,
+   "shot_type": "water",
+   "camera_move": "slow lateral track",
+   "lens_mm": 35,
+   "set": "river_bank",
+   "chars": [],
+   "action": "The sacred, transparent Malini flows past the hermitage: water-fowl and chakravaka on its bosom, deer on its banks, the sacred fire burning among the trees.",
+   "sound": "River over stones, water-fowl, a far Saman chant, fire crackle.",
+   "dialogue": []
+  },
+  {
+   "id": "H07",
+   "sc_folder": "sc02",
+   "scene": "08",
+   "scene_title": "Kanwa's Hermitage",
+   "start": 109.0,
+   "end": 116.0,
+   "dur": 7.0,
+   "shot_type": "medium",
+   "camera_move": "locked",
+   "lens_mm": 50,
+   "set": "hermitage",
+   "chars": [
+    "dushmanta"
+   ],
+   "action": "At the entrance of the forest @dushmanta halts his army and says: 'Stay ye here until my return.' He lays aside the signs of royalty: circlet, bow and quiver go to an attendant.",
+   "sound": "Horses shifting, a banner snapping, then birdsong as he turns away.",
+   "dialogue": [
+    {
+     "in": 109.3,
+     "out": 114.0,
+     "who": "dushmanta",
+     "text": "I shall go to behold the mighty ascetic of Kasyapa's race. Stay ye here until my return!"
+    }
+   ]
+  },
+  {
+   "id": "H08",
+   "sc_folder": "sc02",
+   "scene": "08",
+   "scene_title": "Kanwa's Hermitage",
+   "start": 116.0,
+   "end": 123.0,
+   "dur": 7.0,
+   "shot_type": "wide",
+   "camera_move": "steadicam follow",
+   "lens_mm": 35,
+   "set": "hermitage",
+   "chars": [
+    "dushmanta"
+   ],
+   "action": "With only his minister and priest, @dushmanta walks through the asylum: Rik hymns, Saman songs, Brahmanas at japa and homa; they offer him seats of grass with respect, and he feels he is in the region of Brahman.",
+   "sound": "Layered Vedic chant (Rik, Saman) as a soft bed, fire crackle, bees.",
+   "dialogue": []
+  },
+  {
+   "id": "H09",
+   "sc_folder": "sc02",
+   "scene": "09",
+   "scene_title": "The Maiden",
+   "start": 123.0,
+   "end": 128.0,
+   "dur": 5.0,
+   "shot_type": "wide",
+   "camera_move": "locked",
+   "lens_mm": 28,
+   "set": "hermitage",
+   "chars": [
+    "dushmanta"
+   ],
+   "action": "Leaving even his minister and priest at the entrance, @dushmanta enters Kanwa's own abode alone, finds it empty and calls out: 'What ho, who is here?' His voice echoes back.",
+   "sound": "His call and its echo, then birds and the river.",
+   "dialogue": [
+    {
+     "in": 125.0,
+     "out": 126.3,
+     "who": "dushmanta",
+     "text": "What ho! Who is here?"
+    }
+   ]
+  },
+  {
+   "id": "H10",
+   "sc_folder": "sc02",
+   "scene": "09",
+   "scene_title": "The Maiden",
+   "start": 128.0,
+   "end": 134.0,
+   "dur": 6.0,
+   "shot_type": "medium",
+   "camera_move": "slow push-in",
+   "lens_mm": 50,
+   "set": "hermitage",
+   "chars": [
+    "shakuntala",
+    "dushmanta"
+   ],
+   "action": "From the Rishi's abode comes a maiden 'beautiful as Sri, dressed as an ascetic's daughter'. @shakuntala welcomes the guest: a seat, water for his feet, arghya; she asks after his health and says: 'What must be done, O king? I await your commands.'",
+   "sound": "Her bare feet on packed earth, water poured into a wooden bowl, her calm voice.",
+   "dialogue": [
+    {
+     "in": 131.0,
+     "out": 133.9,
+     "who": "shakuntala",
+     "text": "What must be done, O king? I await your commands."
+    }
+   ]
+  },
+  {
+   "id": "H11",
+   "sc_folder": "sc02",
+   "scene": "09",
+   "scene_title": "The Maiden",
+   "start": 134.0,
+   "end": 143.0,
+   "dur": 9.0,
+   "shot_type": "two_shot",
+   "camera_move": "locked",
+   "lens_mm": 40,
+   "set": "hermitage",
+   "chars": [
+    "dushmanta",
+    "shakuntala"
+   ],
+   "action": "@dushmanta asks where the Rishi Kanwa has gone; @shakuntala answers that her father has gone to fetch fruit and will return in a moment.",
+   "sound": "Birdsong, the river, both voices.",
+   "dialogue": [
+    {
+     "in": 134.3,
+     "out": 137.8,
+     "who": "dushmanta",
+     "text": ""
+    },
+    {
+     "in": 138.2,
+     "out": 142.6,
+     "who": "shakuntala",
+     "text": ""
+    }
+   ]
+  },
+  {
+   "id": "H12",
+   "sc_folder": "sc02",
+   "scene": "09",
+   "scene_title": "The Maiden",
+   "start": 143.0,
+   "end": 148.0,
+   "dur": 5.0,
+   "shot_type": "hero_closeup",
+   "camera_move": "locked",
+   "lens_mm": 85,
+   "set": "hermitage",
+   "chars": [
+    "dushmanta"
+   ],
+   "action": "@dushmanta, seeing her beauty and humility, asks who she is and whose daughter, and tells her that at the first glance she has stolen his heart.",
+   "sound": "River, a kokila call, his voice low.",
+   "dialogue": [
+    {
+     "in": 143.4,
+     "out": 147.6,
+     "who": "dushmanta",
+     "text": "Who art thou, and whose daughter? At the very first glance thou hast stolen my heart."
+    }
+   ]
+  },
+  {
+   "id": "H13",
+   "sc_folder": "sc02",
+   "scene": "09",
+   "scene_title": "The Maiden",
+   "start": 148.0,
+   "end": 157.0,
+   "dur": 9.0,
+   "shot_type": "two_shot",
+   "camera_move": "slow push-in",
+   "lens_mm": 50,
+   "set": "hermitage",
+   "chars": [
+    "shakuntala",
+    "dushmanta"
+   ],
+   "action": "@shakuntala smiles: she is the daughter of Kanwa. @dushmanta doubts it, for Kanwa keeps a vow of celibacy. She begins: 'Hear, O king, how I became the daughter of the Muni.'",
+   "sound": "Both voices; the river; a held drone enters on her last words.",
+   "dialogue": [
+    {
+     "in": 148.2,
+     "out": 150.8,
+     "who": "shakuntala",
+     "text": ""
+    },
+    {
+     "in": 151.0,
+     "out": 154.3,
+     "who": "dushmanta",
+     "text": ""
+    },
+    {
+     "in": 154.6,
+     "out": 156.8,
+     "who": "shakuntala",
+     "text": ""
+    }
+   ]
+  },
+  {
+   "id": "V01",
+   "sc_folder": "sc03",
+   "scene": "10",
+   "scene_title": "Menaka and Viswamitra",
+   "start": 157.0,
+   "end": 162.0,
+   "dur": 5.0,
+   "shot_type": "sky",
+   "camera_move": "slow tilt up",
+   "lens_mm": 24,
+   "set": "sky",
+   "chars": [],
+   "action": "Viswamitra's penance burns so fiercely that Indra, king of the gods, fears he will be hurled from his seat in heaven.",
+   "sound": "Low rumble, a hot wind, a single deep drum.",
+   "dialogue": []
+  },
+  {
+   "id": "V02",
+   "sc_folder": "sc03",
+   "scene": "10",
+   "scene_title": "Menaka and Viswamitra",
+   "start": 162.0,
+   "end": 168.0,
+   "dur": 6.0,
+   "shot_type": "sacred",
+   "camera_move": "locked",
+   "lens_mm": 35,
+   "set": "river_bank",
+   "chars": [
+    "viswamitra"
+   ],
+   "action": "@viswamitra sits in the austerest penance, 'like unto the Sun in splendour', having burnt away all his sins, a blazing fire around his still body.",
+   "sound": "A low roar like a furnace under a drone; no other sound.",
+   "dialogue": []
+  },
+  {
+   "id": "V03",
+   "sc_folder": "sc03",
+   "scene": "10",
+   "scene_title": "Menaka and Viswamitra",
+   "start": 168.0,
+   "end": 174.0,
+   "dur": 6.0,
+   "shot_type": "medium",
+   "camera_move": "slow arc",
+   "lens_mm": 50,
+   "set": "river_bank",
+   "chars": [
+    "menaka",
+    "viswamitra"
+   ],
+   "action": "@menaka enters the retreat, salutes the Rishi and begins to play before him; at Indra's command the wind god snatches her moon-white veil and she runs to catch it.",
+   "sound": "A rising gust, silk flutter, one faint anklet chime, bare feet on moss, a single flute phrase.",
+   "dialogue": []
+  },
+  {
+   "id": "V04",
+   "sc_folder": "sc03",
+   "scene": "10",
+   "scene_title": "Menaka and Viswamitra",
+   "start": 174.0,
+   "end": 179.0,
+   "dur": 5.0,
+   "shot_type": "hero_closeup",
+   "camera_move": "slow push-in",
+   "lens_mm": 85,
+   "set": "river_bank",
+   "chars": [
+    "viswamitra"
+   ],
+   "action": "@viswamitra opens his eyes and sees her; the fire of his penance gutters out.",
+   "sound": "The furnace roar dies to silence; one long exhale.",
+   "dialogue": []
+  },
+  {
+   "id": "V05",
+   "sc_folder": "sc03",
+   "scene": "10",
+   "scene_title": "Menaka and Viswamitra",
+   "start": 179.0,
+   "end": 184.0,
+   "dur": 5.0,
+   "shot_type": "establishing_wide",
+   "camera_move": "locked",
+   "lens_mm": 24,
+   "set": "river_bank",
+   "chars": [],
+   "action": "They pass a long time together 'as if it were only a single day': seasons turn over the grove in a valley of Himavat.",
+   "sound": "Wind through seasons: birdsong, rain, dry leaves, cold wind, then a baby's first cry far off.",
+   "dialogue": []
+  },
+  {
+   "id": "V06",
+   "sc_folder": "sc03",
+   "scene": "10",
+   "scene_title": "Menaka and Viswamitra",
+   "start": 184.0,
+   "end": 190.0,
+   "dur": 6.0,
+   "shot_type": "medium",
+   "camera_move": "locked",
+   "lens_mm": 50,
+   "set": "river_bank",
+   "chars": [
+    "menaka"
+   ],
+   "action": "On the bank of the Malini @menaka lays down her newborn daughter and goes away into the air.",
+   "sound": "River close by; a soft shimmer; then only water.",
+   "dialogue": []
+  },
+  {
+   "id": "V07",
+   "sc_folder": "sc03",
+   "scene": "11",
+   "scene_title": "Guarded by Birds",
+   "start": 190.0,
+   "end": 196.0,
+   "dur": 6.0,
+   "shot_type": "wide",
+   "camera_move": "slow crane down",
+   "lens_mm": 28,
+   "set": "river_bank",
+   "chars": [],
+   "action": "In a wilderness full of lions and tigers, vultures sit around the newborn to protect her; no beast takes her life.",
+   "sound": "Wingbeats, a low growl that fades, the river, the baby's breath.",
+   "dialogue": []
+  },
+  {
+   "id": "V08",
+   "sc_folder": "sc03",
+   "scene": "11",
+   "scene_title": "Guarded by Birds",
+   "start": 196.0,
+   "end": 202.0,
+   "dur": 6.0,
+   "shot_type": "medium",
+   "camera_move": "slow push-in",
+   "lens_mm": 40,
+   "set": "river_bank",
+   "chars": [
+    "kanwa"
+   ],
+   "action": "@kanwa comes to the river for his ablution, sees the infant in the ring of vultures, and lifts her; the birds rise and leave.",
+   "sound": "Water dripping, wingbeats rising and fading, his soft breath.",
+   "dialogue": []
+  },
+  {
+   "id": "V09",
+   "sc_folder": "sc03",
+   "scene": "11",
+   "scene_title": "Guarded by Birds",
+   "start": 202.0,
+   "end": 207.0,
+   "dur": 5.0,
+   "shot_type": "hero_closeup",
+   "camera_move": "locked",
+   "lens_mm": 85,
+   "set": "river_bank",
+   "chars": [
+    "kanwa"
+   ],
+   "action": "@kanwa names her Shakuntala, 'bird-protected', because the shakunta birds guarded her.",
+   "sound": "His voice, the river, one last wingbeat far away.",
+   "dialogue": [
+    {
+     "in": 202.5,
+     "out": 206.2,
+     "who": "kanwa",
+     "text": "Because she was guarded in the wilderness by Sakuntas, she shall be named Sakuntala."
+    }
+   ]
+  },
+  {
+   "id": "V10",
+   "sc_folder": "sc03",
+   "scene": "11",
+   "scene_title": "Guarded by Birds",
+   "start": 207.0,
+   "end": 212.0,
+   "dur": 5.0,
+   "shot_type": "hero_closeup",
+   "camera_move": "locked",
+   "lens_mm": 85,
+   "set": "hermitage",
+   "chars": [
+    "shakuntala"
+   ],
+   "action": "Back in the present, @shakuntala ends her story: not knowing her real father, she regards Kanwa as her father.",
+   "sound": "Present-day birds and river return under her voice.",
+   "dialogue": [
+    {
+     "in": 207.4,
+     "out": 211.4,
+     "who": "shakuntala",
+     "text": "Not knowing my real father, I regard Kanwa as my father."
+    }
+   ]
+  },
+  {
+   "id": "V11",
+   "sc_folder": "sc03",
+   "scene": "12",
+   "scene_title": "The Promise",
+   "start": 212.0,
+   "end": 222.0,
+   "dur": 10.0,
+   "shot_type": "two_shot",
+   "camera_move": "slow push-in",
+   "lens_mm": 50,
+   "set": "hermitage",
+   "chars": [
+    "dushmanta",
+    "shakuntala"
+   ],
+   "action": "@dushmanta asks her to be his wife by the Gandharva form, the union of free choice. She asks him to wait for her father; he answers that by the ordinance she may bestow herself.",
+   "sound": "Both voices, the river, bees.",
+   "dialogue": [
+    {
+     "in": 212.2,
+     "out": 214.8,
+     "who": "dushmanta",
+     "text": ""
+    },
+    {
+     "in": 215.2,
+     "out": 218.6,
+     "who": "shakuntala",
+     "text": ""
+    },
+    {
+     "in": 219.0,
+     "out": 221.6,
+     "who": "dushmanta",
+     "text": ""
+    }
+   ]
+  },
+  {
+   "id": "V12",
+   "sc_folder": "sc03",
+   "scene": "12",
+   "scene_title": "The Promise",
+   "start": 222.0,
+   "end": 229.0,
+   "dur": 7.0,
+   "shot_type": "hero_closeup",
+   "camera_move": "locked",
+   "lens_mm": 85,
+   "set": "hermitage",
+   "chars": [
+    "shakuntala"
+   ],
+   "action": "@shakuntala sets her terms: the son born of her shall be his heir-apparent. This is her fixed resolve.",
+   "sound": "Her voice; the river; one gust through the leaves.",
+   "dialogue": [
+    {
+     "in": 222.4,
+     "out": 228.4,
+     "who": "shakuntala",
+     "text": "Promise truly: the son that shall be begotten on me shall become thy heir-apparent. This, O king, is my fixed resolve."
+    }
+   ]
+  },
+  {
+   "id": "V13",
+   "sc_folder": "sc03",
+   "scene": "12",
+   "scene_title": "The Promise",
+   "start": 229.0,
+   "end": 234.0,
+   "dur": 5.0,
+   "shot_type": "hero_closeup",
+   "camera_move": "locked",
+   "lens_mm": 85,
+   "set": "hermitage",
+   "chars": [
+    "dushmanta"
+   ],
+   "action": "Without taking time to consider, @dushmanta agrees: 'Let it be so', and promises to take her to his capital.",
+   "sound": "His voice; a bird call.",
+   "dialogue": [
+    {
+     "in": 229.3,
+     "out": 233.2,
+     "who": "dushmanta",
+     "text": "Let it be so. I will take thee with me to my capital. I tell thee truly."
+    }
+   ]
+  },
+  {
+   "id": "V14",
+   "sc_folder": "sc03",
+   "scene": "12",
+   "scene_title": "The Promise",
+   "start": 234.0,
+   "end": 240.0,
+   "dur": 6.0,
+   "shot_type": "wide",
+   "camera_move": "locked",
+   "lens_mm": 35,
+   "set": "hermitage",
+   "chars": [
+    "dushmanta",
+    "shakuntala"
+   ],
+   "action": "Married by the Gandharva rite (off screen), @dushmanta leaves, promising to send his four-fold army as her escort; walking away he wonders what Kanwa will say.",
+   "sound": "His voice from a distance, footsteps on flowers, then the river.",
+   "dialogue": [
+    {
+     "in": 234.2,
+     "out": 237.8,
+     "who": "dushmanta",
+     "text": "I shall send thee my troops of four classes for thy escort, and take thee to my capital."
+    }
+   ]
+  },
+  {
+   "id": "V15",
+   "sc_folder": "sc03",
+   "scene": "12",
+   "scene_title": "The Promise",
+   "start": 240.0,
+   "end": 248.0,
+   "dur": 8.0,
+   "shot_type": "medium",
+   "camera_move": "locked",
+   "lens_mm": 50,
+   "set": "hermitage",
+   "chars": [
+    "kanwa",
+    "shakuntala"
+   ],
+   "action": "The moment the king has left, @kanwa returns with fruit. @shakuntala, ashamed, does not go out to meet him; he knows all by his inner sight, is pleased, and blesses her.",
+   "sound": "Fruit basket set down, his warm voice, the sacred fire.",
+   "dialogue": [
+    {
+     "in": 242.2,
+     "out": 247.6,
+     "who": "kanwa",
+     "text": "What thou hast done today has not destroyed thy virtue. The son born of thee shall be mighty and illustrious in this world."
+    }
+   ]
+  },
+  {
+   "id": "V16",
+   "sc_folder": "sc03",
+   "scene": "12",
+   "scene_title": "The Promise",
+   "start": 248.0,
+   "end": 254.0,
+   "dur": 6.0,
+   "shot_type": "two_shot",
+   "camera_move": "locked",
+   "lens_mm": 50,
+   "set": "hermitage",
+   "chars": [
+    "shakuntala",
+    "kanwa"
+   ],
+   "action": "@shakuntala washes her tired father's feet, sets his fruit in order, and asks a boon: that the Paurava kings may ever be virtuous and never lose their thrones.",
+   "sound": "Water poured, her soft voice, evening birds.",
+   "dialogue": [
+    {
+     "in": 251.0,
+     "out": 253.8,
+     "who": "shakuntala",
+     "text": "Grant that the Paurava kings may ever be virtuous, and never be deprived of their thrones."
+    }
+   ]
+  },
+  {
+   "id": "V17",
+   "sc_folder": "sc03",
+   "scene": "13",
+   "scene_title": "The Boy Who Tamed Lions",
+   "start": 254.0,
+   "end": 261.0,
+   "dur": 7.0,
+   "shot_type": "action",
+   "camera_move": "tracking",
+   "lens_mm": 24,
+   "set": "hermitage",
+   "chars": [
+    "bharata_boy"
+   ],
+   "action": "At six years old the boy seizes lions, tigers, bears, buffaloes and elephants and binds them to the trees around the asylum; he rides some and chases others in play.",
+   "sound": "Lion's paws, a huff and growl, the boy's laugh, tethered elephant trumpet.",
+   "dialogue": []
+  },
+  {
+   "id": "V18",
+   "sc_folder": "sc03",
+   "scene": "13",
+   "scene_title": "The Boy Who Tamed Lions",
+   "start": 261.0,
+   "end": 266.0,
+   "dur": 5.0,
+   "shot_type": "medium",
+   "camera_move": "locked",
+   "lens_mm": 50,
+   "set": "hermitage",
+   "chars": [
+    "bharata_boy",
+    "kanwa"
+   ],
+   "action": "The dwellers of the asylum name him Sarvadamana, 'the subduer of all'; @kanwa watches the boy's deeds.",
+   "sound": "Voices saying 'Sarvadamana', the tiger's slow breath, fire crackle.",
+   "dialogue": [
+    {
+     "in": 261.3,
+     "out": 264.0,
+     "who": "the",
+     "text": "Let him be called Sarvadamana, the subduer of all."
+    }
+   ]
+  },
+  {
+   "id": "V19",
+   "sc_folder": "sc03",
+   "scene": "13",
+   "scene_title": "The Boy Who Tamed Lions",
+   "start": 266.0,
+   "end": 272.0,
+   "dur": 6.0,
+   "shot_type": "two_shot",
+   "camera_move": "slow push-in",
+   "lens_mm": 50,
+   "set": "hermitage",
+   "chars": [
+    "kanwa",
+    "shakuntala",
+    "bharata_boy"
+   ],
+   "action": "@kanwa tells @shakuntala the time has come for the boy's installation as heir-apparent, and commands his disciples to take her and her son to her husband's house.",
+   "sound": "Kanwa's calm voice; the boy's restless feet; birds.",
+   "dialogue": [
+    {
+     "in": 266.4,
+     "out": 271.6,
+     "who": "kanwa",
+     "text": "Bear ye without delay this Sakuntala with her son from this abode to that of her husband."
+    }
+   ]
+  },
+  {
+   "id": "V20",
+   "sc_folder": "sc03",
+   "scene": "13",
+   "scene_title": "The Boy Who Tamed Lions",
+   "start": 272.0,
+   "end": 278.0,
+   "dur": 6.0,
+   "shot_type": "establishing_wide",
+   "camera_move": "slow pull-back",
+   "lens_mm": 24,
+   "set": "forest_road",
+   "chars": [
+    "shakuntala",
+    "bharata_boy"
+   ],
+   "action": "With Kanwa's disciples ahead of them, @shakuntala and her son leave the woods for the city named after an elephant.",
+   "sound": "Wind, footsteps on dust, a far city bell.",
+   "dialogue": []
+  },
+  {
+   "id": "V21",
+   "sc_folder": "sc03",
+   "scene": "14",
+   "scene_title": "The King Who Forgot",
+   "start": 278.0,
+   "end": 283.0,
+   "dur": 5.0,
+   "shot_type": "crowd",
+   "camera_move": "slow push-in",
+   "lens_mm": 24,
+   "set": "court_hall",
+   "chars": [
+    "shakuntala",
+    "bharata_boy",
+    "dushmanta"
+   ],
+   "action": "In the king's court the disciples introduce her and go back to the asylum; @shakuntala worships the king according to form.",
+   "sound": "Court murmur dropping to silence, lamp flames, the disciples' footsteps fading.",
+   "dialogue": []
+  },
+  {
+   "id": "V22",
+   "sc_folder": "sc03",
+   "scene": "14",
+   "scene_title": "The King Who Forgot",
+   "start": 283.0,
+   "end": 289.0,
+   "dur": 6.0,
+   "shot_type": "medium",
+   "camera_move": "locked",
+   "lens_mm": 50,
+   "set": "court_hall",
+   "chars": [
+    "shakuntala",
+    "bharata_boy"
+   ],
+   "action": "@shakuntala presents the boy: 'This is thy son, O king. Let him be installed as thy heir-apparent.' (Shakuntala line 1)",
+   "sound": "Her voice alone; lamp flames.",
+   "dialogue": [
+    {
+     "in": 283.6,
+     "out": 288.0,
+     "who": "shakuntala",
+     "text": "This is thy son, O king! Let him be installed as thy heir-apparent."
+    }
+   ]
+  },
+  {
+   "id": "V23",
+   "sc_folder": "sc03",
+   "scene": "14",
+   "scene_title": "The King Who Forgot",
+   "start": 289.0,
+   "end": 294.0,
+   "dur": 5.0,
+   "shot_type": "hero_closeup",
+   "camera_move": "locked",
+   "lens_mm": 85,
+   "set": "court_hall",
+   "chars": [
+    "dushmanta"
+   ],
+   "action": "@dushmanta, remembering everything, says he remembers nothing: 'Who art thou? Go or stay or do as thou pleasest.'",
+   "sound": "His cold, level voice; a lamp gutters.",
+   "dialogue": [
+    {
+     "in": 290.0,
+     "out": 293.8,
+     "who": "dushmanta",
+     "text": "I do not remember anything. Who art thou? Go or stay or do as thou pleasest."
+    }
+   ]
+  },
+  {
+   "id": "V24",
+   "sc_folder": "sc03",
+   "scene": "14",
+   "scene_title": "The King Who Forgot",
+   "start": 294.0,
+   "end": 298.0,
+   "dur": 4.0,
+   "shot_type": "hero_closeup",
+   "camera_move": "locked",
+   "lens_mm": 85,
+   "set": "court_hall",
+   "chars": [
+    "shakuntala"
+   ],
+   "action": "@shakuntala stands for a moment like a wooden post; her eyes redden like copper and her lips quiver, and she masters the fire of her wrath.",
+   "sound": "Silence; one controlled breath.",
+   "dialogue": []
+  },
+  {
+   "id": "V25",
+   "sc_folder": "sc03",
+   "scene": "14",
+   "scene_title": "The King Who Forgot",
+   "start": 298.0,
+   "end": 308.0,
+   "dur": 10.0,
+   "shot_type": "hero_closeup",
+   "camera_move": "slow push-in",
+   "lens_mm": 85,
+   "set": "court_hall",
+   "chars": [
+    "shakuntala"
+   ],
+   "action": "@shakuntala: 'Knowing everything, how dost thou say that thou knowest it not? Thy heart is a witness.' (Shakuntala line 3)",
+   "sound": "Her voice; the court perfectly still.",
+   "dialogue": [
+    {
+     "in": 298.5,
+     "out": 307.4,
+     "who": "shakuntala",
+     "text": "Knowing everything, O monarch, how thou, like an inferior person, thus say that thou knowest it not? Thy heart is a witness to the truth or falsehood of this matter."
+    }
+   ]
+  },
+  {
+   "id": "V26",
+   "sc_folder": "sc03",
+   "scene": "14",
+   "scene_title": "The King Who Forgot",
+   "start": 308.0,
+   "end": 316.0,
+   "dur": 8.0,
+   "shot_type": "hero_closeup",
+   "camera_move": "locked",
+   "lens_mm": 85,
+   "set": "court_hall",
+   "chars": [
+    "shakuntala"
+   ],
+   "action": "@shakuntala: 'What sinful act did I do in some other life, that I was cast away by my parents in infancy, and am now cast away by thee?' (Shakuntala line 7)",
+   "sound": "Her voice; one lamp flame hisses.",
+   "dialogue": [
+    {
+     "in": 308.4,
+     "out": 315.4,
+     "who": "shakuntala",
+     "text": "What sinful act did I do, of old, in some other life that I was in infancy cast away by my parents and at present am cast away by thee!"
+    }
+   ]
+  },
+  {
+   "id": "V27",
+   "sc_folder": "sc03",
+   "scene": "14",
+   "scene_title": "The King Who Forgot",
+   "start": 316.0,
+   "end": 321.0,
+   "dur": 5.0,
+   "shot_type": "medium",
+   "camera_move": "locked",
+   "lens_mm": 50,
+   "set": "court_hall",
+   "chars": [
+    "dushmanta"
+   ],
+   "action": "@dushmanta insults her birth and dismisses her: 'I don't know thee. Go withersoever thou choosest.'",
+   "sound": "His voice; a minister shifts; silence after.",
+   "dialogue": [
+    {
+     "in": 316.6,
+     "out": 319.6,
+     "who": "dushmanta",
+     "text": "I don't know thee. Go withersoever thou choosest."
+    }
+   ]
+  },
+  {
+   "id": "V28",
+   "sc_folder": "sc03",
+   "scene": "14",
+   "scene_title": "The King Who Forgot",
+   "start": 321.0,
+   "end": 333.0,
+   "dur": 12.0,
+   "shot_type": "hero_closeup",
+   "camera_move": "slow push-in",
+   "lens_mm": 85,
+   "set": "court_hall",
+   "chars": [
+    "shakuntala"
+   ],
+   "action": "@shakuntala: 'Truth is God himself; Truth is the highest vow. Violate not thy pledge. This son of mine shall rule the whole Earth surrounded by the four seas.' (Shakuntala line 10)",
+   "sound": "Her voice only; the drone enters under the last sentence.",
+   "dialogue": [
+    {
+     "in": 321.4,
+     "out": 332.0,
+     "who": "shakuntala",
+     "text": "Truth is God himself; Truth is the highest vow. Therefore, violate not thy pledge, O monarch! ... this son of mine shall rule the whole Earth surrounded by the four seas."
+    }
+   ]
+  },
+  {
+   "id": "V29",
+   "sc_folder": "sc03",
+   "scene": "15",
+   "scene_title": "The Voice From Heaven",
+   "start": 333.0,
+   "end": 337.0,
+   "dur": 4.0,
+   "shot_type": "wide",
+   "camera_move": "locked",
+   "lens_mm": 35,
+   "set": "court_hall",
+   "chars": [
+    "shakuntala",
+    "bharata_boy"
+   ],
+   "action": "Having spoken, @shakuntala leaves his presence with her son.",
+   "sound": "Her footsteps and the boy's on wooden boards; the court exhales.",
+   "dialogue": []
+  },
+  {
+   "id": "V30",
+   "sc_folder": "sc03",
+   "scene": "15",
+   "scene_title": "The Voice From Heaven",
+   "start": 337.0,
+   "end": 351.0,
+   "dur": 14.0,
+   "shot_type": "sacred",
+   "camera_move": "slow crane up",
+   "lens_mm": 35,
+   "set": "court_hall",
+   "chars": [
+    "dushmanta"
+   ],
+   "action": "As soon as she has left, a voice from the sky, from no visible shape, speaks to @dushmanta among his priests and ministers: the son is his, Shakuntala has spoken the truth; cherish him, and let him be called Bharata.",
+   "sound": "The sky voice, deep and clear, neither male nor female, all other sound gone; a soft bell after.",
+   "dialogue": [
+    {
+     "in": 337.4,
+     "out": 350.6,
+     "who": "voice_from_sky",
+     "text": "The mother is but the sheath of flesh; the son sprung from the father is the father himself. Cherish thy son, O Dushmanta, and insult not Sakuntala. Sakuntala hath spoken the truth. This thy son shall be known by the name of Bharata."
+    }
+   ]
+  },
+  {
+   "id": "V31",
+   "sc_folder": "sc03",
+   "scene": "15",
+   "scene_title": "The Voice From Heaven",
+   "start": 351.0,
+   "end": 358.0,
+   "dur": 7.0,
+   "shot_type": "medium",
+   "camera_move": "locked",
+   "lens_mm": 50,
+   "set": "court_hall",
+   "chars": [
+    "dushmanta"
+   ],
+   "action": "Overjoyed, @dushmanta tells his priests and ministers that he knew the boy was his, but had he accepted him on Shakuntala's word alone, the people would have doubted the son's purity.",
+   "sound": "His voice warm now; a murmur of assent.",
+   "dialogue": [
+    {
+     "in": 351.4,
+     "out": 357.6,
+     "who": "dushmanta",
+     "text": "I myself know this one to be my son. Had I taken him on Sakuntala's words alone, my people would have been suspicious."
+    }
+   ]
+  },
+  {
+   "id": "V32",
+   "sc_folder": "sc03",
+   "scene": "15",
+   "scene_title": "The Voice From Heaven",
+   "start": 358.0,
+   "end": 363.0,
+   "dur": 5.0,
+   "shot_type": "two_shot",
+   "camera_move": "locked",
+   "lens_mm": 50,
+   "set": "court_hall",
+   "chars": [
+    "dushmanta",
+    "bharata_boy"
+   ],
+   "action": "@dushmanta takes his son with joy, smells his head and hugs him; the Brahmanas bless him and the bards applaud.",
+   "sound": "Blessings murmured, bards' voices rising, the boy's steady breath.",
+   "dialogue": []
+  },
+  {
+   "id": "V33",
+   "sc_folder": "sc03",
+   "scene": "15",
+   "scene_title": "The Voice From Heaven",
+   "start": 363.0,
+   "end": 370.0,
+   "dur": 7.0,
+   "shot_type": "two_shot",
+   "camera_move": "locked",
+   "lens_mm": 50,
+   "set": "court_hall",
+   "chars": [
+    "dushmanta",
+    "shakuntala"
+   ],
+   "action": "@dushmanta receives Shakuntala with affection: their union was private, so he was thinking how best to establish her purity.",
+   "sound": "His voice; her one exhale; distant bards.",
+   "dialogue": [
+    {
+     "in": 363.4,
+     "out": 369.4,
+     "who": "dushmanta",
+     "text": "My union with thee took place privately. Therefore I was thinking of how best to establish thy purity."
+    }
+   ]
+  },
+  {
+   "id": "V34",
+   "sc_folder": "sc03",
+   "scene": "15",
+   "scene_title": "The Voice From Heaven",
+   "start": 370.0,
+   "end": 376.0,
+   "dur": 6.0,
+   "shot_type": "sacred",
+   "camera_move": "locked",
+   "lens_mm": 35,
+   "set": "court_hall",
+   "chars": [
+    "bharata_boy",
+    "dushmanta"
+   ],
+   "action": "@dushmanta gives his son the name Bharata and formally installs him as heir-apparent.",
+   "sound": "Conch, Vedic chant, then quiet.",
+   "dialogue": []
+  },
+  {
+   "id": "V35",
+   "sc_folder": "sc03",
+   "scene": "15",
+   "scene_title": "The Voice From Heaven",
+   "start": 376.0,
+   "end": 385.0,
+   "dur": 9.0,
+   "shot_type": "wide",
+   "camera_move": "slow pull-back",
+   "lens_mm": 30,
+   "set": "vyasa_hermitage",
+   "chars": [
+    "vyasa",
+    "ganesha"
+   ],
+   "action": "Over the boy's face, @vyasa's voice: from this Bharata the race takes its name. Match cut back to the hermitage: Vyasa dictating, Ganesha writing, the lamp burning. Pull back; black.",
+   "sound": "Vyasa's VO; stylus on palm leaf; fire; crickets; silence.",
+   "dialogue": [
+    {
+     "in": 377.0,
+     "out": 383.6,
+     "who": "vyasa",
+     "text": "It is from that Bharata that the great race is named. This is the line that ends with the Kurus. (Ganguli 9333-9337 for the first sentence; the second is ours, **dramatised**)"
+    }
+   ]
+  }
+ ]
+}

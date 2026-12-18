@@ -1,0 +1,61 @@
+shot,folder,scene,scene_title,in_tc,out_tc,start_s,dur_s,shot_type,camera_move,lens_mm,set,chars,dialogue_lines,sound
+S01,sc01,01,The Poem With No Writer,00:00:00:00,00:00:06:00,0.0,6.0,establishing_wide,push_in,24,hermitage,vyasa,0,"Forest river bed, early dawn birds, faint crackle of the fire altar."
+S02,sc01,01,The Poem With No Writer,00:00:06:00,00:00:11:00,6.0,5.0,hero_closeup,locked,46,hermitage,vyasa,0,Low tanpura drone enters gently; quiet breath.
+S03,sc01,02,Brahma Comes,00:00:11:00,00:00:18:00,11.0,7.0,wide,locked,35,hermitage,brahma vyasa,0,Pure harmonic chord swells softly; footsteps on packed earth.
+S04,sc01,02,Brahma Comes,00:00:18:00,00:00:26:00,18.0,8.0,two_shot,slow_push,35,hermitage,vyasa brahma,2,Vyasa VO (lines 428-446 trimmed); brief distant ocean swell and war drum echo under the montage.
+S05,sc01,03,Think of Ganesa,00:00:26:00,00:00:31:00,26.0,5.0,medium,locked,40,hermitage,brahma vyasa,1,"Brahma VO: 'Let Ganesa be thought of, O Muni, for the purpose of writing the poem.' Single soft bell."
+S06,sc01,04,The Condition,00:00:31:00,00:00:37:00,31.0,6.0,wide,locked,35,hermitage,vyasa ganesha,1,"Deep warm conch-like resonance, subtle chime as @ganesha manifests."
+S07,sc01,04,The Condition,00:00:37:00,00:00:43:00,37.0,6.0,two_shot,locked,45,hermitage,ganesha vyasa,0,Ganesha VO & Vyasa VO (lines 471-475); low resonant 'Om' vibrates softly.
+S08,sc01,04,The Condition,00:00:43:00,00:00:48:00,43.0,5.0,insert,track,85,hermitage,ganesha,0,"Rhythmic crisp scratch of stylus on dry palm leaf, steady heartbeat pace."
+S09,sc01,04,The Condition,00:00:48:00,00:00:54:00,48.0,6.0,medium,locked,42,hermitage,ganesha,0,"Sharp ivory crack, brief 2D flash hush, then immediate steady stylus scratching resuming."
+S10,sc01,05,The Knots,00:00:54:00,00:01:00:00,54.0,6.0,two_shot,push_in,48,hermitage,vyasa ganesha,0,"Stylus scratching stops abruptly; warm silence, quiet smile-breath from Vyasa, then writing resumes."
+S11,sc01,06,The Lamp,00:01:00:00,00:01:06:00,60.0,6.0,crane,crane_up,30,hermitage,ganesha vyasa,0,Warm tanpura drone swells into a luminous harmonic chord; fire crackle.
+S12,sc01,06,The Lamp,00:01:06:00,00:01:12:00,66.0,6.0,insert,locked,90,hermitage,,0,"One deep distant temple-conch resonance, drone fades gently to stillness."
+H01,sc02,07,The Hunter King,00:01:12:00,00:01:19:00,72.0,7.0,establishing_wide,slow crane down,24,city_gate,dushmanta,0,"Conchs, drums, chariot wheels, elephant calls, horses, a far cheer from the terraces."
+H02,sc02,07,The Hunter King,00:01:19:00,00:01:24:00,79.0,5.0,medium,tracking alongside,50,forest_road,dushmanta,0,"Chariot wheels on stony earth, hooves, the king's short breath, wind."
+H03,sc02,07,The Hunter King,00:01:24:00,00:01:30:00,84.0,6.0,establishing_wide,slow push-in,24,forest_road,,0,"Wind over dry stone, far hooves, cicadas."
+H04,sc02,07,The Hunter King,00:01:30:00,00:01:37:00,90.0,7.0,action,whip pan,35,forest_road,dushmanta,0,"Bowstring snaps, arrows hiss, animal cries, elephant trumpet, hooves, then wind. No impact sounds."
+H05,sc02,08,Kanwa's Hermitage,00:01:37:00,00:01:43:00,97.0,6.0,establishing_wide,slow push-in,24,hermitage,,0,Wind drops; kokila and bees rise; leaves stir.
+H06,sc02,08,Kanwa's Hermitage,00:01:43:00,00:01:49:00,103.0,6.0,water,slow lateral track,35,river_bank,,0,"River over stones, water-fowl, a far Saman chant, fire crackle."
+H07,sc02,08,Kanwa's Hermitage,00:01:49:00,00:01:56:00,109.0,7.0,medium,locked,50,hermitage,dushmanta,1,"Horses shifting, a banner snapping, then birdsong as he turns away."
+H08,sc02,08,Kanwa's Hermitage,00:01:56:00,00:02:03:00,116.0,7.0,wide,steadicam follow,35,hermitage,dushmanta,0,"Layered Vedic chant (Rik, Saman) as a soft bed, fire crackle, bees."
+H09,sc02,09,The Maiden,00:02:03:00,00:02:08:00,123.0,5.0,wide,locked,28,hermitage,dushmanta,1,"His call and its echo, then birds and the river."
+H10,sc02,09,The Maiden,00:02:08:00,00:02:14:00,128.0,6.0,medium,slow push-in,50,hermitage,shakuntala dushmanta,1,"Her bare feet on packed earth, water poured into a wooden bowl, her calm voice."
+H11,sc02,09,The Maiden,00:02:14:00,00:02:23:00,134.0,9.0,two_shot,locked,40,hermitage,dushmanta shakuntala,2,"Birdsong, the river, both voices."
+H12,sc02,09,The Maiden,00:02:23:00,00:02:28:00,143.0,5.0,hero_closeup,locked,85,hermitage,dushmanta,1,"River, a kokila call, his voice low."
+H13,sc02,09,The Maiden,00:02:28:00,00:02:37:00,148.0,9.0,two_shot,slow push-in,50,hermitage,shakuntala dushmanta,3,Both voices; the river; a held drone enters on her last words.
+V01,sc03,10,Menaka and Viswamitra,00:02:37:00,00:02:42:00,157.0,5.0,sky,slow tilt up,24,sky,,0,"Low rumble, a hot wind, a single deep drum."
+V02,sc03,10,Menaka and Viswamitra,00:02:42:00,00:02:48:00,162.0,6.0,sacred,locked,35,river_bank,viswamitra,0,A low roar like a furnace under a drone; no other sound.
+V03,sc03,10,Menaka and Viswamitra,00:02:48:00,00:02:54:00,168.0,6.0,medium,slow arc,50,river_bank,menaka viswamitra,0,"A rising gust, silk flutter, one faint anklet chime, bare feet on moss, a single flute phrase."
+V04,sc03,10,Menaka and Viswamitra,00:02:54:00,00:02:59:00,174.0,5.0,hero_closeup,slow push-in,85,river_bank,viswamitra,0,The furnace roar dies to silence; one long exhale.
+V05,sc03,10,Menaka and Viswamitra,00:02:59:00,00:03:04:00,179.0,5.0,establishing_wide,locked,24,river_bank,,0,"Wind through seasons: birdsong, rain, dry leaves, cold wind, then a baby's first cry far off."
+V06,sc03,10,Menaka and Viswamitra,00:03:04:00,00:03:10:00,184.0,6.0,medium,locked,50,river_bank,menaka,0,River close by; a soft shimmer; then only water.
+V07,sc03,11,Guarded by Birds,00:03:10:00,00:03:16:00,190.0,6.0,wide,slow crane down,28,river_bank,,0,"Wingbeats, a low growl that fades, the river, the baby's breath."
+V08,sc03,11,Guarded by Birds,00:03:16:00,00:03:22:00,196.0,6.0,medium,slow push-in,40,river_bank,kanwa,0,"Water dripping, wingbeats rising and fading, his soft breath."
+V09,sc03,11,Guarded by Birds,00:03:22:00,00:03:27:00,202.0,5.0,hero_closeup,locked,85,river_bank,kanwa,1,"His voice, the river, one last wingbeat far away."
+V10,sc03,11,Guarded by Birds,00:03:27:00,00:03:32:00,207.0,5.0,hero_closeup,locked,85,hermitage,shakuntala,1,Present-day birds and river return under her voice.
+V11,sc03,12,The Promise,00:03:32:00,00:03:42:00,212.0,10.0,two_shot,slow push-in,50,hermitage,dushmanta shakuntala,3,"Both voices, the river, bees."
+V12,sc03,12,The Promise,00:03:42:00,00:03:49:00,222.0,7.0,hero_closeup,locked,85,hermitage,shakuntala,1,Her voice; the river; one gust through the leaves.
+V13,sc03,12,The Promise,00:03:49:00,00:03:54:00,229.0,5.0,hero_closeup,locked,85,hermitage,dushmanta,1,His voice; a bird call.
+V14,sc03,12,The Promise,00:03:54:00,00:04:00:00,234.0,6.0,wide,locked,35,hermitage,dushmanta shakuntala,1,"His voice from a distance, footsteps on flowers, then the river."
+V15,sc03,12,The Promise,00:04:00:00,00:04:08:00,240.0,8.0,medium,locked,50,hermitage,kanwa shakuntala,1,"Fruit basket set down, his warm voice, the sacred fire."
+V16,sc03,12,The Promise,00:04:08:00,00:04:14:00,248.0,6.0,two_shot,locked,50,hermitage,shakuntala kanwa,1,"Water poured, her soft voice, evening birds."
+V17,sc03,13,The Boy Who Tamed Lions,00:04:14:00,00:04:21:00,254.0,7.0,action,tracking,24,hermitage,bharata_boy,0,"Lion's paws, a huff and growl, the boy's laugh, tethered elephant trumpet."
+V18,sc03,13,The Boy Who Tamed Lions,00:04:21:00,00:04:26:00,261.0,5.0,medium,locked,50,hermitage,bharata_boy kanwa,1,"Voices saying 'Sarvadamana', the tiger's slow breath, fire crackle."
+V19,sc03,13,The Boy Who Tamed Lions,00:04:26:00,00:04:32:00,266.0,6.0,two_shot,slow push-in,50,hermitage,kanwa shakuntala bharata_boy,1,Kanwa's calm voice; the boy's restless feet; birds.
+V20,sc03,13,The Boy Who Tamed Lions,00:04:32:00,00:04:38:00,272.0,6.0,establishing_wide,slow pull-back,24,forest_road,shakuntala bharata_boy,0,"Wind, footsteps on dust, a far city bell."
+V21,sc03,14,The King Who Forgot,00:04:38:00,00:04:43:00,278.0,5.0,crowd,slow push-in,24,court_hall,shakuntala bharata_boy dushmanta,0,"Court murmur dropping to silence, lamp flames, the disciples' footsteps fading."
+V22,sc03,14,The King Who Forgot,00:04:43:00,00:04:49:00,283.0,6.0,medium,locked,50,court_hall,shakuntala bharata_boy,1,Her voice alone; lamp flames.
+V23,sc03,14,The King Who Forgot,00:04:49:00,00:04:54:00,289.0,5.0,hero_closeup,locked,85,court_hall,dushmanta,1,"His cold, level voice; a lamp gutters."
+V24,sc03,14,The King Who Forgot,00:04:54:00,00:04:58:00,294.0,4.0,hero_closeup,locked,85,court_hall,shakuntala,0,Silence; one controlled breath.
+V25,sc03,14,The King Who Forgot,00:04:58:00,00:05:08:00,298.0,10.0,hero_closeup,slow push-in,85,court_hall,shakuntala,1,Her voice; the court perfectly still.
+V26,sc03,14,The King Who Forgot,00:05:08:00,00:05:16:00,308.0,8.0,hero_closeup,locked,85,court_hall,shakuntala,1,Her voice; one lamp flame hisses.
+V27,sc03,14,The King Who Forgot,00:05:16:00,00:05:21:00,316.0,5.0,medium,locked,50,court_hall,dushmanta,1,His voice; a minister shifts; silence after.
+V28,sc03,14,The King Who Forgot,00:05:21:00,00:05:33:00,321.0,12.0,hero_closeup,slow push-in,85,court_hall,shakuntala,1,Her voice only; the drone enters under the last sentence.
+V29,sc03,15,The Voice From Heaven,00:05:33:00,00:05:37:00,333.0,4.0,wide,locked,35,court_hall,shakuntala bharata_boy,0,Her footsteps and the boy's on wooden boards; the court exhales.
+V30,sc03,15,The Voice From Heaven,00:05:37:00,00:05:51:00,337.0,14.0,sacred,slow crane up,35,court_hall,dushmanta,1,"The sky voice, deep and clear, neither male nor female, all other sound gone; a soft bell after."
+V31,sc03,15,The Voice From Heaven,00:05:51:00,00:05:58:00,351.0,7.0,medium,locked,50,court_hall,dushmanta,1,His voice warm now; a murmur of assent.
+V32,sc03,15,The Voice From Heaven,00:05:58:00,00:06:03:00,358.0,5.0,two_shot,locked,50,court_hall,dushmanta bharata_boy,0,"Blessings murmured, bards' voices rising, the boy's steady breath."
+V33,sc03,15,The Voice From Heaven,00:06:03:00,00:06:10:00,363.0,7.0,two_shot,locked,50,court_hall,dushmanta shakuntala,1,His voice; her one exhale; distant bards.
+V34,sc03,15,The Voice From Heaven,00:06:10:00,00:06:16:00,370.0,6.0,sacred,locked,35,court_hall,bharata_boy dushmanta,0,"Conch, Vedic chant, then quiet."
+V35,sc03,15,The Voice From Heaven,00:06:16:00,00:06:25:00,376.0,9.0,wide,slow pull-back,30,vyasa_hermitage,vyasa ganesha,1,Vyasa's VO; stylus on palm leaf; fire; crickets; silence.

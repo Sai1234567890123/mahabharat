@@ -1,0 +1,11 @@
+{'file': 'view_0_az0.png', 'edge_px': 2561, 'fringe': -0.0537, 'hue': 'warm', 'dark_halo': False, 'result': 'PASS'}
+{'file': 'view_1_az180.png', 'edge_px': 2498, 'fringe': -0.0509, 'hue': 'warm', 'dark_halo': False, 'result': 'PASS'}
+{'file': 'view_2_az90.png', 'edge_px': 1838, 'fringe': -0.0037, 'hue': 'warm', 'dark_halo': False, 'result': 'PASS'}
+{'file': 'view_3_az-90.png', 'edge_px': 1882, 'fringe': -0.0089, 'hue': 'warm', 'dark_halo': False, 'result': 'PASS'}
+report -> C:/Users/dharm/MahabharatBuild/youtube_demos/out/052\fringe_report.csv
+Info: Saved copy as "result.blend"
+YD_SAVED
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+EXIT 0

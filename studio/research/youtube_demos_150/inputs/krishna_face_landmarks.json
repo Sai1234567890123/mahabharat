@@ -1,0 +1,16 @@
+{
+ "eyes": {
+  "x": 0.031,
+  "y": -0.093,
+  "z": 1.521
+ },
+ "mouth": {
+  "y": -0.112,
+  "z": 1.455
+ },
+ "face_box": {
+  "zmin": 1.405
+ },
+ "scale": 1.0,
+ "_note": "stand-in from the Krishna hero landmarks (study 149)"
+}

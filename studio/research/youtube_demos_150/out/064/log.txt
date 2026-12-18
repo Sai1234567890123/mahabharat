@@ -1,0 +1,20 @@
+# Hook audit: The Scribe: Vyasa, Brahma & Ganesha (first 15 s)
+
+| Shot | Start | Dur | Beat | Chars | Sound |
+|---|---|---|---|---|---|
+| S01 | 0 | 6 | hook | @vyasa | Forest river bed, early dawn birds, faint crackle of the fir |
+| S02 | 6 | 5 | setup | @vyasa | Low tanpura drone enters gently; quiet breath. |
+| S03 | 11 | 7 | accident | @brahma @vyasa | Pure harmonic chord swells softly; footsteps on packed earth |
+
+| Check | Result |
+|---|---|
+| hook beat at 0 s | PASS |
+| both rivals on screen | FAIL |
+| words (VO or text) inside window | FAIL |
+| no shot over 5 s | FAIL |
+| sound changes between shots | PASS |
+
+First words in the cut: S04 at 18 s.
+Long shots in window: S01, S03
+See hook_rules.md for options.
+

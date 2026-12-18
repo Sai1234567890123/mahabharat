@@ -1,0 +1,5 @@
+CAM=CAM FRAME=50 SAVE=1 $R 012 hero 012_nla_layer_fix/nla_layer_fix.py --bake --tools C:/Users/dharm/MahabharatBuild/youtube_demos/repo/studio/tools/blender
+SNAP=0 $R 015 shot 015_painterly_set_and_post/painterly_set_post.py --camera CAM_S01_hermitage_dawn --out @O/shot
+SNAP=0 $R 027b shot 027_card_forest_and_separation/separation_check.py --out @O --res 320x180
+SNAP=0 $R 031 shot 031_semantic_labels_and_splat_backdrop/semantic_labels.py --out @O/scene_manifest.json --usd @O/hermitage_labelled.usda
+CAM=CAM_S06_ganesha_arrives FRAME=40 $R 033 shot 033_petal_manifestation/petal_manifest.py --target KRISHNA_body --frames 1-72 --save @O/petals.blend

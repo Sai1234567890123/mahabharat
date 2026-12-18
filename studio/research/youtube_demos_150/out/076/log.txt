@@ -1,0 +1,14 @@
+[b53_compat] compositor property aliases installed
+C:\Users\dharm\MahabharatBuild\youtube_demos\src\demos\076_tunnel_dread_lamps\tunnel_dread.py:21: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m = bpy.data.materials.new(name); m.use_nodes = True
+C:\Users\dharm\MahabharatBuild\youtube_demos\src\demos\076_tunnel_dread_lamps\tunnel_dread.py:81: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+  sc.world = bpy.data.worlds.new("TunnelWorld"); sc.world.use_nodes = True
+00:04.250  render           | Saved: 'C:\Users\dharm\MahabharatBuild\youtube_demos\out\076\e06_tunnel_f120.png'
+Info: Saved as "tunnel_dread.blend"
+tunnel_dread: done -> C:/Users/dharm/MahabharatBuild/youtube_demos/out/076
+Info: Saved copy as "result.blend"
+YD_SAVED
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+EXIT 0

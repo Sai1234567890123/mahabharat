@@ -1,0 +1,14 @@
+[b53_compat] compositor property aliases installed
+C:\Users\dharm\MahabharatBuild\youtube_demos\src\demos\074_vishvarupa_reveal\vishvarupa_reveal.py:25: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m = bpy.data.materials.new(name); m.use_nodes = True
+C:\Users\dharm\MahabharatBuild\youtube_demos\src\demos\074_vishvarupa_reveal\vishvarupa_reveal.py:118: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+  sc.world = bpy.data.worlds.new("Hall"); sc.world.use_nodes = True
+00:05.078  render           | Saved: 'C:\Users\dharm\MahabharatBuild\youtube_demos\out\074\e16_12_02_f060.png'
+Info: Saved as "e16_12_02_reveal.blend"
+vishvarupa_reveal: done -> C:/Users/dharm/MahabharatBuild/youtube_demos/out/074
+Info: Saved copy as "result.blend"
+YD_SAVED
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+EXIT 0

@@ -1,0 +1,58 @@
+00:03.281  blend            | Read blend: "C:\Users\dharm\MahabharatBuild\youtube_demos\fixtures\fx_shot.blend"
+RLSP: enter __init__
+RLSP: exit __init__
+LOADED UPDATER!
+Error: LZ4 module didn't load. Unsupported OS or Python version!
+Traceback (most recent call last):
+  File "C:\Users\dharm\AppData\Roaming\Blender Foundation\Blender\5.3\scripts\addons\rokoko-studio-live-blender-1-4-4\core\login_manager.py", line 27, in <module>
+    import boto3
+ModuleNotFoundError: No module named 'boto3'
+
+
+### Loading Rokoko Studio Live for Blender...
+### Loaded Rokoko Studio Live for Blender successfully!
+
+[b53_compat] compositor property aliases installed
+00:10.172  render           | Saved: 'C:\Users\dharm\MahabharatBuild\youtube_demos\fixtures\d101_CAM_S06_ganesha_arrives_0000.png'
+00:13.359  render           | Saved: 'C:\Users\dharm\MahabharatBuild\youtube_demos\fixtures\d101_CAM_S06_ganesha_arrives_0001.png'
+00:16.515  render           | Saved: 'C:\Users\dharm\MahabharatBuild\youtube_demos\fixtures\d101_CAM_S06_ganesha_arrives_0002.png'
+00:19.703  render           | Saved: 'C:\Users\dharm\MahabharatBuild\youtube_demos\fixtures\d101_CAM_S06_ganesha_arrives_0003.png'
+00:22.922  render           | Saved: 'C:\Users\dharm\MahabharatBuild\youtube_demos\fixtures\d101_CAM_S06_ganesha_arrives_0004.png'
+00:26.172  render           | Saved: 'C:\Users\dharm\MahabharatBuild\youtube_demos\fixtures\d101_CAM_S06_ganesha_arrives_0005.png'
+00:29.406  render           | Saved: 'C:\Users\dharm\MahabharatBuild\youtube_demos\fixtures\d101_CAM_S06_ganesha_arrives_0006.png'
+00:32.640  render           | Saved: 'C:\Users\dharm\MahabharatBuild\youtube_demos\fixtures\d101_CAM_S06_ganesha_arrives_0007.png'
+00:35.859  render           | Saved: 'C:\Users\dharm\MahabharatBuild\youtube_demos\fixtures\d101_CAM_S06_ganesha_arrives_0008.png'
+00:39.109  render           | Saved: 'C:\Users\dharm\MahabharatBuild\youtube_demos\fixtures\d101_CAM_S06_ganesha_arrives_0009.png'
+00:42.344  render           | Saved: 'C:\Users\dharm\MahabharatBuild\youtube_demos\fixtures\d101_CAM_S06_ganesha_arrives_0010.png'
+00:45.562  render           | Saved: 'C:\Users\dharm\MahabharatBuild\youtube_demos\fixtures\d101_CAM_S06_ganesha_arrives_0011.png'
+00:48.797  render           | Saved: 'C:\Users\dharm\MahabharatBuild\youtube_demos\fixtures\d101_CAM_S06_ganesha_arrives_0012.png'
+00:52.031  render           | Saved: 'C:\Users\dharm\MahabharatBuild\youtube_demos\fixtures\d101_CAM_S06_ganesha_arrives_0013.png'
+00:55.265  render           | Saved: 'C:\Users\dharm\MahabharatBuild\youtube_demos\fixtures\d101_CAM_S06_ganesha_arrives_0014.png'
+00:58.484  render           | Saved: 'C:\Users\dharm\MahabharatBuild\youtube_demos\fixtures\d101_CAM_S06_ganesha_arrives_0015.png'
+01:01.719  render           | Saved: 'C:\Users\dharm\MahabharatBuild\youtube_demos\fixtures\d101_CAM_S06_ganesha_arrives_0016.png'
+01:04.969  render           | Saved: 'C:\Users\dharm\MahabharatBuild\youtube_demos\fixtures\d101_CAM_S06_ganesha_arrives_0017.png'
+01:08.203  render           | Saved: 'C:\Users\dharm\MahabharatBuild\youtube_demos\fixtures\d101_CAM_S06_ganesha_arrives_0018.png'
+01:11.453  render           | Saved: 'C:\Users\dharm\MahabharatBuild\youtube_demos\fixtures\d101_CAM_S06_ganesha_arrives_0019.png'
+D101 arrival on KRISHNA_rig at frame 1
+Info: Saved as "arrival.blend"
+Traceback (most recent call last):
+  File "C:\Program Files\Blender Foundation\Blender 5.3\5.3\scripts\modules\addon_utils.py", line 601, in disable
+    mod.unregister()
+    ~~~~~~~~~~~~~~^^
+  File "C:\Users\dharm\AppData\Roaming\Blender Foundation\Blender\5.3\scripts\addons\Expy-Kit-main\__init__.py", line 49, in unregister
+    ui.unregister_classes()
+    ~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\dharm\AppData\Roaming\Blender Foundation\Blender\5.3\scripts\addons\Expy-Kit-main\ui.py", line 1151, in unregister_classes
+    bpy.utils.unregister_class(VIEW3D_PT_EditArmPanel)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: unregister_class(...):, missing bl_rna attribute from '_RNAMeta' instance (may not be registered)
+Removed console handler from 0 loggers.
+### Unloading Rokoko Studio Live for Blender...
+### Unloaded Rokoko Studio Live for Blender successfully!
+
+Exception in module unregister(): 'C:\\Users\\dharm\\AppData\\Roaming\\Blender Foundation\\Blender\\5.3\\scripts\\addons\\Expy-Kit-main\\__init__.py'
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+scripts disabled for "C:\Users\dharm\MahabharatBuild\youtube_demos\fixtures\fx_shot.blend", skipping 'rig_ui.py'
+
+Blender quit
+EXIT 0

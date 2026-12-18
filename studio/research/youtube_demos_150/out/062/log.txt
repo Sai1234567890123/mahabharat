@@ -1,0 +1,34 @@
+[b53_compat] compositor property aliases installed
+01:03:24 | INFO: Data are loaded, start creating Blender stuff
+01:03:24 | INFO: Blender create Mesh node KRISHNA_body
+01:03:25 | INFO: Blender create Mesh node geometry_0
+01:03:25 | INFO: glTF import finished in 0.45s
+C:\Users\dharm\MahabharatBuild\youtube_demos\src\demos\062_sculpt_paint_reference_sheet\reference_sheet.py:43: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  clay = bpy.data.materials.new("REF_clay"); clay.use_nodes = True
+C:\Users\dharm\MahabharatBuild\youtube_demos\src\demos\062_sculpt_paint_reference_sheet\reference_sheet.py:46: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  black = bpy.data.materials.new("REF_black"); black.use_nodes = True
+C:\Users\dharm\MahabharatBuild\youtube_demos\src\demos\062_sculpt_paint_reference_sheet\reference_sheet.py:60: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+  world = bpy.data.worlds.new("REF_world"); sc.world = world; world.use_nodes = True
+00:06.062  render           | Saved: 'C:\Users\dharm\MahabharatBuild\youtube_demos\out\062\clay_000.png'
+00:06.484  render           | Saved: 'C:\Users\dharm\MahabharatBuild\youtube_demos\out\062\clay_045.png'
+00:06.922  render           | Saved: 'C:\Users\dharm\MahabharatBuild\youtube_demos\out\062\clay_090.png'
+00:07.359  render           | Saved: 'C:\Users\dharm\MahabharatBuild\youtube_demos\out\062\clay_135.png'
+00:07.781  render           | Saved: 'C:\Users\dharm\MahabharatBuild\youtube_demos\out\062\clay_180.png'
+00:08.203  render           | Saved: 'C:\Users\dharm\MahabharatBuild\youtube_demos\out\062\clay_225.png'
+00:08.625  render           | Saved: 'C:\Users\dharm\MahabharatBuild\youtube_demos\out\062\clay_270.png'
+00:09.047  render           | Saved: 'C:\Users\dharm\MahabharatBuild\youtube_demos\out\062\clay_315.png'
+00:09.203  render           | Saved: 'C:\Users\dharm\MahabharatBuild\youtube_demos\out\062\sil_000.png'
+00:09.609  render           | Saved: 'C:\Users\dharm\MahabharatBuild\youtube_demos\out\062\sil_045.png'
+00:10.031  render           | Saved: 'C:\Users\dharm\MahabharatBuild\youtube_demos\out\062\sil_090.png'
+00:10.453  render           | Saved: 'C:\Users\dharm\MahabharatBuild\youtube_demos\out\062\sil_135.png'
+00:10.859  render           | Saved: 'C:\Users\dharm\MahabharatBuild\youtube_demos\out\062\sil_180.png'
+00:11.266  render           | Saved: 'C:\Users\dharm\MahabharatBuild\youtube_demos\out\062\sil_225.png'
+00:11.672  render           | Saved: 'C:\Users\dharm\MahabharatBuild\youtube_demos\out\062\sil_270.png'
+00:12.094  render           | Saved: 'C:\Users\dharm\MahabharatBuild\youtube_demos\out\062\sil_315.png'
+reference sheet -> C:/Users/dharm/MahabharatBuild/youtube_demos/out/062\ref_sheet.png
+Info: Saved copy as "result.blend"
+YD_SAVED
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+EXIT 0

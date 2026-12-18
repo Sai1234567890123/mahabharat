@@ -1,0 +1,42 @@
+{
+  "rig": "KRISHNA_rig",
+  "meshes": [
+    "KRISHNA_body",
+    "KRISHNA_head"
+  ],
+  "skeleton": {
+    "deform_bones": 71,
+    "unparented_deform": [],
+    "roll_not_mirrored": [
+      "DEF-f_index.01.L",
+      "DEF-f_middle.01.L",
+      "DEF-f_ring.01.L",
+      "DEF-f_pinky.01.L",
+      "DEF-f_pinky.02.L"
+    ]
+  },
+  "skin": {
+    "KRISHNA_body": {
+      "verts": 55237,
+      "unweighted": 0,
+      "sum_not_1": 0,
+      "over_4_influences": 476
+    },
+    "KRISHNA_head": {
+      "verts": 66128,
+      "unweighted": 0,
+      "sum_not_1": 0,
+      "over_4_influences": 0
+    }
+  },
+  "controls": {
+    "ik_fk_switches": {
+      "thigh_parent.L": 0.0,
+      "thigh_parent.R": 0.0,
+      "upper_arm_parent.L": 1.0,
+      "upper_arm_parent.R": 1.0
+    },
+    "control_count": 130,
+    "limbs_missing_switch": []
+  }
+}

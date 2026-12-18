@@ -1,0 +1,232 @@
+[
+ {
+  "id": "046",
+  "title": "046 AOV photo stack (Crafthive, \"How VFX Artists Composite CGI In Movies\")",
+  "png": "C:\\Users\\dharm\\MahabharatBuild\\youtube_demos\\out\\046\\_card.png"
+ },
+ {
+  "id": "047",
+  "title": "047 Negative prompt split + guidance/seed sweep (3Blue1Brown guest video by Welch Labs)",
+  "png": "C:\\Users\\dharm\\MahabharatBuild\\youtube_demos\\out\\047\\variants.png"
+ },
+ {
+  "id": "047b",
+  "title": "047 Negative prompt split + guidance/seed sweep (3Blue1Brown guest video by Welch Labs)",
+  "png": "C:\\Users\\dharm\\MahabharatBuild\\youtube_demos\\out\\047b\\_card.png"
+ },
+ {
+  "id": "048",
+  "title": "048 Camera move library (StudioBinder, \"Ultimate Guide to Camera Movement\")",
+  "png": "C:\\Users\\dharm\\MahabharatBuild\\youtube_demos\\out\\048\\_frame.png"
+ },
+ {
+  "id": "049",
+  "title": "049 Plate-match haze (FilmCore, \"I FIXED my Worst Jurassic Park VFX!\")",
+  "png": "C:\\Users\\dharm\\MahabharatBuild\\youtube_demos\\out\\049\\_card.png"
+ },
+ {
+  "id": "050",
+  "title": "050 Raster vs trace bench (Linus Tech Tips, \"Ray Tracing is MANDATORY Now\")",
+  "png": "C:\\Users\\dharm\\MahabharatBuild\\youtube_demos\\out\\050\\eevee_01.png"
+ },
+ {
+  "id": "051",
+  "title": "tiny net light mask",
+  "png": "C:\\Users\\dharm\\MahabharatBuild\\youtube_demos\\out\\051\\CAM_S06_ganesha_arrives.png"
+ },
+ {
+  "id": "052",
+  "title": "052 Alpha fringe check (Corridor Crew, \"It Took Me 30 Years to Solve this VFX Problem\")",
+  "png": "C:\\Users\\dharm\\MahabharatBuild\\youtube_demos\\out\\052\\view_0_az0_4up.png"
+ },
+ {
+  "id": "053",
+  "title": "053 bounce and roughness ladder (from Branch Education, \"How does Ray Tracing Work\")",
+  "png": "C:\\Users\\dharm\\MahabharatBuild\\youtube_demos\\out\\053\\bounce_ladder.png"
+ },
+ {
+  "id": "054",
+  "title": "054 many lights sampling (from Josh's Channel, ReSTIR explainer)",
+  "png": "C:\\Users\\dharm\\MahabharatBuild\\youtube_demos\\out\\054\\many_lights_treeOFF_16spp.png"
+ },
+ {
+  "id": "055",
+  "title": "055 lookdev test chamber (from Sebastian Lague, Coding Adventure: Ray Tracing)",
+  "png": "C:\\Users\\dharm\\MahabharatBuild\\youtube_demos\\out\\055\\chamber_coat_0.0.png"
+ },
+ {
+  "id": "056",
+  "title": "056 painted Lambert, gold key / blue ambient (from Branch Education, \"How do Video Game Graphics Work?\")",
+  "png": "C:\\Users\\dharm\\MahabharatBuild\\youtube_demos\\out\\056\\S02_painted.png"
+ },
+ {
+  "id": "057",
+  "title": "arrow ballistics",
+  "png": "C:\\Users\\dharm\\MahabharatBuild\\youtube_demos\\out\\057\\arrow_ballistics.png"
+ },
+ {
+  "id": "058",
+  "title": "058 face flipbook rig (from The VFX Process #78, Denver Jackson)",
+  "png": "C:\\Users\\dharm\\MahabharatBuild\\youtube_demos\\out\\058\\result.png"
+ },
+ {
+  "id": "059",
+  "title": "059 lens ladder (from StudioBinder, Ultimate Guide to Camera Lenses)",
+  "png": "C:\\Users\\dharm\\MahabharatBuild\\youtube_demos\\out\\059\\lens_ladder.png"
+ },
+ {
+  "id": "060",
+  "title": "060 sc01 transition plan (from StudioBinder, Ultimate Guide to Scene Transitions)",
+  "png": "C:\\Users\\dharm\\MahabharatBuild\\youtube_demos\\out\\060\\_card.png"
+ },
+ {
+  "id": "061",
+  "title": "061 chariot path and matte projection (from The VFX Process #69, Arthur Baum)",
+  "png": "C:\\Users\\dharm\\MahabharatBuild\\youtube_demos\\out\\061\\result.png"
+ },
+ {
+  "id": "062",
+  "title": "062 sculpt-to-paint reference sheet (from Jesus Conde, Trilobite Back to Life)",
+  "png": "C:\\Users\\dharm\\MahabharatBuild\\youtube_demos\\out\\062\\ref_sheet.png"
+ },
+ {
+  "id": "063",
+  "title": "063 agent asset loop (from Brendan Jowett, GPT-6 Astra builds games)",
+  "png": "C:\\Users\\dharm\\MahabharatBuild\\youtube_demos\\out\\063\\check_sheet.png"
+ },
+ {
+  "id": "064",
+  "title": "064 first-15-seconds hook audit (from Bad Decisions Podcast #70 with Andrew Price)",
+  "png": "C:\\Users\\dharm\\MahabharatBuild\\youtube_demos\\out\\064\\_card.png"
+ },
+ {
+  "id": "065",
+  "title": "065 expression far-read check (from Isto Inc., \"10 Minutes vs. 10 Years of Sculpting\")",
+  "png": "C:\\Users\\dharm\\MahabharatBuild\\youtube_demos\\out\\065\\far_read_sheet.png"
+ },
+ {
+  "id": "066",
+  "title": "066 scene weight budget (from Nerdforge, \"We spent 100 hours learning Blender\")",
+  "png": "C:\\Users\\dharm\\MahabharatBuild\\youtube_demos\\out\\066\\_card.png"
+ },
+ {
+  "id": "067",
+  "title": "067 cine light recipes (from Lawson Cross, \"I Learned BLENDER for 730 days\")",
+  "png": "C:\\Users\\dharm\\MahabharatBuild\\youtube_demos\\out\\067\\book.png"
+ },
+ {
+  "id": "068",
+  "title": "068 hut kit blockout (from buggymesh, \"Creating a Low Poly House from Scratch\")",
+  "png": "C:\\Users\\dharm\\MahabharatBuild\\youtube_demos\\out\\068\\result.png"
+ },
+ {
+  "id": "069",
+  "title": "069 wiggle follow-through (from FilmCore, \"I FIXED Jurassic Park's T. REX Fight!\")",
+  "png": "C:\\Users\\dharm\\MahabharatBuild\\youtube_demos\\out\\069\\result.png"
+ },
+ {
+  "id": "070",
+  "title": "070 Grease Pencil FX on twos (from viyaura, \"I Tested Every FREE Animation App\")",
+  "png": "C:\\Users\\dharm\\MahabharatBuild\\youtube_demos\\out\\070\\result.png"
+ },
+ {
+  "id": "071",
+  "title": "071 deform stretch map (from Wryful Arts, \"Modeling a character as a beginner was a mistake...\")",
+  "png": "C:\\Users\\dharm\\MahabharatBuild\\youtube_demos\\out\\071\\stretch_rest.png"
+ },
+ {
+  "id": "072",
+  "title": "072 FX frame budget (from Shrimpy, \"I Spent 30 Days ANIMATING this FIGHT SCENE!!\")",
+  "png": "C:\\Users\\dharm\\MahabharatBuild\\youtube_demos\\out\\072\\_card.png"
+ },
+ {
+  "id": "073",
+  "title": "073 prop sheet review loop (from study 073, Gorka Games \"Opus 5.5 Just Took Over Blender\")",
+  "png": "C:\\Users\\dharm\\MahabharatBuild\\youtube_demos\\out\\073\\prop_sheet\\prop_sheet.png"
+ },
+ {
+  "id": "074",
+  "title": "074 Vishvarupa reveal (from study 074, Epic Sanatan \"Krishna in Chains!\")",
+  "png": "C:\\Users\\dharm\\MahabharatBuild\\youtube_demos\\out\\074\\e16_12_02_f060.png"
+ },
+ {
+  "id": "075",
+  "title": "075 painted dot shader (from study 075, Noggi \"Why Guilty Gear's 'Bad' 3D Models Look Perfectly 2D\")",
+  "png": "C:\\Users\\dharm\\MahabharatBuild\\youtube_demos\\out\\075\\result.png"
+ },
+ {
+  "id": "076",
+  "title": "076 tunnel dread lamps (from study 076, Wifies \"Searching For A World That Doesn't Exist\")",
+  "png": "C:\\Users\\dharm\\MahabharatBuild\\youtube_demos\\out\\076\\e06_tunnel_f120.png"
+ },
+ {
+  "id": "077",
+  "title": "077 dailies loop (from study 077, Crafthive \"So You Want To Be An Animator?\")",
+  "png": "C:\\Users\\dharm\\MahabharatBuild\\youtube_demos\\out\\077\\_card.png"
+ },
+ {
+  "id": "078",
+  "title": "078 per-hero light rig (from study 078, Noggi \"I Studied How Guilty Gear Makes 3D Look Perfectly 2D\")",
+  "png": "C:\\Users\\dharm\\MahabharatBuild\\youtube_demos\\out\\078\\result.png"
+ },
+ {
+  "id": "079",
+  "title": "079 master style prompt pack (from study 079, Atomic Gains \"30+ Insane Animation Styles For Seedance 2.5\")",
+  "png": "C:\\Users\\dharm\\MahabharatBuild\\youtube_demos\\out\\079\\fx_shotfirst_frame.png"
+ },
+ {
+  "id": "080",
+  "title": "080 reference + pose kit (from study 080, Joey Carlino \"Character animation for impatient people\")",
+  "png": "C:\\Users\\dharm\\MahabharatBuild\\youtube_demos\\out\\080\\result.png"
+ },
+ {
+  "id": "081",
+  "title": "081 beat grade + value check (from study 081, Zha Art \"I Spent 80 Hours Making an Anime Cinematic... In Blender!\")",
+  "png": "C:\\Users\\dharm\\MahabharatBuild\\youtube_demos\\out\\081\\_card.png"
+ },
+ {
+  "id": "082",
+  "title": "082 lac house collapse (from study 082, CG Fast Track \"Blender Beginner Tutorial - Part 1\")",
+  "png": "C:\\Users\\dharm\\MahabharatBuild\\youtube_demos\\out\\082\\e06_07_05_0178.png"
+ },
+ {
+  "id": "083",
+  "title": "083 gradient volume fog (from study 083, vfx world \"This Blender Landscape Method Is Used in Hollywood\")",
+  "png": "C:\\Users\\dharm\\MahabharatBuild\\youtube_demos\\out\\083\\S01_mist.png"
+ },
+ {
+  "id": "084",
+  "title": "084 chain moves into one take (from study 084, FxForge \"I try to remake avatar with free software\")",
+  "png": "C:\\Users\\dharm\\MahabharatBuild\\youtube_demos\\out\\084\\_card.png"
+ },
+ {
+  "id": "085",
+  "title": "085 dynamic paint ground (from study 085, blendereverything \"Everything Blender can do in one video\")",
+  "png": "C:\\Users\\dharm\\MahabharatBuild\\youtube_demos\\out\\085\\A16_0021.png"
+ },
+ {
+  "id": "086",
+  "title": "086 chariot speed-cheat rig (from study 086, The VFX Process interview on \"Heritage\")",
+  "png": "C:\\Users\\dharm\\MahabharatBuild\\youtube_demos\\out\\086\\_card.png"
+ },
+ {
+  "id": "087",
+  "title": "087 cell bomb ground (from study 087, Jack Sather \"I Made a Game in Unreal in 14 Days\")",
+  "png": "C:\\Users\\dharm\\MahabharatBuild\\youtube_demos\\out\\087\\compare.png"
+ },
+ {
+  "id": "088",
+  "title": "088 sky plate comp (from study 088, Isaac VFX \"I Made A Spider-Man Animation in 7 Days\")",
+  "png": "C:\\Users\\dharm\\MahabharatBuild\\youtube_demos\\out\\088\\result.png"
+ },
+ {
+  "id": "089",
+  "title": "089 weathering masks (from study 089, Blender Guru \"How to Texture in Blender\")",
+  "png": "C:\\Users\\dharm\\MahabharatBuild\\youtube_demos\\out\\089\\result.png"
+ },
+ {
+  "id": "090",
+  "title": "090 crowd cards (from study 090, FxForge \"How I made this viking battle in blender\")",
+  "png": "C:\\Users\\dharm\\MahabharatBuild\\youtube_demos\\out\\090\\result.png"
+ }
+]

@@ -1,0 +1,55 @@
+[b53_compat] compositor property aliases installed
+C:\Users\dharm\MahabharatBuild\youtube_demos\src\demos\085_dynamic_paint_ground\ground_paint.py:52: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m.use_nodes = True
+C:\Users\dharm\MahabharatBuild\youtube_demos\src\demos\085_dynamic_paint_ground\ground_paint.py:178: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+  w.use_nodes = True
+00:04.766  render           | Saved: 'C:\Users\dharm\MahabharatBuild\youtube_demos\out\085\A16_0001.png'
+00:05.344  render           | Saved: 'C:\Users\dharm\MahabharatBuild\youtube_demos\out\085\A16_0021.png'
+Info: Saved as "A16_ground.blend"
+done: C:\Users\dharm\MahabharatBuild\youtube_demos\out\085
+Info: Saved copy as "result.blend"
+YD_SAVED
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+bake: frame 1 :: 40
+bake: frame 2 :: 40
+bake: frame 3 :: 40
+bake: frame 4 :: 40
+bake: frame 5 :: 40
+bake: frame 6 :: 40
+bake: frame 7 :: 40
+bake: frame 8 :: 40
+bake: frame 9 :: 40
+bake: frame 10 :: 40
+bake: frame 11 :: 40
+bake: frame 12 :: 40
+bake: frame 13 :: 40
+bake: frame 14 :: 40
+bake: frame 15 :: 40
+bake: frame 16 :: 40
+bake: frame 17 :: 40
+bake: frame 18 :: 40
+bake: frame 19 :: 40
+bake: frame 20 :: 40
+bake: frame 21 :: 40
+bake: frame 22 :: 40
+bake: frame 23 :: 40
+bake: frame 24 :: 40
+bake: frame 25 :: 40
+bake: frame 26 :: 40
+bake: frame 27 :: 40
+bake: frame 28 :: 40
+bake: frame 29 :: 40
+bake: frame 30 :: 40
+bake: frame 31 :: 40
+bake: frame 32 :: 40
+bake: frame 33 :: 40
+bake: frame 34 :: 40
+bake: frame 35 :: 40
+bake: frame 36 :: 40
+bake: frame 37 :: 40
+bake: frame 38 :: 40
+bake: frame 39 :: 40
+bake: frame 40 :: 40
+
+Blender quit
+EXIT 0

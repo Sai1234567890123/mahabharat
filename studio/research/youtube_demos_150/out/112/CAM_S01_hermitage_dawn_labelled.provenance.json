@@ -1,0 +1,12 @@
+{
+  "image": "CAM_S01_hermitage_dawn_labelled.png",
+  "scene": "fx_shot.blend",
+  "scene_sha256_16": "75f61a17abbce876",
+  "camera": "CAM_S01_hermitage_dawn",
+  "frame": 30,
+  "renderer": "BLENDER_EEVEE",
+  "blender": "5.3.0",
+  "ai_inputs": "none",
+  "made": "2026-12-15T00:45:28",
+  "label": "CG RENDER - Mahabharat series - not real footage"
+}

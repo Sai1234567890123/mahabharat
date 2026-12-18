@@ -1,0 +1,15 @@
+[b53_compat] compositor property aliases installed
+C:\Users\dharm\MahabharatBuild\youtube_demos\src\demos\093_flat_fire_arc\fire_arc_gp.py:23: DeprecationWarning: 'MaterialGPencilStyle.show_stroke' is expected to be removed in Blender 6.0
+  m.grease_pencil.show_stroke = False
+C:\Users\dharm\MahabharatBuild\youtube_demos\src\demos\093_flat_fire_arc\fire_arc_gp.py:24: DeprecationWarning: 'MaterialGPencilStyle.show_fill' is expected to be removed in Blender 6.0
+  m.grease_pencil.show_fill = True
+D093: fire arc sacred_fire, frames 1-24 on twos
+Info: Saved as "fire_arc.blend"
+00:03.688  render           | Saved: 'C:\Users\dharm\MahabharatBuild\youtube_demos\out\093\result.png'
+YD_SNAP_OK
+Info: Saved copy as "result.blend"
+YD_SAVED
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+EXIT 0

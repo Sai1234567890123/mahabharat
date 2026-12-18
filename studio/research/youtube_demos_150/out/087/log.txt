@@ -1,0 +1,13 @@
+[b53_compat] compositor property aliases installed
+C:\Users\dharm\MahabharatBuild\youtube_demos\src\demos\087_cell_bomb_ground\cell_bomb.py:203: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m.use_nodes = True
+C:\Users\dharm\MahabharatBuild\youtube_demos\src\demos\087_cell_bomb_ground\cell_bomb.py:233: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+  w.use_nodes = True
+00:04.750  render           | Saved: 'C:\Users\dharm\MahabharatBuild\youtube_demos\out\087\compare.png'
+Info: Saved as "cell_bomb_demo.blend"
+Info: Saved copy as "result.blend"
+YD_SAVED
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+EXIT 0

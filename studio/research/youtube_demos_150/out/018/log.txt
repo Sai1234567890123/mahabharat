@@ -1,0 +1,67 @@
+00:03.547  blend            | Read blend: "C:\Users\dharm\MahabharatBuild\youtube_demos\fixtures\fx_hero.blend"
+RLSP: enter __init__
+RLSP: exit __init__
+LOADED UPDATER!
+Error: LZ4 module didn't load. Unsupported OS or Python version!
+Traceback (most recent call last):
+  File "C:\Users\dharm\AppData\Roaming\Blender Foundation\Blender\5.3\scripts\addons\rokoko-studio-live-blender-1-4-4\core\login_manager.py", line 27, in <module>
+    import boto3
+ModuleNotFoundError: No module named 'boto3'
+
+
+### Loading Rokoko Studio Live for Blender...
+### Loaded Rokoko Studio Live for Blender successfully!
+
+Info: Saved copy as "rig_fixed.blend"
+
+## KRISHNA_rig
+
+- OK   deform on non-DEF bones: none
+- OK   DEF bones without a mirror partner: none
+- OK   KRISHNA_body: vertex groups without a deform bone: none
+- OK   KRISHNA_body: 0 of 55,237 verts with weight sum off by > 0.02
+- OK   KRISHNA_body: 0 verts with no deform weight (they will not move)
+- WARN KRISHNA_body: DEF-f_index.03.L 82 verts vs DEF-f_index.03.R 77 (6%)
+- WARN KRISHNA_body: DEF-f_middle.02.L 126 verts vs DEF-f_middle.02.R 140 (10%)
+- WARN KRISHNA_body: DEF-f_pinky.02.L 208 verts vs DEF-f_pinky.02.R 192 (8%)
+- WARN KRISHNA_body: DEF-f_pinky.03.L 131 verts vs DEF-f_pinky.03.R 113 (14%)
+- WARN KRISHNA_body: DEF-f_ring.02.L 178 verts vs DEF-f_ring.02.R 161 (10%)
+- WARN KRISHNA_body: DEF-pelvis.L 6,980 verts vs DEF-pelvis.R 6,372 (9%)
+- WARN KRISHNA_body: DEF-thumb.01.L 173 verts vs DEF-thumb.01.R 164 (5%)
+- WARN KRISHNA_body: DEF-thumb.03.L 79 verts vs DEF-thumb.03.R 88 (10%)
+- WARN KRISHNA_body: DEF-toe.L 1,955 verts vs DEF-toe.R 1,840 (6%)
+- OK   KRISHNA_head: vertex groups without a deform bone: none
+- OK   KRISHNA_head: 0 of 66,128 verts with weight sum off by > 0.02
+- OK   KRISHNA_head: 0 verts with no deform weight (they will not move)
+- WARN IK on MCH-shin_ik.L: chain 2, pole MISSING, rest bend 8.5 deg
+- OK   IK on MCH-shin_ik.L: chain 2, pole set, rest bend 8.5 deg
+- WARN IK on MCH-shin_ik.R: chain 2, pole MISSING, rest bend 8.5 deg
+- OK   IK on MCH-shin_ik.R: chain 2, pole set, rest bend 8.5 deg
+- WARN IK on MCH-forearm_ik.L: chain 2, pole MISSING, rest bend 9.9 deg
+- OK   IK on MCH-forearm_ik.L: chain 2, pole set, rest bend 9.9 deg
+- WARN IK on MCH-forearm_ik.R: chain 2, pole MISSING, rest bend 9.9 deg
+- OK   IK on MCH-forearm_ik.R: chain 2, pole set, rest bend 9.9 deg
+- OK   root bone present; unparented controls: none
+00:07.250  render           | Saved: 'C:\Users\dharm\MahabharatBuild\youtube_demos\out\018\result.png'
+YD_SNAP_OK
+Traceback (most recent call last):
+  File "C:\Program Files\Blender Foundation\Blender 5.3\5.3\scripts\modules\addon_utils.py", line 601, in disable
+    mod.unregister()
+    ~~~~~~~~~~~~~~^^
+  File "C:\Users\dharm\AppData\Roaming\Blender Foundation\Blender\5.3\scripts\addons\Expy-Kit-main\__init__.py", line 49, in unregister
+    ui.unregister_classes()
+    ~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\dharm\AppData\Roaming\Blender Foundation\Blender\5.3\scripts\addons\Expy-Kit-main\ui.py", line 1151, in unregister_classes
+    bpy.utils.unregister_class(VIEW3D_PT_EditArmPanel)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: unregister_class(...):, missing bl_rna attribute from '_RNAMeta' instance (may not be registered)
+Removed console handler from 0 loggers.
+### Unloading Rokoko Studio Live for Blender...
+### Unloaded Rokoko Studio Live for Blender successfully!
+
+Exception in module unregister(): 'C:\\Users\\dharm\\AppData\\Roaming\\Blender Foundation\\Blender\\5.3\\scripts\\addons\\Expy-Kit-main\\__init__.py'
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+scripts disabled for "C:\Users\dharm\MahabharatBuild\youtube_demos\fixtures\fx_hero.blend", skipping 'rig_ui.py'
+
+Blender quit
+EXIT 0

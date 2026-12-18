@@ -1,0 +1,12 @@
+C:\Users\dharm\MahabharatBuild\youtube_demos\src\demos\047_negative_prompt_split\variant_sheet.py:28: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  mat = bpy.data.materials.new(name); mat.use_nodes = True
+C:\Users\dharm\MahabharatBuild\youtube_demos\src\demos\047_negative_prompt_split\variant_sheet.py:36: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  tm = bpy.data.materials.new("label"); tm.use_nodes = True
+00:04.468  render           | Saved: 'C:\Users\dharm\MahabharatBuild\youtube_demos\out\047\variants.png'
+sheet -> C:/Users/dharm/MahabharatBuild/youtube_demos/out/047/variants.png 5 tiles
+Info: Saved copy as "result.blend"
+YD_SAVED
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+EXIT 0

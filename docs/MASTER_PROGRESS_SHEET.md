@@ -301,7 +301,7 @@ Built and missing as `docs/STATUS.md` lists them (snapshot 5 December 2026). Has
 
 | World | State (docs/STATUS.md) | Main build in repo | Other files whose path names it (world/, studio/assets/, studio/fx/) |
 |---|---|---|---|
-| Kurukshetra battlefield | built | `world/kurukshetra` (97 files) | 2 file(s) in `studio/assets/india_pack/props_weapons/glb`, `studio/assets/india_pack/props_weapons/previews` |
+| Kurukshetra battlefield | built | `world/kurukshetra` (103 files) | 2 file(s) in `studio/assets/india_pack/props_weapons/glb`, `studio/assets/india_pack/props_weapons/previews` |
 | Vedic hermitage (Vyasa) | built | `world/hermitage` (17 files) | none |
 | Dwaraka | built | `world/cities` (9 files) | 16 file(s) in `studio/fx/dwaraka_water`, `studio/fx/dwaraka_water/frames` |
 | Indraprastha | built | `world/cities` (9 files) | none |
@@ -350,7 +350,7 @@ Build folders (files counted under each; large outputs live on sai's PC, not in 
 | `world/concepts_nb3` | 1 |
 | `world/forest` | 4 |
 | `world/hermitage` | 17 |
-| `world/kurukshetra` | 97 |
+| `world/kurukshetra` | 103 |
 | `world/set_dressing` | 8 |
 | `world/showcase` | 2 |
 | `world/unbuilt_worlds` | 134 |

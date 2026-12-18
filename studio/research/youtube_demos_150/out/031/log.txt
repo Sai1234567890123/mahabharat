@@ -1,0 +1,40 @@
+00:03.219  blend            | Read blend: "C:\Users\dharm\MahabharatBuild\youtube_demos\fixtures\fx_shot.blend"
+RLSP: enter __init__
+RLSP: exit __init__
+LOADED UPDATER!
+Error: LZ4 module didn't load. Unsupported OS or Python version!
+Traceback (most recent call last):
+  File "C:\Users\dharm\AppData\Roaming\Blender Foundation\Blender\5.3\scripts\addons\rokoko-studio-live-blender-1-4-4\core\login_manager.py", line 27, in <module>
+    import boto3
+ModuleNotFoundError: No module named 'boto3'
+
+
+### Loading Rokoko Studio Live for Blender...
+### Loaded Rokoko Studio Live for Blender successfully!
+
+[b53_compat] compositor property aliases installed
+  File "C:\Users\dharm\MahabharatBuild\youtube_demos\src\demos\031_semantic_labels_and_splat_backdrop\semantic_labels.py", line 46
+    cams = sorted(o for o in sc.objects if o.type == "CAMERA" and o.name.startswith("CAM_S")), key=lambda o: o.name)
+                                                                                                                   ^
+SyntaxError: unmatched ')'
+Traceback (most recent call last):
+  File "C:\Program Files\Blender Foundation\Blender 5.3\5.3\scripts\modules\addon_utils.py", line 601, in disable
+    mod.unregister()
+    ~~~~~~~~~~~~~~^^
+  File "C:\Users\dharm\AppData\Roaming\Blender Foundation\Blender\5.3\scripts\addons\Expy-Kit-main\__init__.py", line 49, in unregister
+    ui.unregister_classes()
+    ~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\dharm\AppData\Roaming\Blender Foundation\Blender\5.3\scripts\addons\Expy-Kit-main\ui.py", line 1151, in unregister_classes
+    bpy.utils.unregister_class(VIEW3D_PT_EditArmPanel)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: unregister_class(...):, missing bl_rna attribute from '_RNAMeta' instance (may not be registered)
+Removed console handler from 0 loggers.
+### Unloading Rokoko Studio Live for Blender...
+### Unloaded Rokoko Studio Live for Blender successfully!
+
+Exception in module unregister(): 'C:\\Users\\dharm\\AppData\\Roaming\\Blender Foundation\\Blender\\5.3\\scripts\\addons\\Expy-Kit-main\\__init__.py'
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+scripts disabled for "C:\Users\dharm\MahabharatBuild\youtube_demos\fixtures\fx_shot.blend", skipping 'rig_ui.py'
+
+Blender quit
+EXIT 0

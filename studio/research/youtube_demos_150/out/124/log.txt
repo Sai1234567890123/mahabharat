@@ -1,0 +1,1092 @@
+00:02.844  blend            | Read blend: "C:\Users\dharm\MahabharatBuild\youtube_demos\fixtures\fx_hero.blend"
+RLSP: enter __init__
+RLSP: exit __init__
+LOADED UPDATER!
+Error: LZ4 module didn't load. Unsupported OS or Python version!
+Traceback (most recent call last):
+  File "C:\Users\dharm\AppData\Roaming\Blender Foundation\Blender\5.3\scripts\addons\rokoko-studio-live-blender-1-4-4\core\login_manager.py", line 27, in <module>
+    import boto3
+ModuleNotFoundError: No module named 'boto3'
+
+
+### Loading Rokoko Studio Live for Blender...
+### Loaded Rokoko Studio Live for Blender successfully!
+
+[b53_compat] compositor property aliases installed
+find_node_operation: Failed for (BONE_DONE, '')
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+scripts disabled for "C:\Users\dharm\MahabharatBuild\youtube_demos\fixtures\fx_hero.blend", skipping 'rig_ui.py'
+--------------------------------------------------------------------
+Failed to add relation "Copy Transforms"
+Could not find op_from: OperationKey(type: BONE, component name: 'tweak_spine', operation code: BONE_DONE)
+
+Trace:
+
+Depth    Type                     Name
+-----    ----                     ----
+1        Object                   KRISHNA_rig_deform
+2        Pose Channel             DEF-spine
+3        Constraint               Copy Transforms
+
+find_node_operation: Failed for (BONE_DONE, '')
+--------------------------------------------------------------------
+Failed to add relation "Stretch To"
+Could not find op_from: OperationKey(type: BONE, component name: 'tweak_spine.001', operation code: BONE_DONE)
+
+Trace:
+
+Depth    Type                     Name
+-----    ----                     ----
+1        Object                   KRISHNA_rig_deform
+2        Pose Channel             DEF-spine
+3        Constraint               Stretch To
+
+find_node_operation: Failed for (BONE_DONE, '')
+--------------------------------------------------------------------
+Failed to add relation "Copy Transforms"
+Could not find op_from: OperationKey(type: BONE, component name: 'tweak_spine.001', operation code: BONE_DONE)
+
+Trace:
+
+Depth    Type                     Name
+-----    ----                     ----
+1        Object                   KRISHNA_rig_deform
+2        Pose Channel             DEF-spine.001
+3        Constraint               Copy Transforms
+
+find_node_operation: Failed for (BONE_DONE, '')
+--------------------------------------------------------------------
+Failed to add relation "Stretch To"
+Could not find op_from: OperationKey(type: BONE, component name: 'tweak_spine.002', operation code: BONE_DONE)
+
+Trace:
+
+Depth    Type                     Name
+-----    ----                     ----
+1        Object                   KRISHNA_rig_deform
+2        Pose Channel             DEF-spine.001
+3        Constraint               Stretch To
+
+find_node_operation: Failed for (BONE_DONE, '')
+--------------------------------------------------------------------
+Failed to add relation "Copy Transforms"
+Could not find op_from: OperationKey(type: BONE, component name: 'tweak_spine.002', operation code: BONE_DONE)
+
+Trace:
+
+Depth    Type                     Name
+-----    ----                     ----
+1        Object                   KRISHNA_rig_deform
+2        Pose Channel             DEF-spine.002
+3        Constraint               Copy Transforms
+
+find_node_operation: Failed for (BONE_DONE, '')
+--------------------------------------------------------------------
+Failed to add relation "Stretch To"
+Could not find op_from: OperationKey(type: BONE, component name: 'tweak_spine.003', operation code: BONE_DONE)
+
+Trace:
+
+Depth    Type                     Name
+-----    ----                     ----
+1        Object                   KRISHNA_rig_deform
+2        Pose Channel             DEF-spine.002
+3        Constraint               Stretch To
+
+find_node_operation: Failed for (BONE_DONE, '')
+--------------------------------------------------------------------
+Failed to add relation "Copy Transforms"
+Could not find op_from: OperationKey(type: BONE, component name: 'tweak_spine.003', operation code: BONE_DONE)
+
+Trace:
+
+Depth    Type                     Name
+-----    ----                     ----
+1        Object                   KRISHNA_rig_deform
+2        Pose Channel             DEF-spine.003
+3        Constraint               Copy Transforms
+
+find_node_operation: Failed for (BONE_DONE, '')
+--------------------------------------------------------------------
+Failed to add relation "Stretch To"
+Could not find op_from: OperationKey(type: BONE, component name: 'tweak_spine.004', operation code: BONE_DONE)
+
+Trace:
+
+Depth    Type                     Name
+-----    ----                     ----
+1        Object                   KRISHNA_rig_deform
+2        Pose Channel             DEF-spine.003
+3        Constraint               Stretch To
+
+find_node_operation: Failed for (BONE_DONE, '')
+--------------------------------------------------------------------
+Failed to add relation "Copy Transforms"
+Could not find op_from: OperationKey(type: BONE, component name: 'ORG-spine.004', operation code: BONE_DONE)
+
+Trace:
+
+Depth    Type                     Name
+-----    ----                     ----
+1        Object                   KRISHNA_rig_deform
+2        Pose Channel             DEF-spine.004
+3        Constraint               Copy Transforms
+
+find_node_operation: Failed for (BONE_DONE, '')
+--------------------------------------------------------------------
+Failed to add relation "Copy Transforms"
+Could not find op_from: OperationKey(type: BONE, component name: 'ORG-spine.005', operation code: BONE_DONE)
+
+Trace:
+
+Depth    Type                     Name
+-----    ----                     ----
+1        Object                   KRISHNA_rig_deform
+2        Pose Channel             DEF-spine.005
+3        Constraint               Copy Transforms
+
+find_node_operation: Failed for (BONE_DONE, '')
+--------------------------------------------------------------------
+Failed to add relation "Copy Transforms"
+Could not find op_from: OperationKey(type: BONE, component name: 'ORG-spine.006', operation code: BONE_DONE)
+
+Trace:
+
+Depth    Type                     Name
+-----    ----                     ----
+1        Object                   KRISHNA_rig_deform
+2        Pose Channel             DEF-spine.006
+3        Constraint               Copy Transforms
+
+find_node_operation: Failed for (BONE_DONE, '')
+--------------------------------------------------------------------
+Failed to add relation "Copy Transforms"
+Could not find op_from: OperationKey(type: BONE, component name: 'thigh_tweak.L', operation code: BONE_DONE)
+
+Trace:
+
+Depth    Type                     Name
+-----    ----                     ----
+1        Object                   KRISHNA_rig_deform
+2        Pose Channel             DEF-thigh.L
+3        Constraint               Copy Transforms
+
+find_node_operation: Failed for (BONE_DONE, '')
+--------------------------------------------------------------------
+Failed to add relation "Stretch To"
+Could not find op_from: OperationKey(type: BONE, component name: 'thigh_tweak.L.001', operation code: BONE_DONE)
+
+Trace:
+
+Depth    Type                     Name
+-----    ----                     ----
+1        Object                   KRISHNA_rig_deform
+2        Pose Channel             DEF-thigh.L
+3        Constraint               Stretch To
+
+find_node_operation: Failed for (BONE_DONE, '')
+--------------------------------------------------------------------
+Failed to add relation "Copy Transforms"
+Could not find op_from: OperationKey(type: BONE, component name: 'thigh_tweak.L.001', operation code: BONE_DONE)
+
+Trace:
+
+Depth    Type                     Name
+-----    ----                     ----
+1        Object                   KRISHNA_rig_deform
+2        Pose Channel             DEF-thigh.L.001
+3        Constraint               Copy Transforms
+
+find_node_operation: Failed for (BONE_DONE, '')
+--------------------------------------------------------------------
+Failed to add relation "Stretch To"
+Could not find op_from: OperationKey(type: BONE, component name: 'shin_tweak.L', operation code: BONE_DONE)
+
+Trace:
+
+Depth    Type                     Name
+-----    ----                     ----
+1        Object                   KRISHNA_rig_deform
+2        Pose Channel             DEF-thigh.L.001
+3        Constraint               Stretch To
+
+find_node_operation: Failed for (BONE_DONE, '')
+--------------------------------------------------------------------
+Failed to add relation "Copy Transforms"
+Could not find op_from: OperationKey(type: BONE, component name: 'shin_tweak.L', operation code: BONE_DONE)
+
+Trace:
+
+Depth    Type                     Name
+-----    ----                     ----
+1        Object                   KRISHNA_rig_deform
+2        Pose Channel             DEF-shin.L
+3        Constraint               Copy Transforms
+
+find_node_operation: Failed for (BONE_DONE, '')
+--------------------------------------------------------------------
+Failed to add relation "Stretch To"
+Could not find op_from: OperationKey(type: BONE, component name: 'shin_tweak.L.001', operation code: BONE_DONE)
+
+Trace:
+
+Depth    Type                     Name
+-----    ----                     ----
+1        Object                   KRISHNA_rig_deform
+2        Pose Channel             DEF-shin.L
+3        Constraint               Stretch To
+
+find_node_operation: Failed for (BONE_DONE, '')
+--------------------------------------------------------------------
+Failed to add relation "Copy Transforms"
+Could not find op_from: OperationKey(type: BONE, component name: 'shin_tweak.L.001', operation code: BONE_DONE)
+
+Trace:
+
+Depth    Type                     Name
+-----    ----                     ----
+1        Object                   KRISHNA_rig_deform
+2        Pose Channel             DEF-shin.L.001
+3        Constraint               Copy Transforms
+
+find_node_operation: Failed for (BONE_DONE, '')
+--------------------------------------------------------------------
+Failed to add relation "Stretch To"
+Could not find op_from: OperationKey(type: BONE, component name: 'foot_tweak.L', operation code: BONE_DONE)
+
+Trace:
+
+Depth    Type                     Name
+-----    ----                     ----
+1        Object                   KRISHNA_rig_deform
+2        Pose Channel             DEF-shin.L.001
+3        Constraint               Stretch To
+
+find_node_operation: Failed for (BONE_DONE, '')
+--------------------------------------------------------------------
+Failed to add relation "Copy Transforms"
+Could not find op_from: OperationKey(type: BONE, component name: 'foot_tweak.L', operation code: BONE_DONE)
+
+Trace:
+
+Depth    Type                     Name
+-----    ----                     ----
+1        Object                   KRISHNA_rig_deform
+2        Pose Channel             DEF-foot.L
+3        Constraint               Copy Transforms
+
+find_node_operation: Failed for (BONE_DONE, '')
+--------------------------------------------------------------------
+Failed to add relation "Stretch To"
+Could not find op_from: OperationKey(type: BONE, component name: 'ORG-toe.L', operation code: BONE_DONE)
+
+Trace:
+
+Depth    Type                     Name
+-----    ----                     ----
+1        Object                   KRISHNA_rig_deform
+2        Pose Channel             DEF-foot.L
+3        Constraint               Stretch To
+
+find_node_operation: Failed for (BONE_DONE, '')
+--------------------------------------------------------------------
+Failed to add relation "Copy Transforms"
+Could not find op_from: OperationKey(type: BONE, component name: 'ORG-toe.L', operation code: BONE_DONE)
+
+Trace:
+
+Depth    Type                     Name
+-----    ----                     ----
+1        Object                   KRISHNA_rig_deform
+2        Pose Channel             DEF-toe.L
+3        Constraint               Copy Transforms
+
+find_node_operation: Failed for (BONE_DONE, '')
+--------------------------------------------------------------------
+Failed to add relation "Copy Transforms"
+Could not find op_from: OperationKey(type: BONE, component name: 'thigh_tweak.R', operation code: BONE_DONE)
+
+Trace:
+
+Depth    Type                     Name
+-----    ----                     ----
+1        Object                   KRISHNA_rig_deform
+2        Pose Channel             DEF-thigh.R
+3        Constraint               Copy Transforms
+
+find_node_operation: Failed for (BONE_DONE, '')
+--------------------------------------------------------------------
+Failed to add relation "Stretch To"
+Could not find op_from: OperationKey(type: BONE, component name: 'thigh_tweak.R.001', operation code: BONE_DONE)
+
+Trace:
+
+Depth    Type                     Name
+-----    ----                     ----
+1        Object                   KRISHNA_rig_deform
+2        Pose Channel             DEF-thigh.R
+3        Constraint               Stretch To
+
+find_node_operation: Failed for (BONE_DONE, '')
+--------------------------------------------------------------------
+Failed to add relation "Copy Transforms"
+Could not find op_from: OperationKey(type: BONE, component name: 'thigh_tweak.R.001', operation code: BONE_DONE)
+
+Trace:
+
+Depth    Type                     Name
+-----    ----                     ----
+1        Object                   KRISHNA_rig_deform
+2        Pose Channel             DEF-thigh.R.001
+3        Constraint               Copy Transforms
+
+find_node_operation: Failed for (BONE_DONE, '')
+--------------------------------------------------------------------
+Failed to add relation "Stretch To"
+Could not find op_from: OperationKey(type: BONE, component name: 'shin_tweak.R', operation code: BONE_DONE)
+
+Trace:
+
+Depth    Type                     Name
+-----    ----                     ----
+1        Object                   KRISHNA_rig_deform
+2        Pose Channel             DEF-thigh.R.001
+3        Constraint               Stretch To
+
+find_node_operation: Failed for (BONE_DONE, '')
+--------------------------------------------------------------------
+Failed to add relation "Copy Transforms"
+Could not find op_from: OperationKey(type: BONE, component name: 'shin_tweak.R', operation code: BONE_DONE)
+
+Trace:
+
+Depth    Type                     Name
+-----    ----                     ----
+1        Object                   KRISHNA_rig_deform
+2        Pose Channel             DEF-shin.R
+3        Constraint               Copy Transforms
+
+find_node_operation: Failed for (BONE_DONE, '')
+--------------------------------------------------------------------
+Failed to add relation "Stretch To"
+Could not find op_from: OperationKey(type: BONE, component name: 'shin_tweak.R.001', operation code: BONE_DONE)
+
+Trace:
+
+Depth    Type                     Name
+-----    ----                     ----
+1        Object                   KRISHNA_rig_deform
+2        Pose Channel             DEF-shin.R
+3        Constraint               Stretch To
+
+find_node_operation: Failed for (BONE_DONE, '')
+--------------------------------------------------------------------
+Failed to add relation "Copy Transforms"
+Could not find op_from: OperationKey(type: BONE, component name: 'shin_tweak.R.001', operation code: BONE_DONE)
+
+Trace:
+
+Depth    Type                     Name
+-----    ----                     ----
+1        Object                   KRISHNA_rig_deform
+2        Pose Channel             DEF-shin.R.001
+3        Constraint               Copy Transforms
+
+find_node_operation: Failed for (BONE_DONE, '')
+--------------------------------------------------------------------
+Failed to add relation "Stretch To"
+Could not find op_from: OperationKey(type: BONE, component name: 'foot_tweak.R', operation code: BONE_DONE)
+
+Trace:
+
+Depth    Type                     Name
+-----    ----                     ----
+1        Object                   KRISHNA_rig_deform
+2        Pose Channel             DEF-shin.R.001
+3        Constraint               Stretch To
+
+find_node_operation: Failed for (BONE_DONE, '')
+--------------------------------------------------------------------
+Failed to add relation "Copy Transforms"
+Could not find op_from: OperationKey(type: BONE, component name: 'foot_tweak.R', operation code: BONE_DONE)
+
+Trace:
+
+Depth    Type                     Name
+-----    ----                     ----
+1        Object                   KRISHNA_rig_deform
+2        Pose Channel             DEF-foot.R
+3        Constraint               Copy Transforms
+
+find_node_operation: Failed for (BONE_DONE, '')
+--------------------------------------------------------------------
+Failed to add relation "Stretch To"
+Could not find op_from: OperationKey(type: BONE, component name: 'ORG-toe.R', operation code: BONE_DONE)
+
+Trace:
+
+Depth    Type                     Name
+-----    ----                     ----
+1        Object                   KRISHNA_rig_deform
+2        Pose Channel             DEF-foot.R
+3        Constraint               Stretch To
+
+find_node_operation: Failed for (BONE_DONE, '')
+--------------------------------------------------------------------
+Failed to add relation "Copy Transforms"
+Could not find op_from: OperationKey(type: BONE, component name: 'ORG-toe.R', operation code: BONE_DONE)
+
+Trace:
+
+Depth    Type                     Name
+-----    ----                     ----
+1        Object                   KRISHNA_rig_deform
+2        Pose Channel             DEF-toe.R
+3        Constraint               Copy Transforms
+
+find_node_operation: Failed for (BONE_DONE, '')
+--------------------------------------------------------------------
+Failed to add relation "Copy Transforms"
+Could not find op_from: OperationKey(type: BONE, component name: 'upper_arm_tweak.L', operation code: BONE_DONE)
+
+Trace:
+
+Depth    Type                     Name
+-----    ----                     ----
+1        Object                   KRISHNA_rig_deform
+2        Pose Channel             DEF-upper_arm.L
+3        Constraint               Copy Transforms
+
+find_node_operation: Failed for (BONE_DONE, '')
+--------------------------------------------------------------------
+Failed to add relation "Stretch To"
+Could not find op_from: OperationKey(type: BONE, component name: 'upper_arm_tweak.L.001', operation code: BONE_DONE)
+
+Trace:
+
+Depth    Type                     Name
+-----    ----                     ----
+1        Object                   KRISHNA_rig_deform
+2        Pose Channel             DEF-upper_arm.L
+3        Constraint               Stretch To
+
+find_node_operation: Failed for (BONE_DONE, '')
+--------------------------------------------------------------------
+Failed to add relation "Copy Transforms"
+Could not find op_from: OperationKey(type: BONE, component name: 'upper_arm_tweak.L.001', operation code: BONE_DONE)
+
+Trace:
+
+Depth    Type                     Name
+-----    ----                     ----
+1        Object                   KRISHNA_rig_deform
+2        Pose Channel             DEF-upper_arm.L.001
+3        Constraint               Copy Transforms
+
+find_node_operation: Failed for (BONE_DONE, '')
+--------------------------------------------------------------------
+Failed to add relation "Stretch To"
+Could not find op_from: OperationKey(type: BONE, component name: 'forearm_tweak.L', operation code: BONE_DONE)
+
+Trace:
+
+Depth    Type                     Name
+-----    ----                     ----
+1        Object                   KRISHNA_rig_deform
+2        Pose Channel             DEF-upper_arm.L.001
+3        Constraint               Stretch To
+
+find_node_operation: Failed for (BONE_DONE, '')
+--------------------------------------------------------------------
+Failed to add relation "Copy Transforms"
+Could not find op_from: OperationKey(type: BONE, component name: 'forearm_tweak.L', operation code: BONE_DONE)
+
+Trace:
+
+Depth    Type                     Name
+-----    ----                     ----
+1        Object                   KRISHNA_rig_deform
+2        Pose Channel             DEF-forearm.L
+3        Constraint               Copy Transforms
+
+find_node_operation: Failed for (BONE_DONE, '')
+--------------------------------------------------------------------
+Failed to add relation "Stretch To"
+Could not find op_from: OperationKey(type: BONE, component name: 'forearm_tweak.L.001', operation code: BONE_DONE)
+
+Trace:
+
+Depth    Type                     Name
+-----    ----                     ----
+1        Object                   KRISHNA_rig_deform
+2        Pose Channel             DEF-forearm.L
+3        Constraint               Stretch To
+
+find_node_operation: Failed for (BONE_DONE, '')
+--------------------------------------------------------------------
+Failed to add relation "Copy Transforms"
+Could not find op_from: OperationKey(type: BONE, component name: 'forearm_tweak.L.001', operation code: BONE_DONE)
+
+Trace:
+
+Depth    Type                     Name
+-----    ----                     ----
+1        Object                   KRISHNA_rig_deform
+2        Pose Channel             DEF-forearm.L.001
+3        Constraint               Copy Transforms
+
+find_node_operation: Failed for (BONE_DONE, '')
+--------------------------------------------------------------------
+Failed to add relation "Stretch To"
+Could not find op_from: OperationKey(type: BONE, component name: 'hand_tweak.L', operation code: BONE_DONE)
+
+Trace:
+
+Depth    Type                     Name
+-----    ----                     ----
+1        Object                   KRISHNA_rig_deform
+2        Pose Channel             DEF-forearm.L.001
+3        Constraint               Stretch To
+
+find_node_operation: Failed for (BONE_DONE, '')
+--------------------------------------------------------------------
+Failed to add relation "Copy Transforms"
+Could not find op_from: OperationKey(type: BONE, component name: 'hand_tweak.L', operation code: BONE_DONE)
+
+Trace:
+
+Depth    Type                     Name
+-----    ----                     ----
+1        Object                   KRISHNA_rig_deform
+2        Pose Channel             DEF-hand.L
+3        Constraint               Copy Transforms
+
+find_node_operation: Failed for (BONE_DONE, '')
+--------------------------------------------------------------------
+Failed to add relation "Copy Transforms"
+Could not find op_from: OperationKey(type: BONE, component name: 'ORG-f_index.01.L', operation code: BONE_DONE)
+
+Trace:
+
+Depth    Type                     Name
+-----    ----                     ----
+1        Object                   KRISHNA_rig_deform
+2        Pose Channel             DEF-f_index.01.L
+3        Constraint               Copy Transforms
+
+find_node_operation: Failed for (BONE_DONE, '')
+--------------------------------------------------------------------
+Failed to add relation "Copy Transforms"
+Could not find op_from: OperationKey(type: BONE, component name: 'ORG-f_index.02.L', operation code: BONE_DONE)
+
+Trace:
+
+Depth    Type                     Name
+-----    ----                     ----
+1        Object                   KRISHNA_rig_deform
+2        Pose Channel             DEF-f_index.02.L
+3        Constraint               Copy Transforms
+
+find_node_operation: Failed for (BONE_DONE, '')
+--------------------------------------------------------------------
+Failed to add relation "Copy Transforms"
+Could not find op_from: OperationKey(type: BONE, component name: 'ORG-f_index.03.L', operation code: BONE_DONE)
+
+Trace:
+
+Depth    Type                     Name
+-----    ----                     ----
+1        Object                   KRISHNA_rig_deform
+2        Pose Channel             DEF-f_index.03.L
+3        Constraint               Copy Transforms
+
+find_node_operation: Failed for (BONE_DONE, '')
+--------------------------------------------------------------------
+Failed to add relation "Copy Transforms"
+Could not find op_from: OperationKey(type: BONE, component name: 'ORG-thumb.01.L', operation code: BONE_DONE)
+
+Trace:
+
+Depth    Type                     Name
+-----    ----                     ----
+1        Object                   KRISHNA_rig_deform
+2        Pose Channel             DEF-thumb.01.L
+3        Constraint               Copy Transforms
+
+find_node_operation: Failed for (BONE_DONE, '')
+--------------------------------------------------------------------
+Failed to add relation "Copy Transforms"
+Could not find op_from: OperationKey(type: BONE, component name: 'ORG-thumb.02.L', operation code: BONE_DONE)
+
+Trace:
+
+Depth    Type                     Name
+-----    ----                     ----
+1        Object                   KRISHNA_rig_deform
+2        Pose Channel             DEF-thumb.02.L
+3        Constraint               Copy Transforms
+
+find_node_operation: Failed for (BONE_DONE, '')
+--------------------------------------------------------------------
+Failed to add relation "Copy Transforms"
+Could not find op_from: OperationKey(type: BONE, component name: 'ORG-thumb.03.L', operation code: BONE_DONE)
+
+Trace:
+
+Depth    Type                     Name
+-----    ----                     ----
+1        Object                   KRISHNA_rig_deform
+2        Pose Channel             DEF-thumb.03.L
+3        Constraint               Copy Transforms
+
+find_node_operation: Failed for (BONE_DONE, '')
+--------------------------------------------------------------------
+Failed to add relation "Copy Transforms"
+Could not find op_from: OperationKey(type: BONE, component name: 'ORG-f_middle.01.L', operation code: BONE_DONE)
+
+Trace:
+
+Depth    Type                     Name
+-----    ----                     ----
+1        Object                   KRISHNA_rig_deform
+2        Pose Channel             DEF-f_middle.01.L
+3        Constraint               Copy Transforms
+
+find_node_operation: Failed for (BONE_DONE, '')
+--------------------------------------------------------------------
+Failed to add relation "Copy Transforms"
+Could not find op_from: OperationKey(type: BONE, component name: 'ORG-f_middle.02.L', operation code: BONE_DONE)
+
+Trace:
+
+Depth    Type                     Name
+-----    ----                     ----
+1        Object                   KRISHNA_rig_deform
+2        Pose Channel             DEF-f_middle.02.L
+3        Constraint               Copy Transforms
+
+find_node_operation: Failed for (BONE_DONE, '')
+--------------------------------------------------------------------
+Failed to add relation "Copy Transforms"
+Could not find op_from: OperationKey(type: BONE, component name: 'ORG-f_middle.03.L', operation code: BONE_DONE)
+
+Trace:
+
+Depth    Type                     Name
+-----    ----                     ----
+1        Object                   KRISHNA_rig_deform
+2        Pose Channel             DEF-f_middle.03.L
+3        Constraint               Copy Transforms
+
+find_node_operation: Failed for (BONE_DONE, '')
+--------------------------------------------------------------------
+Failed to add relation "Copy Transforms"
+Could not find op_from: OperationKey(type: BONE, component name: 'ORG-f_ring.01.L', operation code: BONE_DONE)
+
+Trace:
+
+Depth    Type                     Name
+-----    ----                     ----
+1        Object                   KRISHNA_rig_deform
+2        Pose Channel             DEF-f_ring.01.L
+3        Constraint               Copy Transforms
+
+find_node_operation: Failed for (BONE_DONE, '')
+--------------------------------------------------------------------
+Failed to add relation "Copy Transforms"
+Could not find op_from: OperationKey(type: BONE, component name: 'ORG-f_ring.02.L', operation code: BONE_DONE)
+
+Trace:
+
+Depth    Type                     Name
+-----    ----                     ----
+1        Object                   KRISHNA_rig_deform
+2        Pose Channel             DEF-f_ring.02.L
+3        Constraint               Copy Transforms
+
+find_node_operation: Failed for (BONE_DONE, '')
+--------------------------------------------------------------------
+Failed to add relation "Copy Transforms"
+Could not find op_from: OperationKey(type: BONE, component name: 'ORG-f_ring.03.L', operation code: BONE_DONE)
+
+Trace:
+
+Depth    Type                     Name
+-----    ----                     ----
+1        Object                   KRISHNA_rig_deform
+2        Pose Channel             DEF-f_ring.03.L
+3        Constraint               Copy Transforms
+
+find_node_operation: Failed for (BONE_DONE, '')
+--------------------------------------------------------------------
+Failed to add relation "Copy Transforms"
+Could not find op_from: OperationKey(type: BONE, component name: 'ORG-f_pinky.01.L', operation code: BONE_DONE)
+
+Trace:
+
+Depth    Type                     Name
+-----    ----                     ----
+1        Object                   KRISHNA_rig_deform
+2        Pose Channel             DEF-f_pinky.01.L
+3        Constraint               Copy Transforms
+
+find_node_operation: Failed for (BONE_DONE, '')
+--------------------------------------------------------------------
+Failed to add relation "Copy Transforms"
+Could not find op_from: OperationKey(type: BONE, component name: 'ORG-f_pinky.02.L', operation code: BONE_DONE)
+
+Trace:
+
+Depth    Type                     Name
+-----    ----                     ----
+1        Object                   KRISHNA_rig_deform
+2        Pose Channel             DEF-f_pinky.02.L
+3        Constraint               Copy Transforms
+
+find_node_operation: Failed for (BONE_DONE, '')
+--------------------------------------------------------------------
+Failed to add relation "Copy Transforms"
+Could not find op_from: OperationKey(type: BONE, component name: 'ORG-f_pinky.03.L', operation code: BONE_DONE)
+
+Trace:
+
+Depth    Type                     Name
+-----    ----                     ----
+1        Object                   KRISHNA_rig_deform
+2        Pose Channel             DEF-f_pinky.03.L
+3        Constraint               Copy Transforms
+
+find_node_operation: Failed for (BONE_DONE, '')
+--------------------------------------------------------------------
+Failed to add relation "Copy Transforms"
+Could not find op_from: OperationKey(type: BONE, component name: 'upper_arm_tweak.R', operation code: BONE_DONE)
+
+Trace:
+
+Depth    Type                     Name
+-----    ----                     ----
+1        Object                   KRISHNA_rig_deform
+2        Pose Channel             DEF-upper_arm.R
+3        Constraint               Copy Transforms
+
+find_node_operation: Failed for (BONE_DONE, '')
+--------------------------------------------------------------------
+Failed to add relation "Stretch To"
+Could not find op_from: OperationKey(type: BONE, component name: 'upper_arm_tweak.R.001', operation code: BONE_DONE)
+
+Trace:
+
+Depth    Type                     Name
+-----    ----                     ----
+1        Object                   KRISHNA_rig_deform
+2        Pose Channel             DEF-upper_arm.R
+3        Constraint               Stretch To
+
+find_node_operation: Failed for (BONE_DONE, '')
+--------------------------------------------------------------------
+Failed to add relation "Copy Transforms"
+Could not find op_from: OperationKey(type: BONE, component name: 'upper_arm_tweak.R.001', operation code: BONE_DONE)
+
+Trace:
+
+Depth    Type                     Name
+-----    ----                     ----
+1        Object                   KRISHNA_rig_deform
+2        Pose Channel             DEF-upper_arm.R.001
+3        Constraint               Copy Transforms
+
+find_node_operation: Failed for (BONE_DONE, '')
+--------------------------------------------------------------------
+Failed to add relation "Stretch To"
+Could not find op_from: OperationKey(type: BONE, component name: 'forearm_tweak.R', operation code: BONE_DONE)
+
+Trace:
+
+Depth    Type                     Name
+-----    ----                     ----
+1        Object                   KRISHNA_rig_deform
+2        Pose Channel             DEF-upper_arm.R.001
+3        Constraint               Stretch To
+
+find_node_operation: Failed for (BONE_DONE, '')
+--------------------------------------------------------------------
+Failed to add relation "Copy Transforms"
+Could not find op_from: OperationKey(type: BONE, component name: 'forearm_tweak.R', operation code: BONE_DONE)
+
+Trace:
+
+Depth    Type                     Name
+-----    ----                     ----
+1        Object                   KRISHNA_rig_deform
+2        Pose Channel             DEF-forearm.R
+3        Constraint               Copy Transforms
+
+find_node_operation: Failed for (BONE_DONE, '')
+--------------------------------------------------------------------
+Failed to add relation "Stretch To"
+Could not find op_from: OperationKey(type: BONE, component name: 'forearm_tweak.R.001', operation code: BONE_DONE)
+
+Trace:
+
+Depth    Type                     Name
+-----    ----                     ----
+1        Object                   KRISHNA_rig_deform
+2        Pose Channel             DEF-forearm.R
+3        Constraint               Stretch To
+
+find_node_operation: Failed for (BONE_DONE, '')
+--------------------------------------------------------------------
+Failed to add relation "Copy Transforms"
+Could not find op_from: OperationKey(type: BONE, component name: 'forearm_tweak.R.001', operation code: BONE_DONE)
+
+Trace:
+
+Depth    Type                     Name
+-----    ----                     ----
+1        Object                   KRISHNA_rig_deform
+2        Pose Channel             DEF-forearm.R.001
+3        Constraint               Copy Transforms
+
+find_node_operation: Failed for (BONE_DONE, '')
+--------------------------------------------------------------------
+Failed to add relation "Stretch To"
+Could not find op_from: OperationKey(type: BONE, component name: 'hand_tweak.R', operation code: BONE_DONE)
+
+Trace:
+
+Depth    Type                     Name
+-----    ----                     ----
+1        Object                   KRISHNA_rig_deform
+2        Pose Channel             DEF-forearm.R.001
+3        Constraint               Stretch To
+
+find_node_operation: Failed for (BONE_DONE, '')
+--------------------------------------------------------------------
+Failed to add relation "Copy Transforms"
+Could not find op_from: OperationKey(type: BONE, component name: 'hand_tweak.R', operation code: BONE_DONE)
+
+Trace:
+
+Depth    Type                     Name
+-----    ----                     ----
+1        Object                   KRISHNA_rig_deform
+2        Pose Channel             DEF-hand.R
+3        Constraint               Copy Transforms
+
+find_node_operation: Failed for (BONE_DONE, '')
+--------------------------------------------------------------------
+Failed to add relation "Copy Transforms"
+Could not find op_from: OperationKey(type: BONE, component name: 'ORG-f_index.01.R', operation code: BONE_DONE)
+
+Trace:
+
+Depth    Type                     Name
+-----    ----                     ----
+1        Object                   KRISHNA_rig_deform
+2        Pose Channel             DEF-f_index.01.R
+3        Constraint               Copy Transforms
+
+find_node_operation: Failed for (BONE_DONE, '')
+--------------------------------------------------------------------
+Failed to add relation "Copy Transforms"
+Could not find op_from: OperationKey(type: BONE, component name: 'ORG-f_index.02.R', operation code: BONE_DONE)
+
+Trace:
+
+Depth    Type                     Name
+-----    ----                     ----
+1        Object                   KRISHNA_rig_deform
+2        Pose Channel             DEF-f_index.02.R
+3        Constraint               Copy Transforms
+
+find_node_operation: Failed for (BONE_DONE, '')
+--------------------------------------------------------------------
+Failed to add relation "Copy Transforms"
+Could not find op_from: OperationKey(type: BONE, component name: 'ORG-f_index.03.R', operation code: BONE_DONE)
+
+Trace:
+
+Depth    Type                     Name
+-----    ----                     ----
+1        Object                   KRISHNA_rig_deform
+2        Pose Channel             DEF-f_index.03.R
+3        Constraint               Copy Transforms
+
+find_node_operation: Failed for (BONE_DONE, '')
+--------------------------------------------------------------------
+Failed to add relation "Copy Transforms"
+Could not find op_from: OperationKey(type: BONE, component name: 'ORG-thumb.01.R', operation code: BONE_DONE)
+
+Trace:
+
+Depth    Type                     Name
+-----    ----                     ----
+1        Object                   KRISHNA_rig_deform
+2        Pose Channel             DEF-thumb.01.R
+3        Constraint               Copy Transforms
+
+find_node_operation: Failed for (BONE_DONE, '')
+--------------------------------------------------------------------
+Failed to add relation "Copy Transforms"
+Could not find op_from: OperationKey(type: BONE, component name: 'ORG-thumb.02.R', operation code: BONE_DONE)
+
+Trace:
+
+Depth    Type                     Name
+-----    ----                     ----
+1        Object                   KRISHNA_rig_deform
+2        Pose Channel             DEF-thumb.02.R
+3        Constraint               Copy Transforms
+
+find_node_operation: Failed for (BONE_DONE, '')
+--------------------------------------------------------------------
+Failed to add relation "Copy Transforms"
+Could not find op_from: OperationKey(type: BONE, component name: 'ORG-thumb.03.R', operation code: BONE_DONE)
+
+Trace:
+
+Depth    Type                     Name
+-----    ----                     ----
+1        Object                   KRISHNA_rig_deform
+2        Pose Channel             DEF-thumb.03.R
+3        Constraint               Copy Transforms
+
+find_node_operation: Failed for (BONE_DONE, '')
+--------------------------------------------------------------------
+Failed to add relation "Copy Transforms"
+Could not find op_from: OperationKey(type: BONE, component name: 'ORG-f_middle.01.R', operation code: BONE_DONE)
+
+Trace:
+
+Depth    Type                     Name
+-----    ----                     ----
+1        Object                   KRISHNA_rig_deform
+2        Pose Channel             DEF-f_middle.01.R
+3        Constraint               Copy Transforms
+
+find_node_operation: Failed for (BONE_DONE, '')
+--------------------------------------------------------------------
+Failed to add relation "Copy Transforms"
+Could not find op_from: OperationKey(type: BONE, component name: 'ORG-f_middle.02.R', operation code: BONE_DONE)
+
+Trace:
+
+Depth    Type                     Name
+-----    ----                     ----
+1        Object                   KRISHNA_rig_deform
+2        Pose Channel             DEF-f_middle.02.R
+3        Constraint               Copy Transforms
+
+find_node_operation: Failed for (BONE_DONE, '')
+--------------------------------------------------------------------
+Failed to add relation "Copy Transforms"
+Could not find op_from: OperationKey(type: BONE, component name: 'ORG-f_middle.03.R', operation code: BONE_DONE)
+
+Trace:
+
+Depth    Type                     Name
+-----    ----                     ----
+1        Object                   KRISHNA_rig_deform
+2        Pose Channel             DEF-f_middle.03.R
+3        Constraint               Copy Transforms
+
+find_node_operation: Failed for (BONE_DONE, '')
+--------------------------------------------------------------------
+Failed to add relation "Copy Transforms"
+Could not find op_from: OperationKey(type: BONE, component name: 'ORG-f_ring.01.R', operation code: BONE_DONE)
+
+Trace:
+
+Depth    Type                     Name
+-----    ----                     ----
+1        Object                   KRISHNA_rig_deform
+2        Pose Channel             DEF-f_ring.01.R
+3        Constraint               Copy Transforms
+
+find_node_operation: Failed for (BONE_DONE, '')
+--------------------------------------------------------------------
+Failed to add relation "Copy Transforms"
+Could not find op_from: OperationKey(type: BONE, component name: 'ORG-f_ring.02.R', operation code: BONE_DONE)
+
+Trace:
+
+Depth    Type                     Name
+-----    ----                     ----
+1        Object                   KRISHNA_rig_deform
+2        Pose Channel             DEF-f_ring.02.R
+3        Constraint               Copy Transforms
+
+find_node_operation: Failed for (BONE_DONE, '')
+--------------------------------------------------------------------
+Failed to add relation "Copy Transforms"
+Could not find op_from: OperationKey(type: BONE, component name: 'ORG-f_ring.03.R', operation code: BONE_DONE)
+
+Trace:
+
+Depth    Type                     Name
+-----    ----                     ----
+1        Object                   KRISHNA_rig_deform
+2        Pose Channel             DEF-f_ring.03.R
+3        Constraint               Copy Transforms
+
+find_node_operation: Failed for (BONE_DONE, '')
+--------------------------------------------------------------------
+Failed to add relation "Copy Transforms"
+Could not find op_from: OperationKey(type: BONE, component name: 'ORG-f_pinky.01.R', operation code: BONE_DONE)
+
+Trace:
+
+Depth    Type                     Name
+-----    ----                     ----
+1        Object                   KRISHNA_rig_deform
+2        Pose Channel             DEF-f_pinky.01.R
+3        Constraint               Copy Transforms
+
+find_node_operation: Failed for (BONE_DONE, '')
+--------------------------------------------------------------------
+Failed to add relation "Copy Transforms"
+Could not find op_from: OperationKey(type: BONE, component name: 'ORG-f_pinky.02.R', operation code: BONE_DONE)
+
+Trace:
+
+Depth    Type                     Name
+-----    ----                     ----
+1        Object                   KRISHNA_rig_deform
+2        Pose Channel             DEF-f_pinky.02.R
+3        Constraint               Copy Transforms
+
+find_node_operation: Failed for (BONE_DONE, '')
+--------------------------------------------------------------------
+Failed to add relation "Copy Transforms"
+Could not find op_from: OperationKey(type: BONE, component name: 'ORG-f_pinky.03.R', operation code: BONE_DONE)
+
+Trace:
+
+Depth    Type                     Name
+-----    ----                     ----
+1        Object                   KRISHNA_rig_deform
+2        Pose Channel             DEF-f_pinky.03.R
+3        Constraint               Copy Transforms
+
+BVH Exported: C:/Users/dharm/MahabharatBuild/youtube_demos/out/124\KRISHNA_rig_deform.bvh frames:24
+
+exported C:/Users/dharm/MahabharatBuild/youtube_demos/out/124
+Traceback (most recent call last):
+  File "C:\Program Files\Blender Foundation\Blender 5.3\5.3\scripts\modules\addon_utils.py", line 601, in disable
+    mod.unregister()
+    ~~~~~~~~~~~~~~^^
+  File "C:\Users\dharm\AppData\Roaming\Blender Foundation\Blender\5.3\scripts\addons\Expy-Kit-main\__init__.py", line 49, in unregister
+    ui.unregister_classes()
+    ~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\dharm\AppData\Roaming\Blender Foundation\Blender\5.3\scripts\addons\Expy-Kit-main\ui.py", line 1151, in unregister_classes
+    bpy.utils.unregister_class(VIEW3D_PT_EditArmPanel)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: unregister_class(...):, missing bl_rna attribute from '_RNAMeta' instance (may not be registered)
+Removed console handler from 0 loggers.
+### Unloading Rokoko Studio Live for Blender...
+### Unloaded Rokoko Studio Live for Blender successfully!
+
+Exception in module unregister(): 'C:\\Users\\dharm\\AppData\\Roaming\\Blender Foundation\\Blender\\5.3\\scripts\\addons\\Expy-Kit-main\\__init__.py'
+
+Blender quit
+EXIT 0

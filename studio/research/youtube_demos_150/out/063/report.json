@@ -1,0 +1,17 @@
+{
+  "object": "Brass_InkWater_Ganesha_CC0",
+  "height_m": 0.0814,
+  "footprint_m": [
+    0.3553,
+    0.3435
+  ],
+  "height_ok": false,
+  "tris": 3344,
+  "tris_ok": true,
+  "non_manifold": 0,
+  "no_uv": [],
+  "untextured_materials": [],
+  "transforms_applied": false,
+  "origin_on_ground": true,
+  "pass": false
+}

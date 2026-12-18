@@ -1,0 +1,21 @@
+C:\Users\dharm\MahabharatBuild\youtube_demos\src\demos\058_face_flipbook_rig\face_flipbook.py:43: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m.use_nodes = True
+flipbook ready on TestHead
+00:03.500  render           | Saved: 'C:\Users\dharm\MahabharatBuild\youtube_demos\out\058\result.png'
+00:03.500  reports          | WARNING Path 'mouths\mouth_0001.png' cannot be made relative for Image 'm0'
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+00:03.500  reports          | WARNING Path 'mouths\mouth_0002.png' cannot be made relative for Image 'm1'
+00:03.500  reports          | WARNING Path 'mouths\mouth_0003.png' cannot be made relative for Image 'm2'
+00:03.500  reports          | WARNING Path 'mouths\mouth_0004.png' cannot be made relative for Image 'm3'
+00:03.500  reports          | WARNING Path 'mouths\mouth_0005.png' cannot be made relative for Image 'm4'
+00:03.500  reports          | WARNING Path 'mouths\mouth_0006.png' cannot be made relative for Image 'm5'
+00:03.500  reports          | WARNING Path 'mouths\mouth_0007.png' cannot be made relative for Image 'm6'
+00:03.500  reports          | WARNING Path 'mouths\mouth_0008.png' cannot be made relative for Image 'm7'
+00:03.500  reports          | WARNING Path 'mouths\mouth_0009.png' cannot be made relative for Image 'm8'
+00:03.500  reports          | WARNING Path 'mouths\mouth_0001.png' cannot be made relative for Image 'mouth_0001.png'
+YD_SNAP_OK
+Info: Saved copy as "result.blend"
+YD_SAVED
+
+Blender quit
+EXIT 0

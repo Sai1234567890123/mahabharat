@@ -1,0 +1,18 @@
+[b53_compat] compositor property aliases installed
+00:01.875  blend            | Read blend: "C:\Users\dharm\MahabharatBuild\youtube_demos\repo\world\hermitage\hermitage_set.blend"
+C:\Users\dharm\MahabharatBuild\youtube_demos\src\demos\083_gradient_volume_fog\hermitage_mist.py:60: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m.use_nodes = True
+C:\Users\dharm\MahabharatBuild\youtube_demos\src\demos\083_gradient_volume_fog\hermitage_mist.py:148: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m.use_nodes = True
+C:\Users\dharm\MahabharatBuild\youtube_demos\src\demos\083_gradient_volume_fog\hermitage_mist.py:197: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m.use_nodes = True
+00:09.375  render           | Saved: 'C:\Users\dharm\MahabharatBuild\youtube_demos\out\083\S01_mist.png'
+opened C:/Users/dharm/MahabharatBuild/youtube_demos/repo\world\hermitage\hermitage_set.blend
+Info: Saved copy as "S01_mist.blend"
+done: C:/Users/dharm/MahabharatBuild/youtube_demos/repo\../out/083
+Info: Saved copy as "result.blend"
+YD_SAVED
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+EXIT 0

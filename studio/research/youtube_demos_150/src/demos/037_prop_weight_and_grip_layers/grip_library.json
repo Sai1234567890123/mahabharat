@@ -1,0 +1,12 @@
+{
+  "_note": "Additive finger poses (degrees per joint) for anim_lib.Hero.fingers(side, curl, spread, point, thumb). Study 037: indie teams keep a hand library instead of capturing hands.",
+  "bow_grip_L":       {"side": "L", "curl": 70, "spread": 0, "point": false, "thumb": 35, "use": "teaser A04/A06 bow hand (Arjuna, Karna)"},
+  "string_draw_R":    {"side": "R", "curl": 45, "spread": -4, "point": false, "thumb": 20, "use": "teaser A04/A06 three-finger draw to the jaw"},
+  "release_open_R":   {"side": "R", "curl": 8, "spread": 10, "point": false, "thumb": 5, "use": "teaser A06 release, held 4-8 frames"},
+  "stylus_grip_R":    {"side": "R", "curl": 55, "spread": -6, "point": true, "thumb": 40, "use": "S1E01 sc01 S08/S09/S10 Ganesha writing (index guides the stylus)"},
+  "tusk_snap_R":      {"side": "R", "curl": 85, "spread": -8, "point": false, "thumb": 60, "use": "S1E01 sc01 S09 Ganesha grips the tusk before the snap"},
+  "anjali_L":         {"side": "L", "curl": 5, "spread": -10, "point": false, "thumb": 0, "use": "S1E01 sc01 S03 Vyasa joined palms (mirror for R)"},
+  "anjali_R":         {"side": "R", "curl": 5, "spread": -10, "point": false, "thumb": 0, "use": "S1E01 sc01 S03 Vyasa joined palms"},
+  "abhaya_R":         {"side": "R", "curl": 0, "spread": 4, "point": false, "thumb": 0, "use": "S1E01 sc01 S05 Brahma blessing hand"},
+  "rest_on_knee_L":   {"side": "L", "curl": 25, "spread": 3, "point": false, "thumb": 12, "use": "seated Vyasa idle (S01, S02, S10)"}
+}

@@ -1,0 +1,19 @@
+{
+ "body": "KRISHNA_body",
+ "armature": "KRISHNA_rig",
+ "verts": 55237,
+ "doubles": 0,
+ "unweighted": 0,
+ "over_4_influences": 476,
+ "empty_deform_groups": [
+  "DEF-palm.01.L",
+  "DEF-palm.01.R",
+  "DEF-palm.02.L",
+  "DEF-palm.02.R",
+  "DEF-palm.03.L",
+  "DEF-palm.03.R",
+  "DEF-palm.04.L",
+  "DEF-palm.04.R"
+ ],
+ "hint": "doubles>0: Mesh > Clean Up > Merge by Distance, then re-weight; unweighted>0: Weight Paint with Add brush"
+}

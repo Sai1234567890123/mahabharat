@@ -1,0 +1,23 @@
+[b53_compat] compositor property aliases installed
+Info: Saved as "chain.blend"
+{
+  "hero": "krishna",
+  "moves": [
+    "move05_bow_draw",
+    "move06_block"
+  ],
+  "seams": [
+    {
+      "frame": 40,
+      "crossfade_from": 32,
+      "root_jump_m_before": 0.0,
+      "max_rot_step_at_seam": 0.0769
+    }
+  ]
+}
+Info: Saved copy as "result.blend"
+YD_SAVED
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+EXIT 0

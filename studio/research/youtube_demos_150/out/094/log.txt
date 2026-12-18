@@ -1,0 +1,17 @@
+[b53_compat] compositor property aliases installed
+C:\Users\dharm\MahabharatBuild\youtube_demos\src\demos\094_proxy_breath_skinbrush\make_skin_brush.py:7: DeprecationWarning: 'Scene.compositing_node_group' is expected to be removed in Blender 6.0
+  if hasattr(sc, "compositing_node_group"):
+C:\Users\dharm\MahabharatBuild\youtube_demos\src\demos\094_proxy_breath_skinbrush\make_skin_brush.py:10: DeprecationWarning: 'Scene.compositing_node_group' is expected to be removed in Blender 6.0
+  sc.compositing_node_group = t
+00:05.750  render           | Saved: 'C:\Users\dharm\MahabharatBuild\youtube_demos\out\094\brushes\bark.png'
+00:07.172  render           | Saved: 'C:\Users\dharm\MahabharatBuild\youtube_demos\out\094\brushes\thatch.png'
+00:08.922  render           | Saved: 'C:\Users\dharm\MahabharatBuild\youtube_demos\out\094\brushes\elephant.png'
+D094 brush: C:\Users\dharm\MahabharatBuild\youtube_demos\out\094\brushes\bark.png
+D094 brush: C:\Users\dharm\MahabharatBuild\youtube_demos\out\094\brushes\thatch.png
+D094 brush: C:\Users\dharm\MahabharatBuild\youtube_demos\out\094\brushes\elephant.png
+Info: Saved copy as "result.blend"
+YD_SAVED
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+EXIT 0

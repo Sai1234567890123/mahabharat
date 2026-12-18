@@ -1,0 +1,14 @@
+C:\Users\dharm\MahabharatBuild\youtube_demos\src\demos\055_lookdev_test_chamber\test_chamber.py:24: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m.use_nodes = True
+C:\Users\dharm\MahabharatBuild\youtube_demos\src\demos\055_lookdev_test_chamber\test_chamber.py:77: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  bsdf = next((n for n in m.node_tree.nodes if n.type == "BSDF_PRINCIPLED"), None) if m and m.use_nodes else None
+00:12.282  render           | Saved: 'C:\Users\dharm\MahabharatBuild\youtube_demos\out\055\chamber_coat_0.0.png'
+00:22.641  render           | Saved: 'C:\Users\dharm\MahabharatBuild\youtube_demos\out\055\chamber_coat_0.5.png'
+00:33.047  render           | Saved: 'C:\Users\dharm\MahabharatBuild\youtube_demos\out\055\chamber_coat_1.0.png'
+done -> C:/Users/dharm/MahabharatBuild/youtube_demos/out/055
+Info: Saved copy as "result.blend"
+YD_SAVED
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+EXIT 0

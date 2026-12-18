@@ -1,0 +1,27 @@
+# Fixes made while running the demos on sai's PC (Blender 5.3, UE 5.8)
+- 009 principles_pass: removing keys one by one with fast=True raised "Keyframe not in F-Curve"; now clears the curve.
+- 038 comp_relight: 5.3's Normal node has no input; the facing term is now a Vector Math dot product; ColorRamp falls back to ShaderNodeValToRGB.
+- 038, 111: render-pass sockets were renamed in 5.x (DiffCol -> Diffuse Color, AO -> Ambient Occlusion, Emit -> Emission); both names are tried now.
+- 147 ref_board: Blender's Python has no Pillow, so the 4-up board was put together from its tiles with system Python (tools/board_147.py logic inline in the runner notes).
+- 097 project_paintover: applying UV Project failed on meshes shared by several objects; each target now gets its own mesh copy first.
+- 149 bake_high_to_low: Quadriflow can cancel without raising on TRELLIS meshes (low stayed 128k faces); now decimates whenever the result is still over 1.5x the target.
+- 149 double_eye: the iris used the sphere's own UVs, so the front cap showed the image's white top row; now projected in object space onto the cap.
+- 147 split_sheet: the figure box assumed a black background, so white turnaround sheets were taken whole; the background is now read from the corner pixel.
+- 012 nla_layer_fix: built anim_lib.Hero with only the rig; Hero needs (rig, body, head, visemes), now found from the rig's child meshes.
+- 015 painterly_set_post: CompositorNodeMixRGB is gone in 5.x; falls back to the generic Mix node (RGBA, Multiply).
+- 027 separation_check, 031 semantic_labels: sorted() on Blender objects raises in 5.x; sorted by name.
+- 033 petal_manifest: Random Value sockets are no longer at fixed indices; the enabled Min/Max/Value sockets are looked up by name.
+- 143 render_cards: falls back to the installed Chrome when Playwright has not downloaded its own Chromium.
+- Blender 5.x output formats (046, 048, 060, 077, 104, 111): video and multilayer EXR need `image_settings.media_type` ("VIDEO" / "MULTI_LAYER_IMAGE") set before `file_format`; added a guarded setattr in front of each.
+- Compositor ColorRamp / Map Range (049, 094 and others): the Compositor* versions are gone; the Shader* versions are used when the old type is missing.
+- 049 plate_match_haze: MixRGB -> generic Mix node (RGBA), colour sockets 6/7, result socket 2.
+- Added src/demos/_common/b53_compat.py, loaded before every demo: maps the old compositor node property names (glare_type, threshold, size_x/size_y, lift/gamma/gain, correction_method, scale space, crop rel_*) onto Blender 5's input sockets, including menu values (FOG_GLOW -> Fog Glow).
+- b53_compat: File Output node base_path -> directory. 080 ref_pose_kit: bone selection moved to pose bones in 5.x.
+- b53_compat: Action.fcurves restored as the first slot's channelbag F-curves (layered actions in 5.x), which many animation demos use.
+- 093 fire_arc_gp: bpy.data.grease_pencils_v3 is bpy.data.grease_pencils in 5.x. 094 make_skin_brush: Shader Map Range uses `clamp`. 101 arrival_pop: render path used os.path.abspath on a `//` path; now bpy.path.abspath.
+- 097 uv_eye needs //paintover/pupil.png; a stand-in pupil (inputs/pupil.png) is copied in for the run.
+- 104 seq_to_mp4: an empty strips collection is falsy, so it fell back to the removed sequences; b53_compat also aliases sequences -> strips. 105: RGB tuples padded for RGBA lift/gain sockets. 111 pass_outputs: 5.x File Output items need new(socket_type, name) and directory/file_name.
+- 122 paintover_passes: File Output slots -> 5.x items. 127: node is ShaderNodeVolumePrincipled. 130 ganga_water: --fine-res (default 48) added; 48 crashed the 8 GB PC, run at 20. 129 needs a base .blend with BASE_head; stand-in inputs/base_head.blend made from the hero head.
+- 033 petal_manifest: 5.x geometry-nodes modifier inputs are mod.properties.inputs.<id>.value, not ID properties. 043 wiggle_bake: fcurve_ensure_for_datablock needs the action assigned to the rig first.
+- 079, 122: the 5.x File Output node defaults to multilayer EXR; media_type IMAGE set before PNG. 094: Map Range sockets by index (Shader Map Range names its output Result). 129: stand-in base head (inputs/base_head.blend, landmark vertex groups) and landmark JSON in the arjuna format (inputs/krishna_face_landmarks.json).
+- 122: AO pass is named Ambient Occlusion in 5.x.

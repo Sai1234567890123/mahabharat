@@ -1,0 +1,336 @@
+00:05.797  blend            | Read blend: "C:\Users\dharm\MahabharatBuild\youtube_demos\fixtures\fx_shot.blend"
+C:\Users\dharm\MahabharatBuild\youtube_demos\src\demos\097_camera_projected_paintover\project_paintover.py:50: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  mat.use_nodes = True
+RLSP: enter __init__
+RLSP: exit __init__
+LOADED UPDATER!
+Error: LZ4 module didn't load. Unsupported OS or Python version!
+Traceback (most recent call last):
+  File "C:\Users\dharm\AppData\Roaming\Blender Foundation\Blender\5.3\scripts\addons\rokoko-studio-live-blender-1-4-4\core\login_manager.py", line 27, in <module>
+    import boto3
+ModuleNotFoundError: No module named 'boto3'
+
+
+### Loading Rokoko Studio Live for Blender...
+### Loaded Rokoko Studio Live for Blender successfully!
+
+[D097] projected: Terrain_HermitageBank
+[D097] projected: Malini_ShorePebbles
+[D097] projected: Malini_River_Water
+[D097] projected: Malini_MistLayer_1
+[D097] projected: Malini_MistLayer_2
+[D097] projected: Malini_MistLayer_3
+[D097] projected: Malini_MistLayer_4
+[D097] projected: Malini_MistLayer_5
+[D097] projected: Hut_EarthenPlinth_Base
+[D097] projected: Hut_EarthenPlinth_Step
+[D097] projected: Hut_CurvedMudWall
+[D097] projected: Hut_DarkFloor
+[D097] projected: Hut_DoorPost_L
+[D097] projected: Hut_DoorPost_R
+[D097] projected: Hut_DoorLintel
+[D097] projected: Hut_VerandahPole_00
+[D097] projected: Hut_VerandahPole_01
+[D097] projected: Hut_VerandahPole_02
+[D097] projected: Hut_VerandahPole_03
+[D097] projected: Hut_VerandahPole_04
+[D097] projected: Hut_VerandahPole_05
+[D097] projected: Hut_VerandahPole_06
+[D097] projected: Hut_VerandahPole_07
+[D097] projected: Hut_VerandahPole_08
+[D097] projected: Hut_VerandahPole_09
+[D097] projected: Hut_VerandahPole_10
+[D097] projected: Hut_ThatchTier_1
+[D097] projected: Hut_ThatchTier_2
+[D097] projected: Hut_ThatchTier_3
+[D097] projected: Hut_ThatchTier_4
+[D097] projected: Hut_ThatchTier_5
+[D097] projected: Hut_KusaApexSheaf
+[D097] projected: Hut_ApexCord
+[D097] projected: Homa_AltarStep1
+[D097] projected: Homa_AltarStep2
+[D097] projected: Homa_FirePit_CC0
+[D097] projected: Homa_EmberBed
+[D097] projected: Homa_AgniTongue_0
+[D097] projected: Homa_AgniTongue_1
+[D097] projected: Homa_AgniTongue_2
+[D097] projected: Homa_AgniTongue_3
+[D097] projected: Homa_AgniTongue_4
+[D097] projected: Homa_AgniTongue_5
+[D097] projected: Homa_AgniTongue_6
+[D097] projected: Homa_SmokeRibbon_1
+[D097] projected: Homa_SmokeRibbon_2
+[D097] projected: Homa_SmokeRibbon_3
+[D097] projected: Diya_ClayStand
+[D097] projected: Diya_BrassStem
+[D097] projected: Diya_BrassBowl
+[D097] projected: Diya_GheePool
+[D097] projected: Diya_CottonWick
+[D097] projected: Diya_Flame_Outer
+[D097] projected: Diya_Flame_Core
+[D097] projected: PalmLeaf_Hero_Active
+[D097] projected: PalmLeaf_Hero_Finished1
+[D097] projected: PalmLeaf_Hero_Finished2
+[D097] projected: PalmCord_HeroStack
+[D097] projected: BirchBark_Hero_01
+[D097] projected: BirchBark_Hero_02
+[D097] projected: Vedic_Bronze_Stylus
+[D097] projected: Vedic_Bronze_StylusKnob
+[D097] projected: Vedic_ClayPot_1_CC0
+[D097] projected: Vedic_ClayPot_2_CC0
+[D097] projected: Vedic_ClayPot_3_CC0
+[D097] projected: Vedic_ClayPot_4_CC0
+[D097] projected: Vedic_ClayPot_5_CC0
+[D097] projected: Banyan_Roots1_CC0
+[D097] projected: Banyan_Roots2_CC0_0
+[D097] projected: Banyan_Roots2_CC0_1
+[D097] projected: Banyan_Roots2_CC0_2
+[D097] projected: Banyan_Roots2_CC0_3
+[D097] projected: Banyan_Roots2_CC0_4
+[D097] projected: Banyan_Roots2_CC0_5
+[D097] projected: Banyan_Roots2_CC0_6
+[D097] projected: Banyan_Roots2_CC0_7
+[D097] projected: Banyan_MainTrunk
+[D097] projected: Banyan_Stem_1
+[D097] projected: Banyan_Stem_2
+[D097] projected: Banyan_Stem_3
+[D097] projected: Banyan_PrimaryBough_1
+[D097] projected: Banyan_PrimaryBough_2
+[D097] projected: Banyan_PrimaryBough_3
+[D097] projected: Banyan_PrimaryBough_4
+[D097] projected: Banyan_AerialRoot_01
+[D097] projected: Banyan_AerialRoot_02
+[D097] projected: Banyan_AerialRoot_03
+[D097] projected: Banyan_AerialRoot_04
+[D097] projected: Banyan_AerialRoot_05
+[D097] projected: Banyan_AerialRoot_06
+[D097] projected: Banyan_AerialRoot_07
+[D097] projected: Banyan_AerialRoot_08
+[D097] projected: Banyan_AerialRoot_09
+[D097] projected: Banyan_AerialRoot_10
+[D097] projected: Banyan_AerialRoot_11
+[D097] projected: Banyan_AerialRoot_12
+[D097] projected: Banyan_AerialRoot_13
+[D097] projected: RightBanyan_Trunk
+[D097] projected: RightBanyan_LimbL
+[D097] projected: RightBanyan_LimbR
+[D097] projected: RightBanyan_AerialRoot_1
+[D097] projected: RightBanyan_AerialRoot_2
+[D097] projected: RightBanyan_AerialRoot_3
+[D097] projected: Banyan_Crown_01
+[D097] projected: Banyan_Sprig_01
+[D097] projected: Banyan_Crown_02
+[D097] projected: Banyan_Sprig_02
+[D097] projected: Banyan_Crown_03
+[D097] projected: Banyan_Sprig_03
+[D097] projected: Banyan_Crown_04
+[D097] projected: Banyan_Sprig_04
+[D097] projected: Banyan_Crown_05
+[D097] projected: Banyan_Sprig_05
+[D097] projected: Banyan_Crown_06
+[D097] projected: Banyan_Sprig_06
+[D097] projected: Banyan_Crown_07
+[D097] projected: Banyan_Sprig_07
+[D097] projected: Banyan_Crown_08
+[D097] projected: Banyan_Sprig_08
+[D097] projected: Banyan_Crown_09
+[D097] projected: Banyan_Sprig_09
+[D097] projected: Banyan_Crown_10
+[D097] projected: Banyan_Sprig_10
+[D097] projected: Banyan_Crown_11
+[D097] projected: Banyan_Sprig_11
+[D097] projected: Banyan_Crown_12
+[D097] projected: Banyan_Sprig_12
+[D097] projected: Banyan_Crown_13
+[D097] projected: Banyan_Sprig_13
+[D097] projected: Banyan_Crown_14
+[D097] projected: Banyan_Sprig_14
+[D097] projected: Banyan_Crown_15
+[D097] projected: Banyan_Sprig_15
+[D097] projected: Banyan_Crown_16
+[D097] projected: Banyan_Sprig_16
+[D097] projected: Banyan_Crown_17
+[D097] projected: Banyan_Sprig_17
+[D097] projected: Banyan_Crown_18
+[D097] projected: Banyan_Sprig_18
+[D097] projected: Banyan_Crown_19
+[D097] projected: Banyan_Sprig_19
+[D097] projected: Banyan_Crown_20
+[D097] projected: Banyan_Sprig_20
+[D097] projected: Banyan_Crown_21
+[D097] projected: Banyan_Sprig_21
+[D097] projected: FarShore_Forest_01
+[D097] projected: FarShore_Forest_02
+[D097] projected: FarShore_Forest_03
+[D097] projected: FarShore_Forest_04
+[D097] projected: FarShore_Forest_05
+[D097] projected: FarShore_Forest_06
+[D097] projected: FarShore_Forest_07
+[D097] projected: FarShore_Forest_08
+[D097] projected: FarShore_Forest_09
+[D097] projected: FarShore_Forest_10
+[D097] projected: FarShore_Forest_11
+[D097] projected: FarShore_Forest_12
+[D097] projected: FarShore_Forest_13
+[D097] projected: FarShore_Forest_14
+[D097] projected: FarShore_Forest_15
+[D097] projected: FarShore_Forest_16
+[D097] projected: River_Boulder_Right_CC0
+[D097] projected: River_Boulder_Left_CC0
+[D097] projected: Mossy_BankRocks_CC0_0
+[D097] projected: Mossy_BankRocks_CC0_1
+[D097] projected: Mossy_BankRocks_CC0_2
+[D097] projected: Mossy_BankRocks_CC0_3
+[D097] projected: Mossy_BankRocks_CC0_4
+[D097] projected: Mossy_BankRocks_CC0_5
+[D097] projected: Hermitage_Fern_1_CC0_0
+[D097] projected: Hermitage_Fern_1_CC0_1
+[D097] projected: Hermitage_Fern_1_CC0_2
+[D097] projected: Hermitage_Fern_1_CC0_3
+[D097] projected: Hermitage_Fern_2_CC0_0
+[D097] projected: Hermitage_Fern_2_CC0_1
+[D097] projected: Hermitage_Fern_2_CC0_2
+[D097] projected: Hermitage_Fern_2_CC0_3
+[D097] projected: Hermitage_Fern_3_CC0_0
+[D097] projected: Hermitage_Fern_3_CC0_1
+[D097] projected: Hermitage_Fern_3_CC0_2
+[D097] projected: Hermitage_Fern_3_CC0_3
+[D097] projected: Hermitage_Fern_4_CC0_0
+[D097] projected: Hermitage_Fern_4_CC0_1
+[D097] projected: Hermitage_Fern_4_CC0_2
+[D097] projected: Hermitage_Fern_4_CC0_3
+[D097] projected: Hermitage_Fern_5_CC0_0
+[D097] projected: Hermitage_Fern_5_CC0_1
+[D097] projected: Hermitage_Fern_5_CC0_2
+[D097] projected: Hermitage_Fern_5_CC0_3
+[D097] projected: Hermitage_Fern_6_CC0_0
+[D097] projected: Hermitage_Fern_6_CC0_1
+[D097] projected: Hermitage_Fern_6_CC0_2
+[D097] projected: Hermitage_Fern_6_CC0_3
+[D097] projected: Hermitage_Fern_7_CC0_0
+[D097] projected: Hermitage_Fern_7_CC0_1
+[D097] projected: Hermitage_Fern_7_CC0_2
+[D097] projected: Hermitage_Fern_7_CC0_3
+[D097] projected: Hermitage_Fern_8_CC0_0
+[D097] projected: Hermitage_Fern_8_CC0_1
+[D097] projected: Hermitage_Fern_8_CC0_2
+[D097] projected: Hermitage_Fern_8_CC0_3
+[D097] projected: 00:36.454  render           | Saved: 'C:\Users\dharm\MahabharatBuild\youtube_demos\fixtures\paintover\CAM_S01_hermitage_dawn_projected_check.png'
+Kusa_Tuft_1_CC0_0
+[D097] projected: Kusa_Tuft_1_CC0_1
+[D097] projected: Kusa_Tuft_1_CC0_2
+[D097] projected: Kusa_Tuft_1_CC0_3
+[D097] projected: Kusa_Tuft_1_CC0_4
+[D097] projected: Kusa_Tuft_2_CC0_0
+[D097] projected: Kusa_Tuft_2_CC0_1
+[D097] projected: Kusa_Tuft_2_CC0_2
+[D097] projected: Kusa_Tuft_2_CC0_3
+[D097] projected: Kusa_Tuft_2_CC0_4
+[D097] projected: Kusa_Tuft_3_CC0_0
+[D097] projected: Kusa_Tuft_3_CC0_1
+[D097] projected: Kusa_Tuft_3_CC0_2
+[D097] projected: Kusa_Tuft_3_CC0_3
+[D097] projected: Kusa_Tuft_3_CC0_4
+[D097] projected: Kusa_Tuft_4_CC0_0
+[D097] projected: Kusa_Tuft_4_CC0_1
+[D097] projected: Kusa_Tuft_4_CC0_2
+[D097] projected: Kusa_Tuft_4_CC0_3
+[D097] projected: Kusa_Tuft_4_CC0_4
+[D097] projected: Kusa_Tuft_5_CC0_0
+[D097] projected: Kusa_Tuft_5_CC0_1
+[D097] projected: Kusa_Tuft_5_CC0_2
+[D097] projected: Kusa_Tuft_5_CC0_3
+[D097] projected: Kusa_Tuft_5_CC0_4
+[D097] projected: Kusa_Tuft_6_CC0_0
+[D097] projected: Kusa_Tuft_6_CC0_1
+[D097] projected: Kusa_Tuft_6_CC0_2
+[D097] projected: Kusa_Tuft_6_CC0_3
+[D097] projected: Kusa_Tuft_6_CC0_4
+[D097] projected: Kusa_Tuft_7_CC0_0
+[D097] projected: Kusa_Tuft_7_CC0_1
+[D097] projected: Kusa_Tuft_7_CC0_2
+[D097] projected: Kusa_Tuft_7_CC0_3
+[D097] projected: Kusa_Tuft_7_CC0_4
+[D097] projected: Kusa_Tuft_8_CC0_0
+[D097] projected: Kusa_Tuft_8_CC0_1
+[D097] projected: Kusa_Tuft_8_CC0_2
+[D097] projected: Kusa_Tuft_8_CC0_3
+[D097] projected: Kusa_Tuft_8_CC0_4
+[D097] projected: Kusa_Tuft_9_CC0_0
+[D097] projected: Kusa_Tuft_9_CC0_1
+[D097] projected: Kusa_Tuft_9_CC0_2
+[D097] projected: Kusa_Tuft_9_CC0_3
+[D097] projected: Kusa_Tuft_9_CC0_4
+[D097] projected: Kusa_Tuft_10_CC0_0
+[D097] projected: Kusa_Tuft_10_CC0_1
+[D097] projected: Kusa_Tuft_10_CC0_2
+[D097] projected: Kusa_Tuft_10_CC0_3
+[D097] projected: Kusa_Tuft_10_CC0_4
+[D097] projected: Kusa_Tuft_11_CC0_0
+[D097] projected: Kusa_Tuft_11_CC0_1
+[D097] projected: Kusa_Tuft_11_CC0_2
+[D097] projected: Kusa_Tuft_11_CC0_3
+[D097] projected: Kusa_Tuft_11_CC0_4
+[D097] projected: Kusa_Tuft_12_CC0_0
+[D097] projected: Kusa_Tuft_12_CC0_1
+[D097] projected: Kusa_Tuft_12_CC0_2
+[D097] projected: Kusa_Tuft_12_CC0_3
+[D097] projected: Kusa_Tuft_12_CC0_4
+[D097] projected: Kusa_Tuft_13_CC0_0
+[D097] projected: Kusa_Tuft_13_CC0_1
+[D097] projected: Kusa_Tuft_13_CC0_2
+[D097] projected: Kusa_Tuft_13_CC0_3
+[D097] projected: Kusa_Tuft_13_CC0_4
+[D097] projected: Kusa_Tuft_14_CC0_0
+[D097] projected: Kusa_Tuft_14_CC0_1
+[D097] projected: Kusa_Tuft_14_CC0_2
+[D097] projected: Kusa_Tuft_14_CC0_3
+[D097] projected: Kusa_Tuft_14_CC0_4
+[D097] projected: Deer_01_Grazing_Torso
+[D097] projected: Deer_01_Grazing_Leg_FL
+[D097] projected: Deer_01_Grazing_Leg_FR
+[D097] projected: Deer_01_Grazing_Leg_BL
+[D097] projected: Deer_01_Grazing_Leg_BR
+[D097] projected: Deer_01_Grazing_Neck
+[D097] projected: Deer_01_Grazing_Head
+[D097] projected: Deer_01_Grazing_Ear_L
+[D097] projected: Deer_01_Grazing_Ear_R
+[D097] projected: Deer_01_Grazing_Tail
+[D097] projected: Deer_02_Alert_Torso
+[D097] projected: Deer_02_Alert_Leg_FL
+[D097] projected: Deer_02_Alert_Leg_FR
+[D097] projected: Deer_02_Alert_Leg_BL
+[D097] projected: Deer_02_Alert_Leg_BR
+[D097] projected: Deer_02_Alert_Neck
+[D097] projected: Deer_02_Alert_Head
+[D097] projected: Deer_02_Alert_Ear_L
+[D097] projected: Deer_02_Alert_Ear_R
+[D097] projected: Deer_02_Alert_Antler_L
+[D097] projected: Deer_02_Alert_AntlerTine_L
+[D097] projected: Deer_02_Alert_Antler_R
+[D097] projected: Deer_02_Alert_AntlerTine_R
+[D097] projected: Deer_02_Alert_Tail
+Info: Saved as "projected.blend"
+00:39.375  render           | Saved: 'C:\Users\dharm\MahabharatBuild\youtube_demos\out\097\result.png'
+YD_SNAP_OK
+Traceback (most recent call last):
+  File "C:\Program Files\Blender Foundation\Blender 5.3\5.3\scripts\modules\addon_utils.py", line 601, in disable
+    mod.unregister()
+    ~~~~~~~~~~~~~~^^
+  File "C:\Users\dharm\AppData\Roaming\Blender Foundation\Blender\5.3\scripts\addons\Expy-Kit-main\__init__.py", line 49, in unregister
+    ui.unregister_classes()
+    ~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\dharm\AppData\Roaming\Blender Foundation\Blender\5.3\scripts\addons\Expy-Kit-main\ui.py", line 1151, in unregister_classes
+    bpy.utils.unregister_class(VIEW3D_PT_EditArmPanel)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: unregister_class(...):, missing bl_rna attribute from '_RNAMeta' instance (may not be registered)
+Removed console handler from 0 loggers.
+### Unloading Rokoko Studio Live for Blender...
+### Unloaded Rokoko Studio Live for Blender successfully!
+
+Exception in module unregister(): 'C:\\Users\\dharm\\AppData\\Roaming\\Blender Foundation\\Blender\\5.3\\scripts\\addons\\Expy-Kit-main\\__init__.py'
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+scripts disabled for "C:\Users\dharm\MahabharatBuild\youtube_demos\fixtures\fx_shot.blend", skipping 'rig_ui.py'
+
+Blender quit
+EXIT 0

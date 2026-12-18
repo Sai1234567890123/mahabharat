@@ -1,0 +1,16 @@
+[b53_compat] compositor property aliases installed
+C:\Users\dharm\MahabharatBuild\youtube_demos\src\demos\142_colossal_reveal_backview\colossal_reveal.py:20: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m = bpy.data.materials.new(name); m.use_nodes = True
+C:\Users\dharm\MahabharatBuild\youtube_demos\src\demos\142_colossal_reveal_backview\colossal_reveal.py:70: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+  w = bpy.data.worlds.new("sky"); sc.world = w; w.use_nodes = True
+C:\Users\dharm\MahabharatBuild\youtube_demos\src\demos\142_colossal_reveal_backview\colossal_reveal.py:79: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  hm = bpy.data.materials.new("haze"); hm.use_nodes = True; hn = hm.node_tree
+00:05.140  render           | Saved: 'C:\Users\dharm\MahabharatBuild\youtube_demos\out\142\e13_reveal_16x9.png'
+00:05.984  render           | Saved: 'C:\Users\dharm\MahabharatBuild\youtube_demos\out\142\e13_reveal_9x16.png'
+Info: Saved as "e13_reveal_layout.blend"
+Info: Saved copy as "result.blend"
+YD_SAVED
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+EXIT 0

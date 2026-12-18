@@ -1,0 +1,2559 @@
+{
+ "cameras": [
+  "CAM_S01_hermitage_dawn",
+  "CAM_S02_vyasa_cu",
+  "CAM_S03_brahma_appears",
+  "CAM_S04_cosmos_montage",
+  "CAM_S05_think_of_ganesa",
+  "CAM_S06_ganesha_arrives",
+  "CAM_S07_the_condition",
+  "CAM_S08_writing_speed",
+  "CAM_S09_broken_tusk",
+  "CAM_S10_the_knots",
+  "CAM_S11_the_lamp",
+  "CAM_S12_title_lamp"
+ ],
+ "objects": {
+  "KRISHNA_head": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S03_brahma_appears",
+   "CAM_S04_cosmos_montage",
+   "CAM_S05_think_of_ganesa",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S10_the_knots",
+   "CAM_S11_the_lamp"
+  ],
+  "KRISHNA_body": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S02_vyasa_cu",
+   "CAM_S03_brahma_appears",
+   "CAM_S04_cosmos_montage",
+   "CAM_S05_think_of_ganesa",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S09_broken_tusk",
+   "CAM_S10_the_knots",
+   "CAM_S11_the_lamp"
+  ],
+  "FACE_teeth_upper": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S03_brahma_appears",
+   "CAM_S04_cosmos_montage",
+   "CAM_S05_think_of_ganesa",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S10_the_knots",
+   "CAM_S11_the_lamp"
+  ],
+  "FACE_mouth_cavity": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S03_brahma_appears",
+   "CAM_S04_cosmos_montage",
+   "CAM_S05_think_of_ganesa",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S10_the_knots",
+   "CAM_S11_the_lamp"
+  ],
+  "Terrain_HermitageBank": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S02_vyasa_cu",
+   "CAM_S03_brahma_appears",
+   "CAM_S04_cosmos_montage",
+   "CAM_S05_think_of_ganesa",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S07_the_condition",
+   "CAM_S11_the_lamp"
+  ],
+  "Malini_ShorePebbles": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S02_vyasa_cu",
+   "CAM_S03_brahma_appears",
+   "CAM_S04_cosmos_montage",
+   "CAM_S05_think_of_ganesa",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S07_the_condition",
+   "CAM_S09_broken_tusk",
+   "CAM_S10_the_knots",
+   "CAM_S11_the_lamp"
+  ],
+  "Malini_River_Water": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S02_vyasa_cu",
+   "CAM_S03_brahma_appears",
+   "CAM_S04_cosmos_montage",
+   "CAM_S05_think_of_ganesa",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S07_the_condition",
+   "CAM_S09_broken_tusk",
+   "CAM_S10_the_knots",
+   "CAM_S11_the_lamp"
+  ],
+  "Malini_MistLayer_1": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S02_vyasa_cu",
+   "CAM_S03_brahma_appears",
+   "CAM_S04_cosmos_montage",
+   "CAM_S05_think_of_ganesa",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S09_broken_tusk",
+   "CAM_S10_the_knots",
+   "CAM_S11_the_lamp",
+   "CAM_S12_title_lamp"
+  ],
+  "Malini_MistLayer_2": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S02_vyasa_cu",
+   "CAM_S03_brahma_appears",
+   "CAM_S04_cosmos_montage",
+   "CAM_S05_think_of_ganesa",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S07_the_condition",
+   "CAM_S09_broken_tusk",
+   "CAM_S10_the_knots",
+   "CAM_S11_the_lamp"
+  ],
+  "Malini_MistLayer_3": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S02_vyasa_cu",
+   "CAM_S03_brahma_appears",
+   "CAM_S04_cosmos_montage",
+   "CAM_S05_think_of_ganesa",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S07_the_condition",
+   "CAM_S09_broken_tusk",
+   "CAM_S10_the_knots",
+   "CAM_S11_the_lamp"
+  ],
+  "Malini_MistLayer_4": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S02_vyasa_cu",
+   "CAM_S03_brahma_appears",
+   "CAM_S05_think_of_ganesa",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S09_broken_tusk",
+   "CAM_S10_the_knots",
+   "CAM_S11_the_lamp"
+  ],
+  "Malini_MistLayer_5": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S03_brahma_appears",
+   "CAM_S04_cosmos_montage",
+   "CAM_S05_think_of_ganesa",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S07_the_condition",
+   "CAM_S09_broken_tusk",
+   "CAM_S10_the_knots"
+  ],
+  "Hut_EarthenPlinth_Base": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S03_brahma_appears",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S11_the_lamp"
+  ],
+  "Hut_EarthenPlinth_Step": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S03_brahma_appears",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S11_the_lamp"
+  ],
+  "Hut_CurvedMudWall": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S11_the_lamp"
+  ],
+  "Hut_DarkFloor": [
+   "CAM_S01_hermitage_dawn"
+  ],
+  "Hut_DoorPost_L": [
+   "CAM_S01_hermitage_dawn"
+  ],
+  "Hut_DoorPost_R": [
+   "CAM_S01_hermitage_dawn"
+  ],
+  "Hut_DoorLintel": [
+   "CAM_S01_hermitage_dawn"
+  ],
+  "Hut_VerandahPole_00": [
+   "CAM_S01_hermitage_dawn"
+  ],
+  "Hut_VerandahPole_01": [
+   "CAM_S01_hermitage_dawn"
+  ],
+  "Hut_VerandahPole_02": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S11_the_lamp"
+  ],
+  "Hut_VerandahPole_03": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S11_the_lamp"
+  ],
+  "Hut_VerandahPole_04": [
+   "CAM_S01_hermitage_dawn"
+  ],
+  "Hut_VerandahPole_05": [],
+  "Hut_VerandahPole_06": [],
+  "Hut_VerandahPole_07": [],
+  "Hut_VerandahPole_08": [],
+  "Hut_VerandahPole_09": [],
+  "Hut_VerandahPole_10": [],
+  "Hut_ThatchTier_1": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S03_brahma_appears",
+   "CAM_S05_think_of_ganesa",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S11_the_lamp"
+  ],
+  "Hut_ThatchTier_2": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S03_brahma_appears",
+   "CAM_S05_think_of_ganesa",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S11_the_lamp"
+  ],
+  "Hut_ThatchTier_3": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S03_brahma_appears",
+   "CAM_S11_the_lamp"
+  ],
+  "Hut_ThatchTier_4": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S11_the_lamp"
+  ],
+  "Hut_ThatchTier_5": [
+   "CAM_S01_hermitage_dawn"
+  ],
+  "Hut_KusaApexSheaf": [
+   "CAM_S01_hermitage_dawn"
+  ],
+  "Hut_ApexCord": [
+   "CAM_S01_hermitage_dawn"
+  ],
+  "Homa_AltarStep1": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S02_vyasa_cu",
+   "CAM_S03_brahma_appears",
+   "CAM_S04_cosmos_montage",
+   "CAM_S05_think_of_ganesa",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S07_the_condition",
+   "CAM_S09_broken_tusk",
+   "CAM_S10_the_knots",
+   "CAM_S11_the_lamp",
+   "CAM_S12_title_lamp"
+  ],
+  "Homa_AltarStep2": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S02_vyasa_cu",
+   "CAM_S03_brahma_appears",
+   "CAM_S04_cosmos_montage",
+   "CAM_S05_think_of_ganesa",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S07_the_condition",
+   "CAM_S09_broken_tusk",
+   "CAM_S10_the_knots",
+   "CAM_S11_the_lamp",
+   "CAM_S12_title_lamp"
+  ],
+  "Homa_FirePit_CC0": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S02_vyasa_cu",
+   "CAM_S03_brahma_appears",
+   "CAM_S04_cosmos_montage",
+   "CAM_S05_think_of_ganesa",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S07_the_condition",
+   "CAM_S09_broken_tusk",
+   "CAM_S10_the_knots",
+   "CAM_S11_the_lamp",
+   "CAM_S12_title_lamp"
+  ],
+  "Homa_EmberBed": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S03_brahma_appears",
+   "CAM_S04_cosmos_montage",
+   "CAM_S05_think_of_ganesa",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S07_the_condition",
+   "CAM_S09_broken_tusk",
+   "CAM_S10_the_knots",
+   "CAM_S11_the_lamp"
+  ],
+  "Homa_AgniTongue_0": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S03_brahma_appears",
+   "CAM_S04_cosmos_montage",
+   "CAM_S05_think_of_ganesa",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S07_the_condition",
+   "CAM_S09_broken_tusk",
+   "CAM_S10_the_knots",
+   "CAM_S11_the_lamp"
+  ],
+  "Homa_AgniTongue_1": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S03_brahma_appears",
+   "CAM_S04_cosmos_montage",
+   "CAM_S05_think_of_ganesa",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S07_the_condition",
+   "CAM_S09_broken_tusk",
+   "CAM_S10_the_knots",
+   "CAM_S11_the_lamp"
+  ],
+  "Homa_AgniTongue_2": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S03_brahma_appears",
+   "CAM_S04_cosmos_montage",
+   "CAM_S05_think_of_ganesa",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S07_the_condition",
+   "CAM_S09_broken_tusk",
+   "CAM_S10_the_knots",
+   "CAM_S11_the_lamp"
+  ],
+  "Homa_AgniTongue_3": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S03_brahma_appears",
+   "CAM_S04_cosmos_montage",
+   "CAM_S05_think_of_ganesa",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S07_the_condition",
+   "CAM_S09_broken_tusk",
+   "CAM_S10_the_knots",
+   "CAM_S11_the_lamp"
+  ],
+  "Homa_AgniTongue_4": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S03_brahma_appears",
+   "CAM_S04_cosmos_montage",
+   "CAM_S05_think_of_ganesa",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S07_the_condition",
+   "CAM_S09_broken_tusk",
+   "CAM_S10_the_knots",
+   "CAM_S11_the_lamp"
+  ],
+  "Homa_AgniTongue_5": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S03_brahma_appears",
+   "CAM_S04_cosmos_montage",
+   "CAM_S05_think_of_ganesa",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S07_the_condition",
+   "CAM_S09_broken_tusk",
+   "CAM_S10_the_knots",
+   "CAM_S11_the_lamp"
+  ],
+  "Homa_AgniTongue_6": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S03_brahma_appears",
+   "CAM_S04_cosmos_montage",
+   "CAM_S05_think_of_ganesa",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S07_the_condition",
+   "CAM_S09_broken_tusk",
+   "CAM_S10_the_knots",
+   "CAM_S11_the_lamp"
+  ],
+  "Homa_SmokeRibbon_1": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S02_vyasa_cu",
+   "CAM_S03_brahma_appears",
+   "CAM_S04_cosmos_montage",
+   "CAM_S05_think_of_ganesa",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S07_the_condition",
+   "CAM_S09_broken_tusk",
+   "CAM_S10_the_knots",
+   "CAM_S11_the_lamp"
+  ],
+  "Homa_SmokeRibbon_2": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S02_vyasa_cu",
+   "CAM_S03_brahma_appears",
+   "CAM_S04_cosmos_montage",
+   "CAM_S05_think_of_ganesa",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S07_the_condition",
+   "CAM_S09_broken_tusk",
+   "CAM_S10_the_knots",
+   "CAM_S11_the_lamp"
+  ],
+  "Homa_SmokeRibbon_3": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S02_vyasa_cu",
+   "CAM_S03_brahma_appears",
+   "CAM_S04_cosmos_montage",
+   "CAM_S05_think_of_ganesa",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S07_the_condition",
+   "CAM_S09_broken_tusk",
+   "CAM_S10_the_knots",
+   "CAM_S11_the_lamp"
+  ],
+  "Diya_ClayStand": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S03_brahma_appears",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S07_the_condition",
+   "CAM_S09_broken_tusk",
+   "CAM_S10_the_knots",
+   "CAM_S12_title_lamp"
+  ],
+  "Diya_BrassStem": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S03_brahma_appears",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S07_the_condition",
+   "CAM_S09_broken_tusk",
+   "CAM_S10_the_knots",
+   "CAM_S12_title_lamp"
+  ],
+  "Diya_BrassBowl": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S03_brahma_appears",
+   "CAM_S04_cosmos_montage",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S07_the_condition",
+   "CAM_S09_broken_tusk",
+   "CAM_S10_the_knots",
+   "CAM_S12_title_lamp"
+  ],
+  "Diya_GheePool": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S03_brahma_appears",
+   "CAM_S04_cosmos_montage",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S07_the_condition",
+   "CAM_S09_broken_tusk",
+   "CAM_S10_the_knots",
+   "CAM_S12_title_lamp"
+  ],
+  "Diya_CottonWick": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S03_brahma_appears",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S07_the_condition",
+   "CAM_S09_broken_tusk",
+   "CAM_S10_the_knots",
+   "CAM_S12_title_lamp"
+  ],
+  "Diya_Flame_Outer": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S03_brahma_appears",
+   "CAM_S04_cosmos_montage",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S07_the_condition",
+   "CAM_S09_broken_tusk",
+   "CAM_S10_the_knots",
+   "CAM_S12_title_lamp"
+  ],
+  "Diya_Flame_Core": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S03_brahma_appears",
+   "CAM_S04_cosmos_montage",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S07_the_condition",
+   "CAM_S09_broken_tusk",
+   "CAM_S10_the_knots",
+   "CAM_S12_title_lamp"
+  ],
+  "Mat_Kusa_Vyasa": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S02_vyasa_cu",
+   "CAM_S03_brahma_appears",
+   "CAM_S05_think_of_ganesa",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S10_the_knots",
+   "CAM_S11_the_lamp"
+  ],
+  "Mat_Border_Vyasa": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S02_vyasa_cu",
+   "CAM_S03_brahma_appears",
+   "CAM_S05_think_of_ganesa",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S10_the_knots",
+   "CAM_S11_the_lamp"
+  ],
+  "Mat_Kusa_Ganesha": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S03_brahma_appears",
+   "CAM_S04_cosmos_montage",
+   "CAM_S05_think_of_ganesa",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S07_the_condition",
+   "CAM_S08_writing_speed",
+   "CAM_S09_broken_tusk",
+   "CAM_S10_the_knots",
+   "CAM_S12_title_lamp"
+  ],
+  "Mat_Border_Ganesha": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S03_brahma_appears",
+   "CAM_S04_cosmos_montage",
+   "CAM_S05_think_of_ganesa",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S07_the_condition",
+   "CAM_S09_broken_tusk",
+   "CAM_S10_the_knots",
+   "CAM_S12_title_lamp"
+  ],
+  "PalmLeaf_Vyasa_1": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S02_vyasa_cu",
+   "CAM_S03_brahma_appears",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S10_the_knots"
+  ],
+  "PalmCord_Vyasa_1": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S02_vyasa_cu",
+   "CAM_S03_brahma_appears",
+   "CAM_S05_think_of_ganesa",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S10_the_knots"
+  ],
+  "PalmLeaf_Vyasa_2": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S02_vyasa_cu",
+   "CAM_S03_brahma_appears",
+   "CAM_S05_think_of_ganesa",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S07_the_condition",
+   "CAM_S10_the_knots"
+  ],
+  "PalmCord_Vyasa_2": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S02_vyasa_cu",
+   "CAM_S03_brahma_appears",
+   "CAM_S05_think_of_ganesa",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S10_the_knots"
+  ],
+  "PalmLeaf_Vyasa_3": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S02_vyasa_cu",
+   "CAM_S03_brahma_appears",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S10_the_knots",
+   "CAM_S11_the_lamp"
+  ],
+  "PalmCord_Vyasa_3": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S02_vyasa_cu",
+   "CAM_S03_brahma_appears",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S10_the_knots",
+   "CAM_S11_the_lamp"
+  ],
+  "BirchBark_Vyasa_01": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S02_vyasa_cu",
+   "CAM_S03_brahma_appears",
+   "CAM_S05_think_of_ganesa",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S07_the_condition",
+   "CAM_S09_broken_tusk",
+   "CAM_S10_the_knots"
+  ],
+  "BirchBark_Vyasa_02": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S02_vyasa_cu",
+   "CAM_S03_brahma_appears",
+   "CAM_S04_cosmos_montage",
+   "CAM_S05_think_of_ganesa",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S07_the_condition",
+   "CAM_S09_broken_tusk",
+   "CAM_S10_the_knots"
+  ],
+  "Ganesha_ScribeBoard": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S03_brahma_appears",
+   "CAM_S04_cosmos_montage",
+   "CAM_S05_think_of_ganesa",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S07_the_condition",
+   "CAM_S08_writing_speed",
+   "CAM_S09_broken_tusk",
+   "CAM_S10_the_knots",
+   "CAM_S12_title_lamp"
+  ],
+  "Ganesha_ScribeFoot_-0.22": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S03_brahma_appears",
+   "CAM_S04_cosmos_montage",
+   "CAM_S05_think_of_ganesa",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S07_the_condition",
+   "CAM_S09_broken_tusk",
+   "CAM_S10_the_knots",
+   "CAM_S12_title_lamp"
+  ],
+  "Ganesha_ScribeFoot_+0.22": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S03_brahma_appears",
+   "CAM_S04_cosmos_montage",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S07_the_condition",
+   "CAM_S08_writing_speed",
+   "CAM_S09_broken_tusk",
+   "CAM_S10_the_knots"
+  ],
+  "PalmLeaf_Hero_Active": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S03_brahma_appears",
+   "CAM_S04_cosmos_montage",
+   "CAM_S05_think_of_ganesa",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S07_the_condition",
+   "CAM_S08_writing_speed",
+   "CAM_S09_broken_tusk",
+   "CAM_S10_the_knots",
+   "CAM_S12_title_lamp"
+  ],
+  "PalmLeaf_Hero_Finished1": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S03_brahma_appears",
+   "CAM_S04_cosmos_montage",
+   "CAM_S05_think_of_ganesa",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S07_the_condition",
+   "CAM_S08_writing_speed",
+   "CAM_S09_broken_tusk",
+   "CAM_S10_the_knots",
+   "CAM_S12_title_lamp"
+  ],
+  "PalmLeaf_Hero_Finished2": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S03_brahma_appears",
+   "CAM_S04_cosmos_montage",
+   "CAM_S05_think_of_ganesa",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S07_the_condition",
+   "CAM_S08_writing_speed",
+   "CAM_S09_broken_tusk",
+   "CAM_S10_the_knots",
+   "CAM_S12_title_lamp"
+  ],
+  "PalmCord_HeroStack": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S03_brahma_appears",
+   "CAM_S04_cosmos_montage",
+   "CAM_S05_think_of_ganesa",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S07_the_condition",
+   "CAM_S08_writing_speed",
+   "CAM_S09_broken_tusk",
+   "CAM_S10_the_knots",
+   "CAM_S12_title_lamp"
+  ],
+  "BirchBark_Hero_01": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S03_brahma_appears",
+   "CAM_S04_cosmos_montage",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S07_the_condition",
+   "CAM_S08_writing_speed",
+   "CAM_S09_broken_tusk",
+   "CAM_S10_the_knots",
+   "CAM_S12_title_lamp"
+  ],
+  "BirchBark_Hero_02": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S03_brahma_appears",
+   "CAM_S04_cosmos_montage",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S07_the_condition",
+   "CAM_S08_writing_speed",
+   "CAM_S09_broken_tusk",
+   "CAM_S10_the_knots",
+   "CAM_S12_title_lamp"
+  ],
+  "BirchBark_Ganesha_Side": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S03_brahma_appears",
+   "CAM_S04_cosmos_montage",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S07_the_condition",
+   "CAM_S09_broken_tusk",
+   "CAM_S10_the_knots"
+  ],
+  "Vedic_Bronze_Stylus": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S03_brahma_appears",
+   "CAM_S04_cosmos_montage",
+   "CAM_S05_think_of_ganesa",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S07_the_condition",
+   "CAM_S08_writing_speed",
+   "CAM_S09_broken_tusk",
+   "CAM_S10_the_knots",
+   "CAM_S12_title_lamp"
+  ],
+  "Vedic_Bronze_StylusKnob": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S03_brahma_appears",
+   "CAM_S04_cosmos_montage",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S07_the_condition",
+   "CAM_S08_writing_speed",
+   "CAM_S09_broken_tusk",
+   "CAM_S10_the_knots",
+   "CAM_S12_title_lamp"
+  ],
+  "Wooden_Bowl_Vyasa_CC0": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S02_vyasa_cu",
+   "CAM_S03_brahma_appears",
+   "CAM_S04_cosmos_montage",
+   "CAM_S05_think_of_ganesa",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S10_the_knots",
+   "CAM_S11_the_lamp"
+  ],
+  "Brass_Kamandalu_Vyasa_CC0_0": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S02_vyasa_cu",
+   "CAM_S03_brahma_appears",
+   "CAM_S04_cosmos_montage",
+   "CAM_S05_think_of_ganesa",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S10_the_knots",
+   "CAM_S11_the_lamp"
+  ],
+  "Brass_Kamandalu_Vyasa_CC0_1": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S02_vyasa_cu",
+   "CAM_S03_brahma_appears",
+   "CAM_S04_cosmos_montage",
+   "CAM_S05_think_of_ganesa",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S10_the_knots",
+   "CAM_S11_the_lamp"
+  ],
+  "Brass_InkWater_Ganesha_CC0": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S03_brahma_appears",
+   "CAM_S04_cosmos_montage",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S07_the_condition",
+   "CAM_S09_broken_tusk",
+   "CAM_S10_the_knots"
+  ],
+  "Vedic_ClayPot_1_CC0": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S06_ganesha_arrives"
+  ],
+  "Vedic_ClayPot_2_CC0": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S06_ganesha_arrives"
+  ],
+  "Vedic_ClayPot_3_CC0": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S03_brahma_appears",
+   "CAM_S04_cosmos_montage",
+   "CAM_S05_think_of_ganesa",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S07_the_condition",
+   "CAM_S09_broken_tusk"
+  ],
+  "Vedic_ClayPot_4_CC0": [
+   "CAM_S01_hermitage_dawn"
+  ],
+  "Vedic_ClayPot_5_CC0": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S03_brahma_appears",
+   "CAM_S06_ganesha_arrives"
+  ],
+  "Banyan_Roots1_CC0": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S02_vyasa_cu",
+   "CAM_S03_brahma_appears",
+   "CAM_S04_cosmos_montage",
+   "CAM_S05_think_of_ganesa",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S09_broken_tusk",
+   "CAM_S10_the_knots",
+   "CAM_S11_the_lamp"
+  ],
+  "Banyan_Roots2_CC0_0": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S02_vyasa_cu",
+   "CAM_S03_brahma_appears",
+   "CAM_S05_think_of_ganesa",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S09_broken_tusk",
+   "CAM_S10_the_knots",
+   "CAM_S11_the_lamp"
+  ],
+  "Banyan_Roots2_CC0_1": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S02_vyasa_cu",
+   "CAM_S03_brahma_appears",
+   "CAM_S04_cosmos_montage",
+   "CAM_S05_think_of_ganesa",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S09_broken_tusk",
+   "CAM_S10_the_knots",
+   "CAM_S11_the_lamp"
+  ],
+  "Banyan_Roots2_CC0_2": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S02_vyasa_cu",
+   "CAM_S03_brahma_appears",
+   "CAM_S05_think_of_ganesa",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S09_broken_tusk",
+   "CAM_S10_the_knots",
+   "CAM_S11_the_lamp"
+  ],
+  "Banyan_Roots2_CC0_3": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S02_vyasa_cu",
+   "CAM_S03_brahma_appears",
+   "CAM_S05_think_of_ganesa",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S09_broken_tusk",
+   "CAM_S10_the_knots",
+   "CAM_S11_the_lamp"
+  ],
+  "Banyan_Roots2_CC0_4": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S02_vyasa_cu",
+   "CAM_S03_brahma_appears",
+   "CAM_S05_think_of_ganesa",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S09_broken_tusk",
+   "CAM_S10_the_knots"
+  ],
+  "Banyan_Roots2_CC0_5": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S02_vyasa_cu",
+   "CAM_S03_brahma_appears",
+   "CAM_S04_cosmos_montage",
+   "CAM_S05_think_of_ganesa",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S09_broken_tusk",
+   "CAM_S10_the_knots"
+  ],
+  "Banyan_Roots2_CC0_6": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S02_vyasa_cu",
+   "CAM_S03_brahma_appears",
+   "CAM_S05_think_of_ganesa",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S10_the_knots"
+  ],
+  "Banyan_Roots2_CC0_7": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S02_vyasa_cu",
+   "CAM_S03_brahma_appears",
+   "CAM_S05_think_of_ganesa",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S09_broken_tusk",
+   "CAM_S10_the_knots",
+   "CAM_S11_the_lamp"
+  ],
+  "Banyan_MainTrunk": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S02_vyasa_cu",
+   "CAM_S03_brahma_appears",
+   "CAM_S05_think_of_ganesa",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S10_the_knots",
+   "CAM_S11_the_lamp"
+  ],
+  "Banyan_Stem_1": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S02_vyasa_cu",
+   "CAM_S03_brahma_appears",
+   "CAM_S05_think_of_ganesa",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S11_the_lamp"
+  ],
+  "Banyan_Stem_2": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S02_vyasa_cu",
+   "CAM_S03_brahma_appears",
+   "CAM_S05_think_of_ganesa",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S10_the_knots",
+   "CAM_S11_the_lamp"
+  ],
+  "Banyan_Stem_3": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S02_vyasa_cu",
+   "CAM_S03_brahma_appears",
+   "CAM_S05_think_of_ganesa",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S11_the_lamp"
+  ],
+  "Banyan_PrimaryBough_1": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S03_brahma_appears",
+   "CAM_S05_think_of_ganesa",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S11_the_lamp"
+  ],
+  "Banyan_PrimaryBough_2": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S03_brahma_appears",
+   "CAM_S05_think_of_ganesa",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S11_the_lamp"
+  ],
+  "Banyan_PrimaryBough_3": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S03_brahma_appears",
+   "CAM_S04_cosmos_montage",
+   "CAM_S05_think_of_ganesa",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S11_the_lamp"
+  ],
+  "Banyan_PrimaryBough_4": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S03_brahma_appears",
+   "CAM_S05_think_of_ganesa",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S11_the_lamp"
+  ],
+  "Banyan_AerialRoot_01": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S02_vyasa_cu",
+   "CAM_S11_the_lamp"
+  ],
+  "Banyan_AerialRoot_02": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S11_the_lamp"
+  ],
+  "Banyan_AerialRoot_03": [
+   "CAM_S11_the_lamp"
+  ],
+  "Banyan_AerialRoot_04": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S02_vyasa_cu",
+   "CAM_S03_brahma_appears",
+   "CAM_S05_think_of_ganesa",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S10_the_knots",
+   "CAM_S11_the_lamp"
+  ],
+  "Banyan_AerialRoot_05": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S11_the_lamp"
+  ],
+  "Banyan_AerialRoot_06": [
+   "CAM_S11_the_lamp"
+  ],
+  "Banyan_AerialRoot_07": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S02_vyasa_cu",
+   "CAM_S03_brahma_appears",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S11_the_lamp"
+  ],
+  "Banyan_AerialRoot_08": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S02_vyasa_cu",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S11_the_lamp"
+  ],
+  "Banyan_AerialRoot_09": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S11_the_lamp"
+  ],
+  "Banyan_AerialRoot_10": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S11_the_lamp"
+  ],
+  "Banyan_AerialRoot_11": [
+   "CAM_S11_the_lamp"
+  ],
+  "Banyan_AerialRoot_12": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S02_vyasa_cu",
+   "CAM_S03_brahma_appears",
+   "CAM_S05_think_of_ganesa",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S11_the_lamp"
+  ],
+  "Banyan_AerialRoot_13": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S02_vyasa_cu",
+   "CAM_S03_brahma_appears",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S11_the_lamp"
+  ],
+  "RightBanyan_Trunk": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S03_brahma_appears",
+   "CAM_S04_cosmos_montage",
+   "CAM_S05_think_of_ganesa",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S07_the_condition",
+   "CAM_S09_broken_tusk",
+   "CAM_S12_title_lamp"
+  ],
+  "RightBanyan_LimbL": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S03_brahma_appears",
+   "CAM_S04_cosmos_montage",
+   "CAM_S05_think_of_ganesa",
+   "CAM_S06_ganesha_arrives"
+  ],
+  "RightBanyan_LimbR": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S03_brahma_appears",
+   "CAM_S04_cosmos_montage",
+   "CAM_S05_think_of_ganesa",
+   "CAM_S06_ganesha_arrives"
+  ],
+  "RightBanyan_AerialRoot_1": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S03_brahma_appears",
+   "CAM_S04_cosmos_montage",
+   "CAM_S05_think_of_ganesa",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S07_the_condition",
+   "CAM_S09_broken_tusk",
+   "CAM_S12_title_lamp"
+  ],
+  "RightBanyan_AerialRoot_2": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S03_brahma_appears",
+   "CAM_S04_cosmos_montage",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S07_the_condition"
+  ],
+  "RightBanyan_AerialRoot_3": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S03_brahma_appears",
+   "CAM_S04_cosmos_montage",
+   "CAM_S05_think_of_ganesa",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S07_the_condition",
+   "CAM_S09_broken_tusk",
+   "CAM_S12_title_lamp"
+  ],
+  "Banyan_Crown_01": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S03_brahma_appears",
+   "CAM_S05_think_of_ganesa",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S11_the_lamp"
+  ],
+  "Banyan_Sprig_01": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S03_brahma_appears",
+   "CAM_S05_think_of_ganesa",
+   "CAM_S11_the_lamp"
+  ],
+  "Banyan_Crown_02": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S03_brahma_appears",
+   "CAM_S05_think_of_ganesa",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S11_the_lamp"
+  ],
+  "Banyan_Sprig_02": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S03_brahma_appears",
+   "CAM_S05_think_of_ganesa",
+   "CAM_S11_the_lamp"
+  ],
+  "Banyan_Crown_03": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S03_brahma_appears",
+   "CAM_S11_the_lamp"
+  ],
+  "Banyan_Sprig_03": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S11_the_lamp"
+  ],
+  "Banyan_Crown_04": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S11_the_lamp"
+  ],
+  "Banyan_Sprig_04": [
+   "CAM_S11_the_lamp"
+  ],
+  "Banyan_Crown_05": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S03_brahma_appears",
+   "CAM_S05_think_of_ganesa",
+   "CAM_S11_the_lamp"
+  ],
+  "Banyan_Sprig_05": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S03_brahma_appears",
+   "CAM_S05_think_of_ganesa",
+   "CAM_S11_the_lamp"
+  ],
+  "Banyan_Crown_06": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S03_brahma_appears",
+   "CAM_S05_think_of_ganesa",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S11_the_lamp"
+  ],
+  "Banyan_Sprig_06": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S03_brahma_appears",
+   "CAM_S05_think_of_ganesa",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S11_the_lamp"
+  ],
+  "Banyan_Crown_07": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S03_brahma_appears",
+   "CAM_S05_think_of_ganesa",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S11_the_lamp"
+  ],
+  "Banyan_Sprig_07": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S03_brahma_appears",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S11_the_lamp"
+  ],
+  "Banyan_Crown_08": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S03_brahma_appears",
+   "CAM_S05_think_of_ganesa",
+   "CAM_S11_the_lamp"
+  ],
+  "Banyan_Sprig_08": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S03_brahma_appears",
+   "CAM_S11_the_lamp"
+  ],
+  "Banyan_Crown_09": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S11_the_lamp"
+  ],
+  "Banyan_Sprig_09": [
+   "CAM_S11_the_lamp"
+  ],
+  "Banyan_Crown_10": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S11_the_lamp"
+  ],
+  "Banyan_Sprig_10": [],
+  "Banyan_Crown_11": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S03_brahma_appears",
+   "CAM_S11_the_lamp"
+  ],
+  "Banyan_Sprig_11": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S03_brahma_appears",
+   "CAM_S11_the_lamp"
+  ],
+  "Banyan_Crown_12": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S03_brahma_appears",
+   "CAM_S05_think_of_ganesa",
+   "CAM_S11_the_lamp"
+  ],
+  "Banyan_Sprig_12": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S03_brahma_appears",
+   "CAM_S11_the_lamp"
+  ],
+  "Banyan_Crown_13": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S03_brahma_appears",
+   "CAM_S05_think_of_ganesa",
+   "CAM_S11_the_lamp"
+  ],
+  "Banyan_Sprig_13": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S03_brahma_appears",
+   "CAM_S11_the_lamp"
+  ],
+  "Banyan_Crown_14": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S03_brahma_appears",
+   "CAM_S04_cosmos_montage",
+   "CAM_S05_think_of_ganesa",
+   "CAM_S11_the_lamp"
+  ],
+  "Banyan_Sprig_14": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S03_brahma_appears",
+   "CAM_S11_the_lamp"
+  ],
+  "Banyan_Crown_15": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S03_brahma_appears",
+   "CAM_S04_cosmos_montage",
+   "CAM_S05_think_of_ganesa",
+   "CAM_S11_the_lamp"
+  ],
+  "Banyan_Sprig_15": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S03_brahma_appears",
+   "CAM_S11_the_lamp"
+  ],
+  "Banyan_Crown_16": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S03_brahma_appears",
+   "CAM_S04_cosmos_montage",
+   "CAM_S05_think_of_ganesa",
+   "CAM_S06_ganesha_arrives"
+  ],
+  "Banyan_Sprig_16": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S03_brahma_appears",
+   "CAM_S04_cosmos_montage",
+   "CAM_S05_think_of_ganesa",
+   "CAM_S06_ganesha_arrives"
+  ],
+  "Banyan_Crown_17": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S03_brahma_appears",
+   "CAM_S04_cosmos_montage",
+   "CAM_S05_think_of_ganesa",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S11_the_lamp"
+  ],
+  "Banyan_Sprig_17": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S03_brahma_appears",
+   "CAM_S04_cosmos_montage",
+   "CAM_S05_think_of_ganesa"
+  ],
+  "Banyan_Crown_18": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S03_brahma_appears",
+   "CAM_S04_cosmos_montage",
+   "CAM_S05_think_of_ganesa",
+   "CAM_S06_ganesha_arrives"
+  ],
+  "Banyan_Sprig_18": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S03_brahma_appears",
+   "CAM_S04_cosmos_montage",
+   "CAM_S06_ganesha_arrives"
+  ],
+  "Banyan_Crown_19": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S03_brahma_appears",
+   "CAM_S04_cosmos_montage",
+   "CAM_S05_think_of_ganesa",
+   "CAM_S06_ganesha_arrives"
+  ],
+  "Banyan_Sprig_19": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S03_brahma_appears",
+   "CAM_S04_cosmos_montage",
+   "CAM_S05_think_of_ganesa",
+   "CAM_S06_ganesha_arrives"
+  ],
+  "Banyan_Crown_20": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S03_brahma_appears",
+   "CAM_S04_cosmos_montage",
+   "CAM_S05_think_of_ganesa"
+  ],
+  "Banyan_Sprig_20": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S03_brahma_appears",
+   "CAM_S04_cosmos_montage"
+  ],
+  "Banyan_Crown_21": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S03_brahma_appears",
+   "CAM_S04_cosmos_montage",
+   "CAM_S05_think_of_ganesa",
+   "CAM_S06_ganesha_arrives"
+  ],
+  "Banyan_Sprig_21": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S03_brahma_appears",
+   "CAM_S04_cosmos_montage",
+   "CAM_S06_ganesha_arrives"
+  ],
+  "FarShore_Forest_01": [
+   "CAM_S02_vyasa_cu",
+   "CAM_S11_the_lamp"
+  ],
+  "FarShore_Forest_02": [
+   "CAM_S02_vyasa_cu",
+   "CAM_S11_the_lamp"
+  ],
+  "FarShore_Forest_03": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S02_vyasa_cu",
+   "CAM_S11_the_lamp"
+  ],
+  "FarShore_Forest_04": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S02_vyasa_cu",
+   "CAM_S03_brahma_appears",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S11_the_lamp"
+  ],
+  "FarShore_Forest_05": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S02_vyasa_cu",
+   "CAM_S03_brahma_appears",
+   "CAM_S05_think_of_ganesa",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S09_broken_tusk",
+   "CAM_S10_the_knots",
+   "CAM_S11_the_lamp"
+  ],
+  "FarShore_Forest_06": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S02_vyasa_cu",
+   "CAM_S03_brahma_appears",
+   "CAM_S05_think_of_ganesa",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S09_broken_tusk",
+   "CAM_S10_the_knots",
+   "CAM_S11_the_lamp"
+  ],
+  "FarShore_Forest_07": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S02_vyasa_cu",
+   "CAM_S03_brahma_appears",
+   "CAM_S04_cosmos_montage",
+   "CAM_S05_think_of_ganesa",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S09_broken_tusk",
+   "CAM_S10_the_knots",
+   "CAM_S11_the_lamp"
+  ],
+  "FarShore_Forest_08": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S02_vyasa_cu",
+   "CAM_S03_brahma_appears",
+   "CAM_S04_cosmos_montage",
+   "CAM_S05_think_of_ganesa",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S09_broken_tusk",
+   "CAM_S10_the_knots",
+   "CAM_S11_the_lamp"
+  ],
+  "FarShore_Forest_09": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S02_vyasa_cu",
+   "CAM_S03_brahma_appears",
+   "CAM_S04_cosmos_montage",
+   "CAM_S05_think_of_ganesa",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S09_broken_tusk",
+   "CAM_S10_the_knots",
+   "CAM_S11_the_lamp",
+   "CAM_S12_title_lamp"
+  ],
+  "FarShore_Forest_10": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S03_brahma_appears",
+   "CAM_S04_cosmos_montage",
+   "CAM_S05_think_of_ganesa",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S07_the_condition",
+   "CAM_S09_broken_tusk",
+   "CAM_S10_the_knots",
+   "CAM_S12_title_lamp"
+  ],
+  "FarShore_Forest_11": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S03_brahma_appears",
+   "CAM_S04_cosmos_montage",
+   "CAM_S05_think_of_ganesa",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S07_the_condition",
+   "CAM_S09_broken_tusk",
+   "CAM_S10_the_knots",
+   "CAM_S12_title_lamp"
+  ],
+  "FarShore_Forest_12": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S03_brahma_appears",
+   "CAM_S04_cosmos_montage",
+   "CAM_S05_think_of_ganesa",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S07_the_condition",
+   "CAM_S09_broken_tusk",
+   "CAM_S10_the_knots",
+   "CAM_S12_title_lamp"
+  ],
+  "FarShore_Forest_13": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S03_brahma_appears",
+   "CAM_S04_cosmos_montage",
+   "CAM_S05_think_of_ganesa",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S07_the_condition",
+   "CAM_S12_title_lamp"
+  ],
+  "FarShore_Forest_14": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S04_cosmos_montage",
+   "CAM_S07_the_condition"
+  ],
+  "FarShore_Forest_15": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S04_cosmos_montage",
+   "CAM_S07_the_condition"
+  ],
+  "FarShore_Forest_16": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S04_cosmos_montage",
+   "CAM_S07_the_condition"
+  ],
+  "River_Boulder_Right_CC0": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S03_brahma_appears",
+   "CAM_S04_cosmos_montage",
+   "CAM_S05_think_of_ganesa",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S07_the_condition",
+   "CAM_S09_broken_tusk",
+   "CAM_S10_the_knots",
+   "CAM_S12_title_lamp"
+  ],
+  "River_Boulder_Left_CC0": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S02_vyasa_cu",
+   "CAM_S03_brahma_appears",
+   "CAM_S05_think_of_ganesa",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S11_the_lamp"
+  ],
+  "Mossy_BankRocks_CC0_0": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S02_vyasa_cu",
+   "CAM_S03_brahma_appears",
+   "CAM_S05_think_of_ganesa",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S09_broken_tusk",
+   "CAM_S10_the_knots",
+   "CAM_S11_the_lamp"
+  ],
+  "Mossy_BankRocks_CC0_1": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S02_vyasa_cu",
+   "CAM_S03_brahma_appears",
+   "CAM_S04_cosmos_montage",
+   "CAM_S05_think_of_ganesa",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S09_broken_tusk",
+   "CAM_S10_the_knots",
+   "CAM_S11_the_lamp"
+  ],
+  "Mossy_BankRocks_CC0_2": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S02_vyasa_cu",
+   "CAM_S03_brahma_appears",
+   "CAM_S04_cosmos_montage",
+   "CAM_S05_think_of_ganesa",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S09_broken_tusk",
+   "CAM_S10_the_knots",
+   "CAM_S11_the_lamp"
+  ],
+  "Mossy_BankRocks_CC0_3": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S02_vyasa_cu",
+   "CAM_S03_brahma_appears",
+   "CAM_S05_think_of_ganesa",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S10_the_knots",
+   "CAM_S11_the_lamp"
+  ],
+  "Mossy_BankRocks_CC0_4": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S02_vyasa_cu",
+   "CAM_S03_brahma_appears",
+   "CAM_S04_cosmos_montage",
+   "CAM_S05_think_of_ganesa",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S09_broken_tusk",
+   "CAM_S10_the_knots",
+   "CAM_S11_the_lamp"
+  ],
+  "Mossy_BankRocks_CC0_5": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S02_vyasa_cu",
+   "CAM_S03_brahma_appears",
+   "CAM_S04_cosmos_montage",
+   "CAM_S05_think_of_ganesa",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S09_broken_tusk",
+   "CAM_S10_the_knots",
+   "CAM_S11_the_lamp"
+  ],
+  "Hermitage_Fern_1_CC0_0": [
+   "CAM_S01_hermitage_dawn"
+  ],
+  "Hermitage_Fern_1_CC0_1": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S06_ganesha_arrives"
+  ],
+  "Hermitage_Fern_1_CC0_2": [
+   "CAM_S01_hermitage_dawn"
+  ],
+  "Hermitage_Fern_1_CC0_3": [
+   "CAM_S01_hermitage_dawn"
+  ],
+  "Hermitage_Fern_2_CC0_0": [
+   "CAM_S01_hermitage_dawn"
+  ],
+  "Hermitage_Fern_2_CC0_1": [
+   "CAM_S01_hermitage_dawn"
+  ],
+  "Hermitage_Fern_2_CC0_2": [
+   "CAM_S01_hermitage_dawn"
+  ],
+  "Hermitage_Fern_2_CC0_3": [
+   "CAM_S01_hermitage_dawn"
+  ],
+  "Hermitage_Fern_3_CC0_0": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S02_vyasa_cu",
+   "CAM_S03_brahma_appears",
+   "CAM_S05_think_of_ganesa",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S11_the_lamp"
+  ],
+  "Hermitage_Fern_3_CC0_1": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S02_vyasa_cu",
+   "CAM_S03_brahma_appears",
+   "CAM_S05_think_of_ganesa",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S10_the_knots",
+   "CAM_S11_the_lamp"
+  ],
+  "Hermitage_Fern_3_CC0_2": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S02_vyasa_cu",
+   "CAM_S03_brahma_appears",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S11_the_lamp"
+  ],
+  "Hermitage_Fern_3_CC0_3": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S02_vyasa_cu",
+   "CAM_S03_brahma_appears",
+   "CAM_S05_think_of_ganesa",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S11_the_lamp"
+  ],
+  "Hermitage_Fern_4_CC0_0": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S03_brahma_appears",
+   "CAM_S04_cosmos_montage",
+   "CAM_S05_think_of_ganesa",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S07_the_condition",
+   "CAM_S09_broken_tusk",
+   "CAM_S10_the_knots",
+   "CAM_S12_title_lamp"
+  ],
+  "Hermitage_Fern_4_CC0_1": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S03_brahma_appears",
+   "CAM_S04_cosmos_montage",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S07_the_condition",
+   "CAM_S09_broken_tusk"
+  ],
+  "Hermitage_Fern_4_CC0_2": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S03_brahma_appears",
+   "CAM_S04_cosmos_montage",
+   "CAM_S05_think_of_ganesa",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S07_the_condition",
+   "CAM_S09_broken_tusk"
+  ],
+  "Hermitage_Fern_4_CC0_3": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S03_brahma_appears",
+   "CAM_S04_cosmos_montage",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S07_the_condition"
+  ],
+  "Hermitage_Fern_5_CC0_0": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S02_vyasa_cu",
+   "CAM_S03_brahma_appears",
+   "CAM_S04_cosmos_montage",
+   "CAM_S05_think_of_ganesa",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S09_broken_tusk",
+   "CAM_S10_the_knots",
+   "CAM_S11_the_lamp"
+  ],
+  "Hermitage_Fern_5_CC0_1": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S02_vyasa_cu",
+   "CAM_S03_brahma_appears",
+   "CAM_S04_cosmos_montage",
+   "CAM_S05_think_of_ganesa",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S09_broken_tusk",
+   "CAM_S10_the_knots",
+   "CAM_S11_the_lamp"
+  ],
+  "Hermitage_Fern_5_CC0_2": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S02_vyasa_cu",
+   "CAM_S03_brahma_appears",
+   "CAM_S04_cosmos_montage",
+   "CAM_S05_think_of_ganesa",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S09_broken_tusk",
+   "CAM_S10_the_knots",
+   "CAM_S11_the_lamp"
+  ],
+  "Hermitage_Fern_5_CC0_3": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S02_vyasa_cu",
+   "CAM_S03_brahma_appears",
+   "CAM_S04_cosmos_montage",
+   "CAM_S05_think_of_ganesa",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S09_broken_tusk",
+   "CAM_S10_the_knots",
+   "CAM_S11_the_lamp"
+  ],
+  "Hermitage_Fern_6_CC0_0": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S03_brahma_appears",
+   "CAM_S04_cosmos_montage",
+   "CAM_S05_think_of_ganesa",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S07_the_condition",
+   "CAM_S09_broken_tusk",
+   "CAM_S10_the_knots",
+   "CAM_S11_the_lamp",
+   "CAM_S12_title_lamp"
+  ],
+  "Hermitage_Fern_6_CC0_1": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S03_brahma_appears",
+   "CAM_S04_cosmos_montage",
+   "CAM_S05_think_of_ganesa",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S07_the_condition",
+   "CAM_S09_broken_tusk",
+   "CAM_S10_the_knots",
+   "CAM_S12_title_lamp"
+  ],
+  "Hermitage_Fern_6_CC0_2": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S03_brahma_appears",
+   "CAM_S04_cosmos_montage",
+   "CAM_S05_think_of_ganesa",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S07_the_condition",
+   "CAM_S09_broken_tusk",
+   "CAM_S10_the_knots",
+   "CAM_S12_title_lamp"
+  ],
+  "Hermitage_Fern_6_CC0_3": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S03_brahma_appears",
+   "CAM_S04_cosmos_montage",
+   "CAM_S05_think_of_ganesa",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S07_the_condition",
+   "CAM_S09_broken_tusk",
+   "CAM_S10_the_knots",
+   "CAM_S12_title_lamp"
+  ],
+  "Hermitage_Fern_7_CC0_0": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S03_brahma_appears",
+   "CAM_S04_cosmos_montage",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S07_the_condition"
+  ],
+  "Hermitage_Fern_7_CC0_1": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S04_cosmos_montage",
+   "CAM_S07_the_condition"
+  ],
+  "Hermitage_Fern_7_CC0_2": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S04_cosmos_montage",
+   "CAM_S07_the_condition"
+  ],
+  "Hermitage_Fern_7_CC0_3": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S04_cosmos_montage",
+   "CAM_S07_the_condition"
+  ],
+  "Hermitage_Fern_8_CC0_0": [
+   "CAM_S01_hermitage_dawn"
+  ],
+  "Hermitage_Fern_8_CC0_1": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S02_vyasa_cu",
+   "CAM_S03_brahma_appears",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S11_the_lamp"
+  ],
+  "Hermitage_Fern_8_CC0_2": [
+   "CAM_S01_hermitage_dawn"
+  ],
+  "Hermitage_Fern_8_CC0_3": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S06_ganesha_arrives"
+  ],
+  "Kusa_Tuft_1_CC0_0": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S02_vyasa_cu",
+   "CAM_S03_brahma_appears",
+   "CAM_S05_think_of_ganesa",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S10_the_knots",
+   "CAM_S11_the_lamp"
+  ],
+  "Kusa_Tuft_1_CC0_1": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S02_vyasa_cu",
+   "CAM_S03_brahma_appears",
+   "CAM_S05_think_of_ganesa",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S10_the_knots",
+   "CAM_S11_the_lamp"
+  ],
+  "Kusa_Tuft_1_CC0_2": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S02_vyasa_cu",
+   "CAM_S03_brahma_appears",
+   "CAM_S04_cosmos_montage",
+   "CAM_S05_think_of_ganesa",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S10_the_knots",
+   "CAM_S11_the_lamp"
+  ],
+  "Kusa_Tuft_1_CC0_3": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S02_vyasa_cu",
+   "CAM_S03_brahma_appears",
+   "CAM_S04_cosmos_montage",
+   "CAM_S05_think_of_ganesa",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S09_broken_tusk",
+   "CAM_S10_the_knots",
+   "CAM_S11_the_lamp"
+  ],
+  "Kusa_Tuft_1_CC0_4": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S02_vyasa_cu",
+   "CAM_S03_brahma_appears",
+   "CAM_S04_cosmos_montage",
+   "CAM_S05_think_of_ganesa",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S09_broken_tusk",
+   "CAM_S10_the_knots",
+   "CAM_S11_the_lamp"
+  ],
+  "Kusa_Tuft_2_CC0_0": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S03_brahma_appears",
+   "CAM_S04_cosmos_montage",
+   "CAM_S05_think_of_ganesa",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S07_the_condition",
+   "CAM_S09_broken_tusk",
+   "CAM_S10_the_knots",
+   "CAM_S12_title_lamp"
+  ],
+  "Kusa_Tuft_2_CC0_1": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S03_brahma_appears",
+   "CAM_S04_cosmos_montage",
+   "CAM_S05_think_of_ganesa",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S07_the_condition",
+   "CAM_S09_broken_tusk",
+   "CAM_S10_the_knots",
+   "CAM_S12_title_lamp"
+  ],
+  "Kusa_Tuft_2_CC0_2": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S03_brahma_appears",
+   "CAM_S04_cosmos_montage",
+   "CAM_S05_think_of_ganesa",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S07_the_condition",
+   "CAM_S09_broken_tusk",
+   "CAM_S10_the_knots",
+   "CAM_S12_title_lamp"
+  ],
+  "Kusa_Tuft_2_CC0_3": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S03_brahma_appears",
+   "CAM_S04_cosmos_montage",
+   "CAM_S05_think_of_ganesa",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S07_the_condition",
+   "CAM_S09_broken_tusk"
+  ],
+  "Kusa_Tuft_2_CC0_4": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S03_brahma_appears",
+   "CAM_S04_cosmos_montage",
+   "CAM_S05_think_of_ganesa",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S07_the_condition",
+   "CAM_S09_broken_tusk"
+  ],
+  "Kusa_Tuft_3_CC0_0": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S03_brahma_appears",
+   "CAM_S04_cosmos_montage",
+   "CAM_S05_think_of_ganesa",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S07_the_condition",
+   "CAM_S09_broken_tusk",
+   "CAM_S10_the_knots",
+   "CAM_S12_title_lamp"
+  ],
+  "Kusa_Tuft_3_CC0_1": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S03_brahma_appears",
+   "CAM_S04_cosmos_montage",
+   "CAM_S05_think_of_ganesa",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S07_the_condition",
+   "CAM_S09_broken_tusk",
+   "CAM_S12_title_lamp"
+  ],
+  "Kusa_Tuft_3_CC0_2": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S03_brahma_appears",
+   "CAM_S04_cosmos_montage",
+   "CAM_S05_think_of_ganesa",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S07_the_condition",
+   "CAM_S09_broken_tusk"
+  ],
+  "Kusa_Tuft_3_CC0_3": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S03_brahma_appears",
+   "CAM_S04_cosmos_montage",
+   "CAM_S05_think_of_ganesa",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S07_the_condition",
+   "CAM_S09_broken_tusk"
+  ],
+  "Kusa_Tuft_3_CC0_4": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S03_brahma_appears",
+   "CAM_S04_cosmos_montage",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S07_the_condition"
+  ],
+  "Kusa_Tuft_4_CC0_0": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S03_brahma_appears",
+   "CAM_S04_cosmos_montage",
+   "CAM_S05_think_of_ganesa",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S07_the_condition",
+   "CAM_S09_broken_tusk",
+   "CAM_S10_the_knots",
+   "CAM_S12_title_lamp"
+  ],
+  "Kusa_Tuft_4_CC0_1": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S03_brahma_appears",
+   "CAM_S04_cosmos_montage",
+   "CAM_S05_think_of_ganesa",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S07_the_condition",
+   "CAM_S09_broken_tusk",
+   "CAM_S10_the_knots",
+   "CAM_S12_title_lamp"
+  ],
+  "Kusa_Tuft_4_CC0_2": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S03_brahma_appears",
+   "CAM_S04_cosmos_montage",
+   "CAM_S05_think_of_ganesa",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S07_the_condition",
+   "CAM_S09_broken_tusk",
+   "CAM_S10_the_knots",
+   "CAM_S12_title_lamp"
+  ],
+  "Kusa_Tuft_4_CC0_3": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S03_brahma_appears",
+   "CAM_S04_cosmos_montage",
+   "CAM_S05_think_of_ganesa",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S07_the_condition",
+   "CAM_S09_broken_tusk",
+   "CAM_S10_the_knots",
+   "CAM_S12_title_lamp"
+  ],
+  "Kusa_Tuft_4_CC0_4": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S03_brahma_appears",
+   "CAM_S04_cosmos_montage",
+   "CAM_S05_think_of_ganesa",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S07_the_condition",
+   "CAM_S09_broken_tusk",
+   "CAM_S10_the_knots",
+   "CAM_S12_title_lamp"
+  ],
+  "Kusa_Tuft_5_CC0_0": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S02_vyasa_cu",
+   "CAM_S03_brahma_appears",
+   "CAM_S05_think_of_ganesa",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S10_the_knots",
+   "CAM_S11_the_lamp"
+  ],
+  "Kusa_Tuft_5_CC0_1": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S02_vyasa_cu",
+   "CAM_S03_brahma_appears",
+   "CAM_S05_think_of_ganesa",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S10_the_knots",
+   "CAM_S11_the_lamp"
+  ],
+  "Kusa_Tuft_5_CC0_2": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S02_vyasa_cu",
+   "CAM_S03_brahma_appears",
+   "CAM_S05_think_of_ganesa",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S09_broken_tusk",
+   "CAM_S10_the_knots",
+   "CAM_S11_the_lamp"
+  ],
+  "Kusa_Tuft_5_CC0_3": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S02_vyasa_cu",
+   "CAM_S03_brahma_appears",
+   "CAM_S04_cosmos_montage",
+   "CAM_S05_think_of_ganesa",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S09_broken_tusk",
+   "CAM_S10_the_knots",
+   "CAM_S11_the_lamp"
+  ],
+  "Kusa_Tuft_5_CC0_4": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S02_vyasa_cu",
+   "CAM_S03_brahma_appears",
+   "CAM_S04_cosmos_montage",
+   "CAM_S05_think_of_ganesa",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S09_broken_tusk",
+   "CAM_S10_the_knots",
+   "CAM_S11_the_lamp"
+  ],
+  "Kusa_Tuft_6_CC0_0": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S03_brahma_appears",
+   "CAM_S04_cosmos_montage",
+   "CAM_S05_think_of_ganesa",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S07_the_condition",
+   "CAM_S09_broken_tusk",
+   "CAM_S10_the_knots",
+   "CAM_S12_title_lamp"
+  ],
+  "Kusa_Tuft_6_CC0_1": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S03_brahma_appears",
+   "CAM_S04_cosmos_montage",
+   "CAM_S05_think_of_ganesa",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S07_the_condition",
+   "CAM_S09_broken_tusk",
+   "CAM_S12_title_lamp"
+  ],
+  "Kusa_Tuft_6_CC0_2": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S03_brahma_appears",
+   "CAM_S04_cosmos_montage",
+   "CAM_S05_think_of_ganesa",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S07_the_condition",
+   "CAM_S09_broken_tusk"
+  ],
+  "Kusa_Tuft_6_CC0_3": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S03_brahma_appears",
+   "CAM_S04_cosmos_montage",
+   "CAM_S05_think_of_ganesa",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S07_the_condition",
+   "CAM_S09_broken_tusk"
+  ],
+  "Kusa_Tuft_6_CC0_4": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S03_brahma_appears",
+   "CAM_S04_cosmos_montage",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S07_the_condition",
+   "CAM_S09_broken_tusk"
+  ],
+  "Kusa_Tuft_7_CC0_0": [
+   "CAM_S01_hermitage_dawn"
+  ],
+  "Kusa_Tuft_7_CC0_1": [
+   "CAM_S01_hermitage_dawn"
+  ],
+  "Kusa_Tuft_7_CC0_2": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S06_ganesha_arrives"
+  ],
+  "Kusa_Tuft_7_CC0_3": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S06_ganesha_arrives"
+  ],
+  "Kusa_Tuft_7_CC0_4": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S03_brahma_appears",
+   "CAM_S06_ganesha_arrives"
+  ],
+  "Kusa_Tuft_8_CC0_0": [
+   "CAM_S01_hermitage_dawn"
+  ],
+  "Kusa_Tuft_8_CC0_1": [
+   "CAM_S01_hermitage_dawn"
+  ],
+  "Kusa_Tuft_8_CC0_2": [
+   "CAM_S01_hermitage_dawn"
+  ],
+  "Kusa_Tuft_8_CC0_3": [
+   "CAM_S01_hermitage_dawn"
+  ],
+  "Kusa_Tuft_8_CC0_4": [
+   "CAM_S01_hermitage_dawn"
+  ],
+  "Kusa_Tuft_9_CC0_0": [
+   "CAM_S01_hermitage_dawn"
+  ],
+  "Kusa_Tuft_9_CC0_1": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S11_the_lamp"
+  ],
+  "Kusa_Tuft_9_CC0_2": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S11_the_lamp"
+  ],
+  "Kusa_Tuft_9_CC0_3": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S11_the_lamp"
+  ],
+  "Kusa_Tuft_9_CC0_4": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S02_vyasa_cu",
+   "CAM_S03_brahma_appears",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S11_the_lamp"
+  ],
+  "Kusa_Tuft_10_CC0_0": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S03_brahma_appears",
+   "CAM_S04_cosmos_montage",
+   "CAM_S05_think_of_ganesa",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S07_the_condition",
+   "CAM_S09_broken_tusk",
+   "CAM_S10_the_knots",
+   "CAM_S12_title_lamp"
+  ],
+  "Kusa_Tuft_10_CC0_1": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S03_brahma_appears",
+   "CAM_S04_cosmos_montage",
+   "CAM_S05_think_of_ganesa",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S07_the_condition",
+   "CAM_S09_broken_tusk",
+   "CAM_S10_the_knots",
+   "CAM_S12_title_lamp"
+  ],
+  "Kusa_Tuft_10_CC0_2": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S03_brahma_appears",
+   "CAM_S04_cosmos_montage",
+   "CAM_S05_think_of_ganesa",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S07_the_condition",
+   "CAM_S09_broken_tusk",
+   "CAM_S10_the_knots",
+   "CAM_S12_title_lamp"
+  ],
+  "Kusa_Tuft_10_CC0_3": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S03_brahma_appears",
+   "CAM_S04_cosmos_montage",
+   "CAM_S05_think_of_ganesa",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S07_the_condition",
+   "CAM_S09_broken_tusk",
+   "CAM_S10_the_knots",
+   "CAM_S12_title_lamp"
+  ],
+  "Kusa_Tuft_10_CC0_4": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S03_brahma_appears",
+   "CAM_S04_cosmos_montage",
+   "CAM_S05_think_of_ganesa",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S07_the_condition",
+   "CAM_S09_broken_tusk",
+   "CAM_S10_the_knots",
+   "CAM_S12_title_lamp"
+  ],
+  "Kusa_Tuft_11_CC0_0": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S02_vyasa_cu",
+   "CAM_S03_brahma_appears",
+   "CAM_S04_cosmos_montage",
+   "CAM_S05_think_of_ganesa",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S09_broken_tusk",
+   "CAM_S10_the_knots",
+   "CAM_S11_the_lamp"
+  ],
+  "Kusa_Tuft_11_CC0_1": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S02_vyasa_cu",
+   "CAM_S03_brahma_appears",
+   "CAM_S04_cosmos_montage",
+   "CAM_S05_think_of_ganesa",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S09_broken_tusk",
+   "CAM_S10_the_knots",
+   "CAM_S11_the_lamp"
+  ],
+  "Kusa_Tuft_11_CC0_2": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S02_vyasa_cu",
+   "CAM_S03_brahma_appears",
+   "CAM_S04_cosmos_montage",
+   "CAM_S05_think_of_ganesa",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S09_broken_tusk",
+   "CAM_S10_the_knots",
+   "CAM_S11_the_lamp"
+  ],
+  "Kusa_Tuft_11_CC0_3": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S02_vyasa_cu",
+   "CAM_S03_brahma_appears",
+   "CAM_S04_cosmos_montage",
+   "CAM_S05_think_of_ganesa",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S09_broken_tusk",
+   "CAM_S10_the_knots",
+   "CAM_S11_the_lamp"
+  ],
+  "Kusa_Tuft_11_CC0_4": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S03_brahma_appears",
+   "CAM_S04_cosmos_montage",
+   "CAM_S05_think_of_ganesa",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S09_broken_tusk",
+   "CAM_S10_the_knots",
+   "CAM_S11_the_lamp"
+  ],
+  "Kusa_Tuft_12_CC0_0": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S03_brahma_appears",
+   "CAM_S04_cosmos_montage",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S07_the_condition"
+  ],
+  "Kusa_Tuft_12_CC0_1": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S04_cosmos_montage",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S07_the_condition"
+  ],
+  "Kusa_Tuft_12_CC0_2": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S04_cosmos_montage",
+   "CAM_S07_the_condition"
+  ],
+  "Kusa_Tuft_12_CC0_3": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S04_cosmos_montage",
+   "CAM_S07_the_condition"
+  ],
+  "Kusa_Tuft_12_CC0_4": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S04_cosmos_montage",
+   "CAM_S07_the_condition"
+  ],
+  "Kusa_Tuft_13_CC0_0": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S03_brahma_appears",
+   "CAM_S04_cosmos_montage",
+   "CAM_S05_think_of_ganesa",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S07_the_condition",
+   "CAM_S09_broken_tusk",
+   "CAM_S10_the_knots",
+   "CAM_S12_title_lamp"
+  ],
+  "Kusa_Tuft_13_CC0_1": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S03_brahma_appears",
+   "CAM_S04_cosmos_montage",
+   "CAM_S05_think_of_ganesa",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S07_the_condition",
+   "CAM_S09_broken_tusk",
+   "CAM_S10_the_knots",
+   "CAM_S12_title_lamp"
+  ],
+  "Kusa_Tuft_13_CC0_2": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S03_brahma_appears",
+   "CAM_S04_cosmos_montage",
+   "CAM_S05_think_of_ganesa",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S07_the_condition",
+   "CAM_S09_broken_tusk",
+   "CAM_S10_the_knots",
+   "CAM_S12_title_lamp"
+  ],
+  "Kusa_Tuft_13_CC0_3": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S03_brahma_appears",
+   "CAM_S04_cosmos_montage",
+   "CAM_S05_think_of_ganesa",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S07_the_condition",
+   "CAM_S09_broken_tusk",
+   "CAM_S10_the_knots",
+   "CAM_S12_title_lamp"
+  ],
+  "Kusa_Tuft_13_CC0_4": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S03_brahma_appears",
+   "CAM_S04_cosmos_montage",
+   "CAM_S05_think_of_ganesa",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S07_the_condition",
+   "CAM_S09_broken_tusk",
+   "CAM_S10_the_knots",
+   "CAM_S12_title_lamp"
+  ],
+  "Kusa_Tuft_14_CC0_0": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S03_brahma_appears",
+   "CAM_S04_cosmos_montage",
+   "CAM_S05_think_of_ganesa",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S07_the_condition",
+   "CAM_S09_broken_tusk",
+   "CAM_S10_the_knots",
+   "CAM_S12_title_lamp"
+  ],
+  "Kusa_Tuft_14_CC0_1": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S03_brahma_appears",
+   "CAM_S04_cosmos_montage",
+   "CAM_S05_think_of_ganesa",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S07_the_condition",
+   "CAM_S09_broken_tusk",
+   "CAM_S10_the_knots",
+   "CAM_S12_title_lamp"
+  ],
+  "Kusa_Tuft_14_CC0_2": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S03_brahma_appears",
+   "CAM_S04_cosmos_montage",
+   "CAM_S05_think_of_ganesa",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S07_the_condition",
+   "CAM_S09_broken_tusk",
+   "CAM_S10_the_knots",
+   "CAM_S12_title_lamp"
+  ],
+  "Kusa_Tuft_14_CC0_3": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S03_brahma_appears",
+   "CAM_S04_cosmos_montage",
+   "CAM_S05_think_of_ganesa",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S07_the_condition",
+   "CAM_S09_broken_tusk",
+   "CAM_S12_title_lamp"
+  ],
+  "Kusa_Tuft_14_CC0_4": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S03_brahma_appears",
+   "CAM_S04_cosmos_montage",
+   "CAM_S05_think_of_ganesa",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S07_the_condition",
+   "CAM_S09_broken_tusk"
+  ],
+  "Deer_01_Grazing_Torso": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S03_brahma_appears",
+   "CAM_S04_cosmos_montage",
+   "CAM_S05_think_of_ganesa",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S07_the_condition",
+   "CAM_S09_broken_tusk",
+   "CAM_S10_the_knots"
+  ],
+  "Deer_01_Grazing_Leg_FL": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S03_brahma_appears",
+   "CAM_S04_cosmos_montage",
+   "CAM_S05_think_of_ganesa",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S07_the_condition",
+   "CAM_S09_broken_tusk",
+   "CAM_S10_the_knots",
+   "CAM_S12_title_lamp"
+  ],
+  "Deer_01_Grazing_Leg_FR": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S03_brahma_appears",
+   "CAM_S04_cosmos_montage",
+   "CAM_S05_think_of_ganesa",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S07_the_condition",
+   "CAM_S09_broken_tusk",
+   "CAM_S10_the_knots",
+   "CAM_S12_title_lamp"
+  ],
+  "Deer_01_Grazing_Leg_BL": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S03_brahma_appears",
+   "CAM_S04_cosmos_montage",
+   "CAM_S05_think_of_ganesa",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S07_the_condition",
+   "CAM_S09_broken_tusk",
+   "CAM_S10_the_knots",
+   "CAM_S12_title_lamp"
+  ],
+  "Deer_01_Grazing_Leg_BR": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S03_brahma_appears",
+   "CAM_S04_cosmos_montage",
+   "CAM_S05_think_of_ganesa",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S07_the_condition",
+   "CAM_S09_broken_tusk",
+   "CAM_S10_the_knots",
+   "CAM_S12_title_lamp"
+  ],
+  "Deer_01_Grazing_Neck": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S03_brahma_appears",
+   "CAM_S04_cosmos_montage",
+   "CAM_S05_think_of_ganesa",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S07_the_condition",
+   "CAM_S09_broken_tusk",
+   "CAM_S10_the_knots"
+  ],
+  "Deer_01_Grazing_Head": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S03_brahma_appears",
+   "CAM_S04_cosmos_montage",
+   "CAM_S05_think_of_ganesa",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S07_the_condition",
+   "CAM_S09_broken_tusk",
+   "CAM_S10_the_knots",
+   "CAM_S12_title_lamp"
+  ],
+  "Deer_01_Grazing_Ear_L": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S03_brahma_appears",
+   "CAM_S04_cosmos_montage",
+   "CAM_S05_think_of_ganesa",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S07_the_condition",
+   "CAM_S09_broken_tusk",
+   "CAM_S10_the_knots"
+  ],
+  "Deer_01_Grazing_Ear_R": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S03_brahma_appears",
+   "CAM_S04_cosmos_montage",
+   "CAM_S05_think_of_ganesa",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S07_the_condition",
+   "CAM_S09_broken_tusk",
+   "CAM_S10_the_knots"
+  ],
+  "Deer_01_Grazing_Tail": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S03_brahma_appears",
+   "CAM_S04_cosmos_montage",
+   "CAM_S05_think_of_ganesa",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S07_the_condition",
+   "CAM_S09_broken_tusk",
+   "CAM_S10_the_knots"
+  ],
+  "Deer_02_Alert_Torso": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S03_brahma_appears",
+   "CAM_S04_cosmos_montage",
+   "CAM_S05_think_of_ganesa",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S07_the_condition",
+   "CAM_S09_broken_tusk",
+   "CAM_S10_the_knots"
+  ],
+  "Deer_02_Alert_Leg_FL": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S03_brahma_appears",
+   "CAM_S04_cosmos_montage",
+   "CAM_S05_think_of_ganesa",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S07_the_condition",
+   "CAM_S09_broken_tusk",
+   "CAM_S10_the_knots",
+   "CAM_S12_title_lamp"
+  ],
+  "Deer_02_Alert_Leg_FR": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S03_brahma_appears",
+   "CAM_S04_cosmos_montage",
+   "CAM_S05_think_of_ganesa",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S07_the_condition",
+   "CAM_S09_broken_tusk",
+   "CAM_S10_the_knots",
+   "CAM_S12_title_lamp"
+  ],
+  "Deer_02_Alert_Leg_BL": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S03_brahma_appears",
+   "CAM_S04_cosmos_montage",
+   "CAM_S05_think_of_ganesa",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S07_the_condition",
+   "CAM_S09_broken_tusk",
+   "CAM_S10_the_knots",
+   "CAM_S12_title_lamp"
+  ],
+  "Deer_02_Alert_Leg_BR": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S03_brahma_appears",
+   "CAM_S04_cosmos_montage",
+   "CAM_S05_think_of_ganesa",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S07_the_condition",
+   "CAM_S09_broken_tusk",
+   "CAM_S10_the_knots",
+   "CAM_S12_title_lamp"
+  ],
+  "Deer_02_Alert_Neck": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S03_brahma_appears",
+   "CAM_S04_cosmos_montage",
+   "CAM_S05_think_of_ganesa",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S07_the_condition",
+   "CAM_S09_broken_tusk",
+   "CAM_S10_the_knots"
+  ],
+  "Deer_02_Alert_Head": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S03_brahma_appears",
+   "CAM_S04_cosmos_montage",
+   "CAM_S05_think_of_ganesa",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S07_the_condition",
+   "CAM_S09_broken_tusk",
+   "CAM_S10_the_knots"
+  ],
+  "Deer_02_Alert_Ear_L": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S03_brahma_appears",
+   "CAM_S04_cosmos_montage",
+   "CAM_S05_think_of_ganesa",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S07_the_condition",
+   "CAM_S09_broken_tusk",
+   "CAM_S10_the_knots"
+  ],
+  "Deer_02_Alert_Ear_R": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S03_brahma_appears",
+   "CAM_S04_cosmos_montage",
+   "CAM_S05_think_of_ganesa",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S07_the_condition",
+   "CAM_S09_broken_tusk",
+   "CAM_S10_the_knots"
+  ],
+  "Deer_02_Alert_Antler_L": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S03_brahma_appears",
+   "CAM_S04_cosmos_montage",
+   "CAM_S05_think_of_ganesa",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S07_the_condition",
+   "CAM_S09_broken_tusk",
+   "CAM_S10_the_knots"
+  ],
+  "Deer_02_Alert_AntlerTine_L": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S03_brahma_appears",
+   "CAM_S04_cosmos_montage",
+   "CAM_S05_think_of_ganesa",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S07_the_condition",
+   "CAM_S09_broken_tusk",
+   "CAM_S10_the_knots"
+  ],
+  "Deer_02_Alert_Antler_R": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S03_brahma_appears",
+   "CAM_S04_cosmos_montage",
+   "CAM_S05_think_of_ganesa",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S07_the_condition",
+   "CAM_S09_broken_tusk",
+   "CAM_S10_the_knots"
+  ],
+  "Deer_02_Alert_AntlerTine_R": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S03_brahma_appears",
+   "CAM_S04_cosmos_montage",
+   "CAM_S05_think_of_ganesa",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S07_the_condition",
+   "CAM_S09_broken_tusk",
+   "CAM_S10_the_knots"
+  ],
+  "Deer_02_Alert_Tail": [
+   "CAM_S01_hermitage_dawn",
+   "CAM_S03_brahma_appears",
+   "CAM_S04_cosmos_montage",
+   "CAM_S05_think_of_ganesa",
+   "CAM_S06_ganesha_arrives",
+   "CAM_S07_the_condition",
+   "CAM_S09_broken_tusk",
+   "CAM_S10_the_knots"
+  ]
+ }
+}

@@ -14,10 +14,11 @@ import bpy
 import bmesh
 from mathutils import Vector
 
-args = [a for a in sys.argv[1:] if not a.startswith("--")]
+_argv = sys.argv[sys.argv.index("--") + 1:] if "--" in sys.argv else sys.argv[1:]
+args = [a for a in _argv if not a.startswith("--")]
 HERO, OUT = args[0], args[1]
 WANT = args[2:] or ["gada", "gandiva", "ratha"]
-FAST = "--fast" in sys.argv
+FAST = "--fast" in _argv
 sys.path.insert(0, HERO)
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
@@ -266,7 +267,46 @@ def build_ratha():
     return o, cols, meta, 4096, dict(view_rot=(70, 0, -40), fill=0.68)
 
 
-BUILDERS = {"gada": build_gada, "gandiva": build_gandiva, "ratha": build_ratha}
+def build_karna_ratha():
+    import chariot as C
+    lion0, ape0, par0 = P.lion, P.ape, P.parasol
+
+    def lion(pose="striding", mat="MAT_Gold", voxel=0.03, roar=True):
+        o = lion0(pose, mat, voxel=0.028, roar=roar)
+        return H.decimated(o, min(1.0, 3200 / max(1, H.tri_count(o))))
+
+    def ape(mat="MAT_Gold", voxel=0.02):
+        o = ape0(mat, voxel=0.02)
+        return H.decimated(o, min(1.0, 1800 / max(1, H.tri_count(o))))
+
+    def parasol(radius=1.15, ribs=16, cloth="MAT_Saffron", mat="MAT_Gold", rise=0.42):
+        o = par0(radius, 12, cloth, mat, rise)
+        return H.decimated(o, 0.55)
+
+    P.lion, P.ape, P.parasol, P.wheel, P.flag = lion, ape, parasol, low_wheel, flat_flag
+    G.SURF_SCALE[0] = 0.5
+    wheels, parts = C.build("karna", light=True, as_parts=True)
+    G.FLAG.update(y0=0.80, z0=3.02 + 0.42 + 0.50 + 1.50, w=2.2, h=1.15)
+    o = G.finish_mesh(wheels + parts, "SM_KRK_KarnaRatha")
+    cols = [G.convex(G.box_pts((0, -0.95, 1.10), (1.60, 2.00, 0.70)), "UCX_SM_KRK_KarnaRatha_00"),
+            G.convex(G.box_pts((0, 0.85, 1.55), (1.90, 2.50, 1.10)), "UCX_SM_KRK_KarnaRatha_01"),
+            G.convex(G.box_pts((0, 2.02, 1.80), (1.90, 0.20, 1.60)), "UCX_SM_KRK_KarnaRatha_02"),
+            G.convex(G.box_pts((0, -3.0, 1.10), (0.16, 3.6, 0.70)), "UCX_SM_KRK_KarnaRatha_03"),
+            G.convex(G.box_pts((0, -4.75, 1.62), (3.2, 0.25, 0.40)), "UCX_SM_KRK_KarnaRatha_04"),
+            G.convex(G.cyl_pts((0, 0.80, 3.25), 1.22, 0.25, "Z", 12), "UCX_SM_KRK_KarnaRatha_05")]
+    k = 6
+    for sx in (-1, 1):
+        for (x, y, r) in ((1.14, 1.15, 0.95), (1.02, -1.15, 0.58)):
+            cols.append(G.convex(G.cyl_pts((sx * x, y, r), r + 0.01, 0.07, "X", 12), f"UCX_SM_KRK_KarnaRatha_{k:02d}"))
+            k += 1
+    meta = dict(title="Karna's war chariot (sun-gold and crimson ratha)",
+                pivot="midway between the axles, on the ground; front toward -Y (Blender)",
+                note="horse team from the repo (krk_horse_team) fits this origin: yoke 4.75 m ahead",
+                use="static prop or vehicle body; wheels are part of the mesh")
+    return o, cols, meta, 4096, dict(view_rot=(70, 0, -40), fill=0.68)
+
+
+BUILDERS = {"gada": build_gada, "gandiva": build_gandiva, "ratha": build_ratha, "karna_ratha": build_karna_ratha}
 
 if __name__ == "__main__":
     for key in WANT:
@@ -274,6 +314,8 @@ if __name__ == "__main__":
         G.SURF_SCALE[0] = 1.0
         if key == "ratha":
             G.make_emblem_image(lambda x, y: P._emblem_mask("ape", x, y), 256 if FAST else 768, 2.2 / 1.15)
+        elif key == "karna_ratha":
+            G.make_emblem_image(lambda x, y: P._emblem_mask("sun", x, y), 256 if FAST else 768, 2.2 / 1.15)
         o, cols, meta, res, view = BUILDERS[key]()
         name = o.name[3:]
         out = os.path.join(OUT, name)

@@ -1,0 +1,17 @@
+[b53_compat] compositor property aliases installed
+01:14:57 | INFO: Data are loaded, start creating Blender stuff
+01:14:57 | INFO: Blender create Mesh node KRISHNA_body
+01:14:58 | INFO: Blender create Mesh node geometry_0
+01:14:58 | INFO: glTF import finished in 0.68s
+C:\Users\dharm\MahabharatBuild\youtube_demos\src\demos\129_wrap_to_base_head\wrap_to_base.py:82: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  mat = bpy.data.materials.new(hero + "_wrapped"); mat.use_nodes = True
+wrapped: wrapped_wrapped 1490 verts; keys kept: 0
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Saved as "wrapped.blend"
+saved C:/Users/dharm/MahabharatBuild/youtube_demos/out/129/wrapped.blend
+Info: Saved copy as "result.blend"
+YD_SAVED
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+EXIT 0

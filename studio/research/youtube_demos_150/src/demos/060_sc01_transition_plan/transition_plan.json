@@ -1,0 +1,19 @@
+{
+  "fps": 24,
+  "source": "studio/episodes/s1e01_the_scribe/sc01/shots.json durations; meanings from study 060",
+  "shots": [
+    {"id": "S01", "dur": 6, "in": "fade_from_black", "frames": 18, "audio_lead": 24, "why": "Open the book: dawn hook eases in; birds and river start 1 s before picture (J-cut)"},
+    {"id": "S02", "dur": 5, "in": "cut", "frames": 0, "audio_lead": 0, "why": "Plain cut: same moment, closer"},
+    {"id": "S03", "dur": 7, "in": "dissolve_through_gold", "frames": 12, "audio_lead": 6, "why": "Divine light: a dissolve through warm white-gold (fade-to-white meaning, but our gold key) for Brahma's arrival"},
+    {"id": "S04", "dur": 8, "in": "cut", "frames": 0, "audio_lead": 8, "why": "Vyasa's VO leads by 8 frames (J-cut); the three cosmic flashes inside use 6-frame superimposed dissolves"},
+    {"id": "S05", "dur": 5, "in": "cut", "frames": 0, "audio_lead": 6, "why": "Brahma's line leads in (J-cut); he vanishes in light inside the shot"},
+    {"id": "S06", "dur": 6, "in": "dip_to_white", "frames": 8, "audio_lead": 0, "why": "Short dip to white-gold as Vyasa closes his eyes and calls Ganesha: thought made visible"},
+    {"id": "S07", "dur": 6, "in": "cut", "frames": 0, "audio_lead": 8, "why": "Dialogue: Ganesha's condition leads by 8 frames (J-cut); Om carries into S08 (L-cut)"},
+    {"id": "S08", "dur": 5, "in": "cut", "frames": 0, "audio_lead": 0, "why": "Hard cut to macro insert; stylus scratch is the rhythm"},
+    {"id": "S09", "dur": 6, "in": "smash_cut", "frames": 0, "audio_lead": 0, "why": "Tusk snap: quiet scratch to sharp ivory crack, no softening anywhere near it"},
+    {"id": "S10", "dur": 6, "in": "cut", "frames": 0, "audio_lead": 0, "why": "Reaction; silence does the work"},
+    {"id": "S11", "dur": 6, "in": "cut", "frames": 0, "audio_lead": 12, "why": "Tanpura swell starts under S10's end (J-cut) to lift into the crane"},
+    {"id": "S12", "dur": 6, "in": "match_dissolve", "frames": 16, "audio_lead": 0, "why": "Fire light dissolves into the lamp flame, both centred: the poem becomes the lamp. Then fade_to_black 24 frames after the title"}
+  ],
+  "rules": ["No wipes or irises (they read comic or vintage)", "Dissolves only for time, dream or divine light", "Hard cut on every impact"]
+}

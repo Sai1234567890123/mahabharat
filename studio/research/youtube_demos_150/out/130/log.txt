@@ -1,0 +1,20 @@
+[b53_compat] compositor property aliases installed
+C:\Users\dharm\MahabharatBuild\youtube_demos\src\demos\130_ganga_river_water\ganga_water.py:35: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  mat = bpy.data.materials.new("WATER_ganga"); mat.use_nodes = True; nt = mat.node_tree; nt.nodes.clear()
+C:\Users\dharm\MahabharatBuild\youtube_demos\src\demos\130_ganga_river_water\ganga_water.py:69: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  dm = bpy.data.materials.new("DIYA_clay"); dm.use_nodes = True
+C:\Users\dharm\MahabharatBuild\youtube_demos\src\demos\130_ganga_river_water\ganga_water.py:74: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  fm = bpy.data.materials.new("DIYA_flame"); fm.use_nodes = True; fnt = fm.node_tree; fnt.nodes.clear()
+C:\Users\dharm\MahabharatBuild\youtube_demos\src\demos\130_ganga_river_water\ganga_water.py:95: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+  world = bpy.data.worlds.new("DAWN"); sc.world = world; world.use_nodes = True; wn = world.node_tree
+00:07.687  render           | Saved: 'C:\Users\dharm\MahabharatBuild\youtube_demos\out\130\ganga_0001.png'
+00:09.250  render           | Saved: 'C:\Users\dharm\MahabharatBuild\youtube_demos\out\130\ganga_0002.png'
+00:10.750  render           | Saved: 'C:\Users\dharm\MahabharatBuild\youtube_demos\out\130\ganga_0003.png'
+00:12.266  render           | Saved: 'C:\Users\dharm\MahabharatBuild\youtube_demos\out\130\ganga_0004.png'
+Info: Saved as "ganga_water.blend"
+Info: Saved copy as "result.blend"
+YD_SAVED
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+EXIT 0

@@ -1,0 +1,5357 @@
+{
+"YT002": {
+"id": "YT002",
+"role": "SMALL",
+"shots": [
+"TR003",
+"TR005",
+"TR010",
+"TR013",
+"TR018",
+"TR019",
+"TR024",
+"TR028"
+],
+"why": "It provides a systematic grid of shot sizes and angles to find the perfect close-up framing."
+},
+"YT003": {
+"id": "YT003",
+"role": "SMALL",
+"shots": [
+"TR001",
+"TR004",
+"TR021",
+"TR029",
+"TR042",
+"TR043",
+"TR069",
+"TR075"
+],
+"why": "It uses flat layered shapes and emissive accents to create readable cosmic abstractions."
+},
+"YT004": {
+"id": "YT004",
+"role": "BIG",
+"shots": [
+"TR101"
+],
+"why": "(pass 2, new shot TR101 mixes 5 studies) Combines war machine design with arrow ballistics and procedural collapse for a high-impact war beat."
+},
+"YT005": {
+"id": "YT005",
+"role": "BIG",
+"shots": [
+"TR102"
+],
+"why": "(pass 2, new shot TR102 mixes 5 studies) Uses LOD city streaming for the interior scale and dread lighting to introduce the legendary bow."
+},
+"YT006": {
+"id": "YT006",
+"role": "SMALL",
+"shots": [
+"TR002",
+"TR006",
+"TR020",
+"TR025",
+"TR033",
+"TR047",
+"TR048",
+"TR072"
+],
+"why": "It ensures large-scale compositions remain readable by checking the balance of big shapes in flat grey."
+},
+"YT007": {
+"id": "YT007",
+"role": "BIG",
+"shots": [
+"TR002"
+],
+"why": "(pass 2) Audit hero meshes for the massive army lines to ensure clean geometry for the wide render."
+},
+"YT008": {
+"id": "YT008",
+"role": "SMALL",
+"shots": [
+"TR005",
+"TR011",
+"TR014",
+"TR024",
+"TR031",
+"TR049",
+"TR055",
+"TR074"
+],
+"why": "It applies a standardized three-point light rig to ensure hero characters look finished rather than like wax figures."
+},
+"YT009": {
+"id": "YT009",
+"role": "SMALL",
+"shots": [
+"TR007",
+"TR015",
+"TR022",
+"TR034",
+"TR044",
+"TR049",
+"TR052",
+"TR056"
+],
+"why": "It adds professional animation polish like slow-in/out and overlapping action to character movements."
+},
+"YT010": {
+"id": "YT010",
+"role": "SMALL",
+"shots": [
+"TR004",
+"TR023",
+"TR050",
+"TR053",
+"TR057",
+"TR067",
+"TR075"
+],
+"why": "It provides stylized Grease Pencil impact flashes and dust bursts for high-energy moments."
+},
+"YT011": {
+"id": "YT011",
+"role": "SMALL",
+"shots": [
+"TR006",
+"TR014",
+"TR021",
+"TR029",
+"TR042",
+"TR069",
+"TR070",
+"TR072"
+],
+"why": "It creates a 2D-over-3D look using unlit emission shaders to mimic a hand-painted aesthetic."
+},
+"YT012": {
+"id": "YT012",
+"role": "BIG",
+"shots": [
+"TR040"
+],
+"why": "(pass 2) Fix NLA layers to blend the base pose with the subtle hand trembling animation."
+},
+"YT013": {
+"id": "YT013",
+"role": "BIG",
+"shots": [
+"TR014"
+],
+"why": "(pass 2) Repair the high-poly sculpt of Draupadi's face to ensure fierce, clean features."
+},
+"YT014": {
+"id": "YT014",
+"role": "SMALL",
+"shots": [
+"TR007",
+"TR008",
+"TR012",
+"TR013",
+"TR030",
+"TR032",
+"TR054",
+"TR065"
+],
+"why": "It allows for judging the strength of key storytelling poses before committing to full animation."
+},
+"YT015": {
+"id": "YT015",
+"role": "SMALL",
+"shots": [
+"ALL"
+],
+"why": "It applies a global painterly finish using brush-stroke textures and compositor filters."
+},
+"YT016": {
+"id": "YT016",
+"role": "BIG",
+"shots": [
+"TR016"
+],
+"why": "(pass 2) Use a palette atlas for the crystal floors to keep the material count low."
+},
+"YT017": {
+"id": "YT017",
+"role": "SMALL",
+"shots": [
+"TR002",
+"TR006",
+"TR025",
+"TR033",
+"TR041",
+"TR048",
+"TR051",
+"TR071"
+],
+"why": "It allows for animatable depth of field and proper stacking of Grease Pencil effects with 3D layers."
+},
+"YT018": {
+"id": "YT018",
+"role": "SMALL",
+"shots": [
+"TR002"
+],
+"why": "(pass 2) Ensure rigs for the thousands of background soldiers are normalized and optimized."
+},
+"YT019": {
+"id": "YT019",
+"role": "SMALL",
+"shots": [
+"TR006"
+],
+"why": "(pass 2) Use box mannequins for crowd layout on the Hastinapur terraces."
+},
+"YT020": {
+"id": "YT020",
+"role": "SMALL",
+"shots": [
+"TR010",
+"TR015",
+"TR022",
+"TR040",
+"TR044",
+"TR052",
+"TR056",
+"TR066"
+],
+"why": "It ensures smooth motion paths and spacing for weapons and character heads during fast action."
+},
+"YT021": {
+"id": "YT021",
+"role": "BIG",
+"shots": [
+"TR008"
+],
+"why": "(pass 2) Track the three-strike progress of the throne shot to ensure the lighting is perfect."
+},
+"YT022": {
+"id": "YT022",
+"role": "BIG",
+"shots": [
+"TR002"
+],
+"why": "(pass 2) Manage the render budget for the extreme wide Kurukshetra shot to prevent GPU crashes."
+},
+"YT023": {
+"id": "YT023",
+"role": "SMALL",
+"shots": [
+"TR003",
+"TR010",
+"TR017",
+"TR040",
+"TR055",
+"TR057",
+"TR064",
+"TR074"
+],
+"why": "It provides a macro camera rig and wave-texture light gobo for extreme close-up insert shots."
+},
+"YT024": {
+"id": "YT024",
+"role": "SMALL",
+"shots": [
+"TR002"
+],
+"why": "(pass 2) Map detail levels so only the foreground chariot receives high-resolution textures."
+},
+"YT025": {
+"id": "YT025",
+"role": "SMALL",
+"shots": [
+"TR002"
+],
+"why": "(pass 2) Track daily progress on this complex environment to ensure the cold open is finished."
+},
+"YT026": {
+"id": "YT026",
+"role": "SMALL",
+"shots": [
+"ALL"
+],
+"why": "It establishes consistent character color palettes for different lighting conditions like dawn, sunset, and night across the entire trailer."
+},
+"YT027": {
+"id": "YT027",
+"role": "SMALL",
+"shots": [
+"TR002",
+"TR006",
+"TR009",
+"TR025",
+"TR033",
+"TR047",
+"TR068",
+"TR072"
+],
+"why": "It uses image-card trees for distant backgrounds and ensures subjects are brighter than their backgrounds for visual separation in wide shots."
+},
+"YT028": {
+"id": "YT028",
+"role": "BIG",
+"shots": [
+"TR014",
+"TR029",
+"TR042",
+"TR054"
+],
+"why": "It uses symmetrical staging with strong backlighting and gold emissive glows to create heroic and divine reveals."
+},
+"YT029": {
+"id": "YT029",
+"role": "SMALL",
+"shots": [
+"TR008",
+"TR014",
+"TR018",
+"TR022",
+"TR024",
+"TR051",
+"TR055",
+"TR074"
+],
+"why": "It adds procedural light flicker and halation effects to shots featuring fire, lamps, or glowing divine elements."
+},
+"YT030": {
+"id": "YT030",
+"role": "SMALL",
+"shots": [
+"TR014",
+"TR021",
+"TR029",
+"TR042",
+"TR051",
+"TR069"
+],
+"why": "It allows for better integration of supernatural elements by rendering them with dedicated shadow and reflection passes."
+},
+"YT031": {
+"id": "YT031",
+"role": "BIG",
+"shots": [
+"TR006"
+],
+"why": "(pass 2) Label city zones for agent-assisted set dressing of the gopurams and banners."
+},
+"YT032": {
+"id": "YT032",
+"role": "SMALL",
+"shots": [
+"TR023",
+"TR044",
+"TR050",
+"TR052",
+"TR053",
+"TR056",
+"TR067",
+"TR075"
+],
+"why": "It uses phone gyroscope data to add realistic handheld camera shake and movement to high-action impact frames."
+},
+"YT033": {
+"id": "YT033",
+"role": "BIG",
+"shots": [
+"TR014",
+"TR021",
+"TR029",
+"TR042"
+],
+"why": "It uses geometry nodes to manifest divine figures or objects from a cloud of particles or petals."
+},
+"YT034": {
+"id": "YT034",
+"role": "SMALL",
+"shots": [
+"ALL"
+],
+"why": "It defines the emotional progression of the trailer through a shifting color script from dawn gold to cold aftermath."
+},
+"YT035": {
+"id": "YT035",
+"role": "SMALL",
+"shots": [
+"TR005",
+"TR010",
+"TR013",
+"TR015",
+"TR024",
+"TR032",
+"TR064",
+"TR074"
+],
+"why": "It ensures character eyelines are precisely targeted and that physics simulations like fire or cloth are settled before the shot begins."
+},
+"YT036": {
+"id": "YT036",
+"role": "SMALL",
+"shots": [
+"TR002",
+"TR006",
+"TR009",
+"TR020",
+"TR025",
+"TR033",
+"TR048",
+"TR072"
+],
+"why": "It creates a sense of scale and realism by using deep focus and adding subtle movement to different depth layers of wide shots."
+},
+"YT037": {
+"id": "YT037",
+"role": "SMALL",
+"shots": [
+"TR003",
+"TR011",
+"TR015",
+"TR022",
+"TR040",
+"TR049",
+"TR056",
+"TR074"
+],
+"why": "It adds realistic weight to weapon handling and ensures precise hand grips for bows, maces, and divine objects."
+},
+"YT038": {
+"id": "YT038",
+"role": "SMALL",
+"shots": [
+"TR003",
+"TR005",
+"TR011",
+"TR012",
+"TR030",
+"TR031",
+"TR054",
+"TR070"
+],
+"why": "It uses compositing passes to design specific lighting effects like gold rims and soft-key ramps without heavy 3D re-rendering."
+},
+"YT039": {
+"id": "YT039",
+"role": "BIG",
+"shots": [
+"TR006"
+],
+"why": "(pass 2) Scale the city layout based on a top-down map of the Ganga riverbank."
+},
+"YT040": {
+"id": "YT040",
+"role": "SMALL",
+"shots": [
+"ALL"
+],
+"why": "It applies a stylized lighting process using masks to separate shadow, base, and rim light for a consistent visual look."
+},
+"YT041": {
+"id": "YT041",
+"role": "SMALL",
+"shots": [
+"TR032",
+"TR041",
+"TR046",
+"TR056",
+"TR057"
+],
+"why": "It ensures visual continuity by checking and maintaining consistent screen direction for characters facing off or moving."
+},
+"YT042": {
+"id": "YT042",
+"role": "BIG",
+"shots": [
+"TR010",
+"TR015",
+"TR064",
+"TR074"
+],
+"why": "It converts hero sculpts into rigged MetaHuman faces for high-fidelity facial performance in Arjuna's close-ups."
+},
+"YT043": {
+"id": "YT043",
+"role": "SMALL",
+"shots": [
+"TR002",
+"TR006",
+"TR033",
+"TR044",
+"TR046",
+"TR048",
+"TR049",
+"TR054"
+],
+"why": "It adds secondary physics-based wiggle to clothing and banners to convey weight and movement."
+},
+"YT044": {
+"id": "YT044",
+"role": "SMALL",
+"shots": [
+"ALL"
+],
+"why": "It applies Ghibli-style uneven timing with long holds and fast glides to the character animation."
+},
+"YT045": {
+"id": "YT045",
+"role": "BIG",
+"shots": [
+"TR002",
+"TR025",
+"TR033",
+"TR042"
+],
+"why": "It uses drifting volume layers between the camera and subjects to establish a sense of colossal scale."
+},
+"YT046": {
+"id": "YT046",
+"role": "SMALL",
+"shots": [
+"ALL"
+],
+"why": "It establishes a professional AOV-based compositing stack including bloom, halation, and grain."
+},
+"YT047": {
+"id": "YT047",
+"role": "SMALL",
+"shots": [
+"TR008"
+],
+"why": "(pass 2) Use negative prompts to refine the silk textures of Gandhari's blindfold."
+},
+"YT048": {
+"id": "YT048",
+"role": "SMALL",
+"shots": [
+"TR003",
+"TR006",
+"TR013",
+"TR016",
+"TR021",
+"TR027",
+"TR042",
+"TR070"
+],
+"why": "It applies a standardized library of cinematic camera moves like slow pushes and orbits to the layout."
+},
+"YT049": {
+"id": "YT049",
+"role": "SMALL",
+"shots": [
+"TR006",
+"TR009",
+"TR025",
+"TR033",
+"TR047",
+"TR063",
+"TR070",
+"TR072"
+],
+"why": "It uses depth-pass-driven haze and softening to integrate CG elements into atmospheric backgrounds."
+},
+"YT050": {
+"id": "YT050",
+"role": "BIG",
+"shots": [
+"TR016"
+],
+"why": "(pass 2) Benchmark ray-tracing for the clear water pools to avoid temporal boiling."
+},
+"YT051": {
+"id": "YT051",
+"role": "BIG",
+"shots": [
+"TR101"
+],
+"why": "(pass 2, new shot TR101 mixes 5 studies) Combines war machine design with arrow ballistics and procedural collapse for a high-impact war beat."
+},
+"YT052": {
+"id": "YT052",
+"role": "SMALL",
+"shots": [
+"TR004",
+"TR023",
+"TR050",
+"TR053",
+"TR067",
+"TR075"
+],
+"why": "It checks for edge artifacts in transparent impact frames and 2D FX overlays."
+},
+"YT053": {
+"id": "YT053",
+"role": "SMALL",
+"shots": [
+"TR001",
+"TR011",
+"TR017",
+"TR031",
+"TR056",
+"TR076"
+],
+"why": "It optimizes secondary light bounces and material roughness for gold and brass surfaces."
+},
+"YT054": {
+"id": "YT054",
+"role": "SMALL",
+"shots": [
+"TR002",
+"TR008",
+"TR014",
+"TR018",
+"TR024",
+"TR051",
+"TR055",
+"TR071"
+],
+"why": "It improves the sampling efficiency of many small light sources like torches, lamps, and embers."
+},
+"YT055": {
+"id": "YT055",
+"role": "SMALL",
+"shots": [
+"TR010",
+"TR015",
+"TR017",
+"TR057",
+"TR062",
+"TR064"
+],
+"why": "It provides a standardized lookdev environment and rack-focus techniques for prop-heavy shots."
+},
+"YT056": {
+"id": "YT056",
+"role": "SMALL",
+"shots": [
+"ALL"
+],
+"why": "It implements a stylized painted Lambert shader with a gold key and blue ambient shadows."
+},
+"YT057": {
+"id": "YT057",
+"role": "BIG",
+"shots": [
+"TR101"
+],
+"why": "(pass 2, new shot TR101 mixes 5 studies) Combines war machine design with arrow ballistics and procedural collapse for a high-impact war beat."
+},
+"YT058": {
+"id": "YT058",
+"role": "BIG",
+"shots": [
+"TR003",
+"TR005",
+"TR028",
+"TR065"
+],
+"why": "It uses a 2D flipbook texture rig for expressive hand-drawn mouth shapes on 3D character heads."
+},
+"YT059": {
+"id": "YT059",
+"role": "SMALL",
+"shots": [
+"TR002",
+"TR003",
+"TR005",
+"TR010",
+"TR020",
+"TR033",
+"TR048",
+"TR055"
+],
+"why": "It uses specific focal lengths and tilt-shift effects to change the emotional meaning or perceived scale of a scene."
+},
+"YT060": {
+"id": "YT060",
+"role": "SMALL",
+"shots": [
+"TR004",
+"TR023",
+"TR043",
+"TR050",
+"TR053",
+"TR067",
+"TR073",
+"TR075"
+],
+"why": "It manages the timing and style of scene transitions including match dissolves and smash cuts."
+},
+"YT061": {
+"id": "YT061",
+"role": "BIG",
+"shots": [
+"TR006",
+"TR034",
+"TR041",
+"TR044"
+],
+"why": "It uses camera-projected mattes for backdrops and spline-driven paths for chariot movement."
+},
+"YT062": {
+"id": "YT062",
+"role": "SMALL",
+"shots": [
+"TR014"
+],
+"why": "(pass 2) Create paint references for the fire lighting hitting her dark skin."
+},
+"YT063": {
+"id": "YT063",
+"role": "SMALL",
+"shots": [
+"TR008"
+],
+"why": "(pass 2) Use an agent loop to generate throne room props like the royal lamps."
+},
+"YT064": {
+"id": "YT064",
+"role": "SMALL",
+"shots": [
+"TR001",
+"TR002",
+"TR003",
+"TR004",
+"TR005"
+],
+"why": "It provides a pacing and engagement audit for the opening sequence to ensure the viewer's interest is captured within the first fifteen seconds."
+},
+"YT065": {
+"id": "YT065",
+"role": "SMALL",
+"shots": [
+"TR005",
+"TR013",
+"TR018",
+"TR019",
+"TR024",
+"TR028",
+"TR055",
+"TR064"
+],
+"why": "It ensures character facial expressions remain readable and impactful even when viewed as small thumbnails or from a distance."
+},
+"YT066": {
+"id": "YT066",
+"role": "BIG",
+"shots": [
+"TR102"
+],
+"why": "(pass 2, new shot TR102 mixes 5 studies) Uses LOD city streaming for the interior scale and dread lighting to introduce the legendary bow."
+},
+"YT067": {
+"id": "YT067",
+"role": "SMALL",
+"shots": [
+"TR003",
+"TR008",
+"TR018",
+"TR030",
+"TR054",
+"TR070",
+"TR072",
+"TR074"
+],
+"why": "It applies professional cinematography lighting recipes like book lights and practical-motivated sources to character-driven close-ups."
+},
+"YT068": {
+"id": "YT068",
+"role": "SMALL",
+"shots": [
+"TR006"
+],
+"why": "(pass 2) Block out background huts for the lower city terraces using the modular kit."
+},
+"YT069": {
+"id": "YT069",
+"role": "SMALL",
+"shots": [
+"TR003",
+"TR006",
+"TR014",
+"TR021",
+"TR024",
+"TR042",
+"TR051",
+"TR066"
+],
+"why": "It adds secondary motion to hair, cloth, and divine elements like peacock feathers or many arms using efficient bone wiggles."
+},
+"YT070": {
+"id": "YT070",
+"role": "SMALL",
+"shots": [
+"TR004",
+"TR023",
+"TR043",
+"TR050",
+"TR053",
+"TR067",
+"TR075"
+],
+"why": "It provides a framework for hand-drawn 2D impact flashes and dust effects using Grease Pencil on ones and twos."
+},
+"YT071": {
+"id": "YT071",
+"role": "SMALL",
+"shots": [
+"TR040"
+],
+"why": "(pass 2) Map skin stretch around the fingers as they lose their grip on Gandiva."
+},
+"YT072": {
+"id": "YT072",
+"role": "BIG",
+"shots": [
+"TR101"
+],
+"why": "(pass 2, new shot TR101 mixes 5 studies) Combines war machine design with arrow ballistics and procedural collapse for a high-impact war beat."
+},
+"YT073": {
+"id": "YT073",
+"role": "SMALL",
+"shots": [
+"TR008"
+],
+"why": "(pass 2) Review prop sheets for the royal furniture in the background of the throne."
+},
+"YT074": {
+"id": "YT074",
+"role": "BIG",
+"shots": [
+"TR029",
+"TR042"
+],
+"why": "It defines the specific staging of the divine reveal using a central halo, foreground silhouettes, and a light swell."
+},
+"YT075": {
+"id": "YT075",
+"role": "SMALL",
+"shots": [
+"ALL"
+],
+"why": "It establishes the global painted 3D look with specific light terms and rim controls while avoiding flat cel-shading."
+},
+"YT076": {
+"id": "YT076",
+"role": "BIG",
+"shots": [
+"TR102"
+],
+"why": "(pass 2, new shot TR102 mixes 5 studies) Uses LOD city streaming for the interior scale and dread lighting to introduce the legendary bow."
+},
+"YT077": {
+"id": "YT077",
+"role": "SMALL",
+"shots": [
+"TR040"
+],
+"why": "(pass 2) Review daily animation iterations for the performance of Arjuna's hands."
+},
+"YT078": {
+"id": "YT078",
+"role": "SMALL",
+"shots": [
+"TR005",
+"TR011",
+"TR012",
+"TR030",
+"TR032",
+"TR041",
+"TR056",
+"TR070"
+],
+"why": "It uses light linking to provide flattering, customized lighting for individual heroes in two-shots and close-ups."
+},
+"YT079": {
+"id": "YT079",
+"role": "SMALL",
+"shots": [
+"TR002",
+"TR006",
+"TR025",
+"TR033",
+"TR045",
+"TR048",
+"TR060",
+"TR071"
+],
+"why": "It applies a consistent painted aesthetic to wide establishing shots and environmental plates using AI-driven style prompts."
+},
+"YT080": {
+"id": "YT080",
+"role": "SMALL",
+"shots": [
+"TR007",
+"TR011",
+"TR015",
+"TR022",
+"TR034",
+"TR049",
+"TR065",
+"TR074"
+],
+"why": "It facilitates the hand-polishing of hero poses and keyframe animation using reference video and pose libraries."
+},
+"YT081": {
+"id": "YT081",
+"role": "SMALL",
+"shots": [
+"ALL"
+],
+"why": "It provides a global color grading and depth-fog pass to ensure visual consistency across all trailer beats."
+},
+"YT082": {
+"id": "YT082",
+"role": "BIG",
+"shots": [
+"TR101"
+],
+"why": "(pass 2, new shot TR101 mixes 5 studies) Combines war machine design with arrow ballistics and procedural collapse for a high-impact war beat."
+},
+"YT083": {
+"id": "YT083",
+"role": "SMALL",
+"shots": [
+"TR002",
+"TR006",
+"TR025",
+"TR033"
+],
+"why": "It adds depth mist and scattered vegetation to the wide landscape shots of Kurukshetra and Hastinapur."
+},
+"YT084": {
+"id": "YT084",
+"role": "SMALL",
+"shots": [
+"TR044",
+"TR049",
+"TR056"
+],
+"why": "It smooths the transition between separate mocap actions for continuous combat movement."
+},
+"YT085": {
+"id": "YT085",
+"role": "BIG",
+"shots": [
+"TR063"
+],
+"why": "It creates the physical interaction of the chariot wheel sinking into the earth."
+},
+"YT086": {
+"id": "YT086",
+"role": "SMALL",
+"shots": [
+"TR044"
+],
+"why": "It uses a path-based rig and motion blur to sell the high-speed intensity of the chariot charge."
+},
+"YT087": {
+"id": "YT087",
+"role": "SMALL",
+"shots": [
+"TR002",
+"TR033",
+"TR072"
+],
+"why": "It prevents visible tiling patterns on the vast Kurukshetra plains."
+},
+"YT088": {
+"id": "YT088",
+"role": "SMALL",
+"shots": [
+"ALL"
+],
+"why": "It composites 3D renders over photographic sky plates for a cinematic finish."
+},
+"YT089": {
+"id": "YT089",
+"role": "SMALL",
+"shots": [
+"TR016"
+],
+"why": "(pass 2) Apply weathering masks to the stone pillars to break up the tiling."
+},
+"YT090": {
+"id": "YT090",
+"role": "SMALL",
+"shots": [
+"TR002",
+"TR033"
+],
+"why": "It populates the massive armies of Kurukshetra using efficient 2D soldier cards in the background."
+},
+"YT091": {
+"id": "YT091",
+"role": "SMALL",
+"shots": [
+"TR011",
+"TR022",
+"TR074"
+],
+"why": "It adds realistic settle and wobble to the muscles of the heroes during high-tension poses."
+},
+"YT092": {
+"id": "YT092",
+"role": "SMALL",
+"shots": [
+"ALL"
+],
+"why": "It optimizes render performance by only loading assets visible within the camera frustum."
+},
+"YT093": {
+"id": "YT093",
+"role": "SMALL",
+"shots": [
+"TR014",
+"TR024",
+"TR074"
+],
+"why": "It generates stylized 2D flame tongues and arcs for the sacred fire and magical arrows."
+},
+"YT094": {
+"id": "YT094",
+"role": "SMALL",
+"shots": [
+"TR005",
+"TR010",
+"TR013",
+"TR064"
+],
+"why": "It adds subtle breathing movement and skin detail to character close-ups."
+},
+"YT095": {
+"id": "YT095",
+"role": "SMALL",
+"shots": [
+"ALL"
+],
+"why": "It establishes a lighting workflow using off-screen blockers and isolated light passes for EEVEE."
+},
+"YT096": {
+"id": "YT096",
+"role": "SMALL",
+"shots": [
+"TR016"
+],
+"why": "(pass 2) Derive texture maps from the color attribute data for the Maya Sabha props."
+},
+"YT097": {
+"id": "YT097",
+"role": "BIG",
+"shots": [
+"TR006"
+],
+"why": "It creates the painted world aesthetic by projecting hand-painted textures onto 3D geometry."
+},
+"YT098": {
+"id": "YT098",
+"role": "SMALL",
+"shots": [
+"TR016",
+"TR020",
+"TR027"
+],
+"why": "It rapidly blocks out the architectural layouts of the royal sabhas and halls."
+},
+"YT099": {
+"id": "YT099",
+"role": "SMALL",
+"shots": [
+"ALL"
+],
+"why": "It applies consistent color schemes and gobo-textured lighting across all trailer environments."
+},
+"YT100": {
+"id": "YT100",
+"role": "SMALL",
+"shots": [
+"TR003",
+"TR015",
+"TR040"
+],
+"why": "It ensures precise hand placement and interaction with props like the conch and bow."
+},
+"YT101": {
+"id": "YT101",
+"role": "SMALL",
+"shots": [
+"TR014"
+],
+"why": "(pass 2) Use squash and stretch for her rising motion out of the yajna fire."
+},
+"YT102": {
+"id": "YT102",
+"role": "SMALL",
+"shots": [
+"TR040"
+],
+"why": "(pass 2) Audit the three-layer rig to ensure the skeleton and skin deform correctly during the drop."
+},
+"YT103": {
+"id": "YT103",
+"role": "SMALL",
+"shots": [
+"ALL"
+],
+"why": "Applies a stylized stepped animation on twos and linked character lighting to maintain a consistent visual language across the trailer."
+},
+"YT104": {
+"id": "YT104",
+"role": "SMALL",
+"shots": [
+"TR003",
+"TR006",
+"TR007",
+"TR008",
+"TR013",
+"TR021",
+"TR026",
+"TR042"
+],
+"why": "Uses linear interpolation and hold keys to ensure smooth, consistent camera pushes and intentional character pauses."
+},
+"YT105": {
+"id": "YT105",
+"role": "SMALL",
+"shots": [
+"TR014",
+"TR021",
+"TR024",
+"TR033",
+"TR041",
+"TR047",
+"TR070",
+"TR074"
+],
+"why": "Manages secondary motion for flowing silk and environmental haze as separate render layers for better compositing control."
+},
+"YT106": {
+"id": "YT106",
+"role": "SMALL",
+"shots": [
+"TR006"
+],
+"why": "(pass 2) Use an agent loop to build the palace architecture from a dimensioned plan."
+},
+"YT107": {
+"id": "YT107",
+"role": "BIG",
+"shots": [
+"TR014"
+],
+"why": "(pass 2) Add asymmetric detail to her expression as she rises from the flames."
+},
+"YT108": {
+"id": "YT108",
+"role": "SMALL",
+"shots": [
+"TR002",
+"TR033",
+"TR044",
+"TR048"
+],
+"why": "Provides the underlying trot cycle and rigging logic for the chariot horses in the large-scale battle sequences."
+},
+"YT109": {
+"id": "YT109",
+"role": "SMALL",
+"shots": [
+"TR002",
+"TR006",
+"TR025",
+"TR033",
+"TR042",
+"TR048",
+"TR051",
+"TR068"
+],
+"why": "Adds scale cues like atmospheric haze and bird flocks to emphasize the colossal size of the Kurukshetra battlefield and divine forms."
+},
+"YT110": {
+"id": "YT110",
+"role": "BIG",
+"shots": [
+"TR008"
+],
+"why": "(pass 2) Use phone reference for Gandhari's blindfold gesture to capture realistic timing."
+},
+"YT111": {
+"id": "YT111",
+"role": "SMALL",
+"shots": [
+"ALL"
+],
+"why": "Establishes a unified compositing and color grading pipeline for all shots to ensure a consistent photographic finish."
+},
+"YT112": {
+"id": "YT112",
+"role": "SMALL",
+"shots": [
+"TR016"
+],
+"why": "(pass 2) Label the render passes for the complex reflections in the crystal hall."
+},
+"YT113": {
+"id": "YT113",
+"role": "SMALL",
+"shots": [
+"TR002",
+"TR020",
+"TR023",
+"TR027",
+"TR041",
+"TR047",
+"TR063",
+"TR068"
+],
+"why": "Uses flat-value silhouettes to ensure clear composition and readability in high-contrast or wide battlefield shots."
+},
+"YT114": {
+"id": "YT114",
+"role": "BIG",
+"shots": [
+"TR102"
+],
+"why": "(pass 2, new shot TR102 mixes 5 studies) Uses LOD city streaming for the interior scale and dread lighting to introduce the legendary bow."
+},
+"YT115": {
+"id": "YT115",
+"role": "SMALL",
+"shots": [
+"TR026",
+"TR029",
+"TR031",
+"TR042",
+"TR057",
+"TR066",
+"TR069"
+],
+"why": "Applies the Indra storm register for lightning effects and the Varuna still register for divine light columns."
+},
+"YT116": {
+"id": "YT116",
+"role": "SMALL",
+"shots": [
+"TR006",
+"TR016",
+"TR021",
+"TR033",
+"TR044",
+"TR048",
+"TR069",
+"TR074"
+],
+"why": "Uses camera-only previs to lock down complex crane and tracking paths before final character animation."
+},
+"YT117": {
+"id": "YT117",
+"role": "SMALL",
+"shots": [
+"TR001",
+"TR014",
+"TR021",
+"TR023",
+"TR050",
+"TR053",
+"TR067",
+"TR075"
+],
+"why": "Informs the hand-drawn FX for the Sri Yantra, fire bursts, and stylized impact frames."
+},
+"YT118": {
+"id": "YT118",
+"role": "SMALL",
+"shots": [
+"TR015",
+"TR017",
+"TR040",
+"TR056",
+"TR062",
+"TR074"
+],
+"why": "Provides a clay-render base for timing and paintover references for complex mechanical actions like bow draws."
+},
+"YT119": {
+"id": "YT119",
+"role": "SMALL",
+"shots": [
+"TR008",
+"TR012",
+"TR020",
+"TR027",
+"TR032",
+"TR039",
+"TR041",
+"TR070"
+],
+"why": "Ensures consistent character scaling and spatial relationships in shots featuring multiple heroes or the royal court."
+},
+"YT120": {
+"id": "YT120",
+"role": "SMALL",
+"shots": [
+"TR003",
+"TR006",
+"TR007",
+"TR008",
+"TR013",
+"TR021",
+"TR029",
+"TR070"
+],
+"why": "Automates the generation of precise, slow-push camera scripts for emotional close-ups and divine reveals."
+},
+"YT121": {
+"id": "YT121",
+"role": "BIG",
+"shots": [
+"TR102"
+],
+"why": "(pass 2, new shot TR102 mixes 5 studies) Uses LOD city streaming for the interior scale and dread lighting to introduce the legendary bow."
+},
+"YT122": {
+"id": "YT122",
+"role": "SMALL",
+"shots": [
+"TR014"
+],
+"why": "(pass 2) Sculpt her ornate silk and jewelry as separate high-detail parts."
+},
+"YT123": {
+"id": "YT123",
+"role": "SMALL",
+"shots": [
+"TR010",
+"TR011",
+"TR015",
+"TR040",
+"TR066",
+"TR074"
+],
+"why": "Uses a click-to-select rig picker to polish the complex hand and finger poses required for archery shots."
+},
+"YT124": {
+"id": "YT124",
+"role": "SMALL",
+"shots": [
+"TR010",
+"TR015",
+"TR066",
+"TR074"
+],
+"why": "Generates smooth in-between motion for the specific mechanical action of drawing a bowstring."
+},
+"YT125": {
+"id": "YT125",
+"role": "SMALL",
+"shots": [
+"TR006",
+"TR009",
+"TR025",
+"TR033",
+"TR047",
+"TR072"
+],
+"why": "Creates 3D parallax depth by splitting painted environment layers for slow camera pushes and pans."
+},
+"YT126": {
+"id": "YT126",
+"role": "SMALL",
+"shots": [
+"TR011",
+"TR012",
+"TR031",
+"TR049",
+"TR055"
+],
+"why": "Manages rigid gold ornaments and body masking for characters wearing complex divine armour."
+},
+"YT127": {
+"id": "YT127",
+"role": "SMALL",
+"shots": [
+"TR002",
+"TR033",
+"TR044",
+"TR048",
+"TR051"
+],
+"why": "Adds cyclic marching motion and procedural camera noise to enhance the scale of the battlefield."
+},
+"YT128": {
+"id": "YT128",
+"role": "SMALL",
+"shots": [
+"TR002",
+"TR033",
+"TR044",
+"TR048",
+"TR051"
+],
+"why": "Breaks up robotic movement in large armies by applying staggered motion loops with random offsets."
+},
+"YT129": {
+"id": "YT129",
+"role": "SMALL",
+"shots": [
+"TR003",
+"TR005",
+"TR010",
+"TR013",
+"TR019",
+"TR024",
+"TR028",
+"TR064"
+],
+"why": "Ensures consistent facial topology for high-detail close-ups to support complex emotional expressions."
+},
+"YT130": {
+"id": "YT130",
+"role": "BIG",
+"shots": [
+"TR006",
+"TR009",
+"TR030",
+"TR032"
+],
+"why": "Directly stages the calm, painted water of the Ganga using a procedural Ocean-modifier kit."
+},
+"YT131": {
+"id": "YT131",
+"role": "SMALL",
+"shots": [
+"TR040"
+],
+"why": "(pass 2) Use a crew protocol to manage the animation rounds for this critical performance beat."
+},
+"YT132": {
+"id": "YT132",
+"role": "SMALL",
+"shots": [
+"TR017",
+"TR040",
+"TR048",
+"TR063",
+"TR066",
+"TR074"
+],
+"why": "Defines precise camera beats and speed ramps for high-impact action and dramatic slow-motion sequences."
+},
+"YT133": {
+"id": "YT133",
+"role": "SMALL",
+"shots": [
+"TR006"
+],
+"why": "(pass 2) Implements a Harappan grid town layout for the city's architectural foundation."
+},
+"YT134": {
+"id": "YT134",
+"role": "BIG",
+"shots": [
+"TR051"
+],
+"why": "(pass 2) Uses a scale giants lineup to establish Ghatotkacha's massive size relative to the torches."
+},
+"YT135": {
+"id": "YT135",
+"role": "SMALL",
+"shots": [
+"TR006",
+"TR014",
+"TR016",
+"TR021",
+"TR029",
+"TR042"
+],
+"why": "Combines 3D environment depth with hand-drawn character layers and divine visual effects."
+},
+"YT136": {
+"id": "YT136",
+"role": "SMALL",
+"shots": [
+"ALL"
+],
+"why": "Automates the initial edit by timing shot durations and padding to the voiceover track."
+},
+"YT137": {
+"id": "YT137",
+"role": "BIG",
+"shots": [
+"TR104"
+],
+"why": "(pass 2, new shot TR104 mixes 5 studies) Uses aerial banking and agent light loops to reveal Indra on Airavata amidst a cosmic manifestation."
+},
+"YT138": {
+"id": "YT138",
+"role": "BIG",
+"shots": [
+"TR006"
+],
+"why": "(pass 2) Uses a vista reveal fortress technique to introduce the monumental scale of Hastinapur."
+},
+"YT139": {
+"id": "YT139",
+"role": "SMALL",
+"shots": [
+"TR005",
+"TR011",
+"TR014",
+"TR024",
+"TR029",
+"TR042",
+"TR070",
+"TR074"
+],
+"why": "Applies inverted-hull outlines and stepped animation on twos to achieve a hand-crafted 2D aesthetic."
+},
+"YT140": {
+"id": "YT140",
+"role": "SMALL",
+"shots": [
+"TR006"
+],
+"why": "(pass 2) Converts 2D concept images to 3D blockouts for rapid environment staging."
+},
+"YT141": {
+"id": "YT141",
+"role": "SMALL",
+"shots": [
+"TR006",
+"TR016",
+"TR020",
+"TR027"
+],
+"why": "Uses Grease Pencil to sketch compositions and lighting directly over 3D set blockouts for key frames."
+},
+"YT142": {
+"id": "YT142",
+"role": "BIG",
+"shots": [
+"TR011",
+"TR029",
+"TR042"
+],
+"why": "It defines the staging of a tiny hero silhouette against a massive divine light source."
+},
+"YT143": {
+"id": "YT143",
+"role": "SMALL",
+"shots": [
+"TR076",
+"TR077",
+"TR078"
+],
+"why": "It provides the technical framework for rendering the gold-on-black title and end cards."
+},
+"YT144": {
+"id": "YT144",
+"role": "BIG",
+"shots": [
+"TR104"
+],
+"why": "(pass 2, new shot TR104 mixes 5 studies) Uses aerial banking and agent light loops to reveal Indra on Airavata amidst a cosmic manifestation."
+},
+"YT145": {
+"id": "YT145",
+"role": "BIG",
+"shots": [
+"TR005"
+],
+"why": "(pass 2) Uses multiview turnaround inputs to ensure Krishna's blue-skinned model is consistent across all angles."
+},
+"YT146": {
+"id": "YT146",
+"role": "SMALL",
+"shots": [
+"TR006",
+"TR025",
+"TR033"
+],
+"why": "It creates depth and parallax for the wide environment shots using layered projection planes."
+},
+"YT147": {
+"id": "YT147",
+"role": "SMALL",
+"shots": [
+"TR005"
+],
+"why": "(pass 2) Applies turnaround sheet splits to define the character design for the teaser hero."
+},
+"YT148": {
+"id": "YT148",
+"role": "SMALL",
+"shots": [
+"TR005",
+"TR010",
+"TR013",
+"TR064"
+],
+"why": "It enables the subtle facial expressions and eye movements required for the emotional close-ups."
+},
+"YT149": {
+"id": "YT149",
+"role": "SMALL",
+"shots": [
+"TR003",
+"TR005",
+"TR010",
+"TR074"
+],
+"why": "It provides the high-fidelity eye geometry and baked surface detail needed for extreme close-ups."
+},
+"YT150": {
+"id": "YT150",
+"role": "SMALL",
+"shots": [
+"TR005"
+],
+"why": "(pass 2) Performs a cast scale audit to ensure Krishna's height is accurately measured before rigging."
+},
+"YT151": {
+"id": "YT151",
+"role": "SMALL",
+"shots": [
+"TR014",
+"TR021",
+"TR029",
+"TR069"
+],
+"why": "It creates the stylized, hand-painted light halos and spiritual glows for divine appearances."
+},
+"CON-0001": {
+"id": "CON-0001",
+"role": "BIG",
+"shots": [
+"TR044"
+],
+"why": "It defines the specific low-angle, wide-lens kinetic staging for the chariot charge."
+},
+"CON-0002": {
+"id": "CON-0002",
+"role": "BIG",
+"shots": [
+"TR051"
+],
+"why": "It provides the specific low-angle silhouette staging for the giant's night reveal."
+},
+"CON-0003": {
+"id": "CON-0003",
+"role": "BIG",
+"shots": [
+"TR006"
+],
+"why": "It shapes the architectural scale reveal of the city's monumental structures."
+},
+"CON-0004": {
+"id": "CON-0004",
+"role": "BIG",
+"shots": [
+"TR052",
+"TR060"
+],
+"why": "It dictates the high-to-low tracking and thermal trail for celestial projectiles."
+},
+"CON-0005": {
+"id": "CON-0005",
+"role": "BIG",
+"shots": [
+"TR029",
+"TR055"
+],
+"why": "It stages the character reaction to intense divine heat and light."
+},
+"CON-0006": {
+"id": "CON-0006",
+"role": "SMALL",
+"shots": [
+"TR001",
+"TR076"
+],
+"why": "It applies a sacred geometry and mandala vignette effect to the framing."
+},
+"CON-0007": {
+"id": "CON-0007",
+"role": "BIG",
+"shots": [
+"TR020",
+"TR042"
+],
+"why": "It stages the mortal-vs-divine scale gap with silhouetted observers looking up at a luminous form."
+},
+"CON-0008": {
+"id": "CON-0008",
+"role": "BIG",
+"shots": [
+"TR002",
+"TR071"
+],
+"why": "It defines the lighting and staging of torch-lit lines across the dark battlefield."
+},
+"CON-0009": {
+"id": "CON-0009",
+"role": "BIG",
+"shots": [
+"TR054"
+],
+"why": "It stages the commander's silhouette through layered dust and god-rays."
+},
+"CON-0010": {
+"id": "CON-0010",
+"role": "SMALL",
+"shots": [
+"TR016",
+"TR020"
+],
+"why": "It provides the lighting scheme of cool moonbeams versus warm lamp pools for the palace interiors."
+},
+"CON-0011": {
+"id": "CON-0011",
+"role": "SMALL",
+"shots": [
+"TR049",
+"TR056",
+"TR074"
+],
+"why": "It adds kinetic silk motion trails and metallic arcs to close-quarters combat shots."
+},
+"CON-0012": {
+"id": "CON-0012",
+"role": "BIG",
+"shots": [
+"TR105"
+],
+"why": "(pass 2, new shot TR105 mixes 5 studies) Combines vertical plunging cameras and blade-brake friction trails to stage a high-stakes duel on a cliffside."
+},
+"CON-0013": {
+"id": "CON-0013",
+"role": "BIG",
+"shots": [
+"TR006"
+],
+"why": "It defines the architectural reveal of the stacked terraces and gopurams of Hastinapur."
+},
+"CON-0014": {
+"id": "CON-0014",
+"role": "SMALL",
+"shots": [
+"TR101"
+],
+"why": "(pass 2) Applies the Varanavata parapet rescue lighting for the fiery orange bounce on the dust."
+},
+"CON-0015": {
+"id": "CON-0015",
+"role": "BIG",
+"shots": [
+"TR002",
+"TR033"
+],
+"why": "It stages the heroic hoisting of war standards and banners over the night-lit Kurukshetra camp."
+},
+"CON-0016": {
+"id": "CON-0016",
+"role": "SMALL",
+"shots": [
+"TR052"
+],
+"why": "It provides a match-cut transition technique from a simple flame to the glowing Vasavi Shakti spear."
+},
+"CON-0017": {
+"id": "CON-0017",
+"role": "SMALL",
+"shots": [
+"TR051",
+"TR060"
+],
+"why": "It establishes the lighting and sky-tear aesthetic for the ill-omened red horizons during the war."
+},
+"CON-0018": {
+"id": "CON-0018",
+"role": "BIG",
+"shots": [
+"TR055"
+],
+"why": "It directly stages Ashwatthama's reveal stepping through glowing embers and ground mist."
+},
+"CON-0019": {
+"id": "CON-0019",
+"role": "BIG",
+"shots": [
+"TR029"
+],
+"why": "It shapes the visual transformation of the palace court into a cosmic starfield during Krishna's revelation."
+},
+"CON-0020": {
+"id": "CON-0020",
+"role": "SMALL",
+"shots": [
+"TR011",
+"TR027",
+"TR031"
+],
+"why": "It applies low-key lighting techniques to catch metallic gold edges on character ornaments in dark interiors."
+},
+"CON-0021": {
+"id": "CON-0021",
+"role": "SMALL",
+"shots": [
+"TR008",
+"TR012",
+"TR020"
+],
+"why": "It uses shallow depth-of-field and rim lighting on carved sandstone pillars to create architectural depth."
+},
+"CON-0022": {
+"id": "CON-0022",
+"role": "SMALL",
+"shots": [
+"TR057",
+"TR066",
+"TR067"
+],
+"why": "It provides the volumetric god-ray and detonation lighting for the high-power celestial weapon impacts."
+},
+"CON-0023": {
+"id": "CON-0023",
+"role": "BIG",
+"shots": [
+"TR015",
+"TR074"
+],
+"why": "It stages the over-the-shoulder composition where the glowing bowstring arc leads the viewer's eye."
+},
+"CON-0024": {
+"id": "CON-0024",
+"role": "SMALL",
+"shots": [
+"TR010",
+"TR015",
+"TR066"
+],
+"why": "It adds the technique of weaving circular energy effects around the warrior's hands during weapon channeling."
+},
+"CON-0025": {
+"id": "CON-0025",
+"role": "BIG",
+"shots": [
+"TR009",
+"TR030",
+"TR032"
+],
+"why": "It stages the character interactions on the stone causeways and riverbanks during sunset."
+},
+"CON-0026": {
+"id": "CON-0026",
+"role": "SMALL",
+"shots": [
+"TR016",
+"TR063"
+],
+"why": "It applies the visual effect of dark fissures and cracks spreading across the ground to signal dread or failure."
+},
+"CON-0027": {
+"id": "CON-0027",
+"role": "SMALL",
+"shots": [
+"TR003",
+"TR005",
+"TR013",
+"TR024",
+"TR028",
+"TR064",
+"TR070",
+"TR071"
+],
+"why": "It defines the shallow-focus portrait lighting with strong golden rim highlights for emotional character beats."
+},
+"CON-0028": {
+"id": "CON-0028",
+"role": "BIG",
+"shots": [
+"TR104"
+],
+"why": "(pass 2, new shot TR104 mixes 5 studies) Uses aerial banking and agent light loops to reveal Indra on Airavata amidst a cosmic manifestation."
+},
+"CON-0029": {
+"id": "CON-0029",
+"role": "SMALL",
+"shots": [
+"TR033",
+"TR047",
+"TR068"
+],
+"why": "It adds layered bird silhouettes to the sky to enhance the atmospheric sense of impending doom."
+},
+"CON-0030": {
+"id": "CON-0030",
+"role": "SMALL",
+"shots": [
+"TR003",
+"TR005"
+],
+"why": "It provides the subsurface scattering material logic for the translucent edges of Krishna's peacock feather."
+},
+"CON-0031": {
+"id": "CON-0031",
+"role": "BIG",
+"shots": [
+"TR057"
+],
+"why": "It defines the specific lateral elemental clash of lightning and fire arrowheads splitting the frame."
+},
+"CON-0032": {
+"id": "CON-0032",
+"role": "SMALL",
+"shots": [
+"TR004",
+"TR023",
+"TR050",
+"TR053",
+"TR067",
+"TR075"
+],
+"why": "It provides the specific 2-frame radial shockwave technique for high-impact divine collisions."
+},
+"CON-0033": {
+"id": "CON-0033",
+"role": "BIG",
+"shots": [
+"TR074"
+],
+"why": "It dictates the specific framing of the face through the energy of the drawn bow and wrists."
+},
+"CON-0034": {
+"id": "CON-0034",
+"role": "BIG",
+"shots": [
+"TR026"
+],
+"why": "It provides the visual staging for a warrior in deep spiritual penance using a glowing yantra floor."
+},
+"CON-0035": {
+"id": "CON-0035",
+"role": "BIG",
+"shots": [
+"TR029",
+"TR042"
+],
+"why": "It defines the symmetrical silhouette unfolding of multiple arms for the divine revelation scenes."
+},
+"CON-0036": {
+"id": "CON-0036",
+"role": "SMALL",
+"shots": [
+"TR047",
+"TR068"
+],
+"why": "This high-contrast rim lighting technique ensures the character silhouettes read clearly against dark backgrounds."
+},
+"CON-0037": {
+"id": "CON-0037",
+"role": "SMALL",
+"shots": [
+"TR011",
+"TR012",
+"TR014",
+"TR031",
+"TR061"
+],
+"why": "It establishes the authentic classical Indian aesthetic for the costumes and crowns worn by the main characters."
+},
+"CON-0038": {
+"id": "CON-0038",
+"role": "BIG",
+"shots": [
+"TR006"
+],
+"why": "It defines the specific painted world watercolor aesthetic used for the establishing shot of Hastinapur."
+},
+"CON-0039": {
+"id": "CON-0039",
+"role": "BIG",
+"shots": [
+"TR031",
+"TR042"
+],
+"why": "It provides the specific scale relationship between a towering divine figure and a smaller mortal."
+},
+"CON-0040": {
+"id": "CON-0040",
+"role": "BIG",
+"shots": [
+"TR025"
+],
+"why": "(pass 2) Uses emissive energy rings for the Shami tree weapon awakening effect in the forest."
+},
+"CON-0041": {
+"id": "CON-0041",
+"role": "SMALL",
+"shots": [
+"TR066"
+],
+"why": "It provides the visual effect of expanding energy rings when a divine weapon is invoked."
+},
+"CON-0042": {
+"id": "CON-0042",
+"role": "SMALL",
+"shots": [
+"TR025"
+],
+"why": "(pass 2) Applies real-time EEVEE mist look-dev for the mystical forest atmosphere."
+},
+"CON-0043": {
+"id": "CON-0043",
+"role": "BIG",
+"shots": [
+"TR103"
+],
+"why": "(pass 2, new shot TR103 mixes 5 studies) Mixes temple architecture fly-throughs with intimate prop modeling and 2D painterly animation to introduce the scribe."
+},
+"CON-0044": {
+"id": "CON-0044",
+"role": "BIG",
+"shots": [
+"TR103"
+],
+"why": "(pass 2, new shot TR103 mixes 5 studies) Mixes temple architecture fly-throughs with intimate prop modeling and 2D painterly animation to introduce the scribe."
+},
+"CON-0045": {
+"id": "CON-0045",
+"role": "SMALL",
+"shots": [
+"TR006"
+],
+"why": "It provides the specific drone-style camera movement and height-fog layering for the city establishing shot."
+},
+"CON-0046": {
+"id": "CON-0046",
+"role": "SMALL",
+"shots": [
+"TR006",
+"TR033"
+],
+"why": "It defines the use of fluttering war-banners and high-angle panoramic views to establish scale."
+},
+"CON-0047": {
+"id": "CON-0047",
+"role": "SMALL",
+"shots": [
+"TR051"
+],
+"why": "The worm's-eye reveal technique is applied to emphasize the colossal scale of the giant Rakshasa commander."
+},
+"CON-0048": {
+"id": "CON-0048",
+"role": "SMALL",
+"shots": [
+"TR023"
+],
+"why": "It provides the specific stylized graphic outline technique for the high-contrast impact frame."
+},
+"CON-0049": {
+"id": "CON-0049",
+"role": "BIG",
+"shots": [
+"TR051"
+],
+"why": "It defines the specific tactile, fearsome armor design for the Rakshasa commander on the battlefield."
+},
+"CON-0050": {
+"id": "CON-0050",
+"role": "SMALL",
+"shots": [
+"ALL"
+],
+"why": "This shader provides a global material rule for all metallic armor to ensure a grounded, tactile appearance."
+},
+"CON-0051": {
+"id": "CON-0051",
+"role": "SMALL",
+"shots": [
+"TR002",
+"TR033",
+"TR044",
+"TR046",
+"TR049",
+"TR051"
+],
+"why": "It provides a grounded, tactile leather and bronze harness design for the massed foot soldiers in the background."
+},
+"CON-0052": {
+"id": "CON-0052",
+"role": "SMALL",
+"shots": [
+"TR051"
+],
+"why": "(pass 2) Applies macro war-elephant shoulder grip textures to sell the immense mass of the combatants."
+},
+"CON-0053": {
+"id": "CON-0053",
+"role": "BIG",
+"shots": [
+"TR105"
+],
+"why": "(pass 2, new shot TR105 mixes 5 studies) Combines vertical plunging cameras and blade-brake friction trails to stage a high-stakes duel on a cliffside."
+},
+"CON-0054": {
+"id": "CON-0054",
+"role": "BIG",
+"shots": [
+"TR016"
+],
+"why": "The whip-pan and shattering stone fragments emphasize the disorientation and architectural trickery of the Maya Sabha."
+},
+"CON-0055": {
+"id": "CON-0055",
+"role": "BIG",
+"shots": [
+"TR026"
+],
+"why": "It frames the hero's solitary vigil against a blinding celestial light within a ruined stone archway."
+},
+"CON-0056": {
+"id": "CON-0056",
+"role": "BIG",
+"shots": [
+"TR071"
+],
+"why": "It uses a monumental frame-within-frame silhouette to capture the solitary aftermath of the war."
+},
+"CON-0057": {
+"id": "CON-0057",
+"role": "SMALL",
+"shots": [
+"TR001",
+"TR020",
+"TR027",
+"TR029",
+"TR042",
+"TR076"
+],
+"why": "It applies a high-impact monochromatic framing with a tiny silhouette under a massive architectural or divine vault."
+},
+"CON-0058": {
+"id": "CON-0058",
+"role": "BIG",
+"shots": [
+"TR025"
+],
+"why": "It uses diagonal golden sunbeams and dark foreground silhouettes to create an enchanted forest atmosphere."
+},
+"CON-0059": {
+"id": "CON-0059",
+"role": "SMALL",
+"shots": [
+"TR025"
+],
+"why": "(pass 2) Adds a glowing messenger sprite to create a sense of wonder in the ancient grove."
+},
+"CON-0060": {
+"id": "CON-0060",
+"role": "SMALL",
+"shots": [
+"TR006",
+"TR009",
+"TR025",
+"TR030",
+"TR032",
+"TR072"
+],
+"why": "It uses layered alpha planes to create a rich storybook depth for the landscape and river shots."
+},
+"CON-0061": {
+"id": "CON-0061",
+"role": "SMALL",
+"shots": [
+"TR014",
+"TR020",
+"TR021",
+"TR024"
+],
+"why": "It defines the specific crimson zari and emerald jewelry color palette for Draupadi's key appearances."
+},
+"CON-0062": {
+"id": "CON-0062",
+"role": "BIG",
+"shots": [
+"TR103"
+],
+"why": "(pass 2, new shot TR103 mixes 5 studies) Mixes temple architecture fly-throughs with intimate prop modeling and 2D painterly animation to introduce the scribe."
+},
+"CON-0063": {
+"id": "CON-0063",
+"role": "SMALL",
+"shots": [
+"TR008",
+"TR012",
+"TR013",
+"TR018",
+"TR030",
+"TR070"
+],
+"why": "It applies a soft golden side-key to create warm skin radiance for intimate character moments."
+},
+"CON-0064": {
+"id": "CON-0064",
+"role": "BIG",
+"shots": [
+"TR010",
+"TR015",
+"TR074"
+],
+"why": "It frames the shot through a sharp foreground arrow tail to lead the eye toward a distant target."
+},
+"CON-0065": {
+"id": "CON-0065",
+"role": "SMALL",
+"shots": [
+"TR003",
+"TR005",
+"TR029",
+"TR035",
+"TR041",
+"TR042",
+"TR072"
+],
+"why": "It adds a subtle emissive glow to the sacred markings on Krishna's brow to signify divine power."
+},
+"CON-0066": {
+"id": "CON-0066",
+"role": "BIG",
+"shots": [
+"TR015"
+],
+"why": "It uses underwater caustic light rays to reveal the target reflection in the oil bowl."
+},
+"CON-0067": {
+"id": "CON-0067",
+"role": "SMALL",
+"shots": [
+"TR025"
+],
+"why": "(pass 2) Uses a hollow-tree natural frame to create a safe haven vignette for the Pandavas."
+},
+"CON-0068": {
+"id": "CON-0068",
+"role": "SMALL",
+"shots": [
+"TR101"
+],
+"why": "(pass 2) Uses an overhead maw vault scale shot for the machine's verticality during the crash."
+},
+"CON-0069": {
+"id": "CON-0069",
+"role": "SMALL",
+"shots": [
+"TR101"
+],
+"why": "(pass 2) Applies a mossy fallen-log chase diagonal for the camera's movement through the wreckage."
+},
+"CON-0070": {
+"id": "CON-0070",
+"role": "SMALL",
+"shots": [
+"ALL"
+],
+"why": "It provides a global workflow for rendering magical discharges and embers using efficient 2D alpha planes."
+},
+"CON-0071": {
+"id": "CON-0071",
+"role": "SMALL",
+"shots": [
+"TR011",
+"TR040",
+"TR052",
+"TR055",
+"TR066",
+"TR074"
+],
+"why": "It uses noise-driven light to wrap weapon energy flicker onto the character's armor and face."
+},
+"CON-0072": {
+"id": "CON-0072",
+"role": "SMALL",
+"shots": [
+"TR006",
+"TR014",
+"TR025",
+"TR026",
+"TR033",
+"TR051",
+"TR076"
+],
+"why": "It creates depth and parallax by staggering animated ember and haze planes in Z-space."
+},
+"CON-0073": {
+"id": "CON-0073",
+"role": "BIG",
+"shots": [
+"TR014",
+"TR020"
+],
+"why": "It defines the symmetrical staging and high-angle lighting of the royal assembly hall and the central fire altar."
+},
+"CON-0074": {
+"id": "CON-0074",
+"role": "SMALL",
+"shots": [
+"TR014",
+"TR024",
+"TR051",
+"TR055",
+"TR070"
+],
+"why": "It uses opposing warm and cool rim lights to separate dark skin and flowing hair from dark backgrounds."
+},
+"CON-0075": {
+"id": "CON-0075",
+"role": "BIG",
+"shots": [
+"TR002",
+"TR033"
+],
+"why": "It stages the army as a forest of silhouetted banners and spears against a hazy rising sun."
+},
+"CON-0076": {
+"id": "CON-0076",
+"role": "BIG",
+"shots": [
+"TR022",
+"TR056"
+],
+"why": "It focuses the shot on the engraved head of the mace crackling with divine sparks."
+},
+"CON-0077": {
+"id": "CON-0077",
+"role": "BIG",
+"shots": [
+"TR026",
+"TR057",
+"TR060",
+"TR069"
+],
+"why": "It visualizes divine weapons as vertical shafts of colored energy shooting into a swirling sky vortex."
+},
+"CON-0078": {
+"id": "CON-0078",
+"role": "BIG",
+"shots": [
+"TR029",
+"TR042"
+],
+"why": "It stages the divine silhouette against a glowing brass halo ring separated by volumetric blue mist."
+},
+"CON-0079": {
+"id": "CON-0079",
+"role": "BIG",
+"shots": [
+"TR051"
+],
+"why": "(pass 2) Uses playblast-first wrestling blocking for heavy combat clarity in the night melee."
+},
+"CON-0080": {
+"id": "CON-0080",
+"role": "BIG",
+"shots": [
+"TR056"
+],
+"why": "It stages the physical impact of a mace strike by launching soldiers and earth geometry radially."
+},
+"CON-0081": {
+"id": "CON-0081",
+"role": "BIG",
+"shots": [
+"TR049",
+"TR051"
+],
+"why": "It uses an asymmetric diagonal composition to show a hero roaring in a position of dominance."
+},
+"CON-0082": {
+"id": "CON-0082",
+"role": "SMALL",
+"shots": [
+"TR052",
+"TR056",
+"TR066",
+"TR074"
+],
+"why": "It adds a white-core incandescent glow to the diagonal arcs of flaming or energized weapons."
+},
+"CON-0083": {
+"id": "CON-0083",
+"role": "BIG",
+"shots": [
+"TR011",
+"TR031"
+],
+"why": "It frames the warrior silhouette within a monumental circular stone or metal ring under a storm sky."
+},
+"CON-0084": {
+"id": "CON-0084",
+"role": "SMALL",
+"shots": [
+"ALL"
+],
+"why": "It establishes a global color grade where desaturated slate skies allow warm weapon highlights to pop."
+},
+"CON-0085": {
+"id": "CON-0085",
+"role": "BIG",
+"shots": [
+"TR105"
+],
+"why": "(pass 2, new shot TR105 mixes 5 studies) Combines vertical plunging cameras and blade-brake friction trails to stage a high-stakes duel on a cliffside."
+},
+"CON-0086": {
+"id": "CON-0086",
+"role": "BIG",
+"shots": [
+"TR006"
+],
+"why": "It provides the layout for the aerial view of Hastinapur as a dense settlement surrounded by layered landscape."
+},
+"CON-0087": {
+"id": "CON-0087",
+"role": "BIG",
+"shots": [
+"TR006",
+"TR009"
+],
+"why": "It uses a steep downward tilt to establish the height of the city relative to the river ribbon below."
+},
+"CON-0088": {
+"id": "CON-0088",
+"role": "SMALL",
+"shots": [
+"TR004",
+"TR023",
+"TR050",
+"TR053",
+"TR067",
+"TR075"
+],
+"why": "It inserts a two-frame graphic gold silhouette at the peak of an audio impact for maximum shock."
+},
+"CON-0089": {
+"id": "CON-0089",
+"role": "BIG",
+"shots": [
+"TR010",
+"TR064",
+"TR074"
+],
+"why": "It defines the extreme close-up of the eye reflecting molten divine light immediately following an impact."
+},
+"CON-0090": {
+"id": "CON-0090",
+"role": "SMALL",
+"shots": [
+"TR011",
+"TR015",
+"TR031",
+"TR040",
+"TR066",
+"TR074"
+],
+"why": "It adds a horizontal anamorphic streak flare to the weapon grip just before the moment of release."
+},
+"CON-0091": {
+"id": "CON-0091",
+"role": "BIG",
+"shots": [
+"TR014"
+],
+"why": "It provides the ground-level tactile detail of stepping through fire and embers for Draupadi's emergence from the yajna."
+},
+"CON-0092": {
+"id": "CON-0092",
+"role": "BIG",
+"shots": [
+"TR014",
+"TR029"
+],
+"why": "It defines the visual structure of the fire parting around Draupadi and the radial light tunnel of Krishna's divine form."
+},
+"CON-0093": {
+"id": "CON-0093",
+"role": "BIG",
+"shots": [
+"TR055"
+],
+"why": "It establishes the specific monochromatic crimson lighting and emissive eye effect for Ashwatthama's night-time rage."
+},
+"CON-0094": {
+"id": "CON-0094",
+"role": "SMALL",
+"shots": [
+"TR025",
+"TR072"
+],
+"why": "It provides the misty, overgrown environmental lighting and mossy palette for the forest exile and post-war sequences."
+},
+"CON-0095": {
+"id": "CON-0095",
+"role": "BIG",
+"shots": [
+"TR011",
+"TR031",
+"TR065"
+],
+"why": "It dictates the specific solar rim-lighting and heroic framing for Karna's most iconic armor-related moments."
+},
+"CON-0096": {
+"id": "CON-0096",
+"role": "BIG",
+"shots": [
+"TR063"
+],
+"why": "It directly stages the specific fatalistic stillness and the mechanical detail of the sunken chariot wheel on Day 17."
+},
+"CON-0097": {
+"id": "CON-0097",
+"role": "SMALL",
+"shots": [
+"TR010",
+"TR045",
+"TR062"
+],
+"why": "It applies the high-velocity tracking technique and volumetric sun-dappled lighting to the archery sequences."
+},
+"CON-0098": {
+"id": "CON-0098",
+"role": "BIG",
+"shots": [
+"TR041"
+],
+"why": "It shapes the intimate, eye-level staging of the dialogue between Krishna and Arjuna amidst the frozen battlefield."
+},
+"CON-0099": {
+"id": "CON-0099",
+"role": "SMALL",
+"shots": [
+"TR057",
+"TR059",
+"TR060"
+],
+"why": "It provides the high-contrast storm lighting and glowing astra trail effects for the celestial weapon clashes."
+},
+"CON-0100": {
+"id": "CON-0100",
+"role": "SMALL",
+"shots": [
+"TR044"
+],
+"why": "It defines the lateral tracking speed and physics of the horse gallop for the main chariot charge."
+},
+"CON-0101": {
+"id": "CON-0101",
+"role": "BIG",
+"shots": [
+"TR070"
+],
+"why": "It stages the specific transition from the smoke of battle to the quiet, golden-orange sunset mercy beat."
+},
+"CON-0102": {
+"id": "CON-0102",
+"role": "SMALL",
+"shots": [
+"TR006",
+"TR009",
+"TR032"
+],
+"why": "It provides the water simulation and divine cyan luminescence for the various sacred river sequences."
+},
+"CON-0103": {
+"id": "CON-0103",
+"role": "BIG",
+"shots": [
+"TR041",
+"TR066"
+],
+"why": "It defines the backlit composition and sacred urgency of Krishna's command to Arjuna."
+},
+"CON-0104": {
+"id": "CON-0104",
+"role": "SMALL",
+"shots": [
+"TR003",
+"TR005",
+"TR035",
+"TR042"
+],
+"why": "It applies the specific color contrast between battlefield fire and Krishna's divine blue glow."
+},
+"CON-0105": {
+"id": "CON-0105",
+"role": "BIG",
+"shots": [
+"TR026",
+"TR029",
+"TR042"
+],
+"why": "It shapes the monumental low-angle scale and lightning-filled sky for the divine manifestations."
+},
+"CON-0106": {
+"id": "CON-0106",
+"role": "SMALL",
+"shots": [
+"ALL"
+],
+"why": "It serves as the global look-development target for the painterly oil-on-linen texture across the entire trailer."
+},
+"CON-0107": {
+"id": "CON-0107",
+"role": "SMALL",
+"shots": [
+"TR014",
+"TR022",
+"TR074"
+],
+"why": "It provides the graphic, hand-drawn flame style for all fire-based astra and character beats."
+},
+"CON-0108": {
+"id": "CON-0108",
+"role": "BIG",
+"shots": [
+"TR103"
+],
+"why": "(pass 2, new shot TR103 mixes 5 studies) Mixes temple architecture fly-throughs with intimate prop modeling and 2D painterly animation to introduce the scribe."
+},
+"CON-0109": {
+"id": "CON-0109",
+"role": "SMALL",
+"shots": [
+"TR002",
+"TR071",
+"TR072"
+],
+"why": "It applies the atmospheric dawn haze and spiritual renewal lighting to the trailer's bookending shots."
+},
+"CON-0110": {
+"id": "CON-0110",
+"role": "BIG",
+"shots": [
+"TR015",
+"TR040",
+"TR074"
+],
+"why": "It defines the cosmic detailing of the chariot and the specific silhouette of the bow-draw."
+},
+"CON-0111": {
+"id": "CON-0111",
+"role": "SMALL",
+"shots": [
+"TR044",
+"TR046",
+"TR049",
+"TR051",
+"TR052",
+"TR056",
+"TR057",
+"TR062"
+],
+"why": "It provides the warm dusty afternoon sun and gritty battle-cut pacing for the main war sequence."
+},
+"CON-0112": {
+"id": "CON-0112",
+"role": "BIG",
+"shots": [
+"TR041"
+],
+"why": "It defines the staging of philosophical stillness and wind-whipped dust at the center of the battlefield storm."
+},
+"CON-0113": {
+"id": "CON-0113",
+"role": "SMALL",
+"shots": [
+"TR004",
+"TR023",
+"TR050",
+"TR053",
+"TR067",
+"TR075"
+],
+"why": "It applies stylized 2D ink-splash impact frames and silhouette inversions to high-energy hits."
+},
+"CON-0114": {
+"id": "CON-0114",
+"role": "BIG",
+"shots": [
+"TR005"
+],
+"why": "(pass 2) Focuses on anatomical sculpting and sacred-thread draping for the high-fidelity 3D lookdev."
+},
+"CON-0115": {
+"id": "CON-0115",
+"role": "BIG",
+"shots": [
+"TR015",
+"TR040",
+"TR066",
+"TR074"
+],
+"why": "It dictates the over-the-shoulder framing and golden-orange rim lighting for Arjuna's archery beats."
+},
+"CON-0116": {
+"id": "CON-0116",
+"role": "BIG",
+"shots": [
+"TR011",
+"TR031"
+],
+"why": "It shapes the silhouette-focused staging and selective contrast for Karna's golden armor and earrings."
+},
+"CON-0117": {
+"id": "CON-0117",
+"role": "BIG",
+"shots": [
+"TR025",
+"TR026"
+],
+"why": "It provides the aerial scale and cool emerald-teal palette for the Himalayan exile and penance scenes."
+},
+"CON-0118": {
+"id": "CON-0118",
+"role": "SMALL",
+"shots": [
+"TR006",
+"TR007",
+"TR009",
+"TR030",
+"TR032",
+"TR070"
+],
+"why": "It applies a bioluminescent cyan glow and painterly water lookdev to the Ganga and riverbank sequences."
+},
+"CON-0119": {
+"id": "CON-0119",
+"role": "BIG",
+"shots": [
+"TR010"
+],
+"why": "It defines the golden-hour backlit haze and wind-swept grass staging for the early training duels."
+},
+"CON-0120": {
+"id": "CON-0120",
+"role": "SMALL",
+"shots": [
+"TR025"
+],
+"why": "It provides the hand-painted multi-plane depth and lush green palette for the forest exile environments."
+},
+"CON-0121": {
+"id": "CON-0121",
+"role": "SMALL",
+"shots": [
+"ALL"
+],
+"why": "It governs the structural transition and fateful escalation in pacing from the palace intrigue to the battlefield."
+},
+"CON-0122": {
+"id": "CON-0122",
+"role": "BIG",
+"shots": [
+"TR063",
+"TR065",
+"TR068"
+],
+"why": "It directly stages Karna's tragic resolve beside the sunken chariot wheel amidst battlefield mist."
+},
+"CON-0123": {
+"id": "CON-0123",
+"role": "BIG",
+"shots": [
+"TR101"
+],
+"why": "(pass 2) Uses the Bhishma Parva chariot wheel keyframe for the machine's collapse."
+},
+"CON-0124": {
+"id": "CON-0124",
+"role": "SMALL",
+"shots": [
+"TR011",
+"TR076"
+],
+"why": "It provides the artisanal sun-halo iconography and string-art texture for character titles and the final logo."
+},
+"CON-0125": {
+"id": "CON-0125",
+"role": "BIG",
+"shots": [
+"TR044"
+],
+"why": "It defines the low-angle head-on tracking composition for the thundering four-horse chariot charge."
+},
+"CON-0126": {
+"id": "CON-0126",
+"role": "SMALL",
+"shots": [
+"TR045",
+"TR046",
+"TR052",
+"TR058",
+"TR059",
+"TR062"
+],
+"why": "It contributes the dust-obscured whip-pan transitions and high-speed pacing for the archery exchanges."
+},
+"CON-0127": {
+"id": "CON-0127",
+"role": "BIG",
+"shots": [
+"TR001",
+"TR029",
+"TR042"
+],
+"why": "It shapes the symmetrical cosmic mandala composition and radial zoom for the divine revelation scenes."
+},
+"CON-0128": {
+"id": "CON-0128",
+"role": "SMALL",
+"shots": [
+"TR006",
+"TR014",
+"TR026",
+"TR027"
+],
+"why": "It applies volumetric fog and god-ray lighting to the ancient stone architecture and forest shrines."
+},
+"CON-0129": {
+"id": "CON-0129",
+"role": "SMALL",
+"shots": [
+"TR042",
+"TR051",
+"TR052",
+"TR057",
+"TR059",
+"TR060",
+"TR066",
+"TR069"
+],
+"why": "It provides the painterly high-fantasy shader and saturated jewel-toned energy effects for the divine weapons."
+},
+"CON-0130": {
+"id": "CON-0130",
+"role": "SMALL",
+"shots": [
+"TR017",
+"TR022",
+"TR049",
+"TR051",
+"TR056",
+"TR061"
+],
+"why": "It applies the high-contrast sepia/crimson grade and speed-ramping to the most brutal combat and dice-game moments."
+},
+"CON-0131": {
+"id": "CON-0131",
+"role": "BIG",
+"shots": [
+"TR011",
+"TR031",
+"TR068"
+],
+"why": "It uses a fiery ring-of-light framing to emphasize Karna's solar lineage and inner conflict."
+},
+"CON-0132": {
+"id": "CON-0132",
+"role": "BIG",
+"shots": [
+"TR062",
+"TR066"
+],
+"why": "It provides the specific painterly motion-blur and fiery aura for the high-intensity bow duel between Karna and Arjuna."
+},
+"CON-0133": {
+"id": "CON-0133",
+"role": "SMALL",
+"shots": [
+"TR064",
+"TR065"
+],
+"why": "It applies a classic shot/reverse-shot pacing and emotional beat structure to the final confrontation."
+},
+"CON-0134": {
+"id": "CON-0134",
+"role": "BIG",
+"shots": [
+"TR006"
+],
+"why": "(pass 2) Utilizes Gaea heightmaps for realistic Himalayan terrain worldbuilding around the city."
+},
+"CON-0135": {
+"id": "CON-0135",
+"role": "SMALL",
+"shots": [
+"TR101"
+],
+"why": "(pass 2) Integrates overgrown ancient ruin assets into the debris of the shattered machine."
+},
+"CON-0136": {
+"id": "CON-0136",
+"role": "BIG",
+"shots": [
+"TR071",
+"TR072"
+],
+"why": "It defines the bleak, desolate atmosphere of the post-battle aftermath using a lone silhouette against a vast, devastated horizon."
+},
+"CON-0137": {
+"id": "CON-0137",
+"role": "SMALL",
+"shots": [
+"TR001",
+"TR076"
+],
+"why": "It uses a 2.5D parallax montage technique to create an ethereal, cosmic tapestry for the opening and title sequences."
+},
+"CON-0138": {
+"id": "CON-0138",
+"role": "BIG",
+"shots": [
+"TR033",
+"TR034"
+],
+"why": "It establishes the stoic, militaristic grandeur of commanders facing their ranked soldiers at dawn."
+},
+"CON-0139": {
+"id": "CON-0139",
+"role": "SMALL",
+"shots": [
+"TR051",
+"TR055",
+"TR056"
+],
+"why": "It provides real-world reference for practical firelight, sparks, and ember physics during night combat."
+},
+"CON-0140": {
+"id": "CON-0140",
+"role": "BIG",
+"shots": [
+"TR002"
+],
+"why": "It focuses on the lookdev and serene power of Hanuman as he appears on the Kapidhwaja banner."
+},
+"CON-0141": {
+"id": "CON-0141",
+"role": "BIG",
+"shots": [
+"TR029",
+"TR042"
+],
+"why": "It uses extreme scale contrast between a colossal divine torso and a tiny Arjuna to convey transcendent majesty."
+},
+"CON-0142": {
+"id": "CON-0142",
+"role": "SMALL",
+"shots": [
+"TR022",
+"TR049",
+"TR056"
+],
+"why": "It applies visceral physical weight and foreshortening to characters under extreme physical strain."
+},
+"CON-0143": {
+"id": "CON-0143",
+"role": "SMALL",
+"shots": [
+"TR052",
+"TR057",
+"TR066"
+],
+"why": "It adds high-fantasy anime-style shockwaves and plasma trails to supersonic projectile impacts."
+},
+"CON-0144": {
+"id": "CON-0144",
+"role": "BIG",
+"shots": [
+"TR010",
+"TR015",
+"TR074"
+],
+"why": "It focuses on the sleek, occult tension of finger-seals and mudras during the invocation of divine weapons."
+},
+"CON-0145": {
+"id": "CON-0145",
+"role": "BIG",
+"shots": [
+"TR057",
+"TR059",
+"TR060"
+],
+"why": "It stages kaiju-scale elemental cataclysms and bird's-eye views of massive astra collisions."
+},
+"CON-0146": {
+"id": "CON-0146",
+"role": "BIG",
+"shots": [
+"TR051"
+],
+"why": "(pass 2) Stages a heavy-impact forest-ruin melee for the giant's duel against the armored warriors."
+},
+"CON-0147": {
+"id": "CON-0147",
+"role": "BIG",
+"shots": [
+"TR051"
+],
+"why": "It stages the unstoppable mythic wrath and destruction of a warrior growing to mountain-sized proportions."
+},
+"CON-0148": {
+"id": "CON-0148",
+"role": "SMALL",
+"shots": [
+"ALL"
+],
+"why": "It applies a consistent 2.33:1 anamorphic widescreen framing and cel-shaded aesthetic to the entire trailer for gritty anime tension."
+},
+"CON-0149": {
+"id": "CON-0149",
+"role": "SMALL",
+"shots": [
+"TR007",
+"TR014",
+"TR020",
+"TR047"
+],
+"why": "It uses high-contrast value grouping to ensure sculptural readability of mythic silhouettes against complex backgrounds."
+},
+"CON-0150": {
+"id": "CON-0150",
+"role": "SMALL",
+"shots": [
+"TR040",
+"TR074"
+],
+"why": "It provides the dynamic 3D camera whips and golden energy-trail effects for the awakening of divine weapons."
+},
+"CON-0151": {
+"id": "CON-0151",
+"role": "BIG",
+"shots": [
+"TR104"
+],
+"why": "(pass 2, new shot TR104 mixes 5 studies) Uses aerial banking and agent light loops to reveal Indra on Airavata amidst a cosmic manifestation."
+},
+"CON-0152": {
+"id": "CON-0152",
+"role": "BIG",
+"shots": [
+"TR056"
+],
+"why": "It provides the specific side-profile standoff and speed-ramped parry choreography for the final mace duel between Bhima and Duryodhana."
+},
+"CON-0153": {
+"id": "CON-0153",
+"role": "SMALL",
+"shots": [
+"TR052",
+"TR057",
+"TR066",
+"TR074"
+],
+"why": "It applies high-speed ink-flame trails and incandescent gold-orange VFX to divine weapons and projectiles."
+},
+"CON-0154": {
+"id": "CON-0154",
+"role": "BIG",
+"shots": [
+"TR029",
+"TR042"
+],
+"why": "It defines the traditional Indian temple-art iconography and specific color palette for Krishna's cosmic revelations."
+},
+"CON-0155": {
+"id": "CON-0155",
+"role": "SMALL",
+"shots": [
+"TR016",
+"TR020",
+"TR027"
+],
+"why": "It provides the tactile stone textures and directional bounce lighting for the monumental palace interiors."
+},
+"CON-0156": {
+"id": "CON-0156",
+"role": "SMALL",
+"shots": [
+"TR006",
+"TR072"
+],
+"why": "It adds hyper-detailed architectural relief and polished stone sheen to the palace and Krishna's final appearance."
+},
+"CON-0157": {
+"id": "CON-0157",
+"role": "BIG",
+"shots": [
+"TR026"
+],
+"why": "It establishes the high-altitude atmospheric lighting and dramatic scarlet contrast for Arjuna's Himalayan penance."
+},
+"CON-0158": {
+"id": "CON-0158",
+"role": "SMALL",
+"shots": [
+"TR010",
+"TR015",
+"TR062"
+],
+"why": "It informs the fluid rhythm and high-speed precision of the archery sequences and arrow-on-arrow impacts."
+},
+"CON-0159": {
+"id": "CON-0159",
+"role": "SMALL",
+"shots": [
+"TR001",
+"TR021",
+"TR048",
+"TR076"
+],
+"why": "It uses circular mandala motifs and stacking transitions to link the Sri Yantra, the sari spiral, and the Chakravyuha formation."
+},
+"CON-0160": {
+"id": "CON-0160",
+"role": "SMALL",
+"shots": [
+"TR026",
+"TR051"
+],
+"why": "It provides the painterly 3D silhouette framing and cool indigo cloud mist for high-altitude and nocturnal scenes."
+},
+"CON-0161": {
+"id": "CON-0161",
+"role": "BIG",
+"shots": [
+"TR025"
+],
+"why": "It stages the Pandavas' forest exile using over-the-shoulder framing and volumetric sunbeams piercing the canopy."
+},
+"CON-0162": {
+"id": "CON-0162",
+"role": "BIG",
+"shots": [
+"TR049"
+],
+"why": "It defines the gritty, relentless handheld camera work and ground-level impact cuts for Abhimanyu's last stand."
+},
+"CON-0163": {
+"id": "CON-0163",
+"role": "SMALL",
+"shots": [
+"TR011",
+"TR074"
+],
+"why": "It applies high-contrast neon rim-lighting and kinetic zoom edits to the dramatic introductions of the lead archers."
+},
+"CON-0164": {
+"id": "CON-0164",
+"role": "SMALL",
+"shots": [
+"TR051"
+],
+"why": "(pass 2) Translates 2D hand-drawn character art into the navigable 3D night battle space."
+},
+"CON-0165": {
+"id": "CON-0165",
+"role": "SMALL",
+"shots": [
+"TR052",
+"TR067",
+"TR075"
+],
+"why": "It provides the dynamic canted tracking and kinetic shockwave haze for high-velocity divine weapon impacts."
+},
+"CON-0166": {
+"id": "CON-0166",
+"role": "SMALL",
+"shots": [
+"TR006",
+"TR011",
+"TR012"
+],
+"why": "It adds a nostalgic, festive atmosphere with warm golden bloom and drifting motes to the royal city and tournament scenes."
+},
+"CON-0167": {
+"id": "CON-0167",
+"role": "SMALL",
+"shots": [
+"TR005"
+],
+"why": "(pass 2) Utilizes Maya staging and rigging controls to ensure clean animation without hip sliding."
+},
+"CON-0168": {
+"id": "CON-0168",
+"role": "BIG",
+"shots": [
+"TR022",
+"TR042"
+],
+"why": "It establishes the mythic scale and blazing solar rim-lighting for the divine maces of Bhima and Krishna."
+},
+"CON-0169": {
+"id": "CON-0169",
+"role": "SMALL",
+"shots": [
+"TR009",
+"TR032",
+"TR070"
+],
+"why": "It provides the tranquil, overgrown look-dev and dappled morning sunlight for the sacred riverbank sequences."
+},
+"CON-0170": {
+"id": "CON-0170",
+"role": "SMALL",
+"shots": [
+"TR008",
+"TR051",
+"TR071"
+],
+"why": "It informs the dramatic multi-temperature night lighting and smoky atmosphere for the palace interiors and the lamp-lit battlefield."
+},
+"CON-0171": {
+"id": "CON-0171",
+"role": "BIG",
+"shots": [
+"TR025"
+],
+"why": "The study's focus on a hand interacting with forest textures fits the tactile entry into the exile forest."
+},
+"CON-0172": {
+"id": "CON-0172",
+"role": "BIG",
+"shots": [
+"TR006"
+],
+"why": "The study provides the architectural layout and depth planes for the sprawling city of Hastinapur."
+},
+"CON-0173": {
+"id": "CON-0173",
+"role": "BIG",
+"shots": [
+"TR005",
+"TR022",
+"TR051"
+],
+"why": "It provides the specific staging for a meditative-to-wrathful close-up with micro-detail and breath vapor."
+},
+"CON-0174": {
+"id": "CON-0174",
+"role": "SMALL",
+"shots": [
+"TR006"
+],
+"why": "(pass 2) Applies UE5 virtual-set look-dev for the palace environment and sky-sun setup."
+},
+"CON-0175": {
+"id": "CON-0175",
+"role": "BIG",
+"shots": [
+"TR025"
+],
+"why": "(pass 2) Incorporates colossal serpent-head monoliths into the background scenery of the sanctuary."
+},
+"CON-0176": {
+"id": "CON-0176",
+"role": "BIG",
+"shots": [
+"TR011",
+"TR031",
+"TR069"
+],
+"why": "It defines the mythic iconography of the sun deity and solar disc for Karna's solar-themed beats."
+},
+"CON-0177": {
+"id": "CON-0177",
+"role": "BIG",
+"shots": [
+"TR056"
+],
+"why": "The study's heavy boss-encounter dread and molten weapon glow fits the final mace duel at the lake."
+},
+"CON-0178": {
+"id": "CON-0178",
+"role": "SMALL",
+"shots": [
+"ALL"
+],
+"why": "The NPR shader and line-boil technique will be used as a global finishing style for the trailer's painterly aesthetic."
+},
+"CON-0179": {
+"id": "CON-0179",
+"role": "SMALL",
+"shots": [
+"TR023",
+"TR050",
+"TR053",
+"TR067",
+"TR075"
+],
+"why": "It provides the specific visual language for high-intensity lightning impact frames and supersonic weapon streaks."
+},
+"CON-0180": {
+"id": "CON-0180",
+"role": "BIG",
+"shots": [
+"TR029",
+"TR042",
+"TR052"
+],
+"why": "It establishes the vertical scale contrast between a colossal celestial figure and the tiny armies below."
+},
+"CON-0181": {
+"id": "CON-0181",
+"role": "BIG",
+"shots": [
+"TR049",
+"TR051"
+],
+"why": "It provides a template for mythological melee choreography and explosive knockback arcs in the war sequence."
+},
+"CON-0182": {
+"id": "CON-0182",
+"role": "BIG",
+"shots": [
+"TR001",
+"TR042"
+],
+"why": "The study's use of infinite radiant geometry and cosmic pillars shapes the visual representation of the Vishwaroop."
+},
+"CON-0183": {
+"id": "CON-0183",
+"role": "SMALL",
+"shots": [
+"TR044",
+"TR049",
+"TR052",
+"TR056",
+"TR074"
+],
+"why": "It applies snappy timing and 2D-drawn motion trails to enhance the kinetic energy of the chariot and mace combat."
+},
+"CON-0184": {
+"id": "CON-0184",
+"role": "BIG",
+"shots": [
+"TR026",
+"TR029"
+],
+"why": "It provides the translucent galaxy-body VFX and benevolent divine gesture for the revelation scenes."
+},
+"CON-0185": {
+"id": "CON-0185",
+"role": "BIG",
+"shots": [
+"TR015",
+"TR030",
+"TR047",
+"TR074"
+],
+"why": "It defines the hero-silhouette and rim-lighting for the iconic bow-drawing moments against the sun."
+},
+"CON-0186": {
+"id": "CON-0186",
+"role": "BIG",
+"shots": [
+"TR057",
+"TR066"
+],
+"why": "The over-the-shoulder perspective and lightning-wreathed weapon clash directly shape the Astra duel staging."
+},
+"CON-0187": {
+"id": "CON-0187",
+"role": "BIG",
+"shots": [
+"TR049",
+"TR056"
+],
+"why": "It provides the staging for a weapon-lock confrontation between warriors of different scales or statures."
+},
+"CON-0188": {
+"id": "CON-0188",
+"role": "BIG",
+"shots": [
+"TR008",
+"TR016",
+"TR020",
+"TR027"
+],
+"why": "It establishes the regal tone and architectural framing for the monumental palace and throne room sequences."
+},
+"CON-0189": {
+"id": "CON-0189",
+"role": "BIG",
+"shots": [
+"TR046",
+"TR054"
+],
+"why": "It stages the contrast between a calm, unshakeable master and the chaotic mass of an opposing army."
+},
+"CON-0190": {
+"id": "CON-0190",
+"role": "SMALL",
+"shots": [
+"TR008",
+"TR013",
+"TR018",
+"TR019",
+"TR028",
+"TR030",
+"TR055"
+],
+"why": "This 2.5D parallax and moody lighting technique will be used for the tense, dialogue-heavy interior shots."
+},
+"CON-0191": {
+"id": "CON-0191",
+"role": "SMALL",
+"shots": [
+"TR004",
+"TR023",
+"TR050",
+"TR053",
+"TR067",
+"TR075"
+],
+"why": "It provides the benchmark for crisp impact frames and stylized 3D transitions between high-action beats."
+},
+"CON-0192": {
+"id": "CON-0192",
+"role": "SMALL",
+"shots": [
+"TR051",
+"TR055",
+"TR056"
+],
+"why": "It offers a pipeline for transforming bright colors into deep crimson-lit nocturnal darkness for gritty combat."
+},
+"CON-0193": {
+"id": "CON-0193",
+"role": "BIG",
+"shots": [
+"TR014"
+],
+"why": "It defines the graphic, anime-sharp look of the yajna fire with layered displacement and cel-edged tongues."
+},
+"CON-0194": {
+"id": "CON-0194",
+"role": "SMALL",
+"shots": [
+"TR022",
+"TR049",
+"TR052",
+"TR056"
+],
+"why": "It uses 2D TVPaint overlays and hit-stops to add weight to heavy mace and spear impacts."
+},
+"CON-0195": {
+"id": "CON-0195",
+"role": "BIG",
+"shots": [
+"TR055"
+],
+"why": "It provides the staging for a character succumbing to vengeful rage with high-contrast anime lighting."
+},
+"CON-0196": {
+"id": "CON-0196",
+"role": "SMALL",
+"shots": [
+"TR049",
+"TR056"
+],
+"why": "It serves as a reference for studio-grade 2D martial-arts timing and anatomy in duel sequences."
+},
+"CON-0197": {
+"id": "CON-0197",
+"role": "SMALL",
+"shots": [
+"TR045",
+"TR048"
+],
+"why": "It applies organic handheld micro-shake and inertia to virtual camera movements for a grounded aerial feel."
+},
+"CON-0198": {
+"id": "CON-0198",
+"role": "BIG",
+"shots": [
+"TR105"
+],
+"why": "(pass 2, new shot TR105 mixes 5 studies) Combines vertical plunging cameras and blade-brake friction trails to stage a high-stakes duel on a cliffside."
+},
+"CON-0199": {
+"id": "CON-0199",
+"role": "BIG",
+"shots": [
+"TR011",
+"TR074"
+],
+"why": "It creates a transcendent high-key visual motif for the archer hero against a white-out sky."
+},
+"CON-0200": {
+"id": "CON-0200",
+"role": "BIG",
+"shots": [
+"TR063"
+],
+"why": "It provides the hyper-naturalistic ground scatter and texture needed for the macro shot of the sinking wheel."
+},
+"CON-0201": {
+"id": "CON-0201",
+"role": "SMALL",
+"shots": [
+"TR006",
+"TR009",
+"TR032"
+],
+"why": "It defines the pastel sky palette and negative-space framing for the gentler riverbank scenes."
+},
+"CON-0202": {
+"id": "CON-0202",
+"role": "BIG",
+"shots": [
+"TR021",
+"TR029",
+"TR042"
+],
+"why": "It provides the shader and lighting reference for summoning symmetrical sacred-geometry halos and divine light."
+},
+"CON-0203": {
+"id": "CON-0203",
+"role": "BIG",
+"shots": [
+"TR105"
+],
+"why": "(pass 2, new shot TR105 mixes 5 studies) Combines vertical plunging cameras and blade-brake friction trails to stage a high-stakes duel on a cliffside."
+},
+"CON-0204": {
+"id": "CON-0204",
+"role": "BIG",
+"shots": [
+"TR103"
+],
+"why": "(pass 2, new shot TR103 mixes 5 studies) Mixes temple architecture fly-throughs with intimate prop modeling and 2D painterly animation to introduce the scribe."
+},
+"CON-0205": {
+"id": "CON-0205",
+"role": "BIG",
+"shots": [
+"TR006"
+],
+"why": "It uses a mixed-media approach to create a handcrafted, painterly texture for the painted world sequence."
+},
+"CON-0206": {
+"id": "CON-0206",
+"role": "BIG",
+"shots": [
+"TR016",
+"TR020",
+"TR027"
+],
+"why": "It provides the direct historical architectural reference for the precision stonework of the royal mandapas."
+},
+"CON-0207": {
+"id": "CON-0207",
+"role": "SMALL",
+"shots": [
+"TR030",
+"TR047",
+"TR070"
+],
+"why": "It uses a specific shader-graph trick to preserve photographic sunset clouds while balancing ambient light."
+},
+"CON-0208": {
+"id": "CON-0208",
+"role": "SMALL",
+"shots": [
+"ALL"
+],
+"why": "It establishes the global rule for hard directional lighting and anamorphic lens characteristics across the trailer."
+},
+"CON-0209": {
+"id": "CON-0209",
+"role": "BIG",
+"shots": [
+"TR008"
+],
+"why": "It provides the lookdev for a melancholic, theatrical two-character duet with oxidized metallic textures."
+},
+"CON-0210": {
+"id": "CON-0210",
+"role": "BIG",
+"shots": [
+"TR031"
+],
+"why": "It provides the staging template for a fateful encounter under a cold sky with contrasting armor highlights."
+},
+"CON-0211": {
+"id": "CON-0211",
+"role": "SMALL",
+"shots": [
+"TR006",
+"TR011",
+"TR014",
+"TR031"
+],
+"why": "It provides the mid-century Indian mythological aesthetic and color palette for character designs and jewelry."
+},
+"CON-0212": {
+"id": "CON-0212",
+"role": "BIG",
+"shots": [
+"TR051",
+"TR055"
+],
+"why": "It defines the dark-fantasy 3D look and volumetric lighting for the terrifying nocturnal sequences involving Ashwatthama and Rakshasas."
+},
+"CON-0213": {
+"id": "CON-0213",
+"role": "BIG",
+"shots": [
+"TR016",
+"TR046"
+],
+"why": "It provides the hybrid 3D wireframe and iridescent shader look specifically for the illusions of the Maya Sabha and Shikhandi's presence."
+},
+"CON-0214": {
+"id": "CON-0214",
+"role": "BIG",
+"shots": [
+"TR104"
+],
+"why": "(pass 2, new shot TR104 mixes 5 studies) Uses aerial banking and agent light loops to reveal Indra on Airavata amidst a cosmic manifestation."
+},
+"CON-0215": {
+"id": "CON-0215",
+"role": "SMALL",
+"shots": [
+"TR008",
+"TR013",
+"TR021",
+"TR024",
+"TR032",
+"TR070"
+],
+"why": "It uses classical Indian dance expressions to guide the emotional performance and hand mudras in character close-ups."
+},
+"CON-0216": {
+"id": "CON-0216",
+"role": "BIG",
+"shots": [
+"TR011",
+"TR029",
+"TR042",
+"TR069"
+],
+"why": "It establishes the blinding celestial scale and plasma bloom effects for solar deities and Krishna's divine manifestations."
+},
+"CON-0217": {
+"id": "CON-0217",
+"role": "SMALL",
+"shots": [
+"TR045",
+"TR047",
+"TR057",
+"TR058",
+"TR059",
+"TR062"
+],
+"why": "It provides the technical layout and timing charts for managing dense, hyper-kinetic projectile volleys in battle scenes."
+},
+"CON-0218": {
+"id": "CON-0218",
+"role": "BIG",
+"shots": [
+"TR001",
+"TR041",
+"TR042"
+],
+"why": "It dictates the structural pacing and meditative visual essay style for the opening cosmology and the Gita revelation."
+},
+"CON-0219": {
+"id": "CON-0219",
+"role": "BIG",
+"shots": [
+"TR048",
+"TR049"
+],
+"why": "It provides the 360-degree orbital camera staging and kinetic flow for Abhimanyu's last stand inside the spiral formation."
+},
+"CON-0220": {
+"id": "CON-0220",
+"role": "BIG",
+"shots": [
+"TR006",
+"TR016",
+"TR033"
+],
+"why": "It uses 2.5D projection mapping to create cost-effective but monumental architectural flyovers of the epic cities."
+},
+"CON-0221": {
+"id": "CON-0221",
+"role": "SMALL",
+"shots": [
+"ALL"
+],
+"why": "It defines the high-impact editing rhythm and sharp compositing style for the entire trailer's promotional flow."
+},
+"CON-0222": {
+"id": "CON-0222",
+"role": "BIG",
+"shots": [
+"TR025",
+"TR051"
+],
+"why": "It uses painterly 2D blocking and high-contrast values to create a sense of predatory dread in forest and night encounters."
+},
+"CON-0223": {
+"id": "CON-0223",
+"role": "SMALL",
+"shots": [
+"TR015",
+"TR022",
+"TR040",
+"TR056",
+"TR066",
+"TR074"
+],
+"why": "It provides the specific After Effects compositing recipe for weapon impacts, light bursts, and camera shakes."
+},
+"CON-0224": {
+"id": "CON-0224",
+"role": "SMALL",
+"shots": [
+"TR012",
+"TR028",
+"TR052",
+"TR063",
+"TR065",
+"TR068"
+],
+"why": "It applies a gritty, painterly 2D/3D hybrid look with chromatic aberration specifically to the Kaurava-side hero shots."
+},
+"CON-0225": {
+"id": "CON-0225",
+"role": "SMALL",
+"shots": [
+"TR002",
+"TR033",
+"TR047",
+"TR072"
+],
+"why": "It provides the technical setup for procedural fog, grass height, and aerial mist on the Kurukshetra environment assets."
+},
+"CON-0226": {
+"id": "CON-0226",
+"role": "BIG",
+"shots": [
+"TR109"
+],
+"why": "(pass 2, new shot TR109 mixes 4 studies) Uses Astra physics explainers and graphic-novel styling against celestial mountain environments."
+},
+"CON-0227": {
+"id": "CON-0227",
+"role": "SMALL",
+"shots": [
+"TR004",
+"TR023",
+"TR043",
+"TR050",
+"TR053",
+"TR067",
+"TR075"
+],
+"why": "It uses calligraphic ink-wash brush strokes as a stylistic language for high-impact transitions and flashes."
+},
+"CON-0228": {
+"id": "CON-0228",
+"role": "BIG",
+"shots": [
+"TR026"
+],
+"why": "It sets the color temperature and composition for high-altitude Himalayan scenes involving solitary penance."
+},
+"CON-0229": {
+"id": "CON-0229",
+"role": "BIG",
+"shots": [
+"TR025"
+],
+"why": "(pass 2) Uses the high-angle aerial lookdev for the transition into the Matsya kingdom forests."
+},
+"CON-0230": {
+"id": "CON-0230",
+"role": "BIG",
+"shots": [
+"TR018",
+"TR019"
+],
+"why": "It applies neo-noir chiaroscuro staging to the conspiratorial and tense moments of the dice game."
+},
+"CON-0231": {
+"id": "CON-0231",
+"role": "SMALL",
+"shots": [
+"TR006",
+"TR007",
+"TR008",
+"TR009",
+"TR013",
+"TR018",
+"TR019"
+],
+"why": "The charcoal and ink cross-hatching style provides the hand-drawn animatic look for the generational tragedy beats of the bloodline."
+},
+"CON-0232": {
+"id": "CON-0232",
+"role": "BIG",
+"shots": [
+"TR016"
+],
+"why": "It defines the architectural scale and mechanical wonder of the Maya Sabha's crystal floors and water pools."
+},
+"CON-0233": {
+"id": "CON-0233",
+"role": "SMALL",
+"shots": [
+"TR001",
+"TR003",
+"TR034",
+"TR035",
+"TR036",
+"TR037",
+"TR038",
+"TR039"
+],
+"why": "The neon-ink glowing contours and high-impact stylized lines enhance the divine power of the conch-blowing sequences."
+},
+"CON-0234": {
+"id": "CON-0234",
+"role": "SMALL",
+"shots": [
+"TR004",
+"TR023",
+"TR043",
+"TR050",
+"TR053",
+"TR067",
+"TR075"
+],
+"why": "The hand-drawn sakuga animation and textured flame smears define the high-impact flash and transition frames."
+},
+"CON-0235": {
+"id": "CON-0235",
+"role": "BIG",
+"shots": [
+"TR006",
+"TR020",
+"TR027"
+],
+"why": "It provides the symmetrical axial framing and architectural grandeur for the Hastinapur and Indraprastha palace establishing shots."
+},
+"CON-0236": {
+"id": "CON-0236",
+"role": "BIG",
+"shots": [
+"TR029",
+"TR042"
+],
+"why": "It sets the volumetric bloom and high-contrast god-rays for Krishna's Viswaroop and divine manifestations."
+},
+"CON-0237": {
+"id": "CON-0237",
+"role": "BIG",
+"shots": [
+"TR001",
+"TR003",
+"TR005"
+],
+"why": "The macro skin detail and solar-eclipse rim lighting define the opening cosmic prologue and Krishna's close-ups."
+},
+"CON-0238": {
+"id": "CON-0238",
+"role": "BIG",
+"shots": [
+"TR011",
+"TR012",
+"TR015"
+],
+"why": "The classical Indian digital oil painting style with subsurface skin warmth defines the tournament and swayamvara tableaus."
+},
+"CON-0239": {
+"id": "CON-0239",
+"role": "BIG",
+"shots": [
+"TR051"
+],
+"why": "It provides the blockbuster-scale VFX look for Ghatotkacha's night battle under a blood-red sky."
+},
+"CON-0240": {
+"id": "CON-0240",
+"role": "BIG",
+"shots": [
+"TR055",
+"TR071"
+],
+"why": "The telephoto nocturnal cinematography with high-contrast warm/cool lighting defines the night scenes and Ashwatthama's rage."
+},
+"CON-0241": {
+"id": "CON-0241",
+"role": "BIG",
+"shots": [
+"TR016"
+],
+"why": "(pass 2) Applies the monumental interior scale and tusk motifs to the Maya Sabha architecture."
+},
+"CON-0242": {
+"id": "CON-0242",
+"role": "BIG",
+"shots": [
+"TR107"
+],
+"why": "(pass 2, new shot TR107 mixes 4 studies) Blends maritime world-building with civic life and architectural relief textures for a lived-in city feel."
+},
+"CON-0243": {
+"id": "CON-0243",
+"role": "SMALL",
+"shots": [
+"ALL"
+],
+"why": "This serves as the global color-script rule to ensure maximalist textures and jewel-toned palettes across the entire trailer."
+},
+"CON-0244": {
+"id": "CON-0244",
+"role": "BIG",
+"shots": [
+"TR001",
+"TR076"
+],
+"why": "It defines the tactile, museum-grade sculptural precision for the gold line-art Sri Yantra and the final title card."
+},
+"CON-0245": {
+"id": "CON-0245",
+"role": "BIG",
+"shots": [
+"TR108"
+],
+"why": "(pass 2, new shot TR108 mixes 4 studies) Combines monster pre-vis, cavernous lighting, and Bhima's scale to create a dark-fantasy encounter."
+},
+"CON-0246": {
+"id": "CON-0246",
+"role": "SMALL",
+"shots": [
+"TR002",
+"TR033",
+"TR044",
+"TR046",
+"TR048",
+"TR054"
+],
+"why": "The fierce Yali motifs and shallow-DOF heritage look are applied to the chariot prows and royal throne details."
+},
+"CON-0247": {
+"id": "CON-0247",
+"role": "SMALL",
+"shots": [
+"TR006",
+"TR011",
+"TR016",
+"TR020",
+"TR027"
+],
+"why": "The dynamic diagonal architectural cinematography is used for the upward-panning establishing shots of the royal complexes."
+},
+"CON-0248": {
+"id": "CON-0248",
+"role": "BIG",
+"shots": [
+"TR026"
+],
+"why": "It defines the high-altitude drone glide and crepuscular god-rays for Arjuna's penance on the Himalayan peak."
+},
+"CON-0249": {
+"id": "CON-0249",
+"role": "BIG",
+"shots": [
+"TR006",
+"TR009",
+"TR030",
+"TR032"
+],
+"why": "It provides the water-level scale and sheer verticality for the Ganga riverbank and sunset river crossings."
+},
+"CON-0250": {
+"id": "CON-0250",
+"role": "BIG",
+"shots": [
+"TR109"
+],
+"why": "(pass 2, new shot TR109 mixes 4 studies) Uses Astra physics explainers and graphic-novel styling against celestial mountain environments."
+},
+"CON-0251": {
+"id": "CON-0251",
+"role": "BIG",
+"shots": [
+"TR042"
+],
+"why": "It provides the specific 3D sculptural tableau staging for the multi-deity cosmic manifestation filling the sky."
+},
+"CON-0252": {
+"id": "CON-0252",
+"role": "BIG",
+"shots": [
+"TR051",
+"TR055"
+],
+"why": "It defines the stylized comic-mythic energy arcs and bioluminescent lighting for characters in a state of mythic fury."
+},
+"CON-0253": {
+"id": "CON-0253",
+"role": "SMALL",
+"shots": [
+"TR071",
+"TR076"
+],
+"why": "It establishes the elegiac, patinated bronze and ash-smoke aesthetic for the trailer's somber conclusion and title."
+},
+"CON-0254": {
+"id": "CON-0254",
+"role": "BIG",
+"shots": [
+"TR070"
+],
+"why": "It sets the specific emotional blocking and warm-fire/sunset rim lighting for tender wartime moments."
+},
+"CON-0255": {
+"id": "CON-0255",
+"role": "SMALL",
+"shots": [
+"TR026",
+"TR057",
+"TR066"
+],
+"why": "It provides the high-voltage electrical ground-impact FX and sub-bass sound design for divine weapon strikes."
+},
+"CON-0256": {
+"id": "CON-0256",
+"role": "SMALL",
+"shots": [
+"TR026",
+"TR060"
+],
+"why": "It serves as the environment-weather reference for volumetric fog and brooding atmospheric omens."
+},
+"CON-0257": {
+"id": "CON-0257",
+"role": "BIG",
+"shots": [
+"TR022",
+"TR049"
+],
+"why": "It uses aggressive lens foreshortening and low-angle perspective to emphasize ferocious mythic power."
+},
+"CON-0258": {
+"id": "CON-0258",
+"role": "BIG",
+"shots": [
+"TR016"
+],
+"why": "It provides the architectural visualization style for the grand scale and crystal-clear surfaces of the Pandava palace."
+},
+"CON-0259": {
+"id": "CON-0259",
+"role": "BIG",
+"shots": [
+"TR072"
+],
+"why": "It defines the desaturated, somber, post-battle quiet dread of a lone figure surveying a desolate landscape."
+},
+"CON-0260": {
+"id": "CON-0260",
+"role": "SMALL",
+"shots": [
+"TR033",
+"TR044",
+"TR051"
+],
+"why": "It provides the volumetric silver-grey fog and silhouette readability for chaotic, dust-choked battlefield scenes."
+},
+"CON-0261": {
+"id": "CON-0261",
+"role": "BIG",
+"shots": [
+"TR106"
+],
+"why": "(pass 2, new shot TR106 mixes 4 studies) Mixes divine serpent imagery with mocap dance, lotus modeling, and hair rigging for a graceful vision."
+},
+"CON-0262": {
+"id": "CON-0262",
+"role": "BIG",
+"shots": [
+"TR010",
+"TR015"
+],
+"why": "It dictates the specific rack-focus grammar and shallow depth-of-field used for the archery precision trials."
+},
+"CON-0263": {
+"id": "CON-0263",
+"role": "SMALL",
+"shots": [
+"TR001",
+"TR004",
+"TR023",
+"TR050",
+"TR053"
+],
+"why": "It provides the high-contrast graphic ink-wash style and selective golden luminescence for impact frames and the cold open."
+},
+"CON-0264": {
+"id": "CON-0264",
+"role": "SMALL",
+"shots": [
+"TR042",
+"TR069"
+],
+"why": "It applies the astronomical nebula-core lighting and galactic portal textures to the high-concept cosmic events."
+},
+"CON-0265": {
+"id": "CON-0265",
+"role": "BIG",
+"shots": [
+"TR011",
+"TR028"
+],
+"why": "It establishes the low-angle monumental hero framing and specular armor highlights for the primary antagonists."
+},
+"CON-0266": {
+"id": "CON-0266",
+"role": "BIG",
+"shots": [
+"TR041"
+],
+"why": "It provides the specific reverse-shot blocking that keeps the chariot grounded in silhouette against the divine manifestation."
+},
+"CON-0267": {
+"id": "CON-0267",
+"role": "BIG",
+"shots": [
+"TR108"
+],
+"why": "(pass 2, new shot TR108 mixes 4 studies) Combines monster pre-vis, cavernous lighting, and Bhima's scale to create a dark-fantasy encounter."
+},
+"CON-0268": {
+"id": "CON-0268",
+"role": "SMALL",
+"shots": [
+"TR014",
+"TR021",
+"TR029"
+],
+"why": "It provides the bioluminescent outline lighting and translucent spectral layering for divine manifestations and astra invocations."
+},
+"CON-0269": {
+"id": "CON-0269",
+"role": "BIG",
+"shots": [
+"TR020",
+"TR027",
+"TR029"
+],
+"why": "It defines the strict one-point central axial perspective and floor reflections for the Hastinapur court confrontations."
+},
+"CON-0270": {
+"id": "CON-0270",
+"role": "BIG",
+"shots": [
+"TR108"
+],
+"why": "(pass 2, new shot TR108 mixes 4 studies) Combines monster pre-vis, cavernous lighting, and Bhima's scale to create a dark-fantasy encounter."
+},
+"CON-0271": {
+"id": "CON-0271",
+"role": "SMALL",
+"shots": [
+"TR006",
+"TR025",
+"TR033",
+"TR048"
+],
+"why": "This study provides a 2.5D projection-mapped aesthetic for stylized environment overviews and tactical maps."
+},
+"CON-0272": {
+"id": "CON-0272",
+"role": "BIG",
+"shots": [
+"TR011",
+"TR040",
+"TR074"
+],
+"why": "It defines the heroic Renaissance oil-painting aesthetic for the ornate gold armor and chariot craftsmanship."
+},
+"CON-0273": {
+"id": "CON-0273",
+"role": "BIG",
+"shots": [
+"TR044"
+],
+"why": "It provides the staging blueprint for high-kinetic cavalry charges and volumetric forest battle lighting."
+},
+"CON-0274": {
+"id": "CON-0274",
+"role": "SMALL",
+"shots": [
+"TR001",
+"TR009",
+"TR030"
+],
+"why": "It offers a traditional shadow-puppet aesthetic for stylized narration or memory sequences."
+},
+"CON-0275": {
+"id": "CON-0275",
+"role": "SMALL",
+"shots": [
+"TR006",
+"TR016",
+"TR026"
+],
+"why": "It provides the VFX pipeline for extending real mountain plates into monumental stone fortresses."
+},
+"CON-0276": {
+"id": "CON-0276",
+"role": "SMALL",
+"shots": [
+"TR022",
+"TR049",
+"TR056"
+],
+"why": "It serves as a reference for high-speed, weight-heavy martial arts choreography and camera-whip pacing."
+},
+"CON-0277": {
+"id": "CON-0277",
+"role": "SMALL",
+"shots": [
+"TR023",
+"TR050",
+"TR056"
+],
+"why": "It defines the kinetic weight and timing for heavy mace impacts and warrior silhouettes."
+},
+"CON-0278": {
+"id": "CON-0278",
+"role": "SMALL",
+"shots": [
+"TR009",
+"TR030",
+"TR032"
+],
+"why": "It provides a high-velocity river-skimming camera technique for divine movement and water-surface energy."
+},
+"CON-0279": {
+"id": "CON-0279",
+"role": "BIG",
+"shots": [
+"TR106"
+],
+"why": "(pass 2, new shot TR106 mixes 4 studies) Mixes divine serpent imagery with mocap dance, lotus modeling, and hair rigging for a graceful vision."
+},
+"CON-0280": {
+"id": "CON-0280",
+"role": "BIG",
+"shots": [
+"TR055",
+"TR023",
+"TR051"
+],
+"why": "It establishes the gritty hand-inked look and rhythmic editing for Ashwatthama's night rampage."
+},
+"CON-0281": {
+"id": "CON-0281",
+"role": "BIG",
+"shots": [
+"TR008",
+"TR018",
+"TR071"
+],
+"why": "It sets the intimate, warm candlelight aesthetic for the quiet palace chamber scenes."
+},
+"CON-0282": {
+"id": "CON-0282",
+"role": "BIG",
+"shots": [
+"TR107"
+],
+"why": "(pass 2, new shot TR107 mixes 4 studies) Blends maritime world-building with civic life and architectural relief textures for a lived-in city feel."
+},
+"CON-0283": {
+"id": "CON-0283",
+"role": "SMALL",
+"shots": [
+"TR001",
+"TR003",
+"TR029",
+"TR042"
+],
+"why": "It provides the conceptual reference for surreal anime-style camera-dive transitions into cosmic visions."
+},
+"CON-0284": {
+"id": "CON-0284",
+"role": "SMALL",
+"shots": [
+"TR045",
+"TR057",
+"TR058",
+"TR062"
+],
+"why": "It offers a high-kinetic 2D cel animation style for rapid-cut arrow volleys and combat impacts."
+},
+"CON-0285": {
+"id": "CON-0285",
+"role": "BIG",
+"shots": [
+"TR015",
+"TR020",
+"TR027",
+"TR033"
+],
+"why": "It provides the staging blueprint for organized ensemble group shots and character layering in the royal courts."
+},
+"CON-0286": {
+"id": "CON-0286",
+"role": "SMALL",
+"shots": [
+"TR016",
+"TR020",
+"TR027",
+"TR048"
+],
+"why": "It uses a graybox-to-AI pipeline to maintain architectural scale and geometry for massive recurring setpieces."
+},
+"CON-0287": {
+"id": "CON-0287",
+"role": "BIG",
+"shots": [
+"TR001",
+"TR014",
+"TR042",
+"TR069"
+],
+"why": "It defines the handcrafted 2D-on-3D look for the mythic cosmic sequences and divine origins."
+},
+"CON-0288": {
+"id": "CON-0288",
+"role": "BIG",
+"shots": [
+"TR051",
+"TR060",
+"TR068"
+],
+"why": "It provides the high-contrast dark fantasy aesthetic and volumetric ember VFX for nocturnal demon-scale reveals."
+},
+"CON-0289": {
+"id": "CON-0289",
+"role": "SMALL",
+"shots": [
+"TR006",
+"TR016",
+"TR020"
+],
+"why": "It serves as a macro-texture reference for the sun-baked ancient stone and architectural relief of the palaces."
+},
+"CON-0290": {
+"id": "CON-0290",
+"role": "SMALL",
+"shots": [
+"TR002",
+"TR029",
+"TR033",
+"TR042"
+],
+"why": "It provides the visual template for mythic scale contrast and dramatic divine chiaroscuro lighting."
+},
+"CON-0291": {
+"id": "CON-0291",
+"role": "SMALL",
+"shots": [
+"TR029",
+"TR054",
+"TR069"
+],
+"why": "It provides a lighting reference for a single narrow shaft of divine light cutting through dust or smoke."
+},
+"CON-0292": {
+"id": "CON-0292",
+"role": "SMALL",
+"shots": [
+"TR002",
+"TR033",
+"TR068",
+"TR072"
+],
+"why": "It serves as a pacing and tonal reference for vast empty horizons and dust-cloud negative space between war beats."
+},
+"CON-0293": {
+"id": "CON-0293",
+"role": "SMALL",
+"shots": [
+"TR008",
+"TR018",
+"TR055"
+],
+"why": "It applies warm oil-lamp halation and organic 16mm grain to intimate nocturnal interiors."
+},
+"CON-0294": {
+"id": "CON-0294",
+"role": "BIG",
+"shots": [
+"TR006",
+"TR026"
+],
+"why": "It provides a blueprint for establishing shots of sprawling riverine cities and lone travelers on cliffs."
+},
+"CON-0295": {
+"id": "CON-0295",
+"role": "BIG",
+"shots": [
+"TR025",
+"TR026"
+],
+"why": "It acts as a topography reference for geological scale and sacred hill-top grandeur during forest exile."
+},
+"CON-0296": {
+"id": "CON-0296",
+"role": "BIG",
+"shots": [
+"TR107"
+],
+"why": "(pass 2, new shot TR107 mixes 4 studies) Blends maritime world-building with civic life and architectural relief textures for a lived-in city feel."
+},
+"CON-0297": {
+"id": "CON-0297",
+"role": "BIG",
+"shots": [
+"TR109"
+],
+"why": "(pass 2, new shot TR109 mixes 4 studies) Uses Astra physics explainers and graphic-novel styling against celestial mountain environments."
+},
+"CON-0298": {
+"id": "CON-0298",
+"role": "SMALL",
+"shots": [
+"TR051",
+"TR055",
+"TR071"
+],
+"why": "It teaches how to balance cool moonlight with warm torch bounce instead of flat blue washes."
+},
+"CON-0299": {
+"id": "CON-0299",
+"role": "BIG",
+"shots": [
+"TR049"
+],
+"why": "It defines the composition of placing the circular chariot wheel against a smoky backlit sun halo for a heroic last stand."
+},
+"CON-0300": {
+"id": "CON-0300",
+"role": "SMALL",
+"shots": [
+"TR031",
+"TR052",
+"TR066"
+],
+"why": "It provides a lighting cue for localized emissive glows during the use or transmission of divine weapons."
+},
+"CON-0301": {
+"id": "CON-0301",
+"role": "SMALL",
+"shots": [
+"TR017",
+"TR019",
+"TR028"
+],
+"why": "It uses muted overcast close-ups and shallow depth of field to convey grounded psychological menace."
+},
+"CON-0302": {
+"id": "CON-0302",
+"role": "SMALL",
+"shots": [
+"TR033",
+"TR044",
+"TR048"
+],
+"why": "It uses color contrast to keep the hero distinct from the dusty bronze-crimson mass of the infantry."
+},
+"CON-0303": {
+"id": "CON-0303",
+"role": "BIG",
+"shots": [
+"TR011",
+"TR012",
+"TR031"
+],
+"why": "It serves as the specific craft reference for Karna's sunburst filigree crown and crimson-gold shoulder plates."
+},
+"CON-0304": {
+"id": "CON-0304",
+"role": "BIG",
+"shots": [
+"TR011"
+],
+"why": "It uses the luminous golden bow curve to frame the warrior's face for a mythic introduction."
+},
+"CON-0305": {
+"id": "CON-0305",
+"role": "SMALL",
+"shots": [
+"TR009",
+"TR025",
+"TR032"
+],
+"why": "It separates characters from the background by keeping skin tones warm against a cool-cyan misty haze."
+},
+"CON-0306": {
+"id": "CON-0306",
+"role": "BIG",
+"shots": [
+"TR009"
+],
+"why": "It combines a top-down shot of the drifting basket with a reflection in the water for a poetic origin beat."
+},
+"CON-0307": {
+"id": "CON-0307",
+"role": "SMALL",
+"shots": [
+"TR044"
+],
+"why": "It suggests shooting low into backlit dust behind galloping mounts to sell speed and power."
+},
+"CON-0308": {
+"id": "CON-0308",
+"role": "BIG",
+"shots": [
+"TR020",
+"TR027"
+],
+"why": "It suggests intercutting tight weathered-elder close-ups against cool darkened crowd bokeh for court drama."
+},
+"CON-0309": {
+"id": "CON-0309",
+"role": "BIG",
+"shots": [
+"TR005",
+"TR064",
+"TR072"
+],
+"why": "It emphasizes staying locked in an unblinking extreme close-up to convey deep grief and silent compassion."
+},
+"CON-0310": {
+"id": "CON-0310",
+"role": "SMALL",
+"shots": [
+"TR008",
+"TR019",
+"TR055"
+],
+"why": "It allows the chamber to fall into deep shadow with only metallic specular glints on crowns and jewelry visible."
+},
+"CON-0311": {
+"id": "CON-0311",
+"role": "BIG",
+"shots": [
+"TR015"
+],
+"why": "It provides the specific layered fabric and gold embroidery textures for the royal suitors at the Swayamvara."
+},
+"CON-0312": {
+"id": "CON-0312",
+"role": "BIG",
+"shots": [
+"TR026",
+"TR055"
+],
+"why": "It defines the low-angle rear heroic silhouette and flickering torchlight for spiritual penance and nocturnal invocations."
+},
+"CON-0313": {
+"id": "CON-0313",
+"role": "BIG",
+"shots": [
+"TR011",
+"TR015"
+],
+"why": "It establishes the specific upward eyeline tension and low-angle framing for the archer's fixed gaze on the overhead target."
+},
+"CON-0314": {
+"id": "CON-0314",
+"role": "BIG",
+"shots": [
+"TR103"
+],
+"why": "(pass 2) Uses the natural forest lighting and tilak design for the close-up of Vyasa."
+},
+"CON-0315": {
+"id": "CON-0315",
+"role": "SMALL",
+"shots": [
+"TR011",
+"TR030",
+"TR031",
+"TR057",
+"TR065",
+"TR066"
+],
+"why": "It applies a specific color-coded visual motif of cool slate for Arjuna and molten gold for Karna to highlight their fraternal duality."
+},
+"CON-0316": {
+"id": "CON-0316",
+"role": "SMALL",
+"shots": [
+"TR006",
+"TR007",
+"TR009",
+"TR014",
+"TR070"
+],
+"why": "It provides a tactile dry-pastel and oil-chalk aesthetic for the more poetic and sacred moments of the bloodline."
+},
+"CON-0317": {
+"id": "CON-0317",
+"role": "SMALL",
+"shots": [
+"TR017",
+"TR018",
+"TR019",
+"TR020",
+"TR028"
+],
+"why": "It uses dramatic split lighting to drop half of the characters' faces into shadow to signal moral compromise during the dice game."
+},
+"CON-0318": {
+"id": "CON-0318",
+"role": "BIG",
+"shots": [
+"TR002"
+],
+"why": "It dictates the atmospheric drone minimalism and volumetric fog pierced by pinpoint orange flames for the pre-dawn battlefield."
+},
+"CON-0319": {
+"id": "CON-0319",
+"role": "BIG",
+"shots": [
+"TR008",
+"TR016"
+],
+"why": "It provides the specific architectural detail of perforated sandstone jali screens and crimson bolsters for the royal council chambers."
+},
+"CON-0320": {
+"id": "CON-0320",
+"role": "BIG",
+"shots": [
+"TR030",
+"TR041"
+],
+"why": "It establishes the color-coding blueprint of cool indigo moonlight against warm antique gold for intimate pre-war dialogue."
+},
+"CON-0321": {
+"id": "CON-0321",
+"role": "SMALL",
+"shots": [
+"TR006",
+"TR016",
+"TR020",
+"TR027"
+],
+"why": "It applies a smooth continuous orbital dolly pull-back through stone colonnades to establish historical grandeur."
+},
+"CON-0322": {
+"id": "CON-0322",
+"role": "SMALL",
+"shots": [
+"TR010",
+"TR015",
+"TR040",
+"TR062",
+"TR074"
+],
+"why": "It uses fast whip-pans and extreme eye close-ups to convey effortless martial mastery and razor-sharp focus."
+},
+"CON-0323": {
+"id": "CON-0323",
+"role": "SMALL",
+"shots": [
+"TR033",
+"TR034",
+"TR035",
+"TR041",
+"TR042"
+],
+"why": "It defines the progression from extreme wide army shots to billowing banners and finally the divine reveal of Krishna."
+},
+"CON-0324": {
+"id": "CON-0324",
+"role": "SMALL",
+"shots": [
+"TR076",
+"TR077",
+"TR078"
+],
+"why": "It provides the graphic cel-lighting and kinetic typography style for the final title cards and character introductions."
+},
+"CON-0325": {
+"id": "CON-0325",
+"role": "BIG",
+"shots": [
+"TR025"
+],
+"why": "It shapes the look of the colossal trees and dappled forest sunlight for the Pandavas' exile into the Vana Parva."
+},
+"CON-0326": {
+"id": "CON-0326",
+"role": "SMALL",
+"shots": [
+"TR052",
+"TR057",
+"TR059",
+"TR060",
+"TR066",
+"TR067"
+],
+"why": "It contributes the snappy pans and extreme optical zooms used during high-intensity aerial weapon exchanges."
+},
+"CON-0327": {
+"id": "CON-0327",
+"role": "BIG",
+"shots": [
+"TR109"
+],
+"why": "(pass 2, new shot TR109 mixes 4 studies) Uses Astra physics explainers and graphic-novel styling against celestial mountain environments."
+},
+"CON-0328": {
+"id": "CON-0328",
+"role": "BIG",
+"shots": [
+"TR022",
+"TR056"
+],
+"why": "It provides the visceral kinetic momentum and Dutch-angle blocking for Bhima's heavy mace combat."
+},
+"CON-0329": {
+"id": "CON-0329",
+"role": "BIG",
+"shots": [
+"TR030",
+"TR070"
+],
+"why": "It stages the quiet character warmth and flickering orange key light for the emotional dialogue scenes at dusk or night."
+},
+"CON-0330": {
+"id": "CON-0330",
+"role": "SMALL",
+"shots": [
+"TR051",
+"TR052",
+"TR053",
+"TR055"
+],
+"why": "It applies the neon emissive lighting and X-ray flash frames to the night battle sequences involving Ghatotkacha and Karna."
+},
+"CON-0331": {
+"id": "CON-0331",
+"role": "SMALL",
+"shots": [
+"TR025"
+],
+"why": "It provides a multi-panel parallax style for environmental forest mood boards."
+},
+"CON-0332": {
+"id": "CON-0332",
+"role": "BIG",
+"shots": [
+"TR022",
+"TR056"
+],
+"why": "It defines the timing and radial crack physics for Bhima's heavy mace impacts."
+},
+"CON-0333": {
+"id": "CON-0333",
+"role": "SMALL",
+"shots": [
+"TR056"
+],
+"why": "(pass 2) Applies the weight-shift mechanics to the heavy impact of the maces."
+},
+"CON-0334": {
+"id": "CON-0334",
+"role": "SMALL",
+"shots": [
+"TR021",
+"TR029",
+"TR042"
+],
+"why": "It offers a layered Grease Pencil method for stylized 2D fire and mantra overlays in divine visions."
+},
+"CON-0335": {
+"id": "CON-0335",
+"role": "SMALL",
+"shots": [
+"TR006",
+"TR016"
+],
+"why": "It provides lighting benchmarks for sunlit architectural corridors and emerald water reflections."
+},
+"CON-0336": {
+"id": "CON-0336",
+"role": "SMALL",
+"shots": [
+"TR033"
+],
+"why": "(pass 2) Uses the clay-shaded breakdown method to manage the massive crowd simulation of the two armies."
+},
+"CON-0337": {
+"id": "CON-0337",
+"role": "BIG",
+"shots": [
+"TR016",
+"TR026",
+"TR055"
+],
+"why": "It shapes the disorienting optical-illusion corridors of the Maya Sabha and Ashwatthama's ritual temple scenes."
+},
+"CON-0338": {
+"id": "CON-0338",
+"role": "SMALL",
+"shots": [
+"ALL"
+],
+"why": "It serves as a global benchmark for atmospheric mist, volumetric god-rays, and biome-specific lighting."
+},
+"CON-0339": {
+"id": "CON-0339",
+"role": "BIG",
+"shots": [
+"TR006",
+"TR011",
+"TR027"
+],
+"why": "It dictates the scale-blocking and golden-hour color scripts for the monumental palace stairs and hero arrivals."
+},
+"CON-0340": {
+"id": "CON-0340",
+"role": "SMALL",
+"shots": [
+"TR006",
+"TR008",
+"TR012"
+],
+"why": "It provides the palette and texture reference for the painterly NPR frescoes on the palace walls."
+},
+"CON-0341": {
+"id": "CON-0341",
+"role": "SMALL",
+"shots": [
+"TR020"
+],
+"why": "(pass 2) Uses the clay-to-final progression to build the complex geometry of the royal assembly hall."
+},
+"CON-0342": {
+"id": "CON-0342",
+"role": "SMALL",
+"shots": [
+"TR042",
+"TR060",
+"TR069"
+],
+"why": "It provides a scale and lighting transition reference for divine descents through massive monsoon cloud towers."
+},
+"CON-0343": {
+"id": "CON-0343",
+"role": "SMALL",
+"shots": [
+"TR056",
+"TR067",
+"TR075"
+],
+"why": "It inspires the planar shockwave fracturing and emissive cyan/white seams for divine weapon impacts."
+},
+"CON-0344": {
+"id": "CON-0344",
+"role": "BIG",
+"shots": [
+"TR020",
+"TR027",
+"TR046"
+],
+"why": "It defines the symmetrical framing and solemn royal guard staging for palace corridor arrivals."
+},
+"CON-0345": {
+"id": "CON-0345",
+"role": "SMALL",
+"shots": [
+"TR009",
+"TR030",
+"TR032"
+],
+"why": "It offers dynamic camera-tracking and river-spray physics for sequences near the Yamuna river."
+},
+"CON-0346": {
+"id": "CON-0346",
+"role": "BIG",
+"shots": [
+"TR106"
+],
+"why": "(pass 2, new shot TR106 mixes 4 studies) Mixes divine serpent imagery with mocap dance, lotus modeling, and hair rigging for a graceful vision."
+},
+"CON-0347": {
+"id": "CON-0347",
+"role": "BIG",
+"shots": [
+"TR010",
+"TR064",
+"TR066"
+],
+"why": "It provides the shot-progression template for eye-ignition power-ups and divine weapon awakening."
+},
+"CON-0348": {
+"id": "CON-0348",
+"role": "SMALL",
+"shots": [
+"TR002",
+"TR051",
+"TR055",
+"TR071"
+],
+"why": "It provides a high-contrast lighting reference for night battles lit by fire and magical glows."
+},
+"CON-0349": {
+"id": "CON-0349",
+"role": "BIG",
+"shots": [
+"TR044",
+"TR049",
+"TR056"
+],
+"why": "It serves as the kinetic blueprint for fast melee duels and mace-clash momentum."
+},
+"CON-0350": {
+"id": "CON-0350",
+"role": "SMALL",
+"shots": [
+"ALL"
+],
+"why": "It guides the overall trailer pacing and the color-script contrast between palace warmth and battlefield menace."
+},
+"CON-0351": {
+"id": "CON-0351",
+"role": "SMALL",
+"shots": [
+"TR001",
+"TR006",
+"TR014",
+"TR029",
+"TR042",
+"TR076"
+],
+"why": "It provides the specific technique for transitioning from stylized line-art or painted worlds into high-fidelity divine reveals using symmetrical framing and iris wipes."
+},
+"CON-0352": {
+"id": "CON-0352",
+"role": "BIG",
+"shots": [
+"TR031",
+"TR052",
+"TR057",
+"TR066"
+],
+"why": "It defines the staging and visual logic for characters absorbing or releasing divine energy through high-contrast bioluminescence and volumetric smoke."
+},
+"CON-0353": {
+"id": "CON-0353",
+"role": "BIG",
+"shots": [
+"TR040",
+"TR041",
+"TR064"
+],
+"why": "It maps the specific lighting transition from claustrophobic shadow and red vignettes to luminous white clarity during Arjuna's moment of despair."
+},
+"CON-0354": {
+"id": "CON-0354",
+"role": "SMALL",
+"shots": [
+"TR006",
+"TR008",
+"TR016",
+"TR020",
+"TR027",
+"TR029"
+],
+"why": "It provides the material and lighting reference for weathered sandstone textures and sacred stepwell reflections in the palace environments."
+},
+"CON-0355": {
+"id": "CON-0355",
+"role": "SMALL",
+"shots": [
+"TR025",
+"TR030",
+"TR032",
+"TR070"
+],
+"why": "It dictates the aerial drone movement and soft emerald lighting used to establish the scale and mood of the forest exile and riverbank scenes."
+},
+"CON-0356": {
+"id": "CON-0356",
+"role": "BIG",
+"shots": [
+"TR029",
+"TR042"
+],
+"why": "It provides the exact storyboard pacing and vertical camera pullback required to reveal the colossal scale of the divine cosmic form."
+},
+"CON-0357": {
+"id": "CON-0357",
+"role": "SMALL",
+"shots": [
+"TR007",
+"TR009",
+"TR030",
+"TR032",
+"TR070",
+"TR072"
+],
+"why": "It establishes the filmic olive-gold palette and volumetric god-ray lighting for the sacred river and pilgrimage locations."
+},
+"CON-0358": {
+"id": "CON-0358",
+"role": "BIG",
+"shots": [
+"TR008",
+"TR013",
+"TR019",
+"TR028"
+],
+"why": "It focuses on the micro-expressions and high-contrast lighting needed for the intense close-up monologues of the royal elders."
+},
+"CON-0359": {
+"id": "CON-0359",
+"role": "BIG",
+"shots": [
+"TR056",
+"TR063",
+"TR065",
+"TR066"
+],
+"why": "It provides the staging for mythic duels flanked by silent armies, utilizing low-angle tracking and rain-parting shockwaves."
+},
+"CON-0360": {
+"id": "CON-0360",
+"role": "BIG",
+"shots": [
+"TR010",
+"TR015",
+"TR022",
+"TR049"
+],
+"why": "It defines the kinetic energy and punch-smear timing for the martial training and mace combat sequences."
+},
+"CON-0361": {
+"id": "CON-0361",
+"role": "SMALL",
+"shots": [
+"TR041",
+"TR042",
+"TR057",
+"TR066"
+],
+"why": "It provides the visual pacing for cutting between calm spiritual guidance and the sudden, blinding awakening of divine weapons."
+},
+"CON-0362": {
+"id": "CON-0362",
+"role": "BIG",
+"shots": [
+"TR026"
+],
+"why": "It maps the camera blocking for a lone hero's arduous ascent through vertical environments and atmospheric ruins."
+},
+"CON-0363": {
+"id": "CON-0363",
+"role": "BIG",
+"shots": [
+"TR008",
+"TR017",
+"TR019",
+"TR071"
+],
+"why": "It sets the specific character-driven pacing and traditional costume details for the scenes of betrayal and royal grief."
+},
+"CON-0364": {
+"id": "CON-0364",
+"role": "SMALL",
+"shots": [
+"TR044"
+],
+"why": "(pass 2) Uses the UE5 Sequencer workflow to block the kinetic camera paths of the charging chariots."
+},
+"CON-0365": {
+"id": "CON-0365",
+"role": "SMALL",
+"shots": [
+"TR077"
+],
+"why": "(pass 2) References the creator layout for the placement of technical credits on the final card."
+},
+"CON-0366": {
+"id": "CON-0366",
+"role": "SMALL",
+"shots": [
+"ALL"
+],
+"why": "It serves as the global master reference for Krishna's blue skin shader, saffron silk textures, and divine emissive glow."
+},
+"CON-0367": {
+"id": "CON-0367",
+"role": "SMALL",
+"shots": [
+"TR003",
+"TR005",
+"TR035",
+"TR072"
+],
+"why": "It provides the authentic iridescent shading for the peacock feather and the misty forest depth for Krishna's character shots."
+},
+"CON-0368": {
+"id": "CON-0368",
+"role": "BIG",
+"shots": [
+"TR107"
+],
+"why": "(pass 2, new shot TR107 mixes 4 studies) Blends maritime world-building with civic life and architectural relief textures for a lived-in city feel."
+},
+"CON-0369": {
+"id": "CON-0369",
+"role": "BIG",
+"shots": [
+"TR011",
+"TR012"
+],
+"why": "It provides the specific staging for the blinding gate reveal and the high-adrenaline aerial spectacle of the tournament arena."
+},
+"CON-0370": {
+"id": "CON-0370",
+"role": "SMALL",
+"shots": [
+"TR004",
+"TR023",
+"TR043",
+"TR050",
+"TR053",
+"TR067",
+"TR075"
+],
+"why": "It provides the technique for using whip-blurs and elemental match-cuts to transition between high-impact action beats."
+},
+"CON-0371": {
+"id": "CON-0371",
+"role": "BIG",
+"shots": [
+"TR051",
+"TR055"
+],
+"why": "It provides the specific chiaroscuro lighting and volumetric fog for the night-warfare sequences involving Ghatotkacha and Ashwatthama."
+},
+"CON-0372": {
+"id": "CON-0372",
+"role": "BIG",
+"shots": [
+"TR025",
+"TR026"
+],
+"why": "It defines the grounded, epic visual style for the mythic exile and Himalayan ascetic journeys using elevated aerial drone angles."
+},
+"CON-0373": {
+"id": "CON-0373",
+"role": "SMALL",
+"shots": [
+"TR009",
+"TR014",
+"TR015",
+"TR070"
+],
+"why": "It provides the warm golden-amber lighting and macro detail close-ups for tender, mythic moments like the Swayamvara."
+},
+"CON-0374": {
+"id": "CON-0374",
+"role": "BIG",
+"shots": [
+"TR010",
+"TR031",
+"TR066"
+],
+"why": "It serves as a blueprint for bow-draw close-ups and dual-temperature night lighting during divine weapon invocations."
+},
+"CON-0375": {
+"id": "CON-0375",
+"role": "SMALL",
+"shots": [
+"TR001"
+],
+"why": "(pass 2) Uses the pre-production mind-map logic to animate the unfolding geometry of the Sri Yantra."
+},
+"CON-0376": {
+"id": "CON-0376",
+"role": "BIG",
+"shots": [
+"TR057",
+"TR062",
+"TR067"
+],
+"why": "It defines the choreography for divine duels using X-blade eye close-ups and high-contrast emissive rim lighting."
+},
+"CON-0377": {
+"id": "CON-0377",
+"role": "BIG",
+"shots": [
+"TR022",
+"TR049",
+"TR056"
+],
+"why": "It provides the visual template for heavy weapon impacts, circular shockwaves, and intense sunset rim lighting."
+},
+"CON-0378": {
+"id": "CON-0378",
+"role": "BIG",
+"shots": [
+"TR108"
+],
+"why": "(pass 2, new shot TR108 mixes 4 studies) Combines monster pre-vis, cavernous lighting, and Bhima's scale to create a dark-fantasy encounter."
+},
+"CON-0379": {
+"id": "CON-0379",
+"role": "BIG",
+"shots": [
+"TR017",
+"TR019",
+"TR064"
+],
+"why": "It provides the 2D pre-vis style for psychological tension and extreme eye-focus transitions during the dice game and duels."
+},
+"CON-0380": {
+"id": "CON-0380",
+"role": "SMALL",
+"shots": [
+"TR049"
+],
+"why": "(pass 2) Applies the 1-vs-many combat blocking to Abhimanyu's last stand against the circle of warriors."
+},
+"CON-0381": {
+"id": "CON-0381",
+"role": "SMALL",
+"shots": [
+"TR022",
+"TR049",
+"TR056"
+],
+"why": "It provides the motion reference for heavy weapon drag and anticipation timing for mace-wielding characters."
+},
+"CON-0382": {
+"id": "CON-0382",
+"role": "BIG",
+"shots": [
+"TR016",
+"TR029",
+"TR042"
+],
+"why": "It defines the look-dev for surreal illusions and monumental cosmic-scale visions using bright sun flares and organic morphing."
+},
+"CON-0383": {
+"id": "CON-0383",
+"role": "SMALL",
+"shots": [
+"TR006",
+"TR025",
+"TR026",
+"TR033"
+],
+"why": "It offers dynamic FPV and drone-style camera movements to emphasize the planetary scale of the journey."
+},
+"CON-0384": {
+"id": "CON-0384",
+"role": "BIG",
+"shots": [
+"TR006",
+"TR025"
+],
+"why": "It provides the technique for framing massive celestial objects behind foreground architecture to show scale."
+},
+"CON-0385": {
+"id": "CON-0385",
+"role": "BIG",
+"shots": [
+"TR008",
+"TR012",
+"TR020",
+"TR027"
+],
+"why": "It pairs character introductions with Sanskrit scripture using warm candlelight and slow parallax drifts."
+},
+"CON-0386": {
+"id": "CON-0386",
+"role": "SMALL",
+"shots": [
+"ALL"
+],
+"why": "It serves as the global environment look-dev rule for architectural grandeur and dramatic mood shifts through lighting."
+},
+"CON-0387": {
+"id": "CON-0387",
+"role": "SMALL",
+"shots": [
+"TR011",
+"TR016",
+"TR031",
+"TR069"
+],
+"why": "It provides the shader reference for white marble and gleaming gold metallic surfaces in celestial settings."
+},
+"CON-0388": {
+"id": "CON-0388",
+"role": "SMALL",
+"shots": [
+"ALL"
+],
+"why": "It establishes the core workflow for validating shot readability through black-and-white value checks before color grading."
+},
+"CON-0389": {
+"id": "CON-0389",
+"role": "SMALL",
+"shots": [
+"TR001",
+"TR016",
+"TR021",
+"TR048"
+],
+"why": "It provides the visual motif for kaleidoscopic reflections and symmetrical tunnel POVs for mystical sequences."
+},
+"CON-0390": {
+"id": "CON-0390",
+"role": "BIG",
+"shots": [
+"TR106"
+],
+"why": "(pass 2, new shot TR106 mixes 4 studies) Mixes divine serpent imagery with mocap dance, lotus modeling, and hair rigging for a graceful vision."
+},
+"CON-0391": {
+"id": "CON-0391",
+"role": "BIG",
+"shots": [
+"TR001",
+"TR076"
+],
+"why": "It defines the tactile granite texture and geometric precision for the Sri Yantra and stone-carved title elements."
+},
+"CON-0392": {
+"id": "CON-0392",
+"role": "BIG",
+"shots": [
+"TR026"
+],
+"why": "It provides the authentic high-altitude scale and jagged ridge geography for Arjuna's Himalayan penance scene."
+}
+}

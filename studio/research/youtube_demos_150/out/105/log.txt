@@ -1,0 +1,93 @@
+00:04.375  blend            | Read blend: "C:\Users\dharm\MahabharatBuild\youtube_demos\fixtures\fx_hero.blend"
+RLSP: enter __init__
+RLSP: exit __init__
+LOADED UPDATER!
+Error: LZ4 module didn't load. Unsupported OS or Python version!
+Traceback (most recent call last):
+  File "C:\Users\dharm\AppData\Roaming\Blender Foundation\Blender\5.3\scripts\addons\rokoko-studio-live-blender-1-4-4\core\login_manager.py", line 27, in <module>
+    import boto3
+ModuleNotFoundError: No module named 'boto3'
+
+
+### Loading Rokoko Studio Live for Blender...
+### Loaded Rokoko Studio Live for Blender successfully!
+
+[b53_compat] compositor property aliases installed
+C:\Users\dharm\MahabharatBuild\youtube_demos\src\demos\105_pinned_cloth_layers\pinned_cloth_layers.py:87: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  mat = bpy.data.materials.new("DEMO105_haze_mat"); mat.use_nodes = True
+C:\Users\dharm\MahabharatBuild\youtube_demos\src\demos\105_pinned_cloth_layers\pinned_cloth_layers.py:12: DeprecationWarning: 'Scene.compositing_node_group' is expected to be removed in Blender 6.0
+  if hasattr(sc, "compositing_node_group"):
+C:\Users\dharm\MahabharatBuild\youtube_demos\src\demos\105_pinned_cloth_layers\pinned_cloth_layers.py:15: DeprecationWarning: 'Scene.compositing_node_group' is expected to be removed in Blender 6.0
+  sc.compositing_node_group = t
+00:38.422  render           | Saved: 'C:\Users\dharm\MahabharatBuild\youtube_demos\out\105\krishna_0001.png'
+00:39.375  render           | Saved: 'C:\Users\dharm\MahabharatBuild\youtube_demos\out\105\krishna_0002.png'
+00:40.281  render           | Saved: 'C:\Users\dharm\MahabharatBuild\youtube_demos\out\105\krishna_0003.png'
+00:41.172  render           | Saved: 'C:\Users\dharm\MahabharatBuild\youtube_demos\out\105\krishna_0004.png'
+00:42.047  render           | Saved: 'C:\Users\dharm\MahabharatBuild\youtube_demos\out\105\krishna_0005.png'
+00:43.203  render           | Saved: 'C:\Users\dharm\MahabharatBuild\youtube_demos\out\105\krishna_0006.png'
+00:44.109  render           | Saved: 'C:\Users\dharm\MahabharatBuild\youtube_demos\out\105\krishna_0007.png'
+00:45.094  render           | Saved: 'C:\Users\dharm\MahabharatBuild\youtube_demos\out\105\krishna_0008.png'
+00:46.016  render           | Saved: 'C:\Users\dharm\MahabharatBuild\youtube_demos\out\105\krishna_0009.png'
+00:46.891  render           | Saved: 'C:\Users\dharm\MahabharatBuild\youtube_demos\out\105\krishna_0010.png'
+00:47.797  render           | Saved: 'C:\Users\dharm\MahabharatBuild\youtube_demos\out\105\krishna_0011.png'
+00:48.687  render           | Saved: 'C:\Users\dharm\MahabharatBuild\youtube_demos\out\105\krishna_0012.png'
+00:49.641  render           | Saved: 'C:\Users\dharm\MahabharatBuild\youtube_demos\out\105\krishna_0013.png'
+00:50.531  render           | Saved: 'C:\Users\dharm\MahabharatBuild\youtube_demos\out\105\krishna_0014.png'
+00:51.422  render           | Saved: 'C:\Users\dharm\MahabharatBuild\youtube_demos\out\105\krishna_0015.png'
+00:52.328  render           | Saved: 'C:\Users\dharm\MahabharatBuild\youtube_demos\out\105\krishna_0016.png'
+00:53.234  render           | Saved: 'C:\Users\dharm\MahabharatBuild\youtube_demos\out\105\krishna_0017.png'
+00:54.156  render           | Saved: 'C:\Users\dharm\MahabharatBuild\youtube_demos\out\105\krishna_0018.png'
+00:55.062  render           | Saved: 'C:\Users\dharm\MahabharatBuild\youtube_demos\out\105\krishna_0019.png'
+00:55.953  render           | Saved: 'C:\Users\dharm\MahabharatBuild\youtube_demos\out\105\krishna_0020.png'
+00:56.828  render           | Saved: 'C:\Users\dharm\MahabharatBuild\youtube_demos\out\105\krishna_0021.png'
+00:57.734  render           | Saved: 'C:\Users\dharm\MahabharatBuild\youtube_demos\out\105\krishna_0022.png'
+00:58.594  render           | Saved: 'C:\Users\dharm\MahabharatBuild\youtube_demos\out\105\krishna_0023.png'
+00:59.500  render           | Saved: 'C:\Users\dharm\MahabharatBuild\youtube_demos\out\105\krishna_0024.png'
+[demo105] rig KRISHNA_rig, pin bone chest
+Info: Saved copy as "cloth.blend"
+[demo105] done
+Traceback (most recent call last):
+  File "C:\Program Files\Blender Foundation\Blender 5.3\5.3\scripts\modules\addon_utils.py", line 601, in disable
+    mod.unregister()
+    ~~~~~~~~~~~~~~^^
+  File "C:\Users\dharm\AppData\Roaming\Blender Foundation\Blender\5.3\scripts\addons\Expy-Kit-main\__init__.py", line 49, in unregister
+    ui.unregister_classes()
+    ~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\dharm\AppData\Roaming\Blender Foundation\Blender\5.3\scripts\addons\Expy-Kit-main\ui.py", line 1151, in unregister_classes
+    bpy.utils.unregister_class(VIEW3D_PT_EditArmPanel)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: unregister_class(...):, missing bl_rna attribute from '_RNAMeta' instance (may not be registered)
+Removed console handler from 0 loggers.
+### Unloading Rokoko Studio Live for Blender...
+### Unloaded Rokoko Studio Live for Blender successfully!
+
+Exception in module unregister(): 'C:\\Users\\dharm\\AppData\\Roaming\\Blender Foundation\\Blender\\5.3\\scripts\\addons\\Expy-Kit-main\\__init__.py'
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+scripts disabled for "C:\Users\dharm\MahabharatBuild\youtube_demos\fixtures\fx_hero.blend", skipping 'rig_ui.py'
+bake: frame 1 :: 24
+bake: frame 2 :: 24
+bake: frame 3 :: 24
+bake: frame 4 :: 24
+bake: frame 5 :: 24
+bake: frame 6 :: 24
+bake: frame 7 :: 24
+bake: frame 8 :: 24
+bake: frame 9 :: 24
+bake: frame 10 :: 24
+bake: frame 11 :: 24
+bake: frame 12 :: 24
+bake: frame 13 :: 24
+bake: frame 14 :: 24
+bake: frame 15 :: 24
+bake: frame 16 :: 24
+bake: frame 17 :: 24
+bake: frame 18 :: 24
+bake: frame 19 :: 24
+bake: frame 20 :: 24
+bake: frame 21 :: 24
+bake: frame 22 :: 24
+bake: frame 23 :: 24
+bake: frame 24 :: 24
+
+Blender quit
+EXIT 0

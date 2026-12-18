@@ -1,0 +1,20 @@
+S01: fade_from_black (18f), audio lead 24f, starts 1
+S02: cut (0f), audio lead 0f, starts 145
+S03: dissolve_through_gold (12f), audio lead 6f, starts 265
+S04: cut (0f), audio lead 8f, starts 433
+S05: cut (0f), audio lead 6f, starts 625
+S06: dip_to_white (8f), audio lead 0f, starts 745
+S07: cut (0f), audio lead 8f, starts 889
+S08: cut (0f), audio lead 0f, starts 1033
+S09: smash_cut (0f), audio lead 0f, starts 1153
+S10: cut (0f), audio lead 0f, starts 1297
+S11: cut (0f), audio lead 12f, starts 1441
+S12: match_dissolve (16f), audio lead 0f, starts 1585
+Info: Saved as "sc01_transitions.blend"
+edit saved: C:/Users/dharm/MahabharatBuild/youtube_demos/out/060/sc01_transitions.blend frames: 1728
+Info: Saved copy as "result.blend"
+YD_SAVED
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+EXIT 0

@@ -1,0 +1,15 @@
+S01 6.0s still inputs/stills\S01.png
+S02 5.0s still inputs/stills\S02.png
+S03 7.0s still inputs/stills\S03.png
+S04 8.0s still inputs/stills\S04.png
+S05 5.0s still inputs/stills\S05.png
+S06 6.0s MISSING -> black
+S07 6.0s MISSING -> black
+S08 5.0s MISSING -> black
+S09 6.0s MISSING -> black
+S10 6.0s MISSING -> black
+S11 6.0s MISSING -> black
+S12 6.0s MISSING -> black
+footage 72.0s, VO 20.0s, last hold extended 0.00s
+
+ffmpeg -y -loop 1 -t 6.0 -i inputs/stills\S01.png -loop 1 -t 5.0 -i inputs/stills\S02.png -loop 1 -t 7.0 -i inputs/stills\S03.png -loop 1 -t 8.0 -i inputs/stills\S04.png -loop 1 -t 5.0 -i inputs/stills\S05.png -f lavfi -t 6.0 -i color=black:s=1280x720:r=24 -f lavfi -t 6.0 -i color=black:s=1280x720:r=24 -f lavfi -t 5.0 -i color=black:s=1280x720:r=24 -f lavfi -t 6.0 -i color=black:s=1280x720:r=24 -f lavfi -t 6.0 -i color=black:s=1280x720:r=24 -f lavfi -t 6.0 -i color=black:s=1280x720:r=24 -f lavfi -t 6.0 -i color=black:s=1280x720:r=24 -i inputs/vo.wav -filter_complex [0:v]scale=1280:720:force_original_aspect_ratio=decrease,pad=1280:720:(ow-iw)/2:(oh-ih)/2,fps=24,setsar=1,trim=duration=6.0,setpts=PTS-STARTPTS[v0];[1:v]scale=1280:720:force_original_aspect_ratio=decrease,pad=1280:720:(ow-iw)/2:(oh-ih)/2,fps=24,setsar=1,trim=duration=5.0,setpts=PTS-STARTPTS[v1];[2:v]scale=1280:720:force_original_aspect_ratio=decrease,pad=1280:720:(ow-iw)/2:(oh-ih)/2,fps=24,setsar=1,trim=duration=7.0,setpts=PTS-STARTPTS[v2];[3:v]scale=1280:720:force_original_aspect_ratio=decrease,pad=1280:720:(ow-iw)/2:(oh-ih)/2,fps=24,setsar=1,trim=duration=8.0,setpts=PTS-STARTPTS[v3];[4:v]scale=1280:720:force_original_aspect_ratio=decrease,pad=1280:720:(ow-iw)/2:(oh-ih)/2,fps=24,setsar=1,trim=duration=5.0,setpts=PTS-STARTPTS[v4];[5:v]scale=1280:720:force_original_aspect_ratio=decrease,pad=1280:720:(ow-iw)/2:(oh-ih)/2,fps=24,setsar=1,trim=duration=6.0,setpts=PTS-STARTPTS[v5];[6:v]scale=1280:720:force_original_aspect_ratio=decrease,pad=1280:720:(ow-iw)/2:(oh-ih)/2,fps=24,setsar=1,trim=duration=6.0,setpts=PTS-STARTPTS[v6];[7:v]scale=1280:720:force_original_aspect_ratio=decrease,pad=1280:720:(ow-iw)/2:(oh-ih)/2,fps=24,setsar=1,trim=duration=5.0,setpts=PTS-STARTPTS[v7];[8:v]scale=1280:720:force_original_aspect_ratio=decrease,pad=1280:720:(ow-iw)/2:(oh-ih)/2,fps=24,setsar=1,trim=duration=6.0,setpts=PTS-STARTPTS[v8];[9:v]scale=1280:720:force_original_aspect_ratio=decrease,pad=1280:720:(ow-iw)/2:(oh-ih)/2,fps=24,setsar=1,trim=duration=6.0,setpts=PTS-STARTPTS[v9];[10:v]scale=1280:720:force_original_aspect_ratio=decrease,pad=1280:720:(ow-iw)/2:(oh-ih)/2,fps=24,setsar=1,trim=duration=6.0,setpts=PTS-STARTPTS[v10];[11:v]scale=1280:720:force_original_aspect_ratio=decrease,pad=1280:720:(ow-iw)/2:(oh-ih)/2,fps=24,setsar=1,trim=duration=6.0,setpts=PTS-STARTPTS[v11];[v0][v1][v2][v3][v4][v5][v6][v7][v8][v9][v10][v11]concat=n=12:v=1:a=0[cat];[cat]tpad=stop_mode=clone:stop_duration=0.00[v] -map [v] -map 12:a -c:a aac -b:a 192k -c:v libx264 -pix_fmt yuv420p -crf 20 out/136\animatic_vo.mp4

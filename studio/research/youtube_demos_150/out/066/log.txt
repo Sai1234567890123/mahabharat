@@ -1,0 +1,85 @@
+00:05.406  blend            | Read blend: "C:\Users\dharm\MahabharatBuild\youtube_demos\fixtures\fx_shot.blend"
+RLSP: enter __init__
+RLSP: exit __init__
+LOADED UPDATER!
+Error: LZ4 module didn't load. Unsupported OS or Python version!
+Traceback (most recent call last):
+  File "C:\Users\dharm\AppData\Roaming\Blender Foundation\Blender\5.3\scripts\addons\rokoko-studio-live-blender-1-4-4\core\login_manager.py", line 27, in <module>
+    import boto3
+ModuleNotFoundError: No module named 'boto3'
+
+
+### Loading Rokoko Studio Live for Blender...
+### Loaded Rokoko Studio Live for Blender successfully!
+
+[b53_compat] compositor property aliases installed
+# Scene weight: fx_shot.blend (in view of CAM_S01_hermitage_dawn)
+
+Triangles: 747,944 (budget 3,000,000) ok
+Image memory if all loaded as 8-bit RGBA: 295 MB (the GTX 1650 has 4 GB for everything)
+
+| Triangles | Object | Mesh users | Hint |
+|---|---|---|---|
+| 142,958 | KRISHNA_head | 1 |  |
+| 127,961 | KRISHNA_body | 1 |  |
+| 67,578 | Banyan_Roots1_CC0 | 1 |  |
+| 59,901 | Banyan_Roots2_CC0_7 | 1 | looks like a copied mesh: link duplicate (Alt+D) to share data |
+| 14,122 | Wooden_Bowl_Vyasa_CC0 | 1 |  |
+| 12,800 | Terrain_HermitageBank | 1 | looks like a copied mesh: link duplicate (Alt+D) to share data |
+| 10,492 | Banyan_Roots2_CC0_1 | 1 | looks like a copied mesh: link duplicate (Alt+D) to share data |
+| 8,994 | Mossy_BankRocks_CC0_5 | 1 |  |
+| 8,610 | Banyan_Roots2_CC0_0 | 1 | looks like a copied mesh: link duplicate (Alt+D) to share data |
+| 8,264 | River_Boulder_Right_CC0 | 2 |  |
+| 8,264 | River_Boulder_Left_CC0 | 2 |  |
+| 7,446 | Mossy_BankRocks_CC0_4 | 1 | looks like a copied mesh: link duplicate (Alt+D) to share data |
+| 5,958 | Banyan_Roots2_CC0_4 | 1 | looks like a copied mesh: link duplicate (Alt+D) to share data |
+| 5,081 | Banyan_Roots2_CC0_6 | 1 | looks like a copied mesh: link duplicate (Alt+D) to share data |
+| 5,000 | Mossy_BankRocks_CC0_2 | 1 | looks like a copied mesh: link duplicate (Alt+D) to share data |
+| 4,950 | Mossy_BankRocks_CC0_0 | 1 | looks like a copied mesh: link duplicate (Alt+D) to share data |
+| 4,948 | Mossy_BankRocks_CC0_1 | 1 | looks like a copied mesh: link duplicate (Alt+D) to share data |
+| 4,765 | Mossy_BankRocks_CC0_3 | 1 |  |
+| 3,887 | Homa_FirePit_CC0 | 1 |  |
+| 3,503 | Banyan_Roots2_CC0_5 | 1 | looks like a copied mesh: link duplicate (Alt+D) to share data |
+| 3,344 | Brass_InkWater_Ganesha_CC0 | 1 | looks like a copied mesh: link duplicate (Alt+D) to share data |
+| 3,080 | Vedic_ClayPot_5_CC0 | 5 |  |
+| 3,080 | Vedic_ClayPot_4_CC0 | 5 |  |
+| 3,080 | Vedic_ClayPot_3_CC0 | 5 |  |
+| 3,080 | Vedic_ClayPot_2_CC0 | 5 |  |
+| 3,080 | Vedic_ClayPot_1_CC0 | 5 |  |
+| 2,976 | Banyan_Roots2_CC0_2 | 1 | looks like a copied mesh: link duplicate (Alt+D) to share data |
+| 2,860 | Banyan_Roots2_CC0_3 | 1 | looks like a copied mesh: link duplicate (Alt+D) to share data |
+| 2,489 | Kusa_Tuft_9_CC0_3 | 14 |  |
+| 2,489 | Kusa_Tuft_8_CC0_3 | 14 |  |
+| 2,489 | Kusa_Tuft_7_CC0_3 | 14 |  |
+| 2,489 | Kusa_Tuft_6_CC0_3 | 14 |  |
+| 2,489 | Kusa_Tuft_5_CC0_3 | 14 |  |
+| 2,489 | Kusa_Tuft_4_CC0_3 | 14 |  |
+| 2,489 | Kusa_Tuft_3_CC0_3 | 14 |  |
+| 2,489 | Kusa_Tuft_2_CC0_3 | 14 |  |
+| 2,489 | Kusa_Tuft_1_CC0_3 | 14 |  |
+| 2,489 | Kusa_Tuft_14_CC0_3 | 14 |  |
+| 2,489 | Kusa_Tuft_13_CC0_3 | 14 |  |
+| 2,489 | Kusa_Tuft_12_CC0_3 | 14 |  |
+| ... | 249 more objects | | |
+
+Traceback (most recent call last):
+  File "C:\Program Files\Blender Foundation\Blender 5.3\5.3\scripts\modules\addon_utils.py", line 601, in disable
+    mod.unregister()
+    ~~~~~~~~~~~~~~^^
+  File "C:\Users\dharm\AppData\Roaming\Blender Foundation\Blender\5.3\scripts\addons\Expy-Kit-main\__init__.py", line 49, in unregister
+    ui.unregister_classes()
+    ~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\dharm\AppData\Roaming\Blender Foundation\Blender\5.3\scripts\addons\Expy-Kit-main\ui.py", line 1151, in unregister_classes
+    bpy.utils.unregister_class(VIEW3D_PT_EditArmPanel)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: unregister_class(...):, missing bl_rna attribute from '_RNAMeta' instance (may not be registered)
+Removed console handler from 0 loggers.
+### Unloading Rokoko Studio Live for Blender...
+### Unloaded Rokoko Studio Live for Blender successfully!
+
+Exception in module unregister(): 'C:\\Users\\dharm\\AppData\\Roaming\\Blender Foundation\\Blender\\5.3\\scripts\\addons\\Expy-Kit-main\\__init__.py'
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+scripts disabled for "C:\Users\dharm\MahabharatBuild\youtube_demos\fixtures\fx_shot.blend", skipping 'rig_ui.py'
+
+Blender quit
+EXIT 0

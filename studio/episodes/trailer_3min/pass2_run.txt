@@ -1,0 +1,8 @@
+﻿left 106
+retry 0 The read operation timed out
+pass2 batch 1
+pass2 batch 2
+retry 0 The read operation timed out
+pass2 batch 3
+new shots 9 assigned 65 total 205.5 s
+Counter({('Instagram', 'BIG'): 212, ('Instagram', 'SMALL'): 180, ('YouTube', 'SMALL'): 113, ('YouTube', 'BIG'): 37})

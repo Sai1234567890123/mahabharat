@@ -1,0 +1,38 @@
+00:03.781  blend            | Read blend: "C:\Users\dharm\MahabharatBuild\youtube_demos\fixtures\fx_hero.blend"
+RLSP: enter __init__
+RLSP: exit __init__
+LOADED UPDATER!
+Error: LZ4 module didn't load. Unsupported OS or Python version!
+Traceback (most recent call last):
+  File "C:\Users\dharm\AppData\Roaming\Blender Foundation\Blender\5.3\scripts\addons\rokoko-studio-live-blender-1-4-4\core\login_manager.py", line 27, in <module>
+    import boto3
+ModuleNotFoundError: No module named 'boto3'
+
+
+### Loading Rokoko Studio Live for Blender...
+### Loaded Rokoko Studio Live for Blender successfully!
+
+[b53_compat] compositor property aliases installed
+D101 KRISHNA_rig: 320 quaternion bones: root, DEF-spine, DEF-spine.001, DEF-spine.002, DEF-spine.003, DEF-spine.004, DEF-spine.005, DEF-spine.006, VIS_upper_arm_ik_pole.L, VIS_upper_arm_ik_pole.R, VIS_thigh_ik_pole.L, VIS_thigh_ik_pole.R, MCH-torso.parent, torso, hips, chest, MCH-spine.001, spine_fk.001, MCH-spine, spine_fk, ORG-spine, ORG-thigh.L, ORG-shin.L, ORG-foot.L, ORG-toe.L, ORG-heel.02.L, MCH-foot_tweak.L, MCH-shin_tweak.L, MCH-shin_tweak.L.001, MCH-thigh_parent_widget.L, MCH-thigh_tweak.L.001, ORG-thigh.R, ORG-shin.R, ORG-foot.R, ORG-toe.R, ORG-heel.02.R, MCH-foot_tweak.R, MCH-shin_tweak.R, MCH-shin_tweak.R.001, MCH-thigh_parent_widget.R
+Info: Saved as "rotation.blend"
+Traceback (most recent call last):
+  File "C:\Program Files\Blender Foundation\Blender 5.3\5.3\scripts\modules\addon_utils.py", line 601, in disable
+    mod.unregister()
+    ~~~~~~~~~~~~~~^^
+  File "C:\Users\dharm\AppData\Roaming\Blender Foundation\Blender\5.3\scripts\addons\Expy-Kit-main\__init__.py", line 49, in unregister
+    ui.unregister_classes()
+    ~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\dharm\AppData\Roaming\Blender Foundation\Blender\5.3\scripts\addons\Expy-Kit-main\ui.py", line 1151, in unregister_classes
+    bpy.utils.unregister_class(VIEW3D_PT_EditArmPanel)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: unregister_class(...):, missing bl_rna attribute from '_RNAMeta' instance (may not be registered)
+Removed console handler from 0 loggers.
+### Unloading Rokoko Studio Live for Blender...
+### Unloaded Rokoko Studio Live for Blender successfully!
+
+Exception in module unregister(): 'C:\\Users\\dharm\\AppData\\Roaming\\Blender Foundation\\Blender\\5.3\\scripts\\addons\\Expy-Kit-main\\__init__.py'
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+scripts disabled for "C:\Users\dharm\MahabharatBuild\youtube_demos\fixtures\fx_hero.blend", skipping 'rig_ui.py'
+
+Blender quit
+EXIT 0

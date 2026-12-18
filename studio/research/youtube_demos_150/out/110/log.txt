@@ -1,0 +1,36 @@
+[b53_compat] compositor property aliases installed
+C:\Users\dharm\MahabharatBuild\youtube_demos\src\demos\110_matte_phone_reference_ghost\key_phone_ref.py:32: DeprecationWarning: 'Scene.compositing_node_group' is expected to be removed in Blender 6.0
+  if hasattr(sc, "compositing_node_group"):
+C:\Users\dharm\MahabharatBuild\youtube_demos\src\demos\110_matte_phone_reference_ghost\key_phone_ref.py:33: DeprecationWarning: 'Scene.compositing_node_group' is expected to be removed in Blender 6.0
+  nt = bpy.data.node_groups.new("ref_key", "CompositorNodeTree"); sc.compositing_node_group = nt
+00:04.031  render           | Saved: 'C:\Users\dharm\MahabharatBuild\youtube_demos\out\110\ghost\ref_0001.png'
+00:04.078  render           | Saved: 'C:\Users\dharm\MahabharatBuild\youtube_demos\out\110\ghost\ref_0002.png'
+00:04.125  render           | Saved: 'C:\Users\dharm\MahabharatBuild\youtube_demos\out\110\ghost\ref_0003.png'
+00:04.172  render           | Saved: 'C:\Users\dharm\MahabharatBuild\youtube_demos\out\110\ghost\ref_0004.png'
+00:04.203  render           | Saved: 'C:\Users\dharm\MahabharatBuild\youtube_demos\out\110\ghost\ref_0005.png'
+00:04.250  render           | Saved: 'C:\Users\dharm\MahabharatBuild\youtube_demos\out\110\ghost\ref_0006.png'
+00:04.297  render           | Saved: 'C:\Users\dharm\MahabharatBuild\youtube_demos\out\110\ghost\ref_0007.png'
+00:04.328  render           | Saved: 'C:\Users\dharm\MahabharatBuild\youtube_demos\out\110\ghost\ref_0008.png'
+00:04.375  render           | Saved: 'C:\Users\dharm\MahabharatBuild\youtube_demos\out\110\ghost\ref_0009.png'
+00:04.406  render           | Saved: 'C:\Users\dharm\MahabharatBuild\youtube_demos\out\110\ghost\ref_0010.png'
+00:04.453  render           | Saved: 'C:\Users\dharm\MahabharatBuild\youtube_demos\out\110\ghost\ref_0011.png'
+00:04.516  render           | Saved: 'C:\Users\dharm\MahabharatBuild\youtube_demos\out\110\ghost\ref_0012.png'
+00:04.562  render           | Saved: 'C:\Users\dharm\MahabharatBuild\youtube_demos\out\110\ghost\ref_0013.png'
+00:04.594  render           | Saved: 'C:\Users\dharm\MahabharatBuild\youtube_demos\out\110\ghost\ref_0014.png'
+00:04.641  render           | Saved: 'C:\Users\dharm\MahabharatBuild\youtube_demos\out\110\ghost\ref_0015.png'
+00:04.687  render           | Saved: 'C:\Users\dharm\MahabharatBuild\youtube_demos\out\110\ghost\ref_0016.png'
+00:04.734  render           | Saved: 'C:\Users\dharm\MahabharatBuild\youtube_demos\out\110\ghost\ref_0017.png'
+00:04.766  render           | Saved: 'C:\Users\dharm\MahabharatBuild\youtube_demos\out\110\ghost\ref_0018.png'
+00:04.812  render           | Saved: 'C:\Users\dharm\MahabharatBuild\youtube_demos\out\110\ghost\ref_0019.png'
+00:04.859  render           | Saved: 'C:\Users\dharm\MahabharatBuild\youtube_demos\out\110\ghost\ref_0020.png'
+00:04.891  render           | Saved: 'C:\Users\dharm\MahabharatBuild\youtube_demos\out\110\ghost\ref_0021.png'
+00:04.922  render           | Saved: 'C:\Users\dharm\MahabharatBuild\youtube_demos\out\110\ghost\ref_0022.png'
+00:04.969  render           | Saved: 'C:\Users\dharm\MahabharatBuild\youtube_demos\out\110\ghost\ref_0023.png'
+00:05.000  render           | Saved: 'C:\Users\dharm\MahabharatBuild\youtube_demos\out\110\ghost\ref_0024.png'
+keyed 24 frames -> C:/Users/dharm/MahabharatBuild/youtube_demos/out/110/ghost/
+Info: Saved copy as "result.blend"
+YD_SAVED
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+EXIT 0

@@ -1,0 +1,56 @@
+00:04.344  blend            | Read blend: "C:\Users\dharm\MahabharatBuild\youtube_demos\fixtures\fx_shot.blend"
+RLSP: enter __init__
+RLSP: exit __init__
+LOADED UPDATER!
+Error: LZ4 module didn't load. Unsupported OS or Python version!
+Traceback (most recent call last):
+  File "C:\Users\dharm\AppData\Roaming\Blender Foundation\Blender\5.3\scripts\addons\rokoko-studio-live-blender-1-4-4\core\login_manager.py", line 27, in <module>
+    import boto3
+ModuleNotFoundError: No module named 'boto3'
+
+
+### Loading Rokoko Studio Live for Blender...
+### Loaded Rokoko Studio Live for Blender successfully!
+
+[035] S01: vyasa -> fire  pitch -17.0 deg
+[035] S02: vyasa -> fire  pitch -17.0 deg
+[035] S03: vyasa -> brahma  pitch +28.1 deg
+[035] S04: vyasa -> brahma  pitch +28.1 deg
+[035] S04: brahma -> vyasa  pitch -28.1 deg
+[035] S05: brahma -> vyasa  pitch -28.1 deg
+[035] S05: vyasa -> brahma  pitch +28.1 deg
+[035] S06: vyasa -> ganesha  pitch +2.0 deg
+[035] S06: ganesha -> vyasa  pitch -2.0 deg
+[035] S07: ganesha -> vyasa  pitch -2.0 deg
+[035] S07: vyasa -> ganesha  pitch +2.0 deg
+[035] S08: ganesha -> leaf  pitch -60.6 deg
+[035] S09: ganesha -> leaf  pitch -60.6 deg
+[035] S10: ganesha -> leaf  pitch -60.6 deg
+[035] S10: vyasa -> ganesha  pitch +2.0 deg
+[035] S11: ganesha -> leaf  pitch -60.6 deg
+[035] S11: vyasa -> fire  pitch -17.0 deg
+[035] 17 eyelines; 0 simulation caches now start at frame -23 (24 frames pre-roll)
+Info: Saved copy as "eyelines.blend"
+00:13.578  render           | Saved: 'C:\Users\dharm\MahabharatBuild\youtube_demos\out\035\result.png'
+YD_SNAP_OK
+Traceback (most recent call last):
+  File "C:\Program Files\Blender Foundation\Blender 5.3\5.3\scripts\modules\addon_utils.py", line 601, in disable
+    mod.unregister()
+    ~~~~~~~~~~~~~~^^
+  File "C:\Users\dharm\AppData\Roaming\Blender Foundation\Blender\5.3\scripts\addons\Expy-Kit-main\__init__.py", line 49, in unregister
+    ui.unregister_classes()
+    ~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\dharm\AppData\Roaming\Blender Foundation\Blender\5.3\scripts\addons\Expy-Kit-main\ui.py", line 1151, in unregister_classes
+    bpy.utils.unregister_class(VIEW3D_PT_EditArmPanel)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: unregister_class(...):, missing bl_rna attribute from '_RNAMeta' instance (may not be registered)
+Removed console handler from 0 loggers.
+### Unloading Rokoko Studio Live for Blender...
+### Unloaded Rokoko Studio Live for Blender successfully!
+
+Exception in module unregister(): 'C:\\Users\\dharm\\AppData\\Roaming\\Blender Foundation\\Blender\\5.3\\scripts\\addons\\Expy-Kit-main\\__init__.py'
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+scripts disabled for "C:\Users\dharm\MahabharatBuild\youtube_demos\fixtures\fx_shot.blend", skipping 'rig_ui.py'
+
+Blender quit
+EXIT 0

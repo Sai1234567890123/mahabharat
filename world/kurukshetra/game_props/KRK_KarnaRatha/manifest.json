@@ -1,0 +1,33 @@
+{
+  "title": "Karna's war chariot (sun-gold and crimson ratha)",
+  "pivot": "midway between the axles, on the ground; front toward -Y (Blender)",
+  "note": "horse team from the repo (krk_horse_team) fits this origin: yoke 4.75 m ahead",
+  "use": "static prop or vehicle body; wheels are part of the mesh",
+  "textures": {
+    "BC": "T_KRK_KarnaRatha_BC.png",
+    "ORM": "T_KRK_KarnaRatha_ORM.png",
+    "N": "T_KRK_KarnaRatha_N.png"
+  },
+  "texture_size": 4096,
+  "name": "KRK_KarnaRatha",
+  "fbx": "SM_KRK_KarnaRatha.fbx",
+  "size_m": [
+    3.323,
+    7.841,
+    5.68
+  ],
+  "tris": 50642,
+  "collision": [
+    "UCX_SM_KRK_KarnaRatha_00",
+    "UCX_SM_KRK_KarnaRatha_01",
+    "UCX_SM_KRK_KarnaRatha_02",
+    "UCX_SM_KRK_KarnaRatha_03",
+    "UCX_SM_KRK_KarnaRatha_04",
+    "UCX_SM_KRK_KarnaRatha_05",
+    "UCX_SM_KRK_KarnaRatha_06",
+    "UCX_SM_KRK_KarnaRatha_07",
+    "UCX_SM_KRK_KarnaRatha_08",
+    "UCX_SM_KRK_KarnaRatha_09"
+  ],
+  "material": "M_KRK_KarnaRatha"
+}

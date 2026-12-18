@@ -17,7 +17,7 @@ import sys
 import unreal
 
 ROOT = "/Game/Kurukshetra/GameProps"
-NANITE = {"KRK_ArjunaRatha"}
+NANITE = {"KRK_ArjunaRatha", "KRK_KarnaRatha"}
 
 at = unreal.AssetToolsHelpers.get_asset_tools()
 mel = unreal.MaterialEditingLibrary

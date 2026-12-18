@@ -1,0 +1,673 @@
+shot,asset_id,name,kind,source,status,location
+TR103,CAST-vyasa,Vyasa,character,Our cast,design / sheet,studio/cast/vyasa
+TR103,CAST-ganesha,Ganesha,character,Our cast,design / sheet,studio/cast/ganesha
+TR103,SET-hermitage,Vyasa's hermitage set (S1E01 sc01),world set (built),Our build (world/hermitage),built in Blender,world/hermitage/hermitage_set.blend
+TR103,PO-spruit_sunrise,Spruit Sunrise,HDRI sky,Poly Haven,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/polyhaven/hdri/spruit_sunrise
+TR103,MS-eb99bf97,Historic Medieval Library Pen Bamboo Old 01,plant,Megascans (Fab),picked; installing in batches (bucket),gs://mahabharat-ue-render-07zg/asset-catalogue/megascans/scan/
+TR103,MS-65df339a,Broadleaf Lady Palm,plant,Megascans (Fab),picked; installing in batches (bucket),gs://mahabharat-ue-render-07zg/asset-catalogue/megascans/scan/
+TR103,MX-Sitting_Talking_fbx_Sitting_Talking,Sitting_Talking (Sitting_Talking.fbx),animation clip,Mixamo,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/mixamo/clip/Sitting_Talking.fbx
+TR103,UE-CozyNature,CozyNature,Unreal content pack [qty = .uasset files],Unreal project (MahabharataWorld59),in Unreal project,MahabharataWorld59/Content/CozyNature
+TR103,FS-767324,WOODFric_Knife Carving Wood_HvD_OwSFX,SFX sound,Freesound,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/freesound/arrow/767324.mp3
+TR103,FS-734665,Candle & oil lamps - Lighting,SFX sound,Freesound,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/freesound/fire_crackling/734665.mp3
+TR103,FS-532428,Sarangi (ambient/soundscape),SFX sound,Freesound,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/freesound/bow_string/532428.mp3
+TR103,MS-0ab818bb,Wooden Table,3D scan,Megascans (Fab),picked; installing in batches (bucket),gs://mahabharat-ue-render-07zg/asset-catalogue/megascans/scan/
+TR002,PLAN-066,Kurukshetra plain kit (exists: kurukshetra/),planned asset (we build),Our build (planned),planned,
+TR002,PO-kiara_1_dawn,Kiara 1 Dawn,HDRI sky,Poly Haven,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/polyhaven/hdri/kiara_1_dawn
+TR002,SM_krk_arjuna_chariot,arjuna chariot,3D model (built),Our build (Blender script),built; in Unreal L_Kurukshetra,world/kurukshetra/hero; /mnt/project-files/kurukshetra/hero/models
+TR002,SM_krk_ape_banner,ape banner,3D model (built),Our build (Blender script),built; in Unreal L_Kurukshetra,world/kurukshetra/hero; /mnt/project-files/kurukshetra/hero/models
+TR002,PLAN-067,"Army formations (instanced crowds), standards, umbrellas",planned asset (we build),Our build (planned),planned,
+TR002,UE-TorchFire,TorchFire,VFX pack (Unreal) [qty = .uasset files],Unreal project (MahabharataWorld59),in Unreal project,MahabharataWorld59/Content/TorchFire
+TR002,SM_krk_horse_team,horse team,3D model (built),Our build (Blender script),built; in Unreal L_Kurukshetra,world/kurukshetra/hero; /mnt/project-files/kurukshetra/hero/models
+TR002,MS-08b448e0,Dry Cracked Ground,material,Megascans (Fab),picked; installing in batches (bucket),gs://mahabharat-ue-render-07zg/asset-catalogue/megascans/surface/
+TR002,FS-726317,wind 6,SFX sound,Freesound,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/freesound/wind/726317.mp3
+TR002,FS-479738,R14-01-Horses Galloping.wav,SFX sound,Freesound,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/freesound/horse_gallop/479738.mp3
+TR002,FS-78974,Conch.wav,SFX sound,Freesound,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/freesound/conch/78974.mp3
+TR002,FS-321030,Loop_Jungle_War_Drums_00.wav,SFX sound,Freesound,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/freesound/war_drum/321030.mp3
+TR002,SM_krk_war_tent,war tent,3D model (built),Our build (Blender script),built; in Unreal L_Kurukshetra,world/kurukshetra/hero; /mnt/project-files/kurukshetra/hero/models
+TR002,PLAN-025,Crowd body bases and clothing variations,planned asset (we build),Our build (planned),planned,
+TR003,CAST-krishna,Krishna,character,Our cast,rigged,studio/cast/krishna
+TR003,SM_krk_conch,conch,3D model (built),Our build (Blender script),built; in Unreal L_Kurukshetra,world/kurukshetra/hero; /mnt/project-files/kurukshetra/hero/models
+TR003,SK-450090ede2,Feathers Peacock 3d free - plumas pavo real,3D scan,Sketchfab,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/sketchfab/animal/450090ede2f0420f9f178e5c7c0eccec
+TR003,PO-kiara_1_dawn,Kiara 1 Dawn,HDRI sky,Poly Haven,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/polyhaven/hdri/kiara_1_dawn
+TR003,UE-Characters_GameAnimationSample,Characters/GameAnimationSample,animation set (Unreal) [qty = .uasset files],Unreal project (MahabharataWorld59),in Unreal project,MahabharataWorld59/Content/Characters/GameAnimationSample
+TR003,AM-Marble001,Marble 001,material,ambientCG,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/ambientcg/surface/Marble001
+TR003,FX-flash,Flash frame,2D FX (code),Our FX library (studio/fx/fxlib.py),built,studio/fx/fxlib.py:flash
+TR003,FS-78974,Conch.wav,SFX sound,Freesound,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/freesound/conch/78974.mp3
+TR003,FS-570665,conch-middle-00.flac,SFX sound,Freesound,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/freesound/conch/570665.mp3
+TR003,FS-528598,scary conch shell.wav,SFX sound,Freesound,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/freesound/conch/528598.mp3
+TR005,CAST-krishna,Krishna,character,Our cast,rigged,studio/cast/krishna
+TR005,SM_krk_conch,conch,3D model (built),Our build (Blender script),built; in Unreal L_Kurukshetra,world/kurukshetra/hero; /mnt/project-files/kurukshetra/hero/models
+TR005,PLAN-066,Kurukshetra plain kit (exists: kurukshetra/),planned asset (we build),Our build (planned),planned,
+TR005,PO-kiara_1_dawn,Kiara 1 Dawn,HDRI sky,Poly Haven,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/polyhaven/hdri/kiara_1_dawn
+TR005,MX-Gestures_Pack_Basic_zip_relieved_sigh,relieved sigh (Gestures_Pack_Basic.zip),animation clip,Mixamo,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/mixamo/pack/Gestures_Pack_Basic.zip
+TR005,UE-Fab_The_Senses_Bhagavad_Gita,The_Senses_Bhagavad_Gita,Unreal content pack [qty = .uasset files],Unreal project (MahabharataWorld59),in Unreal project,MahabharataWorld59/Content/Fab/The_Senses_Bhagavad_Gita
+TR005,FS-814044,Creation Magic Blast,SFX sound,Freesound,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/freesound/drum/814044.mp3
+TR005,FS-875778,"Voices from Your Soul – Ethereal Ambient Soundscape with Breathy Flute, Bowed Strings and Felt Bells by FILIGRANA",SFX sound,Freesound,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/freesound/bow_string/875778.mp3
+TR005,MX-Gestures_Pack_Basic_zip_acknowledging,acknowledging (Gestures_Pack_Basic.zip),animation clip,Mixamo,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/mixamo/pack/Gestures_Pack_Basic.zip
+TR106,CAST-krishna,Krishna,character,Our cast,rigged,studio/cast/krishna
+TR106,SK-c1d8363fbd,King Cobra,3D scan,Sketchfab,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/sketchfab/animal/c1d8363fbda34438b7876c66b57e6401
+TR106,PLAN-042,"Snakes, nagas, Garuda for Astika frame",planned asset (we build),Our build (planned),planned,
+TR106,UE-Fab_Lotus_Swamp,Lotus_Swamp,Unreal content pack [qty = .uasset files],Unreal project (MahabharataWorld59),in Unreal project,MahabharataWorld59/Content/Fab/Lotus_Swamp
+TR106,UE-Vefects,Vefects,VFX pack (Unreal) [qty = .uasset files],Unreal project (MahabharataWorld59),in Unreal project,MahabharataWorld59/Content/Vefects
+TR106,CITY-Vrindavan,Vrindavan city set,world set (built),Our build (world/cities),built v2; in Unreal /Game/Cities,/Game/Cities/Vrindavan
+TR106,PO-qwantani_dusk_2,Qwantani Dusk 2,HDRI sky,Poly Haven,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/polyhaven/hdri/qwantani_dusk_2
+TR106,MX-Pro_Magic_Pack_zip_Standing_2H_Magic_Are,Standing 2H Magic Area Attack 02 (Pro_Magic_Pack.zip),animation clip,Mixamo,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/mixamo/pack/Pro_Magic_Pack.zip
+TR106,MS-f04cc2c7,Wet Sand,material,Megascans (Fab),picked; installing in batches (bucket),gs://mahabharat-ue-render-07zg/asset-catalogue/megascans/surface/
+TR106,FS-711031,Dramatic Flute For Documentaries,SFX sound,Freesound,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/freesound/jungle/711031.mp3
+TR106,FS-441216,LS_33475_PH_WaterStream.wav,SFX sound,Freesound,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/freesound/tabla/441216.mp3
+TR106,FS-875778,"Voices from Your Soul – Ethereal Ambient Soundscape with Breathy Flute, Bowed Strings and Felt Bells by FILIGRANA",SFX sound,Freesound,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/freesound/bow_string/875778.mp3
+TR106,UE-Free_Magic,Free_Magic,VFX pack (Unreal) [qty = .uasset files],Unreal project (MahabharataWorld59),in Unreal project,MahabharataWorld59/Content/Free_Magic
+TR006,HST-palace,palace,3D model (built),Our build (TRELLIS.2 / Blender),built; in Unreal /Game/Hastinapur,MahabharataWorld/Content/Hastinapur
+TR006,HST-ghat_steps,ghat steps,3D model (built),Our build (TRELLIS.2 / Blender),built; in Unreal /Game/Hastinapur,MahabharataWorld/Content/Hastinapur
+TR006,SK-1449065e88,"Ancient Hindu temple tower, gopuram",3D scan,Sketchfab,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/sketchfab/scan/1449065e882445b188f08ca033d25218
+TR006,PO-belfast_sunset,Belfast Sunset,HDRI sky,Poly Haven,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/polyhaven/hdri/belfast_sunset
+TR006,SM_krk_ape_banner,ape banner,3D model (built),Our build (Blender script),built; in Unreal L_Kurukshetra,world/kurukshetra/hero; /mnt/project-files/kurukshetra/hero/models
+TR006,MS-8d9ebfb7,Dry Riverbed,material,Megascans (Fab),picked; installing in batches (bucket),gs://mahabharat-ue-render-07zg/asset-catalogue/megascans/surface/
+TR006,FS-588179,Mountain River 001.wav,SFX sound,Freesound,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/freesound/river/588179.mp3
+TR006,FS-532428,Sarangi (ambient/soundscape),SFX sound,Freesound,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/freesound/bow_string/532428.mp3
+TR102,SM_krk_great_bow,great bow,3D model (built),Our build (Blender script),built; in Unreal L_Kurukshetra,world/kurukshetra/hero; /mnt/project-files/kurukshetra/hero/models
+TR102,HST-palace,palace,3D model (built),Our build (TRELLIS.2 / Blender),built; in Unreal /Game/Hastinapur,MahabharataWorld/Content/Hastinapur
+TR102,MS-81c6cba2,Historic Medieval Farm Torch Rusted,3D scan,Megascans (Fab),picked; installing in batches (bucket),gs://mahabharat-ue-render-07zg/asset-catalogue/megascans/scan/
+TR102,UE-TorchFire,TorchFire,VFX pack (Unreal) [qty = .uasset files],Unreal project (MahabharataWorld59),in Unreal project,MahabharataWorld59/Content/TorchFire
+TR102,MS-36463603,Roman Marble Ornate Plinth,3D scan,Megascans (Fab),picked; installing in batches (bucket),gs://mahabharat-ue-render-07zg/asset-catalogue/megascans/scan/
+TR102,MS-836ed2f8,Dark Ruins Megascans Sample,3D scan,Megascans (Fab),picked; installing in batches (bucket),gs://mahabharat-ue-render-07zg/asset-catalogue/megascans/scan/
+TR102,PLAN-020,"Weapons: bows, arrows, quivers, maces, swords, shields, spears, discus",planned asset (we build),Our build (planned),planned,
+TR102,FS-479429,SFX: Heavy Low Wind,SFX sound,Freesound,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/freesound/storm/479429.mp3
+TR102,FS-680476,Candle wood wick flame mono 01.wav,SFX sound,Freesound,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/freesound/fire/680476.mp3
+TR107,HST-market_stall,market stall,3D model (built),Our build (TRELLIS.2 / Blender),built; in Unreal /Game/Hastinapur,MahabharataWorld/Content/Hastinapur
+TR107,HST-ghat_steps,ghat steps,3D model (built),Our build (TRELLIS.2 / Blender),built; in Unreal /Game/Hastinapur,MahabharataWorld/Content/Hastinapur
+TR107,MS-ef9d1118,Stone Pillar,3D scan,Megascans (Fab),picked; installing in batches (bucket),gs://mahabharat-ue-render-07zg/asset-catalogue/megascans/scan/
+TR107,MS-44ddaeb1,Wooden Boat,3D scan,Megascans (Fab),picked; installing in batches (bucket),gs://mahabharat-ue-render-07zg/asset-catalogue/megascans/scan/
+TR107,MS-ccde8d34,Bazaar,3D scan,Megascans (Fab),picked; installing in batches (bucket),gs://mahabharat-ue-render-07zg/asset-catalogue/megascans/scan/
+TR107,MS-133c3d6b,Historic Desert Ruin Pillar Stone Carved 05,3D scan,Megascans (Fab),picked; installing in batches (bucket),gs://mahabharat-ue-render-07zg/asset-catalogue/megascans/scan/
+TR107,MS-8ec7aab4,Rope Coil,3D scan,Megascans (Fab),picked; installing in batches (bucket),gs://mahabharat-ue-render-07zg/asset-catalogue/megascans/scan/
+TR107,FS-686975,Crowd.wav,SFX sound,Freesound,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/freesound/crowd/686975.mp3
+TR107,FS-341491,waves.wav,SFX sound,Freesound,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/freesound/ocean_waves/341491.mp3
+TR007,CAST-bhishma,Bhishma,character,Our cast,design / sheet,studio/cast/bhishma
+TR007,MS-8d9ebfb7,Dry Riverbed,material,Megascans (Fab),picked; installing in batches (bucket),gs://mahabharat-ue-render-07zg/asset-catalogue/megascans/surface/
+TR007,PO-syferfontein_1d_clear,Syferfontein 1d Clear,HDRI sky,Poly Haven,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/polyhaven/hdri/syferfontein_1d_clear
+TR007,UE-Basic_VFX,Basic_VFX,VFX pack (Unreal) [qty = .uasset files],Unreal project (MahabharataWorld59),in Unreal project,MahabharataWorld59/Content/Basic_VFX
+TR007,MX-Praying_fbx_Praying,Praying (Praying.fbx),animation clip,Mixamo,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/mixamo/clip/Praying.fbx
+TR007,FS-875778,"Voices from Your Soul – Ethereal Ambient Soundscape with Breathy Flute, Bowed Strings and Felt Bells by FILIGRANA",SFX sound,Freesound,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/freesound/bow_string/875778.mp3
+TR007,FS-251655,River very close prespective.WAV,SFX sound,Freesound,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/freesound/river/251655.mp3
+TR008,PLAN-062,Dhritarashtra's court and assembly for Krishna's embassy,planned asset (we build),Our build (planned),planned,
+TR008,HST-throne_hall,throne hall,3D model (built),Our build (TRELLIS.2 / Blender),built; in Unreal /Game/Hastinapur,MahabharataWorld/Content/Hastinapur
+TR008,SK-7c37befafb,Throne Chair,3D scan,Sketchfab,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/sketchfab/furniture/7c37befafbed42058935870e71018232
+TR008,AM-Fabric081A,Fabric 081 A,material,ambientCG,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/ambientcg/surface/Fabric081A
+TR008,SK-c1b7a1dc96,Diya | Divli | Lamp,3D scan,Sketchfab,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/sketchfab/furniture/c1b7a1dc96194b73b9c9af5ac0015add
+TR008,MX-Sitting_fbx_Sitting,Sitting (Sitting.fbx),animation clip,Mixamo,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/mixamo/clip/Sitting.fbx
+TR008,FS-875778,"Voices from Your Soul – Ethereal Ambient Soundscape with Breathy Flute, Bowed Strings and Felt Bells by FILIGRANA",SFX sound,Freesound,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/freesound/bow_string/875778.mp3
+TR008,FS-734665,Candle & oil lamps - Lighting,SFX sound,Freesound,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/freesound/fire_crackling/734665.mp3
+TR009,MS-04f729f5,Wicker Basket,3D scan,Megascans (Fab),picked; installing in batches (bucket),gs://mahabharat-ue-render-07zg/asset-catalogue/megascans/scan/
+TR009,SK-27834259e0,1915.338.2 Deity Earring,3D scan,Sketchfab,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/sketchfab/scan/27834259e0c944af8647b9db1f1f851d
+TR009,PO-kiara_1_dawn,Kiara 1 Dawn,HDRI sky,Poly Haven,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/polyhaven/hdri/kiara_1_dawn
+TR009,MS-00299cb6,Megaplants: Dry Common Reed,plant,Megascans (Fab),picked; installing in batches (bucket),gs://mahabharat-ue-render-07zg/asset-catalogue/megascans/scan/
+TR009,MS-44ddaeb1,Wooden Boat,3D scan,Megascans (Fab),picked; installing in batches (bucket),gs://mahabharat-ue-render-07zg/asset-catalogue/megascans/scan/
+TR009,FS-722875,Relaxing River Sound,SFX sound,Freesound,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/freesound/river/722875.mp3
+TR009,FS-462043,small bell_3.wav,SFX sound,Freesound,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/freesound/bell/462043.mp3
+TR010,CAST-arjuna,Arjuna,character,Our cast,rigged,studio/cast/arjuna
+TR010,PLAN-037,"Tournament arena, stands, targets, the wooden bird",planned asset (we build),Our build (planned),planned,
+TR010,PLAN-020,"Weapons: bows, arrows, quivers, maces, swords, shields, spears, discus",planned asset (we build),Our build (planned),planned,
+TR010,UE-Fab_Wooden_Bow_and_Arrow,Wooden_Bow_and_Arrow,Unreal content pack [qty = .uasset files],Unreal project (MahabharataWorld59),in Unreal project,MahabharataWorld59/Content/Fab/Wooden_Bow_and_Arrow
+TR010,MX-Longbow_Aiming_Pack_zip_standing_idle_01,standing idle 01 (Longbow_Aiming_Pack.zip),animation clip,Mixamo,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/mixamo/pack/Longbow_Aiming_Pack.zip
+TR010,MS-bea0aed1,Wooden Branch,3D scan,Megascans (Fab),picked; installing in batches (bucket),gs://mahabharat-ue-render-07zg/asset-catalogue/megascans/scan/
+TR010,FS-875778,"Voices from Your Soul – Ethereal Ambient Soundscape with Breathy Flute, Bowed Strings and Felt Bells by FILIGRANA",SFX sound,Freesound,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/freesound/bow_string/875778.mp3
+TR011,CAST-karna,Karna,character,Our cast,rigged,studio/cast/karna
+TR011,PLAN-037,"Tournament arena, stands, targets, the wooden bird",planned asset (we build),Our build (planned),planned,
+TR011,SK-27834259e0,1915.338.2 Deity Earring,3D scan,Sketchfab,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/sketchfab/scan/27834259e0c944af8647b9db1f1f851d
+TR011,FX-sun_fire,Gold sun-fire,2D FX (code),Our FX library (studio/fx/fxlib.py),built,studio/fx/fxlib.py:sun_fire
+TR011,SM_krk_great_bow,great bow,3D model (built),Our build (Blender script),built; in Unreal L_Kurukshetra,world/kurukshetra/hero; /mnt/project-files/kurukshetra/hero/models
+TR011,MX-Gestures_Pack_Basic_zip_being_cocky,being cocky (Gestures_Pack_Basic.zip),animation clip,Mixamo,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/mixamo/pack/Gestures_Pack_Basic.zip
+TR011,FS-725700,Exp_Crowd Scared Swell_01,SFX sound,Freesound,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/freesound/crowd/725700.mp3
+TR011,FS-764150,"CRWDApls_Loud Applause, Cheering, Whistling_ShaneVincent_GSC24_MSDEC-MKH435-Spirit.wav",SFX sound,Freesound,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/freesound/crowd_cheer/764150.mp3
+TR012,CAST-duryodhana,Duryodhana,character,Our cast,design / sheet,studio/cast/duryodhana
+TR012,CAST-karna,Karna,character,Our cast,rigged,studio/cast/karna
+TR012,PLAN-037,"Tournament arena, stands, targets, the wooden bird",planned asset (we build),Our build (planned),planned,
+TR012,MS-e937396d,Black and Gold Marble,material,Megascans (Fab),picked; installing in batches (bucket),gs://mahabharat-ue-render-07zg/asset-catalogue/megascans/surface/
+TR012,PO-sunny_vondelpark,Sunny Vondelpark,HDRI sky,Poly Haven,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/polyhaven/hdri/sunny_vondelpark
+TR012,MX-Gestures_Pack_Basic_zip_acknowledging,acknowledging (Gestures_Pack_Basic.zip),animation clip,Mixamo,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/mixamo/pack/Gestures_Pack_Basic.zip
+TR012,FS-34091,Drum.mp3,SFX sound,Freesound,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/freesound/army_march/34091.mp3
+TR013,PLAN-037,"Tournament arena, stands, targets, the wooden bird",planned asset (we build),Our build (planned),planned,
+TR013,MS-b6a9da1c,Historic Miscellaneous Rail Bamboo Old,plant,Megascans (Fab),picked; installing in batches (bucket),gs://mahabharat-ue-render-07zg/asset-catalogue/megascans/scan/
+TR013,SK-27834259e0,1915.338.2 Deity Earring,3D scan,Sketchfab,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/sketchfab/scan/27834259e0c944af8647b9db1f1f851d
+TR013,MX-Crying_fbx_Crying,Crying (Crying.fbx),animation clip,Mixamo,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/mixamo/clip/Crying.fbx
+TR013,UE-Fab_Materials,Materials,Unreal content pack [qty = .uasset files],Unreal project (MahabharataWorld59),in Unreal project,MahabharataWorld59/Content/Fab/Materials
+TR013,FS-459875,Warrior bass T.wav,SFX sound,Freesound,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/freesound/battle/459875.mp3
+TR014,UE-TorchFire,TorchFire,VFX pack (Unreal) [qty = .uasset files],Unreal project (MahabharataWorld59),in Unreal project,MahabharataWorld59/Content/TorchFire
+TR014,PLAN-082,"Fire, smoke, Shiva-gate figure",planned asset (we build),Our build (planned),planned,
+TR014,AM-Fabric082A,Fabric 082 A,material,ambientCG,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/ambientcg/surface/Fabric082A
+TR014,MS-dc84b63d,Burnt Firewood,3D scan,Megascans (Fab),picked; installing in batches (bucket),gs://mahabharat-ue-render-07zg/asset-catalogue/megascans/scan/
+TR014,MX-Magic_Locomotion_Pack_zip_standing_idle,standing idle (Magic_Locomotion_Pack.zip),animation clip,Mixamo,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/mixamo/pack/Magic_Locomotion_Pack.zip
+TR014,FS-636081,"Fireball - Explode, Burn",SFX sound,Freesound,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/freesound/fire/636081.mp3
+TR014,FS-789290,Epic Soundtrack with Choir and Strings for Video Games,SFX sound,Freesound,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/freesound/battle/789290.mp3
+TR015,CAST-arjuna,Arjuna,character,Our cast,rigged,studio/cast/arjuna
+TR015,PLAN-040,"Drupada's swayamvara hall, revolving fish target, bow",planned asset (we build),Our build (planned),planned,
+TR015,SM_krk_great_bow,great bow,3D model (built),Our build (Blender script),built; in Unreal L_Kurukshetra,world/kurukshetra/hero; /mnt/project-files/kurukshetra/hero/models
+TR015,MS-1b7edec8,Clay Bowl,3D scan,Megascans (Fab),picked; installing in batches (bucket),gs://mahabharat-ue-render-07zg/asset-catalogue/megascans/scan/
+TR015,MS-8db4e28d,Oil Stain,decal,Megascans (Fab),picked; installing in batches (bucket),gs://mahabharat-ue-render-07zg/asset-catalogue/megascans/scan/
+TR015,MX-Longbow_Aiming_Pack_zip_standing_draw_ar,standing draw arrow (Longbow_Aiming_Pack.zip),animation clip,Mixamo,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/mixamo/pack/Longbow_Aiming_Pack.zip
+TR015,FS-414554,Wooden Spinning Wheel,SFX sound,Freesound,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/freesound/wooden_wheel/414554.mp3
+TR015,FS-542559,OWI_Bow string thwang.wav,SFX sound,Freesound,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/freesound/bow_string/542559.mp3
+TR016,CAST-duryodhana,Duryodhana,character,Our cast,design / sheet,studio/cast/duryodhana
+TR016,PLAN-043,"Maya Sabha: green malachite pillars, crystal water floor, gold capitals",planned asset (we build),Our build (planned),planned,
+TR016,CITY-Indraprastha,Indraprastha city set,world set (built),Our build (world/cities),built v2; in Unreal /Game/Cities,/Game/Cities/Indraprastha
+TR016,MS-1817b29a,Cracked Marble,material,Megascans (Fab),picked; installing in batches (bucket),gs://mahabharat-ue-render-07zg/asset-catalogue/megascans/surface/
+TR016,AM-Marble001,Marble 001,material,ambientCG,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/ambientcg/surface/Marble001
+TR016,MX-Male_Injured_Pack_zip_injured_stumble_id,injured stumble idle (Male_Injured_Pack.zip),animation clip,Mixamo,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/mixamo/pack/Male_Injured_Pack.zip
+TR016,UE-Basic_VFX,Basic_VFX,VFX pack (Unreal) [qty = .uasset files],Unreal project (MahabharataWorld59),in Unreal project,MahabharataWorld59/Content/Basic_VFX
+TR016,FS-524516,Water Splash in Lake 04.wav,SFX sound,Freesound,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/freesound/rain/524516.mp3
+TR016,FS-616527,"120417 Crowd reaction 'Ahh', laughter, Christopher Newton, Much Ado, Stratford stage.wav",SFX sound,Freesound,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/freesound/crowd/616527.mp3
+TR016,FS-679147,Indoor swimming pool field recording - children's pool,SFX sound,Freesound,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/freesound/crowd/679147.mp3
+TR017,CAST-shakuni,Shakuni,character,Our cast,design / sheet,studio/cast/shakuni
+TR017,PLAN-045,"Dice hall: dice, board, cushions, courtiers' seats",planned asset (we build),Our build (planned),planned,
+TR017,SK-4c2b53c1aa,Chaturanga Chess Set,3D scan,Sketchfab,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/sketchfab/scan/4c2b53c1aaeb40b5bf94148743d02e08
+TR017,AM-Fabric087,Fabric 087,material,ambientCG,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/ambientcg/surface/Fabric087
+TR017,AM-Marble011,Marble 011,material,ambientCG,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/ambientcg/surface/Marble011
+TR017,MX-Gestures_Pack_Basic_zip_happy_hand_gestu,happy hand gesture (Gestures_Pack_Basic.zip),animation clip,Mixamo,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/mixamo/pack/Gestures_Pack_Basic.zip
+TR017,FS-486296,R27-39-Metal Clanks and Hits.wav,SFX sound,Freesound,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/freesound/shield_hit/486296.mp3
+TR017,FS-869910,Slowed Swoosh,SFX sound,Freesound,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/freesound/sword/869910.mp3
+TR017,FS-752798,wooden_slide_sounds,SFX sound,Freesound,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/freesound/battle/752798.mp3
+TR018,CAST-yudhishthira,Yudhishthira,character,Our cast,design / sheet,studio/cast/yudhishthira
+TR018,PLAN-045,"Dice hall: dice, board, cushions, courtiers' seats",planned asset (we build),Our build (planned),planned,
+TR018,SK-c1b7a1dc96,Diya | Divli | Lamp,3D scan,Sketchfab,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/sketchfab/furniture/c1b7a1dc96194b73b9c9af5ac0015add
+TR018,SK-aaa99a374e,Old oil lamp,3D scan,Sketchfab,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/sketchfab/furniture/aaa99a374e0c4a98868383c42ff6ae0d
+TR018,MX-Sitting_Idle_fbx_Sitting_Idle,Sitting_Idle (Sitting_Idle.fbx),animation clip,Mixamo,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/mixamo/clip/Sitting_Idle.fbx
+TR018,MX-Agony_fbx_Agony,Agony (Agony.fbx),animation clip,Mixamo,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/mixamo/clip/Agony.fbx
+TR018,UE-TorchFire,TorchFire,VFX pack (Unreal) [qty = .uasset files],Unreal project (MahabharataWorld59),in Unreal project,MahabharataWorld59/Content/TorchFire
+TR018,FS-266414,Drone_BowedCybmal.wav,SFX sound,Freesound,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/freesound/bow_string/266414.mp3
+TR018,FS-680476,Candle wood wick flame mono 01.wav,SFX sound,Freesound,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/freesound/fire/680476.mp3
+TR018,FS-714566,Fire Crackling - Cozy Campfire & Fireplace SFX,SFX sound,Freesound,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/freesound/fire_crackling/714566.mp3
+TR019,CAST-shakuni,Shakuni,character,Our cast,design / sheet,studio/cast/shakuni
+TR019,PLAN-045,"Dice hall: dice, board, cushions, courtiers' seats",planned asset (we build),Our build (planned),planned,
+TR019,MX-Gestures_Pack_Basic_zip_being_cocky,being cocky (Gestures_Pack_Basic.zip),animation clip,Mixamo,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/mixamo/pack/Gestures_Pack_Basic.zip
+TR019,UE-Basic_VFX,Basic_VFX,VFX pack (Unreal) [qty = .uasset files],Unreal project (MahabharataWorld59),in Unreal project,MahabharataWorld59/Content/Basic_VFX
+TR019,FS-337854,small-metal-hit-01.wav,SFX sound,Freesound,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/freesound/shield_hit/337854.mp3
+TR019,FS-209175,Huhhmmmm.wav,SFX sound,Freesound,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/freesound/battle/209175.mp3
+TR020,CAST-bhishma,Bhishma,character,Our cast,design / sheet,studio/cast/bhishma
+TR020,CAST-duryodhana,Duryodhana,character,Our cast,design / sheet,studio/cast/duryodhana
+TR020,PLAN-062,Dhritarashtra's court and assembly for Krishna's embassy,planned asset (we build),Our build (planned),planned,
+TR020,HST-throne_hall,throne hall,3D model (built),Our build (TRELLIS.2 / Blender),built; in Unreal /Game/Hastinapur,MahabharataWorld/Content/Hastinapur
+TR020,SK-7c37befafb,Throne Chair,3D scan,Sketchfab,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/sketchfab/furniture/7c37befafbed42058935870e71018232
+TR020,MX-Sitting_fbx_Sitting,Sitting (Sitting.fbx),animation clip,Mixamo,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/mixamo/clip/Sitting.fbx
+TR020,MX-Quick_Formal_Bow_fbx_Quick_Formal_Bow,Quick_Formal_Bow (Quick_Formal_Bow.fbx),animation clip,Mixamo,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/mixamo/clip/Quick_Formal_Bow.fbx
+TR020,FS-711148,The Creepy War Atmosphere Will Give You Goosebumps,SFX sound,Freesound,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/freesound/war_cry/711148.mp3
+TR020,FS-766658,murmuring,SFX sound,Freesound,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/freesound/crowd/766658.mp3
+TR020,FS-438385,G28-25-Crowd Walla in Courtroom.wav,SFX sound,Freesound,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/freesound/crowd/438385.mp3
+TR021,PLAN-062,Dhritarashtra's court and assembly for Krishna's embassy,planned asset (we build),Our build (planned),planned,
+TR021,MX-Praying_fbx_Praying,Praying (Praying.fbx),animation clip,Mixamo,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/mixamo/clip/Praying.fbx
+TR021,UE-Free_Magic,Free_Magic,VFX pack (Unreal) [qty = .uasset files],Unreal project (MahabharataWorld59),in Unreal project,MahabharataWorld59/Content/Free_Magic
+TR021,UE-AbsorbtionFX,AbsorbtionFX,VFX pack (Unreal) [qty = .uasset files],Unreal project (MahabharataWorld59),in Unreal project,MahabharataWorld59/Content/AbsorbtionFX
+TR021,FX-sacred_ring,Sacred ring,2D FX (code),Our FX library (studio/fx/fxlib.py),built,studio/fx/fxlib.py:sacred_ring
+TR021,FS-789290,Epic Soundtrack with Choir and Strings for Video Games,SFX sound,Freesound,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/freesound/battle/789290.mp3
+TR021,FS-875778,"Voices from Your Soul – Ethereal Ambient Soundscape with Breathy Flute, Bowed Strings and Felt Bells by FILIGRANA",SFX sound,Freesound,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/freesound/bow_string/875778.mp3
+TR021,FS-735577,Clapping Large Crowd at Choir Concert 17,SFX sound,Freesound,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/freesound/crowd_cheer/735577.mp3
+TR022,CAST-bhima,Bhima,character,Our cast,design / sheet,studio/cast/bhima
+TR022,PLAN-079,Maces (Bhima's and Duryodhana's),planned asset (we build),Our build (planned),planned,
+TR022,SM_krk_gada,gada,3D model (built),Our build (Blender script),built; in Unreal L_Kurukshetra,world/kurukshetra/hero; /mnt/project-files/kurukshetra/hero/models
+TR022,MX-Yelling_fbx_Yelling,Yelling (Yelling.fbx),animation clip,Mixamo,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/mixamo/clip/Yelling.fbx
+TR022,MX-Pro_Melee_Axe_Pack_zip_standing_taunt_ba,standing taunt battlecry (Pro_Melee_Axe_Pack.zip),animation clip,Mixamo,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/mixamo/pack/Pro_Melee_Axe_Pack.zip
+TR022,UE-TorchFire,TorchFire,VFX pack (Unreal) [qty = .uasset files],Unreal project (MahabharataWorld59),in Unreal project,MahabharataWorld59/Content/TorchFire
+TR022,FX-sun_fire,Gold sun-fire,2D FX (code),Our FX library (studio/fx/fxlib.py),built,studio/fx/fxlib.py:sun_fire
+TR022,FS-771323,Battle Cry,SFX sound,Freesound,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/freesound/war_cry/771323.mp3
+TR022,FS-34091,Drum.mp3,SFX sound,Freesound,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/freesound/army_march/34091.mp3
+TR022,FS-632099,war_drums.mp3,SFX sound,Freesound,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/freesound/war_drum/632099.mp3
+TR024,PLAN-062,Dhritarashtra's court and assembly for Krishna's embassy,planned asset (we build),Our build (planned),planned,
+TR024,MX-Gestures_Pack_Basic_zip_angry_gesture,angry gesture (Gestures_Pack_Basic.zip),animation clip,Mixamo,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/mixamo/pack/Gestures_Pack_Basic.zip
+TR024,UE-TorchFire,TorchFire,VFX pack (Unreal) [qty = .uasset files],Unreal project (MahabharataWorld59),in Unreal project,MahabharataWorld59/Content/TorchFire
+TR024,FS-779877,"Wood fire crackling, near flames",SFX sound,Freesound,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/freesound/fire/779877.mp3
+TR024,FS-679405,Fire close 1.wav,SFX sound,Freesound,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/freesound/fire/679405.mp3
+TR024,FS-717579,Fireplace Fire Crackling,SFX sound,Freesound,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/freesound/fire_crackling/717579.mp3
+TR025,CAST-yudhishthira,Yudhishthira,character,Our cast,design / sheet,studio/cast/yudhishthira
+TR025,CAST-bhima,Bhima,character,Our cast,design / sheet,studio/cast/bhima
+TR025,CAST-arjuna,Arjuna,character,Our cast,rigged,studio/cast/arjuna
+TR025,CAST-nakula,Nakula,character,Our cast,design / sheet,studio/cast/nakula
+TR025,CAST-sahadeva,Sahadeva,character,Our cast,design / sheet,studio/cast/sahadeva
+TR025,SET-forest_ruins,Forest ruins level,world set (built),Our build (world/forest),built (UE 5.9 copy),MahabharataWorld59 ForestRuins
+TR025,MS-dae56d09,Forest Floor,material,Megascans (Fab),picked; installing in batches (bucket),gs://mahabharat-ue-render-07zg/asset-catalogue/megascans/surface/
+TR025,MS-348e3c45,Nordic Forest Tree Trunk Spruce Large,plant,Megascans (Fab),picked; installing in batches (bucket),gs://mahabharat-ue-render-07zg/asset-catalogue/megascans/scan/
+TR025,PO-autumn_forest_04,Autumn Forest 04,HDRI sky,Poly Haven,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/polyhaven/hdri/autumn_forest_04
+TR025,MX-Pro_Sword_and_Shield_Pack_zip_sword_and_,sword and shield casting (2) (Pro_Sword_and_Shield_Pack.zip),animation clip,Mixamo,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/mixamo/pack/Pro_Sword_and_Shield_Pack.zip
+TR025,FS-640187,Woodland Atmos 01 03-06-2022.wav,SFX sound,Freesound,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/freesound/forest_ambience/640187.mp3
+TR025,FS-121965,Nord_Odal_Nyhus_04_juni_2011_quiet_forest_birds_insects_leaf_rustle_02.wav,SFX sound,Freesound,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/freesound/forest_birds/121965.mp3
+TR025,FS-669113,LateSummer quiet woods and Leaves and Wind SEPTEMBER 13 2022.WAV,SFX sound,Freesound,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/freesound/forest_ambience/669113.mp3
+TR108,CAST-bhima,Bhima,character,Our cast,design / sheet,studio/cast/bhima
+TR108,PLAN-072,Ghatotkacha (rakshasa) and his chariot,planned asset (we build),Our build (planned),planned,
+TR108,MS-fd9669f8,Nordic Forest Tree Uprooted Small,3D scan,Megascans (Fab),picked; installing in batches (bucket),gs://mahabharat-ue-render-07zg/asset-catalogue/megascans/scan/
+TR108,MS-a7e3d289,Large Fallen Tree,plant,Megascans (Fab),picked; installing in batches (bucket),gs://mahabharat-ue-render-07zg/asset-catalogue/megascans/scan/
+TR108,MX-Pro_Melee_Axe_Pack_zip_standing_melee_at,standing melee attack kick ver. 2 (Pro_Melee_Axe_Pack.zip),animation clip,Mixamo,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/mixamo/pack/Pro_Melee_Axe_Pack.zip
+TR108,UE-Basic_VFX,Basic_VFX,VFX pack (Unreal) [qty = .uasset files],Unreal project (MahabharataWorld59),in Unreal project,MahabharataWorld59/Content/Basic_VFX
+TR108,FX-dust_burst,Dust burst,2D FX (code),Our FX library (studio/fx/fxlib.py),built,studio/fx/fxlib.py:dust_burst
+TR108,FX-shockwave,Shockwave ring,2D FX (code),Our FX library (studio/fx/fxlib.py),built,studio/fx/fxlib.py:shockwave
+TR108,FS-767324,WOODFric_Knife Carving Wood_HvD_OwSFX,SFX sound,Freesound,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/freesound/arrow/767324.mp3
+TR108,FS-212433,Large Dinosaur Roar,SFX sound,Freesound,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/freesound/elephant/212433.mp3
+TR108,FS-854111,custom_unlimited_bladeworks_berserker_roar_sound_05132026,SFX sound,Freesound,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/freesound/elephant/854111.mp3
+TR026,CAST-arjuna_bare,Arjuna Bare,character,Our cast,rigged,studio/cast/arjuna_bare
+TR026,MS-9fc0937c,Trampled Snow,material,Megascans (Fab),picked; installing in batches (bucket),gs://mahabharat-ue-render-07zg/asset-catalogue/megascans/surface/
+TR026,MS-82a92999,Ice Cliff,3D scan,Megascans (Fab),picked; installing in batches (bucket),gs://mahabharat-ue-render-07zg/asset-catalogue/megascans/scan/
+TR026,PO-winter_lake_01,Winter Lake 01,HDRI sky,Poly Haven,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/polyhaven/hdri/winter_lake_01
+TR026,MX-Praying__1_fbx_Praying__1_,Praying_(1) (Praying_(1).fbx),animation clip,Mixamo,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/mixamo/clip/Praying_(1).fbx
+TR026,FX-lightning,Blue lightning,2D FX (code),Our FX library (studio/fx/fxlib.py),built,studio/fx/fxlib.py:lightning
+TR026,FX-lightning_wrap,Lightning wrap,2D FX (code),Our FX library (studio/fx/fxlib.py),built,studio/fx/fxlib.py:lightning_wrap
+TR026,FS-322210,Deep thunder clap 03.wav,SFX sound,Freesound,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/freesound/rain/322210.mp3
+TR026,FS-438876,G56-21-Winter Wind.wav,SFX sound,Freesound,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/freesound/wind/438876.mp3
+TR026,FS-744766,Close lightning strike,SFX sound,Freesound,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/freesound/thunder/744766.mp3
+TR027,CAST-krishna,Krishna,character,Our cast,rigged,studio/cast/krishna
+TR027,CAST-bhishma,Bhishma,character,Our cast,design / sheet,studio/cast/bhishma
+TR027,CAST-duryodhana,Duryodhana,character,Our cast,design / sheet,studio/cast/duryodhana
+TR027,HST-throne_hall,throne hall,3D model (built),Our build (TRELLIS.2 / Blender),built; in Unreal /Game/Hastinapur,MahabharataWorld/Content/Hastinapur
+TR027,PLAN-062,Dhritarashtra's court and assembly for Krishna's embassy,planned asset (we build),Our build (planned),planned,
+TR027,MS-1817b29a,Cracked Marble,material,Megascans (Fab),picked; installing in batches (bucket),gs://mahabharat-ue-render-07zg/asset-catalogue/megascans/surface/
+TR027,MX-Pro_Magic_Pack_zip_Standing_Walk_Forward,Standing Walk Forward (Pro_Magic_Pack.zip),animation clip,Mixamo,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/mixamo/pack/Pro_Magic_Pack.zip
+TR027,FS-769403,foley footsteps walking on concrete slow dirt,SFX sound,Freesound,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/freesound/footsteps_dirt/769403.mp3
+TR027,FS-789290,Epic Soundtrack with Choir and Strings for Video Games,SFX sound,Freesound,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/freesound/battle/789290.mp3
+TR028,CAST-duryodhana,Duryodhana,character,Our cast,design / sheet,studio/cast/duryodhana
+TR028,HST-throne_hall,throne hall,3D model (built),Our build (TRELLIS.2 / Blender),built; in Unreal /Game/Hastinapur,MahabharataWorld/Content/Hastinapur
+TR028,PLAN-045,"Dice hall: dice, board, cushions, courtiers' seats",planned asset (we build),Our build (planned),planned,
+TR028,MX-Standing_Arguing_fbx_Standing_Arguing,Standing_Arguing (Standing_Arguing.fbx),animation clip,Mixamo,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/mixamo/clip/Standing_Arguing.fbx
+TR028,MX-Talking_fbx_Talking,Talking (Talking.fbx),animation clip,Mixamo,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/mixamo/clip/Talking.fbx
+TR028,MS-1817b29a,Cracked Marble,material,Megascans (Fab),picked; installing in batches (bucket),gs://mahabharat-ue-render-07zg/asset-catalogue/megascans/surface/
+TR028,FS-348167,room-tone wind 6bft 150518_03.wav,SFX sound,Freesound,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/freesound/wind/348167.mp3
+TR029,CAST-krishna,Krishna,character,Our cast,rigged,studio/cast/krishna
+TR029,PLAN-063,Vishvarupa effect elements,planned asset (we build),Our build (planned),planned,
+TR029,FX-flash,Flash frame,2D FX (code),Our FX library (studio/fx/fxlib.py),built,studio/fx/fxlib.py:flash
+TR029,FX-sun_fire,Gold sun-fire,2D FX (code),Our FX library (studio/fx/fxlib.py),built,studio/fx/fxlib.py:sun_fire
+TR029,UE-Free_Magic,Free_Magic,VFX pack (Unreal) [qty = .uasset files],Unreal project (MahabharataWorld59),in Unreal project,MahabharataWorld59/Content/Free_Magic
+TR029,UE-AbsorbtionFX,AbsorbtionFX,VFX pack (Unreal) [qty = .uasset files],Unreal project (MahabharataWorld59),in Unreal project,MahabharataWorld59/Content/AbsorbtionFX
+TR029,HST-throne_hall,throne hall,3D model (built),Our build (TRELLIS.2 / Blender),built; in Unreal /Game/Hastinapur,MahabharataWorld/Content/Hastinapur
+TR029,MX-Pro_Magic_Pack_zip_Standing_2H_Magic_Are,Standing 2H Magic Area Attack 02 (Pro_Magic_Pack.zip),animation clip,Mixamo,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/mixamo/pack/Pro_Magic_Pack.zip
+TR029,FS-265554,Studio roar,SFX sound,Freesound,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/freesound/war_cry/265554.mp3
+TR029,FS-789290,Epic Soundtrack with Choir and Strings for Video Games,SFX sound,Freesound,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/freesound/battle/789290.mp3
+TR104,SK-053ca51091,"Head of a Deva, 1181-1218 CE",3D scan,Sketchfab,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/sketchfab/scan/053ca510913d44cb9c9b3d4c0fc543a1
+TR104,PLAN-024,"Hero animals rigged (horse, elephant): build on our rigs",planned asset (we build),Our build (planned),planned,
+TR104,HST-royal_elephant,royal elephant,3D model (built),Our build (TRELLIS.2 / Blender),built; in Unreal /Game/Hastinapur,MahabharataWorld/Content/Hastinapur
+TR104,FX-lightning,Blue lightning,2D FX (code),Our FX library (studio/fx/fxlib.py),built,studio/fx/fxlib.py:lightning
+TR104,FX-flash,Flash frame,2D FX (code),Our FX library (studio/fx/fxlib.py),built,studio/fx/fxlib.py:flash
+TR104,PO-wasteland_clouds_puresky,Wasteland Clouds (Pure Sky),HDRI sky,Poly Haven,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/polyhaven/hdri/wasteland_clouds_puresky
+TR104,UE-Free_Spells,Free_Spells,VFX pack (Unreal) [qty = .uasset files],Unreal project (MahabharataWorld59),in Unreal project,MahabharataWorld59/Content/Free_Spells
+TR104,FS-437949,G12-17-Elephant Trumpeting.wav,SFX sound,Freesound,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/freesound/elephant/437949.mp3
+TR104,FS-479814,R01-34-Elephant trumpet.wav,SFX sound,Freesound,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/freesound/elephant_trumpet/479814.mp3
+TR104,FS-518090,Strong Wind 03.wav,SFX sound,Freesound,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/freesound/wind/518090.mp3
+TR030,CAST-krishna,Krishna,character,Our cast,rigged,studio/cast/krishna
+TR030,CAST-karna,Karna,character,Our cast,rigged,studio/cast/karna
+TR030,HST-ghat_steps,ghat steps,3D model (built),Our build (TRELLIS.2 / Blender),built; in Unreal /Game/Hastinapur,MahabharataWorld/Content/Hastinapur
+TR030,MS-c00e91e9,Tundra Riverbed,material,Megascans (Fab),picked; installing in batches (bucket),gs://mahabharat-ue-render-07zg/asset-catalogue/megascans/surface/
+TR030,PO-belfast_sunset,Belfast Sunset,HDRI sky,Poly Haven,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/polyhaven/hdri/belfast_sunset
+TR030,MS-813aac7f,Beach Sand With Pebbles,material,Megascans (Fab),picked; installing in batches (bucket),gs://mahabharat-ue-render-07zg/asset-catalogue/megascans/surface/
+TR030,MX-Talking_fbx_Talking,Talking (Talking.fbx),animation clip,Mixamo,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/mixamo/clip/Talking.fbx
+TR030,MX-Crying_fbx_Crying,Crying (Crying.fbx),animation clip,Mixamo,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/mixamo/clip/Crying.fbx
+TR030,FS-266414,Drone_BowedCybmal.wav,SFX sound,Freesound,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/freesound/bow_string/266414.mp3
+TR030,FS-474015,EVOLVING DRONE PAD,SFX sound,Freesound,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/freesound/stream_water/474015.mp3
+TR031,CAST-karna,Karna,character,Our cast,rigged,studio/cast/karna
+TR031,SK-27834259e0,1915.338.2 Deity Earring,3D scan,Sketchfab,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/sketchfab/scan/27834259e0c944af8647b9db1f1f851d
+TR031,PLAN-020,"Weapons: bows, arrows, quivers, maces, swords, shields, spears, discus",planned asset (we build),Our build (planned),planned,
+TR031,FX-sun_fire,Gold sun-fire,2D FX (code),Our FX library (studio/fx/fxlib.py),built,studio/fx/fxlib.py:sun_fire
+TR031,UE-AbsorbtionFX,AbsorbtionFX,VFX pack (Unreal) [qty = .uasset files],Unreal project (MahabharataWorld59),in Unreal project,MahabharataWorld59/Content/AbsorbtionFX
+TR031,MX-Kneeling_Down_fbx_Kneeling_Down,Kneeling_Down (Kneeling_Down.fbx),animation clip,Mixamo,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/mixamo/clip/Kneeling_Down.fbx
+TR031,MX-Gestures_Pack_Basic_zip_acknowledging,acknowledging (Gestures_Pack_Basic.zip),animation clip,Mixamo,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/mixamo/pack/Gestures_Pack_Basic.zip
+TR031,FS-789290,Epic Soundtrack with Choir and Strings for Video Games,SFX sound,Freesound,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/freesound/battle/789290.mp3
+TR031,FS-216496,eerie gritty haunting female voice singing ,SFX sound,Freesound,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/freesound/battle/216496.mp3
+TR032,CAST-karna,Karna,character,Our cast,rigged,studio/cast/karna
+TR032,PLAN-025,Crowd body bases and clothing variations,planned asset (we build),Our build (planned),planned,
+TR032,HST-ghat_steps,ghat steps,3D model (built),Our build (TRELLIS.2 / Blender),built; in Unreal /Game/Hastinapur,MahabharataWorld/Content/Hastinapur
+TR032,PO-kiara_1_dawn,Kiara 1 Dawn,HDRI sky,Poly Haven,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/polyhaven/hdri/kiara_1_dawn
+TR032,MS-ecca0e0f,Mossy Riverbed,material,Megascans (Fab),picked; installing in batches (bucket),gs://mahabharat-ue-render-07zg/asset-catalogue/megascans/surface/
+TR032,MX-Talking_fbx_Talking,Talking (Talking.fbx),animation clip,Mixamo,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/mixamo/clip/Talking.fbx
+TR032,MX-Gestures_Pack_Basic_zip_happy_hand_gestu,happy hand gesture (Gestures_Pack_Basic.zip),animation clip,Mixamo,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/mixamo/pack/Gestures_Pack_Basic.zip
+TR032,FS-722875,Relaxing River Sound,SFX sound,Freesound,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/freesound/river/722875.mp3
+TR032,FS-553606,Soft flowing water very close to the river,SFX sound,Freesound,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/freesound/river/553606.mp3
+TR033,PLAN-066,Kurukshetra plain kit (exists: kurukshetra/),planned asset (we build),Our build (planned),planned,
+TR033,PLAN-067,"Army formations (instanced crowds), standards, umbrellas",planned asset (we build),Our build (planned),planned,
+TR033,SM_krk_rank_chariot,rank chariot,3D model (built),Our build (Blender script),built; in Unreal L_Kurukshetra,world/kurukshetra/hero; /mnt/project-files/kurukshetra/hero/models
+TR033,SM_krk_war_elephant,war elephant,3D model (built),Our build (Blender script),built; in Unreal L_Kurukshetra,world/kurukshetra/hero; /mnt/project-files/kurukshetra/hero/models
+TR033,SM_krk_ape_banner,ape banner,3D model (built),Our build (Blender script),built; in Unreal L_Kurukshetra,world/kurukshetra/hero; /mnt/project-files/kurukshetra/hero/models
+TR033,FX-dust_burst,Dust burst,2D FX (code),Our FX library (studio/fx/fxlib.py),built,studio/fx/fxlib.py:dust_burst
+TR033,PO-syferfontein_0d_clear,Syferfontein 0d Clear,HDRI sky,Poly Haven,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/polyhaven/hdri/syferfontein_0d_clear
+TR033,MS-229dfc91,Dry Soil Ground,material,Megascans (Fab),picked; installing in batches (bucket),gs://mahabharat-ue-render-07zg/asset-catalogue/megascans/surface/
+TR033,FS-819229,Millitary music - marching drums,SFX sound,Freesound,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/freesound/army_march/819229.mp3
+TR033,FS-632099,war_drums.mp3,SFX sound,Freesound,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/freesound/war_drum/632099.mp3
+TR033,FS-321030,Loop_Jungle_War_Drums_00.wav,SFX sound,Freesound,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/freesound/war_drum/321030.mp3
+TR034,CAST-bhishma,Bhishma,character,Our cast,design / sheet,studio/cast/bhishma
+TR034,SM_krk_bhishma_chariot,bhishma chariot,3D model (built),Our build (Blender script),built; in Unreal L_Kurukshetra,world/kurukshetra/hero; /mnt/project-files/kurukshetra/hero/models
+TR034,SM_krk_conch,conch,3D model (built),Our build (Blender script),built; in Unreal L_Kurukshetra,world/kurukshetra/hero; /mnt/project-files/kurukshetra/hero/models
+TR034,MX-Yelling_fbx_Yelling,Yelling (Yelling.fbx),animation clip,Mixamo,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/mixamo/clip/Yelling.fbx
+TR034,FS-78974,Conch.wav,SFX sound,Freesound,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/freesound/conch/78974.mp3
+TR034,FS-265554,Studio roar,SFX sound,Freesound,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/freesound/war_cry/265554.mp3
+TR034,FS-621350,Male Yelling out a War Cry 1 - WITH reverb.wav,SFX sound,Freesound,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/freesound/war_cry/621350.mp3
+TR035,CAST-krishna,Krishna,character,Our cast,rigged,studio/cast/krishna
+TR035,SM_krk_arjuna_chariot,arjuna chariot,3D model (built),Our build (Blender script),built; in Unreal L_Kurukshetra,world/kurukshetra/hero; /mnt/project-files/kurukshetra/hero/models
+TR035,SM_krk_conch,conch,3D model (built),Our build (Blender script),built; in Unreal L_Kurukshetra,world/kurukshetra/hero; /mnt/project-files/kurukshetra/hero/models
+TR035,MX-Pro_Magic_Pack_zip_standing_idle,standing idle (Pro_Magic_Pack.zip),animation clip,Mixamo,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/mixamo/pack/Pro_Magic_Pack.zip
+TR035,FS-570665,conch-middle-00.flac,SFX sound,Freesound,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/freesound/conch/570665.mp3
+TR035,FS-528598,scary conch shell.wav,SFX sound,Freesound,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/freesound/conch/528598.mp3
+TR035,FS-731214,"AMB-Restaurant,Walla,Bells,ConchShell-2Jul2022,1908H-PatanDurbar,Nepal",SFX sound,Freesound,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/freesound/conch/731214.mp3
+TR036,CAST-arjuna,Arjuna,character,Our cast,rigged,studio/cast/arjuna
+TR036,SM_krk_arjuna_chariot,arjuna chariot,3D model (built),Our build (Blender script),built; in Unreal L_Kurukshetra,world/kurukshetra/hero; /mnt/project-files/kurukshetra/hero/models
+TR036,SM_krk_conch,conch,3D model (built),Our build (Blender script),built; in Unreal L_Kurukshetra,world/kurukshetra/hero; /mnt/project-files/kurukshetra/hero/models
+TR036,MX-Pro_Longbow_Pack_zip_standing_idle_01,standing idle 01 (Pro_Longbow_Pack.zip),animation clip,Mixamo,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/mixamo/pack/Pro_Longbow_Pack.zip
+TR036,FS-570664,conch-rhymer-00.flac,SFX sound,Freesound,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/freesound/conch/570664.mp3
+TR036,FS-479998,R12-46-Blowing Note on Cow Horn.wav,SFX sound,Freesound,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/freesound/conch/479998.mp3
+TR036,FS-693727,Ocean Sounds with Conch Shell,SFX sound,Freesound,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/freesound/conch/693727.mp3
+TR037,CAST-bhima,Bhima,character,Our cast,design / sheet,studio/cast/bhima
+TR037,SM_krk_rank_chariot,rank chariot,3D model (built),Our build (Blender script),built; in Unreal L_Kurukshetra,world/kurukshetra/hero; /mnt/project-files/kurukshetra/hero/models
+TR037,SM_krk_conch,conch,3D model (built),Our build (Blender script),built; in Unreal L_Kurukshetra,world/kurukshetra/hero; /mnt/project-files/kurukshetra/hero/models
+TR037,MX-Pro_Melee_Axe_Pack_zip_standing_idle,standing idle (Pro_Melee_Axe_Pack.zip),animation clip,Mixamo,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/mixamo/pack/Pro_Melee_Axe_Pack.zip
+TR037,FS-528597,conch scary 01.wav,SFX sound,Freesound,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/freesound/conch/528597.mp3
+TR037,FS-102875,Mayan Dance Shakers Drumming Conch Horn Blow.WAV,SFX sound,Freesound,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/freesound/conch/102875.mp3
+TR037,FS-550446,Damaru & Conch.mp3,SFX sound,Freesound,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/freesound/conch/550446.mp3
+TR038,CAST-yudhishthira,Yudhishthira,character,Our cast,design / sheet,studio/cast/yudhishthira
+TR038,SM_krk_rank_chariot,rank chariot,3D model (built),Our build (Blender script),built; in Unreal L_Kurukshetra,world/kurukshetra/hero; /mnt/project-files/kurukshetra/hero/models
+TR038,SM_krk_conch,conch,3D model (built),Our build (Blender script),built; in Unreal L_Kurukshetra,world/kurukshetra/hero; /mnt/project-files/kurukshetra/hero/models
+TR038,MX-Pro_Magic_Pack_zip_standing_idle_02,standing idle 02 (Pro_Magic_Pack.zip),animation clip,Mixamo,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/mixamo/pack/Pro_Magic_Pack.zip
+TR038,FS-64830,Snailhorn.wav,SFX sound,Freesound,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/freesound/conch/64830.mp3
+TR038,FS-467959,come back horn1.wav,SFX sound,Freesound,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/freesound/conch/467959.mp3
+TR038,FS-319421,HORN.WAV,SFX sound,Freesound,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/freesound/shell_horn/319421.mp3
+TR039,CAST-nakula,Nakula,character,Our cast,design / sheet,studio/cast/nakula
+TR039,CAST-sahadeva,Sahadeva,character,Our cast,design / sheet,studio/cast/sahadeva
+TR039,SM_krk_rank_chariot,rank chariot,3D model (built),Our build (Blender script),built; in Unreal L_Kurukshetra,world/kurukshetra/hero; /mnt/project-files/kurukshetra/hero/models
+TR039,SM_krk_conch,conch,3D model (built),Our build (Blender script),built; in Unreal L_Kurukshetra,world/kurukshetra/hero; /mnt/project-files/kurukshetra/hero/models
+TR039,MX-Gestures_Pack_Basic_zip_acknowledging,acknowledging (Gestures_Pack_Basic.zip),animation clip,Mixamo,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/mixamo/pack/Gestures_Pack_Basic.zip
+TR039,FS-570665,conch-middle-00.flac,SFX sound,Freesound,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/freesound/conch/570665.mp3
+TR039,FS-570664,conch-rhymer-00.flac,SFX sound,Freesound,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/freesound/conch/570664.mp3
+TR039,FS-78974,Conch.wav,SFX sound,Freesound,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/freesound/conch/78974.mp3
+TR040,CAST-arjuna,Arjuna,character,Our cast,rigged,studio/cast/arjuna
+TR040,SM_krk_great_bow,great bow,3D model (built),Our build (Blender script),built; in Unreal L_Kurukshetra,world/kurukshetra/hero; /mnt/project-files/kurukshetra/hero/models
+TR040,SM_krk_arjuna_chariot,arjuna chariot,3D model (built),Our build (Blender script),built; in Unreal L_Kurukshetra,world/kurukshetra/hero; /mnt/project-files/kurukshetra/hero/models
+TR040,MX-Agony_fbx_Agony,Agony (Agony.fbx),animation clip,Mixamo,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/mixamo/clip/Agony.fbx
+TR040,MX-Crying_fbx_Crying,Crying (Crying.fbx),animation clip,Mixamo,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/mixamo/clip/Crying.fbx
+TR040,FS-792414,custom_TMNT_2012_style_body_fall_and_crash_03142025,SFX sound,Freesound,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/freesound/battle/792414.mp3
+TR040,FS-807389,Weapon - Fall on carpet,SFX sound,Freesound,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/freesound/battle/807389.mp3
+TR040,FS-752798,wooden_slide_sounds,SFX sound,Freesound,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/freesound/battle/752798.mp3
+TR041,CAST-krishna,Krishna,character,Our cast,rigged,studio/cast/krishna
+TR041,CAST-arjuna,Arjuna,character,Our cast,rigged,studio/cast/arjuna
+TR041,SM_krk_arjuna_chariot,arjuna chariot,3D model (built),Our build (Blender script),built; in Unreal L_Kurukshetra,world/kurukshetra/hero; /mnt/project-files/kurukshetra/hero/models
+TR041,PLAN-067,"Army formations (instanced crowds), standards, umbrellas",planned asset (we build),Our build (planned),planned,
+TR041,FX-dust_burst,Dust burst,2D FX (code),Our FX library (studio/fx/fxlib.py),built,studio/fx/fxlib.py:dust_burst
+TR041,MX-Pro_Magic_Pack_zip_Standing_Turn_Left_90,Standing Turn Left 90 (Pro_Magic_Pack.zip),animation clip,Mixamo,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/mixamo/pack/Pro_Magic_Pack.zip
+TR041,FS-479429,SFX: Heavy Low Wind,SFX sound,Freesound,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/freesound/storm/479429.mp3
+TR042,CAST-krishna,Krishna,character,Our cast,rigged,studio/cast/krishna
+TR042,PLAN-063,Vishvarupa effect elements,planned asset (we build),Our build (planned),planned,
+TR042,FX-sun_fire,Gold sun-fire,2D FX (code),Our FX library (studio/fx/fxlib.py),built,studio/fx/fxlib.py:sun_fire
+TR042,FX-sacred_ring,Sacred ring,2D FX (code),Our FX library (studio/fx/fxlib.py),built,studio/fx/fxlib.py:sacred_ring
+TR042,SM_krk_gada,gada,3D model (built),Our build (Blender script),built; in Unreal L_Kurukshetra,world/kurukshetra/hero; /mnt/project-files/kurukshetra/hero/models
+TR042,SM_krk_conch,conch,3D model (built),Our build (Blender script),built; in Unreal L_Kurukshetra,world/kurukshetra/hero; /mnt/project-files/kurukshetra/hero/models
+TR042,UE-Fab_Lotus_Golden_Urli,Lotus_Golden_Urli,Unreal content pack [qty = .uasset files],Unreal project (MahabharataWorld59),in Unreal project,MahabharataWorld59/Content/Fab/Lotus_Golden_Urli
+TR042,CAST-arjuna,Arjuna,character,Our cast,rigged,studio/cast/arjuna
+TR042,MX-Kneeling_Down_fbx_Kneeling_Down,Kneeling_Down (Kneeling_Down.fbx),animation clip,Mixamo,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/mixamo/clip/Kneeling_Down.fbx
+TR042,FS-789290,Epic Soundtrack with Choir and Strings for Video Games,SFX sound,Freesound,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/freesound/battle/789290.mp3
+TR042,FS-459875,Warrior bass T.wav,SFX sound,Freesound,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/freesound/battle/459875.mp3
+TR042,FS-216496,eerie gritty haunting female voice singing ,SFX sound,Freesound,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/freesound/battle/216496.mp3
+TR044,CAST-krishna,Krishna,character,Our cast,rigged,studio/cast/krishna
+TR044,CAST-arjuna,Arjuna,character,Our cast,rigged,studio/cast/arjuna
+TR044,SM_krk_arjuna_chariot,arjuna chariot,3D model (built),Our build (Blender script),built; in Unreal L_Kurukshetra,world/kurukshetra/hero; /mnt/project-files/kurukshetra/hero/models
+TR044,SM_krk_horse_white,horse white,3D model (built),Our build (Blender script),built; in Unreal L_Kurukshetra,world/kurukshetra/hero; /mnt/project-files/kurukshetra/hero/models
+TR044,SM_krk_horse_team,horse team,3D model (built),Our build (Blender script),built; in Unreal L_Kurukshetra,world/kurukshetra/hero; /mnt/project-files/kurukshetra/hero/models
+TR044,PLAN-066,Kurukshetra plain kit (exists: kurukshetra/),planned asset (we build),Our build (planned),planned,
+TR044,MS-229dfc91,Dry Soil Ground,material,Megascans (Fab),picked; installing in batches (bucket),gs://mahabharat-ue-render-07zg/asset-catalogue/megascans/surface/
+TR044,FX-dust_burst,Dust burst,2D FX (code),Our FX library (studio/fx/fxlib.py),built,studio/fx/fxlib.py:dust_burst
+TR044,FS-479682,R13-10-Horse Gallop.wav,SFX sound,Freesound,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/freesound/horse_gallop/479682.mp3
+TR044,FS-34091,Drum.mp3,SFX sound,Freesound,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/freesound/army_march/34091.mp3
+TR044,FS-437071,G52-04-Wagon Wheels.wav,SFX sound,Freesound,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/freesound/wooden_wheel/437071.mp3
+TR044,FS-479738,R14-01-Horses Galloping.wav,SFX sound,Freesound,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/freesound/horse_gallop/479738.mp3
+TR045,SM_krk_arrow_cluster,arrow cluster,3D model (built),Our build (Blender script),built; in Unreal L_Kurukshetra,world/kurukshetra/hero; /mnt/project-files/kurukshetra/hero/models
+TR045,PLAN-020,"Weapons: bows, arrows, quivers, maces, swords, shields, spears, discus",planned asset (we build),Our build (planned),planned,
+TR045,PLAN-066,Kurukshetra plain kit (exists: kurukshetra/),planned asset (we build),Our build (planned),planned,
+TR045,PO-syferfontein_1d_clear,Syferfontein 1d Clear,HDRI sky,Poly Haven,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/polyhaven/hdri/syferfontein_1d_clear
+TR045,FX-arrow_streak,Arrow streak,2D FX (code),Our FX library (studio/fx/fxlib.py),built,studio/fx/fxlib.py:arrow_streak
+TR045,FS-438618,G39-01-Arrows fly by.wav,SFX sound,Freesound,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/freesound/arrow/438618.mp3
+TR045,FS-527435,arrow cutting through the air.wav,SFX sound,Freesound,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/freesound/arrow/527435.mp3
+TR045,FS-789389,Arrow Flyby,SFX sound,Freesound,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/freesound/arrow/789389.mp3
+TR046,CAST-bhishma,Bhishma,character,Our cast,design / sheet,studio/cast/bhishma
+TR046,CAST-arjuna,Arjuna,character,Our cast,rigged,studio/cast/arjuna
+TR046,PLAN-025,Crowd body bases and clothing variations,planned asset (we build),Our build (planned),planned,
+TR046,SM_krk_bhishma_chariot,bhishma chariot,3D model (built),Our build (Blender script),built; in Unreal L_Kurukshetra,world/kurukshetra/hero; /mnt/project-files/kurukshetra/hero/models
+TR046,SM_krk_arjuna_chariot,arjuna chariot,3D model (built),Our build (Blender script),built; in Unreal L_Kurukshetra,world/kurukshetra/hero; /mnt/project-files/kurukshetra/hero/models
+TR046,SM_krk_great_bow,great bow,3D model (built),Our build (Blender script),built; in Unreal L_Kurukshetra,world/kurukshetra/hero; /mnt/project-files/kurukshetra/hero/models
+TR046,PLAN-066,Kurukshetra plain kit (exists: kurukshetra/),planned asset (we build),Our build (planned),planned,
+TR046,MX-Pro_Longbow_Pack_zip_standing_draw_arrow,standing draw arrow (Pro_Longbow_Pack.zip),animation clip,Mixamo,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/mixamo/pack/Pro_Longbow_Pack.zip
+TR046,FS-819229,Millitary music - marching drums,SFX sound,Freesound,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/freesound/army_march/819229.mp3
+TR046,FS-534940,ARROW_SHOOT_SINGLE_03.wav,SFX sound,Freesound,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/freesound/arrow/534940.mp3
+TR046,FS-321032,Loop_Jungle_War_Drums_02.wav,SFX sound,Freesound,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/freesound/war_drum/321032.mp3
+TR047,CAST-bhishma,Bhishma,character,Our cast,design / sheet,studio/cast/bhishma
+TR047,PLAN-068,"Bhishma's bed of arrows, Arjuna's arrow-spring",planned asset (we build),Our build (planned),planned,
+TR047,PO-belfast_sunset,Belfast Sunset,HDRI sky,Poly Haven,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/polyhaven/hdri/belfast_sunset
+TR047,PLAN-066,Kurukshetra plain kit (exists: kurukshetra/),planned asset (we build),Our build (planned),planned,
+TR047,MS-307ca9d4,Grass Dried,material,Megascans (Fab),picked; installing in batches (bucket),gs://mahabharat-ue-render-07zg/asset-catalogue/megascans/surface/
+TR047,FS-438876,G56-21-Winter Wind.wav,SFX sound,Freesound,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/freesound/wind/438876.mp3
+TR047,FS-789290,Epic Soundtrack with Choir and Strings for Video Games,SFX sound,Freesound,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/freesound/battle/789290.mp3
+TR047,FS-875778,"Voices from Your Soul – Ethereal Ambient Soundscape with Breathy Flute, Bowed Strings and Felt Bells by FILIGRANA",SFX sound,Freesound,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/freesound/bow_string/875778.mp3
+TR047,FS-216496,eerie gritty haunting female voice singing ,SFX sound,Freesound,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/freesound/battle/216496.mp3
+TR048,PLAN-070,Chakravyuha formation layout,planned asset (we build),Our build (planned),planned,
+TR048,PLAN-025,Crowd body bases and clothing variations,planned asset (we build),Our build (planned),planned,
+TR048,SM_krk_rank_chariot,rank chariot,3D model (built),Our build (Blender script),built; in Unreal L_Kurukshetra,world/kurukshetra/hero; /mnt/project-files/kurukshetra/hero/models
+TR048,SM_krk_arjuna_chariot,arjuna chariot,3D model (built),Our build (Blender script),built; in Unreal L_Kurukshetra,world/kurukshetra/hero; /mnt/project-files/kurukshetra/hero/models
+TR048,PLAN-066,Kurukshetra plain kit (exists: kurukshetra/),planned asset (we build),Our build (planned),planned,
+TR048,MS-9377cc8a,Desert Pakistani Ground Mud Dry 05,material,Megascans (Fab),picked; installing in batches (bucket),gs://mahabharat-ue-render-07zg/asset-catalogue/megascans/surface/
+TR048,FS-632099,war_drums.mp3,SFX sound,Freesound,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/freesound/war_drum/632099.mp3
+TR048,FS-480042,R26-09-Heavy Wood Cart Crosses Bridge.wav,SFX sound,Freesound,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/freesound/wooden_wheel/480042.mp3
+TR048,FS-437078,G52-05-Ox Cart.wav,SFX sound,Freesound,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/freesound/wooden_wheel/437078.mp3
+TR049,PLAN-025,Crowd body bases and clothing variations,planned asset (we build),Our build (planned),planned,
+TR049,MS-498bf776,Broken Wooden Wheel,3D scan,Megascans (Fab),picked; installing in batches (bucket),gs://mahabharat-ue-render-07zg/asset-catalogue/megascans/scan/
+TR049,SM_krk_chariot_wreck,chariot wreck,3D model (built),Our build (Blender script),built; in Unreal L_Kurukshetra,world/kurukshetra/hero; /mnt/project-files/kurukshetra/hero/models
+TR049,PLAN-066,Kurukshetra plain kit (exists: kurukshetra/),planned asset (we build),Our build (planned),planned,
+TR049,MS-d9614011,Trampled Sandy Soil,material,Megascans (Fab),picked; installing in batches (bucket),gs://mahabharat-ue-render-07zg/asset-catalogue/megascans/surface/
+TR049,MX-Male_Injured_Pack_zip_injured_idle,injured idle (Male_Injured_Pack.zip),animation clip,Mixamo,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/mixamo/pack/Male_Injured_Pack.zip
+TR049,FS-265554,Studio roar,SFX sound,Freesound,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/freesound/war_cry/265554.mp3
+TR049,FS-319590,Shield Bash Impact,SFX sound,Freesound,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/freesound/shield_hit/319590.mp3
+TR049,FS-791127,Armor_plates_clanking_sounds_03062025,SFX sound,Freesound,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/freesound/battle/791127.mp3
+TR051,PLAN-072,Ghatotkacha (rakshasa) and his chariot,planned asset (we build),Our build (planned),planned,
+TR051,MS-81c6cba2,Historic Medieval Farm Torch Rusted,3D scan,Megascans (Fab),picked; installing in batches (bucket),gs://mahabharat-ue-render-07zg/asset-catalogue/megascans/scan/
+TR051,UE-TorchFire,TorchFire,VFX pack (Unreal) [qty = .uasset files],Unreal project (MahabharataWorld59),in Unreal project,MahabharataWorld59/Content/TorchFire
+TR051,PO-dark_autumn_forest,Dark Autumn Forest,HDRI sky,Poly Haven,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/polyhaven/hdri/dark_autumn_forest
+TR051,PLAN-066,Kurukshetra plain kit (exists: kurukshetra/),planned asset (we build),Our build (planned),planned,
+TR051,MS-c8978e52,Ash,decal,Megascans (Fab),picked; installing in batches (bucket),gs://mahabharat-ue-render-07zg/asset-catalogue/megascans/scan/
+TR051,FS-212433,Large Dinosaur Roar,SFX sound,Freesound,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/freesound/elephant/212433.mp3
+TR051,FS-437950,G12-18-Elephant Roars.wav,SFX sound,Freesound,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/freesound/elephant/437950.mp3
+TR051,FS-854111,custom_unlimited_bladeworks_berserker_roar_sound_05132026,SFX sound,Freesound,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/freesound/elephant/854111.mp3
+TR052,CAST-karna,Karna,character,Our cast,rigged,studio/cast/karna
+TR052,PLAN-020,"Weapons: bows, arrows, quivers, maces, swords, shields, spears, discus",planned asset (we build),Our build (planned),planned,
+TR052,FX-sun_fire,Gold sun-fire,2D FX (code),Our FX library (studio/fx/fxlib.py),built,studio/fx/fxlib.py:sun_fire
+TR052,UE-Free_Magic,Free_Magic,VFX pack (Unreal) [qty = .uasset files],Unreal project (MahabharataWorld59),in Unreal project,MahabharataWorld59/Content/Free_Magic
+TR052,PO-qwantani_dusk_2,Qwantani Dusk 2,HDRI sky,Poly Haven,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/polyhaven/hdri/qwantani_dusk_2
+TR052,FS-559294,Baby pionus (parrots) screaming,SFX sound,Freesound,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/freesound/horse_neigh/559294.mp3
+TR052,FS-789094,Eithra: Dragon-Cry,SFX sound,Freesound,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/freesound/elephant/789094.mp3
+TR052,FS-752684,throwing_projectile_blades_hit_w_ringout_09022024,SFX sound,Freesound,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/freesound/arrow/752684.mp3
+TR054,PLAN-025,Crowd body bases and clothing variations,planned asset (we build),Our build (planned),planned,
+TR054,SM_krk_rank_chariot,rank chariot,3D model (built),Our build (Blender script),built; in Unreal L_Kurukshetra,world/kurukshetra/hero; /mnt/project-files/kurukshetra/hero/models
+TR054,SM_krk_great_bow,great bow,3D model (built),Our build (Blender script),built; in Unreal L_Kurukshetra,world/kurukshetra/hero; /mnt/project-files/kurukshetra/hero/models
+TR054,UE-AbsorbtionFX,AbsorbtionFX,VFX pack (Unreal) [qty = .uasset files],Unreal project (MahabharataWorld59),in Unreal project,MahabharataWorld59/Content/AbsorbtionFX
+TR054,PO-syferfontein_1d_clear,Syferfontein 1d Clear,HDRI sky,Poly Haven,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/polyhaven/hdri/syferfontein_1d_clear
+TR054,FS-436421,SingingBowl_#84.mp3,SFX sound,Freesound,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/freesound/bell/436421.mp3
+TR054,FS-518706,TIBETAN BOWL - 5,SFX sound,Freesound,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/freesound/temple_bell/518706.mp3
+TR054,FS-468041,Buddhist temple hum 02,SFX sound,Freesound,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/freesound/temple_bell/468041.mp3
+TR055,PLAN-025,Crowd body bases and clothing variations,planned asset (we build),Our build (planned),planned,
+TR055,MS-a34eb47f,Gemstones Pack,3D scan,Megascans (Fab),picked; installing in batches (bucket),gs://mahabharat-ue-render-07zg/asset-catalogue/megascans/scan/
+TR055,MS-81c6cba2,Historic Medieval Farm Torch Rusted,3D scan,Megascans (Fab),picked; installing in batches (bucket),gs://mahabharat-ue-render-07zg/asset-catalogue/megascans/scan/
+TR055,UE-TorchFire,TorchFire,VFX pack (Unreal) [qty = .uasset files],Unreal project (MahabharataWorld59),in Unreal project,MahabharataWorld59/Content/TorchFire
+TR055,PO-dark_autumn_forest,Dark Autumn Forest,HDRI sky,Poly Haven,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/polyhaven/hdri/dark_autumn_forest
+TR055,FS-266414,Drone_BowedCybmal.wav,SFX sound,Freesound,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/freesound/bow_string/266414.mp3
+TR055,FS-473854,Bowed Drone,SFX sound,Freesound,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/freesound/elephant/473854.mp3
+TR055,FS-609034,Monk in the wind - Drums Ethno Choir Monk Voice Drone World Hum Action Dark Cinematic Music Surround.wav,SFX sound,Freesound,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/freesound/war_drum/609034.mp3
+TR056,CAST-bhima,Bhima,character,Our cast,design / sheet,studio/cast/bhima
+TR056,CAST-duryodhana,Duryodhana,character,Our cast,design / sheet,studio/cast/duryodhana
+TR056,PLAN-079,Maces (Bhima's and Duryodhana's),planned asset (we build),Our build (planned),planned,
+TR056,SM_krk_gada,gada,3D model (built),Our build (Blender script),built; in Unreal L_Kurukshetra,world/kurukshetra/hero; /mnt/project-files/kurukshetra/hero/models
+TR056,MS-0698947d,Moist Lakebed Growth,material,Megascans (Fab),picked; installing in batches (bucket),gs://mahabharat-ue-render-07zg/asset-catalogue/megascans/surface/
+TR056,PO-lakeside_sunrise,Lakeside Sunrise,HDRI sky,Poly Haven,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/polyhaven/hdri/lakeside_sunrise
+TR056,FX-impact_card,Impact card,2D FX (code),Our FX library (studio/fx/fxlib.py),built,studio/fx/fxlib.py:impact_card
+TR056,FX-shockwave,Shockwave ring,2D FX (code),Our FX library (studio/fx/fxlib.py),built,studio/fx/fxlib.py:shockwave
+TR056,FS-703595,heavy_hard_metal_resonant_impact.wav,SFX sound,Freesound,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/freesound/battle/703595.mp3
+TR056,FS-492237,Shield Breaking With Bludgeon.wav,SFX sound,Freesound,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/freesound/shield_hit/492237.mp3
+TR056,FS-486296,R27-39-Metal Clanks and Hits.wav,SFX sound,Freesound,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/freesound/shield_hit/486296.mp3
+TR101,MS-6b7559aa,Wooden Beam,3D scan,Megascans (Fab),picked; installing in batches (bucket),gs://mahabharat-ue-render-07zg/asset-catalogue/megascans/scan/
+TR101,MS-b97043f2,Worn Wooden Beam,3D scan,Megascans (Fab),picked; installing in batches (bucket),gs://mahabharat-ue-render-07zg/asset-catalogue/megascans/scan/
+TR101,SM_krk_chariot_wreck,chariot wreck,3D model (built),Our build (Blender script),built; in Unreal L_Kurukshetra,world/kurukshetra/hero; /mnt/project-files/kurukshetra/hero/models
+TR101,PLAN-066,Kurukshetra plain kit (exists: kurukshetra/),planned asset (we build),Our build (planned),planned,
+TR101,MS-9377cc8a,Desert Pakistani Ground Mud Dry 05,material,Megascans (Fab),picked; installing in batches (bucket),gs://mahabharat-ue-render-07zg/asset-catalogue/megascans/surface/
+TR101,UE-TorchFire,TorchFire,VFX pack (Unreal) [qty = .uasset files],Unreal project (MahabharataWorld59),in Unreal project,MahabharataWorld59/Content/TorchFire
+TR101,FX-dust_burst,Dust burst,2D FX (code),Our FX library (studio/fx/fxlib.py),built,studio/fx/fxlib.py:dust_burst
+TR101,FS-792414,custom_TMNT_2012_style_body_fall_and_crash_03142025,SFX sound,Freesound,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/freesound/battle/792414.mp3
+TR101,FS-752798,wooden_slide_sounds,SFX sound,Freesound,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/freesound/battle/752798.mp3
+TR101,FS-703595,heavy_hard_metal_resonant_impact.wav,SFX sound,Freesound,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/freesound/battle/703595.mp3
+TR057,PLAN-020,"Weapons: bows, arrows, quivers, maces, swords, shields, spears, discus",planned asset (we build),Our build (planned),planned,
+TR057,FX-lightning,Blue lightning,2D FX (code),Our FX library (studio/fx/fxlib.py),built,studio/fx/fxlib.py:lightning
+TR057,FX-sun_fire,Gold sun-fire,2D FX (code),Our FX library (studio/fx/fxlib.py),built,studio/fx/fxlib.py:sun_fire
+TR057,FX-impact_card,Impact card,2D FX (code),Our FX library (studio/fx/fxlib.py),built,studio/fx/fxlib.py:impact_card
+TR057,UE-Free_Spells,Free_Spells,VFX pack (Unreal) [qty = .uasset files],Unreal project (MahabharataWorld59),in Unreal project,MahabharataWorld59/Content/Free_Spells
+TR057,FS-732989,Huge Thunder Crack [MS] with declipper,SFX sound,Freesound,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/freesound/thunder/732989.mp3
+TR057,FS-784476,custom_punch_w_whoosh_and_cracks_01082025,SFX sound,Freesound,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/freesound/battle/784476.mp3
+TR057,FS-744766,Close lightning strike,SFX sound,Freesound,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/freesound/thunder/744766.mp3
+TR058,CAST-karna,Karna,character,Our cast,rigged,studio/cast/karna
+TR058,SM_krk_arrow_cluster,arrow cluster,3D model (built),Our build (Blender script),built; in Unreal L_Kurukshetra,world/kurukshetra/hero; /mnt/project-files/kurukshetra/hero/models
+TR058,PLAN-020,"Weapons: bows, arrows, quivers, maces, swords, shields, spears, discus",planned asset (we build),Our build (planned),planned,
+TR058,FX-arrow_streak,Arrow streak,2D FX (code),Our FX library (studio/fx/fxlib.py),built,studio/fx/fxlib.py:arrow_streak
+TR058,FS-438618,G39-01-Arrows fly by.wav,SFX sound,Freesound,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/freesound/arrow/438618.mp3
+TR058,FS-789222,Fly-by whiz SFX (subsonic),SFX sound,Freesound,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/freesound/arrow/789222.mp3
+TR058,FS-527435,arrow cutting through the air.wav,SFX sound,Freesound,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/freesound/arrow/527435.mp3
+TR059,PLAN-042,"Snakes, nagas, Garuda for Astika frame",planned asset (we build),Our build (planned),planned,
+TR059,PLAN-020,"Weapons: bows, arrows, quivers, maces, swords, shields, spears, discus",planned asset (we build),Our build (planned),planned,
+TR059,FX-arrow_streak,Arrow streak,2D FX (code),Our FX library (studio/fx/fxlib.py),built,studio/fx/fxlib.py:arrow_streak
+TR059,UE-Free_Spells,Free_Spells,VFX pack (Unreal) [qty = .uasset files],Unreal project (MahabharataWorld59),in Unreal project,MahabharataWorld59/Content/Free_Spells
+TR059,FS-75469,washington_naturalhistory_fakesnake.mp3,SFX sound,Freesound,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/freesound/elephant/75469.mp3
+TR059,FS-559294,Baby pionus (parrots) screaming,SFX sound,Freesound,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/freesound/horse_neigh/559294.mp3
+TR059,FS-789094,Eithra: Dragon-Cry,SFX sound,Freesound,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/freesound/elephant/789094.mp3
+TR060,CAST-karna,Karna,character,Our cast,rigged,studio/cast/karna
+TR060,PO-qwantani_sunset,Qwantani Sunset,HDRI sky,Poly Haven,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/polyhaven/hdri/qwantani_sunset
+TR060,PLAN-066,Kurukshetra plain kit (exists: kurukshetra/),planned asset (we build),Our build (planned),planned,
+TR060,UE-M5VFXVOL2,M5VFXVOL2,VFX pack (Unreal) [qty = .uasset files],Unreal project (MahabharataWorld59),in Unreal project,MahabharataWorld59/Content/M5VFXVOL2
+TR060,FS-322210,Deep thunder clap 03.wav,SFX sound,Freesound,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/freesound/rain/322210.mp3
+TR060,FS-242015,Thunder Long 1,SFX sound,Freesound,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/freesound/chariot/242015.mp3
+TR060,FS-732989,Huge Thunder Crack [MS] with declipper,SFX sound,Freesound,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/freesound/thunder/732989.mp3
+TR061,CAST-arjuna,Arjuna,character,Our cast,rigged,studio/cast/arjuna
+TR061,PLAN-020,"Weapons: bows, arrows, quivers, maces, swords, shields, spears, discus",planned asset (we build),Our build (planned),planned,
+TR061,FX-impact_card,Impact card,2D FX (code),Our FX library (studio/fx/fxlib.py),built,studio/fx/fxlib.py:impact_card
+TR061,FS-718790,Sword Shing 10,SFX sound,Freesound,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/freesound/sword_clash/718790.mp3
+TR061,FS-726470,Two_Sword_scraping_against_each_other_w_Ringout,SFX sound,Freesound,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/freesound/battle/726470.mp3
+TR061,FS-608742,METLTonl_SABA W48-Old Telephone Bell Impact Clink_ladako.wav,SFX sound,Freesound,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/freesound/bell/608742.mp3
+TR062,CAST-arjuna,Arjuna,character,Our cast,rigged,studio/cast/arjuna
+TR062,SM_krk_arrow_cluster,arrow cluster,3D model (built),Our build (Blender script),built; in Unreal L_Kurukshetra,world/kurukshetra/hero; /mnt/project-files/kurukshetra/hero/models
+TR062,PLAN-020,"Weapons: bows, arrows, quivers, maces, swords, shields, spears, discus",planned asset (we build),Our build (planned),planned,
+TR062,FX-impact_card,Impact card,2D FX (code),Our FX library (studio/fx/fxlib.py),built,studio/fx/fxlib.py:impact_card
+TR062,FS-796809,flashlight clicking,SFX sound,Freesound,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/freesound/torch/796809.mp3
+TR062,FS-844258,Sword Tap,SFX sound,Freesound,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/freesound/sword_clash/844258.mp3
+TR062,FS-761965,light_swiping_sounds_from_a_metal_fork,SFX sound,Freesound,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/freesound/battle/761965.mp3
+TR063,CAST-karna,Karna,character,Our cast,rigged,studio/cast/karna
+TR063,MS-498bf776,Broken Wooden Wheel,3D scan,Megascans (Fab),picked; installing in batches (bucket),gs://mahabharat-ue-render-07zg/asset-catalogue/megascans/scan/
+TR063,SM_krk_rank_chariot,rank chariot,3D model (built),Our build (Blender script),built; in Unreal L_Kurukshetra,world/kurukshetra/hero; /mnt/project-files/kurukshetra/hero/models
+TR063,PLAN-066,Kurukshetra plain kit (exists: kurukshetra/),planned asset (we build),Our build (planned),planned,
+TR063,MS-24ce4dc5,Dry Mud Ground,material,Megascans (Fab),picked; installing in batches (bucket),gs://mahabharat-ue-render-07zg/asset-catalogue/megascans/surface/
+TR063,FX-dust_burst,Dust burst,2D FX (code),Our FX library (studio/fx/fxlib.py),built,studio/fx/fxlib.py:dust_burst
+TR063,FS-495788,"Big kick (5lrs, Eq,IR,comp,OverDr,Eq) 1.wav",SFX sound,Freesound,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/freesound/drum/495788.mp3
+TR063,FS-703595,heavy_hard_metal_resonant_impact.wav,SFX sound,Freesound,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/freesound/battle/703595.mp3
+TR064,CAST-arjuna,Arjuna,character,Our cast,rigged,studio/cast/arjuna
+TR064,PO-syferfontein_1d_clear,Syferfontein 1d Clear,HDRI sky,Poly Haven,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/polyhaven/hdri/syferfontein_1d_clear
+TR064,MX-Gestures_Pack_Basic_zip_weight_shift,weight shift (Gestures_Pack_Basic.zip),animation clip,Mixamo,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/mixamo/pack/Gestures_Pack_Basic.zip
+TR064,FS-875778,"Voices from Your Soul – Ethereal Ambient Soundscape with Breathy Flute, Bowed Strings and Felt Bells by FILIGRANA",SFX sound,Freesound,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/freesound/bow_string/875778.mp3
+TR064,FS-216496,eerie gritty haunting female voice singing ,SFX sound,Freesound,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/freesound/battle/216496.mp3
+TR065,CAST-karna,Karna,character,Our cast,rigged,studio/cast/karna
+TR065,CAST-arjuna,Arjuna,character,Our cast,rigged,studio/cast/arjuna
+TR065,CAST-krishna,Krishna,character,Our cast,rigged,studio/cast/krishna
+TR065,PLAN-066,Kurukshetra plain kit (exists: kurukshetra/),planned asset (we build),Our build (planned),planned,
+TR065,SM_krk_arjuna_chariot,arjuna chariot,3D model (built),Our build (Blender script),built; in Unreal L_Kurukshetra,world/kurukshetra/hero; /mnt/project-files/kurukshetra/hero/models
+TR065,PLAN-020,"Weapons: bows, arrows, quivers, maces, swords, shields, spears, discus",planned asset (we build),Our build (planned),planned,
+TR065,MX-Gestures_Pack_Basic_zip_acknowledging,acknowledging (Gestures_Pack_Basic.zip),animation clip,Mixamo,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/mixamo/pack/Gestures_Pack_Basic.zip
+TR065,MS-229dfc91,Dry Soil Ground,material,Megascans (Fab),picked; installing in batches (bucket),gs://mahabharat-ue-render-07zg/asset-catalogue/megascans/surface/
+TR065,PO-wasteland_clouds,Wasteland Clouds,HDRI sky,Poly Haven,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/polyhaven/hdri/wasteland_clouds
+TR065,FS-262953,Dialogue Request with added effects,SFX sound,Freesound,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/freesound/battle/262953.mp3
+TR065,FS-726317,wind 6,SFX sound,Freesound,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/freesound/wind/726317.mp3
+TR066,CAST-arjuna,Arjuna,character,Our cast,rigged,studio/cast/arjuna
+TR066,SM_krk_great_bow,great bow,3D model (built),Our build (Blender script),built; in Unreal L_Kurukshetra,world/kurukshetra/hero; /mnt/project-files/kurukshetra/hero/models
+TR066,PLAN-020,"Weapons: bows, arrows, quivers, maces, swords, shields, spears, discus",planned asset (we build),Our build (planned),planned,
+TR066,FX-lightning,Blue lightning,2D FX (code),Our FX library (studio/fx/fxlib.py),built,studio/fx/fxlib.py:lightning
+TR066,FX-lightning_wrap,Lightning wrap,2D FX (code),Our FX library (studio/fx/fxlib.py),built,studio/fx/fxlib.py:lightning_wrap
+TR066,FX-sacred_ring,Sacred ring,2D FX (code),Our FX library (studio/fx/fxlib.py),built,studio/fx/fxlib.py:sacred_ring
+TR066,MX-Pro_Longbow_Pack_zip_standing_draw_arrow,standing draw arrow (Pro_Longbow_Pack.zip),animation clip,Mixamo,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/mixamo/pack/Pro_Longbow_Pack.zip
+TR066,UE-Free_Spells,Free_Spells,VFX pack (Unreal) [qty = .uasset files],Unreal project (MahabharataWorld59),in Unreal project,MahabharataWorld59/Content/Free_Spells
+TR066,FS-819733,Magic Riser,SFX sound,Freesound,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/freesound/bell/819733.mp3
+TR066,FS-542559,OWI_Bow string thwang.wav,SFX sound,Freesound,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/freesound/bow_string/542559.mp3
+TR066,FS-772856,VOXMisc magic whoosh arrow by blowing teetch closed,SFX sound,Freesound,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/freesound/arrow/772856.mp3
+TR105,CAST-karna,Karna,character,Our cast,rigged,studio/cast/karna
+TR105,CAST-arjuna,Arjuna,character,Our cast,rigged,studio/cast/arjuna
+TR105,MS-ac548dcd,Gigantic Sandstone Terrain,3D scan,Megascans (Fab),picked; installing in batches (bucket),gs://mahabharat-ue-render-07zg/asset-catalogue/megascans/scan/
+TR105,MS-eceafb65,Sandstone Rocky Ground,3D scan,Megascans (Fab),picked; installing in batches (bucket),gs://mahabharat-ue-render-07zg/asset-catalogue/megascans/scan/
+TR105,SM_krk_arjuna_chariot,arjuna chariot,3D model (built),Our build (Blender script),built; in Unreal L_Kurukshetra,world/kurukshetra/hero; /mnt/project-files/kurukshetra/hero/models
+TR105,MS-498bf776,Broken Wooden Wheel,3D scan,Megascans (Fab),picked; installing in batches (bucket),gs://mahabharat-ue-render-07zg/asset-catalogue/megascans/scan/
+TR105,MX-Pro_Longbow_Pack_zip_standing_dodge_back,standing dodge backward (Pro_Longbow_Pack.zip),animation clip,Mixamo,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/mixamo/pack/Pro_Longbow_Pack.zip
+TR105,FX-impact_card,Impact card,2D FX (code),Our FX library (studio/fx/fxlib.py),built,studio/fx/fxlib.py:impact_card
+TR105,FX-dust_burst,Dust burst,2D FX (code),Our FX library (studio/fx/fxlib.py),built,studio/fx/fxlib.py:dust_burst
+TR105,UE-Vefects,Vefects,VFX pack (Unreal) [qty = .uasset files],Unreal project (MahabharataWorld59),in Unreal project,MahabharataWorld59/Content/Vefects
+TR105,FS-337830,long-metal-scrape-02.wav,SFX sound,Freesound,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/freesound/shield_hit/337830.mp3
+TR105,FS-814044,Creation Magic Blast,SFX sound,Freesound,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/freesound/drum/814044.mp3
+TR105,FS-437071,G52-04-Wagon Wheels.wav,SFX sound,Freesound,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/freesound/wooden_wheel/437071.mp3
+TR105,FS-703595,heavy_hard_metal_resonant_impact.wav,SFX sound,Freesound,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/freesound/battle/703595.mp3
+TR068,CAST-karna,Karna,character,Our cast,rigged,studio/cast/karna
+TR068,PLAN-066,Kurukshetra plain kit (exists: kurukshetra/),planned asset (we build),Our build (planned),planned,
+TR068,PO-wasteland_clouds,Wasteland Clouds,HDRI sky,Poly Haven,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/polyhaven/hdri/wasteland_clouds
+TR068,FX-sun_fire,Gold sun-fire,2D FX (code),Our FX library (studio/fx/fxlib.py),built,studio/fx/fxlib.py:sun_fire
+TR068,FX-flash,Flash frame,2D FX (code),Our FX library (studio/fx/fxlib.py),built,studio/fx/fxlib.py:flash
+TR068,MX-Pro_Longbow_Pack_zip_standing_idle_01,standing idle 01 (Pro_Longbow_Pack.zip),animation clip,Mixamo,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/mixamo/pack/Pro_Longbow_Pack.zip
+TR068,MS-b8a6684c,Sand,material,Megascans (Fab),picked; installing in batches (bucket),gs://mahabharat-ue-render-07zg/asset-catalogue/megascans/surface/
+TR068,FS-479429,SFX: Heavy Low Wind,SFX sound,Freesound,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/freesound/storm/479429.mp3
+TR068,FS-726314,wind 3,SFX sound,Freesound,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/freesound/wind/726314.mp3
+TR069,UE-AbsorbtionFX,AbsorbtionFX,VFX pack (Unreal) [qty = .uasset files],Unreal project (MahabharataWorld59),in Unreal project,MahabharataWorld59/Content/AbsorbtionFX
+TR069,FX-sun_fire,Gold sun-fire,2D FX (code),Our FX library (studio/fx/fxlib.py),built,studio/fx/fxlib.py:sun_fire
+TR069,UE-Free_Magic,Free_Magic,VFX pack (Unreal) [qty = .uasset files],Unreal project (MahabharataWorld59),in Unreal project,MahabharataWorld59/Content/Free_Magic
+TR069,PLAN-066,Kurukshetra plain kit (exists: kurukshetra/),planned asset (we build),Our build (planned),planned,
+TR069,PO-wasteland_clouds,Wasteland Clouds,HDRI sky,Poly Haven,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/polyhaven/hdri/wasteland_clouds
+TR069,FX-flash,Flash frame,2D FX (code),Our FX library (studio/fx/fxlib.py),built,studio/fx/fxlib.py:flash
+TR069,FS-875778,"Voices from Your Soul – Ethereal Ambient Soundscape with Breathy Flute, Bowed Strings and Felt Bells by FILIGRANA",SFX sound,Freesound,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/freesound/bow_string/875778.mp3
+TR069,FS-789290,Epic Soundtrack with Choir and Strings for Video Games,SFX sound,Freesound,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/freesound/battle/789290.mp3
+TR069,FS-607205,ooooo + Chorus and Reverb,SFX sound,Freesound,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/freesound/wind/607205.mp3
+TR070,CAST-karna,Karna,character,Our cast,rigged,studio/cast/karna
+TR070,PLAN-086,Mourning costumes (white),planned asset (we build),Our build (planned),planned,
+TR070,PLAN-025,Crowd body bases and clothing variations,planned asset (we build),Our build (planned),planned,
+TR070,PLAN-066,Kurukshetra plain kit (exists: kurukshetra/),planned asset (we build),Our build (planned),planned,
+TR070,PO-qwantani_dusk_2,Qwantani Dusk 2,HDRI sky,Poly Haven,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/polyhaven/hdri/qwantani_dusk_2
+TR070,MX-Kneeling_Idle_fbx_Kneeling_Idle,Kneeling_Idle (Kneeling_Idle.fbx),animation clip,Mixamo,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/mixamo/clip/Kneeling_Idle.fbx
+TR070,MX-Crying_fbx_Crying,Crying (Crying.fbx),animation clip,Mixamo,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/mixamo/clip/Crying.fbx
+TR070,MS-229dfc91,Dry Soil Ground,material,Megascans (Fab),picked; installing in batches (bucket),gs://mahabharat-ue-render-07zg/asset-catalogue/megascans/surface/
+TR070,FS-789290,Epic Soundtrack with Choir and Strings for Video Games,SFX sound,Freesound,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/freesound/battle/789290.mp3
+TR070,FS-875778,"Voices from Your Soul – Ethereal Ambient Soundscape with Breathy Flute, Bowed Strings and Felt Bells by FILIGRANA",SFX sound,Freesound,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/freesound/bow_string/875778.mp3
+TR070,FS-726317,wind 6,SFX sound,Freesound,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/freesound/wind/726317.mp3
+TR071,PLAN-025,Crowd body bases and clothing variations,planned asset (we build),Our build (planned),planned,
+TR071,PLAN-086,Mourning costumes (white),planned asset (we build),Our build (planned),planned,
+TR071,PLAN-066,Kurukshetra plain kit (exists: kurukshetra/),planned asset (we build),Our build (planned),planned,
+TR071,PO-dark_autumn_forest,Dark Autumn Forest,HDRI sky,Poly Haven,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/polyhaven/hdri/dark_autumn_forest
+TR071,SK-c1b7a1dc96,Diya | Divli | Lamp,3D scan,Sketchfab,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/sketchfab/furniture/c1b7a1dc96194b73b9c9af5ac0015add
+TR071,SK-2edfab057e,Diya in Blender,3D scan,Sketchfab,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/sketchfab/furniture/2edfab057e5b4d3b86c63c48ca09525d
+TR071,HST-lamp_pillar,lamp pillar,3D model (built),Our build (TRELLIS.2 / Blender),built; in Unreal /Game/Hastinapur,MahabharataWorld/Content/Hastinapur
+TR071,MX-Gestures_Pack_Basic_zip_look_away_gestur,look away gesture (Gestures_Pack_Basic.zip),animation clip,Mixamo,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/mixamo/pack/Gestures_Pack_Basic.zip
+TR071,MS-08b448e0,Dry Cracked Ground,material,Megascans (Fab),picked; installing in batches (bucket),gs://mahabharat-ue-render-07zg/asset-catalogue/megascans/surface/
+TR071,FS-351181,20160717_night.lawn.59.wav,SFX sound,Freesound,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/freesound/horse/351181.mp3
+TR071,FS-479429,SFX: Heavy Low Wind,SFX sound,Freesound,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/freesound/storm/479429.mp3
+TR072,CAST-krishna,Krishna,character,Our cast,rigged,studio/cast/krishna
+TR072,PLAN-066,Kurukshetra plain kit (exists: kurukshetra/),planned asset (we build),Our build (planned),planned,
+TR072,PO-kiara_1_dawn,Kiara 1 Dawn,HDRI sky,Poly Haven,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/polyhaven/hdri/kiara_1_dawn
+TR072,MS-c87e5220,Bamboo Stick,plant,Megascans (Fab),picked; installing in batches (bucket),gs://mahabharat-ue-render-07zg/asset-catalogue/megascans/scan/
+TR072,MX-Pro_Magic_Pack_zip_standing_idle,standing idle (Pro_Magic_Pack.zip),animation clip,Mixamo,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/mixamo/pack/Pro_Magic_Pack.zip
+TR072,MS-229dfc91,Dry Soil Ground,material,Megascans (Fab),picked; installing in batches (bucket),gs://mahabharat-ue-render-07zg/asset-catalogue/megascans/surface/
+TR072,FS-875778,"Voices from Your Soul – Ethereal Ambient Soundscape with Breathy Flute, Bowed Strings and Felt Bells by FILIGRANA",SFX sound,Freesound,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/freesound/bow_string/875778.mp3
+TR072,FS-726317,wind 6,SFX sound,Freesound,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/freesound/wind/726317.mp3
+TR072,FS-711031,Dramatic Flute For Documentaries,SFX sound,Freesound,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/freesound/jungle/711031.mp3
+TR074,CAST-arjuna,Arjuna,character,Our cast,rigged,studio/cast/arjuna
+TR074,SM_krk_great_bow,great bow,3D model (built),Our build (Blender script),built; in Unreal L_Kurukshetra,world/kurukshetra/hero; /mnt/project-files/kurukshetra/hero/models
+TR074,MX-Pro_Longbow_Pack_zip_standing_draw_arrow,standing draw arrow (Pro_Longbow_Pack.zip),animation clip,Mixamo,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/mixamo/pack/Pro_Longbow_Pack.zip
+TR074,UE-TorchFire,TorchFire,VFX pack (Unreal) [qty = .uasset files],Unreal project (MahabharataWorld59),in Unreal project,MahabharataWorld59/Content/TorchFire
+TR074,FX-arrow_streak,Arrow streak,2D FX (code),Our FX library (studio/fx/fxlib.py),built,studio/fx/fxlib.py:arrow_streak
+TR074,PLAN-020,"Weapons: bows, arrows, quivers, maces, swords, shields, spears, discus",planned asset (we build),Our build (planned),planned,
+TR074,MX-Longbow_Aiming_Pack_zip_standing_idle_01,standing idle 01 (Longbow_Aiming_Pack.zip),animation clip,Mixamo,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/mixamo/pack/Longbow_Aiming_Pack.zip
+TR074,PO-kiara_1_dawn,Kiara 1 Dawn,HDRI sky,Poly Haven,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/polyhaven/hdri/kiara_1_dawn
+TR074,FS-141580,Obi_Creak_Loud.WAV,SFX sound,Freesound,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/freesound/bow_string/141580.mp3
+TR074,FS-679405,Fire close 1.wav,SFX sound,Freesound,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/freesound/fire/679405.mp3
+TR074,FS-534343,Fire_burning_windy.mp3,SFX sound,Freesound,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/freesound/fire/534343.mp3
+TR109,MS-578d0ceb,African Slate Quarry,3D scan,Megascans (Fab),picked; installing in batches (bucket),gs://mahabharat-ue-render-07zg/asset-catalogue/megascans/scan/
+TR109,MS-82a92999,Ice Cliff,3D scan,Megascans (Fab),picked; installing in batches (bucket),gs://mahabharat-ue-render-07zg/asset-catalogue/megascans/scan/
+TR109,UE-Free_Spells,Free_Spells,VFX pack (Unreal) [qty = .uasset files],Unreal project (MahabharataWorld59),in Unreal project,MahabharataWorld59/Content/Free_Spells
+TR109,UE-Free_Magic,Free_Magic,VFX pack (Unreal) [qty = .uasset files],Unreal project (MahabharataWorld59),in Unreal project,MahabharataWorld59/Content/Free_Magic
+TR109,FX-lightning,Blue lightning,2D FX (code),Our FX library (studio/fx/fxlib.py),built,studio/fx/fxlib.py:lightning
+TR109,FX-shockwave,Shockwave ring,2D FX (code),Our FX library (studio/fx/fxlib.py),built,studio/fx/fxlib.py:shockwave
+TR109,MS-b77dce3d,Huge Snow Hill,3D scan,Megascans (Fab),picked; installing in batches (bucket),gs://mahabharat-ue-render-07zg/asset-catalogue/megascans/scan/
+TR109,MS-1f082245,Gigantic Sandstone Cliff,3D scan,Megascans (Fab),picked; installing in batches (bucket),gs://mahabharat-ue-render-07zg/asset-catalogue/megascans/scan/
+TR109,PO-winter_lake_01,Winter Lake 01,HDRI sky,Poly Haven,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/polyhaven/hdri/winter_lake_01
+TR109,FS-732989,Huge Thunder Crack [MS] with declipper,SFX sound,Freesound,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/freesound/thunder/732989.mp3
+TR109,FS-202727,UFO1.wav,SFX sound,Freesound,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/freesound/thunder/202727.mp3
+TR109,FS-814044,Creation Magic Blast,SFX sound,Freesound,in bucket,gs://mahabharat-ue-render-07zg/asset-catalogue/freesound/drum/814044.mp3

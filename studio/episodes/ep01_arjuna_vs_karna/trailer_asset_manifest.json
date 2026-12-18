@@ -1,0 +1,287 @@
+{
+  "trailer_version": "youtube_75s_master_v1",
+  "heroes": {
+    "krishna": {
+      "fbx": [
+        "studio\\cast\\krishna\\model\\tripo_out\\bust_fbx_extracted\\tripo_convert_193b4886-ce5b-4940-bc89-46f723f034c4.fbx",
+        "studio\\cast\\krishna\\model\\tripo_out\\krishna_bust_4k_raw.fbx",
+        "studio\\cast\\krishna\\model\\tripo_out\\krishna_ue5_rigged_raw.fbx",
+        "studio\\cast\\krishna\\model\\tripo_out\\tpose\\fbx_extracted\\tripo_convert_40ed4961-17da-4e7f-ae9c-9239ea378869.fbx",
+        "studio\\cast\\krishna\\model\\tripo_out\\tpose\\krishna_tpose_ue5_rigged_raw.fbx"
+      ],
+      "zip": [
+        "studio\\cast\\krishna\\model\\tripo_out\\krishna_bust_4k.zip",
+        "studio\\cast\\krishna\\model\\tripo_out\\tpose\\krishna_tpose_ue5_rigged.zip"
+      ],
+      "ready": true
+    },
+    "arjuna": {
+      "fbx": [
+        "studio\\cast\\arjuna\\model\\tripo_out\\style_b\\arjuna_ue5_styleB.fbx",
+        "studio\\cast\\arjuna\\model\\tripo_out\\arjuna_ue5_rigged_raw.fbx",
+        "studio\\cast\\arjuna\\model\\tripo_out\\fbx_extracted\\tripo_convert_18a9b7e5-12be-4d42-bea9-1f8bc71cb3c4.fbx"
+      ],
+      "zip": [
+        "studio\\cast\\arjuna\\model\\tripo_out\\arjuna_ue5_rigged.zip"
+      ],
+      "ready": true
+    },
+    "karna": {
+      "fbx": [
+        "studio\\cast\\karna\\model\\tripo_out\\style_b\\karna_ue5_styleB.fbx",
+        "studio\\cast\\karna\\model\\tripo_out\\fbx_extracted\\tripo_convert_a1f88970-56eb-4148-a59c-b942157359d1.fbx",
+        "studio\\cast\\karna\\model\\tripo_out\\karna_ue5_rigged_raw.fbx"
+      ],
+      "zip": [
+        "studio\\cast\\karna\\model\\tripo_out\\karna_ue5_rigged.zip"
+      ],
+      "ready": true
+    },
+    "bhishma": {
+      "fbx": [
+        "studio\\cast\\bhishma\\model\\tripo_out\\bhishma_ue5_rigged_raw.fbx",
+        "studio\\cast\\bhishma\\model\\tripo_out\\fbx_extracted\\tripo_convert_a171af95-b88c-4b49-8251-2f2683e5d87c.fbx"
+      ],
+      "zip": [
+        "studio\\cast\\bhishma\\model\\tripo_out\\bhishma_ue5_rigged.zip"
+      ],
+      "ready": true
+    },
+    "draupadi": {
+      "fbx": [
+        "studio\\cast\\draupadi\\model\\tripo_out\\fbx_extracted\\tripo_convert_b41fee68-ce83-4476-8e6f-538e8c5427e5.fbx"
+      ],
+      "zip": [
+        "studio\\cast\\draupadi\\model\\tripo_out\\draupadi_ue5_rigged.zip"
+      ],
+      "ready": true
+    },
+    "duryodhana": {
+      "fbx": [
+        "studio\\cast\\duryodhana\\model\\tripo_out\\duryodhana_ue5_rigged_raw.fbx",
+        "studio\\cast\\duryodhana\\model\\tripo_out\\fbx_extracted\\tripo_convert_6cc6b3da-bffd-4616-ad07-e1d6ccc2b1f3.fbx"
+      ],
+      "zip": [
+        "studio\\cast\\duryodhana\\model\\tripo_out\\duryodhana_ue5_rigged.zip"
+      ],
+      "ready": true
+    },
+    "bhima": {
+      "fbx": [
+        "studio\\cast\\bhima\\model\\tripo_out\\bhima_ue5_rigged_raw.fbx",
+        "studio\\cast\\bhima\\model\\tripo_out\\fbx_extracted\\tripo_convert_961d2329-15ff-4ae4-b16b-acb8e5fd15a9.fbx"
+      ],
+      "zip": [
+        "studio\\cast\\bhima\\model\\tripo_out\\bhima_ue5_rigged.zip"
+      ],
+      "ready": true
+    },
+    "yudhishthira": {
+      "fbx": [
+        "studio\\cast\\yudhishthira\\model\\tripo_out\\fbx_extracted\\tripo_convert_7bfa4c74-1dae-4304-afef-100193e90df0.fbx",
+        "studio\\cast\\yudhishthira\\model\\tripo_out\\yudhishthira_ue5_rigged_raw.fbx"
+      ],
+      "zip": [
+        "studio\\cast\\yudhishthira\\model\\tripo_out\\yudhishthira_ue5_rigged.zip"
+      ],
+      "ready": true
+    },
+    "drona": {
+      "fbx": [
+        "studio\\cast\\drona\\model\\tripo_out\\fbx_extracted\\tripo_convert_452e15d7-2642-4009-b83a-f43a60ba1a95.fbx"
+      ],
+      "zip": [
+        "studio\\cast\\drona\\model\\tripo_out\\drona_ue5_rigged.zip"
+      ],
+      "ready": true
+    },
+    "abhimanyu": {
+      "fbx": [
+        "studio\\cast\\abhimanyu\\model\\tripo_out\\fbx_extracted\\tripo_convert_57707687-34a4-4f31-a784-5fbc4033e829.fbx"
+      ],
+      "zip": [
+        "studio\\cast\\abhimanyu\\model\\tripo_out\\abhimanyu_ue5_rigged.zip"
+      ],
+      "ready": true
+    },
+    "ashvatthama": {
+      "fbx": [
+        "studio\\cast\\ashvatthama\\model\\tripo_out\\fbx_extracted\\tripo_convert_4c8cf14e-5d78-44c6-93c2-da5bd1d20055.fbx"
+      ],
+      "zip": [
+        "studio\\cast\\ashvatthama\\model\\tripo_out\\ashvatthama_ue5_rigged.zip"
+      ],
+      "ready": true
+    },
+    "shakuni": {
+      "fbx": [
+        "studio\\cast\\shakuni\\model\\tripo_out\\fbx_extracted\\tripo_convert_be56c25a-a739-4a2d-b523-a80ab758fc5a.fbx",
+        "studio\\cast\\shakuni\\model\\tripo_out\\shakuni_ue5_rigged_raw.fbx"
+      ],
+      "zip": [
+        "studio\\cast\\shakuni\\model\\tripo_out\\shakuni_ue5_rigged.zip"
+      ],
+      "ready": true
+    },
+    "kunti": {
+      "fbx": [
+        "studio\\cast\\kunti\\model\\tripo_out\\fbx_extracted\\tripo_convert_9a3b3bcf-5777-4a61-8adc-16c87e48fff1.fbx",
+        "studio\\cast\\kunti\\model\\tripo_out\\kunti_ue5_rigged_raw.fbx"
+      ],
+      "zip": [
+        "studio\\cast\\kunti\\model\\tripo_out\\kunti_ue5_rigged.zip"
+      ],
+      "ready": true
+    },
+    "dhritarashtra": {
+      "fbx": [
+        "studio\\cast\\dhritarashtra\\model\\tripo_out\\dhritarashtra_ue5_rigged_raw.fbx"
+      ],
+      "zip": [],
+      "ready": true
+    },
+    "gandhari": {
+      "fbx": [
+        "studio\\cast\\gandhari\\model\\tripo_out\\fbx_extracted\\tripo_convert_358ab611-f427-4a0c-ab75-f34fef989f2c.fbx",
+        "studio\\cast\\gandhari\\model\\tripo_out\\gandhari_ue5_rigged_raw.fbx"
+      ],
+      "zip": [
+        "studio\\cast\\gandhari\\model\\tripo_out\\gandhari_ue5_rigged.zip"
+      ],
+      "ready": true
+    },
+    "duhshasana": {
+      "fbx": [
+        "studio\\cast\\duhshasana\\model\\tripo_out\\fbx_extracted\\tripo_convert_1bee96ac-85af-42d1-bbca-cbb00acd4848.fbx"
+      ],
+      "zip": [
+        "studio\\cast\\duhshasana\\model\\tripo_out\\duhshasana_ue5_rigged.zip"
+      ],
+      "ready": true
+    },
+    "nakula": {
+      "fbx": [
+        "studio\\cast\\nakula\\model\\tripo_out\\fbx_extracted\\tripo_convert_7e51ee9e-c4ea-410c-8c59-ef5e893f07dd.fbx",
+        "studio\\cast\\nakula\\model\\tripo_out\\nakula_ue5_rigged_raw.fbx"
+      ],
+      "zip": [
+        "studio\\cast\\nakula\\model\\tripo_out\\nakula_ue5_rigged.zip"
+      ],
+      "ready": true
+    },
+    "subhadra": {
+      "fbx": [
+        "studio\\cast\\subhadra\\model\\tripo_out\\fbx_extracted\\tripo_convert_31e0676d-4137-4442-9244-f01b7d780ea1.fbx",
+        "studio\\cast\\subhadra\\model\\tripo_out\\subhadra_ue5_rigged_raw.fbx"
+      ],
+      "zip": [
+        "studio\\cast\\subhadra\\model\\tripo_out\\subhadra_ue5_rigged.zip"
+      ],
+      "ready": true
+    }
+  },
+  "props_and_mounts": {
+    "arjuna_chariot": {
+      "path": "world/kurukshetra/game_props/KRK_ArjunaRatha/SM_KRK_ArjunaRatha.fbx",
+      "exists": true
+    },
+    "karna_chariot": {
+      "path": "world/kurukshetra/game_props/KRK_KarnaRatha/SM_KRK_KarnaRatha.fbx",
+      "exists": true
+    },
+    "bhishma_chariot": {
+      "path": "work/real_assets/ue_meshes/SM_krk_bhishma_chariot.fbx",
+      "exists": true
+    },
+    "chariot_wreck": {
+      "path": "work/real_assets/ue_meshes/SM_krk_chariot_wreck.fbx",
+      "exists": true
+    },
+    "gandiva_bow": {
+      "path": "world/kurukshetra/game_props/KRK_Gandiva/SM_KRK_Gandiva.fbx",
+      "exists": true
+    },
+    "vijaya_bow": {
+      "path": "studio/assets/india_pack/props_weapons/glb/IPK_Wpn_Bow_Vijaya.glb",
+      "exists": true
+    },
+    "anjalika_arrow": {
+      "path": "studio/assets/india_pack/props_weapons/glb/IPK_Wpn_Arrow_Anjalika.glb",
+      "exists": true
+    },
+    "nagastra_arrow": {
+      "path": "studio/assets/india_pack/props_weapons/glb/IPK_Wpn_Arrow_Nagastra.glb",
+      "exists": true
+    },
+    "bhima_gada": {
+      "path": "world/kurukshetra/game_props/KRK_BhimaGada/SM_KRK_BhimaGada.fbx",
+      "exists": true
+    },
+    "ape_banner": {
+      "path": "work/real_assets/ue_meshes/SM_krk_ape_banner.fbx",
+      "exists": true
+    },
+    "white_horse_rig": {
+      "path": "studio/assets/hastinapur/hst_white_horse_rig.blend",
+      "exists": true
+    },
+    "horse_team": {
+      "path": "work/real_assets/ue_meshes/SM_krk_horse_team.fbx",
+      "exists": true
+    },
+    "war_elephant": {
+      "path": "work/real_assets/ue_meshes/SM_krk_war_elephant.fbx",
+      "exists": true
+    },
+    "sacred_conch": {
+      "path": "work/real_assets/ue_meshes/SM_krk_conch.fbx",
+      "exists": true
+    },
+    "conch_on_stand": {
+      "path": "studio/assets/india_pack/props_vessels_ritual/glb/IPK_Rit_Conch_OnStand.glb",
+      "exists": true
+    },
+    "krishna_bansuri": {
+      "path": "studio/assets/india_pack/props_vessels_ritual/glb/IPK_Rit_Bansuri_Tassel.glb",
+      "exists": true
+    },
+    "yajna_altar": {
+      "path": "studio/assets/india_pack/props_vessels_ritual/glb/IPK_Rit_Vedi_Altar.glb",
+      "exists": true
+    },
+    "dice_pasa": {
+      "path": "studio/assets/india_pack/props_vessels_ritual/glb/IPK_Dice_Pasa_Set3.glb",
+      "exists": true
+    },
+    "dice_table": {
+      "path": "studio/assets/india_pack/props_vessels_ritual/glb/IPK_Dice_GameTable_Dressed.glb",
+      "exists": true
+    },
+    "sabha_throne": {
+      "path": "studio/assets/india_pack/architecture/glb/IPK_Arch_ThroneDais_Assembled.glb",
+      "exists": true
+    }
+  },
+  "environments": {
+    "kurukshetra": {
+      "path": "world/kurukshetra/ue_assemble_kurukshetra.py",
+      "exists": true
+    },
+    "kurukshetra_ep01": {
+      "path": "world/kurukshetra/ue_ep01_set.py",
+      "exists": true
+    },
+    "cities_hastinapur": {
+      "path": "world/cities/ue_assemble_cities.py",
+      "exists": true
+    },
+    "hermitage": {
+      "path": "world/hermitage/hermitage_set.blend",
+      "exists": true
+    },
+    "forest_ruins": {
+      "path": "world/forest/ue_build_forest_ruins.py",
+      "exists": true
+    }
+  }
+}

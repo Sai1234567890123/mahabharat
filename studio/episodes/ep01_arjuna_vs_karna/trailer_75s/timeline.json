@@ -1,0 +1,1001 @@
+{
+ "fps": 24,
+ "size": [
+  1920,
+  1080
+ ],
+ "duration": 75.0,
+ "shots": [
+  {
+   "t0": 0.0,
+   "t1": 5.0,
+   "kind": "still",
+   "src": "C:\\Users\\dharm\\.gemini\\antigravity-ide\\scratch\\mahabharat\\studio\\episodes\\ep01_arjuna_vs_karna\\keyframes_nb3\\best\\A02.jpg",
+   "r0": [
+    0.5,
+    0.55,
+    1.0
+   ],
+   "r1": [
+    0.5,
+    0.55,
+    1.12
+   ],
+   "grade": "dawn",
+   "fadein": 0.8,
+   "note": "Cold open: two chariots across the red ring at blood-orange dawn",
+   "refs": "YT064 YT109 CON-0001",
+   "id": "T01"
+  },
+  {
+   "t0": 5.0,
+   "t1": 8.0,
+   "kind": "title",
+   "text": "MAHABHARATA",
+   "sub": "",
+   "flash": true,
+   "note": "Title slam with embers",
+   "refs": "YT143 CON-0124",
+   "id": "T02"
+  },
+  {
+   "t0": 8.0,
+   "t1": 10.0,
+   "kind": "char",
+   "src": "C:\\Users\\dharm\\.gemini\\antigravity-ide\\scratch\\mahabharat\\studio\\cast\\shakuni\\model\\tripo_in\\c1_concept\\shakuni_c1_front.png",
+   "bg": "sabha",
+   "grade": "sabha",
+   "crop": 0.46,
+   "note": "Sabha stakes: shakuni",
+   "refs": "CON-0308 CON-0385 CON-0350 YT146",
+   "placeholder": true,
+   "id": "T03"
+  },
+  {
+   "t0": 10.0,
+   "t1": 12.0,
+   "kind": "char",
+   "src": "C:\\Users\\dharm\\.gemini\\antigravity-ide\\scratch\\mahabharat\\studio\\cast\\duryodhana\\model\\tripo_in\\c1_concept\\duryodhana_c1_front.png",
+   "bg": "sabha",
+   "grade": "sabha",
+   "crop": 0.46,
+   "note": "Sabha stakes: duryodhana",
+   "refs": "CON-0308 CON-0385 CON-0350 YT146",
+   "placeholder": true,
+   "id": "T04"
+  },
+  {
+   "t0": 12.0,
+   "t1": 14.0,
+   "kind": "char",
+   "src": "C:\\Users\\dharm\\.gemini\\antigravity-ide\\scratch\\mahabharat\\studio\\cast\\draupadi\\model\\tripo_in\\c1_concept\\draupadi_c1_front.png",
+   "bg": "sabha",
+   "grade": "fire",
+   "crop": 0.46,
+   "note": "Sabha stakes: draupadi",
+   "refs": "CON-0308 CON-0385 CON-0350 YT146",
+   "placeholder": true,
+   "id": "T05"
+  },
+  {
+   "t0": 14.0,
+   "t1": 16.0,
+   "kind": "char",
+   "src": "C:\\Users\\dharm\\.gemini\\antigravity-ide\\scratch\\mahabharat\\studio\\cast\\kunti\\model\\tripo_in\\c1_concept\\kunti_c1_front.png",
+   "bg": "sabha",
+   "grade": "sabha",
+   "crop": 0.46,
+   "note": "Sabha stakes: kunti",
+   "refs": "CON-0308 CON-0385 CON-0350 YT146",
+   "placeholder": true,
+   "id": "T06"
+  },
+  {
+   "t0": 16.0,
+   "t1": 18.0,
+   "kind": "char",
+   "src": "C:\\Users\\dharm\\.gemini\\antigravity-ide\\scratch\\mahabharat\\studio\\cast\\dhritarashtra\\model\\tripo_in\\c1_concept\\dhritarashtra_c1_front.png",
+   "bg": "sabha",
+   "grade": "shadow",
+   "crop": 0.46,
+   "note": "Sabha stakes: dhritarashtra",
+   "refs": "CON-0308 CON-0385 CON-0350 YT146",
+   "placeholder": true,
+   "id": "T07"
+  },
+  {
+   "t0": 18.0,
+   "t1": 22.0,
+   "kind": "still",
+   "src": "C:\\Users\\dharm\\.gemini\\antigravity-ide\\scratch\\mahabharat\\studio\\episodes\\ep01_arjuna_vs_karna\\keyframes_nb3\\best\\A09.jpg",
+   "r0": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "r1": [
+    0.5,
+    0.45,
+    1.1
+   ],
+   "grade": "neutral",
+   "note": "The rivals: Arjuna and Karna face each other",
+   "refs": "YT064",
+   "id": "T08"
+  },
+  {
+   "t0": 22.0,
+   "t1": 23.6,
+   "kind": "char",
+   "src": "C:\\Users\\dharm\\.gemini\\antigravity-ide\\scratch\\mahabharat\\studio\\cast\\bhishma\\model\\tripo_in\\c1_concept\\bhishma_c1_front.png",
+   "bg": "battle",
+   "grade": "war",
+   "crop": 0.42,
+   "note": "Gathering: bhishma",
+   "refs": "CON-0233 YT132",
+   "placeholder": true,
+   "id": "T09"
+  },
+  {
+   "t0": 23.6,
+   "t1": 25.0,
+   "kind": "still",
+   "src": "C:\\Users\\dharm\\.gemini\\antigravity-ide\\scratch\\mahabharat\\studio\\episodes\\ep01_arjuna_vs_karna\\keyframes_nb3\\best\\A04.jpg",
+   "r0": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "r1": [
+    0.5,
+    0.48,
+    1.18
+   ],
+   "grade": "war",
+   "note": "Gathering: A04",
+   "refs": "CON-0233 YT132",
+   "id": "T10"
+  },
+  {
+   "t0": 25.0,
+   "t1": 26.4,
+   "kind": "still",
+   "src": "C:\\Users\\dharm\\.gemini\\antigravity-ide\\scratch\\mahabharat\\studio\\episodes\\ep01_arjuna_vs_karna\\keyframes_nb3\\best\\A05.jpg",
+   "r0": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "r1": [
+    0.5,
+    0.48,
+    1.18
+   ],
+   "grade": "war",
+   "note": "Gathering: A05",
+   "refs": "CON-0233 YT132",
+   "id": "T11"
+  },
+  {
+   "t0": 26.4,
+   "t1": 27.599999999999998,
+   "kind": "char",
+   "src": "C:\\Users\\dharm\\.gemini\\antigravity-ide\\scratch\\mahabharat\\studio\\cast\\bhima\\model\\tripo_in\\c1_concept\\bhima_c1_front.png",
+   "bg": "battle",
+   "grade": "war",
+   "crop": 0.42,
+   "note": "Gathering: bhima",
+   "refs": "CON-0233 YT132",
+   "placeholder": true,
+   "id": "T12"
+  },
+  {
+   "t0": 27.6,
+   "t1": 29.0,
+   "kind": "still",
+   "src": "C:\\Users\\dharm\\.gemini\\antigravity-ide\\scratch\\mahabharat\\studio\\episodes\\ep01_arjuna_vs_karna\\keyframes_nb3\\best\\A03.jpg",
+   "r0": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "r1": [
+    0.5,
+    0.48,
+    1.18
+   ],
+   "grade": "war",
+   "note": "Gathering: A03",
+   "refs": "CON-0233 YT132",
+   "id": "T13"
+  },
+  {
+   "t0": 29.0,
+   "t1": 30.1,
+   "kind": "char",
+   "src": "C:\\Users\\dharm\\.gemini\\antigravity-ide\\scratch\\mahabharat\\studio\\cast\\drona\\model\\tripo_in\\c1_concept\\drona_c1_front.png",
+   "bg": "battle",
+   "grade": "war",
+   "crop": 0.42,
+   "note": "Gathering: drona",
+   "refs": "CON-0233 YT132",
+   "placeholder": true,
+   "id": "T14"
+  },
+  {
+   "t0": 30.1,
+   "t1": 31.1,
+   "kind": "char",
+   "src": "C:\\Users\\dharm\\.gemini\\antigravity-ide\\scratch\\mahabharat\\studio\\cast\\yudhishthira\\model\\tripo_in\\c1_concept\\yudhishthira_c1_front.png",
+   "bg": "battle",
+   "grade": "war",
+   "crop": 0.42,
+   "note": "Gathering: yudhishthira",
+   "refs": "CON-0233 YT132",
+   "placeholder": true,
+   "id": "T15"
+  },
+  {
+   "t0": 31.1,
+   "t1": 32.1,
+   "kind": "still",
+   "src": "C:\\Users\\dharm\\.gemini\\antigravity-ide\\scratch\\mahabharat\\studio\\episodes\\ep01_arjuna_vs_karna\\keyframes_nb3\\best\\A13.jpg",
+   "r0": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "r1": [
+    0.5,
+    0.48,
+    1.18
+   ],
+   "grade": "war",
+   "note": "Gathering: A13",
+   "refs": "CON-0233 YT132",
+   "id": "T16"
+  },
+  {
+   "t0": 32.1,
+   "t1": 33.0,
+   "kind": "still",
+   "src": "C:\\Users\\dharm\\.gemini\\antigravity-ide\\scratch\\mahabharat\\studio\\episodes\\ep01_arjuna_vs_karna\\keyframes_nb3\\best\\A07.jpg",
+   "r0": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "r1": [
+    0.5,
+    0.48,
+    1.18
+   ],
+   "grade": "war",
+   "note": "Gathering: A07",
+   "refs": "CON-0233 YT132",
+   "id": "T17"
+  },
+  {
+   "t0": 33.0,
+   "t1": 33.9,
+   "kind": "still",
+   "src": "C:\\Users\\dharm\\.gemini\\antigravity-ide\\scratch\\mahabharat\\studio\\episodes\\ep01_arjuna_vs_karna\\keyframes_nb3\\best\\A15.jpg",
+   "r0": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "r1": [
+    0.5,
+    0.48,
+    1.18
+   ],
+   "grade": "war",
+   "note": "Gathering: A15",
+   "refs": "CON-0233 YT132",
+   "id": "T18"
+  },
+  {
+   "t0": 33.9,
+   "t1": 34.8,
+   "kind": "still",
+   "src": "C:\\Users\\dharm\\.gemini\\antigravity-ide\\scratch\\mahabharat\\studio\\episodes\\ep01_arjuna_vs_karna\\keyframes_nb3\\best\\A10.jpg",
+   "r0": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "r1": [
+    0.5,
+    0.48,
+    1.18
+   ],
+   "grade": "war",
+   "note": "Gathering: A10",
+   "refs": "CON-0233 YT132",
+   "id": "T19"
+  },
+  {
+   "t0": 34.8,
+   "t1": 36.0,
+   "kind": "still",
+   "src": "C:\\Users\\dharm\\.gemini\\antigravity-ide\\scratch\\mahabharat\\studio\\episodes\\ep01_arjuna_vs_karna\\keyframes_nb3\\best\\A11.jpg",
+   "r0": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "r1": [
+    0.5,
+    0.48,
+    1.18
+   ],
+   "grade": "war",
+   "note": "Gathering: A11",
+   "refs": "CON-0233 YT132",
+   "id": "T20"
+  },
+  {
+   "t0": 36.0,
+   "t1": 37.2,
+   "kind": "still",
+   "src": "C:\\Users\\dharm\\.gemini\\antigravity-ide\\scratch\\mahabharat\\studio\\episodes\\ep01_arjuna_vs_karna\\keyframes_nb3\\best\\A08.jpg",
+   "r0": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "r1": [
+    0.5,
+    0.5,
+    1.25
+   ],
+   "grade": "war",
+   "dust": true,
+   "note": "Overhead: arrows blot out the sun",
+   "refs": "CON-0299 YT127",
+   "id": "T21"
+  },
+  {
+   "t0": 37.2,
+   "t1": 38.0,
+   "kind": "char",
+   "src": "C:\\Users\\dharm\\.gemini\\antigravity-ide\\scratch\\mahabharat\\studio\\cast\\abhimanyu\\model\\tripo_in\\c1_concept\\abhimanyu_c1_front.png",
+   "bg": "battle",
+   "grade": "war",
+   "crop": 0.42,
+   "dust": true,
+   "note": "Abhimanyu charges (Chakravyuha slot)",
+   "refs": "CON-0219 CON-0162",
+   "placeholder": true,
+   "id": "T22"
+  },
+  {
+   "t0": 38.0,
+   "t1": 39.6,
+   "kind": "video",
+   "src": "C:\\Users\\dharm\\.gemini\\antigravity-ide\\scratch\\mahabharat\\studio\\episodes\\ep01_arjuna_vs_karna\\renders\\A06_look_web_v1_16x9.mp4",
+   "ss": 1.0,
+   "speed": 1.0,
+   "grade": "video",
+   "note": "A06 render: Karna's seven-arrow fan",
+   "refs": "YT132",
+   "id": "T23"
+  },
+  {
+   "t0": 39.6,
+   "t1": 40.3,
+   "kind": "char",
+   "src": "C:\\Users\\dharm\\.gemini\\antigravity-ide\\scratch\\mahabharat\\studio\\cast\\ashvatthama\\model\\tripo_in\\c1_concept\\ashvatthama_c1_front.png",
+   "bg": "night",
+   "grade": "night",
+   "crop": 0.4,
+   "mani": true,
+   "note": "Ashwatthama, glowing Mani in torchlight",
+   "refs": "CON-0348 CON-0371 CON-0280",
+   "placeholder": true,
+   "id": "T24"
+  },
+  {
+   "t0": 40.3,
+   "t1": 41.0,
+   "kind": "still",
+   "src": "C:\\Users\\dharm\\.gemini\\antigravity-ide\\scratch\\mahabharat\\studio\\episodes\\ep01_arjuna_vs_karna\\keyframes_nb3\\best\\A12.jpg",
+   "r0": [
+    0.55,
+    0.4,
+    1.3
+   ],
+   "r1": [
+    0.6,
+    0.4,
+    1.5
+   ],
+   "grade": "war",
+   "dust": true,
+   "note": "Snake arrow splits the sky",
+   "refs": "CON-0234",
+   "id": "T25"
+  },
+  {
+   "t0": 41.0,
+   "t1": 41.6,
+   "kind": "char",
+   "src": "C:\\Users\\dharm\\.gemini\\antigravity-ide\\scratch\\mahabharat\\studio\\cast\\ghatotkacha\\model\\tripo_in\\c1_concept\\ghatotkacha_c1_front.png",
+   "bg": "night",
+   "grade": "blood",
+   "crop": 0.4,
+   "note": "Ghatotkacha under a blood-red night (concept only, no 3D model)",
+   "refs": "CON-0239 CON-0330",
+   "placeholder": true,
+   "id": "T26"
+  },
+  {
+   "t0": 41.6,
+   "t1": 42.183,
+   "kind": "still",
+   "src": "C:\\Users\\dharm\\.gemini\\antigravity-ide\\scratch\\mahabharat\\studio\\episodes\\ep01_arjuna_vs_karna\\keyframes_nb3\\best\\A06.jpg",
+   "r0": [
+    0.6,
+    0.45,
+    1.4
+   ],
+   "r1": [
+    0.6,
+    0.45,
+    1.484
+   ],
+   "grade": "war",
+   "dust": true,
+   "shake": true,
+   "note": "Montage A06",
+   "refs": "YT072 YT127",
+   "id": "T27"
+  },
+  {
+   "t0": 42.183,
+   "t1": 42.766,
+   "kind": "still",
+   "src": "C:\\Users\\dharm\\.gemini\\antigravity-ide\\scratch\\mahabharat\\studio\\episodes\\ep01_arjuna_vs_karna\\keyframes_nb3\\best\\A14.jpg",
+   "r0": [
+    0.45,
+    0.5,
+    1.3
+   ],
+   "r1": [
+    0.45,
+    0.5,
+    1.3780000000000001
+   ],
+   "grade": "war",
+   "dust": true,
+   "shake": true,
+   "note": "Montage A14",
+   "refs": "YT072 YT127",
+   "id": "T28"
+  },
+  {
+   "t0": 42.766,
+   "t1": 43.349,
+   "kind": "still",
+   "src": "C:\\Users\\dharm\\.gemini\\antigravity-ide\\scratch\\mahabharat\\studio\\episodes\\ep01_arjuna_vs_karna\\keyframes_nb3\\best\\A01.jpg",
+   "r0": [
+    0.5,
+    0.5,
+    1.2
+   ],
+   "r1": [
+    0.5,
+    0.5,
+    1.272
+   ],
+   "grade": "war",
+   "dust": true,
+   "shake": true,
+   "note": "Montage A01",
+   "refs": "YT072 YT127",
+   "id": "T29"
+  },
+  {
+   "t0": 43.349,
+   "t1": 43.891,
+   "kind": "still",
+   "src": "C:\\Users\\dharm\\.gemini\\antigravity-ide\\scratch\\mahabharat\\studio\\episodes\\ep01_arjuna_vs_karna\\keyframes_nb3\\best\\A17.jpg",
+   "r0": [
+    0.5,
+    0.5,
+    1.2
+   ],
+   "r1": [
+    0.5,
+    0.5,
+    1.272
+   ],
+   "grade": "war",
+   "dust": true,
+   "shake": true,
+   "note": "Montage A17",
+   "refs": "YT072 YT127",
+   "id": "T30"
+  },
+  {
+   "t0": 43.891,
+   "t1": 44.433,
+   "kind": "still",
+   "src": "C:\\Users\\dharm\\.gemini\\antigravity-ide\\scratch\\mahabharat\\studio\\episodes\\ep01_arjuna_vs_karna\\keyframes_nb3\\best\\A18.jpg",
+   "r0": [
+    0.5,
+    0.45,
+    1.2
+   ],
+   "r1": [
+    0.5,
+    0.45,
+    1.272
+   ],
+   "grade": "war",
+   "dust": true,
+   "shake": true,
+   "note": "Montage A18",
+   "refs": "YT072 YT127",
+   "id": "T31"
+  },
+  {
+   "t0": 44.433,
+   "t1": 44.975,
+   "kind": "still",
+   "src": "C:\\Users\\dharm\\.gemini\\antigravity-ide\\scratch\\mahabharat\\studio\\episodes\\ep01_arjuna_vs_karna\\keyframes_nb3\\best\\A03.jpg",
+   "r0": [
+    0.42,
+    0.32,
+    1.8
+   ],
+   "r1": [
+    0.42,
+    0.32,
+    1.9080000000000001
+   ],
+   "grade": "war",
+   "dust": true,
+   "shake": true,
+   "note": "Montage A03",
+   "refs": "YT072 YT127",
+   "id": "T32"
+  },
+  {
+   "t0": 44.975,
+   "t1": 45.475,
+   "kind": "still",
+   "src": "C:\\Users\\dharm\\.gemini\\antigravity-ide\\scratch\\mahabharat\\studio\\episodes\\ep01_arjuna_vs_karna\\keyframes_nb3\\best\\A04.jpg",
+   "r0": [
+    0.62,
+    0.3,
+    1.8
+   ],
+   "r1": [
+    0.62,
+    0.3,
+    1.9080000000000001
+   ],
+   "grade": "war",
+   "dust": true,
+   "shake": true,
+   "note": "Montage A04",
+   "refs": "YT072 YT127",
+   "id": "T33"
+  },
+  {
+   "t0": 45.475,
+   "t1": 45.975,
+   "kind": "still",
+   "src": "C:\\Users\\dharm\\.gemini\\antigravity-ide\\scratch\\mahabharat\\studio\\episodes\\ep01_arjuna_vs_karna\\keyframes_nb3\\best\\A11.jpg",
+   "r0": [
+    0.4,
+    0.5,
+    1.4
+   ],
+   "r1": [
+    0.4,
+    0.5,
+    1.484
+   ],
+   "grade": "war",
+   "dust": true,
+   "shake": true,
+   "note": "Montage A11",
+   "refs": "YT072 YT127",
+   "id": "T34"
+  },
+  {
+   "t0": 45.975,
+   "t1": 46.475,
+   "kind": "still",
+   "src": "C:\\Users\\dharm\\.gemini\\antigravity-ide\\scratch\\mahabharat\\studio\\episodes\\ep01_arjuna_vs_karna\\keyframes_nb3\\best\\A07.jpg",
+   "r0": [
+    0.55,
+    0.4,
+    1.5
+   ],
+   "r1": [
+    0.55,
+    0.4,
+    1.59
+   ],
+   "grade": "war",
+   "dust": true,
+   "shake": true,
+   "note": "Montage A07",
+   "refs": "YT072 YT127",
+   "id": "T35"
+  },
+  {
+   "t0": 46.475,
+   "t1": 46.933,
+   "kind": "still",
+   "src": "C:\\Users\\dharm\\.gemini\\antigravity-ide\\scratch\\mahabharat\\studio\\episodes\\ep01_arjuna_vs_karna\\keyframes_nb3\\best\\A13.jpg",
+   "r0": [
+    0.4,
+    0.55,
+    1.4
+   ],
+   "r1": [
+    0.4,
+    0.55,
+    1.484
+   ],
+   "grade": "war",
+   "dust": true,
+   "shake": true,
+   "note": "Montage A13",
+   "refs": "YT072 YT127",
+   "id": "T36"
+  },
+  {
+   "t0": 46.933,
+   "t1": 47.391,
+   "kind": "still",
+   "src": "C:\\Users\\dharm\\.gemini\\antigravity-ide\\scratch\\mahabharat\\studio\\episodes\\ep01_arjuna_vs_karna\\keyframes_nb3\\best\\A12.jpg",
+   "r0": [
+    0.5,
+    0.4,
+    1.6
+   ],
+   "r1": [
+    0.5,
+    0.4,
+    1.6960000000000002
+   ],
+   "grade": "war",
+   "dust": true,
+   "shake": true,
+   "note": "Montage A12",
+   "refs": "YT072 YT127",
+   "id": "T37"
+  },
+  {
+   "t0": 47.391,
+   "t1": 47.849,
+   "kind": "still",
+   "src": "C:\\Users\\dharm\\.gemini\\antigravity-ide\\scratch\\mahabharat\\studio\\episodes\\ep01_arjuna_vs_karna\\keyframes_nb3\\best\\A19.jpg",
+   "r0": [
+    0.5,
+    0.45,
+    1.6
+   ],
+   "r1": [
+    0.5,
+    0.45,
+    1.6960000000000002
+   ],
+   "grade": "war",
+   "dust": true,
+   "shake": true,
+   "note": "Montage A19",
+   "refs": "YT072 YT127",
+   "id": "T38"
+  },
+  {
+   "t0": 47.849,
+   "t1": 48.266,
+   "kind": "still",
+   "src": "C:\\Users\\dharm\\.gemini\\antigravity-ide\\scratch\\mahabharat\\studio\\episodes\\ep01_arjuna_vs_karna\\keyframes_nb3\\best\\A06.jpg",
+   "r0": [
+    0.45,
+    0.4,
+    1.7
+   ],
+   "r1": [
+    0.45,
+    0.4,
+    1.802
+   ],
+   "grade": "war",
+   "dust": true,
+   "shake": true,
+   "note": "Montage A06",
+   "refs": "YT072 YT127",
+   "id": "T39"
+  },
+  {
+   "t0": 48.266,
+   "t1": 48.683,
+   "kind": "still",
+   "src": "C:\\Users\\dharm\\.gemini\\antigravity-ide\\scratch\\mahabharat\\studio\\episodes\\ep01_arjuna_vs_karna\\keyframes_nb3\\best\\A01.jpg",
+   "r0": [
+    0.5,
+    0.5,
+    1.6
+   ],
+   "r1": [
+    0.5,
+    0.5,
+    1.6960000000000002
+   ],
+   "grade": "war",
+   "dust": true,
+   "shake": true,
+   "note": "Montage A01",
+   "refs": "YT072 YT127",
+   "id": "T40"
+  },
+  {
+   "t0": 48.683,
+   "t1": 49.1,
+   "kind": "still",
+   "src": "C:\\Users\\dharm\\.gemini\\antigravity-ide\\scratch\\mahabharat\\studio\\episodes\\ep01_arjuna_vs_karna\\keyframes_nb3\\best\\A05.jpg",
+   "r0": [
+    0.5,
+    0.5,
+    1.5
+   ],
+   "r1": [
+    0.5,
+    0.5,
+    1.59
+   ],
+   "grade": "war",
+   "dust": true,
+   "shake": true,
+   "note": "Montage A05",
+   "refs": "YT072 YT127",
+   "id": "T41"
+  },
+  {
+   "t0": 49.1,
+   "t1": 49.475,
+   "kind": "still",
+   "src": "C:\\Users\\dharm\\.gemini\\antigravity-ide\\scratch\\mahabharat\\studio\\episodes\\ep01_arjuna_vs_karna\\keyframes_nb3\\best\\A03.jpg",
+   "r0": [
+    0.5,
+    0.45,
+    1.4
+   ],
+   "r1": [
+    0.5,
+    0.45,
+    1.484
+   ],
+   "grade": "war",
+   "dust": true,
+   "shake": true,
+   "note": "Montage A03",
+   "refs": "YT072 YT127",
+   "id": "T42"
+  },
+  {
+   "t0": 49.475,
+   "t1": 49.85,
+   "kind": "still",
+   "src": "C:\\Users\\dharm\\.gemini\\antigravity-ide\\scratch\\mahabharat\\studio\\episodes\\ep01_arjuna_vs_karna\\keyframes_nb3\\best\\A04.jpg",
+   "r0": [
+    0.5,
+    0.45,
+    1.4
+   ],
+   "r1": [
+    0.5,
+    0.45,
+    1.484
+   ],
+   "grade": "war",
+   "dust": true,
+   "shake": true,
+   "note": "Montage A04",
+   "refs": "YT072 YT127",
+   "id": "T43"
+  },
+  {
+   "t0": 49.85,
+   "t1": 50.225,
+   "kind": "still",
+   "src": "C:\\Users\\dharm\\.gemini\\antigravity-ide\\scratch\\mahabharat\\studio\\episodes\\ep01_arjuna_vs_karna\\keyframes_nb3\\best\\A12.jpg",
+   "r0": [
+    0.7,
+    0.35,
+    2.0
+   ],
+   "r1": [
+    0.7,
+    0.35,
+    2.12
+   ],
+   "grade": "war",
+   "dust": true,
+   "shake": true,
+   "note": "Montage A12",
+   "refs": "YT072 YT127",
+   "id": "T44"
+  },
+  {
+   "t0": 50.225,
+   "t1": 50.558,
+   "kind": "still",
+   "src": "C:\\Users\\dharm\\.gemini\\antigravity-ide\\scratch\\mahabharat\\studio\\episodes\\ep01_arjuna_vs_karna\\keyframes_nb3\\best\\A01.jpg",
+   "r0": [
+    0.5,
+    0.5,
+    2.2
+   ],
+   "r1": [
+    0.5,
+    0.5,
+    2.3320000000000003
+   ],
+   "grade": "war",
+   "dust": true,
+   "shake": true,
+   "note": "Montage A01",
+   "refs": "YT072 YT127",
+   "id": "T45"
+  },
+  {
+   "t0": 50.558,
+   "t1": 52.0,
+   "kind": "impact",
+   "src": "C:\\Users\\dharm\\.gemini\\antigravity-ide\\scratch\\mahabharat\\studio\\episodes\\ep01_arjuna_vs_karna\\keyframes_nb3\\best\\A01.jpg",
+   "note": "White impact frames into silence",
+   "refs": "YT072",
+   "id": "T46"
+  },
+  {
+   "t0": 52.0,
+   "t1": 53.3,
+   "kind": "video",
+   "src": "C:\\Users\\dharm\\.gemini\\antigravity-ide\\scratch\\mahabharat\\studio\\episodes\\ep01_arjuna_vs_karna\\renders\\A16_draft_v2.mp4",
+   "ss": 1.0,
+   "speed": 0.45,
+   "grade": "silence",
+   "note": "Silence: Karna's wheel sinks, slow motion",
+   "refs": "YT132",
+   "id": "T47"
+  },
+  {
+   "t0": 53.3,
+   "t1": 54.5,
+   "kind": "still",
+   "src": "C:\\Users\\dharm\\.gemini\\antigravity-ide\\scratch\\mahabharat\\studio\\episodes\\ep01_arjuna_vs_karna\\keyframes_nb3\\best\\A09.jpg",
+   "r0": [
+    0.25,
+    0.45,
+    2.0
+   ],
+   "r1": [
+    0.25,
+    0.42,
+    2.15
+   ],
+   "grade": "silence",
+   "note": "Silence: Arjuna's eyes",
+   "refs": "YT132",
+   "id": "T48"
+  },
+  {
+   "t0": 54.5,
+   "t1": 58.5,
+   "kind": "vishva",
+   "src": "C:\\Users\\dharm\\.gemini\\antigravity-ide\\scratch\\mahabharat\\studio\\cast\\krishna\\model\\tripo_in\\c1_concept\\krishna_c1_front.png",
+   "note": "Vishvarupa placeholder: Krishna over cosmic rays",
+   "refs": "CON-0127 CON-0251 CON-0266 YT003",
+   "placeholder": true,
+   "id": "T49"
+  },
+  {
+   "t0": 58.5,
+   "t1": 62.0,
+   "kind": "still",
+   "src": "C:\\Users\\dharm\\.gemini\\antigravity-ide\\scratch\\mahabharat\\studio\\episodes\\ep01_arjuna_vs_karna\\keyframes_nb3\\best\\A19.jpg",
+   "r0": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "r1": [
+    0.48,
+    0.45,
+    1.45
+   ],
+   "grade": "neutral",
+   "rings": true,
+   "note": "Arjuna draws the Anjalika",
+   "refs": "CON-0374",
+   "id": "T50"
+  },
+  {
+   "t0": 62.0,
+   "t1": 62.25,
+   "kind": "impact",
+   "src": "C:\\Users\\dharm\\.gemini\\antigravity-ide\\scratch\\mahabharat\\studio\\episodes\\ep01_arjuna_vs_karna\\keyframes_nb3\\best\\A20.jpg",
+   "note": "2-frame white/gold impact",
+   "refs": "YT072",
+   "id": "T51"
+  },
+  {
+   "t0": 62.25,
+   "t1": 65.0,
+   "kind": "still",
+   "src": "C:\\Users\\dharm\\.gemini\\antigravity-ide\\scratch\\mahabharat\\studio\\episodes\\ep01_arjuna_vs_karna\\keyframes_nb3\\best\\A20.jpg",
+   "r0": [
+    0.5,
+    0.5,
+    1.1
+   ],
+   "r1": [
+    0.5,
+    0.48,
+    1.0
+   ],
+   "grade": "eclipse",
+   "note": "Karna's silhouette as the sun goes dark",
+   "refs": "CON-0124 CON-0304",
+   "id": "T52"
+  },
+  {
+   "t0": 65.0,
+   "t1": 68.0,
+   "kind": "still",
+   "src": "C:\\Users\\dharm\\.gemini\\antigravity-ide\\scratch\\mahabharat\\studio\\episodes\\ep01_arjuna_vs_karna\\keyframes_nb3\\best\\A21.jpg",
+   "r0": [
+    0.5,
+    0.7,
+    1.2
+   ],
+   "r1": [
+    0.5,
+    0.4,
+    1.2
+   ],
+   "grade": "neutral",
+   "note": "Column of light enters the sun",
+   "refs": "YT109",
+   "id": "T53"
+  },
+  {
+   "t0": 68.0,
+   "t1": 68.6,
+   "kind": "black",
+   "note": "Black on final drum hit",
+   "id": "T54"
+  },
+  {
+   "t0": 68.6,
+   "t1": 72.6,
+   "kind": "title",
+   "text": "EPISODE 1",
+   "sub": "THE SCRIBE",
+   "note": "Ep 1 card",
+   "refs": "YT143",
+   "id": "T55"
+  },
+  {
+   "t0": 72.6,
+   "t1": 75.0,
+   "kind": "title",
+   "text": "COMING SOON",
+   "sub": "SUBSCRIBE  \u00c2\u00b7  MAHABHARATA, THE SERIES",
+   "small": true,
+   "note": "End card",
+   "refs": "YT143",
+   "id": "T56"
+  }
+ ]
+}

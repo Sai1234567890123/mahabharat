@@ -11,6 +11,8 @@ from hero_lib import (R, S, T, box, copy, extrude_poly, join, lathe, mirror_x, o
 STYLES = {
     "arjuna": dict(main="MAT_Gold", trim="MAT_Gold", panel="MAT_Black", cloth="MAT_White", cushion="MAT_Red",
                    flag="MAT_Green", standard="ape", deck="MAT_GoldDark"),
+    "karna": dict(main="MAT_GoldDark", trim="MAT_Gold", panel="MAT_Crimson", cloth="MAT_Saffron", cushion="MAT_Crimson",
+                  flag="MAT_Crimson", standard="flag", deck="MAT_Bronze"),
     "bhishma": dict(main="MAT_White", trim="MAT_Silver", panel="MAT_Gold", cloth="MAT_White", cushion="MAT_Cream",
                     flag="MAT_White", standard="palmyra", deck="MAT_Silver"),
     "duryodhana": dict(main="MAT_Crimson", trim="MAT_Bronze", panel="MAT_Crimson", cloth="MAT_Red",
